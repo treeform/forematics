@@ -13,3 +13,8 @@ jobs:
     - uses: actions/checkout@v2
     - uses: jiro4989/setup-nim-action@v1
     - run: nim c -d:release --gc:arc -r src/forematics.nim mm/set.mm
+    - run: python tests/test_verifier.py
+      env:
+        FOREMATICS_BINARY: ./src/forematics${{ runner.os == 'Windows' && '.exe' || '' }}
+    - run: nim c -r tests/test_proof_digits.nim
+    - run: nim c -d:danger -r tests/test_proof_digits.nim

@@ -233714,6 +233714,420 @@ $)
       LUMGFUNUOUP $.
   $}
 
+  ${
+    dlatjmle.b $e |- B = ( Base ` K ) $.
+    dlatjmle.l $e |- .<_ = ( le ` K ) $.
+    dlatjmle.j $e |- .\/ = ( join ` K ) $.
+    dlatjmle.m $e |- ./\ = ( meet ` K ) $.
+    $( In a distributive lattice, the meet of two joins with a common
+       element is less than or equal to the join of that element with the meet
+       of the others.  Inequality form of ~ dlatjmdi .  Ported from theorem
+       "le__sup__inf" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatjmle $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X .\/ Y ) ./\ ( X .\/ Z ) ) .<_ ( X .\/ ( Y ./\ Z ) ) ) $=
+      ( cdlat wcel w3a wa co dlatjmdi clat syl3anc wbr syl simpr1 simpr2 simpr3
+      simpl dlatl latmcl latjcl latref syl2anc eqbrtrrd ) CMNZFANZGANZHANZOZPZF
+      GHEQZBQZFGBQFHBQEQUTDABCEFGHIKLRURCSNZUTANZUTUTDUAURUMVAUMUQUFCUGUBZURVAU
+      NUSANZVBVCUMUNUOUPUCURVAUOUPVDVCUMUNUOUPUDUMUNUOUPUEACEGHILUHTABCFUSIKUIT
+      ACDUTIJUJUKUL $.
+  $}
+
+  ${
+    dlatmjle.b $e |- B = ( Base ` K ) $.
+    dlatmjle.l $e |- .<_ = ( le ` K ) $.
+    dlatmjle.j $e |- .\/ = ( join ` K ) $.
+    dlatmjle.m $e |- ./\ = ( meet ` K ) $.
+    $( In a distributive lattice, the meet of an element with a join is less
+       than or equal to the join of the two meets.  Inequality form of ~
+       dlatmjdi , converse of ~ latledi .  Ported from theorem "inf__sup__le"
+       in Lean's Mathlib (Mathlib.Order.Defs.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dlatmjle $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X
+        ./\ ( Y .\/ Z ) ) .<_ ( ( X ./\ Y ) .\/ ( X ./\ Z ) ) ) $=
+      ( cdlat wcel w3a wa co clat wbr syl3anc simpl simpr1 simpr2 simpr3 latjcl
+      dlatl syl latmcl latref syl2anc dlatmjdi breqtrd ) CMNZFANZGANZHANZOZPZFG
+      HBQZEQZUTFGEQFHEQBQDURCRNZUTANZUTUTDSURUMVAUMUQUACUFUGZURVAUNUSANZVBVCUMU
+      NUOUPUBURVAUOUPVDVCUMUNUOUPUCUMUNUOUPUDABCGHIKUETACEFUSILUHTACDUTIJUIUJAB
+      CEFGHIKLUKUL $.
+  $}
+
+  ${
+    clat0lt.b $e |- B = ( Base ` K ) $.
+    clat0lt.l $e |- .<_ = ( le ` K ) $.
+    clat0lt.s $e |- .< = ( lt ` K ) $.
+    clat0lt.z $e |- .0. = ( 0. ` K ) $.
+    $( The least element of a complete lattice is strictly less than an
+       element iff the element is not the least element.  Ported from theorem
+       "bot__lt__iff__ne__bot" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clat0lt $p |- ( ( K e. CLat /\ X e. B ) -> ( .0. .< X <-> X =/= .0. ) )
+        $=
+      ( ccla wcel wa wbr wne wb simpl clat0cl syl simpr pltval syl3anc clat0le
+      ibar bitr4d necom bitrdi ) CKLZEALZMZFEBNZFEOZEFOUJUKFEDNZULMZULUJUHFALZU
+      IUKUNPUHUIQZUJUHUOUPACFGJRSUHUITKAABCDFEHIUAUBUJUMULUNPACDEFGHJUCUMULUDSU
+      EFEUFUG $.
+  $}
+
+  ${
+    clatlt1.b $e |- B = ( Base ` K ) $.
+    clatlt1.l $e |- .<_ = ( le ` K ) $.
+    clatlt1.s $e |- .< = ( lt ` K ) $.
+    clatlt1.t $e |- .1. = ( 1. ` K ) $.
+    $( An element of a complete lattice is strictly less than the greatest
+       element iff it is not the greatest element.  Ported from theorem
+       "lt__top__iff__ne__top" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatlt1 $p |- ( ( K e. CLat /\ X e. B ) -> ( X .< .1. <-> X =/= .1. ) )
+        $=
+      ( ccla wcel wa wbr wne wb simpl simpr clat1cl syl pltval syl3anc clatle1
+      ibar bitr4d ) DKLZFALZMZFCBNZFCENZFCOZMZUKUHUFUGCALZUIULPUFUGQZUFUGRUHUFU
+      MUNACDGJSTKAABDEFCHIUAUBUHUJUKULPACDEFGHJUCUJUKUDTUE $.
+  $}
+
+  ${
+    clatnlt0.b $e |- B = ( Base ` K ) $.
+    clatnlt0.l $e |- .<_ = ( le ` K ) $.
+    clatnlt0.s $e |- .< = ( lt ` K ) $.
+    clatnlt0.z $e |- .0. = ( 0. ` K ) $.
+    $( No element of a complete lattice is strictly less than the least
+       element.  Ported from theorem "not__lt__bot" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatnlt0 $p |- ( ( K e. CLat /\ X e. B ) -> -. X .< .0. ) $=
+      ( ccla wcel wa wbr wceq wne nonconne wb simpl simpr clat0cl pltval anbi1d
+      syl syl3anc clatle0 bitrd mtbiri ) CKLZEALZMZEFBNZEFOZEFPZMZEFQUKULEFDNZU
+      NMZUOUKUIUJFALZULUQRUIUJSZUIUJTUKUIURUSACFGJUAUDKAABCDEFHIUBUEUKUPUMUNACD
+      EFGHJUFUCUGUH $.
+  $}
+
+  ${
+    clatn1lt.b $e |- B = ( Base ` K ) $.
+    clatn1lt.l $e |- .<_ = ( le ` K ) $.
+    clatn1lt.s $e |- .< = ( lt ` K ) $.
+    clatn1lt.t $e |- .1. = ( 1. ` K ) $.
+    $( The greatest element of a complete lattice is not strictly less than
+       any element.  Ported from theorem "not__top__lt" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatn1lt $p |- ( ( K e. CLat /\ X e. B ) -> -. .1. .< X ) $=
+      ( ccla wcel wa wbr wceq wne nonconne wb simpl clat1cl syl syl3anc clat1le
+      simpr pltval eqcom bitrdi anbi1d bitrd mtbiri ) DKLZFALZMZCFBNZCFOZCFPZMZ
+      CFQUMUNCFENZUPMZUQUMUKCALZULUNUSRUKULSZUMUKUTVAACDGJTUAUKULUDKAABDECFHIUE
+      UBUMURUOUPUMURFCOUOACDEFGHJUCFCUFUGUHUIUJ $.
+  $}
+
+  ${
+    clateq0orlt.b $e |- B = ( Base ` K ) $.
+    clateq0orlt.l $e |- .<_ = ( le ` K ) $.
+    clateq0orlt.s $e |- .< = ( lt ` K ) $.
+    clateq0orlt.z $e |- .0. = ( 0. ` K ) $.
+    $( An element of a complete lattice is either the least element or
+       strictly greater than it.  Ported from theorem "eq__bot__or__bot__lt" in
+       Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clateq0orlt $p |- ( ( K e. CLat /\ X e. B ) -> ( X = .0. \/ .0. .< X )
+        ) $=
+      ( ccla wcel wa wceq wbr wo clat0le cpo wb syl simpl clatpos clat0cl simpr
+      pleval2 syl3anc mpbid orcomd eqcom orbi1i sylib ) CKLZEALZMZFENZFEBOZPEFN
+      ZUPPUNUPUOUNFEDOZUPUOPZACDEFGHJQUNCRLZFALZUMURUSSUNULUTULUMUAZCUBTUNULVAV
+      BACFGJUCTULUMUDABCDFEGHIUEUFUGUHUOUQUPFEUIUJUK $.
+  $}
+
+  ${
+    clateq1orlt.b $e |- B = ( Base ` K ) $.
+    clateq1orlt.l $e |- .<_ = ( le ` K ) $.
+    clateq1orlt.s $e |- .< = ( lt ` K ) $.
+    clateq1orlt.t $e |- .1. = ( 1. ` K ) $.
+    $( An element of a complete lattice is either the greatest element or
+       strictly less than it.  Ported from theorem "eq__top__or__lt__top" in
+       Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clateq1orlt $p |- ( ( K e. CLat /\ X e. B ) -> ( X = .1. \/ X .< .1. )
+        ) $=
+      ( ccla wcel wa wbr wceq wo clatle1 cpo wb syl simpl clatpos simpr clat1cl
+      pleval2 syl3anc mpbid orcomd ) DKLZFALZMZFCBNZFCOZUKFCENZULUMPZACDEFGHJQU
+      KDRLZUJCALZUNUOSUKUIUPUIUJUAZDUBTUIUJUCUKUIUQURACDGJUDTABDEFCGHIUEUFUGUH
+      $.
+  $}
+
+  ${
+    clat0ltlt.b $e |- B = ( Base ` K ) $.
+    clat0ltlt.l $e |- .<_ = ( le ` K ) $.
+    clat0ltlt.s $e |- .< = ( lt ` K ) $.
+    clat0ltlt.z $e |- .0. = ( 0. ` K ) $.
+    $( An element of a complete lattice that is strictly greater than some
+       element is strictly greater than the least element.  Ported from theorem
+       "bot__lt__of__lt" in Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    clat0ltlt $p |- ( ( K e. CLat /\ X e. B /\ Y e. B ) -> ( X .< Y -> .0.
+        .< Y ) ) $=
+      ( ccla wcel w3a wbr simp1 simp2 clat0le syl2anc syl wa wi clatpos clat0cl
+      cpo simp3 plelttr syl13anc mpand ) CLMZEAMZFAMZNZGEDOZEFBOZGFBOZUMUJUKUNU
+      JUKULPZUJUKULQZACDEGHIKRSUMCUEMZGAMZUKULUNUOUAUPUBUMUJUSUQCUCTUMUJUTUQACG
+      HKUDTURUJUKULUFABCDGEFHIJUGUHUI $.
+  $}
+
+  ${
+    clatltlt1.b $e |- B = ( Base ` K ) $.
+    clatltlt1.l $e |- .<_ = ( le ` K ) $.
+    clatltlt1.s $e |- .< = ( lt ` K ) $.
+    clatltlt1.t $e |- .1. = ( 1. ` K ) $.
+    $( An element of a complete lattice that is strictly less than some
+       element is strictly less than the greatest element.  Ported from theorem
+       "lt__top__of__lt" in Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    clatltlt1 $p |- ( ( K e. CLat /\ X e. B /\ Y e. B ) -> ( X .< Y -> X .<
+        .1. ) ) $=
+      ( ccla wcel w3a wbr simp1 simp3 clatle1 syl2anc syl wa wi clatpos clat1cl
+      cpo simp2 pltletr syl13anc mpan2d ) DLMZFAMZGAMZNZFGBOZGCEOZFCBOZUMUJULUO
+      UJUKULPZUJUKULQZACDEGHIKRSUMDUEMZUKULCAMZUNUOUAUPUBUMUJUSUQDUCTUJUKULUFUR
+      UMUJUTUQACDHKUDTABDEFGCHIJUGUHUI $.
+  $}
+
+  ${
+    clatltne0.b $e |- B = ( Base ` K ) $.
+    clatltne0.l $e |- .<_ = ( le ` K ) $.
+    clatltne0.s $e |- .< = ( lt ` K ) $.
+    clatltne0.z $e |- .0. = ( 0. ` K ) $.
+    $( An element of a complete lattice that is strictly greater than some
+       element is not the least element.  Ported from theorem "ne__bot__of__gt"
+       in Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clatltne0 $p |- ( ( K e. CLat /\ X e. B /\ Y e. B ) -> ( X .< Y -> Y
+        =/= .0. ) ) $=
+      ( ccla wcel w3a wbr wne clat0ltlt wb simp1 simp3 clat0lt syl2anc sylibd )
+      CLMZEAMZFAMZNZEFBOGFBOZFGPZABCDEFGHIJKQUGUDUFUHUIRUDUEUFSUDUEUFTABCDFGHIJ
+      KUAUBUC $.
+  $}
+
+  ${
+    clatltne1.b $e |- B = ( Base ` K ) $.
+    clatltne1.l $e |- .<_ = ( le ` K ) $.
+    clatltne1.s $e |- .< = ( lt ` K ) $.
+    clatltne1.t $e |- .1. = ( 1. ` K ) $.
+    $( An element of a complete lattice that is strictly less than some
+       element is not the greatest element.  Ported from theorem
+       "ne__top__of__lt" in Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    clatltne1 $p |- ( ( K e. CLat /\ X e. B /\ Y e. B ) -> ( X .< Y -> X
+        =/= .1. ) ) $=
+      ( ccla wcel w3a wbr wne clatltlt1 wb simp1 simp2 clatlt1 syl2anc sylibd )
+      DLMZFAMZGAMZNZFGBOFCBOZFCPZABCDEFGHIJKQUGUDUEUHUIRUDUEUFSUDUEUFTABCDEFHIJ
+      KUAUBUC $.
+  $}
+
+  ${
+    clatnlt1b.b $e |- B = ( Base ` K ) $.
+    clatnlt1b.l $e |- .<_ = ( le ` K ) $.
+    clatnlt1b.s $e |- .< = ( lt ` K ) $.
+    clatnlt1b.t $e |- .1. = ( 1. ` K ) $.
+    $( An element of a complete lattice is not strictly less than the
+       greatest element iff it is the greatest element.  Ported from theorem
+       "not__lt__top__iff" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatnlt1b $p |- ( ( K e. CLat /\ X e. B ) -> ( -. X .< .1. <-> X = .1.
+        ) ) $=
+      ( ccla wcel wa wbr wn wne wceq clatlt1 notbid nne bitrdi ) DKLFALMZFCBNZO
+      FCPZOFCQUBUCUDABCDEFGHIJRSFCTUA $.
+  $}
+
+  ${
+    clatn0ltb.b $e |- B = ( Base ` K ) $.
+    clatn0ltb.l $e |- .<_ = ( le ` K ) $.
+    clatn0ltb.s $e |- .< = ( lt ` K ) $.
+    clatn0ltb.z $e |- .0. = ( 0. ` K ) $.
+    $( The least element of a complete lattice is not strictly less than an
+       element iff the element is the least element.  Ported from theorem
+       "not__bot__lt__iff" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatn0ltb $p |- ( ( K e. CLat /\ X e. B ) -> ( -. .0. .< X <-> X = .0.
+        ) ) $=
+      ( ccla wcel wa wbr wn wne wceq clat0lt notbid nne bitrdi ) CKLEALMZFEBNZO
+      EFPZOEFQUBUCUDABCDEFGHIJRSEFTUA $.
+  $}
+
+  ${
+    clatlt1nle.b $e |- B = ( Base ` K ) $.
+    clatlt1nle.l $e |- .<_ = ( le ` K ) $.
+    clatlt1nle.s $e |- .< = ( lt ` K ) $.
+    clatlt1nle.t $e |- .1. = ( 1. ` K ) $.
+    $( An element of a complete lattice is strictly less than the greatest
+       element iff the greatest element is not less than or equal to it.
+       Ported from theorem "lt__top__iff__not__top__le" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatlt1nle $p |- ( ( K e. CLat /\ X e. B ) -> ( X .< .1. <-> -. .1. .<_
+        X ) ) $=
+      ( ccla wcel wa wbr wceq wn wne clatlt1 df-ne bitrdi clat1le notbid bitr4d
+      ) DKLFALMZFCBNZFCOZPZCFENZPUDUEFCQUGABCDEFGHIJRFCSTUDUHUFACDEFGHJUAUBUC
+      $.
+  $}
+
+  ${
+    clat0ltnle.b $e |- B = ( Base ` K ) $.
+    clat0ltnle.l $e |- .<_ = ( le ` K ) $.
+    clat0ltnle.s $e |- .< = ( lt ` K ) $.
+    clat0ltnle.z $e |- .0. = ( 0. ` K ) $.
+    $( The least element of a complete lattice is strictly less than an
+       element iff the element is not less than or equal to the least element.
+       Ported from theorem "bot__lt__iff__not__le__bot" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clat0ltnle $p |- ( ( K e. CLat /\ X e. B ) -> ( .0. .< X <-> -. X .<_
+        .0. ) ) $=
+      ( ccla wcel wa wbr wceq wn wne clat0lt df-ne bitrdi clatle0 notbid bitr4d
+      ) CKLEALMZFEBNZEFOZPZEFDNZPUDUEEFQUGABCDEFGHIJREFSTUDUHUFACDEFGHJUAUBUC
+      $.
+  $}
+
+  ${
+    posltgeltd.b $e |- B = ( Base ` K ) $.
+    posltgeltd.l $e |- .<_ = ( le ` K ) $.
+    posltgeltd.s $e |- .< = ( lt ` K ) $.
+    posltgeltd.1 $e |- ( ph -> K e. Poset ) $.
+    posltgeltd.2 $e |- ( ph -> X e. B ) $.
+    posltgeltd.3 $e |- ( ph -> Y e. B ) $.
+    posltgeltd.4 $e |- ( ph -> Z e. B ) $.
+    posltgeltd.5 $e |- ( ph -> X .< Y ) $.
+    $( An element of a poset that is less than or equal to the lesser side
+       of a strict ordering is strictly less than the greater side (deduction
+       form).  Ported from theorem "ge__imp__gt__of__lt" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    posltgeltd $p |- ( ph -> ( Z .<_ X -> Z .< Y ) ) $=
+      ( wbr cpo wcel wa wi plelttr syl13anc mpan2d ) AHFEQZFGCQZHGCQZPADRSHBSFB
+      SGBSUEUFTUGUALOMNBCDEHFGIJKUBUCUD $.
+  $}
+
+  ${
+    posltbile.b $e |- B = ( Base ` K ) $.
+    posltbile.l $e |- .<_ = ( le ` K ) $.
+    posltbile.s $e |- .< = ( lt ` K ) $.
+    $( Two elements of a poset are strictly ordered both ways or neither way
+       iff they are ordered both ways or neither way.  Ported from theorem
+       "lt__iff__gt__iff__le__iff__ge" in Lean's Mathlib
+       (Mathlib.Order.Defs.PartialOrder).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    posltbile $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( ( X .< Y <->
+        Y .< X ) <-> ( X .<_ Y <-> Y .<_ X ) ) ) $=
+      ( wcel wbr wb wn wa pltval3 wi wo annim bitr4i bitri cpo w3a 3com23 notbi
+      bibi12d bibi12i dfbi3 pm5.13 oran mpbi biorfi orcom dfbi2 bitrdi ) CUAJZE
+      AJZFAJZUBZEFBKZFEBKZLEFDKZFEDKZMNZVBVAMNZLZVAVBLZURUSVCUTVDABCDEFGHIOUOUQ
+      UPUTVDLABCDFEGHIOUCUEVEVAVBPZVBVAPZNZVFVEVIVGMZVHMZNZQZVIVEVGVHLZVMVEVJVK
+      LVNVCVJVDVKVAVBRVBVARUFVGVHUDSVGVHUGTVIVLVIQVMVLVIVGVHQVLMVAVBUHVGVHUIUJU
+      KVLVIULTSVAVBUMSUN $.
+  $}
+
+  ${
+    posltbile2.b $e |- B = ( Base ` K ) $.
+    posltbile2.l $e |- .<_ = ( le ` K ) $.
+    posltbile2.s $e |- .< = ( lt ` K ) $.
+    $( In a poset, the strict order agrees with the order from one element
+       to another iff it agrees with the order in the other direction.  Ported
+       from theorem "lt__iff__le__iff__gt__iff__ge" in Lean's Mathlib
+       (Mathlib.Order.Defs.PartialOrder).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    posltbile2 $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( ( X .< Y <->
+        X .<_ Y ) <-> ( Y .< X <-> Y .<_ X ) ) ) $=
+      ( wcel wbr wb wn wa pltval3 bibi1d wi bicom pm4.71 bitr4i cpo w3a 3bitr4i
+      con2b bitrdi 3com23 bitr4d ) CUAJZEAJZFAJZUBZEFBKZEFDKZLZFEDKZUMMZNZUOLZF
+      EBKZUOLUKUNUMUOMZNZUMLZURUKULVAUMABCDEFGHIOPUMUTQZUOUPQZVBURUMUOUDVBUMVAL
+      VCVAUMRUMUTSTURUOUQLVDUQUORUOUPSTUCUEUKUSUQUOUHUJUIUSUQLABCDFEGHIOUFPUG
+      $.
+  $}
+
+  ${
+    posltbile3.b $e |- B = ( Base ` K ) $.
+    posltbile3.l $e |- .<_ = ( le ` K ) $.
+    posltbile3.s $e |- .< = ( lt ` K ) $.
+    $( In a poset, the strict order from one element to another agrees with
+       the reverse order iff the same holds with the elements swapped.  Ported
+       from theorem "lt__iff__ge__iff__gt__iff__le" in Lean's Mathlib
+       (Mathlib.Order.Defs.PartialOrder).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    posltbile3 $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( ( X .< Y <->
+        Y .<_ X ) <-> ( Y .< X <-> X .<_ Y ) ) ) $=
+      ( wcel wbr wb wn wa pltval3 bibi1d wo bicom wi df-or cpo w3a orcom notbii
+      pm4.71r nbbn 3bitri con2bii bitri 3bitr4i bitrdi 3com23 bitr4d ) CUAJZEAJ
+      ZFAJZUBZEFBKZFEDKZLZUSEFDKZMZNZVALZFEBKZVALUQUTVAUSMZNZUSLZVDUQURVGUSABCD
+      EFGHIOPUSVAQZMZVAUSQZMZVHVDVIVKUSVAUCUDVHUSVGLZVJVGUSRVIVMVIVFVASVFVGLVMM
+      USVATVFVAUEUSVGUFUGUHUIVDVAVCLZVLVCVARVKVNVKVBUSSVBVCLVNMVAUSTVBUSUEVAVCU
+      FUGUHUIUJUKUQVEVCVAUNUPUOVEVCLABCDFEGHIOULPUM $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

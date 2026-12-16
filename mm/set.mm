@@ -294922,6 +294922,48 @@ $)
   $}
 
   ${
+    subrgzrhcl.l $e |- L = ( ZRHom ` R ) $.
+    $( A subring contains the image of every integer in the ring.  Ported
+       from theorem "intCast__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subrgzrhcl $p |- ( ( A e. ( SubRing ` R ) /\ N e. ZZ ) -> ( L ` N ) e.
+        A ) $=
+      ( csubrg cfv wcel cz wa cur cmg co crg wceq simpl subrgrcl syl simpr eqid
+      zrhmulg syl2anc csubg subrgsubg subrg1cl subgmulgcl syl3anc eqeltrd ) ABF
+      GHZDIHZJZDCGZDBKGZBLGZMZAUKBNHZUJULUOOUKUIUPUIUJPZABQRUIUJSZBUNUMCDEUNTZU
+      MTZUAUBUKABUCGHZUJUMAHZUOAHUKUIVAUQABUDRURUKUIVBUQABUMUTUERAUNBDUMUSUFUGU
+      H $.
+  $}
+
+  ${
+    $d n x $.
+    $d n L $.
+    $d x L $.
+    $d n R $.
+    $d x R $.
+    subrgintzrh.l $e |- L = ( ZRHom ` R ) $.
+    $( The smallest subring of a ring, the intersection of all its subrings,
+       is the image of the integers.  Ported from theorem "Subring.coe__bot" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Subring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    subrgintzrh $p |- ( R e. Ring -> |^| ( SubRing ` R ) = ran L ) $=
+      ( vx vn crg wcel csubrg cfv cint crn wss czring crh co syl wral ralrimiva
+      cv cz zrhrhm rnrhmsubrg intss1 wa wfn cbs wf zringbas eqid ffn subrgzrhcl
+      rhmf adantr adantll fnfvrnss syl2anc ssint sylibr eqssd ) AFGZAHIZJZBKZUT
+      VCVAGZVBVCLUTBMANOGZVDABCUAZBMAUBPVCVAUCPUTVCDSZLZDVAQVCVBLUTVHDVAUTVGVAG
+      ZUDZBTUEZESZBIVGGZETQVHUTVKVIUTTAUFIZBUGZVKUTVEVOVFTVNMABUHVNUIULPTVNBUJP
+      UMVJVMETVIVLTGVMUTVGABVLCUKUNRETVGBUOUPRDVCVAUQURUS $.
+  $}
+
+  ${
     $d x y B $.  $d x y K $.  $d x y L $.  $d x y ph $.
     zrhpropd.1 $e |- ( ph -> B = ( Base ` K ) ) $.
     zrhpropd.2 $e |- ( ph -> B = ( Base ` L ) ) $.

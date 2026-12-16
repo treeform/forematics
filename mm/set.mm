@@ -177227,6 +177227,455 @@ $)
   $}
 
   ${
+    minnegd.a $e |- ( ph -> A e. RR ) $.
+    minnegd.b $e |- ( ph -> B e. RR ) $.
+    $( The minimum of the negatives of two reals is the negative of their
+       maximum.  Compare ~ maxnegd .  Ported from theorem "min__neg__neg" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Group.MinMax).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    minnegd $p |- ( ph -> if ( -u A <_ -u B , -u A , -u B ) = -u if ( A <_
+        B , B , A ) ) $=
+      ( cneg cle wbr wa cxr wcel cr adantr rexrd simpr mpbird negeqd eqcomd clt
+      renegcld cif lenegd xrmaxeq syl3anc wn ltnled ltnegd ltled iftrued ifeqda
+      wceq ) ABFZCFZGHZULUMBCGHZCBUAZFZAUNIZUQULURUPBURBJKCJKCBGHZUPBUKURBABLKZ
+      UNDMZNURCACLKZUNEMZNURUSUNAUNOURCBVCVAUBPBCUCUDQRAUNUEZIZUQUMVEUPCVEUOCBV
+      EBCAUTVDDMZAVBVDEMZVEBCSHUMULSHZVEVHVDAVDOVEUMULVECVGTVEBVFTUFPVEBCVFVGUG
+      PUHUIQRUJ $.
+  $}
+
+  ${
+    maxsub1d.a $e |- ( ph -> A e. RR ) $.
+    maxsub1d.b $e |- ( ph -> B e. RR ) $.
+    maxsub1d.c $e |- ( ph -> C e. RR ) $.
+    $( Subtracting the same real from two reals subtracts it from their
+       maximum.  Compare ~ maxadd1d .  Ported from theorem
+       "max__sub__sub__right" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.MinMax).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    maxsub1d $p |- ( ph -> if ( ( A - C ) <_ ( B - C ) , ( B - C ) , ( A -
+        C ) ) = ( if ( A <_ B , B , A ) - C ) ) $=
+      ( cle wbr cif cmin co wceq ovif a1i lesub1d ifbid eqtr2d ) ABCHIZCBJDKLZS
+      CDKLZBDKLZJZUBUAHIZUAUBJTUCMASCBDKNOASUDUAUBABCDEFGPQR $.
+  $}
+
+  ${
+    minsub1d.a $e |- ( ph -> A e. RR ) $.
+    minsub1d.b $e |- ( ph -> B e. RR ) $.
+    minsub1d.c $e |- ( ph -> C e. RR ) $.
+    $( Subtracting the same real from two reals subtracts it from their
+       minimum.  Compare ~ minadd1d .  Ported from theorem
+       "min__sub__sub__right" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.MinMax).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minsub1d $p |- ( ph -> if ( ( A - C ) <_ ( B - C ) , ( A - C ) , ( B -
+        C ) ) = ( if ( A <_ B , A , B ) - C ) ) $=
+      ( cle wbr cif cmin co wceq ovif a1i lesub1d ifbid eqtr2d ) ABCHIZBCJDKLZS
+      BDKLZCDKLZJZUAUBHIZUAUBJTUCMASBCDKNOASUDUAUBABCDEFGPQR $.
+  $}
+
+  ${
+    minmul1d.a $e |- ( ph -> A e. RR ) $.
+    minmul1d.b $e |- ( ph -> B e. RR ) $.
+    minmul1d.c $e |- ( ph -> C e. RR ) $.
+    minmul1d.p $e |- ( ph -> 0 <_ C ) $.
+    $( Multiplying the minimum of two reals by a nonnegative real gives the
+       minimum of the products.  Compare ~ maxmul1d .  Ported from theorem
+       "min__mul__of__nonneg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    minmul1d $p |- ( ph -> ( if ( A <_ B , A , B ) x. C ) = if ( ( A x. C )
+        <_ ( B x. C ) , ( A x. C ) , ( B x. C ) ) ) $=
+      ( cle wbr cif cmul co wceq wa cr wcel adantr simpr lemul1ad a1i eqcomd wn
+      cc0 iftrued cxr remulcld rexrd ltnled mpbird ltled xrmineq syl3anc ifeqda
+      ovif clt eqtrd ) ABCIJZBCKDLMZURBDLMZCDLMZKZUTVAIJZUTVAKZUSVBNAURBCDLUOUA
+      AURUTVAVDAUROZVDUTVEVCUTVAVEBCDABPQZURERACPQZURFRADPQZURGRAUDDIJZURHRAURS
+      TUEUBAURUCZOZVDVAVKUTUFQVAUFQVAUTIJVDVANVKUTVKBDAVFVJERZAVHVJGRZUGUHVKVAV
+      KCDAVGVJFRZVMUGUHVKCBDVNVLVMAVIVJHRVKCBVNVLVKCBUPJVJAVJSVKCBVNVLUIUJUKTUT
+      VAULUMUBUNUQ $.
+  $}
+
+  ${
+    maxdiv1d.a $e |- ( ph -> A e. RR ) $.
+    maxdiv1d.b $e |- ( ph -> B e. RR ) $.
+    maxdiv1d.c $e |- ( ph -> C e. RR ) $.
+    maxdiv1d.p $e |- ( ph -> 0 < C ) $.
+    $( Dividing two reals by the same positive real divides their maximum.
+       Mathlib allows ` C = 0 ` , which needs its convention for division by
+       zero.  Compare ~ maxmul1d .  Ported from theorem "max__div__div__right"
+       in Lean's Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    maxdiv1d $p |- ( ph -> if ( ( A / C ) <_ ( B / C ) , ( B / C ) , ( A /
+        C ) ) = ( if ( A <_ B , B , A ) / C ) ) $=
+      ( cle wbr cif cdiv co wceq ovif a1i elrpd lediv1d ifbid eqtr2d ) ABCIJZCB
+      KDLMZUACDLMZBDLMZKZUDUCIJZUCUDKUBUENAUACBDLOPAUAUFUCUDABCDEFADGHQRST $.
+  $}
+
+  ${
+    mindiv1d.a $e |- ( ph -> A e. RR ) $.
+    mindiv1d.b $e |- ( ph -> B e. RR ) $.
+    mindiv1d.c $e |- ( ph -> C e. RR ) $.
+    mindiv1d.p $e |- ( ph -> 0 < C ) $.
+    $( Dividing two reals by the same positive real divides their minimum.
+       Mathlib allows ` C = 0 ` , which needs its convention for division by
+       zero.  Compare ~ maxdiv1d .  Ported from theorem "min__div__div__right"
+       in Lean's Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mindiv1d $p |- ( ph -> if ( ( A / C ) <_ ( B / C ) , ( A / C ) , ( B /
+        C ) ) = ( if ( A <_ B , A , B ) / C ) ) $=
+      ( cle wbr cif cdiv co wceq ovif a1i elrpd lediv1d ifbid eqtr2d ) ABCIJZBC
+      KDLMZUABDLMZCDLMZKZUCUDIJZUCUDKUBUENAUABCDLOPAUAUFUCUDABCDEFADGHQRST $.
+  $}
+
+  ${
+    sqabslt1d.a $e |- ( ph -> A e. RR ) $.
+    $( The square of a real is less than one exactly when its absolute value
+       is less than one.  Compare ~ sqabsle1d .  Ported from theorem
+       "sq__lt__one__iff__abs__lt__one" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqabslt1d $p |- ( ph -> ( ( A ^ 2 ) < 1 <-> ( abs ` A ) < 1 ) ) $=
+      ( c2 cexp clt wbr cabs cfv 1red sqabsltd wceq sq1 a1i breq2d abs1 3bitr3d
+      co c1 ) ABDERZSDERZFGBHIZSHIZFGTSFGUBSFGABSCAJKAUASTFUASLAMNOAUCSUBFUCSLA
+      PNOQ $.
+  $}
+
+  ${
+    sqabsge1d.a $e |- ( ph -> A e. RR ) $.
+    $( The square of a real is at least one exactly when its absolute value
+       is at least one.  Compare ~ sqabsle1d .  Ported from theorem
+       "one__le__sq__iff__one__le__abs" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqabsge1d $p |- ( ph -> ( 1 <_ ( A ^ 2 ) <-> 1 <_ ( abs ` A ) ) ) $=
+      ( c1 cexp cle wbr cabs cfv 1red sqabsled wceq sq1 a1i breq1d abs1 3bitr3d
+      c2 co ) ADRESZBRESZFGDHIZBHIZFGDUAFGDUCFGADBAJCKATDUAFTDLAMNOAUBDUCFUBDLA
+      PNOQ $.
+  $}
+
+  ${
+    sqabsgt1d.a $e |- ( ph -> A e. RR ) $.
+    $( The square of a real is greater than one exactly when its absolute
+       value is greater than one.  Compare ~ sqabslt1d .  Ported from theorem
+       "one__lt__sq__iff__one__lt__abs" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqabsgt1d $p |- ( ph -> ( 1 < ( A ^ 2 ) <-> 1 < ( abs ` A ) ) ) $=
+      ( c1 cexp clt wbr cabs cfv 1red sqabsltd wceq sq1 a1i breq1d abs1 3bitr3d
+      c2 co ) ADRESZBRESZFGDHIZBHIZFGDUAFGDUCFGADBAJCKATDUAFTDLAMNOAUBDUCFUBDLA
+      PNOQ $.
+  $}
+
+  ${
+    absmax2difled.a $e |- ( ph -> A e. RR ) $.
+    absmax2difled.b $e |- ( ph -> B e. RR ) $.
+    absmax2difled.c $e |- ( ph -> C e. RR ) $.
+    absmax2difled.d $e |- ( ph -> D e. RR ) $.
+    $( The distance between two maxima is at most the larger of the
+       distances between their arguments.  Compare ~ absmaxdifled .  Ported
+       from theorem "abs__max__sub__max__le__max" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.MinMax).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absmax2difled $p |- ( ph -> ( abs ` ( if ( A <_ B , B , A ) - if ( C <_
+        D , D , C ) ) ) <_ if ( ( abs ` ( A - C ) ) <_ ( abs ` ( B - D ) ) , (
+        abs ` ( B - D ) ) , ( abs ` ( A - C ) ) ) ) $=
+      ( cle wbr cmin co caddc cr recnd readdcld mpbid wcel letrd cif cfv abscld
+      cabs ifcld leabsd abssubd breqtrd lesubadd2d max1 syl2anc leadd2d leadd1d
+      resubcld max2 wa wb maxle syl3anc mpbir2and lesubaddd mpbird absdifled )
+      ABCJKZCBUAZDEJKZEDUAZLMUDUBBDLMZUDUBZCELMZUDUBZJKZVKVIUAZJKVGVMLMVEJKZVEV
+      GVMNMZJKZAVNVGVEVMNMZJKZAVRDVQJKZEVQJKZADBVMNMZVQHABVMFAVLVKVIOAVJAVJACEG
+      IUNZPUCZAVHAVHABDFHUNZPUCZUEZQZAVEVMAVDCBOGFUEZWFQZADBVINMZWAHABVIFWEQWGA
+      DBLMZVIJKDWJJKAWKWKUDUBVIJAWKADBHFUNUFADBADHPABFPUGUHADBVIHFWEUIRAVIVMJKZ
+      WJWAJKAVIOSZVKOSZWLWEWCVIVKUJUKZAVIVMBWEWFFULRTABVEJKZWAVQJKABOSZCOSZWPFG
+      BCUJUKABVEVMFWHWFUMRTAECVMNMZVQIACVMGWFQZWIAECVKNMZWSIACVKGWCQWTAECLMZVKJ
+      KEXAJKAXBXBUDUBVKJAXBAECIGUNUFAECAEIPACGPUGUHAECVKIGWCUIRAVKVMJKZXAWSJKAW
+      MWNXCWEWCVIVKUOUKZAVKVMCWCWFGULRTACVEJKZWSVQJKAWQWRXEFGBCUOUKACVEVMGWHWFU
+      MRTADOSZEOSZVQOSVRVSVTUPUQHIWIDEVQURUSUTAVGVMVEAVFEDOIHUEZWFWHVAVBAVPBVOJ
+      KZCVOJKZABDVMNMZVOFADVMHWFQZAVGVMXHWFQZABDVINMZXKFADVIHWEQXLAVHVIJKBXNJKA
+      VHWDUFABDVIFHWEUIRAWLXNXKJKWOAVIVMDWEWFHULRTADVGJKZXKVOJKAXFXGXOHIDEUJUKA
+      DVGVMHXHWFUMRTACEVMNMZVOGAEVMIWFQZXMACEVKNMZXPGAEVKIWCQXQAVJVKJKCXRJKAVJW
+      BUFACEVKGIWCUIRAXCXRXPJKXDAVKVMEWCWFIULRTAEVGJKZXPVOJKAXFXGXSHIDEUOUKAEVG
+      VMIXHWFUMRTAWQWRVOOSVPXIXJUPUQFGXMBCVOURUSUTAVEVGVMWHXHWFVCUT $.
+  $}
+
+  ${
+    absmin2difled.a $e |- ( ph -> A e. RR ) $.
+    absmin2difled.b $e |- ( ph -> B e. RR ) $.
+    absmin2difled.c $e |- ( ph -> C e. RR ) $.
+    absmin2difled.d $e |- ( ph -> D e. RR ) $.
+    $( The distance between two minima is at most the larger of the
+       distances between their arguments.  Compare ~ absmax2difled .  Ported
+       from theorem "abs__min__sub__min__le__max" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.MinMax).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absmin2difled $p |- ( ph -> ( abs ` ( if ( A <_ B , A , B ) - if ( C <_
+        D , C , D ) ) ) <_ if ( ( abs ` ( A - C ) ) <_ ( abs ` ( B - D ) ) , (
+        abs ` ( B - D ) ) , ( abs ` ( A - C ) ) ) ) $=
+      ( cle wbr cmin co caddc cr resubcld readdcld wcel mpbid letrd ifcld recnd
+      cif cabs cfv abscld min1 syl2anc leabsd abssubd lesubadd2d max1 lesubaddd
+      breqtrd leadd2d mpbird min2 max2 wa wb lemin syl3anc mpbir2and absdifled
+      ) ABCJKZBCUCZDEJKZDEUCZLMUDUEBDLMZUDUEZCELMZUDUEZJKZVLVJUCZJKVHVNLMZVFJKZ
+      VFVHVNNMJKZAVPVOBJKZVOCJKZAVRVHBVNNMZJKAVHDVTAVGDEOHIUAZHABVNFAVMVLVJOAVK
+      AVKACEGIPZUBUFZAVIAVIABDFHPZUBUFZUAZQZADORZEORZVHDJKHIDEUGUHADBVJNMZVTHAB
+      VJFWEQWGADBLMZVJJKDWJJKAWKWKUDUEVJJAWKADBHFPUIADBADHUBABFUBUJUNADBVJHFWEU
+      KSAVJVNJKZWJVTJKAVJORZVLORZWLWEWCVJVLULUHZAVJVNBWEWFFUOSTTAVHVNBWAWFFUMUP
+      AVSVHCVNNMZJKAVHEWPWAIACVNGWFQZAWHWIVHEJKHIDEUQUHAECVLNMZWPIACVLGWCQWQAEC
+      LMZVLJKEWRJKAWSWSUDUEVLJAWSAECIGPUIAECAEIUBACGUBUJUNAECVLIGWCUKSAVLVNJKZW
+      RWPJKAWMWNWTWEWCVJVLURUHZAVLVNCWCWFGUOSTTAVHVNCWAWFGUMUPAVOORBORZCORZVPVR
+      VSUSUTAVHVNWAWFPFGVOBCVAVBVCAVFVNLMZVHJKZVQAXEXDDJKZXDEJKZAXFVFDVNNMZJKAV
+      FBXHAVEBCOFGUAZFADVNHWFQZAXBXCVFBJKFGBCUGUHABDVJNMZXHFADVJHWEQXJAVIVJJKBX
+      KJKAVIWDUIABDVJFHWEUKSAWLXKXHJKWOAVJVNDWEWFHUOSTTAVFVNDXIWFHUMUPAXGVFEVNN
+      MZJKAVFCXLXIGAEVNIWFQZAXBXCVFCJKFGBCUQUHACEVLNMZXLGAEVLIWCQXMAVKVLJKCXNJK
+      AVKWBUIACEVLGIWCUKSAWTXNXLJKXAAVLVNEWCWFIUOSTTAVFVNEXIWFIUMUPAXDORWHWIXEX
+      FXGUSUTAVFVNXIWFPHIXDDEVAVBVCAVFVNVHXIWFWAUMSAVFVHVNXIWAWFVDVC $.
+  $}
+
+  ${
+    maxcomd.a $e |- ( ph -> A e. RR ) $.
+    maxcomd.b $e |- ( ph -> B e. RR ) $.
+    $( The maximum of two reals is commutative.  Ported from theorem
+       "max__comm" in Lean's Mathlib (Mathlib.Order.Defs.LinearOrder).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    maxcomd $p |- ( ph -> if ( A <_ B , B , A ) = if ( B <_ A , A , B ) )
+        $=
+      ( cle wbr cif wa cxr wcel cr adantr rexrd simpr xrmaxeq syl3anc eqcomd wn
+      wceq clt ltnled mpbird ltled iftrued ifeqda ) ABCFGZCBCBFGZBCHZAUGIZUICUJ
+      CJKBJKUGUICTUJCACLKZUGEMNUJBABLKZUGDMNAUGOCBPQRAUGSZIZUIBUNUHBCUNCBAUKUME
+      MZAULUMDMZUNCBUAGUMAUMOUNCBUOUPUBUCUDUERUF $.
+  $}
+
+  ${
+    mincomd.a $e |- ( ph -> A e. RR ) $.
+    mincomd.b $e |- ( ph -> B e. RR ) $.
+    $( The minimum of two reals is commutative.  Ported from theorem
+       "min__comm" in Lean's Mathlib (Mathlib.Order.Defs.LinearOrder).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mincomd $p |- ( ph -> if ( A <_ B , A , B ) = if ( B <_ A , B , A ) )
+        $=
+      ( cle wbr cif wa cxr wcel cr adantr rexrd simpr xrmineq syl3anc eqcomd wn
+      wceq clt ltnled mpbird ltled iftrued ifeqda ) ABCFGZBCCBFGZCBHZAUGIZUIBUJ
+      CJKBJKUGUIBTUJCACLKZUGEMNUJBABLKZUGDMNAUGOCBPQRAUGSZIZUICUNUHCBUNCBAUKUME
+      MZAULUMDMZUNCBUAGUMAUMOUNCBUOUPUBUCUDUERUF $.
+  $}
+
+  ${
+    lemaxord.a $e |- ( ph -> A e. RR ) $.
+    lemaxord.b $e |- ( ph -> B e. RR ) $.
+    lemaxord.c $e |- ( ph -> C e. RR ) $.
+    $( A real is at most the maximum of two reals exactly when it is at most
+       one of them.  Compare ~ maxle .  Ported from theorem "le__max__iff" in
+       Lean's Mathlib (Mathlib.Order.Defs.LinearOrder).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lemaxord $p |- ( ph -> ( A <_ if ( B <_ C , C , B ) <-> ( A <_ B \/ A
+        <_ C ) ) ) $=
+      ( cle wbr cif clt wn wo cr ifcld lenltd wa wcel wb maxlt syl3anc orbi12d
+      notbid ianor bitrdi bitrd bitr4d ) ABCDHIZDCJZHIZCBKIZLZDBKIZLZMZBCHIZBDH
+      IZMAUJUIBKIZLZUOABUIEAUHDCNGFOPAUSUKUMQZLUOAURUTACNRDNRBNRURUTSFGECDBTUAU
+      CUKUMUDUEUFAUPULUQUNABCEFPABDEGPUBUG $.
+  $}
+
+  ${
+    ltmaxord.a $e |- ( ph -> A e. RR ) $.
+    ltmaxord.b $e |- ( ph -> B e. RR ) $.
+    ltmaxord.c $e |- ( ph -> C e. RR ) $.
+    $( A real is less than the maximum of two reals exactly when it is less
+       than one of them.  Compare ~ maxlt .  Ported from theorem "lt__max__iff"
+       in Lean's Mathlib (Mathlib.Order.Defs.LinearOrder).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ltmaxord $p |- ( ph -> ( A < if ( B <_ C , C , B ) <-> ( A < B \/ A < C
+        ) ) ) $=
+      ( cle wbr cif clt wn wo cr ifcld ltnled wa wcel wb maxle syl3anc orbi12d
+      notbid ianor bitrdi bitrd bitr4d ) ABCDHIZDCJZKIZCBHIZLZDBHIZLZMZBCKIZBDK
+      IZMAUJUIBHIZLZUOABUIEAUHDCNGFOPAUSUKUMQZLUOAURUTACNRDNRBNRURUTSFGECDBTUAU
+      CUKUMUDUEUFAUPULUQUNABCEFPABDEGPUBUG $.
+  $}
+
+  ${
+    minleord.a $e |- ( ph -> A e. RR ) $.
+    minleord.b $e |- ( ph -> B e. RR ) $.
+    minleord.c $e |- ( ph -> C e. RR ) $.
+    $( The minimum of two reals is at most a real exactly when one of them
+       is.  Compare ~ lemin .  Ported from theorem "min__le__iff" in Lean's
+       Mathlib (Mathlib.Order.Defs.LinearOrder).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minleord $p |- ( ph -> ( if ( A <_ B , A , B ) <_ C <-> ( A <_ C \/ B
+        <_ C ) ) ) $=
+      ( cle wbr cif clt wn wo cr ifcld lenltd wa wcel wb ltmin syl3anc orbi12d
+      notbid ianor bitrdi bitrd bitr4d ) ABCHIZBCJZDHIZDBKIZLZDCKIZLZMZBDHIZCDH
+      IZMAUJDUIKIZLZUOAUIDAUHBCNEFOGPAUSUKUMQZLUOAURUTADNRBNRCNRURUTSGEFDBCTUAU
+      CUKUMUDUEUFAUPULUQUNABDEGPACDFGPUBUG $.
+  $}
+
+  ${
+    minltord.a $e |- ( ph -> A e. RR ) $.
+    minltord.b $e |- ( ph -> B e. RR ) $.
+    minltord.c $e |- ( ph -> C e. RR ) $.
+    $( The minimum of two reals is less than a real exactly when one of them
+       is.  Compare ~ ltmin .  Ported from theorem "min__lt__iff" in Lean's
+       Mathlib (Mathlib.Order.Defs.LinearOrder).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minltord $p |- ( ph -> ( if ( A <_ B , A , B ) < C <-> ( A < C \/ B < C
+        ) ) ) $=
+      ( cle wbr cif clt wn wo cr ifcld ltnled wa wcel wb lemin syl3anc orbi12d
+      notbid ianor bitrdi bitrd bitr4d ) ABCHIZBCJZDKIZDBHIZLZDCHIZLZMZBDKIZCDK
+      IZMAUJDUIHIZLZUOAUIDAUHBCNEFOGPAUSUKUMQZLUOAURUTADNRBNRCNRURUTSGEFDBCTUAU
+      CUKUMUDUEUFAUPULUQUNABDEGPACDFGPUBUG $.
+  $}
+
+  ${
+    le2maxd.a $e |- ( ph -> A e. RR ) $.
+    le2maxd.b $e |- ( ph -> B e. RR ) $.
+    le2maxd.c $e |- ( ph -> C e. RR ) $.
+    le2maxd.d $e |- ( ph -> D e. RR ) $.
+    le2maxd.h1 $e |- ( ph -> A <_ C ) $.
+    le2maxd.h2 $e |- ( ph -> B <_ D ) $.
+    $( The maximum is monotone in both arguments.  Compare ~ le2addd .
+       Ported from theorem "max__le__max" in Lean's Mathlib
+       (Mathlib.Order.MinMax).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    le2maxd $p |- ( ph -> if ( A <_ B , B , A ) <_ if ( C <_ D , D , C ) )
+        $=
+      ( cle wbr cif cr ifcld wcel max1 syl2anc letrd max2 wa wb maxle mpbir2and
+      syl3anc ) ABCLMCBNDELMZEDNZLMZBUHLMZCUHLMZABDUHFHAUGEDOIHPZJADOQZEOQZDUHL
+      MHIDERSTACEUHGIULKAUMUNEUHLMHIDEUASTABOQCOQUHOQUIUJUKUBUCFGULBCUHUDUFUE
+      $.
+  $}
+
+  ${
+    le2mind.a $e |- ( ph -> A e. RR ) $.
+    le2mind.b $e |- ( ph -> B e. RR ) $.
+    le2mind.c $e |- ( ph -> C e. RR ) $.
+    le2mind.d $e |- ( ph -> D e. RR ) $.
+    le2mind.h1 $e |- ( ph -> A <_ C ) $.
+    le2mind.h2 $e |- ( ph -> B <_ D ) $.
+    $( The minimum is monotone in both arguments.  Compare ~ le2maxd .
+       Ported from theorem "min__le__min" in Lean's Mathlib
+       (Mathlib.Order.MinMax).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    le2mind $p |- ( ph -> if ( A <_ B , A , B ) <_ if ( C <_ D , C , D ) )
+        $=
+      ( cle wbr cif cr ifcld wcel min1 syl2anc letrd min2 wa wb lemin mpbir2and
+      syl3anc ) ABCLMZBCNZDELMDENLMZUHDLMZUHELMZAUHBDAUGBCOFGPZFHABOQZCOQZUHBLM
+      FGBCRSJTAUHCEULGIAUMUNUHCLMFGBCUASKTAUHOQDOQEOQUIUJUKUBUCULHIUHDEUDUFUE
+      $.
+  $}
+
+  ${
+    absidbd.a $e |- ( ph -> A e. RR ) $.
+    $( A real equals its absolute value exactly when it is nonnegative.
+       Compare ~ absidd .  Ported from theorem "abs__eq__self" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Group.Abs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    absidbd $p |- ( ph -> ( ( abs ` A ) = A <-> 0 <_ A ) ) $=
+      ( cabs cfv wceq cc0 cle wbr wa cc wcel recnd adantr absge0d simpr breqtrd
+      ex cr absidd impbid ) ABDEZBFZGBHIZAUCUDAUCJZGUBBHUEBABKLUCABCMNOAUCPQRAU
+      DUCAUDJBABSLUDCNAUDPTRUA $.
+  $}
+
+  ${
+    absle0d.a $e |- ( ph -> A e. RR ) $.
+    $( The absolute value of a real is at most zero exactly when the real is
+       zero.  Compare ~ abs00ad .  Ported from theorem "abs__nonpos__iff" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Group.Unbundled.Abs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    absle0d $p |- ( ph -> ( ( abs ` A ) <_ 0 <-> A = 0 ) ) $=
+      ( cabs cfv cc0 cle wbr wceq wa recnd absge0d biantrud abscld 0red letri3d
+      bitr4d abs00ad bitrd ) ABDEZFGHZTFIZBFIAUAUAFTGHZJUBAUCUAABABCKZLMATFABUD
+      NAOPQABUDRS $.
+  $}
+
+  ${
+    abseqabsd.a $e |- ( ph -> A e. RR ) $.
+    abseqabsd.b $e |- ( ph -> B e. RR ) $.
+    $( Two reals have the same absolute value exactly when they are equal or
+       opposite.  Compare ~ sqabs and ~ sqeqor .  Ported from theorem
+       "abs__eq__abs" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Abs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    abseqabsd $p |- ( ph -> ( ( abs ` A ) = ( abs ` B ) <-> ( A = B \/ A =
+        -u B ) ) ) $=
+      ( c2 cexp co wceq cabs cfv cneg wo cr wcel wb sqabs syl2anc cc recnd
+      sqeqor bitr3d ) ABFGHCFGHIZBJKCJKIZBCIBCLIMZABNOCNOUCUDPDEBCQRABSOCSOUCUE
+      PABDTACETBCUARUB $.
+  $}
+
+  ${
     $d X x y $.
     $( A complex number is the square of exactly one complex number iff the
        given complex number is zero.  (Contributed by AV, 21-Jun-2023.) $)

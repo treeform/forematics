@@ -217153,6 +217153,358 @@ $)
       ZLKVOUHZUBCHVFLKNVNVBZVCAIVRVSUCVTVCVDVE $.
   $}
 
+  ${
+    epicanid.b $e |- B = ( Base ` C ) $.
+    epicanid.h $e |- H = ( Hom ` C ) $.
+    epicanid.o $e |- .x. = ( comp ` C ) $.
+    epicanid.i $e |- .1. = ( Id ` C ) $.
+    epicanid.e $e |- E = ( Epi ` C ) $.
+    epicanid.c $e |- ( ph -> C e. Cat ) $.
+    epicanid.x $e |- ( ph -> X e. B ) $.
+    epicanid.y $e |- ( ph -> Y e. B ) $.
+    epicanid.f $e |- ( ph -> F e. ( X E Y ) ) $.
+    epicanid.k $e |- ( ph -> K e. ( Y H Y ) ) $.
+    $( An epimorphism ` F ` can be cancelled from ` K o. F = F ` , which
+       forces ` K ` to be an identity.  Compare ~ epii .  Ported from theorem
+       "CategoryTheory.cancel__epi__id" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Category.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    epicanid $p |- ( ph -> ( ( K ( <. X , Y >. .x. Y ) F ) = F <-> K = (
+        .1. ` Y ) ) ) $=
+      ( cop co cfv wceq epihom sseldd catlid eqeq2d catidcl epii bitr3d ) AIGJK
+      UBKDUCZUCZKEUDZGUMUCZUEUNGUEIUOUEAUPGUNABCDEGHJKLMOQRNSAJKFUCJKHUCGABCDFH
+      JKLMNPQRSUFTUGUHUIABCDFGIHUOJKKLMNPQRSSTUAABCEHKLMOQSUJUKUL $.
+  $}
+
+  ${
+    moncanid.b $e |- B = ( Base ` C ) $.
+    moncanid.h $e |- H = ( Hom ` C ) $.
+    moncanid.o $e |- .x. = ( comp ` C ) $.
+    moncanid.i $e |- .1. = ( Id ` C ) $.
+    moncanid.m $e |- M = ( Mono ` C ) $.
+    moncanid.c $e |- ( ph -> C e. Cat ) $.
+    moncanid.x $e |- ( ph -> X e. B ) $.
+    moncanid.y $e |- ( ph -> Y e. B ) $.
+    moncanid.f $e |- ( ph -> F e. ( X M Y ) ) $.
+    moncanid.k $e |- ( ph -> K e. ( X H X ) ) $.
+    $( A monomorphism ` F ` can be cancelled from ` F o. K = F ` , which
+       forces ` K ` to be an identity.  Compare ~ moni .  Ported from theorem
+       "CategoryTheory.cancel__mono__id" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Category.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    moncanid $p |- ( ph -> ( ( F ( <. X , X >. .x. Y ) K ) = F <-> K = (
+        .1. ` X ) ) ) $=
+      ( cop co cfv wceq monhom sseldd catrid eqeq2d catidcl moni bitr3d ) AFHJJ
+      UBKDUCZUCZFJEUDZUMUCZUEUNFUEHUOUEAUPFUNABCDEFGJKLMOQRNSAJKIUCJKGUCFABCDGI
+      JKLMNPQRSUFTUGUHUIABCDFHGUOIJKJLMNPQRSRTUAABCEGJLMOQRUJUKUL $.
+  $}
+
+  ${
+    epicanass.b $e |- B = ( Base ` C ) $.
+    epicanass.h $e |- H = ( Hom ` C ) $.
+    epicanass.o $e |- .x. = ( comp ` C ) $.
+    epicanass.e $e |- E = ( Epi ` C ) $.
+    epicanass.c $e |- ( ph -> C e. Cat ) $.
+    epicanass.x $e |- ( ph -> X e. B ) $.
+    epicanass.y $e |- ( ph -> Y e. B ) $.
+    epicanass.z $e |- ( ph -> Z e. B ) $.
+    epicanass.w $e |- ( ph -> W e. B ) $.
+    epicanass.f $e |- ( ph -> F e. ( X E Y ) ) $.
+    epicanass.g $e |- ( ph -> G e. ( Y H Z ) ) $.
+    epicanass.k $e |- ( ph -> K e. ( Y H Z ) ) $.
+    epicanass.p $e |- ( ph -> P e. ( Z H W ) ) $.
+    epicanass.q $e |- ( ph -> Q e. ( Z H W ) ) $.
+    $( An epimorphism can be cancelled on the right of two composites of
+       three morphisms.  Compare ~ epii .  Ported from theorem
+       "CategoryTheory.cancel__epi__assoc__iff" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Category.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    epicanass $p |- ( ph -> ( ( P ( <. X , Z >. .x. W ) ( G ( <. X , Y >.
+        .x. Z ) F ) ) = ( Q ( <. X , Z >. .x. W ) ( K ( <. X , Y >. .x. Z ) F )
+        ) <-> ( P ( <. Y , Z >. .x. W ) G ) = ( Q ( <. Y , Z >. .x. W ) K ) ) )
+        $=
+      ( cop co wceq epihom sseldd catass eqeq12d catcocl epii bitr3d ) ADINOUJL
+      FUKZUKZHMNUJZLFUKZUKZEKUTUKZHVCUKZULDIHVBOFUKZUKMOUJLFUKZUKZEKHVGUKVHUKZU
+      LVAVEULAVDVIVFVJABCFHIJDLMNOPQRTUAUBUCAMNGUKMNJUKHABCFGJMNPQRSTUAUBUMUEUN
+      ZUFUDUHUOABCFHKJELMNOPQRTUAUBUCVKUGUDUIUOUPABCFGHVAJVEMNLPQRSTUAUBUDUEABC
+      FIDJNOLPQRTUBUCUDUFUHUQABCFKEJNOLPQRTUBUCUDUGUIUQURUS $.
+  $}
+
+  ${
+    moncanass.b $e |- B = ( Base ` C ) $.
+    moncanass.h $e |- H = ( Hom ` C ) $.
+    moncanass.o $e |- .x. = ( comp ` C ) $.
+    moncanass.m $e |- M = ( Mono ` C ) $.
+    moncanass.c $e |- ( ph -> C e. Cat ) $.
+    moncanass.x $e |- ( ph -> X e. B ) $.
+    moncanass.y $e |- ( ph -> Y e. B ) $.
+    moncanass.z $e |- ( ph -> Z e. B ) $.
+    moncanass.w $e |- ( ph -> W e. B ) $.
+    moncanass.f $e |- ( ph -> F e. ( X M Y ) ) $.
+    moncanass.g $e |- ( ph -> G e. ( Z H X ) ) $.
+    moncanass.k $e |- ( ph -> K e. ( Z H X ) ) $.
+    moncanass.p $e |- ( ph -> P e. ( W H Z ) ) $.
+    moncanass.q $e |- ( ph -> Q e. ( W H Z ) ) $.
+    $( A monomorphism can be cancelled on the left of two composites of
+       three morphisms.  Compare ~ moni .  Ported from theorem
+       "CategoryTheory.cancel__mono__assoc__iff" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Category.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    moncanass $p |- ( ph -> ( ( ( F ( <. Z , X >. .x. Y ) G ) ( <. W , Z >.
+        .x. Y ) P ) = ( ( F ( <. Z , X >. .x. Y ) K ) ( <. W , Z >. .x. Y ) Q )
+        <-> ( G ( <. W , Z >. .x. X ) P ) = ( K ( <. W , Z >. .x. X ) Q ) ) )
+        $=
+      ( cop co wceq monhom sseldd catass eqeq12d catcocl moni bitrd ) AGHOMUJNF
+      UKZUKDLOUJZNFUKZUKZGJUTUKEVBUKZULGHDVAMFUKZUKZLMUJNFUKZUKZGJEVEUKZVGUKZUL
+      VFVIULAVCVHVDVJABCFDHIGNLOMPQRTUDUCUAUHUFUBAMNKUKMNIUKGABCFIKMNPQRSTUAUBU
+      MUEUNZUOABCFEJIGNLOMPQRTUDUCUAUIUGUBVKUOUPABCFGVFIVIKMNLPQRSTUAUBUDUEABCF
+      DHILOMPQRTUDUCUAUHUFUQABCFEJILOMPQRTUDUCUAUIUGUQURUS $.
+  $}
+
+  ${
+    $d g h z B $.
+    $d g h z C $.
+    $d g h z F $.
+    $d g h z G $.
+    $d g h z H $.
+    $d g h z M $.
+    $d g h z X $.
+    $d g h z Y $.
+    $d g h z Z $.
+    $d g h z .x. $.
+    $d g h z ph $.
+    monco.b $e |- B = ( Base ` C ) $.
+    monco.h $e |- H = ( Hom ` C ) $.
+    monco.o $e |- .x. = ( comp ` C ) $.
+    monco.m $e |- M = ( Mono ` C ) $.
+    monco.c $e |- ( ph -> C e. Cat ) $.
+    monco.x $e |- ( ph -> X e. B ) $.
+    monco.y $e |- ( ph -> Y e. B ) $.
+    monco.z $e |- ( ph -> Z e. B ) $.
+    monco.f $e |- ( ph -> F e. ( X M Y ) ) $.
+    monco.g $e |- ( ph -> G e. ( Y M Z ) ) $.
+    $( The composition of two monomorphisms is a monomorphism.  Compare ~
+       isoco .  Ported from theorem "CategoryTheory.mono__comp" in Lean's
+       Mathlib (Mathlib.CategoryTheory.Category.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    monco $p |- ( ph -> ( G ( <. X , Y >. .x. Z ) F ) e. ( X M Z ) ) $=
+      ( vg vz vh cop co wcel cv wceq wral monhom sseldd catcocl w3a ccat adantr
+      simpr1 simpr2 catass simpr3 eqeq12d moni 3bitrd biimpd ralrimivvva ismon2
+      wi wa mpbir2and ) AFEIJUEKDUFUFZIKHUFUGVJIKGUFUGVJUBUHZUCUHZIUEZKDUFZUFZV
+      JUDUHZVNUFZUIZVKVPUIZVGZUDVLIGUFZUJUBWAUJUCBUJABCDEFGIJKLMNPQRSAIJHUFZIJG
+      UFZEABCDGHIJLMNOPQRUKTULZAJKHUFZJKGUFZFABCDGHJKLMNOPRSUKUAULZUMAVTUCUBUDB
+      WAWAAVLBUGZVKWAUGZVPWAUGZUNZVHZVRVSWLVRFEVKVMJDUFZUFZVLJUEKDUFZUFZFEVPWMU
+      FZWOUFZUIWNWQUIVSWLVOWPVQWRWLBCDVKEGFKVLIJLMNACUOUGWKPUPZAWHWIWJUQZAIBUGW
+      KQUPZAJBUGWKRUPZAWHWIWJURZAEWCUGWKWDUPZAKBUGWKSUPZAFWFUGWKWGUPZUSWLBCDVPE
+      GFKVLIJLMNWSWTXAXBAWHWIWJUTZXDXEXFUSVAWLBCDFWNGWQHJKVLLMNOWSXBXEWTAFWEUGW
+      KUAUPWLBCDVKEGVLIJLMNWSWTXAXBXCXDUMWLBCDVPEGVLIJLMNWSWTXAXBXGXDUMVBWLBCDE
+      VKGVPHIJVLLMNOWSXAXBWTAEWBUGWKTUPXCXGVBVCVDVEAUCBCDUBUDVJGHIKLMNOPQSVFVI
+      $.
+  $}
+
+  ${
+    $d g h z B $.
+    $d g h z C $.
+    $d g h z F $.
+    $d g h z G $.
+    $d g h z H $.
+    $d g h z M $.
+    $d g h z X $.
+    $d g h z Y $.
+    $d g h z Z $.
+    $d g h z .x. $.
+    $d g h z ph $.
+    moncomon.b $e |- B = ( Base ` C ) $.
+    moncomon.h $e |- H = ( Hom ` C ) $.
+    moncomon.o $e |- .x. = ( comp ` C ) $.
+    moncomon.m $e |- M = ( Mono ` C ) $.
+    moncomon.c $e |- ( ph -> C e. Cat ) $.
+    moncomon.x $e |- ( ph -> X e. B ) $.
+    moncomon.y $e |- ( ph -> Y e. B ) $.
+    moncomon.z $e |- ( ph -> Z e. B ) $.
+    moncomon.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    moncomon.g $e |- ( ph -> G e. ( Y H Z ) ) $.
+    moncomon.gf $e |- ( ph -> ( G ( <. X , Y >. .x. Z ) F ) e. ( X M Z ) ) $.
+    $( If a composite ` G o. F ` is a monomorphism, then so is its first
+       factor ` F ` .  Ported from theorem "CategoryTheory.mono__of__mono" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Category.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    moncomon $p |- ( ph -> F e. ( X M Y ) ) $=
+      ( vg vz vh co wcel cv cop wceq wi wral wa oveq2 ccat adantr simpr1 simpr2
+      w3a catass simpr3 eqeq12d moni bitr3d biimpd ralrimivvva ismon2 mpbir2and
+      syl5 ) AEIJHUFUGEIJGUFUGZEUCUHZUDUHZIUIZJDUFZUFZEUEUHZVNUFZUJZVKVPUJZUKZU
+      EVLIGUFZULUCWAULUDBULTAVTUDUCUEBWAWAVRFVOVLJUIKDUFZUFZFVQWBUFZUJZAVLBUGZV
+      KWAUGZVPWAUGZUSZUMZVSVOVQFWBUNWJWEVSWJFEIJUIKDUFUFZVKVMKDUFZUFZWKVPWLUFZU
+      JWEVSWJWMWCWNWDWJBCDVKEGFKVLIJLMNACUOUGWIPUPZAWFWGWHUQZAIBUGWIQUPZAJBUGWI
+      RUPZAWFWGWHURZAVJWITUPZAKBUGWISUPZAFJKGUFUGWIUAUPZUTWJBCDVPEGFKVLIJLMNWOW
+      PWQWRAWFWGWHVAZWTXAXBUTVBWJBCDWKVKGVPHIKVLLMNOWOWQXAWPAWKIKHUFUGWIUBUPWSX
+      CVCVDVEVIVFAUDBCDUCUEEGHIJLMNOPQRVGVH $.
+  $}
+
+  ${
+    $d g h z B $.
+    $d g h z C $.
+    $d g h z E $.
+    $d g h z F $.
+    $d g h z G $.
+    $d g h z H $.
+    $d g h z X $.
+    $d g h z Y $.
+    $d g h z Z $.
+    $d g h z .x. $.
+    $d g h z ph $.
+    epico.b $e |- B = ( Base ` C ) $.
+    epico.h $e |- H = ( Hom ` C ) $.
+    epico.o $e |- .x. = ( comp ` C ) $.
+    epico.e $e |- E = ( Epi ` C ) $.
+    epico.c $e |- ( ph -> C e. Cat ) $.
+    epico.x $e |- ( ph -> X e. B ) $.
+    epico.y $e |- ( ph -> Y e. B ) $.
+    epico.z $e |- ( ph -> Z e. B ) $.
+    epico.f $e |- ( ph -> F e. ( X E Y ) ) $.
+    epico.g $e |- ( ph -> G e. ( Y E Z ) ) $.
+    $( The composition of two epimorphisms is an epimorphism.  Compare ~
+       monco .  Ported from theorem "CategoryTheory.epi__comp" in Lean's
+       Mathlib (Mathlib.CategoryTheory.Category.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    epico $p |- ( ph -> ( G ( <. X , Y >. .x. Z ) F ) e. ( X E Z ) ) $=
+      ( vg vz vh cop co wcel cv wceq wral epihom sseldd catcocl w3a ccat adantr
+      wi wa simpr1 simpr2 catass simpr3 eqeq12d bitr3d bitrd biimpd ralrimivvva
+      epii isepi2 mpbir2and ) AGFIJUEZKDUFUFZIKEUFUGVLIKHUFUGUBUHZVLIKUEUCUHZDU
+      FZUFZUDUHZVLVOUFZUIZVMVQUIZUQZUDKVNHUFZUJUBWBUJUCBUJABCDFGHIJKLMNPQRSAIJE
+      UFZIJHUFZFABCDEHIJLMNOPQRUKTULZAJKEUFZJKHUFZGABCDEHJKLMNOPRSUKUAULZUMAWAU
+      CUBUDBWBWBAVNBUGZVMWBUGZVQWBUGZUNZURZVSVTWMVSVMGJKUEVNDUFZUFZVQGWNUFZUIZV
+      TWMWOFVKVNDUFZUFZWPFWRUFZUIVSWQWMWSVPWTVRWMBCDFGHVMVNIJKLMNACUOUGWLPUPZAI
+      BUGWLQUPZAJBUGWLRUPZAKBUGWLSUPZAFWDUGWLWEUPZAGWGUGWLWHUPZAWIWJWKUSZAWIWJW
+      KUTZVAWMBCDFGHVQVNIJKLMNXAXBXCXDXEXFXGAWIWJWKVBZVAVCWMBCDEFWOHWPIJVNLMNOX
+      AXBXCXGAFWCUGWLTUPWMBCDGVMHJKVNLMNXAXCXDXGXFXHUMWMBCDGVQHJKVNLMNXAXCXDXGX
+      FXIUMVHVDWMBCDEGVMHVQJKVNLMNOXAXCXDXGAGWFUGWLUAUPXHXIVHVEVFVGAUCBCDUBUDEV
+      LHIKLMNOPQSVIVJ $.
+  $}
+
+  ${
+    $d g h z B $.
+    $d g h z C $.
+    $d g h z E $.
+    $d g h z F $.
+    $d g h z G $.
+    $d g h z H $.
+    $d g h z X $.
+    $d g h z Y $.
+    $d g h z Z $.
+    $d g h z .x. $.
+    $d g h z ph $.
+    epicoepi.b $e |- B = ( Base ` C ) $.
+    epicoepi.h $e |- H = ( Hom ` C ) $.
+    epicoepi.o $e |- .x. = ( comp ` C ) $.
+    epicoepi.e $e |- E = ( Epi ` C ) $.
+    epicoepi.c $e |- ( ph -> C e. Cat ) $.
+    epicoepi.x $e |- ( ph -> X e. B ) $.
+    epicoepi.y $e |- ( ph -> Y e. B ) $.
+    epicoepi.z $e |- ( ph -> Z e. B ) $.
+    epicoepi.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    epicoepi.g $e |- ( ph -> G e. ( Y H Z ) ) $.
+    epicoepi.gf $e |- ( ph -> ( G ( <. X , Y >. .x. Z ) F ) e. ( X E Z ) ) $.
+    $( If a composite ` G o. F ` is an epimorphism, then so is its second
+       factor ` G ` .  Ported from theorem "CategoryTheory.epi__of__epi" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Category.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    epicoepi $p |- ( ph -> G e. ( Y E Z ) ) $=
+      ( vg vz vh co wcel cv cop wceq wi wral wa oveq1 ccat adantr simpr1 simpr2
+      catass simpr3 eqeq12d epii bitrd biimpd syl5 ralrimivvva isepi2 mpbir2and
+      w3a ) AGJKEUFUGGJKHUFUGZUCUHZGJKUIUDUHZDUFZUFZUEUHZGVMUFZUJZVKVOUJZUKZUEK
+      VLHUFZULUCVTULUDBULUAAVSUDUCUEBVTVTVQVNFIJUIZVLDUFZUFZVPFWBUFZUJZAVLBUGZV
+      KVTUGZVOVTUGZVIZUMZVRVNVPFWBUNWJWEVRWJWEVKGFWAKDUFUFZIKUIVLDUFZUFZVOWKWLU
+      FZUJVRWJWCWMWDWNWJBCDFGHVKVLIJKLMNACUOUGWIPUPZAIBUGWIQUPZAJBUGWIRUPZAKBUG
+      WISUPZAFIJHUFUGWITUPZAVJWIUAUPZAWFWGWHUQZAWFWGWHURZUSWJBCDFGHVOVLIJKLMNWO
+      WPWQWRWSWTXAAWFWGWHUTZUSVAWJBCDEWKVKHVOIKVLLMNOWOWPWRXAAWKIKEUFUGWIUBUPXB
+      XCVBVCVDVEVFAUDBCDUCUEEGHJKLMNOPRSVGVH $.
+  $}
+
+  ${
+    epicob.b $e |- B = ( Base ` C ) $.
+    epicob.h $e |- H = ( Hom ` C ) $.
+    epicob.o $e |- .x. = ( comp ` C ) $.
+    epicob.e $e |- E = ( Epi ` C ) $.
+    epicob.c $e |- ( ph -> C e. Cat ) $.
+    epicob.x $e |- ( ph -> X e. B ) $.
+    epicob.y $e |- ( ph -> Y e. B ) $.
+    epicob.z $e |- ( ph -> Z e. B ) $.
+    epicob.f $e |- ( ph -> F e. ( X E Y ) ) $.
+    epicob.g $e |- ( ph -> G e. ( Y H Z ) ) $.
+    $( If ` F ` is an epimorphism, then ` G o. F ` is an epimorphism iff ` G
+       ` is.  Compare ~ epico and ~ epicoepi .  Ported from theorem
+       "CategoryTheory.epi__comp__iff__of__epi" in Lean's Mathlib
+       (Mathlib.CategoryTheory.EpiMono).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    epicob $p |- ( ph -> ( ( G ( <. X , Y >. .x. Z ) F ) e. ( X E Z ) <-> G
+        e. ( Y E Z ) ) ) $=
+      ( cop co wcel wa ccat adantr epihom sseldd simpr epicoepi ex epico impbid
+      ) AGFIJUBKDUCUCIKEUCUDZGJKEUCUDZAUOUPAUOUEBCDEFGHIJKLMNOACUFUDZUOPUGAIBUD
+      ZUOQUGAJBUDZUORUGAKBUDZUOSUGAFIJHUCZUDUOAIJEUCZVAFABCDEHIJLMNOPQRUHTUIUGA
+      GJKHUCUDUOUAUGAUOUJUKULAUPUOAUPUEBCDEFGHIJKLMNOAUQUPPUGAURUPQUGAUSUPRUGAU
+      TUPSUGAFVBUDUPTUGAUPUJUMULUN $.
+  $}
+
+  ${
+    moncob.b $e |- B = ( Base ` C ) $.
+    moncob.h $e |- H = ( Hom ` C ) $.
+    moncob.o $e |- .x. = ( comp ` C ) $.
+    moncob.m $e |- M = ( Mono ` C ) $.
+    moncob.c $e |- ( ph -> C e. Cat ) $.
+    moncob.x $e |- ( ph -> X e. B ) $.
+    moncob.y $e |- ( ph -> Y e. B ) $.
+    moncob.z $e |- ( ph -> Z e. B ) $.
+    moncob.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    moncob.g $e |- ( ph -> G e. ( Y M Z ) ) $.
+    $( If ` G ` is a monomorphism, then ` G o. F ` is a monomorphism iff ` F
+       ` is.  Compare ~ monco and ~ moncomon .  Ported from theorem
+       "CategoryTheory.mono__comp__iff__of__mono" in Lean's Mathlib
+       (Mathlib.CategoryTheory.EpiMono).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    moncob $p |- ( ph -> ( ( G ( <. X , Y >. .x. Z ) F ) e. ( X M Z ) <-> F
+        e. ( X M Y ) ) ) $=
+      ( cop co wcel wa ccat adantr monhom sseldd simpr moncomon ex monco impbid
+      ) AFEIJUBKDUCUCIKHUCUDZEIJHUCUDZAUOUPAUOUEBCDEFGHIJKLMNOACUFUDZUOPUGAIBUD
+      ZUOQUGAJBUDZUORUGAKBUDZUOSUGAEIJGUCUDUOTUGAFJKGUCZUDUOAJKHUCZVAFABCDGHJKL
+      MNOPRSUHUAUIUGAUOUJUKULAUPUOAUPUEBCDEFGHIJKLMNOAUQUPPUGAURUPQUGAUSUPRUGAU
+      TUPSUGAUPUJAFVBUDUPUAUGUMULUN $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

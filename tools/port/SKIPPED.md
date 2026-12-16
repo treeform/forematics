@@ -485,7 +485,7 @@ convention as Lean's `orderOf`.
 | `orderOf_dvd_of_mem_zpowers` | exists pointwise | `odmulg2` |
 | `orderOf_eq_of_pow_and_pow_div_prime` | hard | Needs a prime factor of a quotient; not short. |
 | `exists_pow_eq_pow_two_mul`, `orderOf_units` | ported | `mndmulg2mul`, `unitod` (anchored after `unitaddmul`). |
-| `orderOf_neg_one`, `Units.orderOf_neg_one` | hard | Need a lemma about characteristic two. |
+| `orderOf_neg_one`, `Units.orderOf_neg_one` | open | The characteristic two lemmas now exist (`chrtwoneg1b`, `chrne2neg1` in `agent_chr.py`), but they come after the order-of-element anchors. |
 | `Commute.orderOf_mul_dvd_lcm`, `orderOf_dvd_lcm_mul`, `orderOf_mul_dvd_mul_orderOf`, `orderOf_mul_eq_mul_orderOf_of_coprime` | hard | Need lcm arguments. |
 | `orderOf_neg_one`, `orderOf_units`, `IsUnit.orderOf_eq_one` | open | Ring or unit facts, outside that worker's area. |
 | note | changed form | `mndodinj` is a biconditional (Lean's `InjOn` is one direction). `odmulgcop`, `odinfmulgeq` are stated for groups. |
@@ -929,6 +929,26 @@ Ported in `agent_lmhmk.py` (anchor `lmicsym`), `agent_lmhmlsm.py` (anchor
 | `LinearIndepOn.singleton`, `linearIndepOn_singleton_iff` | exists in a mathbox | `lindssn`, `lbslsat` |
 | `Basis.span_eq`, `Basis.linearIndependent` | exists | `lbssp`, `lbslinds` |
 | `LinearIndepOn.zero_notMem_image`, `linearIndepOn_insert` and relatives | open | Not attempted. |
+
+## Integer casts, characteristic, integers mod n (`Mathlib.Data.Int.Cast.*`, `Algebra.CharP.*`, `Data.ZMod.Basic`)
+
+Ported in `agent_zrh.py` (anchor `zrhpropd`), `agent_chr.py` (anchor `domnchr`)
+and `agent_zn.py` (anchor `znrrg`). One map `ZRHom` serves both `Nat.cast` and
+`Int.cast`, so the natural number forms are covered by the integer ones.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Int.cast_zero`, `Int.cast_one`, `RingHom.eq_intCast'` | exists | `zrh0`, `zrh1`, `zrhrhmb` |
+| `Int.cast_neg`, `Int.cast_commute`, `map_intCast` | exists in a mathbox | `zrhneg`, `zrhcntr` (the equation form was ported as `zrhcom`), `rhmzrhval` |
+| `zsmul_one` | reverse | Of `zrhmulg`. |
+| `Int.cast_inj`, `Int.cast_eq_zero`, `ringChar.eq_zero`, `CharZero` facts | exists in a mathbox | `zrhchr`, `zrhker`, `zrhf1ker` |
+| `AddMonoidHom.ext_int`, `MonoidHom.ext_int` | blocked | Only the ring case was ported (`zrhrhmeq`). |
+| `CharP.cast_eq_zero`, `cast_eq_zero_iff`, `intCast_eq_intCast`, `char_is_prime_or_zero` | exists | `chrid`, `chrdvds`, `chrcong`, `domnchr` |
+| `CharP.char_ne_one`, `ringChar_ne_one` | reverse | One direction of `chrnzr`. |
+| `CharTwo.add_cancel_left`, `add_eq_zero`, `add_eq_iff_eq_add`, `intCast_cases` and relatives | open | Easy from the ported `chrtwoneg`, `chrtwoadd`. |
+| `add_pow_char` and relatives | exists in a mathbox / hard | `freshmansdream` for commutative rings. |
+| `ZMod.intCast_zmod_eq_zero_iff_dvd`, `intCast_eq_intCast_iff_dvd_sub`, `card`, `intCast_surjective`, `ringChar_zmod_n` | exists | `zndvds0`, `zndvds`, `znhash`, `znzrhfo`, `znchr` |
+| `ZMod.val_*`, `ZMod.cast_*`, `ne_neg_self` | blocked | No `val` or lift map out of `Z/nZ`. |
 
 ## Areas nobody has looked at yet
 

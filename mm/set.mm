@@ -213770,6 +213770,64 @@ $)
   $}
 
   ${
+    $( The value of the structure replacement function at an argument other
+       than the replaced one is the old value.  Compare ~ fvsetsid .  Ported
+       from theorem "Function.update__of__ne" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fvsetsne $p |- ( ( F e. V /\ Y e. W /\ Z =/= X ) -> ( ( F sSet <. X , Y
+        >. ) ` Z ) = ( F ` Z ) ) $=
+      ( wcel wne w3a cop csts co cfv cvv csn cdif wceq syl eqtrd fvprc cres cun
+      simp1 simp2 setsval syl2anc fveq1d simp3 necomd fvunsn wa simpl3 sylanbrc
+      simpr eldifsn fvres ex wn wi c0 eqtr4d a1i pm2.61d ) ABGZECGZFDHZIZFADEJZ
+      KLZMZFANDOPZUAZMZFAMZVGVJFVLVHOUBZMZVMVGFVIVOVGVDVEVIVOQVDVEVFUCVDVEVFUDD
+      EABCUEUFUGVGDFHVPVMQVGFDVDVEVFUHUIVLDEFUJRSVGFNGZVMVNQZVGVQVRVGVQUKZFVKGZ
+      VRVSVQVFVTVGVQUNVDVEVFVQULFNDUOUMFVKAUPRUQVQURZVRUSVGWAVMUTVNFVLTFATVAVBV
+      CS $.
+  $}
+
+  ${
+    $( The structure replacement function is one-to-one in the new value.
+       Compare ~ fvsetsid .  Ported from theorem "Function.update__injective"
+       in Lean's Mathlib (Mathlib.Logic.Function.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    setsinj $p |- ( ( ( F e. V /\ X e. U ) /\ ( Y e. W /\ Z e. T ) ) -> ( (
+        F sSet <. X , Y >. ) = ( F sSet <. X , Z >. ) -> Y = Z ) ) $=
+      ( cop csts co wceq cfv wcel wa fveq1 simpll simplr fvsetsid syl3anc
+      simprl simprr eqeq12d imbitrid ) CFGIJKZCFHIJKZLFUEMZFUFMZLCDNZFBNZOZGENZ
+      HANZOZOZGHLFUEUFPUOUGGUHHUOUIUJULUGGLUIUJUNQZUIUJUNRZUKULUMUAECDBFGSTUOUI
+      UJUMUHHLUPUQUKULUMUBACDBFHSTUCUD $.
+  $}
+
+  ${
+    $( Replacing the value of a function at a point of its domain leaves the
+       function unchanged iff the new value is the old one.  Compare ~
+       setsidvald and ~ fvsetsid .  Ported from theorem
+       "Function.update__eq__self__iff" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    setsfvidb $p |- ( ( ( F e. V /\ Fun F /\ X e. dom F ) /\ Y e. W ) -> (
+        ( F sSet <. X , Y >. ) = F <-> Y = ( F ` X ) ) ) $=
+      ( wcel wfun cdm w3a wa cop csts co wceq fveq1 simpl1 simpl3 eqeq1d oveq2d
+      cfv simpr fvsetsid syl3anc cslot eqid simp1 simp2 simp3 setsidvald opeq2d
+      imbitrid strfvnd eqtr2d adantr opeq2 syl5ibrcom impbid ) ABFZAGZDAHZFZIZE
+      CFZJZADEKZLMZANZEDATZNZVGDVFTZVHNVDVIDVFAOVDVJEVHVDURVAVCVJENURUSVAVCPURU
+      SVAVCQVBVCUACABUTDEUBUCRUKVDVGVIADVHKZLMZANZVBVMVCVBAADADUDZTZKZLMVLVBAVN
+      DBVNUEZURUSVAUFZURUSVAUGURUSVAUHUIVBVPVKALVBVOVHDVBAVNDBVQVRULUJSUMUNVIVF
+      VLAVIVEVKALEVHDUOSRUPUQ $.
+  $}
+
+  ${
     strfvd.e $e |- E = Slot ( E ` ndx ) $.
     strfvd.s $e |- ( ph -> S e. V ) $.
     strfvd.f $e |- ( ph -> Fun S ) $.

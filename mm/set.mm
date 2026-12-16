@@ -253808,6 +253808,88 @@ $)
       AFLZHCFHCBDJZBKZEUACGMTUCACFRCKSUBBRCBDNOPQ $.
   $}
 
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y H $.
+    $d g h x y R $.
+    $d g h x y S $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    $d g h x y $.
+    gaorbsubg.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbsubg.r $e |- R = { <. x , y >. | ( { x , y } C_ Y /\
+      E. g e. ( Base ` H ) ( g ( .(+) |` ( S X. Y ) ) x ) = y ) } $.
+    gaorbsubg.b $e |- X = ( Base ` G ) $.
+    gaorbsubg.h $e |- H = ( G |`s S ) $.
+    $( A point in the orbit for the action restricted to a subgroup, as in ~
+       gasubg , lies in the orbit for the whole group.  Ported from theorem
+       "MulAction.mem__orbit__of__mem__orbit__subgroup" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbsubg $p |- ( ( ( .(+) e. ( G GrpAct Y ) /\ S e. ( SubGrp ` G ) /\
+        A e. Y ) /\ B e. [ A ] R ) -> B e. [ A ] .~ ) $=
+      ( vh co wcel cga csubg cfv w3a cec cv wceq wrex cbs cxp cres simp1 gasubg
+      wb simp2 syl2anc simp3 eqid gaorbel biimpd wa subgbas syl adantr eleqtrrd
+      simpr ovres eqeq1d reximdva syld wss subgss eqsstrrd ssrexv biimprd imp
+      wi ) EJMUASTZHJUBUCTZCMTZUDZDCGUETZDCFUETZWAWBRUFZCESZDUGZRLUHZWCWAWBWFRK
+      UIUCZUHZWGWAWBWDCEHMUJUKZSZDUGZRWHUHZWIWAWBWMWAWJKMUASTZVTWBWMUNWAVRVSWNV
+      RVSVTULZVRVSVTUOZEHJKMQUMUPVRVSVTUQZABCDWJGIRKWHMOWHURUSUPUTWAWLWFRWHWAWD
+      WHTZVAZWLWFWSWKWEDWSWDHTVTWKWEUGWSWDWHHWAWRVFWAHWHUGZWRWAVSWTWPHJKQVBVCZV
+      DVEWAVTWRWQVDWDCHMEVGUPVHUTVIVJWAWHLVKWIWGVQWAWHHLXAWAVSHLVKWPLHJPVLVCVMW
+      FRWHLVNVCVJWAWCWGWAVRVTWCWGUNWOWQABCDEFIRJLMNPUSUPVOVJVP $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y H $.
+    $d g h x y R $.
+    $d g h x y S $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    $d g h x y $.
+    $d z A $.
+    $d z B $.
+    $d z G $.
+    $d z H $.
+    $d z R $.
+    $d z S $.
+    $d z X $.
+    $d z Y $.
+    $d z .(+) $.
+    $d z .~ $.
+    $d g h x y z $.
+    gaorbsubgss.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbsubgss.r $e |- R = { <. x , y >. | ( { x , y } C_ Y /\
+      E. g e. ( Base ` H ) ( g ( .(+) |` ( S X. Y ) ) x ) = y ) } $.
+    gaorbsubgss.b $e |- X = ( Base ` G ) $.
+    gaorbsubgss.h $e |- H = ( G |`s S ) $.
+    $( The orbit for the action restricted to a subgroup, as in ~ gasubg ,
+       is contained in the orbit for the whole group.  Ported from theorem
+       "MulAction.orbit__subgroup__subset" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbsubgss $p |- ( ( .(+) e. ( G GrpAct Y ) /\ S e. ( SubGrp ` G ) /\
+        A e. Y ) -> [ A ] R C_ [ A ] .~ ) $=
+      ( vz cga wcel cec co csubg cfv w3a cv gaorbsubg ex ssrdv ) DILRUASGIUBUCS
+      CLSUDZQCFTZCETZUIQUEZUJSULUKSABCULDEFGHIJKLMNOPUFUGUH $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -1,5 +1,6 @@
 """Run after nimble build: python3 tests/test_explorer.py"""
 from html.parser import HTMLParser
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -118,6 +119,8 @@ class ExplorerTest(unittest.TestCase):
         self.assertFalse(any(name.startswith("mmtheorems") for name in pages))
         self.assertEqual(len([name for name in pages if name.startswith("th")]), 111)
         contents = pages["index.html"]
+        self.assertIn("tree.html", contents.links)
+        self.assertTrue({"tree-index.js", "tree.js", "tree.css"} <= set(pages["tree.html"].links))
         for start, end in ranges:
             filename = f"section{start}.html"
             with self.subTest(section=filename):
@@ -183,6 +186,55 @@ class ExplorerTest(unittest.TestCase):
         preview = Page(self.site / "section1.html")
         self.assertIn("mm4s", preview.ids)
         self.assertNotIn("mm5s", preview.ids)
+
+    def test_tree_counts_direct_dependencies_once_per_proof(self):
+        self.database.write_text(DATABASE + """\
+$c <tag> $.
+syntax $a <tag> T $.
+df-base $a |- T $.
+$(
+=-=-=-=-
+More proofs
+=-=-=-=-
+$)
+repeat $p |- T $= twice twice join $.
+result $p |- T $= repeat base join $.
+""")
+
+        def index():
+            script = (self.site / "tree-index.js").read_text(encoding="utf-8")
+            return json.loads(re.fullmatch(r"const treeData\s*=\s*(.*);\s*", script, re.S)[1])
+
+        def section(first):
+            script = (self.site / f"tree-{first}.js").read_text(encoding="utf-8")
+            return json.loads(re.fullmatch(rf"treeSection\({first},\s*(.*)\);\s*", script, re.S)[1])
+
+        generated = self.run_cli("explore", self.database, self.site)
+        self.assertEqual(generated.returncode, 0, generated.stderr)
+        tree = index()
+        self.assertEqual(tree["labels"], [
+            "base", "other", "join", "twice", "syntax", "df-base", "repeat", "result"
+        ])
+        self.assertEqual(tree["kinds"], "AAATSDTT")
+        self.assertEqual(tree["uses"], [2, 0, 3, 1, 0, 0, 1, 0])
+        self.assertEqual(set(tree["axioms"]), {"1", "2", "3"})
+        self.assertIn("<sample> & a forward reference to twice", tree["axioms"]["1"][1])
+        self.assertIn("⇒", tree["axioms"]["3"][0])
+        self.assertEqual(
+            [(s["first"], s["title"], s["sources"]) for s in tree["sections"]],
+            [(1, "Statements", []), (7, "More proofs", [[1, 4]])],
+        )
+        first = section(1)
+        self.assertEqual(first[2][0], tree["axioms"]["3"][0])
+        self.assertIn("&lt;tag&gt;", first[4][0])
+        self.assertEqual([sorted(ids) for _, ids in first], [[], [], [], [1, 3], [], []])
+        self.assertEqual([sorted(ids) for _, ids in section(7)], [[3, 4], [1, 3, 7]])
+
+        preview = self.run_cli("explore", self.database, self.site, "--theorems", "1")
+        self.assertEqual(preview.returncode, 0, preview.stderr)
+        self.assertEqual(index()["uses"], [1, 0, 1, 0])
+        self.assertEqual(len(section(1)), 4)
+        self.assertFalse((self.site / "tree-7.js").exists())
 
     def test_adjacent_proof_diffs_preserve_expressions(self):
         # The two occurrences of "A +" bound separate edits with an unchanged

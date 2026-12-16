@@ -55,7 +55,8 @@ proc contentsPage(total: int, sections: seq[Section]): string =
   for section in sections: proofs += section.theorems
   result = "<h1>Proof Explorer</h1><p class=\"counts\">" &
     quantity(total, "statement") & " · " & quantity(proofs, "theorem") & " · " &
-    quantity(sections.len, "section") & "</p>" &
+    quantity(sections.len, "section") &
+    """ · <a href="tree.html">The Tree of Mathematics</a></p>""" &
     introduction & searchForm & "<h2 id=\"contents\">Contents</h2>"
   var listOpen = false
   for i, section in sections:
@@ -96,12 +97,7 @@ proc statementEntry(a: Assertion, ctx: FormatContext): string =
     explorerformat.escape(a.kind) & " " & displayNumber(a.number) & "</span></h3>"
   let summary = synopsis(ctx, a.comment)
   if summary.len > 0: result.add "<p class=\"description\">" & summary & "</p>"
-  result.add "<div class=\"math inference\">"
-  for i, hyp in a.hypotheses:
-    if i > 0: result.add " &amp; "
-    result.add formula(ctx, hyp.expression)
-  if a.hypotheses.len > 0: result.add " ⇒ "
-  result.add formula(ctx, a.expression) & "</div></article>"
+  result.add "<div class=\"math inference\">" & inference(ctx, a) & "</div></article>"
 
 proc sectionNav(sections: seq[Section], i: int): string =
   result = "<nav class=\"chapter-nav\" aria-label=\"Section navigation\"><a href=\"index.html#section" &

@@ -1,6 +1,7 @@
 ## Typesetting and prose for the static proof explorer.
 import std/[strutils, tables]
 from std/unicode import Rune, toUTF8
+import explorermodel
 
 type
   FormatContext* = object
@@ -167,6 +168,13 @@ proc formulaRun(ctx: FormatContext, tokens: openArray[string]): string =
 
 proc formula*(ctx: FormatContext, tokens: openArray[string]): string =
   ctx.formulaRun(tokens).strip()
+
+proc inference*(ctx: FormatContext, a: Assertion): string =
+  for i, hyp in a.hypotheses:
+    if i > 0: result.add " &amp; "
+    result.add formula(ctx, hyp.expression)
+  if a.hypotheses.len > 0: result.add " ⇒ "
+  result.add formula(ctx, a.expression)
 
 proc proofFormula*(ctx: FormatContext, tokens: seq[string],
                    added, removed: seq[bool]): string =

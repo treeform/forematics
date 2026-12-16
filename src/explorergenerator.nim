@@ -2,7 +2,7 @@
 ## second pass, render proofs as they are checked and discard their stacks.
 import std/[os, sets, strutils, tables, tempfiles]
 import explorercatalogue, explorerchapterlinks, explorerdetail, explorerformat, explorerlayout,
-  explorermodel, explorersearch
+  explorermodel, explorersearch, explorertree
 
 const
   siteMarker = ".forematics-explorer"
@@ -84,6 +84,7 @@ proc generateExplorer*(database, output: string, readCorpus: proc(fileName: stri
   echo "Verifying and typesetting ", entries.len, " statements"
   var trail: seq[Heading]
   let sections = sectionsIn(entries)
+  var tree = initTree()
   var sectionIndex = 0
   var rendered = 0
   proc render(a: Assertion, steps: seq[ProofStep]) =
@@ -95,6 +96,7 @@ proc generateExplorer*(database, output: string, readCorpus: proc(fileName: stri
       trail.add(heading)
     if a.number > sections[sectionIndex].last: inc sectionIndex
     writeDetail(stage, rendered, entries, steps, ctx, trail, sections[sectionIndex])
+    tree.addStatement(stage, a, steps, ctx, sections[sectionIndex])
     inc rendered
   readCorpus(database, render, true, theoremLimit)
   if rendered != entries.len:
@@ -103,6 +105,7 @@ proc generateExplorer*(database, output: string, readCorpus: proc(fileName: stri
   writeCatalogue(stage, entries, ctx, sections)
   writeChapterLinks(stage, sections)
   writeSearch(stage, entries, ctx)
+  tree.writeTree(stage)
   writeFile(stage / "explorer.css", explorerCss)
   writeFile(stage / "et-book-roman.woff", etBookRoman)
   writeFile(stage / "et-book-italic.woff", etBookItalic)

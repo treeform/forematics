@@ -23,6 +23,14 @@ For a design preview of the first 1,000 proved theorems and their preceding axio
 
 Run the explorer regression tests after building with `python3 tests/test_explorer.py`.
 
+### The Tree of Mathematics
+
+Open `explorer/tree.html` after generating the explorer. Choose **Watch it grow** to see the tree emerge from its axioms. Hover over a red seed to read the axiom and click to open its page. Gold stars mark landmark proofs. Scroll or pinch to zoom, drag to pan, or click a leaf cluster to unfold a section into individual statements. Press `/` to find a label such as `ax-mp` or `pythag`, and `Home` to return to the whole tree.
+
+The branches group subjects from the contents. Hovering over a section traces up to six other sections its proofs draw on most often. Each proof counts a reference once, even if it applies the same statement several times. Within a section, frequently cited statements sit near the center. Each proof shows one local connection when available. Hover over a proof to highlight its visible sources. These links come from the steps shown in the Proof Explorer.
+
+The drawing uses Canvas and the explorer’s local fonts. The overview loads an index of labels, sections and axiom formulas. Individual formulas and references load by section as you explore, directly from disk.
+
 ## Metamath
 
 [Metamath](http://us.metamath.org/) is project that attempts to describe mathematics from ground up starting from very simple axioms, following very simple rules, building more and more complex theorems on top, while having everything machine checked using a very simple verifier. It has one of the largest collection of over 30,000 theorems and their proofs. [Forematics](https://github.com/treeform/forematics) is a [Metamath](http://us.metamath.org/) verifier written in Nim.

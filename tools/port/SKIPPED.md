@@ -1055,6 +1055,26 @@ function; the index is `( # ` ( X /. ( G ~QG Y ) ) )`.
 | `exponent_eq_prime_iff`, `orderOf_eq_two_iff`, `mul_notMem_of_orderOf_eq_two` | open | Not done. |
 | `lcm_orderOf_*`, `exponent_eq_iSup_orderOf`, `exponent_pi`, `exponent_prod` | hard | lcm over a family, products. |
 
+## Finite set sizes (`Mathlib.Data.Finset.Card`, `Mathlib.Data.Set.Card`, `Mathlib.Data.Fintype.Card`)
+
+Ported in `agent_hashcard.py` (anchor `opfi1ind`). set.mm subtracts in the
+reals where Lean truncates at zero; the ported inequalities hold in both.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `card_union_le`, `card_union_of_disjoint`, `card_union` | exists | `hashun2`, `hashun`, `hashun3` |
+| `card_sdiff_of_subset`, `card_sdiff`, `card_erase_of_mem` | exists | `hashssdif`, `hashdif`, `hashdifsn` |
+| `card_le_card`, `card_lt_card`, `ncard_inter_le_ncard_left`, `card_insert_of_notMem` | exists | `hashss`, `hashpss`, `hashin`, `hashunsng` |
+| `card_eq_zero`, `card_pos`, `card_eq_one`, `card_eq_two`, `card_eq_three` | exists | `hasheq0`, `hashneq0`, `hash1snb`, `hash2exprb`, `hash3tpexb` |
+| `card_inter_add_card_union`, `card_inter_add_card_sdiff`, `card_ne_zero` | reverse | Commuted or negated forms. |
+| `card_erase_le`, `card_filter_le`, `card_erase_lt_of_mem` | exists | Instances of `hashss`, `hashpss`. |
+| `card_image_of_injOn`, `card_le_card_of_injOn`, pigeonhole | exists | `hashimaf1` (mathbox), `hashf1rn`, `hashf1dmcdm`, `fphpd` |
+| `Finite.injective_iff_surjective`, `card_product`, `card_powerset` | exists | `f1finf1o`, `fofinf1o`, `hashxp`, `hashpw` |
+| `two_lt_card`, `two_lt_card_iff` | open | Only the forward directions `hashgt23el`, `hashge3el3dif` exist. |
+| `card_le_one_iff_subset_singleton`, `card_le_card_of_surjOn` | open | From the ported `hashle1ral`, `hashimale`. |
+| `card_sub_card_eq`, `card_filter_eq_iff`, `card_filter_eq_zero_iff`, `inter_nonempty_of_card_lt_card_add_card` | open | Not done. |
+| `exists_subset_card_eq`, `exists_subsuperset_card_eq` | hard | Need induction. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

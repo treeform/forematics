@@ -200770,6 +200770,288 @@ $)
       CUXIYABCXMXOPYNYPEVCVDPXPXQXRXKXHXSXTXQ $.
   $}
 
+  ${
+    gcddvdsgcdd.k $e |- ( ph -> K e. ZZ ) $.
+    gcddvdsgcdd.l $e |- ( ph -> L e. ZZ ) $.
+    gcddvdsgcdd.m $e |- ( ph -> M e. ZZ ) $.
+    gcddvdsgcdd.n $e |- ( ph -> N e. ZZ ) $.
+    gcddvdsgcdd.km $e |- ( ph -> K || M ) $.
+    gcddvdsgcdd.ln $e |- ( ph -> L || N ) $.
+    $( The gcd is monotone with respect to divisibility in both arguments.
+       Compare ~ dvdsgcd .  Ported from theorem "gcd__dvd__gcd" in Lean's
+       Mathlib (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gcddvdsgcdd $p |- ( ph -> ( K gcd L ) || ( M gcd N ) ) $=
+      ( cgcd co cdvds wbr wa gcdcld cz wcel dvdstrd nn0zd gcddvds simpld simprd
+      syl2anc jca wi dvdsgcd syl3anc mpd ) ABCLMZDNOZUKENOZPZUKDELMNOZAULUMAUKB
+      DAUKABCFGQUAZFHAUKBNOZUKCNOZABRSCRSUQURPFGBCUBUEZUCJTAUKCEUPGIAUQURUSUDKT
+      UFAUKRSDRSERSUNUOUGUPHIUKDEUHUIUJ $.
+  $}
+
+  ${
+    gcddvdsgcdmuld.k $e |- ( ph -> K e. ZZ ) $.
+    gcddvdsgcdmuld.m $e |- ( ph -> M e. ZZ ) $.
+    gcddvdsgcdmuld.n $e |- ( ph -> N e. ZZ ) $.
+    $( The gcd divides the gcd obtained by multiplying the first argument.
+       Ported from theorem "gcd__dvd__gcd__mul__left" in Lean's Mathlib
+       (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gcddvdsgcdmuld $p |- ( ph -> ( M gcd N ) || ( ( K x. M ) gcd N ) ) $=
+      ( cmul co zmulcld wcel cdvds wbr dvdsmul2 syl2anc iddvds syl gcddvdsgcdd
+      cz ) ACDBCHIZDFGABCEFJGABSKCSKCTLMEFBCNOADSKDDLMGDPQR $.
+  $}
+
+  ${
+    gcdexpdvdsd.a $e |- ( ph -> A e. ZZ ) $.
+    gcdexpdvdsd.b $e |- ( ph -> B e. ZZ ) $.
+    gcdexpdvdsd.n $e |- ( ph -> N e. NN0 ) $.
+    $( The gcd of a power and an integer divides the power of the gcd.
+       Compare ~ zexpgcd .  Ported from theorem "gcd__pow__left__dvd__pow__gcd"
+       in Lean's Mathlib (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gcdexpdvdsd $p |- ( ph -> ( ( A ^ N ) gcd B ) || ( ( A gcd B ) ^ N ) )
+        $=
+      ( wcel cexp co cgcd cdvds wbr cc0 wceq wa cz adantr zexpcld c1 cn gcddvds
+      cn0 syl2anc simpld gcdcld nn0zd simprd simpr iddvdsexp dvdstrd wi dvdsgcd
+      jca syl3anc mpd zexpgcd breqtrrd oveq2d zcnd exp0d eqtrd oveq1d syl 1dvds
+      1gcd eqbrtrd wo elnn0 sylib mpjaodan ) ADUAHZBDIJZCKJZBCKJZDIJZLMDNOZAVLP
+      ZVNVMCDIJZKJZVPLVRVNVMLMZVNVSLMZPZVNVTLMZVRWAWBVRWAVNCLMZVRVMQHZCQHZWAWEP
+      VRBDABQHZVLERZADUCHZVLGRZSZAWGVLFRZVMCUBUDZUEVRVNCVSVRVNVRVMCWLWMUFUGZWMV
+      RCDWMWKSZVRWAWEWNUHVRWGVLCVSLMWMAVLUICDUJUDUKUNVRVNQHWFVSQHWCWDULWOWLWPVN
+      VMVSUMUOUPVRWHWGWJVPVTOWIWMWKBCDUQUOURAVQPZVNTVPLWQVNTCKJZTWQVMTCKWQVMBNI
+      JTWQDNBIAVQUIUSWQBWQBAWHVQERZUTVAVBVCWQWGWRTOAWGVQFRZCVFVDVBWQVPQHTVPLMWQ
+      VODWQVOWQBCWSWTUFUGAWJVQGRSVPVEVDVGAWJVLVQVHGDVIVJVK $.
+  $}
+
+  ${
+    gcdcongrd.a $e |- ( ph -> A e. ZZ ) $.
+    gcdcongrd.b $e |- ( ph -> B e. ZZ ) $.
+    gcdcongrd.c $e |- ( ph -> C e. ZZ ) $.
+    gcdcongrd.d $e |- ( ph -> A || ( B - C ) ) $.
+    $( Two integers congruent modulo ` A ` have the same gcd with ` A ` .
+       Compare ~ gcdaddm and ~ modgcd .  Ported from theorem
+       "gcd__eq__of__dvd__sub__right" in Lean's Mathlib
+       (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gcdcongrd $p |- ( ph -> ( A gcd B ) = ( A gcd C ) ) $=
+      ( cgcd co cn0 wcel cdvds wbr gcdcld wa cz gcddvds syl2anc simpld wceq jca
+      cmin zsubcld simprd dvdstrd dvds2subd zcnd nncand breqtrd dvdsgcd syl3anc
+      nn0zd wi mpd caddc dvds2addd npcand dvdseq syl22anc ) ABCIJZKLBDIJZKLVAVB
+      MNZVBVAMNZVAVBUAABCEFOZABDEGOZAVABMNZVADMNZPZVCAVGVHAVGVACMNZABQLZCQLZVGV
+      JPEFBCRSZTZAVACCDUCJZUCJDMAVACVOAVAVEUMZFACDFGUDZAVGVJVMUEAVABVOVPEVQVNHU
+      FUGACDACFUHZADGUHZUIUJUBAVAQLVKDQLZVIVCUNVPEGVABDUKULUOAVBBMNZVBCMNZPZVDA
+      WAWBAWAVBDMNZAVKVTWAWDPEGBDRSZTZAVBVODUPJCMAVBVODAVBVFUMZVQGAVBBVOWGEVQWF
+      HUFAWAWDWEUEUQACDVRVSURUJUBAVBQLVKVLWCVDUNWGEFVBBCUKULUOVAVBUSUT $.
+  $}
+
+  ${
+    gcdgcdgcdd.a $e |- ( ph -> A e. ZZ ) $.
+    gcdgcdgcdd.b $e |- ( ph -> B e. ZZ ) $.
+    gcdgcdgcdd.c $e |- ( ph -> C e. ZZ ) $.
+    $( Taking the gcd with ` C ` distributes over the gcd.  Compare ~ gcdass
+       .  Ported from theorem "Nat.gcd__gcd__gcd__right" in Lean's Mathlib
+       (Mathlib.Data.Nat.GCD.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gcdgcdgcdd $p |- ( ph -> ( ( A gcd C ) gcd ( B gcd C ) ) = ( ( A gcd B
+        ) gcd C ) ) $=
+      ( cgcd co cz wcel wceq gcdcld nn0zd gcdass syl3anc cabs cfv eqtrd oveq2d
+      gcdcomd gcdid syl gcdabs2 syl2anc eqtr4d ) ABDHICDHIZHIZBUGHIZBCHIDHIZAUH
+      BDUGHIZHIZUIABJKZDJKZUGJKUHULLEGAUGACDFGMNZUGDBOPAUKUGBHAUKCDQRZHIZUGAUKC
+      DDHIZHIZUQAUKUGDHIZUSADUGGUOUAACJKZUNUNUTUSLFGGDDCOPSAURUPCHAUNURUPLGDUBU
+      CTSAVAUNUQUGLFGDCUDUESTSAUMVAUNUJUILEFGDCBOPUF $.
+  $}
+
+  ${
+    rpmulbd.k $e |- ( ph -> K e. ZZ ) $.
+    rpmulbd.m $e |- ( ph -> M e. ZZ ) $.
+    rpmulbd.n $e |- ( ph -> N e. ZZ ) $.
+    $( An integer is coprime to a product if and only if it is coprime to
+       both factors.  Compare ~ rpmul and ~ rpdvds .  Ported from theorem
+       "IsCoprime.mul__right__iff" in Lean's Mathlib
+       (Mathlib.RingTheory.Coprime.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rpmulbd $p |- ( ph -> ( ( K gcd ( M x. N ) ) = 1 <-> ( ( K gcd M ) = 1
+        /\ ( K gcd N ) = 1 ) ) ) $=
+      ( co cgcd c1 wceq cdvds wbr cz wcel syl2anc w3a wi 3jca rpdvds wa zmulcld
+      cmul dvdsmul1 exp32 syl mpid dvdsmul2 jcad rpmul syl3anc impbid ) ABCDUCH
+      ZIHJKZBCIHJKZBDIHJKZUAZAUNUOUPAUNCUMLMZUOACNOZDNOZURFGCDUDPABNOZUSUMNOZQZ
+      UNURUORRAVAUSVBEFACDFGUBZSVCUNURUOBCUMTUEUFUGAUNDUMLMZUPAUSUTVEFGCDUHPAVA
+      UTVBQZUNVEUPRRAVAUTVBEGVDSVFUNVEUPBDUMTUEUFUGUIAVAUSUTUQUNREFGBCDUJUKUL
+      $.
+  $}
+
+  ${
+    rpdvdsmulgcdd.a $e |- ( ph -> A e. ZZ ) $.
+    rpdvdsmulgcdd.b $e |- ( ph -> B e. NN0 ) $.
+    rpdvdsmulgcdd.c $e |- ( ph -> C e. ZZ ) $.
+    rpdvdsmulgcdd.r $e |- ( ph -> ( A gcd C ) = 1 ) $.
+    rpdvdsmulgcdd.d $e |- ( ph -> B || C ) $.
+    $( If ` A ` is coprime to ` C ` and the nonnegative integer ` B `
+       divides ` C ` , then ` B ` is the gcd of ` ( A x. B ) ` and ` C ` .
+       Ported from theorem "Nat.gcd__mul__of__coprime__of__dvd" in Lean's
+       Mathlib (Mathlib.Data.Nat.GCD.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rpdvdsmulgcdd $p |- ( ph -> ( ( A x. B ) gcd C ) = B ) $=
+      ( co cgcd cn0 wcel cdvds wbr wceq nn0zd c1 wa cz cmul zmulcld gcddvds w3a
+      gcdcld syl2anc simpld gcdcomd 3jca simprd rpdvds syl12anc eqtrd coprmdvds
+      jca wi syl3anc mpd dvdsmul2 dvdsgcd dvdseq syl22anc ) ABCUAJZDKJZLMCLMVDC
+      NOZCVDNOZVDCPAVCDABCEACFQZUBZGUEZFAVDVCNOZVDBKJZRPZSZVEAVJVLAVJVDDNOZAVCT
+      MZDTMZVJVNSVHGVCDUCUFZUGAVKBVDKJZRAVDBAVDVIQZEUHABTMZVDTMZVPUDBDKJRPVNVRR
+      PAVTWAVPEVSGUIHAVJVNVQUJBVDDUKULUMUOAWAVTCTMZVMVEUPVSEVGVDBCUNUQURACVCNOZ
+      CDNOZSZVFAWCWDAVTWBWCEVGBCUSUFIUOAWBVOVPWEVFUPVGVHGCVCDUTUQURVDCVAVB $.
+  $}
+
+  ${
+    rpsqaddne0d.a $e |- ( ph -> A e. ZZ ) $.
+    rpsqaddne0d.b $e |- ( ph -> B e. ZZ ) $.
+    rpsqaddne0d.r $e |- ( ph -> ( A gcd B ) = 1 ) $.
+    $( The sum of the squares of two coprime integers is not zero.  Ported
+       from theorem "IsCoprime.sq__add__sq__ne__zero" in Lean's Mathlib
+       (Mathlib.RingTheory.Coprime.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rpsqaddne0d $p |- ( ph -> ( ( A ^ 2 ) + ( B ^ 2 ) ) =/= 0 ) $=
+      ( cgcd co cc0 wne c2 cexp c1 wceq cz wcel wb syl2anc cr zred caddc a1i wa
+      ax-1ne0 eqnetrd gcdeq0 sumsqeq0 bitrd biimprd necon3d mpd ) ABCGHZIJBKLHC
+      KLHUAHZIJAULMIFMIJAUDUBUEAUMIULIAULINZUMINZAUNBINCINUCZUOABOPCOPUNUPQDEBC
+      UFRABSPCSPUPUOQABDTACETBCUGRUHUIUJUK $.
+  $}
+
+  ${
+    dvdslcmtr1d.k $e |- ( ph -> K e. ZZ ) $.
+    dvdslcmtr1d.m $e |- ( ph -> M e. ZZ ) $.
+    dvdslcmtr1d.n $e |- ( ph -> N e. ZZ ) $.
+    dvdslcmtr1d.d $e |- ( ph -> K || M ) $.
+    $( A divisor of an integer divides its lcm with any integer.  Compare ~
+       dvdsmultr1d .  Ported from theorem "dvd__lcm__of__dvd__left" in Lean's
+       Mathlib (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdslcmtr1d $p |- ( ph -> K || ( M lcm N ) ) $=
+      ( clcm co cz wcel cn0 lcmcl syl2anc nn0zd cdvds wbr wa dvdslcm dvdstrd
+      simpld ) ABCCDIJZEFAUCACKLZDKLZUCMLFGCDNOPHACUCQRZDUCQRZAUDUEUFUGSFGCDTOU
+      BUA $.
+  $}
+
+  ${
+    lcmdvdslcmd.k $e |- ( ph -> K e. ZZ ) $.
+    lcmdvdslcmd.l $e |- ( ph -> L e. ZZ ) $.
+    lcmdvdslcmd.m $e |- ( ph -> M e. ZZ ) $.
+    lcmdvdslcmd.n $e |- ( ph -> N e. ZZ ) $.
+    lcmdvdslcmd.h1 $e |- ( ph -> K || M ) $.
+    lcmdvdslcmd.h2 $e |- ( ph -> L || N ) $.
+    $( The lcm is monotone with respect to divisibility in both arguments.
+       Ported from theorem "lcm__dvd__lcm" in Lean's Mathlib
+       (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcmdvdslcmd $p |- ( ph -> ( K lcm L ) || ( M lcm N ) ) $=
+      ( clcm co cdvds wbr wa cz wcel syl2anc dvdstrd lcmcl nn0zd dvdslcm simpld
+      cn0 simprd jca wi lcmdvds syl3anc mpd ) ABDELMZNOZCULNOZPZBCLMULNOZAUMUNA
+      BDULFHAULADQRZEQRZULUERHIDEUASUBZJADULNOZEULNOZAUQURUTVAPHIDEUCSZUDTACEUL
+      GIUSKAUTVAVBUFTUGAULQRBQRCQRUOUPUHUSFGULBCUIUJUK $.
+  $}
+
+  ${
+    lcmdvdsmuld.m $e |- ( ph -> M e. ZZ ) $.
+    lcmdvdsmuld.n $e |- ( ph -> N e. ZZ ) $.
+    $( The lcm of two integers divides their product.  Compare ~ lcmgcd .
+       Ported from theorem "lcm__dvd__mul" in Lean's Mathlib
+       (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcmdvdsmuld $p |- ( ph -> ( M lcm N ) || ( M x. N ) ) $=
+      ( cmul co cdvds wbr wa clcm cz wcel dvdsmul1 syl2anc dvdsmul2 jca zmulcld
+      wi lcmdvds syl3anc mpd ) ABBCFGZHIZCUCHIZJZBCKGUCHIZAUDUEABLMZCLMZUDDEBCN
+      OAUHUIUEDEBCPOQAUCLMUHUIUFUGSABCDERDEUCBCTUAUB $.
+  $}
+
+  ${
+    lcmeqdvdsd.m $e |- ( ph -> M e. NN0 ) $.
+    lcmeqdvdsd.n $e |- ( ph -> N e. ZZ ) $.
+    $( The lcm of a nonnegative integer ` M ` and ` N ` is ` M ` if and only
+       if ` N ` divides ` M ` .  Compare ~ gcdzeq .  Ported from theorem
+       "lcm__eq__left__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcmeqdvdsd $p |- ( ph -> ( ( M lcm N ) = M <-> N || M ) ) $=
+      ( clcm co wceq cdvds wbr wi cz wcel nn0zd dvdslcm syl2anc simprd syl cn0
+      wa breq2 biimpcd iddvds lcmdvds syl3anc mpand simpld lcmcl jca exp32 mpid
+      dvdseq syld impbid ) ABCFGZBHZCBIJZACUOIJZUPUQKABUOIJZURABLMZCLMZUSURTABD
+      NZEBCOPZQUPURUQUOBCIUAUBRAUQUOBIJZUPABBIJZUQVDAUTVEVBBUCRAUTUTVAVEUQTVDKV
+      BVBEBBCUDUEUFAVDUSUPAUSURVCUGAUOSMZBSMZTZVDUSUPKKAVFVGAUTVAVFVBEBCUHPDUIV
+      HVDUSUPUOBULUJRUKUMUN $.
+  $}
+
+  ${
+    lcmeq1d.m $e |- ( ph -> M e. ZZ ) $.
+    lcmeq1d.n $e |- ( ph -> N e. ZZ ) $.
+    $( The lcm of two integers is one if and only if both divide one.
+       Ported from theorem "lcm__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcmeq1d $p |- ( ph -> ( ( M lcm N ) = 1 <-> ( M || 1 /\ N || 1 ) ) ) $=
+      ( c1 cdvds wbr wa clcm co wceq cz wcel wb 1zzd lcmdvdsb syl3anc cn0 lcmcl
+      syl2anc dvds1 syl bitrd bicomd ) ABFGHCFGHIZBCJKZFLZAUFUGFGHZUHAFMNBMNZCM
+      NZUFUIOAPDEFBCQRAUGSNZUIUHOAUJUKULDEBCTUAUGUBUCUDUE $.
+  $}
+
+  ${
+    rplcmd.m $e |- ( ph -> M e. ZZ ) $.
+    rplcmd.n $e |- ( ph -> N e. ZZ ) $.
+    rplcmd.r $e |- ( ph -> ( M gcd N ) = 1 ) $.
+    $( The lcm of two coprime integers is the absolute value of their
+       product.  Compare ~ lcmgcd .  Ported from theorem
+       "Nat.Coprime.lcm__eq__mul" in Lean's Mathlib
+       (Mathlib.Data.Nat.GCD.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rplcmd $p |- ( ph -> ( M lcm N ) = ( abs ` ( M x. N ) ) ) $=
+      ( clcm co cgcd cmul cabs cfv c1 oveq2d cz wcel cn0 lcmcl syl2anc nn0zd
+      zcnd mulridd eqtrd wceq lcmgcd eqtr3d ) ABCGHZBCIHZJHZUGBCJHKLZAUIUGMJHUG
+      AUHMUGJFNAUGAUGAUGABOPZCOPZUGQPDEBCRSTUAUBUCAUKULUIUJUDDEBCUESUF $.
+  $}
+
   $( Cancellability of Congruences (see ProofWiki "Cancellability of
      Congruences, ~ https://proofwiki.org/wiki/Cancellability_of_Congruences ,
      10-Jul-2021):  Two products with a common factor are congruent modulo a

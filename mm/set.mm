@@ -258818,6 +258818,65 @@ $)
   $}
 
   ${
+    odlehash.b $e |- X = ( Base ` G ) $.
+    odlehash.o $e |- O = ( od ` G ) $.
+    $( The order of an element of a finite group is at most the order of the
+       group.  Compare ~ oddvds2 .  Ported from theorem "orderOf__le__card" in
+       Lean's Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    odlehash $p |- ( ( G e. Grp /\ X e. Fin /\ A e. X ) -> ( O ` A ) <_ ( #
+        ` X ) ) $=
+      ( cgrp wcel cfn w3a cfv chash cdvds wbr cle oddvds2 cz cn wi odcl2 c0 wne
+      nnzd simp3 ne0d wb simp2 hashnncl syl mpbird dvdsle syl2anc mpd ) BGHZDIH
+      ZADHZJZACKZDLKZMNZURUSONZABCDEFPUQURQHUSRHZUTVASUQURABCDEFTUCUQVBDUAUBZUQ
+      DAUNUOUPUDUEUQUOVBVCUFUNUOUPUGDUHUIUJURUSUKULUM $.
+  $}
+
+  ${
+    odfiid.b $e |- X = ( Base ` G ) $.
+    odfiid.t $e |- .x. = ( .g ` G ) $.
+    odfiid.z $e |- .0. = ( 0g ` G ) $.
+    $( The order of a finite group, as a multiple, annihilates every element
+       of the group.  Compare ~ oddvds2 and ~ odid .  Ported from theorem
+       "pow__card__eq__one'" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odfiid $p |- ( ( G e. Grp /\ X e. Fin /\ A e. X ) -> ( ( # ` X ) .x. A
+        ) = .0. ) $=
+      ( cgrp wcel cfn w3a cod cfv chash cdvds wbr co wceq eqid oddvds2 cz simp1
+      wb simp3 cn0 simp2 hashcl syl nn0zd oddvds syl3anc mpbid ) CIJZDKJZADJZLZ
+      ACMNZNDONZPQZUSABRESZACURDFURTZUAUQUNUPUSUBJUTVAUDUNUOUPUCUNUOUPUEUQUSUQU
+      OUSUFJUNUOUPUGDUHUIUJABCUSURDEFVBGHUKULUM $.
+  $}
+
+  ${
+    odsuble.o $e |- O = ( od ` G ) $.
+    $( The order of an element of a finite subgroup is at most the order of
+       the subgroup.  Compare ~ odsubdvds .  Ported from theorem
+       "Subgroup.orderOf__le__card" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odsuble $p |- ( ( S e. ( SubGrp ` G ) /\ S e. Fin /\ A e. S ) -> ( O `
+        A ) <_ ( # ` S ) ) $=
+      ( csubg cfv wcel cfn w3a chash cdvds wbr cle odsubdvds cz cn wi cbs syl
+      cn0 wss simp1 eqid subgss simp3 sseldd odcl nn0zd c0 wne ne0d wb hashnncl
+      simp2 mpbird dvdsle syl2anc mpd ) BCFGHZBIHZABHZJZADGZBKGZLMZVDVENMZABCDE
+      OVCVDPHVEQHZVFVGRVCVDVCACSGZHVDUAHVCBVIAVCUTBVIUBUTVAVBUCVIBCVIUDZUETUTVA
+      VBUFZUGACDVIVJEUHTUIVCVHBUJUKZVCBAVKULVCVAVHVLUMUTVAVBUOBUNTUPVDVEUQURUS
+      $.
+  $}
+
+  ${
     $d x y A $.  $d x y G $.  $d x y K $.  $d x y O $.  $d x y .x. $.
     $d x y X $.
     odf1o1.x $e |- X = ( Base ` G ) $.

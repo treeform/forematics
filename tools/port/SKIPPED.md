@@ -1442,6 +1442,27 @@ ports; most also exist in set.mm (`ccatlen`, `ccatass`, `revrev`, `gsumccat`).
 | `prod_hom`, `prod_induction`, `prod_map_mul`, `FreeMonoid.lift` | exists | `gsumwmhm`, `gsumwsubmcl`, `gsumadd`, `frmdup1` |
 | `prod_reverse_noncomm`, `prod_drop_succ`, `prod_set`, `prod_erase`, `eq_of_prod_take_eq` | open | Not attempted. |
 
+## Finite integer ranges (`Mathlib.Order.Interval.Finset.Basic`, `Data.Int.Interval`, `Data.Finset.Range`, `Order.Interval.Set.*`)
+
+Ported in `agent_fzr.py` (anchor `f1resfz0f1d`) and `agent_fzrh.py` (anchor
+`hashxplem`). Several useful range lemmas (`ssfz12`, `fzopred`, `fzdif2`,
+`fzodif1`) are in mathboxes.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Icc_eq_empty_iff`, `Ico_eq_empty_iff`, `nonempty_Icc`, `nonempty_Ico`, `Icc_self`, `Ico_self` | exists | `fzn`, `fzon`, `fzn0`, `fzon0`, `fzsn`, `fzo0` |
+| `left_mem_Ico`, `right_notMem_Ico`, `insert_right_Ico` | exists | `fzolb`, `fzonel`, `fzosplitsn` |
+| `Ico_subset_Ico_iff`, `Icc_subset_Icc`, `Ico_subset_Icc_self` | exists | `ssfzo12bi`, `fzss1`, `fzss2`, `fzossfz` |
+| `Icc_erase_left`, `Ico_union_Ico_eq_Ico`, `Ico_disjoint_Ico_consecutive`, `Ici_inter_Ici`, `Ico_union_Ici_eq_Ici` | exists | `fzdif1`, `fzosplit`, `fzodisj`, `uzin`, `fzouzsplit` |
+| `Nat.Ico_succ_right`, `Nat.Ico_succ_singleton`, `range_zero`, `range_one`, `mem_range`, `range_mono` | exists | `fzval3`, `fzosn`, `fzo0`, `fzo01`, `elfzo0`, `fzoss2` |
+| `Nat.card_Icc`, `Nat.card_Ico`, `Int.card_Icc_of_le`, `card_range` | exists | `hashfz`, `hashfzo`, `hashfzo0` |
+| membership forms of translation and reflection | exists | `fzaddel`, `fzoaddel`, `fzsubel`, `fzrev`, `fzshftral`, `mptfzshft` |
+| `Int.card_Ioc`, `Int.card_Ioo` in `if` form, `card_Ioo_eq_card_Ico_sub_one`, `card_Ioo_eq_card_Icc_sub_two` | open | Same proof as the ported `hashfzif`. |
+| `Ico_union_Ico'`, `Ico_union_Ico`, `Set.Ico_disjoint_Ico` | open | Disjointness is short from the ported `fzoin`. |
+| `image_add_left_*`, `Nat.image_sub_const_Ico`, `range_image_pred_top_sub` | open | Copy the `fzimaadd` proof with `fzsubel` or `fzrev2`. |
+| `Ico_filter_lt`, `Ico_filter_le` | open | No restricted-abstraction forms of ranges exist. |
+| `strictMono_range`, `range_nontrivial` | blocked | Need monotonicity or nontriviality notions. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

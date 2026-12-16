@@ -329874,6 +329874,238 @@ $)
   $}
 
   ${
+    $d i j A $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    mat0ov.a $e |- A = ( N Mat R ) $.
+    mat0ov.z $e |- .0. = ( 0g ` R ) $.
+    $( Every entry of the zero matrix is the zero of the ring.  Ported from
+       theorem "Matrix.zero__apply" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mat0ov $p |- ( ( ( N e. Fin /\ R e. Ring ) /\ ( I e. N /\ J e. N ) ) ->
+        ( I ( 0g ` A ) J ) = .0. ) $=
+      ( vi vj cfn wcel crg wa c0g cfv co cxp csn wceq cmpo mat0op eqtr4di oveqd
+      fconstmpo adantr fvexi ovconst2 adantl eqtrd ) EKLBMLNZCELDELNZNZCDAOPZQC
+      DEERFSRZQZFUMUNUOCDUKUNUOTULUKUNIJEEFUAUOABIJEFGHUBIJEEFUEUCUFUDULUPFTUKE
+      EFCDFBOHUGUHUIUJ $.
+  $}
+
+  ${
+    mat1ovid.a $e |- A = ( N Mat R ) $.
+    mat1ovid.o $e |- .1. = ( 1r ` R ) $.
+    mat1ovid.z $e |- .0. = ( 0g ` R ) $.
+    mat1ovid.n $e |- ( ph -> N e. Fin ) $.
+    mat1ovid.r $e |- ( ph -> R e. Ring ) $.
+    mat1ovid.i $e |- ( ph -> I e. N ) $.
+    mat1ovid.u $e |- U = ( 1r ` A ) $.
+    $( A diagonal entry of the identity matrix is the unity of the ring, see
+       ~ mat1ov .  Ported from theorem "Matrix.one__apply__eq" in Lean's
+       Mathlib (Mathlib.Data.Matrix.Diagonal).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mat1ovid $p |- ( ph -> ( I U I ) = .1. ) $=
+      ( co wceq cif mat1ov eqid iftrue ax-mp eqtrdi ) AFFDPFFQZEHRZEABCDEFFGHIJ
+      KLMNNOSUDUEEQFTUDEHUAUBUC $.
+  $}
+
+  ${
+    mat1ovne.a $e |- A = ( N Mat R ) $.
+    mat1ovne.o $e |- .1. = ( 1r ` R ) $.
+    mat1ovne.z $e |- .0. = ( 0g ` R ) $.
+    mat1ovne.n $e |- ( ph -> N e. Fin ) $.
+    mat1ovne.r $e |- ( ph -> R e. Ring ) $.
+    mat1ovne.i $e |- ( ph -> I e. N ) $.
+    mat1ovne.j $e |- ( ph -> J e. N ) $.
+    mat1ovne.u $e |- U = ( 1r ` A ) $.
+    mat1ovne.ne $e |- ( ph -> I =/= J ) $.
+    $( An entry of the identity matrix off the diagonal is the zero of the
+       ring, see ~ mat1ov .  Ported from theorem "Matrix.one__apply__ne" in
+       Lean's Mathlib (Mathlib.Data.Matrix.Diagonal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mat1ovne $p |- ( ph -> ( I U J ) = .0. ) $=
+      ( co wceq cif mat1ov wne ifnefalse syl eqtrd ) AFGDSFGTEIUAZIABCDEFGHIJKL
+      MNOPQUBAFGUCUGITRFGEIUDUEUF $.
+  $}
+
+  ${
+    mat1ovne2.a $e |- A = ( N Mat R ) $.
+    mat1ovne2.o $e |- .1. = ( 1r ` R ) $.
+    mat1ovne2.z $e |- .0. = ( 0g ` R ) $.
+    mat1ovne2.n $e |- ( ph -> N e. Fin ) $.
+    mat1ovne2.r $e |- ( ph -> R e. Ring ) $.
+    mat1ovne2.i $e |- ( ph -> I e. N ) $.
+    mat1ovne2.j $e |- ( ph -> J e. N ) $.
+    mat1ovne2.u $e |- U = ( 1r ` A ) $.
+    mat1ovne2.ne $e |- ( ph -> J =/= I ) $.
+    $( An entry of the identity matrix off the diagonal is the zero of the
+       ring, with the inequality reversed, see ~ mat1ovne .  Ported from
+       theorem "Matrix.one__apply__ne'" in Lean's Mathlib
+       (Mathlib.Data.Matrix.Diagonal).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mat1ovne2 $p |- ( ph -> ( I U J ) = .0. ) $=
+      ( necomd mat1ovne ) ABCDEFGHIJKLMNOPQAGFRST $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j N $.
+    $d i j R $.
+    mattpos0.a $e |- A = ( N Mat R ) $.
+    mattpos0.z $e |- .0. = ( 0g ` A ) $.
+    $( The transpose of the zero matrix is the zero matrix.  Ported from
+       theorem "Matrix.transpose__zero" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mattpos0 $p |- ( ( N e. Fin /\ R e. Ring ) -> tpos .0. = .0. ) $=
+      ( vi vj cfn wcel crg wa ctpos c0g cfv cmpo eqid mat0op cxp fconstmpo csn
+      eqtrid tposeqd tposmpo eqtr3i eqtri eqtrdi eqtr4d ) CIJBKJLZDMZGHCCBNOZPZ
+      DUIUJULMZULUIDULUIDANOULFABGHCUKEUKQRUBZUCUMHGCCUKPZULGHCCUKULULQUDCCSUKU
+      ASUOULHGCCUKTGHCCUKTUEUFUGUNUH $.
+  $}
+
+  ${
+    mattposadd.a $e |- A = ( N Mat R ) $.
+    mattposadd.b $e |- B = ( Base ` A ) $.
+    mattposadd.p $e |- .+ = ( +g ` A ) $.
+    $( The transpose of a sum of matrices is the sum of the transposes.
+       Ported from theorem "Matrix.transpose__add" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mattposadd $p |- ( ( X e. B /\ Y e. B ) -> tpos ( X .+ Y ) = ( tpos X
+        .+ tpos Y ) ) $=
+      ( wcel wa co ctpos cplusg cfv cof eqid matplusg2 mattposcl tposeqd oftpos
+      eqtrd wceq adantr adantl syl2anc eqtr4d ) FBKZGBKZLZFGCMZNZFNZGNZDOPZQZMZ
+      UNUOCMZUKUMFGUQMZNURUKULUTABUPCDEFGHIJUPRZSUAUPFGBBUBUCUKUNBKZUOBKZUSURUD
+      UIVBUJABDFEHITUEUJVCUIABDGEHITUFABUPCDEUNUOHIJVASUGUH $.
+  $}
+
+  ${
+    mattposinvg.a $e |- A = ( N Mat R ) $.
+    mattposinvg.b $e |- B = ( Base ` A ) $.
+    mattposinvg.w $e |- W = ( invg ` A ) $.
+    $( The transpose of the negative of a matrix is the negative of the
+       transpose.  Ported from theorem "Matrix.transpose__neg" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Matrix.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mattposinvg $p |- ( ( R e. Ring /\ X e. B ) -> tpos ( W ` X ) = ( W `
+        tpos X ) ) $=
+      ( crg wcel wa ctpos cfv wceq co syl syl2anc eqid mattposcl c0g simpr cgrp
+      cplusg cfn matrcl simpld simpl matgrp grpinvcl mattposadd grprinv tposeqd
+      cvv eqtr3d mattpos0 eqtrd wb grpinvid1 syl3anc mpbird eqcomd ) CJKZFBKZLZ
+      FMZENZFENZMZVEVGVIOZVFVIAUDNZPZAUANZOZVEVLVMMZVMVEFVHVKPZMZVLVOVEVDVHBKZV
+      QVLOVCVDUBZVEAUCKZVDVRVEDUEKZVCVTVEWACUNKZVEVDWAWBLVSABCDFGHUFQUGZVCVDUHZ
+      ACDGUIRZVSBAEFHIUJRZABVKCDFVHGHVKSZUKRVEVPVMVEVTVDVPVMOWEVSBVKAEFVMHWGVMS
+      ZIULRUMUOVEWAVCVOVMOWCWDACDVMGWHUPRUQVEVTVFBKZVIBKZVJVNURWEVEVDWIVSABCFDG
+      HTQVEVRWJWFABCVHDGHTQBVKAEVFVIVMHWGWHIUSUTVAVB $.
+  $}
+
+  ${
+    mattpossub.a $e |- A = ( N Mat R ) $.
+    mattpossub.b $e |- B = ( Base ` A ) $.
+    mattpossub.m $e |- .- = ( -g ` A ) $.
+    $( The transpose of a difference of matrices is the difference of the
+       transposes.  Ported from theorem "Matrix.transpose__sub" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Matrix.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mattpossub $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> tpos ( X .- Y )
+        = ( tpos X .- tpos Y ) ) $=
+      ( wcel co ctpos cfv wceq eqid grpsubval syl2anc syl mattposcl crg cminusg
+      w3a cplusg simp2 simp3 tposeqd cgrp cfn cvv wa matrcl simpld simp1 matgrp
+      grpinvcl mattposadd mattposinvg oveq2d 3eqtrd eqtr4d ) CUAKZFBKZGBKZUCZFG
+      DLZMZFMZGMZAUBNZNZAUDNZLZVHVIDLZVEVGFGVJNZVLLZMZVHVOMZVLLZVMVEVFVPVEVCVDV
+      FVPOVBVCVDUEZVBVCVDUFZBVLAVJDFGIVLPZVJPZJQRUGVEVCVOBKZVQVSOVTVEAUHKZVDWDV
+      EEUIKZVBWEVEWFCUJKZVEVCWFWGUKVTABCEFHIULSUMVBVCVDUNZACEHUORWABAVJGIWCUPRA
+      BVLCEFVOHIWBUQRVEVRVKVHVLVEVBVDVRVKOWHWAABCEVJGHIWCURRUSUTVEVHBKZVIBKZVNV
+      MOVEVCWIVTABCFEHITSVEVDWJWAABCGEHITSBVLAVJDVHVIIWBWCJQRVA $.
+  $}
+
+  ${
+    mattpos11.a $e |- A = ( N Mat R ) $.
+    mattpos11.b $e |- B = ( Base ` A ) $.
+    $( Two matrices are equal if and only if their transposes are equal.
+       Ported from theorem "Matrix.transpose__inj" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mattpos11 $p |- ( ( X e. B /\ Y e. B ) -> ( tpos X = tpos Y <-> X = Y )
+        ) $=
+      ( wcel wa ctpos wceq tposeq a1i mattpostpos adantr adantl eqeq12d sylibd
+      wi impbid ) EBIZFBIZJZEKZFKZLZEFLZUDUGUEKZUFKZLZUHUGUKTUDUEUFMNUDUIEUJFUB
+      UIELUCABCEDGHOPUCUJFLUBABCFDGHOQRSUHUGTUDEFMNUA $.
+  $}
+
+  ${
+    mattposeq0.a $e |- A = ( N Mat R ) $.
+    mattposeq0.b $e |- B = ( Base ` A ) $.
+    mattposeq0.z $e |- .0. = ( 0g ` A ) $.
+    $( A matrix is the zero matrix if and only if its transpose is the zero
+       matrix.  Ported from theorem "Matrix.transpose__eq__zero" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Matrix.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mattposeq0 $p |- ( ( R e. Ring /\ M e. B ) -> ( tpos M = .0. <-> M =
+        .0. ) ) $=
+      ( crg wcel wa ctpos wceq cfn cvv simpr matrcl syl syl2anc simpld mattpos0
+      simpl eqeq2d wb cgrp matgrp grpidcl mattpos11 bitr3d ) CJKZDBKZLZDMZFMZNZ
+      UNFNDFNZUMUOFUNUMEOKZUKUOFNUMURCPKZUMULURUSLUKULQZABCEDGHRSUAZUKULUCZACEF
+      GIUBTUDUMULFBKZUPUQUEUTUMURUKVCVAVBURUKLAUFKVCACEGUGBAFHIUHSTABCEDFGHUITU
+      J $.
+  $}
+
+  ${
+    mattposeq1.a $e |- A = ( N Mat R ) $.
+    mattposeq1.b $e |- B = ( Base ` A ) $.
+    mattposeq1.o $e |- .1. = ( 1r ` A ) $.
+    $( A matrix is the identity matrix if and only if its transpose is the
+       identity matrix.  Ported from theorem "Matrix.transpose__eq__one" in
+       Lean's Mathlib (Mathlib.Data.Matrix.Diagonal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mattposeq1 $p |- ( ( R e. Ring /\ M e. B ) -> ( tpos M = .1. <-> M =
+        .1. ) ) $=
+      ( crg wcel wa ctpos wceq cfn cvv simpr matrcl syl syl2anc simpld mattpos1
+      simpl eqeq2d wb matring ringidcl mattpos11 bitr3d ) CJKZEBKZLZEMZDMZNZUMD
+      NEDNZULUNDUMULFOKZUJUNDNULUQCPKZULUKUQURLUJUKQZABCFEGHRSUAZUJUKUCZACDFGIU
+      BTUDULUKDBKZUOUPUEUSULUQUJVBUTVAUQUJLAJKVBACFGUFBADHIUGSTABCFEDGHUHTUI $.
+  $}
+
+  ${
     $d B r $.  $d M r $.  $d N r $.  $d R r $.
     madetsumid.a $e |- A = ( N Mat R ) $.
     madetsumid.b $e |- B = ( Base ` A ) $.

@@ -10,6 +10,10 @@ expand them into full Metamath proofs and run three verifiers.
 
 ## Files (read these, they are short)
 
+- `tools/port/SKIPPED.md`: Mathlib theorems that were left out and why (already
+  in set.mm under another label, only a reversed form, blocked, or hard). Read it
+  before choosing candidates, and add the ones you drop to it.
+
 - `tools/port/port.py`: the expander. Read `Db.prove` to see what a step is.
 - `tools/port/theorems20.py`, `theorems21.py`, `theorems23.py`: finished
   worksheets for groups. `agent_ring.py`, `agent_mnd.py`, `agent_ogrp.py`: earlier
@@ -91,3 +95,4 @@ tokens in a formula must be separated by spaces, exactly as in set.mm.
 Give: the module path, the anchor, the `STOP` label, the `MARKUP` pattern, the
 exact `finish.sh` output of your last run, a table of label, Mathlib name, Mathlib
 module and one-line statement, and a list of candidates you dropped and why.
+Put that last list into `tools/port/SKIPPED.md` as well, in the same table style.

@@ -1,0 +1,201 @@
+# Mathlib theorems not ported, and why
+
+A running record for whoever ports next. Read it before choosing candidates and
+add to it when you drop something. Names are Mathlib names; labels in code font
+are set.mm labels. "Ported" lists live in the worksheets (`theorems*.py`,
+`agent_*.py`), so this file only covers what was left out.
+
+Status words:
+
+- **exists**: set.mm already has it under the given label.
+- **reverse**: it is an existing set.mm theorem with the equation or equivalence
+  written the other way round, or one direction of an existing equivalence.
+- **blocked**: set.mm lacks a definition or lemma it needs at a usable place.
+- **open**: nothing in the way, just not done yet.
+- **hard**: possible, but needs induction or a long proof with these tools.
+
+## Tool limits to know about
+
+- Every essential proof step is written by hand. There is no search and no
+  automatic rewriting, so anything Lean proves with `simp`, `omega` or `ring`
+  has to be spelled out.
+- Induction is possible only by applying an existing set.mm induction theorem
+  with every case as an explicit step. Nobody has done it yet with these tools.
+- A theorem can use only what comes earlier in set.mm than its insertion point.
+  Mathboxes are at the end of the file, so their theorems are never available.
+- Names that Mathlib generates with `@[to_additive]` or `@[to_dual]` without
+  writing the generated name in the source were accepted in the early order
+  theory batches (inferred from the pattern). Later batches cite only names
+  that appear literally in the source.
+
+## Lattices (`Mathlib.Order.Defs.Lattice`, `Mathlib.Order.Lattice`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `sup_eq_left`, `sup_eq_right`, `left_eq_sup`, `right_eq_sup` and the `inf` forms | exists | `latleeqj1`, `latleeqj2`, `latleeqm1`, `latleeqm2` |
+| `sup_le_iff`, `le_inf_iff` | exists | `latjle12`, `latlem12` |
+| `sup_le_sup`, `inf_le_inf` and one-sided forms | exists | `latjlej12`, `latjlej1`, `latjlej2`, `latmlem12`, `latmlem1`, `latmlem2` |
+| `sup_comm`, `sup_assoc`, `sup_idem`, `sup_left_comm`, `sup_right_comm`, `sup_sup_sup_comm`, `sup_sup_distrib_left`, `sup_sup_distrib_right`, `sup_left_right_swap` | exists | `latjcom`, `latjass`, `latjidm`, `latj12`, `latj32`, `latj4`, `latjjdi`, `latjjdir`, `latj31` |
+| `inf_sup_self`, `sup_inf_self`, `le_inf_sup` | exists | `latabs2`, `latabs1`, `latledi` |
+| `left_lt_sup`, `inf_lt_left` | exists | `latnle`, `latnlemlt` |
+| `inf_left_comm`, `inf_right_comm`, `inf_inf_inf_comm`, `inf_inf_distrib_left`, `inf_inf_distrib_right` | ported under new labels | set.mm had them only for ortholattices in a mathbox (`latm12`, `latm32`, `latm4`, `latmmdiN`, `latmmdir`). The general versions are `latmlcom`, `latmrcom`, `latm4com`, `latmmdi`, `latmmdi2`. |
+| `le_sup_inf`, `inf_sup_le` (distributive lattice inequalities) | open | Immediate from `dlatjmdi`, `dlatmjdi`. Skipped as too trivial. |
+| dual of `le_iff_exists_sup` | open | Could not confirm the generated dual name. |
+| `le_sup_iff`, `lt_sup_iff`, `sup_lt_iff`, `sup_eq_top_iff`, all `min`/`max` lemmas | blocked | They need a totally ordered set to be a lattice. `toslat` exists only in a mathbox. |
+| `sup_inf_assoc_of_le`, `inf_sup_assoc_of_le` and other modular lattice lemmas | blocked | No modular lattice class in the main part. |
+| `Disjoint`, `Codisjoint`, `IsCompl` lemmas | blocked | No such notions in set.mm. |
+| `Monotone.map_sup` and other lemmas about monotone functions | blocked | No monotone function predicate in the main part. |
+
+## Bounded and complete lattices
+
+Ported for `CLat` only, because the main part of set.mm has the least and
+greatest elements with usable lemmas only there (`p0le`, `ple1` need the whole
+base set to have a bound).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `le_sSup`, `sSup_le`, `sSup_le_sSup`, `sSup_union`, `sSup_singleton` | exists | `lubub`, `lubl`, `lubss`, `lubun`, `lubsn` |
+| `sInf_le`, `le_sInf_iff`, `sInf_le_sInf` | exists | `clatglble`, `clatleglb`, `clatglbss` |
+| closure of bottom and top | duplicated on purpose | `clat0cl`, `clat1cl` restate the mathbox theorems `clatp0cl`, `clatp1cl`, which come too late in the file to use. |
+| `eq_bot_iff`, `eq_top_iff`, `bot_unique`, `top_unique` | reverse | Of the ported `clatle0`, `clat1le`. |
+| `bot_lt_iff_ne_bot`, `lt_top_iff_ne_top`, `not_lt_bot`, `not_top_lt`, `eq_bot_or_bot_lt` | open | Need the strict order on `CLat`; `pltval` and the ported bound lemmas suffice. |
+| `sSup_eq_top`, `lt_sSup_iff`, `sSup_lt_iff`, `le_sSup_iff_forall_lt` | blocked | Stated for complete linear orders. |
+| `sSup_eq_of_forall_le_of_forall_lt_exists_gt` | hard | Long, and needs the strict order. |
+| `isLUB_sSup`, `isLUB_iff_sSup_eq`, `sSup_mem_upperBounds` | blocked | No `IsLUB` predicate; `lubprop` plays that role. |
+| all `iSup` and `iInf` lemmas | blocked | No indexed supremum notation in the main part. Would need `( U ` ran F )` and a design decision. |
+| `sSup_image`, `sSup_range`, `Monotone.le_map_sSup`, `OrderIso.map_sSup` | blocked | Need images or order maps. |
+
+## Posets and total orders (`Mathlib.Order.Basic`, `Order.Defs.PartialOrder`, `Order.Defs.LinearOrder`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `le_antisymm_iff`, `le_trans`, `le_refl` | exists | `posasymb`, `postr`, `posref` |
+| `lt_iff_le_and_ne`, `lt_iff_le_not_ge`, `le_iff_lt_or_eq` | exists | `pltval`, `pltval3`, `pleval2` |
+| `lt_irrefl`, `lt_asymm`, `ne_of_lt`, `le_of_lt`, `not_le_of_gt` | exists | `pltirr`, `pltnlt`, `pltne`, `pltle`, `pltnle` |
+| `lt_trans`, `lt_of_lt_of_le`, `lt_of_le_of_lt` | exists | `plttr`, `pltletr`, `plelttr` |
+| `le_total`, `lt_iff_not_ge` | exists | `tleile`, `tltnle` |
+| `le_of_lt_or_eq`, `le_of_eq_or_lt`, `lt_or_eq_of_le`, `eq_or_lt_of_le` | reverse | One direction of `pleval2` or of the ported `posleeqorlt`. |
+| `le_of_not_gt`, `lt_of_not_ge`, `eq_or_gt_of_not_lt`, `ne_iff_lt_or_gt` | reverse | Of the ported `tosnlt`, `tosnle`, `tosnlteqorgt`, `tosltorgtne`. |
+| `le_of_forall_le`, `le_of_forall_ge`, `le_of_forall_lt` | reverse | One direction of the ported `posleall`, `posgeall`, `tosltall`. |
+| `lt_iff_gt_iff_le_iff_ge` and its two relatives | open | Obscure; skipped. |
+| `ge_imp_ge_of_le_of_le`, `gt_imp_gt_of_le_of_le`, `ge_imp_gt_of_lt` | open | Same proofs as the ported `posle3trd`, `poslt3trd` with the roles swapped. |
+| `min_def`, `max_def`, `min_le_iff`, `le_max_iff`, all `min`/`max` lemmas | blocked | See lattices: no join or meet on a totally ordered set in the main part. |
+| possible overlap | check | The ported `tosltorge` and `tostri` were not compared with the mathbox theorems `tlt2`, `tlt3`. |
+
+## Groups (`Mathlib.Algebra.Group.Defs`, `Mathlib.Algebra.Group.Basic`)
+
+set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mul_inv_cancel_left`, `inv_mul_cancel_right` | exists | `grpasscan1`, `grpasscan2` |
+| `mul_inv_rev`, `inv_inv`, `inv_inj`, `inv_one` | exists | `grpinvadd`, `grpinvinv`, `grpinv11`, `grpinvid` |
+| `mul_left_cancel_iff`, `mul_right_cancel_iff` | exists | `grplcan`, `grprcan` |
+| `mul_eq_left`, `mul_eq_right` | exists | `grpidrcan`, `grpidlcan` |
+| `inv_eq_iff_mul_eq_one`, `eq_inv_iff_mul_eq_one` | exists | `grpinvid1`, `grpinvid2` |
+| `div_eq_one`, `div_left_inj`, `inv_div`, `div_inv_eq_mul`, `one_div` | exists | `grpsubeq0`, `grpsubrcan`, `grpinvsub`, `grpsubinv`, `grpinvval2` |
+| `div_self'`, `div_one`, `mul_div_assoc`, `div_mul_cancel`, `mul_div_cancel_right` | exists | `grpsubid`, `grpsubid1`, `grpaddsubass`, `grpnpcan`, `grppncan` |
+| `div_mul_div_cancel`, `mul_div_mul_right_eq_div`, `div_div_div_cancel_right` | exists | `grpnpncan`, `grppnpcan2`, `grpnnncan2` |
+| `mul_one_div`, `div_eq_mul_one_div` | reverse | Of `grpsubadd0sub`. |
+| `eq_inv_of_mul_eq_one_left/right`, `eq_of_div_eq_one`, `eq_of_inv_mul_eq_one`, `eq_of_mul_inv_eq_one`, `div_ne_one_of_ne` | reverse | One direction of existing or ported equivalences. |
+| `eq_mul_inv_of_mul_eq`, `eq_inv_mul_of_mul_eq`, `inv_mul_eq_of_eq_mul`, `mul_inv_eq_of_eq_mul`, `eq_mul_of_mul_inv_eq`, `eq_mul_of_inv_mul_eq`, `mul_eq_of_eq_inv_mul`, `mul_eq_of_eq_mul_inv`, `eq_div_of_mul_eq'`, `div_eq_of_eq_mul''`, `eq_mul_of_div_eq`, `mul_eq_of_eq_div` | reverse | One direction of the ported `grpinvmuleq`, `grpmulinveq`, `grpeqinvmul`, `grpeqmulinv`, `grpsubeqadd`, `grpeqsubadd`. |
+| `mul_eq_one_iff_inv_eq`, `mul_eq_one_iff_inv_eq'` | reverse | Of `grpinvid1`, `grpinvid2`. |
+| `one_div_one`, `one_div_mul_one_div_rev` | open | Easy with `grpinvval2`. |
+| `inv_injective`, `inv_involutive`, `inv_bijective`, `mul_left_surjective`, `div_left_injective`, `div_right_injective`, `leftInverse_*` | open | Function-level statements. set.mm has some as `grpinvf1o`, `grplmulf1o`, `grpraddf1o`; the rest need mapping notation and were skipped. |
+| cancel-monoid lemmas (`mul_eq_left` and friends) for monoids | blocked | No cancellative monoid class. Ported for groups instead. |
+
+## Abelian groups (`Mathlib.Algebra.Group.Basic`, commutative sections)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mul_inv`, `inv_div_inv` | exists | `ablinvadd`, `ablsub2inv` |
+| `div_eq_iff_eq_mul'`, `div_eq_iff_comm` | exists | `ablsubadd`, `ablsubsub23` |
+| `mul_div_mul_comm`, `mul_div_right_comm`, `mul_comm_div` | exists | `ablsub4`, `abladdsub`, `ablsubadd23` |
+| `mul_div_cancel_left`, `mul_div_cancel`, `mul_div_mul_left_eq_div` | exists | `ablpncan2`, `ablpncan3`, `ablpnpcan` |
+| `div_div`, `div_right_comm`, `div_div_cancel`, `div_div_div_cancel_left` | exists | `ablsubsub4`, `ablsub32`, `ablnncan`, `ablnnncan1` |
+| `div_div_self'` | exists | Same statement as `div_div_cancel`, so also `ablnncan`. |
+| `div_mul_eq_div_div` | reverse | `ablsubsub4` read right to left. |
+| `div_mul_eq_mul_div` | reverse | `abladdsub` read right to left, with the letters renamed. |
+| `div_mul_div_comm` | reverse | `ablsub4` read right to left. |
+| `div_mul` | reverse | `ablsubsub` read right to left. |
+| `div_eq_of_eq_mul'`, `eq_div_of_mul_eq''`, `eq_mul_of_div_eq'`, `mul_eq_of_eq_div'` | reverse | One direction of `ablsubadd` or of the ported `ableqsubadd`. |
+| `div_eq_div_iff_div_eq_div` | open | Easy from the ported `ablsubeqsub` used twice plus `ablcom`. |
+| `mul_inv_eq_mul_inv_iff_mul_eq_mul`, `inv_mul_eq_inv_mul_iff_mul_eq_mul` | open | The ported `ablsubeqsub` with subtraction unfolded by `grpsubval`. |
+| `one_div_mul_one_div`, `one_div_mul_eq_div`, `div_mul_eq_div_mul_one_div` | open | Easy with `grpinvval2`. |
+| `const_div_involutive` | open | Function-level; skipped. |
+
+## Monoids and group multiples (`Mathlib.Algebra.Group.Basic`, `Mathlib.Algebra.Group.Monoid`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mul_left_comm`, `mul_right_comm`, `mul_mul_mul_comm` | exists | `cmn12`, `cmn32`, `cmn4` |
+| `left_inv_eq_right_inv` | exists | `mndlrinv`, in a mathbox. Not usable from the main part, and not re-proved. |
+| `pow_zero`, `pow_one`, `pow_two`, `mul_pow` | exists | `mulg0`, `mulg1`, `mulg2`, `mulgnn0di` |
+| `one_zpow`, `zpow_neg`, `inv_zpow`, `zpow_add`, `zpow_add_one`, `zpow_mul`, `zpow_mul'` | exists | `mulgz`, `mulgneg`, `mulginvcom`, `mulgdir`, `mulgp1`, `mulgassr`, `mulgass` |
+| `mul_zpow`, `div_zpow` (commutative) | exists | `mulgdi`, `mulgsubdi` |
+| `zpow_neg_coe_of_pos`, `zpow_neg_one` | exists | `mulgnegnn`, `mulgm1` |
+| `inv_zpow'`, `mul_zpow_self` | reverse | Of `mulgneg2`, `mulgp1`. |
+| `zpow_natCast_sub_natCast` | reverse | An instance of `mulgsubdir`. |
+| `zpow_eq_zpow_emod`, `zpow_eq_zpow_emod'` | exists in part | `mulgmodid` covers a positive modulus. Lean's `emod` with zero or negative modulus has no direct match. |
+| `mul_pow_mul`, `pow_mul_pow_eq_one` | hard | Each needs induction on the exponent. |
+| `zpow_induction_left`, `zpow_induction_right` | hard | Induction principles. |
+| `mul_left_iterate`, `mul_right_iterate`, `pow_iterate`, `zpow_iterate` | blocked | No function iteration notation in that section. |
+| `zpow_natCast`, `zpow_ofNat`, `zpow_negSucc` | not applicable | Coercion or definitional facts of Lean. |
+| generalized on purpose | note | `mulgsub1`, `mulg1sub` are stated for all integers; Mathlib states them for natural numbers. |
+
+## Rings (`Mathlib.Algebra.Ring.Defs`, `Ring.Basic`, `Ring.Commute`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `neg_mul`, `mul_neg`, `neg_mul_neg` | exists | `ringmneg1`, `ringmneg2`, `ringm2neg` |
+| `mul_neg_one`, `neg_one_mul` | exists | `ringnegr`, `ringnegl` |
+| `mul_sub`, `sub_mul`, `left_distrib`, `right_distrib` | exists | `ringsubdi`, `ringsubdir`, `ringdi`, `ringdir` |
+| `mul_zero`, `zero_mul` | exists | `ringrz`, `ringlz` |
+| `neg_mul_eq_neg_mul`, `neg_mul_eq_mul_neg`, `neg_eq_neg_one_mul` | reverse | Of the three rows above. |
+| `two_mul` | reverse | Of `ringo2times`. |
+| `mul_two`, `add_mul_self_eq`, `add_sq`, `sub_sq` and other square lemmas | blocked | Need the numeral 2 or powers in a ring, which this section of set.mm does not write that way. |
+| `mul_self_eq_mul_self_iff`, `mul_self_eq_one_iff` | blocked at that anchor | Need no zero divisors. `IDomn` is defined after the basic ring theorems, so they need a later insertion point. |
+| `succ_ne_self`, `pred_ne_self` | blocked at that anchor | Need a nonzero ring, defined later. |
+| `Commute.add_right`, `add_left`, `sub_right`, `sub_left`, `neg_right`, `neg_left`, `neg_one_left` | open | Left out as low value: set.mm proves the centralizer of an element is a subring. |
+| `vieta_formula_quadratic` | open | Not attempted. |
+
+## Ring units and division (`Mathlib.Algebra.Group.Units.*`, `Mathlib.Algebra.Ring.Units`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `divp_self`, `divp_one`, `divp_assoc`, `divp_mul_cancel`, `mul_divp_cancel`, `divp_eq_one_iff_eq`, `divp_add_divp_same` | exists | `dvrid`, `dvr1`, `dvrass`, `dvrcan1`, `dvrcan3`, `dvreq1`, `dvrdir` |
+| `one_divp`, `inv_eq_one_divp` | exists / reverse | `ringinvdv` and its reverse. |
+| `Units.mul_inv_eq_one` | exists | `dvreq1` once division is unfolded. |
+| `eq_divp_iff_mul_eq` | reverse | Of the ported `dvreqmul`. |
+| `Units.inv_eq_of_mul_eq_one_left/right`, `Units.eq_inv_of_mul_eq_one_left/right` | reverse | One direction of the ported `unitlinveq`, `unitrinveq`. |
+| `Units.add_divp`, `Units.divp_add`, `Units.sub_divp`, `Units.divp_sub` | open | Valid and easy; left out only to keep the batch small. |
+| `Units.mul_inv_eq_mul_inv_iff`, `divp_mul_eq_mul_divp`, `divp_eq_divp_iff`, `divp_mul_divp`, `Units.divp_add_divp`, `Units.divp_sub_divp` | open | Need commutativity (`CRing`). `rdivmuldivd` covers one of them. |
+| division ring facts (`mul_inv_cancel_left₀`, `inv_mul_cancel_right₀`, `mul_right_inj'`, `mul_left_inj'`, `inv_eq_zero`, `inv_ne_zero`, `div_self`, `mul_eq_zero`) | open | Follow from the ported unit theorems through `drngunit`. Need an insertion point after `drnginvrrd`. Check `drnginvrn0`, `drngmul0or` first; some exist. |
+| note | overlap | The ported `unitasscan2`, `unitasscan4` are `dvrcan1`, `dvrcan3` with division written as multiplying by the inverse. |
+
+## Ordered monoids and groups (`Mathlib.Algebra.Order.Monoid.Unbundled.Basic`, `Order.Group.Unbundled.Basic`)
+
+set.mm's `oMnd` is a totally ordered monoid whose addition is monotone on the
+right only: `a .<_ b -> ( a .+ c ) .<_ ( b .+ c )`. Left monotonicity needs the
+extra hypothesis `( oppG ` M ) e. oMnd`, or commutativity.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mul_le_mul_right'`, `div_le_div_right` | exists | `omndadd`, `ogrpsub` |
+| `mul_le_mul'` | exists | `omndadd2d` (commutative), `omndadd2rd` (opposite group ordered) |
+| `mul_lt_mul_iff_right`, `mul_lt_mul_iff_left` | exists | `ogrpaddltbi`, `ogrpaddltrbid` |
+| `inv_lt_inv_iff` | exists | `ogrpinvlt`, equivalence written the other way. |
+| `Right.inv_le_one_iff`, `Right.inv_lt_one_iff` | exists | `ogrpinv0le`, `ogrpinv0lt`, equivalence written the other way. |
+| `Left.inv_le_one_iff` and other `Left.*` sign lemmas | reverse | In a group they say the same as the `Right.*` versions already there. |
+| `Right.add_pos`, `Right.mul_lt_one` | covered | Mathlib defines them as aliases; the general forms were ported as `ogrpltadd2`, `ogrpaddlt2`. |
+| `mul_inv_le_iff_le_mul` and relatives | reverse | The ported `ogrpsubleadd`, `ogrplesub` with subtraction written as adding an inverse. |
+| `le_mul_of_one_le_right'`, `mul_le_of_le_one_right'`, `le_mul_of_le_of_one_le`, `div_le_self_iff`, `le_inv_iff_mul_le_one_left`, `inv_le_one'`, `one_le_inv'` | open | Need left monotonicity. State them with `( oppG ` G ) e. oGrp` as `ogrpinvlt` does. |
+| `Right.inv_le_self` and similar, `le_inv_mul_iff_mul_le` and the other left-only `inv_mul` lemmas, `lt_div_comm`, `div_lt_div` | open | Straightforward next additions. |
+| ordered rings and fields | open | `oRing`, `oField` exist in set.mm; nobody has looked yet. |
+
+## Areas nobody has looked at yet
+
+Subgroups and homomorphisms (set.mm is rich there, gaps unknown), ordered rings
+and fields, modules and vector spaces, basic set theory (`Mathlib.Data.Set.Basic`
+against set.mm's own very large set theory, probably low yield), natural number
+and integer arithmetic (the same), topology.

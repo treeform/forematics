@@ -59956,6 +59956,40 @@ $)
   $}
 
   ${
+    $( Two Cartesian products are disjoint iff their first factors or their
+       second factors are disjoint.  Compare ~ xpdisj1 and ~ xpdisj2 .  Ported
+       from theorem "disjoint__prod" in Lean's Mathlib (Mathlib.Data.Set.Prod).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xpdisjb $p |- ( ( ( A X. B ) i^i ( C X. D ) ) = (/) <-> ( ( A i^i C ) =
+        (/) \/ ( B i^i D ) = (/) ) ) $=
+      ( cxp cin c0 wceq wo inxp eqeq1i xpeq0 bitri ) ABECDEFZGHACFZBDFZEZGHOGHP
+      GHINQGABCDJKOPLM $.
+  $}
+
+  ${
+    $( A Cartesian product is included in another iff the factors are
+       included or the first product is empty.  Compare ~ ssxpb , which assumes
+       the first product is nonempty.  Ported from theorem
+       "prod__subset__prod__iff" in Lean's Mathlib (Mathlib.Data.Set.Prod).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ssxpb2 $p |- ( ( A X. B ) C_ ( C X. D ) <-> ( ( A C_ C /\ B C_ D ) \/ (
+        A = (/) \/ B = (/) ) ) ) $=
+      ( cxp wss wa c0 wceq wo wn wne df-ne ssxpb biimpd sylbir com12 orrd xpeq0
+      wi orbi1i orcom bitri sylib xpss12 biimpri 0ss sseq1 mpbiri jaoi impbii
+      syl ) ABEZCDEZFZACFBDFGZAHIBHIJZJZUOUMHIZUPJZURUOUSUPUSKZUOUPVAUMHLZUOUPT
+      UMHMVBUOUPABCDNOPQRUTUQUPJURUSUQUPABSZUAUQUPUBUCUDUPUOUQACBDUEUQUSUOUSUQV
+      CUFUSUOHUNFUNUGUMHUNUHUIULUJUK $.
+  $}
+
+  ${
     $d x y A $.  $d y B $.  $d x y C $.
     $( Two ways to express surjectivity of a restricted and corestricted binary
        relation (intersection of a binary relation with a Cartesian product).

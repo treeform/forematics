@@ -956,7 +956,8 @@ and `agent_zn.py` (anchor `znrrg`). One map `ZRHom` serves both `Nat.cast` and
 | `CharP.cast_eq_zero`, `cast_eq_zero_iff`, `intCast_eq_intCast`, `char_is_prime_or_zero` | exists | `chrid`, `chrdvds`, `chrcong`, `domnchr` |
 | `CharP.char_ne_one`, `ringChar_ne_one` | reverse | One direction of `chrnzr`. |
 | `CharTwo.add_cancel_left`, `add_cancel_right`, `add_eq_zero`, `add_eq_iff_eq_add`, `two_nsmul` | ported | `chrtwoaddcanl`, `chrtwoaddcanr`, `chrtwoadd0b`, `chrtwoaddeq`, `chrtwomulg2` (`agent_chr2.py`). |
-| `CharTwo.intCast_cases`, `natCast_cases` and relatives | open | Not attempted. |
+| `CharTwo.intCast_cases`, `intCast_eq_ite` | ported | `chrtwozrh01`, `chrtwozrhif` (`agent_chr3.py`); the natural number forms are covered. |
+| `CharTwo.range_intCast`, `natCast_eq_mod` | open | Not attempted. |
 | `add_pow_char` and relatives | exists in a mathbox / hard | `freshmansdream` for commutative rings. |
 | `ZMod.intCast_zmod_eq_zero_iff_dvd`, `intCast_eq_intCast_iff_dvd_sub`, `card`, `intCast_surjective`, `ringChar_zmod_n` | exists | `zndvds0`, `zndvds`, `znhash`, `znzrhfo`, `znchr` |
 | `ZMod.val_*`, `ZMod.cast_*`, `ne_neg_self` | blocked | No `val` or lift map out of `Z/nZ`. |
@@ -1008,8 +1009,8 @@ statement shape in closed, inference and deduction forms before adding more.
 | `preimage_range`, `preimage_inter_range`, `preimage_singleton_nonempty`, `subset_preimage_image` | exists | `cnvimarndm`, `fimacnvinrn`, `inisegn0`, `dminss` |
 | `Nonempty.preimage'`, `subset_image_sdiff` | exists in a mathbox | `preiman0`, `imadifss` |
 | `image_preimage_inter`, `range_sdiff_image`, `image_inter_nonempty_iff`, `disjoint_image_right` | covered / reverse | Commuted or negated forms of the ported ones. |
-| `insert_image_compl_eq_range` | open | Possible for `F Fn A`; not done. |
-| `InjOn.comp`, `BijOn.comp`, `InjOn.image_inter` | open | Need restriction bookkeeping. |
+| `insert_image_compl_eq_range`, `InjOn.comp`, `InjOn.image_inter` | ported | `fnimadifsn`, `funcnvresco`, `imainres` (`agent_ima2.py`); InjOn is `Fun `' ( F |` A )`. |
+| `BijOn.comp` | open | Not attempted. |
 | `image_symmDiff`, subtype, `Sum`, `Option` lemmas | blocked | No matching notion in the main part. |
 
 ## Real numbers as an ordered field (`Mathlib.Algebra.Order.Field.Basic`, `Order.Ring.Abs`, `Order.Group.MinMax`, `Order.Monoid.Unbundled.MinMax`)
@@ -1032,9 +1033,9 @@ min. set.mm is very dense here; search by statement shape before adding more.
 | primed `c * a` forms of the negative-divisor lemmas, `inv_le_inv_of_neg` | covered | Commuted or `( 1 / A )` forms of the ported ones. |
 | `one_lt_div_of_neg`, `div_lt_one_of_neg`, `mul_le_mul_right_of_neg`, `mul_pos_iff`, `div_pos_iff`, `div_neg_iff`, `div_nonneg_iff`, `div_nonpos_iff` | ported | `agent_rofdiv2.py` (anchor `recltneg1d`); the division forms assume `B =/= 0`. |
 | `mul_neg_iff`, `mul_nonneg_iff`, `mul_nonpos_iff`, `mul_lt_mul_right_of_neg`, `mul_self_nonneg`, `mul_self_eq_zero`, `mul_self_le_mul_self_iff`, `mul_self_inj` | exists | `mul2lt0bi`, `mulge0b`, `mulle0b`, `ltmulneg`, `msqge0`, `msq0d`, `le2msq`, `msq11` |
-| `one_div_le_of_neg`, `one_div_lt_of_neg`, `le_one_div_of_neg`, `lt_one_div_of_neg`, `mul_le_mul_of_nonpos_of_nonpos` | open | Not done. |
+| `one_div_le_of_neg`, `le_one_div_of_neg`, `lt_one_div_of_neg`, `mul_le_mul_of_nonpos_of_nonpos` | ported | `lerec1negd`, `lerec2negd`, `ltrec2negd`, `lemul12negd` (`agent_rofdiv3.py`). `one_div_lt_of_neg` is the mathbox `ltdiv23neg`. |
 | `min_neg_neg`, `max_sub_sub_right`, `min_sub_sub_right`, `min_mul_of_nonneg`, `max_div_div_right`, `min_div_div_right`, `max_comm`, `min_comm`, `le_max_iff`, `lt_max_iff`, `min_le_iff`, `min_lt_iff`, `max_le_max`, `min_le_min`, `abs_eq_self`, `abs_nonpos_iff`, `abs_eq_abs` | ported | `agent_rofmax.py` (anchor `absmaxdifled`). |
-| `max_lt_max`, `neg_abs_le`, `abs_eq`, `abs_eq_neg_self`, `abs_le_max_abs_abs`, `abs_eq_max_neg`, `max_eq_left_iff`, `min_eq_left_iff`, `min_le_max`, `max_assoc`, `max_left_comm`, `max_min_distrib_left`, `min_max_distrib_left` | open | Absent from set.mm; not done yet. |
+| `max_lt_max`, `neg_abs_le`, `abs_eq`, `abs_eq_neg_self`, `abs_le_max_abs_abs`, `abs_eq_max_neg`, `max_eq_left_iff`, `min_eq_left_iff`, `min_le_max`, `max_assoc`, `max_left_comm`, `max_min_distrib_left` | ported | `agent_rofmax2.py` (anchor `abseqabsd`). `min_max_distrib_left` is a generated name with no literal use. |
 | `min_lt_min`, `le_abs`, `lt_abs` | naming | Generated names with no literal use found in Mathlib. |
 | `sq_lt_one_iff_abs_lt_one`, `one_le_sq_iff_one_le_abs`, `one_lt_sq_iff_one_lt_abs` | ported | `sqabslt1d`, `sqabsge1d`, `sqabsgt1d`. |
 | `abs_max_sub_max_le_max`, `abs_min_sub_min_le_max` | ported | `absmax2difled`, `absmin2difled`. |
@@ -1080,9 +1081,7 @@ reals where Lean truncates at zero; the ported inequalities hold in both.
 | `card_erase_le`, `card_filter_le`, `card_erase_lt_of_mem` | exists | Instances of `hashss`, `hashpss`. |
 | `card_image_of_injOn`, `card_le_card_of_injOn`, pigeonhole | exists | `hashimaf1` (mathbox), `hashf1rn`, `hashf1dmcdm`, `fphpd` |
 | `Finite.injective_iff_surjective`, `card_product`, `card_powerset` | exists | `f1finf1o`, `fofinf1o`, `hashxp`, `hashpw` |
-| `two_lt_card`, `two_lt_card_iff` | open | Only the forward directions `hashgt23el`, `hashge3el3dif` exist. |
-| `card_le_one_iff_subset_singleton`, `card_le_card_of_surjOn` | open | From the ported `hashle1ral`, `hashimale`. |
-| `card_sub_card_eq`, `card_filter_eq_iff`, `card_filter_eq_zero_iff`, `inter_nonempty_of_card_lt_card_add_card` | open | Not done. |
+| `two_lt_card`, `card_le_one_iff_subset_singleton`, `card_le_card_of_surjOn`, `card_sub_card_eq`, `card_filter_eq_iff`, `card_filter_eq_zero_iff`, `inter_nonempty_of_card_lt_card_add_card` | ported | `agent_hashcard2.py` (anchor `hashsseqb`). |
 | `exists_subset_card_eq`, `exists_subsuperset_card_eq` | hard | Need induction. |
 
 ## Algebra of sets (`Mathlib.Data.Set.Basic`, `Order.BooleanAlgebra.Set`, `Data.Set.Insert`, `Lattice.*`, `Order.SymmDiff`, `Data.Set.Prod`)
@@ -1098,8 +1097,7 @@ present. Many Mathlib names are now `sdiff_*`.
 | `subset_sdiff_singleton`, `pair_eq_pair_iff`, `pair_comm` | exists | `ssdifsn`, `preq12b`, `prcom` |
 | `symmDiff_comm`, `symmDiff_self`, `symmDiff_bot`, `symmDiff_assoc`, `symmDiff_eq_sup_sdiff_inf`, `mem_symmDiff` | exists | `symdifcom`, `symdifid`, `symdif0`, `symdifass`, `dfsymdif3`, `elsymdif` |
 | `symmDiff_symmDiff_cancel_left`, `symmDiff_right_inj`, `symmDiff_of_ge`, `inter_symmDiff_distrib_right`, `symmDiff_nonempty` | covered | Commuted or negated forms of the ported ones. |
-| `symmDiff_left_comm`, `symmDiff_right_comm`, `symmDiff_symmDiff_symmDiff_comm`, `symmDiff_eq_left`, `symmDiff_sdiff_eq_sup`, `symmDiff_symmDiff_inf`, `le_symmDiff_iff_left`, `sup_sdiff_symmDiff` | open | Absent; short proofs are known. |
-| `symmDiff_eq_iff_sdiff_eq`, `union_symmDiff_subset`, `symmDiff_union_subset`, `sdiff_symmDiff` | open | Absent; need case work. |
+| `symmDiff_left_comm`, `symmDiff_right_comm`, `symmDiff_symmDiff_symmDiff_comm`, `symmDiff_eq_left`, `symmDiff_sdiff_eq_sup`, `symmDiff_symmDiff_inf`, `le_symmDiff_iff_left`, `sup_sdiff_symmDiff`, `symmDiff_eq_iff_sdiff_eq`, `union_symmDiff_subset`, `symmDiff_union_subset`, `sdiff_symmDiff` | ported | `agent_setalg3.py` (anchor `pssunsn`). |
 | indexed unions and intersections (`iUnion_inter`, `iUnion_union_distrib`, `union_iInter`, `iUnion_diff`, `diff_iInter`, `iUnion_subset_iff`, `iUnion_comm`, `biUnion_insert`) | exists | `iunin1`, `iunun`, `iinun2`, `iundif1`, `iindif2`, `iunss`, `iuncom`, `iunxunsn` |
 | `sUnion_union`, `sInter_union`, `sUnion_pair`, `sUnion_subset_iff`, `subset_sInter_iff` | exists | `uniun`, `intun`, `unipr`, `unissb`, `ssint` |
 | `prod_inter_prod`, `prod_union`, `prod_diff_prod`, `prod_eq_empty_iff`, `prod_subset_prod_iff'` | exists | `inxp`, `xpundi`, `difxp`, `xpeq0`, `ssxpb` |
@@ -1117,13 +1115,15 @@ existed, and in prime powers.
 | `Nat.gcd_right_comm`, `Nat.Coprime.dvd_mul_right` | exists in a mathbox | `gcd32`, `coprmdvdsb` |
 | commuted siblings of the ported lemmas (`gcd_gcd_gcd_left`, `gcd_pow_right_dvd_pow_gcd`, `gcd_eq_of_dvd_sub_left`, `dvd_lcm_of_dvd_right`, `lcm_eq_right_iff`, `IsCoprime.mul_left_iff`) | covered | |
 | `lcm_comm`, `lcm_assoc`, `lcm_dvd_iff`, `dvd_lcm_left`, `lcm_eq_zero_iff`, `lcm_same`, `lcm_neg` | exists | `lcmcom`, `lcmass`, `lcmdvdsb`, `dvdslcm`, `lcmeq0`, `lcmid`, `lcmneg` |
-| `lcm_mul_left`, `lcm_mul_right` | open | Needs a zero case split and division, about 45 steps. |
+| `lcm_mul_left`, `lcm_mul_right` | hard | No route under 50 steps: zero cases plus cancelling against `lcmgcd`. |
 | `IsCoprime.mul_dvd`, `dvd_of_dvd_mul_left`, `mul_left`, `pow`, `Nat.Coprime.of_dvd_left`, `Nat.coprime_pow_left_iff` | exists | `coprmdvds2`, `coprmdvds`, `rpmul`, `rpexp12i`, `rpdvds`, `rpexp` |
 | `IsCoprime.add_mul_*`, `Nat.coprime_add_*` | covered | `gcdaddm`, `gcdadd`, and the ported `gcdcongrd`. |
 | `Nat.Prime.eq_one_or_self_of_dvd`, `two_le`, `dvd_mul`, `dvd_of_dvd_pow`, `eq_two_or_odd`, `coprime_iff_not_dvd`, `coprime_primes`, `exists_prime_and_dvd`, `exists_infinite_primes`, `not_prime_mul` | exists | `dvdsprime`, `prmuz2`, `euclemma`, `prmdvdsexp`, `prm2orodd`, `coprm`, `prmrp`, `exprmfct`, `prmunb`, `nprm` |
-| `Nat.Prime.mul_eq_prime_sq_iff`, `Nat.dvd_prime_pow`, `Nat.eq_or_coprime_of_le_prime`, `minFac` lemmas | open | Not done; check `dvdsprmpweq` first. |
+| `Nat.dvd_prime_pow`, `Nat.eq_or_coprime_of_le_prime` | ported | `dvdsprmpwbd`, `prmeqorrpd` (`agent_ntprm2.py`). |
+| `Nat.Prime.mul_eq_prime_sq_iff` | hard | Case split and cancellation, over 60 steps. |
+| `minFac` lemmas | open | Not done. |
 | `Int.even_mul`, `even_add_one`, `even_or_odd` | exists | `euclemma` with `2prm`, `oddp1even`, `zeo5` |
-| `Int.even_add`, `Int.even_sub`, `Int.odd_sub`, `Int.odd_pow` | open | Iff forms are absent. |
+| `Int.even_add`, `Int.even_sub`, `Int.odd_sub`, `Int.odd_pow` | ported | `2dvdsaddbd`, `2dvdssubbd`, `n2dvdssubbd`, `n2dvdsexpbd`. |
 
 ## p-groups and binary products of groups (`Mathlib.GroupTheory.PGroup`, `Algebra.Group.Prod`)
 
@@ -1135,13 +1135,14 @@ constructions.
 | Mathlib | Status | Note |
 |---|---|---|
 | `IsPGroup.iff_orderOf`, `of_card`, `of_bot`, `iff_card`, `exists_card_eq`, `to_subgroup` | exists | `ispgp`, `pgpfi1`, `pgp0`, `pgpfi`, `pgphash`, `subgpgp` |
-| `IsPGroup.nontrivial_iff_card`, `disjoint_of_ne`, `of_card_dvd_pow` | open | Short with the ported `pgpin1`, `pgpgexdvds`. |
+| `IsPGroup.nontrivial_iff_card`, `disjoint_of_ne`, `of_card_dvd_pow` | ported | `pgpgt1b`, `pgpdisj`, `pgphashdvds` (`agent_pgp2.py`). |
 | `IsPGroup.comap_of_ker_isPGroup`, `to_sup_of_normal_*` | open | Not attempted. |
 | `IsPGroup.card_orbit`, `card_modEq_card_fixedPoints` | open | Need counting over group actions. |
 | `IsPGroup.center_nontrivial`, `bot_lt_center` | hard | No class equation in set.mm. |
 | `Prod.fst_mul`, `mk_mul_mk`, `fst_one`, `inv_mk`, `mk_div_mk` | exists | `xpsadd`, `xpsmnd0`, `xpsinv`, `xpsgrpsub` |
 | `Commute.prod` | reverse | One direction of `xpscomm`. |
-| `MonoidHom.prodMap`, `coprod`, `prod_unique`, `fst_comp_inl` | open | Not attempted. |
+| `MonoidHom.fst_comp_inl`, `snd_comp_inl`, `fst_comp_inr`, `snd_comp_inr`, `prodMap` (construction) | ported | `agent_xpsghm2.py` (anchor `xpsabl`). |
+| `MonoidHom.coprod`, `prod_unique` | open | Not attempted. |
 
 ## Powers and square roots of reals (`Mathlib.Algebra.Order.GroupWithZero.Basic`, `Order.Ring.Basic`, `Order.Ring.Abs`, `Ring.Parity`, `Analysis.Real.Sqrt`)
 

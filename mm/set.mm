@@ -349135,6 +349135,58 @@ $)
   $}
 
   ${
+    $( A subset belongs to an ultrafilter if and only if its complement does
+       not.  Compare ~ ufilb .  Ported from theorem "compl__notMem__iff" in
+       Lean's Mathlib (Mathlib.Order.Filter.Ultrafilter.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ufilb2 $p |- ( ( F e. ( UFil ` X ) /\ S C_ X ) -> ( -. ( X \ S ) e. F
+        <-> S e. F ) ) $=
+      ( cufil cfv wcel wss wa cdif ufilb con1bid ) BCDEFACGHABFCAIBFABCJK $.
+  $}
+
+  ${
+    $( The difference of two subsets belongs to an ultrafilter if and only
+       if the first set belongs to it and the second does not.  Ported from
+       theorem "sdiff__mem__iff" in Lean's Mathlib
+       (Mathlib.Order.Filter.Ultrafilter.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ufildif $p |- ( ( F e. ( UFil ` X ) /\ A C_ X /\ B C_ X ) -> ( ( A \ B
+        ) e. F <-> ( A e. F /\ -. B e. F ) ) ) $=
+      ( cfv wcel wss wa simpl1 syl simpl2 difss a1i filss syl13anc ssdif simpl3
+      cdif syl2anc cin cufil w3a wn ufilfil simpr wb ufilb mpbird simprl simprr
+      cfil jca mpbid filin syl3anc sstrid indif2 inss1 ax-mp eqsstri impbida )
+      CDUAEFZADGZBDGZUBZABRZCFZACFZBCFUCZHZVEVGHZVHVIVKCDUKEFZVGVCVFAGZVHVKVBVL
+      VBVCVDVGIZCDUDZJZVEVGUEZVBVCVDVGKZVMVKABLZMVFACDNOVKVIDBRZCFZVKVLVGVTDGZV
+      FVTGZWAVPVQWBVKDBLMVKVCWCVRADBPJVFVTCDNOVKVBVDVIWAUFZVNVBVCVDVGQBCDUGZSUH
+      ULVEVJHZVLAVTTZCFZVFDGWGVFGZVGWFVBVLVBVCVDVJIZVOJZWFVLVHWAWHWKVEVHVIUIWFV
+      IWAVEVHVIUJWFVBVDWDWJVBVCVDVJQWESUMAVTCDUNUOWFVFADVSVBVCVDVJKUPWIWFWGADTZ
+      BRZVFADBUQWLAGWMVFGADURWLABPUSUTMWGVFCDNOVA $.
+  $}
+
+  ${
+    $( One ultrafilter is included in another if and only if they are equal.
+       Compare ~ ufilmax .  Ported from theorem "coe__le__coe" in Lean's
+       Mathlib (Mathlib.Order.Filter.Ultrafilter.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ufilsseq $p |- ( ( F e. ( UFil ` X ) /\ G e. ( UFil ` X ) ) -> ( F C_ G
+        <-> F = G ) ) $=
+      ( cufil cfv wcel wa wss wceq cfil simpll simplr ufilfil syl simpr ufilmax
+      syl3anc eqimss adantl impbida ) ACDEZFZBUAFZGZABHZABIZUDUEGZUBBCJEFZUEUFU
+      BUCUEKUGUCUHUBUCUELBCMNUDUEOABCPQUFUEUDABRST $.
+  $}
+
+  ${
     $d x A $.  $d x L $.  $d x Y $.
     $( Conditions for the trace of an ultrafilter ` L ` to be an ultrafilter.
        (Contributed by Mario Carneiro, 27-Aug-2015.) $)

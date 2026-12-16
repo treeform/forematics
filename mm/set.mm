@@ -335767,6 +335767,415 @@ $)
   $}
 
   ${
+    ntrundif2.1 $e |- X = U. J $.
+    $( The interior of a union, intersected with the interior of the
+       complement of the second set, is included in the interior of the first
+       set.  Compare ~ ntrundif .  Ported from theorem
+       "interior__union__inter__interior__compl__right__subset" in Lean's
+       Mathlib (Mathlib.Topology.Closure).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntrundif2 $p |- ( ( J e. Top /\ A C_ X /\ B C_ X ) -> ( ( ( int ` J ) `
+        ( A u. B ) ) i^i ( ( int ` J ) ` ( X \ B ) ) ) C_ ( ( int ` J ) ` A ) )
+        $=
+      ( ctop wcel wss w3a cun cnt cfv cin uncom fveq2i ineq1i ntrundif eqsstrid
+      cdif 3com23 ) CFGZADHZBDHZIABJZCKLZLZDBSUELZMBAJZUELZUGMZAUELZUFUIUGUDUHU
+      EABNOPUAUCUBUJUKHBACDEQTR $.
+  $}
+
+  ${
+    $d o J $.
+    $d o S $.
+    $d o T $.
+    $d o X $.
+    ntrssopn.1 $e |- X = U. J $.
+    $( The interior of a set is included in another set iff every open set
+       included in the first set is included in the second.  Compare ~ ntrssex
+       .  Ported from theorem "interior__subset__iff" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntrssopn $p |- ( ( J e. Top /\ S C_ X ) -> ( ( ( int ` J ) ` S ) C_ T
+        <-> A. o e. J ( o C_ S -> o C_ T ) ) ) $=
+      ( ctop wcel wss wa cnt cfv cv wi wral simplll simplr simpr ex sseq1 ssntr
+      jca syl2anc simpllr sstrd ralrimiva ntrss2 ntropn wceq imbi12d rspcv mpid
+      syl impbid ) DGHAEIJZADKLLZBIZCMZAIZURBIZNZCDOZUOUQVBUOUQJZVACDVCURDHZJZU
+      SUTVEUSJZURUPBVFUOVDUSJURUPIUOUQVDUSPVFVDUSVCVDUSQVEUSRUBADUREFUAUCUOUQVD
+      USUDUESUFSUOVBUPAIZUQADEFUGUOUPDHVBVGUQNZNADEFUHVAVHCUPDURUPUIUSVGUTUQURU
+      PATURUPBTUJUKUMULUN $.
+  $}
+
+  ${
+    $d x J $.
+    $d x X $.
+    ntrfn.1 $e |- X = U. J $.
+    $( The interior function of a topology is a function on the subsets of
+       the base set.  Compare ~ clsf .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntrfn $p |- ( J e. Top -> ( int ` J ) Fn ~P X ) $=
+      ( vx ctop wcel cnt cfv cpw wfn cv cuni cmpt vpwex inex2 uniex eqid fnmpti
+      cin ntrfval fneq1d mpbiri ) AEFZAGHZBIZJDUEADKIZSZLZMZUEJDUEUHUIUGUFADNOP
+      UIQRUCUEUDUIDABCTUAUB $.
+  $}
+
+  ${
+    $d x J $.
+    $d x X $.
+    ntrrnopn.1 $e |- X = U. J $.
+    $( The open sets of a topology are exactly the interiors of subsets of
+       the base set.  Compare ~ ntropn and ~ isopn3i .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ntrrnopn $p |- ( J e. Top -> ran ( int ` J ) = J ) $=
+      ( vx ctop wcel cnt cfv crn cpw wfn cv wral wss ntrfn simpl elpwid syl2anc
+      wa simpr ntropn ralrimiva fnfvrnss isopn3i adantr eltopss sylibr fnfvelrn
+      velpw eqeltrrd ex ssrdv eqssd ) AEFZAGHZIZAUNUOBJZKZDLZUOHZAFZDUQMUPANABC
+      OZUNVADUQUNUSUQFZSZUNUSBNZVAUNVCPVDUSBUNVCTQUSABCUARUBDUQAUOUCRUNDAUPUNUS
+      AFZUSUPFUNVFSZUTUSUPUSAUDVGURVCUTUPFUNURVFVBUEVGVEVCUSABCUFDBUIUGUQUSUOUH
+      RUJUKULUM $.
+  $}
+
+  ${
+    $d x J $.
+    $d x X $.
+    clsrncld.1 $e |- X = U. J $.
+    $( The closed sets of a topology are exactly the closures of subsets of
+       the base set.  Compare ~ clsf and ~ cldcls .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clsrncld $p |- ( J e. Top -> ran ( cls ` J ) = ( Clsd ` J ) ) $=
+      ( vx ctop wcel ccl cfv crn ccld cpw wf wss clsf frn syl cv wa wceq simpr
+      cldcls wfn ffn adantr cldss velpw sylibr fnfvelrn eqeltrrd ex ssrdv eqssd
+      syl2anc ) AEFZAGHZIZAJHZUNBKZUQUOLZUPUQMABCNZURUQUOOPUNDUQUPUNDQZUQFZVAUP
+      FUNVBRZVAUOHZVAUPVCVBVDVASUNVBTZVAAUAPVCUOURUBZVAURFZVDUPFUNVFVBUNUSVFUTU
+      RUQUOUCPUDVCVABMZVGVCVBVHVEVAABCUEPDBUFUGURVAUOUHUMUIUJUKUL $.
+  $}
+
+  ${
+    $d x y J $.
+    $d x y X $.
+    $d x ps $.
+    $d y ph $.
+    opnralntr.1 $e |- X = U. J $.
+    opnralntr.2 $e |- ( x = ( ( int ` J ) ` y ) -> ( ph <-> ps ) ) $.
+    $( A property holds for all open sets iff it holds for the interiors of
+       all subsets.  Ported from theorem "forall__isOpen__iff" in Lean's
+       Mathlib (Mathlib.Topology.Closure).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnralntr $p |- ( J e. Top -> ( A. x e. J ph <-> A. y e. ~P X ps ) ) $=
+      ( ctop wcel cnt cfv crn wral cpw ntrrnopn raleqdv wfn wb ntrfn syl bitr3d
+      ralrn ) EIJZACEKLZMZNZACENBDFOZNZUDACUFEEFGPQUDUEUHRUGUISEFGTABCDUHUEHUCU
+      AUB $.
+  $}
+
+  ${
+    $d x y J $.
+    $d x y X $.
+    $d x ps $.
+    $d y ph $.
+    opnrexntr.1 $e |- X = U. J $.
+    opnrexntr.2 $e |- ( x = ( ( int ` J ) ` y ) -> ( ph <-> ps ) ) $.
+    $( A property holds for some open set iff it holds for the interior of
+       some subset.  Ported from theorem "exists__isOpen__iff" in Lean's
+       Mathlib (Mathlib.Topology.Closure).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnrexntr $p |- ( J e. Top -> ( E. x e. J ph <-> E. y e. ~P X ps ) ) $=
+      ( ctop wcel cnt cfv crn wrex cpw ntrrnopn rexeqdv wfn wb ntrfn syl bitr3d
+      rexrn ) EIJZACEKLZMZNZACENBDFOZNZUDACUFEEFGPQUDUEUHRUGUISEFGTABCDUHUEHUCU
+      AUB $.
+  $}
+
+  ${
+    $d x y J $.
+    $d x y X $.
+    $d x ps $.
+    $d y ph $.
+    cldralcls.1 $e |- X = U. J $.
+    cldralcls.2 $e |- ( x = ( ( cls ` J ) ` y ) -> ( ph <-> ps ) ) $.
+    $( A property holds for all closed sets iff it holds for the closures of
+       all subsets.  Ported from theorem "forall__isClosed__iff" in Lean's
+       Mathlib (Mathlib.Topology.Closure).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cldralcls $p |- ( J e. Top -> ( A. x e. ( Clsd ` J ) ph <-> A. y e. ~P
+        X ps ) ) $=
+      ( ctop wcel ccl cfv crn wral ccld cpw clsrncld raleqdv wfn syl wb wf clsf
+      ffn ralrn bitr3d ) EIJZACEKLZMZNZACEOLZNBDFPZNZUGACUIUKEFGQRUGUHULSZUJUMU
+      AUGULUKUHUBUNEFGUCULUKUHUDTABCDULUHHUETUF $.
+  $}
+
+  ${
+    $d x y J $.
+    $d x y X $.
+    $d x ps $.
+    $d y ph $.
+    cldrexcls.1 $e |- X = U. J $.
+    cldrexcls.2 $e |- ( x = ( ( cls ` J ) ` y ) -> ( ph <-> ps ) ) $.
+    $( A property holds for some closed set iff it holds for the closure of
+       some subset.  Ported from theorem "exists__isClosed__iff" in Lean's
+       Mathlib (Mathlib.Topology.Closure).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cldrexcls $p |- ( J e. Top -> ( E. x e. ( Clsd ` J ) ph <-> E. y e. ~P
+        X ps ) ) $=
+      ( ctop wcel ccl cfv crn wrex ccld cpw clsrncld rexeqdv wfn syl wb wf clsf
+      ffn rexrn bitr3d ) EIJZACEKLZMZNZACEOLZNBDFPZNZUGACUIUKEFGQRUGUHULSZUJUMU
+      AUGULUKUHUBUNEFGUCULUKUHUDTABCDULUHHUETUF $.
+  $}
+
+  ${
+    ntruncld.1 $e |- X = U. J $.
+    $( The interior of the union of a closed set and another set is included
+       in the union of the closed set and the interior of the other set.
+       Ported from theorem "IsClosed.interior__union__left" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntruncld $p |- ( ( C e. ( Clsd ` J ) /\ T C_ X ) -> ( ( int ` J ) ` ( C
+        u. T ) ) C_ ( C u. ( ( int ` J ) ` T ) ) ) $=
+      ( ccld cfv wcel wss wa cun cnt cdif ctop simpl cldrcl syl syl2anc ssundif
+      simpr cldss unssd ntropn difopn ntrss2 sylib ssntr syl22anc sylibr ) ACFG
+      HZBDIZJZABKZCLGZGZAMZBUNGZIZUOAUQKIULCNHZUKUPCHZUPBIZURULUJUSUJUKOZACPQZU
+      JUKTZULUOCHZUJUTULUSUMDIZVEVCULABDULUJADIVBACDEUAQVDUBZUMCDEUCRVBUOACDEUD
+      RULUOUMIZVAULUSVFVHVCVGUMCDEUERUOABSUFBCUPDEUGUHUOAUQSUI $.
+  $}
+
+  ${
+    ntruncld2.1 $e |- X = U. J $.
+    $( The interior of the union of a set and a closed set is included in
+       the union of the interior of the set and the closed set.  Compare ~
+       ntruncld .  Ported from theorem "IsClosed.interior__union__right" in
+       Lean's Mathlib (Mathlib.Topology.Neighborhoods).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ntruncld2 $p |- ( ( S C_ X /\ C e. ( Clsd ` J ) ) -> ( ( int ` J ) ` (
+        S u. C ) ) C_ ( ( ( int ` J ) ` S ) u. C ) ) $=
+      ( wss ccld cfv wcel wa cun uncom fveq2i ntruncld ancoms eqsstrid sseqtrdi
+      cnt ) BDFZACGHIZJZBAKZCRHZHZABUCHZKZUEAKUAUDABKZUCHZUFUBUGUCBALMTSUHUFFAB
+      CDENOPAUELQ $.
+  $}
+
+  ${
+    ntrun0cld.1 $e |- X = U. J $.
+    $( Adding a set with empty interior to a closed set does not change the
+       interior.  Compare ~ ntruncld .  Ported from theorem
+       "interior__union__isClosed__of__interior__empty" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntrun0cld $p |- ( ( C e. ( Clsd ` J ) /\ T C_ X /\ ( ( int ` J ) ` T )
+        = (/) ) -> ( ( int ` J ) ` ( C u. T ) ) = ( ( int ` J ) ` C ) ) $=
+      ( ccld cfv wcel wss cnt wceq w3a cun ctop simp1 cldrcl syl cldss syl2anc
+      c0 simp2 unssd ntropn ntruncld simp3 uneq2d eqtrdi sseqtrd ssntr syl22anc
+      un0 ssun1 a1i ntrss syl3anc eqssd ) ACFGHZBDIZBCJGZGZTKZLZABMZUSGZAUSGZVB
+      CNHZADIZVDCHZVDAIVDVEIVBUQVFUQURVAOZACPQZVBUQVGVIACDERQZVBVFVCDIZVHVJVBAB
+      DVKUQURVAUAZUBZVCCDEUCSVBVDAUTMZAVBUQURVDVOIVIVMABCDEUDSVBVOATMAVBUTTAUQU
+      RVAUEUFAUKUGUHACVDDEUIUJVBVFVLAVCIZVEVDIVJVNVPVBABULUMVCACDEUNUOUP $.
+  $}
+
+  ${
+    $d x J $.
+    $d x S $.
+    $d x O $.
+    $d x X $.
+    clsinopnn0.1 $e |- X = U. J $.
+    $( The closure of a set meets an open set iff the set itself meets it.
+       Compare ~ clsndisj .  Ported from theorem
+       "closure__inter__open__nonempty__iff" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clsinopnn0 $p |- ( ( J e. Top /\ S C_ X /\ O e. J ) -> ( ( ( ( cls ` J
+        ) ` S ) i^i O ) =/= (/) <-> ( S i^i O ) =/= (/) ) ) $=
+      ( vx ctop wcel wss w3a ccl cfv cin c0 wne cv wex n0 wa ex simpl1 clsndisj
+      simpl2 simpr elin sylib simpld simpl3 simprd syl32anc incom neeq1i sylibr
+      exlimdv biimtrid sscls 3adant3 ssrin syl ssn0 sylan impbid ) BGHZADIZCBHZ
+      JZABKLLZCMZNOZACMZNOZVIFPZVHHZFQVFVKFVHRVFVMVKFVFVMVKVFVMSZCAMZNOZVKVNVCV
+      DVLVGHZVEVLCHZVPVCVDVEVMUAVCVDVEVMUCVNVQVRVNVMVQVRSVFVMUDVLVGCUEUFZUGVCVD
+      VEVMUHVNVQVRVSUIVLACBDEUBUJVJVONACUKULUMTUNUOVFVKVIVFVJVHIZVKVIVFAVGIZVTV
+      CVDWAVEABDEUPUQAVGCURUSVJVHUTVATVB $.
+  $}
+
+  ${
+    clsinopn0.1 $e |- X = U. J $.
+    $( If a set does not meet an open set, neither does its closure.
+       Compare ~ clsinopnn0 .  Ported from theorem "Disjoint.closure__left" in
+       Lean's Mathlib (Mathlib.Topology.Closure).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clsinopn0 $p |- ( ( ( J e. Top /\ S C_ X /\ O e. J ) /\ ( S i^i O ) =
+        (/) ) -> ( ( ( cls ` J ) ` S ) i^i O ) = (/) ) $=
+      ( ctop wcel wss w3a ccl cfv cin c0 wceq clsinopnn0 necon4bid biimpar ) BF
+      GADHCBGIZABJKKCLZMNACLZMNRSMTMABCDEOPQ $.
+  $}
+
+  ${
+    opnincls0.1 $e |- X = U. J $.
+    $( If an open set does not meet a set, it does not meet its closure.
+       Compare ~ clsinopn0 .  Ported from theorem "Disjoint.closure__right" in
+       Lean's Mathlib (Mathlib.Topology.Closure).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    opnincls0 $p |- ( ( ( J e. Top /\ S C_ X /\ O e. J ) /\ ( O i^i S ) =
+        (/) ) -> ( O i^i ( ( cls ` J ) ` S ) ) = (/) ) $=
+      ( ctop wcel wss w3a cin c0 wa ccl cfv incom eqeq1i anbi2i clsinopn0 sylbi
+      wceq eqtrid ) BFGADHCBGIZCAJZKTZLZCABMNNZJUFCJZKCUFOUEUBACJZKTZLUGKTUDUIU
+      BUCUHKCAOPQABCDERSUA $.
+  $}
+
+  ${
+    opnincls.1 $e |- X = U. J $.
+    $( The intersection of an open set and the closure of a set is included
+       in the closure of their intersection.  Ported from theorem
+       "IsOpen.inter__closure" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnincls $p |- ( ( J e. Top /\ S C_ X /\ O e. J ) -> ( O i^i ( ( cls `
+        J ) ` S ) ) C_ ( ( cls ` J ) ` ( O i^i S ) ) ) $=
+      ( ctop wcel wss w3a ccl cfv cin cdif cun difdif2 wceq syl2anc sylib incom
+      c0 simp1 simp2 clsss3 ssdif0 uneq1d 0un eqtrdi eqtrid eqtr4di ccld opncld
+      simp3 inss2 sstrid clscld uncld uncom inundif eqtri ssdifd sscls eqsstrid
+      unss12 eqsstrrid clsss2 ssundif eqsstrrd ) BFGZADHZCBGZIZCABJKZKZLZVMDCMZ
+      MZCALZVLKZVKVPVMCLZVNVKVPVMDMZVSNZVSVMDCOVKWATVSNVSVKVTTVSVKVMDHZVTTPVKVH
+      VIWBVHVIVJUAZVHVIVJUBZABDEUCQVMDUDRUEVSUFUGUHCVMSUIVKVMVOVRNZHZVPVRHVKWEB
+      UJKZGZAWEHWFVKVOWGGZVRWGGZWHVKVHVJWIWCVHVIVJULCBDEUKQVKVHVQDHZWJWCVKVQADC
+      AUMWDUNZVQBDEUOQVOVRBUPQVKAACMZACLZNZWEWOWNWMNAWMWNUQACURUSVKWMVOHWNVRHWO
+      WEHVKADCWDUTVKWNVQVRACSVKVHWKVQVRHWCWLVQBDEVAQVBWMVOWNVRVCQVDWEABDEVEQVMV
+      OVRVFRVG $.
+  $}
+
+  ${
+    clsinopn.1 $e |- X = U. J $.
+    $( The intersection of the closure of a set and an open set is included
+       in the closure of their intersection.  Compare ~ opnincls .  Ported from
+       theorem "IsOpen.closure__inter" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clsinopn $p |- ( ( J e. Top /\ S C_ X /\ O e. J ) -> ( ( ( cls ` J ) `
+        S ) i^i O ) C_ ( ( cls ` J ) ` ( S i^i O ) ) ) $=
+      ( ctop wcel wss w3a ccl cfv cin incom opnincls eqsstrid fveq2i sseqtrdi )
+      BFGADHCBGIZABJKZKZCLZCALZSKZACLZSKRUACTLUCTCMABCDENOUBUDSCAMPQ $.
+  $}
+
+  ${
+    clsdifcls.1 $e |- X = U. J $.
+    $( The closure of a set minus the closure of another set is included in
+       the closure of the difference.  Ported from theorem "closure__sdiff" in
+       Lean's Mathlib (Mathlib.Topology.Neighborhoods).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clsdifcls $p |- ( ( J e. Top /\ S C_ X /\ T C_ X ) -> ( ( ( cls ` J ) `
+        S ) \ ( ( cls ` J ) ` T ) ) C_ ( ( cls ` J ) ` ( S \ T ) ) ) $=
+      ( ctop wcel wss w3a cfv cdif cin indif2 wceq syl2anc dfss2 difeq1d eqtrid
+      sylib syl3anc simp1 simp2 clsss3 simp3 cmclsopn clsinopn eqsstrrd sseqtrd
+      ccl fveq2d difss sstrid sscls sscon syl clsss sstrd ) CFGZADHZBDHZIZACUIJ
+      ZJZBVBJZKZAVDKZVBJZABKZVBJZVAVEADVDKZLZVBJZVGVAVEVCVJLZVLVAVMVCDLZVDKVEVC
+      DVDMVAVNVCVDVAVCDHZVNVCNVAURUSVOURUSUTUAZURUSUTUBZACDEUCOVCDPSQRVAURUSVJC
+      GZVMVLHVPVQVAURUTVRVPURUSUTUDZBCDEUEOACVJDEUFTUGVAVKVFVBVAVKADLZVDKVFADVD
+      MVAVTAVDVAUSVTANVQADPSQRUJUHVAURVHDHVFVHHZVGVIHVPVAVHADABUKVQULVABVDHZWAV
+      AURUTWBVPVSBCDEUMOBVDAUNUOVHVFCDEUPTUQ $.
+  $}
+
+  ${
+    ntrundisj.1 $e |- X = U. J $.
+    $( If two sets have disjoint closures, the interior of their union is
+       the union of their interiors.  Compare ~ ntrun .  Ported from theorem
+       "interior__union__of__disjoint__closure" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntrundisj $p |- ( ( ( J e. Top /\ A C_ X /\ B C_ X ) /\ ( ( ( cls ` J )
+        ` A ) i^i ( ( cls ` J ) ` B ) ) = (/) ) -> ( ( int ` J ) ` ( A u. B ) )
+        = ( ( ( int ` J ) ` A ) u. ( ( int ` J ) ` B ) ) ) $=
+      ( ctop wcel wss w3a cfv cin c0 wceq cun cdif ntrdif syl2anc eqtr3id eqtrd
+      adantr ccl wa cnt indi simpl1 simpl2 simpl3 uneq12d difindi simpr difeq2d
+      eqtrdi ineq2d unssd ntrss3 dfss2 sylib ntrundif ntrundif2 unss12 eqsstrrd
+      dif0 uncom sseqtrdi ntrun eqssd ) CFGZADHZBDHZIZACUAJZJZBVKJZKZLMZUBZABNZ
+      CUCJZJZAVRJZBVRJZNZVPVSWAVTNZWBVPVSVSDAOVRJZKZVSDBOVRJZKZNZWCVPWHVSWDWFNZ
+      KZVSVSWDWFUDVPWJVSDKZVSVPWIDVSVPWIDVLOZDVMOZNZDVPWDWLWFWMVPVGVHWDWLMVGVHV
+      IVOUEZVGVHVIVOUFZACDEPQVPVGVIWFWMMWOVGVHVIVOUGZBCDEPQUHVPWNDVNOZDDVLVMUIV
+      PWRDLODVPVNLDVJVOUJUKDVBULRSUMVPVSDHZWKVSMVPVGVQDHWSWOVPABDWPWQUNVQCDEUOQ
+      VSDUPUQSRVPWEWAHZWGVTHZWHWCHVJWTVOABCDEURTVJXAVOABCDEUSTWEWAWGVTUTQVAWAVT
+      VCVDVJWBVSHVOABCDEVETVF $.
+  $}
+
+  ${
+    clsinntrun.1 $e |- X = U. J $.
+    $( If the interiors of two sets cover the space, the closure of their
+       intersection is the intersection of their closures.  Compare ~ clsin .
+       Ported from theorem "closure__inter__of__codisjoint__interior" in Lean's
+       Mathlib (Mathlib.Topology.Closure).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clsinntrun $p |- ( ( ( J e. Top /\ A C_ X /\ B C_ X ) /\ ( ( ( int ` J
+        ) ` A ) u. ( ( int ` J ) ` B ) ) = X ) -> ( ( cls ` J ) ` ( A i^i B ) )
+        = ( ( ( cls ` J ) ` A ) i^i ( ( cls ` J ) ` B ) ) ) $=
+      ( wss cfv cun wceq cin cdif c0 a1i clsdif syl2anc difeq2d eqtr3id difindi
+      difss ntrdif ctop wcel w3a cnt wa ccl simpl1 simpl2 ineq12d difundi simpr
+      simpl3 difid eqtrdi eqtrd ntrundisj syl31anc fveq2i inss1 uneq12d eqtr4di
+      sstrid 3eqtr3d clsss3 dfss4 sylib ) CUAUBZADFZBDFZUCZACUDGZGZBVKGZHZDIZUE
+      ZDDABJZCUFGZGZKZKZDDAVRGZBVRGZJZKZKZVSWDVPVTWEDVPDAKZDBKZHZVKGZWGVKGZWHVK
+      GZHZVTWEVPVGWGDFZWHDFZWGVRGZWHVRGZJZLIWJWMIVGVHVIVOUGZWNVPDASMWOVPDBSMVPW
+      RDVLKZDVMKZJZLVPWPWTWQXAVPVGVHWPWTIWSVGVHVIVOUHZACDENOVPVGVIWQXAIWSVGVHVI
+      VOULZBCDENOUIVPXBDVNKZLDVLVMUJVPXEDDKLVPVNDDVJVOUKPDUMUNQUOWGWHCDEUPUQVPW
+      JDVQKZVKGZVTXFWIVKDABRURVPVGVQDFZXGVTIWSVPVQADABUSXCVBZVQCDETOQVPWMDWBKZD
+      WCKZHWEVPWKXJWLXKVPVGVHWKXJIWSXCACDETOVPVGVIWLXKIWSXDBCDETOUTDWBWCRVAVCPV
+      PVSDFZWAVSIVPVGXHXLWSXIVQCDEVDOVSDVEVFVPWDDFWFWDIVPWDWBDWBWCUSVPVGVHWBDFW
+      SXCACDEVDOVBWDDVEVFVC $.
+  $}
+
+  ${
     $d u A $.  $d x B $.  $d x F $.  $d u x J $.  $d u x X $.
     opncldf.1 $e |- X = U. J $.
     opncldf.2 $e |- F = ( u e. J |-> ( X \ u ) ) $.

@@ -176658,6 +176658,128 @@ $)
       DEBCOP $.
   $}
 
+  ${
+    cnreimeqd.a $e |- ( ph -> A e. CC ) $.
+    cnreimeqd.b $e |- ( ph -> B e. CC ) $.
+    cnreimeqd.r $e |- ( ph -> ( Re ` A ) = ( Re ` B ) ) $.
+    cnreimeqd.i $e |- ( ph -> ( Im ` A ) = ( Im ` B ) ) $.
+    $( Two complex numbers with the same real part and the same imaginary
+       part are equal.  Compare ~ replimd and ~ cj11 .  Ported from theorem
+       "Complex.ext" in Lean's Mathlib (Mathlib.Basic.Complex.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cnreimeqd $p |- ( ph -> A = B ) $=
+      ( cre cfv ci cim cmul co caddc oveq2d oveq12d replimd 3eqtr4d ) ABHIZJBKI
+      ZLMZNMCHIZJCKIZLMZNMBCASUBUAUDNFATUCJLGOPABDQACEQR $.
+  $}
+
+  ${
+    $( The real part of the imaginary unit times a complex number is the
+       negative of its imaginary part.  Compare ~ reim and ~ imre .  Ported
+       from theorem "Complex.I__mul__re" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    reitimes $p |- ( A e. CC -> ( Re ` ( _i x. A ) ) = -u ( Im ` A ) ) $=
+      ( cc wcel cim cfv cneg ci cmul co cre wceq imre ax-icn id mulneg1d fveq2d
+      a1i mulcld eqcomd recnd renegd 3eqtrd recld imcld negcon1d mpbid ) ABCZAD
+      EZFZGAHIZJEZUGUKFZUHKUIUKKUGUHULUGUHGFAHIZJEUJFZJEULALUGUMUNJUGGAGBCUGMQZ
+      UGNZOPUGUJUGGAUOUPRZUAUBSUGUKUHUGUKUGUJUQUCTUGUHUGAUPUDTUEUFS $.
+  $}
+
+  ${
+    $( A complex number equals its conjugate iff its imaginary part is zero.
+       Compare ~ cjreb and ~ reim0b .  Ported from theorem
+       "Complex.conj__eq__iff__im" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cjeqim0 $p |- ( A e. CC -> ( ( * ` A ) = A <-> ( Im ` A ) = 0 ) ) $=
+      ( cc wcel cr ccj cfv wceq cim cc0 cjreb reim0b bitr3d ) ABCADCAEFAGAHFIGA
+      JAKL $.
+  $}
+
+  ${
+    $( A complex number equals its conjugate iff it equals its real part.
+       Compare ~ cjreb and ~ rereb .  Ported from theorem
+       "Complex.conj__eq__iff__re" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cjeqre $p |- ( A e. CC -> ( ( * ` A ) = A <-> ( Re ` A ) = A ) ) $=
+      ( cc wcel cr ccj cfv wceq cre cjreb rereb bitr3d ) ABCADCAEFAGAHFAGAIAJK
+      $.
+  $}
+
+  ${
+    $( A complex number minus its conjugate is twice its imaginary part
+       times the imaginary unit.  Compare ~ addcj and ~ imval2 .  Ported from
+       theorem "Complex.sub__conj" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subcj $p |- ( A e. CC -> ( A - ( * ` A ) ) = ( ( 2 x. ( Im ` A ) ) x.
+        _i ) ) $=
+      ( cc wcel c2 ci cmul co cim cfv ccj cmin cdiv imval2 oveq2d id cjcld 2cnd
+      subcld ax-icn a1i mulcld cc0 wne 2muline0 eqtrd imcld recnd mul32d eqtr3d
+      divcan2d ) ABCZDEFGZAHIZFGZAAJIZKGZDUMFGEFGUKUNULUPULLGZFGUPUKUMUQULFAMNU
+      KUPULUKAUOUKOZUKAURPRUKDEUKQZEBCUKSTZUAULUBUCUKUDTUJUEUKDEUMUSUTUKUMUKAUR
+      UFUGUHUI $.
+  $}
+
+  ${
+    $( The conjugate of a reciprocal is the reciprocal of the conjugate.
+       Compare ~ cjdiv .  Ported from theorem "Complex.conj__inv" in Lean's
+       Mathlib (Mathlib.Basic.Complex.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cjrec $p |- ( ( A e. CC /\ A =/= 0 ) -> ( * ` ( 1 / A ) ) = ( 1 / ( * `
+        A ) ) ) $=
+      ( cc wcel cc0 wne wa c1 cdiv co ccj cfv 1cnd simpl simpr cjdivd wceq cjre
+      cr 1re ax-mp a1i oveq1d eqtrd ) ABCZADEZFZGAHIJKGJKZAJKZHIGUHHIUFGAUFLUDU
+      EMUDUENOUFUGGUHHUGGPZUFGRCUISGQTUAUBUC $.
+  $}
+
+  ${
+    $( Dividing by the imaginary unit is multiplying by it and negating.
+       Compare ~ irec .  Ported from theorem "Complex.div__I" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    divinegmul $p |- ( A e. CC -> ( A / _i ) = -u ( A x. _i ) ) $=
+      ( cc wcel ci cdiv co c1 cmul cneg id ax-icn a1i cc0 wne ine0 divrecd wceq
+      irec oveq2d mulneg2d 3eqtrd ) ABCZADEFAGDEFZHFADIZHFADHFIUBADUBJZDBCUBKLZ
+      DMNUBOLPUBUCUDAHUCUDQUBRLSUBADUEUFTUA $.
+  $}
+
+  ${
+    $( A number with positive real part is not zero.  Ported from theorem
+       "Complex.ne__zero__of__re__pos" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    regt0ne0 $p |- ( 0 < ( Re ` A ) -> A =/= 0 ) $=
+      ( cc0 cre cfv clt wbr wceq 0re ltnri fveq2 eqtrdi breq2d mtbiri necon2ai
+      re0 ) BACDZEFZABABGZQBBEFBHIRPBBERPBCDBABCJOKLMN $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

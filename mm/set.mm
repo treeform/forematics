@@ -345794,6 +345794,176 @@ $)
   $}
 
   ${
+    $( The inclusion of a subspace into the whole space is continuous.
+       Compare ~ idcn and ~ cnrest .  Ported from theorem
+       "continuous__subtypeVal" in Lean's Mathlib
+       (Mathlib.Topology.Constructions).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    restidcn $p |- ( ( J e. ( TopOn ` X ) /\ A C_ X ) -> ( _I |` A ) e. ( (
+        J |`t A ) Cn J ) ) $=
+      ( ctopon cfv wcel wss wa cid cres crest ccn wceq simpr resabs1 cuni simpl
+      co syl idcn toponuni sseqtrd eqid cnrest syl2anc eqeltrrd ) BCDEFZACGZHZI
+      CJZAJZIAJZBAKRBLRZUIUHUKULMUGUHNZIACOSUIUJBBLRFZABPZGUKUMFUIUGUOUGUHQZBCT
+      SUIACUPUNUIUGCUPMUQCBUASUBAUJBBUPUPUCUDUEUF $.
+  $}
+
+  ${
+    $( In an open subspace, the trace of a set is open in the subspace iff
+       it is open in the whole space.  Compare ~ restopn2 .  Ported from
+       theorem "IsOpen.inter__preimage__val__iff" in Lean's Mathlib
+       (Mathlib.Topology.Constructions).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    restopninb $p |- ( ( J e. Top /\ A e. J ) -> ( ( A i^i B ) e. ( J |`t A
+        ) <-> ( A i^i B ) e. J ) ) $=
+      ( ctop wcel wa cin crest co wss restopn2 inss1 biantru bitr4di ) CDEACEFA
+      BGZCAHIEOCEZOAJZFPAOCKQPABLMN $.
+  $}
+
+  ${
+    restcldinb.1 $e |- X = U. J $.
+    $( In a closed subspace, the trace of a set is closed in the subspace
+       iff it is closed in the whole space.  Compare ~ restcldi and ~ restcldr
+       .  Ported from theorem "IsClosed.inter__preimage__val__iff" in Lean's
+       Mathlib (Mathlib.Topology.Constructions).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    restcldinb $p |- ( A e. ( Clsd ` J ) -> ( ( A i^i B ) e. ( Clsd ` ( J
+        |`t A ) ) <-> ( A i^i B ) e. ( Clsd ` J ) ) ) $=
+      ( ccld cfv wcel cin crest co restcldr ex wss cldss adantr simpr inss1 a1i
+      wa restcldi syl3anc impbid ) ACFGZHZABIZCAJKFGHZUFUDHZUEUGUHAUFCLMUEUHUGU
+      EUHTZADNZUHUFANZUGUEUJUHACDEOPUEUHQUKUIABRSAUFCDEUAUBMUC $.
+  $}
+
+  ${
+    $d x A $.
+    $d x J $.
+    $d x S $.
+    $d x X $.
+    restcldin.1 $e |- X = U. J $.
+    $( The trace of a closed set on a subspace is closed in the subspace.
+       Compare ~ elrestr and ~ restcldi .  Ported from theorem
+       "IsClosed.preimage__val" in Lean's Mathlib
+       (Mathlib.Topology.Constructions).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    restcldin $p |- ( ( S C_ X /\ A e. ( Clsd ` J ) ) -> ( A i^i S ) e. (
+        Clsd ` ( J |`t S ) ) ) $=
+      ( vx wss ccld cfv wcel wa cin crest co cv wceq wrex simpr eqid ineq1 ctop
+      eqeq2d rspcev sylancl wb cldrcl syl simpl restcld syl2anc mpbird ) BDGZAC
+      HIZJZKZABLZCBMNHIJZUPFOZBLZPZFUMQZUOUNUPUPPZVAULUNRZUPSUTVBFAUMURAPUSUPUP
+      URABTUBUCUDUOCUAJZULUQVAUEUOUNVDVCACUFUGULUNUHFUPBCDEUIUJUK $.
+  $}
+
+  ${
+    restcldcls.1 $e |- X = U. J $.
+    $( The trace of a set on a subspace is closed in the subspace iff the
+       points of the subspace in the closure of the trace lie in the set.
+       Compare ~ restcld and ~ restcls .  Ported from theorem
+       "isClosed__preimage__val" in Lean's Mathlib
+       (Mathlib.Topology.Constructions).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    restcldcls $p |- ( ( J e. Top /\ S C_ X ) -> ( ( A i^i S ) e. ( Clsd `
+        ( J |`t S ) ) <-> ( S i^i ( ( cls ` J ) ` ( A i^i S ) ) ) C_ A ) ) $=
+      ( ctop wcel wss wa cin crest co ccld cfv ccl cuni cvv syl2anc inss2 eqid
+      wb simpl uniexg eqeltrid simpr ssexd resttop restuni sseqtrid iscld4 wceq
+      syl restcls syl3anc sseq1d biantru bitr2i incom sseq1i bitri bitrdi bitrd
+      a1i ssin ) CFGZBDHZIZABJZCBKLZMNGZVHVIONNZVHHZBVHCONNZJZAHZVGVIFGZVHVIPZH
+      VJVLUAVGVEBQGVPVEVFUBZVGBDQVGDCPZQEVGVEVSQGVRCFUCULUDVEVFUEZUFBCQUGRVGBVH
+      VQABSZBCDEUHUIVHVIVQVQTUJRVGVLVMBJZVHHZVOVGVKWBVHVGVEVFVHBHZVKWBUKVRVTWDV
+      GWAVCVHCVIDBEVITUMUNUOWCWBAHZVOWEWEWBBHZIWCWFWEVMBSUPWBABVDUQWBVNAVMBURUS
+      UTVAVB $.
+  $}
+
+  ${
+    restclsel.1 $e |- X = U. J $.
+    restclsel.2 $e |- K = ( J |`t Y ) $.
+    $( A point of a subspace is in the closure of a subset of the subspace
+       iff it is in its closure in the whole space.  Compare ~ restcls .
+       Ported from theorem "closure__subtype" in Lean's Mathlib
+       (Mathlib.Topology.Constructions).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    restclsel $p |- ( ( ( J e. Top /\ Y C_ X /\ S C_ Y ) /\ A e. Y ) -> ( A
+        e. ( ( cls ` K ) ` S ) <-> A e. ( ( cls ` J ) ` S ) ) ) $=
+      ( ctop wcel wss w3a wa ccl cfv cin wceq restcls adantr eleq2d elin bitrdi
+      simpr biantrud bitr4d ) CIJFEKBFKLZAFJZMZABDNOOZJZABCNOOZJZUGMZULUHUJAUKF
+      PZJUMUHUIUNAUFUIUNQUGBCDEFGHRSTAUKFUAUBUHUGULUFUGUCUDUE $.
+  $}
+
+  ${
+    $( If the restriction of a function to a subspace is continuous, so is
+       its restriction to a smaller subspace.  Compare ~ cnrest .  Ported from
+       theorem "ContinuousOn.mono" in Lean's Mathlib
+       (Mathlib.Topology.ContinuousOn).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrestres $p |- ( ( ( J e. ( TopOn ` X ) /\ A C_ X /\ B C_ A ) /\ ( F
+        |` A ) e. ( ( J |`t A ) Cn K ) ) -> ( F |` B ) e. ( ( J |`t B ) Cn K )
+        ) $=
+      ( ctopon cfv wcel wss w3a cres crest co ccn wa wceq syl syl2anc cvv simpr
+      simpl3 resabs1 cuni simpl1 simpl2 resttopon toponuni eqid cnrest toponmax
+      sseqtrd ssexd restabs syl3anc oveq1d eleqtrd eqeltrrd ) DFGHZIZAFJZBAJZKZ
+      CALZDAMNZEONIZPZVDBLZCBLZDBMNZEONZVGVBVHVIQUTVAVBVFUBZCBAUCRVGVHVEBMNZEON
+      ZVKVGVFBVEUDZJVHVNIVCVFUAVGBAVOVLVGVEAGHIZAVOQVGUTVAVPUTVAVBVFUEZUTVAVBVF
+      UFZADFUGSAVEUHRULBVDVEEVOVOUIUJSVGVMVJEOVGUTVBATIVMVJQVQVLVGAFDVGUTFDIVQF
+      DUKRVRUMBADUSTUNUOUPUQUR $.
+  $}
+
+  ${
+    $( If the restriction of a function to an open set is continuous, the
+       part of that set mapped into an open set is open.  Compare ~ cnima .
+       Ported from theorem "ContinuousOn.isOpen__inter__preimage" in Lean's
+       Mathlib (Mathlib.Topology.ContinuousOn).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrestopn $p |- ( ( ( J e. Top /\ ( F |` A ) e. ( ( J |`t A ) Cn K ) )
+        /\ ( A e. J /\ B e. K ) ) -> ( A i^i ( `' F " B ) ) e. J ) $=
+      ( ctop wcel cres crest co ccn ccnv cima cin cnvresima incom eqtri syl2anc
+      wa wss simplr simprr cnima eqeltrrid simpll simprl restopn2 mpbid simpld
+      wb ) DFGZCAHZDAIJZEKJGZSZADGZBEGZSZSZACLBMZNZDGZVAATZUSVAUMGZVBVCSZUSVAUL
+      LBMZUMVFUTANVAABCOUTAPQUSUNUQVFUMGUKUNURUAUOUPUQUBBULUMEUCRUDUSUKUPVDVEUJ
+      UKUNURUEUOUPUQUFAVADUGRUHUI $.
+  $}
+
+  ${
+    $( If the restriction of a function to a closed set is continuous, the
+       part of that set mapped into a closed set is closed.  Compare ~ cnclima
+       .  Ported from theorem "ContinuousOn.preimage__isClosed__of__isClosed"
+       in Lean's Mathlib (Mathlib.Topology.ContinuousOn).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cnrestcld $p |- ( ( ( F |` A ) e. ( ( J |`t A ) Cn K ) /\ A e. ( Clsd `
+        J ) /\ B e. ( Clsd ` K ) ) -> ( A i^i ( `' F " B ) ) e. ( Clsd ` J ) )
+        $=
+      ( cres crest co ccn wcel ccld cfv w3a ccnv cima cin simp2 cnvresima incom
+      syl2anc eqtri simp1 simp3 cnclima eqeltrrid restcldr ) CAFZDAGHZEIHJZADKL
+      ZJZBEKLJZMZUKACNBOZPZUHKLZJUOUJJUIUKULQUMUOUGNBOZUPUQUNAPUOABCRUNASUAUMUI
+      ULUQUPJUIUKULUBUIUKULUCBUGUHEUDTUEAUODUFT $.
+  $}
+
+  ${
     $d x y z A $.  $d x y z B $.  $d x y z F $.  $d x y z J $.  $d x y z K $.
     $d x y z P $.  $d x y z X $.  $d x y z Y $.
     cnprest.1 $e |- X = U. J $.

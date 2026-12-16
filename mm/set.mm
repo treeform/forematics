@@ -207423,6 +207423,83 @@ $)
       ULUPUBABDUCEFBCUDUEUFAUNABCDACEUGUHMUIUJ $.
   $}
 
+  ${
+    expge0bd.a $e |- ( ph -> A e. RR ) $.
+    expge0bd.n $e |- ( ph -> N e. NN ) $.
+    expge0bd.o $e |- ( ph -> -. 2 || N ) $.
+    $( A real raised to an odd power is nonnegative iff it is nonnegative.
+       Compare ~ explt0bd .  Ported from theorem "Odd.pow__nonneg__iff" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    expge0bd $p |- ( ph -> ( 0 <_ A <-> 0 <_ ( A ^ N ) ) ) $=
+      ( cc0 clt wbr wn cexp co cle explt0bd notbid 0red lenltd reexpcld 3bitr4d
+      nnnn0d ) ABGHIZJBCKLZGHIZJGBMIGUBMIAUAUCABCDEFNOAGBAPZDQAGUBUDABCDACETRQS
+      $.
+  $}
+
+  ${
+    exple0bd.a $e |- ( ph -> A e. RR ) $.
+    exple0bd.n $e |- ( ph -> N e. NN ) $.
+    exple0bd.o $e |- ( ph -> -. 2 || N ) $.
+    $( A real raised to an odd power is nonpositive iff it is nonpositive.
+       Compare ~ expgt0b .  Ported from theorem "Odd.pow__nonpos__iff" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    exple0bd $p |- ( ph -> ( A <_ 0 <-> ( A ^ N ) <_ 0 ) ) $=
+      ( cc0 clt wbr cexp cle expgt0b notbid 0red lenltd nnnn0d reexpcld 3bitr4d
+      wn co ) AGBHIZSGBCJTZHIZSBGKIUBGKIAUAUCABCDEFLMABGDANZOAUBGABCDACEPQUDOR
+      $.
+  $}
+
+  ${
+    expevengt0bd.a $e |- ( ph -> A e. RR ) $.
+    expevengt0bd.n $e |- ( ph -> N e. NN ) $.
+    expevengt0bd.e $e |- ( ph -> 2 || N ) $.
+    $( A positive even power of a real is positive iff the real is nonzero.
+       Compare ~ expevengt0d .  Ported from theorem "Even.pow__pos__iff" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    expevengt0bd $p |- ( ph -> ( 0 < ( A ^ N ) <-> A =/= 0 ) ) $=
+      ( cc0 cexp co clt wbr wne wa simpr gt0ne0d wb cc wcel adantr ex cn expne0
+      recnd syl2anc mpbid cr cn0 nnnn0d c2 cdvds expevengt0d impbid ) AGBCHIZJK
+      ZBGLZAUNUOAUNMZUMGLZUOUPUMAUNNOAUQUOPZUNABQRCUARURABDUCEBCUBUDSUETAUOUNAU
+      OMBCABUFRUODSAUONACUGRUOACEUHSAUICUJKUOFSUKTUL $.
+  $}
+
+  ${
+    ltexpevennegd.a $e |- ( ph -> A e. RR ) $.
+    ltexpevennegd.b $e |- ( ph -> B e. RR ) $.
+    ltexpevennegd.n $e |- ( ph -> N e. NN ) $.
+    ltexpevennegd.e $e |- ( ph -> 2 || N ) $.
+    ltexpevennegd.b0 $e |- ( ph -> B <_ 0 ) $.
+    ltexpevennegd.ab $e |- ( ph -> A < B ) $.
+    $( Positive even powers strictly reverse the ordering of nonpositive
+       reals.  Compare ~ leexpevennegd .  Ported from theorem
+       "Even.pow__lt__pow__of__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ltexpevennegd $p |- ( ph -> ( B ^ N ) < ( A ^ N ) ) $=
+      ( cneg cexp co clt cr wcel wa cc0 cle wbr cn renegcld jca le0neg1d ltnegd
+      mpbid expmordi syl3anc recnd nnnn0d eexpnegd 3brtr3d ) ACKZDLMZBKZDLMZCDL
+      MBDLMNAUMOPZUOOPZQRUMSTZUMUONTZQDUAPUNUPNTAUQURACFUBABEUBUCAUSUTACRSTUSIA
+      CFUDUFABCNTUTJABCEFUEUFUCGUMUODUGUHACDACFUIADGUJZHUKABDABEUIVAHUKUL $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -205451,6 +205451,236 @@ $)
   $}
 
   ${
+    prmdvdslcmd.p $e |- ( ph -> P e. Prime ) $.
+    prmdvdslcmd.m $e |- ( ph -> M e. ZZ ) $.
+    prmdvdslcmd.n $e |- ( ph -> N e. ZZ ) $.
+    $( A prime divides the lcm of two integers if and only if it divides one
+       of them.  Compare ~ euclemma .  Ported from theorem "Prime.dvd__lcm" in
+       Lean's Mathlib (Mathlib.Algebra.GCDMonoid.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prmdvdslcmd $p |- ( ph -> ( P || ( M lcm N ) <-> ( P || M \/ P || N ) )
+        ) $=
+      ( clcm co cdvds wbr wo wa cz wcel syl2anc wi syl3anc dvdstr mpan2d cprime
+      cmul dvdsmul1 dvdsmul2 jca zmulcld lcmdvds mpd prmz syl lcmcl wb euclemma
+      cn0 nn0zd sylibd dvdslcm simpld simprd jaod impbid ) ABCDHIZJKZBCJKZBDJKZ
+      LZAVCBCDUBIZJKZVFAVCVBVGJKZVHACVGJKZDVGJKZMZVIAVJVKACNOZDNOZVJFGCDUCPAVMV
+      NVKFGCDUDPUEAVGNOZVMVNVLVIQACDFGUFZFGVGCDUGRUHABNOZVBNOZVOVCVIMVHQABUAOZV
+      QEBUIUJZAVBAVMVNVBUNOFGCDUKPUOZVPBVBVGSRTAVSVMVNVHVFULEFGBCDUMRUPAVDVCVEA
+      VDCVBJKZVCAWBDVBJKZAVMVNWBWCMFGCDUQPZURAVQVMVRVDWBMVCQVTFWABCVBSRTAVEWCVC
+      AWBWCWDUSAVQVNVRVEWCMVCQVTGWABDVBSRTUTVA $.
+  $}
+
+  ${
+    mulprmbd.a $e |- ( ph -> A e. NN ) $.
+    mulprmbd.b $e |- ( ph -> B e. NN ) $.
+    $( A product of two positive integers is prime if and only if one factor
+       is prime and the other is one.  Compare ~ 2mulprm and ~ nprm .  Ported
+       from theorem "Nat.prime__mul__iff" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulprmbd $p |- ( ph -> ( ( A x. B ) e. Prime <-> ( ( A e. Prime /\ B =
+        1 ) \/ ( B e. Prime /\ A = 1 ) ) ) ) $=
+      ( cmul co cprime wcel c1 wceq wa wo simpr adantr eqeltrd cn nncnd eqtrd
+      ex 1cnd nnne0d eqcomd mulridd eqtr4d mulcanad jca oveq1d mullidd eqeltrrd
+      orcd olcd cdvds wbr cz nnzd dvdsmul1 syl2anc wb dvdsprime mpjaodan simprr
+      mpbid oveq2d cc simprl jaod impbid ) ABCFGZHIZBHIZCJKZLZCHIZBJKZLZMZAVJVQ
+      AVJLZBVIKZVQVOVRVSLZVMVPVTVKVLVTBVIHVRVSNZVRVJVSAVJNZOPVTCJBVTCVRCQIZVSAW
+      CVJEOZORVTUAVTBVRBQIZVSAWEVJDOZOZRZVTBWGUBVTVIBBJFGZVTBVIWAUCVTBWHUDUEUFU
+      GUKVRVOLZVPVMWJVNVOWJVICHWJVIJCFGZCWJBJCFVRVONZUHWJCWJCVRWCVOWDORUISVRVJV
+      OWBOUJWLUGULVRBVIUMUNZVSVOMZVRBUOICUOIWMVRBWFUPVRCWDUPBCUQURVRVJWEWMWNUSW
+      BWFVIBUTURVCVATAVMVJVPAVMVJAVMLZVIBHWOVIWIBWOCJBFAVKVLVBVDWOBABVEIVMABDRO
+      UDSAVKVLVFPTAVPVJAVPLZVICHWPVIWKCWPBJCFAVNVOVBUHWPCACVEIVPACEROUISAVNVOVF
+      PTVGVH $.
+  $}
+
+  ${
+    expprmeq1d.a $e |- ( ph -> A e. ZZ ) $.
+    expprmeq1d.n $e |- ( ph -> N e. NN0 ) $.
+    expprmeq1d.p $e |- ( ph -> ( A ^ N ) e. Prime ) $.
+    $( If a power of an integer with nonnegative exponent is prime, the
+       exponent is one.  Compare ~ expnprm .  Ported from theorem
+       "Nat.Prime.eq__one__of__pow" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    expprmeq1d $p |- ( ph -> N = 1 ) $=
+      ( wcel wn c1 wceq cexp co cprime adantr wa simpr pm2.65da wo cc0 sylib c2
+      cuz cfv cq cz zq syl expnprm syl2anc cn oveq2d exp0d eqtrd eqeltrrd 1nprm
+      cc zcnd a1i cn0 elnn0 orcomd ord mpd elnn1uz2 ) ACUAUBUCGZHCIJZAVEBCKLZMG
+      ZAVHVEFNAVEOBUDGZVEVHHAVIVEABUEGVIDBUFUGNAVEPBCUHUIQAVEVFAVFVEACUJGZVFVER
+      ACSJZHVJAVKIMGZAVKOZVGIMVMVGBSKLIVMCSBKAVKPUKVMBABUPGVKABDUQNULUMAVHVKFNU
+      NVLHVMUOURQAVKVJAVJVKACUSGVJVKRECUTTVAVBVCCVDTVAVBVC $.
+  $}
+
+  ${
+    expeqprmd.p $e |- ( ph -> P e. Prime ) $.
+    expeqprmd.a $e |- ( ph -> A e. ZZ ) $.
+    expeqprmd.k $e |- ( ph -> K e. NN0 ) $.
+    $( A power of an integer with nonnegative exponent equals a prime if and
+       only if the base is that prime and the exponent is one.  Ported from
+       theorem "Nat.Prime.pow__eq__iff" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    expeqprmd $p |- ( ph -> ( ( A ^ K ) = P <-> ( A = P /\ K = 1 ) ) ) $=
+      ( cexp co wceq c1 wa cz wcel adantr cprime zcnd exp1d eqtrd ex expprmeq1d
+      cn0 simpr eqeltrd oveq2d eqtr3d jca simprl simprr oveq12d prmz syl impbid
+      ) ABDHIZCJZBCJZDKJZLZAUOURAUOLZUPUQUSUNBCUSUNBKHIBUSDKBHUSBDABMNUOFOZADUB
+      NUOGOUSUNCPAUOUCZACPNZUOEOUDUAZUEUSBUSBUTQRSVAUFVCUGTAURUOAURLZUNCKHICVDB
+      CDKHAUPUQUHAUPUQUIUJVDCVDCVDVBCMNAVBUREOCUKULQRSTUM $.
+  $}
+
+  ${
+    ndvdsprmexprpd.p $e |- ( ph -> P e. Prime ) $.
+    ndvdsprmexprpd.a $e |- ( ph -> A e. ZZ ) $.
+    ndvdsprmexprpd.m $e |- ( ph -> M e. NN0 ) $.
+    ndvdsprmexprpd.d $e |- ( ph -> -. P || A ) $.
+    $( An integer not divisible by a prime is coprime to every power of it.
+       Compare ~ coprm and ~ rpexp .  Ported from theorem
+       "Nat.Prime.coprime__pow__of__not__dvd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ndvdsprmexprpd $p |- ( ph -> ( A gcd ( P ^ M ) ) = 1 ) $=
+      ( cexp co cgcd c1 cprime wcel cz prmz syl zexpcld gcdcomd wceq wn syl2anc
+      cdvds wbr wb coprm mpbid cn0 wi rpexp1i syl3anc mpd eqtrd ) ABCDIJZKJUNBK
+      JZLABUNFACDACMNZCONZECPQZGRSACBKJLTZUOLTZACBUCUDUAZUSHAUPBONZVAUSUEEFCBUF
+      UBUGAUQVBDUHNUSUTUIURFGCBDUJUKULUM $.
+  $}
+
+  ${
+    prmexprpd.p $e |- ( ph -> P e. Prime ) $.
+    prmexprpd.q $e |- ( ph -> Q e. Prime ) $.
+    prmexprpd.ne $e |- ( ph -> P =/= Q ) $.
+    prmexprpd.m $e |- ( ph -> M e. NN0 ) $.
+    prmexprpd.n $e |- ( ph -> N e. NN0 ) $.
+    $( Powers of two different primes are coprime.  Compare ~ prmrp .
+       Ported from theorem "Nat.coprime__pow__primes" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmexprpd $p |- ( ph -> ( ( P ^ M ) gcd ( Q ^ N ) ) = 1 ) $=
+      ( cgcd co c1 wceq cexp cprime wcel cz cn0 prmz wb prmrp syl2anc mpbird wa
+      wne wi syl jca rpexp12i syl3anc mpd ) ABCKLMNZBDOLCEOLKLMNZAUMBCUFZHABPQZ
+      CPQZUMUOUAFGBCUBUCUDABRQZCRQZDSQZESQZUEUMUNUGAUPURFBTUHAUQUSGCTUHAUTVAIJU
+      IBCDEUJUKUL $.
+  $}
+
+  ${
+    prmmuldvdsd.p $e |- ( ph -> P e. Prime ) $.
+    prmmuldvdsd.q $e |- ( ph -> Q e. Prime ) $.
+    prmmuldvdsd.ne $e |- ( ph -> P =/= Q ) $.
+    prmmuldvdsd.n $e |- ( ph -> N e. ZZ ) $.
+    prmmuldvdsd.pd $e |- ( ph -> P || N ) $.
+    prmmuldvdsd.qd $e |- ( ph -> Q || N ) $.
+    $( The product of two different primes dividing an integer divides it.
+       Compare ~ coprmdvds2 .  Ported from theorem
+       "Nat.Prime.dvd__mul__of__dvd__ne" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmmuldvdsd $p |- ( ph -> ( P x. Q ) || N ) $=
+      ( cdvds wbr wa co jca cz wcel cprime prmz syl cmul w3a cgcd wceq 3jca wne
+      c1 wi wb prmrp syl2anc mpbird coprmdvds2 mpd ) ABDKLZCDKLZMZBCUANDKLZAUOU
+      PIJOABPQZCPQZDPQZUBZBCUCNUGUDZMUQURUHAVBVCAUSUTVAABRQZUSEBSTACRQZUTFCSTHU
+      EAVCBCUFZGAVDVEVCVFUIEFBCUJUKULODBCUMTUN $.
+  $}
+
+  ${
+    ltprmrpd.p $e |- ( ph -> P e. Prime ) $.
+    ltprmrpd.n $e |- ( ph -> N e. NN ) $.
+    ltprmrpd.lt $e |- ( ph -> N < P ) $.
+    $( A prime is coprime to every smaller positive integer.  Compare ~
+       ncoprmlnprm .  Ported from theorem "Nat.coprime__of__lt__prime" in
+       Lean's Mathlib (Mathlib.Data.Nat.Prime.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ltprmrpd $p |- ( ph -> ( P gcd N ) = 1 ) $=
+      ( cdvds wbr wn cgcd co c1 wceq cle clt nnred wcel cz mpbid syl2anc cprime
+      prmz syl zred ltnled cn wi dvdsle mtod wb nnzd coprm ) ABCGHZIZBCJKLMZAUM
+      BCNHZACBOHUPIFACBACEPABABUAQZBRQZDBUBUCZUDUESAURCUFQUMUPUGUSEBCUHTUIAUQCR
+      QUNUOUJDACEUKBCULTS $.
+  $}
+
+  ${
+    prmdvdsfacbd.p $e |- ( ph -> P e. Prime ) $.
+    prmdvdsfacbd.n $e |- ( ph -> N e. NN0 ) $.
+    $( A prime divides the factorial of ` N ` if and only if it is at most `
+       N ` .  Compare ~ prmfac1 and ~ dvdsfac .  Ported from theorem
+       "Nat.Prime.dvd__factorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Factorial).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmdvdsfacbd $p |- ( ph -> ( P || ( ! ` N ) <-> P <_ N ) ) $=
+      ( cfa cfv cdvds wbr cle cn0 wcel cprime wi prmfac1 3expia syl2anc cuz syl
+      cz wb prmz nn0zd eluz biimprd cn prmnn dvdsfac ex syld impbid ) ABCFGHIZB
+      CJIZACKLZBMLZULUMNEDUNUOULUMBCOPQAUMCBRGLZULAUPUMABTLZCTLUPUMUAAUOUQDBUBS
+      ACEUCBCUDQUEABUFLZUPULNAUOURDBUGSURUPULBCUHUISUJUK $.
+  $}
+
+  ${
+    2dvdsexpbd.m $e |- ( ph -> M e. ZZ ) $.
+    2dvdsexpbd.n $e |- ( ph -> N e. NN0 ) $.
+    $( A power of an integer with nonnegative exponent is even if and only
+       if the integer is even and the exponent is not zero.  Compare ~
+       prmdvdsexp .  Ported from theorem "Int.even__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Int.Even).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2dvdsexpbd $p |- ( ph -> ( 2 || ( M ^ N ) <-> ( 2 || M /\ N =/= 0 ) ) )
+        $=
+      ( cn wcel c2 cexp co cdvds wbr cc0 wa wb a1i adantr simpr c1 wn cprime cz
+      wceq 2prm prmdvdsexp syl3anc nnne0d biantrud bitrd n2dvds1 oveq2d cc zcnd
+      wne exp0d eqtrd breq2d mtbird sylibr intnand 2falsed elnn0 sylib mpjaodan
+      nne cn0 wo ) ACFGZHBCIJZKLZHBKLZCMUNZNZOCMUCZAVHNZVJVKVMVOHUAGZBUBGZVHVJV
+      KOVPVOUDPAVQVHDQAVHRZBHCUEUFVOVLVKVOCVRUGUHUIAVNNZVJVMVSVJHSKLZVTTVSUJPVS
+      VISHKVSVIBMIJSVSCMBIAVNRZUKVSBABULGVNABDUMQUOUPUQURVSVLVKVSVNVLTWACMVEUSU
+      TVAACVFGVHVNVGECVBVCVD $.
+  $}
+
+  ${
+    n2dvdsmulbd.m $e |- ( ph -> M e. ZZ ) $.
+    n2dvdsmulbd.n $e |- ( ph -> N e. ZZ ) $.
+    $( A product of integers is odd if and only if both factors are odd.
+       Compare ~ euclemma .  Ported from theorem "Int.odd__mul" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    n2dvdsmulbd $p |- ( ph -> ( -. 2 || ( M x. N ) <-> ( -. 2 || M /\ -. 2
+        || N ) ) ) $=
+      ( c2 cmul co cdvds wbr wn wo wa cprime wcel cz wb 2prm a1i euclemma ioran
+      syl3anc notbid bitrdi ) AFBCGHIJZKFBIJZFCIJZLZKUFKUGKMAUEUHAFNOZBPOCPOUEU
+      HQUIARSDEFBCTUBUCUFUGUAUD $.
+  $}
+
+  ${
     $d K m n p q $.
     $( Every positive integer which is not a power of two is divisible by an
        odd prime number.  (Contributed by AV, 6-Aug-2021.) $)

@@ -265557,6 +265557,104 @@ $)
   $}
 
   ${
+    pgphashdvds.b $e |- X = ( Base ` G ) $.
+    $( A group whose order divides a power of a prime ` P ` is a ` P `
+       -group.  Compare ~ pgpfi1 and ~ pgpgexdvds .  Ported from theorem
+       "IsPGroup.of__card__dvd__pow" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgphashdvds $p |- ( ( G e. Grp /\ P e. Prime /\ N e. NN0 ) -> ( ( # ` X
+        ) || ( P ^ N ) -> P pGrp G ) ) $=
+      ( cgrp wcel cprime cn0 w3a chash cfv cexp cdvds wbr wa syl cz cvv ax-mp
+      co cpgp cgex simpl1 eqid gexcl nn0zd simpr dvdszrcl simpld simprd cfn cc0
+      cle cbs fvexi hashge0 a1i elnn0z sylanbrc hashclb sylibr gexdvds3 syl2anc
+      wb dvdstrd wi simpl2 simpl3 pgpgexdvds syl3anc mpd ex ) BFGZAHGZCIGZJZDKL
+      ZACMUAZNOZABUBOZVQVTPZBUCLZVSNOZWAWBWCVRVSWBWCWBVNWCIGVNVOVPVTUDZWCBFDEWC
+      UEZUFQUGWBVRRGZVSRGZWBVTWGWHPVQVTUHZVRVSUIQZUJZWBWGWHWJUKWBVNDULGZWCVRNOW
+      EWBVRIGZWLWBWGUMVRUNOZWMWKWNWBDSGZWNDBUOEUPZDSUQTURVRUSUTWOWLWMVEWPDSVATV
+      BWCBDEWFVCVDWIVFWBVNVOVPWDWAVGWEVNVOVPVTVHVNVOVPVTVIAWCBCWFVJVKVLVM $.
+  $}
+
+  ${
+    $d n G $.
+    $d n P $.
+    $d n X $.
+    pgpgt1b.b $e |- X = ( Base ` G ) $.
+    $( A finite ` P ` -group is nontrivial iff its order is a positive power
+       of ` P ` .  Compare ~ pgphash1 .  Ported from theorem
+       "IsPGroup.nontrivial__iff__card" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpgt1b $p |- ( ( P pGrp G /\ X e. Fin ) -> ( 1 < ( # ` X ) <-> E. n e.
+        NN ( # ` X ) = ( P ^ n ) ) ) $=
+      ( wbr wcel wa c1 clt cexp co wceq cn cc0 wne syl simpr adantr ex cpgp cfn
+      chash cfv cv wrex cpc cn0 cprime simpl pgpprm cgrp pgpgrp grpbn0 hashnncl
+      c0 wb mpbird pccl syl2anc gtned wi pgphash oveq2d eqtrd prmnn nncnd exp0d
+      1red cc necon3d mpd elnnne0 sylanbrc oveq2 eqeq2d rspcev cr simpll simplr
+      nnred prmgt1 expgt1 syl3anc breqtrrd rexlimdva impbid ) ACUAFZDUBGZHZIDUC
+      UDZJFZWKABUEZKLZMZBNUFZWJWLWPWJWLHZAWKUGLZNGZWKAWRKLZMZWPWQWRUHGZWROPZWSW
+      JXBWLWJAUIGZWKNGZXBWJWHXDWHWIUJZACUKQZWJXEDUPPZWJCULGZXHWJWHXIXFACUMQDCEU
+      NQWJWIXEXHUQWHWIRDUOQURAWKUSUTSWQWKIPZXCWQIWKWQVIWJWLRVAWJXJXCVBWLWJWROWK
+      IWJWROMZWKIMWJXKHZWKAOKLZIXLWKWTXMWJXAXKACDEVCZSXLWROAKWJXKRVDVEXLAWJAVJG
+      XKWJAWJXDANGZXGAVFZQVGSVHVETVKSVLWRVMVNWJXAWLXNSWOXABWRNWMWRMWNWTWKWMWRAK
+      VOVPVQUTTWJWOWLBNWJWMNGZHZWOWLXRWOHZIWNWKJXSAVRGXQIAJFZIWNJFXSAXSXDXOXSWJ
+      XDWJXQWOVSXGQZXPQWAWJXQWOVTXSXDXTYAAWBQAWMWCWDXRWORWETWFWG $.
+  $}
+
+  ${
+    $d m n x G $.
+    $d m n x P $.
+    $d m n x Q $.
+    $d m n x S $.
+    $d m n x T $.
+    $d m n x .0. $.
+    $d m n x $.
+    pgpdisj.z $e |- .0. = ( 0g ` G ) $.
+    $( A ` P ` -subgroup and a ` Q ` -subgroup for distinct primes intersect
+       only in the identity.  Compare ~ pgpcoprm .  Ported from theorem
+       "IsPGroup.disjoint__of__ne" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpdisj $p |- ( ( ( P pGrp ( G |`s S ) /\ Q pGrp ( G |`s T ) /\ P =/= Q
+        ) /\ ( S e. ( SubGrp ` G ) /\ T e. ( SubGrp ` G ) ) ) -> ( S i^i T ) =
+        { .0. } ) $=
+      ( vx vn vm co cpgp cfv wcel wa wceq cn0 eqid syl c1 cress wbr wne w3a cin
+      cv cod cexp wrex cbs wral cprime cgrp simpl1 simprl simprr pgpin1 syl3anc
+      csubg ispgp sylib simp3d adantr simpr cmre subgrcl subgacs acsmre mreincl
+      cacs subgbas eleqtrd rspa syl2anc simpl2 pgpin2 jca reeanv sylibr cgcd cz
+      cabs simpl simplr simpll odcl nn0zd gcdid nn0absid oveq12d simplll simpl3
+      c0g eqtrd simp1d prmrp mpbird prmz simplrl simplrr rpexp12i syl112anc mpd
+      wb wi eqtr3d simp2d odeq1 mpbid subg0 eqtr4d ex rexlimdvva subg0cl eqsnd
+      ) AECUAKLUBZBEDUAKLUBZABUCZUDZCEUSMZNZDXTNZOZOZHCDUEZFYDHUFZYENZOZYFEYEUA
+      KZUGMZMZAIUFZUHKZPZYKBJUFZUHKZPZOZJQUIIQUIZYFFPZYHYNIQUIZYQJQUIZOYSYHUUAU
+      UBYHUUAHYIUJMZUKZYFUUCNZUUAYDUUDYGYDAULNZYIUMNZUUDYDAYILUBZUUFUUGUUDUDYDX
+      PYAYBUUHXPXQXRYCUNXSYAYBUOZXSYAYBUPZACDEUQURHAIYIYJUUCUUCRZYJRZUTVAZVBVCY
+      HYFYEUUCYDYGVDYDYEUUCPZYGYDYEXTNZUUNYDXTEUJMZVEMNZYAYBUUOYDXTUUPVJMNZUUQY
+      DEUMNZUURYDYAUUSUUICEVFSUUPEUUPRVGSXTUUPVHSUUIUUJCDXTUUPVIURZYEEYIYIRZVKS
+      ZVCVLZUUAHUUCVMVNYHUUBHUUCUKZUUEUUBYDUVDYGYDBULNZUUGUVDYDBYILUBZUVEUUGUVD
+      UDYDXQYAYBUVFXPXQXRYCVOUUIUUJBCDEVPURHBJYIYJUUCUUKUULUTVAZVBVCUVCUUBHUUCV
+      MVNVQYNYQIJQQVRVSYHYRYTIJQQYHYLQNZYOQNZOZOZYRYTUVKYROZYFYIWMMZFUVLYKTPZYF
+      UVMPZUVLYKYKVTKZYKTUVLUVPYKWBMZYKUVLYKWANUVPUVQPUVLYKUVLUUEYKQNZUVLUVKUUE
+      UVKYRWCUVKYFYEUUCYDYGUVJWDUVKYDUUNYDYGUVJWEUVBSVLSZYFYIYJUUCUUKUULWFSZWGY
+      KWHSUVLUVRUVQYKPUVTYKWISWNUVLUVPYMYPVTKZTUVLYKYMYKYPVTUVKYNYQUOUVKYNYQUPW
+      JUVLABVTKTPZUWATPZUVLUWBXRUVLYDXRYDYGUVJYRWKZXPXQXRYCWLSUVLUUFUVEUWBXRXDU
+      VLYDUUFUWDYDUUFUUGUUDUUMWOSZUVLYDUVEUWDYDUVEUUGUVDUVGWOSZABWPVNWQUVLAWANZ
+      BWANZUVHUVIUWBUWCXEUVLUUFUWGUWEAWRSUVLUVEUWHUWFBWRSYHUVHUVIYRWSYHUVHUVIYR
+      WTABYLYOXAXBXCWNXFUVLUUGUUEUVNUVOXDUVLYDUUGUWDYDUUFUUGUUDUUMXGSUVSYFYIYJU
+      UCUVMUULUVMRUUKXHVNXIUVLYDFUVMPZUWDYDUUOUWIUUTYEEYIFUVAGXJSSXKXLXMXCYDUUO
+      FYENUUTYEEFGXNSXO $.
+  $}
+
+  ${
     $d g h k p G $.  $d h k H $.  $d k K $.  $d g h k p P $.  $d k S $.
     $( The property of being a Sylow subgroup.  A Sylow ` P ` -subgroup is a
        ` P ` -group which has no proper supersets that are also ` P ` -groups.

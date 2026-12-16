@@ -232995,6 +232995,266 @@ $)
       HIUEUCUFUGUH $.
   $}
 
+  ${
+    posnltnleor.b $e |- B = ( Base ` K ) $.
+    posnltnleor.l $e |- .<_ = ( le ` K ) $.
+    posnltnleor.s $e |- .< = ( lt ` K ) $.
+    $( An element of a poset is not strictly less than another iff it is not
+       less than or equal to it or the other is less than or equal to the
+       first.  Ported from theorem "not__lt__iff__not__le__or__ge" in Lean's
+       Mathlib (Mathlib.Order.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posnltnleor $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( -. X .< Y
+        <-> ( -. X .<_ Y \/ Y .<_ X ) ) ) $=
+      ( cpo wcel w3a wbr wn wa wo pltval3 notbid wi iman imor bitr3i bitrdi ) C
+      JKEAKFAKLZEFBMZNEFDMZFEDMZNOZNZUFNUGPZUDUEUHABCDEFGHIQRUIUFUGSUJUFUGTUFUG
+      UAUBUC $.
+  $}
+
+  ${
+    posnltleim.b $e |- B = ( Base ` K ) $.
+    posnltleim.l $e |- .<_ = ( le ` K ) $.
+    posnltleim.s $e |- .< = ( lt ` K ) $.
+    $( An element of a poset is not strictly less than another iff the first
+       being less than or equal to the second implies the converse.  Ported
+       from theorem "not__lt__iff__le__imp__ge" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    posnltleim $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( -. X .< Y
+        <-> ( X .<_ Y -> Y .<_ X ) ) ) $=
+      ( cpo wcel w3a wbr wn wa wi pltval3 notbid iman bitr4di ) CJKEAKFAKLZEFBM
+      ZNEFDMZFEDMZNOZNUCUDPUAUBUEABCDEFGHIQRUCUDST $.
+  $}
+
+  ${
+    posnenle.b $e |- B = ( Base ` K ) $.
+    posnenle.l $e |- .<_ = ( le ` K ) $.
+    $( An element of a poset that is not less than or equal to something is
+       different from it.  Ported from theorem "ne__of__not__le" in Lean's
+       Mathlib (Mathlib.Order.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posnenle $p |- ( ( K e. Poset /\ X e. B ) -> ( -. X .<_ Y -> X =/= Y )
+        ) $=
+      ( cpo wcel wa wbr poseqle necon3bd ) BHIDAIJDECKDEABCDEFGLM $.
+  $}
+
+  ${
+    posleltne.l $e |- .<_ = ( le ` K ) $.
+    posleltne.s $e |- .< = ( lt ` K ) $.
+    $( An element of a poset that is less than or equal to another is
+       strictly less than it iff the two are different.  Ported from theorem
+       "lt__iff__ne" in Lean's Mathlib (Mathlib.Order.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Fable 5.2 AI model, not by a human, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Fable 5.2 AI, 16-Dec-2026.) $)
+    posleltne $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( X .<_ Y -> (
+        X .< Y <-> X =/= Y ) ) ) $=
+      ( cpo wcel w3a wbr wne wb pltval baibd ex ) CIJEAJFAJKZEFDLZEFBLZEFMZNRTS
+      UAIAABCDEFGHOPQ $.
+  $}
+
+  ${
+    poslenlteq.l $e |- .<_ = ( le ` K ) $.
+    poslenlteq.s $e |- .< = ( lt ` K ) $.
+    $( An element of a poset that is less than or equal to another is not
+       strictly less than it iff the two are equal.  Ported from theorem
+       "not__lt__iff__eq" in Lean's Mathlib (Mathlib.Order.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    poslenlteq $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( X .<_ Y -> (
+        -. X .< Y <-> X = Y ) ) ) $=
+      ( cpo wcel w3a wbr wn wceq wb wa wne pltval baibd necon2bbid bicomd ex )
+      CIJEAJFAJKZEFDLZEFBLZMZEFNZOUCUDPZUGUFUHUEEFUCUEUDEFQIAABCDEFGHRSTUAUB $.
+  $}
+
+  ${
+    posleeqge.b $e |- B = ( Base ` K ) $.
+    posleeqge.l $e |- .<_ = ( le ` K ) $.
+    $( An element of a poset that is less than or equal to another is
+       greater than or equal to it iff the two are equal.  Ported from theorem
+       "ge__iff__eq" in Lean's Mathlib (Mathlib.Order.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Fable 5.2 AI model, not by a human, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Fable 5.2 AI, 16-Dec-2026.) $)
+    posleeqge $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( X .<_ Y -> (
+        Y .<_ X <-> X = Y ) ) ) $=
+      ( cpo wcel w3a wbr wceq wb wa posasymb bicomd baibd ex ) BHIDAIEAIJZDECKZ
+      EDCKZDELZMSTNUBUASUBTUASTUANUBABCDEFGOPQPR $.
+  $}
+
+  ${
+    posleeqorlt.b $e |- B = ( Base ` K ) $.
+    posleeqorlt.l $e |- .<_ = ( le ` K ) $.
+    posleeqorlt.s $e |- .< = ( lt ` K ) $.
+    $( An element of a poset is less than or equal to another iff it is
+       equal to it or strictly less than it.  Version of ~ pleval2 with the
+       alternatives swapped.  Ported from theorem "le__iff__eq__or__lt" in
+       Lean's Mathlib (Mathlib.Order.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posleeqorlt $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( X .<_ Y <->
+        ( X = Y \/ X .< Y ) ) ) $=
+      ( cpo wcel w3a wbr wceq wo pleval2 orcom bitrdi ) CJKEAKFAKLEFDMEFBMZEFNZ
+      OTSOABCDEFGHIPSTQR $.
+  $}
+
+  ${
+    posneleltb.l $e |- .<_ = ( le ` K ) $.
+    posneleltb.s $e |- .< = ( lt ` K ) $.
+    $( For two different elements of a poset, less than or equal is the same
+       as strictly less.  Ported from theorem "Ne.le__iff__lt" in Lean's
+       Mathlib (Mathlib.Order.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posneleltb $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( X =/= Y -> (
+        X .<_ Y <-> X .< Y ) ) ) $=
+      ( cpo wcel w3a wne wbr wb wa pltval rbaibd bicomd ex ) CIJEAJFAJKZEFLZEFD
+      MZEFBMZNTUAOUCUBTUCUBUAIAABCDEFGHPQRS $.
+  $}
+
+  ${
+    posnenleor.b $e |- B = ( Base ` K ) $.
+    posnenleor.l $e |- .<_ = ( le ` K ) $.
+    $( For two different elements of a poset, one of the two orderings
+       between them fails.  Ported from theorem "Ne.not__le__or__not__ge" in
+       Lean's Mathlib (Mathlib.Order.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posnenleor $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( X =/= Y -> (
+        -. X .<_ Y \/ -. Y .<_ X ) ) ) $=
+      ( cpo wcel w3a wne wbr wn wo wa wceq posasymb bicomd necon3abid ianor
+      bitrdi biimpd ) BHIDAIEAIJZDEKZDECLZMEDCLZMNZUCUDUEUFOZMUGUCUHDEUCUHDEPAB
+      CDEFGQRSUEUFTUAUB $.
+  $}
+
+  ${
+    posneltle.b $e |- B = ( Base ` K ) $.
+    posneltle.l $e |- .<_ = ( le ` K ) $.
+    posneltle.s $e |- .< = ( lt ` K ) $.
+    $( In a poset, being different is equivalent to being strictly less
+       exactly when the first element is less than or equal to the second.
+       Ported from theorem "ne__iff__lt__iff__le" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    posneltle $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( ( X =/= Y <->
+        X .< Y ) <-> X .<_ Y ) ) $=
+      ( cpo wcel w3a wne wbr wb wa wceq wi adantr ex poseqle simpr biimpd pltle
+      3adant3 syld pm2.61dne pltval baibd bicomd impbid ) CJKZEAKZFAKZLZEFMZEFB
+      NZOZEFDNZUOURUSUOURPZUSEFUOEFQUSRZURULUMVAUNACDEFGHUAUESUTUPUQUSUTUPUQUOU
+      RUBUCUOUQUSRURJAABCDEFHIUDSUFUGTUOUSURUOUSPUQUPUOUQUSUPJAABCDEFHIUHUIUJTU
+      K $.
+  $}
+
+  ${
+    poseqlenltd.b $e |- B = ( Base ` K ) $.
+    poseqlenltd.l $e |- .<_ = ( le ` K ) $.
+    poseqlenltd.s $e |- .< = ( lt ` K ) $.
+    poseqlenltd.1 $e |- ( ph -> K e. Poset ) $.
+    poseqlenltd.2 $e |- ( ph -> X e. B ) $.
+    poseqlenltd.3 $e |- ( ph -> Y e. B ) $.
+    poseqlenltd.4 $e |- ( ph -> X .<_ Y ) $.
+    poseqlenltd.5 $e |- ( ph -> -. X .< Y ) $.
+    $( An element of a poset that is less than or equal to another without
+       being strictly less is equal to it (deduction form).  Ported from
+       theorem "eq__of__le__of__not__lt" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    poseqlenltd $p |- ( ph -> X = Y ) $=
+      ( wceq wbr wn cpo wcel wa wb poseqnlt syl3anc mpbir2and ) AFGPZFGEQZFGCQR
+      ZNOADSTFBTGBTUFUGUHUAUBKLMBCDEFGHIJUCUDUE $.
+  $}
+
+  ${
+    posltlenled.b $e |- B = ( Base ` K ) $.
+    posltlenled.l $e |- .<_ = ( le ` K ) $.
+    posltlenled.s $e |- .< = ( lt ` K ) $.
+    posltlenled.1 $e |- ( ph -> K e. Poset ) $.
+    posltlenled.2 $e |- ( ph -> X e. B ) $.
+    posltlenled.3 $e |- ( ph -> Y e. B ) $.
+    posltlenled.4 $e |- ( ph -> X .<_ Y ) $.
+    posltlenled.5 $e |- ( ph -> -. Y .<_ X ) $.
+    $( An element of a poset that is less than or equal to another while the
+       converse fails is strictly less than it (deduction form).  Ported from
+       theorem "lt__of__le__not__ge" in Lean's Mathlib
+       (Mathlib.Order.Defs.PartialOrder).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posltlenled $p |- ( ph -> X .< Y ) $=
+      ( wbr wn cpo wcel wa wb pltval3 syl3anc mpbir2and ) AFGCPZFGEPZGFEPQZNOAD
+      RSFBSGBSUEUFUGTUAKLMBCDEFGHIJUBUCUD $.
+  $}
+
+  ${
+    posle3trd.b $e |- B = ( Base ` K ) $.
+    posle3trd.l $e |- .<_ = ( le ` K ) $.
+    posle3trd.1 $e |- ( ph -> K e. Poset ) $.
+    posle3trd.2 $e |- ( ph -> X e. B ) $.
+    posle3trd.3 $e |- ( ph -> Y e. B ) $.
+    posle3trd.4 $e |- ( ph -> Z e. B ) $.
+    posle3trd.5 $e |- ( ph -> W e. B ) $.
+    posle3trd.6 $e |- ( ph -> Z .<_ X ) $.
+    posle3trd.7 $e |- ( ph -> Y .<_ W ) $.
+    $( An ordering between two elements of a poset carries over to a lesser
+       first element and a greater second element (deduction form).  Ported
+       from theorem "le__imp__le__of__le__of__le" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    posle3trd $p |- ( ph -> ( X .<_ Y -> Z .<_ W ) ) $=
+      ( wbr wcel wa cpo wi postr syl13anc mpand mpan2d syld ) AFGDRZHGDRZHEDRZA
+      HFDRZUHUIPACUASZHBSZFBSGBSZUKUHTUIUBKNLMBCDHFGIJUCUDUEAUIGEDRZUJQAULUMUNE
+      BSUIUOTUJUBKNMOBCDHGEIJUCUDUFUG $.
+  $}
+
+  ${
+    poslt3trd.b $e |- B = ( Base ` K ) $.
+    poslt3trd.l $e |- .<_ = ( le ` K ) $.
+    poslt3trd.s $e |- .< = ( lt ` K ) $.
+    poslt3trd.1 $e |- ( ph -> K e. Poset ) $.
+    poslt3trd.2 $e |- ( ph -> X e. B ) $.
+    poslt3trd.3 $e |- ( ph -> Y e. B ) $.
+    poslt3trd.4 $e |- ( ph -> Z e. B ) $.
+    poslt3trd.5 $e |- ( ph -> W e. B ) $.
+    poslt3trd.6 $e |- ( ph -> Z .<_ X ) $.
+    poslt3trd.7 $e |- ( ph -> Y .<_ W ) $.
+    $( A strict ordering between two elements of a poset carries over to a
+       lesser first element and a greater second element (deduction form).
+       Ported from theorem "lt__imp__lt__of__le__of__le" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    poslt3trd $p |- ( ph -> ( X .< Y -> Z .< W ) ) $=
+      ( wbr cpo wcel wa wi plelttr syl13anc mpand pltletr mpan2d syld ) AGHCTZI
+      HCTZIFCTZAIGETZUKULRADUAUBZIBUBZGBUBHBUBZUNUKUCULUDMPNOBCDEIGHJKLUEUFUGAU
+      LHFETZUMSAUOUPUQFBUBULURUCUMUDMPOQBCDEIHFJKLUHUFUIUJ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

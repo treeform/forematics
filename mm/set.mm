@@ -302032,6 +302032,45 @@ $)
   $}
 
   ${
+    $d x B $.
+    $d x F $.
+    $d x L $.
+    $d x P $.
+    $d x S $.
+    $d x T $.
+    $d x Z $.
+    $d x .0. $.
+    lmhmdisjker.b $e |- B = ( Base ` S ) $.
+    lmhmdisjker.l $e |- L = ( LSubSp ` S ) $.
+    lmhmdisjker.z $e |- Z = ( 0g ` S ) $.
+    lmhmdisjker.o $e |- .0. = ( 0g ` T ) $.
+    $( A subspace meets the kernel of a homomorphism of left modules only in
+       zero iff the homomorphism maps no nonzero vector of the subspace to
+       zero.  Compare ~ kerf1ghm .  Ported from theorem
+       "LinearMap.disjoint__ker" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Ker).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmdisjker $p |- ( ( F e. ( S LMHom T ) /\ P e. L ) -> ( ( P i^i ( `'
+        F " { .0. } ) ) = { Z } <-> A. x e. P ( ( F ` x ) = .0. -> x = Z ) ) )
+        $=
+      ( wcel wa csn wceq cfv wss syl clmhm co ccnv cima cv crab wral eqss clmod
+      cin wi simpl lmhmlmod1 simpr lss0cl syl2anc lmod0vcl lmhm0 jca wfn wb cbs
+      wf eqid lmhmf ffn fniniseg mpbird elind snssd biantrud dfin5 adantr lssss
+      bitr4id sselda biantrurd bitr4d rabbidva eqtrid sseq1d bitrd rabss imbi2i
+      velsn ralbii bitri bitrdi ) FDEUAUBNZCGNZOZCFUCHPUDZUJZIPZQZAUEZFRHQZACUF
+      ZWNSZWQWPIQZUKZACUGZWKWOWMWNSZWSWKWOXCWNWMSZOXCWMWNUHWKXDXCWKIWMWKCWLIWKD
+      UINZWJICNWKWIXEWIWJULZDEFUMTZWIWJUNZGCDILKUOUPWKIWLNZIBNZIFRHQZOZWKXJXKWK
+      XEXJXGBDIJLUQTWKWIXKXFDEFIHLMURTUSWKFBUTZXIXLVAWKBEVBRZFVCZXMWKWIXOXFBXND
+      EFJXNVDVETBXNFVFTZBHIFVGTVHVIVJVKVOWKWMWRWNWKWMWPWLNZACUFWRACWLVLWKXQWQAC
+      WKWPCNZOZXQWPBNZWQOZWQXSXMXQYAVAWKXMXRXPVMBHWPFVGTXSXTWQWKCBWPWKWJCBSXHGC
+      BDJKVNTVPVQVRVSVTWAWBWSWQWPWNNZUKZACUGXBWQACWNWCYCXAACYBWTWQAIWEWDWFWGWH
+      $.
+  $}
+
+  ${
     $d x y C $.  $d w z F $.  $d w z G $.  $d f w x y z J $.  $d f w x y z K $.
     $d f w x y z L $.  $d f w x y z M $.  $d w x y z P $.  $d f w x y z ph $.
     $d w x y B $.  $d x y Q $.

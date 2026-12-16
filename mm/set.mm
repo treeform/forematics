@@ -351149,6 +351149,54 @@ $)
   $}
 
   ${
+    $d x J $.
+    $d x P $.
+    $d x X $.
+    opnsnnei.1 $e |- X = U. J $.
+    $( A singleton is open iff the neighborhoods of its point are exactly
+       the subsets of the space containing that point.  Compare ~ opnneieqb .
+       Ported from theorem "isOpen__singleton__iff__nhds__eq__pure" in Lean's
+       Mathlib (Mathlib.Topology.Neighborhoods).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnsnnei $p |- ( ( J e. Top /\ P e. X ) -> ( { P } e. J <-> ( ( nei ` J
+        ) ` { P } ) = { x e. ~P X | P e. x } ) ) $=
+      ( ctop wcel wa csn cnei cfv cv cpw crab wceq wss wb simpr snssg syl simpl
+      rabbidv eqeq2d snssd opnneieqb syl2anc bitr2d ) CFGZBDGZHZBIZCJKKZBALZGZA
+      DMZNZOULUKUMPZAUONZOZUKCGZUJUPURULUJUNUQAUOUJUIUNUQQUHUIRZBUMDSTUBUCUJUHU
+      KDPUSUTQUHUIUAUJBDVAUDAUKCDEUEUFUG $.
+  $}
+
+  ${
+    $d x J $.
+    $d x S $.
+    $d x X $.
+    $d x ph $.
+    neiiun.1 $e |- X = U. J $.
+    neiiun.2 $e |- ( ph -> J e. Top ) $.
+    neiiun.3 $e |- ( ( ph /\ x e. S ) -> T e. ( ( nei ` J ) ` { x } ) ) $.
+    $( An indexed union of neighborhoods of the points of a set, each
+       indexed by its point, is a neighborhood of the set.  Compare ~ neipsb
+       and ~ iunopn .  Ported from theorem "bUnion__mem__nhdsSet" in Lean's
+       Mathlib (Mathlib.Topology.NhdsSet).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    neiiun $p |- ( ph -> U_ x e. S T e. ( ( nei ` J ) ` S ) ) $=
+      ( ctop wcel cfv ciun wss wral syl2anc ralrimiva syl3anc ss2iun syl cnt cv
+      cnei wa adantr neii1 ntropn iunopn iunid wb neiss2 neiint mpbid eqsstrrid
+      csn opnneiss ntrss2 iunss sylibr ssnei2 syl22anc ) AEJKZBCDEUALLZMZCEUCLZ
+      LZKZVDBCDMZNZVHFNZVHVFKHAVBVDEKZCVDNVGHAVBVCEKZBCOVKHAVLBCABUBZCKZUDZVBDF
+      NZVLAVBVNHUEZVOVBDVMUOZVELKZVPVQIVREDFGUFPZDEFGUGPQBCVCEUHPACBCVRMZVDBCUI
+      AVRVCNZBCOWAVDNAWBBCVOVSWBIVOVBVRFNZVPVSWBUJVQVOVBVSWCVQIVREDFGUKPVTVREDF
+      GULRUMQBCVRVCSTUNCEVDUPRAVCDNZBCOVIAWDBCVOVBVPWDVQVTDEFGUQPQBCVCDSTAVPBCO
+      VJAVPBCVTQBCDFURUSCEVHVDFGUTVA $.
+  $}
+
+  ${
     $d f x J $.  $d f x K $.  $d f x L $.  $d f x X $.
     cnss1.1 $e |- X = U. J $.
     $( If the topology ` K ` is finer than ` J ` , then there are more

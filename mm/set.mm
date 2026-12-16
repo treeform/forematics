@@ -190926,6 +190926,229 @@ $)
   $}
 
   ${
+    $d k A $.
+    $d k ph $.
+    fprodeq1.a $e |- ( ph -> A e. Fin ) $.
+    fprodeq1.z $e |- ( ( ph /\ k e. A ) -> B = 1 ) $.
+    $( A finite product whose factors are all one is one.  Compare ~ prod1 ,
+       where the factor is literally ` 1 ` .  Ported from theorem
+       "Finset.prod__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fprodeq1 $p |- ( ph -> prod_ k e. A B = 1 ) $=
+      ( cprod c1 prodeq2dv cc0 cuz cfv wss cfn wcel wo wceq olcd prod1 syl
+      eqtrd ) ABCDGBHDGZHABCHDFIABJKLMZBNOZPUBHQAUDUCERBDJSTUA $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d k M $.
+    $d k C $.
+    fprodpt.a $e |- ( ph -> A e. Fin ) $.
+    fprodpt.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fprodpt.m $e |- ( ph -> M e. A ) $.
+    fprodpt.z $e |- ( ( ph /\ k e. ( A \ { M } ) ) -> B = 1 ) $.
+    fprodpt.e $e |- ( k = M -> B = C ) $.
+    $( A finite product whose factors are one outside the index ` M ` equals
+       the factor at ` M ` .  Ported from theorem
+       "Finset.prod__eq__single__of__mem" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fprodpt $p |- ( ph -> prod_ k e. A B = C ) $=
+      ( csn cprod snssd cv wcel cc sselda syldan wceq fprodss ralrimiva rspcdva
+      eleq1d prodsn syl2anc eqtr3d ) AFLZCEMZBCEMDAUHBCEAFBINZAEOZUHPUKBPCQPZAU
+      HBUKUJRHSJGUAAFBPDQPZUIDTIAULUMEBFUKFTCDQKUDAULEBHUBIUCCDEFBKUEUFUG $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d k M $.
+    $d k C $.
+    fprodifeq.a $e |- ( ph -> A e. Fin ) $.
+    fprodifeq.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fprodifeq.e $e |- ( k = M -> B = C ) $.
+    $( A finite product of a factor cut down to the single index ` M ` is
+       the factor at ` M ` when ` M ` is an index, and one otherwise.  Ported
+       from theorem "Finset.prod__ite__eq'" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Piecewise).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fprodifeq $p |- ( ph -> prod_ k e. A if ( k = M , B , 1 ) = if ( M e. A
+        , C , 1 ) ) $=
+      ( wcel wceq c1 cif wa adantr cc simpr adantl neneqd iffalsed cv cprod cfn
+      adantlr 1cnd ifcld csn wne eldifsni iftrue eqtrd fprodpt eqtr4d wn simplr
+      cdif nelne2 syl2anc fprodeq1 iffalse pm2.61dan ) AFBJZBEUAZFKZCLMZEUBZVBD
+      LMZKAVBNZVFDVGVHBVEDEFABUCJZVBGOVHVCBJZNZVDCLPAVJCPJVBHUDVKUEUFAVBQVHVCBF
+      UGUPJZNZVDCLVMVCFVLVCFUHZVHVCBFUIRSTVDVECDVDCLUJIUKULVBVGDKAVBDLUJRUMAVBU
+      NZNZVFLVGVPBVEEAVIVOGOVPVJNZVDCLVQVCFVQVJVOVNVPVJQAVOVJUOVCFBUQURSTUSVOVG
+      LKAVBDLUTRUMVA $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k ph $.
+    fproddif.s $e |- ( ph -> A C_ B ) $.
+    fproddif.b $e |- ( ph -> B e. Fin ) $.
+    fproddif.c $e |- ( ( ph /\ k e. B ) -> C e. CC ) $.
+    $( A finite product over a set is the product over the complement of a
+       subset times the product over the subset.  Ported from theorem
+       "Finset.prod__sdiff" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fproddif $p |- ( ph -> ( prod_ k e. ( B \ A ) C x. prod_ k e. A C ) =
+        prod_ k e. B C ) $=
+      ( cprod cdif cmul co cin c0 wceq disjdifr a1i cun wss eqcomd undifr sylib
+      fprodsplit ) ACDEICBJZDEIBDEIKLAUDBDCEUDBMNOABCPQAUDBRZCABCSUECOFBCUAUBTG
+      HUCT $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k ph $.
+    fprodunin.a $e |- ( ph -> A e. Fin ) $.
+    fprodunin.b $e |- ( ph -> B e. Fin ) $.
+    fprodunin.c $e |- ( ( ph /\ k e. ( A u. B ) ) -> C e. CC ) $.
+    $( The product over a union times the product over the intersection is
+       the product of the products over the two sets.  Ported from theorem
+       "Finset.prod__union__inter" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fprodunin $p |- ( ph -> ( prod_ k e. ( A u. B ) C x. prod_ k e. ( A i^i
+        B ) C ) = ( prod_ k e. A C x. prod_ k e. B C ) ) $=
+      ( cun cprod cin cmul co wceq a1i cfn wcel wss sselda syldan undif2 eqcomi
+      cdif c0 disjdif unfi syl2anc fprodsplit oveq1d cv ssun1 fprodcl diffi syl
+      difss ssun2 sstri infi inss2 eqtrd mulassd inindif inundif incom prodeq1i
+      cc mul32d oveq1i eqtrdi oveq2d eqtr4d ) ABCIZDEJZBCKZDEJZLMZBDEJZVOCBUCZD
+      EJZLMZLMZVQCDEJZLMAVPVQVOLMVSLMZWAAVPVQVSLMZVOLMWCAVMWDVOLABVRDVLEBVRKUDN
+      ABCUEOVLBVRIZNAWEVLBCUAUBOABPQZCPQZVLPQFGBCUFUGHUHUIAVQVSVOABDEFAEUJZBQWH
+      VLQZDVFQZABVLWHBVLRABCUKOSHTULZAVRDEAWGVRPQGCBUMUNAWHVRQWIWJAVRVLWHVRVLRA
+      VRCVLCBUOCBUPZUQOSHTULZAVNDEAWFVNPQFBCURUNAWHVNQWIWJAVNVLWHVNVLRAVNCVLBCU
+      SWLUQOSHTULZVGUTAVQVOVSWKWNWMVAUTAWBVTVQLAWBCBKZDEJZVSLMVTAWOVRDCEWOVRKUD
+      NACBVBOCWOVRIZNAWQCCBVCUBOGAWHCQWIWJACVLWHCVLRAWLOSHTUHWPVOVSLWOVNDECBVDV
+      EVHVIVJVK $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fprodneg.a $e |- ( ph -> A e. Fin ) $.
+    fprodneg.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    $( A finite product of negated factors is the product of the factors
+       times ` -u 1 ` to the number of factors.  Ported from theorem
+       "Finset.prod__neg" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Ring.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fprodneg $p |- ( ph -> prod_ k e. A -u B = ( ( -u 1 ^ ( # ` A ) ) x.
+        prod_ k e. A B ) ) $=
+      ( cneg cprod c1 cmul co chash cfv cexp cv wcel wa neg1cn a1i eqtrd mulm1d
+      eqcomd prodeq2dv cc fprodmul cfn wceq fprodconst syl2anc oveq1d ) ABCGZDH
+      ZBIGZDHZBCDHZJKZUMBLMNKZUOJKAULBUMCJKZDHUPABUKURDADOBPQZURUKUSCFUAUBUCABU
+      MCDEUMUDPZUSRSFUETAUNUQUOJABUFPUTUNUQUGEUTARSBUMDUHUIUJT $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fprodrec.a $e |- ( ph -> A e. Fin ) $.
+    fprodrec.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fprodrec.n $e |- ( ( ph /\ k e. A ) -> B =/= 0 ) $.
+    $( The finite product of reciprocals is the reciprocal of the product.
+       Compare ~ fproddiv .  Ported from theorem "Finset.prod__inv__distrib" in
+       Lean's Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fprodrec $p |- ( ph -> prod_ k e. A ( 1 / B ) = ( 1 / prod_ k e. A B )
+        ) $=
+      ( c1 cdiv co cprod cv wcel wa 1cnd fproddiv cc0 cuz cfv wss cfn wceq olcd
+      wo prod1 syl oveq1d eqtrd ) ABHCIJDKBHDKZBCDKZIJHUJIJABHCDEADLBMNOFGPAUIH
+      UJIABQRSTZBUAMZUDUIHUBAULUKEUCBDQUEUFUGUH $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d j k $.
+    $d j A $.
+    $d j B $.
+    $d j ph $.
+    fprodeq0b.a $e |- ( ph -> A e. Fin ) $.
+    fprodeq0b.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    $( A finite product of complex numbers is zero exactly when one of its
+       factors is zero.  Compare ~ fprodn0 and ~ fprodeq0g .  Ported from
+       theorem "Finset.prod__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.GroupWithZero.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fprodeq0b $p |- ( ph -> ( prod_ k e. A B = 0 <-> E. k e. A B = 0 ) ) $=
+      ( vj cprod cc0 wceq wrex wn wral wne wa c1 adantl cv wcel ex iffalse 1cnd
+      ralnex bicomi cif ralimi prodeq2 syl cc ifcld iftrued ax-1ne0 a1i eqnetrd
+      simpr iffalsed neqned pm2.61dan fprodn0 adantr eqnetrrd biimtrid necon4bd
+      csb nfv nfcsb1v nfeq1 csbeq1a eqeq1d cbvrex nfan ad2antrr wi simplr eqtrd
+      cfn imp fprodeq0g rexlimdva impbid ) ABCDHZIJZCIJZDBKZAWDWAIWDLZWCLZDBMZA
+      WAINZWGWEWCDBUCUDAWGWHAWGOBWCPCUEZDHZWAIWGWJWAJZAWGWICJZDBMWKWFWLDBWCPCUA
+      UFBWICDUGUHQAWJINWGABWIDEADRZBSZOZWCPCUIWOUBFUJWOWCWIINWOWCOZWIPIWPWCPCWO
+      WCUOUKPINWPULUMUNWOWFOZWICIWQWCPCWOWFUOZUPWQCIWRUQUNURUSUTVATVBVCWDDGRZCV
+      DZIJZGBKAWBWCXADGBWCGVEDWTIDWSCVFVGZWMWSJZCWTIDWSCVHZVIVJAXAWBGBAWSBSZOZX
+      AWBXFXAOZBCWSDXFXADXFDVEXBVKABVPSXEXAEVLXGWNCUISZAWNXHVMXEXAAWNXHFTVLVQAX
+      EXAVNXGXCOCWTIXCCWTJXGXDQXFXAXCVNVOVRTVSVBVT $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fprodle1.a $e |- ( ph -> A e. Fin ) $.
+    fprodle1.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fprodle1.n $e |- ( ( ph /\ k e. A ) -> 0 <_ B ) $.
+    fprodle1.l $e |- ( ( ph /\ k e. A ) -> B <_ 1 ) $.
+    $( A finite product of real numbers between zero and one is at most one.
+       Compare ~ fprodge1 .  Ported from theorem
+       "Finset.prod__le__one<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fprodle1 $p |- ( ph -> prod_ k e. A B <_ 1 ) $=
+      ( cprod c1 cle nfv cv wcel wa 1red fprodle cc0 cuz cfv wss cfn wceq prod1
+      wo olcd syl breqtrd ) ABCDIBJDIZJKABCJDADLEFGADMBNOPHQABRSTUAZBUBNZUEUIJU
+      CAUKUJEUFBDRUDUGUH $.
+  $}
+
+  ${
     $d A i k x y $.  $d B i x y $.  $d C i x y $.  $d M i k x y $.
     $d ph i k x y $.
     fprodmodd.a $e |- ( ph -> A e. Fin ) $.

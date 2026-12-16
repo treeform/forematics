@@ -198116,6 +198116,228 @@ $)
       UVJUWJUVDUYPUXGLUWMUWSYSXJVNTOWFVOVBXCVIWQXDXEXFXG $.
   $}
 
+  ${
+    $( The square of the sine is 1 minus the square of the cosine.  A
+       rearrangement of ~ sincossq .  Ported from theorem "Complex.sin__sq" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Trigonometric).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sinsqcos $p |- ( A e. CC -> ( ( sin ` A ) ^ 2 ) = ( 1 - ( ( cos ` A ) ^
+        2 ) ) ) $=
+      ( cc wcel c1 ccos cfv c2 cexp co cmin csin wceq caddc sincossq syl coscld
+      id 1cnd sqcld sincld subadd2d mpbird eqcomd ) ABCZDAEFZGHIZJIZAKFZGHIZUDU
+      GUILUIUFMIDLZUDUDUJUDQZANOUDDUFUIUDRUDUEUDAUKPSUDUHUDAUKTSUAUBUC $.
+  $}
+
+  ${
+    $( The square of the cosine is 1 minus the square of the sine.  A
+       rearrangement of ~ sincossq .  Ported from theorem "Complex.cos__sq'" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Trigonometric).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cossqsin $p |- ( A e. CC -> ( ( cos ` A ) ^ 2 ) = ( 1 - ( ( sin ` A ) ^
+        2 ) ) ) $=
+      ( cc wcel c1 csin cfv c2 cexp co cmin ccos wceq caddc sincossq syl sincld
+      id 1cnd sqcld coscld subaddd mpbird eqcomd ) ABCZDAEFZGHIZJIZAKFZGHIZUDUG
+      UILUFUIMIDLZUDUDUJUDQZANOUDDUFUIUDRUDUEUDAUKPSUDUHUDAUKTSUAUBUC $.
+  $}
+
+  ${
+    $( Double-angle formula for cosine as a difference of squares.  Compare
+       ~ cos2t and ~ cos2tsin .  Ported from theorem "Complex.cos__two__mul'"
+       in Lean's Mathlib (Mathlib.Analysis.Complex.Trigonometric).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cos2tsincos $p |- ( A e. CC -> ( cos ` ( 2 x. A ) ) = ( ( ( cos ` A ) ^
+        2 ) - ( ( sin ` A ) ^ 2 ) ) ) $=
+      ( cc wcel c2 cmul co ccos cfv csin cmin cexp caddc id 2timesd fveq2d wceq
+      cosadd syl2anc eqtrd sqvald coscld sincld oveq12d eqtr4d ) ABCZDAEFZGHZAG
+      HZUHEFZAIHZUJEFZJFZUHDKFZUJDKFZJFUEUGAALFZGHZULUEUFUOGUEAUEMZNOUEUEUEUPUL
+      PUQUQAAQRSUEUMUIUNUKJUEUHUEAUQUATUEUJUEAUQUBTUCUD $.
+  $}
+
+  ${
+    $( The square of the cosine through the cosine of the double angle.  A
+       rearrangement of ~ cos2t .  Ported from theorem "Complex.cos__sq" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Trigonometric).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cossqcos2t $p |- ( A e. CC -> ( ( cos ` A ) ^ 2 ) = ( ( 1 / 2 ) + ( (
+        cos ` ( 2 x. A ) ) / 2 ) ) ) $=
+      ( cc wcel c1 c2 cmul ccos cfv caddc cdiv cexp cmin cos2t oveq2d 1cnd 2cnd
+      co coscld mulcld eqtrd sqcld pncan3d oveq1d cc0 wne 2ne0 divcan3d divdird
+      id a1i eqtr3d ) ABCZDEAFQZGHZIQZEJQZAGHZEKQZDEJQUNEJQIQULUPEURFQZEJQURULU
+      OUSEJULUODUSDLQZIQUSULUNUTDIAMNULDUSULOZULEURULPZULUQULAULUIZRUAZSUBTUCUL
+      UREVDVBEUDUEULUFUJZUGTULDUNEVAULUMULEAVBVCSRVBVEUHUK $.
+  $}
+
+  ${
+    $( The absolute value of the sine of a real is the square root of 1
+       minus the square of its cosine.  Compare ~ sinsqcos .  Ported from
+       theorem "Real.abs__sin__eq__sqrt__one__sub__cos__sq" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abssinsqrt $p |- ( A e. RR -> ( abs ` ( sin ` A ) ) = ( sqrt ` ( 1 - (
+        ( cos ` A ) ^ 2 ) ) ) ) $=
+      ( cr wcel csin cabs c2 cexp co csqrt c1 ccos cmin id resincld absred wceq
+      cfv cc recnd sinsqcos syl fveq2d eqtrd ) ABCZADQZEQUEFGHZIQJAKQFGHLHZIQUD
+      UEUDAUDMZNOUDUFUGIUDARCUFUGPUDAUHSATUAUBUC $.
+  $}
+
+  ${
+    $( The absolute value of the cosine of a real is the square root of 1
+       minus the square of its sine.  Compare ~ cossqsin .  Ported from theorem
+       "Real.abs__cos__eq__sqrt__one__sub__sin__sq" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abscossqrt $p |- ( A e. RR -> ( abs ` ( cos ` A ) ) = ( sqrt ` ( 1 - (
+        ( sin ` A ) ^ 2 ) ) ) ) $=
+      ( cr wcel ccos cabs c2 cexp co csqrt c1 csin cmin id recoscld absred wceq
+      cfv cc recnd cossqsin syl fveq2d eqtrd ) ABCZADQZEQUEFGHZIQJAKQFGHLHZIQUD
+      UEUDAUDMZNOUDUFUGIUDARCUFUGPUDAUHSATUAUBUC $.
+  $}
+
+  ${
+    $( The tangent times the cosine is the sine.  Compare ~ tanval .  Ported
+       from theorem "Complex.tan__mul__cos" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tanmulcos $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 ) -> ( ( tan ` A ) x.
+        ( cos ` A ) ) = ( sin ` A ) ) $=
+      ( cc wcel ccos cfv cc0 wne wa ctan cmul co csin cdiv tanval oveq1d sincld
+      simpl coscld simpr divcan1d eqtrd ) ABCZADEZFGZHZAIEZUCJKALEZUCMKZUCJKUGU
+      EUFUHUCJANOUEUGUCUEAUBUDQZPUEAUIRUBUDSTUA $.
+  $}
+
+  ${
+    $( 1 plus the square of the tangent, times the square of the cosine, is
+       1.  Compare ~ sincossq .  Ported from theorem
+       "Complex.one__add__tan__sq__mul__cos__sq__eq__one" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tansq1pmulcos $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 ) -> ( ( 1 + ( (
+        tan ` A ) ^ 2 ) ) x. ( ( cos ` A ) ^ 2 ) ) = 1 ) $=
+      ( cc wcel ccos cfv cc0 wne wa c1 ctan c2 cexp caddc cmul csin simpl sqcld
+      co 1cnd eqtrd simpr tancld coscld adddird mullidd sqmuld tanmulcos oveq1d
+      eqtr3d oveq12d sincld addcomd wceq sincossq syl ) ABCZADEZFGZHZIAJEZKLRZM
+      RUQKLRZNRZAOEZKLRZVBMRZIUSVCVBVEMRZVFUSVCIVBNRZVAVBNRZMRVGUSIVAVBUSSUSUTU
+      SAUPURPZUPURUAUBZQUSUQUSAVJUCZQZUDUSVHVBVIVEMUSVBVMUEUSUTUQNRZKLRVIVEUSUT
+      UQVKVLUFUSVNVDKLAUGUHUIUJTUSVBVEVMUSVDUSAVJUKQULTUSUPVFIUMVJAUNUOT $.
+  $}
+
+  ${
+    $( The reciprocal of 1 plus the square of the tangent is the square of
+       the cosine.  Compare ~ tansq1pmulcos .  Ported from theorem
+       "Complex.inv__one__add__tan__sq" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rec1ptansq $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 ) -> ( 1 / ( 1 + ( (
+        tan ` A ) ^ 2 ) ) ) = ( ( cos ` A ) ^ 2 ) ) $=
+      ( cc wcel ccos cfv cc0 wne wa c1 c2 cexp co cdiv ctan caddc tansq1pmulcos
+      wceq cmul eqcomd sqcld simpl simpr tancld addcld coscld cz 2z a1i expne0d
+      1cnd divmul3d mpbird oveq2d recrecd eqtr3d ) ABCZADEZFGZHZIIUQJKLZMLZMLII
+      ANEZJKLZOLZMLUTUSVAVDIMUSVAVDQIVDUTRLZQUSVEIAPSUSIVDUTUSUJZUSIVCVFUSVBUSA
+      UPURUAZUPURUBZUCTUDUSUQUSAVGUEZTZUSUQJVIVHJUFCUSUGUHUIZUKULUMUSUTVJVKUNUO
+      $.
+  $}
+
+  ${
+    $( The square of the tangent divided by 1 plus the square of the tangent
+       is the square of the sine.  Compare ~ rec1ptansq .  Ported from theorem
+       "Complex.tan__sq__div__one__add__tan__sq" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tansqdiv1p $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 ) -> ( ( ( tan ` A )
+        ^ 2 ) / ( 1 + ( ( tan ` A ) ^ 2 ) ) ) = ( ( sin ` A ) ^ 2 ) ) $=
+      ( cc wcel ccos cfv cc0 wne wa ctan c2 cexp co cdiv cmul sqcld wceq oveq2d
+      c1 eqtr3d eqtrd caddc csin simpl simpr tancld addcld tansq1pmulcos eqcomd
+      coscld cz 2z a1i expne0d divmul3d mpbird recne0d eqnetrrd divrecd recrecd
+      1cnd sqmuld tanmulcos oveq1d ) ABCZADEZFGZHZAIEZJKLZRVIUALZMLZVIVEJKLZNLZ
+      AUBEZJKLZVGVKVIRVJMLZNLVMVGVIVJVGVHVGAVDVFUCZVDVFUDZUEZOZVGRVIVGUTZVTUFZV
+      GRVLMLZVJFVGWCVJPRVJVLNLZPVGWDRAUGUHVGRVJVLWAWBVGVEVGAVQUIZOZVGVEJWEVRJUJ
+      CVGUKULUMZUNUOZVGVLWFWGUPUQURVGVPVLVINVGRWCMLVPVLVGWCVJRMWHQVGVLWFWGUSSQT
+      VGVHVENLZJKLVMVOVGVHVEVSWEVAVGWIVNJKAVBVCST $.
+  $}
+
+  ${
+    $( The sine is zero iff the cosine is 1 or -1.  Compare ~ sinsqcos .
+       Ported from theorem "Complex.sin__eq__zero__iff__cos__eq" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sineq0cos $p |- ( A e. CC -> ( ( sin ` A ) = 0 <-> ( ( cos ` A ) = 1 \/
+        ( cos ` A ) = -u 1 ) ) ) $=
+      ( cc wcel csin cfv cc0 wceq ccos c2 cexp co c1 cneg wo cmin wb id syl2anc
+      sincld bitrd sqeq0 sinsqcos eqeq1d bitr3d 1cnd coscld sqcld subeq0 bitrdi
+      syl eqcom sq1 eqeq2i sqeqor bitr3id ) ABCZADEZFGZAHEZIJKZLGZUSLGUSLMGNZUP
+      URLUTGZVAUPURLUTOKZFGZVCUPUQIJKZFGZURVEUPUQBCVGURPUPAUPQZSUQUAUJUPVFVDFAU
+      BUCUDUPLBCZUTBCVEVCPUPUEZUPUSUPAVHUFZUGLUTUHRTLUTUKUIVAUTLIJKZGZUPVBVLLUT
+      ULUMUPUSBCVIVMVBPVKVJUSLUNRUOT $.
+  $}
+
+  ${
+    $( A negative real is less than its sine.  The reflection of ~ sinltx .
+       Ported from theorem "Real.lt__sin" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xltsin $p |- ( ( A e. RR /\ A < 0 ) -> A < ( sin ` A ) ) $=
+      ( cr wcel cc0 clt wbr wa csin cfv cneg cc wceq simpl recnd sinneg syl crp
+      renegcld simpr lt0neg1d mpbid sinltx eqbrtrrd resincld ltnegd mpbird
+      elrpd ) ABCZADEFZGZAAHIZEFUKJZAJZEFUJUMHIZULUMEUJAKCUNULLUJAUHUIMZNAOPUJU
+      MQCUNUMEFUJUMUJAUORUJUIDUMEFUHUISUJAUOTUAUGUMUBPUCUJAUKUOUJAUOUDUEUF $.
+  $}
+
+  ${
+    $( The cosine of the absolute value of a real is its cosine.  Compare ~
+       cosneg .  Ported from theorem "Real.cos__abs" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cosabs $p |- ( A e. RR -> ( cos ` ( abs ` A ) ) = ( cos ` A ) ) $=
+      ( cr wcel cabs wceq ccos cneg wa simpr fveq2d cc simpl recnd cosneg eqtrd
+      cfv syl absor mpjaodan ) ABCZADPZAEZUAFPZAFPZEUAAGZEZTUBHUAAFTUBIJTUFHZUC
+      UEFPZUDUGUAUEFTUFIJUGAKCUHUDEUGATUFLMANQOARS $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-

@@ -288832,6 +288832,32 @@ $)
   $}
 
   ${
+    drngdvdsr.b $e |- B = ( Base ` R ) $.
+    drngdvdsr.0 $e |- .0. = ( 0g ` R ) $.
+    drngdvdsr.d $e |- .|| = ( ||r ` R ) $.
+    drngdvdsr.r $e |- ( ph -> R e. DivRing ) $.
+    drngdvdsr.x $e |- ( ph -> X e. B ) $.
+    drngdvdsr.y $e |- ( ph -> Y e. B ) $.
+    $( In a division ring, an element divides another iff the second is zero
+       whenever the first is.  Compare ~ dvdsr02 .  Ported from theorem
+       "GroupWithZero.dvd__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Divisibility).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngdvdsr $p |- ( ph -> ( X .|| Y <-> ( X = .0. -> Y = .0. ) ) ) $=
+      ( wceq wbr wb wa wcel syl adantr wi breq1 adantl crg cdr drngring dvdsr02
+      syl2anc biimt 3bitrd wn cui cfv wne simpr neqned eqid mpbir2and unitdvdsr
+      drngunit syl3anc pm2.21 2thd pm2.61dan ) AEGNZEFCOZVEFGNZUAZPAVEQVFGFCOZV
+      GVHVEVFVIPAEGFCUBUCAVIVGPZVEADUDRZFBRZVJADUERZVKKDUFSZMBCDFGHJIUGUHTVEVGV
+      HPAVEVGUIUCUJAVEUKZQZVFVHVPVKEDULUMZRZVLVFAVKVOVNTVPVREBRZEGUNZAVSVOLTVPE
+      GAVOUOZUPVPVMVRVSVTQPAVMVOKTBDVQEGHVQUQZIUTSURAVLVOMTBCDVQEFHJWBUSVAVPVOV
+      HWAVEVGVBSVCVD $.
+  $}
+
+  ${
     drngmulinveq1.b $e |- B = ( Base ` R ) $.
     drngmulinveq1.0 $e |- .0. = ( 0g ` R ) $.
     drngmulinveq1.t $e |- .x. = ( .r ` R ) $.

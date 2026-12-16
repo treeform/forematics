@@ -360,8 +360,70 @@ gives `0 ≤ a → 0 ≤ b → 0 ≤ a * b`, so strict lemmas need extra hypothe
 | `add_one_le_two_mul` | open | Needs `( .1. .+ .1. )` times an element and distributivity. |
 | note | generalized | The ported `orng0lt1`, `orngneg1lt0` assume `NzRing`; `orng0lt1` generalizes `ofldlt1`. |
 
+## Submodules, spans and module homomorphisms (`Mathlib.Algebra.Module.Submodule.*`, `LinearAlgebra.Span.Defs`, `Module.LinearMap.Defs`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Submodule.zero_mem`, `add_mem`, `smul_mem`, `neg_mem`, `sub_mem` | exists | `lss0cl`, `lssvacl`, `lssvscl`, `lssvnegcl`, `lssvsubcl` |
+| `Submodule.smul_mem_iff'`, `smul_mem_iff''` | covered | Group-action forms of the ported `lssvsclbu`. |
+| `Submodule.sum_mem`, `sum_smul_mem` | blocked | Need `gsum`. |
+| `subset_span`, `span_mono`, `span_eq`, `span_span` | exists | `lspssid`, `lspss`, `lspid`, `lspidm` |
+| `span_singleton_le_iff_mem`, `mem_span_singleton_self`, `mem_span_singleton` | exists | `ellspsn5b`, `lspsnid`, `ellspsn` |
+| `span_insert_zero`, `span_empty`, `span_zero_singleton`, `span_singleton_eq_bot` | exists | `lspun0`, `lsp0`, `lspsn0`, `lspsneq0` |
+| `span_union`, `span_insert` | exists | `lsmsp2` (the span of a union is the subspace sum). |
+| `span_univ`, `span_inter` | open | Only `lspid` with `lss1` or `lssincl`; too trivial. |
+| `span_le`, one direction | exists | `lspssp`; the equivalence was ported as `lspssb`. |
+| `span_smul_le`, `span_eq_closure`, `span_induction`, `span_nat_eq`, `span_int_eq` | blocked | Pointwise scalar multiples of sets, submonoid closure or induction principles. |
+| `le_span_singleton_iff`, `span_singleton_eq_top_iff`, `mem_span_pair`, `mem_span_insert` | open | Existential forms; `lspprel` covers pairs. |
+| `LinearMap.map_smul` | exists | `lmhmlin` |
+| `LinearMap.map_smul_inv`, `map_smul_of_tower` | blocked | Need semilinear maps or scalar towers. |
+| `LinearMap.ker_eq_bot'`, `ker_eq_bot` | exists | `ghmf1`, `kerf1ghm` through `lmghm`. |
+| `LinearMap.sub_mem_ker_iff` | reverse | Of `ghmeqker`. |
+| `LinearMap.mem_ker`, `Submodule.mem_map`, `mem_comap`, `map_mono`, `comap_mono`, `ker_comp`, `map_le_iff_le_comap` | exists (generic) | Image and preimage lemmas; `lmhmima`, `lmhmpreima`, `lmhmkerlss` give closure. |
+| `Submodule.map_bot`, `map_span` | exists | The ported `ghmima0` through `lmghm`, and `lmhmlsp`. |
+| `LinearMap.ker_smul`, `ker_smul'` | open | Need the pointwise scalar multiple of a homomorphism over a field. |
+| `comp_apply`, `ext`, `copy_*`, `restrictScalars_*` | not applicable | Bundling or generic function facts; `lmhmco` gives closure. |
+
+## Topology (`Mathlib.Topology.Closure`, `Topology.Basic`, `Topology.Continuous`)
+
+The main part of set.mm already has nearly all of the core interior, closure and
+continuity theory. The gaps were inclusions for unions and intersections,
+iff-characterizations, the closure and interior idempotence identities and the
+"maps into" forms of continuity. A few lemmas exist only in mathboxes.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `interior_subset`, `subset_closure`, `interior_maximal`, `closure_minimal`, `isOpen_interior`, `isClosed_closure` | exists | `ntrss2`, `sscls`, `ssntr`, `clsss2`, `ntropn`, `clscld` |
+| `interior_mono`, `closure_mono`, `interior_inter`, `interior_interior`, `closure_closure` | exists | `ntrss`, `clsss`, `ntrin`, `ntridm`, `clsidm` |
+| `interior_empty`, `interior_univ`, `closure_empty`, `closure_univ` | exists | `ntr0`, `ntrtop`, `cls0`, `clstop` |
+| `IsOpen.interior_eq`, `interior_eq_iff_isOpen`, `IsClosed.closure_eq`, `closure_eq_iff_isClosed`, `closure_subset_iff_isClosed` | exists | `isopn3i`, `isopn3`, `cldcls`, `iscld3`, `iscld4` |
+| `isClosed_of_closure_subset`, `IsClosed.closure_subset`, `notMem_of_notMem_closure` | reverse | One direction of `iscld4`, or the contrapositive of `sscls`. |
+| `closure_eq_compl_interior_compl`, `interior_eq_compl_closure_compl`, `interior_compl`, `closure_compl` | exists | `clsval2`, `ntrval2`, `ntrdif`, `clsdif` |
+| `mem_closure_iff`, `isOpen_iff_forall_mem_open` | exists | `elcls`, `elcls2`, `eltop2` |
+| `closure_union` | exists | `clsun`, in a mathbox, so not usable from the main part. |
+| `closure_inter_subset` | covered | Same statement as the ported `clsin`. |
+| `interior_union_inter_interior_compl_right_subset` | open | Mirror of the ported `ntrundif`. |
+| `interior_iInter_subset`, `interior_iInter₂_subset` | blocked | An indexed intersection with a bound index runs into a distinct-variable condition of `ssiin`. Only the `sInter` form was ported (`ntrint`). |
+| `IsOpen.inter`, `isOpen_sUnion`, `IsOpen.union`, `IsClosed.union`, `IsClosed.inter`, `isClosed_sInter`, `IsOpen.sdiff`, `isClosed_compl_iff` | exists | `inopn`, `uniopn`, `unopn`, `uncld`, `incld`, `intcld`, `difopn`, `isopn2` |
+| `Set.Finite.isOpen_sInter`, `Set.Finite.isClosed_sUnion`, `Set.Finite.isClosed_biUnion` | exists | `fiinopn`, `unicld`, `iuncld` |
+| `subset_closure_inter_union_closure_compl_left/right` | blocked | Need `closure_union`, which exists only in a mathbox. |
+| `Set.Finite.interior_biInter`, `Set.Finite.closure_biUnion` | hard | Need induction over finite sets. |
+| `forall_isOpen_iff`, `exists_isOpen_iff`, `forall_isClosed_iff`, `exists_isClosed_iff` | open | Quantifier transfer over the power set. |
+| `interior_union_isClosed_of_interior_empty`, `closure_inter_open_nonempty_iff` | open | Not attempted. |
+| `interior_union_of_disjoint_closure`, `closure_inter_of_codisjoint_interior`, `Disjoint.closure_left/right` | blocked | No `Disjoint` notion; would need restating with an empty intersection. |
+| all `frontier` lemmas | blocked | No frontier notion in the main part. |
+| all `Dense` and `DenseRange` lemmas | blocked | No dense-set notion in the main part. |
+| filter-based lemmas | blocked | Need filters in a form set.mm does not use here. |
+| `continuous_def`, `IsOpen.preimage`, `continuous_iff_isClosed`, `IsClosed.preimage`, `Continuous.comp`, `continuous_id`, `continuous_const` | exists | `iscn`, `cnima`, `iscncl`, `cnclima`, `cnco`, `idcn`, `cnconst` |
+| `image_closure_subset_closure_image` and its iff form | exists | `cnclsi`, `cncls` |
+| `Continuous.closure_preimage_subset`, `preimage_interior_subset_interior_preimage` and its iff form | exists | `cncls2i`, `cnntri`, `cnntr` |
+| `continuous_iff_continuousAt`, `Continuous.continuousAt` | exists | `cncnp`, `cncnpi` |
+| `nonempty_preimage_closure_image` | open | Follows from the ported `cnclssscnv` with `clsne0`. |
+| `continuous_of_const`, `continuous_congr`, `Continuous.iterate` | open | `iterate` would need induction. |
+| possible overlap | check | The mathbox has a generic `ntrcls*` operator theory that was not compared with the ported theorems. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`
 against set.mm's own very large set theory, probably low yield), natural number
-and integer arithmetic (the same), topology.
+and integer arithmetic (the same), finite sums (`gsum`), filters, metric spaces.

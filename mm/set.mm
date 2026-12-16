@@ -194190,6 +194190,141 @@ $)
   $}
 
   ${
+    $d k A $.
+    $d k ph $.
+    $d x k $.
+    $d x A $.
+    $d k ps $.
+    $d x ch $.
+    fprodrab.a $e |- ( ph -> A e. Fin ) $.
+    fprodrab.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fprodrab.p $e |- ( x = k -> ( ps <-> ch ) ) $.
+    $( A finite product over the indices satisfying ` ps ` is the product
+       over all indices of the factor cut down by the corresponding condition `
+       ch ` .  Compare ~ fsumrab .  Ported from theorem "Finset.prod__filter"
+       in Lean's Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fprodrab $p |- ( ph -> prod_ k e. { x e. A | ps } B = prod_ k e. A if (
+        ch , B , 1 ) ) $=
+      ( crab cprod cv wcel c1 cif adantl prodeq2dv wa cc wceq iftrue wss ssrab2
+      a1i sselda syldan eqeltrd cdif wn eldifn iffalsed fprodss eqtr3d wb elrab
+      baib ifbid eqtrd ) ABDEKZFGLZEGMZUTNZFOPZGLZECFOPZGLAUTVDGLVAVEAUTVDFGVCV
+      DFUAAVCFOUBQZRAUTEVDGUTEUCABDEUDUEZAVCSVDFTVGAVCVBENZFTNAUTEVBVHUFIUGUHAV
+      BEUTUINZSVCFOVJVCUJAVBEUTUKQULHUMUNAEVDVFGAVISVCCFOVIVCCUOAVCVICBCDVBEJUP
+      UQQURRUS $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d x k $.
+    $d x A $.
+    $d k ps $.
+    fprodrabxm.a $e |- ( ph -> A e. Fin ) $.
+    fprodrabxm.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    $( A finite product is the product over the indices satisfying ` ps `
+       times the product over the others.  Compare ~ fsumrabxm .  Ported from
+       theorem "Finset.prod__filter__mul__prod__filter__not" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fprodrabxm $p |- ( ph -> ( prod_ k e. { x e. A | ps } B x. prod_ k e. {
+        x e. A | -. ps } B ) = prod_ k e. A B ) $=
+      ( cprod crab wn cmul co cin c0 wceq rabnc a1i cun rabxm fprodsplit eqcomd
+      ) ADEFIBCDJZEFIBKCDJZEFILMAUCUDEDFUCUDNOPABCDQRDUCUDSPABCDTRGHUAUB $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d x k $.
+    $d x A $.
+    $d k ps $.
+    $d x ch $.
+    fprodif.a $e |- ( ph -> A e. Fin ) $.
+    fprodif.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fprodif.p $e |- ( x = k -> ( ps <-> ch ) ) $.
+    fprodif.c $e |- ( ( ph /\ k e. A ) -> C e. CC ) $.
+    $( A finite product of a factor defined by cases splits into a product
+       over the indices satisfying the condition and a product over the others.
+       Compare ~ fsumif .  Ported from theorem "Finset.prod__ite" in Lean's
+       Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Piecewise).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fprodif $p |- ( ph -> prod_ k e. A if ( ch , B , C ) = ( prod_ k e. { x
+        e. A | ps } B x. prod_ k e. { x e. A | -. ps } C ) ) $=
+      ( crab cprod wn cmul co cv wcel wa cif cc ifcld fprodrabxm simprbi adantl
+      elrab iftrued prodeq2dv wceq notbid iffalsed oveq12d eqtr3d ) ABDEMZCFGUA
+      ZHNZBOZDEMZUPHNZPQEUPHNUOFHNZUSGHNZPQABDEUPHIAHRZESZTCFGUBJLUCUDAUQVAUTVB
+      PAUOUPFHAVCUOSZTCFGVECAVEVDCBCDVCEKUGUEUFUHUIAUSUPGHAVCUSSZTCFGVFCOZAVFVD
+      VGURVGDVCEDRVCUJBCKUKUGUEUFULUIUMUN $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k ph $.
+    fproddifdiv.s $e |- ( ph -> A C_ B ) $.
+    fproddifdiv.b $e |- ( ph -> B e. Fin ) $.
+    fproddifdiv.c $e |- ( ( ph /\ k e. B ) -> C e. CC ) $.
+    fproddifdiv.n $e |- ( ( ph /\ k e. B ) -> C =/= 0 ) $.
+    $( A finite product of nonzero factors over the complement of a subset
+       is the quotient of the products over the set and the subset.  Compare ~
+       fsumdifsub .  Ported from theorem "Finset.prod__sdiff__eq__div" in
+       Lean's Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fproddifdiv $p |- ( ph -> prod_ k e. ( B \ A ) C = ( prod_ k e. B C /
+        prod_ k e. A C ) ) $=
+      ( cprod cdiv co cdif wceq eqcomd fprodcl cfn wcel sselda syldan diffi syl
+      cmul fproddif cv cc difssd ssfid cc0 wne fprodn0 divmul3d mpbird ) ACDEJZ
+      BDEJZKLZCBMZDEJZAUPURNUNURUOUCLZNAUSUNABCDEFGHUDOAUNURUOACDEGHPAUQDEACQRU
+      QQRGCBUAUBAEUEZUQRUTCRZDUFRZAUQCUTACBUGSHTPABDEACBGFUHZAUTBRZVAVBABCUTFSZ
+      HTZPABDEVCVFAVDVADUIUJVEITUKULUMO $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d k C $.
+    fprodless.a $e |- ( ph -> A e. Fin ) $.
+    fprodless.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fprodless.s $e |- ( ph -> C C_ A ) $.
+    fprodless.n $e |- ( ( ph /\ k e. C ) -> 0 <_ B ) $.
+    fprodless.o $e |- ( ( ph /\ k e. ( A \ C ) ) -> 1 <_ B ) $.
+    $( A finite product of nonnegative reals over a subset is at most the
+       product over the whole set if the factors outside the subset are at
+       least one.  Compare ~ fsumless .  Ported from theorem
+       "Finset.prod__le__prod__of__subset__of__one__le<HTML>&#8320;</HTML>" in
+       Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fprodless $p |- ( ph -> prod_ k e. C B <_ prod_ k e. A B ) $=
+      ( cprod cdif cmul co cle wcel sselda syldan fprodrecl cfn ssfid cv cr syl
+      diffi difssd nfv fprodge0 fprodge1 lemulge12d wa recnd fproddif breqtrd )
+      ADCEKZBDLZCEKZUOMNBCEKOAUOUQADCEABDFHUAZAEUBZDPUSBPZCUCPZADBUSHQGRZSAUPCE
+      ABTPUPTPFBDUEUDZAUSUPPUTVAAUPBUSABDUFQGRZSADCEAEUGZURVBIUHAUPCEVEVCVDJUIU
+      JADBCEHFAUTUKCGULUMUN $.
+  $}
+
+  ${
     $d A i k x y $.  $d B i x y $.  $d C i x y $.  $d M i k x y $.
     $d ph i k x y $.
     fprodmodd.a $e |- ( ph -> A e. Fin ) $.

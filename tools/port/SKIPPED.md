@@ -430,9 +430,10 @@ set.mm's `LIdeal` are left ideals. Statements needing the other side use
 | `Ideal.subset_span`, `mem_span_singleton_self`, `span_one`, `span_zero`, `mem_span_singleton'` | exists | `rspssid`, `rspsnid`, `rsp1`, `rsp0`, `elrspsn` |
 | `Ideal.mem_span` | exists | `rspvalint`, in intersection form. |
 | `Ideal.mem_span_pair`, `span_insert_zero`, `span_sdiff_singleton_zero`, `span_pair_zero`, `span_pair_left_add`, `add_left`, `add_right`, `right_add`, `span_pair_neg`, `span_pair_sub_right'`, `sub_left`, `sub_right`, `sub_left'`, `mul_sub_mul_mem` | ported | `agent_idl2.py`. The scalar base of `ringLMod` is rewritten with `baseid`, `strfvi` and `rlmsca2`. |
-| `Ideal.span_pair_add_right_mul`, `add_left_mul`, `add_mul_right`, `add_mul_left`, `mul_right_add`, `mul_left_add`, `right_mul_add`, `left_mul_add`, `sub_*_mul` | open | CommRing families. Both inclusions through `rspssb` with `elrsppr`, about 30 steps for the first; the rest follow by `crngcom` and `prcom`. |
+| `Ideal.span_pair_add_right_mul` family (12 names including the `sub_*_mul` ones) | ported | `rspprmul1` to `4`, `rspprmulc1` to `4`, `rspprmsub1`, `2`, `rspprmsubc1`, `2` (`agent_idl3.py`); the `z * y` forms hold in any ring with left ideals. |
 | `Ideal.span_pair_comm` | trivial | `prcom` with `fveq2i`. |
-| `Ideal.span_insert_neg`, `mem_span_insert'` | open | Set forms of `rspprneg`; not tried. |
+| `Ideal.span_insert_neg` | ported | `rspunneg`. |
+| `Ideal.mem_span_insert'` | open | Not attempted. |
 | `Ideal.span_singleton_abs`, `span_insert_abs`, `span_pair_abs` | open | Need ordered rings. |
 | `Ideal.mem_inf`, `mem_sInf`, `eq_top_of_isUnit_mem`, `span_eq`, `mem_span_singleton`, `span_singleton_le_span_singleton`, `span_singleton_eq_span_singleton`, `span_singleton_eq_top` | exists in a mathbox | `inlidl`, `intlidl`, `lidlunitel`, `rspidlid`, `ellpi`, `dvdsrspss`, `rspsnasso`, `unitpidl1`. Not usable from the main part and not re-proved. |
 | `Ideal.span_union`, `span_insert` | open | set.mm has `lsmidllsp` with the subgroup sum. |
@@ -485,9 +486,9 @@ convention as Lean's `orderOf`.
 | `orderOf_dvd_of_mem_zpowers` | exists pointwise | `odmulg2` |
 | `orderOf_eq_of_pow_and_pow_div_prime` | hard | Needs a prime factor of a quotient; not short. |
 | `exists_pow_eq_pow_two_mul`, `orderOf_units` | ported | `mndmulg2mul`, `unitod` (anchored after `unitaddmul`). |
-| `orderOf_neg_one`, `Units.orderOf_neg_one` | open | The characteristic two lemmas now exist (`chrtwoneg1b`, `chrne2neg1` in `agent_chr.py`), but they come after the order-of-element anchors. |
+| `orderOf_neg_one`, `Units.orderOf_neg_one` | ported | `mgpodneg1`, `unitodneg1` (`agent_chr2.py`); nonzero ring, value `if ( C = 2 , 1 , 2 )`. |
 | `Commute.orderOf_mul_dvd_lcm`, `orderOf_dvd_lcm_mul`, `orderOf_mul_dvd_mul_orderOf`, `orderOf_mul_eq_mul_orderOf_of_coprime` | hard | Need lcm arguments. |
-| `orderOf_neg_one`, `orderOf_units`, `IsUnit.orderOf_eq_one` | open | Ring or unit facts, outside that worker's area. |
+| `orderOf_neg_one`, `orderOf_units` | ported | `mgpodneg1`, `unitod`. |
 | note | changed form | `mndodinj` is a biconditional (Lean's `InjOn` is one direction). `odmulgcop`, `odinfmulgeq` are stated for groups. |
 
 ## Commuting elements (`Mathlib.Algebra.Group.Commute.Defs`, `Commute.Basic`, `Ring.Commute`)
@@ -699,7 +700,7 @@ with the relation hypothesis of `gaorb`.
 | `mem_fixedPoints'`, `subsingleton_orbit_iff_mem_fixedPoints`, `mem_fixedPoints_iff_card_orbit_eq_one` | blocked | No fixed point set in the main part. |
 | `MulAction.smul_orbit`, `smul_orbit_subset` | open | Pointwise image of an orbit under a map. |
 | `mapsTo_smul_orbit`, `MulAction.orbit_smul_subset` | covered | By the ported `gaorbcl`, `gaorbga`. |
-| `orbit_subgroup_subset`, `mem_orbit_of_mem_orbit_subgroup`, `orbitRel_subgroup_le` | open | Need the orbit relation of the restricted action from `gasubg`. |
+| `orbit_subgroup_subset`, `mem_orbit_of_mem_orbit_subgroup` | ported | `gaorbsubgss`, `gaorbsubg` (`agent_gact2.py`). `orbitRel_subgroup_le` was not found in current Mathlib. |
 | `stabilizer_smul_eq_stabilizer_map_conj`, `stabilizerEquivStabilizer*` | hard | Conjugate subgroups or isomorphisms between stabilizers. |
 | `orbit_eq_univ`, `pretransitive_iff_*` | blocked | No transitive action predicate in set.mm. |
 
@@ -720,8 +721,8 @@ divisor is a unit or nonzero.
 | `one_div_neg_eq_neg_one_div`, `one_div_neg_one_eq_neg_one` | covered | Instances of `dvrneg2`, `dvridneg`. |
 | `inv_eq_self₀` | ported with a hypothesis | `drnginveqid` assumes `X =/= .0.`; the zero case relies on `0⁻¹ = 0`. |
 | `isSelfInv_*`, `isSelfNeg_inv_iff` | blocked | No such predicates in set.mm. |
-| `Commute.div_add_div`, `Commute.one_div_add_one_div`, `Commute.inv_add_inv`, `Commute.div_sub_div`, `Commute.inv_sub_inv` | open | Need commuting hypotheses; the field forms are `flddvadd`, `flddvsub`, `fld1dvadd`, `fldinvadd`, `fldinvsub`. |
-| `add_self_div_two`, `add_halves`, `sub_half`, `half_sub` | open | Would need `( .1. .+ .1. ) e. U`. |
+| `Commute.div_add_div`, `div_sub_div`, `one_div_add_one_div`, `inv_add_inv`, `inv_sub_inv` | ported | `dvrcomadd`, `dvrcomsub`, `dvrcom1add`, `unitcominvadd`, `unitcominvsub` (`agent_dvadd2.py`); units of a ring, commuting as equations. |
+| `add_self_div_two`, `add_halves`, `sub_half`, `half_sub` | ported | `dvr2self`, `dvrhalves`, `dvrsubhalf`, `dvrhalfsub`, with `( .1. .+ .1. ) e. U`. |
 | `Subfield.inv_mem`, `Subfield.div_mem` | exists in a mathbox | `sdrginvcl`, `sdrgdvcl` |
 | `Subfield.coe_add`, `coe_mul`, `coe_sub`, `coe_neg`, `coe_zero`, `coe_one` | exists | Subring facts through `sdrgsubrg`. |
 | `Subfield.intCast_mem` | covered | `subrgzrhcl` with `sdrgsubrg`. |
@@ -762,7 +763,7 @@ unity need two-sided ideals.
 | `Quotient.ring`, `commRing`, `mk` as a homomorphism, `mk_mul`, `one` | exists | `qusring`, `qus2idrng`, `quscrng`, `qusrhm`, `qusmul2idl`, `qusmulcrng`, `qus1` |
 | `Quotient.isDomain_iff_prime` | exists | `qsidom`, commutative rings only. |
 | `Quotient.mk_surjective` | exists in a mathbox | `qusrn` |
-| `Quotient.subsingleton_iff` | open | Needs a cardinality form like `0ring`. |
+| `Quotient.subsingleton_iff` | ported with a hypothesis | `qus1elb` (`agent_qusr2.py`); two-sided ideal. |
 | `Quotient.lift`, `factor`, `quotEquivOfEq` lemmas | blocked | No lift construction for quotient rings in the main part. |
 | `maximal_ideal_iff_isField_quotient`, `exists_inv` | exists in a mathbox | `qsfld`, `qsdrng` |
 
@@ -777,7 +778,7 @@ commutative rings, so the element lemmas are ported for `CRing`.
 | `Ideal.isPrime_iff`, `IsPrime.ne_top`, `IsPrime.mem_or_mem`, `IsPrime.mul_notMem` | exists | `isprmidlc`, `prmidlnr`, `prmidlc`, `prmidlc2` |
 | `isPrime_bot`, `IsDomain.of_bot_isPrime` | exists | `prmidl0`, commutative rings only. |
 | `primeCompl`, `mem_primeCompl_iff` | exists | `prmidlsubm` |
-| `not_isPrime_iff` | open | Negating the quantified condition of `isprmidlc`, about 25 steps. |
+| `not_isPrime_iff` | ported | `nprmidlc` (`agent_prmidl2.py`), `CRing`. |
 | `sInfPrimeCompl` lemmas, `primeCompl_bot` | blocked | No counterpart. |
 
 ## Subspaces, bases, homeomorphisms (`Mathlib.Topology.Constructions`, `Topology.ContinuousOn`, `Topology.Bases`, `Topology.Homeomorph.*`)
@@ -821,7 +822,7 @@ Ported in `agent_cntz.py` (anchor `cntrnsg`), `agent_cntz2.py` (anchor
 | `conj_injective`, `Subgroup.Normal.conj_mem` | exists | `conjghm`, `nsgconj`, `conjsubg`, `conjnmz` |
 | `mem_centralizer_iff_commutator_eq_one` | blocked | No commutator element notation in the main part. |
 | `normalizer_singleton` | open | Long with the `elnmz` form. |
-| `center_eq_iInf`, `map_center_le_center`, `comap_center_le_center` | open | Not done. |
+| `center_eq_iInf`, `map_center_le_center`, `comap_center_le_center` | ported | `cntriin`, `ghmcntr`, `ghmcntr2` (`agent_cntz3.py`). |
 | `IsMulCentral`, `IsConj`, `ConjClasses`, product and opposite forms | blocked | No such notions in the main part. |
 
 ## Submonoids and monoid homomorphisms (`Mathlib.Algebra.Group.Submonoid.*`, `Hom.Defs`, `Hom.Basic`)
@@ -856,7 +857,7 @@ Ported in `agent_nmgrp.py` (anchor `nmgt0`) and `agent_nrgexp.py` (anchor
 | `dist_add_left`, `dist_add_right`, `dist_neg_neg`, `dist_sub_right` | exists | `ngplcan`, `ngprcan`, `ngpinvds`, `ngpsubcan` |
 | `dist_sub_left`, `dist_sub_sub_le` | naming | Generated names never used literally in Mathlib. |
 | `mem_closedBall_iff_norm`, `mem_closedBall_zero_iff`, `norm_le_of_mem_closedBall` | open | Closed balls only through a hypothesis. |
-| `norm_add₄_le`, `dist_le_norm_add_norm`, `eq_of_norm_sub_le_zero` | open | Short consequences of the ported ones. |
+| `norm_add₄_le`, `dist_le_norm_add_norm`, `eq_of_norm_sub_le_zero` | ported | `nmtri4`, `ngpdsle`, `nmsuble0` (`agent_nmgrp2.py`). |
 | `norm_mul`, `norm_one`, `norm_inv`, `norm_div`, `norm_smul` | exists | `nmmul`, `nm1`, `nminvr`, `nmdvr`, `nmvs` |
 | `norm_pow` | ported | `nmexp` needs `NzRing`; mathbox `abvexp` has the absolute value form. |
 | `norm_zpow` | blocked | No integer powers in division rings. |
@@ -888,10 +889,10 @@ polynomial facts (`coe1zfv`, `coe1vr1`, `coe1mon`, `deg1vr`, `evl1at0`,
 | `C_0`, `C_1`, `C_add`, `C_sub`, `C_mul`, `C_neg`, `C_pow`, `C_inj` | exists | `ply1scl0`, `ply1scl1`, generic `ascl...` lemmas, `ply1scleq` |
 | `degree_zero`, `degree_C`, `degree_one`, `degree_X_pow`, `degree_neg`, `degree_add_le`, `degree_sub_le`, `degree_smul_le`, `degree_mul` | exists | `deg1z`, `deg1scl`, `mon1pid`, `deg1pw`, `deg1invg`, `deg1addle`, `deg1suble`, `deg1vscale`, `deg1mul2` |
 | `degree_X` | exists in a mathbox | `deg1vr` |
-| `degree_pow_le` | hard | Induction over `+e`. |
+| `degree_pow_le` | ported | `deg1pwle2` (`agent_deg1b.py`), by induction; the multiple is written with `*e`. |
 | `coeff_eq_zero_of_degree_lt`, `le_degree_of_ne_zero`, `degree_le_iff_coeff_zero` | exists | `deg1lt`, `deg1ge`, `deg1leb` |
 | `leadingCoeff_zero`, `leadingCoeff_eq_zero` | blocked | The coefficient at `-oo` is not zero. |
-| `leadingCoeff_one`, `leadingCoeff_X`, `coeff_mul_X_zero`, `coeff_X_mul_zero` | open | Easy; not done. |
+| `leadingCoeff_one`, `leadingCoeff_X`, `coeff_mul_X_zero`, `coeff_X_mul_zero` | ported | `deg1idldg`, `deg1vr1ldg` (need `NzRing`), `coe1mulvr10`, `coe1vr1mul0`. |
 | `Monic.ne_zero`, `Monic.leadingCoeff` | exists | `mon1pn0`, `mon1pldg` |
 | `IsRoot` facts | blocked | No root predicate; roots are `( `' ( O ` f ) " { .0. } )`. |
 
@@ -909,7 +910,8 @@ Ported in `agent_mattpos.py` (anchor `mattposm`), `agent_dmattpos.py` (anchor
 | `diagonal_apply_ne`, `diagonal_mul_diagonal` | exists for `DMat` | `dmatelnd`, `dmatmul` |
 | `det_one`, `det_transpose`, `det_mul`, `det_zero`, `det_diagonal` | exists | `mdet1`, `mdettpos`, `mdetmul`, `mdet0`, `mdetdiag` |
 | row forms `det_zero_of_row_eq`, `det_updateRow_add`, `det_updateRow_smul` | exists | `mdetralt`, `mdetr0`, `mdetrlin`, `mdetrsca` |
-| column forms `det_zero_of_column_eq`, `det_updateCol_*` | open | Should follow from the row forms with `mdettpos`. |
+| `det_zero_of_column_eq`, `det_eq_zero_of_column_eq_zero` | ported | `mdetcalt`, `mdetc0` (`agent_mdetc.py`), through `mdettpos`. |
+| `det_updateCol_*` | open | Not attempted. |
 | `det_pow`, `transpose_pow`, `transpose_sum` | hard | Induction or sums over matrices. |
 | `det_neg_eq_smul`, `det_smul_of_tower`, right scalar multiplication | blocked | No counterpart for the actions involved. |
 
@@ -923,12 +925,13 @@ Ported in `agent_lmhmk.py` (anchor `lmicsym`), `agent_lmhmlsm.py` (anchor
 | `LinearEquiv.trans`, `symm` | exists | `lmimco`, `lmictra`, `lmimcnv`, `lmicsym` |
 | `LinearEquiv.apply_symm_apply`, `symm_apply_apply` | exists | Generic `f1ocnvfv2`, `f1ocnvfv1` through `lmimf1o`. |
 | `LinearMap.mem_range`, `range_eq_top`, `range_comp`, `range_comp_le_range`, `range_id`, `map_le_range`, `Submodule.map_top`, `comap_top`, `map_comap_le`, `le_comap_map` | exists | Generic image and preimage lemmas. |
-| `LinearMap.disjoint_ker`, `Submodule.map_zero`, `map_inf` | open | Not attempted. |
+| `LinearMap.disjoint_ker` | ported | `lmhmdisjker`. `Submodule.map_inf` for injective maps is the generic `imain`. |
 | `LinearMap.ker_neg`, `range_neg` | blocked | No natural notation for the negative of a homomorphism. |
 | `LinearIndependent.mono`, `map'`, `notMem_span` | exists | `lindsss`, `lindfres`, `lindfmm`, `lindsmm`, `lindfind2`, `lindsind2` |
 | `LinearIndepOn.singleton`, `linearIndepOn_singleton_iff` | exists in a mathbox | `lindssn`, `lbslsat` |
 | `Basis.span_eq`, `Basis.linearIndependent` | exists | `lbssp`, `lbslinds` |
-| `LinearIndepOn.zero_notMem_image`, `linearIndepOn_insert` and relatives | open | Not attempted. |
+| `LinearIndepOn.zero_notMem_image` | ported | `lindfima0`. |
+| `linearIndepOn_insert` and relatives | open | Not attempted. |
 
 ## Integer casts, characteristic, integers mod n (`Mathlib.Data.Int.Cast.*`, `Algebra.CharP.*`, `Data.ZMod.Basic`)
 
@@ -945,7 +948,8 @@ and `agent_zn.py` (anchor `znrrg`). One map `ZRHom` serves both `Nat.cast` and
 | `AddMonoidHom.ext_int`, `MonoidHom.ext_int` | blocked | Only the ring case was ported (`zrhrhmeq`). |
 | `CharP.cast_eq_zero`, `cast_eq_zero_iff`, `intCast_eq_intCast`, `char_is_prime_or_zero` | exists | `chrid`, `chrdvds`, `chrcong`, `domnchr` |
 | `CharP.char_ne_one`, `ringChar_ne_one` | reverse | One direction of `chrnzr`. |
-| `CharTwo.add_cancel_left`, `add_eq_zero`, `add_eq_iff_eq_add`, `intCast_cases` and relatives | open | Easy from the ported `chrtwoneg`, `chrtwoadd`. |
+| `CharTwo.add_cancel_left`, `add_cancel_right`, `add_eq_zero`, `add_eq_iff_eq_add`, `two_nsmul` | ported | `chrtwoaddcanl`, `chrtwoaddcanr`, `chrtwoadd0b`, `chrtwoaddeq`, `chrtwomulg2` (`agent_chr2.py`). |
+| `CharTwo.intCast_cases`, `natCast_cases` and relatives | open | Not attempted. |
 | `add_pow_char` and relatives | exists in a mathbox / hard | `freshmansdream` for commutative rings. |
 | `ZMod.intCast_zmod_eq_zero_iff_dvd`, `intCast_eq_intCast_iff_dvd_sub`, `card`, `intCast_surjective`, `ringChar_zmod_n` | exists | `zndvds0`, `zndvds`, `znhash`, `znzrhfo`, `znchr` |
 | `ZMod.val_*`, `ZMod.cast_*`, `ne_neg_self` | blocked | No `val` or lift map out of `Z/nZ`. |

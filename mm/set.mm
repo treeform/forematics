@@ -410583,6 +410583,106 @@ $)
   $}
 
   ${
+    deg1mulle.y $e |- Y = ( Poly1 ` R ) $.
+    deg1mulle.d $e |- D = ( deg1 ` R ) $.
+    deg1mulle.r $e |- ( ph -> R e. Ring ) $.
+    deg1mulle.b $e |- B = ( Base ` Y ) $.
+    deg1mulle.t $e |- .x. = ( .r ` Y ) $.
+    deg1mulle.f $e |- ( ph -> F e. B ) $.
+    deg1mulle.g $e |- ( ph -> G e. B ) $.
+    $( The degree of a product of polynomials is at most the sum of their
+       degrees, as extended reals.  Compare ~ deg1mulle2 .  Ported from theorem
+       "degree__mul__le" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    deg1mulle $p |- ( ph -> ( D ` ( F .x. G ) ) <_ ( ( D ` F ) +e ( D ` G )
+        ) ) $=
+      ( co wceq cmnf wcel ad2antrr cfv cle wbr c0g wa simpr oveq1d crg ply1ring
+      cxad syl eqid ringlz syl2anc adantr eqtrd fveq2d deg1z cxr deg1xrcl mnfle
+      xaddcld eqbrtrd wne oveq2d ringrz caddc cn0 simplr deg1nn0cl nn0red leidd
+      syl3anc deg1mulle2 cr rexadd breqtrrd pm2.61dane ) AFGEPZCUAZFCUAZGCUAZUJ
+      PZUBUCZFHUDUAZAFWEQZUEZVTRWCUBWGVTWECUAZRWGVSWECWGVSWEGEPZWEWGFWEGEAWFUFU
+      GAWIWEQZWFAHUHSZGBSZWJADUHSZWKKHDIUIUKZOBHEGWELMWEULZUMUNUOUPUQAWHRQZWFAW
+      MWPKCHDWEJIWOURUKZUOUPARWCUBUCZWFAWCUSSWRAWAWBAFBSZWAUSSNBCHDFJILUTUKAWLW
+      BUSSOBCHDGJILUTUKVBWCVAUKZUOVCAFWEVDZUEZWDGWEXBGWEQZUEZVTRWCUBXDVTWHRXDVS
+      WECXDVSFWEEPZWEXDGWEFEXBXCUFVEAXEWEQZXAXCAWKWSXFWNNBHEFWELMWOVFUNTUPUQAWP
+      XAXCWQTUPAWRXAXCWTTVCXBGWEVDZUEZVTWAWBVGPZWCUBXHBCDEFGWAWBHIJAWMXAXGKTZLM
+      AWSXAXGNTZAWLXAXGOTZXHWMWSXAWAVHSXJXKAXAXGVIBCHDFWEJIWOLVJVMZXHWMWLXGWBVH
+      SXJXLXBXGUFBCHDGWEJIWOLVJVMZXHWAXHWAXMVKZVLXHWBXHWBXNVKZVLVNXHWAVOSWBVOSW
+      CXIQXOXPWAWBVPUNVQVRVR $.
+  $}
+
+  ${
+    deg1sclldg.d $e |- D = ( deg1 ` R ) $.
+    deg1sclldg.p $e |- P = ( Poly1 ` R ) $.
+    deg1sclldg.k $e |- K = ( Base ` R ) $.
+    deg1sclldg.a $e |- A = ( algSc ` P ) $.
+    deg1sclldg.z $e |- .0. = ( 0g ` R ) $.
+    $( The leading coefficient of a nonzero constant polynomial is the
+       constant.  The hypothesis ` F =/= .0. ` is needed because the degree of
+       the zero polynomial is ` -oo ` .  Ported from theorem "leadingCoeff__C"
+       in Lean's Mathlib (Mathlib.Algebra.Polynomial.Degree.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    deg1sclldg $p |- ( ( R e. Ring /\ F e. K /\ F =/= .0. ) -> ( ( coe1 ` (
+        A ` F ) ) ` ( D ` ( A ` F ) ) ) = F ) $=
+      ( crg wcel wne w3a cfv cco1 cc0 deg1scl fveq2d ply1sclid 3adant3 eqtr4d
+      wceq ) DMNZEFNZEGOZPZEAQZBQZUJRQZQSULQZEUIUKSULABCDEFGHIJKLTUAUFUGEUMUEUH
+      ACDFEIKJUBUCUD $.
+  $}
+
+  ${
+    vr1pwmon1p.p $e |- P = ( Poly1 ` R ) $.
+    vr1pwmon1p.x $e |- X = ( var1 ` R ) $.
+    vr1pwmon1p.n $e |- N = ( mulGrp ` P ) $.
+    vr1pwmon1p.e $e |- .^ = ( .g ` N ) $.
+    vr1pwmon1p.m $e |- M = ( Monic1p ` R ) $.
+    $( A power of the variable is a monic polynomial over a nonzero ring.
+       Ported from theorem "monic__X__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    vr1pwmon1p $p |- ( ( R e. NzRing /\ D e. NN0 ) -> ( D .^ X ) e. M ) $=
+      ( wcel cn0 co cfv cco1 wceq syl eqid cnzr wa cbs c0g wne cdg1 cur nzrring
+      crg simpl simpr ply1moncl syl2anc deg1pw eqeltrd deg1nn0clb mpbird fveq2d
+      wb cvsca csca ply1sca oveq1d clmod ply1lmod lmodvs1 eqtrd fveq1d ringidcl
+      coe1tmfv1 syl3anc eqtr3d ismon1p syl3anbrc ) CUAMZANMZUBZAGDOZBUCPZMZVRBU
+      DPZUEZVRCUFPZPZVRQPZPZCUGPZRVREMVQCUIMZVPVTVQVOWHVOVPUJCUHSZVOVPUKZVSABCD
+      FGHIJKVSTZULUMZVQWBWDNMZVQWDANWCBCDAFGWCTZHIJKUNZWJUOVQWHVTWBWMUSWIWLVSWC
+      BCVRWAWNHWATZWKUPUMUQVQWFAWEPZWGVQWDAWEWOURVQAWGVRBUTPZOZQPZPZWQWGVQAWTWE
+      VQWSVRQVQWSBVAPZUGPZVRWROZVRVQWGXCVRWRVQCXBUGVQWHCXBRWIBCUIHVBSURVCVQBVDM
+      ZVTXDVRRVQWHXEWIBCHVESWLWRXCXBVSBVRWKXBTWRTZXCTVFUMVGURVHVQWHWGCUCPZMZVPX
+      AWGRWIVQWHXHWIXGCWGXGTZWGTZVISWJWGABCWRDXGFGCUDPZXKTXIHIXFJKVJVKVLVGVSWCB
+      CWGVREWAHWKWPWNLXJVMVN $.
+  $}
+
+  ${
+    vr1mon1p.p $e |- P = ( Poly1 ` R ) $.
+    vr1mon1p.x $e |- X = ( var1 ` R ) $.
+    vr1mon1p.m $e |- M = ( Monic1p ` R ) $.
+    $( The variable is a monic polynomial over a nonzero ring.  Ported from
+       theorem "monic__X" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    vr1mon1p $p |- ( R e. NzRing -> X e. M ) $=
+      ( cnzr wcel c1 cmgp cfv cmg co cbs wceq crg nzrring eqid syl vr1cl mgpbas
+      mulg1 cn0 1nn0 vr1pwmon1p mpan2 eqeltrrd ) BHIZJDAKLZMLZNZDCUIDAOLZIZULDP
+      UIBQIUNBRUMABDFEUMSZUATUMUKUJDUMAUJUJSZUOUBUKSZUCTUIJUDIULCIUEJABUKCUJDEF
+      UPUQGUFUGUH $.
+  $}
+
+  ${
     $d B b f g p q r $.  $d D b f g p r $.  $d F f g q $.  $d G f g q $.
     $d .- b f g p r $.  $d P b f g p q $.  $d R b f g p q r $.
     $d .x. b f g p r $.

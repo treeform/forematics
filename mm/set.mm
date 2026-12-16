@@ -299343,6 +299343,114 @@ $)
   $}
 
   ${
+    $d j k z $.
+    $d j k z F $.
+    $d j k z I $.
+    $d j k z K $.
+    $d j k z N $.
+    $d j k z U $.
+    $d j k z V $.
+    $d j k z W $.
+    $d j k z X $.
+    $d j k z Y $.
+    $d j k z .+ $.
+    $d j k z .- $.
+    $d j k z .x. $.
+    $d j k z ph $.
+    lspsnunel2.v $e |- V = ( Base ` W ) $.
+    lspsnunel2.p $e |- .+ = ( +g ` W ) $.
+    lspsnunel2.m $e |- .- = ( -g ` W ) $.
+    lspsnunel2.t $e |- .x. = ( .s ` W ) $.
+    lspsnunel2.f $e |- F = ( Scalar ` W ) $.
+    lspsnunel2.k $e |- K = ( Base ` F ) $.
+    lspsnunel2.i $e |- I = ( invg ` F ) $.
+    lspsnunel2.n $e |- N = ( LSpan ` W ) $.
+    lspsnunel2.w $e |- ( ph -> W e. LMod ) $.
+    lspsnunel2.x $e |- ( ph -> X e. V ) $.
+    lspsnunel2.y $e |- ( ph -> Y e. V ) $.
+    lspsnunel2.uv $e |- ( ph -> U C_ V ) $.
+    $( A vector is in the span of a set with one more vector iff adding some
+       scalar multiple of the added vector to it gives an element of the span
+       of the set.  Compare ~ lspsnunel .  Ported from theorem
+       "Submodule.mem__span__insert'" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspsnunel2 $p |- ( ph -> ( X e. ( N ` ( { Y } u. U ) ) <-> E. k e. K (
+        X .+ ( k .x. Y ) ) e. ( N ` U ) ) ) $=
+      ( vz vj csn cun wcel cv co wceq wrex lspsnunel wa risset cabl wb ad2antrr
+      cfv clmod lmodabl syl simplr lmodvscl syl3anc lspssv syl2anc simpr sseldd
+      ablsubadd syl13anc eqcom 3bitr4g rexbidva bitr2id adantr lmodsubvs eleq1d
+      wss bitrd fveq2 oveq1d oveq2d cbvrexvw csubg cgrp subgid oveq1 subgrexinv
+      lmodfgrp bitrid 3bitrd ) AMNUIDUJJVBUKMEULZNCUMZUGULZBUMZUNZUGDJVBZUOZEHU
+      OMWPGVBZNCUMZBUMZXAUKZEHUOZMWQBUMZXAUKZEHUOZAUGBCDEFHJKLMNOPSTRUBUCUEUFUP
+      AXBXFEHAWPHUKZUQZXBMWQIUMZXAUKZXFXNWRXMUNZUGXAUOXLXBUGXMXAURXLXOWTUGXAXLW
+      RXAUKZUQZXMWRUNZWSMUNZXOWTXQLUSUKZMKUKZWQKUKZWRKUKXRXSUTXQLVCUKZXTAYCXKXP
+      UCVAZLVDVEAYAXKXPUDVAXQYCXKNKUKZYBYDAXKXPVFAYEXKXPUEVAWPCFHKLNOSRTVGVHXQX
+      AKWRAXAKWBZXKXPAYCDKWBYFUCUFDJKLOUBVIVJVAXLXPVKVLKBLIMWQWROPQVMVNWRXMVOMW
+      SVOVPVQVRXLXMXEXAXLWPBCFHIGKLMNOPQRSTUAAYCXKUCVSAXKVKAYAXKUDVSAYEXKUEVSVT
+      WAWCVQXGMUHULZGVBZNCUMZBUMZXAUKZUHHUOZAXJXFYKEUHHWPYGUNZXEYJXAYMXDYIMBYMX
+      CYHNCWPYGGWDWEWFWAWGAHFWHVBUKZYLXJUTAFWIUKZYNAYCYOUCFLSWMVEHFTWJVEXIYKEUH
+      HFGUAWPYHUNZXHYJXAYPWQYIMBWPYHNCWKWFWAWLVEWNWO $.
+  $}
+
+  ${
+    $d k l m u v $.
+    $d k l m u v A $.
+    $d k l m u v F $.
+    $d k l m u v K $.
+    $d k l m u v N $.
+    $d k l m u v V $.
+    $d k l m u v W $.
+    $d k l m u v X $.
+    $d k l m u v Y $.
+    $d k l m u v Z $.
+    $d k l m u v .+ $.
+    $d k l m u v .x. $.
+    $d k l m u v ph $.
+    lsptpel.v $e |- V = ( Base ` W ) $.
+    lsptpel.p $e |- .+ = ( +g ` W ) $.
+    lsptpel.f $e |- F = ( Scalar ` W ) $.
+    lsptpel.k $e |- K = ( Base ` F ) $.
+    lsptpel.t $e |- .x. = ( .s ` W ) $.
+    lsptpel.n $e |- N = ( LSpan ` W ) $.
+    lsptpel.w $e |- ( ph -> W e. LMod ) $.
+    lsptpel.x $e |- ( ph -> X e. V ) $.
+    lsptpel.y $e |- ( ph -> Y e. V ) $.
+    lsptpel.zv $e |- ( ph -> Z e. V ) $.
+    $( A vector is in the span of three vectors iff it is a linear
+       combination of them.  Compare ~ lspprel .  Ported from theorem
+       "Submodule.mem__span__triple" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsptpel $p |- ( ph -> ( A e. ( N ` { X , Y , Z } ) <-> E. k e. K E. l
+        e. K E. m e. K ( ( ( k .x. X ) .+ ( l .x. Y ) ) .+ ( m .x. Z ) ) = A )
+        ) $=
+      ( vu vv ctp cfv wcel csn cpr cun cv co wceq wrex df-tp uncom eqtri fveq2i
+      eleq2i prssd lspsnunel cmpo crn cab lsppr eqid rnmpo eqtr4di rexeqdv wral
+      wb ovex rgen2w oveq2 eqeq2d rexrnmpo ax-mp bitrdi rexbidv clmod ad3antrrr
+      cvv simpllr lmodvscl syl3anc simplr simpr lmodvacl lmodcom eqcom rexbidva
+      wa 3bitrd rexcom rexbii bitri bitrid ) BLMNUHZIUIZUJBNUKZLMULZUMZIUIZUJZA
+      EUNZLDUOZOUNZMDUOZCUOZFUNZNDUOZCUOZBUPZFHUQOHUQZEHUQZXBXFBXAXEIXAXDXCUMXE
+      LMNURXDXCUSUTVAVBAXGXPOHUQZEHUQZFHUQZXRAXGBXNUFUNZCUOZUPZUFXDIUIZUQZFHUQB
+      XNXLCUOZUPZOHUQZEHUQZFHUQYAAUFCDXDFGHIJKBNPQRSTUAUBUEALMJUCUDVCVDAYFYJFHA
+      YFYDUFEOHHXLVEZVFZUQZYJAYDUFYEYLAYEUGUNXLUPOHUQEHUQUGVGYLAUGCDEGHIJKLMOPQ
+      RSTUAUBUCUDVHEOUGHHXLYKYKVIZVJVKVLXLWEUJZOHVMEHVMYMYJVNYOEOHHXIXKCVOVPYDY
+      HEOUFHHXLYKWEYNYBXLUPYCYGBYBXLXNCVQVRVSVTWAWBAYJXTFHAXMHUJZWOZYIXSEHYQXHH
+      UJZWOZYHXPOHYSXJHUJZWOZYHBXOUPXPUUAYGXOBUUAKWCUJZXNJUJZXLJUJZYGXOUPAUUBYP
+      YRYTUBWDZUUAUUBYPNJUJZUUCUUEAYPYRYTWFAUUFYPYRYTUEWDXMDGHJKNPRTSWGWHUUAUUB
+      XIJUJZXKJUJZUUDUUEUUAUUBYRLJUJZUUGUUEYQYRYTWIAUUIYPYRYTUCWDXHDGHJKLPRTSWG
+      WHUUAUUBYTMJUJZUUHUUEYSYTWJAUUJYPYRYTUDWDXJDGHJKMPRTSWGWHCJKXIXKPQWKWHCJK
+      XNXLPQWLWHVRBXOWMWAWNWNWNWPYAXSFHUQZEHUQXRXSFEHHWQUUKXQEHXPFOHHWQWRWSWAWT
+      $.
+  $}
+
+  ${
     lspprabs.v $e |- V = ( Base ` W ) $.
     lspprabs.p $e |- .+ = ( +g ` W ) $.
     lspprabs.n $e |- N = ( LSpan ` W ) $.

@@ -350440,6 +350440,187 @@ $)
   $}
 
   ${
+    cnrnclsima.1 $e |- X = U. J $.
+    $( The range of a continuous function is included in the closure of the
+       image of a dense set.  Compare ~ cnclsi .  Ported from theorem
+       "Continuous.range__subset__closure__image__dense" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrnclsima $p |- ( ( F e. ( J Cn K ) /\ S C_ X /\ ( ( cls ` J ) ` S ) =
+        X ) -> ran F C_ ( ( cls ` K ) ` ( F " S ) ) ) $=
+      ( ccn co wcel wss ccl cfv wceq w3a crn cima simp3 imaeq2d cdm cuni wf cnf
+      simp1 eqid syl fdmd imadmrn eqtr3di eqtrd cnclsi 3adant3 eqsstrrd ) BCDGH
+      IZAEJZACKLLZEMZNZBOZBUOPZBAPDKLLZUQUSBEPZURUQUOEBUMUNUPQRUQBBSZPVAURUQVBE
+      BUQEDTZBUQUMEVCBUAUMUNUPUCBCDEVCFVCUDUBUEUFRBUGUHUIUMUNUSUTJUPABCDEFUJUKU
+      L $.
+  $}
+
+  ${
+    densima.1 $e |- X = U. J $.
+    densima.2 $e |- Y = U. K $.
+    $( A continuous function with dense range maps dense sets to dense sets.
+       Compare ~ cnrnclsima .  Ported from theorem "DenseRange.dense__image" in
+       Lean's Mathlib (Mathlib.Topology.Continuous).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    densima $p |- ( ( ( F e. ( J Cn K ) /\ ( ( cls ` K ) ` ran F ) = Y ) /\
+        ( S C_ X /\ ( ( cls ` J ) ` S ) = X ) ) -> ( ( cls ` K ) ` ( F " S ) )
+        = Y ) $=
+      ( ccn co wcel crn ccl cfv wceq wa wss cima syl syl2anc ctop simpll cntop2
+      imassrn wf frnd sstrid clsss3 simplr ccld clscld simprl simprr cnrnclsima
+      cnf syl3anc clsss2 eqsstrrd eqssd ) BCDIJKZBLZDMNZNZFOZPZAEQZACMNNEOZPZPZ
+      BARZVBNZFVIDUAKZVJFQZVKFQVIUTVLUTVDVHUBZBCDUCSZVIVJVAFBAUDVIEFBVIUTEFBUEV
+      NBCDEFGHUOSUFUGZVJDFHUHTVIFVCVKUTVDVHUIVIVKDUJNKZVAVKQZVCVKQVIVLVMVQVOVPV
+      JDFHUKTVIUTVFVGVRVNVEVFVGULVEVFVGUMABCDEGUNUPVKVADFHUQTURUS $.
+  $}
+
+  ${
+    densimass.1 $e |- X = U. J $.
+    densimass.2 $e |- Y = U. K $.
+    $( If a continuous function with dense range maps a dense set into a
+       set, that set is dense.  Compare ~ densima .  Ported from theorem
+       "DenseRange.dense__of__mapsTo" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densimass $p |- ( ( ( F e. ( J Cn K ) /\ ( ( cls ` K ) ` ran F ) = Y )
+        /\ ( S C_ X /\ ( ( cls ` J ) ` S ) = X ) /\ ( ( F " S ) C_ T /\ T C_ Y
+        ) ) -> ( ( cls ` K ) ` T ) = Y ) $=
+      ( ccn co wcel crn ccl cfv wceq wa wss cima w3a ctop simp1l cntop2 densima
+      syl simp3r simp3l simp1r simp2l simp2r syl22anc densss syl31anc ) CDEJKLZ
+      CMENOZOGPZQZAFRZADNOOFPZQZCASZBRZBGRZQZTZEUALZVCVBVAUOOGPZBUOOGPVEUNVFUNU
+      PUTVDUBZCDEUCUEUQUTVBVCUFUQUTVBVCUGVEUNUPURUSVGVHUNUPUTVDUHUQURUSVDUIUQUR
+      USVDUJACDEFGHIUDUKBVAEGIULUM $.
+  $}
+
+  ${
+    densrnco.2 $e |- Y = U. K $.
+    densrnco.3 $e |- Z = U. L $.
+    $( The composition of a continuous function with dense range and a
+       function with dense range has dense range.  Compare ~ densima .  Ported
+       from theorem "DenseRange.comp" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densrnco $p |- ( ( ( G e. ( K Cn L ) /\ ( ( cls ` L ) ` ran G ) = Z )
+        /\ ( F : A --> Y /\ ( ( cls ` K ) ` ran F ) = Y ) ) -> ( ( cls ` L ) `
+        ran ( G o. F ) ) = Z ) $=
+      ( ccn co wcel crn ccl cfv wceq wa wf ccom cima rnco2 fveq2i simpll simplr
+      wss simprl frnd simprr densima syl22anc eqtrid ) CDEJKLZCMENOZOGPZQZAFBRZ
+      BMZDNOOFPZQZQZCBSMZUMOCUQTZUMOZGVAVBUMCBUAUBUTULUNUQFUEURVCGPULUNUSUCULUN
+      USUDUTAFBUOUPURUFUGUOUPURUHUQCDEFGHIUIUJUK $.
+  $}
+
+  ${
+    $( The inclusion of a subset has dense range iff the subset is dense.
+       Compare ~ rnresi .  Ported from theorem "denseRange__subtypeVal" in
+       Lean's Mathlib (Mathlib.Topology.Continuous).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    densrnresi $p |- ( ( ( cls ` J ) ` ran ( _I |` S ) ) = X <-> ( ( cls `
+        J ) ` S ) = X ) $=
+      ( cid cres crn ccl cfv rnresi fveq2i eqeq1i ) DAEFZBGHZHAMHCLAMAIJK $.
+  $}
+
+  ${
+    densrnn0.1 $e |- X = U. J $.
+    $( A function with dense range has a nonempty domain iff the space is
+       nonempty.  Compare ~ densn0 .  Ported from theorem
+       "DenseRange.nonempty__iff" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densrnn0 $p |- ( ( J e. Top /\ F : A --> X /\ ( ( cls ` J ) ` ran F ) =
+        X ) -> ( A =/= (/) <-> X =/= (/) ) ) $=
+      ( ctop wcel wf crn ccl cfv wceq w3a wne cdm dm0rn0 necon3bii simp2 fdmd
+      c0 neeq1d bitr3id wss wb simp1 frnd simp3 densn0 syl3anc bitr3d ) CFGZADB
+      HZBIZCJKKDLZMZUMTNZATNZDTNZUPBOZTNUOUQUSTUMTBPQUOUSATUOADBUKULUNRZSUAUBUO
+      UKUMDUCUNUPURUDUKULUNUEUOADBUTUFUKULUNUGUMCDEUHUIUJ $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y z B $.
+    $d x y z J $.
+    $d x y z S $.
+    $d x y z X $.
+    tgdens.1 $e |- J = ( topGen ` B ) $.
+    tgdens.2 $e |- X = U. J $.
+    $( A set is dense in the topology generated by a basis iff it meets
+       every nonempty basis element.  Compare ~ densinopnb and ~ elcls3 .
+       Ported from theorem "IsTopologicalBasis.dense__iff" in Lean's Mathlib
+       (Mathlib.Topology.Bases).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgdens $p |- ( ( B e. TopBases /\ S C_ X ) -> ( ( ( cls ` J ) ` S ) = X
+        <-> A. x e. B ( x =/= (/) -> ( x i^i S ) =/= (/) ) ) ) $=
+      ( vy vz wcel wss wa cfv wceq cv c0 wne cin wi wral ctb ccl ctop ctg simpl
+      wb tgcl syl eqeltrid simpr densinopnb syl2anc bastg sseqtrrdi neeq1 ineq1
+      ssralv neeq1d imbi12d cbvralvw imbitrdi wrex simprl eleqtrdi tgn0 simprrr
+      simprr ssrind simprrl simpllr rspcv sylc mpd ssn0 rexlimdvaa ralrimiva ex
+      expr impbid bitrd ) BUAJZCEKZLZCDUBMMENZHOZPQZWECRZPQZSZHDTZAOZPQZWKCRZPQ
+      ZSZABTZWCDUCJWBWDWJUFWCDBUDMZUCFWCWAWQUCJWAWBUEZBUGUHUIWAWBUJHCDEGUKULWCW
+      JWPWCWJWIHBTZWPWCBDKWJWSSWCBWQDWCWABWQKWRBUAUMUHFUNWIHBDUQUHWIWOHABWEWKNZ
+      WFWLWHWNWEWKPUOWTWGWMPWEWKCUPURUSUTVAWCWPWJWCWPLZWIHDXAWEDJZWFWHXAXBWFLZL
+      ZIOZPQZXEWEKZLZIBVBZWHXDWEWQJWFXIXDWEDWQXAXBWFVCFVDXAXBWFVGIWEBVEULXDXHWH
+      IBXDXEBJZXHLZLZXECRZWGKXMPQZWHXLXEWECXDXJXFXGVFVHXLXFXNXDXJXFXGVIXLXJWPXF
+      XNSZXDXJXHVCWCWPXCXKVJWOXOAXEBWKXENZWLXFWNXNWKXEPUOXPWMXMPWKXECUPURUSVKVL
+      VMXMWGVNULVOVMVRVPVQVSVT $.
+  $}
+
+  ${
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x S $.
+    $d x X $.
+    $d x Y $.
+    lpima.1 $e |- X = U. J $.
+    lpima.2 $e |- Y = U. K $.
+    $( An injective continuous function maps limit points of a set to limit
+       points of its image.  Compare ~ cnclsi and ~ islp .  Ported from theorem
+       "Continuous.image__derivedSet" in Lean's Mathlib
+       (Mathlib.Topology.DerivedSet).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lpima $p |- ( ( F e. ( J Cn K ) /\ F : X -1-1-> Y /\ S C_ X ) -> ( F "
+        ( ( limPt ` J ) ` S ) ) C_ ( ( limPt ` K ) ` ( F " S ) ) ) $=
+      ( vx wcel wss clp cfv cima csn cdif adantr syl2anc syl wb ccn co wf1 wral
+      w3a cv wa ccl simp1 difss simp3 sstrid cnclsi wfn wf f1f ffnd ctop cntop1
+      simp2 clsss3 simpr islp mpbid fnfvima syl3anc sseldd ccnv wfun wceq df-f1
+      simprbi imadif lpss fnsnfv difeq2d eqtr4d fveq2d eleqtrd crn imassrn frnd
+      cntop2 mpbird ralrimiva cdm ffund fdmd sseqtrrd funimass4 ) BCDUAUBJZEFBU
+      CZAEKZUEZBACLMMZNBANZDLMMZKZIUFZBMZWQJZIWOUDZWNXAIWOWNWSWOJZUGZXAWTWPWTOZ
+      PZDUHMZMZJZXDWTBAWSOZPZNZXGMZXHXDBXKCUHMMZNZXMWTXDWKXKEKZXOXMKWNWKXCWKWLW
+      MUIZQXDXKAEAXJUJWNWMXCWKWLWMUKZQZULZXKBCDEGUMRXDBEUNZXNEKZWSXNJZWTXOJWNYA
+      XCWNEFBWNWLEFBUOZWKWLWMUTZEFBUPSZUQQZXDCURJZXPYBWNYHXCWNWKYHXQBCDUSSZQZXT
+      XKCEGVARXDXCYCWNXCVBZXDYHWMXCYCTYJXSWSACEGVCRVDEXNBWSVEVFVGXDXLXFXGXDXLWP
+      BXJNZPZXFXDBVHVIZXLYMVJWNYNXCWNWLYNYEWLYDYNEFBVKVLSQAXJBVMSXDXEYLWPXDYAWS
+      EJXEYLVJYGXDWOEWSWNWOEKZXCWNYHWMYOYIXRACEGVNRZQYKVGEWSBVORVPVQVRVSXDDURJZ
+      WPFKZXAXITWNYQXCWNWKYQXQBCDWCSQWNYRXCWNWPBVTFBAWAWNEFBYFWBULQWTWPDFHVCRWD
+      WEWNBVIWOBWFZKWRXBTWNEFBYFWGWNWOEYSYPWNEFBYFWHWIIWOWQBWJRWD $.
+  $}
+
+  ${
     $d x y F $.  $d x y J $.  $d x y K $.  $d x y X $.  $d x y Y $.
     $( Continuity in terms of closure.  (Contributed by Mario Carneiro,
        25-Aug-2015.) $)

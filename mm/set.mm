@@ -198917,6 +198917,94 @@ $)
   $}
 
   ${
+    $( The product of the factorials of ` K ` and of ` N - K ` divides the
+       factorial of ` N ` .  Compare ~ bcval2 and ~ bccl2 .  Ported from
+       theorem "factorial__mul__factorial__dvd__factorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    facmuldvds $p |- ( K e. ( 0 ... N ) -> ( ( ! ` K ) x. ( ! ` ( N - K ) )
+        ) || ( ! ` N ) ) $=
+      ( cc0 cfz co wcel cbc cz cfa cfv cmin cmul w3a wceq cdvds faccld nnmulcld
+      wa nnzd nncnd wbr bccl2 elfznn0 fznn0sub elfz3nn0 3jca oveq2d cdiv bcval2
+      mulcomd oveq1d nnne0d divcan1d eqtrd eqtr3d jca dvds0lem syl ) ACBDEFZBAG
+      EZHFZAIJZBAKEZIJZLEZHFZBIJZHFZMZUTVELEZVGNZRVEVGOUAUSVIVKUSVAVFVHUSUTABUB
+      SUSVEUSVBVDUSAABUCPZUSVCACBUDPZQSUSVGUSBABUEPZSUFUSUTVDVBLEZLEZVJVGUSVOVE
+      UTLUSVDVBUSVDVMTUSVBVLTUJUGUSVPVGVOUHEZVOLEVGUSUTVQVOLABUIUKUSVGVOUSVGVNT
+      USVOUSVDVBVMVLQZTUSVOVRULUMUNUOUPUTVEVGUQUR $.
+  $}
+
+  ${
+    $( The product of the factorials of two nonnegative integers divides the
+       factorial of their sum.  Compare ~ facmuldvds .  Ported from theorem
+       "factorial__mul__factorial__dvd__factorial__add" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    facmuldvdsadd $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ! ` M ) x. ( ! `
+        N ) ) || ( ! ` ( M + N ) ) ) $=
+      ( cn0 wcel wa cfa cfv caddc co cmin cdvds wbr cc0 cfz cle w3a simpl simpr
+      cmul nn0cnd nn0addcld nn0red nn0addge1 syl2anc elfz2nn0 sylibr facmuldvds
+      cr 3jca syl pncan2d fveq2d oveq2d breq1d mpbid ) ACDZBCDZEZAFGZABHIZAJIZF
+      GZSIZUTFGZKLZUSBFGZSIZVDKLURAMUTNIDZVEURUPUTCDZAUTOLZPVHURUPVIVJUPUQQZURA
+      BVKUPUQRZUAURAUHDUQVJURAVKUBVLABUCUDUIAUTUEUFAUTUGUJURVCVGVDKURVBVFUSSURV
+      ABFURABURAVKTURBVLTUKULUMUNUO $.
+  $}
+
+  ${
+    $d k K $.
+    $d k N $.
+    $( A falling factorial of a nonnegative integer is a factorial times a
+       binomial coefficient, also when the length exceeds the base.  Compare ~
+       bcfallfac .  Ported from theorem
+       "descFactorial__eq__factorial__mul__choose" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fallfacbc $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( N FallFac K ) = ( ( ! `
+        K ) x. ( N _C K ) ) ) $=
+      ( vk wcel wa cle wbr co cmul wceq cc0 simpr adantr oveq2d cc syl2anc cmin
+      eqtrd cz wb cn0 cfallfac cfa cfv cbc cdiv cfz w3a 3jca elfz2nn0 bcfallfac
+      simpl sylibr syl nn0cnd fallfaccl faccld nncnd wne nnne0d divcan2d eqcomd
+      ex wn c1 cv cprod fallfacval nfv fzfid elfzelz adantl zcnd subcld nn0ge0d
+      clt nn0red ltnled mpbird nn0zd zltlem1 mpbid jca 0zd peano2zm elfz subidd
+      syl3anc fprodeq0g wo olcd bcval4 mul01d eqtr4d pm2.61d ) BUADZAUADZEZABFG
+      ZBAUBHZAUCUDZBAUEHZIHZJZWRWSXDWRWSEZXCWTXEXCXAWTXAUFHZIHWTXEXBXFXAIXEAKBU
+      GHDZXBXFJXEWQWPWSUHXGXEWQWPWSWRWQWSWPWQLZMWRWPWSWPWQULZMWRWSLUIABUJUMABUK
+      UNNXEWTXAWRWTODZWSWRBODZWQXJWRBXIUOZXHBAUPPMWRXAODZWSWRXAWRAXHUQZURZMWRXA
+      KUSWSWRXAXNUTMVARVBVCWRWSVDZXDWRXPEZWTKXCXQWTKAVEQHZUGHZBCVFZQHZCVGZKXQXK
+      WQWTYBJWRXKXPXLMZWRWQXPXHMBCAVHPXQXSYABCXQCVIXQKXRVJXQXTXSDZEZBXTXQXKYDYC
+      MYEXTYDXTSDXQXTKXRVKVLVMVNXQBXSDZKBFGZBXRFGZEZXQYGYHXQBWRWPXPXIMZVOXQBAVP
+      GZYHXQYKXPWRXPLWRYKXPTXPWRBAWRBXIVQWRAXHVQVRMVSZXQBSDZASDZYKYHTXQBYJVTZWR
+      YNXPWRAXHVTMZBAWAPWBWCXQYMKSDXRSDZYFYITYOXQWDXQYNYQYPAWEUNBKXRWFWHVSXQXTB
+      JZEZYABBQHZKYSXTBBQXQYRLNXQYTKJYRXQBYCWGMRWIRXQXCXAKIHKXQXBKXAIXQWPYNAKVP
+      GZYKWJXBKJYJYPXQYKUUAYLWKABWLWHNXQXAWRXMXPXOMWMRWNVCWO $.
+  $}
+
+  ${
+    $( The factorial of ` K ` divides every falling factorial of length ` K
+       ` of a nonnegative integer.  Compare ~ fallfacbc .  Ported from theorem
+       "factorial__dvd__descFactorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    facdvdsfallfac $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ! ` K ) || ( N
+        FallFac K ) ) $=
+      ( cn0 wcel wa cfa cfv cbc co cmul cfallfac cdvds cz wbr simpr faccld nnzd
+      simpl nn0zd syl2anc bccl dvdsmul1 fallfacbc breqtrrd ) BCDZACDZEZAFGZUHBA
+      HIZJIZBAKILUGUHMDUIMDUHUJLNUGUHUGAUEUFOZPQUGUIUGUEAMDUICDUEUFRUGAUKSABUAT
+      SUHUIUBTABUCUD $.
+  $}
+
+  ${
     $d K m $.  $d M m $.  $d N m $.
     $( If an integer divides another integer, then it also divides any of its
        powers.  (Contributed by Scott Fenton, 7-Apr-2014.)  (Revised by Mario

@@ -200413,6 +200413,108 @@ $)
       UEFPZUDUGUAUEFTUFIJUGAKCUHUDEUGATUFLMANQOARS $.
   $}
 
+  ${
+    $( The square of the sine of a real is at most 1.  Compare ~ sinbnd .
+       Ported from theorem "Real.sin__sq__le__one" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sinsqle1 $p |- ( A e. RR -> ( ( sin ` A ) ^ 2 ) <_ 1 ) $=
+      ( cr wcel csin cfv c2 cexp co c1 ccos cmin cle cc wceq recnd sinsqcos syl
+      id cc0 wbr recoscld sqge0d 1red resqcld subge02d mpbid eqbrtrd ) ABCZADEF
+      GHZIAJEZFGHZKHZILUHAMCUIULNUHAUHRZOAPQUHSUKLTULILTUHUJUHAUMUAZUBUHIUKUHUC
+      UHUJUNUDUEUFUG $.
+  $}
+
+  ${
+    $( The square of the cosine of a real is at most 1.  Compare ~ cosbnd .
+       Ported from theorem "Real.cos__sq__le__one" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Trigonometric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cossqle1 $p |- ( A e. RR -> ( ( cos ` A ) ^ 2 ) <_ 1 ) $=
+      ( cr wcel ccos cfv c2 cexp co c1 csin cmin cle cc wceq recnd cossqsin syl
+      id cc0 wbr resincld sqge0d 1red resqcld subge02d mpbid eqbrtrd ) ABCZADEF
+      GHZIAJEZFGHZKHZILUHAMCUIULNUHAUHRZOAPQUHSUKLTULILTUHUJUHAUMUAZUBUHIUKUHUC
+      UHUJUNUDUEUFUG $.
+  $}
+
+  ${
+    $( The square of the sine through the cosine of the double angle.
+       Mathlib states it for reals; here for complex numbers.  Compare ~
+       cossqcos2t .  Ported from theorem "Real.sin__sq__eq__half__sub" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Trigonometric).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sinsqcos2t $p |- ( A e. CC -> ( ( sin ` A ) ^ 2 ) = ( ( 1 / 2 ) - ( (
+        cos ` ( 2 x. A ) ) / 2 ) ) ) $=
+      ( cc wcel csin cfv c2 cexp co c1 cdiv cmin cmul caddc sinsqcos cossqcos2t
+      ccos oveq2d eqtrd 1cnd a1i halfcn 2cnd id mulcld coscld cc0 2ne0 subsub4d
+      wne divcld eqtr4d 1mhlfehlf oveq1i eqtrdi ) ABCZADEFGHZIIFJHZKHZFALHZPEZF
+      JHZKHZUQVAKHUOUPIUQVAMHZKHZVBUOUPIAPEFGHZKHVDANUOVEVCIKAOQRUOIUQVAUOSUQBC
+      UOUATUOUTFUOUSUOFAUOUBZUOUCUDUEVFFUFUIUOUGTUJUHUKURUQVAKULUMUN $.
+  $}
+
+  ${
+    $( The cosine is zero iff the sine is 1 or -1.  Compare ~ sineq0cos .
+       Ported from theorem "Complex.cos__eq__zero__iff__sin__eq" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    coseq0sin $p |- ( A e. CC -> ( ( cos ` A ) = 0 <-> ( ( sin ` A ) = 1 \/
+        ( sin ` A ) = -u 1 ) ) ) $=
+      ( cc wcel ccos cfv cc0 wceq csin c2 cexp co c1 cneg wo cmin wb id syl2anc
+      coscld bitrd sqeq0 cossqsin eqeq1d bitr3d 1cnd sincld sqcld subeq0 bitrdi
+      syl eqcom sq1 eqeq2i sqeqor bitr3id ) ABCZADEZFGZAHEZIJKZLGZUSLGUSLMGNZUP
+      URLUTGZVAUPURLUTOKZFGZVCUPUQIJKZFGZURVEUPUQBCVGURPUPAUPQZSUQUAUJUPVFVDFAU
+      BUCUDUPLBCZUTBCVEVCPUPUEZUPUSUPAVHUFZUGLUTUHRTLUTUKUIVAUTLIJKZGZUPVBVLLUT
+      ULUMUPUSBCVIVMVBPVKVJUSLUNRUOT $.
+  $}
+
+  ${
+    $( The sine of a nonnegative real is at most the real.  The closed form
+       of ~ sinltx .  Ported from theorem "Real.sin__le" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sinlex $p |- ( ( A e. RR /\ 0 <_ A ) -> ( sin ` A ) <_ A ) $=
+      ( cr wcel cc0 cle wbr wa clt csin wceq simpll resincld simpr elrpd sinltx
+      cfv crp syl ltled a1i fveq2d sin0 eqtr3d eqtrd eqled wo 0re simpl syl2anc
+      wb leloe mpbid mpjaodan ) ABCZDAEFZGZDAHFZAIPZAEFDAJZUPUQGZURAUTAUNUOUQKZ
+      LVAUTAQCURAHFUTAVAUPUQMNAORSUPUSGZURAVBAUNUOUSKLVBURDAVBDIPZURDVBDAIUPUSM
+      ZUAVCDJVBUBTUCVDUDUEUPUOUQUSUFZUNUOMUPDBCZUNUOVEUJVFUPUGTUNUOUHDAUKUIULUM
+      $.
+  $}
+
+  ${
+    $( A nonpositive real is at most its sine.  The reflection of ~ sinlex .
+       Ported from theorem "Real.le__sin" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xlesin $p |- ( ( A e. RR /\ A <_ 0 ) -> A <_ ( sin ` A ) ) $=
+      ( cr wcel cc0 cle wbr wa csin cfv cneg cc simpl recnd sinneg syl renegcld
+      wceq simpr le0neg1d mpbid sinlex syl2anc eqbrtrrd resincld lenegd mpbird
+      ) ABCZADEFZGZAAHIZEFUJJZAJZEFUIULHIZUKULEUIAKCUMUKQUIAUGUHLZMANOUIULBCDUL
+      EFZUMULEFUIAUNPUIUHUOUGUHRUIAUNSTULUAUBUCUIAUJUNUIAUNUDUEUF $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-

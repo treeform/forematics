@@ -1026,6 +1026,31 @@ min. set.mm is very dense here; search by statement shape before adding more.
 | `max_div_div_right`, `min_div_div_right` | open | Need `0 < C`. |
 | `div_nonneg_of_nonpos`, `div_le_one_of_ge` | blocked | Rely on division by zero being zero. |
 
+## Finite groups: Lagrange, index, cyclic groups, exponent (`GroupTheory.Index`, `Coset.Card`, `Subgroup.Finite`, `SpecificGroups.Cyclic*`, `Exponent`)
+
+Ported in `agent_lag.py` (anchor `qus0subgadd`), `agent_lagghm.py` (anchor
+`gicqusker`), `agent_odfin.py` (anchor `odsubdvds`), `agent_gexfg.py` (anchor
+`gex1`) and `agent_cygfg.py` (anchor `cycsubgcyg2`). set.mm has no index
+function; the index is `( # ` ( X /. ( G ~QG Y ) ) )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Subgroup.card_subgroup_dvd_card`, `card_eq_card_quotient_mul_card_subgroup` | exists | `lagsubg`, `lagsubg2` |
+| `Subgroup.index_mul_card`, `card_mul_index`, `eq_top_of_card_eq` | reverse | Of `lagsubg2` and the ported `lagsubgeq`. |
+| `Subgroup.card_le_of_le`, `card_lt_of_lt`, `eq_of_le_of_card_ge` | exists | Generic `hashss`, `hashpss`, `fisseneq`. |
+| `Subgroup.index_eq_card_div`, `card_ker_mul_card_of_surjective`, `card_range_dvd` | open | Not done. |
+| `Subgroup.index_bot` | changed form | `lagidx0` assumes a finite group. |
+| `orderOf_dvd_card`, `Subgroup.orderOf_dvd_natCard` | exists | `oddvds2`, `odsubdvds` |
+| `zpowers_eq_top_of_prime_card`, `mem_zpowers_of_prime_card` | open | From the ported `lagsubgprm` with `cycsubg2`; needs an anchor after both. |
+| `isCyclic_of_prime_card`, `isCyclic_of_surjective`, `isCyclic_of_orderOf_eq_card`, `IsCyclic.exists_generator`, `IsCyclic.exponent_eq_card` | exists | `prmcyg`, `ghmcyg`, `iscygodd`, `iscyg3`, `cyggex`, `cyggexb` |
+| `Subgroup.isCyclic`, `isCyclic_of_injective` | hard | A subgroup of a cyclic group is cyclic: needs the least positive multiple and division with remainder. |
+| `IsCyclic.card_orderOf_eq_totient`, `isCyclic_of_card_pow_eq_one_le` | hard | Skipped. |
+| `isSimpleGroup_of_prime_card`, `IsSimpleGroup.prime_card` | exists | `prmgrpsimpgd`, `ablsimpgprmd` |
+| `CommGroup.is_simple_iff_prime_card` | open | Needs an anchor after `ablsimpgprmd`. |
+| `Monoid.pow_exponent_eq_one`, `order_dvd_exponent`, `exp_eq_one_iff`, `exponent_ne_zero_of_finite`, `exists_orderOf_eq_exponent`, `exponent_dvd_iff_forall_pow_eq_one`, `Group.exponent_dvd_card`, `mul_comm_of_exponent_two` | exists | `gexid`, `gexod`, `gex1`, `gexcl2`, `gexex`, `gexdvds`, `gexdvds3`, `gex2abl` |
+| `exponent_eq_prime_iff`, `orderOf_eq_two_iff`, `mul_notMem_of_orderOf_eq_two` | open | Not done. |
+| `lcm_orderOf_*`, `exponent_eq_iSup_orderOf`, `exponent_pi`, `exponent_prod` | hard | lcm over a family, products. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

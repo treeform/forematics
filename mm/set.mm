@@ -242959,6 +242959,202 @@ $)
   $}
 
   ${
+    grpeqaddid.b $e |- B = ( Base ` G ) $.
+    grpeqaddid.p $e |- .+ = ( +g ` G ) $.
+    grpeqaddid.z $e |- .0. = ( 0g ` G ) $.
+    $( A group element equals its sum with another element on the right iff
+       the other element is the identity.  Ported from theorem "left__eq__mul"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpeqaddid $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( X = ( X .+ Y )
+        <-> Y = .0. ) ) $=
+      ( co wceq cgrp wcel w3a eqcom grpidrcan bitrid ) DDEBJZKRDKCLMDAMEAMNEFKD
+      ROABCDFEGHIPQ $.
+  $}
+
+  ${
+    grpaddneid.b $e |- B = ( Base ` G ) $.
+    grpaddneid.p $e |- .+ = ( +g ` G ) $.
+    grpaddneid.z $e |- .0. = ( 0g ` G ) $.
+    $( The sum of a group element with another element on the right differs
+       from it iff the other element is not the identity.  Ported from theorem
+       "mul__ne__left" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpaddneid $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .+ Y ) =/=
+        X <-> Y =/= .0. ) ) $=
+      ( cgrp wcel w3a co grpidrcan necon3bid ) CJKDAKEAKLDEBMDEFABCDFEGHINO $.
+  $}
+
+  ${
+    grpneaddid.b $e |- B = ( Base ` G ) $.
+    grpneaddid.p $e |- .+ = ( +g ` G ) $.
+    grpneaddid.z $e |- .0. = ( 0g ` G ) $.
+    $( A group element differs from its sum with another element on the
+       right iff the other element is not the identity.  Ported from theorem
+       "left__ne__mul" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpneaddid $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( X =/= ( X .+ Y
+        ) <-> Y =/= .0. ) ) $=
+      ( cgrp wcel w3a co wceq eqcom grpidrcan bitrid necon3bid ) CJKDAKEAKLZDDE
+      BMZEFDTNTDNSEFNDTOABCDFEGHIPQR $.
+  $}
+
+  ${
+    grpeqaddid2.b $e |- B = ( Base ` G ) $.
+    grpeqaddid2.p $e |- .+ = ( +g ` G ) $.
+    grpeqaddid2.z $e |- .0. = ( 0g ` G ) $.
+    $( A group element equals its sum with another element on the left iff
+       the other element is the identity.  Ported from theorem "right__eq__mul"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpeqaddid2 $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( X = ( Y .+ X
+        ) <-> Y = .0. ) ) $=
+      ( co wceq cgrp wcel w3a eqcom grpidlcan bitrid ) DEDBJZKRDKCLMDAMEAMNEFKD
+      ROABCDFEGHIPQ $.
+  $}
+
+  ${
+    grpaddneid2.b $e |- B = ( Base ` G ) $.
+    grpaddneid2.p $e |- .+ = ( +g ` G ) $.
+    grpaddneid2.z $e |- .0. = ( 0g ` G ) $.
+    $( The sum of a group element with another element on the left differs
+       from it iff the other element is not the identity.  Ported from theorem
+       "mul__ne__right" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpaddneid2 $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( Y .+ X )
+        =/= X <-> Y =/= .0. ) ) $=
+      ( cgrp wcel w3a co grpidlcan necon3bid ) CJKDAKEAKLEDBMDEFABCDFEGHINO $.
+  $}
+
+  ${
+    grpneaddid2.b $e |- B = ( Base ` G ) $.
+    grpneaddid2.p $e |- .+ = ( +g ` G ) $.
+    grpneaddid2.z $e |- .0. = ( 0g ` G ) $.
+    $( A group element differs from its sum with another element on the left
+       iff the other element is not the identity.  Ported from theorem
+       "right__ne__mul" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpneaddid2 $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( X =/= ( Y .+
+        X ) <-> Y =/= .0. ) ) $=
+      ( cgrp wcel w3a co wceq eqcom grpidlcan bitrid necon3bid ) CJKDAKEAKLZDED
+      BMZEFDTNTDNSEFNDTOABCDFEGHIPQR $.
+  $}
+
+  ${
+    grpsubne0.b $e |- B = ( Base ` G ) $.
+    grpsubne0.z $e |- .0. = ( 0g ` G ) $.
+    grpsubne0.m $e |- .- = ( -g ` G ) $.
+    $( A group difference is not the identity iff its two elements are
+       different.  Ported from theorem "div__ne__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpsubne0 $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .- Y ) =/=
+        .0. <-> X =/= Y ) ) $=
+      ( cgrp wcel w3a co grpsubeq0 necon3bid ) BJKDAKEAKLDECMFDEABCDEFGHINO $.
+  $}
+
+  ${
+    grpaddeq0inv.b $e |- B = ( Base ` G ) $.
+    grpaddeq0inv.p $e |- .+ = ( +g ` G ) $.
+    grpaddeq0inv.z $e |- .0. = ( 0g ` G ) $.
+    grpaddeq0inv.n $e |- N = ( invg ` G ) $.
+    $( The sum of two group elements is the identity iff the first is the
+       inverse of the second.  Ported from theorem "mul__eq__one__iff__eq__inv"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpaddeq0inv $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .+ Y ) =
+        .0. <-> X = ( N ` Y ) ) ) $=
+      ( cgrp wcel w3a co wceq cfv wb grpinvid2 3com23 bicomd eqcom bitrdi ) CLM
+      ZEAMZFAMZNZEFBOGPZFDQZEPZEUIPUGUJUHUDUFUEUJUHRABCDFEGHIJKSTUAUIEUBUC $.
+  $}
+
+  ${
+    grpaddeq0inv2.b $e |- B = ( Base ` G ) $.
+    grpaddeq0inv2.p $e |- .+ = ( +g ` G ) $.
+    grpaddeq0inv2.z $e |- .0. = ( 0g ` G ) $.
+    grpaddeq0inv2.n $e |- N = ( invg ` G ) $.
+    $( The sum of two group elements is the identity iff the second is the
+       inverse of the first.  Ported from theorem "mul__eq__one__iff__eq__inv'"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpaddeq0inv2 $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .+ Y )
+        = .0. <-> Y = ( N ` X ) ) ) $=
+      ( cgrp wcel w3a co wceq cfv grpinvid1 bicomd eqcom bitrdi ) CLMEAMFAMNZEF
+      BOGPZEDQZFPZFUDPUBUEUCABCDEFGHIJKRSUDFTUA $.
+  $}
+
+  ${
+    grpsubeqsubcom.b $e |- B = ( Base ` G ) $.
+    grpsubeqsubcom.m $e |- .- = ( -g ` G ) $.
+    $( Two group differences are equal iff the differences taken in the
+       opposite order are equal.  Ported from theorem "div__eq__div__iff__comm"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpsubeqsubcom $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B ) /\ ( Z e. B
+        /\ W e. B ) ) -> ( ( X .- Y ) = ( Z .- W ) <-> ( Y .- X ) = ( W .- Z )
+        ) ) $=
+      ( cgrp wcel wa w3a co cminusg cfv wceq grpsubcl syl3anc grpinvsub eqeq12d
+      eqid simp1 simp2l simp2r simp3l simp3r grpinv11 bitr3d ) BJKZEAKZFAKZLZGA
+      KZDAKZLZMZEFCNZBOPZPZGDCNZUSPZQURVAQFECNZDGCNZQUQABUSURVAHUSUBZUJUMUPUCZU
+      QUJUKULURAKVFUJUKULUPUDZUJUKULUPUEZABCEFHIRSUQUJUNUOVAAKVFUJUMUNUOUFZUJUM
+      UNUOUGZABCGDHIRSUHUQUTVCVBVDUQUJUKULUTVCQVFVGVHABCUSEFHIVETSUQUJUNUOVBVDQ
+      VFVIVJABCUSGDHIVETSUAUI $.
+  $}
+
+  ${
+    mndeq0addd.b $e |- B = ( Base ` G ) $.
+    mndeq0addd.p $e |- .+ = ( +g ` G ) $.
+    mndeq0addd.z $e |- .0. = ( 0g ` G ) $.
+    mndeq0addd.1 $e |- ( ph -> G e. Mnd ) $.
+    mndeq0addd.2 $e |- ( ph -> X e. B ) $.
+    mndeq0addd.3 $e |- ( ph -> Y e. B ) $.
+    mndeq0addd.4 $e |- ( ph -> ( X .+ Y ) = .0. ) $.
+    $( If the sum of two elements of a monoid is the identity, one of them
+       is the identity iff the other is (deduction form).  Ported from theorem
+       "eq__one__iff__eq__one__of__mul__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    mndeq0addd $p |- ( ph -> ( X = .0. <-> Y = .0. ) ) $=
+      ( wceq wa co wcel adantr eqtr3d mndlid syl2anc simpr oveq1d mndrid oveq2d
+      cmnd ex impbid ) AEGOZFGOZAUJUKAUJPZGFCQZFGAUMFOZUJADUGRZFBRUNKMBCDFGHIJU
+      AUBSULEFCQZUMGULEGFCAUJUCUDAUPGOZUJNSTTUHAUKUJAUKPZEGCQZEGAUSEOZUKAUOEBRU
+      TKLBCDEGHIJUEUBSURUPUSGURFGECAUKUCUFAUQUKNSTTUHUI $.
+  $}
+
+  ${
     $d B a i l r u w x y z $.  $d G a i l r u w x y z $.
     $d .+ a i l r u w x y z $.
     dfgrp3.b $e |- B = ( Base ` G ) $.

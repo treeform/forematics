@@ -258289,6 +258289,60 @@ $)
   $}
 
   ${
+    $d u v x B $.
+    $d u v x G $.
+    $d u v x S $.
+    $d u v x .(+) $.
+    lsmsnnsg.b $e |- B = ( Base ` G ) $.
+    lsmsnnsg.s $e |- .(+) = ( LSSum ` G ) $.
+    $( A subgroup whose left and right cosets by every element agree is
+       normal.  This is the converse of ~ lsmsncom .  Ported from theorem
+       "normal__of__eq__cosets" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsnnsg $p |- ( ( S e. ( SubGrp ` G ) /\ A. x e. B ( { x } .(+) S ) =
+        ( S .(+) { x } ) ) -> S e. ( NrmSGrp ` G ) ) $=
+      ( vu vv cfv wcel cv csn co wceq wral wa wb oveq1d oveq2d csubg cnsg simpl
+      cplusg cminusg sneq eqeq12d simplr cgrp simpll subgrcl syl simprl syl2anc
+      eqid grpinvcl rspcdva eleq2d wss subgss lsmsnel1 syl3anc grpinvinv eleq1d
+      anbi2d bitrd simprr biantrurd bitr4d lsmsnel2 ralrimivva jca isnsg sylibr
+      3bitr3d ) DEUAJKZALZMZDCNZDVRCNZOZABPZQZVPHLZILZEUDJZNZDKZWEWDWFNZDKZRZIB
+      PHBPZQDEUBJKWCVPWLVPWBUCWCWKHIBBWCWDBKZWEBKZQZQZWEWDEUEJZJZMZDCNZKZWEDWSC
+      NZKZWHWJWPWTXBWEWPWAWTXBOABWRVQWROZVSWTVTXBXDVRWSDCVQWRUFZSXDVRWSDCXETUGV
+      PWBWOUHWPEUIKZWMWRBKZWPVPXFVPWBWOUJZDEUKULZWCWMWNUMZBEWQWDFWQUOZUPUNZUQUR
+      WPXAWNWHQZWHWPXAWNWRWQJZWEWFNZDKZQZXMWPXFDBUSZXGXAXQRXIWPVPXRXHBDEFUTULZX
+      LBWFCDEWQWRWEFWFUOZXKGVAVBWPXPWHWNWPXOWGDWPXNWDWEWFWPXFWMXNWDOXIXJBEWQWDF
+      XKVCUNZSVDVEVFWPWNWHWCWMWNVGZVHVIWPXCWNWJQZWJWPXCWNWEXNWFNZDKZQZYCWPXFXRX
+      GXCYFRXIXSXLBWFCDEWQWRWEFXTXKGVJVBWPYEWJWNWPYDWIDWPXNWDWEWFYATVDVEVFWPWNW
+      JYBVHVIVOVKVLHIWFDEBFXTVMVN $.
+  $}
+
+  ${
+    $d x B $.
+    $d x G $.
+    $d x S $.
+    $d x .(+) $.
+    nsglsmsn.b $e |- B = ( Base ` G ) $.
+    nsglsmsn.s $e |- .(+) = ( LSSum ` G ) $.
+    $( A subgroup is normal iff its left and right cosets by every element
+       agree.  Compare ~ isnsg .  Ported from theorem "normal__iff__eq__cosets"
+       in Lean's Mathlib (Mathlib.GroupTheory.Coset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nsglsmsn $p |- ( S e. ( NrmSGrp ` G ) <-> ( S e. ( SubGrp ` G ) /\ A. x
+        e. B ( { x } .(+) S ) = ( S .(+) { x } ) ) ) $=
+      ( cnsg cfv wcel csubg cv csn co wceq wral wa nsgsubg lsmsncom ralrimiva
+      jca lsmsnnsg impbii ) DEHIJZDEKIJZALZMZDCNDUGCNOZABPZQUDUEUIDERUDUHABBCDE
+      UFFGSTUAABCDEFGUBUC $.
+  $}
+
+  ${
     lsmssmrc.s $e |- .(+) = ( LSSum ` G ) $.
     lsmssmrc.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
     $( The subgroup sum of two subgroups is contained in the subgroup

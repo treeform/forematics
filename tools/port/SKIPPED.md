@@ -950,6 +950,34 @@ and `agent_zn.py` (anchor `znrrg`). One map `ZRHom` serves both `Nat.cast` and
 | `ZMod.intCast_zmod_eq_zero_iff_dvd`, `intCast_eq_intCast_iff_dvd_sub`, `card`, `intCast_surjective`, `ringChar_zmod_n` | exists | `zndvds0`, `zndvds`, `znhash`, `znzrhfo`, `znchr` |
 | `ZMod.val_*`, `ZMod.cast_*`, `ne_neg_self` | blocked | No `val` or lift map out of `Z/nZ`. |
 
+## Neighborhoods, dense sets, limit points, products (`Mathlib.Topology.NhdsSet`, `Neighborhoods`, `Closure`, `DerivedSet`, `Perfect`, `ClusterPt`, `Constructions.SumProd`)
+
+Ported in `agent_nei.py` (anchor `ntrrabnei`), `agent_dens.py` (anchor
+`topssnei`), `agent_lp.py` (anchor `perfi`), `agent_perf.py` (anchor `t1sepb`)
+and `agent_tx.py` (anchor `txconn`). A set neighborhood is
+`s e. ( ( nei ` J ) ` t )`, a dense set is `( ( cls ` J ) ` S ) = X`,
+`derivedSet` is `limPt`, and `Preperfect C` is `( J |`t C ) e. Perf`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `subset_interior_iff_mem_nhdsSet`, `mem_nhdsSet_iff_exists`, `IsOpen.mem_nhdsSet`, `subset_of_mem_nhdsSet`, `nhdsSet_mono` | exists | `neiint`, `isnei`, `opnneissb`, `opnneiid`, `ssnei`, `neiss` |
+| `nhdsSet_inter_le` | exists in a mathbox | `neiin` |
+| `nhdsSet_interior`, `nhdsSet_insert`, `exists_open_set_nhds` | covered | By the ported `opnneieq`, `neiuneq`, `neipsb`. |
+| `bUnion_mem_nhdsSet` | open | Needs a substitution step around the `$d` of `neipssntr`. |
+| `isOpen_singleton_iff_nhds_eq_pure` | open | Close to `opnneieqb` with a singleton. |
+| `mem_closure_iff_nhds`, `accPt_iff_nhds`, `isClosed_iff_accPt` | exists | `neindisj2`, `islp2`, `cldlp` |
+| filter forms (`nhds_basis_*`, `eventually_*`, `nhdsWithin_*`) | blocked | Filter statements. |
+| `dense_univ`, `not_isOpen_singleton` | exists | `clstop`, `maxlp`, `perfi` |
+| `Dense.interior_compl`, `Dense.of_closure`, `Dense.closure`, `Dense.nonempty` | reverse | One direction of `densntrdif`, `densclsb`, `densn0`. |
+| `Dense.induction`, `DenseRange.*`, `IsTopologicalBasis.dense_iff` | open | Possible with the closure-equation form; not done. |
+| `derivedSet_mono`, `derivedSet_subset_closure`, `isClosed_iff_derivedSet_subset`, `closure_eq_self_union_derivedSet`, `derivedSet_closure` | exists | `lpss3`, `lpsscls`, `cldlp`, `clslp`, `lpcls` |
+| `preperfect_iff_subset_derivedSet`, `IsOpen.preperfect`, `preperfect_iff_perfect_closure` | exists | `restperf`, `perfopn`, `perfcls` |
+| `AccPt.map`, `Continuous.image_derivedSet` | open | Need injective continuous maps. |
+| `Perfect.splitting`, Cantor-Bendixson lemmas | hard | Long proofs or countability. |
+| `continuous_fst`, `continuous_snd`, `Continuous.prodMk`, `continuous_swap`, `IsOpen.prod`, `IsClosed.prod`, `closure_prod_eq`, `isOpen_prod_iff`, `prod_mem_nhds` | exists | `tx1cn`, `tx2cn`, `txcnmpt`, `txswaphmeo`, `txopn`, `txcld`, `txcls`, `eltx`, `neitx` |
+| `isOpen_prod_iff'`, `continuous_prodMap_iff`, `mem_nhds_prod_iff` | open | Possible; not done. |
+| frontier lemmas, `isOpenMap_fst` | blocked | No frontier or open-map notion. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

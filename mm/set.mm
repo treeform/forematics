@@ -201769,6 +201769,55 @@ $)
       AUHMUGJFNAUGAUGAUGABOPZCOPZUGQPDEBCRSTUAUBUCAUKULUIUJUDDEBCUESUF $.
   $}
 
+  ${
+    modeqdvds.a $e |- ( ph -> A e. ZZ ) $.
+    modeqdvds.b $e |- ( ph -> B e. ZZ ) $.
+    modeqdvds.m $e |- ( ph -> M e. NN ) $.
+    modeqdvds.n $e |- ( ph -> N e. NN ) $.
+    modeqdvds.d $e |- ( ph -> M || N ) $.
+    modeqdvds.e $e |- ( ph -> ( A mod N ) = ( B mod N ) ) $.
+    $( Two integers congruent modulo a positive integer are congruent modulo
+       every positive divisor of it.  Compare ~ moddvds .  Ported from theorem
+       "Int.ModEq.of__dvd" in Lean's Mathlib (Mathlib.Data.Int.ModEq).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    modeqdvds $p |- ( ph -> ( A mod M ) = ( B mod M ) ) $=
+      ( cmo co wceq cdvds wbr nnzd cn wcel cz zsubcld wb moddvds syl3anc mpbird
+      cmin mpbid dvdstrd ) ABDLMCDLMNZDBCUFMZOPZADEUJADHQAEIQABCFGUAJABELMCELMN
+      ZEUJOPZKAERSBTSZCTSZULUMUBIFGBCEUCUDUGUHADRSUNUOUIUKUBHFGBCDUCUDUE $.
+  $}
+
+  ${
+    coprmmodeq.a $e |- ( ph -> A e. ZZ ) $.
+    coprmmodeq.b $e |- ( ph -> B e. ZZ ) $.
+    coprmmodeq.m $e |- ( ph -> M e. NN ) $.
+    coprmmodeq.n $e |- ( ph -> N e. NN ) $.
+    coprmmodeq.g $e |- ( ph -> ( M gcd N ) = 1 ) $.
+    $( Two integers are congruent modulo each of two coprime positive
+       integers iff they are congruent modulo their product.  Compare ~
+       coprmdvds2 .  Ported from theorem
+       "Int.modEq__and__modEq__iff__modEq__mul" in Lean's Mathlib
+       (Mathlib.Data.Int.ModEq).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coprmmodeq $p |- ( ph -> ( ( ( A mod M ) = ( B mod M ) /\ ( A mod N ) =
+        ( B mod N ) ) <-> ( A mod ( M x. N ) ) = ( B mod ( M x. N ) ) ) ) $=
+      ( cmo co wceq wa cdvds wbr cn wcel cz adantr cmul cmin wb moddvds syl3anc
+      anbi12d w3a cgcd c1 nnzd zsubcld 3jca coprmdvds2 syl2anc zmulcld dvdsmul1
+      wi simpr dvdstrd dvdsmul2 jca ex impbid bitrd nnmulcld bitr4d ) ABDKLCDKL
+      MZBEKLCEKLMZNZDEUALZBCUBLZOPZBVJKLCVJKLMZAVIDVKOPZEVKOPZNZVLAVGVNVHVOADQR
+      BSRZCSRZVGVNUCHFGBCDUDUEAEQRVQVRVHVOUCIFGBCEUDUEUFAVPVLADSRZESRZVKSRZUGDE
+      UHLUIMVPVLUQAVSVTWAADHUJZAEIUJZABCFGUKZULJVKDEUMUNAVLVPAVLNZVNVOWEDVJVKAV
+      SVLWBTZAVJSRVLADEWBWCUOTZAWAVLWDTZWEVSVTDVJOPWFAVTVLWCTZDEUPUNAVLURZUSWEE
+      VJVKWIWGWHWEVSVTEVJOPWFWIDEUTUNWJUSVAVBVCVDAVJQRVQVRVMVLUCADEHIVEFGBCVJUD
+      UEVF $.
+  $}
+
   $( Cancellability of Congruences (see ProofWiki "Cancellability of
      Congruences, ~ https://proofwiki.org/wiki/Cancellability_of_Congruences ,
      10-Jul-2021):  Two products with a common factor are congruent modulo a

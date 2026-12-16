@@ -146399,6 +146399,259 @@ $)
       BJKCJKLCMNODJKEJKLEMNOBCPQDEPQMNBERQDCRQMNSFACGTHAEITBCDEUAUB $.
   $}
 
+  ${
+    lediv1negd.a $e |- ( ph -> A e. RR ) $.
+    lediv1negd.b $e |- ( ph -> B e. RR ) $.
+    lediv1negd.c $e |- ( ph -> C e. RR ) $.
+    lediv1negd.n $e |- ( ph -> C < 0 ) $.
+    $( Division by a negative number reverses non-strict inequalities.
+       Compare ~ lediv1d .  Ported from theorem "div__le__div__right__of__neg"
+       in Lean's Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lediv1negd $p |- ( ph -> ( ( A / C ) <_ ( B / C ) <-> B <_ A ) ) $=
+      ( cle wbr cdiv co cneg lenegd renegcld cc0 clt lt0neg1d recnd div2negd
+      mpbid elrpd lediv1d lt0ne0d breq12d 3bitrd bicomd ) ACBIJZBDKLZCDKLZIJZAU
+      HBMZCMZIJULDMZKLZUMUNKLZIJUKACBFENAULUMUNABEOACFOAUNADGOADPQJPUNQJHADGRUA
+      UBUCAUOUIUPUJIABDABESADGSZADHUDZTACDACFSUQURTUEUFUG $.
+  $}
+
+  ${
+    ltdiv1negd.a $e |- ( ph -> A e. RR ) $.
+    ltdiv1negd.b $e |- ( ph -> B e. RR ) $.
+    ltdiv1negd.c $e |- ( ph -> C e. RR ) $.
+    ltdiv1negd.n $e |- ( ph -> C < 0 ) $.
+    $( Division by a negative number reverses strict inequalities.  Compare
+       ~ ltdiv1d .  Ported from theorem "div__lt__div__right__of__neg" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ltdiv1negd $p |- ( ph -> ( ( A / C ) < ( B / C ) <-> B < A ) ) $=
+      ( clt wbr cdiv co cneg ltnegd renegcld cc0 lt0neg1d mpbid recnd div2negd
+      elrpd ltdiv1d lt0ne0d breq12d 3bitrd bicomd ) ACBIJZBDKLZCDKLZIJZAUGBMZCM
+      ZIJUKDMZKLZULUMKLZIJUJACBFENAUKULUMABEOACFOAUMADGOADPIJPUMIJHADGQRUAUBAUN
+      UHUOUIIABDABESADGSZADHUCZTACDACFSUPUQTUDUEUF $.
+  $}
+
+  ${
+    ledivmul2negd.a $e |- ( ph -> A e. RR ) $.
+    ledivmul2negd.b $e |- ( ph -> B e. RR ) $.
+    ledivmul2negd.c $e |- ( ph -> C e. RR ) $.
+    ledivmul2negd.n $e |- ( ph -> C < 0 ) $.
+    $( Upper bound for a quotient by a negative number.  Compare ~
+       ledivmul2d .  Ported from theorem "div__le__iff__of__neg" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ledivmul2negd $p |- ( ph -> ( ( A / C ) <_ B <-> ( B x. C ) <_ A ) ) $=
+      ( cneg cdiv co cle wbr cmul renegcld cc0 clt lt0neg1d mpbid recnd lt0ne0d
+      ledivmul2d mulneg2d breq2d div2negd breq1d remulcld lenegd bicomd 3bitr3d
+      elrpd bitrd ) ABIZDIZJKZCLMZUMCDNKZIZLMZBDJKZCLMUQBLMZAUPUMCUNNKZLMUSAUMC
+      UNABEOFAUNADGOADPQMPUNQMHADGRSUKUBAVBURUMLACDACFTADGTZUCUDULAUOUTCLABDABE
+      TVCADHUAUEUFAVAUSAUQBACDFGUGEUHUIUJ $.
+  $}
+
+  ${
+    ltdivmul2negd.a $e |- ( ph -> A e. RR ) $.
+    ltdivmul2negd.b $e |- ( ph -> B e. RR ) $.
+    ltdivmul2negd.c $e |- ( ph -> C e. RR ) $.
+    ltdivmul2negd.n $e |- ( ph -> C < 0 ) $.
+    $( Strict upper bound for a quotient by a negative number.  Compare ~
+       ltdivmul2d .  Ported from theorem "div__lt__iff__of__neg" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ltdivmul2negd $p |- ( ph -> ( ( A / C ) < B <-> ( B x. C ) < A ) ) $=
+      ( cneg cdiv co clt wbr cmul renegcld cc0 lt0neg1d mpbid elrpd recnd bitrd
+      ltdivmul2d mulneg2d breq2d lt0ne0d div2negd breq1d remulcld ltnegd bicomd
+      3bitr3d ) ABIZDIZJKZCLMZULCDNKZIZLMZBDJKZCLMUPBLMZAUOULCUMNKZLMURAULCUMAB
+      EOFAUMADGOADPLMPUMLMHADGQRSUBAVAUQULLACDACFTADGTZUCUDUAAUNUSCLABDABETVBAD
+      HUEUFUGAUTURAUPBACDFGUHEUIUJUK $.
+  $}
+
+  ${
+    lemuldivnegd.a $e |- ( ph -> A e. RR ) $.
+    lemuldivnegd.b $e |- ( ph -> B e. RR ) $.
+    lemuldivnegd.c $e |- ( ph -> C e. RR ) $.
+    lemuldivnegd.n $e |- ( ph -> C < 0 ) $.
+    $( Lower bound for a quotient by a negative number.  Compare ~ lemuldivd
+       .  Ported from theorem "le__div__iff__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lemuldivnegd $p |- ( ph -> ( A <_ ( B / C ) <-> B <_ ( A x. C ) ) ) $=
+      ( cneg cdiv co cle wbr cmul renegcld cc0 clt lt0neg1d mpbid recnd lt0ne0d
+      lemuldivd mulneg2d breq1d bitr3d div2negd breq2d remulcld lenegd 3bitr3d
+      elrpd bicomd ) ABCIZDIZJKZLMZBDNKZIZUMLMZBCDJKZLMCUQLMZABUNNKZUMLMUPUSABU
+      MUNEACFOAUNADGOADPQMPUNQMHADGRSUKUBAVBURUMLABDABETADGTZUCUDUEAUOUTBLACDAC
+      FTVCADHUAUFUGAVAUSACUQFABDEGUHUIULUJ $.
+  $}
+
+  ${
+    ltmuldivnegd.a $e |- ( ph -> A e. RR ) $.
+    ltmuldivnegd.b $e |- ( ph -> B e. RR ) $.
+    ltmuldivnegd.c $e |- ( ph -> C e. RR ) $.
+    ltmuldivnegd.n $e |- ( ph -> C < 0 ) $.
+    $( Strict lower bound for a quotient by a negative number.  Compare ~
+       ltmuldivd .  Ported from theorem "lt__div__iff__of__neg" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ltmuldivnegd $p |- ( ph -> ( A < ( B / C ) <-> B < ( A x. C ) ) ) $=
+      ( cneg cdiv co clt wbr cmul renegcld cc0 lt0neg1d mpbid elrpd recnd
+      ltmuldivd mulneg2d breq1d bitr3d lt0ne0d div2negd breq2d remulcld 3bitr3d
+      ltnegd bicomd ) ABCIZDIZJKZLMZBDNKZIZULLMZBCDJKZLMCUPLMZABUMNKZULLMUOURAB
+      ULUMEACFOAUMADGOADPLMPUMLMHADGQRSUAAVAUQULLABDABETADGTZUBUCUDAUNUSBLACDAC
+      FTVBADHUEUFUGAUTURACUPFABDEGUHUJUKUI $.
+  $}
+
+  ${
+    divge1negd.a $e |- ( ph -> A e. RR ) $.
+    divge1negd.b $e |- ( ph -> B e. RR ) $.
+    divge1negd.n $e |- ( ph -> B < 0 ) $.
+    $( A quotient by a negative number is at least one exactly when the
+       dividend is at most the divisor.  Compare ~ divge1b .  Ported from
+       theorem "one__le__div__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    divge1negd $p |- ( ph -> ( 1 <_ ( A / B ) <-> A <_ B ) ) $=
+      ( c1 cdiv co cle wbr cmul 1red lemuldivnegd recnd mullidd breq2d bitrd )
+      AGBCHIJKBGCLIZJKBCJKAGBCAMDEFNASCBJACACEOPQR $.
+  $}
+
+  ${
+    divle1negd.a $e |- ( ph -> A e. RR ) $.
+    divle1negd.b $e |- ( ph -> B e. RR ) $.
+    divle1negd.n $e |- ( ph -> B < 0 ) $.
+    $( A quotient by a negative number is at most one exactly when the
+       divisor is at most the dividend.  Compare ~ divle1le .  Ported from
+       theorem "div__le__one__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    divle1negd $p |- ( ph -> ( ( A / B ) <_ 1 <-> B <_ A ) ) $=
+      ( cdiv co c1 cle wbr cmul 1red ledivmul2negd recnd mullidd breq1d bitrd )
+      ABCGHIJKICLHZBJKCBJKABICDAMEFNASCBJACACEOPQR $.
+  $}
+
+  ${
+    lerecnegd.a $e |- ( ph -> A e. RR ) $.
+    lerecnegd.b $e |- ( ph -> B e. RR ) $.
+    lerecnegd.m $e |- ( ph -> A < 0 ) $.
+    lerecnegd.n $e |- ( ph -> B < 0 ) $.
+    $( Taking reciprocals reverses non-strict inequalities between negative
+       numbers.  Compare ~ lerecd .  Ported from theorem
+       "one__div__le__one__div__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lerecnegd $p |- ( ph -> ( A <_ B <-> ( 1 / B ) <_ ( 1 / A ) ) ) $=
+      ( cle wbr c1 cneg cdiv co lenegd renegcld cc0 clt lt0neg1d mpbid elrpd
+      lerecd bitrd lt0ne0d rereccld 1cnd recnd divneg2d breq12d bitr4d ) ABCHIZ
+      JBKZLMZJCKZLMZHIZJCLMZJBLMZHIZAUJUMUKHIUOABCDENAUMUKAUMACEOACPQIPUMQIGACE
+      RSTAUKABDOABPQIPUKQIFABDRSTUAUBAURUQKZUPKZHIUOAUPUQACEACGUCZUDABDABFUCZUD
+      NAUSULUTUNHAJBAUEZABDUFVBUGAJCVCACEUFVAUGUHUBUI $.
+  $}
+
+  ${
+    ltrecnegd.a $e |- ( ph -> A e. RR ) $.
+    ltrecnegd.b $e |- ( ph -> B e. RR ) $.
+    ltrecnegd.m $e |- ( ph -> A < 0 ) $.
+    ltrecnegd.n $e |- ( ph -> B < 0 ) $.
+    $( Taking reciprocals reverses strict inequalities between negative
+       numbers.  Compare ~ ltrecd .  Ported from theorem
+       "one__div__lt__one__div__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ltrecnegd $p |- ( ph -> ( A < B <-> ( 1 / B ) < ( 1 / A ) ) ) $=
+      ( clt wbr c1 cneg cdiv co ltnegd renegcld cc0 lt0neg1d mpbid elrpd bitrd
+      ltrecd lt0ne0d rereccld 1cnd recnd divneg2d breq12d bitr4d ) ABCHIZJBKZLM
+      ZJCKZLMZHIZJCLMZJBLMZHIZAUIULUJHIUNABCDENAULUJAULACEOACPHIPULHIGACEQRSAUJ
+      ABDOABPHIPUJHIFABDQRSUATAUQUPKZUOKZHIUNAUOUPACEACGUBZUCABDABFUBZUCNAURUKU
+      SUMHAJBAUDZABDUEVAUFAJCVBACEUEUTUFUGTUH $.
+  $}
+
+  ${
+    divgt0negd.a $e |- ( ph -> A e. RR ) $.
+    divgt0negd.b $e |- ( ph -> B e. RR ) $.
+    divgt0negd.m $e |- ( ph -> A < 0 ) $.
+    divgt0negd.n $e |- ( ph -> B < 0 ) $.
+    $( The quotient of two negative numbers is positive.  Compare ~ divgt0d
+       .  Ported from theorem "div__pos__of__neg__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    divgt0negd $p |- ( ph -> 0 < ( A / B ) ) $=
+      ( cc0 cdiv co clt recnd lt0ne0d div0d wbr 0red ltdiv1negd mpbird eqbrtrrd
+      ) AHCIJZHBCIJZKACACELACGMNATUAKOBHKOFAHBCAPDEGQRS $.
+  $}
+
+  ${
+    divlt0negd.a $e |- ( ph -> A e. RR ) $.
+    divlt0negd.b $e |- ( ph -> B e. RR ) $.
+    divlt0negd.p $e |- ( ph -> 0 < A ) $.
+    divlt0negd.n $e |- ( ph -> B < 0 ) $.
+    $( The quotient of a positive number by a negative number is negative.
+       Compare ~ divgt0d .  Ported from theorem "div__neg__of__pos__of__neg" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    divlt0negd $p |- ( ph -> ( A / B ) < 0 ) $=
+      ( cdiv co cc0 clt wbr 0red ltdiv1negd mpbird recnd lt0ne0d div0d breqtrd
+      ) ABCHIZJCHIZJKATUAKLJBKLFABJCDAMEGNOACACEPACGQRS $.
+  $}
+
+  ${
+    recltneg1d.a $e |- ( ph -> A e. RR ) $.
+    recltneg1d.m $e |- ( ph -> A < 0 ) $.
+    recltneg1d.g $e |- ( ph -> -u 1 < A ) $.
+    $( The reciprocal of a number strictly between ` -u 1 ` and zero is less
+       than ` -u 1 ` .  Ported from theorem "one__div__lt__neg__one" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    recltneg1d $p |- ( ph -> ( 1 / A ) < -u 1 ) $=
+      ( c1 cdiv co cneg clt wbr cr wcel neg1rr a1i neg1lt0 ltrecnegd mpbid 1cnd
+      cc0 wne ax-1ne0 divneg2d wceq 1div1e1 negeqi eqtr3d breqtrd ) AFBGHZFFIZG
+      HZUJJAUJBJKUIUKJKEAUJBUJLMANOCUJTJKAPODQRAFFGHZIZUKUJAFFASZUNFTUAAUBOUCUM
+      UJUDAULFUEUFOUGUH $.
+  $}
+
   $( Division of a positive integer by a positive number is less than or equal
      to the integer iff the number is greater than or equal to 1.  (Contributed
      by AV, 19-Jun-2021.) $)

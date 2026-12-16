@@ -274843,6 +274843,134 @@ $)
   $}
 
   ${
+    unitnegb.b $e |- B = ( Base ` R ) $.
+    unitnegb.u $e |- U = ( Unit ` R ) $.
+    unitnegb.n $e |- N = ( invg ` R ) $.
+    unitnegb.r $e |- ( ph -> R e. Ring ) $.
+    unitnegb.x $e |- ( ph -> X e. B ) $.
+    $( The negative of an element of a ring is a unit iff the element is a
+       unit.  Compare ~ unitnegcl .  Ported from theorem "IsUnit.neg__iff" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Units).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitnegb $p |- ( ph -> ( ( N ` X ) e. U <-> X e. U ) ) $=
+      ( cfv wcel crg unitnegcl sylan ex cgrp wceq ringgrpd eleq1d sylibd impbid
+      grpinvinv syl2anc ) AFELZDMZFDMZAUGUFELZDMZUHAUGUJACNMZUGUJJCDEUFHIOPQAUI
+      FDACRMFBMUIFSACJTKBCEFGIUDUEUAUBAUHUGAUKUHUGJCDEFHIOPQUC $.
+  $}
+
+  ${
+    unitneg1.u $e |- U = ( Unit ` R ) $.
+    unitneg1.o $e |- .1. = ( 1r ` R ) $.
+    unitneg1.n $e |- N = ( invg ` R ) $.
+    unitneg1.r $e |- ( ph -> R e. Ring ) $.
+    $( The negative of the ring unity is a unit.  Ported from theorem
+       "isUnit__neg__one" in Lean's Mathlib (Mathlib.Algebra.Ring.Units).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    unitneg1 $p |- ( ph -> ( N ` .1. ) e. U ) $=
+      ( crg wcel cfv 1unit syl unitnegcl syl2anc ) ABJKZDCKZDELCKIAQRIBCDFGMNBC
+      EDFHOP $.
+  $}
+
+  ${
+    unitsubb.b $e |- B = ( Base ` R ) $.
+    unitsubb.u $e |- U = ( Unit ` R ) $.
+    unitsubb.m $e |- .- = ( -g ` R ) $.
+    unitsubb.r $e |- ( ph -> R e. Ring ) $.
+    unitsubb.x $e |- ( ph -> X e. B ) $.
+    unitsubb.y $e |- ( ph -> Y e. B ) $.
+    $( A difference of two elements of a ring is a unit iff the reversed
+       difference is a unit.  Compare ~ unitnegb .  Ported from theorem
+       "IsUnit.sub__iff" in Lean's Mathlib (Mathlib.Algebra.Ring.Units).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    unitsubb $p |- ( ph -> ( ( X .- Y ) e. U <-> ( Y .- X ) e. U ) ) $=
+      ( co cminusg cfv wcel cgrp wceq ringgrpd eqid grpinvsub syl3anc grpsubcld
+      eleq1d unitnegb bitr3d ) AGFENZCOPZPZDQFGENZDQUHDQAUJUKDACRQGBQFBQUJUKSAC
+      KTZMLBCEUIGFHJUIUAZUBUCUEABCDUIUHHIUMKABCEGFHJULMLUDUFUG $.
+  $}
+
+  ${
+    unitmuleqr.b $e |- B = ( Base ` R ) $.
+    unitmuleqr.t $e |- .x. = ( .r ` R ) $.
+    unitmuleqr.o $e |- .1. = ( 1r ` R ) $.
+    unitmuleqr.u $e |- U = ( Unit ` R ) $.
+    unitmuleqr.r $e |- ( ph -> R e. Ring ) $.
+    unitmuleqr.x $e |- ( ph -> X e. B ) $.
+    unitmuleqr.yu $e |- ( ph -> Y e. U ) $.
+    $( A product with a unit of a ring on the right equals that unit iff the
+       left factor is the ring unity.  Compare ~ domnmuleqr1 .  Ported from
+       theorem "IsUnit.mul__eq__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitmuleqr $p |- ( ph -> ( ( X .x. Y ) = Y <-> X = .1. ) ) $=
+      ( co wceq wcel unitcl syl ringlidmd eqeq2d ringidcld unitrcan bitr3d ) AG
+      HDPZFHDPZQUFHQGFQAUGHUFABCDFHIJKMAHERHBROBCEHILSTUAUBABCDEHGFIJLMONABCFIK
+      MUCUDUE $.
+  $}
+
+  ${
+    unitmuleql.b $e |- B = ( Base ` R ) $.
+    unitmuleql.t $e |- .x. = ( .r ` R ) $.
+    unitmuleql.o $e |- .1. = ( 1r ` R ) $.
+    unitmuleql.u $e |- U = ( Unit ` R ) $.
+    unitmuleql.r $e |- ( ph -> R e. Ring ) $.
+    unitmuleql.xu $e |- ( ph -> X e. U ) $.
+    unitmuleql.y $e |- ( ph -> Y e. B ) $.
+    $( A product with a unit of a ring on the left equals that unit iff the
+       right factor is the ring unity.  Compare ~ domnmuleql1 .  Ported from
+       theorem "IsUnit.mul__eq__left" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitmuleql $p |- ( ph -> ( ( X .x. Y ) = X <-> Y = .1. ) ) $=
+      ( co wceq wcel unitcl syl ringridmd eqeq2d ringidcld unitlcan bitr3d ) AG
+      HDPZGFDPZQUFGQHFQAUGGUFABCDFGIJKMAGERGBRNBCEGILSTUAUBABCDEGHFIJLMNOABCFIK
+      MUCUDUE $.
+  $}
+
+  ${
+    unitaddmul.b $e |- B = ( Base ` R ) $.
+    unitaddmul.p $e |- .+ = ( +g ` R ) $.
+    unitaddmul.t $e |- .x. = ( .r ` R ) $.
+    unitaddmul.o $e |- .1. = ( 1r ` R ) $.
+    unitaddmul.u $e |- U = ( Unit ` R ) $.
+    unitaddmul.i $e |- I = ( invr ` R ) $.
+    unitaddmul.r $e |- ( ph -> R e. Ring ) $.
+    unitaddmul.xu $e |- ( ph -> X e. U ) $.
+    unitaddmul.y $e |- ( ph -> Y e. B ) $.
+    $( Factor a unit of a ring out of a sum on the left.  Compare ~
+       unitasscan1 .  Ported from theorem "Units.add__eq__mul__one__add__div"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Units).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitaddmul $p |- ( ph -> ( X .+ Y ) = ( X .x. ( .1. .+ ( ( I ` X ) .x.
+        Y ) ) ) ) $=
+      ( co cfv unitcl syl ringidcld ringinvcl syl2anc ringcld ringdid ringridmd
+      wcel crg unitasscan1 oveq12d eqtrd eqcomd ) AIGIHUAZJETZCTETZIJCTZAURIGET
+      ZIUQETZCTUSABCDEIGUQKLMQAIFUJZIBUJRBDFIKOUBUCZABDGKNQUDABDEUPJKMQADUKUJVB
+      UPBUJQRBDFHIOPKUEUFSUGUHAUTIVAJCABDEGIKMNQVCUIABDEFHIJKMOPQRSULUMUNUO $.
+  $}
+
+  ${
     $d x y B $.  $d x y z K $.  $d x y z L $.  $d x y z ph $.
     rngidpropd.1 $e |- ( ph -> B = ( Base ` K ) ) $.
     rngidpropd.2 $e |- ( ph -> B = ( Base ` L ) ) $.

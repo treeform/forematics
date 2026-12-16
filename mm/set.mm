@@ -280207,6 +280207,355 @@ $)
       YPUUGYAUVHSABXKYSOUUOUVKXCNXDTXEXFXGXHYFXKYBXQXOCDUULXORYBRXQRXIWK $.
   $}
 
+  ${
+    orngmulle0.b $e |- B = ( Base ` R ) $.
+    orngmulle0.t $e |- .x. = ( .r ` R ) $.
+    orngmulle0.z $e |- .0. = ( 0g ` R ) $.
+    orngmulle0.l $e |- .<_ = ( le ` R ) $.
+    orngmulle0.r $e |- ( ph -> R e. oRing ) $.
+    orngmulle0.x $e |- ( ph -> X e. B ) $.
+    orngmulle0.y $e |- ( ph -> Y e. B ) $.
+    orngmulle0.h $e |- ( ph -> .0. .<_ X ) $.
+    orngmulle0.k $e |- ( ph -> Y .<_ .0. ) $.
+    $( In an ordered ring, the product of a nonnegative and a nonpositive
+       element is nonpositive.  Ported from theorem
+       "mul__nonpos__of__nonneg__of__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngmulle0 $p |- ( ph -> ( X .x. Y ) .<_ .0. ) $=
+      ( co wcel syl cgrp corng orngring ringgrp grpidcl ornglmulle wceq syl2anc
+      crg ringrz breqtrd ) AFGDRFHDRZHEABCDEGHHFIJKMOACUASZHBSACUISZUMACUBSUNMC
+      UCTZCUDTBCHIKUETNLQPUFAUNFBSULHUGUONBCDFHIJKUJUHUK $.
+  $}
+
+  ${
+    orngmulle0r.b $e |- B = ( Base ` R ) $.
+    orngmulle0r.t $e |- .x. = ( .r ` R ) $.
+    orngmulle0r.z $e |- .0. = ( 0g ` R ) $.
+    orngmulle0r.l $e |- .<_ = ( le ` R ) $.
+    orngmulle0r.r $e |- ( ph -> R e. oRing ) $.
+    orngmulle0r.x $e |- ( ph -> X e. B ) $.
+    orngmulle0r.y $e |- ( ph -> Y e. B ) $.
+    orngmulle0r.h $e |- ( ph -> X .<_ .0. ) $.
+    orngmulle0r.k $e |- ( ph -> .0. .<_ Y ) $.
+    $( In an ordered ring, the product of a nonpositive and a nonnegative
+       element is nonpositive.  Ported from theorem
+       "mul__nonpos__of__nonpos__of__nonneg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngmulle0r $p |- ( ph -> ( X .x. Y ) .<_ .0. ) $=
+      ( co wcel syl cgrp corng orngring ringgrp grpidcl orngrmulle wceq syl2anc
+      crg ringlz breqtrd ) AFGDRHGDRZHEABCDEFHHGIJKMNACUASZHBSACUISZUMACUBSUNMC
+      UCTZCUDTBCHIKUETOLPQUFAUNGBSULHUGUOOBCDGHIJKUJUHUK $.
+  $}
+
+  ${
+    orngmulge0n.b $e |- B = ( Base ` R ) $.
+    orngmulge0n.t $e |- .x. = ( .r ` R ) $.
+    orngmulge0n.z $e |- .0. = ( 0g ` R ) $.
+    orngmulge0n.l $e |- .<_ = ( le ` R ) $.
+    orngmulge0n.r $e |- ( ph -> R e. oRing ) $.
+    orngmulge0n.x $e |- ( ph -> X e. B ) $.
+    orngmulge0n.y $e |- ( ph -> Y e. B ) $.
+    orngmulge0n.h $e |- ( ph -> X .<_ .0. ) $.
+    orngmulge0n.k $e |- ( ph -> Y .<_ .0. ) $.
+    $( In an ordered ring, the product of two nonpositive elements is
+       nonnegative.  Compare ~ orngmul .  Ported from theorem
+       "mul__nonneg__of__nonpos__of__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngmulge0n $p |- ( ph -> .0. .<_ ( X .x. Y ) ) $=
+      ( wcel wbr syl2anc cminusg cfv co corng crg orngring syl ringgrp grpinvcl
+      cgrp eqid cogrp wb orngogrp ogrpinvge0 mpbird orngmul syl122anc ringm2neg
+      breqtrd ) AHFCUAUBZUBZGVAUBZDUCZFGDUCEACUDRZVBBRZHVBESZVCBRZHVCESZHVDESMA
+      CUJRZFBRZVFACUERZVJAVEVLMCUFUGZCUHUGZNBCVAFIVAUKZUITAVGFHESZPACULRZVKVGVP
+      UMAVEVQMCUNUGZNBCVAEFHILVOKUOTUPAVJGBRZVHVNOBCVAGIVOUITAVIGHESZQAVQVSVIVT
+      UMVROBCVAEGHILVOKUOTUPBCDEVBVCHILKJUQURABCDVAFGIJVOVMNOUSUT $.
+  $}
+
+  ${
+    ornglmullen.b $e |- B = ( Base ` R ) $.
+    ornglmullen.t $e |- .x. = ( .r ` R ) $.
+    ornglmullen.z $e |- .0. = ( 0g ` R ) $.
+    ornglmullen.l $e |- .<_ = ( le ` R ) $.
+    ornglmullen.r $e |- ( ph -> R e. oRing ) $.
+    ornglmullen.x $e |- ( ph -> X e. B ) $.
+    ornglmullen.y $e |- ( ph -> Y e. B ) $.
+    ornglmullen.w $e |- ( ph -> Z e. B ) $.
+    ornglmullen.h $e |- ( ph -> X .<_ Y ) $.
+    ornglmullen.k $e |- ( ph -> Z .<_ .0. ) $.
+    $( In an ordered ring, multiplication on the left by a nonpositive
+       element reverses comparison.  Compare ~ ornglmulle .  Ported from
+       theorem "mul__le__mul__of__nonpos__left" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ornglmullen $p |- ( ph -> ( Z .x. Y ) .<_ ( Z .x. X ) ) $=
+      ( wcel co csg cfv wbr cminusg cgrp crg orngring syl ringgrp eqid grpinvcl
+      corng syl2anc cogrp orngogrp ogrpinvge0 mpbird syl3anc ogrpsubge0 orngmul
+      wb grpsubcl syl122anc ringsubdi ringmneg1 oveq12d cabl ringabl ablsub2inv
+      ringcl 3eqtrd breqtrd mpbid ) AHIFDUAZIGDUAZCUBUCZUAZEUDZVPVOEUDZAHICUEUC
+      ZUCZGFVQUAZDUAZVREACUMTZWBBTZHWBEUDZWCBTZHWCEUDZHWDEUDNACUFTZIBTZWFACUGTZ
+      WJAWEWLNCUHUIZCUJUIZQBCWAIJWAUKZULUNZAWGIHEUDZSACUOTZWKWGWQVBAWEWRNCUPUIZ
+      QBCWAEIHJMWOLUQUNURAWJGBTZFBTZWHWNPOBCVQGFJVQUKZVCUSAWIFGEUDZRAWRWTXAWIXC
+      VBWSPOBCEVQGFHJMLXBUTUSURBCDEWBWCHJMLKVAVDAWDWBGDUAZWBFDUAZVQUAVPWAUCZVOW
+      AUCZVQUAVRABCDVQWBGFJKXBWMWPPOVEAXDXFXEXGVQABCDWAIGJKWOWMQPVFABCDWAIFJKWO
+      WMQOVFVGABCVQWAVPVOJXBWOAWLCVHTWMCVIUIAWLWKWTVPBTZWMQPBCDIGJKVKUSZAWLWKXA
+      VOBTZWMQOBCDIFJKVKUSZVJVLVMAWRXJXHVSVTVBWSXKXIBCEVQVOVPHJMLXBUTUSVN $.
+  $}
+
+  ${
+    orngrmullen.b $e |- B = ( Base ` R ) $.
+    orngrmullen.t $e |- .x. = ( .r ` R ) $.
+    orngrmullen.z $e |- .0. = ( 0g ` R ) $.
+    orngrmullen.l $e |- .<_ = ( le ` R ) $.
+    orngrmullen.r $e |- ( ph -> R e. oRing ) $.
+    orngrmullen.x $e |- ( ph -> X e. B ) $.
+    orngrmullen.y $e |- ( ph -> Y e. B ) $.
+    orngrmullen.w $e |- ( ph -> Z e. B ) $.
+    orngrmullen.h $e |- ( ph -> X .<_ Y ) $.
+    orngrmullen.k $e |- ( ph -> Z .<_ .0. ) $.
+    $( In an ordered ring, multiplication on the right by a nonpositive
+       element reverses comparison.  Compare ~ orngrmulle .  Ported from
+       theorem "mul__le__mul__of__nonpos__right" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngrmullen $p |- ( ph -> ( Y .x. Z ) .<_ ( X .x. Z ) ) $=
+      ( wcel co csg cfv wbr cminusg cgrp crg orngring syl ringgrp eqid grpsubcl
+      corng syl3anc cogrp orngogrp ogrpsubge0 mpbird syl2anc ogrpinvge0 orngmul
+      wb grpinvcl syl122anc ringsubdir ringmneg2 oveq12d cabl ringcl ablsub2inv
+      ringabl 3eqtrd breqtrd mpbid ) AHFIDUAZGIDUAZCUBUCZUAZEUDZVPVOEUDZAHGFVQU
+      AZICUEUCZUCZDUAZVREACUMTZWABTZHWAEUDZWCBTZHWCEUDZHWDEUDNACUFTZGBTZFBTZWFA
+      CUGTZWJAWEWMNCUHUIZCUJUIZPOBCVQGFJVQUKZULUNAWGFGEUDZRACUOTZWKWLWGWQVBAWEW
+      RNCUPUIZPOBCEVQGFHJMLWPUQUNURAWJIBTZWHWOQBCWBIJWBUKZVCUSZAWIIHEUDZSAWRWTW
+      IXCVBWSQBCWBEIHJMXALUTUSURBCDEWAWCHJMLKVAVDAWDGWCDUAZFWCDUAZVQUAVPWBUCZVO
+      WBUCZVQUAVRABCDVQGFWCJKWPWNPOXBVEAXDXFXEXGVQABCDWBGIJKXAWNPQVFABCDWBFIJKX
+      AWNOQVFVGABCVQWBVPVOJWPXAAWMCVHTWNCVKUIAWMWKWTVPBTZWNPQBCDGIJKVIUNZAWMWLW
+      TVOBTZWNOQBCDFIJKVIUNZVJVLVMAWRXJXHVSVTVBWSXKXIBCEVQVOVPHJMLWPUQUNVN $.
+  $}
+
+  ${
+    orng0lt1.z $e |- .0. = ( 0g ` F ) $.
+    orng0lt1.o $e |- .1. = ( 1r ` F ) $.
+    orng0lt1.s $e |- .< = ( lt ` F ) $.
+    $( In a nonzero ordered ring, the ring unity is strictly positive.
+       Generalization of ~ ofldlt1 .  Ported from theorem "zero__lt__one" in
+       Lean's Mathlib (Mathlib.Algebra.Order.ZeroLEOne).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orng0lt1 $p |- ( ( F e. oRing /\ F e. NzRing ) -> .0. .< .1. ) $=
+      ( corng wcel cnzr wa wbr cple cfv wne simpl syl cvv fvexi a1i simpr nzrnz
+      eqid orng0le1 necomd wb c0g cur pltval syl3anc mpbir2and ) CHIZCJIZKZDBAL
+      ZDBCMNZLZDBOZUNULUQULUMPZBCUPDEFUPUCZUDQUNBDUNUMBDOULUMUACBDFEUBQUEUNULDR
+      IZBRIZUOUQURKUFUSVAUNDCUGESTVBUNBCUHFSTHRRACUPDBUTGUIUJUK $.
+  $}
+
+  ${
+    orngneg1lt0.z $e |- .0. = ( 0g ` F ) $.
+    orngneg1lt0.o $e |- .1. = ( 1r ` F ) $.
+    orngneg1lt0.s $e |- .< = ( lt ` F ) $.
+    orngneg1lt0.i $e |- I = ( invg ` F ) $.
+    $( In a nonzero ordered ring, minus the ring unity is strictly negative.
+       Ported from theorem "neg__one__lt__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngneg1lt0 $p |- ( ( F e. oRing /\ F e. NzRing ) -> ( I ` .1. ) .< .0.
+        ) $=
+      ( corng wcel cnzr wa wbr cfv orng0lt1 cogrp cbs wb syl simpl orngogrp crg
+      simpr nzrring eqid ringidcl ogrpinv0lt syl2anc mpbid ) CJKZCLKZMZEBANZBDO
+      EANZABCEFGHPUMCQKZBCROZKZUNUOSUMUKUPUKULUACUBTUMCUCKZURUMULUSUKULUDCUETUQ
+      CBUQUFZGUGTUQACDBEUTHIFUHUIUJ $.
+  $}
+
+  ${
+    orngsqrle.b $e |- B = ( Base ` R ) $.
+    orngsqrle.t $e |- .x. = ( .r ` R ) $.
+    orngsqrle.z $e |- .0. = ( 0g ` R ) $.
+    orngsqrle.l $e |- .<_ = ( le ` R ) $.
+    orngsqrle.r $e |- ( ph -> R e. oRing ) $.
+    orngsqrle.x $e |- ( ph -> X e. B ) $.
+    orngsqrle.y $e |- ( ph -> Y e. B ) $.
+    orngsqrle.h $e |- ( ph -> .0. .<_ X ) $.
+    orngsqrle.k $e |- ( ph -> X .<_ Y ) $.
+    $( In an ordered ring, squaring is monotone on nonnegative elements.
+       Compare ~ orngsqr .  Ported from theorem "mul__self__le__mul__self" in
+       Lean's Mathlib (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    orngsqrle $p |- ( ph -> ( X .x. X ) .<_ ( Y .x. Y ) ) $=
+      ( wbr wcel syl co ornglmulle wa wi ctos comnd cogrp corng orngogrp isogrp
+      cpo cgrp simprbi omndtos tospos crg orngring ringgrp grpidcl postr mp2and
+      syl13anc orngrmulle ringcl syl3anc ) AFFDUAZFGDUAZERZVGGGDUAZERZVFVIERZAB
+      CDEFGHFIJKMNONLQPUBABCDEFGHGIJKMNOOLQAHFERZFGERZHGERZPQACUKSZHBSZFBSZGBSZ
+      VLVMUCVNUDACUESZVOACUFSZVSACUGSZVTACUHSZWAMCUITWACULSZVTCUJUMTCUNTCUOTZAW
+      CVPACUPSZWCAWBWEMCUQTZCURTBCHIKUSTNOBCEHFGILUTVBVAVCAVOVFBSZVGBSZVIBSZVHV
+      JUCVKUDWDAWEVQVQWGWFNNBCDFFIJVDVEAWEVQVRWHWFNOBCDFGIJVDVEAWEVRVRWIWFOOBCD
+      GGIJVDVEBCEVFVGVIILUTVBVA $.
+  $}
+
+  ${
+    orngmulge1l.b $e |- B = ( Base ` R ) $.
+    orngmulge1l.t $e |- .x. = ( .r ` R ) $.
+    orngmulge1l.z $e |- .0. = ( 0g ` R ) $.
+    orngmulge1l.l $e |- .<_ = ( le ` R ) $.
+    orngmulge1l.o $e |- .1. = ( 1r ` R ) $.
+    orngmulge1l.r $e |- ( ph -> R e. oRing ) $.
+    orngmulge1l.x $e |- ( ph -> X e. B ) $.
+    orngmulge1l.y $e |- ( ph -> Y e. B ) $.
+    orngmulge1l.h $e |- ( ph -> .0. .<_ X ) $.
+    orngmulge1l.k $e |- ( ph -> .1. .<_ Y ) $.
+    $( In an ordered ring, a nonnegative element is below its product with
+       an element above the unity on the left.  Ported from theorem
+       "le__mul__of__one__le__left" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngmulge1l $p |- ( ph -> X .<_ ( Y .x. X ) ) $=
+      ( wcel co crg wceq orngring ringlidm syl2anc ringidcl orngrmulle eqbrtrrd
+      corng syl ) AEGDUAZGHGDUAFACUBTZGBTULGUCACUJTUMOCUDUKZPBCDEGJKNUEUFABCDFE
+      HIGJKLOAUMEBTUNBCEJNUGUKQPMSRUHUI $.
+  $}
+
+  ${
+    orngmulge1r.b $e |- B = ( Base ` R ) $.
+    orngmulge1r.t $e |- .x. = ( .r ` R ) $.
+    orngmulge1r.z $e |- .0. = ( 0g ` R ) $.
+    orngmulge1r.l $e |- .<_ = ( le ` R ) $.
+    orngmulge1r.o $e |- .1. = ( 1r ` R ) $.
+    orngmulge1r.r $e |- ( ph -> R e. oRing ) $.
+    orngmulge1r.x $e |- ( ph -> X e. B ) $.
+    orngmulge1r.y $e |- ( ph -> Y e. B ) $.
+    orngmulge1r.h $e |- ( ph -> .0. .<_ X ) $.
+    orngmulge1r.k $e |- ( ph -> .1. .<_ Y ) $.
+    $( In an ordered ring, a nonnegative element is below its product with
+       an element above the unity on the right.  Ported from theorem
+       "le__mul__of__one__le__right" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngmulge1r $p |- ( ph -> X .<_ ( X .x. Y ) ) $=
+      ( wcel co crg wceq orngring ringridm syl2anc ringidcl ornglmulle eqbrtrrd
+      corng syl ) AGEDUAZGGHDUAFACUBTZGBTULGUCACUJTUMOCUDUKZPBCDEGJKNUEUFABCDFE
+      HIGJKLOAUMEBTUNBCEJNUGUKQPMSRUHUI $.
+  $}
+
+  ${
+    orngmulle1l.b $e |- B = ( Base ` R ) $.
+    orngmulle1l.t $e |- .x. = ( .r ` R ) $.
+    orngmulle1l.z $e |- .0. = ( 0g ` R ) $.
+    orngmulle1l.l $e |- .<_ = ( le ` R ) $.
+    orngmulle1l.o $e |- .1. = ( 1r ` R ) $.
+    orngmulle1l.r $e |- ( ph -> R e. oRing ) $.
+    orngmulle1l.x $e |- ( ph -> X e. B ) $.
+    orngmulle1l.y $e |- ( ph -> Y e. B ) $.
+    orngmulle1l.h $e |- ( ph -> .0. .<_ X ) $.
+    orngmulle1l.k $e |- ( ph -> Y .<_ .1. ) $.
+    $( In an ordered ring, the product of an element below the unity with a
+       nonnegative element on the right is below that element.  Ported from
+       theorem "mul__le__of__le__one__left" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngmulle1l $p |- ( ph -> ( Y .x. X ) .<_ X ) $=
+      ( wcel co crg corng orngring syl ringidcl orngrmulle wceq syl2anc breqtrd
+      ringlidm ) AHGDUAEGDUAZGFABCDFHEIGJKLOQACUBTZEBTACUCTUMOCUDUEZBCEJNUFUEPM
+      SRUGAUMGBTULGUHUNPBCDEGJKNUKUIUJ $.
+  $}
+
+  ${
+    orngmulle1r.b $e |- B = ( Base ` R ) $.
+    orngmulle1r.t $e |- .x. = ( .r ` R ) $.
+    orngmulle1r.z $e |- .0. = ( 0g ` R ) $.
+    orngmulle1r.l $e |- .<_ = ( le ` R ) $.
+    orngmulle1r.o $e |- .1. = ( 1r ` R ) $.
+    orngmulle1r.r $e |- ( ph -> R e. oRing ) $.
+    orngmulle1r.x $e |- ( ph -> X e. B ) $.
+    orngmulle1r.y $e |- ( ph -> Y e. B ) $.
+    orngmulle1r.h $e |- ( ph -> .0. .<_ X ) $.
+    orngmulle1r.k $e |- ( ph -> Y .<_ .1. ) $.
+    $( In an ordered ring, the product of a nonnegative element with an
+       element below the unity on the right is below the first element.  Ported
+       from theorem "mul__le__of__le__one__right" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngmulle1r $p |- ( ph -> ( X .x. Y ) .<_ X ) $=
+      ( wcel co crg corng orngring syl ringidcl ornglmulle wceq syl2anc breqtrd
+      ringridm ) AGHDUAGEDUAZGFABCDFHEIGJKLOQACUBTZEBTACUCTUMOCUDUEZBCEJNUFUEPM
+      SRUGAUMGBTULGUHUNPBCDEGJKNUKUIUJ $.
+  $}
+
+  ${
+    orng1lemul.b $e |- B = ( Base ` R ) $.
+    orng1lemul.t $e |- .x. = ( .r ` R ) $.
+    orng1lemul.z $e |- .0. = ( 0g ` R ) $.
+    orng1lemul.l $e |- .<_ = ( le ` R ) $.
+    orng1lemul.o $e |- .1. = ( 1r ` R ) $.
+    orng1lemul.r $e |- ( ph -> R e. oRing ) $.
+    orng1lemul.x $e |- ( ph -> X e. B ) $.
+    orng1lemul.y $e |- ( ph -> Y e. B ) $.
+    orng1lemul.h $e |- ( ph -> .1. .<_ X ) $.
+    orng1lemul.k $e |- ( ph -> .1. .<_ Y ) $.
+    $( In an ordered ring, the product of two elements above the unity is
+       above the unity.  Ported from theorem
+       "one__le__mul__of__one__le__of__one__le" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orng1lemul $p |- ( ph -> .1. .<_ ( X .x. Y ) ) $=
+      ( wcel wbr co corng orng0le1 syl cpo wa wi ctos comnd cogrp orngogrp cgrp
+      isogrp simprbi omndtos tospos crg orngring ringgrp grpidcl ringidcl postr
+      syl13anc mp2and orngmulge1r ringcl syl3anc ) AEGFUAZGGHDUBZFUAZEVJFUAZRAB
+      CDEFGHIJKLMNOPQAIEFUAZVIIGFUAZACUCTZVMOECFILNMUDUERACUFTZIBTZEBTZGBTZVMVI
+      UGVNUHACUITZVPACUJTZVTACUKTZWAAVOWBOCULUEWBCUMTZWACUNUOUECUPUECUQUEZAWCVQ
+      ACURTZWCAVOWEOCUSUEZCUTUEBCIJLVAUEAWEVRWFBCEJNVBUEZPBCFIEGJMVCVDVESVFAVPV
+      RVSVJBTZVIVKUGVLUHWDWGPAWEVSHBTWHWFPQBCDGHJKVGVHBCFEGVJJMVCVDVE $.
+  $}
+
   $( Every subfield of an ordered field is also an ordered field.  (Contributed
      by Thierry Arnoux, 21-Jan-2018.) $)
   subofld $p |- ( ( F e. oField /\ ( F |`s A ) e. Field )

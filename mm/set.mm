@@ -232235,6 +232235,255 @@ $)
       MWLVNWMSWCWPBVPCVRVPVDZWAWOWBVQWQVTWNADVRVPVSGTVEVRVPHGTVFVIRVJVK $.
   $}
 
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    $d z .\/ $.
+    latleexj.b $e |- B = ( Base ` K ) $.
+    latleexj.l $e |- .<_ = ( le ` K ) $.
+    latleexj.j $e |- .\/ = ( join ` K ) $.
+    $( An element of a lattice is less than or equal to another iff the
+       other is its join with some element.  Ported from theorem
+       "le__iff__exists__sup" in Lean's Mathlib (Mathlib.Order.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latleexj $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( X .<_ Y <-> E. z
+        e. B Y = ( X .\/ z ) ) ) $=
+      ( clat wcel w3a wbr cv co wceq wrex wa simpl3 biimpa eqcomd eqeq2d rspcev
+      latleeqj1 oveq2 syl2anc ex wi simpl1 simpr latlej1 syl3anc breq2 biimprcd
+      simpl2 syl rexlimdva impbid ) DKLZFBLZGBLZMZFGENZGFAOZCPZQZABRZVCVDVHVCVD
+      SZVBGFGCPZQZVHUTVAVBVDTVIVJGVCVDVJGQBCDEFGHIJUEUAUBVGVKAGBVEGQVFVJGVEGFCU
+      FUCUDUGUHVCVGVDABVCVEBLZSZFVFENZVGVDUIVMUTVAVLVNUTVAVBVLUJUTVAVBVLUPVCVLU
+      KBCDEFVEHIJULUMVGVDVNGVFFEUNUOUQURUS $.
+  $}
+
+  ${
+    latjeqjmonold.b $e |- B = ( Base ` K ) $.
+    latjeqjmonold.l $e |- .<_ = ( le ` K ) $.
+    latjeqjmonold.j $e |- .\/ = ( join ` K ) $.
+    latjeqjmonold.1 $e |- ( ph -> K e. Lat ) $.
+    latjeqjmonold.2 $e |- ( ph -> X e. B ) $.
+    latjeqjmonold.3 $e |- ( ph -> Y e. B ) $.
+    latjeqjmonold.4 $e |- ( ph -> Z e. B ) $.
+    latjeqjmonold.5 $e |- ( ph -> W e. B ) $.
+    latjeqjmonold.6 $e |- ( ph -> ( X .\/ Y ) = ( X .\/ Z ) ) $.
+    latjeqjmonold.7 $e |- ( ph -> X .<_ W ) $.
+    $( An equality of two joins with the same left operand still holds when
+       that operand is replaced by a greater element (deduction form).  Ported
+       from theorem "sup__eq__sup__mono__left" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latjeqjmonold $p |- ( ph -> ( W .\/ Y ) = ( W .\/ Z ) ) $=
+      ( co oveq2d clat wcel wceq latjass syl13anc 3eqtr4d wbr latleeqj2 syl3anc
+      wb mpbid oveq1d 3eqtr3d ) AFGCTZHCTZUOICTZFHCTFICTAFGHCTZCTZFGICTZCTZUPUQ
+      AURUTFCRUAADUBUCZFBUCZGBUCZHBUCUPUSUDMQNOBCDFGHJLUEUFAVBVCVDIBUCUQVAUDMQN
+      PBCDFGIJLUEUFUGAUOFHCAGFEUHZUOFUDZSAVBVDVCVEVFUKMNQBCDEGFJKLUIUJULZUMAUOF
+      ICVGUMUN $.
+  $}
+
+  ${
+    latjeqjmonord.b $e |- B = ( Base ` K ) $.
+    latjeqjmonord.l $e |- .<_ = ( le ` K ) $.
+    latjeqjmonord.j $e |- .\/ = ( join ` K ) $.
+    latjeqjmonord.1 $e |- ( ph -> K e. Lat ) $.
+    latjeqjmonord.2 $e |- ( ph -> X e. B ) $.
+    latjeqjmonord.3 $e |- ( ph -> Y e. B ) $.
+    latjeqjmonord.4 $e |- ( ph -> Z e. B ) $.
+    latjeqjmonord.5 $e |- ( ph -> W e. B ) $.
+    latjeqjmonord.6 $e |- ( ph -> ( X .\/ Z ) = ( Y .\/ Z ) ) $.
+    latjeqjmonord.7 $e |- ( ph -> Z .<_ W ) $.
+    $( An equality of two joins with the same right operand still holds when
+       that operand is replaced by a greater element (deduction form).  Ported
+       from theorem "sup__eq__sup__mono__right" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latjeqjmonord $p |- ( ph -> ( X .\/ W ) = ( Y .\/ W ) ) $=
+      ( co oveq1d clat wcel wceq latjass syl13anc 3eqtr3d wbr latleeqj1 syl3anc
+      wb mpbid oveq2d ) AGIFCTZCTZHUNCTZGFCTHFCTAGICTZFCTZHICTZFCTZUOUPAUQUSFCR
+      UAADUBUCZGBUCIBUCZFBUCZURUOUDMNPQBCDGIFJLUEUFAVAHBUCVBVCUTUPUDMOPQBCDHIFJ
+      LUEUFUGAUNFGCAIFEUHZUNFUDZSAVAVBVCVDVEUKMPQBCDEIFJKLUIUJULZUMAUNFHCVFUMUG
+      $.
+  $}
+
+  ${
+    latmeqmmonold.b $e |- B = ( Base ` K ) $.
+    latmeqmmonold.l $e |- .<_ = ( le ` K ) $.
+    latmeqmmonold.m $e |- ./\ = ( meet ` K ) $.
+    latmeqmmonold.1 $e |- ( ph -> K e. Lat ) $.
+    latmeqmmonold.2 $e |- ( ph -> X e. B ) $.
+    latmeqmmonold.3 $e |- ( ph -> Y e. B ) $.
+    latmeqmmonold.4 $e |- ( ph -> Z e. B ) $.
+    latmeqmmonold.5 $e |- ( ph -> W e. B ) $.
+    latmeqmmonold.6 $e |- ( ph -> ( X ./\ Y ) = ( X ./\ Z ) ) $.
+    latmeqmmonold.7 $e |- ( ph -> W .<_ X ) $.
+    $( An equality of two meets with the same left operand still holds when
+       that operand is replaced by a lesser element (deduction form).  Ported
+       from theorem "inf__eq__inf__mono__left" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmeqmmonold $p |- ( ph -> ( W ./\ Y ) = ( W ./\ Z ) ) $=
+      ( co oveq2d clat wcel wceq latmass syl13anc 3eqtr4d wbr latleeqm1 syl3anc
+      wb mpbid oveq1d 3eqtr3d ) AFGETZHETZUOIETZFHETFIETAFGHETZETZFGIETZETZUPUQ
+      AURUTFERUAACUBUCZFBUCZGBUCZHBUCUPUSUDMQNOBCEFGHJLUEUFAVBVCVDIBUCUQVAUDMQN
+      PBCEFGIJLUEUFUGAUOFHEAFGDUHZUOFUDZSAVBVCVDVEVFUKMQNBCDEFGJKLUIUJULZUMAUOF
+      IEVGUMUN $.
+  $}
+
+  ${
+    latmeqmmonord.b $e |- B = ( Base ` K ) $.
+    latmeqmmonord.l $e |- .<_ = ( le ` K ) $.
+    latmeqmmonord.m $e |- ./\ = ( meet ` K ) $.
+    latmeqmmonord.1 $e |- ( ph -> K e. Lat ) $.
+    latmeqmmonord.2 $e |- ( ph -> X e. B ) $.
+    latmeqmmonord.3 $e |- ( ph -> Y e. B ) $.
+    latmeqmmonord.4 $e |- ( ph -> Z e. B ) $.
+    latmeqmmonord.5 $e |- ( ph -> W e. B ) $.
+    latmeqmmonord.6 $e |- ( ph -> ( X ./\ Z ) = ( Y ./\ Z ) ) $.
+    latmeqmmonord.7 $e |- ( ph -> W .<_ Z ) $.
+    $( An equality of two meets with the same right operand still holds when
+       that operand is replaced by a lesser element (deduction form).  Ported
+       from theorem "inf__eq__inf__mono__right" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmeqmmonord $p |- ( ph -> ( X ./\ W ) = ( Y ./\ W ) ) $=
+      ( co oveq1d clat wcel wceq latmass syl13anc 3eqtr3d wbr latleeqm2 syl3anc
+      wb mpbid oveq2d ) AGIFETZETZHUNETZGFETHFETAGIETZFETZHIETZFETZUOUPAUQUSFER
+      UAACUBUCZGBUCIBUCZFBUCZURUOUDMNPQBCEGIFJLUEUFAVAHBUCVBVCUTUPUDMOPQBCEHIFJ
+      LUEUFUGAUNFGEAFIDUHZUNFUDZSAVAVCVBVDVEUKMQPBCDEFIJKLUIUJULZUMAUNFHEVFUMUG
+      $.
+  $}
+
+  ${
+    latmltj.b $e |- B = ( Base ` K ) $.
+    latmltj.s $e |- .< = ( lt ` K ) $.
+    latmltj.j $e |- .\/ = ( join ` K ) $.
+    latmltj.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, the meet of two elements is strictly less than their
+       join iff the elements are different.  Ported from theorem "inf__lt__sup"
+       in Lean's Mathlib (Mathlib.Order.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmltj $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( ( X ./\ Y ) .< (
+        X .\/ Y ) <-> X =/= Y ) ) $=
+      ( clat wcel w3a co wbr wne cple cfv syl3anc wa wb simp1 simp2 latmcl eqid
+      simp3 latjcl pltval latmlej biantrurd bitr4d latmeqj necon3bid bitrd ) DL
+      MZFAMZGAMZNZFGEOZFGCOZBPZUTVAQZFGQUSVBUTVADRSZPZVCUAZVCUSUPUTAMZVAAMZVBVF
+      UBUPUQURUCZUSUPUQURVGVIUPUQURUDZUPUQURUGZADEFGHKUETUSUPUQURVHVIVJVKACDFGH
+      JUHTLAABDVDUTVAVDUFZIUITUSVEVCACDVDEFGHVLJKUJUKULUSUTVAFGACDEFGHJKUMUNUO
+      $.
+  $}
+
+  ${
+    latltlej1d.b $e |- B = ( Base ` K ) $.
+    latltlej1d.l $e |- .<_ = ( le ` K ) $.
+    latltlej1d.s $e |- .< = ( lt ` K ) $.
+    latltlej1d.j $e |- .\/ = ( join ` K ) $.
+    latltlej1d.1 $e |- ( ph -> K e. Lat ) $.
+    latltlej1d.2 $e |- ( ph -> X e. B ) $.
+    latltlej1d.3 $e |- ( ph -> Y e. B ) $.
+    latltlej1d.4 $e |- ( ph -> Z e. B ) $.
+    latltlej1d.5 $e |- ( ph -> Z .< X ) $.
+    $( An element strictly less than the first operand of a join is strictly
+       less than the join (deduction form).  Ported from theorem
+       "lt__sup__of__lt__left" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latltlej1d $p |- ( ph -> Z .< ( X .\/ Y ) ) $=
+      ( wbr wcel co clat latlej1 syl3anc cpo latpos syl latjcl pltletr syl13anc
+      wa wi mp2and ) AIGCSZGGHDUAZFSZIUOCSZRAEUBTZGBTZHBTZUPNOPBDEFGHJKMUCUDAEU
+      ETZIBTUSUOBTZUNUPUKUQULAURVANEUFUGQOAURUSUTVBNOPBDEGHJMUHUDBCEFIGUOJKLUIU
+      JUM $.
+  $}
+
+  ${
+    latltlej2d.b $e |- B = ( Base ` K ) $.
+    latltlej2d.l $e |- .<_ = ( le ` K ) $.
+    latltlej2d.s $e |- .< = ( lt ` K ) $.
+    latltlej2d.j $e |- .\/ = ( join ` K ) $.
+    latltlej2d.1 $e |- ( ph -> K e. Lat ) $.
+    latltlej2d.2 $e |- ( ph -> X e. B ) $.
+    latltlej2d.3 $e |- ( ph -> Y e. B ) $.
+    latltlej2d.4 $e |- ( ph -> Z e. B ) $.
+    latltlej2d.5 $e |- ( ph -> Z .< Y ) $.
+    $( An element strictly less than the second operand of a join is
+       strictly less than the join (deduction form).  Ported from theorem
+       "lt__sup__of__lt__right" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latltlej2d $p |- ( ph -> Z .< ( X .\/ Y ) ) $=
+      ( wbr wcel co clat latlej2 syl3anc cpo latpos syl latjcl pltletr syl13anc
+      wa wi mp2and ) AIHCSZHGHDUAZFSZIUOCSZRAEUBTZGBTZHBTZUPNOPBDEFGHJKMUCUDAEU
+      ETZIBTUTUOBTZUNUPUKUQULAURVANEUFUGQPAURUSUTVBNOPBDEGHJMUHUDBCEFIHUOJKLUIU
+      JUM $.
+  $}
+
+  ${
+    latmltle1d.b $e |- B = ( Base ` K ) $.
+    latmltle1d.l $e |- .<_ = ( le ` K ) $.
+    latmltle1d.s $e |- .< = ( lt ` K ) $.
+    latmltle1d.m $e |- ./\ = ( meet ` K ) $.
+    latmltle1d.1 $e |- ( ph -> K e. Lat ) $.
+    latmltle1d.2 $e |- ( ph -> X e. B ) $.
+    latmltle1d.3 $e |- ( ph -> Y e. B ) $.
+    latmltle1d.4 $e |- ( ph -> Z e. B ) $.
+    latmltle1d.5 $e |- ( ph -> X .< Z ) $.
+    $( A meet is strictly less than any element that its first operand is
+       strictly less than (deduction form).  Ported from theorem
+       "inf__lt__of__left__lt" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmltle1d $p |- ( ph -> ( X ./\ Y ) .< Z ) $=
+      ( wbr wcel co clat latmle1 syl3anc cpo latpos syl latmcl plelttr syl13anc
+      wa wi mp2and ) AGHFUAZGESZGICSZUNICSZADUBTZGBTZHBTZUONOPBDEFGHJKMUCUDRADU
+      ETZUNBTZUSIBTUOUPUKUQULAURVANDUFUGAURUSUTVBNOPBDFGHJMUHUDOQBCDEUNGIJKLUIU
+      JUM $.
+  $}
+
+  ${
+    latmltle2d.b $e |- B = ( Base ` K ) $.
+    latmltle2d.l $e |- .<_ = ( le ` K ) $.
+    latmltle2d.s $e |- .< = ( lt ` K ) $.
+    latmltle2d.m $e |- ./\ = ( meet ` K ) $.
+    latmltle2d.1 $e |- ( ph -> K e. Lat ) $.
+    latmltle2d.2 $e |- ( ph -> X e. B ) $.
+    latmltle2d.3 $e |- ( ph -> Y e. B ) $.
+    latmltle2d.4 $e |- ( ph -> Z e. B ) $.
+    latmltle2d.5 $e |- ( ph -> Y .< Z ) $.
+    $( A meet is strictly less than any element that its second operand is
+       strictly less than (deduction form).  Ported from theorem
+       "inf__lt__of__right__lt" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmltle2d $p |- ( ph -> ( X ./\ Y ) .< Z ) $=
+      ( wbr wcel co clat latmle2 syl3anc cpo latpos syl latmcl plelttr syl13anc
+      wa wi mp2and ) AGHFUAZHESZHICSZUNICSZADUBTZGBTZHBTZUONOPBDEFGHJKMUCUDRADU
+      ETZUNBTZUTIBTUOUPUKUQULAURVANDUFUGAURUSUTVBNOPBDFGHJMUHUDPQBCDEUNHIJKLUIU
+      JUM $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

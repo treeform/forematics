@@ -153153,6 +153153,288 @@ $)
   $}
 
   ${
+    $( The union of a closed interval and a left-closed right-open interval
+       starting at its upper endpoint is a left-closed right-open interval.
+       Compare ~ iccunioo and ~ icoun .  Ported from theorem
+       "Icc__union__Ico__eq__Ico" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.LinearOrder).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iccunico $p |- ( ( ( A e. RR* /\ B e. RR* /\ C e. RR* ) /\ ( A <_ B /\
+        B < C ) ) -> ( ( A [,] B ) u. ( B [,) C ) ) = ( A [,) C ) ) $=
+      ( cxr wcel w3a cle wbr clt wa cico csn cun cicc wceq simpl1 simpl2 simprl
+      co syl3anc snunico uneq1d unass simpl3 simprr lbico1 snssd ssequn1 uneq2d
+      wss sylib eqtrid 3jca xrltled jca icoun syl2anc eqtrd eqtr3d ) ADEZBDEZCD
+      EZFZABGHZBCIHZJZJZABKSZBLZMZBCKSZMZABNSZVKMACKSZVGVJVMVKVGUTVAVDVJVMOUTVA
+      VBVFPZUTVAVBVFQZVCVDVERZABUATUBVGVLVHVKMZVNVGVLVHVIVKMZMVRVHVIVKUCVGVSVKV
+      HVGVIVKUJVSVKOVGBVKVGVAVBVEBVKEVPUTVAVBVFUDZVCVDVEUEZBCUFTUGVIVKUHUKUIULV
+      GVCVDBCGHZJVRVNOVGUTVAVBVOVPVTUMVGVDWBVQVGBCVPVTWAUNUOABCUPUQURUS $.
+  $}
+
+  ${
+    $( The union of a left-open right-closed interval and a closed interval
+       starting at its upper endpoint is a left-open right-closed interval.
+       Compare ~ iocun .  Ported from theorem "Ioc__union__Icc__eq__Ioc" in
+       Lean's Mathlib (Mathlib.Order.Interval.Set.LinearOrder).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iocunicc $p |- ( ( ( A e. RR* /\ B e. RR* /\ C e. RR* ) /\ ( A < B /\ B
+        <_ C ) ) -> ( ( A (,] B ) u. ( B [,] C ) ) = ( A (,] C ) ) $=
+      ( cxr wcel w3a clt wbr cle wa cioc csn cun cicc unass wceq simpl2 syl3anc
+      co simpl3 simprr snunioc uneq2d eqtrid simpl1 simprl ubioc1 snssd ssequn2
+      wss sylib uneq1d 3jca xrltled jca iocun syl2anc eqtrd eqtr3d ) ADEZBDEZCD
+      EZFZABGHZBCIHZJZJZABKSZBLZMZBCKSZMZVHBCNSZMZACKSZVGVLVHVIVKMZMVNVHVIVKOVG
+      VPVMVHVGVAVBVEVPVMPUTVAVBVFQZUTVAVBVFTZVCVDVEUAZBCUBRUCUDVGVLVHVKMZVOVGVJ
+      VHVKVGVIVHUJVJVHPVGBVHVGUTVAVDBVHEUTVAVBVFUEZVQVCVDVEUFZABUGRUHVIVHUIUKUL
+      VGVCABIHZVEJVTVOPVGUTVAVBWAVQVRUMVGWCVEVGABWAVQWBUNVSUOABCUPUQURUS $.
+  $}
+
+  ${
+    $( The union of two closed intervals of extended reals sharing an
+       endpoint is a closed interval.  Compare ~ iccsplit for reals.  Ported
+       from theorem "Icc__union__Icc__eq__Icc" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.LinearOrder).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iccunicc $p |- ( ( ( A e. RR* /\ B e. RR* /\ C e. RR* ) /\ ( A <_ B /\
+        B <_ C ) ) -> ( ( A [,] B ) u. ( B [,] C ) ) = ( A [,] C ) ) $=
+      ( cxr wcel w3a cle wbr wa cicc co csn cun cioc unass simpl2 simpl3 simprr
+      wceq syl3anc snunioc uneq2d eqtrid wss simpl1 simprl ubicc2 snssd ssequn2
+      sylib uneq1d 3jca jca iccunioc syl2anc eqtrd eqtr3d ) ADEZBDEZCDEZFZABGHZ
+      BCGHZIZIZABJKZBLZMZBCNKZMZVFBCJKZMZACJKZVEVJVFVGVIMZMVLVFVGVIOVEVNVKVFVEU
+      SUTVCVNVKSURUSUTVDPZURUSUTVDQZVAVBVCRZBCUATUBUCVEVJVFVIMZVMVEVHVFVIVEVGVF
+      UDVHVFSVEBVFVEURUSVBBVFEURUSUTVDUEZVOVAVBVCUFZABUGTUHVGVFUIUJUKVEVAVDVRVM
+      SVEURUSUTVSVOVPULVEVBVCVTVQUMABCUNUOUPUQ $.
+  $}
+
+  ${
+    $( A nonempty left-closed right-open interval is a subset of another one
+       if and only if its endpoints lie inside the endpoints of the other.
+       Compare ~ icossico and ~ iccssicob .  Ported from theorem
+       "Ico__subset__Ico__iff" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.LinearOrder).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    icossicob $p |- ( ( ( A e. RR* /\ B e. RR* /\ A < B ) /\ ( C e. RR* /\
+        D e. RR* ) ) -> ( ( A [,) B ) C_ ( C [,) D ) <-> ( C <_ A /\ B <_ D ) )
+        ) $=
+      ( cxr wcel clt wbr w3a wa cico co cle simpr sseldd wb elico1 mpbid adantr
+      syl2anc wss simpll1 simpll2 simpll3 lbico1 syl3anc simplrl simplrr simp2d
+      wn simp3d xrltled 3jca mpbird xrltnr syl pm2.65da xrlenlt jca ex icossico
+      wi adantl impbid ) AEFZBEFZABGHZIZCEFZDEFZJZJZABKLZCDKLZUAZCAMHZBDMHZJZVL
+      VOVRVLVOJZVPVQVSVEVPADGHZVSAVNFZVEVPVTIZVSVMVNAVLVONZVSVEVFVGAVMFVEVFVGVK
+      VOUBZVEVFVGVKVOUCZVEVFVGVKVOUDABUEUFOVSVIVJWAWBPVHVIVJVOUGZVHVIVJVOUHZCDA
+      QTRZUIVSVQDBGHZUJZVSWIDDGHZVSWIJZVJCDMHZWKWLDVNFZVJWMWKIZWLVMVNDVSVOWIWCS
+      WLDVMFZVJADMHZWIIZWLVJWQWIVSVJWIWGSZWLADVSVEWIWDSZWSVSVTWIVSVEVPVTWHUKSUL
+      VSWINUMWLVEVFWPWRPWTVSVFWIWESABDQTUNOWLVIVJWNWOPVSVIWIWFSWSCDDQTRUKWLVJWK
+      UJWSDUOUPUQVSVFVJVQWJPWEWGBDURTUNUSUTVKVRVOVBVHVKVRVOCDABVAUTVCVD $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $d w x y z C $.
+    $d w x y z D $.
+    $( A nonempty left-open right-closed interval is a subset of another one
+       if and only if its endpoints lie inside the endpoints of the other.
+       Compare ~ icossicob .  Ported from theorem "Ioc__subset__Ioc__iff" in
+       Lean's Mathlib (Mathlib.Order.Interval.Set.LinearOrder).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iocssiocb $p |- ( ( ( A e. RR* /\ B e. RR* /\ A < B ) /\ ( C e. RR* /\
+        D e. RR* ) ) -> ( ( A (,] B ) C_ ( C (,] D ) <-> ( B <_ D /\ C <_ A ) )
+        ) $=
+      ( vx vy vz vw cxr wcel clt wbr w3a wa cioc cle wb elioc1 syl2anc adantr
+      co wss simpr simpll1 simpll2 simpll3 ubioc1 syl3anc simplrl simplrr mpbid
+      sseldd simp3d wn simp2d xrltled mpbird xrltnr syl pm2.65da xrlenlt jca ex
+      3jca wi ancom df-ioc cv xrlelttr xrletr ixxss12 biimtrid adantl impbid )
+      AIJZBIJZABKLZMZCIJZDIJZNZNZABOUAZCDOUAZUBZBDPLZCAPLZNZWBWEWHWBWENZWFWGWIV
+      PCBKLZWFWIBWDJZVPWJWFMZWIWCWDBWBWEUCZWIVOVPVQBWCJVOVPVQWAWEUDZVOVPVQWAWEU
+      EZVOVPVQWAWEUFABUGUHULWIVSVTWKWLQVRVSVTWEUIZVRVSVTWEUJZCDBRSUKZUMWIWGACKL
+      ZUNZWIWSCCKLZWIWSNZVSXACDPLZXBCWDJZVSXAXCMZXBWCWDCWIWEWSWMTXBCWCJZVSWSCBP
+      LZMZXBVSWSXGWIVSWSWPTZWIWSUCXBCBXIWIVPWSWOTZWIWJWSWIVPWJWFWRUOTUPVDXBVOVP
+      XFXHQWIVOWSWNTXJABCRSUQULXBVSVTXDXEQXIWIVTWSWQTCDCRSUKUOXBVSXAUNXICURUSUT
+      WIVSVOWGWTQWPWNCAVASUQVBVCWAWHWEVEVRWHWGWFNZWAWEWFWGVFWAXKWEEFGHCDABOKPKP
+      OPPEFGVGZXLCAHVHZVIXMBDVJVKVCVLVMVN $.
+  $}
+
+  ${
+    $( Two left-closed right-open intervals are disjoint if and only if the
+       smaller upper endpoint is at most the larger lower endpoint.  Compare ~
+       icoin .  Ported from theorem "Ico__disjoint__Ico" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.Disjoint).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    icodisjb $p |- ( ( ( A e. RR* /\ B e. RR* ) /\ ( C e. RR* /\ D e. RR* )
+        ) -> ( ( ( A [,) B ) i^i ( C [,) D ) ) = (/) <-> if ( B <_ D , B , D )
+        <_ if ( A <_ C , C , A ) ) ) $=
+      ( cxr wcel wa cico co cin c0 wceq cle wbr cif icoin eqeq1d simprl ifcld
+      wb simpll simplr simprr ico0 syl2anc bitrd ) AEFZBEFZGZCEFZDEFZGZGZABHICD
+      HIJZKLACMNZCAOZBDMNZBDOZHIZKLZURUPMNZUMUNUSKABCDPQUMUPEFUREFUTVATUMUOCAEU
+      IUJUKRUGUHULUASUMUQBDEUGUHULUBUIUJUKUCSUPURUDUEUF $.
+  $}
+
+  ${
+    $( Two left-open right-closed intervals are disjoint if and only if the
+       smaller upper endpoint is at most the larger lower endpoint.  Compare ~
+       iocin .  Ported from theorem "Ioc__disjoint__Ioc" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.Disjoint).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iocdisjb $p |- ( ( ( A e. RR* /\ B e. RR* ) /\ ( C e. RR* /\ D e. RR* )
+        ) -> ( ( ( A (,] B ) i^i ( C (,] D ) ) = (/) <-> if ( B <_ D , B , D )
+        <_ if ( A <_ C , C , A ) ) ) $=
+      ( cxr wcel wa cioc co cin c0 wceq cle wbr cif iocin eqeq1d simprl ifcld
+      wb simpll simplr simprr ioc0 syl2anc bitrd ) AEFZBEFZGZCEFZDEFZGZGZABHICD
+      HIJZKLACMNZCAOZBDMNZBDOZHIZKLZURUPMNZUMUNUSKABCDPQUMUPEFUREFUTVATUMUOCAEU
+      IUJUKRUGUHULUASUMUQBDEUGUHULUBUIUJUKUCSUPURUDUEUF $.
+  $}
+
+  ${
+    $( Removing the lower endpoint from a closed interval gives a left-open
+       right-closed interval.  Compare ~ snunioc .  Ported from theorem
+       "Icc__sdiff__left" in Lean's Mathlib (Mathlib.Order.Interval.Set.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iccdiflb $p |- ( ( A e. RR* /\ B e. RR* ) -> ( ( A [,] B ) \ { A } ) =
+        ( A (,] B ) ) $=
+      ( cxr wcel wa cle wbr co cdif wceq cun simpll simplr simpr eqtrid syl2anc
+      wn c0 wb mpbird cicc csn cioc uncom snunioc syl3anc difeq1d difun2 xrltnr
+      clt simpl syl elioc1 simp2 biimtrdi mtod difsn adantr eqtr3d xrltnle icc0
+      w3a 0dif eqtrdi xrltled ioc0 eqtr4d pm2.61dan ) ACDZBCDZEZABFGZABUAHZAUBZ
+      IZABUCHZJVKVLEZVPVNKZVNIZVOVPVQVRVMVNVQVRVNVPKZVMVPVNUDVQVIVJVLVTVMJVIVJV
+      LLVIVJVLMVKVLNABUEUFOUGVQVSVPVNIZVPVPVNUHVKWAVPJZVLVKAVPDZQWBVKWCAAUJGZVK
+      VIWDQVIVJUKAUIULVKWCVIWDVLVBWDABAUMVIWDVLUNUOUPAVPUQULUROUSVKVLQZEZVORVPW
+      FVORVNIRWFVMRVNWFVMRJZBAUJGZWFWHWEVKWENWFVJVIWHWESVIVJWEMZVIVJWELZBAUTPTZ
+      WFVIVJWGWHSWJWIABVAPTUGVNVCVDWFVPRJZBAFGZWFBAWIWJWKVEWFVIVJWLWMSWJWIABVFP
+      TVGVH $.
+  $}
+
+  ${
+    $( Removing the lower endpoint from a left-closed right-open interval
+       gives an open interval.  Compare ~ snunioo .  Ported from theorem
+       "Ico__sdiff__left" in Lean's Mathlib (Mathlib.Order.Interval.Set.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    icodiflb $p |- ( ( A e. RR* /\ B e. RR* ) -> ( ( A [,) B ) \ { A } ) =
+        ( A (,) B ) ) $=
+      ( cxr wcel wa clt wbr co cdif wceq cun simpll simplr simpr eqtrid syl2anc
+      wn c0 wb mpbird cico csn cioo uncom snunioo syl3anc difeq1d difun2 xrltnr
+      simpl syl w3a elioo1 simp2 biimtrdi mtod difsn adantr eqtr3d xrlenlt ico0
+      cle 0dif eqtrdi ioo0 eqtr4d pm2.61dan ) ACDZBCDZEZABFGZABUAHZAUBZIZABUCHZ
+      JVJVKEZVOVMKZVMIZVNVOVPVQVLVMVPVQVMVOKZVLVOVMUDVPVHVIVKVSVLJVHVIVKLVHVIVK
+      MVJVKNABUEUFOUGVPVRVOVMIZVOVOVMUHVJVTVOJZVKVJAVODZQWAVJWBAAFGZVJVHWCQVHVI
+      UJAUIUKVJWBVHWCVKULWCABAUMVHWCVKUNUOUPAVOUQUKUROUSVJVKQZEZVNRVOWEVNRVMIRW
+      EVLRVMWEVLRJZBAVBGZWEWGWDVJWDNWEVIVHWGWDSVHVIWDMZVHVIWDLZBAUTPTZWEVHVIWFW
+      GSWIWHABVAPTUGVMVCVDWEVORJZWGWJWEVHVIWKWGSWIWHABVEPTVFVG $.
+  $}
+
+  ${
+    $( Removing the upper endpoint from a left-open right-closed interval
+       gives an open interval.  Compare ~ ioounsn .  Ported from theorem
+       "Ioc__sdiff__right" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iocdifub $p |- ( ( A e. RR* /\ B e. RR* ) -> ( ( A (,] B ) \ { B } ) =
+        ( A (,) B ) ) $=
+      ( cxr wcel wa clt wbr co cdif wceq simpll simplr simpr difeq1d wn syl2anc
+      syl c0 wb mpbird cioc csn cioo ioounsn syl3anc difun2 xrltnr elioo1 simp3
+      cun w3a biimtrdi mtod difsn adantr eqtrid eqtr3d xrlenlt ioc0 0dif eqtrdi
+      cle ioo0 eqtr4d pm2.61dan ) ACDZBCDZEZABFGZABUAHZBUBZIZABUCHZJVHVIEZVMVKU
+      JZVKIZVLVMVNVOVJVKVNVFVGVIVOVJJVFVGVIKVFVGVILVHVIMABUDUENVNVPVMVKIZVMVMVK
+      UFVHVQVMJZVIVHBVMDZOVRVHVSBBFGZVHVGVTOVFVGMBUGQVHVSVGVIVTUKVTABBUHVGVIVTU
+      IULUMBVMUNQUOUPUQVHVIOZEZVLRVMWBVLRVKIRWBVJRVKWBVJRJZBAVBGZWBWDWAVHWAMWBV
+      GVFWDWASVFVGWALZVFVGWAKZBAURPTZWBVFVGWCWDSWFWEABUSPTNVKUTVAWBVMRJZWDWGWBV
+      FVGWHWDSWFWEABVCPTVDVE $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $( The complement in the extended reals of the closed ray below ` A ` is
+       the open ray above ` A ` .  Compare ~ xrdifh .  Ported from theorem
+       "compl__Iic" in Lean's Mathlib (Mathlib.Order.Interval.Set.LinearOrder).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xrdifiic $p |- ( A e. RR* -> ( RR* \ ( -oo [,] A ) ) = ( A (,] +oo ) )
+        $=
+      ( vx vy vz cxr wcel cmnf cicc cpnf cioc cun wceq cdif w3a cle wbr syl2anc
+      vw co a1i wa mnfxr id pnfxr 3jca mnfle jca iccunioc iccmax eqtrdi wss cin
+      pnfge c0 wb iccssxr clt df-icc df-ioc xrltnle ixxdisj syl uneqdifeq mpbid
+      cv ) AEFZGAHSZAIJSZKZELZEVGMVHLZVFVIGIHSZEVFGEFZVFIEFZNZGAOPZAIOPZUAVIVLL
+      VFVMVFVNVMVFUBTVFUCVNVFUDTUEZVFVPVQAUFAUMUGGAIUHQUIUJVFVGEUKZVGVHULUNLZVJ
+      VKUOVSVFGAUPTVFVOVTVRBCDRGAIJOOUQOHBCDURBCDUSARVEUTVAVBVGVHEVCQVD $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $( The complement in the extended reals of the open ray below ` A ` is
+       the closed ray above ` A ` .  Compare ~ xrdifiic .  Ported from theorem
+       "compl__Iio" in Lean's Mathlib (Mathlib.Order.Interval.Set.LinearOrder).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xrdifiio $p |- ( A e. RR* -> ( RR* \ ( -oo [,) A ) ) = ( A [,] +oo ) )
+        $=
+      ( vx vy vz cxr wcel cmnf cico cpnf cicc cun wceq cdif w3a cle wbr syl2anc
+      vw co a1i wa mnfxr id pnfxr 3jca mnfle jca icounicc iccmax eqtrdi wss cin
+      pnfge c0 wb icossxr clt df-ico df-icc xrlenlt ixxdisj syl uneqdifeq mpbid
+      cv ) AEFZGAHSZAIJSZKZELZEVGMVHLZVFVIGIJSZEVFGEFZVFIEFZNZGAOPZAIOPZUAVIVLL
+      VFVMVFVNVMVFUBTVFUCVNVFUDTUEZVFVPVQAUFAUMUGGAIUHQUIUJVFVGEUKZVGVHULUNLZVJ
+      VKUOVSVFGAUPTVFVOVTVRBCDRGAIJOUQOOHBCDURBCDUSARVEUTVAVBVGVHEVCQVD $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $( The complement in the extended reals of the open ray above ` A ` is
+       the closed ray below ` A ` .  Compare ~ xrdifiic .  Ported from theorem
+       "compl__Ioi" in Lean's Mathlib (Mathlib.Order.Interval.Set.LinearOrder).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xrdifioi $p |- ( A e. RR* -> ( RR* \ ( A (,] +oo ) ) = ( -oo [,] A ) )
+        $=
+      ( vx vy vz vw cxr wcel cpnf cioc co cmnf cicc cun wceq cle wbr a1i eqtrid
+      syl2anc c0 cdif uncom w3a wa mnfxr id pnfxr 3jca mnfle pnfge jca iccunioc
+      iccmax eqtrdi wss cin iocssxr incom clt df-icc df-ioc xrltnle ixxdisj syl
+      wb cv uneqdifeq mpbid ) AFGZAHIJZKALJZMZFNZFVJUAVKNZVIVLVKVJMZFVJVKUBVIVO
+      KHLJZFVIKFGZVIHFGZUCZKAOPZAHOPZUDVOVPNVIVQVIVRVQVIUEQVIUFVRVIUGQUHZVIVTWA
+      AUIAUJUKKAHULSUMUNRVIVJFUOZVJVKUPZTNVMVNVEWCVIAHUQQVIWDVKVJUPZTVJVKURVIVS
+      WETNWBBCDEKAHIOOUSOLBCDUTBCDVAAEVFVBVCVDRVJVKFVGSVH $.
+  $}
+
+  ${
     $d A x $.  $d B x $.  $d C x $.
     $( Split a closed interval into the union of two closed intervals.
        (Contributed by Jeff Madsen, 2-Sep-2009.) $)

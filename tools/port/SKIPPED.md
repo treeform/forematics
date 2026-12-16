@@ -895,6 +895,24 @@ polynomial facts (`coe1zfv`, `coe1vr1`, `coe1mon`, `deg1vr`, `evl1at0`,
 | `Monic.ne_zero`, `Monic.leadingCoeff` | exists | `mon1pn0`, `mon1pldg` |
 | `IsRoot` facts | blocked | No root predicate; roots are `( `' ( O ` f ) " { .0. } )`. |
 
+## Square matrices (`Mathlib.LinearAlgebra.Matrix.Defs`, `Data.Matrix.Diagonal`, `LinearAlgebra.Matrix.Determinant.Basic`)
+
+Ported in `agent_mattpos.py` (anchor `mattposm`), `agent_dmattpos.py` (anchor
+`scmatsrng1`) and `agent_mdetsc.py` (anchor `mdetmul`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Matrix.add_apply`, `sub_apply`, `neg_apply`, `smul_apply`, `one_apply`, `mul_apply`, `ext_iff` | exists | `matplusgcell`, `matsubgcell`, `matinvgcell`, `matvscacell`, `mat1ov`, `matmulcell`, `eqmat` |
+| `transpose_apply`, `transpose_transpose`, `transpose_one`, `transpose_smul`, `transpose_mul` | exists | `ovtpos`, `mattpostpos`, `mattpos1`, `mattposvs`, `mattposm` |
+| `transpose_injective`, `transpose_involutive` | open | Only the biconditional `mattpos11` was ported. |
+| `diagonal_apply`, `diagonal_zero`, `diagonal_one`, `diagonal_add` and the other `diagonal d` lemmas | blocked | No construction of a diagonal matrix from a vector; `DMat` is the set of diagonal matrices. |
+| `diagonal_apply_ne`, `diagonal_mul_diagonal` | exists for `DMat` | `dmatelnd`, `dmatmul` |
+| `det_one`, `det_transpose`, `det_mul`, `det_zero`, `det_diagonal` | exists | `mdet1`, `mdettpos`, `mdetmul`, `mdet0`, `mdetdiag` |
+| row forms `det_zero_of_row_eq`, `det_updateRow_add`, `det_updateRow_smul` | exists | `mdetralt`, `mdetr0`, `mdetrlin`, `mdetrsca` |
+| column forms `det_zero_of_column_eq`, `det_updateCol_*` | open | Should follow from the row forms with `mdettpos`. |
+| `det_pow`, `transpose_pow`, `transpose_sum` | hard | Induction or sums over matrices. |
+| `det_neg_eq_smul`, `det_smul_of_tower`, right scalar multiplication | blocked | No counterpart for the actions involved. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

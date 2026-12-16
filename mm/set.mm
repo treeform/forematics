@@ -304195,6 +304195,187 @@ $)
   $}
 
   ${
+    prmidln1.b $e |- B = ( Base ` R ) $.
+    prmidln1.o $e |- .1. = ( 1r ` R ) $.
+    $( A prime ideal does not contain the unity.  Compare ~ pridln1 .
+       Ported from theorem "Ideal.IsPrime.one__notMem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidln1 $p |- ( ( R e. Ring /\ P e. ( PrmIdeal ` R ) ) -> -. .1. e. P
+        ) $=
+      ( crg wcel cprmidl cfv wa clidl wne wn simpl prmidlidl cmulr eqid pridln1
+      prmidlnr syl3anc ) CGHZBCIJHZKUBBCLJHBAMDBHNUBUCOBCPABCCQJZEUDRTACDBEFSUA
+      $.
+  $}
+
+  ${
+    prmidlnunit.b $e |- B = ( Base ` R ) $.
+    prmidlnunit.e $e |- E = ( Unit ` R ) $.
+    $( A prime ideal contains no unit.  Compare ~ prmidln1 .  Ported from
+       theorem "Ideal.notMem__of__isUnit" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidlnunit $p |- ( ( ( R e. Ring /\ P e. ( PrmIdeal ` R ) ) /\ X e. E
+        ) -> -. X e. P ) $=
+      ( crg wcel cprmidl cfv wa wne wn cmulr eqid prmidlnr adantr wceq syl2anc
+      clidl cinvr co cur simplll prmidlidl simpr unitss simplr unitinvcl sselid
+      simpllr unitlinv lidllinvel syl23anc ex necon3ad mpd ) CHIZBCJKIZLZEDIZLZ
+      BAMZEBIZNVAVDVBABCCOKZFVFPZQRVCVEBAVCVEBASZVCVELZUSBCUAKZIZVEECUBKZKZAIVM
+      EVFUCCUDKZSZVHUSUTVBVEUEZVIUSUTVKVPUSUTVBVEULBCUFTVCVEUGVIDAVMACDFGUHVIUS
+      VBVMDIVPVAVBVEUIZCDVLEGVLPZUJTUKVIUSVBVOVPVQCVFDVNVLEGVRVGVNPZUMTACVFVJVN
+      BEVMVJPFVGVSUNUOUPUQUR $.
+  $}
+
+  ${
+    prmidlmul0.b $e |- B = ( Base ` R ) $.
+    prmidlmul0.t $e |- .x. = ( .r ` R ) $.
+    prmidlmul0.z $e |- .0. = ( 0g ` R ) $.
+    $( If a product is zero, one of the factors is in a given prime ideal of
+       a commutative ring.  Compare ~ prmidlc .  Ported from theorem
+       "Ideal.IsPrime.mem__or__mem__of__mul__eq__zero" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidlmul0 $p |- ( ( ( R e. CRing /\ P e. ( PrmIdeal ` R ) ) /\ ( X e.
+        B /\ Y e. B /\ ( X .x. Y ) = .0. ) ) -> ( X e. P \/ Y e. P ) ) $=
+      ( ccrg wcel cprmidl cfv wa co wceq w3a wo syl2anc simpll simplr crg clidl
+      simpr1 simpr2 simpr3 crngring syl prmidlidl eqid lidl0cl eqeltrd syl23anc
+      prmidlc ) CKLZBCMNLZOZEALZFALZEFDPZGQZRZOZUPUQUSUTVABLEBLFBLSUPUQVCUAZUPU
+      QVCUBZURUSUTVBUEURUSUTVBUFVDVAGBURUSUTVBUGVDCUCLZBCUDNZLZGBLVDUPVGVECUHUI
+      ZVDVGUQVIVJVFBCUJTCVHBGVHUKJULTUMABCDEFHIUOUN $.
+  $}
+
+  ${
+    prmidlmulb.b $e |- B = ( Base ` R ) $.
+    prmidlmulb.t $e |- .x. = ( .r ` R ) $.
+    $( A product is in a prime ideal of a commutative ring iff one of the
+       factors is.  Compare ~ prmidlc .  Ported from theorem
+       "Ideal.IsPrime.mul__mem__iff__mem__or__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidlmulb $p |- ( ( ( R e. CRing /\ P e. ( PrmIdeal ` R ) ) /\ ( X e.
+        B /\ Y e. B ) ) -> ( ( X .x. Y ) e. P <-> ( X e. P \/ Y e. P ) ) ) $=
+      ( ccrg wcel cprmidl cfv wa co wo simpr ex adantr lidlmcl syl22anc simplll
+      simpllr simplrl simplrr prmidlc wceq simpll simprl simprr crngcom syl3anc
+      syl23anc crg clidl crngring syl simplr prmidlidl syl2anc eqid jaod impbid
+      eqeltrd ) CIJZBCKLJZMZEAJZFAJZMZMZEFDNZBJZEBJZFBJZOZVJVLVOVJVLMVDVEVGVHVL
+      VOVDVEVIVLUAVDVEVIVLUBVFVGVHVLUCVFVGVHVLUDVJVLPABCDEFGHUEULQVJVMVLVNVJVMV
+      LVJVMMZVKFEDNZBVJVKVQUFZVMVJVDVGVHVRVDVEVIUGZVFVGVHUHZVFVGVHUIZACDEFGHUJU
+      KRVPCUMJZBCUNLZJZVHVMVQBJVJWBVMVJVDWBVSCUOUPZRVJWDVMVJWBVEWDWEVDVEVIUQBCU
+      RUSZRVJVHVMWARVJVMPACDWCBFEWCUTZGHSTVCQVJVNVLVJVNMWBWDVGVNVLVJWBVNWERVJWD
+      VNWFRVJVGVNVTRVJVNPACDWCBEFWGGHSTQVAVB $.
+  $}
+
+  ${
+    prmidlmulbl.b $e |- B = ( Base ` R ) $.
+    prmidlmulbl.t $e |- .x. = ( .r ` R ) $.
+    $( If the left factor is not in a prime ideal of a commutative ring, a
+       product is in the ideal iff the right factor is.  Compare ~ prmidlc2 .
+       Ported from theorem "Ideal.IsPrime.mul__mem__left__iff" in Lean's
+       Mathlib (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidlmulbl $p |- ( ( ( R e. CRing /\ P e. ( PrmIdeal ` R ) ) /\ ( X e.
+        ( B \ P ) /\ Y e. B ) ) -> ( ( X .x. Y ) e. P <-> Y e. P ) ) $=
+      ( ccrg wcel cprmidl cfv wa cdif co wo wb simpl simprl eldifad syl12anc wn
+      simprr prmidlmulb eldifbd biorf syl bitr4d ) CIJBCKLJMZEABNJZFAJZMZMZEFDO
+      BJZEBJZFBJZPZUPUMUIEAJUKUNUQQUIULRUMEABUIUJUKSZTUIUJUKUCABCDEFGHUDUAUMUOU
+      BUPUQQUMEABURUEUOUPUFUGUH $.
+  $}
+
+  ${
+    prmidlmulbr.b $e |- B = ( Base ` R ) $.
+    prmidlmulbr.t $e |- .x. = ( .r ` R ) $.
+    $( If the right factor is not in a prime ideal of a commutative ring, a
+       product is in the ideal iff the left factor is.  Compare ~ prmidlmulbl .
+       Ported from theorem "Ideal.IsPrime.mul__mem__right__iff" in Lean's
+       Mathlib (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidlmulbr $p |- ( ( ( R e. CRing /\ P e. ( PrmIdeal ` R ) ) /\ ( X e.
+        B /\ Y e. ( B \ P ) ) ) -> ( ( X .x. Y ) e. P <-> X e. P ) ) $=
+      ( ccrg wcel cprmidl cfv wa cdif co wo wb simpl simprl simprr syl12anc syl
+      eldifad prmidlmulb wn eldifbd biorf orcom bitr4di bitr4d ) CIJBCKLJMZEAJZ
+      FABNJZMZMZEFDOBJZEBJZFBJZPZUQUOUKULFAJUPUSQUKUNRUKULUMSUOFABUKULUMTZUCABC
+      DEFGHUDUAUOUQURUQPZUSUOURUEUQVAQUOFABUTUFURUQUGUBUQURUHUIUJ $.
+  $}
+
+  ${
+    prmidlexp.b $e |- B = ( Base ` R ) $.
+    prmidlexp.g $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( If a power of an element is in a prime ideal of a commutative ring,
+       so is the element.  Compare ~ prmidlsubm .  Ported from theorem
+       "Ideal.IsPrime.mem__of__pow__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidlexp $p |- ( ( ( R e. CRing /\ P e. ( PrmIdeal ` R ) ) /\ ( X e. B
+        /\ N e. NN0 /\ ( N .^ X ) e. P ) ) -> X e. P ) $=
+      ( ccrg wcel cprmidl cfv wa cn0 co w3a simpr3 wn cdif cmgp csubmnd simplll
+      simpllr prmidlsubm simplr2 simplr1 simpr submmulgcl syl3anc eldifbd con4d
+      eldifd ex mpd ) CIJZBCKLJZMZFAJZENJZEFDOZBJZPZMZVAFBJZUQURUSVAQVCVDVAVCVD
+      RZVARVCVEMZUTABVFABSZCTLZUALJUSFVGJUTVGJVFABCGUOUPVBVEUBUOUPVBVEUCUDURUSV
+      AUQVEUEVFFABURUSVAUQVEUFVCVEUGULVGDVHEFHUHUIUJUMUKUN $.
+  $}
+
+  ${
+    prmidlexpb.b $e |- B = ( Base ` R ) $.
+    prmidlexpb.g $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( A positive power of an element is in a prime ideal of a commutative
+       ring iff the element is.  Compare ~ prmidlexp and ~ lidlexpcl .  Ported
+       from theorem "Ideal.IsPrime.pow__mem__iff__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidlexpb $p |- ( ( ( R e. CRing /\ P e. ( PrmIdeal ` R ) ) /\ ( X e.
+        B /\ N e. NN ) ) -> ( ( N .^ X ) e. P <-> X e. P ) ) $=
+      ( ccrg wcel cprmidl cfv wa cn co cn0 simplrr syl simpr ex nnnn0 prmidlexp
+      simpll simplrl syl13anc crg clidl simplll crngring simpllr prmidlidl eqid
+      syl2anc lidlexpcl syl22anc impbid ) CIJZBCKLJZMZFAJZENJZMZMZEFDOBJZFBJZVC
+      VDVEVCVDMZUSUTEPJZVDVEUSVBVDUCUSUTVAVDUDVFVAVGUSUTVAVDQEUARVCVDSABCDEFGHU
+      BUETVCVEVDVCVEMZCUFJZBCUGLZJZVEVAVDVHUQVIUQURVBVEUHCUIRZVHVIURVKVLUQURVBV
+      EUJBCUKUMVCVESUSUTVAVEQCVJDBEFVJULHUNUOTUP $.
+  $}
+
+  ${
+    prmidldrng.b $e |- B = ( Base ` R ) $.
+    prmidldrng.z $e |- .0. = ( 0g ` R ) $.
+    $( The only prime ideal of a division ring is the zero ideal.  Compare ~
+       drngnidl .  Ported from theorem "Ideal.eq__bot__of__prime" in Lean's
+       Mathlib (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmidldrng $p |- ( ( R e. DivRing /\ P e. ( PrmIdeal ` R ) ) -> P = {
+        .0. } ) $=
+      ( cdr wcel cprmidl cfv wa wceq wn csn crg wne simpl syl eqid syl2anc cpr
+      drngring simpr cmulr prmidlnr neneqd wo prmidlidl drngnidl eleqtrd orcomd
+      clidl elpri ord mpd ) CGHZBCIJHZKZBALZMBDNZLZURBAURCOHZUQBAPURUPVBUPUQQZC
+      UBRZUPUQUCZABCCUDJZEVFSUETUFURUSVAURVAUSURBUTAUAZHVAUSUGURBCULJZVGURVBUQB
+      VHHVDVEBCUHTURUPVHVGLVCACVHDEFVHSUIRUJBUTAUMRUKUNUO $.
+  $}
+
+  ${
     rspssb.k $e |- K = ( RSpan ` R ) $.
     rspssb.b $e |- B = ( Base ` R ) $.
     rspssb.u $e |- U = ( LIdeal ` R ) $.

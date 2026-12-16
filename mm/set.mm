@@ -349845,6 +349845,96 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x F $.
+    $d x L $.
+    $d x S $.
+    $d x X $.
+    $d x Y $.
+    $( A set belongs to the image of a filter if and only if it is a subset
+       of the codomain whose preimage belongs to the filter.  Compare ~ elfm .
+       Ported from theorem "mem__map" in Lean's Mathlib
+       (Mathlib.Order.Filter.Map).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fmelpreima $p |- ( ( X e. A /\ L e. ( Fil ` Y ) /\ F : Y --> X ) -> ( S
+        e. ( ( X FilMap F ) ` L ) <-> ( S C_ X /\ ( `' F " S ) e. L ) ) ) $=
+      ( vx wcel cfil cfv wf w3a cfm wss cima wrex wa wb syl syl2anc co cv cfbas
+      ccnv simp1 simp2 filfbas simp3 elfm syl3anc wfun simpl3 ffun simpl2 simpr
+      cdm filelss wceq fdm sseqtrrd funimass3 rexbidva cnvimass sseqtrid bitr4d
+      elfilss anbi2d bitrd ) EAHZDFIJHZFECKZLZBDECMUAJHZBENZCGUBZOBNZGDPZQZVNCU
+      DBOZDHZQVLVIDFUCJHZVKVMVRRVIVJVKUEVLVJWAVIVJVKUFZDFUGSVIVJVKUHZGBDACEFUIU
+      JVLVQVTVNVLVQVOVSNZGDPZVTVLVPWDGDVLVODHZQZCUKZVOCUPZNVPWDRWGVKWHVIVJVKWFU
+      LZFECUMSWGVOFWIWGVJWFVOFNVIVJVKWFUNVLWFUOVODFUQTWGVKWIFURZWJFECUSZSUTVOBC
+      VATVBVLVJVSFNVTWERWBVLWIVSFCBVCVLVKWKWCWLSVDGVSDFVFTVEVGVH $.
+  $}
+
+  ${
+    $( The range of a function belongs to the image of any filter under it.
+       Ported from theorem "range__mem__map" in Lean's Mathlib
+       (Mathlib.Order.Filter.Map).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fmrnel $p |- ( ( X e. A /\ L e. ( Fil ` Y ) /\ F : Y --> X ) -> ran F
+        e. ( ( X FilMap F ) ` L ) ) $=
+      ( wcel cfil cfv wf w3a crn cfm co wss ccnv cima wa simp3 frn syl cdm wceq
+      cnvimarndm fdm eqtrid simp2 filtop eqeltrd jca fmelpreima mpbird ) DAFZCE
+      GHFZEDBIZJZBKZCDBLMHFUPDNZBOUPPZCFZQUOUQUSUOUNUQULUMUNRZEDBSTUOURECUOURBU
+      AZEBUCUOUNVAEUBUTEDBUDTUEUOUMECFULUMUNUFCEUGTUHUIAUPBCDEUJUK $.
+  $}
+
+  ${
+    $( For a one-to-one function, the image of a set belongs to the image of
+       a filter if and only if the set belongs to the filter.  Compare ~
+       imaelfm .  Ported from theorem "image__mem__map__iff" in Lean's Mathlib
+       (Mathlib.Order.Filter.Map).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fmimaelb $p |- ( ( ( X e. A /\ L e. ( Fil ` Y ) /\ F : Y -1-1-> X ) /\
+        S C_ Y ) -> ( ( F " S ) e. ( ( X FilMap F ) ` L ) <-> S e. L ) ) $=
+      ( wcel cfil cfv wf1 w3a wss wa cima cfm co ccnv wf wb syl f1f syl3anc crn
+      simpl1 simpl2 simpl3 fmelpreima imassrn frn sstrid biantrurd bitr4d simpr
+      wceq f1imacnv syl2anc eleq1d bitrd ) EAGZDFHIGZFECJZKZBFLZMZCBNZDECOPIGZC
+      QVENZDGZBDGVDVFVEELZVHMZVHVDUSUTFECRZVFVJSUSUTVAVCUDUSUTVAVCUEVDVAVKUSUTV
+      AVCUFZFECUATZAVECDEFUGUBVDVIVHVDVECUCZECBUHVDVKVNELVMFECUITUJUKULVDVGBDVD
+      VAVCVGBUNVLVBVCUMFEBCUOUPUQUR $.
+  $}
+
+  ${
+    $d s A $.
+    $d s F $.
+    $d s L $.
+    $d s M $.
+    $d s X $.
+    $d s Y $.
+    $( The image of the intersection of two filters is the intersection of
+       their images.  The intersection is the supremum in Mathlib's order on
+       filters.  Compare ~ infil .  Ported from theorem "map__sup" in Lean's
+       Mathlib (Mathlib.Order.Filter.Map).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fmin $p |- ( ( ( X e. A /\ L e. ( Fil ` Y ) /\ M e. ( Fil ` Y ) ) /\ F
+        : Y --> X ) -> ( ( X FilMap F ) ` ( L i^i M ) ) = ( ( ( X FilMap F ) `
+        L ) i^i ( ( X FilMap F ) ` M ) ) ) $=
+      ( vs wcel cfil cfv w3a wf wa cin cfm co wb fmelpreima syl3anc elin cv wss
+      ccnv simpl1 simpl2 simpl3 infil syl2anc simpr anbi2i anandi bitri anbi12d
+      cima bitrdi bitr4d bitr4di eqrdv ) EAHZCFIJZHZDUTHZKZFEBLZMZGCDNZEBOPZJZC
+      VGJZDVGJZNZVEGUAZVHHZVLVIHZVLVJHZMZVLVKHVEVMVLEUBZBUCVLUNZCHZMZVQVRDHZMZM
+      ZVPVEVMVQVRVFHZMZWCVEUSVFUTHZVDVMWEQUSVAVBVDUDZVEVAVBWFUSVAVBVDUEZUSVAVBV
+      DUFZCDFUGUHVCVDUIZAVLBVFEFRSWEVQVSWAMZMWCWDWKVQVRCDTUJVQVSWAUKULUOVEVNVTV
+      OWBVEUSVAVDVNVTQWGWHWJAVLBCEFRSVEUSVBVDVOWBQWGWIWJAVLBDEFRSUMUPVLVIVJTUQU
+      R $.
+  $}
+
+  ${
     $d b r s t u v x y z A $.  $d b r s t u v x y z F $.
     $d b r s t u v x y z L $.  $d b r s t u v x y z L $.
     $d b r s t u v x y z X $.  $d b r s t u v x y z Y $.

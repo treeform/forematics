@@ -735,7 +735,7 @@ divisor is a unit or nonzero.
 | `Subfield.intCast_mem` | covered | `subrgzrhcl` with `sdrgsubrg`. |
 | `Subfield.zpow_mem`, `ratCast_mem`, `qsmul_mem` and similar | blocked | No integer powers or rational casts in a general division ring. |
 | `Subfield.mem_inf`, `coe_inf` | covered | Helper `sdrgin` with `elin`. |
-| `Subfield.comap`, `map`, `fieldRange`, closure and lattice lemmas | open | Images and preimages of sub-division-rings not attempted; `fldGen` is only in a mathbox. |
+| `Subfield.comap`, `map` | ported (constructions) | `sdrgpreima`, `sdrgima` (`agent_sdrgima.py`). Membership and lattice lemmas for them are open. |
 
 ## Full and faithful functors, initial and terminal objects, natural transformations (`CategoryTheory.Functor.FullyFaithful`, `Limits.Shapes.IsTerminal`, `NatTrans`)
 
@@ -1052,15 +1052,15 @@ function; the index is `( # ` ( X /. ( G ~QG Y ) ) )`.
 | `Subgroup.card_subgroup_dvd_card`, `card_eq_card_quotient_mul_card_subgroup` | exists | `lagsubg`, `lagsubg2` |
 | `Subgroup.index_mul_card`, `card_mul_index`, `eq_top_of_card_eq` | reverse | Of `lagsubg2` and the ported `lagsubgeq`. |
 | `Subgroup.card_le_of_le`, `card_lt_of_lt`, `eq_of_le_of_card_ge` | exists | Generic `hashss`, `hashpss`, `fisseneq`. |
-| `Subgroup.index_eq_card_div`, `card_ker_mul_card_of_surjective`, `card_range_dvd` | open | Not done. |
+| `Subgroup.index_eq_card_div`, `card_ker_mul_card_of_surjective`, `card_range_dvd` | ported | `lagidxdiv`, `lagghmker`, `lagghmrn` (`agent_lagidx.py`). |
 | `Subgroup.index_bot` | changed form | `lagidx0` assumes a finite group. |
 | `orderOf_dvd_card`, `Subgroup.orderOf_dvd_natCard` | exists | `oddvds2`, `odsubdvds` |
-| `zpowers_eq_top_of_prime_card`, `mem_zpowers_of_prime_card` | open | From the ported `lagsubgprm` with `cycsubg2`; needs an anchor after both. |
+| `zpowers_eq_top_of_prime_card`, `mem_zpowers_of_prime_card` | ported | `cycsubgprm`, `cycsubgprmel` (`agent_cycprm.py`, anchor `cycsubg2`). |
 | `isCyclic_of_prime_card`, `isCyclic_of_surjective`, `isCyclic_of_orderOf_eq_card`, `IsCyclic.exists_generator`, `IsCyclic.exponent_eq_card` | exists | `prmcyg`, `ghmcyg`, `iscygodd`, `iscyg3`, `cyggex`, `cyggexb` |
 | `Subgroup.isCyclic`, `isCyclic_of_injective` | hard | A subgroup of a cyclic group is cyclic: needs the least positive multiple and division with remainder. |
 | `IsCyclic.card_orderOf_eq_totient`, `isCyclic_of_card_pow_eq_one_le` | hard | Skipped. |
 | `isSimpleGroup_of_prime_card`, `IsSimpleGroup.prime_card` | exists | `prmgrpsimpgd`, `ablsimpgprmd` |
-| `CommGroup.is_simple_iff_prime_card` | open | Needs an anchor after `ablsimpgprmd`. |
+| `CommGroup.is_simple_iff_prime_card` | exists | `ablsimpgd` |
 | `Monoid.pow_exponent_eq_one`, `order_dvd_exponent`, `exp_eq_one_iff`, `exponent_ne_zero_of_finite`, `exists_orderOf_eq_exponent`, `exponent_dvd_iff_forall_pow_eq_one`, `Group.exponent_dvd_card`, `mul_comm_of_exponent_two` | exists | `gexid`, `gexod`, `gex1`, `gexcl2`, `gexex`, `gexdvds`, `gexdvds3`, `gex2abl` |
 | `exponent_eq_prime_iff`, `orderOf_eq_two_iff`, `mul_notMem_of_orderOf_eq_two` | open | Not done. |
 | `lcm_orderOf_*`, `exponent_eq_iSup_orderOf`, `exponent_pi`, `exponent_prod` | hard | lcm over a family, products. |
@@ -1124,6 +1124,24 @@ existed, and in prime powers.
 | `Nat.Prime.mul_eq_prime_sq_iff`, `Nat.dvd_prime_pow`, `Nat.eq_or_coprime_of_le_prime`, `minFac` lemmas | open | Not done; check `dvdsprmpweq` first. |
 | `Int.even_mul`, `even_add_one`, `even_or_odd` | exists | `euclemma` with `2prm`, `oddp1even`, `zeo5` |
 | `Int.even_add`, `Int.even_sub`, `Int.odd_sub`, `Int.odd_pow` | open | Iff forms are absent. |
+
+## p-groups and binary products of groups (`Mathlib.GroupTheory.PGroup`, `Algebra.Group.Prod`)
+
+Ported in `agent_pgp.py` (anchor `pgphash`), `agent_xps.py` (anchor
+`xpsgrpsub`) and `agent_xpsghm.py` (anchor `abl32`). The projections,
+injections and pairing of `( R Xs. S )` are helpers naming the Lean
+constructions.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `IsPGroup.iff_orderOf`, `of_card`, `of_bot`, `iff_card`, `exists_card_eq`, `to_subgroup` | exists | `ispgp`, `pgpfi1`, `pgp0`, `pgpfi`, `pgphash`, `subgpgp` |
+| `IsPGroup.nontrivial_iff_card`, `disjoint_of_ne`, `of_card_dvd_pow` | open | Short with the ported `pgpin1`, `pgpgexdvds`. |
+| `IsPGroup.comap_of_ker_isPGroup`, `to_sup_of_normal_*` | open | Not attempted. |
+| `IsPGroup.card_orbit`, `card_modEq_card_fixedPoints` | open | Need counting over group actions. |
+| `IsPGroup.center_nontrivial`, `bot_lt_center` | hard | No class equation in set.mm. |
+| `Prod.fst_mul`, `mk_mul_mk`, `fst_one`, `inv_mk`, `mk_div_mk` | exists | `xpsadd`, `xpsmnd0`, `xpsinv`, `xpsgrpsub` |
+| `Commute.prod` | reverse | One direction of `xpscomm`. |
+| `MonoidHom.prodMap`, `coprod`, `prod_unique`, `fst_comp_inl` | open | Not attempted. |
 
 ## Areas nobody has looked at yet
 

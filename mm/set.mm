@@ -292057,6 +292057,82 @@ $)
   $}
 
   ${
+    lssgsumcl.z $e |- .0. = ( 0g ` W ) $.
+    lssgsumcl.s $e |- S = ( LSubSp ` W ) $.
+    lssgsumcl.w $e |- ( ph -> W e. LMod ) $.
+    lssgsumcl.a $e |- ( ph -> A e. V ) $.
+    lssgsumcl.u $e |- ( ph -> U e. S ) $.
+    lssgsumcl.f $e |- ( ph -> F : A --> U ) $.
+    lssgsumcl.n $e |- ( ph -> F finSupp .0. ) $.
+    $( A finite sum of vectors of a subspace belongs to the subspace.
+       Subspace version of ~ gsumsubgcl .  Ported from theorem
+       "Submodule.sum__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lssgsumcl $p |- ( ph -> ( W gsum F ) e. U ) $=
+      ( clmod wcel cabl lmodabl syl csubg cfv lsssubg syl2anc gsumsubgcl ) ABDE
+      GFHIAGPQZGRQKGSTLAUFDCQDGUAUBQKMCDGJUCUDNOUE $.
+  $}
+
+  ${
+    $d k A $.
+    $d k U $.
+    $d k W $.
+    $d k ph $.
+    $d k .x. $.
+    lssgsumvscl.z $e |- .0. = ( 0g ` W ) $.
+    lssgsumvscl.s $e |- S = ( LSubSp ` W ) $.
+    lssgsumvscl.f $e |- F = ( Scalar ` W ) $.
+    lssgsumvscl.b $e |- B = ( Base ` F ) $.
+    lssgsumvscl.t $e |- .x. = ( .s ` W ) $.
+    lssgsumvscl.w $e |- ( ph -> W e. LMod ) $.
+    lssgsumvscl.a $e |- ( ph -> A e. Fin ) $.
+    lssgsumvscl.u $e |- ( ph -> U e. S ) $.
+    lssgsumvscl.x $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    lssgsumvscl.y $e |- ( ( ph /\ k e. A ) -> Y e. U ) $.
+    $( A finite sum of multiples of vectors of a subspace belongs to the
+       subspace.  Ported from theorem "Submodule.sum__smul__mem" in Lean's
+       Mathlib (Mathlib.Algebra.Module.Submodule.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lssgsumvscl $p |- ( ph -> ( W gsum ( k e. A |-> ( X .x. Y ) ) ) e. U )
+        $=
+      ( co cmpt cfn cv wcel clmod jca adantr lssvscl syl2anc eqid fmptd cvv c0g
+      wa fvexi a1i fsuppmptdm lssgsumcl ) ABDFGBJKEUCZUDZUEILMNRSTAGBVBFVCAGUFB
+      UGZUQZIUHUGZFDUGZUQZJCUGZKFUGZUQVBFUGAVHVDAVFVGRTUIUJVEVIVJUAUBUICDEFHIJK
+      OQPNUKULZVCUMZUNAGBVCFUOVBLVLSVKLUOUGALIUPMURUSUTVA $.
+  $}
+
+  ${
+    gsumlmhm.b $e |- B = ( Base ` S ) $.
+    gsumlmhm.z $e |- .0. = ( 0g ` S ) $.
+    gsumlmhm.a $e |- ( ph -> A e. V ) $.
+    gsumlmhm.k $e |- ( ph -> K e. ( S LMHom T ) ) $.
+    gsumlmhm.f $e |- ( ph -> F : A --> B ) $.
+    gsumlmhm.w $e |- ( ph -> F finSupp .0. ) $.
+    $( A module homomorphism maps a finite sum to the sum of the images.
+       Module version of ~ gsummhm .  Ported from theorem "map__sum" in Lean's
+       Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumlmhm $p |- ( ph -> ( T gsum ( K o. F ) ) = ( K ` ( S gsum F ) ) )
+        $=
+      ( cabl wcel clmod co syl ccmn clmhm lmhmlmod1 lmodabl cgrp cmnd lmhmlmod2
+      ablcmn lmodgrp grpmnd cghm cmhm lmghm ghmmhm gsummhm ) ABCFDEGHIJKADPQZDU
+      AQADRQZUPAGDEUBSQZUQMDEGUCTDUDTDUHTAEUEQZEUFQAERQZUSAURUTMDEGUGTEUITEUJTL
+      AGDEUKSQZGDEULSQAURVAMDEGUMTDEGUNTNOUO $.
+  $}
+
+  ${
     $d K a b $.  $d S a b $.  $d T a b $.  $d E a b $.  $d .x. a b $.
     $d .X. a b $.  $d B a b $.  $d X a b $.  $d Y a b $.  $d F a b $.
     lmhmlin.k $e |- K = ( Scalar ` S ) $.

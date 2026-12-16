@@ -265921,6 +265921,514 @@ $)
   $}
 
   ${
+    ogrpleaddge0.b $e |- B = ( Base ` G ) $.
+    ogrpleaddge0.l $e |- .<_ = ( le ` G ) $.
+    ogrpleaddge0.p $e |- .+ = ( +g ` G ) $.
+    ogrpleaddge0.z $e |- .0. = ( 0g ` G ) $.
+    $( In a right ordered group, an element is below its sum with another
+       element on the left iff that element is nonnegative.  Compare ~
+       omndleadd .  Ported from theorem "le__add__iff__nonneg__left" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpleaddge0 $p |- ( ( G e. oGrp /\ X e. B /\ Y e. B ) -> ( X .<_ ( Y
+        .+ X ) <-> .0. .<_ Y ) ) $=
+      ( cogrp wcel w3a wbr co wb simp1 cgrp syl ogrpgrp simp3 simp2 ogrpaddlebi
+      grpidcl syl13anc wceq grplid syl2anc breq1d bitrd bicomd ) CLMZEAMZFAMZNZ
+      GFDOZEFEBPZDOZUPUQGEBPZURDOZUSUPUMGAMZUOUNUQVAQUMUNUORZUPCSMZVBUPUMVDVCCU
+      ATZACGHKUETUMUNUOUBUMUNUOUCZABCDGFEHIJUDUFUPUTEURDUPVDUNUTEUGVEVFABCEGHJK
+      UHUIUJUKUL $.
+  $}
+
+  ${
+    ogrpltaddgt0.b $e |- B = ( Base ` G ) $.
+    ogrpltaddgt0.s $e |- .< = ( lt ` G ) $.
+    ogrpltaddgt0.p $e |- .+ = ( +g ` G ) $.
+    ogrpltaddgt0.z $e |- .0. = ( 0g ` G ) $.
+    $( In a right ordered group, an element is strictly below its sum with
+       another element on the left iff that element is positive.  Ported from
+       theorem "lt__add__iff__pos__left" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpltaddgt0 $p |- ( ( G e. oGrp /\ X e. B /\ Y e. B ) -> ( X .< ( Y .+
+        X ) <-> .0. .< Y ) ) $=
+      ( cogrp wcel w3a wbr co wb simp1 cgrp syl ogrpgrp simp3 simp2 ogrpaddltbi
+      grpidcl syl13anc wceq grplid syl2anc breq1d bitrd bicomd ) DLMZEAMZFAMZNZ
+      GFCOZEFEBPZCOZUPUQGEBPZURCOZUSUPUMGAMZUOUNUQVAQUMUNUORZUPDSMZVBUPUMVDVCDU
+      ATZADGHKUETUMUNUOUBUMUNUOUCZABCDGFEHIJUDUFUPUTEURCUPVDUNUTEUGVEVFABDEGHJK
+      UHUIUJUKUL $.
+  $}
+
+  ${
+    ogrpaddlele0.b $e |- B = ( Base ` G ) $.
+    ogrpaddlele0.l $e |- .<_ = ( le ` G ) $.
+    ogrpaddlele0.p $e |- .+ = ( +g ` G ) $.
+    ogrpaddlele0.z $e |- .0. = ( 0g ` G ) $.
+    $( In a right ordered group, the sum of two elements is below the right
+       summand iff the left summand is nonpositive.  Compare ~ omndaddle .
+       Ported from theorem "add__le__iff__nonpos__left" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpaddlele0 $p |- ( ( G e. oGrp /\ X e. B /\ Y e. B ) -> ( ( X .+ Y )
+        .<_ Y <-> X .<_ .0. ) ) $=
+      ( cogrp wcel w3a wbr co wb simp1 simp2 syl cgrp ogrpgrp simp3 ogrpaddlebi
+      grpidcl syl13anc wceq grplid syl2anc breq2d bitrd bicomd ) CLMZEAMZFAMZNZ
+      EGDOZEFBPZFDOZUPUQURGFBPZDOZUSUPUMUNGAMZUOUQVAQUMUNUORZUMUNUOSUPCUAMZVBUP
+      UMVDVCCUBTZACGHKUETUMUNUOUCZABCDEGFHIJUDUFUPUTFURDUPVDUOUTFUGVEVFABCFGHJK
+      UHUIUJUKUL $.
+  $}
+
+  ${
+    ogrpaddltlt0.b $e |- B = ( Base ` G ) $.
+    ogrpaddltlt0.s $e |- .< = ( lt ` G ) $.
+    ogrpaddltlt0.p $e |- .+ = ( +g ` G ) $.
+    ogrpaddltlt0.z $e |- .0. = ( 0g ` G ) $.
+    $( In a right ordered group, the sum of two elements is strictly below
+       the right summand iff the left summand is negative.  Ported from theorem
+       "add__lt__iff__neg__right" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpaddltlt0 $p |- ( ( G e. oGrp /\ X e. B /\ Y e. B ) -> ( ( X .+ Y )
+        .< Y <-> X .< .0. ) ) $=
+      ( cogrp wcel w3a wbr co wb simp1 simp2 syl cgrp ogrpgrp simp3 ogrpaddltbi
+      grpidcl syl13anc wceq grplid syl2anc breq2d bitrd bicomd ) DLMZEAMZFAMZNZ
+      EGCOZEFBPZFCOZUPUQURGFBPZCOZUSUPUMUNGAMZUOUQVAQUMUNUORZUMUNUOSUPDUAMZVBUP
+      UMVDVCDUBTZADGHKUETUMUNUOUCZABCDEGFHIJUDUFUPUTFURCUPVDUOUTFUGVEVFABDFGHJK
+      UHUIUJUKUL $.
+  $}
+
+  ${
+    ogrpltadd2.b $e |- B = ( Base ` G ) $.
+    ogrpltadd2.s $e |- .< = ( lt ` G ) $.
+    ogrpltadd2.p $e |- .+ = ( +g ` G ) $.
+    ogrpltadd2.z $e |- .0. = ( 0g ` G ) $.
+    ogrpltadd2.g $e |- ( ph -> G e. oGrp ) $.
+    ogrpltadd2.x $e |- ( ph -> X e. B ) $.
+    ogrpltadd2.y $e |- ( ph -> Y e. B ) $.
+    ogrpltadd2.w $e |- ( ph -> Z e. B ) $.
+    ogrpltadd2.h $e |- ( ph -> .0. .< X ) $.
+    ogrpltadd2.k $e |- ( ph -> Y .< Z ) $.
+    $( In a right ordered group, an element strictly below ` Z ` is strictly
+       below ` Z ` plus a positive element on the left.  Strict version of ~
+       omndleadd2 .  Ported from theorem "lt__mul__of__one__lt__of__lt" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ogrpltadd2 $p |- ( ph -> Y .< ( X .+ Z ) ) $=
+      ( wcel wbr cgrp wceq cogrp ogrpgrp syl grplid syl2anc ogrpaddlt syl131anc
+      co grpidcl eqbrtrrd cpo wa ctos comnd isogrp simprbi omndtos tospos grpcl
+      wi syl3anc plttr syl13anc mp2and ) AGIDUAZIFICUKZDUAZGVIDUAZSAHICUKZIVIDA
+      EUBTZIBTZVLIUCAEUDTZVMNEUEUFZQBCEIHJLMUGUHAVOHBTZFBTZVNHFDUAVLVIDUANAVMVQ
+      VPBEHJMULUFOQRBCDEHFIJKLUIUJUMAEUNTZGBTVNVIBTZVHVJUOVKVCAEUPTZVSAEUQTZWAA
+      VOWBNVOVMWBEURUSUFEUTUFEVAUFPQAVMVRVNVTVPOQBCEFIJLVBVDBDEGIVIJKVEVFVG $.
+  $}
+
+  ${
+    ogrpaddlt2.b $e |- B = ( Base ` G ) $.
+    ogrpaddlt2.s $e |- .< = ( lt ` G ) $.
+    ogrpaddlt2.p $e |- .+ = ( +g ` G ) $.
+    ogrpaddlt2.z $e |- .0. = ( 0g ` G ) $.
+    ogrpaddlt2.g $e |- ( ph -> G e. oGrp ) $.
+    ogrpaddlt2.x $e |- ( ph -> X e. B ) $.
+    ogrpaddlt2.y $e |- ( ph -> Y e. B ) $.
+    ogrpaddlt2.w $e |- ( ph -> Z e. B ) $.
+    ogrpaddlt2.h $e |- ( ph -> X .< .0. ) $.
+    ogrpaddlt2.k $e |- ( ph -> Y .< Z ) $.
+    $( In a right ordered group, adding a negative element on the left of an
+       element strictly below ` Z ` stays strictly below ` Z ` .  Strict
+       version of ~ omndaddle2 .  Ported from theorem
+       "mul__lt__of__lt__one__of__lt" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpaddlt2 $p |- ( ph -> ( X .+ Y ) .< Z ) $=
+      ( wcel wbr cogrp cgrp ogrpgrp syl grpidcl ogrpaddlt syl131anc wceq grplid
+      co syl2anc breqtrd wa wi ctos comnd isogrp simprbi omndtos tospos syl3anc
+      cpo grpcl plttr syl13anc mp2and ) AFGCUKZGDUAZGIDUAZVHIDUAZAVHHGCUKZGDAEU
+      BTZFBTZHBTZGBTZFHDUAVHVLDUANOAEUCTZVOAVMVQNEUDUEZBEHJMUFUEPRBCDEFHGJKLUGU
+      HAVQVPVLGUIVRPBCEGHJLMUJULUMSAEVCTZVHBTZVPIBTVIVJUNVKUOAEUPTZVSAEUQTZWAAV
+      MWBNVMVQWBEURUSUEEUTUEEVAUEAVQVNVPVTVROPBCEFGJLVDVBPQBDEVHGIJKVEVFVG $.
+  $}
+
+  ${
+    ogrpinvleadd.b $e |- B = ( Base ` G ) $.
+    ogrpinvleadd.l $e |- .<_ = ( le ` G ) $.
+    ogrpinvleadd.p $e |- .+ = ( +g ` G ) $.
+    ogrpinvleadd.i $e |- I = ( invg ` G ) $.
+    ogrpinvleadd.z $e |- .0. = ( 0g ` G ) $.
+    $( In a right ordered group, the inverse of ` X ` is below ` Y ` iff the
+       sum of ` Y ` and ` X ` is nonnegative.  Ported from theorem
+       "neg__le__iff__add__nonneg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpinvleadd $p |- ( ( G e. oGrp /\ X e. B /\ Y e. B ) -> ( ( I ` X )
+        .<_ Y <-> .0. .<_ ( Y .+ X ) ) ) $=
+      ( cogrp wcel w3a cfv wbr co syl2anc simp1 cgrp ogrpgrp syl simp2 grpinvcl
+      wb simp3 ogrpaddlebi syl13anc wceq grplinv breq1d bitrd ) CNOZFAOZGAOZPZF
+      DQZGERZUSFBSZGFBSZERZHVBERURUOUSAOZUQUPUTVCUGUOUPUQUAZURCUBOZUPVDURUOVFVE
+      CUCUDZUOUPUQUEZACDFILUFTUOUPUQUHVHABCEUSGFIJKUIUJURVAHVBEURVFUPVAHUKVGVHA
+      BCDFHIKMLULTUMUN $.
+  $}
+
+  ${
+    ogrpinvltadd.b $e |- B = ( Base ` G ) $.
+    ogrpinvltadd.s $e |- .< = ( lt ` G ) $.
+    ogrpinvltadd.p $e |- .+ = ( +g ` G ) $.
+    ogrpinvltadd.i $e |- I = ( invg ` G ) $.
+    ogrpinvltadd.z $e |- .0. = ( 0g ` G ) $.
+    $( In a right ordered group, the inverse of ` X ` is strictly below ` Y
+       ` iff the sum of ` Y ` and ` X ` is positive.  Ported from theorem
+       "inv__lt__iff__one__lt__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpinvltadd $p |- ( ( G e. oGrp /\ X e. B /\ Y e. B ) -> ( ( I ` X )
+        .< Y <-> .0. .< ( Y .+ X ) ) ) $=
+      ( cogrp wcel w3a cfv wbr co syl2anc simp1 cgrp ogrpgrp syl simp2 grpinvcl
+      wb simp3 ogrpaddltbi syl13anc wceq grplinv breq1d bitrd ) DNOZFAOZGAOZPZF
+      EQZGCRZUSFBSZGFBSZCRZHVBCRURUOUSAOZUQUPUTVCUGUOUPUQUAZURDUBOZUPVDURUOVFVE
+      DUCUDZUOUPUQUEZADEFILUFTUOUPUQUHVHABCDUSGFIJKUIUJURVAHVBCURVFUPVAHUKVGVHA
+      BDEFHIKMLULTUMUN $.
+  $}
+
+  ${
+    ogrpleinvadd.b $e |- B = ( Base ` G ) $.
+    ogrpleinvadd.l $e |- .<_ = ( le ` G ) $.
+    ogrpleinvadd.p $e |- .+ = ( +g ` G ) $.
+    ogrpleinvadd.i $e |- I = ( invg ` G ) $.
+    ogrpleinvadd.z $e |- .0. = ( 0g ` G ) $.
+    $( In a right ordered group, ` X ` is below the inverse of ` Y ` iff the
+       sum of ` X ` and ` Y ` is nonpositive.  Ported from theorem
+       "le__inv__iff__mul__le__one__right" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpleinvadd $p |- ( ( G e. oGrp /\ X e. B /\ Y e. B ) -> ( X .<_ ( I `
+        Y ) <-> ( X .+ Y ) .<_ .0. ) ) $=
+      ( cogrp wcel w3a cfv wbr co syl2anc wb simp1 simp2 cgrp ogrpgrp syl simp3
+      grpinvcl ogrpaddlebi syl13anc wceq grplinv breq2d bitrd ) CNOZFAOZGAOZPZF
+      GDQZERZFGBSZUSGBSZERZVAHERURUOUPUSAOZUQUTVCUAUOUPUQUBZUOUPUQUCURCUDOZUQVD
+      URUOVFVECUEUFZUOUPUQUGZACDGILUHTVHABCEFUSGIJKUIUJURVBHVAEURVFUQVBHUKVGVHA
+      BCDGHIKMLULTUMUN $.
+  $}
+
+  ${
+    ogrpltinvadd.b $e |- B = ( Base ` G ) $.
+    ogrpltinvadd.s $e |- .< = ( lt ` G ) $.
+    ogrpltinvadd.p $e |- .+ = ( +g ` G ) $.
+    ogrpltinvadd.i $e |- I = ( invg ` G ) $.
+    ogrpltinvadd.z $e |- .0. = ( 0g ` G ) $.
+    $( In a right ordered group, ` X ` is strictly below the inverse of ` Y
+       ` iff the sum of ` X ` and ` Y ` is negative.  Ported from theorem
+       "lt__inv__iff__mul__lt__one" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpltinvadd $p |- ( ( G e. oGrp /\ X e. B /\ Y e. B ) -> ( X .< ( I `
+        Y ) <-> ( X .+ Y ) .< .0. ) ) $=
+      ( cogrp wcel w3a cfv wbr co syl2anc wb simp1 simp2 cgrp ogrpgrp syl simp3
+      grpinvcl ogrpaddltbi syl13anc wceq grplinv breq2d bitrd ) DNOZFAOZGAOZPZF
+      GEQZCRZFGBSZUSGBSZCRZVAHCRURUOUPUSAOZUQUTVCUAUOUPUQUBZUOUPUQUCURDUDOZUQVD
+      URUOVFVEDUEUFZUOUPUQUGZADEGILUHTVHABCDFUSGIJKUIUJURVBHVACURVFUQVBHUKVGVHA
+      BDEGHIKMLULTUMUN $.
+  $}
+
+  ${
+    ogrpaddlerbid.b $e |- B = ( Base ` G ) $.
+    ogrpaddlerbid.l $e |- .<_ = ( le ` G ) $.
+    ogrpaddlerbid.p $e |- .+ = ( +g ` G ) $.
+    ogrpaddlerbid.o $e |- ( ph -> ( oppG ` G ) e. oGrp ) $.
+    ogrpaddlerbid.x $e |- ( ph -> X e. B ) $.
+    ogrpaddlerbid.y $e |- ( ph -> Y e. B ) $.
+    ogrpaddlerbid.z $e |- ( ph -> Z e. B ) $.
+    $( In a left ordered group, adding an element on the left preserves and
+       reflects the ordering.  Compare ~ ogrpaddltrbid and ~ ogrpaddlebi .
+       Ported from theorem "mul__le__mul__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpaddlerbid $p |- ( ph -> ( X .<_ Y <-> ( Z .+ X ) .<_ ( Z .+ Y ) ) )
+        $=
+      ( wbr cfv co wcel eqid coppg cplusg cogrp wb oppgbas ogrpaddlebi syl13anc
+      oppgle oppgplus breq12i bitrdi ) AFGEPZFHDUAQZUBQZRZGHUNRZEPZHFCRZHGCRZEP
+      AUMUCSFBSGBSHBSULUQUDLMNOBUNUMEFGHBDUMUMTZIUEDEUMUTJUHUNTZUFUGUOURUPUSECU
+      NDUMFHKUTVAUICUNDUMGHKUTVAUIUJUK $.
+  $}
+
+  ${
+    ogrpinvle.b $e |- B = ( Base ` G ) $.
+    ogrpinvle.l $e |- .<_ = ( le ` G ) $.
+    ogrpinvle.i $e |- I = ( invg ` G ) $.
+    $( In a left and right ordered group, the inverse reverses the ordering.
+       Compare ~ ogrpinvlt .  Ported from theorem "inv__le__inv__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpinvle $p |- ( ( ( G e. oGrp /\ ( oppG ` G ) e. oGrp ) /\ X e. B /\
+        Y e. B ) -> ( X .<_ Y <-> ( I ` Y ) .<_ ( I ` X ) ) ) $=
+      ( cogrp wcel cfv wbr wn wb syl tltnle syl3anc con2bid grpinvcl coppg cplt
+      wa w3a ctos comnd simp1l cgrp isogrp simprbi omndtos simp3 eqid ogrpinvlt
+      simp2 simp1 notbid bitrd ogrpgrp syl2anc bitr4d ) BJKZBUALJKZUCZEAKZFAKZU
+      DZEFDMZECLZFCLZBUBLZMZNZVJVIDMZVGVHFEVKMZNVMVGVOVHVGBUEKZVFVEVOVHNOVGBUFK
+      ZVPVGVBVQVBVCVEVFUGZVBBUHKZVQBUIUJPBUKPZVDVEVFULZVDVEVFUOZAVKBDFEGHVKUMZQ
+      RSVGVOVLVGVDVFVEVOVLOVDVEVFUPWAWBAVKBCFEGWCIUNRUQURVGVLVNVGVPVIAKZVJAKZVL
+      VNNOVTVGVSVEWDVGVBVSVRBUSPZWBABCEGITUTVGVSVFWEWFWAABCFGITUTAVKBDVIVJGHWCQ
+      RSVA $.
+  $}
+
+  ${
+    ogrpinvltcom.b $e |- B = ( Base ` G ) $.
+    ogrpinvltcom.s $e |- .< = ( lt ` G ) $.
+    ogrpinvltcom.i $e |- I = ( invg ` G ) $.
+    $( In a left and right ordered group, the inverse of ` X ` is strictly
+       below ` Y ` iff the inverse of ` Y ` is strictly below ` X ` .  Ported
+       from theorem "inv__lt" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpinvltcom $p |- ( ( ( G e. oGrp /\ ( oppG ` G ) e. oGrp ) /\ X e. B
+        /\ Y e. B ) -> ( ( I ` X ) .< Y <-> ( I ` Y ) .< X ) ) $=
+      ( cogrp wcel coppg cfv wa w3a wbr wb simp1 cgrp syl2anc ogrpgrp syl simp2
+      simp1l grpinvcl simp3 ogrpinvlt syl3anc wceq grpinvinv breq2d bitrd ) CJK
+      ZCLMJKZNZEAKZFAKZOZEDMZFBPZFDMZUSDMZBPZVAEBPURUOUSAKZUQUTVCQUOUPUQRURCSKZ
+      UPVDURUMVEUMUNUPUQUDCUAUBZUOUPUQUCZACDEGIUETUOUPUQUFABCDUSFGHIUGUHURVBEVA
+      BURVEUPVBEUIVFVGACDEGIUJTUKUL $.
+  $}
+
+  ${
+    ogrpltinvcom.b $e |- B = ( Base ` G ) $.
+    ogrpltinvcom.s $e |- .< = ( lt ` G ) $.
+    ogrpltinvcom.i $e |- I = ( invg ` G ) $.
+    $( In a left and right ordered group, ` X ` is strictly below the
+       inverse of ` Y ` iff ` Y ` is strictly below the inverse of ` X ` .
+       Ported from theorem "lt__inv" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpltinvcom $p |- ( ( ( G e. oGrp /\ ( oppG ` G ) e. oGrp ) /\ X e. B
+        /\ Y e. B ) -> ( X .< ( I ` Y ) <-> Y .< ( I ` X ) ) ) $=
+      ( cogrp wcel coppg cfv wa w3a wbr wb simp1 simp2 syl2anc cgrp ogrpgrp syl
+      simp1l simp3 grpinvcl ogrpinvlt syl3anc wceq grpinvinv breq1d bitrd ) CJK
+      ZCLMJKZNZEAKZFAKZOZEFDMZBPZUSDMZEDMZBPZFVBBPURUOUPUSAKZUTVCQUOUPUQRUOUPUQ
+      SURCUAKZUQVDURUMVEUMUNUPUQUDCUBUCZUOUPUQUEZACDFGIUFTABCDEUSGHIUGUHURVAFVB
+      BURVEUQVAFUIVFVGACDFGIUJTUKUL $.
+  $}
+
+  ${
+    ogrpsubbi2.b $e |- B = ( Base ` G ) $.
+    ogrpsubbi2.l $e |- .<_ = ( le ` G ) $.
+    ogrpsubbi2.m $e |- .- = ( -g ` G ) $.
+    $( In a left and right ordered group, subtracting from a fixed element
+       reverses the ordering.  Compare ~ ogrpsubbi .  Ported from theorem
+       "div__le__div__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpsubbi2 $p |- ( ( ( G e. oGrp /\ ( oppG ` G ) e. oGrp ) /\ ( X e. B
+        /\ Y e. B /\ Z e. B ) ) -> ( ( X .- Y ) .<_ ( X .- Z ) <-> Z .<_ Y ) )
+        $=
+      ( cogrp wcel cfv wa co wbr wceq eqid grpsubval syl2anc w3a cminusg cplusg
+      coppg simpr1 simpr2 simpr3 breq12d wb simpl ogrpinvle syl3anc simplr cgrp
+      simpll ogrpgrp syl grpinvcl ogrpaddlerbid bitrd bitr4d ) BKLZBUDMKLZNZEAL
+      ZFALZGALZUAZNZEFDOZEGDOZCPEFBUBMZMZBUCMZOZEGVLMZVNOZCPZGFCPZVIVJVOVKVQCVI
+      VEVFVJVOQVDVEVFVGUEZVDVEVFVGUFZAVNBVLDEFHVNRZVLRZJSTVIVEVGVKVQQVTVDVEVFVG
+      UGZAVNBVLDEGHWBWCJSTUHVIVSVMVPCPZVRVIVDVGVFVSWEUIVDVHUJWDWAABVLCGFHIWCUKU
+      LVIAVNBCVMVPEHIWBVBVCVHUMVIBUNLZVFVMALVIVBWFVBVCVHUOBUPUQZWAABVLFHWCURTVI
+      WFVGVPALWGWDABVLGHWCURTVTUSUTVA $.
+  $}
+
+  ${
+    ogrpsubltbi2.b $e |- B = ( Base ` G ) $.
+    ogrpsubltbi2.s $e |- .< = ( lt ` G ) $.
+    ogrpsubltbi2.m $e |- .- = ( -g ` G ) $.
+    $( In a left and right ordered group, subtracting from a fixed element
+       reverses the strict ordering.  Compare ~ ogrpsubltbi .  Ported from
+       theorem "div__lt__div__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpsubltbi2 $p |- ( ( ( G e. oGrp /\ ( oppG ` G ) e. oGrp ) /\ ( X e.
+        B /\ Y e. B /\ Z e. B ) ) -> ( ( X .- Y ) .< ( X .- Z ) <-> Z .< Y ) )
+        $=
+      ( cogrp wcel cfv wa co wbr wceq eqid grpsubval syl2anc w3a cminusg cplusg
+      coppg simpr1 simpr2 simpr3 breq12d wb simpl ogrpinvlt syl3anc simpll cgrp
+      simplr ogrpgrp syl grpinvcl ogrpaddltrbid bitrd bitr4d ) CKLZCUDMKLZNZEAL
+      ZFALZGALZUAZNZEFDOZEGDOZBPEFCUBMZMZCUCMZOZEGVLMZVNOZBPZGFBPZVIVJVOVKVQBVI
+      VEVFVJVOQVDVEVFVGUEZVDVEVFVGUFZAVNCVLDEFHVNRZVLRZJSTVIVEVGVKVQQVTVDVEVFVG
+      UGZAVNCVLDEGHWBWCJSTUHVIVSVMVPBPZVRVIVDVGVFVSWEUIVDVHUJWDWAABCVLGFHIWCUKU
+      LVIAVNBCKVMVPEHIWBVBVCVHUMZVBVCVHUOVICUNLZVFVMALVIVBWGWFCUPUQZWAACVLFHWCU
+      RTVIWGVGVPALWHWDACVLGHWCURTVTUSUTVA $.
+  $}
+
+  ${
+    ogrplesubcom.b $e |- B = ( Base ` G ) $.
+    ogrplesubcom.l $e |- .<_ = ( le ` G ) $.
+    ogrplesubcom.p $e |- .+ = ( +g ` G ) $.
+    ogrplesubcom.m $e |- .- = ( -g ` G ) $.
+    ogrplesubcom.g $e |- ( ph -> G e. oGrp ) $.
+    ogrplesubcom.a $e |- ( ph -> G e. Abel ) $.
+    ogrplesubcom.x $e |- ( ph -> X e. B ) $.
+    ogrplesubcom.y $e |- ( ph -> Y e. B ) $.
+    ogrplesubcom.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ordered group, ` X ` is below ` Y ` minus ` Z ` iff
+       ` Z ` is below ` Y ` minus ` X ` .  Ported from theorem "le__div__comm"
+       in Lean's Mathlib (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ogrplesubcom $p |- ( ph -> ( X .<_ ( Y .- Z ) <-> Z .<_ ( Y .- X ) ) )
+        $=
+      ( co wcel wbr cogrp wb ogrplesub syl13anc cabl wceq ablcom syl3anc breq1d
+      bitrd bitr4d ) AGHIFSEUAZIGCSZHEUAZIHGFSEUAZAUMGICSZHEUAZUOADUBTZGBTZIBTZ
+      HBTZUMURUCNPRQBCDEFGIHJKLMUDUEAUQUNHEADUFTUTVAUQUNUGOPRBCDGIJLUHUIUJUKAUS
+      VAUTVBUPUOUCNRPQBCDEFIGHJKLMUDUEUL $.
+  $}
+
+  ${
+    ogrpsublecom.b $e |- B = ( Base ` G ) $.
+    ogrpsublecom.l $e |- .<_ = ( le ` G ) $.
+    ogrpsublecom.p $e |- .+ = ( +g ` G ) $.
+    ogrpsublecom.m $e |- .- = ( -g ` G ) $.
+    ogrpsublecom.g $e |- ( ph -> G e. oGrp ) $.
+    ogrpsublecom.a $e |- ( ph -> G e. Abel ) $.
+    ogrpsublecom.x $e |- ( ph -> X e. B ) $.
+    ogrpsublecom.y $e |- ( ph -> Y e. B ) $.
+    ogrpsublecom.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ordered group, ` X ` minus ` Y ` is below ` Z ` iff
+       ` X ` minus ` Z ` is below ` Y ` .  Ported from theorem "div__le__comm"
+       in Lean's Mathlib (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ogrpsublecom $p |- ( ph -> ( ( X .- Y ) .<_ Z <-> ( X .- Z ) .<_ Y ) )
+        $=
+      ( co wcel wbr cogrp ogrpsubleadd syl13anc cabl wceq ablcom syl3anc breq2d
+      wb bitrd bitr4d ) AGHFSIEUAZGHICSZEUAZGIFSHEUAZAUMGIHCSZEUAZUOADUBTZGBTZI
+      BTZHBTZUMURUJNPRQBCDEFGIHJKLMUCUDAUQUNGEADUETVAVBUQUNUFORQBCDIHJLUGUHUIUK
+      AUSUTVBVAUPUOUJNPQRBCDEFGHIJKLMUCUDUL $.
+  $}
+
+  ${
+    ogrpsublesub.b $e |- B = ( Base ` G ) $.
+    ogrpsublesub.l $e |- .<_ = ( le ` G ) $.
+    ogrpsublesub.p $e |- .+ = ( +g ` G ) $.
+    ogrpsublesub.m $e |- .- = ( -g ` G ) $.
+    ogrpsublesub.g $e |- ( ph -> G e. oGrp ) $.
+    ogrpsublesub.a $e |- ( ph -> G e. Abel ) $.
+    ogrpsublesub.x $e |- ( ph -> X e. B ) $.
+    ogrpsublesub.y $e |- ( ph -> Y e. B ) $.
+    ogrpsublesub.z $e |- ( ph -> Z e. B ) $.
+    ogrpsublesub.w $e |- ( ph -> W e. B ) $.
+    $( In a commutative ordered group, compare two differences by cross
+       addition.  Ported from theorem "div__le__div__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpsublesub $p |- ( ph -> ( ( X .- Y ) .<_ ( Z .- W ) <-> ( X .+ W )
+        .<_ ( Z .+ Y ) ) ) $=
+      ( co wbr cogrp wcel cgrp ogrpgrp grpsubcl syl3anc ogrplesub syl13anc cabl
+      wb syl wceq abladdsub breq1d bitr4d grpcl ogrpsubleadd bitrd ) AHIFUAZJGF
+      UAEUBZHGCUAZIFUAZJEUBZVCJICUAEUBZAVBVAGCUAZJEUBZVEADUCUDZVABUDZGBUDZJBUDZ
+      VBVHULOADUEUDZHBUDZIBUDZVJAVIVMODUFUMZQRBDFHIKNUGUHTSBCDEFVAGJKLMNUIUJAVD
+      VGJEADUKUDVNVKVOVDVGUNPQTRBCDFHGIKMNUOUJUPUQAVIVCBUDZVLVOVEVFULOAVMVNVKVQ
+      VPQTBCDHGKMURUHSRBCDEFVCJIKLMNUSUJUT $.
+  $}
+
+  ${
+    ogrple2sub.b $e |- B = ( Base ` G ) $.
+    ogrple2sub.l $e |- .<_ = ( le ` G ) $.
+    ogrple2sub.p $e |- .+ = ( +g ` G ) $.
+    ogrple2sub.m $e |- .- = ( -g ` G ) $.
+    ogrple2sub.g $e |- ( ph -> G e. oGrp ) $.
+    ogrple2sub.a $e |- ( ph -> G e. Abel ) $.
+    ogrple2sub.x $e |- ( ph -> X e. B ) $.
+    ogrple2sub.y $e |- ( ph -> Y e. B ) $.
+    ogrple2sub.z $e |- ( ph -> Z e. B ) $.
+    ogrple2sub.w $e |- ( ph -> W e. B ) $.
+    ogrple2sub.h $e |- ( ph -> X .<_ Y ) $.
+    ogrple2sub.k $e |- ( ph -> Z .<_ W ) $.
+    $( In a commutative ordered group, subtraction is monotone in the
+       minuend and antitone in the subtrahend.  Ported from theorem
+       "div__le__div" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrple2sub $p |- ( ph -> ( X .- W ) .<_ ( Y .- Z ) ) $=
+      ( co cogrp wcel ogrpsub syl131anc wb ogrpaddlebi syl13anc mpbid cabl wceq
+      wbr ablcom syl3anc 3brtr3d ogrpsublesub mpbird cpo wa wi ctos cgrp isogrp
+      comnd simprbi syl omndtos tospos ogrpgrp grpsubcl postr mp2and ) AHGFUCZI
+      GFUCZEUNZVPIJFUCZEUNZVOVREUNZADUDUEZHBUEZIBUEZGBUEZHIEUNVQOQRTUABDEFHIGKL
+      NUFUGAVSIJCUCZIGCUCZEUNAJICUCZGICUCZWEWFEAJGEUNZWGWHEUNZUBAWAJBUEZWDWCWIW
+      JUHOSTRBCDEJGIKLMUIUJUKADULUEZWKWCWGWEUMPSRBCDJIKMUOUPAWLWDWCWHWFUMPTRBCD
+      GIKMUOUPUQABCDEFJIGIKLMNOPRTRSURUSADUTUEZVOBUEZVPBUEZVRBUEZVQVSVAVTVBADVC
+      UEZWMADVFUEZWQAWAWROWADVDUEZWRDVEVGVHDVIVHDVJVHAWSWBWDWNAWAWSODVKVHZQTBDF
+      HGKNVLUPAWSWCWDWOWTRTBDFIGKNVLUPAWSWCWKWPWTRSBDFIJKNVLUPBDEVOVPVRKLVMUJVN
+      $.
+  $}
+
+  ${
     $( TA: TODO can be shortened using ~ gsumunsn .  AV: Although ~ gsumunsn is
        used now, the proof is not shorter (but a little bit longer).  Maybe
        other improvements can be made... $)

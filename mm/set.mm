@@ -187872,6 +187872,134 @@ $)
   $}
 
   ${
+    $d k ph $.
+    $d k A $.
+    $d k B $.
+    $d k F $.
+    $d k G $.
+    $d k H $.
+    $d k M $.
+    $d k Z $.
+    $d n F $.
+    $d n G $.
+    $d k n $.
+    $d n M $.
+    $d n Z $.
+    $d n ph $.
+    climmin.1 $e |- Z = ( ZZ>= ` M ) $.
+    climmin.2 $e |- ( ph -> M e. ZZ ) $.
+    climmin.3 $e |- ( ph -> F ~~> A ) $.
+    climmin.4 $e |- ( ph -> G ~~> B ) $.
+    climmin.5 $e |- ( ph -> H e. X ) $.
+    climmin.6 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    climmin.7 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. RR ) $.
+    climmin.8 $e |- ( ( ph /\ k e. Z ) ->
+      ( H ` k ) = if ( ( F ` k ) <_ ( G ` k ) , ( F ` k ) , ( G ` k ) ) ) $.
+    $( The termwise minimum of two converging sequences of reals converges
+       to the minimum of their limits.  Compare ~ climmax .  Ported from
+       theorem "Filter.Tendsto.min" in Lean's Mathlib
+       (Mathlib.Topology.Order.OrderClosed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climmin $p |- ( ph -> H ~~> if ( A <_ B , A , B ) ) $=
+      ( co cfv vn caddc cle wbr cif cmin cli cv cmpt cvv wcel cuz eqeltri mptex
+      fvex a1i wa recnd cc eqid wceq fveq2 oveq12d simpr addcld fvmptd3 climadd
+      breq12d ifbieq12d ifcld climmax eqeltrd minaddmaxd subadd2d mpbird eqtr4d
+      cr climsub climrecl breqtrd ) AGBCUBSZBCUCUDZCBUEZUFSZWBBCUEZUGAWAWCDUAJU
+      AUHZETZWFFTZUBSZUIZUAJWGWHUCUDZWHWGUEZUIZGHIJKLABCDEFWJHUJJKLMWJUJUKAUAJW
+      IJHULTUJKHULUOUMZUNUPNADUHZJUKZUQZWOETZPURZWQWOFTZQURZWQUAWOWIWRWTUBSZJWJ
+      USWJUTWFWOVAZWGWRWHWTUBWFWOEVBZWFWOFVBZVCAWPVDZWQWRWTWSXAVEZVFZVGOABCDEFW
+      MHUJJKLMNWMUJUKAUAJWLWNUNUPPQWQUAWOWLWRWTUCUDZWTWRUEZJWMUSWMUTXCWKXIWHWGW
+      TWRXCWGWRWHWTUCXDXEVHXEXDVIXFWQXJWQXIWTWRVQQPVJURZVFZVKWQWOWJTZXBUSXHXGVL
+      WQWOWMTZXJUSXLXKVLWQWOGTZXBXJUFSZXMXNUFSWQXOXIWRWTUEZXPRWQXPXQVAXQXJUBSXB
+      VAWQWRWTPQVMWQXBXJXQXGXKWQXQWQXIWRWTVQPQVJURVNVOVPWQXMXBXNXJUFXHXLVCVPVRA
+      WDWEVAWEWCUBSWAVAABCABDEHJKLMPVSZACDFHJKLNQVSZVMAWAWCWEABCABXRURACXSURVEA
+      WCAWBCBVQXSXRVJURAWEAWBBCVQXRXSVJURVNVOVT $.
+  $}
+
+  ${
+    $d x ph $.
+    $d x F $.
+    $d x M $.
+    $d x Z $.
+    $d x A $.
+    $d y ph $.
+    $d y F $.
+    $d y M $.
+    $d y Z $.
+    $d y A $.
+    $d k ph $.
+    $d k F $.
+    $d k M $.
+    $d k Z $.
+    $d k A $.
+    $d k x $.
+    $d k y $.
+    $d x y $.
+    climbddub.1 $e |- Z = ( ZZ>= ` M ) $.
+    climbddub.2 $e |- ( ph -> M e. ZZ ) $.
+    climbddub.3 $e |- ( ph -> F ~~> A ) $.
+    climbddub.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    $( A converging sequence of reals is bounded above.  Compare ~ climbdd .
+       Ported from theorem "Filter.Tendsto.bddAbove__range" in Lean's Mathlib
+       (Mathlib.Topology.Order.LiminfLimsup).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climbddub $p |- ( ph -> E. x e. RR A. k e. Z ( F ` k ) <_ x ) $=
+      ( cv cfv cle wbr wral cr wcel cli wa cabs wrex cz cdm cc climrel releldmi
+      syl recnd ralrimiva climbdd syl3anc cneg adantlr simplr absled simpr syl6
+      biimpd ralimdva reximdva mpd ) ADLZEMZUAMBLZNOZDGPZBQUBZVDVENOZDGPZBQUBAF
+      UCRESUDRZVDUERZDGPVHIAECSOVKJECSUFUGUHAVLDGAVCGRZTVDKUIUJBDEFGHUKULAVGVJB
+      QAVEQRZTZVFVIDGVOVMTZVFVEUMVDNOZVITZVIVPVFVRVPVDVEAVMVDQRVNKUNAVNVMUOUPUS
+      VQVIUQURUTVAVB $.
+  $}
+
+  ${
+    $d x ph $.
+    $d x F $.
+    $d x M $.
+    $d x Z $.
+    $d x A $.
+    $d y ph $.
+    $d y F $.
+    $d y M $.
+    $d y Z $.
+    $d y A $.
+    $d k ph $.
+    $d k F $.
+    $d k M $.
+    $d k Z $.
+    $d k A $.
+    $d k x $.
+    $d k y $.
+    $d x y $.
+    climbddlb.1 $e |- Z = ( ZZ>= ` M ) $.
+    climbddlb.2 $e |- ( ph -> M e. ZZ ) $.
+    climbddlb.3 $e |- ( ph -> F ~~> A ) $.
+    climbddlb.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    $( A converging sequence of reals is bounded below.  Compare ~ climbdd .
+       Ported from theorem "Filter.Tendsto.bddBelow__range" in Lean's Mathlib
+       (Mathlib.Topology.Order.LiminfLimsup).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climbddlb $p |- ( ph -> E. x e. RR A. k e. Z x <_ ( F ` k ) ) $=
+      ( vy cv cle wbr wral cr wcel cli wa cfv cabs wrex cz cdm climrel releldmi
+      cc syl recnd ralrimiva climbdd syl3anc adantlr simplr absled biimpd simpl
+      cneg syl6 ralimdva simpr renegcld wceq wb breq1 ralbidv rspcedv rexlimdva
+      adantl syld mpd ) ADMZEUAZUBUALMZNOZDGPZLQUCZBMZVNNOZDGPZBQUCZAFUDRESUERZ
+      VNUHRZDGPVRIAECSOWCJECSUFUGUIAWDDGAVMGRZTVNKUJUKLDEFGHULUMAVQWBLQAVOQRZTZ
+      VQVOUSZVNNOZDGPZWBWGVPWIDGWGWETZVPWIVNVONOZTZWIWKVPWMWKVNVOAWEVNQRWFKUNAW
+      FWEUOUPUQWIWLURUTVAWGWAWJBWHQWGVOAWFVBVCVSWHVDZWAWJVEWGWNVTWIDGVSWHVNNVFV
+      GVJVHVKVIVL $.
+  $}
+
+  ${
     $d j k m n x A $.  $d j k m n x y F $.  $d j k m n x y ph $.
     $d j k m n x R $.
     caurcvgr.1 $e |- ( ph -> A C_ RR ) $.

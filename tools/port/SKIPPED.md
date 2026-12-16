@@ -323,7 +323,20 @@ extra hypothesis `( oppG ` M ) e. oMnd`, or commutativity.
 | `Left.one_le_mul`, `Left.add_nonneg` and other `Left.*` sign lemmas for monoids | covered | Same statements as the ported `omndaddge0`, `omndaddle0`. |
 | `sub_le_self_iff`, `sub_lt_self_iff`, `sub_le_self`, `sub_lt_self` | covered | Additive names of `div_le_self_iff`, `div_lt_self_iff`, ported as `ogrpsubleself`, `ogrpsubltself`. |
 | `div_lt_div_iff_right`, `div_lt_div_right`, `div_lt_div_iff_left`, `div_le_div_left`, `div_lt_div_left` | exists | `ogrpsubltbi`, `ogrpsublt`, `ogrpsubltbi2`, `ogrpsubbi2`. |
-| `le_inv_mul_iff_le`, `inv_mul_le_one_iff`, `lt_inv_mul_iff_lt`, `inv_mul_lt_one_iff`, `inv_lt_div_iff_lt_mul`, `mul_inv_le_inv_mul_iff`, `mul_inv_lt_inv_mul_iff` | open | Straightforward with `ogrpaddlerbid` or `ogrpaddltrbid` and `grpasscan1`. |
+| `add_pos_of_pos_of_nonneg`, `add_pos_of_nonneg_of_pos`, `add_neg_of_neg_of_nonpos`, `add_neg_of_nonpos_of_neg`, their `Left.*`/`Right.*` forms | covered | Aliases of the general forms ported as `omndltadd2r`, `ogrpltaddle2r`, `omndaddlt2r`, `ogrpaddltle2r`, `ogrpltaddle2`, `omndltadd2`, `ogrpaddltle2`, `omndaddlt2`. |
+| `add_lt_add_of_le_of_lt`, `add_lt_add_of_lt_of_le`, `add_lt_add` | covered | Same statements as the ported `ogrpadd2lelt`, `ogrpadd2ltle`, `ogrpadd2lt`. |
+| `add_eq_zero_iff_of_nonneg`, `le_add_of_le_of_nonneg` | covered | Additive names of the ported `omndaddeq0`, `omndleadd2r`. |
+| `eq_one_of_one_le_mul_left`, `eq_one_of_mul_le_one_left`, `lt_of_mul_lt_of_one_le_left`, `le_of_mul_le_of_one_le_left`, `lt_of_lt_mul_of_le_one_left`, `le_of_le_mul_of_le_one_left` | open | Left mirrors of the ported `omndeq0addge0`, `omndeq0addle0`, `omndaddltle`, `omndaddlele`, `omndltaddle`, `omndleaddle`, via the opposite monoid. |
+| `mul_lt_of_mul_lt_left`, `mul_le_of_mul_le_left`, `lt_mul_of_lt_mul_left`, `le_mul_of_le_mul_left` and the `_right` forms, `mul_le_mul_three` | open | One monotone step plus transitivity. |
+| `le_mul_iff_one_le_right'`, `mul_le_iff_le_one_right'`, `lt_mul_iff_one_lt_right'`, `mul_lt_iff_lt_one_left'` | open | Left versions of `ogrpleaddge0` and relatives, via `ogrpaddlerbid` or `ogrpaddltrbid`. |
+| `one_le_of_le_mul_right` and the seven similar one-direction lemmas | reverse | One direction of the `le_mul_iff_one_le_*` equivalences. |
+| commutative variants with a prime (`le_div_iff_mul_le'`, `div_le_iff_le_mul'`, `inv_mul_le_iff_le_mul'` and so on) | covered | Differ from ported theorems only by commuting a sum. |
+| `mul_inv_le_mul_inv_iff`, `mul_inv_le_one_iff_le`, `le_mul_inv_iff_mul_le` and relatives | reverse | Ported subtraction theorems with subtraction written as adding an inverse. |
+| `one_le_div'`, `div_le_one'`, `one_lt_div'`, `div_lt_one'` | exists | The ported `ogrpsubge0`, `ogrpsuble0`, `ogrpsubgt0`, `ogrpsublt0`. |
+| `div_le_inv_mul_iff`, `div_le_div_flip`, `lt_or_lt_of_div_lt_div`, `mul_le_mul_iff_of_ge`, `mul_eq_mul_iff_eq_and_eq`, `mul_left_inj_of_comparable`, `trichotomy_of_mul_eq_mul`, `min_le_max_of_mul_le_mul` | hard | Need a case split on the total order or a contradiction argument. |
+| `le_of_forall_one_lt_lt_mul`, `le_iff_forall_one_lt_lt_mul`, `exists_square_le` | hard | Quantified hypothesis or conclusion plus a case split. |
+| `mul_max`, `max_mul`, `mul_min`, `min_mul` | blocked | No max or min on an ordered monoid at that point in set.mm. |
+| `Monotone.*`, `StrictMono.*`, `cmp_*`, `MulLECancellable.*` and other typeclass lemmas | blocked | Function monotonicity, `cmp` and typeclass plumbing have no counterpart. |
 
 ## Ordered rings and fields (`Mathlib.Algebra.Order.Ring.*`, `Order.GroupWithZero.Basic`, `Order.ZeroLEOne`)
 
@@ -337,9 +350,14 @@ gives `0 ≤ a → 0 ≤ b → 0 ≤ a * b`, so strict lemmas need extra hypothe
 | `mul_le_mul_of_nonneg_left`, `mul_le_mul_of_nonneg_right` | exists | `ornglmulle`, `orngrmulle` |
 | `zero_le_one` | exists | `orng0le1` |
 | `mul_pos`, `mul_lt_mul_of_pos_left`, `mul_lt_mul_of_pos_right` | exists | `orngmullt`, `ornglmullt`, `orngrmullt`, stated for division rings. In a general `oRing` they fail when there are zero divisors. A version for `Domn` would be a possible generalization. |
-| `mul_le_mul`, `mul_le_mul_of_nonneg_of_nonpos` and its variants, `le_mul_of_le_one_left` (nonpositive variant), `mul_self_add_mul_self_nonneg` | open | Easy follow-ups from `ornglmulle`, `orngrmulle`, the ported `ornglmullen` and transitivity. |
-| `mul_neg_of_pos_of_neg`, `mul_pos_of_neg_of_neg`, `mul_lt_mul_of_neg_left`, `mul_self_pos`, `mul_pos_iff`, `mul_nonneg_iff` and other strict or sign-split lemmas | blocked | Need strict monotonicity, which `oRing` does not give. State them for `DivRing` or `Domn` as `orngmullt` does. |
-| `zero_le_two`, `one_le_two`, `add_one_le_two_mul` | open | No `2` for general rings; would need `( .1. .+ .1. )`. |
+| `mul_self_add_mul_self_nonneg` | not applicable | No longer in Mathlib. |
+| `lt_mul_of_lt_one_left`, `mul_lt_of_one_lt_left`, `lt_mul_of_lt_one_right`, `mul_lt_of_one_lt_right` (negative variants) | open | From the ported `ornglmulltn`, `orngrmulltn`, for `DivRing`. |
+| `mul_le_of_mul_le_of_nonneg_left` and its seven relatives | open | One `ornglmulle` or `orngrmulle` step plus transitivity. |
+| `one_div_nonneg`, `one_div_neg`, `one_div_nonpos`, `div_pos_of_neg_of_neg`, `div_neg_of_neg_of_pos`, `div_neg_of_pos_of_neg`, `div_nonneg_of_nonpos`, `mul_pos_iff_of_pos_left`, `mul_pos_iff_of_pos_right` | open | Short follow-ups from the ported `ofldinv*` lemmas and the strict sign lemmas. |
+| `mul_pos_iff`, `mul_nonneg_iff`, `inv_le_inv₀`, `inv_lt_inv₀` | hard | Need a case split on signs or a longer argument. |
+| strict sign lemmas (`mul_neg_of_pos_of_neg`, `mul_pos_of_neg_of_neg`, `mul_lt_mul_of_neg_left`, `mul_self_pos`) | ported for division rings | `orngmullt0` … `orngsqrgt0`, stated with `R e. DivRing` as `orngmullt` is. A `Domn` version is still possible. |
+| `inv_pos`, `inv_nonneg`, `inv_neg_iff`, `inv_nonpos`, `one_div_pos`, `div_pos`, `div_nonneg` | ported with a hypothesis | `ofldinvgt0` … `oflddvge0`; they need the inverted element or divisor nonzero. The proofs never use commutativity, so they could be restated for `oRing` plus `DivRing`. |
+| `add_one_le_two_mul` | open | Needs `( .1. .+ .1. )` times an element and distributivity. |
 | note | generalized | The ported `orng0lt1`, `orngneg1lt0` assume `NzRing`; `orng0lt1` generalizes `ofldlt1`. |
 
 ## Areas nobody has looked at yet

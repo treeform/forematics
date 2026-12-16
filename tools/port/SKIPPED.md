@@ -423,11 +423,13 @@ set.mm's `LIdeal` are left ideals. Statements needing the other side use
 | `Ideal.eq_top_of_isUnit_mem`, `span_eq`, `mem_span_singleton`, `span_singleton_le_span_singleton`, `span_singleton_eq_span_singleton`, `span_singleton_eq_top` | exists in a mathbox | `lidlunitel`, `rspidlid`, `ellpi`, `dvdsrspss`, `rspsnasso`, `unitpidl1`. Not usable from the main part and not re-proved. |
 | `Ideal.subset_span`, `mem_span_singleton_self`, `span_one`, `span_zero`, `mem_span_singleton'` | exists | `rspssid`, `rspsnid`, `rsp1`, `rsp0`, `elrspsn` |
 | `Ideal.mem_span` | exists | `rspvalint`, in intersection form. |
-| `Ideal.mem_span_pair` | open | Needs the scalar base of `ringLMod` rewritten before the span lemmas apply. |
+| `Ideal.mem_span_pair`, `span_insert_zero`, `span_sdiff_singleton_zero`, `span_pair_zero`, `span_pair_left_add`, `add_left`, `add_right`, `right_add`, `span_pair_neg`, `span_pair_sub_right'`, `sub_left`, `sub_right`, `sub_left'`, `mul_sub_mul_mem` | ported | `agent_idl2.py`. The scalar base of `ringLMod` is rewritten with `baseid`, `strfvi` and `rlmsca2`. |
+| `Ideal.span_pair_add_right_mul`, `add_left_mul`, `add_mul_right`, `add_mul_left`, `mul_right_add`, `mul_left_add`, `right_mul_add`, `left_mul_add`, `sub_*_mul` | open | CommRing families. Both inclusions through `rspssb` with `elrsppr`, about 30 steps for the first; the rest follow by `crngcom` and `prcom`. |
+| `Ideal.span_pair_comm` | trivial | `prcom` with `fveq2i`. |
+| `Ideal.span_insert_neg`, `mem_span_insert'` | open | Set forms of `rspprneg`; not tried. |
+| `Ideal.span_singleton_abs`, `span_insert_abs`, `span_pair_abs` | open | Need ordered rings. |
+| `Ideal.mem_inf`, `mem_sInf`, `eq_top_of_isUnit_mem`, `span_eq`, `mem_span_singleton`, `span_singleton_le_span_singleton`, `span_singleton_eq_span_singleton`, `span_singleton_eq_top` | exists in a mathbox | `inlidl`, `intlidl`, `lidlunitel`, `rspidlid`, `ellpi`, `dvdsrspss`, `rspsnasso`, `unitpidl1`. Not usable from the main part and not re-proved. |
 | `Ideal.span_union`, `span_insert` | open | set.mm has `lsmidllsp` with the subgroup sum. |
-| `Ideal.span_insert_zero`, `span_pair_zero`, `span_sdiff_singleton_zero` | open | Cheap ports through `rspval` of the span facts. |
-| `Ideal.span_pair_add_*`, `span_pair_sub_*` families | open | Need `mem_span_pair` first. |
-| `Ideal.mul_sub_mul_mem` | open | A two-sided ideal identity, a few steps. |
 | `Ideal.mem_iff_of_associated` | blocked | No associated-elements notion in the main part. |
 | `Ideal.factors_decreasing` | hard | Strict ideal inclusion in a domain. |
 | note | wider than Mathlib | `lidldvdscl`, `rspprdvds1`, `rspprdvds2` hold in any ring here, because both divisibility and ideals are left-sided in set.mm. |
@@ -445,11 +447,10 @@ nothing to map to.
 | `epi_of_epi_fac`, `mono_of_mono_fac` | covered | The ported `epicoepi`, `moncomon`. |
 | `eq_of_comp_left_eq`, `id_of_comp_left_id` | open | Need a hypothesis quantified over all objects and morphisms. |
 | `Iso.hom_inv_id`, `inv_hom_id` | exists | `invcoisoid`, `isocoinvid` |
-| `hom_inv_id_assoc`, `inv_hom_id_assoc` | open | Reassociated forms, easy. |
 | `IsIso.inv_inv`, `IsIso.id`, `inv_id`, `comp_isIso` | exists | `invinv`, `idiso`, `idinv`, `isoco` |
 | bundled `Iso.*` move lemmas | covered | The ported `IsIso` forms `isoinvcoeq`, `isocoinveq`, `invfveq`. |
 | `IsIso.eq_inv_comp`, `eq_comp_inv`, `inv_eq_of_hom_inv_id` and relatives | reverse | Of the ported `isoinvcoeq`, `isocoinveq`, `isoinveq1`, `isoinveq2`. |
-| `isIso_of_hom_comp_eq_id`, `Iso.hom_eq_inv`, `epi_comp_iff_of_isIso`, `mono_comp_iff_of_isIso`, `cancel_iso_hom_right_assoc` | open | Short follow-ups. |
+| `hom_inv_id_assoc`, `inv_hom_id_assoc`, `isIso_of_hom_comp_eq_id`, `isIso_of_comp_hom_eq_id`, `Iso.hom_eq_inv`, `epi_comp_iff_of_isIso`, `mono_comp_iff_of_isIso`, `cancel_iso_hom_right_assoc`, `cancel_iso_inv_right_assoc` | ported | `agent_cat2.py`. Names made by `reassoc` are accepted when used literally in Mathlib. |
 | `Functor.mapIso`, `map_id`, `map_comp` | exists | `funciso`, `funcid`, `funcco` |
 | split monos and epis | exists | `sectmon`, `sectepi`, `monsect`, `episect`, `sectco`, `funcsect` |
 | `cube_lemma_of_epi`, `cube_lemma_of_mono` | open | Not attempted. |
@@ -718,6 +719,83 @@ divisor is a unit or nonzero.
 | `Subfield.zpow_mem`, `ratCast_mem`, `qsmul_mem` and similar | blocked | No integer powers or rational casts in a general division ring. |
 | `Subfield.mem_inf`, `coe_inf` | covered | Helper `sdrgin` with `elin`. |
 | `Subfield.comap`, `map`, `fieldRange`, closure and lattice lemmas | open | Images and preimages of sub-division-rings not attempted; `fldGen` is only in a mathbox. |
+
+## Full and faithful functors, initial and terminal objects, natural transformations (`CategoryTheory.Functor.FullyFaithful`, `Limits.Shapes.IsTerminal`, `NatTrans`)
+
+Ported in `agent_full.py` (anchor `ffthiso`), `agent_termo.py` (anchor
+`termoeu1w`) and `agent_nat.py` (anchor `fucid`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Functor.map_injective`, `map_injective_iff` | exists | `fthf1`, `fthi` |
+| `Functor.map_surjective`, `map_preimage` | exists | `fullfo`, `fulli` |
+| `Faithful.comp`, `Full.comp`, `Full.id`, `Faithful.id` | exists | `cofth`, `cofull`, `idffth` |
+| `isIso_of_fully_faithful` | exists | `ffthiso` |
+| `Functor.mono_of_mono_map`, `epi_of_epi_map` | exists | `fthmon`, `fthepi` |
+| `Functor.map_mono`, `PreservesMonomorphisms` | not applicable | Not a set.mm notion. |
+| `Faithful.of_iso`, `Full.of_iso`, `Faithful.of_comp_iso`, `Faithful.div` | open | Need natural isomorphisms of functors. |
+| `Functor.isSplitEpi_iff` | open | Not attempted; `fthsect` covers the section part. |
+| `IsTerminal.from_self`, `IsInitial.to_self` | exists | `termoid`, `initoid` |
+| `IsTerminal.comp_from`, `IsInitial.to_comp` | covered | Instances of the ported `termohomeq`, `initohomeq`. |
+| `IsTerminal.uniqueUpToIso`, `IsInitial.uniqueUpToIso` | exists | `termoeu1`, `initoeu1` |
+| `NatTrans.naturality`, `vcomp_app` | exists | `nati`, `fuccoval` |
+| `NatTrans.congr_app` | trivial | An instance of `fveq1`. |
+
+## Quotient rings (`Mathlib.RingTheory.Ideal.Quotient.Defs`, `Quotient.Basic`)
+
+Ported in `agent_qusr.py` (anchor `lpigen`). `quslidleq`, `quslidleq0`,
+`qusrspsneq0`, `qusrspsn0` hold for left ideals in any ring; the ones about the
+unity need two-sided ideals.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Ideal.Quotient.mk_eq_mk_iff_sub_mem` | covered | Same statement as `Ideal.Quotient.eq` (`quslidleq`). |
+| `Quotient.ring`, `commRing`, `mk` as a homomorphism, `mk_mul`, `one` | exists | `qusring`, `qus2idrng`, `quscrng`, `qusrhm`, `qusmul2idl`, `qusmulcrng`, `qus1` |
+| `Quotient.isDomain_iff_prime` | exists | `qsidom`, commutative rings only. |
+| `Quotient.mk_surjective` | exists in a mathbox | `qusrn` |
+| `Quotient.subsingleton_iff` | open | Needs a cardinality form like `0ring`. |
+| `Quotient.lift`, `factor`, `quotEquivOfEq` lemmas | blocked | No lift construction for quotient rings in the main part. |
+| `maximal_ideal_iff_isField_quotient`, `exists_inv` | exists in a mathbox | `qsfld`, `qsdrng` |
+
+## Prime ideals (`Mathlib.RingTheory.Ideal.Prime`)
+
+Ported in `agent_prmidl.py` (anchor `2idlmcl`). set.mm's `PrmIdeal` is prime in
+the ideal-wise sense, which matches Mathlib's element-wise `IsPrime` only in
+commutative rings, so the element lemmas are ported for `CRing`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Ideal.isPrime_iff`, `IsPrime.ne_top`, `IsPrime.mem_or_mem`, `IsPrime.mul_notMem` | exists | `isprmidlc`, `prmidlnr`, `prmidlc`, `prmidlc2` |
+| `isPrime_bot`, `IsDomain.of_bot_isPrime` | exists | `prmidl0`, commutative rings only. |
+| `primeCompl`, `mem_primeCompl_iff` | exists | `prmidlsubm` |
+| `not_isPrime_iff` | open | Negating the quantified condition of `isprmidlc`, about 25 steps. |
+| `sInfPrimeCompl` lemmas, `primeCompl_bot` | blocked | No counterpart. |
+
+## Subspaces, bases, homeomorphisms (`Mathlib.Topology.Constructions`, `Topology.ContinuousOn`, `Topology.Bases`, `Topology.Homeomorph.*`)
+
+Ported in `agent_rest.py` (anchor `cnrest2r`), `agent_hmeo.py` (anchor
+`cmphaushmeo`) and `agent_bas.py` (anchor `neissex`). Mathlib's
+`ContinuousOn f s` is written `( F |` A ) e. ( ( J |`t A ) Cn K )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `isOpen_induced_iff`, `IsOpen.preimage_val`, `IsOpen.image_val`, `isClosed_induced_iff`, `IsClosed.image_val` | exists | `elrest`, `elrestr`, `restcld`, `restopn2`, `restcldr` |
+| `continuous_codRestrict_iff`, `Continuous.subtype_mk`, `Continuous.codRestrict` | exists | `cnrest2`, `cnrest2r` |
+| `Continuous.restrict` | exists in a mathbox | `cnres2` |
+| `Continuous.continuousOn`, `continuousOn_univ`, `ContinuousOn.union_of_isClosed` | exists | `cnrest`, `restid`, `paste` |
+| subspace of a subspace | exists | `restabs`, `restco` |
+| embedding and inducing lemmas | blocked | No embedding or inducing notion. |
+| closure in a closed subspace, interior in an open subspace | open | No named Mathlib counterpart for the subtype case; possible from `restcls`, `restntr`. |
+| `isOpen_iff_of_cover` | open | Needs a covering family of open sets. |
+| `continuousOn_open_iff`, `continuousOn_iff_isClosed`, `ContinuousOn.comp` | open | Possible with the encoding above. |
+| `continuousOn_singleton` | open | Needs `cndis`, which comes after the anchor. |
+| `IsTopologicalBasis.isOpen_iff`, `.isOpen`, `.open_eq_sUnion`, `.exists_subset_of_mem_open`, `.mem_closure_iff`, `.continuous_iff`, `.sdiff_empty`, `isTopologicalBasis_of_isOpen_of_nhds`, `isTopologicalBasis_opens`, `.of_isOpen_of_subset` | exists | `eltg2b`, `bastg`, `eltg3`, `tg2`, `elcls3`, `tgcn`, `basdif0`, `basgen2`, `topbas`, `2basgen` |
+| `IsTopologicalBasis.isOpenMap_iff`, `.dense_iff`, `.nhds_hasBasis`, `.open_eq_iUnion` | blocked | No open maps, dense sets, filter bases here. |
+| `IsTopologicalBasis.finite_sUnion`, `isTopologicalBasis_singleton_empty` | open | No clean form found. |
+| `Homeomorph.isOpen_image`, `isClosed_image`, `image_closure`, `image_interior`, `trans`, `refl`, `symm` | exists | `hmeoopn`, `hmeocld`, `hmeocls`, `hmeontr`, `hmeoco`, `idhmeo`, `hmeocnv` |
+| `Homeomorph.isOpen_preimage`, `isClosed_preimage`, `preimage_closure`, `preimage_interior` | reverse | The image forms applied to `hmeocnv`. |
+| `Homeomorph.isConnected_image`, `isConnected_preimage` | covered | Ported as `hmeoconn`, `hmeocnvconn` (`Conn` is preconnected). |
+| `IsOpenMap`, `IsClosedMap`, `IsHomeomorph`, sigma-compact lemmas | blocked | No such notions in the main part. |
 
 ## Areas nobody has looked at yet
 

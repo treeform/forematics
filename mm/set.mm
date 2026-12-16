@@ -297098,6 +297098,68 @@ $)
       UVSUWIBUWEYHRYIYIYJYKYOBYNYPUUJUUKUVOYLWM $.
   $}
 
+  ${
+    sdrgima.h $e |- ( ph -> F e. ( M RingHom N ) ) $.
+    sdrgima.s $e |- ( ph -> S e. ( SubDRing ` M ) ) $.
+    sdrgima.n $e |- ( ph -> N e. DivRing ) $.
+    $( The image of a sub-division-ring under a ring homomorphism into a
+       division ring is a sub-division-ring.  This ports the construction
+       "Subfield.map" in Lean's Mathlib (Mathlib.Algebra.Field.Subfield.Basic).
+       Compare ~ imadrhmcl .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrgima $p |- ( ph -> ( F " S ) e. ( SubDRing ` N ) ) $=
+      ( cdr wcel csubrg cfv co csdrg syl syl2anc eqid cur wne wceq cress rhmima
+      cima crh sdrgsubrg c0g crn csn drngunz wi rhm1 cbs wfn wf ffn crg rhmrcl1
+      rhmf ringidcl fnfvelrn eqeltrrd eleq2 biimpcd elsni necon3d mpd imadrhmcl
+      syl6 issdrg syl3anbrc ) AEIJZCBUCZEKLJZEVLUAMZIJVLENLJHACDEUDMJZBDKLJZVMF
+      ABDNLJVPGBDUEOCDEBUBPAVNBCDEEUFLZVNQVQQZFGAERLZVQSZCUGZVQUHZSAVKVTHEVSVQV
+      RVSQZUIOAWAWBVSVQAWAWBTZVSWBJZVSVQTAVSWAJZWDWEUJADRLZCLZVSWAAVOWHVSTFDEWG
+      CVSWGQZWCUKOACDULLZUMZWGWJJZWHWAJAWJEULLZCUNZWKAVOWNFWJWMDECWJQZWMQUROWJW
+      MCUOOADUPJZWLAVOWPFDECUQOWJDWGWOWIUSOWJWGCUTPVAWDWFWEWAWBVSVBVCOVSVQVDVHV
+      EVFVGEVLVIVJ $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y M $.
+    $d x y N $.
+    $d x y S $.
+    $d x y ph $.
+    $d x y $.
+    sdrgpreima.h $e |- ( ph -> F e. ( M RingHom N ) ) $.
+    sdrgpreima.s $e |- ( ph -> S e. ( SubDRing ` N ) ) $.
+    sdrgpreima.m $e |- ( ph -> M e. DivRing ) $.
+    $( The preimage of a sub-division-ring under a ring homomorphism from a
+       division ring is a sub-division-ring.  This ports the construction
+       "Subfield.comap" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Basic).  Compare ~ rhmpreimasubrg .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrgpreima $p |- ( ph -> ( `' F " S ) e. ( SubDRing ` M ) ) $=
+      ( vx vy cdr wcel cfv syl syl2anc wa eqid adantr wb simprd ccnv cima cinvr
+      csubrg cv c0g csn cdif wral csdrg crh co sdrgsubrg rhmpreimasubrg cbs cui
+      unitss crg drngring wne simpr eldifsn sylib simpld wf rhmf elpreima mpbid
+      wfn ffn jca drngunit mpbird unitinvcl sselid wceq rhmunitinv fveq2 eleq1d
+      issdrg2 simp3bi elrhmunit sdrgrcl sylanbrc rspcdva ralrimiva syl3anbrc
+      eqeltrd ) ADKLZCUABUBZDUDMLZIUEZDUCMZMZWJLZIWJDUFMZUGUHZUIWJDUJMLHACDEUKU
+      LLZBEUDMLZWKFABEUJMLZWSGBEUMNDECBUNOAWOIWQAWLWQLZPZWOWNDUOMZLZWNCMZBLZPZX
+      BXDXFXBDUPMZXCWNXCDXHXCQZXHQZUQXBDURLZWLXHLZWNXHLXBWIXKAWIXAHRZDUSNXBXLWL
+      XCLZWLWPUTZPZXBXNXOXBXNWLCMZBLZXBWLWJLZXNXRPZXBXSXOXBXAXSXOPAXAVAWLWJWPVB
+      VCZVDXBCXCVIZXSXTSAYBXAAXCEUOMZCVEZYBAWRYDFXCYCDECXIYCQZVFNXCYCCVJNRZXCWL
+      BCVGNVHZVDXBXSXOYATVKXBWIXLXPSXMXCDXHWLWPXIXJWPQZVLNVMZDXHWMWLXJWMQZVNOVO
+      XBXEXQEUCMZMZBXBWRXLXEYLVPAWRXAFRZYIWLDECVQOXBJUEZYKMZBLZYLBLJBEUFMZUGUHZ
+      XQYNXQVPYOYLBYNXQYKVRVSAYPJYRUIZXAAWTYSGWTEKLZWSYSJEBYKYQYKQYQQZVTWANRXBX
+      RXQYQUTZXQYRLXBXNXRYGTXBXQYCLZUUBXBXQEUPMZLZUUCUUBPZXBWRXLUUEYMYIWLDECWBO
+      XBYTUUEUUFSAYTXAAWTYTGBEWCNRYCEUUDXQYQYEUUDQUUAVLNVHTXQBYQVBWDWEWHVKXBYBW
+      OXGSYFXCWNBCVGNVMWFIDWJWMWPYJYHVTWG $.
+  $}
+
   $( A sub-division-ring of a field is itself a field, so it is a subfield.  We
      can therefore use ` SubDRing ` to express subfields.  (Contributed by
      Thierry Arnoux, 11-Jan-2025.) $)

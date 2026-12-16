@@ -252469,6 +252469,341 @@ $)
       GZUCBALGUFCUDAUEUDMZUEMZNQUBUDUDHUFUCEUDOUDUDAUEUGUHPRSBOABBCTUA $.
   $}
 
+  ${
+    $d x y B $.
+    $d x y M $.
+    $d x y Z $.
+    cntz0.b $e |- B = ( Base ` M ) $.
+    cntz0.z $e |- Z = ( Cntz ` M ) $.
+    $( The centralizer of the empty set is the whole base set.  Ported from
+       theorem "Set.centralizer__empty" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntz0 $p |- ( Z ` (/) ) = B $=
+      ( vx vy c0 cfv cv cplusg co wceq wral crab wss 0ss eqid cntzval ax-mp
+      ral0 rgenw rabid2 mpbir eqtr4i ) HCIZFJZGJZBKIZLUHUGUILMZGHNZFAOZAHAPUFUL
+      MAQFGAUIHBCDUIRESTAULMUKFANUKFAUJGUAUBUKFAUCUDUE $.
+  $}
+
+  ${
+    cntzcntz.b $e |- B = ( Base ` M ) $.
+    cntzcntz.z $e |- Z = ( Cntz ` M ) $.
+    $( A set is contained in the centralizer of its centralizer.  Compare ~
+       cntzrec .  Ported from theorem "Set.subset__centralizer__centralizer" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Center).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cntzcntz $p |- ( S C_ B -> S C_ ( Z ` ( Z ` S ) ) ) $=
+      ( wss cfv ssid wb cntzssv cntzrec mpan2 mpbiri ) BAGZBBDHZDHGZPPGZPIOPAGQ
+      RJABCDEFKABPCDEFLMN $.
+  $}
+
+  ${
+    cntzcntz3.b $e |- B = ( Base ` M ) $.
+    cntzcntz3.z $e |- Z = ( Cntz ` M ) $.
+    $( Taking the centralizer three times gives the same set as taking it
+       once.  Ported from theorem "Set.centralizer__centralizer__centralizer"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Center).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cntzcntz3 $p |- ( S C_ B -> ( Z ` ( Z ` ( Z ` S ) ) ) = ( Z ` S ) ) $=
+      ( wss cfv cntzcntz cntzssv cntz2ss mpan syl ax-mp a1i eqssd ) BAGZBDHZDHZ
+      DHZRQBSGZTRGZABCDEFISAGUAUBARCDEFJASBCDEFKLMRTGZQRAGUCABCDEFJARCDEFINOP
+      $.
+  $}
+
+  ${
+    cntrsscntz.b $e |- B = ( Base ` M ) $.
+    cntrsscntz.z $e |- Z = ( Cntz ` M ) $.
+    $( The center is contained in the centralizer of every subset.  Ported
+       from theorem "Set.center__subset__centralizer" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntrsscntz $p |- ( S C_ B -> ( Cntr ` M ) C_ ( Z ` S ) ) $=
+      ( wss ccntr cfv cntrval ssid cntz2ss mpan eqsstrrid ) BAGZCHIADIZBDIZACDE
+      FJAAGOPQGAKAABCDEFLMN $.
+  $}
+
+  ${
+    cntzeqbas.b $e |- B = ( Base ` M ) $.
+    cntzeqbas.z $e |- Z = ( Cntz ` M ) $.
+    $( The centralizer of a set is the whole base set exactly when the set
+       is contained in the center.  Ported from theorem
+       "Set.centralizer__eq__top__iff__subset" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntzeqbas $p |- ( S C_ B -> ( ( Z ` S ) = B <-> S C_ ( Cntr ` M ) ) )
+        $=
+      ( cfv wceq ccntr cntzssv eqss mpbiran wb ssid cntzrec mpan cntrval sseq2i
+      wss bitrdi bitrid ) BDGZAHZAUBSZBASZBCIGZSZUCUBASUDABCDEFJUBAKLUEUDBADGZS
+      ZUGAASUEUDUIMANAABCDEFOPUHUFBACDEFQRTUA $.
+  $}
+
+  ${
+    cntzcntr.b $e |- B = ( Base ` M ) $.
+    cntzcntr.z $e |- Z = ( Cntz ` M ) $.
+    $( The centralizer of the center is the whole base set.  Mathlib states
+       it for groups.  Ported from theorem "Subgroup.centralizer__center" in
+       Lean's Mathlib (Mathlib.GroupTheory.Subgroup.Centralizer).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cntzcntr $p |- ( Z ` ( Cntr ` M ) ) = B $=
+      ( ccntr cfv wceq wss ssid wb cntrss cntzeqbas ax-mp mpbir ) BFGZCGAHZPPIZ
+      PJPAIQRKABDLAPBCDEMNO $.
+  $}
+
+  ${
+    cntzidcl.b $e |- B = ( Base ` M ) $.
+    cntzidcl.z $e |- Z = ( Cntz ` M ) $.
+    cntzidcl.o $e |- .0. = ( 0g ` M ) $.
+    $( The identity of a monoid belongs to every centralizer.  Ported from
+       theorem "Set.one__mem__centralizer" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntzidcl $p |- ( ( M e. Mnd /\ S C_ B ) -> .0. e. ( Z ` S ) ) $=
+      ( cmnd wcel wss wa cfv csubmnd cntzsubm subm0cl syl ) CIJBAKLBEMZCNMJDRJA
+      BCEFGORCDHPQ $.
+  $}
+
+  ${
+    cntridcl.b $e |- B = ( Base ` M ) $.
+    cntridcl.z $e |- Z = ( Cntr ` M ) $.
+    cntridcl.o $e |- .0. = ( 0g ` M ) $.
+    $( The identity of a monoid belongs to its center.  Ported from theorem
+       "Set.one__mem__center" in Lean's Mathlib (Mathlib.Algebra.Group.Center).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cntridcl $p |- ( M e. Mnd -> .0. e. Z ) $=
+      ( cmnd wcel ccntz cfv wss ssid eqid cntzidcl mpan2 ccntr cntrval eleqtrdi
+      eqtr4i ) BHIZCABJKZKZDUAAALCUCIAMAABCUBEUBNZGOPUCBQKDABUBEUDRFTS $.
+  $}
+
+  ${
+    $d v w B $.
+    $d v w M $.
+    $d v w S $.
+    $d v w X $.
+    $d v w Y $.
+    $d v w Z $.
+    $d v w .+ $.
+    cntzaddcl.b $e |- B = ( Base ` M ) $.
+    cntzaddcl.p $e |- .+ = ( +g ` M ) $.
+    cntzaddcl.z $e |- Z = ( Cntz ` M ) $.
+    $( A centralizer in a semigroup is closed under the operation.  Compare
+       ~ cntzsgrpcl .  Ported from theorem "Set.mul__mem__centralizer" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Center).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cntzaddcl $p |- ( ( M e. Smgrp /\ X e. ( Z ` S ) /\ Y e. ( Z ` S ) ) ->
+        ( X .+ Y ) e. ( Z ` S ) ) $=
+      ( vv vw wcel cfv co cv wral syl2anc wceq eleq1d csgrp w3a oveqi wss simp1
+      cplusg simp2 cvv cntzrcl simprd syl eqid cntzsgrpcl wi simp3 oveq1 rspc2v
+      oveq2 mpd eqeltrid ) DUAMZECGNZMZFVBMZUBZEFBOEFDUFNZOZVBBVFEFIUCVEKPZLPZV
+      FOZVBMZLVBQKVBQZVGVBMZVEVACAUDZVLVAVCVDUEVEVCVNVAVCVDUGZVCDUHMVNACDEGHJUI
+      UJUKKLAVBCDGHJVBULUMRVEVCVDVLVMUNVOVAVCVDUOVKVMEVIVFOZVBMKLEFVBVBVHESVJVP
+      VBVHEVIVFUPTVIFSVPVGVBVIFEVFURTUQRUSUT $.
+  $}
+
+  ${
+    cntraddcl.b $e |- B = ( Base ` M ) $.
+    cntraddcl.p $e |- .+ = ( +g ` M ) $.
+    cntraddcl.z $e |- Z = ( Cntr ` M ) $.
+    $( The center of a semigroup is closed under the operation.  Ported from
+       theorem "Set.mul__mem__center" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntraddcl $p |- ( ( M e. Smgrp /\ X e. Z /\ Y e. Z ) -> ( X .+ Y ) e. Z
+        ) $=
+      ( csgrp wcel w3a co ccntz cfv ccntr eqid cntrval eqtr4i eleq2i cntzaddcl
+      syl3an2br syl3an3br eleqtrdi ) CJKZDFKZEFKZLDEBMZACNOZOZFUGUEUFEUJKZUHUJK
+      ZUJFEUJCPOFACUIGUIQZRISZTUFUEDUJKUKULUJFDUNTABACDEUIGHUMUAUBUCUNUD $.
+  $}
+
+  ${
+    cntzinvcl.b $e |- B = ( Base ` M ) $.
+    cntzinvcl.z $e |- Z = ( Cntz ` M ) $.
+    cntzinvcl.i $e |- I = ( invg ` M ) $.
+    $( A centralizer in a group is closed under inverses.  Ported from
+       theorem "Set.inv__mem__centralizer" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntzinvcl $p |- ( ( M e. Grp /\ X e. ( Z ` S ) ) -> ( I ` X ) e. ( Z `
+        S ) ) $=
+      ( cgrp wcel cfv wa csubg wss simpl simpr cvv cntzrcl syl2anc syl cntzsubg
+      simprd subginvcl ) DJKZEBFLZKZMZUFDNLKZUGECLUFKUHUEBAOZUIUEUGPUHUGUJUEUGQ
+      ZUGDRKUJABDEFGHSUCUAABDFGHUBTUKUFDCEIUDT $.
+  $}
+
+  ${
+    cntrinvcl.b $e |- B = ( Base ` M ) $.
+    cntrinvcl.z $e |- Z = ( Cntr ` M ) $.
+    cntrinvcl.i $e |- I = ( invg ` M ) $.
+    $( The center of a group is closed under inverses.  Ported from theorem
+       "Set.inv__mem__center" in Lean's Mathlib (Mathlib.Algebra.Group.Center).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cntrinvcl $p |- ( ( M e. Grp /\ X e. Z ) -> ( I ` X ) e. Z ) $=
+      ( cgrp wcel cfv ccntz ccntr eqid cntrval eqtr4i eleq2i cntzinvcl sylan2br
+      wa eleqtrdi ) CIJZDEJZTDBKZACLKZKZEUCUBDUFJUDUFJUFEDUFCMKEACUEFUENZOGPZQA
+      ABCDUEFUGHRSUHUA $.
+  $}
+
+  ${
+    cntzsubcl.b $e |- B = ( Base ` M ) $.
+    cntzsubcl.z $e |- Z = ( Cntz ` M ) $.
+    cntzsubcl.m $e |- .- = ( -g ` M ) $.
+    $( A centralizer in a group is closed under subtraction.  Ported from
+       theorem "Set.div__mem__centralizer" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntzsubcl $p |- ( ( M e. Grp /\ X e. ( Z ` S ) /\ Y e. ( Z ` S ) ) -> (
+        X .- Y ) e. ( Z ` S ) ) $=
+      ( cgrp wcel cfv w3a csubg co wss simp1 simp2 cvv cntzrcl cntzsubg syl2anc
+      simprd syl simp3 subgsubcl syl3anc ) CKLZEBGMZLZFUJLZNZUJCOMLZUKULEFDPUJL
+      UMUIBAQZUNUIUKULRUMUKUOUIUKULSZUKCTLUOABCEGHIUAUDUEABCGHIUBUCUPUIUKULUFUJ
+      CDEFJUGUH $.
+  $}
+
+  ${
+    cntrsubcl.b $e |- B = ( Base ` M ) $.
+    cntrsubcl.z $e |- Z = ( Cntr ` M ) $.
+    cntrsubcl.m $e |- .- = ( -g ` M ) $.
+    $( The center of a group is closed under subtraction.  Ported from
+       theorem "Set.div__mem__center" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntrsubcl $p |- ( ( M e. Grp /\ X e. Z /\ Y e. Z ) -> ( X .- Y ) e. Z )
+        $=
+      ( cgrp wcel w3a co ccntz cfv ccntr eqid cntrval eqtr4i eleq2i cntzsubcl
+      syl3an2br syl3an3br eleqtrdi ) BJKZDFKZEFKZLDECMZABNOZOZFUGUEUFEUJKZUHUJK
+      ZUJFEUJBPOFABUIGUIQZRHSZTUFUEDUJKUKULUJFDUNTAABCDEUIGUMIUAUBUCUNUD $.
+  $}
+
+  ${
+    cntrmulgcl.b $e |- B = ( Base ` M ) $.
+    cntrmulgcl.z $e |- Z = ( Cntr ` M ) $.
+    cntrmulgcl.t $e |- .x. = ( .g ` M ) $.
+    $( The center of a monoid is closed under nonnegative multiples.  Ported
+       from theorem "Set.npow__mem__center" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Center).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntrmulgcl $p |- ( ( M e. Mnd /\ N e. NN0 /\ X e. Z ) -> ( N .x. X ) e.
+        Z ) $=
+      ( cmnd wcel csubmnd cfv cn0 co ccntz ccntr eqid cntrval eqtr4i ssid mpan2
+      wss cntzsubm eqeltrrid submmulgcl syl3an1 ) CJKZFCLMZKDNKEFKDEBOFKUHFACPM
+      ZMZUIUKCQMFACUJGUJRZSHTUHAAUCUKUIKAUAAACUJGULUDUBUEFBCDEIUFUG $.
+  $}
+
+  ${
+    $d v w x y B $.
+    $d v w x y M $.
+    $d v w x y N $.
+    $d v w x y S $.
+    $d v w x y Z $.
+    $d v w x y .+ $.
+    $d v w $.
+    cntrnmz.b $e |- B = ( Base ` M ) $.
+    cntrnmz.p $e |- .+ = ( +g ` M ) $.
+    cntrnmz.z $e |- Z = ( Cntr ` M ) $.
+    cntrnmz.n $e |- N = { x e. B |
+      A. y e. B ( ( x .+ y ) e. S <-> ( y .+ x ) e. S ) } $.
+    $( The center is contained in the normalizer of every set, with the
+       normalizer as in ~ elnmz .  Mathlib states it for groups.  Ported from
+       theorem "Subgroup.center__le__normalizer" in Lean's Mathlib
+       (Mathlib.GroupTheory.Subgroup.Center).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cntrnmz $p |- Z C_ N $=
+      ( vw vv cv wcel co wb wral wa ccntr cfv cntrss eqsstri sseli cntri eleq1d
+      ralrimiva jca elnmz sylibr ssriv ) MHGMOZHPZUMCPZUMNOZDQZEPUPUMDQZEPRZNCS
+      ZTUMGPUNUOUTHCUMHFUAUBCKCFIUCUDUEUNUSNCUNUPCPTUQURECDFUMUPHIJKUFUGUHUIABN
+      UMDEGCLUJUKUL $.
+  $}
+
+  ${
+    $d v w x y B $.
+    $d v w x y M $.
+    $d v w x y N $.
+    $d v w x y S $.
+    $d v w x y Z $.
+    $d v w x y .+ $.
+    $d v w $.
+    cntznmz.b $e |- B = ( Base ` M ) $.
+    cntznmz.p $e |- .+ = ( +g ` M ) $.
+    cntznmz.z $e |- Z = ( Cntz ` M ) $.
+    cntznmz.n $e |- N = { x e. B |
+      A. y e. B ( ( x .+ y ) e. S <-> ( y .+ x ) e. S ) } $.
+    $( In a group, the centralizer of a set is contained in its normalizer,
+       with the normalizer as in ~ elnmz .  Ported from theorem
+       "Subgroup.centralizer__le__normalizer" in Lean's Mathlib
+       (Mathlib.GroupTheory.Subgroup.Centralizer).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cntznmz $p |- ( M e. Grp -> ( Z ` S ) C_ N ) $=
+      ( vv wcel wa co wb wceq syl13anc syl3anc vw cgrp cfv cv wral simpr sselid
+      cntzssv simpllr cntzi syl2anc simplll simplr eqtrd grpcl grplcan eqeltrrd
+      grpass mpbid grprcan eqeltrd impbida ralrimiva elnmz sylanbrc ex ssrdv )
+      FUBNZUAEHUCZGVHUAUDZVINZVJGNZVHVKOZVJCNZVJMUDZDPZENZVOVJDPZENZQZMCUEVLVMV
+      ICVJCEFHIKUHZVHVKUFUGVMVTMCVMVOCNZOZVQVSWCVQOZVPVREWDVJVPDPZVJVRDPZRZVPVR
+      RZWDWEVPVJDPZWFWDVKVQWEWIRVHVKWBVQUIZWCVQUFZDEFVJVPHJKUJUKWDVHVNWBVNWIWFR
+      ZVHVKWBVQULZWDVICVJWAWJUGZVMWBVQUMZWNCDFVJVOVJIJURZSUNWDVHVPCNZVRCNZVNWGW
+      HQWMWDVHVNWBWQWMWNWOCDFVJVOIJUOZTWDVHWBVNWRWMWOWNCDFVOVJIJUOZTWNCDFVPVRVJ
+      IJUPSUSWKUQWCVSOZVPVREXAWIVRVJDPZRZWHXAWIWFXBXAVHVNWBVNWLVHVKWBVSULZXAVIC
+      VJWAVHVKWBVSUIZUGZVMWBVSUMZXFWPSXAVKVSWFXBRXEWCVSUFZDEFVJVRHJKUJUKUNXAVHW
+      QWRVNXCWHQXDXAVHVNWBWQXDXFXGWSTXAVHWBVNWRXDXGXFWTTXFCDFVPVRVJIJUTSUSXHVAV
+      BVCABMVJDEGCLVDVEVFVG $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -279211,6 +279211,837 @@ $)
   $}
 
   ${
+    drngmulinveq1.b $e |- B = ( Base ` R ) $.
+    drngmulinveq1.0 $e |- .0. = ( 0g ` R ) $.
+    drngmulinveq1.t $e |- .x. = ( .r ` R ) $.
+    drngmulinveq1.o $e |- .1. = ( 1r ` R ) $.
+    drngmulinveq1.i $e |- I = ( invr ` R ) $.
+    drngmulinveq1.r $e |- ( ph -> R e. DivRing ) $.
+    drngmulinveq1.x $e |- ( ph -> X e. B ) $.
+    drngmulinveq1.y $e |- ( ph -> Y e. B ) $.
+    drngmulinveq1.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( An element times the inverse of a nonzero element of a division ring
+       is the ring unity iff the two elements are equal.  Compare ~ drngdveq1 .
+       Ported from theorem "mul__inv__eq__one<HTML>&#8320;</HTML>" in Lean's
+       Mathlib (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngmulinveq1 $p |- ( ph -> ( ( X .x. ( I ` Y ) ) = .1. <-> X = Y ) )
+        $=
+      ( wceq wcel cdvr cfv co cui wne wa jca cdr wb eqid drngunit mpbird dvrval
+      syl syl2anc eqeq1d drngdveq1 bitr3d ) AGHCUAUBZUCZESGHFUBDUCZESGHSAUTVAEA
+      GBTHCUDUBZTZUTVASPAVCHBTZHIUEZUFZAVDVEQRUGACUHTVCVFUIOBCVBHIJVBUJZKUKUNUL
+      BUSCDVBFGHJLVGNUSUJZUMUOUPABUSCEGHIJKMVHOPQRUQUR $.
+  $}
+
+  ${
+    drnginvmuleq1.b $e |- B = ( Base ` R ) $.
+    drnginvmuleq1.0 $e |- .0. = ( 0g ` R ) $.
+    drnginvmuleq1.t $e |- .x. = ( .r ` R ) $.
+    drnginvmuleq1.o $e |- .1. = ( 1r ` R ) $.
+    drnginvmuleq1.i $e |- I = ( invr ` R ) $.
+    drnginvmuleq1.r $e |- ( ph -> R e. DivRing ) $.
+    drnginvmuleq1.x $e |- ( ph -> X e. B ) $.
+    drnginvmuleq1.x0 $e |- ( ph -> X =/= .0. ) $.
+    drnginvmuleq1.y $e |- ( ph -> Y e. B ) $.
+    $( The inverse of a nonzero element of a division ring times an element
+       is the ring unity iff the two elements are equal.  Compare ~
+       unitinvmuleq1 .  Ported from theorem
+       "inv__mul__eq__one<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drnginvmuleq1 $p |- ( ph -> ( ( ( I ` X ) .x. Y ) = .1. <-> X = Y ) )
+        $=
+      ( cui wcel cfv eqid drngringd wne wa jca wb drngunit mpbird unitinvmuleq1
+      cdr syl ) ABCDCSUAZEFGHJLMUMUBZNACOUCAGUMTZGBTZGIUDZUEZAUPUQPQUFACUKTUOUR
+      UGOBCUMGIJUNKUHULUIRUJ $.
+  $}
+
+  ${
+    drnglinveq.b $e |- B = ( Base ` R ) $.
+    drnglinveq.0 $e |- .0. = ( 0g ` R ) $.
+    drnglinveq.t $e |- .x. = ( .r ` R ) $.
+    drnglinveq.o $e |- .1. = ( 1r ` R ) $.
+    drnglinveq.i $e |- I = ( invr ` R ) $.
+    drnglinveq.r $e |- ( ph -> R e. DivRing ) $.
+    drnglinveq.x $e |- ( ph -> X e. B ) $.
+    drnglinveq.x0 $e |- ( ph -> X =/= .0. ) $.
+    drnglinveq.y $e |- ( ph -> Y e. B ) $.
+    $( A product with a nonzero element of a division ring on the right is
+       the ring unity iff the left factor is the inverse of that element.
+       Compare ~ unitlinveq .  Ported from theorem
+       "mul__eq__one__iff__eq__inv<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drnglinveq $p |- ( ph -> ( ( Y .x. X ) = .1. <-> Y = ( I ` X ) ) ) $=
+      ( cui wcel cfv drngringd wne wa jca cdr wb drngunit syl mpbird unitlinveq
+      eqid ) ABCDCSUAZEFGHJLMUMULZNACOUBAGUMTZGBTZGIUCZUDZAUPUQPQUEACUFTUOURUGO
+      BCUMGIJUNKUHUIUJRUK $.
+  $}
+
+  ${
+    drngrinveq.b $e |- B = ( Base ` R ) $.
+    drngrinveq.0 $e |- .0. = ( 0g ` R ) $.
+    drngrinveq.t $e |- .x. = ( .r ` R ) $.
+    drngrinveq.o $e |- .1. = ( 1r ` R ) $.
+    drngrinveq.i $e |- I = ( invr ` R ) $.
+    drngrinveq.r $e |- ( ph -> R e. DivRing ) $.
+    drngrinveq.x $e |- ( ph -> X e. B ) $.
+    drngrinveq.x0 $e |- ( ph -> X =/= .0. ) $.
+    drngrinveq.y $e |- ( ph -> Y e. B ) $.
+    $( A product with a nonzero element of a division ring on the left is
+       the ring unity iff the right factor is the inverse of that element.
+       Compare ~ unitrinveq .  Ported from theorem
+       "mul__eq__one__iff__inv__eq<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngrinveq $p |- ( ph -> ( ( X .x. Y ) = .1. <-> ( I ` X ) = Y ) ) $=
+      ( cui wcel cfv drngringd wne wa jca cdr wb drngunit syl mpbird unitrinveq
+      eqid ) ABCDCSUAZEFGHJLMUMULZNACOUBAGUMTZGBTZGIUCZUDZAUPUQPQUEACUFTUOURUGO
+      BCUMGIJUNKUHUIUJRUK $.
+  $}
+
+  ${
+    drngeqmulinv.b $e |- B = ( Base ` R ) $.
+    drngeqmulinv.0 $e |- .0. = ( 0g ` R ) $.
+    drngeqmulinv.t $e |- .x. = ( .r ` R ) $.
+    drngeqmulinv.i $e |- I = ( invr ` R ) $.
+    drngeqmulinv.r $e |- ( ph -> R e. DivRing ) $.
+    drngeqmulinv.x $e |- ( ph -> X e. B ) $.
+    drngeqmulinv.x0 $e |- ( ph -> X =/= .0. ) $.
+    drngeqmulinv.y $e |- ( ph -> Y e. B ) $.
+    drngeqmulinv.z $e |- ( ph -> Z e. B ) $.
+    $( An element equals another element times the inverse of a nonzero
+       element of a division ring iff the first element times the nonzero
+       element is the second.  Compare ~ uniteqmulinv .  Ported from theorem
+       "eq__mul__inv__iff__mul__eq<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngeqmulinv $p |- ( ph -> ( Y = ( Z .x. ( I ` X ) ) <-> ( Y .x. X ) =
+        Z ) ) $=
+      ( cui wcel cfv eqid drngringd wne wa jca cdr wb drngunit syl uniteqmulinv
+      mpbird ) ABCDCSUAZEFGIJLUMUBZMACNUCAFUMTZFBTZFHUDZUEZAUPUQOPUFACUGTUOURUH
+      NBCUMFHJUNKUIUJULQRUK $.
+  $}
+
+  ${
+    drngeqinvmul.b $e |- B = ( Base ` R ) $.
+    drngeqinvmul.0 $e |- .0. = ( 0g ` R ) $.
+    drngeqinvmul.t $e |- .x. = ( .r ` R ) $.
+    drngeqinvmul.i $e |- I = ( invr ` R ) $.
+    drngeqinvmul.r $e |- ( ph -> R e. DivRing ) $.
+    drngeqinvmul.x $e |- ( ph -> X e. B ) $.
+    drngeqinvmul.x0 $e |- ( ph -> X =/= .0. ) $.
+    drngeqinvmul.y $e |- ( ph -> Y e. B ) $.
+    drngeqinvmul.z $e |- ( ph -> Z e. B ) $.
+    $( An element equals the inverse of a nonzero element of a division ring
+       times another element iff the nonzero element times the first element is
+       the second.  Compare ~ uniteqinvmul .  Ported from theorem
+       "eq__inv__mul__iff__mul__eq<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngeqinvmul $p |- ( ph -> ( Y = ( ( I ` X ) .x. Z ) <-> ( X .x. Y ) =
+        Z ) ) $=
+      ( cui wcel cfv eqid drngringd wne wa jca cdr wb drngunit syl uniteqinvmul
+      mpbird ) ABCDCSUAZEFGIJLUMUBZMACNUCAFUMTZFBTZFHUDZUEZAUPUQOPUFACUGTUOURUH
+      NBCUMFHJUNKUIUJULQRUK $.
+  $}
+
+  ${
+    drngdv11.b $e |- B = ( Base ` R ) $.
+    drngdv11.0 $e |- .0. = ( 0g ` R ) $.
+    drngdv11.d $e |- ./ = ( /r ` R ) $.
+    drngdv11.r $e |- ( ph -> R e. DivRing ) $.
+    drngdv11.x $e |- ( ph -> X e. B ) $.
+    drngdv11.y $e |- ( ph -> Y e. B ) $.
+    drngdv11.z $e |- ( ph -> Z e. B ) $.
+    drngdv11.z0 $e |- ( ph -> Z =/= .0. ) $.
+    $( Division by a nonzero element of a division ring is one-to-one.
+       Compare ~ dvr11 .  Ported from theorem
+       "div__left__inj<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngdv11 $p |- ( ph -> ( ( X ./ Z ) = ( Y ./ Z ) <-> X = Y ) ) $=
+      ( cui cfv eqid wcel drngringd wne wa jca cdr wb drngunit syl mpbird dvr11
+      ) ABCDDQRZEFHIUKSZKADLUAMNAHUKTZHBTZHGUBZUCZAUNUOOPUDADUETUMUPUFLBDUKHGIU
+      LJUGUHUIUJ $.
+  $}
+
+  ${
+    drngdvcan5.b $e |- B = ( Base ` R ) $.
+    drngdvcan5.0 $e |- .0. = ( 0g ` R ) $.
+    drngdvcan5.t $e |- .x. = ( .r ` R ) $.
+    drngdvcan5.d $e |- ./ = ( /r ` R ) $.
+    drngdvcan5.r $e |- ( ph -> R e. DivRing ) $.
+    drngdvcan5.x $e |- ( ph -> X e. B ) $.
+    drngdvcan5.y $e |- ( ph -> Y e. B ) $.
+    drngdvcan5.y0 $e |- ( ph -> Y =/= .0. ) $.
+    drngdvcan5.z $e |- ( ph -> Z e. B ) $.
+    drngdvcan5.z0 $e |- ( ph -> Z =/= .0. ) $.
+    $( Cancel a common nonzero right factor of the dividend and the divisor
+       in a division ring.  In Mathlib the divisor may be zero as well, since
+       there the inverse of zero is zero.  Compare ~ dvrcan5 .  Ported from
+       theorem "mul__div__mul__right" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngdvcan5 $p |- ( ph -> ( ( X .x. Z ) ./ ( Y .x. Z ) ) = ( X ./ Y ) )
+        $=
+      ( wcel co wceq drngringd crg cui cfv wne jca cdr eqid drngunit syl mpbird
+      wa wb syl3anc ringassd dvrcan1 oveq1d eqtr3d ringcld unitmulcl dvreqmul
+      dvrcl ) AFIEUAZGIEUAZCUAFGCUAZUBVGVFEUAZVEUBAVGGEUAZIEUAVHVEABDEVGGIJLADN
+      UCZADUDTZFBTZGDUEUFZTZVGBTVJOAVNGBTZGHUGZUNZAVOVPPQUHADUITZVNVQUONBDVMGHJ
+      VMUJZKUKULUMZBCDVMFGJVSMVDUPZPRUQAVIFIEAVKVLVNVIFUBVJOVTBCDEVMFGJVSMLURUP
+      USUTABCDEVMVEVFVGJLVSMVJABDEFIJLVJORVAAVKVNIVMTZVFVMTVJVTAWBIBTZIHUGZUNZA
+      WCWDRSUHAVRWBWEUONBDVMIHJVSKUKULUMDEVMGIVSLVBUPWAVCUM $.
+  $}
+
+  ${
+    drngmul1dv.b $e |- B = ( Base ` R ) $.
+    drngmul1dv.0 $e |- .0. = ( 0g ` R ) $.
+    drngmul1dv.t $e |- .x. = ( .r ` R ) $.
+    drngmul1dv.o $e |- .1. = ( 1r ` R ) $.
+    drngmul1dv.d $e |- ./ = ( /r ` R ) $.
+    drngmul1dv.r $e |- ( ph -> R e. DivRing ) $.
+    drngmul1dv.x $e |- ( ph -> X e. B ) $.
+    drngmul1dv.x0 $e |- ( ph -> X =/= .0. ) $.
+    $( A nonzero element of a division ring times the ring unity divided by
+       it is the ring unity.  Compare ~ ringinvdv .  Ported from theorem
+       "mul__one__div__cancel" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngmul1dv $p |- ( ph -> ( X .x. ( .1. ./ X ) ) = .1. ) $=
+      ( cfv co wcel eqid cinvr crg cui drngringd wne wa jca cdr wb drngunit syl
+      wceq mpbird ringinvdv syl2anc oveq2d drnginvrrd eqtr3d ) AGGDUAQZQZERGFGC
+      RZERFAUTVAGEADUBSGDUCQZSZUTVAULADNUDAVCGBSZGHUEZUFZAVDVEOPUGADUHSVCVFUINB
+      DVBGHIVBTZJUJUKUMBCDVBFUSGIVGMLUSTZUNUOUPABDEFUSGHIJKLVHNOPUQUR $.
+  $}
+
+  ${
+    drng1dvmul.b $e |- B = ( Base ` R ) $.
+    drng1dvmul.0 $e |- .0. = ( 0g ` R ) $.
+    drng1dvmul.t $e |- .x. = ( .r ` R ) $.
+    drng1dvmul.o $e |- .1. = ( 1r ` R ) $.
+    drng1dvmul.d $e |- ./ = ( /r ` R ) $.
+    drng1dvmul.r $e |- ( ph -> R e. DivRing ) $.
+    drng1dvmul.x $e |- ( ph -> X e. B ) $.
+    drng1dvmul.x0 $e |- ( ph -> X =/= .0. ) $.
+    $( The ring unity divided by a nonzero element of a division ring, times
+       that element, is the ring unity.  Compare ~ drngdvcan1 .  Ported from
+       theorem "one__div__mul__cancel" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drng1dvmul $p |- ( ph -> ( ( .1. ./ X ) .x. X ) = .1. ) $=
+      ( drngringd ringidcld drngdvcan1 ) ABCDEFGHIJKMNABDFILADNQROPS $.
+  $}
+
+  ${
+    drngmulmuldv.b $e |- B = ( Base ` R ) $.
+    drngmulmuldv.0 $e |- .0. = ( 0g ` R ) $.
+    drngmulmuldv.t $e |- .x. = ( .r ` R ) $.
+    drngmulmuldv.o $e |- .1. = ( 1r ` R ) $.
+    drngmulmuldv.d $e |- ./ = ( /r ` R ) $.
+    drngmulmuldv.r $e |- ( ph -> R e. DivRing ) $.
+    drngmulmuldv.x $e |- ( ph -> X e. B ) $.
+    drngmulmuldv.y $e |- ( ph -> Y e. B ) $.
+    drngmulmuldv.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( Multiplying by a nonzero element of a division ring and then by the
+       ring unity divided by it gives back the original element.  Compare ~
+       drngasscan4 .  Ported from theorem "mul__mul__div" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drngmulmuldv $p |- ( ph -> X = ( ( X .x. Y ) .x. ( .1. ./ Y ) ) ) $=
+      ( co wcel cinvr cfv eqid drngasscan4 crg cui wceq drngringd wne wa jca wb
+      cdr drngunit syl mpbird ringinvdv syl2anc oveq2d eqtr3d ) AGHESZHDUAUBZUB
+      ZESGVAFHCSZESABDEVBHGIJKLVBUCZOQRPUDAVCVDVAEADUETHDUFUBZTZVCVDUGADOUHAVGH
+      BTZHIUIZUJZAVHVIQRUKADUMTVGVJULOBDVFHIJVFUCZKUNUOUPBCDVFFVBHJVKNMVEUQURUS
+      UT $.
+  $}
+
+  ${
+    drng0dv.b $e |- B = ( Base ` R ) $.
+    drng0dv.0 $e |- .0. = ( 0g ` R ) $.
+    drng0dv.d $e |- ./ = ( /r ` R ) $.
+    drng0dv.r $e |- ( ph -> R e. DivRing ) $.
+    drng0dv.x $e |- ( ph -> X e. B ) $.
+    drng0dv.x0 $e |- ( ph -> X =/= .0. ) $.
+    $( Zero divided by a nonzero element of a division ring is zero.  In
+       Mathlib the divisor may be zero as well, since there the inverse of zero
+       is zero.  Ported from theorem "zero__div" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    drng0dv $p |- ( ph -> ( .0. ./ X ) = .0. ) $=
+      ( co cinvr cfv cmulr wcel cui syl eqid wceq crg drngringd ring0cl wne jca
+      wa cdr wb drngunit mpbird dvrval syl2anc drnginvrcld ringlzd eqtrd ) AFEC
+      MZFEDNOZOZDPOZMZFAFBQZEDROZQZUQVAUAADUBQVBADJUCZBDFGHUDSAVDEBQZEFUEZUGZAV
+      FVGKLUFADUHQVDVHUIJBDVCEFGVCTZHUJSUKBCDUTVCURFEGUTTZVIURTZIULUMABDUTUSFGV
+      JHVEABDUREFGHVKJKLUNUOUP $.
+  $}
+
+  ${
+    crngdvmul.b $e |- B = ( Base ` R ) $.
+    crngdvmul.t $e |- .x. = ( .r ` R ) $.
+    crngdvmul.u $e |- U = ( Unit ` R ) $.
+    crngdvmul.d $e |- ./ = ( /r ` R ) $.
+    crngdvmul.c $e |- ( ph -> R e. CRing ) $.
+    crngdvmul.x $e |- ( ph -> X e. B ) $.
+    crngdvmul.yu $e |- ( ph -> Y e. U ) $.
+    crngdvmul.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ring, a quotient by a unit times an element is the
+       product divided by the unit.  Compare ~ dvrass .  Ported from theorem
+       "divp__mul__eq__mul__divp" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    crngdvmul $p |- ( ph -> ( ( X ./ Y ) .x. Z ) = ( ( X .x. Z ) ./ Y ) )
+        $=
+      ( co wcel crngcomd crg crngringd dvrcl wceq dvrass syl13anc eqtr4d oveq1d
+      syl3anc eqtrd ) AGHCRZIERZIGERZHCRZGIERZHCRAULIUKERZUNABDEUKIJKNADUASZGBS
+      ZHFSZUKBSADNUBZOPBCDFGHJLMUCUIQTAUQIBSURUSUNUPUDUTQOPBCDEFIGHJLMKUEUFUGAU
+      MUOHCABDEIGJKNQOTUHUJ $.
+  $}
+
+  ${
+    crngdveqdv.b $e |- B = ( Base ` R ) $.
+    crngdveqdv.t $e |- .x. = ( .r ` R ) $.
+    crngdveqdv.u $e |- U = ( Unit ` R ) $.
+    crngdveqdv.d $e |- ./ = ( /r ` R ) $.
+    crngdveqdv.c $e |- ( ph -> R e. CRing ) $.
+    crngdveqdv.x $e |- ( ph -> X e. B ) $.
+    crngdveqdv.yu $e |- ( ph -> Y e. U ) $.
+    crngdveqdv.z $e |- ( ph -> Z e. B ) $.
+    crngdveqdv.wu $e |- ( ph -> W e. U ) $.
+    $( Two quotients by units of a commutative ring are equal iff the cross
+       products are equal.  Ported from theorem "divp__eq__divp__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    crngdveqdv $p |- ( ph -> ( ( X ./ Y ) = ( Z ./ W ) <-> ( X .x. W ) = (
+        Z .x. Y ) ) ) $=
+      ( co wceq crngringd crg wcel syl3anc dvreqmul unitcl syl crngdvmul eqeq1d
+      dvrcl ringcld 3bitrd ) AHICTJGCTZUAUNIETZHUAJIETZGCTZHUAHGETUPUAABCDEFHIU
+      NKLMNADOUBZPQADUCUDJBUDGFUDUNBUDURRSBCDFJGKMNUKUEUFAUOUQHABCDEFJGIKLMNORS
+      AIFUDIBUDQBDFIKMUGUHZUIUJABCDEFUPGHKLMNURABDEJIKLURRUSULSPUFUM $.
+  $}
+
+  ${
+    crngmulinveq.b $e |- B = ( Base ` R ) $.
+    crngmulinveq.t $e |- .x. = ( .r ` R ) $.
+    crngmulinveq.u $e |- U = ( Unit ` R ) $.
+    crngmulinveq.i $e |- I = ( invr ` R ) $.
+    crngmulinveq.c $e |- ( ph -> R e. CRing ) $.
+    crngmulinveq.x $e |- ( ph -> X e. B ) $.
+    crngmulinveq.yu $e |- ( ph -> Y e. U ) $.
+    crngmulinveq.z $e |- ( ph -> Z e. B ) $.
+    crngmulinveq.wu $e |- ( ph -> W e. U ) $.
+    $( Two elements of a commutative ring times inverses of units are equal
+       iff the cross products are equal.  Compare ~ crngdveqdv .  Ported from
+       theorem "Units.mul__inv__eq__mul__inv__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    crngmulinveq $p |- ( ph -> ( ( X .x. ( I ` Y ) ) = ( Z .x. ( I ` W ) )
+        <-> ( X .x. W ) = ( Z .x. Y ) ) ) $=
+      ( co cdvr cfv wceq wcel eqid dvrval syl2anc eqeq12d crngdveqdv bitr3d ) A
+      HICUAUBZTZJGUKTZUCHIFUBDTZJGFUBDTZUCHGDTJIDTUCAULUNUMUOAHBUDIEUDULUNUCPQB
+      UKCDEFHIKLMNUKUEZUFUGAJBUDGEUDUMUOUCRSBUKCDEFJGKLMNUPUFUGUHABUKCDEGHIJKLM
+      UPOPQRSUIUJ $.
+  $}
+
+  ${
+    crngdvadd.b $e |- B = ( Base ` R ) $.
+    crngdvadd.t $e |- .x. = ( .r ` R ) $.
+    crngdvadd.u $e |- U = ( Unit ` R ) $.
+    crngdvadd.p $e |- .+ = ( +g ` R ) $.
+    crngdvadd.d $e |- ./ = ( /r ` R ) $.
+    crngdvadd.c $e |- ( ph -> R e. CRing ) $.
+    crngdvadd.x $e |- ( ph -> X e. B ) $.
+    crngdvadd.yu $e |- ( ph -> Y e. U ) $.
+    crngdvadd.z $e |- ( ph -> Z e. B ) $.
+    crngdvadd.wu $e |- ( ph -> W e. U ) $.
+    $( Add two quotients by units of a commutative ring over the product of
+       the units.  Compare ~ rdivmuldivd .  Ported from theorem
+       "Units.divp__add__divp" in Lean's Mathlib (Mathlib.Algebra.Ring.Units).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    crngdvadd $p |- ( ph -> ( ( X ./ Y ) .+ ( Z ./ W ) ) = ( ( ( X .x. W )
+        .+ ( Y .x. Z ) ) ./ ( Y .x. W ) ) ) $=
+      ( co crg wcel wceq crngringd unitcl syl ringcld unitmulcl dvrdir syl13anc
+      syl3anc dvrcl ringassd dvrcan1 oveq1d eqtr3d dvreqmul mpbird eqtrd eqcomd
+      crngcomd oveq12d ) AIHFUBZJKFUBZDUBJHFUBZCUBZIJCUBZKHCUBZDUBZAVHVEVGCUBZV
+      FVGCUBZDUBZVKAEUCUDZVEBUDVFBUDVGGUDZVHVNUEAEQUFZABEFIHLMVQRAHGUDZHBUDUABE
+      GHLNUGUHZUIZABEFJKLMVQAJGUDZJBUDSBEGJLNUGUHZTUIAVOWAVRVPVQSUAEFGJHNMUJUMZ
+      BCDEGVEVFVGLNOPUKULAVLVIVMVJDAVLVIUEVIVGFUBZVEUEAVIJFUBZHFUBWDVEABEFVIJHL
+      MVQAVOIBUDZWAVIBUDVQRSBCEGIJLNPUNUMZWBVSUOAWEIHFAVOWFWAWEIUEVQRSBCEFGIJLN
+      PMUPUMUQURABCEFGVEVGVILMNPVQVTWCWGUSUTAVMKJFUBZHJFUBZCUBZVJAVFWHVGWICABEF
+      JKLMQWBTVCABEFJHLMQWBVSVCVDAWJVJUEVJWIFUBZWHUEAVJHFUBZJFUBWKWHABEFVJHJLMV
+      QAVOKBUDZVRVJBUDVQTUABCEGKHLNPUNUMZVSWBUOAWLKJFAVOWMVRWLKUEVQTUABCEFGKHLN
+      PMUPUMUQURABCEFGWHWIVJLMNPVQABEFKJLMVQTWBUIAVOVRWAWIGUDVQUASEFGHJNMUJUMWN
+      USUTVAVDVAVB $.
+  $}
+
+  ${
+    crngdvsub.b $e |- B = ( Base ` R ) $.
+    crngdvsub.t $e |- .x. = ( .r ` R ) $.
+    crngdvsub.u $e |- U = ( Unit ` R ) $.
+    crngdvsub.m $e |- .- = ( -g ` R ) $.
+    crngdvsub.d $e |- ./ = ( /r ` R ) $.
+    crngdvsub.c $e |- ( ph -> R e. CRing ) $.
+    crngdvsub.x $e |- ( ph -> X e. B ) $.
+    crngdvsub.yu $e |- ( ph -> Y e. U ) $.
+    crngdvsub.z $e |- ( ph -> Z e. B ) $.
+    crngdvsub.wu $e |- ( ph -> W e. U ) $.
+    $( Subtract two quotients by units of a commutative ring over the
+       product of the units.  Compare ~ crngdvadd .  Ported from theorem
+       "Units.divp__sub__divp" in Lean's Mathlib (Mathlib.Algebra.Ring.Units).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    crngdvsub $p |- ( ph -> ( ( X ./ Y ) .- ( Z ./ W ) ) = ( ( ( X .x. W )
+        .- ( Y .x. Z ) ) ./ ( Y .x. W ) ) ) $=
+      ( crngringd wcel unitcl syl ringcld crg unitmulcl syl3anc dvrsubdir dvrcl
+      co ringassd dvrcan1 oveq1d eqtr3d dvreqmul mpbird crngcomd oveq12d eqcomd
+      wceq eqtrd ) AIHEULZJKEULZGULJHEULZCULZIJCULZKHCULZGULZAVGVDVFCULZVEVFCUL
+      ZGULVJABCDFGVDVEVFLNPOADQUBZABDEIHLMVMRAHFUCZHBUCUABDFHLNUDUEZUFZABDEJKLM
+      VMAJFUCZJBUCSBDFJLNUDUEZTUFADUGUCZVQVNVFFUCVMSUADEFJHNMUHUIZUJAVKVHVLVIGA
+      VKVHVBVHVFEULZVDVBAVHJEULZHEULWAVDABDEVHJHLMVMAVSIBUCZVQVHBUCVMRSBCDFIJLN
+      PUKUIZVRVOUMAWBIHEAVSWCVQWBIVBVMRSBCDEFIJLNPMUNUIUOUPABCDEFVDVFVHLMNPVMVP
+      VTWDUQURAVLKJEULZHJEULZCULZVIAVEWEVFWFCABDEJKLMQVRTUSABDEJHLMQVRVOUSUTAWG
+      VIVBVIWFEULZWEVBAVIHEULZJEULWHWEABDEVIHJLMVMAVSKBUCZVNVIBUCVMTUABCDFKHLNP
+      UKUIZVOVRUMAWIKJEAVSWJVNWIKVBVMTUABCDEFKHLNPMUNUIUOUPABCDEFWEWFVILMNPVMAB
+      DEKJLMVMTVRUFAVSVNVQWFFUCVMUASDEFHJNMUHUIWKUQURVCUTVCVA $.
+  $}
+
+  ${
+    fldmuldvcanl.b $e |- B = ( Base ` R ) $.
+    fldmuldvcanl.0 $e |- .0. = ( 0g ` R ) $.
+    fldmuldvcanl.t $e |- .x. = ( .r ` R ) $.
+    fldmuldvcanl.d $e |- ./ = ( /r ` R ) $.
+    fldmuldvcanl.f $e |- ( ph -> R e. Field ) $.
+    fldmuldvcanl.x $e |- ( ph -> X e. B ) $.
+    fldmuldvcanl.x0 $e |- ( ph -> X =/= .0. ) $.
+    fldmuldvcanl.y $e |- ( ph -> Y e. B ) $.
+    $( In a field, a product divided by its nonzero left factor is the right
+       factor.  Compare ~ drngdvcan3 .  Ported from theorem
+       "mul__div__cancel__left<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fldmuldvcanl $p |- ( ph -> ( ( X .x. Y ) ./ X ) = Y ) $=
+      ( co fldcrngd crngcomd oveq1d flddrngd drngdvcan3 eqtrd ) AFGEQZFCQGFEQZF
+      CQGAUDUEFCABDEFGIKADMRNPSTABCDEGFHIJKLADMUAPNOUBUC $.
+  $}
+
+  ${
+    flddvcan2.b $e |- B = ( Base ` R ) $.
+    flddvcan2.0 $e |- .0. = ( 0g ` R ) $.
+    flddvcan2.t $e |- .x. = ( .r ` R ) $.
+    flddvcan2.d $e |- ./ = ( /r ` R ) $.
+    flddvcan2.f $e |- ( ph -> R e. Field ) $.
+    flddvcan2.x $e |- ( ph -> X e. B ) $.
+    flddvcan2.x0 $e |- ( ph -> X =/= .0. ) $.
+    flddvcan2.y $e |- ( ph -> Y e. B ) $.
+    $( In a field, a nonzero element times a quotient by it is the dividend.
+       Compare ~ drngdvcan1 .  Ported from theorem
+       "mul__div__cancel<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flddvcan2 $p |- ( ph -> ( X .x. ( Y ./ X ) ) = Y ) $=
+      ( co fldcrngd crg wcel cui cfv flddrngd drngringd wne wa jca cdr drngunit
+      wb eqid syl mpbird dvrcl syl3anc crngcomd drngdvcan1 eqtrd ) AFGFCQZEQUSF
+      EQGABDEFUSIKADMRNADSTGBTFDUAUBZTZUSBTADADMUCZUDPAVAFBTZFHUEZUFZAVCVDNOUGA
+      DUHTVAVEUJVBBDUTFHIUTUKZJUIULUMBCDUTGFIVFLUNUOUPABCDEGFHIJKLVBPNOUQUR $.
+  $}
+
+  ${
+    flddvcan5l.b $e |- B = ( Base ` R ) $.
+    flddvcan5l.0 $e |- .0. = ( 0g ` R ) $.
+    flddvcan5l.t $e |- .x. = ( .r ` R ) $.
+    flddvcan5l.d $e |- ./ = ( /r ` R ) $.
+    flddvcan5l.f $e |- ( ph -> R e. Field ) $.
+    flddvcan5l.x $e |- ( ph -> X e. B ) $.
+    flddvcan5l.y $e |- ( ph -> Y e. B ) $.
+    flddvcan5l.y0 $e |- ( ph -> Y =/= .0. ) $.
+    flddvcan5l.z $e |- ( ph -> Z e. B ) $.
+    flddvcan5l.z0 $e |- ( ph -> Z =/= .0. ) $.
+    $( Cancel a common nonzero left factor of the dividend and the divisor
+       in a field.  In Mathlib the divisor may be zero as well, since there the
+       inverse of zero is zero.  Compare ~ drngdvcan5 .  Ported from theorem
+       "mul__div__mul__left" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flddvcan5l $p |- ( ph -> ( ( Z .x. X ) ./ ( Z .x. Y ) ) = ( X ./ Y ) )
+        $=
+      ( co fldcrngd crngcomd oveq12d flddrngd drngdvcan5 eqtrd ) AIFETZIGETZCTF
+      IETZGIETZCTFGCTAUGUIUHUJCABDEIFJLADNUAZROUBABDEIGJLUKRPUBUCABCDEFGHIJKLMA
+      DNUDOPQRSUEUF $.
+  $}
+
+  ${
+    flddveqdv.b $e |- B = ( Base ` R ) $.
+    flddveqdv.0 $e |- .0. = ( 0g ` R ) $.
+    flddveqdv.t $e |- .x. = ( .r ` R ) $.
+    flddveqdv.d $e |- ./ = ( /r ` R ) $.
+    flddveqdv.f $e |- ( ph -> R e. Field ) $.
+    flddveqdv.x $e |- ( ph -> X e. B ) $.
+    flddveqdv.y $e |- ( ph -> Y e. B ) $.
+    flddveqdv.y0 $e |- ( ph -> Y =/= .0. ) $.
+    flddveqdv.z $e |- ( ph -> Z e. B ) $.
+    flddveqdv.w $e |- ( ph -> W e. B ) $.
+    flddveqdv.w0 $e |- ( ph -> W =/= .0. ) $.
+    $( Two quotients by nonzero elements of a field are equal iff the cross
+       products are equal.  Compare ~ crngdveqdv .  Ported from theorem
+       "div__eq__div__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flddveqdv $p |- ( ph -> ( ( X ./ Y ) = ( Z ./ W ) <-> ( X .x. W ) = ( Z
+        .x. Y ) ) ) $=
+      ( cui cfv eqid fldcrngd wcel wne jca cdr flddrngd drngunit syl crngdveqdv
+      wa wb mpbird ) ABCDEDUBUCZFGHJKMUQUDZNADOUEPAHUQUFZHBUFZHIUGZUNZAUTVAQRUH
+      ADUIUFZUSVBUOADOUJZBDUQHIKURLUKULUPSAFUQUFZFBUFZFIUGZUNZAVFVGTUAUHAVCVEVH
+      UOVDBDUQFIKURLUKULUPUM $.
+  $}
+
+  ${
+    fldmulinveq.b $e |- B = ( Base ` R ) $.
+    fldmulinveq.0 $e |- .0. = ( 0g ` R ) $.
+    fldmulinveq.t $e |- .x. = ( .r ` R ) $.
+    fldmulinveq.i $e |- I = ( invr ` R ) $.
+    fldmulinveq.f $e |- ( ph -> R e. Field ) $.
+    fldmulinveq.x $e |- ( ph -> X e. B ) $.
+    fldmulinveq.y $e |- ( ph -> Y e. B ) $.
+    fldmulinveq.y0 $e |- ( ph -> Y =/= .0. ) $.
+    fldmulinveq.z $e |- ( ph -> Z e. B ) $.
+    fldmulinveq.w $e |- ( ph -> W e. B ) $.
+    fldmulinveq.w0 $e |- ( ph -> W =/= .0. ) $.
+    $( Two elements of a field times inverses of nonzero elements are equal
+       iff the cross products are equal.  Compare ~ crngmulinveq .  Ported from
+       theorem "mul__inv__eq__mul__inv__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fldmulinveq $p |- ( ph -> ( ( X .x. ( I ` Y ) ) = ( Z .x. ( I ` W ) )
+        <-> ( X .x. W ) = ( Z .x. Y ) ) ) $=
+      ( cui cfv eqid fldcrngd wcel wne wa jca wb flddrngd drngunit crngmulinveq
+      cdr syl mpbird ) ABCDCUBUCZEFGHJKMUQUDZNACOUEPAHUQUFZHBUFZHIUGZUHZAUTVAQR
+      UIACUNUFZUSVBUJACOUKZBCUQHIKURLULUOUPSAFUQUFZFBUFZFIUGZUHZAVFVGTUAUIAVCVE
+      VHUJVDBCUQFIKURLULUOUPUM $.
+  $}
+
+  ${
+    flddvdvcan.b $e |- B = ( Base ` R ) $.
+    flddvdvcan.0 $e |- .0. = ( 0g ` R ) $.
+    flddvdvcan.d $e |- ./ = ( /r ` R ) $.
+    flddvdvcan.f $e |- ( ph -> R e. Field ) $.
+    flddvdvcan.x $e |- ( ph -> X e. B ) $.
+    flddvdvcan.x0 $e |- ( ph -> X =/= .0. ) $.
+    flddvdvcan.y $e |- ( ph -> Y e. B ) $.
+    flddvdvcan.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( Dividing a nonzero element of a field by a quotient of it gives the
+       divisor of that quotient.  In Mathlib the inner divisor may be zero as
+       well, since there the inverse of zero is zero.  Ported from theorem
+       "div__div__cancel<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flddvdvcan $p |- ( ph -> ( X ./ ( X ./ Y ) ) = Y ) $=
+      ( co wceq cfv wcel mpbird cmulr eqid flddvcan2 cui flddrngd drngringd crg
+      wne wa jca cdr wb drngunit syl unitdvcl syl3anc dvreqmul ) AEEFCPZCPFQFUR
+      DUARZPEQABCDUSFEGHIUSUBZJKNOLUCABCDUSDUDRZEURFHUTVAUBZJADADKUEZUFZLADUGSE
+      VASZFVASZURVASVDAVEEBSZEGUHZUIZAVGVHLMUJADUKSZVEVIULVCBDVAEGHVBIUMUNTAVFF
+      BSZFGUHZUIZAVKVLNOUJAVJVFVMULVCBDVAFGHVBIUMUNTCDVAEFVBJUOUPNUQT $.
+  $}
+
+  ${
+    flddvmcan.b $e |- B = ( Base ` R ) $.
+    flddvmcan.0 $e |- .0. = ( 0g ` R ) $.
+    flddvmcan.t $e |- .x. = ( .r ` R ) $.
+    flddvmcan.i $e |- I = ( invr ` R ) $.
+    flddvmcan.d $e |- ./ = ( /r ` R ) $.
+    flddvmcan.f $e |- ( ph -> R e. Field ) $.
+    flddvmcan.x $e |- ( ph -> X e. B ) $.
+    flddvmcan.x0 $e |- ( ph -> X =/= .0. ) $.
+    flddvmcan.y $e |- ( ph -> Y e. B ) $.
+    flddvmcan.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( Dividing a nonzero element of a field by a product starting with it
+       gives the inverse of the other factor.  Compare ~ drngdvmcan .  Ported
+       from theorem "div__mul__cancel__left<HTML>&#8320;</HTML>" in Lean's
+       Mathlib (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flddvmcan $p |- ( ph -> ( X ./ ( X .x. Y ) ) = ( I ` Y ) ) $=
+      ( co cfv fldcrngd crngcomd oveq2d flddrngd drngdvmcan eqtrd ) AGGHETZCTGH
+      GETZCTHFUAAUHUIGCABDEGHJLADOUBPRUCUDABCDEFHGIJKLMNADOUERSPQUFUG $.
+  $}
+
+  ${
+    flddvdvcanl.b $e |- B = ( Base ` R ) $.
+    flddvdvcanl.0 $e |- .0. = ( 0g ` R ) $.
+    flddvdvcanl.i $e |- I = ( invr ` R ) $.
+    flddvdvcanl.d $e |- ./ = ( /r ` R ) $.
+    flddvdvcanl.f $e |- ( ph -> R e. Field ) $.
+    flddvdvcanl.x $e |- ( ph -> X e. B ) $.
+    flddvdvcanl.x0 $e |- ( ph -> X =/= .0. ) $.
+    flddvdvcanl.y $e |- ( ph -> Y e. B ) $.
+    flddvdvcanl.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( Dividing a quotient by its nonzero dividend in a field gives the
+       inverse of the divisor.  Ported from theorem
+       "div__div__cancel__left<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flddvdvcanl $p |- ( ph -> ( ( X ./ Y ) ./ X ) = ( I ` Y ) ) $=
+      ( co cfv wcel cmulr cui flddrngd drngringd wne wa jca cdr wb drngunit syl
+      eqid mpbird dvrdiv flddvmcan eqtrd ) AFGCRFCRFFGDUASZRCRGESABCDUQDUBSZFGF
+      IUQULZURULZLADADMUCZUDNAGURTZGBTZGHUEZUFZAVCVDPQUGADUHTZVBVEUIVABDURGHIUT
+      JUJUKUMAFURTZFBTZFHUEZUFZAVHVINOUGAVFVGVJUIVABDURFHIUTJUJUKUMUNABCDUQEFGH
+      IJUSKLMNOPQUOUP $.
+  $}
+
+  ${
+    flddvmul.b $e |- B = ( Base ` R ) $.
+    flddvmul.0 $e |- .0. = ( 0g ` R ) $.
+    flddvmul.t $e |- .x. = ( .r ` R ) $.
+    flddvmul.d $e |- ./ = ( /r ` R ) $.
+    flddvmul.f $e |- ( ph -> R e. Field ) $.
+    flddvmul.x $e |- ( ph -> X e. B ) $.
+    flddvmul.y $e |- ( ph -> Y e. B ) $.
+    flddvmul.y0 $e |- ( ph -> Y =/= .0. ) $.
+    flddvmul.z $e |- ( ph -> Z e. B ) $.
+    $( In a field, a quotient by a nonzero element times an element is the
+       product divided by the nonzero element.  Compare ~ crngdvmul .  Ported
+       from theorem "div__mul__eq__mul__div" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flddvmul $p |- ( ph -> ( ( X ./ Y ) .x. Z ) = ( ( X .x. Z ) ./ Y ) ) $=
+      ( cui wcel cfv fldcrngd wne wa jca cdr wb flddrngd drngunit syl crngdvmul
+      eqid mpbird ) ABCDEDSUAZFGIJLUNULZMADNUBOAGUNTZGBTZGHUCZUDZAUQURPQUEADUFT
+      UPUSUGADNUHBDUNGHJUOKUIUJUMRUK $.
+  $}
+
+  ${
+    flddv32.b $e |- B = ( Base ` R ) $.
+    flddv32.0 $e |- .0. = ( 0g ` R ) $.
+    flddv32.t $e |- .x. = ( .r ` R ) $.
+    flddv32.d $e |- ./ = ( /r ` R ) $.
+    flddv32.f $e |- ( ph -> R e. Field ) $.
+    flddv32.x $e |- ( ph -> X e. B ) $.
+    flddv32.y $e |- ( ph -> Y e. B ) $.
+    flddv32.y0 $e |- ( ph -> Y =/= .0. ) $.
+    flddv32.z $e |- ( ph -> Z e. B ) $.
+    $( In a field, move a right factor of a quotient by a nonzero element
+       into the dividend.  Compare ~ flddvmul .  Ported from theorem
+       "mul__comm__div" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    flddv32 $p |- ( ph -> ( ( X ./ Y ) .x. Z ) = ( X .x. ( Z ./ Y ) ) ) $=
+      ( co wcel flddvmul crg cui cfv wceq flddrngd drngringd wne wa jca wb eqid
+      cdr drngunit syl mpbird dvrass syl13anc eqtrd ) AFGCSIESFIESGCSZFIGCSESZA
+      BCDEFGHIJKLMNOPQRUAADUBTFBTIBTGDUCUDZTZUTVAUEADADNUFZUGORAVCGBTZGHUHZUIZA
+      VEVFPQUJADUMTVCVGUKVDBDVBGHJVBULZKUNUOUPBCDEVBFIGJVHMLUQURUS $.
+  $}
+
+  ${
+    flddvdv1.b $e |- B = ( Base ` R ) $.
+    flddvdv1.0 $e |- .0. = ( 0g ` R ) $.
+    flddvdv1.t $e |- .x. = ( .r ` R ) $.
+    flddvdv1.d $e |- ./ = ( /r ` R ) $.
+    flddvdv1.f $e |- ( ph -> R e. Field ) $.
+    flddvdv1.x $e |- ( ph -> X e. B ) $.
+    flddvdv1.y $e |- ( ph -> Y e. B ) $.
+    flddvdv1.y0 $e |- ( ph -> Y =/= .0. ) $.
+    flddvdv1.z $e |- ( ph -> Z e. B ) $.
+    flddvdv1.z0 $e |- ( ph -> Z =/= .0. ) $.
+    $( In a field, dividing twice by nonzero elements is dividing by their
+       product.  Compare ~ dvrdiv .  Ported from theorem "div__div" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flddvdv1 $p |- ( ph -> ( ( X ./ Y ) ./ Z ) = ( X ./ ( Y .x. Z ) ) ) $=
+      ( co cui cfv eqid flddrngd drngringd wcel wne jca cdr drngunit syl mpbird
+      wa wb dvrdiv fldcrngd crngcomd oveq2d eqtrd ) AFGCTICTFIGETZCTFGIETZCTABC
+      DEDUAUBZFGIJLVBUCZMADADNUDZUEOAGVBUFZGBUFZGHUGZUMZAVFVGPQUHADUIUFZVEVHUNV
+      DBDVBGHJVCKUJUKULAIVBUFZIBUFZIHUGZUMZAVKVLRSUHAVIVJVMUNVDBDVBIHJVCKUJUKUL
+      UOAUTVAFCABDEIGJLADNUPRPUQURUS $.
+  $}
+
+  ${
+    fldmuldvdv.b $e |- B = ( Base ` R ) $.
+    fldmuldvdv.0 $e |- .0. = ( 0g ` R ) $.
+    fldmuldvdv.t $e |- .x. = ( .r ` R ) $.
+    fldmuldvdv.d $e |- ./ = ( /r ` R ) $.
+    fldmuldvdv.f $e |- ( ph -> R e. Field ) $.
+    fldmuldvdv.x $e |- ( ph -> X e. B ) $.
+    fldmuldvdv.y $e |- ( ph -> Y e. B ) $.
+    fldmuldvdv.y0 $e |- ( ph -> Y =/= .0. ) $.
+    fldmuldvdv.z $e |- ( ph -> Z e. B ) $.
+    fldmuldvdv.w $e |- ( ph -> W e. B ) $.
+    fldmuldvdv.w0 $e |- ( ph -> W =/= .0. ) $.
+    $( Multiply two quotients by nonzero elements of a field.  Compare ~
+       rdivmuldivd .  Ported from theorem "div__mul__div__comm" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fldmuldvdv $p |- ( ph -> ( ( X ./ Y ) .x. ( Z ./ W ) ) = ( ( X .x. Z )
+        ./ ( Y .x. W ) ) ) $=
+      ( cplusg cfv cui eqid fldcrngd wne wa jca cdr wb flddrngd drngunit mpbird
+      wcel syl rdivmuldivd ) ABCDUBUCZDEDUDUCZFGHJKUSUEZURUENMADOUFPAHUSUOZHBUO
+      ZHIUGZUHZAVBVCQRUIADUJUOZVAVDUKADOULZBDUSHIKUTLUMUPUNSAFUSUOZFBUOZFIUGZUH
+      ZAVHVITUAUIAVEVGVJUKVFBDUSFIKUTLUMUPUNUQ $.
+  $}
+
+  ${
+    flddvadd.b $e |- B = ( Base ` R ) $.
+    flddvadd.0 $e |- .0. = ( 0g ` R ) $.
+    flddvadd.t $e |- .x. = ( .r ` R ) $.
+    flddvadd.p $e |- .+ = ( +g ` R ) $.
+    flddvadd.d $e |- ./ = ( /r ` R ) $.
+    flddvadd.f $e |- ( ph -> R e. Field ) $.
+    flddvadd.x $e |- ( ph -> X e. B ) $.
+    flddvadd.y $e |- ( ph -> Y e. B ) $.
+    flddvadd.y0 $e |- ( ph -> Y =/= .0. ) $.
+    flddvadd.z $e |- ( ph -> Z e. B ) $.
+    flddvadd.w $e |- ( ph -> W e. B ) $.
+    flddvadd.w0 $e |- ( ph -> W =/= .0. ) $.
+    $( Add two quotients by nonzero elements of a field over the product of
+       the divisors.  Compare ~ crngdvadd .  Ported from theorem
+       "div__add__div" in Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    flddvadd $p |- ( ph -> ( ( X ./ Y ) .+ ( Z ./ W ) ) = ( ( ( X .x. W )
+        .+ ( Y .x. Z ) ) ./ ( Y .x. W ) ) ) $=
+      ( cui cfv eqid fldcrngd wne wa jca cdr wb flddrngd drngunit syl crngdvadd
+      wcel mpbird ) ABCDEFEUDUEZGHIKLNUSUFZOPAEQUGRAIUSUQZIBUQZIJUHZUIZAVBVCSTU
+      JAEUKUQZVAVDULAEQUMZBEUSIJLUTMUNUOURUAAGUSUQZGBUQZGJUHZUIZAVHVIUBUCUJAVEV
+      GVJULVFBEUSGJLUTMUNUOURUP $.
+  $}
+
+  ${
+    flddvsub.b $e |- B = ( Base ` R ) $.
+    flddvsub.0 $e |- .0. = ( 0g ` R ) $.
+    flddvsub.t $e |- .x. = ( .r ` R ) $.
+    flddvsub.m $e |- .- = ( -g ` R ) $.
+    flddvsub.d $e |- ./ = ( /r ` R ) $.
+    flddvsub.f $e |- ( ph -> R e. Field ) $.
+    flddvsub.x $e |- ( ph -> X e. B ) $.
+    flddvsub.y $e |- ( ph -> Y e. B ) $.
+    flddvsub.y0 $e |- ( ph -> Y =/= .0. ) $.
+    flddvsub.z $e |- ( ph -> Z e. B ) $.
+    flddvsub.w $e |- ( ph -> W e. B ) $.
+    flddvsub.w0 $e |- ( ph -> W =/= .0. ) $.
+    $( Subtract two quotients by nonzero elements of a field over the
+       product of the divisors.  Compare ~ crngdvsub .  Ported from theorem
+       "div__sub__div" in Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    flddvsub $p |- ( ph -> ( ( X ./ Y ) .- ( Z ./ W ) ) = ( ( ( X .x. W )
+        .- ( Y .x. Z ) ) ./ ( Y .x. W ) ) ) $=
+      ( cui cfv eqid fldcrngd wne wa jca cdr wb flddrngd drngunit syl crngdvsub
+      wcel mpbird ) ABCDEDUDUEZFGHIKLNUSUFZOPADQUGRAIUSUQZIBUQZIJUHZUIZAVBVCSTU
+      JADUKUQZVAVDULADQUMZBDUSIJLUTMUNUOURUAAGUSUQZGBUQZGJUHZUIZAVHVIUBUCUJAVEV
+      GVJULVFBDUSGJLUTMUNUOURUP $.
+  $}
+
+  ${
     opprdrng.1 $e |- O = ( oppR ` R ) $.
     $( The opposite of a division ring is also a division ring.  (Contributed
        by NM, 18-Oct-2014.) $)

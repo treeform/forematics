@@ -263445,6 +263445,64 @@ $)
   $}
 
   ${
+    $d k A $.
+    $d k G $.
+    $d k V $.
+    $d k ph $.
+    $d k .0. $.
+    gsummptz.z $e |- .0. = ( 0g ` G ) $.
+    gsummptz.g $e |- ( ph -> G e. Mnd ) $.
+    gsummptz.a $e |- ( ph -> A e. V ) $.
+    gsummptz.x $e |- ( ( ph /\ k e. A ) -> X = .0. ) $.
+    $( A finite sum in a monoid vanishes when every term vanishes.  Variant
+       of ~ gsumz with a term that depends on the index.  Ported from theorem
+       "Finset.sum__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptz $p |- ( ph -> ( G gsum ( k e. A |-> X ) ) = .0. ) $=
+      ( cmpt cgsu co mpteq2dva oveq2d cmnd wcel wceq gsumz syl2anc eqtrd ) ADCB
+      FLZMNDCBGLZMNZGAUCUDDMACBFGKOPADQRBERUEGSIJBCDEGHTUAUB $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k V $.
+    $d k Y $.
+    $d k ph $.
+    $d k .0. $.
+    gsummptpt.b $e |- B = ( Base ` G ) $.
+    gsummptpt.z $e |- .0. = ( 0g ` G ) $.
+    gsummptpt.g $e |- ( ph -> G e. Mnd ) $.
+    gsummptpt.a $e |- ( ph -> A e. V ) $.
+    gsummptpt.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptpt.m $e |- ( ph -> M e. A ) $.
+    gsummptpt.y $e |- ( ph -> Y e. B ) $.
+    gsummptpt.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    gsummptpt.n $e |- ( ( ph /\ k e. ( A \ { M } ) ) -> X = .0. ) $.
+    $( A finite sum in a monoid whose terms vanish except possibly at one
+       index ` M ` equals the term at ` M ` .  Variant of ~ gsumpt for a
+       function given by a maps-to expression.  Ported from theorem
+       "Finset.sum__eq__single__of__mem" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptpt $p |- ( ph -> ( G gsum ( k e. A |-> X ) ) = Y ) $=
+      ( cmpt cgsu co cfv eqid fmptd csn suppss2 gsumpt fvmptd2 eqtrd ) AEDBHTZU
+      AUBFUKUCIABCUKEGFJKLMNPADBHCUKOUKUDZUEABHDGFUFJSNUGUHADFHIBUKCULRPQUIUJ
+      $.
+  $}
+
+  ${
     $d x y A $.  $d x B $.  $d y C $.  $d x y D $.  $d x E $.  $d x y ph $.
     gsummptf1o.x $e |- F/_ x H $.
     gsummptf1o.b $e |- B = ( Base ` G ) $.

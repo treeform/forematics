@@ -4,5 +4,6 @@ description = "Metamath verifier"
 license     = "MIT"
 
 srcDir = "src"
+bin = @["forematics"]
 
 requires "nim >= 1.2.2"

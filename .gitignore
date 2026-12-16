@@ -12,3 +12,7 @@ nimcache
 *dSYM
 dump.txt
 nim.out
+
+# Generated static edition
+/explorer/
+/preview/

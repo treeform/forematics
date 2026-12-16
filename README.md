@@ -4,9 +4,25 @@
 
 ## Usage
 
+```sh
+nimble build -d:release
+./forematics mm/set.mm
 ```
-forematics mm/set.mm
+
+### Generate the proof explorer
+
+```sh
+./forematics explore mm/set.mm explorer
 ```
+
+Open `explorer/index.html` in a browser. The generator reads a single Metamath database, verifies its proofs and writes an offline HTML edition. Reuse the output directory to refresh the edition. The contents, statement pages and proof links work directly from disk. Label and description search uses local JavaScript.
+
+The contents group numbered sections by part and chapter. Each section has its own page, and its subsections appear as numbered headings on that page. For example, `explorer/section114.html` opens “1.2.4 Logical negation” in chapter 1.2, “Propositional calculus.” Each proof row links to its premises and the statement it applies. Hover over a row to compare it with the preceding row. Green marks added terms, and rose marks removed terms in the row above. Focusing a proof link with the keyboard also shows the comparison. For logical theorems in `set.mm`, the table shows the deduction steps. The verifier also checks the underlying syntax steps.
+
+For a design preview of the first 1,000 proved theorems and their preceding axioms, use `./forematics explore mm/set.mm preview --theorems 1000`. Open `preview/index.html` to browse it.
+
+Run the explorer regression tests after building with `python3 tests/test_explorer.py`.
+
 ## Metamath
 
 [Metamath](http://us.metamath.org/) is project that attempts to describe mathematics from ground up starting from very simple axioms, following very simple rules, building more and more complex theorems on top, while having everything machine checked using a very simple verifier. It has one of the largest collection of over 30,000 theorems and their proofs. [Forematics](https://github.com/treeform/forematics) is a [Metamath](http://us.metamath.org/) verifier written in Nim.
@@ -32,6 +48,6 @@ Forematics is fast, because Nim is fast, and can verify and prove 30,000 proofs 
 
 Big thanks to the https://github.com/david-a-wheeler/mmverify.py project which was used a base and insperation.
 
-## sets.mm
+## Bundled Metamath database
 
-Download the latest set.mm from https://github.com/metamath/set.mm
+The bundled `mm/set.mm` comes from the [December 14, 2026 upstream revision](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).

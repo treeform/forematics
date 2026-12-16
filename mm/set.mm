@@ -267594,7 +267594,8 @@ $)
        Opus 5.5 AI, 16-Dec-2026.) $)
     ringmnegcom $p |- ( ph -> ( ( N ` X ) .x. Y ) = ( X .x. ( N ` Y ) ) )
         $=
-      wph cX cN cfv cY c.x co cX cY c.x co cN cfv cX cY cN cfv c.x co wph cB cR c.x cN cX cY ringmnegcom.b ringmnegcom.t ringmnegcom.n ringmnegcom.r ringmnegcom.x ringmnegcom.y ringmneg1 wph cB cR c.x cN cX cY ringmnegcom.b ringmnegcom.t ringmnegcom.n ringmnegcom.r ringmnegcom.x ringmnegcom.y ringmneg2 eqtr4d $.
+      ( cfv co ringmneg1 ringmneg2 eqtr4d ) AFENGDOFGDOENFGENDOABCDEFGHIJKLMPAB
+      CDEFGHIJKLMQR $.
   $}
 
   ${
@@ -267614,7 +267615,8 @@ $)
        mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
     ringadd1mul $p |- ( ph -> ( ( X .+ .1. ) .x. Y ) = ( ( X .x. Y ) .+ Y )
         ) $=
-      wph cX c.1 c.pl co cY c.x co cX cY c.x co c.1 cY c.x co c.pl co cX cY c.x co cY c.pl co wph cB c.pl cR c.x cX c.1 cY ringadd1mul.b ringadd1mul.p ringadd1mul.t ringadd1mul.r ringadd1mul.x wph cB cR c.1 ringadd1mul.b ringadd1mul.u ringadd1mul.r ringidcld ringadd1mul.y ringdird wph c.1 cY c.x co cY cX cY c.x co c.pl wph cB cR c.x c.1 cY ringadd1mul.b ringadd1mul.t ringadd1mul.u ringadd1mul.r ringadd1mul.y ringlidmd oveq2d eqtrd $.
+      ( co ringidcld ringdird ringlidmd oveq2d eqtrd ) AGFCPHEPGHEPZFHEPZCPUBHC
+      PABCDEGFHIJKMNABDFILMQORAUCHUBCABDEFHIKLMOSTUA $.
   $}
 
   ${
@@ -267634,7 +267636,8 @@ $)
        mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
     ringmuladd1 $p |- ( ph -> ( X .x. ( Y .+ .1. ) ) = ( ( X .x. Y ) .+ X )
         ) $=
-      wph cX cY c.1 c.pl co c.x co cX cY c.x co cX c.1 c.x co c.pl co cX cY c.x co cX c.pl co wph cB c.pl cR c.x cX cY c.1 ringmuladd1.b ringmuladd1.p ringmuladd1.t ringmuladd1.r ringmuladd1.x ringmuladd1.y wph cB cR c.1 ringmuladd1.b ringmuladd1.u ringmuladd1.r ringidcld ringdid wph cX c.1 c.x co cX cX cY c.x co c.pl wph cB cR c.x c.1 cX ringmuladd1.b ringmuladd1.t ringmuladd1.u ringmuladd1.r ringmuladd1.x ringridmd oveq2d eqtrd $.
+      ( co ringidcld ringdid ringridmd oveq2d eqtrd ) AGHFCPEPGHEPZGFEPZCPUBGCP
+      ABCDEGHFIJKMNOABDFILMQRAUCGUBCABDEFGIKLMNSTUA $.
   $}
 
   ${
@@ -267654,7 +267657,8 @@ $)
        mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
     ring1addmul $p |- ( ph -> ( ( .1. .+ X ) .x. Y ) = ( Y .+ ( X .x. Y ) )
         ) $=
-      wph c.1 cX c.pl co cY c.x co c.1 cY c.x co cX cY c.x co c.pl co cY cX cY c.x co c.pl co wph cB c.pl cR c.x c.1 cX cY ring1addmul.b ring1addmul.p ring1addmul.t ring1addmul.r wph cB cR c.1 ring1addmul.b ring1addmul.u ring1addmul.r ringidcld ring1addmul.x ring1addmul.y ringdird wph c.1 cY c.x co cY cX cY c.x co c.pl wph cB cR c.x c.1 cY ring1addmul.b ring1addmul.t ring1addmul.u ring1addmul.r ring1addmul.y ringlidmd oveq1d eqtrd $.
+      ( co ringidcld ringdird ringlidmd oveq1d eqtrd ) AFGCPHEPFHEPZGHEPZCPHUCC
+      PABCDEFGHIJKMABDFILMQNORAUBHUCCABDEFHIKLMOSTUA $.
   $}
 
   ${
@@ -267674,7 +267678,8 @@ $)
        mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
     ringmul1add $p |- ( ph -> ( X .x. ( .1. .+ Y ) ) = ( X .+ ( X .x. Y ) )
         ) $=
-      wph cX c.1 cY c.pl co c.x co cX c.1 c.x co cX cY c.x co c.pl co cX cX cY c.x co c.pl co wph cB c.pl cR c.x cX c.1 cY ringmul1add.b ringmul1add.p ringmul1add.t ringmul1add.r ringmul1add.x wph cB cR c.1 ringmul1add.b ringmul1add.u ringmul1add.r ringidcld ringmul1add.y ringdid wph cX c.1 c.x co cX cX cY c.x co c.pl wph cB cR c.x c.1 cX ringmul1add.b ringmul1add.t ringmul1add.u ringmul1add.r ringmul1add.x ringridmd oveq1d eqtrd $.
+      ( co ringidcld ringdid ringridmd oveq1d eqtrd ) AGFHCPEPGFEPZGHEPZCPGUCCP
+      ABCDEGFHIJKMNABDFILMQORAUBGUCCABDEFGIKLMNSTUA $.
   $}
 
   ${
@@ -267695,7 +267700,8 @@ $)
        Opus 5.5 AI, 16-Dec-2026.) $)
     ringsub1mul $p |- ( ph -> ( ( X .- .1. ) .x. Y ) = ( ( X .x. Y ) .- Y )
         ) $=
-      wph cX c.1 c.mi co cY c.x co cX cY c.x co c.1 cY c.x co c.mi co cX cY c.x co cY c.mi co wph cB cR c.x c.mi cX c.1 cY ringsub1mul.b ringsub1mul.t ringsub1mul.m ringsub1mul.r ringsub1mul.x wph cB cR c.1 ringsub1mul.b ringsub1mul.u ringsub1mul.r ringidcld ringsub1mul.y ringsubdir wph c.1 cY c.x co cY cX cY c.x co c.mi wph cB cR c.x c.1 cY ringsub1mul.b ringsub1mul.t ringsub1mul.u ringsub1mul.r ringsub1mul.y ringlidmd oveq2d eqtrd $.
+      ( co ringidcld ringsubdir ringlidmd oveq2d eqtrd ) AGEFPHDPGHDPZEHDPZFPUB
+      HFPABCDFGEHIJKMNABCEILMQORAUCHUBFABCDEHIJLMOSTUA $.
   $}
 
   ${
@@ -267716,7 +267722,8 @@ $)
        Opus 5.5 AI, 16-Dec-2026.) $)
     ringmulsub1 $p |- ( ph -> ( X .x. ( Y .- .1. ) ) = ( ( X .x. Y ) .- X )
         ) $=
-      wph cX cY c.1 c.mi co c.x co cX cY c.x co cX c.1 c.x co c.mi co cX cY c.x co cX c.mi co wph cB cR c.x c.mi cX cY c.1 ringmulsub1.b ringmulsub1.t ringmulsub1.m ringmulsub1.r ringmulsub1.x ringmulsub1.y wph cB cR c.1 ringmulsub1.b ringmulsub1.u ringmulsub1.r ringidcld ringsubdi wph cX c.1 c.x co cX cX cY c.x co c.mi wph cB cR c.x c.1 cX ringmulsub1.b ringmulsub1.t ringmulsub1.u ringmulsub1.r ringmulsub1.x ringridmd oveq2d eqtrd $.
+      ( co ringidcld ringsubdi ringridmd oveq2d eqtrd ) AGHEFPDPGHDPZGEDPZFPUBG
+      FPABCDFGHEIJKMNOABCEILMQRAUCGUBFABCDEGIJLMNSTUA $.
   $}
 
   ${
@@ -267737,7 +267744,8 @@ $)
        Opus 5.5 AI, 16-Dec-2026.) $)
     ring1submul $p |- ( ph -> ( ( .1. .- X ) .x. Y ) = ( Y .- ( X .x. Y ) )
         ) $=
-      wph c.1 cX c.mi co cY c.x co c.1 cY c.x co cX cY c.x co c.mi co cY cX cY c.x co c.mi co wph cB cR c.x c.mi c.1 cX cY ring1submul.b ring1submul.t ring1submul.m ring1submul.r wph cB cR c.1 ring1submul.b ring1submul.u ring1submul.r ringidcld ring1submul.x ring1submul.y ringsubdir wph c.1 cY c.x co cY cX cY c.x co c.mi wph cB cR c.x c.1 cY ring1submul.b ring1submul.t ring1submul.u ring1submul.r ring1submul.y ringlidmd oveq1d eqtrd $.
+      ( co ringidcld ringsubdir ringlidmd oveq1d eqtrd ) AEGFPHDPEHDPZGHDPZFPHU
+      CFPABCDFEGHIJKMABCEILMQNORAUBHUCFABCDEHIJLMOSTUA $.
   $}
 
   ${
@@ -267758,7 +267766,8 @@ $)
        Opus 5.5 AI, 16-Dec-2026.) $)
     ringmul1sub $p |- ( ph -> ( X .x. ( .1. .- Y ) ) = ( X .- ( X .x. Y ) )
         ) $=
-      wph cX c.1 cY c.mi co c.x co cX c.1 c.x co cX cY c.x co c.mi co cX cX cY c.x co c.mi co wph cB cR c.x c.mi cX c.1 cY ringmul1sub.b ringmul1sub.t ringmul1sub.m ringmul1sub.r ringmul1sub.x wph cB cR c.1 ringmul1sub.b ringmul1sub.u ringmul1sub.r ringidcld ringmul1sub.y ringsubdi wph cX c.1 c.x co cX cX cY c.x co c.mi wph cB cR c.x c.1 cX ringmul1sub.b ringmul1sub.t ringmul1sub.u ringmul1sub.r ringmul1sub.x ringridmd oveq1d eqtrd $.
+      ( co ringidcld ringsubdi ringridmd oveq1d eqtrd ) AGEHFPDPGEDPZGHDPZFPGUC
+      FPABCDFGEHIJKMNABCEILMQORAUBGUCFABCDEGIJLMNSTUA $.
   $}
 
   ${
@@ -267780,7 +267789,8 @@ $)
        16-Dec-2026.) $)
     ringmul1submul $p |- ( ph -> ( ( X .x. ( .1. .- Y ) ) .x. Z ) = ( ( X
         .x. Z ) .- ( ( X .x. Y ) .x. Z ) ) ) $=
-      wph cX c.1 cY c.mi co c.x co cZ c.x co cX cX cY c.x co c.mi co cZ c.x co cX cZ c.x co cX cY c.x co cZ c.x co c.mi co wph cX c.1 cY c.mi co c.x co cX cX cY c.x co c.mi co cZ c.x wph cB cR c.x c.1 c.mi cX cY ringmul1submul.b ringmul1submul.t ringmul1submul.m ringmul1submul.u ringmul1submul.r ringmul1submul.x ringmul1submul.y ringmul1sub oveq1d wph cB cR c.x c.mi cX cX cY c.x co cZ ringmul1submul.b ringmul1submul.t ringmul1submul.m ringmul1submul.r ringmul1submul.x wph cB cR c.x cX cY ringmul1submul.b ringmul1submul.t ringmul1submul.r ringmul1submul.x ringmul1submul.y ringcld ringmul1submul.z ringsubdir eqtrd $.
+      ( co ringmul1sub oveq1d ringcld ringsubdir eqtrd ) AGEHFRDRZIDRGGHDRZFRZI
+      DRGIDRUEIDRFRAUDUFIDABCDEFGHJKLMNOPSTABCDFGUEIJKLNOABCDGHJKNOPUAQUBUC $.
   $}
 
   ${
@@ -267802,7 +267812,12 @@ $)
        mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
     ringsqsubcom $p |- ( ph -> ( ( X .x. X ) .- ( Y .x. Y ) ) = ( ( X .+ Y
         ) .x. ( X .- Y ) ) ) $=
-      wph cX cY c.pl co cX cY c.mi co c.x co cX cX c.x co cY cY c.x co c.mi co wph cX cY c.pl co cX cY c.mi co c.x co cX cX cY c.mi co c.x co cY cX cY c.mi co c.x co c.pl co cX cX c.x co cX cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co c.pl co cX cX c.x co cY cY c.x co c.mi co wph cB c.pl cR c.x cX cY cX cY c.mi co ringsqsubcom.b ringsqsubcom.p ringsqsubcom.t ringsqsubcom.r ringsqsubcom.x ringsqsubcom.y wph cB cR c.mi cX cY ringsqsubcom.b ringsqsubcom.m wph cR ringsqsubcom.r ringgrpd ringsqsubcom.x ringsqsubcom.y grpsubcld ringdird wph cX cX cY c.mi co c.x co cX cX c.x co cX cY c.x co c.mi co cY cX cY c.mi co c.x co cX cY c.x co cY cY c.x co c.mi co c.pl wph cB cR c.x c.mi cX cX cY ringsqsubcom.b ringsqsubcom.t ringsqsubcom.m ringsqsubcom.r ringsqsubcom.x ringsqsubcom.x ringsqsubcom.y ringsubdi wph cY cX cY c.mi co c.x co cY cX c.x co cY cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co wph cB cR c.x c.mi cY cX cY ringsqsubcom.b ringsqsubcom.t ringsqsubcom.m ringsqsubcom.r ringsqsubcom.y ringsqsubcom.x ringsqsubcom.y ringsubdi wph cY cX c.x co cX cY c.x co cY cY c.x co c.mi wph cX cY c.x co cY cX c.x co ringsqsubcom.c eqcomd oveq1d eqtrd oveq12d wph cR cgrp wcel cX cX c.x co cB wcel cX cY c.x co cB wcel cY cY c.x co cB wcel cX cX c.x co cX cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co c.pl co cX cX c.x co cY cY c.x co c.mi co wceq wph cR ringsqsubcom.r ringgrpd wph cB cR c.x cX cX ringsqsubcom.b ringsqsubcom.t ringsqsubcom.r ringsqsubcom.x ringsqsubcom.x ringcld wph cB cR c.x cX cY ringsqsubcom.b ringsqsubcom.t ringsqsubcom.r ringsqsubcom.x ringsqsubcom.y ringcld wph cB cR c.x cY cY ringsqsubcom.b ringsqsubcom.t ringsqsubcom.r ringsqsubcom.y ringsqsubcom.y ringcld cB c.pl cR c.mi cX cX c.x co cX cY c.x co cY cY c.x co ringsqsubcom.b ringsqsubcom.p ringsqsubcom.m grpnpncan syl13anc 3eqtrd eqcomd $.
+      ( co ringsubdi wcel ringcld ringgrpd ringdird eqcomd oveq1d eqtrd oveq12d
+      grpsubcld cgrp wceq grpnpncan syl13anc 3eqtrd ) AGHCQGHFQZEQZGGEQZHHEQZFQ
+      ZAUNGUMEQZHUMEQZCQUOGHEQZFQZUTUPFQZCQZUQABCDEGHUMIJKMNOABDFGHILADMUAZNOUG
+      UBAURVAUSVBCABDEFGGHIKLMNNORAUSHGEQZUPFQVBABDEFHGHIKLMONORAVEUTUPFAUTVEPU
+      CUDUEUFADUHSUOBSUTBSUPBSVCUQUIVDABDEGGIKMNNTABDEGHIKMNOTABDEHHIKMOOTBCDFU
+      OUTUPIJLUJUKULUC $.
   $}
 
   ${
@@ -267824,7 +267839,12 @@ $)
        mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
     ringsqsubcom2 $p |- ( ph -> ( ( X .x. X ) .- ( Y .x. Y ) ) = ( ( X .- Y
         ) .x. ( X .+ Y ) ) ) $=
-      wph cX cY c.mi co cX cY c.pl co c.x co cX cX c.x co cY cY c.x co c.mi co wph cX cY c.mi co cX cY c.pl co c.x co cX cY c.mi co cX c.x co cX cY c.mi co cY c.x co c.pl co cX cX c.x co cX cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co c.pl co cX cX c.x co cY cY c.x co c.mi co wph cB c.pl cR c.x cX cY c.mi co cX cY ringsqsubcom2.b ringsqsubcom2.p ringsqsubcom2.t ringsqsubcom2.r wph cB cR c.mi cX cY ringsqsubcom2.b ringsqsubcom2.m wph cR ringsqsubcom2.r ringgrpd ringsqsubcom2.x ringsqsubcom2.y grpsubcld ringsqsubcom2.x ringsqsubcom2.y ringdid wph cX cY c.mi co cX c.x co cX cX c.x co cX cY c.x co c.mi co cX cY c.mi co cY c.x co cX cY c.x co cY cY c.x co c.mi co c.pl wph cX cY c.mi co cX c.x co cX cX c.x co cY cX c.x co c.mi co cX cX c.x co cX cY c.x co c.mi co wph cB cR c.x c.mi cX cY cX ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.m ringsqsubcom2.r ringsqsubcom2.x ringsqsubcom2.y ringsqsubcom2.x ringsubdir wph cY cX c.x co cX cY c.x co cX cX c.x co c.mi wph cX cY c.x co cY cX c.x co ringsqsubcom2.c eqcomd oveq2d eqtrd wph cB cR c.x c.mi cX cY cY ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.m ringsqsubcom2.r ringsqsubcom2.x ringsqsubcom2.y ringsqsubcom2.y ringsubdir oveq12d wph cR cgrp wcel cX cX c.x co cB wcel cX cY c.x co cB wcel cY cY c.x co cB wcel cX cX c.x co cX cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co c.pl co cX cX c.x co cY cY c.x co c.mi co wceq wph cR ringsqsubcom2.r ringgrpd wph cB cR c.x cX cX ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.r ringsqsubcom2.x ringsqsubcom2.x ringcld wph cB cR c.x cX cY ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.r ringsqsubcom2.x ringsqsubcom2.y ringcld wph cB cR c.x cY cY ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.r ringsqsubcom2.y ringsqsubcom2.y ringcld cB c.pl cR c.mi cX cX c.x co cX cY c.x co cY cY c.x co ringsqsubcom2.b ringsqsubcom2.p ringsqsubcom2.m grpnpncan syl13anc 3eqtrd eqcomd $.
+      ( co ringsubdir wcel ringcld ringgrpd ringdid eqcomd oveq2d eqtrd oveq12d
+      grpsubcld cgrp wceq grpnpncan syl13anc 3eqtrd ) AGHFQZGHCQEQZGGEQZHHEQZFQ
+      ZAUNUMGEQZUMHEQZCQUOGHEQZFQZUTUPFQZCQZUQABCDEUMGHIJKMABDFGHILADMUAZNOUGNO
+      UBAURVAUSVBCAURUOHGEQZFQVAABDEFGHGIKLMNONRAVEUTUOFAUTVEPUCUDUEABDEFGHHIKL
+      MNOORUFADUHSUOBSUTBSUPBSVCUQUIVDABDEGGIKMNNTABDEGHIKMNOTABDEHHIKMOOTBCDFU
+      OUTUPIJLUJUKULUC $.
   $}
 
   ${
@@ -267845,7 +267865,7 @@ $)
        16-Dec-2026.) $)
     cringsqsub $p |- ( ph -> ( ( X .x. X ) .- ( Y .x. Y ) ) = ( ( X .+ Y )
         .x. ( X .- Y ) ) ) $=
-      wph cB c.pl cR c.x c.mi cX cY cringsqsub.b cringsqsub.p cringsqsub.t cringsqsub.m wph cR cringsqsub.r crngringd cringsqsub.x cringsqsub.y wph cB cR c.x cX cY cringsqsub.b cringsqsub.t cringsqsub.r cringsqsub.x cringsqsub.y crngcomd ringsqsubcom $.
+      ( crngringd crngcomd ringsqsubcom ) ABCDEFGHIJKLADMPNOABDEGHIKMNOQR $.
   $}
 
   ${
@@ -267865,7 +267885,9 @@ $)
        mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
     ringsqsub1 $p |- ( ph -> ( ( X .x. X ) .- .1. ) = ( ( X .+ .1. ) .x. (
         X .- .1. ) ) ) $=
-      wph cX cX c.x co c.1 c.1 c.x co c.mi co cX cX c.x co c.1 c.mi co cX c.1 c.pl co cX c.1 c.mi co c.x co wph c.1 c.1 c.x co c.1 cX cX c.x co c.mi wph cB cR c.x c.1 c.1 ringsqsub1.b ringsqsub1.t ringsqsub1.u ringsqsub1.r wph cB cR c.1 ringsqsub1.b ringsqsub1.u ringsqsub1.r ringidcld ringlidmd oveq2d wph cB c.pl cR c.x c.mi cX c.1 ringsqsub1.b ringsqsub1.p ringsqsub1.t ringsqsub1.m ringsqsub1.r ringsqsub1.x wph cB cR c.1 ringsqsub1.b ringsqsub1.u ringsqsub1.r ringidcld wph cX c.1 c.x co cX c.1 cX c.x co wph cB cR c.x c.1 cX ringsqsub1.b ringsqsub1.t ringsqsub1.u ringsqsub1.r ringsqsub1.x ringridmd wph cB cR c.x c.1 cX ringsqsub1.b ringsqsub1.t ringsqsub1.u ringsqsub1.r ringsqsub1.x ringlidmd eqtr4d ringsqsubcom eqtr3d $.
+      ( co ringidcld ringlidmd oveq2d ringridmd eqtr4d ringsqsubcom eqtr3d ) AH
+      HEPZFFEPZGPUDFGPHFCPHFGPEPAUEFUDGABDEFFIKMNABDFIMNQZRSABCDEGHFIJKLNOUFAHF
+      EPHFHEPABDEFHIKMNOTABDEFHIKMNORUAUBUC $.
   $}
 
   ${

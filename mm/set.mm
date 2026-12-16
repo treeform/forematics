@@ -287575,6 +287575,223 @@ $)
   $}
 
   ${
+    lspssb.v $e |- V = ( Base ` W ) $.
+    lspssb.s $e |- S = ( LSubSp ` W ) $.
+    lspssb.n $e |- N = ( LSpan ` W ) $.
+    $( The span of a set of vectors is included in a subspace iff the set
+       is.  Biconditional form of ~ lspssp .  Ported from theorem
+       "Submodule.span__le" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspssb $p |- ( ( W e. LMod /\ U e. S /\ T C_ V ) -> ( ( N ` T ) C_ U
+        <-> T C_ U ) ) $=
+      ( clmod wcel wss w3a cfv wa simpl1 simpl3 lspssid syl2anc simpr syl3anc
+      sstrd simpl2 lspssp impbida ) FJKZCAKZBELZMZBDNZCLZBCLZUIUKOZBUJCUMUFUHBU
+      JLUFUGUHUKPUFUGUHUKQBDEFGIRSUIUKTUBUIULOUFUGULUKUFUGUHULPUFUGUHULUCUIULTA
+      BCDFHIUDUAUE $.
+  $}
+
+  ${
+    lspeqss.s $e |- S = ( LSubSp ` W ) $.
+    lspeqss.n $e |- N = ( LSpan ` W ) $.
+    $( A subspace that contains a set of vectors and is contained in its
+       span is that span.  Compare ~ lspid .  Ported from theorem
+       "Submodule.span__eq__of__le" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspeqss $p |- ( ( ( W e. LMod /\ U e. S /\ T C_ U ) /\ U C_ ( N ` T ) )
+        -> ( N ` T ) = U ) $=
+      ( clmod wcel wss w3a cfv wa lspssp adantr simpr eqssd ) EHICAIBCJKZCBDLZJ
+      ZMSCRSCJTABCDEFGNORTPQ $.
+  $}
+
+  ${
+    lspeqlsp.v $e |- V = ( Base ` W ) $.
+    lspeqlsp.n $e |- N = ( LSpan ` W ) $.
+    lspeqlsp.w $e |- ( ph -> W e. LMod ) $.
+    lspeqlsp.tv $e |- ( ph -> T C_ V ) $.
+    lspeqlsp.uv $e |- ( ph -> U C_ V ) $.
+    lspeqlsp.tu $e |- ( ph -> T C_ ( N ` U ) ) $.
+    lspeqlsp.ut $e |- ( ph -> U C_ ( N ` T ) ) $.
+    $( Two sets of vectors, each included in the span of the other, have the
+       same span.  Ported from theorem "Submodule.span__eq__span" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lspeqlsp $p |- ( ph -> ( N ` T ) = ( N ` U ) ) $=
+      ( cfv wss lspssv syl2anc lspss syl3anc wceq clmod lspidm sseqtrd eqssd
+      wcel ) ABDNZCDNZAUFUGDNZUGAFUAUEZUGEOZBUGOUFUHOIAUICEOZUJIKCDEFGHPQLBUGDE
+      FGHRSAUIUKUHUGTIKCDEFGHUBQUCAUGUFDNZUFAUIUFEOZCUFOUGULOIAUIBEOZUMIJBDEFGH
+      PQMCUFDEFGHRSAUIUNULUFTIJBDEFGHUBQUCUD $.
+  $}
+
+  ${
+    lspsstr.v $e |- V = ( Base ` W ) $.
+    lspsstr.n $e |- N = ( LSpan ` W ) $.
+    lspsstr.w $e |- ( ph -> W e. LMod ) $.
+    lspsstr.uv $e |- ( ph -> U C_ V ) $.
+    lspsstr.rt $e |- ( ph -> R C_ ( N ` T ) ) $.
+    lspsstr.tu $e |- ( ph -> T C_ ( N ` U ) ) $.
+    $( Transitivity of inclusion in spans: a set included in the span of a
+       set included in the span of ` U ` is included in the span of ` U ` .
+       Ported from theorem "Submodule.subset__span__trans" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspsstr $p |- ( ph -> R C_ ( N ` U ) ) $=
+      ( cfv clmod wcel wss lspssv syl2anc lspss syl3anc lspidm sseqtrd sstrd
+      wceq ) ABCENZDENZLAUFUGENZUGAGOPZUGFQZCUGQUFUHQJAUIDFQZUJJKDEFGHIRSMCUGEF
+      GHITUAAUIUKUHUGUEJKDEFGHIUBSUCUD $.
+  $}
+
+  ${
+    lspsneltr.v $e |- V = ( Base ` W ) $.
+    lspsneltr.n $e |- N = ( LSpan ` W ) $.
+    lspsneltr.w $e |- ( ph -> W e. LMod ) $.
+    lspsneltr.zv $e |- ( ph -> Z e. V ) $.
+    lspsneltr.xy $e |- ( ph -> X e. ( N ` { Y } ) ) $.
+    lspsneltr.yz $e |- ( ph -> Y e. ( N ` { Z } ) ) $.
+    $( A vector in the span of a vector that is in the span of ` Z ` is in
+       the span of ` Z ` .  Ported from theorem
+       "Submodule.mem__span__singleton__trans" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspsneltr $p |- ( ph -> X e. ( N ` { Z } ) ) $=
+      ( csn cfv clmod wcel clss wss eqid lspsncl syl2anc lspsnss syl3anc sseldd
+      ) AFNBOZGNBOZEADPQZUGDROZQZFUGQUFUGSJAUHGCQUJJKUIBCDGHUITZIUAUBMUIUGBDFUK
+      IUCUDLUE $.
+  $}
+
+  ${
+    lspunsn.v $e |- V = ( Base ` W ) $.
+    lspunsn.n $e |- N = ( LSpan ` W ) $.
+    lspunsn.w $e |- ( ph -> W e. LMod ) $.
+    lspunsn.uv $e |- ( ph -> U C_ V ) $.
+    lspunsn.xu $e |- ( ph -> X e. ( N ` U ) ) $.
+    $( Adding a vector of the span to a set of vectors does not change the
+       span.  Compare ~ lspun0 .  Ported from theorem
+       "Submodule.span__insert__eq__span" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspunsn $p |- ( ph -> ( N ` ( U u. { X } ) ) = ( N ` U ) ) $=
+      ( csn cun cfv wcel wss syl2anc snssd unssd syl3anc clmod clss eqid lspssp
+      lspcl lspssid lspssv sseldd ssun1 a1i lspss eqssd ) ABFLZMZCNZBCNZAEUAOZU
+      PEUBNZOZUNUPPUOUPPIAUQBDPZUSIJURBCDEGURUCZHUEQABUMUPAUQUTBUPPIJBCDEGHUFQA
+      FUPKRSURUNUPCEVAHUDTAUQUNDPBUNPZUPUOPIABUMDJAFDAUPDFAUQUTUPDPIJBCDEGHUGQK
+      UHRSVBABUMUIUJBUNCDEGHUKTUL $.
+  $}
+
+  ${
+    $d t N $.
+    $d t S $.
+    $d t U $.
+    $d t V $.
+    $d t W $.
+    $d t X $.
+    lspelint.v $e |- V = ( Base ` W ) $.
+    lspelint.s $e |- S = ( LSubSp ` W ) $.
+    lspelint.n $e |- N = ( LSpan ` W ) $.
+    $( A vector is in the span of a set iff it is in every subspace that
+       includes the set.  Compare ~ lspval .  Ported from theorem
+       "Submodule.mem__span" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspelint $p |- ( ( W e. LMod /\ U C_ V /\ X e. V ) -> ( X e. ( N ` U )
+        <-> A. t e. S ( U C_ t -> X e. t ) ) ) $=
+      ( clmod wcel wss w3a cfv cv crab cint wi wral lspval 3adant3 eleq2d simp3
+      wceq wb elintrabg syl bitrd ) FKLZCEMZGELZNZGCDOZLGCAPZMZABQRZLZUPGUOLSAB
+      TZUMUNUQGUJUKUNUQUEULABCDEFHIJUAUBUCUMULURUSUFUJUKULUDUPAGBEUGUHUI $.
+  $}
+
+  ${
+    lspeq0b.v $e |- V = ( Base ` W ) $.
+    lspeq0b.z $e |- .0. = ( 0g ` W ) $.
+    lspeq0b.n $e |- N = ( LSpan ` W ) $.
+    $( The span of a set of vectors is the zero subspace iff every vector of
+       the set is zero.  Compare ~ lspsneq0 .  Ported from theorem
+       "Submodule.span__eq__bot" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspeq0b $p |- ( ( W e. LMod /\ U C_ V ) -> ( ( N ` U ) = { .0. } <-> U
+        C_ { .0. } ) ) $=
+      ( clmod wcel wss wa cfv csn wceq clss wb simpl eqid lspcl syl2anc syl3anc
+      lssle0 lsssn0 syl simpr lspssb bitr3d ) DIJZACKZLZABMZENZKZULUMOZAUMKZUKU
+      IULDPMZJUNUOQUIUJRZUQABCDFUQSZHTUQDULEGUSUCUAUKUIUMUQJZUJUNUPQURUKUIUTURU
+      QDEGUSUDUEUIUJUFUQAUMBCDFUSHUGUBUH $.
+  $}
+
+  ${
+    lspdif0.v $e |- V = ( Base ` W ) $.
+    lspdif0.z $e |- .0. = ( 0g ` W ) $.
+    lspdif0.n $e |- N = ( LSpan ` W ) $.
+    lspdif0.w $e |- ( ph -> W e. LMod ) $.
+    lspdif0.xv $e |- ( ph -> X C_ V ) $.
+    $( Removing the zero vector from a set of vectors does not change its
+       span.  Compare ~ lspun0 .  Ported from theorem
+       "Submodule.span__sdiff__singleton__zero" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspdif0 $p |- ( ph -> ( N ` ( X \ { .0. } ) ) = ( N ` X ) ) $=
+      ( csn cun cfv cdif undif1 fveq2i difssd sstrd lspun0 eqtr3id eqtr3d ) AEF
+      LZMZBNZEUCOZBNZEBNAUEUFUCMZBNUGUHUDBEUCPQABCDUFFGHIJAUFECAEUCRKSTUAABCDEF
+      GHIJKTUB $.
+  $}
+
+  ${
+    lspsnvsu.f $e |- F = ( Scalar ` W ) $.
+    lspsnvsu.k $e |- K = ( Base ` F ) $.
+    lspsnvsu.v $e |- V = ( Base ` W ) $.
+    lspsnvsu.t $e |- .x. = ( .s ` W ) $.
+    lspsnvsu.n $e |- N = ( LSpan ` W ) $.
+    lspsnvsu.e $e |- E = ( Unit ` F ) $.
+    $( The span of a vector multiplied by a unit of the scalar ring is the
+       span of the vector.  Compare ~ lspsnvs and ~ lspsnvsi .  Ported from
+       theorem "Submodule.span__singleton__smul__eq" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspsnvsu $p |- ( ( W e. LMod /\ R e. E /\ X e. V ) -> ( N ` { ( R .x. X
+        ) } ) = ( N ` { X } ) ) $=
+      ( wcel co csn cfv wceq clmod w3a simp1 unitss simp2 sselid simp3 lspsnvsi
+      wss syl3anc cinvr cmulr cur crg lmodring syl eqid unitlinv syl2anc oveq1d
+      unitinvcl lmodvsass syl13anc lmodvs1 3eqtr3d sneqd fveq2d lmodvscld eqssd
+      eqsstrrd ) HUAPZACPZIGPZUBZAIBQZRFSZIRZFSZVNVKAEPZVMVPVRUIVKVLVMUCZVNCEAE
+      DCKOUDZVKVLVMUEZUFZVKVLVMUGZABDEFGHIJKLMNUHUJVNVRADUKSZSZVOBQZRZFSZVPVNWH
+      VQFVNWGIVNWFADULSZQZIBQZDUMSZIBQZWGIVNWKWMIBVNDUNPZVLWKWMTVNVKWOVTDHJUOUP
+      ZWBDWJCWMWEAOWEUQZWJUQZWMUQZURUSUTVNVKWFEPZVSVMWLWGTVTVNCEWFWAVNWOVLWFCPW
+      PWBDCWEAOWQVAUSUFZWCWDWFABWJDEGHILJMKWRVBVCVNVKVMWNITVTWDBWMDGHILJMWSVDUS
+      VEVFVGVNVKWTVOGPWIVPUIVTXAVNABDEGHILJMKVTWCWDVHWFBDEFGHVOJKLMNUHUJVJVI $.
+  $}
+
+  ${
     lspsneq0b.v $e |- V = ( Base ` W ) $.
     lspsneq0b.o $e |- .0. = ( 0g ` W ) $.
     lspsneq0b.n $e |- N = ( LSpan ` W ) $.

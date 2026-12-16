@@ -315184,6 +315184,57 @@ $)
   $}
 
   ${
+    asclgsum.a $e |- A = ( algSc ` W ) $.
+    asclgsum.f $e |- F = ( Scalar ` W ) $.
+    asclgsum.k $e |- K = ( Base ` F ) $.
+    asclgsum.z $e |- .0. = ( 0g ` F ) $.
+    asclgsum.w $e |- ( ph -> W e. AssAlg ) $.
+    asclgsum.i $e |- ( ph -> I e. V ) $.
+    asclgsum.g $e |- ( ph -> G : I --> K ) $.
+    asclgsum.s $e |- ( ph -> G finSupp .0. ) $.
+    $( The algebra scalar injection maps a finite sum of scalars to the sum
+       of their images.  Compare ~ gsumrhm .  Ported from theorem
+       "algebraMap.coe__sum" in Lean's Mathlib (Mathlib.Algebra.Algebra.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asclgsum $p |- ( ph -> ( A ` ( F gsum G ) ) = ( W gsum ( A o. G ) ) )
+        $=
+      ( cgsu co wcel ccom cfv casa crh asclrhm syl gsumrhm eqcomd ) AHBDUARSCDR
+      SBUBAEFCHDBGILMOAHUCTBCHUDSTNBCHJKUEUFPQUGUH $.
+  $}
+
+  ${
+    asclgsummgp.a $e |- A = ( algSc ` W ) $.
+    asclgsummgp.f $e |- F = ( Scalar ` W ) $.
+    asclgsummgp.m $e |- M = ( mulGrp ` F ) $.
+    asclgsummgp.n $e |- N = ( mulGrp ` W ) $.
+    asclgsummgp.k $e |- K = ( Base ` F ) $.
+    asclgsummgp.u $e |- .1. = ( 1r ` F ) $.
+    asclgsummgp.w $e |- ( ph -> W e. AssAlg ) $.
+    asclgsummgp.c $e |- ( ph -> F e. CRing ) $.
+    asclgsummgp.i $e |- ( ph -> I e. V ) $.
+    asclgsummgp.g $e |- ( ph -> G : I --> K ) $.
+    asclgsummgp.s $e |- ( ph -> G finSupp .1. ) $.
+    $( The algebra scalar injection maps a finite product of scalars to the
+       product of their images, if the scalar ring is commutative.  The
+       products are group sums in the multiplicative monoids ` M ` and ` N ` .
+       Compare ~ gsumrhmmgp .  Ported from theorem "algebraMap.coe__prod" in
+       Lean's Mathlib (Mathlib.Algebra.Algebra.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    asclgsummgp $p |- ( ph -> ( A ` ( M gsum G ) ) = ( N gsum ( A o. G ) )
+        ) $=
+      ( ccom cgsu co cfv casa wcel crh asclrhm syl gsumrhmmgp eqcomd ) AIBEUCUD
+      UEHEUDUEBUFAFGDKCEBHIJNOPQSTAKUGUHBDKUIUEUHRBDKLMUJUKUAUBULUM $.
+  $}
+
+  ${
     $d x y z G $.  $d x y z W $.
     zlmassa.w $e |- W = ( ZMod ` G ) $.
     $( The ` ZZ ` -module operation turns a ring into an associative algebra

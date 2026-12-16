@@ -248011,6 +248011,193 @@ $)
   $}
 
   ${
+    eqgeq.b $e |- B = ( Base ` G ) $.
+    eqgeq.p $e |- .+ = ( +g ` G ) $.
+    eqgeq.n $e |- N = ( invg ` G ) $.
+    eqgeq.r $e |- .~ = ( G ~QG S ) $.
+    $( Two left cosets of a subgroup are equal iff the inverse of the first
+       representative plus the second one is in the subgroup.  Compare ~
+       qusecsub for abelian groups.  Ported from theorem "QuotientGroup.eq" in
+       Lean's Mathlib (Mathlib.GroupTheory.Coset.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    eqgeq $p |- ( ( S e. ( SubGrp ` G ) /\ X e. B /\ Y e. B ) -> ( [ X ] .~
+        = [ Y ] .~ <-> ( ( N ` X ) .+ Y ) e. S ) ) $=
+      ( csubg cfv wcel w3a cec syl wa cgrp wbr wceq co wer simp1 eqger erth wss
+      simp2 subgrcl subgss eqgval syl2anc df-3an bitrdi 3simpc biantrurd bitr4d
+      wb bitr3d ) DEMNOZGAOZHAOZPZGHCUAZGCQHCQUBGFNHBUCDOZVDGHCAVDVAACUDVAVBVCU
+      EZCEADILUFRVAVBVCUIUGVDVEVBVCSZVFSZVFVDVEVBVCVFPZVIVDETOZDAUHZVEVJUSVDVAV
+      KVGDEUJRVDVAVLVGADEIUKRGHBCDEFTAIKJLULUMVBVCVFUNUOVDVHVFVAVBVCUPUQURUT $.
+  $}
+
+  ${
+    eqgeqsub.b $e |- B = ( Base ` G ) $.
+    eqgeqsub.m $e |- .- = ( -g ` G ) $.
+    eqgeqsub.r $e |- .~ = ( G ~QG S ) $.
+    $( Two left cosets of a normal subgroup are equal iff the difference of
+       their representatives is in the subgroup.  Compare ~ eqgeq and ~
+       qusecsub .  Ported from theorem "QuotientGroup.eq__iff__div__mem" in
+       Lean's Mathlib (Mathlib.GroupTheory.QuotientGroup.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    eqgeqsub $p |- ( ( S e. ( NrmSGrp ` G ) /\ X e. B /\ Y e. B ) -> ( [ X
+        ] .~ = [ Y ] .~ <-> ( X .- Y ) e. S ) ) $=
+      ( cfv wcel cec wceq co wb syl eqid syl3anc syl2anc cnsg w3a cminusg eqcom
+      cplusg csubg simp1 nsgsubg simp3 simp2 eqgeq bitrid cgrp subgrcl grpinvcl
+      nsgbi bitrd grpsubval eleq1d bitr4d ) CDUAKLZFALZGALZUBZFBMZGBMZNZFGDUCKZ
+      KZDUEKZOZCLZFGEOZCLVDVGVIFVJOCLZVLVGVFVENZVDVNVEVFUDVDCDUFKLZVCVBVOVNPVDV
+      AVPVAVBVCUGZCDUHQZVAVBVCUIZVAVBVCUJZAVJBCDVHGFHVJRZVHRZJUKSULVDVAVIALZVBV
+      NVLPVQVDDUMLZVCWCVDVPWDVRCDUNQVSADVHGHWBUOTVTVIFVJCDAHWAUPSUQVDVMVKCVDVBV
+      CVMVKNVTVSAVJDVHEFGHWAWBIURTUSUT $.
+  $}
+
+  ${
+    eqgaddec.b $e |- B = ( Base ` G ) $.
+    eqgaddec.p $e |- .+ = ( +g ` G ) $.
+    eqgaddec.r $e |- .~ = ( G ~QG S ) $.
+    $( Adding an element of a subgroup to a representative does not change
+       its left coset.  Ported from theorem "QuotientGroup.mk__mul__of__mem" in
+       Lean's Mathlib (Mathlib.GroupTheory.Coset.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    eqgaddec $p |- ( ( S e. ( SubGrp ` G ) /\ X e. B /\ Y e. S ) -> [ ( X
+        .+ Y ) ] .~ = [ X ] .~ ) $=
+      ( csubg cfv wcel w3a cec co wceq cminusg syl syl3anc cgrp simp1 simp2 wss
+      subgrcl subgss simp3 sseldd eqid grpinvmulcanl eqeltrd grpcl eqgeq mpbird
+      wb eqcomd ) DEKLMZFAMZGDMZNZFCOZFGBPZCOZUTVAVCQZFERLZLVBBPZDMZUTVFGDUTEUA
+      MZURGAMZVFGQUTUQVHUQURUSUBZDEUESZUQURUSUCZUTDAGUTUQDAUDVJADEHUFSUQURUSUGZ
+      UHZABEVEFGHIVEUIZUJTVMUKUTUQURVBAMZVDVGUOVJVLUTVHURVIVPVKVLVNABEFGHIULTAB
+      CDEVEFVBHIVOJUMTUNUP $.
+  $}
+
+  ${
+    eqgaddecb.b $e |- B = ( Base ` G ) $.
+    eqgaddecb.p $e |- .+ = ( +g ` G ) $.
+    eqgaddecb.n $e |- N = ( invg ` G ) $.
+    eqgaddecb.r $e |- .~ = ( G ~QG S ) $.
+    $( Move a summand from the representative of one left coset to the
+       representative of another.  Ported from theorem
+       "QuotientGroup.mk__mul__eq__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqgaddecb $p |- ( ( S e. ( SubGrp ` G ) /\ ( X e. B /\ Y e. B /\ Z e. B
+        ) ) -> ( [ ( X .+ Y ) ] .~ = [ Z ] .~ <-> [ Y ] .~ = [ ( ( N ` X ) .+ Z
+        ) ] .~ ) ) $=
+      ( cfv wcel co cec wceq syl3anc grpinvcl csubg w3a wa simpl subgrcl simpr1
+      cgrp syl simpr2 grpinvadd oveq1d syl2anc simpr3 grpass syl13anc eleq1d wb
+      eqtrd grpcl eqgeq 3bitr4d ) DEUANOZGAOZHAOZIAOZUBZUCZGHBPZFNZIBPZDOZHFNZG
+      FNZIBPZBPZDOZVHCQICQRZHCQVNCQRZVGVJVODVGVJVLVMBPZIBPZVOVGVIVSIBVGEUGOZVCV
+      DVIVSRVGVBWAVBVFUDZDEUEUHZVBVCVDVEUFZVBVCVDVEUIZABEFGHJKLUJSUKVGWAVLAOZVM
+      AOZVEVTVORWCVGWAVDWFWCWEAEFHJLTULVGWAVCWGWCWDAEFGJLTULZVBVCVDVEUMZABEVLVM
+      IJKUNUOURUPVGVBVHAOZVEVQVKUQWBVGWAVCVDWJWCWDWEABEGHJKUSSWIABCDEFVHIJKLMUT
+      SVGVBVDVNAOZVRVPUQWBWEVGWAWGVEWKWCWHWIABEVMIJKUSSABCDEFHVNJKLMUTSVA $.
+  $}
+
+  ${
+    eqgaddcan.b $e |- B = ( Base ` G ) $.
+    eqgaddcan.p $e |- .+ = ( +g ` G ) $.
+    eqgaddcan.r $e |- .~ = ( G ~QG S ) $.
+    $( Cancel a common left summand in the representatives of two left
+       cosets.  Ported from theorem "QuotientGroup.mk__mul__left__cancel__iff"
+       in Lean's Mathlib (Mathlib.GroupTheory.Coset.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    eqgaddcan $p |- ( ( S e. ( SubGrp ` G ) /\ ( X e. B /\ Y e. B /\ Z e. B
+        ) ) -> ( [ ( X .+ Y ) ] .~ = [ ( X .+ Z ) ] .~ <-> [ Y ] .~ = [ Z ] .~
+        ) ) $=
+      ( csubg cfv wcel w3a wa co cec wceq syl3anc cminusg wb simpr1 simpr2 cgrp
+      simpl subgrcl syl simpr3 grpcl eqid eqgaddecb grpinvmulcanl eceq1d eqeq2d
+      syl13anc bitrd ) DELMNZFANZGANZHANZOZPZFGBQCRFHBQZCRSZGCRZFEUAMZMVDBQZCRZ
+      SZVFHCRZSVCURUSUTVDANZVEVJUBURVBUFZURUSUTVAUCZURUSUTVAUDVCEUENZUSVAVLVCUR
+      VOVMDEUGUHZVNURUSUTVAUIZABEFHIJUJTABCDEVGFGVDIJVGUKZKULUPVCVIVKVFVCVHHCVC
+      VOUSVAVHHSVPVNVQABEVGFHIJVRUMTUNUOUQ $.
+  $}
+
+  ${
+    $d z B $.
+    $d z G $.
+    $d z S $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    eqgeqex.b $e |- B = ( Base ` G ) $.
+    eqgeqex.p $e |- .+ = ( +g ` G ) $.
+    eqgeqex.r $e |- .~ = ( G ~QG S ) $.
+    $( Two left cosets of a subgroup are equal iff the second representative
+       is the first one plus an element of the subgroup.  Mathlib states this
+       for normal subgroups only.  Ported from theorem
+       "QuotientGroup.mk'__eq__mk'" in Lean's Mathlib
+       (Mathlib.GroupTheory.QuotientGroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqgeqex $p |- ( ( S e. ( SubGrp ` G ) /\ X e. B /\ Y e. B ) -> ( [ X ]
+        .~ = [ Y ] .~ <-> E. z e. S ( X .+ z ) = Y ) ) $=
+      ( csubg cfv wcel cec wceq co wrex syl syl3anc w3a cv cminusg eqgeq risset
+      eqid bitrdi wa cgrp simpl1 subgrcl simpl2 simpl3 grpasscan1 eqeq2d wb wss
+      subgss simpr sseldd grpinvcl syl2anc grpcl grplcan syl13anc bitr3d bitr4d
+      rexbidva ) EFLMNZGBNZHBNZUAZGDOHDOPZAUBZGFUCMZMZHCQZPZAERZGVNCQZHPZAERVLV
+      MVQENVSBCDEFVOGHIJVOUFZKUDAVQEUEUGVLWAVRAEVLVNENZUHZVTGVQCQZPZWAVRWDWEHVT
+      WDFUINZVJVKWEHPWDVIWGVIVJVKWCUJZEFUKSZVIVJVKWCULZVIVJVKWCUMZBCFVOGHIJWBUN
+      TUOWDWGVNBNVQBNZVJWFVRUPWIWDEBVNWDVIEBUQWHBEFIURSVLWCUSUTWDWGVPBNZVKWLWIW
+      DWGVJWMWIWJBFVOGIWBVAVBWKBCFVPHIJVCTWJBCFVNVQGIJVDVEVFVHVG $.
+  $}
+
+  ${
+    eqgxpb.b $e |- B = ( Base ` G ) $.
+    eqgxpb.r $e |- .~ = ( G ~QG S ) $.
+    $( The left coset equivalence relation of a subgroup relates all
+       elements iff the subgroup is the whole group.  Compare ~ qusxpid .
+       Ported from theorem "QuotientGroup.leftRel__eq__top" in Lean's Mathlib
+       (Mathlib.GroupTheory.QuotientGroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqgxpb $p |- ( S e. ( SubGrp ` G ) -> ( .~ = ( B X. B ) <-> S = B ) )
+        $=
+      ( csubg cfv wcel cxp wceq wa c0g cec simpr eceq2d adantr syl cqg co eqgid
+      eqid subgrcl grpidcl ecxpid 3eqtr3d oveq2d eqtrid qusxpid eqtrd impbida
+      cgrp ) CDGHIZBAAJZKZCAKZUMUOLZDMHZBNZURUNNZCAUQBUNURUMUOOPUMUSCKUOBDACURE
+      FURUBZUAQUQURAIZUTAKUQDULIZVBUMVCUOCDUCZQADUREVAUDRAURUERUFUMUPLZBDASTZUN
+      VEBDCSTVFFVECADSUMUPOUGUHVEVCVFUNKUMVCUPVDQADEUIRUJUK $.
+  $}
+
+  ${
+    quseq0.h $e |- H = ( G /s ( G ~QG S ) ) $.
+    $( The left coset of an element is the identity of the quotient group
+       iff the element is in the normal subgroup.  Compare ~ eqg0el .  Ported
+       from theorem "QuotientGroup.eq__one__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.QuotientGroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    quseq0 $p |- ( S e. ( NrmSGrp ` G ) -> ( [ X ] ( G ~QG S ) = ( 0g ` H )
+        <-> X e. S ) ) $=
+      ( cnsg cfv wcel cqg co cec c0g wceq eqid qus0 csubg nsgsubg cbs eqgid syl
+      eqtr3d eqeq2d cgrp wb subgrcl eqg0el syl2anc bitrd ) ABFGHZDBAIJZKZCLGZMU
+      KAMZDAHZUIULAUKUIBLGZUJKZULAABCUOEUONZOUIABPGHZUPAMABQZUJBBRGZAUOUTNUJNZU
+      QSTUAUBUIBUCHZURUMUNUDUIURVBUSABUETUSUJBADVAUFUGUH $.
+  $}
+
+  ${
     ecqusaddd.i $e |- ( ph -> I e. ( NrmSGrp ` R ) ) $.
     ecqusaddd.b $e |- B = ( Base ` R ) $.
     ecqusaddd.g $e |- .~ = ( R ~QG I ) $.

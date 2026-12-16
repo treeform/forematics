@@ -194224,6 +194224,188 @@ $)
       BAWFACWGTWJXQXBWSRXNWQCWGTWHWI $.
   $}
 
+  ${
+    $d x y A $.
+    $d x y M $.
+    $d x y N $.
+    $( A rising factorial splits into two along its length.  The proof is by
+       induction, see ~ nn0indd .  Compare ~ risefacp1 .  Ported from theorem
+       "ascFactorial__mul__ascFactorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    risefacadd $p |- ( ( A e. CC /\ M e. NN0 /\ N e. NN0 ) -> ( ( A RiseFac
+        M ) x. ( ( A + M ) RiseFac N ) ) = ( A RiseFac ( M + N ) ) ) $=
+      ( cc wcel cn0 wa crisefac co caddc cmul wceq cc0 c1 oveq2d eqeq12d nn0cnd
+      id syl eqtrd vx vy w3a simp1 simp2 jca simp3 simpl simpr addcld risefaccl
+      cv mulridd addridd eqtr4d simpll simplr risefacp1d syl2anc mulassd oveq1d
+      risefac0 addassd nn0addcld 1cnd nn0indd ) ADEZBFEZCFEZUCZVGVHGZVIABHIZABJ
+      IZCHIZKIZABCJIZHIZLZVJVGVHVGVHVIUDVGVHVIUEUFVGVHVIUGVKVLVMUAULZHIZKIZABVS
+      JIZHIZLVLVMMHIZKIZABMJIZHIZLVLVMUBULZHIZKIZABWHJIZHIZLZVLVMWHNJIZHIZKIZAB
+      WNJIZHIZLVRUAUBCVSMLZWAWEWCWGWSVTWDVLKWSVSMVMHWSRZOOWSWBWFAHWSVSMBJWTOOPV
+      SWHLZWAWJWCWLXAVTWIVLKXAVSWHVMHXARZOOXAWBWKAHXAVSWHBJXBOOPVSWNLZWAWPWCWRX
+      CVTWOVLKXCVSWNVMHXCRZOOXCWBWQAHXCVSWNBJXDOOPVSCLZWAVOWCVQXEVTVNVLKXEVSCVM
+      HXERZOOXEWBVPAHXEVSCBJXFOOPVKWEVLWGVKWEVLNKIVLVKWDNVLKVKVMDEZWDNLVKABVGVH
+      UHZVKBVGVHUIZQZUJVMVBSOVKVLABUKZUMTVKWFBAHVKBXJUNOUOVKWHFEZGZWMGZWPAWKNJI
+      ZHIZWRXNWPWLAWKJIZKIZXPXNWPWLVMWHJIZKIZXRXNWPWJXSKIZXTXNWPVLWIXSKIZKIYAXN
+      WOYBVLKXNVMWHXNABXNVKVGVKXLWMUPZXHSZXNBXNVKVHYCXISZQZUJZVKXLWMUQZUROXNVLW
+      IXSXNVKVLDEYCXKSXNXGXLWIDEYGYHVMWHUKUSXNVMWHYGXNWHYHQZUJUTUOXNWJWLXSKXMWM
+      UIVATXNXSXQWLKXNABWHYDYFYIVCOTXNAWKYDXNBWHYEYHVDURUOXNXOWQAHXNBWHNYFYIXNV
+      EVCOTVFUS $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y M $.
+    $d x y N $.
+    $( A falling factorial splits into two along its length.  This is the
+       general form behind Mathlib's "descFactorial__mul__descFactorial".  The
+       proof is by induction, see ~ nn0indd .  Compare ~ risefacadd .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fallfacadd $p |- ( ( A e. CC /\ M e. NN0 /\ N e. NN0 ) -> ( ( A FallFac
+        M ) x. ( ( A - M ) FallFac N ) ) = ( A FallFac ( M + N ) ) ) $=
+      ( cc wcel cn0 wa cfallfac co cmin cmul caddc cc0 c1 id oveq2d eqeq12d syl
+      wceq eqtrd vx vy w3a simp1 simp2 jca simp3 cv simpl simpr nn0cnd fallfac0
+      subcld fallfaccl mulridd addridd eqtr4d simpll fallfacp1d syl2anc mulassd
+      simplr oveq1d subsub4d nn0addcld 1cnd addassd nn0indd ) ADEZBFEZCFEZUCZVI
+      VJGZVKABHIZABJIZCHIZKIZABCLIZHIZSZVLVIVJVIVJVKUDVIVJVKUEUFVIVJVKUGVMVNVOU
+      AUHZHIZKIZABWALIZHIZSVNVOMHIZKIZABMLIZHIZSVNVOUBUHZHIZKIZABWJLIZHIZSZVNVO
+      WJNLIZHIZKIZABWPLIZHIZSVTUAUBCWAMSZWCWGWEWIXAWBWFVNKXAWAMVOHXAOZPPXAWDWHA
+      HXAWAMBLXBPPQWAWJSZWCWLWEWNXCWBWKVNKXCWAWJVOHXCOZPPXCWDWMAHXCWAWJBLXDPPQW
+      AWPSZWCWRWEWTXEWBWQVNKXEWAWPVOHXEOZPPXEWDWSAHXEWAWPBLXFPPQWACSZWCVQWEVSXG
+      WBVPVNKXGWACVOHXGOZPPXGWDVRAHXGWACBLXHPPQVMWGVNWIVMWGVNNKIVNVMWFNVNKVMVOD
+      EZWFNSVMABVIVJUIZVMBVIVJUJZUKZUMVOULRPVMVNABUNZUOTVMWHBAHVMBXLUPPUQVMWJFE
+      ZGZWOGZWRAWMNLIZHIZWTXPWRWNAWMJIZKIZXRXPWRWNVOWJJIZKIZXTXPWRWLYAKIZYBXPWR
+      VNWKYAKIZKIYCXPWQYDVNKXPVOWJXPABXPVMVIVMXNWOURZXJRZXPBXPVMVJYEXKRZUKZUMZV
+      MXNWOVBZUSPXPVNWKYAXPVMVNDEYEXMRXPXIXNWKDEYIYJVOWJUNUTXPVOWJYIXPWJYJUKZUM
+      VAUQXPWLWNYAKXOWOUJVCTXPYAXSWNKXPABWJYFYHYKVDPTXPAWMYFXPBWJYGYJVEUSUQXPXQ
+      WSAHXPBWJNYHYKXPVFVGPTVHUT $.
+  $}
+
+  ${
+    $( A falling factorial of length ` M ` is one of length ` K ` times one
+       of length ` M - K ` that starts ` K ` lower.  Compare ~ fallfacadd .
+       Ported from theorem "descFactorial__mul__descFactorial" in Lean's
+       Mathlib (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fallfacmulsub $p |- ( ( A e. CC /\ K e. ( 0 ... M ) ) -> ( ( ( A - K )
+        FallFac ( M - K ) ) x. ( A FallFac K ) ) = ( A FallFac M ) ) $=
+      ( cc wcel cc0 cfz co wa cmin cfallfac cmul cn0 simpl syl nn0cnd fallfaccl
+      simpr syl2anc eqtrd elfznn0 subcld fznn0sub mulcomd caddc wceq fallfacadd
+      syl3anc elfz3nn0 pncan3d oveq2d ) ADEZBFCGHEZIZABJHZCBJHZKHZABKHZLHURUQLH
+      ZACKHZUNUQURUNUODEUPMEZUQDEUNABULUMNZUNBUNUMBMEZULUMRZBCUAOZPZUBUNUMVAVDB
+      FCUCOZUOUPQSUNULVCURDEVBVEABQSUDUNUSABUPUEHZKHZUTUNULVCVAUSVIUFVBVEVGABUP
+      UGUHUNVHCAKUNBCVFUNCUNUMCMEVDBCUIOPUJUKTT $.
+  $}
+
+  ${
+    $( The factorial of ` N + K ` is the factorial of ` N ` times a rising
+       factorial.  Compare ~ risefacfac and ~ risefacadd .  Ported from theorem
+       "factorial__mul__ascFactorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    facrisefac $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( ! ` N ) x. ( ( N + 1
+        ) RiseFac K ) ) = ( ! ` ( N + K ) ) ) $=
+      ( cn0 wcel wa c1 crisefac co caddc cmul cfa cc wceq 1cnd simpl risefacadd
+      cfv simpr risefacfac syl syl3anc nn0cnd addcomd oveq12d nn0addcld 3eqtr3d
+      oveq1d ) BCDZACDZEZFBGHZFBIHZAGHZJHZFBAIHZGHZBKQZBFIHZAGHZJHUOKQZUJFLDUHU
+      IUNUPMUJNZUHUIOZUHUIRZFBAPUAUJUKUQUMUSJUJUHUKUQMVBBSTUJULURAGUJFBVAUJBVBU
+      BUCUGUDUJUOCDUPUTMUJBAVBVCUEUOSTUF $.
+  $}
+
+  ${
+    $( Shifting the base of a rising factorial by 1.  Compare ~ risefacp1
+       and ~ risefacadd .  Ported from theorem "succ__ascFactorial" in Lean's
+       Mathlib (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    risefacp1mul $p |- ( ( A e. CC /\ N e. NN0 ) -> ( A x. ( ( A + 1 )
+        RiseFac N ) ) = ( ( A + N ) x. ( A RiseFac N ) ) ) $=
+      ( cc wcel cn0 wa c1 caddc co crisefac cmul wceq simpl risefac1 syl oveq1d
+      1nn0 a1i simpr eqtrd risefacadd syl3anc eqtr3d 1cnd nn0cnd addcomd oveq2d
+      risefacp1d risefaccl addcld mulcomd ) ACDZBEDZFZAAGHIBJIZKIZABJIZABHIZKIZ
+      URUQKIUNUPABGHIZJIZUSUNUPAGBHIZJIZVAUNAGJIZUOKIZUPVCUNVDAUOKUNULVDALULUMM
+      ZANOPUNULGEDZUMVEVCLVFVGUNQRULUMSZAGBUAUBUCUNVBUTAJUNGBUNUDUNBVHUEZUFUGTU
+      NABVFVHUHTUNUQURABUIUNABVFVIUJUKT $.
+  $}
+
+  ${
+    $( Raising both the base and the length of a falling factorial by 1.
+       Compare ~ fallfacp1 and ~ fallfacadd .  Ported from theorem
+       "succ__descFactorial__succ" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fallfacp1p1 $p |- ( ( A e. CC /\ N e. NN0 ) -> ( ( A + 1 ) FallFac ( N
+        + 1 ) ) = ( ( A + 1 ) x. ( A FallFac N ) ) ) $=
+      ( cc wcel cn0 wa c1 caddc co cfallfac cmin cmul wceq 1cnd addcld 1nn0 a1i
+      simpl simpr fallfacadd syl3anc fallfac1 syl pncand oveq1d oveq12d addcomd
+      nn0cnd oveq2d 3eqtr3rd ) ACDZBEDZFZAGHIZGJIZUNGKIZBJIZLIZUNGBHIZJIZUNABJI
+      ZLIUNBGHIZJIUMUNCDZGEDZULURUTMUMAGUKULRZUMNZOZVDUMPQUKULSZUNGBTUAUMUOUNUQ
+      VALUMVCUOUNMVGUNUBUCUMUPABJUMAGVEVFUDUEUFUMUSVBUNJUMGBVFUMBVHUHUGUIUJ $.
+  $}
+
+  ${
+    $( Shifting the base of a falling factorial by 1.  Compare ~ fallfacp1p1
+       and ~ risefacp1mul .  Ported from theorem "succ__descFactorial" in
+       Lean's Mathlib (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fallfacp1mul $p |- ( ( A e. CC /\ N e. NN0 ) -> ( ( ( A + 1 ) - N ) x.
+        ( ( A + 1 ) FallFac N ) ) = ( ( A + 1 ) x. ( A FallFac N ) ) ) $=
+      ( cc wcel cn0 wa c1 caddc cfallfac cmin cmul simpl addcld simpr fallfaccl
+      co 1cnd syl2anc nn0cnd eqtr3d subcld mulcomd fallfacp1d fallfacp1p1 ) ACD
+      ZBEDZFZAGHPZBIPZUHBJPZKPZUJUIKPUHABIPKPZUGUIUJUGUHCDUFUICDUGAGUEUFLUGQMZU
+      EUFNZUHBORUGUHBUMUGBUNSUAUBUGUHBGHPIPUKULUGUHBUMUNUCABUDTT $.
+  $}
+
+  ${
+    $( A falling factorial of a nonnegative integer vanishes exactly when
+       its length exceeds the base.  Compare ~ 0fallfac and ~ fallfacval4 .
+       Ported from theorem "descFactorial__eq__zero__iff__lt" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fallfaceq0 $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( N FallFac K ) = 0
+        <-> N < K ) ) $=
+      ( cn0 wcel wa cfallfac co cc0 wceq wbr simpr nn0red cfa cfv adantr faccld
+      cmin syl nncnd cmul clt cle wne simpl lenltd cdiv cfz w3a elfz2nn0 sylibr
+      wn 3jca fallfacval4 fznn0sub divne0d eqnetrd ex sylbird necon4bd caddc cc
+      nnne0d nn0cnd cn cz nn0zd znnsub syl2anc nnnn0d fallfacadd syl3anc subidd
+      wb mpbid oveq1d 0fallfac oveq2d fallfaccl mul01d pncan3d 3eqtr3rd impbid
+      eqtrd ) BCDZACDZEZBAFGZHIZBAUAJZWFWIWGHWFWIUKABUBJZWGHUCZWFABWFAWDWEKZLWF
+      BWDWEUDZLUEWFWJWKWFWJEZWGBMNZBAQGZMNZUFGZHWNAHBUGGDZWGWRIWNWEWDWJUHWSWNWE
+      WDWJWFWEWJWLOWFWDWJWMOZWFWJKULABUIUJZBAUMRWNWOWQWNWOWNBWTPZSWNWQWNWPWNWSW
+      PCDXAAHBUNRPZSWNWOXBVBWNWQXCVBUOUPUQURUSWFWIWHWFWIEZBBFGZBBQGZABQGZFGZTGZ
+      BBXGUTGZFGZHWGXDBVADZWDXGCDXIXKIXDBWFWDWIWMOZVCZXMXDXGXDWIXGVDDZWFWIKXDBV
+      EDAVEDWIXOVMXDBXMVFXDAWFWEWIWLOZVFBAVGVHVNZVIBBXGVJVKXDXIXEHTGHXDXHHXETXD
+      XHHXGFGZHXDXFHXGFXDBXNVLVOXDXOXRHIXQXGVPRWCVQXDXEXDXLWDXEVADXNXMBBVRVHVSW
+      CXDXJABFXDBAXNXDAXPVCVTVQWAUQWB $.
+  $}
+
   $( Binomial coefficient in terms of falling factorials.  (Contributed by
      Scott Fenton, 20-Mar-2018.) $)
   bcfallfac $p |- ( K e. ( 0 ... N ) ->

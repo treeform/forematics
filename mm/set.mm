@@ -185374,6 +185374,401 @@ $)
   $}
 
   ${
+    $d k A $.
+    $d k ph $.
+    fsumeq0.a $e |- ( ph -> A e. Fin ) $.
+    fsumeq0.z $e |- ( ( ph /\ k e. A ) -> B = 0 ) $.
+    $( A finite sum whose terms are all zero is zero.  Compare ~ sumz ,
+       where the summand is literally ` 0 ` , and ~ gsummptz .  Ported from
+       theorem "Finset.sum__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumeq0 $p |- ( ph -> sum_ k e. A B = 0 ) $=
+      ( csu cc0 sumeq2dv cuz cfv wss cfn wcel wo wceq olcd sumz syl eqtrd ) ABC
+      DGBHDGZHABCHDFIABHJKLZBMNZOUAHPAUCUBEQBDHRST $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d k M $.
+    $d k C $.
+    fsumpt.a $e |- ( ph -> A e. Fin ) $.
+    fsumpt.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fsumpt.m $e |- ( ph -> M e. A ) $.
+    fsumpt.z $e |- ( ( ph /\ k e. ( A \ { M } ) ) -> B = 0 ) $.
+    fsumpt.e $e |- ( k = M -> B = C ) $.
+    $( A finite sum whose terms vanish outside the index ` M ` equals the
+       term at ` M ` .  Compare ~ gsummptpt .  Ported from theorem
+       "Finset.sum__eq__single__of__mem" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumpt $p |- ( ph -> sum_ k e. A B = C ) $=
+      ( csn csu snssd cv wcel cc sselda syldan wceq fsumss eleq1d rspcdva sumsn
+      ralrimiva syl2anc eqtr3d ) AFLZCEMZBCEMDAUHBCEAFBINZAEOZUHPUKBPCQPZAUHBUK
+      UJRHSJGUAAFBPDQPZUIDTIAULUMEBFUKFTCDQKUBAULEBHUEIUCCDEFBKUDUFUG $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d k M $.
+    $d k C $.
+    fsumifeq.a $e |- ( ph -> A e. Fin ) $.
+    fsumifeq.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fsumifeq.e $e |- ( k = M -> B = C ) $.
+    $( A finite sum of a term cut down to the single index ` M ` is the term
+       at ` M ` when ` M ` is an index, and zero otherwise.  Ported from
+       theorem "Finset.sum__ite__eq'" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Piecewise).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumifeq $p |- ( ph -> sum_ k e. A if ( k = M , B , 0 ) = if ( M e. A ,
+        C , 0 ) ) $=
+      ( wcel wceq cc0 cif wa adantr cc simpr adantl neneqd iffalsed csu adantlr
+      cv cfn 0cnd ifcld csn cdif wne eldifsni iftrue eqtrd fsumpt eqtr4d simplr
+      wn nelne2 syl2anc fsumeq0 iffalse pm2.61dan ) AFBJZBEUCZFKZCLMZEUAZVBDLMZ
+      KAVBNZVFDVGVHBVEDEFABUDJZVBGOVHVCBJZNZVDCLPAVJCPJVBHUBVKUEUFAVBQVHVCBFUGU
+      HJZNZVDCLVMVCFVLVCFUIZVHVCBFUJRSTVDVECDVDCLUKIULUMVBVGDKAVBDLUKRUNAVBUPZN
+      ZVFLVGVPBVEEAVIVOGOVPVJNZVDCLVQVCFVQVJVOVNVPVJQAVOVJUOVCFBUQURSTUSVOVGLKA
+      VBDLUTRUNVA $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d x k $.
+    $d x A $.
+    $d k ps $.
+    $d x ch $.
+    fsumrab.a $e |- ( ph -> A e. Fin ) $.
+    fsumrab.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fsumrab.p $e |- ( x = k -> ( ps <-> ch ) ) $.
+    $( A finite sum over the indices satisfying ` ps ` is the sum over all
+       indices of the term cut down by the corresponding condition ` ch ` .
+       Compare ~ sumss2 .  Ported from theorem "Finset.sum__filter" in Lean's
+       Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fsumrab $p |- ( ph -> sum_ k e. { x e. A | ps } B = sum_ k e. A if ( ch
+        , B , 0 ) ) $=
+      ( crab csu cv wcel cc0 cif wss cc wa jca wral cuz cfv cfn wceq ssrab2 a1i
+      wo sselda syldan ralrimiva olcd sumss2 syl wb elrab adantl ifbid sumeq2dv
+      baib eqtrd ) ABDEKZFGLZEGMZVBNZFOPZGLZECFOPZGLAVBEQZFRNZGVBUAZSZEOUBUCQZE
+      UDNZUHZSVCVGUEAVLVOAVIVKVIABDEUFUGZAVJGVBAVEVDENZVJAVBEVDVPUIIUJUKTAVNVMH
+      ULTVBEFGOUMUNAEVFVHGAVQSVECFOVQVECUOAVEVQCBCDVDEJUPUTUQURUSVA $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d x k $.
+    $d x A $.
+    $d k ps $.
+    $d x ch $.
+    fsumrabhash.a $e |- ( ph -> A e. Fin ) $.
+    fsumrabhash.p $e |- ( x = k -> ( ps <-> ch ) ) $.
+    $( Counting by a finite sum: summing ` 1 ` where ` ch ` holds and ` 0 `
+       elsewhere gives the number of such indices.  Compare ~ sumhash .  Ported
+       from theorem "Finset.sum__boole" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Ring.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumrabhash $p |- ( ph -> sum_ k e. A if ( ch , 1 , 0 ) = ( # ` { x e.
+        A | ps } ) ) $=
+      ( crab c1 csu cc0 cif chash cfv cv wcel wa cfn syl 1cnd wceq rabfi eqtr3d
+      fsumrab fsumconst1 ) ABDEIZJFKZECJLMFKUGNOZABCDEJFGAFPEQRUAHUEAUGSQZUHUIU
+      BAESQUJGBDEUCTUGFUFTUD $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d x k $.
+    $d x A $.
+    $d k ps $.
+    fsumrabxm.a $e |- ( ph -> A e. Fin ) $.
+    fsumrabxm.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    $( A finite sum is the sum over the indices satisfying ` ps ` plus the
+       sum over the others.  Ported from theorem
+       "Finset.sum__filter__add__sum__filter__not" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumrabxm $p |- ( ph -> ( sum_ k e. { x e. A | ps } B + sum_ k e. { x
+        e. A | -. ps } B ) = sum_ k e. A B ) $=
+      ( csu crab wn caddc co cin c0 wceq rabnc a1i cun rabxm fsumsplit eqcomd )
+      ADEFIBCDJZEFIBKCDJZEFILMAUCUDEDFUCUDNOPABCDQRDUCUDSPABCDTRGHUAUB $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d x k $.
+    $d x A $.
+    $d k ps $.
+    $d x ch $.
+    fsumif.a $e |- ( ph -> A e. Fin ) $.
+    fsumif.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    fsumif.p $e |- ( x = k -> ( ps <-> ch ) ) $.
+    fsumif.c $e |- ( ( ph /\ k e. A ) -> C e. CC ) $.
+    $( A finite sum of a term defined by cases splits into a sum over the
+       indices satisfying the condition and a sum over the others.  Ported from
+       theorem "Finset.sum__ite" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Piecewise).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumif $p |- ( ph -> sum_ k e. A if ( ch , B , C ) = ( sum_ k e. { x e.
+        A | ps } B + sum_ k e. { x e. A | -. ps } C ) ) $=
+      ( crab csu wn caddc co cv wcel wa cc ifcld fsumrabxm elrab simprbi adantl
+      cif iftrued sumeq2dv wceq notbid iffalsed oveq12d eqtr3d ) ABDEMZCFGUGZHN
+      ZBOZDEMZUPHNZPQEUPHNUOFHNZUSGHNZPQABDEUPHIAHRZESZTCFGUAJLUBUCAUQVAUTVBPAU
+      OUPFHAVCUOSZTCFGVECAVEVDCBCDVCEKUDUEUFUHUIAUSUPGHAVCUSSZTCFGVFCOZAVFVDVGU
+      RVGDVCEDRVCUJBCKUKUDUEUFULUIUMUN $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k ph $.
+    fsumdif.s $e |- ( ph -> A C_ B ) $.
+    fsumdif.b $e |- ( ph -> B e. Fin ) $.
+    fsumdif.c $e |- ( ( ph /\ k e. B ) -> C e. CC ) $.
+    $( A finite sum over a set is the sum over the complement of a subset
+       plus the sum over the subset.  Ported from theorem "Finset.sum__sdiff"
+       in Lean's Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fsumdif $p |- ( ph -> ( sum_ k e. ( B \ A ) C + sum_ k e. A C ) = sum_
+        k e. B C ) $=
+      ( csu cdif caddc co cin c0 wceq disjdifr a1i cun wss eqcomd undifr sylib
+      fsumsplit ) ACDEICBJZDEIBDEIKLAUDBDCEUDBMNOABCPQAUDBRZCABCSUECOFBCUAUBTGH
+      UCT $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k ph $.
+    fsumdifsub.s $e |- ( ph -> A C_ B ) $.
+    fsumdifsub.b $e |- ( ph -> B e. Fin ) $.
+    fsumdifsub.c $e |- ( ( ph /\ k e. B ) -> C e. CC ) $.
+    $( A finite sum over the complement of a subset is the difference of the
+       sums over the set and the subset.  Ported from theorem
+       "Finset.sum__sdiff__eq__sub" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumdifsub $p |- ( ph -> sum_ k e. ( B \ A ) C = ( sum_ k e. B C - sum_
+        k e. A C ) ) $=
+      ( csu cmin co cdif wceq caddc fsumdif fsumcl wcel sselda syldan cfn ssfid
+      cv cc diffi syl wss difss a1i subadd2d mpbird eqcomd ) ACDEIZBDEIZJKZCBLZ
+      DEIZAUNUPMUPUMNKULMABCDEFGHOAULUMUPACDEGHPABDEACBGFUAAEUBZBQUQCQZDUCQZABC
+      UQFRHSPAUODEACTQUOTQGCBUDUEAUQUOQURUSAUOCUQUOCUFACBUGUHRHSPUIUJUK $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fsumlt2.a $e |- ( ph -> A e. Fin ) $.
+    fsumlt2.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumlt2.c $e |- ( ( ph /\ k e. A ) -> C e. RR ) $.
+    fsumlt2.l $e |- ( ( ph /\ k e. A ) -> B <_ C ) $.
+    fsumlt2.e $e |- ( ph -> E. k e. A B < C ) $.
+    $( If every term of one finite sum is at most the corresponding term of
+       another, and one of them is strictly less, then the first sum is less
+       than the second.  Compare ~ fsumlt .  Ported from theorem
+       "Finset.sum__lt__sum" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumlt2 $p |- ( ph -> sum_ k e. A B < sum_ k e. A C ) $=
+      ( csu clt wbr cc0 cmin co wceq wcel mpbird fsumrecl wral wn wrex cv simpr
+      wne wa cr adantr posdifd mpbid gt0ne0d neneqd ex reximdva rexnal resubcld
+      mpd sylib subge0d fsum00 mtbird neqned 0red fsumge0 leltned recnd fsumsub
+      cle breqtrd ) ABCEKZBDEKZLMNVLVKOPZLMANBDCOPZEKZVMLANVOLMVONUFAVONAVONQVN
+      NQZEBUAZAVPUBZEBUCZVQUBACDLMZEBUCVSJAVTVREBAEUDBRUGZVTVRWAVTUGZVNNWBVNWBV
+      TNVNLMWAVTUEWBCDWACUHRVTGUIWADUHRVTHUIUJUKULUMUNUOURVPEBUPUSABVNEFWADCHGU
+      QZWANVNVIMCDVIMIWADCHGUTSZVAVBVCANVOAVDABVNEFWCTABVNEFWCWDVEVFSABDCEFWADH
+      VGWACGVGVHVJAVKVLABCEFGTABDEFHTUJS $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fsumgt0.a $e |- ( ph -> A e. Fin ) $.
+    fsumgt0.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumgt0.n $e |- ( ( ph /\ k e. A ) -> 0 <_ B ) $.
+    fsumgt0.e $e |- ( ph -> E. k e. A 0 < B ) $.
+    $( A finite sum of nonnegative terms, one of which is positive, is
+       positive.  Compare ~ fsumrpcl .  Ported from theorem "Finset.sum__pos'"
+       in Lean's Mathlib (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fsumgt0 $p |- ( ph -> 0 < sum_ k e. A B ) $=
+      ( cc0 csu clt cuz cfv wss cfn wcel wo wceq olcd sumz syl cv 0red eqbrtrrd
+      wa fsumlt2 ) ABIDJZIBCDJKABILMNZBOPZQUGIRAUIUHESBDITUAABICDEADUBBPUEUCFGH
+      UFUD $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d k C $.
+    fsumleconst.a $e |- ( ph -> A e. Fin ) $.
+    fsumleconst.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumleconst.c $e |- ( ph -> C e. RR ) $.
+    fsumleconst.l $e |- ( ( ph /\ k e. A ) -> B <_ C ) $.
+    $( A finite sum of terms bounded above by ` C ` is at most the number of
+       terms times ` C ` .  Ported from theorem "Finset.sum__le__card__nsmul"
+       in Lean's Mathlib (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fsumleconst $p |- ( ph -> sum_ k e. A B <_ ( ( # ` A ) x. C ) ) $=
+      ( csu chash cfv cmul co cle cr wcel cv adantr fsumle wceq recnd fsumconst
+      cfn cc syl2anc breqtrd ) ABCEJBDEJZBKLDMNZOABCDEFGADPQERBQHSITABUDQDUEQUH
+      UIUAFADHUBBDEUCUFUG $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d k C $.
+    fsumgeconst.a $e |- ( ph -> A e. Fin ) $.
+    fsumgeconst.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumgeconst.c $e |- ( ph -> C e. RR ) $.
+    fsumgeconst.l $e |- ( ( ph /\ k e. A ) -> C <_ B ) $.
+    $( A finite sum of terms bounded below by ` C ` is at least the number
+       of terms times ` C ` .  Ported from theorem
+       "Finset.card__nsmul__le__sum" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumgeconst $p |- ( ph -> ( ( # ` A ) x. C ) <_ sum_ k e. A B ) $=
+      ( csu chash cfv cmul co cle cfn wcel cc wceq recnd fsumconst cr cv adantr
+      syl2anc fsumle eqbrtrrd ) ABDEJZBKLDMNZBCEJOABPQDRQUHUISFADHTBDEUAUEABDCE
+      FADUBQEUCBQHUDGIUFUG $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fsumltex.a $e |- ( ph -> A e. Fin ) $.
+    fsumltex.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumltex.c $e |- ( ( ph /\ k e. A ) -> C e. RR ) $.
+    fsumltex.l $e |- ( ph -> sum_ k e. A B < sum_ k e. A C ) $.
+    $( If one finite sum of real numbers is less than another over the same
+       indices, then some term of the first is less than the corresponding term
+       of the second.  Ported from theorem "Finset.exists__lt__of__sum__lt" in
+       Lean's Mathlib (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fsumltex $p |- ( ph -> E. k e. A B < C ) $=
+      ( clt wbr wrex cle wn wral csu wa wcel cr adantr cif iftrue ralimi sumeq2
+      wceq syl adantl cv ifcld syl2anc fsumle eqbrtrrd fsumrecl lenltd mpbid ex
+      min2 mt2d rexnal sylibr ltnled rexbidva mpbird ) ACDJKZEBLDCMKZNZEBLZAVEE
+      BOZNVGAVHBCEPZBDEPZJKZIAVHVKNZAVHQZVJVIMKVLVMBVEDCUAZEPZVJVIMVHVOVJUEZAVH
+      VNDUEZEBOVPVEVQEBVEDCUBUCBVNDEUDUFUGAVOVIMKVHABVNCEFAEUHBRQZVEDCSHGUIGVRD
+      SRCSRVNCMKHGDCUQUJUKTULVMVJVIAVJSRVHABDEFHUMTAVISRVHABCEFGUMTUNUOUPURVEEB
+      USUTAVDVFEBVRCDGHVAVBVC $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fsumleex.a $e |- ( ph -> A e. Fin ) $.
+    fsumleex.n $e |- ( ph -> A =/= (/) ) $.
+    fsumleex.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumleex.c $e |- ( ( ph /\ k e. A ) -> C e. RR ) $.
+    fsumleex.l $e |- ( ph -> sum_ k e. A B <_ sum_ k e. A C ) $.
+    $( If one finite sum of real numbers over a nonempty set is at most
+       another over the same indices, then some term of the first is at most
+       the corresponding term of the second.  Ported from theorem
+       "Finset.exists__le__of__sum__le" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumleex $p |- ( ph -> E. k e. A B <_ C ) $=
+      ( cle wbr wrex clt wn csu wa wcel cr adantr wral c1 cmin co iftrue ralimi
+      cif wceq sumeq2 adantl 1red resubcld ifcld simpr iftrued eqbrtrd iffalsed
+      cv ltm1d pm2.61dan fsumlt eqbrtrrd fsumrecl ltnled mpbid ex rexnal sylibr
+      syl mt2d lenltd rexbidva mpbird ) ACDKLZEBMDCNLZOZEBMZAVOEBUAZOVQAVRBCEPZ
+      BDEPZKLZJAVRWAOZAVRQZVTVSNLWBWCBVODCUBUCUDZUGZEPZVTVSNVRWFVTUHZAVRWEDUHZE
+      BUAWGVOWHEBVODWDUEUFBWEDEUIVIUJAWFVSNLVRABWECEFGAEURBRQZVODWDSIWICUBHWIUK
+      ULUMHWIVOWECNLWIVOQZWEDCNWJVODWDWIVOUNZUOWKUPWIVPQZWEWDCNWLVODWDWIVPUNUQW
+      LCWICSRVPHTUSUPUTVATVBWCVTVSAVTSRVRABDEFIVCTAVSSRVRABCEFHVCTVDVEVFVJVOEBV
+      GVHAVNVPEBWICDHIVKVLVM $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fsumsqeq0.a $e |- ( ph -> A e. Fin ) $.
+    fsumsqeq0.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    $( A finite sum of squares of real numbers is zero exactly when every
+       term is zero.  Compare ~ sumsqeq0 .  Ported from theorem
+       "Finset.sum__sq__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Ring.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumsqeq0 $p |- ( ph -> ( sum_ k e. A ( B ^ 2 ) = 0 <-> A. k e. A B = 0
+        ) ) $=
+      ( c2 cexp co csu cc0 wceq wral cv wcel wa resqcld sqge0d fsum00 cc wb syl
+      recnd sqeq0 ralbidva bitrd ) ABCGHIZDJKLUGKLZDBMCKLZDBMABUGDEADNBOPZCFQUJ
+      CFRSAUHUIDBUJCTOUHUIUAUJCFUCCUDUBUEUF $.
+  $}
+
+  ${
     $d j A $.  $d k B $.  $d k C $.  $d j k M $.  $d j k N $.  $d j k ph $.
     $d k D $.  $d k E $.
     telfsumo.1 $e |- ( k = j -> A = B ) $.

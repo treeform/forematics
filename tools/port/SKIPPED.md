@@ -173,11 +173,12 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `RingHom.codomain_trivial` | reverse | Contrapositive of the ported `rhmnzr`. |
 | `map_div₀` | ported, generalized | `rhmdvr` divides by any unit of a ring. |
 | `Subring.comap` | ported as a helper | `rhmpreimasubrg`: the preimage of a subring is a subring. This is a construction in Lean, not a theorem, so its comment does not claim a ported theorem. |
-| `map_ne_zero`, `map_eq_zero` (domain a division ring) | open | Need an anchor after the division ring basics. `fldhmf1` (mathbox) covers fields. |
-| `map_zpow₀` | open | Not attempted. |
+| `map_zpow₀` | blocked | No integer powers of division ring elements, and no lemma that a ring homomorphism restricts to the unit groups. |
 | `Units.map_neg`, `Units.map_neg_one` | covered | The ported `rhmneg` applied to units. |
 | `IsUnit.neg` | exists | `unitnegcl` |
-| `IsUnit.neg_iff`, `isUnit_neg_one`, `IsUnit.sub_iff` | open | Ring unit facts. |
+| `IsUnit.mul_left_inj`, `IsUnit.mul_right_inj` | exists | The ported `unitrcan`, `unitlcan`. |
+| `isUnit_iff_mulLeft_bijective`, `isUnit_iff_mulRight_bijective` | open | Not attempted. |
+| `Units.sq_eq_sq_iff_eq_or_eq_neg`, `Units.eq_or_eq_neg_of_sq_eq_sq`, `Units.inv_eq_self_iff` | open | Not attempted. |
 | `IsLocalHom` lemmas, `isUnit_map_of_leftInverse` | blocked | No local homomorphism predicate in set.mm. |
 | `comp_apply`, `comp_id`, `ext`, `copy_*`, `mk'` | not applicable | Generic function facts or bundling. `rhmco` gives closure under composition. |
 | `Subring.one_mem`, `add_mem`, `mul_mem` | exists | `subrg1cl`, `subrgacl`, `subrgmcl` |
@@ -218,8 +219,8 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `mul_zero`, `zero_mul` | exists | `ringrz`, `ringlz` |
 | `neg_mul_eq_neg_mul`, `neg_mul_eq_mul_neg`, `neg_eq_neg_one_mul` | reverse | Of the three rows above. |
 | `two_mul` | reverse | Of `ringo2times`. |
-| `mul_two`, `add_mul_self_eq`, `add_sq`, `sub_sq` and other square lemmas | blocked | Need the numeral 2 or powers in a ring, which this section of set.mm does not write that way. |
-| `Commute.add_right`, `add_left`, `sub_right`, `sub_left`, `neg_right`, `neg_left`, `neg_one_left` | open | Left out as low value: set.mm proves the centralizer of an element is a subring. |
+| `Commute.add_sq`, `Commute.sub_sq`, `add_sq`, `sub_sq`, `mul_two` | open | Squares work through `( .g ` ( mulGrp ` R ) )` (see `agent_ring3.py`), but these need the ring numeral 2; it could be written as a group multiple. |
+| `Even.neg_pow`, `Odd.neg_pow` and the other parity facts | open | The ported `ringneg1expmod` and `mndmulgmodid` are the tools to use. |
 
 ## Domains and nonzero rings (`Mathlib.Algebra.GroupWithZero.Defs`, `GroupWithZero.Basic`, `Ring.Basic`, `Ring.Commute`)
 
@@ -236,8 +237,8 @@ Ported after `idomringd`, which comes after `Domn`, `IDomn`, `NzRing` and `CRing
 | `neg_one_ne_zero` | exists | `nzrneg1ne0`, in a mathbox. |
 | `mul_left_comm`, `mul_right_comm`, `mul_mul_mul_comm` for a commutative ring | exists | `crng12d`, `crng32d`, `crng4`. |
 | `mul_pow` (commutative ring), `pow_succ` for ring powers | exists | Through `mulGrp`: `mulgnn0di` with `crngmgp`, and `mulgnn0p1`. No ring-specific copies. |
-| `neg_pow`, `neg_pow'` | hard | Need induction on the exponent; now feasible, see the guide. |
-| `neg_sq` | open | From `mulg2` through `mulGrp` plus `ringm2neg`. |
+| `neg_pow_two`, `neg_one_pow_two`, `pow_two_sub_pow_two` | covered | Aliases of the ported `ringnegsq`, `ringneg1sq`, `crngsqsubsq`. |
+| `eq_or_eq_neg_of_sq_eq_sq`, `sq_ne_one_iff` | reverse | Of the ported `idomsqeqsqor`, `domnsqeq1`. |
 
 ## Ring units and division (`Mathlib.Algebra.Group.Units.*`, `Mathlib.Algebra.Ring.Units`)
 
@@ -249,7 +250,6 @@ Ported after `idomringd`, which comes after `Domn`, `IDomn`, `NzRing` and `CRing
 | `eq_divp_iff_mul_eq` | reverse | Of the ported `dvreqmul`. |
 | `Units.inv_eq_of_mul_eq_one_left/right`, `Units.eq_inv_of_mul_eq_one_left/right` | reverse | One direction of the ported `unitlinveq`, `unitrinveq`. |
 | `divp_mul_divp` | exists | `rdivmuldivd`. |
-| `Units.inv_mul_eq_inv_mul_iff` | open | Same proof shape as the ported `crngmulinveq`. |
 | division ring facts | see below | Ported as `drng...`; details in the division rings section. |
 | note | overlap | The ported `unitasscan2`, `unitasscan4` are `dvrcan1`, `dvrcan3` with division written as multiplying by the inverse. |
 
@@ -275,7 +275,7 @@ zero in names is written `<HTML>&#8320;</HTML>` in the set.mm comments.
 | `div_add_div_same` | exists | No longer in Mathlib; it was `add_div` reversed, which is `dvrdir`. |
 | `div_sub_div_same`, `add_div`, `sub_div` | exists / reverse | `dvrsubdir`, `dvrdir`. |
 | `mul_eq_mul_of_div_eq_div` | reverse | One direction of the ported `flddveqdv`. |
-| `div_div_div_cancel_left₀`, `div_mul_div_cancel₀'`, `inv_mul_eq_inv_mul_iff`, `div_eq_div_iff_div_eq_div'`, `div_helper`, `div_eq_div_of_div_eq_div` | open | Short proofs from the ported field lemmas. |
+| `div_eq_div_of_div_eq_div` | reverse | One direction of the ported `flddveqdv23` once the divisor is assumed nonzero. |
 | `mul_div_cancel_left_of_imp`, `mul_div_cancel_of_imp'` | blocked | The implication hypothesis exists only to cover a zero divisor. |
 
 ## Left modules and vector spaces (`Mathlib.Algebra.Module.Defs`, `Module.NatInt`, `GroupWithZero.Action.*`, `Group.Action.Defs`, `Module.Torsion.Free`)
@@ -326,14 +326,13 @@ extra hypothesis `( oppG ` M ) e. oMnd`, or commutativity.
 | `add_pos_of_pos_of_nonneg`, `add_pos_of_nonneg_of_pos`, `add_neg_of_neg_of_nonpos`, `add_neg_of_nonpos_of_neg`, their `Left.*`/`Right.*` forms | covered | Aliases of the general forms ported as `omndltadd2r`, `ogrpltaddle2r`, `omndaddlt2r`, `ogrpaddltle2r`, `ogrpltaddle2`, `omndltadd2`, `ogrpaddltle2`, `omndaddlt2`. |
 | `add_lt_add_of_le_of_lt`, `add_lt_add_of_lt_of_le`, `add_lt_add` | covered | Same statements as the ported `ogrpadd2lelt`, `ogrpadd2ltle`, `ogrpadd2lt`. |
 | `add_eq_zero_iff_of_nonneg`, `le_add_of_le_of_nonneg` | covered | Additive names of the ported `omndaddeq0`, `omndleadd2r`. |
-| `eq_one_of_one_le_mul_left`, `eq_one_of_mul_le_one_left`, `lt_of_mul_lt_of_one_le_left`, `le_of_mul_le_of_one_le_left`, `lt_of_lt_mul_of_le_one_left`, `le_of_le_mul_of_le_one_left` | open | Left mirrors of the ported `omndeq0addge0`, `omndeq0addle0`, `omndaddltle`, `omndaddlele`, `omndltaddle`, `omndleaddle`, via the opposite monoid. |
-| `mul_lt_of_mul_lt_left`, `mul_le_of_mul_le_left`, `lt_mul_of_lt_mul_left`, `le_mul_of_le_mul_left` and the `_right` forms, `mul_le_mul_three` | open | One monotone step plus transitivity. |
-| `le_mul_iff_one_le_right'`, `mul_le_iff_le_one_right'`, `lt_mul_iff_one_lt_right'`, `mul_lt_iff_lt_one_left'` | open | Left versions of `ogrpleaddge0` and relatives, via `ogrpaddlerbid` or `ogrpaddltrbid`. |
 | `one_le_of_le_mul_right` and the seven similar one-direction lemmas | reverse | One direction of the `le_mul_iff_one_le_*` equivalences. |
 | commutative variants with a prime (`le_div_iff_mul_le'`, `div_le_iff_le_mul'`, `inv_mul_le_iff_le_mul'` and so on) | covered | Differ from ported theorems only by commuting a sum. |
 | `mul_inv_le_mul_inv_iff`, `mul_inv_le_one_iff_le`, `le_mul_inv_iff_mul_le` and relatives | reverse | Ported subtraction theorems with subtraction written as adding an inverse. |
 | `one_le_div'`, `div_le_one'`, `one_lt_div'`, `div_lt_one'` | exists | The ported `ogrpsubge0`, `ogrpsuble0`, `ogrpsubgt0`, `ogrpsublt0`. |
-| `div_le_inv_mul_iff`, `div_le_div_flip`, `lt_or_lt_of_div_lt_div`, `mul_le_mul_iff_of_ge`, `mul_eq_mul_iff_eq_and_eq`, `mul_left_inj_of_comparable`, `trichotomy_of_mul_eq_mul`, `min_le_max_of_mul_le_mul` | hard | Need a case split on the total order or a contradiction argument. |
+| `mul_le_mul_iff_of_ge`, `mul_eq_mul_iff_eq_and_eq`, `trichotomy_of_mul_eq_mul` | ported for groups | `ogrpadd2lebi`, `ogrpadd2eqbi`, `ogrpadd2tri`, for groups ordered on both sides. Monoid versions need strict monotonicity, which `oMnd` does not give. |
+| `mul_left_inj_of_comparable`, `mul_right_inj_of_comparable` | covered | For groups this is cancellation: `grprcan`, `grplcan`. |
+| `div_le_inv_mul_iff`, `min_le_max_of_mul_le_mul` | hard | Not attempted. |
 | `le_of_forall_one_lt_lt_mul`, `le_iff_forall_one_lt_lt_mul`, `exists_square_le` | hard | Quantified hypothesis or conclusion plus a case split. |
 | `mul_max`, `max_mul`, `mul_min`, `min_mul` | blocked | No max or min on an ordered monoid at that point in set.mm. |
 | `Monotone.*`, `StrictMono.*`, `cmp_*`, `MulLECancellable.*` and other typeclass lemmas | blocked | Function monotonicity, `cmp` and typeclass plumbing have no counterpart. |
@@ -351,14 +350,56 @@ gives `0 ≤ a → 0 ≤ b → 0 ≤ a * b`, so strict lemmas need extra hypothe
 | `zero_le_one` | exists | `orng0le1` |
 | `mul_pos`, `mul_lt_mul_of_pos_left`, `mul_lt_mul_of_pos_right` | exists | `orngmullt`, `ornglmullt`, `orngrmullt`, stated for division rings. In a general `oRing` they fail when there are zero divisors. A version for `Domn` would be a possible generalization. |
 | `mul_self_add_mul_self_nonneg` | not applicable | No longer in Mathlib. |
-| `lt_mul_of_lt_one_left`, `mul_lt_of_one_lt_left`, `lt_mul_of_lt_one_right`, `mul_lt_of_one_lt_right` (negative variants) | open | From the ported `ornglmulltn`, `orngrmulltn`, for `DivRing`. |
-| `mul_le_of_mul_le_of_nonneg_left` and its seven relatives | open | One `ornglmulle` or `orngrmulle` step plus transitivity. |
-| `one_div_nonneg`, `one_div_neg`, `one_div_nonpos`, `div_pos_of_neg_of_neg`, `div_neg_of_neg_of_pos`, `div_neg_of_pos_of_neg`, `div_nonneg_of_nonpos`, `mul_pos_iff_of_pos_left`, `mul_pos_iff_of_pos_right` | open | Short follow-ups from the ported `ofldinv*` lemmas and the strict sign lemmas. |
-| `mul_pos_iff`, `mul_nonneg_iff`, `inv_le_inv₀`, `inv_lt_inv₀` | hard | Need a case split on signs or a longer argument. |
+| `mul_nonneg_iff` | hard | The forward direction needs a case split that includes a zero factor; a route is through the ported `orngmulgt0bi`. |
 | strict sign lemmas (`mul_neg_of_pos_of_neg`, `mul_pos_of_neg_of_neg`, `mul_lt_mul_of_neg_left`, `mul_self_pos`) | ported for division rings | `orngmullt0` … `orngsqrgt0`, stated with `R e. DivRing` as `orngmullt` is. A `Domn` version is still possible. |
 | `inv_pos`, `inv_nonneg`, `inv_neg_iff`, `inv_nonpos`, `one_div_pos`, `div_pos`, `div_nonneg` | ported with a hypothesis | `ofldinvgt0` … `oflddvge0`; they need the inverted element or divisor nonzero. The proofs never use commutativity, so they could be restated for `oRing` plus `DivRing`. |
-| `add_one_le_two_mul` | open | Needs `( .1. .+ .1. )` times an element and distributivity. |
 | note | generalized | The ported `orng0lt1`, `orngneg1lt0` assume `NzRing`; `orng0lt1` generalizes `ofldlt1`. |
+
+## Order of an element (`Mathlib.GroupTheory.OrderOfElement`)
+
+set.mm's `( od ` G )` is `0` when no positive multiple is the identity, the same
+convention as Lean's `orderOf`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `orderOf_eq_zero_iff`, `orderOf_pos_iff`, `IsOfFinOrder.*`, `finite_powers`, `infinite_powers` | blocked | No finite-order predicate; `( O ` A ) e. NN` plays its role. The ported `odeq0` covers `orderOf_eq_zero_iff'`. |
+| `pow_orderOf_eq_one` | exists | `odid` |
+| `orderOf_dvd_iff_pow_eq_one`, `pow_eq_one_iff_modEq` | exists | `oddvdsnn0` |
+| `orderOf_dvd_of_pow_eq_one` | reverse | One direction of `oddvdsnn0`. |
+| `pow_mod_orderOf`, `zpow_mod_orderOf` | exists in part | `odmodnn0`, `odmod` for positive order; `mod 0` is undefined in set.mm. |
+| `orderOf_inv`, `orderOf_dvd_iff_zpow_eq_one`, `orderOf_dvd_sub_iff_zpow_eq_zpow` | exists | `odinv`, `oddvds`, `odcong` |
+| `pow_eq_pow_iff_modEq` | exists for groups | `odcong`, and `mndodcong` for positive order. |
+| `pow_inj_mod` (cancel monoids) | blocked | No cancellative monoid class. The finite-order form is ported as `mndodmodeq`. |
+| `orderOf_submonoid`, `Subgroup.orderOf_coe` | exists | `submod`, `subgod` |
+| `MulEquiv.orderOf_eq` | covered | An instance of the ported `odmhmf1`. |
+| `exists_pow_eq_self_of_coprime` | exists for groups | `odbezout` |
+| `orderOf_eq_prime` | reverse | One direction of the ported `odeqprm`. |
+| `orderOf_dvd_of_mem_zpowers` | exists pointwise | `odmulg2` |
+| `orderOf_eq_orderOf_iff` | open | Needs two monoids and divisibility both ways. |
+| `orderOf_pow'`, `orderOf_pow_of_dvd`, `orderOf_pow_orderOf_div`, `IsOfFinOrder.orderOf_pow` | open | Group forms follow from `odmulg` by division. |
+| `orderOf_eq_prime_pow`, `exists_orderOf_eq_prime_pow_iff`, `orderOf_eq_of_pow_and_pow_div_prime`, `exists_pow_eq_pow_two_mul` | open | Not attempted. |
+| `Commute.orderOf_mul_dvd_lcm`, `orderOf_dvd_lcm_mul`, `orderOf_mul_dvd_mul_orderOf`, `orderOf_mul_eq_mul_orderOf_of_coprime` | hard | Need lcm arguments. |
+| `orderOf_neg_one`, `orderOf_units`, `IsUnit.orderOf_eq_one` | open | Ring or unit facts, outside that worker's area. |
+| note | changed form | `mndodinj` is a biconditional (Lean's `InjOn` is one direction). `odmulgcop`, `odinfmulgeq` are stated for groups. |
+
+## Commuting elements (`Mathlib.Algebra.Group.Commute.Defs`, `Commute.Basic`, `Ring.Commute`)
+
+set.mm has no `Commute` predicate. Ported lemmas carry an explicit hypothesis
+`( X .+ Y ) = ( Y .+ X )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Commute.right_comm`, `Commute.left_comm`, `Commute.mul_mul_mul_comm` | exists | `mnd32g`, `mnd12g`, `mnd4g` |
+| `Commute.self_zpow`, `Commute.zpow_self`, `Commute.zpow_zpow_self` | exists | `mulgaddcom`, the ported `mulgcom` |
+| `Commute.inv_right`, `Commute.inv_left` | exists in a mathbox | `grpcominv1`, `grpcominv2`. The `_iff` forms were ported as `grpcominvrb`, `grpcominvlb`. |
+| `Commute.inv_inv`, `Commute.inv_left_self` | reverse | Of the ported `grpcominvinvb`, `grpaddinvcom`. |
+| `Commute.refl`, `symm`, `symm_iff`, `one_right`, `one_left` | exists in effect | Trivial with `eqcom`, `mndlid`, `mndrid`. |
+| `Commute.conj`, `Commute.conj_iff` | open | Not attempted. |
+| `Commute.div_mul_div_comm`, `mul_div_mul_comm`, `div_div_div_comm` | open | Need several commuting hypotheses. |
+| `Commute.div_right`, `Commute.div_left` | not found | Not in the two source files checked. |
+| function-level commutation and regular-element lemmas | blocked | No such notions in set.mm. |
+| ring forms (`Commute.add_right`, `sub_right`, `neg_right`, `neg_one_right` and the left forms) | ported | `ringcomaddr` … `ringcomneg1l` in `agent_ring2.py`. |
+| note | changed form | `mndcomaddr`, `mndcomaddl` are stated for monoids (Mathlib: semigroups). `grpmulginvaddcom` is stated for integers (Mathlib: natural numbers). |
 
 ## Submodules, spans and module homomorphisms (`Mathlib.Algebra.Module.Submodule.*`, `LinearAlgebra.Span.Defs`, `Module.LinearMap.Defs`)
 

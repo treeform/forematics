@@ -345200,6 +345200,179 @@ $)
       ABUUBXABUUBXBXCYEUVTBUWAXDXFBYEXGYEUUCUUBXPXHUVPYFXIWTXJWAXKXLXMXNXOXQ $.
   $}
 
+  ${
+    $( The empty subspace of a topology is compact.  Compare ~ 0cmp .
+       Ported from theorem "isCompact__empty" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmprest0 $p |- ( J e. Top -> ( J |`t (/) ) e. Comp ) $=
+      ( ctop wcel c0 crest co csn ccmp rest0 0cmp a1i eqeltrd ) ABCZADEFDGZHAIN
+      HCMJKL $.
+  $}
+
+  ${
+    $( A finite subspace of a topology is compact.  Compare ~ fincmp .
+       Ported from theorem "Set.Finite.isCompact" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmprestfi $p |- ( ( J e. Top /\ A e. Fin ) -> ( J |`t A ) e. Comp ) $=
+      ( ctop wcel cfn wa crest co cin ccmp resttop cpw wss simpr sylib restsspw
+      pwfi ssfi sylancl elind fincmp syl ) BCDZAEDZFZBAGHZCEIDUFJDUECEUFABEKUEA
+      LZEDZUFUGMUFEDUEUDUHUCUDNAQOABPUGUFRSTUFUAUB $.
+  $}
+
+  ${
+    $( A singleton subspace of a topology is compact.  Compare ~ cmprestfi .
+       Ported from theorem "isCompact__singleton" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmprestsn $p |- ( J e. Top -> ( J |`t { A } ) e. Comp ) $=
+      ( ctop wcel csn cfn crest co ccmp snfi cmprestfi mpan2 ) BCDAEZFDBMGHIDAJ
+      MBKL $.
+  $}
+
+  ${
+    $d x J $.
+    $d x S $.
+    $d x T $.
+    $d x X $.
+    cmpincld.1 $e |- X = U. J $.
+    $( The intersection of a compact subspace with a closed set is compact.
+       Compare ~ cmpcld .  Ported from theorem "IsCompact.inter__right" in
+       Lean's Mathlib (Mathlib.Topology.Compactness.Compact).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmpincld $p |- ( ( S C_ X /\ ( J |`t S ) e. Comp /\ T e. ( Clsd ` J ) )
+        -> ( J |`t ( S i^i T ) ) e. Comp ) $=
+      ( vx wss crest co ccmp wcel ccld cfv cin ctop cvv wceq syl a1i syl2anc cv
+      simp3 cldrcl inss1 cuni uniexg eqeltrid simp1 ssexd restabs syl3anc simp2
+      w3a wrex incom ineq1 eqeq2d rspcev wb restcld mpbird cmpcld eqeltrrd ) AD
+      GZCAHIZJKZBCLMZKZUMZVEABNZHIZCVJHIZJVICOKZVJAGZAPKVKVLQVIVHVMVDVFVHUBZBCU
+      CRZVNVIABUDSVIADPVIDCUEZPEVIVMVQPKVPCOUFRUGVDVFVHUHZUIVJACOPUJUKVIVFVJVEL
+      MKZVKJKVDVFVHULVIVSVJFUAZANZQZFVGUNZVIVHVJBANZQZWCVOWEVIABUOSWBWEFBVGVTBQ
+      WAWDVJVTBAUPUQURTVIVMVDVSWCUSVPVRFVJACDEUTTVAVJVEVBTVC $.
+  $}
+
+  ${
+    cmpincld2.1 $e |- X = U. J $.
+    $( The intersection of a closed set with a compact subspace is compact.
+       Compare ~ cmpincld .  Ported from theorem "IsCompact.inter__left" in
+       Lean's Mathlib (Mathlib.Topology.Compactness.Compact).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmpincld2 $p |- ( ( T C_ X /\ ( J |`t T ) e. Comp /\ S e. ( Clsd ` J )
+        ) -> ( J |`t ( S i^i T ) ) e. Comp ) $=
+      ( wss crest co ccmp wcel ccld cfv w3a cin incom oveq2i cmpincld eqeltrid
+      ) BDFCBGHIJACKLJMCABNZGHCBANZGHISTCGABOPBACDEQR $.
+  $}
+
+  ${
+    cmpcldss.1 $e |- X = U. J $.
+    $( A closed set included in a compact subspace is compact.  Compare ~
+       cmpcld .  Ported from theorem "IsCompact.of__isClosed__subset" in Lean's
+       Mathlib (Mathlib.Topology.Compactness.Compact).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmpcldss $p |- ( ( ( S C_ X /\ ( J |`t S ) e. Comp /\ T e. ( Clsd ` J )
+        ) /\ T C_ S ) -> ( J |`t T ) e. Comp ) $=
+      ( wss crest co ccmp wcel ccld cfv w3a cin wceq simpr sseqin2 sylib oveq2d
+      wa simpl cmpincld syl eqeltrrd ) ADFCAGHIJBCKLJMZBAFZTZCABNZGHZCBGHIUGUHB
+      CGUGUFUHBOUEUFPBAQRSUGUEUIIJUEUFUAABCDEUBUCUD $.
+  $}
+
+  ${
+    cmpdif.1 $e |- X = U. J $.
+    $( Removing an open set from a compact subspace leaves a compact
+       subspace.  Compare ~ cmpincld .  Ported from theorem "IsCompact.diff" in
+       Lean's Mathlib (Mathlib.Topology.Compactness.Compact).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmpdif $p |- ( ( ( J e. Top /\ S C_ X /\ ( J |`t S ) e. Comp ) /\ U e.
+        J ) -> ( J |`t ( S \ U ) ) e. Comp ) $=
+      ( ctop wcel wss crest co ccmp w3a cdif cin wceq simpl2 difin2 syl incom
+      wa eqtrdi oveq2d ccld simpl3 simpl1 simpr opncld syl2anc cmpincld syl3anc
+      cfv eqeltrd ) CFGZADHZCAIJKGZLZBCGZTZCABMZIJCADBMZNZIJZKURUSVACIURUSUTANZ
+      VAURUNUSVCOUMUNUOUQPZABDQRUTASUAUBURUNUOUTCUCUKGZVBKGVDUMUNUOUQUDURUMUQVE
+      UMUNUOUQUEUPUQUFBCDEUGUHAUTCDEUIUJUL $.
+  $}
+
+  ${
+    cmpun.1 $e |- X = U. J $.
+    $( The union of two compact subspaces is compact.  Compare ~ uncmp and ~
+       fiuncmp .  Ported from theorem "IsCompact.union" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmpun $p |- ( ( J e. Top /\ ( S C_ X /\ T C_ X ) /\ ( ( J |`t S ) e.
+        Comp /\ ( J |`t T ) e. Comp ) ) -> ( J |`t ( S u. T ) ) e. Comp ) $=
+      ( ctop wcel wss wa crest co ccmp cuni cvv syl2anc restabs syl3anc eqeltrd
+      wceq a1i w3a cun simp1 uniexg eqeltrid simp2l unssd ssexd resttop restuni
+      syl simp2r eqcomd ssun1 simp3l ssun2 simp3r eqid uncmp syl22anc ) CFGZADH
+      ZBDHZIZCAJKZLGZCBJKZLGZIZUAZCABUBZJKZFGZVLMZVKSVLAJKZLGVLBJKZLGVLLGVJVAVK
+      NGZVMVAVDVIUCZVJVKDNVJDCMZNEVJVAVSNGVRCFUDUKUEVJABDVAVBVCVIUFVAVBVCVIULUG
+      ZUHZVKCNUIOVJVKVNVJVAVKDHVKVNSVRVTVKCDEUJOUMVJVOVELVJVAAVKHZVQVOVESVRWBVJ
+      ABUNTWAAVKCFNPQVAVDVFVHUORVJVPVGLVJVABVKHZVQVPVGSVRWCVJBAUPTWABVKCFNPQVAV
+      DVFVHUQRABVLVNVNURUSUT $.
+  $}
+
+  ${
+    cmpunsn.1 $e |- X = U. J $.
+    $( Adding a point to a compact subspace keeps it compact.  Compare ~
+       cmpun .  Ported from theorem "IsCompact.insert" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmpunsn $p |- ( ( J e. Top /\ ( A e. X /\ S C_ X ) /\ ( J |`t S ) e.
+        Comp ) -> ( J |`t ( { A } u. S ) ) e. Comp ) $=
+      ( ctop wcel wss wa crest co ccmp w3a csn cun simp1 simp2l snssd cmprestsn
+      simp2r syl simp3 cmpun syl122anc ) CFGZADGZBDHZIZCBJKLGZMZUEANZDHUGCUKJKL
+      GZUICUKBOJKLGUEUHUIPZUJADUEUFUGUIQRUEUFUGUITUJUEULUMACSUAUEUHUIUBUKBCDEUC
+      UD $.
+  $}
+
+  ${
+    hauscmpin.1 $e |- X = U. J $.
+    $( In a Hausdorff space, the intersection of two compact subspaces is
+       compact.  Compare ~ hauscmp and ~ cmpincld .  Ported from theorem
+       "IsCompact.inter" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hauscmpin $p |- ( ( J e. Haus /\ ( S C_ X /\ ( J |`t S ) e. Comp ) /\ (
+        T C_ X /\ ( J |`t T ) e. Comp ) ) -> ( J |`t ( S i^i T ) ) e. Comp ) $=
+      ( cha wcel wss crest co ccmp w3a ccld cfv cin simp2l simp2r simp1 syl3anc
+      wa simp3l simp3r hauscmp cmpincld ) CFGZADHZCAIJKGZTZBDHZCBIJKGZTZLZUFUGB
+      CMNGZCABOIJKGUEUFUGUKPUEUFUGUKQULUEUIUJUMUEUHUKRUEUHUIUJUAUEUHUIUJUBBCDEU
+      CSABCDEUDS $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -166428,6 +166428,145 @@ $)
       wceq impbida ) BCDZBEFAEFGHZIZABJZABPZRSUAUBRUASUBABKLMUBUATABNOQ $.
   $}
 
+  ${
+    $d a b c V $.
+    $d a b c W $.
+    $( A class has more than two elements iff it contains three different
+       elements.  Compare ~ hashgt23el and ~ hashgt12elb .  Ported from theorem
+       "Finset.two__lt__card" in Lean's Mathlib (Mathlib.Data.Finset.Card).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    hashgt2b $p |- ( V e. W -> ( 2 < ( # ` V ) <-> E. a e. V E. b e. V E. c
+        e. V ( a =/= b /\ a =/= c /\ b =/= c ) ) ) $=
+      ( wcel c2 chash cfv clt wbr cv wne w3a wrex wa c3 cxr a1i rexlimdva rexri
+      hashgt23el ex 2re 3re simp-4l hashxrcl syl 2lt3 ctp cle wceq simpr simp1d
+      simp3d simp2d necomd 3jca wb simp-4r simpllr simplr hashtpg syl3anc mpbid
+      wss tpssi hashss syl2anc eqbrtrrd xrltletrd impbid ) ABFZGAHIZJKZCLZDLZMZ
+      VPELZMZVQVSMZNZEAOZDAOZCAOZVMVOWEABCDEUBUCVMWDVOCAVMVPAFZPZWCVODAWGVQAFZP
+      ZWBVOEAWIVSAFZPZWBVOWKWBPZGQVNGRFWLGUDUASQRFWLQUEUASWLVMVNRFVMWFWHWJWBUFZ
+      ABUGUHGQJKWLUISWLVPVQVSUJZHIZQVNUKWLVRWAVSVPMZNZWOQULZWLVRWAWPWLVRVTWAWKW
+      BUMZUNWLVRVTWAWSUOWLVPVSWLVRVTWAWSUPUQURWLWFWHWJWQWRUSVMWFWHWJWBUTZWGWHWJ
+      WBVAZWIWJWBVBZVPVQVSAAAVCVDVEWLVMWNAVFZWOVNUKKWMWLWFWHWJXCWTXAXBVPVQVSAVG
+      VDAWNBVHVIVJVKUCTTTVL $.
+  $}
+
+  ${
+    $d a b x V $.
+    $d a b x W $.
+    $( A class has at most one element iff it is included in a singleton.
+       Compare ~ hashle1ral and ~ moel .  Ported from theorem
+       "Finset.card__le__one__iff__subset__singleton" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashle1sssn $p |- ( V e. W -> ( ( # ` V ) <_ 1 <-> E. x V C_ { x } ) )
+        $=
+      ( va vb wcel chash cfv c1 cle wbr cv wceq wral csn wss wex hashle1ral wal
+      wi moel dfmo df-ss velsn imbi2i albii bitri exbii bitr4i bitr3i bitrdi
+      wmo ) BCFBGHIJKDLZELMEBNDBNZBALZOZPZAQZBCDERUNUMBFZDULZURDEBUAUTUSUMUOMZT
+      ZDSZAQURUSDAUBUQVCAUQUSUMUPFZTZDSVCDBUPUCVEVBDVDVAUSDUOUDUEUFUGUHUIUJUK
+      $.
+  $}
+
+  ${
+    $( A class included in the image of a set under a function is at most as
+       large as the set.  Compare ~ hashimale .  Ported from theorem
+       "Finset.card__le__card__of__surjOn" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashssimale $p |- ( ( A e. V /\ Fun F /\ B C_ ( F " A ) ) -> ( # ` B )
+        <_ ( # ` A ) ) $=
+      ( wcel wfun cima wss w3a chash cfv cvv cxr simp3 syl2anc hashxrcl syl cle
+      simp2 wbr simp1 funimaexg ssexg hashss wa 3simpa hashimale xrletrd ) ADEZ
+      CFZBCAGZHZIZBJKZUKJKZAJKZUMBLEZUNMEUMULUKLEZUQUIUJULNZUMUJUIURUIUJULSUIUJ
+      ULUAZCADUBOZBUKLUCOBLPQUMURUOMEVAUKLPQUMUIUPMEUTADPQUMURULUNUORTVAUSUKBLU
+      DOUMUIUJUEUOUPRTUIUJULUFACDUGQUH $.
+  $}
+
+  ${
+    $( The difference of the sizes of two finite sets is the difference of
+       the sizes of their two set differences.  Compare ~ hashdifinadd .
+       Ported from theorem "Finset.card__sub__card__eq" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashsub2dif $p |- ( ( A e. Fin /\ B e. Fin ) -> ( ( # ` B ) - ( # ` A )
+        ) = ( ( # ` ( B \ A ) ) - ( # ` ( A \ B ) ) ) ) $=
+      ( cfn wcel wa cdif chash cfv cin caddc co cmin wceq hashdifinadd cc diffi
+      syl cn0 hashcl nn0cnd incom fveq2i oveq2i eqtr3id oveq12d pnpcan2 syl3anc
+      simpr simpl infi eqtr3d ) ACDZBCDZEZBAFZGHZABIZGHZJKZABFZGHZURJKZLKZBGHZA
+      GHZLKUPVALKZUNUSVDVBVELUNUSUPBAIZGHZJKZVDVHURUPJVGUQGBAUAUBUCUNUMVIVDMULU
+      MUHZBANQUDUNULVBVEMULUMUIZABNQUEUNUPODVAODURODVCVFMUNUPUNUOCDZUPRDUNUMVLV
+      JBAPQUOSQTUNVAUNUTCDZVARDUNULVMVKABPQUTSQTUNURUNUQCDZURRDUNULVNVKABUJQUQS
+      QTUPVAURUFUGUK $.
+  $}
+
+  ${
+    $d x A $.
+    $( The elements of a finite set satisfying a property are as many as the
+       elements of the set iff all elements satisfy it.  Compare ~ rabid2 .
+       Ported from theorem "Finset.card__filter__eq__iff" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashrabeqb $p |- ( A e. Fin -> ( ( # ` { x e. A | ph } ) = ( # ` A )
+        <-> A. x e. A ph ) ) $=
+      ( cfn wcel crab chash cfv wceq wral wa simpl ssrab2 simpr eqcomd phphashd
+      wss a1i rabid2 sylib ex wi biimpri fveq2d impbid ) CDEZABCFZGHZCGHZIZABCJ
+      ZUFUJUKUFUJKZCUGIZUKULCUGUFUJLUGCQULABCMRULUHUIUFUJNOPABCSZTUAUKUJUBUFUKU
+      IUHUKCUGGUMUKUNUCUDORUE $.
+  $}
+
+  ${
+    $d x A $.
+    $d x V $.
+    $( No element of a set satisfies a property iff the class of elements
+       satisfying it has size zero.  Compare ~ rabeq0 .  Ported from theorem
+       "Finset.card__filter__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashrab0 $p |- ( A e. V -> ( ( # ` { x e. A | ph } ) = 0 <-> A. x e. A
+        -. ph ) ) $=
+      ( wcel crab chash cfv cc0 wceq c0 wn wral wb rabexg hasheq0 rabeq0 bitrdi
+      cvv syl ) CDEZABCFZGHIJZUBKJZALBCMUAUBSEUCUDNABCDOUBSPTABCQR $.
+  $}
+
+  ${
+    $( Two subsets of a finite set whose sizes add up to more than its size
+       intersect.  Compare ~ hashun .  Ported from theorem
+       "Finset.inter__nonempty__of__card__lt__card__add__card" in Lean's
+       Mathlib (Mathlib.Data.Finset.Card).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashinn0 $p |- ( ( A e. Fin /\ B C_ A /\ C C_ A ) -> ( ( # ` A ) < ( (
+        # ` B ) + ( # ` C ) ) -> ( B i^i C ) =/= (/) ) ) $=
+      ( cfn wcel wss w3a cfv wbr c0 wceq cle ssfi syl2anc adantr cn0 hashcl syl
+      chash nn0red caddc co clt cin wn cun simp1 simp2 simp3 simpr hashun unssd
+      wa syl3anc hashss eqbrtrrd readdcld lenltd mpbid ex necon2ad ) ADEZBAFZCA
+      FZGZASHZBSHZCSHZUAUBZUCIZBCUDZJVEVKJKZVJUEZVEVLUMZVIVFLIVMVNBCUFZSHZVIVFL
+      VNBDEZCDEZVLVPVIKVEVQVLVEVBVCVQVBVCVDUGZVBVCVDUHZABMNOZVEVRVLVEVBVDVRVSVB
+      VCVDUIZACMNOZVEVLUJBCUKUNVEVPVFLIZVLVEVBVOAFWDVSVEBCAVTWBULAVODUONOUPVNVI
+      VFVNVGVHVNVGVNVQVGPEWABQRTVNVHVNVRVHPEWCCQRTUQVNVFVNVBVFPEVEVBVLVSOAQRTUR
+      USUTVA $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

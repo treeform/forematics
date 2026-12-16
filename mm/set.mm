@@ -182657,6 +182657,173 @@ $)
   $}
 
   ${
+    $( The squared absolute value of a complex number is 0 iff the number is
+       0.  Compare ~ abs00 .  Ported from theorem "Complex.normSq__eq__zero" in
+       Lean's Mathlib (Mathlib.Basic.Complex.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    abssqeq0 $p |- ( A e. CC -> ( ( ( abs ` A ) ^ 2 ) = 0 <-> A = 0 ) ) $=
+      ( cc wcel cabs cfv c2 cexp co cc0 wceq wb id abscld recnd sqeq0 syl abs00
+      bitrd ) ABCZADEZFGHIJZTIJZAIJSTBCUAUBKSTSASLMNTOPAQR $.
+  $}
+
+  ${
+    $( The squared absolute value of a complex number is positive iff the
+       number is nonzero.  Compare ~ absgt0 .  Ported from theorem
+       "Complex.normSq__pos" in Lean's Mathlib (Mathlib.Basic.Complex.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    abssqgt0 $p |- ( A e. CC -> ( 0 < ( ( abs ` A ) ^ 2 ) <-> A =/= 0 ) )
+        $=
+      ( cc wcel cc0 wne cabs cfv clt wbr c2 cexp co absgt0 0red abscld cle 0le0
+      id a1i absge0d lt2sqd sq0 breq1i bitrdi bitr2d ) ABCZADEDAFGZHIZDUGJKLZHI
+      ZAMUFUHDJKLZUIHIUJUFDUGUFNUFAUFRZODDPIUFQSUFAULTUAUKDUIHUBUCUDUE $.
+  $}
+
+  ${
+    $( The squared absolute value of a complex number is greater than 1 iff
+       the absolute value is.  Compare ~ sqabsgt1d .  Ported from theorem
+       "Complex.one__lt__normSq__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abssqgt1 $p |- ( A e. CC -> ( 1 < ( ( abs ` A ) ^ 2 ) <-> 1 < ( abs ` A
+        ) ) ) $=
+      ( cc wcel c1 cabs cfv clt wbr c2 cexp co 1red abscld cc0 cle 0le1 absge0d
+      id a1i lt2sqd sq1 breq1i bitrdi bicomd ) ABCZDAEFZGHZDUFIJKZGHZUEUGDIJKZU
+      HGHUIUEDUFUELUEAUERZMNDOHUEPSUEAUKQTUJDUHGUAUBUCUD $.
+  $}
+
+  ${
+    $( The squared absolute value of a complex number is at least 1 iff the
+       absolute value is.  Compare ~ sqabsge1d .  Ported from theorem
+       "Complex.one__le__normSq__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abssqge1 $p |- ( A e. CC -> ( 1 <_ ( ( abs ` A ) ^ 2 ) <-> 1 <_ ( abs `
+        A ) ) ) $=
+      ( cc wcel c1 cabs cfv cle wbr c2 cexp co 1red abscld cc0 0le1 a1i absge0d
+      id le2sqd sq1 breq1i bitrdi bicomd ) ABCZDAEFZGHZDUEIJKZGHZUDUFDIJKZUGGHU
+      HUDDUEUDLUDAUDRZMNDGHUDOPUDAUJQSUIDUGGTUAUBUC $.
+  $}
+
+  ${
+    $( A complex number whose real part is greater than 1 is nonzero.
+       Compare ~ regt0ne0 .  Ported from theorem
+       "Complex.ne__zero__of__one__lt__re" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    regt1ne0 $p |- ( 1 < ( Re ` A ) -> A =/= 0 ) $=
+      ( c1 cre cfv clt wbr cc0 wceq 0lt1 0re 1re ltnsymi ax-mp fveq2 re0 eqtrdi
+      wn breq2d mtbiri necon2ai ) BACDZEFZAGAGHZUBBGEFZGBEFUDQIGBJKLMUCUAGBEUCU
+      AGCDGAGCNOPRST $.
+  $}
+
+  ${
+    $( The complex conjugate of ` -u _i ` is ` _i ` .  Compare ~ cji .
+       Ported from theorem "Complex.conj__neg__I" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cjmi $p |- ( * ` -u _i ) = _i $=
+      ( ci cneg ccj cfv ax-icn cjnegi cji negeqi negnegi 3eqtri ) ABZCDACDZBKBA
+      AEFLKGHAEIJ $.
+  $}
+
+  ${
+    $( For a complex number of absolute value 1, the squared distance to 1
+       is twice 1 minus its real part.  Compare ~ sqabssub .  Ported from
+       theorem "Complex.norm__sub__one__sq__eq__of__norm__eq__one" in Lean's
+       Mathlib (Mathlib.Analysis.Complex.Norm).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abssub1sq $p |- ( ( A e. CC /\ ( abs ` A ) = 1 ) -> ( ( abs ` ( A - 1 )
+        ) ^ 2 ) = ( 2 x. ( 1 - ( Re ` A ) ) ) ) $=
+      ( cc wcel cabs cfv c1 wceq cmin co c2 cexp cre cmul oveq1d sq1 eqtrdi a1i
+      caddc oveq12d eqtrd wa ccj simpl 1cnd sqabssub syl2anc simpr oveq1i eqtri
+      abs1 1p1e2 1re cjre ax-mp oveq2i mulridd fveq2d oveq2d recld recnd subdid
+      cr 2cnd eqtr4d ) ABCZADEZFGZUAZAFHIDEJKIZJJALEZMIZHIZJFVJHIMIZVHVIVFJKIZF
+      DEZJKIZRIZJAFUBEZMIZLEZMIZHIZVLVHVEFBCVIWBGVEVGUCZVHUDZAFUEUFVHVQJWAVKHVH
+      VQFFRIJVHVNFVPFRVHVNFJKIZFVHVFFJKVEVGUGNOPVPFGVHVPWEFVOFJKUJUHOUIQSUKPVHV
+      TVJJMVHVSALVHVSAFMIZAVSWFGVHVRFAMFVBCVRFGULFUMUNUOQVHAWCUPTUQURSTVHVMJFMI
+      ZVKHIVLVHJFVJVHVCZWDVHVJVHAWCUSUTVAVHWGJVKHVHJWHUPNTVD $.
+  $}
+
+  ${
+    $( The distance between a complex number and its conjugate is twice the
+       absolute value of its imaginary part.  Compare ~ subcj .  Ported from
+       theorem "Complex.dist__conj__self" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abscjsub $p |- ( A e. CC -> ( abs ` ( ( * ` A ) - A ) ) = ( 2 x. ( abs
+        ` ( Im ` A ) ) ) ) $=
+      ( cc wcel ccj cfv cmin co cabs c2 cim cmul c1 ci eqtrd recnd absmuld wceq
+      id a1i 3eqtrd cjcld abssubd subcj fveq2d 2cnd mulcld ax-icn oveq2d abscld
+      imcld absi mulridd cc0 cle wbr 0le2 2re absidi ax-mp oveq1d ) ABCZADEZAFG
+      HEZIHEZAJEZHEZKGZIVFKGVAVCIVEKGZHEZLKGZVIVGVAVCVHMKGZHEZVIMHEZKGVJVAVCAVB
+      FGZHEVLVAVBAVAAVARZUAVOUBVAVNVKHAUCUDNVAVHMVAIVEVAUEZVAVEVAAVOUJOZUFZMBCV
+      AUGSPVAVMLVIKVMLQVAUKSUHTVAVIVAVIVAVHVRUIOULVAIVEVPVQPTVAVDIVFKVDIQZVAUMI
+      UNUOVSUPIUQURUSSUTN $.
+  $}
+
+  ${
+    $( The distance between two complex numbers with the same real part is
+       the distance between their imaginary parts.  Compare ~ absimeq .  Ported
+       from theorem "Complex.dist__of__re__eq" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abssubreeq $p |- ( ( A e. CC /\ B e. CC /\ ( Re ` A ) = ( Re ` B ) ) ->
+        ( abs ` ( A - B ) ) = ( abs ` ( ( Im ` A ) - ( Im ` B ) ) ) ) $=
+      ( cc wcel cre cfv wceq w3a cmin co cim cc0 simp1 simp2 resubd recld recnd
+      cabs simp3 subeq0bd eqtrd subcld absimeq syl mpbird imsubd fveq2d eqtr3d
+      wb ) ACDZBCDZAEFZBEFZGZHZABIJZKFZRFZUPRFZAKFBKFIJZRFUOURUSGZUPEFZLGZUOVBU
+      LUMIJLUOABUJUKUNMZUJUKUNNZOUOULUMUOULUOAVDPQUJUKUNSTUAUOUPCDVAVCUIUOABVDV
+      EUBUPUCUDUEUOUQUTRUOABVDVEUFUGUH $.
+  $}
+
+  ${
+    $( The distance between two complex numbers with the same imaginary part
+       is the distance between their real parts.  Compare ~ abssubreeq .
+       Ported from theorem "Complex.dist__of__im__eq" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abssubimeq $p |- ( ( A e. CC /\ B e. CC /\ ( Im ` A ) = ( Im ` B ) ) ->
+        ( abs ` ( A - B ) ) = ( abs ` ( ( Re ` A ) - ( Re ` B ) ) ) ) $=
+      ( cc wcel cim cfv wceq w3a cmin co cre cc0 simp1 simp2 imsubd imcld recnd
+      cabs simp3 subeq0bd eqtrd subcld absreeq syl mpbird resubd fveq2d eqtr3d
+      wb ) ACDZBCDZAEFZBEFZGZHZABIJZKFZRFZUPRFZAKFBKFIJZRFUOURUSGZUPEFZLGZUOVBU
+      LUMIJLUOABUJUKUNMZUJUKUNNZOUOULUMUOULUOAVDPQUJUKUNSTUAUOUPCDVAVCUIUOABVDV
+      EUBUPUCUDUEUOUQUTRUOABVDVEUFUGUH $.
+  $}
+
+  ${
     sqaddge2muld.a $e |- ( ph -> A e. RR ) $.
     sqaddge2muld.b $e |- ( ph -> B e. RR ) $.
     $( Twice a product of two reals is at most the sum of their squares, the

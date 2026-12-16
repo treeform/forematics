@@ -151164,6 +151164,186 @@ $)
 
   ${
     $d x y $.
+    $d x y A $.
+    $d x y B $.
+    $( The supremum of a set of extended reals is less than an extended real
+       iff some upper bound of the set is.  Compare ~ supxrleub .  Ported from
+       theorem "sSup__lt__iff" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    supxrlt $p |- ( ( A C_ RR* /\ B e. RR* ) -> ( sup ( A , RR* , < ) < B
+        <-> E. y e. RR* ( y < B /\ A. x e. A x <_ y ) ) ) $=
+      ( cxr wss wcel wa clt csup wbr cv cle wral wrex syl wb supxrleub syl2anc
+      ex simpll supxrcl simpr xrleid mpbid jca wceq breq1 breq2 ralbidv anbi12d
+      rspcev simprr simplll simplr mpbird wi simpllr xrlelttr syl3anc rexlimdva
+      simprl mp2and impbid ) CEFZDEGZHZCEIJZDIKZBLZDIKZALZVJMKZACNZHZBEOZVGVIVP
+      VGVIHZVHEGZVIVLVHMKZACNZHZVPVQVEVRVEVFVIUAZCUBZPZVQVIVTVGVIUCVQVHVHMKZVTV
+      QVRWEWDVHUDPVQVEVRWEVTQWBWDACVHRSUEUFVOWABVHEVJVHUGZVKVIVNVTVJVHDIUHWFVMV
+      SACVJVHVLMUIUJUKULSTVGVOVIBEVGVJEGZHZVOVIWHVOHZVHVJMKZVKVIWIWJVNWHVKVNUMW
+      IVEWGWJVNQVEVFWGVOUNZVGWGVOUOZACVJRSUPWHVKVNVBWIVRWGVFWJVKHVIUQWIVEVRWKWC
+      PWLVEVFWGVOURVHVJDUSUTVCTVAVD $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y A $.
+    $d x y B $.
+    $( An extended real is less than the infimum of a set of extended reals
+       iff it is less than some lower bound of the set.  Compare ~ infxrgelb .
+       Ported from theorem "lt__sInf__iff" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrltinf $p |- ( ( A C_ RR* /\ B e. RR* ) -> ( B < inf ( A , RR* , < )
+        <-> E. y e. RR* ( B < y /\ A. x e. A y <_ x ) ) ) $=
+      ( cxr wss wcel wa clt cinf wbr cv cle wral wrex syl wb infxrgelb syl2anc
+      ex simpll infxrcl simpr xrleid mpbid jca wceq breq2 breq1 ralbidv anbi12d
+      rspcev simprl simprr simplll simplr wi simpllr xrltletr syl3anc rexlimdva
+      mpbird mp2and impbid ) CEFZDEGZHZDCEIJZIKZDBLZIKZVJALZMKZACNZHZBEOZVGVIVP
+      VGVIHZVHEGZVIVHVLMKZACNZHZVPVQVEVRVEVFVIUAZCUBZPZVQVIVTVGVIUCVQVHVHMKZVTV
+      QVRWEWDVHUDPVQVEVRWEVTQWBWDACVHRSUEUFVOWABVHEVJVHUGZVKVIVNVTVJVHDIUHWFVMV
+      SACVJVHVLMUIUJUKULSTVGVOVIBEVGVJEGZHZVOVIWHVOHZVKVJVHMKZVIWHVKVNUMWIWJVNW
+      HVKVNUNWIVEWGWJVNQVEVFWGVOUOZVGWGVOUPZACVJRSVBWIVFWGVRVKWJHVIUQVEVFWGVOUR
+      WLWIVEVRWKWCPDVJVHUSUTVCTVAVD $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y A $.
+    $d x y B $.
+    $( The infimum of a set of extended reals is less than or equal to an
+       extended real iff every extended real above it is above an element of
+       the set.  Compare ~ supxrgelt .  Ported from theorem
+       "sInf__le__iff__forall__lt" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    infxrlelt $p |- ( ( A C_ RR* /\ B e. RR* ) -> ( inf ( A , RR* , < ) <_
+        B <-> A. y e. RR* ( B < y -> E. x e. A x < y ) ) ) $=
+      ( cxr wcel wa clt cle wbr cv wral wn wrex wi wb syl simpr syl2anc bitrdi
+      wss cinf simpl infxrcl xrlenlt xrltinf notbid bitrd ralnex bitr4di simpll
+      sseldd simplr xrltnle rexbidva rexnal imbi2d imnan ralbidva bitr4d ) CEUA
+      ZDEFZGZCEHUBZDIJZDBKZHJZVFAKZIJZACLZGZMZBELZVGVHVFHJZACNZOZBELVCVEVKBENZM
+      ZVMVCVEDVDHJZMZVRVCVDEFZVBVEVTPVCVAWAVAVBUCZCUDQVAVBRVDDUESVCVSVQABCDUFUG
+      UHVKBEUIUJVCVPVLBEVCVFEFZGZVPVGVJMZOVLWDVOWEVGWDVOVIMZACNWEWDVNWFACWDVHCF
+      ZGZVHEFWCVNWFPWHCEVHWHVCVAVCWCWGUKWBQWDWGRULVCWCWGUMVHVFUNSUOVIACUPTUQVGV
+      JURTUSUT $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y z A $.
+    $( The infimum of a nonempty bounded set of reals is less than or equal
+       to its supremum.  Ported from theorem "csInf__le__csSup" in Lean's
+       Mathlib (Mathlib.Order.ConditionallyCompleteLattice.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    infrlesupr $p |- ( ( A C_ RR /\ A =/= (/) /\ ( E. x e. RR A. y e. A x
+        <_ y /\ E. x e. RR A. y e. A y <_ x ) ) -> inf ( A , RR , < ) <_ sup (
+        A , RR , < ) ) $=
+      ( vz cr wss c0 wne cv cle wbr wral wrex wa w3a wcel wex clt 3jca syl cinf
+      simp2 n0 sylib simpl1 simpl2 simpl3l infrecl simpr sseldd simpl3r infrelb
+      csup suprcl syl3anc suprub syl2anc letrd ex exlimdv mpd ) CEFZCGHZAIZBIZJ
+      KBCLAEMZVEVDJKBCLAEMZNZOZDIZCPZDQZCERUAZCERUMZJKZVIVCVLVBVCVHUBDCUCUDVIVK
+      VODVIVKVOVIVKNZVMVJVNVPVBVCVFOVMEPVPVBVCVFVBVCVHVKUEZVBVCVHVKUFZVFVGVBVCV
+      KUGZSABCUHTVPCEVJVQVIVKUIZUJVPVBVCVGOZVNEPVPVBVCVGVQVRVFVGVBVCVKUKSZABCUN
+      TVPVBVFVKVMVJJKVQVSVTABVJCULUOVPWAVKVJVNJKWBVTABCVJUPUQURUSUTVA $.
+  $}
+
+  ${
+    $( The supremum of a set of extended reals with an extended real added
+       is the larger of that extended real and the supremum of the set.
+       Compare ~ supxrun .  Ported from theorem "sSup__insert" in Lean's
+       Mathlib (Mathlib.Order.CompleteLattice.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    supxrinsert $p |- ( ( A C_ RR* /\ B e. RR* ) -> sup ( ( { B } u. A ) ,
+        RR* , < ) = if ( B <_ sup ( A , RR* , < ) , sup ( A , RR* , < ) , B ) )
+        $=
+      ( cxr wss wcel clt csup cle wbr csn cun wceq simpr adantr syl2anc supxrun
+      wa syl3anc syl eqtr4d cif snssd simpl wor xrltso a1i supsn eqbrtrd iftrue
+      wn uncom supeq1i wb supxrcl xrltnle mpbird wi xrltle mpd breqtrrd eqtr3id
+      eqtrd iffalse pm2.61dan ) ACDZBCEZQZBACFGZHIZBJZAKZCFGZVIVHBUAZLVGVIQZVLV
+      HVMVNVJCDZVEVJCFGZVHHIVLVHLVGVOVIVGBCVEVFMZUBZNVGVEVIVEVFUCZNVNVPBVHHVGVP
+      BLZVIVGCFUDZVFVTWAVGUEUFVQCBFUGOZNVGVIMZUHVJAPRVNVIVMVHLWCVIVHBUISTVGVIUJ
+      ZQZVLBVMWEVLAVJKZCFGZBCWFVKFAVJUKULWEWGVPBWEVEVOVHVPHIWGVPLVGVEWDVSNVGVOW
+      DVRNWEVHBVPHWEVHBFIZVHBHIZWEWHWDVGWDMZWEVHCEZVFWHWDUMVGWKWDVGVEWKVSAUNSNZ
+      VGVFWDVQNZVHBUOOUPWEWKVFWHWIUQWLWMVHBUROUSVGVTWDWBNZUTAVJPRWNVBVAWEWDVMBL
+      WJVIVHBVCSTVD $.
+  $}
+
+  ${
+    $( The infimum of a set of extended reals with an extended real added is
+       the smaller of that extended real and the infimum of the set.  Compare ~
+       infxrun .  Ported from theorem "sInf__insert" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    infxrinsert $p |- ( ( A C_ RR* /\ B e. RR* ) -> inf ( ( { B } u. A ) ,
+        RR* , < ) = if ( B <_ inf ( A , RR* , < ) , B , inf ( A , RR* , < ) ) )
+        $=
+      ( cxr wss wcel clt cinf cle wbr csn cun wceq simpr adantr syl2anc infxrun
+      wa syl3anc syl eqtr4d cif snssd simpl wor xrltso a1i infsn eqbrtrd iftrue
+      eqtrd wn uncom infeq1i infxrcl xrltnle mpbird xrltle mpd breqtrrd eqtr3id
+      wb wi iffalse pm2.61dan ) ACDZBCEZQZBACFGZHIZBJZAKZCFGZVIBVHUAZLVGVIQZVLB
+      VMVNVLVJCFGZBVNVJCDZVEVOVHHIVLVOLVGVPVIVGBCVEVFMZUBZNVGVEVIVEVFUCZNVNVOBV
+      HHVGVOBLZVIVGCFUDZVFVTWAVGUEUFVQCBFUGOZNZVGVIMZUHVJAPRWCUJVNVIVMBLWDVIBVH
+      UISTVGVIUKZQZVLVHVMWFVLAVJKZCFGZVHCWGVKFAVJULUMWFVEVPVHVOHIWHVHLVGVEWEVSN
+      VGVPWEVRNWFVHBVOHWFVHBFIZVHBHIZWFWIWEVGWEMZWFVHCEZVFWIWEVAVGWLWEVGVEWLVSA
+      UNSNZVGVFWEVQNZVHBUOOUPWFWLVFWIWJVBWMWNVHBUQOURVGVTWEWBNUSAVJPRUTWFWEVMVH
+      LWKVIBVHVCSTVD $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y z A $.
+    $d x y z B $.
+    $( The supremum of the union of two nonempty bounded sets of reals is
+       the larger of their suprema.  Compare ~ supxrun .  Ported from theorem
+       "csSup__union" in Lean's Mathlib
+       (Mathlib.Order.ConditionallyCompleteLattice.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    suprun $p |- ( ( ( A C_ RR /\ A =/= (/) /\ E. x e. RR A. y e. A y <_ x
+        ) /\ ( B C_ RR /\ B =/= (/) /\ E. x e. RR A. y e. B y <_ x ) /\ sup ( A
+        , RR , < ) <_ sup ( B , RR , < ) ) -> sup ( ( A u. B ) , RR , < ) = sup
+        ( B , RR , < ) ) $=
+      ( vz cr wss c0 wne cle wbr wral w3a clt csup cxr wceq syl2anc wcel syl cv
+      wrex cun simp1 simp1d simp2 unssd ssun1 a1i simp2d suprcl wa simpl1 simpr
+      sseldd simpl2 suprub simpl3 letrd ralrimiva jca ralunb sylibr breq1 sylib
+      ssn0 cbvralvw breq2 ralbidv rspcev 3jca supxrre ressxr sstrd simp3 mpbird
+      breq12d supxrun syl3anc eqtr3d eqtrd ) CFGZCHIZBUAZAUAZJKZBCLAFUBZMZDFGZD
+      HIZWFBDLAFUBZMZCFNOZDFNOZJKZMZCDUCZFNOZDPNOZWNWPWQPNOZWRWSWPWQFGZWQHIZWFB
+      WQLZAFUBZMWTWRQWPXAXBXDWPCDFWPWBWCWGWHWLWOUDZUEZWPWIWJWKWHWLWOUFZUEZUGWPC
+      WQGZWCXBXIWPCDUHUIWPWBWCWGXEUJCWQVFRWPWNFSZWDWNJKZBWQLZXDWPWLXJXGABDUKZTW
+      PEUAZWNJKZEWQLZXLWPXOECLZXOEDLZULXPWPXQXRWPXOECWPXNCSZULZXNWMWNXTCFXNXTWB
+      WCWGWHWLWOXSUMZUEWPXSUNZUOXTWHWMFSYAABCUKTXTWLXJWHWLWOXSUPXMTXTWHXSXNWMJK
+      YAYBABCXNUQRWHWLWOXSURUSUTWPXOEDWPXNDSZULWLYCXOWHWLWOYCUPWPYCUNABDXNUQRUT
+      VAXOECDVBVCXOXKEBWQXNWDWNJVDVGVEXCXLAWNFWEWNQWFXKBWQWEWNWDJVHVIVJRVKABWQV
+      LTWPCPGDPGCPNOZWSJKZWTWSQWPCFPXFFPGWPVMUIZVNWPDFPXHYFVNWPYEWOWHWLWOVOWPYD
+      WMWSWNJWPWHYDWMQXEABCVLTWPWLWSWNQXGABDVLTZVQVPCDVRVSVTYGWA $.
+  $}
+
+  ${
+    $d x y $.
     $( For all real numbers there is a smaller real number.  (Contributed by
        AV, 5-Sep-2020.) $)
     reltre $p |- A. x e. RR E. y e. RR y < x $=

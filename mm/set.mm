@@ -156784,6 +156784,92 @@ $)
       YBYGUUSUUTYAWTVFWTWTUVAYAWTUVMUVHUVJDJBCAIVLVPUVB $.
   $}
 
+  ${
+    $( The fractional part of a real number is zero iff the number is an
+       integer.  Biconditional form of ~ zmod10 .  Ported from theorem
+       "Int.fract__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mod1eq0b $p |- ( A e. RR -> ( ( A mod 1 ) = 0 <-> A e. ZZ ) ) $=
+      ( cr wcel c1 cmo co cc0 wceq cdiv cz crp wb 1rp mod0 mpan2 id recnd div1d
+      eleq1d bitrd ) ABCZADEFGHZADIFZJCZAJCUADKCUBUDLMADNOUAUCAJUAAUAAUAPQRST
+      $.
+  $}
+
+  ${
+    $( The floor of the fractional part of a real number is zero.  Compare ~
+       modfrac .  Ported from theorem "Int.floor__fract" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flmod10 $p |- ( A e. RR -> ( |_ ` ( A mod 1 ) ) = 0 ) $=
+      ( cr wcel c1 cmo co cc0 cico cfl cfv wceq crp 1rp modelico mpan2 ico01fl0
+      syl ) ABCZADEFZGDHFCZSIJGKRDLCTMADNOSPQ $.
+  $}
+
+  ${
+    $( Reducing modulo a multiple of a positive real and then modulo the
+       real itself is the same as reducing modulo the real.  Compare ~ modabs2
+       .  Ported from theorem "Int.mod__mul__right__mod" in Lean's Mathlib
+       (Mathlib.Data.Int.ModEq).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    modmodmul $p |- ( ( A e. RR /\ B e. RR+ /\ C e. NN ) -> ( ( A mod ( B
+        x. C ) ) mod B ) = ( A mod B ) ) $=
+      ( cr wcel crp cn w3a cmul co cmo cdiv cfl cfv cmin wceq simp1 simp2 simp3
+      eqtrd nnrpd rpmulcld modval syl2anc rpcnd nncnd rerpdivcld mulassd oveq2d
+      flcld zcnd oveq1d cz nnzd zmulcld modcyc2 syl3anc ) ADEZBFEZCGEZHZABCIJZK
+      JZBKJABCAVBLJZMNZIJZIJZOJZBKJZABKJZVAVCVHBKVAVCAVBVEIJZOJZVHVAURVBFEVCVLP
+      URUSUTQZVABCURUSUTRZVACURUSUTSZUAUBZAVBUCUDVAVKVGAOVABCVEVABVNUEVACVOUFVA
+      VEVAVDVAAVBVMVPUGUJZUKUHUITULVAURUSVFUMEVIVJPVMVNVACVEVACVOUNVQUOABVFUPUQ
+      T $.
+  $}
+
+  ${
+    $( Two reals congruent modulo a positive integer multiple of a positive
+       real are congruent modulo that real.  Compare ~ modabs .  Ported from
+       theorem "Int.ModEq.of__mul__left" in Lean's Mathlib
+       (Mathlib.Data.Int.ModEq).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    modeqmull $p |- ( ( ( A e. RR /\ B e. RR ) /\ ( M e. NN /\ N e. RR+ )
+        /\ ( A mod ( M x. N ) ) = ( B mod ( M x. N ) ) ) -> ( A mod N ) = ( B
+        mod N ) ) $=
+      ( cr wcel wa cn crp cmul co cmo w3a simp3 oveq1d oveq2d modmodmul syl3anc
+      wceq eqtrd simp2l nncnd simp2r rpcnd mulcomd simp1l simp1r 3eqtr3d ) AEFZ
+      BEFZGZCHFZDIFZGZACDJKZLKZBUOLKZSZMZUPDLKZUQDLKZADLKZBDLKZUSUPUQDLUKUNURNO
+      USUTADCJKZLKZDLKZVBUSUPVEDLUSUOVDALUSCDUSCUKULUMURUAZUBUSDUKULUMURUCZUDUE
+      ZPOUSUIUMULVFVBSUIUJUNURUFVHVGADCQRTUSVABVDLKZDLKZVCUSUQVJDLUSUOVDBLVIPOU
+      SUJUMULVKVCSUIUJUNURUGVHVGBDCQRTUH $.
+  $}
+
+  ${
+    $( The negatives of two reals are congruent modulo a positive real iff
+       the reals are.  Biconditional form of ~ modnegd .  Ported from theorem
+       "Int.neg__modEq__neg" in Lean's Mathlib (Mathlib.Data.Int.ModEq).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    modnegb $p |- ( ( A e. RR /\ B e. RR /\ C e. RR+ ) -> ( ( -u A mod C )
+        = ( -u B mod C ) <-> ( A mod C ) = ( B mod C ) ) ) $=
+      ( cr wcel cneg cmo co wceq wa simpl1 renegcld simpl2 simpl3 simpr modnegd
+      recnd negnegd oveq1d ex crp w3a 3eqtr3d impbid ) ADEZBDEZCUAEZUBZAFZCGHBF
+      ZCGHIZACGHZBCGHZIZUHUKUNUHUKJZUIFZCGHUJFZCGHULUMUOUIUJCUOAUEUFUGUKKZLUOBU
+      EUFUGUKMZLUEUFUGUKNUHUKOPUOUPACGUOAUOAURQRSUOUQBCGUOBUOBUSQRSUCTUHUNUKUHU
+      NJABCUEUFUGUNKUEUFUGUNMUEUFUGUNNUHUNOPTUD $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

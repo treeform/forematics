@@ -230657,6 +230657,147 @@ $)
       JUMUBZUKULQRUNUMULUPUKULUBRUCUD $.
   $}
 
+  ${
+    latjeqm.b $e |- B = ( Base ` K ) $.
+    latjeqm.j $e |- .\/ = ( join ` K ) $.
+    latjeqm.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, the join of two elements equals the second element iff
+       their meet equals the first.  Both sides express that the first element
+       is less than or equal to the second, see ~ latleeqj1 and ~ latleeqm1 .
+       Ported from theorem "sup__eq__iff__inf__eq" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latjeqm $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( ( X .\/ Y ) = Y <-> (
+        X ./\ Y ) = X ) ) $=
+      ( clat wcel w3a cple cfv wbr co wceq eqid latleeqj1 latleeqm1 bitr3d ) CJ
+      KEAKFAKLEFCMNZOEFBPFQEFDPEQABCUBEFGUBRZHSACUBDEFGUCITUA $.
+  $}
+
+  ${
+    latjlemeq.b $e |- B = ( Base ` K ) $.
+    latjlemeq.l $e |- .<_ = ( le ` K ) $.
+    latjlemeq.j $e |- .\/ = ( join ` K ) $.
+    latjlemeq.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, the join of two elements is less than or equal to their
+       meet iff the elements are equal.  Ported from theorem "sup__le__inf" in
+       Lean's Mathlib (Mathlib.Order.Defs.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latjlemeq $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( ( X .\/ Y ) .<_ ( X
+        ./\ Y ) <-> X = Y ) ) $=
+      ( clat wcel co wbr wceq adantr lattrd 3adant3 oveq2 w3a wa simpl1 latlej1
+      simpl2 simpl3 latmcl simpr latmle2 latlej2 latmle1 latasymd ex wi latjidm
+      latjcl latref eqbrtrd latmidm breqtrrd breq12d biimpcd syl impbid ) CLMZF
+      AMZGAMZUAZFGBNZFGENZDOZFGPZVHVKVLVHVKUBZACDFGHIVEVFVGVKUCZVEVFVGVKUEZVEVF
+      VGVKUFZVMACDFVJGHIVNVOVHVJAMVKACEFGHKUGQZVPVMACDFVIVJHIVNVOVHVIAMVKABCFGH
+      JUPQZVQVHFVIDOVKABCDFGHIJUDQVHVKUHZRVHVJGDOVKACDEFGHIKUIQRVMACDGVJFHIVNVP
+      VQVOVMACDGVIVJHIVNVPVRVQVHGVIDOVKABCDFGHIJUJQVSRVHVJFDOVKACDEFGHIKUKQRULU
+      MVHFFBNZFFENZDOZVLVKUNVHVTFWADVHVTFFDVEVFVTFPVGABCFHJUOSVEVFFFDOVGACDFHIU
+      QSURVEVFWAFPVGACEFHKUSSUTVLWBVKVLVTVIWAVJDFGFBTFGFETVAVBVCVD $.
+  $}
+
+  ${
+    latmeqj.b $e |- B = ( Base ` K ) $.
+    latmeqj.j $e |- .\/ = ( join ` K ) $.
+    latmeqj.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, the meet of two elements equals their join iff the
+       elements are equal.  Ported from theorem "inf__eq__sup" in Lean's
+       Mathlib (Mathlib.Order.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmeqj $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( ( X ./\ Y ) = ( X .\/
+        Y ) <-> X = Y ) ) $=
+      ( clat wcel w3a co cple cfv wbr wceq wa eqid simp1 latmcl latmle1 latlej1
+      simp2 latjcl lattrd biantrurd wb latasymb syl3anc bitrd latjlemeq bitr3d
+      ) CJKZEAKZFAKZLZEFBMZEFDMZCNOZPZUSURQZEFQUQVAUSURUTPZVARZVBUQVCVAUQACUTUS
+      EURGUTSZUNUOUPTZACDEFGIUAZUNUOUPUDABCEFGHUEZACUTDEFGVEIUBABCUTEFGVEHUCUFU
+      GUQUNUSAKURAKVDVBUHVFVGVHACUTUSURGVEUIUJUKABCUTDEFGVEHIULUM $.
+  $}
+
+  ${
+    dlatmjdir.b $e |- B = ( Base ` K ) $.
+    dlatmjdir.j $e |- .\/ = ( join ` K ) $.
+    dlatmjdir.m $e |- ./\ = ( meet ` K ) $.
+    $( In a distributive lattice, meets distribute over joins from the
+       right.  Right-hand version of ~ dlatmjdi .  Ported from theorem
+       "inf__sup__right" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    dlatmjdir $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .\/ Y ) ./\ Z ) = ( ( X ./\ Z ) .\/ ( Y ./\ Z ) ) ) $=
+      ( cdlat wcel w3a wa co clat wceq simpl syl3anc latmcom dlatl syl dlatmjdi
+      simpr1 simpr2 latjcl simpr3 syl13anc oveq12d 3eqtrd ) CKLZEALZFALZGALZMZN
+      ZEFBOZGDOZGUQDOZGEDOZGFDOZBOZEGDOZFGDOZBOUPCPLZUQALZUNURUSQUPUKVEUKUORZCU
+      AUBZUPVEULUMVFVHUKULUMUNUDZUKULUMUNUEZABCEFHIUFSUKULUMUNUGZACDUQGHJTSUPUK
+      UNULUMUSVBQVGVKVIVJABCDGEFHIJUCUHUPUTVCVAVDBUPVEUNULUTVCQVHVKVIACDGEHJTSU
+      PVEUNUMVAVDQVHVKVJACDGFHJTSUIUJ $.
+  $}
+
+  ${
+    dlatjmdir.b $e |- B = ( Base ` K ) $.
+    dlatjmdir.j $e |- .\/ = ( join ` K ) $.
+    dlatjmdir.m $e |- ./\ = ( meet ` K ) $.
+    $( In a distributive lattice, joins distribute over meets from the
+       right.  Right-hand version of ~ dlatjmdi .  Ported from theorem
+       "sup__inf__right" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    dlatjmdir $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        ./\ Y ) .\/ Z ) = ( ( X .\/ Z ) ./\ ( Y .\/ Z ) ) ) $=
+      ( cdlat wcel w3a wa co clat wceq simpl syl3anc latjcom dlatl syl dlatjmdi
+      simpr1 simpr2 latmcl simpr3 syl13anc oveq12d 3eqtrd ) CKLZEALZFALZGALZMZN
+      ZEFDOZGBOZGUQBOZGEBOZGFBOZDOZEGBOZFGBOZDOUPCPLZUQALZUNURUSQUPUKVEUKUORZCU
+      AUBZUPVEULUMVFVHUKULUMUNUDZUKULUMUNUEZACDEFHJUFSUKULUMUNUGZABCUQGHITSUPUK
+      UNULUMUSVBQVGVKVIVJABCDGEFHIJUCUHUPUTVCVAVDDUPVEUNULUTVCQVHVKVIABCGEHITSU
+      PVEUNUMVAVDQVHVKVJABCGFHITSUIUJ $.
+  $}
+
+  ${
+    dlatlecand.b $e |- B = ( Base ` K ) $.
+    dlatlecand.l $e |- .<_ = ( le ` K ) $.
+    dlatlecand.j $e |- .\/ = ( join ` K ) $.
+    dlatlecand.m $e |- ./\ = ( meet ` K ) $.
+    dlatlecand.1 $e |- ( ph -> K e. DLat ) $.
+    dlatlecand.2 $e |- ( ph -> X e. B ) $.
+    dlatlecand.3 $e |- ( ph -> Y e. B ) $.
+    dlatlecand.4 $e |- ( ph -> Z e. B ) $.
+    dlatlecand.5 $e |- ( ph -> ( X ./\ Z ) .<_ ( Y ./\ Z ) ) $.
+    dlatlecand.6 $e |- ( ph -> ( X .\/ Z ) .<_ ( Y .\/ Z ) ) $.
+    $( Cancellation law for the ordering of a distributive lattice
+       (deduction form): an element is less than or equal to another if this
+       holds for both their meets and their joins with a third element.
+       Ordering version of ~ dlatcand .  Ported from theorem
+       "le__of__inf__le__sup__le" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    dlatlecand $p |- ( ph -> X .<_ Y ) $=
+      ( wcel co cdlat clat dlatl syl latmcl syl3anc latjcl latabs2 wbr latmlem2
+      wi syl13anc mpd eqbrtrrd dlatmjdi breqtrd latjlej2 lattrd latmle2 latmle1
+      wceq wa wb latjle12 mpbi2and ) ABDEGGHFUAZHIFUAZCUAZHJKADUBTZDUCTZNDUDUEZ
+      OAVKVGBTZVHBTZVIBTVLAVKGBTZHBTZVMVLOPBDFGHJMUFUGZAVKVPIBTZVNVLPQBDFHIJMUF
+      UGZBCDVGVHJLUHUGZPABDEGVGGIFUAZCUAZVIJKVLOAVKVMWABTZWBBTVLVQAVKVOVRWCVLOQ
+      BDFGIJMUFUGZBCDVGWAJLUHUGVTAGGHICUAZFUAZWBEAGGICUAZFUAZGWFEAVKVOVRWHGVBVL
+      OQBCDFGIJLMUIUGAWGWEEUJZWHWFEUJZSAVKWGBTZWEBTZVOWIWJULVLAVKVOVRWKVLOQBCDG
+      IJLUHUGAVKVPVRWLVLPQBCDHIJLUHUGOBDEFWGWEGJKMUKUMUNUOAVJVOVPVRWFWBVBNOPQBC
+      DFGHIJLMUPUMUQAWAVHEUJZWBVIEUJZRAVKWCVNVMWMWNULVLWDVSVQBCDEWAVHVGJKLURUMU
+      NUSAVGHEUJZVHHEUJZVIHEUJZAVKVOVPWOVLOPBDEFGHJKMUTUGAVKVPVRWPVLPQBDEFHIJKM
+      VAUGAVKVMVNVPWOWPVCWQVDVLVQVSPBCDEVGVHHJKLVEUMVFUS $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

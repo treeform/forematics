@@ -152,10 +152,10 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `div_mem_ker_iff` | reverse | Of `ghmeqker`. |
 | `MonoidHom.comp_apply`, `coe_comp`, `comp_assoc`, `comp_id`, `id_comp` | exists | Generic function lemmas (`fvco3`, `coass`); `mhmco`, `ghmco` give closure. |
 | `map_comp_mul` | exists | `mhmvlin` |
-| `map_comp_inv`, `map_comp_div`, `map_comp_pow`, `map_comp_zpow`, `map_comp_mul_inv` | open | Pointwise forms with `oF`; low value. |
+| `map_comp_pow`, `map_comp_zpow` | not applicable | No natural notation for the pointwise power of a function. |
 | `map_div'`, `map_zpow'`, `map_comp_div'`, `map_comp_zpow'` | not applicable | Variants for a class set.mm does not have. |
 | `MonoidHom.mem_ker`, `Subgroup.mem_comap`, `mem_map`, `mem_map_of_mem`, `mem_map_iff_mem` | exists | Generic preimage and image lemmas (`fvimacnv`, `elsn`, `fnfvima`, `f1elima`). |
-| `MonoidHom.mul_comp`, `comp_mul`, `inv_comp`, `comp_inv`, `div_comp`, `comp_div` | open | Pointwise sums of homomorphisms; `ghmplusg` exists for abelian targets. |
+| `MonoidHom.comp_mul`, `mul_comp`, `div_comp`, `inv_comp` | exists | `mhmvlin`, and generic `ofco`, `coass`. `comp_div`, `comp_inv` are the ported `ghmvsub`, `ghmvinv`. |
 | `Function.Injective.isMulTorsionFree`, `hasUniqueRoots`, `Function.Surjective.isMulCommutative` | blocked | No such predicates in set.mm. |
 | `iterate_map_*` | blocked | No iteration notation in that section. |
 | `ext`, `coe_mk`, `toFun_eq_coe`, `copy_*`, `cancel_left/right` and other bundling lemmas | not applicable | Facts about Lean's bundled structures. |
@@ -177,8 +177,8 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `Units.map_neg`, `Units.map_neg_one` | covered | The ported `rhmneg` applied to units. |
 | `IsUnit.neg` | exists | `unitnegcl` |
 | `IsUnit.mul_left_inj`, `IsUnit.mul_right_inj` | exists | The ported `unitrcan`, `unitlcan`. |
-| `isUnit_iff_mulLeft_bijective`, `isUnit_iff_mulRight_bijective` | open | Not attempted. |
-| `Units.sq_eq_sq_iff_eq_or_eq_neg`, `Units.eq_or_eq_neg_of_sq_eq_sq`, `Units.inv_eq_self_iff` | open | Not attempted. |
+| `isUnit_iff_mulLeft_bijective`, `isUnit_iff_mulRight_bijective` | hard | Need the multiplication map as a function and a cancellation argument. |
+| `Units.sq_eq_sq_iff_eq_or_eq_neg`, `Units.eq_or_eq_neg_of_sq_eq_sq` | covered | Special cases of the ported `idomsqeqsqor`. |
 | `IsLocalHom` lemmas, `isUnit_map_of_leftInverse` | blocked | No local homomorphism predicate in set.mm. |
 | `comp_apply`, `comp_id`, `ext`, `copy_*`, `mk'` | not applicable | Generic function facts or bundling. `rhmco` gives closure under composition. |
 | `Subring.one_mem`, `add_mem`, `mul_mem` | exists | `subrg1cl`, `subrgacl`, `subrgmcl` |
@@ -187,7 +187,7 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `Subring.mem_comap`, `mem_map`, `coe_map`, `RingHom.mem_range`, `coe_range` | exists | Generic image and preimage lemmas; `rhmima`, `rnrhmsubrg` |
 | `Subring.mem_bot` | covered | The ported `subrgintzrh` (the least subring is the image of the integers) with `fvelrnb`. |
 | `Subring.mem_inf`, `mem_sInf` | exists | `subrgin`, `subrgint` |
-| `Subring.list_sum_mem`, `sum_mem`, `prod_mem` | open | Need `gsum`. |
+| `Subring.list_sum_mem` | covered | `gsumwsubmcl` with `subrgsubg` and `subgsubm`. |
 | `Subring.map_bot`, `map_sup`, `map_inf`, closure and centralizer lemmas | open | Lattice of subrings, not attempted. |
 
 ## Monoids and group multiples (`Mathlib.Algebra.Group.Basic`, `Mathlib.Algebra.Group.Monoid`)
@@ -219,8 +219,8 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `mul_zero`, `zero_mul` | exists | `ringrz`, `ringlz` |
 | `neg_mul_eq_neg_mul`, `neg_mul_eq_mul_neg`, `neg_eq_neg_one_mul` | reverse | Of the three rows above. |
 | `two_mul` | reverse | Of `ringo2times`. |
-| `Commute.add_sq`, `Commute.sub_sq`, `add_sq`, `sub_sq`, `mul_two` | open | Squares work through `( .g ` ( mulGrp ` R ) )` (see `agent_ring3.py`), but these need the ring numeral 2; it could be written as a group multiple. |
-| `Even.neg_pow`, `Odd.neg_pow` and the other parity facts | open | The ported `ringneg1expmod` and `mndmulgmodid` are the tools to use. |
+| `add_sq'`, `sub_sq'`, `add_mul_self_eq` | open | Reordered variants of the ported `crngsqadd`, `crngsubsq`. The numeral two is written `( .1. .+ .1. )`. |
+| `neg_one_pow_eq_ite`, `neg_one_pow_congr`, `neg_one_pow_eq_one_iff_even`, `Even.neg_zpow` | open | Not attempted. |
 
 ## Domains and nonzero rings (`Mathlib.Algebra.GroupWithZero.Defs`, `GroupWithZero.Basic`, `Ring.Basic`, `Ring.Commute`)
 
@@ -401,9 +401,8 @@ convention as Lean's `orderOf`.
 | `exists_pow_eq_self_of_coprime` | exists for groups | `odbezout` |
 | `orderOf_eq_prime` | reverse | One direction of the ported `odeqprm`. |
 | `orderOf_dvd_of_mem_zpowers` | exists pointwise | `odmulg2` |
-| `orderOf_eq_orderOf_iff` | open | Needs two monoids and divisibility both ways. |
-| `orderOf_pow'`, `orderOf_pow_of_dvd`, `orderOf_pow_orderOf_div`, `IsOfFinOrder.orderOf_pow` | open | Group forms follow from `odmulg` by division. |
-| `orderOf_eq_prime_pow`, `exists_orderOf_eq_prime_pow_iff`, `orderOf_eq_of_pow_and_pow_div_prime`, `exists_pow_eq_pow_two_mul` | open | Not attempted. |
+| `orderOf_eq_of_pow_and_pow_div_prime` | hard | Needs a prime factor of a quotient; not short. |
+| `exists_pow_eq_pow_two_mul` | open | Not attempted. |
 | `Commute.orderOf_mul_dvd_lcm`, `orderOf_dvd_lcm_mul`, `orderOf_mul_dvd_mul_orderOf`, `orderOf_mul_eq_mul_orderOf_of_coprime` | hard | Need lcm arguments. |
 | `orderOf_neg_one`, `orderOf_units`, `IsUnit.orderOf_eq_one` | open | Ring or unit facts, outside that worker's area. |
 | note | changed form | `mndodinj` is a biconditional (Lean's `InjOn` is one direction). `odmulgcop`, `odinfmulgeq` are stated for groups. |
@@ -420,8 +419,7 @@ set.mm has no `Commute` predicate. Ported lemmas carry an explicit hypothesis
 | `Commute.inv_right`, `Commute.inv_left` | exists in a mathbox | `grpcominv1`, `grpcominv2`. The `_iff` forms were ported as `grpcominvrb`, `grpcominvlb`. |
 | `Commute.inv_inv`, `Commute.inv_left_self` | reverse | Of the ported `grpcominvinvb`, `grpaddinvcom`. |
 | `Commute.refl`, `symm`, `symm_iff`, `one_right`, `one_left` | exists in effect | Trivial with `eqcom`, `mndlid`, `mndrid`. |
-| `Commute.conj`, `Commute.conj_iff` | open | Not attempted. |
-| `Commute.div_mul_div_comm`, `mul_div_mul_comm`, `div_div_div_comm` | open | Need several commuting hypotheses. |
+| `Commute.conj`, `Commute.div_mul_div_comm` | reverse | Of the ported `grpcomconjb`, `grpcomsub4`. |
 | `Commute.div_right`, `Commute.div_left` | not found | Not in the two source files checked. |
 | function-level commutation and regular-element lemmas | blocked | No such notions in set.mm. |
 | ring forms (`Commute.add_right`, `sub_right`, `neg_right`, `neg_one_right` and the left forms) | ported | `ringcomaddr` … `ringcomneg1l` in `agent_ring2.py`. |
@@ -433,7 +431,7 @@ set.mm has no `Commute` predicate. Ported lemmas carry an explicit hypothesis
 |---|---|---|
 | `Submodule.zero_mem`, `add_mem`, `smul_mem`, `neg_mem`, `sub_mem` | exists | `lss0cl`, `lssvacl`, `lssvscl`, `lssvnegcl`, `lssvsubcl` |
 | `Submodule.smul_mem_iff'`, `smul_mem_iff''` | covered | Group-action forms of the ported `lssvsclbu`. |
-| `Submodule.sum_mem`, `sum_smul_mem` | blocked | Need `gsum`. |
+| note | overlap | The ported `lssgsumvscl` (`Submodule.sum_smul_mem`) generalizes the mathbox theorem `gsumlsscl`. |
 | `subset_span`, `span_mono`, `span_eq`, `span_span` | exists | `lspssid`, `lspss`, `lspid`, `lspidm` |
 | `span_singleton_le_iff_mem`, `mem_span_singleton_self`, `mem_span_singleton` | exists | `ellspsn5b`, `lspsnid`, `ellspsn` |
 | `span_insert_zero`, `span_empty`, `span_zero_singleton`, `span_singleton_eq_bot` | exists | `lspun0`, `lsp0`, `lspsn0`, `lspsneq0` |
@@ -488,6 +486,47 @@ iff-characterizations, the closure and interior idempotence identities and the
 | `nonempty_preimage_closure_image` | open | Follows from the ported `cnclssscnv` with `clsne0`. |
 | `continuous_of_const`, `continuous_congr`, `Continuous.iterate` | open | `iterate` would need induction. |
 | possible overlap | check | The mathbox has a generic `ntrcls*` operator theory that was not compared with the ported theorems. |
+
+## Finite sums (`Mathlib.Algebra.BigOperators.*`)
+
+set.mm writes a finite sum as `( G gsum F )`. Almost every basic Mathlib lemma
+already exists; only a handful were missing.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Finset.sum_empty`, `sum_singleton`, `sum_insert`, `sum_pair`, `sum_const_zero` | exists | `gsum0`, `gsumsn`, `gsumunsn`, `gsumpr`, `gsumz` |
+| `sum_add_distrib`, `sum_neg_distrib`, `sum_sub_distrib` | exists | `gsumadd`, `gsuminv`, `gsumsub` and their `mpt` forms |
+| `sum_union`, `sum_const`, `mul_sum`, `sum_mul`, `sum_comm`, `sum_le_sum`, `sum_ite_eq`, `sum_subset` | exists | `gsumsplit`, `gsumconst`, `gsummulc2`, `gsummulc1`, `gsumcom`, `gsumle`, `gsummpt1n0`, `gsumres` |
+| `sum_congr` | not applicable | Equality substitution, not a separate theorem. |
+| `map_sum` for monoid and group homomorphisms | exists | `gsummhm`; the ring and module forms were ported as `gsumrhm`, `gsumlmhm`. |
+| `Subgroup.sum_mem`, `Submonoid.sum_mem` | exists | `gsumsubgcl`, `gsumsubmcl` |
+| `sum_eq_single` (with the "not a member" hypothesis) | open | Only the `_of_mem` form was ported (`gsummptpt`). |
+| note | names | `Finset.sum_eq_zero`, `sum_eq_single_of_mem`, `sum_nonpos` are generated by `@[to_additive]` from the product versions; the worker confirmed literal uses elsewhere in Mathlib. |
+
+## Metric spaces (`Mathlib.Topology.MetricSpace.*`)
+
+set.mm has no closed-ball operator. Closed balls appear through a hypothesis
+`S = { z e. X | ( P D z ) <_ R }`, as in `blcld`, and the ported closed-ball
+theorems are stated the same way.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `dist_self`, `dist_comm`, `dist_triangle`, `dist_triangle_left`, `dist_triangle_right`, `dist_nonneg` | exists | `met0`, `metsym`, `mettri`, `mettri2`, `mettri3`, `metge0` |
+| `abs_dist_sub_le`, `dist_dist_dist_le_left` | exists | `metrtri`, `msrtri` |
+| `dist_eq_zero` | exists | `meteq0`, `xmeteq0` |
+| `zero_eq_dist`, `eq_of_dist_eq_zero`, `dist_pos` | reverse | Of `meteq0`, `metgt0`. |
+| `mem_ball`, `mem_ball_self`, `pos_of_mem_ball`, `nonempty_ball`, `mem_ball_comm` | exists | `elbl`, `blcntr`, `blgt0`, `xbln0`, `blcom` |
+| `ball_subset_ball`, `ball_subset`, `ball_half_subset`, `ball_subset_ball'` | exists | `ssbl`, `blss2`, `blhalf` |
+| `closedBall_subset_ball`, `ball_disjoint_ball` | exists | `blsscls2`, `bldisj` |
+| `isOpen_ball`, `ball_mem_nhds`, `isOpen_iff`, `mem_nhds_iff` | exists | `blopn`, `blnei`, `elmopn2`, `neibl` |
+| `dist_triangle8` | open | From the ported `mettri4` used twice. |
+| `closedBall_subset_closedBall'`, `closedBall_subset_ball'`, `mem_closedBall_comm`, `nonneg_of_mem_closedBall` | open | Not done. |
+| closed-ball forms of `blinn0` and of `bldisj` | open | Not done. |
+| four-point triangle inequalities for extended metrics | open | Only the `Met` forms were ported. |
+| `dist_congr_*` | open | Only meaningful for pseudometrics (`PsMet`). |
+| all `sphere` lemmas | blocked | No sphere notion in the main part. |
+| `nndist`/`edist` lemmas, uniformity lemmas | blocked | No such distances or uniformities in this form. |
+| note | naming | The ported `bleq0` takes an extended real radius; set.mm would normally call that `xbleq0`. |
 
 ## Filters (`Mathlib.Order.Filter.*`)
 

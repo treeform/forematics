@@ -304259,6 +304259,309 @@ $)
       MULUJUNUCABCDFEGHIUAUBUD $.
   $}
 
+  ${
+    $d x y $.
+    $d x y B $.
+    $d x y K $.
+    $d x y R $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y Z $.
+    $d x y .+ $.
+    $d x y .x. $.
+    elrsppr.b $e |- B = ( Base ` R ) $.
+    elrsppr.p $e |- .+ = ( +g ` R ) $.
+    elrsppr.t $e |- .x. = ( .r ` R ) $.
+    elrsppr.k $e |- K = ( RSpan ` R ) $.
+    $( Membership in the span of a pair of ring elements.  Compare ~ lspprel
+       and ~ elrspsn .  Ported from theorem "Ideal.mem__span__pair" in Lean's
+       Mathlib (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    elrsppr $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( Z e. ( K ` { X ,
+        Y } ) <-> E. x e. B E. y e. B Z = ( ( x .x. X ) .+ ( y .x. Y ) ) ) ) $=
+      ( wcel cfv cbs eqtri cplusg eqid crg w3a crglmod csca rlmbas rlmplusg cid
+      baseid strfvi rlmsca2 fveq2i cmulr cvsca rlmvsca clspn rspval clmod simp1
+      cnx crsp rlmlmod syl simp2 simp3 lspprel ) EUAOZHCOZICOZUBZDFAEUCPZUDPZCG
+      CVJHIJBCEQPZVJQPKEUERDESPVJSPLEUFRVKTCEUGPZQPZVKQPCVLVNKEQUSQPVLUHVLTUIRV
+      MVKQEUJUKRFEULPVJUMPMEUNRGEUTPVJUOPNEUPRVIVFVJUQOVFVGVHUREVAVBVFVGVHVCVFV
+      GVHVDVE $.
+  $}
+
+  ${
+    rspun0.k $e |- K = ( RSpan ` R ) $.
+    rspun0.b $e |- B = ( Base ` R ) $.
+    rspun0.z $e |- .0. = ( 0g ` R ) $.
+    $( Adding zero to a set does not change its span.  Compare ~ lspun0 .
+       Ported from theorem "Ideal.span__insert__zero" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspun0 $p |- ( ( R e. Ring /\ G C_ B ) -> ( K ` ( G u. { .0. } ) ) = (
+        K ` G ) ) $=
+      ( crg wcel wss wa crglmod cfv cbs rlmbas eqtri c0g rlm0 crsp clspn rspval
+      clmod simpl rlmlmod syl simpr lspun0 ) BIJZCAKZLZDABMNZCEABONULONGBPQEBRN
+      ULRNHBSQDBTNULUANFBUBQUKUIULUCJUIUJUDBUEUFUIUJUGUH $.
+  $}
+
+  ${
+    rspdif0.k $e |- K = ( RSpan ` R ) $.
+    rspdif0.b $e |- B = ( Base ` R ) $.
+    rspdif0.z $e |- .0. = ( 0g ` R ) $.
+    $( Removing zero from a set does not change its span.  Compare ~ lspdif0
+       .  Ported from theorem "Ideal.span__sdiff__singleton__zero" in Lean's
+       Mathlib (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspdif0 $p |- ( ( R e. Ring /\ G C_ B ) -> ( K ` ( G \ { .0. } ) ) = (
+        K ` G ) ) $=
+      ( crg wcel wss wa crglmod cfv cbs rlmbas eqtri c0g rlm0 crsp clspn rspval
+      clmod simpl rlmlmod syl simpr lspdif0 ) BIJZCAKZLZDABMNZCEABONULONGBPQEBR
+      NULRNHBSQDBTNULUANFBUBQUKUIULUCJUIUJUDBUEUFUIUJUGUH $.
+  $}
+
+  ${
+    rsppr0.k $e |- K = ( RSpan ` R ) $.
+    rsppr0.b $e |- B = ( Base ` R ) $.
+    rsppr0.z $e |- .0. = ( 0g ` R ) $.
+    $( The span of a pair whose second element is zero is the span of the
+       first element.  Compare ~ lsppr0 .  Ported from theorem
+       "Ideal.span__pair__zero" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rsppr0 $p |- ( ( R e. Ring /\ X e. B ) -> ( K ` { X , .0. } ) = ( K ` {
+        X } ) ) $=
+      ( crg wcel wa crglmod cfv cbs rlmbas eqtri c0g rlm0 crsp clspn rspval syl
+      clmod simpl rlmlmod simpr lsppr0 ) BIJZDAJZKZCABLMZDEABNMUKNMGBOPEBQMUKQM
+      HBRPCBSMUKTMFBUAPUJUHUKUCJUHUIUDBUEUBUHUIUFUG $.
+  $}
+
+  ${
+    rspprabs.k $e |- K = ( RSpan ` R ) $.
+    rspprabs.b $e |- B = ( Base ` R ) $.
+    rspprabs.p $e |- .+ = ( +g ` R ) $.
+    $( Adding the first element of a pair to the second does not change the
+       span.  Compare ~ lspprabs .  Ported from theorem
+       "Ideal.span__pair__left__add" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprabs $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { X , ( X
+        .+ Y ) } ) = ( K ` { X , Y } ) ) $=
+      ( crg wcel w3a crglmod cfv cbs rlmbas eqtri cplusg rlmplusg crsp lspprabs
+      clspn rspval clmod simp1 rlmlmod syl simp2 simp3 ) CJKZEAKZFAKZLZBDACMNZE
+      FACONUNONHCPQBCRNUNRNICSQDCTNUNUBNGCUCQUMUJUNUDKUJUKULUECUFUGUJUKULUHUJUK
+      ULUIUA $.
+  $}
+
+  ${
+    rspprabs2.k $e |- K = ( RSpan ` R ) $.
+    rspprabs2.b $e |- B = ( Base ` R ) $.
+    rspprabs2.p $e |- .+ = ( +g ` R ) $.
+    $( Adding the first element of a pair to the second on the right does
+       not change the span.  Compare ~ rspprabs .  Ported from theorem
+       "Ideal.span__pair__add__left" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprabs2 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { X , ( Y
+        .+ X ) } ) = ( K ` { X , Y } ) ) $=
+      ( crg wcel w3a co cpr cfv wceq ringcom 3com23 preq2d fveq2d rspprabs
+      eqtrd ) CJKZEAKZFAKZLZEFEBMZNZDOEEFBMZNZDOEFNDOUFUHUJDUFUGUIEUCUEUDUGUIPA
+      BCFEHIQRSTABCDEFGHIUAUB $.
+  $}
+
+  ${
+    rspprabs3.k $e |- K = ( RSpan ` R ) $.
+    rspprabs3.b $e |- B = ( Base ` R ) $.
+    rspprabs3.p $e |- .+ = ( +g ` R ) $.
+    $( Adding the second element of a pair to the first does not change the
+       span.  Compare ~ rspprabs .  Ported from theorem
+       "Ideal.span__pair__add__right" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprabs3 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { ( X .+ Y
+        ) , Y } ) = ( K ` { X , Y } ) ) $=
+      ( crg wcel w3a co cpr cfv wceq rspprabs2 3com23 prcom fveq2i 3eqtr4g ) CJ
+      KZEAKZFAKZLFEFBMZNZDOZFENZDOZUEFNZDOEFNZDOUBUDUCUGUIPABCDFEGHIQRUJUFDUEFS
+      TUKUHDEFSTUA $.
+  $}
+
+  ${
+    rspprabs4.k $e |- K = ( RSpan ` R ) $.
+    rspprabs4.b $e |- B = ( Base ` R ) $.
+    rspprabs4.p $e |- .+ = ( +g ` R ) $.
+    $( Adding the second element of a pair to the first on the left does not
+       change the span.  Compare ~ rspprabs .  Ported from theorem
+       "Ideal.span__pair__right__add" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprabs4 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { ( Y .+ X
+        ) , Y } ) = ( K ` { X , Y } ) ) $=
+      ( crg wcel w3a co cpr cfv wceq rspprabs 3com23 prcom fveq2i 3eqtr4g ) CJK
+      ZEAKZFAKZLFFEBMZNZDOZFENZDOZUEFNZDOEFNZDOUBUDUCUGUIPABCDFEGHIQRUJUFDUEFST
+      UKUHDEFSTUA $.
+  $}
+
+  ${
+    rspprneg.k $e |- K = ( RSpan ` R ) $.
+    rspprneg.b $e |- B = ( Base ` R ) $.
+    rspprneg.n $e |- N = ( invg ` R ) $.
+    $( Negating the second element of a pair does not change the span.
+       Compare ~ rspsnneg .  Ported from theorem "Ideal.span__pair__neg" in
+       Lean's Mathlib (Mathlib.RingTheory.Ideal.Span).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rspprneg $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { X , ( N `
+        Y ) } ) = ( K ` { X , Y } ) ) $=
+      ( wcel csn cfv cun cpr wss wceq syl snssd syl2anc cbs crg w3a clmod simp1
+      crglmod rlmlmod simp2 cgrp ringgrp simp3 grpinvcl rlmbas eqtri crsp clspn
+      rspval lspun syl3anc rspsnneg uneq2d fveq2d eqtrd eqtr4d fveq2i 3eqtr4g
+      df-pr ) BUAJZEAJZFAJZUBZEKZFDLZKZMZCLZVKFKZMZCLZEVLNZCLEFNZCLVJVOVKCLZVPC
+      LZMZCLZVRVJVOWAVMCLZMZCLZWDVJBUELZUCJZVKAOZVMAOVOWGPVJVGWIVGVHVIUDZBUFQZV
+      JEAVGVHVIUGRZVJVLAVJBUHJZVIVLAJVJVGWNWKBUIQVGVHVIUJZABDFHIUKSRVKVMCAWHABT
+      LWHTLHBULUMZCBUNLWHUOLGBUPUMZUQURVJWFWCCVJWEWBWAVJVGVIWEWBPWKWOABCDFGHIUS
+      SUTVAVBVJWIWJVPAOVRWDPWLWMVJFAWORVKVPCAWHWPWQUQURVCVSVNCEVLVFVDVTVQCEFVFV
+      DVE $.
+  $}
+
+  ${
+    rspprsub.k $e |- K = ( RSpan ` R ) $.
+    rspprsub.b $e |- B = ( Base ` R ) $.
+    rspprsub.m $e |- .- = ( -g ` R ) $.
+    $( Replacing the second element of a pair by the first minus the second
+       does not change the span.  Compare ~ rspprabs .  Ported from theorem
+       "Ideal.span__pair__sub__right'" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprsub $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { X , ( X
+        .- Y ) } ) = ( K ` { X , Y } ) ) $=
+      ( crg wcel w3a co cpr cfv cminusg cplusg wceq eqid syl2anc grpsubval cgrp
+      simp2 simp3 preq2d fveq2d simp1 ringgrp grpinvcl rspprabs rspprneg 3eqtrd
+      syl syl3anc ) BJKZEAKZFAKZLZEEFDMZNZCOEEFBPOZOZBQOZMZNZCOZEVBNCOZEFNCOURU
+      TVECURUSVDEURUPUQUSVDRUOUPUQUCZUOUPUQUDZAVCBVADEFHVCSZVASZIUATUEUFURUOUPV
+      BAKZVFVGRUOUPUQUGZVHURBUBKZUQVLURUOVNVMBUHUMVIABVAFHVKUITAVCBCEVBGHVJUJUN
+      ABCVAEFGHVKUKUL $.
+  $}
+
+  ${
+    rspprsub2.k $e |- K = ( RSpan ` R ) $.
+    rspprsub2.b $e |- B = ( Base ` R ) $.
+    rspprsub2.m $e |- .- = ( -g ` R ) $.
+    $( Subtracting the first element of a pair from the second does not
+       change the span.  Compare ~ rspprabs2 .  Ported from theorem
+       "Ideal.span__pair__sub__left" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprsub2 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { X , ( Y
+        .- X ) } ) = ( K ` { X , Y } ) ) $=
+      ( crg wcel w3a co cplusg cfv cpr wceq simp1 simp2 syl3anc cgrp simp3 eqid
+      ringgrp syl grpsubcl rspprabs2 grpnpcan preq2d fveq2d eqtr3d ) BJKZEAKZFA
+      KZLZEFEDMZEBNOZMZPZCOZEUPPCOZEFPZCOUOULUMUPAKZUTVAQULUMUNRZULUMUNSZUOBUAK
+      ZUNUMVCUOULVFVDBUDUEZULUMUNUBZVEABDFEHIUFTAUQBCEUPGHUQUCZUGTUOUSVBCUOURFE
+      UOVFUNUMURFQVGVHVEAUQBDFEHVIIUHTUIUJUK $.
+  $}
+
+  ${
+    rspprsub3.k $e |- K = ( RSpan ` R ) $.
+    rspprsub3.b $e |- B = ( Base ` R ) $.
+    rspprsub3.m $e |- .- = ( -g ` R ) $.
+    $( Subtracting the second element of a pair from the first does not
+       change the span.  Compare ~ rspprabs3 .  Ported from theorem
+       "Ideal.span__pair__sub__right" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprsub3 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { ( X .- Y
+        ) , Y } ) = ( K ` { X , Y } ) ) $=
+      ( crg wcel w3a co cplusg cfv cpr wceq simp1 cgrp syl3anc ringgrp grpsubcl
+      syl simp2 simp3 eqid rspprabs3 grpnpcan preq1d fveq2d eqtr3d ) BJKZEAKZFA
+      KZLZEFDMZFBNOZMZFPZCOZUPFPCOZEFPZCOUOULUPAKZUNUTVAQULUMUNRZUOBSKZUMUNVCUO
+      ULVEVDBUAUCZULUMUNUDZULUMUNUEZABDEFHIUBTVHAUQBCUPFGHUQUFZUGTUOUSVBCUOUREF
+      UOVEUMUNUREQVFVGVHAUQBDEFHVIIUHTUIUJUK $.
+  $}
+
+  ${
+    rspprsub4.k $e |- K = ( RSpan ` R ) $.
+    rspprsub4.b $e |- B = ( Base ` R ) $.
+    rspprsub4.m $e |- .- = ( -g ` R ) $.
+    $( Replacing the first element of a pair by the second minus the first
+       does not change the span.  Compare ~ rspprsub .  Ported from theorem
+       "Ideal.span__pair__sub__left'" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprsub4 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( K ` { ( Y .- X
+        ) , Y } ) = ( K ` { X , Y } ) ) $=
+      ( crg wcel w3a co cpr cfv wceq rspprsub 3com23 prcom fveq2i 3eqtr4g ) BJK
+      ZEAKZFAKZLFFEDMZNZCOZFENZCOZUEFNZCOEFNZCOUBUDUCUGUIPABCDFEGHIQRUJUFCUEFST
+      UKUHCEFSTUA $.
+  $}
+
+  ${
+    2idlmulsub.b $e |- B = ( Base ` R ) $.
+    2idlmulsub.t $e |- .x. = ( .r ` R ) $.
+    2idlmulsub.m $e |- .- = ( -g ` R ) $.
+    2idlmulsub.r $e |- ( ph -> R e. Ring ) $.
+    2idlmulsub.i $e |- ( ph -> I e. ( 2Ideal ` R ) ) $.
+    2idlmulsub.x $e |- ( ph -> X e. B ) $.
+    2idlmulsub.y $e |- ( ph -> Y e. B ) $.
+    2idlmulsub.z $e |- ( ph -> Z e. B ) $.
+    2idlmulsub.w $e |- ( ph -> W e. B ) $.
+    2idlmulsub.xy $e |- ( ph -> ( X .- Y ) e. I ) $.
+    2idlmulsub.zw $e |- ( ph -> ( Z .- W ) e. I ) $.
+    $( If two differences are in a two-sided ideal, so is the difference of
+       the products.  Compare ~ 2idlcpbl .  Ported from theorem
+       "Ideal.mul__sub__mul__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2idlmulsub $p |- ( ph -> ( ( X .x. Z ) .- ( Y .x. W ) ) e. I ) $=
+      ( co cplusg cfv ringsubdir ringsubdi oveq12d cgrp wcel crg ringgrp ringcl
+      wceq syl3anc eqid grpnpncan syl13anc eqtrd clidl 2idllidld c2idl syl22anc
+      syl 2idlmcl lidlmcl lidlacl eqeltrrd ) AHIFUBZJDUBZIJGFUBZDUBZCUCUDZUBZHJ
+      DUBZIGDUBZFUBZEAVMVNIJDUBZFUBZVQVOFUBZVLUBZVPAVIVRVKVSVLABCDFHIJKLMNPQRUE
+      ABCDFIJGKLMNQRSUFUGACUHUIZVNBUIZVQBUIZVOBUIZVTVPUMACUJUIZWANCUKVCAWEHBUIJ
+      BUIZWBNPRBCDHJKLULUNAWEIBUIZWFWCNQRBCDIJKLULUNAWEWGGBUIWDNQSBCDIGKLULUNBV
+      LCFVNVQVOKVLUOZMUPUQURAWEECUSUDZUIZVIEUIZVKEUIZVMEUINACEOUTZAWEECVAUDZUIV
+      HEUIWFWKNOTRBCDWNEVHJWNUOKLVDVBAWEWJWGVJEUIWLNWMQUABCDWIEIVJWIUOZKLVEVBVL
+      CWIEVIVKWOWHVFVBVG $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

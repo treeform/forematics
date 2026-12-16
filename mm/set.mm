@@ -281324,6 +281324,53 @@ $)
   $}
 
   ${
+    drnghmne0.b $e |- B = ( Base ` R ) $.
+    drnghmne0.0 $e |- .0. = ( 0g ` R ) $.
+    drnghmne0.z $e |- Z = ( 0g ` S ) $.
+    drnghmne0.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    drnghmne0.r $e |- ( ph -> R e. DivRing ) $.
+    drnghmne0.s $e |- ( ph -> S e. NzRing ) $.
+    drnghmne0.a $e |- ( ph -> A e. B ) $.
+    $( A ring homomorphism from a division ring to a nonzero ring maps
+       exactly the nonzero elements to nonzero elements.  Compare ~ fldhmf1 .
+       Ported from theorem "map__ne__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drnghmne0 $p |- ( ph -> ( ( F ` A ) =/= Z <-> A =/= .0. ) ) $=
+      ( cfv wceq wa wcel adantr wne fveq2 adantl crh co rhm0 eqtrd necon3d cnzr
+      syl ex cui simpr jca cdr wb eqid drngunit mpbird elrhmunit syl2anc impbid
+      nzrunit ) ABFPZHUAZBGUAZABGVDHABGQZVDHQAVGRVDGFPZHVGVDVHQABGFUBUCAVHHQZVG
+      AFDEUDUESZVILDEFGHJKUFUJTUGUKUHAVFVEAVFRZEUISZVDEULPZSZVEAVLVFNTVKVJBDULP
+      ZSZVNAVJVFLTVKVPBCSZVFRZVKVQVFAVQVFOTAVFUMUNVKDUOSZVPVRUPAVSVFMTCDVOBGIVO
+      UQJURUJUSBDEFUTVAVDEVMHVMUQKVCVAUKVB $.
+  $}
+
+  ${
+    drnghmeq0.b $e |- B = ( Base ` R ) $.
+    drnghmeq0.0 $e |- .0. = ( 0g ` R ) $.
+    drnghmeq0.z $e |- Z = ( 0g ` S ) $.
+    drnghmeq0.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    drnghmeq0.r $e |- ( ph -> R e. DivRing ) $.
+    drnghmeq0.s $e |- ( ph -> S e. NzRing ) $.
+    drnghmeq0.a $e |- ( ph -> A e. B ) $.
+    $( A ring homomorphism from a division ring to a nonzero ring maps only
+       zero to zero.  Compare ~ drnghmne0 .  Ported from theorem
+       "map__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    drnghmeq0 $p |- ( ph -> ( ( F ` A ) = Z <-> A = .0. ) ) $=
+      ( cfv drnghmne0 necon4bid ) ABFPHBGABCDEFGHIJKLMNOQR $.
+  $}
+
+  ${
     drngasscan1.b $e |- B = ( Base ` R ) $.
     drngasscan1.0 $e |- .0. = ( 0g ` R ) $.
     drngasscan1.t $e |- .x. = ( .r ` R ) $.

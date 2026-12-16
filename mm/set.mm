@@ -253502,6 +253502,233 @@ $)
   $}
 
   ${
+    odmulgdiv.b $e |- X = ( Base ` G ) $.
+    odmulgdiv.o $e |- O = ( od ` G ) $.
+    odmulgdiv.t $e |- .x. = ( .g ` G ) $.
+    $( The order of a nonzero multiple ` N ` of a group element is the order
+       of the element divided by its greatest common divisor with ` N ` .
+       Stated for integers, so it also covers orderOf__zpow' .  Compare ~
+       odmulg .  Ported from theorem "orderOf__pow'" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odmulgdiv $p |- ( ( ( G e. Grp /\ A e. X /\ N e. ZZ ) /\ N =/= 0 ) -> (
+        O ` ( N .x. A ) ) = ( ( O ` A ) / ( ( O ` A ) gcd N ) ) ) $=
+      ( wcel cz cc0 wa cfv cgcd co wceq cmul cn0 syl cgrp w3a cdiv simpl2 nn0zd
+      wne odcl simpl3 gcdcom syl2anc oveq1d simpl odmulg eqtr4d nn0cnd wn simpr
+      neneqd intnand gcdn0cl syl21anc nncnd simpl1 mulgcl syl3anc nnne0d mpbird
+      cn divmuld eqcomd ) CUAJZAFJZDKJZUBZDLUFZMZAENZVQDOPZUCPZDABPZENZVPVSWAQV
+      RWARPZVQQVPWBDVQOPZWARPZVQVPVRWCWARVPVQKJZVMVRWCQVPVQVPVLVQSJVKVLVMVOUDZA
+      CEFGHUGTZUEZVKVLVMVOUHZVQDUIUJUKVPVNVQWDQVNVOULABCDEFGHIUMTUNVPVQVRWAVPVQ
+      WGUOVPVRVPWEVMVQLQZDLQZMUPVRVHJWHWIVPWKWJVPDLVNVOUQURUSVQDUTVAZVBVPWAVPVT
+      FJZWASJVPVKVMVLWMVKVLVMVOVCWIWFFBCDAGIVDVEVTCEFGHUGTUOVPVRWLVFVIVGVJ $.
+  $}
+
+  ${
+    odmulgdivnn.b $e |- X = ( Base ` G ) $.
+    odmulgdivnn.o $e |- O = ( od ` G ) $.
+    odmulgdivnn.t $e |- .x. = ( .g ` G ) $.
+    $( The order of a multiple of a group element of finite order is the
+       order of the element divided by its greatest common divisor with the
+       multiplier.  Stated for integers.  Compare ~ odmulgdiv .  Ported from
+       theorem "IsOfFinOrder.orderOf__pow" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odmulgdivnn $p |- ( ( ( G e. Grp /\ A e. X /\ N e. ZZ ) /\ ( O ` A ) e.
+        NN ) -> ( O ` ( N .x. A ) ) = ( ( O ` A ) / ( ( O ` A ) gcd N ) ) ) $=
+      ( wcel cz cfv cn wa cgcd co wceq cmul syl cc0 cgrp cdiv simpl2 odcl nn0zd
+      w3a cn0 simpl3 gcdcom syl2anc oveq1d simpl odmulg eqtr4d nn0cnd wn nnne0d
+      simpr neneqd intnanrd gcdn0cl syl21anc nncnd simpl1 mulgcl syl3anc mpbird
+      divmuld eqcomd ) CUAJZAFJZDKJZUFZAELZMJZNZVNVNDOPZUBPZDABPZELZVPVRVTQVQVT
+      RPZVNQVPWADVNOPZVTRPZVNVPVQWBVTRVPVNKJZVLVQWBQVPVNVPVKVNUGJVJVKVLVOUCZACE
+      FGHUDSZUEZVJVKVLVOUHZVNDUIUJUKVPVMVNWCQVMVOULABCDEFGHIUMSUNVPVNVQVTVPVNWF
+      UOVPVQVPWDVLVNTQZDTQZNUPVQMJWGWHVPWIWJVPVNTVPVNVMVOURUQUSUTVNDVAVBZVCVPVT
+      VPVSFJZVTUGJVPVJVLVKWLVJVKVLVOVDWHWEFBCDAGIVEVFVSCEFGHUDSUOVPVQWKUQVHVGVI
+      $.
+  $}
+
+  ${
+    odmulgdvds.b $e |- X = ( Base ` G ) $.
+    odmulgdvds.o $e |- O = ( od ` G ) $.
+    odmulgdvds.t $e |- .x. = ( .g ` G ) $.
+    $( The order of a multiple of a group element by a positive divisor ` N
+       ` of its order is the order divided by ` N ` .  Ported from theorem
+       "orderOf__pow__of__dvd" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odmulgdvds $p |- ( ( ( G e. Grp /\ A e. X /\ N e. NN ) /\ N || ( O ` A
+        ) ) -> ( O ` ( N .x. A ) ) = ( ( O ` A ) / N ) ) $=
+      ( cgrp wcel w3a cfv co cgcd cdiv cz wceq syl2anc eqtrd cn cdvds wa simpl1
+      wbr cc0 wne simpl2 simpl3 nnzd 3jca nnne0d odmulgdiv cn0 syl nn0zd gcdcom
+      odcl simpr wb gcdzeq mpbird oveq2d ) CJKZAFKZDUAKZLZDAEMZUBUEZUCZDABNEMZV
+      HVHDONZPNZVHDPNVJVDVEDQKZLDUFUGVKVMRVJVDVEVNVDVEVFVIUDVDVEVFVIUHZVJDVDVEV
+      FVIUIZUJZUKVJDVPULABCDEFGHIUMSVJVLDVHPVJVLDVHONZDVJVHQKZVNVLVRRVJVHVJVEVH
+      UNKVOACEFGHURUOUPZVQVHDUQSVJVRDRZVIVGVIUSVJVFVSWAVIUTVPVTDVHVASVBTVCT $.
+  $}
+
+  ${
+    odmulgdivod.b $e |- X = ( Base ` G ) $.
+    odmulgdivod.o $e |- O = ( od ` G ) $.
+    odmulgdivod.t $e |- .x. = ( .g ` G ) $.
+    $( If ` N ` divides the finite order of a group element, the multiple by
+       the order divided by ` N ` has order ` N ` .  Compare ~ odmulgdvds .
+       Ported from theorem "orderOf__pow__orderOf__div" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odmulgdivod $p |- ( ( ( G e. Grp /\ A e. X /\ N e. NN ) /\ ( ( O ` A )
+        e. NN /\ N || ( O ` A ) ) ) -> ( O ` ( ( ( O ` A ) / N ) .x. A ) ) = N
+        ) $=
+      ( wcel cn w3a cfv cdvds wbr wa cdiv co wb syl2anc cgrp wceq simpl1 simpl2
+      simprr simprl simpl3 nndivdvds mpbid 3jca nncnd nnne0d eqeltrd odmulgdvds
+      ddcand mpbird eqtrd ) CUAJZAFJZDKJZLZAEMZKJZDVBNOZPZPZVBDQRZABREMZVBVGQRZ
+      DVFURUSVGKJZLVGVBNOZVHVIUBVFURUSVJURUSUTVEUCURUSUTVEUDVFVDVJVAVCVDUEVFVCU
+      TVDVJSVAVCVDUFZURUSUTVEUGZVBDUHTUIZUJVFVKVIKJZVFVIDKVFVBDVFVBVLUKVFDVMUKV
+      FVBVLULVFDVMULUOZVMUMVFVCVJVKVOSVLVNVBVGUHTUPABCVGEFGHIUNTVPUQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x G $.
+    $d x H $.
+    $d x O $.
+    $d x P $.
+    $d x X $.
+    $d x Y $.
+    $d x .x. $.
+    $d x .xb $.
+    $d x .0. $.
+    $d x .0b $.
+    odeqodb.b $e |- X = ( Base ` G ) $.
+    odeqodb.o $e |- O = ( od ` G ) $.
+    odeqodb.t $e |- .x. = ( .g ` G ) $.
+    odeqodb.z $e |- .0. = ( 0g ` G ) $.
+    odeqodb.c $e |- Y = ( Base ` H ) $.
+    odeqodb.p $e |- P = ( od ` H ) $.
+    odeqodb.u $e |- .xb = ( .g ` H ) $.
+    odeqodb.y $e |- .0b = ( 0g ` H ) $.
+    $( Two elements of monoids have the same order exactly when the same
+       multipliers send them to the identity.  Compare ~ oddvdsnn0 .  Ported
+       from theorem "orderOf__eq__orderOf__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odeqodb $p |- ( ( ( G e. Mnd /\ A e. X ) /\ ( H e. Mnd /\ B e. Y ) ) ->
+        ( ( O ` A ) = ( P ` B ) <-> A. x e. NN0 ( ( x .x. A ) = .0. <-> ( x .xb
+        B ) = .0b ) ) ) $=
+      ( cmnd wcel wa cfv wceq cv cdvds wbr wb cn0 wral co simplr simprr dvdsext
+      odcl syl syl2anc simplll simpllr simpr oddvdsnn0 syl3anc simplrl ralbidva
+      simplrr bibi12d bitrd ) GUBUCZBJUCZUDZHUBUCZCKUCZUDZUDZBIUEZCDUEZUFZVQAUG
+      ZUHUIZVRVTUHUIZUJZAUKULZVTBFUMLUFZVTCEUMMUFZUJZAUKULVPVQUKUCZVRUKUCZVSWDU
+      JVPVKWHVJVKVOUNBGIJNOUQURVPVNWIVLVMVNUOCHDKRSUQURAVQVRUPUSVPWCWGAUKVPVTUK
+      UCZUDZWAWEWBWFWKVJVKWJWAWEUJVJVKVOWJUTVJVKVOWJVAVPWJVBZBFGVTIJLNOPQVCVDWK
+      VMVNWJWBWFUJVLVMVNWJVEVLVMVNWJVGWLCEHVTDKMRSTUAVCVDVHVFVI $.
+  $}
+
+  ${
+    $d n A $.
+    $d n G $.
+    $d n N $.
+    $d n O $.
+    $d n P $.
+    $d n X $.
+    $d n .x. $.
+    $d n .0. $.
+    odeqprmpw.b $e |- X = ( Base ` G ) $.
+    odeqprmpw.o $e |- O = ( od ` G ) $.
+    odeqprmpw.t $e |- .x. = ( .g ` G ) $.
+    odeqprmpw.z $e |- .0. = ( 0g ` G ) $.
+    $( If the multiple of a monoid element by ` ( P ^ N ) ` is not the
+       identity but the multiple by ` ( P ^ ( N + 1 ) ) ` is, for a prime ` P `
+       , then its order is ` ( P ^ ( N + 1 ) ) ` .  Ported from theorem
+       "orderOf__eq__prime__pow" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odeqprmpw $p |- ( ( ( G e. Mnd /\ A e. X /\ P e. Prime ) /\ ( N e. NN0
+        /\ ( ( P ^ N ) .x. A ) =/= .0. /\ ( ( P ^ ( N + 1 ) ) .x. A ) = .0. ) )
+        -> ( O ` A ) = ( P ^ ( N + 1 ) ) ) $=
+      ( vn wcel cn0 co wceq wbr syl ad2antrr cmnd cprime w3a wne c1 caddc wa cv
+      cexp cle cfv wrex cdvds simpr3 wb simpl1 simpl2 cn simpl3 prmnn peano2nn0
+      simpr1 nnnn0d oddvdsnn0 syl3anc mpbird wi cfz odlem2 elfznn dvdsprmpweqle
+      nnexpcld mpd simprr simprl clt wn simpr2 neneqd cuz cz nn0zd eluz syl2anc
+      simplr biimprd nnzd dvdsexp 3expia syld breq1d sylibrd sylibd mtod nn0red
+      ltnled nn0ltp1le mpbid letri3d mpbir2and oveq2d eqtrd ex rexlimdva ) DUAN
+      ZAGNZBUBNZUCZEONZBEUIPZACPZHUDZBEUEUFPZUIPZACPHQZUCZUGZMUHZXMUJRZAFUKZBXR
+      UIPZQZUGZMOULZXTXNQZXQXTXNUMRZYDXQYFXOXHXIXLXOUNZXQXEXFXNONYFXOUOXEXFXGXP
+      UPZXEXFXGXPUQZXQXNXQBXMXQXGBURNZXEXFXGXPUSZBUTZSXQXIXMONZXHXIXLXOVBZEVAZS
+      ZVLZVCACDXNFGHIJKLVDVEVFXQXGXTURNZYMYFYDVGYKXQXTUEXNVHPNZYRXQXFXNURNXOYSY
+      IYQYGACDXNFGHIJKLVIVEXTXNVJSYPXTBMXMVKVEVMXQYCYEMOXQXRONZUGZYCYEUUAYCUGZX
+      TYAXNUUAXSYBVNZUUBXRXMBUIUUBXRXMQXSXMXRUJRZUUAXSYBVOUUBEXRVPRZUUDUUBUUEXR
+      EUJRZVQUUBUUFXKHQZUUBXKHXQXLYTYCXHXIXLXOVRTVSUUBUUFXTXJUMRZUUGUUBUUFYAXJU
+      MRZUUHUUBUUFEXRVTUKNZUUIUUBUUJUUFUUBXRWANEWANUUJUUFUOUUBXRXQYTYCWEZWBUUBE
+      XQXIYTYCYNTZWBXREWCWDWFUUBBWANZYTUUJUUIVGUUBBUUBXGYJXQXGYTYCYKTYLSZWGUUKU
+      UMYTUUJUUIBXREWHWIWDWJUUBXTYAXJUMUUCWKWLUUBXEXFXJONUUHUUGUOXQXEYTYCYHTXQX
+      FYTYCYITUUBXJUUBBEUUNUULVLVCACDXJFGHIJKLVDVEWMWNUUBEXRUUBEUULWOUUBXRUUKWO
+      ZWPVFUUBXIYTUUEUUDUOUULUUKEXRWQWDWRUUBXRXMUUOUUBXMUUBXIYMUULYOSWOWSWTXAXB
+      XCXDVM $.
+  $}
+
+  ${
+    $d k A $.
+    $d m A $.
+    $d k G $.
+    $d m G $.
+    $d k O $.
+    $d m O $.
+    $d k P $.
+    $d m P $.
+    $d k X $.
+    $d m X $.
+    $d k .x. $.
+    $d m .x. $.
+    $d k .0. $.
+    $d m .0. $.
+    $d k m $.
+    odprmpwb.b $e |- X = ( Base ` G ) $.
+    odprmpwb.o $e |- O = ( od ` G ) $.
+    odprmpwb.t $e |- .x. = ( .g ` G ) $.
+    odprmpwb.z $e |- .0. = ( 0g ` G ) $.
+    $( The order of a monoid element is a power of the prime ` P ` exactly
+       when some multiple of it by a power of ` P ` is the identity.  Ported
+       from theorem "exists__orderOf__eq__prime__pow__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odprmpwb $p |- ( ( G e. Mnd /\ A e. X /\ P e. Prime ) -> ( E. k e. NN0
+        ( O ` A ) = ( P ^ k ) <-> E. m e. NN0 ( ( P ^ m ) .x. A ) = .0. ) ) $=
+      ( wcel cexp co wceq cn0 wa syl cmnd cprime w3a cfv wrex simpl2 odid oveq1
+      cv eqeq1d syl5ibcom simpr oveq2 oveq1d rspcev sylan ex syld rexlimdva cle
+      wbr cdvds wb simpll1 simpll2 simpll3 prmnn simplr nnexpcld nnnn0d syl3anc
+      cn oddvdsnn0 mpbird wi cfz odlem2 elfznn dvdsprmpweqle mpd reximi impbid
+      c1 ) FUANZAHNZBUBNZUCZAGUDZBDUIZOPZQZDRUEZBEUIZOPZACPZIQZERUEZWGWKWQDRWGW
+      IRNZSZWKWJACPZIQZWQWSWHACPZIQZWKXAWSWEXCWDWEWFWRUFACFGHIJKLMUGTWKXBWTIWHW
+      JACUHUJUKWSXAWQWSWRXAWQWGWRULWPXAEWIRWMWIQZWOWTIXDWNWJACWMWIBOUMUNUJUOUPU
+      QURUSWGWPWLERWGWMRNZSZWPWLXFWPSZWIWMUTVAZWKSZDRUEZWLXGWHWNVBVAZXJXGXKWPXF
+      WPULZXGWDWEWNRNXKWPVCWDWEWFXEWPVDWDWEWFXEWPVEZXGWNXGBWMXGWFBVLNWDWEWFXEWP
+      VFZBVGTWGXEWPVHZVIZVJACFWNGHIJKLMVMVKVNXGWFWHVLNZXEXKXJVOXNXGWHWCWNVPPNZX
+      QXGWEWNVLNWPXRXMXPXLACFWNGHIJKLMVQVKWHWNVRTXOWHBDWMVSVKVTXIWKDRXHWKULWATU
+      QUSWB $.
+  $}
+
+  ${
     $d x A $.  $d x G $.  $d x O $.  $d x X $.
     odcl2.1 $e |- X = ( Base ` G ) $.
     odcl2.2 $e |- O = ( od ` G ) $.

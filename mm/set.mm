@@ -231148,6 +231148,90 @@ $)
       EFGHIJKLUGUKUOSUHUIUJUGUOTUHUIUJUGUOUAUHUIUJUGUOUBULUMUNUCULUMUNUDUEUF $.
   $}
 
+  ${
+    latlelej1d.b $e |- B = ( Base ` K ) $.
+    latlelej1d.l $e |- .<_ = ( le ` K ) $.
+    latlelej1d.j $e |- .\/ = ( join ` K ) $.
+    latlelej1d.1 $e |- ( ph -> K e. Lat ) $.
+    latlelej1d.2 $e |- ( ph -> X e. B ) $.
+    latlelej1d.3 $e |- ( ph -> Y e. B ) $.
+    latlelej1d.4 $e |- ( ph -> Z e. B ) $.
+    latlelej1d.5 $e |- ( ph -> Z .<_ X ) $.
+    $( An element less than or equal to the first operand of a join is less
+       than or equal to the join (deduction form).  Ported from theorem
+       "le__sup__of__le__left" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latlelej1d $p |- ( ph -> Z .<_ ( X .\/ Y ) ) $=
+      ( co clat wcel syl3anc latjcl wbr latlej1 lattrd ) ABDEHFFGCQZIJLOMADRSZF
+      BSZGBSZUEBSLMNBCDFGIKUATPAUFUGUHFUEEUBLMNBCDEFGIJKUCTUD $.
+  $}
+
+  ${
+    latlelej2d.b $e |- B = ( Base ` K ) $.
+    latlelej2d.l $e |- .<_ = ( le ` K ) $.
+    latlelej2d.j $e |- .\/ = ( join ` K ) $.
+    latlelej2d.1 $e |- ( ph -> K e. Lat ) $.
+    latlelej2d.2 $e |- ( ph -> X e. B ) $.
+    latlelej2d.3 $e |- ( ph -> Y e. B ) $.
+    latlelej2d.4 $e |- ( ph -> Z e. B ) $.
+    latlelej2d.5 $e |- ( ph -> Z .<_ Y ) $.
+    $( An element less than or equal to the second operand of a join is less
+       than or equal to the join (deduction form).  Ported from theorem
+       "le__sup__of__le__right" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latlelej2d $p |- ( ph -> Z .<_ ( X .\/ Y ) ) $=
+      ( co clat wcel syl3anc latjcl wbr latlej2 lattrd ) ABDEHGFGCQZIJLONADRSZF
+      BSZGBSZUEBSLMNBCDFGIKUATPAUFUGUHGUEEUBLMNBCDEFGIJKUCTUD $.
+  $}
+
+  ${
+    latmlele1d.b $e |- B = ( Base ` K ) $.
+    latmlele1d.l $e |- .<_ = ( le ` K ) $.
+    latmlele1d.m $e |- ./\ = ( meet ` K ) $.
+    latmlele1d.1 $e |- ( ph -> K e. Lat ) $.
+    latmlele1d.2 $e |- ( ph -> X e. B ) $.
+    latmlele1d.3 $e |- ( ph -> Y e. B ) $.
+    latmlele1d.4 $e |- ( ph -> Z e. B ) $.
+    latmlele1d.5 $e |- ( ph -> X .<_ Z ) $.
+    $( A meet is less than or equal to any element that its first operand is
+       less than or equal to (deduction form).  Ported from theorem
+       "inf__le__of__left__le" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmlele1d $p |- ( ph -> ( X ./\ Y ) .<_ Z ) $=
+      ( co clat wcel syl3anc latmcl wbr latmle1 lattrd ) ABCDFGEQZFHIJLACRSZFBS
+      ZGBSZUEBSLMNBCEFGIKUATMOAUFUGUHUEFDUBLMNBCDEFGIJKUCTPUD $.
+  $}
+
+  ${
+    latmlele2d.b $e |- B = ( Base ` K ) $.
+    latmlele2d.l $e |- .<_ = ( le ` K ) $.
+    latmlele2d.m $e |- ./\ = ( meet ` K ) $.
+    latmlele2d.1 $e |- ( ph -> K e. Lat ) $.
+    latmlele2d.2 $e |- ( ph -> X e. B ) $.
+    latmlele2d.3 $e |- ( ph -> Y e. B ) $.
+    latmlele2d.4 $e |- ( ph -> Z e. B ) $.
+    latmlele2d.5 $e |- ( ph -> Y .<_ Z ) $.
+    $( A meet is less than or equal to any element that its second operand
+       is less than or equal to (deduction form).  Ported from theorem
+       "inf__le__of__right__le" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmlele2d $p |- ( ph -> ( X ./\ Y ) .<_ Z ) $=
+      ( co clat wcel syl3anc latmcl wbr latmle2 lattrd ) ABCDFGEQZGHIJLACRSZFBS
+      ZGBSZUEBSLMNBCEFGIKUATNOAUFUGUHUEGDUBLMNBCDEFGIJKUCTPUD $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

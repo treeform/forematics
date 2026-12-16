@@ -240,6 +240,32 @@ Ported after `idomringd`, which comes after `Domn`, `IDomn`, `NzRing` and `CRing
 | `neg_pow_two`, `neg_one_pow_two`, `pow_two_sub_pow_two` | covered | Aliases of the ported `ringnegsq`, `ringneg1sq`, `crngsqsubsq`. |
 | `eq_or_eq_neg_of_sq_eq_sq`, `sq_ne_one_iff` | reverse | Of the ported `idomsqeqsqor`, `domnsqeq1`. |
 
+## Divisibility in rings (`Mathlib.Algebra.Divisibility.*`, `GroupWithZero.Divisibility`, `Ring.Divisibility.Basic`)
+
+set.mm's `X .|| Y` means `E. z e. B ( z .x. X ) = Y`, a left multiple. That is
+Mathlib's `RightDvd`; Mathlib's `∣` is `( ||r ` ( oppR ` R ) )`. The ports keep
+each Mathlib statement with `.||` in place of `∣` where that is true for left
+multiples in any ring, and assume `CRing` where the literal form puts the
+multiplier on the right.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `dvd_refl`, `dvd_trans` | exists | `dvdsrid`, `dvdsrtr` |
+| `dvd_mul_left`, `mul_dvd_mul_right` | exists | `dvdsrmul`, `dvdsrmul1` |
+| `dvd_zero`, `zero_dvd_iff` | exists | `dvdsr01`, `dvdsr02` |
+| `eq_zero_of_zero_dvd`, `Dvd.intro_left`, `dvd_def` | reverse | One direction of `dvdsr02`, `dvdsr2`. |
+| `isUnit_iff_dvd_one`, `isUnit_of_dvd_unit` | exists | `crngunit`, `dvdsunit` |
+| `Units.coe_dvd`, `Units.dvd_mul_left`, `Units.mul_left_dvd` | covered | The `IsUnit` forms were ported as `unitdvdsr`, `dvdsrmulunit`, `unitmuldvdsr`. |
+| `dvd_mul_right`, `dvd_mul_of_dvd_left`, `dvd_of_mul_right_dvd`, `mul_dvd_mul_left`, `IsUnit.dvd_mul_right`, `IsUnit.mul_right_dvd` | open | False for left multiples in a noncommutative ring. In a `CRing` they are the ported or existing ones with `crngcom` applied. |
+| `dvd_iff_dvd_of_dvd_sub` | open | From the ported `dvdsraddr` and `grpnpcan`. |
+| `mul_dvd_mul_iff_left`, `mul_dvd_mul_iff_right` | open | Need `Domn`, which comes after the anchor used. |
+| `mul_dvd_left_iff_isUnit`, `mul_dvd_right_iff_isUnit`, `GroupWithZero.dvd_iff` | open | Need `IDomn` or `DivRing`, so a later anchor. |
+| `dvd_pow`, `dvd_pow_self`, `pow_dvd_pow`, `pow_dvd_pow_of_dvd` | open | Need ring powers through `mulGrp`; the last needs induction. |
+| `dvd_antisymm`, `eq_of_forall_dvd` | blocked | Need a ring whose only unit is 1. |
+| `IsRelPrime`, `IsPrimal`, `DvdNotUnit` lemmas | blocked | No such definitions in set.mm. |
+| associated elements, `Irreducible` and `Prime` lemmas | open | Associates and ring primes exist only in mathboxes. Irreducibles (`isirred`, `irred…`) were not compared with Mathlib. |
+| `op_dvd_op_iff` | open | Would relate `.||` to the opposite ring's divisibility. |
+
 ## Ring units and division (`Mathlib.Algebra.Group.Units.*`, `Mathlib.Algebra.Ring.Units`)
 
 | Mathlib | Status | Note |

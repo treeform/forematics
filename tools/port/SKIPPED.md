@@ -1097,6 +1097,27 @@ present. Many Mathlib names are now `sdiff_*`.
 | `sUnion_union`, `sInter_union`, `sUnion_pair`, `sUnion_subset_iff`, `subset_sInter_iff` | exists | `uniun`, `intun`, `unipr`, `unissb`, `ssint` |
 | `prod_inter_prod`, `prod_union`, `prod_diff_prod`, `prod_eq_empty_iff`, `prod_subset_prod_iff'` | exists | `inxp`, `xpundi`, `difxp`, `xpeq0`, `ssxpb` |
 
+## Integer divisibility, gcd, lcm, coprimality, primes, parity (`Data.Nat.GCD.Basic`, `Algebra.GCDMonoid.Basic`, `RingTheory.Coprime.*`, `Data.Nat.Prime.*`)
+
+Ported in `agent_ntgcd.py` (anchor `cncongr2`) and `agent_ntprm.py` (anchor
+`expnprm`), in deduction form over the integers. set.mm is very dense here;
+the gaps were in `lcm` (a thin section), in iff forms where only one direction
+existed, and in prime powers.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `gcd_comm`, `gcd_assoc`, `gcd_eq_zero_iff`, `gcd_mul_left`, `gcd_mul_lcm`, `gcd_neg`, `gcd_eq_left_iff`, `gcd_mul_dvd_mul_gcd` | exists | `gcdcom`, `gcdass`, `gcdeq0`, `mulgcd`, `lcmgcd`, `gcdneg`, `gcdzeq`, `mulgcddvds` |
+| `Nat.gcd_right_comm`, `Nat.Coprime.dvd_mul_right` | exists in a mathbox | `gcd32`, `coprmdvdsb` |
+| commuted siblings of the ported lemmas (`gcd_gcd_gcd_left`, `gcd_pow_right_dvd_pow_gcd`, `gcd_eq_of_dvd_sub_left`, `dvd_lcm_of_dvd_right`, `lcm_eq_right_iff`, `IsCoprime.mul_left_iff`) | covered | |
+| `lcm_comm`, `lcm_assoc`, `lcm_dvd_iff`, `dvd_lcm_left`, `lcm_eq_zero_iff`, `lcm_same`, `lcm_neg` | exists | `lcmcom`, `lcmass`, `lcmdvdsb`, `dvdslcm`, `lcmeq0`, `lcmid`, `lcmneg` |
+| `lcm_mul_left`, `lcm_mul_right` | open | Needs a zero case split and division, about 45 steps. |
+| `IsCoprime.mul_dvd`, `dvd_of_dvd_mul_left`, `mul_left`, `pow`, `Nat.Coprime.of_dvd_left`, `Nat.coprime_pow_left_iff` | exists | `coprmdvds2`, `coprmdvds`, `rpmul`, `rpexp12i`, `rpdvds`, `rpexp` |
+| `IsCoprime.add_mul_*`, `Nat.coprime_add_*` | covered | `gcdaddm`, `gcdadd`, and the ported `gcdcongrd`. |
+| `Nat.Prime.eq_one_or_self_of_dvd`, `two_le`, `dvd_mul`, `dvd_of_dvd_pow`, `eq_two_or_odd`, `coprime_iff_not_dvd`, `coprime_primes`, `exists_prime_and_dvd`, `exists_infinite_primes`, `not_prime_mul` | exists | `dvdsprime`, `prmuz2`, `euclemma`, `prmdvdsexp`, `prm2orodd`, `coprm`, `prmrp`, `exprmfct`, `prmunb`, `nprm` |
+| `Nat.Prime.mul_eq_prime_sq_iff`, `Nat.dvd_prime_pow`, `Nat.eq_or_coprime_of_le_prime`, `minFac` lemmas | open | Not done; check `dvdsprmpweq` first. |
+| `Int.even_mul`, `even_add_one`, `even_or_odd` | exists | `euclemma` with `2prm`, `oddp1even`, `zeo5` |
+| `Int.even_add`, `Int.even_sub`, `Int.odd_sub`, `Int.odd_pow` | open | Iff forms are absent. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

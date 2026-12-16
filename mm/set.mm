@@ -266824,6 +266824,325 @@ $)
   $}
 
   ${
+    $d x y R $.
+    $d x y S $.
+    $d x y T $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y $.
+    xpsfstghm.t $e |- T = ( R Xs. S ) $.
+    xpsfstghm.x $e |- X = ( Base ` R ) $.
+    xpsfstghm.y $e |- Y = ( Base ` S ) $.
+    $( The projection of a binary product of groups onto its first factor is
+       a group homomorphism.  This ports the construction "MonoidHom.fst" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Prod).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpsfstghm $p |- ( ( R e. Grp /\ S e. Grp ) -> ( 1st |` ( X X. Y ) ) e.
+        ( T GrpHom R ) ) $=
+      ( cgrp wcel wa cplusg cfv c1st eqid co cop wceq syl cmnd vx vy cxp xpsgrp
+      cres cbs simpl wf f1stres a1i simpr xpsbas feq2d mpbid c2nd simprl adantr
+      cv eleqtrrd 1st2nd2 simprr oveq12d grpmnd xp1st xp2nd mndcl syl3anc eqtrd
+      xpsadd opelxpd eqeltrd fvres fveq2d op1stg syl2anc eqtr4d isghmd ) AIJZBI
+      JZKZUAUBCLMZALMZCANDEUCZUEZCUFMZDWEOGWAOZWBOZABCFUDVRVSUGZVTWCDWDUHZWEDWD
+      UHWIVTDEUIUJVTWCWEDWDVTABCIIDEFGHWHVRVSUKZULZUMUNVTUAURZWEJZUBURZWEJZKZKZ
+      WLWNWAPZWDMZWLNMZWNNMZWBPZWLWDMZWNWDMZWBPWQWSXBWLUOMZWNUOMZBLMZPZQZNMZXBW
+      QWSWRNMZXJWQWRWCJWSXKRWQWRXIWCWQWRWTXEQZXAXFQZWAPXIWQWLXLWNXMWAWQWLWCJZWL
+      XLRWQWLWEWCVTWMWOUPVTWCWERWPWKUQZUSZWLDEUTSWQWNWCJZWNXMRWQWNWEWCVTWMWOVAX
+      OUSZWNDEUTSVBWQWTXEXAXFABWACWBXGTTDEFGHWQVRATJZVTVRWPWHUQAVCSZWQVSBTJZVTV
+      SWPWJUQBVCSZWQXNWTDJZXPWLDEVDSZWQXNXEEJZXPWLDEVESZWQXQXADJZXRWNDEVDSZWQXQ
+      XFEJZXRWNDEVESZWQXSYCYGXBDJZXTYDYHDWBAWTXAGWGVFVGZWQYAYEYIXHEJZYBYFYJEXGB
+      XEXFHXGOZVFVGZWGYNWFVIVHZWQXBXHDEYLYOVJVKWRWCNVLSWQWRXINYPVMVHWQYKYMXJXBR
+      YLYOXBXHDEVNVOVHWQXCWTXDXAWBWQXNXCWTRXPWLWCNVLSWQXQXDXARXRWNWCNVLSVBVPVQ
+      $.
+  $}
+
+  ${
+    $d x y R $.
+    $d x y S $.
+    $d x y T $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y $.
+    xpssndghm.t $e |- T = ( R Xs. S ) $.
+    xpssndghm.x $e |- X = ( Base ` R ) $.
+    xpssndghm.y $e |- Y = ( Base ` S ) $.
+    $( The projection of a binary product of groups onto its second factor
+       is a group homomorphism.  This ports the construction "MonoidHom.snd" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Prod).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpssndghm $p |- ( ( R e. Grp /\ S e. Grp ) -> ( 2nd |` ( X X. Y ) ) e.
+        ( T GrpHom S ) ) $=
+      ( cgrp wcel wa cplusg cfv c2nd eqid co cop wceq syl cmnd vx vy cxp xpsgrp
+      cres cbs simpr wf f2ndres a1i simpl xpsbas feq2d mpbid c1st simprl adantr
+      cv eleqtrrd 1st2nd2 simprr oveq12d grpmnd xp1st xp2nd mndcl syl3anc eqtrd
+      xpsadd opelxpd eqeltrd fvres fveq2d op2ndg syl2anc eqtr4d isghmd ) AIJZBI
+      JZKZUAUBCLMZBLMZCBNDEUCZUEZCUFMZEWEOHWAOZWBOZABCFUDVRVSUGZVTWCEWDUHZWEEWD
+      UHWIVTDEUIUJVTWCWEEWDVTABCIIDEFGHVRVSUKZWHULZUMUNVTUAURZWEJZUBURZWEJZKZKZ
+      WLWNWAPZWDMZWLNMZWNNMZWBPZWLWDMZWNWDMZWBPWQWSWLUOMZWNUOMZALMZPZXBQZNMZXBW
+      QWSWRNMZXJWQWRWCJWSXKRWQWRXIWCWQWRXEWTQZXFXAQZWAPXIWQWLXLWNXMWAWQWLWCJZWL
+      XLRWQWLWEWCVTWMWOUPVTWCWERWPWKUQZUSZWLDEUTSWQWNWCJZWNXMRWQWNWEWCVTWMWOVAX
+      OUSZWNDEUTSVBWQXEWTXFXAABWACXGWBTTDEFGHWQVRATJZVTVRWPWJUQAVCSZWQVSBTJZVTV
+      SWPWHUQBVCSZWQXNXEDJZXPWLDEVDSZWQXNWTEJZXPWLDEVESZWQXQXFDJZXRWNDEVDSZWQXQ
+      XAEJZXRWNDEVESZWQXSYCYGXHDJZXTYDYHDXGAXEXFGXGOZVFVGZWQYAYEYIXBEJZYBYFYJEW
+      BBWTXAHWGVFVGZYLWGWFVIVHZWQXHXBDEYMYOVJVKWRWCNVLSWQWRXINYPVMVHWQYKYNXJXBR
+      YMYOXHXBDEVNVOVHWQXCWTXDXAWBWQXNXCWTRXPWLWCNVLSWQXQXDXARXRWNWCNVLSVBVPVQ
+      $.
+  $}
+
+  ${
+    $d u v x R $.
+    $d u v x S $.
+    $d u v x T $.
+    $d u v x X $.
+    $d u v x Y $.
+    $d u v x $.
+    xpsinlghm.t $e |- T = ( R Xs. S ) $.
+    xpsinlghm.x $e |- X = ( Base ` R ) $.
+    xpsinlghm.y $e |- Y = ( Base ` S ) $.
+    $( The embedding of the first factor into a binary product of groups,
+       pairing with the identity of the other factor, is a group homomorphism.
+       This ports the construction "MonoidHom.inl" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsinlghm $p |- ( ( R e. Grp /\ S e. Grp ) -> ( x e. X |-> <. x , ( 0g
+        ` S ) >. ) e. ( R GrpHom T ) ) $=
+      ( cgrp wcel wa cfv cop eqid simpr syl co cvv wceq vu vv cplusg cv c0g cbs
+      simpl xpsgrp cxp wf grpidcl adantr opelxpd fmptd xpsbas feq3d mpbid eqidd
+      cmpt opeq1d cmnd grpmnd simprl simprr syl3anc opex fvmptd oveq12d mndidcl
+      mndcl a1i xpsadd eqtrd mndlid syl2anc opeq2d eqtr4d isghmd ) BJKZCJKZLZUA
+      UBBUCMZDUCMZBDAEAUDZCUEMZNZUSZEDUFMZHWHOWBOZWCOZVSVTUGZBCDGUHWAEEFUIZWGUJ
+      EWHWGUJWAAEWFWLWGWAWDEKZLWDWEEFWAWMPWAWEFKZWMWAVTWNVSVTPZFCWEIWEOZUKQULUM
+      WGOUNWAWLWHWGEWABCDJJEFGHIWKWOUOUPUQWAUAUDZEKZUBUDZEKZLZLZWQWSWBRZWGMXCWE
+      NZWQWGMZWSWGMZWCRZXBAXCWFXDEWGSXBWGURZXBWDXCTZLWDXCWEXBXIPUTXBBVAKZWRWTXC
+      EKXBVSXJWAVSXAWKULBVBQZWAWRWTVCZWAWRWTVDZEWBBWQWSHWIVJVEZXDSKXBXCWEVFVKVG
+      XBXGXCWEWECUCMZRZNZXDXBXGWQWENZWSWENZWCRXQXBXEXRXFXSWCXBAWQWFXREWGSXHXBWD
+      WQTZLWDWQWEXBXTPUTXLXRSKXBWQWEVFVKVGXBAWSWFXSEWGSXHXBWDWSTZLWDWSWEXBYAPUT
+      XMXSSKXBWSWEVFVKVGVHXBWQWEWSWEBCWCDWBXOVAVAEFGHIXKXBVTCVAKZWAVTXAWOULCVBQ
+      ZXLXBYBWNYCFCWEIWPVIQZXMYDXNXBYBWNWNXPFKYCYDYDFXOCWEWEIXOOZVJVEWIYEWJVLVM
+      XBXPWEXCXBYBWNXPWETYCYDFXOCWEWEIYEWPVNVOVPVMVQVR $.
+  $}
+
+  ${
+    $d u v x R $.
+    $d u v x S $.
+    $d u v x T $.
+    $d u v x X $.
+    $d u v x Y $.
+    $d u v x $.
+    xpsinrghm.t $e |- T = ( R Xs. S ) $.
+    xpsinrghm.x $e |- X = ( Base ` R ) $.
+    xpsinrghm.y $e |- Y = ( Base ` S ) $.
+    $( The embedding of the second factor into a binary product of groups,
+       pairing with the identity of the other factor, is a group homomorphism.
+       This ports the construction "MonoidHom.inr" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsinrghm $p |- ( ( R e. Grp /\ S e. Grp ) -> ( x e. Y |-> <. ( 0g ` R
+        ) , x >. ) e. ( S GrpHom T ) ) $=
+      ( cgrp wcel wa cfv cop eqid simpr syl co cvv wceq vu vv cplusg c0g cv cbs
+      xpsgrp cxp wf simpl grpidcl adantr opelxpd fmptd xpsbas feq3d mpbid eqidd
+      cmpt opeq2d cmnd grpmnd simprl simprr syl3anc opex fvmptd oveq12d mndidcl
+      mndcl a1i xpsadd eqtrd mndlid syl2anc opeq1d eqtr4d isghmd ) BJKZCJKZLZUA
+      UBCUCMZDUCMZCDAFBUDMZAUEZNZUSZFDUFMZIWHOWBOZWCOZVSVTPZBCDGUGWAFEFUHZWGUIF
+      WHWGUIWAAFWFWLWGWAWEFKZLWDWEEFWAWDEKZWMWAVSWNVSVTUJZEBWDHWDOZUKQULWAWMPUM
+      WGOUNWAWLWHWGFWABCDJJEFGHIWOWKUOUPUQWAUAUEZFKZUBUEZFKZLZLZWQWSWBRZWGMWDXC
+      NZWQWGMZWSWGMZWCRZXBAXCWFXDFWGSXBWGURZXBWEXCTZLWEXCWDXBXIPUTXBCVAKZWRWTXC
+      FKXBVTXJWAVTXAWKULCVBQZWAWRWTVCZWAWRWTVDZFWBCWQWSIWIVJVEZXDSKXBWDXCVFVKVG
+      XBXGWDWDBUCMZRZXCNZXDXBXGWDWQNZWDWSNZWCRXQXBXEXRXFXSWCXBAWQWFXRFWGSXHXBWE
+      WQTZLWEWQWDXBXTPUTXLXRSKXBWDWQVFVKVGXBAWSWFXSFWGSXHXBWEWSTZLWEWSWDXBYAPUT
+      XMXSSKXBWDWSVFVKVGVHXBWDWQWDWSBCWCDXOWBVAVAEFGHIXBVSBVAKZWAVSXAWOULBVBQZX
+      KXBYBWNYCEBWDHWPVIQZXLYDXMXBYBWNWNXPEKYCYDYDEXOBWDWDHXOOZVJVEXNYEWIWJVLVM
+      XBXPWDXCXBYBWNXPWDTYCYDEXOBWDWDHYEWPVNVOVPVMVQVR $.
+  $}
+
+  ${
+    $d u v x B $.
+    $d u v x F $.
+    $d u v x G $.
+    $d u v x R $.
+    $d u v x S $.
+    $d u v x T $.
+    $d u v x U $.
+    $d u v x X $.
+    $d u v x Y $.
+    $d u v x $.
+    xpsprdghm.t $e |- T = ( R Xs. S ) $.
+    xpsprdghm.x $e |- X = ( Base ` R ) $.
+    xpsprdghm.y $e |- Y = ( Base ` S ) $.
+    xpsprdghm.b $e |- B = ( Base ` U ) $.
+    $( Two group homomorphisms with a common domain combine into a group
+       homomorphism into the binary product, mapping ` x ` to the pair of its
+       images.  This ports the construction "MonoidHom.prod" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsprdghm $p |- ( ( F e. ( U GrpHom R ) /\ G e. ( U GrpHom S ) ) -> ( x
+        e. B |-> <. ( F ` x ) , ( G ` x ) >. ) e. ( U GrpHom T ) ) $=
+      ( co wcel wa cfv cgrp adantr vu vv cghm cplusg cv cop cmpt cbs eqid simpl
+      ghmgrp1 syl ghmgrp2 simpr xpsgrp syl2anc cxp ghmf ffvelcdmd opelxpd fmptd
+      wf xpsbas feq3d mpbid cvv eqidd wceq fveq2d opeq12d simprl simprr syl3anc
+      grpcl opex a1i fvmptd ghmlin eqtrd oveq12d xpsadd eqtr4d isghmd ) GFCUCOP
+      ZHFDUCOPZQZUAUBFUDRZEUDRZFEABAUEZGRZWIHRZUFZUGZBEUHRZNWNUIWGUIZWHUIZWFWDF
+      SPZWDWEUJZFCGUKULZWFCSPZDSPZESPWFWDWTWRFCGUMULZWFWEXAWDWEUNZFDHUMULZCDEKU
+      OUPWFBIJUQZWMVBBWNWMVBWFABWLXEWMWFWIBPZQZWJWKIJXGBIWIGWFBIGVBZXFWFWDXHWRF
+      CGBINLURULZTWFXFUNZUSXGBJWIHWFBJHVBZXFWFWEXKXCFDHBJNMURULZTXJUSUTWMUIVAWF
+      XEWNWMBWFCDESSIJKLMXBXDVCVDVEWFUAUEZBPZUBUEZBPZQZQZXMXOWGOZWMRZXMGRZXOGRZ
+      CUDRZOZXMHRZXOHRZDUDRZOZUFZXMWMRZXOWMRZWHOZXRXTXSGRZXSHRZUFZYIXRAXSWLYOBW
+      MVFXRWMVGZXRWIXSVHZQZWJYMWKYNYRWIXSGXRYQUNZVIYRWIXSHYSVIVJXRWQXNXPXSBPWFW
+      QXQWSTWFXNXPVKZWFXNXPVLZBWGFXMXONWOVNVMYOVFPXRYMYNVOVPVQXRYMYDYNYHXRWDXNX
+      PYMYDVHWFWDXQWRTYTUUAWGYCFCXMGXOBNWOYCUIZVRVMXRWEXNXPYNYHVHWFWEXQXCTYTUUA
+      WGYGFDXMHXOBNWOYGUIZVRVMVJVSXRYLYAYEUFZYBYFUFZWHOYIXRYJUUDYKUUEWHXRAXMWLU
+      UDBWMVFYPXRWIXMVHZQZWJYAWKYEUUGWIXMGXRUUFUNZVIUUGWIXMHUUHVIVJYTUUDVFPXRYA
+      YEVOVPVQXRAXOWLUUEBWMVFYPXRWIXOVHZQZWJYBWKYFUUJWIXOGXRUUIUNZVIUUJWIXOHUUK
+      VIVJUUAUUEVFPXRYBYFVOVPVQVTXRYAYEYBYFCDWHEYCYGSSIJKLMWFWTXQXBTZWFXAXQXDTZ
+      XRBIXMGWFXHXQXITZYTUSZXRBJXMHWFXKXQXLTZYTUSZXRBIXOGUUNUUAUSZXRBJXOHUUPUUA
+      USZXRWTYAIPYBIPYDIPUULUUOUURIYCCYAYBLUUBVNVMXRXAYEJPYFJPYHJPUUMUUQUUSJYGD
+      YEYFMUUCVNVMUUBUUCWPWAVSWBWC $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y F $.
+    $d x y G $.
+    $d x y R $.
+    $d x y S $.
+    $d x y T $.
+    $d x y U $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y $.
+    xpsfstprd.t $e |- T = ( R Xs. S ) $.
+    xpsfstprd.x $e |- X = ( Base ` R ) $.
+    xpsfstprd.y $e |- Y = ( Base ` S ) $.
+    xpsfstprd.b $e |- B = ( Base ` U ) $.
+    $( Composing the paired homomorphism of ~ xpsprdghm with the first
+       projection gives back ` F ` .  Ported from theorem
+       "MonoidHom.fst__comp__prod" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsfstprd $p |- ( ( F e. ( U GrpHom R ) /\ G e. ( U GrpHom S ) ) -> ( (
+        1st |` ( X X. Y ) ) o. ( x e. B |-> <. ( F ` x ) , ( G ` x ) >. ) ) = F
+        ) $=
+      ( vy wcel wa cfv wf wceq cghm co c1st cxp cres cv cmpt ccom f1stres simpl
+      cop a1i ghmf syl adantr simpr ffvelcdmd opelxpd eqid fmptd fcompt syl2anc
+      cvv eqidd fveq2d opeq12d opex fvmptd fvres eqtrd op1stg mpteq2dva wfn ffn
+      dffn5 sylib eqtr4d ) GFCUAUBPZHFDUAUBPZQZUCIJUDZUEZABAUFZGRZWCHRZUKZUGZUH
+      ZOBOUFZGRZUGZGVTWHOBWIWGRZWBRZUGZWKVTWAIWBSZBWAWGSWHWNTWOVTIJUIULVTABWFWA
+      WGVTWCBPZQZWDWEIJWQBIWCGVTBIGSZWPVTVRWRVRVSUJFCGBINLUMUNZUOVTWPUPZUQWQBJW
+      CHVTBJHSZWPVTVSXAVRVSUPFDHBJNMUMUNZUOWTUQURWGUSUTOWBWGBWAIVAVBVTOBWMWJVTW
+      IBPZQZWMWJWIHRZUKZUCRZWJXDWMXFWBRZXGXDWLXFWBXDAWIWFXFBWGVCXDWGVDXDWCWITZQ
+      ZWDWJWEXEXJWCWIGXDXIUPZVEXJWCWIHXKVEVFVTXCUPZXFVCPXDWJXEVGULVHVEXDXFWAPXH
+      XGTXDWJXEIJXDBIWIGVTWRXCWSUOXLUQZXDBJWIHVTXAXCXBUOXLUQZURXFWAUCVIUNVJXDWJ
+      IPXEJPXGWJTXMXNWJXEIJVKVBVJVLVJVTGBVMZGWKTVTWRXOWSBIGVNUNOBGVOVPVQ $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y F $.
+    $d x y G $.
+    $d x y R $.
+    $d x y S $.
+    $d x y T $.
+    $d x y U $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y $.
+    xpssndprd.t $e |- T = ( R Xs. S ) $.
+    xpssndprd.x $e |- X = ( Base ` R ) $.
+    xpssndprd.y $e |- Y = ( Base ` S ) $.
+    xpssndprd.b $e |- B = ( Base ` U ) $.
+    $( Composing the paired homomorphism of ~ xpsprdghm with the second
+       projection gives back ` G ` .  Ported from theorem
+       "MonoidHom.snd__comp__prod" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpssndprd $p |- ( ( F e. ( U GrpHom R ) /\ G e. ( U GrpHom S ) ) -> ( (
+        2nd |` ( X X. Y ) ) o. ( x e. B |-> <. ( F ` x ) , ( G ` x ) >. ) ) = G
+        ) $=
+      ( vy wcel wa cfv wf wceq cghm co c2nd cxp cres cv cmpt ccom f2ndres simpl
+      cop a1i ghmf syl adantr simpr ffvelcdmd opelxpd eqid fmptd fcompt syl2anc
+      cvv eqidd fveq2d opeq12d opex fvmptd fvres eqtrd op2ndg mpteq2dva wfn ffn
+      dffn5 sylib eqtr4d ) GFCUAUBPZHFDUAUBPZQZUCIJUDZUEZABAUFZGRZWCHRZUKZUGZUH
+      ZOBOUFZHRZUGZHVTWHOBWIWGRZWBRZUGZWKVTWAJWBSZBWAWGSWHWNTWOVTIJUIULVTABWFWA
+      WGVTWCBPZQZWDWEIJWQBIWCGVTBIGSZWPVTVRWRVRVSUJFCGBINLUMUNZUOVTWPUPZUQWQBJW
+      CHVTBJHSZWPVTVSXAVRVSUPFDHBJNMUMUNZUOWTUQURWGUSUTOWBWGBWAJVAVBVTOBWMWJVTW
+      IBPZQZWMWIGRZWJUKZUCRZWJXDWMXFWBRZXGXDWLXFWBXDAWIWFXFBWGVCXDWGVDXDWCWITZQ
+      ZWDXEWEWJXJWCWIGXDXIUPZVEXJWCWIHXKVEVFVTXCUPZXFVCPXDXEWJVGULVHVEXDXFWAPXH
+      XGTXDXEWJIJXDBIWIGVTWRXCWSUOXLUQZXDBJWIHVTXAXCXBUOXLUQZURXFWAUCVIUNVJXDXE
+      IPWJJPXGWJTXMXNXEWJIJVKVBVJVLVJVTHBVMZHWKTVTXAXOXBBJHVNUNOBHVOVPVQ $.
+  $}
+
+  ${
+    $d x y R $.
+    $d x y S $.
+    $d x y T $.
+    $d x y $.
+    xpscmn.t $e |- T = ( R Xs. S ) $.
+    $( The binary product of commutative monoids is a commutative monoid.
+       This ports the instance "Prod.instCommMonoid" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  Compare ~ xpsmnd .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpscmn $p |- ( ( R e. CMnd /\ S e. CMnd ) -> T e. CMnd ) $=
+      ( vx vy ccmn wcel cbs cfv cplusg eqid cmnd syl co cop mndcl syl3anc eqtrd
+      wceq wa cxp simpl simpr xpsbas eqidd cmnmnd xpsmnd syl2anc w3a c1st simp2
+      c2nd 1st2nd2 simp3 oveq12d simp1 xp1st xp2nd xpsadd cmncom opeq12d eqtr4d
+      cv iscmnd ) AGHZBGHZUAZEFAIJZBIJZUBZCKJZCVHABCGGVIVJDVILZVJLZVFVGUCZVFVGU
+      DZUEVHVLUFVHAMHZBMHZCMHVHVFVQVOAUGZNVHVGVRVPBUGZNABCDUHUIVHEVDZVKHZFVDZVK
+      HZUJZWAWCVLOZWCUKJZWAUKJZAKJZOZWCUMJZWAUMJZBKJZOZPZWCWAVLOZWEWFWHWGWIOZWL
+      WKWMOZPZWOWEWFWHWLPZWGWKPZVLOWSWEWAWTWCXAVLWEWBWAWTTVHWBWDULZWAVIVJUNNZWE
+      WDWCXATVHWBWDUOZWCVIVJUNNZUPWEWHWLWGWKABVLCWIWMMMVIVJDVMVNWEVFVQWEVHVFVHW
+      BWDUQZVONZVSNZWEVGVRWEVHVGXFVPNZVTNZWEWBWHVIHZXBWAVIVJURNZWEWBWLVJHZXBWAV
+      IVJUSNZWEWDWGVIHZXDWCVIVJURNZWEWDWKVJHZXDWCVIVJUSNZWEVQXKXOWQVIHXHXLXPVIW
+      IAWHWGVMWILZQRWEVRXMXQWRVJHXJXNXRVJWMBWLWKVNWMLZQRXSXTVLLZUTSWEWQWJWRWNWE
+      VFXKXOWQWJTXGXLXPVIWIAWHWGVMXSVARWEVGXMXQWRWNTXIXNXRVJWMBWLWKVNXTVARVBSWE
+      WPXAWTVLOWOWEWCXAWAWTVLXEXCUPWEWGWKWHWLABVLCWIWMMMVIVJDVMVNXHXJXPXRXLXNWE
+      VQXOXKWJVIHXHXPXLVIWIAWGWHVMXSQRWEVRXQXMWNVJHXJXRXNVJWMBWKWLVNXTQRXSXTYAU
+      TSVCVE $.
+  $}
+
+  ${
+    xpsabl.t $e |- T = ( R Xs. S ) $.
+    $( The binary product of Abelian groups is an Abelian group.  This ports
+       the instance "Prod.instCommGroup" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  Compare ~ xpsgrp .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpsabl $p |- ( ( R e. Abel /\ S e. Abel ) -> T e. Abel ) $=
+      ( cabl wcel cgrp ccmn simpl ablgrp syl simpr xpsgrp syl2anc ablcmn xpscmn
+      wa isabl sylanbrc ) AEFZBEFZQZCGFZCHFZCEFUBAGFZBGFZUCUBTUETUAIZAJKUBUAUFT
+      UALZBJKABCDMNUBAHFZBHFZUDUBTUIUGAOKUBUAUJUHBOKABCDPNCRS $.
+  $}
+
+  ${
     cmnmndd.1 $e |- ( ph -> G e. CMnd ) $.
     $( A commutative monoid is a monoid.  (Contributed by SN, 1-Jun-2024.) $)
     cmnmndd $p |- ( ph -> G e. Mnd ) $=

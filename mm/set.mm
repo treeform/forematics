@@ -147567,6 +147567,90 @@ $)
       VFFFUDAVAAVAVDRAVAVEUEUFUGUHABSTCSTUTURUADEBCUIUJULUPUQUKUM $.
   $}
 
+  ${
+    lerec1negd.a $e |- ( ph -> A e. RR ) $.
+    lerec1negd.b $e |- ( ph -> B e. RR ) $.
+    lerec1negd.na $e |- ( ph -> A < 0 ) $.
+    lerec1negd.nb $e |- ( ph -> B < 0 ) $.
+    $( For negative reals, ` ( 1 / A ) <_ B ` iff ` ( 1 / B ) <_ A ` .
+       Compare ~ lerecnegd and ~ ltdiv23neg .  Ported from theorem
+       "one__div__le__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lerec1negd $p |- ( ph -> ( ( 1 / A ) <_ B <-> ( 1 / B ) <_ A ) ) $=
+      ( c1 cdiv co cle wbr cmul ledivmul2negd recnd mulcomd breq1d bitrd bitr4d
+      1red ) AHBIJCKLZBCMJZHKLZHCIJBKLAUACBMJZHKLUCAHCBATZEDFNAUDUBHKACBACEOABD
+      OPQRAHBCUEDEGNS $.
+  $}
+
+  ${
+    lerec2negd.a $e |- ( ph -> A e. RR ) $.
+    lerec2negd.b $e |- ( ph -> B e. RR ) $.
+    lerec2negd.na $e |- ( ph -> A < 0 ) $.
+    lerec2negd.nb $e |- ( ph -> B < 0 ) $.
+    $( For negative reals, ` A <_ ( 1 / B ) ` iff ` B <_ ( 1 / A ) ` .
+       Compare ~ lerec2 and ~ lerec1negd .  Ported from theorem
+       "le__one__div__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lerec2negd $p |- ( ph -> ( A <_ ( 1 / B ) <-> B <_ ( 1 / A ) ) ) $=
+      ( c1 cdiv co cle cmul 1red lemuldivnegd recnd mulcomd breq2d bitrd bitr4d
+      wbr ) ABHCIJKTZHCBLJZKTZCHBIJKTAUAHBCLJZKTUCABHCDAMZEGNAUDUBHKABCABDOACEO
+      PQRACHBEUEDFNS $.
+  $}
+
+  ${
+    ltrec2negd.a $e |- ( ph -> A e. RR ) $.
+    ltrec2negd.b $e |- ( ph -> B e. RR ) $.
+    ltrec2negd.na $e |- ( ph -> A < 0 ) $.
+    ltrec2negd.nb $e |- ( ph -> B < 0 ) $.
+    $( For negative reals, ` A < ( 1 / B ) ` iff ` B < ( 1 / A ) ` .
+       Compare ~ lerec2negd and ~ ltdiv23neg .  Ported from theorem
+       "lt__one__div__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ltrec2negd $p |- ( ph -> ( A < ( 1 / B ) <-> B < ( 1 / A ) ) ) $=
+      ( c1 cdiv co clt cmul 1red ltmuldivnegd recnd mulcomd breq2d bitrd bitr4d
+      wbr ) ABHCIJKTZHCBLJZKTZCHBIJKTAUAHBCLJZKTUCABHCDAMZEGNAUDUBHKABCABDOACEO
+      PQRACHBEUEDFNS $.
+  $}
+
+  ${
+    lemul12negd.a $e |- ( ph -> A e. RR ) $.
+    lemul12negd.b $e |- ( ph -> B e. RR ) $.
+    lemul12negd.c $e |- ( ph -> C e. RR ) $.
+    lemul12negd.d $e |- ( ph -> D e. RR ) $.
+    lemul12negd.h1 $e |- ( ph -> C <_ A ) $.
+    lemul12negd.h2 $e |- ( ph -> D <_ B ) $.
+    lemul12negd.h3 $e |- ( ph -> C <_ 0 ) $.
+    lemul12negd.h4 $e |- ( ph -> B <_ 0 ) $.
+    $( Multiplying two inequalities between nonpositive factors reverses
+       them.  Compare ~ lemul12ad .  Ported from theorem
+       "mul__le__mul__of__nonpos__of__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lemul12negd $p |- ( ph -> ( A x. B ) <_ ( C x. D ) ) $=
+      ( cmul co cle wbr cneg cc0 mpbid remulcld renegcld le0neg1d recnd breq12d
+      lemul1ad mulneg2d lenegd mpbird lemul2ad mulneg1d letrd ) ABCNOZDCNOZDENO
+      ZABCFGUAZADCHGUAZADEHIUAZAUMUNPQUNRZUMRZPQZADCRZNOZBVBNOZPQVAADBVBHFACGUB
+      ACSPQSVBPQMACGUCTJUFAVCUSVDUTPADCADHUDZACGUDZUGABCABFUDVFUGUETAUMUNUPUQUH
+      UIAUNUOPQUORZUSPQZADRZENOZVICNOZPQVHAECVIIGADHUBADSPQSVIPQLADHUCTKUJAVJVG
+      VKUSPADEVEAEIUDUKADCVEVFUKUETAUNUOUQURUHUIUL $.
+  $}
+
   $( Division of a positive integer by a positive number is less than or equal
      to the integer iff the number is greater than or equal to 1.  (Contributed
      by AV, 19-Jun-2021.) $)

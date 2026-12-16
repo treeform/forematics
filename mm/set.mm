@@ -320038,6 +320038,51 @@ $)
   $}
 
   ${
+    chrtwozrhif.c $e |- C = ( chr ` R ) $.
+    chrtwozrhif.l $e |- L = ( ZRHom ` R ) $.
+    chrtwozrhif.z $e |- .0. = ( 0g ` R ) $.
+    chrtwozrhif.u $e |- .1. = ( 1r ` R ) $.
+    $( In a ring of characteristic two, the image of an integer is zero if
+       the integer is even and one otherwise.  Compare ~ chrdvds .  Ported from
+       theorem "CharTwo.intCast__eq__ite" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwozrhif $p |- ( ( R e. Ring /\ C = 2 /\ N e. ZZ ) -> ( L ` N ) = if
+        ( 2 || N , .0. , .1. ) ) $=
+      ( wcel c2 wceq cz cdvds wbr adantr wb mpbid c1 crg w3a cfv wa simpr simp2
+      cif breq1d mpbird simp1 simp3 chrdvds syl2anc iftrued eqtr4d wn oddm1even
+      cmin co syl 1zzd chrcong syl3anc zrh1 eqtrd iffalsed pm2.61dan ) BUAKZALM
+      ZENKZUBZLEOPZEDUCZVLFCUGZMVKVLUDZVMFVNVOAEOPZVMFMZVOVPVLVKVLUEZVOALEOVKVI
+      VLVHVIVJUFZQUHUIVOVHVJVPVQRVKVHVLVHVIVJUJZQVKVJVLVHVIVJUKZQABDEFGHIULUMSV
+      OVLFCVRUNUOVKVLUPZUDZVMCVNWCVMTDUCZCWCAETURUSZOPZVMWDMZWCWFLWEOPZWCWBWHVK
+      WBUEZWCVJWBWHRVKVJWBWAQZEUQUTSWCALWEOVKVIWBVSQUHUIWCVHVJTNKWFWGRVKVHWBVTQ
+      ZWJWCVAABDETFGHIVBVCSWCVHWDCMWKBCDHJVDUTVEWCVLFCWIVFUOVG $.
+  $}
+
+  ${
+    chrtwozrh01.c $e |- C = ( chr ` R ) $.
+    chrtwozrh01.l $e |- L = ( ZRHom ` R ) $.
+    chrtwozrh01.z $e |- .0. = ( 0g ` R ) $.
+    chrtwozrh01.u $e |- .1. = ( 1r ` R ) $.
+    $( In a ring of characteristic two, the image of every integer is zero
+       or one.  Compare ~ chrtwozrhif .  Ported from theorem
+       "CharTwo.intCast__cases" in Lean's Mathlib (Mathlib.Algebra.CharP.Two).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwozrh01 $p |- ( ( R e. Ring /\ C = 2 /\ N e. ZZ ) -> ( ( L ` N ) =
+        .0. \/ ( L ` N ) = .1. ) ) $=
+      ( crg wcel c2 wceq cz w3a cfv wo cdvds eqeq1d wbr cif chrtwozrhif orbi12d
+      ifeqor a1i mpbird ) BKLAMNEOLPZEDQZFNZUICNZRMESUAZFCUBZFNZUMCNZRZUPUHULFC
+      UEUFUHUJUNUKUOUHUIUMFABCDEFGHIJUCZTUHUIUMCUQTUDUG $.
+  $}
+
+  ${
     $d f n s z .<_ $.  $d f n s z N $.  $d n s z U $.
     znval.s $e |- S = ( RSpan ` ZZring ) $.
     $( The set ` n ZZ ` is an ideal in ` ZZ ` .  (Contributed by Mario

@@ -231417,6 +231417,299 @@ $)
       UEUFUGUHTUEUFUGUHUAUPUPABCFDEFGHUBUCUD $.
   $}
 
+  ${
+    clat0cl.b $e |- B = ( Base ` K ) $.
+    clat0cl.0 $e |- .0. = ( 0. ` K ) $.
+    $( The least element of a complete lattice belongs to its base set.
+       Version of ~ clatp0cl for the main part of the database, needed by the
+       theorems ported from Lean's Mathlib that follow.  In Mathlib this
+       element is part of the "CompleteLattice" structure.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clat0cl $p |- ( K e. CLat -> .0. e. B ) $=
+      ( ccla wcel cglb cfv eqid p0val wss ssid clatglbcl mpan2 eqeltrd ) BFGZCA
+      BHIZIZAARBFCDRJZEKQAALSAGAMAARBDTNOP $.
+  $}
+
+  ${
+    clat1cl.b $e |- B = ( Base ` K ) $.
+    clat1cl.1 $e |- .1. = ( 1. ` K ) $.
+    $( The greatest element of a complete lattice belongs to its base set.
+       Version of ~ clatp1cl for the main part of the database, needed by the
+       theorems ported from Lean's Mathlib that follow.  In Mathlib this
+       element is part of the "CompleteLattice" structure.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clat1cl $p |- ( K e. CLat -> .1. e. B ) $=
+      ( ccla wcel club cfv eqid p1val wss ssid clatlubcl mpan2 eqeltrd ) CFGZBA
+      CHIZIZAARBCFDRJZEKQAALSAGAMAARCDTNOP $.
+  $}
+
+  ${
+    clat0le.b $e |- B = ( Base ` K ) $.
+    clat0le.l $e |- .<_ = ( le ` K ) $.
+    clat0le.0 $e |- .0. = ( 0. ` K ) $.
+    $( The least element of a complete lattice is less than or equal to
+       every element.  Ported from theorem "bot__le" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clat0le $p |- ( ( K e. CLat /\ X e. B ) -> .0. .<_ X ) $=
+      ( ccla wcel wa cglb cfv eqid simpl simpr cdm cpw cbs wceq cvv eqeltri a1i
+      fvex pwid club cpo isclat simprbi simprd eleqtrrd adantr p0le ) BIJZDAJZK
+      ABLMZBCIDEFUPNZGHUNUOOUNUOPUNAUPQZJUOUNAARZURAUSJUNAABSMUAFBSUDUBUEUCUNBU
+      FMZQUSTZURUSTZUNBUGJVAVBKAUTUPBFUTNUQUHUIUJUKULUM $.
+  $}
+
+  ${
+    clatle1.b $e |- B = ( Base ` K ) $.
+    clatle1.l $e |- .<_ = ( le ` K ) $.
+    clatle1.1 $e |- .1. = ( 1. ` K ) $.
+    $( Every element of a complete lattice is less than or equal to the
+       greatest element.  Ported from theorem "le__top" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatle1 $p |- ( ( K e. CLat /\ X e. B ) -> X .<_ .1. ) $=
+      ( ccla wcel wa club cfv eqid simpl simpr cdm cpw cbs wceq cvv eqeltri a1i
+      fvex pwid cglb cpo isclat simprbi simpld eleqtrrd adantr ple1 ) CIJZEAJZK
+      ACLMZBCDIEFUPNZGHUNUOOUNUOPUNAUPQZJUOUNAARZURAUSJUNAACSMUAFCSUDUBUEUCUNUR
+      USTZCUFMZQUSTZUNCUGJUTVBKAUPVACFUQVANUHUIUJUKULUM $.
+  $}
+
+  ${
+    clatj01.b $e |- B = ( Base ` K ) $.
+    clatj01.j $e |- .\/ = ( join ` K ) $.
+    clatj01.0 $e |- .0. = ( 0. ` K ) $.
+    $( The join of an element of a complete lattice with the least element
+       is the element itself.  Ported from theorem "sup__bot__eq" in Lean's
+       Mathlib (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatj01 $p |- ( ( K e. CLat /\ X e. B ) -> ( X .\/ .0. ) = X ) $=
+      ( ccla wcel wa cple cfv wbr co wceq eqid clat0le clat syl simpl latleeqj2
+      wb clatl clat0cl simpr syl3anc mpbid ) CIJZDAJZKZEDCLMZNZDEBODPZACULDEFUL
+      QZHRUKCSJZEAJZUJUMUNUCUKUIUPUIUJUAZCUDTUKUIUQURACEFHUETUIUJUFABCULEDFUOGU
+      BUGUH $.
+  $}
+
+  ${
+    clatj02.b $e |- B = ( Base ` K ) $.
+    clatj02.j $e |- .\/ = ( join ` K ) $.
+    clatj02.0 $e |- .0. = ( 0. ` K ) $.
+    $( The join of the least element of a complete lattice with an element
+       is that element.  Ported from theorem "bot__sup__eq" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatj02 $p |- ( ( K e. CLat /\ X e. B ) -> ( .0. .\/ X ) = X ) $=
+      ( ccla wcel wa cple cfv wbr co wceq eqid clat0le clat syl simpl latleeqj1
+      wb clatl clat0cl simpr syl3anc mpbid ) CIJZDAJZKZEDCLMZNZEDBODPZACULDEFUL
+      QZHRUKCSJZEAJZUJUMUNUCUKUIUPUIUJUAZCUDTUKUIUQURACEFHUETUIUJUFABCULEDFUOGU
+      BUGUH $.
+  $}
+
+  ${
+    clatm01.b $e |- B = ( Base ` K ) $.
+    clatm01.m $e |- ./\ = ( meet ` K ) $.
+    clatm01.0 $e |- .0. = ( 0. ` K ) $.
+    $( The meet of an element of a complete lattice with the least element
+       is the least element.  Ported from theorem "inf__bot__eq" in Lean's
+       Mathlib (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatm01 $p |- ( ( K e. CLat /\ X e. B ) -> ( X ./\ .0. ) = .0. ) $=
+      ( ccla wcel wa cple cfv wbr co wceq eqid clat0le clat syl simpl latleeqm2
+      wb clatl clat0cl simpr syl3anc mpbid ) BIJZDAJZKZEDBLMZNZDECOEPZABULDEFUL
+      QZHRUKBSJZEAJZUJUMUNUCUKUIUPUIUJUAZBUDTUKUIUQURABEFHUETUIUJUFABULCEDFUOGU
+      BUGUH $.
+  $}
+
+  ${
+    clatm02.b $e |- B = ( Base ` K ) $.
+    clatm02.m $e |- ./\ = ( meet ` K ) $.
+    clatm02.0 $e |- .0. = ( 0. ` K ) $.
+    $( The meet of the least element of a complete lattice with an element
+       is the least element.  Ported from theorem "bot__inf__eq" in Lean's
+       Mathlib (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatm02 $p |- ( ( K e. CLat /\ X e. B ) -> ( .0. ./\ X ) = .0. ) $=
+      ( ccla wcel wa cple cfv wbr co wceq eqid clat0le clat syl simpl latleeqm1
+      wb clatl clat0cl simpr syl3anc mpbid ) BIJZDAJZKZEDBLMZNZEDCOEPZABULDEFUL
+      QZHRUKBSJZEAJZUJUMUNUCUKUIUPUIUJUAZBUDTUKUIUQURABEFHUETUIUJUFABULCEDFUOGU
+      BUGUH $.
+  $}
+
+  ${
+    clatj11.b $e |- B = ( Base ` K ) $.
+    clatj11.j $e |- .\/ = ( join ` K ) $.
+    clatj11.1 $e |- .1. = ( 1. ` K ) $.
+    $( The join of an element of a complete lattice with the greatest
+       element is the greatest element.  Ported from theorem "sup__top__eq" in
+       Lean's Mathlib (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatj11 $p |- ( ( K e. CLat /\ X e. B ) -> ( X .\/ .1. ) = .1. ) $=
+      ( ccla wcel wa cple cfv wbr co wceq eqid clatle1 clat syl simpl latleeqj1
+      wb clatl simpr clat1cl syl3anc mpbid ) DIJZEAJZKZEBDLMZNZEBCOBPZABDULEFUL
+      QZHRUKDSJZUJBAJZUMUNUCUKUIUPUIUJUAZDUDTUIUJUEUKUIUQURABDFHUFTACDULEBFUOGU
+      BUGUH $.
+  $}
+
+  ${
+    clatj12.b $e |- B = ( Base ` K ) $.
+    clatj12.j $e |- .\/ = ( join ` K ) $.
+    clatj12.1 $e |- .1. = ( 1. ` K ) $.
+    $( The join of the greatest element of a complete lattice with an
+       element is the greatest element.  Ported from theorem "top__sup__eq" in
+       Lean's Mathlib (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatj12 $p |- ( ( K e. CLat /\ X e. B ) -> ( .1. .\/ X ) = .1. ) $=
+      ( ccla wcel wa cple cfv wbr co wceq eqid clatle1 clat syl simpl latleeqj2
+      wb clatl simpr clat1cl syl3anc mpbid ) DIJZEAJZKZEBDLMZNZBECOBPZABDULEFUL
+      QZHRUKDSJZUJBAJZUMUNUCUKUIUPUIUJUAZDUDTUIUJUEUKUIUQURABDFHUFTACDULEBFUOGU
+      BUGUH $.
+  $}
+
+  ${
+    clatm11.b $e |- B = ( Base ` K ) $.
+    clatm11.m $e |- ./\ = ( meet ` K ) $.
+    clatm11.1 $e |- .1. = ( 1. ` K ) $.
+    $( The meet of an element of a complete lattice with the greatest
+       element is the element itself.  Ported from theorem "inf__top__eq" in
+       Lean's Mathlib (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatm11 $p |- ( ( K e. CLat /\ X e. B ) -> ( X ./\ .1. ) = X ) $=
+      ( ccla wcel wa cple cfv wbr co wceq eqid clatle1 clat syl simpl latleeqm1
+      wb clatl simpr clat1cl syl3anc mpbid ) CIJZEAJZKZEBCLMZNZEBDOEPZABCULEFUL
+      QZHRUKCSJZUJBAJZUMUNUCUKUIUPUIUJUAZCUDTUIUJUEUKUIUQURABCFHUFTACULDEBFUOGU
+      BUGUH $.
+  $}
+
+  ${
+    clatm12.b $e |- B = ( Base ` K ) $.
+    clatm12.m $e |- ./\ = ( meet ` K ) $.
+    clatm12.1 $e |- .1. = ( 1. ` K ) $.
+    $( The meet of the greatest element of a complete lattice with an
+       element is that element.  Ported from theorem "top__inf__eq" in Lean's
+       Mathlib (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatm12 $p |- ( ( K e. CLat /\ X e. B ) -> ( .1. ./\ X ) = X ) $=
+      ( ccla wcel wa cple cfv wbr co wceq eqid clatle1 clat syl simpl latleeqm2
+      wb clatl simpr clat1cl syl3anc mpbid ) CIJZEAJZKZEBCLMZNZBEDOEPZABCULEFUL
+      QZHRUKCSJZUJBAJZUMUNUCUKUIUPUIUJUAZCUDTUIUJUEUKUIUQURABCFHUFTACULDEBFUOGU
+      BUGUH $.
+  $}
+
+  ${
+    clatle0.b $e |- B = ( Base ` K ) $.
+    clatle0.l $e |- .<_ = ( le ` K ) $.
+    clatle0.0 $e |- .0. = ( 0. ` K ) $.
+    $( An element of a complete lattice is less than or equal to the least
+       element iff it is the least element.  Ported from theorem "le__bot__iff"
+       in Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Fable 5.2 AI model, not by a human, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Fable 5.2 AI, 16-Dec-2026.) $)
+    clatle0 $p |- ( ( K e. CLat /\ X e. B ) -> ( X .<_ .0. <-> X = .0. ) )
+        $=
+      ( ccla wcel wa wbr wceq clat0le biantrud clat wb simpl clatl syl latasymb
+      simpr clat0cl syl3anc bitrd ) BIJZDAJZKZDECLZUIEDCLZKZDEMZUHUJUIABCDEFGHN
+      OUHBPJZUGEAJZUKULQUHUFUMUFUGRZBSTUFUGUBUHUFUNUOABEFHUCTABCDEFGUAUDUE $.
+  $}
+
+  ${
+    clat1le.b $e |- B = ( Base ` K ) $.
+    clat1le.l $e |- .<_ = ( le ` K ) $.
+    clat1le.1 $e |- .1. = ( 1. ` K ) $.
+    $( The greatest element of a complete lattice is less than or equal to
+       an element iff that element is the greatest element.  Ported from
+       theorem "top__le__iff" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clat1le $p |- ( ( K e. CLat /\ X e. B ) -> ( .1. .<_ X <-> X = .1. ) )
+        $=
+      ( ccla wcel wa wbr wceq clatle1 biantrurd clat wb simpl clatl syl clat1cl
+      simpr latasymb syl3anc bitrd ) CIJZEAJZKZBEDLZEBDLZUIKZEBMZUHUJUIABCDEFGH
+      NOUHCPJZUGBAJZUKULQUHUFUMUFUGRZCSTUFUGUBUHUFUNUOABCFHUATACDEBFGUCUDUE $.
+  $}
+
+  ${
+    clatjeq0.b $e |- B = ( Base ` K ) $.
+    clatjeq0.j $e |- .\/ = ( join ` K ) $.
+    clatjeq0.0 $e |- .0. = ( 0. ` K ) $.
+    $( The join of two elements of a complete lattice is the least element
+       iff both elements are the least element.  Ported from theorem
+       "sup__eq__bot__iff" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatjeq0 $p |- ( ( K e. CLat /\ X e. B /\ Y e. B ) -> ( ( X .\/ Y ) =
+        .0. <-> ( X = .0. /\ Y = .0. ) ) ) $=
+      ( ccla wcel w3a wbr wceq wa wb syl clatle0 syl2anc bitr3d cple simp1 clat
+      co cfv clatl simp2 simp3 latjcl syl3anc clat0cl latjle12 syl13anc anbi12d
+      eqid ) CJKZDAKZEAKZLZDEBUDZFCUAUEZMZUTFNZDFNZEFNZOZUSUPUTAKZVBVCPUPUQURUB
+      ZUSCUCKZUQURVGUSUPVIVHCUFQZUPUQURUGZUPUQURUHZABCDEGHUIUJACVAUTFGVAUOZIRSU
+      SDFVAMZEFVAMZOZVBVFUSVIUQURFAKZVPVBPVJVKVLUSUPVQVHACFGIUKQABCVADEFGVMHULU
+      MUSVNVDVOVEUSUPUQVNVDPVHVKACVADFGVMIRSUSUPURVOVEPVHVLACVAEFGVMIRSUNTT $.
+  $}
+
+  ${
+    clatmeq1.b $e |- B = ( Base ` K ) $.
+    clatmeq1.m $e |- ./\ = ( meet ` K ) $.
+    clatmeq1.1 $e |- .1. = ( 1. ` K ) $.
+    $( The meet of two elements of a complete lattice is the greatest
+       element iff both elements are the greatest element.  Ported from theorem
+       "inf__eq__top__iff" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatmeq1 $p |- ( ( K e. CLat /\ X e. B /\ Y e. B ) -> ( ( X ./\ Y ) =
+        .1. <-> ( X = .1. /\ Y = .1. ) ) ) $=
+      ( ccla wcel w3a wbr wceq wa wb syl clat1le syl2anc bitr3d cple simp1 clat
+      co cfv clatl simp2 simp3 latmcl syl3anc clat1cl latlem12 syl13anc anbi12d
+      eqid ) CJKZEAKZFAKZLZBEFDUDZCUAUEZMZUTBNZEBNZFBNZOZUSUPUTAKZVBVCPUPUQURUB
+      ZUSCUCKZUQURVGUSUPVIVHCUFQZUPUQURUGZUPUQURUHZACDEFGHUIUJABCVAUTGVAUOZIRSU
+      SBEVAMZBFVAMZOZVBVFUSVIBAKZUQURVPVBPVJUSUPVQVHABCGIUKQVKVLACVADBEFGVMHULU
+      MUSVNVDVOVEUSUPUQVNVDPVHVKABCVAEGVMIRSUSUPURVOVEPVHVLABCVAFGVMIRSUNTT $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

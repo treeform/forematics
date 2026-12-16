@@ -261921,6 +261921,413 @@ $)
   $}
 
   ${
+    $d m n x G $.
+    $d m n x P $.
+    $d m n x X $.
+    $d m n x .x. $.
+    $d m n x .0. $.
+    $d m n x $.
+    pgpmulgb.b $e |- X = ( Base ` G ) $.
+    pgpmulgb.t $e |- .x. = ( .g ` G ) $.
+    pgpmulgb.z $e |- .0. = ( 0g ` G ) $.
+    $( A group is a ` P ` -group iff every element is annihilated by some
+       power of ` P ` .  Compare ~ ispgp .  Ported from theorem
+       "isPGroup__iff__pow__pow__eq__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpmulgb $p |- ( P pGrp G <-> ( P e. Prime /\ G e. Grp /\ A. x e. X E.
+        n e. NN0 ( ( P ^ n ) .x. x ) = .0. ) ) $=
+      ( vm wcel wa cv cexp co wceq cn0 wrex wral cpgp wbr cgrp w3a cod cfv eqid
+      cprime ispgp df-3an bitri cmnd wb simplr grpmnd syl simpr simpll odprmpwb
+      syl3anc oveq2 oveq1d eqeq1d cbvrexvw bitrdi ralbidva pm5.32i bitr4i ) BEU
+      AUBZBUHLZEUCLZMZBDNZOPZANZCPZGQZDRSZAFTZMZVJVKVSUDVIVLVOEUEUFZUFVNQDRSZAF
+      TZMZVTVIVJVKWCUDWDABDEWAFHWAUGZUIVJVKWCUJUKVLWCVSVLWBVRAFVLVOFLZMZWBBKNZO
+      PZVOCPZGQZKRSZVRWGEULLZWFVJWBWLUMWGVKWMVJVKWFUNEUOUPVLWFUQVJVKWFURVOBCDKE
+      WAFGHWEIJUSUTWKVQKDRWHVMQZWJVPGWNWIVNVOCWHVMBOVAVBVCVDVEVFVGUKVJVKVSUJVH
+      $.
+  $}
+
+  ${
+    $d n x G $.
+    $d n x P $.
+    $d n x X $.
+    $d n x O $.
+    $d n x $.
+    pgpoddvdsb.b $e |- X = ( Base ` G ) $.
+    pgpoddvdsb.o $e |- O = ( od ` G ) $.
+    $( A group is a ` P ` -group iff the order of every element divides some
+       power of ` P ` .  Compare ~ ispgp .  Ported from theorem
+       "isPGroup__iff__orderOf__dvd__pow" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpoddvdsb $p |- ( P pGrp G <-> ( P e. Prime /\ G e. Grp /\ A. x e. X
+        E. n e. NN0 ( O ` x ) || ( P ^ n ) ) ) $=
+      ( wbr wcel wa cv cfv co cn0 wrex wral w3a eqid adantr cpgp cgrp cdvds cmg
+      cprime cexp wceq pgpmulgb df-3an bitri cz wb simplr simpr cn simpll prmnn
+      c0g nnexpcld nnzd oddvds syl3anc bicomd rexbidva ralbidva pm5.32i bitr4i
+      syl ) BDUAIZBUEJZDUBJZKZALZEMBCLZUFNZUCIZCOPZAFQZKZVJVKVRRVIVLVOVMDUDMZND
+      URMZUGZCOPZAFQZKZVSVIVJVKWDRWEABVTCDFWAGVTSZWASZUHVJVKWDUIUJVLWDVRVLWCVQA
+      FVLVMFJZKZWBVPCOWIVNOJZKZVPWBWKVKWHVOUKJVPWBULWIVKWJVJVKWHUMTWIWHWJVLWHUN
+      TWKVOWKBVNWKVJBUOJWIVJWJVJVKWHUPTBUQVHWIWJUNUSUTVMVTDVOEFWAGHWFWGVAVBVCVD
+      VEVFUJVJVKVRUIVG $.
+  $}
+
+  ${
+    $d n x y F $.
+    $d n x y G $.
+    $d n x y H $.
+    $d n x y P $.
+    $d n x y X $.
+    $d n x y Y $.
+    $d n x y $.
+    pgpghmfo.b $e |- X = ( Base ` G ) $.
+    pgpghmfo.y $e |- Y = ( Base ` H ) $.
+    $( The image of a ` P ` -group under a surjective group homomorphism is
+       a ` P ` -group.  Ported from theorem "IsPGroup.of__surjective" in Lean's
+       Mathlib (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpghmfo $p |- ( ( P pGrp G /\ F e. ( G GrpHom H ) /\ F : X -onto-> Y )
+        -> P pGrp H ) $=
+      ( vy vn vx wbr co wcel cfv cdvds cn0 wrex syl adantr cpgp cghm wfo cprime
+      w3a cgrp cv cod cexp wral simp1 pgpprm simp2 ghmgrp2 wa wceq simp3 foelrn
+      simpr syl2anc eqid ispgp simp3bi rspa cmhm ghmmhm odmhmdvds breq2 biimpcd
+      reximdva mpd fveq2 breq1d rexbidv biimprcd rexlimdva ralrimiva pgpoddvdsb
+      wi syl3anbrc ) ACUALZBCDUBMNZEFBUCZUEZAUDNZDUFNZIUGZDUHOZOZAJUGZUIMZPLZJQ
+      RZIFUJADUALWDWAWEWAWBWCUKZACULSWDWBWFWAWBWCUMZCDBUNSWDWMIFWDWGFNZUOZWGKUG
+      ZBOZUPZKERZWMWQWCWPXAWDWCWPWAWBWCUQTWDWPUSKEFWGBURUTWQWTWMKEWQWRENZUOZWSW
+      HOZWKPLZJQRZWTWMVSXCWRCUHOZOZWKUPZJQRZXFXCXJKEUJZXBXJWQXKXBWDXKWPWDWAXKWN
+      WAWECUFNXKKAJCXGEGXGVAZVBVCSTTWQXBUSZXJKEVDUTXCXIXEJQXCXIXEVSZWJQNXCXDXHP
+      LZXNXCBCDVEMNZXBXOXCWBXPWQWBXBWDWBWPWOTTCDBVFSXMWRWHBCDXGEGXLWHVAZVGUTXIX
+      OXEXHWKXDPVHVISTVJVKWTWMXFWTWLXEJQWTWIXDWKPWGWSWHVLVMVNVOSVPVKVQIAJDWHFHX
+      QVRVT $.
+  $}
+
+  ${
+    $d n x y F $.
+    $d n x y G $.
+    $d n x y H $.
+    $d n x y P $.
+    $d n x y X $.
+    $d n x y Y $.
+    $d n x y $.
+    pgpghmf1.b $e |- X = ( Base ` G ) $.
+    pgpghmf1.y $e |- Y = ( Base ` H ) $.
+    $( If there is an injective group homomorphism from ` G ` into a ` P `
+       -group, then ` G ` is a ` P ` -group.  Ported from theorem
+       "IsPGroup.of__injective" in Lean's Mathlib (Mathlib.GroupTheory.PGroup).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpghmf1 $p |- ( ( P pGrp H /\ F e. ( G GrpHom H ) /\ F : X -1-1-> Y )
+        -> P pGrp G ) $=
+      ( vx vn vy co wcel cv cfv wceq cn0 wrex syl adantr cpgp wbr cghm wf1 cgrp
+      w3a cprime cod cexp wral simp1 pgpprm simp2 ghmgrp1 wa fveq2 rexbidv eqid
+      eqeq1d ispgp simp3bi wf simp3 simpr ffvelcdmd rspcdva cmhm ghmmhm odmhmf1
+      f1f syl3anc mpbid ralrimiva syl3anbrc ) ADUAUBZBCDUCLMZEFBUDZUFZAUGMZCUEM
+      ZINZCUHOZOZAJNUILZPZJQRZIEUJACUAUBVRVOVSVOVPVQUKZADULSVRVPVTVOVPVQUMZCDBU
+      NSVRWFIEVRWAEMZUOZWABOZDUHOZOZWDPZJQRZWFWJKNZWLOZWDPZJQRZWOKFWKWPWKPZWRWN
+      JQWTWQWMWDWPWKWLUPUSUQVRWSKFUJZWIVRVOXAWGVOVSDUEMXAKAJDWLFHWLURZUTVASTWJE
+      FWABWJVQEFBVBVRVQWIVOVPVQVCTZEFBVJSVRWIVDZVEVFWJWNWEJQWJWMWCWDWJBCDVGLMZV
+      QWIWMWCPWJVPXEVRVPWIWHTCDBVHSXCXDWAWLBCDWBEFGWBURZXBVIVKUSUQVLVMIAJCWBEGX
+      FUTVN $.
+  $}
+
+  ${
+    pgpgim.b $e |- X = ( Base ` G ) $.
+    pgpgim.y $e |- Y = ( Base ` H ) $.
+    $( A group isomorphic to a ` P ` -group is a ` P ` -group.  Ported from
+       theorem "IsPGroup.of__equiv" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpgim $p |- ( ( P pGrp G /\ F e. ( G GrpIso H ) ) -> P pGrp H ) $=
+      ( cpgp wbr cgim co wcel wa cghm wfo simpl simpr gimghm syl f1ofo pgpghmfo
+      wf1o gimf1o syl3anc ) ACIJZBCDKLMZNZUFBCDOLMZEFBPZADIJUFUGQUHUGUIUFUGRZCD
+      BSTUHEFBUCZUJUHUGULUKEFCDBGHUDTEFBUATABCDEFGHUBUE $.
+  $}
+
+  ${
+    $d x G $.
+    $d x H $.
+    $d x P $.
+    $d x X $.
+    $d x Y $.
+    pgpqus.b $e |- X = ( Base ` G ) $.
+    pgpqus.h $e |- H = ( G /s ( G ~QG Y ) ) $.
+    $( A quotient group of a ` P ` -group is a ` P ` -group.  Ported from
+       theorem "IsPGroup.to__quotient" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpqus $p |- ( ( P pGrp G /\ Y e. ( NrmSGrp ` G ) ) -> P pGrp H ) $=
+      ( vx cpgp wbr cfv wcel cqg co cbs wfo eqid syl cgrp wceq cnsg wa cec cmpt
+      cv cghm simpl simpr qusghm cqs cvv cqus a1i ovexd pgpgrp quslem wb qusbas
+      foeq3 mpbid pgpghmfo syl3anc ) ABIJZEBUAKLZUBZVCHDHUEBEMNZUCUDZBCUFNLZDCO
+      KZVGPZACIJVCVDUGZVEVDVHVCVDUHHVGBCDEFGVGQZUIRVEDDVFUJZVGPZVJVEHVFBCVGDUKS
+      CBVFULNTVEGUMZDBOKTVEFUMZVLVEBEMUNZVEVCBSLVKABUORZUPVEVMVITVNVJUQVEVFBCDU
+      KSVOVPVQVRURVMVIDVGUSRUTAVGBCDVIFVIQVAVB $.
+  $}
+
+  ${
+    $d n x A $.
+    $d n x G $.
+    $d n x N $.
+    $d n x O $.
+    $d n x P $.
+    $d n x X $.
+    $d n x $.
+    pgpodcoprm.b $e |- X = ( Base ` G ) $.
+    pgpodcoprm.o $e |- O = ( od ` G ) $.
+    $( In a ` P ` -group, the order of every element is coprime to every
+       integer coprime to ` P ` .  Ported from theorem
+       "IsPGroup.orderOf__coprime" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpodcoprm $p |- ( ( ( P pGrp G /\ A e. X /\ N e. ZZ ) /\ ( P gcd N ) =
+        1 ) -> ( ( O ` A ) gcd N ) = 1 ) $=
+      ( vn vx wcel cz cgcd co c1 wceq wa cn0 syl adantr cpgp wbr w3a cexp fveq2
+      cfv cv wrex eqeq1d rexbidv wral simpl1 cprime cgrp simp3bi simpl2 rspcdva
+      ispgp wi simpr pgpprm simpl3 rpexp1i syl3anc mpd oveq1 biimprcd rexlimdva
+      prmz ) BCUAUBZAFKZDLKZUCZBDMNOPZQZAEUFZBIUGZUDNZPZIRUHZVPDMNZOPZVOJUGZEUF
+      ZVRPZIRUHZVTJFAWCAPZWEVSIRWGWDVPVRWCAEUEUIUJVOVJWFJFUKZVJVKVLVNULZVJBUMKZ
+      CUNKWHJBICEFGHURUOSVJVKVLVNUPUQVOVSWBIRVOVQRKZQZVRDMNZOPZVSWBUSWLVNWNVOVN
+      WKVMVNUTTWLBLKZVLWKVNWNUSWLWJWOVOWJWKVOVJWJWIBCVASTBVISVOVLWKVJVKVLVNVBTV
+      OWKUTBDVQVCVDVEVSWBWNVSWAWMOVPVRDMVFUIVGSVHVE $.
+  $}
+
+  ${
+    $d n x A $.
+    $d n x G $.
+    $d n x O $.
+    $d n x P $.
+    $d n x X $.
+    $d n x .0. $.
+    $d n x $.
+    pgpdvdsod.b $e |- X = ( Base ` G ) $.
+    pgpdvdsod.o $e |- O = ( od ` G ) $.
+    pgpdvdsod.z $e |- .0. = ( 0g ` G ) $.
+    $( In a ` P ` -group, ` P ` divides the order of every element other
+       than the identity.  Ported from theorem "IsPGroup.dvd__orderOf" in
+       Lean's Mathlib (Mathlib.GroupTheory.PGroup).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pgpdvdsod $p |- ( ( P pGrp G /\ A e. X /\ A =/= .0. ) -> P || ( O ` A )
+        ) $=
+      ( vn vx wbr wcel cexp wceq cn0 cdvds syl wa adantr cpgp wne w3a cfv cv co
+      wrex fveq2 eqeq1d rexbidv wral simp1 cprime cgrp ispgp simp3bi rspcdva cn
+      simp2 cc0 cz pgpprm ad2antrr prmz simpr iddvdsexp syl2anc breqtrrd oveq2d
+      c1 eqtrd cc prmnn nncnd exp0 wb ad3antrrr odeq1 mpbid simp3 pm2.21ddne wo
+      pgpgrp simplr elnn0 sylib mpjaodan rexlimdva2 mpd ) BCUALZAEMZAFUBZUCZADU
+      DZBJUEZNUFZOZJPUGZBWNQLZWMKUEZDUDZWPOZJPUGZWRKEAWTAOZXBWQJPXDXAWNWPWTADUH
+      UIUJWMWJXCKEUKZWJWKWLULZWJBUMMZCUNMZXEKBJCDEGHUOUPRWJWKWLUSZUQWMWQWSJPWMW
+      OPMZSZWQSZWOURMZWSWOUTOZXLXMSZBWPWNQXOBVAMZXMBWPQLXLXPXMXLXGXPWMXGXJWQWMW
+      JXGXFBCVBRVCZBVDRTXLXMVEBWOVFVGXLWQXMXKWQVEZTVHXLXNSZWSAFXSWNVJOZAFOZXSWN
+      BUTNUFZVJXSWNWPYBXLWQXNXRTXSWOUTBNXLXNVEVIVKXSBVLMYBVJOXSBXSXGBURMXLXGXNX
+      QTBVMRVNBVORVKXSXHWKXTYAVPWMXHXJWQXNWMWJXHXFBCWCRVQWMWKXJWQXNXIVQACDEFHIG
+      VRVGVSWMWLXJWQXNWJWKWLVTVQWAXLXJXMXNWBWMXJWQWDWOWEWFWGWHWI $.
+  $}
+
+  ${
+    pgphash1.b $e |- X = ( Base ` G ) $.
+    $( A finite ` P ` -group is trivial or has order divisible by ` P ` .
+       Ported from theorem "IsPGroup.card__eq__or__dvd" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgphash1 $p |- ( ( P pGrp G /\ X e. Fin ) -> ( ( # ` X ) = 1 \/ P || (
+        # ` X ) ) ) $=
+      ( wbr wcel wa co cn c1 wceq cdvds cc0 cexp syl adantr simpr syl2anc eqtrd
+      wo cpgp cfn chash cfv cpc cz cprime simpl prmz iddvdsexp pgphash breqtrrd
+      pgpprm olcd oveq2d cc prmnn nncnd exp0 orcd cn0 c0 wne cgrp pgpgrp grpbn0
+      wb hashnncl mpbird pccl elnn0 sylib mpjaodan ) ABUAEZCUBFZGZACUCUDZUEHZIF
+      ZVQJKZAVQLEZTVRMKZVPVSGZWAVTWCAAVRNHZVQLWCAUFFZVSAWDLEVPWEVSVPAUGFZWEVPVN
+      WFVNVOUHZABUMOZAUIOPVPVSQAVRUJRVPVQWDKZVSABCDUKZPULUNVPWBGZVTWAWKVQAMNHZJ
+      WKVQWDWLVPWIWBWJPWKVRMANVPWBQUOSWKAUPFWLJKWKAVPAIFZWBVPWFWMWHAUQOPURAUSOS
+      UTVPVRVAFZVSWBTVPWFVQIFZWNWHVPWOCVBVCZVPBVDFZWPVPVNWQWGABVEOCBDVFOVPVOWOW
+      PVGVNVOQCVHOVIAVQVJRVRVKVLVM $.
+  $}
+
+  ${
+    $d n G $.
+    $d n P $.
+    $d n X $.
+    $d n Y $.
+    $d n .~ $.
+    pgpidx.b $e |- X = ( Base ` G ) $.
+    pgpidx.r $e |- .~ = ( G ~QG Y ) $.
+    $( In a finite ` P ` -group, the index of every subgroup is a power of `
+       P ` .  Mathlib assumes only that the index is finite.  Ported from
+       theorem "IsPGroup.index" in Lean's Mathlib (Mathlib.GroupTheory.PGroup).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpidx $p |- ( ( P pGrp G /\ Y e. ( SubGrp ` G ) /\ X e. Fin ) -> E. n
+        e. NN0 ( # ` ( X /. .~ ) ) = ( P ^ n ) ) $=
+      ( wbr cfv wcel cfn co cdvds wceq cn0 syl2anc syl cc0 wne cpgp csubg chash
+      w3a cqs cpc cexp wrex simp2 simp3 lagidxdvds simp1 pgphash breqtrd cprime
+      cv cn wi pgpprm cz cle wa dvdszrcl simpld cvv qsexg hashge0 sylanbrc cgrp
+      elnn0z c0 pgpgrp grpbn0 hashnncl mpbird nnne0d breq1 biimpcd 0dvds sylibd
+      wb nnzd necon3d mpd elnnne0 pccl dvdsprmpweq syl3anc ) ADUAIZFDUBJKZELKZU
+      DZEBUEZUCJZAAEUCJZUFMZUGMZNIZWNACUPUGMOCPUHZWLWNWOWQNWLWJWKWNWONIZWIWJWKU
+      IWIWJWKUJZBDEFGHUKQZWLWIWKWOWQOWIWJWKULZXAADEGUMQUNWLAUOKZWNUQKZWPPKZWRWS
+      URWLWIXDXCADUSRZWLWNPKZWNSTZXEWLWNUTKZSWNVAIZXHWLXJWOUTKZWLWTXJXLVBXBWNWO
+      VCRVDWLWMVEKZXKWLWKXMXAEBLVFRWMVEVGRWNVJVHWLWOSTXIWLWOWLWOUQKZEVKTZWLDVIK
+      ZXOWLWIXPXCADVLREDGVMRWLWKXNXOWAXAEVNRVOZVPWLWNSWOSWLWNSOZSWONIZWOSOZWLWT
+      XRXSURXBXRWTXSWNSWONVQVRRWLXLXSXTWAWLWOXQWBWOVSRVTWCWDWNWEVHWLXDXNXFXGXQA
+      WOWFQWNACWPWGWHWD $.
+  $}
+
+  ${
+    $( A subgroup of a ` P ` -subgroup is a ` P ` -subgroup.  Compare ~
+       subgpgp .  Ported from theorem "IsPGroup.to__le" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpsubgle $p |- ( ( ( P pGrp ( G |`s T ) /\ S e. ( SubGrp ` G ) /\ T e.
+        ( SubGrp ` G ) ) /\ S C_ T ) -> P pGrp ( G |`s S ) ) $=
+      ( cress co cpgp wbr csubg cfv wcel w3a wss wa simpl1 simpl2 simpr syl2anc
+      wb simpl3 eqid subsubg syl mpbir2and subgpgp wceq ressabs breqtrd ) ADCEF
+      ZGHZBDIJZKZCUKKZLZBCMZNZAUIBEFZDBEFZGUPUJBUIIJKZAUQGHUJULUMUOOUPUSULUOUJU
+      LUMUOPUNUOQZUPUMUSULUONSUJULUMUOTZBCDUIUIUAUBUCUDABUIUERUPUMUOUQURUFVAUTC
+      BDUKUGRUH $.
+  $}
+
+  ${
+    $( The intersection of a ` P ` -subgroup with a subgroup is a ` P `
+       -subgroup.  Ported from theorem "IsPGroup.to__inf__left" in Lean's
+       Mathlib (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpin1 $p |- ( ( P pGrp ( G |`s S ) /\ S e. ( SubGrp ` G ) /\ T e. (
+        SubGrp ` G ) ) -> P pGrp ( G |`s ( S i^i T ) ) ) $=
+      ( cress cpgp wbr csubg cfv wcel w3a cin wss simp1 cbs cmre cacs cgrp syl
+      co simp2 subgrcl subgacs acsmre simp3 mreincl syl3anc inss1 a1i pgpsubgle
+      eqid syl31anc ) ADBETFGZBDHIZJZCUNJZKZUMBCLZUNJZUOURBMZADURETFGUMUOUPNUQU
+      NDOIZPIJZUOUPUSUQUNVAQIJZVBUQDRJZVCUQUOVDUMUOUPUAZBDUBSVADVAUKUCSUNVAUDSV
+      EUMUOUPUEBCUNVAUFUGVEUTUQBCUHUIAURBDUJUL $.
+  $}
+
+  ${
+    $( The intersection of a subgroup with a ` P ` -subgroup is a ` P `
+       -subgroup.  Ported from theorem "IsPGroup.to__inf__right" in Lean's
+       Mathlib (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpin2 $p |- ( ( P pGrp ( G |`s T ) /\ S e. ( SubGrp ` G ) /\ T e. (
+        SubGrp ` G ) ) -> P pGrp ( G |`s ( S i^i T ) ) ) $=
+      ( cress cpgp wbr csubg cfv wcel w3a cin wss simp1 cbs cmre cacs cgrp syl
+      co simp2 subgrcl subgacs acsmre simp3 mreincl syl3anc inss2 a1i pgpsubgle
+      eqid syl31anc ) ADCETFGZBDHIZJZCUNJZKZUMBCLZUNJZUPURCMZADURETFGUMUOUPNUQU
+      NDOIZPIJZUOUPUSUQUNVAQIJZVBUQDRJZVCUQUOVDUMUOUPUAZBDUBSVADVAUKUCSUNVAUDSV
+      EUMUOUPUEZBCUNVAUFUGVFUTUQBCUHUIAURCDUJUL $.
+  $}
+
+  ${
+    pgpcoprm.b $e |- X = ( Base ` G ) $.
+    pgpcoprm.y $e |- Y = ( Base ` H ) $.
+    $( The orders of a finite ` P ` -group and a finite ` Q ` -group for
+       distinct primes are coprime.  Mathlib states this for subgroups.  Ported
+       from theorem "IsPGroup.coprime__card__of__ne" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpcoprm $p |- ( ( ( P pGrp G /\ Q pGrp H /\ P =/= Q ) /\ ( X e. Fin /\
+        Y e. Fin ) ) -> ( ( # ` X ) gcd ( # ` Y ) ) = 1 ) $=
+      ( cpgp wbr wne wcel cgcd co c1 wceq syl2anc wb syl mpbird w3a cfn cfv cpc
+      wa chash simpl1 simprl pgphash simpl2 simprr oveq12d simpl3 cprime pgpprm
+      cexp prmrp cz cn0 wi prmz cn c0 cgrp pgpgrp grpbn0 hashnncl pccl rpexp12i
+      syl112anc mpd eqtrd ) ACIJZBDIJZABKZUAZEUBLZFUBLZUEZUEZEUFUCZFUFUCZMNAAWA
+      UDNZUPNZBBWBUDNZUPNZMNZOVTWAWDWBWFMVTVMVQWAWDPVMVNVOVSUGZVPVQVRUHZACEGUIQ
+      VTVNVRWBWFPVMVNVOVSUJZVPVQVRUKZBDFHUIQULVTABMNOPZWGOPZVTWLVOVMVNVOVSUMVTA
+      UNLZBUNLZWLVORVTVMWNWHACUOSZVTVNWOWJBDUOSZABUQQTVTAURLZBURLZWCUSLZWEUSLZW
+      LWMUTVTWNWRWPAVASVTWOWSWQBVASVTWNWAVBLZWTWPVTXBEVCKZVTCVDLZXCVTVMXDWHACVE
+      SECGVFSVTVQXBXCRWIEVGSTAWAVHQVTWOWBVBLZXAWQVTXEFVCKZVTDVDLZXFVTVNXGWJBDVE
+      SFDHVFSVTVRXEXFRWKFVGSTBWBVHQABWCWEVIVJVKVL $.
+  $}
+
+  ${
+    $d n x E $.
+    $d n x G $.
+    $d n x N $.
+    $d n x P $.
+    $d n x $.
+    pgpgexdvds.e $e |- E = ( gEx ` G ) $.
+    $( A group whose exponent divides a power of a prime ` P ` is a ` P `
+       -group.  Ported from theorem "IsPGroup.of__exponent__dvd__pow" in Lean's
+       Mathlib (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpgexdvds $p |- ( ( G e. Grp /\ P e. Prime /\ N e. NN0 ) -> ( E || ( P
+        ^ N ) -> P pGrp G ) ) $=
+      ( vx vn cgrp wcel cn0 cexp co cdvds wbr wa cv cfv adantr simpr syl cprime
+      w3a cpgp cod wrex cbs wral simpl2 simpl1 simpl3 eqid nn0zd gexcl cn prmnn
+      odcl nnexpcld nnzd gexod syl2anc dvdstrd wceq breq2d ralrimiva pgpoddvdsb
+      oveq2 rspcev syl3anbrc ex ) CHIZAUAIZDJIZUBZBADKLZMNZACUCNZVMVOOZVKVJFPZC
+      UDQZQZAGPZKLZMNZGJUEZFCUFQZUGVPVJVKVLVOUHZVJVKVLVOUIZVQWDFWEVQVRWEIZOZVLV
+      TVNMNZWDVQVLWHVJVKVLVOUJRZWIVTBVNWIVTWIWHVTJIVQWHSZVRCVSWEWEUKZVSUKZUPTUL
+      WIBWIVJBJIVQVJWHWGRZBCHWEWMEUMTULWIVNWIADWIVKAUNIVQVKWHWFRAUOTWKUQURWIVJW
+      HVTBMNWOWLVRBCVSWEWMEWNUSUTVQVOWHVMVOSRVAWCWJGDJWADVBWBVNVTMWADAKVFVCVGUT
+      VDFAGCVSWEWMWNVEVHVI $.
+  $}
+
+  ${
+    $( The image of a ` P ` -subgroup under a group homomorphism is a ` P `
+       -subgroup.  Ported from theorem "IsPGroup.map" in Lean's Mathlib
+       (Mathlib.GroupTheory.PGroup).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pgpghmima $p |- ( ( P pGrp ( G |`s S ) /\ S e. ( SubGrp ` G ) /\ F e. (
+        G GrpHom H ) ) -> P pGrp ( H |`s ( F " S ) ) ) $=
+      ( cress co cpgp cfv wcel cghm cbs wfo eqid syl2anc wss wb mpbid syl wceq
+      wbr csubg w3a cres cima simp1 simp3 resghm crn ghmima df-ima eqimss2i a1i
+      simp2 resghm2b wfun cdm ghmf ffun subgss fdm sseqtrrd fores subgbas foeq2
+      wf foeq3 pgpghmfo syl3anc ) ADBFGZHUAZBDUBIJZCDEKGJZUCZVKCBUDZVJECBUEZFGZ
+      KGJZVJLIZVQLIZVOMZAVQHUAVKVLVMUFVNVOVJEKGJZVRVNVMVLWBVKVLVMUGZVKVLVMUNZDE
+      VJCBVJNZUHOVNVPEUBIJZVOUIZVPPZWBVRQVNVMVLWFWCWDDEBCUJOZWHVNVPWGCBUKULUMVJ
+      EVQVOVPVQNZUOORVNVSVPVOMZWAVNBVPVOMZWKVNCUPZBCUQZPWLVNDLIZELIZCVFZWMVNVMW
+      QWCDECWOWPWONZWPNURSZWOWPCUSSVNBWOWNVNVLBWOPWDWOBDWRUTSVNWQWNWOTWSWOWPCVA
+      SVBBCVCOVNBVSTZWLWKQVNVLWTWDBDVJWEVDSBVSVPVOVESRVNVPVTTZWKWAQVNWFXAWIVPEV
+      QWJVDSVPVTVSVOVGSRAVOVJVQVSVTVSNVTNVHVI $.
+  $}
+
+  ${
     $d g h k p G $.  $d h k H $.  $d k K $.  $d g h k p P $.  $d k S $.
     $( The property of being a Sylow subgroup.  A Sylow ` P ` -subgroup is a
        ` P ` -group which has no proper supersets that are also ` P ` -groups.

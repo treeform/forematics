@@ -71940,6 +71940,188 @@ $)
   $}
 
   ${
+    $( If a composition is one-to-one, then so is its inner function.
+       Compare ~ foco2 for the outer function of an onto composition.  Ported
+       from theorem "Function.Injective.of__comp" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1co2 $p |- ( ( G : A --> B /\ ( F o. G ) : A -1-1-> C ) -> G : A
+        -1-1-> B ) $=
+      ( wf ccom wf1 wa ccnv cid cres wceq simpl coass simpr f1cocnv1 syl eqtrid
+      fcof1 syl2anc ) ABEFZACDEGZHZIZUBUCJZDGZEGZKALZMABEHUBUDNUEUHUFUCGZUIUFDE
+      OUEUDUJUIMUBUDPACUCQRSABUGETUA $.
+  $}
+
+  ${
+    $( Composing with a one-to-one function on the left does not change
+       whether a function is one-to-one.  See ~ f1co and ~ f1co2 .  Ported from
+       theorem "Function.Injective.of__comp__iff" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1cob $p |- ( ( F : B -1-1-> C /\ G : A --> B ) -> ( ( F o. G ) : A
+        -1-1-> C <-> G : A -1-1-> B ) ) $=
+      ( wf1 wf wa ccom wi simpr f1co2 ex syl f1co adantr impbid ) BCDFZABEGZHZA
+      CDEIFZABEFZTSUAUBJRSKSUAUBABCDELMNRUBUAJSRUBUAABCDEOMPQ $.
+  $}
+
+  ${
+    $( Composing with a one-to-one onto function on the left does not change
+       whether a function is onto.  Compare ~ foco and ~ foco2 .  Ported from
+       theorem "Function.Surjective.of__comp__iff'" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    focob $p |- ( ( F : B -1-1-onto-> C /\ G : A --> B ) -> ( ( F o. G ) :
+        A -onto-> C <-> G : A -onto-> B ) ) $=
+      ( wf1o wf wa ccom wfo ccnv simpl f1ocnv syl f1ofo foco sylan wb wceq ex
+      coass cres f1ococnv1 coeq1d simpr fcoi2 eqtrd eqtr3id foeq1 adantr impbid
+      cid mpbid ) BCDFZABEGZHZACDEIZJZABEJZUPURUSUPURHABDKZUQIZJZUSUPCBUTJZURVB
+      UPCBUTFZVCUPUNVDUNUOLZBCDMNCBUTONACBUTUQPQUPVBUSRZURUPVAESVFUPVAUTDIZEIZE
+      UTDEUAUPVHULBUBZEIZEUPVGVIEUPUNVGVISVEBCDUCNUDUPUOVJESUNUOUEABEUFNUGUHABV
+      AEUINUJUMTUPUSURUPBCDJZUSURUPUNVKVEBCDONABCDEPQTUK $.
+  $}
+
+  ${
+    $( Composing with a one-to-one onto function on the left does not change
+       whether a function is one-to-one onto.  Compare ~ f1oco .  Ported from
+       theorem "Function.Bijective.of__comp__iff'" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1ocob $p |- ( ( F : B -1-1-onto-> C /\ G : A --> B ) -> ( ( F o. G ) :
+        A -1-1-onto-> C <-> G : A -1-1-onto-> B ) ) $=
+      ( wf1o wf wa ccom ccnv simpl f1ocnv syl f1oco sylan wb coass cid wceq ex
+      f1ococnv1 coeq1d simpr fcoi2 eqtrd eqtr3id f1oeq1d adantr mpbid impbid
+      cres ) BCDFZABEGZHZACDEIZFZABEFZUNUPUQUNUPHABDJZUOIZFZUQUNCBURFZUPUTUNULV
+      AULUMKZBCDLMACBURUONOUNUTUQPUPUNABUSEUNUSURDIZEIZEURDEQUNVDRBUKZEIZEUNVCV
+      EEUNULVCVESVBBCDUAMUBUNUMVFESULUMUCABEUDMUEUFUGUHUITUNUQUPUNULUQUPVBABCDE
+      NOTUJ $.
+  $}
+
+  ${
+    $( If a composition is onto and its outer function is one-to-one, then
+       the inner function is onto.  Compare ~ foco2 .  Ported from theorem
+       "Function.Surjective.of__comp__left" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    foco3 $p |- ( ( F : B -1-1-> C /\ G : A --> B /\ ( F o. G ) : A -onto->
+        C ) -> G : A -onto-> B ) $=
+      ( wf1 wf ccom wfo w3a simp3 wf1o simp1 f1f syl simp2 foco2 syl3anc df-f1o
+      wb sylanbrc focob syl2anc mpbid ) BCDFZABEGZACDEHIZJZUGABEIZUEUFUGKZUHBCD
+      LZUFUGUITUHUEBCDIZUKUEUFUGMZUHBCDGZUFUGULUHUEUNUMBCDNOUEUFUGPZUJABCDEQRBC
+      DSUAUOABCDEUBUCUD $.
+  $}
+
+  ${
+    $( Composing left inverses gives a left inverse of the composition.
+       This is also "Function.RightInverse.comp" with the roles of the letters
+       exchanged.  Ported from theorem "Function.LeftInverse.comp" in Lean's
+       Mathlib (Mathlib.Logic.Function.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cocoid $p |- ( ( ( F o. G ) = ( _I |` B ) /\ ( H o. K ) = ( _I |` C )
+        /\ K : C --> B ) -> ( ( H o. F ) o. ( G o. K ) ) = ( _I |` C ) ) $=
+      ( ccom cid cres wceq w3a coass simp1 coeq1d simp3 fcoi2 syl eqtrd eqtr3id
+      wf coeq2d simp2 eqtrid ) CDGZHAIZJZEFGZHBIZJZBAFTZKZECGDFGZGECULGZGZUHECU
+      LLUKUNUGUHUKUMFEUKUMUDFGZFCDFLUKUOUEFGZFUKUDUEFUFUIUJMNUKUJUPFJUFUIUJOBAF
+      PQRSUAUFUIUJUBRUC $.
+  $}
+
+  ${
+    $( A right inverse of a one-to-one function is also a left inverse.
+       This is also "Function.RightInverse.leftInverse__of__injective" with the
+       roles of the letters exchanged.  Compare ~ fcof1oinvd .  Ported from
+       theorem "Function.LeftInverse.rightInverse__of__injective" in Lean's
+       Mathlib (Mathlib.Logic.Function.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1cocoid $p |- ( ( F : A -1-1-> B /\ G : B --> A /\ ( F o. G ) = ( _I
+        |` B ) ) -> ( G o. F ) = ( _I |` A ) ) $=
+      ( wf1 wf ccom cid cres wceq w3a ccnv wfo wf1o simp1 f1f simp2 simp3 fcofo
+      syl syl3anc df-f1o sylanbrc fcof1oinvd coeq1d f1ococnv1 eqtr3d ) ABCEZBAD
+      FZCDGHBIJZKZCLZCGZDCGHAIZUKULDCUKABCDUKUHABCMZABCNZUHUIUJOZUKABCFZUIUJUOU
+      KUHURUQABCPTUHUIUJQZUHUIUJRZABDCSUAABCUBUCZUSUTUDUEUKUPUMUNJVAABCUFTUG $.
+  $}
+
+  ${
+    $( A function that has an onto right inverse is also a right inverse of
+       it.  This is also "Function.RightInverse.leftInverse__of__surjective"
+       with the roles of the letters exchanged.  Compare ~ f1cocoid .  Ported
+       from theorem "Function.LeftInverse.rightInverse__of__surjective" in
+       Lean's Mathlib (Mathlib.Logic.Function.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fococoid $p |- ( ( F : A --> B /\ G : B -onto-> A /\ ( F o. G ) = ( _I
+        |` B ) ) -> ( G o. F ) = ( _I |` A ) ) $=
+      ( wf wfo ccom cid cres wceq w3a ccnv coass wf1 simp2 fof syl coeq2d eqtrd
+      wf1o simp3 fcof1 syl2anc df-f1o sylanbrc simp1 fcoi1 eqtrid coeq1d f1ocnv
+      f1ococnv2 f1of fcoi2 eqtr3d ) ABCEZBADFZCDGZHBIZJZKZDCGDDLZGZHAIZUTCVADUT
+      UQVAGZCVAUTVDCVBGZCCDVAMUTVECVCGZCUTVBVCCUTBADTZVBVCJUTBADNZUPVGUTBADEZUS
+      VHUTUPVIUOUPUSOZBADPQUOUPUSUAZBACDUBUCVJBADUDUEZBADUKQZRUTUOVFCJUOUPUSUFA
+      BCUGQSUHUTVDURVAGZVAUTUQURVAVKUIUTABVAEZVNVAJUTABVATZVOUTVGVPVLBADUJQABVA
+      ULQABVAUMQSUNRVMS $.
+  $}
+
+  ${
+    $( A left inverse and a right inverse of the same function are equal.
+       Compare ~ fcof1oinvd .  Ported from theorem
+       "Function.LeftInverse.eq__rightInverse" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcoinveq $p |- ( ( ( G : B --> A /\ H : B --> A ) /\ ( ( G o. F ) = (
+        _I |` A ) /\ ( F o. H ) = ( _I |` B ) ) ) -> G = H ) $=
+      ( wf ccom cid cres wceq simprr coeq2d simpll fcoi1 syl eqtrd coass simprl
+      wa coeq1d simplr fcoi2 eqtr3id eqtr3d ) BADFZBAEFZSZDCGZHAIZJZCEGZHBIZJZS
+      ZSZDUKGZDEUOUPDULGZDUOUKULDUGUJUMKLUOUEUQDJUEUFUNMBADNOPUOUPUHEGZEDCEQUOU
+      RUIEGZEUOUHUIEUGUJUMRTUOUFUSEJUEUFUNUABAEUBOPUCUD $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $d x X $.
+    $d x Y $.
+    $( For an involution, the value at ` X ` is ` Y ` iff the value at ` Y `
+       is ` X ` .  Compare ~ nvocnv and ~ f1ocnvfvb .  Ported from theorem
+       "Function.Involutive.eq__iff" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nvofveqb $p |- ( ( ( F : A --> A /\ A. x e. A ( F ` ( F ` x ) ) = x )
+        /\ ( X e. A /\ Y e. A ) ) -> ( ( F ` X ) = Y <-> X = ( F ` Y ) ) ) $=
+      ( wf cv cfv wceq wral wa wcel ccnv wf1o wb wfn simpll ffn syl simpl eqcom
+      nvocnv nvof1o syl2anc simprl simprr f1ocnvfvb syl3anc fveq1d eqeq1d bitrd
+      bitrdi ) BBCFZAGZCHCHUNIABJZKZDBLZEBLZKZKZDCHEIZECMZHZDIZDECHZIZUTBBCNZUQ
+      URVAVDOUTCBPZVBCIZVGUTUMVHUMUOUSQBBCRSUTUPVIUPUSTABCUBSZBCUCUDUPUQURUEUPU
+      QURUFBBDECUGUHUTVDVEDIVFUTVCVEDUTEVBCVJUIUJVEDUAULUK $.
+  $}
+
+  ${
     $d F x y $.  $d G x y $.  $d A x y $.  $d B x y $.
     $( Condition for function equality in terms of vanishing of the composition
        with the converse. _EDITORIAL_:  Is there a relation-algebraic proof of

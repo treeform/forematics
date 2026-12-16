@@ -374638,6 +374638,473 @@ $)
   $}
 
   ${
+    nm0ds.n $e |- N = ( norm ` G ) $.
+    nm0ds.x $e |- X = ( Base ` G ) $.
+    nm0ds.z $e |- .0. = ( 0g ` G ) $.
+    nm0ds.d $e |- D = ( dist ` G ) $.
+    $( The distance from zero to an element of a normed group is its norm.
+       Compare ~ nmval .  Ported from theorem "dist__zero__left" in Lean's
+       Mathlib (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nm0ds $p |- ( ( G e. NrmGrp /\ A e. X ) -> ( .0. D A ) = ( N ` A ) ) $=
+      ( cngp wcel wa co cfv cxms wceq simpl ngpxms syl cgrp ngpgrp simpr xmssym
+      grpidcl syl3anc nmval eqtr4d ) CKLZAELZMZFABNZAFBNZADOZUKCPLZFELZUJULUMQU
+      KUIUOUIUJRZCSTUKCUALZUPUKUIURUQCUBTECFHIUETUIUJUCZFABCEHJUDUFUKUJUNUMQUSA
+      BDCEFGHIJUGTUH $.
+  $}
+
+  ${
+    nmle0.x $e |- X = ( Base ` G ) $.
+    nmle0.n $e |- N = ( norm ` G ) $.
+    nmle0.z $e |- .0. = ( 0g ` G ) $.
+    $( The norm of an element of a normed group is at most zero exactly when
+       the element is zero.  Compare ~ nmeq0 .  Ported from theorem
+       "norm__le__zero__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmle0 $p |- ( ( G e. NrmGrp /\ A e. X ) -> ( ( N ` A ) <_ 0 <-> A = .0.
+        ) ) $=
+      ( cngp wcel wa cfv cc0 cle wbr wceq simpl simpr syl2anc cr nmge0 biantrud
+      wb nmcl 0red letri3 bitr4d nmeq0 bitrd ) BIJZADJZKZACLZMNOZUMMPZAEPULUNUN
+      MUMNOZKZUOULUPUNULUJUKUPUJUKQZUJUKRZABCDFGUASUBULUMTJZMTJUOUQUCULUJUKUTUR
+      USABCDFGUDSULUEUMMUFSUGABCDEFGHUHUI $.
+  $}
+
+  ${
+    nmne0b.x $e |- X = ( Base ` G ) $.
+    nmne0b.n $e |- N = ( norm ` G ) $.
+    nmne0b.z $e |- .0. = ( 0g ` G ) $.
+    $( The norm of an element of a normed group is nonzero exactly when the
+       element is nonzero.  Compare ~ nmne0 and ~ nmgt0 .  Ported from theorem
+       "norm__ne__zero__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmne0b $p |- ( ( G e. NrmGrp /\ A e. X ) -> ( ( N ` A ) =/= 0 <-> A =/=
+        .0. ) ) $=
+      ( cngp wcel wa cfv cc0 nmeq0 necon3bid ) BIJADJKACLMAEABCDEFGHNO $.
+  $}
+
+  ${
+    nmsubeq0.x $e |- X = ( Base ` G ) $.
+    nmsubeq0.n $e |- N = ( norm ` G ) $.
+    nmsubeq0.m $e |- .- = ( -g ` G ) $.
+    $( The norm of a difference in a normed group is zero exactly when the
+       two elements are equal.  Compare ~ nmeq0 and ~ grpsubeq0 .  Ported from
+       theorem "norm__sub__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmsubeq0 $p |- ( ( G e. NrmGrp /\ A e. X /\ B e. X ) -> ( ( N ` ( A .-
+        B ) ) = 0 <-> A = B ) ) $=
+      ( cngp wcel w3a co cfv cc0 wceq c0g wb simp1 syl3anc cgrp syl simp2 simp3
+      ngpgrp grpsubcl eqid nmeq0 syl2anc grpsubeq0 bitrd ) CJKZAFKZBFKZLZABDMZE
+      NOPZUPCQNZPZABPZUOULUPFKZUQUSRULUMUNSZUOCUAKZUMUNVAUOULVCVBCUEUBZULUMUNUC
+      ZULUMUNUDZFCDABGIUFTUPCEFURGHURUGZUHUIUOVCUMUNUSUTRVDVEVFFCDABURGVGIUJTUK
+      $.
+  $}
+
+  ${
+    nmsubgt0.x $e |- X = ( Base ` G ) $.
+    nmsubgt0.n $e |- N = ( norm ` G ) $.
+    nmsubgt0.m $e |- .- = ( -g ` G ) $.
+    $( The norm of a difference in a normed group is positive exactly when
+       the two elements are different.  Compare ~ nmgt0 .  Ported from theorem
+       "norm__sub__pos__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmsubgt0 $p |- ( ( G e. NrmGrp /\ A e. X /\ B e. X ) -> ( 0 < ( N ` ( A
+        .- B ) ) <-> A =/= B ) ) $=
+      ( cngp wcel w3a co c0g cfv wne cc0 wb syl3anc wceq clt wbr simp1 cgrp syl
+      ngpgrp simp2 simp3 grpsubcl eqid nmgt0 syl2anc grpsubeq0 necon3bid bitr3d
+      ) CJKZAFKZBFKZLZABDMZCNOZPZQUTEOUAUBZABPUSUPUTFKZVBVCRUPUQURUCZUSCUDKZUQU
+      RVDUSUPVFVECUFUEZUPUQURUGZUPUQURUHZFCDABGIUISUTCEFVAGHVAUJZUKULUSUTVAABUS
+      VFUQURUTVATABTRVGVHVIFCDABVAGVJIUMSUNUO $.
+  $}
+
+  ${
+    nmtri3.x $e |- X = ( Base ` G ) $.
+    nmtri3.n $e |- N = ( norm ` G ) $.
+    nmtri3.p $e |- .+ = ( +g ` G ) $.
+    $( Triangle inequality for the norm of a sum of three elements of a
+       normed group.  Compare ~ nmtri .  Ported from theorem
+       "norm__add<HTML>&#8323;</HTML>__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmtri3 $p |- ( ( G e. NrmGrp /\ ( A e. X /\ B e. X /\ C e. X ) ) -> ( N
+        ` ( ( A .+ B ) .+ C ) ) <_ ( ( ( N ` A ) + ( N ` B ) ) + ( N ` C ) ) )
+        $=
+      ( wcel co cfv caddc cr syl3anc nmcl syl2anc readdcld cle cngp w3a wa cgrp
+      simpl ngpgrp syl simpr1 simpr2 grpcl simpr3 wbr nmtri leadd1d mpbid letrd
+      ) EUAKZAGKZBGKZCGKZUBZUCZABDLZCDLZFMZVCFMZCFMZNLZAFMZBFMZNLZVGNLZVBUQVDGK
+      ZVEOKUQVAUEZVBEUDKZVCGKZUTVMVBUQVOVNEUFUGZVBVOURUSVPVQUQURUSUTUHZUQURUSUT
+      UIZGDEABHJUJPZUQURUSUTUKZGDEVCCHJUJPVDEFGHIQRVBVFVGVBUQVPVFOKVNVTVCEFGHIQ
+      RZVBUQUTVGOKVNWACEFGHIQRZSVBVKVGVBVIVJVBUQURVIOKVNVRAEFGHIQRVBUQUSVJOKVNV
+      SBEFGHIQRSZWCSVBUQVPUTVEVHTULVNVTWAVCCDEFGHIJUMPVBVFVKTULZVHVLTULVBUQURUS
+      WEVNVRVSABDEFGHIJUMPVBVFVKVGWBWDWCUNUOUP $.
+  $}
+
+  ${
+    nmtrile.x $e |- X = ( Base ` G ) $.
+    nmtrile.n $e |- N = ( norm ` G ) $.
+    nmtrile.p $e |- .+ = ( +g ` G ) $.
+    nmtrile.g $e |- ( ph -> G e. NrmGrp ) $.
+    nmtrile.a $e |- ( ph -> A e. X ) $.
+    nmtrile.b $e |- ( ph -> B e. X ) $.
+    nmtrile.r $e |- ( ph -> R e. RR ) $.
+    nmtrile.s $e |- ( ph -> S e. RR ) $.
+    nmtrile.1 $e |- ( ph -> ( N ` A ) <_ R ) $.
+    nmtrile.2 $e |- ( ph -> ( N ` B ) <_ S ) $.
+    $( Triangle inequality for the norm of a sum, with bounds on the norms
+       of the terms.  Compare ~ nmtri .  Ported from theorem
+       "norm__add__le__of__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmtrile $p |- ( ph -> ( N ` ( A .+ B ) ) <_ ( R + S ) ) $=
+      ( wcel co cfv caddc cngp cr cgrp ngpgrp syl syl3anc nmcl syl2anc readdcld
+      grpcl cle wbr nmtri le2addd letrd ) ABCDUAZHUBZBHUBZCHUBZUCUAZEFUCUAAGUDT
+      ZUSITZUTUETMAGUFTZBITZCITZVEAVDVFMGUGUHNOIDGBCJLUMUIUSGHIJKUJUKAVAVBAVDVG
+      VAUETMNBGHIJKUJUKZAVDVHVBUETMOCGHIJKUJUKZULAEFPQULAVDVGVHUTVCUNUOMNOBCDGH
+      IJKLUPUIAVAVBEFVIVJPQRSUQUR $.
+  $}
+
+  ${
+    nmmtrile.x $e |- X = ( Base ` G ) $.
+    nmmtrile.n $e |- N = ( norm ` G ) $.
+    nmmtrile.m $e |- .- = ( -g ` G ) $.
+    nmmtrile.g $e |- ( ph -> G e. NrmGrp ) $.
+    nmmtrile.a $e |- ( ph -> A e. X ) $.
+    nmmtrile.b $e |- ( ph -> B e. X ) $.
+    nmmtrile.r $e |- ( ph -> R e. RR ) $.
+    nmmtrile.s $e |- ( ph -> S e. RR ) $.
+    nmmtrile.1 $e |- ( ph -> ( N ` A ) <_ R ) $.
+    nmmtrile.2 $e |- ( ph -> ( N ` B ) <_ S ) $.
+    $( Triangle inequality for the norm of a difference, with bounds on the
+       norms of the terms.  Compare ~ nmmtri .  Ported from theorem
+       "norm__sub__le__of__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmmtrile $p |- ( ph -> ( N ` ( A .- B ) ) <_ ( R + S ) ) $=
+      ( wcel co cfv caddc cngp cr cgrp ngpgrp syl grpsubcl syl3anc nmcl syl2anc
+      readdcld cle wbr nmmtri le2addd letrd ) ABCGUAZHUBZBHUBZCHUBZUCUAZDEUCUAA
+      FUDTZUSITZUTUETMAFUFTZBITZCITZVEAVDVFMFUGUHNOIFGBCJLUIUJUSFHIJKUKULAVAVBA
+      VDVGVAUETMNBFHIJKUKULZAVDVHVBUETMOCFHIJKUKULZUMADEPQUMAVDVGVHUTVCUNUOMNOB
+      CFGHIJKLUPUJAVAVBDEVIVJPQRSUQUR $.
+  $}
+
+  ${
+    nmlesub.x $e |- X = ( Base ` G ) $.
+    nmlesub.n $e |- N = ( norm ` G ) $.
+    nmlesub.m $e |- .- = ( -g ` G ) $.
+    $( The norm of an element of a normed group is at most the norm of a
+       second element plus the norm of their difference.  Mathlib also calls
+       this norm__le__insert' .  Compare ~ nmtri2 .  Ported from theorem
+       "norm__le__norm__add__norm__sub'" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmlesub $p |- ( ( G e. NrmGrp /\ A e. X /\ B e. X ) -> ( N ` A ) <_ ( (
+        N ` B ) + ( N ` ( A .- B ) ) ) ) $=
+      ( wcel cfv co caddc cle syl wceq grpsubid1 syl2anc fveq2d cr cngp w3a c0g
+      simp1 simp2 simp3 cgrp ngpgrp eqid grpidcl nmtri2 syl13anc oveq2d 3brtr3d
+      wbr grpsubcl syl3anc nmcl recnd addcomd breqtrd ) CUAJZAFJZBFJZUBZAEKZABD
+      LZEKZBEKZMLZVIVHMLNVEACUCKZDLZEKZVHBVKDLZEKZMLZVFVJNVEVBVCVDVKFJZVMVPNUOV
+      BVCVDUDZVBVCVDUEZVBVCVDUFZVECUGJZVQVEVBWAVRCUHOZFCVKGVKUIZUJOABVKCDEFGHIU
+      KULVEVLAEVEWAVCVLAPWBVSFCDAVKGWCIQRSVEVOVIVHMVEVNBEVEWAVDVNBPWBVTFCDBVKGW
+      CIQRSUMUNVEVHVIVEVHVEVBVGFJZVHTJVRVEWAVCVDWDWBVSVTFCDABGIUPUQVGCEFGHURRUS
+      VEVIVEVBVDVITJVRVTBCEFGHURRUSUTVA $.
+  $}
+
+  ${
+    nmlesub2.x $e |- X = ( Base ` G ) $.
+    nmlesub2.n $e |- N = ( norm ` G ) $.
+    nmlesub2.m $e |- .- = ( -g ` G ) $.
+    $( The norm of an element of a normed group is at most the norm of a
+       second element plus the norm of their difference.  Mathlib also calls
+       this norm__le__insert .  Compare ~ nmlesub .  Ported from theorem
+       "norm__le__norm__add__norm__sub" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmlesub2 $p |- ( ( G e. NrmGrp /\ A e. X /\ B e. X ) -> ( N ` B ) <_ (
+        ( N ` A ) + ( N ` ( A .- B ) ) ) ) $=
+      ( cngp wcel w3a cfv co caddc cle wbr simp1 simp3 syl3anc simp2 wceq nmsub
+      nmlesub oveq2d breqtrd ) CJKZAFKZBFKZLZBEMZAEMZBADNEMZONZULABDNEMZONPUJUG
+      UIUHUKUNPQUGUHUIRZUGUHUISZUGUHUIUAZBACDEFGHIUDTUJUMUOULOUJUGUIUHUMUOUBUPU
+      QURBACDEFGHIUCTUEUF $.
+  $}
+
+  ${
+    nmleadd.x $e |- X = ( Base ` G ) $.
+    nmleadd.n $e |- N = ( norm ` G ) $.
+    nmleadd.p $e |- .+ = ( +g ` G ) $.
+    $( The norm of an element of a normed group is at most the norm of its
+       sum with a second element plus the norm of the second element.  Compare
+       ~ nmmtri .  Ported from theorem "norm__le__add__norm__add" in Lean's
+       Mathlib (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmleadd $p |- ( ( G e. NrmGrp /\ A e. X /\ B e. X ) -> ( N ` A ) <_ ( (
+        N ` ( A .+ B ) ) + ( N ` B ) ) ) $=
+      ( cngp wcel w3a co csg cfv caddc cle cgrp wceq syl3anc simp1 ngpgrp simp2
+      syl simp3 eqid grppncan fveq2d wbr grpcl nmmtri eqbrtrrd ) DJKZAFKZBFKZLZ
+      ABCMZBDNOZMZEOZAEOUQEOBEOPMZQUPUSAEUPDRKZUNUOUSASUPUMVBUMUNUOUAZDUBUDZUMU
+      NUOUCZUMUNUOUEZFCDURABGIURUFZUGTUHUPUMUQFKZUOUTVAQUIVCUPVBUNUOVHVDVEVFFCD
+      ABGIUJTVFUQBDUREFGHVGUKTUL $.
+  $}
+
+  ${
+    ngpelbl.n $e |- N = ( norm ` G ) $.
+    ngpelbl.x $e |- X = ( Base ` G ) $.
+    ngpelbl.m $e |- .- = ( -g ` G ) $.
+    ngpelbl.d $e |- D = ( ( dist ` G ) |` ( X X. X ) ) $.
+    $( Membership in a ball of a normed group, in terms of the norm of a
+       difference.  Compare ~ ngpocelbl .  Ported from theorem
+       "mem__ball__iff__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ngpelbl $p |- ( ( G e. NrmGrp /\ R e. RR* /\ ( P e. X /\ A e. X ) ) ->
+        ( A e. ( P ( ball ` D ) R ) <-> ( N ` ( A .- P ) ) < R ) ) $=
+      ( wcel wa cfv co clt wbr syl syl3anc cngp cxr w3a cbl cxmet wb cmet simp1
+      ngpmet metxmet simp3l simp2 elbl simp3r biantrurd cds cxp cres oveqi wceq
+      bitr4d ovres syl2anc eqid ngpdsr eqtrd eqtrid breq1d bitrd ) EUAMZDUBMZCH
+      MZAHMZNZUCZACDBUDOPMZCABPZDQRZACFPGOZDQRVOVPVMVRNZVRVOBHUEOMZVLVKVPVTUFVO
+      BHUGOMZWAVOVJWBVJVKVNUHZBEHJLUISBHUJSVJVKVLVMUKZVJVKVNULABCDHUMTVOVMVRVJV
+      KVLVMUNZUOVAVOVQVSDQVOVQCAEUPOZHHUQURZPZVSBWGCALUSVOWHCAWFPZVSVOVLVMWHWIU
+      TWDWECAHHWFVBVCVOVJVLVMWIVSUTWCWDWECAWFEFGHIJKWFVDVETVFVGVHVI $.
+  $}
+
+  ${
+    ngpelbl2.n $e |- N = ( norm ` G ) $.
+    ngpelbl2.x $e |- X = ( Base ` G ) $.
+    ngpelbl2.m $e |- .- = ( -g ` G ) $.
+    ngpelbl2.d $e |- D = ( ( dist ` G ) |` ( X X. X ) ) $.
+    $( Membership in a ball of a normed group, in terms of the norm of a
+       difference.  Compare ~ ngpelbl .  Ported from theorem
+       "mem__ball__iff__norm'" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ngpelbl2 $p |- ( ( G e. NrmGrp /\ R e. RR* /\ ( P e. X /\ A e. X ) ) ->
+        ( A e. ( P ( ball ` D ) R ) <-> ( N ` ( P .- A ) ) < R ) ) $=
+      ( wcel wa cfv co clt wbr syl syl3anc cngp cxr w3a cbl cxmet wb cmet simp1
+      ngpmet metxmet simp3l simp2 elbl simp3r biantrurd cds cxp cres oveqi wceq
+      bitr4d ovres syl2anc eqid ngpds eqtrd eqtrid breq1d bitrd ) EUAMZDUBMZCHM
+      ZAHMZNZUCZACDBUDOPMZCABPZDQRZCAFPGOZDQRVOVPVMVRNZVRVOBHUEOMZVLVKVPVTUFVOB
+      HUGOMZWAVOVJWBVJVKVNUHZBEHJLUISBHUJSVJVKVLVMUKZVJVKVNULABCDHUMTVOVMVRVJVK
+      VLVMUNZUOVAVOVQVSDQVOVQCAEUPOZHHUQURZPZVSBWGCALUSVOWHCAWFPZVSVOVLVMWHWIUT
+      WDWECAHHWFVBVCVOVJVLVMWIVSUTWCWDWECAWFEFGHIJKWFVDVETVFVGVHVI $.
+  $}
+
+  ${
+    ngpelbl0.n $e |- N = ( norm ` G ) $.
+    ngpelbl0.x $e |- X = ( Base ` G ) $.
+    ngpelbl0.z $e |- .0. = ( 0g ` G ) $.
+    ngpelbl0.d $e |- D = ( ( dist ` G ) |` ( X X. X ) ) $.
+    $( Membership in a ball around zero of a normed group.  Compare ~
+       ngpelbl .  Ported from theorem "mem__ball__zero__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ngpelbl0 $p |- ( ( G e. NrmGrp /\ R e. RR* /\ A e. X ) -> ( A e. ( .0.
+        ( ball ` D ) R ) <-> ( N ` A ) < R ) ) $=
+      ( cngp wcel cxr w3a cfv co clt wbr syl cbl csg wb simp1 simp2 cgrp ngpgrp
+      grpidcl simp3 eqid ngpelbl syl112anc wceq grpsubid1 syl2anc fveq2d breq1d
+      bitrd ) DLMZCNMZAFMZOZAGCBUAPQMZAGDUBPZQZEPZCRSZAEPZCRSVBUSUTGFMZVAVCVGUC
+      USUTVAUDZUSUTVAUEVBDUFMZVIVBUSVKVJDUGTZFDGIJUHTUSUTVAUIZABGCDVDEFHIVDUJZK
+      UKULVBVFVHCRVBVEAEVBVKVAVEAUMVLVMFDVDAGIJVNUNUOUPUQUR $.
+  $}
+
+  ${
+    $d x D $.
+    $d x G $.
+    $d x N $.
+    $d x R $.
+    $d x X $.
+    $d x .0. $.
+    ngpbl0.n $e |- N = ( norm ` G ) $.
+    ngpbl0.x $e |- X = ( Base ` G ) $.
+    ngpbl0.z $e |- .0. = ( 0g ` G ) $.
+    ngpbl0.d $e |- D = ( ( dist ` G ) |` ( X X. X ) ) $.
+    $( A ball around zero of a normed group is the set of elements of norm
+       less than the radius.  Compare ~ ngpelbl0 .  Ported from theorem
+       "ball__zero__eq" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ngpbl0 $p |- ( ( G e. NrmGrp /\ R e. RR* ) -> ( .0. ( ball ` D ) R ) =
+        { x e. X | ( N ` x ) < R } ) $=
+      ( wcel wa cfv co clt wbr crab wceq syl cngp cxr cbl cv cxmet simpl ngpmet
+      cmet metxmet cgrp ngpgrp grpidcl simpr blval syl3anc cds cxp oveqi adantr
+      cres ovres syl2anc simpll eqid nm0ds eqtrd eqtrid breq1d rabbidva ) DUALZ
+      CUBLZMZGCBUCNOZGAUDZBOZCPQZAFRZVNENZCPQZAFRVLBFUENLZGFLZVKVMVQSVLBFUHNLZV
+      TVLVJWBVJVKUFZBDFIKUGTBFUITVLDUJLZWAVLVJWDWCDUKTFDGIJULTZVJVKUMABGCFUNUOV
+      LVPVSAFVLVNFLZMZVOVRCPWGVOGVNDUPNZFFUQUTZOZVRBWIGVNKURWGWJGVNWHOZVRWGWAWF
+      WJWKSVLWAWFWEUSVLWFUMZGVNFFWHVAVBWGVJWFWKVRSVJVKWFVCWLVNWHDEFGHIJWHVDVEVB
+      VFVGVHVIVF $.
+  $}
+
+  ${
+    nmltbl.n $e |- N = ( norm ` G ) $.
+    nmltbl.x $e |- X = ( Base ` G ) $.
+    nmltbl.d $e |- D = ( ( dist ` G ) |` ( X X. X ) ) $.
+    $( The norm of an element of a ball in a normed group is less than the
+       norm of the center plus the radius.  Compare ~ ngpelbl .  Ported from
+       theorem "norm__lt__of__mem__ball" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmltbl $p |- ( ( G e. NrmGrp /\ R e. RR /\ ( P e. X /\ A e. ( P ( ball
+        ` D ) R ) ) ) -> ( N ` A ) < ( ( N ` P ) + R ) ) $=
+      ( wcel cr cfv co clt wbr syl syl3anc mpbid nmcl cngp cbl wa w3a csg caddc
+      simp1 simp3r cxmet cxr cmet ngpmet metxmet simp3l simp2 rexrd elbl simpld
+      wb syl2anc cgrp ngpgrp eqid grpsubcl readdcld cle nmlesub ngpelbl ltadd2d
+      syl112anc lelttrd ) EUAKZDLKZCGKZACDBUBMNKZUCZUDZAFMZCFMZACEUEMZNZFMZUFNZ
+      VSDUFNZVQVLAGKZVRLKVLVMVPUGZVQWECABNDOPZVQVOWEWGUCZVLVMVNVOUHZVQBGUIMKZVN
+      DUJKZVOWHUSVQBGUKMKZWJVQVLWLWFBEGIJULQBGUMQVLVMVNVOUNZVQDVLVMVPUOZUPZABCD
+      GUQRSURZAEFGIHTUTVQVSWBVQVLVNVSLKWFWMCEFGIHTUTZVQVLWAGKZWBLKWFVQEVAKZWEVN
+      WRVQVLWSWFEVBQWPWMGEVTACIVTVCZVDRWAEFGIHTUTZVEVQVSDWQWNVEVQVLWEVNVRWCVFPW
+      FWPWMACEVTFGIHWTVGRVQWBDOPZWCWDOPVQVOXBWIVQVLWKVNWEVOXBUSWFWOWMWPABCDEVTF
+      GHIWTJVHVJSVQWBDVSXAWNWQVISVK $.
+  $}
+
+  ${
+    ngpaddle.x $e |- X = ( Base ` G ) $.
+    ngpaddle.p $e |- .+ = ( +g ` G ) $.
+    ngpaddle.d $e |- D = ( dist ` G ) $.
+    $( The distance between two sums in an abelian normed group is at most
+       the sum of the distances of the terms.  Compare ~ ngprcan and ~ ngplcan
+       .  Ported from theorem "dist__add__add__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Uniform).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ngpaddle $p |- ( ( ( G e. NrmGrp /\ G e. Abel ) /\ ( A e. X /\ B e. X )
+        /\ ( C e. X /\ E e. X ) ) -> ( ( A .+ B ) D ( C .+ E ) ) <_ ( ( A D C )
+        + ( B D E ) ) ) $=
+      ( wcel wa cfv co caddc cle syl3anc wceq ngpds cngp w3a csg cnm wbr simp1l
+      cabl cgrp ngpgrp syl simp2l simp3l eqid simp2r simp3r nmtri grpcl ablsub4
+      grpsubcl simp1r syl122anc fveq2d eqtrd oveq12d 3brtr4d ) GUALZGUGLZMZAHLZ
+      BHLZMZCHLZFHLZMZUBZACGUCNZOZBFVPOZEOZGUDNZNZVQVTNZVRVTNZPOZABEOZCFEOZDOZA
+      CDOZBFDOZPOQVOVFVQHLZVRHLZWAWDQUEVFVGVKVNUFZVOGUHLZVIVLWJVOVFWMWLGUIUJZVH
+      VIVJVNUKZVHVKVLVMULZHGVPACIVPUMZUSRVOWMVJVMWKWNVHVIVJVNUNZVHVKVLVMUOZHGVP
+      BFIWQUSRVQVREGVTHIVTUMZJUPRVOWGWEWFVPOZVTNZWAVOVFWEHLZWFHLZWGXBSWLVOWMVIV
+      JXCWNWOWRHEGABIJUQRVOWMVLVMXDWNWPWSHEGCFIJUQRWEWFDGVPVTHWTIWQKTRVOXAVSVTV
+      OVGVIVJVLVMXAVSSVFVGVKVNUTWOWRWPWSHEGVPFABCIJWQURVAVBVCVOWHWBWIWCPVOVFVIV
+      LWHWBSWLWOWPACDGVPVTHWTIWQKTRVOVFVJVMWIWCSWLWRWSBFDGVPVTHWTIWQKTRVDVE $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y G $.
+    $d x y M $.
+    $d x y N $.
+    $d x y X $.
+    $d x y .x. $.
+    nmmulgle.x $e |- X = ( Base ` G ) $.
+    nmmulgle.n $e |- N = ( norm ` G ) $.
+    nmmulgle.t $e |- .x. = ( .g ` G ) $.
+    $( The norm of a nonnegative integer multiple in a normed group is at
+       most the multiple of the norm.  The proof is by induction, see ~ nn0indd
+       .  Ported from theorem "norm__nsmul__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmmulgle $p |- ( ( G e. NrmGrp /\ M e. NN0 /\ A e. X ) -> ( N ` ( M .x.
+        A ) ) <_ ( M x. ( N ` A ) ) ) $=
+      ( wcel co cfv cmul cle wbr cc0 wceq oveq1 fveq2d syl vx vy cngp cn0 simp1
+      w3a wa simp3 jca simp2 cv c1 caddc breq12d 0le0 a1i c0g simpr mulg0 simpl
+      eqid eqtrd cr nmcl syl2anc recnd mul02d 3brtr4d cplusg simpll cgrp ngpgrp
+      cmnd grpmnd simplr mulgnn0cl syl3anc grpcl readdcld nn0red remulcld nmtri
+      nm0 leadd1d mpbid letrd mulgnn0p1 nn0cnd adddirp1d nn0indd ) CUCJZDUDJZAF
+      JZUFZWKWMUGZWLDABKZELZDAELZMKZNOZWNWKWMWKWLWMUEWKWLWMUHUIWKWLWMUJWOUAUKZA
+      BKZELZXAWRMKZNOPABKZELZPWRMKZNOUBUKZABKZELZXHWRMKZNOZXHULUMKZABKZELZXMWRM
+      KZNOWTUAUBDXAPQZXCXFXDXGNXQXBXEEXAPABRSXAPWRMRUNXAXHQZXCXJXDXKNXRXBXIEXAX
+      HABRSXAXHWRMRUNXAXMQZXCXOXDXPNXSXBXNEXAXMABRSXAXMWRMRUNXADQZXCWQXDWSNXTXB
+      WPEXADABRSXADWRMRUNWOPPXFXGNPPNOWOUOUPWOXFCUQLZELZPWOXEYAEWOWMXEYAQWKWMUR
+      ZFBCAYAGYAVAZIUSTSWOWKYBPQWKWMUTZCEYAHYDWCTVBWOWRWOWRWOWKWMWRVCJZYEYCACEF
+      GHVDZVEVFVGVHWOXHUDJZUGZXLUGZXIACVILZKZELZXKWRUMKZXOXPNYJYMXJWRUMKZYNYJWK
+      YLFJZYMVCJYJWOWKWOYHXLVJZYETZYJCVKJZXIFJZWMYPYJWKYSYRCVLTZYJCVMJZYHWMYTYJ
+      YSUUBUUACVNTZWOYHXLVOZYJWOWMYQYCTZFBCXHAGIVPVQZUUEFYKCXIAGYKVAZVRVQYLCEFG
+      HVDVEYJXJWRYJWKYTXJVCJYRUUFXICEFGHVDVEZYJWKWMYFYRUUEYGVEZVSYJXKWRYJXHWRYJ
+      XHUUDVTUUIWAZUUIVSYJWKYTWMYMYONOYRUUFUUEXIAYKCEFGHUUGWBVQYJXLYOYNNOYIXLUR
+      YJXJXKWRUUHUUJUUIWDWEWFYJXNYLEYJUUBYHWMXNYLQUUCUUDUUEFYKBCXHAGIUUGWGVQSYJ
+      XHWRYJXHUUDWHYJWRUUIVFWIVHWJVE $.
+  $}
+
+  ${
+    nmmulgzle.x $e |- X = ( Base ` G ) $.
+    nmmulgzle.n $e |- N = ( norm ` G ) $.
+    nmmulgzle.t $e |- .x. = ( .g ` G ) $.
+    $( The norm of an integer multiple in a normed group is at most the
+       absolute value of the integer times the norm.  Mathlib states this for
+       abelian groups.  Compare ~ nmmulgle .  Ported from theorem
+       "norm__zsmul__le" in Lean's Mathlib (Mathlib.Analysis.Normed.Group.Int).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    nmmulgzle $p |- ( ( G e. NrmGrp /\ M e. ZZ /\ A e. X ) -> ( N ` ( M .x.
+        A ) ) <_ ( ( abs ` M ) x. ( N ` A ) ) ) $=
+      ( wcel cc0 cle wbr co cfv cmul wa adantr wceq syl2anc cngp w3a cabs simp1
+      cz cn0 simp2 simpr elnn0z sylanbrc simp3 nmmulgle syl3anc cr absid oveq1d
+      zred breqtrrd cminusg cgrp ngpgrp syl mulgabsinv syl31anc fveq2d nn0abscl
+      eqid grpinvcl eqbrtrd nminv oveq2d breqtrd wo 0red letric mpjaodan ) CUAJ
+      ZDUEJZAFJZUBZKDLMZDABNZEOZDUCOZAEOZPNZLMDKLMZVTWAQZWCDWEPNZWFLWHVQDUFJZVS
+      WCWILMVTVQWAVQVRVSUDZRWHVRWAWJVTVRWAVQVRVSUGZRVTWAUHZDUIUJVTVSWAVQVRVSUKZ
+      RABCDEFGHIULUMWHWDDWEPWHDUNJZWAWDDSVTWOWAVTDWLUQZRWMDUOTUPURVTWGQZWCWDACU
+      SOZOZEOZPNZWFLWQWCWDWSBNZEOZXALWQWBXBEWQCUTJZVRVSWGWBXBSVTXDWGVTVQXDWKCVA
+      VBRZVTVRWGWLRZVTVSWGWNRZVTWGUHFBCWRDAGIWRVGZVCVDVEWQVQWDUFJZWSFJZXCXALMVT
+      VQWGWKRZWQVRXIXFDVFVBWQXDVSXJXEXGFCWRAGXHVHTWSBCWDEFGHIULUMVIWQWTWEWDPWQV
+      QVSWTWESXKXGACWREFGHXHVJTVKVLVTKUNJWOWAWGVMVTVNWPKDVOTVP $.
+  $}
+
+  ${
     sgrim.x $e |- X = ( T |`s U ) $.
     sgrim.d $e |- D = ( dist ` T ) $.
     sgrim.e $e |- E = ( dist ` X ) $.

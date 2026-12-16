@@ -375727,6 +375727,46 @@ $)
       SVPVQVTXDBDEFIJVKVLVMVNVO $.
   $}
 
+  ${
+    $d x y A $.
+    $d x y M $.
+    $d x y N $.
+    $d x y R $.
+    $d x y X $.
+    $d x y .^ $.
+    nmexp.x $e |- X = ( Base ` R ) $.
+    nmexp.n $e |- N = ( norm ` R ) $.
+    nmexp.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( The norm of a power in a nonzero normed ring is the power of the
+       norm.  In set.mm the norm of a normed ring is multiplicative, while
+       Mathlib assumes this through NormMulClass and NormOneClass .  The proof
+       is by induction, see ~ nn0indd .  Compare ~ nmmul and ~ nm1 .  Ported
+       from theorem "norm__pow" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmexp $p |- ( ( ( R e. NrmRing /\ R e. NzRing ) /\ ( M e. NN0 /\ A e. X
+        ) ) -> ( N ` ( M .^ A ) ) = ( ( N ` A ) ^ M ) ) $=
+      ( wcel wa co cfv cexp wceq cc0 c1 oveq1 fveq2d syl vx cnrg cnzr cn0 simpl
+      vy simprr jca simprl cv caddc oveq2 eqeq12d cur simpr cmgp eqid ringidval
+      mgpbas mulg0 nm1 eqtrd cngp simpll nrgngp nmcl syl2anc recnd exp0d eqtr4d
+      cr cmul cmulr cmnd crg nrgring ringmgp simplr mulgnn0p1 syl3anc mulgnn0cl
+      mgpplusg nmmul oveq1d 3eqtrd cc expp1d nn0indd ) BUBJZBUCJZKZDUDJZAFJZKZK
+      ZWKWMKZWLDACLZEMZAEMZDNLZOZWOWKWMWKWNUEWKWLWMUGUHWKWLWMUIWPUAUJZACLZEMZWS
+      XBNLZOPACLZEMZWSPNLZOUFUJZACLZEMZWSXINLZOZXIQUKLZACLZEMZWSXNNLZOXAUAUFDXB
+      POZXDXGXEXHXRXCXFEXBPACRSXBPWSNULUMXBXIOZXDXKXEXLXSXCXJEXBXIACRSXBXIWSNUL
+      UMXBXNOZXDXPXEXQXTXCXOEXBXNACRSXBXNWSNULUMXBDOZXDWRXEWTYAXCWQEXBDACRSXBDW
+      SNULUMWPXGQXHWPXGBUNMZEMZQWPXFYBEWPWMXFYBOWKWMUOZFCBUPMZAYBFBYEYEUQZGUSZB
+      YBYEYFYBUQZURIUTTSWPWKYCQOWKWMUEBYBEHYHVATVBWPWSWPWSWPBVCJZWMWSVKJWPWIYIW
+      IWJWMVDZBVETYDABEFGHVFVGVHZVIVJWPXIUDJZKZXMKZXPXLWSVLLZXQYNXPXJABVMMZLZEM
+      ZXKWSVLLZYOYNXOYQEYNYEVNJZYLWMXOYQOYNBVOJZYTYNWIUUAYNWPWIWPYLXMVDZYJTZBVP
+      TBYEYFVQTZWPYLXMVRZYNWPWMUUBYDTZFYPCYEXIAYGIBYPYEYFYPUQZWBVSVTSYNWIXJFJZW
+      MYRYSOUUCYNYTYLWMUUHUUDUUEUUFFCYEXIAYGIWAVTUUFXJABYPEFGHUUGWCVTYNXKXLWSVL
+      YMXMUOWDWEYNWSXIYNWPWSWFJUUBYKTUUEWGVJWHVG $.
+  $}
+
   $( A nonzero normed ring is a domain.  (Contributed by Mario Carneiro,
      4-Oct-2015.) $)
   nrgdomn $p |- ( R e. NrmRing -> ( R e. Domn <-> R e. NzRing ) ) $=

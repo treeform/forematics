@@ -280475,6 +280475,349 @@ $)
       E $.
   $}
 
+  ${
+    ringnegsq.b $e |- B = ( Base ` R ) $.
+    ringnegsq.n $e |- N = ( invg ` R ) $.
+    ringnegsq.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringnegsq.r $e |- ( ph -> R e. Ring ) $.
+    ringnegsq.x $e |- ( ph -> X e. B ) $.
+    $( The square of the negative of an element of a ring is the square of
+       the element.  Compare ~ ringm2neg .  Ported from theorem "neg__sq" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Commute).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ringnegsq $p |- ( ph -> ( 2 .^ ( N ` X ) ) = ( 2 .^ X ) ) $=
+      ( c2 cfv co cmulr wcel wceq eqid mulg2 syl ringgrpd grpinvcld cmgp mgpbas
+      mgpplusg ringm2neg eqtrd eqtr4d ) ALFEMZDNZFFCOMZNZLFDNZAUJUIUIUKNZULAUIB
+      PUJUNQABCEFGHACJUAKUBBUKDCUCMZUIBCUOUORZGUDZICUKUOUPUKRZUEZSTABCUKEFFGURH
+      JKKUFUGAFBPUMULQKBUKDUOFUQIUSSTUH $.
+  $}
+
+  ${
+    ringneg1sq.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1sq.n $e |- N = ( invg ` R ) $.
+    ringneg1sq.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1sq.r $e |- ( ph -> R e. Ring ) $.
+    $( The square of the negative of the ring unity is the ring unity.
+       Compare ~ ringnegsq .  Ported from theorem "neg__one__sq" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Commute).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1sq $p |- ( ph -> ( 2 .^ ( N ` .1. ) ) = .1. ) $=
+      ( c2 cfv co cmulr cbs eqid ringidcld ringnegsq wcel wceq cmgp mgpbas syl
+      mgpplusg mulg2 ringlidmd 3eqtrd ) AJCEKDLJCDLZCCBMKZLZCABNKZBDECUJOZGHIAU
+      JBCUKFIPZQACUJRUGUISULUJUHDBTKZCUJBUMUMOZUKUAHBUHUMUNUHOZUCUDUBAUJBUHCCUK
+      UOFIULUEUF $.
+  $}
+
+  ${
+    ringnegexp.b $e |- B = ( Base ` R ) $.
+    ringnegexp.t $e |- .x. = ( .r ` R ) $.
+    ringnegexp.o $e |- .1. = ( 1r ` R ) $.
+    ringnegexp.n $e |- N = ( invg ` R ) $.
+    ringnegexp.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringnegexp.r $e |- ( ph -> R e. Ring ) $.
+    ringnegexp.x $e |- ( ph -> X e. B ) $.
+    ringnegexp.k $e |- ( ph -> K e. NN0 ) $.
+    $( A power of the negative of an element of a ring is the same power of
+       the negative of the ring unity times the power of the element.  Ported
+       from theorem "neg__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringnegexp $p |- ( ph -> ( K .^ ( N ` X ) ) = ( ( K .^ ( N ` .1. ) )
+        .x. ( K .^ X ) ) ) $=
+      ( cfv co wcel ringnegl oveq2d cmgp cmnd cn0 wceq crg ringmgp syl ringgrpd
+      eqid ringidcld grpinvcld ringnegr eqtr4d mgpbas mgpplusg mndmulgdi eqtr3d
+      syl131anc ) AGEHRZIDSZFSZGIHRZFSGVAFSGIFSDSZAVBVDGFABCDEHIJKLMOPUAZUBACUC
+      RZUDTZGUETVABTIBTVBIVADSZUFVCVEUFACUGTVHOCVGVGUKZUHUIQABCHEJMACOUJABCEJLO
+      ULUMPAVBVDVIVFABCDEHIJKLMOPUNUOBDFVGGVAIBCVGVJJUPNCDVGVJKUQURUTUS $.
+  $}
+
+  ${
+    ringnegexp2.b $e |- B = ( Base ` R ) $.
+    ringnegexp2.t $e |- .x. = ( .r ` R ) $.
+    ringnegexp2.o $e |- .1. = ( 1r ` R ) $.
+    ringnegexp2.n $e |- N = ( invg ` R ) $.
+    ringnegexp2.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringnegexp2.r $e |- ( ph -> R e. Ring ) $.
+    ringnegexp2.x $e |- ( ph -> X e. B ) $.
+    ringnegexp2.k $e |- ( ph -> K e. NN0 ) $.
+    $( A power of the negative of an element of a ring is the power of the
+       element times the same power of the negative of the ring unity.  Compare
+       ~ ringnegexp .  Ported from theorem "neg__pow'" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringnegexp2 $p |- ( ph -> ( K .^ ( N ` X ) ) = ( ( K .^ X ) .x. ( K .^
+        ( N ` .1. ) ) ) ) $=
+      ( cfv co wcel ringnegr oveq2d cmgp cmnd cn0 wceq crg ringmgp syl ringgrpd
+      eqid ringidcld grpinvcld ringnegl eqtr4d mgpbas mgpplusg mndmulgdi eqtr3d
+      syl131anc ) AGIEHRZDSZFSZGIHRZFSGIFSGVAFSDSZAVBVDGFABCDEHIJKLMOPUAZUBACUC
+      RZUDTZGUETIBTVABTVBVAIDSZUFVCVEUFACUGTVHOCVGVGUKZUHUIQPABCHEJMACOUJABCEJL
+      OULUMAVBVDVIVFABCDEHIJKLMOPUNUOBDFVGGIVABCVGVJJUPNCDVGVJKUQURUTUS $.
+  $}
+
+  ${
+    ringneg1expmod.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1expmod.n $e |- N = ( invg ` R ) $.
+    ringneg1expmod.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1expmod.r $e |- ( ph -> R e. Ring ) $.
+    ringneg1expmod.k $e |- ( ph -> K e. NN0 ) $.
+    $( A power of the negative of the ring unity depends only on the parity
+       of the exponent.  Compare ~ mndmulgmodid .  Ported from theorem
+       "neg__one__pow__eq__pow__mod__two" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1expmod $p |- ( ph -> ( K .^ ( N ` .1. ) ) = ( ( K mod 2 ) .^ (
+        N ` .1. ) ) ) $=
+      ( c2 cmo co cfv cmgp cmnd wcel wceq eqid cn0 cbs crg ringmgp syl ringgrpd
+      cn 2nn a1i ringidcld grpinvcld ringneg1sq cmulr mgpbas ringidval mgpplusg
+      mndmulgmodid syl122anc eqcomd ) AELMNCFOZDNZEUTDNZABPOZQRZEUARLUGRZUTBUBO
+      ZRLUTDNCSVAVBSABUCRVDJBVCVCTZUDUEKVEAUHUIAVFBFCVFTZHABJUFAVFBCVHGJUJUKABC
+      DFGHIJULVFBUMOZDVCLEUTCVFBVCVGVHUNBCVCVGGUOIBVIVCVGVITUPUQURUS $.
+  $}
+
+  ${
+    ringneg1expor.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1expor.n $e |- N = ( invg ` R ) $.
+    ringneg1expor.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1expor.r $e |- ( ph -> R e. Ring ) $.
+    ringneg1expor.k $e |- ( ph -> K e. NN0 ) $.
+    $( A power of the negative of the ring unity is either the ring unity or
+       its negative.  Compare ~ ringneg1expmod .  Ported from theorem
+       "neg__one__pow__eq__or" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1expor $p |- ( ph -> ( ( K .^ ( N ` .1. ) ) = .1. \/ ( K .^ ( N
+        ` .1. ) ) = ( N ` .1. ) ) ) $=
+      ( c2 co cc0 wceq c1 wo cfv syl adantr cmo cdvds wbr wn cz wcel nn0zd zeo3
+      wb mod2eq0even mod2eq1n2dvds orbi12d mpbird wa ringneg1expmod adantl eqid
+      oveq1 cbs ringgrpd ringidcld grpinvcld cmgp mgpbas ringidval mulg0 3eqtrd
+      ex mulg1 orim12d mpd ) AELUAMZNOZVLPOZQZECFRZDMZCOZVQVPOZQAVOLEUBUCZVTUDZ
+      QZAEUEUFZWBAEKUGZEUHSAVMVTVNWAAWCVMVTUIWDEUJSAWCVNWAUIWDEUKSULUMAVMVRVNVS
+      AVMVRAVMUNVQVLVPDMZNVPDMZCAVQWEOZVMABCDEFGHIJKUOZTVMWEWFOAVLNVPDURUPAWFCO
+      ZVMAVPBUSRZUFZWIAWJBFCWJUQZHABJUTAWJBCWLGJVAVBZWJDBVCRZVPCWJBWNWNUQZWLVDZ
+      BCWNWOGVEIVFSTVGVHAVNVSAVNUNVQWEPVPDMZVPAWGVNWHTVNWEWQOAVLPVPDURUPAWQVPOZ
+      VNAWKWRWMWJDWNVPWPIVISTVGVHVJVK $.
+  $}
+
+  ${
+    ringneg1expeq0.b $e |- B = ( Base ` R ) $.
+    ringneg1expeq0.0 $e |- .0. = ( 0g ` R ) $.
+    ringneg1expeq0.t $e |- .x. = ( .r ` R ) $.
+    ringneg1expeq0.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1expeq0.n $e |- N = ( invg ` R ) $.
+    ringneg1expeq0.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1expeq0.r $e |- ( ph -> R e. Ring ) $.
+    ringneg1expeq0.x $e |- ( ph -> X e. B ) $.
+    ringneg1expeq0.k $e |- ( ph -> K e. NN0 ) $.
+    $( A power of the negative of the ring unity times an element of a ring
+       is zero iff the element is zero.  Compare ~ ringunitnzdiv .  Ported from
+       theorem "neg__one__pow__mul__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1expeq0 $p |- ( ph -> ( ( ( K .^ ( N ` .1. ) ) .x. X ) = .0. <->
+        X = .0. ) ) $=
+      ( wcel cfv cui cmgp csubmnd cn0 crg eqid unitsubm 1unit unitnegcl syl2anc
+      co syl submmulgcl syl3anc ringunitnzdiv ) ABCDGEHUAZFULZIJKLMQRACUBUAZCUC
+      UAZUDUATZGUETUQUSTZURUSTACUFTZVAQCUSUTUSUGZUTUGUHUMSAVCEUSTZVBQAVCVEQCUSE
+      VDNUIUMCUSHEVDOUJUKUSFUTGUQPUNUOUP $.
+  $}
+
+  ${
+    ringneg1expeq0r.b $e |- B = ( Base ` R ) $.
+    ringneg1expeq0r.0 $e |- .0. = ( 0g ` R ) $.
+    ringneg1expeq0r.t $e |- .x. = ( .r ` R ) $.
+    ringneg1expeq0r.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1expeq0r.n $e |- N = ( invg ` R ) $.
+    ringneg1expeq0r.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1expeq0r.r $e |- ( ph -> R e. Ring ) $.
+    ringneg1expeq0r.x $e |- ( ph -> X e. B ) $.
+    ringneg1expeq0r.k $e |- ( ph -> K e. NN0 ) $.
+    $( An element of a ring times a power of the negative of the ring unity
+       is zero iff the element is zero.  Compare ~ ringneg1expeq0 .  Ported
+       from theorem "mul__neg__one__pow__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1expeq0r $p |- ( ph -> ( ( X .x. ( K .^ ( N ` .1. ) ) ) = .0.
+        <-> X = .0. ) ) $=
+      ( co cfv wceq cmgp cmnd wcel cn0 crg eqid ringmgp syl ringidcld grpinvcld
+      ringgrpd ringnegr ringnegl eqtr4d mgpbas mndmulgcomr ringneg1expeq0 bitrd
+      mgpplusg syl131anc eqeq1d ) AIGEHUAZFTZDTZJUBVEIDTZJUBIJUBAVFVGJACUCUAZUD
+      UEZGUFUEIBUEVDBUEIVDDTZVDIDTZUBVFVGUBACUGUEVIQCVHVHUHZUIUJSRABCHEKOACQUMA
+      BCEKNQUKULAVJIHUAVKABCDEHIKMNOQRUNABCDEHIKMNOQRUOUPBDFVHGIVDBCVHVLKUQPCDV
+      HVLMVAURVBVCABCDEFGHIJKLMNOPQRSUSUT $.
+  $}
+
+  ${
+    ringsqsubsqcom.b $e |- B = ( Base ` R ) $.
+    ringsqsubsqcom.p $e |- .+ = ( +g ` R ) $.
+    ringsqsubsqcom.t $e |- .x. = ( .r ` R ) $.
+    ringsqsubsqcom.m $e |- .- = ( -g ` R ) $.
+    ringsqsubsqcom.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringsqsubsqcom.r $e |- ( ph -> R e. Ring ) $.
+    ringsqsubsqcom.x $e |- ( ph -> X e. B ) $.
+    ringsqsubsqcom.y $e |- ( ph -> Y e. B ) $.
+    ringsqsubsqcom.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( The difference of the squares of two commuting elements of a ring is
+       the product of their sum and their difference.  Compare ~ ringsqsubcom .
+       Ported from theorem "Commute.sq__sub__sq" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringsqsubsqcom $p |- ( ph -> ( ( 2 .^ X ) .- ( 2 .^ Y ) ) = ( ( X .+ Y
+        ) .x. ( X .- Y ) ) ) $=
+      ( c2 co wcel wceq cmgp cfv mgpbas mgpplusg mulg2 syl oveq12d ringsqsubcom
+      eqid eqtrd ) ASHFTZSIFTZGTHHETZIIETZGTHICTHIGTETAUMUOUNUPGAHBUAUMUOUBPBEF
+      DUCUDZHBDUQUQUKZJUEZNDEUQURLUFZUGUHAIBUAUNUPUBQBEFUQIUSNUTUGUHUIABCDEGHIJ
+      KLMOPQRUJUL $.
+  $}
+
+  ${
+    crngsqsubsq.b $e |- B = ( Base ` R ) $.
+    crngsqsubsq.p $e |- .+ = ( +g ` R ) $.
+    crngsqsubsq.t $e |- .x. = ( .r ` R ) $.
+    crngsqsubsq.m $e |- .- = ( -g ` R ) $.
+    crngsqsubsq.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    crngsqsubsq.c $e |- ( ph -> R e. CRing ) $.
+    crngsqsubsq.x $e |- ( ph -> X e. B ) $.
+    crngsqsubsq.y $e |- ( ph -> Y e. B ) $.
+    $( The difference of the squares of two elements of a commutative ring
+       is the product of their sum and their difference.  Compare ~ cringsqsub
+       .  Ported from theorem "sq__sub__sq" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    crngsqsubsq $p |- ( ph -> ( ( 2 .^ X ) .- ( 2 .^ Y ) ) = ( ( X .+ Y )
+        .x. ( X .- Y ) ) ) $=
+      ( c2 co wcel wceq cmgp cfv mgpbas mgpplusg mulg2 oveq12d cringsqsub eqtrd
+      eqid syl ) ARHFSZRIFSZGSHHESZIIESZGSHICSHIGSESAULUNUMUOGAHBTULUNUAPBEFDUB
+      UCZHBDUPUPUJZJUDZNDEUPUQLUEZUFUKAIBTUMUOUAQBEFUPIURNUSUFUKUGABCDEGHIJKLMO
+      PQUHUI $.
+  $}
+
+  ${
+    ringsubsqrev.b $e |- B = ( Base ` R ) $.
+    ringsubsqrev.m $e |- .- = ( -g ` R ) $.
+    ringsubsqrev.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringsubsqrev.r $e |- ( ph -> R e. Ring ) $.
+    ringsubsqrev.x $e |- ( ph -> X e. B ) $.
+    ringsubsqrev.y $e |- ( ph -> Y e. B ) $.
+    $( The square of a difference of two elements of a ring does not change
+       when the difference is reversed.  Mathlib states it for commutative
+       rings.  Compare ~ ringnegsq .  Ported from theorem "sub__sq__comm" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Commute).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ringsubsqrev $p |- ( ph -> ( 2 .^ ( X .- Y ) ) = ( 2 .^ ( Y .- X ) ) )
+        $=
+      ( c2 co cminusg cfv cgrp wcel wceq ringgrpd eqid grpinvsub syl3anc oveq2d
+      grpsubcld ringnegsq eqtr3d ) ANGFEOZCPQZQZDONFGEOZDONUIDOAUKULNDACRSGBSFB
+      SUKULTACKUAZMLBCEUJGFHIUJUBZUCUDUEABCDUJUIHUNJKABCEGFHIUMMLUFUGUH $.
+  $}
+
+  ${
+    domnsqeqsqor.b $e |- B = ( Base ` R ) $.
+    domnsqeqsqor.t $e |- .x. = ( .r ` R ) $.
+    domnsqeqsqor.n $e |- N = ( invg ` R ) $.
+    domnsqeqsqor.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    domnsqeqsqor.dm $e |- ( ph -> R e. Domn ) $.
+    domnsqeqsqor.x $e |- ( ph -> X e. B ) $.
+    domnsqeqsqor.y $e |- ( ph -> Y e. B ) $.
+    domnsqeqsqor.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( Two commuting elements of a domain have the same square iff they are
+       equal or negatives of each other.  Mathlib states it for rings without
+       zero divisors.  Compare ~ domnmsqeqor .  Ported from theorem
+       "Commute.sq__eq__sq__iff__eq__or__eq__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnsqeqsqor $p |- ( ph -> ( ( 2 .^ X ) = ( 2 .^ Y ) <-> ( X = Y \/ X =
+        ( N ` Y ) ) ) ) $=
+      ( co wceq cfv eqid c2 wo wcel cmgp mgpbas mgpplusg syl eqeq12d cplusg csg
+      mulg2 c0g domnmsqeqor bitrd ) AUAGEQZUAHEQZRGGDQZHHDQZRGHRGHFSRUBAUOUQUPU
+      RAGBUCUOUQRNBDECUDSZGBCUSUSTZIUEZLCDUSUTJUFZUKUGAHBUCUPURROBDEUSHVALVBUKU
+      GUHABCUISZCDCUJSZFGHCULSZIVETVCTJVDTKMNOPUMUN $.
+  $}
+
+  ${
+    idomsqeqsqor.b $e |- B = ( Base ` R ) $.
+    idomsqeqsqor.n $e |- N = ( invg ` R ) $.
+    idomsqeqsqor.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    idomsqeqsqor.id $e |- ( ph -> R e. IDomn ) $.
+    idomsqeqsqor.x $e |- ( ph -> X e. B ) $.
+    idomsqeqsqor.y $e |- ( ph -> Y e. B ) $.
+    $( Two elements of an integral domain have the same square iff they are
+       equal or negatives of each other.  Compare ~ idommsqeqor .  Ported from
+       theorem "sq__eq__sq__iff__eq__or__eq__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    idomsqeqsqor $p |- ( ph -> ( ( 2 .^ X ) = ( 2 .^ Y ) <-> ( X = Y \/ X =
+        ( N ` Y ) ) ) ) $=
+      ( c2 co wceq cfv wcel eqid mulg2 cmulr wo cmgp mgpbas mgpplusg syl cplusg
+      eqeq12d csg c0g idommsqeqor bitrd ) ANFDOZNGDOZPFFCUAQZOZGGUOOZPFGPFGEQPU
+      BAUMUPUNUQAFBRUMUPPLBUODCUCQZFBCURURSZHUDZJCUOURUSUOSZUEZTUFAGBRUNUQPMBUO
+      DURGUTJVBTUFUHABCUGQZCUOCUIQZEFGCUJQZHVESVCSVAVDSIKLMUKUL $.
+  $}
+
+  ${
+    domnsqeq1.b $e |- B = ( Base ` R ) $.
+    domnsqeq1.o $e |- .1. = ( 1r ` R ) $.
+    domnsqeq1.n $e |- N = ( invg ` R ) $.
+    domnsqeq1.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    domnsqeq1.dm $e |- ( ph -> R e. Domn ) $.
+    domnsqeq1.x $e |- ( ph -> X e. B ) $.
+    $( An element of a domain has square the ring unity iff it is the ring
+       unity or its negative.  Mathlib states it for rings without zero
+       divisors.  Compare ~ domnmsqeq1 .  Ported from theorem
+       "sq__eq__one__iff" in Lean's Mathlib (Mathlib.Algebra.Ring.Commute).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    domnsqeq1 $p |- ( ph -> ( ( 2 .^ X ) = .1. <-> ( X = .1. \/ X = ( N `
+        .1. ) ) ) ) $=
+      ( c2 co wceq cmulr cfv wo eqid wcel cmgp mgpplusg mulg2 syl eqidd eqeq12d
+      mgpbas c0g domnmsqeq1 bitrd ) ANGEOZDPGGCQRZOZDPGDPGDFRPSAULUNDDAGBUAULUN
+      PMBUMECUBRZGBCUOUOTZHUHKCUMUOUPUMTZUCUDUEADUFUGABCUMDFGCUIRZHURTUQIJLMUJU
+      K $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

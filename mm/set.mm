@@ -158542,6 +158542,153 @@ $)
       NJABCUEUFUGUNKUEUFUGUNMUEUFUGUNNUHUNOPTUD $.
   $}
 
+  ${
+    $( The fractional part of a sum is at most the sum of the fractional
+       parts.  Compare ~ fladdle .  Ported from theorem "Int.fract__add__le" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fracaddle $p |- ( ( A e. RR /\ B e. RR ) -> ( ( A + B ) mod 1 ) <_ ( (
+        A mod 1 ) + ( B mod 1 ) ) ) $=
+      ( cr wcel caddc co cfl cfv cmin c1 cmo cle flcld zred readdcld recnd wceq
+      wbr modfrac syl wa fladdle simpl simpr lesub2d mpbid zcnd breqtrd oveq12d
+      addsub4d 3brtr4d ) ACDZBCDZUAZABEFZUOGHZIFZAAGHZIFZBBGHZIFZEFZUOJKFZAJKFZ
+      BJKFZEFLUNUQUOURUTEFZIFZVBLUNVFUPLRUQVGLRABUBUNVFUPUOUNURUTUNURUNAULUMUCZ
+      MZNUNUTUNBULUMUDZMZNOUNUPUNUOUNABVHVJOZMNVLUEUFUNABURUTUNAVHPUNBVJPUNURVI
+      UGUNUTVKUGUJUHUNUOCDVCUQQVLUOSTUNVDUSVEVAEUNULVDUSQVHASTUNUMVEVAQVJBSTUIU
+      K $.
+  $}
+
+  ${
+    $( The sum of the fractional parts of two real numbers is at most the
+       fractional part of their sum plus one.  Compare ~ fladdm1le .  Ported
+       from theorem "Int.fract__add__fract__le" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fracaddlep1 $p |- ( ( A e. RR /\ B e. RR ) -> ( ( A mod 1 ) + ( B mod 1
+        ) ) <_ ( ( ( A + B ) mod 1 ) + 1 ) ) $=
+      ( cr wcel caddc co cfl cfv cmin cmo cle wbr flcld zred wceq modfrac recnd
+      c1 syl zcnd wa fladdm1le simpl simpr readdcld 1red resubcld lesub2d mpbid
+      oveq12d addsub4d eqtr4d oveq1d 1cnd subsubd 3brtr4d ) ACDZBCDZUAZABEFZAGH
+      ZBGHZEFZIFZUTUTGHZRIFZIFZARJFZBRJFZEFZUTRJFZREFZKUSVFVCKLVDVGKLABUBUSVFVC
+      UTUSVERUSVEUSUTUSABUQURUCZUQURUDZUEZMZNUSUFUGUSVAVBUSVAUSAVMMZNUSVBUSBVNM
+      ZNUEVOUHUIUSVJAVAIFZBVBIFZEFVDUSVHVSVIVTEUSUQVHVSOVMAPSUSURVIVTOVNBPSUJUS
+      ABVAVBUSAVMQUSBVNQUSVAVQTUSVBVRTUKULUSVLUTVEIFZREFVGUSVKWAREUSUTCDVKWAOVO
+      UTPSUMUSUTVERUSUTVOQUSVEVPTUSUNUOULUP $.
+  $}
+
+  ${
+    $( The floor of a sum is the sum of the floors iff the fractional parts
+       add up to less than one.  Compare ~ fladdle .  Ported from theorem
+       "Int.floor__add__eq__add__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fladdbi $p |- ( ( A e. RR /\ B e. RR ) -> ( ( |_ ` ( A + B ) ) = ( ( |_
+        ` A ) + ( |_ ` B ) ) <-> ( ( A mod 1 ) + ( B mod 1 ) ) < 1 ) ) $=
+      ( cr wcel wa caddc co cfl cfv wceq cc0 cmo cle wbr clt flcld zcnd syl2anc
+      c1 recnd simpl intfrac syl simpr oveq12d crp 1rp a1i modcld add4d zaddcld
+      readdcld addcomd 3eqtrd fveq2d cz fladdz eqeq1d cc wb bitrd 0z flbi 0p1e1
+      addid0 breq2i anbi2i bitrdi modge0 addge0d biantrurd bitr4d ) ACDZBCDZEZA
+      BFGZHIZAHIZBHIZFGZJZKASLGZBSLGZFGZMNZWDSONZEZWFVOWAWEWDKSFGZONZEZWGVOWAWD
+      HIZKJZWJVOWAVTWKFGZVTJZWLVOVQWMVTVOVQWDVTFGZHIZWKVTFGZWMVOVPWOHVOVPVRWBFG
+      ZVSWCFGZFGVTWDFGWOVOAWRBWSFVOVMAWRJVMVNUAZAUBUCVOVNBWSJVMVNUDZBUBUCUEVOVR
+      WBVSWCVOVRVOAWTPZQVOWBVOASWTSUFDZVOUGUHZUIZTVOVSVOBXAPZQVOWCVOBSXAXDUIZTU
+      JVOVTWDVOVTVOVRVSXBXFUKZQZVOWDVOWBWCXEXGULZTUMUNUOVOWDCDZVTUPDWPWQJXJXHWD
+      VTUQRVOWKVTVOWKVOWDXJPQZXIUMUNURVOVTUSDWKUSDWNWLUTXIXLVTWKVERVAVOXKKUPDZW
+      LWJUTXJXMVOVBUHWDKVCRVAWIWFWEWHSWDOVDVFVGVHVOWEWFVOWBWCXEXGVOVMXCKWBMNWTX
+      DASVIRVOVNXCKWCMNXAXDBSVIRVJVKVL $.
+  $}
+
+  ${
+    $( Two real numbers have the same fractional part iff their difference
+       is an integer.  Compare ~ mod1eq0b .  Ported from theorem
+       "Int.fract__eq__fract" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fraceqb $p |- ( ( A e. RR /\ B e. RR ) -> ( ( A mod 1 ) = ( B mod 1 )
+        <-> ( A - B ) e. ZZ ) ) $=
+      ( cr wcel wa c1 cmo wceq cmin cc0 simpll simplr 1rp a1i simpr eqidd recnd
+      co oveq1d syl cz crp modsub12d subidd 0mod 3eqtrd resubcld mod1eq0b mpbid
+      wb ex caddc 0red mpbird eqtr4d modadd12d npcand addlidd 3eqtr3d impbid )
+      ACDZBCDZEZAFGRZBFGRZHZABIRZUADZVCVFVHVCVFEZVGFGRZJHZVHVIVJBBIRZFGRJFGRZJV
+      IABBBFVAVBVFKZVAVBVFLZVOVOFUBDZVIMNZVCVFOVIVEPUCVIVLJFGVIBVIBVOQUDSVIVPVM
+      JHZVQFUEZTUFVIVGCDZVKVHUJZVIABVNVOUGVGUHZTUIUKVCVHVFVCVHEZVGBULRZFGRJBULR
+      ZFGRVDVEWCVGJBBFWCABVAVBVHKZVAVBVHLZUGZWCUMWGWGVPWCMNZWCVJJVMWCVKVHVCVHOW
+      CVTWAWHWBTUNWCVPVRWIVSTUOWCVEPUPWCWDAFGWCABWCAWFQWCBWGQZUQSWCWEBFGWCBWJUR
+      SUSUKUT $.
+  $}
+
+  ${
+    $( The fractional part of the negative of a real number that is not an
+       integer is one minus its fractional part.  Compare ~ negmod .  Ported
+       from theorem "Int.fract__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fracneg $p |- ( ( A e. RR /\ ( A mod 1 ) =/= 0 ) -> ( -u A mod 1 ) = (
+        1 - ( A mod 1 ) ) ) $=
+      ( cr wcel c1 cmo co cc0 wne cmin syl2anc caddc eqtrd oveq2d eqcomd 3eqtrd
+      wceq cle wbr clt mpbird wa cneg cfl cfv cmul crp simpl 1rp negmod intfrac
+      a1i syl flcld zcnd modcld recnd addcomd 1cnd subsub4d mullidd oveq1d 1red
+      cz resubcld modcyc2 syl3anc modlt ltled subge0d simpr 0red modge0 leltned
+      ltsubposd mpbid modid syl22anc ) ABCZADEFZGHZUAZAUBDEFZDVSIFZDAUCUDZUEFZI
+      FZDEFZWCDEFZWCWAWBDAIFZDEFZWGWAVRDUFCZWBWJPVRVTUGZWKWAUHUKZADUIJWAWIWFDEW
+      AWIDVSWDKFZIFZWCWDIFZWFWAAWNDIWAAWDVSKFZWNWAVRAWQPWLAUJULWAWDVSWAWDWAAWLU
+      MZUNZWAVSWAADWLWMUOZUPZUQLMWAWPWOWADVSWDWAURXAWSUSNWAWFWPWAWEWDWCIWAWDWSU
+      TMNOVALWAWCBCZWKWDVCCWGWHPWADVSWAVBZWTVDZWMWRWCDWDVEVFWAXBWKGWCQRZWCDSRZW
+      HWCPXDWMWAXEVSDQRWAVSDWTXCWAVRWKVSDSRWLWMADVGJVHWADVSXCWTVITWAGVSSRZXFWAX
+      GVTVRVTVJWAGVSWAVKWTWAVRWKGVSQRWLWMADVLJVMTWAVSDWTXCVNVOWCDVPVQO $.
+  $}
+
+  ${
+    $( Reducing modulo a positive integer multiple of a positive real and
+       then modulo the real is the same as reducing modulo the real.  Commuted
+       form of ~ modmodmul .  Ported from theorem "Int.mod__mul__left__mod" in
+       Lean's Mathlib (Mathlib.Data.Int.ModEq).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    modmul2mod $p |- ( ( A e. RR /\ B e. NN /\ C e. RR+ ) -> ( ( A mod ( B
+        x. C ) ) mod C ) = ( A mod C ) ) $=
+      ( cr wcel cn crp w3a co cmo simp2 nncnd simp3 rpcnd mulcomd oveq2d oveq1d
+      cmul wceq simp1 modmodmul syl3anc eqtrd ) ADEZBFEZCGEZHZABCRIZJIZCJIACBRI
+      ZJIZCJIZACJIZUGUIUKCJUGUHUJAJUGBCUGBUDUEUFKZLUGCUDUEUFMZNOPQUGUDUFUEULUMS
+      UDUEUFTUOUNACBUAUBUC $.
+  $}
+
+  ${
+    $( A real number is congruent to a smaller one modulo their difference.
+       Compare ~ modcyc .  Ported from theorem "Int.modEq__sub" in Lean's
+       Mathlib (Mathlib.Data.Int.ModEq).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    modeqsub $p |- ( ( A e. RR /\ B e. RR /\ B < A ) -> ( A mod ( A - B ) )
+        = ( B mod ( A - B ) ) ) $=
+      ( cr wcel clt wbr w3a c1 cmin co caddc cmo crp simp3 wb simp2 simp1 difrp
+      cmul recnd syl2anc mpbid rpcnd mullidd oveq2d pncan3d eqtrd oveq1d cz a1i
+      wceq 1z modcyc syl3anc eqtr3d ) ACDZBCDZBAEFZGZBHABIJZSJZKJZUTLJZAUTLJBUT
+      LJZUSVBAUTLUSVBBUTKJAUSVAUTBKUSUTUSUTUSURUTMDZUPUQURNUSUQUPURVEOUPUQURPZU
+      PUQURQZBARUAUBZUCUDUEUSBAUSBVFTUSAVGTUFUGUHUSUQVEHUIDZVCVDUKVFVHVIUSULUJB
+      UTHUMUNUO $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

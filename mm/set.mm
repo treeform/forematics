@@ -280474,6 +280474,25 @@ $)
   $}
 
   ${
+    unitod.u $e |- U = ( Unit ` R ) $.
+    unitod.m $e |- M = ( mulGrp ` R ) $.
+    unitod.h $e |- H = ( M |`s U ) $.
+    unitod.o $e |- O = ( od ` M ) $.
+    unitod.p $e |- P = ( od ` H ) $.
+    $( The order of a unit in the multiplicative monoid of a ring is its
+       order in the group of units ` H ` .  Compare ~ submod .  Ported from
+       theorem "orderOf__units" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitod $p |- ( ( R e. Ring /\ X e. U ) -> ( O ` X ) = ( P ` X ) ) $=
+      ( crg wcel wa csubmnd cfv wceq simpl unitsubm syl simpr submod syl2anc )
+      BMNZGCNZOZCEPQNZUFGFQGAQRUGUEUHUEUFSBCEHITUAUEUFUBGAEDFCJKLUCUD $.
+  $}
+
+  ${
     dvdsrmull.b $e |- B = ( Base ` R ) $.
     dvdsrmull.d $e |- .|| = ( ||r ` R ) $.
     dvdsrmull.t $e |- .x. = ( .r ` R ) $.

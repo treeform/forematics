@@ -254967,6 +254967,78 @@ $)
       $.
   $}
 
+  ${
+    lagidxdiv.b $e |- X = ( Base ` G ) $.
+    lagidxdiv.r $e |- .~ = ( G ~QG Y ) $.
+    $( The index of a subgroup of a finite group is the order of the group
+       divided by the order of the subgroup.  Compare ~ lagsubg2 .  Ported from
+       theorem "Subgroup.index__eq__card__div" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagidxdiv $p |- ( ( Y e. ( SubGrp ` G ) /\ X e. Fin ) -> ( # ` ( X /.
+        .~ ) ) = ( ( # ` X ) / ( # ` Y ) ) ) $=
+      ( csubg cfv wcel cfn wa chash co wceq cc wne wb syl cz mpbird simpl simpr
+      cdiv cqs cmul lagsubg2 cc0 hashcl nn0cnd cdvds lagidxdvds dvdszrcl simpld
+      cn0 wbr zcnd cn c0 c0g eqid subg0cl ne0d wss subgss ssfi syl2anc hashnncl
+      nncnd nnne0d divmul3 syl112anc eqcomd ) DBGHIZCJIZKZCLHZDLHZUCMZCAUDLHZVO
+      VRVSNZVPVSVQUEMNZVOABCDEFVMVNUAZVMVNUBZUFVOVPOIVSOIVQOIVQUGPVTWAQVOVPVOVN
+      VPUNIWCCUHRUIVOVSVOVSSIZVPSIZVOVSVPUJUOWDWEKABCDEFUKVSVPULRUMUPVOVQVOVQUQ
+      IZDURPZVODBUSHZVOVMWHDIWBDBWHWHUTVARVBVODJIZWFWGQVOVNDCVCZWIWCVOVMWJWBCDB
+      EVDRCDVEVFDVGRTZVHVOVQWKVIVPVSVQVJVKTVL $.
+  $}
+
+  ${
+    lagghmker.b $e |- B = ( Base ` G ) $.
+    lagghmker.c $e |- C = ( Base ` H ) $.
+    $( For a surjective homomorphism of finite groups, the order of the
+       kernel times the order of the image is the order of the domain.  Compare
+       ~ lagghmfo .  Ported from theorem
+       "Subgroup.card__ker__mul__card__of__surjective" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagghmker $p |- ( ( F e. ( G GrpHom H ) /\ F : B -onto-> C /\ B e. Fin
+        ) -> ( ( # ` ( `' F " { ( 0g ` H ) } ) ) x. ( # ` C ) ) = ( # ` B ) )
+        $=
+      ( co wcel cfn cfv chash cmul cn0 eqid syl syl2anc hashcl cbs wceq wfo w3a
+      cghm ccnv c0g csn cima wss simp3 csubg simp1 ghmker nsgsubg subgss nn0cnd
+      cnsg ssfi simp2 fofi mulcomd cqg cqs lagsubg2 cqus cvv cgrp eqidd ghmgrp1
+      a1i ovexd qusbas fveq2d cen wbr cgic eqtrdi gicqusker gicen hasheni eqtrd
+      crn forn oveq1d eqtr4d ) CDEUCHIZABCUAZAJIZUBZCUDEUEKZUFUGZLKZBLKZMHWLWKM
+      HZALKZWHWKWLWHWKWHWJJIZWKNIWHWGWJAUHZWOWEWFWGUIZWHWJDUJKIZWPWHWJDUPKIZWRW
+      HWEWSWEWFWGUKZDECWIWIOZULPWJDUMPZAWJDFUNPAWJUQQWJRPUOWHWLWHBJIZWLNIWHWGWF
+      XCWQWEWFWGURZABCUSQBRPUOUTWHWNADWJVAHZVBZLKZWKMHWMWHXEDAWJFXEOXBWQVCWHXGW
+      LWKMWHXGDXEVDHZSKZLKZWLWHXFXILWHXEDXHAVEVFWHXHVGADSKTWHFVIWHDWJVAVJWHWEDV
+      FIWTDECVHPVKVLWHXIBVMVNZXJWLTWHXHEVOVNXKWHXHCDEWJWIXAWTWJOXHOWHCWAZBESKWH
+      WFXLBTXDABCWBPGVPVQXIBXHEXIOGVRPXIBVSPVTWCVTWD $.
+  $}
+
+  ${
+    lagghmrn.b $e |- B = ( Base ` G ) $.
+    $( The order of the range of a homomorphism from a finite group divides
+       the order of the group.  Compare ~ lagghmfo .  Ported from theorem
+       "Subgroup.card__range__dvd" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagghmrn $p |- ( ( F e. ( G GrpHom H ) /\ B e. Fin ) -> ( # ` ran F )
+        || ( # ` B ) ) $=
+      ( cghm co wcel cfn wa crn chash cfv cbs cdvds syl eqid wfo wb mpbid cress
+      csubg wceq simpl ghmrn subgbas fveq2d wbr wss a1i resghm2b syl2anc wfn wf
+      ssid ghmf ffn dffn4 sylib foeq3 simpr lagghmfo syl3anc eqbrtrd ) BCDFGHZA
+      IHZJZBKZLMDVHUAGZNMZLMZALMZOVGVHVJLVGVHDUBMHZVHVJUCZVGVEVMVEVFUDZCDBUEPZV
+      HDVIVIQZUFPZUGVGBCVIFGHZAVJBRZVFVKVLOUHVGVEVSVOVGVMVHVHUIZVEVSSVPWAVGVHUO
+      UJCDVIBVHVQUKULTVGAVHBRZVTVGBAUMZWBVGADNMZBUNZWCVGVEWEVOCDBAWDEWDQUPPAWDB
+      UQPABURUSVGVNWBVTSVRVHVJABUTPTVEVFVAAVJBCVIEVJQVBVCVD $.
+  $}
+
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Group actions

@@ -179302,6 +179302,309 @@ $)
   $}
 
   ${
+    $( The imaginary part of a complex number is at most its absolute value.
+       Compare ~ releabs .  Ported from theorem "Complex.im__le__norm" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Norm).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    imleabs $p |- ( A e. CC -> ( Im ` A ) <_ ( abs ` A ) ) $=
+      ( cc wcel cim cfv cabs id imcld recnd abscld leabsd absimle letrd ) ABCZA
+      DEZOFEAFENANGZHZNONOQIJNAPJNOQKALM $.
+  $}
+
+  ${
+    $( The absolute value of the real part of a complex number is less than
+       its absolute value iff the imaginary part is nonzero.  Compare ~ absrele
+       .  Ported from theorem "Complex.abs__re__lt__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absrelt $p |- ( A e. CC -> ( ( abs ` ( Re ` A ) ) < ( abs ` A ) <-> (
+        Im ` A ) =/= 0 ) ) $=
+      ( cc wcel cre cfv cabs clt wbr c2 cexp co cim caddc cc0 wne recnd absge0d
+      abscld syl resqcld id recld lt2sqd cr wceq absresq absvalsq2d bitrd imcld
+      breq12d ltaddposd 0red sqge0d leltned bitr3d wb sqne0 3bitrd ) ABCZADEZFE
+      ZAFEZGHZUTIJKZVDALEZIJKZMKZGHZVFNOZVENOZUSVCVAIJKZVBIJKZGHVHUSVAVBUSUTUSU
+      TUSAUSUAZUBZPZRUSAVMRUSUTVOQUSAVMQUCUSVKVDVLVGGUSUTUDCVKVDUEVNUTUFSUSAVMU
+      GUJUHUSNVFGHVHVIUSVFVDUSVEUSAVMUIZTZUSUTVNTUKUSNVFUSULVQUSVEVPUMUNUOUSVEB
+      CVIVJUPUSVEVPPVEUQSUR $.
+  $}
+
+  ${
+    $( The absolute value of the imaginary part of a complex number is less
+       than its absolute value iff the real part is nonzero.  Compare ~ absimle
+       .  Ported from theorem "Complex.abs__im__lt__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absimlt $p |- ( A e. CC -> ( ( abs ` ( Im ` A ) ) < ( abs ` A ) <-> (
+        Re ` A ) =/= 0 ) ) $=
+      ( cc wcel cim cfv cabs clt wbr c2 cexp co cre caddc cc0 wne recnd absge0d
+      abscld syl resqcld id imcld lt2sqd cr wceq absresq absvalsq2d bitrd recld
+      breq12d ltaddpos2d 0red sqge0d leltned bitr3d wb sqne0 3bitrd ) ABCZADEZF
+      EZAFEZGHZUTIJKZALEZIJKZVDMKZGHZVFNOZVENOZUSVCVAIJKZVBIJKZGHVHUSVAVBUSUTUS
+      UTUSAUSUAZUBZPZRUSAVMRUSUTVOQUSAVMQUCUSVKVDVLVGGUSUTUDCVKVDUEVNUTUFSUSAVM
+      UGUJUHUSNVFGHVHVIUSVFVDUSVEUSAVMUIZTZUSUTVNTUKUSNVFUSULVQUSVEVPUMUNUOUSVE
+      BCVIVJUPUSVEVPPVEUQSUR $.
+  $}
+
+  ${
+    $( The absolute value of the real part of a complex number equals its
+       absolute value iff the imaginary part is zero.  Compare ~ reim0b .
+       Ported from theorem "Complex.abs__re__eq__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absreeq $p |- ( A e. CC -> ( ( abs ` ( Re ` A ) ) = ( abs ` A ) <-> (
+        Im ` A ) = 0 ) ) $=
+      ( cre cfv cabs wceq cc wcel cim cc0 eqcom clt wbr wne recld recnd absrele
+      id abscld leltned absrelt bitr3d necon4bid bitrid ) ABCZDCZADCZEUFUEEAFGZ
+      AHCZIEUEUFJUGUFUEUHIUGUEUFKLUFUEMUHIMUGUEUFUGUDUGUDUGAUGQZNORUGAUIRAPSATU
+      AUBUC $.
+  $}
+
+  ${
+    $( The absolute value of the imaginary part of a complex number equals
+       its absolute value iff the real part is zero.  Ported from theorem
+       "Complex.abs__im__eq__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absimeq $p |- ( A e. CC -> ( ( abs ` ( Im ` A ) ) = ( abs ` A ) <-> (
+        Re ` A ) = 0 ) ) $=
+      ( cim cfv cabs wceq cc wcel cre cc0 eqcom clt wbr wne imcld recnd absimle
+      id abscld leltned absimlt bitr3d necon4bid bitrid ) ABCZDCZADCZEUFUEEAFGZ
+      AHCZIEUEUFJUGUFUEUHIUGUEUFKLUFUEMUHIMUGUEUFUGUDUGUDUGAUGQZNORUGAUIRAPSATU
+      AUBUC $.
+  $}
+
+  ${
+    $( The absolute value of a complex number is at most the sum of the
+       absolute values of its real and imaginary parts.  Compare ~ absrele and
+       ~ abstri .  Ported from theorem
+       "Complex.norm__le__abs__re__add__abs__im" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absleabsreim $p |- ( A e. CC -> ( abs ` A ) <_ ( ( abs ` ( Re ` A ) ) +
+        ( abs ` ( Im ` A ) ) ) ) $=
+      ( cc wcel cabs cfv cre ci cim cmul co caddc id replimd fveq2d recld recnd
+      cle ax-icn a1i c1 imcld mulcld abstrid absmuld wceq oveq1d abscld mullidd
+      absi 3eqtrd oveq2d breqtrd eqbrtrd ) ABCZADEAFEZGAHEZIJZKJZDEZUODEZUPDEZK
+      JZQUNAURDUNAUNLZMNUNUSUTUQDEZKJVBQUNUOUQUNUOUNAVCOPUNGUPGBCUNRSZUNUPUNAVC
+      UAPZUBUCUNVDVAUTKUNVDGDEZVAIJTVAIJVAUNGUPVEVFUDUNVGTVAIVGTUEUNUISUFUNVAUN
+      VAUNUPVFUGPUHUJUKULUM $.
+  $}
+
+  ${
+    $( The square of the absolute value of a complex number minus the square
+       of its real part is the square of its imaginary part.  Compare ~
+       absvalsq2 .  Ported from theorem "Complex.sq__norm__sub__sq__re" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Norm).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    abssqsubre $p |- ( A e. CC -> ( ( ( abs ` A ) ^ 2 ) - ( ( Re ` A ) ^ 2
+        ) ) = ( ( Im ` A ) ^ 2 ) ) $=
+      ( cc wcel cabs cfv c2 cexp co cre cmin caddc id absvalsq2d oveq1d resqcld
+      cim recld recnd imcld pncan2d eqtrd ) ABCZADEFGHZAIEZFGHZJHUEAPEZFGHZKHZU
+      EJHUGUBUCUHUEJUBAUBLZMNUBUEUGUBUEUBUDUBAUIQORUBUGUBUFUBAUISORTUA $.
+  $}
+
+  ${
+    $( The square of the absolute value of a complex number minus the square
+       of its imaginary part is the square of its real part.  Compare ~
+       absvalsq2 .  Ported from theorem "Complex.sq__norm__sub__sq__im" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Norm).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    abssqsubim $p |- ( A e. CC -> ( ( ( abs ` A ) ^ 2 ) - ( ( Im ` A ) ^ 2
+        ) ) = ( ( Re ` A ) ^ 2 ) ) $=
+      ( cc wcel cabs cfv c2 cexp co cim cmin caddc id absvalsq2d oveq1d resqcld
+      cre recld recnd imcld pncand eqtrd ) ABCZADEFGHZAIEZFGHZJHAPEZFGHZUEKHZUE
+      JHUGUBUCUHUEJUBAUBLZMNUBUGUEUBUGUBUFUBAUIQORUBUEUBUDUBAUISORTUA $.
+  $}
+
+  ${
+    $( The square of the real part of a complex number is at most the square
+       of its absolute value.  Mathlib states it with ` x. ` instead of a
+       square.  Compare ~ absrele .  Ported from theorem
+       "Complex.re__sq__le__normSq" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    resqleabs $p |- ( A e. CC -> ( ( Re ` A ) ^ 2 ) <_ ( ( abs ` A ) ^ 2 )
+        ) $=
+      ( cc wcel cre cfv c2 cexp co cim caddc cabs cle cc0 id imcld sqge0d recld
+      wbr resqcld addge01d mpbid absvalsq2d breqtrrd ) ABCZADEZFGHZUFAIEZFGHZJH
+      ZAKEFGHLUDMUHLRUFUILRUDUGUDAUDNZOZPUDUFUHUDUEUDAUJQSUDUGUKSTUAUDAUJUBUC
+      $.
+  $}
+
+  ${
+    $( The square of the imaginary part of a complex number is at most the
+       square of its absolute value.  Mathlib states it with ` x. ` instead of
+       a square.  Compare ~ absimle .  Ported from theorem
+       "Complex.im__sq__le__normSq" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imsqleabs $p |- ( A e. CC -> ( ( Im ` A ) ^ 2 ) <_ ( ( abs ` A ) ^ 2 )
+        ) $=
+      ( cc wcel cim cfv c2 cexp co cre caddc cabs cle cc0 id recld sqge0d imcld
+      wbr resqcld addge02d mpbid absvalsq2d breqtrrd ) ABCZADEZFGHZAIEZFGHZUFJH
+      ZAKEFGHLUDMUHLRUFUILRUDUGUDAUDNZOZPUDUFUHUDUEUDAUJQSUDUGUKSTUAUDAUJUBUC
+      $.
+  $}
+
+  ${
+    $( The real part of a nonzero complex number divided by its absolute
+       value has absolute value at most one.  Mathlib allows zero, since there
+       division by zero gives zero.  Ported from theorem
+       "Complex.abs__re__div__norm__le__one" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absredivle1 $p |- ( ( A e. CC /\ A =/= 0 ) -> ( abs ` ( ( Re ` A ) / (
+        abs ` A ) ) ) <_ 1 ) $=
+      ( cc wcel cc0 wne wa cre cabs cdiv co c1 simpl recld recnd simpr absrpcld
+      cfv cle syl wbr rpred rpne0d absdivd wceq absidm oveq2d eqtrd absrele crp
+      cr wb abscld divle1le syl2anc mpbird eqbrtrd ) ABCZADEZFZAGQZAHQZIJHQZUTH
+      QZVAIJZKRUSVBVCVAHQZIJVDUSUTVAUSUTUSAUQURLZMNZUSVAUSVAUSAVFUQUROPZUANUSVA
+      VHUBUCUSVEVAVCIUSUQVEVAUDVFAUESUFUGUSVDKRTZVCVARTZUSUQVJVFAUHSUSVCUJCVAUI
+      CVIVJUKUSUTVGULVHVCVAUMUNUOUP $.
+  $}
+
+  ${
+    $( The imaginary part of a nonzero complex number divided by its
+       absolute value has absolute value at most one.  Mathlib allows zero,
+       since there division by zero gives zero.  Ported from theorem
+       "Complex.abs__im__div__norm__le__one" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absimdivle1 $p |- ( ( A e. CC /\ A =/= 0 ) -> ( abs ` ( ( Im ` A ) / (
+        abs ` A ) ) ) <_ 1 ) $=
+      ( cc wcel cc0 wne wa cim cabs cdiv co c1 simpl imcld recnd simpr absrpcld
+      cfv cle syl wbr rpred rpne0d absdivd wceq absidm oveq2d eqtrd absimle crp
+      cr wb abscld divle1le syl2anc mpbird eqbrtrd ) ABCZADEZFZAGQZAHQZIJHQZUTH
+      QZVAIJZKRUSVBVCVAHQZIJVDUSUTVAUSUTUSAUQURLZMNZUSVAUSVAUSAVFUQUROPZUANUSVA
+      VHUBUCUSVEVAVCIUSUQVEVAUDVFAUESUFUGUSVDKRTZVCVARTZUSUQVJVFAUHSUSVCUJCVAUI
+      CVIVJUKUSUTVGULVHVCVAUMUNUOUP $.
+  $}
+
+  ${
+    $( The real part of a reciprocal.  Compare ~ recval .  Ported from
+       theorem "Complex.inv__re" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rerec $p |- ( ( A e. CC /\ A =/= 0 ) -> ( Re ` ( 1 / A ) ) = ( ( Re ` A
+        ) / ( ( abs ` A ) ^ 2 ) ) ) $=
+      ( cc wcel cc0 wne wa c1 cdiv co cre cfv ccj cabs cexp recval fveq2d simpl
+      c2 simpr absrpcld cz a1i rpexpcld rpred cjcld rpne0d redivd oveq1d 3eqtrd
+      2z recjd ) ABCZADEZFZGAHIZJKALKZAMKZRNIZHIZJKUPJKZURHIAJKZURHIUNUOUSJAOPU
+      NURUPUNURUNUQRUNAULUMQZULUMSTRUACUNUJUBUCZUDUNAVBUEUNURVCUFUGUNUTVAURHUNA
+      VBUKUHUI $.
+  $}
+
+  ${
+    $( The imaginary part of a reciprocal.  Compare ~ recval .  Ported from
+       theorem "Complex.inv__im" in Lean's Mathlib
+       (Mathlib.Basic.Complex.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imrec $p |- ( ( A e. CC /\ A =/= 0 ) -> ( Im ` ( 1 / A ) ) = ( -u ( Im
+        ` A ) / ( ( abs ` A ) ^ 2 ) ) ) $=
+      ( cc wcel cc0 wne wa c1 cdiv co cim cfv ccj cabs cexp recval fveq2d simpl
+      c2 cneg simpr absrpcld cz 2z a1i rpexpcld rpred cjcld rpne0d imdivd imcjd
+      oveq1d 3eqtrd ) ABCZADEZFZGAHIZJKALKZAMKZRNIZHIZJKUQJKZUSHIAJKSZUSHIUOUPU
+      TJAOPUOUSUQUOUSUOURRUOAUMUNQZUMUNTUARUBCUOUCUDUEZUFUOAVCUGUOUSVDUHUIUOVAV
+      BUSHUOAVCUJUKUL $.
+  $}
+
+  ${
+    $( The real part of a quotient in terms of the real and imaginary parts.
+       Compare ~ rediv and ~ recval .  Ported from theorem "Complex.div__re" in
+       Lean's Mathlib (Mathlib.Basic.Complex.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    redivreim $p |- ( ( A e. CC /\ B e. CC /\ B =/= 0 ) -> ( Re ` ( A / B )
+        ) = ( ( ( ( Re ` A ) x. ( Re ` B ) ) / ( ( abs ` B ) ^ 2 ) ) + ( ( ( Im
+        ` A ) x. ( Im ` B ) ) / ( ( abs ` B ) ^ 2 ) ) ) ) $=
+      ( cc wcel cc0 wne w3a cdiv co cre cfv cmul cim caddc eqtrd recld remulcld
+      c2 recnd imcld cabs cexp c1 simp1 simp2 simp3 divrecd wceq recval syl2anc
+      ccj oveq2d cjcld absrpcld cz 2z a1i rpexpcld rpne0d divassd eqtr4d fveq2d
+      rpcnd rpred mulcld redivd ipcnd oveq1d 3eqtrd divdird ) ACDZBCDZBEFZGZABH
+      IZJKZAJKZBJKZLIZAMKZBMKZLIZNIZBUAKZRUBIZHIZVSWEHIWBWEHINIVNVPABUKKZLIZWEH
+      IZJKWHJKZWEHIWFVNVOWIJVNVOAWGWEHIZLIZWIVNVOAUCBHIZLIWLVNABVKVLVMUDZVKVLVM
+      UEZVKVLVMUFZUGVNWMWKALVNVLVMWMWKUHWOWPBUIUJULOVNAWGWEWNVNBWOUMZVNWEVNWDRV
+      NBWOWPUNRUODVNUPUQURZVCZVNWEWRUSZUTVAVBVNWEWHVNWEWRVDVNAWGWNWQVEWTVFVNWJW
+      CWEHVNABWNWOVGVHVIVNVSWBWEVNVSVNVQVRVNAWNPVNBWOPQSVNWBVNVTWAVNAWNTVNBWOTQ
+      SWSWTVJO $.
+  $}
+
+  ${
+    $( The imaginary part of a quotient in terms of the real and imaginary
+       parts.  Compare ~ imdiv and ~ recval .  Ported from theorem
+       "Complex.div__im" in Lean's Mathlib (Mathlib.Basic.Complex.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    imdivreim $p |- ( ( A e. CC /\ B e. CC /\ B =/= 0 ) -> ( Im ` ( A / B )
+        ) = ( ( ( ( Im ` A ) x. ( Re ` B ) ) / ( ( abs ` B ) ^ 2 ) ) - ( ( ( Re
+        ` A ) x. ( Im ` B ) ) / ( ( abs ` B ) ^ 2 ) ) ) ) $=
+      ( cc wcel cdiv co cim cfv cre cmul cmin c2 oveq2d eqtrd caddc recld recnd
+      cneg imcld oveq1d cc0 wne w3a cabs cexp c1 simp1 simp2 simp3 divrecd wceq
+      ccj recval syl2anc cjcld absrpcld cz 2z a1i rpexpcld rpcnd rpne0d divassd
+      eqtr4d fveq2d rpred mulcld imdivd immuld oveq12d mulneg2d remulcld negcld
+      imcjd recjd addcomd 3eqtrd negsubd divsubdird ) ACDZBCDZBUAUBZUCZABEFZGHZ
+      AGHZBIHZJFZAIHZBGHZJFZKFZBUDHZLUEFZEFZWHWNEFWKWNEFKFWCWEABULHZJFZWNEFZGHW
+      QGHZWNEFWOWCWDWRGWCWDAWPWNEFZJFZWRWCWDAUFBEFZJFXAWCABVTWAWBUGZVTWAWBUHZVT
+      WAWBUIZUJWCXBWTAJWCWAWBXBWTUKXDXEBUMUNMNWCAWPWNXCWCBXDUOZWCWNWCWMLWCBXDXE
+      UPLUQDWCURUSUTZVAZWCWNXGVBZVCVDVEWCWNWQWCWNXGVFWCAWPXCXFVGXIVHWCWSWLWNEWC
+      WSWHWKRZOFZWLWCWSWIWJRZJFZWHOFZXJWHOFXKWCWSWIWPGHZJFZWFWPIHZJFZOFXNWCAWPX
+      CXFVIWCXPXMXRWHOWCXOXLWIJWCBXDVNMWCXQWGWFJWCBXDVOMVJNWCXMXJWHOWCWIWJWCWIW
+      CAXCPZQWCWJWCBXDSZQVKTWCXJWHWCWKWCWKWCWIWJXSXTVLQZVMWCWHWCWFWGWCAXCSWCBXD
+      PVLQZVPVQWCWHWKYBYAVRNTVQWCWHWKWNYBYAXHXIVSN $.
+  $}
+
+  ${
     sqaddge2muld.a $e |- ( ph -> A e. RR ) $.
     sqaddge2muld.b $e |- ( ph -> B e. RR ) $.
     $( Twice a product of two reals is at most the sum of their squares, the

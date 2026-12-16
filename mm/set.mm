@@ -180343,6 +180343,149 @@ $)
       wceq bitrd ) ABEFGHIBGJKLZHIBGHIABGCDAMNGHIAOPQAUBGBHUBGTARPSUA $.
   $}
 
+  ${
+    sqrtge1d.a $e |- ( ph -> A e. RR ) $.
+    sqrtge1d.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( The square root of a nonnegative real is at least 1 iff the real is.
+       Compare ~ sqrtle1d .  Ported from theorem "Real.one__le__sqrt" in Lean's
+       Mathlib (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrtge1d $p |- ( ph -> ( 1 <_ ( sqrt ` A ) <-> 1 <_ A ) ) $=
+      ( cle wbr csqrt cfv 1red cc0 0le1 a1i sqrtled sqrt1 breq1i bitrdi bicomd
+      c1 ) ARBEFZRBGHZEFZASRGHZTEFUAARBAIJREFAKLCDMUBRTENOPQ $.
+  $}
+
+  ${
+    sqrteq1d.a $e |- ( ph -> A e. RR ) $.
+    sqrteq1d.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( The square root of a nonnegative real is 1 iff the real is 1.
+       Compare ~ sqrt1 .  Ported from theorem "Real.sqrt__eq__one" in Lean's
+       Mathlib (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrteq1d $p |- ( ph -> ( ( sqrt ` A ) = 1 <-> A = 1 ) ) $=
+      ( csqrt cfv c1 wceq sqrt1 eqeq2i cr wcel cc0 cle wbr 1red 0le1 a1i sqrt11
+      wb syl22anc bitr3id ) BEFZGHUCGEFZHZABGHZUDGUCIJABKLMBNOGKLMGNOZUEUFTCDAP
+      UGAQRBGSUAUB $.
+  $}
+
+  ${
+    sqrtgt0bd.a $e |- ( ph -> A e. RR ) $.
+    sqrtgt0bd.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( The square root of a nonnegative real is positive iff the real is.
+       Biconditional form of ~ sqrtgt0 .  Ported from theorem "Real.sqrt__pos"
+       in Lean's Mathlib (Mathlib.Analysis.Real.Sqrt).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sqrtgt0bd $p |- ( ph -> ( 0 < ( sqrt ` A ) <-> 0 < A ) ) $=
+      ( cc0 clt wbr csqrt cfv 0red leidd sqrtltd sqrt0 breq1i bitrdi bicomd ) A
+      EBFGZEBHIZFGZAQEHIZRFGSAEBAJZAEUAKCDLTERFMNOP $.
+  $}
+
+  ${
+    sqrtrecd.a $e |- ( ph -> A e. RR+ ) $.
+    $( The square root of the reciprocal of a positive real is the
+       reciprocal of its square root.  Compare ~ sqrtdivd .  Ported from
+       theorem "Real.sqrt__inv" in Lean's Mathlib (Mathlib.Analysis.Real.Sqrt).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrtrecd $p |- ( ph -> ( sqrt ` ( 1 / A ) ) = ( 1 / ( sqrt ` A ) ) ) $=
+      ( c1 cdiv co csqrt cfv 1red cc0 cle wbr 0le1 sqrtdivd sqrt1 oveq1i eqtrdi
+      a1i ) ADBEFGHDGHZBGHZEFDTEFADBAIJDKLAMRCNSDTEOPQ $.
+  $}
+
+  ${
+    lesqrtidd.a $e |- ( ph -> A e. RR ) $.
+    lesqrtidd.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( A nonnegative real is at most its square root iff it is at most 1.
+       Compare ~ lesqrtd .  Ported from theorem "Real.le__sqrt__self__iff" in
+       Lean's Mathlib (Mathlib.Analysis.Real.Sqrt).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lesqrtidd $p |- ( ph -> ( A <_ ( sqrt ` A ) <-> A <_ 1 ) ) $=
+      ( csqrt cfv cle wbr c2 cexp c1 clt wn wa wcel adantr a1i simpr ex lenltd
+      co lesqrtd cr cz 2z 1lt2 expgtidd con3d resqcld 1red 3imtr4d 2nn expleidd
+      cn cc0 impbid bitrd ) ABBEFGHBIJUAZBGHZBKGHZABBCDCDUBAUSUTABURLHZMKBLHZMU
+      SUTAVBVAAVBVAAVBNZBIABUCOZVBCPIUDOVCUEQAVBRKILHVCUFQUGSUHAURBABCUICTABKCA
+      UJTUKAUTUSAUTNBIAVDUTCPAIUNOZUTVEAULQPAUOBGHUTDPAUTRUMSUPUQ $.
+  $}
+
+  ${
+    sqrtltidd.a $e |- ( ph -> A e. RR ) $.
+    sqrtltidd.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( The square root of a nonnegative real is less than the real iff the
+       real is greater than 1.  Compare ~ lesqrtidd .  Ported from theorem
+       "Real.sqrt__lt__self__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrtltidd $p |- ( ph -> ( ( sqrt ` A ) < A <-> 1 < A ) ) $=
+      ( csqrt cfv cle wbr wn clt lesqrtidd notbid resqrtcld ltnled 1red 3bitr4d
+      c1 ) ABBEFZGHZIBQGHZIRBJHQBJHASTABCDKLARBABCDMCNAQBAOCNP $.
+  $}
+
+  ${
+    sqrtleidd.a $e |- ( ph -> A e. RR ) $.
+    sqrtleidd.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( The square root of a nonnegative real is at most the real iff the
+       real is 0 or at least 1.  Compare ~ sqrtltidd .  Ported from theorem
+       "Real.sqrt__le__self__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrtleidd $p |- ( ph -> ( ( sqrt ` A ) <_ A <-> ( A = 0 \/ 1 <_ A ) ) )
+        $=
+      ( csqrt cle wbr c2 cc0 c1 wn wa clt wcel adantr mpbird a1i ltnled simpr
+      ex cfv cexp co wceq wo sqrtlesq2d ioran cr wne simprl neqned 0red leltned
+      elrpd cz 2z simprr 1red 1lt2 expltidd resqcld mpbid biimtrid con4d sqge0d
+      eqbrtrd cn 2nn expgeidd jaod impbid bitrd ) ABEUABFGBBHUBUCZFGZBIUDZJBFGZ
+      UEZABBCDCDUFAVNVQAVQVNVQKVOKZVPKZLZAVNKZVOVPUGAVTWAAVTLZVMBMGWAWBBHWBBABU
+      HNZVTCOZWBIBMGBIUIWBBIAVRVSUJUKWBIBWBULWDAIBFGVTDOUMPUNHUONWBUPQWBBJMGVSA
+      VRVSUQWBBJWDWBURRPJHMGWBUSQUTWBVMBWBBWDVAWDRVBTVCVDAVOVNVPAVOVNAVOLZBIVMF
+      AVOSWEBAWCVOCOVEVFTAVPVNAVPLBHAWCVPCOAHVGNZVPWFAVHQOAVPSVITVJVKVL $.
+  $}
+
+  ${
+    sqrt1addled.a $e |- ( ph -> A e. RR ) $.
+    sqrt1addled.h $e |- ( ph -> -u 1 <_ A ) $.
+    $( The square root of one plus a real at least ` -u 1 ` is at most one
+       plus half the real.  Compare ~ amgm2 .  Ported from theorem
+       "Real.sqrt__one__add__le" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrt1addled $p |- ( ph -> ( sqrt ` ( 1 + A ) ) <_ ( 1 + ( A / 2 ) ) )
+        $=
+      ( c1 caddc co csqrt cfv c2 cdiv cle wcel cc0 wbr a1i recnd eqtrd oveq1i
+      cr cmul 1red 0le1 cneg cmin neg1rr subge0d mpbird subnegd addcomd breqtrd
+      readdcld 1cnd amgm2 syl22anc mullidd fveq2d wceq 1p1e2 eqtr3d oveq1d 2cnd
+      addassd wne 2ne0 divdird 2div2e1 eqtrdi 3brtr3d ) AEEBFGZUAGZHIZEVJFGZJKG
+      ZVJHIEBJKGZFGZLAETMNELOZVJTMNVJLOVLVNLOAUBZVQAUCPAEBVRCULZANBEUDZUEGZVJLA
+      NWALOVTBLODABVTCVTTMAUFPUGUHAWABEFGVJABEABCQZAUMZUIABEWBWCUJRUKEVJUNUOAVK
+      VJHAVJAVJVSQUPUQAVNJBFGZJKGZVPAVMWDJKAEEFGZBFGZVMWDAEEBWCWCWBVCWGWDURAWFJ
+      BFUSSPUTVAAWEJJKGZVOFGVPAJBJAVBZWBWIJNVDAVEPVFWHEVOFVGSVHRVI $.
+  $}
+
   $( Two elements in a half-open interval have separation _strictly_ less than
      the difference between the endpoints.  (Contributed by Stefan O'Rear,
      12-Sep-2014.) $)

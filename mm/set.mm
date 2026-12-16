@@ -329239,6 +329239,78 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x B $.
+    $d x P $.
+    $d x R $.
+    $d x X $.
+    $d x ph $.
+    $d x .0. $.
+    $d x .x. $.
+    coe1vr1mul0.p $e |- P = ( Poly1 ` R ) $.
+    coe1vr1mul0.x $e |- X = ( var1 ` R ) $.
+    coe1vr1mul0.b $e |- B = ( Base ` P ) $.
+    coe1vr1mul0.t $e |- .x. = ( .r ` P ) $.
+    coe1vr1mul0.z $e |- .0. = ( 0g ` R ) $.
+    coe1vr1mul0.r $e |- ( ph -> R e. Ring ) $.
+    coe1vr1mul0.a $e |- ( ph -> A e. B ) $.
+    $( The constant coefficient of a product with the variable on the left
+       is zero.  Ported from theorem "Polynomial.coeff__X__mul__zero" in Lean's
+       Mathlib (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    coe1vr1mul0 $p |- ( ph -> ( ( coe1 ` ( X .x. A ) ) ` 0 ) = .0. ) $=
+      ( vx cc0 c1 cfv wcel cle wbr cmin cco1 cif cn0 cbs cmgp cmg cmpt wceq crg
+      cv co vr1cl syl eqid mgpbas mulg1 oveq1d fveq2d 1nn0 a1i coe1pwmul eqtr3d
+      wa clt 0lt1 0re 1re ltnlei mpbi simpr breq2d mtbird iffalsed 0nn0 ring0cl
+      wn fvmptd ) APQRPUMZUAUBZWARUCUNBUDSSZHUEZHUFGBFUNZUDSZEUGSZARGDUHSZUISZU
+      NZBFUNZUDSWFPUFWDUJAWKWEUDAWJGBFAGCTZWJGUKAEULTZWLNCDEGJIKUOUPCWIWHGCDWHW
+      HUQZKURWIUQZUSUPUTVAAPBCRDEFWIWHGHMIJWNWOKLNORUFTAVBVCVDVEAWAQUKZVFZWBWCH
+      WQWBRQUAUBZWRVSZWQQRVGUBWSVHQRVIVJVKVLVCWQWAQRUAAWPVMVNVOVPQUFTAVQVCAWMHW
+      GTNWGEHWGUQMVRUPVT $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x P $.
+    $d x R $.
+    $d x X $.
+    $d x ph $.
+    $d x .0. $.
+    $d x .x. $.
+    coe1mulvr10.p $e |- P = ( Poly1 ` R ) $.
+    coe1mulvr10.x $e |- X = ( var1 ` R ) $.
+    coe1mulvr10.b $e |- B = ( Base ` P ) $.
+    coe1mulvr10.t $e |- .x. = ( .r ` P ) $.
+    coe1mulvr10.z $e |- .0. = ( 0g ` R ) $.
+    coe1mulvr10.r $e |- ( ph -> R e. Ring ) $.
+    coe1mulvr10.a $e |- ( ph -> A e. B ) $.
+    $( The constant coefficient of a product with the variable on the right
+       is zero.  Ported from theorem "Polynomial.coeff__mul__X__zero" in Lean's
+       Mathlib (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    coe1mulvr10 $p |- ( ph -> ( ( coe1 ` ( A .x. X ) ) ` 0 ) = .0. ) $=
+      ( cc0 c1 co cfv wcel vx cv cle wbr cmin cco1 cur cmulr cif cn0 cmgp cvsca
+      cbs cmg cmpt crg wceq vr1cl syl eqid mgpbas mulg1 eqeltrd ply1vs1 syl2anc
+      eqtrd oveq2d fveq2d ringidcl 1nn0 a1i coe1tmmul2 eqtr3d wa wn clt 0re 1re
+      0lt1 ltnlei mpbi simpr breq2d mtbird iffalsed 0nn0 ring0cl fvmptd ) AUAPQ
+      UAUBZUCUDZWIQUERBUFSSEUGSZEUHSZRZHUIZHUJBGFRZUFSZEUMSZABWKQGDUKSZUNSZRZDU
+      LSZRZFRZUFSWPUAUJWNUOAXCWOUFAXBGBFAXBWTGAEUPTZWTCTXBWTUQNAWTGCAGCTZWTGUQA
+      XDXENCDEGJIKURUSZCWSWRGCDWRWRUTZKVAWSUTZVBUSZXFVCCDEXAWKWTIKXAUTZWKUTZVDV
+      EXIVFVGVHAUABCWKQDEFXAWLWSWQWRGHMWQUTZIJXJXGXHKLWLUTONAXDWKWQTNWQEWKXLXKV
+      IUSQUJTAVJVKVLVMAWIPUQZVNZWJWMHXNWJQPUCUDZXOVOZXNPQVPUDXPVSPQVQVRVTWAVKXN
+      WIPQUCAXMWBWCWDWEPUJTAWFVKAXDHWQTNWQEHXLMWGUSWH $.
+  $}
+
+  ${
     $d P n $.  $d R n $.
     ply1chr.1 $e |- P = ( Poly1 ` R ) $.
     $( The characteristic of a polynomial ring is the characteristic of the

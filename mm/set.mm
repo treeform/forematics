@@ -300392,6 +300392,470 @@ $)
       GGFEVMHUKULUMUNUOUPURUS $.
   $}
 
+  ${
+    lidlnegclb.u $e |- U = ( LIdeal ` R ) $.
+    lidlnegclb.b $e |- B = ( Base ` R ) $.
+    lidlnegclb.n $e |- N = ( invg ` R ) $.
+    $( An element is in a left ideal iff its negative is.  Biconditional
+       form of ~ lidlnegcl .  Ported from theorem "Ideal.neg__mem__iff" in
+       Lean's Mathlib (Mathlib.RingTheory.Ideal.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lidlnegclb $p |- ( ( R e. Ring /\ I e. U /\ X e. B ) -> ( ( N ` X ) e.
+        I <-> X e. I ) ) $=
+      ( crg wcel w3a csubg cfv wb lidlsubg 3adant3 simp3 subginvclb syl2anc ) B
+      JKZDCKZFAKZLDBMNKZUCFENDKFDKOUAUBUDUCBCDGPQUAUBUCRADBEFHIST $.
+  $}
+
+  ${
+    lidladdclbr.u $e |- U = ( LIdeal ` R ) $.
+    lidladdclbr.b $e |- B = ( Base ` R ) $.
+    lidladdclbr.p $e |- .+ = ( +g ` R ) $.
+    $( If the first summand is in a left ideal, the sum is in the ideal iff
+       the second summand is.  Compare ~ lidlacl .  Ported from theorem
+       "Ideal.add__mem__iff__right" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lidladdclbr $p |- ( ( ( R e. Ring /\ I e. U ) /\ ( X e. I /\ Y e. B ) )
+        -> ( ( X .+ Y ) e. I <-> Y e. I ) ) $=
+      ( crg wcel wa csubg cfv co wb lidlsubg adantr simprl subgaddclb1 syl3anc
+      simprr ) CKLEDLMZFELZGALZMZMECNOLZUEUFFGBPELGELQUDUHUGCDEHRSUDUEUFTUDUEUF
+      UCABECFGIJUAUB $.
+  $}
+
+  ${
+    lidladdclbl.u $e |- U = ( LIdeal ` R ) $.
+    lidladdclbl.b $e |- B = ( Base ` R ) $.
+    lidladdclbl.p $e |- .+ = ( +g ` R ) $.
+    $( If the second summand is in a left ideal, the sum is in the ideal iff
+       the first summand is.  Compare ~ lidlacl .  Ported from theorem
+       "Ideal.add__mem__iff__left" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lidladdclbl $p |- ( ( ( R e. Ring /\ I e. U ) /\ ( X e. B /\ Y e. I ) )
+        -> ( ( X .+ Y ) e. I <-> X e. I ) ) $=
+      ( crg wcel wa csubg cfv co wb lidlsubg adantr simprr subgaddclb2 syl3anc
+      simprl ) CKLEDLMZFALZGELZMZMECNOLZUFUEFGBPELFELQUDUHUGCDEHRSUDUEUFTUDUEUF
+      UCABECGFIJUAUB $.
+  $}
+
+  ${
+    lidlmclbu.u $e |- U = ( LIdeal ` R ) $.
+    lidlmclbu.b $e |- B = ( Base ` R ) $.
+    lidlmclbu.t $e |- .x. = ( .r ` R ) $.
+    lidlmclbu.e $e |- E = ( Unit ` R ) $.
+    $( Multiplying on the left by a unit does not change membership in a
+       left ideal.  Compare ~ lidlmcl .  Ported from theorem
+       "Ideal.unit__mul__mem__iff__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lidlmclbu $p |- ( ( ( R e. Ring /\ I e. U ) /\ ( X e. B /\ Y e. E ) )
+        -> ( ( Y .x. X ) e. I <-> X e. I ) ) $=
+      ( wcel wa co cfv wceq simplll syl2anc sselid crg unitss simplrr unitinvcl
+      cinvr eqid simplrl ringass syl13anc unitlinv oveq1d ringlidm eqtrd eqtr3d
+      cur simpllr simpr lidlmcl syl22anc eqeltrrd impbida ) BUAMZFDMZNZGAMZHEMZ
+      NZNZHGCOZFMZGFMZVHVJNZHBUEPZPZVICOZGFVLVNHCOZGCOZVOGVLVBVNAMZHAMZVEVQVOQV
+      BVCVGVJRZVLEAVNABEJLUBZVLVBVFVNEMVTVDVEVFVJUCZBEVMHLVMUFZUDSTZVLEAHWAWBTV
+      DVEVFVJUGZABCVNHGJKUHUIVLVQBUOPZGCOZGVLVPWFGCVLVBVFVPWFQVTWBBCEWFVMHLWCKW
+      FUFZUJSUKVLVBVEWGGQVTWEABCWFGJKWHULSUMUNVLVBVCVRVJVOFMVTVBVCVGVJUPWDVHVJU
+      QABCDFVNVIIJKURUSUTVHVKNZVBVCVSVKVJVBVCVGVKRVBVCVGVKUPWIEAHWAVDVEVFVKUCTV
+      HVKUQABCDFHGIJKURUSVA $.
+  $}
+
+  ${
+    lidlmclbu2.u $e |- U = ( LIdeal ` R ) $.
+    lidlmclbu2.b $e |- B = ( Base ` R ) $.
+    lidlmclbu2.t $e |- .x. = ( .r ` R ) $.
+    lidlmclbu2.e $e |- E = ( Unit ` R ) $.
+    $( In a commutative ring, multiplying by a unit does not change
+       membership in an ideal.  Compare ~ lidlmclbu .  Ported from theorem
+       "Ideal.mul__unit__mem__iff__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lidlmclbu2 $p |- ( ( ( R e. CRing /\ I e. U ) /\ ( X e. B /\ Y e. E ) )
+        -> ( ( X .x. Y ) e. I <-> X e. I ) ) $=
+      ( ccrg wcel wa co wceq simpll simprl anim1i unitss simprr crngcom syl3anc
+      sselid eleq1d crg wb crngring lidlmclbu syl bitrd ) BMNZFDNZOZGANZHENZOZO
+      ZGHCPZFNHGCPZFNZGFNZUSUTVAFUSUMUPHANUTVAQUMUNURRUOUPUQSUSEAHABEJLUAUOUPUQ
+      UBUEABCGHJKUCUDUFUSBUGNZUNOZUROVBVCUHUOVEURUMVDUNBUITTABCDEFGHIJKLUJUKUL
+      $.
+  $}
+
+  ${
+    $d z B $.
+    $d z I $.
+    $d z R $.
+    $d z U $.
+    $d z X $.
+    $d z Y $.
+    $d z .x. $.
+    $d z .|| $.
+    lidldvdscl.u $e |- U = ( LIdeal ` R ) $.
+    lidldvdscl.b $e |- B = ( Base ` R ) $.
+    lidldvdscl.t $e |- .x. = ( .r ` R ) $.
+    lidldvdscl.d $e |- .|| = ( ||r ` R ) $.
+    $( A left ideal contains every left multiple of its elements, stated
+       with ~ df-dvdsr .  Compare ~ lidlmcl .  Ported from theorem
+       "Ideal.mem__of__dvd" in Lean's Mathlib (Mathlib.RingTheory.Ideal.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lidldvdscl $p |- ( ( ( R e. Ring /\ I e. U ) /\ ( X e. I /\ X .|| Y ) )
+        -> Y e. I ) $=
+      ( vz crg wcel wa wbr cv simplr syl co wceq simprr wb lidlss simprl sseldd
+      wrex dvdsr2 mpbid simpr simp-4l simp-4r simpllr lidlmcl syl22anc eqeltrrd
+      wss simpld ex rexlimdva mpd ) CNOZFEOZPZGFOZGHBQZPZPZMRZGDUAZHUBZMAUHZHFO
+      ZVIVGVMVEVFVGUCVIGAOVGVMUDVIFAGVIVDFAURVCVDVHSAFECJIUETVEVFVGUFUGMABCDGHJ
+      LKUITUJVIVLVNMAVIVJAOZPZVLVNVPVLPZVKHFVPVLUKVQVCVDVOVFVKFOVCVDVHVOVLULVCV
+      DVHVOVLUMVIVOVLSVQVFVGVEVHVOVLUNUSACDEFVJGIJKUOUPUQUTVAVB $.
+  $}
+
+  ${
+    lidlexpuz.u $e |- U = ( LIdeal ` R ) $.
+    lidlexpuz.b $e |- B = ( Base ` R ) $.
+    lidlexpuz.g $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( If a power of an element is in a left ideal, so is every higher
+       power.  Compare ~ lidlmcl .  Ported from theorem
+       "Ideal.pow__mem__of__pow__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lidlexpuz $p |- ( ( ( R e. Ring /\ I e. U ) /\ ( X e. B /\ M e. NN0 /\
+        N e. ( ZZ>= ` M ) ) /\ ( M .^ X ) e. I ) -> ( N .^ X ) e. I ) $=
+      ( wcel cn0 cfv w3a co wceq eqid syl cc crg cuz cmin cmulr caddc cmgp cmnd
+      simp1l ringmgp simp23 uznn0sub simp22 simp21 mgpplusg mulgnn0dir syl13anc
+      wa mgpbas eluzelcn nn0cn npcan syl2anc oveq1d eqtr3d simp1r syl3anc simp3
+      mulgnn0cl lidlmcl syl22anc eqeltrrd ) BUALZECLZUQZHALZFMLZGFUBNLZOZFHDPZE
+      LZOZGFUCPZHDPZVSBUDNZPZGHDPZEWAWBFUEPZHDPZWEWFWABUFNZUGLZWBMLZVPVOWHWEQWA
+      VLWJVLVMVRVTUHZBWIWIRZUISZWAVQWKVNVOVPVQVTUJZFGUKSZVNVOVPVQVTULZVNVOVPVQV
+      TUMZAWDDWIWBFHABWIWMJURZKBWDWIWMWDRZUNUOUPWAWGGHDWAGTLZFTLZWGGQWAVQXAWOFG
+      USSWAVPXBWQFUTSGFVAVBVCVDWAVLVMWCALZVTWEELWLVLVMVRVTVEWAWJWKVOXCWNWPWRADW
+      IWBHWSKVHVFVNVRVTVGABWDCEWCVSIJWTVIVJVK $.
+  $}
+
+  ${
+    lidlexpcl.u $e |- U = ( LIdeal ` R ) $.
+    lidlexpcl.g $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( A left ideal is closed under positive powers.  Compare ~ lidlexpuz .
+       Ported from theorem "Ideal.pow__mem__of__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lidlexpcl $p |- ( ( ( R e. Ring /\ I e. U ) /\ ( X e. I /\ N e. NN ) )
+        -> ( N .^ X ) e. I ) $=
+      ( crg wcel wa cn cbs cfv c1 cn0 cuz co eqid syl w3a simpl wss simplr 1nn0
+      lidlss simprl sseldd a1i simprr elnnuz sylib 3jca wceq cmgp mulg1 eqeltrd
+      mgpbas lidlexpuz syl3anc ) AIJZDBJZKZFDJZELJZKZKZVCFAMNZJZOPJZEOQNJZUAOFC
+      RZDJEFCRDJVCVFUBVGVIVJVKVGDVHFVGVBDVHUCVAVBVFUDVHDBAVHSZGUFTVCVDVEUGZUHZV
+      JVGUEUIVGVEVKVCVDVEUJEUKULUMVGVLFDVGVIVLFUNVOVHCAUONZFVHAVPVPSVMURHUPTVNU
+      QVHABCDOEFGVMHUSUT $.
+  $}
+
+  ${
+    lidllinvel.u $e |- U = ( LIdeal ` R ) $.
+    lidllinvel.b $e |- B = ( Base ` R ) $.
+    lidllinvel.t $e |- .x. = ( .r ` R ) $.
+    lidllinvel.o $e |- .1. = ( 1r ` R ) $.
+    $( A left ideal containing an element with a left inverse is the whole
+       ring.  Compare ~ lidl1el .  Ported from theorem
+       "Ideal.eq__top__of__unit__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lidllinvel $p |- ( ( ( R e. Ring /\ I e. U ) /\ ( X e. I /\ Y e. B /\ (
+        Y .x. X ) = .1. ) ) -> I = B ) $=
+      ( crg wcel wa co wceq w3a simpr3 simpll simplr simpr2 lidlmcl syl22anc wb
+      simpr1 eqeltrrd simpl lidl1el syl mpbid ) BMNZFDNZOZGFNZHANZHGCPZEQZRZOZE
+      FNZFAQZUTUQEFUNUOUPURSUTULUMUPUOUQFNULUMUSTULUMUSUAUNUOUPURUBUNUOUPURUFAB
+      CDFHGIJKUCUDUGUTUNVAVBUEUNUSUHABDEFIJLUIUJUK $.
+  $}
+
+  ${
+    2idlmcl.u2 $e |- U = ( 2Ideal ` R ) $.
+    2idlmcl.b $e |- B = ( Base ` R ) $.
+    2idlmcl.t $e |- .x. = ( .r ` R ) $.
+    $( A two-sided ideal is closed under multiplication on the right.
+       Compare ~ lidlmcl .  Ported from theorem "Ideal.mul__mem__right" in
+       Lean's Mathlib (Mathlib.RingTheory.Ideal.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    2idlmcl $p |- ( ( ( R e. Ring /\ I e. U ) /\ ( X e. I /\ Y e. B ) ) ->
+        ( X .x. Y ) e. I ) $=
+      ( crg wcel wa co coppr cfv cmulr eqid opprmul clidl simpll opprring c2idl
+      syl simplr eleqtrdi 2idlridld simprr opprbas lidlmcl syl22anc eqeltrrid
+      simprl ) BKLZEDLZMZFELZGALZMZMZFGCNGFBOPZQPZNZEABVBCVAGFIJVARZVBRZSUTVAKL
+      ZEVATPZLURUQVCELUTUNVFUNUOUSUABVAVDUBUDUTBEVAUTEDBUCPUNUOUSUEHUFVDUGUPUQU
+      RUHUPUQURUMAVAVBVGEGFVGRABVAVDIUIVEUJUKUL $.
+  $}
+
+  ${
+    rspssb.k $e |- K = ( RSpan ` R ) $.
+    rspssb.b $e |- B = ( Base ` R ) $.
+    rspssb.u $e |- U = ( LIdeal ` R ) $.
+    $( The span of a set is contained in a left ideal iff the set is.
+       Compare ~ rspssp and ~ lspssb .  Ported from theorem "Ideal.span__le" in
+       Lean's Mathlib (Mathlib.RingTheory.Ideal.Span).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rspssb $p |- ( ( R e. Ring /\ I e. U /\ G C_ B ) -> ( ( K ` G ) C_ I
+        <-> G C_ I ) ) $=
+      ( crg wcel wss w3a cfv wi rspssid 3adant2 sstr2 syl rspssp 3expia 3adant3
+      impbid ) BJKZECKZDALZMZDFNZELZDELZUGDUHLZUIUJOUDUFUKUEABDFGHPQDUHERSUDUEU
+      JUIOUFUDUEUJUIBCDEFGITUAUBUC $.
+  $}
+
+  ${
+    rspss.k $e |- K = ( RSpan ` R ) $.
+    rspss.b $e |- B = ( Base ` R ) $.
+    $( The span of a subset is contained in the span of the set.  Compare ~
+       lspss .  Ported from theorem "Ideal.span__mono" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspss $p |- ( ( R e. Ring /\ H C_ B /\ G C_ H ) -> ( K ` G ) C_ ( K ` H
+        ) ) $=
+      ( crg wcel wss w3a cfv simp3 simp1 simp2 rspssid syl2anc sstrd clidl wb
+      eqid rspcl rspssb syl3anc mpbird ) BHIZDAJZCDJZKZCELDELZJZCUJJZUICDUJUFUG
+      UHMZUIUFUGDUJJUFUGUHNZUFUGUHOZABDEFGPQRUIUFUJBSLZIZCAJUKULTUNUIUFUGUQUNUO
+      ABUPDEFGUPUAZUBQUICDAUMUORABUPCUJEFGURUCUDUE $.
+  $}
+
+  ${
+    rspsnss.k $e |- K = ( RSpan ` R ) $.
+    rspsnss.b $e |- B = ( Base ` R ) $.
+    rspsnss.u $e |- U = ( LIdeal ` R ) $.
+    $( The span of a singleton is contained in a left ideal iff the element
+       is in the ideal.  Compare ~ rspssb .  Ported from theorem
+       "Ideal.span__singleton__le__iff__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspsnss $p |- ( ( R e. Ring /\ I e. U /\ X e. B ) -> ( ( K ` { X } ) C_
+        I <-> X e. I ) ) $=
+      ( crg wcel w3a csn cfv wss wb simp1 simp2 simp3 snssd rspssb snssg bitr4d
+      syl3anc syl ) BJKZDCKZFAKZLZFMZENDOZUJDOZFDKZUIUFUGUJAOUKULPUFUGUHQUFUGUH
+      RUIFAUFUGUHSZTABCUJDEGHIUAUDUIUHUMULPUNFDAUBUEUC $.
+  $}
+
+  ${
+    rspeq0b.k $e |- K = ( RSpan ` R ) $.
+    rspeq0b.b $e |- B = ( Base ` R ) $.
+    rspeq0b.z $e |- .0. = ( 0g ` R ) $.
+    $( The span of a set is the zero ideal iff the set contains no element
+       other than zero.  Compare ~ lspeq0b .  Ported from theorem
+       "Ideal.span__eq__bot" in Lean's Mathlib (Mathlib.RingTheory.Ideal.Span).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rspeq0b $p |- ( ( R e. Ring /\ G C_ B ) -> ( ( K ` G ) = { .0. } <-> G
+        C_ { .0. } ) ) $=
+      ( crg wcel crglmod cfv clmod wss csn wceq wb cbs eqtri c0g rlmlmod rlmbas
+      rlm0 crsp clspn rspval lspeq0b sylan ) BIJBKLZMJCANCDLEOZPCUJNQBUACDAUIEA
+      BRLUIRLGBUBSEBTLUITLHBUCSDBUDLUIUELFBUFSUGUH $.
+  $}
+
+  ${
+    rspsneq0b.k $e |- K = ( RSpan ` R ) $.
+    rspsneq0b.b $e |- B = ( Base ` R ) $.
+    rspsneq0b.z $e |- .0. = ( 0g ` R ) $.
+    $( The span of a singleton is the zero ideal iff the element is zero.
+       Compare ~ rspeq0b .  Ported from theorem
+       "Ideal.span__singleton__eq__bot" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspsneq0b $p |- ( ( R e. Ring /\ X e. B ) -> ( ( K ` { X } ) = { .0. }
+        <-> X = .0. ) ) $=
+      ( crg wcel wa csn cfv wceq wss wb simpl simpr snssd syl snssg elsng bitrd
+      rspeq0b syl2anc bitr4d ) BIJZDAJZKZDLZCMELZNZDUKJZDENZUIULUJUKOZUMUIUGUJA
+      OULUOPUGUHQUIDAUGUHRZSABUJCEFGHUDUEUIUHUMUOPUPDUKAUATUFUIUHUMUNPUPDEAUBTU
+      C $.
+  $}
+
+  ${
+    rspempty.k $e |- K = ( RSpan ` R ) $.
+    rspempty.z $e |- .0. = ( 0g ` R ) $.
+    $( The span of the empty set is the zero ideal.  Compare ~ lsp0 .
+       Ported from theorem "Ideal.span__empty" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspempty $p |- ( R e. Ring -> ( K ` (/) ) = { .0. } ) $=
+      ( crg wcel crglmod cfv clmod csn wceq rlmlmod c0g rlm0 eqtri clspn rspval
+      c0 crsp lsp0 syl ) AFGAHIZJGSBICKLAMBUCCCANIUCNIEAOPBATIUCQIDARPUAUB $.
+  $}
+
+  ${
+    rspbas.k $e |- K = ( RSpan ` R ) $.
+    rspbas.b $e |- B = ( Base ` R ) $.
+    $( The span of the base set is the whole ring.  Compare ~ rsp1 .  Ported
+       from theorem "Ideal.span__univ" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspbas $p |- ( R e. Ring -> ( K ` B ) = B ) $=
+      ( crg wcel cfv clidl wss ssid eqid rspcl mpan2 lidlss syl rspssid eqssd )
+      BFGZACHZASTBIHZGZTAJSAAJZUBAKZABUAACDEUALZMNATUABEUEOPSUCATJUDABACDEQNR
+      $.
+  $}
+
+  ${
+    rspsnmulu.k $e |- K = ( RSpan ` R ) $.
+    rspsnmulu.b $e |- B = ( Base ` R ) $.
+    rspsnmulu.t $e |- .x. = ( .r ` R ) $.
+    rspsnmulu.e $e |- E = ( Unit ` R ) $.
+    $( Multiplying the generator on the left by a unit does not change the
+       span of a singleton.  Compare ~ lspsnvsu .  Ported from theorem
+       "Ideal.span__singleton__mul__left__unit" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspsnmulu $p |- ( ( R e. Ring /\ Y e. E /\ X e. B ) -> ( K ` { ( Y .x.
+        X ) } ) = ( K ` { X } ) ) $=
+      ( crg wcel cfv cui csn wceq cbs eqid eqtri w3a crglmod clmod csca rlmlmod
+      simp1 syl simp2 eleqtrdi rlmsca fveq2d eleqtrd simp3 rlmbas cmulr rlmvsca
+      co cvsca crsp clspn rspval lspsnvsu syl3anc ) BLMZGDMZFAMZUAZBUBNZUCMZGVH
+      UDNZONZMVFGFCUQPENFPENQVGVDVIVDVEVFUFZBUEUGVGGBONZVKVGGDVMVDVEVFUHKUIVGBV
+      JOVGVDBVJQVLBLUJUGUKULVDVEVFUMGCVKVJVJRNZEAVHFVJSVNSABRNVHRNIBUNTCBUONVHU
+      RNJBUPTEBUSNVHUTNHBVATVKSVBVC $.
+  $}
+
+  ${
+    rspsnmulu2.k $e |- K = ( RSpan ` R ) $.
+    rspsnmulu2.b $e |- B = ( Base ` R ) $.
+    rspsnmulu2.t $e |- .x. = ( .r ` R ) $.
+    rspsnmulu2.e $e |- E = ( Unit ` R ) $.
+    $( In a commutative ring, multiplying the generator by a unit does not
+       change the span of a singleton.  Compare ~ rspsnmulu .  Ported from
+       theorem "Ideal.span__singleton__mul__right__unit" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspsnmulu2 $p |- ( ( R e. CRing /\ Y e. E /\ X e. B ) -> ( K ` { ( X
+        .x. Y ) } ) = ( K ` { X } ) ) $=
+      ( ccrg wcel w3a co csn cfv wceq simp1 simp3 unitss sselid crngcom syl3anc
+      simp2 sneqd fveq2d crg crngring 3anim1i rspsnmulu syl eqtrd ) BLMZGDMZFAM
+      ZNZFGCOZPZEQGFCOZPZEQZFPEQZUQUSVAEUQURUTUQUNUPGAMURUTRUNUOUPSUNUOUPTUQDAG
+      ABDIKUAUNUOUPUEUBABCFGIJUCUDUFUGUQBUHMZUOUPNVBVCRUNVDUOUPBUIUJABCDEFGHIJK
+      UKULUM $.
+  $}
+
+  ${
+    rspsnneg.k $e |- K = ( RSpan ` R ) $.
+    rspsnneg.b $e |- B = ( Base ` R ) $.
+    rspsnneg.n $e |- N = ( invg ` R ) $.
+    $( The span of a singleton does not change when the generator is
+       negated.  Compare ~ lspsnneg .  Ported from theorem
+       "Ideal.span__singleton__neg" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspsnneg $p |- ( ( R e. Ring /\ X e. B ) -> ( K ` { ( N ` X ) } ) = ( K
+        ` { X } ) ) $=
+      ( crg wcel crglmod cfv clmod csn wceq rlmlmod cbs rlmbas eqtri cminusg
+      rlmvneg crsp clspn rspval lspsnneg sylan ) BIJBKLZMJEAJEDLNCLENCLOBPDCAUG
+      EABQLUGQLGBRSDBTLUGTLHBUASCBUBLUGUCLFBUDSUEUF $.
+  $}
+
+  ${
+    $d x B $.
+    $d x K $.
+    $d x R $.
+    $d x X $.
+    $d x Y $.
+    $d x .|| $.
+    rspprdvds1.k $e |- K = ( RSpan ` R ) $.
+    rspprdvds1.b $e |- B = ( Base ` R ) $.
+    rspprdvds1.d $e |- .|| = ( ||r ` R ) $.
+    $( The span of a pair equals the span of its first element iff the
+       second element is a left multiple of the first.  Compare ~ rspsn .
+       Ported from theorem "Ideal.span__pair__eq__span__left__iff__dvd" in
+       Lean's Mathlib (Mathlib.RingTheory.Ideal.Span).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rspprdvds1 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( ( K ` { X , Y
+        } ) = ( K ` { X } ) <-> X .|| Y ) ) $=
+      ( vx wcel cfv wceq wbr wa wss syl3anc wb syl2anc bitrd crg w3a cpr csn cv
+      cab eqss simp1 simp2 simp3 prssd snsspr1 a1i rspss biantrud bitr4id clidl
+      snssd eqid rspcl rspssb prssg bitr4d rspsnid biantrurd rspsn eleq2d breq2
+      elabg syl ) CUAKZEAKZFAKZUBZEFUCZDLZEUDZDLZMZFEJUEZBNZJUFZKZEFBNZVNVSFVRK
+      ZWCVNVSEVRKZWEOZWEVNVSVOVRPZWGVNVSVPVRPZWHVNVSWIVRVPPZOWIVPVRUGVNWJWIVNVK
+      VOAPZVQVOPZWJVKVLVMUHZVNEFAVKVLVMUIZVKVLVMUJZUKZWLVNEFULUMACVQVODGHUNQUOU
+      PVNVKVRCUQLZKZWKWIWHRWMVNVKVQAPWRWMVNEAWNURACWQVQDGHWQUSZUTSWPACWQVOVRDGH
+      WSVAQTVNVLVMWGWHRWNWOEFVRAAVBSVCVNWFWEVNVKVLWFWMWNACEDHGVDSVEVCVNVRWBFVNV
+      KVLVRWBMWMWNJABCEDHGIVFSVGTVNVMWCWDRWOWAWDJFAVTFEBVHVIVJT $.
+  $}
+
+  ${
+    rspprdvds2.k $e |- K = ( RSpan ` R ) $.
+    rspprdvds2.b $e |- B = ( Base ` R ) $.
+    rspprdvds2.d $e |- .|| = ( ||r ` R ) $.
+    $( The span of a pair equals the span of its second element iff the
+       first element is a left multiple of the second.  Compare ~ rspprdvds1 .
+       Ported from theorem "Ideal.span__pair__eq__span__right__iff__dvd" in
+       Lean's Mathlib (Mathlib.RingTheory.Ideal.Span).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rspprdvds2 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( ( K ` { X , Y
+        } ) = ( K ` { Y } ) <-> Y .|| X ) ) $=
+      ( cpr cfv csn wceq crg wcel w3a wbr prcom fveq2i eqeq1i rspprdvds1 3com23
+      wb bitrid ) EFJZDKZFLDKZMFEJZDKZUGMZCNOZEAOZFAOZPFEBQZUFUIUGUEUHDEFRSTUKU
+      MULUJUNUCABCDFEGHIUAUBUD $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -794,10 +794,9 @@ Ported in `agent_rest.py` (anchor `cnrest2r`), `agent_hmeo.py` (anchor
 | `Continuous.continuousOn`, `continuousOn_univ`, `ContinuousOn.union_of_isClosed` | exists | `cnrest`, `restid`, `paste` |
 | subspace of a subspace | exists | `restabs`, `restco` |
 | embedding and inducing lemmas | blocked | No embedding or inducing notion. |
-| closure in a closed subspace, interior in an open subspace | open | No named Mathlib counterpart for the subtype case; possible from `restcls`, `restntr`. |
+| closure in a closed subspace, interior in an open subspace | blocked | Mathlib only has embedding forms; `closure_subtype` is ported as `restclsel`. |
 | `isOpen_iff_of_cover` | open | Needs a covering family of open sets. |
-| `continuousOn_open_iff`, `continuousOn_iff_isClosed`, `ContinuousOn.comp` | open | Possible with the encoding above. |
-| `continuousOn_singleton` | open | Needs `cndis`, which comes after the anchor. |
+| `continuousOn_open_iff`, `continuousOn_iff_isClosed`, `ContinuousOn.comp`, `continuousOn_singleton` | ported | `cnrestopnb`, `cnrestcldb`, `cnrestco`, `cnrestsn` (`agent_rest2.py`, anchor `cndis`). |
 | `IsTopologicalBasis.isOpen_iff`, `.isOpen`, `.open_eq_sUnion`, `.exists_subset_of_mem_open`, `.mem_closure_iff`, `.continuous_iff`, `.sdiff_empty`, `isTopologicalBasis_of_isOpen_of_nhds`, `isTopologicalBasis_opens`, `.of_isOpen_of_subset` | exists | `eltg2b`, `bastg`, `eltg3`, `tg2`, `elcls3`, `tgcn`, `basdif0`, `basgen2`, `topbas`, `2basgen` |
 | `IsTopologicalBasis.isOpenMap_iff`, `.dense_iff`, `.nhds_hasBasis`, `.open_eq_iUnion` | blocked | No open maps, dense sets, filter bases here. |
 | `IsTopologicalBasis.finite_sUnion`, `isTopologicalBasis_singleton_empty` | open | No clean form found. |
@@ -872,8 +871,9 @@ Ported in `agent_tgp.py` (anchor `tgplacthmeo`).
 | `continuous_inv`, `Homeomorph.inv`, `continuous_pow`, `continuous_zpow` | exists | `tgpinv`, `grpinvhmeo`, `tmdmulg`, `tgpmulg` |
 | `Subgroup.isClosed_of_isOpen`, `topologicalClosure`, `t2Space_iff_one_closed` | exists | `opnsubg`, `clssubg`, `clsnsg`, `tgphaus` |
 | `isOpenMap_mul_left` and similar | blocked | No open-map notion; image forms were ported. |
-| `IsOpen.mul_left`, `IsOpen.mul_right`, `IsOpen.div_left` | open | Need `( S .(+) U )` as a union of translates. |
-| `IsCompact.inv` | open | Awkward with compactness as `( J |`t S ) e. Comp`. |
+| `IsOpen.mul_left`, `IsOpen.mul_right`, `IsOpen.div_left` | hard | No lemma writes `( S .(+) U )` as a union of translates; about 50 steps directly. |
+| `IsCompact.inv`, `IsCompact.image_of_continuousOn`, `IsPreconnected.image` | ported | `tgpinvcmp`, `cnrestcmp`, `cnrestconn`. |
+| separation, compactness and connectedness preserved by homeomorphisms | exists | `haushmph`, `t0hmph`, `t1hmph`, `reghmph`, `nrmhmph`, `cmphmph`, `connhmph` |
 
 ## Univariate polynomials (`Mathlib.Algebra.Polynomial.*`)
 
@@ -963,19 +963,20 @@ and `agent_tx.py` (anchor `txconn`). A set neighborhood is
 | `subset_interior_iff_mem_nhdsSet`, `mem_nhdsSet_iff_exists`, `IsOpen.mem_nhdsSet`, `subset_of_mem_nhdsSet`, `nhdsSet_mono` | exists | `neiint`, `isnei`, `opnneissb`, `opnneiid`, `ssnei`, `neiss` |
 | `nhdsSet_inter_le` | exists in a mathbox | `neiin` |
 | `nhdsSet_interior`, `nhdsSet_insert`, `exists_open_set_nhds` | covered | By the ported `opnneieq`, `neiuneq`, `neipsb`. |
-| `bUnion_mem_nhdsSet` | open | Needs a substitution step around the `$d` of `neipssntr`. |
-| `isOpen_singleton_iff_nhds_eq_pure` | open | Close to `opnneieqb` with a singleton. |
+| `bUnion_mem_nhdsSet`, `isOpen_singleton_iff_nhds_eq_pure` | ported | `neiiun`, `opnsnnei` (`agent_nei2.py`). |
 | `mem_closure_iff_nhds`, `accPt_iff_nhds`, `isClosed_iff_accPt` | exists | `neindisj2`, `islp2`, `cldlp` |
 | filter forms (`nhds_basis_*`, `eventually_*`, `nhdsWithin_*`) | blocked | Filter statements. |
 | `dense_univ`, `not_isOpen_singleton` | exists | `clstop`, `maxlp`, `perfi` |
 | `Dense.interior_compl`, `Dense.of_closure`, `Dense.closure`, `Dense.nonempty` | reverse | One direction of `densntrdif`, `densclsb`, `densn0`. |
-| `Dense.induction`, `DenseRange.*`, `IsTopologicalBasis.dense_iff` | open | Possible with the closure-equation form; not done. |
+| `DenseRange.dense_image`, `dense_of_mapsTo`, `DenseRange.comp`, `denseRange_subtypeVal`, `DenseRange.nonempty_iff`, `Continuous.range_subset_closure_image_dense`, `IsTopologicalBasis.dense_iff` | ported | `agent_dens2.py` (anchor `cnclsi`); a dense range is `( ( cls ` K ) ` ran F ) = Y`. |
+| `Dense.induction` | open | Not attempted. |
 | `derivedSet_mono`, `derivedSet_subset_closure`, `isClosed_iff_derivedSet_subset`, `closure_eq_self_union_derivedSet`, `derivedSet_closure` | exists | `lpss3`, `lpsscls`, `cldlp`, `clslp`, `lpcls` |
 | `preperfect_iff_subset_derivedSet`, `IsOpen.preperfect`, `preperfect_iff_perfect_closure` | exists | `restperf`, `perfopn`, `perfcls` |
-| `AccPt.map`, `Continuous.image_derivedSet` | open | Need injective continuous maps. |
+| `Continuous.image_derivedSet` | ported | `lpima`; `AccPt.map` is a filter statement. |
 | `Perfect.splitting`, Cantor-Bendixson lemmas | hard | Long proofs or countability. |
 | `continuous_fst`, `continuous_snd`, `Continuous.prodMk`, `continuous_swap`, `IsOpen.prod`, `IsClosed.prod`, `closure_prod_eq`, `isOpen_prod_iff`, `prod_mem_nhds` | exists | `tx1cn`, `tx2cn`, `txcnmpt`, `txswaphmeo`, `txopn`, `txcld`, `txcls`, `eltx`, `neitx` |
-| `isOpen_prod_iff'`, `continuous_prodMap_iff`, `mem_nhds_prod_iff` | open | Possible; not done. |
+| `isOpen_prod_iff'`, `mem_nhds_prod_iff` | ported | `txopnb`, `neitxex` (`agent_tx2.py`). |
+| `continuous_prodMap_iff` | hard | The reverse direction needs nonempty factors and section maps. |
 | frontier lemmas, `isOpenMap_fst` | blocked | No frontier or open-map notion. |
 
 ## Images and preimages (`Mathlib.Data.Set.Image`, `Mathlib.Data.Set.Function`)

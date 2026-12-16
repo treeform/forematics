@@ -149869,6 +149869,247 @@ $)
       QACJKCLKCMNOGCPQADJKDLKDMNOHDPQAEJKELKEMNOIEPQR $.
   $}
 
+  ${
+    $( Contraposition law for extended real negation and strict order.
+       Compare ~ xlenegcon1 .  Ported from theorem "EReal.neg__lt__comm" in
+       Lean's Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xltnegcon1 $p |- ( ( A e. RR* /\ B e. RR* ) -> ( -e A < B <-> -e B < A
+        ) ) $=
+      ( cxr wcel wa cxne clt wb simpl xnegcld simpr xltneg syl2anc wceq xnegneg
+      wbr syl breq2d bitrd ) ACDZBCDZEZAFZBGPZBFZUCFZGPZUEAGPUBUCCDUAUDUGHUBATU
+      AIZJTUAKUCBLMUBUFAUEGUBTUFANUHAOQRS $.
+  $}
+
+  ${
+    $( Contraposition law for extended real negation and strict order.
+       Compare ~ xlenegcon2 .  Ported from theorem "EReal.lt__neg__comm" in
+       Lean's Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xltnegcon2 $p |- ( ( A e. RR* /\ B e. RR* ) -> ( A < -e B <-> B < -e A
+        ) ) $=
+      ( cxr wcel wa cxne clt wb simpl simpr xnegcld xltneg syl2anc wceq xnegneg
+      wbr syl breq1d bitrd ) ACDZBCDZEZABFZGPZUCFZAFZGPZBUFGPUBTUCCDUDUGHTUAIUB
+      BTUAJZKAUCLMUBUEBUFGUBUAUEBNUHBOQRS $.
+  $}
+
+  ${
+    $( The negative of an extended real is zero iff the extended real is
+       zero.  Ported from theorem "EReal.neg__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xnegeq0 $p |- ( A e. RR* -> ( -e A = 0 <-> A = 0 ) ) $=
+      ( cxne cc0 wceq cxr wcel xneg0 eqeq2i wb 0xr xneg11 mpan2 bitr3id ) ABZCD
+      NCBZDZAEFZACDZOCNGHQCEFPRIJACKLM $.
+  $}
+
+  ${
+    $( The negative of an extended real is plus infinity iff the extended
+       real is minus infinity.  Ported from theorem "EReal.neg__eq__top__iff"
+       in Lean's Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xnegeqpnf $p |- ( A e. RR* -> ( -e A = +oo <-> A = -oo ) ) $=
+      ( cxne cpnf wceq cmnf cxr wcel xnegmnf eqeq2i mnfxr xneg11 mpan2 bitr3id
+      wb ) ABZCDOEBZDZAFGZAEDZPCOHIREFGQSNJAEKLM $.
+  $}
+
+  ${
+    $( The negative of an extended real is minus infinity iff the extended
+       real is plus infinity.  Ported from theorem "EReal.neg__eq__bot__iff" in
+       Lean's Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xnegeqmnf $p |- ( A e. RR* -> ( -e A = -oo <-> A = +oo ) ) $=
+      ( cxne cmnf wceq cpnf cxr wcel xnegpnf eqeq2i pnfxr xneg11 mpan2 bitr3id
+      wb ) ABZCDOEBZDZAFGZAEDZPCOHIREFGQSNJAEKLM $.
+  $}
+
+  ${
+    $( Adding plus infinity to an extended real gives plus infinity iff the
+       extended real is not minus infinity.  Biconditional form of ~ xaddpnf1 .
+       Ported from theorem "EReal.add__top__iff__ne__bot" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xaddpnf1b $p |- ( A e. RR* -> ( ( A +e +oo ) = +oo <-> A =/= -oo ) ) $=
+      ( cxr wcel cpnf cxad co wceq cmnf wne wi cc0 cr 0re ax-mp oveq1 mnfaddpnf
+      renepnf eqtrdi neeq1d mpbiri necon2i a1i xaddpnf1 ex impbid ) ABCZADEFZDG
+      ZAHIZUHUIJUFAHUGDAHGZUGDIKDIZKLCUKMKQNUJUGKDUJUGHDEFKAHDEOPRSTUAUBUFUIUHA
+      UCUDUE $.
+  $}
+
+  ${
+    $( Distribution of extended real negation over subtraction.  Unlike
+       Mathlib, no finiteness hypotheses are needed, because ` ( +oo +e -oo ) =
+       0 ` here.  Compare ~ xnegdi .  Ported from theorem "EReal.neg__sub" in
+       Lean's Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xnegsubdi $p |- ( ( A e. RR* /\ B e. RR* ) -> -e ( A +e -e B ) = ( -e A
+        +e B ) ) $=
+      ( cxr wcel wa cxne cxad co simpl simpr xnegcld xnegdi syl2anc xnegneg syl
+      wceq oveq2d eqtrd ) ACDZBCDZEZABFZGHFZAFZUBFZGHZUDBGHUASUBCDUCUFPSTIUABST
+      JZKAUBLMUAUEBUDGUATUEBPUGBNOQR $.
+  $}
+
+  ${
+    $( An extended real difference is nonpositive iff the first term is less
+       than or equal to the second.  Compare ~ xsubge0 .  Ported from theorem
+       "EReal.sub__nonpos" in Lean's Mathlib (Mathlib.Data.EReal.Operations).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xsuble0 $p |- ( ( A e. RR* /\ B e. RR* ) -> ( ( A +e -e B ) <_ 0 <-> A
+        <_ B ) ) $=
+      ( cxr wcel wa cxne co cc0 cle wbr wb simpl simpr xnegcld xaddcld xle0neg1
+      cxad syl syl2anc bitrd xnegsubdi wceq xaddcom eqtrd breq2d xsubge0 ) ACDZ
+      BCDZEZABFZQGZHIJZHBAFZQGZIJZABIJZUIULHUKFZIJZUOUIUKCDULURKUIAUJUGUHLZUIBU
+      GUHMZNOUKPRUIUQUNHIUIUQUMBQGZUNABUAUIUMCDUHVAUNUBUIAUSNUTUMBUCSUDUETUIUHU
+      GUOUPKUTUSBAUFST $.
+  $}
+
+  ${
+    $( An extended real difference is negative iff the first term is less
+       than the second.  Unlike Mathlib, no finiteness hypotheses are needed.
+       Compare ~ xposdif .  Ported from theorem "EReal.sub__neg" in Lean's
+       Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xsublt0 $p |- ( ( A e. RR* /\ B e. RR* ) -> ( ( A +e -e B ) < 0 <-> A <
+        B ) ) $=
+      ( cxr wcel wa cxne co cc0 clt wbr wb simpl simpr xnegcld xaddcld xlt0neg1
+      cxad syl xnegsubdi wceq xaddcom syl2anc eqtrd breq2d bitrd xposdif bitr4d
+      ) ACDZBCDZEZABFZQGZHIJZHBAFZQGZIJZABIJUJUMHULFZIJZUPUJULCDUMURKUJAUKUHUIL
+      ZUJBUHUIMZNOULPRUJUQUOHIUJUQUNBQGZUOABSUJUNCDUIVAUOTUJAUSNUTUNBUAUBUCUDUE
+      ABUFUG $.
+  $}
+
+  ${
+    $( Subtraction of extended reals is monotone in the first argument and
+       antitone in the second.  Compare ~ le2sub and ~ xle2add .  Ported from
+       theorem "EReal.sub__le__sub" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xle2sub $p |- ( ( ( A e. RR* /\ B e. RR* ) /\ ( C e. RR* /\ D e. RR* )
+        ) -> ( ( A <_ C /\ D <_ B ) -> ( A +e -e B ) <_ ( C +e -e D ) ) ) $=
+      ( cxr wcel wa cle wbr cxne cxad co wb simprr simplr xleneg syl2anc anbi2d
+      wi xnegcld simpll simprl xle2add syl22anc sylbid ) AEFZBEFZGZCEFZDEFZGZGZ
+      ACHIZDBHIZGUMBJZDJZHIZGZAUOKLCUPKLHIZULUNUQUMULUJUGUNUQMUHUIUJNZUFUGUKOZD
+      BPQRULUFUOEFUIUPEFURUSSUFUGUKUAULBVATUHUIUJUBULDUTTAUOCUPUCUDUE $.
+  $}
+
+  ${
+    $( Adding a strict and a weak inequality of extended reals gives a
+       strict inequality, if the weakly compared terms are not minus infinity
+       and not plus infinity respectively.  Compare ~ xlt2add .  Ported from
+       theorem "EReal.add__lt__add__of__lt__of__le" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xltleadd $p |- ( ( ( A e. RR* /\ B e. RR* ) /\ ( C e. RR* /\ D e. RR* )
+        /\ ( B =/= -oo /\ D =/= +oo ) ) -> ( ( A < C /\ B <_ D ) -> ( A +e B )
+        < ( C +e D ) ) ) $=
+      ( cxr wcel wa cmnf wne cpnf clt wbr cle cxad co xaddcld cr wb syl mpbird
+      w3a simpl1l simpl1r simpl2l simpl2r simprl a1i simpl3l ngtmnft necon2abid
+      mnfxr xrltletrd simpl3r nltpnft jca xrrebnd xrre syl22anc xltadd1 syl3anc
+      simprr mpbid xleadd2a syl31anc ex ) AEFZBEFZGZCEFZDEFZGZBHIZDJIZGZUAZACKL
+      ZBDMLZGZABNOZCDNOZKLVOVRGZVSCBNOZVTWAABVFVGVKVNVRUBZVFVGVKVNVRUCZPWACBVIV
+      JVHVNVRUDZWDPWACDWEVIVJVHVNVRUEZPWAVPVSWBKLZVOVPVQUFWAVFVIBQFZVPWGRWCWEWA
+      VGDQFZHBKLZVQWHWDWAWIHDKLZDJKLZGZWAWKWLWAHBDHEFWAUKUGWDWFWAWJVLVLVMVHVKVR
+      UHWAVGWJVLRWDVGWJBHBUIUJSTZVOVPVQVAZULWAWLVMVLVMVHVKVRUMWAVJWLVMRWFVJWLDJ
+      DUNUJSTUOWAVJWIWMRWFDUPSTWNWOBDUQURACBUSUTVBWAVGVJVIVQWBVTMLWDWFWEWOBDCVC
+      VDULVE $.
+  $}
+
+  ${
+    $( Subtracting a weak inequality of extended reals from a strict one
+       gives a strict inequality, if the weakly compared terms are not minus
+       infinity and not plus infinity respectively.  Compare ~ xle2sub .
+       Ported from theorem "EReal.sub__lt__sub__of__lt__of__le" in Lean's
+       Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xltlesub $p |- ( ( ( A e. RR* /\ B e. RR* ) /\ ( C e. RR* /\ D e. RR* )
+        /\ ( B =/= -oo /\ D =/= +oo ) ) -> ( ( A < C /\ B <_ D ) -> ( A +e -e D
+        ) < ( C +e -e B ) ) ) $=
+      ( cxr wcel wa cmnf wne cpnf clt wbr cle cxne cxad co wb xnegcld necon3bid
+      jca simprl simprr simpl1r simpl2r xleneg syl2anc mpbid wi simpl1l simpl2l
+      w3a simpl3r xnegeqmnf syl mpbird simpl3l xnegeqpnf xltleadd syl3anc mpd
+      ex ) AEFZBEFZGZCEFZDEFZGZBHIZDJIZGZUKZACKLZBDMLZGZADNZOPCBNZOPKLZVKVNGZVL
+      VOVPMLZGZVQVRVLVSVKVLVMUAVRVMVSVKVLVMUBVRVCVFVMVSQVBVCVGVJVNUCZVEVFVDVJVN
+      UDZBDUEUFUGTVRVBVOEFZGVEVPEFZGVOHIZVPJIZGVTVQUHVRVBWCVBVCVGVJVNUIVRDWBRTV
+      RVEWDVEVFVDVJVNUJVRBWARTVRWEWFVRWEVIVHVIVDVGVNULVRVFWEVIQWBVFVOHDJDUMSUNU
+      OVRWFVHVHVIVDVGVNUPVRVCWFVHQWAVCVPJBHBUQSUNUOTAVOCVPURUSUTVA $.
+  $}
+
+  ${
+    $( Move a real term across an inequality of extended reals.  Mathlib
+       also allows some infinite terms, but since ` ( -oo +e +oo ) = 0 ` here
+       the term is required to be real.  Compare ~ leaddsub .  Ported from
+       theorem "EReal.le__sub__iff__add__le" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xleaddsub $p |- ( ( A e. RR* /\ B e. RR /\ C e. RR* ) -> ( A <_ ( C +e
+        -e B ) <-> ( A +e B ) <_ C ) ) $=
+      ( cxr wcel cr w3a cxne cxad co cle wbr wb simp1 simp3 simp2 rexrd xnegcld
+      xaddcld xleadd1 syl3anc wceq xnpcan syl2anc breq2d bitrd ) ADEZBFEZCDEZGZ
+      ACBHZIJZKLZABIJZULBIJZKLZUNCKLUJUGULDEUHUMUPMUGUHUINUJCUKUGUHUIOZUJBUJBUG
+      UHUIPZQRSURAULBTUAUJUOCUNKUJUIUHUOCUBUQURCBUCUDUEUF $.
+  $}
+
+  ${
+    $( Multiplication of a negative extended real by minus infinity.
+       Compare ~ xmulpnf1n .  Ported from theorem "EReal.mul__bot__of__neg" in
+       Lean's Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xmulmnf1n $p |- ( ( A e. RR* /\ A < 0 ) -> ( A *e -oo ) = +oo ) $=
+      ( cxr wcel cc0 clt wbr wa cmnf cxmu co cpnf cxne xnegpnf wceq simpl pnfxr
+      oveq2i a1i xmulneg2 syl2anc eqtr3id xmulpnf1n xnegeq xnegmnf eqtrdi eqtrd
+      syl ) ABCZADEFZGZAHIJZAKIJZLZKUJUKAKLZIJZUMUNHAIMQUJUHKBCZUOUMNUHUIOUPUJP
+      RAKSTUAUJUMHLZKUJULHNUMUQNAUBULHUCUGUDUEUF $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

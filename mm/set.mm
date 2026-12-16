@@ -252869,6 +252869,55 @@ $)
       JKMNUMUPCNQZRZSMNUFUOUSUNURCUGUHUILUJBEUQUKUL $.
   $}
 
+  ${
+    lagghmf1.b $e |- B = ( Base ` G ) $.
+    lagghmf1.c $e |- C = ( Base ` H ) $.
+    $( If there is an injective group homomorphism into a finite group, the
+       order of its domain divides the order of the finite group.  Compare ~
+       lagsubg .  Ported from theorem "Subgroup.card__dvd__of__injective" in
+       Lean's Mathlib (Mathlib.GroupTheory.Coset.Card).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lagghmf1 $p |- ( ( F e. ( G GrpHom H ) /\ F : B -1-1-> C /\ C e. Fin )
+        -> ( # ` B ) || ( # ` C ) ) $=
+      ( cghm co wcel wf1 cfn w3a chash cfv crn cdvds wbr cvv syl cen wceq fvexi
+      wf1o simp2 f1f1orn f1oeng sylancr hasheni csubg simp1 ghmrn simp3 lagsubg
+      cbs syl2anc eqbrtrd ) CDEHIJZABCKZBLJZMZANOZCPZNOZBNOZQVAAVCUARZVBVDUBVAA
+      SJAVCCUDZVFADUOFUCVAUSVGURUSUTUEABCUFTAVCSCUGUHAVCUITVAVCEUJOJZUTVDVEQRVA
+      URVHURUSUTUKDECULTURUSUTUMEBVCGUNUPUQ $.
+  $}
+
+  ${
+    lagghmfo.b $e |- B = ( Base ` G ) $.
+    lagghmfo.c $e |- C = ( Base ` H ) $.
+    $( The image of a finite group under a surjective group homomorphism has
+       an order dividing the order of the group.  The proof uses the first
+       isomorphism theorem ~ gicqusker and ~ lagsubg2 .  Ported from theorem
+       "Subgroup.card__dvd__of__surjective" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagghmfo $p |- ( ( F e. ( G GrpHom H ) /\ F : B -onto-> C /\ B e. Fin )
+        -> ( # ` C ) || ( # ` B ) ) $=
+      ( co wcel cfn chash cfv cmul cdvds wbr syl2anc syl eqid cbs wceq cghm wfo
+      w3a ccnv c0g csn cima cz cn0 simp3 simp2 fofi hashcl nn0zd wss csubg cnsg
+      simp1 ghmker nsgsubg subgss ssfi dvdsmul1 cqg cqs lagsubg2 cqus cvv eqidd
+      cgrp a1i ovexd ghmgrp1 qusbas fveq2d cen cgic forn eqtrdi gicqusker gicen
+      crn hasheni eqtrd oveq1d breqtrrd ) CDEUAHIZABCUBZAJIZUCZBKLZWKCUDEUELZUF
+      UGZKLZMHZAKLZNWJWKUHIWNUHIWKWONOWJWKWJBJIZWKUIIWJWIWHWQWGWHWIUJZWGWHWIUKZ
+      ABCULPBUMQUNWJWNWJWMJIZWNUIIWJWIWMAUOZWTWRWJWMDUPLIZXAWJWMDUQLIZXBWJWGXCW
+      GWHWIURZDECWLWLRZUSQWMDUTQZAWMDFVAQAWMVBPWMUMQUNWKWNVCPWJWPADWMVDHZVEZKLZ
+      WNMHWOWJXGDAWMFXGRXFWRVFWJXIWKWNMWJXIDXGVGHZSLZKLZWKWJXHXKKWJXGDXJAVHVJWJ
+      XJVIADSLTWJFVKWJDWMVDVLWJWGDVJIXDDECVMQVNVOWJXKBVPOZXLWKTWJXJEVQOXMWJXJCD
+      EWMWLXEXDWMRXJRWJCWBZBESLWJWHXNBTWSABCVRQGVSVTXKBXJEXKRGWAQXKBWCQWDWEWDWF
+      $.
+  $}
+
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Group actions

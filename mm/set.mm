@@ -308326,6 +308326,26 @@ $)
   $}
 
   ${
+    qus1elb.u $e |- U = ( R /s ( R ~QG S ) ) $.
+    qus1elb.i $e |- I = ( 2Ideal ` R ) $.
+    qus1elb.b $e |- B = ( Base ` R ) $.
+    $( The quotient of a ring by a two-sided ideal has exactly one element
+       iff the ideal is the whole ring.  Mathlib allows any ideal.  Compare ~
+       qusnzrb .  Ported from theorem "Ideal.Quotient.subsingleton__iff" in
+       Lean's Mathlib (Mathlib.RingTheory.Ideal.Quotient.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qus1elb $p |- ( ( R e. Ring /\ S e. I ) -> ( ( # ` ( Base ` U ) ) = 1
+        <-> S = B ) ) $=
+      ( crg wcel wa cbs cfv chash c1 wceq cnzr wn wb qusring syl qusnzrb notbid
+      0ringnnzr wne nne bitrdi bitrd ) BIJCEJKZDLMNMOPZDQJZRZCAPZUIDIJUJULSBCDE
+      FGTDUDUAUIULCAUEZRUMUIUKUNABCDEFGHUBUCCAUFUGUH $.
+  $}
+
+  ${
     lidlnegclb.u $e |- U = ( LIdeal ` R ) $.
     lidlnegclb.b $e |- B = ( Base ` R ) $.
     lidlnegclb.n $e |- N = ( invg ` R ) $.

@@ -415652,6 +415652,98 @@ $)
   $}
 
   ${
+    deg1idldg.p $e |- P = ( Poly1 ` R ) $.
+    deg1idldg.d $e |- D = ( deg1 ` R ) $.
+    deg1idldg.o $e |- .1. = ( 1r ` R ) $.
+    deg1idldg.i $e |- I = ( 1r ` P ) $.
+    $( The leading coefficient of the unit polynomial over a nonzero ring is
+       one.  Compare ~ mon1pid .  Ported from theorem
+       "Polynomial.leadingCoeff__one" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    deg1idldg $p |- ( R e. NzRing -> ( ( coe1 ` I ) ` ( D ` I ) ) = .1. )
+        $=
+      ( cnzr wcel cmn1 cfv cco1 wceq cc0 eqid mon1pid simpld mon1pldg syl ) CJK
+      ZECLMZKZEAMZENMMDOUBUDUEPOABCEUCFIUCQZGRSACDEUCGHUFTUA $.
+  $}
+
+  ${
+    deg1vr1ldg.p $e |- P = ( Poly1 ` R ) $.
+    deg1vr1ldg.x $e |- X = ( var1 ` R ) $.
+    deg1vr1ldg.d $e |- D = ( deg1 ` R ) $.
+    deg1vr1ldg.o $e |- .1. = ( 1r ` R ) $.
+    $( The leading coefficient of the variable over a nonzero ring is one.
+       Compare ~ vr1mon1p .  Ported from theorem "Polynomial.leadingCoeff__X"
+       in Lean's Mathlib (Mathlib.Algebra.Polynomial.Degree.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    deg1vr1ldg $p |- ( R e. NzRing -> ( ( coe1 ` X ) ` ( D ` X ) ) = .1. )
+        $=
+      ( cnzr wcel cmn1 cfv cco1 wceq eqid vr1mon1p mon1pldg syl ) CJKECLMZKEAME
+      NMMDOBCTEFGTPZQACDETHIUARS $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y B $.
+    $d x y D $.
+    $d x y F $.
+    $d x y N $.
+    $d x y R $.
+    $d x y Y $.
+    $d x y .^ $.
+    $d x y ph $.
+    deg1pwle2.y $e |- Y = ( Poly1 ` R ) $.
+    deg1pwle2.d $e |- D = ( deg1 ` R ) $.
+    deg1pwle2.r $e |- ( ph -> R e. Ring ) $.
+    deg1pwle2.b $e |- B = ( Base ` Y ) $.
+    deg1pwle2.e $e |- .^ = ( .g ` ( mulGrp ` Y ) ) $.
+    deg1pwle2.f $e |- ( ph -> F e. B ) $.
+    deg1pwle2.n $e |- ( ph -> N e. NN0 ) $.
+    $( The degree of a power of a polynomial is at most the exponent times
+       the degree, as extended reals.  Compare ~ deg1mulle .  Ported from
+       theorem "Polynomial.degree__pow__le" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    deg1pwle2 $p |- ( ph -> ( D ` ( N .^ F ) ) <_ ( N *e ( D ` F ) ) ) $=
+      ( wcel co cfv cle syl vx vy cn0 cxmu wbr cv cc0 caddc wceq fveq2d breq12d
+      c1 oveq1 cur cmgp eqid mgpbas ringidval mulg0 cascl crg ply1scl1 ringidcl
+      cbs deg1sclle syl2anc eqbrtrrd eqbrtrd deg1xrcl xmul02 breqtrrd cxad cmnd
+      cxr wa simpll ply1ring ringmgp simplr peano2nn0 mulgnn0cl syl3anc xaddcld
+      nn0red rexrd nn0ge0d jca 1xr a1i 0le1 xadddi2r 1red rexadd oveq1d xmullid
+      cr oveq2d 3eqtr3d xmulcl eqeltrd cmulr mgpplusg mulgnn0p1 deg1mulle simpr
+      xleadd1a syl31anc xrletrd nn0indd mpdan ) AGUCPGFEQZCRZGFCRZUDQZSUEZOAUAU
+      FZFEQZCRZXPXMUDQZSUEUGFEQZCRZUGXMUDQZSUEUBUFZFEQZCRZYCXMUDQZSUEZYCULUHQZF
+      EQZCRZYHXMUDQZSUEXOUAUBGXPUGUIZXRYAXSYBSYLXQXTCXPUGFEUMUJXPUGXMUDUMUKXPYC
+      UIZXRYEXSYFSYMXQYDCXPYCFEUMUJXPYCXMUDUMUKXPYHUIZXRYJXSYKSYNXQYICXPYHFEUMU
+      JXPYHXMUDUMUKXPGUIZXRXLXSXNSYOXQXKCXPGFEUMUJXPGXMUDUMUKAYAUGYBSAYAHUNRZCR
+      ZUGSAXTYPCAFBPZXTYPUINBEHUORZFYPBHYSYSUPZLUQZHYPYSYTYPUPZURMUSTUJADUNRZHU
+      TRZRZCRZYQUGSAUUEYPCADVAPZUUEYPUIKUUDHDUUCYPIUUDUPZUUCUPZUUBVBTUJAUUGUUCD
+      VDRZPZUUFUGSUEKAUUGUUKKUUJDUUCUUJUPZUUIVCTUUDCHDUUCUUJJIUULUUHVEVFVGVHAXM
+      VNPZYBUGUIAYRUUMNBCHDFJILVIZTXMVJTVKAYCUCPZVOZYGVOZYJYEXMVLQZYKUUQYIBPZYJ
+      VNPUUQYSVMPZYHUCPZYRUUSUUQHVAPZUUTUUQUUGUVBUUQAUUGAUUOYGVPZKTZHDIVQTHYSYT
+      VRTZUUQUUOUVAAUUOYGVSZYCVTTUUQAYRUVCNTZBEYSYHFUUAMWAWBBCHDYIJILVITUUQYEXM
+      UUQYDBPZYEVNPZUUQUUTUUOYRUVHUVEUVFUVGBEYSYCFUUAMWAWBZBCHDYDJILVITZUUQYRUU
+      MUVGUUNTZWCUUQYKYFXMVLQZVNUUQYCULVLQZXMUDQZYFULXMUDQZVLQZYKUVMUUQYCVNPZUG
+      YCSUEZVOULVNPZUGULSUEZVOUUMUVOUVQUIUUQUVRUVSUUQYCUUQYCUVFWDZWEZUUQYCUVFWF
+      WGUUQUVTUWAUVTUUQWHWIUWAUUQWJWIWGUVLYCULXMWKWBUUQUVNYHXMUDUUQYCWPPULWPPUV
+      NYHUIUWBUUQWLYCULWMVFWNUUQUVPXMYFVLUUQUUMUVPXMUIUVLXMWOTWQWRZUUQYFXMUUQUV
+      RUUMYFVNPZUWCUVLYCXMWSVFZUVLWCWTUUQYJYDFHXARZQZCRUURSUUQYIUWHCUUQUUTUUOYR
+      YIUWHUIUVEUVFUVGBUWGEYSYCFUUAMHUWGYSYTUWGUPZXBXCWBUJUUQBCDUWGYDFHIJUVDLUW
+      IUVJUVGXDVHUUQUURUVMYKSUUQUVIUWEUUMYGUURUVMSUEUVKUWFUVLUUPYGXEYEYFXMXFXGU
+      WDVKXHXIXJ $.
+  $}
+
+  ${
     $d B b f g p q r $.  $d D b f g p r $.  $d F f g q $.  $d G f g q $.
     $d .- b f g p r $.  $d P b f g p q $.  $d R b f g p q r $.
     $d .x. b f g p r $.

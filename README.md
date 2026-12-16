@@ -9,23 +9,25 @@ nimble build -d:release
 ./forematics mm/set.mm
 ```
 
-### Generate the proof explorer
+### Generate the proof explorer and tree
 
 ```sh
-./forematics explore mm/set.mm explorer
+nimble tree
 ```
 
-Open `explorer/index.html` in a browser. The generator reads a single Metamath database, verifies its proofs and writes an offline HTML edition. Reuse the output directory to refresh the edition. The contents, statement pages and proof links work directly from disk. Label and description search uses local JavaScript.
+This builds the generator and verifies the current `mm/set.mm`. It writes the tree, its data and all linked proof pages together in `tmp/explorer/`, which Git ignores. Run the same command after adding theorems to refresh the edition.
 
-The contents group numbered sections by part and chapter. Each section has its own page, and its subsections appear as numbered headings on that page. For example, `explorer/section114.html` opens “1.2.4 Logical negation” in chapter 1.2, “Propositional calculus.” Each proof row links to its premises and the statement it applies. Hover over a row to compare it with the preceding row. Green marks added terms, and rose marks removed terms in the row above. Focusing a proof link with the keyboard also shows the comparison. For logical theorems in `set.mm`, the table shows the deduction steps. The verifier also checks the underlying syntax steps.
+Open `tmp/explorer/tree.html` for the tree or `tmp/explorer/index.html` for the contents. Both work directly from disk, including label and description search. To choose another database or output directory, use `./forematics explore DATABASE.mm OUTPUT_DIR` after building with `nimble build -d:release`.
 
-For a design preview of the first 1,000 proved theorems and their preceding axioms, use `./forematics explore mm/set.mm preview --theorems 1000`. Open `preview/index.html` to browse it.
+The contents group numbered sections by part and chapter. Each section has its own page, and its subsections appear as numbered headings on that page. For example, `tmp/explorer/section114.html` opens “1.2.4 Logical negation” in chapter 1.2, “Propositional calculus.” Each proof row links to its premises and the statement it applies. Hover over a row to compare it with the preceding row. Green marks added terms, and rose marks removed terms in the row above. Focusing a proof link with the keyboard also shows the comparison. For logical theorems in `set.mm`, the table shows the deduction steps. The verifier also checks the underlying syntax steps.
+
+For a design preview of the first 1,000 proved theorems and their preceding axioms, use `./forematics explore mm/set.mm tmp/preview --theorems 1000`. Open `tmp/preview/index.html` to browse it.
 
 Run the explorer regression tests after building with `python3 tests/test_explorer.py`.
 
 ### The Tree of Mathematics
 
-Open `explorer/tree.html` after generating the explorer. Choose **Watch it grow** to see the tree emerge from its axioms. Hover over a red seed to read the axiom and click to open its page. Gold stars mark landmark proofs. Scroll or pinch to zoom, drag to pan, or click a leaf cluster to unfold a section into individual statements. Press `/` to find a label such as `ax-mp` or `pythag`, and `Home` to return to the whole tree.
+Choose **Watch it grow** to see the tree emerge from its axioms. Hover over a red seed to read the axiom and click to open its page. Gold stars mark landmark proofs. Scroll or pinch to zoom, drag to pan, or click a leaf cluster to unfold a section into individual statements. Press `/` to find a label such as `ax-mp` or `pythag`, and `Home` to return to the whole tree.
 
 The branches group subjects from the contents. Hovering over a section traces up to six other sections its proofs draw on most often. Each proof counts a reference once, even if it applies the same statement several times. Within a section, frequently cited statements sit near the center. Each proof shows one local connection when available. Hover over a proof to highlight its visible sources. These links come from the steps shown in the Proof Explorer.
 

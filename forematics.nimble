@@ -7,3 +7,7 @@ srcDir = "src"
 bin = @["forematics"]
 
 requires "nim >= 1.2.2"
+
+task tree, "Build the offline Tree of Mathematics and its proof pages":
+  exec "nim c -d:release --outdir:tmp -r src/forematics.nim explore mm/set.mm tmp/explorer"
+  echo "Open tmp/explorer/tree.html in a browser."

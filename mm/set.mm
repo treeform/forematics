@@ -222389,6 +222389,66 @@ $)
   $}
 
   ${
+    natiass.n $e |- N = ( C Nat D ) $.
+    natiass.a $e |- ( ph -> A e. ( <. F , G >. N <. K , L >. ) ) $.
+    natiass.b $e |- B = ( Base ` C ) $.
+    natiass.h $e |- H = ( Hom ` C ) $.
+    natiass.j $e |- J = ( Hom ` D ) $.
+    natiass.o $e |- .x. = ( comp ` D ) $.
+    natiass.x $e |- ( ph -> X e. B ) $.
+    natiass.y $e |- ( ph -> Y e. B ) $.
+    natiass.r $e |- ( ph -> R e. ( X H Y ) ) $.
+    natiass.w $e |- ( ph -> W e. ( Base ` D ) ) $.
+    natiass.s $e |- ( ph -> S e. ( ( K ` Y ) J W ) ) $.
+    $( Naturality property of a natural transformation, composed with a
+       further morphism.  Reassociated form of ~ nati .  Ported from theorem
+       "CategoryTheory.NatTrans.naturality__assoc" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatTrans).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    natiass $p |- ( ph -> ( ( S ( <. ( F ` Y ) , ( K ` Y ) >. .x. W ) ( A `
+        Y ) ) ( <. ( F ` X ) , ( F ` Y ) >. .x. W ) ( ( X G Y ) ` R ) ) = ( ( S
+        ( <. ( K ` X ) , ( K ` Y ) >. .x. W ) ( ( X L Y ) ` R ) ) ( <. ( F ` X
+        ) , ( K ` X ) >. .x. W ) ( A ` X ) ) ) $=
+      ( cfv co cop nati oveq2d cbs eqid ccat cfunc wa natrcl syl simpld funcrcl
+      wcel simprd wbr df-br sylibr funcf1 ffvelcdmd funcf2 natcl catass 3eqtr4d
+      ) AGRBUJZFQRJUKZUJZQIUJZRIUJZULZRMUJZHUKUKZVRWAULPHUKZUKGFQRNUKZUJZQBUJZV
+      RQMUJZULZWAHUKUKZWCUKGVOVSWAULPHUKUKVQVTPHUKUKGWEWGWAULPHUKUKWFWHPHUKUKAW
+      BWIGWCABCDEFHIJKMNOQRSTUAUBUDUEUFUGUMUNAEUOUJZEHVQVOLGPVRVSWAWJUPZUCUDADU
+      QVDZEUQVDZAIJULZDEURUKZVDZWLWMUSAWPMNULZWOVDZABWNWQOUKVDWPWRUSTBDEWNWQOSU
+      TVAZVBZDEWNVCVAVEZACWJQIACWJDEIJUAWKAWPIJWOVFWTIJWOVGVHZVIZUEVJZACWJRIXCU
+      FVJACWJRMACWJDEMNUAWKAWRMNWOVFAWPWRWSVEMNWOVGVHZVIZUFVJZAQRKUKZVRVSLUKFVP
+      ACDEIJKLQRUAUBUCXBUEUFVKUGVJABCDEIJLMNORSTUAUCUFVLUHUIVMAWJEHWFWELGPVRWGW
+      AWKUCUDXAXDACWJQMXFUEVJXGABCDEIJLMNOQSTUAUCUEVLAXHWGWALUKFWDACDEMNKLQRUAU
+      BUCXEUEUFVKUGVJUHUIVMVN $.
+  $}
+
+  ${
+    natidfv.q $e |- Q = ( C FuncCat D ) $.
+    natidfv.i $e |- I = ( Id ` Q ) $.
+    natidfv.1 $e |- .1. = ( Id ` D ) $.
+    natidfv.b $e |- B = ( Base ` C ) $.
+    natidfv.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    natidfv.x $e |- ( ph -> X e. B ) $.
+    $( A component of the identity natural transformation of a functor is an
+       identity morphism.  Compare ~ fucid .  Ported from theorem
+       "CategoryTheory.NatTrans.id__app'" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatTrans).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    natidfv $p |- ( ph -> ( ( I ` F ) ` X ) = ( .1. ` ( ( 1st ` F ) ` X ) )
+        ) $=
+      ( cfv c1st ccom fucid wcel fveq1d cbs wf wceq c2nd eqid cfunc co wrel wbr
+      relfunc 1st2ndbr sylancr funcf1 fvco3 syl2anc eqtrd ) AIGHPZPIFGQPZRZPZIU
+      SPFPZAIURUTACDEFGHJKLNSUAABDUBPZUSUCIBTVAVBUDABVCCDUSGUEPZMVCUFACDUGUHZUI
+      GVETUSVDVEUJCDUKNGVEULUMUNOBVCIFUSUOUPUQ $.
+  $}
+
+  ${
     $d x y A $.  $d f x y z B $.  $d f x y z C $.  $d f x y z D $.  $d x y I $.
     $d f x y z F $.  $d f x y z G $.  $d x y J $.  $d x y N $.  $d f x y z V $.
     $d f x y z ph $.  $d x y Q $.  $d x y U $.  $d f y z X $.

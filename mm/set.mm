@@ -230599,6 +230599,64 @@ $)
       UGBEFGAUGCUIHUDUGDCUIJUAUGBCUIIUBUEUC $.
   $}
 
+  ${
+    dlatcand.b $e |- B = ( Base ` K ) $.
+    dlatcand.j $e |- .\/ = ( join ` K ) $.
+    dlatcand.m $e |- ./\ = ( meet ` K ) $.
+    dlatcand.1 $e |- ( ph -> K e. DLat ) $.
+    dlatcand.2 $e |- ( ph -> X e. B ) $.
+    dlatcand.3 $e |- ( ph -> Y e. B ) $.
+    dlatcand.4 $e |- ( ph -> Z e. B ) $.
+    dlatcand.5 $e |- ( ph -> ( Y ./\ X ) = ( Z ./\ X ) ) $.
+    dlatcand.6 $e |- ( ph -> ( Y .\/ X ) = ( Z .\/ X ) ) $.
+    $( Cancellation law in a distributive lattice (deduction form): if two
+       elements have the same meet and the same join with a third element, they
+       are equal (uniqueness of relative complements).  Investigated in the
+       algebra of classes by <HTML>Ernst Schr&ouml;der</HTML> in 1890
+       (<HTML><i>Vorlesungen &uuml;ber die Algebra der Logik</i></HTML>,
+       Vol. 1), in abstract _Dualgruppen_ by Richard Dedekind in 1897--1900,
+       and in modern distributive lattice form by Garrett Birkhoff in
+       1933--1940 (_On the combination of subalgebras_, 1933; _Lattice Theory_,
+       1940).  Ported from theorem "eq__of__inf__eq__sup__eq" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice, <HTML>Johannes H&ouml;lzl</HTML>, 2017).
+       AI generated: this statement, its proof and this description were
+       written by the Gemini Carbon AI model, not by a human, and the proof
+       was machine checked by Forematics.  (Contributed by Gemini Carbon AI,
+       14-Dec-2026.) $)
+    dlatcand $p |- ( ph -> Y = Z ) $=
+      ( co oveq2d clat wcel wceq cdlat dlatl syl latabs2 syl3anc dlatmjdi
+      syl13anc 3eqtr3d latmcom oveq12d 3eqtrd ) AGGHERZGFERZCRZHGERZHFERZCRZHAG
+      GFCRZERZGHFCRZERZGUPAUTVBGEQSADTUAZGBUAZFBUAZVAGUBADUCUAZVDLDUDUEZNMBCDEG
+      FIJKUFUGAVGVEHBUAZVFVCUPUBLNOMBCDEGHFIJKUHUIUJAUNUQUOURCAVDVEVIUNUQUBVHNO
+      BDEGHIKUKUGPULAHUTERZHVBERZUSHAUTVBHEQSAVGVIVEVFVJUSUBLONMBCDEHGFIJKUHUIA
+      VDVIVFVKHUBVHOMBCDEHFIJKUFUGUJUM $.
+  $}
+
+  ${
+    dlatcan.b $e |- B = ( Base ` K ) $.
+    dlatcan.j $e |- .\/ = ( join ` K ) $.
+    dlatcan.m $e |- ./\ = ( meet ` K ) $.
+    $( Cancellation law in a distributive lattice: an element is uniquely
+       determined by its meet and join with a given element.  Closed
+       implication form of ~ dlatcand .  Investigated in the algebra of classes
+       by <HTML>Ernst Schr&ouml;der</HTML> in 1890, in _Dualgruppen_ by Richard
+       Dedekind in 1897--1900, and in modern distributive lattice form by
+       Garrett Birkhoff in 1933--1940 (_Lattice Theory_, 1940).  Ported from
+       theorem "eq__of__inf__eq__sup__eq" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice, <HTML>Johannes H&ouml;lzl</HTML>, 2017).
+       AI generated: this statement, its proof and this description were
+       written by the Gemini Carbon AI model, not by a human, and the proof
+       was machine checked by Forematics.  (Contributed by Gemini Carbon AI,
+       14-Dec-2026.) $)
+    dlatcan $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) ->
+        ( ( ( Y ./\ X ) = ( Z ./\ X ) /\ ( Y .\/ X ) = ( Z .\/ X ) ) ->
+        Y = Z ) ) $=
+      ( cdlat wcel w3a wa co wceq simpl syl simpr1 simpr2 simpr3 simpr dlatcand
+      ex ) CKLZEALZFALZGALZMZNZFEDOGEDOPZFEBOGEBOPZNZFGPUJUMNZABCDEFGHIJUNUJUEU
+      JUMQZUEUIQRUNUJUFUOUEUFUGUHSRUNUJUGUOUEUFUGUHTRUNUJUHUOUEUFUGUHUARUNUMUKU
+      JUMUBZUKULQRUNUMULUPUKULUBRUCUD $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

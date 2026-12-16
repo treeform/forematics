@@ -218281,6 +218281,95 @@ $)
   $}
 
   ${
+    $( The value of the structure replacement function at any argument, by
+       cases.  Compare ~ fvsetsid and ~ fvsetsne .  Ported from theorem
+       "Function.update__apply" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fvsetsif $p |- ( ( F e. V /\ X e. U /\ Y e. W ) -> ( ( F sSet <. X , Y
+        >. ) ` Z ) = if ( Z = X , Y , ( F ` Z ) ) ) $=
+      ( wcel w3a cop csts co cfv wceq cif fveq2 eqeq1 ifbieq2d eqeq12d eqtr4d
+      wne simpl1 simpl3 simpr fvsetsne syl3anc neneqd iffalsed fvsetsid iftrued
+      wa eqidd pm2.61ne ) BCHZEAHZFDHZIZGBEFJKLZMZGENZFGBMZOZNEURMZEENZFEBMZOZN
+      GEUTUSVCVBVFGEURPUTUTVDVAVEFGEEQGEBPRSUQGEUAZUKZUSVAVBVHUNUPVGUSVANUNUOUP
+      VGUBUNUOUPVGUCUQVGUDZBCDEFGUEUFVHUTFVAVHGEVIUGUHTUQVCFVFDBCAEFUIUQVDFVEUQ
+      EULUJTUM $.
+  $}
+
+  ${
+    $d z A $.
+    $d z B $.
+    $d z F $.
+    $d z G $.
+    $d z V $.
+    $d z X $.
+    $d z Y $.
+    $( A function with one value replaced equals another function on the
+       same domain iff the new value is the value of the other function and the
+       two functions agree everywhere else.  Compare ~ setsfvidb .  Ported from
+       theorem "Function.update__eq__iff" in Lean's Mathlib
+       (Mathlib.Logic.Function.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    setseqb $p |- ( ( ( F e. V /\ F : A --> B ) /\ ( X e. A /\ Y e. B ) /\
+        G : A --> B ) -> ( ( F sSet <. X , Y >. ) = G <-> ( Y = ( G ` X ) /\ A.
+        z e. ( A \ { X } ) ( F ` z ) = ( G ` z ) ) ) ) $=
+      ( wcel wf wa wceq cfv wral wfn wb syl3anc ffnd syl adantr w3a cop csts co
+      cv csn cdif simp1 simp2l simp2r fsets simp3 eqfnfv syl2anc difsnid eqcomd
+      cun raleqdv ralunb bitrdi simp1l eldifsni adantl fvsetsne eqeq1d ralbidva
+      wne fveq2 eqeq12d ralsng fvsetsid bitrd anbi12d 3bitrd biancomd ) DFIZBCD
+      JZKZGBIZHCIZKZBCEJZUAZDGHUBUCUDZELZHGEMZLZAUEZDMZWHEMZLZABGUFZUGZNZWCWEWH
+      WDMZWJLZABNZWPAWMNZWPAWLNZKZWNWGKWCWDBOEBOWEWQPWCBCWDWCVRVSVTBCWDJVRWAWBU
+      HVRVSVTWBUIZVRVSVTWBUJZBCDFGHUKQRWCBCEVRWAWBULRABWDEUMUNWCWQWPAWMWLUQZNWT
+      WCWPABXCWCXCBWCVSXCBLXABGUOSUPURWPAWMWLUSUTWCWRWNWSWGWCWPWKAWMWCWHWMIZKZW
+      OWIWJXEVPVTWHGVGZWOWILWCVPXDVPVQWAWBVAZTWCVTXDXBTXDXFWCWHBGVBVCDFCGHWHVDQ
+      VEVFWCWSGWDMZWFLZWGWCVSWSXIPXAWPXIAGBWHGLWOXHWJWFWHGWDVHWHGEVHVIVJSWCXHHW
+      FWCVPVSVTXHHLXGXAXBCDFBGHVKQVEVLVMVNVO $.
+  $}
+
+  ${
+    $d z A $.
+    $d z B $.
+    $d z C $.
+    $d z F $.
+    $d z H $.
+    $d z V $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $( Composing a function with a function whose value at one point was
+       replaced is the same as replacing the value of the composition by the
+       image of the new value.  Ported from theorem "Function.comp__update" in
+       Lean's Mathlib (Mathlib.Logic.Function.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cosets $p |- ( ( ( F e. V /\ F : A --> B ) /\ ( X e. A /\ Y e. B ) /\ (
+        H e. W /\ H : B --> C ) ) -> ( H o. ( F sSet <. X , Y >. ) ) = ( ( H o.
+        F ) sSet <. X , ( H ` Y ) >. ) ) $=
+      ( vz wcel wf wa cfv wceq cif syl3anc adantr syl2anc cvv w3a cop csts ccom
+      co wral simp1 simp2l simp2r fsets simpr fvco3 simp1l fvsetsif fveq2d fvif
+      eqtrd eqtrdi simp3l coexg simp3r ffvelcdmd simp1r ifeq2d eqtr4d ralrimiva
+      cv wfn wb fco ffnd jca eqfnfv mpbird ) DFKZABDLZMZHAKZIBKZMZEGKZBCELZMZUA
+      ZEDHIUBUCUEZUDZEDUDZHIENZUBUCUEZOZJVGZWFNZWKWINZOZJAUFZWDWNJAWDWKAKZMZWLW
+      KHOZWHWKDNZENZPZWMWQWLWRIWSPZENZXAWQWLWKWENZENZXCWQABWELZWPWLXEOWDXFWPWDV
+      QVRVSXFVQVTWCUGVQVRVSWCUHZVQVRVSWCUIZABDFHIUJQZRWDWPUKZABWKEWEULSWQXDXBEW
+      QVOVRVSXDXBOWDVOWPVOVPVTWCUMZRWDVRWPXGRZWDVSWPXHRADFBHIWKUNQUOUQWRIWSEUPU
+      RWQWMWRWHWKWGNZPZXAWQWGTKZVRWHCKZWMXNOWDXOWPWDWAVOXOVQVTWAWBUSXKEDGFUTSZR
+      XLWDXPWPWDBCIEVQVTWAWBVAZXHVBZRAWGTCHWHWKUNQWQWRXMWTWHWQVPWPXMWTOWDVPWPVO
+      VPVTWCVCZRXJABWKEDULSVDUQVEVFWDWFAVHWIAVHWJWOVIWDACWFWDWBXFACWFLXRXIABCEW
+      EVJSVKWDACWIWDXOACWGLZMVRXPACWILWDXOYAXQWDWBVPYAXRXTABCEDVJSVLXGXSACWGTHW
+      HUJQVKJAWFWIVMSVN $.
+  $}
+
+  ${
     strfvd.e $e |- E = Slot ( E ` ndx ) $.
     strfvd.s $e |- ( ph -> S e. V ) $.
     strfvd.f $e |- ( ph -> Fun S ) $.

@@ -247396,6 +247396,60 @@ $)
   $}
 
   ${
+    nsgconj2.x $e |- X = ( Base ` G ) $.
+    nsgconj2.p $e |- .+ = ( +g ` G ) $.
+    nsgconj2.n $e |- N = ( invg ` G ) $.
+    $( The conjugation of an element of a normal subgroup by the inverse of
+       an element is in the subgroup.  Compare ~ nsgconj .  Ported from theorem
+       "Subgroup.Normal.conj__mem'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nsgconj2 $p |- ( ( S e. ( NrmSGrp ` G ) /\ A e. X /\ B e. S ) -> ( ( (
+        N ` A ) .+ B ) .+ A ) e. S ) $=
+      ( cnsg cfv wcel w3a co csg eqid csubg syl syl3anc nsgsubg subgrcl syl2anc
+      cgrp simp1 simp2 grpinvcl wss subgss simp3 sseldd grpcl grpsubinv nsgconj
+      eqeltrrd ) DEKLMZAGMZBDMZNZAFLZBCOZUTEPLZOZVAACODUSGCEVBFVAAHIVBQZJUSDERL
+      MZEUDMZUSUPVEUPUQURUEZDEUASZDEUBSZUSVFUTGMZBGMVAGMVIUSVFUQVJVIUPUQURUFZGE
+      FAHJUGUCZUSDGBUSVEDGUHVHGDEHUISUPUQURUJZUKGCEUTBHIULTVKUMUSUPVJURVCDMVGVL
+      VMUTBCDEVBGHIVDUNTUO $.
+  $}
+
+  ${
+    nsgcom.p $e |- .+ = ( +g ` G ) $.
+    nsgcom.z $e |- .0. = ( 0g ` G ) $.
+    $( Elements of two normal subgroups which intersect only in the identity
+       commute.  Ported from theorem
+       "Subgroup.commute__of__normal__of__disjoint" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nsgcom $p |- ( ( ( S e. ( NrmSGrp ` G ) /\ T e. ( NrmSGrp ` G ) /\ ( S
+        i^i T ) = { .0. } ) /\ ( A e. S /\ B e. T ) ) -> ( A .+ B ) = ( B .+ A
+        ) ) $=
+      ( cfv wcel wceq wa co nsgsubg syl wss eqid syl13anc syl3anc cnsg cin cgrp
+      csn w3a csg cminusg cbs simpl1 subgrcl subgss simprl sseldd simpl2 simprr
+      csubg grpaddsubass oveq1d grpsubcl grpsubval syl2anc oveq2d 3eqtrd subgcl
+      subginvcl nsgconj eqeltrd subgsubcl elind simpl3 elsni wb grpcl grpsubeq0
+      eleqtrd mpbid grpsubadd eqcomd ) DFUAJZKZEVSKZDEUBZGUDZLZUEZADKZBEKZMZMZB
+      ACNZABCNZWIWKAFUFJZNZBLZWJWKLZWIWMBWLNZGLZWNWIWPWCKWQWIWPWBWCWIDEWPWIWPAB
+      AFUGJZJZCNZBWLNZCNZDWIWPABAWLNZCNZBWLNZAXCBWLNZCNZXBWIWMXDBWLWIFUCKZAFUHJ
+      ZKZBXIKZXJWMXDLWIDFUPJZKZXHWIVTXMVTWAWDWHUIZDFOPZDFUJPZWIDXIAWIXMDXIQXOXI
+      DFXIRZUKPWEWFWGULZUMZWIEXIBWIEXLKZEXIQWIWAXTVTWAWDWHUNZEFOPZXIEFXQUKPWEWF
+      WGUOZUMZXSXICFWLABAXQHWLRZUQSURWIXHXJXCXIKZXKXEXGLXPXSWIXHXKXJYFXPYDXSXIF
+      WLBAXQYEUSTYDXICFWLAXCBXQHYEUQSWIXFXAACWIXCWTBWLWIXKXJXCWTLYDXSXICFWRWLBA
+      XQHWRRZYEUTVAURVBVCWIXMWFXADKZXBDKXOXRWIVTXKWSDKZYHXNYDWIXMWFYIXOXRDFWRAY
+      GVEVABWSCDFWLXIXQHYEVFTCDFAXAHVDTVGWIXTWMEKZWGWPEKYBWIWAXJWGYJYAXSYCABCEF
+      WLXIXQHYEVFTYCEFWLWMBYEVHTVIVTWAWDWHVJVOWPGVKPWIXHWMXIKZXKWQWNVLXPWIXHWKX
+      IKZXJYKXPWIXHXJXKYLXPXSYDXICFABXQHVMTZXSXIFWLWKAXQYEUSTYDXIFWLWMBGXQIYEVN
+      TVPWIXHYLXJXKWNWOVLXPYMXSYDXICFWLWKABXQHYEVQSVPVR $.
+  $}
+
+  ${
     $d B s x y z $.  $d G s x y z $.
     subgacs.b $e |- B = ( Base ` G ) $.
     $( Subgroups are an algebraic closure system.  (Contributed by Stefan

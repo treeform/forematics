@@ -234,8 +234,7 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `mul_zero`, `zero_mul` | exists | `ringrz`, `ringlz` |
 | `neg_mul_eq_neg_mul`, `neg_mul_eq_mul_neg`, `neg_eq_neg_one_mul` | reverse | Of the three rows above. |
 | `two_mul` | reverse | Of `ringo2times`. |
-| `add_sq'`, `sub_sq'`, `add_mul_self_eq` | open | Reordered variants of the ported `crngsqadd`, `crngsubsq`. The numeral two is written `( .1. .+ .1. )`. |
-| `neg_one_pow_eq_ite`, `neg_one_pow_congr`, `neg_one_pow_eq_one_iff_even`, `Even.neg_zpow` | open | Not attempted. |
+| `Even.neg_zpow` | open | Integer powers of units. |
 
 ## Domains and nonzero rings (`Mathlib.Algebra.GroupWithZero.Defs`, `GroupWithZero.Basic`, `Ring.Basic`, `Ring.Commute`)
 
@@ -271,11 +270,8 @@ multiplier on the right.
 | `eq_zero_of_zero_dvd`, `Dvd.intro_left`, `dvd_def` | reverse | One direction of `dvdsr02`, `dvdsr2`. |
 | `isUnit_iff_dvd_one`, `isUnit_of_dvd_unit` | exists | `crngunit`, `dvdsunit` |
 | `Units.coe_dvd`, `Units.dvd_mul_left`, `Units.mul_left_dvd` | covered | The `IsUnit` forms were ported as `unitdvdsr`, `dvdsrmulunit`, `unitmuldvdsr`. |
-| `dvd_mul_right`, `dvd_mul_of_dvd_left`, `dvd_of_mul_right_dvd`, `mul_dvd_mul_left`, `IsUnit.dvd_mul_right`, `IsUnit.mul_right_dvd` | open | False for left multiples in a noncommutative ring. In a `CRing` they are the ported or existing ones with `crngcom` applied. |
-| `dvd_iff_dvd_of_dvd_sub` | open | From the ported `dvdsraddr` and `grpnpcan`. |
-| `mul_dvd_mul_iff_left`, `mul_dvd_mul_iff_right` | open | Need `Domn`, which comes after the anchor used. |
-| `mul_dvd_left_iff_isUnit`, `mul_dvd_right_iff_isUnit`, `GroupWithZero.dvd_iff` | open | Need `IDomn` or `DivRing`, so a later anchor. |
-| `dvd_pow`, `dvd_pow_self`, `pow_dvd_pow`, `pow_dvd_pow_of_dvd` | open | Need ring powers through `mulGrp`; the last needs induction. |
+| `GroupWithZero.dvd_iff` | open | Needs an anchor after the division ring basics. |
+| `pow_dvd_pow_iff`, `dvd_pow_self_iff`, `pow_dvd_pow_of_dvd_of_le` | open | The first needs a non-unit hypothesis and a contradiction argument. |
 | `dvd_antisymm`, `eq_of_forall_dvd` | blocked | Need a ring whose only unit is 1. |
 | `IsRelPrime`, `IsPrimal`, `DvdNotUnit` lemmas | blocked | No such definitions in set.mm. |
 | associated elements, `Irreducible` and `Prime` lemmas | open | Associates and ring primes exist only in mathboxes. Irreducibles (`isirred`, `irred…`) were not compared with Mathlib. |
@@ -414,6 +410,52 @@ Mathlib's `Algebra`. The ported theorems do not assume it.
 | `algebraMap.coe_sum`, `coe_prod` | open | Group sums through `asclghm` or `asclrhm`. |
 | note | changed form | The ported `asclzrh` (`coe_natCast`) is stated for integers. |
 
+## Ideals (`Mathlib.RingTheory.Ideal.Defs`, `Ideal.Lattice`, `Ideal.Span`)
+
+set.mm's `LIdeal` are left ideals. Statements needing the other side use
+`CRing` or two-sided ideals (`2Ideal`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Ideal.zero_mem`, `add_mem`, `mul_mem_left`, `sub_mem` | exists | `lidl0cl`, `lidlacl`, `lidlmcl`, `lidlsubcl` |
+| `Ideal.eq_top_iff_one` | exists | `lidl1el` |
+| `Ideal.ne_top_iff_one` | reverse | Of `lidl1el`. |
+| `Ideal.eq_top_of_isUnit_mem`, `span_eq`, `mem_span_singleton`, `span_singleton_le_span_singleton`, `span_singleton_eq_span_singleton`, `span_singleton_eq_top` | exists in a mathbox | `lidlunitel`, `rspidlid`, `ellpi`, `dvdsrspss`, `rspsnasso`, `unitpidl1`. Not usable from the main part and not re-proved. |
+| `Ideal.subset_span`, `mem_span_singleton_self`, `span_one`, `span_zero`, `mem_span_singleton'` | exists | `rspssid`, `rspsnid`, `rsp1`, `rsp0`, `elrspsn` |
+| `Ideal.mem_span` | exists | `rspvalint`, in intersection form. |
+| `Ideal.mem_span_pair` | open | Needs the scalar base of `ringLMod` rewritten before the span lemmas apply. |
+| `Ideal.span_union`, `span_insert` | open | set.mm has `lsmidllsp` with the subgroup sum. |
+| `Ideal.span_insert_zero`, `span_pair_zero`, `span_sdiff_singleton_zero` | open | Cheap ports through `rspval` of the span facts. |
+| `Ideal.span_pair_add_*`, `span_pair_sub_*` families | open | Need `mem_span_pair` first. |
+| `Ideal.mul_sub_mul_mem` | open | A two-sided ideal identity, a few steps. |
+| `Ideal.mem_iff_of_associated` | blocked | No associated-elements notion in the main part. |
+| `Ideal.factors_decreasing` | hard | Strict ideal inclusion in a domain. |
+| note | wider than Mathlib | `lidldvdscl`, `rspprdvds1`, `rspprdvds2` hold in any ring here, because both divisibility and ideals are left-sided in set.mm. |
+
+## Categories (`Mathlib.CategoryTheory.Category.Basic`, `Iso`, `EpiMono`)
+
+set.mm writes composition in the classical order and treats isomorphisms as a
+set of morphisms with an inverse function, so the ports follow Mathlib's
+unbundled `IsIso` lemmas. Lemmas about the bundled `X ≅ Y` structure have
+nothing to map to.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Category.id_comp`, `comp_id`, `assoc`, `cancel_epi`, `cancel_mono` | exists | `catlid`, `catrid`, `catass`, `epii`, `moni` |
+| `epi_of_epi_fac`, `mono_of_mono_fac` | covered | The ported `epicoepi`, `moncomon`. |
+| `eq_of_comp_left_eq`, `id_of_comp_left_id` | open | Need a hypothesis quantified over all objects and morphisms. |
+| `Iso.hom_inv_id`, `inv_hom_id` | exists | `invcoisoid`, `isocoinvid` |
+| `hom_inv_id_assoc`, `inv_hom_id_assoc` | open | Reassociated forms, easy. |
+| `IsIso.inv_inv`, `IsIso.id`, `inv_id`, `comp_isIso` | exists | `invinv`, `idiso`, `idinv`, `isoco` |
+| bundled `Iso.*` move lemmas | covered | The ported `IsIso` forms `isoinvcoeq`, `isocoinveq`, `invfveq`. |
+| `IsIso.eq_inv_comp`, `eq_comp_inv`, `inv_eq_of_hom_inv_id` and relatives | reverse | Of the ported `isoinvcoeq`, `isocoinveq`, `isoinveq1`, `isoinveq2`. |
+| `isIso_of_hom_comp_eq_id`, `Iso.hom_eq_inv`, `epi_comp_iff_of_isIso`, `mono_comp_iff_of_isIso`, `cancel_iso_hom_right_assoc` | open | Short follow-ups. |
+| `Functor.mapIso`, `map_id`, `map_comp` | exists | `funciso`, `funcid`, `funcco` |
+| split monos and epis | exists | `sectmon`, `sectepi`, `monsect`, `episect`, `sectco`, `funcsect` |
+| `cube_lemma_of_epi`, `cube_lemma_of_mono` | open | Not attempted. |
+| `Iso.ext`, `trans_assoc`, `homToEquiv` | not applicable | Bundled-structure lemmas. |
+| note | names | `cancel_mono_id`, `cancel_mono_assoc_iff`, `mono_of_mono`, `mono_comp_iff_of_mono`, `IsIso.mono_of_iso` are generated duals not written at their declaration; the worker confirmed literal uses elsewhere in Mathlib. `epi_comp` and `IsIso.epi_of_iso` are instances in Lean. |
+
 ## Order of an element (`Mathlib.GroupTheory.OrderOfElement`)
 
 set.mm's `( od ` G )` is `0` when no positive multiple is the identity, the same
@@ -535,7 +577,7 @@ already exists; only a handful were missing.
 | `sum_congr` | not applicable | Equality substitution, not a separate theorem. |
 | `map_sum` for monoid and group homomorphisms | exists | `gsummhm`; the ring and module forms were ported as `gsumrhm`, `gsumlmhm`. |
 | `Subgroup.sum_mem`, `Submonoid.sum_mem` | exists | `gsumsubgcl`, `gsumsubmcl` |
-| `sum_eq_single` (with the "not a member" hypothesis) | open | Only the `_of_mem` form was ported (`gsummptpt`). |
+| `sum_insert_of_eq_zero_if_notMem` | open | From the ported `gsummptunz` with a case split. |
 | note | names | `Finset.sum_eq_zero`, `sum_eq_single_of_mem`, `sum_nonpos` are generated by `@[to_additive]` from the product versions; the worker confirmed literal uses elsewhere in Mathlib. |
 
 ## Metric spaces (`Mathlib.Topology.MetricSpace.*`)

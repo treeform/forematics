@@ -236202,6 +236202,98 @@ $)
       IUJUKUGZULUIUOUPACDIMUCUDABDECHIJKLUEUFUH $.
   $}
 
+  ${
+    $d v y z $.
+    $d v y z B $.
+    $d v y z K $.
+    $d v y z S $.
+    $d v y z G $.
+    $d v y z X $.
+    $d v y z .<_ $.
+    clatglbeqb.b $e |- B = ( Base ` K ) $.
+    clatglbeqb.l $e |- .<_ = ( le ` K ) $.
+    clatglbeqb.g $e |- G = ( glb ` K ) $.
+    $( An element is the infimum of a set iff the elements below it are
+       exactly the lower bounds of the set.  Mathlib states this with the
+       predicate IsGLB.  This is the dual of ~ clatlubeqb .  Ported from
+       theorem "isGLB__iff__le__iff" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatglbeqb $p |- ( ( K e. CLat /\ S C_ B /\ X e. B ) -> ( X = ( G ` S )
+        <-> A. z e. B ( z .<_ X <-> A. y e. S z .<_ y ) ) ) $=
+      ( vv wcel wceq wbr wral wb wa syl3anc breq1 ccla wss w3a cfv simpl1 simpr
+      cv simpl2 clatleglb ralrimiva breq2 bibi1d ralbidv syl5ibrcom cpo clatpos
+      syl simpl3 posref syl2anc bibi12d rspcv sylc mpbid mpbird adantr cbvralvw
+      clatglble sylib clatglbcl jca posasymb ex impbid ) FUAMZDCUBZHCMZUCZHDEUD
+      ZNZBUGZHGOZWAAUGZGOZADPZQZBCPZVRWGVTWAVSGOZWEQZBCPVRWIBCVRWACMZRVOWJVPWIV
+      OVPVQWJUEVRWJUFVOVPVQWJUHACDEFGWAIJKUISUJVTWFWIBCVTWBWHWEHVSWAGUKULUMUNVR
+      WGVTVRWGRZHVSGOZVSHGOZRZVTWKWLWMWKWLHWCGOZADPZWKHHGOZWPWKFUOMZVQWQWKVOWRV
+      OVPVQWGUEZFUPUQZVOVPVQWGURZCFGHIJUSUTWKVQWGWQWPQZXAVRWGUFZWFXBBHCWAHNZWBW
+      QWEWPWAHHGTXDWDWOADWAHWCGTUMVAVBVCVDWKVOVQVPWLWPQWSXAVOVPVQWGUHZACDEFGHIJ
+      KUISVEWKWMVSWCGOZADPZWKVSLUGZGOZLDPXGWKXILDWKXHDMZRVOVPXJXIWKVOXJWSVFWKVP
+      XJXEVFWKXJUFCDEFGXHIJKVHSUJXIXFLADXHWCVSGUKVGVIWKVSCMZWGWMXGQZWKVOVPXKWSX
+      ECDEFIKVJUTZXCWFXLBVSCWAVSNZWBWMWEXGWAVSHGTXNWDXFADWAVSWCGTUMVAVBVCVEVKWK
+      WRVQXKWNVTQWTXAXMCFGHVSIJVLSVDVMVN $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y X $.
+    $d y .<_ $.
+    $d y .0. $.
+    clat0eqb.b $e |- B = ( Base ` K ) $.
+    clat0eqb.l $e |- .<_ = ( le ` K ) $.
+    clat0eqb.z $e |- .0. = ( 0. ` K ) $.
+    $( An element of a complete lattice is less than or equal to every
+       element iff it is the least element.  Mathlib writes the left side as
+       IsBot.  This is the dual of ~ clat1eqb .  Ported from theorem
+       "isBot__iff__eq__bot" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clat0eqb $p |- ( ( K e. CLat /\ X e. B ) -> ( A. y e. B X .<_ y <-> X =
+        .0. ) ) $=
+      ( ccla wcel wa cv wbr wral wceq wi clat0cl adantr breq2 rspcv syl clatle0
+      sylibd simpll simpr clat0le syl2anc ralrimiva ralbidv syl5ibrcom impbid
+      breq1 ) CJKZEBKZLZEAMZDNZABOZEFPZUPUSEFDNZUTUPFBKZUSVAQUNVBUOBCFGIRSURVAA
+      FBUQFEDTUAUBBCDEFGHIUCUDUPUSUTFUQDNZABOUPVCABUPUQBKZLUNVDVCUNUOVDUEUPVDUF
+      BCDUQFGHIUGUHUIUTURVCABEFUQDUMUJUKUL $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y X $.
+    $d y .<_ $.
+    $d y .0. $.
+    clatmin0b.b $e |- B = ( Base ` K ) $.
+    clatmin0b.l $e |- .<_ = ( le ` K ) $.
+    clatmin0b.z $e |- .0. = ( 0. ` K ) $.
+    $( An element of a complete lattice has no element strictly below it iff
+       it is the least element.  Mathlib writes the left side as IsMin.  This
+       is the dual of ~ clatmax1b .  Ported from theorem "isMin__iff__eq__bot"
+       in Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clatmin0b $p |- ( ( K e. CLat /\ X e. B ) -> ( A. y e. B ( y .<_ X -> X
+        .<_ y ) <-> X = .0. ) ) $=
+      ( ccla wcel wa wbr wi wral wceq clat0le breq1 breq2 imbi12d clat0cl rspcv
+      adantr syl mpid clatle0 sylibd simpll simpr syl2anc a1d ralrimiva ralbidv
+      cv syl5ibrcom impbid ) CJKZEBKZLZAUNZEDMZEUTDMZNZABOZEFPZUSVDEFDMZVEUSVDF
+      EDMZVFBCDEFGHIQUSFBKZVDVGVFNZNUQVHURBCFGIUAUCVCVIAFBUTFPVAVGVBVFUTFEDRUTF
+      EDSTUBUDUEBCDEFGHIUFUGUSVDVEUTFDMZFUTDMZNZABOUSVLABUSUTBKZLZVKVJVNUQVMVKU
+      QURVMUHUSVMUIBCDUTFGHIQUJUKULVEVCVLABVEVAVJVBVKEFUTDSEFUTDRTUMUOUP $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -293448,6 +293448,257 @@ $)
   $}
 
   ${
+    dvrcomadd.b $e |- B = ( Base ` R ) $.
+    dvrcomadd.t $e |- .x. = ( .r ` R ) $.
+    dvrcomadd.p $e |- .+ = ( +g ` R ) $.
+    dvrcomadd.u $e |- U = ( Unit ` R ) $.
+    dvrcomadd.d $e |- ./ = ( /r ` R ) $.
+    dvrcomadd.r $e |- ( ph -> R e. Ring ) $.
+    dvrcomadd.a $e |- ( ph -> A e. B ) $.
+    dvrcomadd.c $e |- ( ph -> C e. B ) $.
+    dvrcomadd.xu $e |- ( ph -> X e. U ) $.
+    dvrcomadd.yu $e |- ( ph -> Y e. U ) $.
+    dvrcomadd.xc $e |- ( ph -> ( X .x. C ) = ( C .x. X ) ) $.
+    dvrcomadd.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( The sum of two quotients by units, when the first divisor commutes
+       with the second divisor and the second numerator.  Compare ~ flddvadd .
+       Ported from theorem "Commute.div__add__div" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrcomadd $p |- ( ph -> ( ( A ./ X ) .+ ( C ./ Y ) ) = ( ( ( A .x. Y )
+        .+ ( X .x. C ) ) ./ ( X .x. Y ) ) ) $=
+      ( co crg wcel wceq dvrcl syl3anc ringacl unitmulcl dvrcan3 unitcl ringcld
+      syl ringdird ringassd dvrcan1 oveq1d eqtr3d oveq2d eqtrd eqtr4d oveq12d )
+      ABJEUDZDKEUDZFUDZJKHUDZHUDZVHEUDZVGBKHUDZJDHUDZFUDZVHEUDAGUEUFZVGCUFZVHIU
+      FZVJVGUGQAVNVECUFZVFCUFZVOQAVNBCUFZJIUFZVQQRTCEGIBJLOPUHUIZAVNDCUFZKIUFZV
+      RQSUACEGIDKLOPUHUIZCFGVEVFLNUJUIAVNVTWCVPQTUAGHIJKOMUKUICEGHIVGVHLOPMULUI
+      AVIVMVHEAVIVEVHHUDZVFVHHUDZFUDVMACFGHVEVFVHLNMQWAWDACGHJKLMQAVTJCUFTCGIJL
+      OUMUOZAWCKCUFUACGIKLOUMUOZUNUPAWEVKWFVLFAVEJHUDZKHUDWEVKACGHVEJKLMQWAWGWH
+      UQAWIBKHAVNVSVTWIBUGQRTCEGHIBJLOPMURUIUSUTAWFDJHUDZVLAWFVFKJHUDZHUDZWJAVH
+      WKVFHUCVAAVFKHUDZJHUDWLWJACGHVFKJLMQWDWHWGUQAWMDJHAVNWBWCWMDUGQSUACEGHIDK
+      LOPMURUIUSUTVBUBVCVDVBUSUT $.
+  $}
+
+  ${
+    dvrcomsub.b $e |- B = ( Base ` R ) $.
+    dvrcomsub.t $e |- .x. = ( .r ` R ) $.
+    dvrcomsub.m $e |- .- = ( -g ` R ) $.
+    dvrcomsub.u $e |- U = ( Unit ` R ) $.
+    dvrcomsub.d $e |- ./ = ( /r ` R ) $.
+    dvrcomsub.r $e |- ( ph -> R e. Ring ) $.
+    dvrcomsub.a $e |- ( ph -> A e. B ) $.
+    dvrcomsub.c $e |- ( ph -> C e. B ) $.
+    dvrcomsub.xu $e |- ( ph -> X e. U ) $.
+    dvrcomsub.yu $e |- ( ph -> Y e. U ) $.
+    dvrcomsub.xc $e |- ( ph -> ( X .x. C ) = ( C .x. X ) ) $.
+    dvrcomsub.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( The difference of two quotients by units, when the first divisor
+       commutes with the second divisor and the second numerator.  Compare ~
+       dvrcomadd .  Ported from theorem "Commute.div__sub__div" in Lean's
+       Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrcomsub $p |- ( ph -> ( ( A ./ X ) .- ( C ./ Y ) ) = ( ( ( A .x. Y )
+        .- ( X .x. C ) ) ./ ( X .x. Y ) ) ) $=
+      ( crg wcel wceq cgrp ringgrp syl dvrcl syl3anc grpsubcl unitmulcl dvrcan3
+      co unitcl ringcld ringsubdir ringassd dvrcan1 oveq1d eqtr3d oveq2d eqtr4d
+      eqtrd oveq12d ) ABJEUOZDKEUOZIUOZJKGUOZGUOZVJEUOZVIBKGUOZJDGUOZIUOZVJEUOA
+      FUDUEZVICUEZVJHUEZVLVIUFQAFUGUEZVGCUEZVHCUEZVQAVPVSQFUHUIAVPBCUEZJHUEZVTQ
+      RTCEFHBJLOPUJUKZAVPDCUEZKHUEZWAQSUACEFHDKLOPUJUKZCFIVGVHLNULUKAVPWCWFVRQT
+      UAFGHJKOMUMUKCEFGHVIVJLOPMUNUKAVKVOVJEAVKVGVJGUOZVHVJGUOZIUOVOACFGIVGVHVJ
+      LMNQWDWGACFGJKLMQAWCJCUETCFHJLOUPUIZAWFKCUEUACFHKLOUPUIZUQURAWHVMWIVNIAVG
+      JGUOZKGUOWHVMACFGVGJKLMQWDWJWKUSAWLBKGAVPWBWCWLBUFQRTCEFGHBJLOPMUTUKVAVBA
+      WIDJGUOZVNAWIVHKJGUOZGUOZWMAVJWNVHGUCVCAVHKGUOZJGUOWOWMACFGVHKJLMQWGWKWJU
+      SAWPDJGAVPWEWFWPDUFQSUACEFGHDKLOPMUTUKVAVBVEUBVDVFVEVAVB $.
+  $}
+
+  ${
+    dvrcom1add.b $e |- B = ( Base ` R ) $.
+    dvrcom1add.t $e |- .x. = ( .r ` R ) $.
+    dvrcom1add.o $e |- .1. = ( 1r ` R ) $.
+    dvrcom1add.u $e |- U = ( Unit ` R ) $.
+    dvrcom1add.p $e |- .+ = ( +g ` R ) $.
+    dvrcom1add.d $e |- ./ = ( /r ` R ) $.
+    dvrcom1add.r $e |- ( ph -> R e. Ring ) $.
+    dvrcom1add.xu $e |- ( ph -> X e. U ) $.
+    dvrcom1add.yu $e |- ( ph -> Y e. U ) $.
+    dvrcom1add.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( The sum of the reciprocals of two commuting units.  Compare ~
+       fld1dvadd and ~ dvr1dvadd .  Ported from theorem
+       "Commute.one__div__add__one__div" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrcom1add $p |- ( ph -> ( ( .1. ./ X ) .+ ( .1. ./ Y ) ) = ( ( X .+ Y
+        ) ./ ( X .x. Y ) ) ) $=
+      ( co ringidcld wcel unitcl syl ringridmd ringlidmd dvrcomadd oveq12d wceq
+      eqtr4d crg ringcom syl3anc eqtrd oveq1d ) AHICUAHJCUADUAHJFUAZIHFUAZDUAZI
+      JFUAZCUAIJDUAZUTCUAAHBHCDEFGIJKLONPQABEHKMQUBZVBRSAURIHIFUAABEFHIKLMQAIGU
+      CIBUCZRBEGIKNUDUEZUFZABEFHIKLMQVDUGUKTUHAUSVAUTCAUSJIDUAZVAAUQJURIDABEFHJ
+      KLMQAJGUCJBUCZSBEGJKNUDUEZUGVEUIAEULUCVGVCVFVAUJQVHVDBDEJIKOUMUNUOUPUO $.
+  $}
+
+  ${
+    unitcominvadd.b $e |- B = ( Base ` R ) $.
+    unitcominvadd.t $e |- .x. = ( .r ` R ) $.
+    unitcominvadd.u $e |- U = ( Unit ` R ) $.
+    unitcominvadd.p $e |- .+ = ( +g ` R ) $.
+    unitcominvadd.i $e |- I = ( invr ` R ) $.
+    unitcominvadd.d $e |- ./ = ( /r ` R ) $.
+    unitcominvadd.r $e |- ( ph -> R e. Ring ) $.
+    unitcominvadd.xu $e |- ( ph -> X e. U ) $.
+    unitcominvadd.yu $e |- ( ph -> Y e. U ) $.
+    unitcominvadd.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( The sum of the inverses of two commuting units.  Compare ~ fldinvadd
+       and ~ unitinvadd .  Ported from theorem "Commute.inv__add__inv" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitcominvadd $p |- ( ph -> ( ( I ` X ) .+ ( I ` Y ) ) = ( ( X .+ Y )
+        ./ ( X .x. Y ) ) ) $=
+      ( cfv cur crg wcel wceq eqid ringinvdv syl2anc oveq12d dvrcom1add eqtrd
+      co ) AIHUAZJHUAZDULEUBUAZICULZUOJCULZDULIJDULIJFULCULAUMUPUNUQDAEUCUDZIGU
+      DUMUPUEQRBCEGUOHIKMPUOUFZOUGUHAURJGUDUNUQUEQSBCEGUOHJKMPUSOUGUHUIABCDEFGU
+      OIJKLUSMNPQRSTUJUK $.
+  $}
+
+  ${
+    unitcominvsub.b $e |- B = ( Base ` R ) $.
+    unitcominvsub.t $e |- .x. = ( .r ` R ) $.
+    unitcominvsub.u $e |- U = ( Unit ` R ) $.
+    unitcominvsub.m $e |- .- = ( -g ` R ) $.
+    unitcominvsub.i $e |- I = ( invr ` R ) $.
+    unitcominvsub.d $e |- ./ = ( /r ` R ) $.
+    unitcominvsub.r $e |- ( ph -> R e. Ring ) $.
+    unitcominvsub.xu $e |- ( ph -> X e. U ) $.
+    unitcominvsub.yu $e |- ( ph -> Y e. U ) $.
+    unitcominvsub.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( The difference of the inverses of two commuting units.  Compare ~
+       fldinvsub and ~ unitinvsub .  Ported from theorem
+       "Commute.inv__sub__inv" in Lean's Mathlib (Mathlib.Algebra.Field.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    unitcominvsub $p |- ( ph -> ( ( I ` X ) .- ( I ` Y ) ) = ( ( Y .- X )
+        ./ ( X .x. Y ) ) ) $=
+      ( cfv co cur crg wcel wceq ringinvdv syl2anc oveq12d ringidcld unitcl syl
+      eqid ringridmd ringlidmd eqtr4d dvrcomsub oveq1d 3eqtrd ) AIGUAZJGUAZHUBD
+      UCUAZICUBZVBJCUBZHUBVBJEUBZIVBEUBZHUBZIJEUBZCUBJIHUBZVHCUBAUTVCVAVDHADUDU
+      EZIFUEZUTVCUFQRBCDFVBGIKMPVBUMZOUGUHAVJJFUEZVAVDUFQSBCDFVBGJKMPVLOUGUHUIA
+      VBBVBCDEFHIJKLNMPQABDVBKVLQUJZVNRSAVFIVBIEUBABDEVBIKLVLQAVKIBUERBDFIKMUKU
+      LZUNZABDEVBIKLVLQVOUOUPTUQAVGVIVHCAVEJVFIHABDEVBJKLVLQAVMJBUESBDFJKMUKULU
+      OVPUIURUS $.
+  $}
+
+  ${
+    dvr2self.b $e |- B = ( Base ` R ) $.
+    dvr2self.o $e |- .1. = ( 1r ` R ) $.
+    dvr2self.u $e |- U = ( Unit ` R ) $.
+    dvr2self.p $e |- .+ = ( +g ` R ) $.
+    dvr2self.d $e |- ./ = ( /r ` R ) $.
+    dvr2self.r $e |- ( ph -> R e. Ring ) $.
+    dvr2self.x $e |- ( ph -> X e. B ) $.
+    dvr2self.h $e |- ( ph -> ( .1. .+ .1. ) e. U ) $.
+    $( An element added to itself and divided by two is the element, when
+       two is a unit.  Ported from theorem "add__self__div__two" in Lean's
+       Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvr2self $p |- ( ph -> ( ( X .+ X ) ./ ( .1. .+ .1. ) ) = X ) $=
+      ( co cmulr cfv wcel eqid ringidcld ringdid ringridmd oveq12d eqtrd oveq1d
+      crg wceq dvrcan3 syl3anc eqtr3d ) AHGGDQZERSZQZUMCQZHHDQZUMCQHAUOUQUMCAUO
+      HGUNQZURDQUQABDEUNHGGILUNUAZNOABEGIJNUBZUTUCAURHURHDABEUNGHIUSJNOUDZVAUEU
+      FUGAEUHTHBTUMFTUPHUINOPBCEUNFHUMIKMUSUJUKUL $.
+  $}
+
+  ${
+    dvrhalves.b $e |- B = ( Base ` R ) $.
+    dvrhalves.o $e |- .1. = ( 1r ` R ) $.
+    dvrhalves.u $e |- U = ( Unit ` R ) $.
+    dvrhalves.p $e |- .+ = ( +g ` R ) $.
+    dvrhalves.d $e |- ./ = ( /r ` R ) $.
+    dvrhalves.r $e |- ( ph -> R e. Ring ) $.
+    dvrhalves.x $e |- ( ph -> X e. B ) $.
+    dvrhalves.h $e |- ( ph -> ( .1. .+ .1. ) e. U ) $.
+    $( The two halves of an element add up to the element, when two is a
+       unit.  Ported from theorem "add__halves" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrhalves $p |- ( ph -> ( ( X ./ ( .1. .+ .1. ) ) .+ ( X ./ ( .1. .+
+        .1. ) ) ) = X ) $=
+      ( co crg wcel wceq dvrdir syl13anc dvr2self eqtr3d ) AHHDQGGDQZCQZHUECQZU
+      GDQZHAERSHBSZUIUEFSUFUHTNOOPBCDEFHHUEIKLMUAUBABCDEFGHIJKLMNOPUCUD $.
+  $}
+
+  ${
+    dvrsubhalf.b $e |- B = ( Base ` R ) $.
+    dvrsubhalf.o $e |- .1. = ( 1r ` R ) $.
+    dvrsubhalf.u $e |- U = ( Unit ` R ) $.
+    dvrsubhalf.p $e |- .+ = ( +g ` R ) $.
+    dvrsubhalf.m $e |- .- = ( -g ` R ) $.
+    dvrsubhalf.d $e |- ./ = ( /r ` R ) $.
+    dvrsubhalf.r $e |- ( ph -> R e. Ring ) $.
+    dvrsubhalf.x $e |- ( ph -> X e. B ) $.
+    dvrsubhalf.h $e |- ( ph -> ( .1. .+ .1. ) e. U ) $.
+    $( An element minus its half is its half, when two is a unit.  Ported
+       from theorem "sub__half" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrsubhalf $p |- ( ph -> ( X .- ( X ./ ( .1. .+ .1. ) ) ) = ( X ./ (
+        .1. .+ .1. ) ) ) $=
+      ( co wcel wceq dvrhalves cgrp wb crg ringgrp syl dvrcl grpsubadd syl13anc
+      syl3anc mpbird ) AIIGGDSZCSZHSUNUAZUNUNDSIUAZABCDEFGIJKLMOPQRUBAEUCTZIBTZ
+      UNBTZUSUOUPUDAEUETZUQPEUFUGQAUTURUMFTUSPQRBCEFIUMJLOUHUKZVABDEHIUNUNJMNUI
+      UJUL $.
+  $}
+
+  ${
+    dvrhalfsub.b $e |- B = ( Base ` R ) $.
+    dvrhalfsub.o $e |- .1. = ( 1r ` R ) $.
+    dvrhalfsub.u $e |- U = ( Unit ` R ) $.
+    dvrhalfsub.p $e |- .+ = ( +g ` R ) $.
+    dvrhalfsub.m $e |- .- = ( -g ` R ) $.
+    dvrhalfsub.n $e |- N = ( invg ` R ) $.
+    dvrhalfsub.d $e |- ./ = ( /r ` R ) $.
+    dvrhalfsub.r $e |- ( ph -> R e. Ring ) $.
+    dvrhalfsub.x $e |- ( ph -> X e. B ) $.
+    dvrhalfsub.h $e |- ( ph -> ( .1. .+ .1. ) e. U ) $.
+    $( Half of an element minus the element is minus its half, when two is a
+       unit.  Ported from theorem "half__sub" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrhalfsub $p |- ( ph -> ( ( X ./ ( .1. .+ .1. ) ) .- X ) = ( N ` ( X
+        ./ ( .1. .+ .1. ) ) ) ) $=
+      ( co cfv cgrp wcel wceq crg ringgrp syl dvrcl grpinvsub dvrsubhalf fveq2d
+      syl3anc eqtr3d ) AJJGGDUAZCUAZHUAZIUBZUPJHUAZUPIUBAEUCUDZJBUDZUPBUDZURUSU
+      EAEUFUDZUTREUGUHSAVCVAUOFUDVBRSTBCEFJUOKMQUIUMBEHIJUPKOPUJUMAUQUPIABCDEFG
+      HJKLMNOQRSTUKULUN $.
+  $}
+
+  ${
     opprdrng.1 $e |- O = ( oppR ` R ) $.
     $( The opposite of a division ring is also a division ring.  (Contributed
        by NM, 18-Oct-2014.) $)

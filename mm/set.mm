@@ -250598,6 +250598,101 @@ $)
   $}
 
   ${
+    conjinv.x $e |- X = ( Base ` G ) $.
+    conjinv.p $e |- .+ = ( +g ` G ) $.
+    conjinv.m $e |- .- = ( -g ` G ) $.
+    conjinv.i $e |- I = ( invg ` G ) $.
+    $( The inverse of a conjugate is the conjugate of the inverse.  Ported
+       from theorem "conj__inv" in Lean's Mathlib (Mathlib.Algebra.Group.Conj).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    conjinv $p |- ( ( G e. Grp /\ A e. X /\ B e. X ) -> ( I ` ( ( A .+ B )
+        .- A ) ) = ( ( A .+ ( I ` B ) ) .- A ) ) $=
+      ( cgrp wcel w3a co cfv wceq simp1 simp2 syl3anc simp3 grpsubsub4 syl13anc
+      grpcl grpinvsub eqtr4d grpsubval syl2anc oveq1d eqtrd ) DLMZAGMZBGMZNZABC
+      OZAFOEPZABFOZAFOZABEPCOZAFOUNUPAUOFOZURUNUKUOGMZULUPUTQUKULUMRZUNUKULUMVA
+      VBUKULUMSZUKULUMUAZGCDABHIUDTVCGDFEUOAHJKUETUNUKULUMULURUTQVBVCVDVCGCDFAB
+      AHIJUBUCUFUNUQUSAFUNULUMUQUSQVCVDGCDEFABHIKJUGUHUIUJ $.
+  $}
+
+  ${
+    conjadd.x $e |- X = ( Base ` G ) $.
+    conjadd.p $e |- .+ = ( +g ` G ) $.
+    conjadd.m $e |- .- = ( -g ` G ) $.
+    $( The sum of two conjugates by the same element is the conjugate of the
+       sum.  Ported from theorem "conj__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Conj).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conjadd $p |- ( ( G e. Grp /\ A e. X /\ ( B e. X /\ C e. X ) ) -> ( ( (
+        A .+ B ) .- A ) .+ ( ( A .+ C ) .- A ) ) = ( ( A .+ ( B .+ C ) ) .- A )
+        ) $=
+      ( wcel wceq grpaddsubass syl13anc syl3anc grpsubcl grpass eqtr4d oveq1d
+      co cgrp wa w3a simp1 simp2 simp3r oveq2d simp3l grpcl grpnpcan eqtrd ) EU
+      AKZAGKZBGKZCGKZUBZUCZABDTZAFTZACDTAFTZDTZURCDTZAFTZABCDTDTZAFTUQVAURCAFTZ
+      DTZVCUQVAUSADTZVEDTZVFUQVAUSAVEDTZDTZVHUQUTVIUSDUQULUMUOUMUTVILULUMUPUDZU
+      LUMUPUEZULUMUNUOUFZVLGDEFACAHIJMNUGUQULUSGKZUMVEGKZVHVJLVKUQULURGKZUMVNVK
+      UQULUMUNVPVKVLULUMUNUOUHZGDEABHIUIOZVLGEFURAHJPOVLUQULUOUMVOVKVMVLGEFCAHJ
+      POGDEUSAVEHIQNRUQVGURVEDUQULVPUMVGURLVKVRVLGDEFURAHIJUJOSUKUQULVPUOUMVCVF
+      LVKVRVMVLGDEFURCAHIJMNRUQVBVDAFUQULUMUNUOVBVDLVKVLVQVMGDEABCHIQNSUK $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x G $.
+    $d x N $.
+    $d x X $.
+    $d x .+ $.
+    $d x .- $.
+    $d x .x. $.
+    conjmulg.x $e |- X = ( Base ` G ) $.
+    conjmulg.p $e |- .+ = ( +g ` G ) $.
+    conjmulg.m $e |- .- = ( -g ` G ) $.
+    conjmulg.t $e |- .x. = ( .g ` G ) $.
+    $( A multiple of a conjugate is the conjugate of the multiple.  Ported
+       from theorem "conj__zpow" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Conj).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conjmulg $p |- ( ( G e. Grp /\ N e. ZZ /\ ( A e. X /\ B e. X ) ) -> ( N
+        .x. ( ( A .+ B ) .- A ) ) = ( ( A .+ ( N .x. B ) ) .- A ) ) $=
+      ( vx wcel wa co cfv wceq syl3anc oveq2 cgrp cz w3a cmpt cghm simp1 simp3l
+      wf1o eqid conjghm simpld syl2anc simp2 simp3r ghmmulg mulgcl oveq1d fvmpt
+      cv ovex syl oveq2d 3eqtr3rd ) EUANZGUBNZAHNZBHNZOZUCZGBDPZMHAMUSZCPZAFPZU
+      DZQZGBVNQZDPZAVJCPZAFPZGABCPZAFPZDPVIVNEEUEPNZVEVGVOVQRVIVDVFWBVDVEVHUFZV
+      DVEVFVGUGVDVFOWBHHVNUHMACVNEFHIJKVNUIZUJUKULVDVEVHUMZVDVEVFVGUNZHDDVNEEGB
+      ILLUOSVIVJHNZVOVSRVIVDVEVGWGWCWEWFHDEGBILUPSMVJVMVSHVNVKVJRVLVRAFVKVJACTU
+      QWDVRAFUTURVAVIVPWAGDVIVGVPWARWFMBVMWAHVNVKBRVLVTAFVKBACTUQWDVTAFUTURVAVB
+      VC $.
+  $}
+
+  ${
+    conjmulgnn0.x $e |- X = ( Base ` G ) $.
+    conjmulgnn0.p $e |- .+ = ( +g ` G ) $.
+    conjmulgnn0.m $e |- .- = ( -g ` G ) $.
+    conjmulgnn0.t $e |- .x. = ( .g ` G ) $.
+    $( A nonnegative multiple of a conjugate is the conjugate of the
+       multiple.  Ported from theorem "conj__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Conj).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conjmulgnn0 $p |- ( ( G e. Grp /\ N e. NN0 /\ ( A e. X /\ B e. X ) ) ->
+        ( N .x. ( ( A .+ B ) .- A ) ) = ( ( A .+ ( N .x. B ) ) .- A ) ) $=
+      ( cn0 wcel cgrp cz wa co wceq nn0z conjmulg syl3an2 ) GMNEONGPNAHNBHNQGAB
+      CRAFRDRAGBDRCRAFRSGTABCDEFGHIJKLUAUB $.
+  $}
+
+  ${
     $d y z F $.  $d x y z G $.  $d x y z H $.  $d x y z X $.  $d x y z Y $.
     qusghm.x $e |- X = ( Base ` G ) $.
     qusghm.h $e |- H = ( G /s ( G ~QG Y ) ) $.

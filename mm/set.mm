@@ -275496,6 +275496,154 @@ $)
       VCVDXFXGVSXFXEVEVFVGWBWCWBWEVHVIWKWGVJVKVLWGCWHVMCWHVNVOVP $.
   $}
 
+  ${
+    rhmneg.x $e |- X = ( Base ` R ) $.
+    rhmneg.m $e |- M = ( invg ` R ) $.
+    rhmneg.n $e |- N = ( invg ` S ) $.
+    $( A ring homomorphism maps the negative of an element to the negative
+       of its image.  Compare ~ ghminv .  Ported from theorem
+       "RingHom.map__neg" in Lean's Mathlib (Mathlib.Algebra.Ring.Hom.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rhmneg $p |- ( ( F e. ( R RingHom S ) /\ A e. X ) -> ( F ` ( M ` A ) )
+        = ( N ` ( F ` A ) ) ) $=
+      ( crh co wcel cghm cfv wceq rhmghm ghminv sylan ) DBCKLMDBCNLMAGMAEODOADO
+      FOPBCDQGBCDEFAHIJRS $.
+  $}
+
+  ${
+    rhmexp.x $e |- X = ( Base ` R ) $.
+    rhmexp.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    rhmexp.f $e |- E = ( .g ` ( mulGrp ` S ) ) $.
+    $( A ring homomorphism maps a power of an element to the same power of
+       its image.  Compare ~ mhmmulg .  Ported from theorem "RingHom.map__pow"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Hom.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rhmexp $p |- ( ( F e. ( R RingHom S ) /\ N e. NN0 /\ A e. X ) -> ( F `
+        ( N .^ A ) ) = ( N E ( F ` A ) ) ) $=
+      ( crh co wcel cmgp cfv cmhm cn0 wceq eqid rhmmhm mgpbas mhmmulg syl3an1 )
+      FBCLMNFBOPZCOPZQMNGRNAHNGAEMFPGAFPDMSBCFUEUFUETZUFTUAHEDFUEUFGAHBUEUGIUBJ
+      KUCUD $.
+  $}
+
+  ${
+    rhm1ne0.o $e |- .1. = ( 1r ` R ) $.
+    rhm1ne0.z $e |- Z = ( 0g ` S ) $.
+    $( A ring homomorphism into a nonzero ring does not map one to zero.
+       Ported from theorem "RingHom.map__one__ne__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Hom.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rhm1ne0 $p |- ( ( F e. ( R RingHom S ) /\ S e. NzRing ) -> ( F ` .1. )
+        =/= Z ) $=
+      ( crh co wcel cnzr wa cfv cur wceq eqid rhm1 adantr wne nzrnz eqnetrd
+      adantl ) DABHIJZBKJZLCDMZBNMZEUCUEUFOUDABCDUFFUFPZQRUDUFESUCBUFEUGGTUBUA
+      $.
+  $}
+
+  ${
+    rhm01eqbi.o $e |- .1. = ( 1r ` R ) $.
+    rhm01eqbi.n $e |- N = ( 1r ` S ) $.
+    rhm01eqbi.z $e |- Z = ( 0g ` S ) $.
+    $( The codomain of a ring homomorphism is the zero ring, that is its
+       zero equals its one, iff the homomorphism maps one to zero.  Ported from
+       theorem "RingHom.codomain__trivial__iff__map__one__eq__zero" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Hom.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rhm01eqbi $p |- ( F e. ( R RingHom S ) -> ( Z = N <-> ( F ` .1. ) = Z )
+        ) $=
+      ( crh co wcel wceq cfv eqcom rhm1 eqeq1d bitr4id ) DABJKLZFEMEFMCDNZFMFEO
+      STEFABCDEGHPQR $.
+  $}
+
+  ${
+    $d x B $.
+    $d x F $.
+    $d x N $.
+    $d x R $.
+    $d x S $.
+    $d x Z $.
+    $d x .1. $.
+    rhm01eqall.b $e |- B = ( Base ` R ) $.
+    rhm01eqall.o $e |- .1. = ( 1r ` R ) $.
+    rhm01eqall.n $e |- N = ( 1r ` S ) $.
+    rhm01eqall.z $e |- Z = ( 0g ` S ) $.
+    $( The codomain of a ring homomorphism is the zero ring iff the
+       homomorphism maps every element to zero.  Ported from theorem
+       "RingHom.codomain__trivial__iff__range__trivial" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Hom.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rhm01eqall $p |- ( F e. ( R RingHom S ) -> ( Z = N <-> A. x e. B ( F `
+        x ) = Z ) ) $=
+      ( crh wcel wceq cfv wa adantr crg syl co cv wral csn eqid rhmf ffvelcdmda
+      wf simpr eqcomd wb rhmrcl2 0ring01eqbi2 mpbird eleqtrd elsni ralrimiva ex
+      cbs wi rhmrcl1 ringidcl fveqeq2 rspcv rhm01eqbi biimprd syld impbid ) FCD
+      MUANZHGOZAUBZFPZHOZABUCZVIVJVNVIVJQZVMABVOVKBNZQZVLHUDZNVMVQVLDUSPZVRVOBV
+      SVKFVIBVSFUHVJBVSCDFIVSUEZUFRUGVOVSVROZVPVOWAGHOZVOHGVIVJUIUJVODSNZWAWBUK
+      VIWCVJCDFULRVSDGHVTLKUMTUNRUOVLHUPTUQURVIVNEFPHOZVJVIEBNZVNWDUTVICSNWECDF
+      VABCEIJVBTVMWDAEBVKEHFVCVDTVIVJWDCDEFGHJKLVEVFVGVH $.
+  $}
+
+  ${
+    $( The domain of a ring homomorphism into a nonzero ring is a nonzero
+       ring.  Compare ~ nrhmzr .  Ported from theorem
+       "RingHom.domain__nontrivial" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Hom.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rhmnzr $p |- ( ( F e. ( R RingHom S ) /\ S e. NzRing ) -> R e. NzRing )
+        $=
+      ( crh wcel cnzr crg cur cfv c0g wne rhmrcl1 adantr eqid rhm1ne0 wceq rhm0
+      co wa neeqtrrd fveq2 necon3i syl isnzr sylanbrc ) CABDREZBFEZSZAGEZAHIZAJ
+      IZKZAFEUFUIUGABCLMUHUJCIZUKCIZKULUHUMBJIZUNABUJCUOUJNZUONZOUFUNUOPUGABCUK
+      UOUKNZUQQMTUJUKUMUNUJUKCUAUBUCAUJUKUPURUDUE $.
+  $}
+
+  ${
+    rhmdvr.x $e |- X = ( Base ` R ) $.
+    rhmdvr.u $e |- U = ( Unit ` R ) $.
+    rhmdvr.d $e |- ./ = ( /r ` R ) $.
+    rhmdvr.e $e |- E = ( /r ` S ) $.
+    $( A ring homomorphism maps a quotient by a unit to the quotient of the
+       images.  Mathlib states it for groups with zero; here the divisor is any
+       unit of a ring.  Compare ~ rhmunitinv .  Ported from theorem
+       "map__div<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Units.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rhmdvr $p |- ( ( F e. ( R RingHom S ) /\ A e. X /\ B e. U ) -> ( F ` (
+        A ./ B ) ) = ( ( F ` A ) E ( F ` B ) ) ) $=
+      ( co wcel cfv cinvr wceq eqid syl2anc crh cmulr simp2 simp3 dvrval fveq2d
+      w3a simp1 crg rhmrcl1 ringinvcl rhmmul syl3anc eleqtrdi rhmunitinv oveq2d
+      syl cui 3eqtrd cbs wf rhmf ffvelcdmd elrhmunit eqtr4d ) HDEUANOZAIOZBFOZU
+      GZABCNZHPZAHPZBHPZEQPZPZEUBPZNZVLVMGNZVIVKABDQPZPZDUBPZNZHPZVLVTHPZVPNZVQ
+      VIVJWBHVIVGVHVJWBRVFVGVHUCZVFVGVHUDZICDWAFVSABJWASZKVSSZLUETUFVIVFVGVTIOZ
+      WCWERVFVGVHUHZWFVIDUIOZVHWJVIVFWLWKDEHUJUQWGIDFVSBKWIJUKTAVTDEWAVPHIJWHVP
+      SZULUMVIWDVOVLVPVIVFBDURPZOZWDVORWKVIBFWNWGKUNZBDEHUOTUPUSVIVLEUTPZOVMEUR
+      PZOZVRVQRVIIWQAHVIVFIWQHVAWKIWQDEHJWQSZVBUQWFVCVIVFWOWSWKWPBDEHVDTWQGEVPW
+      RVNVLVMWTWMWRSVNSMUETVE $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

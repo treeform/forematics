@@ -8,6 +8,10 @@ cd "${WORK:-$MMCHECK/work}"
 rm -f set.mm~*
 first=$1
 wanted=$#
+if [ "$wanted" -eq 0 ]; then
+  echo "no labels given"
+  exit 1
+fi
 cmds=""
 for l in "$@"; do cmds="$cmds|save proof $l /compressed"; done
 IFS='|'

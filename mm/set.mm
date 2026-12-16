@@ -265206,6 +265206,188 @@ $)
   $}
 
   ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k V $.
+    $d k Y $.
+    $d k ph $.
+    $d k .0. $.
+    gsummptif.b $e |- B = ( Base ` G ) $.
+    gsummptif.z $e |- .0. = ( 0g ` G ) $.
+    gsummptif.g $e |- ( ph -> G e. Mnd ) $.
+    gsummptif.a $e |- ( ph -> A e. V ) $.
+    gsummptif.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptif.y $e |- ( ph -> Y e. B ) $.
+    gsummptif.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    gsummptif.n $e |- ( ( ph /\ k e. ( A \ { M } ) ) -> X = .0. ) $.
+    $( A finite sum in a monoid whose terms vanish except possibly at an
+       index ` M ` is the term at ` M ` if ` M ` is an index, and zero
+       otherwise.  Compare ~ gsummptpt .  Ported from theorem
+       "Finset.sum__eq__ite" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptif $p |- ( ph -> ( G gsum ( k e. A |-> X ) ) = if ( M e. A , Y ,
+        .0. ) ) $=
+      ( wcel wceq cmpt cgsu co cif wa cmnd adantr cv adantlr csn cdif gsummptpt
+      iftrue adantl eqtr4d wn simpll wne simplr nelne2 syl2anc eldifsn sylanbrc
+      simpr gsummptz iffalse pm2.61dan ) AFBSZEDBHUAUBUCZVHIJUDZTAVHUEZVIIVJVKB
+      CDEFGHIJKLAEUFSZVHMUGABGSZVHNUGADUHZBSZHCSVHOUIAVHVDAICSVHPUGAVNFTHITVHQU
+      IAVNBFUJUKSZHJTZVHRUIULVHVJITAVHIJUMUNUOAVHUPZUEZVIJVJVSBDEGHJLAVLVRMUGAV
+      MVRNUGVSVOUEZAVPVQAVRVOUQVTVOVNFURZVPVSVOVDZVTVOVRWAWBAVRVOUSVNFBUTVAVNBF
+      VBVCRVAVEVRVJJTAVHIJVFUNUOVG $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k V $.
+    $d k Y $.
+    $d k ph $.
+    $d k .0. $.
+    gsummptpt2.b $e |- B = ( Base ` G ) $.
+    gsummptpt2.z $e |- .0. = ( 0g ` G ) $.
+    gsummptpt2.g $e |- ( ph -> G e. Mnd ) $.
+    gsummptpt2.a $e |- ( ph -> A e. V ) $.
+    gsummptpt2.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptpt2.y $e |- ( ph -> Y e. B ) $.
+    gsummptpt2.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    gsummptpt2.n $e |- ( ( ph /\ k e. ( A \ { M } ) ) -> X = .0. ) $.
+    gsummptpt2.o $e |- ( ( ph /\ -. M e. A ) -> Y = .0. ) $.
+    $( A finite sum in a monoid whose terms vanish except possibly at an
+       index ` M ` equals the term at ` M ` , provided that term vanishes when
+       ` M ` is not an index.  Compare ~ gsummptpt .  Ported from theorem
+       "Finset.sum__eq__single" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptpt2 $p |- ( ph -> ( G gsum ( k e. A |-> X ) ) = Y ) $=
+      ( wceq cmpt cgsu co wcel cif gsummptif iftrue adantl wn wa iffalse eqtr4d
+      pm2.61dan eqtrd ) AEDBHUAUBUCFBUDZIJUEZIABCDEFGHIJKLMNOPQRUFAUOUPITZUOUQA
+      UOIJUGUHAUOUIZUJUPJIURUPJTAUOIJUKUHSULUMUN $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k V $.
+    $d k Y $.
+    $d k ph $.
+    $d k .0. $.
+    gsummpteq0.b $e |- B = ( Base ` G ) $.
+    gsummpteq0.z $e |- .0. = ( 0g ` G ) $.
+    gsummpteq0.g $e |- ( ph -> G e. Mnd ) $.
+    gsummpteq0.a $e |- ( ph -> A e. V ) $.
+    gsummpteq0.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummpteq0.y $e |- ( ph -> Y e. B ) $.
+    gsummpteq0.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    gsummpteq0.n $e |- ( ( ph /\ k e. ( A \ { M } ) ) -> X = .0. ) $.
+    gsummpteq0.h $e |- ( ph -> ( G gsum ( k e. A |-> X ) ) = .0. ) $.
+    $( If a finite sum in a monoid vanishes and its terms vanish except
+       possibly at one index, then every term vanishes.  Ported from theorem
+       "Finset.eq__zero__of__sum__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummpteq0 $p |- ( ( ph /\ k e. A ) -> X = .0. ) $=
+      ( wcel cv wceq simpll simpr syl2anc simplr eqeltrrd cmpt cgsu cmnd adantr
+      wa wi co adantlr csn cdif gsummptpt eqtr3d ex syl mpd eqtrd wn wne neqned
+      eldifsn sylanbrc pm2.61dan ) ADUAZBTZULZVJFUBZHJUBZVLVMULZHIJVOAVMHIUBZAV
+      KVMUCZVLVMUDZQUEVOFBTZIJUBZVOVJFBVRAVKVMUFUGVOAVSVTUMVQAVSVTAVSULZEDBHUHU
+      IUNZIJWABCDEFGHIJKLAEUJTVSMUKABGTVSNUKAVKHCTVSOUOAVSUDAICTVSPUKAVMVPVSQUO
+      AVJBFUPUQTZVNVSRUOURAWBJUBVSSUKUSUTVAVBVCVLVMVDZULZAWCVNAVKWDUCWEVKVJFVEW
+      CAVKWDUFWEVJFVLWDUDVFVJBFVGVHRUEVI $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k V $.
+    $d k Y $.
+    $d k ph $.
+    $d k .0. $.
+    gsummptdifz.b $e |- B = ( Base ` G ) $.
+    gsummptdifz.z $e |- .0. = ( 0g ` G ) $.
+    gsummptdifz.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptdifz.a $e |- ( ph -> A e. V ) $.
+    gsummptdifz.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptdifz.f $e |- ( ph -> ( k e. A |-> X ) finSupp .0. ) $.
+    gsummptdifz.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    gsummptdifz.h $e |- ( ph -> Y = .0. ) $.
+    $( Removing an index whose term vanishes does not change a finite sum in
+       a commutative monoid.  Compare ~ gsumdifsnd .  Ported from theorem
+       "Finset.sum__erase" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptdifz $p |- ( ph -> ( G gsum ( k e. ( A \ { M } ) |-> X ) ) = ( G
+        gsum ( k e. A |-> X ) ) ) $=
+      ( cgsu wceq csn cdif cmpt co cres difss resmpt ax-mp oveq2i eqid fmptd cv
+      wss wcel wa simpl cin simpr dfin4 eleqtrrdi inss2 sseli syl elsni syl2anc
+      adantr eqtrd suppss2 gsumres eqtr3id ) AEDBFUAZUBZHUCZSUDEDBHUCZVLUEZSUDE
+      VNSUDVOVMESVLBUMVOVMTBVKUFDBVLHUGUHUIABCVNEGVLJKLMNADBHCVNOVNUJUKABHDGVLJ
+      ADULZBVLUBZUNZUOZHIJVSAVPFTZHITAVRUPVSVPVKUNZVTVSVPBVKUQZUNWAVSVPVQWBAVRU
+      RBVKUSUTWBVKVPBVKVAVBVCVPFVDVCQVEAIJTVRRVFVGNVHPVIVJ $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k V $.
+    $d k Y $.
+    $d k ph $.
+    $d k .0. $.
+    gsummptunz.b $e |- B = ( Base ` G ) $.
+    gsummptunz.z $e |- .0. = ( 0g ` G ) $.
+    gsummptunz.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptunz.a $e |- ( ph -> A e. Fin ) $.
+    gsummptunz.e $e |- ( ( ph /\ k e. ( A u. { M } ) ) -> X e. B ) $.
+    gsummptunz.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    gsummptunz.h $e |- ( ph -> Y = .0. ) $.
+    $( Adding an index whose term vanishes does not change a finite sum in a
+       commutative monoid.  Compare ~ gsumunsnd .  Ported from theorem
+       "Finset.sum__insert__zero" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptunz $p |- ( ph -> ( G gsum ( k e. ( A u. { M } ) |-> X ) ) = ( G
+        gsum ( k e. A |-> X ) ) ) $=
+      ( cgsu co wcel wceq csn cun cmpt cres cfn snfi a1i unfid eqid fmptd cv wa
+      cdif simpl simpr wss ssid ssundif mpbi sseli elsni syl2anc adantr suppss2
+      syl eqtrd cvv c0g cfv fvex eqeltri fsuppmptdm gsumres ssun1 resmpt oveq2i
+      ax-mp eqtr3di ) AEDBFUAZUBZGUCZBUDZQREWAQREDBGUCZQRAVTCWAEUEBIJKLABVSMVSU
+      ESAFUFUGUHZADVTGCWANWAUIZUJAVTGDUEBIADUKZVTBUMZSZULZGHIWIAWFFTZGHTAWHUNWI
+      WFVSSZWJWIWHWKAWHUOWGVSWFVTVTUPWGVSUPVTUQVTBVSURUSUTVEWFFVAVEOVBAHITWHPVC
+      VFWDVDADVTWACVGGIWEWDNIVGSAIEVHVIVGKEVHVJVKUGVLVMWBWCEQBVTUPWBWCTBVSVNDVT
+      BGVOVQVPVR $.
+  $}
+
+  ${
     $d x y A $.  $d x B $.  $d y C $.  $d x y D $.  $d x E $.  $d x y ph $.
     gsummptf1o.x $e |- F/_ x H $.
     gsummptf1o.b $e |- B = ( Base ` G ) $.

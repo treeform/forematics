@@ -1364,6 +1364,23 @@ division form or only for `K e. ( 0 ... N )`.
 | `choose_le_pow`, `choose_lt_pow`, `pow_le_choose` | open | Need the falling factorial bounds. |
 | `multichoose_*` | blocked | No multichoose in set.mm. |
 
+## Finite, countable and infinite sets (`Mathlib.Data.Set.Finite.*`, `Basic.Finite.Prod`, `Data.Set.Countable`, `Data.Fintype.Pigeonhole`)
+
+Ported in `agent_finct.py` (anchor `unifi3`) and `agent_finct2.py` (anchor
+`unictb`). Countable is `A ~<_ _om` and infinite is `-. A e. Fin`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Finite.subset`, `Finite.union`, `finite_union`, `Finite.inter_of_left`, `Finite.diff`, `Finite.image`, `Finite.prod`, `Finite.sUnion`, `Finite.biUnion`, `Finite.powerset` | exists | `ssfi`, `unfi`, `unfib`, `infi`, `diffi`, `imafi`, `xpfi`, `unifi`, `iunfi`, `pwfi` |
+| `Finite.of_diff` | exists in a mathbox | `diffib` |
+| `Finite.insert`, `Finite.of_finite_image`, `Infinite.image`, `Countable.insert` | covered | Directions of the ported `unsnfib`, `f1imafib`, `unsnctb`. |
+| `Infinite.mono`, `infinite_union`, `Infinite.of_injective`, `not_injective_infinite_finite` | reverse | Negated forms of `ssfi`, `unfib`, `f1fi`, `domfi`. |
+| `Infinite.diff`, `Infinite.nonempty`, `Infinite.exists_subset_card_eq` | exists | `difinf`, `infn0`, `ishashinf` |
+| `Countable.mono`, `Countable.union`, `Countable.prod`, `Countable.biUnion`, `Countable.sUnion`, `Finite.countable`, `Countable.image` | exists | `ssct`, `unctb`, `xpct`, `iunctb`, `unictb`, `fict`, `fimact` |
+| `countable_iff_exists_injective`, `countable_iff_exists_surjective` | exists | `brdomg`, `fodomb` |
+| `Function.Embedding.antisymm`, `cantor_surjective`, `Finite.injective_iff_surjective`, `Finite.of_injective`, `Finite.of_surjective` | exists | `sbth`, `canth`, `f1finf1o`, `f1fi`, `fofi` |
+| `Countable.of_preimage_singleton` | open | Countable analogue of the ported `cnvimafi`. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

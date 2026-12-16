@@ -1143,6 +1143,27 @@ constructions.
 | `Commute.prod` | reverse | One direction of `xpscomm`. |
 | `MonoidHom.prodMap`, `coprod`, `prod_unique`, `fst_comp_inl` | open | Not attempted. |
 
+## Powers and square roots of reals (`Mathlib.Algebra.Order.GroupWithZero.Basic`, `Order.Ring.Basic`, `Order.Ring.Abs`, `Ring.Parity`, `Analysis.Real.Sqrt`)
+
+Ported in `agent_powle.py` (anchor `exp11nnd`), `agent_powpar.py` (anchor
+`oexpreposd`) and `agent_sqrtle.py` (anchor `absdifled`). The gaps were
+comparisons of a power with 1 or with its base, parity facts and square root
+inequalities. In set.mm the square root of a negative real is imaginary, so
+some ports carry an extra `0 <_` hypothesis.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `pow_le_pow_left₀`, `pow_lt_pow_left₀`, `pow_le_pow_right₀`, `pow_le_one₀`, `one_le_pow₀`, `one_lt_pow₀`, `pow_nonneg`, `pow_pos`, `pow_eq_zero_iff` | exists | `leexp1a`, `expmordi`, `leexp2a`, `exple1`, `expge1`, `expgt1`, `expge0`, `expgt0`, `expeq0` |
+| `pow_le_pow_iff_right₀`, `pow_lt_pow_iff_right₀`, `pow_right_injective₀`, `pow_lt_pow_iff_left₀`, `pow_left_inj₀` | exists | `leexp2`, `ltexp2`, `expcan`, `ltexp1d`, `exp11nnd` |
+| `one_add_mul_le_pow`, `abs_pow`, `sq_eq_sq₀`, `neg_sq`, `inv_pow`, `div_pow`, `zpow_add₀`, `zpow_sub₀`, `zpow_mul`, `zpow_neg` | exists | `bernneq`, `absexp`, `sq11`, `sqneg`, `exprec`, `expdiv`, `expaddz`, `expsub`, `expmulz`, `expnegz` |
+| `Odd.pow_nonneg_iff`, `Odd.pow_nonpos_iff`, `Even.pow_pos_iff`, `Even.pow_lt_pow_of_nonpos`, `le_of_pow_le_pow_left₀`, `sq_le_one_iff₀` | open | Short from the ported ones. |
+| `Odd.strictMono_pow`, `Odd.pow_lt_pow`, `Odd.pow_inj` | hard | Case split on signs. |
+| `one_lt_zpow_iff_right₀`, `zpow_lt_one_iff_right₀`, `one_le_zpow_iff_right₀`, `zpow_le_one_iff_right₀`, `one_lt_zpow₀` | open | Absent; each is `ltexp2d` or `ltexp2rd` with exponent 0. |
+| `Real.sqrt_le_sqrt`, `sqrt_lt_sqrt`, `sqrt_inj`, `sqrt_eq_zero`, `sq_sqrt`, `sqrt_sq`, `sqrt_mul`, `sqrt_div`, `sqrt_sq_eq_abs` | exists | `sqrtle`, `sqrtlt`, `sqrt11`, `sqrt00`, `resqrtth`, `sqrtsq`, `sqrtmul`, `sqrtdiv`, `absre` |
+| `Real.lt_sq_of_sqrt_lt`, `le_sqrt_of_sq_le`, `sqrt_ne_zero` | reverse | Directions of the ported equivalences or of `sqrt00`. |
+| `Real.one_le_sqrt`, `sqrt_eq_one`, `sqrt_pos`, `sqrt_inv`, `sqrt_le_self_iff`, `le_sqrt_self_iff`, `sqrt_lt_self_iff`, `sqrt_one_add_le` | open | Absent; not done. |
+| `Real.sqrt_eq_cases`, `sqrt_eq_zero'`, `sq_sqrt'` | blocked | Rely on the square root of a negative real being zero. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

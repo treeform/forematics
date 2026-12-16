@@ -1157,12 +1157,13 @@ some ports carry an extra `0 <_` hypothesis.
 | `pow_le_pow_left₀`, `pow_lt_pow_left₀`, `pow_le_pow_right₀`, `pow_le_one₀`, `one_le_pow₀`, `one_lt_pow₀`, `pow_nonneg`, `pow_pos`, `pow_eq_zero_iff` | exists | `leexp1a`, `expmordi`, `leexp2a`, `exple1`, `expge1`, `expgt1`, `expge0`, `expgt0`, `expeq0` |
 | `pow_le_pow_iff_right₀`, `pow_lt_pow_iff_right₀`, `pow_right_injective₀`, `pow_lt_pow_iff_left₀`, `pow_left_inj₀` | exists | `leexp2`, `ltexp2`, `expcan`, `ltexp1d`, `exp11nnd` |
 | `one_add_mul_le_pow`, `abs_pow`, `sq_eq_sq₀`, `neg_sq`, `inv_pow`, `div_pow`, `zpow_add₀`, `zpow_sub₀`, `zpow_mul`, `zpow_neg` | exists | `bernneq`, `absexp`, `sq11`, `sqneg`, `exprec`, `expdiv`, `expaddz`, `expsub`, `expmulz`, `expnegz` |
-| `Odd.pow_nonneg_iff`, `Odd.pow_nonpos_iff`, `Even.pow_pos_iff`, `Even.pow_lt_pow_of_nonpos`, `le_of_pow_le_pow_left₀`, `sq_le_one_iff₀` | open | Short from the ported ones. |
+| `Odd.pow_nonneg_iff`, `Odd.pow_nonpos_iff`, `Even.pow_pos_iff`, `Even.pow_lt_pow_of_nonpos`, `le_of_pow_le_pow_left₀`, `sq_le_one_iff₀` | ported | `agent_powpar2.py`, `agent_powle2.py`. |
 | `Odd.strictMono_pow`, `Odd.pow_lt_pow`, `Odd.pow_inj` | hard | Case split on signs. |
-| `one_lt_zpow_iff_right₀`, `zpow_lt_one_iff_right₀`, `one_le_zpow_iff_right₀`, `zpow_le_one_iff_right₀`, `one_lt_zpow₀` | open | Absent; each is `ltexp2d` or `ltexp2rd` with exponent 0. |
+| `one_lt_zpow_iff_right₀`, `zpow_lt_one_iff_right₀`, `one_le_zpow_iff_right₀`, `zpow_le_one_iff_right₀` | ported | `expgt1zbd`, `explt1zbd`, `expge1zbd`, `exple1zbd` (`agent_powle2.py`). `one_lt_zpow₀` is covered by `expgt1`. |
 | `Real.sqrt_le_sqrt`, `sqrt_lt_sqrt`, `sqrt_inj`, `sqrt_eq_zero`, `sq_sqrt`, `sqrt_sq`, `sqrt_mul`, `sqrt_div`, `sqrt_sq_eq_abs` | exists | `sqrtle`, `sqrtlt`, `sqrt11`, `sqrt00`, `resqrtth`, `sqrtsq`, `sqrtmul`, `sqrtdiv`, `absre` |
 | `Real.lt_sq_of_sqrt_lt`, `le_sqrt_of_sq_le`, `sqrt_ne_zero` | reverse | Directions of the ported equivalences or of `sqrt00`. |
-| `Real.one_le_sqrt`, `sqrt_eq_one`, `sqrt_pos`, `sqrt_inv`, `sqrt_le_self_iff`, `le_sqrt_self_iff`, `sqrt_lt_self_iff`, `sqrt_one_add_le` | open | Absent; not done. |
+| `Real.one_le_sqrt`, `sqrt_eq_one`, `sqrt_pos`, `sqrt_inv`, `sqrt_le_self_iff`, `le_sqrt_self_iff`, `sqrt_lt_self_iff`, `sqrt_one_add_le` | ported | `agent_sqrtle2.py` (anchor `sqrtle1d`). |
+| `Real.lt_sqrt_self_iff` | open | Short from `lesqrtidd`. |
 | `Real.sqrt_eq_cases`, `sqrt_eq_zero'`, `sq_sqrt'` | blocked | Rely on the square root of a negative real being zero. |
 
 ## Floor, ceiling, fractional part, modulo (`Mathlib.Algebra.Order.Floor.Defs`, `Floor.Ring`, `Data.Int.ModEq`)
@@ -1180,10 +1181,10 @@ Many floor facts exist only in the `-u ( |_ ` -u A )` form or in mathboxes
 | `Int.fract_nonneg`, `fract_lt_one`, `self_sub_floor`, `floor_add_fract`, `fract_fract` | exists | `fracge0`, `fraclt1`, `modfrac`, `intfrac`, `modabs2` |
 | `Int.fract_add_intCast`, `fract_fract_add`, `fract_add_fract` | covered | `modcyc`, `modaddmod`, `modadd2mod` with modulus 1. |
 | `Int.ModEq.add`, `sub`, `mul`, `neg`, `pow`, `modEq_iff_dvd`, `modEq_zero_iff_dvd`, `mod_modEq` | exists | `modadd12d`, `modsub12d`, `modmul12d`, `modnegd`, `modexp`, `moddvds`, `dvdsval3`, `modabs2` |
-| `Int.abs_sub_lt_one_of_floor_eq_floor` | open | Needs an anchor after the absolute value section. |
-| `Int.floor_lt_zero`, `floor_le_neg_one_iff`, `floor_nonpos`, `floor_add_one`, `floor_sub_one`, `sub_one_lt_floor`, `ceil_pos`, `ceil_nonpos`, `ceil_nonneg`, `ceil_sub_intCast`, `ceil_add_one`, `ceil_add_ceil_le` | open | Absent; short with the ported theorems. |
-| `Int.fract_add_le`, `fract_add_fract_le`, `fract_neg`, `floor_add_eq_add_iff`, `fract_eq_fract` | open | Absent; need `fladdle` near the modulo section. |
-| `Int.mod_mul_left_mod`, `ModEq.dvd_iff`, `modEq_and_modEq_iff_modEq_lcm`, `modEq_sub` | open | Absent; short. |
+| `Int.abs_sub_lt_one_of_floor_eq_floor` | ported | `abssubfleq` (`agent_flmod7.py`, anchor `abs3lemd`). |
+| `Int.floor_lt_zero`, `floor_le_neg_one_iff`, `floor_nonpos`, `floor_add_one`, `sub_one_lt_floor`, `ceil_pos`, `ceil_nonpos`, `ceil_nonneg`, `ceil_add_one`, `ceil_sub_intCast`, `ceil_add_ceil_le` | ported | `agent_flmod4.py` (anchor `ceileqflp1`). `floor_sub_one` is the mathbox `flsubz`. |
+| `Int.fract_add_le`, `fract_add_fract_le`, `fract_neg`, `floor_add_eq_add_iff`, `fract_eq_fract` | ported | `agent_flmod5.py` (anchor `modnegb`). |
+| `Int.mod_mul_left_mod`, `modEq_sub`, `ModEq.dvd_iff`, `modEq_and_modEq_iff_modEq_lcm` | ported | `modmul2mod`, `modeqsub` (needs `B < A`), `modeqdvdsb`, `modeqlcm`. |
 
 ## Functions and equivalence relations (`Mathlib.Logic.Function.Basic`, `Order.Setoid.Basic`, `Order.Setoid.Partition`)
 
@@ -1200,7 +1201,8 @@ written `( F sSet <. X , Y >. )`.
 | `LeftInverse.injective`, `RightInverse.surjective` | exists | `fcof1`, `fcofo` |
 | `Involutive.comp_self`, `Involutive.bijective` | exists | `2fvcoidd`, `2fvidf1od`, `nvof1o` |
 | `funext_iff`, `update_self`, `update_idem`, `update_comm`, `update_eq_self` | exists | `eqfnfv`, `fvsetsid`, `setsabs`, `setscom`, `setsidvald` |
-| `update_apply`, `forall_update_iff`, `update_eq_iff`, `comp_update` | open | Possible with `sSet`; not done. |
+| `update_apply`, `update_eq_iff`, `comp_update` | ported | `fvsetsif`, `setseqb`, `cosets` (`agent_fnrel4.py`). |
+| `forall_update_iff` | open | Needs explicit substitutions; awkward. |
 | `Setoid.refl'`, `symm'`, `trans'`, `Quotient.eq`, `mem_classes`, `sUnion_classes`, `eqv_classes_disjoint` | exists | `erref`, `ersym`, `ertr`, `erth`, `ecelqs`, `uniqs2`, `erdisj`, `qsdisj` |
 | `Setoid.ker` is an equivalence relation | exists in a mathbox | `fcoinver` |
 | `Setoid.comap`, `map`, `lift` lemmas, `IndexedPartition` | open / blocked | No lattice of equivalence relations in the main part. |
@@ -1219,9 +1221,10 @@ subgroup closure; several image theorems hold for any subset and use the sum
 | `Subgroup.closure_univ`, `closure_eq`, `closure_union`, `sup_eq_closure`, `closure_le`, `subset_closure` | exists | Generic `mrcid`, `mrcun`, `mrcssid`, `mrcsscl` with `subgacs`. |
 | `Subgroup.mem_bot`, `mem_inf`, `eq_top_iff'` | exists | Generic `elsn`, `elin`, `eqss`. |
 | `Subgroup.nontrivial_iff_exists_ne_one`, `bot_or_nontrivial` | covered | Ported as `subgne0`, `subg0or`. |
-| `Subgroup.closure_induction`, `closure_toSubmonoid`, `mem_closure_pair` | open | Not attempted. |
+| `Subgroup.closure_induction`, `mem_closure_pair` | open | The second is about 50 steps. |
+| `Subgroup.closure_toSubmonoid` | hard | No short route. |
 | `Subgroup.map_comap_eq`, `map_le_range`, `map_top`, `map_inf_eq`, `map_le_iff_le_comap`, `MonoidHom.comap_ker` | exists | Generic `funimacnv`, `imassrn`, `imadmrn`, `imain`, `funimass3`, `imaco`. |
-| `Subgroup.map_le_map_iff'`, `comap_le_comap_of_le_range`, `comap_sup_eq`, `QuotientGroup.image_coe_inj` | open | Short consequences of the ported `ghmpreimaima`, `qusimapreima`. |
+| `Subgroup.map_le_map_iff'`, `comap_sup_eq`, `QuotientGroup.image_coe_inj` | ported | `ghmimasslsm`, `ghmpreimamrcun`, `qusimaeq` (`agent_ghmlsm2.py`). `comap_le_comap_of_le_range` is the generic `sspreimab`. |
 | `QuotientGroup.quotientKerEquivRange` | exists | `gicqusker` |
 | `QuotientGroup.quotientInfEquivProdNormalQuotient`, `quotientQuotientEquivQuotient` | hard | Second and third isomorphism theorems: building the isomorphism is well over 60 steps. |
 | `QuotientGroup.comapMk'OrderIso` | exists in a mathbox | `nsgqusf1o`, `nsgmgc` |
@@ -1241,8 +1244,9 @@ Ported in `agent_fsum.py` (anchor `fsumabs`) and `agent_fprod.py` (anchor
 | `sum_nonneg`, `sum_le_sum`, `sum_lt_sum_of_nonempty`, `single_le_sum`, `sum_eq_zero_iff_of_nonneg`, `abs_sum_le_sum_abs` | exists | `fsumge0`, `fsumle`, `fsumlt`, `fsumge1`, `fsum00`, `fsumabs` |
 | `prod_mul_distrib`, `prod_div_distrib`, `prod_const`, `prod_pow`, `prod_union`, `prod_insert`, `prod_nonneg`, `prod_le_prod₀` | exists | `fprodmul`, `fproddiv`, `fprodconst`, `fprodexp`, `fprodsplit`, `fprodsplitsn`, `fprodge0`, `fprodle` |
 | `sum_union_inter` | naming | Generated name with no literal use in Mathlib; the product form is `fprodunin`. |
-| `sum_nonpos`, `exists_pos_of_sum_zero_of_exists_nonzero`, `sum_lt_sum_of_subset`, `sum_mul_self_eq_zero_iff` | open | Possible with the ported `fsumlt2` and `fsum00`. |
-| `prod_filter`, `prod_ite`, `prod_filter_mul_prod_filter_not`, `prod_sdiff_eq_div`, `prod_lt_prod₀`, `prod_le_prod_of_subset_of_one_le₀` | open | Product forms of the ported sums. |
+| `sum_nonpos`, `exists_pos_of_sum_zero_of_exists_nonzero`, `sum_lt_sum_of_subset`, `sum_mul_self_eq_zero_iff` | ported | `agent_fsum2.py` (anchor `fsumsqeq0`). |
+| `prod_filter`, `prod_ite`, `prod_filter_mul_prod_filter_not`, `prod_sdiff_eq_div`, `prod_le_prod_of_subset_of_one_le₀` | ported | `agent_fprod2.py` (anchor `fprodle1`). |
+| `prod_lt_prod₀` | hard | Needs a witness taken out with class substitution and one factor split off, about 50 steps. |
 | `prod_pow_eq_pow_sum`, `prod_range_div`, `prod_add`, `prod_one_add` | hard | Need induction over finite sets. |
 
 ## Intervals of extended reals (`Mathlib.Order.Interval.Set.Basic`, `LinearOrder`, `Disjoint`)

@@ -360316,6 +360316,84 @@ $)
   $}
 
   ${
+    txopnb.1 $e |- X = U. R $.
+    txopnb.2 $e |- Y = U. S $.
+    $( A product of sets is open in the product topology iff both sets are
+       open or one of them is empty.  Compare ~ txopn and ~ txntr .  Ported
+       from theorem "isOpen__prod__iff'" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    txopnb $p |- ( ( ( R e. Top /\ S e. Top ) /\ ( A C_ X /\ B C_ Y ) ) ->
+        ( ( A X. B ) e. ( R tX S ) <-> ( ( A e. R /\ B e. S ) \/ ( A = (/) \/ B
+        = (/) ) ) ) ) $=
+      ( ctop wcel wa wss c0 wceq cnt cfv syl syl2anc wb ex cxp ctx co wo simpll
+      wn simpl txtop simplr isopn3i txntr eqtr3d wne simpr neanior sylibr mpbid
+      xp11 simpld eqcomd simprl isopn3 mpbird simprd jca orrd txopn sylan xpeq0
+      simprr orcomd 0opn eleq1 syl5ibrcom biimtrrid jaod impbid ) CIJZDIJZKZAEL
+      ZBFLZKZKZABUAZCDUBUCZJZACJZBDJZKZAMNBMNUDZUDZWDWGWLWDWGKZWKWJWMWKWJWMWKUF
+      ZWJWMWNKZWHWIWOWHACOPPZANZWOAWPWOAWPNZBBDOPPZNZWOWEWPWSUAZNZWRWTKZWOWEWFO
+      PPZWEXAWOWFIJZWGXDWENWOWDXEWDWGWNUEZWDVTXEVTWCUGZCDUHQZQWDWGWNUIWEWFUJRWO
+      WDXDXANXFABCDEFGHUKQULWOAMUMBMUMKZXBXCSWOWNXIWMWNUNAMBMUOUPABWPWSURQUQZUS
+      UTWOVRWAWHWQSWOWDVRXFVRVSWCUEQWOWDWAXFVTWAWBVAQACEGVBRVCWOWIWSBNZWOBWSWOW
+      RWTXJVDUTWOVSWBWIXKSWOWDVSXFVRVSWCUIQWOWDWBXFVTWAWBVJQBDFHVBRVCVETVFVKTWD
+      WJWGWKWDWJWGWDVTWJWGXGABCDIIVGVHTWKWEMNZWDWGABVIWDWGXLMWFJZWDXEXMXHWFVLQW
+      EMWFVMVNVOVPVQ $.
+  $}
+
+  ${
+    $d g p u v x y $.
+    $d g p u v x y N $.
+    $d g p u v x y P $.
+    $d g p u v x y Q $.
+    $d g p u v x y R $.
+    $d g p u v x y S $.
+    $d g p u v x y X $.
+    $d g p u v x y Y $.
+    neitxex.1 $e |- X = U. R $.
+    neitxex.2 $e |- Y = U. S $.
+    $( A subset of a product space is a neighborhood of a point iff it
+       includes the product of a neighborhood of each coordinate.  Compare ~
+       neitx and ~ txneib .  Ported from theorem "mem__nhds__prod__iff" in
+       Lean's Mathlib (Mathlib.Topology.Constructions.SumProd).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    neitxex $p |- ( ( ( R e. Top /\ S e. Top ) /\ ( P e. X /\ Q e. Y ) /\ N
+        C_ ( X X. Y ) ) -> ( N e. ( ( nei ` ( R tX S ) ) ` { <. P , Q >. } )
+        <-> E. u e. ( ( nei ` R ) ` { P } ) E. v e. ( ( nei ` S ) ` { Q } ) ( u
+        X. v ) C_ N ) ) $=
+      ( vx vy wcel wa wss cfv cv wrex syl vg vp ctop cxp w3a cop csn cnei simpl
+      ctx co simp1 txtop simpr neii2 syl2anc wral simprrl cvv opex snssg sylibr
+      wb ax-mp simprl simpll eltx mpbid wceq eleq1 anbi1d 2rexbidv sylc simp-4l
+      simp1l simplrl opelxp simpld opnneip syl3anc simp1r simplrr simprd simprr
+      rspcv sylib simpllr simprrd sstrd sseq1d rspc2ev ex rexlimdvva rexlimdvaa
+      xpeq1 xpeq2 mpd cuni neitx simp2l simp2r xpsng fveq2d eleqtrd simp3 txuni
+      syl12anc sseqtrd eqid ssnei2 syl22anc impbid ) EUCNZFUCNZOZCHNZDINZOZGHIU
+      DZPZUEZGCDUFZUGZEFUJUKZUHQZQZNZBRZARZUDZGPZADUGZFUHQQZSBCUGZEUHQQZSZYAYGY
+      PYAYGOZYCUARZPZYRGPZOZUAYDSZYPYQYDUCNZYGUUBYQYAUUCYAYGUIYAXOUUCXOXRXTULZE
+      FUMTZTYAYGUNYCUAYDGUOUPYQUUAYPUAYDYQYRYDNZUUAOZOZYBLRZMRZUDZNZUUKYRPZOZMF
+      SLESZYPUUHYBYRNZUBRZUUKNZUUMOZMFSLESZUBYRUQZUUOUUHYSUUPYQUUFYSYTURYBUSNUU
+      PYSVCCDUTYBYRUSVAVDVBUUHUUFUVAYQUUFUUAVEUUHXOUUFUVAVCUUHYAXOYAYGUUGVFUUDT
+      LMYREFUCUCUBVGTVHUUTUUOUBYBYRUUQYBVIZUUSUUNLMEFUVBUURUULUUMUUQYBUUKVJVKVL
+      WEVMUUHUUNYPLMEFUUHUUIENZUUJFNZOZOZUUNYPUVFUUNOZUUIYONZUUJYMNZUUKGPZYPUVG
+      XMUVCCUUINZUVHUVGYAXMYAYGUUGUVEUUNVNZXMXNXRXTVOTUUHUVCUVDUUNVPUVGUVKDUUJN
+      ZUVGUULUVKUVMOUVFUULUUMVECDUUIUUJVQWFZVRCEUUIVSVTUVGXNUVDUVMUVIUVGYAXNUVL
+      XMXNXRXTWATUUHUVCUVDUUNWBUVGUVKUVMUVNWCDFUUJVSVTUVGUUKYRGUVFUULUUMWDUVGUU
+      FYSYTYQUUGUVEUUNWGWHWIYKUVJUUIYIUDZGPBAUUIUUJYOYMYHUUIVIYJUVOGYHUUIYIWOWJ
+      YIUUJVIUVOUUKGYIUUJUUIWPWJWKVTWLWMWQWNWQWLYAYKYGBAYOYMYAYHYONZYIYMNZOZOZY
+      KYGUVSYKOZUUCYJYFNYKGYDWRZPZYGUVTYAUUCYAUVRYKVFZUUETUVTYJYNYLUDZYEQZYFUVT
+      XOUVPUVQYJUWENUVTYAXOUWCUUDTYAUVPUVQYKVPYAUVPUVQYKWBYHYIYNYLEFHIJKWSXGUVT
+      YAUWEYFVIUWCYAUWDYCYEYAXPXQUWDYCVIXOXPXQXTWTXOXPXQXTXACDHIXBUPXCTXDUVSYKU
+      NUVTYAUWBUWCYAGXSUWAXOXRXTXEYAXOXSUWAVIUUDEFHIJKXFTXHTYCYDGYJUWAUWAXIXJXK
+      WLWMXL $.
+  $}
+
+  ${
     $d y A $.  $d y J $.  $d y K $.  $d y R $.  $d y X $.
     imasnopn.1 $e |- X = U. J $.
     $( If a relation graph is open, then an image set of a singleton is also

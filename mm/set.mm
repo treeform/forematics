@@ -231232,6 +231232,191 @@ $)
       ZGBSZUEBSLMNBCEFGIKUATNOAUFUGUHUEGDUBLMNBCDEFGIJKUCTPUD $.
   $}
 
+  ${
+    latmlcom.b $e |- B = ( Base ` K ) $.
+    latmlcom.m $e |- ./\ = ( meet ` K ) $.
+    $( Swap the first two operands of a nested lattice meet.  Unlike ~
+       latm12 , this holds in every lattice.  Ported from theorem
+       "inf__left__comm" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmlcom $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X
+        ./\ ( Y ./\ Z ) ) = ( Y ./\ ( X ./\ Z ) ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr1 simpr2 latmcom latmass syl13anc
+      syl3anc oveq1d simpr3 3eqtr3d ) BIJZDAJZEAJZFAJZKZLZDECMZFCMZEDCMZFCMZDEF
+      CMCMZEDFCMCMZUJUKUMFCUJUEUFUGUKUMNUEUIOZUEUFUGUHPZUEUFUGUHQZABCDEGHRUAUBU
+      JUEUFUGUHULUONUQURUSUEUFUGUHUCZABCDEFGHSTUJUEUGUFUHUNUPNUQUSURUTABCEDFGHS
+      TUD $.
+  $}
+
+  ${
+    latmrcom.b $e |- B = ( Base ` K ) $.
+    latmrcom.m $e |- ./\ = ( meet ` K ) $.
+    $( Swap the last two operands of a nested lattice meet.  Unlike ~ latm32
+       , this holds in every lattice.  Ported from theorem "inf__right__comm"
+       in Lean's Mathlib (Mathlib.Order.Defs.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmrcom $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X ./\ Y ) ./\ Z ) = ( ( X ./\ Z ) ./\ Y ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr2 simpr3 latmcom latmass syl13anc
+      syl3anc oveq2d simpr1 3eqtr4d ) BIJZDAJZEAJZFAJZKZLZDEFCMZCMZDFECMZCMZDEC
+      MFCMZDFCMECMZUJUKUMDCUJUEUGUHUKUMNUEUIOZUEUFUGUHPZUEUFUGUHQZABCEFGHRUAUBU
+      JUEUFUGUHUOULNUQUEUFUGUHUCZURUSABCDEFGHSTUJUEUFUHUGUPUNNUQUTUSURABCDFEGHS
+      TUD $.
+  $}
+
+  ${
+    latjlrot.b $e |- B = ( Base ` K ) $.
+    latjlrot.j $e |- .\/ = ( join ` K ) $.
+    $( Rotate the three operands of a lattice join to the left.  Ported from
+       theorem "sup__rotate" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latjlrot $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X .\/ Y ) .\/ Z ) = ( ( Y .\/ Z ) .\/ X ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr1 simpr2 simpr3 latjass syl3anc
+      syl13anc latjcl latjcom eqtrd ) CIJZDAJZEAJZFAJZKZLZDEBMFBMZDEFBMZBMZULDB
+      MZUJUEUFUGUHUKUMNUEUIOZUEUFUGUHPZUEUFUGUHQZUEUFUGUHRZABCDEFGHSUAUJUEUFULA
+      JZUMUNNUOUPUJUEUGUHUSUOUQURABCEFGHUBTABCDULGHUCTUD $.
+  $}
+
+  ${
+    latmlrot.b $e |- B = ( Base ` K ) $.
+    latmlrot.m $e |- ./\ = ( meet ` K ) $.
+    $( Rotate the three operands of a lattice meet to the left.  Ported from
+       theorem "inf__rotate" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmlrot $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X ./\ Y ) ./\ Z ) = ( ( Y ./\ Z ) ./\ X ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr1 simpr2 simpr3 latmass syl3anc
+      syl13anc latmcl latmcom eqtrd ) BIJZDAJZEAJZFAJZKZLZDECMFCMZDEFCMZCMZULDC
+      MZUJUEUFUGUHUKUMNUEUIOZUEUFUGUHPZUEUFUGUHQZUEUFUGUHRZABCDEFGHSUAUJUEUFULA
+      JZUMUNNUOUPUJUEUGUHUSUOUQURABCEFGHUBTABCDULGHUCTUD $.
+  $}
+
+  ${
+    latjlrot2.b $e |- B = ( Base ` K ) $.
+    latjlrot2.j $e |- .\/ = ( join ` K ) $.
+    $( Rotate the three operands of a right nested lattice join.  Ported
+       from theorem "sup__rotate'" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latjlrot2 $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X
+        .\/ ( Y .\/ Z ) ) = ( Y .\/ ( Z .\/ X ) ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr1 simpr2 simpr3 latj12 syl13anc
+      latjcom syl3anc oveq2d eqtrd ) CIJZDAJZEAJZFAJZKZLZDEFBMBMZEDFBMZBMZEFDBM
+      ZBMUJUEUFUGUHUKUMNUEUIOZUEUFUGUHPZUEUFUGUHQUEUFUGUHRZABCDEFGHSTUJULUNEBUJ
+      UEUFUHULUNNUOUPUQABCDFGHUAUBUCUD $.
+  $}
+
+  ${
+    latmlrot2.b $e |- B = ( Base ` K ) $.
+    latmlrot2.m $e |- ./\ = ( meet ` K ) $.
+    $( Rotate the three operands of a right nested lattice meet.  Ported
+       from theorem "inf__rotate'" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmlrot2 $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X
+        ./\ ( Y ./\ Z ) ) = ( Y ./\ ( Z ./\ X ) ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr1 simpr2 simpr3 latmlcom syl13anc
+      latmcom syl3anc oveq2d eqtrd ) BIJZDAJZEAJZFAJZKZLZDEFCMCMZEDFCMZCMZEFDCM
+      ZCMUJUEUFUGUHUKUMNUEUIOZUEUFUGUHPZUEUFUGUHQUEUFUGUHRZABCDEFGHSTUJULUNECUJ
+      UEUFUHULUNNUOUPUQABCDFGHUAUBUCUD $.
+  $}
+
+  ${
+    latmswap.b $e |- B = ( Base ` K ) $.
+    latmswap.m $e |- ./\ = ( meet ` K ) $.
+    $( Swap the outer operands of a nested lattice meet.  Ported from
+       theorem "inf__left__right__swap" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmswap $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X ./\ Y ) ./\ Z ) = ( ( Z ./\ Y ) ./\ X ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr1 simpr2 simpr3 latmlrot syl13anc
+      latmcom syl3anc oveq1d eqtrd ) BIJZDAJZEAJZFAJZKZLZDECMFCMZEFCMZDCMZFECMZ
+      DCMUJUEUFUGUHUKUMNUEUIOZUEUFUGUHPUEUFUGUHQZUEUFUGUHRZABCDEFGHSTUJULUNDCUJ
+      UEUGUHULUNNUOUPUQABCEFGHUAUBUCUD $.
+  $}
+
+  ${
+    latm4com.b $e |- B = ( Base ` K ) $.
+    latm4com.m $e |- ./\ = ( meet ` K ) $.
+    $( Swap the two inner operands of a lattice meet of four elements.
+       Unlike ~ latm4 , this holds in every lattice.  Ported from theorem
+       "inf__inf__inf__comm" in Lean's Mathlib (Mathlib.Order.Defs.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latm4com $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B ) /\ ( Z e. B /\ W e.
+        B ) ) -> ( ( X ./\ Y ) ./\ ( Z ./\ W ) ) = ( ( X ./\ Z ) ./\ ( Y ./\ W
+        ) ) ) $=
+      ( clat wcel wa w3a co wceq simp1 syl13anc latmcl syl3anc latmass latmlcom
+      simp2r simp3l simp3r oveq2d simp2l 3eqtr4d ) BJKZEAKZFAKZLZGAKZDAKZLZMZEF
+      GDCNZCNZCNZEGFDCNZCNZCNZEFCNUPCNZEGCNUSCNZUOUQUTECUOUHUJULUMUQUTOUHUKUNPZ
+      UHUIUJUNUBZUHUKULUMUCZUHUKULUMUDZABCFGDHIUAQUEUOUHUIUJUPAKZVBUROVDUHUIUJU
+      NUFZVEUOUHULUMVHVDVFVGABCGDHIRSABCEFUPHITQUOUHUIULUSAKZVCVAOVDVIVFUOUHUJU
+      MVJVDVEVGABCFDHIRSABCEGUSHITQUG $.
+  $}
+
+  ${
+    latmmdi.b $e |- B = ( Base ` K ) $.
+    latmmdi.m $e |- ./\ = ( meet ` K ) $.
+    $( Lattice meet distributes over itself from the left.  Unlike ~
+       latmmdiN , this holds in every lattice.  Ported from theorem
+       "inf__inf__distrib__left" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmmdi $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X
+        ./\ ( Y ./\ Z ) ) = ( ( X ./\ Y ) ./\ ( X ./\ Z ) ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr1 latmidm syl2anc oveq1d simpr2
+      simpr3 latm4com syl122anc eqtr3d ) BIJZDAJZEAJZFAJZKZLZDDCMZEFCMZCMZDULCM
+      DECMDFCMCMZUJUKDULCUJUEUFUKDNUEUIOZUEUFUGUHPZABCDGHQRSUJUEUFUFUGUHUMUNNUO
+      UPUPUEUFUGUHTUEUFUGUHUAABCFDDEGHUBUCUD $.
+  $}
+
+  ${
+    latmmdi2.b $e |- B = ( Base ` K ) $.
+    latmmdi2.m $e |- ./\ = ( meet ` K ) $.
+    $( Lattice meet distributes over itself from the right.  Unlike ~
+       latmmdir , this holds in every lattice.  Ported from theorem
+       "inf__inf__distrib__right" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmmdi2 $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X ./\ Y ) ./\ Z ) = ( ( X ./\ Z ) ./\ ( Y ./\ Z ) ) ) $=
+      ( clat wcel w3a wa co wceq simpl simpr3 latmidm syl2anc oveq2d simpr1
+      simpr2 latm4com syl122anc eqtr3d ) BIJZDAJZEAJZFAJZKZLZDECMZFFCMZCMZUKFCM
+      DFCMEFCMCMZUJULFUKCUJUEUHULFNUEUIOZUEUFUGUHPZABCFGHQRSUJUEUFUGUHUHUMUNNUO
+      UEUFUGUHTUEUFUGUHUAUPUPABCFDEFGHUBUCUD $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

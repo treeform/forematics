@@ -121893,6 +121893,99 @@ $)
   $}
 
   ${
+    $( A union is countable iff both classes are countable.  See ~ unctb .
+       Ported from theorem "Set.countable__union" in Lean's Mathlib
+       (Mathlib.Data.Set.Countable).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unctbb $p |- ( ( A u. B ) ~<_ _om <-> ( A ~<_ _om /\ B ~<_ _om ) ) $=
+      ( cun com cdom wbr wa wss ssun1 ssct mpan ssun2 jca unctb impbii ) ABCZDE
+      FZADEFZBDEFZGQRSAPHQRABIAPJKBPHQSBALBPJKMABNO $.
+  $}
+
+  ${
+    $( Adding one element to a class does not change whether it is
+       countable.  Ported from theorem "Set.countable__insert" in Lean's
+       Mathlib (Mathlib.Data.Set.Countable).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unsnctb $p |- ( ( A u. { B } ) ~<_ _om <-> A ~<_ _om ) $=
+      ( csn cun com cdom wbr cfn wcel snfi fict ax-mp unctbb mpbiran2 ) ABCZDEF
+      GAEFGOEFGZOHIPBJOKLAOMN $.
+  $}
+
+  ${
+    $( If ` ( A \ B ) ` and ` B ` are countable, then ` A ` is countable.
+       Compare ~ diffib .  Ported from theorem "Set.Countable.of__sdiff" in
+       Lean's Mathlib (Mathlib.Data.Set.Countable).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    difctb $p |- ( ( ( A \ B ) ~<_ _om /\ B ~<_ _om ) -> A ~<_ _om ) $=
+      ( cdif com cdom wbr wa cun undif1 unctb eqbrtrrid unctbb sylib simpld ) A
+      BCZDEFBDEFZGZADEFZPQABHZDEFRPGQSOBHDEABIOBJKABLMN $.
+  $}
+
+  ${
+    $( The finite subsets of a countable set form a countable set.  Compare
+       ~ infpwfien .  Ported from theorem
+       "Set.countable__ofPred__finite__subset" in Lean's Mathlib
+       (Mathlib.Data.Set.Countable).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pwfict $p |- ( A ~<_ _om -> ( ~P A i^i Fin ) ~<_ _om ) $=
+      ( com cdom wbr cfn wcel cpw cin pwfi biimpi wss inss1 ssfi mpan2 syl fict
+      wn wa cen syl2anc adantl ccrd cdm simpl con0 omelon onenon ax-mp isfinite
+      numdom mpan notbii anim2i bren2 sylibr ensymd infpwfien endomtr pm2.61dan
+      csdm endom ) ABCDZAEFZAGZEHZBCDZVCVFVBVCVEEFZVFVCVDEFZVGVCVHAIJVHVEVDKVGV
+      DELVDVEMNOVEPOUAVBVCQZRZVEASDZVBVFVJAUBUCZFZBACDZVKVJVBVMVBVIUDZBVLFZVBVM
+      BUEFVPUFBUGUHBAUJUKOVJBASDVNVJABVJVBABUTDZQZRABSDVIVRVBVIVRVCVQAUIULJUMAB
+      UNUOUPBAVAOAUQTVOVEABURTUS $.
+  $}
+
+  ${
+    $d x A $.
+    $( The union of a countable class is countable iff each of its members
+       is countable.  See ~ unictb .  Ported from theorem
+       "Set.Countable.sUnion__iff" in Lean's Mathlib
+       (Mathlib.Data.Set.Countable).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unictbb $p |- ( A ~<_ _om -> ( U. A ~<_ _om <-> A. x e. A x ~<_ _om ) )
+        $=
+      ( com cdom wbr cuni cv wral wi wcel wss elssuni ssct ancoms ralrimiva a1i
+      sylan unictb ex impbid ) BCDEZBFZCDEZAGZCDEZABHZUCUFIUAUCUEABUDBJZUCUEUGU
+      DUBKUCUEUDBLUDUBMQNOPUAUFUCABRST $.
+  $}
+
+  ${
+    $d x A $.
+    $( An indexed union over a countable class is countable iff each of its
+       members is countable.  See ~ iunctb .  Ported from theorem
+       "Set.Countable.biUnion__iff" in Lean's Mathlib
+       (Mathlib.Data.Set.Countable).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iunctbb $p |- ( A ~<_ _om -> ( U_ x e. A B ~<_ _om <-> A. x e. A B ~<_
+        _om ) ) $=
+      ( com cdom wbr ciun wral wi nfiu1 nfcv nfbr cv wcel wss ssiun2 ssct sylan
+      ex com12 ralrimi a1i iunctb impbid ) BDEFZABCGZDEFZCDEFZABHZUGUIIUEUGUHAB
+      AUFDEABCJAEKADKLAMBNZUGUHUJUGUHUJCUFOUGUHABCPCUFQRSTUAUBUEUIUGABCUCSUD $.
+  $}
+
+  ${
     $d x A $.  $d x B $.
     $( An exponentiation law for infinite cardinals.  Similar to Lemma 6.2 of
        [Jech] p. 43.  (Contributed by NM, 1-Oct-2004.)  (Proof shortened by

@@ -309830,6 +309830,244 @@ $)
   $}
 
   ${
+    zrhadd.l $e |- L = ( ZRHom ` R ) $.
+    zrhadd.p $e |- .+ = ( +g ` R ) $.
+    $( The image of a sum of integers in a ring is the sum of the images.
+       Ported from theorem "Int.cast__add" in Lean's Mathlib
+       (Mathlib.Data.Int.Cast.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhadd $p |- ( ( R e. Ring /\ M e. ZZ /\ N e. ZZ ) -> ( L ` ( M + N ) )
+        = ( ( L ` M ) .+ ( L ` N ) ) ) $=
+      ( crg wcel czring cghm co cz caddc cfv wceq crh zrhrhm rhmghm syl syl3an1
+      zringbas zringplusg ghmlin ) BHIZCJBKLIZDMIEMIDENLCODCOECOALPUECJBQLIUFBC
+      FRJBCSTNAJBDCEMUBUCGUDUA $.
+  $}
+
+  ${
+    zrhsub.l $e |- L = ( ZRHom ` R ) $.
+    zrhsub.m $e |- .- = ( -g ` R ) $.
+    $( The image of a difference of integers in a ring is the difference of
+       the images.  Ported from theorem "Int.cast__sub" in Lean's Mathlib
+       (Mathlib.Data.Int.Cast.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhsub $p |- ( ( R e. Ring /\ M e. ZZ /\ N e. ZZ ) -> ( L ` ( M - N ) )
+        = ( ( L ` M ) .- ( L ` N ) ) ) $=
+      ( crg wcel cz w3a czring csg cfv co cmin wceq eqid zringsub 3adant1 cghm
+      fveq2d crh zrhrhm rhmghm syl zringbas ghmsub syl3an1 eqtr3d ) AHIZCJIZEJI
+      ZKZCELMNZOZBNZCEPOZBNCBNEBNDOZUNUPURBULUMUPURQUKUOCEUORZSTUBUKBLAUAOIZULU
+      MUQUSQUKBLAUCOIVAABFUDLABUEUFJLACBUODEUGUTGUHUIUJ $.
+  $}
+
+  ${
+    zrhmul.l $e |- L = ( ZRHom ` R ) $.
+    zrhmul.t $e |- .x. = ( .r ` R ) $.
+    $( The image of a product of integers in a ring is the product of the
+       images.  Ported from theorem "Int.cast__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhmul $p |- ( ( R e. Ring /\ M e. ZZ /\ N e. ZZ ) -> ( L ` ( M x. N )
+        ) = ( ( L ` M ) .x. ( L ` N ) ) ) $=
+      ( crg wcel czring crh co cmul cfv wceq zrhrhm zringbas zringmulr rhmmul
+      cz syl3an1 ) AHICJAKLIDTIETIDEMLCNDCNECNBLOACFPDEJAMBCTQRGSUA $.
+  $}
+
+  ${
+    zrhexp.l $e |- L = ( ZRHom ` R ) $.
+    zrhexp.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( The image of a power of an integer in a ring is the power of the
+       image.  Ported from theorem "Int.cast__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhexp $p |- ( ( R e. Ring /\ N e. ZZ /\ K e. NN0 ) -> ( L ` ( N ^ K )
+        ) = ( K .^ ( L ` N ) ) ) $=
+      ( wcel cz czring cmgp cfv cmg co ccnfld wceq cc eqid c1 syl crg cn0 simp3
+      w3a simp2 cminusg cress zringmpg eqcomi cbs zsscn cnfldbas mgpbas sseqtri
+      c0g cnfld1 ringidval zring1 eqtr3i ressmulgnn0 syl2anc zcn cnfldexp eqtrd
+      cexp fveq2d cmhm simp1 crh zrhrhm rhmmhm zringbas mhmmulg syl3anc eqtr3d
+      ) AUAHZEIHZCUBHZUDZCEJKLZMLZNZDLZECVENZDLCEDLBNZVSWBWDDVSWBCEOKLZMLZNZWDV
+      SVRVQWBWHPVPVQVRUCZVPVQVRUEZIWFVTWFUFLZWGCEWFIUGNVTUHUIIQWFUJLUKQOWFWFRZU
+      LUMUNWGRWKRSWFUOLVTUOLOSWFWLUPUQJSVTVTRZURUQUSUTVAVSEQHZVRWHWDPVSVQWNWJEV
+      BTWIECVCVAVDVFVSDVTAKLZVGNHZVRVQWCWEPVSVPWPVPVQVRVHVPDJAVINHWPADFVJJADVTW
+      OWMWORVKTTWIWJIWABDVTWOCEIJVTWMVLUMWARGVMVNVO $.
+  $}
+
+  ${
+    zrh2.l $e |- L = ( ZRHom ` R ) $.
+    zrh2.p $e |- .+ = ( +g ` R ) $.
+    zrh2.u $e |- .1. = ( 1r ` R ) $.
+    $( The image of the integer two in a ring is one plus one.  Ported from
+       theorem "Int.cast__two" in Lean's Mathlib (Mathlib.Data.Int.Cast.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    zrh2 $p |- ( R e. Ring -> ( L ` 2 ) = ( .1. .+ .1. ) ) $=
+      ( crg wcel c2 cfv c1 co caddc df-2 fveq2i cz wceq 1z zrhadd mp3an23 eqtrd
+      eqtrid zrh1 oveq12d ) BHIZJDKZLDKZUHAMZCCAMUFUGLLNMZDKZUIJUJDOPUFLQIZULUK
+      UIRSSABDLLEFTUAUCUFUHCUHCABCDEGUDZUMUEUB $.
+  $}
+
+  ${
+    mulgzrhl.b $e |- B = ( Base ` R ) $.
+    mulgzrhl.l $e |- L = ( ZRHom ` R ) $.
+    mulgzrhl.g $e |- .x. = ( .g ` R ) $.
+    mulgzrhl.s $e |- .X. = ( .r ` R ) $.
+    $( A group multiple in a ring is the product with the image of the
+       integer, on the left.  Compare ~ zrhmulg and ~ mulgass2 .  Ported from
+       theorem "zsmul__eq__mul" in Lean's Mathlib
+       (Mathlib.Data.Int.Cast.Lemmas).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgzrhl $p |- ( ( R e. Ring /\ N e. ZZ /\ X e. B ) -> ( N .x. X ) = (
+        ( L ` N ) .X. X ) ) $=
+      ( crg wcel cz w3a cfv co cur wceq syl2anc simp1 simp2 eqid zrhmulg oveq1d
+      ringidcl syl simp3 mulgass2 syl13anc ringlidm oveq2d 3eqtrd eqcomd ) BLMZ
+      FNMZGAMZOZFEPZGDQZFGCQZURUTFBRPZCQZGDQZFVBGDQZCQZVAURUSVCGDURUOUPUSVCSUOU
+      PUQUAZUOUPUQUBZBCVBEFIJVBUCZUDTUEURUOUPVBAMZUQVDVFSVGVHURUOVJVGABVBHVIUFU
+      GUOUPUQUHZABCDFVBGHJKUIUJURVEGFCURUOUQVEGSVGVKABDVBGHKVIUKTULUMUN $.
+  $}
+
+  ${
+    mulgzrhr.b $e |- B = ( Base ` R ) $.
+    mulgzrhr.l $e |- L = ( ZRHom ` R ) $.
+    mulgzrhr.g $e |- .x. = ( .g ` R ) $.
+    mulgzrhr.s $e |- .X. = ( .r ` R ) $.
+    $( A group multiple in a ring is the product with the image of the
+       integer, on the right.  Compare ~ mulgzrhl and ~ mulgass3 .  Ported from
+       theorem "zsmul__eq__mul'" in Lean's Mathlib
+       (Mathlib.Data.Int.Cast.Lemmas).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgzrhr $p |- ( ( R e. Ring /\ N e. ZZ /\ X e. B ) -> ( N .x. X ) = (
+        X .X. ( L ` N ) ) ) $=
+      ( crg wcel cz w3a cfv co wceq syl2anc oveq2d cur simp1 simp2 eqid zrhmulg
+      simp3 ringidcl syl mulgass3 syl13anc ringridm 3eqtrd eqcomd ) BLMZFNMZGAM
+      ZOZGFEPZDQZFGCQZUQUSGFBUAPZCQZDQZFGVADQZCQZUTUQURVBGDUQUNUOURVBRUNUOUPUBZ
+      UNUOUPUCZBCVAEFIJVAUDZUESTUQUNUOUPVAAMZVCVERVFVGUNUOUPUFZUQUNVIVFABVAHVHU
+      GUHABCDFGVAHJKUIUJUQVDGFCUQUNUPVDGRVFVJABDVAGHKVHUKSTULUM $.
+  $}
+
+  ${
+    zrhcom.b $e |- B = ( Base ` R ) $.
+    zrhcom.l $e |- L = ( ZRHom ` R ) $.
+    zrhcom.t $e |- .x. = ( .r ` R ) $.
+    $( The image of an integer in a ring commutes with every element.
+       Compare ~ mulgzrhl and ~ mulgzrhr .  Ported from theorem
+       "Int.cast__comm" in Lean's Mathlib (Mathlib.Data.Int.Cast.Lemmas).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhcom $p |- ( ( R e. Ring /\ N e. ZZ /\ X e. B ) -> ( ( L ` N ) .x. X
+        ) = ( X .x. ( L ` N ) ) ) $=
+      ( crg wcel cz w3a cmg cfv co eqid mulgzrhl mulgzrhr eqtr3d ) BJKELKFAKMEF
+      BNOZPEDOZFCPFUBCPABUACDEFGHUAQZIRABUACDEFGHUCIST $.
+  $}
+
+  ${
+    zrhmulmulg.b $e |- B = ( Base ` R ) $.
+    zrhmulmulg.l $e |- L = ( ZRHom ` R ) $.
+    zrhmulmulg.g $e |- .x. = ( .g ` R ) $.
+    $( The image of a product of integers in a ring is a group multiple of
+       the image of the second factor.  Ported from theorem
+       "Int.cast__mul__eq__zsmul" in Lean's Mathlib
+       (Mathlib.Data.Int.Cast.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhmulmulg $p |- ( ( R e. Ring /\ M e. ZZ /\ N e. ZZ ) -> ( L ` ( M x.
+        N ) ) = ( M .x. ( L ` N ) ) ) $=
+      ( crg wcel cz w3a cmul co cfv cmulr eqid czring syl zrhmul simp1 simp2 wf
+      wceq zrhrhm zringbas rhmf simp3 ffvelcdm syl2anc mulgzrhl syl3anc eqtr4d
+      crh ) BJKZELKZFLKZMZEFNODPEDPFDPZBQPZOZEUTCOZBVADEFHVARZUAUSUPUQUTAKZVCVB
+      UEUPUQURUBZUPUQURUCUSLADUDZURVEUSUPVGVFUPDSBUOOKVGBDHUFLASBDUGGUHTTUPUQUR
+      UILAFDUJUKABCVADEUTGHIVDULUMUN $.
+  $}
+
+  ${
+    zrhmulmulgr.b $e |- B = ( Base ` R ) $.
+    zrhmulmulgr.l $e |- L = ( ZRHom ` R ) $.
+    zrhmulmulgr.g $e |- .x. = ( .g ` R ) $.
+    $( The image of a product of integers in a ring is a group multiple of
+       the image of the first factor.  Compare ~ zrhmulmulg .  Ported from
+       theorem "Int.cast__mul__eq__zsmul'" in Lean's Mathlib
+       (Mathlib.Data.Int.Cast.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhmulmulgr $p |- ( ( R e. Ring /\ M e. ZZ /\ N e. ZZ ) -> ( L ` ( M x.
+        N ) ) = ( N .x. ( L ` M ) ) ) $=
+      ( crg wcel cz w3a cmul co cfv cmulr eqid czring syl zrhmul simp1 simp3 wf
+      wceq zrhrhm zringbas rhmf simp2 ffvelcdm syl2anc mulgzrhr syl3anc eqtr4d
+      crh ) BJKZELKZFLKZMZEFNODPEDPZFDPBQPZOZFUTCOZBVADEFHVARZUAUSUPURUTAKZVCVB
+      UEUPUQURUBZUPUQURUCUSLADUDZUQVEUSUPVGVFUPDSBUOOKVGBDHUFLASBDUGGUHTTUPUQUR
+      UILAEDUJUKABCVADFUTGHIVDULUMUN $.
+  $}
+
+  ${
+    $( Any two ring homomorphisms from the integers to a ring are equal.
+       Compare ~ zrhrhmb and ~ mulgrhm2 .  Ported from theorem
+       "RingHom.ext__int" in Lean's Mathlib (Mathlib.Data.Int.Cast.Lemmas).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhrhmeq $p |- ( ( F e. ( ZZring RingHom R ) /\ G e. ( ZZring RingHom R
+        ) ) -> F = G ) $=
+      ( czring crh co wcel wa czrh cfv wceq simpl crg wb rhmrcl2 syl eqid mpbid
+      zrhrhmb simpr eqtr4d ) BDAEFZGZCUBGZHZBAIJZCUEUCBUFKZUCUDLZUEAMGZUCUGNUEU
+      CUIUHDABOPZABUFUFQZSPRUEUDCUFKZUCUDTUEUIUDULNUJACUFUKSPRUA $.
+  $}
+
+  ${
+    $d n L $.
+    $d n M $.
+    $d n N $.
+    $d n R $.
+    $d n .|| $.
+    zrhdvds.l $e |- L = ( ZRHom ` R ) $.
+    zrhdvds.d $e |- .|| = ( ||r ` R ) $.
+    $( If an integer divides another, then its image in a ring divides the
+       image of the other.  Ported from theorem "Int.cast__dvd__cast" in Lean's
+       Mathlib (Mathlib.Data.Int.Cast.Lemmas).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zrhdvds $p |- ( ( R e. Ring /\ M e. ZZ /\ N e. ZZ ) -> ( M || N -> ( L
+        ` M ) .|| ( L ` N ) ) ) $=
+      ( vn crg wcel cz wbr co wceq cfv czring eqid syl ffvelcdm syl2anc cv cmul
+      w3a cdvds wrex wb divides 3adant1 wa cmulr cbs simpl1 crh zrhrhm zringbas
+      rhmf simpl2 simpr dvdsrmul zrhmul syl3anc breqtrrd fveq2 breq2d syl5ibcom
+      wf rexlimdva sylbid ) BIJZDKJZEKJZUCZDEUDLZHUAZDUBMZENZHKUEZDCOZECOZALZVJ
+      VKVMVQUFVIHDEUGUHVLVPVTHKVLVNKJZUIZVRVOCOZALVPVTWBVRVNCOZVRBUJOZMZWCAWBVR
+      BUKOZJZWDWGJZVRWFALWBKWGCVFZVJWHWBVIWJVIVJVKWAULZVICPBUMMJWJBCFUNKWGPBCUO
+      WGQZUPRRZVIVJVKWAUQZKWGDCSTWBWJWAWIWMVLWAURZKWGVNCSTWGABWEVRWDWLGWEQZUSTW
+      BVIWAVJWCWFNWKWOWNBWECVNDFWPUTVAVBVPWCVSVRAVOECVCVDVEVGVH $.
+  $}
+
+  ${
     $d g G $.  $d g .x. $.
     zlmval.w $e |- W = ( ZMod ` G ) $.
     zlmval.m $e |- .x. = ( .g ` G ) $.

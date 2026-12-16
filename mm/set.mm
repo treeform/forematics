@@ -249770,6 +249770,38 @@ $)
   $}
 
   ${
+    $d x G $.
+    $d x H $.
+    $d x N $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x .x. $.
+    $d x .xb $.
+    qusmulg.h $e |- H = ( G /s ( G ~QG S ) ) $.
+    qusmulg.v $e |- V = ( Base ` G ) $.
+    qusmulg.t $e |- .x. = ( .g ` G ) $.
+    qusmulg.s $e |- .xb = ( .g ` H ) $.
+    $( Value of a group multiple in a quotient group.  Compare ~ qusinv .
+       Ported from theorem "QuotientGroup.mk__zpow" in Lean's Mathlib
+       (Mathlib.GroupTheory.QuotientGroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qusmulg $p |- ( ( S e. ( NrmSGrp ` G ) /\ N e. ZZ /\ X e. V ) -> ( N
+        .xb [ X ] ( G ~QG S ) ) = [ ( N .x. X ) ] ( G ~QG S ) ) $=
+      ( vx cfv wcel co cec wceq syl cvv cnsg cz w3a cv cqg cmpt cghm simp1 eqid
+      qusghm simp2 simp3 ghmmulg eceq1 ovex ecexg ax-mp fvmpt oveq2d eqtrd cgrp
+      syl3anc csubg nsgsubg subgrcl mulgcl eqtr3d ) ADUANOZFUBOZHGOZUCZFHCPZMGM
+      UDZDAUEPZQZUFZNZFHVNQZBPZVLVNQZVKVQFHVPNZBPZVSVKVPDEUGPOZVIVJVQWBRVKVHWCV
+      HVIVJUHZMVPDEGAJIVPUIZUJSVHVIVJUKZVHVIVJULZGCBVPDEFHJKLUMVBVKWAVRFBVKVJWA
+      VRRWGMHVOVRGVPVMHVNUNWEVNTOZVRTODAUEUOZHTVNUPUQURSUSUTVKVLGOZVQVTRVKDVAOZ
+      VIVJWJVKADVCNOZWKVKVHWLWDADVDSADVESWFWGGCDFHJKVFVBMVLVOVTGVPVMVLVNUNWEWHV
+      TTOWIVLTVNUPUQURSVG $.
+  $}
+
+  ${
     $d f x y J $.  $d f x y K $.  $d f x y L $.  $d f x y M $.  $d f x y ph $.
     $d x y B $.  $d x y C $.
     ghmpropd.a $e |- ( ph -> B = ( Base ` J ) ) $.

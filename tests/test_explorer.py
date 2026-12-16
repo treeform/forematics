@@ -127,6 +127,9 @@ class ExplorerTest(unittest.TestCase):
         self.assertLess(contents.tags.index("canvas"), contents.tags.index("main"))
         self.assertTrue({"main", "contents", "catalogue-query"} <= contents.ids)
         self.assertTrue({"#main", "explorer.css", "search.html"} <= set(contents.links))
+        self.assertIn("https://us.metamath.org/", contents.links)
+        self.assertIn("https://creativecommons.org/publicdomain/zero/1.0/", contents.links)
+        self.assertIn("https://github.com/treeform/forematics/blob/master/LICENSE", contents.links)
         self.assertNotIn("catalogue-query", pages["tree.html"].ids)
         for start, end in ranges:
             filename = f"section{start}.html"

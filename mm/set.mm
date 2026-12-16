@@ -358324,6 +358324,32 @@ $)
       QTUD $.
   $}
 
+  ${
+    $d x y $.
+    $d x y A $.
+    $d x y B $.
+    $d x y X $.
+    $( Two subsets of the base set that agree on a member of a filter either
+       both belong to the filter or neither does.  Compare ~ filss .  Ported
+       from theorem "Filter.congr__sets" in Lean's Mathlib
+       (Mathlib.Order.Filter.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    filcongr $p |- ( ( F e. ( Fil ` X ) /\ ( A C_ X /\ B C_ X ) /\ { x e. X
+        | ( x e. A <-> x e. B ) } e. F ) -> ( A e. F <-> B e. F ) ) $=
+      ( vy wcel wss wa cv wb cin simpl1 simpr simpl3 syl3anc elin eleq1w impcom
+      filin cfil cfv crab simpl2r wceq bibi12d elrab simprbi biimpd sylbi ssriv
+      w3a a1i filss syl13anc ex simpl2l biimprd impbid ) DEUAUBGZBEHZCEHZIZAJZB
+      GZVDCGZKZAEUCZDGZULZBDGZCDGZVJVKVLVJVKIZUTBVHLZDGZVBVNCHZVLUTVCVIVKMZVMUT
+      VKVIVOVQVJVKNUTVCVIVKOBVHDETPVAVBUTVIVKUDVPVMFVNCFJZVNGVRBGZVRVHGZIVRCGZV
+      RBVHQVTVSWAVTVSWAVTVREGVSWAKZVGWBAVREVDVRUEVEVSVFWAAFBRAFCRUFUGUHZUISUJUK
+      UMVNCDEUNUOUPVJVLVKVJVLIZUTCVHLZDGZVAWEBHZVKUTVCVIVLMZWDUTVLVIWFWHVJVLNUT
+      VCVIVLOCVHDETPVAVBUTVIVLUQWGWDFWEBVRWEGWAVTIVSVRCVHQVTWAVSVTVSWAWCURSUJUK
+      UMWEBDEUNUOUPUS $.
+  $}
+
   $( No filter containing a finite element is free.  (Contributed by Jeff
      Hankins, 5-Dec-2009.)  (Revised by Stefan O'Rear, 2-Aug-2015.) $)
   filfinnfr $p |- ( ( F e. ( Fil ` X ) /\ S e. F /\ S e. Fin ) ->

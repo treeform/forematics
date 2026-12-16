@@ -370359,6 +370359,84 @@ $)
   $}
 
   ${
+    $d x y $.
+    $d x y D $.
+    $d x y J $.
+    $d x y P $.
+    $d x y S $.
+    $d x y X $.
+    metelcld.1 $e |- J = ( MetOpen ` D ) $.
+    $( A point belongs to a closed subset of an extended metric space iff
+       the subset has points arbitrarily close to it.  Compare ~ metelcls2 .
+       Ported from theorem "Metric.mem__of__closed'" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metelcld $p |- ( ( D e. ( *Met ` X ) /\ S e. ( Clsd ` J ) /\ P e. X )
+        -> ( P e. S <-> A. x e. RR+ E. y e. S ( P D y ) < x ) ) $=
+      ( cxmet cfv wcel ccld w3a ccl cv co clt wceq syl wss wbr wrex wral cldcls
+      crp simp2 eleq2d simp1 cuni eqid cldss mopnuni sseqtrrd metelcls2 syl3anc
+      wb simp3 bitr3d ) CGIJKZEFLJKZDGKZMZDEFNJJZKZDEKDBOCPAOQUABEUBAUEUCZVBVCE
+      DVBUTVCERUSUTVAUFZEFUDSUGVBUSEGTVAVDVEUPUSUTVAUHZVBEFUIZGVBUTEVHTVFEFVHVH
+      UJUKSVBUSGVHRVGCFGHULSUMUSUTVAUQABCDEFGHUNUOUR $.
+  $}
+
+  ${
+    $d w x y $.
+    $d w x y D $.
+    $d w x y J $.
+    $d w x y P $.
+    $d w x y X $.
+    xmetsnopn.1 $e |- J = ( MetOpen ` D ) $.
+    $( A singleton is open in an extended metric space iff some positive
+       radius separates its point from every other point.  Compare ~ elmopn2 .
+       Ported from theorem "Metric.isOpen__singleton__iff" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xmetsnopn $p |- ( ( D e. ( *Met ` X ) /\ P e. X ) -> ( { P } e. J <->
+        E. x e. RR+ A. y e. X ( ( y D P ) < x -> y = P ) ) ) $=
+      ( vw wcel wa cv co wss crp wrex wral clt wceq wb simpr cfv csn cbl wbr wi
+      cxmet simpl elmopn2 syl snssd biantrurd bitr4d sseq1d rexbidv ralsng crab
+      oveq1 cxr simpll simplr rpxrd blval syl3anc rabss simplll simpllr xmetsym
+      a1i breq1d velsn imbi12d ralbidva 3bitrd rexbidva ) CFUFUAIZDFIZJZDUBZEIZ
+      HKZAKZCUCUAZLZVRMZANOZHVRPZDWAWBLZVRMZANOZBKZDCLZWAQUDZWJDRZUEZBFPZANOVQV
+      SVRFMZWFJZWFVQVOVSWQSVOVPUGHAVRCEFGUHUIVQWPWFVQDFVOVPTZUJUKULVQVPWFWISWRW
+      EWIHDFVTDRZWDWHANWSWCWGVRVTDWAWBUQUMUNUOUIVQWHWOANVQWANIZJZWHDWJCLZWAQUDZ
+      BFUPZVRMZXCWJVRIZUEZBFPZWOXAWGXDVRXAVOVPWAURIWGXDRVOVPWTUSVOVPWTUTXAWAVQW
+      TTVABCDWAFVBVCUMXEXHSXAXCBFVRVDVHXAXGWNBFXAWJFIZJZXCWLXFWMXJXBWKWAQXJVOVP
+      XIXBWKRVOVPWTXIVEVOVPWTXIVFXAXITDWJCFVGVCVIXFWMSXJBDVJVHVKVLVMVNVM $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z X $.
+    cbl0cls.1 $e |- J = ( MetOpen ` D ) $.
+    cbl0cls.2 $e |- S = { z e. X | ( P D z ) <_ 0 } $.
+    $( The closed ball of radius zero is the closure of the singleton of its
+       center.  In an extended metric space both are the singleton; compare ~
+       cbl0 .  Ported from theorem "Metric.closedBall__zero'" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cbl0cls $p |- ( ( D e. ( *Met ` X ) /\ P e. X ) -> S = ( ( cls ` J ) `
+        { P } ) ) $=
+      ( cxmet cfv wcel wa ccl csn cc0 cxr wceq simpl simpr 0xr a1i syl3anc cbl0
+      cblcls fveq2d eqtr3d ) BFIJKZCFKZLZDEMJZJZDCNZUJJUIUGUHOPKZUKDQUGUHRUGUHS
+      UMUITUAABCODEFGHUDUBUIDULUJABCDFHUCUEUF $.
+  $}
+
+  ${
     $d r s x y z C $.  $d r s x y J $.  $d r s x y K $.  $d s y R $.  $d y S $.
     $d r s x y z D $.  $d r x y ph $.  $d r s x y z X $.  $d a b x C $.
     $d a b x D $.  $d a b x J $.  $d a b x K $.  $d a b x X $.

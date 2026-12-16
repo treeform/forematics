@@ -362965,6 +362965,472 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x .+ $.
+    tmdractcn.1 $e |- F = ( x e. X |-> ( x .+ A ) ) $.
+    tmdractcn.2 $e |- X = ( Base ` G ) $.
+    tmdractcn.3 $e |- .+ = ( +g ` G ) $.
+    tmdractcn.4 $e |- J = ( TopOpen ` G ) $.
+    $( The right group action of element ` A ` in a topological monoid ` G `
+       is a continuous function.  Compare ~ tmdlactcn .  Ported from theorem
+       "continuous__mul__const" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Monoid.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmdractcn $p |- ( ( G e. TopMnd /\ A e. X ) -> F e. ( J Cn J ) ) $=
+      ( ctmd wcel wa cv co cmpt ccn simpl ctopon cfv tmdtopon syl cnmptid simpr
+      cnmptc cnmpt1plusg eqeltrid ) ELMZBGMZNZDAGAOZBCPQFFRPHUKAULBCEFFGKJUIUJS
+      ZUKUIFGTUAMUMEFGKIUBUCZUKAFGUNUDUKABFFGGUNUNUIUJUEUFUGUH $.
+  $}
+
+  ${
+    $d x A $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x .+ $.
+    tgpracthmeo.1 $e |- F = ( x e. X |-> ( x .+ A ) ) $.
+    tgpracthmeo.2 $e |- X = ( Base ` G ) $.
+    tgpracthmeo.3 $e |- .+ = ( +g ` G ) $.
+    tgpracthmeo.4 $e |- J = ( TopOpen ` G ) $.
+    $( The right group action of element ` A ` in a topological group ` G `
+       is a homeomorphism from the group to itself.  Compare ~ tgplacthmeo .
+       Ported from theorem "Homeomorph.mulRight" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpracthmeo $p |- ( ( G e. TopGrp /\ A e. X ) -> F e. ( J Homeo J ) )
+        $=
+      ( ctgp wcel coppg cfv chmeo co eqid oppgtgp cmpt cplusg cv mpteq2i eqtr4i
+      oppgplus oppgbas oppgtopn tgplacthmeo sylan ) ELMENOZLMBGMDFFPQMEUJUJRZSA
+      BUJUAOZDUJFGDAGAUBZBCQZTAGBUMULQZTHAGUOUNCULEUJBUMJUKULRZUEUCUDGEUJUKIUFU
+      PEFUJUKKUGUHUI $.
+  $}
+
+  ${
+    $d x A $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x .+ $.
+    tgplactopn.1 $e |- F = ( x e. X |-> ( A .+ x ) ) $.
+    tgplactopn.2 $e |- X = ( Base ` G ) $.
+    tgplactopn.3 $e |- .+ = ( +g ` G ) $.
+    tgplactopn.4 $e |- J = ( TopOpen ` G ) $.
+    $( A left translate of an open set in a topological group is open.
+       Ported from theorem "IsOpen.leftCoset" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgplactopn $p |- ( ( G e. TopGrp /\ A e. X /\ U e. J ) -> ( F " U ) e.
+        J ) $=
+      ( ctgp wcel w3a chmeo co cima tgplacthmeo 3adant3 simp3 hmeoima syl2anc )
+      FMNZBHNZDGNZOEGGPQNZUFEDRGNUDUEUGUFABCEFGHIJKLSTUDUEUFUADEGGUBUC $.
+  $}
+
+  ${
+    $d x A $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x .+ $.
+    tgplactcld.1 $e |- F = ( x e. X |-> ( A .+ x ) ) $.
+    tgplactcld.2 $e |- X = ( Base ` G ) $.
+    tgplactcld.3 $e |- .+ = ( +g ` G ) $.
+    tgplactcld.4 $e |- J = ( TopOpen ` G ) $.
+    $( A left translate of a closed set in a topological group is closed.
+       Ported from theorem "IsClosed.leftCoset" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgplactcld $p |- ( ( G e. TopGrp /\ A e. X /\ S e. ( Clsd ` J ) ) -> (
+        F " S ) e. ( Clsd ` J ) ) $=
+      ( ctgp wcel ccld cfv w3a cima simp3 chmeo co cuni wss tgplacthmeo 3adant3
+      wb eqid cldss syl hmeocld syl2anc mpbid ) FMNZBHNZDGOPZNZQZUPEDRUONZUMUNU
+      PSZUQEGGTUANZDGUBZUCZUPURUFUMUNUTUPABCEFGHIJKLUDUEUQUPVBUSDGVAVAUGZUHUIDE
+      GGVAVCUJUKUL $.
+  $}
+
+  ${
+    $d x A $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x .+ $.
+    tgpractopn.1 $e |- F = ( x e. X |-> ( x .+ A ) ) $.
+    tgpractopn.2 $e |- X = ( Base ` G ) $.
+    tgpractopn.3 $e |- .+ = ( +g ` G ) $.
+    tgpractopn.4 $e |- J = ( TopOpen ` G ) $.
+    $( A right translate of an open set in a topological group is open.
+       Ported from theorem "IsOpen.rightCoset" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpractopn $p |- ( ( G e. TopGrp /\ A e. X /\ U e. J ) -> ( F " U ) e.
+        J ) $=
+      ( ctgp wcel w3a chmeo co cima tgpracthmeo 3adant3 simp3 hmeoima syl2anc )
+      FMNZBHNZDGNZOEGGPQNZUFEDRGNUDUEUGUFABCEFGHIJKLSTUDUEUFUADEGGUBUC $.
+  $}
+
+  ${
+    $d x A $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x .+ $.
+    tgpractcld.1 $e |- F = ( x e. X |-> ( x .+ A ) ) $.
+    tgpractcld.2 $e |- X = ( Base ` G ) $.
+    tgpractcld.3 $e |- .+ = ( +g ` G ) $.
+    tgpractcld.4 $e |- J = ( TopOpen ` G ) $.
+    $( A right translate of a closed set in a topological group is closed.
+       Ported from theorem "IsClosed.rightCoset" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpractcld $p |- ( ( G e. TopGrp /\ A e. X /\ S e. ( Clsd ` J ) ) -> (
+        F " S ) e. ( Clsd ` J ) ) $=
+      ( ctgp wcel ccld cfv w3a cima simp3 chmeo co cuni wss tgpracthmeo 3adant3
+      wb eqid cldss syl hmeocld syl2anc mpbid ) FMNZBHNZDGOPZNZQZUPEDRUONZUMUNU
+      PSZUQEGGTUANZDGUBZUCZUPURUFUMUNUTUPABCEFGHIJKLUDUEUQUPVBUSDGVAVAUGZUHUIDE
+      GGVAVCUJUKUL $.
+  $}
+
+  ${
+    $d x A $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x .+ $.
+    tgplactcls.1 $e |- F = ( x e. X |-> ( A .+ x ) ) $.
+    tgplactcls.2 $e |- X = ( Base ` G ) $.
+    tgplactcls.3 $e |- .+ = ( +g ` G ) $.
+    tgplactcls.4 $e |- J = ( TopOpen ` G ) $.
+    $( The closure of a left translate is the left translate of the closure,
+       in a topological group.  Ported from theorem "closure__smul" in Lean's
+       Mathlib (Mathlib.Topology.Algebra.ConstMulAction).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tgplactcls $p |- ( ( G e. TopGrp /\ A e. X /\ S C_ X ) -> ( ( cls ` J )
+        ` ( F " S ) ) = ( F " ( ( cls ` J ) ` S ) ) ) $=
+      ( ctgp wcel wss w3a cima cfv wceq syl chmeo co cuni ccl tgplacthmeo simp3
+      3adant3 ctopon simp1 tgptopon toponuni sseqtrd eqid hmeocls syl2anc ) FMN
+      ZBHNZDHOZPZEGGUAUBNZDGUCZOEDQGUDRZREDVBRQSUPUQUTURABCEFGHIJKLUEUGUSDHVAUP
+      UQURUFUSGHUHRNZHVASUSUPVCUPUQURUIFGHLJUJTHGUKTULDEGGVAVAUMUNUO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x .+ $.
+    tgplactntr.1 $e |- F = ( x e. X |-> ( A .+ x ) ) $.
+    tgplactntr.2 $e |- X = ( Base ` G ) $.
+    tgplactntr.3 $e |- .+ = ( +g ` G ) $.
+    tgplactntr.4 $e |- J = ( TopOpen ` G ) $.
+    $( The interior of a left translate is the left translate of the
+       interior, in a topological group.  Ported from theorem "interior__smul"
+       in Lean's Mathlib (Mathlib.Topology.Algebra.ConstMulAction).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tgplactntr $p |- ( ( G e. TopGrp /\ A e. X /\ S C_ X ) -> ( ( int ` J )
+        ` ( F " S ) ) = ( F " ( ( int ` J ) ` S ) ) ) $=
+      ( ctgp wcel wss w3a cima cfv wceq syl chmeo co cuni cnt tgplacthmeo simp3
+      3adant3 ctopon simp1 tgptopon toponuni sseqtrd eqid hmeontr syl2anc ) FMN
+      ZBHNZDHOZPZEGGUAUBNZDGUCZOEDQGUDRZREDVBRQSUPUQUTURABCEFGHIJKLUEUGUSDHVAUP
+      UQURUFUSGHUHRNZHVASUSUPVCUPUQURUIFGHLJUJTHGUKTULDEGGVAVAUMUNUO $.
+  $}
+
+  ${
+    tgpinvopn.j $e |- J = ( TopOpen ` G ) $.
+    tgpinvopn.i $e |- I = ( invg ` G ) $.
+    $( The image of an open set under inversion in a topological group is
+       open.  Ported from theorem "IsOpen.inv" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.ContinuousInv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tgpinvopn $p |- ( ( G e. TopGrp /\ U e. J ) -> ( I " U ) e. J ) $=
+      ( ctgp wcel chmeo co cima grpinvhmeo hmeoima sylan ) BGHCDDIJHADHCAKDHBCD
+      EFLACDDMN $.
+  $}
+
+  ${
+    tgpinvcld.j $e |- J = ( TopOpen ` G ) $.
+    tgpinvcld.i $e |- I = ( invg ` G ) $.
+    $( The image of a closed set under inversion in a topological group is
+       closed.  Ported from theorem "IsClosed.inv" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.ContinuousInv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tgpinvcld $p |- ( ( G e. TopGrp /\ S e. ( Clsd ` J ) ) -> ( I " S ) e.
+        ( Clsd ` J ) ) $=
+      ( ctgp wcel ccld cfv wa cima simpr chmeo co cuni wss wb simpl syl hmeocld
+      grpinvhmeo eqid cldss syl2anc mpbid ) BGHZADIJZHZKZUICALUHHZUGUIMZUJCDDNO
+      HZADPZQZUIUKRUJUGUMUGUISBCDEFUBTUJUIUOULADUNUNUCZUDTACDDUNUPUAUEUF $.
+  $}
+
+  ${
+    tgpinvcls.j $e |- J = ( TopOpen ` G ) $.
+    tgpinvcls.i $e |- I = ( invg ` G ) $.
+    tgpinvcls.x $e |- X = ( Base ` G ) $.
+    $( The image of the closure of a set under inversion in a topological
+       group is the closure of its image.  Ported from theorem "inv__closure"
+       in Lean's Mathlib (Mathlib.Topology.Algebra.Group.ContinuousInv).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpinvcls $p |- ( ( G e. TopGrp /\ S C_ X ) -> ( I " ( ( cls ` J ) ` S
+        ) ) = ( ( cls ` J ) ` ( I " S ) ) ) $=
+      ( ctgp wcel wss wa cima ccl cfv chmeo co cuni wceq syl simpl simpr ctopon
+      grpinvhmeo tgptopon toponuni sseqtrd eqid hmeocls syl2anc eqcomd ) BIJZAE
+      KZLZCAMDNOZOZCAUOOMZUNCDDPQJZADRZKUPUQSUNULURULUMUAZBCDFGUDTUNAEUSULUMUBU
+      NDEUCOJZEUSSUNULVAUTBDEFHUETEDUFTUGACDDUSUSUHUIUJUK $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y G $.
+    $d x y J $.
+    $d x y X $.
+    $d x .- $.
+    tgpsubrhmeo.1 $e |- F = ( x e. X |-> ( x .- A ) ) $.
+    tgpsubrhmeo.2 $e |- X = ( Base ` G ) $.
+    tgpsubrhmeo.3 $e |- .- = ( -g ` G ) $.
+    tgpsubrhmeo.4 $e |- J = ( TopOpen ` G ) $.
+    $( Subtracting a fixed element on the right is a homeomorphism from a
+       topological group to itself.  Compare ~ tgpracthmeo .  Ported from
+       theorem "Homeomorph.divRight" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tgpsubrhmeo $p |- ( ( G e. TopGrp /\ A e. X ) -> F e. ( J Homeo J ) )
+        $=
+      ( ctgp wcel wa cv cminusg cfv co cmpt eqid cplusg chmeo grpsubval adantll
+      wceq ancoms mpteq2dva eqtrid simpl cgrp tgpgrp grpinvcl sylan tgpracthmeo
+      syl2anc eqeltrd ) DLMZBGMZNZCAGAOZBDPQZQZDUAQZRZSZEEUBRZUSCAGUTBFRZSVEHUS
+      AGVGVDURUTGMZVGVDUEZUQVHURVIGVCDVAFUTBIVCTZVATZJUCUFUDUGUHUSUQVBGMZVEVFMU
+      QURUIUQDUJMURVLDUKGDVABIVKULUMAVBVCVEDEGVETIVJKUNUOUP $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y G $.
+    $d x y J $.
+    $d x y X $.
+    $d x .- $.
+    tgpsublhmeo.1 $e |- F = ( x e. X |-> ( A .- x ) ) $.
+    tgpsublhmeo.2 $e |- X = ( Base ` G ) $.
+    tgpsublhmeo.3 $e |- .- = ( -g ` G ) $.
+    tgpsublhmeo.4 $e |- J = ( TopOpen ` G ) $.
+    $( Subtracting from a fixed element is a homeomorphism from a
+       topological group to itself.  Ported from theorem "Homeomorph.divLeft"
+       in Lean's Mathlib (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpsublhmeo $p |- ( ( G e. TopGrp /\ A e. X ) -> F e. ( J Homeo J ) )
+        $=
+      ( vy ctgp wcel cv cfv co cmpt eqid syl cplusg cminusg ccom wceq grpsubval
+      chmeo adantll mpteq2dva eqtrid cgrp simpl tgpgrp grpinvcl grpinvf feqmptd
+      wa sylan eqidd oveq2 fmptco eqtr4d grpinvhmeo tgplacthmeo syl2anc eqeltrd
+      wf hmeoco ) DMNZBGNZUPZCLGBLOZDUAPZQZRZDUBPZUCZEEUFQZVJCAGBAOZVOPZVLQZRZV
+      PVJCAGBVRFQZRWAHVJAGWBVTVIVRGNZWBVTUDVHGVLDVOFBVRIVLSZVOSZJUEUGUHUIVJALGG
+      VSVMVTVOVNVJDUJNZWCVSGNVJVHWFVHVIUKZDULTZGDVOVRIWEUMUQVJAGGVOVJWFGGVOVFWH
+      GDVOIWEUNTUOVJVNURVKVSBVLUSUTVAVJVOVQNZVNVQNVPVQNVJVHWIWGDVOEKWEVBTLBVLVN
+      DEGVNSIWDKVCVOVNEEEVGVDVE $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y G $.
+    $d x y J $.
+    $d x y X $.
+    $d x .- $.
+    tgpsublcn.1 $e |- F = ( x e. X |-> ( A .- x ) ) $.
+    tgpsublcn.2 $e |- X = ( Base ` G ) $.
+    tgpsublcn.3 $e |- .- = ( -g ` G ) $.
+    tgpsublcn.4 $e |- J = ( TopOpen ` G ) $.
+    $( Subtracting from a fixed element is continuous in a topological
+       group.  Ported from theorem "continuous__div__left'" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tgpsublcn $p |- ( ( G e. TopGrp /\ A e. X ) -> F e. ( J Cn J ) ) $=
+      ( ctgp wcel wa chmeo co ccn tgpsublhmeo hmeocn syl ) DLMBGMNCEEOPMCEEQPMA
+      BCDEFGHIJKRCEEST $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y G $.
+    $d x y J $.
+    $d x y X $.
+    $d x .- $.
+    tgpsubrcn.1 $e |- F = ( x e. X |-> ( x .- A ) ) $.
+    tgpsubrcn.2 $e |- X = ( Base ` G ) $.
+    tgpsubrcn.3 $e |- .- = ( -g ` G ) $.
+    tgpsubrcn.4 $e |- J = ( TopOpen ` G ) $.
+    $( Subtracting a fixed element on the right is continuous in a
+       topological group.  Ported from theorem "continuous__div__right'" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpsubrcn $p |- ( ( G e. TopGrp /\ A e. X ) -> F e. ( J Cn J ) ) $=
+      ( ctgp wcel wa chmeo co ccn tgpsubrhmeo hmeocn syl ) DLMBGMNCEEOPMCEEQPMA
+      BCDEFGHIJKRCEEST $.
+  $}
+
+  ${
+    $d x G $.
+    $d x J $.
+    $d x K $.
+    $d x ph $.
+    $d x X $.
+    $d x I $.
+    tgpcnmptinv.j $e |- J = ( TopOpen ` G ) $.
+    tgpcnmptinv.i $e |- I = ( invg ` G ) $.
+    tgpcnmptinv.g $e |- ( ph -> G e. TopGrp ) $.
+    tgpcnmptinv.k $e |- ( ph -> K e. ( TopOn ` X ) ) $.
+    tgpcnmptinv.a $e |- ( ph -> ( x e. X |-> A ) e. ( K Cn J ) ) $.
+    $( The pointwise inverse of a continuous function into a topological
+       group is continuous.  Compare ~ cnmpt1plusg .  Ported from theorem
+       "Continuous.inv" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpcnmptinv $p |- ( ph -> ( x e. X |-> ( I ` A ) ) e. ( K Cn J ) ) $=
+      ( ctgp wcel ccn co tgpinv syl cnmpt11f ) ABCEGFFHLMADNOEFFPQOKDEFIJRST $.
+  $}
+
+  ${
+    $d x G $.
+    $d x J $.
+    $d x K $.
+    $d x ph $.
+    $d x X $.
+    $d x .- $.
+    tgpcnmptsub.j $e |- J = ( TopOpen ` G ) $.
+    tgpcnmptsub.m $e |- .- = ( -g ` G ) $.
+    tgpcnmptsub.g $e |- ( ph -> G e. TopGrp ) $.
+    tgpcnmptsub.k $e |- ( ph -> K e. ( TopOn ` X ) ) $.
+    tgpcnmptsub.a $e |- ( ph -> ( x e. X |-> A ) e. ( K Cn J ) ) $.
+    tgpcnmptsub.b $e |- ( ph -> ( x e. X |-> B ) e. ( K Cn J ) ) $.
+    $( The pointwise difference of two continuous functions into a
+       topological group is continuous.  Compare ~ cnmpt1plusg .  Ported from
+       theorem "Continuous.div'" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpcnmptsub $p |- ( ph -> ( x e. X |-> ( A .- B ) ) e. ( K Cn J ) ) $=
+      ( ctgp wcel ctx co ccn tgpsubcn syl cnmpt12f ) ABCDHGFFFIMNOAEPQHFFRSFTSQ
+      LEFHJKUAUBUC $.
+  $}
+
+  ${
+    $d x y G $.
+    $d x y J $.
+    $d x y K $.
+    $d x y ph $.
+    $d x y X $.
+    $d x y N $.
+    $d x y .x. $.
+    $d y A $.
+    tmdcnmptmulg.j $e |- J = ( TopOpen ` G ) $.
+    tmdcnmptmulg.t $e |- .x. = ( .g ` G ) $.
+    tmdcnmptmulg.g $e |- ( ph -> G e. TopMnd ) $.
+    tmdcnmptmulg.k $e |- ( ph -> K e. ( TopOn ` X ) ) $.
+    tmdcnmptmulg.n $e |- ( ph -> N e. NN0 ) $.
+    tmdcnmptmulg.a $e |- ( ph -> ( x e. X |-> A ) e. ( K Cn J ) ) $.
+    $( A fixed multiple of a continuous function into a topological monoid
+       is continuous.  Compare ~ tmdmulg .  Ported from theorem
+       "Continuous.pow" in Lean's Mathlib (Mathlib.Topology.Algebra.Monoid).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmdcnmptmulg $p |- ( ph -> ( x e. X |-> ( N .x. A ) ) e. ( K Cn J ) )
+        $=
+      ( vy cv co cfv wcel cbs ctmd ctopon eqid tmdtopon syl cn0 tmdmulg syl2anc
+      cmpt ccn oveq2 cnmpt11 ) ABPCHPQZDRZHCDRGFFIEUASZMOAEUBTZFUPUCSTLEFUPJUPU
+      DZUEUFAUQHUGTPUPUOUJFFUKRTLNPUPDEFHJKURUHUIUNCHDULUM $.
+  $}
+
+  ${
+    $d x y G $.
+    $d x y J $.
+    $d x y K $.
+    $d x y ph $.
+    $d x y X $.
+    $d x y N $.
+    $d x y .x. $.
+    $d y A $.
+    tgpcnmptmulg.j $e |- J = ( TopOpen ` G ) $.
+    tgpcnmptmulg.t $e |- .x. = ( .g ` G ) $.
+    tgpcnmptmulg.g $e |- ( ph -> G e. TopGrp ) $.
+    tgpcnmptmulg.k $e |- ( ph -> K e. ( TopOn ` X ) ) $.
+    tgpcnmptmulg.n $e |- ( ph -> N e. ZZ ) $.
+    tgpcnmptmulg.a $e |- ( ph -> ( x e. X |-> A ) e. ( K Cn J ) ) $.
+    $( An integer multiple of a continuous function into a topological group
+       is continuous.  Compare ~ tgpmulg .  Ported from theorem
+       "Continuous.zpow" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.ZPow).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tgpcnmptmulg $p |- ( ph -> ( x e. X |-> ( N .x. A ) ) e. ( K Cn J ) )
+        $=
+      ( vy cv co cfv wcel cbs ctgp ctopon eqid tgptopon syl cz cmpt ccn tgpmulg
+      syl2anc oveq2 cnmpt11 ) ABPCHPQZDRZHCDRGFFIEUASZMOAEUBTZFUPUCSTLEFUPJUPUD
+      ZUEUFAUQHUGTPUPUOUHFFUIRTLNPUPDEFHJKURUJUKUNCHDULUM $.
+  $}
+
+  ${
     $d x y G $.  $d x y H $.  $d x y S $.
     subgtgp.h $e |- H = ( G |`s S ) $.
     $( A submonoid of a topological monoid is a topological monoid.

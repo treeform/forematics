@@ -319001,6 +319001,35 @@ shown that these definitions are actually equivalent. $)
   $}
 
   ${
+    $d x F $.
+    $d x L $.
+    $d x S $.
+    $d x W $.
+    $d x .0. $.
+    lindfima0.z $e |- .0. = ( 0g ` W ) $.
+    lindfima0.l $e |- L = ( Scalar ` W ) $.
+    $( If the restriction of a family to a set is linearly independent in a
+       module over a nonzero ring, zero is not in the image of the set.
+       Compare ~ lindfn0 .  Ported from theorem
+       "LinearIndepOn.zero__notMem__image" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.LinearIndependent.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lindfima0 $p |- ( ( ( W e. LMod /\ L e. NzRing ) /\ ( F |` S ) LIndF W
+        ) -> -. .0. e. ( F " S ) ) $=
+      ( vx clmod wcel cnzr wa cres clindf wbr crn cfv adantr simpr syl cima cdm
+      cv wceq wrex wne simpl lindfn0 syl3anc neneqd nrexdv wfn wb cbs wf simpll
+      eqid lindff syl2anc ffn fvelrnb mtbird df-ima eleq2i sylnibr ) DIJZCKJZLZ
+      BAMZDNOZLZEVIPZJZEBAUAZJVKVMHUCZVIQZEUDZHVIUBZUEZVKVQHVRVKVOVRJZLZVPEWAVH
+      VJVTVPEUFVKVHVTVHVJUGRVKVJVTVHVJSZRVKVTSVOVICDEFGUHUIUJUKVKVIVRULZVMVSUMV
+      KVRDUNQZVIUOZWCVKVJVFWEWBVFVGVJUPWDVIDIWDUQURUSVRWDVIUTTHVREVIVATVBVNVLEB
+      AVCVDVE $.
+  $}
+
+  ${
     $d K k x $.  $d W k x $.  $d X k x $.
     islbs4.b $e |- B = ( Base ` W ) $.
     islbs4.j $e |- J = ( LBasis ` W ) $.

@@ -331265,6 +331265,56 @@ $)
   $}
 
   ${
+    $d i j A $.
+    $d i j B $.
+    $d i j D $.
+    $d i j N $.
+    $d i j R $.
+    $d i j X $.
+    dmattpos.a $e |- A = ( N Mat R ) $.
+    dmattpos.b $e |- B = ( Base ` A ) $.
+    dmattpos.d $e |- D = ( N DMat R ) $.
+    $( A diagonal matrix is its own transpose.  Mathlib states this for the
+       diagonal matrix built from a vector, here it is stated for the members
+       of ` ( N DMat R ) ` .  Ported from theorem "Matrix.diagonal__transpose"
+       in Lean's Mathlib (Mathlib.Data.Matrix.Diagonal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dmattpos $p |- ( ( N e. Fin /\ R e. Ring /\ X e. D ) -> tpos X = X ) $=
+      ( vi vj wcel crg w3a wceq cv co wral wa syl2anc ctpos ovtpos oveq2 eqtr4d
+      cfn oveq1 adantl wne c0g cfv simpll simplrr simplrl simpr necomd dmatelnd
+      3jca eqid pm2.61dane ralrimivva wb simp3 wi simp1 simp2 dmatmat mattposcl
+      eqtrid mpd syl eqmat mpbird ) EUELZDMLZFCLZNZFUAZFOZJPZKPZVQQZVSVTFQZOZKE
+      RJERZVPWCJKEEVPVSELZVTELZSZSZWAVTVSFQZWBVSVTFUBWHWIWBOZVSVTVSVTOZWJWHWKWI
+      VTVTFQWBVSVTVTFUCVSVTVTFUFUDUGWHVSVTUHZSZWIDUIUJZWBWMVPWFWEVTVSUHZNWIWNOV
+      PWGWLUKZWMWFWEWOVPWEWFWLULZVPWEWFWLUMZWMVSVTWHWLUNZUOUQABCDVTVSEFWNGHWNUR
+      ZIUPTWMVPWEWFWLNWBWNOWPWMWEWFWLWRWQWSUQABCDVSVTEFWNGHWTIUPTUDUSVHUTVPVQBL
+      ZFBLZVRWDVAVPXBXAVPVOXBVMVNVOVBVPVMVNVOXBVCVMVNVOVDVMVNVOVEABCDFEMWNGHWTI
+      VFTVIZABDFEGHVGVJXCABDJKEVQFGHVKTVL $.
+  $}
+
+  ${
+    scmattpos.a $e |- A = ( N Mat R ) $.
+    scmattpos.b $e |- B = ( Base ` A ) $.
+    scmattpos.s $e |- S = ( N ScMat R ) $.
+    $( A scalar matrix is its own transpose, a consequence of ~ dmattpos and
+       ~ scmatdmat .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    scmattpos $p |- ( ( N e. Fin /\ R e. Ring /\ M e. S ) -> tpos M = M )
+        $=
+      ( cfn wcel crg w3a cdmat co ctpos wceq simp1 cfv eqid simp2 simp3 cbs c0g
+      wi scmatdmat syl2anc mpd dmattpos syl3anc ) FJKZCLKZEDKZMZUKULEFCNOZKZEPE
+      QUKULUMRZUKULUMUAZUNUMUPUKULUMUBUNUKULUMUPUEUQURABUOCDCUCSZEFCUDSZGHUSTUT
+      TIUOTZUFUGUHABUOCFEGHVAUIUJ $.
+  $}
+
+  ${
     $d A c e $.  $d C c e $.  $d K c e $.  $d N c e $.  $d R c e $.  $d S c $.
     $d X c e $.  $d .* c e $.
     smatvscl.k $e |- K = ( Base ` R ) $.

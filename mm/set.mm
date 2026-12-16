@@ -260136,6 +260136,387 @@ $)
   $}
 
   ${
+    mndcomaddr.b $e |- B = ( Base ` G ) $.
+    mndcomaddr.p $e |- .+ = ( +g ` G ) $.
+    $( If an element of a monoid commutes with two elements, it commutes
+       with their sum.  Compare ~ cntzsubm .  Ported from theorem
+       "Commute.mul__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndcomaddr $p |- ( ( G e. Mnd /\ ( X e. B /\ Y e. B /\ Z e. B ) /\ ( (
+        X .+ Y ) = ( Y .+ X ) /\ ( X .+ Z ) = ( Z .+ X ) ) ) -> ( X .+ ( Y .+ Z
+        ) ) = ( ( Y .+ Z ) .+ X ) ) $=
+      ( cmnd wcel w3a co wceq wa simp1 simp21 simp22 simp23 simp3l mnd12g eqtrd
+      simp3r oveq2d mndass syl13anc eqtr4d ) CIJZDAJZEAJZFAJZKZDEBLEDBLMZDFBLZF
+      DBLZMZNZKZDEFBLZBLZEUNBLZURDBLZUQUSEUMBLUTUQABCDEFGHUGUKUPOZUGUHUIUJUPPZU
+      GUHUIUJUPQZUGUHUIUJUPRZUGUKULUOSTUQUMUNEBUGUKULUOUBUCUAUQUGUIUJUHVAUTMVBV
+      DVEVCABCEFDGHUDUEUF $.
+  $}
+
+  ${
+    mndcomaddl.b $e |- B = ( Base ` G ) $.
+    mndcomaddl.p $e |- .+ = ( +g ` G ) $.
+    $( If two elements of a monoid commute with a third, so does their sum.
+       Compare ~ mndcomaddr .  Ported from theorem "Commute.mul__left" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mndcomaddl $p |- ( ( G e. Mnd /\ ( X e. B /\ Y e. B /\ Z e. B ) /\ ( (
+        X .+ Z ) = ( Z .+ X ) /\ ( Y .+ Z ) = ( Z .+ Y ) ) ) -> ( ( X .+ Y ) .+
+        Z ) = ( Z .+ ( X .+ Y ) ) ) $=
+      ( cmnd wcel w3a co wceq wa simp1 simp23 simp21 simp22 3jca eqcomd jca syl
+      simp3l simp3r mndcomaddr ) CIJZDAJZEAJZFAJZKZDFBLZFDBLZMZEFBLZFEBLZMZNZKZ
+      FDEBLZBLZUSFBLZURUFUIUGUHKZULUKMZUOUNMZNZKUTVAMURUFVBVEUFUJUQOURUIUGUHUFU
+      GUHUIUQPUFUGUHUIUQQUFUGUHUIUQRSURVCVDURUKULUFUJUMUPUCTURUNUOUFUJUMUPUDTUA
+      SABCFDEGHUEUBT $.
+  $}
+
+  ${
+    grpcominvrb.b $e |- B = ( Base ` G ) $.
+    grpcominvrb.p $e |- .+ = ( +g ` G ) $.
+    grpcominvrb.i $e |- I = ( invg ` G ) $.
+    $( An element of a group commutes with the inverse of a second element
+       exactly when it commutes with the second element.  One direction is ~
+       grpcominv1 .  Ported from theorem "Commute.inv__right__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpcominvrb $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .+ ( I `
+        Y ) ) = ( ( I ` Y ) .+ X ) <-> ( X .+ Y ) = ( Y .+ X ) ) ) $=
+      ( wcel cfv co wceq wa syl2anc subginvcl sylan ex wb syl ccntz simp1 simp3
+      cgrp w3a grpinvinv adantr csubg simp2 snssd eqid cntzsubg eqeltrrd impbid
+      csn wss elcntzsn grpinvcl ibar bitr4d 3bitr3d eqcom 3bitr4g ) CUDJZEAJZFA
+      JZUEZFDKZEBLZEVHBLZMZFEBLZEFBLZMZVJVIMVMVLMVGVHEUOZCUAKZKZJZFVQJZVKVNVGVR
+      VSVGVRVSVGVRNVHDKZFVQVGVTFMZVRVGVDVFWAVDVEVFUBZVDVEVFUCZACDFGIUFOUGVGVQCU
+      HKJZVRVTVQJVGVDVOAUPWDWBVGEAVDVEVFUIZUJAVOCVPGVPUKZULOZVQCDVHIPQUMRVGVSVR
+      VGWDVSVRWGVQCDFIPQRUNVGVRVHAJZVKNZVKVGVEVRWISWEABCVHEVPGHWFUQTVGWHVKWISVG
+      VDVFWHWBWCACDFGIUROWHVKUSTUTVGVSVFVNNZVNVGVEVSWJSWEABCFEVPGHWFUQTVGVFVNWJ
+      SWCVFVNUSTUTVAVJVIVBVMVLVBVC $.
+  $}
+
+  ${
+    grpcominvlb.b $e |- B = ( Base ` G ) $.
+    grpcominvlb.p $e |- .+ = ( +g ` G ) $.
+    grpcominvlb.i $e |- I = ( invg ` G ) $.
+    $( The inverse of an element of a group commutes with a second element
+       exactly when the element does.  One direction is ~ grpcominv2 .  Ported
+       from theorem "Commute.inv__left__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcominvlb $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( ( I ` X )
+        .+ Y ) = ( Y .+ ( I ` X ) ) <-> ( X .+ Y ) = ( Y .+ X ) ) ) $=
+      ( cgrp wcel w3a cfv co wceq wb grpcominvrb 3com23 eqcom 3bitr4g ) CJKZEAK
+      ZFAKZLFEDMZBNZUDFBNZOZFEBNZEFBNZOZUFUEOUIUHOUAUCUBUGUJPABCDFEGHIQRUFUESUI
+      UHST $.
+  $}
+
+  ${
+    grpcominvinvb.b $e |- B = ( Base ` G ) $.
+    grpcominvinvb.p $e |- .+ = ( +g ` G ) $.
+    grpcominvinvb.i $e |- I = ( invg ` G ) $.
+    $( The inverses of two elements of a group commute exactly when the
+       elements do.  Ported from theorem "Commute.inv__inv__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpcominvinvb $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( ( I ` X )
+        .+ ( I ` Y ) ) = ( ( I ` Y ) .+ ( I ` X ) ) <-> ( X .+ Y ) = ( Y .+ X )
+        ) ) $=
+      ( cgrp wcel w3a cfv co wceq wb simp1 simp2 simp3 grpinvcl syl2anc syl3anc
+      grpcominvlb grpcominvrb bitrd ) CJKZEAKZFAKZLZEDMZFDMZBNUKUJBNOZEUKBNUKEB
+      NOZEFBNFEBNOUIUFUGUKAKZULUMPUFUGUHQZUFUGUHRUIUFUHUNUOUFUGUHSACDFGITUAABCD
+      EUKGHIUCUBABCDEFGHIUDUE $.
+  $}
+
+  ${
+    grpaddinvcom.b $e |- B = ( Base ` G ) $.
+    grpaddinvcom.p $e |- .+ = ( +g ` G ) $.
+    grpaddinvcom.i $e |- I = ( invg ` G ) $.
+    $( An element of a group commutes with its inverse.  Ported from theorem
+       "Commute.inv__right__self" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpaddinvcom $p |- ( ( G e. Grp /\ X e. B ) -> ( X .+ ( I ` X ) ) = ( (
+        I ` X ) .+ X ) ) $=
+      ( cgrp wcel wa cfv co c0g eqid grprinv grplinv eqtr4d ) CIJEAJKEEDLZBMCNL
+      ZSEBMABCDETFGTOZHPABCDETFGUAHQR $.
+  $}
+
+  ${
+    grpmulgcomr.b $e |- B = ( Base ` G ) $.
+    grpmulgcomr.t $e |- .x. = ( .g ` G ) $.
+    grpmulgcomr.p $e |- .+ = ( +g ` G ) $.
+    $( If two elements of a group commute, the first commutes with every
+       integer multiple of the second.  Compare ~ mndmulgcomr .  Ported from
+       theorem "Commute.zpow__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpmulgcomr $p |- ( ( G e. Grp /\ ( N e. ZZ /\ X e. B /\ Y e. B ) /\ (
+        X .+ Y ) = ( Y .+ X ) ) -> ( X .+ ( N .x. Y ) ) = ( ( N .x. Y ) .+ X )
+        ) $=
+      ( wcel w3a co wceq cfv wa eqcomd wb elcntzsn syl cgrp csn ccntz csubg wss
+      cz simp1 simp22 snssd eqid cntzsubg syl2anc simp21 simp23 simp3 mpbir2and
+      subgmulgcl syl3anc mpbid simprd ) DUAKZEUFKZFAKZGAKZLZFGBMZGFBMZNZLZEGCMZ
+      FBMZFVJBMZVIVJAKZVKVLNZVIVJFUBZDUCOZOZKZVMVNPZVIVQDUDOKZVBGVQKZVRVIVAVOAU
+      EVTVAVEVHUGVIFAVAVBVCVDVHUHZUIAVODVPHVPUJZUKULVAVBVCVDVHUMVIWAVDVGVFNZVAV
+      BVCVDVHUNVIVFVGVAVEVHUOQVIVCWAVDWDPRWBABDGFVPHJWCSTUPVQCDEGIUQURVIVCVRVSR
+      WBABDVJFVPHJWCSTUSUTQ $.
+  $}
+
+  ${
+    grpmulgcoml.b $e |- B = ( Base ` G ) $.
+    grpmulgcoml.t $e |- .x. = ( .g ` G ) $.
+    grpmulgcoml.p $e |- .+ = ( +g ` G ) $.
+    $( If two elements of a group commute, every integer multiple of the
+       first commutes with the second.  Compare ~ mndmulgcoml .  Ported from
+       theorem "Commute.zpow__left" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpmulgcoml $p |- ( ( G e. Grp /\ ( N e. ZZ /\ X e. B /\ Y e. B ) /\ (
+        X .+ Y ) = ( Y .+ X ) ) -> ( ( N .x. X ) .+ Y ) = ( Y .+ ( N .x. X ) )
+        ) $=
+      ( cgrp wcel cz w3a co wceq simp1 simp21 simp23 eqcomd simp22 grpmulgcomr
+      simp3 syl131anc ) DKLZEMLZFALZGALZNZFGBOZGFBOZPZNZGEFCOZBOZUNGBOZUMUEUFUH
+      UGUKUJPUOUPPUEUIULQUEUFUGUHULRUEUFUGUHULSUEUFUGUHULUAUMUJUKUEUIULUCTABCDE
+      GFHIJUBUDT $.
+  $}
+
+  ${
+    grpmulgcom2.b $e |- B = ( Base ` G ) $.
+    grpmulgcom2.t $e |- .x. = ( .g ` G ) $.
+    grpmulgcom2.p $e |- .+ = ( +g ` G ) $.
+    $( If two elements of a group commute, so do any integer multiples of
+       them.  Compare ~ mndmulgcom2 and ~ mulgcom .  Ported from theorem
+       "Commute.zpow__zpow" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpmulgcom2 $p |- ( ( ( G e. Grp /\ ( M e. ZZ /\ N e. ZZ ) /\ ( X e. B
+        /\ Y e. B ) ) /\ ( X .+ Y ) = ( Y .+ X ) ) -> ( ( M .x. X ) .+ ( N .x.
+        Y ) ) = ( ( N .x. Y ) .+ ( M .x. X ) ) ) $=
+      ( cgrp wcel cz wa w3a co wceq simpl1 syl131anc simpl2r mulgcl grpmulgcoml
+      simpl2l simpl3l syl3anc simpl3r simpr grpmulgcomr ) DLMZENMZFNMZOZGAMZHAM
+      ZOZPZGHBQHGBQRZOZUJULEGCQZAMZUOUTHBQHUTBQRZUTFHCQZBQVCUTBQRUJUMUPURSZUKUL
+      UJUPURUAUSUJUKUNVAVDUKULUJUPURUDZUNUOUJUMURUEZACDEGIJUBUFUNUOUJUMURUGZUSU
+      JUKUNUOURVBVDVEVFVGUQURUHABCDEGHIJKUCTABCDFUTHIJKUIT $.
+  $}
+
+  ${
+    grpcomcan1.b $e |- B = ( Base ` G ) $.
+    grpcomcan1.p $e |- .+ = ( +g ` G ) $.
+    grpcomcan1.i $e |- I = ( invg ` G ) $.
+    $( Cancellation law for commuting elements of a group.  Compare ~
+       grppncan .  Ported from theorem "Commute.mul__inv__cancel" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpcomcan1 $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B ) /\ ( X .+ Y ) = (
+        Y .+ X ) ) -> ( ( X .+ Y ) .+ ( I ` X ) ) = Y ) $=
+      ( cgrp wcel wa co wceq w3a cfv c0g simp3 oveq1d syl2anc grpinvcl syl13anc
+      simp1 simp2r simp2l grpass eqid grprinv oveq2d 3eqtrd grprid eqtrd ) CJKZ
+      EAKZFAKZLZEFBMZFEBMZNZOZUQEDPZBMZFCQPZBMZFUTVBURVABMZFEVABMZBMZVDUTUQURVA
+      BUMUPUSRSUTUMUOUNVAAKZVEVGNUMUPUSUCZUMUNUOUSUDZUMUNUOUSUEZUTUMUNVHVIVKACD
+      EGIUATABCFEVAGHUFUBUTVFVCFBUTUMUNVFVCNVIVKABCDEVCGHVCUGZIUHTUIUJUTUMUOVDF
+      NVIVJABCFVCGHVLUKTUL $.
+  $}
+
+  ${
+    grpcomcan2.b $e |- B = ( Base ` G ) $.
+    grpcomcan2.p $e |- .+ = ( +g ` G ) $.
+    grpcomcan2.i $e |- I = ( invg ` G ) $.
+    $( Cancellation law for commuting elements of a group.  Compare ~
+       grpcomcan1 .  Ported from theorem "Commute.mul__inv__cancel__assoc" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpcomcan2 $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B ) /\ ( X .+ Y ) = (
+        Y .+ X ) ) -> ( X .+ ( Y .+ ( I ` X ) ) ) = Y ) $=
+      ( cgrp wcel wa co wceq w3a cfv simp1 simp2l simp2r grpinvcl grpass eqtr3d
+      syl2anc syl13anc grpcomcan1 ) CJKZEAKZFAKZLZEFBMZFEBMNZOZUJEDPZBMZEFUMBMB
+      MZFULUFUGUHUMAKZUNUONUFUIUKQZUFUGUHUKRZUFUGUHUKSULUFUGUPUQURACDEGITUCABCE
+      FUMGHUAUDABCDEFGHIUEUB $.
+  $}
+
+  ${
+    grpcomcan3.b $e |- B = ( Base ` G ) $.
+    grpcomcan3.p $e |- .+ = ( +g ` G ) $.
+    grpcomcan3.i $e |- I = ( invg ` G ) $.
+    $( Cancellation law for commuting elements of a group.  Compare ~
+       grpcomcan1 .  Ported from theorem "Commute.inv__mul__cancel" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpcomcan3 $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B ) /\ ( X .+ Y ) = (
+        Y .+ X ) ) -> ( ( ( I ` X ) .+ Y ) .+ X ) = Y ) $=
+      ( cgrp wcel wa co wceq w3a cfv syl2anc grpass syl13anc eqtrd simp1 simp2l
+      c0g grpinvcl simp2r simp3 eqcomd oveq2d eqtr4d eqid grplinv oveq1d grplid
+      ) CJKZEAKZFAKZLZEFBMZFEBMZNZOZEDPZFBMEBMZCUCPZFBMZFVAVCVBEBMZFBMZVEVAVCVB
+      URBMZVGVAVCVBUSBMZVHVAUNVBAKZUPUOVCVINUNUQUTUAZVAUNUOVJVKUNUOUPUTUBZACDEG
+      IUDQZUNUOUPUTUEZVLABCVBFEGHRSVAUSURVBBVAURUSUNUQUTUFUGUHTVAUNVJUOUPVGVHNV
+      KVMVLVNABCVBEFGHRSUIVAVFVDFBVAUNUOVFVDNVKVLABCDEVDGHVDUJZIUKQULTVAUNUPVEF
+      NVKVNABCFVDGHVOUMQT $.
+  $}
+
+  ${
+    grpcomcan4.b $e |- B = ( Base ` G ) $.
+    grpcomcan4.p $e |- .+ = ( +g ` G ) $.
+    grpcomcan4.i $e |- I = ( invg ` G ) $.
+    $( Cancellation law for commuting elements of a group.  Compare ~
+       grpcomcan3 .  Ported from theorem "Commute.inv__mul__cancel__assoc" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Commute.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpcomcan4 $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B ) /\ ( X .+ Y ) = (
+        Y .+ X ) ) -> ( ( I ` X ) .+ ( Y .+ X ) ) = Y ) $=
+      ( cgrp wcel wa co wceq w3a cfv simp1 simp2l grpinvcl syl2anc grpcomcan3
+      simp2r grpass syl13anc eqtr3d ) CJKZEAKZFAKZLZEFBMFEBMZNZOZEDPZFBMEBMZUMU
+      JBMZFULUFUMAKZUHUGUNUONUFUIUKQZULUFUGUPUQUFUGUHUKRZACDEGISTUFUGUHUKUBURAB
+      CUMFEGHUCUDABCDEFGHIUAUE $.
+  $}
+
+  ${
+    grpcominvadd.b $e |- B = ( Base ` G ) $.
+    grpcominvadd.p $e |- .+ = ( +g ` G ) $.
+    grpcominvadd.i $e |- I = ( invg ` G ) $.
+    $( The inverse of a sum of two commuting elements of a group is the sum
+       of the inverses in the same order.  Compare ~ grpinvadd .  Ported from
+       theorem "Commute.mul__inv" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcominvadd $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B ) /\ ( X .+ Y ) =
+        ( Y .+ X ) ) -> ( I ` ( X .+ Y ) ) = ( ( I ` X ) .+ ( I ` Y ) ) ) $=
+      ( cgrp wcel wa co wceq w3a cfv simp3 fveq2d simp1 simp2r simp2l grpinvadd
+      syl3anc eqtrd ) CJKZEAKZFAKZLZEFBMZFEBMZNZOZUIDPUJDPZEDPFDPBMZULUIUJDUEUH
+      UKQRULUEUGUFUMUNNUEUHUKSUEUFUGUKTUEUFUGUKUAABCDFEGHIUBUCUD $.
+  $}
+
+  ${
+    grpmulgdi.b $e |- B = ( Base ` G ) $.
+    grpmulgdi.t $e |- .x. = ( .g ` G ) $.
+    grpmulgdi.p $e |- .+ = ( +g ` G ) $.
+    grpmulgdi.i $e |- I = ( invg ` G ) $.
+    $( An integer multiple of a sum of two commuting elements of a group is
+       the sum of the multiples.  Compare ~ mndmulgdi and ~ mulgdi .  Ported
+       from theorem "Commute.mul__zpow" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpmulgdi $p |- ( ( G e. Grp /\ ( N e. ZZ /\ X e. B /\ Y e. B ) /\ ( X
+        .+ Y ) = ( Y .+ X ) ) -> ( N .x. ( X .+ Y ) ) = ( ( N .x. X ) .+ ( N
+        .x. Y ) ) ) $=
+      ( wcel w3a co wceq wa adantr cfv syl3anc cgrp cz cn0 cneg cmnd grpmnd syl
+      simp1 simpr simp22 simp23 simp3 mndmulgdi syl131anc simp21 negnegd oveq1d
+      zcnd nn0zd grpcl mulgneg eqtr3d fveq2d mulgcl grpinvadd oveq12d eqtrd jca
+      3eqtrd 3jca grpmulgcom2 eqtr4d cr wo elznn0 sylib simprd mpjaodan ) DUAMZ
+      FUBMZGAMZHAMZNZGHBOZHGBOPZNZFUCMZFWDCOZFGCOZFHCOZBOZPZFUDZUCMZWFWGQDUEMZW
+      GWAWBWEWLWFWOWGWFVSWOVSWCWEUHZDUFUGZRWFWGUIWFWAWGVSVTWAWBWEUJZRWFWBWGVSVT
+      WAWBWEUKZRWFWEWGVSWCWEULZRABCDFGHIJKUMUNWFWNQZWHWJWIBOZWKXAWHWMHCOZESZWMG
+      COZESZBOZXBXAWHWMWDCOZESZXEXCBOZESZXGXAWMUDZWDCOZWHXIXAXLFWDCXAFXAFWFVTWN
+      VSVTWAWBWEUOZRZURUPZUQXAVSWMUBMZWDAMZXMXIPWFVSWNWPRZXAWMWFWNUIZUSZXAVSWAW
+      BXRXSWFWAWNWRRZWFWBWNWSRZABDGHIKUTTACDEWMWDIJLVATVBXAXHXJEXAWOWNWAWBWEXHX
+      JPWFWOWNWQRXTYBYCWFWEWNWTRZABCDWMGHIJKUMUNVCXAVSXEAMZXCAMZXKXGPXSXAVSXQWA
+      YEXSYAYBACDWMGIJVDTXAVSXQWBYFXSYAYCACDWMHIJVDTABDEXEXCIKLVETVIXAXDWJXFWIB
+      XAXLHCOZXDWJXAVSXQWBYGXDPXSYAYCACDEWMHIJLVATXAXLFHCXPUQVBXAXLGCOZXFWIXAVS
+      XQWAYHXFPXSYAYBACDEWMGIJLVATXAXLFGCXPUQVBVFVGXAVSVTVTQZWAWBQZNZWEQWKXBPXA
+      YKWEXAVSYIYJXSXAVTVTXOXOVHXAWAWBYBYCVHVJYDVHABCDFFGHIJKVKUGVLWFFVMMZWGWNV
+      NZWFVTYLYMQXNFVOVPVQVR $.
+  $}
+
+  ${
+    grpmulgsubdi.b $e |- B = ( Base ` G ) $.
+    grpmulgsubdi.t $e |- .x. = ( .g ` G ) $.
+    grpmulgsubdi.p $e |- .+ = ( +g ` G ) $.
+    grpmulgsubdi.i $e |- I = ( invg ` G ) $.
+    grpmulgsubdi.m $e |- .- = ( -g ` G ) $.
+    $( An integer multiple of a difference of two commuting elements of a
+       group is the difference of the multiples.  Compare ~ mulgsubdi .  Ported
+       from theorem "Commute.div__zpow" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpmulgsubdi $p |- ( ( G e. Grp /\ ( N e. ZZ /\ X e. B /\ Y e. B ) /\ (
+        X .+ Y ) = ( Y .+ X ) ) -> ( N .x. ( X .- Y ) ) = ( ( N .x. X ) .- ( N
+        .x. Y ) ) ) $=
+      ( wcel w3a co wceq syl2anc syl3anc cgrp cz simp22 simp23 grpsubval oveq2d
+      cfv simp1 simp21 grpinvcl simp3 wb grpcominvrb mpbird grpmulgdi syl131anc
+      mulginvcom 3eqtrd mulgcl eqtr4d ) DUAOZGUBOZHAOZIAOZPZHIBQIHBQRZPZGHIFQZC
+      QZGHCQZGICQZEUGZBQZVJVKFQZVGVIGHIEUGZBQZCQZVJGVOCQZBQZVMVGVHVPGCVGVCVDVHV
+      PRVAVBVCVDVFUCZVAVBVCVDVFUDZABDEFHIJLMNUESUFVGVAVBVCVOAOZVPVOHBQRZVQVSRVA
+      VEVFUHZVAVBVCVDVFUIZVTVGVAVDWBWDWAADEIJMUJSVGWCVFVAVEVFUKVGVAVCVDWCVFULWD
+      VTWAABDEHIJLMUMTUNABCDEGHVOJKLMUOUPVGVRVLVJBVGVAVBVDVRVLRWDWEWAACDEGIJKMU
+      QTUFURVGVJAOZVKAOZVNVMRVGVAVBVCWFWDWEVTACDGHJKUSTVGVAVBVDWGWDWEWAACDGIJKU
+      STABDEFVJVKJLMNUESUT $.
+  $}
+
+  ${
+    grpmulginvaddcom.b $e |- B = ( Base ` G ) $.
+    grpmulginvaddcom.t $e |- .x. = ( .g ` G ) $.
+    grpmulginvaddcom.p $e |- .+ = ( +g ` G ) $.
+    grpmulginvaddcom.i $e |- I = ( invg ` G ) $.
+    $( Multiples of an element of a group and of its inverse commute.
+       Mathlib states this for natural numbers.  Compare ~ mulgcom .  Ported
+       from theorem "pow__inv__comm" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpmulginvaddcom $p |- ( ( G e. Grp /\ ( M e. ZZ /\ N e. ZZ ) /\ X e. B
+        ) -> ( ( M .x. ( I ` X ) ) .+ ( N .x. X ) ) = ( ( N .x. X ) .+ ( M .x.
+        ( I ` X ) ) ) ) $=
+      ( cgrp wcel cz wa w3a co wceq syl2anc cfv simp1 simp2 simp3 grpinvcl 3jca
+      jca grpaddinvcom eqcomd grpmulgcom2 ) DMNZFONGONPZHANZQZUKULHEUAZANZUMPZQ
+      UOHBRZHUOBRZSFUOCRZGHCRZBRVAUTBRSUNUKULUQUKULUMUBZUKULUMUCUNUPUMUNUKUMUPV
+      BUKULUMUDZADEHILUETVCUGUFUNUSURUNUKUMUSURSVBVCABDEHIKLUHTUIABCDFGUOHIJKUJ
+      T $.
+  $}
+
+  ${
     $d k x y z B $.  $d k x y z G $.  $d k x y z M $.  $d k x y z .+ $.
     $d k x y z X $.  $d k x y z Y $.
     mulgdi.b $e |- B = ( Base ` G ) $.

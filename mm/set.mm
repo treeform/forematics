@@ -361010,6 +361010,252 @@ $)
   $}
 
   ${
+    $( A ball is empty iff its radius is at most zero.  Compare ~ xbln0 .
+       Ported from theorem "ball__eq__empty" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bleq0 $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( ( P (
+        ball ` D ) R ) = (/) <-> R <_ 0 ) ) $=
+      ( cxmet cfv wcel cxr w3a cbl co c0 wceq cc0 clt wbr wn cle wne nne notbid
+      xbln0 bitr3id wb simp3 0xr a1i xrlenlt syl2anc bitr4d ) ADEFGZBDGZCHGZIZB
+      CAJFKZLMZNCOPZQZCNRPZUPUOLSZQUNURUOLTUNUTUQABCDUBUAUCUNUMNHGZUSURUDUKULUM
+      UEVAUNUFUGCNUHUIUJ $.
+  $}
+
+  ${
+    $( A ball of radius zero is empty.  Compare ~ bleq0 .  Ported from
+       theorem "ball__zero" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bl0 $p |- ( ( D e. ( *Met ` X ) /\ P e. X ) -> ( P ( ball ` D ) 0 ) =
+        (/) ) $=
+      ( cxmet cfv wcel wa cc0 cbl co c0 wceq cle wbr 0le0 cxr simpl simpr 0xr
+      wb a1i bleq0 syl3anc mpbiri ) ACDEFZBCFZGZBHAIEJKLZHHMNZOUGUEUFHPFZUHUITU
+      EUFQUEUFRUJUGSUAABHCUBUCUD $.
+  $}
+
+  ${
+    $( If two balls intersect, the distance between their centers is less
+       than the sum of their radii.  Compare ~ bldisj .  Ported from theorem
+       "dist__lt__add__of__nonempty__ball__inter__ball" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    blinn0 $p |- ( ( ( D e. ( *Met ` X ) /\ P e. X /\ Q e. X ) /\ ( R e.
+        RR* /\ S e. RR* /\ ( ( P ( ball ` D ) R ) i^i ( Q ( ball ` D ) S ) )
+        =/= (/) ) ) -> ( P D Q ) < ( R +e S ) ) $=
+      ( cxmet cfv wcel w3a cxr cbl co cin c0 wne wa cxad wbr adantr clt wn wceq
+      cle simpr3 simpl simpr1 simpr2 bldisj syl13anc ex necon3ad mpd xmetcl syl
+      simpr wb xaddcld xrltnle syl2anc mpbird ) AFGHIBFICFIJZDKIZEKIZBDALHZMCEV
+      EMNZOPZJZQZBCAMZDERMZUASZVKVJUDSZUBZVIVGVNVBVCVDVGUEVIVMVFOVIVMVFOUCZVIVM
+      QVBVCVDVMVOVIVBVMVBVHUFZTVIVCVMVBVCVDVGUGZTVIVDVMVBVCVDVGUHZTVIVMUPABCDEF
+      UIUJUKULUMVIVJKIZVKKIVLVNUQVIVBVSVPBCAFUNUOVIDEVQVRURVJVKUSUTVA $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z A $.
+    cblel.1 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( Membership in a closed ball, written as the set of points whose
+       distance from the center is at most the radius.  Compare ~ elbl .
+       Ported from theorem "mem__closedBall'" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cblel $p |- ( A e. S <-> ( A e. X /\ ( P D A ) <_ R ) ) $=
+      ( cv co cle wbr wceq oveq2 breq1d elrab2 ) DAIZCJZEKLDBCJZEKLABGFQBMRSEKQ
+      BDCNOHP $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z A $.
+    cblel2.1 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( Membership in a closed ball, with the distance written from the point
+       to the center.  Compare ~ elbl3 .  Ported from theorem "mem__closedBall"
+       in Lean's Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cblel2 $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ A e. X ) -> ( A e. S
+        <-> ( A D P ) <_ R ) ) $=
+      ( cxmet cfv wcel w3a co cle wbr wa wb cblel a1i simp3 bitr4d breq1d bitrd
+      biantrurd xmetsym ) CGIJKZDGKZBGKZLZBFKZDBCMZENOZBDCMZENOUIUJUHULPZULUJUN
+      QUIABCDEFGHRSUIUHULUFUGUHTUDUAUIUKUMENDBCGUEUBUC $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    cblcntr.1 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( The center of a closed ball with nonnegative radius belongs to it.
+       Compare ~ xblcntr .  Ported from theorem "mem__closedBall__self" in
+       Lean's Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cblcntr $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ 0 <_ R ) -> P e. S )
+        $=
+      ( cxmet cfv wcel cc0 cle wbr w3a co simp2 wceq simp1 xmet0 syl2anc wa a1i
+      simp3 eqbrtrd wb cblel mpbir2and ) BFHIJZCFJZKDLMZNZCEJZUICCBOZDLMZUHUIUJ
+      PZUKUMKDLUKUHUIUMKQUHUIUJRUOCBFSTUHUIUJUCUDULUIUNUAUEUKACBCDEFGUFUBUG $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    cbln0.1 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( A closed ball is nonempty iff its radius is nonnegative.  Compare ~
+       xbln0 .  Ported from theorem "nonempty__closedBall" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cbln0 $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( S =/=
+        (/) <-> 0 <_ R ) ) $=
+      ( cxmet wcel cxr c0 wne cc0 cle wbr wa simpl1 simpl2 simpr syl3anc cfv cv
+      w3a co wrex crab neeq1i rabn0 bitri xmetge0 wi xmetcl simpl3 xrletr mpand
+      0xr a1i rexlimdva biimtrid cblcntr ne0d ex impbid ) BFHUAIZCFIZDJIZUCZEKL
+      ZMDNOZVHCAUBZBUDZDNOZAFUEZVGVIVHVLAFUFZKLVMEVNKGUGVLAFUHUIVGVLVIAFVGVJFIZ
+      PZMVKNOZVLVIVPVDVEVOVQVDVEVFVOQZVDVEVFVORZVGVOSZCVJBFUJTVPMJIZVKJIZVFVQVL
+      PVIUKWAVPUPUQVPVDVEVOWBVRVSVTCVJBFULTVDVEVFVOUMMVKDUNTUOURUSVGVIVHVGVIPZE
+      CWCVDVEVICEIVDVEVFVIQVDVEVFVIRVGVISABCDEFGUTTVAVBVC $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    cbleq0.1 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( A closed ball is empty iff its radius is negative.  Compare ~ cbln0 .
+       Ported from theorem "closedBall__eq__empty" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cbleq0 $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( S = (/)
+        <-> R < 0 ) ) $=
+      ( cxmet cfv wcel cxr w3a c0 wceq cc0 cle wbr wn clt wne nne cbln0 bitr3id
+      notbid wb simp3 0xr a1i xrltnle syl2anc bitr4d ) BFHIJZCFJZDKJZLZEMNZODPQ
+      ZRZDOSQZUPEMTZRUOUREMUAUOUTUQABCDEFGUBUDUCUOUNOKJZUSURUEULUMUNUFVAUOUGUHD
+      OUIUJUK $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z X $.
+    cbl0.1 $e |- S = { z e. X | ( P D z ) <_ 0 } $.
+    $( A closed ball of radius zero in an extended metric space is the
+       singleton of its center.  Compare ~ bl0 .  Ported from theorem
+       "closedBall__zero" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cbl0 $p |- ( ( D e. ( *Met ` X ) /\ P e. X ) -> S = { P } ) $=
+      ( cxmet wcel wa cc0 cle wbr crab wceq simpl syl simpr syl3anc cxr wb cfv
+      cv co csn simplr xmetge0 biantrud xmetcl 0xr a1i xrletri3 syl2anc xmeteq0
+      bitr4d bitrd eqcom bitrdi rabbidva rabsn eqtrd eqtrid ) BEGUAHZCEHZIZDCAU
+      BZBUCZJKLZAEMZCUDZFVDVHVECNZAEMZVIVDVGVJAEVDVEEHZIZVGCVENZVJVMVGVFJNZVNVM
+      VGVGJVFKLZIZVOVMVPVGVMVBVCVLVPVMVDVBVDVLOVBVCOPZVBVCVLUEZVDVLQZCVEBEUFRUG
+      VMVFSHZJSHZVOVQTVMVBVCVLWAVRVSVTCVEBEUHRWBVMUIUJVFJUKULUNVMVBVCVLVOVNTVRV
+      SVTCVEBEUMRUOCVEUPUQURVDVCVKVINVBVCQAECUSPUTVA $.
+  $}
+
+  ${
+    $d x D $.
+    $d x P $.
+    $d x R $.
+    $d x S $.
+    $d x X $.
+    $d x z $.
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    blsscbl.1 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( A ball is included in the closed ball with the same center and
+       radius.  Compare ~ blsscls2 .  Ported from theorem
+       "ball__subset__closedBall" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    blsscbl $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( P (
+        ball ` D ) R ) C_ S ) $=
+      ( vx cxmet cfv wcel cxr w3a cbl co cv wa cle wbr wb clt simpr elbl adantr
+      mpbid simpld simprd wi simpl1 simpl2 xmetcl syl3anc simpl3 xrltle syl2anc
+      mpd cblel a1i mpbir2and ex ssrdv ) BFIJKZCFKZDLKZMZHCDBNJOZEVEHPZVFKZVGEK
+      ZVEVHQZVIVGFKZCVGBOZDRSZVJVKVLDUASZVJVHVKVNQZVEVHUBVEVHVOTVHVGBCDFUCUDUEZ
+      UFZVJVNVMVJVKVNVPUGVJVLLKZVDVNVMUHVJVBVCVKVRVBVCVDVHUIVBVCVDVHUJVQCVGBFUK
+      ULVBVCVDVHUMVLDUNUOUPVIVKVMQTVJAVGBCDEFGUQURUSUTVA $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z T $.
+    cblss.1 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    cblss.2 $e |- U = { z e. X | ( P D z ) <_ T } $.
+    $( A closed ball is included in a closed ball with the same center and a
+       larger radius.  Compare ~ ssbl .  Ported from theorem
+       "closedBall__subset__closedBall" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cblss $p |- ( ( ( D e. ( *Met ` X ) /\ P e. X ) /\ ( R e. RR* /\ T e.
+        RR* /\ R <_ T ) ) -> S C_ U ) $=
+      ( cxmet cfv wcel wa cxr cle wbr crab adantr syl3anc cv co simpr3 wi simpr
+      w3a simpll simplr xmetcl simpr1 simpr2 xrletr ss2rabdv sseqtrrdi eqsstrid
+      mpan2d ) BHKLMZCHMZNZDOMZFOMZDFPQZUFZNZECAUAZBUBZDPQZAHRZGIVDVHVFFPQZAHRG
+      VDVGVIAHVDVEHMZNZVGVBVIVDVBVJUSUTVAVBUCSVKVFOMZUTVAVGVBNVIUDVKUQURVJVLVDU
+      QVJUQURVCUGSVDURVJUQURVCUHSVDVJUECVEBHUITVDUTVJUSUTVAVBUJSVDVAVJUSUTVAVBU
+      KSVFDFULTUPUMJUNUO $.
+  $}
+
+  ${
     $d r s x y z C $.  $d r s x y J $.  $d r s x y K $.  $d s y R $.  $d y S $.
     $d r s x y z D $.  $d r x y ph $.  $d r s x y z X $.  $d a b x C $.
     $d a b x D $.  $d a b x J $.  $d a b x K $.  $d a b x X $.

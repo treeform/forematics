@@ -233604,6 +233604,116 @@ $)
       RVGVDPUSUPVJUPUQURUGDUHUIUPUQURUJUPUQURUKBDEFGHIULUMUNUO $.
   $}
 
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    $d z .< $.
+    tosltneall.b $e |- B = ( Base ` K ) $.
+    tosltneall.l $e |- .<_ = ( le ` K ) $.
+    tosltneall.s $e |- .< = ( lt ` K ) $.
+    $( An element of a totally ordered set is less than or equal to another
+       iff everything strictly below the first is different from the second.
+       Ported from theorem "forall__lt__imp__ne__iff__le" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    tosltneall $p |- ( ( K e. Toset /\ X e. B /\ Y e. B ) -> ( A. z e. B (
+        z .< X -> z =/= Y ) <-> X .<_ Y ) ) $=
+      ( ctos wcel w3a cv wbr wne wi wral wa syl wn neirr simp3 wceq breq1 neeq1
+      imbi12d rspcv imp mtoi wb tosnlt 3com23 adantr mpbid ex cpo simpl1 tospos
+      simpr simpl2 simpl3 pltletr syl13anc pltne syl3anc syld expd com23 impbid
+      ralrimdva ) DKLZFBLZGBLZMZANZFCOZVPGPZQZABRZFGEOZVOVTWAVOVTSZGFCOZUAZWAWB
+      WCGGPZGUBVOVTWCWEQZVOVNVTWFQVLVMVNUCVSWFAGBVPGUDVQWCVRWEVPGFCUEVPGGUFUGUH
+      TUIUJVOWDWAUKZVTVLVNVMWGBCDEGFHIJULUMUNUOUPVOWAVSABVOVPBLZSZVQWAVRWIVQWAV
+      RWIVQWASZVPGCOZVRWIDUQLZWHVMVNWJWKQWIVLWLVLVMVNWHURZDUSTVOWHUTZVLVMVNWHVA
+      VLVMVNWHVBZBCDEVPFGHIJVCVDWIVLWHVNWKVRQWMWNWOKBBCDVPGJVEVFVGVHVIVKVJ $.
+  $}
+
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    $d z .< $.
+    tosleneall.b $e |- B = ( Base ` K ) $.
+    tosleneall.l $e |- .<_ = ( le ` K ) $.
+    tosleneall.s $e |- .< = ( lt ` K ) $.
+    $( An element of a totally ordered set is strictly less than another iff
+       everything less than or equal to the first is different from the second.
+       Ported from theorem "forall__le__imp__ne__iff__lt" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    tosleneall $p |- ( ( K e. Toset /\ X e. B /\ Y e. B ) -> ( A. z e. B (
+        z .<_ X -> z =/= Y ) <-> X .< Y ) ) $=
+      ( ctos wcel w3a cv wbr wne wi wral wa syl wn neirr simp3 wceq breq1 neeq1
+      imbi12d rspcv imp mtoi wb tltnle adantr mpbird ex cpo simpl1 tospos simpr
+      simpl2 simpl3 plelttr syl13anc pltne syl3anc syld com23 ralrimdva impbid
+      expd ) DKLZFBLZGBLZMZANZFEOZVOGPZQZABRZFGCOZVNVSVTVNVSSZVTGFEOZUAZWAWBGGP
+      ZGUBVNVSWBWDQZVNVMVSWEQVKVLVMUCVRWEAGBVOGUDVPWBVQWDVOGFEUEVOGGUFUGUHTUIUJ
+      VNVTWCUKVSBCDEFGHIJULUMUNUOVNVTVRABVNVOBLZSZVPVTVQWGVPVTVQWGVPVTSZVOGCOZV
+      QWGDUPLZWFVLVMWHWIQWGVKWJVKVLVMWFUQZDURTVNWFUSZVKVLVMWFUTVKVLVMWFVAZBCDEV
+      OFGHIJVBVCWGVKWFVMWIVQQWKWLWMKBBCDVOGJVDVEVFVJVGVHVI $.
+  $}
+
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    tosexlb.b $e |- B = ( Base ` K ) $.
+    tosexlb.l $e |- .<_ = ( le ` K ) $.
+    $( Two elements of a totally ordered set have a common lower bound.
+       Ported from theorem "exists__le__of__linear" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    tosexlb $p |- ( ( K e. Toset /\ X e. B /\ Y e. B ) -> E. z e. B ( z .<_
+        X /\ z .<_ Y ) ) $=
+      ( wcel wbr wa posref syl2anc adantr simpr jca wceq breq1 anbi12d rspcev
+      ctos w3a wo cv wrex tleile simpl2 cpo simp1 tospos syl simp2 simpl3 simp3
+      ex jaod mpd ) CUAIZEBIZFBIZUBZEFDJZFEDJZUCAUDZEDJZVDFDJZKZABUEZBCDEFGHUFV
+      AVBVHVCVAVBVHVAVBKZUSEEDJZVBKZVHURUSUTVBUGVIVJVBVAVJVBVACUHIZUSVJVAURVLUR
+      USUTUICUJUKZURUSUTULBCDEGHLMNVAVBOPVGVKAEBVDEQVEVJVFVBVDEEDRVDEFDRSTMUOVA
+      VCVHVAVCKZUTVCFFDJZKZVHURUSUTVCUMVNVCVOVAVCOVAVOVCVAVLUTVOVMURUSUTUNBCDFG
+      HLMNPVGVPAFBVDFQVEVCVFVOVDFEDRVDFFDRSTMUOUPUQ $.
+  $}
+
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    $d z .< $.
+    toseqgtall.b $e |- B = ( Base ` K ) $.
+    toseqgtall.l $e |- .<_ = ( le ` K ) $.
+    toseqgtall.s $e |- .< = ( lt ` K ) $.
+    $( Two elements of a totally ordered set are equal if each of them is
+       strictly less than the same elements.  Ported from theorem
+       "eq__of__forall__gt__iff" in Lean's Mathlib (Mathlib.Order.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    toseqgtall $p |- ( ( K e. Toset /\ X e. B /\ Y e. B ) -> ( A. z e. B (
+        X .< z <-> Y .< z ) -> X = Y ) ) $=
+      ( ctos wcel w3a wbr wb wral wceq wa wi tosgtall cv ralbiim 3com23 anbi12d
+      bitrid cpo simp1 tospos syl simp3 simp2 syl3anc bitrd eqcom bitrdi biimpd
+      posasymb ) DKLZFBLZGBLZMZFAUAZCNZGVBCNZOABPZFGQZVAVEGFQZVFVAVEGFENZFGENZR
+      ZVGVEVCVDSABPZVDVCSABPZRVAVJVCVDABUBVAVKVHVLVIABCDEFGHIJTURUTUSVLVIOABCDE
+      GFHIJTUCUDUEVADUFLZUTUSVJVGOVAURVMURUSUTUGDUHUIURUSUTUJURUSUTUKBDEGFHIUQU
+      LUMGFUNUOUP $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

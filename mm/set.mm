@@ -163726,6 +163726,191 @@ $)
       EVFVGWOWBWQMVTVQVHSWPWAVQWPWAXFVIXEVJVKVLVM $.
   $}
 
+  ${
+    $( The factorial function is strictly increasing on the nonnegative
+       integers from 1 on.  Compare ~ facwordi .  Ported from theorem
+       "factorial__lt" in Lean's Mathlib (Mathlib.Data.Nat.Factorial.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    faclt $p |- ( ( N e. NN /\ M e. NN0 ) -> ( ( ! ` N ) < ( ! ` M ) <-> N
+        < M ) ) $=
+      ( wcel cn0 wa cfa cfv clt wbr cle wn facwordi 3expia syl2anc nnred faccld
+      wi c1 cr adantr cn simpr simpl nnnn0d nn0red lenltd con4d caddc peano2nn0
+      3imtr3d co syl cmul 1red nnge1d ltp1d lelttrd nnrpd ltmulgt11d mpbid wceq
+      facp1 breqtrrd wb nn0ltp1le sylbid imp ltletrd ex impbid ) BUACZADCZEZBFG
+      ZAFGZHIZBAHIZVMVQVPVMABJIZVOVNJIZVQKVPKVMVLBDCZVRVSQVKVLUBZVMBVKVLUCZUDZV
+      LVTVRVSABLMNVMABVMAWAUEVMBWBOZUFVMVOVNVMVOVMAWAPOZVMVNVMBWCPZOZUFUJUGVMVQ
+      VPVMVQEVNBRUHUKZFGZVOVMVNSCVQWGTVMWISCVQVMWIVMWHVMVTWHDCZWCBUIULZPOTVMVOS
+      CVQWETVMVNWIHIVQVMVNVNWHUMUKZWIHVMRWHHIVNWLHIVMRBWHVMUNWDVMWHWKUEZVMBWBUO
+      VMBWDUPUQVMWHVNWMVMVNWFURUSUTVMVTWIWLVAWCBVBULVCTVMVQWIVOJIZVMVQWHAJIZWNV
+      MVTVLVQWOVDWCWABAVENVMWJVLWOWNQWKWAWJVLWOWNWHALMNVFVGVHVIVJ $.
+  $}
+
+  ${
+    $( The factorial of a nonnegative integer is greater than 1 exactly when
+       the integer is.  Compare ~ faclt .  Ported from theorem
+       "one__lt__factorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    1ltfac $p |- ( N e. NN0 -> ( 1 < ( ! ` N ) <-> 1 < N ) ) $=
+      ( c1 cfa cfv clt wbr cn0 wcel fac1 breq1i cn wb 1nn faclt mpan bitr3id )
+      BACDZEFBCDZQEFZAGHZBAEFZRBQEIJBKHTSUALMABNOP $.
+  $}
+
+  ${
+    $( The factorial of a nonnegative integer is 1 exactly when the integer
+       is at most 1.  Compare ~ fac0 and ~ fac1 .  Ported from theorem
+       "factorial__eq__one" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    faceq1 $p |- ( N e. NN0 -> ( ( ! ` N ) = 1 <-> N <_ 1 ) ) $=
+      ( cn0 wcel cfa cfv c1 wceq clt wbr wn cle cn wb faccl nnle1eq1 nnred 1red
+      syl lenltd bitr3d 1ltfac notbid bitrd id nn0red bitr4d ) ABCZADEZFGZFAHIZ
+      JZAFKIUGUIFUHHIZJZUKUGUHFKIZUIUMUGUHLCUNUIMANZUHORUGUHFUGUHUOPUGQZSTUGULU
+      JAUAUBUCUGAFUGAUGUDUEUPSUF $.
+  $}
+
+  ${
+    $( The factorial function is one-to-one on the integers greater than 1.
+       Compare ~ faclt .  Ported from theorem "factorial__inj" in Lean's
+       Mathlib (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fac11 $p |- ( ( N e. NN0 /\ M e. NN0 /\ 1 < N ) -> ( ( ! ` N ) = ( ! `
+        M ) <-> N = M ) ) $=
+      ( cn0 wcel c1 clt wbr cfa cfv wceq wa wn cn wb cle nn0red ltled adantr cr
+      jca w3a simpr simp1 1red simp3 elnnnn0c sylibr simp2 faclt syl2anc notbid
+      1ltfac mpbird breqtrd mpbid anbi12d faccld nnred lttri3d 3bitr4d ex fveq2
+      syl wi a1i impbid ) BCDZACDZEBFGZUAZBHIZAHIZJZBAJZVJVMVNVJVMKZVMVNVJVMUBZ
+      VOVKVLFGZLZVLVKFGZLZKBAFGZLZABFGZLZKVMVNVOVRWBVTWDVOVQWAVOBMDZVHVQWANVJWE
+      VMVJVGEBOGZKWEVJVGWFVGVHVIUCZVJEBVJUDZVJBWGPZVGVHVIUEZQTBUFUGRVJVHVMVGVHV
+      IUHZRZABUIUJUKVOVSWCVOAMDZVGVSWCNVOVHEAOGZKWMVOVHWNWLVOEAVJESDVMWHRVJASDV
+      MVJAWKPRZVOEVLFGZEAFGZVOEVKVLFVJEVKFGZVMVJWRVIWJVJVGWRVINWGBULVCUMRVPUNVO
+      VHWPWQNWLAULVCUOQTAUFUGVJVGVMWGRBAUIUJUKUPVOVKVLVJVKSDVMVJVKVJBWGUQURRVJV
+      LSDVMVJVLVJAWKUQURRUSVOBAVJBSDVMWIRWOUSUTUOVAVNVMVDVJBAHVBVEVF $.
+  $}
+
+  ${
+    $( A nonnegative integer is at most its factorial.  Compare ~ facubnd .
+       Ported from theorem "self__le__factorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lefac $p |- ( N e. NN0 -> N <_ ( ! ` N ) ) $=
+      ( cn0 wcel cn cc0 wceq wo cfa cfv cle elnn0 c1 cmin co cmul nnred nnm1nn0
+      wbr id faccld nnnn0d nnge1d lemulge12d facnn2 breqtrrd 0le1 fac0 breqtrri
+      nn0ge0d fveq2 breq12d mpbiri jaoi sylbi ) ABCADCZAEFZGAAHIZJRZAKUOURUPUOA
+      ALMNZHIZAONUQJUOAUTUOAUOSZPUOUTUOUSAQTZPUOAUOAVAUAUIUOUTVBUBUCAUDUEUPUREE
+      HIZJRELVCJUFUGUHUPAEUQVCJUPSAEHUJUKULUMUN $.
+  $}
+
+  ${
+    $( An integer greater than 2 is less than its factorial.  Compare ~
+       lefac .  Ported from theorem "lt__factorial__self" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ltfac $p |- ( N e. ( ZZ>= ` 3 ) -> N < ( ! ` N ) ) $=
+      ( c3 cuz cfv wcel c1 cmin co cfa cmul clt wbr c2 caddc id 2p1e3 syl nncnd
+      mpan cn fveq2i eleqtrrdi cz 2z eluzp1m1 eluz2gt1 cn0 wb 3nn eluznn 1ltfac
+      nnm1nn0 mpbird faccld nnred nnrpd ltmulgt11d mpbid mulcomd facnn2 breqtrd
+      wceq eqtr4d ) ABCDZEZAAAFGHZIDZJHZAIDZKVEFVGKLZAVHKLVEVJFVFKLZVEVFMCDEZVK
+      VEAMFNHZCDZEZVLVEAVDVNVEOVMBCPUAUBMUCEVOVLUDMAUESQVFUFQVEVFUGEZVJVKUHVEAT
+      EZVPBTEVEVQUIABUJSZAULQZVFUKQUMVEVGAVEVGVEVFVSUNZUOVEAVRUPUQURVEVHVGAJHZV
+      IVEAVGVEAVRRVEVGVTRUSVEVQVIWAVBVRAUTQVCVA $.
+  $}
+
+  ${
+    $( Adding a nonnegative integer to the factorial of a positive integer
+       gives at most the factorial of the sum.  Compare ~ faclbnd6 .  Ported
+       from theorem "add__factorial__le__factorial__add" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    addfacle $p |- ( ( M e. NN0 /\ N e. NN ) -> ( M + ( ! ` N ) ) <_ ( ! `
+        ( M + N ) ) ) $=
+      ( cn0 wcel cfa cfv caddc co c1 cexp cmul nnnn0d readdcld remulcld cle wbr
+      nnred nn0ge0d addcomd letrd cn wa simpl nn0red simpr faccld 1red reexpcld
+      nn0addcld nnge1d lemulge12d leadd1d mpbid nncnd nn0cnd 1cnd adddid oveq2d
+      mulridd eqtrd breqtrrd cneg neg1rr a1i cc0 0red clt neg1lt0 ltletrd ltled
+      cr bernneq syl3anc recnd oveq1d 3brtr3d lemul2ad faclbnd6 syl2anc breqtrd
+      fveq2d ) ACDZBUADZUBZABEFZGHZWEBIGHZAJHZKHZABGHZEFZWDAWEWDAWBWCUCZUDZWDWE
+      WDBWDBWBWCUEZLZUFZQZMZWDWEWHWQWDWGAWDBIWDBWNQZWDUGZMWLUHZNZWDWKWDWJWDABWL
+      WOUIUFQWDWFWEAIGHZKHZWIWRWDWEXCWQWDAIWMWTMZNXBWDWFWEAKHZWEGHZXDOWDAXFOPWF
+      XGOPWDAWEWMWQWDAWLRZWDWEWPUJUKWDAXFWEWMWDWEAWQWMNWQULUMWDXDXFWEIKHZGHXGWD
+      WEAIWDWEWPUNZWDAWLUOZWDUPZUQWDXIWEXFGWDWEXJUSURUTVAWDXCWHWEXEXAWQWDWEWDWE
+      WPLRWDXCBAKHZIGHZWHXEWDXMIWDBAWSWMNZWTMXAWDAXMOPXCXNOPWDABWMWSXHWDBWNUJUK
+      WDAXMIWMXOWTULUMWDIXMGHZIBGHZAJHZXNWHOWDBVKDWBIVBZBOPXPXROPWSWLWDXSBXSVKD
+      WDVCVDZWSWDXSVEBXTWDVFWSXSVEVGPWDVHVDWDBWORVIVJBAVLVMWDIXMXLWDXMXOVNSWDXQ
+      WGAJWDIBXLWDBWNUNZSVOVPTVQTWDWIBAGHZEFZWKOWDBCDWBWIYCOPWOWLABVRVSWDYBWJEW
+      DBAYAXKSWAVTT $.
+  $}
+
+  ${
+    $( A lower bound for the factorial of ` M ` in terms of the factorial of
+       a smaller ` N ` .  Compare ~ faclbnd6 .  Ported from theorem
+       "factorial__mul__pow__sub__le__factorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    faclbnd7 $p |- ( ( N e. NN0 /\ M e. ( ZZ>= ` N ) ) -> ( ( ! ` N ) x. (
+        N ^ ( M - N ) ) ) <_ ( ! ` M ) ) $=
+      ( cn0 wcel cuz cfv wa cfa co cexp cmul c1 caddc faccld nnred syl reexpcld
+      remulcld nn0ge0d cle cmin simpl nn0red simpr uznn0sub 1red eluznn0 nnnn0d
+      readdcld ltp1d ltled leexp1ad lemul2ad faclbnd6 syl2anc nn0cnd cz eluzelz
+      wbr zcnd pncan3d fveq2d breqtrd letrd ) BCDZABEFDZGZBHFZBABUAIZJIZKIVHBLM
+      IZVIJIZKIZAHFZVGVHVJVGVHVGBVEVFUBZNZOZVGBVIVGBVOUCZVGVFVICDZVEVFUDZBAUEPZ
+      QZRVGVHVLVQVGVKVIVGBLVRVGUFUIZWAQZRVGVNVGAABUGNOVGVJVLVHWBWDVQVGVHVGVHVPU
+      HSVGBVKVIVRWCWAVGBVOSVGBVKVRWCVGBVRUJUKULUMVGVMBVIMIZHFZVNTVGVEVSVMWFTUSV
+      OWAVIBUNUOVGWEAHVGBAVGBVOUPVGAVGVFAUQDVTBAURPUTVAVBVCVD $.
+  $}
+
+  ${
+    $( A lower bound for the factorial of an even number.  Compare ~
+       faclbnd6 and ~ bcctr .  Ported from theorem
+       "two__pow__mul__factorial__le__factorial__two__mul" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    faclbnd8 $p |- ( N e. NN0 -> ( ( 2 ^ N ) x. ( ! ` N ) ) <_ ( ! ` ( 2 x.
+        N ) ) ) $=
+      ( cn0 wcel cc0 wceq c2 cexp co cfa cfv cmul cle wbr c1 caddc a1i reexpcld
+      nnnn0d faccld nnred cn wo elnn0 2re remulcld 1red readdcld 2nn0 nn0mulcld
+      cr id recnd nncnd mulcomd nn0ge0d 1p1e2 nnge1d leadd1d eqbrtrrid leexp1ad
+      0le2 mpbid lemul2ad eqbrtrd faclbnd6 syl2anc 2timesd fveq2d breqtrrd 1le1
+      letrd cc 2cn exp0 ax-mp fac0 oveq12i 1t1e1 eqtri 2t0e0 fveq2i oveq2 fveq2
+      3brtr4i oveq12d breq12d mpbiri jaoi sylbi ) ABCZAUACZADEZUBFAGHZAIJZKHZFA
+      KHZIJZLMZAUCWKWRWLWKWOWNANOHZAGHZKHZWQWKWMWNWKFAFUJCWKUDPZWKAWKUKZRZQZWKW
+      NWKAXDSZTZUEWKWNWTXGWKWSAWKANWKAXCTZWKUFZUGZXDQZUEWKWQWKWPWKFAFBCWKUHPXDU
+      ISTWKWOWNWMKHXALWKWMWNWKWMXEULWKWNXFUMUNWKWMWTWNXEXKXGWKWNWKWNXFRUOWKFWSA
+      XBXJXDDFLMWKVAPWKFNNOHZWSLUPWKNALMXLWSLMWKAXCUQWKNANXIXHXIURVBUSUTVCVDWKX
+      AAAOHZIJZWQLWKWJWJXAXNLMXDXDAAVEVFWKWPXMIWKAWKAXCUMVGVHVIVKWLWRFDGHZDIJZK
+      HZFDKHZIJZLMNNXQXSLVJXQNNKHNXONXPNKFVLCXONEVMFVNVOVPVQVRVSXSXPNXRDIVTWAVP
+      VSWDWLWOXQWQXSLWLWMXOWNXPKADFGWBADIWCWEWLWPXRIADFKWBVHWFWGWHWI $.
+  $}
+
   $( The product of two factorials is greater than or equal to the factorial of
      (the floor of) their average.  (Contributed by NM, 9-Dec-2005.) $)
   facavg $p |- ( ( M e. NN0 /\ N e. NN0 ) ->

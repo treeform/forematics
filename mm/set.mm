@@ -185857,6 +185857,482 @@ $)
   $}
 
   ${
+    $d k ph $.
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    climmulc1.1 $e |- Z = ( ZZ>= ` M ) $.
+    climmulc1.2 $e |- ( ph -> M e. ZZ ) $.
+    climmulc1.3 $e |- ( ph -> F ~~> A ) $.
+    climmulc1.4 $e |- ( ph -> C e. CC ) $.
+    climmulc1.5 $e |- ( ph -> G e. W ) $.
+    climmulc1.6 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    climmulc1.7 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) x. C ) ) $.
+    $( Limit of a sequence multiplied on the right by a constant ` C ` .
+       Compare ~ climmulc2 .  Ported from theorem "Filter.Tendsto.mul__const"
+       in Lean's Mathlib (Mathlib.Topology.Algebra.Monoid.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    climmulc1 $p |- ( ph -> G ~~> ( A x. C ) ) $=
+      ( cmul co cli wcel cv wa cfv cc adantr mulcomd eqtrd climmulc2 wbr climcl
+      syl breqtrrd ) AFCBQRBCQRSABCDEFGHIJKLMNOADUAZITZUBZUMFUCUMEUCZCQRCUPQRPU
+      OUPCOACUDTUNMUEUFUGUHABCAEBSUIBUDTLBEUJUKMUFUL $.
+  $}
+
+  ${
+    $d k ph $.
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    climdivc.1 $e |- Z = ( ZZ>= ` M ) $.
+    climdivc.2 $e |- ( ph -> M e. ZZ ) $.
+    climdivc.3 $e |- ( ph -> F ~~> A ) $.
+    climdivc.4 $e |- ( ph -> C e. CC ) $.
+    climdivc.5 $e |- ( ph -> C =/= 0 ) $.
+    climdivc.6 $e |- ( ph -> G e. W ) $.
+    climdivc.7 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    climdivc.8 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) / C ) ) $.
+    $( Limit of a sequence divided by a nonzero constant ` C ` .  Ported
+       from theorem "Filter.Tendsto.div__const" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.GroupWithZero).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climdivc $p |- ( ph -> G ~~> ( A / C ) ) $=
+      ( cdiv co wcel c1 cmul cli reccld cv cfv adantr cc0 wne divrecd climmulc1
+      wa cc eqtrd wbr climcl syl breqtrrd ) AFBUACRSZUBSBCRSUCABUSDEFGHIJKLACMN
+      UDOPADUEZITZULZUTFUFUTEUFZCRSVCUSUBSQVBVCCPACUMTVAMUGACUHUIVANUGUJUNUKABC
+      AEBUCUOBUMTLBEUPUQMNUJUR $.
+  $}
+
+  ${
+    $d k ph $.
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    climsubc1b.1 $e |- Z = ( ZZ>= ` M ) $.
+    climsubc1b.2 $e |- ( ph -> M e. ZZ ) $.
+    climsubc1b.3 $e |- ( ph -> A e. CC ) $.
+    climsubc1b.4 $e |- ( ph -> C e. CC ) $.
+    climsubc1b.5 $e |- ( ph -> F e. V ) $.
+    climsubc1b.6 $e |- ( ph -> G e. W ) $.
+    climsubc1b.7 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    climsubc1b.8 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) - C ) ) $.
+    $( A sequence converges to ` A ` iff the sequence with a constant ` C `
+       subtracted from each term converges to ` ( A - C ) ` .  Compare ~
+       climsubc1 .  Ported from theorem "Filter.tendsto__sub__const__iff" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    climsubc1b $p |- ( ph -> ( G ~~> ( A - C ) <-> F ~~> A ) ) $=
+      ( wcel adantr cmin co cli wbr wa caddc cz simpr cc cv cfv eqeltrd adantlr
+      subcld wceq oveq1d npcand eqtrd eqcomd climaddc1 breqtrd climsubc1 impbid
+      ex ) AFBCUAUBZUCUDZEBUCUDZAVFVGAVFUEZEVECUFUBBUCVHVECDFEGHJKAGUGSZVFLTAVF
+      UHACUISZVFNTZAEHSVFOTADUJZJSZVLFUKZUISVFAVMUEZVNVLEUKZCUAUBZUIRVOVPCQAVJV
+      MNTZUNULUMAVMVPVNCUFUBZUOVFVOVSVPVOVSVQCUFUBVPVOVNVQCUFRUPVOVPCQVRUQURUSU
+      MUTVHBCABUISVFMTVKUQVAVDAVGVFAVGUEBCDEFGIJKAVIVGLTAVGUHAVJVGNTAFISVGPTAVM
+      VPUISVGQUMAVMVNVQUOVGRUMVBVDVC $.
+  $}
+
+  ${
+    $d k ph $.
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    climsubc2b.1 $e |- Z = ( ZZ>= ` M ) $.
+    climsubc2b.2 $e |- ( ph -> M e. ZZ ) $.
+    climsubc2b.3 $e |- ( ph -> A e. CC ) $.
+    climsubc2b.4 $e |- ( ph -> C e. CC ) $.
+    climsubc2b.5 $e |- ( ph -> F e. V ) $.
+    climsubc2b.6 $e |- ( ph -> G e. W ) $.
+    climsubc2b.7 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    climsubc2b.8 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( C - ( F ` k ) ) ) $.
+    $( A sequence converges to ` A ` iff the sequence of the differences of
+       a constant ` C ` and its terms converges to ` ( C - A ) ` .  Compare ~
+       climsubc2 .  Ported from theorem "Filter.tendsto__const__sub__iff" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    climsubc2b $p |- ( ph -> ( G ~~> ( C - A ) <-> F ~~> A ) ) $=
+      ( wcel adantr cmin co cli wbr wa cz simpr cfv subcld eqeltrd adantlr wceq
+      cc cv oveq2d nncand eqtrd eqcomd climsubc2 breqtrd ex impbid ) AFCBUAUBZU
+      CUDZEBUCUDZAVDVEAVDUEZECVCUAUBBUCVFVCCDFEGHJKAGUFSZVDLTAVDUGACUMSZVDNTZAE
+      HSVDOTADUNZJSZVJFUHZUMSVDAVKUEZVLCVJEUHZUAUBZUMRVMCVNAVHVKNTZQUIUJUKAVKVN
+      CVLUAUBZULVDVMVQVNVMVQCVOUAUBVNVMVLVOCUARUOVMCVNVPQUPUQURUKUSVFCBVIABUMSV
+      DMTUPUTVAAVEVDAVEUEBCDEFGIJKAVGVELTAVEUGAVHVENTAFISVEPTAVKVNUMSVEQUKAVKVL
+      VOULVERUKUSVAVB $.
+  $}
+
+  ${
+    $d k ph $.
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    climdivcb.1 $e |- Z = ( ZZ>= ` M ) $.
+    climdivcb.2 $e |- ( ph -> M e. ZZ ) $.
+    climdivcb.3 $e |- ( ph -> A e. CC ) $.
+    climdivcb.4 $e |- ( ph -> C e. CC ) $.
+    climdivcb.5 $e |- ( ph -> C =/= 0 ) $.
+    climdivcb.6 $e |- ( ph -> F e. V ) $.
+    climdivcb.7 $e |- ( ph -> G e. W ) $.
+    climdivcb.8 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    climdivcb.9 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) / C ) ) $.
+    $( A sequence converges to ` A ` iff the sequence of its terms divided
+       by a nonzero constant ` C ` converges to ` ( A / C ) ` .  Compare ~
+       climdivc .  Ported from theorem "Filter.tendsto__div__const__iff" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    climdivcb $p |- ( ph -> ( G ~~> ( A / C ) <-> F ~~> A ) ) $=
+      ( adantr cdiv co cli wbr wa cmul cz wcel simpr cfv cc0 wne divcld eqeltrd
+      cc cv adantlr wceq oveq1d divcan1d eqtrd eqcomd climmulc1 climdivc impbid
+      breqtrd ex ) AFBCUAUBZUCUDZEBUCUDZAVIVJAVIUEZEVHCUFUBBUCVKVHCDFEGHJKAGUGU
+      HZVILTAVIUIACUOUHZVINTZAEHUHVIPTADUPZJUHZVOFUJZUOUHVIAVPUEZVQVOEUJZCUAUBZ
+      UOSVRVSCRAVMVPNTZACUKULZVPOTZUMUNUQAVPVSVQCUFUBZURVIVRWDVSVRWDVTCUFUBVSVR
+      VQVTCUFSUSVRVSCRWAWCUTVAVBUQVCVKBCABUOUHVIMTVNAWBVIOTUTVFVGAVJVIAVJUEBCDE
+      FGIJKAVLVJLTAVJUIAVMVJNTAWBVJOTAFIUHVJQTAVPVSUOUHVJRUQAVPVQVTURVJSUQVDVGV
+      E $.
+  $}
+
+  ${
+    $d k ph $.
+    $d k A $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    climsub0b.1 $e |- Z = ( ZZ>= ` M ) $.
+    climsub0b.2 $e |- ( ph -> M e. ZZ ) $.
+    climsub0b.3 $e |- ( ph -> A e. CC ) $.
+    climsub0b.4 $e |- ( ph -> F e. V ) $.
+    climsub0b.5 $e |- ( ph -> G e. W ) $.
+    climsub0b.6 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    climsub0b.7 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) - A ) ) $.
+    $( A sequence converges to ` A ` iff the sequence of the differences of
+       its terms and ` A ` converges to zero.  Ported from theorem
+       "tendsto__sub__nhds__zero__iff" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    climsub0b $p |- ( ph -> ( G ~~> 0 <-> F ~~> A ) ) $=
+      ( cmin cli wbr cc0 co subidd breq2d climsubc1b bitr3d ) AEBBQUAZRSETRSDBR
+      SAUFTERABLUBUCABBCDEFGHIJKLLMNOPUDUE $.
+  $}
+
+  ${
+    $d k n A $.
+    $d k n F $.
+    $d k n Z $.
+    $d k n M $.
+    $d k n G $.
+    $d k n ph $.
+    climabssub0.1 $e |- Z = ( ZZ>= ` M ) $.
+    climabssub0.2 $e |- ( ph -> M e. ZZ ) $.
+    climabssub0.3 $e |- ( ph -> A e. CC ) $.
+    climabssub0.4 $e |- ( ph -> F e. V ) $.
+    climabssub0.5 $e |- ( ph -> G e. W ) $.
+    climabssub0.6 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    climabssub0.7 $e |- ( ( ph /\ k e. Z ) ->
+      ( G ` k ) = ( abs ` ( ( F ` k ) - A ) ) ) $.
+    $( A sequence converges to ` A ` iff the distances of its terms to ` A `
+       converge to zero.  Mathlib's tendsto__iff__dist__tendsto__zero is the
+       same statement with distances.  Compare ~ climabs0 .  Ported from
+       theorem "tendsto__iff__norm__sub__tendsto__zero" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Continuity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    climabssub0 $p |- ( ph -> ( F ~~> A <-> G ~~> 0 ) ) $=
+      ( vn cfv cmin cvv cv co cmpt cc0 cli wbr wcel cuz eqeltri mptex a1i wa cc
+      fvex eqid wceq fveq2 oveq1d simpr adantr subcld fvmptd3 climsub0b eqeltrd
+      cabs fveq2d eqtr4d climabs0 bitr3d ) AQIQUAZDRZBSUBZUCZUDUEUFDBUEUFEUDUEU
+      FABCDVMFGTIJKLMVMTUGAQIVLIFUHRTJFUHUNUIUJUKZOACUAZIUGZULZQVOVLVODRZBSUBZI
+      VMUMVMUOVJVOUPVKVRBSVJVODUQURAVPUSVQVRBOABUMUGVPLUTVAZVBZVCACVMEFTHIJKVNN
+      VQVOVMRZVSUMWAVTVDVQVOERVSVERWBVERPVQWBVSVEWAVFVGVHVI $.
+  $}
+
+  ${
+    $d k ph $.
+    $d k A $.
+    $d k F $.
+    $d k M $.
+    $d k Z $.
+    climconstb.1 $e |- Z = ( ZZ>= ` M ) $.
+    climconstb.2 $e |- ( ph -> M e. ZZ ) $.
+    climconstb.3 $e |- ( ph -> F e. V ) $.
+    climconstb.4 $e |- ( ph -> A e. CC ) $.
+    climconstb.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    $( A sequence which is eventually constant with value ` A ` converges to
+       ` B ` iff ` A = B ` .  Compare ~ climconst .  Ported from theorem
+       "tendsto__const__nhds__iff" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climconstb $p |- ( ph -> ( F ~~> B <-> A = B ) ) $=
+      ( cli wbr wceq climconst climuni sylan ex breq2 biimpd com12 syl impbid
+      wi ) AECNOZBCPZAUGUHAEBNOZUGUHABDEFGHIJKLMQZBCERSTAUIUHUGUFUJUHUIUGUHUIUG
+      BCENUAUBUCUDUE $.
+  $}
+
+  ${
+    $d k n A $.
+    $d k n F $.
+    $d k n Z $.
+    $d k n M $.
+    $d k n N $.
+    $d k n ph $.
+    climlb.1 $e |- Z = ( ZZ>= ` M ) $.
+    climlb.2 $e |- ( ph -> N e. Z ) $.
+    climlb.3 $e |- ( ph -> F ~~> A ) $.
+    climlb.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    climlb.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` ( k + 1 ) ) <_ ( F ` k ) ) $.
+    $( The limit of a nonincreasing sequence is a lower bound.  Compare ~
+       climub .  Ported from theorem "Antitone.le__of__tendsto" in Lean's
+       Mathlib (Mathlib.Topology.Order.MonotoneConvergence).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    climlb $p |- ( ph -> A <_ ( F ` N ) ) $=
+      ( vn cfv cle cc0 cmin co cr wcel cv cmpt cc eqid wceq fveq2 oveq2d eleq1d
+      wbr 0cnd ralrimiva cbvralvw sylib rspcdva recnd subcld fvmptd3 cvv cuz cz
+      wral eleqtrdi eluzel2 syl fvex eqeltri mptex a1i simpr climsubc2 resubcld
+      wa 0red eqeltrd c1 caddc adantr peano2uzs lesub2d 3brtr4d climub eqbrtrrd
+      mpbid climrecl mpbird ) ABFDNZOUIPWFQRZPBQRZOUIAFMGPMUAZDNZQRZUBZNWGWHOAM
+      FWKWGGWLUCWLUDZWIFUEZWJWFPQWIFDUFZUGIAPWFAUJZAWFAWJSTZWFSTMGFWNWJWFSWOUHA
+      CUAZDNZSTZCGVAWQMGVAZAWTCGKUKWTWQCMGWRWIUEWSWJSWRWIDUFUHULUMZIUNZUOUPUQAW
+      HCWLEFGHIABPCDWLEURGHAFEUSNZTEUTTAFGXDIHVBEFVCVDZJWPWLURTAMGWKGXDURHEUSVE
+      VFVGVHAWRGTZVLZWSKUOZXGMWRWKPWSQRZGWLUCWMWIWRUEWJWSPQWIWRDUFUGAXFVIZXGPWS
+      XGUJZXHUPUQZVJXGWRWLNZXISXLXGPWSXGVMZKVKVNXGXIPWRVOVPRZDNZQRZXMXOWLNOXGXP
+      WSOUIXIXQOUILXGXPWSPXGWQXPSTMGXOWIXOUEZWJXPSWIXODUFZUHAXAXFXBVQXGXFXOGTXJ
+      EWRGHVRVDZUNZKXNVSWCXLXGMXOWKXQGWLUCWMXRWJXPPQXSUGXTXGPXPXKXGXPYAUOUPUQVT
+      WAWBABWFPABCDEGHXEJKWDXCAVMVSWE $.
+  $}
+
+  ${
+    $d j k ph $.
+    $d j k A $.
+    $d j k B $.
+    $d j k F $.
+    $d j k Z $.
+    $d j k M $.
+    climgtev.1 $e |- Z = ( ZZ>= ` M ) $.
+    climgtev.2 $e |- ( ph -> M e. ZZ ) $.
+    climgtev.3 $e |- ( ph -> F ~~> A ) $.
+    climgtev.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    climgtev.5 $e |- ( ph -> B e. RR ) $.
+    climgtev.6 $e |- ( ph -> B < A ) $.
+    $( If a sequence of reals converges to a limit greater than ` B ` , then
+       its terms are eventually greater than ` B ` .  Ported from theorem
+       "Filter.Tendsto.eventually__const__lt" in Lean's Mathlib
+       (Mathlib.Topology.Order.OrderClosed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climgtev $p |- ( ph -> E. j e. Z A. k e. ( ZZ>= ` j ) B < ( F ` k ) )
+        $=
+      ( co clt wbr wcel cr wa cv cfv cmin cabs cuz wral wrex crp climrecl difrp
+      syl2anc mpbid eqidd climi2 caddc simpll simplr simpr uztrn2 syl absdifltd
+      rpred biimpd simpl syl6 recnd nncand breq1d sylibd ralimdva reximdva mpd
+      wb ) AEUAZFUBZBUCOUDUBBCUCOZPQZEDUAZUEUBZUFZDHUGCVOPQZEVSUFZDHUGABVOVPDEF
+      GHIJACBPQZVPUHRZNACSRZBSRZWCWDVMMABEFGHIJKLUIZCBUJUKULZAVNHRZTVOUMKUNAVTW
+      BDHAVRHRZTZVQWAEVSWKVNVSRZTZVQBVPUCOZVOPQZWAWMVQWOVOBVPUOOPQZTZWOWMVQWQWM
+      VOBVPWMAWIVOSRAWJWLUPZWMWJWLWIAWJWLUQWKWLURGVNVRHIUSUKLUKWMAWFWRWGUTZWMAV
+      PSRWRAVPWHVBUTVAVCWOWPVDVEWMWNCVOPWMBCWMBWSVFWMCWMAWEWRMUTVFVGVHVIVJVKVL
+      $.
+  $}
+
+  ${
+    $d j k ph $.
+    $d j k A $.
+    $d j k B $.
+    $d j k F $.
+    $d j k Z $.
+    $d j k M $.
+    climltev.1 $e |- Z = ( ZZ>= ` M ) $.
+    climltev.2 $e |- ( ph -> M e. ZZ ) $.
+    climltev.3 $e |- ( ph -> F ~~> A ) $.
+    climltev.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    climltev.5 $e |- ( ph -> B e. RR ) $.
+    climltev.6 $e |- ( ph -> A < B ) $.
+    $( If a sequence of reals converges to a limit less than ` B ` , then
+       its terms are eventually less than ` B ` .  Ported from theorem
+       "Filter.Tendsto.eventually__lt__const" in Lean's Mathlib
+       (Mathlib.Topology.Order.OrderClosed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climltev $p |- ( ph -> E. j e. Z A. k e. ( ZZ>= ` j ) ( F ` k ) < B )
+        $=
+      ( co clt wbr wcel cr wa cv cfv cmin cabs cuz wral wrex crp climrecl difrp
+      syl2anc mpbid eqidd climi2 caddc simpll simplr simpr uztrn2 syl absdifltd
+      wb rpred biimpd syl6 recnd pncan3d breq2d sylibd ralimdva reximdva mpd )
+      AEUAZFUBZBUCOUDUBCBUCOZPQZEDUAZUEUBZUFZDHUGVNCPQZEVRUFZDHUGABVNVODEFGHIJA
+      BCPQZVOUHRZNABSRZCSRZWBWCVBABEFGHIJKLUIZMBCUJUKULZAVMHRZTVNUMKUNAVSWADHAV
+      QHRZTZVPVTEVRWJVMVRRZTZVPVNBVOUOOZPQZVTWLVPBVOUCOVNPQZWNTZWNWLVPWPWLVNBVO
+      WLAWHVNSRAWIWKUPZWLWIWKWHAWIWKUQWJWKURGVMVQHIUSUKLUKWLAWDWQWFUTZWLAVOSRWQ
+      AVOWGVCUTVAVDWOWNURVEWLWMCVNPWLBCWLBWRVFWLCWLAWEWQMUTVFVGVHVIVJVKVL $.
+  $}
+
+  ${
+    $d j k ph $.
+    $d j k A $.
+    $d j k B $.
+    $d j k F $.
+    $d j k Z $.
+    $d j k M $.
+    climneev.1 $e |- Z = ( ZZ>= ` M ) $.
+    climneev.2 $e |- ( ph -> M e. ZZ ) $.
+    climneev.3 $e |- ( ph -> F ~~> A ) $.
+    climneev.4 $e |- ( ph -> B e. CC ) $.
+    climneev.5 $e |- ( ph -> A =/= B ) $.
+    $( If a sequence converges to a limit different from ` B ` , then its
+       terms are eventually different from ` B ` .  Ported from theorem
+       "Filter.Tendsto.eventually__ne" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climneev $p |- ( ph -> E. j e. Z A. k e. ( ZZ>= ` j ) ( F ` k ) =/= B )
+        $=
+      ( cfv cmin cabs clt wbr wcel wa cv co cuz wral wrex wne cc cc0 crp climcl
+      cli syl subcld necomd subne0d absrpcl syl2anc eqidd climi2 wn rpred ltnrd
+      cr simplll wi simpr fvoveq1 breq1d biimpcd necon3bd mpd ralimdva reximdva
+      wceq ex ) AEUAZFNZBOUBPNZCBOUBZPNZQRZEDUAZUCNZUDZDHUEVQCUFZEWCUDZDHUEABVQ
+      VTDEFGHIJAVSUGSVSUHUFVTUISACBLAFBUKRBUGSKBFUJULZUMACBLWGABCMUNUOVSUPUQZAV
+      PHSTVQURKUSAWDWFDHAWBHSZTZWAWEEWCWJVPWCSZTZWAWEWLWATZVTVTQRZUTWEWMVTWMAVT
+      VCSAWIWKWAVDAVTWHVAULVBWMWNVQCWMWAVQCVNZWNVEWLWAVFWOWAWNWOVRVTVTQVQCBPOVG
+      VHVIULVJVKVOVLVMVK $.
+  $}
+
+  ${
+    $d j k ph $.
+    $d j k A $.
+    $d j k B $.
+    $d j k F $.
+    $d j k Z $.
+    $d j k M $.
+    $d j k G $.
+    climltev2.1 $e |- Z = ( ZZ>= ` M ) $.
+    climltev2.2 $e |- ( ph -> M e. ZZ ) $.
+    climltev2.3 $e |- ( ph -> F ~~> A ) $.
+    climltev2.4 $e |- ( ph -> G ~~> B ) $.
+    climltev2.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    climltev2.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. RR ) $.
+    climltev2.7 $e |- ( ph -> A < B ) $.
+    $( If two sequences of reals converge to limits ` A < B ` , then
+       eventually each term of the first is less than the corresponding term of
+       the second.  Ported from theorem "Filter.Tendsto.eventually__lt" in
+       Lean's Mathlib (Mathlib.Topology.Order.OrderClosed).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    climltev2 $p |- ( ph -> E. j e. Z A. k e. ( ZZ>= ` j ) ( F ` k ) < ( G
+        ` k ) ) $=
+      ( clt wbr cr wcel cv cfv caddc co c2 cdiv cuz wral wrex climrecl readdcld
+      wa rehalfcld wb avglt1 mpbid climltev avglt2 climgtev jca rexanuz2 sylibr
+      syl2anc simpll simplr simpr uztrn2 syl lttr syl3anc ralimdva reximdva mpd
+      wi ) AEUAZFUBZBCUCUDZUEUFUDZQRZVRVOGUBZQRZULZEDUAZUGUBZUHZDIUIZVPVTQRZEWD
+      UHZDIUIAVSEWDUHDIUIZWAEWDUHDIUIZULWFAWIWJABVRDEFHIJKLNAVQABCABEFHIJKLNUJZ
+      ACEGHIJKMOUJZUKUMZABCQRZBVRQRZPABSTZCSTZWNWOUNWKWLBCUOVCUPUQACVRDEGHIJKMO
+      WMAWNVRCQRZPAWPWQWNWRUNWKWLBCURVCUPUSUTVSWADEHIJVAVBAWEWHDIAWCITZULZWBWGE
+      WDWTVOWDTZULZVPSTZVRSTZVTSTZWBWGVNXBAVOITZXCAWSXAVDZXBWSXAXFAWSXAVEWTXAVF
+      HVOWCIJVGVCZNVCXBAXDXGWMVHXBAXFXEXGXHOVCVPVRVTVIVJVKVLVM $.
+  $}
+
+  ${
+    $d k ph $.
+    $d k A $.
+    $d k B $.
+    $d k F $.
+    $d k G $.
+    $d k H $.
+    $d k M $.
+    $d k Z $.
+    $d n F $.
+    $d n G $.
+    $d k n $.
+    $d n M $.
+    $d n Z $.
+    $d n ph $.
+    climmax.1 $e |- Z = ( ZZ>= ` M ) $.
+    climmax.2 $e |- ( ph -> M e. ZZ ) $.
+    climmax.3 $e |- ( ph -> F ~~> A ) $.
+    climmax.4 $e |- ( ph -> G ~~> B ) $.
+    climmax.5 $e |- ( ph -> H e. X ) $.
+    climmax.6 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    climmax.7 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. RR ) $.
+    climmax.8 $e |- ( ( ph /\ k e. Z ) ->
+      ( H ` k ) = if ( ( F ` k ) <_ ( G ` k ) , ( G ` k ) , ( F ` k ) ) ) $.
+    $( The termwise maximum of two converging sequences of reals converges
+       to the maximum of their limits.  The proof uses ~ absmax .  Ported from
+       theorem "Filter.Tendsto.max" in Lean's Mathlib
+       (Mathlib.Topology.Order.OrderClosed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    climmax $p |- ( ph -> H ~~> if ( A <_ B , B , A ) ) $=
+      ( vn cfv caddc co cmin cabs c2 cdiv cle wbr cif cli cv cmpt cvv wcel fvex
+      cuz eqeltri mptex a1i wa recnd cc eqid fveq2 oveq12d simpr addcld fvmptd3
+      wceq climadd subcld climsub eqeltrd fveq2d abscld eqtr4d climabs 2cnd cc0
+      wne 2ne0 cr absmax syl2anc eqtrd oveq1d climdivc climrecl breqtrrd ) AGBC
+      UAUBZBCUCUBZUDTZUAUBZUEUFUBZBCUGUHCBUIZUJAWMUEDSJSUKZETZWPFTZUAUBZWQWRUCU
+      BZUDTZUAUBZULZGHIJKLAWJWLDSJWSULZSJXAULZXCHUMJKLABCDEFXDHUMJKLMXDUMUNASJW
+      SJHUPTUMKHUPUOUQZURUSNADUKZJUNZUTZXGETZPVAZXIXGFTZQVAZXISXGWSXJXLUAUBZJXD
+      VBXDVCWPXGVIZWQXJWRXLUAWPXGEVDZWPXGFVDZVEZAXHVFZXIXJXLXKXMVGZVHZVJXCUMUNA
+      SJXBXFURUSAWKDSJWTULZXEHUMJKABCDEFYBHUMJKLMYBUMUNASJWTXFURUSNXKXMXISXGWTX
+      JXLUCUBZJYBVBYBVCXOWQXJWRXLUCXPXQVEZXSXIXJXLXKXMVKZVHZVLXEUMUNASJXAXFURUS
+      LXIXGYBTZYCVBYFYEVMXIXGXETZYCUDTZYGUDTXISXGXAYIJXEVBXEVCXOWTYCUDYDVNZXSXI
+      YIXIYCYEVOVAZVHZXIYGYCUDYFVNVPVQXIXGXDTZXNVBYAXTVMXIYHYIVBYLYKVMXIXGXCTZX
+      NYIUAUBZYMYHUAUBXISXGXBYOJXCVBXCVCXOWSXNXAYIUAXRYJVEXSXIXNYIXTYKVGZVHZXIY
+      MXNYHYIUAYAYLVEVPVJAVRUEVSVTAWAUSOXIYNYOVBYQYPVMXIXGGTZYOUEUFUBZYNUEUFUBX
+      IYRXJXLUGUHXLXJUIZYSRXIXJWBUNXLWBUNYTYSVIPQXJXLWCWDWEXIYNYOUEUFYQWFVPWGAB
+      WBUNCWBUNWOWNVIABDEHJKLMPWHACDFHJKLNQWHBCWCWDWI $.
+  $}
+
+  ${
     $d j k m n x A $.  $d j k m n x y F $.  $d j k m n x y ph $.
     $d j k m n x R $.
     caurcvgr.1 $e |- ( ph -> A C_ RR ) $.

@@ -303796,6 +303796,183 @@ $)
   $}
 
   ${
+    quslidleq.i $e |- I = ( LIdeal ` R ) $.
+    quslidleq.b $e |- B = ( Base ` R ) $.
+    quslidleq.m $e |- .- = ( -g ` R ) $.
+    $( Two classes modulo a left ideal are equal iff the difference of their
+       representatives is in the ideal.  Compare ~ eqgeqsub and ~ qusecsub .
+       Ported from theorem "Ideal.Quotient.eq" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Quotient.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    quslidleq $p |- ( ( ( R e. Ring /\ S e. I ) /\ ( X e. B /\ Y e. B ) )
+        -> ( [ X ] ( R ~QG S ) = [ Y ] ( R ~QG S ) <-> ( X .- Y ) e. S ) ) $=
+      ( crg wcel wa cnsg cfv cqg co cec wceq syl wb csubg simpll simplr syl2anc
+      lidlsubg cabl ringabl ablnsg eleqtrrd simprl simprr eqid eqgeqsub syl3anc
+      ) BKLZCDLZMZFALZGALZMZMZCBNOZLUSUTFBCPQZRGVDRSFGEQCLUAVBCBUBOZVCVBUPUQCVE
+      LUPUQVAUCZUPUQVAUDBDCHUFUEVBBUGLZVCVESVBUPVGVFBUHTBUITUJURUSUTUKURUSUTULA
+      VDCBEFGIJVDUMUNUO $.
+  $}
+
+  ${
+    quslidleq0.u $e |- U = ( R /s ( R ~QG S ) ) $.
+    quslidleq0.i $e |- I = ( LIdeal ` R ) $.
+    $( The class of an element modulo a left ideal is zero iff the element
+       is in the ideal.  Compare ~ quseq0 .  Ported from theorem
+       "Ideal.Quotient.eq__zero__iff__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Quotient.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    quslidleq0 $p |- ( ( R e. Ring /\ S e. I ) -> ( [ X ] ( R ~QG S ) = (
+        0g ` U ) <-> X e. S ) ) $=
+      ( crg wcel wa cnsg cfv cqg co cec c0g wceq wb csubg syl simpl cabl ablnsg
+      simpr lidlsubg syl2anc ringabl eleqtrrd quseq0 ) AHIZBDIZJZBAKLZIEABMNOCP
+      LQEBIRULBASLZUMULUJUKBUNIUJUKUAZUJUKUDADBGUEUFULAUBIZUMUNQULUJUPUOAUGTAUC
+      TUHBACEFUIT $.
+  $}
+
+  ${
+    qus2idleq1.u $e |- U = ( R /s ( R ~QG S ) ) $.
+    qus2idleq1.i $e |- I = ( 2Ideal ` R ) $.
+    qus2idleq1.b $e |- B = ( Base ` R ) $.
+    qus2idleq1.m $e |- .- = ( -g ` R ) $.
+    qus2idleq1.o $e |- .1. = ( 1r ` R ) $.
+    $( The class of an element modulo a two-sided ideal is the unity iff the
+       element minus one is in the ideal.  Compare ~ quslidleq .  Ported from
+       theorem "Ideal.Quotient.mk__eq__one__iff__sub__mem" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Quotient.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qus2idleq1 $p |- ( ( ( R e. Ring /\ S e. I ) /\ X e. B ) -> ( [ X ] ( R
+        ~QG S ) = ( 1r ` U ) <-> ( X .- .1. ) e. S ) ) $=
+      ( crg wcel wa co cec wceq cfv cqg cur simpll simplr syl2anc simprd eqeq2d
+      qus1 clidl c2idl eleqtrdi 2idllidld simpr ringidcl syl quslidleq syl22anc
+      wb eqid bitr3d ) BNOZCFOZPZHAOZPZHBCUAQZRZEVFRZSZVGDUBTZSHEGQCOZVEVHVJVGV
+      EDNOZVHVJSZVEVAVBVLVMPVAVBVDUCZVAVBVDUDZBCDEFIJMUHUEUFUGVEVACBUITZOVDEAOZ
+      VIVKURVNVEBCVECFBUJTVOJUKULVCVDUMVEVAVQVNABEKMUNUOABCVPGHEVPUSKLUPUQUT $.
+  $}
+
+  ${
+    qus0eq1.u $e |- U = ( R /s ( R ~QG S ) ) $.
+    qus0eq1.i $e |- I = ( 2Ideal ` R ) $.
+    qus0eq1.b $e |- B = ( Base ` R ) $.
+    $( In the quotient of a ring by a two-sided ideal, zero equals the unity
+       iff the ideal is the whole ring.  Compare ~ 2idl1el .  Ported from
+       theorem "Ideal.Quotient.zero__eq__one__iff" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Quotient.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qus0eq1 $p |- ( ( R e. Ring /\ S e. I ) -> ( ( 0g ` U ) = ( 1r ` U )
+        <-> S = B ) ) $=
+      ( crg wcel wa c0g cfv cur wceq cqg co cec eqid syl2anc simpl simpr simprd
+      qus1 eqeq2d eqcom clidl c2idl eleqtrdi 2idllidld quslidleq0 bitrid bitr3d
+      wb 2idl1el bitrd ) BIJZCEJZKZDLMZDNMZOZBNMZCJZCAOUSUTVCBCPQRZOZVBVDUSVEVA
+      UTUSDIJZVEVAOZUSUQURVGVHKUQURUAZUQURUBZBCDVCEFGVCSZUDTUCUEVFVEUTOZUSVDUTV
+      EUFUSUQCBUGMZJVLVDUNVIUSBCUSCEBUHMVJGUIUJBCDVMVCFVMSUKTULUMABEVCCGHVKUOUP
+      $.
+  $}
+
+  ${
+    qus0ne1.u $e |- U = ( R /s ( R ~QG S ) ) $.
+    qus0ne1.i $e |- I = ( 2Ideal ` R ) $.
+    qus0ne1.b $e |- B = ( Base ` R ) $.
+    $( In the quotient of a ring by a two-sided ideal, zero differs from the
+       unity iff the ideal is proper.  Compare ~ qus0eq1 .  Ported from theorem
+       "Ideal.Quotient.zero__ne__one__iff" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Quotient.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qus0ne1 $p |- ( ( R e. Ring /\ S e. I ) -> ( ( 0g ` U ) =/= ( 1r ` U )
+        <-> S =/= B ) ) $=
+      ( crg wcel wa c0g cfv cur qus0eq1 necon3bid ) BIJCEJKDLMDNMCAABCDEFGHOP
+      $.
+  $}
+
+  ${
+    qusnzrb.u $e |- U = ( R /s ( R ~QG S ) ) $.
+    qusnzrb.i $e |- I = ( 2Ideal ` R ) $.
+    qusnzrb.b $e |- B = ( Base ` R ) $.
+    $( The quotient of a ring by a two-sided ideal is a nonzero ring iff the
+       ideal is proper.  Compare ~ qsnzr .  Ported from theorem
+       "Ideal.Quotient.nontrivial__iff" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Quotient.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qusnzrb $p |- ( ( R e. Ring /\ S e. I ) -> ( U e. NzRing <-> S =/= B )
+        ) $=
+      ( crg wcel wa cnzr c0g cfv cur wne eqid isnzr qusring biantrurd bitr4id
+      necom bitrdi qus0ne1 bitrd ) BIJCEJKZDLJZDMNZDONZPZCAPUFUGUIUHPZUJUFUGDIJ
+      ZUKKUKDUIUHUIQUHQRUFULUKBCDEFGSTUAUIUHUBUCABCDEFGHUDUE $.
+  $}
+
+  ${
+    $d x B $.
+    $d x K $.
+    $d x R $.
+    $d x U $.
+    $d x X $.
+    $d x Y $.
+    $d x .|| $.
+    qusrspsneq0.u $e |- U = ( R /s ( R ~QG ( K ` { X } ) ) ) $.
+    qusrspsneq0.b $e |- B = ( Base ` R ) $.
+    qusrspsneq0.k $e |- K = ( RSpan ` R ) $.
+    qusrspsneq0.d $e |- .|| = ( ||r ` R ) $.
+    $( The class of ` Y ` modulo the ideal generated by ` X ` is zero iff `
+       Y ` is a left multiple of ` X ` .  Compare ~ quslidleq0 .  Ported from
+       theorem "Ideal.Quotient.eq__zero__iff__dvd" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Quotient.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qusrspsneq0 $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( [ Y ] ( R
+        ~QG ( K ` { X } ) ) = ( 0g ` U ) <-> X .|| Y ) ) $=
+      ( vx crg wcel cfv wceq wbr wb syl2anc bitrd w3a csn cqg co cec c0g cv cab
+      clidl simp1 wss simp2 snssd eqid rspcl quslidleq0 rspsn simp3 breq2 elabg
+      eleq2d syl ) CMNZFANZGANZUAZGCFUBZEOZUCUDUEDUFOPZGFLUGZBQZLUHZNZFGBQZVFVI
+      GVHNZVMVFVCVHCUIOZNZVIVORVCVDVEUJZVFVCVGAUKVQVRVFFAVCVDVEULZUMACVPVGEJIVP
+      UNZUOSCVHDVPGHVTUPSVFVHVLGVFVCVDVHVLPVRVSLABCFEIJKUQSVATVFVEVMVNRVCVDVEUR
+      VKVNLGAVJGFBUSUTVBT $.
+  $}
+
+  ${
+    qusrspsn0.u $e |- U = ( R /s ( R ~QG ( K ` { X } ) ) ) $.
+    qusrspsn0.b $e |- B = ( Base ` R ) $.
+    qusrspsn0.k $e |- K = ( RSpan ` R ) $.
+    $( The class of an element modulo the ideal it generates is zero.
+       Compare ~ qusrspsneq0 .  Ported from theorem
+       "Ideal.Quotient.mk__singleton__self" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Quotient.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qusrspsn0 $p |- ( ( R e. Ring /\ X e. B ) -> [ X ] ( R ~QG ( K ` { X }
+        ) ) = ( 0g ` U ) ) $=
+      ( crg wcel wa csn cfv cqg co cec c0g wceq rspsnid syl2anc clidl simpl wss
+      wb simpr snssd eqid rspcl quslidleq0 mpbird ) BIJZEAJZKZEBELZDMZNOPCQMRZE
+      UOJZABEDGHSUMUKUOBUAMZJZUPUQUDUKULUBZUMUKUNAUCUSUTUMEAUKULUEUFABURUNDHGUR
+      UGZUHTBUOCUREFVAUITUJ $.
+  $}
+
+  ${
     lidlnegclb.u $e |- U = ( LIdeal ` R ) $.
     lidlnegclb.b $e |- B = ( Base ` R ) $.
     lidlnegclb.n $e |- N = ( invg ` R ) $.

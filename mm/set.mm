@@ -333898,6 +333898,108 @@ $)
   $}
 
   ${
+    cnclsss.1 $e |- X = U. J $.
+    cnclsss.2 $e |- Y = U. K $.
+    $( If a continuous function maps a set into another, it maps the closure
+       of the first into the closure of the second.  Compare ~ cnclsi .  Ported
+       from theorem "Set.MapsTo.closure" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnclsss $p |- ( ( F e. ( J Cn K ) /\ ( S C_ X /\ T C_ Y ) /\ ( F " S )
+        C_ T ) -> ( F " ( ( cls ` J ) ` S ) ) C_ ( ( cls ` K ) ` T ) ) $=
+      ( ccn co wcel wss wa cima w3a ccl cfv simp1 simp2l cnclsi ctop cntop2 syl
+      syl2anc simp2r simp3 clsss syl3anc sstrd ) CDEJKLZAFMZBGMZNZCAOZBMZPZCADQ
+      RROZUOEQRZRZBUSRZUQUKULURUTMUKUNUPSZUKULUMUPTACDEFHUAUEUQEUBLZUMUPUTVAMUQ
+      UKVCVBCDEUCUDUKULUMUPUFUKUNUPUGBUOEGIUHUIUJ $.
+  $}
+
+  ${
+    cnelcls.1 $e |- X = U. J $.
+    cnelcls.2 $e |- Y = U. K $.
+    $( If a continuous function maps a set into another, it maps each point
+       of the closure of the first into the closure of the second.  Ported from
+       theorem "map__mem__closure" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnelcls $p |- ( ( F e. ( J Cn K ) /\ ( S C_ X /\ T C_ Y ) /\ ( ( F " S
+        ) C_ T /\ A e. ( ( cls ` J ) ` S ) ) ) -> ( F ` A ) e. ( ( cls ` K ) `
+        T ) ) $=
+      ( ccn co wcel wss wa cima ccl cfv syl3anc syl w3a simp1 simp2 cnclsss wfn
+      simp3l wf cnf ffn ctop cntop1 simp2l clsss3 syl2anc simp3r fnfvima sseldd
+      ) DEFKLMZBGNZCHNZOZDBPCNZABEQRRZMZOZUAZDVCPZCFQRRZADRZVFURVAVBVGVHNURVAVE
+      UBZURVAVEUCURVAVBVDUFBCDEFGHIJUDSVFDGUEZVCGNZVDVIVGMVFGHDUGZVKVFURVMVJDEF
+      GHIJUHTGHDUITVFEUJMZUSVLVFURVNVJDEFUKTURUSUTVEULBEGIUMUNURVAVBVDUOGVCDAUP
+      SUQ $.
+  $}
+
+  ${
+    cnclscld.1 $e |- X = U. J $.
+    cnclscld.2 $e |- Y = U. K $.
+    $( If a continuous function maps a set into a closed set, it maps the
+       closure of the first set into the closed set.  Compare ~ cnclsss .
+       Ported from theorem "Set.MapsTo.closure__left" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnclscld $p |- ( ( F e. ( J Cn K ) /\ S C_ X /\ ( C e. ( Clsd ` K ) /\
+        ( F " S ) C_ C ) ) -> ( F " ( ( cls ` J ) ` S ) ) C_ C ) $=
+      ( ccn co wcel wss ccld cfv cima wa w3a ccl syl simp1 simp2 simp3l cnclsss
+      cldss jca simp3r syl3anc wceq cldcls sseqtrd ) CDEJKLZBFMZAENOLZCBPAMZQZR
+      ZCBDSOOPZAESOOZAUQULUMAGMZQUOURUSMULUMUPUAUQUMUTULUMUPUBUQUNUTULUMUNUOUCZ
+      AEGIUETUFULUMUNUOUGBACDEFGHIUDUHUQUNUSAUIVAAEUJTUK $.
+  $}
+
+  ${
+    cnclsima.1 $e |- X = U. J $.
+    cnclsima.2 $e |- Y = U. K $.
+    $( The closure of the image of the closure of a set under a continuous
+       function is the closure of the image of the set.  Compare ~ cnclsi .
+       Ported from theorem "closure__image__closure" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnclsima $p |- ( ( F e. ( J Cn K ) /\ S C_ X ) -> ( ( cls ` K ) ` ( F "
+        ( ( cls ` J ) ` S ) ) ) = ( ( cls ` K ) ` ( F " S ) ) ) $=
+      ( ccn co wcel wss wa ccl cfv cima ctop syl fimass syl2anc simpl cntop2 wf
+      ccld clscld cnclsi clsss2 cntop1 simpr sscls imass2 clsss syl3anc eqssd
+      cnf ) BCDIJKZAELZMZBACNOOZPZDNOZOZBAPZVAOZURVDDUDOKZUTVDLVBVDLURDQKZVCFLZ
+      VEURUPVFUPUQUAZBCDUBRZUREFBUCZVGURUPVJVHBCDEFGHUORZEFBASRVCDFHUETABCDEGUF
+      VDUTDFHUGTURVFUTFLZVCUTLZVDVBLVIURVJVLVKEFBUSSRURAUSLZVMURCQKZUQVNURUPVOV
+      HBCDUHRUPUQUIACEGUJTAUSBUKRUTVCDFHULUMUN $.
+  $}
+
+  ${
+    cnclssscnv.1 $e |- X = U. J $.
+    cnclssscnv.2 $e |- Y = U. K $.
+    $( The closure of a set is included in the preimage of the closure of
+       its image under a continuous function.  Compare ~ cnclsi and ~ cncls2i .
+       Ported from theorem "closure__subset__preimage__closure__image" in
+       Lean's Mathlib (Mathlib.Topology.Continuous).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cnclssscnv $p |- ( ( F e. ( J Cn K ) /\ S C_ X ) -> ( ( cls ` J ) ` S )
+        C_ ( `' F " ( ( cls ` K ) ` ( F " S ) ) ) ) $=
+      ( ccn co wcel wss wa ccl cfv cima ccnv cnclsi syl syl2anc cdm wb wf simpl
+      wfun cnf ffun ctop cntop1 simpr clsss3 wceq fdm sseqtrrd funimass3 mpbid
+      ) BCDIJKZAELZMZBACNOOZPBAPDNOOZLZUTBQVAPLZABCDEGRUSBUEZUTBUAZLVBVCUBUSEFB
+      UCZVDUSUQVFUQURUDZBCDEFGHUFSZEFBUGSUSUTEVEUSCUHKZURUTELUSUQVIVGBCDUISUQUR
+      UJACEGUKTUSVFVEEULVHEFBUMSUNUTVABUOTUP $.
+  $}
+
+  ${
     $d f x J $.  $d f x K $.  $d f x L $.  $d f x X $.
     cnss1.1 $e |- X = U. J $.
     $( If the topology ` K ` is finer than ` J ` , then there are more

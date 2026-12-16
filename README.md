@@ -52,17 +52,6 @@ Big thanks to the https://github.com/david-a-wheeler/mmverify.py project which w
 
 The bundled `mm/set.mm` started from the [December 14, 2026 upstream revision](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm). Since then AI models have added new theorems to it, so it is no longer identical to upstream.
 
-The first goal of this effort is to port proofs from Lean's [Mathlib](https://github.com/leanprover-community/mathlib4) to `set.mm`. The work starts with small lattice theorems that Mathlib has and `set.mm` lacks.
+The first goal of this effort is to port proofs from Lean's [Mathlib](https://github.com/leanprover-community/mathlib4) to `set.mm`.
 
-Every added theorem is marked as AI generated in its comment. The comment names the model that wrote it and the Mathlib theorem it was ported from. Each added proof is checked with Forematics, [metamath.exe](https://github.com/metamath/metamath-exe) and [mmverify.py](https://github.com/david-a-wheeler/mmverify.py).
-
-| Theorem | Mathlib theorem | Written by |
-| --- | --- | --- |
-| `dlatcand` | `eq_of_inf_eq_sup_eq` | Gemini Carbon |
-| `dlatcan` | `eq_of_inf_eq_sup_eq` | Gemini Carbon |
-| `latjeqm` | `sup_eq_iff_inf_eq` | Claude Fable 5.2 |
-| `latjlemeq` | `sup_le_inf` | Claude Fable 5.2 |
-| `latmeqj` | `inf_eq_sup` | Claude Fable 5.2 |
-| `dlatmjdir` | `inf_sup_right` | Claude Fable 5.2 |
-| `dlatjmdir` | `sup_inf_right` | Claude Fable 5.2 |
-| `dlatlecand` | `le_of_inf_le_sup_le` | Claude Fable 5.2 |
+Every added theorem is marked as AI generated in its comment, which names the model that wrote it.

@@ -354023,6 +354023,27 @@ $)
       CSABCDEUDS $.
   $}
 
+  ${
+    cnrestcmp.1 $e |- X = U. J $.
+    $( The image of a compact set under a function continuous on it is
+       compact.  Compare ~ imacmp .  Ported from theorem
+       "IsCompact.image__of__continuousOn" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrestcmp $p |- ( ( ( J e. Top /\ A C_ X ) /\ ( ( J |`t A ) e. Comp /\
+        ( F |` A ) e. ( ( J |`t A ) Cn K ) ) ) -> ( K |`t ( F " A ) ) e. Comp )
+        $=
+      ( ctop wcel wss wa crest co ccmp cres ccn cima resima oveq2i wceq syl2anc
+      simprr cuni simpll simplr restuni oveq2d simprl eqid restid eqtrd eqeltrd
+      syl imacmp eqeltrrid ) CGHZAEIZJZCAKLZMHZBANZURDOLHZJZJZDBAPZKLDUTAPZKLZM
+      VEVDDKBAQRVCVAURAKLZMHVFMHUQUSVAUAVCVGURMVCVGURURUBZKLZURVCAVHURKVCUOUPAV
+      HSUOUPVBUCUOUPVBUDACEFUETUFVCUSVIURSUQUSVAUGZURMVHVHUHUIULUJVJUKAUTURDUMT
+      UN $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

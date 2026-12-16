@@ -267337,6 +267337,39 @@ $)
   $}
 
   ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k Y $.
+    $d k ph $.
+    $d k .0. $.
+    gsummptunz2.b $e |- B = ( Base ` G ) $.
+    gsummptunz2.z $e |- .0. = ( 0g ` G ) $.
+    gsummptunz2.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptunz2.a $e |- ( ph -> A e. Fin ) $.
+    gsummptunz2.e $e |- ( ( ph /\ k e. ( A u. { M } ) ) -> X e. B ) $.
+    gsummptunz2.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    gsummptunz2.h $e |- ( ( ph /\ -. M e. A ) -> Y = .0. ) $.
+    $( Adding an index to a finite sum in a commutative monoid does not
+       change the sum if the index is already there or its term vanishes.
+       Compare ~ gsummptunz .  Ported from theorem
+       "Finset.sum__insert__of__eq__zero__if__notMem" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptunz2 $p |- ( ph -> ( G gsum ( k e. ( A u. { M } ) |-> X ) ) = (
+        G gsum ( k e. A |-> X ) ) ) $=
+      ( wcel cmpt cgsu wceq csn cun co wss snssi ssequn2 sylib oveq2d adantl wn
+      mpteq1d wa ccmn adantr cfn cv adantlr gsummptunz pm2.61dan ) AFBQZEDBFUAZ
+      UBZGRZSUCEDBGRZSUCTZUTVEAUTVCVDESUTDVBBGUTVABUDVBBTFBUEVABUFUGUKUHUIAUTUJ
+      ZULBCDEFGHIJKAEUMQVFLUNABUOQVFMUNADUPZVBQGCQVFNUQAVGFTGHTVFOUQPURUS $.
+  $}
+
+  ${
     $d x y A $.  $d x B $.  $d y C $.  $d x y D $.  $d x E $.  $d x y ph $.
     gsummptf1o.x $e |- F/_ x H $.
     gsummptf1o.b $e |- B = ( Base ` G ) $.

@@ -194789,6 +194789,149 @@ $)
   $}
 
   ${
+    $( The exponential of a real is greater than 1 iff the real is positive.
+       Compare ~ efgt1 and ~ loggt0b .  Ported from theorem
+       "Real.one__lt__exp__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    efgt1b $p |- ( A e. RR -> ( 1 < ( exp ` A ) <-> 0 < A ) ) $=
+      ( cr wcel cc0 clt wbr c1 ce cfv wb 0re eflt mpan ef0 breq1i bitrdi bicomd
+      ) ABCZDAEFZGAHIZEFZRSDHIZTEFZUADBCRSUCJKDALMUBGTENOPQ $.
+  $}
+
+  ${
+    $( The exponential of a real is less than 1 iff the real is negative.
+       Compare ~ efgt1b .  Ported from theorem "Real.exp__lt__one__iff" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Exponential).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    eflt1b $p |- ( A e. RR -> ( ( exp ` A ) < 1 <-> A < 0 ) ) $=
+      ( cr wcel cc0 clt wbr ce cfv c1 0re eflt mpan2 ef0 breq2i bitrdi bicomd
+      wb ) ABCZADEFZAGHZIEFZRSTDGHZEFZUARDBCSUCQJADKLUBITEMNOP $.
+  $}
+
+  ${
+    $( The exponential of a real is at most 1 iff the real is at most 0.
+       Compare ~ efgt1b .  Ported from theorem "Real.exp__le__one__iff" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Exponential).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    efle1b $p |- ( A e. RR -> ( ( exp ` A ) <_ 1 <-> A <_ 0 ) ) $=
+      ( cr wcel cc0 cle wbr ce cfv c1 0re efle mpan2 ef0 breq2i bitrdi bicomd
+      wb ) ABCZADEFZAGHZIEFZRSTDGHZEFZUARDBCSUCQJADKLUBITEMNOP $.
+  $}
+
+  ${
+    $( The exponential of a real is at least 1 iff the real is nonnegative.
+       Compare ~ efgt1b and ~ logge0b .  Ported from theorem
+       "Real.one__le__exp__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    efge1b $p |- ( A e. RR -> ( 1 <_ ( exp ` A ) <-> 0 <_ A ) ) $=
+      ( cr wcel cc0 cle wbr c1 ce cfv wb 0re efle mpan ef0 breq1i bitrdi bicomd
+      ) ABCZDAEFZGAHIZEFZRSDHIZTEFZUADBCRSUCJKDALMUBGTENOPQ $.
+  $}
+
+  ${
+    $( The exponential of a real is 1 iff the real is 0.  Compare ~ efeq1
+       for complex arguments.  Ported from theorem "Real.exp__eq__one__iff" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Exponential).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    reefeq1 $p |- ( A e. RR -> ( ( exp ` A ) = 1 <-> A = 0 ) ) $=
+      ( cr wcel cc0 wceq ce cfv c1 0re reef11 mpan2 ef0 eqeq2i bitr3di bicomd
+      wb ) ABCZADEZAFGZHEZQSDFGZEZRTQDBCUBRPIADJKUAHSLMNO $.
+  $}
+
+  ${
+    $( The exponential of any real is at least 1 plus the real.  For
+       negative reals this follows from ~ eflegeo , for positive ones from ~
+       efgt1p .  Mathlib writes the sum as ` ( A + 1 ) ` .  Ported from theorem
+       "Real.add__one__le__exp" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    efge1p $p |- ( A e. RR -> ( 1 + A ) <_ ( exp ` A ) ) $=
+      ( cr wcel c1 co cc0 cle wbr ce cfv 1red simpl readdcld 0red reefcld simpr
+      clt wa syl cdiv caddc efgt0 ltled letrd cneg wceq simpll recnd efneg cmin
+      renegcld le0neg1d mpbid simplr posdifd 1cnd subnegd breq2d mpbird eflegeo
+      cc bitrd oveq2d breqtrd eqbrtrrd elrpd rpefcld lerecd crp efgt1p lelttric
+      wo syl2anc mpjaodan id ) ABCZDAUAEZFGHZVQAIJZGHZFVQQHZVPVRRZVQFVSWBDAWBKV
+      PVRLZMWBNZWBAWCOZVPVRPWBFVSWDWEWBVPFVSQHWCAUBSUCUDVPWARZAFGHZVTFAQHZWFWGR
+      ZVTDVSTEZDVQTEZGHWIAUEZIJZWJWKGWIAVACWMWJUFWIAVPWAWGUGZUHZAUISWIWMDDWLUJE
+      ZTEWKGWIWLWIAWNUKZWIWGFWLGHWFWGPWIAWNULUMWIWLDQHZWAVPWAWGUNZWIWRFWPQHWAWI
+      WLDWQWIKZUOWIWPVQFQWIDAWIUPWOUQZURVBUSUTWIWPVQDTXAVCVDVEWIVQVSWIVQWIDAWTW
+      NMWSVFWIAWNVGVHUSWFWHRZVQVSXBDAXBKVPWAWHUGZMXBAXCOXBAVICVQVSQHXBAXCWFWHPV
+      FAVJSUCWFVPFBCZWGWHVLVPWALWFNAFVKVMVNVPVQBCXDVRWAVLVPDAVPKVPVOMVPNVQFVKVM
+      VN $.
+  $}
+
+  ${
+    $( The exponential of the negative of a real is at least 1 minus the
+       real.  This is ~ efge1p at ` -u A ` .  Ported from theorem
+       "Real.one__sub__le__exp__neg" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    efnegge1m $p |- ( A e. RR -> ( 1 - A ) <_ ( exp ` -u A ) ) $=
+      ( cr wcel c1 cneg caddc co cmin ce cfv cle 1cnd id recnd negsubd renegcld
+      wbr efge1p syl eqbrtrrd ) ABCZDAEZFGZDAHGUBIJZKUADAUALUAAUAMZNOUAUBBCUCUD
+      KQUAAUEPUBRST $.
+  $}
+
+  ${
+    $( The exponential of a real is at least ` _e ` times the real.  This is
+       ~ efge1p at ` ( A - 1 ) ` .  Ported from theorem
+       "Real.exp__one__mul__le__exp" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    emulleef $p |- ( A e. RR -> ( _e x. A ) <_ ( exp ` A ) ) $=
+      ( cr wcel ceu cmul co ce cfv cle cdiv c1 cmin caddc 1cnd id recnd cc df-e
+      wbr crp pncan3d 1red resubcld efge1p eqbrtrrd efsub syl2anc eqcomi oveq2i
+      syl eqtrdi breqtrd reefcld 1re rpefcl ax-mp eqeltri a1i lemuldiv2d mpbird
+      wceq ) ABCZDAEFAGHZISAVCDJFZISVBAAKLFZGHZVDIVBKVEMFZAVFIVBKAVBNZVBAVBOZPZ
+      UAVBVEBCVGVFISVBAKVIVBUBUCVEUDUJUEVBVFVCKGHZJFZVDVBAQCKQCVFVLVAVJVHAKUFUG
+      VKDVCJDVKRUHUIUKULVBAVCDVIVBAVIUMDTCVBDVKTRKBCVKTCUNKUOUPUQURUSUT $.
+  $}
+
+  ${
+    $( The absolute value of the exponential of a real is the exponential
+       itself.  Compare ~ absef .  Ported from theorem "Real.abs__exp" in
+       Lean's Mathlib (Mathlib.Analysis.Complex.Exponential).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    absefre $p |- ( A e. RR -> ( abs ` ( exp ` A ) ) = ( exp ` A ) ) $=
+      ( cr wcel ce cfv id reefcld cc0 0red efgt0 ltled absidd ) ABCZADEZMAMFGZM
+      HNMIOAJKL $.
+  $}
+
+  ${
     $d x A $.
     $( Value of the sine function.  (Contributed by NM, 14-Mar-2005.)  (Revised
        by Mario Carneiro, 10-Nov-2013.) $)

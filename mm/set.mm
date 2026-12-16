@@ -221386,6 +221386,172 @@ $)
   $}
 
   ${
+    $d x y C $.
+    $d x y D $.
+    $d x y E $.
+    $d x y F $.
+    $d x y G $.
+    $d x y ph $.
+    fthcofth.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fthcofth.g $e |- ( ph -> G e. ( D Func E ) ) $.
+    fthcofth.k $e |- ( ph -> ( G o.func F ) e. ( C Faith E ) ) $.
+    $( If the composite ` G o. F ` of two functors is faithful, then ` F `
+       is faithful.  Compare ~ cofth .  Ported from theorem
+       "CategoryTheory.Functor.Faithful.of__comp" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.FullyFaithful).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fthcofth $p |- ( ph -> F e. ( C Faith D ) ) $=
+      ( vx vy cfv c2nd co wcel wceq sylancr ccom eqid adantr c1st cop cfth wrel
+      cfunc relfunc 1st2nd wbr cv chom wf1 cbs wral 1st2ndbr wa ccnv cid simprl
+      wf cres simprr funcf2 coass ccofu relfth fthf1 wb cofu2nd f1eq1 syl mpbid
+      f1cocnv1 eqtrid fcof1 syl2anc ralrimivva isfth2 sylanbrc df-br eqeltrd
+      sylib ) AEEUALZEMLZUBZBCUCNZABCUENZUDZEWFOZEWDPBCUFZGEWFUGQAWBWCWEUHZWDWE
+      OAWBWCWFUHZJUIZKUIZBUJLZNZWLWBLZWMWBLZCUJLZNZWLWMWCNZUKZKBULLZUMJXBUMWJAW
+      GWHWKWIGEWFUNQZAXAJKXBXBAWLXBOZWMXBOZUOZUOZWOWSWTUSWPWQFMLNZWTRZUPZXHRZWT
+      RZUQWOUTZPXAXGXBBCWBWCWNWRWLWMXBSZWNSZWRSZAWKXFXCTAXDXEURZAXDXEVAZVBXGXLX
+      JXIRZXMXJXHWTVCXGWOWLFEVDNZUALZLWMYALDUJLZNZXIUKZXSXMPXGWOYCWLWMXTMLZNZUK
+      ZYDXGXBBDYAYEWNYBWLWMXNXOYBSAYAYEBDUCNZUHZXFAYHUDXTYHOYIBDVEIXTYHUNQTXQXR
+      VFXGYFXIPYGYDVGXGXBBCDEFWLWMXNAWHXFGTAFCDUENOXFHTXQXRVHWOYCYFXIVIVJVKWOYC
+      XIVLVJVMWOWSXKWTVNVOVPJKXBBCWBWCWNWRXNXOXPVQVRWBWCWEVSWAVT $.
+  $}
+
+  ${
+    $d x y C $.
+    $d x y D $.
+    $d x y E $.
+    $d x y F $.
+    $d x y G $.
+    $d x y ph $.
+    fullcofull.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fullcofull.g $e |- ( ph -> G e. ( D Faith E ) ) $.
+    fullcofull.k $e |- ( ph -> ( G o.func F ) e. ( C Full E ) ) $.
+    $( If the composite ` G o. F ` of two functors is full and ` G ` is
+       faithful, then ` F ` is full.  Compare ~ cofull .  Ported from theorem
+       "CategoryTheory.Functor.Full.of__comp__faithful" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.FullyFaithful).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fullcofull $p |- ( ph -> F e. ( C Full D ) ) $=
+      ( vx vy cfv co wcel wceq wfo ccom eqid adantr syl c1st c2nd cop cful wrel
+      cfunc relfunc 1st2nd sylancr wbr chom cbs wral 1st2ndbr ccnv wf1o wf1 crn
+      cv wa cfth relfth funcf1 simprl ffvelcdmd simprr fthf1 wf wss f1f relfull
+      frn ccofu fullfo fthfunc sselid cofu2nd eqidd cofu1 oveq12d foeq123d forn
+      mpbid rncoss a1i eqsstrrd eqssd dff1o5 sylanbrc f1ocnv f1ofo foco syl2anc
+      wb coass cres f1cocnv1 coeq1d funcf2 fcoi2 eqtrd eqtr3id foeq1 ralrimivva
+      cid isfull2 df-br sylib eqeltrd ) AEEUALZEUBLZUCZBCUDMZABCUFMZUEZEXNNZEXL
+      OBCUGZGEXNUHUIAXJXKXMUJZXLXMNAXJXKXNUJZJUSZKUSZBUKLZMZXTXJLZYAXJLZCUKLZMZ
+      XTYAXKMZPZKBULLZUMJYJUMXRAXOXPXSXQGEXNUNUIZAYIJKYJYJAXTYJNZYAYJNZUTZUTZYC
+      YGYDYEFUBLZMZUOZYQYHQZQZPZYIYOYDFUALZLZYEUUBLZDUKLZMZYGYRPZYCUUFYSPZUUAYO
+      UUFYGYRUPZUUGYOYGUUFYQUPZUUIYOYGUUFYQUQZYQURZUUFOUUJYOCULLZCDUUBYPYFUUEYD
+      YEUUMRZYFRZUUERZAUUBYPCDVAMZUJZYNAUUQUEFUUQNUURCDVBHFUUQUNUISYOYJUUMXTXJY
+      OYJUUMBCXJXKYJRZUUNAXSYNYKSZVCZAYLYMVDZVEYOYJUUMYAXJUVAAYLYMVFZVEVGZYOUUL
+      UUFYOYGUUFYQVHZUULUUFVIYOUUKUVEUVDYGUUFYQVJTYGUUFYQVLTYOUUFYSURZUULYOUUHU
+      VFUUFOYOYCXTFEVMMZUALZLZYAUVHLZUUEMZXTYAUVGUBLZMZPUUHYOYJBDUVHUVLYBUUEXTY
+      AUUSUUPYBRZAUVHUVLBDUDMZUJZYNAUVOUEUVGUVONUVPBDVKIUVGUVOUNUISUVBUVCVNYOYC
+      YCUVKUUFUVMYSYOYJBCDEFXTYAUUSAXPYNGSZAFCDUFMZNYNAUUQUVRFCDVOHVPSZUVBUVCVQ
+      YOYCVRYOUVIUUCUVJUUDUUEYOYJBCDEFXTUUSUVQUVSUVBVSYOYJBCDEFYAUUSUVQUVSUVCVS
+      VTWAWCZYCUUFYSWBTUVFUULVIYOYQYHWDWEWFWGYGUUFYQWHWIYGUUFYQWJTUUFYGYRWKTUVT
+      YCUUFYGYRYSWLWMYOYTYHOUUAYIWNYOYTYRYQQZYHQZYHYRYQYHWOYOUWBXEYGWPZYHQZYHYO
+      UWAUWCYHYOUUKUWAUWCOUVDYGUUFYQWQTWRYOYCYGYHVHUWDYHOYOYJBCXJXKYBYFXTYAUUSU
+      VNUUOUUTUVBUVCWSYCYGYHWTTXAXBYCYGYTYHXCTWCXDJKYJBCXJXKYBYFUUSUUOUVNXFWIXJ
+      XKXMXGXHXI $.
+  $}
+
+  ${
+    ffthcnvfv.b $e |- B = ( Base ` C ) $.
+    ffthcnvfv.h $e |- H = ( Hom ` C ) $.
+    ffthcnvfv.j $e |- J = ( Hom ` D ) $.
+    ffthcnvfv.f $e |- ( ph -> F ( ( C Full D ) i^i ( C Faith D ) ) G ) $.
+    ffthcnvfv.x $e |- ( ph -> X e. B ) $.
+    ffthcnvfv.y $e |- ( ph -> Y e. B ) $.
+    ffthcnvfv.r $e |- ( ph -> R e. ( X H Y ) ) $.
+    $( The preimage under a fully faithful functor of the image of a
+       morphism is the morphism itself.  Compare ~ ffthf1o .  Ported from
+       theorem "CategoryTheory.Functor.preimage__map" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.FullyFaithful).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ffthcnvfv $p |- ( ph -> ( `' ( X G Y ) ` ( ( X G Y ) ` R ) ) = R ) $=
+      ( co cfv wf1o wcel ccnv wceq ffthf1o f1ocnvfv1 syl2anc ) AJKHSZJFTKFTISZJ
+      KGSZUAEUHUBEUJTUJUCTEUDABCDFGHIJKLMNOPQUERUHUIEUJUFUG $.
+  $}
+
+  ${
+    ffthcnvid.b $e |- B = ( Base ` C ) $.
+    ffthcnvid.h $e |- H = ( Hom ` C ) $.
+    ffthcnvid.j $e |- J = ( Hom ` D ) $.
+    ffthcnvid.1 $e |- .1. = ( Id ` C ) $.
+    ffthcnvid.i $e |- I = ( Id ` D ) $.
+    ffthcnvid.f $e |- ( ph -> F ( ( C Full D ) i^i ( C Faith D ) ) G ) $.
+    ffthcnvid.x $e |- ( ph -> X e. B ) $.
+    $( The preimage under a fully faithful functor of an identity morphism
+       is an identity morphism.  Compare ~ funcid .  Ported from theorem
+       "CategoryTheory.Functor.preimage__id" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.FullyFaithful).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ffthcnvid $p |- ( ph -> ( `' ( X G X ) ` ( I ` ( F ` X ) ) ) = ( .1. `
+        X ) ) $=
+      ( cfv co wceq ccnv cful wbr cfunc cfth cin wa sylib simpld fullfunc ssbri
+      brin syl funcid wf1o wcel ffthf1o ccat cop df-br funcrcl catidcl f1ocnvfv
+      wi syl2anc mpd ) AKESZKKGTZSKFSZISZUAZVKVIUBSVHUAZABCEDFGIKLOPAFGCDUCTZUD
+      ZFGCDUETZUDZAVOFGCDUFTZUDZAFGVNVRUGUDVOVSUHQFGVNVRUMUIUJVNVPFGCDUKULUNZRU
+      OAKKHTZVJVJJTZVIUPVHWAUQVLVMVEABCDFGHJKKLMNQRRURABCEHKLMOACUSUQZDUSUQZAFG
+      UTZVPUQZWCWDUHAVQWFVTFGVPVAUICDWEVBUNUJRVCWAWBVHVKVIVDVFVG $.
+  $}
+
+  ${
+    ffthcnvco.b $e |- B = ( Base ` C ) $.
+    ffthcnvco.h $e |- H = ( Hom ` C ) $.
+    ffthcnvco.j $e |- J = ( Hom ` D ) $.
+    ffthcnvco.o $e |- .x. = ( comp ` C ) $.
+    ffthcnvco.O $e |- O = ( comp ` D ) $.
+    ffthcnvco.f $e |- ( ph -> F ( ( C Full D ) i^i ( C Faith D ) ) G ) $.
+    ffthcnvco.x $e |- ( ph -> X e. B ) $.
+    ffthcnvco.y $e |- ( ph -> Y e. B ) $.
+    ffthcnvco.z $e |- ( ph -> Z e. B ) $.
+    ffthcnvco.r $e |- ( ph -> R e. ( ( F ` X ) J ( F ` Y ) ) ) $.
+    ffthcnvco.s $e |- ( ph -> S e. ( ( F ` Y ) J ( F ` Z ) ) ) $.
+    $( The preimage under a fully faithful functor of a composite is the
+       composite of the preimages.  Compare ~ funcco .  Ported from theorem
+       "CategoryTheory.Functor.preimage__comp" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.FullyFaithful).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ffthcnvco $p |- ( ph -> ( `' ( X G Z ) ` ( S ( <. ( F ` X ) , ( F ` Y )
+        >. O ( F ` Z ) ) R ) ) = ( ( `' ( Y G Z ) ` S ) ( <. X , Y >. .x. Z ) (
+        `' ( X G Y ) ` R ) ) ) $=
+      ( co ccnv cfv cop wceq cful wbr cfunc cfth cin brin sylib simpld fullfunc
+      wa ssbri syl wf1o wf ffthf1o f1ocnv f1of ffvelcdmd wcel f1ocnvfv2 syl2anc
+      funcco oveq12d eqtrd wi ccat df-br funcrcl catcocl f1ocnvfv mpd ) AFNOIUG
+      ZUHZUIZEMNIUGZUHZUIZMNUJOGUGUGZMOIUGZUIZFEMHUIZNHUIZUJOHUIZLUGZUGZUKZWPWJ
+      UHUIWIUKZAWKWEWCUIZWHWFUIZWOUGWPABCGDHIJWHWELMNOPQSTAHICDULUGZUMZHICDUNUG
+      ZUMZAXBHICDUOUGZUMZAHIXAXEUPUMXBXFVAUAHIXAXEUQURUSXAXCHICDUTVBVCZUBUCUDAW
+      LWMKUGZMNJUGZEWGAXHXIWGVDZXHXIWGVEAXIXHWFVDZXJABCDHIJKMNPQRUAUBUCVFZXIXHW
+      FVGVCXHXIWGVHVCUEVIZAWMWNKUGZNOJUGZFWDAXNXOWDVDZXNXOWDVEAXOXNWCVDZXPABCDH
+      IJKNOPQRUAUCUDVFZXOXNWCVGVCXNXOWDVHVCUFVIZVMAWSFWTEWOAXQFXNVJWSFUKXRUFXOX
+      NFWCVKVLAXKEXHVJWTEUKXLUEXIXHEWFVKVLVNVOAMOJUGZWLWNKUGZWJVDWIXTVJWQWRVPAB
+      CDHIJKMOPQRUAUBUDVFABCGWHWEJMNOPQSACVQVJZDVQVJZAHIUJZXCVJZYBYCVAAXDYEXGHI
+      XCVRURCDYDVSVCUSUBUCUDXMXSVTXTYAWIWPWJWAVLWB $.
+  $}
+
+  ${
     $d x y A $.  $d x y C $.  $d x y D $.  $d x y ph $.  $d x y F $.
     $d x y G $.  $d x y H $.  $d x y R $.
     fthres2b.a $e |- A = ( Base ` C ) $.

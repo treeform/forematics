@@ -157150,6 +157150,82 @@ $)
       RUMVBJAVASPTULQ $.
   $}
 
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $( The supremum of a nonempty closed interval of extended reals is its
+       upper bound.  Compare ~ icopnfsup .  Ported from theorem "csSup__Icc" in
+       Lean's Mathlib (Mathlib.Order.ConditionallyCompletePartialOrder.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    supxricc $p |- ( ( A e. RR* /\ B e. RR* /\ A <_ B ) -> sup ( ( A [,] B
+        ) , RR* , < ) = B ) $=
+      ( vx vy vz vw cxr wcel cle wbr w3a cicc co c0 wne clt csup xrltle wa idd
+      wceq simp1 simp2 lbicc2 ne0d df-icc cv ixxub syl3anc ) AGHZBGHZABIJZKZUJU
+      KABLMZNOUNGPQBUAUJUKULUBUJUKULUCUMUNAABUDUECDEFABIILCDEUFFUGZBRUOGHZUKSUO
+      BIJTAUORUJUPSAUOIJTUHUI $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $( The infimum of a nonempty closed interval of extended reals is its
+       lower bound.  Ported from theorem "csInf__Icc" in Lean's Mathlib
+       (Mathlib.Order.ConditionallyCompletePartialOrder.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    infxricc $p |- ( ( A e. RR* /\ B e. RR* /\ A <_ B ) -> inf ( ( A [,] B
+        ) , RR* , < ) = A ) $=
+      ( vx vy vz vw cxr wcel cle wbr w3a cicc co c0 wne clt cinf xrltle wa idd
+      wceq simp1 simp2 lbicc2 ne0d df-icc cv ixxlb syl3anc ) AGHZBGHZABIJZKZUJU
+      KABLMZNOUNGPQAUAUJUKULUBUJUKULUCUMUNAABUDUECDEFABIILCDEUFFUGZBRUOGHZUKSUO
+      BIJTAUORUJUPSAUOIJTUHUI $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $( The supremum of a nonempty open interval of extended reals is its
+       upper bound.  Compare ~ ioopnfsup .  Ported from theorem "csSup__Ioo" in
+       Lean's Mathlib (Mathlib.Order.ConditionallyCompleteLattice.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    supxrioo $p |- ( ( A e. RR* /\ B e. RR* /\ A < B ) -> sup ( ( A (,) B )
+        , RR* , < ) = B ) $=
+      ( vx vy vz vw cxr wcel clt wbr w3a cioo co c0 wne csup wceq wa idd xrltle
+      simp1 simp2 simp3 wb ioon0 syl2anc mpbird df-ioo cv ixxub syl3anc ) AGHZB
+      GHZABIJZKZULUMABLMZNOZUPGIPBQULUMUNUAZULUMUNUBZUOUQUNULUMUNUCUOULUMUQUNUD
+      URUSABUEUFUGCDEFABIILCDEUHFUIZGHZUMRUTBIJSUTBTULVARAUTIJSAUTTUJUK $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $( The infimum of a nonempty open interval of extended reals is its
+       lower bound.  Ported from theorem "csInf__Ioo" in Lean's Mathlib
+       (Mathlib.Order.ConditionallyCompleteLattice.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    infxrioo $p |- ( ( A e. RR* /\ B e. RR* /\ A < B ) -> inf ( ( A (,) B )
+        , RR* , < ) = A ) $=
+      ( vx vy vz vw cxr wcel clt wbr w3a cioo co c0 wne cinf wceq wa idd xrltle
+      simp1 simp2 simp3 wb ioon0 syl2anc mpbird df-ioo cv ixxlb syl3anc ) AGHZB
+      GHZABIJZKZULUMABLMZNOZUPGIPAQULUMUNUAZULUMUNUBZUOUQUNULUMUNUCUOULUMUQUNUD
+      URUSABUEUFUGCDEFABIILCDEUHFUIZGHZUMRUTBIJSUTBTULVARAUTIJSAUTTUJUK $.
+  $}
+
   $( The positive reals are unbounded above.  (Contributed by Mario Carneiro,
      7-May-2016.) $)
   rpsup $p |- sup ( RR+ , RR* , < ) = +oo $=

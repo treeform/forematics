@@ -156259,6 +156259,442 @@ $)
       WP $.
   $}
 
+  ${
+    $( A nonempty finite set of sequential integers is a subset of another
+       one if and only if its endpoints lie between the endpoints of the other.
+       Biconditional form of ~ fzss1 and ~ fzss2 , compare ~ ssfzo12bi .
+       Ported from theorem "Finset.Icc__subset__Icc__iff" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ssfz12bi $p |- ( ( ( K e. ZZ /\ L e. ZZ ) /\ ( M e. ZZ /\ N e. ZZ ) /\
+        K <_ L ) -> ( ( K ... L ) C_ ( M ... N ) <-> ( M <_ K /\ L <_ N ) ) )
+        $=
+      ( cz wcel wa cle wbr cfz co wss cuz cfv eluz2 syl3anbrc syl adantr sseldd
+      ex simpr simp1l simp1r simp3 eluzfz1 elfzle1 eluzfz2 elfzle2 simp2l fzss1
+      w3a jca simprl simp2r simprr fzss2 sstrd impbid ) AEFZBEFZGZCEFZDEFZGZABH
+      IZUKZABJKZCDJKZLZCAHIZBDHIZGZVFVIVLVFVIGZVJVKVMAVHFVJVMVGVHAVFVIUAZVFAVGF
+      ZVIVFBAMNFZVOVFUSUTVEVPUSUTVDVEUBZUSUTVDVEUCZVAVDVEUDABOPZABUEQRSACDUFQVM
+      BVHFVKVMVGVHBVNVFBVGFZVIVFVPVTVSABUGQRSBCDUHQULTVFVLVIVFVLGZVGCBJKZVHWAAC
+      MNFZVGWBLWAVBUSVJWCVFVBVLVAVBVCVEUIRVFUSVLVQRVFVJVKUMCAOPACBUJQWADBMNFZWB
+      VHLWAUTVCVKWDVFUTVLVRRVFVCVLVAVBVCVEUNRVFVJVKUOBDOPBCDUPQUQTUR $.
+  $}
+
+  ${
+    $( A nonempty finite set of sequential integers is a subset of a
+       half-open range of integers if and only if its endpoints lie in that
+       range.  Compare ~ ssfz12bi and ~ ssfzo12bi .  Ported from theorem
+       "Finset.Icc__subset__Ico__iff" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ssfzfzobi $p |- ( ( ( K e. ZZ /\ L e. ZZ ) /\ ( M e. ZZ /\ N e. ZZ ) /\
+        K <_ L ) -> ( ( K ... L ) C_ ( M ..^ N ) <-> ( M <_ K /\ L < N ) ) ) $=
+      ( cz wcel wa cle wbr w3a cfz co cfzo wss c1 cmin clt wceq syl wb peano2zm
+      simp2r fzoval sseq2d simp1 simp2l jca simp3 ssfz12bi bitrd simp1r zltlem1
+      3jca syl2anc anbi2d bitr4d ) AEFZBEFZGZCEFZDEFZGZABHIZJZABKLZCDMLZNZCAHIZ
+      BDOPLZHIZGZVHBDQIZGVDVGVECVIKLZNZVKVDVFVMVEVDVAVFVMRUSUTVAVCUBZCDUCSUDVDU
+      SUTVIEFZGZVCJVNVKTVDUSVQVCUSVBVCUEVDUTVPUSUTVAVCUFVDVAVPVODUASUGUSVBVCUHU
+      MABCVIUISUJVDVLVJVHVDURVAVLVJTUQURVBVCUKVOBDULUNUOUP $.
+  $}
+
+  ${
+    $( A finite set of sequential integers is a singleton if and only if
+       both endpoints are equal to its element.  Compare ~ fzsn .  Ported from
+       theorem "Finset.Icc__eq__singleton__iff" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzeqsn $p |- ( K e. ZZ -> ( ( M ... N ) = { K } <-> ( M = K /\ N = K )
+        ) ) $=
+      ( cz wcel cfz co csn wceq wa cuz cfv c0 wne snnzg adantr eleqtrd elsni ex
+      syl simpr neeq1d mpbird fzn0 sylib eluzfz1 eluzfz2 jca simprl simprr fzsn
+      oveq12d eqtrd impbid ) ADEZBCFGZAHZIZBAIZCAIZJZUOURVAUOURJZUSUTVBBUQEUSVB
+      BUPUQVBCBKLEZBUPEVBUPMNZVCVBVDUQMNZUOVEURADOPVBUPUQMUOURUAZUBUCBCUDUEZBCU
+      FTVFQBARTVBCUQEUTVBCUPUQVBVCCUPEVGBCUGTVFQCARTUHSUOVAURUOVAJZUPAAFGZUQVHB
+      ACAFUOUSUTUIUOUSUTUJULUOVIUQIVAAUKPUMSUN $.
+  $}
+
+  ${
+    $( A finite set of sequential integers is a proper subset of a nonempty
+       one which starts strictly earlier and ends no earlier.  Compare ~ fzss1
+       .  Ported from theorem "Finset.Icc__ssubset__Icc__left" in Lean's
+       Mathlib (Mathlib.Order.Interval.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzpss1 $p |- ( ( ( K e. ZZ /\ L e. ZZ ) /\ ( M e. ZZ /\ N e. ZZ ) /\ (
+        K <_ L /\ K < M /\ N <_ L ) ) -> ( M ... N ) C. ( K ... L ) ) $=
+      ( cz wcel wa cle wbr w3a cfz co wss wn cuz cfv zred eluz2 syl3anbrc syl
+      simp1l simp2l simp32 ltled fzss1 simp2r simp1r simp33 fzss2 sstrd eluzfz1
+      clt wpss simp31 ltnled mpbid elfzle1 nsyl jca ssnelpss sylc ) AEFZBEFZGZC
+      EFZDEFZGZABHIZACULIZDBHIZJZJZCDKLZABKLZMAVNFZAVMFZNZGVMVNUMVLVMADKLZVNVLC
+      AOPZFZVMVRMVLVBVEACHIVTVBVCVGVKUAZVDVEVFVKUBZVLACVLAWAQZVLCWBQZVDVGVHVIVJ
+      UCZUDACRSCADUETVLBDOPFZVRVNMVLVFVCVJWFVDVEVFVKUFVBVCVGVKUGZVDVGVHVIVJUHDB
+      RSDABUITUJVLVOVQVLBVSFZVOVLVBVCVHWHWAWGVDVGVHVIVJUNABRSABUKTVLCAHIZVPVLVI
+      WINWEVLACWCWDUOUPACDUQURUSVMVNAUTVA $.
+  $}
+
+  ${
+    $( A finite set of sequential integers is a proper subset of a nonempty
+       one which starts no later and ends strictly later.  Compare ~ fzss2 .
+       Ported from theorem "Finset.Icc__ssubset__Icc__right" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzpss2 $p |- ( ( ( K e. ZZ /\ L e. ZZ ) /\ ( M e. ZZ /\ N e. ZZ ) /\ (
+        K <_ L /\ K <_ M /\ N < L ) ) -> ( M ... N ) C. ( K ... L ) ) $=
+      ( cz wcel wa cle wbr w3a cfz co wss wn cuz cfv eluz2 syl3anbrc syl zred
+      simp1l simp2l simp32 fzss1 simp2r simp1r simp33 ltled fzss2 sstrd eluzfz2
+      clt wpss simp31 ltnled mpbid elfzle2 nsyl jca ssnelpss sylc ) AEFZBEFZGZC
+      EFZDEFZGZABHIZACHIZDBULIZJZJZCDKLZABKLZMBVNFZBVMFZNZGVMVNUMVLVMADKLZVNVLC
+      AOPZFZVMVRMVLVBVEVIVTVBVCVGVKUAZVDVEVFVKUBVDVGVHVIVJUCACQRCADUDSVLBDOPFZV
+      RVNMVLVFVCDBHIWBVDVEVFVKUEZVBVCVGVKUFZVLDBVLDWCTZVLBWDTZVDVGVHVIVJUGZUHDB
+      QRDABUISUJVLVOVQVLBVSFZVOVLVBVCVHWHWAWDVDVGVHVIVJUNABQRABUKSVLBDHIZVPVLVJ
+      WINWGVLDBWEWFUOUPBCDUQURUSVMVNBUTVA $.
+  $}
+
+  ${
+    $d k K $.
+    $d k L $.
+    $d k M $.
+    $d k N $.
+    $( The intersection of two finite sets of sequential integers.  Compare
+       ~ uzin .  Ported from theorem "Set.Icc__inter__Icc" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzin $p |- ( ( ( K e. ZZ /\ L e. ZZ ) /\ ( M e. ZZ /\ N e. ZZ ) ) -> (
+        ( K ... L ) i^i ( M ... N ) ) = ( if ( K <_ M , M , K ) ... if ( L <_ N
+        , L , N ) ) ) $=
+      ( vk cz wcel wa cfz co cin cle wbr crab wceq fzval syl2anc cr adantr zred
+      cif cv simpll simplr simprl simprr ineq12d inrab eqtrdi an4 simpr syl3anc
+      wb maxle lemin anbi12d bitr4id rabbidva eqtrd ifcl eqtr4d ) AFGZBFGZHZCFG
+      ZDFGZHZHZABIJZCDIJZKZACLMZCAUAZEUBZLMZVNBDLMZBDUAZLMZHZEFNZVMVQIJZVHVKAVN
+      LMZVNBLMZHZCVNLMZVNDLMZHZHZEFNZVTVHVKWDEFNZWGEFNZKWIVHVIWJVJWKVHVBVCVIWJO
+      VBVCVGUCZVBVCVGUDZEABPQVHVEVFVJWKOVDVEVFUEZVDVEVFUFZECDPQUGWDWGEFUHUIVHWH
+      VSEFVHVNFGZHZWHWBWEHZWCWFHZHVSWBWCWEWFUJWQVOWRVRWSWQARGCRGVNRGZVOWRUMWQAV
+      HVBWPWLSTWQCVHVEWPWNSTWQVNVHWPUKTZACVNUNULWQWTBRGDRGVRWSUMXAWQBVHVCWPWMST
+      WQDVHVFWPWOSTVNBDUOULUPUQURUSVHVMFGZVQFGZWAVTOVHVEVBXBWNWLVLCAFUTQVHVCVFX
+      CWMWOVPBDFUTQEVMVQPQVA $.
+  $}
+
+  ${
+    $( The intersection of two half-open ranges of integers.  Compare ~ fzin
+       and ~ fzodisj .  Ported from theorem "Finset.Ico__inter__Ico" in Lean's
+       Mathlib (Mathlib.Order.Interval.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzoin $p |- ( ( ( K e. ZZ /\ L e. ZZ ) /\ ( M e. ZZ /\ N e. ZZ ) ) -> (
+        ( K ..^ L ) i^i ( M ..^ N ) ) = ( if ( K <_ M , M , K ) ..^ if ( L <_ N
+        , L , N ) ) ) $=
+      ( cz wcel wa cfzo co cle wbr cif c1 cmin cfz wceq fzoval syl jca cr eqtrd
+      cin simplr simprr ineq12d simpll peano2zm simprl fzin ifcl ovif zred 1red
+      syl2anc wb lesub1 syl3anc ifbid eqtrid oveq2d eqtr4d ) AEFZBEFZGZCEFZDEFZ
+      GZGZABHIZCDHIZUBZACJKCALZBMNIZDMNIZJKZVMVNLZOIZVLBDJKZBDLZHIZVHVKAVMOIZCV
+      NOIZUBZVQVHVIWAVJWBVHVCVIWAPVBVCVGUCZABQRVHVFVJWBPVDVEVFUDZCDQRUEVHVBVMEF
+      ZGZVEVNEFZGZGWCVQPVHWGWIVHVBWFVBVCVGUFVHVCWFWDBUGRSVHVEWHVDVEVFUHVHVFWHWE
+      DUGRSSAVMCVNUIRUAVHVTVLVSMNIZOIZVQVHVSEFZVTWKPVHVCVFWLWDWEVRBDEUJUNVLVSQR
+      VHWJVPVLOVHWJVRVMVNLVPVRBDMNUKVHVRVOVMVNVHBTFDTFMTFVRVOUOVHBWDULVHDWEULVH
+      UMBDMUPUQURUSUTUAVA $.
+  $}
+
+  ${
+    $( Removing both endpoints from a finite set of sequential integers
+       leaves the open range between them.  Compare ~ fzdif1 and ~ iccdifprioo
+       .  Ported from theorem "Finset.Icc__sdiff__both" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzdifpr $p |- ( ( M e. ZZ /\ N e. ZZ ) -> ( ( M ... N ) \ { M , N } ) =
+        ( ( M + 1 ) ..^ N ) ) $=
+      ( cz wcel wa wbr cfz co cdif wceq csn cuz cfv simpll zred eluz2 syl3anbrc
+      cle syl c0 clt cpr caddc cfzo cun difpr simplr simpr ltled fzdif1 difeq1d
+      c1 eqtrid peano2zd zltp1le syl2anc mpbid fzisfzounsn difun2 eqtrdi fzonel
+      wb eqtrd wn difsn ax-mp lenltd mpbird fzss2 sseqtrd snsspr1 sstrdi ssdif0
+      wss fzsn sylib cr letrp1 syl3anc fzon eqtr4d pm2.61dan ) ACDZBCDZEZABUAFZ
+      ABGHZABUBZIZAULUCHZBUDHZJWEWFEZWIWKBKZIZWKWLWIWKWMUEZWMIZWNWLWIWJBGHZWMIZ
+      WPWLWIWGAKZIZWMIWRWGABUFWLWTWQWMWLBALMDZWTWQJWLWCWDABRFXAWCWDWFNZWCWDWFUG
+      ZWLABWLAXBOWLBXCOWEWFUHZUIABPQABUJSUKUMWLWQWOWMWLBWJLMDZWQWOJWLWJCDZWDWJB
+      RFZXEWLAXBUNXCWLWFXGXDWLWCWDWFXGVBXBXCABUOUPUQWJBPQWJBURSUKVCWKWMUSUTBWKD
+      VDWNWKJWJBVABWKVEVFUTWEWFVDZEZWITWKXIWGWHVNWITJXIWGWSWHXIWGAAGHZWSXIABLMD
+      ZWGXJVNXIWDWCBARFZXKWCWDXHUGZWCWDXHNZXIXLXHWEXHUHXIBAXIBXMOZXIAXNOZVGVHZB
+      APQBAAVISXIWCXJWSJXNAVOSVJABVKVLWGWHVMVPXIBWJRFZWKTJZXIBVQDAVQDXLXRXOXPXQ
+      BAVRVSXIXFWDXRXSVBXIAXNUNXMWJBVTUPUQWAWB $.
+  $}
+
+  ${
+    $( Removing the lower endpoint from a half-open range of integers.
+       Compare ~ fzdif1 and ~ fzodif2 .  Ported from theorem
+       "Finset.Ico__erase__left" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzodifsn $p |- ( ( M e. ZZ /\ N e. ZZ ) -> ( ( M ..^ N ) \ { M } ) = (
+        ( M + 1 ) ..^ N ) ) $=
+      ( cz wcel wa wbr cfzo co cdif c1 wceq cfz simplr fzoval syl syl2anc mpbid
+      cle wb c0 clt csn caddc cmin difeq1d cuz cfv peano2zm simpr zltlem1 eluz2
+      simpll syl3anbrc fzdif1 eqtrd eqtr4d wn zred lenltd mpbird fzon eqtrdi cr
+      0dif letrp1 syl3anc peano2zd pm2.61dan ) ACDZBCDZEZABUAFZABGHZAUBZIZAJUCH
+      ZBGHZKVKVLEZVOVPBJUDHZLHZVQVRVOAVSLHZVNIZVTVRVMWAVNVRVJVMWAKVIVJVLMZABNOU
+      EVRVSAUFUGDZWBVTKVRVIVSCDZAVSRFZWDVIVJVLULZVRVJWEWCBUHOVRVLWFVKVLUIVRVIVJ
+      VLWFSWGWCABUJPQAVSUKUMAVSUNOUOVRVJVQVTKWCVPBNOUPVKVLUQZEZVOTVQWIVOTVNITWI
+      VMTVNWIBARFZVMTKZWIWJWHVKWHUIWIBAWIBVIVJWHMZURZWIAVIVJWHULZURZUSUTZWIVIVJ
+      WJWKSWNWLABVAPQUEVNVDVBWIBVPRFZVQTKZWIBVCDAVCDWJWQWMWOWPBAVEVFWIVPCDVJWQW
+      RSWIAWNVGWLVPBVAPQUPVH $.
+  $}
+
+  ${
+    $( Removing the interior from a nonempty half-open range of integers
+       leaves its lower endpoint.  Compare ~ fzodifsn .  Ported from theorem
+       "Finset.Ico__sdiff__Ioo__self" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzodiffzo $p |- ( ( M e. ZZ /\ N e. ZZ /\ M < N ) -> ( ( M ..^ N ) \ (
+        ( M + 1 ) ..^ N ) ) = { M } ) $=
+      ( cz wcel clt wbr w3a cfzo co csn cdif caddc wceq 3simpa fzodifsn difeq2d
+      c1 wa syl wss fzolb biimpri snssi dfss4 sylib eqtr3d ) ACDZBCDZABEFZGZABH
+      IZUKAJZKZKZUKAQLIBHIZKULUJUMUOUKUJUGUHRUMUOMUGUHUINABOSPUJULUKTZUNULMUJAU
+      KDZUPUQUJABUAUBAUKUCSULUKUDUEUF $.
+  $}
+
+  ${
+    $( Removing the half-open range from a nonempty finite set of sequential
+       integers leaves its upper endpoint.  Compare ~ fzisfzounsn .  Ported
+       from theorem "Finset.Icc__sdiff__Ico__self" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzdiffzo $p |- ( N e. ( ZZ>= ` M ) -> ( ( M ... N ) \ ( M ..^ N ) ) = {
+        N } ) $=
+      ( cuz cfv wcel cfz co csn cdif cfzo cun fzisfzounsn difeq1d difun2 eqtrdi
+      wn wceq fzonel difsn ax-mp difeq2d wss eluzfz2 snssi dfss4 sylib eqtr3d
+      syl ) BACDEZABFGZUJBHZIZIZUJABJGZIUKUIULUNUJUIULUNUKIZUNUIULUNUKKZUKIUOUI
+      UJUPUKABLMUNUKNOBUNEPUOUNQABRBUNSTOUAUIUKUJUBZUMUKQUIBUJEUQABUCBUJUDUHUKU
+      JUEUFUG $.
+  $}
+
+  ${
+    $( Removing the interior from a nonempty finite set of sequential
+       integers leaves its endpoints.  Compare ~ fzdifpr .  Ported from theorem
+       "Finset.Icc__sdiff__Ioo__self" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzdiffzo2 $p |- ( N e. ( ZZ>= ` M ) -> ( ( M ... N ) \ ( ( M + 1 ) ..^
+        N ) ) = { M , N } ) $=
+      ( cuz cfv wcel cfz co cpr cdif c1 caddc cfzo wceq eluzel2 eluzelz fzdifpr
+      cz wa jca syl difeq2d eluzfz1 eluzfz2 prssi syl2anc dfss4 sylib eqtr3d
+      wss ) BACDEZABFGZUKABHZIZIZUKAJKGBLGZIULUJUMUOUKUJAQEZBQEZRUMUOMUJUPUQABN
+      ABOSABPTUAUJULUKUIZUNULMUJAUKEBUKEURABUBABUCABUKUDUEULUKUFUGUH $.
+  $}
+
+  ${
+    $( Removing an upper part from a half-open range of integers.  This is
+       the special case of the Mathlib theorem where the cut point lies in the
+       range.  Compare ~ fzosplit .  Ported from theorem
+       "Finset.Ico__sdiff__Ico__right" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzodif3 $p |- ( K e. ( M ... N ) -> ( ( M ..^ N ) \ ( K ..^ N ) ) = ( M
+        ..^ K ) ) $=
+      ( cfz co wcel cfzo cdif cun fzosplit difeq1d difun2 eqtrdi cin c0 fzodisj
+      wceq disjdif2 ax-mp ) ABCDEFZBCGEZACGEZHZBAGEZUBHZUDTUCUDUBIZUBHUETUAUFUB
+      BCAJKUDUBLMUDUBNOQUEUDQBACPUDUBRSM $.
+  $}
+
+  ${
+    $( A half-open range of nonnegative integers starting at zero is a
+       subset of another one if and only if its length is at most the length of
+       the other.  Compare ~ ssfzo12bi and ~ fzoss2 .  Ported from theorem
+       "Finset.range__subset__range" in Lean's Mathlib
+       (Mathlib.Data.Finset.Range).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzo0ssbi $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( 0 ..^ M ) C_ ( 0 ..^ N
+        ) <-> M <_ N ) ) $=
+      ( cn0 wcel wa cc0 cfzo co wss cle wbr clt nn0zd adantr jca simpr syl zred
+      cz ex simplr w3a 0zd simpl 3jca ssfzo12bi mpbid simprd 0red lenltd mpbird
+      wb simpllr nn0ge0d letrd pm2.61dan cuz cfv eluz2 syl3anbrc fzoss2 impbid
+      wn ) ACDZBCDZEZFAGHFBGHIZABJKZVFVGVHVFVGEZFALKZVHVIVJEZFFJKZVHVKVGVLVHEZV
+      FVGVJUAVKFSDZASDZEZVNBSDZEZVJUBVGVMULVKVPVRVJVKVNVOVKUCZVIVOVJVFVOVGVFAVD
+      VEUDMZNZNOVKVNVQVSVIVQVJVFVQVGVFBVDVEPMZNZNOVIVJPUEFAFBUFQUGUHVIVJVCZEZAF
+      BWEAVIVOWDWANRZWEUIZWEBVIVQWDWCNRWEAFJKWDVIWDPWEAFWFWGUJUKWEBVDVEVGWDUMUN
+      UOUPTVFVHVGVFVHEZBAUQURDZVGWHVOVQVHWIVFVOVHVTNVFVQVHWBNVFVHPABUSUTAFBVAQT
+      VB $.
+  $}
+
+  ${
+    $d x y K $.
+    $d x y M $.
+    $d x y N $.
+    $( The image of a finite set of sequential integers under a translation.
+       Image form of ~ fzaddel , compare ~ mptfzshft .  Ported from theorem
+       "Finset.image__add__right__Icc" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Interval.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzimaadd $p |- ( ( M e. ZZ /\ N e. ZZ /\ K e. ZZ ) -> ( ( x e. ZZ |-> (
+        x + K ) ) " ( M ... N ) ) = ( ( M + K ) ... ( N + K ) ) ) $=
+      ( vy cz wcel cv caddc co cmpt cfz wceq crn eqtri wa simpr wb simpl1 syl
+      w3a cima wrex cab cin mptima wss fzssz mpbi mpteq1 ax-mp rneqi eqid rnmpt
+      sseqin2 cmin simpl2 elfzelz simpl3 zsubcld fzaddel syl22anc npcand eleq1d
+      bitrd mpbird eqcomd oveq1 eqeq2d rspcev syl2anc ex mpbid eleq1a rexlimdva
+      zcnd wi impbid eqabdv eqtr4id ) CFGZDFGZBFGZUAZAFAHZBIJZKCDLJZUBZEHZWFMZA
+      WGUCZEUDZCBIJZDBIJZLJZWHAWGWFKZNZWLWHAFWGUEZWFKZNWQAFWFWGUFWSWPWRWGMZWSWP
+      MWGFUGWTCDUHWGFUOUIAWRWGWFUJUKULOAEWGWFWPWPUMUNOWDWKEWOWDWIWOGZWKWDXAWKWD
+      XAPZWIBUPJZWGGZWIXCBIJZMZWKXBXDXAWDXAQZXBXDXEWOGZXAXBWAWBXCFGWCXDXHRWAWBW
+      CXASWAWBWCXAUQXBWIBXBXAWIFGXGWIWMWNURTZWAWBWCXAUSZUTXJXCBCDVAVBXBXEWIWOXB
+      WIBXBWIXIVPXBBXJVPVCZVDVEVFXBXEWIXKVGWJXFAXCWGWEXCMWFXEWIWEXCBIVHVIVJVKVL
+      WDWJXAAWGWDWEWGGZPZWFWOGZWJXAVQXMXLXNWDXLQZXMWAWBWEFGZWCXLXNRWAWBWCXLSWAW
+      BWCXLUQXMXLXPXOWECDURTWAWBWCXLUSWEBCDVAVBVMWFWOWIVNTVOVRVSVT $.
+  $}
+
+  ${
+    $d x K $.
+    $d x M $.
+    $d x N $.
+    $( The image of a half-open range of integers under a translation.
+       Image form of ~ fzoaddel , compare ~ fzimaadd .  Ported from theorem
+       "Finset.image__add__right__Ico" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Interval.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzoimaadd $p |- ( ( M e. ZZ /\ N e. ZZ /\ K e. ZZ ) -> ( ( x e. ZZ |->
+        ( x + K ) ) " ( M ..^ N ) ) = ( ( M + K ) ..^ ( N + K ) ) ) $=
+      ( cz wcel caddc co cfzo cima c1 cmin cfz wceq fzoval syl syl3anc eqtrd cc
+      zcnd w3a cv cmpt simp2 imaeq2d simp1 peano2zm simp3 fzimaadd zaddcld 1cnd
+      addsub oveq2d eqtr4d ) CEFZDEFZBEFZUAZAEAUBBGHUCZCDIHZJZCBGHZDKLHZBGHZMHZ
+      VBDBGHZIHZURVAUSCVCMHZJZVEURUTVHUSURUPUTVHNUOUPUQUDZCDOPUEURUOVCEFZUQVIVE
+      NUOUPUQUFURUPVKVJDUGPUOUPUQUHZABCVCUIQRURVGVBVFKLHZMHZVEURVFEFVGVNNURDBVJ
+      VLUJVBVFOPURVMVDVBMURDSFBSFKSFVMVDNURDVJTURBVLTURUKDBKULQUMRUN $.
+  $}
+
+  ${
+    $( An upper set of integers is a subset of another one if and only if
+       its lower bound is at least the other one.  Biconditional form of ~ uzss
+       .  Ported from theorem "Set.Ici__subset__Ici" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uzssbi $p |- ( ( M e. ZZ /\ N e. ZZ ) -> ( ( ZZ>= ` N ) C_ ( ZZ>= ` M )
+        <-> M <_ N ) ) $=
+      ( cz wcel wa cuz cfv wss cle wbr simpr simplr syl sseldd eluzle ex simpll
+      uzid eluz2 syl3anbrc uzss impbid ) ACDZBCDZEZBFGZAFGZHZABIJZUEUHUIUEUHEZB
+      UGDZUIUJUFUGBUEUHKUJUDBUFDUCUDUHLBRMNABOMPUEUIUHUEUIEZUKUHULUCUDUIUKUCUDU
+      IQUCUDUILUEUIKABSTABUAMPUB $.
+  $}
+
+  ${
+    $( An upper set of integers is a proper subset of another one if and
+       only if its lower bound is strictly greater.  Compare ~ uzssbi .  Ported
+       from theorem "Set.Ici__ssubset__Ici" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uzpssbi $p |- ( ( M e. ZZ /\ N e. ZZ ) -> ( ( ZZ>= ` N ) C. ( ZZ>= ` M
+        ) <-> M < N ) ) $=
+      ( cz wcel wa cuz cfv wpss cle wbr wne clt wss df-pss uzssbi wceq wb simpr
+      cr zred uz11 syl necon3bid anbi12d bitrid simpl ltlen syl2anc bitr4d ) AC
+      DZBCDZEZBFGZAFGZHZABIJZBAKZEZABLJZUOUMUNMZUMUNKZEULURUMUNNULUTUPVAUQABOUL
+      UMUNBAULUKUMUNPBAPQUJUKRZBAUAUBUCUDUEULASDBSDUSURQULAUJUKUFTULBVBTABUGUHU
+      I $.
+  $}
+
+  ${
+    $( An upper set of integers is its lower bound together with the upper
+       set starting one later.  Compare ~ uzp1 and ~ uzsplit .  Ported from
+       theorem "Set.insert__Ioi" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uzunsn $p |- ( M e. ZZ -> ( { M } u. ( ZZ>= ` ( M + 1 ) ) ) = ( ZZ>= `
+        M ) ) $=
+      ( cz wcel cuz cfv csn c1 caddc co cun cmin cfz wceq uzid peano2uz uzsplit
+      syl cc zcn eqtrd pncan1 oveq2d fzsn uneq1d eqcomd ) ABCZADEZAFZAGHIZDEZJZ
+      UFUGAUIGKIZLIZUJJZUKUFUIUGCZUGUNMUFAUGCUOANAAOQAUIPQUFUMUHUJUFUMAALIUHUFU
+      LAALUFARCULAMASAUAQUBAUCTUDTUE $.
+  $}
+
+  ${
+    $( Removing the lower bound from an upper set of integers.  Compare ~
+       uzunsn and ~ fzdif1 .  Ported from theorem "Set.Ici__sdiff__left" in
+       Lean's Mathlib (Mathlib.Order.Interval.Set.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    uzdifsn $p |- ( M e. ZZ -> ( ( ZZ>= ` M ) \ { M } ) = ( ZZ>= ` ( M + 1
+        ) ) ) $=
+      ( cz wcel c1 caddc co cuz cfv csn cdif cun wceq uncom difun2 eqtri eqtr3d
+      difeq1i wn wbr zred a1i uzunsn difeq1d cle id ltp1d peano2zd ltnled mpbid
+      clt eluzle nsyl difsn syl ) ABCZADEFZGHZAIZJZAGHZURJZUQUOURUQKZURJZUSVAVC
+      USLUOVCUQURKZURJUSVBVDURURUQMQUQURNOUAUOVBUTURAUBUCPUOAUQCZRUSUQLUOUPAUDS
+      ZVEUOAUPUJSVFRUOAUOAUOUEZTZUFUOAUPVHUOUPUOAVGUGTUHUIUPAUKULAUQUMUNP $.
+  $}
+
+  ${
+    $( A finite set of sequential integers together with the upper set
+       starting at its upper endpoint.  Compare ~ uzsplit and ~ fzouzsplit .
+       Ported from theorem "Set.Icc__union__Ici__eq__Ici" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.LinearOrder).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzunuz $p |- ( N e. ( ZZ>= ` M ) -> ( ( M ... N ) u. ( ZZ>= ` N ) ) = (
+        ZZ>= ` M ) ) $=
+      ( cuz cfv wcel cfz co cun cfzo csn fzisfzounsn uneq1d unass eqtrdi wss cz
+      wceq eluzelz uzid syl snssi ssequn1 sylib uneq2d eqtrd fzouzsplit eqtr4d
+      ) BACDZEZABFGZBCDZHZABIGZUKHZUHUIULUMBJZUKHZHZUNUIULUMUOHZUKHUQUIUJURUKAB
+      KLUMUOUKMNUIUPUKUMUIUOUKOZUPUKQUIBUKEZUSUIBPEUTABRBSTBUKUATUOUKUBUCUDUEAB
+      UFUG $.
+  $}
+
   $( The difference between two elements in a half-open range of nonnegative
      integers is greater than the negation of the upper bound and less than the
      upper bound of the range.  (Contributed by AV, 20-Mar-2021.) $)

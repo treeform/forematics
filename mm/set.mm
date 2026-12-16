@@ -351480,6 +351480,113 @@ $)
   $}
 
   ${
+    $d y A $.
+    $d y F $.
+    $d y J $.
+    $d y K $.
+    $d y X $.
+    $d y Y $.
+    $( The restriction of a function to an open set is continuous iff the
+       part of that set mapped into any open set is open.  Compare ~ iscn and ~
+       cnrestopn .  Ported from theorem "continuousOn__open__iff" in Lean's
+       Mathlib (Mathlib.Topology.ContinuousOn).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrestopnb $p |- ( ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) /\ F :
+        X --> Y ) /\ A e. J ) -> ( ( F |` A ) e. ( ( J |`t A ) Cn K ) <-> A. y
+        e. K ( A i^i ( `' F " y ) ) e. J ) ) $=
+      ( ctopon cfv wcel wf w3a wa co ccnv cima wral cin wb syl2anc crest ccn cv
+      cres wss simpl1 simpr toponss resttopon simpl2 iscn simpl3 fssresd bitr4d
+      biantrurd cnvresima incom eqtri eleq1i topontop restopninb bitrid ralbidv
+      ctop syl bitrd ) DFHIJZEGHIJZFGCKZLZBDJZMZCBUDZDBUANZEUBNJZVMOAUCZPZVNJZA
+      EQZBCOVPPZRZDJZAEQVLVOBGVMKZVSMZVSVLVNBHIJZVHVOWDSVLVGBFUEZWEVGVHVIVKUFZV
+      LVGVKWFWGVJVKUGZBDFUHTZBDFUITVGVHVIVKUJAVMVNEBGUKTVLWCVSVLFGBCVGVHVIVKULW
+      IUMUOUNVLVRWBAEVRWAVNJZVLWBVQWAVNVQVTBRWABVPCUPVTBUQURUSVLDVDJZVKWJWBSVLV
+      GWKWGFDUTVEWHBVTDVATVBVCVF $.
+  $}
+
+  ${
+    $d y A $.
+    $d y F $.
+    $d y J $.
+    $d y K $.
+    $d y X $.
+    $d y Y $.
+    $d x y $.
+    $d x A $.
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $d x Y $.
+    $( The restriction of a function to a subset is continuous iff the
+       preimage of every closed set is the trace of a closed set on the subset.
+       Compare ~ iscncl and ~ restcld .  Ported from theorem
+       "continuousOn__iff__isClosed" in Lean's Mathlib
+       (Mathlib.Topology.ContinuousOn).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrestcldb $p |- ( ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) /\ F :
+        X --> Y ) /\ A C_ X ) -> ( ( F |` A ) e. ( ( J |`t A ) Cn K ) <-> A. y
+        e. ( Clsd ` K ) E. x e. ( Clsd ` J ) ( ( `' F " y ) i^i A ) = ( x i^i A
+        ) ) ) $=
+      ( ctopon cfv wcel wf wss wa co ccnv cv cima ccld syl2anc w3a cres ccn cin
+      crest wral wceq wb simpl1 simpr resttopon simpl2 iscncl fssresd biantrurd
+      wrex simpl3 bitr4d cnvresima ctop cuni topontop syl toponuni sseqtrd eqid
+      eleq1i restcld bitrid ralbidv bitrd ) EGIJKZFHIJKZGHDLZUAZCGMZNZDCUBZECUE
+      OZFUCOKZVRPBQZRZVSSJZKZBFSJZUFZDPWARCUDZAQCUDUGAESJUPZBWEUFVQVTCHVRLZWFNZ
+      WFVQVSCIJKZVMVTWJUHVQVLVPWKVLVMVNVPUIZVOVPUJZCEGUKTVLVMVNVPULBVRVSFCHUMTV
+      QWIWFVQGHCDVLVMVNVPUQWMUNUOURVQWDWHBWEWDWGWCKZVQWHWBWGWCCWADUSVGVQEUTKZCE
+      VAZMWNWHUHVQVLWOWLGEVBVCVQCGWPWMVQVLGWPUGWLGEVDVCVEAWGCEWPWPVFVHTVIVJVK
+      $.
+  $}
+
+  ${
+    $( A composition of functions continuous on subsets is continuous on a
+       subset, if the first function maps it into the subset where the second
+       is continuous.  Compare ~ cnco .  Ported from theorem
+       "ContinuousOn.comp" in Lean's Mathlib (Mathlib.Topology.ContinuousOn).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrestco $p |- ( ( ( K e. ( TopOn ` Y ) /\ B C_ Y /\ ( F " A ) C_ B )
+        /\ ( ( F |` A ) e. ( ( J |`t A ) Cn K ) /\ ( G |` B ) e. ( ( K |`t B )
+        Cn L ) ) ) -> ( ( G o. F ) |` A ) e. ( ( J |`t A ) Cn L ) ) $=
+      ( ctopon cfv wcel wss cima w3a cres crest co ccn wa ccom df-ima eqsstrrid
+      crn wceq simpl3 cores syl eqtr4di simprl wb simpl1 simpl2 cnrest2 syl3anc
+      resco mpbid simprr cnco syl2anc eqeltrrd ) FHIJKZBHLZCAMZBLZNZCAOZEAPQZFR
+      QKZDBOZFBPQZGRQKZSZSZVIVFTZDCTAOZVGGRQZVMVNDVFTZVOVMVFUCZBLZVNVQUDVMVRVCB
+      CAUAVAVBVDVLUEUBZDVFBUFUGDCAUOUHVMVFVGVJRQKZVKVNVPKVMVHWAVEVHVKUIVMVAVSVB
+      VHWAUJVAVBVDVLUKVTVAVBVDVLULBVFVGFHUMUNUPVEVHVKUQVFVIVGVJGURUSUT $.
+  $}
+
+  ${
+    $( Every function is continuous on a singleton.  Compare ~ cndis and ~
+       restsn2 .  Ported from theorem "continuousOn__singleton" in Lean's
+       Mathlib (Mathlib.Topology.ContinuousOn).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrestsn $p |- ( ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) ) /\ ( F
+        : X --> Y /\ P e. X ) ) -> ( F |` { P } ) e. ( ( J |`t { P } ) Cn K ) )
+        $=
+      ( ctopon cfv wcel wa wf csn cres cpw ccn co crest cvv wceq eleqtrrd snssd
+      cmap simprl simprr fssresd wb simplr toponmax elexd elmapg sylancl mpbird
+      syl snex cndis sylancr simpll restsn2 syl2anc oveq1d ) CEGHIZDFGHIZJZEFBK
+      ZAEIZJZJZBALZMZVHNZDOPZCVHQPZDOPVGVIFVHUBPZVKVGVIVMIZVHFVIKZVGEFVHBVCVDVE
+      UCVGAEVCVDVEUDZUAUEVGFRIVHRIZVNVOUFVGFDVGVBFDIVAVBVFUGZFDUHUMUIAUNZFVHVIR
+      RUJUKULVGVQVBVKVMSVSVRVHDRFUOUPTVGVLVJDOVGVAVEVLVJSVAVBVFUQVPACEURUSUTT
+      $.
+  $}
+
+  ${
     $d y F $.  $d y J $.  $d y K $.  $d y ph $.  $d y X $.  $d y Y $.
     paste.1 $e |- X = U. J $.
     paste.2 $e |- Y = U. K $.

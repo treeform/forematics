@@ -299637,6 +299637,311 @@ $)
   $}
 
   ${
+    lmimresi.b $e |- B = ( Base ` M ) $.
+    $( The identity function on a left module is an isomorphism.  This is
+       Mathlib's construction LinearEquiv.refl .  Compare ~ idlmhm .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lmimresi $p |- ( M e. LMod -> ( _I |` B ) e. ( M LMIso M ) ) $=
+      ( clmod wcel cid cres clmhm co wf1o clmim idlmhm f1oi a1i islmim sylanbrc
+      ) BDEZFAGZBBHIEAARJZRBBKIEABCLSQAMNAABBRCCOP $.
+  $}
+
+  ${
+    $( Module isomorphism is reflexive.  Compare ~ lmicsym and ~ lmictra .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lmicref $p |- ( M e. LMod -> M ~=m M ) $=
+      ( clmod wcel cid cbs cfv cres clmim clmic wbr eqid lmimresi brlmici syl
+      co ) ABCDAEFZGZAAHOCAAIJPAPKLAAQMN $.
+  $}
+
+  ${
+    lmimker.y $e |- Y = ( 0g ` S ) $.
+    lmimker.z $e |- .0. = ( 0g ` T ) $.
+    $( The kernel of an isomorphism of left modules is trivial.  Compare ~
+       kerf1ghm .  Ported from theorem "LinearEquiv.ker" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Ker).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmimker $p |- ( F e. ( S LMIso T ) -> ( `' F " { .0. } ) = { Y } ) $=
+      ( clmim co wcel cbs cfv wf1 ccnv csn cima wceq wf1o eqid syl lmimf1o cghm
+      f1of1 wb clmhm lmimlmhm lmghm kerf1ghm mpbid ) CABHIJZAKLZBKLZCMZCNEOPDOQ
+      ZUJUKULCRUMUKULABCUKSZULSZUAUKULCUCTUJCABUBIJZUMUNUDUJCABUEIJUQABCUFABCUG
+      TUKULABCDEUOUPFGUHTUI $.
+  $}
+
+  ${
+    lmimrn.c $e |- C = ( Base ` T ) $.
+    $( The range of an isomorphism of left modules is the whole codomain.
+       Ported from theorem "LinearEquiv.range" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Equiv).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmimrn $p |- ( F e. ( S LMIso T ) -> ran F = C ) $=
+      ( clmim co wcel cbs cfv wf1o wfo crn wceq eqid lmimf1o f1ofo forn 3syl )
+      DBCFGHBIJZADKTADLDMANTABCDTOEPTADQTADRS $.
+  $}
+
+  ${
+    lmimeq0.b $e |- B = ( Base ` S ) $.
+    lmimeq0.y $e |- Y = ( 0g ` S ) $.
+    lmimeq0.z $e |- .0. = ( 0g ` T ) $.
+    $( An isomorphism of left modules maps exactly the zero vector to zero.
+       Compare ~ lmhmf1eq0 .  Ported from theorem
+       "LinearEquiv.map__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Equiv.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmimeq0 $p |- ( ( F e. ( S LMIso T ) /\ X e. B ) -> ( ( F ` X ) = .0.
+        <-> X = Y ) ) $=
+      ( clmim co wcel wa clmhm cbs cfv wf1 wceq adantr wb lmimlmhm wf1o lmimf1o
+      eqid f1of1 syl simpr lmhmf1eq0 syl3anc ) DBCKLMZEAMZNDBCOLMZACPQZDRZULEDQ
+      GSEFSUAUKUMULBCDUBTUKUOULUKAUNDUCUOAUNBCDHUNUEZUDAUNDUFUGTUKULUHAUNBCDEFG
+      HUPIJUIUJ $.
+  $}
+
+  ${
+    lmimne0.b $e |- B = ( Base ` S ) $.
+    lmimne0.y $e |- Y = ( 0g ` S ) $.
+    lmimne0.z $e |- .0. = ( 0g ` T ) $.
+    $( An isomorphism of left modules maps exactly the nonzero vectors to
+       nonzero vectors.  Ported from theorem "LinearEquiv.map__ne__zero__iff"
+       in Lean's Mathlib (Mathlib.Algebra.Module.Equiv.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmimne0 $p |- ( ( F e. ( S LMIso T ) /\ X e. B ) -> ( ( F ` X ) =/= .0.
+        <-> X =/= Y ) ) $=
+      ( clmim co wcel wa cfv lmimeq0 necon3bid ) DBCKLMEAMNEDOGEFABCDEFGHIJPQ
+      $.
+  $}
+
+  ${
+    lmhmkerco.z $e |- Z = ( 0g ` N ) $.
+    lmhmkerco.o $e |- .0. = ( 0g ` O ) $.
+    $( The kernel of a function is contained in the kernel of its composite
+       with a homomorphism of left modules.  Ported from theorem
+       "LinearMap.ker__le__ker__comp" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Ker).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmkerco $p |- ( F e. ( N LMHom O ) -> ( `' G " { Z } ) C_ ( `' ( F o.
+        G ) " { .0. } ) ) $=
+      ( clmhm co wcel ccnv csn cima ccom wss clmod clss cfv eqid lss0cl syl2anc
+      lmhmlmod1 lmhmkerlss snssd imass2 syl cnvco imaeq1i imaco eqtri sseqtrrdi
+      ) ACDIJKZBLZFMZNZUNALZEMZNZNZABOLZURNZUMUOUSPUPUTPUMFUSUMCQKUSCRSZKFUSKCD
+      AUCCDVCAUSEUSTHVCTZUDVCUSCFGVDUAUBUEUOUSUNUFUGVBUNUQOZURNUTVAVEURABUHUIUN
+      UQURUJUKUL $.
+  $}
+
+  ${
+    lmhmkercof1.c $e |- C = ( Base ` N ) $.
+    lmhmkercof1.d $e |- D = ( Base ` O ) $.
+    lmhmkercof1.z $e |- Z = ( 0g ` N ) $.
+    lmhmkercof1.o $e |- .0. = ( 0g ` O ) $.
+    $( Composing a function with an injective homomorphism of left modules
+       does not change its kernel.  Ported from theorem
+       "LinearMap.ker__comp__of__ker__eq__bot" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Ker).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmkercof1 $p |- ( ( F e. ( N LMHom O ) /\ F : C -1-1-> D ) -> ( `' (
+        F o. G ) " { .0. } ) = ( `' G " { Z } ) ) $=
+      ( clmhm co wcel wf1 ccom ccnv csn cima wa cnvco imaeq1i imaco eqtri lmghm
+      wceq cghm wb kerf1ghm syl biimpa imaeq2d eqtrid ) CEFMNOZABCPZUAZCDQRZGSZ
+      TZDRZCRZUSTZTZVAHSZTUTVAVBQZUSTVDURVFUSCDUBUCVAVBUSUDUEUQVCVEVAUOUPVCVEUG
+      ZUOCEFUHNOUPVGUIEFCUFABEFCHGIJKLUJUKULUMUN $.
+  $}
+
+  ${
+    lmimkerco.z $e |- Z = ( 0g ` N ) $.
+    lmimkerco.o $e |- .0. = ( 0g ` O ) $.
+    $( Composing a function with an isomorphism of left modules does not
+       change its kernel.  Ported from theorem "LinearEquiv.ker__comp" in
+       Lean's Mathlib (Mathlib.Algebra.Module.Submodule.Ker).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmimkerco $p |- ( F e. ( N LMIso O ) -> ( `' ( F o. G ) " { .0. } ) = (
+        `' G " { Z } ) ) $=
+      ( clmim co wcel clmhm cbs cfv wf1 ccom ccnv csn cima eqid wceq wf1o f1of1
+      lmimlmhm lmimf1o syl lmhmkercof1 syl2anc ) ACDIJKZACDLJKCMNZDMNZAOZABPQER
+      SBQFRSUACDAUDUIUJUKAUBULUJUKCDAUJTZUKTZUEUJUKAUCUFUJUKABCDEFUMUNGHUGUH $.
+  $}
+
+  ${
+    lmhmker0.z $e |- .0. = ( 0g ` N ) $.
+    $( The kernel of the zero homomorphism ( ~ 0lmhm ) is the whole domain.
+       Ported from theorem "LinearMap.ker__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Ker).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmker0 $p |- ( `' ( B X. { .0. } ) " { .0. } ) = B $=
+      ( csn cxp wf ccnv cima wceq c0g fvexi fconst fimacnv ax-mp ) ACEZAPFZGQHP
+      IAJACCBKDLMAPQNO $.
+  $}
+
+  ${
+    lmhmrn0.b $e |- B = ( Base ` M ) $.
+    $( The range of the zero homomorphism ( ~ 0lmhm ) is the zero subspace.
+       Ported from theorem "LinearMap.range__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Range).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmrn0 $p |- ( M e. LMod -> ran ( B X. { .0. } ) = { .0. } ) $=
+      ( clmod wcel c0 wne csn cxp crn wceq lmodbn0 rnxp syl ) BEFAGHACIZJKPLABD
+      MAPNO $.
+  $}
+
+  ${
+    lmhmkerid.b $e |- B = ( Base ` M ) $.
+    lmhmkerid.z $e |- .0. = ( 0g ` M ) $.
+    $( The kernel of the identity homomorphism ( ~ idlmhm ) is the zero
+       subspace.  Ported from theorem "LinearMap.ker__id" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Ker).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmkerid $p |- ( M e. LMod -> ( `' ( _I |` B ) " { .0. } ) = { .0. } )
+        $=
+      ( clmod wcel cid cres ccnv csn cima cnvresid imaeq1i wss lmod0vcl resiima
+      wceq snssd syl eqtrid ) BFGZHAIZJZCKZLUCUELZUEUDUCUEAMNUBUEAOUFUERUBCAABC
+      DEPSAUEQTUA $.
+  $}
+
+  ${
+    lmhmrneq0.b $e |- B = ( Base ` S ) $.
+    lmhmrneq0.z $e |- .0. = ( 0g ` T ) $.
+    $( A homomorphism of left modules has zero range iff it is the zero
+       homomorphism.  Ported from theorem "LinearMap.range__eq__bot" in Lean's
+       Mathlib (Mathlib.Algebra.Module.Submodule.Range).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmhmrneq0 $p |- ( F e. ( S LMHom T ) -> ( ran F = { .0. } <-> F = ( B
+        X. { .0. } ) ) ) $=
+      ( clmhm co wcel csn cxp wceq crn wfn c0 wne wb cbs syl cfv eqid lmhmf ffn
+      wf clmod lmhmlmod1 lmodbn0 fconst5 syl2anc bicomd ) DBCHIJZDAEKZLMZDNUMMZ
+      ULDAOZAPQZUNUORULACSUAZDUEUPAURBCDFURUBUCAURDUDTULBUFJUQBCDUGABFUHTAEDUIU
+      JUK $.
+  $}
+
+  ${
+    lmhmkereq.b $e |- B = ( Base ` S ) $.
+    lmhmkereq.z $e |- .0. = ( 0g ` T ) $.
+    $( A homomorphism of left modules has the whole domain as kernel iff it
+       is the zero homomorphism.  Ported from theorem "LinearMap.ker__eq__top"
+       in Lean's Mathlib (Mathlib.Algebra.Module.Submodule.Ker).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmhmkereq $p |- ( F e. ( S LMHom T ) -> ( ( `' F " { .0. } ) = B <-> F
+        = ( B X. { .0. } ) ) ) $=
+      ( clmhm co wcel csn cxp wceq ccnv cima wf c0g fvexi fconst2 syl wfn lmhmf
+      wb cbs cfv eqid ffn fconst4 baib bitr3id bicomd ) DBCHIJZDAEKZLMZDNUMOAMZ
+      UNAUMDPZULUOAEDECQGRSULDAUAZUPUOUCULACUDUEZDPUQAURBCDFURUFUBAURDUGTUPUQUO
+      AEDUHUITUJUK $.
+  $}
+
+  ${
+    lmhmrnker.b $e |- B = ( Base ` M ) $.
+    lmhmrnker.o $e |- .0. = ( 0g ` O ) $.
+    $( The range of a homomorphism of left modules is contained in the
+       kernel of another iff their composite is the zero homomorphism.  Ported
+       from theorem "LinearMap.range__le__ker__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Range).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmrnker $p |- ( ( F e. ( N LMHom O ) /\ G e. ( M LMHom N ) ) -> ( ran
+        G C_ ( `' F " { .0. } ) <-> ( F o. G ) = ( B X. { .0. } ) ) ) $=
+      ( clmhm co wcel crn cima wceq cfv wb syl eqid syl2anc wa csn ccnv wss cxp
+      ccom cghm csubg simpl lmghm clmod simpr lmhmlmod2 lmhmrnlss c0g ghmimaeq0
+      clss lsssubg rnco2 eqeq1i lmhmco lmhmrneq0 bitr3id bitr3d ) BEFJKLZCDEJKL
+      ZUAZBCMZNZGUBZOZVHBUCVJNUDZBCUFZAVJUEOZVGBEFUGKLZVHEUHPLZVKVLQVGVEVOVEVFU
+      IEFBUJRVGEUKLZVHEUQPZLZVPVGVFVQVEVFULZDECUMRVGVFVSVTDECUNRVRVHEVRSURTEFBV
+      HEUOPZGWASIUPTVKVMMZVJOZVGVNWBVIVJBCUSUTVGVMDFJKLWCVNQBCDEFVAADFVMGHIVBRV
+      CVD $.
+  $}
+
+  ${
+    lmimimaeq0.x $e |- X = ( LSubSp ` S ) $.
+    lmimimaeq0.y $e |- Y = ( 0g ` S ) $.
+    lmimimaeq0.z $e |- .0. = ( 0g ` T ) $.
+    $( The image of a subspace under an isomorphism of left modules is zero
+       iff the subspace is zero.  Ported from theorem
+       "Submodule.map__eq__bot__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Map).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmimimaeq0 $p |- ( ( F e. ( S LMIso T ) /\ U e. X ) -> ( ( F " U ) = {
+        .0. } <-> U = { Y } ) ) $=
+      ( co wcel cima csn wceq wss wb syl adantr c0 clmim wa ccnv cghm csubg cfv
+      clmhm lmimlmhm lmghm clmod lmhmlmod1 simpr lsssubg syl2anc lmimker sseq2d
+      ghmimaeq0 wo sssn wn wne lssn0 neneqd biorf bitr4id 3bitrd ) DABUAKLZCELZ
+      UBZDCMGNZOZCDUCVJMZPZCFNZPZCVNOZVIDABUDKLZCAUEUFLZVKVMQVGVQVHVGDABUGKLZVQ
+      ABDUHZABDUIRSVIAUJLZVHVRVGWAVHVGVSWAVTABDUKRSVGVHULZECAHUMUNABDCFGIJUQUNV
+      IVLVNCVGVLVNOVHABDFGIJUOSUPVIVOCTOZVPURZVPCFUSVIWCUTVPWDQVICTVIVHCTVAWBEC
+      AHVBRVCWCVPVDRVEVF $.
+  $}
+
+  ${
+    lmimimaeq.b $e |- B = ( Base ` S ) $.
+    lmimimaeq.c $e |- C = ( Base ` T ) $.
+    lmimimaeq.x $e |- X = ( LSubSp ` S ) $.
+    $( The image of a subspace under an isomorphism of left modules is the
+       whole codomain iff the subspace is the whole domain.  Ported from
+       theorem "Submodule.map__eq__top__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Map).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmimimaeq $p |- ( ( F e. ( S LMIso T ) /\ U e. X ) -> ( ( F " U ) = C
+        <-> U = B ) ) $=
+      ( wcel wa cima wceq adantr syl imaeq2 adantl 3syl eqtrd clmim co ccnv wf1
+      wf1o lmimf1o f1of1 simpr lssss f1imacnv syl2anc eqtr3d wf f1of fimacnv ex
+      wss wfo f1ofo foima impbid ) FCDUAUBKZEGKZLZFEMZBNZEANZVDVFVGVDVFLZEFUCZB
+      MZAVHVIVEMZEVJVDVKENZVFVDABFUDZEAUQZVLVDABFUEZVMVBVOVCABCDFHIUFOZABFUGPVD
+      VCVNVBVCUHGEACHJUIPABEFUJUKOVFVKVJNVDVEBVIQRULVDVJANZVFVDVOABFUMVQVPABFUN
+      ABFUOSOTUPVDVGVFVDVGLVEFAMZBVGVEVRNVDEAFQRVDVRBNZVGVDVOABFURVSVPABFUSABFU
+      TSOTUPVA $.
+  $}
+
+  ${
     $d x y C $.  $d w z F $.  $d w z G $.  $d f w x y z J $.  $d f w x y z K $.
     $d f w x y z L $.  $d f w x y z M $.  $d w x y z P $.  $d f w x y z ph $.
     $d w x y B $.  $d x y Q $.

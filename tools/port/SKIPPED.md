@@ -596,14 +596,54 @@ theorems are stated the same way.
 | `ball_subset_ball`, `ball_subset`, `ball_half_subset`, `ball_subset_ball'` | exists | `ssbl`, `blss2`, `blhalf` |
 | `closedBall_subset_ball`, `ball_disjoint_ball` | exists | `blsscls2`, `bldisj` |
 | `isOpen_ball`, `ball_mem_nhds`, `isOpen_iff`, `mem_nhds_iff` | exists | `blopn`, `blnei`, `elmopn2`, `neibl` |
-| `dist_triangle8` | open | From the ported `mettri4` used twice. |
-| `closedBall_subset_closedBall'`, `closedBall_subset_ball'`, `mem_closedBall_comm`, `nonneg_of_mem_closedBall` | open | Not done. |
-| closed-ball forms of `blinn0` and of `bldisj` | open | Not done. |
-| four-point triangle inequalities for extended metrics | open | Only the `Met` forms were ported. |
+| note | real radius | The ported `cblblinn0`, `blcblinn0`, `cblbldisj`, `blcbldisj` need a real closed-ball radius; with an infinite radius they fail for extended metrics. |
+| `dist_triangle4_left`, `dist_triangle4_right` for extended metrics | ported as helpers | `xmettri4l`, `xmettri4r`; Mathlib has only `edist_triangle4` (ported as `xmettri4`). |
+| `mem_of_closed'`, `isOpen_singleton_iff`, `closedBall_zero'` | open | Not done. |
+| `dist_le_Ico_sum_dist`, `dist_le_range_sum_dist` | hard | Need finite sums and induction. |
 | `dist_congr_*` | open | Only meaningful for pseudometrics (`PsMet`). |
 | all `sphere` lemmas | blocked | No sphere notion in the main part. |
 | `nndist`/`edist` lemmas, uniformity lemmas | blocked | No such distances or uniformities in this form. |
 | note | naming | The ported `bleq0` takes an extended real radius; set.mm would normally call that `xbleq0`. |
+
+## Normal subgroups, cosets, quotient groups, subgroup sums (`Mathlib.Algebra.Group.Subgroup.*`, `GroupTheory.Coset.*`, `GroupTheory.QuotientGroup.Defs`)
+
+A left coset is written `( { X } .(+) S )` with the subgroup sum, a right coset
+`( S .(+) { X } )`. The coset relation is `( G ~QG S )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Subgroup.Normal.conj_mem`, `Normal.mem_comm_iff` | exists | `nsgconj`, `nsgbi` |
+| `normal_of_isMulCommutative`, `normal_top`, `normal_bot`, `Normal.comap`, `Normal.map` | exists | `ablnsg`, `nsgid`, `0nsg`, `ghmnsgpreima`, `ghmnsgima` |
+| `QuotientGroup.leftRel_apply`, `mk_one`, `mk_mul`, `mk_inv`, `mk_div` | exists | `eqgval`, `qus0`, `qusadd`, `qusinv`, `qussub` |
+| `QuotientGroup.mk_pow` | covered | Special case of the ported `qusmulg`. |
+| `QuotientGroup.mk_eq_one_iff`, `subsingleton_iff` | exists | `eqg0el` with `eqgid`; `qustriv`, `qustrivr` |
+| `ker_mk'`, `mk_surjective`, `eq_class_eq_leftCoset`, `leftCoset_mem_leftCoset`, `leftCoset_assoc` | exists in a mathbox | `qusker`, `qusrn`, `quslsm`, `grplsmid`, `lsmssass` |
+| `rightRel_apply`, `rightRel_eq_top` | blocked | No right coset relation in set.mm. |
+| `normal_of_eq_cosets`, `normal_iff_eq_cosets` | open | Converse of the ported `lsmsncom`. |
+| `le_sup_left`, `le_sup_right`, `sup_le`, `closure_le`, `subset_closure`, `closure_mono` | exists | `lsmub1`, `lsmub2`, `lsmlub`, and generic `mrcsscl`, `mrcssid`, `mrcss` with `subgacs` |
+| `mem_sup_of_normal_right`, `mul_normal`, `normal_mul` | hard | Need that a sum with a normal subgroup is a subgroup; `lsmsubg` only covers the centralizer case. |
+| `conjugates_subset_normal`, `normalClosure` lemmas | blocked | No conjugacy class or normal closure notions. |
+| note | changed form | `eqgeqex` holds for any subgroup (Mathlib: normal). `lsmssmrc` is a set inclusion (Mathlib: per element). |
+
+## Compactness, connectedness, separation (`Mathlib.Topology.Compactness.Compact`, `Connected.*`, `Separation.*`)
+
+Compactness and connectedness of a subset are stated for the subspace topology
+`( J |`t S )`. set.mm's `Conn` allows the empty space, so it matches Mathlib's
+`IsPreconnected`. Most basics already existed.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `IsCompact.image`, `IsClosed.isCompact`, `isCompact_iff_finite_subcover`, `Set.Finite.isCompact_biUnion` | exists | `imacmp`, `cmpcld`, `cmpsub`, `fiuncmp` |
+| finite intersection property forms | exists | `cmpfi`, `cmpfii` |
+| `IsCompact.image_of_continuousOn` | blocked | No `ContinuousOn`. |
+| cluster-point and filter lemmas about compactness | blocked | Filter statements. |
+| `IsPreconnected.image`, `union`, `closure`, `subset_isClopen`, `IsClopen.eq_univ`, `isPreconnected_iUnion` | exists | `connima`, `unconn`, `clsconn`, `connsubclo`, `connclo`, `iunconn` |
+| connected component lemmas | open | `conncomp*` was not compared. |
+| `isClosed_singleton`, `Set.Finite.isClosed`, `t2_separation`, `IsCompact.isClosed`, `T2Space.t1Space`, `T1Space.t0Space` | exists | `t1sncld`, `t1ficld`, `hausnei`, `hauscmp`, `haust1`, `t1t0` |
+| `isClosed_singleton_inter` | open | Needs a case split. |
+| specialization, R0 and R1 lemmas | blocked | No such notions. |
+| T0 characterizations | check | `t0sep`, `t0dist` were not compared in detail. |
+| note | borderline | The ported `t1sepb` is `ist1-2` after contraposition. |
 
 ## Filters (`Mathlib.Order.Filter.*`)
 

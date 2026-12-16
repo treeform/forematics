@@ -257811,6 +257811,269 @@ $)
   $}
 
   ${
+    mulgp1l.b $e |- B = ( Base ` G ) $.
+    mulgp1l.t $e |- .x. = ( .g ` G ) $.
+    mulgp1l.p $e |- .+ = ( +g ` G ) $.
+    $( Group multiple by one plus an integer, with the extra term on the
+       left.  Compare ~ mulgp1 and ~ mndmulgp1l .  Ported from theorem
+       "zpow__one__add" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgp1l $p |- ( ( G e. Grp /\ N e. ZZ /\ X e. B ) -> ( ( 1 + N ) .x. X
+        ) = ( X .+ ( N .x. X ) ) ) $=
+      ( cgrp wcel cz w3a c1 caddc co wceq simp1 1z a1i simp2 simp3 syl13anc syl
+      mulgdir mulg1 oveq1d eqtrd ) DJKZELKZFAKZMZNEOPFCPZNFCPZEFCPZBPZFUOBPULUI
+      NLKZUJUKUMUPQUIUJUKRUQULSTUIUJUKUAUIUJUKUBZABCDNEFGHIUEUCULUNFUOBULUKUNFQ
+      URACDFGHUFUDUGUH $.
+  $}
+
+  ${
+    mulgaddp1.b $e |- B = ( Base ` G ) $.
+    mulgaddp1.t $e |- .x. = ( .g ` G ) $.
+    mulgaddp1.p $e |- .+ = ( +g ` G ) $.
+    $( An element plus a group multiple of it is the multiple by the
+       successor.  Compare ~ mulgp1 .  Ported from theorem "mul__self__zpow" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mulgaddp1 $p |- ( ( G e. Grp /\ N e. ZZ /\ X e. B ) -> ( X .+ ( N .x. X
+        ) ) = ( ( N + 1 ) .x. X ) ) $=
+      ( cgrp wcel cz w3a c1 caddc co mulgp1 mulgaddcom eqtr2d ) DJKELKFAKMENOPF
+      CPEFCPZFBPFTBPABCDEFGHIQABCDEFGHIRS $.
+  $}
+
+  ${
+    mulgsub1inv.b $e |- B = ( Base ` G ) $.
+    mulgsub1inv.t $e |- .x. = ( .g ` G ) $.
+    mulgsub1inv.p $e |- .+ = ( +g ` G ) $.
+    mulgsub1inv.i $e |- I = ( invg ` G ) $.
+    $( Group multiple by an integer minus one, expressed with the inverse.
+       Compare ~ mulgp1 .  Ported from theorem "zpow__sub__one" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgsub1inv $p |- ( ( G e. Grp /\ N e. ZZ /\ X e. B ) -> ( ( N - 1 )
+        .x. X ) = ( ( N .x. X ) .+ ( I ` X ) ) ) $=
+      ( cgrp wcel cz w3a c1 cneg caddc co wceq cmin cfv simp1 simp2 neg1z simp3
+      a1i mulgdir syl13anc cc zcn syl 1cnd negsubd oveq1d mulgm1 syl2anc oveq2d
+      3eqtr3d ) DLMZFNMZGAMZOZFPQZRSZGCSZFGCSZVDGCSZBSZFPUASZGCSVGGEUBZBSVCUTVA
+      VDNMZVBVFVITUTVAVBUCZUTVAVBUDZVLVCUEUGUTVAVBUFZABCDFVDGHIJUHUIVCVEVJGCVCF
+      PVCVAFUJMVNFUKULVCUMUNUOVCVHVKVGBVCUTVBVHVKTVMVOACDEGHIKUPUQURUS $.
+  $}
+
+  ${
+    mulgsub1.b $e |- B = ( Base ` G ) $.
+    mulgsub1.t $e |- .x. = ( .g ` G ) $.
+    mulgsub1.d $e |- .- = ( -g ` G ) $.
+    $( Group multiple by an integer minus one, expressed with group
+       subtraction.  Mathlib states this for natural numbers only.  Ported from
+       theorem "zpow__natCast__sub__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgsub1 $p |- ( ( G e. Grp /\ N e. ZZ /\ X e. B ) -> ( ( N - 1 ) .x. X
+        ) = ( ( N .x. X ) .- X ) ) $=
+      ( cgrp wcel cz w3a c1 cmin co wceq simp1 simp2 1z a1i mulgsubdir syl13anc
+      simp3 mulg1 syl oveq2d eqtrd ) CJKZELKZFAKZMZENOPFBPZEFBPZNFBPZDPZUNFDPUL
+      UIUJNLKZUKUMUPQUIUJUKRUIUJUKSUQULTUAUIUJUKUDZABCEDNFGHIUBUCULUOFUNDULUKUO
+      FQURABCFGHUEUFUGUH $.
+  $}
+
+  ${
+    mulg1sub.b $e |- B = ( Base ` G ) $.
+    mulg1sub.t $e |- .x. = ( .g ` G ) $.
+    mulg1sub.d $e |- .- = ( -g ` G ) $.
+    $( Group multiple by one minus an integer, expressed with group
+       subtraction.  Mathlib states this for natural numbers only.  Ported from
+       theorem "zpow__one__sub__natCast" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulg1sub $p |- ( ( G e. Grp /\ N e. ZZ /\ X e. B ) -> ( ( 1 - N ) .x. X
+        ) = ( X .- ( N .x. X ) ) ) $=
+      ( cgrp wcel cz w3a c1 cmin co wceq simp1 1z a1i simp2 mulgsubdir syl13anc
+      simp3 mulg1 syl oveq1d eqtrd ) CJKZELKZFAKZMZNEOPFBPZNFBPZEFBPZDPZFUODPUL
+      UINLKZUJUKUMUPQUIUJUKRUQULSTUIUJUKUAUIUJUKUDZABCNDEFGHIUBUCULUNFUODULUKUN
+      FQURABCFGHUEUFUGUH $.
+  $}
+
+  ${
+    mulgsubdir2.b $e |- B = ( Base ` G ) $.
+    mulgsubdir2.t $e |- .x. = ( .g ` G ) $.
+    mulgsubdir2.p $e |- .+ = ( +g ` G ) $.
+    mulgsubdir2.i $e |- I = ( invg ` G ) $.
+    $( Group multiple by a difference of integers, expressed with the
+       inverse.  Compare ~ mulgsubdir .  Ported from theorem "zpow__sub" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mulgsubdir2 $p |- ( ( G e. Grp /\ ( M e. ZZ /\ N e. ZZ /\ X e. B ) ) ->
+        ( ( M - N ) .x. X ) = ( ( M .x. X ) .+ ( I ` ( N .x. X ) ) ) ) $=
+      ( cgrp wcel cz co wceq syl cc zcn w3a wa cneg caddc cmin cfv simpl simpr1
+      simpr2 znegcl simpr3 mulgdir syl13anc negsubd mulgneg syl3anc 3eqtr3d
+      oveq1d oveq2d ) DMNZFONZGONZHANZUAZUBZFGUCZUDPZHCPZFHCPZVFHCPZBPZFGUEPZHC
+      PVIGHCPEUFZBPVEUTVAVFONZVCVHVKQUTVDUGZUTVAVBVCUHZVEVBVNUTVAVBVCUIZGUJRUTV
+      AVBVCUKZABCDFVFHIJKULUMVEVGVLHCVEFGVEVAFSNVPFTRVEVBGSNVQGTRUNURVEVJVMVIBV
+      EUTVBVCVJVMQVOVQVRACDEGHIJLUOUPUSUQ $.
+  $}
+
+  ${
+    mulgcom.b $e |- B = ( Base ` G ) $.
+    mulgcom.t $e |- .x. = ( .g ` G ) $.
+    mulgcom.p $e |- .+ = ( +g ` G ) $.
+    $( Two group multiples of the same element commute.  Compare ~
+       mulgaddcom and ~ mndmulgcom .  Ported from theorem "zpow__mul__comm" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mulgcom $p |- ( ( G e. Grp /\ ( M e. ZZ /\ N e. ZZ /\ X e. B ) ) -> ( (
+        M .x. X ) .+ ( N .x. X ) ) = ( ( N .x. X ) .+ ( M .x. X ) ) ) $=
+      ( cgrp wcel cz w3a caddc co cc zcn syl mulgdir simpr1 simpr2 addcomd wceq
+      wa oveq1d simpl simpr3 syl13anc 3eqtr3d ) DKLZEMLZFMLZGALZNZUEZEFOPZGCPFE
+      OPZGCPZEGCPZFGCPZBPVAUTBPZUPUQURGCUPEFUPULEQLUKULUMUNUAZERSUPUMFQLUKULUMU
+      NUBZFRSUCUFABCDEFGHIJTUPUKUMULUNUSVBUDUKUOUGVDVCUKULUMUNUHABCDFEGHIJTUIUJ
+      $.
+  $}
+
+  ${
+    mulg12.b $e |- B = ( Base ` G ) $.
+    mulg12.t $e |- .x. = ( .g ` G ) $.
+    $( Group multiples by two integers commute.  Compare ~ mulgass and ~
+       mndmulg12 .  Ported from theorem "zpow__comm" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulg12 $p |- ( ( G e. Grp /\ ( M e. ZZ /\ N e. ZZ /\ X e. B ) ) -> ( N
+        .x. ( M .x. X ) ) = ( M .x. ( N .x. X ) ) ) $=
+      ( cgrp wcel cz w3a wa cmul co wceq simpl simpr2 simpr1 simpr3 syl13anc
+      mulgass mulgassr eqtr3d ) CIJZDKJZEKJZFAJZLZMZEDNOFBOZEDFBOBOZDEFBOBOUJUE
+      UGUFUHUKULPUEUIQUEUFUGUHRUEUFUGUHSUEUFUGUHTABCEDFGHUBUAABCDEFGHUCUD $.
+  $}
+
+  ${
+    mulgm1add.b $e |- B = ( Base ` G ) $.
+    mulgm1add.t $e |- .x. = ( .g ` G ) $.
+    mulgm1add.p $e |- .+ = ( +g ` G ) $.
+    mulgm1add.i $e |- I = ( invg ` G ) $.
+    $( The group multiple by minus one of a sum is the sum of the multiples
+       in reverse order.  Compare ~ mulgm1 and ~ grpinvadd .  Ported from
+       theorem "mul__zpow__neg__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgm1add $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( -u 1 .x. ( X .+
+        Y ) ) = ( ( -u 1 .x. Y ) .+ ( -u 1 .x. X ) ) ) $=
+      ( cgrp wcel w3a c1 co cfv wceq mulgm1 syl2anc simp1 grpcl grpinvadd eqtrd
+      cneg simp3 simp2 oveq12d eqtr4d ) DLMZFAMZGAMZNZOUEZFGBPZCPZGEQZFEQZBPZUN
+      GCPZUNFCPZBPUMUPUOEQZUSUMUJUOAMUPVBRUJUKULUAZABDFGHJUBACDEUOHIKSTABDEFGHJ
+      KUCUDUMUTUQVAURBUMUJULUTUQRVCUJUKULUFACDEGHIKSTUMUJUKVAURRVCUJUKULUGACDEF
+      HIKSTUHUI $.
+  $}
+
+  ${
+    mulg0sub.b $e |- B = ( Base ` G ) $.
+    mulg0sub.t $e |- .x. = ( .g ` G ) $.
+    mulg0sub.o $e |- .0. = ( 0g ` G ) $.
+    mulg0sub.d $e |- .- = ( -g ` G ) $.
+    $( A group multiple of the identity minus an element is the identity
+       minus the multiple.  Compare ~ mulginvcom .  Ported from theorem
+       "one__div__zpow" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mulg0sub $p |- ( ( G e. Grp /\ N e. ZZ /\ X e. B ) -> ( N .x. ( .0. .-
+        X ) ) = ( .0. .- ( N .x. X ) ) ) $=
+      ( cgrp wcel cz w3a cfv co wceq grpinvval2 syl2anc simp1 simp3 eqid oveq2d
+      cminusg mulginvcom mulgcl eqtrd eqtr3d ) CLMZENMZFAMZOZEFCUEPZPZBQZEGFDQZ
+      BQGEFBQZDQZUMUOUQEBUMUJULUOUQRUJUKULUAZUJUKULUBACDUNFGHKUNUCZJSTUDUMUPURU
+      NPZUSABCUNEFHIVAUFUMUJURAMVBUSRUTABCEFHIUGACDUNURGHKVAJSTUHUI $.
+  $}
+
+  ${
+    mulgabsinv.b $e |- B = ( Base ` G ) $.
+    mulgabsinv.t $e |- .x. = ( .g ` G ) $.
+    mulgabsinv.i $e |- I = ( invg ` G ) $.
+    $( A group multiple by a nonpositive integer is the multiple of the
+       inverse by its absolute value.  Compare ~ mulgneg2 .  Ported from
+       theorem "zpow__eq__inv__pow__natAbs" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgabsinv $p |- ( ( ( G e. Grp /\ N e. ZZ /\ X e. B ) /\ N <_ 0 ) -> (
+        N .x. X ) = ( ( abs ` N ) .x. ( I ` X ) ) ) $=
+      ( cgrp wcel cz w3a cc0 co cneg cfv wceq syl oveq1d cle wbr wa cabs simpl2
+      cc zcn negneg simpl1 znegcl simpl3 mulgneg2 syl3anc eqtr3d cr zre syl2anc
+      simpr absnid eqtr4d ) CJKZELKZFAKZMZENUAUBZUCZEFBOZEPZFDQZBOZEUDQZVIBOVFV
+      HPZFBOZVGVJVFVLEFBVFEUFKZVLERVFVBVNVAVBVCVEUEZEUGSEUHSTVFVAVHLKZVCVMVJRVA
+      VBVCVEUIVFVBVPVOEUJSVAVBVCVEUKABCDVHFGHIULUMUNVFVKVHVIBVFEUOKZVEVKVHRVFVB
+      VQVOEUPSVDVEUREUSUQTUT $.
+  $}
+
+  ${
+    $d x B $.
+    $d x G $.
+    $d x N $.
+    $d x X $.
+    $d x Y $.
+    $d x .+ $.
+    $d x .x. $.
+    mulgaddmul.b $e |- B = ( Base ` G ) $.
+    mulgaddmul.t $e |- .x. = ( .g ` G ) $.
+    mulgaddmul.p $e |- .+ = ( +g ` G ) $.
+    $( A group multiple of a sum, followed by the first term, equals the
+       first term followed by the multiple of the reversed sum.  The proof uses
+       that conjugation is a group homomorphism, see ~ conjghm .  Ported from
+       theorem "mul__zpow__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgaddmul $p |- ( ( G e. Grp /\ ( N e. ZZ /\ X e. B /\ Y e. B ) ) -> (
+        ( N .x. ( X .+ Y ) ) .+ X ) = ( X .+ ( N .x. ( Y .+ X ) ) ) ) $=
+      ( vx wcel wa co cfv wceq eqid oveq1d grpcl syl3anc cgrp cz w3a cmpt oveq2
+      cv adantl simpl simpr1 simpr3 simpr2 mulgcl grpsubcl fvmptd2 cghm conjghm
+      wf1o syl2anc simpld ghmmulg eqtr3d grpass syl13anc eqcomd grppncan 3eqtrd
+      csg oveq2d eqtrd wb grpsubadd mpbid ) DUALZEUBLZFALZGALZUCZMZFEGFBNZCNZBN
+      ZFDVGOZNZEFGBNZCNZPZWEFBNWAPZVRWCEVSKAFKUFZBNZFWBNZUDZOZCNZWEVRVTWKOZWCWM
+      VRKVTWJWCAWKAWKQZWHVTPZWJWCPVRWPWIWAFWBWHVTFBUERUGVRVMVNVSALZVTALZVMVQUHZ
+      VMVNVOVPUIZVRVMVPVOWQWSVMVNVOVPUJZVMVNVOVPUKZABDGFHJSTZACDEVSHIULTZVRVMWA
+      ALZVOWCALWSVRVMVOWRXEWSXBXDABDFVTHJSTZXBADWBWAFHWBQZUMTUNVRWKDDUONLZVNWQW
+      NWMPVRXHAAWKUQZVRVMVOXHXIMWSXBKFBWKDWBAHJXGWOUPURUSWTXCACCWKDDEVSHIIUTTVA
+      VRWLWDECVRWLFVSBNZFWBNZWDFBNZFWBNZWDVRKVSWJXKAWKAWOWHVSPZWJXKPVRXNWIXJFWB
+      WHVSFBUERUGXCVRVMXJALZVOXKALWSVRVMVOWQXOWSXBXCABDFVSHJSTXBADWBXJFHXGUMTUN
+      VRXJXLFWBVRXLXJVRVMVOVPVOXLXJPWSXBXAXBABDFGFHJVBVCVDRVRVMWDALZVOXMWDPWSVR
+      VMVOVPXPWSXBXAABDFGHJSTZXBABDWBWDFHJXGVETVFVHVIVRVMXEVOWEALZWFWGVJWSXFXBV
+      RVMVNXPXRWSWTXQACDEWDHIULTABDWBWAFWEHJXGVKVCVL $.
+  $}
+
+  ${
     $d k x y z B $.  $d k x y z G $.  $d k x y z M $.  $d k x y z .+ $.
     $d k x y z X $.  $d k x y z Y $.
     mulgdi.b $e |- B = ( Base ` G ) $.

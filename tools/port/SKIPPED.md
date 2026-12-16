@@ -194,6 +194,30 @@ zero in names is written `<HTML>&#8320;</HTML>` in the set.mm comments.
 | `mul_one_div_cancel`, `one_div_mul_cancel`, `mul_mul_div`, `zero_div` | open | Easy from `dvrid`, `dvrcan3`, `ringinvdv`, `ringlz`. |
 | `div_div_cancel₀`, `mul_div_cancel_left₀`, `mul_div_mul_left`, `div_eq_div_iff`, `div_div_cancel_left₀` and the rest of the `CommGroupWithZero` section | open | Need commutativity, so they belong with `Field`, not `DivRing`. |
 
+## Left modules and vector spaces (`Mathlib.Algebra.Module.Defs`, `Module.NatInt`, `GroupWithZero.Action.*`, `Group.Action.Defs`, `Module.Torsion.Free`)
+
+set.mm writes `.x.` for `( .s ` W )`, `F` for the scalar ring, `K` for its base,
+`M` and `N` for scalar and vector negation. `two_smul` was ported with
+`( .1. .+^ .1. )` because rings have no numeral 2 there.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `smul_zero`, `zero_smul`, `one_smul`, `smul_add`, `add_smul`, `mul_smul` | exists | `lmodvs0`, `lmod0vs`, `lmodvs1`, `lmodvsdi`, `lmodvsdir`, `lmodvsass` |
+| `smul_neg`, `neg_smul`, `neg_one_smul`, `smul_sub`, `sub_smul` | exists | `lmodvsinv2`, `lmodvsneg` and `lmodvsinv`, `lmodvneg1`, `lmodsubdi`, `lmodsubdir` |
+| `smul_smul` | reverse | Of `lmodvsass`. |
+| `smul_eq_zero`, `smul_ne_zero_iff`, `smul_right_inj`, `smul_left_inj` | exists | `lvecvs0or`, `lvecvsn0`, `lvecvscan`, `lvecvscan2` |
+| `smul_ne_zero` | reverse | One direction of `lvecvsn0`. |
+| `inv_smul_eq_iff₀`, `eq_inv_smul_iff₀` | reverse | Of `lvecinv`. |
+| `Module.eq_zero_of_zero_eq_one` | exists | `lmod0rng` (mathbox), stated with `NzRing`. |
+| `smul_eq_zero_of_left`, `smul_eq_zero_of_right` | open | Only `lmod0vs`, `lmodvs0` after substituting an equality; too trivial. |
+| `Convex.combo_self`, `Convex.combo_eq_smul_sub_add` | open | Left out on purpose; the ported `lmodvsadd1sub` covers the case `b = 1 - a`. |
+| `smul_eq_zero_iff_eq`, `smul_ne_zero_iff_ne`, `IsUnit.smul_eq_zero` | open | Need units of the scalar ring acting; the ported `lvecvs0r` covers nonzero scalars of a vector space. |
+| `ofNat_smul_eq_nsmul`, `Nat.smul_one_eq_cast`, `Int.smul_one_eq_cast` | open | Numeral casts; the last two are ring facts. |
+| `smul_ite_zero`, `ite_zero_smul`, `boole_smul` | open | `if` forms; not tried. |
+| `smul_smul_smul_comm`, `smul_mul_smul_comm`, `smul_mul_assoc`, `mul_smul_comm` | blocked | Need scalar towers or algebras. |
+| `map_natCast_smul`, `map_intCast_smul`, `inv_natCast_smul_eq` and relatives | blocked | Need additive maps between modules or division by numerals. |
+| `smul_inv₀`, `smul_div₀'`, `smul_pow`, `smul_zpow` | blocked | Actions on groups or monoids with zero; not module facts. |
+
 ## Ordered monoids and groups (`Mathlib.Algebra.Order.Monoid.Unbundled.Basic`, `Order.Group.Unbundled.Basic`)
 
 set.mm's `oMnd` is a totally ordered monoid whose addition is monotone on the
@@ -217,6 +241,6 @@ extra hypothesis `( oppG ` M ) e. oMnd`, or commutativity.
 ## Areas nobody has looked at yet
 
 Subgroups and homomorphisms (set.mm is rich there, gaps unknown), ordered rings
-and fields, modules and vector spaces, basic set theory (`Mathlib.Data.Set.Basic`
+and fields, basic set theory (`Mathlib.Data.Set.Basic`
 against set.mm's own very large set theory, probably low yield), natural number
 and integer arithmetic (the same), topology.

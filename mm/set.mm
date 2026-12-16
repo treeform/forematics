@@ -283855,6 +283855,363 @@ $)
   $}
 
   ${
+    lmodvsnegneg.v $e |- V = ( Base ` W ) $.
+    lmodvsnegneg.t $e |- .x. = ( .s ` W ) $.
+    lmodvsnegneg.f $e |- F = ( Scalar ` W ) $.
+    lmodvsnegneg.k $e |- K = ( Base ` F ) $.
+    lmodvsnegneg.n $e |- N = ( invg ` W ) $.
+    lmodvsnegneg.m $e |- M = ( invg ` F ) $.
+    lmodvsnegneg.w $e |- ( ph -> W e. LMod ) $.
+    lmodvsnegneg.a $e |- ( ph -> A e. K ) $.
+    lmodvsnegneg.x $e |- ( ph -> X e. V ) $.
+    $( A negated scalar times a negated vector is the original scalar
+       product.  Compare ~ lmodvsneg and ~ lmodvsinv2 .  Ported from theorem
+       "neg__smul__neg" in Lean's Mathlib (Mathlib.Algebra.Module.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lmodvsnegneg $p |- ( ph -> ( ( M ` A ) .x. ( N ` X ) ) = ( A .x. X ) )
+        $=
+      ( wcel cfv co wceq lmodvsinv2 syl3anc fveq2d lmodvnegcl syl2anc lmodvsneg
+      clmod cgrp lmodgrp syl lmodvscld grpinvinv 3eqtr3d ) ABJGUAZCUBZGUABJCUBZ
+      GUAZGUAZBFUAUQCUBUSAURUTGAIUJTZBETJHTZURUTUCQRSHBCDEGIJKMLONUDUEUFAHBCDEF
+      GIUQKMLONPQAVBVCUQHTQSGHIJKOUGUHRUIAIUKTZUSHTVAUSUCAVBVDQIULUMABCDEHIJKML
+      NQRSUNHIGUSKOUOUHUP $.
+  $}
+
+  ${
+    lmodvs2.v $e |- V = ( Base ` W ) $.
+    lmodvs2.p $e |- .+ = ( +g ` W ) $.
+    lmodvs2.t $e |- .x. = ( .s ` W ) $.
+    lmodvs2.f $e |- F = ( Scalar ` W ) $.
+    lmodvs2.k $e |- K = ( Base ` F ) $.
+    lmodvs2.q $e |- .+^ = ( +g ` F ) $.
+    lmodvs2.u $e |- .1. = ( 1r ` F ) $.
+    lmodvs2.w $e |- ( ph -> W e. LMod ) $.
+    lmodvs2.x $e |- ( ph -> X e. V ) $.
+    $( Scalar product with the sum of two unities, which is the scalar two.
+       Compare ~ lmodvs1 .  Ported from theorem "two__smul" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmodvs2 $p |- ( ph -> ( ( .1. .+^ .1. ) .x. X ) = ( X .+ X ) ) $=
+      ( co clmod wcel wceq lmod1cl syl lmodvsdir syl13anc lmodvs1 syl2anc eqtrd
+      oveq12d ) AEECTJDTZEJDTZUMBTZJJBTAIUAUBZEGUBZUPJHUBZULUNUCRAUOUPREFGINOQU
+      DUEZURSBCEEDFGHIJKLNMOPUFUGAUMJUMJBAUOUQUMJUCRSDEFHIJKNMQUHUIZUSUKUJ $.
+  $}
+
+  ${
+    lmodvsadd1sub.v $e |- V = ( Base ` W ) $.
+    lmodvsadd1sub.p $e |- .+ = ( +g ` W ) $.
+    lmodvsadd1sub.t $e |- .x. = ( .s ` W ) $.
+    lmodvsadd1sub.f $e |- F = ( Scalar ` W ) $.
+    lmodvsadd1sub.k $e |- K = ( Base ` F ) $.
+    lmodvsadd1sub.q $e |- .+^ = ( +g ` F ) $.
+    lmodvsadd1sub.s $e |- S = ( -g ` F ) $.
+    lmodvsadd1sub.u $e |- .1. = ( 1r ` F ) $.
+    lmodvsadd1sub.w $e |- ( ph -> W e. LMod ) $.
+    lmodvsadd1sub.a $e |- ( ph -> A e. K ) $.
+    lmodvsadd1sub.x $e |- ( ph -> X e. V ) $.
+    $( The scalar products of a vector with a scalar and with one minus that
+       scalar add up to the vector.  Ported from theorem
+       "smul__add__one__sub__smul" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmodvsadd1sub $p |- ( ph -> ( ( A .x. X ) .+ ( ( .1. S A ) .x. X ) ) =
+        X ) $=
+      ( co cabl wcel wceq crg clmod lmodring ringabl lmod1cl ablpncan3 syl12anc
+      syl oveq1d cgrp ringgrp grpsubcl syl3anc syl13anc lmodvs1 syl2anc 3eqtr3d
+      lmodvsdir ) ABGBEUDZDUDZLFUDZGLFUDZBLFUDVFLFUDCUDZLAVGGLFAHUEUFZBIUFZGIUF
+      ZVGGUGAHUHUFZVKAKUIUFZVNUAHKPUJUOZHUKUOUBAVOVMUAGHIKPQTULUOZIDHEBGQRSUMUN
+      UPAVOVLVFIUFZLJUFZVHVJUGUAUBAHUQUFZVMVLVRAVNVTVPHURUOVQUBIHEGBQSUSUTUCCDB
+      VFFHIJKLMNPOQRVEVAAVOVSVILUGUAUCFGHJKLMPOTVBVCVD $.
+  $}
+
+  ${
+    lmodvscom.v $e |- V = ( Base ` W ) $.
+    lmodvscom.t $e |- .x. = ( .s ` W ) $.
+    lmodvscom.f $e |- F = ( Scalar ` W ) $.
+    lmodvscom.k $e |- K = ( Base ` F ) $.
+    lmodvscom.w $e |- ( ph -> W e. LMod ) $.
+    lmodvscom.c $e |- ( ph -> F e. CRing ) $.
+    lmodvscom.a $e |- ( ph -> A e. K ) $.
+    lmodvscom.b $e |- ( ph -> B e. K ) $.
+    lmodvscom.x $e |- ( ph -> X e. V ) $.
+    $( Scalar products with two scalars commute when the scalar ring is
+       commutative.  Compare ~ clmvscom .  Ported from theorem "smul__comm" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Action.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmodvscom $p |- ( ph -> ( A .x. ( B .x. X ) ) = ( B .x. ( A .x. X ) ) )
+        $=
+      ( co wcel cmulr cfv eqid crngcomd oveq1d clmod lmodvsass syl13anc 3eqtr3d
+      wceq ) ABCEUAUBZSZIDSZCBUKSZIDSZBCIDSDSZCBIDSDSZAULUNIDAFEUKBCMUKUCZOPQUD
+      UEAHUFTZBFTZCFTZIGTZUMUPUJNPQRBCDUKEFGHIJLKMURUGUHAUSVAUTVBUOUQUJNQPRCBDU
+      KEFGHIJLKMURUGUHUI $.
+  $}
+
+  ${
+    lmodmulgvs.v $e |- V = ( Base ` W ) $.
+    lmodmulgvs.t $e |- .x. = ( .s ` W ) $.
+    lmodmulgvs.f $e |- F = ( Scalar ` W ) $.
+    lmodmulgvs.k $e |- K = ( Base ` F ) $.
+    lmodmulgvs.u $e |- .1. = ( 1r ` F ) $.
+    lmodmulgvs.g $e |- .^ = ( .g ` W ) $.
+    lmodmulgvs.e $e |- E = ( .g ` F ) $.
+    lmodmulgvs.w $e |- ( ph -> W e. LMod ) $.
+    lmodmulgvs.nn $e |- ( ph -> N e. NN0 ) $.
+    lmodmulgvs.x $e |- ( ph -> X e. V ) $.
+    $( A nonnegative integer multiple of the scalar unity acts on a vector
+       as the same multiple of the vector.  Compare ~ lmodvsmmulgdi .  Ported
+       from theorem "Nat.cast__smul__eq__nsmul" in Lean's Mathlib
+       (Mathlib.Algebra.Module.NatInt).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmodmulgvs $p |- ( ph -> ( ( N E .1. ) .x. X ) = ( N .^ X ) ) $=
+      ( co clmod wcel cn0 wceq lmod1cl syl lmodvsmmulgdi lmodvs1 syl2anc oveq2d
+      syl13anc eqtr3d ) AHCKBUBZEUBZHCDUBKBUBZHKEUBAJUCUDZCGUDZHUEUDKIUDZUPUQUF
+      SAURUSSCFGJNOPUGUHTUACBDEFGHIJKLNMOQRUIUMAUOKHEAURUTUOKUFSUABCFIJKLNMPUJU
+      KULUN $.
+  $}
+
+  ${
+    lmodmulgvsz.v $e |- V = ( Base ` W ) $.
+    lmodmulgvsz.t $e |- .x. = ( .s ` W ) $.
+    lmodmulgvsz.f $e |- F = ( Scalar ` W ) $.
+    lmodmulgvsz.k $e |- K = ( Base ` F ) $.
+    lmodmulgvsz.u $e |- .1. = ( 1r ` F ) $.
+    lmodmulgvsz.g $e |- .^ = ( .g ` W ) $.
+    lmodmulgvsz.e $e |- E = ( .g ` F ) $.
+    lmodmulgvsz.w $e |- ( ph -> W e. LMod ) $.
+    lmodmulgvsz.nz $e |- ( ph -> N e. ZZ ) $.
+    lmodmulgvsz.x $e |- ( ph -> X e. V ) $.
+    $( An integer multiple of the scalar unity acts on a vector as the same
+       multiple of the vector.  Extends ~ lmodmulgvs to all integers.  Ported
+       from theorem "Int.cast__smul__eq__zsmul" in Lean's Mathlib
+       (Mathlib.Algebra.Module.NatInt).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmodmulgvsz $p |- ( ph -> ( ( N E .1. ) .x. X ) = ( N .^ X ) ) $=
+      ( cn0 wcel co wceq cneg wa clmod adantr simpr lmodmulgvs cminusg cfv zcnd
+      cz negnegd oveq1d cgrp lmodfgrp syl znegcld lmod1cl mulgneg eqtr3d mulgcl
+      eqid syl3anc lmodvsneg eqtr4d fveq2d eqtrd lmodgrp cr elznn0 sylib simprd
+      wo mpjaodan ) AHUBUCZHCDUDZKBUDZHKEUDZUEHUFZUBUCZAVSUGBCDEFGHIJKLMNOPQRAJ
+      UHUCZVSSUIAVSUJAKIUCZVSUAUIUKAWDUGZWAWCUFZKEUDZWBWGWAWCKEUDZJULUMZUMZWIWG
+      WAWCCDUDZKBUDZWKUMZWLWGWAWMFULUMZUMZKBUDWOWGVTWQKBWGWHCDUDZVTWQWGWHHCDWGH
+      WGHAHUOUCZWDTUIZUNUPZUQWGFURUCZWCUOUCZCGUCZWRWQUEWGWEXBAWEWDSUIZFJNUSUTZW
+      GHWTVAZWGWEXDXECFGJNOPVBUTZGDFWPWCCORWPVFZVCVGVDUQWGIWMBFGWPWKJKLNMWKVFZO
+      XIXEAWFWDUAUIZWGXBXCXDWMGUCXFXGXHGDFWCCORVEVGVHVIWGWNWJWKWGBCDEFGWCIJKLMN
+      OPQRXEAWDUJXKUKVJVKWGJURUCZXCWFWIWLUEWGWEXLXEJVLUTXGXKIEJWKWCKLQXJVCVGVIW
+      GWHHKEXAUQVKAHVMUCZVSWDVQZAWSXMXNUGTHVNVOVPVR $.
+  $}
+
+  ${
+    lmodvsne0l.v $e |- V = ( Base ` W ) $.
+    lmodvsne0l.t $e |- .x. = ( .s ` W ) $.
+    lmodvsne0l.f $e |- F = ( Scalar ` W ) $.
+    lmodvsne0l.o $e |- O = ( 0g ` F ) $.
+    lmodvsne0l.z $e |- .0. = ( 0g ` W ) $.
+    lmodvsne0l.w $e |- ( ph -> W e. LMod ) $.
+    lmodvsne0l.x $e |- ( ph -> X e. V ) $.
+    lmodvsne0l.h $e |- ( ph -> ( A .x. X ) =/= .0. ) $.
+    $( If a scalar product is not the zero vector, the scalar is not zero.
+       Ported from theorem "left__ne__zero__of__smul" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmodvsne0l $p |- ( ph -> A =/= O ) $=
+      ( co wne wceq clmod wcel lmod0vs syl2anc neeqtrrd oveq1 a1i necon3d mpd
+      wi ) ABHCRZEHCRZSBESAUKIULQAGUAUBHFUBULITOPCDEFGHIJLKMNUCUDUEABEUKULBETUK
+      ULTUJABEHCUFUGUHUI $.
+  $}
+
+  ${
+    lmodvsne0r.t $e |- .x. = ( .s ` W ) $.
+    lmodvsne0r.f $e |- F = ( Scalar ` W ) $.
+    lmodvsne0r.k $e |- K = ( Base ` F ) $.
+    lmodvsne0r.z $e |- .0. = ( 0g ` W ) $.
+    lmodvsne0r.w $e |- ( ph -> W e. LMod ) $.
+    lmodvsne0r.a $e |- ( ph -> A e. K ) $.
+    lmodvsne0r.h $e |- ( ph -> ( A .x. X ) =/= .0. ) $.
+    $( If a scalar product is not the zero vector, the vector is not zero.
+       Ported from theorem "right__ne__zero__of__smul" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmodvsne0r $p |- ( ph -> X =/= .0. ) $=
+      ( co wne clmod wcel wceq lmodvs0 syl2anc neeqtrrd oveq2 a1i necon3d mpd
+      wi ) ABGCPZBHCPZQGHQAUIHUJOAFRSBESUJHTMNCDEFBHJIKLUAUBUCAGHUIUJGHTUIUJTUH
+      AGHBCUDUEUFUG $.
+  $}
+
+  ${
+    lvecvs0r.v $e |- V = ( Base ` W ) $.
+    lvecvs0r.t $e |- .x. = ( .s ` W ) $.
+    lvecvs0r.f $e |- F = ( Scalar ` W ) $.
+    lvecvs0r.k $e |- K = ( Base ` F ) $.
+    lvecvs0r.o $e |- O = ( 0g ` F ) $.
+    lvecvs0r.z $e |- .0. = ( 0g ` W ) $.
+    lvecvs0r.lw $e |- ( ph -> W e. LVec ) $.
+    lvecvs0r.a $e |- ( ph -> A e. K ) $.
+    lvecvs0r.x $e |- ( ph -> X e. V ) $.
+    lvecvs0r.an $e |- ( ph -> A =/= O ) $.
+    $( A scalar product with a nonzero scalar is zero exactly when the
+       vector is zero.  Special case of ~ lvecvs0or .  Ported from theorem
+       "smul__eq__zero__iff__right" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Torsion.Free).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lvecvs0r $p |- ( ph -> ( ( A .x. X ) = .0. <-> X = .0. ) ) $=
+      ( co wceq wo lvecvs0or wn wb neneqd biorf syl bitr4d ) ABICUAJUBBFUBZIJUB
+      ZUCZULABCDEFGHIJKLMNOPQRSUDAUKUEULUMUFABFTUGUKULUHUIUJ $.
+  $}
+
+  ${
+    lvecvs0l.v $e |- V = ( Base ` W ) $.
+    lvecvs0l.t $e |- .x. = ( .s ` W ) $.
+    lvecvs0l.f $e |- F = ( Scalar ` W ) $.
+    lvecvs0l.k $e |- K = ( Base ` F ) $.
+    lvecvs0l.o $e |- O = ( 0g ` F ) $.
+    lvecvs0l.z $e |- .0. = ( 0g ` W ) $.
+    lvecvs0l.lw $e |- ( ph -> W e. LVec ) $.
+    lvecvs0l.a $e |- ( ph -> A e. K ) $.
+    lvecvs0l.x $e |- ( ph -> X e. V ) $.
+    lvecvs0l.xn $e |- ( ph -> X =/= .0. ) $.
+    $( A scalar product with a nonzero vector is zero exactly when the
+       scalar is zero.  Special case of ~ lvecvs0or .  Ported from theorem
+       "smul__eq__zero__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Torsion.Free).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lvecvs0l $p |- ( ph -> ( ( A .x. X ) = .0. <-> A = O ) ) $=
+      ( co wceq wo lvecvs0or wn wb neneqd biorf syl orcom bitrdi bitr4d ) ABICU
+      AJUBBFUBZIJUBZUCZUMABCDEFGHIJKLMNOPQRSUDAUMUNUMUCZUOAUNUEUMUPUFAIJTUGUNUM
+      UHUIUNUMUJUKUL $.
+  $}
+
+  ${
+    lvecvsn0r.v $e |- V = ( Base ` W ) $.
+    lvecvsn0r.t $e |- .x. = ( .s ` W ) $.
+    lvecvsn0r.f $e |- F = ( Scalar ` W ) $.
+    lvecvsn0r.k $e |- K = ( Base ` F ) $.
+    lvecvsn0r.o $e |- O = ( 0g ` F ) $.
+    lvecvsn0r.z $e |- .0. = ( 0g ` W ) $.
+    lvecvsn0r.lw $e |- ( ph -> W e. LVec ) $.
+    lvecvsn0r.a $e |- ( ph -> A e. K ) $.
+    lvecvsn0r.x $e |- ( ph -> X e. V ) $.
+    lvecvsn0r.an $e |- ( ph -> A =/= O ) $.
+    $( A scalar product with a nonzero scalar is nonzero exactly when the
+       vector is nonzero.  Compare ~ lvecvsn0 .  Ported from theorem
+       "smul__ne__zero__iff__right" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Torsion.Free).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lvecvsn0r $p |- ( ph -> ( ( A .x. X ) =/= .0. <-> X =/= .0. ) ) $=
+      ( co lvecvs0r necon3bid ) ABICUAJIJABCDEFGHIJKLMNOPQRSTUBUC $.
+  $}
+
+  ${
+    lvecvsn0l.v $e |- V = ( Base ` W ) $.
+    lvecvsn0l.t $e |- .x. = ( .s ` W ) $.
+    lvecvsn0l.f $e |- F = ( Scalar ` W ) $.
+    lvecvsn0l.k $e |- K = ( Base ` F ) $.
+    lvecvsn0l.o $e |- O = ( 0g ` F ) $.
+    lvecvsn0l.z $e |- .0. = ( 0g ` W ) $.
+    lvecvsn0l.lw $e |- ( ph -> W e. LVec ) $.
+    lvecvsn0l.a $e |- ( ph -> A e. K ) $.
+    lvecvsn0l.x $e |- ( ph -> X e. V ) $.
+    lvecvsn0l.xn $e |- ( ph -> X =/= .0. ) $.
+    $( A scalar product with a nonzero vector is nonzero exactly when the
+       scalar is nonzero.  Compare ~ lvecvsn0 .  Ported from theorem
+       "smul__ne__zero__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Torsion.Free).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lvecvsn0l $p |- ( ph -> ( ( A .x. X ) =/= .0. <-> A =/= O ) ) $=
+      ( co lvecvs0l necon3bid ) ABICUAJBFABCDEFGHIJKLMNOPQRSTUBUC $.
+  $}
+
+  ${
+    lvecinvvs1.v $e |- V = ( Base ` W ) $.
+    lvecinvvs1.t $e |- .x. = ( .s ` W ) $.
+    lvecinvvs1.f $e |- F = ( Scalar ` W ) $.
+    lvecinvvs1.k $e |- K = ( Base ` F ) $.
+    lvecinvvs1.o0 $e |- .0. = ( 0g ` F ) $.
+    lvecinvvs1.i $e |- I = ( invr ` F ) $.
+    lvecinvvs1.lw $e |- ( ph -> W e. LVec ) $.
+    lvecinvvs1.ad $e |- ( ph -> A e. ( K \ { .0. } ) ) $.
+    lvecinvvs1.x $e |- ( ph -> X e. V ) $.
+    $( Multiplying a scalar product by the inverse of its nonzero scalar
+       gives back the vector.  Compare ~ lvecinv .  Ported from theorem
+       "inv__smul__smul&#8320;" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Units).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lvecinvvs1 $p |- ( ph -> ( ( I ` A ) .x. ( A .x. X ) ) = X ) $=
+      ( co cfv wceq eqid lveclmodd csn eldifad lmodvscld lvecinv mpbii eqcomd )
+      AIBEUABICTZCTZAUKUKUBIULUBUKUCABCDEFGHUKIJKLMNOPQRABCDFGHIKMLNAHQUDABFJUE
+      RUFSUGSUHUIUJ $.
+  $}
+
+  ${
+    lvecinvvs2.v $e |- V = ( Base ` W ) $.
+    lvecinvvs2.t $e |- .x. = ( .s ` W ) $.
+    lvecinvvs2.f $e |- F = ( Scalar ` W ) $.
+    lvecinvvs2.k $e |- K = ( Base ` F ) $.
+    lvecinvvs2.o0 $e |- .0. = ( 0g ` F ) $.
+    lvecinvvs2.i $e |- I = ( invr ` F ) $.
+    lvecinvvs2.lw $e |- ( ph -> W e. LVec ) $.
+    lvecinvvs2.ad $e |- ( ph -> A e. ( K \ { .0. } ) ) $.
+    lvecinvvs2.x $e |- ( ph -> X e. V ) $.
+    $( Multiplying by a nonzero scalar undoes a multiplication by its
+       inverse.  Compare ~ lvecinv .  Ported from theorem
+       "smul__inv__smul&#8320;" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Units).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lvecinvvs2 $p |- ( ph -> ( A .x. ( ( I ` A ) .x. X ) ) = X ) $=
+      ( wcel cfv co wceq eqid lveclmodd cdr wne clvec lvecdrng syl eldifad cdif
+      csn eldifsni drnginvrcl syl3anc lmodvscld lvecinv mpbiri eqcomd ) AIBBEUA
+      ZICUBZCUBZAIVCUCVBVBUCVBUDABCDEFGHIVBJKLMNOPQRSAVACDFGHIKMLNAHQUEADUFTZBF
+      TBJUGZVAFTAHUHTVDQDHMUIUJABFJUMZRUKABFVFULTVERBFJUNUJFDEBJNOPUOUPSUQURUSU
+      T $.
+  $}
+
+  ${
     lspsnvs.v $e |- V = ( Base ` W ) $.
     lspsnvs.f $e |- F = ( Scalar ` W ) $.
     lspsnvs.t $e |- .x. = ( .s ` W ) $.

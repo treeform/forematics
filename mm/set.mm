@@ -231951,6 +231951,86 @@ $)
       UOURFUSDUOEUFKZUMURFRUOULVCVAEUGUDVBACEFGIUHUIUJUK $.
   $}
 
+  ${
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y T $.
+    $d y G $.
+    $d y ./\ $.
+    clatglbun.b $e |- B = ( Base ` K ) $.
+    clatglbun.g $e |- G = ( glb ` K ) $.
+    clatglbun.m $e |- ./\ = ( meet ` K ) $.
+    $( The greatest lower bound of the union of two subsets of a complete
+       lattice is the meet of their greatest lower bounds.  Dual of ~ lubun .
+       Ported from theorem "sInf__union" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglbun $p |- ( ( K e. CLat /\ S C_ B /\ T C_ B ) -> ( G ` ( S u. T )
+        ) = ( ( G ` S ) ./\ ( G ` T ) ) ) $=
+      ( vy wcel wss cfv clatglbcl syl2anc syl3anc wbr a1i wa adantr ccla w3a co
+      cple eqid clat simp1 clatl simp2 simp3 unssd latmcl ssun1 clatglbss ssun2
+      cun syl wb latlem12 syl13anc mpbi2and cv wral wo sselda latmle1 clatglble
+      elun 3adantl3 lattrd ex latmle2 3adantl2 jaod biimtrid ralrimiv clatleglb
+      3expa mpbird latasymd ) EUAKZBALZCALZUBZAEEUDMZBCUPZDMZBDMZCDMZFUCZGWEUEZ
+      WDWAEUFKZWAWBWCUGZEUHUQZWDWAWFALZWGAKZWMWDBCAWAWBWCUIZWAWBWCUJZUKZAWFDEGH
+      NOZWDWLWHAKZWIAKZWJAKZWNWDWAWBXAWMWQABDEGHNOZWDWAWCXBWMWRACDEGHNOZAEFWHWI
+      GIULPZWDWGWHWEQZWGWIWEQZWGWJWEQZWDWAWOBWFLZXGWMWSXJWDBCUMRABWFDEWEGWKHUNP
+      WDWAWOCWFLZXHWMWSXKWDCBUORACWFDEWEGWKHUNPWDWLWPXAXBXGXHSXIURWNWTXDXEAEWEF
+      WGWHWIGWKIUSUTVAWDWJWGWEQZWJJVBZWEQZJWFVCZWDXNJWFXMWFKXMBKZXMCKZVDWDXNXMB
+      CVHWDXPXNXQWDXPXNWDXPSAEWEWJWHXMGWKWDWLXPWNTWDXCXPXFTWDXAXPXDTWDBAXMWQVEW
+      DWJWHWEQZXPWDWLXAXBXRWNXDXEAEWEFWHWIGWKIVFPTWAWBXPWHXMWEQZWCWAWBXPXSABDEW
+      EXMGWKHVGVRVIVJVKWDXQXNWDXQSAEWEWJWIXMGWKWDWLXQWNTWDXCXQXFTWDXBXQXETWDCAX
+      MWRVEWDWJWIWEQZXQWDWLXAXBXTWNXDXEAEWEFWHWIGWKIVLPTWAWCXQWIXMWEQZWBWAWCXQY
+      AACDEWEXMGWKHVGVRVMVJVKVNVOVPWDWAXCWOXLXOURWMXFWSJAWFDEWEWJGWKHVQPVSVT $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y X $.
+    $d y G $.
+    clatglbsn.b $e |- B = ( Base ` K ) $.
+    clatglbsn.g $e |- G = ( glb ` K ) $.
+    $( The greatest lower bound of a singleton in a complete lattice is its
+       member.  Dual of ~ lubsn for complete lattices, needed by ~ clatglbins .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    clatglbsn $p |- ( ( K e. CLat /\ X e. B ) -> ( G ` { X } ) = X ) $=
+      ( vy ccla wcel wa cple cfv csn eqid syl syl2anc wbr syl3anc wb mpbird wss
+      clat simpl clatl simpr snssd clatglbcl snidg clatglble wral latref ralsng
+      cv breq2 clatleglb latasymd ) CHIZDAIZJZACCKLZDMZBLZDEUTNZUSUQCUBIZUQURUC
+      ZCUDOZUSUQVAAUAZVBAIVEUSDAUQURUEZUFZAVABCEFUGPVHUSUQVGDVAIZVBDUTQVEVIUSUR
+      VJVHDAUHOAVABCUTDEVCFUIRUSDVBUTQZDGUMZUTQZGVAUJZUSVNDDUTQZUSVDURVOVFVHACU
+      TDEVCUKPUSURVNVOSVHVMVOGDAVLDDUTUNULOTUSUQURVGVKVNSVEVHVIGAVABCUTDEVCFUOR
+      TUP $.
+  $}
+
+  ${
+    clatglbins.b $e |- B = ( Base ` K ) $.
+    clatglbins.g $e |- G = ( glb ` K ) $.
+    clatglbins.m $e |- ./\ = ( meet ` K ) $.
+    $( The greatest lower bound of a subset of a complete lattice with one
+       more element inserted is the meet of that element with the greatest
+       lower bound of the subset.  Ported from theorem "sInf__insert" in Lean's
+       Mathlib (Mathlib.Order.CompleteLattice.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglbins $p |- ( ( K e. CLat /\ X e. B /\ S C_ B ) -> ( G ` ( { X }
+        u. S ) ) = ( X ./\ ( G ` S ) ) ) $=
+      ( ccla wcel wss w3a csn cun cfv co wceq simp1 simp2 snssd simp3 clatglbun
+      syl3anc clatglbsn syl2anc oveq1d eqtrd ) DJKZFAKZBALZMZFNZBOCPZUMCPZBCPZE
+      QZFUPEQULUIUMALUKUNUQRUIUJUKSZULFAUIUJUKTZUAUIUJUKUBAUMBCDEGHIUCUDULUOFUP
+      EULUIUJUOFRURUSACDFGHUEUFUGUH $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

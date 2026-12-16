@@ -163386,6 +163386,119 @@ $)
       AUDABDEGSTAUCABCEFSTRUA $.
   $}
 
+  ${
+    expgt1zbd.a $e |- ( ph -> A e. RR ) $.
+    expgt1zbd.n $e |- ( ph -> N e. ZZ ) $.
+    expgt1zbd.a1 $e |- ( ph -> 1 < A ) $.
+    $( An integer power of a real greater than 1 is greater than 1 iff the
+       exponent is positive.  Compare ~ ltexp2d and ~ expgt1 .  Ported from
+       theorem "one__lt__zpow__iff__right<HTML>&#8320;</HTML>" in Lean's
+       Mathlib (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    expgt1zbd $p |- ( ph -> ( 1 < ( A ^ N ) <-> 0 < N ) ) $=
+      ( cc0 clt wbr cexp co c1 cz wcel 0z a1i ltexp2d recnd exp0d breq1d bitr2d
+      ) AGCHIBGJKZBCJKZHILUCHIABGCDGMNAOPEFQAUBLUCHABABDRSTUA $.
+  $}
+
+  ${
+    explt1zbd.a $e |- ( ph -> A e. RR ) $.
+    explt1zbd.n $e |- ( ph -> N e. ZZ ) $.
+    explt1zbd.a1 $e |- ( ph -> 1 < A ) $.
+    $( An integer power of a real greater than 1 is less than 1 iff the
+       exponent is negative.  Compare ~ ltexp2d .  Ported from theorem
+       "zpow__lt__one__iff__right<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    explt1zbd $p |- ( ph -> ( ( A ^ N ) < 1 <-> N < 0 ) ) $=
+      ( cc0 clt wbr cexp co c1 cz wcel 0z a1i ltexp2d recnd exp0d breq2d bitr2d
+      ) ACGHIBCJKZBGJKZHIUBLHIABCGDEGMNAOPFQAUCLUBHABABDRSTUA $.
+  $}
+
+  ${
+    expge1zbd.a $e |- ( ph -> A e. RR ) $.
+    expge1zbd.n $e |- ( ph -> N e. ZZ ) $.
+    expge1zbd.a1 $e |- ( ph -> 1 < A ) $.
+    $( An integer power of a real greater than 1 is at least 1 iff the
+       exponent is nonnegative.  Compare ~ leexp2d .  Ported from theorem
+       "one__le__zpow__iff__right<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    expge1zbd $p |- ( ph -> ( 1 <_ ( A ^ N ) <-> 0 <_ N ) ) $=
+      ( cc0 cle wbr cexp co c1 cz wcel 0z a1i leexp2d recnd exp0d breq1d bitr2d
+      ) AGCHIBGJKZBCJKZHILUCHIABGCDGMNAOPEFQAUBLUCHABABDRSTUA $.
+  $}
+
+  ${
+    exple1zbd.a $e |- ( ph -> A e. RR ) $.
+    exple1zbd.n $e |- ( ph -> N e. ZZ ) $.
+    exple1zbd.a1 $e |- ( ph -> 1 < A ) $.
+    $( An integer power of a real greater than 1 is at most 1 iff the
+       exponent is nonpositive.  Compare ~ leexp2d .  Ported from theorem
+       "zpow__le__one__iff__right<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    exple1zbd $p |- ( ph -> ( ( A ^ N ) <_ 1 <-> N <_ 0 ) ) $=
+      ( cc0 cle wbr cexp co c1 cz wcel 0z a1i leexp2d recnd exp0d breq2d bitr2d
+      ) ACGHIBCJKZBGJKZHIUBLHIABCGDEGMNAOPFQAUCLUBHABABDRSTUA $.
+  $}
+
+  ${
+    leexpcan1d.a $e |- ( ph -> A e. RR ) $.
+    leexpcan1d.b $e |- ( ph -> B e. RR ) $.
+    leexpcan1d.n $e |- ( ph -> N e. NN ) $.
+    leexpcan1d.b0 $e |- ( ph -> 0 <_ B ) $.
+    leexpcan1d.le $e |- ( ph -> ( A ^ N ) <_ ( B ^ N ) ) $.
+    $( A positive integer power of a real at most the same power of a
+       nonnegative real implies the first real is at most the second.  Compare
+       ~ leexp1bd .  Ported from theorem
+       "le__of__pow__le__pow__left<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    leexpcan1d $p |- ( ph -> A <_ B ) $=
+      ( cexp co cle wbr clt wn wa cr wcel adantr jca cc0 simpr expmordi syl3anc
+      cn ex con3d nnnn0d reexpcld lenltd 3imtr4d mpd ) ABDJKZCDJKZLMZBCLMZIAUNU
+      MNMZOCBNMZOUOUPAURUQAURUQAURPZCQRZBQRZPUACLMZURPDUERZUQUSUTVAAUTURFSAVAUR
+      ESTUSVBURAVBURHSAURUBTAVCURGSCBDUCUDUFUGAUMUNABDEADGUHZUIACDFVDUIUJABCEFU
+      JUKUL $.
+  $}
+
+  ${
+    sqle1bd.a $e |- ( ph -> A e. RR ) $.
+    sqle1bd.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( The square of a nonnegative real is at most 1 iff the real is.
+       Special case of ~ exple1bd .  Ported from theorem
+       "sq__le__one__iff<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.Order.GroupWithZero.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sqle1bd $p |- ( ph -> ( ( A ^ 2 ) <_ 1 <-> A <_ 1 ) ) $=
+      ( c1 cle wbr c2 cexp co cn wcel 2nn a1i exple1bd bicomd ) ABEFGBHIJEFGABH
+      CHKLAMNDOP $.
+  $}
+
   $( The square of a binomial with factor minus a number divided by a nonzero
      number.  (Contributed by AV, 19-Jul-2021.) $)
   mulsubdivbinom2 $p |- ( ( ( A e. CC /\ B e. CC /\ D e. CC )

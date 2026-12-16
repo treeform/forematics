@@ -219879,6 +219879,95 @@ $)
   $}
 
   ${
+    funcinvfv.b $e |- B = ( Base ` D ) $.
+    funcinvfv.i $e |- I = ( Iso ` D ) $.
+    funcinvfv.n $e |- N = ( Inv ` D ) $.
+    funcinvfv.j $e |- J = ( Inv ` E ) $.
+    funcinvfv.fu $e |- ( ph -> F ( D Func E ) G ) $.
+    funcinvfv.x $e |- ( ph -> X e. B ) $.
+    funcinvfv.y $e |- ( ph -> Y e. B ) $.
+    funcinvfv.m $e |- ( ph -> M e. ( X I Y ) ) $.
+    $( A functor maps the inverse of an isomorphism to the inverse of the
+       image.  Function value form of ~ funcinv .  Ported from theorem
+       "CategoryTheory.Functor.map__inv" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funcinvfv $p |- ( ph -> ( ( Y G X ) ` ( ( X N Y ) ` M ) ) = ( ( ( F ` X
+        ) J ( F ` Y ) ) ` ( ( X G Y ) ` M ) ) ) $=
+      ( co cfv wfun wbr wceq cbs eqid ccat cop cfunc wa df-br sylib funcrcl syl
+      wcel simprd funcf1 ffvelcdmd invfun simpld invisoinvr funcinv sylc eqcomd
+      funbrfv ) AIKLFUAUBZKEUBZLEUBZHUAZUBZIKLJUAUBZLKFUAUBZAVJUCVGVMVJUDVKVMUE
+      ADUFUBZDHVHVIVNUGZPACUHUPZDUHUPZAEFUIZCDUJUAZUPZVPVQUKAEFVSUDVTQEFVSULUMC
+      DVRUNUOZUQABVNKEABVNCDEFMVOQURZRUSABVNLEWBSUSUTABCDEFJHIVLKLMOPQRSABCIGJK
+      LMNOAVPVQWAVARSTVBVCVGVMVJVFVDVE $.
+  $}
+
+  ${
+    funchominv.b $e |- B = ( Base ` D ) $.
+    funchominv.i $e |- I = ( Iso ` D ) $.
+    funchominv.n $e |- N = ( Inv ` D ) $.
+    funchominv.o $e |- O = ( comp ` E ) $.
+    funchominv.1 $e |- .1. = ( Id ` E ) $.
+    funchominv.fu $e |- ( ph -> F ( D Func E ) G ) $.
+    funchominv.x $e |- ( ph -> X e. B ) $.
+    funchominv.y $e |- ( ph -> Y e. B ) $.
+    funchominv.m $e |- ( ph -> M e. ( X I Y ) ) $.
+    $( A functor maps an isomorphism followed by its inverse to an identity.
+       Compare ~ invcoisoid .  Ported from theorem
+       "CategoryTheory.Functor.map__hom__inv" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funchominv $p |- ( ph -> ( ( ( Y G X ) ` ( ( X N Y ) ` M ) ) ( <. ( F `
+        X ) , ( F ` Y ) >. O ( F ` X ) ) ( ( X G Y ) ` M ) ) = ( .1. ` ( F ` X
+        ) ) ) $=
+      ( co cfv cop cco chom eqid ccat wcel cfunc wa wbr df-br sylib funcrcl syl
+      simpld isohom sseldd invf ffvelcdmd funcco invcoisoid fveq2d funcid eqtrd
+      ccid eqtr3d ) AILMJUCZUDZILMUELCUFUDZUCZUCZLLGUCZUDZVKMLGUCUDILMGUCUDLFUD
+      ZMFUDUEVQKUCUCVQDUDZABCVLEFGCUGUDZIVKKLMLNVSUHZVLUHQSTUATALMHUCZLMVSUCIAB
+      CVSHLMNVTOACUIUJZEUIUJZAFGUEZCEUKUCZUJZWBWCULAFGWEUMWFSFGWEUNUOCEWDUPUQUR
+      ZTUAUSUBUTAMLHUCZMLVSUCVKABCVSHMLNVTOWGUATUSAWAWHIVJABCHJLMNPWGTUAOVAUBVB
+      UTVCAVPLCVHUDZUDZVOUDVRAVNWJVOABCWIIHJLMVMNOPWGTUAUBWIUHZVMUHVDVEABCWIEFG
+      DLNWKRSTVFVGVI $.
+  $}
+
+  ${
+    funcinvhom.b $e |- B = ( Base ` D ) $.
+    funcinvhom.i $e |- I = ( Iso ` D ) $.
+    funcinvhom.n $e |- N = ( Inv ` D ) $.
+    funcinvhom.o $e |- O = ( comp ` E ) $.
+    funcinvhom.1 $e |- .1. = ( Id ` E ) $.
+    funcinvhom.fu $e |- ( ph -> F ( D Func E ) G ) $.
+    funcinvhom.x $e |- ( ph -> X e. B ) $.
+    funcinvhom.y $e |- ( ph -> Y e. B ) $.
+    funcinvhom.m $e |- ( ph -> M e. ( X I Y ) ) $.
+    $( A functor maps the inverse of an isomorphism followed by the
+       isomorphism to an identity.  Compare ~ isocoinvid .  Ported from theorem
+       "CategoryTheory.Functor.map__inv__hom" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funcinvhom $p |- ( ph -> ( ( ( X G Y ) ` M ) ( <. ( F ` Y ) , ( F ` X )
+        >. O ( F ` Y ) ) ( ( Y G X ) ` ( ( X N Y ) ` M ) ) ) = ( .1. ` ( F ` Y
+        ) ) ) $=
+      ( co cfv cop cco chom eqid ccat wcel cfunc wa wbr df-br sylib funcrcl syl
+      simpld isohom invf ffvelcdmd sseldd funcco isocoinvid fveq2d funcid eqtrd
+      ccid eqtr3d ) AIILMJUCZUDZMLUEMCUFUDZUCZUCZMMGUCZUDZILMGUCUDVKMLGUCUDMFUD
+      ZLFUDUEVQKUCUCVQDUDZABCVLEFGCUGUDZVKIKMLMNVSUHZVLUHQSUATUAAMLHUCZMLVSUCVK
+      ABCVSHMLNVTOACUIUJZEUIUJZAFGUEZCEUKUCZUJZWBWCULAFGWEUMWFSFGWEUNUOCEWDUPUQ
+      URZUATUSALMHUCZWAIVJABCHJLMNPWGTUAOUTUBVAVBAWHLMVSUCIABCVSHLMNVTOWGTUAUSU
+      BVBVCAVPMCVHUDZUDZVOUDVRAVNWJVOABCWIIHJLMVMNOPWGTUAUBWIUHZVMUHVDVEABCWIEF
+      GDMNWKRSUAVFVGVI $.
+  $}
+
+  ${
     $d f g x y z C $.  $d f g x y z F $.  $d f g x y z G $.  $d f g x y z ph $.
     $d f g x y z O $.  $d f g x y z P $.
     funcoppc.o $e |- O = ( oppCat ` C ) $.

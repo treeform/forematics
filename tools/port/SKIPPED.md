@@ -269,13 +269,32 @@ extra hypothesis `( oppG ` M ) e. oMnd`, or commutativity.
 | `Left.inv_le_one_iff` and other `Left.*` sign lemmas | reverse | In a group they say the same as the `Right.*` versions already there. |
 | `Right.add_pos`, `Right.mul_lt_one` | covered | Mathlib defines them as aliases; the general forms were ported as `ogrpltadd2`, `ogrpaddlt2`. |
 | `mul_inv_le_iff_le_mul` and relatives | reverse | The ported `ogrpsubleadd`, `ogrplesub` with subtraction written as adding an inverse. |
-| `le_mul_of_one_le_right'`, `mul_le_of_le_one_right'`, `le_mul_of_le_of_one_le`, `div_le_self_iff`, `le_inv_iff_mul_le_one_left`, `inv_le_one'`, `one_le_inv'` | open | Need left monotonicity. State them with `( oppG ` G ) e. oGrp` as `ogrpinvlt` does. |
-| `Right.inv_le_self` and similar, `le_inv_mul_iff_mul_le` and the other left-only `inv_mul` lemmas, `lt_div_comm`, `div_lt_div` | open | Straightforward next additions. |
-| ordered rings and fields | open | `oRing`, `oField` exist in set.mm; nobody has looked yet. |
+| `inv_le_one'`, `one_le_inv'` | exists | Deprecated aliases of `Left.inv_le_one_iff`, `Left.one_le_inv_iff`, which say the same as `ogrpinv0le`, `ogrpinvge0`. |
+| `Left.inv_le_self`, `Left.self_le_inv`, `Left.inv_lt_self`, `Left.self_lt_inv`, `neg_le_self`, `neg_lt_self` | covered | Same statements as the `Right.*` versions ported as `ogrpinvleself` and the others. |
+| `Left.one_le_mul`, `Left.add_nonneg` and other `Left.*` sign lemmas for monoids | covered | Same statements as the ported `omndaddge0`, `omndaddle0`. |
+| `sub_le_self_iff`, `sub_lt_self_iff`, `sub_le_self`, `sub_lt_self` | covered | Additive names of `div_le_self_iff`, `div_lt_self_iff`, ported as `ogrpsubleself`, `ogrpsubltself`. |
+| `div_lt_div_iff_right`, `div_lt_div_right`, `div_lt_div_iff_left`, `div_le_div_left`, `div_lt_div_left` | exists | `ogrpsubltbi`, `ogrpsublt`, `ogrpsubltbi2`, `ogrpsubbi2`. |
+| `le_inv_mul_iff_le`, `inv_mul_le_one_iff`, `lt_inv_mul_iff_lt`, `inv_mul_lt_one_iff`, `inv_lt_div_iff_lt_mul`, `mul_inv_le_inv_mul_iff`, `mul_inv_lt_inv_mul_iff` | open | Straightforward with `ogrpaddlerbid` or `ogrpaddltrbid` and `grpasscan1`. |
+
+## Ordered rings and fields (`Mathlib.Algebra.Order.Ring.*`, `Order.GroupWithZero.Basic`, `Order.ZeroLEOne`)
+
+The `oRing` and `oField` section is in the main part of set.mm. An `oRing` only
+gives `0 ≤ a → 0 ≤ b → 0 ≤ a * b`, so strict lemmas need extra hypotheses.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mul_nonneg`, `Left.mul_nonneg`, `Right.mul_nonneg` | exists | `orngmul` |
+| `mul_self_nonneg` | exists | `orngsqr` |
+| `mul_le_mul_of_nonneg_left`, `mul_le_mul_of_nonneg_right` | exists | `ornglmulle`, `orngrmulle` |
+| `zero_le_one` | exists | `orng0le1` |
+| `mul_pos`, `mul_lt_mul_of_pos_left`, `mul_lt_mul_of_pos_right` | exists | `orngmullt`, `ornglmullt`, `orngrmullt`, stated for division rings. In a general `oRing` they fail when there are zero divisors. A version for `Domn` would be a possible generalization. |
+| `mul_le_mul`, `mul_le_mul_of_nonneg_of_nonpos` and its variants, `le_mul_of_le_one_left` (nonpositive variant), `mul_self_add_mul_self_nonneg` | open | Easy follow-ups from `ornglmulle`, `orngrmulle`, the ported `ornglmullen` and transitivity. |
+| `mul_neg_of_pos_of_neg`, `mul_pos_of_neg_of_neg`, `mul_lt_mul_of_neg_left`, `mul_self_pos`, `mul_pos_iff`, `mul_nonneg_iff` and other strict or sign-split lemmas | blocked | Need strict monotonicity, which `oRing` does not give. State them for `DivRing` or `Domn` as `orngmullt` does. |
+| `zero_le_two`, `one_le_two`, `add_one_le_two_mul` | open | No `2` for general rings; would need `( .1. .+ .1. )`. |
+| note | generalized | The ported `orng0lt1`, `orngneg1lt0` assume `NzRing`; `orng0lt1` generalizes `ofldlt1`. |
 
 ## Areas nobody has looked at yet
 
-Ordered rings
-and fields, basic set theory (`Mathlib.Data.Set.Basic`
+Basic set theory (`Mathlib.Data.Set.Basic`
 against set.mm's own very large set theory, probably low yield), natural number
 and integer arithmetic (the same), topology.

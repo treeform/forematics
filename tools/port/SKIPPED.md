@@ -1078,6 +1078,25 @@ reals where Lean truncates at zero; the ported inequalities hold in both.
 | `card_sub_card_eq`, `card_filter_eq_iff`, `card_filter_eq_zero_iff`, `inter_nonempty_of_card_lt_card_add_card` | open | Not done. |
 | `exists_subset_card_eq`, `exists_subsuperset_card_eq` | hard | Need induction. |
 
+## Algebra of sets (`Mathlib.Data.Set.Basic`, `Order.BooleanAlgebra.Set`, `Data.Set.Insert`, `Lattice.*`, `Order.SymmDiff`, `Data.Set.Prod`)
+
+Ported in `agent_setalg.py` (anchor `iunun`) and `agent_setalg2.py` (anchor
+`ssrnres`). set.mm has the symmetric difference `/_\` with only a few
+theorems, so most gaps were there; the rest of this area is almost entirely
+present. Many Mathlib names are now `sdiff_*`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| union, intersection and difference identities (`inter_union_diff`, `diff_diff_right`, `union_sdiff_self`, `union_sdiff_distrib`, `diff_subset_iff`, `diff_eq_empty`, `diff_diff_cancel_left` and the like) | exists | `inundif`, `difdif2`, `undif2`, `difundir`, `ssundif`, `ssdif0`, `dfss4` and neighbours |
+| `subset_sdiff_singleton`, `pair_eq_pair_iff`, `pair_comm` | exists | `ssdifsn`, `preq12b`, `prcom` |
+| `symmDiff_comm`, `symmDiff_self`, `symmDiff_bot`, `symmDiff_assoc`, `symmDiff_eq_sup_sdiff_inf`, `mem_symmDiff` | exists | `symdifcom`, `symdifid`, `symdif0`, `symdifass`, `dfsymdif3`, `elsymdif` |
+| `symmDiff_symmDiff_cancel_left`, `symmDiff_right_inj`, `symmDiff_of_ge`, `inter_symmDiff_distrib_right`, `symmDiff_nonempty` | covered | Commuted or negated forms of the ported ones. |
+| `symmDiff_left_comm`, `symmDiff_right_comm`, `symmDiff_symmDiff_symmDiff_comm`, `symmDiff_eq_left`, `symmDiff_sdiff_eq_sup`, `symmDiff_symmDiff_inf`, `le_symmDiff_iff_left`, `sup_sdiff_symmDiff` | open | Absent; short proofs are known. |
+| `symmDiff_eq_iff_sdiff_eq`, `union_symmDiff_subset`, `symmDiff_union_subset`, `sdiff_symmDiff` | open | Absent; need case work. |
+| indexed unions and intersections (`iUnion_inter`, `iUnion_union_distrib`, `union_iInter`, `iUnion_diff`, `diff_iInter`, `iUnion_subset_iff`, `iUnion_comm`, `biUnion_insert`) | exists | `iunin1`, `iunun`, `iinun2`, `iundif1`, `iindif2`, `iunss`, `iuncom`, `iunxunsn` |
+| `sUnion_union`, `sInter_union`, `sUnion_pair`, `sUnion_subset_iff`, `subset_sInter_iff` | exists | `uniun`, `intun`, `unipr`, `unissb`, `ssint` |
+| `prod_inter_prod`, `prod_union`, `prod_diff_prod`, `prod_eq_empty_iff`, `prod_subset_prod_iff'` | exists | `inxp`, `xpundi`, `difxp`, `xpeq0`, `ssxpb` |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

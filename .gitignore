@@ -16,3 +16,6 @@ nim.out
 # Generated static edition
 /explorer/
 /preview/
+
+# Scratch files
+/tmp/

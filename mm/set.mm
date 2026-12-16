@@ -232484,6 +232484,146 @@ $)
       JUM $.
   $}
 
+  ${
+    $d y B $.
+    $d y K $.
+    $d y U $.
+    $d y .0. $.
+    clatlub0.b $e |- B = ( Base ` K ) $.
+    clatlub0.u $e |- U = ( lub ` K ) $.
+    clatlub0.z $e |- .0. = ( 0. ` K ) $.
+    $( The least upper bound of the empty set in a complete lattice is the
+       least element.  Ported from theorem "sSup__empty" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatlub0 $p |- ( K e. CLat -> ( U ` (/) ) = .0. ) $=
+      ( vy ccla wcel cple cfv c0 eqid clatl wss 0ss clatlubcl wbr a1i wral ral0
+      mpan2 clat0cl cv wi id lubl syl3anc mpd clat0le mpdan latasymd ) CIJZACCK
+      LZMBLZDEUONZCOUNMAPZUPAJZAQZAMBCEFRUCZACDEGUDZUNHUEDUOSZHMUAZUPDUOSZVDUNV
+      CHUBTUNUNURDAJVDVEUFUNUGURUNUTTVBHAMBCUODEUQFUHUIUJUNUSDUPUOSVAACUOUPDEUQ
+      GUKULUM $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y G $.
+    $d y .1. $.
+    clatglb1.b $e |- B = ( Base ` K ) $.
+    clatglb1.g $e |- G = ( glb ` K ) $.
+    clatglb1.t $e |- .1. = ( 1. ` K ) $.
+    $( The greatest lower bound of the empty set in a complete lattice is
+       the greatest element.  Ported from theorem "sInf__empty" in Lean's
+       Mathlib (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglb1 $p |- ( K e. CLat -> ( G ` (/) ) = .1. ) $=
+      ( vy ccla wcel cple cfv c0 eqid clatl wss 0ss clatglbcl wbr a1i wral ral0
+      mpan2 clat1cl clatle1 mpdan cv wb id clatleglb syl3anc mpbird latasymd )
+      DIJZADDKLZMCLZBEUONZDOUNMAPZUPAJZAQZAMCDEFRUCZABDEGUDZUNUSUPBUOSVAABDUOUP
+      EUQGUEUFUNBUPUOSZBHUGUOSZHMUAZVEUNVDHUBTUNUNBAJURVCVEUHUNUIVBURUNUTTHAMCD
+      UOBEUQFUJUKULUM $.
+  $}
+
+  ${
+    clatlub1.b $e |- B = ( Base ` K ) $.
+    clatlub1.u $e |- U = ( lub ` K ) $.
+    clatlub1.t $e |- .1. = ( 1. ` K ) $.
+    $( The least upper bound of the base set of a complete lattice is the
+       greatest element.  Ported from theorem "sSup__univ" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatlub1 $p |- ( K e. CLat -> ( U ` B ) = .1. ) $=
+      ( ccla wcel cfv p1val eqcomd ) DHICABJABCDHEFGKL $.
+  $}
+
+  ${
+    clatglb0.b $e |- B = ( Base ` K ) $.
+    clatglb0.g $e |- G = ( glb ` K ) $.
+    clatglb0.z $e |- .0. = ( 0. ` K ) $.
+    $( The greatest lower bound of the base set of a complete lattice is the
+       least element.  Ported from theorem "sInf__univ" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglb0 $p |- ( K e. CLat -> ( G ` B ) = .0. ) $=
+      ( ccla wcel cfv p0val eqcomd ) CHIDABJABCHDEFGKL $.
+  $}
+
+  ${
+    clatlubpr.b $e |- B = ( Base ` K ) $.
+    clatlubpr.u $e |- U = ( lub ` K ) $.
+    clatlubpr.j $e |- .\/ = ( join ` K ) $.
+    $( The least upper bound of a pair of elements of a complete lattice is
+       their join.  Ported from theorem "sSup__pair" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatlubpr $p |- ( ( K e. CLat /\ X e. B /\ Y e. B ) -> ( U ` { X , Y }
+        ) = ( X .\/ Y ) ) $=
+      ( ccla wcel w3a cpr cfv csn cun co df-pr fveq2i wceq wss simp1 clatlubins
+      simp2 simp3 snssd syl3anc clat clatl lubsn syl2anc oveq2d eqtrd eqtrid
+      syl ) DJKZEAKZFAKZLZEFMZBNEOFOZPZBNZEFCQZUTVBBEFRSUSVCEVABNZCQZVDUSUPUQVA
+      AUAVCVFTUPUQURUBZUPUQURUDUSFAUPUQURUEZUFAVABCDEGIHUCUGUSVEFECUSDUHKZURVEF
+      TUSUPVIVGDUIUOVHABDFGHUJUKULUMUN $.
+  $}
+
+  ${
+    clatglbpr.b $e |- B = ( Base ` K ) $.
+    clatglbpr.g $e |- G = ( glb ` K ) $.
+    clatglbpr.m $e |- ./\ = ( meet ` K ) $.
+    $( The greatest lower bound of a pair of elements of a complete lattice
+       is their meet.  Ported from theorem "sInf__pair" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglbpr $p |- ( ( K e. CLat /\ X e. B /\ Y e. B ) -> ( G ` { X , Y }
+        ) = ( X ./\ Y ) ) $=
+      ( ccla wcel w3a cpr cfv csn cun co df-pr fveq2i wceq wss simp1 clatglbins
+      simp2 simp3 snssd syl3anc clatglbsn syl2anc oveq2d eqtrd eqtrid ) CJKZEAK
+      ZFAKZLZEFMZBNEOFOZPZBNZEFDQZUQUSBEFRSUPUTEURBNZDQZVAUPUMUNURAUAUTVCTUMUNU
+      OUBZUMUNUOUDUPFAUMUNUOUEZUFAURBCDEGHIUCUGUPVBFEDUPUMUOVBFTVDVEABCFGHUHUIU
+      JUKUL $.
+  $}
+
+  ${
+    clatlubss0.b $e |- B = ( Base ` K ) $.
+    clatlubss0.l $e |- .<_ = ( le ` K ) $.
+    clatlubss0.u $e |- U = ( lub ` K ) $.
+    clatlubss0.z $e |- .0. = ( 0. ` K ) $.
+    $( The least upper bound of a subset of a complete lattice does not
+       exceed that of another subset if every member of the first is the least
+       element or a member of the second.  Ported from theorem
+       "sSup__le__sSup__of__subset__insert__bot" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatlubss0 $p |- ( ( K e. CLat /\ T C_ B /\ S C_ ( { .0. } u. T ) ) ->
+        ( U ` S ) .<_ ( U ` T ) ) $=
+      ( ccla wcel wss csn cun cfv syl3anc wceq syl2anc w3a wbr simp1 clat0cl co
+      syl snssd simp2 unssd simp3 lubss eqid clatlubins clatlubcl clatj02 eqtrd
+      cjn breqtrd ) ELMZCANZBGOZCPZNZUAZBDQZVBDQZCDQZFVDUSVBANVCVEVFFUBUSUTVCUC
+      ZVDVACAVDGAVDUSGAMZVHAEGHKUDUFZUGUSUTVCUHZUIUSUTVCUJABVBDEFHIJUKRVDVFGVGE
+      UQQZUEZVGVDUSVIUTVFVMSVHVJVKACDVLEGHVLULZJUMRVDUSVGAMZVMVGSVHVDUSUTVOVHVK
+      ACDEHJUNTAVLEVGGHVNKUOTUPUR $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

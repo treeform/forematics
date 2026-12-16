@@ -271153,6 +271153,466 @@ $)
   $}
 
   ${
+    unitasscan1.b $e |- B = ( Base ` R ) $.
+    unitasscan1.t $e |- .x. = ( .r ` R ) $.
+    unitasscan1.u $e |- U = ( Unit ` R ) $.
+    unitasscan1.i $e |- I = ( invr ` R ) $.
+    unitasscan1.r $e |- ( ph -> R e. Ring ) $.
+    unitasscan1.xu $e |- ( ph -> X e. U ) $.
+    unitasscan1.y $e |- ( ph -> Y e. B ) $.
+    $( Cancel a unit against its inverse on the left of a product.  Compare
+       ~ grpasscan1 .  Ported from theorem "Units.mul__inv__cancel__left" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Units.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitasscan1 $p |- ( ph -> ( X .x. ( ( I ` X ) .x. Y ) ) = Y ) $=
+      ( cfv co wcel unitcl syl2anc syl crg ringinvcl ringassd cur wceq unitrinv
+      eqid oveq1d ringlidmd eqtrd eqtr3d ) AGGFPZDQZHDQZGUMHDQDQHABCDGUMHIJMAGE
+      RZGBRNBCEGIKSUAACUBRZUPUMBRMNBCEFGKLIUCTOUDAUOCUEPZHDQHAUNURHDAUQUPUNURUF
+      MNCDEURFGKLJURUHZUGTUIABCDURHIJUSMOUJUKUL $.
+  $}
+
+  ${
+    unitasscan2.b $e |- B = ( Base ` R ) $.
+    unitasscan2.t $e |- .x. = ( .r ` R ) $.
+    unitasscan2.u $e |- U = ( Unit ` R ) $.
+    unitasscan2.i $e |- I = ( invr ` R ) $.
+    unitasscan2.r $e |- ( ph -> R e. Ring ) $.
+    unitasscan2.xu $e |- ( ph -> X e. U ) $.
+    unitasscan2.y $e |- ( ph -> Y e. B ) $.
+    $( Cancel the inverse of a unit against the unit on the right of a
+       product.  Compare ~ grpasscan2 and ~ dvrcan1 .  Ported from theorem
+       "Units.inv__mul__cancel__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitasscan2 $p |- ( ph -> ( ( Y .x. ( I ` X ) ) .x. X ) = Y ) $=
+      ( cfv co cur wcel syl2anc crg ringinvcl unitcl syl ringassd wceq unitlinv
+      eqid oveq2d ringridmd 3eqtrd ) AHGFPZDQGDQHULGDQZDQHCRPZDQHABCDHULGIJMOAC
+      UASZGESZULBSMNBCEFGKLIUBTAUPGBSNBCEGIKUCUDUEAUMUNHDAUOUPUMUNUFMNCDEUNFGKL
+      JUNUHZUGTUIABCDUNHIJUQMOUJUK $.
+  $}
+
+  ${
+    unitasscan3.b $e |- B = ( Base ` R ) $.
+    unitasscan3.t $e |- .x. = ( .r ` R ) $.
+    unitasscan3.u $e |- U = ( Unit ` R ) $.
+    unitasscan3.i $e |- I = ( invr ` R ) $.
+    unitasscan3.r $e |- ( ph -> R e. Ring ) $.
+    unitasscan3.xu $e |- ( ph -> X e. U ) $.
+    unitasscan3.y $e |- ( ph -> Y e. B ) $.
+    $( Cancel the inverse of a unit against the unit on the left of a
+       product.  Ported from theorem "Units.inv__mul__cancel__left" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Units.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitasscan3 $p |- ( ph -> ( ( I ` X ) .x. ( X .x. Y ) ) = Y ) $=
+      ( cfv co crg wcel syl2anc ringinvcl unitcl syl ringassd cur wceq unitlinv
+      eqid oveq1d ringlidmd eqtrd eqtr3d ) AGFPZGDQZHDQZUMGHDQDQHABCDUMGHIJMACR
+      SZGESZUMBSMNBCEFGKLIUATAUQGBSNBCEGIKUBUCOUDAUOCUEPZHDQHAUNURHDAUPUQUNURUF
+      MNCDEURFGKLJURUHZUGTUIABCDURHIJUSMOUJUKUL $.
+  $}
+
+  ${
+    unitasscan4.b $e |- B = ( Base ` R ) $.
+    unitasscan4.t $e |- .x. = ( .r ` R ) $.
+    unitasscan4.u $e |- U = ( Unit ` R ) $.
+    unitasscan4.i $e |- I = ( invr ` R ) $.
+    unitasscan4.r $e |- ( ph -> R e. Ring ) $.
+    unitasscan4.xu $e |- ( ph -> X e. U ) $.
+    unitasscan4.y $e |- ( ph -> Y e. B ) $.
+    $( Cancel a unit against its inverse on the right of a product.  Compare
+       ~ dvrcan3 .  Ported from theorem "Units.mul__inv__cancel__right" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitasscan4 $p |- ( ph -> ( ( Y .x. X ) .x. ( I ` X ) ) = Y ) $=
+      ( co cfv cur wcel syl2anc unitcl syl crg ringinvcl ringassd wceq unitrinv
+      eqid oveq2d ringridmd 3eqtrd ) AHGDPGFQZDPHGULDPZDPHCRQZDPHABCDHGULIJMOAG
+      ESZGBSNBCEGIKUAUBACUCSZUOULBSMNBCEFGKLIUDTUEAUMUNHDAUPUOUMUNUFMNCDEUNFGKL
+      JUNUHZUGTUIABCDUNHIJUQMOUJUK $.
+  $}
+
+  ${
+    unitlcan.b $e |- B = ( Base ` R ) $.
+    unitlcan.t $e |- .x. = ( .r ` R ) $.
+    unitlcan.u $e |- U = ( Unit ` R ) $.
+    unitlcan.r $e |- ( ph -> R e. Ring ) $.
+    unitlcan.xu $e |- ( ph -> X e. U ) $.
+    unitlcan.y $e |- ( ph -> Y e. B ) $.
+    unitlcan.z $e |- ( ph -> Z e. B ) $.
+    $( Left cancellation of a unit in a ring.  Compare ~ domnlcanb .  Ported
+       from theorem "Units.mul__right__inj" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitlcan $p |- ( ph -> ( ( X .x. Y ) = ( X .x. Z ) <-> Y = Z ) ) $=
+      ( co wceq cfv wi oveq2 cinvr a1i eqid unitasscan3 eqeq12d sylibd impbid )
+      AFGDPZFHDPZQZGHQZAUJFCUARZRZUHDPZUMUIDPZQZUKUJUPSAUHUIUMDTUBAUNGUOHABCDEU
+      LFGIJKULUCZLMNUDABCDEULFHIJKUQLMOUDUEUFUKUJSAGHFDTUBUG $.
+  $}
+
+  ${
+    unitrcan.b $e |- B = ( Base ` R ) $.
+    unitrcan.t $e |- .x. = ( .r ` R ) $.
+    unitrcan.u $e |- U = ( Unit ` R ) $.
+    unitrcan.r $e |- ( ph -> R e. Ring ) $.
+    unitrcan.xu $e |- ( ph -> X e. U ) $.
+    unitrcan.y $e |- ( ph -> Y e. B ) $.
+    unitrcan.z $e |- ( ph -> Z e. B ) $.
+    $( Right cancellation of a unit in a ring.  Compare ~ domnrcanb .
+       Ported from theorem "Units.mul__left__inj" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitrcan $p |- ( ph -> ( ( Y .x. X ) = ( Z .x. X ) <-> Y = Z ) ) $=
+      ( co wceq cfv wi oveq1 cinvr a1i eqid unitasscan4 eqeq12d sylibd impbid )
+      AGFDPZHFDPZQZGHQZAUJUHFCUARZRZDPZUIUMDPZQZUKUJUPSAUHUIUMDTUBAUNGUOHABCDEU
+      LFGIJKULUCZLMNUDABCDEULFHIJKUQLMOUDUEUFUKUJSAGHFDTUBUG $.
+  $}
+
+  ${
+    unitinvmuleq.b $e |- B = ( Base ` R ) $.
+    unitinvmuleq.t $e |- .x. = ( .r ` R ) $.
+    unitinvmuleq.u $e |- U = ( Unit ` R ) $.
+    unitinvmuleq.i $e |- I = ( invr ` R ) $.
+    unitinvmuleq.r $e |- ( ph -> R e. Ring ) $.
+    unitinvmuleq.xu $e |- ( ph -> X e. U ) $.
+    unitinvmuleq.y $e |- ( ph -> Y e. B ) $.
+    unitinvmuleq.z $e |- ( ph -> Z e. B ) $.
+    $( Move the inverse of a unit across an equation, on the left.  Ported
+       from theorem "Units.inv__mul__eq__iff__eq__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitinvmuleq $p |- ( ph -> ( ( ( I ` X ) .x. Y ) = Z <-> Y = ( X .x. Z
+        ) ) ) $=
+      ( co wceq wcel cfv crg syl2anc ringcld unitlcan unitasscan1 eqeq1d bitr3d
+      ringinvcl ) AGGFUAZHDRZDRZGIDRZSUKISHUMSABCDEGUKIJKLNOABCDUJHJKNACUBTGETU
+      JBTNOBCEFGLMJUIUCPUDQUEAULHUMABCDEFGHJKLMNOPUFUGUH $.
+  $}
+
+  ${
+    unitmulinveq.b $e |- B = ( Base ` R ) $.
+    unitmulinveq.t $e |- .x. = ( .r ` R ) $.
+    unitmulinveq.u $e |- U = ( Unit ` R ) $.
+    unitmulinveq.i $e |- I = ( invr ` R ) $.
+    unitmulinveq.r $e |- ( ph -> R e. Ring ) $.
+    unitmulinveq.xu $e |- ( ph -> X e. U ) $.
+    unitmulinveq.y $e |- ( ph -> Y e. B ) $.
+    unitmulinveq.z $e |- ( ph -> Z e. B ) $.
+    $( Move the inverse of a unit across an equation, on the right.  Ported
+       from theorem "Units.mul__inv__eq__iff__eq__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitmulinveq $p |- ( ph -> ( ( Y .x. ( I ` X ) ) = Z <-> Y = ( Z .x. X
+        ) ) ) $=
+      ( co wceq wcel cfv crg syl2anc ringcld unitrcan unitasscan2 eqeq1d bitr3d
+      ringinvcl ) AHGFUAZDRZGDRZIGDRZSUKISHUMSABCDEGUKIJKLNOABCDHUJJKNPACUBTGET
+      UJBTNOBCEFGLMJUIUCUDQUEAULHUMABCDEFGHJKLMNOPUFUGUH $.
+  $}
+
+  ${
+    uniteqinvmul.b $e |- B = ( Base ` R ) $.
+    uniteqinvmul.t $e |- .x. = ( .r ` R ) $.
+    uniteqinvmul.u $e |- U = ( Unit ` R ) $.
+    uniteqinvmul.i $e |- I = ( invr ` R ) $.
+    uniteqinvmul.r $e |- ( ph -> R e. Ring ) $.
+    uniteqinvmul.xu $e |- ( ph -> X e. U ) $.
+    uniteqinvmul.y $e |- ( ph -> Y e. B ) $.
+    uniteqinvmul.z $e |- ( ph -> Z e. B ) $.
+    $( An element equals the inverse of a unit times another element iff the
+       unit times the first element is the second.  Ported from theorem
+       "Units.eq__inv__mul__iff__mul__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uniteqinvmul $p |- ( ph -> ( Y = ( ( I ` X ) .x. Z ) <-> ( X .x. Y ) =
+        Z ) ) $=
+      ( co wceq wcel cfv crg syl2anc ringcld unitlcan unitasscan1 eqeq2d bitr3d
+      ringinvcl ) AGHDRZGGFUAZIDRZDRZSHULSUJISABCDEGHULJKLNOPABCDUKIJKNACUBTGET
+      UKBTNOBCEFGLMJUIUCQUDUEAUMIUJABCDEFGIJKLMNOQUFUGUH $.
+  $}
+
+  ${
+    uniteqmulinv.b $e |- B = ( Base ` R ) $.
+    uniteqmulinv.t $e |- .x. = ( .r ` R ) $.
+    uniteqmulinv.u $e |- U = ( Unit ` R ) $.
+    uniteqmulinv.i $e |- I = ( invr ` R ) $.
+    uniteqmulinv.r $e |- ( ph -> R e. Ring ) $.
+    uniteqmulinv.xu $e |- ( ph -> X e. U ) $.
+    uniteqmulinv.y $e |- ( ph -> Y e. B ) $.
+    uniteqmulinv.z $e |- ( ph -> Z e. B ) $.
+    $( An element equals another element times the inverse of a unit iff the
+       first element times the unit is the second.  Ported from theorem
+       "Units.eq__mul__inv__iff__mul__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uniteqmulinv $p |- ( ph -> ( Y = ( Z .x. ( I ` X ) ) <-> ( Y .x. X ) =
+        Z ) ) $=
+      ( co wceq wcel cfv crg syl2anc ringcld unitrcan unitasscan2 eqeq2d bitr3d
+      ringinvcl ) AHGDRZIGFUAZDRZGDRZSHULSUJISABCDEGHULJKLNOPABCDIUKJKNQACUBTGE
+      TUKBTNOBCEFGLMJUIUCUDUEAUMIUJABCDEFGIJKLMNOQUFUGUH $.
+  $}
+
+  ${
+    unitinvmuleq1.b $e |- B = ( Base ` R ) $.
+    unitinvmuleq1.t $e |- .x. = ( .r ` R ) $.
+    unitinvmuleq1.o $e |- .1. = ( 1r ` R ) $.
+    unitinvmuleq1.u $e |- U = ( Unit ` R ) $.
+    unitinvmuleq1.i $e |- I = ( invr ` R ) $.
+    unitinvmuleq1.r $e |- ( ph -> R e. Ring ) $.
+    unitinvmuleq1.xu $e |- ( ph -> X e. U ) $.
+    unitinvmuleq1.y $e |- ( ph -> Y e. B ) $.
+    $( The inverse of a unit times an element is the ring unity iff the
+       element is the unit.  Compare ~ dvreq1 .  Ported from theorem
+       "Units.inv__mul__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitinvmuleq1 $p |- ( ph -> ( ( ( I ` X ) .x. Y ) = .1. <-> X = Y ) )
+        $=
+      ( co wceq wcel ringidcld unitinvmuleq unitcl ringridmd eqeq2d bitrd eqcom
+      cfv syl bitrdi ) AHGUHIDRFSZIHSZHISAUKIHFDRZSULABCDEGHIFJKMNOPQABCFJLOUAU
+      BAUMHIABCDFHJKLOAHETHBTPBCEHJMUCUIUDUEUFIHUGUJ $.
+  $}
+
+  ${
+    unitlinveq.b $e |- B = ( Base ` R ) $.
+    unitlinveq.t $e |- .x. = ( .r ` R ) $.
+    unitlinveq.o $e |- .1. = ( 1r ` R ) $.
+    unitlinveq.u $e |- U = ( Unit ` R ) $.
+    unitlinveq.i $e |- I = ( invr ` R ) $.
+    unitlinveq.r $e |- ( ph -> R e. Ring ) $.
+    unitlinveq.xu $e |- ( ph -> X e. U ) $.
+    unitlinveq.y $e |- ( ph -> Y e. B ) $.
+    $( An element is a left inverse of a unit iff it is the inverse of the
+       unit.  Ported from theorem "Units.mul__eq__one__iff__eq__inv" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitlinveq $p |- ( ph -> ( ( Y .x. X ) = .1. <-> Y = ( I ` X ) ) ) $=
+      ( co wceq wcel cfv ringidcld uniteqmulinv crg ringinvcl syl2anc ringlidmd
+      eqeq2d bitr3d ) AIFHGUAZDRZSIHDRFSIUJSABCDEGHIFJKMNOPQABCFJLOUBUCAUKUJIAB
+      CDFUJJKLOACUDTHETUJBTOPBCEGHMNJUEUFUGUHUI $.
+  $}
+
+  ${
+    unitrinveq.b $e |- B = ( Base ` R ) $.
+    unitrinveq.t $e |- .x. = ( .r ` R ) $.
+    unitrinveq.o $e |- .1. = ( 1r ` R ) $.
+    unitrinveq.u $e |- U = ( Unit ` R ) $.
+    unitrinveq.i $e |- I = ( invr ` R ) $.
+    unitrinveq.r $e |- ( ph -> R e. Ring ) $.
+    unitrinveq.xu $e |- ( ph -> X e. U ) $.
+    unitrinveq.y $e |- ( ph -> Y e. B ) $.
+    $( An element is a right inverse of a unit iff it is the inverse of the
+       unit.  Ported from theorem "Units.mul__eq__one__iff__inv__eq" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Units.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitrinveq $p |- ( ph -> ( ( X .x. Y ) = .1. <-> ( I ` X ) = Y ) ) $=
+      ( co wceq wcel cfv ringidcld uniteqinvmul crg ringinvcl syl2anc ringridmd
+      eqeq2d bitr3d eqcom bitrdi ) AHIDRFSZIHGUAZSZUMISAIUMFDRZSULUNABCDEGHIFJK
+      MNOPQABCFJLOUBUCAUOUMIABCDFUMJKLOACUDTHETUMBTOPBCEGHMNJUEUFUGUHUIIUMUJUK
+      $.
+  $}
+
+  ${
+    unitinv11.u $e |- U = ( Unit ` R ) $.
+    unitinv11.i $e |- I = ( invr ` R ) $.
+    unitinv11.r $e |- ( ph -> R e. Ring ) $.
+    unitinv11.xu $e |- ( ph -> X e. U ) $.
+    unitinv11.yu $e |- ( ph -> Y e. U ) $.
+    $( The ring inverse is one-to-one on the units.  Compare ~ unitinvinv .
+       Ported from theorem "Units.val__inv__inj" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitinv11 $p |- ( ph -> ( ( I ` X ) = ( I ` Y ) <-> X = Y ) ) $=
+      ( cfv wceq wi fveq2 a1i crg wcel unitinvinv syl2anc eqeq12d sylibd impbid
+      ) AEDLZFDLZMZEFMZAUFUDDLZUEDLZMZUGUFUJNAUDUEDOPAUHEUIFABQRZECRUHEMIJBCDEG
+      HSTAUKFCRUIFMIKBCDFGHSTUAUBUGUFNAEFDOPUC $.
+  $}
+
+  ${
+    dvr11.b $e |- B = ( Base ` R ) $.
+    dvr11.u $e |- U = ( Unit ` R ) $.
+    dvr11.d $e |- ./ = ( /r ` R ) $.
+    dvr11.r $e |- ( ph -> R e. Ring ) $.
+    dvr11.x $e |- ( ph -> X e. B ) $.
+    dvr11.y $e |- ( ph -> Y e. B ) $.
+    dvr11.zu $e |- ( ph -> Z e. U ) $.
+    $( Division by a unit is one-to-one.  ( ~ div11 analog.)  Ported from
+       theorem "divp__left__inj" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvr11 $p |- ( ph -> ( ( X ./ Z ) = ( Y ./ Z ) <-> X = Y ) ) $=
+      ( co wceq cfv wcel syl2anc cinvr cmulr eqid dvrval crg unitinvcl unitrcan
+      eqeq12d bitrd ) AFHCPZGHCPZQFHDUARZRZDUBRZPZGUMUNPZQFGQAUJUOUKUPAFBSHESZU
+      JUOQMOBCDUNEULFHIUNUCZJULUCZKUDTAGBSUQUKUPQNOBCDUNEULGHIURJUSKUDTUHABDUNE
+      UMFGIURJLADUESUQUMESLODEULHJUSUFTMNUGUI $.
+  $}
+
+  ${
+    dvreqmul.b $e |- B = ( Base ` R ) $.
+    dvreqmul.t $e |- .x. = ( .r ` R ) $.
+    dvreqmul.u $e |- U = ( Unit ` R ) $.
+    dvreqmul.d $e |- ./ = ( /r ` R ) $.
+    dvreqmul.r $e |- ( ph -> R e. Ring ) $.
+    dvreqmul.x $e |- ( ph -> X e. B ) $.
+    dvreqmul.yu $e |- ( ph -> Y e. U ) $.
+    dvreqmul.z $e |- ( ph -> Z e. B ) $.
+    $( A quotient by a unit equals an element iff the element times the unit
+       is the dividend.  Compare ~ dvrcan1 .  Ported from theorem
+       "divp__eq__iff__mul__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvreqmul $p |- ( ph -> ( ( X ./ Y ) = Z <-> ( Z .x. Y ) = X ) ) $=
+      ( co wceq cfv cinvr dvrval syl2anc eqeq1d unitmulinveq bitrd eqcom bitrdi
+      wcel eqid ) AGHCRZISZGIHERZSZUMGSAULGHDUATZTERZISUNAUKUPIAGBUIHFUIUKUPSOP
+      BCDEFUOGHJKLUOUJZMUBUCUDABDEFUOHGIJKLUQNPOQUEUFGUMUGUH $.
+  $}
+
+  ${
+    dvrinv.b $e |- B = ( Base ` R ) $.
+    dvrinv.t $e |- .x. = ( .r ` R ) $.
+    dvrinv.u $e |- U = ( Unit ` R ) $.
+    dvrinv.i $e |- I = ( invr ` R ) $.
+    dvrinv.d $e |- ./ = ( /r ` R ) $.
+    dvrinv.r $e |- ( ph -> R e. Ring ) $.
+    dvrinv.x $e |- ( ph -> X e. B ) $.
+    dvrinv.yu $e |- ( ph -> Y e. U ) $.
+    $( Dividing by the inverse of a unit is multiplying by the unit.  Ported
+       from theorem "divp__inv" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrinv $p |- ( ph -> ( X ./ ( I ` Y ) ) = ( X .x. Y ) ) $=
+      ( co wcel syl2anc cfv wceq crg unitinvcl dvrval unitinvinv oveq2d eqtrd )
+      AHIGUAZCRZHUIGUAZERZHIERAHBSUIFSZUJULUBPADUCSZIFSZUMOQDFGILMUDTBCDEFGHUIJ
+      KLMNUETAUKIHEAUNUOUKIUBOQDFGILMUFTUGUH $.
+  $}
+
+  ${
+    dvrdiv.b $e |- B = ( Base ` R ) $.
+    dvrdiv.t $e |- .x. = ( .r ` R ) $.
+    dvrdiv.u $e |- U = ( Unit ` R ) $.
+    dvrdiv.d $e |- ./ = ( /r ` R ) $.
+    dvrdiv.r $e |- ( ph -> R e. Ring ) $.
+    dvrdiv.x $e |- ( ph -> X e. B ) $.
+    dvrdiv.yu $e |- ( ph -> Y e. U ) $.
+    dvrdiv.zu $e |- ( ph -> Z e. U ) $.
+    $( Dividing twice by units is dividing once by their product, in reverse
+       order.  ( ~ divdiv1 analog.)  Ported from theorem
+       "divp__divp__eq__divp__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrdiv $p |- ( ph -> ( ( X ./ Y ) ./ Z ) = ( X ./ ( Z .x. Y ) ) ) $=
+      ( co wcel syl3anc wceq crg dvrcl unitcl syl ringassd dvrcan1 oveq1d eqtrd
+      eqtr3d unitmulcl dvreqmul mpbird eqcomd ) AGIHERZCRZGHCRZICRZAUPURUAURUOE
+      RZGUAAURIERZHERZUSGABDEURIHJKNADUBSZUQBSZIFSZURBSNAVBGBSZHFSZVCNOPBCDFGHJ
+      LMUCTZQBCDFUQIJLMUCTZAVDIBSQBDFIJLUDUEAVFHBSPBDFHJLUDUEUFAVAUQHERZGAUTUQH
+      EAVBVCVDUTUQUANVGQBCDEFUQIJLMKUGTUHAVBVEVFVIGUANOPBCDEFGHJLMKUGTUIUJABCDE
+      FGUOURJKLMNOAVBVDVFUOFSNQPDEFIHLKUKTVHULUMUN $.
+  $}
+
+  ${
+    dvrneg.b $e |- B = ( Base ` R ) $.
+    dvrneg.u $e |- U = ( Unit ` R ) $.
+    dvrneg.d $e |- ./ = ( /r ` R ) $.
+    dvrneg.n $e |- N = ( invg ` R ) $.
+    dvrneg.r $e |- ( ph -> R e. Ring ) $.
+    dvrneg.x $e |- ( ph -> X e. B ) $.
+    dvrneg.yu $e |- ( ph -> Y e. U ) $.
+    $( Negation commutes with division by a unit.  Ported from theorem
+       "Units.neg__divp" in Lean's Mathlib (Mathlib.Algebra.Ring.Units).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrneg $p |- ( ph -> ( N ` ( X ./ Y ) ) = ( ( N ` X ) ./ Y ) ) $=
+      ( co cfv wcel wceq syl2anc cinvr cmulr eqid dvrval ringgrpd grpinvcld crg
+      fveq2d ringinvcl ringmneg1 eqtrd eqtr4d ) AGHCPZFQGHDUAQZQZDUBQZPZFQZGFQZ
+      HCPZAUMUQFAGBRHERZUMUQSNOBCDUPEUNGHIUPUCZJUNUCZKUDTUHAUTUSUOUPPZURAUSBRVA
+      UTVDSABDFGILADMUENUFOBCDUPEUNUSHIVBJVCKUDTABDUPFGUOIVBLMNADUGRVAUOBRMOBDE
+      UNHJVCIUITUJUKUL $.
+  $}
+
+  ${
+    dvrsubdir.b $e |- B = ( Base ` R ) $.
+    dvrsubdir.u $e |- U = ( Unit ` R ) $.
+    dvrsubdir.d $e |- ./ = ( /r ` R ) $.
+    dvrsubdir.m $e |- .- = ( -g ` R ) $.
+    dvrsubdir.r $e |- ( ph -> R e. Ring ) $.
+    dvrsubdir.x $e |- ( ph -> X e. B ) $.
+    dvrsubdir.y $e |- ( ph -> Y e. B ) $.
+    dvrsubdir.zu $e |- ( ph -> Z e. U ) $.
+    $( Distributive law for division of a difference by a unit.  Compare ~
+       dvrdir .  Ported from theorem "Units.divp__sub__divp__same" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Units).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvrsubdir $p |- ( ph -> ( ( X .- Y ) ./ Z ) = ( ( X ./ Z ) .- ( Y ./ Z
+        ) ) ) $=
+      ( co wcel syl2anc cinvr cfv cmulr wceq ringgrpd grpsubcld eqid dvrval crg
+      ringinvcl ringsubdir eqtrd oveq12d eqtr4d ) AGHFRZICRZGIDUAUBZUBZDUCUBZRZ
+      HURUSRZFRZGICRZHICRZFRAUPUOURUSRZVBAUOBSIESZUPVEUDABDFGHJMADNUEOPUFQBCDUS
+      EUQUOIJUSUGZKUQUGZLUHTABDUSFGHURJVGMNOPADUISVFURBSNQBDEUQIKVHJUJTUKULAVCU
+      TVDVAFAGBSVFVCUTUDOQBCDUSEUQGIJVGKVHLUHTAHBSVFVDVAUDPQBCDUSEUQHIJVGKVHLUH
+      TUMUN $.
+  $}
+
+  ${
     $d x y B $.  $d x y z K $.  $d x y z L $.  $d x y z ph $.
     rngidpropd.1 $e |- ( ph -> B = ( Base ` K ) ) $.
     rngidpropd.2 $e |- ( ph -> B = ( Base ` L ) ) $.

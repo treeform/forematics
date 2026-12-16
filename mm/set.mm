@@ -158373,6 +158373,46 @@ $)
       URUSABUEUFUGCDEFABIILCDEUHFUIZGHZUMRUTBIJSUTBTULVARAUTIJSAUTTUJUK $.
   $}
 
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $( The supremum of a nonempty left-closed right-open interval of
+       extended reals is its upper bound.  Compare ~ supxrioo and ~ icopnfsup .
+       Ported from theorem "csSup__Ico" in Lean's Mathlib
+       (Mathlib.Order.ConditionallyCompleteLattice.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    supxrico $p |- ( ( A e. RR* /\ B e. RR* /\ A < B ) -> sup ( ( A [,) B )
+        , RR* , < ) = B ) $=
+      ( vx vy vz vw cxr wcel clt wbr w3a cico co c0 wne csup cle wa idd xrltle
+      wceq simp1 simp2 lbico1 ne0d df-ico cv ixxub syl3anc ) AGHZBGHZABIJZKZUJU
+      KABLMZNOUNGIPBUAUJUKULUBUJUKULUCUMUNAABUDUECDEFABQILCDEUFFUGZGHZUKRUOBIJS
+      UOBTAUOTUJUPRAUOQJSUHUI $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $( The infimum of a nonempty left-closed right-open interval of extended
+       reals is its lower bound.  Compare ~ infxrioo .  Ported from theorem
+       "csInf__Ico" in Lean's Mathlib
+       (Mathlib.Order.ConditionallyCompletePartialOrder.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    infxrico $p |- ( ( A e. RR* /\ B e. RR* /\ A < B ) -> inf ( ( A [,) B )
+        , RR* , < ) = A ) $=
+      ( vx vy vz vw cxr wcel clt wbr w3a cico co c0 wne cinf cle wa idd xrltle
+      wceq simp1 simp2 lbico1 ne0d df-ico cv ixxlb syl3anc ) AGHZBGHZABIJZKZUJU
+      KABLMZNOUNGIPAUAUJUKULUBUJUKULUCUMUNAABUDUECDEFABQILCDEUFFUGZGHZUKRUOBIJS
+      UOBTAUOTUJUPRAUOQJSUHUI $.
+  $}
+
   $( The positive reals are unbounded above.  (Contributed by Mario Carneiro,
      7-May-2016.) $)
   rpsup $p |- sup ( RR+ , RR* , < ) = +oo $=

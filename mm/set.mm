@@ -100491,6 +100491,186 @@ $)
       NODEZOAHNPQMOIJKL $.
   $}
 
+  ${
+    $( The intersection of a class with a finite member is finite.  Ported
+       from theorem "Set.Finite.sInter" in Lean's Mathlib
+       (Mathlib.Data.Set.Finite.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    intfi $p |- ( ( A e. B /\ A e. Fin ) -> |^| B e. Fin ) $=
+      ( cfn wcel cint wss intss1 ssfi sylan2 ancoms ) ACDZABDZBEZCDZLKMAFNABGAM
+      HIJ $.
+  $}
+
+  ${
+    $( The union of an infinite class is infinite.  Compare ~ unifi3 .
+       Ported from theorem "Set.Infinite.sUnion" in Lean's Mathlib
+       (Mathlib.Data.Set.Finite.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uniinf $p |- ( -. A e. Fin -> -. U. A e. Fin ) $=
+      ( cuni cfn wcel cpw pwfi biimpi wss pwuni ssfi mpan2 syl con3i ) ABZCDZAC
+      DZONEZCDZPORNFGRAQHPAIQAJKLM $.
+  $}
+
+  ${
+    $( Adding one element to a class does not change whether it is finite.
+       See ~ unfib .  Ported from theorem "Set.finite__insert" in Lean's
+       Mathlib (Mathlib.Data.Set.Finite.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unsnfib $p |- ( ( A u. { B } ) e. Fin <-> A e. Fin ) $=
+      ( csn cun cfn wcel snfi unfib mpbiran2 ) ABCZDEFAEFJEFBGAJHI $.
+  $}
+
+  ${
+    $( If a Cartesian product is finite and its second factor is not empty,
+       then its first factor is finite.  Compare ~ xpfir .  Ported from theorem
+       "Set.Finite.of__prod__left" in Lean's Mathlib
+       (Mathlib.Basic.Finite.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpfir1 $p |- ( ( ( A X. B ) e. Fin /\ B =/= (/) ) -> A e. Fin ) $=
+      ( c0 wne cxp cfn wcel cdm dmfi dmxp eleq1d biimpa sylan2 ancoms ) BCDZABE
+      ZFGZAFGZQOPHZFGZRPIOTROSAFABJKLMN $.
+  $}
+
+  ${
+    $( If a Cartesian product is finite and its first factor is not empty,
+       then its second factor is finite.  Compare ~ xpfir .  Ported from
+       theorem "Set.Finite.of__prod__right" in Lean's Mathlib
+       (Mathlib.Basic.Finite.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpfir2 $p |- ( ( ( A X. B ) e. Fin /\ A =/= (/) ) -> B e. Fin ) $=
+      ( c0 wne cxp cfn wcel crn rnfi rnxp eleq1d biimpa sylan2 ancoms ) ACDZABE
+      ZFGZBFGZQOPHZFGZRPIOTROSBFABJKLMN $.
+  $}
+
+  ${
+    $( A Cartesian product is finite iff each factor is finite or the other
+       factor is empty.  See ~ xpfi and ~ xpfir .  Ported from theorem
+       "Set.finite__prod" in Lean's Mathlib (Mathlib.Basic.Finite.Prod).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xpfib $p |- ( ( A X. B ) e. Fin <-> ( ( A e. Fin \/ B = (/) ) /\ ( B e.
+        Fin \/ A = (/) ) ) ) $=
+      ( cxp cfn wcel c0 wceq wo wa wne wi xpfir1 neor sylibr orcomd xpfir2 jaoi
+      ex syl adantr jca anddi xpfi orc xpeq0 biimpri 0fi eqeltrdi adantl impbii
+      olc sylbi ) ABCZDEZADEZBFGZHZBDEZAFGZHZIZUNUQUTUNUPUOUNBFJZUOKUPUOHUNVBUO
+      ABLRUOBFMNOUNUSURUNAFJZURKUSURHUNVCURABPRURAFMNOUAVAUOURIZUOUSIZHZUPURIZU
+      PUSIZHZHUNUOUPURUSUBVFUNVIVDUNVEABUCUSUNUOUSUSUPHZUNUSUPUDVJUMFDUMFGVJABU
+      EUFUGUHZSUIQVGUNVHUPUNURUPVJUNUPUSUKVKSZTUPUNUSVLTQQULUJ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( An infinite class has an element outside any given finite set.
+       Ported from theorem "Set.Infinite.exists__notMem__finite" in Lean's
+       Mathlib (Mathlib.Data.Set.Finite.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    infrexnel $p |- ( ( -. A e. Fin /\ B e. Fin ) -> E. x e. A -. x e. B )
+        $=
+      ( cfn wcel wn wa wss cv wrex ssfi ex con3d impcom nssrex sylib ) BDEZFZCD
+      EZGBCHZFZAICEFABJSRUASTQSTQCBKLMNABCOP $.
+  $}
+
+  ${
+    $( The image of a subclass of the domain under a one-to-one function is
+       finite iff the subclass is finite.  Compare ~ f1imaen .  Ported from
+       theorem "Set.finite__image__iff" in Lean's Mathlib
+       (Mathlib.Data.Set.Finite.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1imafib $p |- ( ( F : A -1-1-> B /\ C C_ A ) -> ( ( F " C ) e. Fin <->
+        C e. Fin ) ) $=
+      ( wf1 wss wa cima cfn wcel ccnv wceq f1imacnv adantr wfun simpl syl imafi
+      sylan ex wf df-f1 simprbi eqeltrrd f1fun impbid ) ABDEZCAFZGZDCHZIJZCIJZU
+      IUKULUIUKGDKZUJHZCIUIUNCLUKABCDMNUIUMOZUKUNIJUIUGUOUGUHPZUGABDUAUOABDUBUC
+      QUMUJRSUDTUIULUKUIDOZULUKUIUGUQUPABDUEQDCRSTUF $.
+  $}
+
+  ${
+    $d y A $.
+    $d y F $.
+    $( The preimage of a finite set is finite if the preimage of each of its
+       points is finite.  Ported from theorem "Set.Finite.preimage'" in Lean's
+       Mathlib (Mathlib.Data.Set.Finite.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cnvimafi $p |- ( ( A e. Fin /\ A. y e. A ( `' F " { y } ) e. Fin ) -> (
+        `' F " A ) e. Fin ) $=
+      ( cfn wcel ccnv cv cima wral wa ciun iunid imaeq2i imaiun eqtr3i eqeltrid
+      csn iunfi ) BDECFZAGQZHZDEABIJSBHZABUAKZDSABTKZHUBUCUDBSABLMASBTNOABUARP
+      $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $( Pigeonhole principle for an infinite domain: a function from an
+       infinite class to a finite set takes some value twice.  Compare ~ php3 .
+       Ported from theorem "Finite.exists__ne__map__eq__of__infinite" in Lean's
+       Mathlib (Mathlib.Data.Fintype.Pigeonhole).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    infphp $p |- ( ( -. A e. Fin /\ B e. Fin /\ F : A --> B ) -> E. x e. A
+        E. y e. A ( x =/= y /\ ( F ` x ) = ( F ` y ) ) ) $=
+      ( cfn wcel wn wf cv wne cfv wceq wa wrex wi wral wf1 dff14a biimpri con3d
+      f1fi sylan2 expr nne anbi2i annim bitr3i 2rexbii rexnal2 imbitrrdi impcom
+      bitri 3impb ) CFGZHZDFGZCDEIZAJZBJZKZUSELZUTELZMZNZBCOACOZUQURNZUPVFVGUPV
+      AVBVCKZPZBCQACQZHZVFVGVJUOUQURVJUOURVJNZUQCDERZUOVMVLABCDESTCDEUBUCUDUAVF
+      VIHZBCOACOVKVEVNABCCVEVAVHHZNVNVOVDVAVBVCUEUFVAVHUGUHUIVIABCCUJUMUKULUN
+      $.
+  $}
+
+  ${
+    $d y A $.
+    $d y B $.
+    $d y F $.
+    $( Strong pigeonhole principle for an infinite domain: a function from
+       an infinite class to a finite set has an infinite fiber.  Ported from
+       theorem "Finite.exists__infinite__fiber" in Lean's Mathlib
+       (Mathlib.Data.Fintype.Pigeonhole).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    infphp2 $p |- ( ( -. A e. Fin /\ B e. Fin /\ F : A --> B ) -> E. y e. B
+        -. ( `' F " { y } ) e. Fin ) $=
+      ( cfn wcel wn wf ccnv cv csn cima wrex wa wral wceq simplr fimacnv simpll
+      syl simpr cnvimafi syl2anc eqeltrrd con3d rexnal imbitrrdi impcom 3impb
+      ex ) BEFZGZCEFZBCDHZDIZAJKLEFZGACMZUMUNNZULUQURULUPACOZGUQURUSUKURUSUKURU
+      SNZUOCLZBEUTUNVABPUMUNUSQBCDRTUTUMUSVAEFUMUNUSSURUSUAACDUBUCUDUJUEUPACUFU
+      GUHUI $.
+  $}
+
   $( A transfinite sequence is infinite iff its domain is greater than or equal
      to omega.  Theorem 5 in Grzegorz Bancerek, "Epsilon Numbers and Cantor
      Normal Form", Formalized Mathematics, Vol. 17, No. 4, Pages 249&ndash;256,

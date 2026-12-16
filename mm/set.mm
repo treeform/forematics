@@ -308729,6 +308729,35 @@ $)
   $}
 
   ${
+    $d x y $.
+    $d x y B $.
+    $d x y P $.
+    $d x y R $.
+    $d x y .x. $.
+    nprmidlc.b $e |- B = ( Base ` R ) $.
+    nprmidlc.t $e |- .x. = ( .r ` R ) $.
+    $( An ideal of a commutative ring is not prime iff it is the whole ring
+       or it contains a product of two elements outside it.  Compare ~
+       isprmidlc .  Ported from theorem "Ideal.not__isPrime__iff" in Lean's
+       Mathlib (Mathlib.RingTheory.Ideal.Prime).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nprmidlc $p |- ( ( R e. CRing /\ P e. ( LIdeal ` R ) ) -> ( -. P e. (
+        PrmIdeal ` R ) <-> ( P = B \/ E. x e. B E. y e. B ( -. x e. P /\ -. y
+        e. P /\ ( x .x. y ) e. P ) ) ) ) $=
+      ( ccrg wcel clidl cfv wa wn cv wo wral w3a wrex bitrdi cprmidl co wi wceq
+      wne wb simpl isprmidlc syl 3anass simpr biantrurd bitr4d notbid ianor nne
+      rexnal2 pm4.61 ioran anbi2i 3bitri df-3an bitr4i 2rexbii bitr3i orbi12i
+      ancom bitri ) EIJZDEKLJZMZDEUALJZNDCUEZAOZBOZFUBDJZVNDJZVODJZPZUCZBCQACQZ
+      MZNZDCUDZVQNZVRNZVPRZBCSACSZPZVKVLWBVKVLVJWBMZWBVKVLVJVMWARZWJVKVIVLWKUFV
+      IVJUGABCDEFGHUHUIVJVMWAUJTVKVJWBVIVJUKULUMUNWCVMNZWANZPWIVMWAUOWLWDWMWHDC
+      UPWMVTNZBCSACSWHVTABCCUQWNWGABCCWNWEWFMZVPMZWGWNVPVSNZMVPWOMWPVPVSURWQWOV
+      PVQVRUSUTVPWOVGVAWEWFVPVBVCVDVEVFVHT $.
+  $}
+
+  ${
     rspssb.k $e |- K = ( RSpan ` R ) $.
     rspssb.b $e |- B = ( Base ` R ) $.
     rspssb.u $e |- U = ( LIdeal ` R ) $.

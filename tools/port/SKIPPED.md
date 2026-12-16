@@ -136,9 +136,8 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `Subgroup.Normal.mem_comm_iff` | exists | `nsgbi` |
 | `Subgroup.Normal.mem_comm` | reverse | One direction of `nsgbi`. |
 | `mem_normalizer_iff'`, `mem_set_normalizer_iff'` | exists | `elnmz` |
-| `mem_normalizer_iff`, `mem_normalizer_iff''`, `mem_set_normalizer_iff`, `mem_set_normalizer_iff''` | open | Conjugation forms of `elnmz`; need a change of bound variable inside the quantifier. |
+| `mem_normalizer_iff`, `mem_set_normalizer_iff` and their `''` forms | ported | `nmzconj`, `nmzconj2`, stated as equivalent to the `elnmz` condition without naming the normalizer, because a hypothesis defining it would be one line of about 90 characters. |
 | `inv_mem_of_notMem`, `mem_of_inv_notMem` | blocked | No such class in set.mm. |
-| `Set.injOn_iff_map_eq_one` | open | Injectivity on a subgroup; needs a restriction and a longer proof. |
 | `mem_eqLocusM` | exists | Generic `fndmin`. |
 | possible overlap | check | The mathbox theorem `nelsubgcld` is the contrapositive of one direction of the ported `subgaddclb2`. |
 
@@ -160,7 +159,35 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `Function.Injective.isMulTorsionFree`, `hasUniqueRoots`, `Function.Surjective.isMulCommutative` | blocked | No such predicates in set.mm. |
 | `iterate_map_*` | blocked | No iteration notation in that section. |
 | `ext`, `coe_mk`, `toFun_eq_coe`, `copy_*`, `cancel_left/right` and other bundling lemmas | not applicable | Facts about Lean's bundled structures. |
-| `range_eq_top`, `map_bot`, `comap_top`, `map_le_iff_le_comap` and other lattice-of-subgroups lemmas | open | Possible with `ran F`, images and preimages; not attempted. |
+| `comap_top`, `range_eq_top`, `map_top_of_surjective`, `range_eq_bot_iff`, `map_le_iff_le_comap`, `ker_eq_top_iff` | exists (generic) | `fimacnv`, `dffo2`, `foima`, `fconst5`, `funimass3`. |
+| `comap_bot` | not applicable | Definitional: the kernel is the preimage of the identity. |
+
+## Ring homomorphisms and subrings (`Mathlib.Algebra.Ring.Hom.Defs`, `Ring.Subring.*`, `GroupWithZero.Units.Lemmas`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `RingHom.map_zero`, `map_one`, `map_add`, `map_mul`, `map_sub` | exists | `rhm0`, `rhm1`, `rhmadd`, `rhmmul`, `rhmsub` |
+| `map_units_inv`, `IsUnit.map`, `RingHom.isUnit_map`, `map_inv₀` | exists | `rhmunitinv`, `elrhmunit` (for a division ring through `drngunit`) |
+| `map_zsmul`, `map_nsmul` for ring homomorphisms | exists | `ghmmulg`, `mhmmulg` through `rhmghm`. The Lean names are generated and not written in the source. |
+| `map_intCast`, `eq_intCast` | exists | `rhmzrhval` (mathbox), `zrhrhmb` |
+| `RingHom.codomain_trivial` | reverse | Contrapositive of the ported `rhmnzr`. |
+| `map_div₀` | ported, generalized | `rhmdvr` divides by any unit of a ring. |
+| `Subring.comap` | ported as a helper | `rhmpreimasubrg`: the preimage of a subring is a subring. This is a construction in Lean, not a theorem, so its comment does not claim a ported theorem. |
+| `map_ne_zero`, `map_eq_zero` (domain a division ring) | open | Need an anchor after the division ring basics. `fldhmf1` (mathbox) covers fields. |
+| `map_zpow₀` | open | Not attempted. |
+| `Units.map_neg`, `Units.map_neg_one` | covered | The ported `rhmneg` applied to units. |
+| `IsUnit.neg` | exists | `unitnegcl` |
+| `IsUnit.neg_iff`, `isUnit_neg_one`, `IsUnit.sub_iff` | open | Ring unit facts. |
+| `IsLocalHom` lemmas, `isUnit_map_of_leftInverse` | blocked | No local homomorphism predicate in set.mm. |
+| `comp_apply`, `comp_id`, `ext`, `copy_*`, `mk'` | not applicable | Generic function facts or bundling. `rhmco` gives closure under composition. |
+| `Subring.one_mem`, `add_mem`, `mul_mem` | exists | `subrg1cl`, `subrgacl`, `subrgmcl` |
+| `natCast_mem` | covered | Special case of the ported `subrgzrhcl`. |
+| `Subring.coe_add`, `coe_mul`, `coe_zero`, `coe_one` | exists | `ressplusg`, `ressmulr`, `subrg0`, `subrg1` |
+| `Subring.mem_comap`, `mem_map`, `coe_map`, `RingHom.mem_range`, `coe_range` | exists | Generic image and preimage lemmas; `rhmima`, `rnrhmsubrg` |
+| `Subring.mem_bot` | covered | The ported `subrgintzrh` (the least subring is the image of the integers) with `fvelrnb`. |
+| `Subring.mem_inf`, `mem_sInf` | exists | `subrgin`, `subrgint` |
+| `Subring.list_sum_mem`, `sum_mem`, `prod_mem` | open | Need `gsum`. |
+| `Subring.map_bot`, `map_sup`, `map_inf`, closure and centralizer lemmas | open | Lattice of subrings, not attempted. |
 
 ## Monoids and group multiples (`Mathlib.Algebra.Group.Basic`, `Mathlib.Algebra.Group.Monoid`)
 

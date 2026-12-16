@@ -257354,6 +257354,463 @@ $)
   $}
 
   ${
+    cmnrot.b $e |- B = ( Base ` G ) $.
+    cmnrot.p $e |- .+ = ( +g ` G ) $.
+    $( Rotate the terms of a sum of three elements of a commutative monoid.
+       Compare ~ cmn32 and ~ cmn12 .  Ported from theorem "mul__rotate" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmnrot $p |- ( ( G e. CMnd /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .+ Y ) .+ Z ) = ( ( Y .+ Z ) .+ X ) ) $=
+      ( ccmn wcel w3a wa co cmnd wceq simpl cmnmndd simpr1 simpr2 syl3anc mndcl
+      simpr3 mndass syl13anc cmncom eqtrd ) CIJZDAJZEAJZFAJZKZLZDEBMFBMZDEFBMZB
+      MZUNDBMZULCNJZUHUIUJUMUOOULCUGUKPZQZUGUHUIUJRZUGUHUIUJSZUGUHUIUJUBZABCDEF
+      GHUCUDULUGUHUNAJZUOUPOURUTULUQUIUJVCUSVAVBABCEFGHUATABCDUNGHUETUF $.
+  $}
+
+  ${
+    cmnrot2.b $e |- B = ( Base ` G ) $.
+    cmnrot2.p $e |- .+ = ( +g ` G ) $.
+    $( Rotate the terms of a sum of three elements of a commutative monoid,
+       grouped to the right.  Compare ~ cmnrot .  Ported from theorem
+       "mul__rotate'" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cmnrot2 $p |- ( ( G e. CMnd /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X
+        .+ ( Y .+ Z ) ) = ( Y .+ ( Z .+ X ) ) ) $=
+      ( ccmn wcel w3a wa co wceq simpl simpr1 cmnd cmnmndd simpr2 syl3anc mndcl
+      simpr3 cmncom mndass syl13anc eqtrd ) CIJZDAJZEAJZFAJZKZLZDEFBMZBMZUMDBMZ
+      EFDBMBMZULUGUHUMAJZUNUONUGUKOZUGUHUIUJPZULCQJZUIUJUQULCURRZUGUHUIUJSZUGUH
+      UIUJUBZABCEFGHUATABCDUMGHUCTULUTUIUJUHUOUPNVAVBVCUSABCEFDGHUDUEUF $.
+  $}
+
+  ${
+    cmn1324.b $e |- B = ( Base ` G ) $.
+    cmn1324.p $e |- .+ = ( +g ` G ) $.
+    $( Swap the second and third terms of a sum of four elements of a
+       commutative monoid, grouped to the left.  Compare ~ cmn4 .  Ported from
+       theorem "mul__mul__mul__comm'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmn1324 $p |- ( ( G e. CMnd /\ ( X e. B /\ Y e. B ) /\ ( Z e. B /\ W e.
+        B ) ) -> ( ( ( X .+ Y ) .+ Z ) .+ W ) = ( ( ( X .+ Z ) .+ Y ) .+ W ) )
+        $=
+      ( ccmn wcel wa w3a co wceq simp1 simp2l simp2r simp3l cmn32 syl13anc
+      oveq1d ) CJKZEAKZFAKZLZGAKZDAKZLZMZEFBNGBNZEGBNFBNZDBUJUCUDUEUGUKULOUCUFU
+      IPUCUDUEUIQUCUDUEUIRUCUFUGUHSABCEFGHITUAUB $.
+  $}
+
+  ${
+    cmnrinveq.b $e |- B = ( Base ` G ) $.
+    cmnrinveq.p $e |- .+ = ( +g ` G ) $.
+    cmnrinveq.o $e |- .0. = ( 0g ` G ) $.
+    cmnrinveq.g $e |- ( ph -> G e. CMnd ) $.
+    cmnrinveq.x $e |- ( ph -> X e. B ) $.
+    cmnrinveq.y $e |- ( ph -> Y e. B ) $.
+    cmnrinveq.z $e |- ( ph -> Z e. B ) $.
+    cmnrinveq.1 $e |- ( ph -> ( X .+ Y ) = .0. ) $.
+    cmnrinveq.2 $e |- ( ph -> ( X .+ Z ) = .0. ) $.
+    $( Two right inverses of the same element of a commutative monoid are
+       equal.  Compare ~ mndlrinv .  Ported from theorem "inv__unique" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmnrinveq $p |- ( ph -> Y = Z ) $=
+      ( co wcel wceq oveq1d ccmn cmn32 eqtr3d eqtrd cmnd cmnmndd mndlid syl2anc
+      syl13anc 3eqtr3d ) AGFCRZGHCRZFHAULEFCRZHCRZUMAEHCRZFCRZULUOAUPGFCQUAADUB
+      SEBSHBSZFBSZUQUOTLMONBCDEHFIJUCUJUDAUNGHCPUAUEADUFSZUSULFTADLUGZNBCDFGIJK
+      UHUIAUTURUMHTVAOBCDHGIJKUHUIUK $.
+  $}
+
+  ${
+    mndifadd.b $e |- B = ( Base ` G ) $.
+    mndifadd.p $e |- .+ = ( +g ` G ) $.
+    mndifadd.o $e |- .0. = ( 0g ` G ) $.
+    $( A conditional sum in a monoid, with the identity as the alternative,
+       is the sum of the conditional terms.  Ported from theorem
+       "ite__mul__one" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mndifadd $p |- ( ( G e. Mnd /\ X e. B /\ Y e. B ) -> if ( ph , ( X .+ Y
+        ) , .0. ) = ( if ( ph , X , .0. ) .+ if ( ph , Y , .0. ) ) ) $=
+      ( cmnd wcel co cif wa wceq iftrue oveq12d adantl iffalse w3a eqcomd simp1
+      wn mndidcl syl mndlid syl2anc adantr eqtr2d ifeq12da ifid eqtrdi ) DKLZEB
+      LZFBLZUAZAEFCMZGNAAEGNZAFGNZCMZVANVAUQAURGVAVAUQAOVAURAVAURPUQAUSEUTFCAEG
+      QAFGQRSUBUQAUDZOVAGGCMZGVBVAVCPUQVBUSGUTGCAEGTAFGTRSUQVCGPZVBUQUNGBLZVDUN
+      UOUPUCZUQUNVEVFBDGHJUEUFBCDGGHIJUGUHUIUJUKAVAULUM $.
+  $}
+
+  ${
+    mndifadd2.b $e |- B = ( Base ` G ) $.
+    mndifadd2.p $e |- .+ = ( +g ` G ) $.
+    mndifadd2.o $e |- .0. = ( 0g ` G ) $.
+    $( A conditional sum in a monoid, with the identity as the first
+       alternative, is the sum of the conditional terms.  Compare ~ mndifadd .
+       Ported from theorem "ite__one__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndifadd2 $p |- ( ( G e. Mnd /\ X e. B /\ Y e. B ) -> if ( ph , .0. , (
+        X .+ Y ) ) = ( if ( ph , .0. , X ) .+ if ( ph , .0. , Y ) ) ) $=
+      ( cmnd wcel co cif wa wceq iftrue oveq12d adantl iffalse w3a simp1 mndlid
+      mndidcl syl syl2anc adantr eqtr2d wn eqcomd ifeq12da ifid eqtrdi ) DKLZEB
+      LZFBLZUAZAGEFCMZNAAGENZAGFNZCMZVANVAUQAGURVAVAUQAOVAGGCMZGAVAVBPUQAUSGUTG
+      CAGEQAGFQRSUQVBGPZAUQUNGBLZVCUNUOUPUBZUQUNVDVEBDGHJUDUEBCDGGHIJUCUFUGUHUQ
+      AUIZOVAURVFVAURPUQVFUSEUTFCAGETAGFTRSUJUKAVAULUM $.
+  $}
+
+  ${
+    $d x B $.
+    $d x G $.
+    $d x .+ $.
+    $d x .0. $.
+    mndlidmpt.b $e |- B = ( Base ` G ) $.
+    mndlidmpt.p $e |- .+ = ( +g ` G ) $.
+    mndlidmpt.o $e |- .0. = ( 0g ` G ) $.
+    $( Left addition of the identity of a monoid is the identity function on
+       its base set.  Ported from theorem "one__mul__eq__id" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndlidmpt $p |- ( G e. Mnd -> ( x e. B |-> ( .0. .+ x ) ) = ( _I |` B )
+        ) $=
+      ( cmnd wcel cv co cmpt cid cres mndlid mpteq2dva mptresid eqtr4di ) DIJZA
+      BEAKZCLZMABUAMNBOTABUBUABCDUAEFGHPQABRS $.
+  $}
+
+  ${
+    $d x B $.
+    $d x G $.
+    $d x .+ $.
+    $d x .0. $.
+    mndridmpt.b $e |- B = ( Base ` G ) $.
+    mndridmpt.p $e |- .+ = ( +g ` G ) $.
+    mndridmpt.o $e |- .0. = ( 0g ` G ) $.
+    $( Right addition of the identity of a monoid is the identity function
+       on its base set.  Ported from theorem "mul__one__eq__id" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndridmpt $p |- ( G e. Mnd -> ( x e. B |-> ( x .+ .0. ) ) = ( _I |` B )
+        ) $=
+      ( cmnd wcel cv co cmpt cid cres mndrid mpteq2dva mptresid eqtr4di ) DIJZA
+      BAKZECLZMABUAMNBOTABUBUABCDUAEFGHPQABRS $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y B $.
+    $d x y G $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y .+ $.
+    sgrplactco.b $e |- B = ( Base ` G ) $.
+    sgrplactco.p $e |- .+ = ( +g ` G ) $.
+    $( Composing the left translations by ` Y ` and then by ` X ` in a
+       semigroup gives the left translation by ` ( X .+ Y ) ` .  Ported from
+       theorem "comp__mul__left" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sgrplactco $p |- ( ( G e. Smgrp /\ X e. B /\ Y e. B ) -> ( ( x e. B |->
+        ( X .+ x ) ) o. ( x e. B |-> ( Y .+ x ) ) ) = ( x e. B |-> ( ( X .+ Y )
+        .+ x ) ) ) $=
+      ( vy csgrp wcel w3a cv co cmpt ccom wa simpl1 wceq oveq2 simpl3 simpr a1i
+      sgrpcl syl3anc cbvmptv fmptco simpl2 sgrpass syl13anc mpteq2dva eqtr4d
+      eqidd ) DJKZEBKZFBKZLZABEAMZCNZOZABFURCNZOZPABEVACNZOABEFCNURCNZOUQAIBBVA
+      EIMZCNZVCVBUTUQURBKZQZUNUPVGVABKUNUOUPVGRZUNUOUPVGUAZUQVGUBZBDFURCGHUDUEU
+      QVBUMUTIBVFOSUQAIBUSVFURVEECTUFUCVEVAECTUGUQABVDVCVHUNUOUPVGVDVCSVIUNUOUP
+      VGUHVJVKBDEFCURGHUIUJUKUL $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y B $.
+    $d x y G $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y .+ $.
+    sgrpractco.b $e |- B = ( Base ` G ) $.
+    sgrpractco.p $e |- .+ = ( +g ` G ) $.
+    $( Composing the right translations by ` Y ` and then by ` X ` in a
+       semigroup gives the right translation by ` ( Y .+ X ) ` .  Ported from
+       theorem "comp__mul__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sgrpractco $p |- ( ( G e. Smgrp /\ X e. B /\ Y e. B ) -> ( ( x e. B |->
+        ( x .+ X ) ) o. ( x e. B |-> ( x .+ Y ) ) ) = ( x e. B |-> ( x .+ ( Y
+        .+ X ) ) ) ) $=
+      ( vy csgrp wcel w3a cv co cmpt ccom wa simpl1 wceq oveq1 simpr simpl3 a1i
+      sgrpcl syl3anc eqidd cbvmptv fmptco simpl2 sgrpass syl13anc mpteq2dva
+      eqtrd ) DJKZEBKZFBKZLZABAMZECNZOZABURFCNZOZPABVAECNZOABURFECNCNZOUQAIBBVA
+      IMZECNZVCVBUTUQURBKZQZUNVGUPVABKUNUOUPVGRZUQVGUAZUNUOUPVGUBZBDURFCGHUDUEU
+      QVBUFUTIBVFOSUQAIBUSVFURVEECTUGUCVEVAECTUHUQABVCVDVHUNVGUPUOVCVDSVIVJVKUN
+      UOUPVGUIBDURFCEGHUJUKULUM $.
+  $}
+
+  ${
+    mndmulgp1l.b $e |- B = ( Base ` G ) $.
+    mndmulgp1l.p $e |- .+ = ( +g ` G ) $.
+    mndmulgp1l.t $e |- .x. = ( .g ` G ) $.
+    $( A group multiple of an element of a monoid by a successor, with the
+       extra term on the left.  Compare ~ mulgnn0p1 .  Ported from theorem
+       "pow__succ'" in Lean's Mathlib (Mathlib.Algebra.Group.Monoid).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgp1l $p |- ( ( G e. Mnd /\ N e. NN0 /\ X e. B ) -> ( ( N + 1 )
+        .x. X ) = ( X .+ ( N .x. X ) ) ) $=
+      ( cmnd wcel cn0 w3a c1 caddc co cc syl oveq1d wceq simp2 nn0cn 1cnd simp1
+      addcomd 1nn0 a1i simp3 mulgnn0dir syl13anc mulg1 3eqtrd ) DJKZELKZFAKZMZE
+      NOPZFCPNEOPZFCPZNFCPZEFCPZBPZFVABPUPUQURFCUPENUPUNEQKUMUNUOUAZEUBRUPUCUES
+      UPUMNLKZUNUOUSVBTUMUNUOUDVDUPUFUGVCUMUNUOUHZABCDNEFGIHUIUJUPUTFVABUPUOUTF
+      TVEACDFGIUKRSUL $.
+  $}
+
+  ${
+    mndmulgaddcom.b $e |- B = ( Base ` G ) $.
+    mndmulgaddcom.p $e |- .+ = ( +g ` G ) $.
+    mndmulgaddcom.t $e |- .x. = ( .g ` G ) $.
+    $( A group multiple of an element of a monoid commutes with the element.
+       Compare ~ mulgaddcom , which is for groups and integer multiples.
+       Ported from theorem "pow__mul__comm'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Monoid).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgaddcom $p |- ( ( G e. Mnd /\ N e. NN0 /\ X e. B ) -> ( ( N .x. X
+        ) .+ X ) = ( X .+ ( N .x. X ) ) ) $=
+      ( cmnd wcel cn0 w3a c1 caddc co mulgnn0p1 mndmulgp1l eqtr3d ) DJKELKFAKME
+      NOPFCPEFCPZFBPFTBPABCDEFGIHQABCDEFGHIRS $.
+  $}
+
+  ${
+    mndmulgcom.b $e |- B = ( Base ` G ) $.
+    mndmulgcom.p $e |- .+ = ( +g ` G ) $.
+    mndmulgcom.t $e |- .x. = ( .g ` G ) $.
+    $( Two group multiples of the same element of a monoid commute.  Ported
+       from theorem "pow__mul__comm" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Monoid).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgcom $p |- ( ( G e. Mnd /\ ( M e. NN0 /\ N e. NN0 /\ X e. B ) )
+        -> ( ( M .x. X ) .+ ( N .x. X ) ) = ( ( N .x. X ) .+ ( M .x. X ) ) ) $=
+      ( cmnd wcel cn0 w3a caddc co cc nn0cn syl mulgnn0dir simpr1 simpr2 oveq1d
+      wa addcomd wceq simpl simpr3 syl13anc 3eqtr3d ) DKLZEMLZFMLZGALZNZUDZEFOP
+      ZGCPFEOPZGCPZEGCPZFGCPZBPVAUTBPZUPUQURGCUPEFUPULEQLUKULUMUNUAZERSUPUMFQLU
+      KULUMUNUBZFRSUEUCABCDEFGHJITUPUKUMULUNUSVBUFUKUOUGVDVCUKULUMUNUHABCDFEGHJ
+      ITUIUJ $.
+  $}
+
+  ${
+    mndmulg3.b $e |- B = ( Base ` G ) $.
+    mndmulg3.p $e |- .+ = ( +g ` G ) $.
+    mndmulg3.t $e |- .x. = ( .g ` G ) $.
+    $( Three times an element of a monoid, grouped to the left.  Compare ~
+       mulg2 .  Ported from theorem "pow__three'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Monoid).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulg3 $p |- ( ( G e. Mnd /\ X e. B ) -> ( 3 .x. X ) = ( ( X .+ X )
+        .+ X ) ) $=
+      ( cmnd wcel wa c3 co c2 c1 caddc 2p1e3 oveq1i cn0 wceq 2nn0 a1i mulgnn0p1
+      simpl simpr syl3anc mulg2 syl oveq1d eqtrd eqtr3id ) DIJZEAJZKZLECMNOPMZE
+      CMZEEBMZEBMZUOLECQRUNUPNECMZEBMZURUNULNSJZUMUPUTTULUMUDVAUNUAUBULUMUEZABC
+      DNEFHGUCUFUNUSUQEBUNUMUSUQTVBABCDEFHGUGUHUIUJUK $.
+  $}
+
+  ${
+    mndmulg3a.b $e |- B = ( Base ` G ) $.
+    mndmulg3a.p $e |- .+ = ( +g ` G ) $.
+    mndmulg3a.t $e |- .x. = ( .g ` G ) $.
+    $( Three times an element of a monoid, grouped to the right.  Compare ~
+       mndmulg3 .  Ported from theorem "pow__three" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Monoid).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulg3a $p |- ( ( G e. Mnd /\ X e. B ) -> ( 3 .x. X ) = ( X .+ ( X .+
+        X ) ) ) $=
+      ( cmnd wcel wa c3 co mndmulg3 wceq simpl simpr mndass syl13anc eqtrd ) DI
+      JZEAJZKZLECMEEBMZEBMZEUDBMZABCDEFGHNUCUAUBUBUBUEUFOUAUBPUAUBQZUGUGABDEEEF
+      GRST $.
+  $}
+
+  ${
+    mndmulgassr.b $e |- B = ( Base ` G ) $.
+    mndmulgassr.t $e |- .x. = ( .g ` G ) $.
+    $( Reversed associative law for group multiples in a monoid.  Compare ~
+       mulgassr , which is for groups and integer multiples.  Ported from
+       theorem "pow__mul" in Lean's Mathlib (Mathlib.Algebra.Group.Monoid).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgassr $p |- ( ( G e. Mnd /\ ( M e. NN0 /\ N e. NN0 /\ X e. B ) )
+        -> ( ( M x. N ) .x. X ) = ( N .x. ( M .x. X ) ) ) $=
+      ( cmnd wcel cn0 w3a wa cmul co cc simpr1 nn0cn syl simpr2 wceq mulgnn0ass
+      mulcomd oveq1d simpl simpr3 syl13anc eqtrd ) CIJZDKJZEKJZFAJZLZMZDENOZFBO
+      EDNOZFBOZEDFBOBOZUNUOUPFBUNDEUNUJDPJUIUJUKULQZDRSUNUKEPJUIUJUKULTZERSUCUD
+      UNUIUKUJULUQURUAUIUMUEUTUSUIUJUKULUFABCEDFGHUBUGUH $.
+  $}
+
+  ${
+    mndmulg12.b $e |- B = ( Base ` G ) $.
+    mndmulg12.t $e |- .x. = ( .g ` G ) $.
+    $( Group multiples by two nonnegative integers commute in a monoid.
+       Ported from theorem "pow__right__comm" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Monoid).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulg12 $p |- ( ( G e. Mnd /\ ( M e. NN0 /\ N e. NN0 /\ X e. B ) ) ->
+        ( N .x. ( M .x. X ) ) = ( M .x. ( N .x. X ) ) ) $=
+      ( cmnd wcel cn0 w3a wa cmul co mndmulgassr mulgnn0ass eqtr3d ) CIJDKJEKJF
+      AJLMDENOFBOEDFBOBODEFBOBOABCDEFGHPABCDEFGHQR $.
+  $}
+
+  ${
+    mndmulgaddsub.b $e |- B = ( Base ` G ) $.
+    mndmulgaddsub.p $e |- .+ = ( +g ` G ) $.
+    mndmulgaddsub.t $e |- .x. = ( .g ` G ) $.
+    $( Split a group multiple of an element of a monoid at a smaller
+       nonnegative integer, with the smaller multiple on the left.  Ported from
+       theorem "pow__mul__pow__sub" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgaddsub $p |- ( ( G e. Mnd /\ ( M e. NN0 /\ N e. NN0 /\ X e. B )
+        /\ M <_ N ) -> ( ( M .x. X ) .+ ( ( N - M ) .x. X ) ) = ( N .x. X ) )
+        $=
+      ( cmnd wcel cn0 w3a cle co wceq cc nn0cn syl wbr cmin caddc simp21 simp22
+      simp1 simp3 nn0sub2 syl3anc simp23 syl13anc pncan3 syl2anc oveq1d eqtr3d
+      mulgnn0dir ) DKLZEMLZFMLZGALZNZEFOUAZNZEFEUBPZUCPZGCPZEGCPVDGCPBPZFGCPVCU
+      QURVDMLZUTVFVGQUQVAVBUFUQURUSUTVBUDZVCURUSVBVHVIUQURUSUTVBUEZUQVAVBUGEFUH
+      UIUQURUSUTVBUJABCDEVDGHJIUPUKVCVEFGCVCERLZFRLZVEFQVCURVKVIESTVCUSVLVJFSTE
+      FULUMUNUO $.
+  $}
+
+  ${
+    mndmulgsubadd.b $e |- B = ( Base ` G ) $.
+    mndmulgsubadd.p $e |- .+ = ( +g ` G ) $.
+    mndmulgsubadd.t $e |- .x. = ( .g ` G ) $.
+    $( Split a group multiple of an element of a monoid at a smaller
+       nonnegative integer, with the smaller multiple on the right.  Ported
+       from theorem "pow__sub__mul__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgsubadd $p |- ( ( G e. Mnd /\ ( M e. NN0 /\ N e. NN0 /\ X e. B )
+        /\ M <_ N ) -> ( ( ( N - M ) .x. X ) .+ ( M .x. X ) ) = ( N .x. X ) )
+        $=
+      ( cmnd wcel cn0 w3a cle co wceq cc nn0cn syl wbr cmin caddc simp21 simp22
+      simp1 simp3 nn0sub2 syl3anc simp23 mulgnn0dir npcan syl2anc oveq1d eqtr3d
+      syl13anc ) DKLZEMLZFMLZGALZNZEFOUAZNZFEUBPZEUCPZGCPZVDGCPEGCPBPZFGCPVCUQV
+      DMLZURUTVFVGQUQVAVBUFVCURUSVBVHUQURUSUTVBUDZUQURUSUTVBUEZUQVAVBUGEFUHUIVI
+      UQURUSUTVBUJABCDVDEGHJIUKUPVCVEFGCVCFRLZERLZVEFQVCUSVKVJFSTVCURVLVIESTFEU
+      LUMUNUO $.
+  $}
+
+  ${
+    mndmulgaddm1.b $e |- B = ( Base ` G ) $.
+    mndmulgaddm1.p $e |- .+ = ( +g ` G ) $.
+    mndmulgaddm1.t $e |- .x. = ( .g ` G ) $.
+    $( A positive group multiple of an element of a monoid is the element
+       plus the multiple by one less.  Ported from theorem "mul__pow__sub__one"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mndmulgaddm1 $p |- ( ( G e. Mnd /\ N e. NN /\ X e. B ) -> ( X .+ ( ( N
+        - 1 ) .x. X ) ) = ( N .x. X ) ) $=
+      ( cmnd wcel cn w3a c1 cmin co caddc cn0 wceq syl simp1 nnm1nn0 mndmulgp1l
+      simp2 simp3 syl3anc cc nncn npcan1 oveq1d eqtr3d ) DJKZELKZFAKZMZENOPZNQP
+      ZFCPZFUPFCPBPZEFCPUOULUPRKZUNURUSSULUMUNUAUOUMUTULUMUNUDZEUBTULUMUNUEABCD
+      UPFGHIUCUFUOUQEFCUOEUGKZUQESUOUMVBVAEUHTEUITUJUK $.
+  $}
+
+  ${
+    mndmulgm1add.b $e |- B = ( Base ` G ) $.
+    mndmulgm1add.p $e |- .+ = ( +g ` G ) $.
+    mndmulgm1add.t $e |- .x. = ( .g ` G ) $.
+    $( A positive group multiple of an element of a monoid is the multiple
+       by one less plus the element.  Ported from theorem "pow__sub__one__mul"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mndmulgm1add $p |- ( ( G e. Mnd /\ N e. NN /\ X e. B ) -> ( ( ( N - 1 )
+        .x. X ) .+ X ) = ( N .x. X ) ) $=
+      ( cmnd wcel cn w3a c1 cmin co caddc cn0 wceq syl simp1 simp2 mulgnn0p1 cc
+      nnm1nn0 simp3 syl3anc nncn npcan1 oveq1d eqtr3d ) DJKZELKZFAKZMZENOPZNQPZ
+      FCPZUPFCPFBPZEFCPUOULUPRKZUNURUSSULUMUNUAUOUMUTULUMUNUBZEUETULUMUNUFABCDU
+      PFGIHUCUGUOUQEFCUOEUDKZUQESUOUMVBVAEUHTEUITUJUK $.
+  $}
+
+  ${
+    mulgif.b $e |- B = ( Base ` G ) $.
+    mulgif.o $e |- .0. = ( 0g ` G ) $.
+    mulgif.t $e |- .x. = ( .g ` G ) $.
+    $( A group multiple by a conditional one or zero is a conditional
+       element or identity.  This holds in any structure, in particular in a
+       monoid.  Ported from theorem "pow__boole" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgif $p |- ( X e. B -> ( if ( ph , 1 , 0 ) .x. X ) = if ( ph , X ,
+        .0. ) ) $=
+      ( wcel c1 cc0 cif co ovif mulg1 mulg0 ifeq12d eqtrid ) EBJZAKLMECNAKECNZL
+      ECNZMAEFMAKLECOTAUAEUBFBCDEGIPBCDEFGHIQRS $.
+  $}
+
+  ${
     $d k x y z B $.  $d k x y z G $.  $d k x y z M $.  $d k x y z .+ $.
     $d k x y z X $.  $d k x y z Y $.
     mulgdi.b $e |- B = ( Base ` G ) $.

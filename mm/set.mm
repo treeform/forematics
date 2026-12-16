@@ -310328,6 +310328,375 @@ $)
   $}
 
   ${
+    $d x C $.
+    $d x L $.
+    $d x N $.
+    $d x R $.
+    $d x .0. $.
+    chreq.c $e |- C = ( chr ` R ) $.
+    chreq.l $e |- L = ( ZRHom ` R ) $.
+    chreq.z $e |- .0. = ( 0g ` R ) $.
+    $( A number is the characteristic of a ring iff exactly its multiples
+       are mapped to zero.  Compare ~ chrdvds .  Ported from theorem
+       "ringChar.eq__iff" in Lean's Mathlib (Mathlib.Algebra.CharP.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    chreq $p |- ( ( R e. Ring /\ N e. NN0 ) -> ( C = N <-> A. x e. NN0 ( (
+        L ` x ) = .0. <-> N || x ) ) ) $=
+      ( crg wcel cn0 wa wceq cdvds wbr wb wral simpr syl2anc cv cfv simpl chrcl
+      syl dvdsext cz adantr nn0zd chrdvds bibi1d ralbidva bitrd ) CJKZELKZMZBEN
+      ZBAUAZOPZEUROPZQZALRZURDUBFNZUTQZALRUPBLKZUOUQVBQUPUNVEUNUOUCZBCGUDUEUNUO
+      SABEUFTUPVAVDALUPURLKZMZUSVCUTVHUNURUGKUSVCQUPUNVGVFUHVHURUPVGSUIBCDURFGH
+      IUJTUKULUM $.
+  $}
+
+  ${
+    chr1.b $e |- B = ( Base ` R ) $.
+    chr1.c $e |- C = ( chr ` R ) $.
+    $( A ring has characteristic one iff it has exactly one element.
+       Compare ~ chrnzr and ~ 0ringnnzr .  Ported from theorem
+       "ringChar.ringChar__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chr1 $p |- ( R e. Ring -> ( C = 1 <-> ( # ` B ) = 1 ) ) $=
+      ( crg wcel cchr cfv c1 wceq cbs chash cnzr wne chrnzr df-ne bitrdi eqeq1i
+      wn con2bid 0ringnnzr bitr4d fveq2i 3bitr4g ) CFGZCHIZJKZCLIZMIZJKZBJKAMIZ
+      JKUFUHCNGZTUKUFUMUHUFUMUGJOUHTCPUGJQRUACUBUCBUGJESULUJJAUIMDUDSUE $.
+  $}
+
+  ${
+    chrfinn.b $e |- B = ( Base ` R ) $.
+    chrfinn.c $e |- C = ( chr ` R ) $.
+    $( A finite ring has positive characteristic.  Ported from theorem
+       "CharP.ringChar__ne__zero__of__finite" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Lemmas).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrfinn $p |- ( ( R e. Ring /\ B e. Fin ) -> C e. NN ) $=
+      ( crg wcel cfn wa cur cfv cod cn eqid chrval cgrp simpl ringgrp syl simpr
+      ringidcl odcl2 syl3anc eqeltrrid ) CFGZAHGZIZBCJKZCLKZKZMBCUHUIUINZUHNZEO
+      UGCPGZUFUHAGZUJMGUGUEUMUEUFQZCRSUEUFTUGUEUNUOACUHDULUASUHCUIADUKUBUCUD $.
+  $}
+
+  ${
+    chrfiprm.b $e |- B = ( Base ` R ) $.
+    chrfiprm.c $e |- C = ( chr ` R ) $.
+    $( The characteristic of a finite domain is a prime.  Compare ~ domnchr
+       .  Ported from theorem "CharP.char__is__prime" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Lemmas).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrfiprm $p |- ( ( R e. Domn /\ B e. Fin ) -> C e. Prime ) $=
+      ( cdomn wcel cfn wa cc0 wceq wn cprime crg cn simpl cnzr domnnzr syl wo
+      nzrring simpr chrfinn syl2anc nnne0d neneqd domnchr eqeq1i eleq1i orbi12i
+      cchr cfv sylibr ord mpd ) CFGZAHGZIZBJKZLBMGZURBJURBURCNGZUQBOGURUPVAUPUQ
+      PZUPCQGVACRCUASSUPUQUBABCDEUCUDUEUFURUSUTURUPUSUTTZVBUPCUKULZJKZVDMGZTVCC
+      UGUSVEUTVFBVDJEUHBVDMEUIUJUMSUNUO $.
+  $}
+
+  ${
+    chrprmeq.c $e |- C = ( chr ` R ) $.
+    chrprmeq.l $e |- L = ( ZRHom ` R ) $.
+    chrprmeq.z $e |- .0. = ( 0g ` R ) $.
+    $( If a prime is mapped to zero in a nonzero ring, it is the
+       characteristic.  Ported from theorem
+       "CharP.ringChar__of__prime__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrprmeq $p |- ( ( R e. NzRing /\ P e. Prime /\ ( L ` P ) = .0. ) -> C
+        = P ) $=
+      ( wcel cfv wceq c1 wne wb syl mpbid cdvds wbr syl2anc cc0 cnzr cprime w3a
+      wn wo cchr simp1 crg nzrring chrnzr neeq1i sylibr neneqd simp3 simp2 prmz
+      cz chrdvds mpbird cn cn0 chrcl prmnn nnne0d wi breq1 biimpcd 0dvds sylibd
+      necon3d mpd elnnne0 sylanbrc dvdsprime orel2 sylc ) CUAIZBUBIZBDJEKZUCZAL
+      KZUDABKZWAUEZWBVTALVTCUFJZLMZALMVTVQWEVQVRVSUGZVTCUHIZVQWENVTVQWGWFCUIOZC
+      UJOPAWDLFUKULUMVTABQRZWCVTWIVSVQVRVSUNVTWGBUQIZWIVSNWHVTVRWJVQVRVSUOZBUPO
+      ZACDBEFGHURSUSZVTVRAUTIZWIWCNWKVTAVAIZATMZWNVTWGWOWHACFVBOVTBTMWPVTBVTVRB
+      UTIWKBVCOVDVTATBTVTATKZTBQRZBTKZVTWIWQWRVEWMWQWIWRATBQVFVGOVTWJWRWSNWLBVH
+      OVIVJVKAVLVMBAVNSPWAWBVOVP $.
+  $}
+
+  ${
+    chrprmb.c $e |- C = ( chr ` R ) $.
+    chrprmb.l $e |- L = ( ZRHom ` R ) $.
+    chrprmb.z $e |- .0. = ( 0g ` R ) $.
+    $( A prime is the characteristic of a nonzero ring iff it is mapped to
+       zero.  Ported from theorem "CharP.charP__iff__prime__eq__zero" in Lean's
+       Mathlib (Mathlib.Algebra.CharP.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrprmb $p |- ( ( R e. NzRing /\ P e. Prime ) -> ( C = P <-> ( L ` P )
+        = .0. ) ) $=
+      ( cnzr wcel cprime wa wceq cfv crg simpl nzrring syl chrid fveq2 chrprmeq
+      eqeq1d syl5ibcom 3expia impbid ) CIJZBKJZLZABMZBDNZEMZUHADNZEMZUIUKUHCOJZ
+      UMUHUFUNUFUGPCQRACDEFGHSRUIULUJEABDTUBUCUFUGUKUIABCDEFGHUAUDUE $.
+  $}
+
+  ${
+    chrtwob.b $e |- B = ( Base ` R ) $.
+    chrtwob.c $e |- C = ( chr ` R ) $.
+    chrtwob.z $e |- .0. = ( 0g ` R ) $.
+    chrtwob.u $e |- .1. = ( 1r ` R ) $.
+    chrtwob.p $e |- .+ = ( +g ` R ) $.
+    $( A nonzero ring has characteristic two iff one plus one is zero.  This
+       combines theorems CharTwo.two__eq__zero and
+       CharTwo.of__one__ne__zero__of__two__eq__zero in Lean's Mathlib.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwob $p |- ( R e. NzRing -> ( C = 2 <-> ( .1. .+ .1. ) = .0. ) ) $=
+      ( cnzr wcel c2 wceq cfv co eqid mpan2 syl czrh cprime wb 2prm chrprmb crg
+      nzrring cmg cz 2z zrhmulg ringidcl mulg2 eqtrd eqeq1d bitrd ) DLMZBNOZNDU
+      APZPZFOZEECQZFOUQNUBMURVAUCUDBNDUSFHUSRZIUESUQUTVBFUQDUFMZUTVBODUGVDUTNED
+      UHPZQZVBVDNUIMUTVFOUJDVEEUSNVCVERZJUKSVDEAMVFVBOADEGJULACVEDEGVGKUMTUNTUO
+      UP $.
+  $}
+
+  ${
+    chrtwo.b $e |- B = ( Base ` R ) $.
+    chrtwo.c $e |- C = ( chr ` R ) $.
+    chrtwo.z $e |- .0. = ( 0g ` R ) $.
+    chrtwo.u $e |- .1. = ( 1r ` R ) $.
+    chrtwo.p $e |- .+ = ( +g ` R ) $.
+    $( In a ring of characteristic two, one plus one is zero.  Ported from
+       theorem "CharTwo.two__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwo $p |- ( ( R e. Ring /\ C = 2 ) -> ( .1. .+ .1. ) = .0. ) $=
+      ( crg wcel c2 wceq cfv co eqid syl eqtr3d wa czrh cmg cz simpl 2z zrhmulg
+      a1i syl2anc ringidcl mulg2 eqtrd simpr fveq2d chrid ) DLMZBNOZUAZNDUBPZPZ
+      EECQZFURUTNEDUCPZQZVAURUPNUDMZUTVCOUPUQUEZVDURUFUHDVBEUSNUSRZVBRZJUGUIURE
+      AMZVCVAOURUPVHVEADEGJUJSACVBDEGVGKUKSULURBUSPZUTFURBNUSUPUQUMUNURUPVIFOVE
+      BDUSFHVFIUOSTT $.
+  $}
+
+  ${
+    chrtwo2.b $e |- B = ( Base ` R ) $.
+    chrtwo2.c $e |- C = ( chr ` R ) $.
+    chrtwo2.z $e |- .0. = ( 0g ` R ) $.
+    chrtwo2.u $e |- .1. = ( 1r ` R ) $.
+    chrtwo2.p $e |- .+ = ( +g ` R ) $.
+    $( A nonzero ring in which one plus one is zero has characteristic two.
+       Compare ~ chrtwob .  Ported from theorem
+       "CharTwo.of__one__ne__zero__of__two__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwo2 $p |- ( ( R e. NzRing /\ ( .1. .+ .1. ) = .0. ) -> C = 2 ) $=
+      ( cnzr wcel c2 wceq co chrtwob biimpar ) DLMBNOEECPFOABCDEFGHIJKQR $.
+  $}
+
+  ${
+    chrne2two.b $e |- B = ( Base ` R ) $.
+    chrne2two.c $e |- C = ( chr ` R ) $.
+    chrne2two.z $e |- .0. = ( 0g ` R ) $.
+    chrne2two.u $e |- .1. = ( 1r ` R ) $.
+    chrne2two.p $e |- .+ = ( +g ` R ) $.
+    $( In a nonzero ring whose characteristic is not two, one plus one is
+       not zero.  Ported from theorem "Ring.two__ne__zero" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrne2two $p |- ( ( R e. NzRing /\ C =/= 2 ) -> ( .1. .+ .1. ) =/= .0.
+        ) $=
+      ( cnzr wcel c2 wne co chrtwob necon3bid biimpa ) DLMZBNOEECPZFOTBNUAFABCD
+      EFGHIJKQRS $.
+  $}
+
+  ${
+    chrtwoneg1b.b $e |- B = ( Base ` R ) $.
+    chrtwoneg1b.c $e |- C = ( chr ` R ) $.
+    chrtwoneg1b.z $e |- .0. = ( 0g ` R ) $.
+    chrtwoneg1b.u $e |- .1. = ( 1r ` R ) $.
+    chrtwoneg1b.p $e |- .+ = ( +g ` R ) $.
+    chrtwoneg1b.n $e |- N = ( invg ` R ) $.
+    $( A nonzero ring has characteristic two iff minus one is one.  This
+       combines theorems CharTwo.neg__one__eq__one and
+       Ring.neg__one__ne__one__of__char__ne__two in Lean's Mathlib.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwoneg1b $p |- ( R e. NzRing -> ( C = 2 <-> ( N ` .1. ) = .1. ) ) $=
+      ( cnzr wcel c2 wceq co cfv syl chrtwob cgrp crg nzrring ringgrp grpinvid1
+      wb ringidcl syl3anc bitr4d ) DNOZBPQEECRGQZEFSEQZABCDEGHIJKLUAUKDUBOZEAOZ
+      UOUMULUGUKDUCOZUNDUDZDUETUKUPUOUQADEHKUHTZURACDFEEGHLJMUFUIUJ $.
+  $}
+
+  ${
+    chrne2neg1.b $e |- B = ( Base ` R ) $.
+    chrne2neg1.c $e |- C = ( chr ` R ) $.
+    chrne2neg1.z $e |- .0. = ( 0g ` R ) $.
+    chrne2neg1.u $e |- .1. = ( 1r ` R ) $.
+    chrne2neg1.p $e |- .+ = ( +g ` R ) $.
+    chrne2neg1.n $e |- N = ( invg ` R ) $.
+    $( In a nonzero ring whose characteristic is not two, minus one is not
+       one.  Ported from theorem "Ring.neg__one__ne__one__of__char__ne__two" in
+       Lean's Mathlib (Mathlib.Algebra.CharP.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    chrne2neg1 $p |- ( ( R e. NzRing /\ C =/= 2 ) -> ( N ` .1. ) =/= .1. )
+        $=
+      ( cnzr wcel c2 wne cfv chrtwoneg1b necon3bid biimpa ) DNOZBPQEFRZEQUBBPUC
+      EABCDEFGHIJKLMSTUA $.
+  $}
+
+  ${
+    chrgt2neg1.b $e |- B = ( Base ` R ) $.
+    chrgt2neg1.c $e |- C = ( chr ` R ) $.
+    chrgt2neg1.z $e |- .0. = ( 0g ` R ) $.
+    chrgt2neg1.u $e |- .1. = ( 1r ` R ) $.
+    chrgt2neg1.p $e |- .+ = ( +g ` R ) $.
+    chrgt2neg1.n $e |- N = ( invg ` R ) $.
+    $( In a ring whose characteristic is greater than two, minus one is not
+       one.  Ported from theorem "CharP.neg__one__ne__one" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrgt2neg1 $p |- ( ( R e. Ring /\ 2 < C ) -> ( N ` .1. ) =/= .1. ) $=
+      ( wcel c2 clt wbr wne cfv c1 crg wa cnzr cchr 1red cr 2re a1i simpl chrcl
+      cn0 syl nn0red simpr lttrd gtned neeq1i sylib wb chrnzr mpbird chrne2neg1
+      1lt2 syl2anc ) DUANZOBPQZUBZDUCNZBOREFSERVGVHDUDSZTRZVGBTRVJVGTBVGUEZVGTO
+      BVKOUFNVGUGUHZVGBVGVEBUKNVEVFUIZBDIUJULUMTOPQVGVCUHVEVFUNZUOUPBVITIUQURVG
+      VEVHVJUSVMDUTULVAVGOBVLVNUPABCDEFGHIJKLMVBVD $.
+  $}
+
+  ${
+    chrtwoadd.b $e |- B = ( Base ` R ) $.
+    chrtwoadd.c $e |- C = ( chr ` R ) $.
+    chrtwoadd.z $e |- .0. = ( 0g ` R ) $.
+    chrtwoadd.p $e |- .+ = ( +g ` R ) $.
+    $( In a ring of characteristic two, every element added to itself is
+       zero.  Ported from theorem "CharTwo.add__self__eq__zero" in Lean's
+       Mathlib (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwoadd $p |- ( ( R e. Ring /\ C = 2 /\ X e. B ) -> ( X .+ X ) = .0.
+        ) $=
+      ( crg wcel c2 wceq w3a co cur cfv eqid syl2anc cmulr chrtwo oveq1d ringlz
+      simp1 simp3 ringo2times simp2 3eqtrd ) DKLZBMNZEALZOZEECPZDQRZUOCPZEDUARZ
+      PZFEUQPZFUMUJULUNURNUJUKULUEZUJUKULUFZEACDUQUOGJUQSZUOSZUGTUMUPFEUQUMUJUK
+      UPFNUTUJUKULUHABCDUOFGHIVCJUBTUCUMUJULUSFNUTVAADUQEFGVBIUDTUI $.
+  $}
+
+  ${
+    chrtwoneg.b $e |- B = ( Base ` R ) $.
+    chrtwoneg.c $e |- C = ( chr ` R ) $.
+    chrtwoneg.z $e |- .0. = ( 0g ` R ) $.
+    chrtwoneg.p $e |- .+ = ( +g ` R ) $.
+    chrtwoneg.n $e |- N = ( invg ` R ) $.
+    $( In a ring of characteristic two, every element is its own negative.
+       Ported from theorem "CharTwo.neg__eq" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwoneg $p |- ( ( R e. Ring /\ C = 2 /\ X e. B ) -> ( N ` X ) = X )
+        $=
+      ( crg wcel c2 wceq w3a cfv co chrtwoadd cgrp wb simp1 syl simp3 grpinvid1
+      ringgrp syl3anc mpbird ) DMNZBOPZFANZQZFERFPZFFCSGPZABCDFGHIJKTUMDUANZULU
+      LUNUOUBUMUJUPUJUKULUCDUGUDUJUKULUEZUQACDEFFGHKJLUFUHUI $.
+  $}
+
+  ${
+    chrtwoneg1.b $e |- B = ( Base ` R ) $.
+    chrtwoneg1.c $e |- C = ( chr ` R ) $.
+    chrtwoneg1.u $e |- .1. = ( 1r ` R ) $.
+    chrtwoneg1.n $e |- N = ( invg ` R ) $.
+    $( In a ring of characteristic two, minus one is one.  Ported from
+       theorem "CharTwo.neg__one__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwoneg1 $p |- ( ( R e. Ring /\ C = 2 ) -> ( N ` .1. ) = .1. ) $=
+      ( crg wcel c2 wceq wa cfv simpl simpr ringidcl syl eqid chrtwoneg syl3anc
+      cplusg c0g ) CJKZBLMZNZUEUFDAKZDEODMUEUFPZUEUFQUGUEUHUIACDFHRSABCUCOZCEDC
+      UDOZFGUKTUJTIUAUB $.
+  $}
+
+  ${
+    chrtwosub.b $e |- B = ( Base ` R ) $.
+    chrtwosub.c $e |- C = ( chr ` R ) $.
+    chrtwosub.p $e |- .+ = ( +g ` R ) $.
+    chrtwosub.m $e |- .- = ( -g ` R ) $.
+    $( In a ring of characteristic two, subtraction is addition.  Ported
+       from theorem "CharTwo.sub__eq__add" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwosub $p |- ( ( R e. Ring /\ C = 2 /\ ( X e. B /\ Y e. B ) ) -> ( X
+        .- Y ) = ( X .+ Y ) ) $=
+      ( crg wcel c2 wceq wa w3a co cfv eqid cminusg simp3 grpsubval simp1 simp2
+      syl simprd c0g chrtwoneg syl3anc oveq2d eqtrd ) DLMZBNOZFAMZGAMZPZQZFGERZ
+      FGDUASZSZCRZFGCRURUQUSVBOUMUNUQUBZACDUTEFGHJUTTZKUCUFURVAGFCURUMUNUPVAGOU
+      MUNUQUDUMUNUQUEURUOUPVCUGABCDUTGDUHSZHIVETJVDUIUJUKUL $.
+  $}
+
+  ${
+    chrne2negeq.b $e |- B = ( Base ` R ) $.
+    chrne2negeq.c $e |- C = ( chr ` R ) $.
+    chrne2negeq.z $e |- .0. = ( 0g ` R ) $.
+    chrne2negeq.p $e |- .+ = ( +g ` R ) $.
+    chrne2negeq.n $e |- N = ( invg ` R ) $.
+    $( In a domain whose characteristic is not two, only zero is its own
+       negative.  Ported from theorem
+       "Ring.eq__self__iff__eq__zero__of__char__ne__two" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrne2negeq $p |- ( ( R e. Domn /\ C =/= 2 /\ X e. B ) -> ( ( N ` X ) =
+        X <-> X = .0. ) ) $=
+      ( wcel wne cfv wceq co wb syl syl3anc cdomn w3a cur cmulr cgrp cnzr simp1
+      c2 crg domnnzr nzrring ringgrp simp3 grpinvid1 ringo2times syl2anc eqeq1d
+      wo ringidcl ringacl domneq0 wn simp2 chrne2two neneqd biorf bitr4d 3bitrd
+      eqid ) DUAMZBUHNZFAMZUBZFEOFPZFFCQZGPZDUCOZVQCQZFDUDOZQZGPZFGPZVMDUEMZVLV
+      LVNVPRVMDUIMZWCVMDUFMZWDVMVJWEVJVKVLUGZDUJSZDUKSZDULSVJVKVLUMZWIACDEFFGHK
+      JLUNTVMVOVTGVMWDVLVOVTPWHWIFACDVSVQHKVSVIZVQVIZUOUPUQVMWAVRGPZWBURZWBVMVJ
+      VRAMZVLWAWMRWFVMWDVQAMZWOWNWHVMWDWOWHADVQHWKUSSZWPACDVQVQHKUTTWIADVSVRFGH
+      WJJVATVMWLVBWBWMRVMVRGVMWEVKVRGNWGVJVKVLVCABCDVQGHIJWKKVDUPVEWLWBVFSVGVH
+      $.
+  $}
+
+  ${
     $d f n s z .<_ $.  $d f n s z N $.  $d n s z U $.
     znval.s $e |- S = ( RSpan ` ZZring ) $.
     $( The set ` n ZZ ` is an ideal in ` ZZ ` .  (Contributed by Mario

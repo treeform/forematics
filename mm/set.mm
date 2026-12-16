@@ -193166,6 +193166,35 @@ $)
   $}
 
   ${
+    $d j k n A $.
+    $d j k n ph $.
+    expcnvb.1 $e |- ( ph -> A e. CC ) $.
+    $( The powers of a complex number tend to zero exactly when its absolute
+       value is less than one.  Mathlib states it for real numbers.  The
+       converse is ~ expcnv .  Ported from theorem
+       "tendsto__pow__atTop__nhds__zero__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    expcnvb $p |- ( ph -> ( ( n e. NN0 |-> ( A ^ n ) ) ~~> 0 <-> ( abs ` A
+        ) < 1 ) ) $=
+      ( vk vj cn0 cv cexp co wbr cabs cfv c1 clt wa wcel simpr adantr cle nn0uz
+      cmpt cc0 cli cuz wral wrex 0zd crp 1rp a1i cc oveq2 expcld fvmptd3 climi0
+      eqid wn wceq fveq2d breq1d simplr nn0zd uzidd rspcdva simplll abscld 1red
+      syl ltnled mpbid cr wi expge1 3expia syl2anc absexp breq2d sylibrd mpbird
+      mtod rexlimdva2 mpd ex expcnv impbid ) ACGBCHZIJZUBZUCUDKZBLMZNOKZAWJWLAW
+      JPZBEHZIJZLMZNOKZEFHZUEMZUFZFGUGWLWMWONFEWIUCGUAWMUHNUIQWMUJUKWMWNGQZPZCW
+      NWHWOGWIULWIUQWGWNBIUMWMXARZXBBWNWMBULQZXAAXDWJDSSXCUNUOAWJRUPWMWTWLFGWMW
+      RGQZPZWTPZWLNWKTKZURXGXHNBWRIJZLMZTKZXGXJNOKZXKURXGWQXLEWSWRWNWRUSZWPXJNO
+      XMWOXILWNWRBIUMUTVAXFWTRXGWRXGWRWMXEWTVBZVCVDVEXGXJNXGXIXGBWRXGAXDAWJXEWT
+      VFDVIZXNUNVGXGVHZVJVKXGXHNWKWRIJZTKZXKXGWKVLQZXEXHXRVMXGBXOVGZXNXSXEXHXRW
+      KWRVNVOVPXGXJXQNTXGXDXEXJXQUSXOXNBWRVQVPVRVSWAXGWKNXTXPVJVTWBWCWDAWLWJAWL
+      PBCAXDWLDSAWLRWEWDWF $.
+  $}
+
+  ${
     $d k n A $.  $d k ph $.  $d k n F $.  $d k n Z $.  $d k M $.
     explecnv.1 $e |- Z = ( ZZ>= ` M ) $.
     explecnv.2 $e |- ( ph -> F e. V ) $.

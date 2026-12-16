@@ -1381,6 +1381,30 @@ Ported in `agent_finct.py` (anchor `unifi3`) and `agent_finct2.py` (anchor
 | `Function.Embedding.antisymm`, `cantor_surjective`, `Finite.injective_iff_surjective`, `Finite.of_injective`, `Finite.of_surjective` | exists | `sbth`, `canth`, `f1finf1o`, `f1fi`, `fofi` |
 | `Countable.of_preimage_singleton` | open | Countable analogue of the ported `cnvimafi`. |
 
+## Trigonometric functions (`Mathlib.Analysis.Complex.Trigonometric`, `SpecialFunctions.Trigonometric.Basic`, `Trigonometric.Bounds`)
+
+Ported in `agent_trig.py` (anchor `demoivre`) and `agent_trigpi.py` (anchor
+`tanord`). set.mm's `tan` is undefined where the cosine is zero, so tangent
+ports carry `( cos ` A ) =/= 0`. Hyperbolic functions are defined only in a
+mathbox.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `sin_zero`, `sin_neg`, `sin_add`, `cos_add`, `sin_sub`, `tan_eq_sin_div_cos`, `sin_two_mul`, `cos_two_mul`, `sin_sq_add_cos_sq` | exists | `sin0`, `sinneg`, `sinadd`, `cosadd`, `sinsub`, `tanval`, `sin2t`, `cos2t`, `sincossq` |
+| `sin_add_sin`, `sin_sub_sin`, `cos_add_cos`, `cos_sub_cos` | exists | `addsin`, `subsin`, `addcos`, `subcos` |
+| `sin_three_mul`, `cos_three_mul`, `abs_sin_le_one`, `abs_cos_le_one`, `sin_pi_sub`, `cos_pi_sub`, `cos_eq_zero_iff`, hyperbolic identities | exists in a mathbox | `sin3t`, `cos3t`, `abssinbd`, `abscosbd`, `sinpim`, `cospim`, `coseq0`, `sinhpcosh`, `coshsinhsq` |
+| `sin_le_one`, `neg_one_le_sin`, `cos_le_one` | exists | `sinbnd`, `cosbnd` |
+| `sin_sq_le_one`, `cos_sq_le_one`, `sin_sq_eq_half_sub`, `sin_eq_sqrt_one_sub_cos_sq`, `cos_eq_zero_iff_sin_eq` | open | Short from the ported `sinsqcos`, `abssinsqrt`, `sineq0cos`. |
+| `pi_pos`, `pi_gt_three`, `sin_pi`, `cos_pi`, `sin_pi_div_two`, `sin_add_pi`, `cos_add_pi`, `sin_pi_div_two_sub`, `sin_add_int_mul_two_pi`, `sin_int_mul_pi`, `abs_cos_int_mul_pi` | exists | `pipos`, `pigt3`, `sinpi`, `cospi`, `sinhalfpi`, `sinppi`, `cosppi`, `sinhalfpim`, `sinper`, `sinkpi`, `coskpi` |
+| `sin_sub_int_mul_pi`, `cos_sub_int_mul_pi`, `tan_sub_pi`, `tan_pi_sub`, `tan_pi`, `tan_sub_int_mul_pi`, `cos_int_mul_two_pi_add_pi` | open | Short from the ported `sinaddkpi`, `cosaddkpi`, `tanppi`, `tanaddkpi`. |
+| `tan_pi_div_four`, `sin_pi_div_four`, `sin_pi_div_six`, `sin_pi_div_three` | exists | `tan4thpi`, `sincos4thpi`, `sincos6thpi`, `sincos3rdpi` |
+| `tan_pi_div_six`, `cos_pi_div_eight` | open | Not attempted. |
+| `tan_pi_div_two`, `tan_nonneg_of_nonneg_of_le_pi_div_two` | blocked | `tan` is undefined at half pi. |
+| `sin_pos_of_pos_of_lt_pi`, `cos_pos_of_mem_Ioo`, `tan_pos_of_pos_of_lt_pi_div_two`, `sin_eq_zero_iff`, `cos_eq_one_iff`, `sin_lt`, `injOn_cos` | exists | `sinq12gt0`, `cosq14gt0`, `tanrpcl`, `sineq0`, `coseq1`, `sinltx`, `cos11` |
+| `sin_nonpos_of_nonpos_of_neg_pi_le`, `cos_nonpos_of_pi_div_two_le_of_le`, `sin_le`, `le_sin` | open | Closed-interval or case-split versions of ported ones. |
+| `cos_one_le`, `sin_gt_sub_cube`, `mul_le_sin`, `abs_sin_sub_sin_le` | hard | Sharper series bounds, derivative or convexity arguments. |
+| `exp_neg_pi_div_two_mul_I`, `exp_add_pi_mul_I` | open | Short from `efhalfpi`, `efipi`. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

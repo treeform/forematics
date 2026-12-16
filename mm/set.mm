@@ -309214,6 +309214,287 @@ $)
   $}
 
   ${
+    asclmulcom.a $e |- A = ( algSc ` W ) $.
+    asclmulcom.f $e |- F = ( Scalar ` W ) $.
+    asclmulcom.k $e |- K = ( Base ` F ) $.
+    asclmulcom.v $e |- V = ( Base ` W ) $.
+    asclmulcom.t $e |- .X. = ( .r ` W ) $.
+    $( A lifted scalar commutes with every element of an associative
+       algebra.  Compare ~ asclcntr in a mathbox.  Ported from theorem
+       "Algebra.commutes" in Lean's Mathlib (Mathlib.Algebra.Algebra.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asclmulcom $p |- ( ( W e. AssAlg /\ R e. K /\ X e. V ) -> ( ( A ` R )
+        .X. X ) = ( X .X. ( A ` R ) ) ) $=
+      ( casa wcel w3a cfv co cvsca eqid asclmul1 asclmul2 eqtr4d ) GNOBEOHFOPBA
+      QZHCRBHGSQZRHUDCRABUECDEFGHIJKLMUETZUAABUECDEFGHIJKLMUFUBUC $.
+  $}
+
+  ${
+    asclmul12.a $e |- A = ( algSc ` W ) $.
+    asclmul12.f $e |- F = ( Scalar ` W ) $.
+    asclmul12.k $e |- K = ( Base ` F ) $.
+    asclmul12.v $e |- V = ( Base ` W ) $.
+    asclmul12.t $e |- .X. = ( .r ` W ) $.
+    $( A lifted scalar can be moved to the front of a product in an
+       associative algebra.  Compare ~ asclmulcom .  Ported from theorem
+       "Algebra.left__comm" in Lean's Mathlib (Mathlib.Algebra.Algebra.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asclmul12 $p |- ( ( W e. AssAlg /\ ( R e. K /\ X e. V /\ Y e. V ) ) ->
+        ( X .X. ( ( A ` R ) .X. Y ) ) = ( ( A ` R ) .X. ( X .X. Y ) ) ) $=
+      ( wcel cfv co wceq asclmul1 syl3anc casa w3a wa cvsca simpl simpr1 simpr3
+      eqid oveq2d assaassr eqtrd crg assaring syl simpr2 ringcl eqtr4d ) GUAOZB
+      EOZHFOZIFOZUBZUCZHBAPZICQZCQZBHICQZGUDPZQZVDVGCQZVCVFHBIVHQZCQVIVCVEVKHCV
+      CURUSVAVEVKRURVBUEZURUSUTVAUFZURUSUTVAUGZABVHCDEFGIJKLMNVHUHZSTUIBEVHCDFG
+      HIMKLVONUJUKVCURUSVGFOZVJVIRVLVMVCGULOZUTVAVPVCURVQVLGUMUNURUSUTVAUOVNFGC
+      HIMNUPTABVHCDEFGVGJKLMNVOSTUQ $.
+  $}
+
+  ${
+    asclmul32.a $e |- A = ( algSc ` W ) $.
+    asclmul32.f $e |- F = ( Scalar ` W ) $.
+    asclmul32.k $e |- K = ( Base ` F ) $.
+    asclmul32.v $e |- V = ( Base ` W ) $.
+    asclmul32.t $e |- .X. = ( .r ` W ) $.
+    $( A lifted scalar can be moved to the end of a product in an
+       associative algebra.  Compare ~ asclmulcom .  Ported from theorem
+       "Algebra.right__comm" in Lean's Mathlib (Mathlib.Algebra.Algebra.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asclmul32 $p |- ( ( W e. AssAlg /\ ( R e. K /\ X e. V /\ Y e. V ) ) ->
+        ( ( X .X. ( A ` R ) ) .X. Y ) = ( ( X .X. Y ) .X. ( A ` R ) ) ) $=
+      ( wcel cfv co wceq asclmul2 syl3anc casa w3a wa cvsca simpl simpr1 simpr2
+      eqid oveq1d assaass eqtrd crg assaring syl simpr3 ringcl eqtr4d ) GUAOZBE
+      OZHFOZIFOZUBZUCZHBAPZCQZICQZBHICQZGUDPZQZVGVDCQZVCVFBHVHQZICQVIVCVEVKICVC
+      URUSUTVEVKRURVBUEZURUSUTVAUFZURUSUTVAUGZABVHCDEFGHJKLMNVHUHZSTUIBEVHCDFGH
+      IMKLVONUJUKVCURUSVGFOZVJVIRVLVMVCGULOZUTVAVPVCURVQVLGUMUNVNURUSUTVAUOFGCH
+      IMNUPTABVHCDEFGVGJKLMNVOSTUQ $.
+  $}
+
+  ${
+    ascladd.a $e |- A = ( algSc ` W ) $.
+    ascladd.f $e |- F = ( Scalar ` W ) $.
+    ascladd.k $e |- K = ( Base ` F ) $.
+    ascladd.p $e |- .+ = ( +g ` F ) $.
+    ascladd.q $e |- .+^ = ( +g ` W ) $.
+    ascladd.lw $e |- ( ph -> W e. LMod ) $.
+    ascladd.rw $e |- ( ph -> W e. Ring ) $.
+    ascladd.r $e |- ( ph -> R e. K ) $.
+    ascladd.s $e |- ( ph -> S e. K ) $.
+    $( The algebra scalar lifting function maps a sum to the sum of the
+       lifted scalars.  Compare ~ asclghm .  Ported from theorem
+       "algebraMap.coe__add" in Lean's Mathlib (Mathlib.Algebra.Algebra.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ascladd $p |- ( ph -> ( A ` ( R .+ S ) ) = ( ( A ` R ) .+^ ( A ` S ) )
+        ) $=
+      ( co wcel cghm cfv wceq asclghm ghmlin syl3anc ) ABGIUASTEHTFHTEFCSBUBEBU
+      BFBUBDSUCABGIJKPOUDQRCDGIEBFHLMNUEUF $.
+  $}
+
+  ${
+    asclsub.a $e |- A = ( algSc ` W ) $.
+    asclsub.f $e |- F = ( Scalar ` W ) $.
+    asclsub.k $e |- K = ( Base ` F ) $.
+    asclsub.ms $e |- .- = ( -g ` F ) $.
+    asclsub.n $e |- N = ( -g ` W ) $.
+    asclsub.lw $e |- ( ph -> W e. LMod ) $.
+    asclsub.rw $e |- ( ph -> W e. Ring ) $.
+    asclsub.r $e |- ( ph -> R e. K ) $.
+    asclsub.s $e |- ( ph -> S e. K ) $.
+    $( The algebra scalar lifting function maps a difference to the
+       difference of the lifted scalars.  Compare ~ asclinvg .  Ported from
+       theorem "algebraMap.coe__sub" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    asclsub $p |- ( ph -> ( A ` ( R .- S ) ) = ( ( A ` R ) N ( A ` S ) ) )
+        $=
+      ( co wcel cghm cfv wceq asclghm ghmsub syl3anc ) ABEIUASTCFTDFTCDGSBUBCBU
+      BDBUBHSUCABEIJKPOUDQRFEICBGHDLMNUEUF $.
+  $}
+
+  ${
+    asclexp.a $e |- A = ( algSc ` W ) $.
+    asclexp.f $e |- F = ( Scalar ` W ) $.
+    asclexp.k $e |- K = ( Base ` F ) $.
+    asclexp.e $e |- .^ = ( .g ` ( mulGrp ` W ) ) $.
+    asclexp.d $e |- .* = ( .g ` ( mulGrp ` F ) ) $.
+    $( The algebra scalar lifting function maps a power of a scalar to the
+       power of the lifted scalar.  Compare ~ asclmulg .  Ported from theorem
+       "algebraMap.coe__pow" in Lean's Mathlib (Mathlib.Algebra.Algebra.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asclexp $p |- ( ( W e. AssAlg /\ N e. NN0 /\ X e. K ) -> ( A ` ( N .* X
+        ) ) = ( N .^ ( A ` X ) ) ) $=
+      ( casa wcel cn0 w3a crh co cfv wceq asclrhm 3ad2ant1 simp2 rhmexp syl3anc
+      simp3 ) GNOZFPOZHEOZQACGRSOZUIUJFHDSATFHATBSUAUHUIUKUJACGIJUBUCUHUIUJUDUH
+      UIUJUGHCGBDAFEKMLUEUF $.
+  $}
+
+  ${
+    asclzrh.a $e |- A = ( algSc ` W ) $.
+    asclzrh.f $e |- F = ( Scalar ` W ) $.
+    asclzrh.k $e |- K = ( Base ` F ) $.
+    asclzrh.l $e |- L = ( ZRHom ` F ) $.
+    asclzrh.z $e |- M = ( ZRHom ` W ) $.
+    $( The algebra scalar lifting function maps the image of an integer in
+       the scalar ring to the image of that integer in the algebra.  Stated for
+       integers, which generalizes the Mathlib statement for natural numbers.
+       Ported from theorem "algebraMap.coe__natCast" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    asclzrh $p |- ( ( W e. AssAlg /\ N e. ZZ ) -> ( A ` ( L ` N ) ) = ( M `
+        N ) ) $=
+      ( wcel cz cfv wceq czring crh co syl casa wa ccom wf simpl assasca zrhrhm
+      zringbas rhmf simpr fvco3 syl2anc asclrhm rhmco wb assaring zrhrhmb mpbid
+      crg fveq1d eqtr3d ) GUAMZFNMZUBZFADUCZOZFDOAOZFEOVDNCDUDZVCVFVGPVDDQBRSMZ
+      VHVDBUSMZVIVDVBVJVBVCUEZBGIUFTBDKUGTZNCQBDUHJUITVBVCUJNCFADUKULVDFVEEVDVE
+      QGRSMZVEEPZVDABGRSMZVIVMVDVBVOVKABGHIUMTVLQBGADUNULVDGUSMZVMVNUOVDVBVPVKG
+      UPTGVEELUQTURUTVA $.
+  $}
+
+  ${
+    asclmulsubcom.a $e |- A = ( algSc ` W ) $.
+    asclmulsubcom.f $e |- F = ( Scalar ` W ) $.
+    asclmulsubcom.k $e |- K = ( Base ` F ) $.
+    asclmulsubcom.v $e |- V = ( Base ` W ) $.
+    asclmulsubcom.t $e |- .X. = ( .r ` W ) $.
+    asclmulsubcom.m $e |- .- = ( -g ` W ) $.
+    $( An element of an associative algebra commutes with its difference
+       from a lifted scalar.  Compare ~ asclmulcom .  Ported from theorem
+       "Algebra.mul__sub__algebraMap__commutes" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    asclmulsubcom $p |- ( ( W e. AssAlg /\ R e. K /\ X e. V ) -> ( X .X. (
+        X .- ( A ` R ) ) ) = ( ( X .- ( A ` R ) ) .X. X ) ) $=
+      ( casa wcel w3a syl co cfv crg simp1 assaring simp3 clmod asclf ffvelcdmd
+      assalmod simp2 eqidd asclmulcom eqcomd ringcomsubr ) HPQZBEQZIGQZRZGHCFII
+      BAUAZMONURUOHUBQUOUPUQUCZHUDSZUOUPUQUEZVBUREGBAURAGDEHJKVAURUOHUFQUTHUISL
+      MUGUOUPUQUJUHURIICTUKURUSICTIUSCTABCDEGHIJKLMNULUMUN $.
+  $}
+
+  ${
+    asclmulsubexpcom.a $e |- A = ( algSc ` W ) $.
+    asclmulsubexpcom.f $e |- F = ( Scalar ` W ) $.
+    asclmulsubexpcom.k $e |- K = ( Base ` F ) $.
+    asclmulsubexpcom.v $e |- V = ( Base ` W ) $.
+    asclmulsubexpcom.t $e |- .X. = ( .r ` W ) $.
+    asclmulsubexpcom.m $e |- .- = ( -g ` W ) $.
+    asclmulsubexpcom.e $e |- .^ = ( .g ` ( mulGrp ` W ) ) $.
+    $( An element of an associative algebra commutes with every power of its
+       difference from a lifted scalar.  Compare ~ asclmulsubcom .  Ported from
+       theorem "Algebra.mul__sub__algebraMap__pow__commutes" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    asclmulsubexpcom $p |- ( ( W e. AssAlg /\ ( N e. NN0 /\ R e. K /\ X e.
+        V ) ) -> ( X .X. ( N .^ ( X .- ( A ` R ) ) ) ) = ( ( N .^ ( X .- ( A `
+        R ) ) ) .X. X ) ) $=
+      ( wcel co casa cn0 w3a cfv wceq csn cmgp ccntz csubmnd cmnd wss crg simpl
+      wa assaring eqid ringmgp simpr3 snssd mgpbas cntzsubm syl2anc simpr1 cgrp
+      syl ringgrp clmod assalmod asclf ffvelcdmd grpsubcl syl3anc asclmulsubcom
+      simpr2 eqcomd jca wb mgpplusg elcntzsn mpbird submmulgcl mpbid simprd ) J
+      UASZHUBSZBFSZKISZUCZUNZHKBAUDZGTZDTZKCTZKWLCTZWIWLISZWMWNUEZWIWLKUFZJUGUD
+      ZUHUDZUDZSZWOWPUNZWIWTWRUIUDSZWEWKWTSZXAWIWRUJSZWQIUKXCWIJULSZXEWIWDXFWDW
+      HUMZJUOVEZJWRWRUPZUQVEWIKIWDWEWFWGURZUSIWQWRWSIJWRXIOUTZWSUPZVAVBWDWEWFWG
+      VCWIXDWKISZWKKCTZKWKCTZUEZUNZWIXMXPWIJVDSZWGWJISXMWIXFXRXHJVFVEXJWIFIBAWI
+      AIEFJLMXHWIWDJVGSXGJVHVENOVIWDWEWFWGVNZVJIJGKWJOQVKVLWIXOXNWIWDWFWGXOXNUE
+      XGXSXJABCEFGIJKLMNOPQVMVLVOVPWIWGXDXQVQXJICWRWKKWSXKJCWRXIPVRZXLVSVEVTWTD
+      WRHWKRWAVLWIWGXAXBVQXJICWRWLKWSXKXTXLVSVEWBWCVO $.
+  $}
+
+  ${
+    asclmul1lmhm.a $e |- A = ( algSc ` W ) $.
+    asclmul1lmhm.c $e |- C = ( algSc ` U ) $.
+    asclmul1lmhm.s $e |- S = ( Scalar ` W ) $.
+    asclmul1lmhm.k $e |- K = ( Base ` S ) $.
+    asclmul1lmhm.v $e |- V = ( Base ` W ) $.
+    asclmul1lmhm.t $e |- .X. = ( .r ` W ) $.
+    asclmul1lmhm.u $e |- .xb = ( .r ` U ) $.
+    asclmul1lmhm.h $e |- ( ph -> F e. ( W LMHom U ) ) $.
+    asclmul1lmhm.w $e |- ( ph -> W e. AssAlg ) $.
+    asclmul1lmhm.wu $e |- ( ph -> U e. AssAlg ) $.
+    asclmul1lmhm.r $e |- ( ph -> R e. K ) $.
+    asclmul1lmhm.x $e |- ( ph -> X e. V ) $.
+    $( A homomorphism of left modules between two associative algebras over
+       the same scalars commutes with multiplication by a lifted scalar on the
+       left.  Ported from theorem "LinearMap.map__algebraMap__mul" in Lean's
+       Mathlib (Mathlib.Algebra.Algebra.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    asclmul1lmhm $p |- ( ph -> ( F ` ( ( A ` R ) .X. X ) ) = ( ( C ` R )
+        .xb ( F ` X ) ) ) $=
+      ( cfv co cvsca casa wcel wceq asclmul1 syl3anc fveq2d clmhm lmhmlin eqtrd
+      eqid csca cbs lmhmsca syl eqtr4di eleqtrrd wf lmhmf ffvelcdmd eqtr4d ) AD
+      BUFMGUGZIUFZDMIUFZHUHUFZUGZDCUFVKFUGZAVJDMLUHUFZUGZIUFZVMAVIVPIALUIUJDJUJ
+      ZMKUJZVIVPUKUBUDUEBDVOGEJKLMNPQRSVOURZULUMUNAILHUOUGUJZVRVSVQVMUKUAUDUEJL
+      HVOVLKIEDMPQRVTVLURZUPUMUQAHUIUJDHUSUFZUTUFZUJVKHUTUFZUJVNVMUKUCADJWDUDAW
+      DEUTUFJAWCEUTAWAWCEUKUALHIEWCPWCURZVAVBUNQVCVDAKWEMIAWAKWEIVEUAKWELHIRWEU
+      RZVFVBUEVGCDVLFWCWDWEHVKOWFWDURWGTWBULUMVH $.
+  $}
+
+  ${
+    asclmul2lmhm.a $e |- A = ( algSc ` W ) $.
+    asclmul2lmhm.c $e |- C = ( algSc ` U ) $.
+    asclmul2lmhm.s $e |- S = ( Scalar ` W ) $.
+    asclmul2lmhm.k $e |- K = ( Base ` S ) $.
+    asclmul2lmhm.v $e |- V = ( Base ` W ) $.
+    asclmul2lmhm.t $e |- .X. = ( .r ` W ) $.
+    asclmul2lmhm.u $e |- .xb = ( .r ` U ) $.
+    asclmul2lmhm.h $e |- ( ph -> F e. ( W LMHom U ) ) $.
+    asclmul2lmhm.w $e |- ( ph -> W e. AssAlg ) $.
+    asclmul2lmhm.wu $e |- ( ph -> U e. AssAlg ) $.
+    asclmul2lmhm.r $e |- ( ph -> R e. K ) $.
+    asclmul2lmhm.x $e |- ( ph -> X e. V ) $.
+    $( A homomorphism of left modules between two associative algebras over
+       the same scalars commutes with multiplication by a lifted scalar on the
+       right.  Ported from theorem "LinearMap.map__mul__algebraMap" in Lean's
+       Mathlib (Mathlib.Algebra.Algebra.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    asclmul2lmhm $p |- ( ph -> ( F ` ( X .X. ( A ` R ) ) ) = ( ( F ` X )
+        .xb ( C ` R ) ) ) $=
+      ( cfv co cvsca casa wcel wceq asclmul2 syl3anc fveq2d clmhm lmhmlin eqtrd
+      eqid csca cbs lmhmsca syl eqtr4di eleqtrrd wf lmhmf ffvelcdmd eqtr4d ) AM
+      DBUFGUGZIUFZDMIUFZHUHUFZUGZVKDCUFFUGZAVJDMLUHUFZUGZIUFZVMAVIVPIALUIUJDJUJ
+      ZMKUJZVIVPUKUBUDUEBDVOGEJKLMNPQRSVOURZULUMUNAILHUOUGUJZVRVSVQVMUKUAUDUEJL
+      HVOVLKIEDMPQRVTVLURZUPUMUQAHUIUJDHUSUFZUTUFZUJVKHUTUFZUJVNVMUKUCADJWDUDAW
+      DEUTUFJAWCEUTAWAWCEUKUALHIEWCPWCURZVAVBUNQVCVDAKWEMIAWAKWEIVEUAKWELHIRWEU
+      RZVFVBUEVGCDVLFWCWDWEHVKOWFWDURWGTWBULUMVH $.
+  $}
+
+  ${
     $d x y z G $.  $d x y z W $.
     zlmassa.w $e |- W = ( ZMod ` G ) $.
     $( The ` ZZ ` -module operation turns a ring into an associative algebra

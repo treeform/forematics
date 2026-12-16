@@ -279689,6 +279689,95 @@ $)
   $}
 
   ${
+    gsumsubrgcl.z $e |- .0. = ( 0g ` R ) $.
+    gsumsubrgcl.a $e |- ( ph -> A e. V ) $.
+    gsumsubrgcl.s $e |- ( ph -> S e. ( SubRing ` R ) ) $.
+    gsumsubrgcl.f $e |- ( ph -> F : A --> S ) $.
+    gsumsubrgcl.w $e |- ( ph -> F finSupp .0. ) $.
+    $( A finite sum of elements of a subring belongs to the subring.  Ring
+       version of ~ gsumsubgcl .  Ported from theorem "Subring.sum__mem" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Subring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumsubrgcl $p |- ( ph -> ( R gsum F ) e. S ) $=
+      ( crg wcel cabl csubrg cfv subrgrcl syl ringabl subrgsubg gsumsubgcl
+      csubg ) ABDECFGHACMNZCONADCPQNZUDJDCRSCTSIAUEDCUCQNJDCUASKLUB $.
+  $}
+
+  ${
+    gsumsubrgmcl.m $e |- M = ( mulGrp ` R ) $.
+    gsumsubrgmcl.u $e |- .1. = ( 1r ` R ) $.
+    gsumsubrgmcl.r $e |- ( ph -> R e. CRing ) $.
+    gsumsubrgmcl.a $e |- ( ph -> A e. V ) $.
+    gsumsubrgmcl.s $e |- ( ph -> S e. ( SubRing ` R ) ) $.
+    gsumsubrgmcl.f $e |- ( ph -> F : A --> S ) $.
+    gsumsubrgmcl.w $e |- ( ph -> F finSupp .1. ) $.
+    $( A finite product of elements of a subring of a commutative ring
+       belongs to the subring.  The product is a group sum in the
+       multiplicative monoid ` M ` .  Ported from theorem "Subring.prod__mem"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Subring.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumsubrgmcl $p |- ( ph -> ( M gsum F ) e. S ) $=
+      ( ringidval ccrg wcel syl cfv crngmgp csubrg csubmnd subrgsubm gsumsubmcl
+      ccmn ) ABDFGHECEGIJPACQRGUFRKCGIUASLADCUBTRDGUCTRMDCGIUDSNOUE $.
+  $}
+
+  ${
+    gsumrhm.b $e |- B = ( Base ` R ) $.
+    gsumrhm.z $e |- .0. = ( 0g ` R ) $.
+    gsumrhm.a $e |- ( ph -> A e. V ) $.
+    gsumrhm.k $e |- ( ph -> K e. ( R RingHom S ) ) $.
+    gsumrhm.f $e |- ( ph -> F : A --> B ) $.
+    gsumrhm.w $e |- ( ph -> F finSupp .0. ) $.
+    $( A ring homomorphism maps a finite sum to the sum of the images.  Ring
+       version of ~ gsummhm .  Ported from theorem "map__sum" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumrhm $p |- ( ph -> ( S gsum ( K o. F ) ) = ( K ` ( R gsum F ) ) ) $=
+      ( crg wcel ccmn co syl crh rhmrcl1 ringcmn cmnd rhmrcl2 ringmnd cghm cmhm
+      rhmghm ghmmhm gsummhm ) ABCFDEGHIJKADPQZDRQAGDEUASQZULMDEGUBTDUCTAEPQZEUD
+      QAUMUNMDEGUETEUFTLAGDEUGSQZGDEUHSQAUMUOMDEGUITDEGUJTNOUK $.
+  $}
+
+  ${
+    gsumrhmmgp.m $e |- M = ( mulGrp ` R ) $.
+    gsumrhmmgp.n $e |- N = ( mulGrp ` S ) $.
+    gsumrhmmgp.b $e |- B = ( Base ` R ) $.
+    gsumrhmmgp.u $e |- .1. = ( 1r ` R ) $.
+    gsumrhmmgp.r $e |- ( ph -> R e. CRing ) $.
+    gsumrhmmgp.a $e |- ( ph -> A e. V ) $.
+    gsumrhmmgp.k $e |- ( ph -> K e. ( R RingHom S ) ) $.
+    gsumrhmmgp.f $e |- ( ph -> F : A --> B ) $.
+    gsumrhmmgp.w $e |- ( ph -> F finSupp .1. ) $.
+    $( A ring homomorphism from a commutative ring maps a finite product to
+       the product of the images.  The products are group sums in the
+       multiplicative monoids ` M ` and ` N ` .  Ported from theorem
+       "map__prod" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumrhmmgp $p |- ( ph -> ( N gsum ( K o. F ) ) = ( K ` ( M gsum F ) ) )
+        $=
+      ( mgpbas ringidval ccrg wcel ccmn crngmgp syl crg cmnd co rhmrcl2 ringmgp
+      crh cmhm rhmmhm gsummhm ) ABCGIJHKFCDILNUADFILOUBADUCUDIUEUDPDILUFUGAEUHU
+      DZJUIUDAHDEUMUJUDZUQRDEHUKUGEJMULUGQAURHIJUNUJUDRDEHIJLMUOUGSTUP $.
+  $}
+
+  ${
     $d x y z A $.  $d x y z .|| $.  $d x y E $.  $d x y z R $.  $d z S $.
     subrgdvds.1 $e |- S = ( R |`s A ) $.
     subrgdvds.2 $e |- .|| = ( ||r ` R ) $.

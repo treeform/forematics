@@ -272565,6 +272565,231 @@ $)
   $}
 
   ${
+    ringcomaddr.b $e |- B = ( Base ` R ) $.
+    ringcomaddr.p $e |- .+ = ( +g ` R ) $.
+    ringcomaddr.t $e |- .x. = ( .r ` R ) $.
+    ringcomaddr.r $e |- ( ph -> R e. Ring ) $.
+    ringcomaddr.x $e |- ( ph -> X e. B ) $.
+    ringcomaddr.y $e |- ( ph -> Y e. B ) $.
+    ringcomaddr.z $e |- ( ph -> Z e. B ) $.
+    ringcomaddr.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    ringcomaddr.xz $e |- ( ph -> ( X .x. Z ) = ( Z .x. X ) ) $.
+    $( An element of a ring that commutes with two elements commutes with
+       their sum.  Ported from theorem "Commute.add__right" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomaddr $p |- ( ph -> ( X .x. ( Y .+ Z ) ) = ( ( Y .+ Z ) .x. X ) )
+        $=
+      ( co ringdid oveq12d eqtrd ringdird eqtr4d ) AFGHCRZERZGFERZHFERZCRZUDFER
+      AUEFGERZFHERZCRUHABCDEFGHIJKLMNOSAUIUFUJUGCPQTUAABCDEGHFIJKLNOMUBUC $.
+  $}
+
+  ${
+    ringcomaddl.b $e |- B = ( Base ` R ) $.
+    ringcomaddl.p $e |- .+ = ( +g ` R ) $.
+    ringcomaddl.t $e |- .x. = ( .r ` R ) $.
+    ringcomaddl.r $e |- ( ph -> R e. Ring ) $.
+    ringcomaddl.x $e |- ( ph -> X e. B ) $.
+    ringcomaddl.y $e |- ( ph -> Y e. B ) $.
+    ringcomaddl.z $e |- ( ph -> Z e. B ) $.
+    ringcomaddl.xz $e |- ( ph -> ( X .x. Z ) = ( Z .x. X ) ) $.
+    ringcomaddl.yz $e |- ( ph -> ( Y .x. Z ) = ( Z .x. Y ) ) $.
+    $( A sum of two elements of a ring that commute with an element commutes
+       with that element.  Compare ~ ringcomaddr .  Ported from theorem
+       "Commute.add__left" in Lean's Mathlib (Mathlib.Algebra.Ring.Commute).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomaddl $p |- ( ph -> ( ( X .+ Y ) .x. Z ) = ( Z .x. ( X .+ Y ) ) )
+        $=
+      ( co ringdird oveq12d eqtrd ringdid eqtr4d ) AFGCRZHERZHFERZHGERZCRZHUDER
+      AUEFHERZGHERZCRUHABCDEFGHIJKLMNOSAUIUFUJUGCPQTUAABCDEHFGIJKLOMNUBUC $.
+  $}
+
+  ${
+    ringcomsubr.b $e |- B = ( Base ` R ) $.
+    ringcomsubr.m $e |- .- = ( -g ` R ) $.
+    ringcomsubr.t $e |- .x. = ( .r ` R ) $.
+    ringcomsubr.r $e |- ( ph -> R e. Ring ) $.
+    ringcomsubr.x $e |- ( ph -> X e. B ) $.
+    ringcomsubr.y $e |- ( ph -> Y e. B ) $.
+    ringcomsubr.z $e |- ( ph -> Z e. B ) $.
+    ringcomsubr.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    ringcomsubr.xz $e |- ( ph -> ( X .x. Z ) = ( Z .x. X ) ) $.
+    $( An element of a ring that commutes with two elements commutes with
+       their difference.  Compare ~ ringcomaddr .  Ported from theorem
+       "Commute.sub__right" in Lean's Mathlib (Mathlib.Algebra.Ring.Commute).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomsubr $p |- ( ph -> ( X .x. ( Y .- Z ) ) = ( ( Y .- Z ) .x. X ) )
+        $=
+      ( co ringsubdi oveq12d eqtrd ringsubdir eqtr4d ) AFGHERZDRZGFDRZHFDRZERZU
+      DFDRAUEFGDRZFHDRZERUHABCDEFGHIKJLMNOSAUIUFUJUGEPQTUAABCDEGHFIKJLNOMUBUC
+      $.
+  $}
+
+  ${
+    ringcomsubl.b $e |- B = ( Base ` R ) $.
+    ringcomsubl.m $e |- .- = ( -g ` R ) $.
+    ringcomsubl.t $e |- .x. = ( .r ` R ) $.
+    ringcomsubl.r $e |- ( ph -> R e. Ring ) $.
+    ringcomsubl.x $e |- ( ph -> X e. B ) $.
+    ringcomsubl.y $e |- ( ph -> Y e. B ) $.
+    ringcomsubl.z $e |- ( ph -> Z e. B ) $.
+    ringcomsubl.xz $e |- ( ph -> ( X .x. Z ) = ( Z .x. X ) ) $.
+    ringcomsubl.yz $e |- ( ph -> ( Y .x. Z ) = ( Z .x. Y ) ) $.
+    $( A difference of two elements of a ring that commute with an element
+       commutes with that element.  Compare ~ ringcomaddl .  Ported from
+       theorem "Commute.sub__left" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomsubl $p |- ( ph -> ( ( X .- Y ) .x. Z ) = ( Z .x. ( X .- Y ) ) )
+        $=
+      ( co ringsubdir oveq12d eqtrd ringsubdi eqtr4d ) AFGERZHDRZHFDRZHGDRZERZH
+      UDDRAUEFHDRZGHDRZERUHABCDEFGHIKJLMNOSAUIUFUJUGEPQTUAABCDEHFGIKJLOMNUBUC
+      $.
+  $}
+
+  ${
+    ringcomnegr.b $e |- B = ( Base ` R ) $.
+    ringcomnegr.t $e |- .x. = ( .r ` R ) $.
+    ringcomnegr.n $e |- N = ( invg ` R ) $.
+    ringcomnegr.r $e |- ( ph -> R e. Ring ) $.
+    ringcomnegr.x $e |- ( ph -> X e. B ) $.
+    ringcomnegr.y $e |- ( ph -> Y e. B ) $.
+    ringcomnegr.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( An element of a ring that commutes with another element commutes with
+       its negative.  Ported from theorem "Commute.neg__right" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Commute).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomnegr $p |- ( ph -> ( X .x. ( N ` Y ) ) = ( ( N ` Y ) .x. X ) )
+        $=
+      ( cfv co ringmneg2 fveq2d eqtrd ringmneg1 eqtr4d ) AFGEOZDPZGFDPZEOZUBFDP
+      AUCFGDPZEOUEABCDEFGHIJKLMQAUFUDENRSABCDEGFHIJKMLTUA $.
+  $}
+
+  ${
+    ringcomnegl.b $e |- B = ( Base ` R ) $.
+    ringcomnegl.t $e |- .x. = ( .r ` R ) $.
+    ringcomnegl.n $e |- N = ( invg ` R ) $.
+    ringcomnegl.r $e |- ( ph -> R e. Ring ) $.
+    ringcomnegl.x $e |- ( ph -> X e. B ) $.
+    ringcomnegl.y $e |- ( ph -> Y e. B ) $.
+    ringcomnegl.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( The negative of an element of a ring that commutes with another
+       element commutes with that element.  Compare ~ ringcomnegr .  Ported
+       from theorem "Commute.neg__left" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomnegl $p |- ( ph -> ( ( N ` X ) .x. Y ) = ( Y .x. ( N ` X ) ) )
+        $=
+      ( cfv co ringmneg1 fveq2d eqtrd ringmneg2 eqtr4d ) AFEOZGDPZGFDPZEOZGUBDP
+      AUCFGDPZEOUEABCDEFGHIJKLMQAUFUDENRSABCDEGFHIJKMLTUA $.
+  $}
+
+  ${
+    ringcomnegrb.b $e |- B = ( Base ` R ) $.
+    ringcomnegrb.t $e |- .x. = ( .r ` R ) $.
+    ringcomnegrb.n $e |- N = ( invg ` R ) $.
+    ringcomnegrb.r $e |- ( ph -> R e. Ring ) $.
+    ringcomnegrb.x $e |- ( ph -> X e. B ) $.
+    ringcomnegrb.y $e |- ( ph -> Y e. B ) $.
+    $( An element of a ring commutes with the negative of another element
+       iff it commutes with that element.  Compare ~ ringcomnegr .  Ported from
+       theorem "Commute.neg__right__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomnegrb $p |- ( ph -> ( ( X .x. ( N ` Y ) ) = ( ( N ` Y ) .x. X )
+        <-> ( X .x. Y ) = ( Y .x. X ) ) ) $=
+      ( cfv co wceq ringmneg2 ringmneg1 eqeq12d ringcld ringgrpd grpinv11 bitrd
+      ) AFGENZDOZUDFDOZPFGDOZENZGFDOZENZPUGUIPAUEUHUFUJABCDEFGHIJKLMQABCDEGFHIJ
+      KMLRSABCEUGUIHJACKUAABCDFGHIKLMTABCDGFHIKMLTUBUC $.
+  $}
+
+  ${
+    ringcomneglb.b $e |- B = ( Base ` R ) $.
+    ringcomneglb.t $e |- .x. = ( .r ` R ) $.
+    ringcomneglb.n $e |- N = ( invg ` R ) $.
+    ringcomneglb.r $e |- ( ph -> R e. Ring ) $.
+    ringcomneglb.x $e |- ( ph -> X e. B ) $.
+    ringcomneglb.y $e |- ( ph -> Y e. B ) $.
+    $( The negative of an element of a ring commutes with another element
+       iff the element commutes with it.  Compare ~ ringcomnegl .  Ported from
+       theorem "Commute.neg__left__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomneglb $p |- ( ph -> ( ( ( N ` X ) .x. Y ) = ( Y .x. ( N ` X ) )
+        <-> ( X .x. Y ) = ( Y .x. X ) ) ) $=
+      ( cfv co wceq ringmneg1 ringmneg2 eqeq12d ringcld ringgrpd grpinv11 bitrd
+      ) AFENZGDOZGUDDOZPFGDOZENZGFDOZENZPUGUIPAUEUHUFUJABCDEFGHIJKLMQABCDEGFHIJ
+      KMLRSABCEUGUIHJACKUAABCDFGHIKLMTABCDGFHIKMLTUBUC $.
+  $}
+
+  ${
+    ringcomneg1r.b $e |- B = ( Base ` R ) $.
+    ringcomneg1r.t $e |- .x. = ( .r ` R ) $.
+    ringcomneg1r.o $e |- .1. = ( 1r ` R ) $.
+    ringcomneg1r.n $e |- N = ( invg ` R ) $.
+    ringcomneg1r.r $e |- ( ph -> R e. Ring ) $.
+    ringcomneg1r.x $e |- ( ph -> X e. B ) $.
+    $( Every element of a ring commutes with the negative of the ring unity.
+       Ported from theorem "Commute.neg__one__right" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringcomneg1r $p |- ( ph -> ( X .x. ( N ` .1. ) ) = ( ( N ` .1. ) .x. X
+        ) ) $=
+      ( cfv co ringnegr ringnegl eqtr4d ) AGEFNZDOGFNSGDOABCDEFGHIJKLMPABCDEFGH
+      IJKLMQR $.
+  $}
+
+  ${
+    ringcomneg1l.b $e |- B = ( Base ` R ) $.
+    ringcomneg1l.t $e |- .x. = ( .r ` R ) $.
+    ringcomneg1l.o $e |- .1. = ( 1r ` R ) $.
+    ringcomneg1l.n $e |- N = ( invg ` R ) $.
+    ringcomneg1l.r $e |- ( ph -> R e. Ring ) $.
+    ringcomneg1l.x $e |- ( ph -> X e. B ) $.
+    $( The negative of the ring unity commutes with every element of a ring.
+       Compare ~ ringcomneg1r .  Ported from theorem "Commute.neg__one__left"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Commute).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ringcomneg1l $p |- ( ph -> ( ( N ` .1. ) .x. X ) = ( X .x. ( N ` .1. )
+        ) ) $=
+      ( cfv co ringnegl ringnegr eqtr4d ) AEFNZGDOGFNGSDOABCDEFGHIJKLMPABCDEFGH
+      IJKLMQR $.
+  $}
+
+  ${
     $d x y B $.  $d x y R $.  $d x y .x. $.  $d x y .X. $.  $d x y X $.
     $d x N $.  $d x y Y $.
     mulgass2.b $e |- B = ( Base ` R ) $.

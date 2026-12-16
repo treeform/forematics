@@ -355924,6 +355924,253 @@ $)
   $}
 
   ${
+    hmeocnvcnv.1 $e |- X = U. J $.
+    hmeocnvcnv.2 $e |- Y = U. K $.
+    $( The converse of the converse of a homeomorphism is itself.  Compare ~
+       hmeocnv .  Ported from theorem "Homeomorph.symm__symm" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocnvcnv $p |- ( F e. ( J Homeo K ) -> `' `' F = F ) $=
+      ( chmeo co wcel wrel ccnv wceq wf1o hmeof1o f1orel syl dfrel2 sylib ) ABC
+      HIJZAKZALLAMTDEANUAABCDEFGODEAPQARS $.
+  $}
+
+  ${
+    hmeocnvfv1.1 $e |- X = U. J $.
+    hmeocnvfv1.2 $e |- Y = U. K $.
+    $( The converse of a homeomorphism undoes it.  Compare ~ f1ocnvfv1 .
+       Ported from theorem "Homeomorph.symm__apply__apply" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocnvfv1 $p |- ( ( F e. ( J Homeo K ) /\ A e. X ) -> ( `' F ` ( F ` A
+        ) ) = A ) $=
+      ( chmeo co wcel wf1o cfv ccnv wceq hmeof1o f1ocnvfv1 sylan ) BCDIJKEFBLAE
+      KABMBNMAOBCDEFGHPEFABQR $.
+  $}
+
+  ${
+    hmeocnvfv2.1 $e |- X = U. J $.
+    hmeocnvfv2.2 $e |- Y = U. K $.
+    $( A homeomorphism undoes its converse.  Compare ~ f1ocnvfv2 .  Ported
+       from theorem "Homeomorph.apply__symm__apply" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocnvfv2 $p |- ( ( F e. ( J Homeo K ) /\ A e. Y ) -> ( F ` ( `' F ` A
+        ) ) = A ) $=
+      ( chmeo co wcel wf1o ccnv cfv wceq hmeof1o f1ocnvfv2 sylan ) BCDIJKEFBLAF
+      KABMNBNAOBCDEFGHPEFABQR $.
+  $}
+
+  ${
+    hmeoimacnv.1 $e |- X = U. J $.
+    hmeoimacnv.2 $e |- Y = U. K $.
+    $( The image under a homeomorphism of the preimage of a set of the
+       target is the set.  Compare ~ foimacnv .  Ported from theorem
+       "Homeomorph.image__preimage" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeoimacnv $p |- ( ( F e. ( J Homeo K ) /\ A C_ Y ) -> ( F " ( `' F " A
+        ) ) = A ) $=
+      ( chmeo co wcel wfo wss ccnv cima wceq wf1o hmeof1o f1ofo syl foimacnv
+      sylan ) BCDIJKZEFBLZAFMBBNAOOAPUCEFBQUDBCDEFGHREFBSTEFABUAUB $.
+  $}
+
+  ${
+    hmeocnvima.1 $e |- X = U. J $.
+    hmeocnvima.2 $e |- Y = U. K $.
+    $( The preimage under a homeomorphism of the image of a set of the
+       source is the set.  Compare ~ f1imacnv .  Ported from theorem
+       "Homeomorph.preimage__image" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocnvima $p |- ( ( F e. ( J Homeo K ) /\ A C_ X ) -> ( `' F " ( F " A
+        ) ) = A ) $=
+      ( chmeo co wcel wf1 wss ccnv cima wceq wf1o hmeof1o f1of1 syl f1imacnv
+      sylan ) BCDIJKZEFBLZAEMBNBAOOAPUCEFBQUDBCDEFGHREFBSTEFABUAUB $.
+  $}
+
+  ${
+    hmeoimadif.1 $e |- X = U. J $.
+    hmeoimadif.2 $e |- Y = U. K $.
+    $( A homeomorphism maps the complement of a set to the complement of its
+       image.  Compare ~ imadif .  Ported from theorem
+       "Homeomorph.image__compl" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeoimadif $p |- ( F e. ( J Homeo K ) -> ( F " ( X \ A ) ) = ( Y \ ( F
+        " A ) ) ) $=
+      ( chmeo co wcel cdif cima ccnv wfun wceq wfo wf1o wa syl hmeof1o difeq1d
+      dff1o3 sylib simprd imadif simpld foima eqtrd ) BCDIJKZBEALMZBEMZBAMZLZFU
+      MLUJBNOZUKUNPUJEFBQZUOUJEFBRUPUOSBCDEFGHUAEFBUCUDZUEEABUFTUJULFUMUJUPULFP
+      UJUPUOUQUGEFBUHTUBUI $.
+  $}
+
+  ${
+    hmeocnco1.1 $e |- X = U. J $.
+    hmeocnco1.2 $e |- Y = U. K $.
+    $( A function followed by a homeomorphism is continuous iff the function
+       is.  Compare ~ cnco .  Ported from theorem
+       "Homeomorph.comp__continuous__iff" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocnco1 $p |- ( ( F e. ( J Homeo K ) /\ G : Z --> X ) -> ( ( F o. G )
+        e. ( L Cn K ) <-> G e. ( L Cn J ) ) ) $=
+      ( co wcel wa ccom ccn wceq syl adantr simpr ad2antrr chmeo ccnv coass cid
+      wf cres wf1o hmeof1o f1ococnv1 fcoi2 eqtrd eqtr3id hmeocnvcn cnco syl2anc
+      coeq1d eqeltrrd ex hmeocn impbid ) ACDUAKLZHFBUEZMZABNZEDOKLZBECOKZLZVCVE
+      VGVCVEMZAUBZVDNZBVFVCVJBPVEVCVJVIANZBNZBVIABUCVCVLUDFUFZBNZBVAVLVNPVBVAVK
+      VMBVAFGAUGVKVMPACDFGIJUHFGAUIQUPRVCVBVNBPVAVBSHFBUJQUKULRVHVEVIDCOKLZVJVF
+      LVCVESVAVOVBVEACDUMTVDVIEDCUNUOUQURVCVGVEVCVGMVGACDOKLZVEVCVGSVAVPVBVGACD
+      USTBAECDUNUOURUT $.
+  $}
+
+  ${
+    hmeocnco2.1 $e |- X = U. J $.
+    hmeocnco2.2 $e |- Y = U. K $.
+    $( A homeomorphism followed by a function is continuous iff the function
+       is.  Compare ~ hmeocnco1 .  Ported from theorem
+       "Homeomorph.comp__continuous__iff'" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocnco2 $p |- ( ( F e. ( J Homeo K ) /\ G : Y --> Z ) -> ( ( G o. F )
+        e. ( J Cn L ) <-> G e. ( K Cn L ) ) ) $=
+      ( co wcel wa ccom ccn wceq syl adantr simpr ad2antrr chmeo ccnv coass cid
+      wf cres wf1o hmeof1o f1ococnv2 coeq2d fcoi1 eqtrid hmeocnvcn cnco syl2anc
+      eqtrd eqeltrrd ex hmeocn impbid ) ACDUAKLZGHBUEZMZBANZCEOKLZBDEOKZLZVCVEV
+      GVCVEMZVDAUBZNZBVFVCVJBPVEVCVJBAVINZNZBBAVIUCVCVLBUDGUFZNZBVAVLVNPVBVAVKV
+      MBVAFGAUGVKVMPACDFGIJUHFGAUIQUJRVCVBVNBPVAVBSGHBUKQUPULRVHVIDCOKLZVEVJVFL
+      VAVOVBVEACDUMTVCVESVIVDDCEUNUOUQURVCVGVEVCVGMACDOKLZVGVEVAVPVBVGACDUSTVCV
+      GSABCDEUNUOURUT $.
+  $}
+
+  ${
+    hmeocmp.1 $e |- X = U. J $.
+    $( A subspace is compact iff its image under a homeomorphism is.
+       Compare ~ cmphmph and ~ hmeores .  Ported from theorem
+       "Homeomorph.isCompact__image" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Lemmas).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocmp $p |- ( ( F e. ( J Homeo K ) /\ A C_ X ) -> ( ( J |`t A ) e.
+        Comp <-> ( K |`t ( F " A ) ) e. Comp ) ) $=
+      ( chmeo co wcel wss wa crest ccmp cima chmph wbr wi cres syl cmphmph
+      hmeores hmphi hmphsym impbid ) BCDGHIAEJKZCALHZMIZDBANLHZMIZUEUFUHOPZUGUI
+      QUEBARZUFUHGHIUJBCDEAFUAUKUFUHUBSZUFUHTSUEUHUFOPZUIUGQUEUJUMULUFUHUCSUHUF
+      TSUD $.
+  $}
+
+  ${
+    hmeocnvcmp.1 $e |- Y = U. K $.
+    $( A subspace of the target of a homeomorphism is compact iff its
+       preimage is.  Compare ~ hmeocmp .  Ported from theorem
+       "Homeomorph.isCompact__preimage" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Lemmas).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocnvcmp $p |- ( ( F e. ( J Homeo K ) /\ A C_ Y ) -> ( ( J |`t ( `' F
+        " A ) ) e. Comp <-> ( K |`t A ) e. Comp ) ) $=
+      ( chmeo co wcel wss wa crest ccmp ccnv cima hmeocnv hmeocmp sylan bicomd
+      wb ) BCDGHIZAEJZKDALHMIZCBNZAOLHMIZUAUDDCGHIUBUCUETBCDPAUDDCEFQRS $.
+  $}
+
+  ${
+    hmeoconn.1 $e |- X = U. J $.
+    $( A subspace is connected iff its image under a homeomorphism is.
+       Compare ~ connhmph and ~ hmeores .  Ported from theorem
+       "Homeomorph.isPreconnected__image" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Lemmas).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeoconn $p |- ( ( F e. ( J Homeo K ) /\ A C_ X ) -> ( ( J |`t A ) e.
+        Conn <-> ( K |`t ( F " A ) ) e. Conn ) ) $=
+      ( chmeo co wcel wss wa crest cconn cima chmph wbr wi cres syl connhmph
+      hmeores hmphi hmphsym impbid ) BCDGHIAEJKZCALHZMIZDBANLHZMIZUEUFUHOPZUGUI
+      QUEBARZUFUHGHIUJBCDEAFUAUKUFUHUBSZUFUHTSUEUHUFOPZUIUGQUEUJUMULUFUHUCSUHUF
+      TSUD $.
+  $}
+
+  ${
+    hmeocnvconn.1 $e |- Y = U. K $.
+    $( A subspace of the target of a homeomorphism is connected iff its
+       preimage is.  Compare ~ hmeoconn .  Ported from theorem
+       "Homeomorph.isPreconnected__preimage" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Lemmas).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeocnvconn $p |- ( ( F e. ( J Homeo K ) /\ A C_ Y ) -> ( ( J |`t ( `'
+        F " A ) ) e. Conn <-> ( K |`t A ) e. Conn ) ) $=
+      ( chmeo co wcel wa crest cconn ccnv cima wb hmeocnv hmeoconn sylan bicomd
+      wss ) BCDGHIZAETZJDAKHLIZCBMZANKHLIZUAUDDCGHIUBUCUEOBCDPAUDDCEFQRS $.
+  $}
+
+  ${
+    hmeodis.1 $e |- X = U. J $.
+    hmeodis.2 $e |- Y = U. K $.
+    $( The source of a homeomorphism is discrete iff the target is.  Compare
+       ~ hmphdis .  Ported from theorem "Homeomorph.discreteTopology__iff" in
+       Lean's Mathlib (Mathlib.Topology.Homeomorph.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hmeodis $p |- ( F e. ( J Homeo K ) -> ( J = ~P X <-> K = ~P Y ) ) $=
+      ( chmeo co wcel cpw wceq chmph hmphi hmphsym breq2 syl5ibcom hmphdis syl6
+      wbr syl impbid ) ABCHIJZBDKZLZCEKZLZUCUECUDMTZUGUCCBMTZUEUHUCBCMTZUIABCNZ
+      BCOUABUDCMPQDCEGRSUCUGBUFMTZUEUCUJUGULUKCUFBMPQEBDFRSUB $.
+  $}
+
+  ${
+    hmeoindis.1 $e |- X = U. J $.
+    hmeoindis.2 $e |- Y = U. K $.
+    $( The source of a homeomorphism is indiscrete iff the target is.
+       Compare ~ hmphindis .  Ported from theorem
+       "Homeomorph.indiscreteTopology__iff" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hmeoindis $p |- ( F e. ( J Homeo K ) -> ( J = { (/) , X } <-> K = { (/)
+        , Y } ) ) $=
+      ( chmeo co wcel cpr wceq chmph wbr hmphi breq2 syl5ibcom hmphindis syl6
+      c0 hmphsym syl impbid ) ABCHIJZBTDKZLZCTEKZLZUDUFCUEMNZUHUDCBMNZUFUIUDBCM
+      NZUJABCOZBCUAUBBUECMPQDCEGRSUDUHBUGMNZUFUDUKUHUMULCUGBMPQEBDFRSUC $.
+  $}
+
+  ${
     $d x y z F $.  $d x z R $.  $d x y z S $.  $d x z V $.  $d x y z Y $.
     $d x z W $.  $d x z X $.
     ordthmeo.1 $e |- X = dom R $.

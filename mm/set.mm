@@ -440963,6 +440963,280 @@ $)
       SWEWBRWAVSAVQWLWPWQVJSVIVSWBIZVTHDEFXBAHDVSWBVKVLVOVMVP $.
   $}
 
+  ${
+    $( Between 0 and pi the sine is the square root of 1 minus the square of
+       the cosine.  Compare ~ abssinsqrt .  Ported from theorem
+       "Real.sin__eq__sqrt__one__sub__cos__sq" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sinq12sqrt $p |- ( A e. ( 0 [,] _pi ) -> ( sin ` A ) = ( sqrt ` ( 1 - (
+        ( cos ` A ) ^ 2 ) ) ) ) $=
+      ( cc0 cpi cicc co wcel csin cfv cabs c1 ccos c2 cexp csqrt cr cle wbr w3a
+      cmin id 0re pire elicc2 mp2an sylib simp1d resincld sinq12ge0 absidd wceq
+      wb abssinsqrt syl eqtr3d ) ABCDEFZAGHZIHZUPJAKHLMESENHZUOUPUOAUOAOFZBAPQZ
+      ACPQZUOUOUSUTVARZUOTBOFCOFUOVBUKUAUBBCAUCUDUEUFZUGAUHUIUOUSUQURUJVCAULUMU
+      N $.
+  $}
+
+  ${
+    $( Between -pi/2 and pi/2 the cosine is the square root of 1 minus the
+       square of the sine.  Compare ~ abscossqrt .  Ported from theorem
+       "Real.cos__eq__sqrt__one__sub__sin__sq" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cosq14sqrt $p |- ( A e. ( -u ( _pi / 2 ) [,] ( _pi / 2 ) ) -> ( cos ` A
+        ) = ( sqrt ` ( 1 - ( ( sin ` A ) ^ 2 ) ) ) ) $=
+      ( cpi c2 cdiv co cneg cicc wcel ccos cfv cabs c1 csin cexp cmin csqrt cle
+      cr wbr w3a id wb neghalfpire halfpire elicc2 mp2an sylib simp1d cosq14ge0
+      recoscld absidd wceq abscossqrt syl eqtr3d ) ABCDEZFZUPGEHZAIJZKJZUSLAMJC
+      NEOEPJZURUSURAURARHZUQAQSZAUPQSZURURVBVCVDTZURUAUQRHUPRHURVEUBUCUDUQUPAUE
+      UFUGUHZUJAUIUKURVBUTVAULVFAUMUNUO $.
+  $}
+
+  ${
+    $( Subtracting an integer multiple of pi multiplies the sine by a power
+       of -1.  Mathlib states it for reals; here for complex numbers.  Compare
+       ~ sinaddkpi .  Ported from theorem "Real.sin__sub__int__mul__pi" in
+       Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sinsubkpi $p |- ( ( A e. CC /\ K e. ZZ ) -> ( sin ` ( A - ( K x. _pi )
+        ) ) = ( ( -u 1 ^ K ) x. ( sin ` A ) ) ) $=
+      ( cc wcel cz cpi cmul cmin csin cfv cneg cexp caddc a1i oveq2d eqtrd wceq
+      co syl2anc cc0 wa c1 simpr zcnd picn mulneg1d simpl mulcld negsubd fveq2d
+      znegcld sinaddkpi eqtr3d df-neg oveq2i m1expaddsub eqtrid addlidd oveq1d
+      0z ) ACDZBEDZUAZABFGRZHRZIJZUBKZBKZLRZAIJZGRZVGBLRZVJGRVCAVHFGRZMRZIJZVFV
+      KVCVNVEIVCVNAVDKZMRVEVCVMVPAMVCBFVCBVAVBUCZUDZFCDVCUENZUFOVCAVDVAVBUGZVCB
+      FVRVSUHUIPUJVCVAVHEDVOVKQVTVCBVQUKAVHULSUMVCVIVLVJGVCVIVGTBMRZLRZVLVCVIVG
+      TBHRZLRZWBVHWCVGLBUNUOVCTEDZVBWDWBQWEVCUTNVQTBUPSUQVCWABVGLVCBVRUROPUSP
+      $.
+  $}
+
+  ${
+    $( Subtracting an integer multiple of pi multiplies the cosine by a
+       power of -1.  Mathlib states it for reals; here for complex numbers.
+       Compare ~ cosaddkpi .  Ported from theorem "Real.cos__sub__int__mul__pi"
+       in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cossubkpi $p |- ( ( A e. CC /\ K e. ZZ ) -> ( cos ` ( A - ( K x. _pi )
+        ) ) = ( ( -u 1 ^ K ) x. ( cos ` A ) ) ) $=
+      ( cc wcel cz cpi cmul cmin ccos cfv cneg cexp caddc a1i oveq2d eqtrd wceq
+      co syl2anc cc0 wa c1 simpr zcnd picn mulneg1d simpl mulcld negsubd fveq2d
+      znegcld cosaddkpi eqtr3d df-neg oveq2i m1expaddsub eqtrid addlidd oveq1d
+      0z ) ACDZBEDZUAZABFGRZHRZIJZUBKZBKZLRZAIJZGRZVGBLRZVJGRVCAVHFGRZMRZIJZVFV
+      KVCVNVEIVCVNAVDKZMRVEVCVMVPAMVCBFVCBVAVBUCZUDZFCDVCUENZUFOVCAVDVAVBUGZVCB
+      FVRVSUHUIPUJVCVAVHEDVOVKQVTVCBVQUKAVHULSUMVCVIVLVJGVCVIVGTBMRZLRZVLVCVIVG
+      TBHRZLRZWBVHWCVGLBUNUOVCTEDZVBWDWBQWEVCUTNVQTBUPSUQVCWABVGLVCBVRUROPUSP
+      $.
+  $}
+
+  ${
+    $( The tangent is unchanged by subtracting pi.  Mathlib needs no
+       hypothesis on the cosine.  Compare ~ tanppi .  Ported from theorem
+       "Complex.tan__sub__pi" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tanmpi $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 ) -> ( tan ` ( A - _pi )
+        ) = ( tan ` A ) ) $=
+      ( cc wcel ccos cfv cc0 wne wa cpi cmin ctan csin cdiv cneg wceq simpl syl
+      co tanval eqtrd subcld cosmpi coscld simpr negne0d eqnetrd syl2anc sinmpi
+      picn a1i oveq12d sincld div2negd eqtr4d ) ABCZADEZFGZHZAIJRZKEZALEZUPMRZA
+      KEURUTVANZUPNZMRZVBURUTUSLEZUSDEZMRZVEURUSBCVGFGUTVHOURAIUOUQPZIBCURUIUJU
+      AURVGVDFURUOVGVDOVIAUBQZURUPURAVIUCZUOUQUDZUEUFUSSUGURVFVCVGVDMURUOVFVCOV
+      IAUHQVJUKTURVAUPURAVIULVKVLUMTASUN $.
+  $}
+
+  ${
+    $( The tangent of pi minus a number is minus its tangent.  Mathlib needs
+       no hypothesis on the cosine.  Compare ~ tanmpi .  Ported from theorem
+       "Complex.tan__pi__sub" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tanpim $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 ) -> ( tan ` ( _pi - A )
+        ) = -u ( tan ` A ) ) $=
+      ( cc wcel ccos cfv cc0 wne wa cpi cmin co ctan cneg simpl picn negsubdi2d
+      a1i fveq2d wceq subcld cosmpi coscld simpr negne0d eqnetrd tanneg syl2anc
+      syl eqtr3d tanmpi negeqd eqtrd ) ABCZADEZFGZHZIAJKZLEZAIJKZLEZMZALEZMUPUS
+      MZLEZURVAUPVCUQLUPAIUMUONZIBCUPOQZPRUPUSBCUSDEZFGVDVASUPAIVEVFTUPVGUNMZFU
+      PUMVGVHSVEAUAUHUPUNUPAVEUBUMUOUCUDUEUSUFUGUIUPUTVBAUJUKUL $.
+  $}
+
+  ${
+    $( The tangent of pi is 0.  Compare ~ sinpi and ~ tankpi .  Ported from
+       theorem "Real.tan__pi" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tanpi $p |- ( tan ` _pi ) = 0 $=
+      ( c1 cpi cmul co ctan cfv cc0 picn mullidi fveq2i cz wcel 1z tankpi ax-mp
+      wceq eqtr3i ) ABCDZEFZBEFGRBEBHIJAKLSGPMANOQ $.
+  $}
+
+  ${
+    $( The tangent is unchanged by subtracting an integer multiple of pi.
+       Mathlib needs no hypothesis on the cosine.  Compare ~ tanaddkpi .
+       Ported from theorem "Complex.tan__sub__int__mul__pi" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tansubkpi $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 /\ K e. ZZ ) -> ( tan
+        ` ( A - ( K x. _pi ) ) ) = ( tan ` A ) ) $=
+      ( cc wcel ccos cfv cc0 wne cz w3a cneg cmul co caddc ctan cmin simp3 zcnd
+      cpi picn a1i mulneg1d oveq2d simp1 mulcld negsubd eqtrd fveq2d wceq simp2
+      znegcld tanaddkpi syl3anc eqtr3d ) ACDZAEFGHZBIDZJZABKZSLMZNMZOFZABSLMZPM
+      ZOFAOFZURVAVDOURVAAVCKZNMVDURUTVFANURBSURBUOUPUQQZRZSCDURTUAZUBUCURAVCUOU
+      PUQUDZURBSVHVIUEUFUGUHURUOUPUSIDVBVEUIVJUOUPUQUJURBVGUKAUSULUMUN $.
+  $}
+
+  ${
+    $( The cosine of an integer multiple of two pi plus pi is -1.  Compare ~
+       cosper and ~ cospi .  Ported from theorem
+       "Complex.cos__int__mul__two__pi__add__pi" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cosk2pippi $p |- ( K e. ZZ -> ( cos ` ( ( K x. ( 2 x. _pi ) ) + _pi ) )
+        = -u 1 ) $=
+      ( cz wcel c2 cpi cmul co caddc ccos cfv c1 cneg zcnd 2cnd picn a1i mulcld
+      id cc addcomd fveq2d wceq cosper syl2anc eqtrd cospi eqtrdi ) ABCZADEFGZF
+      GZEHGZIJZEIJZKLUHULEUJHGZIJZUMUHUKUNIUHUJEUHAUIUHAUHRZMUHDEUHNESCZUHOPZQQ
+      URTUAUHUQUHUOUMUBURUPEAUCUDUEUFUG $.
+  $}
+
+  ${
+    $( The sine is nonpositive between -pi and 0.  Mathlib has the two
+       bounds as separate hypotheses.  Compare ~ sinq12ge0 and ~ sinneglt0 .
+       Ported from theorem "Real.sin__nonpos__of__nonpos__of__neg__pi__le" in
+       Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sinnegle0 $p |- ( A e. ( -u _pi [,] 0 ) -> ( sin ` A ) <_ 0 ) $=
+      ( cpi cneg cc0 cicc co wcel csin cfv cle wbr id pire renegcli a1i 0re w3a
+      cr wb syl elicc2 mp2an sylib simp1d iccneg syl3anc mpbid negnegi eleqtrdi
+      neg0 picn oveq12i sinq12ge0 cc wceq recnd sinneg resincld le0neg1d mpbird
+      breqtrd ) ABCZDEFGZAHIZDJKDVDCZJKVCDACZHIZVEJVCVFDBEFZGDVGJKVCVFDCZVBCZEF
+      ZVHVCVCVFVKGZVCLZVCVBRGZDRGZARGZVCVLSVNVCBMNZOVOVCPOVCVPVBAJKZADJKZVCVCVP
+      VRVSQZVMVNVOVCVTSVQPVBDAUAUBUCUDZVBDAUEUFUGVIDVJBEUJBUKUHULUIVFUMTVCAUNGV
+      GVEUOVCAWAUPAUQTVAVCVDVCAWAURUSUT $.
+  $}
+
+  ${
+    $( The cosine is nonpositive between pi/2 and 3 pi/2.  Mathlib writes
+       the upper bound as pi + pi/2.  Compare ~ cosq23lt0 .  Ported from
+       theorem "Real.cos__nonpos__of__pi__div__two__le__of__le" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cosq23le0 $p |- ( A e. ( ( _pi / 2 ) [,] ( 3 x. ( _pi / 2 ) ) ) -> (
+        cos ` A ) <_ 0 ) $=
+      ( cpi c2 co c3 cmul wcel cc0 cle wbr cneg cmin cr halfpire a1i picn caddc
+      wceq c1 eqtri cdiv cicc ccos cfv id wb remulcli elicc2 mp2an sylib simp1d
+      3re w3a recni negsubdi2i pidiv2halves subadd2i mpbir negeqi eqtr3i oveq1i
+      pire 2cn ax-1cn adddiri 2timesi mullidi oveq12i addcomi iccshftl syl22anc
+      df-3 eqcomi mpbid cosq14ge0 syl cc recnd cosmpi breqtrd recoscld le0neg1d
+      mpbird ) ABCUADZEWDFDZUBDGZAUCUDZHIJHWGKZIJWFHABLDZUCUDZWHIWFWIWDKZWDUBDG
+      ZHWJIJWFWFWLWFUEZWFWDMGZWEMGZAMGZBMGZWFWLUFWNWFNOWOWFEWDULNUGZOWFWPWDAIJZ
+      AWEIJZWFWFWPWSWTUMZWMWNWOWFXAUFNWRWDWEAUHUIUJUKZWQWFVBOWDWEWKWDBABWDLDZKW
+      DBLDWKBWDPWDNUNZUOXCWDXCWDRWDWDQDZBRUPBWDWDPXDXDUQURUSUTWEBLDWDRWDBQDZWER
+      WEXFWEBWDQDZXFWECWDFDZSWDFDZQDZXGWECSQDZWDFDXJEXKWDFVLVACSWDVCVDXDVETXHBX
+      IWDQXHXEBWDXDVFUPTWDXDVGVHTBWDPXDVITVMWEBWDWEWRUNPXDUQURVJVKVNWIVOVPWFAVQ
+      GWJWHRWFAXBVRAVSVPVTWFWGWFAXBWAWBWC $.
+  $}
+
+  ${
+    $( The exponential of ` -u _i ` times half of pi is ` -u _i ` .  Compare
+       ~ efhalfpi .  Ported from theorem
+       "Complex.exp__neg__pi__div__two__mul__I" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    efmhalfpi $p |- ( exp ` ( _i x. -u ( _pi / 2 ) ) ) = -u _i $=
+      ( ci cpi c2 cdiv co cneg cmul ce cfv c1 wcel wceq ax-icn halfpire mulneg2
+      cc recni mp2an fveq2i eqtri mulcli efneg ax-mp efhalfpi oveq2i irec ) ABC
+      DEZFGEZHIZJADEZAFUIJAUGGEZHIZDEZUJUIUKFZHIZUMUHUNHAPKUGPKUHUNLMUGNQZAUGOR
+      SUKPKUOUMLAUGMUPUAUKUBUCTULAJDUDUETUFT $.
+  $}
+
+  ${
+    $( Adding ` _i ` times pi negates the exponential.  Compare ~ efipi and
+       ~ efimpi .  Ported from theorem "Complex.exp__add__pi__mul__I" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    efaddipi $p |- ( A e. CC -> ( exp ` ( A + ( _i x. _pi ) ) ) = -u ( exp
+        ` A ) ) $=
+      ( cc wcel ci cpi cmul co caddc ce cfv c1 cneg wceq ax-icn picn mulcli a1i
+      id efadd eqtrd syl2anc efipi oveq2i eqtrdi efcld neg1cn mulcomd mulm1d )
+      ABCZADEFGZHGIJZKLZAIJZFGZUMLUIUKUMULFGZUNUIUKUMUJIJZFGZUOUIUIUJBCZUKUQMUI
+      RZURUIDENOPQAUJSUAUPULUMFUBUCUDUIUMULUIAUSUEZULBCUIUFQUGTUIUMUTUHT $.
+  $}
+
+  ${
+    $( The tangent of pi/6 is the reciprocal of the square root of 3.
+       Compare ~ sincos6thpi and ~ tan4thpi .  Ported from theorem
+       "Real.tan__pi__div__six" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tan6thpi $p |- ( tan ` ( _pi / 6 ) ) = ( 1 / ( sqrt ` 3 ) ) $=
+      ( cpi c6 cdiv co cfv c1 c2 wcel cc0 wne wceq gt0ne0ii sincos6thpi wbr clt
+      c3 cc 3pos 3re ax-mp ctan csqrt csin ccos picn 6cn 6re 6pos divcli simpri
+      cle cr 0re ltlei sqrtcli recni sqrtgt0i 2ne0 divne0i eqnetri tanval mp2an
+      2cn simpli oveq12i eqtri wa ax-1cn pm3.2i divcan7 mp3an ) ABCDZUAEZFGCDZP
+      UBEZGCDZCDZFVOCDZVMVLUCEZVLUDEZCDZVQVLQHVTIJVMWAKABUEUFBUGUHLUIVTVPIVSVNK
+      ZVTVPKZMUJZVOGVOIPUKNZVOULHIPONZWERIPUMSUNTPSUOTZUPZVCVOWGWFIVOONRPSUQTLZ
+      URUSUTVLVAVBVSVNVTVPCWBWCMVDWDVEVFFQHVOQHZVOIJZVGGQHZGIJZVGVQVRKVHWJWKWHW
+      IVIWLWMVCURVIFVOGVJVKVF $.
+  $}
+
   $( TODO - is there possibly a more direct proof which does not break into
      real/imaginary parts? $)
   $( The real part of the tangent of a complex number with real part in the

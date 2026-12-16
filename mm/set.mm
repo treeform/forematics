@@ -257597,6 +257597,349 @@ $)
   $}
 
   ${
+    $d y z $.
+    $d y B $.
+    $d y G $.
+    $d y S $.
+    $d y X $.
+    $d y Y $.
+    $d y N $.
+    $d y .+ $.
+    $d y .(+) $.
+    $d z B $.
+    $d z G $.
+    $d z S $.
+    $d z X $.
+    $d z Y $.
+    $d z N $.
+    $d z .+ $.
+    $d z .(+) $.
+    lsmsnel1.b $e |- B = ( Base ` G ) $.
+    lsmsnel1.p $e |- .+ = ( +g ` G ) $.
+    lsmsnel1.n $e |- N = ( invg ` G ) $.
+    lsmsnel1.s $e |- .(+) = ( LSSum ` G ) $.
+    $( Membership in the left coset of a subset of a group, written as the
+       subgroup sum of a singleton and the subset.  Ported from theorem
+       "mem__leftCoset__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsnel1 $p |- ( ( G e. Grp /\ S C_ B /\ X e. B ) -> ( Y e. ( { X }
+        .(+) S ) <-> ( Y e. B /\ ( ( N ` X ) .+ Y ) e. S ) ) ) $=
+      ( vy vz wcel co wa syl3anc wceq adantr cgrp wss w3a csn cfv wi cmnd simp1
+      grpmnd syl simp3 snssd simp2 lsmssv ssel pm4.71rd cv simpl1 simpl3 simpl2
+      wrex wb lsmelvalx oveq1 eqeq2d rexbidv rexsng eqcom simpr sseldd grpinvcl
+      grpasscan1 syl2anc grplcan syl13anc bitr3d bitrid rexbidva risset bitr4di
+      grpcl 3bitrd pm5.32da bitrd ) EUAOZDAUBZGAOZUCZHGUDZDCPZOZHAOZWKQWLGFUEZH
+      BPZDOZQWHWKWLWHWJAUBZWKWLUFWHEUGOZWIAUBZWFWPWHWEWQWEWFWGUHEUIUJWHGAWEWFWG
+      UKULWEWFWGUMACWIDEILUNRWJAHUOUJUPWHWLWKWOWHWLQZWKHMUQZNUQZBPZSZNDVAZMWIVA
+      ZHGXABPZSZNDVAZWOWSWEWRWFWKXEVBWEWFWGWLURZWSGAWEWFWGWLUSZULWEWFWGWLUTZMNA
+      BCWIDEUAHIJLVCRWSWGXEXHVBXJXDXHMGAWTGSZXCXGNDXLXBXFHWTGXABVDVEVFVGUJWSXHX
+      AWNSZNDVAWOWSXGXMNDXGXFHSZWSXADOZQZXMHXFVHXPXFGWNBPZSZXNXMXPXQHXFXPWEWGWL
+      XQHSWSWEXOXITZWSWGXOXJTZWSWLXOWHWLVIZTABEFGHIJKVLRVEXPWEXAAOWNAOZWGXRXMVB
+      XSXPDAXAWSWFXOXKTWSXOVIVJWSYBXOWSWEWMAOZWLYBXIWSWEWGYCXIXJAEFGIKVKVMYAABE
+      WMHIJWARTXTABEXAWNGIJVNVOVPVQVRNWNDVSVTWBWCWD $.
+  $}
+
+  ${
+    $d y z $.
+    $d y B $.
+    $d y G $.
+    $d y S $.
+    $d y X $.
+    $d y Y $.
+    $d y N $.
+    $d y .+ $.
+    $d y .(+) $.
+    $d z B $.
+    $d z G $.
+    $d z S $.
+    $d z X $.
+    $d z Y $.
+    $d z N $.
+    $d z .+ $.
+    $d z .(+) $.
+    lsmsnel2.b $e |- B = ( Base ` G ) $.
+    lsmsnel2.p $e |- .+ = ( +g ` G ) $.
+    lsmsnel2.n $e |- N = ( invg ` G ) $.
+    lsmsnel2.s $e |- .(+) = ( LSSum ` G ) $.
+    $( Membership in the right coset of a subset of a group, written as the
+       subgroup sum of the subset and a singleton.  Ported from theorem
+       "mem__rightCoset__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsnel2 $p |- ( ( G e. Grp /\ S C_ B /\ X e. B ) -> ( Y e. ( S .(+) {
+        X } ) <-> ( Y e. B /\ ( Y .+ ( N ` X ) ) e. S ) ) ) $=
+      ( vy vz wcel co wa syl3anc wceq adantr cgrp wss w3a csn cfv wi cmnd simp1
+      grpmnd syl simp2 simp3 snssd lsmssv ssel pm4.71rd cv simpl1 simpl2 simpl3
+      wrex lsmelvalx oveq2 eqeq2d rexsng eqcom simpr grpasscan2 sseldd grpinvcl
+      wb syl2anc grpcl grprcan syl13anc bitr3d bitrid rexbidva bitr4di pm5.32da
+      bitrd risset ) EUAOZDAUBZGAOZUCZHDGUDZCPZOZHAOZWIQWJHGFUEZBPZDOZQWFWIWJWF
+      WHAUBZWIWJUFWFEUGOZWDWGAUBZWNWFWCWOWCWDWEUHEUIUJWCWDWEUKWFGAWCWDWEULUMACD
+      WGEILUNRWHAHUOUJUPWFWJWIWMWFWJQZWIHMUQZNUQZBPZSZNWGVAZMDVAZWMWQWCWDWPWIXC
+      VKWCWDWEWJURZWCWDWEWJUSZWQGAWCWDWEWJUTZUMMNABCDWGEUAHIJLVBRWQXCWRWLSZMDVA
+      WMWQXBXGMDWQWRDOZQZXBHWRGBPZSZXGXIWEXBXKVKWQWEXHXFTZXAXKNGAWSGSWTXJHWSGWR
+      BVCVDVEUJXKXJHSZXIXGHXJVFXIXJWLGBPZSZXMXGXIXNHXJXIWCWJWEXNHSWQWCXHXDTZWQW
+      JXHWFWJVGZTXLABEFHGIJKVHRVDXIWCWRAOWLAOZWEXOXGVKXPXIDAWRWQWDXHXETWQXHVGVI
+      WQXRXHWQWCWJWKAOZXRXDXQWQWCWEXSXDXFAEFGIKVJVLABEHWKIJVMRTXLABEWRWLGIJVNVO
+      VPVQWAVRMWLDWBVSWAVTWA $.
+  $}
+
+  ${
+    lsmsnid1.b $e |- B = ( Base ` G ) $.
+    lsmsnid1.s $e |- .(+) = ( LSSum ` G ) $.
+    $( An element lies in its own left coset of a submonoid.  Ported from
+       theorem "mem__own__leftCoset" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsnid1 $p |- ( ( S e. ( SubMnd ` G ) /\ X e. B ) -> X e. ( { X } .(+)
+        S ) ) $=
+      ( csubmnd cfv wcel wa csn co wss simpr snssd simpl lsmub1x syl2anc snidg
+      syl sseldd ) CDHIJZEAJZKZELZUFCBMZEUEUFANUCUFUGNUEEAUCUDOZPUCUDQABUFCDFGR
+      SUEUDEUFJUHEATUAUB $.
+  $}
+
+  ${
+    lsmsnid2.b $e |- B = ( Base ` G ) $.
+    lsmsnid2.s $e |- .(+) = ( LSSum ` G ) $.
+    $( An element lies in its own right coset of a submonoid.  Ported from
+       theorem "mem__own__rightCoset" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsnid2 $p |- ( ( S e. ( SubMnd ` G ) /\ X e. B ) -> X e. ( S .(+) { X
+        } ) ) $=
+      ( csubmnd cfv wcel wa csn co wss simpl simpr snssd lsmub2x syl2anc snidg
+      syl sseldd ) CDHIJZEAJZKZELZCUFBMZEUEUCUFANUFUGNUCUDOUEEAUCUDPZQABCUFDFGR
+      SUEUDEUFJUHEATUAUB $.
+  $}
+
+  ${
+    lsmsneqel1.b $e |- B = ( Base ` G ) $.
+    lsmsneqel1.s $e |- .(+) = ( LSSum ` G ) $.
+    $( If the left coset of a submonoid by an element is the submonoid
+       itself, the element lies in the submonoid.  Compare ~ lsmsnid1 .  Ported
+       from theorem "mem__leftCoset__leftCoset" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsneqel1 $p |- ( ( S e. ( SubMnd ` G ) /\ X e. B /\ ( { X } .(+) S )
+        = S ) -> X e. S ) $=
+      ( csubmnd cfv wcel csn co wceq simp1 simp2 lsmsnid1 syl2anc simp3 eleqtrd
+      w3a ) CDHIJZEAJZEKCBLZCMZTZEUCCUEUAUBEUCJUAUBUDNUAUBUDOABCDEFGPQUAUBUDRS
+      $.
+  $}
+
+  ${
+    lsmsneqel2.b $e |- B = ( Base ` G ) $.
+    lsmsneqel2.s $e |- .(+) = ( LSSum ` G ) $.
+    $( If the right coset of a submonoid by an element is the submonoid
+       itself, the element lies in the submonoid.  Compare ~ lsmsnid2 .  Ported
+       from theorem "mem__rightCoset__rightCoset" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsneqel2 $p |- ( ( S e. ( SubMnd ` G ) /\ X e. B /\ ( S .(+) { X } )
+        = S ) -> X e. S ) $=
+      ( csubmnd cfv wcel csn co wceq simp1 simp2 lsmsnid2 syl2anc simp3 eleqtrd
+      w3a ) CDHIJZEAJZCEKBLZCMZTZEUCCUEUAUBEUCJUAUBUDNUAUBUDOABCDEFGPQUAUBUDRS
+      $.
+  $}
+
+  ${
+    $d w G $.
+    $d w S $.
+    $d w X $.
+    $d w .(+) $.
+    lsmsnsubg2.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The right coset of a subgroup by one of its elements is the subgroup
+       itself.  Ported from theorem "rightCoset__mem__rightCoset" in Lean's
+       Mathlib (Mathlib.GroupTheory.Coset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmsnsubg2 $p |- ( ( S e. ( SubGrp ` G ) /\ X e. S ) -> ( S .(+) { X }
+        ) = S ) $=
+      ( vw csubg cfv wcel wa csn cgrp wss syl eqid simpr adantr sseldd syl3anc
+      co cbs simpl subgrcl subgss snssd lsmless2x syl31anc wceq sseqtrd cminusg
+      lsmidm cv cplusg subginvcl syl2anc subgcl jca wb lsmsnel2 mpbird ex ssrdv
+      eqssd ) BCGHIZDBIZJZBDKZATZBVFVHBBATZBVFCLIZBCUAHZMZVLVGBMVHVIMVFVDVJVDVE
+      UBZBCUCNZVFVDVLVMVKBCVKOZUDNZVPVFDBVDVEPZUEVKABVGBCLVOEUFUGVFVDVIBUHVMABC
+      EUKNUIVFFBVHVFFULZBIZVRVHIZVFVSJZVTVRVKIZVRDCUJHZHZCUMHZTBIZJZWAWBWFWABVK
+      VRVFVLVSVPQZVFVSPZRWAVDVSWDBIZWFVFVDVSVMQZWIWAVDVEWJWKVFVEVSVQQZBCWCDWCOZ
+      UNUOWEBCVRWDWEOZUPSUQWAVJVLDVKIVTWGURVFVJVSVNQWHWABVKDWHWLRVKWEABCWCDVRVO
+      WNWMEUSSUTVAVBVC $.
+  $}
+
+  ${
+    $d w B $.
+    $d w G $.
+    $d w S $.
+    $d w X $.
+    $d w Y $.
+    $d w N $.
+    $d w .+ $.
+    $d w .(+) $.
+    lsmsneq1.b $e |- B = ( Base ` G ) $.
+    lsmsneq1.p $e |- .+ = ( +g ` G ) $.
+    lsmsneq1.n $e |- N = ( invg ` G ) $.
+    lsmsneq1.s $e |- .(+) = ( LSSum ` G ) $.
+    $( Two left cosets of a subgroup are equal iff the representatives
+       differ by an element of the subgroup.  Ported from theorem
+       "leftCoset__eq__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsneq1 $p |- ( ( S e. ( SubGrp ` G ) /\ X e. B /\ Y e. B ) -> ( ( { X
+        } .(+) S ) = ( { Y } .(+) S ) <-> ( ( N ` X ) .+ Y ) e. S ) ) $=
+      ( cfv wcel co wceq wa syl syl3anc adantr vw csubg w3a csn simpl1 subgsubm
+      csubmnd simpl3 lsmsnid1 syl2anc simpr eleqtrrd cgrp wss wb subgrcl subgss
+      simpl2 lsmsnel1 mpbid simprd cv grpinvcl grpcl grpass syl13anc grpasscan1
+      oveq2d eleq1d grpinvadd grpinvinv subginvcl eqeltrrd subgaddclb1 pm5.32da
+      eqtrd bitr3d 3bitr4d eqrdv eqcomd impbida ) DEUBMNZGANZHANZUCZGUDDCOZHUDD
+      COZPZGFMZHBOZDNZWEWHQZWDWKWLHWFNZWDWKQZWLHWGWFWLDEUGMNZWDHWGNWLWBWOWBWCWD
+      WHUEZDEUFRWBWCWDWHUHACDEHILUIUJWEWHUKULWLEUMNZDAUNZWCWMWNUOWLWBWQWPDEUPZR
+      WLWBWRWPADEIUQZRWBWCWDWHURABCDEFGHIJKLUSSUTVAWEWKQZWGWFXAUAWGWFXAUAVBZANZ
+      HFMZXBBOZDNZQZXCWIXBBOZDNZQZXBWGNZXBWFNZXAXCXFXIXAXCQZXDGBOZXHBOZDNZXFXIX
+      MXOXEDXMXOXDGXHBOZBOZXEXMWQXDANZWCXHANZXOXRPXAWQXCXAWBWQWBWCWDWKUEZWSRZTZ
+      XAXSXCXAWQWDXSYBWBWCWDWKUHZAEFHIKVCUJTXAWCXCWBWCWDWKURZTZXMWQWIANZXCXTYCX
+      AYGXCXAWQWCYGYBYEAEFGIKVCUJZTXAXCUKZABEWIXBIJVDSZABEXDGXHIJVEVFXMXQXBXDBX
+      MWQWCXCXQXBPYCYFYIABEFGXBIJKVGSVHVPVIXMWBXNDNZXTXPXIUOXAWBXCYATXAYKXCXAWJ
+      FMZXNDXAYLXDWIFMZBOZXNXAWQYGWDYLYNPYBYHYDABEFWIHIJKVJSXAYMGXDBXAWQWCYMGPY
+      BYEAEFGIKVKUJVHVPXAWBWKYLDNYAWEWKUKDEFWJKVLUJVMTYJABDEXNXHIJVNSVQVOXAWQWR
+      WDXKXGUOYBXAWBWRYAWTRZYDABCDEFHXBIJKLUSSXAWQWRWCXLXJUOYBYOYEABCDEFGXBIJKL
+      USSVRVSVTWA $.
+  $}
+
+  ${
+    $d w B $.
+    $d w G $.
+    $d w S $.
+    $d w X $.
+    $d w Y $.
+    $d w N $.
+    $d w .+ $.
+    $d w .(+) $.
+    lsmsneq2.b $e |- B = ( Base ` G ) $.
+    lsmsneq2.p $e |- .+ = ( +g ` G ) $.
+    lsmsneq2.n $e |- N = ( invg ` G ) $.
+    lsmsneq2.s $e |- .(+) = ( LSSum ` G ) $.
+    $( Two right cosets of a subgroup are equal iff the representatives
+       differ by an element of the subgroup.  Ported from theorem
+       "rightCoset__eq__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsneq2 $p |- ( ( S e. ( SubGrp ` G ) /\ X e. B /\ Y e. B ) -> ( ( S
+        .(+) { X } ) = ( S .(+) { Y } ) <-> ( Y .+ ( N ` X ) ) e. S ) ) $=
+      ( cfv wcel co wceq wa syl syl3anc adantr vw csubg w3a csn simpl1 subgsubm
+      csubmnd simpl3 lsmsnid2 syl2anc simpr eleqtrrd cgrp wss wb subgrcl subgss
+      simpl2 lsmsnel2 mpbid simprd grpinvcl grpcl grpass syl13anc grpinvmulcanl
+      cv oveq2d eqtrd eleq1d grpinvadd grpinvinv subginvcl eqeltrrd subgaddclb2
+      oveq1d bitr3d pm5.32da 3bitr4d eqrdv eqcomd impbida ) DEUBMNZGANZHANZUCZD
+      GUDCOZDHUDCOZPZHGFMZBOZDNZWFWIQZWEWLWMHWGNZWEWLQZWMHWHWGWMDEUGMNZWEHWHNWM
+      WCWPWCWDWEWIUEZDEUFRWCWDWEWIUHACDEHILUIUJWFWIUKULWMEUMNZDAUNZWDWNWOUOWMWC
+      WRWQDEUPZRWMWCWSWQADEIUQZRWCWDWEWIURABCDEFGHIJKLUSSUTVAWFWLQZWHWGXBUAWHWG
+      XBUAVGZANZXCHFMZBOZDNZQZXDXCWJBOZDNZQZXCWHNZXCWGNZXBXDXGXJXBXDQZXIGXEBOZB
+      OZDNZXGXJXNXPXFDXNXPXCWJXOBOZBOZXFXNWRXDWJANZXOANZXPXSPXBWRXDXBWCWRWCWDWE
+      WLUEZWTRZTZXBXDUKZXBXTXDXBWRWDXTYCWCWDWEWLURZAEFGIKVBUJZTZXNWRWDXEANZYAYD
+      XBWDXDYFTZXBYIXDXBWRWEYIYCWCWDWEWLUHZAEFHIKVBUJTZABEGXEIJVCSABEXCWJXOIJVD
+      VEXNXRXEXCBXNWRWDYIXRXEPYDYJYLABEFGXEIJKVFSVHVIVJXNWCXODNZXIANZXQXJUOXBWC
+      XDYBTXBYMXDXBWKFMZXODXBYOWJFMZXEBOZXOXBWRWEXTYOYQPYCYKYGABEFHWJIJKVKSXBYP
+      GXEBXBWRWDYPGPYCYFAEFGIKVLUJVPVIXBWCWLYODNYBWFWLUKDEFWKKVMUJVNTXNWRXDXTYN
+      YDYEYHABEXCWJIJVCSABDEXOXIIJVOSVQVRXBWRWSWEXLXHUOYCXBWCWSYBXARZYKABCDEFHX
+      CIJKLUSSXBWRWSWDXMXKUOYCYRYFABCDEFGXCIJKLUSSVSVTWAWB $.
+  $}
+
+  ${
+    $d w B $.
+    $d w G $.
+    $d w S $.
+    $d w X $.
+    $d w .(+) $.
+    lsmsncom.b $e |- B = ( Base ` G ) $.
+    lsmsncom.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The left and right cosets of a normal subgroup by an element are
+       equal.  Ported from theorem "eq__cosets__of__normal" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmsncom $p |- ( ( S e. ( NrmSGrp ` G ) /\ X e. B ) -> ( { X } .(+) S )
+        = ( S .(+) { X } ) ) $=
+      ( vw cnsg cfv wcel wa csn co wb adantr syl simpr eqid syl3anc cplusg cgrp
+      cv cminusg simpl csubg nsgsubg subgrcl grpinvcl nsgbi pm5.32da wss subgss
+      syl2anc lsmsnel1 lsmsnel2 3bitr4d eqrdv ) CDIJKZEAKZLZHEMZCBNZCVBBNZVAHUC
+      ZAKZEDUDJZJZVEDUAJZNCKZLZVFVEVHVINCKZLZVEVCKZVEVDKZVAVFVJVLVAVFLUSVHAKZVF
+      VJVLOVAUSVFUSUTUEZPVAVPVFVADUBKZUTVPVACDUFJKZVRVAUSVSVQCDUGQZCDUHQZUSUTRZ
+      ADVGEFVGSZUIUNPVAVFRVHVEVICDAFVISZUJTUKVAVRCAULZUTVNVKOWAVAVSWEVTACDFUMQZ
+      WBAVIBCDVGEVEFWDWCGUOTVAVRWEUTVOVMOWAWFWBAVIBCDVGEVEFWDWCGUPTUQUR $.
+  $}
+
+  ${
+    lsmssmrc.s $e |- .(+) = ( LSSum ` G ) $.
+    lsmssmrc.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The subgroup sum of two subgroups is contained in the subgroup
+       generated by their union.  Mathlib states this for single elements of
+       the sum.  Ported from theorem "Subgroup.mul__mem__sup" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Lattice).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmssmrc $p |- ( ( T e. ( SubGrp ` G ) /\ U e. ( SubGrp ` G ) ) -> ( T
+        .(+) U ) C_ ( K ` ( T u. U ) ) ) $=
+      ( csubg cfv wcel wa cun wss co ssun1 cbs syl subgss syl2anc sstrid acsmre
+      cmre cacs cgrp simpl subgrcl eqid subgacs simpr unssd mrcssid ssun2 mrccl
+      jca wb lsmlub syl3anc mpbid ) BDHIZJZCUSJZKZBBCLZEIZMZCVDMZKZBCANVDMZVBVE
+      VFVBBVCVDBCOVBUSDPIZUBIJZVCVIMZVCVDMVBUSVIUCIJZVJVBDUDJZVLVBUTVMUTVAUEZBD
+      UFQVIDVIUGZUHQUSVIUAQZVBBCVIVBUTBVIMVNVIBDVORQVBVACVIMUTVAUIZVICDVORQUJZU
+      SVCEVIGUKSZTVBCVCVDCBULVSTUNVBUTVAVDUSJZVGVHUOVNVQVBVJVKVTVPVRUSVCEVIGUMS
+      ABCVDDFUPUQUR $.
+  $}
+
+  ${
+    lsmsssubg.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The subgroup sum of two subsets of a subgroup is contained in the
+       subgroup.  Compare ~ lsmlub .  Ported from theorem
+       "Subgroup.mul__subset" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Pointwise).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmsssubg $p |- ( ( U e. ( SubGrp ` G ) /\ S C_ U /\ T C_ U ) -> ( S
+        .(+) T ) C_ U ) $=
+      ( csubg cfv wcel wss w3a cgrp cbs simp1 subgrcl syl eqid sstrd syl31anc
+      co subgss simp3 simp2 lsmless1x lsmless2x wceq lsmidm sseqtrd ) DEGHIZBDJ
+      ZCDJZKZBCATZDDATZDULUMDCATZUNULELIZDEMHZJZCUQJUJUMUOJULUIUPUIUJUKNZDEOPZU
+      LUIURUSUQDEUQQZUAPZULCDUQUIUJUKUBZVBRUIUJUKUCUQABDCELVAFUDSULUPURURUKUOUN
+      JUTVBVBVCUQADCDELVAFUESRULUIUNDUFUSADEFUGPUH $.
+  $}
+
+  ${
     $d t u x y B $.  $d t u x y K $.  $d t u x y L $.  $d t u x y ph $.
     lsmpropd.b1 $e |- ( ph -> B = ( Base ` K ) ) $.
     lsmpropd.b2 $e |- ( ph -> B = ( Base ` L ) ) $.

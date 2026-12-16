@@ -249583,6 +249583,151 @@ $)
   $}
 
   ${
+    xps0ladd.t $e |- T = ( R Xs. S ) $.
+    xps0ladd.x $e |- X = ( Base ` R ) $.
+    xps0ladd.y $e |- Y = ( Base ` S ) $.
+    xps0ladd.r $e |- ( ph -> R e. Mnd ) $.
+    xps0ladd.s $e |- ( ph -> S e. Mnd ) $.
+    xps0ladd.b $e |- ( ph -> B e. Y ) $.
+    xps0ladd.d $e |- ( ph -> D e. Y ) $.
+    xps0ladd.m $e |- .x. = ( +g ` R ) $.
+    xps0ladd.n $e |- .X. = ( +g ` S ) $.
+    xps0ladd.p $e |- .xb = ( +g ` T ) $.
+    $( Adding two pairs whose first components are the identity.  Ported
+       from theorem "Prod.one__mk__mul__one__mk" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xps0ladd $p |- ( ph -> ( <. ( 0g ` R ) , B >. .xb <. ( 0g ` R ) , D >.
+        ) = <. ( 0g ` R ) , ( B .X. D ) >. ) $=
+      ( c0g cfv cop cmnd wcel eqid mndidcl syl mndcl syl3anc xpsadd wceq mndlid
+      co syl2anc opeq1d eqtrd ) ADUBUCZBUDUSCUDFUOUSUSHUOZBCIUOZUDUSVAUDAUSBUSC
+      DEFGHIUEUEJKLMNOPADUEUFZUSJUFZOJDUSMUSUGZUHUIZQVERAVBVCVCUTJUFOVEVEJHDUSU
+      SMSUJUKAEUEUFBKUFCKUFVAKUFPQRKIEBCNTUJUKSTUAULAUTUSVAAVBVCUTUSUMOVEJHDUSU
+      SMSVDUNUPUQUR $.
+  $}
+
+  ${
+    xps0radd.t $e |- T = ( R Xs. S ) $.
+    xps0radd.x $e |- X = ( Base ` R ) $.
+    xps0radd.y $e |- Y = ( Base ` S ) $.
+    xps0radd.r $e |- ( ph -> R e. Mnd ) $.
+    xps0radd.s $e |- ( ph -> S e. Mnd ) $.
+    xps0radd.a $e |- ( ph -> A e. X ) $.
+    xps0radd.c $e |- ( ph -> C e. X ) $.
+    xps0radd.m $e |- .x. = ( +g ` R ) $.
+    xps0radd.n $e |- .X. = ( +g ` S ) $.
+    xps0radd.p $e |- .xb = ( +g ` T ) $.
+    $( Adding two pairs whose second components are the identity.  Ported
+       from theorem "Prod.mk__one__mul__mk__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xps0radd $p |- ( ph -> ( <. A , ( 0g ` S ) >. .xb <. C , ( 0g ` S ) >.
+        ) = <. ( A .x. C ) , ( 0g ` S ) >. ) $=
+      ( c0g cfv cop cmnd wcel eqid mndidcl syl mndcl syl3anc xpsadd wceq mndlid
+      co syl2anc opeq2d eqtrd ) ABEUBUCZUDCUSUDFUOBCHUOZUSUSIUOZUDUTUSUDABUSCUS
+      DEFGHIUEUEJKLMNOPQAEUEUFZUSKUFZPKEUSNUSUGZUHUIZRVEADUEUFBJUFCJUFUTJUFOQRJ
+      HDBCMSUJUKAVBVCVCVAKUFPVEVEKIEUSUSNTUJUKSTUAULAVAUSUTAVBVCVAUSUMPVEKIEUSU
+      SNTVDUNUPUQUR $.
+  $}
+
+  ${
+    xpsaddsplit.t $e |- T = ( R Xs. S ) $.
+    xpsaddsplit.x $e |- X = ( Base ` R ) $.
+    xpsaddsplit.y $e |- Y = ( Base ` S ) $.
+    xpsaddsplit.r $e |- ( ph -> R e. Mnd ) $.
+    xpsaddsplit.s $e |- ( ph -> S e. Mnd ) $.
+    xpsaddsplit.z $e |- ( ph -> Z e. ( X X. Y ) ) $.
+    xpsaddsplit.m $e |- .x. = ( +g ` R ) $.
+    xpsaddsplit.n $e |- .X. = ( +g ` S ) $.
+    xpsaddsplit.p $e |- .xb = ( +g ` T ) $.
+    $( Every element of a binary product of monoids is the sum of its first
+       component paired with the identity and the identity paired with its
+       second component.  Ported from theorem "Prod.fst__mul__snd" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsaddsplit $p |- ( ph -> ( <. ( 1st ` Z ) , ( 0g ` S ) >. .xb <. ( 0g
+        ` R ) , ( 2nd ` Z ) >. ) = Z ) $=
+      ( wcel c1st cfv c0g cop c2nd cmnd cxp xp1st syl eqid mndidcl xp2nd mndrid
+      co wceq syl2anc eqeltrd mndlid xpsadd opeq12d eqtrd 1st2nd2 eqtr4d ) AJUA
+      UBZCUCUBZUDBUCUBZJUEUBZUDDUNZVDVGUDZJAVHVDVFFUNZVEVGGUNZUDVIAVDVEVFVGBCDE
+      FGUFUFHIKLMNOAJHIUGTZVDHTZPJHIUHUIZACUFTZVEITOICVEMVEUJZUKUIABUFTZVFHTNHB
+      VFLVFUJZUKUIAVLVGITZPJHIULUIZAVJVDHAVQVMVJVDUONVNHFBVDVFLQVRUMUPZVNUQAVKV
+      GIAVOVSVKVGUOOVTIGCVGVEMRVPURUPZVTUQQRSUSAVJVDVKVGWAWBUTVAAVLJVIUOPJHIVBU
+      IVC $.
+  $}
+
+  ${
+    xpscomm.t $e |- T = ( R Xs. S ) $.
+    xpscomm.x $e |- X = ( Base ` R ) $.
+    xpscomm.y $e |- Y = ( Base ` S ) $.
+    xpscomm.r $e |- ( ph -> R e. Mnd ) $.
+    xpscomm.s $e |- ( ph -> S e. Mnd ) $.
+    xpscomm.a $e |- ( ph -> A e. X ) $.
+    xpscomm.b $e |- ( ph -> B e. Y ) $.
+    xpscomm.c $e |- ( ph -> C e. X ) $.
+    xpscomm.d $e |- ( ph -> D e. Y ) $.
+    xpscomm.m $e |- .x. = ( +g ` R ) $.
+    xpscomm.n $e |- .X. = ( +g ` S ) $.
+    xpscomm.p $e |- .xb = ( +g ` T ) $.
+    $( Two elements of a binary product of monoids commute iff their
+       components commute.  Ported from theorem "Prod.commute__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpscomm $p |- ( ph -> ( ( <. A , B >. .xb <. C , D >. ) = ( <. C , D >.
+        .xb <. A , B >. ) <-> ( ( A .x. C ) = ( C .x. A ) /\ ( B .X. D ) = ( D
+        .X. B ) ) ) ) $=
+      ( cop co wceq wa cmnd mndcl syl3anc xpsadd eqeq12d wb opthg syl2anc bitrd
+      wcel ) ABCUFZDEUFZHUGZVAUTHUGZUHBDJUGZCEKUGZUFZDBJUGZECKUGZUFZUHZVDVGUHVE
+      VHUHUIZAVBVFVCVIABCDEFGHIJKUJUJLMNOPQRSTUAUBAFUJUSZBLUSZDLUSZVDLUSZQSUALJ
+      FBDOUCUKULZAGUJUSZCMUSZEMUSZVEMUSZRTUBMKGCEPUDUKULZUCUDUEUMADEBCFGHIJKUJU
+      JLMNOPQRUAUBSTAVLVNVMVGLUSQUASLJFDBOUCUKULAVQVSVRVHMUSRUBTMKGECPUDUKULUCU
+      DUEUMUNAVOVTVJVKUOVPWAVDVEVGVHLMUPUQUR $.
+  $}
+
+  ${
+    xpsinlinr.t $e |- T = ( R Xs. S ) $.
+    xpsinlinr.x $e |- X = ( Base ` R ) $.
+    xpsinlinr.y $e |- Y = ( Base ` S ) $.
+    xpsinlinr.r $e |- ( ph -> R e. Mnd ) $.
+    xpsinlinr.s $e |- ( ph -> S e. Mnd ) $.
+    xpsinlinr.a $e |- ( ph -> A e. X ) $.
+    xpsinlinr.b $e |- ( ph -> B e. Y ) $.
+    xpsinlinr.m $e |- .x. = ( +g ` R ) $.
+    xpsinlinr.n $e |- .X. = ( +g ` S ) $.
+    xpsinlinr.p $e |- .xb = ( +g ` T ) $.
+    $( In a binary product of monoids, an element of the first factor
+       commutes with an element of the second factor, both embedded with the
+       identity in the other component.  Ported from theorem
+       "MonoidHom.commute__inl__inr" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Prod).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsinlinr $p |- ( ph -> ( <. A , ( 0g ` S ) >. .xb <. ( 0g ` R ) , B >.
+        ) = ( <. ( 0g ` R ) , B >. .xb <. A , ( 0g ` S ) >. ) ) $=
+      ( c0g cfv cop co cmnd wcel eqid mndidcl syl mndrid syl2anc eqeltrd mndlid
+      wceq xpsadd opeq12d eqtrd eqtr4d ) ABEUBUCZUDZDUBUCZCUDZFUEZBCUDZVCVAFUEZ
+      AVDBVBHUEZUTCIUEZUDVEABUTVBCDEFGHIUFUFJKLMNOPQAEUFUGZUTKUGPKEUTNUTUHZUIUJ
+      ZADUFUGZVBJUGOJDVBMVBUHZUIUJZRAVGBJAVLBJUGZVGBUOOQJHDBVBMSVMUKULZQUMAVHCK
+      AVICKUGZVHCUOPRKIECUTNTVJUNULZRUMSTUAUPAVGBVHCVPVRUQURAVFVBBHUEZCUTIUEZUD
+      VEAVBCBUTDEFGHIUFUFJKLMNOPVNRQVKAVSBJAVLVOVSBUOOQJHDBVBMSVMUNULZQUMAVTCKA
+      VIVQVTCUOPRKIECUTNTVJUKULZRUMSTUAUPAVSBVTCWAWBUQURUS $.
+  $}
+
+  ${
     $d F a d f i j k x y $.  $d G a d f i j k x y $.  $d .+ i j k x y $.
     $d H a b c d f i x y $.  $d X i j k x y $.  $d Y a b c d f i j k x y $.
     $d .+^ a b c d f i j k x y $.  $d a b c i j k x y ph $.

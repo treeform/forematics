@@ -348486,6 +348486,78 @@ $)
       GUHNUEUFUGOPUEUJUHNZUFUECDQFGULCDRABCDTUASUEUJUKNUFUEUICBCDUBUCSUD $.
   $}
 
+  ${
+    $( The intersection of two subsets of the base set belongs to a filter
+       if and only if both sets do.  Compare ~ filin .  Ported from theorem
+       "inter__mem__iff" in Lean's Mathlib (Mathlib.Order.Filter.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    filinb $p |- ( ( F e. ( Fil ` X ) /\ A C_ X /\ B C_ X ) -> ( ( A i^i B
+        ) e. F <-> ( A e. F /\ B e. F ) ) ) $=
+      ( cfil cfv wcel wss w3a cin wa simpl1 simpr simpl2 inss1 a1i filss simpl3
+      syl13anc inss2 jca filin 3expb 3ad2antl1 impbida ) CDEFGZADHZBDHZIZABJZCG
+      ZACGZBCGZKZUIUKKZULUMUOUFUKUGUJAHZULUFUGUHUKLZUIUKMZUFUGUHUKNUPUOABOPUJAC
+      DQSUOUFUKUHUJBHZUMUQURUFUGUHUKRUSUOABTPUJBCDQSUAUFUGUNUKUHUFULUMUKABCDUBU
+      CUDUE $.
+  $}
+
+  ${
+    $( If a set and the complement of another set belong to a filter, then
+       so does their difference.  Ported from theorem "sdiff__mem" in Lean's
+       Mathlib (Mathlib.Order.Filter.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fildif $p |- ( ( F e. ( Fil ` X ) /\ A e. F /\ ( X \ B ) e. F ) -> ( A
+        \ B ) e. F ) $=
+      ( cfil cfv wcel cdif w3a cin wss simp1 filin difss filelss 3adant3 sstrid
+      indif2 inss1 ssdif ax-mp eqsstri a1i filss syl13anc ) CDEFGZACGZDBHZCGZIZ
+      UFAUHJZCGABHZDKUKULKZULCGUFUGUILAUHCDMUJULADABNUFUGADKUIACDOPQUMUJUKADJZB
+      HZULADBRUNAKUOULKADSUNABTUAUBUCUKULCDUDUE $.
+  $}
+
+  ${
+    $( Modus ponens for filters: if ` A ` belongs to a filter, and so does
+       the set of points where membership in ` A ` implies membership in ` B `
+       , then ` B ` belongs to the filter.  Ported from theorem "mp__mem" in
+       Lean's Mathlib (Mathlib.Order.Filter.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    filmp $p |- ( ( F e. ( Fil ` X ) /\ ( B C_ X /\ A e. F /\ ( ( X \ A )
+        u. B ) e. F ) ) -> B e. F ) $=
+      ( cfil cfv wcel wss cdif cun w3a wa cin simpl simpr2 simpr3 filin syl3anc
+      c0 eqtri simpr1 indi disjdif uneq1i 0un inss2 eqsstri a1i filss syl13anc
+      ) CDEFGZBDHZACGZDAIZBJZCGZKZLZUKAUOMZCGZULUSBHZBCGUKUQNZURUKUMUPUTVBUKULU
+      MUPOUKULUMUPPAUOCDQRUKULUMUPUAVAURUSABMZBUSSVCJZVCUSAUNMZVCJVDAUNBUBVESVC
+      ADUCUDTVCUETABUFUGUHUSBCDUIUJ $.
+  $}
+
+  ${
+    $( The union of a member of one filter and a member of another belongs
+       to the intersection of the filters, which is their supremum in Mathlib's
+       order.  Compare ~ infil .  Ported from theorem "union__mem__sup" in
+       Lean's Mathlib (Mathlib.Order.Filter.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    filunin $p |- ( ( ( F e. ( Fil ` X ) /\ G e. ( Fil ` X ) ) /\ ( A e. F
+        /\ B e. G ) ) -> ( A u. B ) e. ( F i^i G ) ) $=
+      ( cfil cfv wcel cun wss simpll simprl filelss syl2anc simplr simprr filss
+      wa a1i syl13anc unssd ssun1 ssun2 elind ) CEFGZHZDUEHZRZACHZBDHZRZRZCDABI
+      ZULUFUIUMEJZAUMJZUMCHUFUGUKKZUHUIUJLZULABEULUFUIAEJUPUQACEMNULUGUJBEJUFUG
+      UKOZUHUIUJPZBDEMNUAZUOULABUBSAUMCEQTULUGUJUNBUMJZUMDHURUSUTVAULBAUCSBUMDE
+      QTUD $.
+  $}
+
   $( No filter containing a finite element is free.  (Contributed by Jeff
      Hankins, 5-Dec-2009.)  (Revised by Stefan O'Rear, 2-Aug-2015.) $)
   filfinnfr $p |- ( ( F e. ( Fil ` X ) /\ S e. F /\ S e. Fin ) ->

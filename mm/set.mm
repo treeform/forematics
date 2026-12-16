@@ -232031,6 +232031,210 @@ $)
       EULUIUJUOFRURUSACDFGHUEUFUGUH $.
   $}
 
+  ${
+    clateq1led.b $e |- B = ( Base ` K ) $.
+    clateq1led.l $e |- .<_ = ( le ` K ) $.
+    clateq1led.t $e |- .1. = ( 1. ` K ) $.
+    clateq1led.1 $e |- ( ph -> K e. CLat ) $.
+    clateq1led.2 $e |- ( ph -> X e. B ) $.
+    clateq1led.3 $e |- ( ph -> Y e. B ) $.
+    clateq1led.4 $e |- ( ph -> X .<_ Y ) $.
+    clateq1led.5 $e |- ( ph -> X = .1. ) $.
+    $( An element of a complete lattice that is greater than or equal to the
+       greatest element is the greatest element (deduction form).  Ported from
+       theorem "eq__top__mono" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clateq1led $p |- ( ph -> Y = .1. ) $=
+      ( wbr wceq eqbrtrrd ccla wcel wb clat1le syl2anc mpbid ) ACGEPZGCQZAFCGEO
+      NRADSTGBTUEUFUAKMBCDEGHIJUBUCUD $.
+  $}
+
+  ${
+    clateq0led.b $e |- B = ( Base ` K ) $.
+    clateq0led.l $e |- .<_ = ( le ` K ) $.
+    clateq0led.z $e |- .0. = ( 0. ` K ) $.
+    clateq0led.1 $e |- ( ph -> K e. CLat ) $.
+    clateq0led.2 $e |- ( ph -> X e. B ) $.
+    clateq0led.3 $e |- ( ph -> Y e. B ) $.
+    clateq0led.4 $e |- ( ph -> X .<_ Y ) $.
+    clateq0led.5 $e |- ( ph -> Y = .0. ) $.
+    $( An element of a complete lattice that is less than or equal to the
+       least element is the least element (deduction form).  Ported from
+       theorem "eq__bot__mono" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clateq0led $p |- ( ph -> X = .0. ) $=
+      ( wbr wceq breqtrd ccla wcel wb clatle0 syl2anc mpbid ) AEGDPZEGQZAEFGDNO
+      RACSTEBTUEUFUAKLBCDEGHIJUBUCUD $.
+  $}
+
+  ${
+    clatne1led.b $e |- B = ( Base ` K ) $.
+    clatne1led.l $e |- .<_ = ( le ` K ) $.
+    clatne1led.t $e |- .1. = ( 1. ` K ) $.
+    clatne1led.1 $e |- ( ph -> K e. CLat ) $.
+    clatne1led.2 $e |- ( ph -> X e. B ) $.
+    clatne1led.3 $e |- ( ph -> Y e. B ) $.
+    clatne1led.4 $e |- ( ph -> X .<_ Y ) $.
+    clatne1led.5 $e |- ( ph -> Y =/= .1. ) $.
+    $( An element of a complete lattice that is less than or equal to an
+       element other than the greatest element is not the greatest element
+       (deduction form).  Ported from theorem "ne__top__of__le__ne__top" in
+       Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatne1led $p |- ( ph -> X =/= .1. ) $=
+      ( wne wceq wbr wi wcel biimpcd syl ccla wb clat1le syl2anc sylibd necon3d
+      breq1 mpd ) AGCPFCPOAFCGCAFCQZCGERZGCQZAFGERZUKULSNUKUNULFCGEUIUAUBADUCTG
+      BTULUMUDKMBCDEGHIJUEUFUGUHUJ $.
+  $}
+
+  ${
+    clatne0led.b $e |- B = ( Base ` K ) $.
+    clatne0led.l $e |- .<_ = ( le ` K ) $.
+    clatne0led.z $e |- .0. = ( 0. ` K ) $.
+    clatne0led.1 $e |- ( ph -> K e. CLat ) $.
+    clatne0led.2 $e |- ( ph -> X e. B ) $.
+    clatne0led.3 $e |- ( ph -> Y e. B ) $.
+    clatne0led.4 $e |- ( ph -> X .<_ Y ) $.
+    clatne0led.5 $e |- ( ph -> X =/= .0. ) $.
+    $( An element of a complete lattice that is greater than or equal to an
+       element other than the least element is not the least element (deduction
+       form).  Ported from theorem "ne__bot__of__le__ne__bot" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatne0led $p |- ( ph -> Y =/= .0. ) $=
+      ( wne wceq wbr wi wcel biimpcd syl ccla wb clatle0 syl2anc sylibd necon3d
+      breq2 mpd ) AEGPFGPOAFGEGAFGQZEGDRZEGQZAEFDRZUKULSNUKUNULFGEDUIUAUBACUCTE
+      BTULUMUDKLBCDEGHIJUEUFUGUHUJ $.
+  $}
+
+  ${
+    clat01eq0.b $e |- B = ( Base ` K ) $.
+    clat01eq0.z $e |- .0. = ( 0. ` K ) $.
+    clat01eq0.t $e |- .1. = ( 1. ` K ) $.
+    $( If the least and greatest elements of a complete lattice are equal,
+       every element is the least element.  Ported from theorem
+       "eq__bot__of__bot__eq__top" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clat01eq0 $p |- ( ( K e. CLat /\ X e. B ) -> ( .0. = .1. -> X = .0. ) )
+        $=
+      ( ccla wcel wa wceq cple cfv wbr eqid clatle1 adantr simpr breqtrrd mpbid
+      wb clatle0 ex ) CIJDAJKZEBLZDELZUEUFKZDECMNZOZUGUHDBEUIUEDBUIOUFABCUIDFUI
+      PZHQRUEUFSTUEUJUGUBUFACUIDEFUKGUCRUAUD $.
+  $}
+
+  ${
+    clat01eq1.b $e |- B = ( Base ` K ) $.
+    clat01eq1.z $e |- .0. = ( 0. ` K ) $.
+    clat01eq1.t $e |- .1. = ( 1. ` K ) $.
+    $( If the least and greatest elements of a complete lattice are equal,
+       every element is the greatest element.  Ported from theorem
+       "eq__top__of__bot__eq__top" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clat01eq1 $p |- ( ( K e. CLat /\ X e. B ) -> ( .0. = .1. -> X = .1. ) )
+        $=
+      ( ccla wcel wa wceq cple cfv wbr simpr eqid clat0le adantr eqbrtrrd mpbid
+      wb clat1le ex ) CIJDAJKZEBLZDBLZUEUFKZBDCMNZOZUGUHEBDUIUEUFPUEEDUIOUFACUI
+      DEFUIQZGRSTUEUJUGUBUFABCUIDFUKHUCSUAUD $.
+  $}
+
+  ${
+    $d y z $.
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y U $.
+    $d y X $.
+    $d y .<_ $.
+    $d z B $.
+    $d z K $.
+    $d z S $.
+    $d z U $.
+    $d z X $.
+    $d z .<_ $.
+    clatlelub.b $e |- B = ( Base ` K ) $.
+    clatlelub.l $e |- .<_ = ( le ` K ) $.
+    clatlelub.u $e |- U = ( lub ` K ) $.
+    $( An element of a complete lattice is less than or equal to the least
+       upper bound of a subset iff it is less than or equal to every upper
+       bound of the subset.  Ported from theorem "le__sSup__iff" in Lean's
+       Mathlib (Mathlib.Order.CompleteLattice.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatlelub $p |- ( ( K e. CLat /\ S C_ B /\ X e. B ) -> ( X .<_ ( U ` S
+        ) <-> A. z e. B ( A. y e. S y .<_ z -> X .<_ z ) ) ) $=
+      ( wcel wbr cv wral wi wa syl 3adant3 breq2 ccla wss w3a cfv simpl1 simpl2
+      simpr lubl syl3anc clat clatl clatlubcl syl2anc lattr syl13anc expd syl5d
+      simpl3 ralrimdva lubub 3expa ralrimiva wceq ralbidv imbi12d rspcv impbid
+      mpid ) FUALZDCUBZHCLZUCZHDEUDZGMZANZBNZGMZADOZHVPGMZPZBCOZVLVNVTBCVLVPCLZ
+      QZVRVMVPGMZVNVSWCVIVJWBVRWDPVIVJVKWBUEZVIVJVKWBUFZVLWBUGZACDEFGVPIJKUHUIW
+      CVNWDVSWCFUJLZVKVMCLZWBVNWDQVSPWCVIWHWEFUKRVIVJVKWBURWCVIVJWIWEWFCDEFIKUL
+      ZUMWGCFGHVMVPIJUNUOUPUQUSVLWAVOVMGMZADOZVNVIVJWLVKVIVJQWKADVIVJVODLWKCDEF
+      GVOIJKUTVAVBSVLWIWAWLVNPZPVIVJWIVKWJSVTWMBVMCVPVMVCZVRWLVSVNWNVQWKADVPVMV
+      OGTVDVPVMHGTVEVFRVHVG $.
+  $}
+
+  ${
+    $d y z $.
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y G $.
+    $d y X $.
+    $d y .<_ $.
+    $d z B $.
+    $d z K $.
+    $d z S $.
+    $d z G $.
+    $d z X $.
+    $d z .<_ $.
+    clatglbleb.b $e |- B = ( Base ` K ) $.
+    clatglbleb.l $e |- .<_ = ( le ` K ) $.
+    clatglbleb.g $e |- G = ( glb ` K ) $.
+    $( The greatest lower bound of a subset of a complete lattice is less
+       than or equal to an element iff every lower bound of the subset is.
+       Ported from theorem "sInf__le__iff" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglbleb $p |- ( ( K e. CLat /\ S C_ B /\ X e. B ) -> ( ( G ` S ) .<_
+        X <-> A. z e. B ( A. y e. S z .<_ y -> z .<_ X ) ) ) $=
+      ( wcel wbr cv wral wi wa syl 3adant3 breq1 ccla wss w3a cfv simpl1 simpl2
+      simpr clatleglb syl3anc biimprd clat clatl clatglbcl syl2anc simpl3 lattr
+      wb syl13anc expd com23 ralrimdva clatglble ralrimiva wceq ralbidv imbi12d
+      syl5d 3expa rspcv mpid impbid ) FUALZDCUBZHCLZUCZDEUDZHGMZBNZANZGMZADOZVR
+      HGMZPZBCOZVOVQWCBCVOVRCLZQZWAVRVPGMZVQWBWFWGWAWFVLWEVMWGWAUQVLVMVNWEUEZVO
+      WEUGZVLVMVNWEUFZACDEFGVRIJKUHUIUJWFWGVQWBWFWGVQWBWFFUKLZWEVPCLZVNWGVQQWBP
+      WFVLWKWHFULRWIWFVLVMWLWHWJCDEFIKUMZUNVLVMVNWEUOCFGVRVPHIJUPURUSUTVGVAVOWD
+      VPVSGMZADOZVQVLVMWOVNVLVMQWNADVLVMVSDLWNCDEFGVSIJKVBVHVCSVOWLWDWOVQPZPVLV
+      MWLVNWMSWCWPBVPCVRVPVDZWAWOWBVQWQVTWNADVRVPVSGTVEVRVPHGTVFVIRVJVK $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

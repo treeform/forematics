@@ -284965,6 +284965,179 @@ $)
   $}
 
   ${
+    crngsqadd2.b $e |- B = ( Base ` R ) $.
+    crngsqadd2.p $e |- .+ = ( +g ` R ) $.
+    crngsqadd2.t $e |- .x. = ( .r ` R ) $.
+    crngsqadd2.o $e |- .1. = ( 1r ` R ) $.
+    crngsqadd2.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    crngsqadd2.c $e |- ( ph -> R e. CRing ) $.
+    crngsqadd2.x $e |- ( ph -> X e. B ) $.
+    crngsqadd2.y $e |- ( ph -> Y e. B ) $.
+    $( The square of a sum of two elements of a commutative ring, with the
+       middle term last.  Compare ~ crngsqadd .  Ported from theorem "add__sq'"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    crngsqadd2 $p |- ( ph -> ( 2 .^ ( X .+ Y ) ) = ( ( ( 2 .^ X ) .+ ( 2 .^
+        Y ) ) .+ ( ( ( .1. .+ .1. ) .x. X ) .x. Y ) ) ) $=
+      ( c2 co wcel crngsqadd crngringd ringabld cmgp cfv cmnd cn0 crg eqid 2nn0
+      ringmgp syl a1i mgpbas mulgnn0cl syl3anc ringgrpd ringidcld ringcld abl32
+      grpcld eqtrd ) ARHICSGSRHGSZFFCSZHESZIESZCSRIGSZCSVCVGCSVFCSABCDEFGHIJKLM
+      NOPQUAABCDVCVFVGJKADADOUBZUCADUDUEZUFTZRUGTZHBTVCBTADUHTVJVHDVIVIUIZUKULZ
+      VKAUJUMZPBGVIRHBDVIVLJUNZNUOUPABDEVEIJLVHABDEVDHJLVHABCDFFJKADVHUQABDFJMV
+      HURZVPVAPUSQUSAVJVKIBTVGBTVMVNQBGVIRIVONUOUPUTVB $.
+  $}
+
+  ${
+    crngsubsq2.b $e |- B = ( Base ` R ) $.
+    crngsubsq2.p $e |- .+ = ( +g ` R ) $.
+    crngsubsq2.t $e |- .x. = ( .r ` R ) $.
+    crngsubsq2.m $e |- .- = ( -g ` R ) $.
+    crngsubsq2.o $e |- .1. = ( 1r ` R ) $.
+    crngsubsq2.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    crngsubsq2.c $e |- ( ph -> R e. CRing ) $.
+    crngsubsq2.x $e |- ( ph -> X e. B ) $.
+    crngsubsq2.y $e |- ( ph -> Y e. B ) $.
+    $( The square of a difference of two elements of a commutative ring,
+       with the middle term last.  Compare ~ crngsubsq .  Ported from theorem
+       "sub__sq'" in Lean's Mathlib (Mathlib.Algebra.Ring.Commute).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    crngsubsq2 $p |- ( ph -> ( 2 .^ ( X .- Y ) ) = ( ( ( 2 .^ X ) .+ ( 2 .^
+        Y ) ) .- ( ( ( .1. .+ .1. ) .x. X ) .x. Y ) ) ) $=
+      ( co c2 crngsubsq cabl wcel wceq crngringd ringabld cmgp cfv cmnd cn0 crg
+      eqid ringmgp syl 2nn0 mgpbas mulgnn0cl syl3anc ringgrpd ringidcld ringcld
+      a1i grpcld abladdsub syl13anc eqtr4d ) AUAIJHTGTUAIGTZFFCTZIETZJETZHTUAJG
+      TZCTZVHVLCTVKHTZABCDEFGHIJKLMNOPQRSUBADUCUDVHBUDZVLBUDZVKBUDVNVMUEADADQUF
+      ZUGADUHUIZUJUDZUAUKUDZIBUDVOADULUDVSVQDVRVRUMZUNUOZVTAUPVCZRBGVRUAIBDVRWA
+      KUQZPURUSAVSVTJBUDVPWBWCSBGVRUAJWDPURUSABDEVJJKMVQABDEVIIKMVQABCDFFKLADVQ
+      UTABDFKOVQVAZWEVDRVBSVBBCDHVHVLVKKLNVEVFVG $.
+  $}
+
+  ${
+    crngmuladdself.b $e |- B = ( Base ` R ) $.
+    crngmuladdself.p $e |- .+ = ( +g ` R ) $.
+    crngmuladdself.t $e |- .x. = ( .r ` R ) $.
+    crngmuladdself.o $e |- .1. = ( 1r ` R ) $.
+    crngmuladdself.c $e |- ( ph -> R e. CRing ) $.
+    crngmuladdself.x $e |- ( ph -> X e. B ) $.
+    crngmuladdself.y $e |- ( ph -> Y e. B ) $.
+    $( The product of a sum of two elements of a commutative ring with
+       itself.  Compare ~ crngsqadd .  Ported from theorem "add__mul__self__eq"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    crngmuladdself $p |- ( ph -> ( ( X .+ Y ) .x. ( X .+ Y ) ) = ( ( ( X
+        .x. X ) .+ ( ( ( .1. .+ .1. ) .x. X ) .x. Y ) ) .+ ( Y .x. Y ) ) ) $=
+      ( co c2 wcel wceq mulg2 cfv cmg crngringd ringgrpd grpcld mgpbas mgpplusg
+      cmgp eqid syl crngsqadd eqtr3d oveq1d oveq12d eqtrd ) AGHCPZUPEPZQGDUHUAZ
+      UBUAZPZFFCPGEPHEPZCPZQHUSPZCPZGGEPZVACPZHHEPZCPAQUPUSPZUQVDAUPBRVHUQSABCD
+      GHIJADADMUCUDNOUEBEUSURUPBDURURUIZIUFZUSUIZDEURVIKUGZTUJABCDEFUSGHIJKLVKM
+      NOUKULAVBVFVCVGCAUTVEVACAGBRUTVESNBEUSURGVJVKVLTUJUMAHBRVCVGSOBEUSURHVJVK
+      VLTUJUNUO $.
+  $}
+
+  ${
+    ringneg1expif.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1expif.n $e |- N = ( invg ` R ) $.
+    ringneg1expif.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1expif.r $e |- ( ph -> R e. Ring ) $.
+    ringneg1expif.k $e |- ( ph -> K e. NN0 ) $.
+    $( A power of the negative of the ring unity is the ring unity or its
+       negative, according to the parity of the exponent.  Compare ~
+       ringneg1expev and ~ ringneg1expodd .  Ported from theorem
+       "neg__one__pow__eq__ite" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Parity).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1expif $p |- ( ph -> ( K .^ ( N ` .1. ) ) = if ( 2 || K , .1. ,
+        ( N ` .1. ) ) ) $=
+      ( c2 cdvds wceq wa wcel adantr simpr adantl eqtr4d wbr cfv co cif crg cn0
+      ringneg1expev iftrue wn ringneg1expodd iffalse pm2.61dan ) ALEMUAZECFUBZD
+      UCZUMCUNUDZNAUMOZUOCUPUQBCDEFGHIABUEPZUMJQAEUFPZUMKQAUMRUGUMUPCNAUMCUNUHS
+      TAUMUIZOZUOUNUPVABCDEFGHIAURUTJQAUSUTKQAUTRUJUTUPUNNAUMCUNUKSTUL $.
+  $}
+
+  ${
+    ringneg1expcong.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1expcong.n $e |- N = ( invg ` R ) $.
+    ringneg1expcong.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1expcong.r $e |- ( ph -> R e. Ring ) $.
+    ringneg1expcong.mk $e |- ( ph -> M e. NN0 ) $.
+    ringneg1expcong.k $e |- ( ph -> K e. NN0 ) $.
+    ringneg1expcong.pk $e |- ( ph -> ( 2 || M <-> 2 || K ) ) $.
+    $( Two powers of the negative of the ring unity are equal if the
+       exponents have the same parity.  Ported from theorem
+       "neg__one__pow__congr" in Lean's Mathlib (Mathlib.Algebra.Ring.Parity).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1expcong $p |- ( ph -> ( M .^ ( N ` .1. ) ) = ( K .^ ( N ` .1. )
+        ) ) $=
+      ( co c2 cdvds wbr cif ringneg1expif cfv ifbid eqtrd eqtr4d ) AFCGUAZDOZPE
+      QRZCUESZEUEDOAUFPFQRZCUESUHABCDFGHIJKLTAUIUGCUENUBUCABCDEGHIJKMTUD $.
+  $}
+
+  ${
+    ringneg1expeq1.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1expeq1.n $e |- N = ( invg ` R ) $.
+    ringneg1expeq1.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1expeq1.r $e |- ( ph -> R e. Ring ) $.
+    ringneg1expeq1.k $e |- ( ph -> K e. NN0 ) $.
+    ringneg1expeq1.ne $e |- ( ph -> ( N ` .1. ) =/= .1. ) $.
+    $( If the negative of the ring unity differs from the unity, a power of
+       it is the unity iff the exponent is even.  Ported from theorem
+       "neg__one__pow__eq__one__iff__even" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Parity).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1expeq1 $p |- ( ph -> ( ( K .^ ( N ` .1. ) ) = .1. <-> 2 || K )
+        ) $=
+      ( cfv co wne wa wcel adantr simpr ex wceq c2 cdvds wbr crg ringneg1expodd
+      wn cn0 eqnetrd necon4bd ringneg1expev impbid ) AECFMZDNZCUAZUBEUCUDZAUPUN
+      CAUPUGZUNCOAUQPZUNUMCURBCDEFGHIABUEQZUQJRAEUHQZUQKRAUQSUFAUMCOUQLRUITUJAU
+      PUOAUPPBCDEFGHIAUSUPJRAUTUPKRAUPSUKTUL $.
+  $}
+
+  ${
+    ringneg1expeqneg1.o $e |- .1. = ( 1r ` R ) $.
+    ringneg1expeqneg1.n $e |- N = ( invg ` R ) $.
+    ringneg1expeqneg1.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringneg1expeqneg1.r $e |- ( ph -> R e. Ring ) $.
+    ringneg1expeqneg1.k $e |- ( ph -> K e. NN0 ) $.
+    ringneg1expeqneg1.ne $e |- ( ph -> ( N ` .1. ) =/= .1. ) $.
+    $( If the negative of the ring unity differs from the unity, a power of
+       it is the negative of the unity iff the exponent is odd.  Ported from
+       theorem "neg__one__pow__eq__neg__one__iff__odd" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Parity).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringneg1expeqneg1 $p |- ( ph -> ( ( K .^ ( N ` .1. ) ) = ( N ` .1. )
+        <-> -. 2 || K ) ) $=
+      ( cfv co wne wa wcel adantr simpr ex wceq cdvds wbr crg cn0 ringneg1expev
+      c2 wn necomd eqnetrd necon2bd ringneg1expodd impbid ) AECFMZDNZUNUAZUGEUB
+      UCZUHZAUQUOUNAUQUOUNOAUQPZUOCUNUSBCDEFGHIABUDQZUQJRAEUEQZUQKRAUQSUFUSUNCA
+      UNCOUQLRUIUJTUKAURUPAURPBCDEFGHIAUTURJRAVAURKRAURSULTUM $.
+  $}
+
+  ${
     unitinvself.b $e |- B = ( Base ` R ) $.
     unitinvself.t $e |- .x. = ( .r ` R ) $.
     unitinvself.o $e |- .1. = ( 1r ` R ) $.

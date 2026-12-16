@@ -346928,6 +346928,200 @@ $)
   $}
 
   ${
+    densinopn.1 $e |- X = U. J $.
+    $( A dense set meets every nonempty open set.  Compare ~ clsinopnn0 .
+       Ported from theorem "Dense.inter__open__nonempty" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densinopn $p |- ( ( ( J e. Top /\ S C_ X /\ ( ( cls ` J ) ` S ) = X )
+        /\ ( U e. J /\ U =/= (/) ) ) -> ( U i^i S ) =/= (/) ) $=
+      ( ctop wcel wss ccl cfv wceq w3a c0 wne wa cin simprr simpl3 ineq1d sylib
+      simprl elssuni syl sseqtrrdi sseqin2 eqtrd neeq1d mpbird wb simpl1 simpl2
+      cuni clsinopnn0 syl3anc mpbid incom neeq1i ) CFGZADHZACIJJZDKZLZBCGZBMNZO
+      ZOZABPZMNZBAPZMNVFUTBPZMNZVHVFVKVDVBVCVDQVFVJBMVFVJDBPZBVFUTDBURUSVAVERSV
+      FBDHVLBKVFBCULZDVFVCBVMHVBVCVDUAZBCUBUCEUDBDUETUFUGUHVFURUSVCVKVHUIURUSVA
+      VEUJURUSVAVEUKVNACBDEUMUNUOVGVIMABUPUQT $.
+  $}
+
+  ${
+    $d x y J $.
+    $d x y S $.
+    $d x y X $.
+    densinopnb.1 $e |- X = U. J $.
+    $( A set is dense iff it meets every nonempty open set.  Compare ~
+       densinopn and ~ elcls .  Ported from theorem "dense__iff__inter__open"
+       in Lean's Mathlib (Mathlib.Topology.Closure).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    densinopnb $p |- ( ( J e. Top /\ S C_ X ) -> ( ( ( cls ` J ) ` S ) = X
+        <-> A. x e. J ( x =/= (/) -> ( x i^i S ) =/= (/) ) ) ) $=
+      ( vy ctop wcel wss wa ccl cfv wceq cv c0 wne cin wi wral ex w3a densinopn
+      expr ralrimiva 3expia clsss3 adantr simplr ne0i imim1i ralimi syl simplll
+      wb simpllr simpr elcls syl3anc mpbird ssrdv eqssd impbid ) CGHZBDIZJZBCKL
+      LZDMZANZOPZVHBQOPZRZACSZVCVDVGVLVCVDVGUAZVKACVMVHCHVIVJBVHCDEUBUCUDUEVEVL
+      VGVEVLJZVFDVEVFDIVLBCDEUFUGVNFDVFVNFNZDHZVOVFHZVNVPJZVQVOVHHZVJRZACSZVRVL
+      WAVEVLVPUHVKVTACVSVIVJVHVOUIUJUKULVRVCVDVPVQWAUNVCVDVLVPUMVCVDVLVPUOVNVPU
+      PAVOBCDEUQURUSTUTVATVB $.
+  $}
+
+  ${
+    densn0.1 $e |- X = U. J $.
+    $( A dense set is nonempty iff the space is nonempty.  Ported from
+       theorem "Dense.nonempty__iff" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densn0 $p |- ( ( J e. Top /\ S C_ X /\ ( ( cls ` J ) ` S ) = X ) -> ( S
+        =/= (/) <-> X =/= (/) ) ) $=
+      ( ctop wcel wss ccl cfv wceq w3a c0 wb clsne0 3adant3 simp3 neeq1d bitr3d
+      wne ) BEFZACGZABHIIZCJZKZUBLSZALSZCLSTUAUEUFMUCABCDNOUDUBCLTUAUCPQR $.
+  $}
+
+  ${
+    densss.1 $e |- X = U. J $.
+    $( A set including a dense set is dense.  Compare ~ clsss .  Ported from
+       theorem "Dense.mono" in Lean's Mathlib (Mathlib.Topology.Closure).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    densss $p |- ( ( ( J e. Top /\ S C_ X /\ T C_ S ) /\ ( ( cls ` J ) ` T
+        ) = X ) -> ( ( cls ` J ) ` S ) = X ) $=
+      ( ctop wcel wss w3a ccl cfv wceq simpl1 simpl2 clsss3 syl2anc simpr clsss
+      wa adantr eqsstrrd eqssd ) CFGZADHZBAHZIZBCJKZKZDLZSZAUGKZDUJUCUDUKDHUCUD
+      UEUIMUCUDUEUINACDEOPUJDUHUKUFUIQUFUHUKHUIABCDERTUAUB $.
+  $}
+
+  ${
+    densopnss.1 $e |- X = U. J $.
+    $( An open set is included in the closure of its intersection with a
+       dense set.  Compare ~ opnincls .  Ported from theorem
+       "Dense.open__subset__closure__inter" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densopnss $p |- ( ( ( J e. Top /\ S C_ X /\ U e. J ) /\ ( ( cls ` J ) `
+        S ) = X ) -> U C_ ( ( cls ` J ) ` ( U i^i S ) ) ) $=
+      ( ctop wcel wss w3a ccl cfv wceq wa cin simpr ineq2d incom simpl3 elssuni
+      cuni syl sseqtrrdi sseqin2 sylib eqtrid eqtrd opnincls adantr eqsstrrd )
+      CFGZADHZBCGZIZACJKZKZDLZMZBBUONZBANUNKZUQURBDNZBUQUODBUMUPOPUQUTDBNZBBDQU
+      QBDHVABLUQBCTZDUQULBVBHUJUKULUPRBCSUAEUBBDUCUDUEUFUMURUSHUPACBDEUGUHUI $.
+  $}
+
+  ${
+    densinopnl.1 $e |- X = U. J $.
+    $( The intersection of two dense sets is dense if the first one is open.
+       Ported from theorem "Dense.inter__of__isOpen__left" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densinopnl $p |- ( ( ( J e. Top /\ S C_ X /\ T C_ X ) /\ ( S e. J /\ (
+        ( cls ` J ) ` S ) = X /\ ( ( cls ` J ) ` T ) = X ) ) -> ( ( cls ` J ) `
+        ( S i^i T ) ) = X ) $=
+      ( ctop wcel wss w3a ccl cfv wceq wa cin simpl1 simpl2 ssinss1 syl syl2anc
+      clsss3 simpr2 clscld simpl3 simpr1 simpr3 densopnss syl31anc clsss2 eqssd
+      ccld eqsstrrd ) CFGZADHZBDHZIZACGZACJKZKZDLZBUQKDLZIZMZABNZUQKZDVBULVCDHZ
+      VDDHULUMUNVAOZVBUMVEULUMUNVAPABDQRZVCCDETSVBDURVDUOUPUSUTUAVBVDCUJKGZAVDH
+      ZURVDHVBULVEVHVFVGVCCDEUBSVBULUNUPUTVIVFULUMUNVAUCUOUPUSUTUDUOUPUSUTUEBAC
+      DEUFUGVDACDEUHSUKUI $.
+  $}
+
+  ${
+    densinopnr.1 $e |- X = U. J $.
+    $( The intersection of two dense sets is dense if the second one is
+       open.  Compare ~ densinopnl .  Ported from theorem
+       "Dense.inter__of__isOpen__right" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densinopnr $p |- ( ( ( J e. Top /\ S C_ X /\ T C_ X ) /\ ( T e. J /\ (
+        ( cls ` J ) ` S ) = X /\ ( ( cls ` J ) ` T ) = X ) ) -> ( ( cls ` J ) `
+        ( S i^i T ) ) = X ) $=
+      ( ctop wcel wss w3a ccl cfv wceq wa cin incom fveq2i simpl1 simpl3 simpl2
+      simpr1 simpr3 simpr2 densinopnl syl33anc eqtr3id ) CFGZADHZBDHZIZBCGZACJK
+      ZKDLZBUKKDLZIZMZABNZUKKBANZUKKZDUQUPUKBAOPUOUFUHUGUJUMULURDLUFUGUHUNQUFUG
+      UHUNRUFUGUHUNSUIUJULUMTUIUJULUMUAUIUJULUMUBBACDEUCUDUE $.
+  $}
+
+  ${
+    densneiin.1 $e |- X = U. J $.
+    $( A dense set meets every neighborhood of every point.  Compare ~
+       neindisj .  Ported from theorem "Dense.inter__nhds__nonempty" in Lean's
+       Mathlib (Mathlib.Topology.Neighborhoods).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densneiin $p |- ( ( ( J e. Top /\ S C_ X /\ ( ( cls ` J ) ` S ) = X )
+        /\ ( P e. X /\ N e. ( ( nei ` J ) ` { P } ) ) ) -> ( N i^i S ) =/= (/)
+        ) $=
+      ( ctop wcel wss ccl cfv wceq w3a csn cnei wa cin c0 wne simpl1 eleqtrrd
+      simpl2 simprl simpl3 simprr neindisj syl22anc ) CGHZBEIZBCJKKZELZMZAEHZDA
+      NCOKKHZPZPZUHUIAUJHUNDBQRSUHUIUKUOTUHUIUKUOUBUPAEUJULUMUNUCUHUIUKUOUDUAUL
+      UMUNUEABCDEFUFUG $.
+  $}
+
+  ${
+    $( A closed set is dense iff it is the whole space.  Ported from theorem
+       "IsClosed.dense__iff" in Lean's Mathlib (Mathlib.Topology.Closure).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    denscld $p |- ( S e. ( Clsd ` J ) -> ( ( ( cls ` J ) ` S ) = X <-> S =
+        X ) ) $=
+      ( ccld cfv wcel ccl cldcls eqeq1d ) ABDEFABGEEACABHI $.
+  $}
+
+  ${
+    densclsb.1 $e |- X = U. J $.
+    $( The closure of a set is dense iff the set is dense.  Compare ~ clsidm
+       .  Ported from theorem "dense__closure" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densclsb $p |- ( ( J e. Top /\ S C_ X ) -> ( ( ( cls ` J ) ` ( ( cls `
+        J ) ` S ) ) = X <-> ( ( cls ` J ) ` S ) = X ) ) $=
+      ( ctop wcel wss wa ccl cfv clsidm eqeq1d ) BEFACGHABIJZJZMJNCABCDKL $.
+  $}
+
+  ${
+    densopnel.1 $e |- X = U. J $.
+    $( A dense set contains every point whose singleton is open.  Ported
+       from theorem "Dense.mem__of__isOpen__singleton" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densopnel $p |- ( ( ( J e. Top /\ S C_ X /\ ( ( cls ` J ) ` S ) = X )
+        /\ ( P e. X /\ { P } e. J ) ) -> P e. S ) $=
+      ( ctop wcel wss ccl cfv wceq w3a csn wa cin c0 wne simpl simprr sylib syl
+      simprl snnzg densinopn syl12anc incom neeq1i wn disjsn bicomi necon1abii
+      ) CFGBDHBCIJJDKLZADGZAMZCGZNZNZBUNOZPQZABGZUQUNBOZPQZUSUQULUOUNPQZVBULUPR
+      ULUMUOSUQUMVCULUMUOUBADUCUABUNCDEUDUEVAURPUNBUFUGTUTURPURPKUTUHBAUIUJUKT
+      $.
+  $}
+
+  ${
     $d g h v x y J $.  $d g h v M $.  $d g h v x y N $.  $d g h v x y S $.
     $( The intersection of two neighborhoods of a set is also a neighborhood of
        the set.  Generalization to subsets of Property V_ii of [BourbakiTop1]

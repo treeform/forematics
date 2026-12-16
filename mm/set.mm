@@ -280492,6 +280492,203 @@ $)
   $}
 
   ${
+    $d x B $.
+    $d x G $.
+    $d x N $.
+    $d x X $.
+    gsumrepsw.b $e |- B = ( Base ` G ) $.
+    gsumrepsw.m $e |- .x. = ( .g ` G ) $.
+    $( The sum of a word repeating one symbol ` N ` times is ` N ` times
+       that symbol.  Compare ~ gsumconst .  Ported from theorem
+       "List.prod__replicate" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumrepsw $p |- ( ( G e. Mnd /\ N e. NN0 /\ X e. B ) -> ( G gsum ( X
+        repeatS N ) ) = ( N .x. X ) ) $=
+      ( vx cmnd wcel cn0 w3a creps co cgsu cc0 cfzo chash wceq eqtrd cmpt simp3
+      cfv simp2 reps syl2anc cfn simp1 fzofi a1i gsumconst syl3anc hashfzo0 syl
+      oveq2d oveq1d ) CIJZDKJZEAJZLZCEDMNZONZPDQNZRUCZEBNZDEBNUTVBCHVCEUAZONZVE
+      UTVAVFCOUTUSURVAVFSUQURUSUBZUQURUSUDZHEDAUEUFUOUTUQVCUGJZUSVGVESUQURUSUHV
+      JUTPDUIUJVHVCABHCEFGUKULTUTVDDEBUTURVDDSVIDUMUNUPT $.
+  $}
+
+  ${
+    $d i B $.
+    $d i W $.
+    $d i X $.
+    gsumwconst.b $e |- B = ( Base ` G ) $.
+    gsumwconst.m $e |- .x. = ( .g ` G ) $.
+    $( The sum of a word all of whose symbols equal ` X ` is its length
+       times ` X ` .  Compare ~ gsumrepsw .  Ported from theorem
+       "List.prod__eq__pow__length" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumwconst $p |- ( ( G e. Mnd /\ W e. Word B /\ X e. B ) -> ( A. i e. (
+        0 ..^ ( # ` W ) ) ( W ` i ) = X -> ( G gsum W ) = ( ( # ` W ) .x. X ) )
+        ) $=
+      ( cmnd wcel cword w3a cv cfv wceq cc0 chash cfzo co cgsu wral creps eqidd
+      wa simpl2 simpr 3jca cn0 wb simpl3 lencl syl repsdf2 mpbird oveq2d simpl1
+      syl2anc gsumrepsw syl3anc eqtrd ex ) DIJZEAKJZFAJZLZCMENFOCPEQNZRSUAZDETS
+      ZVFFBSZOVEVGUDZVHDFVFUBSZTSZVIVJEVKDTVJEVKOZVCVFVFOZVGLZVJVCVNVGVBVCVDVGU
+      EZVJVFUCVEVGUFUGVJVDVFUHJZVMVOUIVBVCVDVGUJZVJVCVQVPAEUKULZFCVFAEUMUQUNUOV
+      JVBVQVDVLVIOVBVCVDVGUPVSVRABDVFFGHURUSUTVA $.
+  $}
+
+  ${
+    gsumwz.z $e |- .0. = ( 0g ` G ) $.
+    $( The sum of a word all of whose symbols are zero is zero.  Compare ~
+       gsumz and ~ gsumwsubmcl .  Ported from theorem "List.prod__eq__one" in
+       Lean's Mathlib (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    gsumwz $p |- ( ( G e. Mnd /\ W e. Word { .0. } ) -> ( G gsum W ) = .0.
+        ) $=
+      ( cmnd wcel csn cword wa cgsu co wceq csubmnd cfv simpl 0subm gsumwsubmcl
+      syl simpr syl2anc elsni ) AEFZBCGZHFZIZABJKZUCFZUFCLUEUCAMNFZUDUGUEUBUHUB
+      UDOACDPRUBUDSUCABQTUFCUAR $.
+  $}
+
+  ${
+    gsumpfxswrd.b $e |- B = ( Base ` G ) $.
+    gsumpfxswrd.p $e |- .+ = ( +g ` G ) $.
+    $( The sum of a word splits into the sum of a prefix plus the sum of the
+       rest.  Compare ~ gsumccat and ~ pfxcctswrd .  Ported from theorem
+       "List.prod__take__mul__prod__drop" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumpfxswrd $p |- ( ( G e. Mnd /\ W e. Word B /\ N e. ( 0 ... ( # ` W )
+        ) ) -> ( ( G gsum ( W prefix N ) ) .+ ( G gsum ( W substr <. N , ( # `
+        W ) >. ) ) ) = ( G gsum W ) ) $=
+      ( cmnd wcel cword cc0 chash cfv cfz co w3a cpfx cgsu wceq syl cop csubstr
+      cconcat simp1 simp2 pfxcl swrdcl gsumccat syl3anc simp3 pfxcctswrd oveq2d
+      syl2anc eqtr3d ) CHIZEAJZIZDKELMZNOIZPZCEDQOZEDURUAUBOZUCOZROZCVAROCVBROB
+      OZCEROUTUOVAUPIZVBUPIZVDVESUOUQUSUDUTUQVFUOUQUSUEZAEDUFTUTUQVGVHAEDURUGTA
+      BCVAVBFGUHUIUTVCECRUTUQUSVCESVHUOUQUSUJDAEUKUMULUN $.
+  $}
+
+  ${
+    gsumpfxp1.b $e |- B = ( Base ` G ) $.
+    gsumpfxp1.p $e |- .+ = ( +g ` G ) $.
+    $( The sum of a prefix one symbol longer is the sum of the prefix plus
+       the next symbol.  Compare ~ gsumccatsn .  Ported from theorem
+       "List.prod__take__succ" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumpfxp1 $p |- ( ( G e. Mnd /\ W e. Word B /\ I e. ( 0 ..^ ( # ` W ) )
+        ) -> ( G gsum ( W prefix ( I + 1 ) ) ) = ( ( G gsum ( W prefix I ) ) .+
+        ( W ` I ) ) ) $=
+      ( wcel cc0 cfv co cpfx cconcat cgsu wceq syl2anc oveq2d cfz syl syl3anc
+      cmnd cword chash cfzo w3a cs1 c1 caddc cop csubstr simp2 simp3 swrds1 cn0
+      elfzonn0 nn0fz0 sylib fzelp1 fzofzp1 ccatpfx eqtr3d simp1 pfxcl wrdsymbcl
+      gsumccatsn ) CUAHZEAUBZHZDIEUCJZUDKHZUEZCEDLKZDEJZUFZMKZNKZCEDUGUHKZLKZNK
+      CVLNKVMBKZVKVOVRCNVKVLEDVQUIUJKZMKZVOVRVKVTVNVLMVKVHVJVTVNOVFVHVJUKZVFVHV
+      JULZADEUMPQVKVHDIVQRKHZVQIVIRKHZWAVROWBVKDIDRKHZWDVKDUNHZWFVKVJWGWCDVIUOS
+      DUPUQDIDURSVKVJWEWCIVIDUSSAEDVQUTTVAQVKVFVLVGHZVMAHZVPVSOVFVHVJVBVKVHWHWB
+      AEDVCSVKVHVJWIWBWCDAEVDPABCVLVMFGVETVA $.
+  $}
+
+  ${
+    gsumcshw.b $e |- B = ( Base ` G ) $.
+    $( In a commutative monoid, cyclically shifting a word does not change
+       its sum.  Compare ~ gsumccat and ~ cshword .  Ported from theorem
+       "List.prod__rotate" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumcshw $p |- ( ( G e. CMnd /\ W e. Word B /\ N e. ZZ ) -> ( G gsum (
+        W cyclShift N ) ) = ( G gsum W ) ) $=
+      ( wcel ccsh co cgsu wceq c0 oveq2d cfv cconcat syl2anc syl gsumccat eqtrd
+      syl3anc cc0 ccmn cword cz w3a id oveq1d eqeq12d wne wa chash cmo cpfx cop
+      csubstr cplusg simpl2 simpl3 cshword cmnd simpl1 cmnmnd swrdcl pfxcl eqid
+      gsumwcl cmncom cfz cfzo cn simpr lennncl zmodfzo pfxcctswrd eqtr3d eqtr4d
+      elfzofz 0csh0 oveq2i a1i pm2.61ne ) BUAFZDAUBZFZCUCFZUDZBDCGHZIHZBDIHZJBK
+      CGHZIHZBKIHZJZDKDKJZWGWJWHWKWMWFWIBIWMDKCGWMUEZUFLWMDKBIWNLUGWEDKUHZUIZWG
+      BDCDUJMZUKHZULHZIHZBDWRWQUMUNHZIHZBUOMZHZWHWPWGXBWTXCHZXDWPWGBXAWSNHZIHZX
+      EWPWFXFBIWPWCWDWFXFJWAWCWDWOUPZWAWCWDWOUQZCADUROLWPBUSFZXAWBFZWSWBFZXGXEJ
+      WPWAXJWAWCWDWOUTZBVAPZWPWCXKXHADWRWQVBPZWPWCXLXHADWRVCPZAXCBXAWSEXCVDZQSR
+      WPWAXBAFZWTAFZXEXDJXMWPXJXKXRXNXOABXAEVEOWPXJXLXSXNXPABWSEVEOAXCBXBWTEXQV
+      FSRWPBWSXANHZIHZWHXDWPXTDBIWPWCWRTWQVGHFZXTDJXHWPWRTWQVHHFZYBWPWDWQVIFZYC
+      XIWPWCWOYDXHWEWOVJADVKOCWQVLOWRTWQVPPWRADVMOLWPXJXLXKYAXDJXNXPXOAXCBWSXAE
+      XQQSVNVOWLWEWIKBICVQVRVSVT $.
+  $}
+
+  ${
+    gsumcshw0.b $e |- B = ( Base ` G ) $.
+    gsumcshw0.z $e |- .0. = ( 0g ` G ) $.
+    $( In a group, every cyclic shift of a word with sum zero has sum zero.
+       Compare ~ gsumcshw .  Ported from theorem
+       "List.prod__rotate__eq__one__of__prod__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumcshw0 $p |- ( ( G e. Grp /\ W e. Word B /\ N e. ZZ ) -> ( ( G gsum
+        W ) = .0. -> ( G gsum ( W cyclShift N ) ) = .0. ) ) $=
+      ( wcel cgsu co wceq ccsh c0 oveq2d eqeq1d cfv cc0 syl2anc syl syl3anc w3a
+      cgrp cword cz wi id oveq1d imbi12d wne chash cmo cop csubstr cpfx cconcat
+      wa cplusg cfz simpl2 cfzo simpl3 simpr lennncl zmodfzo elfzofz pfxcctswrd
+      cn cmnd simpl1 grpmnd pfxcl swrdcl eqid gsumccat eqtr3d cminusg grpinvid1
+      wb gsumwcl grpinvid2 bitr3d bitrd cshword eqtrd bitr4d biimpd 0csh0 gsum0
+      oveq2i eqtri a1i pm2.61ne ) BUBHZDAUCZHZCUDHZUAZBDIJZEKZBDCLJZIJZEKZUEBMI
+      JZEKZBMCLJZIJZEKZUEZDMDMKZWSXDXBXGXIWRXCEXIDMBIXIUFZNOXIXAXFEXIWTXEBIXIDM
+      CLXJUGNOUHWQDMUIZUPZWSXBXLWSBDCDUJPZUKJZXMULUMJZIJZBDXNUNJZIJZBUQPZJZEKZX
+      BXLWSXRXPXSJZEKZYAXLWRYBEXLBXQXOUOJZIJZWRYBXLYDDBIXLWOXNQXMURJHZYDDKWMWOW
+      PXKUSZXLXNQXMUTJHZYFXLWPXMVGHZYHWMWOWPXKVAZXLWOXKYIYGWQXKVBADVCRCXMVDRXNQ
+      XMVESXNADVFRNXLBVHHZXQWNHZXOWNHZYEYBKXLWMYKWMWOWPXKVIZBVJSZXLWOYLYGADXNVK
+      SZXLWOYMYGADXNXMVLSZAXSBXQXOFXSVMZVNTVOOXLXRBVPPZPXPKZYCYAXLWMXRAHZXPAHZY
+      TYCVRYNXLYKYLUUAYOYPABXQFVSRZXLYKYMUUBYOYQABXOFVSRZAXSBYSXRXPEFYRGYSVMZVQ
+      TXLWMUUAUUBYTYAVRYNUUCUUDAXSBYSXRXPEFYRGUUEVTTWAWBXLXAXTEXLXABXOXQUOJZIJZ
+      XTXLWTUUFBIXLWOWPWTUUFKYGYJCADWCRNXLYKYMYLUUGXTKYOYQYPAXSBXOXQFYRVNTWDOWE
+      WFXHWQXGXDXFXCEXEMBICWGWIBEGWHWJWKWKWL $.
+  $}
+
+  ${
+    gsumwinv.b $e |- B = ( Base ` G ) $.
+    gsumwinv.i $e |- I = ( invg ` G ) $.
+    $( In a group, the inverse of the sum of a word is the sum of the
+       reversed word of inverses.  Compare ~ gsumwrev and ~ gsuminv .  Ported
+       from theorem "List.prod__inv__reverse" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumwinv $p |- ( ( G e. Grp /\ W e. Word B ) -> ( I ` ( G gsum W ) ) =
+        ( G gsum ( reverse ` ( I o. W ) ) ) ) $=
+      ( cgrp wcel cword wa cgsu cfv coppg ccom creverse cmhm wceq syl syl2anc
+      co cghm cgim simpl eqid invoppggim gimghm ghmmhm simpr gsumwmhm grpmnd wf
+      cmnd grpinvf wrdco gsumwrev eqtrd ) BGHZDAIZHZJZBDKTCLZBMLZCDNZKTZBVCOLKT
+      ZUTCBVBPTHZUSVAVDQUTCBVBUATHZVFUTCBVBUBTHZVGUTUQVHUQUSUCZBCVBVBUDZFUERBVB
+      CUFRBVBCUGRUQUSUHZACBVBDEUISUTBULHZVCURHZVDVEQUTUQVLVIBUJRUTUSAACUKZVMVKU
+      TUQVNVIABCEFUMRAACDUNSABVBVCEVJUOSUP $.
+  $}
+
+  ${
     $d k l A $.  $d l B $.  $d l G $.  $d l X $.
     gsumconstf.k $e |- F/_ k X $.
     gsumconstf.b $e |- B = ( Base ` G ) $.

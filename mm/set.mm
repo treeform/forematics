@@ -294779,6 +294779,285 @@ $)
   $}
 
   ${
+    lmodvsif.f $e |- F = ( Scalar ` W ) $.
+    lmodvsif.t $e |- .x. = ( .s ` W ) $.
+    lmodvsif.k $e |- K = ( Base ` F ) $.
+    lmodvsif.z $e |- .0. = ( 0g ` W ) $.
+    lmodvsif.w $e |- ( ph -> W e. LMod ) $.
+    lmodvsif.a $e |- ( ph -> A e. K ) $.
+    $( A scalar times a vector or zero, chosen by a condition, is the scalar
+       product or zero under the same condition.  Compare ~ lmodvs0 .  Ported
+       from theorem "smul__ite__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmodvsif $p |- ( ph -> ( A .x. if ( ps , X , .0. ) ) = if ( ps , ( A
+        .x. X ) , .0. ) ) $=
+      ( cif co ovif2 clmod wcel wceq lmodvs0 syl2anc ifeq2d eqtrid ) ACBHIPDQBC
+      HDQZCIDQZPBUFIPBCHIDRABUGIUFAGSTCFTUGIUANODEFGCIJKLMUBUCUDUE $.
+  $}
+
+  ${
+    lmodifvs.v $e |- V = ( Base ` W ) $.
+    lmodifvs.f $e |- F = ( Scalar ` W ) $.
+    lmodifvs.t $e |- .x. = ( .s ` W ) $.
+    lmodifvs.o $e |- O = ( 0g ` F ) $.
+    lmodifvs.z $e |- .0. = ( 0g ` W ) $.
+    lmodifvs.w $e |- ( ph -> W e. LMod ) $.
+    lmodifvs.x $e |- ( ph -> X e. V ) $.
+    $( A scalar or zero, chosen by a condition, times a vector is the scalar
+       product or zero under the same condition.  Compare ~ lmod0vs .  Ported
+       from theorem "ite__zero__smul" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmodifvs $p |- ( ph -> ( if ( ps , A , O ) .x. X ) = if ( ps , ( A .x.
+        X ) , .0. ) ) $=
+      ( cif co wcel ovif clmod wceq lmod0vs syl2anc ifeq2d eqtrid ) ABCFRIDSBCI
+      DSZFIDSZRBUHJRBCFIDUAABUIJUHAHUBTIGTUIJUCPQDEFGHIJKLMNOUDUEUFUG $.
+  $}
+
+  ${
+    lmodif1vs.v $e |- V = ( Base ` W ) $.
+    lmodif1vs.f $e |- F = ( Scalar ` W ) $.
+    lmodif1vs.t $e |- .x. = ( .s ` W ) $.
+    lmodif1vs.u $e |- .1. = ( 1r ` F ) $.
+    lmodif1vs.o $e |- O = ( 0g ` F ) $.
+    lmodif1vs.z $e |- .0. = ( 0g ` W ) $.
+    lmodif1vs.w $e |- ( ph -> W e. LMod ) $.
+    lmodif1vs.x $e |- ( ph -> X e. V ) $.
+    $( The scalar one or zero, chosen by a condition, times a vector is the
+       vector or zero under the same condition.  Compare ~ lmodifvs .  Ported
+       from theorem "boole__smul" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmodif1vs $p |- ( ph -> ( if ( ps , .1. , O ) .x. X ) = if ( ps , X ,
+        .0. ) ) $=
+      ( cif co ovif clmod wcel wceq lmodvs1 syl2anc lmod0vs ifeq12d eqtrid ) AB
+      DFSICTBDICTZFICTZSBIJSBDFICUAABUJIUKJAHUBUCZIGUCZUJIUDQRCDEGHIKLMNUEUFAUL
+      UMUKJUDQRCEFGHIJKLMOPUGUFUHUI $.
+  $}
+
+  ${
+    lmodvs0u.v $e |- V = ( Base ` W ) $.
+    lmodvs0u.t $e |- .x. = ( .s ` W ) $.
+    lmodvs0u.f $e |- F = ( Scalar ` W ) $.
+    lmodvs0u.e $e |- E = ( Unit ` F ) $.
+    lmodvs0u.z $e |- .0. = ( 0g ` W ) $.
+    lmodvs0u.w $e |- ( ph -> W e. LMod ) $.
+    lmodvs0u.x $e |- ( ph -> X e. V ) $.
+    lmodvs0u.au $e |- ( ph -> A e. E ) $.
+    $( A unit of the scalar ring times a vector is zero iff the vector is
+       zero.  Compare ~ lvecvs0r and ~ lssvsclbu .  Ported from theorem
+       "IsUnit.smul__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Units).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmodvs0u $p |- ( ph -> ( ( A .x. X ) = .0. <-> X = .0. ) ) $=
+      ( wceq wcel cfv co csn ovex elsn clss cbs eqid clmod lsssn0 syl lssvsclbu
+      bitr3id wb elsng bitrd ) ABHCUAZIRZHIUBZSZHIRZUQUPURSAUSUPIBHCUCUDABGUETZ
+      CURDEEUFTZFGHJKLVBUGMVAUGZOAGUHSURVASOVAGINVCUIUJPQUKULAHFSUSUTUMPHIFUNUJ
+      UO $.
+  $}
+
+  ${
+    lmodvsn0u.v $e |- V = ( Base ` W ) $.
+    lmodvsn0u.t $e |- .x. = ( .s ` W ) $.
+    lmodvsn0u.f $e |- F = ( Scalar ` W ) $.
+    lmodvsn0u.e $e |- E = ( Unit ` F ) $.
+    lmodvsn0u.z $e |- .0. = ( 0g ` W ) $.
+    lmodvsn0u.w $e |- ( ph -> W e. LMod ) $.
+    lmodvsn0u.x $e |- ( ph -> X e. V ) $.
+    lmodvsn0u.au $e |- ( ph -> A e. E ) $.
+    $( A unit of the scalar ring times a vector is nonzero iff the vector is
+       nonzero.  Compare ~ lmodvs0u .  Ported from theorem
+       "smul__ne__zero__iff__ne" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Action.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmodvsn0u $p |- ( ph -> ( ( A .x. X ) =/= .0. <-> X =/= .0. ) ) $=
+      ( co lmodvs0u necon3bid ) ABHCRIHIABCDEFGHIJKLMNOPQST $.
+  $}
+
+  ${
+    $d k v $.
+    $d k F $.
+    $d k K $.
+    $d k N $.
+    $d k U $.
+    $d k V $.
+    $d k W $.
+    $d k X $.
+    $d k .x. $.
+    $d k ph $.
+    $d v F $.
+    $d v K $.
+    $d v N $.
+    $d v U $.
+    $d v V $.
+    $d v W $.
+    $d v X $.
+    $d v .x. $.
+    $d v ph $.
+    lspsnssral.f $e |- F = ( Scalar ` W ) $.
+    lspsnssral.k $e |- K = ( Base ` F ) $.
+    lspsnssral.v $e |- V = ( Base ` W ) $.
+    lspsnssral.t $e |- .x. = ( .s ` W ) $.
+    lspsnssral.n $e |- N = ( LSpan ` W ) $.
+    lspsnssral.w $e |- ( ph -> W e. LMod ) $.
+    lspsnssral.x $e |- ( ph -> X e. V ) $.
+    $( A set of vectors is contained in the span of a vector iff each of its
+       elements is a scalar multiple of that vector.  Compare ~ lspsn .  Ported
+       from theorem "Submodule.le__span__singleton__iff" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspsnssral $p |- ( ph -> ( U C_ ( N ` { X } ) <-> A. v e. U E. k e. K v
+        = ( k .x. X ) ) ) $=
+      ( wss cv csn cfv co wceq wrex cab wral clmod lspsn syl2anc sseq2d ssabral
+      wcel bitrdi ) ADKUAHUBZSDBTETKCUCUDEGUEZBUFZSUPBDUGAUOUQDAJUHUMKIUMUOUQUD
+      QRBCEFGHIJKLMNOPUIUJUKUPBDULUN $.
+  $}
+
+  ${
+    $d k v $.
+    $d k F $.
+    $d k K $.
+    $d k N $.
+    $d k V $.
+    $d k W $.
+    $d k X $.
+    $d k .x. $.
+    $d k ph $.
+    $d v F $.
+    $d v K $.
+    $d v N $.
+    $d v V $.
+    $d v W $.
+    $d v X $.
+    $d v .x. $.
+    $d v ph $.
+    lspsneqbas.f $e |- F = ( Scalar ` W ) $.
+    lspsneqbas.k $e |- K = ( Base ` F ) $.
+    lspsneqbas.v $e |- V = ( Base ` W ) $.
+    lspsneqbas.t $e |- .x. = ( .s ` W ) $.
+    lspsneqbas.n $e |- N = ( LSpan ` W ) $.
+    lspsneqbas.w $e |- ( ph -> W e. LMod ) $.
+    lspsneqbas.x $e |- ( ph -> X e. V ) $.
+    $( The span of a vector is the whole module iff every vector is a scalar
+       multiple of it.  Compare ~ lspsnssral .  Ported from theorem
+       "Submodule.span__singleton__eq__top__iff" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspsneqbas $p |- ( ph -> ( ( N ` { X } ) = V <-> A. v e. V E. k e. K v
+        = ( k .x. X ) ) ) $=
+      ( wceq wss cv csn cfv co wrex wral eqss clmod wcel snssd lspssv biantrurd
+      wa syl2anc bitr4id lspsnssral bitrd ) AJUAZGUBZHRZHURSZBTDTJCUCRDFUDBHUEA
+      USURHSZUTULUTURHUFAVAUTAIUGUHUQHSVAPAJHQUIUQGHIMOUJUMUKUNABCHDEFGHIJKLMNO
+      PQUOUP $.
+  $}
+
+  ${
+    $d k v y z $.
+    $d k F $.
+    $d k K $.
+    $d k N $.
+    $d k U $.
+    $d k V $.
+    $d k W $.
+    $d k X $.
+    $d k Y $.
+    $d k .+ $.
+    $d k .x. $.
+    $d k ph $.
+    $d v F $.
+    $d v K $.
+    $d v N $.
+    $d v U $.
+    $d v V $.
+    $d v W $.
+    $d v X $.
+    $d v Y $.
+    $d v .+ $.
+    $d v .x. $.
+    $d v ph $.
+    $d y F $.
+    $d y K $.
+    $d y N $.
+    $d y U $.
+    $d y V $.
+    $d y W $.
+    $d y X $.
+    $d y Y $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y ph $.
+    $d z F $.
+    $d z K $.
+    $d z N $.
+    $d z U $.
+    $d z V $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .x. $.
+    $d z ph $.
+    lspsnunel.v $e |- V = ( Base ` W ) $.
+    lspsnunel.p $e |- .+ = ( +g ` W ) $.
+    lspsnunel.f $e |- F = ( Scalar ` W ) $.
+    lspsnunel.k $e |- K = ( Base ` F ) $.
+    lspsnunel.t $e |- .x. = ( .s ` W ) $.
+    lspsnunel.n $e |- N = ( LSpan ` W ) $.
+    lspsnunel.w $e |- ( ph -> W e. LMod ) $.
+    lspsnunel.y $e |- ( ph -> Y e. V ) $.
+    lspsnunel.uv $e |- ( ph -> U C_ V ) $.
+    $( A vector is in the span of a set with one more vector iff it is a
+       scalar multiple of the added vector plus an element of the span of the
+       set.  Compare ~ lspprel .  Ported from theorem
+       "Submodule.mem__span__insert" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspsnunel $p |- ( ph -> ( X e. ( N ` ( { Y } u. U ) ) <-> E. k e. K E.
+        z e. ( N ` U ) X = ( ( k .x. Y ) .+ z ) ) ) $=
+      ( vy vv csn cfv clsm co wcel cun cv wceq wrex clmod wss snssd eqid lsmsp2
+      syl3anc eleq2d cmpt crn csubg wb lspcl syl2anc lsssubg lsmelval cab lspsn
+      clss rnmpt eqtr4di rexeqdv bitrd cvv wral ovex rgenw oveq1 eqeq2d rexbidv
+      rexrnmpt ax-mp bitrdi bitr3d ) ALMUEZIUFZEIUFZKUGUFZUHZUIZLWGEUJIUFZUILFU
+      KZMDUHZBUKZCUHZULZBWIUMZFHUMZAWKWMLAKUNUIZWGJUOZEJUOZWKWMULTAMJUAUPZUBWJW
+      GEIJKNSWJUQZURUSUTAWLLUCUKZWPCUHZULZBWIUMZUCFHWOVAZVBZUMZWTAWLXIUCWHUMZXL
+      AWHKVCUFZUIZWIXNUIZWLXMVDAXAWHKVKUFZUIZXOTAXAXBXRTXDXQWGIJKNXQUQZSVEVFXQW
+      HKXSVGVFAXAWIXQUIZXPTAXAXCXTTUBXQEIJKNXSSVEVFXQWIKXSVGVFUCBCWJWHWIKLOXEVH
+      VFAXIUCWHXKAWHUDUKWOULFHUMUDVIZXKAXAMJUIWHYAULTUAUDDFGHIJKMPQNRSVJVFFUDHW
+      OXJXJUQZVLVMVNVOWOVPUIZFHVQXLWTVDYCFHWNMDVRVSXIWSFUCHWOXJVPYBXFWOULZXHWRB
+      WIYDXGWQLXFWOWPCVTWAWBWCWDWEWF $.
+  $}
+
+  ${
     lspprabs.v $e |- V = ( Base ` W ) $.
     lspprabs.p $e |- .+ = ( +g ` W ) $.
     lspprabs.n $e |- N = ( LSpan ` W ) $.

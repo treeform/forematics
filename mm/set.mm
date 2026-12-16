@@ -218236,6 +218236,435 @@ $)
       WKUBVMVOVEAWLWOGWMXGVAVPABCWDWNGWPJLMWQXFOQWRRUAVBVPVDVPVQ $.
   $}
 
+  ${
+    isomon.b $e |- B = ( Base ` C ) $.
+    isomon.m $e |- M = ( Mono ` C ) $.
+    isomon.i $e |- I = ( Iso ` C ) $.
+    isomon.c $e |- ( ph -> C e. Cat ) $.
+    isomon.x $e |- ( ph -> X e. B ) $.
+    isomon.y $e |- ( ph -> Y e. B ) $.
+    isomon.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    $( An isomorphism is a monomorphism.  Compare ~ sectmon .  Ported from
+       theorem "CategoryTheory.IsIso.mono__of__iso" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isomon $p |- ( ph -> F e. ( X M Y ) ) $=
+      ( csect cfv co eqid wbr cinv wa invisoinvr isinv mpbid simpld sectmon ) A
+      BCCPQZDDGHCUAQZRZQZFGHIJUHSZLMNADUKGHUHRTZUKDHGUHRTZADUKUJTUMUNUBABCDEUIG
+      HIKUISZLMNOUCABCUHDUKUIGHIUOLMNULUDUEUFUG $.
+  $}
+
+  ${
+    isoepi.b $e |- B = ( Base ` C ) $.
+    isoepi.e $e |- E = ( Epi ` C ) $.
+    isoepi.i $e |- I = ( Iso ` C ) $.
+    isoepi.c $e |- ( ph -> C e. Cat ) $.
+    isoepi.x $e |- ( ph -> X e. B ) $.
+    isoepi.y $e |- ( ph -> Y e. B ) $.
+    isoepi.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    $( An isomorphism is an epimorphism.  Compare ~ sectepi .  Ported from
+       theorem "CategoryTheory.IsIso.epi__of__iso" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isoepi $p |- ( ph -> F e. ( X E Y ) ) $=
+      ( csect cfv co eqid wbr cinv wa invisoinvr isinv mpbid simprd sectepi ) A
+      BCCPQZDEGHCUAQZRZQZEHGIJUHSZLNMAEUKGHUHRTZUKEHGUHRTZAEUKUJTUMUNUBABCEFUIG
+      HIKUISZLMNOUCABCUHEUKUIGHIUOLMNULUDUEUFUG $.
+  $}
+
+  ${
+    isorcan.b $e |- B = ( Base ` C ) $.
+    isorcan.h $e |- H = ( Hom ` C ) $.
+    isorcan.o $e |- .x. = ( comp ` C ) $.
+    isorcan.i $e |- I = ( Iso ` C ) $.
+    isorcan.c $e |- ( ph -> C e. Cat ) $.
+    isorcan.x $e |- ( ph -> X e. B ) $.
+    isorcan.y $e |- ( ph -> Y e. B ) $.
+    isorcan.z $e |- ( ph -> Z e. B ) $.
+    isorcan.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isorcan.g $e |- ( ph -> G e. ( Y H Z ) ) $.
+    isorcan.k $e |- ( ph -> K e. ( Y H Z ) ) $.
+    $( An isomorphism can be cancelled on the right of a composite.  Compare
+       ~ rcaninv and ~ epii .  Ported from theorem
+       "CategoryTheory.Iso.cancel__iso__hom__left" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isorcan $p |- ( ph -> ( ( G ( <. X , Y >. .x. Z ) F ) = ( K ( <. X , Y
+        >. .x. Z ) F ) <-> G = K ) ) $=
+      ( cepi cfv eqid isoepi epii ) ABCDCUDUEZEFGIJKLMNOUIUFZQRSTABCUIEHJKMUJPQ
+      RSUAUGUBUCUH $.
+  $}
+
+  ${
+    isolcan.b $e |- B = ( Base ` C ) $.
+    isolcan.h $e |- H = ( Hom ` C ) $.
+    isolcan.o $e |- .x. = ( comp ` C ) $.
+    isolcan.i $e |- I = ( Iso ` C ) $.
+    isolcan.c $e |- ( ph -> C e. Cat ) $.
+    isolcan.x $e |- ( ph -> X e. B ) $.
+    isolcan.y $e |- ( ph -> Y e. B ) $.
+    isolcan.z $e |- ( ph -> Z e. B ) $.
+    isolcan.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    isolcan.k $e |- ( ph -> K e. ( X H Y ) ) $.
+    isolcan.g $e |- ( ph -> G e. ( Y I Z ) ) $.
+    $( An isomorphism can be cancelled on the left of a composite.  Compare
+       ~ moni .  Ported from theorem
+       "CategoryTheory.Iso.cancel__iso__hom__right" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isolcan $p |- ( ph -> ( ( G ( <. X , Y >. .x. Z ) F ) = ( G ( <. X , Y
+        >. .x. Z ) K ) <-> F = K ) ) $=
+      ( cmon cfv eqid isomon moni ) ABCDFEGICUDUEZKLJMNOUIUFZQSTRABCFHUIKLMUJPQ
+      STUCUGUAUBUH $.
+  $}
+
+  ${
+    isoinveq1.b $e |- B = ( Base ` C ) $.
+    isoinveq1.h $e |- H = ( Hom ` C ) $.
+    isoinveq1.o $e |- .x. = ( comp ` C ) $.
+    isoinveq1.i $e |- I = ( Iso ` C ) $.
+    isoinveq1.n $e |- N = ( Inv ` C ) $.
+    isoinveq1.1 $e |- .1. = ( Id ` C ) $.
+    isoinveq1.c $e |- ( ph -> C e. Cat ) $.
+    isoinveq1.x $e |- ( ph -> X e. B ) $.
+    isoinveq1.y $e |- ( ph -> Y e. B ) $.
+    isoinveq1.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isoinveq1.g $e |- ( ph -> G e. ( Y H X ) ) $.
+    $( A morphism ` G ` with ` G o. F ` the identity is the inverse of the
+       isomorphism ` F ` .  Compare ~ invcoisoid .  Ported from theorem
+       "CategoryTheory.hom__comp__eq__id" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isoinveq1 $p |- ( ph -> ( ( G ( <. X , Y >. .x. X ) F ) = ( .1. ` X )
+        <-> G = ( ( X N Y ) ` F ) ) ) $=
+      ( cop co cfv wceq oveqi invcoisoid eqeq2d isohom ffvelcdmd sseldd isorcan
+      cco invf bitr3d ) AGFKLUDZKDUEZUEZFKLJUEZUFZFUSUEZUGUTKEUFZUGGVBUGAVCVDUT
+      ABCEFIJKLUSMPQSTUAUBRDCUOUFURKOUHUIUJABCDFGHIVBKLKMNOPSTUATUBUCALKIUEZLKH
+      UEVBABCHILKMNPSUATUKAKLIUEVEFVAABCIJKLMQSTUAPUPUBULUMUNUQ $.
+  $}
+
+  ${
+    isoinveq2.b $e |- B = ( Base ` C ) $.
+    isoinveq2.h $e |- H = ( Hom ` C ) $.
+    isoinveq2.o $e |- .x. = ( comp ` C ) $.
+    isoinveq2.i $e |- I = ( Iso ` C ) $.
+    isoinveq2.n $e |- N = ( Inv ` C ) $.
+    isoinveq2.1 $e |- .1. = ( Id ` C ) $.
+    isoinveq2.c $e |- ( ph -> C e. Cat ) $.
+    isoinveq2.x $e |- ( ph -> X e. B ) $.
+    isoinveq2.y $e |- ( ph -> Y e. B ) $.
+    isoinveq2.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isoinveq2.g $e |- ( ph -> G e. ( Y H X ) ) $.
+    $( A morphism ` G ` with ` F o. G ` the identity is the inverse of the
+       isomorphism ` F ` .  Compare ~ isocoinvid .  Ported from theorem
+       "CategoryTheory.comp__hom__eq__id" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isoinveq2 $p |- ( ph -> ( ( F ( <. Y , X >. .x. Y ) G ) = ( .1. ` Y )
+        <-> G = ( ( X N Y ) ` F ) ) ) $=
+      ( cop co cfv wceq oveqi isocoinvid eqeq2d isohom ffvelcdmd sseldd isolcan
+      cco invf bitr3d ) AFGLKUDZLDUEZUEZFFKLJUEZUFZUSUEZUGUTLEUFZUGGVBUGAVCVDUT
+      ABCEFIJKLUSMPQSTUAUBRDCUOUFURLOUHUIUJABCDGFHIVBLKLMNOPSUATUAUCALKIUEZLKHU
+      EVBABCHILKMNPSUATUKAKLIUEVEFVAABCIJKLMQSTUAPUPUBULUMUBUNUQ $.
+  $}
+
+  ${
+    isoinvcoid1.b $e |- B = ( Base ` C ) $.
+    isoinvcoid1.h $e |- H = ( Hom ` C ) $.
+    isoinvcoid1.o $e |- .x. = ( comp ` C ) $.
+    isoinvcoid1.i $e |- I = ( Iso ` C ) $.
+    isoinvcoid1.n $e |- N = ( Inv ` C ) $.
+    isoinvcoid1.1 $e |- .1. = ( Id ` C ) $.
+    isoinvcoid1.c $e |- ( ph -> C e. Cat ) $.
+    isoinvcoid1.x $e |- ( ph -> X e. B ) $.
+    isoinvcoid1.y $e |- ( ph -> Y e. B ) $.
+    isoinvcoid1.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isoinvcoid1.g $e |- ( ph -> G e. ( X H Y ) ) $.
+    $( Composing a morphism ` G ` with the inverse of the isomorphism ` F `
+       gives the identity iff ` G = F ` .  Compare ~ isoinveq1 .  Ported from
+       theorem "CategoryTheory.inv__comp__eq__id" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isoinvcoid1 $p |- ( ph -> ( ( G ( <. Y , X >. .x. Y ) ( ( X N Y ) ` F )
+        ) = ( .1. ` Y ) <-> G = F ) ) $=
+      ( co cfv cop wceq invf ffvelcdmd isoinveq1 invinv eqeq2d bitrd ) AGFKLJUD
+      ZUEZLKUFLDUDUDLEUEUGGUOLKJUDUEZUGGFUGABCDEUOGHIJLKMNOPQRSUATAKLIUDLKIUDFU
+      NABCIJKLMQSTUAPUHUBUIUCUJAUPFGABCFIJKLMQSTUAPUBUKULUM $.
+  $}
+
+  ${
+    isoinvcoid2.b $e |- B = ( Base ` C ) $.
+    isoinvcoid2.h $e |- H = ( Hom ` C ) $.
+    isoinvcoid2.o $e |- .x. = ( comp ` C ) $.
+    isoinvcoid2.i $e |- I = ( Iso ` C ) $.
+    isoinvcoid2.n $e |- N = ( Inv ` C ) $.
+    isoinvcoid2.1 $e |- .1. = ( Id ` C ) $.
+    isoinvcoid2.c $e |- ( ph -> C e. Cat ) $.
+    isoinvcoid2.x $e |- ( ph -> X e. B ) $.
+    isoinvcoid2.y $e |- ( ph -> Y e. B ) $.
+    isoinvcoid2.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isoinvcoid2.g $e |- ( ph -> G e. ( X H Y ) ) $.
+    $( Composing the inverse of the isomorphism ` F ` with a morphism ` G `
+       gives the identity iff ` G = F ` .  Compare ~ isoinveq2 .  Ported from
+       theorem "CategoryTheory.comp__inv__eq__id" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isoinvcoid2 $p |- ( ph -> ( ( ( ( X N Y ) ` F ) ( <. X , Y >. .x. X ) G
+        ) = ( .1. ` X ) <-> G = F ) ) $=
+      ( co cfv cop wceq invf ffvelcdmd isoinveq2 invinv eqeq2d bitrd ) AFKLJUDZ
+      UEZGKLUFKDUDUDKEUEUGGUOLKJUDUEZUGGFUGABCDEUOGHIJLKMNOPQRSUATAKLIUDLKIUDFU
+      NABCIJKLMQSTUAPUHUBUIUCUJAUPFGABCFIJKLMQSTUAPUBUKULUM $.
+  $}
+
+  ${
+    isoinvcoeq.b $e |- B = ( Base ` C ) $.
+    isoinvcoeq.h $e |- H = ( Hom ` C ) $.
+    isoinvcoeq.o $e |- .x. = ( comp ` C ) $.
+    isoinvcoeq.i $e |- I = ( Iso ` C ) $.
+    isoinvcoeq.n $e |- N = ( Inv ` C ) $.
+    isoinvcoeq.c $e |- ( ph -> C e. Cat ) $.
+    isoinvcoeq.x $e |- ( ph -> X e. B ) $.
+    isoinvcoeq.y $e |- ( ph -> Y e. B ) $.
+    isoinvcoeq.z $e |- ( ph -> Z e. B ) $.
+    isoinvcoeq.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isoinvcoeq.g $e |- ( ph -> G e. ( X H Z ) ) $.
+    isoinvcoeq.k $e |- ( ph -> K e. ( Y H Z ) ) $.
+    $( Move the inverse of an isomorphism ` F ` across an equation, where it
+       is composed on the right.  Ported from theorem
+       "CategoryTheory.IsIso.inv__comp__eq" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isoinvcoeq $p |- ( ph -> ( ( G ( <. Y , X >. .x. Z ) ( ( X N Y ) ` F )
+        ) = K <-> G = ( K ( <. X , Y >. .x. Z ) F ) ) ) $=
+      ( co cfv cop wceq isohom invf ffvelcdmd sseldd catcocl isorcan catass cco
+      ccid eqid oveqi invcoisoid oveq2d catrid 3eqtrd eqeq1d bitr3d ) AFEKLJUFZ
+      UGZLKUHMDUFUFZEKLUHZMDUFZUFZIEVKUFZUIVIIUIFVMUIABCDEVIGHIKLMNOPQSTUAUBUCA
+      BCDVHFGLKMNOPSUATUBALKHUFZLKGUFVHABCGHLKNOQSUATUJAKLHUFZVNEVGABCHJKLNRSTU
+      AQUKUCULUMZUDUNUEUOAVLFVMAVLFVHEVJKDUFZUFZKKUHMDUFZUFFKCURUGZUGZVSUFFABCD
+      EVHGFMKLKNOPSTUATAVOKLGUFEABCGHKLNOQSTUAUJUCUMVPUBUDUPAVRWAFVSABCVTEHJKLV
+      QNQRSTUAUCVTUSZDCUQUGVJKPUTVAVBABCDVTFGKMNOWBSTPUBUDVCVDVEVF $.
+  $}
+
+  ${
+    isocoinveq.b $e |- B = ( Base ` C ) $.
+    isocoinveq.h $e |- H = ( Hom ` C ) $.
+    isocoinveq.o $e |- .x. = ( comp ` C ) $.
+    isocoinveq.i $e |- I = ( Iso ` C ) $.
+    isocoinveq.n $e |- N = ( Inv ` C ) $.
+    isocoinveq.c $e |- ( ph -> C e. Cat ) $.
+    isocoinveq.x $e |- ( ph -> X e. B ) $.
+    isocoinveq.y $e |- ( ph -> Y e. B ) $.
+    isocoinveq.z $e |- ( ph -> Z e. B ) $.
+    isocoinveq.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isocoinveq.g $e |- ( ph -> G e. ( Z H Y ) ) $.
+    isocoinveq.k $e |- ( ph -> K e. ( Z H X ) ) $.
+    $( Move the inverse of an isomorphism ` F ` across an equation, where it
+       is composed on the left.  Ported from theorem
+       "CategoryTheory.IsIso.comp__inv__eq" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isocoinveq $p |- ( ph -> ( ( ( ( X N Y ) ` F ) ( <. Z , Y >. .x. X ) G
+        ) = K <-> G = ( F ( <. Z , X >. .x. Y ) K ) ) ) $=
+      ( co cfv cop wceq isohom invf ffvelcdmd sseldd catcocl isolcan catass cco
+      ccid eqid oveqi isocoinvid oveq1d catlid eqtrd eqtr3d eqeq1d bitr3d ) AEE
+      KLJUFZUGZFMLUHZKDUFUFZMKUHLDUFZUFZEIVLUFZUIVKIUIFVNUIABCDVKEGHIMKLNOPQSUB
+      TUAABCDFVIGMLKNOPSUBUATUDALKHUFZLKGUFVIABCGHLKNOQSUATUJAKLHUFZVOEVHABCHJK
+      LNRSTUAQUKUCULUMZUNUEUCUOAVMFVNAEVILKUHZLDUFZUFZFVJLDUFZUFZVMFABCDFVIGELM
+      LKNOPSUBUATUDVQUAAVPKLGUFEABCGHKLNOQSTUAUJUCUMUPAWBLCURUGZUGZFWAUFFAVTWDF
+      WAABCWCEHJKLVSNQRSTUAUCWCUSZDCUQUGVRLPUTVAVBABCDWCFGMLNOWESUBPUAUDVCVDVEV
+      FVG $.
+  $}
+
+  ${
+    isocoiso1.b $e |- B = ( Base ` C ) $.
+    isocoiso1.h $e |- H = ( Hom ` C ) $.
+    isocoiso1.o $e |- .x. = ( comp ` C ) $.
+    isocoiso1.i $e |- I = ( Iso ` C ) $.
+    isocoiso1.c $e |- ( ph -> C e. Cat ) $.
+    isocoiso1.x $e |- ( ph -> X e. B ) $.
+    isocoiso1.y $e |- ( ph -> Y e. B ) $.
+    isocoiso1.z $e |- ( ph -> Z e. B ) $.
+    isocoiso1.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isocoiso1.g $e |- ( ph -> G e. ( Y H Z ) ) $.
+    isocoiso1.gf $e |- ( ph -> ( G ( <. X , Y >. .x. Z ) F ) e. ( X I Z ) ) $.
+    $( If ` F ` and ` G o. F ` are isomorphisms, then so is ` G ` .  Ported
+       from theorem "CategoryTheory.IsIso.of__isIso__comp__left" in Lean's
+       Mathlib (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isocoiso1 $p |- ( ph -> G e. ( Y I Z ) ) $=
+      ( cop co cinv cfv ccid isohom eqid invf ffvelcdmd sseldd catass cco oveqi
+      isocoinvid oveq2d catrid 3eqtrd isoco eqeltrrd ) AFEIJUCKDUDUDZEIJCUEUFZU
+      DZUFZJIUCZKDUDUDZFJKHUDAVGFEVEVFJDUDZUDZJJUCKDUDZUDFJCUGUFZUFZVJUDFABCDVE
+      EGFKJIJLMNPRQRAJIHUDZJIGUDVEABCGHJILMOPRQUHAIJHUDZVMEVDABCHVCIJLVCUIZPQRO
+      UJTUKZULAVNIJGUDEABCGHIJLMOPQRUHTULSUAUMAVIVLFVJABCVKEHVCIJVHLOVOPQRTVKUI
+      ZDCUNUFVFJNUOUPUQABCDVKFGJKLMVQPRNSUAURUSABCDVEVBHJIKLNOPRQSVPUBUTVA $.
+  $}
+
+  ${
+    isocoiso2.b $e |- B = ( Base ` C ) $.
+    isocoiso2.h $e |- H = ( Hom ` C ) $.
+    isocoiso2.o $e |- .x. = ( comp ` C ) $.
+    isocoiso2.i $e |- I = ( Iso ` C ) $.
+    isocoiso2.c $e |- ( ph -> C e. Cat ) $.
+    isocoiso2.x $e |- ( ph -> X e. B ) $.
+    isocoiso2.y $e |- ( ph -> Y e. B ) $.
+    isocoiso2.z $e |- ( ph -> Z e. B ) $.
+    isocoiso2.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    isocoiso2.g $e |- ( ph -> G e. ( Y I Z ) ) $.
+    isocoiso2.gf $e |- ( ph -> ( G ( <. X , Y >. .x. Z ) F ) e. ( X I Z ) ) $.
+    $( If ` G ` and ` G o. F ` are isomorphisms, then so is ` F ` .  Ported
+       from theorem "CategoryTheory.IsIso.of__isIso__comp__right" in Lean's
+       Mathlib (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isocoiso2 $p |- ( ph -> F e. ( X I Y ) ) $=
+      ( cinv cfv co cop isohom sseldd eqid invf ffvelcdmd catass ccid cco oveqi
+      invcoisoid oveq1d catlid eqtrd eqtr3d isoco eqeltrrd ) AFJKCUCUDZUEZUDZFE
+      IJUFZKDUEUEZIKUFJDUEUEZEIJHUEAVEFJKUFZJDUEZUEZEVFJDUEZUEZVHEABCDEFGVEJIJK
+      LMNPQRSTAJKHUEZJKGUEFABCGHJKLMOPRSUGUAUHRAKJHUEZKJGUEVEABCGHKJLMOPSRUGAVN
+      VOFVDABCHVCJKLVCUIZPRSOUJUAUKZUHULAVMJCUMUDZUDZEVLUEEAVKVSEVLABCVRFHVCJKV
+      JLOVPPRSUAVRUIZDCUNUDVIJNUOUPUQABCDVREGIJLMVTPQNRTURUSUTABCDVGVEHIKJLNOPQ
+      SRUBVQVAVB $.
+  $}
+
+  ${
+    isocoisob1.b $e |- B = ( Base ` C ) $.
+    isocoisob1.h $e |- H = ( Hom ` C ) $.
+    isocoisob1.o $e |- .x. = ( comp ` C ) $.
+    isocoisob1.i $e |- I = ( Iso ` C ) $.
+    isocoisob1.c $e |- ( ph -> C e. Cat ) $.
+    isocoisob1.x $e |- ( ph -> X e. B ) $.
+    isocoisob1.y $e |- ( ph -> Y e. B ) $.
+    isocoisob1.z $e |- ( ph -> Z e. B ) $.
+    isocoisob1.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    isocoisob1.g $e |- ( ph -> G e. ( Y H Z ) ) $.
+    $( If ` F ` is an isomorphism, then ` G o. F ` is an isomorphism iff ` G
+       ` is.  Compare ~ isoco and ~ isocoiso1 .  Ported from theorem
+       "CategoryTheory.isIso__comp__left__iff" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isocoisob1 $p |- ( ph -> ( ( G ( <. X , Y >. .x. Z ) F ) e. ( X I Z )
+        <-> G e. ( Y I Z ) ) ) $=
+      ( cop co wcel wa ccat adantr simpr isocoiso1 ex isoco impbid ) AFEIJUBKDU
+      CUCIKHUCUDZFJKHUCUDZAUMUNAUMUEBCDEFGHIJKLMNOACUFUDZUMPUGAIBUDZUMQUGAJBUDZ
+      UMRUGAKBUDZUMSUGAEIJHUCUDZUMTUGAFJKGUCUDUMUAUGAUMUHUIUJAUNUMAUNUEBCDEFHIJ
+      KLNOAUOUNPUGAUPUNQUGAUQUNRUGAURUNSUGAUSUNTUGAUNUHUKUJUL $.
+  $}
+
+  ${
+    isocoisob2.b $e |- B = ( Base ` C ) $.
+    isocoisob2.h $e |- H = ( Hom ` C ) $.
+    isocoisob2.o $e |- .x. = ( comp ` C ) $.
+    isocoisob2.i $e |- I = ( Iso ` C ) $.
+    isocoisob2.c $e |- ( ph -> C e. Cat ) $.
+    isocoisob2.x $e |- ( ph -> X e. B ) $.
+    isocoisob2.y $e |- ( ph -> Y e. B ) $.
+    isocoisob2.z $e |- ( ph -> Z e. B ) $.
+    isocoisob2.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    isocoisob2.g $e |- ( ph -> G e. ( Y I Z ) ) $.
+    $( If ` G ` is an isomorphism, then ` G o. F ` is an isomorphism iff ` F
+       ` is.  Compare ~ isoco and ~ isocoiso2 .  Ported from theorem
+       "CategoryTheory.isIso__comp__right__iff" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isocoisob2 $p |- ( ph -> ( ( G ( <. X , Y >. .x. Z ) F ) e. ( X I Z )
+        <-> F e. ( X I Y ) ) ) $=
+      ( cop co wcel wa ccat adantr simpr isocoiso2 ex isoco impbid ) AFEIJUBKDU
+      CUCIKHUCUDZEIJHUCUDZAUMUNAUMUEBCDEFGHIJKLMNOACUFUDZUMPUGAIBUDZUMQUGAJBUDZ
+      UMRUGAKBUDZUMSUGAEIJGUCUDUMTUGAFJKHUCUDZUMUAUGAUMUHUIUJAUNUMAUNUEBCDEFHIJ
+      KLNOAUOUNPUGAUPUNQUGAUQUNRUGAURUNSUGAUNUHAUSUNUAUGUKUJUL $.
+  $}
+
+  ${
+    invcofv.b $e |- B = ( Base ` C ) $.
+    invcofv.o $e |- .x. = ( comp ` C ) $.
+    invcofv.i $e |- I = ( Iso ` C ) $.
+    invcofv.n $e |- N = ( Inv ` C ) $.
+    invcofv.c $e |- ( ph -> C e. Cat ) $.
+    invcofv.x $e |- ( ph -> X e. B ) $.
+    invcofv.y $e |- ( ph -> Y e. B ) $.
+    invcofv.z $e |- ( ph -> Z e. B ) $.
+    invcofv.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    invcofv.g $e |- ( ph -> G e. ( Y I Z ) ) $.
+    $( The inverse of a composite of isomorphisms is the composite of the
+       inverses in the opposite order.  Function value form of ~ invco .
+       Ported from theorem "CategoryTheory.IsIso.inv__comp" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    invcofv $p |- ( ph -> ( ( X N Z ) ` ( G ( <. X , Y >. .x. Z ) F ) ) = (
+        ( ( X N Y ) ` F ) ( <. Z , Y >. .x. X ) ( ( Y N Z ) ` G ) ) ) $=
+      ( co wfun cop cfv wbr wceq invfun invco funbrfv sylc ) AIKHUBZUCFEIJUDKDU
+      BUBZEIJHUBUEFJKHUBUEKJUDIDUBUBZULUFUMULUEUNUGABCHIKLOPQSUHABCDEFGHIJKLOPQ
+      RNTMSUAUIUMUNULUJUK $.
+  $}
+
+  ${
+    invfveq.b $e |- B = ( Base ` C ) $.
+    invfveq.i $e |- I = ( Iso ` C ) $.
+    invfveq.n $e |- N = ( Inv ` C ) $.
+    invfveq.c $e |- ( ph -> C e. Cat ) $.
+    invfveq.x $e |- ( ph -> X e. B ) $.
+    invfveq.y $e |- ( ph -> Y e. B ) $.
+    invfveq.f $e |- ( ph -> F e. ( X I Y ) ) $.
+    invfveq.g $e |- ( ph -> G e. ( X I Y ) ) $.
+    $( Two isomorphisms are equal iff their inverses are equal.  Ported from
+       theorem "CategoryTheory.IsIso.inv__eq__inv" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Iso).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    invfveq $p |- ( ph -> ( ( ( X N Y ) ` F ) = ( ( X N Y ) ` G ) <-> F = G
+        ) ) $=
+      ( co wcel cfv wf1 wceq wb wf1o invf1o f1of1 syl f1fveq syl12anc ) AHIFRZI
+      HFRZHIGRZUAZDUJSEUJSDULTEULTUBDEUBUCAUJUKULUDUMABCFGHIJLMNOKUEUJUKULUFUGP
+      QUJUKDEULUHUI $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

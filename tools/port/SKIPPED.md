@@ -39,9 +39,11 @@ Status words:
 | `inf_sup_self`, `sup_inf_self`, `le_inf_sup` | exists | `latabs2`, `latabs1`, `latledi` |
 | `left_lt_sup`, `inf_lt_left` | exists | `latnle`, `latnlemlt` |
 | `inf_left_comm`, `inf_right_comm`, `inf_inf_inf_comm`, `inf_inf_distrib_left`, `inf_inf_distrib_right` | ported under new labels | set.mm had them only for ortholattices in a mathbox (`latm12`, `latm32`, `latm4`, `latmmdiN`, `latmmdir`). The general versions are `latmlcom`, `latmrcom`, `latm4com`, `latmmdi`, `latmmdi2`. |
-| dual of `le_iff_exists_sup` | open | Could not confirm the generated dual name. |
+| dual of `le_iff_exists_sup` | ported as a helper | `latleexm`. The dual's name is not written in the Mathlib source, so its comment does not claim a ported theorem. |
 | `le_sup_iff`, `lt_sup_iff`, `sup_lt_iff`, `sup_eq_top_iff`, all `min`/`max` lemmas | blocked | They need a totally ordered set to be a lattice. `toslat` exists only in a mathbox. |
-| `sup_inf_assoc_of_le`, `inf_sup_assoc_of_le` and other modular lattice lemmas | blocked | No modular lattice class in the main part. |
+| modular inequality in every lattice | exists | `mod1ile`, `mod2ile`. |
+| `sup_inf_assoc_of_le`, `inf_sup_assoc_of_le`, `IsModularLattice.inf_sup_inf_assoc` | ported for `DLat` as helpers | `dlatjmass`, `dlatmjass`, `dlatmjmass`. Mathlib states them for modular lattices; distributive lattices get them through an instance. |
+| other modular lattice lemmas | blocked | No modular lattice class in the main part. |
 | `Disjoint`, `Codisjoint`, `IsCompl` lemmas | blocked | No such notions in set.mm. |
 | `Monotone.map_sup` and other lemmas about monotone functions | blocked | No monotone function predicate in the main part. |
 
@@ -63,6 +65,19 @@ base set to have a bound).
 | `isLUB_sSup`, `isLUB_iff_sSup_eq`, `sSup_mem_upperBounds` | blocked | No `IsLUB` predicate; `lubprop` plays that role. |
 | all `iSup` and `iInf` lemmas | blocked | No indexed supremum notation in the main part. Would need `( U ` ran F )` and a design decision. |
 | `sSup_image`, `sSup_range`, `Monotone.le_map_sSup`, `OrderIso.map_sSup` | blocked | Need images or order maps. |
+
+## Bounds and bounded orders, second pass (`Mathlib.Order.Bounds.Basic`, `BoundedOrder.Basic`, `CompleteLattice.Basic`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `sSup_le_sSup_of_isCofinalFor` | ported | `clatlubcof`, with the cofinality condition written out. Its unnamed dual is the helper `clatglbcof`. |
+| `isLUB_le_iff`, `le_isGLB_iff` | covered | Same as the ported `clatluble` and the existing `clatleglb` for `CLat`. |
+| `isLUB_lowerBounds`, `isGLB_le_isLUB`, `isGLB_le_isLUB_of_nonempty_inter` | covered | The ported `clatlublb`, `clatglblelub`, `clatglblelubin`. |
+| `isGLB_iff_le_iff`, `isBot_iff_eq_bot`, `isMin_iff_eq_bot` | open | Generated duals whose names are not written in the source; could be helpers. |
+| `inf_left_le_sup_right` and its three relatives | exists | `latmlej21`, `latmlej12`, `latmlej11`, `latmlej22` |
+| `subsingleton_of_bot_eq_top`, `not_isMax_iff_ne_top`, `not_isTop_iff_ne_top` | reverse | Of the ported `clat0eq1b`, `clatmax1b`, `clat1eqb`. |
+| `IsCofinalFor.*`, `upperBounds_*`, `bddAbove_*`, `IsLeast.*`, `IsGreatest.*`, `IsLUB.*` | blocked | No bound-set or least-upper-bound predicates; set.mm writes these with quantifiers. |
+| `Lattice.ext`, `sup_ind`, product and dual-order instance lemmas | not applicable | Structure or instance facts. |
 
 ## Posets and total orders (`Mathlib.Order.Basic`, `Order.Defs.PartialOrder`, `Order.Defs.LinearOrder`)
 
@@ -467,15 +482,17 @@ iff-characterizations, the closure and interior idempotence identities and the
 | `mem_closure_iff`, `isOpen_iff_forall_mem_open` | exists | `elcls`, `elcls2`, `eltop2` |
 | `closure_union` | exists | `clsun`, in a mathbox, so not usable from the main part. |
 | `closure_inter_subset` | covered | Same statement as the ported `clsin`. |
-| `interior_union_inter_interior_compl_right_subset` | open | Mirror of the ported `ntrundif`. |
 | `interior_iInter_subset`, `interior_iInter₂_subset` | blocked | An indexed intersection with a bound index runs into a distinct-variable condition of `ssiin`. Only the `sInter` form was ported (`ntrint`). |
 | `IsOpen.inter`, `isOpen_sUnion`, `IsOpen.union`, `IsClosed.union`, `IsClosed.inter`, `isClosed_sInter`, `IsOpen.sdiff`, `isClosed_compl_iff` | exists | `inopn`, `uniopn`, `unopn`, `uncld`, `incld`, `intcld`, `difopn`, `isopn2` |
 | `Set.Finite.isOpen_sInter`, `Set.Finite.isClosed_sUnion`, `Set.Finite.isClosed_biUnion` | exists | `fiinopn`, `unicld`, `iuncld` |
 | `subset_closure_inter_union_closure_compl_left/right` | blocked | Need `closure_union`, which exists only in a mathbox. |
 | `Set.Finite.interior_biInter`, `Set.Finite.closure_biUnion` | hard | Need induction over finite sets. |
-| `forall_isOpen_iff`, `exists_isOpen_iff`, `forall_isClosed_iff`, `exists_isClosed_iff` | open | Quantifier transfer over the power set. |
-| `interior_union_isClosed_of_interior_empty`, `closure_inter_open_nonempty_iff` | open | Not attempted. |
-| `interior_union_of_disjoint_closure`, `closure_inter_of_codisjoint_interior`, `Disjoint.closure_left/right` | blocked | No `Disjoint` notion; would need restating with an empty intersection. |
+| `Disjoint` lemmas for closures and interiors | ported with an empty intersection | `ntrundisj`, `clsinntrun`, `clsinopn0`, `opnincls0`. The last two are contrapositives of one direction of the ported `clsinopnn0`. |
+| `isOpen_iff_of_cover`, `TopologicalSpace.ext_iff_isClosed`, `isClosed_imp` | open | Possible with an indexed union or `TopOn`. |
+| `interior_iInter_of_finite`, `Finset.interior_iInter`, `closure_iUnion_of_finite` | hard | Finite or indexed families. |
+| neighborhood lemmas that are not filter statements (`mem_interior_iff_mem_nhds`, `interior_mem_nhds`, `IsOpen.mem_nhds_iff`, `subset_interior_iff_nhds`, `interior_eq_nhds'`) | ported | `ntrelnei`, `ntrnei`, `opnneipb`, `neipssntr`, `ntrrabnei`, with `( ( nei ` J ) ` { P } )`. |
+| `mem_nhds_iff`, `mem_of_mem_nhds`, `IsOpen.mem_nhds`, `isOpen_iff_mem_nhds` | exists | `isneip`, `ssnei`, `opnneip`, `opnnei` |
+| `nhds_basis_*`, `eventually_*`, `tendsto_*`, `nhdsWithin_*` | blocked | Filter statements. |
 | all `frontier` lemmas | blocked | No frontier notion in the main part. |
 | all `Dense` and `DenseRange` lemmas | blocked | No dense-set notion in the main part. |
 | filter-based lemmas | blocked | Need filters in a form set.mm does not use here. |
@@ -483,8 +500,7 @@ iff-characterizations, the closure and interior idempotence identities and the
 | `image_closure_subset_closure_image` and its iff form | exists | `cnclsi`, `cncls` |
 | `Continuous.closure_preimage_subset`, `preimage_interior_subset_interior_preimage` and its iff form | exists | `cncls2i`, `cnntri`, `cnntr` |
 | `continuous_iff_continuousAt`, `Continuous.continuousAt` | exists | `cncnp`, `cncnpi` |
-| `nonempty_preimage_closure_image` | open | Follows from the ported `cnclssscnv` with `clsne0`. |
-| `continuous_of_const`, `continuous_congr`, `Continuous.iterate` | open | `iterate` would need induction. |
+| `Continuous.iterate` | hard | Needs induction. |
 | possible overlap | check | The mathbox has a generic `ntrcls*` operator theory that was not compared with the ported theorems. |
 
 ## Finite sums (`Mathlib.Algebra.BigOperators.*`)

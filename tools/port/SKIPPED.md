@@ -1164,6 +1164,26 @@ some ports carry an extra `0 <_` hypothesis.
 | `Real.one_le_sqrt`, `sqrt_eq_one`, `sqrt_pos`, `sqrt_inv`, `sqrt_le_self_iff`, `le_sqrt_self_iff`, `sqrt_lt_self_iff`, `sqrt_one_add_le` | open | Absent; not done. |
 | `Real.sqrt_eq_cases`, `sqrt_eq_zero'`, `sq_sqrt'` | blocked | Rely on the square root of a negative real being zero. |
 
+## Floor, ceiling, fractional part, modulo (`Mathlib.Algebra.Order.Floor.Defs`, `Floor.Ring`, `Data.Int.ModEq`)
+
+Ported in `agent_flmod.py` (anchor `intfracq`), `agent_flmod2.py` (anchor
+`addmodlteq`) and `agent_flmod3.py` (anchor `rplcmd`). Floor is dense in
+set.mm but ceiling is thin. The fractional part is written `( A mod 1 )`.
+Many floor facts exist only in the `-u ( |_ ` -u A )` form or in mathboxes
+(`flsubz`, `leceifl`, `ltflcei`, `ceilbi`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Int.floor_le`, `lt_floor_add_one`, `le_floor`, `floor_lt`, `floor_eq_iff`, `floor_mono`, `floor_intCast`, `floor_add_intCast` | exists | `flle`, `flltp1`, `flge`, `fllt`, `flbi`, `flwordi`, `flid`, `fladdz` |
+| `Int.floor_le_ceil`, `ceil_intCast`, `le_ceil` | exists | `flleceil`, `ceilid`, `ceilge` |
+| `Int.fract_nonneg`, `fract_lt_one`, `self_sub_floor`, `floor_add_fract`, `fract_fract` | exists | `fracge0`, `fraclt1`, `modfrac`, `intfrac`, `modabs2` |
+| `Int.fract_add_intCast`, `fract_fract_add`, `fract_add_fract` | covered | `modcyc`, `modaddmod`, `modadd2mod` with modulus 1. |
+| `Int.ModEq.add`, `sub`, `mul`, `neg`, `pow`, `modEq_iff_dvd`, `modEq_zero_iff_dvd`, `mod_modEq` | exists | `modadd12d`, `modsub12d`, `modmul12d`, `modnegd`, `modexp`, `moddvds`, `dvdsval3`, `modabs2` |
+| `Int.abs_sub_lt_one_of_floor_eq_floor` | open | Needs an anchor after the absolute value section. |
+| `Int.floor_lt_zero`, `floor_le_neg_one_iff`, `floor_nonpos`, `floor_add_one`, `floor_sub_one`, `sub_one_lt_floor`, `ceil_pos`, `ceil_nonpos`, `ceil_nonneg`, `ceil_sub_intCast`, `ceil_add_one`, `ceil_add_ceil_le` | open | Absent; short with the ported theorems. |
+| `Int.fract_add_le`, `fract_add_fract_le`, `fract_neg`, `floor_add_eq_add_iff`, `fract_eq_fract` | open | Absent; need `fladdle` near the modulo section. |
+| `Int.mod_mul_left_mod`, `ModEq.dvd_iff`, `modEq_and_modEq_iff_modEq_lcm`, `modEq_sub` | open | Absent; short. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

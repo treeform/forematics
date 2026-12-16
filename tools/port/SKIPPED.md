@@ -693,6 +693,32 @@ with the relation hypothesis of `gaorb`.
 | `stabilizer_smul_eq_stabilizer_map_conj`, `stabilizerEquivStabilizer*` | hard | Conjugate subgroups or isomorphisms between stabilizers. |
 | `orbit_eq_univ`, `pretransitive_iff_*` | blocked | No transitive action predicate in set.mm. |
 
+## Division mixed with addition and negation, subfields (`Mathlib.Algebra.Field.Basic`, `Ring.Basic`, `Field.Subfield.*`)
+
+Ported in `agent_dvadd.py` (anchor `fld1dvmcan`) and `agent_sdrg2.py` (anchor
+`sdrgint`). Lean allows a zero divisor because `0⁻¹ = 0`; the ports assume the
+divisor is a unit or nonzero.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `add_div`, `sub_div`, `div_sub_div_same` | exists / reverse | `dvrdir`, `dvrsubdir` |
+| `one_add_div`, `div_add_one`, `one_sub_div`, `div_sub_one` | reverse | Of the ported `dvraddidl`, `dvraddidr`, `dvrsubidl`, `dvrsubidr`. |
+| `add_div_eq_mul_add_div`, `add_div'`, `div_add'`, `sub_div'` | exists | `dvrladd`, `dvrradd`, `dvrlsub` (unit divisor in a ring) |
+| `neg_div'`, `neg_div` | exists / reverse | `dvrneg` |
+| `div_neg_eq_neg_div` | covered | Same statement as the ported `dvrneg2`. |
+| `neg_inv`, `self_eq_inv₀` | reverse | Of the ported `unitinvneg`, `drnginveqid`. |
+| `one_div_neg_eq_neg_one_div`, `one_div_neg_one_eq_neg_one` | covered | Instances of `dvrneg2`, `dvridneg`. |
+| `inv_eq_self₀` | ported with a hypothesis | `drnginveqid` assumes `X =/= .0.`; the zero case relies on `0⁻¹ = 0`. |
+| `isSelfInv_*`, `isSelfNeg_inv_iff` | blocked | No such predicates in set.mm. |
+| `Commute.div_add_div`, `Commute.one_div_add_one_div`, `Commute.inv_add_inv`, `Commute.div_sub_div`, `Commute.inv_sub_inv` | open | Need commuting hypotheses; the field forms are `flddvadd`, `flddvsub`, `fld1dvadd`, `fldinvadd`, `fldinvsub`. |
+| `add_self_div_two`, `add_halves`, `sub_half`, `half_sub` | open | Would need `( .1. .+ .1. ) e. U`. |
+| `Subfield.inv_mem`, `Subfield.div_mem` | exists in a mathbox | `sdrginvcl`, `sdrgdvcl` |
+| `Subfield.coe_add`, `coe_mul`, `coe_sub`, `coe_neg`, `coe_zero`, `coe_one` | exists | Subring facts through `sdrgsubrg`. |
+| `Subfield.intCast_mem` | covered | `subrgzrhcl` with `sdrgsubrg`. |
+| `Subfield.zpow_mem`, `ratCast_mem`, `qsmul_mem` and similar | blocked | No integer powers or rational casts in a general division ring. |
+| `Subfield.mem_inf`, `coe_inf` | covered | Helper `sdrgin` with `elin`. |
+| `Subfield.comap`, `map`, `fieldRange`, closure and lattice lemmas | open | Images and preimages of sub-division-rings not attempted; `fldGen` is only in a mathbox. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

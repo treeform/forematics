@@ -247796,6 +247796,199 @@ $)
   $}
 
   ${
+    ghmima0.z $e |- .0. = ( 0g ` S ) $.
+    ghmima0.y $e |- Z = ( 0g ` T ) $.
+    $( A group homomorphism maps the trivial subgroup onto the trivial
+       subgroup.  Ported from theorem "Subgroup.map__bot" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Map).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmima0 $p |- ( F e. ( S GrpHom T ) -> ( F " { .0. } ) = { Z } ) $=
+      ( cghm co wcel cfv csn cima cbs wfn wceq wf eqid ghmf syl ghmgrp1 grpidcl
+      ffn cgrp fnsnfv syl2anc ghmid sneqd eqtr3d ) CABHIJZDCKZLZCDLMZELUJCANKZO
+      ZDUNJZULUMPUJUNBNKZCQUOABCUNUQUNRZUQRSUNUQCUCTUJAUDJUPABCUAUNADURFUBTUNDC
+      UEUFUJUKEABCDEFGUGUHUI $.
+  $}
+
+  ${
+    ghmimaeq0.z $e |- .0. = ( 0g ` S ) $.
+    ghmimaeq0.y $e |- Z = ( 0g ` T ) $.
+    $( The image of a subgroup under a group homomorphism is trivial iff the
+       subgroup is contained in the kernel.  Ported from theorem
+       "Subgroup.map__eq__bot__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmimaeq0 $p |- ( ( F e. ( S GrpHom T ) /\ H e. ( SubGrp ` S ) ) -> ( (
+        F " H ) = { Z } <-> H C_ ( `' F " { Z } ) ) ) $=
+      ( cghm co wcel csubg cfv wa cima wceq wss syl cbs eqid csn ccnv simpl wfn
+      eqss ghmid wf ghmf simpr subgss subg0cl fnfvima syl3anc eqeltrrd biantrud
+      ffn snssd bitr4id wfun cdm wb ffun fdm sseqtrrd funimass3 syl2anc bitrd )
+      CABIJKZDALMKZNZCDOZFUAZPZVKVLQZDCUBVLOQZVJVMVNVLVKQZNVNVKVLUEVJVPVNVJFVKV
+      JECMZFVKVJVHVQFPVHVIUCZABCEFGHUFRVJCASMZUDZDVSQZEDKZVQVKKVJVSBSMZCUGZVTVJ
+      VHWDVRABCVSWCVSTZWCTUHRZVSWCCUPRVJVIWAVHVIUIZVSDAWEUJRZVJVIWBWGDAEGUKRVSD
+      CEULUMUNUQUOURVJCUSZDCUTZQVNVOVAVJWDWIWFVSWCCVBRVJDVSWJWHVJWDWJVSPWFVSWCC
+      VCRVDDVLCVEVFVG $.
+  $}
+
+  ${
+    ghmimaker.y $e |- Z = ( 0g ` T ) $.
+    $( A group homomorphism maps its kernel onto the trivial subgroup.
+       Ported from theorem "Subgroup.map__ker__self" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmimaker $p |- ( F e. ( S GrpHom T ) -> ( F " ( `' F " { Z } ) ) = { Z
+        } ) $=
+      ( cghm co wcel ccnv csn cima wceq wss ssid csubg cfv wb id cnsg ghmker
+      nsgsubg syl c0g eqid ghmimaeq0 syl2anc mpbiri ) CABFGHZCCIDJZKZKUILZUJUJM
+      ZUJNUHUHUJAOPHZUKULQUHRUHUJASPHUMABCDETUJAUAUBABCUJAUCPZDUNUDEUEUFUG $.
+  $}
+
+  ${
+    ghmkerss.y $e |- Z = ( 0g ` T ) $.
+    $( The kernel of a group homomorphism is contained in the preimage of
+       every subgroup.  Compare ~ ghmpreima .  Ported from theorem
+       "MonoidHom.ker__le__comap" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmkerss $p |- ( ( F e. ( S GrpHom T ) /\ V e. ( SubGrp ` T ) ) -> ( `'
+        F " { Z } ) C_ ( `' F " V ) ) $=
+      ( cghm co wcel csubg cfv wa wfun csn wss ccnv cima cbs wf eqid syl adantr
+      ghmf ffun subg0cl adantl snssd sspreima syl2anc ) CABGHIZDBJKIZLZCMZENZDO
+      CPZUNQUODQOUJUMUKUJARKZBRKZCSUMABCUPUQUPTUQTUCUPUQCUDUAUBULEDUKEDIUJDBEFU
+      EUFUGUNDCUHUI $.
+  $}
+
+  ${
+    $d x C $.
+    $d x F $.
+    $d x H $.
+    $d x S $.
+    $d x T $.
+    $d x Z $.
+    $d x .0. $.
+    ghmresf1.c $e |- C = ( Base ` T ) $.
+    ghmresf1.z $e |- .0. = ( 0g ` S ) $.
+    ghmresf1.y $e |- Z = ( 0g ` T ) $.
+    $( A group homomorphism is one-to-one on a subgroup iff the only element
+       of the subgroup mapped to zero is zero.  Compare ~ ghmf1 .  Ported from
+       theorem "Set.injOn__iff__map__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmresf1 $p |- ( ( F e. ( S GrpHom T ) /\ H e. ( SubGrp ` S ) ) -> ( (
+        F |` H ) : H -1-1-> C <-> A. x e. H ( ( F ` x ) = Z -> x = .0. ) ) ) $=
+      ( cghm co wcel cfv wceq wral wb eqid syl csubg wa wf1 cv cress c0g wi cbs
+      simpr subgbas f1eq2 resghm ghmf1 bitrd raleqdv bicomd fvres eqeq1d adantl
+      cres subg0 adantr eqcomd eqeq2d imbi12d ralbidva 3bitrd ) ECDLMNZFCUAONZU
+      BZFBEFUTZUCZAUDZVKOZHPZVMCFUEMZUFOZPZUGZAVPUHOZQZVSAFQZVMEOZHPZVMGPZUGZAF
+      QVJVLVTBVKUCZWAVJFVTPZVLWGRVJVIWHVHVIUIZFCVPVPSZUJTZFVTBVKUKTVJVKVPDLMNWG
+      WARCDVPEFWJULAVTBVPDVKVQHVTSIVQSKUMTUNVJWBWAVJVSAFVTWKUOUPVJVSWFAFVJVMFNZ
+      UBZVOWDVRWEWLVOWDRVJWLVNWCHVMFEUQURUSWMVQGVMWMGVQVJGVQPZWLVJVIWNWIFCVPGWJ
+      JVATVBVCVDVEVFVG $.
+  $}
+
+  ${
+    $d z w $.
+    $d z A $.
+    $d z G $.
+    $d z I $.
+    $d z S $.
+    $d z X $.
+    $d z .+ $.
+    $d w A $.
+    $d w G $.
+    $d w I $.
+    $d w S $.
+    $d w X $.
+    $d w .+ $.
+    nmzconj.b $e |- X = ( Base ` G ) $.
+    nmzconj.p $e |- .+ = ( +g ` G ) $.
+    nmzconj.i $e |- I = ( invg ` G ) $.
+    $( Elementhood in the normalizer, stated with conjugation: an element
+       satisfies the defining condition of the normalizer of a set in ~ elnmz
+       iff conjugating by it preserves membership in the set.  Ported from
+       theorem "Subgroup.mem__set__normalizer__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmzconj $p |- ( ( G e. Grp /\ A e. X ) -> ( A. w e. X ( ( A .+ w ) e. S
+        <-> ( w .+ A ) e. S ) <-> A. z e. X ( z e. S <-> ( ( A .+ z ) .+ ( I `
+        A ) ) e. S ) ) ) $=
+      ( wcel wa co wb wceq simpl syl eleq1d syl3anc cgrp cv wral cfv w3a adantr
+      simpr grpinvcl syl2anc grpass oveq2 oveq1 bibi12d simplr grpcl grpasscan2
+      3jca rspcdva 3bitrd bicomd ralrimiva ex eleq1 oveq1d grpmulinvcanr eqtr3d
+      bitrd impbid ) FUALZCHLZMZCBUBZDNZELZVLCDNZELZOZBHUCZAUBZELZCVSDNZCGUDZDN
+      ZELZOZAHUCZVKVRWFVKVRMZWEAHWGVSHLZMZWDVTWIWDCVSWBDNZDNZELZWJCDNZELZVTWIWC
+      WKEWIVIVJWHWBHLZUEWCWKPWIVKVIWGVKWHVKVRQUFZVIVJQZRZWIVJWHWOWIVKVJWPVIVJUG
+      ZRZWGWHUGZWIVIVJWOWRWTHFGCIKUHUIZUQHDFCVSWBIJUJUISWIVQWLWNOBHWJVLWJPZVNWL
+      VPWNXCVMWKEVLWJCDUKSXCVOWMEVLWJCDULSUMVKVRWHUNWIVIWHWOWJHLWRXAXBHDFVSWBIJ
+      UOTURWIWMVSEWIVIWHVJWMVSPWRXAWTHDFGVSCIJKUPTSUSUTVAVBVKWFVRVKWFMZVQBHXDVL
+      HLZMZVPVNXFVPCVODNZWBDNZELZVNXFWEVPXIOAHVOVSVOPZVTVPWDXIVSVOEVCXJWCXHEXJW
+      AXGWBDVSVOCDUKVDSUMVKWFXEUNXFVIXEVJVOHLXFVKVIXDVKXEVKWFQUFZWQRZXDXEUGZXFV
+      KVJXKWSRZHDFVLCIJUOTURXFXHVMEXFVMCDNZWBDNZXHVMXFXOXGWBDXFVIVJXEVJUEXOXGPX
+      LXFVJXEVJXNXMXNUQHDFCVLCIJUJUIVDXFVIVMHLZVJXPVMPXLXFVIVJXEXQXLXNXMHDFCVLI
+      JUOTXNHDFGVMCIJKVETVFSVGUTVAVBVH $.
+  $}
+
+  ${
+    $d z w $.
+    $d z A $.
+    $d z G $.
+    $d z I $.
+    $d z S $.
+    $d z X $.
+    $d z .+ $.
+    $d w A $.
+    $d w G $.
+    $d w I $.
+    $d w S $.
+    $d w X $.
+    $d w .+ $.
+    nmzconj2.b $e |- X = ( Base ` G ) $.
+    nmzconj2.p $e |- .+ = ( +g ` G ) $.
+    nmzconj2.i $e |- I = ( invg ` G ) $.
+    $( Elementhood in the normalizer, stated with conjugation by the
+       inverse: an element satisfies the defining condition of the normalizer
+       of a set in ~ elnmz iff conjugating by its inverse preserves membership
+       in the set.  Compare ~ nmzconj .  Ported from theorem
+       "Subgroup.mem__set__normalizer__iff''" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmzconj2 $p |- ( ( G e. Grp /\ A e. X ) -> ( A. w e. X ( ( A .+ w ) e.
+        S <-> ( w .+ A ) e. S ) <-> A. z e. X ( z e. S <-> ( ( ( I ` A ) .+ z )
+        .+ A ) e. S ) ) ) $=
+      ( wcel wa co wb wceq simpl syl syl3anc eleq1d cgrp cv wral cfv grpasscan1
+      adantr simpr oveq2 oveq1 bibi12d grpinvcl syl2anc grpcl rspcdva ralrimiva
+      simplr bitr3d ex eleq1 oveq1d grpinvmulcanl bitrd impbid ) FUALZCHLZMZCBU
+      BZDNZELZVGCDNZELZOZBHUCZAUBZELZCGUDZVNDNZCDNZELZOZAHUCZVFVMWAVFVMMZVTAHWB
+      VNHLZMZCVQDNZELZVOVSWDWEVNEWDVDVEWCWEVNPWDVFVDWBVFWCVFVMQUFZVDVEQZRZWDVFV
+      EWGVDVEUGZRZWBWCUGZHDFGCVNIJKUESTWDVLWFVSOBHVQVGVQPZVIWFVKVSWMVHWEEVGVQCD
+      UHTWMVJVREVGVQCDUITUJVFVMWCUPWDVDVPHLZWCVQHLWIWDVDVEWNWIWKHFGCIKUKULWLHDF
+      VPVNIJUMSUNUQUOURVFWAVMVFWAMZVLBHWOVGHLZMZVIVPVHDNZCDNZELZVKWQVTVIWTOAHVH
+      VNVHPZVOVIVSWTVNVHEUSXAVRWSEXAVQWRCDVNVHVPDUHUTTUJVFWAWPUPWQVDVEWPVHHLWQV
+      FVDWOVFWPVFWAQUFZWHRZWQVFVEXBWJRZWOWPUGZHDFCVGIJUMSUNWQWSVJEWQWRVGCDWQVDV
+      EWPWRVGPXCXDXEHDFGCVGIJKVASUTTVBUOURVC $.
+  $}
+
+  ${
     $d x y F $.  $d x y S $.  $d x y T $.  $d x y X $.  $d x y Y $.
     ghmf1o.x $e |- X = ( Base ` S ) $.
     ghmf1o.y $e |- Y = ( Base ` T ) $.

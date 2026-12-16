@@ -288887,6 +288887,522 @@ $)
   $}
 
   ${
+    dvraddidl.b $e |- B = ( Base ` R ) $.
+    dvraddidl.u $e |- U = ( Unit ` R ) $.
+    dvraddidl.p $e |- .+ = ( +g ` R ) $.
+    dvraddidl.o $e |- .1. = ( 1r ` R ) $.
+    dvraddidl.d $e |- ./ = ( /r ` R ) $.
+    dvraddidl.r $e |- ( ph -> R e. Ring ) $.
+    dvraddidl.x $e |- ( ph -> X e. B ) $.
+    dvraddidl.yu $e |- ( ph -> Y e. U ) $.
+    $( A unit plus an element, divided by the unit, is the ring unity plus
+       the quotient.  Mathlib states it for a nonzero element of a division
+       semiring.  Compare ~ dvrdir .  Ported from theorem "same__add__div" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvraddidl $p |- ( ph -> ( ( Y .+ X ) ./ Y ) = ( .1. .+ ( X ./ Y ) ) )
+        $=
+      ( co wcel wceq crg unitcl syl dvrdir syl13anc dvrid syl2anc oveq1d eqtrd
+      ) AIHDRICRZIICRZHICRZDRZGULDRAEUASZIBSZHBSIFSZUJUMTOAUPUOQBEFIJKUBUCPQBCD
+      EFIHIJKLNUDUEAUKGULDAUNUPUKGTOQCEFGIKNMUFUGUHUI $.
+  $}
+
+  ${
+    dvraddidr.b $e |- B = ( Base ` R ) $.
+    dvraddidr.u $e |- U = ( Unit ` R ) $.
+    dvraddidr.p $e |- .+ = ( +g ` R ) $.
+    dvraddidr.o $e |- .1. = ( 1r ` R ) $.
+    dvraddidr.d $e |- ./ = ( /r ` R ) $.
+    dvraddidr.r $e |- ( ph -> R e. Ring ) $.
+    dvraddidr.x $e |- ( ph -> X e. B ) $.
+    dvraddidr.yu $e |- ( ph -> Y e. U ) $.
+    $( An element plus a unit, divided by the unit, is the quotient plus the
+       ring unity.  Mathlib states it for a nonzero element of a division
+       semiring.  Compare ~ dvrdir .  Ported from theorem "div__add__same" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvraddidr $p |- ( ph -> ( ( X .+ Y ) ./ Y ) = ( ( X ./ Y ) .+ .1. ) )
+        $=
+      ( co wcel wceq crg unitcl syl dvrdir syl13anc dvrid syl2anc oveq2d eqtrd
+      ) AHIDRICRZHICRZIICRZDRZUKGDRAEUASZHBSIBSZIFSZUJUMTOPAUPUOQBEFIJKUBUCQBCD
+      EFHIIJKLNUDUEAULGUKDAUNUPULGTOQCEFGIKNMUFUGUHUI $.
+  $}
+
+  ${
+    dvrsubidl.b $e |- B = ( Base ` R ) $.
+    dvrsubidl.u $e |- U = ( Unit ` R ) $.
+    dvrsubidl.m $e |- .- = ( -g ` R ) $.
+    dvrsubidl.o $e |- .1. = ( 1r ` R ) $.
+    dvrsubidl.d $e |- ./ = ( /r ` R ) $.
+    dvrsubidl.r $e |- ( ph -> R e. Ring ) $.
+    dvrsubidl.x $e |- ( ph -> X e. B ) $.
+    dvrsubidl.yu $e |- ( ph -> Y e. U ) $.
+    $( A unit minus an element, divided by the unit, is the ring unity minus
+       the quotient.  Mathlib states it for a nonzero element of a division
+       ring.  Compare ~ dvrsubdir .  Ported from theorem "same__sub__div" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvrsubidl $p |- ( ph -> ( ( Y .- X ) ./ Y ) = ( .1. .- ( X ./ Y ) ) )
+        $=
+      ( co wcel unitcl syl dvrsubdir crg wceq dvrid syl2anc oveq1d eqtrd ) AIHG
+      RICRIICRZHICRZGRFUJGRABCDEGIHIJKNLOAIESZIBSQBDEIJKTUAPQUBAUIFUJGADUCSUKUI
+      FUDOQCDEFIKNMUEUFUGUH $.
+  $}
+
+  ${
+    dvrsubidr.b $e |- B = ( Base ` R ) $.
+    dvrsubidr.u $e |- U = ( Unit ` R ) $.
+    dvrsubidr.m $e |- .- = ( -g ` R ) $.
+    dvrsubidr.o $e |- .1. = ( 1r ` R ) $.
+    dvrsubidr.d $e |- ./ = ( /r ` R ) $.
+    dvrsubidr.r $e |- ( ph -> R e. Ring ) $.
+    dvrsubidr.x $e |- ( ph -> X e. B ) $.
+    dvrsubidr.yu $e |- ( ph -> Y e. U ) $.
+    $( An element minus a unit, divided by the unit, is the quotient minus
+       the ring unity.  Mathlib states it for a nonzero element of a division
+       ring.  Compare ~ dvrsubdir .  Ported from theorem "div__sub__same" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvrsubidr $p |- ( ph -> ( ( X .- Y ) ./ Y ) = ( ( X ./ Y ) .- .1. ) )
+        $=
+      ( co wcel unitcl syl dvrsubdir crg wceq dvrid syl2anc oveq2d eqtrd ) AHIG
+      RICRHICRZIICRZGRUIFGRABCDEGHIIJKNLOPAIESZIBSQBDEIJKTUAQUBAUJFUIGADUCSUKUJ
+      FUDOQCDEFIKNMUEUFUGUH $.
+  $}
+
+  ${
+    unitinvadd.b $e |- B = ( Base ` R ) $.
+    unitinvadd.p $e |- .+ = ( +g ` R ) $.
+    unitinvadd.t $e |- .x. = ( .r ` R ) $.
+    unitinvadd.u $e |- U = ( Unit ` R ) $.
+    unitinvadd.i $e |- I = ( invr ` R ) $.
+    unitinvadd.r $e |- ( ph -> R e. Ring ) $.
+    unitinvadd.xu $e |- ( ph -> X e. U ) $.
+    unitinvadd.yu $e |- ( ph -> Y e. U ) $.
+    $( The sum of the inverses of two units of a ring, written without
+       commutativity.  Mathlib states it for nonzero elements of a division
+       semiring.  Compare ~ unitinvsub .  Ported from theorem "inv__add__inv'"
+       in Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitinvadd $p |- ( ph -> ( ( I ` X ) .+ ( I ` Y ) ) = ( ( ( I ` X ) .x.
+        ( X .+ Y ) ) .x. ( I ` Y ) ) ) $=
+      ( cfv co wcel cur crg ringinvcl syl2anc unitcl ringdid wceq eqid unitlinv
+      syl oveq1d eqtrd ringidcld ringcld ringdird ringlidmd unitasscan4 oveq12d
+      3eqtrd ringcom syl3anc eqcomd ) AHGRZHICSESZIGRZESZVCVECSZAVFVEVCCSZVGAVF
+      DUARZVCIESZCSZVEESVIVEESZVJVEESZCSVHAVDVKVEEAVDVCHESZVJCSVKABCDEVCHIJKLOA
+      DUBTZHFTZVCBTZOPBDFGHMNJUCUDZAVPHBTPBDFHJMUEUJAIFTZIBTQBDFIJMUEUJZUFAVNVI
+      VJCAVOVPVNVIUGOPDEFVIGHMNLVIUHZUIUDUKULUKABCDEVIVJVEJKLOABDVIJWAOUMABDEVC
+      IJLOVRVTUNAVOVSVEBTZOQBDFGIMNJUCUDZUOAVLVEVMVCCABDEVIVEJLWAOWCUPABDEFGIVC
+      JLMNOQVRUQURUSAVOWBVQVHVGUGOWCVRBCDVEVCJKUTVAULVB $.
+  $}
+
+  ${
+    unitinvsub.b $e |- B = ( Base ` R ) $.
+    unitinvsub.m $e |- .- = ( -g ` R ) $.
+    unitinvsub.t $e |- .x. = ( .r ` R ) $.
+    unitinvsub.u $e |- U = ( Unit ` R ) $.
+    unitinvsub.i $e |- I = ( invr ` R ) $.
+    unitinvsub.r $e |- ( ph -> R e. Ring ) $.
+    unitinvsub.xu $e |- ( ph -> X e. U ) $.
+    unitinvsub.yu $e |- ( ph -> Y e. U ) $.
+    $( The difference of the inverses of two units of a ring, written
+       without commutativity.  Mathlib states it for nonzero elements of a
+       division ring.  Compare ~ unitinvadd .  Ported from theorem
+       "inv__sub__inv'" in Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    unitinvsub $p |- ( ph -> ( ( I ` X ) .- ( I ` Y ) ) = ( ( ( I ` X ) .x.
+        ( Y .- X ) ) .x. ( I ` Y ) ) ) $=
+      ( cfv co wcel cur crg ringinvcl syl2anc unitcl ringsubdi wceq eqid oveq2d
+      syl unitlinv eqtrd oveq1d ringcld ringidcld unitasscan4 ringlidmd oveq12d
+      ringsubdir 3eqtrd eqcomd ) AHFRZIHGSDSZIFRZDSZVBVDGSZAVEVBIDSZCUARZGSZVDD
+      SVGVDDSZVHVDDSZGSVFAVCVIVDDAVCVGVBHDSZGSVIABCDGVBIHJLKOACUBTZHETZVBBTOPBC
+      EFHMNJUCUDZAIETZIBTQBCEIJMUEUJZAVNHBTPBCEHJMUEUJUFAVLVHVGGAVMVNVLVHUGOPCD
+      EVHFHMNLVHUHZUKUDUIULUMABCDGVGVHVDJLKOABCDVBIJLOVOVQUNABCVHJVROUOAVMVPVDB
+      TOQBCEFIMNJUCUDZUSAVJVBVKVDGABCDEFIVBJLMNOQVOUPABCDVHVDJLVROVSUQURUTVA $.
+  $}
+
+  ${
+    dvr1dvadd.b $e |- B = ( Base ` R ) $.
+    dvr1dvadd.p $e |- .+ = ( +g ` R ) $.
+    dvr1dvadd.t $e |- .x. = ( .r ` R ) $.
+    dvr1dvadd.o $e |- .1. = ( 1r ` R ) $.
+    dvr1dvadd.u $e |- U = ( Unit ` R ) $.
+    dvr1dvadd.d $e |- ./ = ( /r ` R ) $.
+    dvr1dvadd.r $e |- ( ph -> R e. Ring ) $.
+    dvr1dvadd.xu $e |- ( ph -> X e. U ) $.
+    dvr1dvadd.yu $e |- ( ph -> Y e. U ) $.
+    $( The sum of the reciprocals of two units of a ring, written without
+       commutativity.  Mathlib states it for nonzero elements of a division
+       semiring.  Compare ~ unitinvadd .  Ported from theorem
+       "one__div__mul__add__mul__one__div__eq__one__div__add__one__div" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvr1dvadd $p |- ( ph -> ( ( ( .1. ./ X ) .x. ( X .+ Y ) ) .x. ( .1. ./
+        Y ) ) = ( ( .1. ./ X ) .+ ( .1. ./ Y ) ) ) $=
+      ( co cinvr cfv eqid unitinvadd wcel wceq ringinvdv syl2anc oveq12d oveq1d
+      crg 3eqtr3rd ) AIEUAUBZUBZJUMUBZDTUNIJDTZFTZUOFTHICTZHJCTZDTURUPFTZUSFTAB
+      DEFGUMIJKLMOUMUCZQRSUDAUNURUOUSDAEUKUEZIGUEUNURUFQRBCEGHUMIKOPNVAUGUHZAVB
+      JGUEUOUSUFQSBCEGHUMJKOPNVAUGUHZUIAUQUTUOUSFAUNURUPFVCUJVDUIUL $.
+  $}
+
+  ${
+    dvr1dvsub.b $e |- B = ( Base ` R ) $.
+    dvr1dvsub.m $e |- .- = ( -g ` R ) $.
+    dvr1dvsub.t $e |- .x. = ( .r ` R ) $.
+    dvr1dvsub.o $e |- .1. = ( 1r ` R ) $.
+    dvr1dvsub.u $e |- U = ( Unit ` R ) $.
+    dvr1dvsub.d $e |- ./ = ( /r ` R ) $.
+    dvr1dvsub.r $e |- ( ph -> R e. Ring ) $.
+    dvr1dvsub.xu $e |- ( ph -> X e. U ) $.
+    dvr1dvsub.yu $e |- ( ph -> Y e. U ) $.
+    $( The difference of the reciprocals of two units of a ring, written
+       without commutativity.  Mathlib states it for nonzero elements of a
+       division ring.  Compare ~ unitinvsub .  Ported from theorem
+       "one__div__mul__sub__mul__one__div__eq__one__div__add__one__div" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvr1dvsub $p |- ( ph -> ( ( ( .1. ./ X ) .x. ( Y .- X ) ) .x. ( .1. ./
+        Y ) ) = ( ( .1. ./ X ) .- ( .1. ./ Y ) ) ) $=
+      ( co cinvr cfv eqid unitinvsub wcel wceq ringinvdv syl2anc oveq12d oveq1d
+      crg 3eqtr3rd ) AIDUAUBZUBZJUMUBZHTUNJIHTZETZUOETGICTZGJCTZHTURUPETZUSETAB
+      DEFUMHIJKLMOUMUCZQRSUDAUNURUOUSHADUKUEZIFUEUNURUFQRBCDFGUMIKOPNVAUGUHZAVB
+      JFUEUOUSUFQSBCDFGUMJKOPNVAUGUHZUIAUQUTUOUSEAUNURUPEVCUJVDUIUL $.
+  $}
+
+  ${
+    unitinvneg.b $e |- B = ( Base ` R ) $.
+    unitinvneg.u $e |- U = ( Unit ` R ) $.
+    unitinvneg.i $e |- I = ( invr ` R ) $.
+    unitinvneg.n $e |- N = ( invg ` R ) $.
+    unitinvneg.r $e |- ( ph -> R e. Ring ) $.
+    unitinvneg.xu $e |- ( ph -> X e. U ) $.
+    $( The inverse of the negative of a unit of a ring is the negative of
+       its inverse.  Compare ~ unitnegcl .  Ported from theorem "inv__neg" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitinvneg $p |- ( ph -> ( I ` ( N ` X ) ) = ( N ` ( I ` X ) ) ) $=
+      ( cfv cmulr co wceq eqid wcel syl2anc unitcl ringinvcl ringm2neg unitrinv
+      cur syl crg eqtrd unitnegcl ringgrpd grpinvcld unitrinveq mpbid ) AGFNZGE
+      NZFNZCONZPZCUENZQUNENUPQAURGUOUQPZUSABCUQFGUOHUQRZKLAGDSZGBSMBCDGHIUAUFAC
+      UGSZVBUOBSLMBCDEGIJHUBTZUCAVCVBUTUSQLMCUQDUSEGIJVAUSRZUDTUHABCUQDUSEUNUPH
+      VAVEIJLAVCVBUNDSLMCDFGIKUITABCFUOHKACLUJVDUKULUM $.
+  $}
+
+  ${
+    unitinvneg1.b $e |- B = ( Base ` R ) $.
+    unitinvneg1.o $e |- .1. = ( 1r ` R ) $.
+    unitinvneg1.i $e |- I = ( invr ` R ) $.
+    unitinvneg1.n $e |- N = ( invg ` R ) $.
+    unitinvneg1.r $e |- ( ph -> R e. Ring ) $.
+    $( The inverse of the negative of the ring unity is the negative of the
+       ring unity.  Compare ~ 1rinv .  Ported from theorem "inv__neg__one" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitinvneg1 $p |- ( ph -> ( I ` ( N ` .1. ) ) = ( N ` .1. ) ) $=
+      ( cfv cui eqid crg wcel 1unit syl unitinvneg wceq 1rinv fveq2d eqtrd ) AD
+      FLZELDELZFLUDABCCMLZEFDGUFNZIJKACOPZDUFPKCUFDUGHQRSAUEDFAUHUEDTKCDEIHUARU
+      BUC $.
+  $}
+
+  ${
+    dvrneg2.b $e |- B = ( Base ` R ) $.
+    dvrneg2.u $e |- U = ( Unit ` R ) $.
+    dvrneg2.d $e |- ./ = ( /r ` R ) $.
+    dvrneg2.n $e |- N = ( invg ` R ) $.
+    dvrneg2.r $e |- ( ph -> R e. Ring ) $.
+    dvrneg2.x $e |- ( ph -> X e. B ) $.
+    dvrneg2.yu $e |- ( ph -> Y e. U ) $.
+    $( Dividing by the negative of a unit of a ring gives the negative of
+       the quotient.  Compare ~ dvrneg .  Ported from theorem "div__neg" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvrneg2 $p |- ( ph -> ( X ./ ( N ` Y ) ) = ( N ` ( X ./ Y ) ) ) $=
+      ( cfv co wcel wceq syl2anc cinvr cmulr unitnegcl dvrval unitinvneg oveq2d
+      crg eqid ringinvcl ringmneg2 3eqtrd fveq2d eqtr4d ) AGHFPZCQZGHDUAPZPZDUB
+      PZQZFPZGHCQZFPAUOGUNUPPZURQZGUQFPZURQUTAGBRZUNERZUOVCSNADUGRZHERZVFMODEFH
+      JLUCTBCDUREUPGUNIURUHZJUPUHZKUDTAVBVDGURABDEUPFHIJVJLMOUEUFABDURFGUQIVILM
+      NAVGVHUQBRMOBDEUPHJVJIUITUJUKAVAUSFAVEVHVAUSSNOBCDUREUPGHIVIJVJKUDTULUM
+      $.
+  $}
+
+  ${
+    dvrnegcom.b $e |- B = ( Base ` R ) $.
+    dvrnegcom.u $e |- U = ( Unit ` R ) $.
+    dvrnegcom.d $e |- ./ = ( /r ` R ) $.
+    dvrnegcom.n $e |- N = ( invg ` R ) $.
+    dvrnegcom.r $e |- ( ph -> R e. Ring ) $.
+    dvrnegcom.x $e |- ( ph -> X e. B ) $.
+    dvrnegcom.yu $e |- ( ph -> Y e. U ) $.
+    $( Move a negation from the divisor, a unit of a ring, to the dividend.
+       Compare ~ ringmnegcom .  Ported from theorem "div__neg__eq__neg__div'"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvrnegcom $p |- ( ph -> ( X ./ ( N ` Y ) ) = ( ( N ` X ) ./ Y ) ) $=
+      ( cfv co dvrneg2 dvrneg eqtrd ) AGHFPCQGHCQFPGFPHCQABCDEFGHIJKLMNORABCDEF
+      GHIJKLMNOST $.
+  $}
+
+  ${
+    dvr2neg.b $e |- B = ( Base ` R ) $.
+    dvr2neg.u $e |- U = ( Unit ` R ) $.
+    dvr2neg.d $e |- ./ = ( /r ` R ) $.
+    dvr2neg.n $e |- N = ( invg ` R ) $.
+    dvr2neg.r $e |- ( ph -> R e. Ring ) $.
+    dvr2neg.x $e |- ( ph -> X e. B ) $.
+    dvr2neg.yu $e |- ( ph -> Y e. U ) $.
+    $( The negative of an element divided by the negative of a unit of a
+       ring is the quotient.  Compare ~ ringm2neg .  Ported from theorem
+       "neg__div__neg__eq" in Lean's Mathlib (Mathlib.Algebra.Ring.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dvr2neg $p |- ( ph -> ( ( N ` X ) ./ ( N ` Y ) ) = ( X ./ Y ) ) $=
+      ( cfv co ringgrpd grpinvcld wcel dvrnegcom cgrp wceq syl2anc oveq1d eqtrd
+      grpinvinv ) AGFPZHFPCQUHFPZHCQGHCQABCDEFUHHIJKLMABDFGILADMRZNSOUAAUIGHCAD
+      UBTGBTUIGUCUJNBDFGILUGUDUEUF $.
+  $}
+
+  ${
+    dvrnegid.b $e |- B = ( Base ` R ) $.
+    dvrnegid.u $e |- U = ( Unit ` R ) $.
+    dvrnegid.o $e |- .1. = ( 1r ` R ) $.
+    dvrnegid.d $e |- ./ = ( /r ` R ) $.
+    dvrnegid.n $e |- N = ( invg ` R ) $.
+    dvrnegid.r $e |- ( ph -> R e. Ring ) $.
+    dvrnegid.xu $e |- ( ph -> X e. U ) $.
+    $( The negative of a unit of a ring divided by the unit is the negative
+       of the ring unity.  Mathlib states it for a nonzero element of a
+       division ring.  Compare ~ dvrid .  Ported from theorem "neg__div__self"
+       in Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvrnegid $p |- ( ph -> ( ( N ` X ) ./ X ) = ( N ` .1. ) ) $=
+      ( co cfv wcel unitcl syl dvrneg crg wceq dvrid syl2anc fveq2d eqtr3d ) AH
+      HCPZGQHGQHCPFGQABCDEGHHIJLMNAHERZHBROBDEHIJSTOUAAUHFGADUBRUIUHFUCNOCDEFHJ
+      LKUDUEUFUG $.
+  $}
+
+  ${
+    dvridneg.b $e |- B = ( Base ` R ) $.
+    dvridneg.u $e |- U = ( Unit ` R ) $.
+    dvridneg.o $e |- .1. = ( 1r ` R ) $.
+    dvridneg.d $e |- ./ = ( /r ` R ) $.
+    dvridneg.n $e |- N = ( invg ` R ) $.
+    dvridneg.r $e |- ( ph -> R e. Ring ) $.
+    dvridneg.xu $e |- ( ph -> X e. U ) $.
+    $( A unit of a ring divided by its negative is the negative of the ring
+       unity.  Mathlib states it for a nonzero element of a division ring.
+       Compare ~ dvrnegid .  Ported from theorem "div__neg__self" in Lean's
+       Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvridneg $p |- ( ph -> ( X ./ ( N ` X ) ) = ( N ` .1. ) ) $=
+      ( cfv co wcel unitcl syl dvrneg2 crg wceq dvrid syl2anc fveq2d eqtrd ) AH
+      HGPCQHHCQZGPFGPABCDEGHHIJLMNAHERZHBROBDEHIJSTOUAAUHFGADUBRUIUHFUCNOCDEFHJ
+      LKUDUEUFUG $.
+  $}
+
+  ${
+    drnginveqid.b $e |- B = ( Base ` R ) $.
+    drnginveqid.0 $e |- .0. = ( 0g ` R ) $.
+    drnginveqid.o $e |- .1. = ( 1r ` R ) $.
+    drnginveqid.i $e |- I = ( invr ` R ) $.
+    drnginveqid.n $e |- N = ( invg ` R ) $.
+    drnginveqid.dr $e |- ( ph -> R e. DivRing ) $.
+    drnginveqid.x $e |- ( ph -> X e. B ) $.
+    drnginveqid.x0 $e |- ( ph -> X =/= .0. ) $.
+    $( A nonzero element of a division ring is its own inverse iff it is the
+       ring unity or its negative.  Mathlib also allows zero, which is its own
+       inverse there because the inverse of zero is zero.  Compare ~ domnmsqeq1
+       .  Ported from theorem "inv__eq__self<HTML>&#8320;</HTML>" in Lean's
+       Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    drnginveqid $p |- ( ph -> ( ( I ` X ) = X <-> ( X = .1. \/ X = ( N `
+        .1. ) ) ) ) $=
+      ( cfv wceq eqid wcel cmulr co wo cui drngringd wne wa jca cdr wb drngunit
+      syl mpbird unitrinveq cdomn drngdomn domnmsqeq1 bitr3d ) AGGCUAQZUBDRGEQG
+      RGDRGDFQRUCABCUSCUDQZDEGGIUSSZKUTSZLACNUEAGUTTZGBTZGHUFZUGZAVDVEOPUHACUIT
+      ZVCVFUJNBCUTGHIVBJUKULUMOUNABCUSDFGHIJVAKMAVGCUOTNCUPULOUQUR $.
+  $}
+
+  ${
+    fld1dvadd.b $e |- B = ( Base ` R ) $.
+    fld1dvadd.0 $e |- .0. = ( 0g ` R ) $.
+    fld1dvadd.t $e |- .x. = ( .r ` R ) $.
+    fld1dvadd.p $e |- .+ = ( +g ` R ) $.
+    fld1dvadd.o $e |- .1. = ( 1r ` R ) $.
+    fld1dvadd.d $e |- ./ = ( /r ` R ) $.
+    fld1dvadd.f $e |- ( ph -> R e. Field ) $.
+    fld1dvadd.x $e |- ( ph -> X e. B ) $.
+    fld1dvadd.x0 $e |- ( ph -> X =/= .0. ) $.
+    fld1dvadd.y $e |- ( ph -> Y e. B ) $.
+    fld1dvadd.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( The sum of the reciprocals of two nonzero elements of a field.
+       Compare ~ flddvadd .  Ported from theorem "one__div__add__one__div" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fld1dvadd $p |- ( ph -> ( ( .1. ./ X ) .+ ( .1. ./ Y ) ) = ( ( X .+ Y )
+        ./ ( X .x. Y ) ) ) $=
+      ( flddrngd drngringd ringidcld flddvadd ringlidmd ringridmd crg wcel wceq
+      co oveq12d ringcom syl3anc eqtrd oveq1d ) AGHCUKGICUKDUKGIFUKZHGFUKZDUKZH
+      IFUKZCUKHIDUKZUTCUKABCDEFIGHJGKLMNPQABEGKOAEAEQUBUCZUDZRSVCTUAUEAUSVAUTCA
+      USIHDUKZVAAUQIURHDABEFGIKMOVBTUFABEFGHKMOVBRUGULAEUHUIIBUIHBUIVDVAUJVBTRB
+      DEIHKNUMUNUOUPUO $.
+  $}
+
+  ${
+    fldinvadd.b $e |- B = ( Base ` R ) $.
+    fldinvadd.0 $e |- .0. = ( 0g ` R ) $.
+    fldinvadd.t $e |- .x. = ( .r ` R ) $.
+    fldinvadd.p $e |- .+ = ( +g ` R ) $.
+    fldinvadd.i $e |- I = ( invr ` R ) $.
+    fldinvadd.d $e |- ./ = ( /r ` R ) $.
+    fldinvadd.f $e |- ( ph -> R e. Field ) $.
+    fldinvadd.x $e |- ( ph -> X e. B ) $.
+    fldinvadd.x0 $e |- ( ph -> X =/= .0. ) $.
+    fldinvadd.y $e |- ( ph -> Y e. B ) $.
+    fldinvadd.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( The sum of the inverses of two nonzero elements of a field.  Compare
+       ~ fld1dvadd and ~ unitinvadd .  Ported from theorem "inv__add__inv" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fldinvadd $p |- ( ph -> ( ( I ` X ) .+ ( I ` Y ) ) = ( ( X .+ Y ) ./ (
+        X .x. Y ) ) ) $=
+      ( cfv co cur crg wcel cui wceq flddrngd drngringd wne wa jca cdr drngunit
+      wb eqid syl mpbird ringinvdv syl2anc oveq12d fld1dvadd eqtrd ) AHGUBZIGUB
+      ZDUCEUDUBZHCUCZVGICUCZDUCHIDUCHIFUCCUCAVEVHVFVIDAEUEUFZHEUGUBZUFZVEVHUHAE
+      AEQUIZUJZAVLHBUFZHJUKZULZAVOVPRSUMAEUNUFZVLVQUPVMBEVKHJKVKUQZLUOURUSBCEVK
+      VGGHKVSPVGUQZOUTVAAVJIVKUFZVFVIUHVNAWAIBUFZIJUKZULZAWBWCTUAUMAVRWAWDUPVMB
+      EVKIJKVSLUOURUSBCEVKVGGIKVSPVTOUTVAVBABCDEFVGHIJKLMNVTPQRSTUAVCVD $.
+  $}
+
+  ${
+    fldinvsub.b $e |- B = ( Base ` R ) $.
+    fldinvsub.0 $e |- .0. = ( 0g ` R ) $.
+    fldinvsub.t $e |- .x. = ( .r ` R ) $.
+    fldinvsub.m $e |- .- = ( -g ` R ) $.
+    fldinvsub.i $e |- I = ( invr ` R ) $.
+    fldinvsub.d $e |- ./ = ( /r ` R ) $.
+    fldinvsub.f $e |- ( ph -> R e. Field ) $.
+    fldinvsub.x $e |- ( ph -> X e. B ) $.
+    fldinvsub.x0 $e |- ( ph -> X =/= .0. ) $.
+    fldinvsub.y $e |- ( ph -> Y e. B ) $.
+    fldinvsub.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( The difference of the inverses of two nonzero elements of a field.
+       Compare ~ flddvsub and ~ unitinvsub .  Ported from theorem
+       "inv__sub__inv" in Lean's Mathlib (Mathlib.Algebra.Field.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fldinvsub $p |- ( ph -> ( ( I ` X ) .- ( I ` Y ) ) = ( ( Y .- X ) ./ (
+        X .x. Y ) ) ) $=
+      ( cfv co cur crg wcel cui wceq flddrngd drngringd wne wa jca cdr drngunit
+      wb eqid syl mpbird ringinvdv syl2anc oveq12d ringidcld flddvsub ringlidmd
+      ringridmd oveq1d 3eqtrd ) AHFUBZIFUBZGUCDUDUBZHCUCZVKICUCZGUCVKIEUCZHVKEU
+      CZGUCZHIEUCZCUCIHGUCZVQCUCAVIVLVJVMGADUEUFZHDUGUBZUFZVIVLUHADADQUIZUJZAWA
+      HBUFZHJUKZULZAWDWERSUMADUNUFZWAWFUPWBBDVTHJKVTUQZLUOURUSBCDVTVKFHKWHPVKUQ
+      ZOUTVAAVSIVTUFZVJVMUHWCAWJIBUFZIJUKZULZAWKWLTUAUMAWGWJWMUPWBBDVTIJKWHLUOU
+      RUSBCDVTVKFIKWHPWIOUTVAVBABCDEGIVKHJVKKLMNPQABDVKKWIWCVCZRSWNTUAVDAVPVRVQ
+      CAVNIVOHGABDEVKIKMWIWCTVEABDEVKHKMWIWCRVFVBVGVH $.
+  $}
+
+  ${
+    fldrsub.b $e |- B = ( Base ` R ) $.
+    fldrsub.0 $e |- .0. = ( 0g ` R ) $.
+    fldrsub.t $e |- .x. = ( .r ` R ) $.
+    fldrsub.m $e |- .- = ( -g ` R ) $.
+    fldrsub.d $e |- ./ = ( /r ` R ) $.
+    fldrsub.f $e |- ( ph -> R e. Field ) $.
+    fldrsub.x $e |- ( ph -> X e. B ) $.
+    fldrsub.y $e |- ( ph -> Y e. B ) $.
+    fldrsub.z $e |- ( ph -> Z e. B ) $.
+    fldrsub.z0 $e |- ( ph -> Z =/= .0. ) $.
+    $( Subtract an element from a quotient by a nonzero element of a field
+       by bringing it over the common denominator.  Compare ~ dvrrsub .  Ported
+       from theorem "div__sub'" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fldrsub $p |- ( ph -> ( ( X ./ Z ) .- Y ) = ( ( X .- ( Z .x. Y ) ) ./ Z
+        ) ) $=
+      ( co cui cfv eqid flddrngd drngringd wcel wne jca cdr drngunit syl mpbird
+      wa wb dvrrsub fldcrngd crngcomd oveq2d oveq1d eqtrd ) AGJCUAHFUAGHJEUAZFU
+      AZJCUAGJHEUAZFUAZJCUAABCDEDUBUCZFGHJKMVFUDZNOADADPUEZUFQRAJVFUGZJBUGZJIUH
+      ZUNZAVJVKSTUIADUJUGVIVLUOVHBDVFJIKVGLUKULUMUPAVCVEJCAVBVDGFABDEHJKMADPUQR
+      SURUSUTVA $.
+  $}
+
+  ${
     opprdrng.1 $e |- O = ( oppR ` R ) $.
     $( The opposite of a division ring is also a division ring.  (Contributed
        by NM, 18-Oct-2014.) $)

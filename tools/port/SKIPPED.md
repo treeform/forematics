@@ -1000,6 +1000,31 @@ statement shape in closed, inference and deduction forms before adding more.
 | `InjOn.comp`, `BijOn.comp`, `InjOn.image_inter` | open | Need restriction bookkeeping. |
 | `image_symmDiff`, subtype, `Sum`, `Option` lemmas | blocked | No matching notion in the main part. |
 
+## Real numbers as an ordered field (`Mathlib.Algebra.Order.Field.Basic`, `Order.Ring.Abs`, `Order.Group.MinMax`, `Order.Monoid.Unbundled.MinMax`)
+
+Ported in `agent_rofdiv.py` (anchor `lt2mul2divd`) and `agent_rofabs.py`
+(anchor `abs3lemd`), in deduction form. The gaps were division by negative
+numbers, squares against absolute values, and algebra of `if`-style max and
+min. set.mm is very dense here; search by statement shape before adding more.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `half_pos`, `half_lt_self`, `add_halves`, `sub_half`, `one_half_lt_one` | exists | `halfpos2`, `halfpos`, `2halves`, `subhalfhalf`, `halflt1` |
+| `left_lt_add_div_two`, `add_div_two_lt_right` | exists | `avglt1`, `avglt2` |
+| `one_div_le_one_div`, `one_div_lt_one_div`, `le_one_div`, `one_div_lt` | exists | `lerec`, `ltrec`, `lerec2`, `ltrec1` |
+| `div_le_one`, `div_lt_one`, `one_le_div`, `one_lt_div` | exists | `divle1le`, `divlt1lt`, `divge1b`, `divgt1b` |
+| `div_le_iff₀`, `le_div_iff₀` and strict forms | exists | `ledivmul`, `lemuldiv`, `ltdivmul`, `ltmuldiv` |
+| `abs_sub_lt_iff`, `abs_sub_le_iff`, `abs_le`, `abs_lt` | exists | `absdiflt`, `absdifle`, `absle`, `abslt` |
+| `abs_sub_abs_le_abs_sub`, `abs_mul`, `abs_div`, `abs_pow`, `sq_abs`, `sq_eq_sq_iff_abs_eq_abs` | exists | `abs2dif`, `absmul`, `absdiv`, `absexp`, `absresq`, `sqabs` |
+| `max_le_iff`, `lt_min_iff`, `le_max_left`, `min_le_left` | exists | `maxle`, `ltmin`, `max1`, `max2`, `min1`, `min2` |
+| primed `c * a` forms of the negative-divisor lemmas, `inv_le_inv_of_neg` | covered | Commuted or `( 1 / A )` forms of the ported ones. |
+| `one_lt_div_of_neg`, `div_lt_one_of_neg` | open | Strict analogues of `divge1negd`, `divle1negd`. |
+| `min_neg_neg`, `max_sub_sub_right`, `min_sub_sub_right`, `min_mul_of_nonneg` | open | Same pattern as `maxnegd`, `maxadd1d`, `maxmul1d`. |
+| `sq_lt_one_iff_abs_lt_one`, `one_le_sq_iff_one_le_abs`, `one_lt_sq_iff_one_lt_abs` | open | Corollaries of `sqabsled`, `sqabsltd`. |
+| `abs_max_sub_max_le_max`, `abs_min_sub_min_le_max` | open | Four-way case split. |
+| `max_div_div_right`, `min_div_div_right` | open | Need `0 < C`. |
+| `div_nonneg_of_nonpos`, `div_le_one_of_ge` | blocked | Rely on division by zero being zero. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

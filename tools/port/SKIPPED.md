@@ -1023,11 +1023,14 @@ min. set.mm is very dense here; search by statement shape before adding more.
 | `abs_sub_abs_le_abs_sub`, `abs_mul`, `abs_div`, `abs_pow`, `sq_abs`, `sq_eq_sq_iff_abs_eq_abs` | exists | `abs2dif`, `absmul`, `absdiv`, `absexp`, `absresq`, `sqabs` |
 | `max_le_iff`, `lt_min_iff`, `le_max_left`, `min_le_left` | exists | `maxle`, `ltmin`, `max1`, `max2`, `min1`, `min2` |
 | primed `c * a` forms of the negative-divisor lemmas, `inv_le_inv_of_neg` | covered | Commuted or `( 1 / A )` forms of the ported ones. |
-| `one_lt_div_of_neg`, `div_lt_one_of_neg` | open | Strict analogues of `divge1negd`, `divle1negd`. |
-| `min_neg_neg`, `max_sub_sub_right`, `min_sub_sub_right`, `min_mul_of_nonneg` | open | Same pattern as `maxnegd`, `maxadd1d`, `maxmul1d`. |
-| `sq_lt_one_iff_abs_lt_one`, `one_le_sq_iff_one_le_abs`, `one_lt_sq_iff_one_lt_abs` | open | Corollaries of `sqabsled`, `sqabsltd`. |
-| `abs_max_sub_max_le_max`, `abs_min_sub_min_le_max` | open | Four-way case split. |
-| `max_div_div_right`, `min_div_div_right` | open | Need `0 < C`. |
+| `one_lt_div_of_neg`, `div_lt_one_of_neg`, `mul_le_mul_right_of_neg`, `mul_pos_iff`, `div_pos_iff`, `div_neg_iff`, `div_nonneg_iff`, `div_nonpos_iff` | ported | `agent_rofdiv2.py` (anchor `recltneg1d`); the division forms assume `B =/= 0`. |
+| `mul_neg_iff`, `mul_nonneg_iff`, `mul_nonpos_iff`, `mul_lt_mul_right_of_neg`, `mul_self_nonneg`, `mul_self_eq_zero`, `mul_self_le_mul_self_iff`, `mul_self_inj` | exists | `mul2lt0bi`, `mulge0b`, `mulle0b`, `ltmulneg`, `msqge0`, `msq0d`, `le2msq`, `msq11` |
+| `one_div_le_of_neg`, `one_div_lt_of_neg`, `le_one_div_of_neg`, `lt_one_div_of_neg`, `mul_le_mul_of_nonpos_of_nonpos` | open | Not done. |
+| `min_neg_neg`, `max_sub_sub_right`, `min_sub_sub_right`, `min_mul_of_nonneg`, `max_div_div_right`, `min_div_div_right`, `max_comm`, `min_comm`, `le_max_iff`, `lt_max_iff`, `min_le_iff`, `min_lt_iff`, `max_le_max`, `min_le_min`, `abs_eq_self`, `abs_nonpos_iff`, `abs_eq_abs` | ported | `agent_rofmax.py` (anchor `absmaxdifled`). |
+| `max_lt_max`, `neg_abs_le`, `abs_eq`, `abs_eq_neg_self`, `abs_le_max_abs_abs`, `abs_eq_max_neg`, `max_eq_left_iff`, `min_eq_left_iff`, `min_le_max`, `max_assoc`, `max_left_comm`, `max_min_distrib_left`, `min_max_distrib_left` | open | Absent from set.mm; not done yet. |
+| `min_lt_min`, `le_abs`, `lt_abs` | naming | Generated names with no literal use found in Mathlib. |
+| `sq_lt_one_iff_abs_lt_one`, `one_le_sq_iff_one_le_abs`, `one_lt_sq_iff_one_lt_abs` | ported | `sqabslt1d`, `sqabsge1d`, `sqabsgt1d`. |
+| `abs_max_sub_max_le_max`, `abs_min_sub_min_le_max` | ported | `absmax2difled`, `absmin2difled`. |
 | `div_nonneg_of_nonpos`, `div_le_one_of_ge` | blocked | Rely on division by zero being zero. |
 
 ## Finite groups: Lagrange, index, cyclic groups, exponent (`GroupTheory.Index`, `Coset.Card`, `Subgroup.Finite`, `SpecificGroups.Cyclic*`, `Exponent`)

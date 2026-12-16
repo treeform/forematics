@@ -48039,6 +48039,285 @@ $)
   $}
 
   ${
+    $( The symmetric difference of two classes is empty iff the classes are
+       equal.  Compare ~ symdifid .  Ported from theorem "symmDiff__eq__empty"
+       in Lean's Mathlib (Mathlib.Data.Set.SymmDiff).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    symdifeq0 $p |- ( ( A /_\ B ) = (/) <-> A = B ) $=
+      ( csymdif c0 wceq cdif wa cun df-symdif eqeq1i un00 bitr4i ssdif0 anbi12i
+      wss eqss bitri ) ABCZDEZABFZDEZBAFZDEZGZABEZSTUBHZDEUDRUFDABIJTUBKLUEABOZ
+      BAOZGUDABPUGUAUHUCABMBAMNQL $.
+  $}
+
+  ${
+    $( The symmetric difference of two classes is included in their union.
+       Compare ~ difsssymdif .  Ported from theorem "symmDiff__subset__union"
+       in Lean's Mathlib (Mathlib.Data.Set.SymmDiff).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    symdifssun $p |- ( A /_\ B ) C_ ( A u. B ) $=
+      ( csymdif cun cin cdif dfsymdif3 difss eqsstri ) ABCABDZABEZFJABGJKHI $.
+  $}
+
+  ${
+    $( Distributive law for intersection over symmetric difference.  Compare
+       ~ indi and ~ indifdi .  Ported from theorem
+       "inter__symmDiff__distrib__left" in Lean's Mathlib
+       (Mathlib.Data.Set.SymmDiff).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    insymdifdi $p |- ( A i^i ( B /_\ C ) ) = ( ( A i^i B ) /_\ ( A i^i C )
+        ) $=
+      ( csymdif cin cdif df-symdif ineq2i indi indifdi uneq12i 3eqtri eqtr4i
+      cun ) ABCDZEZABEZACEZFZRQFZNZQRDPABCFZCBFZNZEAUBEZAUCEZNUAOUDABCGHAUBUCIU
+      ESUFTABCJACBJKLQRGM $.
+  $}
+
+  ${
+    $( Taking the symmetric difference with the same class twice gives the
+       original class back.  Compare ~ symdifass and ~ symdifid .  Ported from
+       theorem "symmDiff__symmDiff__cancel__right" in Lean's Mathlib
+       (Mathlib.Order.SymmDiff).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    symdifasscan $p |- ( ( A /_\ B ) /_\ B ) = A $=
+      ( csymdif c0 symdifass wceq symdifid symdifeq2 ax-mp symdif0 3eqtri ) ABC
+      BCABBCZCZADCZAABBELDFMNFBGLDAHIAJK $.
+  $}
+
+  ${
+    $( Cancellation law for symmetric difference.  Compare ~ symdifasscan .
+       Ported from theorem "symmDiff__left__inj" in Lean's Mathlib
+       (Mathlib.Order.SymmDiff).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    symdifrcan $p |- ( ( A /_\ C ) = ( B /_\ C ) <-> A = B ) $=
+      ( csymdif wceq symdifeq1 symdifasscan 3eqtr3g impbii ) ACDZBCDZEZABELJCDK
+      CDABJKCFACGBCGHABCFI $.
+  $}
+
+  ${
+    $( The symmetric difference of a class and a superclass is their
+       difference.  Compare ~ symdifv .  Ported from theorem "symmDiff__of__le"
+       in Lean's Mathlib (Mathlib.Order.SymmDiff).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sssymdif $p |- ( A C_ B -> ( A /_\ B ) = ( B \ A ) ) $=
+      ( wss csymdif cdif cun df-symdif c0 wceq ssdif0 biimpi uneq1d 0un eqtrdi
+      eqtrid ) ABCZABDABEZBAEZFZRABGPSHRFRPQHRPQHIABJKLRMNO $.
+  $}
+
+  ${
+    $( The symmetric difference of two classes equals their union iff they
+       are disjoint.  Compare ~ dfsymdif3 .  Ported from theorem
+       "symmDiff__eq__sup" in Lean's Mathlib (Mathlib.Order.SymmDiff).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    symdifequn $p |- ( ( A /_\ B ) = ( A u. B ) <-> ( A i^i B ) = (/) ) $=
+      ( csymdif cun wceq cin cdif dfsymdif3 eqeq1i disj3 eqcom bitri bitr4i wss
+      c0 inss1 ssun1 sstri sseqin2 mpbi ) ABCZABDZEZUBABFZFZOEZUDOEUCUBUDGZUBEZ
+      UFUAUGUBABHIUFUBUGEUHUBUDJUBUGKLMUEUDOUDUBNUEUDEUDAUBABPABQRUDUBSTIL $.
+  $}
+
+  ${
+    $( Triangle inequality for symmetric difference.  Compare ~ symdifssun .
+       Ported from theorem "symmDiff__triangle" in Lean's Mathlib
+       (Mathlib.Order.SymmDiff).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    symdiftri $p |- ( A /_\ C ) C_ ( ( A /_\ B ) u. ( B /_\ C ) ) $=
+      ( csymdif cun symdifass wceq symdifasscan symdifeq1 ax-mp eqtr3i eqsstrri
+      symdifssun ) ACDZABDZBCDZDZOPEOBDZCDZQNOBCFRAGSNGABHRACIJKOPML $.
+  $}
+
+  ${
+    $( The union of the symmetric difference and the intersection of two
+       classes is their union.  Compare ~ dfsymdif3 .  Ported from theorem
+       "symmDiff__sup__inf" in Lean's Mathlib (Mathlib.Order.SymmDiff).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    symdifunin $p |- ( ( A /_\ B ) u. ( A i^i B ) ) = ( A u. B ) $=
+      ( csymdif cin cun cdif dfsymdif3 uneq1i undif1 wss wceq inss1 ssun1 sstri
+      ssequn2 mpbi 3eqtri ) ABCZABDZEABEZSFZSETSEZTRUASABGHTSISTJUBTKSATABLABMN
+      STOPQ $.
+  $}
+
+  ${
+    $( The symmetric difference and the intersection of two classes are
+       disjoint.  Compare ~ dfsymdif3 .  Ported from theorem
+       "disjoint__symmDiff__inf" in Lean's Mathlib (Mathlib.Order.SymmDiff).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    symdifindisj $p |- ( ( A /_\ B ) i^i ( A i^i B ) ) = (/) $=
+      ( csymdif cin cun cdif c0 dfsymdif3 ineq1i disjdifr eqtri ) ABCZABDZDABEZ
+      MFZMDGLOMABHIMNJK $.
+  $}
+
+  ${
+    $( Removing a class from its symmetric difference with another class.
+       Compare ~ difsssymdif .  Ported from theorem "symmDiff__sdiff__left" in
+       Lean's Mathlib (Mathlib.Order.SymmDiff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    symdifdif $p |- ( ( A /_\ B ) \ A ) = ( B \ A ) $=
+      ( csymdif cdif c0 cun df-symdif difeq1i difundir wceq difss ssdif0 difabs
+      wss mpbi uneq12i 3eqtri 0un eqtri ) ABCZADZEBADZFZUBUAABDZUBFZADUDADZUBAD
+      ZFUCTUEAABGHUDUBAIUFEUGUBUDANUFEJABKUDALOBAMPQUBRS $.
+  $}
+
+  ${
+    $( Removing a symmetric difference from one of its classes leaves the
+       intersection.  Compare ~ dfin4 .  Ported from theorem
+       "sdiff__symmDiff__left" in Lean's Mathlib (Mathlib.Order.SymmDiff).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    difsymdif $p |- ( A \ ( A /_\ B ) ) = ( A i^i B ) $=
+      ( csymdif cdif c0 cin cun dfsymdif3 difeq2i difdif2 wss wceq ssun1 ssdif0
+      mpbi inss1 sseqin2 uneq12i 3eqtri 0un eqtri ) AABCZDZEABFZGZUDUCAABGZUDDZ
+      DAUFDZAUDFZGUEUBUGAABHIAUFUDJUHEUIUDAUFKUHELABMAUFNOUDAKUIUDLABPUDAQORSUD
+      TUA $.
+  $}
+
+  ${
+    $( A symmetric difference is included in ` C ` iff each class is
+       included in the union of the other with ` C ` .  Compare ~
+       difsymssdifssd .  Ported from theorem "symmDiff__le__iff" in Lean's
+       Mathlib (Mathlib.Order.SymmDiff).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    symdifss $p |- ( ( A /_\ B ) C_ C <-> ( A C_ ( B u. C ) /\ B C_ ( A u.
+        C ) ) ) $=
+      ( csymdif wss cdif wa cun df-symdif sseq1i unss bitr4i ssundif anbi12i )
+      ABDZCEZABFZCEZBAFZCEZGZABCHEZBACHEZGPQSHZCEUAOUDCABIJQSCKLUBRUCTABCMBACMN
+      L $.
+  $}
+
+  ${
+    $d x y $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $( Indexed intersection of an intersection.  Compare ~ iunun .  Ported
+       from theorem "iInter__inter__distrib" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Indexed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iinin $p |- |^|_ x e. A ( B i^i C ) = ( |^|_ x e. A B i^i |^|_ x e. A C
+        ) $=
+      ( vy cin ciin cv wcel wa wral wb cvv elv elin ralbii r19.26 3bitri bitr4i
+      eliin anbi12i eqriv ) EABCDFZGZABCGZABDGZFZEHZUDIZUHUEIZUHUFIZJZUHUGIUIUH
+      CIZABKZUHDIZABKZJZULUIUHUCIZABKZUMUOJZABKUQUIUSLEAUHBUCMTNURUTABUHCDOPUMU
+      OABQRUJUNUKUPUJUNLEAUHBCMTNUKUPLEAUHBDMTNUASUHUEUFOSUB $.
+  $}
+
+  ${
+    $( A class is included in a difference iff it is included in the first
+       class and disjoint from the second.  Compare ~ ssdifsn and ~ reldisj .
+       Ported from theorem "subset__sdiff" in Lean's Mathlib
+       (Mathlib.Order.BooleanAlgebra.Set).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ssdifb $p |- ( A C_ ( B \ C ) <-> ( A C_ B /\ ( A i^i C ) = (/) ) ) $=
+      ( cdif wss cin c0 wceq difss sstr2 mpi ssdifin0 jca reldisj biimpa impbii
+      wa ) ABCDZEZABEZACFGHZQSTUASRBETBCIARBJKABCLMTUASACBNOP $.
+  $}
+
+  ${
+    $( A class is included in the union of its difference with any class and
+       that class.  Compare ~ undif1 .  Ported from theorem
+       "subset__sdiff__union" in Lean's Mathlib
+       (Mathlib.Order.BooleanAlgebra.Set).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ssdifun $p |- A C_ ( ( A \ B ) u. B ) $=
+      ( cun cdif ssun1 undif1 sseqtrri ) AABCABDBCABEABFG $.
+  $}
+
+  ${
+    $( Removing a class from the union of a singleton and another class,
+       when the singleton's element belongs to the removed class.  Compare ~
+       difun2 .  Ported from theorem "insert__sdiff__of__mem" in Lean's Mathlib
+       (Mathlib.Order.BooleanAlgebra.Set).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    difunsn $p |- ( B e. C -> ( ( { B } u. A ) \ C ) = ( A \ C ) ) $=
+      ( wcel csn cun cdif difundir c0 wss wceq snssi ssdif0 sylib uneq1d eqtrdi
+      0un eqtrid ) BCDZBEZAFCGTCGZACGZFZUBTACHSUCIUBFUBSUAIUBSTCJUAIKBCLTCMNOUB
+      QPR $.
+  $}
+
+  ${
+    $( The union of a singleton and a class is included in ` C ` iff the
+       element belongs to ` C ` and the class is included in ` C ` .  Compare ~
+       unss and ~ snssg .  Ported from theorem "insert__subset__iff" in Lean's
+       Mathlib (Mathlib.Data.Set.Insert).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    snunssg $p |- ( B e. V -> ( ( { B } u. A ) C_ C <-> ( B e. C /\ A C_ C
+        ) ) ) $=
+      ( wcel wss wa csn cun snssg anbi1d unss bitrdi bicomd ) BDEZBCEZACFZGZBHZ
+      AICFZORSCFZQGTOPUAQBCDJKSACLMN $.
+  $}
+
+  ${
+    $( Adding a set that is not an element of a class gives a proper
+       superclass.  Compare ~ nsspssun .  Ported from theorem "ssubset__insert"
+       in Lean's Mathlib (Mathlib.Data.Set.Insert).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pssunsn $p |- ( ( B e. V /\ -. B e. A ) -> A C. ( { B } u. A ) ) $=
+      ( wcel wn csn cun wpss wss snssg notbid nsspssun bitrdi biimpa ) BCDZBADZ
+      EZABFZAGHZOQRAIZESOPTBACJKRALMN $.
+  $}
+
+  ${
     $d A x y $.  $d B y $.  $d E y $.
     iunxdif3.1 $e |- F/_ x E $.
     $( An indexed union where some terms are the empty set.  See ~ iunxdif2 .

@@ -242446,6 +242446,225 @@ $)
   $}
 
   ${
+    grpinvmulcanl.b $e |- B = ( Base ` G ) $.
+    grpinvmulcanl.p $e |- .+ = ( +g ` G ) $.
+    grpinvmulcanl.n $e |- N = ( invg ` G ) $.
+    $( Cancellation of an element after its inverse in a group.  Compare ~
+       grpasscan1 , where the inverse comes second.  Ported from theorem
+       "inv__mul__cancel__left" in Lean's Mathlib (Mathlib.Algebra.Group.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpinvmulcanl $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( N ` X )
+        .+ ( X .+ Y ) ) = Y ) $=
+      ( cgrp wcel w3a cfv co wceq simp1 simp2 grpinvinv syl2anc oveq1d grpinvcl
+      oveq2d simp3 grpasscan1 syl3anc eqtr3d ) CJKZEAKZFAKZLZEDMZUKDMZFBNZBNZUK
+      EFBNZBNFUJUMUOUKBUJULEFBUJUGUHULEOUGUHUIPZUGUHUIQZACDEGIRSTUBUJUGUKAKZUIU
+      NFOUPUJUGUHURUPUQACDEGIUASUGUHUIUCABCDUKFGHIUDUEUF $.
+  $}
+
+  ${
+    grpmulinvcanr.b $e |- B = ( Base ` G ) $.
+    grpmulinvcanr.p $e |- .+ = ( +g ` G ) $.
+    grpmulinvcanr.n $e |- N = ( invg ` G ) $.
+    $( Cancellation of an element before its inverse in a group.  Compare ~
+       grpasscan2 , where the inverse comes first.  Ported from theorem
+       "mul__inv__cancel__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpmulinvcanr $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .+ Y )
+        .+ ( N ` Y ) ) = X ) $=
+      ( cgrp wcel w3a cfv co wceq simp1 simp3 grpinvinv syl2anc oveq2d grpinvcl
+      oveq1d simp2 grpasscan2 syl3anc eqtr3d ) CJKZEAKZFAKZLZEFDMZDMZBNZUKBNZEF
+      BNZUKBNEUJUMUOUKBUJULFEBUJUGUIULFOUGUHUIPZUGUHUIQZACDFGIRSTUBUJUGUHUKAKZU
+      NEOUPUGUHUIUCUJUGUIURUPUQACDFGIUASABCDEUKGHIUDUEUF $.
+  $}
+
+  ${
+    grpinvmuleq.b $e |- B = ( Base ` G ) $.
+    grpinvmuleq.p $e |- .+ = ( +g ` G ) $.
+    grpinvmuleq.n $e |- N = ( invg ` G ) $.
+    $( Move an inverse on the left of a sum to the other side of an equation
+       in a group.  Ported from theorem "inv__mul__eq__iff__eq__mul" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpinvmuleq $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        ( ( N ` X ) .+ Y ) = Z <-> Y = ( X .+ Z ) ) ) $=
+      ( cgrp wcel w3a wa cfv co wceq wb simpl syl3anc grpinvcl syl2anc syl13anc
+      simpr1 simpr2 grpcl simpr3 grplcan grpasscan1 eqeq1d bitr3d ) CKLZEALZFAL
+      ZGALZMZNZEEDOZFBPZBPZEGBPZQZUSGQZFVAQUQULUSALZUOUMVBVCRULUPSZUQULURALZUNV
+      DVEUQULUMVFVEULUMUNUOUDZACDEHJUAUBULUMUNUOUEZABCURFHIUFTULUMUNUOUGVGABCUS
+      GEHIUHUCUQUTFVAUQULUMUNUTFQVEVGVHABCDEFHIJUITUJUK $.
+  $}
+
+  ${
+    grpmulinveq.b $e |- B = ( Base ` G ) $.
+    grpmulinveq.p $e |- .+ = ( +g ` G ) $.
+    grpmulinveq.n $e |- N = ( invg ` G ) $.
+    $( Move an inverse on the right of a sum to the other side of an
+       equation in a group.  Ported from theorem "mul__inv__eq__iff__eq__mul"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpmulinveq $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        ( X .+ ( N ` Y ) ) = Z <-> X = ( Z .+ Y ) ) ) $=
+      ( cgrp wcel w3a wa cfv co wceq wb simpl syl3anc grpinvcl syl2anc syl13anc
+      simpr1 simpr2 grpcl simpr3 grprcan grpasscan2 eqeq1d bitr3d ) CKLZEALZFAL
+      ZGALZMZNZEFDOZBPZFBPZGFBPZQZUSGQZEVAQUQULUSALZUOUNVBVCRULUPSZUQULUMURALZV
+      DVEULUMUNUOUDZUQULUNVFVEULUMUNUOUEZACDFHJUAUBABCEURHIUFTULUMUNUOUGVHABCUS
+      GFHIUHUCUQUTEVAUQULUMUNUTEQVEVGVHABCDEFHIJUITUJUK $.
+  $}
+
+  ${
+    grpeqinvmul.b $e |- B = ( Base ` G ) $.
+    grpeqinvmul.p $e |- .+ = ( +g ` G ) $.
+    grpeqinvmul.n $e |- N = ( invg ` G ) $.
+    $( An element of a group equals a sum with an inverse on the left iff
+       adding the inverted element on the left gives the other summand.  Ported
+       from theorem "eq__inv__mul__iff__mul__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpeqinvmul $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        X = ( ( N ` Y ) .+ Z ) <-> ( Y .+ X ) = Z ) ) $=
+      ( cgrp wcel w3a wa co cfv wceq wb simpl syl3anc grpinvcl syl2anc syl13anc
+      simpr1 simpr2 simpr3 grpcl grplcan grpasscan1 eqeq2d bitr3d ) CKLZEALZFAL
+      ZGALZMZNZFEBOZFFDPZGBOZBOZQZEUTQZURGQUQULUMUTALZUNVBVCRULUPSZULUMUNUOUDUQ
+      ULUSALZUOVDVEUQULUNVFVEULUMUNUOUEZACDFHJUAUBULUMUNUOUFZABCUSGHIUGTVGABCEU
+      TFHIUHUCUQVAGURUQULUNUOVAGQVEVGVHABCDFGHIJUITUJUK $.
+  $}
+
+  ${
+    grpeqmulinv.b $e |- B = ( Base ` G ) $.
+    grpeqmulinv.p $e |- .+ = ( +g ` G ) $.
+    grpeqmulinv.n $e |- N = ( invg ` G ) $.
+    $( An element of a group equals a sum with an inverse on the right iff
+       adding the inverted element on the right gives the other summand.
+       Ported from theorem "eq__mul__inv__iff__mul__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpeqmulinv $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        X = ( Y .+ ( N ` Z ) ) <-> ( X .+ Z ) = Y ) ) $=
+      ( cgrp wcel w3a wa co cfv wceq wb simpl syl3anc grpinvcl syl2anc syl13anc
+      simpr1 simpr2 simpr3 grpcl grprcan grpasscan2 eqeq2d bitr3d ) CKLZEALZFAL
+      ZGALZMZNZEGBOZFGDPZBOZGBOZQZEUTQZURFQUQULUMUTALZUOVBVCRULUPSZULUMUNUOUDUQ
+      ULUNUSALZVDVEULUMUNUOUEZUQULUOVFVEULUMUNUOUFZACDGHJUAUBABCFUSHIUGTVHABCEU
+      TGHIUHUCUQVAFURUQULUNUOVAFQVEVGVHABCDFGHIJUITUJUK $.
+  $}
+
+  ${
+    grpinvmuleq0.b $e |- B = ( Base ` G ) $.
+    grpinvmuleq0.p $e |- .+ = ( +g ` G ) $.
+    grpinvmuleq0.z $e |- .0. = ( 0g ` G ) $.
+    grpinvmuleq0.n $e |- N = ( invg ` G ) $.
+    $( The sum of the inverse of a group element with another element is the
+       identity iff the two elements are equal.  Ported from theorem
+       "inv__mul__eq__one" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpinvmuleq0 $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( ( N ` X )
+        .+ Y ) = .0. <-> X = Y ) ) $=
+      ( cgrp wcel w3a cfv wceq co wb simp1 syl2anc simp2 grpinvcl simp3 syl3anc
+      grpinvid1 grpinvinv eqeq1d bitr3d ) CLMZEAMZFAMZNZEDOZDOZFPZUMFBQGPZEFPUL
+      UIUMAMZUKUOUPRUIUJUKSZULUIUJUQURUIUJUKUAZACDEHKUBTUIUJUKUCABCDUMFGHIJKUEU
+      DULUNEFULUIUJUNEPURUSACDEHKUFTUGUH $.
+  $}
+
+  ${
+    grpmulinveq0.b $e |- B = ( Base ` G ) $.
+    grpmulinveq0.p $e |- .+ = ( +g ` G ) $.
+    grpmulinveq0.z $e |- .0. = ( 0g ` G ) $.
+    grpmulinveq0.n $e |- N = ( invg ` G ) $.
+    $( The sum of a group element with the inverse of another element is the
+       identity iff the two elements are equal.  Version of ~ grpsubeq0 without
+       group subtraction.  Ported from theorem "mul__inv__eq__one" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpmulinveq0 $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .+ ( N `
+        Y ) ) = .0. <-> X = Y ) ) $=
+      ( cgrp wcel w3a cfv co wceq wb simp1 syl2anc simp3 grpinvcl simp2 syl3anc
+      grpinvid2 grpinvinv eqeq1d bitr3d eqcom bitrdi ) CLMZEAMZFAMZNZEFDOZBPGQZ
+      FEQZEFQUNUODOZEQZUPUQUNUKUOAMZULUSUPRUKULUMSZUNUKUMUTVAUKULUMUAZACDFHKUBT
+      UKULUMUCABCDUOEGHIJKUEUDUNURFEUNUKUMURFQVAVBACDFHKUFTUGUHFEUIUJ $.
+  $}
+
+  ${
+    grpinveqinv.b $e |- B = ( Base ` G ) $.
+    grpinveqinv.n $e |- N = ( invg ` G ) $.
+    $( The inverse of a group element equals another element iff the first
+       element equals the inverse of the second.  Ported from theorem
+       "inv__eq__iff__eq__inv" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpinveqinv $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( N ` X ) = Y
+        <-> X = ( N ` Y ) ) ) $=
+      ( cgrp wcel w3a cfv wceq simp1 grpinvinv syl2anc eqeq2d grpinvcl grpinv11
+      simp3 simp2 bitr3d ) BHIZDAIZEAIZJZDCKZECKZCKZLUFELDUGLUEUHEUFUEUBUDUHELU
+      BUCUDMZUBUCUDSZABCEFGNOPUEABCDUGFGUIUBUCUDTUEUBUDUGAIUIUJABCEFGQORUA $.
+  $}
+
+  ${
+    grpinveq0.b $e |- B = ( Base ` G ) $.
+    grpinveq0.z $e |- .0. = ( 0g ` G ) $.
+    grpinveq0.n $e |- N = ( invg ` G ) $.
+    $( The inverse of a group element is the identity iff the element is the
+       identity.  Ported from theorem "inv__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpinveq0 $p |- ( ( G e. Grp /\ X e. B ) -> ( ( N ` X ) = .0. <-> X =
+        .0. ) ) $=
+      ( cgrp wcel wa cfv wceq simpl grpinvid syl eqeq2d simpr grpidcl grpinv11
+      bitr3d ) BIJZDAJZKZDCLZECLZMUEEMDEMUDUFEUEUDUBUFEMUBUCNZBCEGHOPQUDABCDEFH
+      UGUBUCRUDUBEAJUGABEFGSPTUA $.
+  $}
+
+  ${
+    grpsublcan.b $e |- B = ( Base ` G ) $.
+    grpsublcan.p $e |- .+ = ( +g ` G ) $.
+    grpsublcan.n $e |- N = ( invg ` G ) $.
+    grpsublcan.m $e |- .- = ( -g ` G ) $.
+    $( Left cancellation law for group subtraction.  Compare ~ grpsubrcan .
+       Ported from theorem "div__right__inj" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpsublcan $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        ( Z .- X ) = ( Z .- Y ) <-> X = Y ) ) $=
+      ( cgrp wcel co wceq cfv grpsubval syl2anc grpinvcl wa simpr3 simpr1 simpl
+      w3a simpr2 eqeq12d wb grplcan syl13anc grpinv11 3bitrd ) CMNZFANZGANZHANZ
+      UEZUAZHFDOZHGDOZPHFEQZBOZHGEQZBOZPZVAVCPZFGPURUSVBUTVDURUPUNUSVBPUMUNUOUP
+      UBZUMUNUOUPUCZABCEDHFIJKLRSURUPUOUTVDPVGUMUNUOUPUFZABCEDHGIJKLRSUGURUMVAA
+      NZVCANZUPVEVFUHUMUQUDZURUMUNVJVLVHACEFIKTSURUMUOVKVLVIACEGIKTSVGABCVAVCHI
+      JUIUJURACEFGIKVLVHVIUKUL $.
+  $}
+
+  ${
     $d B a i l r u w x y z $.  $d G a i l r u w x y z $.
     $d .+ a i l r u w x y z $.
     dfgrp3.b $e |- B = ( Base ` G ) $.

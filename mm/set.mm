@@ -260744,6 +260744,102 @@ $)
   $}
 
   ${
+    grpcomconjb.b $e |- B = ( Base ` G ) $.
+    grpcomconjb.p $e |- .+ = ( +g ` G ) $.
+    grpcomconjb.m $e |- .- = ( -g ` G ) $.
+    $( The conjugates of two group elements by the same element commute
+       exactly when the elements do.  Compare ~ conjghm .  Ported from theorem
+       "Commute.conj__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcomconjb $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        ( ( ( Z .+ X ) .- Z ) .+ ( ( Z .+ Y ) .- Z ) ) = ( ( ( Z .+ Y ) .- Z )
+        .+ ( ( Z .+ X ) .- Z ) ) <-> ( X .+ Y ) = ( Y .+ X ) ) ) $=
+      ( wcel co wceq grpcl syl3anc grpsubcl syl13anc grpassd oveq1d eqtr3d cgrp
+      w3a wa simpl simpr3 simpr1 grpaddsubass grpnpcan eqtrd eqeq12d grpsubrcan
+      simpr2 wb grplcan 3bitrd ) CUAKZEAKZFAKZGAKZUBZUCZGEBLZGDLZGFBLZGDLZBLZVE
+      VCBLZMGEFBLZBLZGDLZGFEBLZBLZGDLZMZVIVLMZVHVKMZVAVFVJVGVMVAVCVDBLZGDLZVFVJ
+      VAUPVCAKZVDAKZUSVRVFMUPUTUDZVAUPVBAKZUSVSWAVAUPUSUQWBWAUPUQURUSUEZUPUQURU
+      SUFZABCGEHINOZWCACDVBGHJPOZVAUPUSURVTWAWCUPUQURUSULZABCGFHINOZWCABCDVCVDG
+      HIJUGQVAVQVIGDVAVQVBFBLZVIVAVCGBLZFBLVQWIVAABCVCGFHIWAWFWCWGRVAWJVBFBVAUP
+      WBUSWJVBMWAWEWCABCDVBGHIJUHOSTVAABCGEFHIWAWCWDWGRUISTVAVEVBBLZGDLZVGVMVAU
+      PVEAKZWBUSWLVGMWAVAUPVTUSWMWAWHWCACDVDGHJPOZWEWCABCDVEVBGHIJUGQVAWKVLGDVA
+      WKVDEBLZVLVAVEGBLZEBLWKWOVAABCVEGEHIWAWNWCWDRVAWPVDEBVAUPVTUSWPVDMWAWHWCA
+      BCDVDGHIJUHOSTVAABCGFEHIWAWCWGWDRUISTUJVAUPVIAKZVLAKZUSVNVOUMWAVAUPUSVHAK
+      ZWQWAWCVAUPUQURWSWAWDWGABCEFHINOZABCGVHHINOVAUPUSVKAKZWRWAWCVAUPURUQXAWAW
+      GWDABCFEHINOZABCGVKHINOWCACDVIVLGHJUKQVAUPWSXAUSVOVPUMWAWTXBWCABCVHVKGHIU
+      NQUO $.
+  $}
+
+  ${
+    grpcomsub4.b $e |- B = ( Base ` G ) $.
+    grpcomsub4.p $e |- .+ = ( +g ` G ) $.
+    grpcomsub4.i $e |- I = ( invg ` G ) $.
+    grpcomsub4.m $e |- .- = ( -g ` G ) $.
+    $( Rearrange a difference of sums in a group, given that ` Z ` and ` W `
+       commute and that ` Y ` commutes with the inverse of ` Z ` .  Compare ~
+       ablsub4 .  Ported from theorem "Commute.mul__div__mul__comm" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpcomsub4 $p |- ( ( ( G e. Grp /\ ( X e. B /\ Y e. B ) /\ ( Z e. B /\
+        W e. B ) ) /\ ( ( Z .+ W ) = ( W .+ Z ) /\ ( Y .+ ( I ` Z ) ) = ( ( I `
+        Z ) .+ Y ) ) ) -> ( ( X .+ Y ) .- ( Z .+ W ) ) = ( ( X .- Z ) .+ ( Y .-
+        W ) ) ) $=
+      ( wcel wa co wceq cfv grpsubval syl2anc cgrp simpl2l simpl3l simpl2r cmnd
+      w3a simpl3r oveq12d simpl1 grpmnd syl grpinvcld simprr eqcomd mnd4g eqtrd
+      grpinvadd syl3anc simprl fveq2d eqtr3d oveq2d grpcl eqtr4d ) CUANZGANZHAN
+      ZOZIANZFANZOZUFZIFBPZFIBPZQZHIDRZBPZVPHBPZQZOZOZGIEPZHFEPZBPZGHBPZVMEPZWA
+      WDWEVMDRZBPZWFWAWDWEVPFDRZBPZBPZWHWAWDGVPBPZHWIBPZBPWKWAWBWLWCWMBWAVFVIWB
+      WLQVFVGVEVKVTUBZVIVJVEVHVTUCZABCDEGIJKLMSTWAVGVJWCWMQVFVGVEVKVTUDZVIVJVEV
+      HVTUGZABCDEHFJKLMSTUHWAABCWIGVPHJKWAVECUENVEVHVKVTUIZCUJUKWNWAACDIJLWRWOU
+      LWPWAACDFJLWRWQULWAVQVRVLVOVSUMUNUOUPWAWJWGWEBWAVNDRZWJWGWAVEVJVIWSWJQWRW
+      QWOABCDFIJKLUQURWAVNVMDWAVMVNVLVOVSUSUNUTVAVBUPWAWEANZVMANZWFWHQWAVEVFVGW
+      TWRWNWPABCGHJKVCURWAVEVIVJXAWRWOWQABCIFJKVCURABCDEWEVMJKLMSTVDUN $.
+  $}
+
+  ${
+    grpcomsubsub4.b $e |- B = ( Base ` G ) $.
+    grpcomsubsub4.p $e |- .+ = ( +g ` G ) $.
+    grpcomsubsub4.i $e |- I = ( invg ` G ) $.
+    grpcomsubsub4.m $e |- .- = ( -g ` G ) $.
+    $( Swap the middle terms of a difference of differences in a group,
+       given that ` Y ` and ` Z ` commute and that ` W ` commutes with the
+       inverses of ` Y ` and ` Z ` .  Compare ~ ablsubsub4com .  Ported from
+       theorem "Commute.div__div__div__comm" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcomsubsub4 $p |- ( ( ( G e. Grp /\ ( X e. B /\ Y e. B ) /\ ( Z e. B
+        /\ W e. B ) ) /\ ( ( Y .+ Z ) = ( Z .+ Y ) /\ ( ( I ` Y ) .+ W ) = ( W
+        .+ ( I ` Y ) ) /\ ( ( I ` Z ) .+ W ) = ( W .+ ( I ` Z ) ) ) ) -> ( ( X
+        .- Y ) .- ( Z .- W ) ) = ( ( X .- Z ) .- ( Y .- W ) ) ) $=
+      ( wcel co wceq cfv grpsubval syl2anc eqtrd cgrp wa simpl1 simpl2l simpl2r
+      w3a grpsubcld simpl3l simpl3r grpinvsub syl3anc oveq2d oveq12d grpmnd syl
+      cmnd grpinvcld simpr2 mnd4g simpr1 wb grpcominvinvb mpbird simpr3 eqtr4d
+      ) CUANZGANZHANZUBZIANZFANZUBZUFZHIBOIHBOPZHDQZFBOFVOBOZPZIDQZFBOFVRBOZPZU
+      FZUBZGHEOZIFEOZEOZGFBOZVRVOBOZBOZGIEOZHFEOZEOZWBWEWFVOVRBOZBOZWHWBWEGVOBO
+      ZVSBOZWMWBWEWCFIEOZBOZWOWBWEWCWDDQZBOZWQWBWCANWDANWEWSPWBACEGHJMVFVIVLWAU
+      CZVGVHVFVLWAUDZVGVHVFVLWAUEZUGWBACEIFJMWTVJVKVFVIWAUHZVJVKVFVIWAUIZUGABCD
+      EWCWDJKLMRSWBWRWPWCBWBVFVJVKWRWPPWTXCXDACEDIFJMLUJUKULTWBWCWNWPVSBWBVGVHW
+      CWNPXAXBABCDEGHJKLMRSWBVKVJWPVSPXDXCABCDEFIJKLMRSUMTWBABCVRGVOFJKWBVFCUPN
+      WTCUNUOZXAWBACDHJLWTXBUQZXDWBACDIJLWTXCUQZVMVNVQVTURUSTWBWLWGWFBWBWLWGPZV
+      NVMVNVQVTUTWBVFVHVJXHVNVAWTXBXCABCDHIJKLVBUKVCULTWBWKGVRBOZVPBOZWHWBWKWIF
+      HEOZBOZXJWBWKWIWJDQZBOZXLWBWIANWJANWKXNPWBACEGIJMWTXAXCUGWBACEHFJMWTXBXDU
+      GABCDEWIWJJKLMRSWBXMXKWIBWBVFVHVKXMXKPWTXBXDACEDHFJMLUJUKULTWBWIXIXKVPBWB
+      VGVJWIXIPXAXCABCDEGIJKLMRSWBVKVHXKVPPXDXBABCDEFHJKLMRSUMTWBABCVOGVRFJKXEX
+      AXGXDXFVMVNVQVTVDUSTVE $.
+  $}
+
+  ${
     $d k x y z B $.  $d k x y z G $.  $d k x y z M $.  $d k x y z .+ $.
     $d k x y z X $.  $d k x y z Y $.
     mulgdi.b $e |- B = ( Base ` G ) $.

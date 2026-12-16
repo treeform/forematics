@@ -233761,6 +233761,84 @@ $)
   $}
 
   ${
+    dlatjmass.b $e |- B = ( Base ` K ) $.
+    dlatjmass.l $e |- .<_ = ( le ` K ) $.
+    dlatjmass.j $e |- .\/ = ( join ` K ) $.
+    dlatjmass.m $e |- ./\ = ( meet ` K ) $.
+    $( The modular law holds in a distributive lattice.  Compare ~ mod1ile ,
+       the weak direction that holds in every lattice.  This corresponds to the
+       theorem sup__inf__assoc__of__le in Lean's Mathlib.  Mathlib proves it in
+       Mathlib.Order.ModularLattice for modular lattices, and a distributive
+       lattice is modular there through an instance, so no Mathlib theorem
+       states it for distributive lattices directly.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dlatjmass $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        X .<_ Z -> ( X .\/ ( Y ./\ Z ) ) = ( ( X .\/ Y ) ./\ Z ) ) ) $=
+      ( cdlat wcel w3a wa co wceq syl3anc latmcom wbr clat simpll dlatl simplr1
+      simplr2 latjcl simplr3 dlatmjdi syl13anc simpr wb latleeqm2 mpbid oveq12d
+      syl 3eqtrd eqcomd ex ) CMNZFANZGANZHANZOZPZFHDUAZFGHEQZBQZFGBQZHEQZRVEVFP
+      ZVJVHVKVJHVIEQZHFEQZHGEQZBQZVHVKCUBNZVIANZVCVJVLRVKUTVPUTVDVFUCZCUDUPZVKV
+      PVAVBVQVSVAVBVCUTVFUEZVAVBVCUTVFUFZABCFGIKUGSVAVBVCUTVFUHZACEVIHILTSVKUTV
+      CVAVBVLVORVRWBVTWAABCEHFGIKLUIUJVKVMFVNVGBVKVFVMFRZVEVFUKVKVPVAVCVFWCULVS
+      VTWBACDEFHIJLUMSUNVKVPVCVBVNVGRVSWBWAACEHGILTSUOUQURUS $.
+  $}
+
+  ${
+    dlatmjass.b $e |- B = ( Base ` K ) $.
+    dlatmjass.l $e |- .<_ = ( le ` K ) $.
+    dlatmjass.j $e |- .\/ = ( join ` K ) $.
+    dlatmjass.m $e |- ./\ = ( meet ` K ) $.
+    $( The dual form of the modular law holds in a distributive lattice.
+       Compare ~ mod2ile , the weak direction that holds in every lattice, and
+       ~ dlatjmass .  This corresponds to the theorem inf__sup__assoc__of__le
+       in Lean's Mathlib.  Mathlib proves it in Mathlib.Order.ModularLattice
+       for modular lattices, and a distributive lattice is modular there
+       through an instance, so no Mathlib theorem states it for distributive
+       lattices directly.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatmjass $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        Z .<_ X -> ( ( X ./\ Y ) .\/ Z ) = ( X ./\ ( Y .\/ Z ) ) ) ) $=
+      ( cdlat wcel w3a wa wbr co wceq dlatmjdi adantr simpr wb simpll dlatl syl
+      clat simplr3 simplr1 latleeqm2 syl3anc mpbid oveq2d eqtrd eqcomd ex ) CMN
+      ZFANZGANZHANZOZPZHFDQZFGERZHBRZFGHBRERZSVBVCPZVFVEVGVFVDFHERZBRZVEVBVFVIS
+      VCABCEFGHIKLTUAVGVHHVDBVGVCVHHSZVBVCUBVGCUGNZUTURVCVJUCVGUQVKUQVAVCUDCUEU
+      FURUSUTUQVCUHURUSUTUQVCUIACDEHFIJLUJUKULUMUNUOUP $.
+  $}
+
+  ${
+    dlatmjmass.b $e |- B = ( Base ` K ) $.
+    dlatmjmass.l $e |- .<_ = ( le ` K ) $.
+    dlatmjmass.j $e |- .\/ = ( join ` K ) $.
+    dlatmjmass.m $e |- ./\ = ( meet ` K ) $.
+    $( In a distributive lattice, the join of two meets with a common
+       element is the meet of that element with the join of the first meet and
+       the other element.  This corresponds to the theorem
+       IsModularLattice.inf__sup__inf__assoc in Lean's Mathlib.  Mathlib proves
+       it in Mathlib.Order.ModularLattice for modular lattices, and a
+       distributive lattice is modular there through an instance, so no Mathlib
+       theorem states it for distributive lattices directly.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dlatmjmass $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        ( X ./\ Z ) .\/ ( Y ./\ Z ) ) = ( ( ( X ./\ Z ) .\/ Y ) ./\ Z ) ) $=
+      ( cdlat wcel w3a wa co wbr wceq syl3anc simpl dlatl simpr1 simpr3 latmle2
+      clat syl wi latmcl simpr2 dlatjmass syl13anc mpd ) CMNZFANZGANZHANZOZPZFH
+      EQZHDRZUTGHEQBQUTGBQHEQSZUSCUFNZUOUQVAUSUNVCUNURUAZCUBUGZUNUOUPUQUCZUNUOU
+      PUQUDZACDEFHIJLUETUSUNUTANZUPUQVAVBUHVDUSVCUOUQVHVEVFVGACEFHILUITUNUOUPUQ
+      UJVGABCDEUTGHIJKLUKULUM $.
+  $}
+
+  ${
     clat0lt.b $e |- B = ( Base ` K ) $.
     clat0lt.l $e |- .<_ = ( le ` K ) $.
     clat0lt.s $e |- .< = ( lt ` K ) $.

@@ -208092,6 +208092,131 @@ $)
   $}
 
   ${
+    2dvdsaddbd.m $e |- ( ph -> M e. ZZ ) $.
+    2dvdsaddbd.n $e |- ( ph -> N e. ZZ ) $.
+    $( A sum of integers is even if and only if both summands are even or
+       both are odd.  Compare ~ opeo and ~ epee .  Ported from theorem
+       "Int.even__add" in Lean's Mathlib (Mathlib.Algebra.Group.Int.Even).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    2dvdsaddbd $p |- ( ph -> ( 2 || ( M + N ) <-> ( 2 || M <-> 2 || N ) ) )
+        $=
+      ( c2 cdvds wbr caddc co wb wa cz wcel 2z adantr bitrd syl wn c1 a1i simpr
+      dvdsadd2b syl3anc wceq zcnd addcomd breq2d pm5.501 bitrdi bitr3d peano2zd
+      jca bicom oddp1even mpbid 1cnd add32d oveq1d eqtrd zaddcld bitr4d con2bid
+      cc nbn2 pm2.61dan ) AFCGHZFBCIJZGHZFBGHZVGKZKAVGLZVJVIVKVLVJFCBIJZGHZVIVL
+      FMNZBMNZCMNZVGLVJVNKVOVLOUAAVPVGDPVLVQVGAVQVGEPAVGUBZUMFBCUCUDVLVMVHFGAVM
+      VHUEVGACBACEUFZABDUFZUGPUHQVLVJVGVJKZVKVLVGVJWAKVRVGVJUIRVGVJUNZUJUKAVGSZ
+      LZVIVJSZVKWDVJVIWDVJFVHTIJZGHZVISZWDVJFCTIJZBIJZGHZWGWDVOVPWIMNZFWIGHZLVJ
+      WKKVOWDOUAAVPWCDPZWDWLWMWDCAVQWCEPZULWDWCWMAWCUBZWDVQWCWMKWOCUORUPUMFBWIU
+      CUDWDWJWFFGWDWJVMTIJWFWDCTBACVDNWCVSPZWDUQABVDNWCVTPZURWDVMVHTIWDCBWQWRUG
+      USUTUHQWDVHMNWHWGKWDBCWNWOVAVHUORVBVCWDWEWAVKWDWCWEWAKWPVGVJVERWBUJQVF $.
+  $}
+
+  ${
+    2dvdssubbd.m $e |- ( ph -> M e. ZZ ) $.
+    2dvdssubbd.n $e |- ( ph -> N e. ZZ ) $.
+    $( A difference of integers is even if and only if both are even or both
+       are odd.  Compare ~ 2dvdsaddbd .  Ported from theorem "Int.even__sub" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Int.Even).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    2dvdssubbd $p |- ( ph -> ( 2 || ( M - N ) <-> ( 2 || M <-> 2 || N ) ) )
+        $=
+      ( c2 caddc co cdvds wbr cmin wb cz wcel 2z a1i zaddcld zsubcld cc zcnd
+      dvdsmul1 syl2anc pnncan syl3anc 2timesd eqtr4d breqtrrd dvdssub2 syl31anc
+      cmul wceq 2dvdsaddbd bitr3d ) AFBCGHZIJZFBCKHZIJZFBIJFCIJLAFMNZUNMNUPMNFU
+      NUPKHZIJUOUQLURAOPZABCDEQABCDERAFFCUJHZUSIAURCMNFVAIJUTEFCUAUBAUSCCGHZVAA
+      BSNCSNZVCUSVBUKABDTACETZVDBCCUCUDACVDUEUFUGFUNUPUHUIABCDEULUM $.
+  $}
+
+  ${
+    n2dvdssubbd.m $e |- ( ph -> M e. ZZ ) $.
+    n2dvdssubbd.n $e |- ( ph -> N e. ZZ ) $.
+    $( A difference of integers is odd if and only if the first is odd
+       exactly when the second is even.  Compare ~ omeo .  Ported from theorem
+       "Int.odd__sub" in Lean's Mathlib (Mathlib.Algebra.Ring.Int.Parity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    n2dvdssubbd $p |- ( ph -> ( -. 2 || ( M - N ) <-> ( -. 2 || M <-> 2 ||
+        N ) ) ) $=
+      ( c2 cmin co cdvds wbr wn wb 2dvdssubbd notbid nbbn bitr4di ) AFBCGHIJZKF
+      BIJZFCIJZLZKRKSLAQTABCDEMNRSOP $.
+  $}
+
+  ${
+    n2dvdsexpbd.m $e |- ( ph -> M e. ZZ ) $.
+    n2dvdsexpbd.n $e |- ( ph -> N e. NN0 ) $.
+    $( A power of an integer with nonnegative exponent is odd if and only if
+       the integer is odd or the exponent is zero.  Compare ~ 2dvdsexpbd .
+       Ported from theorem "Int.odd__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    n2dvdsexpbd $p |- ( ph -> ( -. 2 || ( M ^ N ) <-> ( -. 2 || M \/ N = 0
+        ) ) ) $=
+      ( c2 cexp co cdvds wbr wn cc0 wne wa wceq wo 2dvdsexpbd notbid ianor nne
+      orbi2i bitri bitrdi ) AFBCGHIJZKFBIJZCLMZNZKZUEKZCLOZPZAUDUGABCDEQRUHUIUF
+      KZPUKUEUFSULUJUICLTUAUBUC $.
+  $}
+
+  ${
+    prmeqorrpd.p $e |- ( ph -> P e. Prime ) $.
+    prmeqorrpd.n $e |- ( ph -> N e. NN ) $.
+    prmeqorrpd.le $e |- ( ph -> N <_ P ) $.
+    $( A prime is equal or coprime to every positive integer not exceeding
+       it.  Compare ~ ltprmrpd .  Ported from theorem
+       "Nat.eq__or__coprime__of__le__prime" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmeqorrpd $p |- ( ph -> ( P = N \/ ( P gcd N ) = 1 ) ) $=
+      ( clt wbr wceq cgcd co c1 wo wa cprime wcel adantr cn simpr ltprmrpd olcd
+      eqcomd orcd cle nnred cz prmz syl zred leloed mpbid mpjaodan ) ACBGHZBCIZ
+      BCJKLIZMCBIZAUMNZUOUNUQBCABOPZUMDQACRPUMEQAUMSTUAAUPNZUNUOUSCBAUPSUBUCACB
+      UDHUMUPMFACBACEUEABAURBUFPDBUGUHUIUJUKUL $.
+  $}
+
+  ${
+    $d n A $.
+    $d n N $.
+    $d n P $.
+    $d n ph $.
+    dvdsprmpwbd.p $e |- ( ph -> P e. Prime ) $.
+    dvdsprmpwbd.a $e |- ( ph -> A e. NN ) $.
+    dvdsprmpwbd.nn $e |- ( ph -> N e. NN0 ) $.
+    $( The positive divisors of a power of a prime are the powers of the
+       prime with at most the same exponent.  Compare ~ dvdsprmpweqle .  Ported
+       from theorem "Nat.dvd__prime__pow" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsprmpwbd $p |- ( ph -> ( A || ( P ^ N ) <-> E. n e. NN0 ( n <_ N /\
+        A = ( P ^ n ) ) ) ) $=
+      ( cexp co cdvds wbr cv wa cn0 wcel syl3anc cz syl nn0zd wceq cprime cn wi
+      cle wrex dvdsprmpweqle simprr cuz cfv simpll prmz simplr simprl wb mpbird
+      eluz syl2anc dvdsexp eqbrtrd ex rexlimdva impbid ) ABCEIJZKLZDMZEUELZBCVF
+      IJZUAZNZDOUFZACUBPZBUCPEOPZVEVKUDFGHBCDEUGQAVJVEDOAVFOPZNZVJVEVOVJNZBVHVD
+      KVOVGVIUHVPCRPZVNEVFUIUJPZVHVDKLVPVLVQVPAVLAVNVJUKZFSCULSAVNVJUMZVPVRVGVO
+      VGVIUNVPVFRPERPVRVGUOVPVFVTTVPEVPAVMVSHSTVFEUQURUPCVFEUSQUTVAVBVC $.
+  $}
+
+  ${
     $d K m n p q $.
     $( Every positive integer which is not a power of two is divisible by an
        odd prime number.  (Contributed by AV, 6-Aug-2021.) $)

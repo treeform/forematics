@@ -351667,6 +351667,101 @@ $)
       RUFUITUHUJCDUAUBUCUDUE $.
   $}
 
+  ${
+    lpcld.1 $e |- X = U. J $.
+    $( In a T1 space, the set of limit points of a set is closed.  Compare ~
+       lpcls .  Ported from theorem "isClosed__derivedSet" in Lean's Mathlib
+       (Mathlib.Topology.DerivedSet).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lpcld $p |- ( ( J e. Fre /\ S C_ X ) -> ( ( limPt ` J ) ` S ) e. ( Clsd
+        ` J ) ) $=
+      ( ct1 wcel wss clp cfv ccld ccl ctop simpl t1top syl simpr clsss3 syl2anc
+      wa lpsscls lpss3 syl3anc lpcls sseqtrd wb lpss cldlp mpbird ) BEFZACGZSZA
+      BHIZIZBJIFZUMULIZUMGZUKUOABKIIZULIZUMUKBLFZUQCGZUMUQGZUOURGUKUIUSUIUJMBNO
+      ZUKUSUJUTVBUIUJPZABCDQRUKUSUJVAVBVCABCDTRUQUMBCDUAUBABCDUCUDUKUSUMCGZUNUP
+      UEVBUKUSUJVDVBVCABCDUFRUMBCDUGRUH $.
+  $}
+
+  ${
+    perfcld.1 $e |- X = U. J $.
+    $( A set is closed and perfect in the subspace topology iff it equals
+       its set of limit points.  Compare ~ cldlp and ~ restperf .  Ported from
+       theorem "perfect__iff__eq__derivedSet" in Lean's Mathlib
+       (Mathlib.Topology.DerivedSet).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    perfcld $p |- ( ( J e. Top /\ S C_ X ) -> ( ( S e. ( Clsd ` J ) /\ ( J
+        |`t S ) e. Perf ) <-> S = ( ( limPt ` J ) ` S ) ) ) $=
+      ( ctop wcel wss wa ccld cfv crest co cperf clp wceq eqid restperf anbi12d
+      cldlp ancom eqss bitr4i bitrdi ) BEFACGHZABIJFZBAKLZMFZHABNJJZAGZAUHGZHZA
+      UHOZUDUEUIUGUJABCDSBUFCADUFPQRUKUJUIHULUIUJTAUHUAUBUC $.
+  $}
+
+  ${
+    perfclscld.1 $e |- X = U. J $.
+    $( The closure of a set that is perfect in the subspace topology is
+       closed and perfect in the subspace topology.  Compare ~ perfcls .
+       Ported from theorem "Preperfect.perfect__closure" in Lean's Mathlib
+       (Mathlib.Topology.Perfect).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    perfclscld $p |- ( ( J e. Top /\ S C_ X /\ ( J |`t S ) e. Perf ) -> ( (
+        ( cls ` J ) ` S ) e. ( Clsd ` J ) /\ ( J |`t ( ( cls ` J ) ` S ) ) e.
+        Perf ) ) $=
+      ( ctop wcel wss crest cperf w3a ccl cfv ccld simp1 simp2 syl2anc restperf
+      co wb eqid clscld clp cun wceq clslp simp3 mpbid clsss3 sscls lpss3 sstrd
+      syl3anc unssd eqsstrd mpbird jca ) BEFZACGZBAHRZIFZJZABKLLZBMLFZBVBHRZIFZ
+      VAUQURVCUQURUTNZUQURUTOZABCDUAPVAVEVBVBBUBLZLZGZVAVBAAVHLZUCZVIVAUQURVBVL
+      UDVFVGABCDUEPVAAVKVIVAAVKVIVAUTAVKGZUQURUTUFVAUQURUTVMSVFVGBUSCADUSTQPUGV
+      AUQVBCGZAVBGZVKVIGVFVAUQURVNVFVGABCDUHPZVAUQURVOVFVGABCDUIPVBABCDUJULZUKV
+      QUMUNVAUQVNVEVJSVFVPBVDCVBDVDTQPUOUP $.
+  $}
+
+  ${
+    perfopncls.1 $e |- X = U. J $.
+    $( In a perfect space, the closure of an open set is closed and perfect
+       in the subspace topology.  Compare ~ perfopn .  Ported from theorem
+       "IsOpen.perfect__closure" in Lean's Mathlib (Mathlib.Topology.Perfect).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    perfopncls $p |- ( ( J e. Perf /\ U e. J ) -> ( ( ( cls ` J ) ` U ) e.
+        ( Clsd ` J ) /\ ( J |`t ( ( cls ` J ) ` U ) ) e. Perf ) ) $=
+      ( cperf wcel wa ctop wss crest co ccl cfv ccld simpl perftop cuni elssuni
+      syl simpr sseqtrrdi eqid perfopn perfclscld syl3anc ) BEFZABFZGZBHFZACIBA
+      JKZEFABLMMZBNMFBUKJKEFGUHUFUIUFUGOBPSUHABQZCUHUGAULIUFUGTABRSDUABUJCADUJU
+      BUCABCDUDUE $.
+  $}
+
+  ${
+    perfinopn.1 $e |- X = U. J $.
+    $( The intersection of an open set with a set that is perfect in the
+       subspace topology is perfect in the subspace topology.  Compare ~
+       perfopn .  Ported from theorem "Preperfect.open__inter" in Lean's
+       Mathlib (Mathlib.Topology.Perfect).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    perfinopn $p |- ( ( ( J e. Top /\ S C_ X /\ ( J |`t S ) e. Perf ) /\ U
+        e. J ) -> ( J |`t ( U i^i S ) ) e. Perf ) $=
+      ( ctop wcel wss crest co cperf w3a wa cin cvv wceq simpl1 syl2anc syl3anc
+      eqid inss2 a1i simpl2 topopn syl ssexg restabs simpr elrestr cuni perfopn
+      simpl3 eqeltrrd ) CFGZADHZCAIJZKGZLZBCGZMZUPBANZIJZCVAIJZKUTUNVAAHZAOGZVB
+      VCPUNUOUQUSQZVDUTBAUAUBUTUODCGZVEUNUOUQUSUCUTUNVGVFCDEUDUEADCUFRZVAACFOUG
+      SUTUQVAUPGZVBKGUNUOUQUSULUTUNVEUSVIVFVHURUSUHBACFOUISUPVBUPUJZVAVJTVBTUKR
+      UM $.
+  $}
+
   $( A subspace of a T_0 topology is T_0.  (Contributed by Mario Carneiro,
      25-Aug-2015.) $)
   restt0 $p |- ( ( J e. Kol2 /\ A e. V ) -> ( J |`t A ) e. Kol2 ) $=

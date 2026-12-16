@@ -39,7 +39,6 @@ Status words:
 | `inf_sup_self`, `sup_inf_self`, `le_inf_sup` | exists | `latabs2`, `latabs1`, `latledi` |
 | `left_lt_sup`, `inf_lt_left` | exists | `latnle`, `latnlemlt` |
 | `inf_left_comm`, `inf_right_comm`, `inf_inf_inf_comm`, `inf_inf_distrib_left`, `inf_inf_distrib_right` | ported under new labels | set.mm had them only for ortholattices in a mathbox (`latm12`, `latm32`, `latm4`, `latmmdiN`, `latmmdir`). The general versions are `latmlcom`, `latmrcom`, `latm4com`, `latmmdi`, `latmmdi2`. |
-| `le_sup_inf`, `inf_sup_le` (distributive lattice inequalities) | open | Immediate from `dlatjmdi`, `dlatmjdi`. Skipped as too trivial. |
 | dual of `le_iff_exists_sup` | open | Could not confirm the generated dual name. |
 | `le_sup_iff`, `lt_sup_iff`, `sup_lt_iff`, `sup_eq_top_iff`, all `min`/`max` lemmas | blocked | They need a totally ordered set to be a lattice. `toslat` exists only in a mathbox. |
 | `sup_inf_assoc_of_le`, `inf_sup_assoc_of_le` and other modular lattice lemmas | blocked | No modular lattice class in the main part. |
@@ -56,9 +55,9 @@ base set to have a bound).
 |---|---|---|
 | `le_sSup`, `sSup_le`, `sSup_le_sSup`, `sSup_union`, `sSup_singleton` | exists | `lubub`, `lubl`, `lubss`, `lubun`, `lubsn` |
 | `sInf_le`, `le_sInf_iff`, `sInf_le_sInf` | exists | `clatglble`, `clatleglb`, `clatglbss` |
+| strict order with bottom and top (`bot_lt_iff_ne_bot` and relatives) | ported | `clat0lt` … `clat0ltnle`. Compare `opltn0`, `atlltn0` for other classes. |
 | closure of bottom and top | duplicated on purpose | `clat0cl`, `clat1cl` restate the mathbox theorems `clatp0cl`, `clatp1cl`, which come too late in the file to use. |
 | `eq_bot_iff`, `eq_top_iff`, `bot_unique`, `top_unique` | reverse | Of the ported `clatle0`, `clat1le`. |
-| `bot_lt_iff_ne_bot`, `lt_top_iff_ne_top`, `not_lt_bot`, `not_top_lt`, `eq_bot_or_bot_lt` | open | Need the strict order on `CLat`; `pltval` and the ported bound lemmas suffice. |
 | `sSup_eq_top`, `lt_sSup_iff`, `sSup_lt_iff`, `le_sSup_iff_forall_lt` | blocked | Stated for complete linear orders. |
 | `sSup_eq_of_forall_le_of_forall_lt_exists_gt` | hard | Long, and needs the strict order. |
 | `isLUB_sSup`, `isLUB_iff_sSup_eq`, `sSup_mem_upperBounds` | blocked | No `IsLUB` predicate; `lubprop` plays that role. |
@@ -77,8 +76,7 @@ base set to have a bound).
 | `le_of_lt_or_eq`, `le_of_eq_or_lt`, `lt_or_eq_of_le`, `eq_or_lt_of_le` | reverse | One direction of `pleval2` or of the ported `posleeqorlt`. |
 | `le_of_not_gt`, `lt_of_not_ge`, `eq_or_gt_of_not_lt`, `ne_iff_lt_or_gt` | reverse | Of the ported `tosnlt`, `tosnle`, `tosnlteqorgt`, `tosltorgtne`. |
 | `le_of_forall_le`, `le_of_forall_ge`, `le_of_forall_lt` | reverse | One direction of the ported `posleall`, `posgeall`, `tosltall`. |
-| `lt_iff_gt_iff_le_iff_ge` and its two relatives | open | Obscure; skipped. |
-| `ge_imp_ge_of_le_of_le`, `gt_imp_gt_of_le_of_le`, `ge_imp_gt_of_lt` | open | Same proofs as the ported `posle3trd`, `poslt3trd` with the roles swapped. |
+| `ge_imp_ge_of_le_of_le`, `gt_imp_gt_of_le_of_le` | exists | The ported `posle3trd`, `poslt3trd` with the letters renamed; `≥` is `≤` flipped. |
 | `min_def`, `max_def`, `min_le_iff`, `le_max_iff`, all `min`/`max` lemmas | blocked | See lattices: no join or meet on a totally ordered set in the main part. |
 | possible overlap | check | The ported `tosltorge` and `tostri` were not compared with the mathbox theorems `tlt2`, `tlt3`. |
 
@@ -100,8 +98,14 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `eq_inv_of_mul_eq_one_left/right`, `eq_of_div_eq_one`, `eq_of_inv_mul_eq_one`, `eq_of_mul_inv_eq_one`, `div_ne_one_of_ne` | reverse | One direction of existing or ported equivalences. |
 | `eq_mul_inv_of_mul_eq`, `eq_inv_mul_of_mul_eq`, `inv_mul_eq_of_eq_mul`, `mul_inv_eq_of_eq_mul`, `eq_mul_of_mul_inv_eq`, `eq_mul_of_inv_mul_eq`, `mul_eq_of_eq_inv_mul`, `mul_eq_of_eq_mul_inv`, `eq_div_of_mul_eq'`, `div_eq_of_eq_mul''`, `eq_mul_of_div_eq`, `mul_eq_of_eq_div` | reverse | One direction of the ported `grpinvmuleq`, `grpmulinveq`, `grpeqinvmul`, `grpeqmulinv`, `grpsubeqadd`, `grpeqsubadd`. |
 | `mul_eq_one_iff_inv_eq`, `mul_eq_one_iff_inv_eq'` | reverse | Of `grpinvid1`, `grpinvid2`. |
-| `one_div_one`, `one_div_mul_one_div_rev` | open | Easy with `grpinvval2`. |
-| `inv_injective`, `inv_involutive`, `inv_bijective`, `mul_left_surjective`, `div_left_injective`, `div_right_injective`, `leftInverse_*` | open | Function-level statements. set.mm has some as `grpinvf1o`, `grplmulf1o`, `grpraddf1o`; the rest need mapping notation and were skipped. |
+| `one_div_one` | exists | An instance of `grpsubid` with the identity. |
+| `mul_div_assoc'`, `mul_div` | reverse | Of `grpaddsubass`. |
+| `div_mul_eq_div_div_swap` | reverse | Of `grpsubsub4`. |
+| `eq_of_one_div_eq_one_div` | reverse | One direction of the ported `grpsublcan`. |
+| `eq_iff_eq_of_mul_eq_mul`, `ne_iff_ne_of_mul_eq_mul` | ported for groups | `grpaddeqeqd`, `grpaddeqned`. Mathlib states them for cancellative commutative monoids. |
+| `pow_sub`, `inv_pow_sub`, `pow_natAbs_eq_one`, `one_div_pow`, `inv_pow`, `div_pow`, `pow_eq_pow_mod` | open | Group-multiple lemmas nobody has examined yet. |
+| `inv_bijective` | exists | `grpinvf1o` |
+| `inv_involutive`, `leftInverse_inv`, `rightInverse_inv`, `leftInverse_div_mul_left` and the other `leftInverse_*` | exists pointwise | `grpinvinv`, `grpnpcan`, `grppncan`, `grpasscan1`, `grpasscan2`. set.mm has no involution or left-inverse predicate; the ported `grpinvco` covers the composition form. |
 | cancel-monoid lemmas (`mul_eq_left` and friends) for monoids | blocked | No cancellative monoid class. Ported for groups instead. |
 
 ## Abelian groups (`Mathlib.Algebra.Group.Basic`, commutative sections)
@@ -119,10 +123,7 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `div_mul_div_comm` | reverse | `ablsub4` read right to left. |
 | `div_mul` | reverse | `ablsubsub` read right to left. |
 | `div_eq_of_eq_mul'`, `eq_div_of_mul_eq''`, `eq_mul_of_div_eq'`, `mul_eq_of_eq_div'` | reverse | One direction of `ablsubadd` or of the ported `ableqsubadd`. |
-| `div_eq_div_iff_div_eq_div` | open | Easy from the ported `ablsubeqsub` used twice plus `ablcom`. |
-| `mul_inv_eq_mul_inv_iff_mul_eq_mul`, `inv_mul_eq_inv_mul_iff_mul_eq_mul` | open | The ported `ablsubeqsub` with subtraction unfolded by `grpsubval`. |
-| `one_div_mul_one_div`, `one_div_mul_eq_div`, `div_mul_eq_div_mul_one_div` | open | Easy with `grpinvval2`. |
-| `const_div_involutive` | open | Function-level; skipped. |
+| `const_div_involutive` | exists pointwise | `ablnncan`. No involution predicate. |
 
 ## Subgroups (`Mathlib.Algebra.Group.Subgroup.Defs`, `Subgroup.Basic`, `Submonoid.Defs`)
 

@@ -1,0 +1,8 @@
+{
+  "name": "forematics-tree-home",
+  "main": "home.mjs",
+  "compatibility_date": "2026-05-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "route": { "pattern": "forematics.treeform.org/*", "zone_name": "treeform.org" }
+}

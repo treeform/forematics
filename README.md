@@ -2,6 +2,8 @@
 
 ![Github Actions](https://github.com/treeform/forematics/workflows/Github%20Actions/badge.svg)
 
+[Explore the Tree of Mathematics](https://forematics.treeform.org/) or [browse the proof catalogue](https://forematics.treeform.org/#main).
+
 ## Usage
 
 ```sh

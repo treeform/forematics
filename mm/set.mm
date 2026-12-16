@@ -347679,6 +347679,177 @@ $)
       DUHUJUCUGBUBAOPSQT $.
   $}
 
+  ${
+    $d x A $.
+    $d x B $.
+    $d x J $.
+    $d x X $.
+    lpun.1 $e |- X = U. J $.
+    $( The limit points of a union are the limit points of either set.
+       Compare ~ lpss3 .  Ported from theorem "derivedSet__union" in Lean's
+       Mathlib (Mathlib.Topology.DerivedSet).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lpun $p |- ( ( J e. Top /\ A C_ X /\ B C_ X ) -> ( ( limPt ` J ) ` ( A
+        u. B ) ) = ( ( ( limPt ` J ) ` A ) u. ( ( limPt ` J ) ` B ) ) ) $=
+      ( vx wcel wss cun wo cdif wb unssd islp syl2anc fveq2i wceq difss clsval2
+      cfv ctop w3a clp cv csn ccl simp1 simp2 simp3 difundir cnt sstrid difundi
+      cin a1i ntrin syl3anc eqtrid difeq2d difindi eqtrdi uneq12d eqtr4d eleq2d
+      eqtrd elun bitrdi bitrd orbi12d bitr4d bitr4di eqrdv ) CUAGZADHZBDHZUBZFA
+      BIZCUCTZTZAVRTZBVRTZIZVPFUDZVSGZWCVTGZWCWAGZJZWCWBGVPWDWCAWCUEZKZCUFTZTZG
+      ZWCBWHKZWJTZGZJZWGVPWDWCVQWHKZWJTZGZWPVPVMVQDHWDWSLVMVNVOUGZVPABDVMVNVOUH
+      ZVMVNVOUIZMWCVQCDENOVPWSWCWKWNIZGWPVPWRXCWCVPWRWIWMIZWJTZXCWQXDWJABWHUJPV
+      PXEDDWIKZCUKTZTZKZDDWMKZXGTZKZIZXCVPXEDDXDKZXGTZKZXMVPVMXDDHXEXPQWTVPWIWM
+      DVPWIADAWHRXAULZVPWMBDBWHRXBULZMXDCDESOVPXPDXHXKUNZKXMVPXOXSDVPXOXFXJUNZX
+      GTZXSXNXTXGDWIWMUMPVPVMXFDHZXJDHZYAXSQWTYBVPDWIRUOYCVPDWMRUOXFXJCDEUPUQUR
+      USDXHXKUTVAVEVPWKXIWNXLVPVMWIDHWKXIQWTXQWICDESOVPVMWMDHWNXLQWTXRWMCDESOVB
+      VCURVDWCWKWNVFVGVHVPWEWLWFWOVPVMVNWEWLLWTXAWCACDENOVPVMVOWFWOLWTXBWCBCDEN
+      OVIVJWCVTWAVFVKVL $.
+  $}
+
+  ${
+    lpcldin.1 $e |- X = U. J $.
+    $( The limit points of a closed set that lie in the set are all its
+       limit points.  Compare ~ cldlp .  Ported from theorem
+       "IsClosed.relDerivedSet__eq" in Lean's Mathlib
+       (Mathlib.Topology.DerivedSet).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lpcldin $p |- ( S e. ( Clsd ` J ) -> ( ( ( limPt ` J ) ` S ) i^i S ) =
+        ( ( limPt ` J ) ` S ) ) $=
+      ( ccld cfv wcel clp cin incom wss wceq id ctop cldrcl cldss cldlp syl2anc
+      wb mpbid sseqin2 sylib eqtrid ) ABEFGZABHFFZAIAUEIZUEUEAJUDUEAKZUFUELUDUD
+      UGUDMUDBNGACKUDUGSABOABCDPABCDQRTUEAUAUBUC $.
+  $}
+
+  ${
+    $d m n $.
+    $d m n J $.
+    $d m n N $.
+    $d m n P $.
+    $d m n S $.
+    $d m n X $.
+    lpnei.1 $e |- X = U. J $.
+    $( A limit point of a set is a limit point of the intersection of the
+       set with any neighborhood of the point.  Compare ~ islp2 .  Ported from
+       theorem "AccPt.nhds__inter" in Lean's Mathlib
+       (Mathlib.Topology.Perfect).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lpnei $p |- ( ( ( J e. Top /\ S C_ X ) /\ ( P e. ( ( limPt ` J ) ` S )
+        /\ N e. ( ( nei ` J ) ` { P } ) ) ) -> P e. ( ( limPt ` J ) ` ( N i^i S
+        ) ) ) $=
+      ( vn vm wcel wss wa cfv cin cv cdif c0 wne wral adantr syl3anc clp simpll
+      ctop csn cnei simpr simprr innei simprl wb simplr lpss sseldd islp2 mpbid
+      syl2anc wceq ineq1 neeq1d cbvralvw sylib rspcv inass indif2 ineq2i neeq1i
+      sylc eqtri ralrimiva neii1 ssinss1 syl mpbird ) CUCIZBEJZKZABCUALZLZIZDAU
+      DZCUELLZIZKZKZADBMZVQLIZGNZWEVTOZMZPQZGWARZWDWJGWAWDWGWAIZKZWGDMZBVTOZMZP
+      QZWJWMWNWAIZHNZWOMZPQZHWARZWQWMVNWLWBWRWDVNWLVNVOWCUBZSWDWLUFWDWBWLVPVSWB
+      UGZSVTCDWGUHTWDXBWLWDWGWOMZPQZGWARZXBWDVSXGVPVSWBUIZWDVNVOAEIZVSXGUJXCVNV
+      OWCUKZWDVREAWDVNVOVREJXCXJBCEFULUPXHUMZABGCEFUNTUOXFXAGHWAWGWSUQXEWTPWGWS
+      WOURUSUTVASXAWQHWNWAWSWNUQWTWPPWSWNWOURUSVBVGWPWIPWPWGDWOMZMWIWGDWOVCXLWH
+      WGDBVTVDVEVHVFVAVIWDVNWEEJZXIWFWKUJXCWDDEJZXMWDVNWBXNXCXDVTCDEFVJUPDBEVKV
+      LXKAWEGCEFUNTVM $.
+  $}
+
+  ${
+    densntr0.1 $e |- X = U. J $.
+    $( A set has empty interior iff its complement is dense.  Compare ~
+       clsdif .  Ported from theorem "interior__eq__empty__iff__dense__compl"
+       in Lean's Mathlib (Mathlib.Topology.Closure).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    densntr0 $p |- ( ( J e. Top /\ S C_ X ) -> ( ( ( int ` J ) ` S ) = (/)
+        <-> ( ( cls ` J ) ` ( X \ S ) ) = X ) ) $=
+      ( ctop wcel wss wa cdif ccl cfv wceq cnt c0 clsdif eqeq1d cin eqcom disj3
+      bitr4i ntrss3 sseqin2 sylib bitrid bitr2d ) BEFACGHZCAIBJKKZCLCABMKKZIZCL
+      ZUHNLZUFUGUICABCDOPUJCUHQZNLZUFUKUJCUILUMUICRCUHSTUFULUHNUFUHCGULUHLABCDU
+      AUHCUBUCPUDUE $.
+  $}
+
+  ${
+    densntrdif.1 $e |- X = U. J $.
+    $( The complement of a set has empty interior iff the set is dense.
+       Compare ~ densntr0 .  Ported from theorem
+       "interior__compl__eq__empty__iff__dense" in Lean's Mathlib
+       (Mathlib.Topology.Closure).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    densntrdif $p |- ( ( J e. Top /\ S C_ X ) -> ( ( ( int ` J ) ` ( X \ S
+        ) ) = (/) <-> ( ( cls ` J ) ` S ) = X ) ) $=
+      ( ctop wcel wss wa cdif cnt cfv c0 wceq ccl wb simpl difss densntr0 simpr
+      sylancl dfss4 sylib fveq2d eqeq1d bitrd ) BEFZACGZHZCAIZBJKKLMZCUIIZBNKZK
+      ZCMZAULKZCMUHUFUICGUJUNOUFUGPCAQUIBCDRTUHUMUOCUHUKAULUHUGUKAMUFUGSACUAUBU
+      CUDUE $.
+  $}
+
+  ${
+    densdifsn.1 $e |- X = U. J $.
+    $( The complement of a point is dense iff the singleton of the point is
+       not open.  Ported from theorem "dense__compl__singleton__iff__not__open"
+       in Lean's Mathlib (Mathlib.Topology.Closure).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    densdifsn $p |- ( ( J e. Top /\ P e. X ) -> ( ( ( cls ` J ) ` ( X \ { P
+        } ) ) = X <-> -. { P } e. J ) ) $=
+      ( ctop wcel wa csn cnt cfv c0 wceq cdif ccl wn wss wb simpl syl2anc sylib
+      simpr snssd densntr0 wo ntrss2 sssn wne snnzg syl neneqd eqtr2 eqcomd jca
+      nsyl pm5.17 isopn3 notbid bitr4d bitr3d ) BEFZACFZGZAHZBIJJZKLZCVCMBNJJCL
+      ZVCBFZOZVBUTVCCPZVEVFQUTVARZVBACUTVAUAZUBZVCBCDUCSVBVEVDVCLZOZVHVBVEVMUDZ
+      VEVMGZOZGVEVNQVBVOVQVBVDVCPZVOVBUTVIVRVJVLVCBCDUESVDAUFTVBVCKLVPVBVCKVBVA
+      VCKUGVKACUHUIUJVPKVCVDKVCUKULUNUMVEVMUOTVBVGVMVBUTVIVGVMQVJVLVCBCDUPSUQUR
+      US $.
+  $}
+
+  ${
+    clsdifsnlp.1 $e |- X = U. J $.
+    $( The complement of a limit point of the space is dense.  Compare ~
+       maxlp and ~ densdifsn .  Ported from theorem "closure__compl__singleton"
+       in Lean's Mathlib (Mathlib.Topology.ClusterPt).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clsdifsnlp $p |- ( ( J e. Top /\ P e. ( ( limPt ` J ) ` X ) ) -> ( (
+        cls ` J ) ` ( X \ { P } ) ) = X ) $=
+      ( ctop wcel clp cfv wa csn cdif ccl wceq wn maxlp biimpa simprd wb simpld
+      simpl densdifsn syl2anc mpbird ) BEFZACBGHHFZIZCAJZKBLHHCMZUGBFNZUFACFZUI
+      UDUEUJUIIABCDOPZQUFUDUJUHUIRUDUETUFUJUIUKSABCDUAUBUC $.
+  $}
+
+  ${
+    ntrsnlp.1 $e |- X = U. J $.
+    $( A limit point of the space is not an interior point of its singleton.
+       Compare ~ clsdifsnlp .  Ported from theorem "interior__singleton" in
+       Lean's Mathlib (Mathlib.Topology.ClusterPt).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ntrsnlp $p |- ( ( J e. Top /\ P e. ( ( limPt ` J ) ` X ) ) -> ( ( int `
+        J ) ` { P } ) = (/) ) $=
+      ( ctop wcel clp cfv wa csn cnt c0 wceq cdif ccl clsdifsnlp wss wb simpl
+      wn maxlp biimpa simpld snssd densntr0 syl2anc mpbird ) BEFZACBGHHFZIZAJZB
+      KHHLMZCUKNBOHHCMZABCDPUJUHUKCQULUMRUHUISUJACUJACFZUKBFTZUHUIUNUOIABCDUAUB
+      UCUDUKBCDUEUFUG $.
+  $}
+
   $( A perfect space is a topology.  (Contributed by Mario Carneiro,
      25-Dec-2016.) $)
   perftop $p |- ( J e. Perf -> J e. Top ) $=

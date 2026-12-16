@@ -244973,6 +244973,119 @@ $)
   $}
 
   ${
+    subginvclb.b $e |- B = ( Base ` G ) $.
+    subginvclb.i $e |- I = ( invg ` G ) $.
+    $( An element of a group is in a subgroup iff its inverse is.
+       Biconditional form of ~ subginvcl .  Ported from theorem "inv__mem__iff"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    subginvclb $p |- ( ( S e. ( SubGrp ` G ) /\ X e. B ) -> ( ( I ` X ) e.
+        S <-> X e. S ) ) $=
+      ( csubg cfv wcel wa wceq cgrp simpl subgrcl syl simpr grpinvinv subginvcl
+      adantlr syl2anc adantr eqeltrrd impbida ) BCHIJZEAJZKZEDIZBJZEBJZUGUIKUHD
+      IZEBUGUKELZUIUGCMJZUFULUGUEUMUEUFNBCOPUEUFQACDEFGRUAUBUEUIUKBJUFBCDUHGSTU
+      CUEUJUIUFBCDEGSTUD $.
+  $}
+
+  ${
+    subgaddclb1.b $e |- B = ( Base ` G ) $.
+    subgaddclb1.p $e |- .+ = ( +g ` G ) $.
+    $( Adding an element of a subgroup on the left does not change
+       membership in the subgroup.  Compare ~ subgcl .  Ported from theorem
+       "mul__mem__cancel__left" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subgaddclb1 $p |- ( ( S e. ( SubGrp ` G ) /\ X e. S /\ Y e. B ) -> ( (
+        X .+ Y ) e. S <-> Y e. S ) ) $=
+      ( csubg cfv wcel w3a co wa simpl1 syl simpl2 syl3anc simpr subgcl cminusg
+      cgrp wceq subgrcl wss subgss sseldd eqid grpinvmulcanl subginvcl eqeltrrd
+      simpl3 syl2anc impbida ) CDIJKZECKZFAKZLZEFBMZCKZFCKZURUTNZEDUAJZJZUSBMZF
+      CVBDUBKZEAKUQVEFUCVBUOVFUOUPUQUTOZCDUDPVBCAEVBUOCAUEVGACDGUFPUOUPUQUTQZUG
+      UOUPUQUTULABDVCEFGHVCUHZUIRVBUOVDCKZUTVECKVGVBUOUPVJVGVHCDVCEVIUJUMURUTSB
+      CDVDUSHTRUKURVANUOUPVAUTUOUPUQVAOUOUPUQVAQURVASBCDEFHTRUN $.
+  $}
+
+  ${
+    subgaddclb2.b $e |- B = ( Base ` G ) $.
+    subgaddclb2.p $e |- .+ = ( +g ` G ) $.
+    $( Adding an element of a subgroup on the right does not change
+       membership in the subgroup.  Compare ~ subgcl .  Ported from theorem
+       "mul__mem__cancel__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subgaddclb2 $p |- ( ( S e. ( SubGrp ` G ) /\ X e. S /\ Y e. B ) -> ( (
+        Y .+ X ) e. S <-> Y e. S ) ) $=
+      ( csubg cfv wcel w3a co wa simpl1 syl simpl2 syl3anc simpr subgcl cminusg
+      cgrp wceq subgrcl simpl3 wss subgss eqid grpmulinvcanr subginvcl eqeltrrd
+      sseldd syl2anc impbida ) CDIJKZECKZFAKZLZFEBMZCKZFCKZURUTNZUSEDUAJZJZBMZF
+      CVBDUBKZUQEAKVEFUCVBUOVFUOUPUQUTOZCDUDPUOUPUQUTUEVBCAEVBUOCAUFVGACDGUGPUO
+      UPUQUTQZULABDVCFEGHVCUHZUIRVBUOUTVDCKZVECKVGURUTSVBUOUPVJVGVHCDVCEVIUJUMB
+      CDUSVDHTRUKURVANUOVAUPUTUOUPUQVAOURVASUOUPUQVAQBCDFEHTRUN $.
+  $}
+
+  ${
+    subgsubcomb.b $e |- B = ( Base ` G ) $.
+    subgsubcomb.m $e |- .- = ( -g ` G ) $.
+    $( The difference of two group elements is in a subgroup iff the
+       difference taken the other way round is.  Ported from theorem
+       "div__mem__comm__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subgsubcomb $p |- ( ( S e. ( SubGrp ` G ) /\ X e. B /\ Y e. B ) -> ( (
+        X .- Y ) e. S <-> ( Y .- X ) e. S ) ) $=
+      ( csubg cfv wcel w3a co cminusg wb simp1 cgrp subgrcl syl syl3anc syl2anc
+      simp2 simp3 grpsubcl eqid subginvclb wceq grpinvsub eleq1d bitr3d ) BCIJK
+      ZEAKZFAKZLZEFDMZCNJZJZBKZUOBKZFEDMZBKUNUKUOAKZURUSOUKULUMPZUNCQKZULUMVAUN
+      UKVCVBBCRSZUKULUMUBZUKULUMUCZACDEFGHUDTABCUPUOGUPUEZUFUAUNUQUTBUNVCULUMUQ
+      UTUGVDVEVFACDUPEFGHVGUHTUIUJ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x G $.
+    $d x I $.
+    $d x S $.
+    $d x ps $.
+    $d y G $.
+    $d y I $.
+    $d y S $.
+    $d y ph $.
+    subgrexinv.i $e |- I = ( invg ` G ) $.
+    subgrexinv.s $e |- ( x = ( I ` y ) -> ( ph <-> ps ) ) $.
+    $( A property holds for some element of a subgroup iff it holds for the
+       inverse of some element of the subgroup.  Ported from theorem
+       "exists__inv__mem__iff__exists__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subgrexinv $p |- ( S e. ( SubGrp ` G ) -> ( E. y e. S ps <-> E. x e. S
+        ph ) ) $=
+      ( cfv wcel wrex cv wa simpll simplr subginvcl syl2anc wceq syl csubg cgrp
+      wb adantl simpr rspcedvd ex rexlimdva fveq2 cbs subgrcl wss subgss sseldd
+      eqid grpinvinv sylan9eqr eqcomd bicomd impbid ) EFUAJKZBDELZACELZVABVCDEV
+      ADMZEKZNZBVCVFBNZABCVDGJZEVGVAVEVHEKVAVEBOVAVEBPEFGVDHQRCMZVHSZABUCZVGIUD
+      VFBUEUFUGUHVAAVBCEVAVIEKZNZAVBVMANZBADVIGJZEVNVAVLVOEKVAVLAOZVAVLAPZEFGVI
+      HQRVNVDVOSZNZABVSVJVKVSVHVIVRVNVHVOGJZVIVDVOGUIVNFUBKZVIFUJJZKVTVISVNVAWA
+      VPEFUKTVNEWBVIVNVAEWBULVPWBEFWBUOZUMTVQUNWBFGVIWCHUPRUQURITUSVMAUEUFUGUHU
+      T $.
+  $}
+
+  ${
     $d u v w x y G $.  $d u v w x y I $.  $d u v w x y .+ $.  $d u v w x y S $.
     $d u v w B $.
     issubg2.b $e |- B = ( Base ` G ) $.

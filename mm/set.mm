@@ -231996,7 +231996,8 @@ $)
     clatglbsn.b $e |- B = ( Base ` K ) $.
     clatglbsn.g $e |- G = ( glb ` K ) $.
     $( The greatest lower bound of a singleton in a complete lattice is its
-       member.  Dual of ~ lubsn for complete lattices, needed by ~ clatglbins .
+       member.  Dual of ~ lubsn for complete lattices.  Ported from theorem
+       "sInf__singleton" in Lean's Mathlib (Mathlib.Order.Bounds.Basic).
        AI generated: this statement, its proof and this description were
        written by the Claude Fable 5.2 AI model, not by a human, and the proof
        was machine checked by Forematics, metamath.exe and mmverify.py.
@@ -232622,6 +232623,122 @@ $)
       ZVDVACAVDGAVDUSGAMZVHAEGHKUDUFZUGUSUTVCUHZUIUSUTVCUJABVBDEFHIJUKRVDVFGVGE
       UQQZUEZVGVDUSVIUTVFVMSVHVJVKACDVLEGHVLULZJUMRVDUSVGAMZVMVGSVHVDUSUTVOVHVK
       ACDEHJUNTAVLEVGGHVNKUOTUPUR $.
+  $}
+
+  ${
+    clatglbss1.b $e |- B = ( Base ` K ) $.
+    clatglbss1.l $e |- .<_ = ( le ` K ) $.
+    clatglbss1.g $e |- G = ( glb ` K ) $.
+    clatglbss1.t $e |- .1. = ( 1. ` K ) $.
+    $( The greatest lower bound of a subset of a complete lattice is at
+       least that of another subset if every member of the first is the
+       greatest element or a member of the second.  Ported from theorem
+       "sInf__le__sInf__of__subset__insert__top" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglbss1 $p |- ( ( K e. CLat /\ T C_ B /\ S C_ ( { .1. } u. T ) ) ->
+        ( G ` T ) .<_ ( G ` S ) ) $=
+      ( ccla wcel wss csn cun cfv wceq syl3anc syl2anc w3a co simp1 clat1cl syl
+      cmee simp2 clatglbins clatglbcl clatm12 eqtrd snssd unssd simp3 clatglbss
+      eqid wbr eqbrtrrd ) FLMZCANZBDOZCPZNZUAZVBEQZCEQZBEQZGVDVEDVFFUFQZUBZVFVD
+      USDAMZUTVEVIRUSUTVCUCZVDUSVJVKADFHKUDUEZUSUTVCUGZACEFVHDHJVHUPZUHSVDUSVFA
+      MZVIVFRVKVDUSUTVOVKVMACEFHJUITADFVHVFHVNKUJTUKVDUSVBANVCVEVGGUQVKVDVACAVD
+      DAVLULVMUMUSUTVCUNABVBEFGHIJUOSUR $.
+  $}
+
+  ${
+    clatlubdif0.b $e |- B = ( Base ` K ) $.
+    clatlubdif0.u $e |- U = ( lub ` K ) $.
+    clatlubdif0.z $e |- .0. = ( 0. ` K ) $.
+    $( Removing the least element from a subset of a complete lattice does
+       not change its least upper bound.  Ported from theorem
+       "sSup__sdiff__singleton__bot" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatlubdif0 $p |- ( ( K e. CLat /\ S C_ B ) -> ( U ` ( S \ { .0. } ) )
+        = ( U ` S ) ) $=
+      ( ccla wcel wss wa cple cfv csn clatlubcl wbr a1i syl3anc cun simpl clatl
+      cdif eqid clat syl difss simpr sstrid syl2anc lubss ssun2 undif2 sseqtrri
+      clatlubss0 latasymd ) DIJZBAKZLZADDMNZBEOZUCZCNZBCNZFUTUDZUSUQDUEJUQURUAZ
+      DUBUFUSUQVBAKZVCAJVFUSVBBABVAUGZUQURUHZUIZAVBCDFGPUJABCDFGPUSUQURVBBKZVCV
+      DUTQVFVIVKUSVHRAVBBCDUTFVEGUKSUSUQVGBVAVBTZKZVDVCUTQVFVJVMUSBVABTVLBVAULV
+      ABUMUNRABVBCDUTEFVEGHUOSUP $.
+  $}
+
+  ${
+    clatglbdif1.b $e |- B = ( Base ` K ) $.
+    clatglbdif1.g $e |- G = ( glb ` K ) $.
+    clatglbdif1.t $e |- .1. = ( 1. ` K ) $.
+    $( Removing the greatest element from a subset of a complete lattice
+       does not change its greatest lower bound.  Ported from theorem
+       "sInf__sdiff__singleton__top" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglbdif1 $p |- ( ( K e. CLat /\ S C_ B ) -> ( G ` ( S \ { .1. } ) )
+        = ( G ` S ) ) $=
+      ( ccla wcel wss wa cple cfv csn clatglbcl cun wbr a1i syl3anc simpl clatl
+      cdif eqid syl difss simpr sstrid syl2anc ssun2 undif2 sseqtrri clatglbss1
+      clat clatglbss latasymd ) EIJZBAKZLZAEEMNZBCOZUCZDNZBDNZFUTUDZUSUQEUNJUQU
+      RUAZEUBUEUSUQVBAKZVCAJVFUSVBBABVAUFZUQURUGZUHZAVBDEFGPUIABDEFGPUSUQVGBVAV
+      BQZKZVCVDUTRVFVJVLUSBVABQVKBVAUJVABUKULSABVBCDEUTFVEGHUMTUSUQURVBBKZVDVCU
+      TRVFVIVMUSVHSAVBBDEUTFVEGUOTUP $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y U $.
+    $d y .0. $.
+    clatlubeq0b.b $e |- B = ( Base ` K ) $.
+    clatlubeq0b.u $e |- U = ( lub ` K ) $.
+    clatlubeq0b.z $e |- .0. = ( 0. ` K ) $.
+    $( The least upper bound of a subset of a complete lattice is the least
+       element iff the subset is empty or has the least element as its only
+       member.  Ported from theorem "sSup__eq__bot'" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatlubeq0b $p |- ( ( K e. CLat /\ S C_ B ) -> ( ( U ` S ) = .0. <-> (
+        S = (/) \/ S = { .0. } ) ) ) $=
+      ( vy ccla wcel wss wa cfv wceq cv wral c0 csn wo dfss3 velsn ralbii bitri
+      clatlubeq0 sssn bitr3i bitrdi ) DJKBALMBCNEOIPZEOZIBQZBROBESZOTZIABCDEFGH
+      UEUKBULLZUMUNUIULKZIBQUKIBULUAUOUJIBIEUBUCUDBEUFUGUH $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y G $.
+    $d y .1. $.
+    clatglbeq1b.b $e |- B = ( Base ` K ) $.
+    clatglbeq1b.g $e |- G = ( glb ` K ) $.
+    clatglbeq1b.t $e |- .1. = ( 1. ` K ) $.
+    $( The greatest lower bound of a subset of a complete lattice is the
+       greatest element iff the subset is empty or has the greatest element as
+       its only member.  Ported from theorem "sInf__eq__top'" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglbeq1b $p |- ( ( K e. CLat /\ S C_ B ) -> ( ( G ` S ) = .1. <-> (
+        S = (/) \/ S = { .1. } ) ) ) $=
+      ( vy ccla wcel wss wa cfv wceq cv wral c0 csn wo dfss3 velsn ralbii bitri
+      clatglbeq1 sssn bitr3i bitrdi ) EJKBALMBDNCOIPZCOZIBQZBROBCSZOTZIABCDEFGH
+      UEUKBULLZUMUNUIULKZIBQUKIBULUAUOUJIBICUBUCUDBCUFUGUH $.
   $}
 
 

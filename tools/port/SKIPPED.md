@@ -1333,6 +1333,33 @@ where Lean has bottom, so several Lean lemmas change or fail.
 | `sSup_insert`, `sInf_insert`, `csSup_insert`, `csSup_union`, `csInf_union`, `csSup_Ico`, `csInf_Ico`, `csInf_le_csSup`, `Real.le_sSup_iff`, `Real.sInf_le_iff` | open | Absent; the interval ones are one `ixxub` or `ixxlb` step. |
 | `EReal.exists_rat_btwn_of_lt`, `lt_iff_exists_real_btwn` | open | Not searched carefully; `qbtwnxr` may cover the first. |
 
+## Factorials and binomial coefficients (`Mathlib.Data.Nat.Factorial.Basic`, `Choose.Basic`, `Choose.Central`, `Choose.Bounds`)
+
+Ported in `agent_fac.py` (anchor `facubnd`), `agent_bc.py` (anchor `bccl2`),
+`agent_fallfac.py` (anchor `fallfacval4`), `agent_bcdvd.py` (anchor `dvdsfac`)
+and `agent_bcctr.py` (anchor `bclbnd`). Mathlib's `ascFactorial` and
+`descFactorial` are `RiseFac` and `FallFac`. Many set.mm facts exist only in
+division form or only for `K e. ( 0 ... N )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `factorial_zero`, `factorial_succ`, `factorial_pos`, `factorial_le`, `dvd_factorial`, `factorial_mul_pow_le_factorial`, `factorial_le_pow` | exists | `fac0`, `facp1`, `faccl`, `facwordi`, `dvdsfac`, `faclbnd6`, `facubnd` |
+| `factorial_dvd_factorial` | exists in a mathbox | `facnn0dvdsfac` |
+| `add_factorial_succ_lt_factorial_add_succ`, `add_factorial_lt_factorial_add`, `factorial_two_mul_le` | open | Strict forms or need rising factorial bounds. |
+| `ascFactorial_zero`, `ascFactorial_succ`, `descFactorial_zero`, `descFactorial_succ`, `descFactorial_self` | exists | `risefac0`, `risefacp1`, `fallfac0`, `fallfacp1`, `fallfacfac` |
+| `descFactorial_pos` | open | Short from the ported `fallfaceq0`. |
+| `descFactorial_le_pow`, `pow_sub_le_descFactorial`, `ascFactorial_le_pow_add` and siblings | open | Product bounds or induction on inequalities, which the induction helper does not support yet. |
+| `add_descFactorial_eq_ascFactorial`, `ascFactorial_eq_factorial_mul_choose`, `factorial_dvd_ascFactorial` | open | No rule turning a rising factorial into a falling one. |
+| `choose_zero_right`, `choose_succ_succ`, `choose_self`, `choose_one_right`, `choose_two_right`, `choose_symm`, `choose_pos`, `choose_eq_zero_of_lt` | exists | `bcn0`, `bcpasc`, `bcnn`, `bcn1`, `bcn2`, `bccmpl`, `bccl2`, `bcval4` |
+| `choose_le_centralBinom`, `choose_le_succ_of_lt_half_left`, `sum_range_choose`, `add_pow`, `four_pow_lt_mul_centralBinom` | exists | `bcmax`, `bcmono`, `binom11`, `binom`, `bclbnd` |
+| `choose_le_succ`, `choose_le_choose`, `sum_Icc_choose` | exists in a mathbox | `bcled`, `bcle2d`, `bccolsum` |
+| `choose_le_middle` | open | `bcmax` covers only even rows. |
+| `centralBinom_lt_four_pow`, `centralBinom_strictMono`, `choose_lt_two_pow`, `sum_range_choose_halfway` | open | Not done. |
+| `choose_mul_succ_eq`, `choose_mul`, `choose_mul_add` | open | Factorial algebra, about 40 steps. |
+| `choose_eq_one_iff` | hard | Needs strict lower bounds inside the row. |
+| `choose_le_pow`, `choose_lt_pow`, `pow_le_choose` | open | Need the falling factorial bounds. |
+| `multichoose_*` | blocked | No multichoose in set.mm. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

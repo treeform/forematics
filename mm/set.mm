@@ -325652,6 +325652,370 @@ $)
   $}
 
   ${
+    $d x I $.
+    $d x N $.
+    $d x P $.
+    $d x R $.
+    $d x .0. $.
+    $d x .1. $.
+    coe1idfv.p $e |- P = ( Poly1 ` R ) $.
+    coe1idfv.i $e |- I = ( 1r ` P ) $.
+    coe1idfv.z $e |- .0. = ( 0g ` R ) $.
+    coe1idfv.u $e |- .1. = ( 1r ` R ) $.
+    $( The coefficients of the unit polynomial: it has coefficient one in
+       degree zero and zero elsewhere.  Value form of ~ coe1id .  Ported from
+       theorem "coeff__one" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1idfv $p |- ( ( R e. Ring /\ N e. NN0 ) -> ( ( coe1 ` I ) ` N ) = if
+        ( N = 0 , .1. , .0. ) ) $=
+      ( vx crg wcel cn0 wa cc0 wceq cif cvv fvexi cv cco1 cfv cmpt simpl coe1id
+      syl eqeq1 ifbid adantl simpr cur c0g ifex a1i fvmptd ) BLMZENMZOZKEKUAZPQ
+      ZCFRZEPQZCFRZNDUBUCZSUSUQVEKNVBUDQUQURUEKABCDFGHIJUFUGUTEQZVBVDQUSVFVAVCC
+      FUTEPUHUIUJUQURUKVDSMUSVCCFCBULJTFBUMITUNUOUP $.
+  $}
+
+  ${
+    coe1id0.p $e |- P = ( Poly1 ` R ) $.
+    coe1id0.i $e |- I = ( 1r ` P ) $.
+    coe1id0.z $e |- .0. = ( 0g ` R ) $.
+    coe1id0.u $e |- .1. = ( 1r ` R ) $.
+    $( The unit polynomial has coefficient one in degree zero.  Ported from
+       theorem "Polynomial.coeff__one__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1id0 $p |- ( R e. Ring -> ( ( coe1 ` I ) ` 0 ) = .1. ) $=
+      ( crg wcel cc0 cco1 cfv wceq cif cn0 0nn0 coe1idfv mpan2 iftrue eqtrdi
+      eqid ax-mp ) BJKZLDMNNZLLOZCEPZCUELQKUFUHORABCDLEFGHISTUGUHCOLUCUGCEUAUDU
+      B $.
+  $}
+
+  ${
+    $d x A $.
+    $d x K $.
+    $d x N $.
+    $d x P $.
+    $d x R $.
+    $d x X $.
+    $d x .0. $.
+    coe1sclfv.p $e |- P = ( Poly1 ` R ) $.
+    coe1sclfv.a $e |- A = ( algSc ` P ) $.
+    coe1sclfv.k $e |- K = ( Base ` R ) $.
+    coe1sclfv.z $e |- .0. = ( 0g ` R ) $.
+    $( The coefficients of a constant polynomial: the constant in degree
+       zero and zero elsewhere.  Value form of ~ coe1scl .  Ported from theorem
+       "coeff__C" in Lean's Mathlib (Mathlib.Algebra.Polynomial.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1sclfv $p |- ( ( R e. Ring /\ X e. K /\ N e. NN0 ) -> ( ( coe1 ` ( A
+        ` X ) ) ` N ) = if ( N = 0 , X , .0. ) ) $=
+      ( vx crg wcel cn0 cc0 wceq cif cfv syl2anc w3a cv cco1 cmpt simp1 coe1scl
+      simp2 eqeq1 ifbid adantl simp3 ring0cl syl ifcl fvmptd ) CMNZFDNZEONZUAZL
+      ELUBZPQZFGRZEPQZFGRZOFASUCSZDUSUPUQVELOVBUDQUPUQURUEZUPUQURUGZLABCDFGHIJK
+      UFTUTEQZVBVDQUSVHVAVCFGUTEPUHUIUJUPUQURUKUSUQGDNZVDDNVGUSUPVIVFDCGJKULUMV
+      CFGDUNTUO $.
+  $}
+
+  ${
+    ply1vs1.p $e |- P = ( Poly1 ` R ) $.
+    ply1vs1.b $e |- B = ( Base ` P ) $.
+    ply1vs1.s $e |- .x. = ( .s ` P ) $.
+    ply1vs1.u $e |- .1. = ( 1r ` R ) $.
+    $( Scalar multiplication of a polynomial by the unit of the base ring
+       leaves it unchanged.  Instance of ~ lmodvs1 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ply1vs1 $p |- ( ( R e. Ring /\ F e. B ) -> ( .1. .x. F ) = F ) $=
+      ( crg wcel wa co csca cfv cur wceq syl eqid simpl ply1sca fveq2d ply1lmod
+      eqtrid oveq1d clmod simpr lmodvs1 syl2anc eqtrd ) CKLZFALZMZEFDNBOPZQPZFD
+      NZFUNEUPFDUNECQPUPJUNCUOQUNULCUORULUMUAZBCKGUBSUCUEUFUNBUGLZUMUQFRUNULUSU
+      RBCGUDSULUMUHDUPUOABFHUOTIUPTUIUJUK $.
+  $}
+
+  ${
+    $d x D $.
+    $d x F $.
+    $d x N $.
+    $d x P $.
+    $d x R $.
+    $d x X $.
+    $d x .^ $.
+    $d x .0. $.
+    $d x .1. $.
+    coe1monfv.p $e |- P = ( Poly1 ` R ) $.
+    coe1monfv.x $e |- X = ( var1 ` R ) $.
+    coe1monfv.n $e |- N = ( mulGrp ` P ) $.
+    coe1monfv.e $e |- .^ = ( .g ` N ) $.
+    coe1monfv.z $e |- .0. = ( 0g ` R ) $.
+    coe1monfv.u $e |- .1. = ( 1r ` R ) $.
+    $( The coefficients of a power of the variable: one in the degree of the
+       power and zero elsewhere.  Ported from theorem "coeff__X__pow" in Lean's
+       Mathlib (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    coe1monfv $p |- ( ( R e. Ring /\ D e. NN0 /\ F e. NN0 ) -> ( ( coe1 ` (
+        D .^ X ) ) ` F ) = if ( F = D , .1. , .0. ) ) $=
+      ( vx wcel cn0 wceq cfv crg w3a cv cif cco1 cvv cvsca cmpt cbs simp1 simp2
+      co eqid ply1moncl syl2anc ply1vs1 fveq2d ringidcl syl coe1tm eqtr3d eqeq1
+      syl3anc ifbid adantl simp3 cur fvexi c0g ifex a1i fvmptd ) CUAQZARQZFRQZU
+      BZPFPUCZASZDIUDZFASZDIUDZRAHEULZUETZUFVPDWBBUGTZULZUETZWCPRVSUHZVPWEWBUEV
+      PVMWBBUITZQZWEWBSVMVNVOUJZVPVMVNWIWJVMVNVOUKZWHABCEGHJKLMWHUMZUNUOWHBCWDD
+      WBJWLWDUMZOUPUOUQVPVMDCUITZQZVNWFWGSWJVPVMWOWJWNCDWNUMZOURUSWKPDABCWDEWNG
+      HINWPJKWMLMUTVCVAVQFSZVSWASVPWQVRVTDIVQFAVBVDVEVMVNVOVFWAUFQVPVTDIDCVGOVH
+      ICVINVHVJVKVL $.
+  $}
+
+  ${
+    coe1monfv1.p $e |- P = ( Poly1 ` R ) $.
+    coe1monfv1.x $e |- X = ( var1 ` R ) $.
+    coe1monfv1.n $e |- N = ( mulGrp ` P ) $.
+    coe1monfv1.e $e |- .^ = ( .g ` N ) $.
+    coe1monfv1.z $e |- .0. = ( 0g ` R ) $.
+    coe1monfv1.u $e |- .1. = ( 1r ` R ) $.
+    $( A power of the variable has coefficient one in its own degree.
+       Ported from theorem "coeff__X__pow__self" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1monfv1 $p |- ( ( R e. Ring /\ D e. NN0 ) -> ( ( coe1 ` ( D .^ X ) )
+        ` D ) = .1. ) $=
+      ( wcel co cfv cco1 cbs eqid crg cn0 wa cvsca wceq simpl ply1moncl syl2anc
+      simpr ply1vs1 fveq2d fveq1d ringidcl syl coe1tmfv1 syl3anc eqtr3d ) CUAOZ
+      AUBOZUCZADAGEPZBUDQZPZRQZQZAVARQZQDUTAVDVFUTVCVARUTURVABSQZOZVCVAUEURUSUF
+      ZUTURUSVHVIURUSUIZVGABCEFGIJKLVGTZUGUHVGBCVBDVAIVKVBTZNUJUHUKULUTURDCSQZO
+      ZUSVEDUEVIUTURVNVIVMCDVMTZNUMUNVJDABCVBEVMFGHMVOIJVLKLUOUPUQ $.
+  $}
+
+  ${
+    coe1vr1fv.p $e |- P = ( Poly1 ` R ) $.
+    coe1vr1fv.x $e |- X = ( var1 ` R ) $.
+    coe1vr1fv.z $e |- .0. = ( 0g ` R ) $.
+    coe1vr1fv.u $e |- .1. = ( 1r ` R ) $.
+    $( The coefficients of the variable: one in degree one and zero
+       elsewhere.  Ported from theorem "coeff__X" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1vr1fv $p |- ( ( R e. Ring /\ N e. NN0 ) -> ( ( coe1 ` X ) ` N ) =
+        if ( N = 1 , .1. , .0. ) ) $=
+      ( crg wcel cn0 wa c1 cfv cco1 wceq eqid syl cmgp cmg cif cbs simpl mgpbas
+      co vr1cl mulg1 fveq2d fveq1d 1nn0 a1i simpr coe1monfv syl3anc eqtr3d ) BK
+      LZDMLZNZDOEAUAPZUBPZUGZQPZPZDEQPZPDORCFUCZUTDVDVFUTVCEQUTEAUDPZLZVCERUTUR
+      VIURUSUEZVHABEHGVHSZUHTVHVBVAEVHAVAVASZVKUFVBSZUITUJUKUTUROMLZUSVEVGRVJVN
+      UTULUMURUSUNOABCVBDVAEFGHVLVMIJUOUPUQ $.
+  $}
+
+  ${
+    coe1vr11.p $e |- P = ( Poly1 ` R ) $.
+    coe1vr11.x $e |- X = ( var1 ` R ) $.
+    coe1vr11.z $e |- .0. = ( 0g ` R ) $.
+    coe1vr11.u $e |- .1. = ( 1r ` R ) $.
+    $( The variable has coefficient one in degree one.  Ported from theorem
+       "coeff__X__one" in Lean's Mathlib (Mathlib.Algebra.Polynomial.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1vr11 $p |- ( R e. Ring -> ( ( coe1 ` X ) ` 1 ) = .1. ) $=
+      ( crg wcel c1 cco1 cfv wceq cif cn0 1nn0 coe1vr1fv mpan2 iftrue eqtrdi
+      eqid ax-mp ) BJKZLDMNNZLLOZCEPZCUELQKUFUHORABCLDEFGHISTUGUHCOLUCUGCEUAUDU
+      B $.
+  $}
+
+  ${
+    coe1vr10.p $e |- P = ( Poly1 ` R ) $.
+    coe1vr10.x $e |- X = ( var1 ` R ) $.
+    coe1vr10.z $e |- .0. = ( 0g ` R ) $.
+    coe1vr10.u $e |- .1. = ( 1r ` R ) $.
+    $( The variable has coefficient zero in degree zero.  Ported from
+       theorem "coeff__X__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1vr10 $p |- ( R e. Ring -> ( ( coe1 ` X ) ` 0 ) = .0. ) $=
+      ( crg wcel cc0 cco1 cfv c1 wceq cif cn0 0nn0 coe1vr1fv mpan2 wn 0ne1 neii
+      iffalse ax-mp eqtrdi ) BJKZLDMNNZLOPZCEQZEUHLRKUIUKPSABCLDEFGHITUAUJUBUKE
+      PLOUCUDUJCEUEUFUG $.
+  $}
+
+  ${
+    coe1negfv.y $e |- Y = ( Poly1 ` R ) $.
+    coe1negfv.b $e |- B = ( Base ` Y ) $.
+    coe1negfv.i $e |- I = ( invg ` Y ) $.
+    coe1negfv.n $e |- N = ( invg ` R ) $.
+    $( The coefficients of the negative of a polynomial are the negatives of
+       its coefficients.  Ported from theorem "coeff__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1negfv $p |- ( ( ( R e. Ring /\ F e. B ) /\ X e. NN0 ) -> ( ( coe1 `
+        ( I ` F ) ) ` X ) = ( N ` ( ( coe1 ` F ) ` X ) ) ) $=
+      ( wcel cn0 cfv cco1 c0g wceq syl eqid syl2anc crg wa csg co cgrp ply1ring
+      simpll ringgrp simplr grpinvval2 fveq2d fveq1d w3a grpidcl 3jca coe1subfv
+      simpr eqtrd csn cxp coe1z fvexi fvconst2 oveq1d cbs coe1fvalcl eqtr4d ) B
+      UALZCALZUBZFMLZUBZFCDNZONZNZBPNZFCONZNZBUCNZUDZVRENZVLVOFGPNZONZNZVRVSUDZ
+      VTVLVOFWBCGUCNZUDZONZNZWEVLFVNWHVLVMWGOVLGUELZVIVMWGQVLGUALZWJVLVHWKVHVIV
+      KUGZGBHUFRGUHRZVHVIVKUIZAGWFDCWBIWFSZJWBSZUJTUKULVLVHWBALZVIUMVKWIWEQVLVH
+      WQVIWLVLWJWQWMAGWBIWPUNRWNUOVJVKUQZABWBCWFVSFGHIWOVSSZUPTURVLWDVPVRVSVLWD
+      FMVPUSUTZNZVPVLFWCWTVLVHWCWTQWLGBVPWBHWPVPSZVARULVLVKXAVPQWRMVPFVPBPXBVBV
+      CRURVDURVLBUELZVRBVENZLZWAVTQVLVHXCWLBUHRVLVIVKXEWNWRVQAGBCXDFVQSIHXDSZVF
+      TXDBVSEVRVPXFWSKXBUJTVG $.
+  $}
+
+  ${
+    coe1sclmul2fv.p $e |- P = ( Poly1 ` R ) $.
+    coe1sclmul2fv.b $e |- B = ( Base ` P ) $.
+    coe1sclmul2fv.k $e |- K = ( Base ` R ) $.
+    coe1sclmul2fv.a $e |- A = ( algSc ` P ) $.
+    coe1sclmul2fv.t $e |- .xb = ( .r ` P ) $.
+    coe1sclmul2fv.u $e |- .x. = ( .r ` R ) $.
+    $( The coefficients of a polynomial multiplied on the right by a
+       constant polynomial.  Value form of ~ coe1sclmul2 .  Ported from theorem
+       "coeff__mul__C" in Lean's Mathlib (Mathlib.Algebra.Polynomial.Coeff).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1sclmul2fv $p |- ( ( R e. Ring /\ ( X e. K /\ Y e. B ) /\ N e. NN0 )
+        -> ( ( coe1 ` ( Y .xb ( A ` X ) ) ) ` N ) = ( ( ( coe1 ` Y ) ` N ) .x.
+        X ) ) $=
+      ( wcel cn0 cfv co crg w3a cco1 csn cxp cof wceq simp2l simp2r coe1sclmul2
+      wa simp1 syl3anc fveq1d simp3 cvv nn0ex a1i wfn eqid coe1f syl eqidd ofc2
+      wf ffn mpdan eqtrd ) DUAQZIGQZJBQZUKZHRQZUBZHJIASETUCSZSHJUCSZRIUDUEFUFTZ
+      SZHVPSZIFTZVNHVOVQVNVIVJVKVOVQUGVIVLVMULVIVJVKVMUHZVIVJVKVMUIZABCDEFGIJKL
+      MNOPUJUMUNVNVMVRVTUGVIVLVMUOVNRIVSFVPUPGHRUPQVNUQURWAVNRGVPVEZVPRUSVNVKWC
+      WBVPBCDJGVPUTLKMVAVBRGVPVFVBVNVMUKVSVCVDVGVH $.
+  $}
+
+  ${
+    coe1mulpwfv.p $e |- P = ( Poly1 ` R ) $.
+    coe1mulpwfv.x $e |- X = ( var1 ` R ) $.
+    coe1mulpwfv.n $e |- N = ( mulGrp ` P ) $.
+    coe1mulpwfv.e $e |- .^ = ( .g ` N ) $.
+    coe1mulpwfv.b $e |- B = ( Base ` P ) $.
+    coe1mulpwfv.t $e |- .x. = ( .r ` P ) $.
+    coe1mulpwfv.r $e |- ( ph -> R e. Ring ) $.
+    coe1mulpwfv.a $e |- ( ph -> A e. B ) $.
+    coe1mulpwfv.d $e |- ( ph -> D e. NN0 ) $.
+    coe1mulpwfv.y $e |- ( ph -> Y e. NN0 ) $.
+    $( The coefficient of a product with a power of the variable on the
+       right, shifted by the degree of the power.  Compare ~ coe1pwmulfv .
+       Ported from theorem "coeff__mul__X__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1mulpwfv $p |- ( ph -> ( ( coe1 ` ( A .x. ( D .^ X ) ) ) ` ( Y + D )
+        ) = ( ( coe1 ` A ) ` Y ) ) $=
+      ( caddc co cco1 cfv cc wcel wceq nn0cnd addcom syl2anc fveq2d cmulr cvsca
+      cur crg cn0 ply1moncl ply1vs1 oveq2d fveq1d cbs c0g ringidcl coe1tmmul2fv
+      eqid syl eqtr3d coe1fvalcl ringridm eqtrd ) ADKUBUCZBDJHUCZGUCZUDUEZUEZKD
+      UBUCZVOUEKBUDUEZUEZAVLVQVOADUFUGKUFUGVLVQUHADTUIAKUAUIDKUJUKULAVPVSFUOUEZ
+      FUMUEZUCZVSAVLBVTVMEUNUEZUCZGUCZUDUEZUEVPWBAVLWFVOAWEVNUDAWDVMBGAFUPUGZVM
+      CUGZWDVMUHRAWGDUQUGWHRTCDEFHIJLMNOPURUKCEFWCVTVMLPWCVFZVTVFZUSUKUTULVAABC
+      VTDEFGWCWAHFVBUEZIJKFVCUEZWLVFWKVFZLMWINOPQWAVFZSRAWGVTWKUGRWKFVTWMWJVDVG
+      TUAVEVHAWGVSWKUGZWBVSUHRABCUGKUQUGWOSUAVRCEFBWKKVRVFPLWMVIUKWKFWAVTVSWMWN
+      WJVJUKVKVH $.
+  $}
+
+  ${
+    coe1mulvr1fv.p $e |- P = ( Poly1 ` R ) $.
+    coe1mulvr1fv.x $e |- X = ( var1 ` R ) $.
+    coe1mulvr1fv.b $e |- B = ( Base ` P ) $.
+    coe1mulvr1fv.t $e |- .x. = ( .r ` P ) $.
+    coe1mulvr1fv.r $e |- ( ph -> R e. Ring ) $.
+    coe1mulvr1fv.a $e |- ( ph -> A e. B ) $.
+    coe1mulvr1fv.y $e |- ( ph -> Y e. NN0 ) $.
+    $( The coefficient of a product with the variable on the right, shifted
+       by one.  Ported from theorem "coeff__mul__X" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1mulvr1fv $p |- ( ph -> ( ( coe1 ` ( A .x. X ) ) ` ( Y + 1 ) ) = ( (
+        coe1 ` A ) ` Y ) ) $=
+      ( c1 co cfv cco1 wcel caddc cmgp cmg cbs wceq crg eqid vr1cl mgpbas mulg1
+      syl oveq2d fveq2d fveq1d cn0 1nn0 a1i coe1mulpwfv eqtr3d ) AHPUAQZBPGDUBR
+      ZUCRZQZFQZSRZRUTBGFQZSRZRHBSRRAUTVEVGAVDVFSAVCGBFAGDUDRZTZVCGUEAEUFTVIMVH
+      DEGJIVHUGZUHUKVHVBVAGVHDVAVAUGZVJUIVBUGZUJUKULUMUNABCPDEFVBVAGHIJVKVLKLMN
+      PUOTAUPUQOURUS $.
+  $}
+
+  ${
+    coe1vr1mulfv.p $e |- P = ( Poly1 ` R ) $.
+    coe1vr1mulfv.x $e |- X = ( var1 ` R ) $.
+    coe1vr1mulfv.b $e |- B = ( Base ` P ) $.
+    coe1vr1mulfv.t $e |- .x. = ( .r ` P ) $.
+    coe1vr1mulfv.r $e |- ( ph -> R e. Ring ) $.
+    coe1vr1mulfv.a $e |- ( ph -> A e. B ) $.
+    coe1vr1mulfv.y $e |- ( ph -> Y e. NN0 ) $.
+    $( The coefficient of a product with the variable on the left, shifted
+       by one.  Ported from theorem "coeff__X__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1vr1mulfv $p |- ( ph -> ( ( coe1 ` ( X .x. A ) ) ` ( Y + 1 ) ) = ( (
+        coe1 ` A ) ` Y ) ) $=
+      ( c1 co cco1 cfv wcel caddc cc wceq ax-1cn a1i nn0cnd addcom syl2anc cmgp
+      fveq2d cmg cbs crg eqid vr1cl syl mgpbas mulg1 oveq1d fveq1d c0g cn0 1nn0
+      coe1pwmulfv eqtr3d ) APHUAQZGBFQZRSZSZHPUAQZVHSHBRSSZAVFVJVHAPUBTZHUBTVFV
+      JUCVLAUDUEAHOUFPHUGUHUJAVFPGDUISZUKSZQZBFQZRSZSVIVKAVFVQVHAVPVGRAVOGBFAGD
+      ULSZTZVOGUCAEUMTVSMVRDEGJIVRUNZUOUPVRVNVMGVRDVMVMUNZVTUQVNUNZURUPUSUJUTAB
+      CPDEFVNVMGHEVASZWCUNIJWAWBKLMNPVBTAVCUEOVDVEVE $.
+  $}
+
+  ${
+    ply1scleq0.p $e |- P = ( Poly1 ` R ) $.
+    ply1scleq0.b $e |- B = ( Base ` R ) $.
+    ply1scleq0.a $e |- A = ( algSc ` P ) $.
+    ply1scleq0.z $e |- .0. = ( 0g ` R ) $.
+    ply1scleq0.y $e |- Y = ( 0g ` P ) $.
+    ply1scleq0.r $e |- ( ph -> R e. Ring ) $.
+    ply1scleq0.e $e |- ( ph -> E e. B ) $.
+    $( A constant polynomial is zero exactly when the constant is zero.
+       Compare ~ ply1scleq and ~ ply1scln0 .  Ported from theorem "C__eq__zero"
+       in Lean's Mathlib (Mathlib.Algebra.Polynomial.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ply1scleq0 $p |- ( ph -> ( ( A ` E ) = Y <-> E = .0. ) ) $=
+      ( cfv wceq crg wcel syl ply1scl0 eqeq2d ring0cl ply1scleq bitr3d ) AFBPZH
+      BPZQUFGQFHQAUGGUFAERSZUGGQNBDEGHIKLMUATUBABCDEFHIJKNOAUHHCSNCEHJLUCTUDUE
+      $.
+  $}
+
+  ${
     $d P n $.  $d R n $.
     ply1chr.1 $e |- P = ( Poly1 ` R ) $.
     $( The characteristic of a polynomial ring is the characteristic of the

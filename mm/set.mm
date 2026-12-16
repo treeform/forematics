@@ -230798,6 +230798,240 @@ $)
       VAUGAVKVMVNVPWOWPVCWQVDVLVQVSPBCDEVGVHHJKLVEUMVFUS $.
   $}
 
+  ${
+    latmlej.b $e |- B = ( Base ` K ) $.
+    latmlej.l $e |- .<_ = ( le ` K ) $.
+    latmlej.j $e |- .\/ = ( join ` K ) $.
+    latmlej.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, the meet of two elements is less than or equal to their
+       join.  Ported from theorem "inf__le__sup" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmlej $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( X ./\ Y ) .<_ ( X .\/
+        Y ) ) $=
+      ( clat wcel w3a co simp1 simp2 simp3 latmcl syl3anc latjcl latmle1 lattrd
+      latlej1 ) CLMZFAMZGAMZNZACDFGEOZFFGBOZHIUEUFUGPZUHUEUFUGUIAMUKUEUFUGQZUEU
+      FUGRZACEFGHKSTULUHUEUFUGUJAMUKULUMABCFGHJUATACDEFGHIKUBABCDFGHIJUDUC $.
+  $}
+
+  ${
+    latjlidm.b $e |- B = ( Base ` K ) $.
+    latjlidm.j $e |- .\/ = ( join ` K ) $.
+    $( In a lattice, a join absorbs a repeated operand on the left.  Ported
+       from theorem "sup__left__idem" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latjlidm $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( X .\/ ( X .\/ Y ) )
+        = ( X .\/ Y ) ) $=
+      ( clat wcel w3a co wceq simp1 simp2 simp3 latjass syl13anc latjidm oveq1d
+      syl2anc eqtr3d ) CHIZDAIZEAIZJZDDBKZEBKZDDEBKZBKZUHUEUBUCUCUDUGUILUBUCUDM
+      ZUBUCUDNZUKUBUCUDOABCDDEFGPQUEUFDEBUEUBUCUFDLUJUKABCDFGRTSUA $.
+  $}
+
+  ${
+    latjridm.b $e |- B = ( Base ` K ) $.
+    latjridm.j $e |- .\/ = ( join ` K ) $.
+    $( In a lattice, a join absorbs a repeated operand on the right.  Ported
+       from theorem "sup__right__idem" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latjridm $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( ( X .\/ Y ) .\/ Y )
+        = ( X .\/ Y ) ) $=
+      ( clat wcel w3a co wceq simp1 simp2 simp3 latjass syl13anc latjidm oveq2d
+      syl2anc eqtrd ) CHIZDAIZEAIZJZDEBKZEBKZDEEBKZBKZUFUEUBUCUDUDUGUILUBUCUDMZ
+      UBUCUDNUBUCUDOZUKABCDEEFGPQUEUHEDBUEUBUDUHELUJUKABCEFGRTSUA $.
+  $}
+
+  ${
+    latmlidm.b $e |- B = ( Base ` K ) $.
+    latmlidm.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, a meet absorbs a repeated operand on the left.  Ported
+       from theorem "inf__left__idem" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmlidm $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( X ./\ ( X ./\ Y ) )
+        = ( X ./\ Y ) ) $=
+      ( clat wcel w3a co wceq simp1 simp2 simp3 latmass syl13anc latmidm oveq1d
+      syl2anc eqtr3d ) BHIZDAIZEAIZJZDDCKZECKZDDECKZCKZUHUEUBUCUCUDUGUILUBUCUDM
+      ZUBUCUDNZUKUBUCUDOABCDDEFGPQUEUFDECUEUBUCUFDLUJUKABCDFGRTSUA $.
+  $}
+
+  ${
+    latmridm.b $e |- B = ( Base ` K ) $.
+    latmridm.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, a meet absorbs a repeated operand on the right.  Ported
+       from theorem "inf__right__idem" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmridm $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( ( X ./\ Y ) ./\ Y )
+        = ( X ./\ Y ) ) $=
+      ( clat wcel w3a co wceq simp1 simp2 simp3 latmass syl13anc latmidm oveq2d
+      syl2anc eqtrd ) BHIZDAIZEAIZJZDECKZECKZDEECKZCKZUFUEUBUCUDUDUGUILUBUCUDMZ
+      UBUCUDNUBUCUDOZUKABCDEEFGPQUEUHEDCUEUBUDUHELUJUKABCEFGRTSUA $.
+  $}
+
+  ${
+    latjledi.b $e |- B = ( Base ` K ) $.
+    latjledi.l $e |- .<_ = ( le ` K ) $.
+    latjledi.j $e |- .\/ = ( join ` K ) $.
+    latjledi.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, an ordering law for the join of an element with a meet.
+       This is the half of the distributive law ~ dlatjmdi that holds in every
+       lattice, compare ~ latledi .  Ported from theorem "sup__inf__le" in
+       Lean's Mathlib (Mathlib.Order.Defs.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latjledi $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .\/
+        ( Y ./\ Z ) ) .<_ ( ( X .\/ Y ) ./\ ( X .\/ Z ) ) ) $=
+      ( wcel wa co wbr syl3anc wi syl13anc latjcl clat w3a simpl simpr2 latmle1
+      simpr3 latmcl simpr1 latjlej2 mpd latmle2 wb latlem12 mpbi2and ) CUAMZFAM
+      ZGAMZHAMZUBZNZFGHEOZBOZFGBOZDPZVBFHBOZDPZVBVCVEEODPZUTVAGDPZVDUTUOUQURVHU
+      OUSUCZUOUPUQURUDZUOUPUQURUFZACDEGHIJLUEQUTUOVAAMZUQUPVHVDRVIUTUOUQURVLVIV
+      JVKACEGHILUGQZVJUOUPUQURUHZABCDVAGFIJKUISUJUTVAHDPZVFUTUOUQURVOVIVJVKACDE
+      GHIJLUKQUTUOVLURUPVOVFRVIVMVKVNABCDVAHFIJKUISUJUTUOVBAMZVCAMZVEAMZVDVFNVG
+      ULVIUTUOUPVLVPVIVNVMABCFVAIKTQUTUOUPUQVQVIVNVJABCFGIKTQUTUOUPURVRVIVNVKAB
+      CFHIKTQACDEVBVCVEIJLUMSUN $.
+  $}
+
+  ${
+    latjcongld.b $e |- B = ( Base ` K ) $.
+    latjcongld.l $e |- .<_ = ( le ` K ) $.
+    latjcongld.j $e |- .\/ = ( join ` K ) $.
+    latjcongld.1 $e |- ( ph -> K e. Lat ) $.
+    latjcongld.2 $e |- ( ph -> X e. B ) $.
+    latjcongld.3 $e |- ( ph -> Y e. B ) $.
+    latjcongld.4 $e |- ( ph -> Z e. B ) $.
+    latjcongld.5 $e |- ( ph -> Y .<_ ( X .\/ Z ) ) $.
+    latjcongld.6 $e |- ( ph -> Z .<_ ( X .\/ Y ) ) $.
+    $( Two joins with the same left operand are equal if each right operand
+       is less than or equal to the other join (deduction form).  Ported from
+       theorem "sup__congr__left" in Lean's Mathlib (Mathlib.Order.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latjcongld $p |- ( ph -> ( X .\/ Y ) = ( X .\/ Z ) ) $=
+      ( wcel syl3anc wbr co clat latlej1 wa latjle12 syl13anc mpbi2and latasymd
+      latjcl wb ) ABDEFGCUAZFHCUAZIJLADUBRZFBRZGBRZUKBRZLMNBCDFGIKUISZAUMUNHBRZ
+      ULBRZLMOBCDFHIKUISZAFULETZGULETZUKULETZAUMUNURVALMOBCDEFHIJKUCSPAUMUNUOUS
+      VAVBUDVCUJLMNUTBCDEFGULIJKUEUFUGAFUKETZHUKETZULUKETZAUMUNUOVDLMNBCDEFGIJK
+      UCSQAUMUNURUPVDVEUDVFUJLMOUQBCDEFHUKIJKUEUFUGUH $.
+  $}
+
+  ${
+    latjcongrd.b $e |- B = ( Base ` K ) $.
+    latjcongrd.l $e |- .<_ = ( le ` K ) $.
+    latjcongrd.j $e |- .\/ = ( join ` K ) $.
+    latjcongrd.1 $e |- ( ph -> K e. Lat ) $.
+    latjcongrd.2 $e |- ( ph -> X e. B ) $.
+    latjcongrd.3 $e |- ( ph -> Y e. B ) $.
+    latjcongrd.4 $e |- ( ph -> Z e. B ) $.
+    latjcongrd.5 $e |- ( ph -> X .<_ ( Y .\/ Z ) ) $.
+    latjcongrd.6 $e |- ( ph -> Y .<_ ( X .\/ Z ) ) $.
+    $( Two joins with the same right operand are equal if each left operand
+       is less than or equal to the other join (deduction form).  Ported from
+       theorem "sup__congr__right" in Lean's Mathlib (Mathlib.Order.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latjcongrd $p |- ( ph -> ( X .\/ Z ) = ( Y .\/ Z ) ) $=
+      ( wcel syl3anc wbr co clat latlej2 wa latjle12 syl13anc mpbi2and latasymd
+      latjcl wb ) ABDEFHCUAZGHCUAZIJLADUBRZFBRZHBRZUKBRZLMOBCDFHIKUISZAUMGBRZUO
+      ULBRZLNOBCDGHIKUISZAFULETZHULETZUKULETZPAUMURUOVBLNOBCDEGHIJKUCSAUMUNUOUS
+      VAVBUDVCUJLMOUTBCDEFHULIJKUEUFUGAGUKETZHUKETZULUKETZQAUMUNUOVELMOBCDEFHIJ
+      KUCSAUMURUOUPVDVEUDVFUJLNOUQBCDEGHUKIJKUEUFUGUH $.
+  $}
+
+  ${
+    latmcongld.b $e |- B = ( Base ` K ) $.
+    latmcongld.l $e |- .<_ = ( le ` K ) $.
+    latmcongld.m $e |- ./\ = ( meet ` K ) $.
+    latmcongld.1 $e |- ( ph -> K e. Lat ) $.
+    latmcongld.2 $e |- ( ph -> X e. B ) $.
+    latmcongld.3 $e |- ( ph -> Y e. B ) $.
+    latmcongld.4 $e |- ( ph -> Z e. B ) $.
+    latmcongld.5 $e |- ( ph -> ( X ./\ Z ) .<_ Y ) $.
+    latmcongld.6 $e |- ( ph -> ( X ./\ Y ) .<_ Z ) $.
+    $( Two meets with the same left operand are equal if each meet is less
+       than or equal to the right operand of the other (deduction form).
+       Ported from theorem "inf__congr__left" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmcongld $p |- ( ph -> ( X ./\ Y ) = ( X ./\ Z ) ) $=
+      ( wcel syl3anc wbr co clat latmle1 wa latlem12 syl13anc mpbi2and latasymd
+      latmcl wb ) ABCDFGEUAZFHEUAZIJLACUBRZFBRZGBRZUKBRZLMNBCEFGIKUISZAUMUNHBRZ
+      ULBRZLMOBCEFHIKUISZAUKFDTZUKHDTZUKULDTZAUMUNUOVALMNBCDEFGIJKUCSQAUMUPUNUR
+      VAVBUDVCUJLUQMOBCDEUKFHIJKUEUFUGAULFDTZULGDTZULUKDTZAUMUNURVDLMOBCDEFHIJK
+      UCSPAUMUSUNUOVDVEUDVFUJLUTMNBCDEULFGIJKUEUFUGUH $.
+  $}
+
+  ${
+    latmcongrd.b $e |- B = ( Base ` K ) $.
+    latmcongrd.l $e |- .<_ = ( le ` K ) $.
+    latmcongrd.m $e |- ./\ = ( meet ` K ) $.
+    latmcongrd.1 $e |- ( ph -> K e. Lat ) $.
+    latmcongrd.2 $e |- ( ph -> X e. B ) $.
+    latmcongrd.3 $e |- ( ph -> Y e. B ) $.
+    latmcongrd.4 $e |- ( ph -> Z e. B ) $.
+    latmcongrd.5 $e |- ( ph -> ( Y ./\ Z ) .<_ X ) $.
+    latmcongrd.6 $e |- ( ph -> ( X ./\ Z ) .<_ Y ) $.
+    $( Two meets with the same right operand are equal if each meet is less
+       than or equal to the left operand of the other (deduction form).  Ported
+       from theorem "inf__congr__right" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmcongrd $p |- ( ph -> ( X ./\ Z ) = ( Y ./\ Z ) ) $=
+      ( wcel syl3anc wbr co clat latmle2 wa latlem12 syl13anc mpbi2and latasymd
+      latmcl wb ) ABCDFHEUAZGHEUAZIJLACUBRZFBRZHBRZUKBRZLMOBCEFHIKUISZAUMGBRZUO
+      ULBRZLNOBCEGHIKUISZAUKGDTZUKHDTZUKULDTZQAUMUNUOVBLMOBCDEFHIJKUCSAUMUPURUO
+      VAVBUDVCUJLUQNOBCDEUKGHIJKUEUFUGAULFDTZULHDTZULUKDTZPAUMURUOVELNOBCDEGHIJ
+      KUCSAUMUSUNUOVDVEUDVFUJLUTMOBCDEULFHIJKUEUFUGUH $.
+  $}
+
+  ${
+    latmjeq.b $e |- B = ( Base ` K ) $.
+    latmjeq.j $e |- .\/ = ( join ` K ) $.
+    latmjeq.m $e |- ./\ = ( meet ` K ) $.
+    $( In a lattice, the meet and the join of two elements are both equal to
+       the same class iff both elements are equal to it.  Ported from theorem
+       "inf__eq__and__sup__eq__iff" in Lean's Mathlib (Mathlib.Order.Lattice).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latmjeq $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( ( ( X ./\ Y ) = Z /\
+        ( X .\/ Y ) = Z ) <-> ( X = Z /\ Y = Z ) ) ) $=
+      ( wcel co wceq wa 3adant3 adantr simprl oveq2d eqtr3d eqtrd simprr eqtr4d
+      clat w3a latmidm wb latmeqj mpbid jca ex latjidm impbid ) CUCKZEAKZFAKZUD
+      ZEFDLZGMZEFBLZGMZNZEGMZFGMZNZUPVAVDUPVANZVBVCVEEUQGVEEEDLZEUQUPVFEMZVAUMU
+      NVGUOACDEHJUEOZPVEEFEDVEUQUSMZEFMZVEUQGUSUPURUTQZUPURUTUAUBUPVIVJUFVAABCD
+      EFHIJUGPUHZRSVKTZVEEFGVLVMSUIUJUPVDVAUPVDNZURUTVNUQEGVNVFUQEVNEFEDVNEGFUP
+      VBVCQZUPVBVCUAUBZRUPVGVDVHPSVOTVNUSEGVNEEBLZUSEVNEFEBVPRUPVQEMZVDUMUNVRUO
+      ABCEHIUKOPSVOTUIUJUL $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

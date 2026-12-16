@@ -339110,6 +339110,192 @@ $)
   $}
 
   ${
+    cnclscnvn0.1 $e |- X = U. J $.
+    cnclscnvn0.2 $e |- Y = U. K $.
+    $( The preimage of the closure of the image of a nonempty set under a
+       continuous function is nonempty.  Compare ~ cnclssscnv .  Ported from
+       theorem "nonempty__preimage__closure__image" in Lean's Mathlib
+       (Mathlib.Topology.Continuous).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnclscnvn0 $p |- ( ( F e. ( J Cn K ) /\ S C_ X /\ S =/= (/) ) -> ( `' F
+        " ( ( cls ` K ) ` ( F " S ) ) ) =/= (/) ) $=
+      ( ccn co wcel wss c0 wne w3a ccl cfv ccnv cima syl2anc cnclssscnv ctop wb
+      simp1 simp2 simp3 cntop1 syl clsne0 mpbird ssn0 ) BCDIJKZAELZAMNZOZACPQQZ
+      BRBASDPQQSZLZUPMNZUQMNUOULUMURULUMUNUDZULUMUNUEZABCDEFGHUATUOUSUNULUMUNUF
+      UOCUBKZUMUSUNUCUOULVBUTBCDUGUHVAACEGUITUJUPUQUKT $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d x X $.
+    $( Two functions on the same domain that agree at every point are both
+       continuous or both not.  Ported from theorem "continuous__congr" in
+       Lean's Mathlib (Mathlib.Topology.Continuous).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cneqfv $p |- ( ( F Fn X /\ G Fn X /\ A. x e. X ( F ` x ) = ( G ` x ) )
+        -> ( F e. ( J Cn K ) <-> G e. ( J Cn K ) ) ) $=
+      ( wfn cv cfv wceq wral w3a ccn co wcel wb wa eqfnfv biimpar 3impa eleq1
+      syl ) BFGZCFGZAHZBIUECIJAFKZLBCJZBDEMNZOCUHOPUCUDUFUGUCUDQUGUFAFBCRSTBCUH
+      UAUB $.
+  $}
+
+  ${
+    $d u v w x y F $.
+    $d u v w x y J $.
+    $d u v w x y K $.
+    $d u v w x y X $.
+    $d u v w x y Y $.
+    $( A function whose values are all equal is continuous.  Compare ~
+       cnconst , which comes later.  Ported from theorem
+       "continuous__of__const" in Lean's Mathlib (Mathlib.Topology.Continuous).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cnfvconst $p |- ( ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) /\ F : X
+        --> Y ) /\ A. x e. X A. y e. X ( F ` x ) = ( F ` y ) ) -> F e. ( J Cn K
+        ) ) $=
+      ( vu vv cfv wcel cv wceq wral wa c0 adantr syl simpr wb vw ctopon w3a ccn
+      wf co ccnv cima simpl3 ctop simpl1 topontop 0opn eleq1 syl5ibrcom wne wex
+      n0 cdm cnvimass fdm sseqtrid wi elpreima mpbid simpld fveq2 eqeq1d eqeq2d
+      wfn ffn rspc2v syl2anc mpd simprd eqeltrd jca mpbird ssrdv eqssd biimtrid
+      ex exlimdv toponmax syld pm2.61dne ralrimiva simpl2 iscn ) DFUBJKZEGUBJKZ
+      FGCUEZUCZALZCJZBLZCJZMZBFNAFNZOZCDEUDUFKZWLCUGHLZUHZDKZHENZOZWTWLXEWJWKWL
+      WSUIZWTXDHEWTXBEKZOZXDXCPXIXDXCPMPDKZXIDUJKZXJXIWJXKWTWJXHWJWKWLWSUKZQZFD
+      ULRDUMRXCPDUNUOXIXCPUPZXCFMZXDXNILZXCKZIUQXIXOIXCURXIXQXOIXIXQXOXIXQOZXCF
+      XRCUSZXCFCXBUTXIXSFMZXQXIWLXTWTWLXHXGQZFGCVARQVBXRUAFXCXRUALZFKZYBXCKZXRY
+      COZYDYCYBCJZXBKZOZYEYCYGXRYCSZYEYFXPCJZXBYEWSYFYJMZXRWSYCXIWSXQWTWSXHWMWS
+      SQQQYEYCXPFKZWSYKVCYIXRYLYCXRYLYJXBKZXRXQYLYMOZXIXQSXRCFVJZXQYNTXIYOXQXIW
+      LYOYAFGCVKRQZFXPXBCVDRVEZVFQWRYKYFWQMABYBXPFFWNYBMWOYFWQWNYBCVGVHWPXPMWQY
+      JYFWPXPCVGVIVLVMVNXRYMYCXRYLYMYQVOQVPVQYEYOYDYHTXRYOYCYPQFYBXBCVDRVRWBVSV
+      TWBWCWAXIXDXOFDKZXIWJYRXMFDWDRXCFDUNUOWEWFWGVQWTWJWKXAXFTXLWJWKWLWSWHHCDE
+      FGWIVMVR $.
+  $}
+
+  ${
+    ntrelnei.1 $e |- X = U. J $.
+    $( A point is in the interior of a set iff the set is a neighborhood of
+       the point.  Compare ~ neiint .  Ported from theorem
+       "mem__interior__iff__mem__nhds" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntrelnei $p |- ( ( J e. Top /\ S C_ X /\ P e. X ) -> ( P e. ( ( int ` J
+        ) ` S ) <-> S e. ( ( nei ` J ) ` { P } ) ) ) $=
+      ( ctop wcel wss w3a cnt cfv csn cnei wb simp3 snssg syl simp1 snssi simp2
+      neiint syl3anc bitr4d ) CFGZBDHZADGZIZABCJKKZGZALZUHHZBUJCMKKGZUGUFUIUKNU
+      DUEUFOZAUHDPQUGUDUJDHZUEULUKNUDUEUFRUGUFUNUMADSQUDUEUFTUJCBDEUAUBUC $.
+  $}
+
+  ${
+    ntrnei.1 $e |- X = U. J $.
+    $( The interior of a set is a neighborhood of a set iff the set itself
+       is.  Mathlib states this for neighborhoods of a point.  Ported from
+       theorem "interior__mem__nhds" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntrnei $p |- ( ( J e. Top /\ S C_ X /\ N C_ X ) -> ( ( ( int ` J ) ` N
+        ) e. ( ( nei ` J ) ` S ) <-> N e. ( ( nei ` J ) ` S ) ) ) $=
+      ( ctop wcel wss w3a cnt cfv cnei simp1 simp2 simp3 ntrss3 syl2anc syl3anc
+      wb neiint wceq ntridm sseq2d bitrd bitr4d ) BFGZADHZCDHZIZCBJKZKZABLKKZGZ
+      AUKHZCULGUIUMAUKUJKZHZUNUIUFUGUKDHZUMUPSUFUGUHMZUFUGUHNUIUFUHUQURUFUGUHOZ
+      CBDEPQABUKDETRUIUOUKAUIUFUHUOUKUAURUSCBDEUBQUCUDABCDETUE $.
+  $}
+
+  ${
+    opnneipb.1 $e |- X = U. J $.
+    $( An open set is a neighborhood of a point iff it contains the point.
+       Compare ~ opnneip .  Ported from theorem "IsOpen.mem__nhds__iff" in
+       Lean's Mathlib (Mathlib.Topology.Neighborhoods).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    opnneipb $p |- ( ( J e. Top /\ S e. J /\ P e. X ) -> ( S e. ( ( nei ` J
+        ) ` { P } ) <-> P e. S ) ) $=
+      ( ctop wcel w3a csn cfv wa wss simpl1 simpr ssnei syl2anc wb simpl3 snssg
+      cnei syl mpbird ex wi opnneip 3expia 3adant3 impbid ) CFGZBCGZADGZHZBAIZC
+      TJJGZABGZULUNUOULUNKZUOUMBLZUPUIUNUQUIUJUKUNMULUNNUMCBOPUPUKUOUQQUIUJUKUN
+      RABDSUAUBUCUIUJUOUNUDUKUIUJUOUNACBUEUFUGUH $.
+  $}
+
+  ${
+    clddifnei.1 $e |- X = U. J $.
+    $( The complement of a closed set is a neighborhood of each point
+       outside the set.  Ported from theorem "IsClosed.compl__mem__nhds" in
+       Lean's Mathlib (Mathlib.Topology.Neighborhoods).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clddifnei $p |- ( ( C e. ( Clsd ` J ) /\ P e. ( X \ C ) ) -> ( X \ C )
+        e. ( ( nei ` J ) ` { P } ) ) $=
+      ( ccld cfv wcel cdif wa ctop csn cnei simpl cldrcl cldopn opnneip syl3anc
+      syl simpr ) ACFGHZBDAIZHZJZCKHZUBCHZUCUBBLCMGGHUDUAUEUAUCNZACOSUDUAUFUGAC
+      DEPSUAUCTBCUBQR $.
+  $}
+
+  ${
+    $d x J $.
+    $d x S $.
+    $d x T $.
+    $d x X $.
+    neipssntr.1 $e |- X = U. J $.
+    $( A set is included in the interior of another set iff the second set
+       is a neighborhood of each point of the first.  Compare ~ neiint .
+       Ported from theorem "subset__interior__iff__nhds" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    neipssntr $p |- ( ( J e. Top /\ S C_ X /\ T C_ X ) -> ( S C_ ( ( int `
+        J ) ` T ) <-> A. x e. S T e. ( ( nei ` J ) ` { x } ) ) ) $=
+      ( cnt cfv wss cv wcel wral ctop w3a csn cnei dfss3 wa wb simpl1 ntrelnei
+      simpl3 simpl2 simpr sseldd syl3anc ralbidva bitrid ) BCDGHHZIAJZUIKZABLDM
+      KZBEIZCEIZNZCUJODPHHKZABLABUIQUOUKUPABUOUJBKZRZULUNUJEKUKUPSULUMUNUQTULUM
+      UNUQUBURBEUJULUMUNUQUCUOUQUDUEUJCDEFUAUFUGUH $.
+  $}
+
+  ${
+    $d x y J $.
+    $d x y S $.
+    $d x y X $.
+    ntrrabnei.1 $e |- X = U. J $.
+    $( The interior of a set is the set of points of which it is a
+       neighborhood.  Compare ~ ntrelnei .  Ported from theorem
+       "interior__eq__nhds'" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ntrrabnei $p |- ( ( J e. Top /\ S C_ X ) -> ( ( int ` J ) ` S ) = { x
+        e. X | S e. ( ( nei ` J ) ` { x } ) } ) $=
+      ( vy ctop wcel wss wa cnt cfv cv csn cnei crab wi ntrss3 ssel syl wb wceq
+      pm4.71rd ntrelnei 3expa pm5.32da bitrd fveq2d eleq2d elrab bitr4di eqrdv
+      sneq ) CGHZBDIZJZFBCKLLZBAMZNZCOLZLZHZADPZUPFMZUQHZVDDHZBVDNZUTLZHZJZVDVC
+      HUPVEVFVEJVJUPVEVFUPUQDIVEVFQBCDERUQDVDSTUCUPVFVEVIUNUOVFVEVIUAVDBCDEUDUE
+      UFUGVBVIAVDDURVDUBZVAVHBVKUSVGUTURVDUMUHUIUJUKUL $.
+  $}
+
+  ${
     $d f x J $.  $d f x K $.  $d f x L $.  $d f x X $.
     cnss1.1 $e |- X = U. J $.
     $( If the topology ` K ` is finer than ` J ` , then there are more

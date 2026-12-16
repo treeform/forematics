@@ -309273,6 +309273,344 @@ $)
       CWIEVIVKWOWHVFVBVG $.
   $}
 
+  ${
+    rspprmul1.k $e |- K = ( RSpan ` R ) $.
+    rspprmul1.b $e |- B = ( Base ` R ) $.
+    rspprmul1.p $e |- .+ = ( +g ` R ) $.
+    rspprmul1.t $e |- .x. = ( .r ` R ) $.
+    rspprmul1.r $e |- ( ph -> R e. Ring ) $.
+    rspprmul1.x $e |- ( ph -> X e. B ) $.
+    rspprmul1.y $e |- ( ph -> Y e. B ) $.
+    rspprmul1.z $e |- ( ph -> Z e. B ) $.
+    $( Adding a left multiple of the second element of a pair to the first
+       does not change the span.  Mathlib states this for commutative rings;
+       with left ideals it holds in every ring.  Compare ~ rspprabs3 .  Ported
+       from theorem "Ideal.span__pair__add__mul__right" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmul1 $p |- ( ph -> ( K ` { ( X .+ ( Z .x. Y ) ) , Y } ) = ( K ` {
+        X , Y } ) ) $=
+      ( wcel wss syl cpr cfv crg clidl prssd eqid syl2anc rspssid prid1g sseldd
+      co prid2g lidlmcl syl22anc lidlacl rspssp syl3anc ringcl ringacl csg cgrp
+      rspcl wceq ringgrp grppncan lidlsubcl eqeltrrd eqssd ) AGIHEUKZCUKZHUAZFU
+      BZGHUAZFUBZADUCRZVNDUDUBZRZVKVNSVLVNSNAVOVMBSZVQNAGHBOPUEZBDVPVMFJKVPUFZV
+      BUGZAVJHVNAVOVQGVNRVIVNRZVJVNRNWAAVMVNGAVOVRVMVNSNVSBDVMFJKUHUGZAGBRZGVMR
+      OGHBUITUJAVOVQIBRZHVNRWBNWAQAVMVNHWCAHBRZHVMRPGHBULTUJZBDEVPVNIHVTKMUMUNC
+      DVPVNGVIVTLUOUNWGUEDVPVKVNFJVTUPUQAVOVLVPRZVMVLSVNVLSNAVOVKBSZWHNAVJHBAVO
+      WDVIBRZVJBRZNOAVOWEWFWJNQPBDEIHKMURUQZBCDGVIKLUSUQZPUEZBDVPVKFJKVTVBUGZAG
+      HVLAVJVIDUTUBZUKZGVLADVARZWDWJWQGVCAVOWRNDVDTOWLBCDWPGVIKLWPUFZVEUQAVOWHV
+      JVLRVIVLRZWQVLRNWOAVKVLVJAVOWIVKVLSNWNBDVKFJKUHUGZAWKVJVKRWMVJHBUITUJAVOW
+      HWEHVLRWTNWOQAVKVLHXAAWFHVKRPVJHBULTUJZBDEVPVLIHVTKMUMUNDVPVLWPVJVIVTWSVF
+      UNVGXBUEDVPVMVLFJVTUPUQVH $.
+  $}
+
+  ${
+    rspprmul2.k $e |- K = ( RSpan ` R ) $.
+    rspprmul2.b $e |- B = ( Base ` R ) $.
+    rspprmul2.p $e |- .+ = ( +g ` R ) $.
+    rspprmul2.t $e |- .x. = ( .r ` R ) $.
+    rspprmul2.r $e |- ( ph -> R e. Ring ) $.
+    rspprmul2.x $e |- ( ph -> X e. B ) $.
+    rspprmul2.y $e |- ( ph -> Y e. B ) $.
+    rspprmul2.z $e |- ( ph -> Z e. B ) $.
+    $( Adding a left multiple of the first element of a pair to the second
+       does not change the span.  Compare ~ rspprmul1 .  Ported from theorem
+       "Ideal.span__pair__add__mul__left" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmul2 $p |- ( ph -> ( K ` { X , ( Y .+ ( Z .x. X ) ) } ) = ( K ` {
+        X , Y } ) ) $=
+      ( co cpr cfv rspprmul1 prcom fveq2i 3eqtr4g ) AHIGERCRZGSZFTHGSZFTGUESZFT
+      GHSZFTABCDEFHGIJKLMNPOQUAUHUFFGUEUBUCUIUGFGHUBUCUD $.
+  $}
+
+  ${
+    rspprmul3.k $e |- K = ( RSpan ` R ) $.
+    rspprmul3.b $e |- B = ( Base ` R ) $.
+    rspprmul3.p $e |- .+ = ( +g ` R ) $.
+    rspprmul3.t $e |- .x. = ( .r ` R ) $.
+    rspprmul3.r $e |- ( ph -> R e. Ring ) $.
+    rspprmul3.x $e |- ( ph -> X e. B ) $.
+    rspprmul3.y $e |- ( ph -> Y e. B ) $.
+    rspprmul3.z $e |- ( ph -> Z e. B ) $.
+    $( Adding a left multiple of the second element of a pair to the first,
+       on the left, does not change the span.  Compare ~ rspprmul1 .  Ported
+       from theorem "Ideal.span__pair__mul__right__add" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmul3 $p |- ( ph -> ( K ` { ( ( Z .x. Y ) .+ X ) , Y } ) = ( K ` {
+        X , Y } ) ) $=
+      ( co cpr wcel cfv crg wceq ringcl syl3anc ringcom preq1d fveq2d rspprmul1
+      eqtrd ) AIHERZGCRZHSZFUAGUKCRZHSZFUAGHSFUAAUMUOFAULUNHADUBTZUKBTZGBTULUNU
+      CNAUPIBTHBTUQNQPBDEIHKMUDUEOBCDUKGKLUFUEUGUHABCDEFGHIJKLMNOPQUIUJ $.
+  $}
+
+  ${
+    rspprmul4.k $e |- K = ( RSpan ` R ) $.
+    rspprmul4.b $e |- B = ( Base ` R ) $.
+    rspprmul4.p $e |- .+ = ( +g ` R ) $.
+    rspprmul4.t $e |- .x. = ( .r ` R ) $.
+    rspprmul4.r $e |- ( ph -> R e. Ring ) $.
+    rspprmul4.x $e |- ( ph -> X e. B ) $.
+    rspprmul4.y $e |- ( ph -> Y e. B ) $.
+    rspprmul4.z $e |- ( ph -> Z e. B ) $.
+    $( Adding a left multiple of the first element of a pair to the second,
+       on the left, does not change the span.  Compare ~ rspprmul3 .  Ported
+       from theorem "Ideal.span__pair__mul__left__add" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmul4 $p |- ( ph -> ( K ` { X , ( ( Z .x. X ) .+ Y ) } ) = ( K ` {
+        X , Y } ) ) $=
+      ( co cpr cfv rspprmul3 prcom fveq2i 3eqtr4g ) AIGERHCRZGSZFTHGSZFTGUESZFT
+      GHSZFTABCDEFHGIJKLMNPOQUAUHUFFGUEUBUCUIUGFGHUBUCUD $.
+  $}
+
+  ${
+    rspprmulc1.k $e |- K = ( RSpan ` R ) $.
+    rspprmulc1.b $e |- B = ( Base ` R ) $.
+    rspprmulc1.p $e |- .+ = ( +g ` R ) $.
+    rspprmulc1.t $e |- .x. = ( .r ` R ) $.
+    rspprmulc1.c $e |- ( ph -> R e. CRing ) $.
+    rspprmulc1.x $e |- ( ph -> X e. B ) $.
+    rspprmulc1.y $e |- ( ph -> Y e. B ) $.
+    rspprmulc1.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ring, adding a multiple of the second element of a
+       pair to the first does not change the span.  Ported from theorem
+       "Ideal.span__pair__add__right__mul" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmulc1 $p |- ( ph -> ( K ` { ( X .+ ( Y .x. Z ) ) , Y } ) = ( K ` {
+        X , Y } ) ) $=
+      ( co cpr wcel cfv ccrg wceq crngcom syl3anc oveq2d preq1d fveq2d crngring
+      crg syl rspprmul1 eqtrd ) AGHIERZCRZHSZFUAGIHERZCRZHSZFUAGHSFUAAUPUSFAUOU
+      RHAUNUQGCADUBTZHBTIBTUNUQUCNPQBDEHIKMUDUEUFUGUHABCDEFGHIJKLMAUTDUJTNDUIUK
+      OPQULUM $.
+  $}
+
+  ${
+    rspprmulc2.k $e |- K = ( RSpan ` R ) $.
+    rspprmulc2.b $e |- B = ( Base ` R ) $.
+    rspprmulc2.p $e |- .+ = ( +g ` R ) $.
+    rspprmulc2.t $e |- .x. = ( .r ` R ) $.
+    rspprmulc2.c $e |- ( ph -> R e. CRing ) $.
+    rspprmulc2.x $e |- ( ph -> X e. B ) $.
+    rspprmulc2.y $e |- ( ph -> Y e. B ) $.
+    rspprmulc2.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ring, adding a multiple of the first element of a
+       pair to the second does not change the span.  Ported from theorem
+       "Ideal.span__pair__add__left__mul" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmulc2 $p |- ( ph -> ( K ` { X , ( Y .+ ( X .x. Z ) ) } ) = ( K ` {
+        X , Y } ) ) $=
+      ( co cpr wcel cfv ccrg wceq crngcom syl3anc oveq2d preq2d fveq2d crngring
+      crg syl rspprmul2 eqtrd ) AGHGIERZCRZSZFUAGHIGERZCRZSZFUAGHSFUAAUPUSFAUOU
+      RGAUNUQHCADUBTZGBTIBTUNUQUCNOQBDEGIKMUDUEUFUGUHABCDEFGHIJKLMAUTDUJTNDUIUK
+      OPQULUM $.
+  $}
+
+  ${
+    rspprmulc3.k $e |- K = ( RSpan ` R ) $.
+    rspprmulc3.b $e |- B = ( Base ` R ) $.
+    rspprmulc3.p $e |- .+ = ( +g ` R ) $.
+    rspprmulc3.t $e |- .x. = ( .r ` R ) $.
+    rspprmulc3.c $e |- ( ph -> R e. CRing ) $.
+    rspprmulc3.x $e |- ( ph -> X e. B ) $.
+    rspprmulc3.y $e |- ( ph -> Y e. B ) $.
+    rspprmulc3.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ring, adding a multiple of the second element of a
+       pair to the first, on the left, does not change the span.  Ported from
+       theorem "Ideal.span__pair__right__mul__add" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmulc3 $p |- ( ph -> ( K ` { ( ( Y .x. Z ) .+ X ) , Y } ) = ( K ` {
+        X , Y } ) ) $=
+      ( co cpr wcel cfv ccrg wceq crngcom syl3anc oveq1d preq1d fveq2d crngring
+      crg syl rspprmul3 eqtrd ) AHIERZGCRZHSZFUAIHERZGCRZHSZFUAGHSFUAAUPUSFAUOU
+      RHAUNUQGCADUBTZHBTIBTUNUQUCNPQBDEHIKMUDUEUFUGUHABCDEFGHIJKLMAUTDUJTNDUIUK
+      OPQULUM $.
+  $}
+
+  ${
+    rspprmulc4.k $e |- K = ( RSpan ` R ) $.
+    rspprmulc4.b $e |- B = ( Base ` R ) $.
+    rspprmulc4.p $e |- .+ = ( +g ` R ) $.
+    rspprmulc4.t $e |- .x. = ( .r ` R ) $.
+    rspprmulc4.c $e |- ( ph -> R e. CRing ) $.
+    rspprmulc4.x $e |- ( ph -> X e. B ) $.
+    rspprmulc4.y $e |- ( ph -> Y e. B ) $.
+    rspprmulc4.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ring, adding a multiple of the first element of a
+       pair to the second, on the left, does not change the span.  Ported from
+       theorem "Ideal.span__pair__left__mul__add" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmulc4 $p |- ( ph -> ( K ` { X , ( ( X .x. Z ) .+ Y ) } ) = ( K ` {
+        X , Y } ) ) $=
+      ( co cpr wcel cfv ccrg wceq crngcom syl3anc oveq1d preq2d fveq2d crngring
+      crg syl rspprmul4 eqtrd ) AGGIERZHCRZSZFUAGIGERZHCRZSZFUAGHSFUAAUPUSFAUOU
+      RGAUNUQHCADUBTZGBTIBTUNUQUCNOQBDEGIKMUDUEUFUGUHABCDEFGHIJKLMAUTDUJTNDUIUK
+      OPQULUM $.
+  $}
+
+  ${
+    rspprmsub1.k $e |- K = ( RSpan ` R ) $.
+    rspprmsub1.b $e |- B = ( Base ` R ) $.
+    rspprmsub1.p $e |- .+ = ( +g ` R ) $.
+    rspprmsub1.t $e |- .x. = ( .r ` R ) $.
+    rspprmsub1.m $e |- .- = ( -g ` R ) $.
+    rspprmsub1.n $e |- N = ( invg ` R ) $.
+    rspprmsub1.r $e |- ( ph -> R e. Ring ) $.
+    rspprmsub1.x $e |- ( ph -> X e. B ) $.
+    rspprmsub1.y $e |- ( ph -> Y e. B ) $.
+    rspprmsub1.z $e |- ( ph -> Z e. B ) $.
+    $( Subtracting a left multiple of the second element of a pair from the
+       first does not change the span.  Compare ~ rspprmul1 .  Ported from
+       theorem "Ideal.span__pair__sub__mul__right" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmsub1 $p |- ( ph -> ( K ` { ( X .- ( Z .x. Y ) ) , Y } ) = ( K ` {
+        X , Y } ) ) $=
+      ( cpr cfv wcel wceq crg ringcl syl3anc grpsubval syl2anc ringmneg1 oveq2d
+      co eqtr4d preq1d fveq2d cgrp ringgrp syl grpinvcl rspprmul1 eqtrd ) AIKJE
+      UMZGUMZJUBZFUCIKHUCZJEUMZCUMZJUBZFUCIJUBFUCAVEVIFAVDVHJAVDIVCHUCZCUMZVHAI
+      BUDVCBUDZVDVKUESADUFUDZKBUDZJBUDVLRUATBDEKJMOUGUHBCDHGIVCMNQPUIUJAVGVJICA
+      BDEHKJMOQRUATUKULUNUOUPABCDEFIJVFLMNORSTADUQUDZVNVFBUDAVMVORDURUSUABDHKMQ
+      UTUJVAVB $.
+  $}
+
+  ${
+    rspprmsub2.k $e |- K = ( RSpan ` R ) $.
+    rspprmsub2.b $e |- B = ( Base ` R ) $.
+    rspprmsub2.p $e |- .+ = ( +g ` R ) $.
+    rspprmsub2.t $e |- .x. = ( .r ` R ) $.
+    rspprmsub2.m $e |- .- = ( -g ` R ) $.
+    rspprmsub2.n $e |- N = ( invg ` R ) $.
+    rspprmsub2.r $e |- ( ph -> R e. Ring ) $.
+    rspprmsub2.x $e |- ( ph -> X e. B ) $.
+    rspprmsub2.y $e |- ( ph -> Y e. B ) $.
+    rspprmsub2.z $e |- ( ph -> Z e. B ) $.
+    $( Subtracting a left multiple of the first element of a pair from the
+       second does not change the span.  Compare ~ rspprmsub1 .  Ported from
+       theorem "Ideal.span__pair__sub__mul__left" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmsub2 $p |- ( ph -> ( K ` { X , ( Y .- ( Z .x. X ) ) } ) = ( K ` {
+        X , Y } ) ) $=
+      ( co cpr cfv rspprmsub1 prcom fveq2i 3eqtr4g ) AJKIEUBGUBZIUCZFUDJIUCZFUD
+      IUIUCZFUDIJUCZFUDABCDEFGHJIKLMNOPQRTSUAUEULUJFIUIUFUGUMUKFIJUFUGUH $.
+  $}
+
+  ${
+    rspprmsubc1.k $e |- K = ( RSpan ` R ) $.
+    rspprmsubc1.b $e |- B = ( Base ` R ) $.
+    rspprmsubc1.p $e |- .+ = ( +g ` R ) $.
+    rspprmsubc1.t $e |- .x. = ( .r ` R ) $.
+    rspprmsubc1.m $e |- .- = ( -g ` R ) $.
+    rspprmsubc1.n $e |- N = ( invg ` R ) $.
+    rspprmsubc1.c $e |- ( ph -> R e. CRing ) $.
+    rspprmsubc1.x $e |- ( ph -> X e. B ) $.
+    rspprmsubc1.y $e |- ( ph -> Y e. B ) $.
+    rspprmsubc1.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ring, subtracting a multiple of the second element
+       of a pair from the first does not change the span.  Ported from theorem
+       "Ideal.span__pair__sub__right__mul" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmsubc1 $p |- ( ph -> ( K ` { ( X .- ( Y .x. Z ) ) , Y } ) = ( K `
+        { X , Y } ) ) $=
+      ( co cpr cfv ccrg wcel wceq crngcom syl3anc oveq2d preq1d fveq2d crngring
+      crg syl rspprmsub1 eqtrd ) AIJKEUBZGUBZJUCZFUDIKJEUBZGUBZJUCZFUDIJUCFUDAU
+      TVCFAUSVBJAURVAIGADUEUFZJBUFKBUFURVAUGRTUABDEJKMOUHUIUJUKULABCDEFGHIJKLMN
+      OPQAVDDUNUFRDUMUOSTUAUPUQ $.
+  $}
+
+  ${
+    rspprmsubc2.k $e |- K = ( RSpan ` R ) $.
+    rspprmsubc2.b $e |- B = ( Base ` R ) $.
+    rspprmsubc2.p $e |- .+ = ( +g ` R ) $.
+    rspprmsubc2.t $e |- .x. = ( .r ` R ) $.
+    rspprmsubc2.m $e |- .- = ( -g ` R ) $.
+    rspprmsubc2.n $e |- N = ( invg ` R ) $.
+    rspprmsubc2.c $e |- ( ph -> R e. CRing ) $.
+    rspprmsubc2.x $e |- ( ph -> X e. B ) $.
+    rspprmsubc2.y $e |- ( ph -> Y e. B ) $.
+    rspprmsubc2.z $e |- ( ph -> Z e. B ) $.
+    $( In a commutative ring, subtracting a multiple of the first element of
+       a pair from the second does not change the span.  Ported from theorem
+       "Ideal.span__pair__sub__left__mul" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspprmsubc2 $p |- ( ph -> ( K ` { X , ( Y .- ( X .x. Z ) ) } ) = ( K `
+        { X , Y } ) ) $=
+      ( co cpr cfv ccrg wcel wceq crngcom syl3anc oveq2d preq2d fveq2d crngring
+      crg syl rspprmsub2 eqtrd ) AIJIKEUBZGUBZUCZFUDIJKIEUBZGUBZUCZFUDIJUCFUDAU
+      TVCFAUSVBIAURVAJGADUEUFZIBUFKBUFURVAUGRSUABDEIKMOUHUIUJUKULABCDEFGHIJKLMN
+      OPQAVDDUNUFRDUMUOSTUAUPUQ $.
+  $}
+
+  ${
+    rspunneg.k $e |- K = ( RSpan ` R ) $.
+    rspunneg.b $e |- B = ( Base ` R ) $.
+    rspunneg.n $e |- N = ( invg ` R ) $.
+    rspunneg.r $e |- ( ph -> R e. Ring ) $.
+    rspunneg.x $e |- ( ph -> X e. B ) $.
+    rspunneg.g $e |- ( ph -> G C_ B ) $.
+    $( Negating an element added to a set does not change the span.  Compare
+       ~ rspsnneg and ~ rspprneg .  Ported from theorem
+       "Ideal.span__insert__neg" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspunneg $p |- ( ph -> ( K ` ( { ( N ` X ) } u. G ) ) = ( K ` ( { X }
+        u. G ) ) ) $=
+      ( cfv csn cun wcel wss wceq syl crglmod crg rlmlmod cgrp ringgrp grpinvcl
+      clmod syl2anc snssd rlmbas eqtri crsp clspn rspval lspun syl3anc rspsnneg
+      cbs uneq1d fveq2d eqtrd eqtr4d ) AGFNZOZDPENZGOZENZDENZPZENZVFDPENZAVEVDE
+      NZVHPZENZVJACUANZUGQZVDBRDBRZVEVNSACUBQZVPKCUCTZAVCBACUDQZGBQZVCBQAVRVTKC
+      UETLBCFGIJUFUHUIMVDDEBVOBCURNVOURNICUJUKZECULNVOUMNHCUNUKZUOUPAVMVIEAVLVG
+      VHAVRWAVLVGSKLBCEFGHIJUQUHUSUTVAAVPVFBRVQVKVJSVSAGBLUIMVFDEBVOWBWCUOUPVB
+      $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

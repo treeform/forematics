@@ -5,6 +5,7 @@
   const {sections, labels, kinds, uses, axioms} = treeData;
   const $ = id => document.getElementById(id);
   const canvas = $("tree"), ctx = canvas.getContext("2d");
+  const landing = !!$("browse");
   const {sin, cos, PI, sqrt, min, max, abs, hypot} = Math;
   const tau = 2 * PI;
   const clamp = (x, a, b) => min(b, max(a, x));
@@ -371,19 +372,29 @@
   }
 
   const origin = point(720,455);
-  let stretch = 1;
+  let stretch = 1, centerY;
   let focus = origin, zoom = 1, fit, width, height, dpr, scale;
   let hover, pinned, animation, growth, frame, dirty = true;
-  const screen = p => point(width/2+(p.x-focus.x)*scale,height/2+(p.y-focus.y)*scale*stretch);
-  const world = p => point(focus.x+(p.x-width/2)/scale,focus.y+(p.y-height/2)/(scale*stretch));
+  const screen = p => point(width/2+(p.x-focus.x)*scale,centerY+(p.y-focus.y)*scale*stretch);
+  const world = p => point(focus.x+(p.x-width/2)/scale,focus.y+(p.y-centerY)/(scale*stretch));
   const visible = (p,r=0) => p.x+r>=0 && p.x-r<=width && p.y+r>=0 && p.y-r<=height;
   const scene = document.createElement("canvas");
   const pen = scene.getContext("2d");
   // Paint grain after the overlapping strokes of wood, before foliage.
   const order = layer => layer>=300 ? 145 : layer;
   const art = [...layers].sort((a,b)=>order(a[0])-order(b[0]));
-  function aspect() {
-    return 1 + clamp(2-zoom,0,1)*clamp(height/width-.85,0,.6);
+  function updateView() {
+    // On narrow screens leave room for the title above the crown and
+    // the legend below the roots. Zoomed diagrams use the whole canvas.
+    const overview=clamp(2-zoom,0,1);
+    let ratio=1+clamp(height/width-.85,0,.6);
+    centerY=height/2;
+    if (landing && width<=680 && height>460) {
+      centerY+=overview*46;
+      ratio=min(ratio,(height-270)/(fit*910));
+    }
+    scale=zoom*fit;
+    stretch=1+overview*(ratio-1);
   }
   function resize() {
     width = canvas.clientWidth;
@@ -392,8 +403,7 @@
     scene.width = canvas.width = Math.round(width*dpr);
     scene.height = canvas.height = Math.round(height*dpr);
     fit = min(width/1410,height/940);
-    stretch = aspect();
-    scale = zoom*fit;
+    updateView();
     ctx.setTransform(dpr,0,0,dpr,0,0);
     invalidate();
   }
@@ -401,7 +411,7 @@
     pen.resetTransform();
     pen.clearRect(0,0,scene.width,scene.height);
     if (zoom>2 && scale>=6.6) { dirty = false; return; }
-    pen.setTransform(dpr*scale,0,0,dpr*scale*stretch,dpr*(width/2-focus.x*scale),dpr*(height/2-focus.y*scale*stretch));
+    pen.setTransform(dpr*scale,0,0,dpr*scale*stretch,dpr*(width/2-focus.x*scale),dpr*(centerY-focus.y*scale*stretch));
     pen.lineCap = "round";
     if (scale<4 && stretch<1.2) {
       pen.strokeStyle="#92794d44";
@@ -827,9 +837,9 @@
   const reduced=matchMedia("(prefers-reduced-motion: reduce)");
   function move(center,z) {
     zoom=clamp(z,1,1600);
-    scale=fit*zoom;
-    stretch=aspect();
+    updateView();
     focus=zoom===1?origin:point(clamp(center.x,110,1330),clamp(center.y,10,900));
+    canvas.classList.toggle("magnified",zoom>1.22);
     $("zoom").textContent=Math.round(zoom*100)+"%";
     invalidate();
   }
@@ -923,14 +933,27 @@
     }
     animation=requestAnimationFrame(tick);
   };
+  if (landing) {
+    $("hint").firstChild.textContent="Ctrl + scroll to zoom ";
+    $("zoom-help").textContent="Pinch or hold Ctrl while scrolling to zoom. Scroll down for the Proof Explorer.";
+    $("guide-contents").onclick=()=>$("guide").close();
+    window.addEventListener("scroll",()=>{
+      if (hover) inspect();
+    },{passive:true});
+  }
+  // The homepage scrolls normally. The standalone viewer owns the wheel.
   canvas.addEventListener("wheel",e=>{
+    if (landing && !e.ctrlKey && !e.metaKey) return;
     e.preventDefault();
     const speed=e.ctrlKey ? .012 : e.deltaMode ? .06 : .002;
-    zoomAt(point(e.clientX,e.clientY),Math.exp(clamp(-e.deltaY*speed,-.65,.65)));
+    zoomAt(xy(e),Math.exp(clamp(-e.deltaY*speed,-.65,.65)));
   },{passive:false});
   const pointers=new Map();
   let anchor, dragged;
-  const xy = e => point(e.clientX,e.clientY);
+  function xy(e) {
+    const bounds=canvas.getBoundingClientRect();
+    return point(e.clientX-bounds.left,e.clientY-bounds.top);
+  }
   canvas.onpointerdown=e=>{
     if (e.button!==0) return;
     canvas.setPointerCapture(e.pointerId);
@@ -941,6 +964,11 @@
   };
   canvas.onpointermove=e=>{
     const p=xy(e), prev=pointers.get(e.pointerId);
+    // Let the browser handle vertical swipes on the full tree.
+    if (prev && landing && pointers.size===1 && e.pointerType==="touch" && zoom<=1.22) {
+      if (dist(p,anchor)>6) dragged=true;
+      return;
+    }
     if (!prev) {
       if (!animation && results.hidden && e.pointerType!=="touch") inspect(getHit(p),p);
       return;
@@ -1031,6 +1059,8 @@
   });
   document.addEventListener("keydown",e=>{
     if ($("guide").open || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (landing && (e.target.closest("main") ||
+        (e.target!==query && (window.scrollY>8 || (e.key.startsWith("Arrow") && e.target!==canvas))))) return;
     if (e.key==="Escape") {
       if (!results.hidden) closeSearch();
       else home();

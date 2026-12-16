@@ -4,14 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Tree of Mathematics · Forematics</title>
+<!-- catalogue styles -->
 <link rel="stylesheet" href="tree.css">
 <script defer src="tree-index.js"></script>
 <script defer src="tree.js"></script>
 </head>
 <body>
+<section id="tree-view" aria-label="Interactive tree of mathematics">
 <canvas id="tree" tabindex="0" aria-label="Tree of Mathematics. Use arrow keys to move, plus and minus to zoom, and Home to fit. Use search to reach any statement."></canvas>
 <div id="masthead">
-  <a class="brand" href="index.html" title="Proof Explorer contents">
+  <a class="brand" href="index.html#main" title="Proof Explorer contents">
     <svg viewBox="0 0 28 30" aria-hidden="true"><path d="M14 27V7m0 14L5 12m9 5 9-9m-9 17 8-6M14 14 8 7"/><g><path d="M14 11Q9 6 14 1Q19 6 14 11M7 10Q2 9 2 3Q8 4 7 10M18 13Q18 5 26 4Q26 11 18 13M10 18Q2 19 1 12Q8 11 10 18M18 22Q18 15 27 15Q25 22 18 22"/></g></svg>
     Forematics
   </a>
@@ -57,10 +59,13 @@
   <p>Start among the roots. Each red seed is an axiom in the database. Hover to read it, or click to open its statement.</p>
   <p>The limbs group related subjects. Each leaf cluster is a section. Click a branch name to move closer, then choose a section to see its statements. Gold stars mark selected theorems.</p>
   <p>Hover over a section to trace its strongest sources. At close range the lines connect a proof to statements it uses. The branches are an illustration, while these links come from verified proof steps.</p>
-  <p>Drag to explore and use the wheel or pinch to zoom. On a touch screen, tap once to inspect a statement and again to open it.</p>
+  <p>Drag to explore. <span id="zoom-help">Use the wheel or pinch to zoom.</span> On a touch screen, tap once to inspect a statement and again to open it.</p>
   <p>Press <kbd>/</kbd> to search, <kbd>+</kbd> or <kbd>−</kbd> to zoom, and <kbd>Home</kbd> to return. Use the arrow keys to pan.</p>
-  <a href="index.html">Browse the Proof Explorer ↗</a>
+  <a id="guide-contents" href="index.html#main">Browse the Proof Explorer ↗</a>
 </dialog>
-<noscript>This tree needs JavaScript. <a href="index.html">Browse the proof sections</a>.</noscript>
+<noscript>This tree needs JavaScript. <a href="index.html#main">Browse the proof sections</a>.</noscript>
+<!-- browse -->
+</section>
+<!-- catalogue -->
 </body>
 </html>

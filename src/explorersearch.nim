@@ -20,13 +20,13 @@ proc writeSearch*(outDir: string, entries: seq[Assertion], ctx: FormatContext) =
   writeFile(outDir / "search.js", searchJs)
   let body = """
 <h1>Search</h1>
-<p class="search-contents"><a href="index.html">Contents</a></p>
+<p class="search-contents"><a href="index.html#main">Contents</a></p>
 <form class="search-form label-search" action="search.html" role="search">
   <label for="query">Find a statement by label or description</label>
   <input type="search" id="query" name="q" placeholder="e.g. ax-mp or modus ponens" autocomplete="off">
   <button type="submit">Search</button>
 </form>
-<noscript><p>Enable JavaScript to search, or <a href="index.html">browse the sections</a>.</p></noscript>
+<noscript><p>Enable JavaScript to search, or <a href="index.html#main">browse the sections</a>.</p></noscript>
 <p class="search-status" role="status"></p>
 <ol class="search-results"></ol>
 <button type="button" id="more-results" hidden>Show more results</button>

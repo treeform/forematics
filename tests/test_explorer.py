@@ -120,7 +120,14 @@ class ExplorerTest(unittest.TestCase):
         self.assertEqual(len([name for name in pages if name.startswith("th")]), 111)
         contents = pages["index.html"]
         self.assertIn("tree.html", contents.links)
-        self.assertTrue({"tree-index.js", "tree.js", "tree.css"} <= set(pages["tree.html"].links))
+        for page in (contents, pages["tree.html"]):
+            self.assertIn("tree", page.ids)
+            self.assertEqual(page.tags.count("canvas"), 1)
+            self.assertTrue({"tree-index.js", "tree.js", "tree.css"} <= set(page.links))
+        self.assertLess(contents.tags.index("canvas"), contents.tags.index("main"))
+        self.assertTrue({"main", "contents", "catalogue-query"} <= contents.ids)
+        self.assertTrue({"#main", "explorer.css", "search.html"} <= set(contents.links))
+        self.assertNotIn("catalogue-query", pages["tree.html"].ids)
         for start, end in ranges:
             filename = f"section{start}.html"
             with self.subTest(section=filename):

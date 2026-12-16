@@ -1,6 +1,6 @@
 ## The contents and section documents of the static proof explorer.
 import std/[os, strutils]
-import explorerformat, explorerlayout, explorermodel
+import explorerformat, explorerlayout, explorermodel, explorertree
 
 proc displayNumber(n: int): string = insertSep($n, ',')
 
@@ -139,8 +139,7 @@ proc sectionPage(entries: seq[Assertion], sections: seq[Section], i: int,
 
 proc writeCatalogue*(outDir: string, entries: seq[Assertion], ctx: FormatContext,
                      sections: seq[Section]) =
-  writeFile(outDir / "index.html", wrapPage("Proof Explorer", "contents",
-    contentsPage(entries.len, sections)))
+  writeFile(outDir / "index.html", treeHome(contentsPage(entries.len, sections)))
   for i, section in sections:
     writeFile(outDir / sectionFile(section), wrapPage(displayHeading(section.heading), "catalogue",
       sectionPage(entries, sections, i, ctx)))

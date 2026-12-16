@@ -8,6 +8,19 @@ const
   treeCss = staticRead("tree.css")
   treeJs = staticRead("tree.js")
 
+proc treeHome*(contents: string): string =
+  ## Use the same illustration on the landing page and in the standalone viewer.
+  ## Keep the catalogue in the document so old section fragments still work.
+  const browse = """
+<a id="browse" href="#main">Proof Explorer
+  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg>
+</a>"""
+  result = treeHtml
+    .replace("<!-- catalogue styles -->", """<link rel="stylesheet" href="explorer.css">""")
+    .replace("index.html#main", "#main")
+    .replace("<!-- browse -->", browse)
+    .replace("<!-- catalogue -->", """<main id="main" class="contents">""" & contents & "</main>")
+
 type TreeIndex* = object
   sections, axioms: JsonNode
   labels: seq[string]

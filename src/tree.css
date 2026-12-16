@@ -1,6 +1,6 @@
 @font-face{font-family:Book;src:url(et-book-roman.woff) format("woff")}
 @font-face{font-family:Book;src:url(et-book-italic.woff) format("woff");font-style:italic}
-:root {
+#tree-view {
   --ink:#262f24;
   --rust:#903d25;
   --paper:#f8f5eb;
@@ -11,23 +11,26 @@
 }
 * {box-sizing:border-box}
 [hidden] {display:none!important}
-body {
-  margin:0;
+body {margin:0}
+#tree-view {
+  position:relative;
+  height:100dvh;
+  isolation:isolate;
   overflow:hidden;
   background:radial-gradient(ellipse at 50% 47%,#fcfaf1 15%,#f7f4e9 69%,#efeada 110%);
   color:var(--ink);
   font:14px/1.4 var(--sans);
   user-select:none;
 }
-canvas {display:block;width:100vw;height:100dvh;touch-action:none;cursor:grab;outline:none}
-button,input,a {font:inherit;color:inherit}
-button,input {border:none;background:none;padding:0}
+canvas {display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline:none}
+:where(#tree-view) :is(button,input,a) {font:inherit;color:inherit}
+:where(#tree-view) :is(button,input) {border:none;background:none;padding:0}
 button {cursor:pointer}
-button:hover, a:hover {color:var(--rust)}
-:focus-visible {outline:2px solid #967542;outline-offset:3px}
+#tree-view :is(button,a):hover {color:var(--rust)}
+#tree-view :focus-visible {outline:2px solid #967542;outline-offset:3px}
 svg {width:18px;height:18px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.45}
-a {text-underline-offset:3px;text-decoration-thickness:1px}
-#tools,#masthead,#location,#key,#controls,#tip {position:fixed}
+#tree-view a {text-underline-offset:3px;text-decoration-thickness:1px}
+#tools,#masthead,#location,#key,#controls,#tip {position:absolute}
 #masthead,#tools,#location {top:var(--gutter)}
 #masthead,#location,#key {left:var(--gutter)}
 #masthead,#key,#hint {pointer-events:none}
@@ -45,7 +48,7 @@ a {text-underline-offset:3px;text-decoration-thickness:1px}
 }
 .brand svg {height:29px;width:26px}
 .brand g {fill:currentColor;stroke:none}
-#masthead h1 {font:normal clamp(38px,min(4.6vw,7.15vh),88px)/.96 var(--book);letter-spacing:-.037em;margin:clamp(18px,3vh,38px) 0 14px}
+#masthead h1 {text-align:left;font:normal clamp(38px,min(4.6vw,7.15vh),88px)/.96 var(--book);letter-spacing:-.037em;margin:clamp(18px,3vh,38px) 0 14px}
 #counts,#hint {font:italic 18px/1.3 var(--book);color:#625f4f}
 .pill,.panel {
   background:#fbf9f0f5;
@@ -61,14 +64,14 @@ a {text-underline-offset:3px;text-decoration-thickness:1px}
   font-size:14px;
 }
 button.pill:hover, label.pill:focus-within {border-color:#967542;background:#fffdf6}
-#grow {margin-top:23px;gap:7px;padding:0 17px 0 13px;height:38px;color:#3d523e}
+#grow {white-space:nowrap;margin-top:23px;gap:7px;padding:0 17px 0 13px;height:38px;color:#3d523e}
 #grow svg {width:16px;stroke-width:1}
 #tools,#controls {right:var(--gutter);display:flex;align-items:center;gap:11px}
 #tools {z-index:2}
 #finder {position:relative}
 #finder label {padding:0 13px;gap:9px}
 #finder input {width:clamp(165px,13vw,240px);outline:none}
-input::placeholder {color:#645f52;opacity:1}
+#finder input::placeholder {color:#645f52;opacity:1}
 kbd {
   font:13px var(--sans);
   display:inline-block;
@@ -125,9 +128,33 @@ input:not(:placeholder-shown)+kbd {display:none}
 #guide button {float:right;font-size:29px}
 #guide p {margin:.7em 0}
 #guide a {font:14px var(--sans)}
-noscript {position:fixed;top:50%;left:10%}
+noscript {position:absolute;top:50%;left:10%}
+#tree-view:has(#browse) {height:100svh;box-shadow:inset 0 -1px #a2977338}
+#tree-view:has(#browse) canvas {height:calc(100% - 34px);touch-action:pan-y}
+#tree-view:has(#browse) canvas.magnified {touch-action:none}
+#browse {
+  position:absolute;
+  bottom:5px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:10px;
+  color:#49563f;
+  font:italic 19px/1.2 var(--book);
+  text-decoration:none;
+  white-space:nowrap;
+}
+#browse svg {width:16px;height:16px}
+#main.contents {padding-top:clamp(2rem,6vh,5rem)}
+#main.contents h1 {font-size:clamp(2rem,4vw,3rem)}
+@media (prefers-reduced-motion:no-preference) {
+  #browse svg {transition:transform .2s}
+  #browse:hover svg {transform:translateY(3px)}
+}
 @media (max-width:900px), (max-height:650px) {
-  :root {--gutter:18px}
+  #tree-view {--gutter:18px}
   #masthead h1 {font-size:clamp(30px,4.7vw,42px);margin:14px 0 9px}
   #counts {font-size:16px}
   #grow {margin-top:13px}
@@ -135,8 +162,12 @@ noscript {position:fixed;top:50%;left:10%}
   #key span {gap:6px}
 }
 @media (max-width:680px) {
+  #tree-view:has(#browse) canvas {height:calc(100% - 70px)}
+  #tree-view:has(#browse) :is(#controls,#key) {bottom:56px}
   .brand {font-size:10px;gap:6px}
   .brand svg {width:21px;height:24px}
+}
+@media (max-width:680px), (max-height:530px) {
   #tools {gap:6px}
   #tools .pill {height:35px}
   #help {width:35px}
@@ -145,6 +176,8 @@ noscript {position:fixed;top:50%;left:10%}
   #finder label {gap:0;padding:0 8px;cursor:pointer}
   #finder.expanded input {visibility:visible;width:calc(100vw - 128px);padding-left:8px}
   #results {right:-41px}
+}
+@media (max-width:680px) {
   #masthead h1 {font-size:clamp(31px,7.4vw,45px);line-height:1}
   #masthead h1 br {display:none}
   #grow {height:34px;font-size:13px}
@@ -158,13 +191,12 @@ noscript {position:fixed;top:50%;left:10%}
 }
 @media (max-height:530px) {
   #counts, #hint, #key {display:none}
+  #masthead {bottom:var(--gutter)}
+  #grow {position:absolute;left:0;bottom:0;margin-top:3px}
   #masthead h1 {font-size:26px}
-  #grow {margin-top:3px}
   #location {max-height:65vh;overflow:auto}
 }
-@media (min-width:681px) and (max-height:920px) and (max-aspect-ratio:17/10) {
-  #grow {position:fixed;left:var(--gutter);bottom:calc(var(--gutter) + 115px)}
-}
-@media (max-height:530px) and (min-width:681px) {
-  #grow {bottom:var(--gutter)}
+@media (min-width:681px) and (min-height:531px) and (max-height:920px) and (max-aspect-ratio:17/10) {
+  #masthead {bottom:var(--gutter)}
+  #grow {position:absolute;left:0;bottom:115px}
 }

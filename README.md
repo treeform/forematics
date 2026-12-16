@@ -17,7 +17,7 @@ nimble tree
 
 This builds the generator and verifies the current `mm/set.mm`. It writes the tree, its data and all linked proof pages together in `tmp/explorer/`, which Git ignores. Run the same command after adding theorems to refresh the edition.
 
-Open `tmp/explorer/tree.html` for the tree or `tmp/explorer/index.html` for the contents. Both work directly from disk, including label and description search. To choose another database or output directory, use `./forematics explore DATABASE.mm OUTPUT_DIR` after building with `nimble build -d:release`.
+Open `tmp/explorer/index.html` for the tree. Scroll down or choose **Proof Explorer** for the contents and statement search. Everything works directly from disk. To choose another database or output directory, use `./forematics explore DATABASE.mm OUTPUT_DIR` after building with `nimble build -d:release`.
 
 The contents group numbered sections by part and chapter. Each section has its own page, and its subsections appear as numbered headings on that page. For example, `tmp/explorer/section114.html` opens “1.2.4 Logical negation” in chapter 1.2, “Propositional calculus.” Each proof row links to its premises and the statement it applies. Hover over a row to compare it with the preceding row. Green marks added terms, and rose marks removed terms in the row above. Focusing a proof link with the keyboard also shows the comparison. For logical theorems in `set.mm`, the table shows the deduction steps. The verifier also checks the underlying syntax steps.
 
@@ -27,7 +27,7 @@ Run the explorer regression tests after building with `python3 tests/test_explor
 
 ### The Tree of Mathematics
 
-Choose **Watch it grow** to see the tree emerge from its axioms. Hover over a red seed to read the axiom and click to open its page. Gold stars mark landmark proofs. Scroll or pinch to zoom, drag to pan, or click a leaf cluster to unfold a section into individual statements. Press `/` to find a label such as `ax-mp` or `pythag`, and `Home` to return to the whole tree.
+Choose **Watch it grow** to see the tree emerge from its axioms. Hover over a red seed to read the axiom and click to open its page. Gold stars mark landmark proofs. Pinch or hold Ctrl while scrolling to zoom, drag to pan, or click a leaf cluster to unfold a section into individual statements. The standalone `tmp/explorer/tree.html` also zooms with the wheel alone. Press `/` to find a label such as `ax-mp` or `pythag`, and `Home` to return to the whole tree.
 
 The branches group subjects from the contents. Hovering over a section traces up to six other sections its proofs draw on most often. Each proof counts a reference once, even if it applies the same statement several times. Within a section, frequently cited statements sit near the center. Each proof shows one local connection when available. Hover over a proof to highlight its visible sources. These links come from the steps shown in the Proof Explorer.
 

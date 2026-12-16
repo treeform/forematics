@@ -287675,6 +287675,82 @@ $)
       VLIVQVSUNURABCDFGHVLIJKLUOUPUSVICUTOVNVMTVICVRVABCEVLGMVQJVBVCVD $.
   $}
 
+  ${
+    dvdsrexple2.b $e |- B = ( Base ` R ) $.
+    dvdsrexple2.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrexple2.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( In a commutative ring, if ` X ` divides ` Y ` , a power of ` X `
+       divides every higher power of ` Y ` .  Compare ~ dvdsrexple and ~
+       dvdsrexp2 .  Ported from theorem "pow__dvd__pow__of__dvd__of__le" in
+       Lean's Mathlib (Mathlib.Algebra.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrexple2 $p |- ( ( R e. CRing /\ X .|| Y /\ ( M e. NN0 /\ N e. NN0
+        /\ M <_ N ) ) -> ( M .^ X ) .|| ( N .^ Y ) ) $=
+      ( ccrg wcel wbr cn0 cle w3a co syl syl3anc crg simp1 crngring simp2 simp3
+      dvdsrcl dvdsrexple simp32 dvdsrexp2 dvdsrtr ) CLMZGHBNZEOMZFOMZEFPNZQZQZC
+      UAMZEGDRZFGDRZBNZUTFHDRZBNZUSVBBNUQUKURUKULUPUBZCUCSZUQURGAMZUPVAVEUQULVF
+      UKULUPUDZABCGHIJUFSUKULUPUEABCDEFGIJKUGTUQUKULUNVCVDVGUKULUMUNUOUHABCDFGH
+      IJKUITABCVBUSUTIJUJT $.
+  $}
+
+  ${
+    dvdsrexpselfb.b $e |- B = ( Base ` R ) $.
+    dvdsrexpselfb.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrexpselfb.u $e |- U = ( Unit ` R ) $.
+    dvdsrexpselfb.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( In a commutative ring, an element divides its ` N ` -th power iff ` N
+       ` is nonzero or the element is a unit.  Compare ~ dvdsrexpself .  Ported
+       from theorem "dvd__pow__self__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Units).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrexpselfb $p |- ( ( R e. CRing /\ X e. B /\ N e. NN0 ) -> ( X .|| (
+        N .^ X ) <-> ( N =/= 0 \/ X e. U ) ) ) $=
+      ( wcel cc0 wceq co wbr wb wa cfv syl ccrg cn0 w3a wne wo cur simpr simpl2
+      oveq1 cmgp mgpbas ringidval mulg0 eqtrd breq2d simpl1 crngunit bitr4d nne
+      eqid wn sylibr biorf bitrd crg cn crngring simpl3 neqned elnnne0 sylanbrc
+      dvdsrexpself syl3anc orc 2thd pm2.61dan ) CUALZGALZFUBLZUCZFMNZGFGEOZBPZF
+      MUDZGDLZUEZQVTWARZWCWEWFWGWCGCUFSZBPZWEWGWBWHGBWGWBMGEOZWHWGWAWBWJNVTWAUG
+      ZFMGEUITWGVRWJWHNVQVRVSWAUHAECUJSZGWHACWLWLUTZHUKCWHWLWMWHUTZULKUMTUNUOWG
+      VQWEWIQVQVRVSWAUPBCDWHGJWNIUQTURWGWDVAZWEWFQWGWAWOWKFMUSVBWDWEVCTVDVTWAVA
+      ZRZWCWFWQCVELZVRFVFLZWCWQVQWRVQVRVSWPUPCVGTVQVRVSWPUHWQVSWDWSVQVRVSWPVHWQ
+      FMVTWPUGVIZFVJVKABCEFGHIKVLVMWQWDWFWTWDWEVNTVOVP $.
+  $}
+
+  ${
+    $d z B $.
+    $d z O $.
+    $d z R $.
+    $d z X $.
+    $d z Y $.
+    $d z .x. $.
+    $d z .|| $.
+    opprdvds.b $e |- B = ( Base ` R ) $.
+    opprdvds.t $e |- .x. = ( .r ` R ) $.
+    opprdvds.o $e |- O = ( oppR ` R ) $.
+    opprdvds.do $e |- .|| = ( ||r ` O ) $.
+    $( Divisibility in the opposite ring is divisibility with the multiplier
+       on the right.  Here ` .|| ` , like every ` ||r ` relation, is Mathlib's
+       RightDvd, and the right side is Mathlib's Dvd in ` R ` .  Compare ~
+       dvdsr2 .  Ported from theorem "op__rightDvd__op__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opprdvds $p |- ( X e. B -> ( X .|| Y <-> E. z e. B ( X .x. z ) = Y ) )
+        $=
+      ( wcel wbr cv cmulr cfv co wceq wrex opprbas dvdsr2 opprmul eqeq1i rexbii
+      eqid bitrdi ) GBMGHCNAOZGFPQZRZHSZABTGUHERZHSZABTABCFUIGHBDFKIUALUIUFZUBU
+      KUMABUJULHBDUIEFUHGIJKUNUCUDUEUG $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

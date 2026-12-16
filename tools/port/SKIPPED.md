@@ -638,7 +638,7 @@ A left coset is written `( { X } .(+) S )` with the subgroup sum, a right coset
 | `rightRel_apply`, `rightRel_eq_top` | blocked | No right coset relation in set.mm. |
 | `normal_of_eq_cosets`, `normal_iff_eq_cosets` | ported | `lsmsnnsg`, `nsglsmsn` (converse of `lsmsncom`, through `isnsg` and `grpinvinv`). |
 | `le_sup_left`, `le_sup_right`, `sup_le`, `closure_le`, `subset_closure`, `closure_mono` | exists | `lsmub1`, `lsmub2`, `lsmlub`, and generic `mrcsscl`, `mrcssid`, `mrcss` with `subgacs` |
-| `mem_sup_of_normal_right`, `mul_normal`, `normal_mul` | hard | Need that a sum with a normal subgroup is a subgroup; `lsmsubg` only covers the centralizer case. |
+| `mem_sup_of_normal_right`, `mem_sup_of_normal_left`, `mul_normal`, `normal_mul` | ported | `lsmnsgmrcel`, `lsmnsgmrcel2`, `lsmnsgmrc2`, `lsmnsgmrc` (`agent_ghmlsm.py`): the sum with a normal subgroup is the preimage of an image under the quotient map. |
 | `conjugates_subset_normal`, `normalClosure` lemmas | blocked | No conjugacy class or normal closure notions. |
 | note | changed form | `eqgeqex` holds for any subgroup (Mathlib: normal). `lsmssmrc` is a set inclusion (Mathlib: per element). |
 
@@ -1205,6 +1205,44 @@ written `( F sSet <. X , Y >. )`.
 | `Setoid.comap`, `map`, `lift` lemmas, `IndexedPartition` | open / blocked | No lattice of equivalence relations in the main part. |
 | `Relation.comp_assoc`, inverse of a composite | exists | `coass`, `cnvco` |
 | `ReflTransGen`, `Function.iterate`, `Semiconj` | not examined | Iterates are mathbox-only. |
+
+## Subgroup closure, images of subgroups, quotient map (`Mathlib.Algebra.Group.Subgroup.Lattice`, `Map`, `Ker`, `Pointwise`, `GroupTheory.QuotientGroup.*`)
+
+Ported in `agent_mrcsubg.py` (anchor `ghmkerss`) and `agent_ghmlsm.py` (anchor
+`lsmsssubg`). The join of subgroups is `( K ` ( S u. T ) )` with `K` the
+subgroup closure; several image theorems hold for any subset and use the sum
+`.(+)` with the kernel.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Subgroup.closure_univ`, `closure_eq`, `closure_union`, `sup_eq_closure`, `closure_le`, `subset_closure` | exists | Generic `mrcid`, `mrcun`, `mrcssid`, `mrcsscl` with `subgacs`. |
+| `Subgroup.mem_bot`, `mem_inf`, `eq_top_iff'` | exists | Generic `elsn`, `elin`, `eqss`. |
+| `Subgroup.nontrivial_iff_exists_ne_one`, `bot_or_nontrivial` | covered | Ported as `subgne0`, `subg0or`. |
+| `Subgroup.closure_induction`, `closure_toSubmonoid`, `mem_closure_pair` | open | Not attempted. |
+| `Subgroup.map_comap_eq`, `map_le_range`, `map_top`, `map_inf_eq`, `map_le_iff_le_comap`, `MonoidHom.comap_ker` | exists | Generic `funimacnv`, `imassrn`, `imadmrn`, `imain`, `funimass3`, `imaco`. |
+| `Subgroup.map_le_map_iff'`, `comap_le_comap_of_le_range`, `comap_sup_eq`, `QuotientGroup.image_coe_inj` | open | Short consequences of the ported `ghmpreimaima`, `qusimapreima`. |
+| `QuotientGroup.quotientKerEquivRange` | exists | `gicqusker` |
+| `QuotientGroup.quotientInfEquivProdNormalQuotient`, `quotientQuotientEquivQuotient` | hard | Second and third isomorphism theorems: building the isomorphism is well over 60 steps. |
+| `QuotientGroup.comapMk'OrderIso` | exists in a mathbox | `nsgqusf1o`, `nsgmgc` |
+
+## Finite sums and products of complex numbers (`Mathlib.Algebra.BigOperators.*`, `Algebra.Order.BigOperators.*`)
+
+Ported in `agent_fsum.py` (anchor `fsumabs`) and `agent_fprod.py` (anchor
+`fprodle`, imports helpers from `agent_fsum.py`). Filters are written
+`{ x e. A | ps }` with a hypothesis `( x = k -> ( ps <-> ch ) )`, because
+`{ k e. A | ps }` clashes with the `$d k A` of `sumeq2dv`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `sum_add_distrib`, `sum_sub_distrib`, `mul_sum`, `sum_div`, `sum_comm`, `sum_mul_sum` | exists | `fsumadd`, `fsumsub`, `fsummulc2`, `fsumdivc`, `fsumcom`, `fsum2mul` |
+| `sum_singleton`, `sum_pair`, `sum_union`, `sum_insert`, `sum_const`, `sum_subset` | exists | `sumsn`, `sumpr`, `fsumsplit`, `fsumsplitsn`, `fsumconst`, `fsumss` |
+| `sum_range_succ`, `sum_range_reflect`, `sum_range_id_mul_two`, `sum_range_sub`, `geom_sum_eq` | exists | `fsump1`, `fsumrev`, `arisum`, `telfsum`, `geoser` |
+| `sum_nonneg`, `sum_le_sum`, `sum_lt_sum_of_nonempty`, `single_le_sum`, `sum_eq_zero_iff_of_nonneg`, `abs_sum_le_sum_abs` | exists | `fsumge0`, `fsumle`, `fsumlt`, `fsumge1`, `fsum00`, `fsumabs` |
+| `prod_mul_distrib`, `prod_div_distrib`, `prod_const`, `prod_pow`, `prod_union`, `prod_insert`, `prod_nonneg`, `prod_le_prod₀` | exists | `fprodmul`, `fproddiv`, `fprodconst`, `fprodexp`, `fprodsplit`, `fprodsplitsn`, `fprodge0`, `fprodle` |
+| `sum_union_inter` | naming | Generated name with no literal use in Mathlib; the product form is `fprodunin`. |
+| `sum_nonpos`, `exists_pos_of_sum_zero_of_exists_nonzero`, `sum_lt_sum_of_subset`, `sum_mul_self_eq_zero_iff` | open | Possible with the ported `fsumlt2` and `fsum00`. |
+| `prod_filter`, `prod_ite`, `prod_filter_mul_prod_filter_not`, `prod_sdiff_eq_div`, `prod_lt_prod₀`, `prod_le_prod_of_subset_of_one_le₀` | open | Product forms of the ported sums. |
+| `prod_pow_eq_pow_sum`, `prod_range_div`, `prod_add`, `prod_one_add` | hard | Need induction over finite sets. |
 
 ## Areas nobody has looked at yet
 

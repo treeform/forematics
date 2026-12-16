@@ -242665,6 +242665,300 @@ $)
   $}
 
   ${
+    grp0eqinv.b $e |- B = ( Base ` G ) $.
+    grp0eqinv.z $e |- .0. = ( 0g ` G ) $.
+    grp0eqinv.n $e |- N = ( invg ` G ) $.
+    $( The identity of a group equals the inverse of an element iff the
+       element is the identity.  Ported from theorem "one__eq__inv" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grp0eqinv $p |- ( ( G e. Grp /\ X e. B ) -> ( .0. = ( N ` X ) <-> X =
+        .0. ) ) $=
+      ( cfv wceq cgrp wcel wa eqcom grpinveq0 bitrid ) EDCIZJQEJBKLDALMDEJEQNAB
+      CDEFGHOP $.
+  $}
+
+  ${
+    grpinvne0.b $e |- B = ( Base ` G ) $.
+    grpinvne0.z $e |- .0. = ( 0g ` G ) $.
+    grpinvne0.n $e |- N = ( invg ` G ) $.
+    $( The inverse of a group element differs from the identity iff the
+       element does.  Biconditional version of ~ grpinvnz .  Ported from
+       theorem "inv__ne__one" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpinvne0 $p |- ( ( G e. Grp /\ X e. B ) -> ( ( N ` X ) =/= .0. <-> X
+        =/= .0. ) ) $=
+      ( cgrp wcel wa cfv grpinveq0 necon3bid ) BIJDAJKDCLEDEABCDEFGHMN $.
+  $}
+
+  ${
+    grpconjeq0.b $e |- B = ( Base ` G ) $.
+    grpconjeq0.p $e |- .+ = ( +g ` G ) $.
+    grpconjeq0.z $e |- .0. = ( 0g ` G ) $.
+    grpconjeq0.n $e |- N = ( invg ` G ) $.
+    $( A conjugate of a group element is the identity iff the element is the
+       identity.  Ported from theorem "conj__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpconjeq0 $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( ( X .+ Y )
+        .+ ( N ` X ) ) = .0. <-> Y = .0. ) ) $=
+      ( cgrp wcel w3a co cfv wceq wb simp1 syl3anc simp2 grpmulinveq0 grpidrcan
+      simp3 grpcl bitrd ) CLMZEAMZFAMZNZEFBOZEDPBOGQZUKEQZFGQUJUGUKAMZUHULUMRUG
+      UHUISZUJUGUHUIUNUOUGUHUIUAZUGUHUIUDABCEFHIUETUPABCDUKEGHIJKUBTABCEGFHIJUC
+      UF $.
+  $}
+
+  ${
+    grpsubaddcanr.b $e |- B = ( Base ` G ) $.
+    grpsubaddcanr.p $e |- .+ = ( +g ` G ) $.
+    grpsubaddcanr.n $e |- N = ( invg ` G ) $.
+    grpsubaddcanr.m $e |- .- = ( -g ` G ) $.
+    $( Subtracting from a group element a sum that ends with it leaves the
+       inverse of the other summand.  Ported from theorem
+       "div__mul__cancel__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpsubaddcanr $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( X .- ( Y .+
+        X ) ) = ( N ` Y ) ) $=
+      ( cgrp wcel w3a co cfv wceq simp1 simp3 syl3anc grpinvsub grppncan fveq2d
+      simp2 grpcl eqtr3d ) CLMZFAMZGAMZNZGFBOZFDOZEPZFUKDOZGEPUJUGUKAMZUHUMUNQU
+      GUHUIRZUJUGUIUHUOUPUGUHUISZUGUHUIUDZABCGFHIUETURACDEUKFHKJUATUJULGEUJUGUI
+      UHULGQUPUQURABCDGFHIKUBTUCUF $.
+  $}
+
+  ${
+    grpaddinvaddcan.b $e |- B = ( Base ` G ) $.
+    grpaddinvaddcan.p $e |- .+ = ( +g ` G ) $.
+    grpaddinvaddcan.n $e |- N = ( invg ` G ) $.
+    $( Cancellation of a group element against its inverse in the middle of
+       a sum of two sums.  Ported from theorem "mul__mul__inv__mul__cancel" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpaddinvaddcan $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) )
+        -> ( ( X .+ Y ) .+ ( ( N ` Y ) .+ Z ) ) = ( X .+ Z ) ) $=
+      ( cgrp wcel w3a wa co cfv wceq simpl simpr1 syl3anc simpr2 syl2anc simpr3
+      grpinvcl grpcl grpass syl13anc grpasscan1 oveq2d eqtrd ) CKLZEALZFALZGALZ
+      MZNZEFBOFDPZGBOZBOZEFURBOZBOZEGBOUPUKULUMURALZUSVAQUKUORZUKULUMUNSUKULUMU
+      NUAZUPUKUQALZUNVBVCUPUKUMVEVCVDACDFHJUDUBUKULUMUNUCZABCUQGHIUETABCEFURHIU
+      FUGUPUTGEBUPUKUMUNUTGQVCVDVFABCDFGHIJUHTUIUJ $.
+  $}
+
+  ${
+    grpaddinvaddcan2.b $e |- B = ( Base ` G ) $.
+    grpaddinvaddcan2.p $e |- .+ = ( +g ` G ) $.
+    grpaddinvaddcan2.n $e |- N = ( invg ` G ) $.
+    $( Cancellation of the inverse of a group element against the element in
+       the middle of a sum of two sums.  Ported from theorem
+       "mul__inv__mul__mul__cancel" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpaddinvaddcan2 $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) )
+        -> ( ( X .+ ( N ` Y ) ) .+ ( Y .+ Z ) ) = ( X .+ Z ) ) $=
+      ( cgrp wcel w3a wa cfv co wceq simpl simpr1 syl3anc simpr2 syl2anc simpr3
+      grpinvcl grpcl grpass syl13anc grpinvmulcanl oveq2d eqtrd ) CKLZEALZFALZG
+      ALZMZNZEFDOZBPFGBPZBPZEUQURBPZBPZEGBPUPUKULUQALZURALZUSVAQUKUORZUKULUMUNS
+      UPUKUMVBVDUKULUMUNUAZACDFHJUDUBUPUKUMUNVCVDVEUKULUMUNUCZABCFGHIUETABCEUQU
+      RHIUFUGUPUTGEBUPUKUMUNUTGQVDVEVFABCDFGHIJUHTUIUJ $.
+  $}
+
+  ${
+    grpsubeqid.b $e |- B = ( Base ` G ) $.
+    grpsubeqid.p $e |- .+ = ( +g ` G ) $.
+    grpsubeqid.z $e |- .0. = ( 0g ` G ) $.
+    grpsubeqid.n $e |- N = ( invg ` G ) $.
+    grpsubeqid.m $e |- .- = ( -g ` G ) $.
+    $( Subtracting a group element leaves another element unchanged iff the
+       subtracted element is the identity.  Ported from theorem "div__eq__self"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpsubeqid $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .- Y ) = X
+        <-> Y = .0. ) ) $=
+      ( cgrp wcel w3a co wceq syl2anc wb cfv simp2 simp3 grpsubval eqeq1d simp1
+      grpinvcl grpidrcan syl3anc grpinveq0 3bitrd ) CNOZFAOZGAOZPZFGDQZFRFGEUAZ
+      BQZFRZUQHRZGHRZUOUPURFUOUMUNUPURRULUMUNUBZULUMUNUCZABCEDFGIJLMUDSUEUOULUM
+      UQAOZUSUTTULUMUNUFZVBUOULUNVDVEVCACEGILUGSABCFHUQIJKUHUIUOULUNUTVATVEVCAC
+      EGHIKLUJSUK $.
+  $}
+
+  ${
+    grpsubeqinv.b $e |- B = ( Base ` G ) $.
+    grpsubeqinv.p $e |- .+ = ( +g ` G ) $.
+    grpsubeqinv.z $e |- .0. = ( 0g ` G ) $.
+    grpsubeqinv.n $e |- N = ( invg ` G ) $.
+    grpsubeqinv.m $e |- .- = ( -g ` G ) $.
+    $( A group difference equals the inverse of the subtracted element iff
+       the first element is the identity.  Ported from theorem
+       "div__eq__inv__self" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpsubeqinv $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( X .- Y ) =
+        ( N ` Y ) <-> X = .0. ) ) $=
+      ( cgrp wcel w3a co cfv wceq syl2anc simp2 simp3 grpsubval eqeq1d wb simp1
+      grpinvcl grpidlcan syl3anc bitrd ) CNOZFAOZGAOZPZFGDQZGERZSFUPBQZUPSZFHSZ
+      UNUOUQUPUNULUMUOUQSUKULUMUAZUKULUMUBZABCEDFGIJLMUCTUDUNUKUPAOZULURUSUEUKU
+      LUMUFZUNUKUMVBVCVAACEGILUGTUTABCUPHFIJKUHUIUJ $.
+  $}
+
+  ${
+    grpsubeqadd.b $e |- B = ( Base ` G ) $.
+    grpsubeqadd.p $e |- .+ = ( +g ` G ) $.
+    grpsubeqadd.m $e |- .- = ( -g ` G ) $.
+    $( A group difference equals an element iff the first element is the sum
+       of that element and the subtracted one.  Version of ~ grpsubadd with the
+       second equation reversed.  Ported from theorem "div__eq__iff__eq__mul"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpsubeqadd $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        ( X .- Y ) = Z <-> X = ( Z .+ Y ) ) ) $=
+      ( cgrp wcel w3a wa co wceq grpsubadd eqcom bitrdi ) CKLEALFALGALMNEFDOGPG
+      FBOZEPETPABCDEFGHIJQTERS $.
+  $}
+
+  ${
+    grpeqsubadd.b $e |- B = ( Base ` G ) $.
+    grpeqsubadd.p $e |- .+ = ( +g ` G ) $.
+    grpeqsubadd.m $e |- .- = ( -g ` G ) $.
+    $( A group element equals a difference iff adding the subtracted element
+       to it gives the first element of the difference.  Ported from theorem
+       "eq__div__iff__mul__eq'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpeqsubadd $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        X = ( Y .- Z ) <-> ( X .+ Z ) = Y ) ) $=
+      ( co wceq cgrp wcel w3a wa eqcom wb simpl simpr2 simpr3 simpr1 grpsubadd
+      syl13anc bitrid ) EFGDKZLUFELZCMNZEANZFANZGANZOZPZEGBKFLZEUFQUMUHUJUKUIUG
+      UNRUHULSUHUIUJUKTUHUIUJUKUAUHUIUJUKUBABCDFGEHIJUCUDUE $.
+  $}
+
+  ${
+    grpinvsubl.b $e |- B = ( Base ` G ) $.
+    grpinvsubl.p $e |- .+ = ( +g ` G ) $.
+    grpinvsubl.n $e |- N = ( invg ` G ) $.
+    grpinvsubl.m $e |- .- = ( -g ` G ) $.
+    $( Subtracting a group element from the inverse of another gives the
+       inverse of their sum in the opposite order.  Ported from theorem
+       "inv__div__left" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    grpinvsubl $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( N ` X ) .- Y
+        ) = ( N ` ( Y .+ X ) ) ) $=
+      ( cgrp wcel w3a cfv co wceq simp1 simp2 syl2anc simp3 grpsubval grpinvadd
+      grpinvcl syl3anc eqtr4d ) CLMZFAMZGAMZNZFEOZGDPZUKGEOBPZGFBPEOZUJUKAMZUIU
+      LUMQUJUGUHUOUGUHUIRZUGUHUISZACEFHJUDTUGUHUIUAZABCEDUKGHIJKUBTUJUGUIUHUNUM
+      QUPURUQABCEGFHIJUCUEUF $.
+  $}
+
+  ${
+    grp0subsub.b $e |- B = ( Base ` G ) $.
+    grp0subsub.z $e |- .0. = ( 0g ` G ) $.
+    grp0subsub.m $e |- .- = ( -g ` G ) $.
+    $( Subtracting a group difference from the identity swaps the two
+       elements of the difference.  Ported from theorem "one__div__div" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grp0subsub $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( .0. .- ( X .-
+        Y ) ) = ( Y .- X ) ) $=
+      ( cgrp wcel w3a co cminusg cfv wceq simp1 grpsubcl eqid grpinvval2 eqtr3d
+      syl2anc grpinvsub ) BJKZDAKZEAKZLZDECMZBNOZOZFUHCMZEDCMUGUDUHAKUJUKPUDUEU
+      FQABCDEGIRABCUIUHFGIUISZHTUBABCUIDEGIULUCUA $.
+  $}
+
+  ${
+    grp0sub0sub.b $e |- B = ( Base ` G ) $.
+    grp0sub0sub.z $e |- .0. = ( 0g ` G ) $.
+    grp0sub0sub.m $e |- .- = ( -g ` G ) $.
+    $( Subtracting a group element from the identity twice gives the element
+       back.  Ported from theorem "one__div__one__div" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grp0sub0sub $p |- ( ( G e. Grp /\ X e. B ) -> ( .0. .- ( .0. .- X ) ) =
+        X ) $=
+      ( cgrp wcel wa cminusg cfv co eqid grpinvval2 oveq2d wceq simpl eqtr3d
+      grpinvcl syl2anc grpinvinv ) BIJZDAJZKZEDBLMZMZCNZEEDCNZCNDUFUHUJECABCUGD
+      EFHUGOZGPQUFUHUGMZUIDUFUDUHAJULUIRUDUESABUGDFUKUAABCUGUHEFHUKGPUBABUGDFUK
+      UCTT $.
+  $}
+
+  ${
+    grpsubsubadd.b $e |- B = ( Base ` G ) $.
+    grpsubsubadd.p $e |- .+ = ( +g ` G ) $.
+    grpsubsubadd.m $e |- .- = ( -g ` G ) $.
+    $( Subtracting a group difference adds its second element before
+       subtracting its first.  Compare ~ grpsubsub .  Ported from theorem
+       "div__div__eq__mul__div" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpsubsubadd $p |- ( ( G e. Grp /\ ( X e. B /\ Y e. B /\ Z e. B ) ) ->
+        ( X .- ( Y .- Z ) ) = ( ( X .+ Z ) .- Y ) ) $=
+      ( cgrp wcel w3a wa co grpsubsub wceq simpl simpr1 simpr3 simpr2 syl13anc
+      grpaddsubass eqtr4d ) CKLZEALZFALZGALZMZNZEFGDODOEGFDOBOZEGBOFDOZABCDEFGH
+      IJPUJUEUFUHUGULUKQUEUIRUEUFUGUHSUEUFUGUHTUEUFUGUHUAABCDEGFHIJUCUBUD $.
+  $}
+
+  ${
+    grpsubeqsubd.b $e |- B = ( Base ` G ) $.
+    grpsubeqsubd.m $e |- .- = ( -g ` G ) $.
+    grpsubeqsubd.1 $e |- ( ph -> G e. Grp ) $.
+    grpsubeqsubd.2 $e |- ( ph -> X e. B ) $.
+    grpsubeqsubd.3 $e |- ( ph -> Y e. B ) $.
+    grpsubeqsubd.4 $e |- ( ph -> Z e. B ) $.
+    grpsubeqsubd.5 $e |- ( ph -> W e. B ) $.
+    grpsubeqsubd.6 $e |- ( ph -> ( X .- Y ) = ( Z .- W ) ) $.
+    $( If two group differences are equal, the elements of the first are
+       equal iff the elements of the second are (deduction form).  Ported from
+       theorem "eq__iff__eq__of__div__eq__div" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    grpsubeqsubd $p |- ( ph -> ( X = Y <-> Z = W ) ) $=
+      ( wceq co wcel wb c0g cfv cgrp eqid grpsubeq0 syl3anc eqeq1d bitr3d bitrd
+      ) AFGQZHEDRZCUAUBZQZHEQZAFGDRZULQZUJUMACUCSZFBSGBSUPUJTKLMBCDFGULIULUDZJU
+      EUFAUOUKULPUGUHAUQHBSEBSUMUNTKNOBCDHEULIURJUEUFUI $.
+  $}
+
+  ${
     $d B a i l r u w x y z $.  $d G a i l r u w x y z $.
     $d .+ a i l r u w x y z $.
     dfgrp3.b $e |- B = ( Base ` G ) $.

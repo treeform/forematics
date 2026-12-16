@@ -73,6 +73,23 @@ tokens in a formula must be separated by spaces, exactly as in set.mm.
    to your theorem count, and both "forematics ok" lines. Any `LONG` line or
    markup warning must be fixed.
 
+## Proofs by induction
+
+`agent_mulg2.py` has the first inductions done with these tools; copy its
+helpers `render`, `has`, `eqsteps`, `subst`, `induct` and `dvs`.
+
+- Use `nn0indd`, whose conclusion is `( ( ph /\ A e. NN0 ) -> et )`. Take `ph`
+  to be the antecedent without the exponent, and finish by rebuilding `ph` and
+  applying `syl2anc`.
+- The four substitution hypotheses are mechanical: `( x = v -> t(x) = t(v) )`
+  built up with `oveq1d`, `oveq2d`, `oveq12d` and closed with `eqeq12d`, for
+  `v` equal to `0`, `y`, `( y + 1 )` and the final exponent.
+- In the step, the context is `( ( ph /\ y e. NN0 ) /\ th )`: `simpll` gives
+  `ph`, `simplr` gives `y e. NN0`, `simpr` gives the induction hypothesis.
+- Add `$d x y V $.` for every other variable `V` in the statement.
+- Prove the most general form once and derive the rest from it.
+- A step name must not equal a hypothesis short name.
+
 ## Rules
 
 - Do not edit `mm/set.mm` or the source of the repo. Do not commit or push.

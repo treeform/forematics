@@ -103,7 +103,9 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `div_mul_eq_div_div_swap` | reverse | Of `grpsubsub4`. |
 | `eq_of_one_div_eq_one_div` | reverse | One direction of the ported `grpsublcan`. |
 | `eq_iff_eq_of_mul_eq_mul`, `ne_iff_ne_of_mul_eq_mul` | ported for groups | `grpaddeqeqd`, `grpaddeqned`. Mathlib states them for cancellative commutative monoids. |
-| `pow_sub`, `inv_pow_sub`, `pow_natAbs_eq_one`, `one_div_pow`, `inv_pow`, `div_pow`, `pow_eq_pow_mod` | open | Group-multiple lemmas nobody has examined yet. |
+| `pow_sub`, `inv_pow`, `one_div_pow`, `div_pow` | exists | `mulgsubdir2` (also `mulgsubdir`), `mulginvcom`, `mulg0sub`, `mulgsubdi`. |
+| `pow_eq_pow_mod` | ported in part | `mndmulgmodid` for a positive modulus. Lean's `m % 0 = m` case has no match. |
+| `Commute.self_pow`, `Commute.pow_self`, `Commute.pow_pow_self` | exists | The ported `mndmulgaddcom`, `mndmulgcom`. |
 | `inv_bijective` | exists | `grpinvf1o` |
 | `inv_involutive`, `leftInverse_inv`, `rightInverse_inv`, `leftInverse_div_mul_left` and the other `leftInverse_*` | exists pointwise | `grpinvinv`, `grpnpcan`, `grppncan`, `grpasscan1`, `grpasscan2`. set.mm has no involution or left-inverse predicate; the ported `grpinvco` covers the composition form. |
 | cancel-monoid lemmas (`mul_eq_left` and friends) for monoids | blocked | No cancellative monoid class. Ported for groups instead. |
@@ -173,7 +175,7 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `inv_zpow'`, `mul_zpow_self` | reverse | Of `mulgneg2`, `mulgp1`. |
 | `zpow_natCast_sub_natCast` | reverse | An instance of `mulgsubdir`. |
 | `zpow_eq_zpow_emod`, `zpow_eq_zpow_emod'` | exists in part | `mulgmodid` covers a positive modulus. Lean's `emod` with zero or negative modulus has no direct match. |
-| `mul_pow_mul`, `pow_mul_pow_eq_one` | hard | Each needs induction on the exponent. |
+| `mul_pow_mul`, `pow_mul_pow_eq_one` | ported | `mndmulgaddmul`, `mndmulgaddeq0`, the first proofs by induction with these tools (see the guide). |
 | `zpow_induction_left`, `zpow_induction_right` | hard | Induction principles. |
 | `mul_left_iterate`, `mul_right_iterate`, `pow_iterate`, `zpow_iterate` | blocked | No function iteration notation in that section. |
 | `zpow_natCast`, `zpow_ofNat`, `zpow_negSucc` | not applicable | Coercion or definitional facts of Lean. |
@@ -190,10 +192,25 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `neg_mul_eq_neg_mul`, `neg_mul_eq_mul_neg`, `neg_eq_neg_one_mul` | reverse | Of the three rows above. |
 | `two_mul` | reverse | Of `ringo2times`. |
 | `mul_two`, `add_mul_self_eq`, `add_sq`, `sub_sq` and other square lemmas | blocked | Need the numeral 2 or powers in a ring, which this section of set.mm does not write that way. |
-| `mul_self_eq_mul_self_iff`, `mul_self_eq_one_iff` | blocked at that anchor | Need no zero divisors. `IDomn` is defined after the basic ring theorems, so they need a later insertion point. |
-| `succ_ne_self`, `pred_ne_self` | blocked at that anchor | Need a nonzero ring, defined later. |
 | `Commute.add_right`, `add_left`, `sub_right`, `sub_left`, `neg_right`, `neg_left`, `neg_one_left` | open | Left out as low value: set.mm proves the centralizer of an element is a subring. |
-| `vieta_formula_quadratic` | open | Not attempted. |
+
+## Domains and nonzero rings (`Mathlib.Algebra.GroupWithZero.Defs`, `GroupWithZero.Basic`, `Ring.Basic`, `Ring.Commute`)
+
+Ported after `idomringd`, which comes after `Domn`, `IDomn`, `NzRing` and `CRing`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `zero_eq_mul_self`, `zero_ne_mul_self`, `eq_zero_of_mul_self_eq_zero` | reverse | Of the ported `domnmsq0`, `domnmsqne0`. |
+| `left_eq_mul₀`, `right_eq_mul₀` | reverse | Of the ported `domnmuleql1`, `domnmuleqr1`. |
+| `mul_eq_zero`, `zero_eq_mul`, `mul_ne_zero`, `mul_eq_zero_iff_right` | exists / reverse | `domneq0`, `domnmuln0`, `domneq0r`. |
+| `mul_right_inj'`, `mul_left_inj'`, `mul_left_cancel₀`, `mul_right_cancel₀` | exists | `domnlcanb`, `domnrcanb`, `domnlcan`, `domnrcan`. |
+| `ne_zero_and_ne_zero_of_mul`, `left_ne_zero_of_mul`, `right_ne_zero_of_mul` | exists | `domnmuln0rd` (mathbox), or one direction of the ported `domnmulne0b`. |
+| `one_ne_zero`, `zero_ne_one` | exists / reverse | `nzrnz`. |
+| `neg_one_ne_zero` | exists | `nzrneg1ne0`, in a mathbox. |
+| `mul_left_comm`, `mul_right_comm`, `mul_mul_mul_comm` for a commutative ring | exists | `crng12d`, `crng32d`, `crng4`. |
+| `mul_pow` (commutative ring), `pow_succ` for ring powers | exists | Through `mulGrp`: `mulgnn0di` with `crngmgp`, and `mulgnn0p1`. No ring-specific copies. |
+| `neg_pow`, `neg_pow'` | hard | Need induction on the exponent; now feasible, see the guide. |
+| `neg_sq` | open | From `mulg2` through `mulGrp` plus `ringm2neg`. |
 
 ## Ring units and division (`Mathlib.Algebra.Group.Units.*`, `Mathlib.Algebra.Ring.Units`)
 
@@ -204,7 +221,8 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `Units.mul_inv_eq_one` | exists | `dvreq1` once division is unfolded. |
 | `eq_divp_iff_mul_eq` | reverse | Of the ported `dvreqmul`. |
 | `Units.inv_eq_of_mul_eq_one_left/right`, `Units.eq_inv_of_mul_eq_one_left/right` | reverse | One direction of the ported `unitlinveq`, `unitrinveq`. |
-| `Units.mul_inv_eq_mul_inv_iff`, `divp_mul_eq_mul_divp`, `divp_eq_divp_iff`, `divp_mul_divp`, `Units.divp_add_divp`, `Units.divp_sub_divp` | open | Need commutativity (`CRing`). `rdivmuldivd` covers one of them. |
+| `divp_mul_divp` | exists | `rdivmuldivd`. |
+| `Units.inv_mul_eq_inv_mul_iff` | open | Same proof shape as the ported `crngmulinveq`. |
 | division ring facts | see below | Ported as `drng...`; details in the division rings section. |
 | note | overlap | The ported `unitasscan2`, `unitasscan4` are `dvrcan1`, `dvrcan3` with division written as multiplying by the inverse. |
 
@@ -225,10 +243,13 @@ zero in names is written `<HTML>&#8320;</HTML>` in the set.mm comments.
 | `mul_inv_rev` (division ring) | exists | `drnginvmuld`, in a mathbox. |
 | `inv_eq_zero`, `zero_eq_inv`, `div_zero`, `div_self_eq_one₀`, `div_ne_zero_iff`, two-sided `div_eq_zero_iff` | blocked | Need `0⁻¹ = 0`. `div_eq_zero_iff` was ported as `drngdveq0` with the divisor assumed nonzero. |
 | `eq_div_iff`, `div_eq_iff_mul_eq`, `eq_div_iff_mul_eq` | reverse | Of the ported `drngdveq`. |
-| `mul_inv_eq_one₀`, `inv_mul_eq_one₀`, `mul_eq_one_iff_eq_inv₀`, `mul_eq_one_iff_inv_eq₀`, `eq_mul_inv_iff_mul_eq₀`, `eq_inv_mul_iff_mul_eq₀`, `div_left_inj₀` | open | Same pattern as the ported ones: `drngunit` plus `dvreq1`, `unitinvmuleq1`, `unitlinveq`, `unitrinveq`, `uniteqmulinv`, `uniteqinvmul`, `dvr11`. |
-| `mul_div_mul_right` | open | The unit version `dvrcan5` is in a mathbox, so it is not usable. Needs `b ≠ 0` as well in set.mm. |
-| `mul_one_div_cancel`, `one_div_mul_cancel`, `mul_mul_div`, `zero_div` | open | Easy from `dvrid`, `dvrcan3`, `ringinvdv`, `ringlz`. |
-| `div_div_cancel₀`, `mul_div_cancel_left₀`, `mul_div_mul_left`, `div_eq_div_iff`, `div_div_cancel_left₀` and the rest of the `CommGroupWithZero` section | open | Need commutativity, so they belong with `Field`, not `DivRing`. |
+| `zero_div`, `mul_div_mul_right`, `mul_div_mul_left`, `div_div_cancel₀` | ported with a hypothesis | `drng0dv`, `drngdvcan5`, `flddvcan5l`, `flddvdvcan`. Lean allows a zero divisor because `0⁻¹ = 0`; set.mm needs that element nonzero too. |
+| commutative division lemmas (`div_eq_div_iff`, `div_div`, `div_mul_div_comm`, `div_add_div`, `div_sub_div` and others) | ported for `Field` | Labels `fld…` in `agent_fld.py`. Several are the `CRing` unit versions with nonzero elements turned into units. |
+| `div_add_div_same` | exists | No longer in Mathlib; it was `add_div` reversed, which is `dvrdir`. |
+| `div_sub_div_same`, `add_div`, `sub_div` | exists / reverse | `dvrsubdir`, `dvrdir`. |
+| `mul_eq_mul_of_div_eq_div` | reverse | One direction of the ported `flddveqdv`. |
+| `div_div_div_cancel_left₀`, `div_mul_div_cancel₀'`, `inv_mul_eq_inv_mul_iff`, `div_eq_div_iff_div_eq_div'`, `div_helper`, `div_eq_div_of_div_eq_div` | open | Short proofs from the ported field lemmas. |
+| `mul_div_cancel_left_of_imp`, `mul_div_cancel_of_imp'` | blocked | The implication hypothesis exists only to cover a zero divisor. |
 
 ## Left modules and vector spaces (`Mathlib.Algebra.Module.Defs`, `Module.NatInt`, `GroupWithZero.Action.*`, `Group.Action.Defs`, `Module.Torsion.Free`)
 

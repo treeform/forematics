@@ -913,6 +913,23 @@ Ported in `agent_mattpos.py` (anchor `mattposm`), `agent_dmattpos.py` (anchor
 | `det_pow`, `transpose_pow`, `transpose_sum` | hard | Induction or sums over matrices. |
 | `det_neg_eq_smul`, `det_smul_of_tower`, right scalar multiplication | blocked | No counterpart for the actions involved. |
 
+## Module homomorphism kernels and ranges, linear independence (`Mathlib.Algebra.Module.Submodule.Ker`, `Range`, `Map`, `Equiv.*`, `LinearAlgebra.LinearIndependent.*`)
+
+Ported in `agent_lmhmk.py` (anchor `lmicsym`), `agent_lmhmlsm.py` (anchor
+`lsmssspx`) and `agent_lindn0.py` (anchor `lsslinds`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `LinearEquiv.trans`, `symm` | exists | `lmimco`, `lmictra`, `lmimcnv`, `lmicsym` |
+| `LinearEquiv.apply_symm_apply`, `symm_apply_apply` | exists | Generic `f1ocnvfv2`, `f1ocnvfv1` through `lmimf1o`. |
+| `LinearMap.mem_range`, `range_eq_top`, `range_comp`, `range_comp_le_range`, `range_id`, `map_le_range`, `Submodule.map_top`, `comap_top`, `map_comap_le`, `le_comap_map` | exists | Generic image and preimage lemmas. |
+| `LinearMap.disjoint_ker`, `Submodule.map_zero`, `map_inf` | open | Not attempted. |
+| `LinearMap.ker_neg`, `range_neg` | blocked | No natural notation for the negative of a homomorphism. |
+| `LinearIndependent.mono`, `map'`, `notMem_span` | exists | `lindsss`, `lindfres`, `lindfmm`, `lindsmm`, `lindfind2`, `lindsind2` |
+| `LinearIndepOn.singleton`, `linearIndepOn_singleton_iff` | exists in a mathbox | `lindssn`, `lbslsat` |
+| `Basis.span_eq`, `Basis.linearIndependent` | exists | `lbssp`, `lbslinds` |
+| `LinearIndepOn.zero_notMem_image`, `linearIndepOn_insert` and relatives | open | Not attempted. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

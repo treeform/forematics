@@ -1405,6 +1405,43 @@ mathbox.
 | `cos_one_le`, `sin_gt_sub_cube`, `mul_le_sin`, `abs_sin_sub_sin_le` | hard | Sharper series bounds, derivative or convexity arguments. |
 | `exp_neg_pi_div_two_mul_I`, `exp_add_pi_mul_I` | open | Short from `efhalfpi`, `efipi`. |
 
+## Limits of sequences (`Mathlib.Topology.Algebra.Monoid`, `Group.ContinuousDiv`, `Topology.Order.OrderClosed`, `MonotoneConvergence`, `Analysis.SpecificLimits.Basic`)
+
+Ported in `agent_climseq.py` (anchor `climbdd`), in the hypothesis style of
+`climadd`. Glauco Siliprandi's mathbox has many `clim` lemmas, which count as
+existing. Division by a constant needs `C =/= 0` here.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Filter.Tendsto.add`, `mul`, `sub`, `const_mul`, `add_const`, `sub_const`, `const_sub`, `abs`, `re`, `im` | exists | `climadd`, `climmul`, `climsub`, `climmulc2`, `climaddc1`, `climsubc1`, `climsubc2`, `climabs`, `climre`, `climim` |
+| `Filter.Tendsto.neg`, `inv₀`, `div`, `pow`, `le_of_tendsto'`, subsequences | exists in a mathbox | `climneg`, `climrec`, `climdivf`, `climexp`, `climlec3`, `climsuse` |
+| `tendsto_nhds_unique`, `tendsto_const_nhds`, `le_of_tendsto_of_tendsto`, `tendsto_of_tendsto_of_tendsto_of_le_of_le`, `Filter.Tendsto.congr'`, `Filter.tendsto_add_atTop_iff_nat` | exists | `climuni`, `climconst`, `climle`, `climsqz`, `climeq`, `climshft` |
+| `Monotone.ge_of_tendsto`, `tendsto_atTop_ciSup`, `tendsto_atTop_ciInf`, `tendsto_zero_iff_norm_tendsto_zero` | exists | `climub`, `climsup`, `climinf`, `climabs0` |
+| `tendsto_inverse_atTop_nhds_zero_nat`, `tendsto_pow_atTop_nhds_zero_of_lt_one` | exists | `divcnv`, `expcnv` |
+| `Filter.Tendsto.eventually_const_le`, `eventually_le_const` | reverse | Weaker forms of the ported `climgtev`, `climltev`. |
+| `Filter.Tendsto.min`, `bddAbove_range`, `bddBelow_range`, `tendsto_pow_atTop_nhds_zero_iff` | open | Not done. |
+| `Filter.tendsto_add_const_iff` | naming | Generated name with no literal use found. |
+| `HasSum.add`, `HasSum.sub`, `HasSum.mul_right` in `seq M ( + , F ) ~~>` form | open | Only `isermulc2` exists. |
+
+## Words (`Mathlib.Data.List.Rotate`, `TakeDrop`, `Algebra.BigOperators.Group.List.*`)
+
+Ported in `agent_cshw.py` (anchor `cshimadifsn0`) and `agent_gsumw.py` (anchor
+`gsumconst`). Most basic `List` lemmas (`length_append`, `append_assoc`,
+`reverse_reverse`, `prod_append`, `prod_cons`, `take_take`, `prefix_append`
+and the like) are declared in Lean core, not Mathlib, so they do not count as
+ports; most also exist in set.mm (`ccatlen`, `ccatass`, `revrev`, `gsumccat`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `rotate_zero`, `rotate_nil`, `rotate_mod`, `length_rotate`, `rotate_length`, `rotate_rotate`, `rotate_replicate`, `map_rotate` | exists | `cshw0`, `0csh0`, `cshwmodn`, `cshwlen`, `cshwn`, `2cshw`, `repswcshw`, `cshco` |
+| `rotate_singleton` | exists in a mathbox | `1cshid` |
+| `reverse_rotate`, `rotate_reverse` | open | Needs mod case analysis with `revccat`. |
+| `IsRotated.*`, `cyclicPermutations_*`, `Palindrome.*`, `dropLast_*`, `inits_*`, `tails_*` | blocked | No such notion for words in the main part. |
+| `take_eq_self_iff` and relatives | blocked | A prefix past the length is empty in set.mm, so the statements differ. |
+| `drop_take_append_drop` | open | From `pfxswrd` and `ccatswrd` with index arithmetic. |
+| `prod_hom`, `prod_induction`, `prod_map_mul`, `FreeMonoid.lift` | exists | `gsumwmhm`, `gsumwsubmcl`, `gsumadd`, `frmdup1` |
+| `prod_reverse_noncomm`, `prod_drop_succ`, `prod_set`, `prod_erase`, `eq_of_prod_take_eq` | open | Not attempted. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

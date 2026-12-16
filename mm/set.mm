@@ -380667,6 +380667,484 @@ $)
   $}
 
   ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z A $.
+    sphel.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( Membership in a sphere, written as the set of points whose distance
+       from the center equals the radius.  Compare ~ cblel .  Ported from
+       theorem "Metric.mem__sphere'" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphel $p |- ( A e. T <-> ( A e. X /\ ( P D A ) = R ) ) $=
+      ( cv co wceq oveq2 eqeq1d elrab2 ) DAIZCJZEKDBCJZEKABGFOBKPQEOBDCLMHN $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z A $.
+    sphel2.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( Membership in a sphere, with the distance written from the point to
+       the center.  Compare ~ cblel2 .  Ported from theorem
+       "Metric.mem__sphere" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphel2 $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ A e. X ) -> ( A e. T
+        <-> ( A D P ) = R ) ) $=
+      ( cxmet cfv wcel w3a co wceq wa wb sphel a1i simp3 biantrurd bitr4d bitrd
+      xmetsym eqeq1d ) CGIJKZDGKZBGKZLZBFKZDBCMZENZBDCMZENUHUIUGUKOZUKUIUMPUHAB
+      CDEFGHQRUHUGUKUEUFUGSTUAUHUJULEDBCGUCUDUB $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z A $.
+    sphcom.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    sphcom.2 $e |- U = { z e. X | ( A D z ) = R } $.
+    $( Commute the center and the point in sphere membership.  Compare ~
+       cblcom .  Ported from theorem "Metric.mem__sphere__comm" in Lean's
+       Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphcom $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ A e. X ) -> ( A e. T
+        <-> P e. U ) ) $=
+      ( cxmet cfv wcel w3a co wceq sphel2 wa simp2 biantrurd wb sphel a1i bitrd
+      bitr4d ) CHKLMZDHMZBHMZNZBFMBDCOEPZDGMZABCDEFHIQUIUJUGUJRZUKUIUGUJUFUGUHS
+      TUKULUAUIADCBEGHJUBUCUEUD $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z A $.
+    sphge0.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( A nonempty sphere has a nonnegative radius.  Compare ~ cblge0 .
+       Ported from theorem "Metric.nonneg__of__mem__sphere" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphge0 $p |- ( ( ( D e. ( *Met ` X ) /\ P e. X ) /\ A e. T ) -> 0 <_ R
+        ) $=
+      ( cxmet cfv wcel wa cc0 co cle wbr simpll simplr wceq simpr sphel xmetge0
+      sylib simpld syl3anc simprd breqtrd ) CGIJKZDGKZLZBFKZLZMDBCNZEOULUHUIBGK
+      ZMUMOPUHUIUKQUHUIUKRULUNUMESZULUKUNUOLUJUKTABCDEFGHUAUCZUDDBCGUBUEULUNUOU
+      PUFUG $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z A $.
+    sphne.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( A point on a sphere of nonzero radius differs from the center.
+       Ported from theorem "Metric.ne__of__mem__sphere" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphne $p |- ( ( ( D e. ( *Met ` X ) /\ P e. X /\ R =/= 0 ) /\ A e. T )
+        -> A =/= P ) $=
+      ( cxmet cfv wcel cc0 wne w3a wa co simpl3 wceq simpr sphel simprd xmetne0
+      sylib neeq1d mpbird wb simpl1 simpl2 simpld syl3anc mpbid necomd ) CGIJKZ
+      DGKZELMZNZBFKZOZDBURDBCPZLMZDBMZURUTUOUMUNUOUQQURUSELURBGKZUSERZURUQVBVCO
+      UPUQSABCDEFGHTUCZUAUDUEURUMUNVBUTVAUFUMUNUOUQUGUMUNUOUQUHURVBVCVDUIDBCGUB
+      UJUKUL $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d y D $.
+    $d y P $.
+    $d y R $.
+    $d y T $.
+    $d y X $.
+    $d y z $.
+    spheq0.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( A sphere of negative radius is empty.  Compare ~ cbleq0 .  Ported
+       from theorem "Metric.sphere__eq__empty__of__neg" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    spheq0 $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R < 0 ) -> T = (/) ) $=
+      ( vy cxmet cfv wcel cc0 clt wbr w3a cv simpl3 wa cle cxr wn simpl1 simpl2
+      simpr sphge0 syl21anc wb 0xr a1i co wceq sphel sylib simprd simpld xmetcl
+      syl3anc eqeltrrd xrlenlt syl2anc mpbid pm2.65da eq0rdv ) BFIJKZCFKZDLMNZO
+      ZHEVGHPZEKZVFVDVEVFVIQVGVIRZLDSNZVFUAZVJVDVEVIVKVDVEVFVIUBZVDVEVFVIUCZVGV
+      IUDZAVHBCDEFGUEUFVJLTKZDTKVKVLUGVPVJUHUIVJCVHBUJZDTVJVHFKZVQDUKZVJVIVRVSR
+      VOAVHBCDEFGULUMZUNVJVDVEVRVQTKVMVNVJVRVSVTUOCVHBFUPUQURLDUSUTVAVBVC $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    sphsscbl.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    sphsscbl.2 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( A sphere is a subset of the closed ball with the same center and
+       radius.  Ported from theorem "Metric.sphere__subset__closedBall" in
+       Lean's Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sphsscbl $p |- ( ( D e. ( *Met ` X ) /\ P e. X ) -> T C_ S ) $=
+      ( cxmet cfv wcel wa cv co wceq crab cle wbr wi simpll simplr simpr xmetcl
+      cxr syl3anc xrleidd breq2 biimpd com12 syl ss2rabdv 3sstr4g ) BGJKLZCGLZM
+      ZCANZBOZDPZAGQURDRSZAGQFEUPUSUTAGUPUQGLZMZURURRSZUSUTTVBURVBUNUOVAURUELUN
+      UOVAUAUNUOVAUBUPVAUCCUQBGUDUFUGUSVCUTUSVCUTURDURRUHUIUJUKULHIUM $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    $d z S $.
+    sphssbl.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( A sphere is a subset of a concentric ball with a larger radius.
+       Ported from theorem "Metric.sphere__subset__ball" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphssbl $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R < S ) -> T C_ ( P (
+        ball ` D ) S ) ) $=
+      ( cxmet cfv wcel clt wbr w3a co wceq crab wa syl cxr cv wi simpl3 biimprd
+      breq1 com12 ss2rabdv simp1 simp2 simp3 ltrelxr brel simprd blval sseqtrrd
+      cbl syl3anc eqsstrid ) BGIJKZCGKZDELMZNZFCAUAZBOZDPZAGQZCEBUPJOZHVBVFVDEL
+      MZAGQZVGVBVEVHAGVBVCGKZRVAVEVHUBUSUTVAVJUCVEVAVHVEVHVAVDDELUEUDUFSUGVBUSU
+      TETKZVGVIPUSUTVAUHUSUTVAUIVBDTKZVKVBVAVLVKRUSUTVAUJDETTLUKULSUMABCEGUNUQU
+      OUR $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    sphbldisj.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( A sphere and the open ball with the same center and radius are
+       disjoint.  Ported from theorem "Metric.sphere__disjoint__ball" in Lean's
+       Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphbldisj $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( T
+        i^i ( P ( ball ` D ) R ) ) = (/) ) $=
+      ( cxmet cfv wcel cxr w3a co cin wceq clt wbr crab c0 wn cv wa simp1 simp2
+      cbl simp3 blval syl3anc ineq2d ineq1i inrab eqtri eqtrdi xrltnr syl breq1
+      wral biimpa nsyl ralrimivw rabeq0 sylibr eqtrd ) BFHIJZCFJZDKJZLZECDBUEIM
+      ZNZCAUABMZDOZVJDPQZUBZAFRZSVGVIEVLAFRZNZVNVGVHVOEVGVDVEVFVHVOOVDVEVFUCVDV
+      EVFUDVDVEVFUFZABCDFUGUHUIVPVKAFRZVONVNEVRVOGUJVKVLAFUKULUMVGVMTZAFUQVNSOV
+      GVSAFVGDDPQZVMVGVFVTTVQDUNUOVKVLVTVJDDPUPURUSUTVMAFVAVBVC $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    blunsph.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    blunsph.2 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( The union of a ball and the sphere with the same center and radius is
+       the closed ball.  Ported from theorem "Metric.ball__union__sphere" in
+       Lean's Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    blunsph $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( ( P (
+        ball ` D ) R ) u. T ) = S ) $=
+      ( cxmet cfv wcel cxr w3a co cun wbr crab wceq syl3anc cbl cv cle wo simp1
+      clt simp2 simp3 blval uneq1d uneq2i unrab eqtri eqtrdi wa wb simpl1 simpr
+      simpl2 xmetcl simpl3 xrleloe syl2anc bicomd rabbidva eqtrd eqtr4di ) BGJK
+      LZCGLZDMLZNZCDBUAKOZFPZCAUBZBOZDUCQZAGRZEVKVMVODUFQZVODSZUDZAGRZVQVKVMVRA
+      GRZFPZWAVKVLWBFVKVHVIVJVLWBSVHVIVJUEVHVIVJUGVHVIVJUHABCDGUITUJWCWBVSAGRZP
+      WAFWDWBHUKVRVSAGULUMUNVKVTVPAGVKVNGLZUOZVPVTWFVOMLZVJVPVTUPWFVHVIWEWGVHVI
+      VJWEUQVHVIVJWEUSVKWEURCVNBGUTTVHVIVJWEVAVODVBVCVDVEVFIVG $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    sphunbl.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    sphunbl.2 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( The union of a sphere and the ball with the same center and radius is
+       the closed ball.  Ported from theorem "Metric.sphere__union__ball" in
+       Lean's Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sphunbl $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( T u. (
+        P ( ball ` D ) R ) ) = S ) $=
+      ( cxmet cfv wcel cxr w3a cbl co cun uncom blunsph eqtrid ) BGJKLCGLDMLNFC
+      DBOKPZQUAFQEFUARABCDEFGHIST $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    cbldifsph.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    cbldifsph.2 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( Removing the sphere from a closed ball leaves the open ball with the
+       same center and radius.  Ported from theorem
+       "Metric.closedBall__sdiff__sphere" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cbldifsph $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( S \
+        T ) = ( P ( ball ` D ) R ) ) $=
+      ( cxmet cfv wcel cxr cdif co wbr crab wceq wa syl3anc w3a cv clt difeq12i
+      cbl cle wn difrab eqtri wne wb simpl1 simpl2 simpr xmetcl xrltlen syl2anc
+      simpl3 nesym anbi2i bitrdi bicomd rabbidva eqtrid simp1 simp2 simp3 blval
+      eqtr4d ) BGJKLZCGLZDMLZUAZEFNZCAUBZBOZDUCPZAGQZCDBUEKOZVMVNVPDUFPZVPDRZUG
+      ZSZAGQZVRVNVTAGQZWAAGQZNWDEWEFWFIHUDVTWAAGUHUIVMWCVQAGVMVOGLZSZVQWCWHVQVT
+      DVPUJZSZWCWHVPMLZVLVQWJUKWHVJVKWGWKVJVKVLWGULVJVKVLWGUMVMWGUNCVOBGUOTVJVK
+      VLWGURVPDUPUQWIWBVTDVPUSUTVAVBVCVDVMVJVKVLVSVRRVJVKVLVEVJVKVLVFVJVKVLVGAB
+      CDGVHTVI $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    cbldifbl.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    cbldifbl.2 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( Removing the open ball from a closed ball with the same center and
+       radius leaves the sphere.  Ported from theorem
+       "Metric.closedBall__sdiff__ball" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cbldifbl $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( S \ (
+        P ( ball ` D ) R ) ) = T ) $=
+      ( cfv wcel cxr co cdif wceq crab cle wbr wa syl3anc cxmet w3a cv wn simp1
+      cbl simp2 simp3 blval difeq2d difeq1i difrab eqtri eqtrdi wb simpl1 simpr
+      simpl2 xmetcl simpl3 xrletri3 syl2anc xrlenlt anbi2d bitrd rabbidva eqtrd
+      clt bicomd eqtr4di ) BGUAJKZCGKZDLKZUBZECDBUFJMZNZCAUCZBMZDOZAGPZFVNVPVRD
+      QRZVRDVHRZUDZSZAGPZVTVNVPEWBAGPZNZWEVNVOWFEVNVKVLVMVOWFOVKVLVMUEVKVLVMUGV
+      KVLVMUHABCDGUITUJWGWAAGPZWFNWEEWHWFIUKWAWBAGULUMUNVNWDVSAGVNVQGKZSZVSWDWJ
+      VSWADVRQRZSZWDWJVRLKZVMVSWLUOWJVKVLWIWMVKVLVMWIUPVKVLVMWIURVNWIUQCVQBGUST
+      ZVKVLVMWIUTZVRDVAVBWJWKWCWAWJVMWMWKWCUOWOWNDVRVCVBVDVEVIVFVGHVJ $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    cbleqsph.1 $e |- T = { z e. X | ( P D z ) = R } $.
+    cbleqsph.2 $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( A closed ball with a nonpositive radius equals the sphere with the
+       same center and radius.  Ported from theorem
+       "Metric.closedBall__eq__sphere__of__nonpos" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cbleqsph $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R <_ 0 ) -> S = T )
+        $=
+      ( cxmet cfv wcel cc0 cle wbr w3a crab wa syl3anc cxr simpl3 simpl1 simpl2
+      cv wceq simpr xmetge0 lerelxr brel syl simpld simprd xmetcl xrletr mp2and
+      co wi biantrud wb xrletri3 syl2anc bitr4d rabbidva 3eqtr4g ) BGJKLZCGLZDM
+      NOZPZCAUDZBUPZDNOZAGQVJDUEZAGQEFVHVKVLAGVHVIGLZRZVKVKDVJNOZRZVLVNVOVKVNVG
+      MVJNOZVOVEVFVGVMUAZVNVEVFVMVQVEVFVGVMUBZVEVFVGVMUCZVHVMUFZCVIBGUGSVNDTLZM
+      TLZVJTLZVGVQRVOUQVNWBWCVNVGWBWCRVRDMTTNUHUIUJZUKZVNWBWCWEULVNVEVFVMWDVSVT
+      WACVIBGUMSZDMVJUNSUOURVNWDWBVLVPUSWGWFVJDUTVAVBVCIHVD $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    sphcld.1 $e |- J = ( MetOpen ` D ) $.
+    sphcld.2 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( A sphere is closed.  Compare ~ blcld .  Ported from theorem
+       "Metric.isClosed__sphere" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphcld $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> T e. (
+        Clsd ` J ) ) $=
+      ( cxmet cfv wcel cxr w3a cv co cle wbr crab eqid cdif ccld cbldifbl blcld
+      cbl blopn cuni clddifopn syl2anc eqeltrrd ) BGJKLCGLDMLNZCAOBPDQRAGSZCDBU
+      EKPZUAZEFUBKZABCDULEGIULTZUCUKULUOLUMFLUNUOLABCDULFGHUPUDBCDFGHUFULUMFFUG
+      ZUQTUHUIUJ $.
+  $}
+
+  ${
+    $d z D $.
+    $d z P $.
+    $d z R $.
+    $d z X $.
+    sphcls.1 $e |- J = ( MetOpen ` D ) $.
+    sphcls.2 $e |- T = { z e. X | ( P D z ) = R } $.
+    $( A sphere is its own closure.  Compare ~ cblcls .  Ported from theorem
+       "Metric.closure__sphere" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sphcls $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ R e. RR* ) -> ( ( cls `
+        J ) ` T ) = T ) $=
+      ( cxmet cfv wcel cxr w3a ccld ccl wceq sphcld cldcls syl ) BGJKLCGLDMLNEF
+      OKLEFPKKEQABCDEFGHIREFST $.
+  $}
+
+  ${
+    $d w x y A $.
+    $d w x y D $.
+    $d w x y F $.
+    $d w x y J $.
+    $d w x y P $.
+    $d w x y X $.
+    $d w x y $.
+    metelclsrn.1 $e |- J = ( MetOpen ` D ) $.
+    $( A point is in the closure of the range of a function iff it has
+       values of the function arbitrarily close to it.  Compare ~ metelcls2 .
+       Ported from theorem "Metric.mem__closure__range__iff" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metelclsrn $p |- ( ( D e. ( *Met ` X ) /\ F : A --> X /\ P e. X ) -> (
+        P e. ( ( cls ` J ) ` ran F ) <-> A. x e. RR+ E. y e. A ( P D ( F ` y )
+        ) < x ) ) $=
+      ( vw cfv wcel cv co clt wbr wrex crp wral wb cxmet wf w3a crn simp1 simp2
+      ccl wss frnd simp3 metelcls2 syl3anc wfn ffnd wceq oveq2 breq1d rexrn syl
+      ralbidv bitrd ) DHUAKLZCHFUBZEHLZUCZEFUDZGUGKKLZEJMZDNZAMZOPZJVFQZARSZEBM
+      FKZDNZVJOPZBCQZARSVEVBVFHUHVDVGVMTVBVCVDUEVECHFVBVCVDUFZUIVBVCVDUJAJDEVFG
+      HIUKULVEVLVQARVEFCUMVLVQTVECHFVRUNVKVPJBCFVHVNUOVIVOVJOVHVNEDUPUQURUSUTVA
+      $.
+  $}
+
+  ${
+    $d r x y A $.
+    $d r x y D $.
+    $d r x y F $.
+    $d r x y J $.
+    $d r x y X $.
+    $d r x y $.
+    metdensrn.1 $e |- J = ( MetOpen ` D ) $.
+    $( A function has a dense range iff every point has values of the
+       function arbitrarily close to it.  Compare ~ metdens .  Ported from
+       theorem "Metric.denseRange__iff" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdensrn $p |- ( ( D e. ( *Met ` X ) /\ F : A --> X ) -> ( ( ( cls ` J
+        ) ` ran F ) = X <-> A. x e. X A. r e. RR+ E. y e. A ( x D ( F ` y ) ) <
+        r ) ) $=
+      ( cxmet cfv wcel wf wa wceq cv wral wss syl simpr crn ccl co clt wbr wrex
+      crp eqss cuni ctop simpl mopntop frnd mopnuni sseqtrd eqid clsss3 syl2anc
+      sseqtrrd biantrurd bitr4id dfss3 bitrdi simpll simplr metelclsrn ralbidva
+      wb syl3anc bitrd ) DGJKLZCGEMZNZEUAZFUBKKZGOZAPZVOLZAGQZVQBPEKDUCHPUDUEBC
+      UFHUGQZAGQVMVPGVORZVSVMVPVOGRZWANWAVOGUHVMWBWAVMVOFUIZGVMFUJLZVNWCRVOWCRV
+      MVKWDVKVLUKZDFGIULSVMVNGWCVMCGEVKVLTUMVMVKGWCOWEDFGIUNSZUOVNFWCWCUPUQURWF
+      USUTVAAGVOVBVCVMVRVTAGVMVQGLZNVKVLWGVRVTVHVKVLWGVDVKVLWGVEVMWGTHBCDVQEFGI
+      VFVIVGVJ $.
+  $}
+
+  ${
+    $d r x y D $.
+    $d r x y J $.
+    $d r x y S $.
+    $d r x y X $.
+    $d r x y $.
+    metdens.1 $e |- J = ( MetOpen ` D ) $.
+    $( A subset of a metric space is dense iff it meets every ball.  Compare
+       ~ metelcls2 .  Ported from theorem "Metric.dense__iff" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdens $p |- ( ( D e. ( *Met ` X ) /\ S C_ X ) -> ( ( ( cls ` J ) ` S
+        ) = X <-> A. x e. X A. r e. RR+ ( ( x ( ball ` D ) r ) i^i S ) =/= (/)
+        ) ) $=
+      ( vy cfv wcel wss wa wceq cv wral co cin c0 crp simpr cxmet ccl eqss cuni
+      cbl wne ctop simpl mopntop mopnuni sseqtrd eqid clsss3 sseqtrrd biantrurd
+      syl syl2anc bitr4id dfss3 bitrdi clt wbr wrex wb adantr metelcls2 syl3anc
+      incom neeq1i inn0 bitri cxr ad3antrrr simplr rpxrd simpllr elbl2 syl22anc
+      sseldd rexbidva bitrid ralbidva bitr4d bitrd ) BEUAIJZCEKZLZCDUBIIZEMZANZ
+      WHJZAEOZWJFNZBUEIPZCQZRUFZFSOZAEOWGWIEWHKZWLWGWIWHEKZWRLWRWHEUCWGWSWRWGWH
+      DUDZEWGDUGJZCWTKWHWTKWGWEXAWEWFUHZBDEGUIUPWGCEWTWEWFTZWGWEEWTMXBBDEGUJUPZ
+      UKCDWTWTULUMUQXDUNUOURAEWHUSUTWGWKWQAEWGWJEJZLZWKWJHNZBPWMVAVBZHCVCZFSOZW
+      QXFWEWFXEWKXJVDWGWEXEXBVEWGWFXEXCVEWGXETFHBWJCDEGVFVGXFWPXIFSWPXGWNJZHCVC
+      ZXFWMSJZLZXIWPCWNQZRUFXLWOXORWNCVHVIHCWNVJVKXNXKXHHCXNXGCJZLZWEWMVLJXEXGE
+      JXKXHVDWGWEXEXMXPXBVMXQWMXFXMXPVNVOWGXEXMXPVPXQCEXGWGWFXEXMXPXCVMXNXPTVSX
+      GBWJWMEVQVRVTWAWBWCWBWD $.
+  $}
+
+  ${
     $d r s x y z C $.  $d r s x y J $.  $d r s x y K $.  $d s y R $.  $d y S $.
     $d r s x y z D $.  $d r x y ph $.  $d r s x y z X $.  $d a b x C $.
     $d a b x D $.  $d a b x J $.  $d a b x K $.  $d a b x X $.

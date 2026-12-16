@@ -250393,6 +250393,246 @@ $)
       VJVKVL $.
   $}
 
+  ${
+    lagsubgle.b $e |- X = ( Base ` G ) $.
+    $( A subgroup of a finite group has at most as many elements as the
+       group.  Compare ~ lagsubg .  Ported from theorem
+       "Subgroup.card__le__card__group" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Finite).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagsubgle $p |- ( ( Y e. ( SubGrp ` G ) /\ X e. Fin ) -> ( # ` Y ) <_ (
+        # ` X ) ) $=
+      ( csubg cfv wcel cfn wa wss chash cle wbr simpr subgss syl hashss syl2anc
+      simpl ) CAEFGZBHGZIZUACBJZCKFBKFLMTUANUBTUCTUASBCADOPBCHQR $.
+  $}
+
+  ${
+    lagsubgeq.b $e |- X = ( Base ` G ) $.
+    $( A subgroup of a finite group has as many elements as the group iff it
+       is the whole group.  Ported from theorem
+       "Subgroup.card__eq__iff__eq__top" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Finite).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagsubgeq $p |- ( ( Y e. ( SubGrp ` G ) /\ X e. Fin ) -> ( ( # ` Y ) =
+        ( # ` X ) <-> Y = X ) ) $=
+      ( csubg cfv wcel cfn wa chash wceq cen wbr wss simpr simpl subgss syl2anc
+      wb wi syl ssfi hashen fisseneq 3expia sylbid fveq2 a1i impbid ) CAEFGZBHG
+      ZIZCJFBJFKZCBKZULUMCBLMZUNULCHGZUKUMUOSULUKCBNZUPUJUKOZULUJUQUJUKPBCADQUA
+      ZBCUBRURCBUCRULUKUQUOUNTURUSUKUQUOUNCBUDUERUFUNUMTULCBJUGUHUI $.
+  $}
+
+  ${
+    lagsubgeq2.b $e |- X = ( Base ` G ) $.
+    $( A subgroup of a finite group with at least as many elements as the
+       group is the whole group.  Ported from theorem
+       "Subgroup.eq__top__of__le__card" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Finite).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagsubgeq2 $p |- ( ( Y e. ( SubGrp ` G ) /\ X e. Fin /\ ( # ` X ) <_ (
+        # ` Y ) ) -> Y = X ) $=
+      ( csubg cfv wcel cfn chash cle wbr w3a wa simp1 simp2 syl cxr wb hashxrcl
+      wceq jca lagsubgle simp3 xrletri3 syl2anc mpbir2and lagsubgeq mpbid ) CAE
+      FZGZBHGZBIFZCIFZJKZLZUMULTZCBTZUOUPUMULJKZUNUOUJUKMZURUOUJUKUJUKUNNZUJUKU
+      NOZUAZABCDUBPUJUKUNUCUOUMQGZULQGZUPURUNMRUOUJVCUTCUISPUOUKVDVABHSPUMULUDU
+      EUFUOUSUPUQRVBABCDUGPUH $.
+  $}
+
+  ${
+    subghash1.z $e |- .0. = ( 0g ` G ) $.
+    $( A subgroup has exactly one element iff it is the trivial subgroup.
+       Mathlib also has this as Subgroup.eq__bot__iff__card.  Ported from
+       theorem "Subgroup.card__eq__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subghash1 $p |- ( S e. ( SubGrp ` G ) -> ( ( # ` S ) = 1 <-> S = { .0.
+        } ) ) $=
+      ( csubg cfv wcel chash c1 wceq csn wa simpr simpl subg0cl hash1elsn ex wi
+      syl cvv fveq2 c0g fvexi hashsng ax-mp eqtrdi a1i impbid ) ABEFZGZAHFZIJZA
+      CKZJZUJULUNUJULLZACUIUJULMUOUJCAGUJULNZABCDOSUPPQUNULRUJUNUKUMHFZIAUMHUAC
+      TGUQIJCBUBDUCCTUDUEUFUGUH $.
+  $}
+
+  ${
+    subghashle1.z $e |- .0. = ( 0g ` G ) $.
+    $( A subgroup has at most one element iff it is the trivial subgroup.
+       Unlike Mathlib, this does not need the subgroup to be finite.  Ported
+       from theorem "Subgroup.card__le__one__iff__eq__bot" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Finite).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subghashle1 $p |- ( S e. ( SubGrp ` G ) -> ( ( # ` S ) <_ 1 <-> S = {
+        .0. } ) ) $=
+      ( csubg cfv wcel chash c1 cle wbr wceq csn wa c0 wne id subg0cl ne0i cxr
+      syl hashge1 syl2anc biantrud wb hashxrcl xrletri3 sylancl subghash1 bitrd
+      1xr bitr4d ) ABEFZGZAHFZIJKZUOILZACMLUNUPUPIUOJKZNZUQUNURUPUNUNAOPZURUNQU
+      NCAGUTABCDRACSUAAUMUBUCUDUNUOTGITGUQUSUEAUMUFUKUOIUGUHULABCDUIUJ $.
+  $}
+
+  ${
+    subghashgt1.z $e |- .0. = ( 0g ` G ) $.
+    $( A subgroup has more than one element iff it is not the trivial
+       subgroup.  Ported from theorem "Subgroup.one__lt__card__iff__ne__bot" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Subgroup.Finite).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    subghashgt1 $p |- ( S e. ( SubGrp ` G ) -> ( 1 < ( # ` S ) <-> S =/= {
+        .0. } ) ) $=
+      ( csubg cfv wcel c1 chash clt wbr csn wceq wn wne cle cxr wb 1xr hashxrcl
+      xrltnle sylancr subghashle1 notbid bitrd df-ne bitr4di ) ABEFZGZHAIFZJKZA
+      CLZMZNZAULOUIUKUJHPKZNZUNUIHQGUJQGUKUPRSAUHTHUJUAUBUIUOUMABCDUCUDUEAULUFU
+      G $.
+  $}
+
+  ${
+    $( Lagrange's theorem for nested subgroups: the size of a subgroup
+       divides the size of a finite subgroup containing it.  Compare ~ lagsubg
+       .  Ported from theorem "Subgroup.card__dvd__of__le" in Lean's Mathlib
+       (Mathlib.GroupTheory.Coset.Card).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagsubgss $p |- ( ( ( Y e. ( SubGrp ` G ) /\ Z e. ( SubGrp ` G ) ) /\ (
+        Y C_ Z /\ Z e. Fin ) ) -> ( # ` Y ) || ( # ` Z ) ) $=
+      ( csubg cfv wcel wa wss cfn chash cress co cbs wbr simpll simprl jca eqid
+      cdvds syl wb simplr subsubg mpbird subgbas simprr eqeltrrd lagsubg fveq2d
+      wceq syl2anc breqtrrd ) BADEZFZCUMFZGZBCHZCIFZGZGZBJEZACKLZMEZJEZCJESUTBV
+      BDEFZVCIFVAVDSNUTVEUNUQGZUTUNUQUNUOUSOUPUQURPQUTUOVEVFUAUNUOUSUBZBCAVBVBR
+      ZUCTUDUTCVCIUTUOCVCUJVGCAVBVHUETZUPUQURUFUGVBVCBVCRUHUKUTCVCJVIUIUL $.
+  $}
+
+  ${
+    lagidxdvds.b $e |- X = ( Base ` G ) $.
+    lagidxdvds.r $e |- .~ = ( G ~QG Y ) $.
+    $( The index of a subgroup of a finite group, that is the number of its
+       left cosets, divides the order of the group.  Compare ~ lagsubg .
+       Ported from theorem "Subgroup.index__dvd__card" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagidxdvds $p |- ( ( Y e. ( SubGrp ` G ) /\ X e. Fin ) -> ( # ` ( X /.
+        .~ ) ) || ( # ` X ) ) $=
+      ( csubg cfv wcel cfn chash cdvds cz cn0 wss syl ssfi syl2anc hashcl nn0zd
+      wa cqs cmul wbr cpw simpr pwfi sylib wer simpl eqger qsss subgss dvdsmul1
+      co lagsubg2 breqtrrd ) DBGHIZCJIZUAZCAUBZKHZVBDKHZUCUOZCKHLUTVBMIVCMIVBVD
+      LUDUTVBUTVAJIZVBNIUTCUEZJIZVAVFOVEUTUSVGURUSUFZCUGUHUTCAUTURCAUIURUSUJZAB
+      CDEFUKPULVFVAQRVASPTUTVCUTDJIZVCNIUTUSDCOZVJVHUTURVKVICDBEUMPCDQRDSPTVBVC
+      UNRUTABCDEFVIVHUPUQ $.
+  $}
+
+  ${
+    lagidxid.b $e |- X = ( Base ` G ) $.
+    $( The whole group has index ` 1 ` in itself: it has exactly one left
+       coset.  Ported from theorem "Subgroup.index__top" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagidxid $p |- ( G e. Grp -> ( # ` ( X /. ( G ~QG X ) ) ) = 1 ) $=
+      ( cgrp wcel cqg co cqs chash cfv csn c1 cxp eqidd csubg wb subgid syl cvv
+      wceq eqid eqgxpb mpbird qseq2d wne grpbn0 qsxpid eqtrd fveq2d cbs hashsng
+      c0 fvexi ax-mp eqtrdi ) ADEZBABFGZHZIJBKZIJZLUPURUSIUPURBBBMZHZUSUPUQVABU
+      PUQVATZBBTZUPBNUPBAOJEVCVDPBACQBUQBACUQUAUBRUCUDUPBULUEVBUSTBACUFBUGRUHUI
+      BSEUTLTBAUJCUMBSUKUNUO $.
+  $}
+
+  ${
+    lagidx0.b $e |- X = ( Base ` G ) $.
+    lagidx0.z $e |- .0. = ( 0g ` G ) $.
+    $( The index of the trivial subgroup of a finite group is the order of
+       the group.  Mathlib does not need the group to be finite.  Ported from
+       theorem "Subgroup.index__bot" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagidx0 $p |- ( ( G e. Grp /\ X e. Fin ) -> ( # ` ( X /. ( G ~QG { .0.
+        } ) ) ) = ( # ` X ) ) $=
+      ( cgrp wcel cfn wa chash cfv csn cqg co cqs c1 cmul eqid syl cvv lagsubg2
+      csubg simpl 0subg simpr c0g fvexi hashsng ax-mp oveq2i eqtrdi cn0 cpw wss
+      wceq pwfi sylib wer eqger qsss syl2anc hashcl nn0cnd mulridd eqtrd eqcomd
+      ssfi ) AFGZBHGZIZBJKZBACLZMNZOZJKZVJVKVOPQNZVOVJVKVOVLJKZQNVPVJVMABVLDVMR
+      ZVJVHVLAUBKGZVHVIUCACEUDSZVHVIUEZUAVQPVOQCTGVQPUOCAUFEUGCTUHUIUJUKVJVOVJV
+      OVJVNHGZVOULGVJBUMZHGZVNWCUNWBVJVIWDWABUPUQVJBVMVJVSBVMURVTVMABVLDVRUSSUT
+      WCVNVGVAVNVBSVCVDVEVF $.
+  $}
+
+  ${
+    $d x G $.
+    $d x X $.
+    $d x Y $.
+    $d x .~ $.
+    lagidxeq1.b $e |- X = ( Base ` G ) $.
+    lagidxeq1.r $e |- .~ = ( G ~QG Y ) $.
+    $( A subgroup has index ` 1 ` , that is exactly one left coset, iff it
+       is the whole group.  Ported from theorem "Subgroup.index__eq__one" in
+       Lean's Mathlib (Mathlib.GroupTheory.Index).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lagidxeq1 $p |- ( Y e. ( SubGrp ` G ) -> ( ( # ` ( X /. .~ ) ) = 1 <->
+        Y = X ) ) $=
+      ( vx cfv wcel cqs chash c1 wceq wa syl cec csn cvv adantr ex csubg subgss
+      wss simpl cv c0g cqg ovexi ecelqsi adantl simpr cgrp subgrcl eqid grpidcl
+      cbs fvexi qsexg ax-mp a1i hash1elsn eleqtrd elsnd eqgid wb eqg0el syl2anc
+      eqtrd mpbid ssrdv eqssd cxp eqgxpb biimpar qseq2d c0 grpbn0 qsxpid fveq2d
+      wne hashsng eqtrdi impbid ) DBUAHIZCAJZKHZLMZDCMZWDWGWHWDWGNZDCWIWDDCUCWD
+      WGUDZCDBEUBOWIGCDWIGUEZCIZWKDIZWIWLNZWKAPZDMZWMWNWOBUFHZAPZDWNWOWRWNWOWEW
+      RQZWLWOWEIWICWKAABDUGFUHZUIUJWIWEWSMWLWIWEWRRWDWGUKWIWQCIZWRWEIWIBULIZXAW
+      IWDXBWJDBUMZOZCBWQEWQUNZUOOCWQAWTUIOWERIZWICRIZXFCBUPEUQZCARURUSUTVASVBVC
+      WIWRDMZWLWIWDXIWJABCDWQEFXEVDOSVHWIWPWMVEZWLWIXBWDXJXDWJABDWKFVFVGSVITVJV
+      KTWDWHWGWDWHNZWFCQZKHZLXKWEXLKXKWECCCVLZJZXLXKAXNCWDAXNMWHCADBEFVMVNVOXKC
+      VPVTZXOXLMWDXPWHWDXBXPXCCBEVQOSCVROVHVSXGXMLMXHCRWAUSWBTWC $.
+  $}
+
+  ${
+    lagsubgprm.b $e |- X = ( Base ` G ) $.
+    lagsubgprm.z $e |- .0. = ( 0g ` G ) $.
+    $( A group of prime order has only the trivial subgroup and the whole
+       group as subgroups.  Compare ~ lagsubg .  Ported from theorem
+       "Subgroup.eq__bot__or__eq__top__of__prime__card" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lagsubgprm $p |- ( ( Y e. ( SubGrp ` G ) /\ ( # ` X ) e. Prime ) -> ( Y
+        = { .0. } \/ Y = X ) ) $=
+      ( csubg cfv wcel chash wa wceq wo cfn cn syl cvv wb syl2anc biimpd cprime
+      csn cdvds wbr simpl cn0 simpr prmnn nnnn0d cbs fvexi hashclb ax-mp sylibr
+      c1 jca lagsubg wne subg0cl ne0d wss subgss ssfi hashnncl mpbird dvdsprime
+      c0 mpbid orcomd subghash1 lagsubgeq orim12d mpd ) CAGHIZBJHZUAIZKZCJHZUOL
+      ZVRVOLZMCDUBLZCBLZMVQVTVSVQVRVOUCUDZVTVSMZVQVNBNIZKZWCVQVNWEVNVPUEZVQVOUF
+      IZWEVQVOVQVPVOOIVNVPUGZVOUHPUIBQIWEWHRBAUJEUKBQULUMUNZUPZABCEUQPVQVPVROIZ
+      WCWDRWIVQWLCVGURZVQCDVQVNDCIWGCADFUSPUTVQCNIZWLWMRVQWECBVAZWNWJVQVNWOWGBC
+      AEVBPBCVCSCVDPVEVOVRVFSVHVIVQVSWAVTWBVQVSWAVQVNVSWARWGCADFVJPTVQVTWBVQWFV
+      TWBRWKABCEVKPTVLVM $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -290115,6 +290115,218 @@ $)
   $}
 
   ${
+    sdrg0cl.z $e |- .0. = ( 0g ` R ) $.
+    $( A sub-division-ring contains the zero of the ring.  Compare ~
+       subrg0cl .  Ported from theorem "Subfield.zero__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrg0cl $p |- ( A e. ( SubDRing ` R ) -> .0. e. A ) $=
+      ( csdrg cfv wcel csubrg sdrgsubrg subrg0cl syl ) ABEFGABHFGCAGABIABCDJK
+      $.
+  $}
+
+  ${
+    sdrg1cl.a $e |- .1. = ( 1r ` R ) $.
+    $( A sub-division-ring contains the unity of the ring.  Compare ~
+       subrg1cl .  Ported from theorem "Subfield.one__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrg1cl $p |- ( A e. ( SubDRing ` R ) -> .1. e. A ) $=
+      ( csdrg cfv wcel csubrg sdrgsubrg subrg1cl syl ) ABEFGABHFGCAGABIABCDJK
+      $.
+  $}
+
+  ${
+    sdrgacl.p $e |- .+ = ( +g ` R ) $.
+    $( A sub-division-ring is closed under addition.  Compare ~ subrgacl .
+       Ported from theorem "Subfield.add__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrgacl $p |- ( ( A e. ( SubDRing ` R ) /\ X e. A /\ Y e. A ) -> ( X .+
+        Y ) e. A ) $=
+      ( csdrg cfv wcel csubrg co sdrgsubrg subrgacl syl3an1 ) ACGHIACJHIDAIEAID
+      EBKAIACLABCDEFMN $.
+  $}
+
+  ${
+    sdrgmcl.t $e |- .x. = ( .r ` R ) $.
+    $( A sub-division-ring is closed under multiplication.  Compare ~
+       subrgmcl .  Ported from theorem "Subfield.mul__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrgmcl $p |- ( ( A e. ( SubDRing ` R ) /\ X e. A /\ Y e. A ) -> ( X
+        .x. Y ) e. A ) $=
+      ( csdrg cfv wcel csubrg co sdrgsubrg subrgmcl syl3an1 ) ABGHIABJHIDAIEAID
+      ECKAIABLABCDEFMN $.
+  $}
+
+  ${
+    sdrgnegcl.i $e |- I = ( invg ` R ) $.
+    $( A sub-division-ring is closed under negation.  Compare ~ subrgnegcl .
+       Ported from theorem "Subfield.neg__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrgnegcl $p |- ( ( A e. ( SubDRing ` R ) /\ X e. A ) -> ( I ` X ) e. A
+        ) $=
+      ( csdrg cfv wcel csubrg sdrgsubrg subrgnegcl sylan ) ABFGHABIGHDAHDCGAHAB
+      JABCDEKL $.
+  $}
+
+  ${
+    sdrgsubcl.m $e |- .- = ( -g ` R ) $.
+    $( A sub-division-ring is closed under subtraction.  Compare ~
+       subrgsubcl .  Ported from theorem "Subfield.sub__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrgsubcl $p |- ( ( A e. ( SubDRing ` R ) /\ X e. A /\ Y e. A ) -> ( X
+        .- Y ) e. A ) $=
+      ( csdrg cfv wcel csubrg co sdrgsubrg subrgsubcl syl3an1 ) ABGHIABJHIDAIEA
+      IDECKAIABLABCDEFMN $.
+  $}
+
+  ${
+    sdrgmulgcl.t $e |- .x. = ( .g ` R ) $.
+    $( A sub-division-ring is closed under integer multiples.  Compare ~
+       subrgmulgcl .  Ported from theorem "Subfield.zsmul__mem" in Lean's
+       Mathlib (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sdrgmulgcl $p |- ( ( A e. ( SubDRing ` R ) /\ N e. ZZ /\ X e. A ) -> (
+        N .x. X ) e. A ) $=
+      ( csdrg cfv wcel csubrg cz co sdrgsubrg subrgmulgcl syl3an1 ) ABGHIABJHID
+      KIEAIDECLAIABMABCDEFNO $.
+  $}
+
+  ${
+    sdrgexpcl.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( A sub-division-ring is closed under nonnegative integer powers.
+       Compare ~ subrgexpcl .  Ported from theorem "Subfield.pow__mem" in
+       Lean's Mathlib (Mathlib.Algebra.Field.Subfield.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sdrgexpcl $p |- ( ( A e. ( SubDRing ` R ) /\ N e. NN0 /\ X e. A ) -> (
+        N .^ X ) e. A ) $=
+      ( csdrg cfv wcel csubrg cn0 co sdrgsubrg subrgexpcl syl3an1 ) ABGHIABJHID
+      KIEAIDECLAIABMABCDEFNO $.
+  $}
+
+  ${
+    sdrginv.s $e |- S = ( R |`s A ) $.
+    sdrginv.0 $e |- .0. = ( 0g ` R ) $.
+    sdrginv.i $e |- I = ( invr ` R ) $.
+    sdrginv.j $e |- J = ( invr ` S ) $.
+    $( The inverse of a nonzero element of a sub-division-ring is the same
+       in the ring and in the sub-division-ring.  Compare ~ subrginv .  Ported
+       from theorem "Subfield.coe__inv" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrginv $p |- ( ( A e. ( SubDRing ` R ) /\ X e. A /\ X =/= .0. ) -> ( I
+        ` X ) = ( J ` X ) ) $=
+      ( csdrg cfv wcel wne w3a csubrg cui wceq sdrgsubrg 3ad2ant1 eqid sdrgunit
+      wa biimpar 3impb subrginv syl2anc ) ABLMNZFANZFGOZPABQMNZFCRMZNZFDMFEMSUI
+      UJULUKABTUAUIUJUKUNUIUNUJUKUDABCUMFGHIUMUBZUCUEUFABCUMDEFHJUOKUGUH $.
+  $}
+
+  ${
+    sdrgdv.s $e |- S = ( R |`s A ) $.
+    sdrgdv.0 $e |- .0. = ( 0g ` R ) $.
+    sdrgdv.d $e |- ./ = ( /r ` R ) $.
+    sdrgdv.e $e |- E = ( /r ` S ) $.
+    sdrgdv.a $e |- ( ph -> A e. ( SubDRing ` R ) ) $.
+    sdrgdv.x $e |- ( ph -> X e. A ) $.
+    sdrgdv.y $e |- ( ph -> Y e. A ) $.
+    sdrgdv.y0 $e |- ( ph -> Y =/= .0. ) $.
+    $( Division by a nonzero element of a sub-division-ring is the same in
+       the ring and in the sub-division-ring.  Compare ~ subrgdv .  Ported from
+       theorem "Subfield.coe__div" in Lean's Mathlib
+       (Mathlib.Algebra.Field.Subfield.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrgdv $p |- ( ph -> ( X ./ Y ) = ( X E Y ) ) $=
+      ( cfv wcel co csubrg cui wceq csdrg sdrgsubrg syl wne wa wb eqid sdrgunit
+      jca mpbird subrgdv syl3anc ) ABDUARSZGBSHEUBRZSZGHCTGHFTUCABDUDRSZUPNBDUE
+      UFOAURHBSZHIUGZUHZAUTVAPQULAUSURVBUINBDEUQHIJKUQUJZUKUFUMBCDEUQFGHJLVCMUN
+      UO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x I $.
+    $d x R $.
+    $d x X $.
+    $d x .0. $.
+    $d x ph $.
+    $d x B $.
+    sdrginvb.b $e |- B = ( Base ` R ) $.
+    sdrginvb.0 $e |- .0. = ( 0g ` R ) $.
+    sdrginvb.i $e |- I = ( invr ` R ) $.
+    sdrginvb.a $e |- ( ph -> A e. ( SubDRing ` R ) ) $.
+    sdrginvb.x $e |- ( ph -> X e. B ) $.
+    sdrginvb.x0 $e |- ( ph -> X =/= .0. ) $.
+    $( The inverse of a nonzero element of a division ring is in a
+       sub-division-ring iff the element is.  Mathlib states it for any subset
+       closed under an involutive inverse.  Ported from theorem "inv__mem__iff"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Subgroup.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sdrginvb $p |- ( ph -> ( ( I ` X ) e. A <-> X e. A ) ) $=
+      ( vx cfv wcel wa wceq syl adantr csdrg cdr sdrgrcl drnginvinv cv csn cdif
+      fveq2 eleq1d csubrg issdrg2 simp3bi simpr wne drnginvrn0 syl3anc eldifsnd
+      wral rspcdva eqeltrrd ex impbid ) AFEOZBPZFBPZAVDVEAVDQZVCEOZFBAVGFRVDACD
+      EFGHIJABDUAOPZDUBPZKBDUCSZLMUDTVFNUEZEOZBPZVGBPNBGUFUGZVCVKVCRVLVGBVKVCEU
+      HUIAVMNVNURZVDAVHVOKVHVIBDUJOPVONDBEGJIUKULSZTVFVCBGAVDUMAVCGUNZVDAVIFCPF
+      GUNZVQVJLMCDEFGHIJUOUPTUQUSUTVAAVEVDAVEQZVMVDNVNFVKFRVLVCBVKFEUHUIAVOVEVP
+      TVSFBGAVEUMAVRVEMTUQUSVAVB $.
+  $}
+
+  ${
+    $( The intersection of two sub-division-rings is a sub-division-ring,
+       which is the meet of subfields in Lean's Mathlib.  Compare ~ sdrgint and
+       ~ subrgin .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sdrgin $p |- ( ( A e. ( SubDRing ` R ) /\ B e. ( SubDRing ` R ) ) -> (
+        A i^i B ) e. ( SubDRing ` R ) ) $=
+      ( csdrg cfv wcel wa cpr cint cin intprg cdr wss c0 wne adantr prssi prnzg
+      sdrgrcl sdrgint syl3anc eqeltrrd ) ACDEZFZBUCFZGZABHZIZABJUCABUCUCKUFCLFZ
+      UGUCMUGNOZUHUCFUDUIUEACSPABUCQUDUJUEABUCRPCUGTUAUB $.
+  $}
+
+  ${
     $d P s $.  $d P x y $.  $d R s $.  $d R x y $.
     primefld.1 $e |- P = ( R |`s |^| ( SubDRing ` R ) ) $.
     $( The smallest sub division ring of a division ring, here named ` P ` , is

@@ -267578,6 +267578,297 @@ $)
   $}
 
   ${
+    ringmnegcom.b $e |- B = ( Base ` R ) $.
+    ringmnegcom.t $e |- .x. = ( .r ` R ) $.
+    ringmnegcom.n $e |- N = ( invg ` R ) $.
+    ringmnegcom.r $e |- ( ph -> R e. Ring ) $.
+    ringmnegcom.x $e |- ( ph -> X e. B ) $.
+    ringmnegcom.y $e |- ( ph -> Y e. B ) $.
+    $( Negation can be moved between the factors of a product in a ring.
+       Compare ~ ringmneg1 and ~ ringmneg2 .  Ported from theorem
+       "neg__mul__comm" in Lean's Mathlib (Mathlib.Algebra.Ring.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ringmnegcom $p |- ( ph -> ( ( N ` X ) .x. Y ) = ( X .x. ( N ` Y ) ) )
+        $=
+      wph cX cN cfv cY c.x co cX cY c.x co cN cfv cX cY cN cfv c.x co wph cB cR c.x cN cX cY ringmnegcom.b ringmnegcom.t ringmnegcom.n ringmnegcom.r ringmnegcom.x ringmnegcom.y ringmneg1 wph cB cR c.x cN cX cY ringmnegcom.b ringmnegcom.t ringmnegcom.n ringmnegcom.r ringmnegcom.x ringmnegcom.y ringmneg2 eqtr4d $.
+  $}
+
+  ${
+    ringadd1mul.b $e |- B = ( Base ` R ) $.
+    ringadd1mul.p $e |- .+ = ( +g ` R ) $.
+    ringadd1mul.t $e |- .x. = ( .r ` R ) $.
+    ringadd1mul.u $e |- .1. = ( 1r ` R ) $.
+    ringadd1mul.r $e |- ( ph -> R e. Ring ) $.
+    ringadd1mul.x $e |- ( ph -> X e. B ) $.
+    ringadd1mul.y $e |- ( ph -> Y e. B ) $.
+    $( Right distributivity with the unity of a ring as second summand.
+       Ported from theorem "add__one__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringadd1mul $p |- ( ph -> ( ( X .+ .1. ) .x. Y ) = ( ( X .x. Y ) .+ Y )
+        ) $=
+      wph cX c.1 c.pl co cY c.x co cX cY c.x co c.1 cY c.x co c.pl co cX cY c.x co cY c.pl co wph cB c.pl cR c.x cX c.1 cY ringadd1mul.b ringadd1mul.p ringadd1mul.t ringadd1mul.r ringadd1mul.x wph cB cR c.1 ringadd1mul.b ringadd1mul.u ringadd1mul.r ringidcld ringadd1mul.y ringdird wph c.1 cY c.x co cY cX cY c.x co c.pl wph cB cR c.x c.1 cY ringadd1mul.b ringadd1mul.t ringadd1mul.u ringadd1mul.r ringadd1mul.y ringlidmd oveq2d eqtrd $.
+  $}
+
+  ${
+    ringmuladd1.b $e |- B = ( Base ` R ) $.
+    ringmuladd1.p $e |- .+ = ( +g ` R ) $.
+    ringmuladd1.t $e |- .x. = ( .r ` R ) $.
+    ringmuladd1.u $e |- .1. = ( 1r ` R ) $.
+    ringmuladd1.r $e |- ( ph -> R e. Ring ) $.
+    ringmuladd1.x $e |- ( ph -> X e. B ) $.
+    ringmuladd1.y $e |- ( ph -> Y e. B ) $.
+    $( Left distributivity with the unity of a ring as second summand.
+       Ported from theorem "mul__add__one" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringmuladd1 $p |- ( ph -> ( X .x. ( Y .+ .1. ) ) = ( ( X .x. Y ) .+ X )
+        ) $=
+      wph cX cY c.1 c.pl co c.x co cX cY c.x co cX c.1 c.x co c.pl co cX cY c.x co cX c.pl co wph cB c.pl cR c.x cX cY c.1 ringmuladd1.b ringmuladd1.p ringmuladd1.t ringmuladd1.r ringmuladd1.x ringmuladd1.y wph cB cR c.1 ringmuladd1.b ringmuladd1.u ringmuladd1.r ringidcld ringdid wph cX c.1 c.x co cX cX cY c.x co c.pl wph cB cR c.x c.1 cX ringmuladd1.b ringmuladd1.t ringmuladd1.u ringmuladd1.r ringmuladd1.x ringridmd oveq2d eqtrd $.
+  $}
+
+  ${
+    ring1addmul.b $e |- B = ( Base ` R ) $.
+    ring1addmul.p $e |- .+ = ( +g ` R ) $.
+    ring1addmul.t $e |- .x. = ( .r ` R ) $.
+    ring1addmul.u $e |- .1. = ( 1r ` R ) $.
+    ring1addmul.r $e |- ( ph -> R e. Ring ) $.
+    ring1addmul.x $e |- ( ph -> X e. B ) $.
+    ring1addmul.y $e |- ( ph -> Y e. B ) $.
+    $( Right distributivity with the unity of a ring as first summand.
+       Ported from theorem "one__add__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ring1addmul $p |- ( ph -> ( ( .1. .+ X ) .x. Y ) = ( Y .+ ( X .x. Y ) )
+        ) $=
+      wph c.1 cX c.pl co cY c.x co c.1 cY c.x co cX cY c.x co c.pl co cY cX cY c.x co c.pl co wph cB c.pl cR c.x c.1 cX cY ring1addmul.b ring1addmul.p ring1addmul.t ring1addmul.r wph cB cR c.1 ring1addmul.b ring1addmul.u ring1addmul.r ringidcld ring1addmul.x ring1addmul.y ringdird wph c.1 cY c.x co cY cX cY c.x co c.pl wph cB cR c.x c.1 cY ring1addmul.b ring1addmul.t ring1addmul.u ring1addmul.r ring1addmul.y ringlidmd oveq1d eqtrd $.
+  $}
+
+  ${
+    ringmul1add.b $e |- B = ( Base ` R ) $.
+    ringmul1add.p $e |- .+ = ( +g ` R ) $.
+    ringmul1add.t $e |- .x. = ( .r ` R ) $.
+    ringmul1add.u $e |- .1. = ( 1r ` R ) $.
+    ringmul1add.r $e |- ( ph -> R e. Ring ) $.
+    ringmul1add.x $e |- ( ph -> X e. B ) $.
+    ringmul1add.y $e |- ( ph -> Y e. B ) $.
+    $( Left distributivity with the unity of a ring as first summand.
+       Ported from theorem "mul__one__add" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringmul1add $p |- ( ph -> ( X .x. ( .1. .+ Y ) ) = ( X .+ ( X .x. Y ) )
+        ) $=
+      wph cX c.1 cY c.pl co c.x co cX c.1 c.x co cX cY c.x co c.pl co cX cX cY c.x co c.pl co wph cB c.pl cR c.x cX c.1 cY ringmul1add.b ringmul1add.p ringmul1add.t ringmul1add.r ringmul1add.x wph cB cR c.1 ringmul1add.b ringmul1add.u ringmul1add.r ringidcld ringmul1add.y ringdid wph cX c.1 c.x co cX cX cY c.x co c.pl wph cB cR c.x c.1 cX ringmul1add.b ringmul1add.t ringmul1add.u ringmul1add.r ringmul1add.x ringridmd oveq1d eqtrd $.
+  $}
+
+  ${
+    ringsub1mul.b $e |- B = ( Base ` R ) $.
+    ringsub1mul.t $e |- .x. = ( .r ` R ) $.
+    ringsub1mul.m $e |- .- = ( -g ` R ) $.
+    ringsub1mul.u $e |- .1. = ( 1r ` R ) $.
+    ringsub1mul.r $e |- ( ph -> R e. Ring ) $.
+    ringsub1mul.x $e |- ( ph -> X e. B ) $.
+    ringsub1mul.y $e |- ( ph -> Y e. B ) $.
+    $( Multiplication distributes over subtracting the unity of a ring, on
+       the right.  Special case of ~ ringsubdir .  Ported from theorem
+       "sub__one__mul" in Lean's Mathlib (Mathlib.Algebra.Ring.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ringsub1mul $p |- ( ph -> ( ( X .- .1. ) .x. Y ) = ( ( X .x. Y ) .- Y )
+        ) $=
+      wph cX c.1 c.mi co cY c.x co cX cY c.x co c.1 cY c.x co c.mi co cX cY c.x co cY c.mi co wph cB cR c.x c.mi cX c.1 cY ringsub1mul.b ringsub1mul.t ringsub1mul.m ringsub1mul.r ringsub1mul.x wph cB cR c.1 ringsub1mul.b ringsub1mul.u ringsub1mul.r ringidcld ringsub1mul.y ringsubdir wph c.1 cY c.x co cY cX cY c.x co c.mi wph cB cR c.x c.1 cY ringsub1mul.b ringsub1mul.t ringsub1mul.u ringsub1mul.r ringsub1mul.y ringlidmd oveq2d eqtrd $.
+  $}
+
+  ${
+    ringmulsub1.b $e |- B = ( Base ` R ) $.
+    ringmulsub1.t $e |- .x. = ( .r ` R ) $.
+    ringmulsub1.m $e |- .- = ( -g ` R ) $.
+    ringmulsub1.u $e |- .1. = ( 1r ` R ) $.
+    ringmulsub1.r $e |- ( ph -> R e. Ring ) $.
+    ringmulsub1.x $e |- ( ph -> X e. B ) $.
+    ringmulsub1.y $e |- ( ph -> Y e. B ) $.
+    $( Multiplication distributes over subtracting the unity of a ring, on
+       the left.  Special case of ~ ringsubdi .  Ported from theorem
+       "mul__sub__one" in Lean's Mathlib (Mathlib.Algebra.Ring.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ringmulsub1 $p |- ( ph -> ( X .x. ( Y .- .1. ) ) = ( ( X .x. Y ) .- X )
+        ) $=
+      wph cX cY c.1 c.mi co c.x co cX cY c.x co cX c.1 c.x co c.mi co cX cY c.x co cX c.mi co wph cB cR c.x c.mi cX cY c.1 ringmulsub1.b ringmulsub1.t ringmulsub1.m ringmulsub1.r ringmulsub1.x ringmulsub1.y wph cB cR c.1 ringmulsub1.b ringmulsub1.u ringmulsub1.r ringidcld ringsubdi wph cX c.1 c.x co cX cX cY c.x co c.mi wph cB cR c.x c.1 cX ringmulsub1.b ringmulsub1.t ringmulsub1.u ringmulsub1.r ringmulsub1.x ringridmd oveq2d eqtrd $.
+  $}
+
+  ${
+    ring1submul.b $e |- B = ( Base ` R ) $.
+    ring1submul.t $e |- .x. = ( .r ` R ) $.
+    ring1submul.m $e |- .- = ( -g ` R ) $.
+    ring1submul.u $e |- .1. = ( 1r ` R ) $.
+    ring1submul.r $e |- ( ph -> R e. Ring ) $.
+    ring1submul.x $e |- ( ph -> X e. B ) $.
+    ring1submul.y $e |- ( ph -> Y e. B ) $.
+    $( Multiplication distributes over subtraction from the unity of a ring,
+       on the right.  Special case of ~ ringsubdir .  Ported from theorem
+       "one__sub__mul" in Lean's Mathlib (Mathlib.Algebra.Ring.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ring1submul $p |- ( ph -> ( ( .1. .- X ) .x. Y ) = ( Y .- ( X .x. Y ) )
+        ) $=
+      wph c.1 cX c.mi co cY c.x co c.1 cY c.x co cX cY c.x co c.mi co cY cX cY c.x co c.mi co wph cB cR c.x c.mi c.1 cX cY ring1submul.b ring1submul.t ring1submul.m ring1submul.r wph cB cR c.1 ring1submul.b ring1submul.u ring1submul.r ringidcld ring1submul.x ring1submul.y ringsubdir wph c.1 cY c.x co cY cX cY c.x co c.mi wph cB cR c.x c.1 cY ring1submul.b ring1submul.t ring1submul.u ring1submul.r ring1submul.y ringlidmd oveq1d eqtrd $.
+  $}
+
+  ${
+    ringmul1sub.b $e |- B = ( Base ` R ) $.
+    ringmul1sub.t $e |- .x. = ( .r ` R ) $.
+    ringmul1sub.m $e |- .- = ( -g ` R ) $.
+    ringmul1sub.u $e |- .1. = ( 1r ` R ) $.
+    ringmul1sub.r $e |- ( ph -> R e. Ring ) $.
+    ringmul1sub.x $e |- ( ph -> X e. B ) $.
+    ringmul1sub.y $e |- ( ph -> Y e. B ) $.
+    $( Multiplication distributes over subtraction from the unity of a ring,
+       on the left.  Special case of ~ ringsubdi .  Ported from theorem
+       "mul__one__sub" in Lean's Mathlib (Mathlib.Algebra.Ring.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ringmul1sub $p |- ( ph -> ( X .x. ( .1. .- Y ) ) = ( X .- ( X .x. Y ) )
+        ) $=
+      wph cX c.1 cY c.mi co c.x co cX c.1 c.x co cX cY c.x co c.mi co cX cX cY c.x co c.mi co wph cB cR c.x c.mi cX c.1 cY ringmul1sub.b ringmul1sub.t ringmul1sub.m ringmul1sub.r ringmul1sub.x wph cB cR c.1 ringmul1sub.b ringmul1sub.u ringmul1sub.r ringidcld ringmul1sub.y ringsubdi wph cX c.1 c.x co cX cX cY c.x co c.mi wph cB cR c.x c.1 cX ringmul1sub.b ringmul1sub.t ringmul1sub.u ringmul1sub.r ringmul1sub.x ringridmd oveq1d eqtrd $.
+  $}
+
+  ${
+    ringmul1submul.b $e |- B = ( Base ` R ) $.
+    ringmul1submul.t $e |- .x. = ( .r ` R ) $.
+    ringmul1submul.m $e |- .- = ( -g ` R ) $.
+    ringmul1submul.u $e |- .1. = ( 1r ` R ) $.
+    ringmul1submul.r $e |- ( ph -> R e. Ring ) $.
+    ringmul1submul.x $e |- ( ph -> X e. B ) $.
+    ringmul1submul.y $e |- ( ph -> Y e. B ) $.
+    ringmul1submul.z $e |- ( ph -> Z e. B ) $.
+    $( Expansion of a product of three ring elements whose middle factor is
+       a difference from the unity.  Ported from theorem "mul__one__sub__mul"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ringmul1submul $p |- ( ph -> ( ( X .x. ( .1. .- Y ) ) .x. Z ) = ( ( X
+        .x. Z ) .- ( ( X .x. Y ) .x. Z ) ) ) $=
+      wph cX c.1 cY c.mi co c.x co cZ c.x co cX cX cY c.x co c.mi co cZ c.x co cX cZ c.x co cX cY c.x co cZ c.x co c.mi co wph cX c.1 cY c.mi co c.x co cX cX cY c.x co c.mi co cZ c.x wph cB cR c.x c.1 c.mi cX cY ringmul1submul.b ringmul1submul.t ringmul1submul.m ringmul1submul.u ringmul1submul.r ringmul1submul.x ringmul1submul.y ringmul1sub oveq1d wph cB cR c.x c.mi cX cX cY c.x co cZ ringmul1submul.b ringmul1submul.t ringmul1submul.m ringmul1submul.r ringmul1submul.x wph cB cR c.x cX cY ringmul1submul.b ringmul1submul.t ringmul1submul.r ringmul1submul.x ringmul1submul.y ringcld ringmul1submul.z ringsubdir eqtrd $.
+  $}
+
+  ${
+    ringsqsubcom.b $e |- B = ( Base ` R ) $.
+    ringsqsubcom.p $e |- .+ = ( +g ` R ) $.
+    ringsqsubcom.t $e |- .x. = ( .r ` R ) $.
+    ringsqsubcom.m $e |- .- = ( -g ` R ) $.
+    ringsqsubcom.r $e |- ( ph -> R e. Ring ) $.
+    ringsqsubcom.x $e |- ( ph -> X e. B ) $.
+    ringsqsubcom.y $e |- ( ph -> Y e. B ) $.
+    ringsqsubcom.c $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( Difference of two squares of commuting elements of a ring, written
+       with the sum first.  See ~ cringsqsub for commutative rings.  Ported
+       from theorem "Commute.mul__self__sub__mul__self__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringsqsubcom $p |- ( ph -> ( ( X .x. X ) .- ( Y .x. Y ) ) = ( ( X .+ Y
+        ) .x. ( X .- Y ) ) ) $=
+      wph cX cY c.pl co cX cY c.mi co c.x co cX cX c.x co cY cY c.x co c.mi co wph cX cY c.pl co cX cY c.mi co c.x co cX cX cY c.mi co c.x co cY cX cY c.mi co c.x co c.pl co cX cX c.x co cX cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co c.pl co cX cX c.x co cY cY c.x co c.mi co wph cB c.pl cR c.x cX cY cX cY c.mi co ringsqsubcom.b ringsqsubcom.p ringsqsubcom.t ringsqsubcom.r ringsqsubcom.x ringsqsubcom.y wph cB cR c.mi cX cY ringsqsubcom.b ringsqsubcom.m wph cR ringsqsubcom.r ringgrpd ringsqsubcom.x ringsqsubcom.y grpsubcld ringdird wph cX cX cY c.mi co c.x co cX cX c.x co cX cY c.x co c.mi co cY cX cY c.mi co c.x co cX cY c.x co cY cY c.x co c.mi co c.pl wph cB cR c.x c.mi cX cX cY ringsqsubcom.b ringsqsubcom.t ringsqsubcom.m ringsqsubcom.r ringsqsubcom.x ringsqsubcom.x ringsqsubcom.y ringsubdi wph cY cX cY c.mi co c.x co cY cX c.x co cY cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co wph cB cR c.x c.mi cY cX cY ringsqsubcom.b ringsqsubcom.t ringsqsubcom.m ringsqsubcom.r ringsqsubcom.y ringsqsubcom.x ringsqsubcom.y ringsubdi wph cY cX c.x co cX cY c.x co cY cY c.x co c.mi wph cX cY c.x co cY cX c.x co ringsqsubcom.c eqcomd oveq1d eqtrd oveq12d wph cR cgrp wcel cX cX c.x co cB wcel cX cY c.x co cB wcel cY cY c.x co cB wcel cX cX c.x co cX cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co c.pl co cX cX c.x co cY cY c.x co c.mi co wceq wph cR ringsqsubcom.r ringgrpd wph cB cR c.x cX cX ringsqsubcom.b ringsqsubcom.t ringsqsubcom.r ringsqsubcom.x ringsqsubcom.x ringcld wph cB cR c.x cX cY ringsqsubcom.b ringsqsubcom.t ringsqsubcom.r ringsqsubcom.x ringsqsubcom.y ringcld wph cB cR c.x cY cY ringsqsubcom.b ringsqsubcom.t ringsqsubcom.r ringsqsubcom.y ringsqsubcom.y ringcld cB c.pl cR c.mi cX cX c.x co cX cY c.x co cY cY c.x co ringsqsubcom.b ringsqsubcom.p ringsqsubcom.m grpnpncan syl13anc 3eqtrd eqcomd $.
+  $}
+
+  ${
+    ringsqsubcom2.b $e |- B = ( Base ` R ) $.
+    ringsqsubcom2.p $e |- .+ = ( +g ` R ) $.
+    ringsqsubcom2.t $e |- .x. = ( .r ` R ) $.
+    ringsqsubcom2.m $e |- .- = ( -g ` R ) $.
+    ringsqsubcom2.r $e |- ( ph -> R e. Ring ) $.
+    ringsqsubcom2.x $e |- ( ph -> X e. B ) $.
+    ringsqsubcom2.y $e |- ( ph -> Y e. B ) $.
+    ringsqsubcom2.c $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( Difference of two squares of commuting elements of a ring, written
+       with the difference first.  Compare ~ ringsqsubcom .  Ported from
+       theorem "Commute.mul__self__sub__mul__self__eq'" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringsqsubcom2 $p |- ( ph -> ( ( X .x. X ) .- ( Y .x. Y ) ) = ( ( X .- Y
+        ) .x. ( X .+ Y ) ) ) $=
+      wph cX cY c.mi co cX cY c.pl co c.x co cX cX c.x co cY cY c.x co c.mi co wph cX cY c.mi co cX cY c.pl co c.x co cX cY c.mi co cX c.x co cX cY c.mi co cY c.x co c.pl co cX cX c.x co cX cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co c.pl co cX cX c.x co cY cY c.x co c.mi co wph cB c.pl cR c.x cX cY c.mi co cX cY ringsqsubcom2.b ringsqsubcom2.p ringsqsubcom2.t ringsqsubcom2.r wph cB cR c.mi cX cY ringsqsubcom2.b ringsqsubcom2.m wph cR ringsqsubcom2.r ringgrpd ringsqsubcom2.x ringsqsubcom2.y grpsubcld ringsqsubcom2.x ringsqsubcom2.y ringdid wph cX cY c.mi co cX c.x co cX cX c.x co cX cY c.x co c.mi co cX cY c.mi co cY c.x co cX cY c.x co cY cY c.x co c.mi co c.pl wph cX cY c.mi co cX c.x co cX cX c.x co cY cX c.x co c.mi co cX cX c.x co cX cY c.x co c.mi co wph cB cR c.x c.mi cX cY cX ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.m ringsqsubcom2.r ringsqsubcom2.x ringsqsubcom2.y ringsqsubcom2.x ringsubdir wph cY cX c.x co cX cY c.x co cX cX c.x co c.mi wph cX cY c.x co cY cX c.x co ringsqsubcom2.c eqcomd oveq2d eqtrd wph cB cR c.x c.mi cX cY cY ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.m ringsqsubcom2.r ringsqsubcom2.x ringsqsubcom2.y ringsqsubcom2.y ringsubdir oveq12d wph cR cgrp wcel cX cX c.x co cB wcel cX cY c.x co cB wcel cY cY c.x co cB wcel cX cX c.x co cX cY c.x co c.mi co cX cY c.x co cY cY c.x co c.mi co c.pl co cX cX c.x co cY cY c.x co c.mi co wceq wph cR ringsqsubcom2.r ringgrpd wph cB cR c.x cX cX ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.r ringsqsubcom2.x ringsqsubcom2.x ringcld wph cB cR c.x cX cY ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.r ringsqsubcom2.x ringsqsubcom2.y ringcld wph cB cR c.x cY cY ringsqsubcom2.b ringsqsubcom2.t ringsqsubcom2.r ringsqsubcom2.y ringsqsubcom2.y ringcld cB c.pl cR c.mi cX cX c.x co cX cY c.x co cY cY c.x co ringsqsubcom2.b ringsqsubcom2.p ringsqsubcom2.m grpnpncan syl13anc 3eqtrd eqcomd $.
+  $}
+
+  ${
+    cringsqsub.b $e |- B = ( Base ` R ) $.
+    cringsqsub.p $e |- .+ = ( +g ` R ) $.
+    cringsqsub.t $e |- .x. = ( .r ` R ) $.
+    cringsqsub.m $e |- .- = ( -g ` R ) $.
+    cringsqsub.r $e |- ( ph -> R e. CRing ) $.
+    cringsqsub.x $e |- ( ph -> X e. B ) $.
+    cringsqsub.y $e |- ( ph -> Y e. B ) $.
+    $( Difference of two squares in a commutative ring.  Special case of ~
+       ringsqsubcom .  Ported from theorem "mul__self__sub__mul__self" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Commute).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cringsqsub $p |- ( ph -> ( ( X .x. X ) .- ( Y .x. Y ) ) = ( ( X .+ Y )
+        .x. ( X .- Y ) ) ) $=
+      wph cB c.pl cR c.x c.mi cX cY cringsqsub.b cringsqsub.p cringsqsub.t cringsqsub.m wph cR cringsqsub.r crngringd cringsqsub.x cringsqsub.y wph cB cR c.x cX cY cringsqsub.b cringsqsub.t cringsqsub.r cringsqsub.x cringsqsub.y crngcomd ringsqsubcom $.
+  $}
+
+  ${
+    ringsqsub1.b $e |- B = ( Base ` R ) $.
+    ringsqsub1.p $e |- .+ = ( +g ` R ) $.
+    ringsqsub1.t $e |- .x. = ( .r ` R ) $.
+    ringsqsub1.m $e |- .- = ( -g ` R ) $.
+    ringsqsub1.u $e |- .1. = ( 1r ` R ) $.
+    ringsqsub1.r $e |- ( ph -> R e. Ring ) $.
+    ringsqsub1.x $e |- ( ph -> X e. B ) $.
+    $( A square minus the unity of a ring factors as a product.  Ported from
+       theorem "mul__self__sub__one" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringsqsub1 $p |- ( ph -> ( ( X .x. X ) .- .1. ) = ( ( X .+ .1. ) .x. (
+        X .- .1. ) ) ) $=
+      wph cX cX c.x co c.1 c.1 c.x co c.mi co cX cX c.x co c.1 c.mi co cX c.1 c.pl co cX c.1 c.mi co c.x co wph c.1 c.1 c.x co c.1 cX cX c.x co c.mi wph cB cR c.x c.1 c.1 ringsqsub1.b ringsqsub1.t ringsqsub1.u ringsqsub1.r wph cB cR c.1 ringsqsub1.b ringsqsub1.u ringsqsub1.r ringidcld ringlidmd oveq2d wph cB c.pl cR c.x c.mi cX c.1 ringsqsub1.b ringsqsub1.p ringsqsub1.t ringsqsub1.m ringsqsub1.r ringsqsub1.x wph cB cR c.1 ringsqsub1.b ringsqsub1.u ringsqsub1.r ringidcld wph cX c.1 c.x co cX c.1 cX c.x co wph cB cR c.x c.1 cX ringsqsub1.b ringsqsub1.t ringsqsub1.u ringsqsub1.r ringsqsub1.x ringridmd wph cB cR c.x c.1 cX ringsqsub1.b ringsqsub1.t ringsqsub1.u ringsqsub1.r ringsqsub1.x ringlidmd eqtr4d ringsqsubcom eqtr3d $.
+  $}
+
+  ${
     $d x y B $.  $d x y R $.  $d x y .x. $.  $d x y .X. $.  $d x y X $.
     $d x N $.  $d x y Y $.
     mulgass2.b $e |- B = ( Base ` R ) $.

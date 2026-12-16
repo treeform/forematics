@@ -202582,6 +202582,131 @@ $)
       SASBTIUTABEUDABGABEUBGUCMAUEUFUGUHUIUQUJUKULUMUNUO $.
   $}
 
+  ${
+    negexpm1d.a $e |- ( ph -> A e. CC ) $.
+    negexpm1d.n $e |- ( ph -> N e. NN0 ) $.
+    $( A power of a negative is the same power of ` -u 1 ` times the power.
+       Compare ~ oexpneg and ~ sqneg .  Ported from theorem "neg__pow" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Commute).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    negexpm1d $p |- ( ph -> ( -u A ^ N ) = ( ( -u 1 ^ N ) x. ( A ^ N ) ) )
+        $=
+      ( c1 cneg cmul co cexp mulm1d oveq1d cc wcel neg1cn a1i mulexpd eqtr3d )
+      AFGZBHIZCJIBGZCJISCJIBCJIHIATUACJABDKLASBCSMNAOPDEQR $.
+  $}
+
+  ${
+    eexpnegd.a $e |- ( ph -> A e. CC ) $.
+    eexpnegd.n $e |- ( ph -> N e. NN0 ) $.
+    eexpnegd.e $e |- ( ph -> 2 || N ) $.
+    $( An even power of a negative is the power itself.  Compare ~ oexpneg
+       and ~ sqneg .  Ported from theorem "Even.neg__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Parity).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eexpnegd $p |- ( ph -> ( -u A ^ N ) = ( A ^ N ) ) $=
+      ( cneg cexp co c1 cmul negexpm1d cdvds wbr wceq m1expe syl oveq1d expcld
+      c2 mullidd 3eqtrd ) ABGCHIJGCHIZBCHIZKIJUDKIUDABCDELAUCJUDKATCMNUCJOFCPQR
+      AUDABCDESUAUB $.
+  $}
+
+  ${
+    absexpevend.a $e |- ( ph -> A e. RR ) $.
+    absexpevend.n $e |- ( ph -> N e. NN0 ) $.
+    absexpevend.e $e |- ( ph -> 2 || N ) $.
+    $( An even power of the absolute value of a real is the power of the
+       real itself.  Compare ~ absexp and ~ absresq .  Ported from theorem
+       "Even.pow__abs" in Lean's Mathlib (Mathlib.Algebra.Order.Ring.Abs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    absexpevend $p |- ( ph -> ( ( abs ` A ) ^ N ) = ( A ^ N ) ) $=
+      ( cabs cfv wceq cexp co cneg wa simpr oveq1d recnd eexpnegd adantr eqtrd
+      cr wcel wo absor syl mpjaodan ) ABGHZBIZUFCJKZBCJKZIUFBLZIZAUGMUFBCJAUGNO
+      AUKMZUHUJCJKZUIULUFUJCJAUKNOAUMUIIUKABCABDPEFQRSABTUAUGUKUBDBUCUDUE $.
+  $}
+
+  ${
+    absm1expd.n $e |- ( ph -> N e. NN0 ) $.
+    $( The absolute value of a power of ` -u 1 ` is 1.  Compare ~ m1expcl2 .
+       Ported from theorem "abs__neg__one__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absm1expd $p |- ( ph -> ( abs ` ( -u 1 ^ N ) ) = 1 ) $=
+      ( c1 cneg cexp co cabs cfv wcel neg1cn a1i absexpd 1cnd absnegd wceq abs1
+      cc eqtrd oveq1d cz nn0zd 1exp syl 3eqtrd ) ADEZBFGHIUFHIZBFGDBFGZDAUFBUFR
+      JAKLCMAUGDBFAUGDHIZDADANOUIDPAQLSTABUAJUHDPABCUBBUCUDUE $.
+  $}
+
+  ${
+    expevengt0d.a $e |- ( ph -> A e. RR ) $.
+    expevengt0d.a0 $e |- ( ph -> A =/= 0 ) $.
+    expevengt0d.n $e |- ( ph -> N e. NN0 ) $.
+    expevengt0d.e $e |- ( ph -> 2 || N ) $.
+    $( An even power of a nonzero real is positive.  Compare ~ sqgt0 and ~
+       expgt0 .  Ported from theorem "Even.pow__pos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    expevengt0d $p |- ( ph -> 0 < ( A ^ N ) ) $=
+      ( cc0 cabs cfv cexp co clt cr wcel cz wbr recnd abscld nn0zd cc wb absgt0
+      wne syl mpbid expgt0 syl3anc absexpevend breqtrd ) AHBIJZCKLZBCKLMAUKNOCP
+      OHUKMQZHULMQABABDRZSACFTABHUDZUMEABUAOUOUMUBUNBUCUEUFUKCUGUHABCDFGUIUJ $.
+  $}
+
+  ${
+    leexpevennegd.a $e |- ( ph -> A e. RR ) $.
+    leexpevennegd.b $e |- ( ph -> B e. RR ) $.
+    leexpevennegd.n $e |- ( ph -> N e. NN0 ) $.
+    leexpevennegd.e $e |- ( ph -> 2 || N ) $.
+    leexpevennegd.b0 $e |- ( ph -> B <_ 0 ) $.
+    leexpevennegd.ab $e |- ( ph -> A <_ B ) $.
+    $( Even powers reverse the ordering of nonpositive reals.  Compare ~
+       leexp1ad .  Ported from theorem "Even.pow__le__pow__of__nonpos" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    leexpevennegd $p |- ( ph -> ( B ^ N ) <_ ( A ^ N ) ) $=
+      ( cneg cexp co cle recnd eexpnegd renegcld cc0 wbr mpbid le0neg1d breqtrd
+      lenegd leexp1ad eqbrtrrd ) ACKZDLMZCDLMBDLMZNACDACFOGHPAUGBKZDLMUHNAUFUID
+      ACFQABEQGACRNSRUFNSIACFUATABCNSUFUINSJABCEFUCTUDABDABEOGHPUBUE $.
+  $}
+
+  ${
+    explt0bd.a $e |- ( ph -> A e. RR ) $.
+    explt0bd.n $e |- ( ph -> N e. NN ) $.
+    explt0bd.o $e |- ( ph -> -. 2 || N ) $.
+    $( A real raised to an odd power is negative iff it is negative.
+       Compare ~ expgt0b .  Ported from theorem "Odd.pow__neg__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    explt0bd $p |- ( ph -> ( A < 0 <-> ( A ^ N ) < 0 ) ) $=
+      ( cc0 clt wbr cneg cexp co lt0neg1d renegcld expgt0b cc wcel cn c2 cdvds
+      wn wceq recnd oexpneg syl3anc breq2d nnnn0d reexpcld bitr4d 3bitrd ) ABGH
+      IGBJZHIGUKCKLZHIZBCKLZGHIZABDMAUKCABDNEFOAUMGUNJZHIUOAULUPGHABPQCRQSCTIUA
+      ULUPUBABDUCEFBCUDUEUFAUNABCDACEUGUHMUIUJ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -345790,6 +345790,75 @@ $)
   $}
 
   ${
+    $( The empty subspace of a topology is connected.  Compare ~ indisconn .
+       Ported from theorem "isPreconnected__empty" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    connrest0 $p |- ( J e. Top -> ( J |`t (/) ) e. Conn ) $=
+      ( ctop wcel c0 crest co csn cconn rest0 cpr indisconn eqeltri a1i eqeltrd
+      dfsn2 ) ABCZADEFDGZHAIQHCPQDDJHDODKLMN $.
+  $}
+
+  ${
+    $( A singleton subspace of a topology is connected.  Compare ~ indisconn
+       .  Ported from theorem "isPreconnected__singleton" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    connrestsn $p |- ( ( J e. ( TopOn ` X ) /\ A e. X ) -> ( J |`t { A } )
+        e. Conn ) $=
+      ( ctopon cfv wcel wa csn crest co cpw cconn restsn2 c0 cpr pwsn indisconn
+      eqeltri a1i eqeltrd ) BCDEFACFGZBAHZIJUBKZLABCMUCLFUAUCNUBOLAPUBQRST $.
+  $}
+
+  ${
+    conncloel.1 $e |- X = U. J $.
+    $( In a connected space, the only sets that are both open and closed are
+       the empty set and the whole space.  Compare ~ connclo and ~ isconn .
+       Ported from theorem "isClopen__iff" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Clopen).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conncloel $p |- ( J e. Conn -> ( A e. ( J i^i ( Clsd ` J ) ) <-> ( A =
+        (/) \/ A = X ) ) ) $=
+      ( cconn wcel ccld cfv cin c0 cpr wceq wo ctop isconn biimpi simprd eleq2d
+      wa cvv wb 0ex a1i cuni simpld uniexg syl eqeltrid elpr2g syl2anc bitrd )
+      BEFZABBGHIZFAJCKZFZAJLACLMZULUMUNAULBNFZUMUNLZULUQURSBCDOPZQRULJTFZCTFUOU
+      PUAUTULUBUCULCBUDZTDULUQVATFULUQURUSUEBNUFUGUHAJCTTUIUJUK $.
+  $}
+
+  ${
+    $( A set lying between a connected subspace and its closure is
+       connected.  Compare ~ clsconn .  Ported from theorem
+       "IsPreconnected.subset__closure" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    connsscls $p |- ( ( ( J e. ( TopOn ` X ) /\ A C_ X /\ ( J |`t A ) e.
+        Conn ) /\ ( A C_ B /\ B C_ ( ( cls ` J ) ` A ) ) ) -> ( J |`t B ) e.
+        Conn ) $=
+      ( ctopon cfv wcel wss crest co cconn ccl wa cvv wceq sseqtrd eqid syl2anc
+      syl syl3anc w3a simpl1 ssid a1i toponmax simprr cuni ctop topontop simpl2
+      toponuni clsss3 sseqtrrd sstrd ssexd restabs simprl restcls sseqin2 sylib
+      cin eqtrd oveq2d resttopon simpl3 eqeltrd clsconn eqeltrrd ) CDEFZGZADHZC
+      AIJZKGZUAZABHZBACLFFZHZMZMZCBIJZBIJZVTKVSVJBBHZBNGZWAVTOVJVKVMVRUBZWBVSBU
+      CUDVSBDCVSVJDCGWDDCUESVSBVPDVNVOVQUFZVSVPCUGZDVSCUHGZAWFHVPWFHVSVJWGWDDCU
+      ISZVSADWFVJVKVMVRUJVSVJDWFOWDDCUKSZPACWFWFQZULRWIUMUNZUOZBBCVINUPTVSVTAVT
+      LFFZIJZWAKVSWMBVTIVSWMVPBVAZBVSWGBWFHVOWMWOOWHVSBDWFWKWIPVNVOVQUQZACVTWFB
+      WJVTQURTVSVQWOBOWEBVPUSUTVBVCVSVTBEFGZVOVTAIJZKGWNKGVSVJBDHWQWDWKBCDVDRWP
+      VSWRVLKVSVJVOWCWRVLOWDWPWLABCVINUPTVJVKVMVRVEVFAVTBVGTVHVH $.
+  $}
+
+  ${
     $d x J $.  $d x X $.
     t1connperf.1 $e |- X = U. J $.
     $( A connected T_1 space is perfect, unless it is the topology of a

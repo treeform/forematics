@@ -231032,6 +231032,122 @@ $)
       ABCEHIUKOPSVOTUIUJUL $.
   $}
 
+  ${
+    latjcongl.b $e |- B = ( Base ` K ) $.
+    latjcongl.l $e |- .<_ = ( le ` K ) $.
+    latjcongl.j $e |- .\/ = ( join ` K ) $.
+    $( Two joins with the same left operand are equal iff each right operand
+       is less than or equal to the other join.  Closed form of ~ latjcongld .
+       Ported from theorem "sup__eq__sup__iff__left" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latjcongl $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X .\/ Y ) = ( X .\/ Z ) <-> ( Y .<_ ( X .\/ Z ) /\ Z .<_ ( X .\/ Y ) )
+        ) ) $=
+      ( clat wcel w3a wa co wbr latlej2 syl3anc adantr ex simpr1 simpr2 breqtrd
+      wceq simpl simpr simpr3 breqtrrd jca simpll simplr1 simplr2 simprl simprr
+      simplr3 latjcongld impbid ) CKLZEALZFALZGALZMZNZEFBOZEGBOZUDZFVEDPZGVDDPZ
+      NZVCVFVIVCVFNZVGVHVJFVDVEDVCFVDDPZVFVCURUSUTVKURVBUEZURUSUTVAUAZURUSUTVAU
+      BABCDEFHIJQRSVCVFUFZUCVJGVEVDDVCGVEDPZVFVCURUSVAVOVLVMURUSUTVAUGABCDEGHIJ
+      QRSVNUHUITVCVIVFVCVINABCDEFGHIJURVBVIUJUSUTVAURVIUKUSUTVAURVIULUSUTVAURVI
+      UOVCVGVHUMVCVGVHUNUPTUQ $.
+  $}
+
+  ${
+    latjcongr.b $e |- B = ( Base ` K ) $.
+    latjcongr.l $e |- .<_ = ( le ` K ) $.
+    latjcongr.j $e |- .\/ = ( join ` K ) $.
+    $( Two joins with the same right operand are equal iff each left operand
+       is less than or equal to the other join.  Closed form of ~ latjcongrd .
+       Ported from theorem "sup__eq__sup__iff__right" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Fable 5.2 AI model, not by a
+       human, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    latjcongr $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X .\/ Z ) = ( Y .\/ Z ) <-> ( X .<_ ( Y .\/ Z ) /\ Y .<_ ( X .\/ Z ) )
+        ) ) $=
+      ( clat wcel w3a wa co wbr latlej1 syl3anc adantr ex simpr1 simpr3 breqtrd
+      wceq simpl simpr simpr2 breqtrrd jca simpll simplr1 simplr2 simprl simprr
+      simplr3 latjcongrd impbid ) CKLZEALZFALZGALZMZNZEGBOZFGBOZUDZEVEDPZFVDDPZ
+      NZVCVFVIVCVFNZVGVHVJEVDVEDVCEVDDPZVFVCURUSVAVKURVBUEZURUSUTVAUAURUSUTVAUB
+      ZABCDEGHIJQRSVCVFUFZUCVJFVEVDDVCFVEDPZVFVCURUTVAVOVLURUSUTVAUGVMABCDFGHIJ
+      QRSVNUHUITVCVIVFVCVINABCDEFGHIJURVBVIUJUSUTVAURVIUKUSUTVAURVIULUSUTVAURVI
+      UOVCVGVHUMVCVGVHUNUPTUQ $.
+  $}
+
+  ${
+    latmcongl.b $e |- B = ( Base ` K ) $.
+    latmcongl.l $e |- .<_ = ( le ` K ) $.
+    latmcongl.m $e |- ./\ = ( meet ` K ) $.
+    $( Two meets with the same left operand are equal iff each meet is less
+       than or equal to the right operand of the other.  Closed form of ~
+       latmcongld .  Ported from theorem "inf__eq__inf__iff__left" in Lean's
+       Mathlib (Mathlib.Order.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmcongl $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X ./\ Y ) = ( X ./\ Z ) <-> ( ( X ./\ Z ) .<_ Y /\ ( X ./\ Y ) .<_ Z )
+        ) ) $=
+      ( clat wcel w3a wa co wbr latmle2 syl3anc adantr ex simpr simpr1 eqbrtrrd
+      wceq simpl simpr2 simpr3 eqbrtrd jca simpll simplr1 simplr2 simprl simprr
+      simplr3 latmcongld impbid ) BKLZEALZFALZGALZMZNZEFDOZEGDOZUDZVEFCPZVDGCPZ
+      NZVCVFVIVCVFNZVGVHVJVDVEFCVCVFUAZVCVDFCPZVFVCURUSUTVLURVBUEZURUSUTVAUBZUR
+      USUTVAUFABCDEFHIJQRSUCVJVDVEGCVKVCVEGCPZVFVCURUSVAVOVMVNURUSUTVAUGABCDEGH
+      IJQRSUHUITVCVIVFVCVINABCDEFGHIJURVBVIUJUSUTVAURVIUKUSUTVAURVIULUSUTVAURVI
+      UOVCVGVHUMVCVGVHUNUPTUQ $.
+  $}
+
+  ${
+    latmcongr.b $e |- B = ( Base ` K ) $.
+    latmcongr.l $e |- .<_ = ( le ` K ) $.
+    latmcongr.m $e |- ./\ = ( meet ` K ) $.
+    $( Two meets with the same right operand are equal iff each meet is less
+       than or equal to the left operand of the other.  Closed form of ~
+       latmcongrd .  Ported from theorem "inf__eq__inf__iff__right" in Lean's
+       Mathlib (Mathlib.Order.Lattice).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    latmcongr $p |- ( ( K e. Lat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X ./\ Z ) = ( Y ./\ Z ) <-> ( ( Y ./\ Z ) .<_ X /\ ( X ./\ Z ) .<_ Y )
+        ) ) $=
+      ( clat wcel w3a wa co wbr latmle1 syl3anc adantr ex simpr simpr1 eqbrtrrd
+      wceq simpl simpr3 simpr2 eqbrtrd jca simpll simplr1 simplr2 simprl simprr
+      simplr3 latmcongrd impbid ) BKLZEALZFALZGALZMZNZEGDOZFGDOZUDZVEECPZVDFCPZ
+      NZVCVFVIVCVFNZVGVHVJVDVEECVCVFUAZVCVDECPZVFVCURUSVAVLURVBUEZURUSUTVAUBURU
+      SUTVAUFZABCDEGHIJQRSUCVJVDVEFCVKVCVEFCPZVFVCURUTVAVOVMURUSUTVAUGVNABCDFGH
+      IJQRSUHUITVCVIVFVCVINABCDEFGHIJURVBVIUJUSUTVAURVIUKUSUTVAURVIULUSUTVAURVI
+      UOVCVGVHUMVCVGVHUNUPTUQ $.
+  $}
+
+  ${
+    dlatlecan.b $e |- B = ( Base ` K ) $.
+    dlatlecan.l $e |- .<_ = ( le ` K ) $.
+    dlatlecan.j $e |- .\/ = ( join ` K ) $.
+    dlatlecan.m $e |- ./\ = ( meet ` K ) $.
+    $( Cancellation law for the ordering of a distributive lattice: an
+       element is less than or equal to another if this holds for both their
+       meets and their joins with a third element.  Closed form of ~ dlatlecand
+       .  Ported from theorem "le__of__inf__le__sup__le" in Lean's Mathlib
+       (Mathlib.Order.Defs.Lattice).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    dlatlecan $p |- ( ( K e. DLat /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        ( ( X ./\ Z ) .<_ ( Y ./\ Z ) /\ ( X .\/ Z ) .<_ ( Y .\/ Z ) ) -> X .<_
+        Y ) ) $=
+      ( cdlat wcel w3a wa co wbr simpll simplr1 simplr2 simplr3 simprl simprr
+      dlatlecand ex ) CMNZFANZGANZHANZOZPZFHEQGHEQDRZFHBQGHBQDRZPZFGDRULUOPABCD
+      EFGHIJKLUGUKUOSUHUIUJUGUOTUHUIUJUGUOUAUHUIUJUGUOUBULUMUNUCULUMUNUDUEUF $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

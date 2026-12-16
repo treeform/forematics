@@ -253113,6 +253113,395 @@ $)
   $}
 
   ${
+    $d y A $.
+    $d y G $.
+    $d y O $.
+    $d y X $.
+    $d y .x. $.
+    $d y .0. $.
+    odeq0.b $e |- X = ( Base ` G ) $.
+    odeq0.o $e |- O = ( od ` G ) $.
+    odeq0.t $e |- .x. = ( .g ` G ) $.
+    odeq0.z $e |- .0. = ( 0g ` G ) $.
+    $( An element has order zero exactly when no positive multiple of it is
+       the identity.  Compare ~ odlem1 .  Ported from theorem
+       "orderOf__eq__zero__iff'" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odeq0 $p |- ( A e. X -> ( ( O ` A ) = 0 <-> A. y e. NN ( y .x. A ) =/=
+        .0. ) ) $=
+      ( wcel cfv cc0 wceq cv co wne cn wral wa w3a cfz odlem2 elfznn nnne0 3syl
+      c1 3expia necon2d ralrimdva wn odid oveq1 neeq1d rspcv com12 necon2bd cn0
+      syl5com wo odcl elnn0 sylib ord syld impbid ) BFLZBEMZNOZAPZBCQZGRZASTZVH
+      VJVMASVHVKSLZUAVLGVINVHVOVLGOZVINRZVHVOVPUBVIUHVKUCQLVISLZVQBCDVKEFGHIJKU
+      DVIVKUEVIUFUGUIUJUKVHVNVRULZVJVHVIBCQZGOVNVSBCDEFGHIJKUMVNVRVTGVRVNVTGRZV
+      MWAAVISVKVIOVLVTGVKVIBCUNUOUPUQURUTVHVRVJVHVIUSLVRVJVABDEFHIVBVIVCVDVEVFV
+      G $.
+  $}
+
+  ${
+    odle.b $e |- X = ( Base ` G ) $.
+    odle.o $e |- O = ( od ` G ) $.
+    odle.t $e |- .x. = ( .g ` G ) $.
+    odle.z $e |- .0. = ( 0g ` G ) $.
+    $( The order of an element is at most any positive multiplier that
+       annihilates it.  Compare ~ odlem2 .  Ported from theorem
+       "orderOf__le__of__pow__eq__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odle $p |- ( ( A e. X /\ N e. NN /\ ( N .x. A ) = .0. ) -> ( O ` A ) <_
+        N ) $=
+      ( wcel cn co wceq w3a cfv c1 cfz cle wbr odlem2 elfzle2 syl ) AFLDMLDABNG
+      OPAEQZRDSNLUEDTUAABCDEFGHIJKUBUERDUCUD $.
+  $}
+
+  ${
+    odmulgne0.b $e |- X = ( Base ` G ) $.
+    odmulgne0.o $e |- O = ( od ` G ) $.
+    odmulgne0.t $e |- .x. = ( .g ` G ) $.
+    odmulgne0.z $e |- .0. = ( 0g ` G ) $.
+    $( A positive multiple of an element by less than its order is not the
+       identity.  Compare ~ odle .  Ported from theorem
+       "pow__ne__one__of__lt__orderOf" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odmulgne0 $p |- ( ( A e. X /\ N e. NN /\ N < ( O ` A ) ) -> ( N .x. A )
+        =/= .0. ) $=
+      ( wcel cn cfv clt wbr co wne wa wn wceq cle simpr nnred simpl odcl nn0red
+      cn0 syl ltnled odle 3expia con3d sylbid df-ne imbitrrdi 3impia ) AFLZDMLZ
+      DAENZOPZDABQZGRZURUSSZVAVBGUAZTZVCVDVAUTDUBPZTVFVDDUTVDDURUSUCUDVDUTVDURU
+      TUHLURUSUEACEFHIUFUIUGUJVDVEVGURUSVEVGABCDEFGHIJKUKULUMUNVBGUOUPUQ $.
+  $}
+
+  ${
+    $d y A $.
+    $d y G $.
+    $d y N $.
+    $d y O $.
+    $d y X $.
+    $d y .x. $.
+    $d y .0. $.
+    odeqnn.b $e |- X = ( Base ` G ) $.
+    odeqnn.o $e |- O = ( od ` G ) $.
+    odeqnn.t $e |- .x. = ( .g ` G ) $.
+    odeqnn.z $e |- .0. = ( 0g ` G ) $.
+    $( The order of an element is a given positive integer ` N ` exactly
+       when the multiple by ` N ` is the identity and no smaller positive
+       multiple is.  Compare ~ odeq .  Ported from theorem "orderOf__eq__iff"
+       in Lean's Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    odeqnn $p |- ( ( A e. X /\ N e. NN ) -> ( ( O ` A ) = N <-> ( ( N .x. A
+        ) = .0. /\ A. y e. NN ( y < N -> ( y .x. A ) =/= .0. ) ) ) ) $=
+      ( wcel cn wa wceq co clt wbr syl cfv cv wne wral simpr oveq1d simpll odid
+      wi eqtr3d simplr breq2d simplll odmulgne0 3expia syl2anc ralrimiva jca ex
+      sylbird cle wn c1 simprl odlem2 syl3anc elfzle2 elfznn simprr breq1 oveq1
+      cfz neeq1d imbi12d rspcv necon2bd mpd cr wb nnred eqlelt mpbir2and impbid
+      sylc ) BGMZENMZOZBFUAZEPZEBCQZHPZAUBZERSZWLBCQZHUCZUIZANUDZOZWGWIWRWGWIOZ
+      WKWQWSWHBCQZWJHWSWHEBCWGWIUEUFWSWEWTHPZWEWFWIUGBCDFGHIJKLUHZTUJWSWPANWSWL
+      NMZOZWMWLWHRSZWOXDWHEWLRWGWIXCUKULXDWEXCXEWOUIWEWFWIXCUMWSXCUEWEXCXEWOBCD
+      WLFGHIJKLUNUOUPUTUQURUSWGWRWIWGWROZWIWHEVASZWHERSZVBZXFWHVCEVLQMZXGXFWEWF
+      WKXJWEWFWRUGZWEWFWRUKZWGWKWQVDBCDEFGHIJKLVEVFZWHVCEVGTXFXAXIXFWEXAXKXBTXF
+      XHWTHXFWHNMZWQXHWTHUCZUIZXFXJXNXMWHEVHTZWGWKWQVIWPXPAWHNWLWHPZWMXHWOXOWLW
+      HERVJXRWNWTHWLWHBCVKVMVNVOWDVPVQXFWHVRMEVRMWIXGXIOVSXFWHXQVTXFEXLVTWHEWAU
+      PWBUSWC $.
+  $}
+
+  ${
+    mndod1.o $e |- O = ( od ` G ) $.
+    mndod1.z $e |- .0. = ( 0g ` G ) $.
+    $( The order of the identity of a monoid is one.  Compare ~ od1 , which
+       is stated for groups.  Ported from theorem "orderOf__one" in Lean's
+       Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mndod1 $p |- ( G e. Mnd -> ( O ` .0. ) = 1 ) $=
+      ( cmnd wcel cfv c1 cfz co wceq cbs cn cmg eqid mndidcl 1nn a1i syl odlem2
+      mulg1 syl3anc elfz1eq ) AFGZCBHZIIJKGZUFILUECAMHZGZINGZICAOHZKCLZUGUHACUH
+      PZEQZUJUERSUEUIULUNUHUKACUMUKPZUBTCUKAIBUHCUMDUOEUAUCUFIUDT $.
+  $}
+
+  ${
+    mndodeq1.o $e |- O = ( od ` G ) $.
+    mndodeq1.z $e |- .0. = ( 0g ` G ) $.
+    mndodeq1.b $e |- X = ( Base ` G ) $.
+    $( The identity is the only element of a monoid with order one.  Compare
+       ~ odeq1 , which is stated for groups.  Ported from theorem
+       "orderOf__eq__one__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndodeq1 $p |- ( ( G e. Mnd /\ A e. X ) -> ( ( O ` A ) = 1 <-> A = .0.
+        ) ) $=
+      ( cmnd wcel wa cfv c1 wceq cmg co eqid adantl adantr eqtr3d mulg1 odid ex
+      simpr oveq1d wi mndod1 fveq2 eqeq1d syl5ibrcom impbid ) BIJZADJZKZACLZMNZ
+      AENZUNUPUQUNUPKZMABOLZPZAEUNUTANZUPUMVAULDUSBAHUSQZUARSURUOAUSPZUTEURUOMA
+      USUNUPUDUEUNVCENZUPUMVDULAUSBCDEHFVBGUBRSTTUCULUQUPUFUMULUPUQECLZMNBCEFGU
+      GUQUOVEMAECUHUIUJSUK $.
+  $}
+
+  ${
+    mndodmulg2.b $e |- X = ( Base ` G ) $.
+    mndodmulg2.o $e |- O = ( od ` G ) $.
+    mndodmulg2.t $e |- .x. = ( .g ` G ) $.
+    $( The order of a multiple of an element of a monoid divides the order
+       of the element.  Compare ~ odmulg2 , which is stated for groups.  Ported
+       from theorem "orderOf__pow__dvd" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndodmulg2 $p |- ( ( G e. Mnd /\ A e. X /\ N e. NN0 ) -> ( O ` ( N .x.
+        A ) ) || ( O ` A ) ) $=
+      ( wcel cn0 co cfv wceq cmul syl mulgnn0ass syl13anc nn0cnd syl3anc oveq1d
+      cmnd w3a cdvds wbr simp1 simp2 odcl simp3 mulcomd eqtr3d eqid odid oveq2d
+      c0g 3eqtrd mulgnn0z syl2anc eqtrd wb mulgnn0cl oddvdsnn0 mpbird ) CUBJZAF
+      JZDKJZUCZDABLZEMAEMZUDUEZVIVHBLZCUOMZNZVGVKDVLBLZVLVGVKDVIOLZABLZDVIABLZB
+      LZVNVGVIDOLZABLZVKVPVGVDVIKJZVFVEVTVKNVDVEVFUFZVGVEWAVDVEVFUGZACEFGHUHPZV
+      DVEVFUIZWCFBCVIDAGIQRVGVSVOABVGVIDVGVIWDSVGDWESUJUAUKVGVDVFWAVEVPVRNWBWEW
+      DWCFBCDVIAGIQRVGVQVLDBVGVEVQVLNWCABCEFVLGHIVLULZUMPUNUPVGVDVFVNVLNWBWEFBC
+      DVLGIWFUQURUSVGVDVHFJZWAVJVMUTWBVGVDVFVEWGWBWEWCFBCDAGIVATWDVHBCVIEFVLGHI
+      WFVBTVC $.
+  $}
+
+  ${
+    odmhmdvds.b $e |- X = ( Base ` G ) $.
+    odmhmdvds.o $e |- O = ( od ` G ) $.
+    odmhmdvds.p $e |- P = ( od ` H ) $.
+    $( The order of the image of an element under a monoid homomorphism
+       divides the order of the element.  Ported from theorem
+       "orderOf__map__dvd" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odmhmdvds $p |- ( ( F e. ( G MndHom H ) /\ A e. X ) -> ( P ` ( F ` A )
+        ) || ( O ` A ) ) $=
+      ( cmhm co wcel cfv cmg c0g wceq syl eqid syl3anc wa cdvds wbr simpl simpr
+      cn0 odcl mhmmulg odid fveq2d eqtr3d mhm0 eqtrd cbs wb mhmrcl2 wf ffvelcdm
+      cmnd mhmf syl2anc oddvdsnn0 mpbird ) CDEKLMZAGMZUAZACNZBNAFNZUBUCZVHVGEON
+      ZLZEPNZQZVFVKDPNZCNZVLVFVHADONZLZCNZVKVOVFVDVHUFMZVEVRVKQVDVEUDZVFVEVSVDV
+      EUEZADFGHIUGRZWAGVPVJCDEVHAHVPSZVJSZUHTVFVQVNCVFVEVQVNQWAAVPDFGVNHIWCVNSZ
+      UIRUJUKVFVDVOVLQVTDECVLVNWEVLSZULRUMVFEUSMZVGEUNNZMZVSVIVMUOVFVDWGVTDECUP
+      RVFGWHCUQZVEWIVFVDWJVTGWHDECHWHSZUTRWAGWHACURVAWBVGVJEVHBWHVLWKJWDWFVBTVC
+      $.
+  $}
+
+  ${
+    odmhmf1.b $e |- X = ( Base ` G ) $.
+    odmhmf1.o $e |- O = ( od ` G ) $.
+    odmhmf1.p $e |- P = ( od ` H ) $.
+    $( An injective monoid homomorphism preserves the order of elements.
+       Compare ~ odmhmdvds .  Ported from theorem "orderOf__injective" in
+       Lean's Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    odmhmf1 $p |- ( ( F e. ( G MndHom H ) /\ F : X -1-1-> Y /\ A e. X ) ->
+        ( P ` ( F ` A ) ) = ( O ` A ) ) $=
+      ( co wcel cfv cn0 cdvds wceq eqid syl syl3anc cmhm wf1 w3a wbr simp1 mhmf
+      cbs simp3 ffvelcdm syl2anc odcl odmhmdvds cmg c0g mhmmulg odid eqtrd mhm0
+      wf eqtr4d wb simp2 cmnd mhmrcl1 mulgnn0cl f1fveq syl12anc mpbid oddvdsnn0
+      mndidcl mpbird dvdseq syl22anc ) CDEUALMZGHCUBZAGMZUCZACNZBNZOMZAFNZOMZVS
+      WAPUDZWAVSPUDZVSWAQVQVREUGNZMZVTVQGWECUSZVPWFVQVNWGVNVOVPUEZGWEDECIWERZUF
+      SVNVOVPUHZGWEACUIUJZVREBWEWIKUKSZVQVPWBWJADFGIJUKSVQVNVPWCWHWJABCDEFGIJKU
+      LUJVQWDVSADUMNZLZDUNNZQZVQWNCNZWOCNZQZWPVQWQEUNNZWRVQWQVSVREUMNZLZWTVQVNV
+      TVPWQXBQWHWLWJGWMXACDEVSAIWMRZXARZUOTVQWFXBWTQWKVRXAEBWEWTWIKXDWTRZUPSUQV
+      QVNWRWTQWHDECWTWOWORZXEURSUTVQVOWNGMZWOGMZWSWPVAVNVOVPVBVQDVCMZVTVPXGVQVN
+      XIWHDECVDSZWLWJGWMDVSAIXCVETVQXIXHXJGDWOIXFVJSGHWNWOCVFVGVHVQXIVPVTWDWPVA
+      XJWJWLAWMDVSFGWOIJXCXFVITVKVSWAVLVM $.
+  $}
+
+  ${
+    odeqprm.b $e |- X = ( Base ` G ) $.
+    odeqprm.o $e |- O = ( od ` G ) $.
+    odeqprm.t $e |- .x. = ( .g ` G ) $.
+    odeqprm.z $e |- .0. = ( 0g ` G ) $.
+    $( An element of a monoid has prime order ` P ` exactly when its
+       multiple by ` P ` is the identity and it is not the identity itself.
+       Ported from theorem "orderOf__eq__prime__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odeqprm $p |- ( ( G e. Mnd /\ A e. X /\ P e. Prime ) -> ( ( O ` A ) = P
+        <-> ( ( P .x. A ) = .0. /\ A =/= .0. ) ) ) $=
+      ( wcel cprime wceq co wne wa syl c1 wb w3a cfv simpr oveq1d simpl2 eqtr3d
+      cmnd odid simpl3 wn 1nprm nelne2 mpan2 simp1 simp2 mndodeq1 adantr eqeq1d
+      syl2anc bitr3d necon3bid mpbird jca ex simprr neneqd cdvds wbr simprl cn0
+      wo simpl1 cn prmnn nnnn0d oddvdsnn0 syl3anc odlem2 elfznn dvdsprime mpbid
+      cfz orcomd ord mpd impbid ) DUGLZAFLZBMLZUAZAEUBZBNZBACOZGNZAGPZQZWJWLWPW
+      JWLQZWNWOWQWKACOZWMGWQWKBACWJWLUCZUDWQWHWRGNWGWHWIWLUEACDEFGHIJKUHRUFWQWO
+      BSPZWQWIWTWGWHWIWLUIWISMLUJWTUKBSMULUMRWQAGBSWQWKSNZAGNZBSNWJXAXBTZWLWJWG
+      WHXCWGWHWIUNWGWHWIUOADEFGIKHUPUSZUQWQWKBSWSURUTVAVBVCVDWJWPWLWJWPQZXAUJWL
+      XEWKSXEWKSPWOWJWNWOVEXEWKSAGWJXCWPXDUQVAVBVFXEXAWLXEWLXAXEWKBVGVHZWLXAVKZ
+      XEXFWNWJWNWOVIZXEWGWHBVJLXFWNTWGWHWIWPVLWGWHWIWPUEZXEBXEWIBVMLZWGWHWIWPUI
+      ZBVNRZVOACDBEFGHIJKVPVQVBXEWIWKVMLZXFXGTXKXEWKSBWBOLZXMXEWHXJWNXNXIXLXHAC
+      DBEFGHIJKVRVQWKBVSRBWKVTUSWAWCWDWEVDWF $.
+  $}
+
+  ${
+    odidmulg.b $e |- X = ( Base ` G ) $.
+    odidmulg.o $e |- O = ( od ` G ) $.
+    odidmulg.t $e |- .x. = ( .g ` G ) $.
+    odidmulg.z $e |- .0. = ( 0g ` G ) $.
+    $( Any integer multiple of a group element, multiplied by the order of
+       the element, is the identity.  Compare ~ odid and ~ odmulg2 .  Ported
+       from theorem "zpow__pow__orderOf" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odidmulg $p |- ( ( G e. Grp /\ A e. X /\ N e. ZZ ) -> ( ( O ` A ) .x. (
+        N .x. A ) ) = .0. ) $=
+      ( cgrp wcel cz w3a cfv cmul co wceq simp1 simp2 odcl nn0zd simp3 syl13anc
+      cn0 syl mulgass cdvds wbr dvdsmul1 syl2anc oddvdsi syl3anc eqtr3d ) CLMZA
+      FMZDNMZOZAEPZDQRZABRZUTDABRBRZGUSUPUTNMZURUQVBVCSUPUQURTZUSUTUSUQUTUFMUPU
+      QURUAZACEFHIUBUGUCZUPUQURUDZVFFBCUTDAHJUHUEUSUPUQUTVAUIUJZVBGSVEVFUSVDURV
+      IVGVHUTDUKULABCVAEFGHIJKUMUNUO $.
+  $}
+
+  ${
+    odmulgcop.b $e |- X = ( Base ` G ) $.
+    odmulgcop.o $e |- O = ( od ` G ) $.
+    odmulgcop.t $e |- .x. = ( .g ` G ) $.
+    $( A multiple of a group element by an integer coprime to its order has
+       the same order.  Unlike ~ odmulgeq , the order may be zero.  Ported from
+       theorem "Nat.Coprime.orderOf__pow" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odmulgcop $p |- ( ( ( G e. Grp /\ A e. X /\ N e. ZZ ) /\ ( ( O ` A )
+        gcd N ) = 1 ) -> ( O ` ( N .x. A ) ) = ( O ` A ) ) $=
+      ( wcel cz cfv cgcd co c1 wceq cmul syl3anc cn0 odcl cgrp wa simpl1 simpl2
+      w3a simpl3 odmulg nn0zd gcdcom syl2anc simpr eqtr3d oveq1d mulgcl mullidd
+      syl nn0cnd 3eqtrd eqcomd ) CUAJZAFJZDKJZUEZAELZDMNZOPZUBZVDDABNZELZVGVDDV
+      DMNZVIQNZOVIQNVIVGUTVAVBVDVKPUTVAVBVFUCZUTVAVBVFUDZUTVAVBVFUFZABCDEFGHIUG
+      RVGVJOVIQVGVEVJOVGVDKJVBVEVJPVGVDVGVAVDSJVMACEFGHTUPUHVNVDDUIUJVCVFUKULUM
+      VGVIVGVIVGVHFJZVISJVGUTVBVAVOVLVNVMFBCDAGIUNRVHCEFGHTUPUQUOURUS $.
+  $}
+
+  ${
+    mndodinj.b $e |- X = ( Base ` G ) $.
+    mndodinj.o $e |- O = ( od ` G ) $.
+    mndodinj.t $e |- .x. = ( .g ` G ) $.
+    $( Multiples of a monoid element by distinct nonnegative integers below
+       its order are distinct.  Compare ~ mndodconglem .  Ported from theorem
+       "pow__injOn__Iio__orderOf" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndodinj $p |- ( ( ( G e. Mnd /\ A e. X ) /\ ( M e. NN0 /\ N e. NN0 )
+        /\ ( M < ( O ` A ) /\ N < ( O ` A ) ) ) -> ( ( M .x. A ) = ( N .x. A )
+        <-> M = N ) ) $=
+      ( wcel wa cn0 cfv clt wbr co wceq cle nn0red cmnd w3a c0g simpl1l simpl1r
+      eqid cc0 cn syl simpl2l nn0ge0d simpl3l lelttrd elnnnn0b sylanbrc simpl2r
+      odcl 0red simpl3r simpr mndodconglem eqcomd cr wo letric syl2anc mpjaodan
+      ex wi oveq1 a1i impbid ) CUAKZAGKZLZDMKZEMKZLZDAFNZOPZEVSOPZLZUBZDABQZEAB
+      QZRZDERZWCWFWGWCWFLZDESPZWGEDSPZWHABCDEFGCUCNZHIJWKUFZVMVNVRWBWFUDZVMVNVR
+      WBWFUEZWHVSMKZUGVSOPVSUHKWHVNWOWNACFGHIUQUIZWHUGDVSWHURWHDVPVQVOWBWFUJZTZ
+      WHVSWPTWHDWQUKVTWAVOVRWFULZUMVSUNUOZWQVPVQVOWBWFUPZWSVTWAVOVRWFUSZWCWFUTZ
+      VAWHWJLEDWHABCEDFGWKHIJWLWMWNWTXAWQXBWSWHWDWEXCVBVAVBWHDVCKEVCKWIWJVDWRWH
+      EXATDEVEVFVGVHWGWFVIWCDEABVJVKVL $.
+  $}
+
+  ${
+    odinfmulgeq.b $e |- X = ( Base ` G ) $.
+    odinfmulgeq.o $e |- O = ( od ` G ) $.
+    odinfmulgeq.t $e |- .x. = ( .g ` G ) $.
+    $( Multiples of a group element of order zero by distinct integers are
+       distinct.  Compare ~ odf1 .  Ported from theorem
+       "pow__inj__iff__of__orderOf__eq__zero" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odinfmulgeq $p |- ( ( ( G e. Grp /\ A e. X /\ ( O ` A ) = 0 ) /\ ( M e.
+        ZZ /\ N e. ZZ ) ) -> ( ( M .x. A ) = ( N .x. A ) <-> M = N ) ) $=
+      ( wcel cfv cc0 wceq cz wa co cdvds wbr wb cgrp w3a cmin simpl1 simpl2 c0g
+      simpr eqid odcong syl3anc simpl3 breq1d simprl simprr zsubcld syl cc zcnd
+      0dvds subeq0 syl2anc 3bitrd bitr3d ) CUAKZAGKZAFLZMNZUBZDOKZEOKZPZPZVFDEU
+      CQZRSZDABQEABQNZDENZVLVDVEVKVNVOTVDVEVGVKUDVDVEVGVKUEVHVKUGABCDEFGCUFLZHI
+      JVQUHUIUJVLVNMVMRSZVMMNZVPVLVFMVMRVDVEVGVKUKULVLVMOKVRVSTVLDEVHVIVJUMZVHV
+      IVJUNZUOVMUSUPVLDUQKEUQKVSVPTVLDVTURVLEWAURDEUTVAVBVC $.
+  $}
+
+  ${
+    mndodmodeq.b $e |- X = ( Base ` G ) $.
+    mndodmodeq.o $e |- O = ( od ` G ) $.
+    mndodmodeq.t $e |- .x. = ( .g ` G ) $.
+    $( Two multiples of a monoid element of positive order are equal exactly
+       when the multipliers agree modulo the order.  Compare ~ mndodcong .
+       Ported from theorem "IsOfFinOrder.pow__inj__mod" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndodmodeq $p |- ( ( ( G e. Mnd /\ A e. X ) /\ ( M e. NN0 /\ N e. NN0 )
+        /\ ( O ` A ) e. NN ) -> ( ( M .x. A ) = ( N .x. A ) <-> ( M mod ( O ` A
+        ) ) = ( N mod ( O ` A ) ) ) ) $=
+      ( cmnd wcel wa cn0 cfv cmo co wceq cz nn0zd cn w3a cdvds wbr simp3 simp2l
+      cmin wb simp2r moddvds syl3anc c0g eqid mndodcong bitr2d ) CKLAGLMZDNLZEN
+      LZMZAFOZUALZUBZDUTPQEUTPQRZUTDEUGQUCUDZDABQEABQRVBVADSLESLVCVDUHUPUSVAUEV
+      BDUPUQURVAUFTVBEUPUQURVAUITDEUTUJUKABCDEFGCULOZHIJVEUMUNUO $.
+  $}
+
+  ${
+    mndmulgcong.b $e |- X = ( Base ` G ) $.
+    mndmulgcong.t $e |- .x. = ( .g ` G ) $.
+    mndmulgcong.z $e |- .0. = ( 0g ` G ) $.
+    $( If a multiple of a monoid element by ` K ` is the identity, then
+       multipliers congruent modulo ` K ` give the same multiple.  Compare ~
+       mndodcongi .  Ported from theorem "pow__eq__pow__of__modEq" in Lean's
+       Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mndmulgcong $p |- ( ( G e. Mnd /\ A e. X /\ ( K e. NN0 /\ M e. NN0 /\ N
+        e. NN0 ) ) -> ( ( K || ( M - N ) /\ ( K .x. A ) = .0. ) -> ( M .x. A )
+        = ( N .x. A ) ) ) $=
+      ( wcel cn0 co cdvds wbr wa syl3anc cz nn0zd cmnd w3a cmin wceq cod simprr
+      cfv wb simpl1 simpl2 simpl31 eqid oddvdsnn0 mpbird simprl wi odcl simpl32
+      syl simpl33 zsubcld dvdstr mp2and jca mndodcongi mpd ex ) CUALZAGLZDMLZEM
+      LZFMLZUBZUBZDEFUCNZOPZDABNHUDZQZEABNFABNUDZVNVRQZACUEUGZUGZVOOPZVSVTWBDOP
+      ZVPWCVTWDVQVNVPVQUFVTVHVIVJWDVQUHVHVIVMVRUIZVHVIVMVRUJZVJVKVLVHVIVRUKZABC
+      DWAGHIWAULZJKUMRUNVNVPVQUOVTWBSLDSLVOSLWDVPQWCUPVTWBVTVIWBMLWFACWAGIWHUQU
+      STVTDWGTVTEFVTEVJVKVLVHVIVRURZTVTFVJVKVLVHVIVRUTZTVAWBDVOVBRVCVTVHVIVKVLQ
+      WCVSUPWEWFVTVKVLWIWJVDABCEFWAGHIWHJKVERVFVG $.
+  $}
+
+  ${
     $d x A $.  $d x G $.  $d x O $.  $d x X $.
     odcl2.1 $e |- X = ( Base ` G ) $.
     odcl2.2 $e |- O = ( od ` G ) $.

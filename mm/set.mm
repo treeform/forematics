@@ -173738,6 +173738,246 @@ $)
       USIXNUUSXSXGQXBXHXCFEYAXSXDOXFWQ $.
   $}
 
+  ${
+    $( Cyclically shifting a word by at most its length moves its prefix of
+       that length to the end.  Compare ~ cshword , which reduces the shift
+       modulo the length first.  Ported from theorem
+       "List.rotate__eq__drop__append__take" in Lean's Mathlib
+       (Mathlib.Data.List.Rotate).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cshwswrdpfx $p |- ( ( W e. Word V /\ N e. ( 0 ... ( # ` W ) ) ) -> ( W
+        cyclShift N ) = ( ( W substr <. N , ( # ` W ) >. ) ++ ( W prefix N ) )
+        ) $=
+      ( wcel cc0 co ccsh cop csubstr cpfx cconcat wceq simpll syl opeq1d oveq2d
+      wa simpr eqtrd c0 cword chash cfv cfz cfzo cmo cz elfzelz cshword syl2anc
+      simplr zmodidfzoimp oveq12d cshwn swrd00 a1i oveq1d pfxcl pfxid eqtr4d wo
+      ccatlid elfzr mpjaodan ) CBUAZDZAECUBUCZUDFDZQZAEVGUEFDZCAGFZCAVGHZIFZCAJ
+      FZKFZLAVGLZVIVJQZVKCAVGUFFZVGHZIFZCVRJFZKFZVOVQVFAUGDZVKWBLVFVHVJMVQVHWCV
+      FVHVJUKAEVGUHNABCUIUJVQVTVMWAVNKVQVSVLCIVQVRAVGVQVJVRALVIVJRAVGULNZOPVQVR
+      ACJWDPUMSVIVPQZVKCVOWEVKCVGGFZCWEAVGCGVIVPRZPWEVFWFCLVFVHVPMZBCUNNSWEVOCV
+      GJFZCWEVOVNWIWEVOTVNKFZVNWEVMTVNKWEVMCVGVGHZIFZTWEVLWKCIWEAVGVGWGOPWLTLWE
+      CVGUOUPSUQWEVNVEDZWJVNLWEVFWMWHBCAURNBVNVBNSWEAVGCJWGPSWEVFWICLWHBCUSNSUT
+      VIVHVJVPVAVFVHRAEVGVCNVD $.
+  $}
+
+  ${
+    $( Cyclically shifting a concatenation by the length of its first part
+       swaps the two parts.  Compare ~ cshwswrdpfx .  Ported from theorem
+       "List.rotate__append__length__eq" in Lean's Mathlib
+       (Mathlib.Data.List.Rotate).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cshwccatlen $p |- ( ( A e. Word V /\ B e. Word V ) -> ( ( A ++ B )
+        cyclShift ( # ` A ) ) = ( B ++ A ) ) $=
+      ( cword wcel wa cconcat co chash cfv ccsh cop csubstr cpfx cc0 cfz ccatcl
+      wceq cn0 eqtrd simpl lencl syl sylib elfzelfzccat mpd cshwswrdpfx syl2anc
+      nn0fz0 caddc ccatlen opeq2d oveq2d swrdccat2 pfxccat1 oveq12d ) ACDZEZBUQ
+      EZFZABGHZAIJZKHZVAVBVAIJZLZMHZVAVBNHZGHZBAGHUTVAUQEVBOVDPHEZVCVHRCABQUTVB
+      OVBPHEZVIUTVBSEZVJUTURVKURUSUACAUBUCVBUIUDABVBCUEUFVBCVAUGUHUTVFBVGAGUTVF
+      VAVBVBBIJUJHZLZMHBUTVEVMVAMUTVDVLVBCCABUKULUMCABUNTCABUOUPT $.
+  $}
+
+  ${
+    $( Cyclically shifting a word by a multiple of its length does not
+       change it.  Compare ~ cshwn and ~ cshwmodn .  Ported from theorem
+       "List.rotate__length__mul" in Lean's Mathlib (Mathlib.Data.List.Rotate).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cshwmullen $p |- ( ( W e. Word V /\ N e. ZZ ) -> ( W cyclShift ( ( # `
+        W ) x. N ) ) = W ) $=
+      ( cword wcel cz wa chash cfv cmul co ccsh wceq c0 oveq1d cc0 syl2anc zcnd
+      cmo eqtrd id fveq2 oveq12d eqeq12d wne simpll simpr lennncl simplr zmulcl
+      cn cshwmodn mulcomd crp nnrpd mulmod0 oveq2d cshw0 syl 0csh0 a1i pm2.61ne
+      nnzd ) CBDEZAFEZGZCCHIZAJKZLKZCMNNHIZAJKZLKZNMZCNCNMZVIVLCNVNCNVHVKLVNUAZ
+      VNVGVJAJCNHUBOUCVOUDVFCNUEZGZVICPLKZCVQVICVHVGSKZLKZVRVQVDVHFEZVIVTMVDVEV
+      PUFZVQVGFEVEWAVQVGVQVDVPVGUKEWBVFVPUGBCUHQZVCZVDVEVPUIZVGAUJQVHBCULQVQVSP
+      CLVQVSAVGJKZVGSKZPVQVHWFVGSVQVGAVQVGWDRVQAWERUMOVQVEVGUNEWGPMWEVQVGWCUOAV
+      GUPQTUQTVQVDVRCMWBBCURUSTVMVFVKUTVAVB $.
+  $}
+
+  ${
+    $( Two words cyclically shifted by the same amount are equal iff the
+       words are equal.  Compare ~ cshweqdif2 .  Ported from theorem
+       "List.rotate__eq__rotate" in Lean's Mathlib (Mathlib.Data.List.Rotate).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cshw11 $p |- ( ( W e. Word V /\ U e. Word V /\ N e. ZZ ) -> ( ( W
+        cyclShift N ) = ( U cyclShift N ) <-> W = U ) ) $=
+      ( cword wcel cz w3a ccsh co wceq wi simp1 simp2 simp3 cshweqdif2 syl22anc
+      cmin cc0 zcnd subidd oveq2d cshw0 syl eqtrd eqeq1d eqcom bitrdi oveq1 a1i
+      sylibd impbid ) DCEZFZAUMFZBGFZHZDBIJABIJKZDAKZUQURABBRJZIJZDKZUSUQUNUOUP
+      UPURVBLUNUOUPMUNUOUPNZUNUOUPOZVDABBCDPQUQVBADKUSUQVAADUQVAASIJZAUQUTSAIUQ
+      BUQBVDTUAUBUQUOVEAKVCCAUCUDUEUFADUGUHUKUSURLUQDABIUIUJUL $.
+  $}
+
+  ${
+    $( A cyclic shift of ` W ` equals ` U ` iff ` W ` is the opposite shift
+       of ` U ` .  Mathlib writes the opposite shift as ` ( ( # `` U ) - ( N
+       mod ( # `` U ) ) ) ` .  Ported from theorem "List.rotate__eq__iff" in
+       Lean's Mathlib (Mathlib.Data.List.Rotate).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cshweqneg $p |- ( ( W e. Word V /\ U e. Word V /\ N e. ZZ ) -> ( ( W
+        cyclShift N ) = U <-> W = ( U cyclShift -u N ) ) ) $=
+      ( wcel cz ccsh co wceq oveq1 a1i cc0 caddc syl 2cshw syl3anc oveq2d eqtrd
+      wi cshw0 cword cneg simp1 simp3 znegcl negidd eqeq1d sylibd simp2 addcomd
+      w3a zcnd negcld eqeq2d impbid ) DCUAZEZAUPEZBFEZUKZDBGHZAIZDABUBZGHZIZUTV
+      BVAVCGHZVDIZVEVBVGSUTVAAVCGJKUTVFDVDUTVFDLGHZDUTVFDBVCMHZGHZVHUTUQUSVCFEZ
+      VFVJIUQURUSUCZUQURUSUDZUTUSVKVMBUENZBVCCDOPUTVILDGUTBUTBVMULZUFZQRUTUQVHD
+      IVLCDTNRUGUHUTVEVAVDBGHZIZVBVEVRSUTDVDBGJKUTVQAVAUTVQALGHZAUTVQAVCBMHZGHZ
+      VSUTURVKUSVQWAIUQURUSUIZVNVMVCBCAOPUTVTLAGUTVTVILUTVCBUTBVOUMVOUJVPRQRUTU
+      RVSAIWBCATNRUNUHUO $.
+  $}
+
+  ${
+    $( A cyclically shifted word is empty iff the word is empty.  Compare ~
+       cshwlen .  Ported from theorem "List.rotate__eq__nil__iff" in Lean's
+       Mathlib (Mathlib.Data.List.Rotate).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cshweq0 $p |- ( ( W e. Word V /\ N e. ZZ ) -> ( ( W cyclShift N ) = (/)
+        <-> W = (/) ) ) $=
+      ( ccsh co c0 wceq chash cfv cc0 cword wcel cz wa cvv ovex hasheq0 cshwlen
+      wb ax-mp eqeq1d simpl syl bitrd bitr3id ) CADEZFGZUFHIZJGZCBKZLZAMLZNZCFG
+      ZUFOLUIUGSCADPUFOQTUMUICHIZJGZUNUMUHUOJABCRUAUMUKUPUNSUKULUBCUJQUCUDUE $.
+  $}
+
+  ${
+    $( A cyclically shifted word is a singleton word iff the word is that
+       singleton word.  Compare ~ cshweqneg .  Ported from theorem
+       "List.rotate__eq__singleton__iff" in Lean's Mathlib
+       (Mathlib.Data.List.Rotate).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cshweqs1 $p |- ( ( W e. Word V /\ N e. ZZ ) -> ( ( W cyclShift N ) = <"
+        X "> <-> W = <" X "> ) ) $=
+      ( cword wcel cz wa ccsh co cs1 wceq cneg cvv syl a1i cc0 cmo c1 eqtrd cfv
+      wb simpl wrdv s1cli simpr cshweqneg syl3anc chash znegcl cshwmodn syl2anc
+      s1len oveq2i zmod10 oveq2d cshw0 ax-mp eqeq2d bitrd ) CBEFZAGFZHZCAIJDKZL
+      ZCVDAMZIJZLZCVDLVCCNEZFZVDVIFZVBVEVHUBVCVAVJVAVBUCBCUDOVKVCDUEZPZVAVBUFZV
+      DANCUGUHVCVGVDCVCVGVDQIJZVDVCVGVDVFVDUIUAZRJZIJZVOVCVKVFGFZVGVRLVMVCVBVSV
+      NAUJOZVFNVDUKULVCVQQVDIVCVQVFSRJZQVQWALVCVPSVFRDUMUNPVCVSWAQLVTVFUOOTUPTV
+      OVDLZVCVKWBVLNVDUQURPTUSUT $.
+  $}
+
+  ${
+    $( A word is fixed by a cyclic shift by one iff it repeats a single
+       symbol (namely its first one).  Compare ~ cshw1repsw and ~ repswcshw .
+       Ported from theorem "List.rotate__one__eq__self__iff__eq__replicate" in
+       Lean's Mathlib (Mathlib.Data.List.Rotate).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cshw1repswb $p |- ( W e. Word V -> ( ( W cyclShift 1 ) = W <-> W = ( (
+        W ` 0 ) repeatS ( # ` W ) ) ) ) $=
+      ( cword wcel c1 ccsh co cc0 cfv chash creps cshw1repsw ex wa simpr oveq1d
+      wceq cvv cn0 cz fvex a1i simpl lencl 1zzd repswcshw syl3anc eqtr4d impbid
+      syl eqtrd ) BACDZBEFGZBQZBHBIZBJIZKGZQZULUNURABLMULURUNULURNZUMUQBUSUMUQE
+      FGZUQUSBUQEFULUROZPUSUORDZUPSDZETDUTUQQVBUSHBUAUBUSULVCULURUCABUDUJUSUEUO
+      EUPRUFUGUKVAUHMUI $.
+  $}
+
+  ${
+    $d n V $.
+    $d n W $.
+    $( A word is fixed by every cyclic shift iff it repeats a single symbol
+       (namely its first one).  Compare ~ cshw1repswb .  Ported from theorem
+       "List.rotate__eq__self__iff__eq__replicate" in Lean's Mathlib
+       (Mathlib.Data.List.Rotate).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cshwrepswb $p |- ( W e. Word V -> ( A. n e. ZZ ( W cyclShift n ) = W
+        <-> W = ( ( W ` 0 ) repeatS ( # ` W ) ) ) ) $=
+      ( cword wcel cv ccsh co wceq cz wral cc0 cfv chash creps c1 wi 1z wa cvv
+      oveq2 eqeq1d rspcv ax-mp cshw1repswb biimpd syl5 simplr oveq1d cn0 simpll
+      fvex a1i lencl syl simpr repswcshw syl3anc eqtrd eqtr4d ralrimiva impbid
+      ex ) CBDEZCAFZGHZCIZAJKZCLCMZCNMZOHZIZVHCPGHZCIZVDVLPJEVHVNQRVGVNAPJVEPIV
+      FVMCVEPCGUAUBUCUDVDVNVLBCUEUFUGVDVLVHVDVLSZVGAJVOVEJEZSZVFVKCVQVFVKVEGHZV
+      KVQCVKVEGVDVLVPUHZUIVQVITEZVJUJEZVPVRVKIVTVQLCULUMVQVDWAVDVLVPUKBCUNUOVOV
+      PUPVIVEVJTUQURUSVSUTVAVCVB $.
+  $}
+
+  ${
+    $( Appending the next symbol to a prefix gives the prefix one symbol
+       longer.  Compare ~ ccatpfx and ~ swrds1 .  Ported from theorem
+       "List.take__concat__get'" in Lean's Mathlib
+       (Mathlib.Data.List.TakeDrop).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pfxccats1 $p |- ( ( W e. Word V /\ I e. ( 0 ..^ ( # ` W ) ) ) -> ( ( W
+        prefix I ) ++ <" ( W ` I ) "> ) = ( W prefix ( I + 1 ) ) ) $=
+      ( cword wcel cc0 chash cfv cfzo co wa cpfx c1 cop csubstr cconcat cs1 cfz
+      caddc syl swrds1 oveq2d wceq simpl cn0 simpr elfzonn0 nn0fz0 sylib fzelp1
+      fzofzp1 ccatpfx syl3anc eqtr3d ) CBDEZAFCGHZIJEZKZCALJZCAAMSJZNOJZPJZUSAC
+      HQZPJCUTLJZURVAVCUSPBACUAUBURUOAFUTRJEZUTFUPRJEZVBVDUCUOUQUDURAFARJEZVEUR
+      AUEEZVGURUQVHUOUQUFZAUPUGTAUHUIAFAUJTURUQVFVIFUPAUKTBCAUTULUMUN $.
+  $}
+
+  ${
+    $( The prefix of length one of the subword starting at a valid position
+       is the singleton word of the symbol there.  Compare ~ swrds1 .  Ported
+       from theorem "List.take__one__drop__eq__of__lt__length" in Lean's
+       Mathlib (Mathlib.Data.List.TakeDrop).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pfx1swrd $p |- ( ( W e. Word V /\ N e. ( 0 ..^ ( # ` W ) ) ) -> ( ( W
+        substr <. N , ( # ` W ) >. ) prefix 1 ) = <" ( W ` N ) "> ) $=
+      ( cword wcel cc0 chash cfv cfzo co wa cop csubstr c1 cpfx cs1 cfz cn0 syl
+      caddc cmin wceq cle wbr w3a 1nn0 a1i simpr fzonnsub nnnn0d nnge1 elfz2nn0
+      cn 3jca sylibr wi simpl lencl nn0fz0 sylib elfzofz pfxswrd syl3anc swrds1
+      mpd eqtrd ) CBDEZAFCGHZIJEZKZCAVHLMJNOJZCAANTJLMJZACHPVJNFVHAUAJZQJEZVKVL
+      UBZVJNREZVMREZNVMUCUDZUEVNVJVPVQVRVPVJUFUGVJVMVJVIVMUMEZVGVIUHZAFVHUISZUJ
+      VJVSVRWAVMUKSUNNVMULUOVJVGVHFVHQJZEZAWBEZVNVOUPVGVIUQZVJVHREZWCVJVGWFWEBC
+      URSVHUSUTVJVIWDVTAFVHVASNAVHBCVBVCVEBACVDVF $.
+  $}
+
+  ${
+    $( The subword from a valid position on is the symbol at that position
+       followed by the subword from the next position on.  Compare ~ wrdeqs1cat
+       and ~ pfxcctswrd .  Ported from theorem "List.cons__getElem__drop__succ"
+       in Lean's Mathlib (Mathlib.Data.List.TakeDrop).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    s1cctswrd $p |- ( ( W e. Word V /\ N e. ( 0 ..^ ( # ` W ) ) ) -> ( <" (
+        W ` N ) "> ++ ( W substr <. ( N + 1 ) , ( # ` W ) >. ) ) = ( W substr
+        <. N , ( # ` W ) >. ) ) $=
+      ( cword wcel cc0 chash cfv cfzo co cop csubstr cconcat cfz cn0 syl nn0fz0
+      wa c1 sylib caddc cs1 swrds1 oveq1d wceq simpl simpr fzelp1 fzofzp1 lencl
+      elfzonn0 ccatswrd syl13anc eqtr3d ) CBDEZAFCGHZIJEZRZCAASUAJZKLJZCUSUPKLJ
+      ZMJZACHUBZVAMJCAUPKLJZURUTVCVAMBACUCUDURUOAFUSNJEZUSFUPNJZEZUPVFEZVBVDUEU
+      OUQUFZURAFANJEZVEURAOEZVJURUQVKUOUQUGZAUPUKPAQTAFAUHPURUQVGVLFUPAUIPURUPO
+      EZVHURUOVMVIBCUJPUPQTBCAUSUPULUMUN $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

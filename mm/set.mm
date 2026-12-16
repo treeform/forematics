@@ -250855,6 +250855,397 @@ $)
       VKVNVQWBVDVLABCDEFGUAWBHIJKLMNOWBVGPVEUJVHVIVJ $.
   $}
 
+  ${
+    gainvcan1.b $e |- X = ( Base ` G ) $.
+    gainvcan1.n $e |- N = ( invg ` G ) $.
+    $( Acting with a group element and then with its inverse gives back the
+       original point.  Ported from theorem "inv__smul__smul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Action.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gainvcan1 $p |- ( ( .(+) e. ( G GrpAct Y ) /\ ( A e. X /\ B e. Y ) ) ->
+        ( ( N ` A ) .(+) ( A .(+) B ) ) = B ) $=
+      ( cga co wcel wa wceq cfv eqidd wb simpl simprl simprr cxp wf gaf fovcdmd
+      syl gacan syl13anc mpbid ) CDGJKLZAFLZBGLZMZMZABCKZUNNZAEOUNCKBNZUMUNPUMU
+      IUJUKUNGLUOUPQUIULRZUIUJUKSZUIUJUKTZUMABGFGCUMUIFGUAGCUBUQCDFGHUCUEURUSUD
+      ABUNCDEFGHIUFUGUH $.
+  $}
+
+  ${
+    gainvcan2.b $e |- X = ( Base ` G ) $.
+    gainvcan2.n $e |- N = ( invg ` G ) $.
+    $( Acting with the inverse of a group element and then with the element
+       gives back the original point.  Ported from theorem "smul__inv__smul" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Action.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gainvcan2 $p |- ( ( .(+) e. ( G GrpAct Y ) /\ ( A e. X /\ B e. Y ) ) ->
+        ( A .(+) ( ( N ` A ) .(+) B ) ) = B ) $=
+      ( cga co wcel wa cfv wceq eqidd wb simpl simprl syl cxp wf gaf cgrp gagrp
+      grpinvcl syl2anc simprr fovcdmd gacan syl13anc mpbird ) CDGJKLZAFLZBGLZMZ
+      MZAAENZBCKZCKBOZUSUSOZUQUSPUQUMUNUSGLUOUTVAQUMUPRZUMUNUOSZUQURBGFGCUQUMFG
+      UAGCUBVBCDFGHUCTUQDUDLZUNURFLUQUMVDVBCDGUETVCFDEAHIUFUGUMUNUOUHZUIVEAUSBC
+      DEFGHIUJUKUL $.
+  $}
+
+  ${
+    gainveq.b $e |- X = ( Base ` G ) $.
+    gainveq.n $e |- N = ( invg ` G ) $.
+    $( Moving the action of a group element to the other side of an equation
+       turns it into the action of the inverse.  Compare ~ gacan .  Ported from
+       theorem "inv__smul__eq__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Action.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gainveq $p |- ( ( .(+) e. ( G GrpAct Y ) /\ ( A e. X /\ B e. Y /\ C e.
+        Y ) ) -> ( ( ( N ` A ) .(+) B ) = C <-> B = ( A .(+) C ) ) ) $=
+      ( cga co wcel w3a wa wceq cfv wb simpl simpr1 simpr3 gacan syl13anc eqcom
+      simpr2 bitr3di ) DEHKLMZAGMZBHMZCHMZNZOZACDLZBPZAFQBDLCPZBUMPULUGUHUJUIUN
+      UORUGUKSUGUHUIUJTUGUHUIUJUAUGUHUIUJUEACBDEFGHIJUBUCUMBUDUF $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbel.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbel.b $e |- X = ( Base ` G ) $.
+    $( Membership in the orbit of a point, which is its equivalence class
+       for the orbit relation of ~ gaorber .  Ported from theorem
+       "MulAction.mem__orbit__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbel $p |- ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) -> ( B e. [ A ] .~
+        <-> E. h e. X ( h .(+) A ) = B ) ) $=
+      ( co wcel wa cv wceq wrex simpr cga cec wbr w3a wrel cpr relopabi relelec
+      wb wss ax-mp gaorb 3anass 3bitri wi cxp gaf ad2antrr simplr fovcdmd eleq1
+      wf biimpcd syl rexlimdva pm4.71rd biantrurd bitrd bitr4id ) EIKUANOZCKOZP
+      ZDCFUBOZVKDKOZHQZCENZDRZHJSZPZPZVRVMCDFUCZVKVNVRUDVTFUEVMWAUIAQZBQZUFKUJG
+      QWBENWCRGJSPABFLUGDCFUHUKABCDEFGHJKLULVKVNVRUMUNVLVRVSVTVLVRVNVLVQVNHJVLV
+      OJOZPZVPKOZVQVNUOWEVOCKJKEVJJKUPKEVBVKWDEIJKMUQURVLWDTVJVKWDUSUTVQWFVNVPD
+      KVAVCVDVEVFVLVKVSVJVKTVGVHVI $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaelorb.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaelorb.b $e |- X = ( Base ` G ) $.
+    $( The result of acting on a point lies in the orbit of the point.
+       Ported from theorem "MulAction.mem__orbit" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaelorb $p |- ( ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) /\ B e. X ) -> (
+        B .(+) A ) e. [ A ] .~ ) $=
+      ( vh cga co wcel wa cec cv wceq wrex simpr eqidd eqeq1d rspcev syl2anc wb
+      oveq1 gaorbel adantr mpbird ) EHJNOPCJPQZDIPZQZDCEOZCFRPZMSZCEOZUOTZMIUAZ
+      UNUMUOUOTZUTULUMUBUNUOUCUSVAMDIUQDTURUOUOUQDCEUHUDUEUFULUPUTUGUMABCUOEFGM
+      HIJKLUIUJUK $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbself.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbself.b $e |- X = ( Base ` G ) $.
+    $( A point lies in its own orbit.  Ported from theorem
+       "MulAction.mem__orbit__self" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbself $p |- ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) -> A e. [ A ] .~
+        ) $=
+      ( cga co wcel wa wbr cec wer gaorber cv adantr simpr wrel wb cpr wss wceq
+      erref wrex relopabi relelec ax-mp sylibr ) DGILMNZCINZOZCCEPZCCEQNZUPCEIU
+      NIERUOABDEFGHIJKSUAUNUOUBUHEUCURUQUDATZBTZUEIUFFTUSDMUTUGFHUIOABEJUJCCEUK
+      ULUM $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbn0.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbn0.b $e |- X = ( Base ` G ) $.
+    $( The orbit of a point is not empty.  Ported from theorem
+       "MulAction.nonempty__orbit" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbn0 $p |- ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) -> [ A ] .~ =/=
+        (/) ) $=
+      ( cga co wcel wa cec c0 wne gaorbself ne0i syl ) DGILMNCINOCCEPZNUBQRABCD
+      EFGHIJKSUBCTUA $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbsym.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbsym.b $e |- X = ( Base ` G ) $.
+    $( A point lies in the orbit of another point iff the second point lies
+       in the orbit of the first.  Ported from theorem
+       "MulAction.mem__orbit__symm" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbsym $p |- ( .(+) e. ( G GrpAct Y ) -> ( B e. [ A ] .~ <-> A e. [ B
+        ] .~ ) ) $=
+      ( co wcel wbr cec wb cv relelec ax-mp cga gaorber ersymb wrel cpr wceq wa
+      wss wrex relopabi 3bitr4g ) EHJUAMNZCDFOZDCFOZDCFPNZCDFPNZULCDFJABEFGHIJK
+      LUBUCFUDZUOUMQARZBRZUEJUHGRUREMUSUFGIUIUGABFKUJZDCFSTUQUPUNQUTCDFSTUK $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbeq.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbeq.b $e |- X = ( Base ` G ) $.
+    $( Two orbits are equal iff the first point lies in the orbit of the
+       second.  Ported from theorem "MulAction.orbit__eq__iff" in Lean's
+       Mathlib (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gaorbeq $p |- ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) -> ( [ A ] .~ = [
+        B ] .~ <-> A e. [ B ] .~ ) ) $=
+      ( cga co wcel wa cec wceq wbr cv wer adantr simpr erth ersymb bitr3d wrel
+      gaorber wb cpr wss wrex relopabi relelec ax-mp bitr4di ) EHJMNOZCJOZPZCFQ
+      DFQZRZDCFSZCUTOZUSCDFSVAVBUSCDFJUQJFUAURABEFGHIJKLUHUBZUQURUCUDUSCDFJVDUE
+      UFFUGVCVBUIATZBTZUJJUKGTVEENVFRGIULPABFKUMCDFUNUOUP $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbga.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbga.b $e |- X = ( Base ` G ) $.
+    $( Acting on a point does not change its orbit.  Ported from theorem
+       "MulAction.orbit__smul" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbga $p |- ( ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) /\ B e. X ) -> [
+        ( B .(+) A ) ] .~ = [ A ] .~ ) $=
+      ( cga co wcel wa cec wceq gaelorb wb simpll cxp wf gaf syl simplr fovcdmd
+      simpr gaorbeq syl2anc mpbird ) EHJMNOZCJOZPZDIOZPZDCENZFQCFQZRZUQUROZABCD
+      EFGHIJKLSUPULUQJOUSUTTULUMUOUAZUPDCJIJEUPULIJUBJEUCVAEHIJLUDUEUNUOUHULUMU
+      OUFUGABUQCEFGHIJKLUIUJUK $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbga2.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbga2.b $e |- X = ( Base ` G ) $.
+    $( A point lies in the orbit of the result of acting on it.  Ported from
+       theorem "MulAction.mem__orbit__smul" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbga2 $p |- ( ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) /\ B e. X ) ->
+        A e. [ ( B .(+) A ) ] .~ ) $=
+      ( cga co wcel wa cec gaorbself adantr gaorbga eleqtrrd ) EHJMNOCJOPZDIOZP
+      CCFQZDCENFQUBCUDOUCABCEFGHIJKLRSABCDEFGHIJKLTUA $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y C $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbga3.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbga3.b $e |- X = ( Base ` G ) $.
+    $( Acting on a point with any group element stays in the orbit of the
+       result of acting on it with another group element.  Ported from theorem
+       "MulAction.smul__mem__orbit__smul" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbga3 $p |- ( ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) /\ ( B e. X /\
+        C e. X ) ) -> ( B .(+) A ) e. [ ( C .(+) A ) ] .~ ) $=
+      ( cga co wcel wa cec simpl syl2anc simprl gaelorb simprr gaorbga eleqtrrd
+      wceq ) FIKNOPCKPQZDJPZEJPZQZQZDCFOZCGRZECFOGRZUKUGUHULUMPUGUJSZUGUHUIUAAB
+      CDFGHIJKLMUBTUKUGUIUNUMUFUOUGUHUIUCABCEFGHIJKLMUDTUE $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y C $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbtr.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbtr.b $e |- X = ( Base ` G ) $.
+    $( Transitivity of lying in an orbit.  Ported from theorem
+       "MulAction.mem__orbit__trans" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbtr $p |- ( .(+) e. ( G GrpAct Y ) -> ( ( A e. [ B ] .~ /\ B e. [ C
+        ] .~ ) -> A e. [ C ] .~ ) ) $=
+      ( wcel wa wbr wb cv relelec ax-mp cga cec wrel cpr wss wceq wrex relopabi
+      co anbi12i ancom bitri gaorber ertr biimtrid imbitrrdi ) FIKUAUINZCDGUBNZ
+      DEGUBZNZOZECGPZCUSNZVAEDGPZDCGPZOZUQVBVAVEVDOVFURVEUTVDGUCZURVEQARZBRZUDK
+      UEHRVHFUIVIUFHJUGOABGLUHZCDGSTVGUTVDQVJDEGSTUJVEVDUKULUQEDCGKABFGHIJKLMUM
+      UNUOVGVCVBQVJCEGSTUP $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbbr.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbbr.b $e |- X = ( Base ` G ) $.
+    $( Two points are related by the orbit relation iff the first lies in
+       the orbit of the second.  Ported from theorem
+       "MulAction.orbitRel__apply" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbbr $p |- ( .(+) e. ( G GrpAct Y ) -> ( A .~ B <-> A e. [ B ] .~ )
+        ) $=
+      ( cga co wcel wbr cec gaorber ersymb cv wrel wb cpr wceq wrex wa relopabi
+      wss relelec ax-mp bitr4di ) EHJMNOZCDFPDCFPZCDFQOZULCDFJABEFGHIJKLRSFUAUN
+      UMUBATZBTZUCJUHGTUOENUPUDGIUEUFABFKUGCDFUIUJUK $.
+  $}
+
+  ${
+    $d g h x y A $.
+    $d g h x y B $.
+    $d g h x y C $.
+    $d g h x y G $.
+    $d g h x y X $.
+    $d g h x y Y $.
+    $d g h x y .(+) $.
+    $d g h x y .~ $.
+    gaorbcl.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbcl.b $e |- X = ( Base ` G ) $.
+    $( An orbit is closed under the action.  Ported from theorem
+       "MulAction.mem__orbit__of__mem__orbit" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbcl $p |- ( ( ( .(+) e. ( G GrpAct Y ) /\ B e. [ A ] .~ ) /\ C e. X
+        ) -> ( C .(+) B ) e. [ A ] .~ ) $=
+      ( cga co wcel cec wa simpll wer gaorber ecss simplr sseldd simpr syl21anc
+      syl gaelorb wceq wb gaorbeq syl2anc mpbird eleqtrd ) FIKNOPZDCGQZPZRZEJPZ
+      RZEDFOZDGQZUPUTUODKPZUSVAVBPUOUQUSSZUTUPKDUTCGKUTUOKGTVDABFGHIJKLMUAUGUBU
+      OUQUSUCZUDZURUSUEABDEFGHIJKLMUHUFUTVBUPUIZUQVEUTUOVCVGUQUJVDVFABDCFGHIJKL
+      MUKULUMUN $.
+  $}
+
+  ${
+    $d u A $.
+    $d u B $.
+    $d u H $.
+    $d u X $.
+    $d u .(+) $.
+    gastael.h $e |- H = { u e. X | ( u .(+) A ) = A } $.
+    $( Membership in the stabilizer subgroup of ~ gastacl .  Ported from
+       theorem "MulAction.mem__stabilizer__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gastael $p |- ( B e. X -> ( B e. H <-> ( B .(+) A ) = A ) ) $=
+      ( wcel cv co wceq crab eleq2i oveq1 eqeq1d elrab3 bitrid ) CEHCAIZBDJZBKZ
+      AFLZHCFHCBDJZBKZEUACGMTUCACFRCKSUBBRCBDNOPQ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

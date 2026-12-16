@@ -265933,6 +265933,486 @@ $)
   $}
 
   ${
+    $d x y z $.
+    $d x y z B $.
+    $d x y z F $.
+    $d x y z K $.
+    $d x y z S $.
+    $d x y z T $.
+    $d x y z U $.
+    $d x y z Z $.
+    $d x y z .(+) $.
+    ghmpreimaima.b $e |- B = ( Base ` S ) $.
+    ghmpreimaima.y $e |- Z = ( 0g ` T ) $.
+    ghmpreimaima.k $e |- K = ( `' F " { Z } ) $.
+    ghmpreimaima.s $e |- .(+) = ( LSSum ` S ) $.
+    $( The preimage of the image of a set under a group homomorphism is the
+       subgroup sum of the set with the kernel.  Mathlib states this for a
+       subgroup and its join with the kernel.  Ported from theorem
+       "Subgroup.comap__map__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmpreimaima $p |- ( ( F e. ( S GrpHom T ) /\ U C_ B ) -> ( `' F " ( F
+        " U ) ) = ( U .(+) K ) ) $=
+      ( vy co wcel wa cfv wceq syl ad3antrrr vx vz cghm ccnv cima cv wrex simpr
+      wss wfn wb cbs simpl eqid ghmf ffnd adantr elpreima mpbid simprd fvelimab
+      syl2anc cminusg cplusg cgrp ghmgrp1 ad2antrr simprl sseldd simpld syl3anc
+      wf grpasscan1 csubg cnsg csn ghmker eqeltrid nsgsubg subgss simprr eqcomd
+      ghmeqker2 lsmelvalix syl32anc eqeltrrd rexlimdvaa ssrdv lsmelvalx simplrl
+      mpd ex simplrr grpcl eqeltrd fveq2d ghmlin eqtrd eleqtrdi elsni ffvelcdmd
+      oveq2d ghmgrp2 grprid fnfvima mpbir2and rexlimdvva eqssd ) FCDUCNOZEAUIZP
+      ZFUDZFEUEZUEZEGBNZXKUAXNXOXKUAUFZXNOZXPXOOZXKXQPZMUFZFQZXPFQZRZMEUGZXRXSY
+      BXMOZYDXSXPAOZYEXSXQYFYEPZXKXQUHXSFAUJZXQYGUKZXKYHXQXKADULQZFXKXIAYJFVLZX
+      IXJUMZCDFAYJIYJUNZUOSZUPZUQZAXPXMFURZSUSZUTXSYHXJYEYDUKYPXKXJXQXIXJUHZUQM
+      AEYBFVAVBUSXSYCXRMEXSXTEOZYCPZPZXTXTCVCQZQXPCVDQZNZUUDNZXPXOUUBCVEOZXTAOZ
+      YFUUFXPRXKUUGXQUUAXKXIUUGYLCDFVFSZVGZUUBEAXTXKXJXQUUAYSVGZXSYTYCVHZVIZXSY
+      FUUAXSYFYEYRVJUQZAUUDCUUCXTXPIUUDUNZUUCUNZVMVKUUBUUGXJGAUIZYTUUEGOZUUFXOO
+      UUJUUKXKUUQXQUUAXKGCVNQOZUUQXKGCVOQZOUUSXKGXLHVPZUEZUUTKXKXIUVBUUTOYLCDFH
+      JVQSVRGCVSSAGCIVTSZVGUULUUBYBYARZUURUUBYAYBXSYTYCWAWBUUBXIYFUUHUVDUURUKXK
+      XIXQUUAYLVGUUNUUMAUUDCDXPFUUCGXTHIJKUUOUUPWCVKUSAUUDBEGCVEXTUUEIUUOLWDWEW
+      FWGWKWLWHXKUAXOXNXKXRXQXKXRPZXPXTUBUFZUUDNZRZUBGUGMEUGZXQUVEXRUVIXKXRUHUV
+      EUUGXJUUQXRUVIUKXKUUGXRUUIUQXKXJXRYSUQXKUUQXRUVCUQMUBAUUDBEGCVEXPIUUOLWIV
+      KUSUVEUVHXQMUBEGUVEYTUVFGOZPZPZUVHXQUVLUVHPZXQYFYEUVMXPUVGAUVLUVHUHZUVMUU
+      GUUHUVFAOZUVGAOXKUUGXRUVKUVHUUITUVMEAXTXKXJXRUVKUVHYSTZUVEYTUVJUVHWJZVIZU
+      VMGAUVFXKUUQXRUVKUVHUVCTUVEYTUVJUVHWMZVIZAUUDCXTUVFIUUOWNVKWOUVMYBYAXMUVM
+      YBYAHDVDQZNZYAUVMYBYAUVFFQZUWANZUWBUVMYBUVGFQZUWDUVMXPUVGFUVNWPUVMXIUUHUV
+      OUWEUWDRXKXIXRUVKUVHYLTUVRUVTUUDUWACDXTFUVFAIUUOUWAUNZWQVKWRUVMUWCHYAUWAU
+      VMUWCUVAOZUWCHRUVMUVOUWGUVMUVFUVBOZUVOUWGPZUVMUVFGUVBUVSKWSUVMYHUWHUWIUKX
+      KYHXRUVKUVHYOTZAUVFUVAFURSUSUTUWCHWTSXBWRUVMDVEOZYAYJOUWBYARXKUWKXRUVKUVH
+      XKXIUWKYLCDFXCSTUVMAYJXTFXKYKXRUVKUVHYNTUVRXAYJUWADYAHYMUWFJXDVBWRUVMYHXJ
+      YTYAXMOUWJUVPUVQAEFXTXEVKWOUVMYHYIUWJYQSXFWLXGWKWLWHXH $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y z B $.
+    $d x y z F $.
+    $d x y z K $.
+    $d x y z S $.
+    $d x y z T $.
+    $d x y z U $.
+    $d x y z Z $.
+    $d x y z .(+) $.
+    ghmpreimaima2.b $e |- B = ( Base ` S ) $.
+    ghmpreimaima2.y $e |- Z = ( 0g ` T ) $.
+    ghmpreimaima2.k $e |- K = ( `' F " { Z } ) $.
+    ghmpreimaima2.s $e |- .(+) = ( LSSum ` S ) $.
+    $( The preimage of the image of a set under a group homomorphism is the
+       subgroup sum of the kernel with the set.  This is ~ ghmpreimaima with
+       the kernel on the left, a form of Subgroup.comap_map_eq in Lean's
+       Mathlib.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmpreimaima2 $p |- ( ( F e. ( S GrpHom T ) /\ U C_ B ) -> ( `' F " ( F
+        " U ) ) = ( K .(+) U ) ) $=
+      ( vy co wcel wa cfv wceq syl ad3antrrr vx vz cghm ccnv cima cv wrex simpr
+      wss wfn wb cbs simpl eqid ghmf ffnd adantr elpreima mpbid simprd fvelimab
+      wf syl2anc csg cplusg cgrp ghmgrp1 ad2antrr simpld simprl sseldd grpnpcan
+      syl3anc csubg csn ghmker eqeltrid nsgsubg subgss simprr eqcomd lsmelvalix
+      cnsg ghmeqker syl32anc eqeltrrd rexlimdvaa mpd ex ssrdv lsmelvalx simplrl
+      simplrr grpcl eqeltrd fveq2d ghmlin eqtrd eleqtrdi elsni oveq1d ffvelcdmd
+      ghmgrp2 grplid fnfvima mpbir2and rexlimdvva eqssd ) FCDUCNOZEAUIZPZFUDZFE
+      UEZUEZGEBNZXKUAXNXOXKUAUFZXNOZXPXOOZXKXQPZMUFZFQZXPFQZRZMEUGZXRXSYBXMOZYD
+      XSXPAOZYEXSXQYFYEPZXKXQUHXSFAUJZXQYGUKZXKYHXQXKADULQZFXKXIAYJFVBZXIXJUMZC
+      DFAYJIYJUNZUOSZUPZUQZAXPXMFURZSUSZUTXSYHXJYEYDUKYPXKXJXQXIXJUHZUQMAEYBFVA
+      VCUSXSYCXRMEXSXTEOZYCPZPZXPXTCVDQZNZXTCVEQZNZXPXOUUBCVFOZYFXTAOZUUFXPRXKU
+      UGXQUUAXKXIUUGYLCDFVGSZVHZXSYFUUAXSYFYEYRVIUQZUUBEAXTXKXJXQUUAYSVHZXSYTYC
+      VJZVKZAUUECUUCXPXTIUUEUNZUUCUNZVLVMUUBUUGGAUIZXJUUDGOZYTUUFXOOUUJXKUUQXQU
+      UAXKGCVNQOZUUQXKGCWCQZOUUSXKGXLHVOZUEZUUTKXKXIUVBUUTOYLCDFHJVPSVQGCVRSAGC
+      IVSSZVHUULUUBYBYARZUURUUBYAYBXSYTYCVTWAUUBXIYFUUHUVDUURUKXKXIXQUUAYLVHUUK
+      UUNACDXPFGUUCXTHIJKUUPWDVMUSUUMAUUEBGECVFUUDXTIUUOLWBWEWFWGWHWIWJXKUAXOXN
+      XKXRXQXKXRPZXPUBUFZXTUUENZRZMEUGUBGUGZXQUVEXRUVIXKXRUHUVEUUGUUQXJXRUVIUKX
+      KUUGXRUUIUQXKUUQXRUVCUQXKXJXRYSUQUBMAUUEBGECVFXPIUUOLWKVMUSUVEUVHXQUBMGEU
+      VEUVFGOZYTPZPZUVHXQUVLUVHPZXQYFYEUVMXPUVGAUVLUVHUHZUVMUUGUVFAOZUUHUVGAOXK
+      UUGXRUVKUVHUUITUVMGAUVFXKUUQXRUVKUVHUVCTUVEUVJYTUVHWLZVKZUVMEAXTXKXJXRUVK
+      UVHYSTZUVEUVJYTUVHWMZVKZAUUECUVFXTIUUOWNVMWOUVMYBYAXMUVMYBHYADVEQZNZYAUVM
+      YBUVFFQZYAUWANZUWBUVMYBUVGFQZUWDUVMXPUVGFUVNWPUVMXIUVOUUHUWEUWDRXKXIXRUVK
+      UVHYLTUVQUVTUUEUWACDUVFFXTAIUUOUWAUNZWQVMWRUVMUWCHYAUWAUVMUWCUVAOZUWCHRUV
+      MUVOUWGUVMUVFUVBOZUVOUWGPZUVMUVFGUVBUVPKWSUVMYHUWHUWIUKXKYHXRUVKUVHYOTZAU
+      VFUVAFURSUSUTUWCHWTSXAWRUVMDVFOZYAYJOUWBYARXKUWKXRUVKUVHXKXIUWKYLCDFXCSTU
+      VMAYJXTFXKYKXRUVKUVHYNTUVTXBYJUWADYAHYMUWFJXDVCWRUVMYHXJYTYAXMOUWJUVRUVSA
+      EFXTXEVMWOUVMYHYIUWJYQSXFWIXGWHWIWJXH $.
+  $}
+
+  ${
+    ghmpreimaimaid.b $e |- B = ( Base ` S ) $.
+    ghmpreimaimaid.y $e |- Z = ( 0g ` T ) $.
+    ghmpreimaimaid.k $e |- K = ( `' F " { Z } ) $.
+    ghmpreimaimaid.s $e |- .(+) = ( LSSum ` S ) $.
+    $( The preimage of the image of a subgroup containing the kernel of a
+       group homomorphism is the subgroup.  Ported from theorem
+       "Subgroup.comap__map__eq__self" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmpreimaimaid $p |- ( ( F e. ( S GrpHom T ) /\ U e. ( SubGrp ` S ) /\
+        K C_ U ) -> ( `' F " ( F " U ) ) = U ) $=
+      ( cghm co wcel cfv wss cima wceq syl csubg ccnv simp1 subgss ghmpreimaima
+      w3a simp2 syl2anc cnsg ghmker eqeltrid nsgsubg simp3 lsmss2 syl3anc eqtrd
+      csn ) FCDMNOZECUAPZOZGEQZUFZFUBZFERRZEGBNZEVBUREAQZVDVESURUTVAUCZVBUTVFUR
+      UTVAUGZAECIUDTABCDEFGHIJKLUEUHVBUTGUSOZVAVEESVHVBGCUIPZOVIVBGVCHUQRZVJKVB
+      URVKVJOVGCDFHJUJTUKGCULTURUTVAUMBEGCLUNUOUP $.
+  $}
+
+  ${
+    ghmimass.b $e |- B = ( Base ` S ) $.
+    ghmimass.y $e |- Z = ( 0g ` T ) $.
+    ghmimass.k $e |- K = ( `' F " { Z } ) $.
+    ghmimass.s $e |- .(+) = ( LSSum ` S ) $.
+    $( The image of a set under a group homomorphism is contained in the
+       image of another set iff the first set is contained in the subgroup sum
+       of the second set with the kernel.  Ported from theorem
+       "Subgroup.map__le__map__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmimass $p |- ( ( F e. ( S GrpHom T ) /\ U C_ B /\ V C_ B ) -> ( ( F "
+        U ) C_ ( F " V ) <-> U C_ ( V .(+) K ) ) ) $=
+      ( cghm co wcel wss w3a cima syl2anc ccnv wfun cdm wb cbs cfv wf eqid ghmf
+      simp1 ffund simp2 fdmd sseqtrrd funimass3 simp3 ghmpreimaima sseq2d bitrd
+      syl wceq ) FCDNOPZEAQZHAQZRZFESFHSZQZEFUAVFSZQZEHGBOZQVEFUBEFUCZQVGVIUDVE
+      ADUEUFZFVEVBAVLFUGVBVCVDUJZCDFAVLJVLUHUIUTZUKVEEAVKVBVCVDULVEAVLFVNUMUNEV
+      FFUOTVEVHVJEVEVBVDVHVJVAVMVBVCVDUPABCDHFGIJKLMUQTURUS $.
+  $}
+
+  ${
+    ghmimaeq.b $e |- B = ( Base ` S ) $.
+    ghmimaeq.y $e |- Z = ( 0g ` T ) $.
+    ghmimaeq.k $e |- K = ( `' F " { Z } ) $.
+    ghmimaeq.s $e |- .(+) = ( LSSum ` S ) $.
+    $( Two sets have the same image under a group homomorphism iff their
+       subgroup sums with the kernel are equal.  Ported from theorem
+       "Subgroup.map__eq__map__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmimaeq $p |- ( ( F e. ( S GrpHom T ) /\ U C_ B /\ V C_ B ) -> ( ( F "
+        U ) = ( F " V ) <-> ( U .(+) K ) = ( V .(+) K ) ) ) $=
+      ( co wss cima wceq cin syl funimacnv cghm wcel w3a wi imaeq2 a1i wa simpr
+      ccnv imaeq2d crn wfun cbs cfv wf simp1 eqid ghmf ffund imassrn dfss2 mpbi
+      eqtrdi adantr 3eqtr3d ex impbid simp2 ghmpreimaima syl2anc simp3 eqeq12d
+      bitrd ) FCDUANUBZEAOZHAOZUCZFEPZFHPZQZFUIZVRPZWAVSPZQZEGBNZHGBNZQVQVTWDVT
+      WDUDVQVRVSWAUEUFVQWDVTVQWDUGZFWBPZFWCPZVRVSWGWBWCFVQWDUHUJVQWHVRQWDVQWHVR
+      FUKZRZVRVQFULZWHWKQVQADUMUNZFVQVNAWMFUOVNVOVPUPZCDFAWMJWMUQURSUSZVRFTSVRW
+      JOWKVRQFEUTVRWJVAVBVCVDVQWIVSQWDVQWIVSWJRZVSVQWLWIWPQWOVSFTSVSWJOWPVSQFHU
+      TVSWJVAVBVCVDVEVFVGVQWBWEWCWFVQVNVOWBWEQWNVNVOVPVHABCDEFGIJKLMVIVJVQVNVPW
+      CWFQWNVNVOVPVKABCDHFGIJKLMVIVJVLVM $.
+  $}
+
+  ${
+    ghmimainj.b $e |- B = ( Base ` S ) $.
+    ghmimainj.y $e |- Z = ( 0g ` T ) $.
+    ghmimainj.k $e |- K = ( `' F " { Z } ) $.
+    ghmimainj.s $e |- .(+) = ( LSSum ` S ) $.
+    $( Two subgroups containing the kernel of a group homomorphism and
+       having the same image are equal.  Ported from theorem
+       "Subgroup.map__injective__of__ker__le" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmimainj $p |- ( ( ( F e. ( S GrpHom T ) /\ U e. ( SubGrp ` S ) /\ V
+        e. ( SubGrp ` S ) ) /\ ( K C_ U /\ K C_ V /\ ( F " U ) = ( F " V ) ) )
+        -> U = V ) $=
+      ( wcel w3a wss cima wceq ghmpreimaimaid syl3anc cghm co csubg cfv wa ccnv
+      simpr3 imaeq2d simpl1 simpl2 simpr1 simpl3 simpr2 3eqtr3d ) FCDUAUBNZECUC
+      UDZNZHUPNZOZGEPZGHPZFEQZFHQZRZOZUEZFUFZVBQZVGVCQZEHVFVBVCVGUSUTVAVDUGUHVF
+      UOUQUTVHERUOUQURVEUIZUOUQURVEUJUSUTVAVDUKABCDEFGIJKLMSTVFUOURVAVIHRVJUOUQ
+      URVEULUSUTVAVDUMABCDHFGIJKLMSTUN $.
+  $}
+
+  ${
+    ghmpreimaeqker.y $e |- Z = ( 0g ` T ) $.
+    ghmpreimaeqker.k $e |- K = ( `' F " { Z } ) $.
+    $( The preimage of a subgroup under a group homomorphism is the kernel
+       iff the subgroup meets the range only in the identity.  Ported from
+       theorem "Subgroup.comap__eq__ker" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmpreimaeqker $p |- ( ( F e. ( S GrpHom T ) /\ V e. ( SubGrp ` T ) )
+        -> ( ( `' F " V ) = K <-> ( V i^i ran F ) = { Z } ) ) $=
+      ( wcel cfv wa cima wceq wss eqss biantrud bitr4id cbs eqid syl cghm csubg
+      co ccnv crn cin csn ghmkerss eqsstrid sseq2i bitrdi wfun wb wf simpl ghmf
+      cdm ffund cnvimass funimass3 syl2anc bitr4d funimacnv bitrd simpr subg0cl
+      a1i sseq1d ghmrn elind snssd ) CABUAUCIZEBUBJZIZKZCUDZELZDMZECUEZUFZFUGZN
+      ZVTWAMZVOVRCVQLZWANZWBVOVRVQVPWALZNZWEVOVRVQDNZWGVOVRWHDVQNZKWHVQDOVOWIWH
+      VODWFVQHABCEFGUHUIPQDWFVQHUJUKVOCULZVQCUQNZWEWGUMVOARJZBRJZCVOVLWLWMCUNVL
+      VNUOZABCWLWMWLSWMSUPTURZWKVOCEUSVGVQWACUTVAVBVOWDVTWAVOWJWDVTMWOECVCTVHVD
+      VOWCWBWAVTNZKWBVTWAOVOWPWBVOFVTVOEVSFVOVNFEIVLVNVEEBFGVFTVOVSVMIZFVSIVOVL
+      WQWNABCVITVSBFGVFTVJVKPQVB $.
+  $}
+
+  ${
+    ghmimaeqrn.b $e |- B = ( Base ` S ) $.
+    ghmimaeqrn.y $e |- Z = ( 0g ` T ) $.
+    ghmimaeqrn.k $e |- K = ( `' F " { Z } ) $.
+    ghmimaeqrn.s $e |- .(+) = ( LSSum ` S ) $.
+    $( The image of a set under a group homomorphism is the range iff the
+       subgroup sum of the set with the kernel is the whole group.  Mathlib
+       states the latter for a subgroup as codisjointness from the kernel.
+       Ported from theorem "Subgroup.map__eq__range__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmimaeqrn $p |- ( ( F e. ( S GrpHom T ) /\ U C_ B ) -> ( ( F " U ) =
+        ran F <-> ( U .(+) K ) = B ) ) $=
+      ( co wcel wss cima wceq cfv syl eqeq2d cghm wa crn cdm imadmrn simpl eqid
+      cbs wf ghmf imaeq2d eqtr3id wb simpr ssidd ghmimaeq syl3anc csubg ghmgrp1
+      fdmd cgrp subgid cnsg ccnv ghmker eqeltrid nsgsubg subgss lsmss2 3bitrd
+      csn ) FCDUAMNZEAOZUBZFEPZFUCZQVOFAPZQZEGBMZAGBMZQZVSAQVNVPVQVOVNVPFFUDZPV
+      QFUEVNWBAFVNADUHRZFVNVLAWCFUIVLVMUFZCDFAWCIWCUGUJSUTUKULTVNVLVMAAOVRWAUMW
+      DVLVMUNVNAUOABCDEFGAHIJKLUPUQVNVTAVSVNACURRZNZGWENZGAOZVTAQVNCVANZWFVNVLW
+      IWDCDFUSSACIVBSVNGCVCRZNWGVNGFVDHVKPZWJKVNVLWKWJNWDCDFHJVESVFGCVGSZVNWGWH
+      WLAGCIVHSBAGCLVIUQTVJ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y B $.
+    $d x y G $.
+    $d x y H $.
+    $d x y N $.
+    $d x y S $.
+    $d x y .(+) $.
+    $d y F $.
+    qusimapreima.b $e |- B = ( Base ` G ) $.
+    qusimapreima.h $e |- H = ( G /s ( G ~QG N ) ) $.
+    qusimapreima.f $e |- F = ( x e. B |-> [ x ] ( G ~QG N ) ) $.
+    qusimapreima.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The preimage under the quotient map of the image of a set is the
+       subgroup sum of the normal subgroup with the set.  Ported from theorem
+       "QuotientGroup.preimage__image__coe" in Lean's Mathlib
+       (Mathlib.GroupTheory.QuotientGroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qusimapreima $p |- ( ( N e. ( NrmSGrp ` G ) /\ S C_ B ) -> ( `' F " ( F
+        " S ) ) = ( N .(+) S ) ) $=
+      ( cfv wcel wa cima co wceq syl cvv vy cnsg wss ccnv c0g cghm simpl qusghm
+      csn simpr eqid ghmpreimaima2 syl2anc cv wfn wb wf ghmf ffnd elpreima fvex
+      cbs elsng ax-mp cqg cec eceq1 ovex ecexg fvmpt eqeq1d adantr quseq0 bitrd
+      bitrid pm5.32da csubg nsgsubg subgss sseld pm4.71rd bitr4d eqrdv oveq1d
+      eqtrd ) HFUBMNZDBUCZOZEUDZEDPPZWIGUEMZUIZPZDCQZHDCQWHEFGUFQNZWGWJWNRWHWFW
+      OWFWGUGZAEFGBHIJKUHSZWFWGUJBCFGDEWMWKIWKUKWMUKLULUMWHWMHDCWHUAWMHWHUAUNZW
+      MNZWRBNZWRHNZOZXAWHWSWTWREMZWLNZOZXBWHEBUOWSXEUPWHBGVBMZEWHWOBXFEUQWQFGEB
+      XFIXFUKURSUSBWRWLEUTSWHWTXDXAXDXCWKRZWHWTOZXAXCTNXDXGUPWREVAXCWKTVCVDXHXG
+      WRFHVEQZVFZWKRZXAXHXCXJWKXHWTXCXJRWHWTUJAWRAUNZXIVFXJBEXLWRXIVGKXITNXJTNF
+      HVEVHWRTXIVIVDVJSVKXHWFXKXAUPWHWFWTWPVLHFGWRJVMSVNVOVPVNWHXAWTWHHBWRWHHFV
+      QMNZHBUCWHWFXMWPHFVRSBHFIVSSVTWAWBWCWDWE $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y B $.
+    $d x y G $.
+    $d x y H $.
+    $d x y N $.
+    $d x y S $.
+    $d x y .(+) $.
+    $d y F $.
+    qusimapreima2.b $e |- B = ( Base ` G ) $.
+    qusimapreima2.h $e |- H = ( G /s ( G ~QG N ) ) $.
+    qusimapreima2.f $e |- F = ( x e. B |-> [ x ] ( G ~QG N ) ) $.
+    qusimapreima2.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The preimage under the quotient map of the image of a set is the
+       subgroup sum of the set with the normal subgroup.  This is ~
+       qusimapreima with the normal subgroup on the right.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qusimapreima2 $p |- ( ( N e. ( NrmSGrp ` G ) /\ S C_ B ) -> ( `' F " (
+        F " S ) ) = ( S .(+) N ) ) $=
+      ( cfv wcel wa cima co wceq syl cvv vy cnsg wss ccnv c0g cghm simpl qusghm
+      csn simpr eqid ghmpreimaima syl2anc cv wfn wb cbs ghmf ffnd elpreima fvex
+      wf elsng ax-mp cqg cec eceq1 ovex ecexg fvmpt eqeq1d adantr quseq0 bitrid
+      bitrd pm5.32da csubg nsgsubg subgss sseld pm4.71rd bitr4d eqrdv oveq2d
+      eqtrd ) HFUBMNZDBUCZOZEUDZEDPPZDWIGUEMZUIZPZCQZDHCQWHEFGUFQNZWGWJWNRWHWFW
+      OWFWGUGZAEFGBHIJKUHSZWFWGUJBCFGDEWMWKIWKUKWMUKLULUMWHWMHDCWHUAWMHWHUAUNZW
+      MNZWRBNZWRHNZOZXAWHWSWTWREMZWLNZOZXBWHEBUOWSXEUPWHBGUQMZEWHWOBXFEVBWQFGEB
+      XFIXFUKURSUSBWRWLEUTSWHWTXDXAXDXCWKRZWHWTOZXAXCTNXDXGUPWREVAXCWKTVCVDXHXG
+      WRFHVEQZVFZWKRZXAXHXCXJWKXHWTXCXJRWHWTUJAWRAUNZXIVFXJBEXLWRXIVGKXITNXJTNF
+      HVEVHWRTXIVIVDVJSVKXHWFXKXAUPWHWFWTWPVLHFGWRJVMSVOVNVPVOWHXAWTWHHBWRWHHFV
+      QMNZHBUCWHWFXMWPHFVRSBHFIVSSVTWAWBWCWDWE $.
+  $}
+
+  ${
+    $d x G $.
+    $d x K $.
+    $d x N $.
+    $d x S $.
+    $d x .(+) $.
+    lsmnsgmrc.s $e |- .(+) = ( LSSum ` G ) $.
+    lsmnsgmrc.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The subgroup sum of a normal subgroup with a subgroup is the subgroup
+       generated by their union.  Compare ~ lsmssmrc .  Ported from theorem
+       "Subgroup.normal__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Pointwise).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmnsgmrc $p |- ( ( N e. ( NrmSGrp ` G ) /\ S e. ( SubGrp ` G ) ) -> (
+        N .(+) S ) = ( K ` ( N u. S ) ) ) $=
+      ( vx cnsg cfv wcel csubg wa co cun wss syl syl2anc eqid cima lsmssmrc cbs
+      simpl nsgsubg simpr cmre cgrp subgrcl subgacs acsmred lsmub1 lsmub2 unssd
+      cacs cv cqg cmpt ccnv wceq subgss cqus qusimapreima cghm qusghm ghmpreima
+      cec ghmima eqeltrrd mrcsscl syl3anc eqssd ) ECIJKZBCLJZKZMZEBANZEBOZDJZVO
+      EVMKZVNVPVRPVOVLVSVLVNUCZECUDQZVLVNUEZAEBCDFGUARVOVMCUBJZUFJKVQVPPVPVMKVR
+      VPPVOVMWCVOCUGKZVMWCUNJKVOVNWDWBBCUHQWCCWCSZUIQUJVOEBVPVOVSVNEVPPWAWBAEBC
+      FUKRVOVSVNBVPPWAWBAEBCFULRUMVOHWCHUOCEUPNZVFUQZURWGBTZTZVPVMVOVLBWCPZWIVP
+      USVTVOVNWJWBWCBCWEUTQHWCABWGCCWFVANZEWEWKSZWGSZFVBRVOWGCWKVCNKZWHWKLJKZWI
+      VMKVOVLWNVTHWGCWKWCEWEWLWMVDQZVOWNVNWOWPWBCWKBWGVGRCWKWGWHVERVHVMVQDVPWCG
+      VIVJVK $.
+  $}
+
+  ${
+    $d x G $.
+    $d x K $.
+    $d x N $.
+    $d x S $.
+    $d x .(+) $.
+    lsmnsgmrc2.s $e |- .(+) = ( LSSum ` G ) $.
+    lsmnsgmrc2.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The subgroup sum of a subgroup with a normal subgroup is the subgroup
+       generated by their union.  Compare ~ lsmssmrc .  Ported from theorem
+       "Subgroup.mul__normal" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Pointwise).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmnsgmrc2 $p |- ( ( S e. ( SubGrp ` G ) /\ N e. ( NrmSGrp ` G ) ) -> (
+        S .(+) N ) = ( K ` ( S u. N ) ) ) $=
+      ( vx csubg cfv wcel cnsg wa co cun wss syl syl2anc eqid cima lsmssmrc cbs
+      simpl simpr nsgsubg cmre cgrp subgrcl subgacs acsmred lsmub1 lsmub2 unssd
+      cacs cv cqg cec cmpt ccnv wceq subgss cqus qusimapreima2 qusghm ghmpreima
+      cghm ghmima eqeltrrd mrcsscl syl3anc eqssd ) BCIJZKZECLJKZMZBEANZBEOZDJZV
+      OVMEVLKZVPVRPVMVNUCZVOVNVSVMVNUDZECUEQZABECDFGUARVOVLCUBJZUFJKVQVPPVPVLKV
+      RVPPVOVLWCVOCUGKZVLWCUNJKVOVMWDVTBCUHQWCCWCSZUIQUJVOBEVPVOVMVSBVPPVTWBABE
+      CFUKRVOVMVSEVPPVTWBABECFULRUMVOHWCHUOCEUPNZUQURZUSWGBTZTZVPVLVOVNBWCPZWIV
+      PUTWAVOVMWJVTWCBCWEVAQHWCABWGCCWFVBNZEWEWKSZWGSZFVCRVOWGCWKVFNKZWHWKIJKZW
+      IVLKVOVNWNWAHWGCWKWCEWEWLWMVDQZVOWNVMWOWPVTCWKBWGVGRCWKWGWHVERVHVLVQDVPWC
+      GVIVJVK $.
+  $}
+
+  ${
+    $d y z $.
+    $d y G $.
+    $d y K $.
+    $d y N $.
+    $d y S $.
+    $d y X $.
+    $d y .+ $.
+    $d z G $.
+    $d z K $.
+    $d z N $.
+    $d z S $.
+    $d z X $.
+    $d z .+ $.
+    lsmnsgmrcel.p $e |- .+ = ( +g ` G ) $.
+    lsmnsgmrcel.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The elements of the subgroup generated by a subgroup and a normal
+       subgroup are the sums of an element of each.  Compare ~ lsmmrcabl .
+       Ported from theorem "Subgroup.mem__sup__of__normal__right" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Subgroup.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmnsgmrcel $p |- ( ( S e. ( SubGrp ` G ) /\ N e. ( NrmSGrp ` G ) ) ->
+        ( X e. ( K ` ( S u. N ) ) <-> E. y e. S E. z e. N X = ( y .+ z ) ) ) $=
+      ( csubg cfv wcel cnsg wa clsm co cun cv wrex wceq lsmnsgmrc2 eleq2d simpl
+      eqid wb simpr nsgsubg syl lsmelval syl2anc bitr3d ) DEKLZMZGENLMZOZHDGEPL
+      ZQZMZHDGRFLZMHASBSCQUABGTADTZUPURUTHUQDEFGUQUEZJUBUCUPUNGUMMZUSVAUFUNUOUD
+      UPUOVCUNUOUGGEUHUIABCUQDGEHIVBUJUKUL $.
+  $}
+
+  ${
+    $d y z $.
+    $d y G $.
+    $d y K $.
+    $d y N $.
+    $d y S $.
+    $d y X $.
+    $d y .+ $.
+    $d z G $.
+    $d z K $.
+    $d z N $.
+    $d z S $.
+    $d z X $.
+    $d z .+ $.
+    lsmnsgmrcel2.p $e |- .+ = ( +g ` G ) $.
+    lsmnsgmrcel2.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The elements of the subgroup generated by a normal subgroup and a
+       subgroup are the sums of an element of each.  Compare ~ lsmmrcabl .
+       Ported from theorem "Subgroup.mem__sup__of__normal__left" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Subgroup.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmnsgmrcel2 $p |- ( ( N e. ( NrmSGrp ` G ) /\ S e. ( SubGrp ` G ) ) ->
+        ( X e. ( K ` ( N u. S ) ) <-> E. y e. N E. z e. S X = ( y .+ z ) ) ) $=
+      ( cnsg cfv wcel csubg wa clsm co cun cv wrex wceq eqid lsmnsgmrc wb simpl
+      eleq2d nsgsubg syl simpr lsmelval syl2anc bitr3d ) GEKLMZDENLZMZOZHGDEPLZ
+      QZMZHGDRFLZMHASBSCQUABDTAGTZUPURUTHUQDEFGUQUBZJUCUFUPGUNMZUOUSVAUDUPUMVCU
+      MUOUEGEUGUHUMUOUIABCUQGDEHIVBUJUKUL $.
+  $}
+
+  ${
+    $d x B $.
+    $d x F $.
+    $d x G $.
+    $d x H $.
+    $d x K $.
+    $d x N $.
+    $d x S $.
+    qusimapreimamrc.b $e |- B = ( Base ` G ) $.
+    qusimapreimamrc.h $e |- H = ( G /s ( G ~QG N ) ) $.
+    qusimapreimamrc.f $e |- F = ( x e. B |-> [ x ] ( G ~QG N ) ) $.
+    qusimapreimamrc.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The preimage under the quotient map of the image of a subgroup is the
+       subgroup generated by the subgroup and the normal subgroup.  Ported from
+       theorem "QuotientGroup.comap__map__mk'" in Lean's Mathlib
+       (Mathlib.GroupTheory.QuotientGroup.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qusimapreimamrc $p |- ( ( N e. ( NrmSGrp ` G ) /\ S e. ( SubGrp ` G ) )
+        -> ( `' F " ( F " S ) ) = ( K ` ( N u. S ) ) ) $=
+      ( cnsg cfv wcel csubg wa ccnv cima clsm co cun wss simpl simpr subgss syl
+      wceq eqid qusimapreima syl2anc lsmnsgmrc eqtrd ) HEMNOZCEPNOZQZDRDCSSZHCE
+      TNZUAZHCUBGNUPUNCBUCZUQUSUHUNUOUDUPUOUTUNUOUEBCEIUFUGABURCDEFHIJKURUIZUJU
+      KURCEGHVALULUM $.
+  $}
+
+  ${
     $d t u x y B $.  $d t u x y K $.  $d t u x y L $.  $d t u x y ph $.
     lsmpropd.b1 $e |- ( ph -> B = ( Base ` K ) ) $.
     lsmpropd.b2 $e |- ( ph -> B = ( Base ` L ) ) $.

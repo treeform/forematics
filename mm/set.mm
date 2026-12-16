@@ -259254,6 +259254,306 @@ $)
   $}
 
   ${
+    mulginvsub.b $e |- B = ( Base ` G ) $.
+    mulginvsub.t $e |- .x. = ( .g ` G ) $.
+    mulginvsub.p $e |- .+ = ( +g ` G ) $.
+    mulginvsub.i $e |- I = ( invg ` G ) $.
+    $( Group multiple of an inverse by a difference of integers.  Mathlib
+       states this for natural numbers ` N <_ M ` .  Compare ~ mulgsubdir2 .
+       Ported from theorem "inv__pow__sub" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulginvsub $p |- ( ( G e. Grp /\ ( M e. ZZ /\ N e. ZZ /\ X e. B ) ) ->
+        ( ( M - N ) .x. ( I ` X ) ) = ( ( I ` ( M .x. X ) ) .+ ( N .x. X ) ) )
+        $=
+      ( wcel cz co cfv wceq syl2anc mulginvcom syl3anc cgrp w3a wa simpl simpr1
+      simpr2 simpr3 grpinvcl mulgsubdir2 syl13anc fveq2d mulgcl grpinvinv eqtrd
+      cmin oveq12d ) DUAMZFNMZGNMZHAMZUBZUCZFGUOOHEPZCOZFVCCOZGVCCOZEPZBOZFHCOE
+      PZGHCOZBOVBUQURUSVCAMZVDVHQUQVAUDZUQURUSUTUEZUQURUSUTUFZVBUQUTVKVLUQURUSU
+      TUGZADEHILUHRABCDEFGVCIJKLUIUJVBVEVIVGVJBVBUQURUTVEVIQVLVMVOACDEFHIJLSTVB
+      VGVJEPZEPZVJVBVFVPEVBUQUSUTVFVPQVLVNVOACDEGHIJLSTUKVBUQVJAMZVQVJQVLVBUQUS
+      UTVRVLVNVOACDGHIJULTADEVJILUMRUNUPUN $.
+  $}
+
+  ${
+    mulgabseq0.b $e |- B = ( Base ` G ) $.
+    mulgabseq0.t $e |- .x. = ( .g ` G ) $.
+    mulgabseq0.o $e |- .0. = ( 0g ` G ) $.
+    $( A group multiple by the absolute value of an integer is the identity
+       exactly when the multiple by the integer is.  Compare ~ mulgabsinv .
+       Ported from theorem "pow__natAbs__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgabseq0 $p |- ( ( G e. Grp /\ N e. ZZ /\ X e. B ) -> ( ( ( abs ` N )
+        .x. X ) = .0. <-> ( N .x. X ) = .0. ) ) $=
+      ( wcel cz cfv cdvds wbr co wceq wb cn0 syl nn0zd cgrp w3a cabs simp3 eqid
+      cod odcl simp2 dvdsabsb syl2anc simp1 oddvds syl3anc nn0abscl 3bitr3rd )
+      CUAJZDKJZEAJZUBZECUFLZLZDMNZVADUCLZMNZDEBOFPZVCEBOFPZUSVAKJUQVBVDQUSVAUSU
+      RVARJUPUQURUDZECUTAGUTUEZUGSTUPUQURUHZVADUIUJUSUPURUQVBVEQUPUQURUKZVGVIEB
+      CDUTAFGVHHIULUMUSUPURVCKJVDVFQVJVGUSVCUSUQVCRJVIDUNSTEBCVCUTAFGVHHIULUMUO
+      $.
+  $}
+
+  ${
+    mndmulgmodid.b $e |- B = ( Base ` G ) $.
+    mndmulgmodid.o $e |- .0. = ( 0g ` G ) $.
+    mndmulgmodid.t $e |- .x. = ( .g ` G ) $.
+    mndmulgmodid.p $e |- .+ = ( +g ` G ) $.
+    $( Casting out multiples of a period leaves a monoid multiple unchanged.
+       Compare ~ mulgmodid and ~ odmodnn0 .  Ported from theorem
+       "pow__eq__pow__mod" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgmodid $p |- ( ( G e. Mnd /\ ( N e. NN0 /\ M e. NN ) /\ ( X e. B
+        /\ ( M .x. X ) = .0. ) ) -> ( ( N mod M ) .x. X ) = ( N .x. X ) ) $=
+      ( wcel cn0 wa co wceq syl2anc syl syl13anc cmnd w3a cdiv cfl cfv cmul cmo
+      cn caddc simp1 simp2l simp2r fldivnn0 nnnn0 nn0mulcl cz zmodcl mulgnn0dir
+      nn0zd simp3l mulgnn0ass simp3r oveq2d mulgnn0z 3eqtrd oveq1d mulgnn0cl cr
+      syl3anc mndlid crp nn0re nnrp flpmodeq eqtr3d ) DUAMZFNMZEUHMZOZGAMZEGCPZ
+      HQZOZUBZFEUCPUDUEZEUFPZFEUGPZUIPZGCPZWGGCPZFGCPWDWIWFGCPZWJBPZHWJBPZWJWDV
+      PWFNMZWGNMZVTWIWLQVPVSWCUJZWDWENMZENMZWNWDVQVRWQVPVQVRWCUKZVPVQVRWCULZFEU
+      MRZWDVRWRWTEUNSZWEEUORWDFUPMVRWOWDFWSUSWTFEUQRZVPVSVTWBUTZABCDWFWGGIKLURT
+      WDWKHWJBWDWKWEWACPZWEHCPZHWDVPWQWRVTWKXEQWPXAXBXDACDWEEGIKVATWDWAHWECVPVS
+      VTWBVBVCWDVPWQXFHQWPXAACDWEHIKJVDRVEVFWDVPWJAMZWMWJQWPWDVPWOVTXGWPXCXDACD
+      WGGIKVGVIABDWJHILJVJRVEWDWHFGCWDFVHMZEVKMZWHFQWDVQXHWSFVLSWDVRXIWTEVMSFEV
+      NRVFVO $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y G $.
+    $d x y N $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y Z $.
+    $d x y .+ $.
+    $d x y .x. $.
+    mndmulgsemiconj.b $e |- B = ( Base ` G ) $.
+    mndmulgsemiconj.t $e |- .x. = ( .g ` G ) $.
+    mndmulgsemiconj.p $e |- .+ = ( +g ` G ) $.
+    $( If ` X ` semiconjugates ` Y ` to ` Z ` in a monoid, then it
+       semiconjugates every multiple of ` Y ` to the same multiple of ` Z ` .
+       The proof is by induction, see ~ nn0indd .  Ported from theorem
+       "SemiconjBy.pow__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Semiconj.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgsemiconj $p |- ( ( ( G e. Mnd /\ N e. NN0 /\ ( X e. B /\ Y e. B
+        /\ Z e. B ) ) /\ ( X .+ Y ) = ( Z .+ X ) ) -> ( X .+ ( N .x. Y ) ) = (
+        ( N .x. Z ) .+ X ) ) $=
+      ( wcel co wceq cc0 id oveq1d oveq2d syl eqtrd vx vy cn0 w3a simpl1 simpl3
+      cmnd wa simpr 3jca simpl2 cv c1 caddc eqeq12d c0g simp22 eqid mulg0 simp1
+      cfv simp21 mndrid syl2anc simp23 mndlid eqtr4d simpll mulgnn0p1 mulgnn0cl
+      simplr syl3anc mndass syl13anc simp3 nn0indd ) DUGLZEUCLZFALZGALZHALZUDZU
+      DZFGBMZHFBMZNZUHZVQWBWFUDZVRFEGCMZBMZEHCMZFBMZNZWGVQWBWFVQVRWBWFUEVQVRWBW
+      FUFWCWFUIUJVQVRWBWFUKWHFUAULZGCMZBMZWNHCMZFBMZNFOGCMZBMZOHCMZFBMZNFUBULZG
+      CMZBMZXCHCMZFBMZNZFXCUMUNMZGCMZBMZXIHCMZFBMZNWMUAUBEWNONZWPWTWRXBXNWOWSFB
+      XNWNOGCXNPZQRXNWQXAFBXNWNOHCXOQQUOWNXCNZWPXEWRXGXPWOXDFBXPWNXCGCXPPZQRXPW
+      QXFFBXPWNXCHCXQQQUOWNXINZWPXKWRXMXRWOXJFBXRWNXIGCXRPZQRXRWQXLFBXRWNXIHCXS
+      QQUOWNENZWPWJWRWLXTWOWIFBXTWNEGCXTPZQRXTWQWKFBXTWNEHCYAQQUOWHWTFXBWHWTFDU
+      PVAZBMZFWHWSYBFBWHVTWSYBNVQVSVTWAWFUQZACDGYBIYBURZJUSSRWHVQVSYCFNVQWBWFUT
+      ZVQVSVTWAWFVBZABDFYBIKYEVCVDTWHXBYBFBMZFWHXAYBFBWHWAXAYBNVQVSVTWAWFVEZACD
+      HYBIYEJUSSQWHVQVSYHFNYFYGABDFYBIKYEVFVDTVGWHXCUCLZUHZXHUHZXKXFHBMZFBMZXMY
+      LXKXFWEBMZYNYLXKXFWDBMZYOYLXKXGGBMZYPYLXKXEGBMZYQYLXKFXDGBMZBMZYRYLXJYSFB
+      YLVQYJVTXJYSNYLWHVQWHYJXHVHZYFSZWHYJXHVKZYLWHVTUUAYDSZABCDXCGIJKVIVLRYLVQ
+      VSXDALZVTYRYTNUUBYLWHVSUUAYGSZYLVQYJVTUUEUUBUUCUUDACDXCGIJVJVLUUDABDFXDGI
+      KVMVNVGYLXEXGGBYKXHUIQTYLVQXFALZVSVTYQYPNUUBYLVQYJWAUUGUUBUUCYLWHWAUUAYIS
+      ZACDXCHIJVJVLZUUFUUDABDXFFGIKVMVNTYLWDWEXFBYLWHWFUUAVQWBWFVOSRTYLVQUUGWAV
+      SYNYONUUBUUIUUHUUFABDXFHFIKVMVNVGYLXLYMFBYLVQYJWAXLYMNUUBUUCUUHABCDXCHIJK
+      VIVLQVGVPVD $.
+  $}
+
+  ${
+    mndmulgaddmul.b $e |- B = ( Base ` G ) $.
+    mndmulgaddmul.t $e |- .x. = ( .g ` G ) $.
+    mndmulgaddmul.p $e |- .+ = ( +g ` G ) $.
+    $( A monoid multiple of a sum, followed by the first term, equals the
+       first term followed by the multiple of the reversed sum.  Compare ~
+       mulgaddmul .  Ported from theorem "mul__pow__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Monoid).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgaddmul $p |- ( ( G e. Mnd /\ ( N e. NN0 /\ X e. B /\ Y e. B ) )
+        -> ( ( N .x. ( X .+ Y ) ) .+ X ) = ( X .+ ( N .x. ( Y .+ X ) ) ) ) $=
+      ( cmnd wcel cn0 w3a wa co wceq mndcl syl3anc eqcomd simpl simpr1 syl13anc
+      simpr2 simpr3 3jca mndass mndmulgsemiconj syl31anc ) DKLZEMLZFALZGALZNZOZ
+      FEGFBPZCPBPZEFGBPZCPFBPZUOUJUKULUPALZURALZNFUPBPZURFBPZQUQUSQUJUNUAZUJUKU
+      LUMUBUOULUTVAUJUKULUMUDZUOUJUMULUTVDUJUKULUMUEZVEABDGFHJRSUOUJULUMVAVDVEV
+      FABDFGHJRSUFUOVCVBUOUJULUMULVCVBQVDVEVFVEABDFGFHJUGUCTABCDEFUPURHIJUHUIT
+      $.
+  $}
+
+  ${
+    mndmulgcomr.b $e |- B = ( Base ` G ) $.
+    mndmulgcomr.t $e |- .x. = ( .g ` G ) $.
+    mndmulgcomr.p $e |- .+ = ( +g ` G ) $.
+    $( If two elements of a monoid commute, the first commutes with every
+       multiple of the second.  Compare ~ mndmulgaddcom .  Ported from theorem
+       "Commute.pow__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgcomr $p |- ( ( G e. Mnd /\ ( N e. NN0 /\ X e. B /\ Y e. B ) /\ (
+        X .+ Y ) = ( Y .+ X ) ) -> ( X .+ ( N .x. Y ) ) = ( ( N .x. Y ) .+ X )
+        ) $=
+      ( cmnd wcel cn0 w3a co wceq simp1 simp21 simp22 simp23 mndmulgsemiconj
+      3jca simp3 syl31anc ) DKLZEMLZFALZGALZNZFGBOGFBOPZNZUEUFUGUHUHNUJFEGCOZBO
+      ULFBOPUEUIUJQUEUFUGUHUJRUKUGUHUHUEUFUGUHUJSUEUFUGUHUJTZUMUBUEUIUJUCABCDEF
+      GGHIJUAUD $.
+  $}
+
+  ${
+    mndmulgcoml.b $e |- B = ( Base ` G ) $.
+    mndmulgcoml.t $e |- .x. = ( .g ` G ) $.
+    mndmulgcoml.p $e |- .+ = ( +g ` G ) $.
+    $( If two elements of a monoid commute, every multiple of the first
+       commutes with the second.  Compare ~ mndmulgcomr .  Ported from theorem
+       "Commute.pow__left" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgcoml $p |- ( ( G e. Mnd /\ ( N e. NN0 /\ X e. B /\ Y e. B ) /\ (
+        X .+ Y ) = ( Y .+ X ) ) -> ( ( N .x. X ) .+ Y ) = ( Y .+ ( N .x. X ) )
+        ) $=
+      ( cmnd wcel cn0 w3a co wceq simp1 simp21 simp23 eqcomd simp22 mndmulgcomr
+      simp3 syl131anc ) DKLZEMLZFALZGALZNZFGBOZGFBOZPZNZGEFCOZBOZUNGBOZUMUEUFUH
+      UGUKUJPUOUPPUEUIULQUEUFUGUHULRUEUFUGUHULSUEUFUGUHULUAUMUJUKUEUIULUCTABCDE
+      GFHIJUBUDT $.
+  $}
+
+  ${
+    mndmulgcom2.b $e |- B = ( Base ` G ) $.
+    mndmulgcom2.t $e |- .x. = ( .g ` G ) $.
+    mndmulgcom2.p $e |- .+ = ( +g ` G ) $.
+    $( If two elements of a monoid commute, so do any multiples of them.
+       Compare ~ mndmulgcom .  Ported from theorem "Commute.pow__pow" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mndmulgcom2 $p |- ( ( ( G e. Mnd /\ ( M e. NN0 /\ N e. NN0 ) /\ ( X e.
+        B /\ Y e. B ) ) /\ ( X .+ Y ) = ( Y .+ X ) ) -> ( ( M .x. X ) .+ ( N
+        .x. Y ) ) = ( ( N .x. Y ) .+ ( M .x. X ) ) ) $=
+      ( cmnd wcel cn0 wa w3a co wceq simpl1 syl131anc simpl2r simpl2l mulgnn0cl
+      simpl3l syl3anc simpl3r simpr mndmulgcoml mndmulgcomr ) DLMZENMZFNMZOZGAM
+      ZHAMZOZPZGHBQHGBQRZOZUJULEGCQZAMZUOUTHBQHUTBQRZUTFHCQZBQVCUTBQRUJUMUPURSZ
+      UKULUJUPURUAUSUJUKUNVAVDUKULUJUPURUBZUNUOUJUMURUDZACDEGIJUCUEUNUOUJUMURUF
+      ZUSUJUKUNUOURVBVDVEVFVGUQURUGABCDEGHIJKUHTABCDFUTHIJKUIT $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y G $.
+    $d x y N $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y .+ $.
+    $d x y .x. $.
+    mndmulgdi.b $e |- B = ( Base ` G ) $.
+    mndmulgdi.t $e |- .x. = ( .g ` G ) $.
+    mndmulgdi.p $e |- .+ = ( +g ` G ) $.
+    $( A monoid multiple of a sum of two commuting elements is the sum of
+       the multiples.  Compare ~ mulgnn0di , which needs a commutative monoid.
+       The proof is by induction, see ~ nn0indd .  Ported from theorem
+       "Commute.mul__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulgdi $p |- ( ( G e. Mnd /\ ( N e. NN0 /\ X e. B /\ Y e. B ) /\ ( X
+        .+ Y ) = ( Y .+ X ) ) -> ( N .x. ( X .+ Y ) ) = ( ( N .x. X ) .+ ( N
+        .x. Y ) ) ) $=
+      ( wcel co wceq cc0 id oveq1d oveq12d eqeq12d syl3anc syl vx vy cn0 w3a wa
+      cmnd simp1 simp22 simp23 jca simp3 3jca simp21 cv c1 caddc c0g cfv simp2l
+      simp2r mndcl eqid mulg0 mndidcl mndlid syl2anc eqtrd eqtr4d simpll simplr
+      mulgnn0p1 simpr mulgnn0cl mndass syl13anc 3eqtrd syl131anc eqtr3d nn0indd
+      mndmulgcomr oveq2d ) DUFKZEUCKZFAKZGAKZUDZFGBLZGFBLMZUDZWBWDWEUEZWHUDZWCE
+      WGCLZEFCLZEGCLZBLZMZWIWBWJWHWBWFWHUGWIWDWEWBWCWDWEWHUHWBWCWDWEWHUIUJWBWFW
+      HUKULWBWCWDWEWHUMWKUAUNZWGCLZWQFCLZWQGCLZBLZMNWGCLZNFCLZNGCLZBLZMUBUNZWGC
+      LZXFFCLZXFGCLZBLZMZXFUOUPLZWGCLZXLFCLZXLGCLZBLZMWPUAUBEWQNMZWRXBXAXEXQWQN
+      WGCXQOZPXQWSXCWTXDBXQWQNFCXRPXQWQNGCXRPQRWQXFMZWRXGXAXJXSWQXFWGCXSOZPXSWS
+      XHWTXIBXSWQXFFCXTPXSWQXFGCXTPQRWQXLMZWRXMXAXPYAWQXLWGCYAOZPYAWSXNWTXOBYAW
+      QXLFCYBPYAWQXLGCYBPQRWQEMZWRWLXAWOYCWQEWGCYCOZPYCWSWMWTWNBYCWQEFCYDPYCWQE
+      GCYDPQRWKXBDUQURZXEWKWGAKZXBYEMWKWBWDWEYFWBWJWHUGZWBWDWEWHUSZWBWDWEWHUTZA
+      BDFGHJVASZACDWGYEHYEVBZIVCTWKXEYEYEBLZYEWKXCYEXDYEBWKWDXCYEMYHACDFYEHYKIV
+      CTWKWEXDYEMYIACDGYEHYKIVCTQWKWBYEAKZYLYEMYGWKWBYMYGADYEHYKVDTABDYEYEHJYKV
+      EVFVGVHWKXFUCKZUEZXKUEZXMXHFBLZXIGBLZBLZXPYPXMXHFYRBLZBLZYSYPXMXHXIWGBLZB
+      LZUUAYPXMXGWGBLZXJWGBLZUUCYPWBYNYFXMUUDMYPWKWBWKYNXKVIZYGTZWKYNXKVJZYPWKY
+      FUUFYJTZABCDXFWGHIJVKSYPXGXJWGBYOXKVLPYPWBXHAKZXIAKZYFUUEUUCMUUGYPWBYNWDU
+      UJUUGUUHYPWKWDUUFYHTZACDXFFHIVMSZYPWBYNWEUUKUUGUUHYPWKWEUUFYITZACDXFGHIVM
+      SZUUIABDXHXIWGHJVNVOVPYPUUBYTXHBYPFXIBLZGBLZUUBYTYPUUQXIFBLZGBLZUUBYPUUPU
+      URGBYPWBYNWDWEWHUUPUURMUUGUUHUULUUNYPWKWHUUFWBWJWHUKTABCDXFFGHIJVTVQPYPWB
+      UUKWDWEUUSUUBMUUGUUOUULUUNABDXIFGHJVNVOVGYPWBWDUUKWEUUQYTMUUGUULUUOUUNABD
+      FXIGHJVNVOVRWAVGYPWBUUJWDYRAKZYSUUAMUUGUUMUULYPWBUUKWEUUTUUGUUOUUNABDXIGH
+      JVASABDXHFYRHJVNVOVHYPXNYQXOYRBYPWBYNWDXNYQMUUGUUHUULABCDXFFHIJVKSYPWBYNW
+      EXOYRMUUGUUHUUNABCDXFGHIJVKSQVHVSVF $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y G $.
+    $d x y N $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y .+ $.
+    $d x y .x. $.
+    $d x y .0. $.
+    mndmulgaddeq0.b $e |- B = ( Base ` G ) $.
+    mndmulgaddeq0.p $e |- .+ = ( +g ` G ) $.
+    mndmulgaddeq0.t $e |- .x. = ( .g ` G ) $.
+    mndmulgaddeq0.o $e |- .0. = ( 0g ` G ) $.
+    $( If the sum of two elements of a monoid is the identity, so is the sum
+       of their multiples by the same nonnegative integer.  The proof is by
+       induction, see ~ nn0indd .  Ported from theorem "pow__mul__pow__eq__one"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mndmulgaddeq0 $p |- ( ( G e. Mnd /\ ( N e. NN0 /\ X e. B /\ Y e. B ) /\
+        ( X .+ Y ) = .0. ) -> ( ( N .x. X ) .+ ( N .x. Y ) ) = .0. ) $=
+      ( wcel co wceq cc0 oveq1d oveq12d syl syl3anc vx vy cmnd cn0 w3a wa simp1
+      simp22 simp23 simp3 3jca simp21 cv c1 caddc id eqeq1d simp2l mulg0 simp2r
+      mndidcl mndlid syl2anc eqtrd simpll simplr mulgnn0p1 mndmulgp1l mulgnn0cl
+      jca mndcl mndass syl13anc eqtr3d oveq2d 3eqtrd simpr nn0indd ) DUCMZEUDMZ
+      FAMZGAMZUEZFGBNZHOZUEZVSWAWBUFZWEUEZVTEFCNZEGCNZBNZHOZWFVSWGWEVSWCWEUGWFW
+      AWBVSVTWAWBWEUHVSVTWAWBWEUIVJVSWCWEUJUKVSVTWAWBWEULWHUAUMZFCNZWMGCNZBNZHO
+      PFCNZPGCNZBNZHOUBUMZFCNZWTGCNZBNZHOZWTUNUONZFCNZXEGCNZBNZHOWLUAUBEWMPOZWP
+      WSHXIWNWQWOWRBXIWMPFCXIUPZQXIWMPGCXJQRUQWMWTOZWPXCHXKWNXAWOXBBXKWMWTFCXKU
+      PZQXKWMWTGCXLQRUQWMXEOZWPXHHXMWNXFWOXGBXMWMXEFCXMUPZQXMWMXEGCXNQRUQWMEOZW
+      PWKHXOWNWIWOWJBXOWMEFCXOUPZQXOWMEGCXPQRUQWHWSHHBNZHWHWQHWRHBWHWAWQHOVSWAW
+      BWEURZACDFHILKUSSWHWBWRHOVSWAWBWEUTZACDGHILKUSSRWHVSHAMZXQHOVSWGWEUGZWHVS
+      XTYAADHILVASABDHHIJLVBVCVDWHWTUDMZUFZXDUFZXHXCHYDXHXAFBNZGXBBNZBNZXAFYFBN
+      ZBNZXCYDXFYEXGYFBYDVSYBWAXFYEOYDWHVSWHYBXDVEZYASZWHYBXDVFZYDWHWAYJXRSZABC
+      DWTFIKJVGTYDVSYBWBXGYFOYKYLYDWHWBYJXSSZABCDWTGIJKVHTRYDVSXAAMZWAYFAMZYGYI
+      OYKYDVSYBWAYOYKYLYMACDWTFIKVITYMYDVSWBXBAMZYPYKYNYDVSYBWBYQYKYLYNACDWTGIK
+      VITZABDGXBIJVKTABDXAFYFIJVLVMYDYHXBXABYDYHHXBBNZXBYDWDXBBNZYHYSYDVSWAWBYQ
+      YTYHOYKYMYNYRABDFGXBIJVLVMYDWDHXBBYDWHWEYJVSWGWEUJSQVNYDVSYQYSXBOYKYRABDX
+      BHIJLVBVCVDVOVPYCXDVQVDVRVC $.
+  $}
+
+  ${
     $d k x y z B $.  $d k x y z G $.  $d k x y z M $.  $d k x y z .+ $.
     $d k x y z X $.  $d k x y z Y $.
     mulgdi.b $e |- B = ( Base ` G ) $.

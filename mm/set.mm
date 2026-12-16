@@ -354276,6 +354276,27 @@ $)
   $}
 
   ${
+    cnrestconn.1 $e |- X = U. J $.
+    $( The image of a connected set under a function continuous on it is
+       connected.  Compare ~ connima , which needs continuity on the whole
+       space.  Ported from theorem "IsPreconnected.image" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnrestconn $p |- ( ( ( J e. Top /\ A C_ X ) /\ ( ( J |`t A ) e. Conn /\
+        ( F |` A ) e. ( ( J |`t A ) Cn K ) ) ) -> ( K |`t ( F " A ) ) e. Conn )
+        $=
+      ( ctop wcel wss wa crest co cconn cres ccn cima resima oveq2i cuni wceq
+      eqid simprr simpll simplr restuni syl2anc eqimssd oveq2d simprl syl eqtrd
+      restid eqeltrd connima eqeltrrid ) CGHZAEIZJZCAKLZMHZBANZUSDOLHZJZJZDBAPZ
+      KLDVAAPZKLMVFVEDKBAQRVDAVAUSDUSSZVGUAZURUTVBUBVDAVGVDUPUQAVGTUPUQVCUCUPUQ
+      VCUDACEFUEUFZUGVDUSAKLZUSMVDVJUSVGKLZUSVDAVGUSKVIUHVDUTVKUSTURUTVBUIZUSMV
+      GVHULUJUKVLUMUNUO $.
+  $}
+
+  ${
     conncn.x $e |- X = U. J $.
     conncn.j $e |- ( ph -> J e. Conn ) $.
     conncn.f $e |- ( ph -> F e. ( J Cn K ) ) $.

@@ -978,6 +978,28 @@ and `agent_tx.py` (anchor `txconn`). A set neighborhood is
 | `isOpen_prod_iff'`, `continuous_prodMap_iff`, `mem_nhds_prod_iff` | open | Possible; not done. |
 | frontier lemmas, `isOpenMap_fst` | blocked | No frontier or open-map notion. |
 
+## Images and preimages (`Mathlib.Data.Set.Image`, `Mathlib.Data.Set.Function`)
+
+Ported in `agent_ima.py` (anchor `f1imapss`). set.mm is dense here; search by
+statement shape in closed, inference and deduction forms before adding more.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `image_preimage_eq_inter_range`, `image_preimage_eq` (surjective), `preimage_image_eq` (injective) | exists | `funimacnv`, `foimacnv`, `f1imacnv` |
+| `image_inter`, `image_sdiff` (injective) | exists | `imain`, `imadif` |
+| `image_subset_iff`, `MapsTo.image_subset` | exists | `funimass3`, `funimass2`, `funimass5` |
+| `image_eq_image`, `image_subset_image_iff`, `InjOn` forms | exists | `f1imaeq`, `f1imass`, `f1imapss` |
+| `preimage_sdiff`, `preimage_inter`, `preimage_union`, `preimage_mono` | exists | `difpreima`, `inpreima`, `unpreima`, `sspreima` |
+| `image_union`, `image_empty`, `image_mono`, `image_comp`, `image_eq_empty` | exists | `imaundi`, `ima0`, `imass2`, `imaco`, `fnimaeq0`, `imadisj` |
+| `image_singleton`, `image_pair` | exists | `fnsnfv`, `fnimapr` |
+| `range_comp`, `range_comp_subset_range`, `image_univ`, `range_eq_univ` | exists | `rnco2`, `rncoss`, `imadmrn`, `dffo2` |
+| `preimage_range`, `preimage_inter_range`, `preimage_singleton_nonempty`, `subset_preimage_image` | exists | `cnvimarndm`, `fimacnvinrn`, `inisegn0`, `dminss` |
+| `Nonempty.preimage'`, `subset_image_sdiff` | exists in a mathbox | `preiman0`, `imadifss` |
+| `image_preimage_inter`, `range_sdiff_image`, `image_inter_nonempty_iff`, `disjoint_image_right` | covered / reverse | Commuted or negated forms of the ported ones. |
+| `insert_image_compl_eq_range` | open | Possible for `F Fn A`; not done. |
+| `InjOn.comp`, `BijOn.comp`, `InjOn.image_inter` | open | Need restriction bookkeeping. |
+| `image_symmDiff`, subtype, `Sum`, `Option` lemmas | blocked | No matching notion in the main part. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

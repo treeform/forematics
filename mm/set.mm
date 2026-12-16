@@ -338156,6 +338156,70 @@ $)
       FXITVOVAABWDCDEGHWEXEJKMNOXIPXDQRVPVSVT $.
   $}
 
+  ${
+    $d a I $.
+    $d a J $.
+    $d a N $.
+    $d a X $.
+    mdetcalt.d $e |- D = ( N maDet R ) $.
+    mdetcalt.a $e |- A = ( N Mat R ) $.
+    mdetcalt.b $e |- B = ( Base ` A ) $.
+    mdetcalt.z $e |- .0. = ( 0g ` R ) $.
+    mdetcalt.r $e |- ( ph -> R e. CRing ) $.
+    mdetcalt.x $e |- ( ph -> X e. B ) $.
+    mdetcalt.i $e |- ( ph -> I e. N ) $.
+    mdetcalt.j $e |- ( ph -> J e. N ) $.
+    mdetcalt.ij $e |- ( ph -> I =/= J ) $.
+    mdetcalt.eq $e |- ( ph -> A. a e. N ( a X I ) = ( a X J ) ) $.
+    $( The determinant of a matrix with two equal columns is zero.  Compare
+       ~ mdetralt .  Ported from theorem "Matrix.det__zero__of__column__eq" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Matrix.Determinant.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mdetcalt $p |- ( ph -> ( D ` X ) = .0. ) $=
+      ( ctpos cfv ccrg wcel wceq mdettpos syl2anc mattposcl syl cv wral eqeq12i
+      co ovtpos ralbii sylibr mdetralt eqtr3d ) AIUBZDUCZIDUCZJAEUDUEICUEZVAVBU
+      FPQBCDEIHLMNUGUHABCDEFGHUTJKLMNOPAVCUTCUEQBCEIHMNUIUJRSTAKUKZFIUNZVDGIUNZ
+      UFZKHULFVDUTUNZGVDUTUNZUFZKHULUAVJVGKHVHVEVIVFFVDIUOGVDIUOUMUPUQURUS $.
+  $}
+
+  ${
+    $d i j $.
+    $d i j ph $.
+    $d i j I $.
+    $d i j K $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    mdetc0.d $e |- D = ( N maDet R ) $.
+    mdetc0.k $e |- K = ( Base ` R ) $.
+    mdetc0.z $e |- .0. = ( 0g ` R ) $.
+    mdetc0.r $e |- ( ph -> R e. CRing ) $.
+    mdetc0.n $e |- ( ph -> N e. Fin ) $.
+    mdetc0.x $e |- ( ( ph /\ i e. N /\ j e. N ) -> X e. K ) $.
+    mdetc0.i $e |- ( ph -> I e. N ) $.
+    $( The determinant of a matrix with a column containing only zeros is
+       zero.  Compare ~ mdetr0 .  Ported from theorem
+       "Matrix.det__eq__zero__of__column__eq__zero" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Determinant.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mdetc0 $p |- ( ph -> ( D ` ( i e. N , j e. N |-> if ( j = I , .0. , X )
+        ) ) = .0. ) $=
+      ( cfv wcel eqid cv wceq cif cmpo ctpos ccrg cmat cbs w3a crg crngring syl
+      co ring0cl 3ad2ant1 ifcld matbas2d mdettpos syl2anc tposmpo fveq2i 3com23
+      mdetr0 eqtrid eqtr3d ) ADEHHEUAZFUBZJIUCZUDZUEZBRZVIBRZJACUFSZVIHCUGUMZUH
+      RZSVKVLUBNADEVNVOVHCGHUFVNTZLVOTZONADUAHSZVFHSZUIVGJIGAVRJGSZVSACUJSZVTAV
+      MWANCUKULGCJLMUNULUOPUPUQVNVOBCVIHKVPVQURUSAVKEDHHVHUDZBRJVJWBBDEHHVHVIVI
+      TUTVAABCEDFGHIJKLMNOAVRVSIGSPVBQVCVDVE $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -300630,6 +300630,31 @@ $)
   $}
 
   ${
+    lmhmimalsm.x $e |- X = ( LSubSp ` S ) $.
+    lmhmimalsm.p $e |- .(+) = ( LSSum ` S ) $.
+    lmhmimalsm.a $e |- A = ( LSSum ` T ) $.
+    $( The image of a sum of subspaces under a homomorphism of left modules
+       is the sum of their images.  Compare ~ lmhmlsp and ~ lsmsp .  Ported
+       from theorem "Submodule.map__sup" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Map).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmimalsm $p |- ( ( F e. ( S LMHom T ) /\ U e. X /\ V e. X ) -> ( F "
+        ( U .(+) V ) ) = ( ( F " U ) A ( F " V ) ) ) $=
+      ( co wcel cima cfv wceq syl eqid wss syl2anc clmhm w3a clspn clmod fveq2i
+      cun simp1 lmhmlmod1 simp2 simp3 lsmsp syl3anc imaeq2d lssss unssd lmhmlsp
+      cbs eqtrd imaundi eqtrdi clss lmhmlmod2 lmhmima eqtr4d ) FCDUALMZEHMZGHMZ
+      UBZFEGBLZNZFENZFGNZUFZDUCOZOZVKVLALZVHVJFEGUFZNZVNOZVOVHVJFVQCUCOZOZNZVSV
+      HVIWAFVHCUDMZVFVGVIWAPVHVEWCVEVFVGUGZCDFUHQVEVFVGUIZVEVFVGUJZBHEGVTCIVTRZ
+      JUKULUMVHVEVQCUQOZSWBVSPWDVHEGWHVHVFEWHSWEHEWHCWHRZIUNQVHVGGWHSWFHGWHCWII
+      UNQUOCDVQFVTVNWHWIWGVNRZUPTURVRVMVNFEGUSUEUTVHDUDMZVKDVAOZMZVLWLMZVPVOPVH
+      VEWKWDCDFVBQVHVEVFWMWDWECDEFHWLIWLRZVCTVHVEVGWNWDWFCDGFHWLIWOVCTAWLVKVLVN
+      DWOWJKUKULVD $.
+  $}
+
+  ${
     lsmpr.v $e |- V = ( Base ` W ) $.
     lsmpr.n $e |- N = ( LSpan ` W ) $.
     lsmpr.p $e |- .(+) = ( LSSum ` W ) $.

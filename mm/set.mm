@@ -278477,6 +278477,421 @@ $)
       ( idomcringd crngringd ) ABABCDE $.
   $}
 
+  ${
+    domnmsq0.b $e |- B = ( Base ` R ) $.
+    domnmsq0.0 $e |- .0. = ( 0g ` R ) $.
+    domnmsq0.t $e |- .x. = ( .r ` R ) $.
+    domnmsq0.r $e |- ( ph -> R e. Domn ) $.
+    domnmsq0.x $e |- ( ph -> X e. B ) $.
+    $( In a domain, a square is zero iff the element is zero.  Compare ~
+       msq0d .  Ported from theorem "mul__self__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmsq0 $p |- ( ph -> ( ( X .x. X ) = .0. <-> X = .0. ) ) $=
+      ( co wceq wo cdomn wcel wb domneq0 syl3anc oridm bitrdi ) AEEDLFMZEFMZUCN
+      ZUCACOPEBPZUEUBUDQJKKBCDEEFGIHRSUCTUA $.
+  $}
+
+  ${
+    domnmsqne0.b $e |- B = ( Base ` R ) $.
+    domnmsqne0.0 $e |- .0. = ( 0g ` R ) $.
+    domnmsqne0.t $e |- .x. = ( .r ` R ) $.
+    domnmsqne0.r $e |- ( ph -> R e. Domn ) $.
+    domnmsqne0.x $e |- ( ph -> X e. B ) $.
+    $( In a domain, a square is nonzero iff the element is nonzero.  Negated
+       form of ~ domnmsq0 .  Ported from theorem "mul__self__ne__zero" in
+       Lean's Mathlib (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    domnmsqne0 $p |- ( ph -> ( ( X .x. X ) =/= .0. <-> X =/= .0. ) ) $=
+      ( co domnmsq0 necon3bid ) AEEDLFEFABCDEFGHIJKMN $.
+  $}
+
+  ${
+    domneq0l.b $e |- B = ( Base ` R ) $.
+    domneq0l.0 $e |- .0. = ( 0g ` R ) $.
+    domneq0l.t $e |- .x. = ( .r ` R ) $.
+    domneq0l.x0 $e |- ( ph -> X e. ( B \ { .0. } ) ) $.
+    domneq0l.y $e |- ( ph -> Y e. B ) $.
+    domneq0l.r $e |- ( ph -> R e. Domn ) $.
+    $( Left multiplication by a nonzero element does not change zeroness in
+       a domain.  Compare ~ domneq0r .  Ported from theorem
+       "mul__eq__zero__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domneq0l $p |- ( ph -> ( ( X .x. Y ) = .0. <-> Y = .0. ) ) $=
+      ( co wceq cdomn wcel crg domnring syl csn eldifad ringrzd eqeq2d ringgrpd
+      grpidcld domnlcanb bitr3d ) AEFDNZEGDNZOUIGOFGOAUJGUIABCDEGHJIACPQCRQMCST
+      ZAEBGUAKUBUCUDABCDEFGGHIJKLABCGHIACUKUEUFMUGUH $.
+  $}
+
+  ${
+    domnmulne0b.b $e |- B = ( Base ` R ) $.
+    domnmulne0b.0 $e |- .0. = ( 0g ` R ) $.
+    domnmulne0b.t $e |- .x. = ( .r ` R ) $.
+    domnmulne0b.r $e |- ( ph -> R e. Domn ) $.
+    domnmulne0b.x $e |- ( ph -> X e. B ) $.
+    domnmulne0b.y $e |- ( ph -> Y e. B ) $.
+    $( In a domain, a product is nonzero iff both factors are nonzero.
+       Negated form of ~ domneq0 .  Ported from theorem "mul__ne__zero__iff" in
+       Lean's Mathlib (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    domnmulne0b $p |- ( ph -> ( ( X .x. Y ) =/= .0. <-> ( X =/= .0. /\ Y
+        =/= .0. ) ) ) $=
+      ( co wceq wn wo wne wa wcel cdomn wb domneq0 syl3anc notbid df-ne neanior
+      3bitr4g ) AEFDNZGOZPEGOFGOQZPUIGREGRFGRSAUJUKACUATEBTFBTUJUKUBKLMBCDEFGHJ
+      IUCUDUEUIGUFEGFGUGUH $.
+  $}
+
+  ${
+    domnmuleq0com.b $e |- B = ( Base ` R ) $.
+    domnmuleq0com.0 $e |- .0. = ( 0g ` R ) $.
+    domnmuleq0com.t $e |- .x. = ( .r ` R ) $.
+    domnmuleq0com.r $e |- ( ph -> R e. Domn ) $.
+    domnmuleq0com.x $e |- ( ph -> X e. B ) $.
+    domnmuleq0com.y $e |- ( ph -> Y e. B ) $.
+    $( In a domain, a product is zero iff the product in the other order is
+       zero.  Ported from theorem "mul__eq__zero__comm" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmuleq0com $p |- ( ph -> ( ( X .x. Y ) = .0. <-> ( Y .x. X ) = .0. )
+        ) $=
+      ( co wceq wo wcel wb domneq0 syl3anc cdomn orcom bitrdi bitr4d ) AEFDNGOZ
+      FGOZEGOZPZFEDNGOZAUEUGUFPZUHACUAQZEBQZFBQZUEUJRKLMBCDEFGHJISTUGUFUBUCAUKU
+      MULUIUHRKMLBCDFEGHJISTUD $.
+  $}
+
+  ${
+    domnmulcan1.b $e |- B = ( Base ` R ) $.
+    domnmulcan1.0 $e |- .0. = ( 0g ` R ) $.
+    domnmulcan1.t $e |- .x. = ( .r ` R ) $.
+    domnmulcan1.m $e |- .- = ( -g ` R ) $.
+    domnmulcan1.r $e |- ( ph -> R e. Domn ) $.
+    domnmulcan1.x $e |- ( ph -> X e. B ) $.
+    domnmulcan1.y $e |- ( ph -> Y e. B ) $.
+    domnmulcan1.z $e |- ( ph -> Z e. B ) $.
+    $( Left cancellation in a domain, without assuming that the common
+       factor is nonzero.  Compare ~ domnlcanb and ~ mulcan1g .  Ported from
+       theorem "mul__eq__mul__left__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmulcan1 $p |- ( ph -> ( ( X .x. Y ) = ( X .x. Z ) <-> ( Y = Z \/ X
+        = .0. ) ) ) $=
+      ( co wceq wcel wo cdomn crg domnring syl ringsubdi eqeq1d cgrp wb ringcld
+      ringgrpd grpsubeq0 syl3anc bitrd grpsubcld domneq0 bitr3d orbi2d bitrdi
+      orcom ) AFGDRZFIDRZSZFHSZGISZUAZVEVDUAAVCVDGIERZHSZUAZVFAFVGDRZHSZVCVIAVK
+      VAVBERZHSZVCAVJVLHABCDEFGIJLMACUBTZCUCTNCUDUEZOPQUFUGACUHTZVABTVBBTVMVCUI
+      ACVOUKZABCDFGJLVOOPUJABCDFIJLVOOQUJBCEVAVBHJKMULUMUNAVNFBTVGBTVKVIUINOABC
+      EGIJMVQPQUOBCDFVGHJLKUPUMUQAVHVEVDAVPGBTIBTVHVEUIVQPQBCEGIHJKMULUMURUNVDV
+      EUTUS $.
+  $}
+
+  ${
+    domnmulcan2.b $e |- B = ( Base ` R ) $.
+    domnmulcan2.0 $e |- .0. = ( 0g ` R ) $.
+    domnmulcan2.t $e |- .x. = ( .r ` R ) $.
+    domnmulcan2.m $e |- .- = ( -g ` R ) $.
+    domnmulcan2.r $e |- ( ph -> R e. Domn ) $.
+    domnmulcan2.x $e |- ( ph -> X e. B ) $.
+    domnmulcan2.y $e |- ( ph -> Y e. B ) $.
+    domnmulcan2.z $e |- ( ph -> Z e. B ) $.
+    $( Right cancellation in a domain, without assuming that the common
+       factor is nonzero.  Compare ~ domnrcanb and ~ mulcan2g .  Ported from
+       theorem "mul__eq__mul__right__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmulcan2 $p |- ( ph -> ( ( X .x. Z ) = ( Y .x. Z ) <-> ( X = Y \/ Z
+        = .0. ) ) ) $=
+      ( co wceq wcel wo cdomn crg domnring syl ringsubdir cgrp ringgrpd ringcld
+      eqeq1d wb grpsubeq0 syl3anc bitrd grpsubcld domneq0 bitr3d orbi1d ) AFIDR
+      ZGIDRZSZFGERZHSZIHSZUAZFGSZVDUAAVBIDRZHSZVAVEAVHUSUTERZHSZVAAVGVIHABCDEFG
+      IJLMACUBTZCUCTNCUDUEZOPQUFUJACUGTZUSBTUTBTVJVAUKACVLUHZABCDFIJLVLOQUIABCD
+      GIJLVLPQUIBCEUSUTHJKMULUMUNAVKVBBTIBTVHVEUKNABCEFGJMVNOPUOQBCDVBIHJLKUPUM
+      UQAVCVFVDAVMFBTGBTVCVFUKVNOPBCEFGHJKMULUMURUN $.
+  $}
+
+  ${
+    domnmuleql.b $e |- B = ( Base ` R ) $.
+    domnmuleql.0 $e |- .0. = ( 0g ` R ) $.
+    domnmuleql.t $e |- .x. = ( .r ` R ) $.
+    domnmuleql.u $e |- .1. = ( 1r ` R ) $.
+    domnmuleql.r $e |- ( ph -> R e. Domn ) $.
+    domnmuleql.x $e |- ( ph -> X e. B ) $.
+    domnmuleql.y $e |- ( ph -> Y e. B ) $.
+    $( In a domain, a product equals its left factor iff the right factor is
+       the unity or the left factor is zero.  Ported from theorem
+       "mul__right__eq__self<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmuleql $p |- ( ph -> ( ( X .x. Y ) = X <-> ( Y = .1. \/ X = .0. ) )
+        ) $=
+      ( co wceq wo cdomn wcel crg domnring syl ringridmd csg cfv eqid ringidcld
+      eqeq2d domnmulcan1 bitr3d ) AFGDPZFEDPZQULFQGEQFHQRAUMFULABCDEFIKLACSTCUA
+      TMCUBUCZNUDUIABCDCUEUFZFGHEIJKUOUGMNOABCEILUNUHUJUK $.
+  $}
+
+  ${
+    domnmuleqr.b $e |- B = ( Base ` R ) $.
+    domnmuleqr.0 $e |- .0. = ( 0g ` R ) $.
+    domnmuleqr.t $e |- .x. = ( .r ` R ) $.
+    domnmuleqr.u $e |- .1. = ( 1r ` R ) $.
+    domnmuleqr.r $e |- ( ph -> R e. Domn ) $.
+    domnmuleqr.x $e |- ( ph -> X e. B ) $.
+    domnmuleqr.y $e |- ( ph -> Y e. B ) $.
+    $( In a domain, a product equals its right factor iff the left factor is
+       the unity or the right factor is zero.  Ported from theorem
+       "mul__left__eq__self<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmuleqr $p |- ( ph -> ( ( X .x. Y ) = Y <-> ( X = .1. \/ Y = .0. ) )
+        ) $=
+      ( co wceq wo cdomn wcel crg domnring syl ringlidmd csg cfv eqid ringidcld
+      eqeq2d domnmulcan2 bitr3d ) AFGDPZEGDPZQULGQFEQGHQRAUMGULABCDEGIKLACSTCUA
+      TMCUBUCZOUDUIABCDCUEUFZFEHGIJKUOUGMNABCEILUNUHOUJUK $.
+  $}
+
+  ${
+    domnmuleql1.b $e |- B = ( Base ` R ) $.
+    domnmuleql1.0 $e |- .0. = ( 0g ` R ) $.
+    domnmuleql1.t $e |- .x. = ( .r ` R ) $.
+    domnmuleql1.u $e |- .1. = ( 1r ` R ) $.
+    domnmuleql1.x0 $e |- ( ph -> X e. ( B \ { .0. } ) ) $.
+    domnmuleql1.y $e |- ( ph -> Y e. B ) $.
+    domnmuleql1.r $e |- ( ph -> R e. Domn ) $.
+    $( In a domain, a product equals its nonzero left factor iff the right
+       factor is the unity.  Ported from theorem
+       "mul__eq__left<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmuleql1 $p |- ( ph -> ( ( X .x. Y ) = X <-> Y = .1. ) ) $=
+      ( co wceq cdomn wcel crg syl eldifad ringridmd eqeq2d ringidcld domnlcanb
+      domnring csn bitr3d ) AFGDPZFEDPZQUJFQGEQAUKFUJABCDEFIKLACRSCTSOCUGUAZAFB
+      HUHMUBUCUDABCDFGHEIJKMNABCEILULUEOUFUI $.
+  $}
+
+  ${
+    domnmuleqr1.b $e |- B = ( Base ` R ) $.
+    domnmuleqr1.0 $e |- .0. = ( 0g ` R ) $.
+    domnmuleqr1.t $e |- .x. = ( .r ` R ) $.
+    domnmuleqr1.u $e |- .1. = ( 1r ` R ) $.
+    domnmuleqr1.x $e |- ( ph -> X e. B ) $.
+    domnmuleqr1.y0 $e |- ( ph -> Y e. ( B \ { .0. } ) ) $.
+    domnmuleqr1.r $e |- ( ph -> R e. Domn ) $.
+    $( In a domain, a product equals its nonzero right factor iff the left
+       factor is the unity.  Ported from theorem
+       "mul__eq__right<HTML>&#8320;</HTML>" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmuleqr1 $p |- ( ph -> ( ( X .x. Y ) = Y <-> X = .1. ) ) $=
+      ( co wceq cdomn wcel crg syl eldifad ringlidmd eqeq2d ringidcld domnrcanb
+      domnring csn bitr3d ) AFGDPZEGDPZQUJGQFEQAUKGUJABCDEGIKLACRSCTSOCUGUAZAGB
+      HUHNUBUCUDABCDFEHGIJKMABCEILULUENOUFUI $.
+  $}
+
+  ${
+    domnmsqeqor.b $e |- B = ( Base ` R ) $.
+    domnmsqeqor.0 $e |- .0. = ( 0g ` R ) $.
+    domnmsqeqor.p $e |- .+ = ( +g ` R ) $.
+    domnmsqeqor.t $e |- .x. = ( .r ` R ) $.
+    domnmsqeqor.m $e |- .- = ( -g ` R ) $.
+    domnmsqeqor.n $e |- N = ( invg ` R ) $.
+    domnmsqeqor.r $e |- ( ph -> R e. Domn ) $.
+    domnmsqeqor.x $e |- ( ph -> X e. B ) $.
+    domnmsqeqor.y $e |- ( ph -> Y e. B ) $.
+    domnmsqeqor.c $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    $( In a domain, two commuting elements have the same square iff they are
+       equal or opposite.  Compare ~ sqeqor .  Ported from theorem
+       "Commute.mul__self__eq__mul__self__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmsqeqor $p |- ( ph -> ( ( X .x. X ) = ( Y .x. Y ) <-> ( X = Y \/ X
+        = ( N ` Y ) ) ) ) $=
+      ( co wceq cfv wo cgrp wcel wb crg domnring syl ringgrpd ringcld grpsubeq0
+      cdomn syl3anc ringsqsubcom eqeq1d bitr3d grpcld grpsubcld domneq0 orbi12d
+      bitrd grpaddeq0inv orcom bitrdi ) AHHEUAZIIEUAZUBZHIGUCUBZHIUBZUDZVKVJUDA
+      VIHICUAZJUBZHIFUAZJUBZUDZVLAVIVMVOEUAZJUBZVQAVGVHFUAZJUBZVIVSADUEUFZVGBUF
+      VHBUFWAVIUGADADUNUFZDUHUFQDUIUJZUKZABDEHHKNWDRRULABDEIIKNWDSSULBDFVGVHJKL
+      OUMUOAVTVRJABCDEFHIKMNOWDRSTUPUQURAWCVMBUFVOBUFVSVQUGQABCDHIKMWERSUSABDFH
+      IKOWERSUTBDEVMVOJKNLVAUOVCAVNVJVPVKAWBHBUFZIBUFZVNVJUGWERSBCDGHIJKMLPVDUO
+      AWBWFWGVPVKUGWERSBDFHIJKLOUMUOVBVCVJVKVEVF $.
+  $}
+
+  ${
+    idommsqeqor.b $e |- B = ( Base ` R ) $.
+    idommsqeqor.0 $e |- .0. = ( 0g ` R ) $.
+    idommsqeqor.p $e |- .+ = ( +g ` R ) $.
+    idommsqeqor.t $e |- .x. = ( .r ` R ) $.
+    idommsqeqor.m $e |- .- = ( -g ` R ) $.
+    idommsqeqor.n $e |- N = ( invg ` R ) $.
+    idommsqeqor.ri $e |- ( ph -> R e. IDomn ) $.
+    idommsqeqor.x $e |- ( ph -> X e. B ) $.
+    idommsqeqor.y $e |- ( ph -> Y e. B ) $.
+    $( In an integral domain, two elements have the same square iff they are
+       equal or opposite.  Compare ~ sqeqor .  Ported from theorem
+       "mul__self__eq__mul__self__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    idommsqeqor $p |- ( ph -> ( ( X .x. X ) = ( Y .x. Y ) <-> ( X = Y \/ X
+        = ( N ` Y ) ) ) ) $=
+      ( idomdomd idomcringd crngcomd domnmsqeqor ) ABCDEFGHIJKLMNOPADQTRSABDEHI
+      KNADQUARSUBUC $.
+  $}
+
+  ${
+    domnmsqeq1.b $e |- B = ( Base ` R ) $.
+    domnmsqeq1.0 $e |- .0. = ( 0g ` R ) $.
+    domnmsqeq1.t $e |- .x. = ( .r ` R ) $.
+    domnmsqeq1.u $e |- .1. = ( 1r ` R ) $.
+    domnmsqeq1.n $e |- N = ( invg ` R ) $.
+    domnmsqeq1.r $e |- ( ph -> R e. Domn ) $.
+    domnmsqeq1.x $e |- ( ph -> X e. B ) $.
+    $( In a domain, the square of an element is the unity iff the element is
+       the unity or its opposite.  Ported from theorem
+       "mul__self__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnmsqeq1 $p |- ( ph -> ( ( X .x. X ) = .1. <-> ( X = .1. \/ X = ( N `
+        .1. ) ) ) ) $=
+      ( co wceq cfv wcel ringlidmd wo cdomn crg syl ringidcld eqeq2d cplusg csg
+      domnring eqid ringridmd eqtr4d domnmsqeqor bitr3d ) AGGDPZEEDPZQUOEQGEQGE
+      FRQUAAUPEUOABCDEEIKLACUBSCUCSNCUIUDZABCEILUQUEZTUFABCUGRZCDCUHRZFGEHIJUSU
+      JKUTUJMNOURAGEDPGEGDPABCDEGIKLUQOUKABCDEGIKLUQOTULUMUN $.
+  $}
+
+  ${
+    nzradd1ne.b $e |- B = ( Base ` R ) $.
+    nzradd1ne.p $e |- .+ = ( +g ` R ) $.
+    nzradd1ne.u $e |- .1. = ( 1r ` R ) $.
+    nzradd1ne.rn $e |- ( ph -> R e. NzRing ) $.
+    nzradd1ne.x $e |- ( ph -> X e. B ) $.
+    $( In a nonzero ring, adding the unity changes every element.  Ported
+       from theorem "succ__ne__self" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nzradd1ne $p |- ( ph -> ( X .+ .1. ) =/= X ) $=
+      ( co wne c0g cfv cnzr wcel eqid syl wceq nzrnz cgrp crg nzrring ringidcld
+      wb ringgrpd grpidrcan syl3anc necon3bid mpbird ) AFECLZFMEDNOZMZADPQZUNJD
+      EUMIUMRZUASAULFEUMADUBQFBQEBQULFTEUMTUFADAUODUCQJDUDSZUGKABDEGIUQUEBCDFUM
+      EGHUPUHUIUJUK $.
+  $}
+
+  ${
+    nzrsub1ne.b $e |- B = ( Base ` R ) $.
+    nzrsub1ne.m $e |- .- = ( -g ` R ) $.
+    nzrsub1ne.u $e |- .1. = ( 1r ` R ) $.
+    nzrsub1ne.rn $e |- ( ph -> R e. NzRing ) $.
+    nzrsub1ne.x $e |- ( ph -> X e. B ) $.
+    $( In a nonzero ring, subtracting the unity changes every element.
+       Ported from theorem "pred__ne__self" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nzrsub1ne $p |- ( ph -> ( X .- .1. ) =/= X ) $=
+      ( co wne c0g cfv cnzr wcel eqid syl wceq nzrnz cgrp crg nzrring ringidcld
+      wb ringgrpd cplusg cminusg grpsubeqid syl3anc necon3bid mpbird ) AFDELZFM
+      DCNOZMZACPQZUPJCDUOIUORZUASAUNFDUOACUBQFBQDBQUNFTDUOTUFACAUQCUCQJCUDSZUGK
+      ABCDGIUSUEBCUHOZCECUIOZFDUOGUTRURVARHUJUKULUM $.
+  $}
+
+  ${
+    $d w ph $.
+    $d w B $.
+    $d w R $.
+    $d w X $.
+    $d w Y $.
+    $d w Z $.
+    $d w .x. $.
+    $d w .+ $.
+    $d w .- $.
+    $d w .0. $.
+    crngviet.b $e |- B = ( Base ` R ) $.
+    crngviet.p $e |- .+ = ( +g ` R ) $.
+    crngviet.t $e |- .x. = ( .r ` R ) $.
+    crngviet.m $e |- .- = ( -g ` R ) $.
+    crngviet.0 $e |- .0. = ( 0g ` R ) $.
+    crngviet.r $e |- ( ph -> R e. CRing ) $.
+    crngviet.x $e |- ( ph -> X e. B ) $.
+    crngviet.y $e |- ( ph -> Y e. B ) $.
+    crngviet.z $e |- ( ph -> Z e. B ) $.
+    crngviet.h $e |- ( ph -> ( ( ( X .x. X ) .- ( Y .x. X ) ) .+ Z ) = .0. ) $.
+    $( Vieta's formula for a monic quadratic over a commutative ring.  If `
+       X ` is a root of the quadratic with linear coefficient ` Y ` and
+       constant term ` Z ` as in the hypothesis, then there is a second root
+       whose sum with ` X ` is ` Y ` and whose product with ` X ` is ` Z ` .
+       Ported from theorem "vieta__formula__quadratic" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    crngviet $p |- ( ph -> E. w e. B ( ( ( ( w .x. w ) .- ( Y .x. w ) ) .+
+        Z ) = .0. /\ ( X .+ w ) = Y /\ ( X .x. w ) = Z ) ) $=
+      ( cv co wceq w3a crngringd ringgrpd grpsubcld wb id oveq12d oveq2d oveq1d
+      eqeq1d 3anbi123d adantl cminusg cfv ringsubdir cabl wcel crg ringabl eqid
+      syl ablsubsubcan syl3anc eqtr3d ringmneg1 ringsubdi crngcomd cgrp ringcld
+      eqtr4d grpinvsub grpinvid1 mpbird fveq2d grplinvd ablpncan3 syl12anc 3jca
+      eqtrd 3eqtrd rspcedvd ) ABUBZWFFUCZIWFFUCZGUCZKDUCZJUDZHWFDUCZIUDZHWFFUCZ
+      KUDZUEZIHGUCZWQFUCZIWQFUCZGUCZKDUCZJUDZHWQDUCZIUDZHWQFUCZKUDZUEZBWQCACEGI
+      HLOAEAEQUFZUGZSRUHZWFWQUDZWPXGUIAXKWKXBWMXDWOXFXKWJXAJXKWIWTKDXKWGWRWHWSG
+      XKWFWQWFWQFXKUJZXLUKXKWFWQIFXLULUKUMUNXKWLXCIXKWFWQHDXLULUNXKWNXEKXKWFWQH
+      FXLULUNUOUPAXBXDXFAXAKEUQURZURZKDUCJAWTXNKDAWTHXMURZWQFUCZXEXMURXNAWQIGUC
+      ZWQFUCWTXPACEFGWQIWQLNOXHXJSXJUSAXQXOWQFAEUTVAZICVAZHCVAZXQXOUDAEVBVAXRXH
+      EVCVEZSRCEGXMIHLOXMVDZVFVGUMVHACEFXMHWQLNYBXHRXJVIAXEKXMAXEHHFUCZIHFUCZGU
+      CZXMURZKAXEYDYCGUCZYFAXEHIFUCZYCGUCYGACEFGHIHLNOXHRSRVJAYDYHYCGACEFIHLNQS
+      RVKUMVNAEVLVAZYCCVAYDCVAYFYGUDXIACEFHHLNXHRRVMZACEFIHLNXHSRVMZCEGXMYCYDLO
+      YBVOVGVNAYFKUDZYEKDUCJUDZUAAYIYECVAKCVAYLYMUIXIACEGYCYDLOXIYJYKUHTCDEXMYE
+      KJLMPYBVPVGVQWCZVRWDUMACDEXMKJLMPYBXITVSWCAXRXTXSXDYARSCDEGHILMOVTWAYNWBW
+      E $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

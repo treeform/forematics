@@ -619,7 +619,7 @@ A left coset is written `( { X } .(+) S )` with the subgroup sum, a right coset
 | `QuotientGroup.mk_eq_one_iff`, `subsingleton_iff` | exists | `eqg0el` with `eqgid`; `qustriv`, `qustrivr` |
 | `ker_mk'`, `mk_surjective`, `eq_class_eq_leftCoset`, `leftCoset_mem_leftCoset`, `leftCoset_assoc` | exists in a mathbox | `qusker`, `qusrn`, `quslsm`, `grplsmid`, `lsmssass` |
 | `rightRel_apply`, `rightRel_eq_top` | blocked | No right coset relation in set.mm. |
-| `normal_of_eq_cosets`, `normal_iff_eq_cosets` | open | Converse of the ported `lsmsncom`. |
+| `normal_of_eq_cosets`, `normal_iff_eq_cosets` | ported | `lsmsnnsg`, `nsglsmsn` (converse of `lsmsncom`, through `isnsg` and `grpinvinv`). |
 | `le_sup_left`, `le_sup_right`, `sup_le`, `closure_le`, `subset_closure`, `closure_mono` | exists | `lsmub1`, `lsmub2`, `lsmlub`, and generic `mrcsscl`, `mrcssid`, `mrcss` with `subgacs` |
 | `mem_sup_of_normal_right`, `mul_normal`, `normal_mul` | hard | Need that a sum with a normal subgroup is a subgroup; `lsmsubg` only covers the centralizer case. |
 | `conjugates_subset_normal`, `normalClosure` lemmas | blocked | No conjugacy class or normal closure notions. |
@@ -671,6 +671,27 @@ reverse inclusion, so its `f ⊔ g` is set.mm's `( F i^i G )`.
 | `Filter.map_principal`, `map_pure`, `map_const` | open | Would need the image filter of a principal filter. |
 | `comap` lemmas, `map_le_iff_le_comap` | blocked | No `comap` in set.mm. |
 | note | borderline | The ported `ufilb2` is `ufilb` with the negation on the other side. |
+
+## Group actions (`Mathlib.Algebra.Group.Action.*`, `GroupTheory.GroupAction.*`)
+
+Ported in `agent_gact.py` (anchor `orbsta2`). Orbits are written `[ A ] .~`
+with the relation hypothesis of `gaorb`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `one_smul`, `mul_smul`, `smul_left_cancel_iff` | exists | `gagrpid`, `gaass`, `galcan` |
+| `smul_smul` | reverse | Of `gaass`. |
+| `smul_left_cancel` | reverse | One direction of `galcan`. |
+| `smul_eq_iff_eq_inv_smul`, `eq_inv_smul_iff` | reverse | Of `gacan` and of the ported `gainveq`. |
+| `MulAction.bijective`, `MulAction.injective` | exists | `gapm` |
+| `MulAction.orbitRel` is an equivalence relation | exists | `gaorber` |
+| `MulAction.mem_fixedPoints`, `mem_fixedBy` | exists in a mathbox | `isfxp`, `fxpgaval`; not usable in the main part. |
+| `mem_fixedPoints'`, `subsingleton_orbit_iff_mem_fixedPoints`, `mem_fixedPoints_iff_card_orbit_eq_one` | blocked | No fixed point set in the main part. |
+| `MulAction.smul_orbit`, `smul_orbit_subset` | open | Pointwise image of an orbit under a map. |
+| `mapsTo_smul_orbit`, `MulAction.orbit_smul_subset` | covered | By the ported `gaorbcl`, `gaorbga`. |
+| `orbit_subgroup_subset`, `mem_orbit_of_mem_orbit_subgroup`, `orbitRel_subgroup_le` | open | Need the orbit relation of the restricted action from `gasubg`. |
+| `stabilizer_smul_eq_stabilizer_map_conj`, `stabilizerEquivStabilizer*` | hard | Conjugate subgroups or isomorphisms between stabilizers. |
+| `orbit_eq_univ`, `pretransitive_iff_*` | blocked | No transitive action predicate in set.mm. |
 
 ## Areas nobody has looked at yet
 

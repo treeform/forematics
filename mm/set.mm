@@ -395745,6 +395745,148 @@ $)
   $}
 
   ${
+    $d j k m n x y D $.
+    $d j k m n x y F $.
+    $d j k m n x y ph $.
+    $d j k m n x y X $.
+    $d j k m n x y Z $.
+    $d j k m n x y M $.
+    $d j k m n x y $.
+    cauf2.1 $e |- Z = ( ZZ>= ` M ) $.
+    cauf2.2 $e |- ( ph -> D e. ( *Met ` X ) ) $.
+    cauf2.3 $e |- ( ph -> M e. ZZ ) $.
+    cauf2.4 $e |- ( ph -> F : Z --> X ) $.
+    $( Express the property " ` F ` is a Cauchy sequence of metric ` D ` "
+       by requiring that any two late terms are close, for a function ` F ` .
+       Compare ~ iscauf and ~ iscau3 .  Ported from theorem
+       "Metric.cauchySeq__iff" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Cauchy).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cauf2 $p |- ( ph -> ( F e. ( Cau ` D ) <-> A. x e. RR+ E. j e. Z A. m
+        e. ( ZZ>= ` j ) A. k e. ( ZZ>= ` j ) ( ( F ` m ) D ( F ` k ) ) < x ) )
+        $=
+      ( wcel clt wbr wral crp wa vn vy ccau cfv cv co wrex eqidd iscauf c2 cdiv
+      cuz simpr rphalfcld wceq breq2 ralbidv rexbidv rspcv syl cxad cle ad4antr
+      wi cxmet ad2antrr ffvelcdmd simprl uztrn2 simprr xmettri2 syl13anc simplr
+      wf syl2anc fveq2 oveq2d breq1d cxr xmetcl syl3anc ad3antrrr rpxrd xlt2add
+      sylc syl22anc mp2and caddc rpred rehalfcld rexaddd cc rpcnd 2halves eqtrd
+      breqtrd xaddcld xrlelttr ralrimivva ex reximdva syld ralrimdva cz eluzelz
+      eleqtrdi uzid oveq1d cbvralvw imbitrdi impbid bitrd ) AGCUCUDODUEZGUDZUAU
+      EZGUDZCUFZUBUEZPQZUAXMULUDZRZDJUGZUBSRZFUEZGUDZEUEZGUDZCUFZBUEZPQZEXTRZFX
+      TRZDJUGZBSRZAUBXPXNCDUAGHIJKLMAXOJOTXPUHAXMJOZTXNUHNUIAYCYNAYCYMBSAYISOZT
+      ZYCXQYIUJUKUFZPQZUAXTRZDJUGZYMYQYRSOYCUUAVDYQYIAYPUMZUNYBUUAUBYRSXRYRUOZY
+      AYTDJUUCXSYSUAXTXRYRXQPUPUQURUSUTYQYTYLDJYQYOTZYTYLUUDYTTZYJFEXTXTUUEYDXT
+      OZYFXTOZTZTZYHXNYECUFZXNYGCUFZVAUFZVBQZUULYIPQZYJUUICIVEUDOZXNIOZYEIOZYGI
+      OZUUMAUUOYPYOYTUUHLVCZUUIJIXMGAJIGVNYPYOYTUUHNVCZUUDYOYTUUHYQYOUMVFZVGZUU
+      IJIYDGUUTUUIYOUUFYDJOUVAUUEUUFUUGVHZHYDXMJKVIVOVGZUUIJIYFGUUTUUIYOUUGYFJO
+      UVAUUEUUFUUGVJZHYFXMJKVIVOVGZYEYGXNCIVKVLUUIUULYRYRVAUFZYIPUUIUUJYRPQZUUK
+      YRPQZUULUVGPQZUUIUUFYTUVHUVCUUDYTUUHVMZYSUVHUAYDXTXOYDUOZXQUUJYRPUVLXPYEX
+      NCXOYDGVPVQVRUSWEUUIUUGYTUVIUVEUVKYSUVIUAYFXTXOYFUOZXQUUKYRPUVMXPYGXNCXOY
+      FGVPVQVRUSWEUUIUUJVSOZUUKVSOZYRVSOZUVPUVHUVITUVJVDUUIUUOUUPUUQUVNUUSUVBUV
+      DXNYECIVTWAZUUIUUOUUPUURUVOUUSUVBUVFXNYGCIVTWAZUUIYRUUIYIYQYPYOYTUUHUUBWB
+      ZUNWCZUVTUUJUUKYRYRWDWFWGUUIUVGYRYRWHUFZYIUUIYRYRUUIYIUUIYIUVSWIWJZUWBWKU
+      UIYIWLOUWAYIUOUUIYIUVSWMYIWNUTWOWPUUIYHVSOZUULVSOYIVSOUUMUUNTYJVDUUIUUOUU
+      QUURUWCUUSUVDUVFYEYGCIVTWAUUIUUJUUKUVQUVRWQUUIYIUVSWCYHUULYIWRWAWGWSWTXAX
+      BXCAYNYBUBSAXRSOZTZYNYHXRPQZEXTRZFXTRZDJUGZYBUWEUWDYNUWIVDAUWDUMYMUWIBXRS
+      YIXRUOZYLUWHDJUWJYKUWGFXTUWJYJUWFEXTYIXRYHPUPUQUQURUSUTUWEUWHYADJUWEYOTZU
+      WHUUKXRPQZEXTRZYAUWKXMXTOZUWHUWMVDUWKXMXDOZUWNUWKXMHULUDZOUWOUWKXMJUWPUWE
+      YOUMKXFHXMXEUTXMXGUTUWGUWMFXMXTYDXMUOZUWFUWLEXTUWQYHUUKXRPUWQYEXNYGCYDXMG
+      VPXHVRUQUSUTUWLXSEUAXTYFXOUOZUUKXQXRPUWRYGXPXNCYFXOGVPVQVRXIXJXAXBXCXKXL
+      $.
+  $}
+
+  ${
+    $d r u v x y D $.
+    $d r u v x y F $.
+    $d r u v x y J $.
+    $d r u v x y K $.
+    $d r u v x y P $.
+    $d r u v x y X $.
+    $d r u v x y Y $.
+    $d r u v x y $.
+    metcnpnei.1 $e |- K = ( MetOpen ` D ) $.
+    $( Two ways to say that a function from a topological space to a metric
+       space is continuous at ` P ` : for every positive ` x ` , all points of
+       some neighborhood of ` P ` are mapped closer than ` x ` to the image of
+       ` P ` .  Compare ~ metcnp .  Ported from theorem
+       "Metric.continuousAt__iff'" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metcnpnei $p |- ( ( J e. ( TopOn ` Y ) /\ D e. ( *Met ` X ) /\ P e. Y )
+        -> ( F e. ( ( J CnP K ) ` P ) <-> ( F : Y --> X /\ A. x e. RR+ E. u e.
+        ( ( nei ` J ) ` { P } ) A. y e. u ( ( F ` y ) D ( F ` P ) ) < x ) ) )
+        $=
+      ( cfv wcel wss wral wa crp adantr simpr ad2antrr vv ctopon cxmet w3a ccnp
+      vr co wf cv cima csn cnei wrex clt wbr wb simp1 simp2 mopntopon syl simp3
+      iscnp4 syl3anc cbl simpl2 simpl3 ffvelcdmd blnei wceq sseq2 rexbidv rspcv
+      wfun cdm ffund cuni ctop simpl1 topontop eqid neii1 syl2anc fdmd toponuni
+      wi eqtrd sseqtrrd funimass4 simplr rpxrd sseqtrd sseldd syl22anc ralbidva
+      cxr elbl3 bitrd sylibd ralrimdva neibl mpbid simprd breq2 ralbidv ad4antr
+      rexbidva biimprd sstr2 com12 syld reximdva rexlimdva mpd impbid pm5.32da
+      ex ) GJUBLMZDIUCLMZEJMZUDZFEGHUEUGLMZJIFUHZFCUIZUJZUAUIZNZCEUKZGULLLZUMZU
+      AEFLZUKHULLLZOZPZYBBUIZFLZYJDUGZAUIZUNUOZBYCOZCYHUMZAQOZPXTXQHIUBLMZXSYAY
+      MUPXQXRXSUQXTXRUUBXQXRXSURDHIKUSUTXQXRXSVACUAEFGHJIVBVCXTYBYLUUAXTYBPZYLU
+      UAUUCYLYTAQUUCYQQMZPZYLYDYJYQDVDLZUGZNZCYHUMZYTUUEUUGYKMZYLUUIWEUUEXRYJIM
+      ZUUDUUJUUCXRUUDXQXRXSYBVEZRUUCUUKUUDUUCJIEFXTYBSZXQXRXSYBVFVGZRUUCUUDSDYJ
+      YQHIKVHVCYIUUIUAUUGYKYEUUGVIYFUUHCYHYEUUGYDVJVKVLUTUUEUUHYSCYHUUEYCYHMZPZ
+      UUHYOUUGMZBYCOZYSUUPFVMZYCFVNZNZUUHUURUPUUPJIFUUCYBUUDUUOUUMTZVOUUPYCGVPZ
+      UUTUUPGVQMZUUOYCUVCNZUUCUVDUUDUUOUUCXQUVDXQXRXSYBVRZJGVSUTZTUUEUUOSYGGYCU
+      VCUVCVTWAZWBUUCUUTUVCVIZUUDUUOUUCUUTJUVCUUCJIFUUMWCZUUCXQJUVCVIUVFJGWDUTW
+      FZTWGZBYCUUGFWHWBUUPUUQYRBYCUUPYNYCMZPZXRYQWOMZUUKYOIMZUUQYRUPUUPXRUVMUUC
+      XRUUDUUOUULTRUUPUVOUVMUUPYQUUCUUDUUOWIWJRUUPUUKUVMUUCUUKUUDUUOUUNTRUVNJIY
+      NFUUPYBUVMUVBRUVNYCJYNUUPYCJNZUVMUUPYCUUTJUVLUUCUUTJVIZUUDUUOUVJTWKRUUPUV
+      MSWLVGYODYJYQIWPWMWNWQXFWRWSUUCUUAYIUAYKUUCYEYKMZPZYJUFUIZUUFUGZYENZUFQUM
+      ZUUAYIWEZUVTYEINZUWDUVTUVSUWFUWDPZUUCUVSSUVTXRUUKUVSUWGUPUUCXRUVSUULRUUCU
+      UKUVSUUNRDYJHYEIUFKWTWBXAXBUVTUWCUWEUFQUVTUWAQMZPZUWCUWEUWIUWCPZUUAYPUWAU
+      NUOZBYCOZCYHUMZYIUWIUUAUWMWEZUWCUWIUWHUWNUVTUWHSZYTUWMAUWAQYQUWAVIZYSUWLC
+      YHUWPYRUWKBYCYQUWAYPUNXCXDVKVLUTRUWJUWLYFCYHUWJUUOPZUWLYDUWBNZYFUWQUWRUWL
+      UWQUWRYOUWBMZBYCOZUWLUWQUUSUVAUWRUWTUPUWQJIFUUCYBUVSUWHUWCUUOUUMXEZVOUWQY
+      CUVCUUTUWQUVDUUOUVEUUCUVDUVSUWHUWCUUOUVGXEUWJUUOSUVHWBUUCUVIUVSUWHUWCUUOU
+      VKXEWGZBYCUWBFWHWBUWQUWSUWKBYCUWQUVMPZXRUWAWOMZUUKUVPUWSUWKUPUWQXRUVMUUCX
+      RUVSUWHUWCUUOUULXERUWQUXDUVMUWQUWAUWIUWHUWCUUOUWOTWJRUWQUUKUVMUUCUUKUVSUW
+      HUWCUUOUUNXERUXCJIYNFUWQYBUVMUXARUXCYCJYNUWQUVQUVMUWQYCUUTJUXBUUCUVRUVSUW
+      HUWCUUOUVJXEWKRUWQUVMSWLVGYODYJUWAIWPWMWNWQXGUWQUWCUWRYFWEUWJUWCUUOUWIUWC
+      SRUWRUWCYFYDUWBYEXHXIUTXJXKXJXPXLXMWSXNXOWQ $.
+  $}
+
+  ${
+    $d a u x y D $.
+    $d a u x y F $.
+    $d a u x y J $.
+    $d a u x y K $.
+    $d a u x y X $.
+    $d a u x y Y $.
+    $d a u x y $.
+    metcnnei.1 $e |- K = ( MetOpen ` D ) $.
+    $( Two ways to say that a function from a topological space to a metric
+       space is continuous, with neighborhoods in the domain.  Compare ~ metcn
+       and ~ metcnpnei .  Ported from theorem "Metric.continuous__iff'" in
+       Lean's Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    metcnnei $p |- ( ( J e. ( TopOn ` Y ) /\ D e. ( *Met ` X ) ) -> ( F e.
+        ( J Cn K ) <-> ( F : Y --> X /\ A. a e. Y A. x e. RR+ E. u e. ( ( nei `
+        J ) ` { a } ) A. y e. u ( ( F ` y ) D ( F ` a ) ) < x ) ) ) $=
+      ( ctopon cfv wcel wa co cv wral wb simpr cxmet ccn ccnp clt wbr cnei wrex
+      wf csn crp simpl mopntopon cncnp syl2anc simplll simpllr metcnpnei simplr
+      syl syl3anc biantrurd bitr4d ralbidva pm5.32da bitrd ) FILMNZDHUAMNZOZEFG
+      UBPNZIHEUHZEJQZFGUCPMNZJIRZOZVJBQEMVKEMDPAQUDUEBCQRCVKUIFUFMMUGAUJRZJIRZO
+      VHVFGHLMNZVIVNSVFVGUKVHVGVQVFVGTDGHKULUSJEFGIHUMUNVHVJVMVPVHVJOZVLVOJIVRV
+      KINZOZVLVJVOOZVOVTVFVGVSVLWASVFVGVJVSUOVFVGVJVSUPVRVSTABCDVKEFGHIKUQUTVTV
+      JVOVHVJVSURVAVBVCVDVE $.
+  $}
+
+  ${
     $d j k x y D $.  $d j k x y F $.  $d j k x y X $.
     $( A metric with a Cauchy sequence cannot be empty.  (Contributed by NM,
        19-Dec-2006.)  (Revised by Mario Carneiro, 24-Dec-2013.) $)

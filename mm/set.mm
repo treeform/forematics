@@ -175090,6 +175090,87 @@ $)
       EZVHURUOVMVIBCUJPUPQTBCAUSUPULUMUN $.
   $}
 
+  ${
+    $( The prefix of length ` N ` of the suffix of a word starting at ` M `
+       , followed by the suffix starting at ` ( M + N ) ` , is the suffix
+       starting at ` M ` .  Compare ~ pfxcctswrd and ~ ccatswrd .  Ported from
+       theorem "List.drop__take__append__drop" in Lean's Mathlib
+       (Mathlib.Data.List.TakeDrop).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    swrdpfxcct $p |- ( ( W e. Word V /\ M e. ( 0 ... ( # ` W ) ) /\ N e. (
+        0 ... ( ( # ` W ) - M ) ) ) -> ( ( ( W substr <. M , ( # ` W ) >. )
+        prefix N ) ++ ( W substr <. ( M + N ) , ( # ` W ) >. ) ) = ( W substr
+        <. M , ( # ` W ) >. ) ) $=
+      ( cword wcel cc0 chash cfv cfz cop csubstr cconcat caddc wceq syl syl3anc
+      co opeq2d oveq2d cmin w3a cpfx simp1 simp2 cn0 lencl nn0fz0 sylib swrdlen
+      wa simp3 cuz elfzuz3 eluzfz2 jca swrdswrd mpd elfzelz zcnd nn0cnd pncan3d
+      wi cz 3eqtrd swrdcl eleqtrrd pfxcctswrd syl2anc eqtr3d ) DCEZFZAGDHIZJRZF
+      ZBGVMAUARZJRZFZUBZDAVMKLRZBUCRZVTBVTHIZKZLRZMRZWADABNRZVMKZLRZMRVTVSWDWHW
+      AMVSWDVTBVPKZLRZDWFAVPNRZKZLRZWHVSWCWIVTLVSWBVPBVSVLVOVMVNFZWBVPOVLVOVRUD
+      ZVLVOVRUEZVSVMUFFZWNVSVLWQWOCDUGPZVMUHUIZCDAVMUJQZSTVSVRVPBVPJRFZUKZWJWMO
+      ZVSVRXAVLVOVRULZVSVPBUMIFZXAVSVRXEXDBGVPUNPBVPUOPUPVSVLWNVOXBXCVCWOWSWPBV
+      PAVMCDUQQURVSWLWGDLVSWKVMWFVSAVMVSAVSVOAVDFWPAGVMUSPUTVSVMWRVAVBSTVETVSVT
+      VKFZBGWBJRZFWEVTOVSVLXFWOCDAVMVFPVSBVQXGXDVSWBVPGJWTTVGBCVTVHVIVJ $.
+  $}
+
+  ${
+    $( Reversing a cyclic shift of a word by ` N ` is the cyclic shift of
+       the reversed word by the length minus ` N ` modulo the length.  Compare
+       ~ revccat and ~ cshwswrdpfx .  Ported from theorem
+       "List.reverse__rotate" in Lean's Mathlib (Mathlib.Data.List.Rotate).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    revcshw $p |- ( ( W e. Word V /\ N e. ZZ ) -> ( reverse ` ( W cyclShift
+        N ) ) = ( ( reverse ` W ) cyclShift ( ( # ` W ) - ( N mod ( # ` W ) ) )
+        ) ) $=
+      ( wcel ccsh co creverse cfv chash cmin wceq c0 fveq2d oveq12d cop csubstr
+      cconcat syl2anc cc0 syl cword cz wa cmo id oveq1d oveq2d eqeq12d wne cpfx
+      simpll simplr cshwmodn cfz cfzo simpr lennncl zmodfzo elfzofz cshwswrdpfx
+      cn eqtrd swrdcl pfxcl revpfxsfxrev revcl fznn0sub2 revlen eleqtrrd revrev
+      revccat nnzd zcnd elfzelz nncand eqtr3d 3eqtrd opeq2d eqtr4d 0csh0 fveq2i
+      opeq12d rev0 eqtri oveq1i eqtr4i a1i pm2.61ne ) CBUAZDZAUBDZUCZCAEFZGHZCG
+      HZCIHZAWPUDFZJFZEFZKLAEFZGHZLGHZLIHZAXCUDFZJFZEFZKZCLCLKZWNXAWSXFXHWMWTGX
+      HCLAEXHUEZUFMXHWOXBWRXEEXHCLGXIMXHWPXCWQXDJXHCLIXIMZXHWPXCAUDXJUGNNUHWLCL
+      UIZUCZWNWOWRWPOZPFZWOWRUJFZQFZWSXLWNCWQWPOZPFZCWQUJFZQFZGHZXSGHZXRGHZQFZX
+      PXLWMXTGXLWMCWQEFZXTXLWJWKWMYEKWJWKXKUKZWJWKXKULZABCUMRXLWJWQSWPUNFZDZYEX
+      TKYFXLWQSWPUOFDZYIXLWKWPVADZYJYGXLWJXKYKYFWLXKUPBCUQRZAWPURRWQSWPUSTZWQBC
+      UTRVBMXLXRWIDZXSWIDZYAYDKXLWJYNYFBCWQWPVCTXLWJYOYFBCWQVDTBXRXSVKRXLYBXNYC
+      XOQXLWJYIYBXNKYFYMWQBCVERXLXOGHZGHZYCXOXLYPXRGXLYPWOGHZWOIHZWRJFZYSOZPFZX
+      RXLWOWIDZWRSYSUNFZDZYPUUBKXLWJUUCYFBCVFTZXLWRYHUUDXLYIWRYHDYMWQWPVGTXLYSW
+      PSUNXLWJYSWPKYFBCVHTZUGVIZWRBWOVERXLYRCUUAXQPXLWJYRCKYFBCVJTXLYTWQYSWPXLY
+      TWPWRJFWQXLYSWPWRJUUGUFXLWPWQXLWPXLWPYLVLVMXLWQXLYIWQUBDYMWQSWPVNTVMVOVBU
+      UGWBNVBMXLXOWIDZYQXOKXLUUCUUIUUFBWOWRVDTBXOVJTVPNVQXLWSWOWRYSOZPFZXOQFZXP
+      XLUUCUUEWSUULKUUFUUHWRBWOUTRXLUUKXNXOQXLUUJXMWOPXLYSWPWRUUGVRUGUFVBVSXGWL
+      XALXFXAXBLWTLGAVTWAWCWDXFLXEEFLXBLXEEWCWEXEVTWDWFWGWH $.
+  $}
+
+  ${
+    $( A cyclic shift of the reversed word by ` N ` is the reversal of the
+       cyclic shift of the word by the length minus ` N ` modulo the length.
+       Compare ~ revcshw .  Ported from theorem "List.rotate__reverse" in
+       Lean's Mathlib (Mathlib.Data.List.Rotate).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cshwrev $p |- ( ( W e. Word V /\ N e. ZZ ) -> ( ( reverse ` W )
+        cyclShift N ) = ( reverse ` ( W cyclShift ( ( # ` W ) - ( N mod ( # ` W
+        ) ) ) ) ) ) $=
+      ( cword wcel cz wa creverse cfv ccsh co chash cmo cmin simpl revcl revrev
+      wceq syl oveq12d cshwcl simpr revcshw syl2anc revlen oveq2d fveq2d eqtr3d
+      eqtrd ) CBDZEZAFEZGZCHIZAJKZHIZHIZUOCCLIZAURMKZNKZJKZHIUMUOUJEZUQUORUMUNU
+      JEZVBUMUKVCUKULOZBCPSZABUNUASBUOQSUMUPVAHUMUPUNHIZUNLIZAVGMKZNKZJKZVAUMVC
+      ULUPVJRVEUKULUBABUNUCUDUMVFCVIUTJUMUKVFCRVDBCQSUMVGURVHUSNUMUKVGURRVDBCUE
+      SZUMVGURAMVKUFTTUIUGUH $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -286645,6 +286645,165 @@ $)
   $}
 
   ${
+    lssvnegclb.v $e |- V = ( Base ` W ) $.
+    lssvnegclb.s $e |- S = ( LSubSp ` W ) $.
+    lssvnegclb.n $e |- N = ( invg ` W ) $.
+    $( A vector is in a subspace iff its negative is.  Biconditional form of
+       ~ lssvnegcl .  Ported from theorem "Submodule.neg__mem__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Module.Submodule.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lssvnegclb $p |- ( ( W e. LMod /\ U e. S /\ X e. V ) -> ( ( N ` X ) e.
+        U <-> X e. U ) ) $=
+      ( clmod wcel w3a csubg cfv wb lsssubg 3adant3 simp3 subginvclb syl2anc )
+      EJKZBAKZFDKZLBEMNKZUCFCNBKFBKOUAUBUDUCABEHPQUAUBUCRDBECFGIST $.
+  $}
+
+  ${
+    lssvaddclbr.v $e |- V = ( Base ` W ) $.
+    lssvaddclbr.p $e |- .+ = ( +g ` W ) $.
+    lssvaddclbr.s $e |- S = ( LSubSp ` W ) $.
+    $( If the first summand is in a subspace, the sum is in the subspace iff
+       the second summand is.  Compare ~ lssvacl .  Ported from theorem
+       "Submodule.add__mem__iff__right" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lssvaddclbr $p |- ( ( ( W e. LMod /\ U e. S ) /\ ( X e. U /\ Y e. V ) )
+        -> ( ( X .+ Y ) e. U <-> Y e. U ) ) $=
+      ( clmod wcel wa csubg cfv co wb lsssubg adantr simprl subgaddclb1 syl3anc
+      simprr ) EKLCBLMZFCLZGDLZMZMCENOLZUEUFFGAPCLGCLQUDUHUGBCEJRSUDUEUFTUDUEUF
+      UCDACEFGHIUAUB $.
+  $}
+
+  ${
+    lssvaddclbl.v $e |- V = ( Base ` W ) $.
+    lssvaddclbl.p $e |- .+ = ( +g ` W ) $.
+    lssvaddclbl.s $e |- S = ( LSubSp ` W ) $.
+    $( If the second summand is in a subspace, the sum is in the subspace
+       iff the first summand is.  Compare ~ lssvacl .  Ported from theorem
+       "Submodule.add__mem__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lssvaddclbl $p |- ( ( ( W e. LMod /\ U e. S ) /\ ( X e. V /\ Y e. U ) )
+        -> ( ( X .+ Y ) e. U <-> X e. U ) ) $=
+      ( clmod wcel wa csubg cfv co wb lsssubg adantr simprr subgaddclb2 syl3anc
+      simprl ) EKLCBLMZFDLZGCLZMZMCENOLZUFUEFGAPCLFCLQUDUHUGBCEJRSUDUEUFTUDUEUF
+      UCDACEGFHIUAUB $.
+  $}
+
+  ${
+    lssvsubclbl.v $e |- V = ( Base ` W ) $.
+    lssvsubclbl.p $e |- .+ = ( +g ` W ) $.
+    lssvsubclbl.m $e |- .- = ( -g ` W ) $.
+    lssvsubclbl.s $e |- S = ( LSubSp ` W ) $.
+    $( If the subtrahend is in a subspace, the difference is in the subspace
+       iff the minuend is.  Compare ~ lssvsubcl .  Ported from theorem
+       "Submodule.sub__mem__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lssvsubclbl $p |- ( ( ( W e. LMod /\ U e. S ) /\ ( X e. V /\ Y e. U ) )
+        -> ( ( X .- Y ) e. U <-> X e. U ) ) $=
+      ( wcel wa co simplrr syl2anc simpll simpr jca clmod cgrp wceq simplll syl
+      lmodgrp simplrl simpllr lssel grpnpcan syl3anc lssvacl eqeltrrd lssvsubcl
+      impbida ) FUAMZCBMZNZGEMZHCMZNZNZGHDOZCMZGCMZVBVDNZVCHAOZGCVFFUBMZUSHEMZV
+      GGUCVFUPVHUPUQVAVDUDFUFUEURUSUTVDUGVFUQUTVIUPUQVAVDUHURUSUTVDPZBCEFHILUIQ
+      EAFDGHIJKUJUKVFURVDUTNVGCMURVAVDRVFVDUTVBVDSVJTABCFVCHJLULQUMVBVENZURVEUT
+      NVDURVAVERVKVEUTVBVESURUSUTVEPTBCDFGHKLUNQUO $.
+  $}
+
+  ${
+    lssvsubclbr.v $e |- V = ( Base ` W ) $.
+    lssvsubclbr.m $e |- .- = ( -g ` W ) $.
+    lssvsubclbr.s $e |- S = ( LSubSp ` W ) $.
+    $( If the minuend is in a subspace, the difference is in the subspace
+       iff the subtrahend is.  Compare ~ lssvsubcl .  Ported from theorem
+       "Submodule.sub__mem__iff__right" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lssvsubclbr $p |- ( ( ( W e. LMod /\ U e. S ) /\ ( X e. U /\ Y e. V ) )
+        -> ( ( X .- Y ) e. U <-> Y e. U ) ) $=
+      ( clmod wcel wa co simplrl syl2anc simpll simpr jca lssvsubcl simplll syl
+      cabl lmodabl simpllr lssel simplrr ablnncan eqeltrrd impbida ) EKLZBALZMZ
+      FBLZGDLZMZMZFGCNZBLZGBLZUQUSMZFURCNZGBVADECFGHIVAUKEUCLUKULUPUSUAEUDUBVAU
+      LUNFDLUKULUPUSUEUMUNUOUSOZABDEFHJUFPUMUNUOUSUGUHVAUMUNUSMVBBLUMUPUSQVAUNU
+      SVCUQUSRSABCEFURIJTPUIUQUTMZUMUNUTMUSUMUPUTQVDUNUTUMUNUOUTOUQUTRSABCEFGIJ
+      TPUJ $.
+  $}
+
+  ${
+    lssvsclbu.v $e |- V = ( Base ` W ) $.
+    lssvsclbu.t $e |- .x. = ( .s ` W ) $.
+    lssvsclbu.f $e |- F = ( Scalar ` W ) $.
+    lssvsclbu.k $e |- K = ( Base ` F ) $.
+    lssvsclbu.e $e |- E = ( Unit ` F ) $.
+    lssvsclbu.s $e |- S = ( LSubSp ` W ) $.
+    lssvsclbu.w $e |- ( ph -> W e. LMod ) $.
+    lssvsclbu.u $e |- ( ph -> U e. S ) $.
+    lssvsclbu.x $e |- ( ph -> X e. V ) $.
+    lssvsclbu.au $e |- ( ph -> A e. E ) $.
+    $( Multiplying by a unit of the scalar ring does not change membership
+       in a subspace.  Compare ~ lssvscl and ~ lssvs0or .  Ported from theorem
+       "Submodule.smul__mem__iff__of__isUnit" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lssvsclbu $p |- ( ph -> ( ( A .x. X ) e. U <-> X e. U ) ) $=
+      ( co wcel wa cinvr cfv wceq cmulr cur crg clmod lmodring syl eqid syl2anc
+      unitlinv oveq1d unitss unitinvcl sselid lmodvsass syl13anc lmodvs1 adantr
+      3eqtr3d simpr lssvscl syl22anc eqeltrrd impbida ) ABKDUBZEUCZKEUCZAVLUDZB
+      GUEUFZUFZVKDUBZKEAVQKUGVLAVPBGUHUFZUBZKDUBZGUIUFZKDUBZVQKAVSWAKDAGUJUCZBF
+      UCZVSWAUGAJUKUCZWCRGJNULUMZUAGVRFWAVOBPVOUNZVRUNZWAUNZUPUOUQAWEVPHUCZBHUC
+      ZKIUCZVTVQUGRAFHVPHGFOPURZAWCWDVPFUCWFUAGFVOBPWGUSUOUTZAFHBWMUAUTZTVPBDVR
+      GHIJKLNMOWHVAVBAWEWLWBKUGRTDWAGIJKLNMWIVCUOVEVDVNWEECUCZWJVLVQEUCAWEVLRVD
+      AWPVLSVDAWJVLWNVDAVLVFHCDEGJVPVKNMOQVGVHVIAVMUDWEWPWKVMVLAWEVMRVDAWPVMSVD
+      AWKVMWOVDAVMVFHCDEGJBKNMOQVGVHVJ $.
+  $}
+
+  ${
+    lssvsclbn0.v $e |- V = ( Base ` W ) $.
+    lssvsclbn0.t $e |- .x. = ( .s ` W ) $.
+    lssvsclbn0.f $e |- F = ( Scalar ` W ) $.
+    lssvsclbn0.k $e |- K = ( Base ` F ) $.
+    lssvsclbn0.o $e |- .0. = ( 0g ` F ) $.
+    lssvsclbn0.s $e |- S = ( LSubSp ` W ) $.
+    lssvsclbn0.w $e |- ( ph -> W e. LMod ) $.
+    lssvsclbn0.dr $e |- ( ph -> F e. DivRing ) $.
+    lssvsclbn0.u $e |- ( ph -> U e. S ) $.
+    lssvsclbn0.x $e |- ( ph -> X e. V ) $.
+    lssvsclbn0.a $e |- ( ph -> A e. K ) $.
+    lssvsclbn0.an $e |- ( ph -> A =/= .0. ) $.
+    $( Multiplying by a nonzero scalar from a division ring does not change
+       membership in a subspace.  Compare ~ lssvs0or .  Ported from theorem
+       "Submodule.smul__mem__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lssvsclbn0 $p |- ( ph -> ( ( A .x. X ) e. U <-> X e. U ) ) $=
+      ( cui cfv eqid wcel wne wa jca cdr wb drngunit syl mpbird lssvsclbu ) ABC
+      DEFUDUEZFGHIJLMNOUQUFZQRTUAABUQUGZBGUGZBKUHZUIZAUTVAUBUCUJAFUKUGUSVBULSGF
+      UQBKOURPUMUNUOUP $.
+  $}
+
+  ${
     $d a b x S $.  $d a b x U $.  $d a b x V $.  $d a b x W $.  $d a b x X $.
     islss3.x $e |- X = ( W |`s U ) $.
     islss3.v $e |- V = ( Base ` W ) $.

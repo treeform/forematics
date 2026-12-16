@@ -70781,6 +70781,286 @@ $)
   $}
 
   ${
+    $( The image of the preimage of a class under a function is a subclass
+       of it.  Compare ~ funimacnv .  Ported from theorem
+       "image__preimage__subset" in Lean's Mathlib (Mathlib.Data.Set.Image).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    funimacnvss $p |- ( Fun F -> ( F " ( `' F " A ) ) C_ A ) $=
+      ( wfun ccnv cima crn cin funimacnv inss1 eqsstrdi ) BCBBDAEEABFZGAABHAKIJ
+      $.
+  $}
+
+  ${
+    $( The image of the preimage of a class under a function is the class
+       itself iff the class is a subclass of the range.  Compare ~ funimacnv
+       and ~ foimacnv .  Ported from theorem "image__preimage__eq__iff" in
+       Lean's Mathlib (Mathlib.Data.Set.Image).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funimacnvb $p |- ( Fun F -> ( ( F " ( `' F " A ) ) = A <-> A C_ ran F )
+        ) $=
+      ( wfun ccnv cima wceq crn cin wss funimacnv eqeq1d dfss2 bitr4di ) BCZBBD
+      AEEZAFABGZHZAFAPINOQAABJKAPLM $.
+  $}
+
+  ${
+    $( The preimage of the image of a preimage under a function is the
+       preimage.  Compare ~ funimacnv and ~ fimacnvinrn .  Ported from theorem
+       "preimage__image__preimage" in Lean's Mathlib (Mathlib.Data.Set.Image).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    funpreimaima $p |- ( Fun F -> ( `' F " ( F " ( `' F " A ) ) ) = ( `' F
+        " A ) ) $=
+      ( wfun ccnv cima crn cin funimacnv imaeq2d fimacnvinrn eqtr4d ) BCZBDZBMA
+      EZEZEMABFGZENLOPMABHIABJK $.
+  $}
+
+  ${
+    $( The image under a function of the intersection of a class with a
+       preimage.  Compare ~ imainss .  Ported from theorem
+       "image__inter__preimage" in Lean's Mathlib (Mathlib.Data.Set.Image).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    funimainpreima $p |- ( Fun F -> ( F " ( A i^i ( `' F " B ) ) ) = ( ( F
+        " A ) i^i B ) ) $=
+      ( wfun ccnv cin wss inss1 imass2 ax-mp a1i inss2 funimacnvss sstrid ssind
+      cima imainss eqssd ) CDZCACEBPZFZPZCAPZBFZSUBUCBUBUCGZSUAAGUEATHUAACIJKSU
+      BCTPZBUATGUBUFGATLUATCIJBCMNOUDUBGSABCQKR $.
+  $}
+
+  ${
+    $( The image under a function of the difference of a class and a
+       preimage.  Compare ~ funimainpreima .  Ported from theorem
+       "image__sdiff__preimage" in Lean's Mathlib (Mathlib.Data.Set.Image).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    funimadifpreima $p |- ( Fun F -> ( F " ( A \ ( `' F " B ) ) ) = ( ( F "
+        A ) \ B ) ) $=
+      ( wfun ccnv cima cdif cin wceq funimainpreima disjdifr imaeq2i ima0 eqtri
+      c0 wss imass2 ax-mp sylib cun eqtr3di difss reldisj inundif imaundi inss2
+      wb eqtr3i funimacnvss sstrid unss1 syl eqsstrid ssundif eqssd ) CDZCACEBF
+      ZGZFZCAFZBGZUPUSBHZOIZUSVAPZUPCURUQHZFZVBOURBCJVFCOFOVEOCUQAKLCMNUAUSUTPZ
+      VCVDUGURAPVGAUQUBURACQRUSBUTUCRSUPUTBUSTZPVAUSPUPUTCAUQHZFZUSTZVHCVIURTZF
+      UTVKVLACAUQUDLCVIURUEUHUPVJBPVKVHPUPVJCUQFZBVIUQPVJVMPAUQUFVIUQCQRBCUIUJV
+      JBUSUKULUMUTBUSUNSUO $.
+  $}
+
+  ${
+    $( The image under a function of the complement of a preimage in the
+       domain is the complement in the range.  Compare ~ funimadifpreima .
+       Ported from theorem "image__compl__preimage" in Lean's Mathlib
+       (Mathlib.Data.Set.Image).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funimadmdifpreima $p |- ( Fun F -> ( F " ( dom F \ ( `' F " A ) ) ) = (
+        ran F \ A ) ) $=
+      ( wfun cdm ccnv cima cdif crn funimadifpreima imadmrn difeq1i eqtrdi ) BC
+      BBDZBEAFGFBMFZAGBHZAGMABINOABJKL $.
+  $}
+
+  ${
+    $( The preimage of a complement under a mapping is the complement of the
+       preimage.  Compare ~ difpreima and ~ fimacnv .  Ported from theorem
+       "preimage__compl" in Lean's Mathlib (Mathlib.Data.Set.Image).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fimacnvdif $p |- ( F : A --> B -> ( `' F " ( B \ C ) ) = ( A \ ( `' F "
+        C ) ) ) $=
+      ( wf ccnv cdif cima wfun wceq ffun difpreima syl fimacnv difeq1d eqtrd )
+      ABDEZDFZBCGHZRBHZRCHZGZAUAGQDISUBJABDKBCDLMQTAUAABDNOP $.
+  $}
+
+  ${
+    $( The image under a one-to-one function of the complement of a class in
+       the domain is the complement of its image in the range.  Compare ~
+       imadif .  Ported from theorem "image__compl__eq__range__sdiff__image" in
+       Lean's Mathlib (Mathlib.Data.Set.Image).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imadifdmrn $p |- ( Fun `' F -> ( F " ( dom F \ A ) ) = ( ran F \ ( F "
+        A ) ) ) $=
+      ( ccnv wfun cdm cdif cima crn imadif imadmrn difeq1i eqtrdi ) BCDBBEZAFGB
+      MGZBAGZFBHZOFMABINPOBJKL $.
+  $}
+
+  ${
+    $( The image under a bijection of a complement is the complement of the
+       image.  Compare ~ imadif .  Ported from theorem "image__compl__eq" in
+       Lean's Mathlib (Mathlib.Data.Set.Image).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1oimadif $p |- ( F : A -1-1-onto-> B -> ( F " ( A \ C ) ) = ( B \ ( F
+        " C ) ) ) $=
+      ( wf1o cdif cima ccnv wfun wceq f1ocnv f1ofun syl wfo f1ofo foima difeq1d
+      imadif eqtrd ) ABDEZDACFGZDAGZDCGZFZBUCFTDHZIZUAUDJTBAUEEUFABDKBAUELMACDR
+      MTUBBUCTABDNUBBJABDOABDPMQS $.
+  $}
+
+  ${
+    $( For a subclass of the range of a function, inclusion of preimages is
+       equivalent to inclusion.  Compare ~ sspreima and ~ funimass1 .  Ported
+       from theorem "preimage__subset__preimage__iff" in Lean's Mathlib
+       (Mathlib.Data.Set.Image).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sspreimab $p |- ( ( Fun F /\ A C_ ran F ) -> ( ( `' F " A ) C_ ( `' F "
+        B ) <-> A C_ B ) ) $=
+      ( wfun crn wss wa ccnv funimass1 imp funimacnvss adantr sstrd ex sspreima
+      cima wi impbid ) CDZACEFZGZCHZAPUBBPZFZABFZUAUDUEUAUDGACUCPZBUAUDAUFFAUCC
+      IJUAUFBFZUDSUGTBCKLLMNSUEUDQTSUEUDABCONLR $.
+  $}
+
+  ${
+    $( Under an onto function, preimages of subclasses of the codomain are
+       equal iff the subclasses are.  Compare ~ foimacnv and ~ f1imaeq .
+       Ported from theorem "preimage__eq__preimage" in Lean's Mathlib
+       (Mathlib.Data.Set.Image).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fopreimaeq $p |- ( ( F : A -onto-> B /\ ( C C_ B /\ D C_ B ) ) -> ( (
+        `' F " C ) = ( `' F " D ) <-> C = D ) ) $=
+      ( wfo wss ccnv cima wceq imaeq2 foimacnv adantrr adantrl eqeq12d imbitrid
+      wa wi a1i impbid ) ABEFZCBGZDBGZQQZEHZCIZUEDIZJZCDJZUHEUFIZEUGIZJUDUIUFUG
+      EKUDUJCUKDUAUBUJCJUCABCELMUAUCUKDJUBABDELNOPUIUHRUDCDUEKST $.
+  $}
+
+  ${
+    $( The images of a class and of its complement in the domain together
+       make up the range.  Compare ~ imaundi and ~ imadmrn .  Ported from
+       theorem "image__union__image__compl__eq__range" in Lean's Mathlib
+       (Mathlib.Data.Set.Image).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imaundifrn $p |- ( ( F " A ) u. ( F " ( dom F \ A ) ) ) = ran F $=
+      ( cdm cdif cun cima crn imaundi undif2 imaeq2i imadmrn uneq2i wss imassrn
+      eqtri wceq ssequn1 mpbi eqtr3i ) BABCZADZEZFZBAFZBUAFEBGZBAUAHUCUDUEEZUEU
+      CUDBTFZEZUFUCBATEZFUHUBUIBATIJBATHOUGUEUDBKLOUDUEMUFUEPBANUDUEQROS $.
+  $}
+
+  ${
+    $( The preimage of a class is empty iff the class is disjoint from the
+       range.  Compare ~ imadisj .  Ported from theorem
+       "preimage__eq__empty__iff" in Lean's Mathlib (Mathlib.Data.Set.Image).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    preimadisj $p |- ( ( `' F " A ) = (/) <-> ( A i^i ran F ) = (/) ) $=
+      ( ccnv cima c0 cdm cin crn imadisj incom df-rn ineq2i eqtr4i eqeq1i bitri
+      wceq ) BCZADEPQFZAGZEPABHZGZEPQAISUAESARGUARAJTRABKLMNO $.
+  $}
+
+  ${
+    $( The image of a class is disjoint from a class iff the first class is
+       disjoint from the preimage of the second.  Compare ~ imainss .  Ported
+       from theorem "disjoint__image__left" in Lean's Mathlib
+       (Mathlib.Data.Set.Image).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imadisjpreima $p |- ( ( ( F " A ) i^i B ) = (/) <-> ( A i^i ( `' F " B
+        ) ) = (/) ) $=
+      ( cima cin c0 wceq ccnv incom id eqtrid imaeq2d ima0 eqtrdi wss imacnvcnv
+      imainss sseq0 mpan syl ineq2i imaeq2i sseqtri eqsstri imaeq2 impbii ) CAD
+      ZBEZFGZACHZBDZEZFGZUIUJBUGEZDZFGZUMUIUOUJFDFUIUNFUJUIUNUHFBUGIUIJKLUJMNUL
+      UOOUPUMULUKAEZUOAUKIUQUJBUJHADZEZDUOBAUJQUSUNUJURUGBCAPUAUBUCUDULUORSTUMC
+      ULDZFGZUIUMUTCFDFULFCUECMNUHUTOVAUIABCQUHUTRSTUF $.
+  $}
+
+  ${
+    $( The image of an intersection is a subclass of the intersection of the
+       images.  Compare ~ imain and ~ inimass .  Ported from theorem
+       "image__inter__subset" in Lean's Mathlib (Mathlib.Data.Set.Image).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    imaindiss $p |- ( A " ( B i^i C ) ) C_ ( ( A " B ) i^i ( A " C ) ) $=
+      ( cin cima wss inss1 imass2 ax-mp inss2 ssini ) ABCDZEZABEZACEZLBFMNFBCGL
+      BAHILCFMOFBCJLCAHIK $.
+  $}
+
+  ${
+    $( The preimage of a class under a function is the whole domain iff the
+       range is a subclass of it.  Compare ~ cnvimassrndm .  Ported from
+       theorem "preimage__eq__univ__iff" in Lean's Mathlib
+       (Mathlib.Data.Set.Image).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    preimaeqdm $p |- ( Fun F -> ( ( `' F " A ) = dom F <-> ran F C_ A ) )
+        $=
+      ( wfun ccnv cima cdm wceq crn wi funimacnvss imaeq2 imadmrn eqtrdi sseq1d
+      wss biimpcd syl cnvimassrndm a1i impbid ) BCZBDAEZBFZGZBHZAOZUABUBEZAOZUD
+      UFIABJUDUHUFUDUGUEAUDUGBUCEUEUBUCBKBLMNPQUFUDIUAABRST $.
+  $}
+
+  ${
+    $( If ` F ` maps ` A ` into ` B ` and ` G ` maps ` B ` into ` C ` , then
+       the composition maps ` A ` into ` C ` .  Compare ~ imaco .  Ported from
+       theorem "MapsTo.comp" in Lean's Mathlib (Mathlib.Data.Set.Function).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    imacoss $p |- ( ( ( F " A ) C_ B /\ ( G " B ) C_ C ) -> ( ( G o. F ) "
+        A ) C_ C ) $=
+      ( cima wss wa ccom imaco imass2 sstr sylan eqsstrid ) DAFZBGZEBFZCGZHEDIA
+      FEOFZCEDAJPSQGRSCGOBEKSQCLMN $.
+  $}
+
+  ${
+    $( If the image of ` A ` under ` F ` includes ` B ` and the image of ` B
+       ` under ` G ` includes ` C ` , then the image of ` A ` under the
+       composition includes ` C ` .  Compare ~ imaco .  Ported from theorem
+       "SurjOn.comp" in Lean's Mathlib (Mathlib.Data.Set.Function).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ssimaco $p |- ( ( B C_ ( F " A ) /\ C C_ ( G " B ) ) -> C C_ ( ( G o. F
+        ) " A ) ) $=
+      ( cima wss wa ccom imass2 sstr sylan2 ancoms imaco sseqtrrdi ) BDAFZGZCEB
+      FZGZHCEPFZEDIAFSQCTGZQSRTGUABPEJCRTKLMEDANO $.
+  $}
+
+  ${
     $d F x y $.  $d X x y $.  $d Y x y $.
     fpropnf1.f $e |- F = { <. X , Z >. , <. Y , Z >. } $.
     $( A function, given by an unordered pair of ordered pairs, which is not

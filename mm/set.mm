@@ -93039,6 +93039,96 @@ $)
   $}
 
   ${
+    $( Two elements of a quotient set that have a common element are equal.
+       Compare ~ qsdisj and ~ qsel .  Ported from theorem
+       "Setoid.eq__of__mem__classes" in Lean's Mathlib
+       (Mathlib.Order.Setoid.Partition).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qseleq $p |- ( ( R Er X /\ ( B e. ( A /. R ) /\ C e. ( A /. R ) ) /\ (
+        D e. B /\ D e. C ) ) -> B = C ) $=
+      ( wer cqs wcel wa w3a wceq simp1 simp2l simp3l qsel syl3anc simp2r simp3r
+      cec eqtr4d ) FEGZBAEHZIZCUCIZJZDBIZDCIZJZKZBDETZCUJUBUDUGBUKLUBUFUIMZUBUD
+      UEUINUBUFUGUHOABDEFPQUJUBUEUHCUKLULUBUDUEUIRUBUFUGUHSACDEFPQUA $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c R $.
+    $d c V $.
+    $d c X $.
+    $( Two elements are related by an equivalence relation iff some element
+       of the quotient set contains both.  Compare ~ erth and ~ qsel .  Ported
+       from theorem "Setoid.rel__iff__exists__classes" in Lean's Mathlib
+       (Mathlib.Order.Setoid.Partition).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    erbrqs $p |- ( ( R Er X /\ R e. V ) -> ( A R B <-> E. c e. ( X /. R ) (
+        A e. c /\ B e. c ) ) ) $=
+      ( wer wcel wa wbr cv cqs wrex cec simplr syl2anc syl eleq2 ex mpbid simpr
+      simpll ercl ecelqsw ecref wrel wb errel relelec mpbird jca anbi12d rspcev
+      wceq simprr simplll simprl qsel syl3anc eleq2d rexlimdva impbid ) ECGZCDH
+      ZIZABCJZAFKZHZBVGHZIZFECLZMZVEVFVLVEVFIZACNZVKHZAVNHZBVNHZIZVLVMVDAEHZVOV
+      CVDVFOVMABCEVCVDVFUBZVEVFUAZUCZEACDUDPVMVPVQVMVCVSVPVTWBACEUEPVMVQVFWAVMC
+      UFZVQVFUGZVMVCWCVTECUHZQBACUIZQUJUKVJVRFVNVKVGVNUNZVHVPVIVQVGVNARVGVNBRUL
+      UMPSVEVJVFFVKVEVGVKHZIZVJVFWIVJIZVQVFWJVIVQWIVHVIUOWJVGVNBWJVCWHVHWGVCVDW
+      HVJUPZVEWHVJOWIVHVIUQEVGACEURUSUTTWJWCWDWJVCWCWKWEQWFQTSVAVB $.
+  $}
+
+  ${
+    $d c A $.
+    $d c R $.
+    $d c V $.
+    $d c X $.
+    $( Each element of the base set of an equivalence relation lies in
+       exactly one element of the quotient set.  Compare ~ qsel and ~ ecref .
+       Ported from theorem "Setoid.classes__eqv__classes" in Lean's Mathlib
+       (Mathlib.Order.Setoid.Partition).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qseleu $p |- ( ( R Er X /\ R e. V /\ A e. X ) -> E! c e. ( X /. R ) A
+        e. c ) $=
+      ( wer wcel w3a cec cqs cv wceq wb wral wreu simp2 simp3 ecelqsw syl2anc
+      wa wi simpl1 simpr qsel 3expia simpl3 ecref eleq2 syl5ibrcom impbid reu6i
+      ralrimiva ) DBFZBCGZADGZHZABIZDBJZGZAEKZGZUTUQLZMZEURNVAEUROUPUNUOUSUMUNU
+      OPUMUNUOQDABCRSUPVCEURUPUTURGZTZVAVBVEUMVDVAVBUAUMUNUOVDUBZUPVDUCUMVDVAVB
+      DUTABDUDUESVEVAVBAUQGZVEUMUOVGVFUMUNUOVDUFABDUGSUTUQAUHUIUJULVAEURUQUKS
+      $.
+  $}
+
+  ${
+    $d c x y R $.
+    $d c x y S $.
+    $d c x y X $.
+    $d c x y V $.
+    $d c x y W $.
+    $d c x y $.
+    $( Two equivalence relations on the same set are equal iff their
+       quotient sets are equal.  Compare ~ erbrqs .  Ported from theorem
+       "Setoid.classes__inj" in Lean's Mathlib
+       (Mathlib.Order.Setoid.Partition).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    erqseqb $p |- ( ( ( R Er X /\ R e. V ) /\ ( S Er X /\ S e. W ) ) -> ( R
+        = S <-> ( X /. R ) = ( X /. S ) ) ) $=
+      ( vx vy vc wer wcel wa wceq cqs wrel simpl errel syl cv wbr wrex wi qseq2
+      a1i simpll simprl wb erbrqs simpr rexeqdv bitrd bitr4d eqbrrdv ex impbid
+      ) EAIZACJZKZEBIZBDJZKZKZABLZEAMZEBMZLZVBVEUAVAABEUBUCVAVEVBVAVEKZFGABVFVA
+      ANZVAVEOZVAUOVGUOUPUTUDEAPQQVFVABNZVHVAURVIUQURUSUEEBPQQVFFRZGRZASZVJHRZJ
+      VKVMJKZHVDTZVJVKBSZVFVLVNHVCTZVOVFVAVLVQUFZVHVAUQVRUQUTOVJVKACEHUGQQVFVNH
+      VCVDVAVEUHUIUJVFVAVPVOUFZVHVAUTVSUQUTUHVJVKBDEHUGQQUKULUMUN $.
+  $}
+
+  ${
     $d y z A $.  $d x B $.  $d x C $.  $d x D $.  $d x y z ph $.  $d x y z R $.
     $d y z F $.  $d x y z X $.  $d x y z Y $.
     qlift.1 $e |- F = ran ( x e. X |-> <. [ x ] R , A >. ) $.

@@ -198258,6 +198258,66 @@ $)
   $}
 
   ${
+    $( The exponential of a real is at least twice the real.  For a
+       nonnegative real this is ~ emulleef , with ` 2 <_ _e ` from ~ efge1p at
+       1.  Ported from theorem "Real.two__mul__le__exp" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    2mulleef $p |- ( A e. RR -> ( 2 x. A ) <_ ( exp ` A ) ) $=
+      ( cr wcel cc0 cle wbr c2 cmul co ce cfv clt wa ceu 2re a1i simpl remulcld
+      reefcld c1 ere simpr caddc 1re efge1p ax-mp 1p1e2 eqcomi breq12i lemul1ad
+      df-e mpbi emulleef syl letrd 0red crp 2rp ltmul2d mpbid 2t0e0 efgt0 lttrd
+      breqtrdi ltled wo id lelttric syl2anc mpjaodan ) ABCZDAEFZGAHIZAJKZEFADLF
+      ZVKVLMZVMNAHIZVNVPGAGBCZVPOPZVKVLQZRVPNANBCVPUAPZVTRVPAVTSVPGNAVSWAVTVKVL
+      UBGNEFZVPTTUCIZTJKZEFZWBTBCWEUDTUEUFWCGWDNEUGNWDUKUHUIULPUJVPVKVQVNEFVTAU
+      MUNUOVKVOMZVMVNWFGAVRWFOPVKVOQZRZWFAWGSZWFVMDVNWHWFUPZWIWFVMGDHIZDLWFVOVM
+      WKLFVKVOUBWFADGWGWJGUQCWFURPUSUTVAVDWFVKDVNLFWGAVBUNVCVEVKDBCVKVLVOVFVKUP
+      VKVGDAVHVIVJ $.
+  $}
+
+  ${
+    $( A real is at most the exponential of ` ( C x. A ) ` divided by ` C `
+       for any positive ` C ` .  This is ~ efge1p at ` ( C x. A ) ` .  Mathlib
+       writes the quotient as a product with the inverse.  Ported from theorem
+       "Real.le__inv__mul__exp" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    leefdiv $p |- ( ( A e. RR /\ C e. RR+ ) -> A <_ ( ( exp ` ( C x. A ) )
+        / C ) ) $=
+      ( cr wcel crp wa cmul co ce cfv cle cdiv caddc simpr rpred simpl remulcld
+      wbr c1 mpbid 1red readdcld reefcld cc0 0le1 a1i addge02d efge1p syl letrd
+      lemuldiv2d ) ACDZBEDZFZBAGHZUOIJZKRAUPBLHKRUNUOSUOMHZUPUNBAUNBULUMNZOULUM
+      PZQZUNSUOUNUAZUTUBUNUOUTUCZUNUDSKRZUOUQKRVCUNUEUFUNUOSUTVAUGTUNUOCDUQUPKR
+      UTUOUHUIUJUNAUPBUSVBURUKT $.
+  $}
+
+  ${
+    $( The exponential of the absolute value of a real is at most the sum of
+       the exponentials of the real and of its negative.  Ported from theorem
+       "Real.exp__abs__le" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    efabsle $p |- ( A e. RR -> ( exp ` ( abs ` A ) ) <_ ( ( exp ` A ) + (
+        exp ` -u A ) ) ) $=
+      ( cr wcel cabs cfv wceq ce cneg cle wbr wa simpr fveq2d cc0 reefcld efgt0
+      ltled mpbid adantr eqbrtrd caddc co id renegcld clt syl addge01d addge02d
+      0red absor mpjaodan ) ABCZADEZAFZUMGEZAGEZAHZGEZUAUBZIJUMUQFZULUNKZUOUPUS
+      IVAUMAGULUNLMULUPUSIJZUNULNURIJVBULNURULUIZULUQULAULUCZUDZOZULUQBCNURUEJV
+      EUQPUFQULUPURULAVDOZVFUGRSTULUTKZUOURUSIVHUMUQGULUTLMULURUSIJZUTULNUPIJVI
+      ULNUPVCVGAPQULURUPVFVGUHRSTAUJUK $.
+  $}
+
+  ${
     $d x A $.
     $( Value of the sine function.  (Contributed by NM, 14-Mar-2005.)  (Revised
        by Mario Carneiro, 10-Nov-2013.) $)

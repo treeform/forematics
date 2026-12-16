@@ -315434,6 +315434,134 @@ shown that these definitions are actually equivalent. $)
   $}
 
   ${
+    $d k x V $.
+    $d k x W $.
+    $( The empty set is linearly independent.  Ported from theorem
+       "linearIndependent__empty" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.LinearIndependent.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lindsempty $p |- ( W e. V -> (/) e. ( LIndS ` W ) ) $=
+      ( vk vx wcel c0 clinds cfv cbs wss cv cvsca csn cdif clspn csca wral eqid
+      co wn c0g wa 0ss ral0 pm3.2i islinds2 mpbiri ) BAEFBGHEFBIHZJZCKDKZBLHZSF
+      UJMNBOHZHETCBPHZIHZUMUAHZMNQZDFQZUBUIUQUHUCUPDUDUEDUHUMUKCFULUNBAUOUHRUKR
+      ULRUMRUNRUORUFUG $.
+  $}
+
+  ${
+    $d k x V $.
+    $d k x W $.
+    $( The empty family is linearly independent.  Ported from theorem
+       "linearIndependent__empty__type" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.LinearIndependent.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lindf0 $p |- ( W e. V -> (/) LIndF W ) $=
+      ( vk vx wcel c0 clindf wbr cv cfv cvsca csn cdif cima clspn cbs wral eqid
+      co cvv wn csca c0g ral0 wf wb 0ex f0 islindf2 mp3an23 mpbiri ) BAEZFBGHZC
+      IDIZFJBKJZSFFUNLMNBOJZJEUACBUBJZPJZUQUCJZLMQZDFQZUTDUDULFTEFBPJZFUEUMVAUF
+      UGVBUHDVBUQUOCFFUPURBTAUSVBRUORUPRUQRURRUSRUIUJUK $.
+  $}
+
+  ${
+    lindfn0.z $e |- .0. = ( 0g ` W ) $.
+    lindfn0.l $e |- L = ( Scalar ` W ) $.
+    $( A linearly independent family in a module over a nonzero ring has no
+       zero member.  Compare ~ lindfind2 .  Ported from theorem
+       "LinearIndependent.ne__zero" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.LinearIndependent.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lindfn0 $p |- ( ( ( W e. LMod /\ L e. NzRing ) /\ F LIndF W /\ E e. dom
+        F ) -> ( F ` E ) =/= .0. ) $=
+      ( clmod wcel cnzr wa clindf wbr cdm w3a cfv csn wss eqid syl2anc clspn wn
+      cdif cima wne simp1l cbs crn imassrn wf simp2 lindff frn syl sstrid lspcl
+      clss lss0cl lindfind2 nelne2 necomd ) DHIZCJIZKZBDLMZABNZIZOZEABPZVHEBVFA
+      QUCZUDZDUAPZPZIZVIVMIUBEVIUEVHVBVMDUQPZIZVNVBVCVEVGUFZVHVBVKDUGPZRVPVQVHV
+      KBUHZVRBVJUIVHVFVRBUJZVSVRRVHVEVBVTVDVEVGUKVQVRBDHVRSZULTVFVRBUMUNUOVOVKV
+      LVRDWAVOSZVLSZUPTVOVMDEFWBURTABVLCDWCGUSEVIVMUTTVA $.
+  $}
+
+  ${
+    lindsn0.z $e |- .0. = ( 0g ` W ) $.
+    lindsn0.l $e |- L = ( Scalar ` W ) $.
+    $( A linearly independent set in a module over a nonzero ring does not
+       contain zero.  This generalizes ~ 0nellinds from vector spaces.  Ported
+       from theorem "LinearIndepOn.ne__zero" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.LinearIndependent.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lindsn0 $p |- ( ( ( W e. LMod /\ L e. NzRing ) /\ F e. ( LIndS ` W ) /\
+        E e. F ) -> E =/= .0. ) $=
+      ( clmod wcel cnzr wa clinds cfv w3a csn cdif clspn wss eqid syl2anc difss
+      wne clss simp1l cbs simp2 linds1 syl sstrid lspcl lss0cl lindsind2 nelne2
+      wn necomd ) DHIZCJIZKZBDLMIZABIZNZEAVAEBAOZPZDQMZMZIZAVEIUNEAUBVAUPVEDUCM
+      ZIZVFUPUQUSUTUDZVAUPVCDUEMZRVHVIVAVCBVJBVBUAVAUSBVJRURUSUTUFVJDBVJSZUGUHU
+      IVGVCVDVJDVKVGSZVDSZUJTVGVEDEFVLUKTABVDCDVMGULEAVEUMTUO $.
+  $}
+
+  ${
+    lindfnsp.k $e |- K = ( LSpan ` W ) $.
+    lindfnsp.l $e |- L = ( Scalar ` W ) $.
+    $( In a linearly independent family over a nonzero ring, no member is in
+       the span of the image of a set of indices not containing its own.  This
+       extends ~ lindfind2 .  Ported from theorem
+       "LinearIndependent.notMem__span__image" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.LinearIndependent.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lindfnsp $p |- ( ( ( W e. LMod /\ L e. NzRing ) /\ F LIndF W /\ ( E e.
+        dom F /\ -. E e. S ) ) -> -. ( F ` E ) e. ( K ` ( F " S ) ) ) $=
+      ( clmod wcel cnzr wa clindf wbr wn cfv cima syl3anc wss syl cdm w3a simp1
+      csn cdif simp2 simp3l lindfind2 cbs simp1l imassrn wf eqid lindff syl2anc
+      crn frn sstrid cin imaindm inss2 a1i simp3r elinel1 con3i sylanbrc imass2
+      ssdifsn eqsstrid lspss ssneld mpd ) FIJZEKJZLZCFMNZBCUAZJZBAJZOZLZUBZBCPZ
+      CVQBUDUEZQZDPZJOZWCCAQZDPZJOWBVOVPVRWGVOVPWAUCVOVPWAUFZVOVPVRVTUGBCDEFGHU
+      HRWBWIWFWCWBVMWEFUIPZSWHWESWIWFSVMVNVPWAUJZWBWECUPZWKCWDUKWBVQWKCULZWMWKS
+      WBVPVMWNWJWLWKCFIWKUMZUNUOVQWKCUQTURWBWHCAVQUSZQZWEACUTWBWPWDSZWQWESWBWPV
+      QSZBWPJZOZWRWSWBAVQVAVBWBVTXAVOVPVRVTVCWTVSBAVQVDVETWPVQBVHVFWPWDCVGTVIWH
+      WEDWKFWOGVJRVKVL $.
+  $}
+
+  ${
+    lbsn0.j $e |- J = ( LBasis ` W ) $.
+    lbsn0.f $e |- F = ( Scalar ` W ) $.
+    lbsn0.o $e |- .1. = ( 1r ` F ) $.
+    lbsn0.z $e |- .0. = ( 0g ` F ) $.
+    lbsn0.y $e |- Z = ( 0g ` W ) $.
+    $( A basis of a module over a nonzero ring does not contain zero.
+       Compare ~ lbsind2 .  Ported from theorem "Module.Basis.ne__zero" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Basis.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lbsn0 $p |- ( ( ( W e. LMod /\ .1. =/= .0. ) /\ B e. J /\ E e. B ) -> E
+        =/= Z ) $=
+      ( clmod wcel wne cfv wss eqid syl2anc wa w3a csn cdif clspn wn simp1l cbs
+      clss difss simp2 lbsss syl sstrid lspcl lss0cl lbsind2 nelne2 necomd ) FN
+      OZBGPZUAZAEOZCAOZUBZHCVEHACUCZUDZFUEQZQZOZCVIOUFHCPVEUTVIFUIQZOZVJUTVAVCV
+      DUGZVEUTVGFUHQZRVLVMVEVGAVNAVFUJVEVCAVNRVBVCVDUKAEVNFVNSZIULUMUNVKVGVHVNF
+      VOVKSZVHSZUOTVKVIFHMVPUPTABCDEVHFGIVQJKLUQHCVIURTUS $.
+  $}
+
+  ${
     $d K k x $.  $d W k x $.  $d X k x $.
     islbs4.b $e |- B = ( Base ` W ) $.
     islbs4.j $e |- J = ( LBasis ` W ) $.

@@ -234128,6 +234128,375 @@ $)
       FUGUHUIUJUKUQVEVCVAUNUPUOVEVCLABCDFEGHIOULPUM $.
   $}
 
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    $d z ./\ $.
+    latleexm.b $e |- B = ( Base ` K ) $.
+    latleexm.l $e |- .<_ = ( le ` K ) $.
+    latleexm.m $e |- ./\ = ( meet ` K ) $.
+    $( An element of a lattice is less than or equal to another iff it is
+       the meet of the other with some element.  This is the dual of ~ latleexj
+       , which Mathlib generates as the dual of le__iff__exists__sup in
+       Mathlib.Order.Lattice without writing its name in the source.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    latleexm $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( X .<_ Y <-> E. z
+        e. B X = ( Y ./\ z ) ) ) $=
+      ( clat wcel w3a wbr cv co wceq wrex wa simpl2 biimpa eqcomd eqeq2d rspcev
+      latleeqm2 oveq2 syl2anc ex wi simpl1 simpr latmle1 syl3anc breq1 biimprcd
+      simpl3 syl rexlimdva impbid ) CKLZFBLZGBLZMZFGDNZFGAOZEPZQZABRZVCVDVHVCVD
+      SZVAFGFEPZQZVHUTVAVBVDTVIVJFVCVDVJFQBCDEFGHIJUEUAUBVGVKAFBVEFQVFVJFVEFGEU
+      FUCUDUGUHVCVGVDABVCVEBLZSZVFGDNZVGVDUIVMUTVBVLVNUTVAVBVLUJUTVAVBVLUPVCVLU
+      KBCDEGVEHIJULUMVGVDVNFVFGDUNUOUQURUS $.
+  $}
+
+  ${
+    $d v w x y $.
+    $d v w x y B $.
+    $d v w x y K $.
+    $d v w x y S $.
+    $d v w x y T $.
+    $d v w x y U $.
+    $d v w x y .<_ $.
+    clatlubcof.b $e |- B = ( Base ` K ) $.
+    clatlubcof.l $e |- .<_ = ( le ` K ) $.
+    clatlubcof.u $e |- U = ( lub ` K ) $.
+    $( If every element of one set is below some element of another, the
+       supremum of the first is less than or equal to that of the second.
+       Mathlib writes the hypothesis as IsCofinalFor.  Compare ~ lubss .
+       Ported from theorem "sSup__le__sSup__of__isCofinalFor" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatlubcof $p |- ( ( K e. CLat /\ S C_ B /\ T C_ B ) -> ( A. x e. S E.
+        y e. T x .<_ y -> ( U ` S ) .<_ ( U ` T ) ) ) $=
+      ( vv vw wcel wss cv wbr wrex wral wa ccla w3a cfv simpr simplr wceq breq1
+      rexbidv breq2 cbvrexvw bitrdi rspcv sylc simplll simp1d lubel syl3anc cpo
+      simp3d clatpos syl simp2d sseldd clatlubcl syl2anc postr mpan2d rexlimdva
+      wi syl13anc mpd ralrimiva simpl1 simpl2 simpl3 lubl ex ) GUANZDCOZECOZUBZ
+      APZBPZHQZBERZADSZDFUCEFUCZHQZWAWFTZLPZWGHQZLDSZWHWIWKLDWIWJDNZTZWJMPZHQZM
+      ERZWKWNWMWFWQWIWMUDWAWFWMUEWEWQAWJDWBWJUFZWEWJWCHQZBERWQWRWDWSBEWBWJWCHUG
+      UHWSWPBMEWCWOWJHUIUJUKULUMWNWPWKMEWNWOENZTZWPWOWGHQZWKXAVRWTVTXBXAVRVSVTW
+      AWFWMWTUNZUOZWNWTUDZXAVRVSVTXCUSZCEFGHWOIJKUPUQXAGURNZWJCNWOCNWGCNZWPXBTW
+      KVIXAVRXGXDGUTVAXADCWJXAVRVSVTXCVBWIWMWTUEVCXAECWOXFXEVCXAVRVTXHXDXFCEFGI
+      KVDZVECGHWJWOWGIJVFVJVGVHVKVLWIVRVSXHWLWHVIVRVSVTWFVMZVRVSVTWFVNWIVRVTXHX
+      JVRVSVTWFVOXIVELCDFGHWGIJKVPUQVKVQ $.
+  $}
+
+  ${
+    $d v w x y $.
+    $d v w x y B $.
+    $d v w x y K $.
+    $d v w x y S $.
+    $d v w x y T $.
+    $d v w x y G $.
+    $d v w x y .<_ $.
+    clatglbcof.b $e |- B = ( Base ` K ) $.
+    clatglbcof.l $e |- .<_ = ( le ` K ) $.
+    clatglbcof.g $e |- G = ( glb ` K ) $.
+    $( If every element of one set is above some element of another, the
+       infimum of the second is less than or equal to that of the first.  This
+       is the dual of ~ clatlubcof , which Mathlib generates as the dual of
+       sSup__le__sSup__of__isCofinalFor in Mathlib.Order.CompleteLattice.Basic
+       without writing its name in the source.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatglbcof $p |- ( ( K e. CLat /\ S C_ B /\ T C_ B ) -> ( A. x e. S E.
+        y e. T y .<_ x -> ( G ` T ) .<_ ( G ` S ) ) ) $=
+      ( vv vw wcel wss cv wbr wrex wral wa ccla w3a cfv simpr simplr wceq breq2
+      rexbidv breq1 cbvrexvw bitrdi rspcv sylc simplll simp1d clatglble syl3anc
+      simp3d cpo wi clatpos syl clatglbcl syl2anc sseldd simp2d postr rexlimdva
+      syl13anc mpand mpd ralrimiva wb simpl1 simpl3 simpl2 clatleglb mpbird ex
+      ) GUANZDCOZECOZUBZBPZAPZHQZBERZADSZEFUCZDFUCHQZWCWHTZWJWILPZHQZLDSZWKWMLD
+      WKWLDNZTZMPZWLHQZMERZWMWPWOWHWSWKWOUDWCWHWOUEWGWSAWLDWEWLUFZWGWDWLHQZBERW
+      SWTWFXABEWEWLWDHUGUHXAWRBMEWDWQWLHUIUJUKULUMWPWRWMMEWPWQENZTZWIWQHQZWRWMX
+      CVTWBXBXDXCVTWAWBWCWHWOXBUNZUOZXCVTWAWBXEURZWPXBUDZCEFGHWQIJKUPUQXCGUSNZW
+      ICNZWQCNWLCNXDWRTWMUTXCVTXIXFGVAVBXCVTWBXJXFXGCEFGIKVCZVDXCECWQXGXHVEXCDC
+      WLXCVTWAWBXEVFWKWOXBUEVECGHWIWQWLIJVGVIVJVHVKVLWKVTXJWAWJWNVMVTWAWBWHVNZW
+      KVTWBXJXLVTWAWBWHVOXKVDVTWAWBWHVPLCDFGHWIIJKVQUQVRVS $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y U $.
+    $d y .0. $.
+    clatlubeq0sn.b $e |- B = ( Base ` K ) $.
+    clatlubeq0sn.u $e |- U = ( lub ` K ) $.
+    clatlubeq0sn.z $e |- .0. = ( 0. ` K ) $.
+    $( A nonempty set whose supremum is the least element is the singleton
+       of the least element.  Compare ~ clatlubeq0 .  Ported from theorem
+       "eq__singleton__bot__of__sSup__eq__bot__of__nonempty" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatlubeq0sn $p |- ( ( K e. CLat /\ S C_ B /\ ( S =/= (/) /\ ( U ` S )
+        = .0. ) ) -> S = { .0. } ) $=
+      ( vy ccla wcel wss c0 wne cfv wceq wa w3a csn wb cv wral simp1 clatlubeq0
+      simp3r simp2 syl2anc mpbid simp3l eqsn syl mpbird ) DJKZBALZBMNZBCOEPZQZR
+      ZBESPZIUAEPIBUBZURUPUTUMUNUOUPUEURUMUNUPUTTUMUNUQUCUMUNUQUFIABCDEFGHUDUGU
+      HURUOUSUTTUMUNUOUPUIIBEUJUKUL $.
+  $}
+
+  ${
+    $d v y z $.
+    $d v y z B $.
+    $d v y z K $.
+    $d v y z S $.
+    $d v y z U $.
+    $d v y z X $.
+    $d v y z .<_ $.
+    clatlubeqb.b $e |- B = ( Base ` K ) $.
+    clatlubeqb.l $e |- .<_ = ( le ` K ) $.
+    clatlubeqb.u $e |- U = ( lub ` K ) $.
+    $( An element is the supremum of a set iff the elements above it are
+       exactly the upper bounds of the set.  Mathlib states this with the
+       predicate IsLUB.  Compare ~ clatluble .  Ported from theorem
+       "isLUB__iff__le__iff" in Lean's Mathlib (Mathlib.Order.Bounds.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    clatlubeqb $p |- ( ( K e. CLat /\ S C_ B /\ X e. B ) -> ( X = ( U ` S )
+        <-> A. z e. B ( X .<_ z <-> A. y e. S y .<_ z ) ) ) $=
+      ( vv wcel wceq wbr wral wb wa syl3anc breq2 ccla wss w3a cv simpl1 simpl2
+      simpr clatluble ralrimiva breq1 bibi1d ralbidv syl5ibrcom adantr cbvralvw
+      cfv lubub sylib clatlubcl syl2anc bibi12d rspcv mpbird cpo clatpos simpl3
+      sylc syl posref mpbid wi lubl mpd jca posasymb ex impbid ) FUAMZDCUBZHCMZ
+      UCZHDEUPZNZHBUDZGOZAUDZWDGOZADPZQZBCPZWAWJWCWBWDGOZWHQZBCPWAWLBCWAWDCMZRV
+      RVSWMWLVRVSVTWMUEVRVSVTWMUFWAWMUGACDEFGWDIJKUHSUIWCWIWLBCWCWEWKWHHWBWDGUJ
+      UKULUMWAWJWCWAWJRZHWBGOZWBHGOZRZWCWNWOWPWNWOWFWBGOZADPZWNLUDZWBGOZLDPWSWN
+      XALDWNWTDMZRVRVSXBXAWNVRXBVRVSVTWJUEZUNWNVSXBVRVSVTWJUFZUNWNXBUGCDEFGWTIJ
+      KUQSUIXAWRLADWTWFWBGUJUOURWNWBCMZWJWOWSQZWNVRVSXEXCXDCDEFIKUSUTZWAWJUGZWI
+      XFBWBCWDWBNZWEWOWHWSWDWBHGTXIWGWRADWDWBWFGTULVAVBVGVCWNWFHGOZADPZWPWNHHGO
+      ZXKWNFVDMZVTXLWNVRXMXCFVEVHZVRVSVTWJVFZCFGHIJVIUTWNVTWJXLXKQZXOXHWIXPBHCW
+      DHNZWEXLWHXKWDHHGTXQWGXJADWDHWFGTULVAVBVGVJWNVRVSVTXKWPVKXCXDXOACDEFGHIJK
+      VLSVMVNWNXMVTXEWQWCQXNXOXGCFGHWBIJVOSVJVPVQ $.
+  $}
+
+  ${
+    clatlubleglb.b $e |- B = ( Base ` K ) $.
+    clatlubleglb.l $e |- .<_ = ( le ` K ) $.
+    clatlubleglb.u $e |- U = ( lub ` K ) $.
+    clatlubleglb.g $e |- G = ( glb ` K ) $.
+    $( If the supremum of a set is less than or equal to its infimum, any
+       two elements of the set are comparable.  Mathlib states this with the
+       predicates IsLUB and IsGLB.  Ported from theorem
+       "le__of__isLUB__le__isGLB" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatlubleglb $p |- ( ( ( K e. CLat /\ S C_ B ) /\ ( X e. S /\ Y e. S )
+        /\ ( U ` S ) .<_ ( G ` S ) ) -> X .<_ Y ) $=
+      ( wcel wa cfv wbr syl3anc wi sseldd syl2anc ccla wss simp1l simp2l simp1r
+      w3a lubel simp3 cpo clatpos syl clatlubcl clatglbcl postr syl13anc mp2and
+      simp2r clatglble ) EUAMZBAUBZNZGBMZHBMZNZBCOZBDOZFPZUFZGVFFPZVFHFPZGHFPZV
+      HGVEFPZVGVIVHUSVBUTVLUSUTVDVGUCZVAVBVCVGUDZUSUTVDVGUEZABCEFGIJKUGQVAVDVGU
+      HVHEUIMZGAMZVEAMZVFAMZVLVGNVIRVHUSVPVMEUJUKZVHBAGVOVNSZVHUSUTVRVMVOABCEIK
+      ULTVHUSUTVSVMVOABDEILUMTZAEFGVEVFIJUNUOUPVHUSUTVCVJVMVOVAVBVCVGUQZABDEFHI
+      JLURQVHVPVQVSHAMVIVJNVKRVTWAWBVHBAHVOWCSAEFGVFHIJUNUOUP $.
+  $}
+
+  ${
+    $d w z $.
+    $d w z B $.
+    $d w z K $.
+    $d w z S $.
+    $d w z T $.
+    $d w z X $.
+    $d w z Y $.
+    $d w z .<_ $.
+    poslbleubin.b $e |- B = ( Base ` K ) $.
+    poslbleubin.l $e |- .<_ = ( le ` K ) $.
+    $( A lower bound of a set is less than or equal to an upper bound of
+       another set that meets it.  Mathlib states this with lowerBounds and
+       upperBounds.  Ported from theorem
+       "lowerBounds__le__upperBounds__of__nonempty__inter" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    poslbleubin $p |- ( ( K e. Poset /\ ( X e. B /\ Y e. B /\ S C_ B ) /\ (
+        ( S i^i T ) =/= (/) /\ A. z e. S X .<_ z /\ A. z e. T z .<_ Y ) ) -> X
+        .<_ Y ) $=
+      ( vw cpo wcel w3a cv wbr wral wa rspcv sylc wss cin c0 wne simp31 n0 elin
+      wex simpr sylib simpld simpl32 breq2 simprd simpl33 breq1 simpl21 simpl23
+      wi simpl1 sseldd simpl22 postr syl13anc mp2and ex exlimdv biimtrid mpd )
+      ELMZGBMZHBMZCBUAZNZCDUBZUCUDZGAOZFPZACQZVQHFPZADQZNZNZVPGHFPZVJVNVPVSWAUE
+      VPKOZVOMZKUHWCWDKVOUFWCWFWDKWCWFWDWCWFRZGWEFPZWEHFPZWDWGWECMZVSWHWGWJWEDM
+      ZWGWFWJWKRWCWFUIWECDUGUJZUKZVPVSWAVJVNWFULVRWHAWECVQWEGFUMSTWGWKWAWIWGWJW
+      KWLUNVPVSWAVJVNWFUOVTWIAWEDVQWEHFUPSTWGVJVKWEBMVLWHWIRWDUSVJVNWBWFUTVKVLV
+      MVJWBWFUQWGCBWEVKVLVMVJWBWFURWMVAVKVLVMVJWBWFVBBEFGWEHIJVCVDVEVFVGVHVI $.
+  $}
+
+  ${
+    $d z B $.
+    $d z K $.
+    $d z S $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    poslbleub.b $e |- B = ( Base ` K ) $.
+    poslbleub.l $e |- .<_ = ( le ` K ) $.
+    $( A lower bound of a nonempty set is less than or equal to an upper
+       bound of it.  Mathlib states this with lowerBounds and upperBounds.
+       Compare ~ poslbleubin .  Ported from theorem
+       "lowerBounds__le__upperBounds" in Lean's Mathlib
+       (Mathlib.Order.Bounds.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    poslbleub $p |- ( ( K e. Poset /\ ( X e. B /\ Y e. B /\ S C_ B ) /\ ( S
+        =/= (/) /\ A. z e. S X .<_ z /\ A. z e. S z .<_ Y ) ) -> X .<_ Y ) $=
+      ( cpo wcel wss w3a c0 wne cv wbr wral cin inidm neeq1i poslbleubin sylbir
+      3anbi1i 3anbi3i ) DJKZFBKGBKCBLMZCNOZFAPZEQACRZUIGEQACRZMZMUFUGCCSZNOZUJU
+      KMZMFGEQUOULUFUGUNUHUJUKUMCNCTUAUDUEABCCDEFGHIUBUC $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y X $.
+    $d y .<_ $.
+    $d y .1. $.
+    clat1eqb.b $e |- B = ( Base ` K ) $.
+    clat1eqb.l $e |- .<_ = ( le ` K ) $.
+    clat1eqb.t $e |- .1. = ( 1. ` K ) $.
+    $( An element of a complete lattice is greater than or equal to every
+       element iff it is the greatest element.  Mathlib writes the left side as
+       IsTop.  Compare ~ clat1le .  Ported from theorem "isTop__iff__eq__top"
+       in Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clat1eqb $p |- ( ( K e. CLat /\ X e. B ) -> ( A. y e. B y .<_ X <-> X =
+        .1. ) ) $=
+      ( ccla wcel wa cv wbr wral wceq wi clat1cl adantr breq1 rspcv syl clat1le
+      sylibd simpll simpr clatle1 syl2anc ralrimiva ralbidv syl5ibrcom impbid
+      breq2 ) DJKZFBKZLZAMZFENZABOZFCPZUPUSCFENZUTUPCBKZUSVAQUNVBUOBCDGIRSURVAA
+      CBUQCFETUAUBBCDEFGHIUCUDUPUSUTUQCENZABOUPVCABUPUQBKZLUNVDVCUNUOVDUEUPVDUF
+      BCDEUQGHIUGUHUIUTURVCABFCUQEUMUJUKUL $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y X $.
+    $d y .<_ $.
+    $d y .1. $.
+    clatmax1b.b $e |- B = ( Base ` K ) $.
+    clatmax1b.l $e |- .<_ = ( le ` K ) $.
+    clatmax1b.t $e |- .1. = ( 1. ` K ) $.
+    $( An element of a complete lattice has no element strictly above it iff
+       it is the greatest element.  Mathlib writes the left side as IsMax.
+       Compare ~ clat1eqb .  Ported from theorem "isMax__iff__eq__top" in
+       Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clatmax1b $p |- ( ( K e. CLat /\ X e. B ) -> ( A. y e. B ( X .<_ y -> y
+        .<_ X ) <-> X = .1. ) ) $=
+      ( ccla wcel wa wbr wi wral wceq clatle1 breq2 breq1 imbi12d clat1cl rspcv
+      adantr syl mpid clat1le sylibd simpll simpr syl2anc a1d ralrimiva ralbidv
+      cv syl5ibrcom impbid ) DJKZFBKZLZFAUNZEMZUTFEMZNZABOZFCPZUSVDCFEMZVEUSVDF
+      CEMZVFBCDEFGHIQUSCBKZVDVGVFNZNUQVHURBCDGIUAUCVCVIACBUTCPVAVGVBVFUTCFERUTC
+      FESTUBUDUEBCDEFGHIUFUGUSVDVECUTEMZUTCEMZNZABOUSVLABUSUTBKZLZVKVJVNUQVMVKU
+      QURVMUHUSVMUIBCDEUTGHIQUJUKULVEVCVLABVEVAVJVBVKFCUTESFCUTERTUMUOUP $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y B $.
+    $d x y K $.
+    $d x y .0. $.
+    $d x y .1. $.
+    clat0eq1b.b $e |- B = ( Base ` K ) $.
+    clat0eq1b.z $e |- .0. = ( 0. ` K ) $.
+    clat0eq1b.t $e |- .1. = ( 1. ` K ) $.
+    $( The least and the greatest element of a complete lattice are equal
+       iff the lattice has at most one element.  Mathlib writes the right side
+       as Subsingleton.  Compare ~ clat01eq0 .  Ported from theorem
+       "subsingleton__iff__bot__eq__top" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clat0eq1b $p |- ( K e. CLat -> ( .0. = .1. <-> A. x e. B A. y e. B x =
+        y ) ) $=
+      ( ccla wcel wceq cv wral wa simplr wi clat01eq0 syl2anc mpd simpll simprl
+      simprr eqtr4d ralrimivva ex clat0cl clat1cl eqeq1 eqeq2 rspc2v impbid ) E
+      JKZFDLZAMZBMZLZBCNACNZUMUNURUMUNOZUQABCCUSUOCKZUPCKZOZOZUOFUPVCUNUOFLZUMU
+      NVBPZVCUMUTUNVDQUMUNVBUAZUSUTVAUBCDEUOFGHIRSTVCUNUPFLZVEVCUMVAUNVGQVFUSUT
+      VAUCCDEUPFGHIRSTUDUEUFUMFCKDCKURUNQCEFGHUGCDEGIUHUQUNFUPLABFDCCUOFUPUIUPD
+      FUJUKSUL $.
+  $}
+
+  ${
+    clat0ne1.b $e |- B = ( Base ` K ) $.
+    clat0ne1.z $e |- .0. = ( 0. ` K ) $.
+    clat0ne1.t $e |- .1. = ( 1. ` K ) $.
+    $( In a complete lattice with two distinct elements, the least and the
+       greatest element are distinct.  Mathlib states the hypothesis as
+       Nontrivial.  Compare ~ clat0eq1b .  Ported from theorem "bot__ne__top"
+       in Lean's Mathlib (Mathlib.Order.BoundedOrder.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clat0ne1 $p |- ( ( K e. CLat /\ ( X e. B /\ Y e. B ) /\ X =/= Y ) ->
+        .0. =/= .1. ) $=
+      ( ccla wcel wa wne wceq wi simpl simprl clat01eq0 syl2anc imp ex necon3d
+      simprr eqtr4d 3impia ) CJKZDAKZEAKZLZDEMFBMUFUILZFBDEUJFBNZDENUJUKLDFEUJU
+      KDFNZUJUFUGUKULOUFUIPZUFUGUHQABCDFGHIRSTUJUKEFNZUJUFUHUKUNOUMUFUGUHUCABCE
+      FGHIRSTUDUAUBUE $.
+  $}
+
+  ${
+    clat0lt1.b $e |- B = ( Base ` K ) $.
+    clat0lt1.l $e |- .<_ = ( le ` K ) $.
+    clat0lt1.s $e |- .< = ( lt ` K ) $.
+    clat0lt1.z $e |- .0. = ( 0. ` K ) $.
+    clat0lt1.t $e |- .1. = ( 1. ` K ) $.
+    $( In a complete lattice with two distinct elements, the least element
+       is strictly less than the greatest element.  Compare ~ clat0ne1 .
+       Ported from theorem "bot__lt__top" in Lean's Mathlib
+       (Mathlib.Order.BoundedOrder.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clat0lt1 $p |- ( ( K e. CLat /\ ( X e. B /\ Y e. B ) /\ X =/= Y ) ->
+        .0. .< .1. ) $=
+      ( ccla wcel wa wne w3a wbr clat0ne1 necomd wb clat1cl syl clat0lt syl2anc
+      simp1 mpbird ) DNOZFAOGAOPZFGQZRZHCBSZCHQZULHCACDFGHILMTUAULUICAOZUMUNUBU
+      IUJUKUGZULUIUOUPACDIMUCUDABDECHIJKLUEUFUH $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

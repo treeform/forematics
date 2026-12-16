@@ -268205,6 +268205,200 @@ $)
       HUICDBEUHTZUITFUDUAGAUJUHCBEUKUJTUEUB $.
   $}
 
+  ${
+    $d n x y B $.
+    $d n x y G $.
+    $d n x y O $.
+    $d n x y $.
+    iscygod.b $e |- B = ( Base ` G ) $.
+    iscygod.o $e |- O = ( od ` G ) $.
+    $( A finite group is cyclic iff it has an element whose order is the
+       order of the group.  Compare ~ cyggenod and ~ iscygodd .  Ported from
+       theorem "isCyclic__iff__exists__orderOf__eq__natCard" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iscygod $p |- ( ( G e. Grp /\ B e. Fin ) -> ( G e. CycGrp <-> E. x e. B
+        ( O ` x ) = ( # ` B ) ) ) $=
+      ( vn vy cgrp wcel cfn wa ccyg cv cfv chash wceq wex wrex eqid cz cmg cmpt
+      co crn c0 wne iscyg2 simpl biantrurd bitr4id bitrdi cyggenod exbidv bitrd
+      crab n0 df-rex bitr4di ) CIJZBKJZLZCMJZANZBJVDDOBPOQZLZARZVEABSVBVCVDGUAG
+      NHNCUBOZUDUCUEBQHBUPZJZARZVGVBVCVIUFUGZVKVBVCUTVLLVLHBVHGVICEVHTZVITZUHVB
+      UTVLUTVAUIUJUKAVIUQULVBVJVFAHBVHGVICDVDEVMVNFUMUNUOVEABURUS $.
+  $}
+
+  ${
+    $d n x B $.
+    $d n x G $.
+    $d n x K $.
+    $d n x $.
+    iscygmrc.b $e |- B = ( Base ` G ) $.
+    iscygmrc.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( A group is cyclic iff it is generated, as a subgroup, by one of its
+       elements.  Compare ~ iscyg and ~ cycsubg2 .  Ported from theorem
+       "isCyclic__iff__exists__zpowers__eq__top" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iscygmrc $p |- ( G e. CycGrp <-> ( G e. Grp /\ E. x e. B ( K ` { x } )
+        = B ) ) $=
+      ( vn ccyg wcel cgrp cz cv cmg cfv co cmpt wceq wrex wa eqid crn csn iscyg
+      cycsubg2 eqeq1d rexbidva pm5.32i bitr4i ) CHICJIZGKGLALZCMNZOPZUAZBQZABRZ
+      SUIUJUBDNZBQZABRZSABUKGCEUKTZUCUIURUOUIUQUNABUIUJBISUPUMBGUJUKULCDBEUSULT
+      FUDUEUFUGUH $.
+  $}
+
+  ${
+    iscygodle.b $e |- B = ( Base ` G ) $.
+    iscygodle.o $e |- O = ( od ` G ) $.
+    $( A finite group is cyclic if some element has order at least the order
+       of the group.  Compare ~ iscygodd .  Ported from theorem
+       "isCyclic__of__card__le__orderOf" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iscygodle $p |- ( ( ( G e. Grp /\ B e. Fin ) /\ ( X e. B /\ ( # ` B )
+        <_ ( O ` X ) ) ) -> G e. CycGrp ) $=
+      ( cgrp wcel cfn wa chash cfv cle wbr syl3anc cn wb syl2anc cr nnred cdvds
+      simpll simprl wceq simplr oddvds2 cz wi odcl2 nnzd c0 wne hashnncl mpbird
+      ne0d syl dvdsle mpd simprr letri3 mpbir2and iscygodd ) BGHZAIHZJZDAHZAKLZ
+      DCLZMNZJZJZABCDEFVCVDVJUBZVEVFVIUCZVKVHVGUDZVHVGMNZVIVKVHVGUANZVOVKVCVDVF
+      VPVLVCVDVJUEZVMDBCAEFUFOVKVHUGHVGPHZVPVOUHVKVHVKVCVDVFVHPHVLVQVMDBCAEFUIO
+      ZUJVKVRAUKULZVKADVMUOVKVDVRVTQVQAUMUPUNZVHVGUQRURVEVFVIUSVKVHSHVGSHVNVOVI
+      JQVKVHVSTVKVGWATVHVGUTRVAVB $.
+  $}
+
+  ${
+    cygdvdsprm.b $e |- B = ( Base ` G ) $.
+    $( A group whose order divides a prime is cyclic.  Compare ~ prmcyg and
+       ~ 0cyg .  Ported from theorem "isCyclic__of__card__dvd__prime" in Lean's
+       Mathlib (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cygdvdsprm $p |- ( ( G e. Grp /\ P e. Prime /\ ( # ` B ) || P ) -> G e.
+        CycGrp ) $=
+      ( cgrp wcel cprime chash cfv wbr wceq wb syl cz wa cvv ax-mp a1i wi ex c1
+      cdvds w3a wo ccyg simp3 cn simp2 c0 wne simp1 grpbn0 cfn cn0 cc0 dvdszrcl
+      cle simpld cbs hashge0 elnn0z mpbir2and hashclb sylibr hashnncl dvdsprime
+      fvexi mpbird syl2anc mpbid eleq1 biimprcd prmcyg syld c1o cen biimpi 0cyg
+      hashen1 syl5 jaod mpd ) CEFZBGFZAHIZBUBJZUCZWEBKZWEUAKZUDZCUEFZWGWFWJWCWD
+      WFUFZWGWDWEUGFZWFWJLWCWDWFUHZWGWMAUIUJZWGWCWOWCWDWFUKZACDULMWGAUMFZWMWOLW
+      GWEUNFZWQWGWRWENFZUOWEUQJZWGWSBNFZWGWFWSXAOWLWEBUPMURWTWGAPFZWTACUSDVGZAP
+      UTQRWRWSWTOLWGWEVARVBXBWQWRLXCAPVCQVDAVEMVHBWEVFVIVJWGWHWKWIWGWHWEGFZWKWG
+      WDWHXDSWNWHXDWDWEBGVKVLMWGWCXDWKSWPWCXDWKACDVMTMVNWIAVOVPJZWGWKWIXEXBWIXE
+      LXCAPVSQVQWGWCXEWKSWPWCXEWKACDVRTMVTWAWB $.
+  $}
+
+  ${
+    $d n x B $.
+    $d n x G $.
+    $d n x O $.
+    $d n x X $.
+    $d n x .x. $.
+    $d n x $.
+    cyggenod0.b $e |- B = ( Base ` G ) $.
+    cyggenod0.t $e |- .x. = ( .g ` G ) $.
+    cyggenod0.e $e |- E = { x e. B | ran ( n e. ZZ |-> ( n .x. x ) ) = B } $.
+    cyggenod0.o $e |- O = ( od ` G ) $.
+    $( A generator of an infinite cyclic group has order zero.  Compare ~
+       cyggenod2 .  Ported from theorem
+       "Infinite.orderOf__eq__zero__of__forall__mem__zpowers" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cyggenod0 $p |- ( ( G e. Grp /\ X e. E /\ -. B e. Fin ) -> ( O ` X ) =
+        0 ) $=
+      ( cgrp wcel cfn wn cfv cc0 wceq syl w3a chash wa 3simpa cyggenod2 iffalse
+      cif simp3 eqtrd ) FMNZHENZBONZPZUAZHGQZULBUBQZRUGZRUNUJUKUCUOUQSUJUKUMUDA
+      BCDEFGHIJKLUETUNUMUQRSUJUKUMUHULUPRUFTUI $.
+  $}
+
+  ${
+    cyggex0.b $e |- B = ( Base ` G ) $.
+    cyggex0.e $e |- E = ( gEx ` G ) $.
+    $( An infinite cyclic group has exponent zero.  Compare ~ cyggex2 .
+       Ported from theorem "IsCyclic.exponent__eq__zero__of__infinite" in
+       Lean's Mathlib (Mathlib.GroupTheory.SpecificGroups.Cyclic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cyggex0 $p |- ( ( G e. CycGrp /\ -. B e. Fin ) -> E = 0 ) $=
+      ( ccyg wcel cfn wn chash cfv cc0 cif wceq simpl cyggex2 syl simpr iffalse
+      wa eqtrd ) CFGZAHGZIZTZBUCAJKZLMZLUEUBBUGNUBUDOABCDEPQUEUDUGLNUBUDRUCUFLS
+      QUA $.
+  $}
+
+  ${
+    $( Of two isomorphic groups, one is cyclic iff the other is.  Compare ~
+       giccyg .  Ported from theorem "MulEquiv.isCyclic" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cyggicb $p |- ( G ~=g H -> ( G e. CycGrp <-> H e. CycGrp ) ) $=
+      ( cgic wbr ccyg wcel giccyg wi gicsym syl impbid ) ABCDZAEFZBEFZABGLBACDN
+      MHABIBAGJK $.
+  $}
+
+  ${
+    $d g k m n x y B $.
+    $d g k m n x y F $.
+    $d g k m n x y G $.
+    $d g k m n x y .x. $.
+    $d g k m n x y $.
+    cygghmend.b $e |- B = ( Base ` G ) $.
+    cygghmend.t $e |- .x. = ( .g ` G ) $.
+    $( Every endomorphism of a cyclic group is multiplication by a fixed
+       integer.  Ported from theorem "MonoidHom.map__cyclic" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cygghmend $p |- ( ( G e. CycGrp /\ F e. ( G GrpHom G ) ) -> E. m e. ZZ
+        A. x e. B ( F ` x ) = ( m .x. x ) ) $=
+      ( vy vn wcel co wa cv wceq cz wrex syl simpr adantr vg ccyg cghm wral cfv
+      vk cgrp simpl iscyg3 biimpi simprd wi wf ghmf ffvelcdmd eqeq1 rexbidv mpd
+      rspcv oveq1 eqeq2d cbvrexvw sylib fveq2d ghmmulg syl3anc eqtrd oveq2d w3a
+      cmul cyggrp 3jca mulgass syl2anc eqtr4d mulcomd oveq1d rexlimdva reximdva
+      zcnd ex ralrimiva ) FUBKZEFFUCLKZMZINZJNZUANZCLZOZJPQZIBUDZUABQZANZEUEZDN
+      ZWNCLZOZABUDZDPQZWEFUGKZWMWEWCXAWMMZWCWDUHZWCXBUAIBCJFGHUIUJRUKWEWLWTUABW
+      EWHBKZMZWLWTXEWLMZWHEUEZWPWHCLZOZDPQZWTXFXGWIOZJPQZXJXFWLXLXEWLSZXFXGBKWL
+      XLULXFBBWHEXFWDBBEUMXEWDWLWEWDXDWCWDSTTZFFEBBGGUNRXEXDWLWEXDSTZUOWKXLIXGB
+      WFXGOWJXKJPWFXGWIUPUQUSRURXKXIJDPWGWPOWIXHXGWGWPWHCUTVAVBVCXFXIWSDPXFWPPK
+      ZMZXIWSXQXIMZWRABXRWNBKZMZWNUFNZWHCLZOZUFPQZWRXTWNWIOZJPQZYDXTWLYFXRWLXSX
+      QWLXIXFWLXPXMTTTXTXSWLYFULXRXSSWKYFIWNBWFWNOWJYEJPWFWNWIUPUQUSRURYEYCJUFP
+      WGYAOWIYBWNWGYAWHCUTVAVBVCXTYCWRUFPXTYAPKZMZYCWRYHYCMZWOWPYBCLZWQYIWOWPYA
+      VJLZWHCLZYJYIWOYAWPVJLZWHCLZYLYIWOYAXHCLZYNYIWOYAXGCLZYOYIWOYBEUEZYPYIWNY
+      BEYHYCSZVDYIWDYGXDYQYPOYHWDYCXTWDYGXRWDXSXQWDXIXFWDXPXNTTTTTYHYGYCXTYGSTZ
+      YHXDYCXTXDYGXRXDXSXQXDXIXFXDXPXOTTTTTZBCCEFFYAWHGHHVEVFVGYIXGXHYACYHXIYCX
+      TXIYGXRXIXSXQXISTTTVHVGYIXAYGXPXDVIYNYOOYHXAYCXTXAYGXRXAXSXQXAXIXFXAXPXEX
+      AWLWEXAXDWEWCXAXCFVKRTTTTTTTZYIYGXPXDYSYHXPYCXTXPYGXRXPXSXQXPXIXFXPSTTTTZ
+      YTVLBCFYAWPWHGHVMVNVOYIYMYKWHCYIYAWPYIYAYSVTYIWPUUBVTVPVQVGYIXAXPYGXDVIYL
+      YJOUUAYIXPYGXDUUBYSYTVLBCFWPYAWHGHVMVNVGYIWNYBWPCYRVHVOWAVRURWBWAVSURWAVR
+      UR $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-

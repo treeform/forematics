@@ -311279,6 +311279,162 @@ $)
   $}
 
   ${
+    znzrhid.y $e |- Y = ( Z/nZ ` N ) $.
+    znzrhid.l $e |- L = ( ZRHom ` Y ) $.
+    znzrhid.z $e |- .0. = ( 0g ` Y ) $.
+    $( The image of ` N ` in ` Z/nZ ` is zero.  Compare ~ chrid .  Ported
+       from theorem "ZMod.natCast__self" in Lean's Mathlib
+       (Mathlib.Data.ZMod.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    znzrhid $p |- ( N e. NN0 -> ( L ` N ) = .0. ) $=
+      ( cn0 wcel cchr cfv znchr fveq2d crg wceq ccrg zncrng crngring syl eqid
+      chrid eqtr3d ) BHIZCJKZAKZBAKDUCUDBABCELMUCCNIZUEDOUCCPIUFBCEQCRSUDCADUDT
+      FGUASUB $.
+  $}
+
+  ${
+    znnzr.y $e |- Y = ( Z/nZ ` N ) $.
+    $( The ring ` Z/nZ ` is nonzero iff ` N ` is not one.  Compare ~ chrnzr
+       .  Ported from theorem "ZMod.nontrivial__iff" in Lean's Mathlib
+       (Mathlib.Data.ZMod.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    znnzr $p |- ( N e. NN0 -> ( Y e. NzRing <-> N =/= 1 ) ) $=
+      ( cn0 wcel cnzr cchr cfv c1 wne crg ccrg zncrng crngring syl chrnzr znchr
+      wb neeq1d bitrd ) ADEZBFEZBGHZIJZAIJUABKEZUBUDRUABLEUEABCMBNOBPOUAUCAIABC
+      QST $.
+  $}
+
+  ${
+    zn1eq0.y $e |- Y = ( Z/nZ ` N ) $.
+    zn1eq0.u $e |- .1. = ( 1r ` Y ) $.
+    zn1eq0.z $e |- .0. = ( 0g ` Y ) $.
+    $( One is zero in ` Z/nZ ` iff ` N ` is one.  Ported from theorem
+       "ZMod.one__eq__zero__iff" in Lean's Mathlib (Mathlib.Data.ZMod.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    zn1eq0 $p |- ( N e. NN0 -> ( .1. = .0. <-> N = 1 ) ) $=
+      ( cn0 wcel c1 wne cnzr crg wa wb ccrg zncrng crngring syl ibar necon4bid
+      isnzr bitr4di znnzr bitrd ) BHIZADBJUFADKZCLIZBJKUFUGCMIZUGNZUHUFUIUGUJOU
+      FCPIUIBCEQCRSUIUGTSCADFGUBUCBCEUDUEUA $.
+  $}
+
+  ${
+    znhash1.y $e |- Y = ( Z/nZ ` N ) $.
+    znhash1.b $e |- B = ( Base ` Y ) $.
+    $( The ring ` Z/nZ ` has exactly one element iff ` N ` is one.  Ported
+       from theorem "ZMod.subsingleton__iff" in Lean's Mathlib
+       (Mathlib.Data.ZMod.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    znhash1 $p |- ( N e. NN0 -> ( ( # ` B ) = 1 <-> N = 1 ) ) $=
+      ( cn0 wcel chash cfv c1 wceq wne wn cnzr cbs fveq2i eqeq1i crg wb syl nne
+      ccrg zncrng crngring 0ringnnzr bitrid znnzr notbid bitrd bitrdi ) BFGZAHI
+      ZJKZBJLZMZBJKUKUMCNGZMZUOUMCOIZHIZJKZUKUQULUSJAURHEPQUKCRGZUTUQSUKCUBGVAB
+      CDUCCUDTCUETUFUKUPUNBCDUGUHUIBJUAUJ $.
+  $}
+
+  ${
+    znneg1eq1.y $e |- Y = ( Z/nZ ` N ) $.
+    znneg1eq1.b $e |- B = ( Base ` Y ) $.
+    znneg1eq1.p $e |- .+ = ( +g ` Y ) $.
+    znneg1eq1.z $e |- .0. = ( 0g ` Y ) $.
+    znneg1eq1.u $e |- .1. = ( 1r ` Y ) $.
+    znneg1eq1.i $e |- I = ( invg ` Y ) $.
+    znneg1eq1.l $e |- L = ( ZRHom ` Y ) $.
+    $( Minus one equals one in ` Z/nZ ` iff ` N ` is one or two.  Ported
+       from theorem "ZMod.neg__one__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Data.ZMod.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    znneg1eq1 $p |- ( N e. NN0 -> ( ( I ` .1. ) = .1. <-> ( N = 1 \/ N = 2
+        ) ) ) $=
+      ( wcel wceq c2 syl cdvds cn0 cfv co c1 wo cgrp wb crg ccrg zncrng ringgrp
+      crngring ringidcl grpinvid1 syl3anc wbr cz eqid zrhmulg mpan2 mulg2 eqtrd
+      cmg 2z eqeq1d zndvds0 bitr3d wa simpr cc0 wne simpl 2ne0 neii 0dvds ax-mp
+      cn mtbir breq1 mtbiri necon2ai elnnne0 sylanbrc 2prm dvdsprime mpan mpbid
+      cprime orcomd ex wi 1dvds mpbiri iddvds jaoi a1i impbid bitrd ) FUAPZCDUB
+      CQZCCBUCZHQZFUDQZFRQZUEZWSGUFPZCAPZXGWTXBUGWSGUHPZXFWSGUIPXHFGIUJGULSZGUK
+      SWSXHXGXIAGCJMUMSZXJABGDCCHJKLNUNUOWSXBFRTUPZXEWSREUBZHQZXBXKWSXLXAHWSXLR
+      CGVCUBZUCZXAWSXHXLXOQZXIXHRUQPZXPVDGXNCEROXNURZMUSUTSWSXGXOXAQXJABXNGCJXR
+      KVASVBVEWSXQXMXKUGVDREFGHIOLVFUTVGWSXKXEWSXKXEWSXKVHZXDXCXSXKXDXCUEZWSXKV
+      IZXSFVQPZXKXTUGZXSWSFVJVKZYBWSXKVLXSXKYDYAXKFVJFVJQXKVJRTUPZYERVJQZRVJVMV
+      NXQYEYFUGVDRVOVPVRFVJRTVSVTWASFWBWCRWHPYBYCWDRFWEWFSWGWIWJXEXKWKWSXCXKXDX
+      CXKUDRTUPZXQYGVDRWLVPFUDRTVSWMXDXKRRTUPZXQYHVDRWNVPFRRTVSWMWOWPWQWRWR $.
+  $}
+
+  ${
+    znneg1ne1.y $e |- Y = ( Z/nZ ` N ) $.
+    znneg1ne1.b $e |- B = ( Base ` Y ) $.
+    znneg1ne1.p $e |- .+ = ( +g ` Y ) $.
+    znneg1ne1.z $e |- .0. = ( 0g ` Y ) $.
+    znneg1ne1.u $e |- .1. = ( 1r ` Y ) $.
+    znneg1ne1.i $e |- I = ( invg ` Y ) $.
+    znneg1ne1.l $e |- L = ( ZRHom ` Y ) $.
+    $( Minus one is not one in ` Z/nZ ` when ` N ` is greater than two.
+       Ported from theorem "ZMod.neg__one__ne__one" in Lean's Mathlib
+       (Mathlib.Data.ZMod.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    znneg1ne1 $p |- ( ( N e. NN0 /\ 2 < N ) -> ( I ` .1. ) =/= .1. ) $=
+      ( wcel c2 clt wceq c1 cn0 wbr wa cfv wo wne wn 1red cr 2re a1i simpl 1lt2
+      nn0red simpr lttrd gtned jca neanior sylib wb znneg1eq1 syl mtbird neqned
+      ) FUAPZQFRUBZUCZCDUDZCVHVICSZFTSFQSUEZVHFTUFZFQUFZUCVKUGVHVLVMVHTFVHUHZVH
+      TQFVNQUIPVHUJUKZVHFVFVGULZUNTQRUBVHUMUKVFVGUOZUPUQVHQFVOVQUQURFTFQUSUTVHV
+      FVJVKVAVPABCDEFGHIJKLMNOVBVCVDVE $.
+  $}
+
+  ${
+    zneqmod.y $e |- Y = ( Z/nZ ` N ) $.
+    zneqmod.l $e |- L = ( ZRHom ` Y ) $.
+    $( Two integers have the same image in ` Z/nZ ` iff they have the same
+       remainder modulo ` N ` .  Compare ~ zndvds and ~ moddvds .  Ported from
+       theorem "ZMod.intCast__eq__intCast__iff'" in Lean's Mathlib
+       (Mathlib.Data.ZMod.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zneqmod $p |- ( ( N e. NN /\ A e. ZZ /\ B e. ZZ ) -> ( ( L ` A ) = ( L
+        ` B ) <-> ( A mod N ) = ( B mod N ) ) ) $=
+      ( cn wcel cz w3a cfv wceq cmin co cdvds wbr cmo cn0 wb syl3an1 moddvds
+      nnnn0 zndvds bitr4d ) DHIZAJIZBJIZKACLBCLMZDABNOPQZADROBDROMUFDSIUGUHUIUJ
+      TDUCABCDEFGUDUAABDUBUE $.
+  $}
+
+  ${
+    znzrhmod.y $e |- Y = ( Z/nZ ` N ) $.
+    znzrhmod.l $e |- L = ( ZRHom ` Y ) $.
+    $( An integer and its remainder modulo ` N ` have the same image in `
+       Z/nZ ` .  Ported from theorem "ZMod.intCast__mod" in Lean's Mathlib
+       (Mathlib.Data.ZMod.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    znzrhmod $p |- ( ( N e. NN /\ A e. ZZ ) -> ( L ` ( A mod N ) ) = ( L `
+        A ) ) $=
+      ( cn wcel cz wa cmo co cfv wceq cr crp simpr zred simpl syl2anc nnrpd cn0
+      modabs2 wb zmodcl nn0zd zneqmod syl3anc mpbird ) CGHZAIHZJZACKLZBMABMNZUM
+      CKLUMNZULAOHCPHUOULAUJUKQZRULCUJUKSZUAACUCTULUJUMIHUKUNUOUDUQULUMULUKUJUM
+      UBHUPUQACUETUFUPUMABCDEFUGUHUI $.
+  $}
+
+  ${
     $d a b g i j k m n x z B $.  $d z E $.  $d a b g i j m n x z G $.
     $d m M $.  $d a j k m n x z .x. $.  $d a b g i j m n x z Y $.
     $d a i j k m n x L $.  $d x N $.  $d a b i j k m z ph $.

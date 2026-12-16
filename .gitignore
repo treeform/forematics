@@ -19,3 +19,6 @@ nim.out
 
 # Scratch files
 /tmp/
+
+# Python caches
+__pycache__/

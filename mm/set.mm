@@ -181512,6 +181512,26 @@ $)
       BFUSSPUTVAAWEJJKGZVOFGVPAJBJAVBZWBWIJNVDAVEPVFWHEVOFVGSVHRVI $.
   $}
 
+  ${
+    ltsqrtidd.a $e |- ( ph -> A e. RR ) $.
+    ltsqrtidd.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( A nonnegative real is less than its square root iff it is nonzero and
+       less than 1.  Compare ~ sqrtleidd .  Mathlib needs no sign hypothesis
+       because its square root of a negative real is 0.  Ported from theorem
+       "Real.lt__sqrt__self__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ltsqrtidd $p |- ( ph -> ( A < ( sqrt ` A ) <-> ( A =/= 0 /\ A < 1 ) ) )
+        $=
+      ( csqrt cfv cle wbr wn cc0 c1 wa clt wne wo sqrtleidd notbid ioran ltnled
+      wceq bitrdi resqrtcld wb df-ne a1i 1red anbi12d 3bitr4d ) ABEFZBGHZIZBJTZ
+      IZKBGHZIZLZBUIMHBJNZBKMHZLAUKULUNOZIUPAUJUSABCDPQULUNRUAABUICABCDUBSAUQUM
+      URUOUQUMUCABJUDUEABKCAUFSUGUH $.
+  $}
+
   $( Two elements in a half-open interval have separation _strictly_ less than
      the difference between the endpoints.  (Contributed by Stefan O'Rear,
      12-Sep-2014.) $)

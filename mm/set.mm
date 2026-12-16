@@ -232837,6 +232837,164 @@ $)
       KVHTVJUNVQVOWJWFWMWPVKWEWHWGMCWBFGHWDIJLVLTVMVN $.
   $}
 
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    posleall.b $e |- B = ( Base ` K ) $.
+    posleall.l $e |- .<_ = ( le ` K ) $.
+    $( An element of a poset is less than or equal to another iff everything
+       below the first is below the second.  Ported from theorem
+       "forall__le__iff__le" in Lean's Mathlib (Mathlib.Order.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    posleall $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( A. z e. B ( z
+        .<_ X -> z .<_ Y ) <-> X .<_ Y ) ) $=
+      ( cpo wcel w3a cv wbr wi wral simp1 simp2 posref breq1 wa syl2anc imbi12d
+      wceq rspcv mpid simpl1 simpr simpl2 simpl3 postr syl13anc com23 ralrimdva
+      syl expd impbid ) CIJZEBJZFBJZKZALZEDMZVAFDMZNZABOZEFDMZUTVEEEDMZVFUTUQUR
+      VGUQURUSPUQURUSQZBCDEGHRUAUTURVEVGVFNZNVHVDVIAEBVAEUCVBVGVCVFVAEEDSVAEFDS
+      UBUDUNUEUTVFVDABUTVABJZTZVBVFVCVKVBVFVCVKUQVJURUSVBVFTVCNUQURUSVJUFUTVJUG
+      UQURUSVJUHUQURUSVJUIBCDVAEFGHUJUKUOULUMUP $.
+  $}
+
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    posgeall.b $e |- B = ( Base ` K ) $.
+    posgeall.l $e |- .<_ = ( le ` K ) $.
+    $( An element of a poset is less than or equal to another iff everything
+       above the second is above the first.  Ported from theorem
+       "forall__ge__iff__le" in Lean's Mathlib (Mathlib.Order.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    posgeall $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( A. z e. B ( X
+        .<_ z -> Y .<_ z ) <-> Y .<_ X ) ) $=
+      ( cpo wcel w3a cv wbr wi wral simp1 simp2 posref breq2 wa syl2anc imbi12d
+      wceq rspcv syl mpid simpl1 simpl3 simpl2 simpr postr syl13anc expd impbid
+      ralrimdva ) CIJZEBJZFBJZKZEALZDMZFUTDMZNZABOZFEDMZUSVDEEDMZVEUSUPUQVFUPUQ
+      URPUPUQURQZBCDEGHRUAUSUQVDVFVENZNVGVCVHAEBUTEUCVAVFVBVEUTEEDSUTEFDSUBUDUE
+      UFUSVEVCABUSUTBJZTZVEVAVBVJUPURUQVIVEVATVBNUPUQURVIUGUPUQURVIUHUPUQURVIUI
+      USVIUJBCDFEUTGHUKULUMUOUN $.
+  $}
+
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    posleeqall.b $e |- B = ( Base ` K ) $.
+    posleeqall.l $e |- .<_ = ( le ` K ) $.
+    $( Two elements of a poset are equal if the same elements are less than
+       or equal to each of them.  Ported from theorem "eq__of__forall__le__iff"
+       in Lean's Mathlib (Mathlib.Order.Defs.PartialOrder).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posleeqall $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( A. z e. B (
+        z .<_ X <-> z .<_ Y ) -> X = Y ) ) $=
+      ( wcel wbr wb wceq wa posref syl2anc adantr wi breq1 bibi12d rspcv cpo cv
+      w3a wral simp1 simp2 syl imp mpbid simp3 mpbird posasymb mpbi2and ex ) CU
+      AIZEBIZFBIZUCZAUBZEDJZUSFDJZKZABUDZEFLZURVCMZEFDJZFEDJZVDVEEEDJZVFURVHVCU
+      RUOUPVHUOUPUQUEZUOUPUQUFZBCDEGHNOPURVCVHVFKZURUPVCVKQVJVBVKAEBUSELUTVHVAV
+      FUSEEDRUSEFDRSTUGUHUIVEVGFFDJZURVLVCURUOUQVLVIUOUPUQUJZBCDFGHNOPURVCVGVLK
+      ZURUQVCVNQVMVBVNAFBUSFLUTVGVAVLUSFEDRUSFFDRSTUGUHUKURVFVGMVDKVCBCDEFGHULP
+      UMUN $.
+  $}
+
+  ${
+    $d z B $.
+    $d z K $.
+    $d z X $.
+    $d z Y $.
+    $d z .<_ $.
+    posgeeqall.b $e |- B = ( Base ` K ) $.
+    posgeeqall.l $e |- .<_ = ( le ` K ) $.
+    $( Two elements of a poset are equal if each of them is less than or
+       equal to the same elements.  Ported from theorem
+       "eq__of__forall__ge__iff" in Lean's Mathlib
+       (Mathlib.Order.Defs.PartialOrder).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posgeeqall $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( A. z e. B (
+        X .<_ z <-> Y .<_ z ) -> X = Y ) ) $=
+      ( wcel wbr wb wceq wa posref syl2anc adantr wi breq2 bibi12d rspcv cpo cv
+      w3a wral simp1 simp3 syl imp mpbird simp2 mpbid posasymb mpbi2and ex ) CU
+      AIZEBIZFBIZUCZEAUBZDJZFUSDJZKZABUDZEFLZURVCMZEFDJZFEDJZVDVEVFFFDJZURVHVCU
+      RUOUQVHUOUPUQUEZUOUPUQUFZBCDFGHNOPURVCVFVHKZURUQVCVKQVJVBVKAFBUSFLUTVFVAV
+      HUSFEDRUSFFDRSTUGUHUIVEEEDJZVGURVLVCURUOUPVLVIUOUPUQUJZBCDEGHNOPURVCVLVGK
+      ZURUPVCVNQVMVBVNAEBUSELUTVLVAVGUSEEDRUSEFDRSTUGUHUKURVFVGMVDKVCBCDEFGHULP
+      UMUN $.
+  $}
+
+  ${
+    posltlened.l $e |- .<_ = ( le ` K ) $.
+    posltlened.s $e |- .< = ( lt ` K ) $.
+    posltlened.1 $e |- ( ph -> K e. Poset ) $.
+    posltlened.2 $e |- ( ph -> X e. B ) $.
+    posltlened.3 $e |- ( ph -> Y e. B ) $.
+    posltlened.4 $e |- ( ph -> X .<_ Y ) $.
+    posltlened.5 $e |- ( ph -> X =/= Y ) $.
+    $( An element of a poset that is less than or equal to a different
+       element is strictly less than it (deduction form).  Ported from theorem
+       "lt__of__le__of__ne" in Lean's Mathlib
+       (Mathlib.Order.Defs.PartialOrder).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    posltlened $p |- ( ph -> X .< Y ) $=
+      ( wbr wne cpo wcel wa wb pltval syl3anc mpbir2and ) AFGCOZFGEOZFGPZMNADQR
+      FBRGBRUDUEUFSTJKLQBBCDEFGHIUAUBUC $.
+  $}
+
+  ${
+    poseqle.b $e |- B = ( Base ` K ) $.
+    poseqle.l $e |- .<_ = ( le ` K ) $.
+    $( An element of a poset is less than or equal to anything equal to it.
+       Ported from theorem "le__of__eq" in Lean's Mathlib
+       (Mathlib.Order.Defs.PartialOrder).  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    poseqle $p |- ( ( K e. Poset /\ X e. B ) -> ( X = Y -> X .<_ Y ) ) $=
+      ( cpo wcel wa wbr wceq wi posref breq2 biimpcd syl ) BHIDAIJDDCKZDELZDECK
+      ZMABCDFGNSRTDEDCOPQ $.
+  $}
+
+  ${
+    poseqnlt.b $e |- B = ( Base ` K ) $.
+    poseqnlt.l $e |- .<_ = ( le ` K ) $.
+    poseqnlt.s $e |- .< = ( lt ` K ) $.
+    $( Two elements of a poset are equal iff the first is less than or equal
+       to the second without being strictly less than it.  Ported from theorem
+       "eq__iff__le__not__lt" in Lean's Mathlib (Mathlib.Order.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    poseqnlt $p |- ( ( K e. Poset /\ X e. B /\ Y e. B ) -> ( X = Y <-> ( X
+        .<_ Y /\ -. X .< Y ) ) ) $=
+      ( cpo wcel w3a wceq wbr wn wa wi poseqle 3adant3 pltne necon2bd wo biimpa
+      jcad pleval2 ord expimpd impbid ) CJKZEAKZFAKZLZEFMZEFDNZEFBNZOZPULUMUNUP
+      UIUJUMUNQUKACDEFGHRSULUOEFJAABCEFITUAUDULUNUPUMULUNPUOUMULUNUOUMUBABCDEFG
+      HIUEUCUFUGUH $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

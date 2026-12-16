@@ -60,8 +60,11 @@ base set to have a bound).
 | strict order with bottom and top (`bot_lt_iff_ne_bot` and relatives) | ported | `clat0lt` … `clat0ltnle`. Compare `opltn0`, `atlltn0` for other classes. |
 | closure of bottom and top | duplicated on purpose | `clat0cl`, `clat1cl` restate the mathbox theorems `clatp0cl`, `clatp1cl`, which come too late in the file to use. |
 | `eq_bot_iff`, `eq_top_iff`, `bot_unique`, `top_unique` | reverse | Of the ported `clatle0`, `clat1le`. |
-| `sSup_eq_top`, `lt_sSup_iff`, `sSup_lt_iff`, `le_sSup_iff_forall_lt` | blocked | Stated for complete linear orders. |
-| `sSup_eq_of_forall_le_of_forall_lt_exists_gt` | hard | Long, and needs the strict order. |
+| `sSup_eq_top`, `lt_sSup_iff`, `le_sSup_iff_forall_lt` | blocked | Stated for complete linear orders. |
+| `sSup_lt_iff`, `lt_sInf_iff` | ported | `clatlublt`, `clatltglb` (`agent_lat2clat.py`); current Mathlib states them with upper bounds for complete semilattices. |
+| `sSup_eq_of_forall_le_of_forall_lt_exists_gt`, `sInf_eq_of_forall_ge_of_forall_gt_exists_lt` | ported | `clatlubeqlt`, `clatglbeqlt`; helper `clatglbeq1sn` is the dual of `clatlubeq0sn`. |
+| `Monotone.*`, `Antitone.*`, `OrderIso.map_sSup` | blocked | `Monot` and `MGalConn` are only in a mathbox. |
+| distributive lattice lemmas (`sup_inf_left`, `inf_sup_left`, `le_of_inf_le_sup_le`, `eq_of_inf_eq_sup_eq`) | exists | `dlatjmdi`, `dlatmjdi`, `dlatlecan`, `dlatcan`; nothing left there. |
 | `isLUB_sSup`, `isLUB_iff_sSup_eq`, `sSup_mem_upperBounds` | blocked | No `IsLUB` predicate; `lubprop` plays that role. |
 | all `iSup` and `iInf` lemmas | blocked | No indexed supremum notation in the main part. Would need `( U ` ran F )` and a design decision. |
 | `sSup_image`, `sSup_range`, `Monotone.le_map_sSup`, `OrderIso.map_sSup` | blocked | Need images or order maps. |

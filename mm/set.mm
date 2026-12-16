@@ -256969,6 +256969,391 @@ $)
   $}
 
   ${
+    ablinvsub.b $e |- B = ( Base ` G ) $.
+    ablinvsub.m $e |- .- = ( -g ` G ) $.
+    ablinvsub.n $e |- N = ( invg ` G ) $.
+    $( The inverse of a difference in an abelian group is the difference of
+       the inverses.  Ported from theorem "inv__div'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablinvsub $p |- ( ( G e. Abel /\ X e. B /\ Y e. B ) -> ( N ` ( X .- Y )
+        ) = ( ( N ` X ) .- ( N ` Y ) ) ) $=
+      ( cabl wcel w3a co cfv cgrp wceq simp1 ablgrp syl simp2 grpinvsub syl3anc
+      simp3 ablsub2inv eqtr4d ) BJKZEAKZFAKZLZEFCMDNZFECMZEDNFDNCMUIBOKZUGUHUJU
+      KPUIUFULUFUGUHQZBRSUFUGUHTZUFUGUHUCZABCDEFGHIUAUBUIABCDEFGHIUMUNUOUDUE $.
+  $}
+
+  ${
+    ablsubinvadd.b $e |- B = ( Base ` G ) $.
+    ablsubinvadd.p $e |- .+ = ( +g ` G ) $.
+    ablsubinvadd.n $e |- N = ( invg ` G ) $.
+    ablsubinvadd.m $e |- .- = ( -g ` G ) $.
+    $( A difference in an abelian group is the sum of the inverse of the
+       second element with the first.  Ported from theorem "div__eq__inv__mul"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablsubinvadd $p |- ( ( G e. Abel /\ X e. B /\ Y e. B ) -> ( X .- Y ) =
+        ( ( N ` Y ) .+ X ) ) $=
+      ( cabl wcel w3a co cfv wceq simp2 simp3 syl2anc grpsubval cgrp ablgrp syl
+      simp1 grpinvcl ablcom syl3anc eqtrd ) CLMZFAMZGAMZNZFGDOZFGEPZBOZUOFBOZUM
+      UKULUNUPQUJUKULRZUJUKULSZABCEDFGHIJKUATUMUJUKUOAMZUPUQQUJUKULUEZURUMCUBMZ
+      ULUTUMUJVBVACUCUDUSACEGHJUFTABCFUOHIUGUHUI $.
+  $}
+
+  ${
+    ablinvaddeqsub.b $e |- B = ( Base ` G ) $.
+    ablinvaddeqsub.p $e |- .+ = ( +g ` G ) $.
+    ablinvaddeqsub.n $e |- N = ( invg ` G ) $.
+    ablinvaddeqsub.m $e |- .- = ( -g ` G ) $.
+    $( The sum of the inverse of an element of an abelian group with another
+       element is their difference in the opposite order.  Ported from theorem
+       "inv__mul__eq__div" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    ablinvaddeqsub $p |- ( ( G e. Abel /\ X e. B /\ Y e. B ) -> ( ( N ` X )
+        .+ Y ) = ( Y .- X ) ) $=
+      ( cabl wcel w3a co cfv wceq simp3 simp2 syl2anc grpsubval cgrp ablgrp syl
+      simp1 grpinvcl ablcom syl3anc eqtr2d ) CLMZFAMZGAMZNZGFDOZGFEPZBOZUOGBOZU
+      MULUKUNUPQUJUKULRZUJUKULSZABCEDGFHIJKUATUMUJULUOAMZUPUQQUJUKULUEZURUMCUBM
+      ZUKUTUMUJVBVACUCUDUSACEFHJUFTABCGUOHIUGUHUI $.
+  $}
+
+  ${
+    ablinvaddsub.b $e |- B = ( Base ` G ) $.
+    ablinvaddsub.p $e |- .+ = ( +g ` G ) $.
+    ablinvaddsub.n $e |- N = ( invg ` G ) $.
+    ablinvaddsub.m $e |- .- = ( -g ` G ) $.
+    $( The inverse of a sum in an abelian group is the inverse of the first
+       element minus the second.  Ported from theorem "inv__mul'" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablinvaddsub $p |- ( ( G e. Abel /\ X e. B /\ Y e. B ) -> ( N ` ( X .+
+        Y ) ) = ( ( N ` X ) .- Y ) ) $=
+      ( cabl wcel w3a co cfv ablinvadd wceq cgrp syl2anc simp1 ablgrp syl simp2
+      grpinvcl simp3 grpsubval eqtr4d ) CLMZFAMZGAMZNZFGBOEPFEPZGEPBOZUMGDOZABC
+      EFGHIJQULUMAMZUKUOUNRULCSMZUJUPULUIUQUIUJUKUACUBUCUIUJUKUDACEFHJUETUIUJUK
+      UFABCEDUMGHIJKUGTUH $.
+  $}
+
+  ${
+    ablinvsubinv.b $e |- B = ( Base ` G ) $.
+    ablinvsubinv.m $e |- .- = ( -g ` G ) $.
+    ablinvsubinv.n $e |- N = ( invg ` G ) $.
+    $( The inverse of a difference of inverses in an abelian group is the
+       difference of the original elements.  Ported from theorem
+       "inv__inv__div__inv" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    ablinvsubinv $p |- ( ( G e. Abel /\ X e. B /\ Y e. B ) -> ( N ` ( ( N `
+        X ) .- ( N ` Y ) ) ) = ( X .- Y ) ) $=
+      ( cabl wcel w3a cfv co simp1 simp2 simp3 ablsub2inv fveq2d cgrp grpinvsub
+      wceq ablgrp syl syl3anc eqtrd ) BJKZEAKZFAKZLZEDMFDMCNZDMFECNZDMZEFCNZUJU
+      KULDUJABCDEFGHIUGUHUIOZUGUHUIPZUGUHUIQZRSUJBTKZUIUHUMUNUBUJUGURUOBUCUDUQU
+      PABCDFEGHIUAUEUF $.
+  $}
+
+  ${
+    abladdsub12.b $e |- B = ( Base ` G ) $.
+    abladdsub12.p $e |- .+ = ( +g ` G ) $.
+    abladdsub12.m $e |- .- = ( -g ` G ) $.
+    $( Swap the first summand with the first element of a difference in an
+       abelian group.  Ported from theorem "mul__div__left__comm" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    abladdsub12 $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B /\ Z e. B ) ) ->
+        ( X .+ ( Y .- Z ) ) = ( Y .+ ( X .- Z ) ) ) $=
+      ( cabl wcel w3a wa co wceq simpl simpr1 grpaddsubass syl13anc simpr2 cgrp
+      ablcom syl3anc oveq1d ablgrp syl simpr3 3eqtr3d ) CKLZEALZFALZGALZMZNZEFB
+      OZGDOZFEBOZGDOZEFGDOBOZFEGDOBOZUOUPURGDUOUJUKULUPURPUJUNQZUJUKULUMRZUJUKU
+      LUMUAZABCEFHIUCUDUEUOCUBLZUKULUMUQUTPUOUJVEVBCUFUGZVCVDUJUKULUMUHZABCDEFG
+      HIJSTUOVEULUKUMUSVAPVFVDVCVGABCDFEGHIJSTUI $.
+  $}
+
+  ${
+    ablsubaddcom.b $e |- B = ( Base ` G ) $.
+    ablsubaddcom.p $e |- .+ = ( +g ` G ) $.
+    ablsubaddcom.m $e |- .- = ( -g ` G ) $.
+    $( Swap the first element of a difference with a summand added to it in
+       an abelian group.  Ported from theorem "div__mul__comm" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablsubaddcom $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B /\ Z e. B ) ) ->
+        ( ( X .- Y ) .+ Z ) = ( ( Z .- Y ) .+ X ) ) $=
+      ( cabl wcel w3a wa co wceq simpl simpr1 abladdsub syl13anc simpr3 syl3anc
+      ablcom oveq1d simpr2 3eqtr3d ) CKLZEALZFALZGALZMZNZEGBOZFDOZGEBOZFDOZEFDO
+      GBOZGFDOEBOZULUMUOFDULUGUHUJUMUOPUGUKQZUGUHUIUJRZUGUHUIUJUAZABCEGHIUCUBUD
+      ULUGUHUJUIUNUQPUSUTVAUGUHUIUJUEZABCDEGFHIJSTULUGUJUHUIUPURPUSVAUTVBABCDGE
+      FHIJSTUF $.
+  $}
+
+  ${
+    ablsubsubadd4.b $e |- B = ( Base ` G ) $.
+    ablsubsubadd4.p $e |- .+ = ( +g ` G ) $.
+    ablsubsubadd4.m $e |- .- = ( -g ` G ) $.
+    $( A difference of two differences in an abelian group as a single
+       difference of sums.  Ported from theorem "div__div__div__eq" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablsubsubadd4 $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B ) /\ ( Z e. B
+        /\ W e. B ) ) -> ( ( X .- Y ) .- ( Z .- W ) ) = ( ( X .+ W ) .- ( Y .+
+        Z ) ) ) $=
+      ( cabl wcel wa w3a co cgrp wceq simp1 ablgrp simp2l simp2r syl3anc simp3l
+      syl grpsubcl simp3r grpsubsub syl13anc ablsub4 syl122anc eqtr4d ) CLMZFAM
+      ZGAMZNZHAMZEAMZNZOZFGDPZHEDPDPZVAEHDPBPZFEBPGHBPDPZUTCQMZVAAMZUQURVBVCRUT
+      UMVEUMUPUSSZCTUEZUTVEUNUOVFVHUMUNUOUSUAZUMUNUOUSUBZACDFGIKUFUCUMUPUQURUDZ
+      UMUPUQURUGZABCDVAHEIJKUHUIUTUMUNURUOUQVDVCRVGVIVLVJVKABCDHFEGIJKUJUKUL $.
+  $}
+
+  ${
+    ablsubsub4com.b $e |- B = ( Base ` G ) $.
+    ablsubsub4com.p $e |- .+ = ( +g ` G ) $.
+    ablsubsub4com.m $e |- .- = ( -g ` G ) $.
+    $( Swap the two inner elements of a difference of two differences in an
+       abelian group.  Ported from theorem "div__div__div__comm" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablsubsub4com $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B ) /\ ( Z e. B
+        /\ W e. B ) ) -> ( ( X .- Y ) .- ( Z .- W ) ) = ( ( X .- Z ) .- ( Y .-
+        W ) ) ) $=
+      ( cabl wcel wa w3a co ablsubsubadd4 wceq simp1 simp2r simp3l ablcom eqtrd
+      syl3anc oveq2d simp2l simp3r syl122anc eqtr4d ) CLMZFAMZGAMZNZHAMZEAMZNZO
+      ZFGDPHEDPDPZFEBPZHGBPZDPZFHDPGEDPDPZUQURUSGHBPZDPVAABCDEFGHIJKQUQVCUTUSDU
+      QUJULUNVCUTRUJUMUPSZUJUKULUPTZUJUMUNUOUAZABCGHIJUBUDUEUCUQUJUKUNULUOVBVAR
+      VDUJUKULUPUFVFVEUJUMUNUOUGABCDEFHGIJKQUHUI $.
+  $}
+
+  ${
+    ablnpncan2.b $e |- B = ( Base ` G ) $.
+    ablnpncan2.p $e |- .+ = ( +g ` G ) $.
+    ablnpncan2.m $e |- .- = ( -g ` G ) $.
+    $( Split a difference in an abelian group at a third element.  Ported
+       from theorem "div__eq__div__mul__div" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablnpncan2 $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        X .- Y ) = ( ( Z .- Y ) .+ ( X .- Z ) ) ) $=
+      ( cabl wcel w3a wa co cgrp wceq simpl grpsubcl syl3anc grpnpncan syl13anc
+      ablgrp syl simpr1 simpr3 simpr2 ablcom eqtr3d ) CKLZEALZFALZGALZMZNZEGDOZ
+      GFDOZBOZEFDOZUQUPBOZUOCPLZUKUMULURUSQUOUJVAUJUNRZCUCUDZUJUKULUMUEZUJUKULU
+      MUFZUJUKULUMUGZABCDEGFHIJUAUBUOUJUPALZUQALZURUTQVBUOVAUKUMVGVCVDVEACDEGHJ
+      STUOVAUMULVHVCVEVFACDGFHJSTABCUPUQHIUHTUI $.
+  $}
+
+  ${
+    ablsubsubcan.b $e |- B = ( Base ` G ) $.
+    ablsubsubcan.m $e |- .- = ( -g ` G ) $.
+    ablsubsubcan.n $e |- N = ( invg ` G ) $.
+    $( Subtracting from a difference in an abelian group its own first
+       element leaves the inverse of the second.  Ported from theorem
+       "div__div__cancel__left" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablsubsubcan $p |- ( ( G e. Abel /\ X e. B /\ Y e. B ) -> ( ( X .- Y )
+        .- X ) = ( N ` Y ) ) $=
+      ( cabl wcel w3a co c0g cfv simp1 simp2 simp3 wceq syl2anc ablsub32 ablgrp
+      cgrp syl eqid grpsubid oveq1d eqtrd grpinvval2 eqtr4d ) BJKZEAKZFAKZLZEFC
+      MECMZBNOZFCMZFDOZUNUOEECMZFCMUQUNABCEFEGHUKULUMPZUKULUMQZUKULUMRZVAUAUNUS
+      UPFCUNBUCKZULUSUPSUNUKVCUTBUBUDZVAABCEUPGUPUEZHUFTUGUHUNVCUMURUQSVDVBABCD
+      FUPGHIVEUITUJ $.
+  $}
+
+  ${
+    ableqsubadd.b $e |- B = ( Base ` G ) $.
+    ableqsubadd.p $e |- .+ = ( +g ` G ) $.
+    ableqsubadd.m $e |- .- = ( -g ` G ) $.
+    $( An element of an abelian group equals a difference iff adding it to
+       the subtracted element gives the first element of the difference.
+       Ported from theorem "eq__div__iff__mul__eq''" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ableqsubadd $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B /\ Z e. B ) ) ->
+        ( X = ( Y .- Z ) <-> ( Z .+ X ) = Y ) ) $=
+      ( co wceq cabl wcel w3a wa eqcom wb simpl simpr2 simpr3 simpr1 ablsubadd
+      syl13anc bitrid ) EFGDKZLUFELZCMNZEANZFANZGANZOZPZGEBKFLZEUFQUMUHUJUKUIUG
+      UNRUHULSUHUIUJUKTUHUIUJUKUAUHUIUJUKUBABCDFGEHIJUCUDUE $.
+  $}
+
+  ${
+    ablsubaddcanl.b $e |- B = ( Base ` G ) $.
+    ablsubaddcanl.p $e |- .+ = ( +g ` G ) $.
+    ablsubaddcanl.n $e |- N = ( invg ` G ) $.
+    ablsubaddcanl.m $e |- .- = ( -g ` G ) $.
+    $( Subtracting from an element of an abelian group a sum that starts
+       with it leaves the inverse of the other summand.  Ported from theorem
+       "div__mul__cancel__left" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablsubaddcanl $p |- ( ( G e. Abel /\ X e. B /\ Y e. B ) -> ( X .- ( X
+        .+ Y ) ) = ( N ` Y ) ) $=
+      ( cabl wcel w3a co cfv wceq simp1 simp2 syl3anc ablcom oveq2d cgrp ablgrp
+      simp3 syl grpsubaddcanr eqtrd ) CLMZFAMZGAMZNZFFGBOZDOFGFBOZDOZGEPZULUMUN
+      FDULUIUJUKUMUNQUIUJUKRZUIUJUKSZUIUJUKUEZABCFGHIUATUBULCUCMZUJUKUOUPQULUIU
+      TUQCUDUFURUSABCDEFGHIJKUGTUH $.
+  $}
+
+  ${
+    abladdaddinvcan.b $e |- B = ( Base ` G ) $.
+    abladdaddinvcan.p $e |- .+ = ( +g ` G ) $.
+    abladdaddinvcan.n $e |- N = ( invg ` G ) $.
+    $( Adding to an element of an abelian group the sum of another element
+       and its own inverse gives the other element.  Ported from theorem
+       "mul__mul__inv__cancel'__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    abladdaddinvcan $p |- ( ( G e. Abel /\ X e. B /\ Y e. B ) -> ( X .+ ( Y
+        .+ ( N ` X ) ) ) = Y ) $=
+      ( cabl wcel w3a csg cfv co wceq simp3 simp2 eqid grpsubval syl2anc oveq2d
+      simp1 ablpncan3 syl12anc eqtr3d ) CJKZEAKZFAKZLZEFECMNZOZBOZEFEDNBOZBOFUJ
+      ULUNEBUJUIUHULUNPUGUHUIQZUGUHUIRZABCDUKFEGHIUKSZTUAUBUJUGUHUIUMFPUGUHUIUC
+      UPUOABCUKEFGHUQUDUEUF $.
+  $}
+
+  ${
+    abladdsubcan.b $e |- B = ( Base ` G ) $.
+    abladdsubcan.p $e |- .+ = ( +g ` G ) $.
+    abladdsubcan.m $e |- .- = ( -g ` G ) $.
+    $( Cancellation of an added element against the same element subtracted
+       in the next summand, in an abelian group.  Ported from theorem
+       "mul__mul__div__cancel" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    abladdsubcan $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B /\ Z e. B ) ) ->
+        ( ( X .+ Z ) .+ ( Y .- Z ) ) = ( X .+ Y ) ) $=
+      ( cabl wcel w3a wa co cgrp wceq simpl ablgrp syl simpr1 grpsubcl syl13anc
+      simpr3 simpr2 syl3anc grpass ablpncan3 syl12anc oveq2d eqtrd ) CKLZEALZFA
+      LZGALZMZNZEGBOFGDOZBOZEGURBOZBOZEFBOUQCPLZUMUOURALZUSVAQUQULVBULUPRZCSTZU
+      LUMUNUOUAULUMUNUOUDZUQVBUNUOVCVEULUMUNUOUEZVFACDFGHJUBUFABCEGURHIUGUCUQUT
+      FEBUQULUOUNUTFQVDVFVGABCDGFHIJUHUIUJUK $.
+  $}
+
+  ${
+    ablsubaddcan.b $e |- B = ( Base ` G ) $.
+    ablsubaddcan.p $e |- .+ = ( +g ` G ) $.
+    ablsubaddcan.m $e |- .- = ( -g ` G ) $.
+    $( Cancellation of a subtracted element against the same element added
+       in the next summand, in an abelian group.  Ported from theorem
+       "div__mul__mul__cancel" in Lean's Mathlib (Mathlib.Algebra.Group.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Fable 5.2 AI model, not by a human, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    ablsubaddcan $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B /\ Z e. B ) ) ->
+        ( ( X .- Z ) .+ ( Y .+ Z ) ) = ( X .+ Y ) ) $=
+      ( cabl wcel w3a wa co wceq simpl simpr2 simpr3 syl3anc ablcom oveq2d cgrp
+      ablgrp syl simpr1 grpsubcl grpass syl13anc grpnpcan oveq1d eqtr3d eqtrd )
+      CKLZEALZFALZGALZMZNZEGDOZFGBOZBOUTGFBOZBOZEFBOZUSVAVBUTBUSUNUPUQVAVBPUNUR
+      QZUNUOUPUQRZUNUOUPUQSZABCFGHIUATUBUSUTGBOZFBOZVCVDUSCUCLZUTALZUQUPVIVCPUS
+      UNVJVECUDUEZUSVJUOUQVKVLUNUOUPUQUFZVGACDEGHJUGTVGVFABCUTGFHIUHUIUSVHEFBUS
+      VJUOUQVHEPVLVMVGABCDEGHIJUJTUKULUM $.
+  $}
+
+  ${
+    ablnpncan3.b $e |- B = ( Base ` G ) $.
+    ablnpncan3.p $e |- .+ = ( +g ` G ) $.
+    ablnpncan3.m $e |- .- = ( -g ` G ) $.
+    $( Cancellation law for the sum of two differences in an abelian group.
+       Version of ~ grpnpncan with the summands swapped.  Ported from theorem
+       "div__mul__div__cancel'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Fable 5.2 AI model, not
+       by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablnpncan3 $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> (
+        ( X .- Y ) .+ ( Z .- X ) ) = ( Z .- Y ) ) $=
+      ( cabl wcel w3a wa co wceq simpl cgrp grpsubcl syl3anc grpnpncan syl13anc
+      ablgrp syl simpr1 simpr2 simpr3 ablcom eqtrd ) CKLZEALZFALZGALZMZNZEFDOZG
+      EDOZBOZUQUPBOZGFDOZUOUJUPALZUQALZURUSPUJUNQZUOCRLZUKULVAUOUJVDVCCUCUDZUJU
+      KULUMUEZUJUKULUMUFZACDEFHJSTUOVDUMUKVBVEUJUKULUMUGZVFACDGEHJSTABCUPUQHIUH
+      TUOVDUMUKULUSUTPVEVHVFVGABCDGEFHIJUAUBUI $.
+  $}
+
+  ${
+    abladdsubsubcan.b $e |- B = ( Base ` G ) $.
+    abladdsubsubcan.p $e |- .+ = ( +g ` G ) $.
+    abladdsubsubcan.m $e |- .- = ( -g ` G ) $.
+    $( Subtracting from a sum in an abelian group a difference that starts
+       with its first summand.  Ported from theorem "mul__div__div__cancel" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Fable 5.2 AI model, not by a human, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    abladdsubsubcan $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B /\ Z e. B ) )
+        -> ( ( X .+ Y ) .- ( X .- Z ) ) = ( Y .+ Z ) ) $=
+      ( cabl wcel w3a wa co cgrp wceq simpl syl3anc syl13anc syl grpcl grpsubcl
+      ablgrp simpr1 simpr2 simpr3 grpsubsub ablcom oveq1d grpass syl12anc eqtrd
+      3eqtrd ablpncan3 oveq2d ) CKLZEALZFALZGALZMZNZEFBOZEGDODOZFEGEDOZBOZBOZFG
+      BOVBVDVCVEBOZFEBOZVEBOZVGVBCPLZVCALZURUTVDVHQVBUQVKUQVARZCUDUAZVBVKURUSVL
+      VNUQURUSUTUEZUQURUSUTUFZABCEFHIUBSVOUQURUSUTUGZABCDVCEGHIJUHTVBVCVIVEBVBU
+      QURUSVCVIQVMVOVPABCEFHIUISUJVBVKUSURVEALZVJVGQVNVPVOVBVKUTURVRVNVQVOACDGE
+      HJUCSABCFEVEHIUKTUNVBVFGFBVBUQURUTVFGQVMVOVQABCDEGHIJUOULUPUM $.
+  $}
+
+  ${
+    ablsubeqsub.b $e |- B = ( Base ` G ) $.
+    ablsubeqsub.p $e |- .+ = ( +g ` G ) $.
+    ablsubeqsub.m $e |- .- = ( -g ` G ) $.
+    $( Two differences in an abelian group are equal iff the cross sums are
+       equal.  Ported from theorem "div__eq__div__iff__mul__eq__mul" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    ablsubeqsub $p |- ( ( G e. Abel /\ ( X e. B /\ Y e. B ) /\ ( Z e. B /\
+        W e. B ) ) -> ( ( X .- Y ) = ( Z .- W ) <-> ( X .+ W ) = ( Z .+ Y ) ) )
+        $=
+      ( cabl wcel wa w3a co wceq wb simp1 simp2l simp3r simp2r simp3l syl122anc
+      abladdsub4 ablcom syl3anc eqeq2d bitr3d ) CLMZFAMZGAMZNZHAMZEAMZNZOZFEBPZ
+      GHBPZQZFGDPHEDPQZURHGBPZQUQUJUKUOULUNUTVARUJUMUPSZUJUKULUPTUJUMUNUOUAUJUK
+      ULUPUBZUJUMUNUOUCZABCDHFEGIJKUEUDUQUSVBURUQUJULUNUSVBQVCVDVEABCGHIJUFUGUH
+      UI $.
+  $}
+
+  ${
     $d k x y z B $.  $d k x y z G $.  $d k x y z M $.  $d k x y z .+ $.
     $d k x y z X $.  $d k x y z Y $.
     mulgdi.b $e |- B = ( Base ` G ) $.

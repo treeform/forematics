@@ -611,7 +611,14 @@ theorems are stated the same way.
 | `mem_of_closed'`, `isOpen_singleton_iff`, `closedBall_zero'` | ported | `metelcld`, `xmetsnopn`, `cbl0cls`. |
 | `dist_le_Ico_sum_dist`, `dist_le_range_sum_dist` | hard | Need finite sums and induction. |
 | `dist_congr_*` | open | Only meaningful for pseudometrics (`PsMet`). |
-| all `sphere` lemmas | blocked | No sphere notion in the main part. |
+| sphere lemmas (`mem_sphere`, `sphere_subset_closedBall`, `sphere_disjoint_ball`, `ball_union_sphere`, `closedBall_sdiff_sphere`, `closedBall_sdiff_ball`, `isClosed_sphere`, `closure_sphere` and relatives) | ported | `agent_sph.py` (anchor `cbl0cls`), through a hypothesis `T = { z e. X | ( P D z ) = R }`. |
+| `Metric.mem_closure_range_iff`, `denseRange_iff`, `dense_iff`, `cauchySeq_iff`, `continuousAt_iff'`, `continuous_iff'` | ported | `metelclsrn`, `metdensrn`, `metdens` (`agent_sph.py`); `cauf2`, `metcnpnei`, `metcnnei` (`agent_cau.py`, anchor `iscauf`). |
+| `Isometry.*`, `IsometryEquiv` | blocked | `Ismty` exists only in a mathbox. |
+| `Metric.isBounded_iff`, `isBounded_ball`, `IsCompact.isBounded` | blocked | `Bnd` and `TotBnd` exist only in a mathbox. |
+| `Metric.continuous_iff`, `continuousAt_iff`, `uniformContinuous_iff`, `isClosed_closedBall`, `continuous_dist`, `Metric.tendsto_atTop`, `cauchySeq_iff'` | exists | `metcn`, `metcnp2`, `metucn`, `blcld`, `metdcn`, `lmmbr2`, `iscauf` |
+| `Metric.dense_iff_iUnion_ball`, `mem_closure_range_iff_nat`, `continuousOn_iff'` | open | Not attempted. |
+| `cauchySeq_bdd` | hard | Needs a maximum over a finite initial segment. |
+| frontier lemmas | blocked | No frontier notion. |
 | `nndist`/`edist` lemmas, uniformity lemmas | blocked | No such distances or uniformities in this form. |
 | note | naming | The ported `bleq0` takes an extended real radius; set.mm would normally call that `xbleq0`. |
 

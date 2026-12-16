@@ -270964,6 +270964,102 @@ $)
   $}
 
   ${
+    ghmimasslsm.b $e |- B = ( Base ` S ) $.
+    ghmimasslsm.y $e |- Z = ( 0g ` T ) $.
+    ghmimasslsm.k $e |- K = ( `' F " { Z } ) $.
+    ghmimasslsm.s $e |- .(+) = ( LSSum ` S ) $.
+    $( The image of a subgroup under a group homomorphism is contained in
+       the image of another subgroup iff the subgroup sum of the first with the
+       kernel is contained in that of the second.  Compare ~ ghmimass .  Ported
+       from theorem "Subgroup.map__le__map__iff'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmimasslsm $p |- ( ( F e. ( S GrpHom T ) /\ U e. ( SubGrp ` S ) /\ V
+        e. ( SubGrp ` S ) ) -> ( ( F " U ) C_ ( F " V ) <-> ( U .(+) K ) C_ ( V
+        .(+) K ) ) ) $=
+      ( co wcel cfv cima wss subgss syl csubg w3a wa simp1 simp2 simp3 ghmimass
+      cghm wb syl3anc cnsg ccnv ghmker eqeltrid nsgsubg lsmub2 syl2anc biantrud
+      csn cun cmrc wceq eqid lsmnsgmrc2 cmre cgrp ghmgrp1 subgacs acsmred unssd
+      cacs mrccl eqeltrd lsmlub 3bitrd ) FCDUHNOZECUAPZOZHVQOZUBZFEQFHQRZEHGBNZ
+      RZWCGWBRZUCZEGBNWBRZVTVPEARZHARZWAWCUIVPVRVSUDZVTVRWGVPVRVSUEZAECJSTVTVSW
+      HVPVRVSUFZAHCJSTZABCDEFGHIJKLMUGUJVTWDWCVTVSGVQOZWDWKVTGCUKPZOZWMVTGFULIU
+      SQZWNLVTVPWPWNOWICDFIKUMTUNZGCUOTZBHGCMUPUQURVTVRWMWBVQOWEWFUIWJWRVTWBHGU
+      TZVQVAPZPZVQVTVSWOWBXAVBWKWQBHCWTGMWTVCZVDUQVTVQAVEPOWSARXAVQOVTVQAVTCVFO
+      ZVQAVKPOVTVPXCWICDFVGTACJVHTVIVTHGAWLVTWMGARWRAGCJSTVJVQWSWTAXBVLUQVMBEGW
+      BCMVNUJVO $.
+  $}
+
+  ${
+    $d x B $.
+    $d x F $.
+    $d x G $.
+    $d x H $.
+    $d x N $.
+    $d x S $.
+    $d x T $.
+    $d x .(+) $.
+    qusimaeq.b $e |- B = ( Base ` G ) $.
+    qusimaeq.h $e |- H = ( G /s ( G ~QG N ) ) $.
+    qusimaeq.f $e |- F = ( x e. B |-> [ x ] ( G ~QG N ) ) $.
+    qusimaeq.s $e |- .(+) = ( LSSum ` G ) $.
+    $( Two sets have the same image under the quotient map by a normal
+       subgroup iff their subgroup sums with the normal subgroup are equal.
+       Compare ~ ghmimaeq .  Ported from theorem
+       "QuotientGroup.image__coe__inj" in Lean's Mathlib
+       (Mathlib.GroupTheory.QuotientGroup.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qusimaeq $p |- ( ( N e. ( NrmSGrp ` G ) /\ S C_ B /\ T C_ B ) -> ( ( F
+        " S ) = ( F " T ) <-> ( N .(+) S ) = ( N .(+) T ) ) ) $=
+      ( cfv wcel wss cima wceq co syl cnsg w3a ccnv wi imaeq2 a1i simpr imaeq2d
+      wa crn cin wfun cbs cghm wf simp1 eqid ghmf ffund funimacnv imassrn dfss2
+      qusghm mpbi eqtrdi adantr 3eqtr3d impbid simp2 qusimapreima syl2anc simp3
+      ex eqeq12d bitrd ) IGUANOZDBPZEBPZUBZFDQZFEQZRZFUCZVTQZWCWAQZRZIDCSZIECSZ
+      RVSWBWFWBWFUDVSVTWAWCUEUFVSWFWBVSWFUIZFWDQZFWEQZVTWAWIWDWEFVSWFUGUHVSWJVT
+      RWFVSWJVTFUJZUKZVTVSFULZWJWMRVSBHUMNZFVSFGHUNSOZBWOFUOVSVPWPVPVQVRUPZAFGH
+      BIJKLVCTGHFBWOJWOUQURTUSZVTFUTTVTWLPWMVTRFDVAVTWLVBVDVEVFVSWKWARWFVSWKWAW
+      LUKZWAVSWNWKWSRWRWAFUTTWAWLPWSWARFEVAWAWLVBVDVEVFVGVMVHVSWDWGWEWHVSVPVQWD
+      WGRWQVPVQVRVIABCDFGHIJKLMVJVKVSVPVRWEWHRWQVPVQVRVLABCEFGHIJKLMVJVKVNVO $.
+  $}
+
+  ${
+    ghmpreimamrcun.c $e |- C = ( Base ` T ) $.
+    ghmpreimamrcun.j $e |- J = ( mrCls ` ( SubGrp ` S ) ) $.
+    ghmpreimamrcun.l $e |- L = ( mrCls ` ( SubGrp ` T ) ) $.
+    $( The preimage of the join of two subgroups under a surjective group
+       homomorphism is the join of their preimages.  Compare ~ ghmimamrcun .
+       Ported from theorem "Subgroup.comap__sup__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmpreimamrcun $p |- ( ( ( F e. ( S GrpHom T ) /\ ran F = C ) /\ ( V e.
+        ( SubGrp ` T ) /\ W e. ( SubGrp ` T ) ) ) -> ( J ` ( ( `' F " V ) u. (
+        `' F " W ) ) ) = ( `' F " ( L ` ( V u. W ) ) ) ) $=
+      ( wcel wceq cfv cima wss syl eqid syl2anc subgss cghm co crn wa csubg cun
+      ccnv c0g csn simpll cbs cmre cgrp ghmgrp1 subgacs simprl ghmpreima simprr
+      cacs acsmred unssd mrccl ghmkerss ssun1 a1i mrcssidd sstrd ghmpreimaimaid
+      clsm syl3anc ghmimamrcun cin wfun wf ghmf ffund funimacnv simplr sseqtrrd
+      dfss2 sylib eqtrd uneq12d fveq2d imaeq2d eqtr3d ) DBCUAUBLZDUCZAMZUDZGCUE
+      NZLZHWKLZUDZUDZDUGZDWPGOZWPHOZUFZENZOZOZWTWPGHUFZFNZOWOWGWTBUENZLZWPCUHNZ
+      UIOZWTPXBWTMWGWIWNUJZWOXEBUKNZULNLWSXJPXFWOXEXJWOBUMLZXEXJUSNLWOWGXKXIBCD
+      UNQXJBXJRZUOQUTZWOWQWRXJWOWQXELZWQXJPZWOWGWLXNXIWJWLWMUPZBCDGUQSXJWQBXLTQ
+      ZWOWRXELZWRXJPZWOWGWMXRXIWJWLWMURZBCDHUQSXJWRBXLTQZVAZXEWSEXJJVBSWOXHWQWT
+      WOWGWLXHWQPXIXPBCDGXGXGRZVCSWOWQWSWTWQWSPWOWQWRVDVEWOXEWSEXJXMJYBVFVGVGXJ
+      BVINZBCWTDXHXGXLYCXHRYDRVHVJWOXAXDWPWOXADWQOZDWROZUFZFNZXDWOWGXOXSXAYHMXI
+      XQYAXJBCWQDEFWRXLJKVKVJWOYGXCFWOYEGYFHWOYEGWHVLZGWODVMZYEYIMWOXJADWOWGXJA
+      DVNXIBCDXJAXLIVOQVPZGDVQQWOGWHPYIGMWOGAWHWOWLGAPXPAGCITQWGWIWNVRZVSGWHVTW
+      AWBWOYFHWHVLZHWOYJYFYMMYKHDVQQWOHWHPYMHMWOHAWHWOWMHAPXTAHCITQYLVSHWHVTWAW
+      BWCWDWBWEWF $.
+  $}
+
+  ${
     $d t u x y B $.  $d t u x y K $.  $d t u x y L $.  $d t u x y ph $.
     lsmpropd.b1 $e |- ( ph -> B = ( Base ` K ) ) $.
     lsmpropd.b2 $e |- ( ph -> B = ( Base ` L ) ) $.

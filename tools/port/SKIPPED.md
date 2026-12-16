@@ -336,10 +336,9 @@ set.mm writes `.x.` for `( .s ` W )`, `F` for the scalar ring, `K` for its base,
 | `Module.eq_zero_of_zero_eq_one` | exists | `lmod0rng` (mathbox), stated with `NzRing`. |
 | `smul_eq_zero_of_left`, `smul_eq_zero_of_right` | open | Only `lmod0vs`, `lmodvs0` after substituting an equality; too trivial. |
 | `Convex.combo_self`, `Convex.combo_eq_smul_sub_add` | open | Left out on purpose; the ported `lmodvsadd1sub` covers the case `b = 1 - a`. |
-| `smul_eq_zero_iff_eq`, `smul_ne_zero_iff_ne`, `IsUnit.smul_eq_zero` | open | Need units of the scalar ring acting; the ported `lvecvs0r` covers nonzero scalars of a vector space. |
+| `smul_eq_zero_iff_eq` | covered | Group-action form of the ported `lmodvs0u`. |
 | `ofNat_smul_eq_nsmul`, `Nat.smul_one_eq_cast`, `Int.smul_one_eq_cast` | open | Numeral casts; the last two are ring facts. |
-| `smul_ite_zero`, `ite_zero_smul`, `boole_smul` | open | `if` forms; not tried. |
-| `smul_smul_smul_comm`, `smul_mul_smul_comm`, `smul_mul_assoc`, `mul_smul_comm` | blocked | Need scalar towers or algebras. |
+| `smul_mul_smul_comm`, `smul_mul_assoc`, `mul_smul_comm` | exists for algebras | See the associative algebras section. |
 | `map_natCast_smul`, `map_intCast_smul`, `inv_natCast_smul_eq` and relatives | blocked | Need additive maps between modules or division by numerals. |
 | `smul_inv₀`, `smul_div₀'`, `smul_pow`, `smul_zpow` | blocked | Actions on groups or monoids with zero; not module facts. |
 
@@ -395,6 +394,25 @@ gives `0 ≤ a → 0 ≤ b → 0 ≤ a * b`, so strict lemmas need extra hypothe
 | strict sign lemmas (`mul_neg_of_pos_of_neg`, `mul_pos_of_neg_of_neg`, `mul_lt_mul_of_neg_left`, `mul_self_pos`) | ported for division rings | `orngmullt0` … `orngsqrgt0`, stated with `R e. DivRing` as `orngmullt` is. A `Domn` version is still possible. |
 | `inv_pos`, `inv_nonneg`, `inv_neg_iff`, `inv_nonpos`, `one_div_pos`, `div_pos`, `div_nonneg` | ported with a hypothesis | `ofldinvgt0` … `oflddvge0`; they need the inverted element or divisor nonzero. The proofs never use commutativity, so they could be restated for `oRing` plus `DivRing`. |
 | note | generalized | The ported `orng0lt1`, `orngneg1lt0` assume `NzRing`; `orng0lt1` generalizes `ofldlt1`. |
+
+## Associative algebras (`Mathlib.Algebra.Algebra.Defs`, `Algebra.Basic`)
+
+set.mm's `AssAlg` no longer requires the scalar ring to be commutative, unlike
+Mathlib's `Algebra`. The ported theorems do not assume it.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `smul_mul_assoc`, `mul_smul_comm`, `smul_mul_smul_comm` | exists | `assaass`, `assaassr`, `assa2ass2` |
+| `mul_smul_mul_comm` | reverse | Of `assa2ass2`. |
+| `Algebra.smul_def` | reverse | Of `asclmul1`; the right-hand form is `asclmul2`. |
+| `algebraMap_eq_smul_one` | exists | `asclval`, `asclfval` |
+| `algebraMap.coe_zero`, `coe_one`, `coe_mul`, `coe_neg` | exists | `ascl0`, `ascl1`, `ascldimul`, `asclinvg` |
+| `smul_pow` | exists | `assamulgscm` |
+| `Algebra.commute_algebraMap_left`, `commute_algebraMap_right` | covered | Wrappers of the ported `asclmulcom`. |
+| `algebraMap_smul`, `smul_algebra_smul_comm`, `smul_algebraMap` | blocked | Need modules over the algebra or scalar towers. |
+| `algebraMap_injective`, `algebraMap_eq_zero_iff`, `algebraMap_eq_one_iff` | blocked | Need a faithful action. |
+| `algebraMap.coe_sum`, `coe_prod` | open | Group sums through `asclghm` or `asclrhm`. |
+| note | changed form | The ported `asclzrh` (`coe_natCast`) is stated for integers. |
 
 ## Order of an element (`Mathlib.GroupTheory.OrderOfElement`)
 
@@ -454,7 +472,8 @@ set.mm has no `Commute` predicate. Ported lemmas carry an explicit hypothesis
 | `span_univ`, `span_inter` | open | Only `lspid` with `lss1` or `lssincl`; too trivial. |
 | `span_le`, one direction | exists | `lspssp`; the equivalence was ported as `lspssb`. |
 | `span_smul_le`, `span_eq_closure`, `span_induction`, `span_nat_eq`, `span_int_eq` | blocked | Pointwise scalar multiples of sets, submonoid closure or induction principles. |
-| `le_span_singleton_iff`, `span_singleton_eq_top_iff`, `mem_span_pair`, `mem_span_insert` | open | Existential forms; `lspprel` covers pairs. |
+| `mem_span_pair` | exists | `lspprel`. |
+| `mem_span_insert'`, `mem_span_triple` | open | Not tried. |
 | `LinearMap.map_smul` | exists | `lmhmlin` |
 | `LinearMap.map_smul_inv`, `map_smul_of_tower` | blocked | Need semilinear maps or scalar towers. |
 | `LinearMap.ker_eq_bot'`, `ker_eq_bot` | exists | `ghmf1`, `kerf1ghm` through `lmghm`. |

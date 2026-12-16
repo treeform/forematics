@@ -1184,6 +1184,28 @@ Many floor facts exist only in the `-u ( |_ ` -u A )` form or in mathboxes
 | `Int.fract_add_le`, `fract_add_fract_le`, `fract_neg`, `floor_add_eq_add_iff`, `fract_eq_fract` | open | Absent; need `fladdle` near the modulo section. |
 | `Int.mod_mul_left_mod`, `ModEq.dvd_iff`, `modEq_and_modEq_iff_modEq_lcm`, `modEq_sub` | open | Absent; short. |
 
+## Functions and equivalence relations (`Mathlib.Logic.Function.Basic`, `Order.Setoid.Basic`, `Order.Setoid.Partition`)
+
+Ported in `agent_fnrel.py` (anchor `2fvidinvd`), `agent_fnrel2.py` (anchor
+`uniinqs`) and `agent_fnrel3.py` (anchor `setsidvald`). Function update is
+written `( F sSet <. X , Y >. )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Injective.comp`, `Surjective.comp`, `Bijective.comp`, `Surjective.of_comp` | exists | `f1co`, `foco`, `f1oco`, `foco2` |
+| `Surjective.of_comp_iff`, `Bijective.of_comp_iff`, `Injective.of_comp_iff'` | exists in a mathbox | `fnfocofob`, `f1ocof1ob2`, `f1cof1b` |
+| `Injective.of_comp` | ported | `f1co2`; the mathbox `fcoresf1` has a restricted form. |
+| `Injective.eq_iff`, `Surjective.forall`, `Surjective.exists`, `Injective.comp_left`, `Surjective.injective_comp_right` | exists | `f1fveq`, `cbvfo`, `cbvexfo`, `cocan1`, `cocan2` |
+| `LeftInverse.injective`, `RightInverse.surjective` | exists | `fcof1`, `fcofo` |
+| `Involutive.comp_self`, `Involutive.bijective` | exists | `2fvcoidd`, `2fvidf1od`, `nvof1o` |
+| `funext_iff`, `update_self`, `update_idem`, `update_comm`, `update_eq_self` | exists | `eqfnfv`, `fvsetsid`, `setsabs`, `setscom`, `setsidvald` |
+| `update_apply`, `forall_update_iff`, `update_eq_iff`, `comp_update` | open | Possible with `sSet`; not done. |
+| `Setoid.refl'`, `symm'`, `trans'`, `Quotient.eq`, `mem_classes`, `sUnion_classes`, `eqv_classes_disjoint` | exists | `erref`, `ersym`, `ertr`, `erth`, `ecelqs`, `uniqs2`, `erdisj`, `qsdisj` |
+| `Setoid.ker` is an equivalence relation | exists in a mathbox | `fcoinver` |
+| `Setoid.comap`, `map`, `lift` lemmas, `IndexedPartition` | open / blocked | No lattice of equivalence relations in the main part. |
+| `Relation.comp_assoc`, inverse of a composite | exists | `coass`, `cnvco` |
+| `ReflTransGen`, `Function.iterate`, `Semiconj` | not examined | Iterates are mathbox-only. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

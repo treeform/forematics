@@ -164281,6 +164281,159 @@ $)
       NOUAUBABPRUBST $.
   $}
 
+  ${
+    $( A binomial coefficient with nonnegative arguments vanishes exactly
+       when the lower argument exceeds the upper one.  Compare ~ bcval4 and ~
+       bccl2 .  Ported from theorem "choose__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bceq0 $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( N _C K ) = 0 <-> N < K )
+        ) $=
+      ( cn0 wcel wa cbc co cc0 wceq clt wbr wn simpr nn0red simpl lenltd adantr
+      cle wne ex cfz w3a 3jca elfz2nn0 sylibr bccl2 syl nnne0d sylbird necon4bd
+      cn cz wo nn0zd olcd bcval4 syl3anc impbid ) BCDZACDZEZBAFGZHIZBAJKZVAVDVB
+      HVAVDLABRKZVBHSZVAABVAAUSUTMZNVABUSUTOZNPVAVEVFVAVEEZVBVIAHBUAGDZVBUKDVIU
+      TUSVEUBVJVIUTUSVEVAUTVEVGQVAUSVEVHQVAVEMUCABUDUEABUFUGUHTUIUJVAVDVCVAVDEZ
+      USAULDZAHJKZVDUMVCVAUSVDVHQVAVLVDVAAVGUNQVKVDVMVAVDMUOABUPUQTUR $.
+  $}
+
+  ${
+    $( A binomial coefficient times the factorials of the lower argument and
+       of the difference is the factorial of the upper argument.  This is ~
+       bcval2 without division.  Ported from theorem
+       "choose__mul__factorial__mul__factorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcfacmul $p |- ( K e. ( 0 ... N ) -> ( ( ( N _C K ) x. ( ! ` K ) ) x. (
+        ! ` ( N - K ) ) ) = ( ! ` N ) ) $=
+      ( cc0 cfz wcel cbc cfa cfv cmul cmin bccl2 nncnd elfznn0 fznn0sub mulassd
+      co faccld mulcomd oveq2d eqtrd bcval2 oveq1d elfz3nn0 nnmulcld divcan1d
+      cdiv nnne0d ) ACBDPEZBAFPZAGHZIPBAJPZGHZIPZUIULUJIPZIPZBGHZUHUMUIUJULIPZI
+      PUOUHUIUJULUHUIABKLUHUJUHAABMQZLZUHULUHUKACBNQZLZOUHUQUNUIIUHUJULUSVARSTU
+      HUOUPUNUFPZUNIPUPUHUIVBUNIABUAUBUHUPUNUHUPUHBABUCQLUHUNUHULUJUTURUDZLUHUN
+      VCUGUETT $.
+  $}
+
+  ${
+    $( The binomial coefficient of a sum times the factorials of the
+       summands is the factorial of the sum.  Compare ~ bcfacmul .  Ported from
+       theorem "add__choose__mul__factorial__mul__factorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcaddfac $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( ( M + N ) _C N ) x.
+        ( ! ` M ) ) x. ( ! ` N ) ) = ( ! ` ( M + N ) ) ) $=
+      ( cn0 wcel wa caddc co cbc cfa cfv cmul cz simpl nn0addcld syl2anc nn0cnd
+      simpr faccld nncnd eqtr3d nn0zd bccl mul32d cmin pncand fveq2d oveq2d cc0
+      cfz wceq cle wbr w3a nn0red nn0addge2 3jca elfz2nn0 sylibr bcfacmul syl
+      cr ) ACDZBCDZEZABFGZBHGZBIJZKGZAIJZKGZVFVIKGVGKGVEIJZVDVFVGVIVDVFVDVECDZB
+      LDVFCDVDABVBVCMZVBVCQZNZVDBVNUABVEUBOPVDVGVDBVNRSVDVIVDAVMRSUCVDVHVEBUDGZ
+      IJZKGZVJVKVDVQVIVHKVDVPAIVDABVDAVMPVDBVNPUEUFUGVDBUHVEUIGDZVRVKUJVDVCVLBV
+      EUKULZUMVSVDVCVLVTVNVOVDBVADVBVTVDBVNUNVMBAUOOUPBVEUQURBVEUSUTTT $.
+  $}
+
+  ${
+    $( Symmetry of binomial coefficients of a sum.  Compare ~ bccmpl .
+       Ported from theorem "choose__symm__add" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bccmpladd $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( M + N ) _C M ) = ( (
+        M + N ) _C N ) ) $=
+      ( cn0 wcel wa caddc co cbc cmin wceq simpl simpr nn0addcld bccmpl syl2anc
+      cz nn0zd nn0cnd pncan2d oveq2d eqtrd ) ACDZBCDZEZABFGZAHGZUEUEAIGZHGZUEBH
+      GUDUECDAPDUFUHJUDABUBUCKZUBUCLZMUDAUIQAUENOUDUGBUEHUDABUDAUIRUDBUJRSTUA
+      $.
+  $}
+
+  ${
+    $( The two middle binomial coefficients of an odd row are equal.
+       Compare ~ bccmpladd .  Ported from theorem "choose__symm__half" in
+       Lean's Mathlib (Mathlib.Data.Nat.Choose.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bccmplhalf $p |- ( M e. NN0 -> ( ( ( 2 x. M ) + 1 ) _C ( M + 1 ) ) = (
+        ( ( 2 x. M ) + 1 ) _C M ) ) $=
+      ( cn0 wcel c1 caddc co c2 cmul wceq peano2nn0 id bccmpladd syl2anc nn0cnd
+      cbc 1cnd add32d 2timesd oveq1d eqtr4d 3eqtr3d ) ABCZADEFZAEFZUCOFZUDAOFZG
+      AHFZDEFZUCOFUHAOFUBUCBCUBUEUFIAJUBKZUCALMUBUDUHUCOUBUDAAEFZDEFUHUBADAUBAU
+      INZUBPUKQUBUGUJDEUBAUKRSTZSUBUDUHAOULSUA $.
+  $}
+
+  ${
+    $( Multiplicative recurrence of binomial coefficients in the lower
+       argument, without division and with no bound on ` K ` .  Compare ~ bcm1k
+       .  Ported from theorem "choose__succ__right__eq" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcp1kmul $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( N _C ( K + 1 ) ) x. (
+        K + 1 ) ) = ( ( N _C K ) x. ( N - K ) ) ) $=
+      ( cn0 wcel wbr c1 caddc co cbc cmul cmin wceq adantr nn0cnd oveq2d eqtr3d
+      oveq1d cc0 eqtrd clt wa cle cz simpl cn simpr nn0p1nn syl nnzd bccl nn0zd
+      syl2anc 1cnd addcld adddird pncand bcpasc cdiv cfz w3a 3jca sylibr bcp1nk
+      elfz2nn0 nnne0d divcld divcan1d mulcld subadd2d mpbird subdid pnpcan2d ex
+      mulassd wn wo peano2zd cr nn0red 1red readdcld wb ltnled ltp1d lttrd olcd
+      bcval4 syl3anc mul02d subcld eqtr4d pm2.61d ) BCDZACDZUAZABUBEZBAFGHZIHZW
+      QJHZBAIHZBAKHZJHZLZWOWPXCWOWPUAZWTBFGHZJHZWTWQJHZKHZWSXBXDXHWSLWSXGGHZXFL
+      XDWRWTGHZWQJHZXIXFXDWRWTWQXDWRXDWMWQUCDZWRCDWOWMWPWMWNUDZMZXDWQXDWNWQUEDW
+      OWNWPWMWNUFZMZAUGUHZUIZWQBUJULNZXDWTXDWMAUCDZWTCDXNXDAXPUKABUJULNZXDAFXDA
+      XPNZXDUMZUNZUOXDXKXEWQIHZWQJHZXFXDXJYEWQJXDWRBWQFKHZIHZGHZXJYEXDYHWTWRGXD
+      YGABIXDAFYBYCUPOOXDWMXLYIYELXNXRWQBUQULPQXDYFWTXEWQURHZWQJHZJHZXFXDYFWTYJ
+      JHZWQJHYLXDYEYMWQJXDARBUSHDZYEYMLXDWNWMWPUTYNXDWNWMWPXPXNWOWPUFVAABVDVBAB
+      VCUHQXDWTYJWQYAXDXEWQXDBFXDBXNNZYCUNZYDXDWQXQVEZVFYDVNSXDYKXEWTJXDXEWQYPY
+      DYQVGOSSPXDXFXGWSXDWTXEYAYPVHXDWTWQYAYDVHXDWRWQXSYDVHVIVJXDWTXEWQKHZJHXHX
+      BXDWTXEWQYAYPYDVKXDYRXAWTJXDBAFYOYBYCVLOPPVMWOWPVOZXCWOYSUAZWSRXBYTWSRWQJ
+      HRYTWRRWQJYTWMXLWQRTEZBWQTEZVPWRRLWOWMYSXMMZYTAWOXTYSWOAXOUKMZVQYTUUBUUAY
+      TBAWQWOBVRDYSWOBXMVSZMWOAVRDYSWOAXOVSZMZYTAFUUGYTVTWAYTBATEZYSWOYSUFWOUUH
+      YSWBYSWOBAUUEUUFWCMVJZYTAUUGWDWEWFWQBWGWHQYTWQYTAFYTAWOWNYSXOMNZYTUMUNWIS
+      YTXBRXAJHRYTWTRXAJYTWMXTARTEZUUHVPWTRLUUCUUDYTUUHUUKUUIWFABWGWHQYTXAYTBAY
+      TBUUCNUUJWJWISWKVMWL $.
+  $}
+
+  ${
+    $( Multiplicative recurrence of binomial coefficients in both arguments,
+       without division and with no bound on ` K ` .  Compare ~ bcp1nk .
+       Ported from theorem "add__one__mul__choose__eq" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcp1nkmul $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( N + 1 ) x. ( N _C K )
+        ) = ( ( ( N + 1 ) _C ( K + 1 ) ) x. ( K + 1 ) ) ) $=
+      ( cn0 wcel wa wbr c1 caddc co cbc cmul cc0 simpr adantr syl nn0cnd addcld
+      wceq eqtrd clt cle cdiv cfz w3a simpl elfz2nn0 sylibr bcp1nk oveq1d nn0zd
+      3jca cz bccl syl2anc 1cnd cn nn0p1nn nnne0d divcld mulassd oveq2d mulcomd
+      divcan1d eqcomd ex wn wo wb nn0red ltnled mpbird bcval4 syl3anc peano2nn0
+      olcd mul01d peano2zd cr 1red ltadd1d mpbid mul02d eqtr4d pm2.61d ) BCDZAC
+      DZEZABUAFZBGHIZBAJIZKIZWIAGHIZJIZWLKIZRZWGWHWOWGWHEZWNWKWPWNWJWIKIZWKWPWN
+      WJWIWLUBIZWLKIZKIZWQWPWNWJWRKIZWLKIWTWPWMXAWLKWPALBUCIDZWMXARWPWFWEWHUDXB
+      WPWFWEWHWGWFWHWEWFMZNZWGWEWHWEWFUEZNZWGWHMUKABUFUGABUHOUIWPWJWRWLWPWJWPWE
+      AULDZWJCDXFWPAXDUJABUMUNPZWPWIWLWPBGWPBXFPWPUOZQZWPAGWPAXDPXIQZWPWLWPWFWL
+      UPDXDAUQOURZUSXKUTSWPWSWIWJKWPWIWLXJXKXLVCVASWPWJWIXHXJVBSVDVEWGWHVFZWOWG
+      XMEZWKLWNXNWKWILKILXNWJLWIKXNWEXGALTFZBATFZVGWJLRWGWEXMXENZWGXGXMWGAXCUJN
+      ZXNXPXOXNXPXMWGXMMWGXPXMVHXMWGBAWGBXEVIZWGAXCVIZVJNVKZVOABVLVMVAXNWIXNBGX
+      NBXQPXNUOZQVPSXNWNLWLKILXNWMLWLKXNWICDZWLULDWLLTFZWIWLTFZVGWMLRXNWEYCXQBV
+      NOXNAXRVQXNYEYDXNXPYEYAXNBAGWGBVRDXMXSNWGAVRDXMXTNXNVSVTWAVOWLWIVLVMUIXNW
+      LXNAGXNAWGWFXMXCNPYBQWBSWCVEWD $.
+  $}
+
   $( Compute the binomial coefficient " ` N ` choose 2 " from " ` ( N - 1 ) `
      choose 2 ":  (N-1) + ( (N-1) 2 ) = ( N 2 ).  (Contributed by Alexander van
      der Vekens, 7-Jan-2018.) $)

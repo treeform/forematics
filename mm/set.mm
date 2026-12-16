@@ -271037,6 +271037,68 @@ $)
       UN $.
   $}
 
+  ${
+    $d k A $.
+    $d k B $.
+    $d k M $.
+    $d k ph $.
+    $d k .<_ $.
+    $d k .0. $.
+    gsumge0.b $e |- B = ( Base ` M ) $.
+    gsumge0.l $e |- .<_ = ( le ` M ) $.
+    gsumge0.z $e |- .0. = ( 0g ` M ) $.
+    gsumge0.m $e |- ( ph -> M e. oMnd ) $.
+    gsumge0.n $e |- ( ph -> M e. CMnd ) $.
+    gsumge0.a $e |- ( ph -> A e. Fin ) $.
+    gsumge0.x $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsumge0.c $e |- ( ( ph /\ k e. A ) -> .0. .<_ X ) $.
+    $( A finite sum of nonnegative elements of an ordered commutative monoid
+       is nonnegative.  Ported from theorem "Finset.sum__nonneg" in Lean's
+       Mathlib (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    gsumge0 $p |- ( ph -> .0. .<_ ( M gsum ( k e. A |-> X ) ) ) $=
+      ( cmpt cgsu wcel cfn co cmnd wceq comnd omndmnd syl gsumz syl2anc mndidcl
+      cv adantr eqid fmptd cofr wbr wral ralrimiva eqidd ofrfval2 mpbird gsumle
+      eqbrtrrd ) AFDBHQZRUAZHFDBGQZRUAEAFUBSZBTSVDHUCAFUDSVFLFUEUFZNBDFTHKUGUHA
+      BCVCVEEFIJLMNADBHCVCAHCSZDUJBSAVFVHVGCFHIKUIUFUKZVCULUMADBGCVEOVEULUMAVCV
+      EEUNUOHGEUOZDBUPAVJDBPUQADBHGEVCVETCCNVIOAVCURAVEURUSUTVAVB $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k M $.
+    $d k ph $.
+    $d k .<_ $.
+    $d k .0. $.
+    gsumle0.b $e |- B = ( Base ` M ) $.
+    gsumle0.l $e |- .<_ = ( le ` M ) $.
+    gsumle0.z $e |- .0. = ( 0g ` M ) $.
+    gsumle0.m $e |- ( ph -> M e. oMnd ) $.
+    gsumle0.n $e |- ( ph -> M e. CMnd ) $.
+    gsumle0.a $e |- ( ph -> A e. Fin ) $.
+    gsumle0.x $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsumle0.c $e |- ( ( ph /\ k e. A ) -> X .<_ .0. ) $.
+    $( A finite sum of nonpositive elements of an ordered commutative monoid
+       is nonpositive.  Ported from theorem "Finset.sum__nonpos" in Lean's
+       Mathlib (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    gsumle0 $p |- ( ph -> ( M gsum ( k e. A |-> X ) ) .<_ .0. ) $=
+      ( cmpt cgsu wcel cfn co eqid fmptd cv cmnd comnd omndmnd syl mndidcl cofr
+      adantr wbr wral ralrimiva eqidd ofrfval2 mpbird gsumle wceq gsumz syl2anc
+      breqtrd ) AFDBGQZRUAFDBHQZRUAZHEABCVCVDEFIJLMNADBGCVCOVCUBUCADBHCVDAHCSZD
+      UDBSAFUESZVFAFUFSVGLFUGUHZCFHIKUIUHUKZVDUBUCAVCVDEUJULGHEULZDBUMAVJDBPUNA
+      DBGHEVCVDTCCNOVIAVCUOAVDUOUPUQURAVGBTSVEHUSVHNBDFTHKUTVAVB $.
+  $}
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Rings

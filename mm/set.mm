@@ -359086,6 +359086,123 @@ $)
   $}
 
   ${
+    txntr.1 $e |- X = U. R $.
+    txntr.2 $e |- Y = U. S $.
+    $( The interior of a product of sets is the product of their interiors.
+       Compare ~ txcls .  Ported from theorem "interior__prod__eq" in Lean's
+       Mathlib (Mathlib.Topology.Constructions.SumProd).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    txntr $p |- ( ( ( R e. Top /\ S e. Top ) /\ ( A C_ X /\ B C_ Y ) ) -> (
+        ( int ` ( R tX S ) ) ` ( A X. B ) ) = ( ( ( int ` R ) ` A ) X. ( ( int
+        ` S ) ` B ) ) ) $=
+      ( wcel wss cxp cfv cin wceq sseqin2 sylib syl cdif syl2anc eqtrd ctop ctx
+      wa co cnt inxp incom simprl eqtrid simprr xpeq12d fveq2d cuni simpl txtop
+      xpss1 txuni sseqtrd xpss2 eqid ntrin syl3anc ccl ntrval2 difeq1d difeq12d
+      eqtr3d eqtr4d difxp1 fveq2i ctopon simpll toptopon simplr difss a1i txcls
+      ssid syl22anc clstop xpeq2d eqtr3id difeq2d eqtr4di xpeq1d difxp2 ineq12d
+      ntrss3 ) CUAIZDUAIZUCZAEJZBFJZUCZUCZABKZCDUBUDZUELZLZACUELLZFKZEBDUELLZKZ
+      MZWTXBKZWOWSAFKZWRLZEBKZWRLZMZXDWOXFXHMZWRLZWSXJWOXKWPWRWOXKAEMZFBMZKWPAF
+      EBUFWOXMAXNBWOXMEAMZAAEUGWOWLXOANWKWLWMUHZAEOPUIWOWMXNBNWKWLWMUJZBFOPUKUI
+      ULWOWQUAIZXFWQUMZJZXHXSJZXLXJNWOWKXRWKWNUNZCDUOQZWOXFEFKZXSWOWLXFYDJXPAEF
+      UPQWOWKYDXSNYBCDEFGHUQQZURZWOXHYDXSWOWMXHYDJXQBFEUSQYEURZXFXHWQXSXSUTZVAV
+      BVGWOXGXAXIXCWOXGEEARZCVCLZLZRZFKZXAWOXGYDYDXFRZWQVCLZLZRZYMWOXGXSXSXFRZY
+      OLZRZYQWOXRXTXGYTNYCYFXFWQXSYHVDSWOYDXSYPYSYEWOYNYRYOWOYDXSXFYEVEULVFVHWO
+      YQYDYKFKZRYMWOYPUUAYDWOYPYIFKZYOLZUUAUUBYNYOEAFVIVJWOUUCYKFDVCLZLZKZUUAWO
+      CEVKLIZDFVKLIZYIEJZFFJZUUCUUFNWOWIUUGWIWJWNVLZCEGVMPZWOWJUUHWIWJWNVNZDFHV
+      MPZUUIWOEAVOVPUUJWOFVRVPYIFCDEFVQVSWOUUEFYKWOWJUUEFNUUMDFHVTQWATWBWCEYKFV
+      IWDTWOWTYLFWOWIWLWTYLNUUKXPACEGVDSWEVHWOXIEFFBRZUUDLZRZKZXCWOXIYDYDXHRZYO
+      LZRZUURWOXIXSXSXHRZYOLZRZUVAWOXRYAXIUVDNYCYGXHWQXSYHVDSWOYDXSUUTUVCYEWOUU
+      SUVBYOWOYDXSXHYEVEULVFVHWOUVAYDEUUPKZRUURWOUUTUVEYDWOUUTEUUOKZYOLZUVEUVFU
+      USYOEFBWFVJWOUVGEYJLZUUPKZUVEWOUUGUUHEEJZUUOFJZUVGUVINUULUUNUVJWOEVRVPUVK
+      WOFBVOVPEUUOCDEFVQVSWOUVHEUUPWOWIUVHENUUKCEGVTQWETWBWCEFUUPWFWDTWOXBUUQEW
+      OWJWMXBUUQNUUMXQBDFHVDSWAVHWGTWOXDWTEMZFXBMZKXEWTFEXBUFWOUVLWTUVMXBWOUVLE
+      WTMZWTWTEUGWOWTEJZUVNWTNWOWIWLUVOUUKXPACEGWHSWTEOPUIWOXBFJZUVMXBNWOWJWMUV
+      PUUMXQBDFHWHSXBFOPUKUIT $.
+  $}
+
+  ${
+    txneib.1 $e |- X = U. R $.
+    txneib.2 $e |- Y = U. S $.
+    $( A product of sets is a neighborhood of a pair iff each factor is a
+       neighborhood of the corresponding coordinate.  Compare ~ neitx .  Ported
+       from theorem "prod__mem__nhds__iff" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    txneib $p |- ( ( ( R e. Top /\ S e. Top ) /\ ( A C_ X /\ B C_ Y ) /\ (
+        P e. X /\ Q e. Y ) ) -> ( ( A X. B ) e. ( ( nei ` ( R tX S ) ) ` { <. P
+        , Q >. } ) <-> ( A e. ( ( nei ` R ) ` { P } ) /\ B e. ( ( nei ` S ) ` {
+        Q } ) ) ) ) $=
+      ( ctop wcel wa wss cxp cnt cfv csn cnei wb w3a cop ctx co simp1 txtop syl
+      cuni simp2 xpss12 wceq txuni sseqtrd simp3l opelxpd eleqtrd eqid ntrelnei
+      simp3r syl3anc syl2anc eleq2d opelxp bitrdi simp1l simp2l simp1r anbi12d
+      txntr simp2r bitrd bitr3d ) EKLZFKLZMZAGNZBHNZMZCGLZDHLZMZUAZCDUBZABOZEFU
+      CUDZPQQZLZWDWCRWESQQLZACRESQQLZBDRFSQQLZMZWBWEKLZWDWEUHZNWCWMLWGWHTWBVOWL
+      VOVRWAUEZEFUFUGWBWDGHOZWMWBVRWDWONVOVRWAUIZAGBHUJUGWBVOWOWMUKWNEFGHIJULUG
+      ZUMWBWCWOWMWBCDGHVOVRVSVTUNZVOVRVSVTUSZUOWQUPWCWDWEWMWMUQURUTWBWGCAEPQQZL
+      ZDBFPQQZLZMZWKWBWGWCWTXBOZLXDWBWFXEWCWBVOVRWFXEUKWNWPABEFGHIJVIVAVBCDWTXB
+      VCVDWBXAWIXCWJWBVMVPVSXAWITVMVNVRWAVEVOVPVQWAVFWRCAEGIURUTWBVNVQVTXCWJTVM
+      VNVRWAVGVOVPVQWAVJWSDBFHJURUTVHVKVL $.
+  $}
+
+  ${
+    txdens.1 $e |- X = U. R $.
+    txdens.2 $e |- Y = U. S $.
+    $( The product of two dense sets is dense in the product topology.
+       Compare ~ txcls .  Ported from theorem "Dense.prod" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    txdens $p |- ( ( ( R e. Top /\ S e. Top ) /\ ( A C_ X /\ B C_ Y ) /\ (
+        ( ( cls ` R ) ` A ) = X /\ ( ( cls ` S ) ` B ) = Y ) ) -> ( ( cls ` ( R
+        tX S ) ) ` ( A X. B ) ) = ( X X. Y ) ) $=
+      ( ctop wcel wa wss ccl cfv wceq w3a cxp ctopon toptopon sylib simp2 txcls
+      ctx co simp1l simp1r jca syl2anc simp3l simp3r xpeq12d eqtrd ) CIJZDIJZKZ
+      AELBFLKZACMNNZEOZBDMNNZFOZKZPZABQCDUCUDMNNZUQUSQZEFQVBCERNJZDFRNJZKUPVCVD
+      OVBVEVFVBUMVEUMUNUPVAUECEGSTVBUNVFUMUNUPVAUFDFHSTUGUOUPVAUAABCDEFUBUHVBUQ
+      EUSFUOUPURUTUIUOUPURUTUJUKUL $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d x y G $.
+    $d x y J $.
+    $d x y K $.
+    $d x y L $.
+    $d x y M $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y ph $.
+    txmapcn.1 $e |- X = U. J $.
+    txmapcn.2 $e |- Y = U. K $.
+    txmapcn.3 $e |- ( ph -> F e. ( J Cn L ) ) $.
+    txmapcn.4 $e |- ( ph -> G e. ( K Cn M ) ) $.
+    $( Two continuous functions on the factors give a continuous function of
+       product topologies.  Compare ~ txhmeo .  Ported from theorem
+       "Continuous.prodMap" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    txmapcn $p |- ( ph -> ( x e. X , y e. Y |-> <. ( F ` x ) , ( G ` y ) >.
+        ) e. ( ( J tX K ) Cn ( L tX M ) ) ) $=
+      ( cv cfv ctop wcel ctopon ccn cntop1 syl toptopon sylib cnmpt1st cnmpt21f
+      co cnmpt2nd cnmpt2t ) ABCBPZDQCPZEQFGHIJKAFRSZFJTQSADFHUAUHSUMNDFHUBUCFJL
+      UDUEZAGRSZGKTQSAEGIUAUHSUOOEGIUBUCGKMUDUEZABCUKDFGFHJKUNUPABCFGJKUNUPUFNU
+      GABCULEFGGIJKUNUPABCFGJKUNUPUIOUGUJ $.
+  $}
+
+  ${
     $d y A $.  $d y J $.  $d y K $.  $d y R $.  $d y X $.
     imasnopn.1 $e |- X = U. J $.
     $( If a relation graph is open, then an image set of a singleton is also

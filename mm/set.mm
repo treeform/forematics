@@ -205806,6 +205806,50 @@ $)
       UEVF $.
   $}
 
+  ${
+    modeqdvdsb.a $e |- ( ph -> A e. ZZ ) $.
+    modeqdvdsb.b $e |- ( ph -> B e. ZZ ) $.
+    modeqdvdsb.n $e |- ( ph -> N e. NN ) $.
+    modeqdvdsb.e $e |- ( ph -> ( A mod N ) = ( B mod N ) ) $.
+    $( If two integers are congruent modulo a positive integer, then one is
+       divisible by it iff the other is.  Congruence form of ~ dvdssub2 .
+       Ported from theorem "Int.ModEq.dvd__iff" in Lean's Mathlib
+       (Mathlib.Data.Int.ModEq).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    modeqdvdsb $p |- ( ph -> ( N || A <-> N || B ) ) $=
+      ( cmo co cc0 wceq cdvds wbr eqeq1d wcel cz wb dvdsval3 syl2anc cn 3bitr4d
+      ) ABDIJZKLZCDIJZKLZDBMNZDCMNZAUCUEKHOADUAPZBQPUGUDRGEDBSTAUICQPUHUFRGFDCS
+      TUB $.
+  $}
+
+  ${
+    modeqlcm.a $e |- ( ph -> A e. ZZ ) $.
+    modeqlcm.b $e |- ( ph -> B e. ZZ ) $.
+    modeqlcm.m $e |- ( ph -> M e. NN ) $.
+    modeqlcm.n $e |- ( ph -> N e. NN ) $.
+    $( Two integers are congruent modulo each of two positive integers iff
+       they are congruent modulo their least common multiple.  Compare ~
+       coprmmodeq .  Ported from theorem
+       "Int.modEq__and__modEq__iff__modEq__lcm" in Lean's Mathlib
+       (Mathlib.Data.Int.ModEq).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    modeqlcm $p |- ( ph -> ( ( ( A mod M ) = ( B mod M ) /\ ( A mod N ) = (
+        B mod N ) ) <-> ( A mod ( M lcm N ) ) = ( B mod ( M lcm N ) ) ) ) $=
+      ( cmo co wceq wa cdvds wbr wcel cz wb syl3anc cc0 clcm cn moddvds anbi12d
+      cmin zsubcld nnzd lcmdvdsb bitrd wo wn jca nnne0d neanior lcmn0cl syl2anc
+      wne sylib bitr4d ) ABDJKCDJKLZBEJKCEJKLZMZDEUAKZBCUEKZNOZBVCJKCVCJKLZAVBD
+      VDNOZEVDNOZMZVEAUTVGVAVHADUBPBQPZCQPZUTVGRHFGBCDUCSAEUBPVJVKVAVHRIFGBCEUC
+      SUDAVDQPDQPZEQPZVIVERABCFGUFADHUGZAEIUGZVDDEUHSUIAVCUBPZVJVKVFVERAVLVMMDT
+      LETLUJUKZVPAVLVMVNVOULADTUQZETUQZMVQAVRVSADHUMAEIUMULDTETUNURDEUOUPFGBCVC
+      UCSUS $.
+  $}
+
   $( Cancellability of Congruences (see ProofWiki "Cancellability of
      Congruences, ~ https://proofwiki.org/wiki/Cancellability_of_Congruences ,
      10-Jul-2021):  Two products with a common factor are congruent modulo a

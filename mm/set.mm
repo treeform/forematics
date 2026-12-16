@@ -285161,6 +285161,356 @@ $)
       UEUFQAEBIBCEJMUGQUHZUIABCDFHICUJSZJUOUKKLOPUNULUM $.
   $}
 
+  ${
+    $d z B $.
+    $d z R $.
+    $d z X $.
+    $d z Y $.
+    $d z Z $.
+    $d z .0. $.
+    $d z .x. $.
+    domndvdsrcan.b $e |- B = ( Base ` R ) $.
+    domndvdsrcan.d $e |- .|| = ( ||r ` R ) $.
+    domndvdsrcan.t $e |- .x. = ( .r ` R ) $.
+    domndvdsrcan.z $e |- .0. = ( 0g ` R ) $.
+    $( In a domain, a nonzero right factor can be cancelled from a
+       divisibility.  Mathlib states it for commutative monoids; with left
+       multiples it holds in every domain.  Compare ~ domnrcanb .  Ported from
+       theorem "mul__dvd__mul__iff__right" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Divisibility).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    domndvdsrcan $p |- ( ( R e. Domn /\ X e. ( B \ { .0. } ) /\ ( Y e. B /\
+        Z e. B ) ) -> ( ( Y .x. X ) .|| ( Z .x. X ) <-> Y .|| Z ) ) $=
+      ( vz wcel wa co wceq wrex syl adantr cdomn csn cdif w3a cv simp1 domnring
+      wbr crg simpr simp3l simp2 eldifad eqeq1d ringcld simp3r domnrcanb bitr3d
+      ringassd rexbidva wb dvdsr2 3bitr4d ) CUANZEAGUBZUCNZFANZHANZOZUDZMUEZFED
+      PZDPZHEDPZQZMARZVKFDPZHQZMARZVLVNBUHZFHBUHZVJVOVRMAVJVKANZOZVQEDPZVNQVOVR
+      WCWDVMVNWCACDVKFEIKVJCUINZWBVJVDWEVDVFVIUFZCUGSZTZVJWBUJZVJVGWBVDVFVGVHUK
+      ZTZVJEANWBVJEAVEVDVFVIULZUMZTUSUNWCACDVQHGEILKWCACDVKFIKWHWIWKUOVJVHWBVDV
+      FVGVHUPTVJVFWBWLTVJVDWBWFTUQURUTVJVLANVTVPVAVJACDFEIKWGWJWMUOMABCDVLVNIJK
+      VBSVJVGWAVSVAWJMABCDFHIJKVBSVC $.
+  $}
+
+  ${
+    idomdvdsrcan.b $e |- B = ( Base ` R ) $.
+    idomdvdsrcan.d $e |- .|| = ( ||r ` R ) $.
+    idomdvdsrcan.t $e |- .x. = ( .r ` R ) $.
+    idomdvdsrcan.z $e |- .0. = ( 0g ` R ) $.
+    $( In an integral domain, a nonzero left factor can be cancelled from a
+       divisibility.  Compare ~ domndvdsrcan .  Ported from theorem
+       "mul__dvd__mul__iff__left" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Divisibility).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    idomdvdsrcan $p |- ( ( R e. IDomn /\ X e. ( B \ { .0. } ) /\ ( Y e. B
+        /\ Z e. B ) ) -> ( ( X .x. Y ) .|| ( X .x. Z ) <-> Y .|| Z ) ) $=
+      ( cidom wcel csn cdif wa co wbr crngcomd idomcringd eldifad simp3l simp3r
+      w3a simp1 simp2 breq12d cdomn idomdomd simp3 domndvdsrcan syl3anc bitrd
+      wb ) CMNZEAGOZPNZFANZHANZQZUEZEFDRZEHDRZBSFEDRZHEDRZBSZFHBSZVBVCVEVDVFBVB
+      ACDEFIKVBCUPURVAUFZUAZVBEAUQUPURVAUGZUBZUPURUSUTUCTVBACDEHIKVJVLUPURUSUTU
+      DTUHVBCUINURVAVGVHUOVBCVIUJVKUPURVAUKABCDEFGHIJKLULUMUN $.
+  $}
+
+  ${
+    dvdsrsubiff.b $e |- B = ( Base ` R ) $.
+    dvdsrsubiff.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrsubiff.m $e |- .- = ( -g ` R ) $.
+    $( If an element divides ` ( Y .- Z ) ` , it divides ` Y ` iff it
+       divides ` Z ` .  Compare ~ dvdsrsubr .  Ported from theorem
+       "dvd__iff__dvd__of__dvd__sub" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrsubiff $p |- ( ( R e. Ring /\ ( Y e. B /\ Z e. B ) /\ X .|| ( Y .-
+        Z ) ) -> ( X .|| Y <-> X .|| Z ) ) $=
+      ( crg wcel wa co wbr w3a cplusg cfv cgrp syl3anc wceq simp1 simp2l simp2r
+      ringgrpd eqid grpnpcan breq2d wb simp3 dvdsraddr bitr3d ) CKLZFALZGALZMZE
+      FGDNZBOZPZEUQGCQRZNZBOZEFBOEGBOZUSVAFEBUSCSLUNUOVAFUAUSCUMUPURUBZUEUMUNUO
+      URUCUMUNUOURUDZAUTCDFGHUTUFZJUGTUHUSUMURUOVBVCUIVDUMUPURUJVEABUTCEUQGHIVF
+      UKTUL $.
+  $}
+
+  ${
+    dvdsrmulr.b $e |- B = ( Base ` R ) $.
+    dvdsrmulr.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrmulr.t $e |- .x. = ( .r ` R ) $.
+    $( In a commutative ring, an element divides its products with other
+       elements on the right.  Compare ~ dvdsrmul .  Ported from theorem
+       "dvd__mul__right" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrmulr $p |- ( ( R e. CRing /\ X e. B /\ Y e. B ) -> X .|| ( X .x. Y
+        ) ) $=
+      ( ccrg wcel w3a co wbr simp2 simp3 dvdsrmul syl2anc simp1 crngcomd
+      breqtrrd ) CJKZEAKZFAKZLZEFEDMZEFDMBUEUCUDEUFBNUBUCUDOZUBUCUDPZABCDEFGHIQ
+      RUEACDEFGIUBUCUDSUGUHTUA $.
+  $}
+
+  ${
+    dvdsrmulr2.b $e |- B = ( Base ` R ) $.
+    dvdsrmulr2.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrmulr2.t $e |- .x. = ( .r ` R ) $.
+    $( In a commutative ring, an element divides every right multiple of an
+       element it divides.  Compare ~ dvdsrmull .  Ported from theorem
+       "dvd__mul__of__dvd__left" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrmulr2 $p |- ( ( R e. CRing /\ Z e. B /\ X .|| Y ) -> X .|| ( Y .x.
+        Z ) ) $=
+      ( ccrg wcel wbr w3a co crg simp1 crngringd simp2 simp3 dvdsrmull dvdsrcl2
+      syl3anc syl2anc crngcomd breqtrrd ) CKLZGALZEFBMZNZEGFDOZFGDOBUJCPLZUHUIE
+      UKBMUJCUGUHUIQZRZUGUHUISZUGUHUITZABCDEFGHIJUAUCUJACDFGHJUMUJULUIFALUNUPAB
+      CEFHIUBUDUOUEUF $.
+  $}
+
+  ${
+    dvdsrfacl.b $e |- B = ( Base ` R ) $.
+    dvdsrfacl.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrfacl.t $e |- .x. = ( .r ` R ) $.
+    $( In a commutative ring, if a product divides an element, so does its
+       left factor.  Compare ~ dvdsrfacr .  Ported from theorem
+       "dvd__of__mul__right__dvd" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrfacl $p |- ( ( ( R e. CRing /\ X e. B /\ Y e. B ) /\ ( X .x. Y )
+        .|| Z ) -> X .|| Z ) $=
+      ( ccrg wcel w3a co wbr wa crg simpl1 crngringd simpl2 3jca simpr crngcomd
+      simpl3 breq1d mpbid dvdsrfacr syl2anc ) CKLZEALZFALZMZEFDNZGBOZPZCQLZUJUK
+      MFEDNZGBOZEGBOUOUPUJUKUOCUIUJUKUNRZSUIUJUKUNTZUIUJUKUNUDZUAUOUNURULUNUBUO
+      UMUQGBUOACDEFHJUSUTVAUCUEUFABCDEFGHIJUGUH $.
+  $}
+
+  ${
+    dvdsrmul2.b $e |- B = ( Base ` R ) $.
+    dvdsrmul2.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrmul2.t $e |- .x. = ( .r ` R ) $.
+    $( In a commutative ring, divisibility is preserved by multiplying both
+       sides on the left.  Compare ~ dvdsrmul1 .  Ported from theorem
+       "mul__dvd__mul__left" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrmul2 $p |- ( ( R e. CRing /\ X e. B /\ Y .|| Z ) -> ( X .x. Y )
+        .|| ( X .x. Z ) ) $=
+      ( ccrg wcel wbr w3a co crg simp1 crngringd simp2 crngcomd simp3 dvdsrmul1
+      syl3anc dvdsrcl syl dvdsrcl2 syl2anc breq12d mpbird ) CKLZEALZFGBMZNZEFDO
+      ZEGDOZBMFEDOZGEDOZBMZUMCPLZUKULURUMCUJUKULQZRZUJUKULSZUJUKULUAZABCDFGEHIJ
+      UBUCUMUNUPUOUQBUMACDEFHJUTVBUMULFALVCABCFGHIUDUETUMACDEGHJUTVBUMUSULGALVA
+      VCABCFGHIUFUGTUHUI $.
+  $}
+
+  ${
+    dvdsrmulunitr.b $e |- B = ( Base ` R ) $.
+    dvdsrmulunitr.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrmulunitr.t $e |- .x. = ( .r ` R ) $.
+    dvdsrmulunitr.u $e |- U = ( Unit ` R ) $.
+    $( In a commutative ring, an element divides a right associate of
+       another element iff it divides that element.  Compare ~ dvdsrmulunit .
+       Ported from theorem "IsUnit.dvd__mul__right" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Units).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrmulunitr $p |- ( ( R e. CRing /\ X e. U /\ Y e. B ) -> ( Z .|| ( Y
+        .x. X ) <-> Z .|| Y ) ) $=
+      ( ccrg wcel w3a co wbr simp1 simp3 simp2 unitcl crngcomd breq2d crngringd
+      syl crg wb dvdsrmulunit syl3anc bitrd ) CMNZFENZGANZOZHGFDPZBQHFGDPZBQZHG
+      BQZUNUOUPHBUNACDGFIKUKULUMRZUKULUMSZUNULFANUKULUMTZACEFILUAUEUBUCUNCUFNUL
+      UMUQURUGUNCUSUDVAUTABCDEFGHIJKLUHUIUJ $.
+  $}
+
+  ${
+    dvdsrunitmulr.b $e |- B = ( Base ` R ) $.
+    dvdsrunitmulr.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrunitmulr.t $e |- .x. = ( .r ` R ) $.
+    dvdsrunitmulr.u $e |- U = ( Unit ` R ) $.
+    $( In a commutative ring, a right associate of an element divides
+       another element iff that element does.  Compare ~ unitmuldvdsr .  Ported
+       from theorem "IsUnit.mul__right__dvd" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Units).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrunitmulr $p |- ( ( R e. CRing /\ X e. U /\ Y e. B ) -> ( ( Y .x. X
+        ) .|| Z <-> Y .|| Z ) ) $=
+      ( ccrg wcel w3a co wbr simp1 simp3 simp2 unitcl crngcomd breq1d crngringd
+      syl crg wb unitmuldvdsr syl3anc bitrd ) CMNZFENZGANZOZGFDPZHBQFGDPZHBQZGH
+      BQZUNUOUPHBUNACDGFIKUKULUMRZUKULUMSZUNULFANUKULUMTZACEFILUAUEUBUCUNCUFNUL
+      UMUQURUGUNCUSUDVAUTABCDEFGHIJKLUHUIUJ $.
+  $}
+
+  ${
+    dvdsrexp.b $e |- B = ( Base ` R ) $.
+    dvdsrexp.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrexp.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( An element dividing ` Y ` divides every positive power of ` Y ` .
+       Ported from theorem "dvd__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrexp $p |- ( ( R e. Ring /\ X .|| Y /\ N e. NN ) -> X .|| ( N .^ Y
+        ) ) $=
+      ( crg wcel wbr cn c1 co cfv eqid syl syl3anc w3a cmin cmulr cmgp cmnd cn0
+      simp1 ringmgp simp3 nnm1nn0 simp2 dvdsrcl2 syl2anc mgpbas mulgnn0cl caddc
+      dvdsrmull wceq mgpplusg mulgnn0p1 nncnd 1cnd npcand oveq1d eqtr3d breqtrd
+      ) CKLZFGBMZENLZUAZFEOUBPZGDPZGCUCQZPZEGDPZBVJVGVLALZVHFVNBMVGVHVIUGZVJCUD
+      QZUELZVKUFLZGALZVPVJVGVSVQCVRVRRZUHSZVJVIVTVGVHVIUIZEUJSZVJVGVHWAVQVGVHVI
+      UKZABCFGHIULUMZADVRVKGACVRWBHUNZJUOTWFABCVMFGVLHIVMRZUQTVJVKOUPPZGDPZVNVO
+      VJVSVTWAWKVNURWCWEWGAVMDVRVKGWHJCVMVRWBWIUSUTTVJWJEGDVJEOVJEWDVAVJVBVCVDV
+      EVF $.
+  $}
+
+  ${
+    dvdsrexpself.b $e |- B = ( Base ` R ) $.
+    dvdsrexpself.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrexpself.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( An element divides each of its positive powers.  Ported from theorem
+       "dvd__pow__self" in Lean's Mathlib (Mathlib.Algebra.Divisibility.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrexpself $p |- ( ( R e. Ring /\ X e. B /\ N e. NN ) -> X .|| ( N .^
+        X ) ) $=
+      ( crg wcel cn w3a wbr co simp1 simp2 dvdsrid syl2anc simp3 dvdsrexp
+      syl3anc ) CJKZFAKZELKZMZUCFFBNZUEFEFDOBNUCUDUEPZUFUCUDUGUHUCUDUEQABCFGHRS
+      UCUDUETABCDEFFGHIUAUB $.
+  $}
+
+  ${
+    dvdsrexple.b $e |- B = ( Base ` R ) $.
+    dvdsrexple.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrexple.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( A power of an element divides every higher power of it.  Ported from
+       theorem "pow__dvd__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrexple $p |- ( ( R e. Ring /\ X e. B /\ ( M e. NN0 /\ N e. NN0 /\ M
+        <_ N ) ) -> ( M .^ X ) .|| ( N .^ X ) ) $=
+      ( wcel cn0 wbr w3a co cfv eqid mulgnn0cl syl3anc syl2anc cmin cmulr simp1
+      crg cle cmgp cmnd ringmgp syl simp31 simp2 mgpbas simp33 wb simp32 nn0sub
+      mpbid dvdsrmul caddc wceq mgpplusg mulgnn0dir nn0cnd npcand oveq1d eqtr3d
+      syl13anc breqtrd ) CUDKZGAKZELKZFLKZEFUEMZNZNZEGDOZFEUAOZGDOZVPCUBPZOZFGD
+      OZBVOVPAKZVRAKZVPVTBMVOCUFPZUGKZVKVJWBVOVIWEVIVJVNUCCWDWDQZUHUIZVIVJVKVLV
+      MUJZVIVJVNUKZADWDEGACWDWFHULZJRSVOWEVQLKZVJWCWGVOVMWKVIVJVKVLVMUMVOVKVLVM
+      WKUNWHVIVJVKVLVMUOZEFUPTUQZWIADWDVQGWJJRSABCVSVPVRHIVSQZURTVOVQEUSOZGDOZV
+      TWAVOWEWKVKVJWPVTUTWGWMWHWIAVSDWDVQEGWJJCVSWDWFWNVAVBVGVOWOFGDVOFEVOFWLVC
+      VOEWHVCVDVEVFVH $.
+  $}
+
+  ${
+    $d z B $.
+    $d z R $.
+    $d z X $.
+    $d z Y $.
+    $d z N $.
+    $d z .|| $.
+    $d z .^ $.
+    dvdsrexp2.b $e |- B = ( Base ` R ) $.
+    dvdsrexp2.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrexp2.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( In a commutative ring, divisibility is preserved by taking the same
+       power of both sides.  Ported from theorem "pow__dvd__pow__of__dvd" in
+       Lean's Mathlib (Mathlib.Algebra.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrexp2 $p |- ( ( R e. CRing /\ X .|| Y /\ N e. NN0 ) -> ( N .^ X )
+        .|| ( N .^ Y ) ) $=
+      ( vz wcel wbr cfv co wceq syl eqid adantr mulgnn0cl ccrg cn0 w3a cv cmulr
+      wrex simp2 wb dvdsrcl dvdsr2 mpbid wa wi cmgp cmnd simp1 crngring ringmgp
+      crg simp3 mgpbas syl3anc dvdsrmul syl2anc ccmn crngmgp mgpplusg mulgnn0di
+      simpr syl13anc breqtrrd oveq2 breq2d biimpcd rexlimdva mpd ) CUALZFGBMZEU
+      BLZUCZKUDZFCUENZOZGPZKAUFZEFDOZEGDOZBMZVTVRWEVQVRVSUGZVTFALZVRWEUHVTVRWJW
+      IABCFGHIUIQZKABCWBFGHIWBRZUJQUKVTWDWHKAVTWAALZULZWFEWCDOZBMZWDWHUMWNWFEWA
+      DOZWFWBOZWOBWNWFALZWQALZWFWRBMWNCUNNZUOLZVSWJWSWNCUSLZXBVTXCWMVTVQXCVQVRV
+      SUPZCUQQSCXAXARZURQZVTVSWMVQVRVSUTSZVTWJWMWKSZADXAEFACXAXEHVAZJTVBWNXBVSW
+      MWTXFXGVTWMVIZADXAEWAXIJTVBABCWBWFWQHIWLVCVDWNXAVELZVSWMWJWOWRPWNVQXKVTVQ
+      WMXDSCXAXEVFQXGXJXHAWBDXAEWAFXIJCWBXAXEWLVGVHVJVKWDWPWHWDWOWGWFBWCGEDVLVM
+      VNQVOVP $.
+  $}
+
+  ${
+    idomdvdsrunit.b $e |- B = ( Base ` R ) $.
+    idomdvdsrunit.d $e |- .|| = ( ||r ` R ) $.
+    idomdvdsrunit.t $e |- .x. = ( .r ` R ) $.
+    idomdvdsrunit.z $e |- .0. = ( 0g ` R ) $.
+    idomdvdsrunit.u $e |- U = ( Unit ` R ) $.
+    $( In an integral domain, the product of a nonzero element and ` Y `
+       divides that element iff ` Y ` is a unit.  Ported from theorem
+       "mul__dvd__left__iff__isUnit" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Divisibility).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    idomdvdsrunit $p |- ( ( R e. IDomn /\ X e. ( B \ { .0. } ) /\ Y e. B )
+        -> ( ( X .x. Y ) .|| X <-> Y e. U ) ) $=
+      ( cidom wcel csn cdif co wbr wb w3a cur cfv simp1 idomringd simp2 eldifad
+      eqid ringridmd breq2d wa simp3 ringidcld idomdvdsrcan syl3anc bitr3d ccrg
+      jca idomcringd crngunit syl bitr4d ) CNOZFAHPZQOZGAOZUAZFGDRZFBSZGCUBUCZB
+      SZGEOZVGVHFVJDRZBSZVIVKVGVMFVHBVGACDVJFIKVJUHZVGCVCVEVFUDZUEZVGFAVDVCVEVF
+      UFZUGUIUJVGVCVEVFVJAOZUKVNVKTVPVRVGVFVSVCVEVFULVGACVJIVOVQUMURABCDFGHVJIJ
+      KLUNUOUPVGCUQOVLVKTVGCVPUSBCEVJGMVOJUTVAVB $.
+  $}
+
+  ${
+    idomdvdsrunit2.b $e |- B = ( Base ` R ) $.
+    idomdvdsrunit2.d $e |- .|| = ( ||r ` R ) $.
+    idomdvdsrunit2.t $e |- .x. = ( .r ` R ) $.
+    idomdvdsrunit2.z $e |- .0. = ( 0g ` R ) $.
+    idomdvdsrunit2.u $e |- U = ( Unit ` R ) $.
+    $( In an integral domain, the product of ` Y ` and a nonzero element
+       divides that element iff ` Y ` is a unit.  Ported from theorem
+       "mul__dvd__right__iff__isUnit" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Divisibility).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    idomdvdsrunit2 $p |- ( ( R e. IDomn /\ X e. ( B \ { .0. } ) /\ Y e. B )
+        -> ( ( Y .x. X ) .|| X <-> Y e. U ) ) $=
+      ( cidom wcel csn cdif co wbr wb w3a cur cfv simp1 idomringd simp2 eldifad
+      eqid ringlidmd breq2d cdomn idomdomd simp3 ringidcld domndvdsrcan syl3anc
+      wa jca bitr3d ccrg idomcringd crngunit syl bitr4d ) CNOZFAHPZQOZGAOZUAZGF
+      DRZFBSZGCUBUCZBSZGEOZVIVJVLFDRZBSZVKVMVIVOFVJBVIACDVLFIKVLUHZVICVEVGVHUDZ
+      UEZVIFAVFVEVGVHUFZUGUIUJVICUKOVGVHVLAOZUQVPVMTVICVRULVTVIVHWAVEVGVHUMVIAC
+      VLIVQVSUNURABCDFGHVLIJKLUOUPUSVICUTOVNVMTVICVRVABCEVLGMVQJVBVCVD $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

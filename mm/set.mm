@@ -202396,6 +202396,143 @@ $)
   $}
 
   ${
+    $d x y A $.
+    $d x y K $.
+    $( A rising factorial is a falling factorial of the same length that
+       starts at its top factor.  The proof is by induction, see ~ nn0indd .
+       Compare ~ risefallfac and ~ fallfacp1p1 .  Ported from theorem
+       "add__descFactorial__eq__ascFactorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fallfacrisefac $p |- ( ( A e. CC /\ K e. NN0 ) -> ( ( A + K ) FallFac K
+        ) = ( ( A + 1 ) RiseFac K ) ) $=
+      ( vx vy cc wcel caddc co cfallfac c1 crisefac wceq cc0 id oveq12d eqeq12d
+      oveq2d eqtrd addcld cmul addridd oveq1d fallfac0 1cnd risefac0 syl eqtr4d
+      cv cn0 simpll simplr nn0cnd addassd fallfacp1p1 syl2anc risefaccl mulcomd
+      wa simpr add32d risefacp1d eqtr3d nn0indd ) AEFZACUHZGHZVEIHZAJGHZVEKHZLA
+      MGHZMIHZVHMKHZLADUHZGHZVMIHZVHVMKHZLZAVMJGHZGHZVRIHZVHVRKHZLABGHZBIHZVHBK
+      HZLCDBVEMLZVGVKVIVLWEVFVJVEMIWEVEMAGWENZQWFOWEVEMVHKWFQPVEVMLZVGVOVIVPWGV
+      FVNVEVMIWGVEVMAGWGNZQWHOWGVEVMVHKWHQPVEVRLZVGVTVIWAWIVFVSVEVRIWIVEVRAGWIN
+      ZQWJOWIVEVRVHKWJQPVEBLZVGWCVIWDWKVFWBVEBIWKVEBAGWKNZQWLOWKVEBVHKWLQPVDVKJ
+      VLVDVKAMIHJVDVJAMIVDAVDNZUAUBAUCRVDVHEFZVLJLVDAJWMVDUDSVHUEUFUGVDVMUIFZUR
+      ZVQURZVNJGHZVRIHZVTWAWQWRVSVRIWQAVMJVDWOVQUJZWQVMVDWOVQUKZULZWQUDZUMUBWQW
+      SVPVHVMGHZTHZWAWQWSVPWRTHZXEWQWSWRVPTHZXFWQWSWRVOTHZXGWQVNEFWOWSXHLWQAVMW
+      TXBSZXAVNVMUNUOWQVOVPWRTWPVQUSQRWQWRVPWQVNJXIXCSWQWNWOVPEFWQAJWTXCSZXAVHV
+      MUPUOUQRWQWRXDVPTWQAVMJWTXBXCUTQRWQVHVMXJXAVAUGVBVC $.
+  $}
+
+  ${
+    $( A rising factorial of a positive integer is a factorial times a
+       binomial coefficient.  Compare ~ fallfacbc and ~ facrisefac .  Ported
+       from theorem "ascFactorial__eq__factorial__mul__choose" in Lean's
+       Mathlib (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    risefacbc $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( N + 1 ) RiseFac K ) =
+        ( ( ! ` K ) x. ( ( N + K ) _C K ) ) ) $=
+      ( cn0 wcel wa caddc co cfallfac c1 crisefac cfa cfv cbc cmul simpl nn0cnd
+      cc wceq simpr syl2anc fallfacrisefac nn0addcld fallfacbc eqtr3d ) BCDZACD
+      ZEZBAFGZAHGZBIFGAJGZAKLUHAMGNGZUGBQDUFUIUJRUGBUEUFOZPUEUFSZBAUATUGUHCDUFU
+      IUKRUGBAULUMUBUMAUHUCTUD $.
+  $}
+
+  ${
+    $( The factorial of ` K ` divides every rising factorial of length ` K `
+       of a nonnegative integer.  Compare ~ facdvdsfallfac and ~ risefacbc .
+       Ported from theorem "factorial__dvd__ascFactorial" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    facdvdsrisefac $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ! ` K ) || ( N
+        RiseFac K ) ) $=
+      ( cn0 wcel wa crisefac co cdvds wbr cc0 wceq c1 caddc simplr faccld nn0zd
+      cmul cz syl2anc cfallfac cn cfa cfv cmin cbc nnzd simpr nnm1nn0 nn0addcld
+      bccl dvdsmul1 risefacbc nncnd 1cnd npcand oveq1d eqtr3d breqtrd cneg cexp
+      syl 0zd zfallfaccl m1expcl zmulcld a1i facdvdsfallfac dvdsmul2 dvdstrd cc
+      0nn0 0cnd risefallfac neg0 oveq1i oveq2i eqtrd breqtrrd simpl elnn0 sylib
+      eqtrdi wo mpjaodan ) BCDZACDZEZBUADZAUBUCZBAFGZHIBJKZWGWHEZWIWIBLUDGZAMGZ
+      AUEGZQGZWJHWLWIRDWORDWIWPHIWLWIWLAWEWFWHNZOUFWLWOWLWNCDARDZWOCDWLWMAWLWHW
+      MCDZWGWHUGZBUHVAZWQUIWLAWQPAWNUJSPWIWOUKSWLWMLMGZAFGZWPWJWLWSWFXCWPKXAWQA
+      WMULSWLXBBAFWLBLWLBWTUMWLUNUOUPUQURWGWKEZWILUSAUTGZJATGZQGZWJHXDWIXFXGXDW
+      IXDAWEWFWKNZOUFXDJRDWFXFRDZXDVBXHJAVCSZXDXEXFXDWRXERDZXDAXHPAVDVAZXJVEXDJ
+      CDZWFWIXFHIXMXDVKVFXHAJVGSXDXKXIXFXGHIXLXJXEXFVHSVIXDWJJAFGZXGXDBJAFWGWKU
+      GUPXDXNXEJUSZATGZQGZXGXDJVJDWFXNXQKXDVLXHAJVMSXPXFXEQXOJATVNVOVPWBVQVRWGW
+      EWHWKWCWEWFVSBVTWAWD $.
+  $}
+
+  ${
+    $( A falling factorial of a nonnegative integer is positive exactly when
+       its length is at most the base.  Compare ~ fallfaceq0 .  Ported from
+       theorem "descFactorial__pos" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fallfacgt0 $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( 0 < ( N FallFac K )
+        <-> K <_ N ) ) $=
+      ( cn0 wcel wa cfallfac co cc0 cle wbr clt wceq cfa cfv cbc cmul fallfacbc
+      wn wb nn0red simpr faccld nnnn0d cz simpl nn0zd syl2anc nn0mulcld eqeltrd
+      bccl nn0le0eq0 syl fallfaceq0 bitrd notbid 0red ltnled lenltd 3bitr4d ) B
+      CDZACDZEZBAFGZHIJZRBAKJZRHVCKJABIJVBVDVEVBVDVCHLZVEVBVCCDVDVFSVBVCAMNZBAO
+      GZPGCABQVBVGVHVBVGVBAUTVAUAZUBUCVBUTAUDDVHCDUTVAUEZVBAVIUFABUJUGUHUIZVCUK
+      ULABUMUNUOVBHVCVBUPVBVCVKTUQVBABVBAVITVBBVJTURUS $.
+  $}
+
+  ${
+    $( A binomial coefficient times ` N + 1 ` , in terms of the next row.
+       Compare ~ bcp1n , which needs ` K <_ N ` and divides.  Ported from
+       theorem "choose__mul__succ__eq" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcmulp1 $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( N _C K ) x. ( N + 1 ) )
+        = ( ( ( N + 1 ) _C K ) x. ( ( N + 1 ) - K ) ) ) $=
+      ( cn0 wcel wa cbc co c1 caddc cmul cmin cz simpl simpr nn0zd bccl syl2anc
+      nn0cnd peano2nn0 syl mulcomd bcp1nkmul wceq bcp1kmul 3eqtrd ) BCDZACDZEZB
+      AFGZBHIGZJGUJUIJGUJAHIGZFGUKJGZUJAFGUJAKGJGZUHUIUJUHUIUHUFALDUICDUFUGMZUH
+      AUFUGNZOABPQRUHUJUHUFUJCDZUNBSTZRUAABUBUHUPUGULUMUCUQUOAUJUDQUE $.
+  $}
+
+  ${
+    $( Choosing ` K ` of ` N ` and then ` S ` of those ` K ` is choosing ` S
+       ` first and then the other ` K - S ` .  Mathlib needs no ` S <_ N ` ,
+       because its subtraction stops at 0.  Compare ~ bcfacmul and ~
+       fallfacmulsub .  Ported from theorem "choose__mul" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcmul $p |- ( ( S e. ( 0 ... K ) /\ S e. ( 0 ... N ) ) -> ( ( N _C K )
+        x. ( K _C S ) ) = ( ( N _C S ) x. ( ( N - S ) _C ( K - S ) ) ) ) $=
+      ( cc0 co wcel cbc cmul cfa cfv cn0 cz syl nn0zd bccl syl2anc nn0cnd eqtrd
+      wceq mulcomd cfz cmin simpl elfz3nn0 elfznn0 simpr mulcld fznn0sub faccld
+      wa nnne0d mulne0d cfallfac bcfacmul oveq1d fallfacbc eqtr4d fallfacmulsub
+      nncnd cc oveq12d eqtr3d mulassd mul32d mul4d 3eqtr3d mulcanad 3eqtr4d ) A
+      DBUAEFZADCUAEFZUJZBAGEZCBGEZHEZCAUBEZBAUBEZGEZCAGEZHEZVMVLHEVRVQHEVKVNVSA
+      IJZVPIJZHEZVKVLVMVKVLVKBKFZALFZVLKFVKVIWCVIVJUCZABUDMZVKAVKVIAKFZWEABUEMZ
+      NZABOPQZVKVMVKCKFZBLFVMKFVKVJWKVIVJUFZACUDMZVKBWFNBCOPQZUGZVKVQVRVKVQVKVO
+      KFZVPLFVQKFVKVJWPWLADCUHMZVKVPVKVIVPKFZWEADBUHMZNVPVOOPQZVKVRVKWKWDVRKFWM
+      WIACOPQZUGVKVTWAVKVTVKAWHUIZUSZVKWAVKVPWSUIZUSZUGZVKVTWAXCXEVKVTXBUKVKWAX
+      DUKULVKVLVTHEWAHEZVMHEZWAVQHEZVTVRHEZHEZWBVNHEZWBVSHEZVKXHCBUMEZXKVKXHBIJ
+      ZVMHEZXNVKXGXOVMHVKVIXGXOSWEABUNMUOVKWKWCXNXPSWMWFBCUPPUQVKVOVPUMEZCAUMEZ
+      HEZXNXKVKCUTFVIXSXNSVKCWMQWECABURPVKXQXIXRXJHVKWPWRXQXISWQWSVPVOUPPVKWKWG
+      XRXJSWMWHACUPPVAVBRVKXHVNWBHEZXLVKXHVLWBHEZVMHEXTVKXGYAVMHVKVLVTWAWJXCXEV
+      CUOVKVLWBVMWJXFWNVDRVKVNWBWOXFTRVKXKWAVTHEZVSHEXMVKWAVQVTVRXEWTXCXAVEVKYB
+      WBVSHVKWAVTXEXCTUORVFVGVKVMVLWNWJTVKVRVQXAWTTVH $.
+  $}
+
+  ${
     $d K m $.  $d M m $.  $d N m $.
     $( If an integer divides another integer, then it also divides any of its
        powers.  (Contributed by Scott Fenton, 7-Apr-2014.)  (Revised by Mario

@@ -246885,6 +246885,251 @@ $)
   $}
 
   ${
+    mhmaddeq0.b $e |- B = ( Base ` S ) $.
+    mhmaddeq0.p $e |- .+ = ( +g ` S ) $.
+    mhmaddeq0.q $e |- .+^ = ( +g ` T ) $.
+    mhmaddeq0.z $e |- .0. = ( 0g ` S ) $.
+    mhmaddeq0.y $e |- Z = ( 0g ` T ) $.
+    $( If two elements of a monoid add up to zero, so do their images under
+       a monoid homomorphism.  Ported from theorem "map__mul__eq__one" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Hom.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mhmaddeq0 $p |- ( ( F e. ( S MndHom T ) /\ X e. B /\ Y e. B ) -> ( ( X
+        .+ Y ) = .0. -> ( ( F ` X ) .+^ ( F ` Y ) ) = Z ) ) $=
+      ( co wcel wceq cfv adantr cmhm w3a wa mhmlin fveq2 adantl eqtr3d 3ad2ant1
+      mhm0 eqtrd ex ) FDEUAPQZGAQZHAQZUBZGHBPZIRZGFSHFSCPZJRUOUQUCZURIFSZJUSUPF
+      SZURUTUOVAURRUQABCDEFGHKLMUDTUQVAUTRUOUPIFUEUFUGUOUTJRZUQULUMVBUNDEFJINOU
+      IUHTUJUK $.
+  $}
+
+  ${
+    $d y z $.
+    $d y B $.
+    $d y C $.
+    $d y F $.
+    $d y S $.
+    $d y T $.
+    $d y X $.
+    $d y .+ $.
+    $d y .+^ $.
+    $d y .0. $.
+    $d y Z $.
+    $d z B $.
+    $d z C $.
+    $d z F $.
+    $d z S $.
+    $d z T $.
+    $d z X $.
+    $d z .+ $.
+    $d z .+^ $.
+    $d z .0. $.
+    $d z Z $.
+    mhmrinvex.b $e |- B = ( Base ` S ) $.
+    mhmrinvex.c $e |- C = ( Base ` T ) $.
+    mhmrinvex.p $e |- .+ = ( +g ` S ) $.
+    mhmrinvex.q $e |- .+^ = ( +g ` T ) $.
+    mhmrinvex.z $e |- .0. = ( 0g ` S ) $.
+    mhmrinvex.y $e |- Z = ( 0g ` T ) $.
+    $( If an element of a monoid has a right inverse, then so does its image
+       under a monoid homomorphism.  Ported from theorem
+       "map__exists__right__inv" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Hom.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mhmrinvex $p |- ( ( F e. ( S MndHom T ) /\ X e. B ) -> ( E. y e. B ( X
+        .+ y ) = .0. -> E. z e. C ( ( F ` X ) .+^ z ) = Z ) ) $=
+      ( co wcel cmhm wa cv wceq cfv wrex wf simplll syl simplr ffvelcdm syl2anc
+      wb oveq2 eqeq1d adantl simpr wi simpllr mhmaddeq0 syl3anc mpd rspcedvd ex
+      mhmf rexlimdva ) IGHUASTZJCTZUBZJAUCZESKUDZJIUEZBUCZFSZLUDZBDUFZACVIVJCTZ
+      UBZVKVPVRVKUBZVOVLVJIUEZFSZLUDZBVTDVSCDIUGZVQVTDTVSVGWCVGVHVQVKUHZCDGHIMN
+      VEUIVIVQVKUJZCDVJIUKULVMVTUDZVOWBUMVSWFVNWALVMVTVLFUNUOUPVSVKWBVRVKUQVSVG
+      VHVQVKWBURWDVGVHVQVKUSWECEFGHIJVJKLMOPQRUTVAVBVCVDVF $.
+  $}
+
+  ${
+    $d y z $.
+    $d y B $.
+    $d y C $.
+    $d y F $.
+    $d y S $.
+    $d y T $.
+    $d y X $.
+    $d y .+ $.
+    $d y .+^ $.
+    $d y .0. $.
+    $d y Z $.
+    $d z B $.
+    $d z C $.
+    $d z F $.
+    $d z S $.
+    $d z T $.
+    $d z X $.
+    $d z .+ $.
+    $d z .+^ $.
+    $d z .0. $.
+    $d z Z $.
+    mhmlinvex.b $e |- B = ( Base ` S ) $.
+    mhmlinvex.c $e |- C = ( Base ` T ) $.
+    mhmlinvex.p $e |- .+ = ( +g ` S ) $.
+    mhmlinvex.q $e |- .+^ = ( +g ` T ) $.
+    mhmlinvex.z $e |- .0. = ( 0g ` S ) $.
+    mhmlinvex.y $e |- Z = ( 0g ` T ) $.
+    $( If an element of a monoid has a left inverse, then so does its image
+       under a monoid homomorphism.  Ported from theorem
+       "map__exists__left__inv" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Hom.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mhmlinvex $p |- ( ( F e. ( S MndHom T ) /\ X e. B ) -> ( E. y e. B ( y
+        .+ X ) = .0. -> E. z e. C ( z .+^ ( F ` X ) ) = Z ) ) $=
+      ( co wcel cmhm wa cv wceq cfv wrex wf simplll syl simplr ffvelcdm syl2anc
+      wb oveq1 eqeq1d adantl simpr wi simpllr mhmaddeq0 syl3anc mpd rspcedvd ex
+      mhmf rexlimdva ) IGHUASTZJCTZUBZAUCZJESKUDZBUCZJIUEZFSZLUDZBDUFZACVIVJCTZ
+      UBZVKVPVRVKUBZVOVJIUEZVMFSZLUDZBVTDVSCDIUGZVQVTDTVSVGWCVGVHVQVKUHZCDGHIMN
+      VEUIVIVQVKUJZCDVJIUKULVLVTUDZVOWBUMVSWFVNWALVLVTVMFUNUOUPVSVKWBVRVKUQVSVG
+      VQVHVKWBURWDWEVGVHVQVKUSCEFGHIVJJKLMOPQRUTVAVBVCVDVF $.
+  $}
+
+  ${
+    mhmne0.z $e |- .0. = ( 0g ` S ) $.
+    mhmne0.y $e |- Z = ( 0g ` T ) $.
+    $( An element whose image under a monoid homomorphism is not zero is not
+       zero.  Contrapositive of ~ mhm0 .  Ported from theorem
+       "ne__one__of__map" in Lean's Mathlib (Mathlib.Algebra.Group.Hom.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mhmne0 $p |- ( F e. ( S MndHom T ) -> ( ( F ` X ) =/= Z -> X =/= .0. )
+        ) $=
+      ( cmhm co wcel cfv wceq fveq2 mhm0 sylan9eqr ex necon3d ) CABIJKZDEDCLZFS
+      DEMZTFMUASTECLFDECNABCFEGHOPQR $.
+  $}
+
+  ${
+    mhmf1eq0.b $e |- B = ( Base ` S ) $.
+    mhmf1eq0.z $e |- .0. = ( 0g ` S ) $.
+    mhmf1eq0.y $e |- Z = ( 0g ` T ) $.
+    $( An injective monoid homomorphism maps exactly zero to zero.
+       Generalizes ~ f1ghm0to0 to monoids.  Ported from theorem
+       "map__eq__one__iff" in Lean's Mathlib (Mathlib.Algebra.Group.Hom.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mhmf1eq0 $p |- ( ( F e. ( S MndHom T ) /\ F : B -1-1-> C /\ X e. B ) ->
+        ( ( F ` X ) = Z <-> X = .0. ) ) $=
+      ( cmhm co wcel wf1 w3a cfv wceq simp1 syl mhm0 eqeq2d wb simp2 simp3 cmnd
+      mhmrcl1 mndidcl f1fveq syl12anc bitr3d ) ECDLMNZABEOZFANZPZFEQZGEQZRZUPHR
+      FGRZUOUQHUPUOULUQHRULUMUNSZCDEHGJKUATUBUOUMUNGANZURUSUCULUMUNUDULUMUNUEUO
+      CUFNZVAUOULVBUTCDEUGTACGIJUHTABFGEUIUJUK $.
+  $}
+
+  ${
+    mhmf1ne0.b $e |- B = ( Base ` S ) $.
+    mhmf1ne0.z $e |- .0. = ( 0g ` S ) $.
+    mhmf1ne0.y $e |- Z = ( 0g ` T ) $.
+    $( An injective monoid homomorphism maps exactly the nonzero elements to
+       nonzero elements.  Negated form of ~ mhmf1eq0 .  Ported from theorem
+       "map__ne__one__iff" in Lean's Mathlib (Mathlib.Algebra.Group.Hom.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mhmf1ne0 $p |- ( ( F e. ( S MndHom T ) /\ F : B -1-1-> C /\ X e. B ) ->
+        ( ( F ` X ) =/= Z <-> X =/= .0. ) ) $=
+      ( cmhm co wcel wf1 w3a cfv mhmf1eq0 necon3bid ) ECDLMNABEOFANPFEQHFGABCDE
+      FGHIJKRS $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x F $.
+    $d x N $.
+    $d x R $.
+    $d x S $.
+    $d x .0. $.
+    ghmf1b.a $e |- A = ( Base ` R ) $.
+    ghmf1b.b $e |- B = ( Base ` S ) $.
+    ghmf1b.n $e |- N = ( 0g ` R ) $.
+    ghmf1b.o $e |- .0. = ( 0g ` S ) $.
+    $( A group homomorphism is one-to-one iff exactly the zero maps to zero.
+       Biconditional form of ~ ghmf1 .  Ported from theorem
+       "injective__iff__map__eq__one'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Hom.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmf1b $p |- ( F e. ( R GrpHom S ) -> ( F : A -1-1-> B <-> A. x e. A (
+        ( F ` x ) = .0. <-> x = N ) ) ) $=
+      ( cghm co wcel wf1 cv cfv wceq wral wb wa f1ghm0to0 3expa ralrimiva ex wi
+      biimp ralimi ghmf1 biimprd syl5 impbid ) FDEMNOZBCFPZAQZFRHSZUPGSZUAZABTZ
+      UNUOUTUNUOUBUSABUNUOUPBOUSBCDEFGUPHIJKLUCUDUEUFUTUQURUGZABTZUNUOUSVAABUQU
+      RUHUIUNUOVBABCDEFGHIJKLUJUKULUM $.
+  $}
+
+  ${
+    ghmeqker2.b $e |- B = ( Base ` S ) $.
+    ghmeqker2.z $e |- .0. = ( 0g ` T ) $.
+    ghmeqker2.k $e |- K = ( `' F " { .0. } ) $.
+    ghmeqker2.p $e |- .+ = ( +g ` S ) $.
+    ghmeqker2.i $e |- I = ( invg ` S ) $.
+    $( Two source points map to the same destination point under a group
+       homomorphism iff the inverse of the second plus the first belongs to the
+       kernel.  Variant of ~ ghmeqker .  Ported from theorem
+       "MonoidHom.eq__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Ker).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmeqker2 $p |- ( ( F e. ( S GrpHom T ) /\ U e. B /\ V e. B ) -> ( ( F
+        ` U ) = ( F ` V ) <-> ( ( I ` V ) .+ U ) e. K ) ) $=
+      ( co wcel cfv wceq syl2anc cghm w3a csg eqid simp2 simp3 grpsubval eleq1d
+      ghmeqker cnsg wb simp1 ccnv csn cima ghmker eqeltrid syl ghmgrp1 grpinvcl
+      cgrp nsgbi syl3anc 3bitrd ) FCDUAPQZEAQZIAQZUBZEFRIFRSEICUCRZPZHQEIGRZBPZ
+      HQZVKEBPHQZACDEFHVIIJKLMVIUDZUIVHVJVLHVHVFVGVJVLSVEVFVGUEZVEVFVGUFZABCGVI
+      EIKNOVOUGTUHVHHCUJRZQZVFVKAQZVMVNUKVHVEVSVEVFVGULZVEHFUMJUNUOVRMCDFJLUPUQ
+      URVPVHCVAQZVGVTVHVEWBWACDFUSURVQACGIKOUTTEVKBHCAKNVBVCVD $.
+  $}
+
+  ${
+    ghmaddinv.x $e |- X = ( Base ` S ) $.
+    ghmaddinv.a $e |- .+ = ( +g ` S ) $.
+    ghmaddinv.b $e |- .+^ = ( +g ` T ) $.
+    ghmaddinv.y $e |- M = ( invg ` S ) $.
+    ghmaddinv.z $e |- N = ( invg ` T ) $.
+    $( A group homomorphism maps a sum with an inverse to the sum with the
+       inverse of the image.  Compare ~ ghmsub .  Ported from theorem
+       "map__mul__inv" in Lean's Mathlib (Mathlib.Algebra.Group.Hom.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmaddinv $p |- ( ( F e. ( S GrpHom T ) /\ U e. X /\ V e. X ) -> ( F `
+        ( U .+ ( M ` V ) ) ) = ( ( F ` U ) .+^ ( N ` ( F ` V ) ) ) ) $=
+      ( co wcel cfv wceq syl2anc cghm w3a simp1 simp2 cgrp ghmgrp1 syl grpinvcl
+      simp3 ghmlin syl3anc ghminv oveq2d eqtrd ) FCDUAPQZEJQZIJQZUBZEIGRZAPFRZE
+      FRZUSFRZBPZVAIFRHRZBPURUOUPUSJQZUTVCSUOUPUQUCZUOUPUQUDURCUEQZUQVEURUOVGVF
+      CDFUFUGUOUPUQUIZJCGIKNUHTABCDEFUSJKLMUJUKURVBVDVABURUOUQVBVDSVFVHJCDFGHIK
+      NOULTUMUN $.
+  $}
+
+  ${
     $d x y F $.  $d x y S $.  $d x y T $.  $d x y X $.  $d x y Y $.
     ghmf1o.x $e |- X = ( Base ` S ) $.
     ghmf1o.y $e |- Y = ( Base ` T ) $.

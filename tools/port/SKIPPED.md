@@ -124,6 +124,41 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `one_div_mul_one_div`, `one_div_mul_eq_div`, `div_mul_eq_div_mul_one_div` | open | Easy with `grpinvval2`. |
 | `const_div_involutive` | open | Function-level; skipped. |
 
+## Subgroups (`Mathlib.Algebra.Group.Subgroup.Defs`, `Subgroup.Basic`, `Submonoid.Defs`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Subgroup.mul_mem`, `Subgroup.inv_mem`, `div_mem`, `Subgroup.one_mem`, `zpow_mem`, `pow_mem` | exists | `subgcl`, `subginvcl`, `subgsubcl`, `subg0cl`, `subgmulgcl`, `submmulgcl` |
+| `Subgroup.inv_mem_iff`, `Subgroup.mul_mem_cancel_left/right`, `Subgroup.div_mem_comm_iff`, `Subgroup.exists_inv_mem_iff_exists_mem` | covered | Protected duplicates of the root lemmas ported as `subginvclb`, `subgaddclb1`, `subgaddclb2`, `subgsubcomb`, `subgrexinv`. |
+| `Subgroup.Normal.mem_comm_iff` | exists | `nsgbi` |
+| `Subgroup.Normal.mem_comm` | reverse | One direction of `nsgbi`. |
+| `mem_normalizer_iff'`, `mem_set_normalizer_iff'` | exists | `elnmz` |
+| `mem_normalizer_iff`, `mem_normalizer_iff''`, `mem_set_normalizer_iff`, `mem_set_normalizer_iff''` | open | Conjugation forms of `elnmz`; need a change of bound variable inside the quantifier. |
+| `inv_mem_of_notMem`, `mem_of_inv_notMem` | blocked | No such class in set.mm. |
+| `Set.injOn_iff_map_eq_one` | open | Injectivity on a subgroup; needs a restriction and a longer proof. |
+| `mem_eqLocusM` | exists | Generic `fndmin`. |
+| possible overlap | check | The mathbox theorem `nelsubgcld` is the contrapositive of one direction of the ported `subgaddclb2`. |
+
+## Monoid and group homomorphisms (`Mathlib.Algebra.Group.Hom.Defs`, `Hom.Basic`, `Subgroup.Ker`)
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `map_one`, `map_mul`, `map_pow` | exists | `mhm0`/`ghmid`, `mhmlin`/`ghmlin`, `mhmmulg` |
+| `map_inv`, `map_div`, `map_zpow` | exists | `ghminv`, `ghmsub`, `ghmmulg` |
+| `injective_iff_map_eq_one`, `ker_eq_bot_iff` | exists | `ghmf1`, `kerf1ghm` |
+| `map_eq_one_iff` for groups | exists | `f1ghm0to0`; the monoid version was ported as `mhmf1eq0`. |
+| `div_mem_ker_iff` | reverse | Of `ghmeqker`. |
+| `MonoidHom.comp_apply`, `coe_comp`, `comp_assoc`, `comp_id`, `id_comp` | exists | Generic function lemmas (`fvco3`, `coass`); `mhmco`, `ghmco` give closure. |
+| `map_comp_mul` | exists | `mhmvlin` |
+| `map_comp_inv`, `map_comp_div`, `map_comp_pow`, `map_comp_zpow`, `map_comp_mul_inv` | open | Pointwise forms with `oF`; low value. |
+| `map_div'`, `map_zpow'`, `map_comp_div'`, `map_comp_zpow'` | not applicable | Variants for a class set.mm does not have. |
+| `MonoidHom.mem_ker`, `Subgroup.mem_comap`, `mem_map`, `mem_map_of_mem`, `mem_map_iff_mem` | exists | Generic preimage and image lemmas (`fvimacnv`, `elsn`, `fnfvima`, `f1elima`). |
+| `MonoidHom.mul_comp`, `comp_mul`, `inv_comp`, `comp_inv`, `div_comp`, `comp_div` | open | Pointwise sums of homomorphisms; `ghmplusg` exists for abelian targets. |
+| `Function.Injective.isMulTorsionFree`, `hasUniqueRoots`, `Function.Surjective.isMulCommutative` | blocked | No such predicates in set.mm. |
+| `iterate_map_*` | blocked | No iteration notation in that section. |
+| `ext`, `coe_mk`, `toFun_eq_coe`, `copy_*`, `cancel_left/right` and other bundling lemmas | not applicable | Facts about Lean's bundled structures. |
+| `range_eq_top`, `map_bot`, `comap_top`, `map_le_iff_le_comap` and other lattice-of-subgroups lemmas | open | Possible with `ran F`, images and preimages; not attempted. |
+
 ## Monoids and group multiples (`Mathlib.Algebra.Group.Basic`, `Mathlib.Algebra.Group.Monoid`)
 
 | Mathlib | Status | Note |
@@ -240,7 +275,7 @@ extra hypothesis `( oppG ` M ) e. oMnd`, or commutativity.
 
 ## Areas nobody has looked at yet
 
-Subgroups and homomorphisms (set.mm is rich there, gaps unknown), ordered rings
+Ordered rings
 and fields, basic set theory (`Mathlib.Data.Set.Basic`
 against set.mm's own very large set theory, probably low yield), natural number
 and integer arithmetic (the same), topology.

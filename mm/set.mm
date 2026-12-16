@@ -276635,6 +276635,154 @@ $)
   $}
 
   ${
+    subrg0cl.z $e |- .0. = ( 0g ` R ) $.
+    $( A subring contains the zero of the ring.  Compare ~ subrg1cl .
+       Ported from theorem "Subring.zero__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subrg0cl $p |- ( A e. ( SubRing ` R ) -> .0. e. A ) $=
+      ( csubrg cfv wcel csubg subrgsubg subg0cl syl ) ABEFGABHFGCAGABIABCDJK $.
+  $}
+
+  ${
+    subrgnegcl.i $e |- I = ( invg ` R ) $.
+    $( A subring is closed under negation.  Compare ~ subginvcl .  Ported
+       from theorem "Subring.neg__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subrgnegcl $p |- ( ( A e. ( SubRing ` R ) /\ X e. A ) -> ( I ` X ) e. A
+        ) $=
+      ( csubrg cfv wcel csubg subrgsubg subginvcl sylan ) ABFGHABIGHDAHDCGAHABJ
+      ABCDEKL $.
+  $}
+
+  ${
+    subrgsubcl.m $e |- .- = ( -g ` R ) $.
+    $( A subring is closed under subtraction.  Compare ~ subgsubcl .  Ported
+       from theorem "Subring.sub__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subrgsubcl $p |- ( ( A e. ( SubRing ` R ) /\ X e. A /\ Y e. A ) -> ( X
+        .- Y ) e. A ) $=
+      ( csubrg cfv wcel csubg co subrgsubg subgsubcl syl3an1 ) ABGHIABJHIDAIEAI
+      DECKAIABLABCDEFMN $.
+  $}
+
+  ${
+    subrgmulgcl.t $e |- .x. = ( .g ` R ) $.
+    $( A subring is closed under integer multiples.  Compare ~ subgmulgcl .
+       Ported from theorem "Subring.zsmul__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subrgmulgcl $p |- ( ( A e. ( SubRing ` R ) /\ N e. ZZ /\ X e. A ) -> (
+        N .x. X ) e. A ) $=
+      ( csubrg cfv wcel csubg cz co subrgsubg subgmulgcl syl3an1 ) ABGHIABJHIDK
+      IEAIDECLAIABMACBDEFNO $.
+  $}
+
+  ${
+    subrgexpcl.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( A subring is closed under powers with nonnegative integer exponents.
+       Compare ~ submmulgcl .  Ported from theorem "Subring.pow__mem" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Subring.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    subrgexpcl $p |- ( ( A e. ( SubRing ` R ) /\ N e. NN0 /\ X e. A ) -> (
+        N .^ X ) e. A ) $=
+      ( csubrg cfv wcel cmgp csubmnd cn0 co eqid subrgsubm submmulgcl syl3an1 )
+      ABGHIABJHZKHIDLIEAIDECMAIABRRNOACRDEFPQ $.
+  $}
+
+  ${
+    subrgneg.s $e |- S = ( R |`s A ) $.
+    subrgneg.i $e |- I = ( invg ` R ) $.
+    subrgneg.j $e |- J = ( invg ` S ) $.
+    $( A subring has the same negation as the ring.  Compare ~ subginv .
+       Ported from theorem "Subring.coe__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subrgneg $p |- ( ( A e. ( SubRing ` R ) /\ X e. A ) -> ( I ` X ) = ( J
+        ` X ) ) $=
+      ( csubrg cfv wcel csubg wceq subrgsubg subginv sylan ) ABJKLABMKLFALFDKFE
+      KNABOABCDEFGHIPQ $.
+  $}
+
+  ${
+    subrgexp.s $e |- S = ( R |`s A ) $.
+    subrgexp.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    subrgexp.f $e |- E = ( .g ` ( mulGrp ` S ) ) $.
+    $( A subring has the same powers as the ring.  Compare ~ submmulg .
+       Ported from theorem "Subring.coe__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subrgexp $p |- ( ( A e. ( SubRing ` R ) /\ N e. NN0 /\ X e. A ) -> ( N
+        .^ X ) = ( N E X ) ) $=
+      ( csubrg cfv wcel co cmgp cmg wceq eqid cvv crg cn0 w3a csubmnd subrgsubm
+      cress submmulg syl3an1 simp1 subrgrcl elexd mgpress syl2anc eqtr4di oveqd
+      syl fveq2d eqtrd ) ABKLZMZFUAMZGAMZUBZFGENZFGBOLZAUENZPLZNZFGDNUSAVDUCLMU
+      TVAVCVGQABVDVDRZUDAEVFVDVEFGIVERVFRUFUGVBVFDFGVBVFCOLZPLDVBVEVIPVBBSMUSVE
+      VIQVBBTVBUSBTMUSUTVAUHZABUIUOUJVJABCVDSURHVHUKULUPJUMUNUQ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x F $.
+    $d y F $.
+    $d x R $.
+    $d y R $.
+    $d x S $.
+    $d y S $.
+    $d x V $.
+    $d y V $.
+    $( The preimage of a subring under a ring homomorphism is a subring.  It
+       corresponds to the construction Subring.comap in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Basic).  Compare ~ ghmpreima and ~ rhmima
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rhmpreimasubrg $p |- ( ( F e. ( R RingHom S ) /\ V e. ( SubRing ` S ) )
+        -> ( `' F " V ) e. ( SubRing ` R ) ) $=
+      ( vx vy co wcel csubrg cfv wa csubg cur cv syl wb elpreima adantr syl3anc
+      eqid crh ccnv cima cmulr wral rhmghm subrgsubg ghmpreima syl2an cbs simpl
+      cghm crg rhmrcl1 ringidcl wceq rhm1 simpr subrg1cl eqeltrd rhmf mpbir2and
+      wfn wf ffn simprl mpbid simpld simprr ringcl rhmmul simprd ralrimivva w3a
+      subrgmcl issubrg2 mpbir3and ) CABUAGHZDBIJHZKZCUBDUCZAIJHZWAALJHZAMJZWAHZ
+      ENZFNZAUDJZGZWAHZFWAUEEWAUEZVRCABULGHDBLJHWCVSABCUFDBUGABCDUHUIVTWEWDAUJJ
+      ZHZWDCJZDHZVTAUMHZWMVTVRWPVRVSUKZABCUNOZWLAWDWLTZWDTZUOOVTWNBMJZDVTVRWNXA
+      UPWQABWDCXAWTXATZUQOVTVSXADHVRVSURZDBXAXBUSOUTVTCWLVCZWEWMWOKPVTWLBUJJZCV
+      DZXDVTVRXFWQWLXEABCWSXETVAOWLXECVEOZWLWDDCQOVBVTWJEFWAWAVTWFWAHZWGWAHZKZK
+      ZWJWIWLHZWICJZDHZXKWPWFWLHZWGWLHZXLVTWPXJWRRXKXOWFCJZDHZXKXHXOXRKZVTXHXIV
+      FXKXDXHXSPVTXDXJXGRZWLWFDCQOVGZVHZXKXPWGCJZDHZXKXIXPYDKZVTXHXIVIXKXDXIYEP
+      XTWLWGDCQOVGZVHZWLAWHWFWGWSWHTZVJSXKXMXQYCBUDJZGZDXKVRXOXPXMYJUPVTVRXJWQR
+      YBYGWFWGABWHYICWLWSYHYITZVKSXKVSXRYDYJDHVTVSXJXCRXKXOXRYAVLXKXPYDYFVLDBYI
+      XQYCYKVOSUTXKXDWJXLXNKPXTWLWIDCQOVBVMVTWPWBWCWEWKVNPWREFWAWLAWHWDWSWTYHVP
+      OVQ $.
+  $}
+
+  ${
     $d B x $.  $d F y z $.  $d I x $.  $d I y z $.  $d R x $.  $d R y z $.
     $d W x $.  $d W y z $.  $d Y x $.  $d Y y z $.
     pwsdiagrhm.y $e |- Y = ( R ^s I ) $.

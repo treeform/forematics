@@ -1308,6 +1308,31 @@ no `1 + x <_ exp x`. The log of 0 is undefined in set.mm, so ports use `RR+`.
 | `Real.rpow_lt_one_of_one_lt_of_neg`, `rpow_le_one_of_one_le_of_nonpos`, `one_lt_rpow_of_pos_of_lt_one_of_neg`, `self_lt_rpow_of_one_lt`, `rpow_lt_self_of_lt_one` and siblings | open | Absent; each is `cxplt`, `cxplea` or `cxplt3` with exponent 0 or 1. |
 | `Real.le_rpow_iff_log_le`, `rpow_le_iff_le_log`, `rpow_lt_one_iff_of_pos`, `one_lt_rpow_iff_of_pos` | open | Absent; `logleb` with `logcxp`, or case splits. |
 
+## Extended reals and suprema (`Mathlib.Data.EReal.Operations`, `Order.CompleteLattice.*`, `Order.ConditionallyComplete*`)
+
+Ported in `agent_xrops.py` (anchor `xnn0add4d`), `agent_xrsup.py` (anchor
+`infxrss`) and `agent_xrivl.py` (anchor `icopnfsup`). Glauco Siliprandi's
+mathbox has many `supxr` and `infxr` lemmas. In set.mm `( +oo +e -oo ) = 0`
+where Lean has bottom, so several Lean lemmas change or fail.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `EReal.add_lt_add`, `add_le_add`, `neg_le_neg_iff`, `neg_lt_neg_iff`, `neg_pos`, `neg_nonneg` | exists | `xlt2add`, `xle2add`, `xleneg`, `xltneg`, `xlt0neg1`, `xle0neg1` |
+| `EReal.neg_le`, `EReal.le_neg` | exists in a mathbox | `xlenegcon1`, `xlenegcon2` |
+| `EReal.top_add_of_ne_bot`, `add_top_of_ne_bot`, `neg_add`, `sub_self`, `sub_nonneg`, `sub_pos`, `add_sub_cancel_right`, `sub_le_iff_le_add` | exists | `xaddpnf2`, `xaddpnf1`, `xnegdi`, `xnegid`, `xsubge0`, `xposdif`, `xpncan`, `xlesubadd` |
+| `mul_top_of_pos`, `mul_top_of_neg`, `mul_bot_of_pos`, `EReal.neg_mul`, `EReal.mul_nonneg`, `EReal.mul_pos` | exists | `xmulpnf1`, `xmulpnf1n`, `xmulmnf1`, `xmulneg1`, `xmulge0`, `xmulgt0` |
+| `lt_sSup_iff`, `sSup_le_iff`, `le_sInf_iff`, `sSup_le_sSup`, `sSup_union`, `sSup_empty`, `sInf_empty`, `sInf_le_sInf` | exists | `supxrlub`, `supxrleub`, `infxrgelb`, `supxrss`, `supxrun`, `xrsup0`, `xrinf0`, `infxrss` |
+| `sInf_lt_iff`, `sInf_le_sSup`, `sInf_eq_bot`, `Real.add_neg_lt_sSup` | exists in a mathbox | `infxrglb`, `infxrlesupxr`, `infxrunb2`, `suprltrp` |
+| `sSup_singleton`, `sSup_pair`, `sInf_pair` | exists | `supsn`, `suppr`, `infpr` |
+| `le_csSup`, `csSup_le_iff`, `lt_csSup_iff`, `csInf_le`, `le_csInf_iff` | exists | `suprub`, `suprleub`, `suprlub`, `infrelb`, `infregelb` |
+| `EReal.add_eq_bot_iff`, `bot_lt_add_iff`, `sub_le_of_le_add`, `add_le_of_le_sub` | blocked | False or different in set.mm because `( +oo +e -oo ) = 0`. |
+| `Real.sSup_le`, `Real.sSup_nonneg`, `Real.sSup_empty` | blocked | Rely on the supremum of an empty or unbounded set being zero. |
+| `EReal.top_add_iff_ne_bot`, `lt_sub_iff_add_lt`, `top_mul_of_neg`, `sub_lt_iff`, `bot_mul_of_neg`, `add_sub_cancel_left` | open | Short; commuted forms of ported theorems. |
+| `EReal.add_eq_top_iff`, `mul_eq_top`, `mul_eq_bot`, `mul_pos_iff`, `mul_nonneg_iff` | hard | Case analysis on infinities. |
+| `sSup_lt_iff`, `lt_sInf_iff`, `sInf_le_iff_forall_lt` for `RR*` | open | Absent for `RR*`; `clatlublt` exists for `CLat`. |
+| `sSup_insert`, `sInf_insert`, `csSup_insert`, `csSup_union`, `csInf_union`, `csSup_Ico`, `csInf_Ico`, `csInf_le_csSup`, `Real.le_sSup_iff`, `Real.sInf_le_iff` | open | Absent; the interval ones are one `ixxub` or `ixxlb` step. |
+| `EReal.exists_rat_btwn_of_lt`, `lt_iff_exists_real_btwn` | open | Not searched carefully; `qbtwnxr` may cover the first. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

@@ -265422,6 +265422,63 @@ $)
   $}
 
   ${
+    $d x y F $.
+    $d x y G $.
+    $d x y M $.
+    $d x y N $.
+    $d x y .+ $.
+    mhmplusg.p $e |- .+ = ( +g ` N ) $.
+    $( The pointwise sum of two monoid homomorphisms into a commutative
+       monoid is a monoid homomorphism.  Compare ~ ghmplusg .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mhmplusg $p |- ( ( N e. CMnd /\ F e. ( M MndHom N ) /\ G e. ( M MndHom
+        N ) ) -> ( F oF .+ G ) e. ( M MndHom N ) ) $=
+      ( vx wcel co cfv eqid syl cvv wa adantr syl3anc ffvelcdmd fnfvof syl22anc
+      wceq vy ccmn cmhm w3a cbs cplusg cof c0g cmnd simp2 mhmrcl1 cmnmnd simprl
+      simp1 cv simprr mndcl mhmf simp3 fvexd inidm off mhmlin oveq12d jca eqtrd
+      wf cmn4 wfn ffnd 3eqtr4d mndidcl mhm0 mndlid syl2anc 3eqtrd ismhmd ) EUBH
+      ZBDEUCIZHZCVSHZUDZGUADUEJZEUEJZDUFJZADEBCAUGIZDUHJZEUHJZWCKZWDKZWEKZFWGKZ
+      WHKZWBVTDUIHZVRVTWAUJZDEBUKLZWBVREUIHZVRVTWAUNZEULLZWBGUAWCWCWCAWDWDWDBCM
+      MWBGUOZWDHZUAUOZWDHZNZNWQXAXCWTXBAIWDHWBWQXDWSOWBXAXCUMWBXAXCUPWDAEWTXBWJ
+      FUQPWBVTWCWDBVGZWOWCWDDEBWIWJURLZWBWAWCWDCVGZVRVTWAUSZWCWDDECWIWJURLZWBDU
+      EUTZXJWCVAVBWBWTWCHZXBWCHZNZNZWTXBWEIZBJZXOCJZAIZWTBJZWTCJZAIZXBBJZXBCJZA
+      IZAIZXOWFJZWTWFJZXBWFJZAIXNXRXSYBAIZXTYCAIZAIZYEXNXPYIXQYJAXNVTXKXLXPYITW
+      BVTXMWOOWBXKXLUMZWBXKXLUPZWCWEADEBWTXBWIWKFVCPXNWAXKXLXQYJTWBWAXMXHOYLYMW
+      CWEADECWTXBWIWKFVCPVDXNVRXSWDHZYBWDHZNXTWDHZYCWDHZNYKYETWBVRXMWROXNYNYOXN
+      WCWDWTBWBXEXMXFOZYLQXNWCWDXBBYRYMQVEXNYPYQXNWCWDWTCWBXGXMXIOZYLQXNWCWDXBC
+      YSYMQVEWDAEYCXSYBXTWJFVHPVFXNBWCVIZCWCVIZWCMHZXOWCHZYFXRTWBYTXMWBWCWDBXFV
+      JZOZWBUUAXMWBWCWDCXIVJZOZWBUUBXMXJOZXNWNXKXLUUCWBWNXMWPOYLYMWCWEDWTXBWIWK
+      UQPWCABCMXORSXNYGYAYHYDAXNYTUUAUUBXKYGYATUUEUUGUUHYLWCABCMWTRSXNYTUUAUUBX
+      LYHYDTUUEUUGUUHYMWCABCMXBRSVDVKWBWGWFJZWGBJZWGCJZAIZWHWHAIZWHWBYTUUAUUBWG
+      WCHZUUIUULTUUDUUFXJWBWNUUNWPWCDWGWIWLVLLWCABCMWGRSWBUUJWHUUKWHAWBVTUUJWHT
+      WODEBWHWGWLWMVMLWBWAUUKWHTXHDECWHWGWLWMVMLVDWBWQWHWDHZUUMWHTWSWBWQUUOWSWD
+      EWHWJWMVLLWDAEWHWHWJFWMVNVOVPVQ $.
+  $}
+
+  ${
+    mhmco0.z $e |- .0. = ( 0g ` S ) $.
+    mhmco0.y $e |- Z = ( 0g ` T ) $.
+    $( A monoid homomorphism composed with a constant zero function is the
+       constant zero function.  Compare ~ mhm0 and ~ fcoconst .  Ported from
+       theorem "map__comp__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Hom.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mhmco0 $p |- ( F e. ( S MndHom T ) -> ( F o. ( I X. { .0. } ) ) = ( I
+        X. { Z } ) ) $=
+      ( cmhm co wcel csn cxp ccom cfv cbs wfn wceq eqid mhmf ffnd cmnd fcoconst
+      mhmrcl1 mndidcl syl syl2anc mhm0 sneqd xpeq2d eqtrd ) CABIJKZCDELMNZDECOZ
+      LZMZDFLZMULCAPOZQEURKZUMUPRULURBPOZCURUTABCURSZUTSTUAULAUBKUSABCUDURAEVAG
+      UEUFCDUREUCUGULUOUQDULUNFABCFEGHUHUIUJUK $.
+  $}
+
+  ${
     $d x y z G $.
     $( Every subgroup of an abelian group is normal.  (Contributed by Mario
        Carneiro, 14-Jun-2015.) $)

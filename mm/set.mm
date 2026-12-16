@@ -358591,6 +358591,235 @@ $)
       SBCBCTUAUBUIBUCUD $.
   $}
 
+  ${
+    $( Triangle inequality for four points in a metric space.  Compare ~
+       mettri .  Ported from theorem "dist__triangle4" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mettri4 $p |- ( ( D e. ( Met ` X ) /\ ( A e. X /\ B e. X ) /\ ( C e. X
+        /\ E e. X ) ) -> ( A D E ) <_ ( ( ( A D B ) + ( B D C ) ) + ( C D E ) )
+        ) $=
+      ( cmet cfv wcel wa co caddc cr metcl syl3anc readdcld cle mettri syl13anc
+      wbr w3a simp1 simp2l simp3r simp3l simp2r leadd1d mpbid letrd ) DFGHIZAFI
+      ZBFIZJZCFIZEFIZJZUAZAEDKZACDKZCEDKZLKZABDKZBCDKZLKZUTLKZUQUJUKUOURMIUJUMU
+      PUBZUJUKULUPUCZUJUMUNUOUDZAEDFNOUQUSUTUQUJUKUNUSMIVFVGUJUMUNUOUEZACDFNOZU
+      QUJUNUOUTMIVFVIVHCEDFNOZPUQVDUTUQVBVCUQUJUKULVBMIVFVGUJUKULUPUFZABDFNOUQU
+      JULUNVCMIVFVLVIBCDFNOPZVKPUQUJUKUOUNURVAQTVFVGVHVIAECDFRSUQUSVDQTZVAVEQTU
+      QUJUKUNULVNVFVGVIVLACBDFRSUQUSVDUTVJVMVKUGUHUI $.
+  $}
+
+  ${
+    $( Triangle inequality for four points in a metric space, bounding the
+       distance between two points by the distance between two others and the
+       distances between corresponding points.  Compare ~ mettri4 .  Ported
+       from theorem "dist__triangle4__left" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mettri4l $p |- ( ( D e. ( Met ` X ) /\ ( A e. X /\ B e. X ) /\ ( C e. X
+        /\ E e. X ) ) -> ( C D E ) <_ ( ( A D B ) + ( ( A D C ) + ( B D E ) ) )
+        ) $=
+      ( cmet cfv wcel wa w3a co caddc cle wbr cr metcl syl3anc recnd eqtrd wceq
+      simp1 simp3l simp2l simp2r simp3r mettri4 syl122anc addassd add12d metsym
+      oveq1d oveq2d breqtrd ) DFGHIZAFIZBFIZJZCFIZEFIZJZKZCEDLZCADLZABDLZMLBEDL
+      ZMLZVEACDLZVFMLZMLZNVBUOUSUPUQUTVCVGNOUOURVAUBZUOURUSUTUCZUOUPUQVAUDZUOUP
+      UQVAUEZUOURUSUTUFZCABDEFUGUHVBVGVEVDVFMLZMLZVJVBVGVDVEVFMLMLVQVBVDVEVFVBV
+      DVBUOUSUPVDPIVKVLVMCADFQRSZVBVEVBUOUPUQVEPIVKVMVNABDFQRSZVBVFVBUOUQUTVFPI
+      VKVNVOBEDFQRSZUIVBVDVEVFVRVSVTUJTVBVPVIVEMVBVDVHVFMVBUOUSUPVDVHUAVKVLVMCA
+      DFUKRULUMTUN $.
+  $}
+
+  ${
+    $( Triangle inequality for four points in a metric space, bounding the
+       distance between two points by the distances to two other points and the
+       distance between those.  Compare ~ mettri4 .  Ported from theorem
+       "dist__triangle4__right" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mettri4r $p |- ( ( D e. ( Met ` X ) /\ ( A e. X /\ B e. X ) /\ ( C e. X
+        /\ E e. X ) ) -> ( A D B ) <_ ( ( ( A D C ) + ( B D E ) ) + ( C D E ) )
+        ) $=
+      ( cmet cfv wcel wa w3a co caddc cle wbr simp1 cr metcl syl3anc recnd wceq
+      simp2l simp3l simp3r simp2r mettri4 syl122anc add32d metsym oveq2d oveq1d
+      eqtrd breqtrd ) DFGHIZAFIZBFIZJZCFIZEFIZJZKZABDLZACDLZCEDLZMLEBDLZMLZVCBE
+      DLZMLZVDMLZNVAUNUOURUSUPVBVFNOUNUQUTPZUNUOUPUTUBZUNUQURUSUCZUNUQURUSUDZUN
+      UOUPUTUEZACEDBFUFUGVAVFVCVEMLZVDMLVIVAVCVDVEVAVCVAUNUOURVCQIVJVKVLACDFRST
+      VAVDVAUNURUSVDQIVJVLVMCEDFRSTVAVEVAUNUSUPVEQIVJVMVNEBDFRSTUHVAVOVHVDMVAVE
+      VGVCMVAUNUSUPVEVGUAVJVMVNEBDFUISUJUKULUM $.
+  $}
+
+  ${
+    $( The distance between two points of an extended metric space is at
+       most zero iff the points are equal.  Compare ~ xmeteq0 .  Ported from
+       theorem "dist__le__zero" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmetle0 $p |- ( ( D e. ( *Met ` X ) /\ A e. X /\ B e. X ) -> ( ( A D B
+        ) <_ 0 <-> A = B ) ) $=
+      ( cxmet cfv wcel w3a co cc0 cle wbr wa xmetge0 biantrud cxr wb xmetcl 0xr
+      wceq a1i xrletri3 syl2anc bitr4d xmeteq0 bitrd ) CDEFGADGBDGHZABCIZJKLZUH
+      JTZABTUGUIUIJUHKLZMZUJUGUKUIABCDNOUGUHPGJPGZUJULQABCDRUMUGSUAUHJUBUCUDABC
+      DUEUF $.
+  $}
+
+  ${
+    $( The distance between two points of a metric space is at most zero iff
+       the points are equal.  Compare ~ meteq0 .  Ported from theorem
+       "dist__le__zero" in Lean's Mathlib (Mathlib.Topology.MetricSpace.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    metle0 $p |- ( ( D e. ( Met ` X ) /\ A e. X /\ B e. X ) -> ( ( A D B )
+        <_ 0 <-> A = B ) ) $=
+      ( cmet cfv wcel cxmet co cc0 cle wbr wceq wb metxmet xmetle0 syl3an1 ) CD
+      EFGCDHFGADGBDGABCIJKLABMNCDOABCDPQ $.
+  $}
+
+  ${
+    $( The distance between two points of an extended metric space is
+       nonzero iff the points are different.  Compare ~ xmeteq0 .  Ported from
+       theorem "dist__ne__zero" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmetne0 $p |- ( ( D e. ( *Met ` X ) /\ A e. X /\ B e. X ) -> ( ( A D B
+        ) =/= 0 <-> A =/= B ) ) $=
+      ( cxmet cfv wcel w3a co cc0 xmeteq0 necon3bid ) CDEFGADGBDGHABCIJABABCDKL
+      $.
+  $}
+
+  ${
+    $( The distance between two points of a metric space is nonzero iff the
+       points are different.  Compare ~ meteq0 .  Ported from theorem
+       "dist__ne__zero" in Lean's Mathlib (Mathlib.Topology.MetricSpace.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    metne0 $p |- ( ( D e. ( Met ` X ) /\ A e. X /\ B e. X ) -> ( ( A D B )
+        =/= 0 <-> A =/= B ) ) $=
+      ( cmet cfv wcel cxmet co cc0 wne wb metxmet xmetne0 syl3an1 ) CDEFGCDHFGA
+      DGBDGABCIJKABKLCDMABCDNO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x D $.
+    $d x X $.
+    $( Two points of an extended metric space are equal if their distance is
+       at most every positive real.  Compare ~ xmetle0 .  Ported from theorem
+       "eq__of__forall__dist__le" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmetalrple $p |- ( ( D e. ( *Met ` X ) /\ A e. X /\ B e. X ) -> ( A. x
+        e. RR+ ( A D B ) <_ x -> A = B ) ) $=
+      ( cxmet cfv wcel w3a co cv cle wbr crp wral wceq cc0 caddc cxr cr 0re a1i
+      wb xmetcl xralrple syl2anc cc addlid breq2d ralbiia bitrdi xmetle0 bitr3d
+      rpcn syl biimpd ) DEFGHBEHCEHIZBCDJZAKZLMZANOZBCPZUQURQLMZVAVBUQVCURQUSRJ
+      ZLMZANOZVAUQURSHQTHZVCVFUCBCDEUDVGUQUAUBAURQUEUFVEUTANUSNHZVDUSURLVHUSUGH
+      VDUSPUSUNUSUHUOUIUJUKBCDEULUMUP $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x D $.
+    $d x X $.
+    $( Two points of a metric space are equal if their distance is at most
+       every positive real.  Compare ~ metle0 .  Ported from theorem
+       "eq__of__forall__dist__le" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    metalrple $p |- ( ( D e. ( Met ` X ) /\ A e. X /\ B e. X ) -> ( A. x e.
+        RR+ ( A D B ) <_ x -> A = B ) ) $=
+      ( cmet cfv wcel cxmet co cle wbr crp wral wceq metxmet xmetalrple syl3an1
+      cv wi ) DEFGHDEIGHBEHCEHBCDJASKLAMNBCOTDEPABCDEQR $.
+  $}
+
+  ${
+    $( The absolute value of a distance in a metric space is the distance
+       itself.  Compare ~ metge0 .  Ported from theorem "abs__dist" in Lean's
+       Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metabs $p |- ( ( D e. ( Met ` X ) /\ A e. X /\ B e. X ) -> ( abs ` ( A
+        D B ) ) = ( A D B ) ) $=
+      ( cmet cfv wcel w3a co metcl metge0 absidd ) CDEFGADGBDGHABCIABCDJABCDKL
+      $.
+  $}
+
+  ${
+    $( Reverse triangle inequality for the distances from a common first
+       point.  Compare ~ metrtri .  Ported from theorem
+       "dist__dist__dist__le__right" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metrtri2 $p |- ( ( D e. ( Met ` X ) /\ ( A e. X /\ B e. X /\ C e. X ) )
+        -> ( abs ` ( ( A D B ) - ( A D C ) ) ) <_ ( B D C ) ) $=
+      ( cmet cfv wcel w3a wa co cmin cabs cle wceq simpr1 simpr2 metsym syl3anc
+      simpl simpr3 oveq12d fveq2d wbr metrtri syl13anc eqbrtrd ) DEFGHZAEHZBEHZ
+      CEHZIZJZABDKZACDKZLKZMGBADKZCADKZLKZMGZBCDKZNUMUPUSMUMUNUQUOURLUMUHUIUJUN
+      UQOUHULTZUHUIUJUKPZUHUIUJUKQZABDERSUMUHUIUKUOUROVBVCUHUIUJUKUAZACDERSUBUC
+      UMUHUJUKUIUTVANUDVBVDVEVCBCADEUEUFUG $.
+  $}
+
+  ${
+    $( The distances between two pairs of points differ by at most the sum
+       of the distances between corresponding points.  Compare ~ metrtri .
+       Ported from theorem "dist__dist__dist__le" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metrtri4 $p |- ( ( D e. ( Met ` X ) /\ ( A e. X /\ B e. X ) /\ ( C e. X
+        /\ E e. X ) ) -> ( abs ` ( ( A D B ) - ( C D E ) ) ) <_ ( ( A D C ) + (
+        B D E ) ) ) $=
+      ( cfv wcel co cmin cabs cr metcl syl3anc resubcld recnd abscld cc cle wbr
+      cmet w3a caddc simp1 simp2l simp2r simp3l simp3r readdcld abs3dif metrtri
+      wa syl13anc metrtri2 le2addd letrd ) DFUAGHZAFHZBFHZULZCFHZEFHZULZUBZABDI
+      ZCEDIZJIZKGZVECBDIZJIZKGZVIVFJIZKGZUCIZACDIZBEDIZUCIVDVGVDVGVDVEVFVDUQURU
+      SVELHUQUTVCUDZUQURUSVCUEZUQURUSVCUFZABDFMNZVDUQVAVBVFLHVQUQUTVAVBUGZUQUTV
+      AVBUHZCEDFMNZOPQVDVKVMVDVJVDVJVDVEVIVTVDUQVAUSVILHVQWAVSCBDFMNZOPQZVDVLVD
+      VLVDVIVFWDWCOPQZUIVDVOVPVDUQURVAVOLHVQVRWAACDFMNZVDUQUSVBVPLHVQVSWBBEDFMN
+      ZUIVDVERHVFRHVIRHVHVNSTVDVEVTPVDVFWCPVDVIWDPVEVFVIUJNVDVKVMVOVPWEWFWGWHVD
+      UQURVAUSVKVOSTVQVRWAVSACBDFUKUMVDUQVAUSVBVMVPSTVQWAVSWBCBEDFUNUMUOUP $.
+  $}
+
   $( A restriction of an extended metric is an extended metric.  (Contributed
      by Mario Carneiro, 24-Aug-2015.) $)
   xmetres $p |- ( D e. ( *Met ` X ) ->

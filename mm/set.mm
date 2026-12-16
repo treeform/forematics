@@ -274875,6 +274875,40 @@ $)
   $}
 
   ${
+    ogrpsubleinv.b $e |- B = ( Base ` G ) $.
+    ogrpsubleinv.l $e |- .<_ = ( le ` G ) $.
+    ogrpsubleinv.m $e |- .- = ( -g ` G ) $.
+    ogrpsubleinv.i $e |- I = ( invg ` G ) $.
+    ogrpsubleinv.g $e |- ( ph -> G e. oGrp ) $.
+    ogrpsubleinv.o $e |- ( ph -> ( oppG ` G ) e. oGrp ) $.
+    ogrpsubleinv.x $e |- ( ph -> X e. B ) $.
+    ogrpsubleinv.y $e |- ( ph -> Y e. B ) $.
+    $( In a left and right ordered group, ` X ` minus ` Y ` is below the
+       inverse of ` X ` plus ` Y ` iff ` X ` is below ` Y ` .  Compare ~
+       ogrpsubleswap .  Ported from theorem "div__le__inv__mul__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ogrpsubleinv $p |- ( ph -> ( ( X .- Y ) .<_ ( ( I ` X ) ( +g ` G ) Y )
+        <-> X .<_ Y ) ) $=
+      ( co wbr wcel adantr cfv cplusg wceq grpsubval syl2anc breq1d cogrp coppg
+      eqid wb ogrpaddinvle syl222anc bitrd wn cplt ctos cgrp isogrp simprbi syl
+      comnd omndtos tltnle syl3anc wa simpr ogrpadd2lt ex cpo wi tospos simplbi
+      grpcl w3a pltnle syld sylbird con4d omndadd2rd impbid ) AGHFQZGDUAHCUBUAZ
+      QZERZGGWBQZHHWBQZERZGHERZAWDGHDUAWBQZWCERZWGAWAWIWCEAGBSZHBSZWAWIUCOPBWBC
+      DFGHIWBUIZLKUDUEUFACUGSZCUHUAZUGSZWKWLWLWKWJWGUJMNOPPOBWBCDEGGHHIJWMLUKUL
+      UMAWGWHAWHWGAWHUNZHGCUOUAZRZWGUNZACUPSZWLWKWSWQUJACVASZXAAWNXBMWNCUQSZXBC
+      URZUSUTZCVBUTZPOBWRCEHGIJWRUIZVCVDAWSWFWEWRRZWTAWSXHAWSVEBWBWRCGHGHIXGWMA
+      WNWSMTAWPWSNTAWLWSPTZAWKWSOTZXIXJAWSVFZXKVGVHACVISZWFBSZWEBSZXHWTVJAXAXLX
+      FCVKUTAXCWLWLXMAWNXCMWNXCXBXDVLUTZPPBWBCHHIWMVMVDAXCWKWKXNXOOOBWBCGGIWMVM
+      VDXLXMXNVNXHWTBWRCEWFWEIJXGVOVHVDVPVQVRAWHWGAWHVEBWBECHGGHIJWMAXBWHXETAWL
+      WHPTZAWKWHOTZXQXPAWHVFZXRAWOVASZWHAWPXSNWPWOUQSXSWOURUSUTTVSVHVTUM $.
+  $}
+
+  ${
     $( TA: TODO can be shortened using ~ gsumunsn .  AV: Although ~ gsumunsn is
        used now, the proof is not shorter (but a little bit longer).  Maybe
        other improvements can be made... $)

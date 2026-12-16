@@ -326952,6 +326952,224 @@ $)
   $}
 
   ${
+    evl1scafv.q $e |- O = ( eval1 ` R ) $.
+    evl1scafv.p $e |- P = ( Poly1 ` R ) $.
+    evl1scafv.b $e |- B = ( Base ` R ) $.
+    evl1scafv.a $e |- A = ( algSc ` P ) $.
+    $( A constant polynomial evaluates to its constant.  Compare ~ evl1sca
+       and ~ evl1scad .  Ported from theorem "eval__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evl1scafv $p |- ( ( R e. CRing /\ X e. B /\ Y e. B ) -> ( ( O ` ( A ` X
+        ) ) ` Y ) = X ) $=
+      ( ccrg wcel w3a cfv cbs wceq eqid simp1 simp2 simp3 evl1scad simprd ) DLM
+      ZFBMZGBMZNZFAOZCPOZMGUHEOOFQUGABCDUIEFGHIJKUIRUDUEUFSUDUEUFTUDUEUFUAUBUC
+      $.
+  $}
+
+  ${
+    evl1varfv.q $e |- O = ( eval1 ` R ) $.
+    evl1varfv.v $e |- X = ( var1 ` R ) $.
+    evl1varfv.b $e |- B = ( Base ` R ) $.
+    $( The variable evaluates to the point of evaluation.  Compare ~ evl1var
+       and ~ evl1vard .  Ported from theorem "eval__X" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evl1varfv $p |- ( ( R e. CRing /\ Y e. B ) -> ( ( O ` X ) ` Y ) = Y )
+        $=
+      ( ccrg wcel wa cpl1 cfv cbs wceq eqid simpl simpr evl1vard simprd ) BIJZE
+      AJZKZDBLMZNMZJEDCMMEOUCAUDBUECDEFGHUDPUEPUAUBQUAUBRST $.
+  $}
+
+  ${
+    evl1zfv.q $e |- O = ( eval1 ` R ) $.
+    evl1zfv.p $e |- P = ( Poly1 ` R ) $.
+    evl1zfv.b $e |- B = ( Base ` R ) $.
+    evl1zfv.z $e |- .0. = ( 0g ` R ) $.
+    evl1zfv.w $e |- Z = ( 0g ` P ) $.
+    $( The zero polynomial evaluates to zero at every point.  Generalization
+       of ~ evl1at0 .  Ported from theorem "eval__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evl1zfv $p |- ( ( R e. CRing /\ Y e. B ) -> ( ( O ` Z ) ` Y ) = .0. )
+        $=
+      ( ccrg wcel wa cascl cfv crg wceq syl simpl crngring eqid ply1scl0 fveq2d
+      fveq1d ring0cl simpr evl1scafv syl3anc eqtr3d ) CMNZEANZOZEFBPQZQZDQZQZEG
+      DQZQFUNEUQUSUNUPGDUNCRNZUPGSUNULUTULUMUAZCUBTZUOBCGFIUOUCZKLUDTUEUFUNULFA
+      NZUMURFSVAUNUTVDVBACFJKUGTULUMUHUOABCDFEHIJVCUIUJUK $.
+  $}
+
+  ${
+    evl1idfv.q $e |- O = ( eval1 ` R ) $.
+    evl1idfv.p $e |- P = ( Poly1 ` R ) $.
+    evl1idfv.b $e |- B = ( Base ` R ) $.
+    evl1idfv.o $e |- .1. = ( 1r ` R ) $.
+    evl1idfv.i $e |- I = ( 1r ` P ) $.
+    $( The unit polynomial evaluates to one at every point.  Generalization
+       of ~ evl1at1 .  Ported from theorem "eval__one" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evl1idfv $p |- ( ( R e. CRing /\ Y e. B ) -> ( ( O ` I ) ` Y ) = .1. )
+        $=
+      ( ccrg wcel wa cascl cfv crg wceq syl simpl crngring eqid ply1scl1 fveq2d
+      fveq1d ringidcl simpr evl1scafv syl3anc eqtr3d ) CMNZGANZOZGDBPQZQZFQZQZG
+      EFQZQDUNGUQUSUNUPEFUNCRNZUPESUNULUTULUMUAZCUBTZUOBCDEIUOUCZKLUDTUEUFUNULD
+      ANZUMURDSVAUNUTVDVBACDJKUGTULUMUHUOABCFDGHIJVCUIUJUK $.
+  $}
+
+  ${
+    evl1addfv.q $e |- O = ( eval1 ` R ) $.
+    evl1addfv.p $e |- P = ( Poly1 ` R ) $.
+    evl1addfv.b $e |- B = ( Base ` R ) $.
+    evl1addfv.u $e |- U = ( Base ` P ) $.
+    evl1addfv.g $e |- .+b = ( +g ` P ) $.
+    evl1addfv.a $e |- .+ = ( +g ` R ) $.
+    $( The value of a sum of polynomials is the sum of their values.
+       Compare ~ evl1addd .  Ported from theorem "eval__add" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evl1addfv $p |- ( ( R e. CRing /\ ( M e. U /\ N e. U ) /\ Y e. B ) -> (
+        ( O ` ( M .+b N ) ) ` Y ) = ( ( ( O ` M ) ` Y ) .+ ( ( O ` N ) ` Y ) )
+        ) $=
+      ( wcel co cfv wceq ccrg wa w3a simp1 simp3 simp2l eqidd jca simp2r simprd
+      evl1addd ) EUAQZGFQZHFQZUBZJAQZUCZGHDRZFQJURISSJGISSZJHISSZCRTUQABCDEFGHI
+      USUTJKLMNULUOUPUDULUOUPUEUQUMUSUSTULUMUNUPUFUQUSUGUHUQUNUTUTTULUMUNUPUIUQ
+      UTUGUHOPUKUJ $.
+  $}
+
+  ${
+    evl1subfv.q $e |- O = ( eval1 ` R ) $.
+    evl1subfv.p $e |- P = ( Poly1 ` R ) $.
+    evl1subfv.b $e |- B = ( Base ` R ) $.
+    evl1subfv.u $e |- U = ( Base ` P ) $.
+    evl1subfv.s $e |- .- = ( -g ` P ) $.
+    evl1subfv.d $e |- D = ( -g ` R ) $.
+    $( The value of a difference of polynomials is the difference of their
+       values.  Compare ~ evl1subd .  Ported from theorem "eval__sub" in Lean's
+       Mathlib (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    evl1subfv $p |- ( ( R e. CRing /\ ( M e. U /\ N e. U ) /\ Y e. B ) -> (
+        ( O ` ( M .- N ) ) ` Y ) = ( ( ( O ` M ) ` Y ) D ( ( O ` N ) ` Y ) ) )
+        $=
+      ( wcel co cfv wceq ccrg wa w3a simp1 simp3 simp2l eqidd jca simp2r simprd
+      evl1subd ) DUAQZFEQZHEQZUBZJAQZUCZFHGRZEQJURISSJFISSZJHISSZBRTUQABCDEFGHI
+      USUTJKLMNULUOUPUDULUOUPUEUQUMUSUSTULUMUNUPUFUQUSUGUHUQUNUTUTTULUMUNUPUIUQ
+      UTUGUHOPUKUJ $.
+  $}
+
+  ${
+    evl1mulfv.q $e |- O = ( eval1 ` R ) $.
+    evl1mulfv.p $e |- P = ( Poly1 ` R ) $.
+    evl1mulfv.b $e |- B = ( Base ` R ) $.
+    evl1mulfv.u $e |- U = ( Base ` P ) $.
+    evl1mulfv.t $e |- .xb = ( .r ` P ) $.
+    evl1mulfv.s $e |- .x. = ( .r ` R ) $.
+    $( The value of a product of polynomials is the product of their values.
+       Compare ~ evl1muld .  Ported from theorem "eval__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evl1mulfv $p |- ( ( R e. CRing /\ ( M e. U /\ N e. U ) /\ Y e. B ) -> (
+        ( O ` ( M .xb N ) ) ` Y ) = ( ( ( O ` M ) ` Y ) .x. ( ( O ` N ) ` Y ) )
+        ) $=
+      ( wcel co cfv wceq ccrg wa w3a simp1 simp3 simp2l eqidd jca simp2r simprd
+      evl1muld ) CUAQZGFQZHFQZUBZJAQZUCZGHDRZFQJURISSJGISSZJHISSZERTUQABCDEFGHI
+      USUTJKLMNULUOUPUDULUOUPUEUQUMUSUSTULUMUNUPUFUQUSUGUHUQUNUTUTTULUMUNUPUIUQ
+      UTUGUHOPUKUJ $.
+  $}
+
+  ${
+    evl1negfv.q $e |- O = ( eval1 ` R ) $.
+    evl1negfv.p $e |- P = ( Poly1 ` R ) $.
+    evl1negfv.b $e |- B = ( Base ` R ) $.
+    evl1negfv.u $e |- U = ( Base ` P ) $.
+    evl1negfv.i $e |- I = ( invg ` P ) $.
+    evl1negfv.n $e |- N = ( invg ` R ) $.
+    $( The value of the negative of a polynomial is the negative of its
+       value.  Ported from theorem "eval__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evl1negfv $p |- ( ( R e. CRing /\ M e. U /\ Y e. B ) -> ( ( O ` ( I ` M
+        ) ) ` Y ) = ( N ` ( ( O ` M ) ` Y ) ) ) $=
+      ( wcel cfv wceq syl eqid ccrg w3a c0g csg co cgrp simp1 crngring ply1ring
+      crg ringgrp simp2 grpinvval2 syl2anc fveq2d fveq1d simp3 grpidcl evl1subd
+      evl1zfv jca eqidd simprd eqtrd fveval1fvcl eqtr4d ) CUAPZFDPZIAPZUBZIFEQZ
+      HQZQZCUCQZIFHQQZCUDQZUEZVOGQZVJVMIBUCQZFBUDQZUEZHQZQZVQVJIVLWBVJVKWAHVJBU
+      FPZVHVKWARVJBUJPZWDVJCUJPZWEVJVGWFVGVHVIUGZCUHSZBCKUISBUKSZVGVHVIULZDBVTE
+      FVSMVTTZNVSTZUMUNUOUPVJWADPWCVQRVJAVPBCDVSVTFHVNVOIJKLMWGVGVHVIUQZVJVSDPZ
+      IVSHQQVNRZVJWDWNWIDBVSMWLURSVJVGVIWOWGWMABCHIVNVSJKLVNTZWLUTUNVAVJVHVOVOR
+      WJVJVOVBVAWKVPTZUSVCVDVJCUFPZVOAPVRVQRVJWFWRWHCUKSVJABCDFHIJKLMWGWMWJVEAC
+      VPGVOVNLWQOWPUMUNVF $.
+  $}
+
+  ${
+    evl1vsfv.q $e |- O = ( eval1 ` R ) $.
+    evl1vsfv.p $e |- P = ( Poly1 ` R ) $.
+    evl1vsfv.b $e |- B = ( Base ` R ) $.
+    evl1vsfv.u $e |- U = ( Base ` P ) $.
+    evl1vsfv.s $e |- .xb = ( .s ` P ) $.
+    evl1vsfv.t $e |- .x. = ( .r ` R ) $.
+    $( The value of a scalar multiple of a polynomial is the scalar times
+       its value.  Compare ~ evl1vsd .  Ported from theorem "eval__smul" in
+       Lean's Mathlib (Mathlib.Algebra.Polynomial.Eval.SMul).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    evl1vsfv $p |- ( ( R e. CRing /\ ( N e. B /\ M e. U ) /\ Y e. B ) -> (
+        ( O ` ( N .xb M ) ) ` Y ) = ( N .x. ( ( O ` M ) ` Y ) ) ) $=
+      ( wcel co cfv wceq ccrg wa w3a simp1 simp3 simp2r eqidd jca simp2l simprd
+      evl1vsd ) CUAQZHAQZGFQZUBZJAQZUCZHGDRZFQJURISSHJGISSZERTUQABCDEFGHIUSJKLM
+      NULUOUPUDULUOUPUEUQUNUSUSTULUMUNUPUFUQUSUGUHULUMUNUPUIOPUKUJ $.
+  $}
+
+  ${
+    evl1expfv.q $e |- O = ( eval1 ` R ) $.
+    evl1expfv.p $e |- P = ( Poly1 ` R ) $.
+    evl1expfv.b $e |- B = ( Base ` R ) $.
+    evl1expfv.u $e |- U = ( Base ` P ) $.
+    evl1expfv.f $e |- .xb = ( .g ` ( mulGrp ` P ) ) $.
+    evl1expfv.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( The value of a power of a polynomial is the power of its value.
+       Compare ~ evl1expd .  Ported from theorem "eval__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Eval.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evl1expfv $p |- ( ( R e. CRing /\ ( N e. NN0 /\ M e. U ) /\ Y e. B ) ->
+        ( ( O ` ( N .xb M ) ) ` Y ) = ( N .^ ( ( O ` M ) ` Y ) ) ) $=
+      ( wcel co cfv wceq ccrg cn0 wa w3a simp1 simp3 simp2r jca simp2l evl1expd
+      eqidd simprd ) CUAQZHUBQZGEQZUCZJAQZUDZHGDRZEQJUSISSHJGISSZFRTURABCDEFGHI
+      UTJKLMNUMUPUQUEUMUPUQUFURUOUTUTTUMUNUOUQUGURUTUKUHOPUMUNUOUQUIUJUL $.
+  $}
+
+  ${
     pf1const.b $e |- B = ( Base ` R ) $.
     pf1const.q $e |- Q = ran ( eval1 ` R ) $.
     $( Constants are polynomial functions.  (Contributed by Mario Carneiro,

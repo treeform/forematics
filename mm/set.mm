@@ -436837,6 +436837,206 @@ $)
       GVBVDSVNBVEPVSVQVSVPVTWCVFZVGVSVQWFVHVIVJ $.
   $}
 
+  ${
+    $( The logarithm of a positive real is negative iff the real is less
+       than 1.  Compare ~ loggt0b .  Ported from theorem "Real.log__neg__iff"
+       in Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    loglt0b $p |- ( A e. RR+ -> ( ( log ` A ) < 0 <-> A < 1 ) ) $=
+      ( crp wcel c1 clt wbr clog cfv cc0 wb 1rp logltb mpan2 log1 breq2i bitrdi
+      bicomd ) ABCZADEFZAGHZIEFZRSTDGHZEFZUARDBCSUCJKADLMUBITENOPQ $.
+  $}
+
+  ${
+    $( The logarithm of a positive real is at most 0 iff the real is at most
+       1.  Mathlib also allows 0, whose logarithm is 0 there.  Compare ~
+       logge0b .  Ported from theorem "Real.log__nonpos__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    logle0b $p |- ( A e. RR+ -> ( ( log ` A ) <_ 0 <-> A <_ 1 ) ) $=
+      ( crp wcel c1 cle wbr clog cfv cc0 wb 1rp logleb mpan2 log1 breq2i bitrdi
+      bicomd ) ABCZADEFZAGHZIEFZRSTDGHZEFZUARDBCSUCJKADLMUBITENOPQ $.
+  $}
+
+  ${
+    $( The logarithm of a positive real is at most a real iff the first real
+       is at most the exponential of the second.  Compare ~ relogeftb .  Ported
+       from theorem "Real.log__le__iff__le__exp" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    logleefb $p |- ( ( A e. RR+ /\ B e. RR ) -> ( ( log ` A ) <_ B <-> A <_
+        ( exp ` B ) ) ) $=
+      ( crp wcel cr wa clog cfv cle wbr ce wb simpl relogcld simpr efle syl2anc
+      reeflogd breq1d bitrd ) ACDZBEDZFZAGHZBIJZUDKHZBKHZIJZAUGIJUCUDEDUBUEUHLU
+      CAUAUBMZNUAUBOUDBPQUCUFAUGIUCAUIRST $.
+  $}
+
+  ${
+    $( The logarithm of a positive real is less than a real iff the first
+       real is less than the exponential of the second.  Compare ~ relogeftb .
+       Ported from theorem "Real.log__lt__iff__lt__exp" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    logltefb $p |- ( ( A e. RR+ /\ B e. RR ) -> ( ( log ` A ) < B <-> A < (
+        exp ` B ) ) ) $=
+      ( crp wcel cr wa clog cfv clt wbr ce wb simpl relogcld simpr eflt syl2anc
+      reeflogd breq1d bitrd ) ACDZBEDZFZAGHZBIJZUDKHZBKHZIJZAUGIJUCUDEDUBUEUHLU
+      CAUAUBMZNUAUBOUDBPQUCUFAUGIUCAUIRST $.
+  $}
+
+  ${
+    $( A real is at most the logarithm of a positive real iff its
+       exponential is at most that real.  Compare ~ relogeftb .  Ported from
+       theorem "Real.le__log__iff__exp__le" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lelogefb $p |- ( ( A e. RR /\ B e. RR+ ) -> ( A <_ ( log ` B ) <-> (
+        exp ` A ) <_ B ) ) $=
+      ( cr wcel crp wa clog cfv cle wbr ce wb simpl simpr relogcld efle syl2anc
+      reeflogd breq2d bitrd ) ACDZBEDZFZABGHZIJZAKHZUDKHZIJZUFBIJUCUAUDCDUEUHLU
+      AUBMUCBUAUBNZOAUDPQUCUGBUFIUCBUIRST $.
+  $}
+
+  ${
+    $( A real is less than the logarithm of a positive real iff its
+       exponential is less than that real.  Compare ~ relogeftb .  Ported from
+       theorem "Real.lt__log__iff__exp__lt" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ltlogefb $p |- ( ( A e. RR /\ B e. RR+ ) -> ( A < ( log ` B ) <-> ( exp
+        ` A ) < B ) ) $=
+      ( cr wcel crp wa clog cfv clt wbr ce wb simpl simpr relogcld eflt syl2anc
+      reeflogd breq2d bitrd ) ACDZBEDZFZABGHZIJZAKHZUDKHZIJZUFBIJUCUAUDCDUEUHLU
+      AUBMUCBUAUBNZOAUDPQUCUGBUFIUCBUIRST $.
+  $}
+
+  ${
+    $( The logarithm of the reciprocal of a positive real is the negative of
+       its logarithm.  Mathlib states it for every real.  Compare ~ logrec for
+       complex arguments.  Ported from theorem "Real.log__inv" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    relogrec $p |- ( A e. RR+ -> ( log ` ( 1 / A ) ) = -u ( log ` A ) ) $=
+      ( crp wcel c1 cdiv co clog cfv cmin cneg 1rp a1i id relogdivd log1 oveq1i
+      cc0 df-neg eqtr4i eqtrdi ) ABCZDAEFGHDGHZAGHZIFZUCJZUADADBCUAKLUAMNUDQUCI
+      FUEUBQUCIOPUCRST $.
+  $}
+
+  ${
+    $( The logarithm of a positive real is at most the real minus 1.  This
+       is ~ efge1p at the logarithm.  Ported from theorem
+       "Real.log__le__sub__one__of__pos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    loglesub1 $p |- ( A e. RR+ -> ( log ` A ) <_ ( A - 1 ) ) $=
+      ( crp wcel c1 clog cfv caddc co cle wbr cmin ce cr id relogcld efge1p syl
+      reeflogd breqtrd 1red rpred leaddsub2d mpbid ) ABCZDAEFZGHZAIJUEADKHIJUDU
+      FUELFZAIUDUEMCUFUGIJUDAUDNZOZUEPQUDAUHRSUDDUEAUDTUIUDAUHUAUBUC $.
+  $}
+
+  ${
+    $( The logarithm of a positive real is at least 1 minus the reciprocal
+       of the real.  This is ~ loglesub1 at the reciprocal.  Ported from
+       theorem "Real.one__sub__inv__le__log__of__pos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    logge1mrec $p |- ( A e. RR+ -> ( 1 - ( 1 / A ) ) <_ ( log ` A ) ) $=
+      ( crp wcel c1 cdiv co cmin cneg clog cfv cle id rpreccld rpred recnd 1cnd
+      negsubdi2d relogcld 1red eqbrtrrd resubcld relogrec loglesub1 lenegcon1d
+      wbr syl ) ABCZDAEFZDGFZHDUHGFAIJZKUGUHDUGUHUGUHUGAUGLZMZNZOUGPQUGUJUIUGAU
+      KRUGUHDUMUGSUAUGUHIJZUJHUIKAUBUGUHBCUNUIKUEULUHUCUFTUDT $.
+  $}
+
+  ${
+    $( The logarithm of 1 plus a real greater than -1 is at most the real.
+       This is ~ loglesub1 at ` ( 1 + A ) ` .  Ported from theorem
+       "Real.log__one__add__le__self" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    log1ple $p |- ( ( A e. RR /\ -u 1 < A ) -> ( log ` ( 1 + A ) ) <_ A )
+        $=
+      ( cr wcel c1 cneg clt wbr wa caddc co clog cfv cmin cle crp 1red readdcld
+      simpl cc0 simpr renegcld posdifd recnd subnegd addcomd eqtrd breq2d bitrd
+      1cnd mpbid elrpd loglesub1 syl pncan2d breqtrd ) ABCZDEZAFGZHZDAIJZKLZUTD
+      MJZANUSUTOCVAVBNGUSUTUSDAUSPZUPURRZQUSURSUTFGZUPURTUSURSAUQMJZFGVEUSUQAUS
+      DVCUAVDUBUSVFUTSFUSVFADIJUTUSADUSAVDUCZUSUIZUDUSADVGVHUEUFUGUHUJUKUTULUMU
+      SDAVHVGUNUO $.
+  $}
+
+  ${
+    $( The logarithm of a positive real is at most the real.  Mathlib also
+       allows 0, whose logarithm is 0 there.  Ported from theorem
+       "Real.log__le__self" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    logleid $p |- ( A e. RR+ -> ( log ` A ) <_ A ) $=
+      ( crp wcel clog cfv c1 cmin co relogcld rpred 1red resubcld loglesub1 1rp
+      id a1i ltsubrpd ltled letrd ) ABCZADEAFGHZATATOZITAFTAUBJZTKLZUCAMTUAAUDU
+      CTAFUCFBCTNPQRS $.
+  $}
+
+  ${
+    $( The logarithm of a positive real is at least the negative of the
+       reciprocal of the real.  Mathlib also allows 0.  Compare ~ logge1mrec .
+       Ported from theorem "Real.neg__inv__le__log" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    loggenegrec $p |- ( A e. RR+ -> -u ( 1 / A ) <_ ( log ` A ) ) $=
+      ( crp wcel c1 cdiv co cneg cmin clog cfv rpreccld rpred renegcld resubcld
+      id 1red cc0 cle a1i wbr relogcld wceq df-neg 0le1 0red lesub1d logge1mrec
+      mpbid eqbrtrd letrd ) ABCZDAEFZGZDULHFZAIJUKULUKULUKAUKOZKLZMUKDULUKPZUPN
+      UKAUOUAUKUMQULHFZUNRUMURUBUKULUCSUKQDRTZURUNRTUSUKUDSUKQDULUKUEUQUPUFUHUI
+      AUGUJ $.
+  $}
+
   $( The derivative of the real logarithm function.  (Contributed by Mario
      Carneiro, 24-Feb-2015.) $)
   dvrelog $p |- ( RR _D ( log |` RR+ ) ) = ( x e. RR+ |-> ( 1 / x ) ) $=

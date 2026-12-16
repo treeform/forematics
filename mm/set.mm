@@ -444610,6 +444610,88 @@ $)
       CYOUUCAIXKXMQPXNXNPXNWJXOXPUUCUVIXQXRXNXSXPXTXPYAYBVQ $.
   $}
 
+  ${
+    $( The logarithm to a real base greater than 1 is monotone.  This
+       generalizes ~ logbleb to real bases.  Ported from theorem
+       "Real.logb__le__logb" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Base).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    relogbleb $p |- ( ( ( B e. RR+ /\ 1 < B ) /\ X e. RR+ /\ Y e. RR+ ) ->
+        ( X <_ Y <-> ( B logb X ) <_ ( B logb Y ) ) ) $=
+      ( crp wcel c1 wbr cle clog cfv cdiv co clogb syl2anc relogcld cc cc0 cdif
+      wceq wne clt wa w3a wb simp2 simp3 logleb cr simp1l rpred rplogcl lediv1d
+      simp1r bitrd cpr csn rpcnd rpne0d 1red eldifpr syl3anbrc rpcndif0 logbval
+      gtned syl breq12d bitr4d ) ADEZFAUAGZUBZBDEZCDEZUCZBCHGZBIJZAIJZKLZCIJZVP
+      KLZHGZABMLZACMLZHGVMVNVOVRHGZVTVMVKVLVNWCUDVJVKVLUEZVJVKVLUFZBCUGNVMVOVRV
+      PVMBWDOVMCWEOVMAUHEVIVPDEVMAVHVIVKVLUIZUJVHVIVKVLUMZAUKNULUNVMWAVQWBVSHVM
+      APQFUOREZBPQUPRZEZWAVQSVMAPEAQTAFTWHVMAWFUQVMAWFURVMFAVMUSWGVDAPQFUTVAZVM
+      VKWJWDBVBVEABVCNVMWHCWIEZWBVSSWKVMVLWLWECVBVEACVCNVFVG $.
+  $}
+
+  ${
+    $( The logarithm to a real base greater than 1 is strictly monotone.
+       This generalizes ~ logblt to real bases.  Ported from theorem
+       "Real.logb__lt__logb__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Base).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    relogbltb $p |- ( ( ( B e. RR+ /\ 1 < B ) /\ X e. RR+ /\ Y e. RR+ ) ->
+        ( X < Y <-> ( B logb X ) < ( B logb Y ) ) ) $=
+      ( crp wcel c1 clt wbr clog cfv cdiv co clogb syl2anc relogcld cc cc0 cdif
+      wceq wne wa w3a wb simp2 simp3 logltb simp1l rpred simp1r rplogcl ltdiv1d
+      cr bitrd cpr csn rpcnd rpne0d 1red eldifpr syl3anbrc rpcndif0 syl logbval
+      gtned breq12d bitr4d ) ADEZFAGHZUAZBDEZCDEZUBZBCGHZBIJZAIJZKLZCIJZVOKLZGH
+      ZABMLZACMLZGHVLVMVNVQGHZVSVLVJVKVMWBUCVIVJVKUDZVIVJVKUEZBCUFNVLVNVQVOVLBW
+      COVLCWDOVLAULEVHVODEVLAVGVHVJVKUGZUHVGVHVJVKUIZAUJNUKUMVLVTVPWAVRGVLAPQFU
+      NREZBPQUORZEZVTVPSVLAPEAQTAFTWGVLAWEUPVLAWEUQVLFAVLURWFVDAPQFUSUTZVLVJWIW
+      CBVAVBABVCNVLWGCWHEZWAVRSWJVLVKWKWDCVAVBACVCNVEVF $.
+  $}
+
+  ${
+    $( The logarithm of a positive real to a real base greater than 1 is
+       nonnegative iff the real is at least 1.  Compare ~ logbgt0b and ~
+       logbge0b .  Ported from theorem "Real.logb__nonneg__iff" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Log.Base).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    relogbge0b $p |- ( ( A e. RR+ /\ ( B e. RR+ /\ 1 < B ) ) -> ( 0 <_ ( B
+        logb A ) <-> 1 <_ A ) ) $=
+      ( crp wcel c1 clt wbr wa cle cc0 clogb co simpr 1rp a1i relogbleb syl3anc
+      wb simpl wne cc wceq simprl rpcnd rpne0d simprr gtned logb1 breq1d bicomd
+      1red bitrd ) ACDZBCDZEBFGZHZHZEAIGZJBAKLZIGZUQURBEKLZUSIGZUTUQUPECDZUMURV
+      BRUMUPMVCUQNOUMUPSBEAPQUQVAJUSIUQBUADBJTBETVAJUBUQBUMUNUOUCZUDUQBVDUEUQEB
+      UQUKUMUNUOUFUGBUHQUIULUJ $.
+  $}
+
+  ${
+    $( The logarithm of a reciprocal changes sign, for any base.  This
+       generalizes ~ logbrec .  Mathlib writes the reciprocal as an inverse.
+       Ported from theorem "Real.logb__inv" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Base).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    relogbrec $p |- ( ( B e. ( CC \ { 0 , 1 } ) /\ A e. RR+ ) -> ( B logb (
+        1 / A ) ) = -u ( B logb A ) ) $=
+      ( cc cc0 c1 cpr cdif wcel crp wa cdiv co clogb cmin cneg wceq 1rp a1i wne
+      simpl simpr relogbdiv syl12anc w3a eldifpr sylib logb1 syl oveq1d eqtr4di
+      eqtrd df-neg ) BCDEFGHZAIHZJZBEAKLMLZDBAMLZNLZUQOUOUPBEMLZUQNLZURUOUMEIHZ
+      UNUPUTPUMUNTZVAUOQRUMUNUAEBAUBUCUOUSDUQNUOBCHBDSBESUDZUSDPUOUMVCVBBCDEUEU
+      FBUGUHUIUKUQULUJ $.
+  $}
+
   $( Example for ~ logbgcd1irr .  The logarithm of nine to base two is
      irrational.  (Contributed by AV, 29-Dec-2022.) $)
   2logb9irr $p |- ( 2 logb 9 ) e. ( RR \ QQ ) $=

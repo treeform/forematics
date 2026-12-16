@@ -236294,6 +236294,184 @@ $)
       QURVMUHUSVMUIBCDUTFGHIQUJUKULVEVCVLABVEVAVJVBVKEFUTDSEFUTDRTUMUOUP $.
   $}
 
+  ${
+    $d y z $.
+    $d y z B $.
+    $d y z K $.
+    $d y z S $.
+    $d y z U $.
+    $d y z X $.
+    $d y z .<_ $.
+    $d y z .< $.
+    clatlublt.b $e |- B = ( Base ` K ) $.
+    clatlublt.l $e |- .<_ = ( le ` K ) $.
+    clatlublt.s $e |- .< = ( lt ` K ) $.
+    clatlublt.u $e |- U = ( lub ` K ) $.
+    $( The supremum of a set is strictly less than an element iff some upper
+       bound of the set is strictly less than that element.  Compare ~
+       clatluble .  Ported from theorem "sSup__lt__iff" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatlublt $p |- ( ( K e. CLat /\ S C_ B /\ X e. B ) -> ( ( U ` S ) .< X
+        <-> E. z e. B ( z .< X /\ A. y e. S y .<_ z ) ) ) $=
+      ( wcel w3a wbr cv wa syl2anc ad2antrr ccla wss wral simp1 simp2 clatlubcl
+      cfv wrex adantr simpr simpl1 lubub syl3anc ralrimiva jca wceq breq1 breq2
+      simpl2 ralbidv anbi12d rspcev ex simprr wb simplr clatluble mpbird simprl
+      cpo wi clatpos syl simp3 3jca plelttr mp2and rexlimdva impbid ) GUANZDCUB
+      ZICNZOZDFUGZIEPZBQZIEPZAQZWFHPZADUCZRZBCUHZWCWEWLWCWERZWDCNZWEWHWDHPZADUC
+      ZRZWLWCWNWEWCVTWAWNVTWAWBUDZVTWAWBUEZCDFGJMUFZSUIWMWEWPWCWEUJWCWPWEWCWOAD
+      WCWHDNZRVTWAXAWOVTWAWBXAUKVTWAWBXAUSWCXAUJCDFGHWHJKMULUMUNUIUOWKWQBWDCWFW
+      DUPZWGWEWJWPWFWDIEUQXBWIWOADWFWDWHHURUTVAVBSVCWCWKWEBCWCWFCNZRZWKWEXDWKRZ
+      WDWFHPZWGWEXEXFWJXDWGWJVDXEVTWAXCXFWJVEWCVTXCWKWRTZWCWAXCWKWSTZWCXCWKVFZA
+      CDFGHWFJKMVGUMVHXDWGWJVIXEGVJNZWNXCWBOXFWGRWEVKXEVTXJXGGVLVMXEWNXCWBXEVTW
+      AWNXGXHWTSXIWCWBXCWKVTWAWBVNTVOCEGHWDWFIJKLVPSVQVCVRVS $.
+  $}
+
+  ${
+    $d y z $.
+    $d y z B $.
+    $d y z K $.
+    $d y z S $.
+    $d y z G $.
+    $d y z X $.
+    $d y z .<_ $.
+    $d y z .< $.
+    clatltglb.b $e |- B = ( Base ` K ) $.
+    clatltglb.l $e |- .<_ = ( le ` K ) $.
+    clatltglb.s $e |- .< = ( lt ` K ) $.
+    clatltglb.g $e |- G = ( glb ` K ) $.
+    $( An element is strictly less than the infimum of a set iff it is
+       strictly less than some lower bound of the set.  This is the dual of ~
+       clatlublt .  Ported from theorem "lt__sInf__iff" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatltglb $p |- ( ( K e. CLat /\ S C_ B /\ X e. B ) -> ( X .< ( G ` S )
+        <-> E. z e. B ( X .< z /\ A. y e. S z .<_ y ) ) ) $=
+      ( wcel w3a wbr cv wa syl2anc ad2antrr ccla wss wral simp1 simp2 clatglbcl
+      cfv wrex adantr simpr simpl1 simpl2 clatglble syl3anc ralrimiva jca breq2
+      breq1 ralbidv anbi12d rspcev ex simprl simprr simplr clatleglb mpbird cpo
+      wceq wb wi clatpos syl simp3 3jca pltletr mp2and rexlimdva impbid ) GUANZ
+      DCUBZICNZOZIDFUGZEPZIBQZEPZWFAQZHPZADUCZRZBCUHZWCWEWLWCWERZWDCNZWEWDWHHPZ
+      ADUCZRZWLWCWNWEWCVTWAWNVTWAWBUDZVTWAWBUEZCDFGJMUFZSUIWMWEWPWCWEUJWCWPWEWC
+      WOADWCWHDNZRVTWAXAWOVTWAWBXAUKVTWAWBXAULWCXAUJCDFGHWHJKMUMUNUOUIUPWKWQBWD
+      CWFWDVIZWGWEWJWPWFWDIEUQXBWIWOADWFWDWHHURUSUTVASVBWCWKWEBCWCWFCNZRZWKWEXD
+      WKRZWGWFWDHPZWEXDWGWJVCXEXFWJXDWGWJVDXEVTXCWAXFWJVJWCVTXCWKWRTZWCXCWKVEZW
+      CWAXCWKWSTZACDFGHWFJKMVFUNVGXEGVHNZWBXCWNOWGXFRWEVKXEVTXJXGGVLVMXEWBXCWNW
+      CWBXCWKVTWAWBVNTXHXEVTWAWNXGXIWTSVOCEGHIWFWDJKLVPSVQVBVRVS $.
+  $}
+
+  ${
+    $d v y z $.
+    $d v y z B $.
+    $d v y z K $.
+    $d v y z S $.
+    $d v y z U $.
+    $d v y z X $.
+    $d v y z .<_ $.
+    $d v y z .< $.
+    clatlubeqlt.b $e |- B = ( Base ` K ) $.
+    clatlubeqlt.l $e |- .<_ = ( le ` K ) $.
+    clatlubeqlt.s $e |- .< = ( lt ` K ) $.
+    clatlubeqlt.u $e |- U = ( lub ` K ) $.
+    $( An upper bound of a set such that every element strictly below it is
+       strictly below some member of the set is the supremum of the set.
+       Compare ~ clatlubeqb .  Ported from theorem
+       "sSup__eq__of__forall__le__of__forall__lt__exists__gt" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatlubeqlt $p |- ( ( K e. CLat /\ S C_ B /\ X e. B ) -> ( ( A. y e. S
+        y .<_ X /\ A. z e. B ( z .< X -> E. y e. S z .< y ) ) -> ( U ` S ) = X
+        ) ) $=
+      ( vv wcel cv wbr wn adantr syl3anc ccla wss w3a wral wrex wi wa cfv simp1
+      wceq simp2 simpr lubub cpo clatpos syl clatlubcl syl2anc sselda pltnle ex
+      con2d ralrimiva ralnex sylib breq2 cbvrexvw sylnib simprr rexbidv imbi12d
+      mpd breq1 rspcv sylc mtod wo simprl wb simp3 clatluble mpbird pleval2 ord
+      mpbid ) GUAOZDCUBZICOZUCZAPZIHQADUDZBPZIEQZWLWJEQZADUEZUFZBCUDZUGZDFUHZIU
+      JZWIWRUGZWSIEQZRWTXAXBWSWJEQZADUEZXAWSNPZEQZNDUEZXDXAXFRZNDUDXGRXAXHNDXAX
+      EDOZUGZXEWSHQZXHXJWFWGXIXKXAWFXIWIWFWRWFWGWHUISZSXAWGXIWIWGWRWFWGWHUKSZSX
+      AXIULCDFGHXEJKMUMTXJGUNOZWSCOZXECOZXKXHUFXAXNXIXAWFXNXLGUOUPZSXAXOXIXAWFW
+      GXOXLXMCDFGJMUQURZSXADCXEXMUSXNXOXPUCZXFXKXSXFXKRCEGHWSXEJKLUTVAVBTVLVCXF
+      NDVDVEXFXCNADXEWJWSEVFVGVHXAXOWQXBXDUFZXRWIWKWQVIWPXTBWSCWLWSUJZWMXBWOXDW
+      LWSIEVMYAWNXCADWLWSWJEVMVJVKVNVOVPXAXBWTXAWSIHQZXBWTVQZXAYBWKWIWKWQVRXAWF
+      WGWHYBWKVSXLXMWIWHWRWFWGWHVTSZACDFGHIJKMWATWBXAXNXOWHYBYCVSXQXRYDCEGHWSIJ
+      KLWCTWEWDVLVA $.
+  $}
+
+  ${
+    $d v y z $.
+    $d v y z B $.
+    $d v y z K $.
+    $d v y z S $.
+    $d v y z G $.
+    $d v y z X $.
+    $d v y z .<_ $.
+    $d v y z .< $.
+    clatglbeqlt.b $e |- B = ( Base ` K ) $.
+    clatglbeqlt.l $e |- .<_ = ( le ` K ) $.
+    clatglbeqlt.s $e |- .< = ( lt ` K ) $.
+    clatglbeqlt.g $e |- G = ( glb ` K ) $.
+    $( A lower bound of a set such that every element strictly above it is
+       strictly above some member of the set is the infimum of the set.  This
+       is the dual of ~ clatlubeqlt .  Ported from theorem
+       "sInf__eq__of__forall__ge__of__forall__gt__exists__lt" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatglbeqlt $p |- ( ( K e. CLat /\ S C_ B /\ X e. B ) -> ( ( A. y e. S
+        X .<_ y /\ A. z e. B ( X .< z -> E. y e. S y .< z ) ) -> ( G ` S ) = X
+        ) ) $=
+      ( vv wcel cv wbr wn adantr syl3anc ccla wss w3a wral wrex wi wa cfv simp1
+      wceq simp2 simpr clatglble cpo clatpos sselda clatglbcl syl2anc pltnle ex
+      syl con2d mpd ralrimiva ralnex sylib breq1 cbvrexvw sylnib simprr rexbidv
+      breq2 imbi12d rspcv sylc mtod wo simprl wb simp3 clatleglb mpbird pleval2
+      mpbid ord eqcomd ) GUAOZDCUBZICOZUCZIAPZHQADUDZIBPZEQZWKWMEQZADUEZUFZBCUD
+      ZUGZDFUHZIUJWJWSUGZIWTXAIWTEQZRIWTUJZXAXBWKWTEQZADUEZXANPZWTEQZNDUEZXEXAX
+      GRZNDUDXHRXAXINDXAXFDOZUGZWTXFHQZXIXKWGWHXJXLXAWGXJWJWGWSWGWHWIUISZSXAWHX
+      JWJWHWSWGWHWIUKSZSXAXJULCDFGHXFJKMUMTXKGUNOZXFCOZWTCOZXLXIUFXAXOXJXAWGXOX
+      MGUOVAZSXADCXFXNUPXAXQXJXAWGWHXQXMXNCDFGJMUQURZSXOXPXQUCZXGXLXTXGXLRCEGHX
+      FWTJKLUSUTVBTVCVDXGNDVEVFXGXDNADXFWKWTEVGVHVIXAXQWRXBXEUFZXSWJWLWRVJWQYAB
+      WTCWMWTUJZWNXBWPXEWMWTIEVLYBWOXDADWMWTWKEVLVKVMVNVOVPXAXBXCXAIWTHQZXBXCVQ
+      ZXAYCWLWJWLWRVRXAWGWIWHYCWLVSXMWJWIWSWGWHWIVTSZXNACDFGHIJKMWATWBXAXOWIXQY
+      CYDVSXRYEXSCEGHIWTJKLWCTWDWEVCWFUT $.
+  $}
+
+  ${
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y G $.
+    $d y .1. $.
+    clatglbeq1sn.b $e |- B = ( Base ` K ) $.
+    clatglbeq1sn.g $e |- G = ( glb ` K ) $.
+    clatglbeq1sn.t $e |- .1. = ( 1. ` K ) $.
+    $( A nonempty set whose infimum is the greatest element is the singleton
+       of the greatest element.  This is the dual of ~ clatlubeq0sn , which
+       ports eq__singleton__bot__of__sSup__eq__bot__of__nonempty; Mathlib
+       generates this dual without writing its name.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clatglbeq1sn $p |- ( ( K e. CLat /\ S C_ B /\ ( S =/= (/) /\ ( G ` S )
+        = .1. ) ) -> S = { .1. } ) $=
+      ( vy ccla wcel wss c0 wne cfv wceq wa w3a csn wb cv wral simp1 clatglbeq1
+      simp3r simp2 syl2anc mpbid simp3l eqsn syl mpbird ) EJKZBALZBMNZBDOCPZQZR
+      ZBCSPZIUACPIBUBZURUPUTUMUNUOUPUEURUMUNUPUTTUMUNUQUCUMUNUQUFIABCDEFGHUDUGU
+      HURUOUSUTTUMUNUOUPUIIBCUJUKUL $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

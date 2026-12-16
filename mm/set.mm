@@ -349651,6 +349651,181 @@ $)
   $}
 
   ${
+    $d x J $.
+    $d x N $.
+    $d x S $.
+    $d x X $.
+    neipsb.1 $e |- X = U. J $.
+    $( A subset of the space is a neighborhood of a set iff it is a
+       neighborhood of each of its points.  Unlike ~ neips , the set may be
+       empty.  Ported from theorem "mem__nhdsSet__iff__forall" in Lean's
+       Mathlib (Mathlib.Topology.NhdsSet).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    neipsb $p |- ( ( J e. Top /\ S C_ X /\ N C_ X ) -> ( N e. ( ( nei ` J )
+        ` S ) <-> A. x e. S N e. ( ( nei ` J ) ` { x } ) ) ) $=
+      ( ctop wcel wss w3a cnei cfv cnt cv csn wral neiint neipssntr bitrd ) CGH
+      BEIDEIJDBCKLZLHBDCMLLIDANOTLHABPBCDEFQABDCEFRS $.
+  $}
+
+  ${
+    neintr.1 $e |- X = U. J $.
+    $( A set is a neighborhood of its interior.  Ported from theorem
+       "mem__nhdsSet__interior" in Lean's Mathlib (Mathlib.Topology.NhdsSet).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    neintr $p |- ( ( J e. Top /\ S C_ X ) -> S e. ( ( nei ` J ) ` ( ( int `
+        J ) ` S ) ) ) $=
+      ( ctop wcel wss wa cnt cfv cnei ssid wb simpl ntrss3 simpr neiint syl3anc
+      mpbiri ) BEFZACGZHZAABIJJZBKJJFZUCUCGZUCLUBTUCCGUAUDUEMTUANABCDOTUAPUCBAC
+      DQRS $.
+  $}
+
+  ${
+    $d x y J $.
+    $d x y S $.
+    $d x y X $.
+    opnneieq.1 $e |- X = U. J $.
+    $( The neighborhoods of an open set are exactly the subsets of the space
+       that include it.  Compare ~ opnssneib .  Ported from theorem
+       "IsOpen.nhdsSet__eq" in Lean's Mathlib (Mathlib.Topology.NhdsSet).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    opnneieq $p |- ( ( J e. Top /\ S e. J ) -> ( ( nei ` J ) ` S ) = { x e.
+        ~P X | S C_ x } ) $=
+      ( vy ctop wcel wa cnei cfv cv wss cpw crab wi neii1 ex adantr pm4.71rd wb
+      opnssneib 3expa pm5.32d bitr4d sseq2 elrab velpw anbi1i bitri bitr4di
+      eqrdv ) CGHZBCHZIZFBCJKKZBALZMZADNZOZUOFLZUPHZVADMZBVAMZIZVAUTHZUOVBVCVBI
+      VEUOVBVCUMVBVCPUNUMVBVCBCVADEQRSTUOVCVDVBUOVCVDVBUAZUMUNVCVGBCVADEUBUCRUD
+      UEVFVAUSHZVDIVEURVDAVAUSUQVABUFUGVHVCVDFDUHUIUJUKUL $.
+  $}
+
+  ${
+    $d x J $.
+    $d x S $.
+    $d x X $.
+    opnneieqb.1 $e |- X = U. J $.
+    $( A set is open iff its neighborhoods are exactly the subsets of the
+       space that include it.  Compare ~ opnneieq .  Ported from theorem
+       "nhdsSet__eq__principal__iff" in Lean's Mathlib
+       (Mathlib.Topology.NhdsSet).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnneieqb $p |- ( ( J e. Top /\ S C_ X ) -> ( ( ( nei ` J ) ` S ) = { x
+        e. ~P X | S C_ x } <-> S e. J ) ) $=
+      ( ctop wcel wss wa cnei cfv cv cpw crab wceq wi simpr wb simpl syl topopn
+      elpw2g mpbird ssid jctir sseq2 elrab sylibr eleq2 biimprd opnneiid sylibd
+      com12 opnneieq ex impbid ) CFGZBDHZIZBCJKKZBALZHZADMZNZOZBCGZUSVEBUTGZVFU
+      SBVDGZVEVGPUSBVCGZBBHZIVHUSVIVJUSVIURUQURQUSDCGZVIURRUSUQVKUQURSZCDEUATBD
+      CUBTUCBUDUEVBVJABVCVABBUFUGUHVEVHVGVEVGVHUTVDBUIUJUMTUSUQVGVFRVLCBUKTULUS
+      UQVFVEPVLUQVFVEABCDEUNUOTUP $.
+  $}
+
+  ${
+    nei0ss.1 $e |- X = U. J $.
+    $( Every subset of the space is a neighborhood of the empty set.
+       Compare ~ 0nei .  Ported from theorem "mem__nhdsSet__empty" in Lean's
+       Mathlib (Mathlib.Topology.NhdsSet).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nei0ss $p |- ( ( J e. Top /\ N C_ X ) -> N e. ( ( nei ` J ) ` (/) ) )
+        $=
+      ( ctop wcel wss wa cnei cfv simpl 0nei syl 0ss a1i simpr ssnei2 syl22anc
+      c0 ) AEFZBCGZHZTSSAIJJZFZSBGZUABUCFTUAKZUBTUDUFALMUEUBBNOTUAPSABSCDQR $.
+  $}
+
+  ${
+    $d y J $.
+    $d y X $.
+    nei0.1 $e |- X = U. J $.
+    $( The neighborhoods of the empty set are all subsets of the space.
+       Compare ~ nei0ss .  Ported from theorem "nhdsSet__empty" in Lean's
+       Mathlib (Mathlib.Topology.NhdsSet).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nei0 $p |- ( J e. Top -> ( ( nei ` J ) ` (/) ) = ~P X ) $=
+      ( vy ctop wcel c0 cnei cfv cpw cv wss neii1 ex nei0ss velpw bitr4di eqrdv
+      impbid ) AEFZDGAHIIZBJZTDKZUAFZUCBLZUCUBFTUDUETUDUEGAUCBCMNTUEUDAUCBCONSD
+      BPQR $.
+  $}
+
+  ${
+    $d y J $.
+    $d y X $.
+    neitop.1 $e |- X = U. J $.
+    $( The only neighborhood of the whole space is the space itself.
+       Compare ~ tpnei .  Ported from theorem "nhdsSet__univ" in Lean's Mathlib
+       (Mathlib.Topology.NhdsSet).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    neitop $p |- ( J e. Top -> ( ( nei ` J ) ` X ) = { X } ) $=
+      ( vy ctop wcel cnei cfv csn cv wceq wa neii1 ssnei eqssd ex wi ssid tpnei
+      wss mpbii eleq1 biimprcd syl impbid velsn bitr4di eqrdv ) AEFZDBAGHHZBIZU
+      IDJZUJFZULBKZULUKFUIUMUNUIUMUNUIUMLULBBAULBCMBAULNOPUIBUJFZUNUMQUIBBTUOBR
+      BABCSUAUNUMUOULBUJUBUCUDUEDBUFUGUH $.
+  $}
+
+  ${
+    neiun.1 $e |- X = U. J $.
+    $( The union of a neighborhood of one set and a neighborhood of another
+       set is a neighborhood of the union of the two sets.  Ported from theorem
+       "union__mem__nhdsSet" in Lean's Mathlib (Mathlib.Topology.NhdsSet).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    neiun $p |- ( ( J e. Top /\ M e. ( ( nei ` J ) ` A ) /\ N e. ( ( nei `
+        J ) ` B ) ) -> ( M u. N ) e. ( ( nei ` J ) ` ( A u. B ) ) ) $=
+      ( ctop wcel cfv cun wss neiss2 syl2anc neii1 neiint syl3anc mpbid unssd
+      wb cnei w3a cnt simp2 simp1 simp3 unss12 ntrun sstrd mpbird ) CHIZDACUAJZ
+      JIZEBULJIZUBZDEKZABKZULJIZUQUPCUCJZJZLZUOUQDUSJZEUSJZKZUTUOAVBLZBVCLZUQVD
+      LUOUMVEUKUMUNUDZUOUKAFLZDFLZUMVETUKUMUNUEZUOUKUMVHVJVGACDFGMNZUOUKUMVIVJV
+      GACDFGONZACDFGPQRUOUNVFUKUMUNUFZUOUKBFLZEFLZUNVFTVJUOUKUNVNVJVMBCEFGMNZUO
+      UKUNVOVJVMBCEFGONZBCEFGPQRAVBBVCUGNUOUKVIVOVDUTLVJVLVQDECFGUHQUIUOUKUQFLU
+      PFLURVATVJUOABFVKVPSUODEFVLVQSUQCUPFGPQUJ $.
+  $}
+
+  ${
+    $d y A $.
+    $d y B $.
+    $d y J $.
+    $d y X $.
+    neiuneq.1 $e |- X = U. J $.
+    $( The neighborhoods of a union of two sets are the common neighborhoods
+       of the two sets.  Compare ~ neiun .  Ported from theorem
+       "nhdsSet__union" in Lean's Mathlib (Mathlib.Topology.NhdsSet).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    neiuneq $p |- ( J e. Top -> ( ( nei ` J ) ` ( A u. B ) ) = ( ( ( nei `
+        J ) ` A ) i^i ( ( nei ` J ) ` B ) ) ) $=
+      ( vy ctop wcel cun cnei cfv cin cv wa wss ssun1 neiss mp3an3 ssun2 ex jca
+      w3a neiun unidm eleq1i sylib 3expb impbid elin bitr4di eqrdv ) CGHZFABIZC
+      JKZKZAUNKZBUNKZLZULFMZUOHZUSUPHZUSUQHZNZUSURHULUTVCULUTVCULUTNVAVBULUTAUM
+      OVAABPAUMCUSQRULUTBUMOVBBASBUMCUSQRUATULVCUTULVAVBUTULVAVBUBUSUSIZUOHUTAB
+      CUSUSDEUCVDUSUOUSUDUEUFUGTUHUSUPUQUIUJUK $.
+  $}
+
+  ${
     $d f x J $.  $d f x K $.  $d f x L $.  $d f x X $.
     cnss1.1 $e |- X = U. J $.
     $( If the topology ` K ` is finer than ` J ` , then there are more

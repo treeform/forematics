@@ -294482,6 +294482,51 @@ $)
       VLDULUMTDUNTDUOTBDHIJUPTONBCDHGFIKUQURUSPUTVB $.
   $}
 
+  ${
+    orngmulge0bi.b $e |- B = ( Base ` R ) $.
+    orngmulge0bi.t $e |- .x. = ( .r ` R ) $.
+    orngmulge0bi.z $e |- .0. = ( 0g ` R ) $.
+    orngmulge0bi.l $e |- .<_ = ( le ` R ) $.
+    orngmulge0bi.r $e |- ( ph -> R e. oRing ) $.
+    orngmulge0bi.d $e |- ( ph -> R e. DivRing ) $.
+    orngmulge0bi.x $e |- ( ph -> X e. B ) $.
+    orngmulge0bi.y $e |- ( ph -> Y e. B ) $.
+    $( In an ordered division ring, a product is nonnegative iff both
+       factors are nonnegative or both are nonpositive.  Compare ~ orngmulgt0bi
+       .  Ported from theorem "mul__nonneg__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    orngmulge0bi $p |- ( ph -> ( .0. .<_ ( X .x. Y ) <-> ( ( .0. .<_ X /\
+        .0. .<_ Y ) \/ ( X .<_ .0. /\ Y .<_ .0. ) ) ) ) $=
+      ( wbr wa wcel ad3antrrr co wo cplt cfv simplr simpr jca olcd simpllr ctos
+      wn wb comnd cogrp corng orngogrp syl cgrp isogrp simprbi omndtos orngring
+      crg ringgrp grpidcl eqid tltnle syl3anc tospos ad4antr ringcl orngmullt0r
+      cpo cdr pltnle syl31anc ex sylbird con4d wi pltle orcd ad2antrr tosleorgt
+      mpd mpjaodan orngmullt0 adantr simprl simprr syl122anc orngmulge0n impbid
+      orngmul jaod ) AHFGDUAZEQZHFEQZHGEQZRZFHEQZGHEQZRZUBZAWQXDAWQRZXAXDHFCUCU
+      DZQZXEXARZXBXDHGXFQZXHXBRZXCWTXJXAXBXEXAXBUEXHXBUFUGUHXHXIRZWTXCXKWRWSXKW
+      QWRAWQXAXIUIXKWRWQXKWRUKZFHXFQZWQUKZXKCUJSZFBSZHBSZXMXLULAXOWQXAXIACUMSZX
+      OACUNSZXRACUOSZXSMCUPUQXSCURSZXRCUSUTUQCVAUQZTAXPWQXAXIOTAXQWQXAXIAYAXQAC
+      VCSZYAAXTYCMCVBUQZCVDUQBCHIKVEUQZTZBXFCEFHILXFVFZVGVHXKXMXNXKXMRZCVMSZWPB
+      SZXQWPHXFQZXNAYIWQXAXIXMAXOYIYBCVIUQZVJAYJWQXAXIXMAYCXPGBSZYJYDOPBCDFGIJV
+      KVHZVJAXQWQXAXIXMYEVJYHBCXFDFGHIJKYGAXTWQXAXIXMMVJACVNSZWQXAXIXMNVJAXPWQX
+      AXIXMOVJAYMWQXAXIXMPVJXKXMUFXHXIXMUEVLBXFCEWPHILYGVOZVPVQVRVSWEXKXIWSXHXI
+      UFXKXTXQYMXIWSVTAXTWQXAXIMTYFAYMWQXAXIPTUOBBXFCEHGLYGWAVHWEUGWBXHXOYMXQXB
+      XIUBAXOWQXAYBWCAYMWQXAPWCAXQWQXAYEWCBXFCEGHILYGWDVHWFXEXGRZWTXCYQWRWSYQXG
+      WRXEXGUFYQXTXQXPXGWRVTAXTWQXGMWCAXQWQXGYEWCZAXPWQXGOWCUOBBXFCEHFLYGWAVHWE
+      YQWQWSAWQXGUEYQWSWQYQWSUKZGHXFQZXNYQXOYMXQYTYSULAXOWQXGYBWCAYMWQXGPWCYRBX
+      FCEGHILYGVGVHYQYTXNYQYTRZYIYJXQYKXNAYIWQXGYTYLTAYJWQXGYTYNTAXQWQXGYTYETUU
+      ABCXFDFGHIJKYGAXTWQXGYTMTAYOWQXGYTNTAXPWQXGYTOTAYMWQXGYTPTXEXGYTUEYQYTUFW
+      GYPVPVQVRVSWEUGWBXEXOXPXQXAXGUBAXOWQYBWHAXPWQOWHAXQWQYEWHBXFCEFHILYGWDVHW
+      FVQAWTWQXCAWTWQAWTRXTXPWRYMWSWQAXTWTMWHAXPWTOWHAWRWSWIAYMWTPWHAWRWSWJBCDE
+      FGHILKJWNWKVQAXCWQAXCRBCDEFGHIJKLAXTXCMWHAXPXCOWHAYMXCPWHAXAXBWIAXAXBWJWL
+      VQWOWM $.
+  $}
+
   $( Every subfield of an ordered field is also an ordered field.  (Contributed
      by Thierry Arnoux, 21-Jan-2018.) $)
   subofld $p |- ( ( F e. oField /\ ( F |`s A ) e. Field )

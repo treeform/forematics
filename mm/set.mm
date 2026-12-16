@@ -188710,6 +188710,106 @@ $)
   $}
 
   ${
+    $d k A $.
+    $d k ph $.
+    fsumle0.a $e |- ( ph -> A e. Fin ) $.
+    fsumle0.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumle0.l $e |- ( ( ph /\ k e. A ) -> B <_ 0 ) $.
+    $( A finite sum of nonpositive real numbers is nonpositive.  Compare ~
+       fsumge0 .  Ported from theorem "Finset.sum__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumle0 $p |- ( ph -> sum_ k e. A B <_ 0 ) $=
+      ( csu cc0 cle cv wcel wa 0red fsumle cuz cfv wss cfn wo wceq olcd breqtrd
+      sumz syl ) ABCDHBIDHZIJABCIDEFADKBLMNGOABIPQRZBSLZTUFIUAAUHUGEUBBDIUDUEUC
+      $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    $d k C $.
+    fsumltss.a $e |- ( ph -> A e. Fin ) $.
+    fsumltss.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumltss.s $e |- ( ph -> C C_ A ) $.
+    fsumltss.n $e |- ( ( ph /\ k e. ( A \ C ) ) -> 0 <_ B ) $.
+    fsumltss.e $e |- ( ph -> E. k e. ( A \ C ) 0 < B ) $.
+    $( A finite sum over a subset is less than the sum over the whole set if
+       the terms outside the subset are nonnegative and one of them is
+       positive.  Compare ~ fsumless .  Ported from theorem
+       "Finset.sum__lt__sum__of__subset" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsumltss $p |- ( ph -> sum_ k e. C B < sum_ k e. A B ) $=
+      ( csu cdif caddc clt wbr cfn wcel sselda syldan fsumrecl co cc0 diffi syl
+      cv cr difssd fsumgt0 ssfid ltaddpos2d mpbid wa recnd fsumdif breqtrd ) AD
+      CEKZBDLZCEKZUPMUAZBCEKNAUBURNOUPUSNOAUQCEABPQUQPQFBDUCUDZAEUEZUQQVABQZCUF
+      QZAUQBVAABDUGRGSZIJUHAURUPAUQCEUTVDTADCEABDFHUIAVADQVBVCADBVAHRGSTUJUKADB
+      CEHFAVBULCGUMUNUO $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fsummulself0.a $e |- ( ph -> A e. Fin ) $.
+    fsummulself0.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    $( A finite sum of products of real numbers with themselves is zero
+       exactly when every term is zero.  Compare ~ fsumsqeq0 .  Ported from
+       theorem "Finset.sum__mul__self__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Ring.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsummulself0 $p |- ( ph -> ( sum_ k e. A ( B x. B ) = 0 <-> A. k e. A B
+        = 0 ) ) $=
+      ( cmul co csu cc0 wceq c2 cexp wral cv wcel wa recnd sqvald eqcomd eqeq1d
+      sumeq2dv fsumsqeq0 bitrd ) ABCCGHZDIZJKBCLMHZDIZJKCJKDBNAUFUHJABUEUGDADOB
+      PQZUGUEUICUICFRSTUBUAABCDEFUCUD $.
+  $}
+
+  ${
+    $d k A $.
+    $d k ph $.
+    fsumposex.a $e |- ( ph -> A e. Fin ) $.
+    fsumposex.b $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    fsumposex.z $e |- ( ph -> sum_ k e. A B = 0 ) $.
+    fsumposex.e $e |- ( ph -> E. k e. A B =/= 0 ) $.
+    $( If a finite sum of real numbers is zero and one of its terms is
+       nonzero, then one of its terms is positive.  Ported from theorem
+       "Finset.exists__pos__of__sum__zero__of__exists__nonzero" in Lean's
+       Mathlib (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fsumposex $p |- ( ph -> E. k e. A 0 < B ) $=
+      ( cc0 wbr wn wral wrex wceq wa cneg simpr csu adantr cle clt df-ne rexbii
+      wne rexnal bitri sylib cif iffalse ralimi sumeq2 syl adantl cv wcel recnd
+      fsumneg negeqd eqtrd neg0 eqtrdi wb 0red renegcld ifcld 0le0 a1i breqtrrd
+      iftrued lenltd mpbird le0neg1d mpbid iffalsed pm2.61dan fsum00 jca r19.26
+      cr sylibr wi simprl simprr eqtr3d cc negeq0d ex ralimdva mpd mtod dfrex2
+      ) AICUAJZKZDBLZKWLDBMAWNCINZDBLZACIUDZDBMZWPKZHWRWOKZDBMWSWQWTDBCIUBUCWOD
+      BUEUFUGAWNWPAWNOZWMWLICPZUHZINZOZDBLZWPXAWNXDDBLZOXFXAWNXGAWNQXABXCDRZINZ
+      XGXAXHBXBDRZIWNXHXJNZAWNXCXBNZDBLXKWMXLDBWLIXBUIUJBXCXBDUKULUMAXJINWNAXJI
+      PZIAXJBCDRZPXMABCDEADUNBUOOZCFUPZUQAXNIGURUSUTVASUSAXIXGVBWNABXCDEXOWLIXB
+      VSXOVCXOCFVDVEXOWLIXCTJXOWLOZIIXCTIITJXQVFVGXQWLIXBXOWLQVIVHXOWMOZIXBXCTX
+      RCITJZIXBTJXRXSWMXOWMQZXRCIXOCVSUOWMFSZXRVCVJVKXRCYAVLVMXRWLIXBXTVNVHVOVP
+      SVMVQWMXDDBVRVTAXFWPWAWNAXEWODBXOXEWOXOXEOZWOXBINYBXCXBIYBWLIXBXOWMXDWBVN
+      XOWMXDWCWDYBCXOCWEUOXEXPSWFVKWGWHSWIWGWJWLDBWKVT $.
+  $}
+
+  ${
     $d j A $.  $d k B $.  $d k C $.  $d j k M $.  $d j k N $.  $d j k ph $.
     $d k D $.  $d k E $.
     telfsumo.1 $e |- ( k = j -> A = B ) $.

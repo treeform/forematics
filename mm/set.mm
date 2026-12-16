@@ -259204,6 +259204,351 @@ $)
   $}
 
   ${
+    gexeq0od.b $e |- X = ( Base ` G ) $.
+    gexeq0od.e $e |- E = ( gEx ` G ) $.
+    gexeq0od.o $e |- O = ( od ` G ) $.
+    $( If some element of a group has order zero, the exponent of the group
+       is zero.  Compare ~ gexod .  Ported from theorem
+       "Monoid.exponent__eq__zero__of__order__zero" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexeq0od $p |- ( ( G e. Grp /\ A e. X /\ ( O ` A ) = 0 ) -> E = 0 ) $=
+      ( cgrp wcel cfv cc0 wceq w3a cdvds wbr simp3 wa 3simpa syl gexod eqbrtrrd
+      cz wb cn0 simp1 gexcl nn0zd 0dvds mpbid ) CIJZAEJZADKZLMZNZLBOPZBLMZUOUML
+      BOUKULUNQUOUKULRUMBOPUKULUNSABCDEFGHUATUBUOBUCJUPUQUDUOBUOUKBUEJUKULUNUFB
+      CIEFGUGTUHBUITUJ $.
+  $}
+
+  ${
+    gexmod.b $e |- X = ( Base ` G ) $.
+    gexmod.e $e |- E = ( gEx ` G ) $.
+    gexmod.t $e |- .x. = ( .g ` G ) $.
+    gexmod.z $e |- .0. = ( 0g ` G ) $.
+    $( Multiples of a group element can be taken modulo a nonzero exponent
+       of the group.  Compare ~ odmod .  Ported from theorem
+       "Monoid.pow__eq__mod__exponent" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexmod $p |- ( ( ( G e. Grp /\ A e. X /\ N e. ZZ ) /\ E e. NN ) -> ( (
+        N mod E ) .x. A ) = ( N .x. A ) ) $=
+      ( cgrp wcel cz w3a cn wa co wceq jca cmo simpl1 simpl3 simpr simpl2 gexid
+      syl mulgmodid syl3anc ) DLMZAFMZENMZOZCPMZQZUJULUNQUKCABRGSZQECUARABREABR
+      SUJUKULUNUBUOULUNUJUKULUNUCUMUNUDTUOUKUPUJUKULUNUEZUOUKUPUQABCDFGHIJKUFUG
+      TFBDCEAGHKJUHUI $.
+  $}
+
+  ${
+    $d x E $.
+    $d x G $.
+    $d x M $.
+    $d x V $.
+    $d x X $.
+    $d x .x. $.
+    $d x .0. $.
+    gexmin.b $e |- X = ( Base ` G ) $.
+    gexmin.e $e |- E = ( gEx ` G ) $.
+    gexmin.t $e |- .x. = ( .g ` G ) $.
+    gexmin.z $e |- .0. = ( 0g ` G ) $.
+    $( Any positive integer smaller than the exponent fails to annihilate
+       some element.  Compare ~ gexlem2 .  Ported from theorem
+       "Monoid.exponent__min" in Lean's Mathlib (Mathlib.GroupTheory.Exponent).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    gexmin $p |- ( ( G e. V /\ M e. NN /\ M < E ) -> E. x e. X ( M .x. x )
+        =/= .0. ) $=
+      ( wcel wbr co wn wrex syl c1 sylibr cn clt w3a cv wceq wne wral cle simp3
+      simp2 nnred cn0 simp1 gexcl nn0red ltnled mpbid 3simpa cfz gexlem2 3expia
+      wa wi elfzle2 syl6 mtod rexnal df-ne rexbii ) DFMZEUAMZECUBNZUCZEAUDBOZHU
+      EZPZAGQZVNHUFZAGQVMVOAGUGZPVQVMVSCEUHNZVMVLVTPVJVKVLUIVMECVMEVJVKVLUJUKVM
+      CVMVJCULMVJVKVLUMCDFGIJUNRUOUPUQVMVJVKVBZVSVTVCVJVKVLURWAVSCSEUSOMZVTVJVK
+      VSWBABCDEFGHIJKLUTVACSEVDVERVFVOAGVGTVRVPAGVNHVHVIT $.
+  $}
+
+  ${
+    gexodle.b $e |- X = ( Base ` G ) $.
+    gexodle.e $e |- E = ( gEx ` G ) $.
+    gexodle.o $e |- O = ( od ` G ) $.
+    $( If the exponent of a group is nonzero, it bounds the order of every
+       element.  Compare ~ gexod .  Ported from theorem
+       "Monoid.orderOf__le__exponent" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexodle $p |- ( ( G e. Grp /\ E e. NN /\ A e. X ) -> ( O ` A ) <_ E )
+        $=
+      ( cgrp wcel cn w3a cfv cdvds wbr cle simp1 simp3 gexod syl2anc cz wi odcl
+      cn0 syl nn0zd simp2 dvdsle mpd ) CIJZBKJZAEJZLZADMZBNOZUNBPOZUMUJULUOUJUK
+      ULQUJUKULRZABCDEFGHSTUMUNUAJUKUOUPUBUMUNUMULUNUDJUQACDEFHUCUEUFUJUKULUGUN
+      BUHTUI $.
+  $}
+
+  ${
+    $d x E $.
+    $d x G $.
+    $d x H $.
+    $d x S $.
+    gexsubg.e $e |- E = ( gEx ` G ) $.
+    gexsubg.h $e |- H = ( G |`s S ) $.
+    $( The exponent of a subgroup divides the exponent of the group.
+       Mathlib states this for submonoids.  Ported from theorem
+       "Monoid.exponent__submonoid__dvd" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexsubg $p |- ( S e. ( SubGrp ` G ) -> ( gEx ` H ) || E ) $=
+      ( vx csubg cfv wcel cgex cdvds wbr cod cbs wceq syl eqid syl2anc cgrp wss
+      cv wral simpl simpr subgbas eleqtrrd subgod subgrcl subgss gexod eqbrtrrd
+      wa sseldd ralrimiva cz wb subggrp cn0 gexcl nn0zd gexdvds2 mpbird ) ACHIJ
+      ZDKIZBLMZGUBZDNIZIZBLMZGDOIZUCZVDVJGVKVDVGVKJZUMZVGCNIZIZVIBLVNVDVGAJVPVI
+      PVDVMUDZVNVGVKAVDVMUEVNVDAVKPVQACDFUFQUGZVGVHCDVOAFVORZVHRZUHSVNCTJZVGCOI
+      ZJVPBLMVNVDWAVQACUIZQVNAWBVGVNVDAWBUAVQWBACWBRZUJQVRUNVGBCVOWBWDEVSUKSULU
+      OVDDTJBUPJVFVLUQACDFURVDBVDWABUSJWCBCTWBWDEUTQVAGVEDBVHVKVKRVERVTVBSVC $.
+  $}
+
+  ${
+    $d x E $.
+    $d x F $.
+    $d x G $.
+    $d x H $.
+    $d x X $.
+    $d x Y $.
+    gexghmf1.b $e |- X = ( Base ` G ) $.
+    gexghmf1.y $e |- Y = ( Base ` H ) $.
+    gexghmf1.e $e |- E = ( gEx ` G ) $.
+    $( If there is an injective group homomorphism from ` G ` to ` H ` , the
+       exponent of ` G ` divides the exponent of ` H ` .  Ported from theorem
+       "Monoid.exponent__dvd__of__monoidHom" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexghmf1 $p |- ( ( F e. ( G GrpHom H ) /\ F : X -1-1-> Y ) -> E || (
+        gEx ` H ) ) $=
+      ( vx co wcel wa cfv cdvds wbr syl adantr eqid cgrp cghm wf1 cgex cod wral
+      cv cmhm simpl ghmmhm simpr odmhmf1 syl3anc ghmgrp2 wf f1f ffvelcdmd gexod
+      wceq syl2anc eqbrtrrd ralrimiva cz wb ghmgrp1 gexcl nn0zd gexdvds2 mpbird
+      cn0 ) BCDUAKLZEFBUBZMZADUCNZOPZJUFZCUDNZNZVMOPZJEUEZVLVRJEVLVOELZMZVOBNZD
+      UDNZNZVQVMOWABCDUGKLZVKVTWDVQURVLWEVTVLVJWEVJVKUHZCDBUIQRVLVKVTVJVKUJRZVL
+      VTUJZVOWCBCDVPEFGVPSZWCSZUKULWADTLZWBFLWDVMOPVLWKVTVLVJWKWFCDBUMQZRWAEFVO
+      BWAVKEFBUNWGEFBUOQWHUPWBVMDWCFHVMSZWJUQUSUTVAVLCTLZVMVBLVNVSVCVLVJWNWFCDB
+      VDQVLVMVLWKVMVILWLVMDTFHWMVEQVFJACVMVPEGIWIVGUSVH $.
+  $}
+
+  ${
+    $d x y E $.
+    $d x y F $.
+    $d x y G $.
+    $d x y H $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y $.
+    gexghmfo.b $e |- X = ( Base ` G ) $.
+    gexghmfo.y $e |- Y = ( Base ` H ) $.
+    gexghmfo.e $e |- E = ( gEx ` G ) $.
+    $( If there is a surjective group homomorphism from ` G ` to ` H ` , the
+       exponent of ` H ` divides the exponent of ` G ` .  Ported from theorem
+       "MonoidHom.exponent__dvd" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexghmfo $p |- ( ( F e. ( G GrpHom H ) /\ F : X -onto-> Y ) -> ( gEx `
+        H ) || E ) $=
+      ( vy vx wcel wa cfv cdvds wbr adantr syl2anc syl nn0zd cghm co wfo cv cod
+      cgex wral wceq wrex simpr foelrn wi cmhm simpl ghmmhm eqid odmhmdvds cgrp
+      ghmgrp1 gexod cz cn0 fof ffvelcdmd odcl gexcl dvdstr syl3anc mp2and fveq2
+      wf breq1d biimprcd rexlimdva mpd ralrimiva wb ghmgrp2 gexdvds2 mpbird ) B
+      CDUAUBLZEFBUCZMZDUFNZAOPZJUDZDUENZNZAOPZJFUGZWCWIJFWCWFFLZMZWFKUDZBNZUHZK
+      EUIZWIWLWBWKWPWCWBWKWAWBUJQZWCWKUJKEFWFBUKRWLWOWIKEWLWMELZMZWNWGNZAOPZWOW
+      IULWSWTWMCUENZNZOPZXCAOPZXAWSBCDUMUBLZWRXDWSWAXFWLWAWRWCWAWKWAWBUNZQQZCDB
+      UOSWLWRUJZWMWGBCDXBEGXBUPZWGUPZUQRWSCURLZWRXEWSWAXLXHCDBUSZSZXIWMACXBEGIX
+      JUTRWSWTVALXCVALAVALZXDXEMXAULWSWTWSWNFLWTVBLWSEFWMBWSWBEFBVKWLWBWRWQQEFB
+      VCSXIVDWNDWGFHXKVESTWSXCWSWRXCVBLXIWMCXBEGXJVESTWSAWSXLAVBLZXNACUREGIVFZS
+      TWTXCAVGVHVIWOWIXAWOWHWTAOWFWNWGVJVLVMSVNVOVPWCDURLZXOWEWJVQWCWAXRXGCDBVR
+      SWCAWCXLXPWCWAXLXGXMSXQSTJWDDAWGFHWDUPXKVSRVT $.
+  $}
+
+  ${
+    gexgim.b $e |- X = ( Base ` G ) $.
+    gexgim.y $e |- Y = ( Base ` H ) $.
+    gexgim.e $e |- E = ( gEx ` G ) $.
+    $( Isomorphic groups have the same exponent.  Ported from theorem
+       "Monoid.exponent__eq__of__mulEquiv" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexgim $p |- ( F e. ( G GrpIso H ) -> E = ( gEx ` H ) ) $=
+      ( cgim co wcel cn0 cgex cdvds wbr cgrp syl gexcl syl2anc wceq cghm gimghm
+      cfv ghmgrp1 ghmgrp2 eqid wf1o gimf1o f1of1 gexghmf1 f1ofo gexghmfo dvdseq
+      wf1 wfo syl22anc ) BCDJKLZAMLZDNUDZMLZAUTOPZUTAOPZAUTUAURCQLZUSURBCDUBKLZ
+      VDCDBUCZCDBUERACQEGISRURDQLZVAURVEVGVFCDBUFRUTDQFHUTUGSRURVEEFBUOZVBVFURE
+      FBUHZVHEFCDBGHUIZEFBUJRABCDEFGHIUKTURVEEFBUPZVCVFURVIVKVJEFBULRABCDEFGHIU
+      MTAUTUNUQ $.
+  $}
+
+  ${
+    $d x E $.
+    $d x G $.
+    $d x M $.
+    $d x N $.
+    $d x X $.
+    $d x .x. $.
+    gexsubdvds.b $e |- X = ( Base ` G ) $.
+    gexsubdvds.e $e |- E = ( gEx ` G ) $.
+    gexsubdvds.t $e |- .x. = ( .g ` G ) $.
+    $( Two multiples agree on every element of a group iff the exponent
+       divides the difference of the multipliers.  Compare ~ odcong .  Ported
+       from theorem "Group.exponent__dvd__sub__iff__zpow__eq__zpow" in Lean's
+       Mathlib (Mathlib.GroupTheory.Exponent).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexsubdvds $p |- ( ( G e. Grp /\ M e. ZZ /\ N e. ZZ ) -> ( E || ( M - N
+        ) <-> A. x e. X ( M .x. x ) = ( N .x. x ) ) ) $=
+      ( wcel cz co cdvds wbr cfv wral wb eqid adantr cgrp w3a cmin cv cod simp1
+      wceq simp2 simp3 zsubcld gexdvds2 syl2anc wa simpr jca c0g odcong syl3anc
+      ralbidva bitrd ) DUAKZELKZFLKZUBZCEFUCMZNOZAUDZDUEPZPVENOZAGQZEVGBMFVGBMU
+      GZAGQVDVAVELKVFVJRVAVBVCUFZVDEFVAVBVCUHZVAVBVCUIZUJACDVEVHGHIVHSZUKULVDVI
+      VKAGVDVGGKZUMZVAVPVBVCUMVIVKRVDVAVPVLTVDVPUNVQVBVCVDVBVPVMTVDVCVPVNTUOVGB
+      DEFVHGDUPPZHVOJVRSUQURUSUT $.
+  $}
+
+  ${
+    $d n x E $.
+    $d n x G $.
+    $d n x V $.
+    $d n x X $.
+    $d n x .x. $.
+    $d n x .0. $.
+    $d n x $.
+    gexeq0.b $e |- X = ( Base ` G ) $.
+    gexeq0.e $e |- E = ( gEx ` G ) $.
+    gexeq0.t $e |- .x. = ( .g ` G ) $.
+    gexeq0.z $e |- .0. = ( 0g ` G ) $.
+    $( The exponent of a group is zero iff every positive integer fails to
+       annihilate some element.  Ported from theorem
+       "Monoid.exponent__eq__zero__iff__forall" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexeq0 $p |- ( G e. V -> ( E = 0 <-> A. n e. NN E. x e. X ( n .x. x )
+        =/= .0. ) ) $=
+      ( wcel cc0 wceq co wne wrex cn wn cv wral wa c1 cfz gexlem2 3expia elfznn
+      nnne0 syl syl6 necon2bd df-ne rexbii bitri imbitrrdi ralrimdva gexid rgen
+      rexnal a1i wi simpr oveq1 neeq1d rexbidv rspcv com12 imbitrdi mt2d cn0 wo
+      simpl gexcl elnn0 sylib ord mpd ex impbid ) EFMZDNOZCUAZAUAZBPZHQZAGRZCSU
+      BZWAWBWGCSWAWCSMZUCZWBWEHOZAGUBZTZWGWJWLDNWJWLDUDWCUEPMZDNQZWAWIWLWNABDEW
+      CFGHIJKLUFUGWNDSMZWODWCUHDUIUJUKULWGWKTZAGRWMWFWQAGWEHUMUNWKAGUTUOUPUQWAW
+      HWBWAWHUCZWPTWBWRWPDWDBPZHOZAGUBZXAWRWTAGWDBDEGHIJKLURUSVAWRWPWSHQZAGRZXA
+      TZWRWHWPXCVBWAWHVCWPWHXCWGXCCDSWCDOZWFXBAGXEWEWSHWCDWDBVDVEVFVGVHUJXCWTTZ
+      AGRXDXBXFAGWSHUMUNWTAGUTUOVIVJWRWPWBWRDVKMZWPWBVLWRWAXGWAWHVMDEFGIJVNUJDV
+      OVPVQVRVSVT $.
+  $}
+
+  ${
+    gex2inv.b $e |- X = ( Base ` G ) $.
+    gex2inv.e $e |- E = ( gEx ` G ) $.
+    gex2inv.n $e |- N = ( invg ` G ) $.
+    $( In a group of exponent dividing ` 2 ` , every element is its own
+       inverse.  Mathlib states this for exponent ` 2 ` .  Compare ~ gexdvdsi .
+       Ported from theorem "inv__eq__self__of__exponent__two" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gex2inv $p |- ( ( G e. Grp /\ A e. X /\ E || 2 ) -> ( N ` A ) = A ) $=
+      ( cgrp wcel c2 cdvds wbr w3a cfv wceq cplusg co c0g eqid cmg syl gexdvdsi
+      simp2 mulg2 eqtr3d wb simp1 grpinvid1 syl3anc mpbird ) CIJZAEJZBKLMZNZADO
+      APZAACQOZRZCSOZPZUOKACUAOZRZURUSUOUMVBURPULUMUNUDZEUQVACAFVATZUQTZUEUBAVA
+      BCKEUSFGVDUSTZUCUFUOULUMUMUPUTUGULUMUNUHVCVCEUQCDAAUSFVEVFHUIUJUK $.
+  $}
+
+  ${
+    odeq2inv.b $e |- X = ( Base ` G ) $.
+    odeq2inv.o $e |- O = ( od ` G ) $.
+    odeq2inv.n $e |- N = ( invg ` G ) $.
+    $( An element of order ` 2 ` is its own inverse.  Ported from theorem
+       "inv__eq__self__of__orderOf__eq__two" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odeq2inv $p |- ( ( G e. Grp /\ A e. X /\ ( O ` A ) = 2 ) -> ( N ` A ) =
+        A ) $=
+      ( cgrp wcel cfv c2 wceq w3a cplusg co c0g eqid syl eqtr3d cmg simp2 mulg2
+      simp3 oveq1d odid wb simp1 grpinvid1 syl3anc mpbird ) BIJZAEJZADKZLMZNZAC
+      KAMZAABOKZPZBQKZMZUPLABUAKZPZUSUTUPUMVCUSMULUMUOUBZEURVBBAFVBRZURRZUCSUPU
+      NAVBPZVCUTUPUNLAVBULUMUOUDUEUPUMVGUTMVDAVBBDEUTFGVEUTRZUFSTTUPULUMUMUQVAU
+      GULUMUOUHVDVDEURBCAAUTFVFVHHUIUJUK $.
+  $}
+
+  ${
+    gexgt1.b $e |- X = ( Base ` G ) $.
+    gexgt1.e $e |- E = ( gEx ` G ) $.
+    $( A finite group with more than one element has an exponent greater
+       than ` 1 ` .  Compare ~ gex1 .  Ported from theorem
+       "Monoid.one__lt__exponent" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexgt1 $p |- ( ( G e. Grp /\ X e. Fin /\ 1 < ( # ` X ) ) -> 1 < E ) $=
+      ( cgrp wcel cfn c1 chash cfv clt wbr w3a wne wceq cr wb syl cvv 1re simp3
+      ltne sylancr neneqd c1o cen cmnd simp1 grpmnd fvexi hashen1 ax-mp bitr4di
+      gex1 cbs mtbird neqned cn simp2 gexcl2 syl2anc nngt1ne1 mpbird ) BFGZCHGZ
+      ICJKZLMZNZIALMZAIOZVIAIVIAIPZVGIPZVIVGIVIIQGVHVGIOUAVEVFVHUBIVGUCUDUEVIVL
+      CUFUGMZVMVIBUHGZVLVNRVIVEVOVEVFVHUIZBUJSABCDEUOSCTGVMVNRCBUPDUKCTULUMUNUQ
+      URVIAUSGZVJVKRVIVEVFVQVPVEVFVHUTABCDEVAVBAVCSVD $.
+  $}
+
+  ${
+    $d x G $.
+    $d x H $.
+    $d x X $.
+    $d x Y $.
+    gexqus.b $e |- X = ( Base ` G ) $.
+    gexqus.e $e |- E = ( gEx ` G ) $.
+    gexqus.h $e |- H = ( G /s ( G ~QG Y ) ) $.
+    $( The exponent of a quotient group divides the exponent of the group.
+       Ported from theorem "Group.exponent__quotient__dvd" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexqus $p |- ( Y e. ( NrmSGrp ` G ) -> ( gEx ` H ) || E ) $=
+      ( vx cfv wcel cqg co cbs wfo eqid cvv cgrp wceq a1i cnsg cv cec cmpt cghm
+      cgex cdvds wbr qusghm cqs cqus ovexd nsgsubg subgrcl syl quslem wb qusbas
+      csubg foeq3 mpbid gexghmfo syl2anc ) EBUAJKZIDIUBBELMZUCUDZBCUEMKDCNJZVFO
+      ZCUFJAUGUHIVFBCDEFHVFPZUIVDDDVEUJZVFOZVHVDIVEBCVFDQRCBVEUKMSVDHTZDBNJSVDF
+      TZVIVDBELULZVDEBUSJKBRKEBUMEBUNUOZUPVDVJVGSVKVHUQVDVEBCDQRVLVMVNVOURVJVGD
+      VFUTUOVAAVFBCDVGFVGPGVBVC $.
+  $}
+
+  ${
     $d g n p x G $.  $d g p O $.  $d g n p x P $.  $d g p x X $.
     ispgp.1 $e |- X = ( Base ` G ) $.
     ispgp.2 $e |- O = ( od ` G ) $.

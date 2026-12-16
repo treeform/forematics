@@ -223118,6 +223118,267 @@ $)
     $}
   $}
 
+  ${
+    $d b h k B $.
+    $d b h k C $.
+    $d b h k H $.
+    $d b h k O $.
+    $d b h k X $.
+    $d b h k F $.
+    $d b h k G $.
+    $d b h k ph $.
+    termohomeq.b $e |- B = ( Base ` C ) $.
+    termohomeq.h $e |- H = ( Hom ` C ) $.
+    termohomeq.c $e |- ( ph -> C e. Cat ) $.
+    termohomeq.o $e |- ( ph -> O e. ( TermO ` C ) ) $.
+    termohomeq.x $e |- ( ph -> X e. B ) $.
+    termohomeq.f $e |- ( ph -> F e. ( X H O ) ) $.
+    termohomeq.g $e |- ( ph -> G e. ( X H O ) ) $.
+    $( Any two morphisms to a terminal object are equal.  Compare ~ termoid
+       .  Ported from theorem "CategoryTheory.Limits.IsTerminal.hom__ext" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Limits.Shapes.IsTerminal).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    termohomeq $p |- ( ph -> F = G ) $=
+      ( vh vk vb wceq wcel cv co wral wmo weu oveq1 eleq2d eubidv ctermo cfv wa
+      istermoi mpdan simprd rspcdva eumo syl moel sylib wi eqeq1 rspc2v syl2anc
+      eqeq2 mpd ) APUAZQUAZSZQHGFUBZUCPVIUCZDESZAVFVITZPUDZVJAVLPUEZVMAVFRUAZGF
+      UBZTZPUEZVNRBHVOHSZVQVLPVSVPVIVFVOHGFUFUGUHAGBTZVRRBUCZAGCUIUJTVTWAUKLABC
+      PFGRIJKULUMUNMUOVLPUPUQPQVIURUSADVITEVITVJVKUTNOVHVKDVGSPQDEVIVIVFDVGVAVG
+      EDVDVBVCVE $.
+  $}
+
+  ${
+    $d b h k B $.
+    $d b h k C $.
+    $d b h k H $.
+    $d b h k O $.
+    $d b h k X $.
+    $d b h k F $.
+    $d b h k G $.
+    $d b h k ph $.
+    initohomeq.b $e |- B = ( Base ` C ) $.
+    initohomeq.h $e |- H = ( Hom ` C ) $.
+    initohomeq.c $e |- ( ph -> C e. Cat ) $.
+    initohomeq.o $e |- ( ph -> O e. ( InitO ` C ) ) $.
+    initohomeq.x $e |- ( ph -> X e. B ) $.
+    initohomeq.f $e |- ( ph -> F e. ( O H X ) ) $.
+    initohomeq.g $e |- ( ph -> G e. ( O H X ) ) $.
+    $( Any two morphisms from an initial object are equal.  Compare ~
+       initoid .  Ported from theorem
+       "CategoryTheory.Limits.IsInitial.hom__ext" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Limits.Shapes.IsTerminal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    initohomeq $p |- ( ph -> F = G ) $=
+      ( vh vk vb wceq wcel cv co wral wmo weu oveq2 eleq2d eubidv cinito cfv wa
+      isinitoi mpdan simprd rspcdva eumo syl moel sylib wi eqeq1 rspc2v syl2anc
+      eqeq2 mpd ) APUAZQUAZSZQGHFUBZUCPVIUCZDESZAVFVITZPUDZVJAVLPUEZVMAVFGRUAZF
+      UBZTZPUEZVNRBHVOHSZVQVLPVSVPVIVFVOHGFUFUGUHAGBTZVRRBUCZAGCUIUJTVTWAUKLABC
+      PFGRIJKULUMUNMUOVLPUPUQPQVIURUSADVITEVITVJVKUTNOVHVKDVGSPQDEVIVIVFDVGVAVG
+      EDVDVBVCVE $.
+  $}
+
+  ${
+    $d b h B $.
+    $d b h C $.
+    $d b h H $.
+    $d b h O $.
+    termosect.b $e |- B = ( Base ` C ) $.
+    termosect.h $e |- H = ( Hom ` C ) $.
+    termosect.o2 $e |- .x. = ( comp ` C ) $.
+    termosect.1 $e |- .1. = ( Id ` C ) $.
+    termosect.s $e |- S = ( Sect ` C ) $.
+    termosect.c $e |- ( ph -> C e. Cat ) $.
+    termosect.o $e |- ( ph -> O e. ( TermO ` C ) ) $.
+    termosect.x $e |- ( ph -> X e. B ) $.
+    termosect.f $e |- ( ph -> F e. ( O H X ) ) $.
+    termosect.g $e |- ( ph -> G e. ( X H O ) ) $.
+    $( Any morphism ` F ` out of a terminal object is a section, with any
+       morphism back as its retraction.  Compare ~ termoid .  Ported from
+       theorem "CategoryTheory.Limits.IsTerminal.isSplitMono__from" in Lean's
+       Mathlib (Mathlib.CategoryTheory.Limits.Shapes.IsTerminal).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    termosect $p |- ( ph -> F ( O S X ) G ) $=
+      ( vh vb co wbr cop cfv wceq wcel cv weu wral ctermo istermoi mpdan simpld
+      wa catcocl catidcl termohomeq issect2 mpbird ) AGHJKDUDUEHGJKUFJEUDUDZJFU
+      GZUHABCVCVDIJJLMQRAJBUIZUBUJUCUJJIUDUIUBUKUCBULZAJCUMUGUIVEVFUQRABCUBIJUC
+      LMQUNUOUPZABCEGHIJKJLMNQVGSVGTUAURABCFIJLMOQVGUSUTABCDEFGHIJKLMNOPQVGSTUA
+      VAVB $.
+  $}
+
+  ${
+    $d b h B $.
+    $d b h C $.
+    $d b h H $.
+    $d b h O $.
+    initosect.b $e |- B = ( Base ` C ) $.
+    initosect.h $e |- H = ( Hom ` C ) $.
+    initosect.o2 $e |- .x. = ( comp ` C ) $.
+    initosect.1 $e |- .1. = ( Id ` C ) $.
+    initosect.s $e |- S = ( Sect ` C ) $.
+    initosect.c $e |- ( ph -> C e. Cat ) $.
+    initosect.o $e |- ( ph -> O e. ( InitO ` C ) ) $.
+    initosect.x $e |- ( ph -> X e. B ) $.
+    initosect.f $e |- ( ph -> F e. ( X H O ) ) $.
+    initosect.g $e |- ( ph -> G e. ( O H X ) ) $.
+    $( Any morphism ` F ` into an initial object is a retraction, with any
+       morphism back as its section.  Compare ~ initoid .  Ported from theorem
+       "CategoryTheory.Limits.IsInitial.isSplitEpi__to" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Limits.Shapes.IsTerminal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    initosect $p |- ( ph -> G ( O S X ) F ) $=
+      ( vh vb co wbr cop cfv wceq wcel cv weu wral cinito isinitoi mpdan simpld
+      wa catcocl catidcl initohomeq issect2 mpbird ) AHGJKDUDUEGHJKUFJEUDUDZJFU
+      GZUHABCVCVDIJJLMQRAJBUIZUBUJJUCUJIUDUIUBUKUCBULZAJCUMUGUIVEVFUQRABCUBIJUC
+      LMQUNUOUPZABCEHGIJKJLMNQVGSVGUATURABCFIJLMOQVGUSUTABCDEFHGIJKLMNOPQVGSUAT
+      VAVB $.
+  $}
+
+  ${
+    $d b h B $.
+    $d b h C $.
+    $d b h H $.
+    $d b h O $.
+    $d b h X $.
+    $d h F $.
+    $d h M $.
+    $d b h ph $.
+    termomon.b $e |- B = ( Base ` C ) $.
+    termomon.h $e |- H = ( Hom ` C ) $.
+    termomon.m $e |- M = ( Mono ` C ) $.
+    termomon.c $e |- ( ph -> C e. Cat ) $.
+    termomon.o $e |- ( ph -> O e. ( TermO ` C ) ) $.
+    termomon.x $e |- ( ph -> X e. B ) $.
+    termomon.f $e |- ( ph -> F e. ( O H X ) ) $.
+    $( Any morphism out of a terminal object is a monomorphism.  Compare ~
+       termosect .  Ported from theorem
+       "CategoryTheory.Limits.IsTerminal.mono__from" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Limits.Shapes.IsTerminal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    termomon $p |- ( ph -> F e. ( O M X ) ) $=
+      ( vh vb co wcel adantr cv wex weu wceq oveq1 eleq2d eubidv wral ctermo wa
+      cfv istermoi mpdan simprd rspcdva euex syl csect eqid ccat cco ccid simpr
+      simpld termosect sectmon ex exlimdv mpd ) APUAZHGERZSZPUBZDGHFRSZAVLPUCZV
+      MAVJQUAZGERZSZPUCZVOQBHVPHUDZVRVLPVTVQVKVJVPHGEUEUFUGAGBSZVSQBUHZAGCUIUKS
+      ZWAWBUJMABCPEGQIJLULUMZUNNUOVLPUPUQAVLVNPAVLVNAVLUJZBCCURUKZDVJFGHIKWFUSZ
+      ACUTSVLLTZAWAVLAWAWBWDVDTAHBSVLNTZWEBCWFCVAUKZCVBUKZDVJEGHIJWJUSWKUSWGWHA
+      WCVLMTWIADGHERSVLOTAVLVCVEVFVGVHVI $.
+  $}
+
+  ${
+    $d b h B $.
+    $d b h C $.
+    $d b h H $.
+    $d b h O $.
+    $d b h X $.
+    $d h E $.
+    $d h F $.
+    $d b h ph $.
+    initoepi.b $e |- B = ( Base ` C ) $.
+    initoepi.h $e |- H = ( Hom ` C ) $.
+    initoepi.e $e |- E = ( Epi ` C ) $.
+    initoepi.c $e |- ( ph -> C e. Cat ) $.
+    initoepi.o $e |- ( ph -> O e. ( InitO ` C ) ) $.
+    initoepi.x $e |- ( ph -> X e. B ) $.
+    initoepi.f $e |- ( ph -> F e. ( X H O ) ) $.
+    $( Any morphism into an initial object is an epimorphism.  Compare ~
+       initosect .  Ported from theorem
+       "CategoryTheory.Limits.IsInitial.epi__to" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Limits.Shapes.IsTerminal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    initoepi $p |- ( ph -> F e. ( X E O ) ) $=
+      ( vh vb co wcel adantr cv wex weu wceq oveq2 eleq2d eubidv wral cinito wa
+      cfv isinitoi mpdan simprd rspcdva euex syl csect eqid ccat cco ccid simpr
+      simpld initosect sectepi ex exlimdv mpd ) APUAZGHFRZSZPUBZEHGDRSZAVLPUCZV
+      MAVJGQUAZFRZSZPUCZVOQBHVPHUDZVRVLPVTVQVKVJVPHGFUEUFUGAGBSZVSQBUHZAGCUIUKS
+      ZWAWBUJMABCPFGQIJLULUMZUNNUOVLPUPUQAVLVNPAVLVNAVLUJZBCCURUKZDVJEGHIKWFUSZ
+      ACUTSVLLTZAWAVLAWAWBWDVDTAHBSVLNTZWEBCWFCVAUKZCVBUKZEVJFGHIJWJUSWKUSWGWHA
+      WCVLMTWIAEHGFRSVLOTAVLVCVEVFVGVHVI $.
+  $}
+
+  ${
+    $d b h A $.
+    $d b h B $.
+    $d b h C $.
+    $d h F $.
+    $d b h ph $.
+    termoiso.c $e |- ( ph -> C e. Cat ) $.
+    termoiso.a $e |- ( ph -> A e. ( TermO ` C ) ) $.
+    termoiso.b $e |- ( ph -> B e. ( TermO ` C ) ) $.
+    termoiso.f $e |- ( ph -> F e. ( A ( Hom ` C ) B ) ) $.
+    $( Any morphism between terminal objects is an isomorphism.  Compare ~
+       2termoinv .  Ported from theorem
+       "CategoryTheory.Limits.isIso__of__isTerminal" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Limits.Shapes.IsTerminal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    termoiso $p |- ( ph -> F e. ( A ( Iso ` C ) B ) ) $=
+      ( vh vb cv cfv co wcel weu wa eqid termoo adantr chom wex ciso wceq oveq1
+      cbs eleq2d eubidv wral ctermo istermoi mpdan simprd ccat sylc rspcdva syl
+      euex cinv wbr simpl simpr 2termoinv syl3anc inviso1 ex exlimdv mpd ) AJLZ
+      CBDUAMZNZOZJUBZEBCDUCMZNOZAVLJPZVMAVIKLZBVJNZOZJPZVPKDUFMZCVQCUDZVSVLJWBV
+      RVKVIVQCBVJUEUGUHABWAOZVTKWAUIZABDUJMZOZWCWDQGAWADJVJBKWARZVJRFUKULUMADUN
+      OZCWEOCWAOZFHDCSUOZUPVLJURUQAVLVOJAVLVOAVLQZWADEVIVNDUSMZBCWGWLRAWHVLFTAW
+      CVLAWHWFWCFGDBSUOTAWIVLWJTVNRWKAVLEBCVJNOZEVIBCWLNUTAVLVAAVLVBAWMVLITABCD
+      EVIFGHVCVDVEVFVGVH $.
+  $}
+
+  ${
+    $d b h A $.
+    $d b h B $.
+    $d b h C $.
+    $d h F $.
+    $d b h ph $.
+    initoiso.c $e |- ( ph -> C e. Cat ) $.
+    initoiso.a $e |- ( ph -> A e. ( InitO ` C ) ) $.
+    initoiso.b $e |- ( ph -> B e. ( InitO ` C ) ) $.
+    initoiso.f $e |- ( ph -> F e. ( A ( Hom ` C ) B ) ) $.
+    $( Any morphism between initial objects is an isomorphism.  Compare ~
+       2initoinv .  Ported from theorem
+       "CategoryTheory.Limits.isIso__of__isInitial" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Limits.Shapes.IsTerminal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    initoiso $p |- ( ph -> F e. ( A ( Iso ` C ) B ) ) $=
+      ( vh vb cv cfv co wcel weu wa eqid initoo adantr chom wex ciso wceq oveq2
+      cbs eleq2d eubidv wral cinito isinitoi mpdan simprd ccat sylc rspcdva syl
+      euex cinv wbr simpl simpr 2initoinv syl3anc inviso1 ex exlimdv mpd ) AJLZ
+      CBDUAMZNZOZJUBZEBCDUCMZNOZAVLJPZVMAVICKLZVJNZOZJPZVPKDUFMZBVQBUDZVSVLJWBV
+      RVKVIVQBCVJUEUGUHACWAOZVTKWAUIZACDUJMZOZWCWDQHAWADJVJCKWARZVJRFUKULUMADUN
+      OZBWEOBWAOZFGDBSUOZUPVLJURUQAVLVOJAVLVOAVLQZWADEVIVNDUSMZBCWGWLRAWHVLFTAW
+      IVLWJTAWCVLAWHWFWCFHDCSUOTVNRWKAVLEBCVJNOZEVIBCWLNUTAVLVAAVLVBAWMVLITABCD
+      EVIFGHVCVDVEVFVGVH $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

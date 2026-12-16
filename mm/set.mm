@@ -334060,6 +334060,172 @@ $)
       $.
   $}
 
+  ${
+    mdetmulcom.a $e |- A = ( N Mat R ) $.
+    mdetmulcom.b $e |- B = ( Base ` A ) $.
+    mdetmulcom.d $e |- D = ( N maDet R ) $.
+    mdetmulcom.t $e |- .x. = ( .r ` R ) $.
+    mdetmulcom.x $e |- .xb = ( .r ` A ) $.
+    $( The determinant of a product of two square matrices does not depend
+       on the order of the factors.  Ported from theorem
+       "Matrix.det__mul__comm" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Determinant.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mdetmulcom $p |- ( ( R e. CRing /\ F e. B /\ G e. B ) -> ( D ` ( F .xb
+        G ) ) = ( D ` ( G .xb F ) ) ) $=
+      ( wcel co cfv wceq mdetmul syl3anc ccrg w3a simp1 simp2 simp3 eqid mdetcl
+      cbs syl2anc crngcom eqtrd eqtr4d ) DUAOZGBOZHBOZUBZGHEPCQZHCQZGCQZFPZHGEP
+      CQZUPUQUSURFPZUTUPUMUNUOUQVBRUMUNUOUCZUMUNUOUDZUMUNUOUEZABCDEFGHIJKLMNSTU
+      PUMUSDUHQZOZURVFOZVBUTRVCUPUMUNVGVCVDABCDVFGILJKVFUFZUGUIUPUMUOVHVCVEABCD
+      VFHILJKVIUGUIVFDFUSURVIMUJTUKUPUMUOUNVAUTRVCVEVDABCDEFHGIJKLMNSTUL $.
+  $}
+
+  ${
+    mdetmul12.a $e |- A = ( N Mat R ) $.
+    mdetmul12.b $e |- B = ( Base ` A ) $.
+    mdetmul12.d $e |- D = ( N maDet R ) $.
+    mdetmul12.t $e |- .x. = ( .r ` R ) $.
+    mdetmul12.x $e |- .xb = ( .r ` A ) $.
+    $( The determinant of a threefold product of square matrices is
+       unchanged when the first two factors are swapped, with the product
+       grouped to the right.  Ported from theorem "Matrix.det__mul__left__comm"
+       in Lean's Mathlib (Mathlib.LinearAlgebra.Matrix.Determinant.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mdetmul12 $p |- ( ( R e. CRing /\ ( F e. B /\ G e. B /\ H e. B ) ) -> (
+        D ` ( F .xb ( G .xb H ) ) ) = ( D ` ( G .xb ( F .xb H ) ) ) ) $=
+      ( wcel co cfv wceq syl3anc ccrg w3a wa simpl simpr1 crg cfn matrcl simpld
+      cvv syl crngringd matring syl2anc simpr2 simpr3 ringcl mdetmul oveq2d cbs
+      eqid mdetcl crng12d 3eqtrd eqtrd eqtr4d ) DUAPZGBPZHBPZIBPZUBZUCZGHIEQZEQ
+      CRZHCRZGCRZICRZFQZFQZHGIEQZEQCRZVLVNVPVMCRZFQZVPVOVQFQZFQVSVLVGVHVMBPZVNW
+      CSVGVKUDZVGVHVIVJUEZVLAUFPZVIVJWEVLJUGPZDUFPWHVLWIDUJPZVLVHWIWJUCWGABDJGK
+      LUHUKUIVLDWFULADJKUMUNZVGVHVIVJUOZVGVHVIVJUPZBAEHILOUQTABCDEFGVMJKLMNOURT
+      VLWBWDVPFVLVGVIVJWBWDSWFWLWMABCDEFHIJKLMNOURTUSVLDUTRZDFVPVOVQWNVAZNWFVLV
+      GVHVPWNPWFWGABCDWNGJMKLWOVBUNVLVGVIVOWNPWFWLABCDWNHJMKLWOVBUNVLVGVJVQWNPW
+      FWMABCDWNIJMKLWOVBUNVCVDVLWAVOVTCRZFQZVSVLVGVIVTBPZWAWQSWFWLVLWHVHVJWRWKW
+      GWMBAEGILOUQTABCDEFHVTJKLMNOURTVLWPVRVOFVLVGVHVJWPVRSWFWGWMABCDEFGIJKLMNO
+      URTUSVEVF $.
+  $}
+
+  ${
+    mdetmul32.a $e |- A = ( N Mat R ) $.
+    mdetmul32.b $e |- B = ( Base ` A ) $.
+    mdetmul32.d $e |- D = ( N maDet R ) $.
+    mdetmul32.t $e |- .x. = ( .r ` R ) $.
+    mdetmul32.x $e |- .xb = ( .r ` A ) $.
+    $( The determinant of a threefold product of square matrices is
+       unchanged when the last two factors are swapped, with the product
+       grouped to the left.  Ported from theorem "Matrix.det__mul__right__comm"
+       in Lean's Mathlib (Mathlib.LinearAlgebra.Matrix.Determinant.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mdetmul32 $p |- ( ( R e. CRing /\ ( F e. B /\ G e. B /\ H e. B ) ) -> (
+        D ` ( ( F .xb G ) .xb H ) ) = ( D ` ( ( F .xb H ) .xb G ) ) ) $=
+      ( wcel co cfv wceq syl3anc ccrg w3a wa simpl crg cfn simpr1 matrcl simpld
+      cvv syl crngringd matring syl2anc simpr2 ringcl simpr3 mdetmul oveq1d cbs
+      eqid mdetcl crng32d 3eqtrd eqtrd eqtr4d ) DUAPZGBPZHBPZIBPZUBZUCZGHEQZIEQ
+      CRZGCRZICRZFQZHCRZFQZGIEQZHEQCRZVLVNVMCRZVPFQZVOVRFQZVPFQVSVLVGVMBPZVJVNW
+      CSVGVKUDZVLAUEPZVHVIWEVLJUFPZDUEPWGVLWHDUJPZVLVHWHWIUCVGVHVIVJUGZABDJGKLU
+      HUKUIVLDWFULADJKUMUNZWJVGVHVIVJUOZBAEGHLOUPTVGVHVIVJUQZABCDEFVMIJKLMNOURT
+      VLWBWDVPFVLVGVHVIWBWDSWFWJWLABCDEFGHJKLMNOURTUSVLDUTRZDFVOVRVPWNVAZNWFVLV
+      GVHVOWNPWFWJABCDWNGJMKLWOVBUNVLVGVIVRWNPWFWLABCDWNHJMKLWOVBUNVLVGVJVPWNPW
+      FWMABCDWNIJMKLWOVBUNVCVDVLWAVTCRZVRFQZVSVLVGVTBPZVIWAWQSWFVLWGVHVJWRWKWJW
+      MBAEGILOUPTWLABCDEFVTHJKLMNOURTVLWPVQVRFVLVGVHVJWPVQSWFWJWMABCDEFGIJKLMNO
+      URTUSVEVF $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j B $.
+    $d i j C $.
+    $d i j D $.
+    $d i j G $.
+    $d i j K $.
+    $d i j M $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .* $.
+    $d i j .x. $.
+    $d i j .^ $.
+    mdetvsca.a $e |- A = ( N Mat R ) $.
+    mdetvsca.b $e |- B = ( Base ` A ) $.
+    mdetvsca.d $e |- D = ( N maDet R ) $.
+    mdetvsca.k $e |- K = ( Base ` R ) $.
+    mdetvsca.t $e |- .x. = ( .r ` R ) $.
+    mdetvsca.s $e |- .* = ( .s ` A ) $.
+    mdetvsca.g $e |- G = ( mulGrp ` R ) $.
+    mdetvsca.e $e |- .^ = ( .g ` G ) $.
+    $( The determinant of a scalar multiple of a square matrix is the scalar
+       raised to the size of the matrix times the determinant.  Ported from
+       theorem "Matrix.det__smul" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Determinant.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mdetvsca $p |- ( ( R e. CRing /\ M e. B /\ C e. K ) -> ( D ` ( C .* M )
+        ) = ( ( ( # ` N ) .^ C ) .x. ( D ` M ) ) ) $=
+      ( vi vj ccrg wcel w3a cur cfv co cmulr chash casa csca cbs wceq cfn simp2
+      cvv matrcl syl simpld simp1 matassa syl2anc matsca2 fveq2d eqtrid eleqtrd
+      wa simp3 crngringd matring eqid ringidcl assaass syl13anc ringlidm oveq2d
+      crg eqtrd jca matvscl mdetmul syl3anc c0g cif wral 3jca scmatscmide sylan
+      cv ralrimivva wi mdetdiagid mpd oveq1d eqtr3d ) EUCUDZKBUDZCJUDZUEZCAUFUG
+      ZIUHZKAUIUGZUHZDUGZCKIUHZDUGLUJUGCGUHZKDUGZFUHZWTXDXFDWTXDCXAKXCUHZIUHZXF
+      WTAUKUDZCAULUGZUMUGZUDXABUDZWRXDXKUNWTLUOUDZWQXLWTXPEUQUDZWTWRXPXQVHWQWRW
+      SUPZABELKMNURUSUTZWQWRWSVAZAELMVBVCWTCJXNWQWRWSVIZWTJEUMUGXNPWTEXMUMWTXPW
+      QEXMUNXSXTAELUCMVDVCVEVFVGWTAVRUDZXOWTXPEVRUDZYBXSWTEXTVJZAELMVKVCZBAXANX
+      AVLZVMUSZXRCXNIXCXMBAXAKNXMVLXNVLRXCVLZVNVOWTXJKCIWTYBWRXJKUNYEXRBAXCXAKN
+      YHYFVPVCVQVSVEWTXEXBDUGZXHFUHZXIWTWQXBBUDZWRXEYJUNXTWTXPYCVHWSXOVHYKWTXPY
+      CXSYDVTWTWSXOYAYGVTABCEIJLXAPMNRWAVCZXRABDEXCFXBKLMNOQYHWBWCWTYIXGXHFWTUA
+      WJZUBWJZXBUHYMYNUNCEWDUGZWEUNZUBLWFUALWFZYIXGUNZWTYPUAUBLLWTXPYCWSUEYMLUD
+      YNLUDVHYPWTXPYCWSXSYDYAWGAJCEXAYMIYNLYOMPYOVLZYFRWHWIWKWTWQXPVHYKWSVHYQYR
+      WLWTWQXPXTXSVTWTYKWSYLYAVTABJDEGUAUBHXBLCYOOMNSYSPTWMVCWNWOVSWP $.
+  $}
+
+  ${
+    mdetneg.a $e |- A = ( N Mat R ) $.
+    mdetneg.b $e |- B = ( Base ` A ) $.
+    mdetneg.d $e |- D = ( N maDet R ) $.
+    mdetneg.t $e |- .x. = ( .r ` R ) $.
+    mdetneg.g $e |- G = ( mulGrp ` R ) $.
+    mdetneg.e $e |- .^ = ( .g ` G ) $.
+    mdetneg.w $e |- W = ( invg ` A ) $.
+    mdetneg.i $e |- I = ( invg ` R ) $.
+    mdetneg.o $e |- .1. = ( 1r ` R ) $.
+    $( The determinant of the negative of a square matrix is minus one
+       raised to the size of the matrix times the determinant, see ~ mdetvsca .
+       Ported from theorem "Matrix.det__neg" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Determinant.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mdetneg $p |- ( ( R e. CRing /\ M e. B ) -> ( D ` ( W ` M ) ) = ( ( ( #
+        ` N ) .^ ( I ` .1. ) ) .x. ( D ` M ) ) ) $=
+      ( ccrg wcel wa cfv cvsca chash csca cur cminusg cfn wceq cvv simpr matrcl
+      co syl simpld simpl matsca2 syl2anc fveq2d eqtrid fveq12d clmod crngringd
+      oveq1d crg matlmod lmodvneg1 eqtrd cbs ringgrp ringidcl grpinvcl mdetvsca
+      eqid cgrp syl3anc eqtr3d ) DUBUCZJBUCZUDZFIUEZJAUFUEZUPZCUEZJLUEZCUEKUGUE
+      WDGUPJCUEEUPZWCWFWHCWCWFAUHUEZUIUEZWJUJUEZUEZJWEUPZWHWCWDWMJWEWCFWKIWLWCI
+      DUJUEWLTWCDWJUJWCKUKUCZWADWJULWCWODUMUCZWCWBWOWPUDWAWBUNZABDKJMNUOUQURZWA
+      WBUSZADKUBMUTVAZVBVCWCFDUIUEWKUAWCDWJUIWTVBVCVDVGWCAVEUCZWBWNWHULWCWODVHU
+      CZXAWRWCDWSVFZADKMVIVAWQWEWKWJWLLBAJNSWJVQWEVQZWKVQWLVQVJVAVKVBWCWAWBWDDV
+      LUEZUCZWGWIULWSWQWCDVRUCZFXEUCZXFWCXBXGXCDVMUQWCXBXHXCXEDFXEVQZUAVNUQXEDI
+      FXITVOVAABWDCDEGHWEXEJKMNOXIPXDQRVPVSVT $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

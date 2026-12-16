@@ -344225,6 +344225,84 @@ $)
       VBRVNBVFCADVFTSQUQVMURVIVERZVNVMURVCCGVPABCDUNBVHCVCDVHTSUOQUP $.
   $}
 
+  ${
+    t1difsn.1 $e |- X = U. J $.
+    $( In a T_1 space, the complement of a point is open.  Compare ~ t1sncld
+       .  Ported from theorem "isOpen__compl__singleton" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    t1difsn $p |- ( ( J e. Fre /\ A e. X ) -> ( X \ { A } ) e. J ) $=
+      ( ct1 wcel wa csn ccld cfv cdif t1sncld cldopn syl ) BEFACFGAHZBIJFCOKBFA
+      BCDLOBCDMN $.
+  $}
+
+  ${
+    t1difsnnei.1 $e |- X = U. J $.
+    $( In a T_1 space, the complement of a point is a neighborhood of every
+       other point.  Compare ~ t1difsn .  Ported from theorem
+       "compl__singleton__mem__nhds__iff" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    t1difsnnei $p |- ( ( J e. Fre /\ A e. X /\ B e. X ) -> ( ( X \ { A } )
+        e. ( ( nei ` J ) ` { B } ) <-> B =/= A ) ) $=
+      ( ct1 wcel w3a csn cdif cnei cfv wne wa wss syl adantr simpr syl2anc wb
+      ctop simp1 t1top ssnei simp3 snssg mpbird eldifsn sylib simp2 t1difsn a1i
+      simprd mpbir2and opnneip syl3anc impbida ) CFGZADGZBDGZHZDAIJZBIZCKLLGZBA
+      MZVAVDNZUTVEVFBVBGZUTVENZVFVGVCVBOZVFCUAGZVDVIVAVJVDVAURVJURUSUTUBZCUCPZQ
+      VAVDRVCCVBUDSVFUTVGVITVAUTVDURUSUTUEZQBVBDUFPUGBDAUHZUIUMVAVENZVJVBCGZVGV
+      DVAVJVEVLQVAVPVEVAURUSVPVKURUSUTUJACDEUKSQVOVGUTVEVAUTVEVMQVAVERVGVHTVOVN
+      ULUNBCVBUOUPUQ $.
+  $}
+
+  ${
+    t1snuncld.1 $e |- X = U. J $.
+    $( In a T_1 space, adding a point to a closed set gives a closed set.
+       Compare ~ t1sncld .  Ported from theorem "IsClosed.insert" in Lean's
+       Mathlib (Mathlib.Topology.Separation.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    t1snuncld $p |- ( ( J e. Fre /\ A e. X /\ S e. ( Clsd ` J ) ) -> ( { A
+        } u. S ) e. ( Clsd ` J ) ) $=
+      ( ct1 wcel ccld cfv w3a csn cun simp1 simp2 t1sncld syl2anc simp3 uncld )
+      CFGZADGZBCHIZGZJZAKZUAGZUBUDBLUAGUCSTUESTUBMSTUBNACDEOPSTUBQUDBCRP $.
+  $}
+
+  ${
+    $d o x $.
+    $d o y $.
+    $d x y $.
+    $d o J $.
+    $d x J $.
+    $d y J $.
+    $d x X $.
+    $d y X $.
+    $d o X $.
+    $( A topology is T_1 iff for any two distinct points there is an open
+       set containing the first but not the second.  Compare ~ ist1-2 and ~
+       t1sep .  Ported from theorem "t1Space__iff__exists__open" in Lean's
+       Mathlib (Mathlib.Topology.Separation.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    t1sepb $p |- ( J e. ( TopOn ` X ) -> ( J e. Fre <-> A. x e. X A. y e. X
+        ( x =/= y -> E. o e. J ( x e. o /\ -. y e. o ) ) ) ) $=
+      ( ctopon cfv wcel ct1 cv wi wral wceq wne wn wa wrex ist1-2 con34b df-ne
+      rexanali imbi12i bitr4i 2ralbii bitrdi ) DEFGHDIHAJZCJZHZBJZUGHZKCDLZUFUI
+      MZKZBELAELUFUINZUHUJOPCDQZKZBELAELABCDERUMUPABEEUMULOZUKOZKUPUKULSUNUQUOU
+      RUFUITUHUJCDUAUBUCUDUE $.
+  $}
+
   $( A subspace of a T_0 topology is T_0.  (Contributed by Mario Carneiro,
      25-Aug-2015.) $)
   restt0 $p |- ( ( J e. Kol2 /\ A e. V ) -> ( J |`t A ) e. Kol2 ) $=

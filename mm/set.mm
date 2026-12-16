@@ -276444,6 +276444,544 @@ $)
   $}
 
   ${
+    dvdsrmull.b $e |- B = ( Base ` R ) $.
+    dvdsrmull.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrmull.t $e |- .x. = ( .r ` R ) $.
+    $( An element divides every left multiple of an element it divides.
+       Compare ~ dvdsrmul and ~ dvdsrmul1 .  Ported from theorem
+       "RightDvd.mul__left" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrmull $p |- ( ( R e. Ring /\ Z e. B /\ X .|| Y ) -> X .|| ( Z .x. Y
+        ) ) $=
+      ( crg wcel wbr w3a co simp1 simp3 dvdsrcl2 syl2anc simp2 dvdsrmul dvdsrtr
+      syl3anc ) CKLZGALZEFBMZNZUDUFFGFDOZBMZEUHBMUDUEUFPZUDUEUFQZUGFALZUEUIUGUD
+      UFULUJUKABCEFHIRSUDUEUFTABCDFGHIJUASABCUHEFHIUBUC $.
+  $}
+
+  ${
+    dvdsrfacr.b $e |- B = ( Base ` R ) $.
+    dvdsrfacr.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrfacr.t $e |- .x. = ( .r ` R ) $.
+    $( If a product divides an element, so does its right factor.  Ported
+       from theorem "RightDvd.of__mul__left" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrfacr $p |- ( ( ( R e. Ring /\ X e. B /\ Y e. B ) /\ ( Y .x. X )
+        .|| Z ) -> X .|| Z ) $=
+      ( crg wcel w3a co wbr wa simpl1 simpl2 simpl3 dvdsrmul syl2anc dvdsrtr
+      simpr syl3anc ) CKLZEALZFALZMZFEDNZGBOZPZUEEUIBOZUJEGBOUEUFUGUJQUKUFUGULU
+      EUFUGUJRUEUFUGUJSABCDEFHIJTUAUHUJUCABCGEUIHIUBUD $.
+  $}
+
+  ${
+    dvdsr1l.b $e |- B = ( Base ` R ) $.
+    dvdsr1l.d $e |- .|| = ( ||r ` R ) $.
+    dvdsr1l.o $e |- .1. = ( 1r ` R ) $.
+    $( The ring unity divides every element.  Compare ~ 1unit .  Ported from
+       theorem "one__dvd" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsr1l $p |- ( ( R e. Ring /\ X e. B ) -> .1. .|| X ) $=
+      ( crg wcel wa cmulr cfv co wbr simpl ringidcl syl simpr eqid dvdsrmul
+      syl2anc ringridm breqtrd ) CIJZEAJZKZDEDCLMZNZEBUGDAJZUFDUIBOUGUEUJUEUFPA
+      CDFHQRUEUFSABCUHDEFGUHTZUAUBACUHDEFUKHUCUD $.
+  $}
+
+  ${
+    unitdvdsr.b $e |- B = ( Base ` R ) $.
+    unitdvdsr.d $e |- .|| = ( ||r ` R ) $.
+    unitdvdsr.u $e |- U = ( Unit ` R ) $.
+    $( A unit divides every element.  Ported from theorem "IsUnit.dvd" in
+       Lean's Mathlib (Mathlib.Algebra.Divisibility.Units).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    unitdvdsr $p |- ( ( R e. Ring /\ X e. U /\ Y e. B ) -> X .|| Y ) $=
+      ( crg wcel w3a cinvr cfv cmulr co wbr simp2 eqid syl2anc unitcl syl simp1
+      simp3 ringinvcl ringcld dvdsrmul unitasscan2 breqtrd ) CJKZEDKZFAKZLZEFEC
+      MNZNZCONZPZEUPPZFBUMEAKZUQAKEURBQUMUKUSUJUKULRZACDEGIUAUBUMACUPFUOGUPSZUJ
+      UKULUCZUJUKULUDZUMUJUKUOAKVBUTACDUNEIUNSZGUETUFABCUPEUQGHVAUGTUMACUPDUNEF
+      GVAIVDVBUTVCUHUI $.
+  $}
+
+  ${
+    dvdsreq.b $e |- B = ( Base ` R ) $.
+    dvdsreq.d $e |- .|| = ( ||r ` R ) $.
+    $( Equal elements divide each other.  Ported from theorem "dvd__of__eq"
+       in Lean's Mathlib (Mathlib.Algebra.Divisibility.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsreq $p |- ( ( R e. Ring /\ X e. B /\ X = Y ) -> X .|| Y ) $=
+      ( crg wcel wceq w3a wbr simp1 simp2 dvdsrid syl2anc simp3 breqtrd ) CHIZD
+      AIZDEJZKZDDEBUBSTDDBLSTUAMSTUANABCDFGOPSTUAQR $.
+  $}
+
+  ${
+    dvdsrn0.b $e |- B = ( Base ` R ) $.
+    dvdsrn0.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrn0.z $e |- .0. = ( 0g ` R ) $.
+    $( A divisor of a nonzero element is nonzero.  Compare ~ dvdsr02 .
+       Ported from theorem "ne__zero__of__dvd__ne__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Divisibility).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrn0 $p |- ( ( R e. Ring /\ X .|| Y /\ Y =/= .0. ) -> X =/= .0. ) $=
+      ( crg wcel wbr wne w3a simp3 wceq wi simp2 breq1 syl2anc biimpcd wb simp1
+      syl dvdsrcl2 dvdsr02 sylibd necon3d mpd ) CJKZDEBLZEFMZNZULDFMUJUKULOUMDF
+      EFUMDFPZFEBLZEFPZUMUKUNUOQUJUKULRZUNUKUODFEBSUAUDUMUJEAKZUOUPUBUJUKULUCZU
+      MUJUKURUSUQABCDEGHUETABCEFGHIUFTUGUHUI $.
+  $}
+
+  ${
+    dvdsrmulunit.b $e |- B = ( Base ` R ) $.
+    dvdsrmulunit.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrmulunit.t $e |- .x. = ( .r ` R ) $.
+    dvdsrmulunit.u $e |- U = ( Unit ` R ) $.
+    $( An element divides a left associate of another element iff it divides
+       that element.  In set.mm's convention this holds in every ring.  Ported
+       from theorem "IsUnit.dvd__mul__left" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Units).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdsrmulunit $p |- ( ( R e. Ring /\ X e. U /\ Y e. B ) -> ( Z .|| ( X
+        .x. Y ) <-> Z .|| Y ) ) $=
+      ( wcel co wbr wa adantr simpr cfv syl2anc crg w3a simp1 cinvr simp2 simp3
+      unitcl syl ringcld ringinvcl dvdsrmul unitasscan3 breqtrd dvdsrtr syl3anc
+      eqid ex impbid ) CUAMZFEMZGAMZUBZHFGDNZBOZHGBOZVBVDVEVBVDPUSVDVCGBOZVEVBU
+      SVDUSUTVAUCZQVBVDRVBVFVDVBVCFCUDSZSZVCDNZGBVBVCAMVIAMZVCVJBOVBACDFGIKVGVB
+      UTFAMZUSUTVAUEZACEFILUGUHZUSUTVAUFZUIVBUSUTVKVGVMACEVHFLVHUPZIUJTABCDVCVI
+      IJKUKTVBACDEVHFGIKLVPVGVMVOULUMQABCGHVCIJUNUOUQVBVEVDVBVEPUSVEGVCBOZVDVBU
+      SVEVGQVBVERVBVQVEVBVAVLVQVOVNABCDGFIJKUKTQABCVCHGIJUNUOUQUR $.
+  $}
+
+  ${
+    unitmuldvdsr.b $e |- B = ( Base ` R ) $.
+    unitmuldvdsr.d $e |- .|| = ( ||r ` R ) $.
+    unitmuldvdsr.t $e |- .x. = ( .r ` R ) $.
+    unitmuldvdsr.u $e |- U = ( Unit ` R ) $.
+    $( A left associate of an element divides another element iff that
+       element does.  In set.mm's convention this holds in every ring.  Ported
+       from theorem "IsUnit.mul__left__dvd" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Units).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitmuldvdsr $p |- ( ( R e. Ring /\ X e. U /\ Y e. B ) -> ( ( X .x. Y )
+        .|| Z <-> Y .|| Z ) ) $=
+      ( wcel co wbr wa adantr dvdsrmul syl2anc simpr crg w3a simp1 simp3 unitcl
+      simp2 syl dvdsrtr syl3anc ex cinvr cfv ringcld eqid ringinvcl unitasscan3
+      breqtrd impbid ) CUAMZFEMZGAMZUBZFGDNZHBOZGHBOZVBVDVEVBVDPUSGVCBOZVDVEVBU
+      SVDUSUTVAUCZQVBVFVDVBVAFAMZVFUSUTVAUDZVBUTVHUSUTVAUFZACEFILUEUGZABCDGFIJK
+      RSQVBVDTABCHGVCIJUHUIUJVBVEVDVBVEPUSVCGBOZVEVDVBUSVEVGQVBVLVEVBVCFCUKULZU
+      LZVCDNZGBVBVCAMVNAMZVCVOBOVBACDFGIKVGVKVIUMVBUSUTVPVGVJACEVMFLVMUNZIUOSAB
+      CDVCVNIJKRSVBACDEVMFGIKLVQVGVJVIUPUQQVBVETABCHVCGIJUHUIUJUR $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y R $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y Z $.
+    $d x y .|| $.
+    $d x y .+ $.
+    dvdsradd.b $e |- B = ( Base ` R ) $.
+    dvdsradd.d $e |- .|| = ( ||r ` R ) $.
+    dvdsradd.p $e |- .+ = ( +g ` R ) $.
+    $( An element dividing two elements divides their sum.  Ported from
+       theorem "dvd__add" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsradd $p |- ( ( R e. Ring /\ X .|| Y /\ X .|| Z ) -> X .|| ( Y .+ Z
+        ) ) $=
+      ( vx vy wcel wbr cv co wceq wa wrex syl crg w3a cmulr cfv wb dvdsrcl eqid
+      simp2 dvdsr2 mpbid simp3 jca reeanv sylibr simpll simplrl simplrr ringacl
+      simp1 syl3anc dvdsrmul syl2anc ringdird simprl oveq12d breqtrd rexlimdvva
+      simprr eqtrd ex mpd ) DUAMZEFBNZEGBNZUBZKOZEDUCUDZPZFQZLOZEVQPZGQZRZLASKA
+      SZEFGCPZBNZVOVSKASZWBLASZRWDVOWGWHVOVMWGVLVMVNUHZVOEAMZVMWGUEVOVMWJWIABDE
+      FHIUFTZKABDVQEFHIVQUGZUITUJVOVNWHVLVMVNUKVOWJVNWHUEWKLABDVQEGHIWLUITUJULV
+      SWBKLAAUMUNVOWCWFKLAAVOVPAMZVTAMZRZRZWCWFWPWCRZEVPVTCPZEVQPZWEBWQWJWRAMZE
+      WSBNWQVOWJVOWOWCUOZWKTZWQVLWMWNWTWQVOVLXAVLVMVNUSTZVOWMWNWCUPZVOWMWNWCUQZ
+      ACDVPVTHJURUTABDVQEWRHIWLVAVBWQWSVRWACPWEWQACDVQVPVTEHJWLXCXDXEXBVCWQVRFW
+      AGCWPVSWBVDWPVSWBVHVEVIVFVJVGVK $.
+  $}
+
+  ${
+    dvdsrnegb.b $e |- B = ( Base ` R ) $.
+    dvdsrnegb.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrnegb.n $e |- N = ( invg ` R ) $.
+    $( An element divides the negative of an element iff it divides that
+       element.  Compare ~ dvdsrneg .  Ported from theorem "dvd__neg" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrnegb $p |- ( ( R e. Ring /\ Y e. B ) -> ( X .|| ( N ` Y ) <-> X
+        .|| Y ) ) $=
+      ( wcel wa cfv wbr adantr simpr syl2anc dvdsrneg dvdsrtr syl3anc ex impbid
+      crg simpl cgrp ringgrpd grpinvcl wceq grpinvinv breqtrd ) CUBJZFAJZKZEFDL
+      ZBMZEFBMZULUNUOULUNKUJUNUMFBMZUOULUJUNUJUKUCZNULUNOULUPUNULUMUMDLZFBULUJU
+      MAJZUMURBMUQULCUDJZUKUSULCUQUEZUJUKOZACDFGIUFPABCDUMGHIQPULUTUKURFUGVAVBA
+      CDFGIUHPUINABCFEUMGHRSTULUOUNULUOKUJUOFUMBMZUNULUJUOUQNULUOOULVCUOULUJUKV
+      CUQVBABCDFGHIQPNABCUMEFGHRSTUA $.
+  $}
+
+  ${
+    dvdsrnegbl.b $e |- B = ( Base ` R ) $.
+    dvdsrnegbl.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrnegbl.n $e |- N = ( invg ` R ) $.
+    $( The negative of an element divides another element iff the element
+       does.  Ported from theorem "neg__dvd" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrnegbl $p |- ( ( R e. Ring /\ X e. B ) -> ( ( N ` X ) .|| Y <-> X
+        .|| Y ) ) $=
+      ( wcel wa cfv wbr adantr simpr dvdsrneg syl2anc dvdsrtr syl3anc ex impbid
+      crg simpl cgrp ringgrpd grpinvcl wceq grpinvinv breqtrd ) CUBJZEAJZKZEDLZ
+      FBMZEFBMZULUNUOULUNKUJEUMBMZUNUOULUJUNUJUKUCZNULUPUNULUJUKUPUQUJUKOZABCDE
+      GHIPQNULUNOABCFEUMGHRSTULUOUNULUOKUJUMEBMZUOUNULUJUOUQNULUSUOULUMUMDLZEBU
+      LUJUMAJZUMUTBMUQULCUDJZUKVAULCUQUEZURACDEGIUFQABCDUMGHIPQULVBUKUTEUGVCURA
+      CDEGIUHQUINULUOOABCFUMEGHRSTUA $.
+  $}
+
+  ${
+    dvdsrsub.b $e |- B = ( Base ` R ) $.
+    dvdsrsub.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrsub.m $e |- .- = ( -g ` R ) $.
+    $( An element dividing two elements divides their difference.  Ported
+       from theorem "dvd__sub" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrsub $p |- ( ( R e. Ring /\ X .|| Y /\ X .|| Z ) -> X .|| ( Y .- Z
+        ) ) $=
+      ( crg wcel wbr w3a cminusg cfv co dvdsrcl2 syl2anc eqid simp1 simp2 simp3
+      cplusg wb dvdsrnegb mpbird dvdsradd syl3anc wceq grpsubval breqtrrd ) CKL
+      ZEFBMZEGBMZNZEFGCOPZPZCUDPZQZFGDQZBUPUMUNEURBMZEUTBMUMUNUOUAZUMUNUOUBZUPV
+      BUOUMUNUOUCZUPUMGALZVBUOUEVCUPUMUOVFVCVEABCEGHIRSZABCUQEGHIUQTZUFSUGABUSC
+      EFURHIUSTZUHUIUPFALZVFVAUTUJUPUMUNVJVCVDABCEFHIRSVGAUSCUQDFGHVIVHJUKSUL
+      $.
+  $}
+
+  ${
+    dvdsraddl.b $e |- B = ( Base ` R ) $.
+    dvdsraddl.d $e |- .|| = ( ||r ` R ) $.
+    dvdsraddl.p $e |- .+ = ( +g ` R ) $.
+    $( If an element divides ` Z ` , it divides ` ( Y .+ Z ) ` iff it
+       divides ` Y ` .  Ported from theorem "dvd__add__left" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsraddl $p |- ( ( R e. Ring /\ Y e. B /\ X .|| Z ) -> ( X .|| ( Y .+
+        Z ) <-> X .|| Y ) ) $=
+      ( crg wcel wbr w3a co csg wi 3com23 3expia syl2anc cfv eqid dvdsrsub cgrp
+      simp1 simp3 wceq ringgrpd simp2 dvdsrcl2 grppncan syl3anc breq2d dvdsradd
+      sylibd impbid ) DKLZFALZEGBMZNZEFGCOZBMZEFBMZUTVBEVAGDPUAZOZBMZVCUTUQUSVB
+      VFQUQURUSUEZUQURUSUFZUQUSVBVFUQVBUSVFABDVDEVAGHIVDUBZUCRSTUTVEFEBUTDUDLUR
+      GALZVEFUGUTDVGUHUQURUSUIUTUQUSVJVGVHABDEGHIUJTACDVDFGHJVIUKULUMUOUTUQUSVC
+      VBQVGVHUQUSVCVBUQVCUSVBABCDEFGHIJUNRSTUP $.
+  $}
+
+  ${
+    dvdsraddr.b $e |- B = ( Base ` R ) $.
+    dvdsraddr.d $e |- .|| = ( ||r ` R ) $.
+    dvdsraddr.p $e |- .+ = ( +g ` R ) $.
+    $( If an element divides ` Y ` , it divides ` ( Y .+ Z ) ` iff it
+       divides ` Z ` .  Ported from theorem "dvd__add__right" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsraddr $p |- ( ( R e. Ring /\ X .|| Y /\ Z e. B ) -> ( X .|| ( Y .+
+        Z ) <-> X .|| Z ) ) $=
+      ( crg wcel wbr w3a co wceq simp1 simp2 dvdsrcl2 syl3anc syl2anc breq2d wb
+      simp3 ringcom dvdsraddl bitrd ) DKLZEFBMZGALZNZEFGCOZBMEGFCOZBMZEGBMZUKUL
+      UMEBUKUHFALZUJULUMPUHUIUJQZUKUHUIUPUQUHUIUJRZABDEFHISUAUHUIUJUDZACDFGHJUE
+      TUBUKUHUJUIUNUOUCUQUSURABCDEGFHIJUFTUG $.
+  $}
+
+  ${
+    dvdsrsubl.b $e |- B = ( Base ` R ) $.
+    dvdsrsubl.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrsubl.m $e |- .- = ( -g ` R ) $.
+    $( If an element divides ` Z ` , it divides ` ( Y .- Z ) ` iff it
+       divides ` Y ` .  Ported from theorem "dvd__sub__left" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrsubl $p |- ( ( R e. Ring /\ Y e. B /\ X .|| Z ) -> ( X .|| ( Y .-
+        Z ) <-> X .|| Y ) ) $=
+      ( crg wcel wbr w3a co cminusg cfv syl2anc eqid wb cplusg wceq simp2 simp1
+      simp3 dvdsrcl2 grpsubval breq2d dvdsrnegb mpbird dvdsraddl syl3anc bitrd
+      ) CKLZFALZEGBMZNZEFGDOZBMEFGCPQZQZCUAQZOZBMZEFBMZUQURVBEBUQUOGALZURVBUBUN
+      UOUPUCZUQUNUPVEUNUOUPUDZUNUOUPUEZABCEGHIUFRZAVACUSDFGHVASZUSSZJUGRUHUQUNU
+      OEUTBMZVCVDTVGVFUQVLUPVHUQUNVEVLUPTVGVIABCUSEGHIVKUIRUJABVACEFUTHIVJUKULU
+      M $.
+  $}
+
+  ${
+    dvdsrsubr.b $e |- B = ( Base ` R ) $.
+    dvdsrsubr.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrsubr.m $e |- .- = ( -g ` R ) $.
+    $( If an element divides ` Y ` , it divides ` ( Y .- Z ) ` iff it
+       divides ` Z ` .  Ported from theorem "dvd__sub__right" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrsubr $p |- ( ( R e. Ring /\ X .|| Y /\ Z e. B ) -> ( X .|| ( Y .-
+        Z ) <-> X .|| Z ) ) $=
+      ( crg wcel wbr w3a co cminusg cfv syl2anc eqid wb cplusg wceq simp1 simp2
+      dvdsrcl2 simp3 grpsubval breq2d cgrp ringgrpd dvdsraddr syl3anc dvdsrnegb
+      grpinvcl 3bitrd ) CKLZEFBMZGALZNZEFGDOZBMEFGCPQZQZCUAQZOZBMZEVBBMZEGBMZUS
+      UTVDEBUSFALZURUTVDUBUSUPUQVHUPUQURUCZUPUQURUDZABCEFHIUERUPUQURUFZAVCCVADF
+      GHVCSZVASZJUGRUHUSUPUQVBALZVEVFTVIVJUSCUILURVNUSCVIUJVKACVAGHVMUNRABVCCEF
+      VBHIVLUKULUSUPURVFVGTVIVKABCVAEGHIVMUMRUO $.
+  $}
+
+  ${
+    dvdsrsubcom.b $e |- B = ( Base ` R ) $.
+    dvdsrsubcom.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrsubcom.m $e |- .- = ( -g ` R ) $.
+    $( An element divides ` ( Y .- Z ) ` iff it divides ` ( Z .- Y ) ` .
+       Ported from theorem "dvd__sub__comm" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrsubcom $p |- ( ( R e. Ring /\ Y e. B /\ Z e. B ) -> ( X .|| ( Y .-
+        Z ) <-> X .|| ( Z .- Y ) ) ) $=
+      ( crg wcel w3a co cminusg cfv wbr wb simp1 ringgrpd simp2 simp3 grpsubcld
+      eqid dvdsrnegb syl2anc cgrp wceq grpinvsub syl3anc breq2d bitr3d ) CKLZFA
+      LZGALZMZEFGDNZCOPZPZBQZEUQBQZEGFDNZBQUPUMUQALUTVARUMUNUOSZUPACDFGHJUPCVCT
+      ZUMUNUOUAZUMUNUOUBZUCABCUREUQHIURUDZUEUFUPUSVBEBUPCUGLUNUOUSVBUHVDVEVFACD
+      URFGHJVGUIUJUKUL $.
+  $}
+
+  ${
+    dvdsraddsl.b $e |- B = ( Base ` R ) $.
+    dvdsraddsl.d $e |- .|| = ( ||r ` R ) $.
+    dvdsraddsl.p $e |- .+ = ( +g ` R ) $.
+    $( An element divides its sum with ` Y ` iff it divides ` Y ` .  Ported
+       from theorem "dvd__add__self__left" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsraddsl $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( X .|| ( X .+
+        Y ) <-> X .|| Y ) ) $=
+      ( crg wcel w3a wbr co wb simp1 simp2 dvdsrid syl2anc simp3 dvdsraddr
+      syl3anc ) DJKZEAKZFAKZLZUCEEBMZUEEEFCNBMEFBMOUCUDUEPZUFUCUDUGUHUCUDUEQABD
+      EGHRSUCUDUETABCDEEFGHIUAUB $.
+  $}
+
+  ${
+    dvdsraddsr.b $e |- B = ( Base ` R ) $.
+    dvdsraddsr.d $e |- .|| = ( ||r ` R ) $.
+    dvdsraddsr.p $e |- .+ = ( +g ` R ) $.
+    $( An element divides the sum of ` Y ` with it iff it divides ` Y ` .
+       Ported from theorem "dvd__add__self__right" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsraddsr $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( X .|| ( Y .+
+        X ) <-> X .|| Y ) ) $=
+      ( crg wcel w3a wbr co wb simp1 simp3 simp2 dvdsrid syl2anc dvdsraddl
+      syl3anc ) DJKZEAKZFAKZLZUCUEEEBMZEFECNBMEFBMOUCUDUEPZUCUDUEQUFUCUDUGUHUCU
+      DUERABDEGHSTABCDEFEGHIUAUB $.
+  $}
+
+  ${
+    dvdsrsubsl.b $e |- B = ( Base ` R ) $.
+    dvdsrsubsl.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrsubsl.m $e |- .- = ( -g ` R ) $.
+    $( An element divides its difference with ` Y ` iff it divides ` Y ` .
+       Ported from theorem "dvd__sub__self__left" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrsubsl $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( X .|| ( X .-
+        Y ) <-> X .|| Y ) ) $=
+      ( crg wcel w3a wbr co wb simp1 simp2 dvdsrid syl2anc simp3 dvdsrsubr
+      syl3anc ) CJKZEAKZFAKZLZUCEEBMZUEEEFDNBMEFBMOUCUDUEPZUFUCUDUGUHUCUDUEQABC
+      EGHRSUCUDUETABCDEEFGHIUAUB $.
+  $}
+
+  ${
+    dvdsrsubsr.b $e |- B = ( Base ` R ) $.
+    dvdsrsubsr.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrsubsr.m $e |- .- = ( -g ` R ) $.
+    $( An element divides the difference of ` Y ` and it iff it divides ` Y
+       ` .  Ported from theorem "dvd__sub__self__right" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrsubsr $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( X .|| ( Y .-
+        X ) <-> X .|| Y ) ) $=
+      ( crg wcel w3a wbr co wb simp1 simp3 simp2 dvdsrid syl2anc dvdsrsubl
+      syl3anc ) CJKZEAKZFAKZLZUCUEEEBMZEFEDNBMEFBMOUCUDUEPZUCUDUEQUFUCUDUGUHUCU
+      DUERABCEGHSTABCDEFEGHIUAUB $.
+  $}
+
+  ${
+    dvdsrlincom.b $e |- B = ( Base ` R ) $.
+    dvdsrlincom.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrlincom.p $e |- .+ = ( +g ` R ) $.
+    dvdsrlincom.t $e |- .x. = ( .r ` R ) $.
+    $( An element dividing two elements divides every combination of them
+       with coefficients on the left.  In set.mm's convention this holds in
+       every ring.  Ported from theorem "Dvd.dvd.linear__comb" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrlincom $p |- ( ( R e. Ring /\ ( V e. B /\ W e. B ) /\ ( X .|| Y /\
+        X .|| Z ) ) -> X .|| ( ( V .x. Y ) .+ ( W .x. Z ) ) ) $=
+      ( wcel wa wbr co dvdsrmull syl3anc crg simp1 simp2l simp3l simp2r simp3r
+      w3a dvdsradd ) DUAOZFAOZGAOZPZHIBQZHJBQZPZUGZUIHFIERZBQZHGJERZBQZHUQUSCRB
+      QUIULUOUBZUPUIUJUMURVAUIUJUKUOUCUIULUMUNUDABDEHIFKLNSTUPUIUKUNUTVAUIUJUKU
+      OUEUIULUMUNUFABDEHJGKLNSTABCDHUQUSKLMUHT $.
+  $}
+
+  ${
+    dvdsrmul12.b $e |- B = ( Base ` R ) $.
+    dvdsrmul12.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrmul12.t $e |- .x. = ( .r ` R ) $.
+    $( In a commutative ring, divisibility is preserved by multiplying both
+       sides.  Compare ~ dvdsrmul1 .  Ported from theorem "mul__dvd__mul" in
+       Lean's Mathlib (Mathlib.Algebra.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrmul12 $p |- ( ( R e. CRing /\ X .|| Y /\ Z .|| W ) -> ( X .x. Z )
+        .|| ( Y .x. W ) ) $=
+      ( wcel wbr co syl dvdsrmul1 syl3anc dvdsrcl2 syl2anc wceq w3a simp1 simp3
+      ccrg crg crngring dvdsrcl simp2 crngcom breqtrrd breq1d mpbird dvdsrtr )
+      CUDLZFGBMZHEBMZUAZCUELZFHDNZGHDNZBMZUTGEDNZBMZUSVBBMUQUNURUNUOUPUBZCUFOZU
+      QURHALZUOVAVEUQUPVFUNUOUPUCZABCHEIJUGOZUNUOUPUHZABCDFGHIJKPQUQVCHGDNZVBBM
+      UQVJEGDNZVBBUQURGALZUPVJVKBMVEUQURUOVLVEVIABCFGIJRSZVGABCDHEGIJKPQUQUNVLE
+      ALZVBVKTVDVMUQURUPVNVEVGABCHEIJRSACDGEIKUIQUJUQUTVJVBBUQUNVLVFUTVJTVDVMVH
+      ACDGHIKUIQUKULABCVBUSUTIJUMQ $.
+  $}
+
+  ${
+    dvdsrmulsub.b $e |- B = ( Base ` R ) $.
+    dvdsrmulsub.d $e |- .|| = ( ||r ` R ) $.
+    dvdsrmulsub.t $e |- .x. = ( .r ` R ) $.
+    dvdsrmulsub.m $e |- .- = ( -g ` R ) $.
+    $( In a commutative ring, an element dividing ` ( V .- W ) ` and ` ( Y
+       .- Z ) ` divides ` ( ( V .x. Y ) .- ( W .x. Z ) ) ` .  Ported from
+       theorem "dvd__mul__sub__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Divisibility.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvdsrmulsub $p |- ( ( R e. CRing /\ ( ( V e. B /\ W e. B ) /\ ( Y e. B
+        /\ Z e. B ) ) /\ ( X .|| ( V .- W ) /\ X .|| ( Y .- Z ) ) ) -> X .|| (
+        ( V .x. Y ) .- ( W .x. Z ) ) ) $=
+      ( wcel wa co wbr syl3anc breqtrd ccrg w3a cplusg cfv simp1 crngring simp2
+      crg syl simplld simp3r dvdsrmull simprld simprrd ringsubdi simp3l simplrd
+      wceq ringgrpd grpsubcld crngcom ringsubdir eqtr3d eqid dvdsradd grpnpncan
+      cgrp ringcld syl13anc ) CUAOZFAOZGAOZPZIAOZJAOZPZPZHFGEQZBRZHIJEQZBRZPZUB
+      ZHFIDQZFJDQZEQZWEGJDQZEQZCUCUDZQZWDWGEQZBWCCUHOZHWFBRHWHBRHWJBRWCVJWLVJVQ
+      WBUEZCUFUIZWCHFVTDQZWFBWCWLVKWAHWOBRWNWCVKVLVPVJVQWBUGZUJZVJVQVSWAUKABCDH
+      VTFKLMULSWCACDEFIJKMNWNWQWCVMVNVOWPUMZWCVMVNVOWPUNZUOTWCHJVRDQZWHBWCWLVOV
+      SHWTBRWNWSVJVQVSWAUPABCDHVRJKLMULSWCVRJDQZWTWHWCVJVRAOVOXAWTURWMWCACEFGKN
+      WCCWNUSZWQWCVKVLVPWPUQZUTWSACDVRJKMVASWCACDEFGJKMNWNWQXCWSVBVCTABWICHWFWH
+      KLWIVDZVESWCCVGOWDAOWEAOWGAOWJWKURXBWCACDFIKMWNWQWRVHWCACDFJKMWNWQWSVHWCA
+      CDGJKMWNXCWSVHAWICEWDWEWGKXDNVFVIT $.
+  $}
+
+  ${
+    $d y B $.
+    $d y R $.
+    $d y U $.
+    $d y X $.
+    $d y .|| $.
+    unitdvdsrall.b $e |- B = ( Base ` R ) $.
+    unitdvdsrall.d $e |- .|| = ( ||r ` R ) $.
+    unitdvdsrall.u $e |- U = ( Unit ` R ) $.
+    $( In a commutative ring, an element is a unit iff it divides every
+       element.  Compare ~ crngunit .  Ported from theorem
+       "isUnit__iff__forall__dvd" in Lean's Mathlib
+       (Mathlib.Algebra.Divisibility.Units).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitdvdsrall $p |- ( R e. CRing -> ( X e. U <-> A. y e. B X .|| y ) )
+        $=
+      ( ccrg wcel cv wbr wral wa crg simpll crngring syl simplr simpr unitdvdsr
+      syl3anc ralrimiva ex cur cfv wi eqid ringidcl breq2 rspcv crngunit impbid
+      sylibrd ) DJKZFEKZFALZCMZABNZUPUQUTUPUQOZUSABVAURBKZOZDPKZUQVBUSVCUPVDUPU
+      QVBQDRZSUPUQVBTVAVBUABCDEFURGHIUBUCUDUEUPUTFDUFUGZCMZUQUPVFBKZUTVGUHUPVDV
+      HVEBDVFGVFUIZUJSUSVGAVFBURVFFCUKULSCDEVFFIVIHUMUOUN $.
+  $}
+
+  ${
     $d x y B $.  $d x y z K $.  $d x y z L $.  $d x y z ph $.
     rngidpropd.1 $e |- ( ph -> B = ( Base ` K ) ) $.
     rngidpropd.2 $e |- ( ph -> B = ( Base ` L ) ) $.

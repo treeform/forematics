@@ -363749,6 +363749,117 @@ $)
       UQURVAUSVKVOSTVQVRWAVSACBDFUKUMVDUQVAUSVBVMVPSTVQWAVSWBCBEDFUNUMUOUP $.
   $}
 
+  ${
+    $( Triangle inequality for four points in an extended metric space.
+       Compare ~ xmettri and ~ mettri4 .  Ported from theorem
+       "edist__triangle4" in Lean's Mathlib
+       (Mathlib.Topology.EMetricSpace.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmettri4 $p |- ( ( D e. ( *Met ` X ) /\ ( A e. X /\ B e. X ) /\ ( C e.
+        X /\ E e. X ) ) -> ( A D E ) <_ ( ( ( A D B ) +e ( B D C ) ) +e ( C D E
+        ) ) ) $=
+      ( cxmet cfv wcel cxad cxr xmetcl syl3anc xaddcld cle wbr xmettri syl13anc
+      wa co w3a simp1 simp2l simp3r simp3l simp2r xleadd1a syl31anc xrletrd ) D
+      FGHIZAFIZBFIZSZCFIZEFIZSZUAZAEDTZACDTZCEDTZJTZABDTZBCDTZJTZUTJTZUQUJUKUOU
+      RKIUJUMUPUBZUJUKULUPUCZUJUMUNUOUDZAEDFLMUQUSUTUQUJUKUNUSKIZVFVGUJUMUNUOUE
+      ZACDFLMZUQUJUNUOUTKIZVFVJVHCEDFLMZNUQVDUTUQVBVCUQUJUKULVBKIVFVGUJUKULUPUF
+      ZABDFLMUQUJULUNVCKIVFVNVJBCDFLMNZVMNUQUJUKUOUNURVAOPVFVGVHVJAECDFQRUQVIVD
+      KIVLUSVDOPZVAVEOPVKVOVMUQUJUKUNULVPVFVGVJVNACBDFQRUSVDUTUGUHUI $.
+  $}
+
+  ${
+    $( Triangle inequality for four points in an extended metric space,
+       bounding the distance between two points by the distance between two
+       others and the distances between corresponding points.  This is the
+       extended metric form of ~ mettri4l , which corresponds to the theorem
+       dist__triangle4__left in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xmettri4l $p |- ( ( D e. ( *Met ` X ) /\ ( A e. X /\ B e. X ) /\ ( C e.
+        X /\ E e. X ) ) -> ( C D E ) <_ ( ( A D B ) +e ( ( A D C ) +e ( B D E )
+        ) ) ) $=
+      ( wcel wa co cxad cle wbr cxr wceq xmetcl syl3anc syl2anc cmnf wne cc0
+      cxmet cfv w3a simp1 simp3l simp2l simp2r simp3r xmettri4 syl122anc oveq1d
+      xaddcom xmetge0 ge0nemnf jca xaddass eqtrd xmetsym oveq2d breqtrd ) DFUAU
+      BGZAFGZBFGZHZCFGZEFGZHZUCZCEDIZCADIZABDIZJIZBEDIZJIZVKACDIZVMJIZJIZKVHVAV
+      EVBVCVFVIVNKLVAVDVGUDZVAVDVEVFUEZVAVBVCVGUFZVAVBVCVGUGZVAVDVEVFUHZCABDEFU
+      IUJVHVNVKVJVMJIZJIZVQVHVNVKVJJIZVMJIZWDVHVLWEVMJVHVJMGZVKMGZVLWENVHVAVEVB
+      WGVRVSVTCADFOPZVHVAVBVCWHVRVTWAABDFOPZVJVKULQUKVHWHVKRSZHWGVJRSZHVMMGZVMR
+      SZHWFWDNVHWHWKWJVHWHTVKKLZWKWJVHVAVBVCWOVRVTWAABDFUMPVKUNQUOVHWGWLWIVHWGT
+      VJKLZWLWIVHVAVEVBWPVRVSVTCADFUMPVJUNQUOVHWMWNVHVAVCVFWMVRWAWBBEDFOPZVHWMT
+      VMKLZWNWQVHVAVCVFWRVRWAWBBEDFUMPVMUNQUOVKVJVMUPPUQVHWCVPVKJVHVJVOVMJVHVAV
+      EVBVJVONVRVSVTCADFURPUKUSUQUT $.
+  $}
+
+  ${
+    $( Triangle inequality for four points in an extended metric space,
+       bounding the distance between two points by the distances to two other
+       points and the distance between those.  This is the extended metric form
+       of ~ mettri4r , which corresponds to the theorem dist__triangle4__right
+       in Lean's Mathlib (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xmettri4r $p |- ( ( D e. ( *Met ` X ) /\ ( A e. X /\ B e. X ) /\ ( C e.
+        X /\ E e. X ) ) -> ( A D B ) <_ ( ( ( A D C ) +e ( B D E ) ) +e ( C D E
+        ) ) ) $=
+      ( wcel wa co cxad cle wbr cxr cmnf wne wceq xmetcl syl3anc cc0 syl2anc
+      cxmet cfv w3a simp1 simp2l simp3l simp3r simp2r xmettri4 xmetge0 ge0nemnf
+      syl122anc jca xaddass xaddcom oveq2d eqtrd eqtr4d xmetsym oveq1d breqtrd
+      ) DFUAUBGZAFGZBFGZHZCFGZEFGZHZUCZABDIZACDIZCEDIZJIEBDIZJIZVKBEDIZJIZVLJIZ
+      KVIVBVCVFVGVDVJVNKLVBVEVHUDZVBVCVDVHUEZVBVEVFVGUFZVBVEVFVGUGZVBVCVDVHUHZA
+      CEDBFUIULVIVNVKVMJIZVLJIZVQVIVNVKVMVLJIZJIZWDVIVNVKVLVMJIZJIZWFVIVKMGZVKN
+      OZHZVLMGZVLNOZHZVMMGZVMNOZHZVNWHPVIWIWJVIVBVCVFWIVRVSVTACDFQRZVIWISVKKLZW
+      JWRVIVBVCVFWSVRVSVTACDFUJRVKUKTUMZVIWLWMVIVBVFVGWLVRVTWACEDFQRZVIWLSVLKLZ
+      WMXAVIVBVFVGXBVRVTWACEDFUJRVLUKTUMZVIWOWPVIVBVGVDWOVRWAWBEBDFQRZVIWOSVMKL
+      ZWPXDVIVBVGVDXEVRWAWBEBDFUJRVMUKTUMZVKVLVMUNRVIWGWEVKJVIWLWOWGWEPXAXDVLVM
+      UOTUPUQVIWKWQWNWDWFPWTXFXCVKVMVLUNRURVIWCVPVLJVIVMVOVKJVIVBVGVDVMVOPVRWAW
+      BEBDFUSRUPUTUQVA $.
+  $}
+
+  ${
+    mettri8.1 $e |- ( ph -> D e. ( Met ` X ) ) $.
+    mettri8.2 $e |- ( ph -> A e. X ) $.
+    mettri8.3 $e |- ( ph -> B e. X ) $.
+    mettri8.4 $e |- ( ph -> C e. X ) $.
+    mettri8.5 $e |- ( ph -> E e. X ) $.
+    mettri8.6 $e |- ( ph -> F e. X ) $.
+    mettri8.7 $e |- ( ph -> G e. X ) $.
+    mettri8.8 $e |- ( ph -> H e. X ) $.
+    mettri8.9 $e |- ( ph -> I e. X ) $.
+    $( Triangle inequality for eight points in a metric space.  Compare ~
+       mettri4 .  Ported from theorem "dist__triangle8" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mettri8 $p |- ( ph -> ( A D I ) <_ ( ( ( ( ( ( ( A D B ) + ( B D C ) )
+        + ( C D E ) ) + ( E D F ) ) + ( F D G ) ) + ( G D H ) ) + ( H D I ) ) )
+        $=
+      ( co caddc cmet cfv wcel metcl syl3anc readdcld cle wbr mettri4 syl122anc
+      cr leadd1dd letrd ) ABJEUAZBHEUAZHIEUAZUBUAZIJEUAZUBUAZBCEUAZCDEUAZUBUAZD
+      FEUAZUBUAZFGEUAZUBUAZGHEUAZUBUAZURUBUAZUTUBUAAEKUCUDUEZBKUEZJKUEZUPUMUELM
+      TBJEKUFUGAUSUTAUQURAVLVMHKUEZUQUMUELMRBHEKUFUGZAVLVOIKUEZURUMUELRSHIEKUFU
+      GZUHZAVLVQVNUTUMUELSTIJEKUFUGZUHAVKUTAVJURAVHVIAVFVGAVDVEAVBVCAVLVMCKUEZV
+      BUMUELMNBCEKUFUGAVLWADKUEZVCUMUELNOCDEKUFUGUHAVLWBFKUEZVEUMUELOPDFEKUFUGU
+      HZAVLWCGKUEZVGUMUELPQFGEKUFUGZUHZAVLWEVOVIUMUELQRGHEKUFUGZUHZVRUHZVTUHAVL
+      VMVOVQVNUPVAUIUJLMRSTBHIEJKUKULAUSVKUTVSWJVTAUQVJURVPWIVRAUQBFEUAZVGUBUAZ
+      VIUBUAZVJVPAWLVIAWKVGAVLVMWCWKUMUELMPBFEKUFUGZWFUHZWHUHWIAVLVMWCWEVOUQWMU
+      IUJLMPQRBFGEHKUKULAWLVHVIWOWGWHAWKVFVGWNWDWFAVLVMWAWBWCWKVFUIUJLMNOPBCDEF
+      KUKULUNUNUOUNUNUO $.
+  $}
+
   $( A restriction of an extended metric is an extended metric.  (Contributed
      by Mario Carneiro, 24-Aug-2015.) $)
   xmetres $p |- ( D e. ( *Met ` X ) ->

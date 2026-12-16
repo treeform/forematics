@@ -146652,6 +146652,165 @@ $)
       UJUDAULFUEUFOUGUH $.
   $}
 
+  ${
+    divgt1negd.a $e |- ( ph -> A e. RR ) $.
+    divgt1negd.b $e |- ( ph -> B e. RR ) $.
+    divgt1negd.n $e |- ( ph -> B < 0 ) $.
+    $( A quotient by a negative number is greater than one exactly when the
+       dividend is less than the divisor.  Compare ~ divgt1b and ~ divge1negd .
+       Ported from theorem "one__lt__div__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    divgt1negd $p |- ( ph -> ( 1 < ( A / B ) <-> A < B ) ) $=
+      ( c1 cdiv co clt wbr cmul 1red ltmuldivnegd recnd mullidd breq2d bitrd )
+      AGBCHIJKBGCLIZJKBCJKAGBCAMDEFNASCBJACACEOPQR $.
+  $}
+
+  ${
+    divlt1negd.a $e |- ( ph -> A e. RR ) $.
+    divlt1negd.b $e |- ( ph -> B e. RR ) $.
+    divlt1negd.n $e |- ( ph -> B < 0 ) $.
+    $( A quotient by a negative number is less than one exactly when the
+       divisor is less than the dividend.  Compare ~ divlt1lt and ~ divle1negd
+       .  Ported from theorem "div__lt__one__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    divlt1negd $p |- ( ph -> ( ( A / B ) < 1 <-> B < A ) ) $=
+      ( cdiv co c1 clt wbr cmul 1red ltdivmul2negd recnd mullidd breq1d bitrd )
+      ABCGHIJKICLHZBJKCBJKABICDAMEFNASCBJACACEOPQR $.
+  $}
+
+  ${
+    lemul1negd.a $e |- ( ph -> A e. RR ) $.
+    lemul1negd.b $e |- ( ph -> B e. RR ) $.
+    lemul1negd.c $e |- ( ph -> C e. RR ) $.
+    lemul1negd.n $e |- ( ph -> C < 0 ) $.
+    $( Multiplication by a negative number reverses non-strict inequalities.
+       Compare ~ lemul1d and ~ ltmulneg .  Ported from theorem
+       "mul__le__mul__right__of__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lemul1negd $p |- ( ph -> ( ( A x. C ) <_ ( B x. C ) <-> B <_ A ) ) $=
+      ( cmul co cle wbr cneg remulcld lenegd renegcld cc0 clt recnd mulneg2d
+      lt0neg1d mpbid elrpd lemul1d breq12d bitrd bitr4d ) ABDIJZCDIJZKLUIMZUHMZ
+      KLZCBKLZAUHUIABDEGNACDFGNOAUMCDMZIJZBUNIJZKLULACBUNFEAUNADGPADQRLQUNRLHAD
+      GUAUBUCUDAUOUJUPUKKACDACFSADGSZTABDABESUQTUEUFUG $.
+  $}
+
+  ${
+    mul2gt0bid.a $e |- ( ph -> A e. RR ) $.
+    mul2gt0bid.b $e |- ( ph -> B e. RR ) $.
+    $( A product of two reals is positive exactly when both factors are
+       positive or both are negative.  Compare ~ mul2lt0bi .  Ported from
+       theorem "mul__pos__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mul2gt0bid $p |- ( ph -> ( 0 < ( A x. B ) <-> ( ( 0 < A /\ 0 < B ) \/ (
+        A < 0 /\ B < 0 ) ) ) ) $=
+      ( cc0 cmul co clt wbr wa remulcld lt0neg2d recnd mulneg2d breq1d renegcld
+      wo cneg anbi2d mul2lt0bi bitr3d bitrd lt0neg1d orbi12d bitr4d bitrdi
+      orcom ) AFBCGHZIJZBFIJZCFIJZKZFBIJZFCIJZKZRZUPUMRAUJUKFCSZIJZKZUNURFIJZKZ
+      RZUQAUJUISZFIJZVCAUIABCDELMABURGHZFIJVEVCAVFVDFIABCABDNACENOPABURDACEQUAU
+      BUCAUMUTUPVBAULUSUKACEUDTAUOVAUNACEMTUEUFUMUPUHUG $.
+  $}
+
+  ${
+    div2gt0bid.a $e |- ( ph -> A e. RR ) $.
+    div2gt0bid.b $e |- ( ph -> B e. RR ) $.
+    div2gt0bid.z $e |- ( ph -> B =/= 0 ) $.
+    $( A quotient of two reals is positive exactly when both are positive or
+       both are negative.  Compare ~ mul2gt0bid .  Ported from theorem
+       "div__pos__iff" in Lean's Mathlib (Mathlib.Algebra.Order.Field.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    div2gt0bid $p |- ( ph -> ( 0 < ( A / B ) <-> ( ( 0 < A /\ 0 < B ) \/ (
+        A < 0 /\ B < 0 ) ) ) ) $=
+      ( cc0 cmul co clt wbr cdiv wa wo remulcld msqgt0d elrpd gt0divd divcan5rd
+      recnd breq2d bitrd mul2gt0bid bitr3d ) AGBCHIZJKZGBCLIZJKZGBJKGCJKMBGJKCG
+      JKMNAUFGUECCHIZLIZJKUHAUEUIABCDEOAUIACCEEOACEFPQRAUJUGGJABCCABDTACETZUKFF
+      SUAUBABCDEUCUD $.
+  $}
+
+  ${
+    div2lt0bid.a $e |- ( ph -> A e. RR ) $.
+    div2lt0bid.b $e |- ( ph -> B e. RR ) $.
+    div2lt0bid.z $e |- ( ph -> B =/= 0 ) $.
+    $( A quotient of two reals is negative exactly when they have opposite
+       signs.  Compare ~ mul2lt0bi .  Ported from theorem "div__neg__iff" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Field.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    div2lt0bid $p |- ( ph -> ( ( A / B ) < 0 <-> ( ( 0 < A /\ B < 0 ) \/ (
+        A < 0 /\ 0 < B ) ) ) ) $=
+      ( cdiv co cc0 clt wbr wa cmul remulcld 0red msqgt0d elrpd ltdiv1d recnd
+      wo divcan5rd gt0ne0d div0d breq12d bitrd mul2lt0bi bitr3d orcom bitrdi )
+      ABCGHZIJKZBIJKICJKLZIBJKCIJKLZTZUMULTABCMHZIJKZUKUNAUPUOCCMHZGHZIUQGHZJKU
+      KAUOIUQABCDENAOAUQACCEENZACEFPZQRAURUJUSIJABCCABDSACESZVBFFUAAUQAUQUTSAUQ
+      VAUBUCUDUEABCDEUFUGULUMUHUI $.
+  $}
+
+  ${
+    div2ge0bid.a $e |- ( ph -> A e. RR ) $.
+    div2ge0bid.b $e |- ( ph -> B e. RR ) $.
+    div2ge0bid.z $e |- ( ph -> B =/= 0 ) $.
+    $( A quotient of two reals is nonnegative exactly when both are
+       nonnegative or both are nonpositive.  Compare ~ mulge0b .  Ported from
+       theorem "div__nonneg__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    div2ge0bid $p |- ( ph -> ( 0 <_ ( A / B ) <-> ( ( 0 <_ A /\ 0 <_ B ) \/
+        ( A <_ 0 /\ B <_ 0 ) ) ) ) $=
+      ( cc0 cdiv co cle wbr wa wo cmul remulcld msqgt0d elrpd recnd cr wcel wb
+      ge0divd divcan5rd breq2d bitrd mulge0b syl2anc bitr3d orcom bitrdi ) AGBC
+      HIZJKZBGJKCGJKLZGBJKGCJKLZMZUNUMMAGBCNIZJKZULUOAUQGUPCCNIZHIZJKULAUPURABC
+      DEOAURACCEEOACEFPQUBAUSUKGJABCCABDRACERZUTFFUCUDUEABSTCSTUQUOUADEBCUFUGUH
+      UMUNUIUJ $.
+  $}
+
+  ${
+    div2le0bid.a $e |- ( ph -> A e. RR ) $.
+    div2le0bid.b $e |- ( ph -> B e. RR ) $.
+    div2le0bid.z $e |- ( ph -> B =/= 0 ) $.
+    $( A quotient of two reals is nonpositive exactly when one is
+       nonnegative and the other nonpositive.  Compare ~ mulle0b .  Ported from
+       theorem "div__nonpos__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    div2le0bid $p |- ( ph -> ( ( A / B ) <_ 0 <-> ( ( 0 <_ A /\ B <_ 0 ) \/
+        ( A <_ 0 /\ 0 <_ B ) ) ) ) $=
+      ( cdiv co cc0 cle wbr wa wo cmul remulcld 0red msqgt0d recnd cr wcel wb
+      elrpd lediv1d divcan5rd gt0ne0d div0d breq12d bitrd mulle0b syl2anc orcom
+      bitr3d bitrdi ) ABCGHZIJKZBIJKICJKLZIBJKCIJKLZMZUQUPMABCNHZIJKZUOURAUTUSC
+      CNHZGHZIVAGHZJKUOAUSIVAABCDEOAPAVAACCEEOZACEFQZUBUCAVBUNVCIJABCCABDRACERZ
+      VFFFUDAVAAVAVDRAVAVEUEUFUGUHABSTCSTUTURUADEBCUIUJULUPUQUKUM $.
+  $}
+
   $( Division of a positive integer by a positive number is less than or equal
      to the integer iff the number is greater than or equal to 1.  (Contributed
      by AV, 19-Jun-2021.) $)

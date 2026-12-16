@@ -177290,6 +177290,149 @@ $)
       DHIBCJKLMDNOCDJKBNOBCDPKNOQREFGBCDST $.
   $}
 
+  ${
+    sqrtlesq2d.a $e |- ( ph -> A e. RR ) $.
+    sqrtlesq2d.a0 $e |- ( ph -> 0 <_ A ) $.
+    sqrtlesq2d.b $e |- ( ph -> B e. RR ) $.
+    sqrtlesq2d.b0 $e |- ( ph -> 0 <_ B ) $.
+    $( The square root of a nonnegative real is at most a nonnegative real
+       iff the first is at most the square of the second.  Compare ~ sqrtsq2d .
+       Ported from theorem "Real.sqrt__le__left" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrtlesq2d $p |- ( ph -> ( ( sqrt ` A ) <_ B <-> A <_ ( B ^ 2 ) ) ) $=
+      ( c2 cexp cle wbr csqrt cfv resqcld sqge0d sqrtled sqrtsqd breq2d bitr2d
+      co ) ABCHITZJKBLMZUALMZJKUBCJKABUADEACFNACFOPAUCCUBJACFGQRS $.
+  $}
+
+  ${
+    sqrtltsq2d.a $e |- ( ph -> A e. RR ) $.
+    sqrtltsq2d.a0 $e |- ( ph -> 0 <_ A ) $.
+    sqrtltsq2d.b $e |- ( ph -> B e. RR ) $.
+    sqrtltsq2d.b0 $e |- ( ph -> 0 <_ B ) $.
+    $( The square root of a nonnegative real is less than a nonnegative real
+       iff the first is less than the square of the second.  Compare ~ sqrtsq2d
+       .  Ported from theorem "Real.sqrt__lt" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrtltsq2d $p |- ( ph -> ( ( sqrt ` A ) < B <-> A < ( B ^ 2 ) ) ) $=
+      ( c2 cexp clt wbr csqrt cfv resqcld sqge0d sqrtltd sqrtsqd breq2d bitr2d
+      co ) ABCHITZJKBLMZUALMZJKUBCJKABUADEACFNACFOPAUCCUBJACFGQRS $.
+  $}
+
+  ${
+    lesqrtd.a $e |- ( ph -> A e. RR ) $.
+    lesqrtd.a0 $e |- ( ph -> 0 <_ A ) $.
+    lesqrtd.b $e |- ( ph -> B e. RR ) $.
+    lesqrtd.b0 $e |- ( ph -> 0 <_ B ) $.
+    $( A nonnegative real is at most the square root of a nonnegative real
+       iff its square is at most that real.  Compare ~ sqrtsq2d .  Ported from
+       theorem "Real.le__sqrt" in Lean's Mathlib (Mathlib.Analysis.Real.Sqrt).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lesqrtd $p |- ( ph -> ( A <_ ( sqrt ` B ) <-> ( A ^ 2 ) <_ B ) ) $=
+      ( c2 cexp cle wbr csqrt cfv resqcld sqge0d sqrtled sqrtsqd breq1d bitr2d
+      co ) ABHITZCJKUALMZCLMZJKBUCJKAUACABDNABDOFGPAUBBUCJABDEQRS $.
+  $}
+
+  ${
+    ltsqrtd.a $e |- ( ph -> A e. RR ) $.
+    ltsqrtd.a0 $e |- ( ph -> 0 <_ A ) $.
+    ltsqrtd.b $e |- ( ph -> B e. RR ) $.
+    ltsqrtd.b0 $e |- ( ph -> 0 <_ B ) $.
+    $( A nonnegative real is less than the square root of a nonnegative real
+       iff its square is less than that real.  Compare ~ sqrtsq2d .  Ported
+       from theorem "Real.lt__sqrt" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ltsqrtd $p |- ( ph -> ( A < ( sqrt ` B ) <-> ( A ^ 2 ) < B ) ) $=
+      ( c2 cexp clt wbr csqrt cfv resqcld sqge0d sqrtltd sqrtsqd breq1d bitr2d
+      co ) ABHITZCJKUALMZCLMZJKBUCJKAUACABDNABDOFGPAUBBUCJABDEQRS $.
+  $}
+
+  ${
+    abslesqrtd.a $e |- ( ph -> A e. RR ) $.
+    abslesqrtd.b $e |- ( ph -> B e. RR ) $.
+    abslesqrtd.ab $e |- ( ph -> ( A ^ 2 ) <_ B ) $.
+    $( If the square of a real is at most another real, its absolute value
+       is at most the square root of the other.  Compare ~ absred .  Ported
+       from theorem "Real.abs__le__sqrt" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abslesqrtd $p |- ( ph -> ( abs ` A ) <_ ( sqrt ` B ) ) $=
+      ( cabs cfv c2 cexp co csqrt cle absred wbr resqcld sqge0d cc0 0red letrd
+      sqrtled mpbid eqbrtrd ) ABGHBIJKZLHZCLHZMABDNAUDCMOUEUFMOFAUDCABDPZABDQZE
+      ARUDCASUGEUHFTUAUBUC $.
+  $}
+
+  ${
+    sqlesqrtd.a $e |- ( ph -> A e. RR ) $.
+    sqlesqrtd.b $e |- ( ph -> B e. RR ) $.
+    sqlesqrtd.b0 $e |- ( ph -> 0 <_ B ) $.
+    $( The square of a real is at most a nonnegative real iff the real lies
+       between the negative and the positive square root.  Compare ~ absled .
+       Ported from theorem "Real.sq__le" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqlesqrtd $p |- ( ph -> ( ( A ^ 2 ) <_ B <-> ( -u ( sqrt ` B ) <_ A /\
+        A <_ ( sqrt ` B ) ) ) ) $=
+      ( c2 cexp co cle wbr cabs cfv csqrt cneg wa resqcld sqge0d sqrtled absred
+      breq1d bitr4d resqrtcld absled bitrd ) ABGHIZCJKZBLMZCNMZJKZUIOBJKBUIJKPA
+      UGUFNMZUIJKUJAUFCABDQABDREFSAUHUKUIJABDTUAUBABUIDACEFUCUDUE $.
+  $}
+
+  ${
+    sqltsqrtd.a $e |- ( ph -> A e. RR ) $.
+    sqltsqrtd.b $e |- ( ph -> B e. RR ) $.
+    sqltsqrtd.b0 $e |- ( ph -> 0 <_ B ) $.
+    $( The square of a real is less than a nonnegative real iff the real
+       lies strictly between the negative and the positive square root.
+       Compare ~ absltd .  Ported from theorem "Real.sq__lt" in Lean's Mathlib
+       (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqltsqrtd $p |- ( ph -> ( ( A ^ 2 ) < B <-> ( -u ( sqrt ` B ) < A /\ A
+        < ( sqrt ` B ) ) ) ) $=
+      ( c2 cexp co clt wbr cabs cfv csqrt cneg wa resqcld sqge0d sqrtltd absred
+      breq1d bitr4d resqrtcld absltd bitrd ) ABGHIZCJKZBLMZCNMZJKZUIOBJKBUIJKPA
+      UGUFNMZUIJKUJAUFCABDQABDREFSAUHUKUIJABDTUAUBABUIDACEFUCUDUE $.
+  $}
+
+  ${
+    sqrtle1d.a $e |- ( ph -> A e. RR ) $.
+    sqrtle1d.a0 $e |- ( ph -> 0 <_ A ) $.
+    $( The square root of a nonnegative real is at most 1 iff the real is.
+       Compare ~ sqrt1 .  Ported from theorem "Real.sqrt__le__one" in Lean's
+       Mathlib (Mathlib.Analysis.Real.Sqrt).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqrtle1d $p |- ( ph -> ( ( sqrt ` A ) <_ 1 <-> A <_ 1 ) ) $=
+      ( csqrt cfv c1 cle wbr c2 cexp co 1red cc0 0le1 a1i sqrtlesq2d sq1 breq2d
+      wceq bitrd ) ABEFGHIBGJKLZHIBGHIABGCDAMNGHIAOPQAUBGBHUBGTARPSUA $.
+  $}
+
   $( Two elements in a half-open interval have separation _strictly_ less than
      the difference between the endpoints.  (Contributed by Stefan O'Rear,
      12-Sep-2014.) $)

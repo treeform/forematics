@@ -243155,6 +243155,258 @@ $)
   $}
 
   ${
+    grpaddeqeqd.b $e |- B = ( Base ` G ) $.
+    grpaddeqeqd.p $e |- .+ = ( +g ` G ) $.
+    grpaddeqeqd.1 $e |- ( ph -> G e. Grp ) $.
+    grpaddeqeqd.2 $e |- ( ph -> X e. B ) $.
+    grpaddeqeqd.3 $e |- ( ph -> Y e. B ) $.
+    grpaddeqeqd.4 $e |- ( ph -> Z e. B ) $.
+    grpaddeqeqd.5 $e |- ( ph -> W e. B ) $.
+    grpaddeqeqd.6 $e |- ( ph -> ( X .+ Y ) = ( Z .+ W ) ) $.
+    $( If two sums of group elements are equal, their first summands are
+       equal iff their second summands are (deduction form).  Mathlib states it
+       for cancellative commutative monoids.  Ported from theorem
+       "eq__iff__eq__of__mul__eq__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpaddeqeqd $p |- ( ph -> ( X = Z <-> Y = W ) ) $=
+      ( wceq co wcel wb cgrp grprcan syl13anc eqeq1d bitr3d grplcan bitrd eqcom
+      bitrdi ) AFHQZEGQZGEQAUJHECRZHGCRZQZUKAFGCRZUMQZUJUNADUASZFBSHBSZGBSZUPUJ
+      TKLNMBCDFHGIJUBUCAUOULUMPUDUEAUQEBSUSURUNUKTKOMNBCDEGHIJUFUCUGEGUHUI $.
+  $}
+
+  ${
+    grpaddeqned.b $e |- B = ( Base ` G ) $.
+    grpaddeqned.p $e |- .+ = ( +g ` G ) $.
+    grpaddeqned.1 $e |- ( ph -> G e. Grp ) $.
+    grpaddeqned.2 $e |- ( ph -> X e. B ) $.
+    grpaddeqned.3 $e |- ( ph -> Y e. B ) $.
+    grpaddeqned.4 $e |- ( ph -> Z e. B ) $.
+    grpaddeqned.5 $e |- ( ph -> W e. B ) $.
+    grpaddeqned.6 $e |- ( ph -> ( X .+ Y ) = ( Z .+ W ) ) $.
+    $( If two sums of group elements are equal, their first summands differ
+       iff their second summands do (deduction form).  Mathlib states it for
+       cancellative commutative monoids.  Ported from theorem
+       "ne__iff__ne__of__mul__eq__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpaddeqned $p |- ( ph -> ( X =/= Z <-> Y =/= W ) ) $=
+      ( wceq co wcel wb cgrp grprcan syl13anc eqeq1d bitr3d grplcan bitrd eqcom
+      bitrdi necon3bid ) AFHGEAFHQZEGQZGEQAUKHECRZHGCRZQZULAFGCRZUNQZUKUOADUASZ
+      FBSHBSZGBSZUQUKTKLNMBCDFHGIJUBUCAUPUMUNPUDUEAUREBSUTUSUOULTKOMNBCDEGHIJUF
+      UCUGEGUHUIUJ $.
+  $}
+
+  ${
+    grp0subadd.b $e |- B = ( Base ` G ) $.
+    grp0subadd.p $e |- .+ = ( +g ` G ) $.
+    grp0subadd.z $e |- .0. = ( 0g ` G ) $.
+    grp0subadd.m $e |- .- = ( -g ` G ) $.
+    $( The sum of the differences from the identity of two group elements is
+       the difference from the identity of their sum in reverse order.  Ported
+       from theorem "one__div__mul__one__div__rev" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grp0subadd $p |- ( ( G e. Grp /\ X e. B /\ Y e. B ) -> ( ( .0. .- X )
+        .+ ( .0. .- Y ) ) = ( .0. .- ( Y .+ X ) ) ) $=
+      ( cgrp wcel w3a co cfv wceq syl3anc grpinvval2 syl2anc cminusg simp1 eqid
+      simp3 simp2 grpinvadd oveq12d eqtrd grpcl eqtr3d ) CLMZEAMZFAMZNZFEBOZCUA
+      PZPZGEDOZGFDOZBOZGUODOZUNUQEUPPZFUPPZBOZUTUNUKUMULUQVDQUKULUMUBZUKULUMUDZ
+      UKULUMUEZABCUPFEHIUPUCZUFRUNVBURVCUSBUNUKULVBURQVEVGACDUPEGHKVHJSTUNUKUMV
+      CUSQVEVFACDUPFGHKVHJSTUGUHUNUKUOAMZUQVAQVEUNUKUMULVIVEVFVGABCFEHIUIRACDUP
+      UOGHKVHJSTUJ $.
+  $}
+
+  ${
+    grpaddeq0subd.b $e |- B = ( Base ` G ) $.
+    grpaddeq0subd.p $e |- .+ = ( +g ` G ) $.
+    grpaddeq0subd.z $e |- .0. = ( 0g ` G ) $.
+    grpaddeq0subd.m $e |- .- = ( -g ` G ) $.
+    grpaddeq0subd.1 $e |- ( ph -> G e. Grp ) $.
+    grpaddeq0subd.2 $e |- ( ph -> X e. B ) $.
+    grpaddeq0subd.3 $e |- ( ph -> Y e. B ) $.
+    grpaddeq0subd.4 $e |- ( ph -> ( X .+ Y ) = .0. ) $.
+    $( If the sum of two group elements is the identity, the first is the
+       difference of the identity and the second (deduction form).  Ported from
+       theorem "eq__one__div__of__mul__eq__one__left" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpaddeq0subd $p |- ( ph -> X = ( .0. .- Y ) ) $=
+      ( cfv co wceq wcel cminusg wb grpaddeq0inv syl3anc mpbid grpinvval2 eqtrd
+      cgrp eqid syl2anc ) AFGDUAQZQZHGERZAFGCRHSZFULSZPADUHTZFBTGBTZUNUOUBMNOBC
+      DUKFGHIJKUKUIZUCUDUEAUPUQULUMSMOBDEUKGHILURKUFUJUG $.
+  $}
+
+  ${
+    grpaddeq0sub2d.b $e |- B = ( Base ` G ) $.
+    grpaddeq0sub2d.p $e |- .+ = ( +g ` G ) $.
+    grpaddeq0sub2d.z $e |- .0. = ( 0g ` G ) $.
+    grpaddeq0sub2d.m $e |- .- = ( -g ` G ) $.
+    grpaddeq0sub2d.1 $e |- ( ph -> G e. Grp ) $.
+    grpaddeq0sub2d.2 $e |- ( ph -> X e. B ) $.
+    grpaddeq0sub2d.3 $e |- ( ph -> Y e. B ) $.
+    grpaddeq0sub2d.4 $e |- ( ph -> ( X .+ Y ) = .0. ) $.
+    $( If the sum of two group elements is the identity, the second is the
+       difference of the identity and the first (deduction form).  Ported from
+       theorem "eq__one__div__of__mul__eq__one__right" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpaddeq0sub2d $p |- ( ph -> Y = ( .0. .- X ) ) $=
+      ( cfv co wceq wcel cminusg cgrp wb grpaddeq0inv2 syl3anc mpbid grpinvval2
+      eqid syl2anc eqtrd ) AGFDUAQZQZHFERZAFGCRHSZGULSZPADUBTZFBTZGBTUNUOUCMNOB
+      CDUKFGHIJKUKUHZUDUEUFAUPUQULUMSMNBDEUKFHILURKUGUIUJ $.
+  $}
+
+  ${
+    grpinvf1.b $e |- B = ( Base ` G ) $.
+    grpinvf1.n $e |- N = ( invg ` G ) $.
+    $( The group inverse is a one-to-one function.  Weaker form of ~
+       grpinvf1o .  Ported from theorem "inv__injective" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpinvf1 $p |- ( G e. Grp -> N : B -1-1-> B ) $=
+      ( cgrp wcel wf1o wf1 id grpinvf1o f1of1 syl ) BFGZAACHAACINABCDENJKAACLM
+      $.
+  $}
+
+  ${
+    grpinvfo.b $e |- B = ( Base ` G ) $.
+    grpinvfo.n $e |- N = ( invg ` G ) $.
+    $( The group inverse is an onto function.  Weaker form of ~ grpinvf1o .
+       Ported from theorem "inv__surjective" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpinvfo $p |- ( G e. Grp -> N : B -onto-> B ) $=
+      ( cgrp wcel wf1o wfo id grpinvf1o f1ofo syl ) BFGZAACHAACINABCDENJKAACLM
+      $.
+  $}
+
+  ${
+    grpinvco.b $e |- B = ( Base ` G ) $.
+    grpinvco.n $e |- N = ( invg ` G ) $.
+    $( The group inverse composed with itself is the identity function on
+       the base set.  Ported from theorem "inv__comp__inv" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpinvco $p |- ( G e. Grp -> ( N o. N ) = ( _I |` B ) ) $=
+      ( cgrp wcel ccnv ccom cres grpinvcnv coeq1d wf1o wceq grpinvf1o f1ococnv1
+      cid id syl eqtr3d ) BFGZCHZCIZCCIQAJZUAUBCCABCDEKLUAAACMUCUDNUAABCDEUAROA
+      ACPST $.
+  $}
+
+  ${
+    $d x B $.
+    $d x G $.
+    $d x .+ $.
+    $d x X $.
+    grplmulfo.b $e |- B = ( Base ` G ) $.
+    grplmulfo.p $e |- .+ = ( +g ` G ) $.
+    grplmulfo.f $e |- F = ( x e. B |-> ( X .+ x ) ) $.
+    $( Left addition by a group element is an onto function.  Weaker form of
+       ~ grplmulf1o .  Ported from theorem "mul__left__surjective" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grplmulfo $p |- ( ( G e. Grp /\ X e. B ) -> F : B -onto-> B ) $=
+      ( cgrp wcel wa wf1o wfo grplmulf1o f1ofo syl ) EJKFBKLBBDMBBDNABCDEFGHIOB
+      BDPQ $.
+  $}
+
+  ${
+    $d x B $.
+    $d x G $.
+    $d x .+ $.
+    $d x X $.
+    grpraddfo.b $e |- B = ( Base ` G ) $.
+    grpraddfo.p $e |- .+ = ( +g ` G ) $.
+    grpraddfo.f $e |- F = ( x e. B |-> ( x .+ X ) ) $.
+    $( Right addition by a group element is an onto function.  Weaker form
+       of ~ grpraddf1o .  Ported from theorem "mul__right__surjective" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpraddfo $p |- ( ( G e. Grp /\ X e. B ) -> F : B -onto-> B ) $=
+      ( cgrp wcel wa wf1o wfo grpraddf1o f1ofo syl ) EJKFBKLBBDMBBDNABCDEFGHIOB
+      BDPQ $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y G $.
+    $d x y .- $.
+    $d x y X $.
+    grpsubrf1.b $e |- B = ( Base ` G ) $.
+    grpsubrf1.m $e |- .- = ( -g ` G ) $.
+    grpsubrf1.f $e |- F = ( x e. B |-> ( x .- X ) ) $.
+    $( Subtracting a fixed element from group elements is a one-to-one
+       function.  Ported from theorem "div__left__injective" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpsubrf1 $p |- ( ( G e. Grp /\ X e. B ) -> F : B -1-1-> B ) $=
+      ( vy cgrp wcel wa cv co cmpt wf1 ex wceq wb grpsubcl 3com23 simpll simprl
+      3expa simprr simplr grpsubrcan syl13anc dom2lem f1eq1 ax-mp sylibr ) DKLZ
+      FBLZMZBBABANZFEOZPZQZBBCQZUPAJBBURJNZFEOZUPUQBLZURBLZUNUOVDVEUNVDUOVEBDEU
+      QFGHUAUBUERUPVDVBBLZMZURVCSUQVBSTZUPVGMUNVDVFUOVHUNUOVGUCUPVDVFUDUPVDVFUF
+      UNUOVGUGBDEUQVBFGHUHUIRUJCUSSVAUTTIBBCUSUKULUM $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y G $.
+    $d x y .- $.
+    $d x y X $.
+    grpsublf1.b $e |- B = ( Base ` G ) $.
+    grpsublf1.m $e |- .- = ( -g ` G ) $.
+    grpsublf1.f $e |- F = ( x e. B |-> ( X .- x ) ) $.
+    $( Subtracting group elements from a fixed element is a one-to-one
+       function.  Ported from theorem "div__right__injective" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpsublf1 $p |- ( ( G e. Grp /\ X e. B ) -> F : B -1-1-> B ) $=
+      ( vy wcel wa cv co wf1 ex wceq wb cfv eqid cgrp cmpt simpll simprl simprr
+      grpsubcl 3expa simplr cplusg cminusg syl13anc dom2lem f1eq1 ax-mp sylibr
+      grpsublcan ) DUAKZFBKZLZBBABFAMZENZUBZOZBBCOZUSAJBBVAFJMZENZUSUTBKZVABKZU
+      QURVGVHBDEFUTGHUFUGPUSVGVEBKZLZVAVFQUTVEQRZUSVJLUQVGVIURVKUQURVJUCUSVGVIU
+      DUSVGVIUEUQURVJUHBDUISZDEDUJSZUTVEFGVLTVMTHUPUKPULCVBQVDVCRIBBCVBUMUNUO
+      $.
+  $}
+
+  ${
     $d B a i l r u w x y z $.  $d G a i l r u w x y z $.
     $d .+ a i l r u w x y z $.
     dfgrp3.b $e |- B = ( Base ` G ) $.

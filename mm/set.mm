@@ -71545,6 +71545,58 @@ $)
   $}
 
   ${
+    $( The range of a function is the value at a point of the domain
+       together with the image of the rest of the domain.  Compare ~ fnima and
+       ~ fnsnfv .  Ported from theorem "insert__image__compl__eq__range" in
+       Lean's Mathlib (Mathlib.Data.Set.Image).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnimadifsn $p |- ( ( F Fn A /\ X e. A ) -> ( { ( F ` X ) } u. ( F " ( A
+        \ { X } ) ) ) = ran F ) $=
+      ( wfn wcel wa cfv csn cdif cima cun crn fnsnfv imaundi eqtr4di wceq uncom
+      uneq1d difsnid eqtrd eqtrid adantl imaeq2d fnima adantr ) BADZCAEZFZCBGHZ
+      BACHZIZJZKZBAJZBLZUHUMBUJUKKZJZUNUHUMBUJJZULKUQUHUIURULACBMRBUJUKNOUHUPAB
+      UGUPAPUFUGUPUKUJKAUJUKQACSUAUBUCTUFUNUOPUGABUDUET $.
+  $}
+
+  ${
+    $( If ` F ` is one-to-one on ` A ` and maps it into ` B ` , and ` G ` is
+       one-to-one on ` B ` , then ` ( G o. F ) ` is one-to-one on ` A ` .
+       Compare ~ f1co .  Ported from theorem "InjOn.comp" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funcnvresco $p |- ( ( Fun `' ( G |` B ) /\ Fun `' ( F |` A ) /\ ( F " A
+        ) C_ B ) -> Fun `' ( ( G o. F ) |` A ) ) $=
+      ( cres ccnv wfun cima wss w3a ccom simp2 simp1 funco syl2anc resco df-ima
+      crn wceq simp3 eqsstrrid cores eqtr4id cnveqd cnvco eqtrdi funeqd mpbird
+      syl ) DBEZFZGZCAEZFZGZCAHZBIZJZDCKAEZFZGUNUKKZGZURUOULVBULUOUQLULUOUQMUNU
+      KNOURUTVAURUTUJUMKZFVAURUSVCURUSDUMKZVCDCAPURUMRZBIVCVDSURVEUPBCAQULUOUQT
+      UADUMBUBUIUCUDUJUMUEUFUGUH $.
+  $}
+
+  ${
+    $( The image of an intersection of two subclasses of a class on which a
+       function is one-to-one is the intersection of the images.  Compare ~
+       imain .  Ported from theorem "InjOn.image__inter" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imainres $p |- ( ( Fun `' ( F |` C ) /\ A C_ C /\ B C_ C ) -> ( F " ( A
+        i^i B ) ) = ( ( F " A ) i^i ( F " B ) ) ) $=
+      ( cres ccnv wfun wss w3a cin cima simp1 imain simp2 ssinss1 resima2 simp3
+      wceq syl ineq12d 3eqtr3d ) DCEZFGZACHZBCHZIZUBABJZKZUBAKZUBBKZJZDUGKZDAKZ
+      DBKZJUFUCUHUKRUCUDUELABUBMSUFUGCHZUHULRUFUDUOUCUDUENZABCOSDUGCPSUFUIUMUJU
+      NUFUDUIUMRUPDACPSUFUEUJUNRUCUDUEQDBCPSTUA $.
+  $}
+
+  ${
     $d F x y $.  $d X x y $.  $d Y x y $.
     fpropnf1.f $e |- F = { <. X , Z >. , <. Y , Z >. } $.
     $( A function, given by an unordered pair of ordered pairs, which is not

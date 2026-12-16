@@ -180687,6 +180687,28 @@ $)
   $}
 
   ${
+    $( Two real numbers with the same floor are less than one apart.
+       Compare ~ icodiamlt .  Ported from theorem
+       "Int.abs__sub__lt__one__of__floor__eq__floor" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abssubfleq $p |- ( ( A e. RR /\ B e. RR /\ ( |_ ` A ) = ( |_ ` B ) ) ->
+        ( abs ` ( A - B ) ) < 1 ) $=
+      ( cr wcel cfl cfv w3a cmin co c1 caddc clt wbr syl cle flle flltp1 mpbird
+      3jca wb wceq cabs cico simp1 flcld zred peano2re cxr rexrd elico2 syl2anc
+      simp2 simp3 breq1d oveq1d breq2d icodiamlt syl22anc zcnd pncan2d breqtrd
+      1cnd ) ACDZBCDZAEFZBEFZUAZGZABHIUBFZVEJKIZVEHIZJLVHVECDZVJCDZAVEVJUCIZDZB
+      VNDZVIVKLMVHVEVHAVCVDVGUDZUEZUFZVHVLVMVSVEUGNZVHVOVCVEAOMZAVJLMZGZVHVCWAW
+      BVQVHVCWAVQAPNVHVCWBVQAQNSVHVLVJUHDZVOWCTVSVHVJVTUIZVEVJAUJUKRVHVPVDVEBOM
+      ZBVJLMZGZVHVDWFWGVCVDVGULZVHWFVFBOMZVHVDWJWIBPNVHVEVFBOVCVDVGUMZUNRVHWGBV
+      FJKIZLMZVHVDWMWIBQNVHVJWLBLVHVEVFJKWKUOUPRSVHVLWDVPWHTVSWEVEVJBUJUKRVEVJA
+      BUQURVHVEJVHVEVRUSVHVBUTVA $.
+  $}
+
+  ${
     $( The imaginary part of a complex number is at most its absolute value.
        Compare ~ releabs .  Ported from theorem "Complex.im__le__norm" in
        Lean's Mathlib (Mathlib.Analysis.Complex.Norm).  AI generated: this

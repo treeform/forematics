@@ -256622,6 +256622,49 @@ $)
   $}
 
   ${
+    $d m r $.
+    $d m r A $.
+    $d m r G $.
+    $d m r N $.
+    $d m r P $.
+    $d m r X $.
+    $d m r .x. $.
+    $d m r .0. $.
+    mndmulg2mul.b $e |- X = ( Base ` G ) $.
+    mndmulg2mul.t $e |- .x. = ( .g ` G ) $.
+    mndmulg2mul.z $e |- .0. = ( 0g ` G ) $.
+    $( If an odd multiple of an element of a monoid is the identity, every
+       multiple of it is an even multiple of it.  Mathlib writes the monoid
+       multiplicatively, with powers.  Ported from theorem
+       "exists__pow__eq__pow__two__mul" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mndmulg2mul $p |- ( ( ( G e. Mnd /\ A e. X /\ N e. NN0 ) /\ ( P e. NN0
+        /\ -. 2 || P /\ ( P .x. A ) = .0. ) ) -> E. m e. NN0 ( N .x. A ) = ( (
+        2 x. m ) .x. A ) ) $=
+      ( wcel cn0 c2 co wceq cmul c1 caddc ad2antrr vr cmnd w3a cdvds wn wa wrex
+      wbr cv simpr2 wb simpr1 oddnn02np1 syl mpbid simpl3 simplr peano2nn0 2cnd
+      nn0mulcld nn0cnd mul12d 1cnd adddid 2t1e2 df-2 eqtri oveq2i eqtrdi mulcld
+      eqtr4d simpr oveq1d eqtrd oveq2d simpl1 simpl2 mulgnn0ass syl13anc cplusg
+      addassd eqid mulgnn0p1 syl3anc simpr3 mndlid syl2anc 3eqtrd eqcomd eqeq2d
+      cfv oveq2 rspcev ex rexlimdva mpd ) EUBLZAGLZFMLZUCZBMLZNBUDUHUEZBACOZHPZ
+      UCZUFZNUAUIZQOZRSOZBPZUAMUGZFACOZNDUIZQOZACOZPZDMUGZXFXBXKWTXAXBXDUJXFXAX
+      BXKUKWTXAXBXDULZUABUMUNUOXFXJXQUAMXFXGMLZUFZXJXQXTXJUFZFXGRSOZQOZMLXLNYCQ
+      OZACOZPZXQYAFYBXFWSXSXJWQWRWSXEUPTZYAXSYBMLXFXSXJUQZXGURUNZUTYAYEXLYAYEFB
+      RSOZQOZACOZFYJACOZCOZXLYAYDYKACYAYDFNYBQOZQOYKYANFYBYAUSZYAFYGVAYAYBYIVAV
+      BYAYOYJFQYAYOXIRSOZYJYAYOXHRRSOZSOZYQYAYOXHNRQOZSOYSYANXGRYPYAXGYHVAZYAVC
+      ZVDYTYRXHSYTNYRVEVFVGVHVIYAXHRRYANXGYPUUAVJUUBUUBWAVKYAXIBRSXTXJVLVMVNVOV
+      NVMYAWQWSYJMLZWRYLYNPXFWQXSXJWQWRWSXEVPTZYGYAXAUUCXFXAXSXJXRTZBURUNXFWRXS
+      XJWQWRWSXEVQTZGCEFYJAIJVRVSYAYMAFCYAYMXCAEVTWKZOZHAUUGOZAYAWQXAWRYMUUHPUU
+      DUUEUUFGUUGCEBAIJUUGWBZWCWDYAXCHAUUGXFXDXSXJWTXAXBXDWETVMYAWQWRUUIAPUUDUU
+      FGUUGEAHIUUJKWFWGWHVOWHWIXPYFDYCMXMYCPZXOYEXLUUKXNYDACXMYCNQWLVMWJWMWGWNW
+      OWP $.
+  $}
+
+  ${
     $d x A $.  $d x G $.  $d x O $.  $d x X $.
     odcl2.1 $e |- X = ( Base ` G ) $.
     odcl2.2 $e |- O = ( od ` G ) $.

@@ -232741,6 +232741,102 @@ $)
       UEUKBULLZUMUNUIULKZIBQUKIBULUAUOUJIBICUBUCUDBCUFUGUH $.
   $}
 
+  ${
+    $d x y $.
+    $d x z $.
+    $d y z $.
+    $d x B $.
+    $d x K $.
+    $d x S $.
+    $d x G $.
+    $d x U $.
+    $d x .<_ $.
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y G $.
+    $d y U $.
+    $d y .<_ $.
+    $d z B $.
+    $d z K $.
+    $d z S $.
+    $d z G $.
+    $d z U $.
+    $d z .<_ $.
+    clatlublb.b $e |- B = ( Base ` K ) $.
+    clatlublb.l $e |- .<_ = ( le ` K ) $.
+    clatlublb.u $e |- U = ( lub ` K ) $.
+    clatlublb.g $e |- G = ( glb ` K ) $.
+    $( The least upper bound of the set of lower bounds of a subset of a
+       complete lattice is the greatest lower bound of the subset.  Ported from
+       theorem "sSup__lowerBounds__eq__sInf" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatlublb $p |- ( ( K e. CLat /\ S C_ B ) -> ( U ` { x e. B | A. y e. S
+        x .<_ y } ) = ( G ` S ) ) $=
+      ( vz wcel wss wa cv wbr wral syl3anc ccla crab cfv simpl clatl syl ssrab2
+      clat a1i clatlubcl syl2anc clatglbcl simpr wceq breq1 ralbidv elrab sylib
+      simprd simpll simpld simplr clatleglb mpbird ralrimiva lubl mpd clatglble
+      wb wi 3expa sylanbrc lubub latasymd ) GUANZDCOZPZCGHAQZBQZHRZBDSZACUBZEUC
+      ZDFUCZIJVQVOGUHNVOVPUDZGUEUFVQVOWBCOZWCCNWEWFVQWAACUGUIZCWBEGIKUJUKCDFGIL
+      ULZVQMQZWDHRZMWBSZWCWDHRZVQWJMWBVQWIWBNZPZWJWIVSHRZBDSZWNWICNZWPWNWMWQWPP
+      VQWMUMWAWPAWICVRWIUNVTWOBDVRWIVSHUOUPUQURZUSWNVOWQVPWJWPVIVOVPWMUTWNWQWPW
+      RVAVOVPWMVBBCDFGHWIIJLVCTVDVEVQVOWFWDCNZWKWLVJWEWGWHMCWBEGHWDIJKVFTVGVQVO
+      WFWDWBNZWDWCHRWEWGVQWSWDVSHRZBDSZWTWHVQXABDVOVPVSDNXACDFGHVSIJLVHVKVEWAXB
+      AWDCVRWDUNVTXABDVRWDVSHUOUPUQVLCWBEGHWDIJKVMTVN $.
+  $}
+
+  ${
+    $d x y $.
+    $d x z $.
+    $d y z $.
+    $d x B $.
+    $d x K $.
+    $d x S $.
+    $d x G $.
+    $d x U $.
+    $d x .<_ $.
+    $d y B $.
+    $d y K $.
+    $d y S $.
+    $d y G $.
+    $d y U $.
+    $d y .<_ $.
+    $d z B $.
+    $d z K $.
+    $d z S $.
+    $d z G $.
+    $d z U $.
+    $d z .<_ $.
+    clatglbub.b $e |- B = ( Base ` K ) $.
+    clatglbub.l $e |- .<_ = ( le ` K ) $.
+    clatglbub.u $e |- U = ( lub ` K ) $.
+    clatglbub.g $e |- G = ( glb ` K ) $.
+    $( The greatest lower bound of the set of upper bounds of a subset of a
+       complete lattice is the least upper bound of the subset.  Ported from
+       theorem "sInf__upperBounds__eq__sSup" in Lean's Mathlib
+       (Mathlib.Order.CompleteLattice.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    clatglbub $p |- ( ( K e. CLat /\ S C_ B ) -> ( G ` { x e. B | A. y e. S
+        y .<_ x } ) = ( U ` S ) ) $=
+      ( vz wcel wss wa cv wbr wral syl3anc ccla crab cfv simpl clatl syl ssrab2
+      clat clatglbcl syl2anc clatlubcl lubub 3expa ralrimiva wceq breq2 ralbidv
+      a1i elrab sylanbrc clatglble simpr sylib simprd simpll simplr simpld lubl
+      wi mpd wb clatleglb mpbird latasymd ) GUANZDCOZPZCGHBQZAQZHRZBDSZACUBZFUC
+      ZDEUCZIJVQVOGUHNVOVPUDZGUEUFVQVOWBCOZWCCNWEWFVQWAACUGURZCWBFGILUIUJCDEGIK
+      UKZVQVOWFWDWBNZWCWDHRWEWGVQWDCNZVRWDHRZBDSZWIWHVQWKBDVOVPVRDNWKCDEGHVRIJK
+      ULUMUNWAWLAWDCVSWDUOVTWKBDVSWDVRHUPUQUSUTCWBFGHWDIJLVATVQWDWCHRZWDMQZHRZM
+      WBSZVQWOMWBVQWNWBNZPZVRWNHRZBDSZWOWRWNCNZWTWRWQXAWTPVQWQVBWAWTAWNCVSWNUOV
+      TWSBDVSWNVRHUPUQUSVCZVDWRVOVPXAWTWOVIVOVPWQVEVOVPWQVFWRXAWTXBVGBCDEGHWNIJ
+      KVHTVJUNVQVOWJWFWMWPVKWEWHWGMCWBFGHWDIJLVLTVMVN $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

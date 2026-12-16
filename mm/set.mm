@@ -438719,6 +438719,77 @@ $)
       ( ccxp co rpcxpcld rpgt0d ) ABCFGABCDEHI $.
   $}
 
+  ${
+    $( A real greater than 1 raised to a positive real power is greater than
+       1.  Compare ~ cxplt .  Ported from theorem "Real.one__lt__rpow" in
+       Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cxpgt1 $p |- ( ( ( A e. RR /\ 1 < A ) /\ B e. RR+ ) -> 1 < ( A ^c B ) )
+        $=
+      ( cr wcel c1 clt wbr wa crp cc0 ccxp co wceq simpll recnd cxp0 syl rpgt0d
+      cc simpr wb simpl 0red rpred jca cxplt syl2anc mpbid eqbrtrrd ) ACDZEAFGZ
+      HZBIDZHZAJKLZEABKLZFUNASDUOEMUNAUJUKUMNOAPQUNJBFGZUOUPFGZUNBULUMTZRUNULJC
+      DZBCDZHUQURUAULUMUBUNUTVAUNUCUNBUSUDUEAJBUFUGUHUI $.
+  $}
+
+  ${
+    $( A real at least 1 raised to a nonnegative real power is at least 1.
+       Compare ~ cxplea .  Ported from theorem "Real.one__le__rpow" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cxpge1 $p |- ( ( ( A e. RR /\ 1 <_ A ) /\ ( B e. RR /\ 0 <_ B ) ) -> 1
+        <_ ( A ^c B ) ) $=
+      ( cr wcel c1 cle wbr wa cc0 ccxp co wceq simpll recnd cxp0 syl simpl 0red
+      cc simprl jca simprr cxplea syl3anc eqbrtrrd ) ACDZEAFGZHZBCDZIBFGZHZHZAI
+      JKZEABJKZFULASDUMELULAUFUGUKMNAOPULUHICDZUIHUJUMUNFGUHUKQULUOUIULRUHUIUJT
+      UAUHUIUJUBAIBUCUDUE $.
+  $}
+
+  ${
+    $( A nonnegative real less than 1 raised to a positive real power is
+       less than 1.  Compare ~ cxplt2 .  Ported from theorem
+       "Real.rpow__lt__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cxplt1 $p |- ( ( ( A e. RR /\ 0 <_ A /\ A < 1 ) /\ B e. RR+ ) -> ( A ^c
+        B ) < 1 ) $=
+      ( cr wcel cc0 cle wbr c1 clt w3a crp wa ccxp co simpl3 simpl1 simpl2 1red
+      wb jca 0le1 a1i simpr cxplt2 syl3anc mpbid cc wceq rpred 1cxp syl breqtrd
+      recnd ) ACDZEAFGZAHIGZJZBKDZLZABMNZHBMNZHIUSUPUTVAIGZUNUOUPUROUSUNUOLHCDZ
+      EHFGZLURUPVBSUSUNUOUNUOUPURPUNUOUPURQTUSVCVDUSRVDUSUAUBTUQURUCZAHBUDUEUFU
+      SBUGDVAHUHUSBUSBVEUIUMBUJUKUL $.
+  $}
+
+  ${
+    $( A nonnegative real at most 1 raised to a nonnegative real power is at
+       most 1.  Compare ~ cxple2a .  Ported from theorem "Real.rpow__le__one"
+       in Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cxple1 $p |- ( ( ( A e. RR /\ 0 <_ A /\ A <_ 1 ) /\ ( B e. RR /\ 0 <_ B
+        ) ) -> ( A ^c B ) <_ 1 ) $=
+      ( cr wcel cc0 cle wbr c1 wa ccxp co simpl1 1red simprl 3jca simpl2 simprr
+      w3a jca simpl3 cxple2a syl3anc cc wceq recnd 1cxp syl breqtrd ) ACDZEAFGZ
+      AHFGZRZBCDZEBFGZIZIZABJKZHBJKZHFUPUIHCDZUMRUJUNIUKUQURFGUPUIUSUMUIUJUKUOL
+      UPMULUMUNNZOUPUJUNUIUJUKUOPULUMUNQSUIUJUKUOTAHBUAUBUPBUCDURHUDUPBUTUEBUFU
+      GUH $.
+  $}
+
   $( Commutative law for real exponentiation.  (Contributed by AV,
      29-Dec-2022.) $)
   cxpcom $p |- ( ( A e. RR+ /\ B e. RR /\ C e. RR ) ->

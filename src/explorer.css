@@ -1,0 +1,210 @@
+@font-face {
+  font-family: "ET Book";
+  src: url("et-book-roman.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ET Book";
+  src: url("et-book-italic.woff") format("woff");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --paper: #fffff8;
+  --ink: #181816;
+  --muted: #60605a;
+  --rule: #d8d8d0;
+  --serif: "ET Book", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+}
+* { box-sizing: border-box }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  margin: 0;
+  font: 1.0625rem/1.42 var(--serif);
+}
+main {
+  max-width: 50rem;
+  padding: 1.4rem 1.65rem 2rem;
+  margin: 0 auto;
+}
+h1, h2, h3, h4 {
+  margin: 1.05em 0 .35em;
+  font-weight: 400;
+  line-height: 1.14;
+  overflow-wrap: anywhere;
+}
+h1 { margin: .12rem 0 .6rem; font-size: 2.125rem; text-align: center }
+h2 { font-size: 1.5rem }
+h3 { font-size: 1.2rem }
+h4 { font-size: 1.1rem }
+p { max-width: 35em; margin: 0 0 .6em }
+a { color: inherit; text-decoration-thickness: .05em; text-underline-offset: .13em }
+a:hover { text-decoration-thickness: .1em }
+:focus-visible { outline: 1.5px solid currentColor; outline-offset: 3px }
+[id] { scroll-margin-top: .55rem }
+.math {
+  font-family: "STIX Two Math", "Cambria Math", "STIXGeneral", "Times New Roman", serif;
+  font-variant-numeric: lining-nums;
+  overflow-wrap: anywhere;
+}
+.math sup, .math sub { line-height: 0 }
+.counts, .chapter-stats, .statement-info, .step-count, .attribution, .eyebrow, .section-label {
+  color: var(--muted);
+  font-size: .9rem;
+  font-weight: 400;
+}
+.counts { font-style: italic; text-align: center; max-width: none; margin-bottom: .75rem }
+.eyebrow { margin-bottom: .12rem; font-style: italic; text-align: center; max-width: none }
+.section-label { margin: .7rem 0 .22rem; font-style: italic }
+.chapter-nav, .pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  font: .89rem/1.45 var(--sans);
+  margin: .75rem 0;
+}
+.chapter-nav { display: block }
+.chapter-nav:first-child { margin: 0 0 .85rem }
+.chapter-nav a, .pagination a { overflow-wrap: anywhere }
+.part { margin: .9rem 0 }
+.part h3 { margin: 0 0 .25rem }
+.chapter-list {
+  list-style: none;
+  padding: 0 0 0 1rem;
+  margin: 0;
+}
+.chapter-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .1rem 1rem;
+  align-items: baseline;
+  padding-block: .16rem;
+}
+.chapter-list a { justify-self: start; overflow-wrap: anywhere }
+.chapter-stats, .statement-info { font: .825rem/1.35 var(--sans); font-variant-numeric: tabular-nums }
+.chapter-introduction, .section-introduction { margin-block: .5rem .85rem }
+.chapter-sections { margin: .65rem 0; font-size: 1rem }
+.chapter-sections summary { cursor: pointer; font-style: italic }
+.chapter-sections ul { margin: .25rem 0; padding-left: 1.3rem }
+.division-heading { margin: 1rem 0 .3rem }
+.statement { margin: .6rem 0; border-bottom: 1px solid var(--rule); padding-bottom: .6rem }
+.statement-title { margin: 0 0 .12rem; font-size: 1.1rem }
+.statement-info, .step-count { margin-left: .5em }
+.description { margin: 0 0 .2rem }
+.inference, .statement-formula { font-size: 1.07rem }
+.connective { padding-inline: .12em }
+:target > .statement-title, .statement:target .statement-title,
+[id^="mm"]:target > .statement > .statement-title { text-decoration: underline; text-decoration-thickness: .05em }
+.detail-description, .margin { overflow-wrap: anywhere }
+.margin {
+  margin: .65rem 0;
+  padding-left: .85rem;
+  border-left: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.35;
+}
+.margin p, .margin .section-label { margin: 0 0 .25rem }
+.section-trail { padding: 0; margin: 0 0 .45rem; list-style: none }
+.attribution { font-style: italic }
+.hypotheses { margin: .25rem 0 .5rem }
+.hypotheses > div { display: grid; grid-template-columns: minmax(4.1rem, 15%) minmax(0, 1fr); gap: .65rem; align-items: baseline; padding-block: .08rem }
+.hypotheses dt { font: .86rem/1.4 var(--sans); color: var(--muted); overflow-wrap: anywhere }
+.hypotheses dd { margin: 0 }
+.statement-formula { margin: .3rem 0 }
+.distinct-vars { font-size: .94rem }
+.step-count { font-style: italic; white-space: nowrap }
+.table-wrap { overflow-x: auto }
+.proof-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font: .875rem/1.4 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.proof-table thead { border-bottom: 1px solid var(--ink) }
+.proof-table th, .proof-table td { padding: .2rem .65rem .18rem 0; vertical-align: baseline; font-weight: 400 }
+.proof-table :is(th, td):last-child { padding-right: 0 }
+.proof-table .step-number { width: 2.5rem; color: var(--muted) }
+.proof-table .premises { width: 11% }
+.proof-table .rule { width: 14%; overflow-wrap: anywhere }
+.proof-table .expression { font-size: 1rem; min-width: 6rem }
+.proof-table tr:hover .diff-added,
+.proof-table tbody:not(:hover) tr:focus-within .diff-added {
+  background-color: #d5e9cb;
+}
+.proof-table tr:has(+ tr:hover) .diff-removed,
+.proof-table tbody:not(:hover) tr:has(+ tr:focus-within) .diff-removed {
+  background-color: #f2cfc8;
+}
+.proof-table tr:target, .hypotheses div:target { background: #efefe6 }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.label-search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  align-items: baseline;
+  max-width: 35rem;
+  margin: .75rem 0;
+}
+.label-search > label:not(.sr-only) { width: 100%; font-style: italic }
+.label-search input, button {
+  font: 1rem/1.25 var(--serif);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  padding: .24rem .5rem;
+  background: transparent;
+}
+.label-search input { min-width: 0; flex: 1 }
+button { cursor: pointer }
+button:hover { background: #efefe6 }
+.search-status { font-size: .9rem; font-style: italic; color: var(--muted) }
+.search-results { list-style: none; max-width: 35em; padding: 0; margin: .6rem 0 }
+.search-results li { padding: .5rem 0; border-top: 1px solid var(--rule) }
+.search-results li > a { font-size: 1.1rem }
+.search-results small { margin-left: .4rem; font: .82rem/1.35 var(--sans); color: var(--muted) }
+.search-results p { margin: .15rem 0 0 }
+@media (min-width: 76rem) {
+  .columns { position: relative }
+  .margin {
+    position: absolute;
+    top: 0;
+    left: calc(100% + .3rem);
+    width: 10.75rem;
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+}
+@media (max-width: 36rem) {
+  main { padding: 1rem .95rem 1.5rem }
+  h1 { font-size: 1.9rem }
+  .chapter-list { padding-left: .6rem }
+  .chapter-list li { grid-template-columns: 1fr; padding-block: .2rem }
+  .chapter-stats { font-size: .78rem }
+  .proof-table th, .proof-table td { padding-right: .4rem }
+}
+@media print {
+  :root { --ink: black; --paper: white; --muted: #444 }
+  main { max-width: none; padding: 0 }
+  .chapter-nav, .pagination, form, button { display: none }
+  a { text-decoration: none }
+  h1, h2, h3 { break-after: avoid }
+  tr, .statement { break-inside: avoid }
+  .table-wrap { overflow: visible }
+}

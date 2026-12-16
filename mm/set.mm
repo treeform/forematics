@@ -247989,6 +247989,69 @@ $)
   $}
 
   ${
+    $d x y $.
+    $d x y B $.
+    $d x y F $.
+    $d x y I $.
+    $d x y N $.
+    $d x y S $.
+    $d x y T $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y .- $.
+    ghmvsub.b $e |- B = ( Base ` S ) $.
+    ghmvsub.m $e |- .- = ( -g ` S ) $.
+    ghmvsub.n $e |- N = ( -g ` T ) $.
+    $( A group homomorphism composed with a pointwise difference of tuples
+       is the pointwise difference of the compositions.  Compare ~ mhmvlin .
+       Ported from theorem "map__comp__div" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Hom.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmvsub $p |- ( ( F e. ( S GrpHom T ) /\ X e. ( B ^m I ) /\ Y e. ( B ^m
+        I ) ) -> ( F o. ( X oF .- Y ) ) = ( ( F o. X ) oF N ( F o. Y ) ) ) $=
+      ( vx co wcel cvv wf syl cfv wa cghm cmap w3a simp2 elmapi simp3 cbs simp1
+      vy eqid ghmf ffnd elmapex simprd cv simpl1 ghmgrp1 simprl simprr grpsubcl
+      cgrp syl3anc wceq ghmsub coof ) DBCUANOZHAEUBNZOZIVGOZUCZEAFGHIDPMUIVJVHE
+      AHQVFVHVIUDZHAEUERVJVIEAIQVFVHVIUFIAEUERVJACUGSZDVJVFAVLDQVFVHVIUHBCDAVLJ
+      VLUJUKRULVJAPOZEPOZVJVHVMVNTVKHAEUMRUNVJMUOZAOZUIUOZAOZTZTZBVAOZVPVRVOVQF
+      NZAOVTVFWAVFVHVIVSUPZBCDUQRVJVPVRURZVJVPVRUSZABFVOVQJKUTVBVTVFVPVRWBDSVOD
+      SVQDSGNVCWCWDWEABCVODFGVQJKLVDVBVE $.
+  $}
+
+  ${
+    $d x B $.
+    $d x F $.
+    $d x M $.
+    $d x N $.
+    $d x S $.
+    $d x T $.
+    ghmvinv.b $e |- B = ( Base ` S ) $.
+    ghmvinv.y $e |- M = ( invg ` S ) $.
+    ghmvinv.z $e |- N = ( invg ` T ) $.
+    $( A group homomorphism composed with a pointwise inverse is the
+       pointwise inverse of the composition.  Compare ~ ghminv .  Ported from
+       theorem "map__comp__inv" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Hom.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmvinv $p |- ( F e. ( S GrpHom T ) -> ( F o. ( M o. X ) ) = ( N o. ( F
+        o. X ) ) ) $=
+      ( vx wcel ccom wceq cfv wf cgrp grpinvf syl syl2anc cghm co cv wa ghmgrp1
+      wral ghminv adantr simpr fvco3 cbs eqid ghmf 3eqtr4d ralrimiva wfn wb fco
+      ffnd ghmgrp2 eqfnfv mpbird coeq1d coass 3eqtr3g ) DBCUAUBLZDEMZGMFDMZGMDE
+      GMMFDGMMVFVGVHGVFVGVHNZKUCZVGOZVJVHOZNZKAUFZVFVMKAVFVJALZUDZVJEODOZVJDOFO
+      ZVKVLABCDEFVJHIJUGVPAAEPZVOVKVQNVFVSVOVFBQLVSBCDUEABEHIRSZUHVFVOUIZAAVJDE
+      UJTVPACUKOZDPZVOVLVRNVFWCVOBCDAWBHWBULZUMZUHWAAWBVJFDUJTUNUOVFVGAUPVHAUPV
+      IVNUQVFAWBVGVFWCVSAWBVGPWEVTAAWBDEURTUSVFAWBVHVFWBWBFPZWCAWBVHPVFCQLWFBCD
+      UTWBCFWDJRSWEAWBWBFDURTUSKAVGVHVATVBVCDEGVDFDGVDVE $.
+  $}
+
+  ${
     $d x y F $.  $d x y S $.  $d x y T $.  $d x y X $.  $d x y Y $.
     ghmf1o.x $e |- X = ( Base ` S ) $.
     ghmf1o.y $e |- Y = ( Base ` T ) $.

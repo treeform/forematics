@@ -288085,6 +288085,95 @@ $)
   $}
 
   ${
+    lmhm0.y $e |- Y = ( 0g ` S ) $.
+    lmhm0.z $e |- .0. = ( 0g ` T ) $.
+    $( A homomorphism of left modules maps the zero vector to the zero
+       vector.  Compare ~ ghmid .  Ported from theorem "LinearMap.map__zero" in
+       Lean's Mathlib (Mathlib.Algebra.Module.LinearMap.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmhm0 $p |- ( F e. ( S LMHom T ) -> ( F ` Y ) = .0. ) $=
+      ( clmhm co wcel cghm cfv wceq lmghm ghmid syl ) CABHIJCABKIJDCLEMABCNABCD
+      EFGOP $.
+  $}
+
+  ${
+    lmhmadd.b $e |- B = ( Base ` S ) $.
+    lmhmadd.a $e |- .+ = ( +g ` S ) $.
+    lmhmadd.p $e |- .+^ = ( +g ` T ) $.
+    $( A homomorphism of left modules maps a sum of vectors to the sum of
+       their images.  Compare ~ ghmlin .  Ported from theorem
+       "LinearMap.map__add" in Lean's Mathlib
+       (Mathlib.Algebra.Module.LinearMap.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmadd $p |- ( ( F e. ( S LMHom T ) /\ X e. B /\ Y e. B ) -> ( F ` ( X
+        .+ Y ) ) = ( ( F ` X ) .+^ ( F ` Y ) ) ) $=
+      ( clmhm co wcel cghm cfv wceq lmghm ghmlin syl3an1 ) FDELMNFDEOMNGANHANGH
+      BMFPGFPHFPCMQDEFRBCDEGFHAIJKST $.
+  $}
+
+  ${
+    lmhmneg.b $e |- B = ( Base ` S ) $.
+    lmhmneg.m $e |- M = ( invg ` S ) $.
+    lmhmneg.n $e |- N = ( invg ` T ) $.
+    $( A homomorphism of left modules maps the negative of a vector to the
+       negative of its image.  Compare ~ ghminv .  Ported from theorem
+       "LinearMap.map__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Module.LinearMap.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmneg $p |- ( ( F e. ( S LMHom T ) /\ X e. B ) -> ( F ` ( M ` X ) ) =
+        ( N ` ( F ` X ) ) ) $=
+      ( clmhm co wcel cghm cfv wceq lmghm ghminv sylan ) DBCKLMDBCNLMGAMGEODOGD
+      OFOPBCDQABCDEFGHIJRS $.
+  $}
+
+  ${
+    lmhmsub.b $e |- B = ( Base ` S ) $.
+    lmhmsub.m $e |- .- = ( -g ` S ) $.
+    lmhmsub.n $e |- N = ( -g ` T ) $.
+    $( A homomorphism of left modules maps a difference of vectors to the
+       difference of their images.  Compare ~ ghmsub .  Ported from theorem
+       "LinearMap.map__sub" in Lean's Mathlib
+       (Mathlib.Algebra.Module.LinearMap.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmsub $p |- ( ( F e. ( S LMHom T ) /\ X e. B /\ Y e. B ) -> ( F ` ( X
+        .- Y ) ) = ( ( F ` X ) N ( F ` Y ) ) ) $=
+      ( clmhm co wcel cghm cfv wceq lmghm ghmsub syl3an1 ) DBCLMNDBCOMNGANHANGH
+      EMDPGDPHDPFMQBCDRABCGDEFHIJKST $.
+  $}
+
+  ${
+    lmhmf1eq0.b $e |- B = ( Base ` S ) $.
+    lmhmf1eq0.c $e |- C = ( Base ` T ) $.
+    lmhmf1eq0.y $e |- Y = ( 0g ` S ) $.
+    lmhmf1eq0.z $e |- .0. = ( 0g ` T ) $.
+    $( An injective homomorphism of left modules maps exactly the zero
+       vector to zero.  Compare ~ f1ghm0to0 .  Ported from theorem
+       "LinearMap.map__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Module.LinearMap.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmf1eq0 $p |- ( ( F e. ( S LMHom T ) /\ F : B -1-1-> C /\ X e. B ) ->
+        ( ( F ` X ) = .0. <-> X = Y ) ) $=
+      ( clmhm co wcel cghm wf1 cfv wceq wb lmghm f1ghm0to0 syl3an1 ) ECDMNOECDP
+      NOABEQFAOFERHSFGSTCDEUAABCDEGFHIJKLUBUC $.
+  $}
+
+  ${
     lmodvsinv.b $e |- B = ( Base ` W ) $.
     lmodvsinv.f $e |- F = ( Scalar ` W ) $.
     lmodvsinv.s $e |- .x. = ( .s ` W ) $.

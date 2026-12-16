@@ -368751,6 +368751,24 @@ $)
   $}
 
   ${
+    tgpinvcmp.j $e |- J = ( TopOpen ` G ) $.
+    tgpinvcmp.i $e |- I = ( invg ` G ) $.
+    $( The image of a compact set under inversion in a topological group is
+       compact.  Compare ~ tgpinv and ~ imacmp .  Ported from theorem
+       "IsCompact.inv" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.ContinuousInv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tgpinvcmp $p |- ( ( G e. TopGrp /\ ( J |`t S ) e. Comp ) -> ( J |`t ( I
+        " S ) ) e. Comp ) $=
+      ( ctgp wcel ccn co crest ccmp cima tgpinv imacmp sylan ) BGHCDDIJHDAKJLHD
+      CAMKJLHBCDEFNACDDOP $.
+  $}
+
+  ${
     $d x y G $.  $d x y H $.  $d x y S $.
     subgtgp.h $e |- H = ( G |`s S ) $.
     $( A submonoid of a topological monoid is a topological monoid.

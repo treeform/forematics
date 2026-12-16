@@ -73,7 +73,7 @@ base set to have a bound).
 | `sSup_le_sSup_of_isCofinalFor` | ported | `clatlubcof`, with the cofinality condition written out. Its unnamed dual is the helper `clatglbcof`. |
 | `isLUB_le_iff`, `le_isGLB_iff` | covered | Same as the ported `clatluble` and the existing `clatleglb` for `CLat`. |
 | `isLUB_lowerBounds`, `isGLB_le_isLUB`, `isGLB_le_isLUB_of_nonempty_inter` | covered | The ported `clatlublb`, `clatglblelub`, `clatglblelubin`. |
-| `isGLB_iff_le_iff`, `isBot_iff_eq_bot`, `isMin_iff_eq_bot` | open | Generated duals whose names are not written in the source; could be helpers. |
+| `isGLB_iff_le_iff`, `isBot_iff_eq_bot`, `isMin_iff_eq_bot` | ported | `clatglbeqb`, `clat0eqb`, `clatmin0b`; generated duals with literal uses in Mathlib. |
 | `inf_left_le_sup_right` and its three relatives | exists | `latmlej21`, `latmlej12`, `latmlej11`, `latmlej22` |
 | `subsingleton_of_bot_eq_top`, `not_isMax_iff_ne_top`, `not_isTop_iff_ne_top` | reverse | Of the ported `clat0eq1b`, `clatmax1b`, `clat1eqb`. |
 | `IsCofinalFor.*`, `upperBounds_*`, `bddAbove_*`, `IsLeast.*`, `IsGreatest.*`, `IsLUB.*` | blocked | No bound-set or least-upper-bound predicates; set.mm writes these with quantifiers. |
@@ -270,12 +270,14 @@ multiplier on the right.
 | `eq_zero_of_zero_dvd`, `Dvd.intro_left`, `dvd_def` | reverse | One direction of `dvdsr02`, `dvdsr2`. |
 | `isUnit_iff_dvd_one`, `isUnit_of_dvd_unit` | exists | `crngunit`, `dvdsunit` |
 | `Units.coe_dvd`, `Units.dvd_mul_left`, `Units.mul_left_dvd` | covered | The `IsUnit` forms were ported as `unitdvdsr`, `dvdsrmulunit`, `unitmuldvdsr`. |
-| `GroupWithZero.dvd_iff` | open | Needs an anchor after the division ring basics. |
-| `pow_dvd_pow_iff`, `dvd_pow_self_iff`, `pow_dvd_pow_of_dvd_of_le` | open | The first needs a non-unit hypothesis and a contradiction argument. |
+| `GroupWithZero.dvd_iff` | ported | `drngdvdsr`, anchored after `dvrrsub`. |
+| `dvd_pow_self_iff`, `pow_dvd_pow_of_dvd_of_le` | ported | `dvdsrexpselfb`, `dvdsrexple2` (`CRing`). |
+| `pow_dvd_pow_iff` | open | Needs a non-unit hypothesis and a contradiction argument. |
 | `dvd_antisymm`, `eq_of_forall_dvd` | blocked | Need a ring whose only unit is 1. |
 | `IsRelPrime`, `IsPrimal`, `DvdNotUnit` lemmas | blocked | No such definitions in set.mm. |
 | associated elements, `Irreducible` and `Prime` lemmas | open | Associates and ring primes exist only in mathboxes. Irreducibles (`isirred`, `irred…`) were not compared with Mathlib. |
-| `op_dvd_op_iff` | open | Would relate `.||` to the opposite ring's divisibility. |
+| `op_rightDvd_op_iff` | ported | `opprdvds`; set.mm's `.||` is `RightDvd`, so this is the literal form. |
+| `op_dvd_op_iff` | covered | Would be about `( oppR ` ( oppR ` R ) )`; content is `opprdvds` with `dvdsr2`. |
 
 ## Ring units and division (`Mathlib.Algebra.Group.Units.*`, `Mathlib.Algebra.Ring.Units`)
 
@@ -368,7 +370,8 @@ extra hypothesis `( oppG ` M ) e. oMnd`, or commutativity.
 | `one_le_div'`, `div_le_one'`, `one_lt_div'`, `div_lt_one'` | exists | The ported `ogrpsubge0`, `ogrpsuble0`, `ogrpsubgt0`, `ogrpsublt0`. |
 | `mul_le_mul_iff_of_ge`, `mul_eq_mul_iff_eq_and_eq`, `trichotomy_of_mul_eq_mul` | ported for groups | `ogrpadd2lebi`, `ogrpadd2eqbi`, `ogrpadd2tri`, for groups ordered on both sides. Monoid versions need strict monotonicity, which `oMnd` does not give. |
 | `mul_left_inj_of_comparable`, `mul_right_inj_of_comparable` | covered | For groups this is cancellation: `grprcan`, `grplcan`. |
-| `div_le_inv_mul_iff`, `min_le_max_of_mul_le_mul` | hard | Not attempted. |
+| `div_le_inv_mul_iff` | ported | `ogrpsubleinv`, for groups ordered on both sides. |
+| `min_le_max_of_mul_le_mul` | hard | Not attempted. |
 | `le_of_forall_one_lt_lt_mul`, `le_iff_forall_one_lt_lt_mul`, `exists_square_le` | hard | Quantified hypothesis or conclusion plus a case split. |
 | `mul_max`, `max_mul`, `mul_min`, `min_mul` | blocked | No max or min on an ordered monoid at that point in set.mm. |
 | `Monotone.*`, `StrictMono.*`, `cmp_*`, `MulLECancellable.*` and other typeclass lemmas | blocked | Function monotonicity, `cmp` and typeclass plumbing have no counterpart. |
@@ -386,7 +389,7 @@ gives `0 ≤ a → 0 ≤ b → 0 ≤ a * b`, so strict lemmas need extra hypothe
 | `zero_le_one` | exists | `orng0le1` |
 | `mul_pos`, `mul_lt_mul_of_pos_left`, `mul_lt_mul_of_pos_right` | exists | `orngmullt`, `ornglmullt`, `orngrmullt`, stated for division rings. In a general `oRing` they fail when there are zero divisors. A version for `Domn` would be a possible generalization. |
 | `mul_self_add_mul_self_nonneg` | not applicable | No longer in Mathlib. |
-| `mul_nonneg_iff` | hard | The forward direction needs a case split that includes a zero factor; a route is through the ported `orngmulgt0bi`. |
+| `mul_nonneg_iff` | ported | `orngmulge0bi`, for `oRing` plus `DivRing`; false with zero divisors. |
 | strict sign lemmas (`mul_neg_of_pos_of_neg`, `mul_pos_of_neg_of_neg`, `mul_lt_mul_of_neg_left`, `mul_self_pos`) | ported for division rings | `orngmullt0` … `orngsqrgt0`, stated with `R e. DivRing` as `orngmullt` is. A `Domn` version is still possible. |
 | `inv_pos`, `inv_nonneg`, `inv_neg_iff`, `inv_nonpos`, `one_div_pos`, `div_pos`, `div_nonneg` | ported with a hypothesis | `ofldinvgt0` … `oflddvge0`; they need the inverted element or divisor nonzero. The proofs never use commutativity, so they could be restated for `oRing` plus `DivRing`. |
 | note | generalized | The ported `orng0lt1`, `orngneg1lt0` assume `NzRing`; `orng0lt1` generalizes `ofldlt1`. |
@@ -407,7 +410,7 @@ Mathlib's `Algebra`. The ported theorems do not assume it.
 | `Algebra.commute_algebraMap_left`, `commute_algebraMap_right` | covered | Wrappers of the ported `asclmulcom`. |
 | `algebraMap_smul`, `smul_algebra_smul_comm`, `smul_algebraMap` | blocked | Need modules over the algebra or scalar towers. |
 | `algebraMap_injective`, `algebraMap_eq_zero_iff`, `algebraMap_eq_one_iff` | blocked | Need a faithful action. |
-| `algebraMap.coe_sum`, `coe_prod` | open | Group sums through `asclghm` or `asclrhm`. |
+| `algebraMap.coe_sum`, `coe_prod` | ported | `asclgsum`, `asclgsummgp`; the product form assumes a `CRing` of scalars. |
 | note | changed form | The ported `asclzrh` (`coe_natCast`) is stated for integers. |
 
 ## Ideals (`Mathlib.RingTheory.Ideal.Defs`, `Ideal.Lattice`, `Ideal.Span`)
@@ -478,7 +481,8 @@ convention as Lean's `orderOf`.
 | `orderOf_eq_prime` | reverse | One direction of the ported `odeqprm`. |
 | `orderOf_dvd_of_mem_zpowers` | exists pointwise | `odmulg2` |
 | `orderOf_eq_of_pow_and_pow_div_prime` | hard | Needs a prime factor of a quotient; not short. |
-| `exists_pow_eq_pow_two_mul` | open | Not attempted. |
+| `exists_pow_eq_pow_two_mul`, `orderOf_units` | ported | `mndmulg2mul`, `unitod` (anchored after `unitaddmul`). |
+| `orderOf_neg_one`, `Units.orderOf_neg_one` | hard | Need a lemma about characteristic two. |
 | `Commute.orderOf_mul_dvd_lcm`, `orderOf_dvd_lcm_mul`, `orderOf_mul_dvd_mul_orderOf`, `orderOf_mul_eq_mul_orderOf_of_coprime` | hard | Need lcm arguments. |
 | `orderOf_neg_one`, `orderOf_units`, `IsUnit.orderOf_eq_one` | open | Ring or unit facts, outside that worker's area. |
 | note | changed form | `mndodinj` is a biconditional (Lean's `InjOn` is one direction). `odmulgcop`, `odinfmulgeq` are stated for groups. |
@@ -516,7 +520,8 @@ set.mm has no `Commute` predicate. Ported lemmas carry an explicit hypothesis
 | `span_le`, one direction | exists | `lspssp`; the equivalence was ported as `lspssb`. |
 | `span_smul_le`, `span_eq_closure`, `span_induction`, `span_nat_eq`, `span_int_eq` | blocked | Pointwise scalar multiples of sets, submonoid closure or induction principles. |
 | `mem_span_pair` | exists | `lspprel`. |
-| `mem_span_insert'`, `mem_span_triple` | open | Not tried. |
+| `mem_span_insert'`, `mem_span_triple` | ported | `lspsnunel2`, `lsptpel`. |
+| `LinearMap.ker_smul`, `ker_smul'` | blocked | No natural notation for a scalar multiple of a homomorphism. |
 | `LinearMap.map_smul` | exists | `lmhmlin` |
 | `LinearMap.map_smul_inv`, `map_smul_of_tower` | blocked | Need semilinear maps or scalar towers. |
 | `LinearMap.ker_eq_bot'`, `ker_eq_bot` | exists | `ghmf1`, `kerf1ghm` through `lmghm`. |
@@ -578,7 +583,7 @@ already exists; only a handful were missing.
 | `sum_congr` | not applicable | Equality substitution, not a separate theorem. |
 | `map_sum` for monoid and group homomorphisms | exists | `gsummhm`; the ring and module forms were ported as `gsumrhm`, `gsumlmhm`. |
 | `Subgroup.sum_mem`, `Submonoid.sum_mem` | exists | `gsumsubgcl`, `gsumsubmcl` |
-| `sum_insert_of_eq_zero_if_notMem` | open | From the ported `gsummptunz` with a case split. |
+| `sum_insert_of_eq_zero_if_notMem` | ported | `gsummptunz2`. |
 | note | names | `Finset.sum_eq_zero`, `sum_eq_single_of_mem`, `sum_nonpos` are generated by `@[to_additive]` from the product versions; the worker confirmed literal uses elsewhere in Mathlib. |
 
 ## Metric spaces (`Mathlib.Topology.MetricSpace.*`)
@@ -599,7 +604,7 @@ theorems are stated the same way.
 | `isOpen_ball`, `ball_mem_nhds`, `isOpen_iff`, `mem_nhds_iff` | exists | `blopn`, `blnei`, `elmopn2`, `neibl` |
 | note | real radius | The ported `cblblinn0`, `blcblinn0`, `cblbldisj`, `blcbldisj` need a real closed-ball radius; with an infinite radius they fail for extended metrics. |
 | `dist_triangle4_left`, `dist_triangle4_right` for extended metrics | ported as helpers | `xmettri4l`, `xmettri4r`; Mathlib has only `edist_triangle4` (ported as `xmettri4`). |
-| `mem_of_closed'`, `isOpen_singleton_iff`, `closedBall_zero'` | open | Not done. |
+| `mem_of_closed'`, `isOpen_singleton_iff`, `closedBall_zero'` | ported | `metelcld`, `xmetsnopn`, `cbl0cls`. |
 | `dist_le_Ico_sum_dist`, `dist_le_range_sum_dist` | hard | Need finite sums and induction. |
 | `dist_congr_*` | open | Only meaningful for pseudometrics (`PsMet`). |
 | all `sphere` lemmas | blocked | No sphere notion in the main part. |
@@ -659,7 +664,8 @@ reverse inclusion, so its `f ⊔ g` is set.mm's `( F i^i G )`.
 | `compl_notMem` | exists | `fbncp` (stated for filter bases; use `filfbas`) |
 | `exists_mem_subset_iff` | reverse | Of `elfilss`. |
 | `mem_sup` | exists | `elin` with `( F i^i G )` (`infil`). |
-| `congr_sets` | open | The set of points where two sets agree is awkward to write. |
+| `congr_sets` | ported | `filcongr`, with the agreement set `{ x e. X | ( x e. A <-> x e. B ) }`. |
+| `Even.neg_zpow` | blocked | No integer powers of units with lemmas in the main part. |
 | `mem_inf_iff`, `mem_inf_of_left`, `inter_mem_inf`, `mem_inf_principal` | blocked | No meet of filters in set.mm. |
 | `empty_mem_iff_bot`, `NeBot` lemmas | blocked | No improper filter. |
 | `mem_principal`, `mem_pure` | blocked | No principal or pure filter notion. |
@@ -796,6 +802,95 @@ Ported in `agent_rest.py` (anchor `cnrest2r`), `agent_hmeo.py` (anchor
 | `Homeomorph.isOpen_preimage`, `isClosed_preimage`, `preimage_closure`, `preimage_interior` | reverse | The image forms applied to `hmeocnv`. |
 | `Homeomorph.isConnected_image`, `isConnected_preimage` | covered | Ported as `hmeoconn`, `hmeocnvconn` (`Conn` is preconnected). |
 | `IsOpenMap`, `IsClosedMap`, `IsHomeomorph`, sigma-compact lemmas | blocked | No such notions in the main part. |
+
+## Centralizers, centers and conjugation (`Mathlib.Algebra.Group.Center`, `GroupTheory.Subgroup.Centralizer`, `Algebra.Group.Conj`)
+
+Ported in `agent_cntz.py` (anchor `cntrnsg`), `agent_cntz2.py` (anchor
+`cntzcmnf`) and `agent_conj.py` (anchor `conjnsg`). Conjugation is written
+`( ( A .+ B ) .- A )` and the normalizer as in `elnmz`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mem_centralizer_iff`, `mem_center_iff` families | exists | `elcntz`, `cntzel`, `elcntzsn`, `elcntr`, `cntri` |
+| `centralizer_subset`, `le_centralizer_iff`, `centralizer_univ`, `centralizer_eq_univ`, `centralizer_eq_iInf` | exists | `cntz2ss`, `cntzrec`, `cntrval`, `cntzcmn`, `cntziinsn` |
+| `centralizer_union` | exists in a mathbox | `cntzun` |
+| `Set.center_eq_univ`, `center_eq_top` | exists / reverse | `cmnbascntr` |
+| `normal_of_le_center` | exists | `cntrsubgnsg`, `cntrnsg` |
+| `conj_injective`, `Subgroup.Normal.conj_mem` | exists | `conjghm`, `nsgconj`, `conjsubg`, `conjnmz` |
+| `mem_centralizer_iff_commutator_eq_one` | blocked | No commutator element notation in the main part. |
+| `normalizer_singleton` | open | Long with the `elnmz` form. |
+| `center_eq_iInf`, `map_center_le_center`, `comap_center_le_center` | open | Not done. |
+| `IsMulCentral`, `IsConj`, `ConjClasses`, product and opposite forms | blocked | No such notions in the main part. |
+
+## Submonoids and monoid homomorphisms (`Mathlib.Algebra.Group.Submonoid.*`, `Hom.Defs`, `Hom.Basic`)
+
+Ported in `agent_subm.py` (anchor `submacs`), `agent_subm2.py` (anchor
+`cycsubm`) and `agent_mhm.py` (anchor `ghmplusg`). Constructions (`comap`,
+`mrange`, `mker`, `subtype`, `inclusion`, `mrangeRestrict`, `MonoidHom.mul`)
+are helpers without a Mathlib theorem name.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Submonoid.one_mem`, `mul_mem`, `pow_mem`, `list_prod_mem`, `prod_mem` | exists | `subm0cl`, `submcl`, `submmulgcl`, `gsumwsubmcl`, `gsumsubmcl` |
+| closure basics (`mem_closure`, `subset_closure`, `closure_le`, `closure_mono`, `closure_eq`, `closure_union`) | exists | Generic `mrc...` lemmas with `submacs`. |
+| `closure_induction`, `closure_eq_mrange` | exists | `mndind`, `gsumwspan` |
+| `mem_powers`, `mem_powers_iff` | exists | `cycsubmcl`, `cycsubmel`, `cycsubm` |
+| `powers_eq_closure` | reverse | Of the ported `mrcsubmsn`. |
+| `mem_map`, `mem_comap`, `map_map`, `comap_comap` and similar | exists | Generic image and preimage lemmas. |
+| `map_exists_right_inv`, `map_exists_left_inv`, `map_mul_eq_one` | exists | `mhmrinvex`, `mhmlinvex`, `mhmaddeq0` |
+| `mem_sup`, `sup_eq_range`, `mem_closure_pair`, `Submonoid.prod` | open | Need submonoid joins or products of structures. |
+
+## Normed groups, rings, modules (`Mathlib.Analysis.Normed.*`)
+
+Ported in `agent_nmgrp.py` (anchor `nmgt0`) and `agent_nrgexp.py` (anchor
+`nmdvr`). A set.mm normed ring has a multiplicative norm, so `norm_mul_le` and
+`norm_pow_le` are weaker than what exists.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `dist_eq_norm`, `norm_sub_rev`, `norm_neg`, `norm_add_le`, `norm_sub_le`, `norm_nonneg`, `norm_zero`, `norm_eq_zero` | exists | `ngpds`, `nmsub`, `nminv`, `nmtri`, `nmmtri`, `nmge0`, `nm0`, `nmeq0` |
+| `dist_zero_right`, `norm_pos_iff` | reverse | Of `nmval`, `nmgt0`. |
+| `abs_norm_sub_norm_le`, `norm_sub_norm_le`, `dist_norm_norm_le` | exists | `nmrtri`, `nm2dif` |
+| `dist_add_left`, `dist_add_right`, `dist_neg_neg`, `dist_sub_right` | exists | `ngplcan`, `ngprcan`, `ngpinvds`, `ngpsubcan` |
+| `dist_sub_left`, `dist_sub_sub_le` | naming | Generated names never used literally in Mathlib. |
+| `mem_closedBall_iff_norm`, `mem_closedBall_zero_iff`, `norm_le_of_mem_closedBall` | open | Closed balls only through a hypothesis. |
+| `norm_add₄_le`, `dist_le_norm_add_norm`, `eq_of_norm_sub_le_zero` | open | Short consequences of the ported ones. |
+| `norm_mul`, `norm_one`, `norm_inv`, `norm_div`, `norm_smul` | exists | `nmmul`, `nm1`, `nminvr`, `nmdvr`, `nmvs` |
+| `norm_pow` | ported | `nmexp` needs `NzRing`; mathbox `abvexp` has the absolute value form. |
+| `norm_zpow` | blocked | No integer powers in division rings. |
+
+## Topological groups (`Mathlib.Topology.Algebra.Group.*`, `Monoid.*`)
+
+Ported in `agent_tgp.py` (anchor `tgplacthmeo`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `continuous_mul`, `Continuous.mul`, `continuous_const_mul`, `Homeomorph.mulLeft` | exists | `tmdcn`, `cnmpt1plusg`, `tmdlactcn`, `tgplacthmeo` |
+| `continuous_inv`, `Homeomorph.inv`, `continuous_pow`, `continuous_zpow` | exists | `tgpinv`, `grpinvhmeo`, `tmdmulg`, `tgpmulg` |
+| `Subgroup.isClosed_of_isOpen`, `topologicalClosure`, `t2Space_iff_one_closed` | exists | `opnsubg`, `clssubg`, `clsnsg`, `tgphaus` |
+| `isOpenMap_mul_left` and similar | blocked | No open-map notion; image forms were ported. |
+| `IsOpen.mul_left`, `IsOpen.mul_right`, `IsOpen.div_left` | open | Need `( S .(+) U )` as a union of translates. |
+| `IsCompact.inv` | open | Awkward with compactness as `( J |`t S ) e. Comp`. |
+
+## Univariate polynomials (`Mathlib.Algebra.Polynomial.*`)
+
+Ported in `agent_ply1coe.py` (anchor `ply1scleq`), `agent_evl1.py` (anchor
+`evl1expd`) and `agent_deg1.py` (anchor `mon1pid`). Mathboxes hold several
+polynomial facts (`coe1zfv`, `coe1vr1`, `coe1mon`, `deg1vr`, `evl1at0`,
+`deg1pow`), which are not duplicated.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `coeff_zero`, `coeff_add`, `coeff_sub`, `coeff_C_mul`, `coeff_X_pow_mul` | exists | `coe1z`, `coe1addfv`, `coe1subfv`, `coe1sclmulfv`, `coe1pwmulfv` |
+| `C_0`, `C_1`, `C_add`, `C_sub`, `C_mul`, `C_neg`, `C_pow`, `C_inj` | exists | `ply1scl0`, `ply1scl1`, generic `ascl...` lemmas, `ply1scleq` |
+| `degree_zero`, `degree_C`, `degree_one`, `degree_X_pow`, `degree_neg`, `degree_add_le`, `degree_sub_le`, `degree_smul_le`, `degree_mul` | exists | `deg1z`, `deg1scl`, `mon1pid`, `deg1pw`, `deg1invg`, `deg1addle`, `deg1suble`, `deg1vscale`, `deg1mul2` |
+| `degree_X` | exists in a mathbox | `deg1vr` |
+| `degree_pow_le` | hard | Induction over `+e`. |
+| `coeff_eq_zero_of_degree_lt`, `le_degree_of_ne_zero`, `degree_le_iff_coeff_zero` | exists | `deg1lt`, `deg1ge`, `deg1leb` |
+| `leadingCoeff_zero`, `leadingCoeff_eq_zero` | blocked | The coefficient at `-oo` is not zero. |
+| `leadingCoeff_one`, `leadingCoeff_X`, `coeff_mul_X_zero`, `coeff_X_mul_zero` | open | Easy; not done. |
+| `Monic.ne_zero`, `Monic.leadingCoeff` | exists | `mon1pn0`, `mon1pldg` |
+| `IsRoot` facts | blocked | No root predicate; roots are `( `' ( O ` f ) " { .0. } )`. |
 
 ## Areas nobody has looked at yet
 

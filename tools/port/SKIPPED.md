@@ -463,8 +463,35 @@ iff-characterizations, the closure and interior idempotence identities and the
 | `continuous_of_const`, `continuous_congr`, `Continuous.iterate` | open | `iterate` would need induction. |
 | possible overlap | check | The mathbox has a generic `ntrcls*` operator theory that was not compared with the ported theorems. |
 
+## Filters (`Mathlib.Order.Filter.*`)
+
+A set.mm filter is always proper, so Mathlib's `NeBot` assumptions disappear and
+nothing about the improper filter carries over. Mathlib orders filters by
+reverse inclusion, so its `f ⊔ g` is set.mm's `( F i^i G )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `univ_mem`, `mem_of_superset`, `inter_mem` | exists | `filtop`, `filss`, `filin` |
+| `empty_notMem`, `nonempty_of_mem` | exists | `0nelfil`, `fileln0` |
+| `compl_notMem` | exists | `fbncp` (stated for filter bases; use `filfbas`) |
+| `exists_mem_subset_iff` | reverse | Of `elfilss`. |
+| `mem_sup` | exists | `elin` with `( F i^i G )` (`infil`). |
+| `congr_sets` | open | The set of points where two sets agree is awkward to write. |
+| `mem_inf_iff`, `mem_inf_of_left`, `inter_mem_inf`, `mem_inf_principal` | blocked | No meet of filters in set.mm. |
+| `empty_mem_iff_bot`, `NeBot` lemmas | blocked | No improper filter. |
+| `mem_principal`, `mem_pure` | blocked | No principal or pure filter notion. |
+| `biInter_mem`, `iInter_mem` | blocked | No indexed intersection lemmas for filters. |
+| `Ultrafilter.compl_mem_iff_notMem`, `Ultrafilter.union_mem_iff` | reverse | Of `ufilb`, `ufprim`. |
+| `Ultrafilter.mem_or_compl_mem` | exists | `ufilss` |
+| `Ultrafilter.unique`, `Ultrafilter.eq_of_le`, `Ultrafilter.exists_le`, `Ultrafilter.of_le` | exists | `ufilmax`, `isufil2`, `filssufil`, `ufli` |
+| `Ultrafilter.em`, `eventually_*`, `frequently_*` | blocked | No `Eventually` or `Frequently` in set.mm. |
+| `Filter.image_mem_map`, `mem_map_iff_exists_image`, `map_mono`, `map_id`, `map_map` | exists | `imaelfm`, `elfm`, `fmss`, `fmid`, `fmco` |
+| `Filter.map_principal`, `map_pure`, `map_const` | open | Would need the image filter of a principal filter. |
+| `comap` lemmas, `map_le_iff_le_comap` | blocked | No `comap` in set.mm. |
+| note | borderline | The ported `ufilb2` is `ufilb` with the negation on the other side. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`
 against set.mm's own very large set theory, probably low yield), natural number
-and integer arithmetic (the same), finite sums (`gsum`), filters, metric spaces.
+and integer arithmetic (the same), and whatever the next round finds.

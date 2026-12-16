@@ -454116,6 +454116,157 @@ $)
       WCUWDUWGYLUWH $.
   $}
 
+  ${
+    $d k K $.
+    $d k N $.
+    $( A binomial coefficient is at most the sum of its row.  Compare ~
+       binom11 .  Ported from theorem "choose__le__two__pow" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Bounds).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcle2pow $p |- ( ( N e. NN0 /\ K e. ZZ ) -> ( N _C K ) <_ ( 2 ^ N ) )
+        $=
+      ( vk cn0 wcel cz wa cc0 cfz co cbc c2 cle wbr adantr simpr ex syl3anc a1i
+      wceq cexp cv fzfid simpl elfzelz adantl bccl syl2anc nn0red nn0ge0d oveq2
+      csu fsumge1 binom11 syl breqtrrd wn bcval3 cr 0le2 expge0 eqbrtrd pm2.61d
+      2re ) BDEZAFEZGZAHBIJZEZBAKJZLBUAJZMNZVGVIVLVGVIGZVJVHBCUBZKJZCULZVKMVMVH
+      VOVJCAVMHBUCVMVNVHEZGZVOVRVEVNFEZVODEVMVEVQVGVEVIVEVFUDZOZOVQVSVMVNHBUEUF
+      VNBUGUHZUIVRVOWBUJVNABKUKVGVIPUMVMVEVKVPTWACBUNUOUPQVGVIUQZVLVGWCGZVJHVKM
+      WDVEVFWCVJHTVGVEWCVTOZVGVFWCVEVFPOVGWCPABURRWDLUSEZVEHLMNZHVKMNWFWDVDSWEW
+      GWDUTSLBVARVBQVC $.
+  $}
+
+  ${
+    $( A central binomial coefficient is at most a power of 4.  Compare ~
+       bclbnd .  Ported from theorem "centralBinom__le__four__pow" in Lean's
+       Mathlib (Mathlib.Data.Nat.Choose.Central).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bcctrle4pow $p |- ( N e. NN0 -> ( ( 2 x. N ) _C N ) <_ ( 4 ^ N ) ) $=
+      ( cn0 wcel c2 cmul co cbc cexp c4 cle cz wbr a1i nn0mulcld nn0zd bcle2pow
+      2nn0 id syl2anc cc wceq 2cnd expmul syl3anc sq2 oveq1i eqtrdi breqtrd ) A
+      BCZDAEFZAGFZDUJHFZIAHFZJUIUJBCAKCUKULJLUIDADBCZUIQMZUIRZNUIAUPOAUJPSUIULD
+      DHFZAHFZUMUIDTCUNUIULURUAUIUBUOUPDDAUCUDUQIAHUEUFUGUH $.
+  $}
+
+  ${
+    $( A central binomial coefficient of a positive integer is at least 2.
+       Compare ~ bcmax .  Ported from theorem "two__le__centralBinom" in Lean's
+       Mathlib (Mathlib.Data.Nat.Choose.Central).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bcctrge2 $p |- ( N e. NN -> 2 <_ ( ( 2 x. N ) _C N ) ) $=
+      ( cn wcel c2 cmul co cbc cr 2re a1i cn0 2nn0 id nnnn0d nn0red syl2anc cle
+      cz c1 wbr nn0mulcld nnzd bccl 2t1e2 1red nnred 0le2 nnge1d eqbrtrrid wceq
+      cc0 lemul2ad bcn1 syl 1z bcmax eqbrtrrd letrd ) ABCZDDAEFZUTAGFZDHCUSIJZU
+      SUTUSDADKCUSLJUSAUSMZNZUAZOUSVAUSUTKCZARCVAKCVEUSAVCUBAUTUCPOUSDDSEFUTQUD
+      USSADUSUEUSAVCUFVBUKDQTUSUGJUSAVCUHULUIUSUTSGFZUTVAQUSVFVGUTUJVEUTUMUNUSA
+      KCSRCZVGVAQTVDVHUSUOJSAUPPUQUR $.
+  $}
+
+  ${
+    $( Recurrence of the central binomial coefficients without division.
+       Compare ~ bcp1ctr .  Ported from theorem "succ__mul__centralBinom__succ"
+       in Lean's Mathlib (Mathlib.Data.Nat.Choose.Central).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bcctrp1mul $p |- ( N e. NN0 -> ( ( N + 1 ) x. ( ( 2 x. ( N + 1 ) ) _C (
+        N + 1 ) ) ) = ( ( 2 x. ( ( 2 x. N ) + 1 ) ) x. ( ( 2 x. N ) _C N ) ) )
+        $=
+      ( cn0 wcel c1 caddc co c2 cmul cbc cdiv bcp1ctr oveq2d nn0cnd 1cnd addcld
+      id cz mulcld mul12d eqtrd 2nn0 a1i nn0mulcld nn0zd syl2anc nn0p1nn nnne0d
+      bccl 2cnd divcld divcan2d mulcomd ) ABCZADEFZGUNHFUNIFZHFZGAHFZAIFZGUQDEF
+      ZHFZHFZUTURHFUMUPURUNGUSUNJFZHFZHFZHFZVAUMUPUNURVCHFZHFVEUMUOVFUNHAKLUMUN
+      URVCUMADUMAUMPZMZUMNZOZUMURUMUQBCAQCURBCUMGAGBCUMUAUBVGUCUMAVGUDAUQUHUEMZ
+      UMGVBUMUIZUMUSUNUMUQDUMGAVLVHRVIOZVJUMUNAUFUGZUJZRSTUMVDUTURHUMVDGUNVBHFZ
+      HFUTUMUNGVBVJVLVOSUMVPUSGHUMUSUNVMVJVNUKLTLTUMURUTVKUMGUSVLVMRULT $.
+  $}
+
+  ${
+    $( The central binomial coefficient of a positive integer is even,
+       stated for ` N + 1 ` .  Compare ~ bcpasc and ~ bccmpl .  Ported from
+       theorem "two__dvd__centralBinom__succ" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Central).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2dvdsbcctrp1 $p |- ( N e. NN0 -> 2 || ( ( 2 x. ( N + 1 ) ) _C ( N + 1 )
+        ) ) $=
+      ( cn0 wcel c2 cmul co c1 caddc cbc cdvds a1i syl2anc nn0cnd oveq2i eqtrdi
+      cz nn0zd eqtr4d cmin eqtrd wbr 2nn0 nn0mulcld peano2nn0 syl bccl dvdsmul1
+      2z 2cnd mulcld 1cnd addassd 1p1e2 adddid 2t1e2 oveq1d wceq nn0p1nn bcpasc
+      id nnzd bccmpl pnpcan2d 2timesd pncand oveq2d oveq12d eqtr3d breqtrrd ) A
+      BCZDDDAEFZGHFZAIFZEFZDAGHFZEFZVOIFZJVJDPCZVMPCDVNJUAVRVJUHKVJVMVJVLBCZAPC
+      VMBCVJVKBCVSVJDADBCVJUBKVJUTZUCVKUDUEZVJAVTQAVLUFLZQDVMUGLVJVLGHFZVOIFZVQ
+      VNVJWCVPVOIVJWCVKDHFZVPVJWCVKGGHFZHFWEVJVKGGVJDAVJUIZVJAVTMZUJZVJUKZWJULW
+      FDVKHUMNOVJVPVKDGEFZHFWEVJDAGWGWHWJUNWKDVKHUONORUPVJWDVMVMHFZVNVJVLVOIFZV
+      LVOGSFZIFZHFZWDWLVJVSVOPCZWPWDUQWAVJVOAURVAZVOVLUSLVJWMVMWOVMHVJWMVLVLVOS
+      FZIFZVMVJVSWQWMWTUQWAWRVOVLVBLVJWSAVLIVJWSAAHFZASFZAVJWSVKASFXBVJVKAGWIWH
+      WJVCVJVKXAASVJAWHVDUPTVJAAWHWHVETVFTVJWNAVLIVJAGWHWJVEVFVGVHVJVMVJVMWBMVD
+      RVHVI $.
+  $}
+
+  ${
+    $( The central binomial coefficient of a positive integer is even.
+       Compare ~ 2dvdsbcctrp1 .  Ported from theorem
+       "two__dvd__centralBinom__of__one__le" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Central).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2dvdsbcctr $p |- ( N e. NN -> 2 || ( ( 2 x. N ) _C N ) ) $=
+      ( cn wcel c2 c1 cmin co caddc cmul cbc cdvds cn0 wbr nnm1nn0 2dvdsbcctrp1
+      syl id nncnd 1cnd npcand oveq2d oveq12d breqtrd ) ABCZDDAEFGZEHGZIGZUFJGZ
+      DAIGZAJGKUDUELCDUHKMANUEOPUDUGUIUFAJUDUFADIUDAEUDAUDQRUDSTZUAUJUBUC $.
+  $}
+
+  ${
+    $( The central binomial coefficient of ` N ` is divisible by ` N + 1 ` ,
+       so the Catalan numbers are integers.  Compare ~ bcm1k .  Ported from
+       theorem "succ__dvd__centralBinom" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Central).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcctrdvds $p |- ( N e. NN0 -> ( N + 1 ) || ( ( 2 x. N ) _C N ) ) $=
+      ( cn0 wcel cc0 wceq c1 caddc co c2 cmul cbc cdvds wbr cmin cz syl2anc cle
+      bccl oveq2d eqtrd cn wo elnn0 w3a wa 2nn0 a1i nnnn0d nn0mulcld nnzd nn0zd
+      peano2nn zsubcld 3jca nncnd 1cnd addcld nn0cnd subcld mulcomd subdid cdiv
+      id cfz nnge1d 1red nnred leadd2d mpbid 2timesd breqtrrd wb 1z elfz1 bcm1k
+      mpbird pncand oveq1d oveq12d nnne0d divcld mul12d divcan2d adddird mulcld
+      syl mullidd pncan2d eqtr3d jca dvds0lem 0p1e1 nn0mulcli mp2an nn0zi 1dvds
+      0nn0 0z ax-mp eqbrtri oveq1 oveq2 breq12d mpbiri jaoi sylbi ) ABCAUACZADE
+      ZUBAFGHZIAJHZAKHZLMZAUCXGXLXHXGXKXJXIKHZNHZOCZXIOCZXKOCZUDZXNXIJHZXKEZUEX
+      LXGXRXTXGXOXPXQXGXKXMXGXKXGXJBCZAOCXKBCXGIAIBCXGUFUGXGAXGVCZUHUIZXGAYBUJA
+      XJRPZUKZXGXMXGYAXPXMBCYCXGXIAULZUJZXIXJRPZUKUMYGYEUNXGXIXNJHZXSXKXGXIXNXG
+      AFXGAYBUOZXGUPZUQZXGXKXMXGXKYDURZXGXMYHURZUSUTXGYIAXKJHZXKGHZYONHZXKXGYIX
+      IXKJHZXKAJHZNHZYQXGYIYRXIXMJHZNHYTXGXIXKXMYLYMYNVAXGUUAYSYRNXGUUAXKXIAXIV
+      BHZJHZJHZYSXGUUAXIXKUUBJHZJHUUDXGXMUUEXIJXGXMXJXIFNHZKHZXJUUFNHZXIVBHZJHZ
+      UUEXGXIFXJVDHCZXMUUJEXGUUKXPFXIQMZXIXJQMZUDZXGXPUULUUMYGXGXIYFVEXGXIAAGHZ
+      XJQXGFAQMXIUUOQMXGAYBVEXGFAAXGVFXGAYBVGZUUPVHVIXGAYJVJZVKUNXGFOCZXJOCUUKU
+      UNVLUURXGVMUGXGXJYCUKXIFXJVNPVPXIXJVOWFXGUUGXKUUIUUBJXGUUFAXJKXGAFYJYKVQZ
+      SXGUUHAXIVBXGUUHUUOANHZAXGUUHXJANHUUTXGUUFAXJNUUSSXGXJUUOANUUQVRTXGAAYJYJ
+      VQTVRVSTSXGXIXKUUBYLYMXGAXIYJYLXGXIYFVTZWAWBTXGUUCAXKJXGAXIYJYLUVAWCSTSTX
+      GYRYPYSYONXGYRYOFXKJHZGHYPXGAFXKYJYKYMWDXGUVBXKYOGXGXKYMWGSTXGXKAYMYJUTVS
+      TXGYOXKXGAXKYJYMWEYMWHTWIWJXNXIXKWKWFXHXLDFGHZIDJHZDKHZLMUVCFUVELWLUVEOCF
+      UVELMUVEUVDBCDOCUVEBCIDUFWQWMWRDUVDRWNWOUVEWPWSWTXHXIUVCXKUVELADFGXAXHXJU
+      VDADKADIJXBXHVCVSXCXDXEXF $.
+  $}
+
   $( Convert a bound on a power to a bound on the exponent.  (Contributed by
      Mario Carneiro, 11-Mar-2014.) $)
   efexple $p |- ( ( ( A e. RR /\ 1 < A ) /\ N e. ZZ /\ B e. RR+ ) ->

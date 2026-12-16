@@ -312361,6 +312361,166 @@ $)
   $}
 
   ${
+    chrtwoaddcanl.b $e |- B = ( Base ` R ) $.
+    chrtwoaddcanl.c $e |- C = ( chr ` R ) $.
+    chrtwoaddcanl.z $e |- .0. = ( 0g ` R ) $.
+    chrtwoaddcanl.p $e |- .+ = ( +g ` R ) $.
+    $( In a ring of characteristic two, adding an element twice on the left
+       cancels.  Ported from theorem "CharTwo.add__cancel__left" in Lean's
+       Mathlib (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwoaddcanl $p |- ( ( R e. Ring /\ C = 2 /\ ( X e. B /\ Y e. B ) ) ->
+        ( X .+ ( X .+ Y ) ) = Y ) $=
+      ( crg wcel c2 wceq wa w3a co cgrp simp1 ringgrp syl simp3 simpld syl13anc
+      simprd grpass simp2 chrtwoadd syl3anc oveq1d eqtr3d grplid syl2anc eqtrd
+      ) DLMZBNOZEAMZFAMZPZQZEEFCRCRZGFCRZFVAEECRZFCRZVBVCVADSMZURURUSVEVBOVAUPV
+      FUPUQUTTZDUAUBZVAURUSUPUQUTUCZUDZVJVAURUSVIUFZACDEEFHKUGUEVAVDGFCVAUPUQUR
+      VDGOVGUPUQUTUHVJABCDEGHIJKUIUJUKULVAVFUSVCFOVHVKACDFGHKJUMUNUO $.
+  $}
+
+  ${
+    chrtwoaddcanr.b $e |- B = ( Base ` R ) $.
+    chrtwoaddcanr.c $e |- C = ( chr ` R ) $.
+    chrtwoaddcanr.z $e |- .0. = ( 0g ` R ) $.
+    chrtwoaddcanr.p $e |- .+ = ( +g ` R ) $.
+    $( In a ring of characteristic two, adding an element twice on the right
+       cancels.  Ported from theorem "CharTwo.add__cancel__right" in Lean's
+       Mathlib (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwoaddcanr $p |- ( ( R e. Ring /\ C = 2 /\ ( X e. B /\ Y e. B ) ) ->
+        ( ( X .+ Y ) .+ Y ) = X ) $=
+      ( crg wcel c2 wceq wa w3a co cgrp simp1 ringgrp syl simp3 simpld syl13anc
+      simprd grpass simp2 chrtwoadd syl3anc oveq2d grprid syl2anc 3eqtrd ) DLMZ
+      BNOZEAMZFAMZPZQZEFCRFCRZEFFCRZCRZEGCRZEUTDSMZUQURURVAVCOUTUOVEUOUPUSTZDUA
+      UBZUTUQURUOUPUSUCZUDZUTUQURVHUFZVJACDEFFHKUGUEUTVBGECUTUOUPURVBGOVFUOUPUS
+      UHVJABCDFGHIJKUIUJUKUTVEUQVDEOVGVIACDEGHKJULUMUN $.
+  $}
+
+  ${
+    chrtwoadd0b.b $e |- B = ( Base ` R ) $.
+    chrtwoadd0b.c $e |- C = ( chr ` R ) $.
+    chrtwoadd0b.z $e |- .0. = ( 0g ` R ) $.
+    chrtwoadd0b.p $e |- .+ = ( +g ` R ) $.
+    $( In a ring of characteristic two, a sum is zero iff the two terms are
+       equal.  Ported from theorem "CharTwo.add__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwoadd0b $p |- ( ( R e. Ring /\ C = 2 /\ ( X e. B /\ Y e. B ) ) -> (
+        ( X .+ Y ) = .0. <-> X = Y ) ) $=
+      ( crg wcel c2 wceq wa w3a cminusg cfv syl3anc co cgrp simp1 ringgrp simp3
+      wb syl simpld simprd eqid grpinvid1 simp2 chrtwoneg eqeq1d bitr3d ) DLMZB
+      NOZEAMZFAMZPZQZEDRSZSZFOZEFCUAGOZEFOVADUBMZURUSVDVEUFVAUPVFUPUQUTUCZDUDUG
+      VAURUSUPUQUTUEZUHZVAURUSVHUIACDVBEFGHKJVBUJZUKTVAVCEFVAUPUQURVCEOVGUPUQUT
+      ULVIABCDVBEGHIJKVJUMTUNUO $.
+  $}
+
+  ${
+    chrtwoaddeq.b $e |- B = ( Base ` R ) $.
+    chrtwoaddeq.c $e |- C = ( chr ` R ) $.
+    chrtwoaddeq.p $e |- .+ = ( +g ` R ) $.
+    $( In a ring of characteristic two, a term can be moved to the other
+       side of an equation without changing its sign.  Ported from theorem
+       "CharTwo.add__eq__iff__eq__add" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwoaddeq $p |- ( ( R e. Ring /\ C = 2 /\ ( X e. B /\ Y e. B /\ Z e.
+        B ) ) -> ( ( X .+ Y ) = Z <-> X = ( Z .+ Y ) ) ) $=
+      ( crg wcel c2 wceq w3a co csg cfv cgrp wb simp1 ringgrp syl simp3d simp2d
+      simp3 simp1d eqid grpsubadd syl13anc wa simp2 jca chrtwosub eqeq1d bitr3d
+      syl3anc eqcom bitrdi ) DKLZBMNZEALZFALZGALZOZOZEFCPGNZGFCPZENZEVHNVFGFDQR
+      ZPZENZVGVIVFDSLZVDVCVBVLVGTVFUTVMUTVAVEUAZDUBUCVFVBVCVDUTVAVEUFZUDZVFVBVC
+      VDVOUEZVFVBVCVDVOUGACDVJGFEHJVJUHZUIUJVFVKVHEVFUTVAVDVCUKVKVHNVNUTVAVEULV
+      FVDVCVPVQUMABCDVJGFHIJVRUNUQUOUPVHEURUS $.
+  $}
+
+  ${
+    chrtwomulg2.b $e |- B = ( Base ` R ) $.
+    chrtwomulg2.c $e |- C = ( chr ` R ) $.
+    chrtwomulg2.z $e |- .0. = ( 0g ` R ) $.
+    chrtwomulg2.t $e |- .x. = ( .g ` R ) $.
+    $( In a ring of characteristic two, twice every element is zero.  Ported
+       from theorem "CharTwo.two__nsmul" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwomulg2 $p |- ( ( R e. Ring /\ C = 2 /\ X e. B ) -> ( 2 .x. X ) =
+        .0. ) $=
+      ( crg wcel c2 wceq w3a co cplusg cfv simp3 eqid mulg2 syl chrtwoadd eqtrd
+      ) CKLZBMNZEALZOZMEDPZEECQRZPZFUHUGUIUKNUEUFUGSAUJDCEGJUJTZUAUBABUJCEFGHIU
+      LUCUD $.
+  $}
+
+  ${
+    mgpodneg1.b $e |- B = ( Base ` R ) $.
+    mgpodneg1.c $e |- C = ( chr ` R ) $.
+    mgpodneg1.u $e |- .1. = ( 1r ` R ) $.
+    mgpodneg1.n $e |- N = ( invg ` R ) $.
+    mgpodneg1.m $e |- M = ( mulGrp ` R ) $.
+    mgpodneg1.o $e |- O = ( od ` M ) $.
+    $( In the multiplicative monoid of a nonzero ring, minus one has order
+       one if the characteristic is two and order two otherwise.  Ported from
+       theorem "orderOf__neg__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mgpodneg1 $p |- ( R e. NzRing -> ( O ` ( N ` .1. ) ) = if ( C = 2 , 1 ,
+        2 ) ) $=
+      ( wcel c2 wceq cfv c1 eqid syl cnzr cif wa cplusg chrtwoneg1b biimpa cmnd
+      c0g fveq2d crg nzrring ringidval mndod1 adantr eqtrd iftrue adantl eqtr4d
+      ringmgp wn cmg co wne cmulr cgrp ringgrp ringidcl grpinvcl syl2anc mgpbas
+      mgpplusg mulg2 ringm2neg ringlidm 3eqtrd simpl simpr neqned chrne2neg1 wb
+      jca cprime 2prm a1i odeqprm syl3anc mpbird iffalse pm2.61dan ) CUANZBOPZD
+      FQZGQZWKROUBZPWJWKUCZWMRWNWOWMDGQZRWOWLDGWJWKWLDPABCUDQZCDFCUHQZHIWRSZJWQ
+      SZKUEUFUIWJWPRPZWKWJEUGNZXAWJCUJNZXBCUKZCELUSZTEGDMCDELJULZUMTUNUOWKWNRPW
+      JWKROUPUQURWJWKUTZUCZWMOWNXHWMOPZOWLEVAQZVBZDPZWLDVCZUCZXHXLXMXHXKWLWLCVD
+      QZVBZDDXOVBZDXHWLANZXKXPPXHCVENZDANZXRXHXCXSWJXCXGXDUNZCVFTXHXCXTYAACDHJV
+      GTZACFDHKVHVIZAXOXJEWLACELHVJZXJSZCXOELXOSZVKVLTXHACXOFDDHYFKYAYBYBVMXHXC
+      XTXQDPYAYBACXODDHYFJVNVIVOXHWJBOVCXMWJXGVPXHBOWJXGVQZVRABWQCDFWRHIWSJWTKV
+      SVIWAXHXBXROWBNZXIXNVTXHXCXBYAXETYCYHXHWCWDWLOXJEGADYDMYEXFWEWFWGXHXGWNOP
+      YGWKROWHTURWI $.
+  $}
+
+  ${
+    unitodneg1.c $e |- C = ( chr ` R ) $.
+    unitodneg1.u $e |- .1. = ( 1r ` R ) $.
+    unitodneg1.n $e |- N = ( invg ` R ) $.
+    unitodneg1.e $e |- U = ( Unit ` R ) $.
+    unitodneg1.m $e |- M = ( mulGrp ` R ) $.
+    unitodneg1.h $e |- H = ( M |`s U ) $.
+    unitodneg1.q $e |- P = ( od ` H ) $.
+    $( In the unit group of a nonzero ring, minus one has order one if the
+       characteristic is two and order two otherwise.  Ported from theorem
+       "Units.orderOf__neg__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitodneg1 $p |- ( R e. NzRing -> ( P ` ( N ` .1. ) ) = if ( C = 2 , 1
+        , 2 ) ) $=
+      ( wcel cfv c2 wceq syl2anc cnzr cod c1 cif crg nzrring syl unitnegcl eqid
+      1unit unitod cbs mgpodneg1 eqtr3d ) CUAPZEHQZGUBQZQZUPBQZARSUCRUDUOCUEPZU
+      PDPZURUSSCUFZUOUTEDPZVAVBUOUTVCVBCDELJUJUGCDHELKUHTBCDFGUQUPLMNUQUIZOUKTC
+      ULQZACEGHUQVEUIIJKMVDUMUN $.
+  $}
+
+  ${
     $d f n s z .<_ $.  $d f n s z N $.  $d n s z U $.
     znval.s $e |- S = ( RSpan ` ZZring ) $.
     $( The set ` n ZZ ` is an ideal in ` ZZ ` .  (Contributed by Mario

@@ -157066,6 +157066,167 @@ $)
       FHCVTVROWAWCVGVFUQURQUSVPVFVHWDVPVGFWBVPUTVAVBVCRVD $.
   $}
 
+  ${
+    $( The floor of a real number is negative iff the number is negative.
+       Compare ~ flge0 .  Ported from theorem "Int.floor__lt__zero" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Floor.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fllt0 $p |- ( A e. RR -> ( ( |_ ` A ) < 0 <-> A < 0 ) ) $=
+      ( cr wcel cc0 clt wbr cfl cfv cz wb 0z fllt mpan2 bicomd ) ABCZADEFZAGHDE
+      FZODICPQJKADLMN $.
+  $}
+
+  ${
+    $( The floor of a real number is at most minus one iff the number is
+       negative.  Ported from theorem "Int.floor__le__neg__one__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flleneg1 $p |- ( A e. RR -> ( ( |_ ` A ) <_ -u 1 <-> A < 0 ) ) $=
+      ( cr wcel cfl cfv c1 cneg cle wbr caddc co clt cz wb neg1z flleltp1 mpan2
+      cc0 neg1cn ax-1cn addcomi 1pneg1e0 eqtri breq2i bitrdi ) ABCZADEFGZHIZAUG
+      FJKZLIZARLIUFUGMCUHUJNOAUGPQUIRALUIFUGJKRUGFSTUAUBUCUDUE $.
+  $}
+
+  ${
+    $( The floor of a nonpositive real number is nonpositive.  Ported from
+       theorem "Int.floor__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flle0 $p |- ( ( A e. RR /\ A <_ 0 ) -> ( |_ ` A ) <_ 0 ) $=
+      ( cr wcel cc0 cle wbr cfl cfv simpl flcld zred 0red flle syl simpr letrd
+      wa ) ABCZADEFZQZAGHZADTUATARSIZJKUBTLTRUAAEFUBAMNRSOP $.
+  $}
+
+  ${
+    $( The floor of a real number plus one is the floor plus one.  Special
+       case of ~ fladdz .  Ported from theorem "Int.floor__add__one" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flp1 $p |- ( A e. RR -> ( |_ ` ( A + 1 ) ) = ( ( |_ ` A ) + 1 ) ) $=
+      ( cr wcel c1 cz caddc co cfl cfv wceq 1z fladdz mpan2 ) ABCDECADFGHIAHIDF
+      GJKADLM $.
+  $}
+
+  ${
+    $( A real number minus one is less than its floor.  Compare ~ flltp1 .
+       Ported from theorem "Int.sub__one__lt__floor" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    m1ltfl $p |- ( A e. RR -> ( A - 1 ) < ( |_ ` A ) ) $=
+      ( cr wcel c1 cmin co cfl cfv clt wbr caddc flltp1 id 1red flcld ltsubaddd
+      zred mpbird ) ABCZADEFAGHZIJATDKFIJALSADTSMZSNSTSAUAOQPR $.
+  $}
+
+  ${
+    $( The ceiling of a real number is positive iff the number is positive.
+       Ported from theorem "Int.ceil__pos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ceilgt0 $p |- ( A e. RR -> ( 0 < ( |^ ` A ) <-> 0 < A ) ) $=
+      ( cr wcel cc0 cz cceil cfv clt wbr wb 0z ltceil mpan2 ) ABCDECDAFGHIDAHIJ
+      KADLM $.
+  $}
+
+  ${
+    $( The ceiling of a real number is nonpositive iff the number is
+       nonpositive.  Ported from theorem "Int.ceil__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ceille0 $p |- ( A e. RR -> ( ( |^ ` A ) <_ 0 <-> A <_ 0 ) ) $=
+      ( cr wcel cc0 cz cceil cfv cle wbr wb 0z ceilleb mpan2 ) ABCDECAFGDHIADHI
+      JKADLM $.
+  $}
+
+  ${
+    $( The ceiling of a nonnegative real number is nonnegative.  Ported from
+       theorem "Int.ceil__nonneg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ceilge0 $p |- ( ( A e. RR /\ 0 <_ A ) -> 0 <_ ( |^ ` A ) ) $=
+      ( cr wcel cc0 cle wbr wa cceil cfv 0red simpl ceilcld simpr ceilged letrd
+      zred ) ABCZDAEFZGZDAAHIZSJQRKZSTSAUALPQRMSAUANO $.
+  $}
+
+  ${
+    $( The ceiling of a real number plus one is the ceiling plus one.
+       Special case of ~ ceiladdz .  Ported from theorem "Int.ceil__add__one"
+       in Lean's Mathlib (Mathlib.Algebra.Order.Floor.Ring).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ceilp1 $p |- ( A e. RR -> ( |^ ` ( A + 1 ) ) = ( ( |^ ` A ) + 1 ) ) $=
+      ( cr wcel c1 cz caddc co cceil cfv wceq 1z ceiladdz mpan2 ) ABCDECADFGHIA
+      HIDFGJKADLM $.
+  $}
+
+  ${
+    $( Subtracting an integer commutes with the ceiling.  Compare ~ ceiladdz
+       .  Ported from theorem "Int.ceil__sub__intCast" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ceilsubz $p |- ( ( A e. RR /\ N e. ZZ ) -> ( |^ ` ( A - N ) ) = ( ( |^
+        ` A ) - N ) ) $=
+      ( cr wcel cz wa cceil cfv cmin wceq caddc simpl recnd simpr npcand fveq2d
+      co zcnd eqcomd ceilcld resubcld ceiladdz syl2anc eqtr3d subadd2d mpbird
+      zred ) ACDZBEDZFZAGHZBIQZABIQZGHZUJULUNJUNBKQZUKJUJUKUOUJUMBKQZGHZUKUOUJU
+      PAGUJABUJAUHUILZMUJBUHUINZRZOPUJUMCDUIUQUOJUJABURUJBUSUGUAZUSUMBUBUCUDSUJ
+      UKBUNUJUKUJAURTRUTUJUNUJUMVATRUEUFS $.
+  $}
+
+  ${
+    $( The sum of the ceilings of two real numbers is at most the ceiling of
+       their sum plus one.  Compare ~ ceiladdle and ~ fladdm1le .  Ported from
+       theorem "Int.ceil__add__ceil__le" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Floor.Ring).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ceiladdlep1 $p |- ( ( A e. RR /\ B e. RR ) -> ( ( |^ ` A ) + ( |^ ` B )
+        ) <_ ( ( |^ ` ( A + B ) ) + 1 ) ) $=
+      ( cr wcel cceil cfv caddc cmin cle wbr clt ceilcld zcnd resubcld ceilm1lt
+      co c1 zred syl cz simpl simpr zaddcld 1cnd subsub4d addsub4d 1red lt2addd
+      wa eqtrd eqbrtrd wb readdcld peano2zm ltceil syl2anc mpbird zlem1lt mpbid
+      lesubaddd ) ACDZBCDZUIZAEFZBEFZGPZQHPZABGPZEFZIJZVFVIQGPIJVCVJVGQHPZVIKJZ
+      VCVLVKVHKJZVCVKVDQHPZVEQHPZGPZVHKVCVKVFQQGPHPVPVCVFQQVCVFVCVDVEVCAVAVBUAZ
+      LZVCBVAVBUBZLZUCZMVCUDZWBUEVCVDVEQQVCVDVRMVCVEVTMWBWBUFUJVCVNVOABVCVDQVCV
+      DVRRVCUGZNVCVEQVCVEVTRWCNVQVSVCVAVNAKJVQAOSVCVBVOBKJVSBOSUHUKVCVHCDVKTDZV
+      LVMULVCABVQVSUMZVCVGTDZWDVCVFTDWFWAVFUNSZVGUNSVHVKUOUPUQVCWFVITDVJVLULWGV
+      CVHWELZVGVIURUPUQVCVFQVIVCVFWARWCVCVIWHRUTUS $.
+  $}
+
   $( Cancellation of the embedded floor of a real divided by an integer.
      (Contributed by NM, 16-Aug-2008.) $)
   fldiv $p |- ( ( A e. RR /\ N e. NN )

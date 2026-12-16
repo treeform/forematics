@@ -1245,6 +1245,26 @@ Ported in `agent_fsum.py` (anchor `fsumabs`) and `agent_fprod.py` (anchor
 | `prod_filter`, `prod_ite`, `prod_filter_mul_prod_filter_not`, `prod_sdiff_eq_div`, `prod_lt_prod₀`, `prod_le_prod_of_subset_of_one_le₀` | open | Product forms of the ported sums. |
 | `prod_pow_eq_pow_sum`, `prod_range_div`, `prod_add`, `prod_one_add` | hard | Need induction over finite sets. |
 
+## Intervals of extended reals (`Mathlib.Order.Interval.Set.Basic`, `LinearOrder`, `Disjoint`)
+
+Ported in `agent_ivl.py` (anchor `difreicc`). The `ixxun`, `ixxin`, `ixxss12`
+and `ixxdisj` lemmas make further interval-kind variants short.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Icc_eq_empty_iff`, `Ico_eq_empty_iff`, `Ioo_eq_empty_iff`, `nonempty_Ioo`, `Icc_self`, `Ioo_self` | exists | `icc0`, `ico0`, `ioo0`, `ioon0`, `iccid`, `iooid` |
+| `left_notMem_Ioo`, `right_notMem_Ioo`, `left_notMem_Ioc`, `right_notMem_Ico` | exists | `lbioo`, `ubioo`, `lbioc`, `icoub` |
+| `Ioo_subset_Icc_self`, `Ico_subset_Icc_self`, `Ioc_subset_Icc_self`, `Icc_subset_Icc` | exists | `ioossicc`, `icossicc`, `iocssicc`, `iccss` |
+| `Ioo_subset_Ioo_iff` | exists in a mathbox | `ioossioobi` |
+| `Icc_inter_Icc`, `Ioo_inter_Ioo`, `Ico_disjoint_Ico_same`, `Ico_union_Ico_eq_Ico`, `Ioc_union_Ico_eq_Ioo` | exists | `iccin`, `iooin`, `icodisj`, `icoun`, `iocunico` |
+| `Icc_union_Icc_eq_Icc` | exists | `iccsplit` for reals; an extended real form is open. |
+| `Ioo_insert_left`, `Ioo_union_right`, `Ico_insert_right`, `Ioo_union_both`, `Icc_sdiff_both` | exists | `snunioo`, `ioounsn`, `snunico`, `prunioo`, `iccdifprioo` |
+| `Icc_union_Ico_eq_Ico`, `Ioc_union_Icc_eq_Ioc` | open | Overlap at the join point; derive from `iccunioo` with `snunioo`. |
+| `Ico_subset_Ico_iff`, `Ioc_subset_Ioc_iff` | open | The forward direction needs a case split. |
+| `Ico_disjoint_Ico`, `Ioc_disjoint_Ioc` | open | Short from the ported `icoin`, `iocin`. |
+| `Icc_sdiff_left`, `Ico_sdiff_left`, ray complements, images under translation and negation | open | Not searched thoroughly; `iccshftr`, `iccdil` give membership forms. |
+| integer ranges `( M ... N )`, `( M ..^ N )` | open | Not looked at. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

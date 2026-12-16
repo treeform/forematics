@@ -168,10 +168,31 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `Units.mul_inv_eq_one` | exists | `dvreq1` once division is unfolded. |
 | `eq_divp_iff_mul_eq` | reverse | Of the ported `dvreqmul`. |
 | `Units.inv_eq_of_mul_eq_one_left/right`, `Units.eq_inv_of_mul_eq_one_left/right` | reverse | One direction of the ported `unitlinveq`, `unitrinveq`. |
-| `Units.add_divp`, `Units.divp_add`, `Units.sub_divp`, `Units.divp_sub` | open | Valid and easy; left out only to keep the batch small. |
 | `Units.mul_inv_eq_mul_inv_iff`, `divp_mul_eq_mul_divp`, `divp_eq_divp_iff`, `divp_mul_divp`, `Units.divp_add_divp`, `Units.divp_sub_divp` | open | Need commutativity (`CRing`). `rdivmuldivd` covers one of them. |
-| division ring facts (`mul_inv_cancel_left₀`, `inv_mul_cancel_right₀`, `mul_right_inj'`, `mul_left_inj'`, `inv_eq_zero`, `inv_ne_zero`, `div_self`, `mul_eq_zero`) | open | Follow from the ported unit theorems through `drngunit`. Need an insertion point after `drnginvrrd`. Check `drnginvrn0`, `drngmul0or` first; some exist. |
+| division ring facts | see below | Ported as `drng...`; details in the division rings section. |
 | note | overlap | The ported `unitasscan2`, `unitasscan4` are `dvrcan1`, `dvrcan3` with division written as multiplying by the inverse. |
+
+## Division rings (`Mathlib.Algebra.GroupWithZero.*`)
+
+In Lean the inverse and division of a division ring are total (`0⁻¹ = 0`). In
+set.mm `( invr ` R )` and `( /r ` R )` mean something only on units, so every
+ported statement carries the needed `X =/= .0.` hypotheses. The Lean subscript
+zero in names is written `<HTML>&#8320;</HTML>` in the set.mm comments.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mul_eq_zero`, `mul_ne_zero_iff`, `mul_eq_zero_iff_right` | exists | `drngmul0or`, `drngmulne0`, `drngmuleq0` (also `domneq0`). |
+| `mul_eq_zero_iff_left` | exists | `ringunitnzdiv`, `ringinvnzdiv` for units, through `drngunit`. |
+| `mul_ne_zero` | reverse | One direction of `drngmulne0`. |
+| `inv_ne_zero`, `mul_inv_cancel₀`, `inv_mul_cancel₀` | exists | `drnginvrn0`, `drnginvrr`, `drnginvrl`. |
+| `mul_right_inj'`, `mul_left_inj'` | exists | `domnlcanb`, `domnrcanb` (a division ring is a `Domn` by `drngdomn`); implication forms `drngmullcan`, `drngmulrcan` are in a mathbox. |
+| `mul_inv_rev` (division ring) | exists | `drnginvmuld`, in a mathbox. |
+| `inv_eq_zero`, `zero_eq_inv`, `div_zero`, `div_self_eq_one₀`, `div_ne_zero_iff`, two-sided `div_eq_zero_iff` | blocked | Need `0⁻¹ = 0`. `div_eq_zero_iff` was ported as `drngdveq0` with the divisor assumed nonzero. |
+| `eq_div_iff`, `div_eq_iff_mul_eq`, `eq_div_iff_mul_eq` | reverse | Of the ported `drngdveq`. |
+| `mul_inv_eq_one₀`, `inv_mul_eq_one₀`, `mul_eq_one_iff_eq_inv₀`, `mul_eq_one_iff_inv_eq₀`, `eq_mul_inv_iff_mul_eq₀`, `eq_inv_mul_iff_mul_eq₀`, `div_left_inj₀` | open | Same pattern as the ported ones: `drngunit` plus `dvreq1`, `unitinvmuleq1`, `unitlinveq`, `unitrinveq`, `uniteqmulinv`, `uniteqinvmul`, `dvr11`. |
+| `mul_div_mul_right` | open | The unit version `dvrcan5` is in a mathbox, so it is not usable. Needs `b ≠ 0` as well in set.mm. |
+| `mul_one_div_cancel`, `one_div_mul_cancel`, `mul_mul_div`, `zero_div` | open | Easy from `dvrid`, `dvrcan3`, `ringinvdv`, `ringlz`. |
+| `div_div_cancel₀`, `mul_div_cancel_left₀`, `mul_div_mul_left`, `div_eq_div_iff`, `div_div_cancel_left₀` and the rest of the `CommGroupWithZero` section | open | Need commutativity, so they belong with `Field`, not `DivRing`. |
 
 ## Ordered monoids and groups (`Mathlib.Algebra.Order.Monoid.Unbundled.Basic`, `Order.Group.Unbundled.Basic`)
 

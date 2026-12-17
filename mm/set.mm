@@ -590470,6 +590470,1691 @@ $)
       p ) ) >. e. r ) ) ) } $.
   $}
 
+  ${
+    $d n p q r t x y $.
+    $d n R $.
+    $d n V $.
+    $d p R $.
+    $d p V $.
+    $d q R $.
+    $d q V $.
+    $d r R $.
+    $d r V $.
+    $d t R $.
+    $d t V $.
+    $d x R $.
+    $d x V $.
+    $d y R $.
+    $d y V $.
+    $( Rule induction for the bounded formulas, the level zero of the
+       arithmetical hierarchy of the Foundation library for Lean:  every set
+       that satisfies the closure condition of ~ df-delta0n includes the
+       relation.  See ~ delta0nind2 for the form that may assume the premises
+       in the relation and needs no set hypothesis.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0nind $p |- ( ( R e. V /\ A. n e. NN0 ( ( A. x e. ( STerm ` n ) A.
+        y e. ( STerm ` n ) ( ( <. n , ( x =n y ) >. e. R /\ <. n , ( x =/=n y )
+        >. e. R ) /\ ( <. n , ( x <n y ) >. e. R /\ <. n , ( x -.<n y ) >. e. R
+        ) ) /\ ( <. n , T.n >. e. R /\ <. n , F.n >. e. R ) ) /\ A. p A. q ( (
+        <. n , p >. e. R /\ <. n , q >. e. R ) -> ( <. n , ( p /\n q ) >. e. R
+        /\ <. n , ( p \/n q ) >. e. R ) ) /\ A. t e. ( STerm ` n ) A. p ( <. (
+        n + 1 ) , p >. e. R -> ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh `
+        t ) ) \/n p ) ) >. e. R /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh `
+        t ) ) /\n p ) ) >. e. R ) ) ) ) -> Delta0n C_ R ) $=
+      ( vr wcel cv co cop wa cfv wral wal eqidd eleq12d anbi12d ceqn cnen cnltn
+      cltn csterm ctopn0 cbotn0 cann corn wi c1 caddc cc0 cbvar ctbsh caln cexn
+      w3a cn0 cdelta0n cab cint df-delta0n wss wceq id ralbidv albidv 3anbi123d
+      imbi12d elabg biimpar intss1 syl eqsstrid ) DFJZEKZAKZBKZUALMZDJZVQVRVSUB
+      LMZDJZNZVQVRVSUDLMZDJZVQVRVSUCLMZDJZNZNZBVQUEOZPZAWKPZVQUFMZDJZVQUGMZDJZN
+      ZNZVQHKZMZDJZVQGKZMZDJZNZVQWTXCUHLMZDJZVQWTXCUILMZDJZNZUJZGQZHQZVQUKULLWT
+      MZDJZVQUMUNOZCKUOOZUCLWTUILUPOMZDJZVQXQXRUDLWTUHLUQOMZDJZNZUJZHQZCWKPZURZ
+      EUSPZNZUTVTIKZJZWBYJJZNZWEYJJZWGYJJZNZNZBWKPZAWKPZWNYJJZWPYJJZNZNZXAYJJZX
+      DYJJZNZXGYJJZXIYJJZNZUJZGQZHQZXOYJJZXSYJJZYAYJJZNZUJZHQZCWKPZURZEUSPZIVAZ
+      VBZDABCEIGHVCYIDUVBJZUVCDVDVPUVDYHUVAYHIDFYJDVEZUUTYGEUSUVEUUCWSUULXNUUSY
+      FUVEYSWMUUBWRUVEYRWLAWKUVEYQWJBWKUVEYMWDYPWIUVEYKWAYLWCUVEVTVTYJDUVEVTRUV
+      EVFZSUVEWBWBYJDUVEWBRUVFSTUVEYNWFYOWHUVEWEWEYJDUVEWERUVFSUVEWGWGYJDUVEWGR
+      UVFSTTVGVGUVEYTWOUUAWQUVEWNWNYJDUVEWNRUVFSUVEWPWPYJDUVEWPRUVFSTTUVEUUKXMH
+      UVEUUJXLGUVEUUFXFUUIXKUVEUUDXBUUEXEUVEXAXAYJDUVEXARUVFSUVEXDXDYJDUVEXDRUV
+      FSTUVEUUGXHUUHXJUVEXGXGYJDUVEXGRUVFSUVEXIXIYJDUVEXIRUVFSTVJVHVHUVEUURYECW
+      KUVEUUQYDHUVEUUMXPUUPYCUVEXOXOYJDUVEXORUVFSUVEUUNXTUUOYBUVEXSXSYJDUVEXSRU
+      VFSUVEYAYAYJDUVEYARUVFSTVJVHVGVIVGVKVLDUVBVMVNVO $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n N $.
+    $d p A $.
+    $d p N $.
+    $d q A $.
+    $d q N $.
+    $d r A $.
+    $d r N $.
+    $d t A $.
+    $d t N $.
+    $d x A $.
+    $d x N $.
+    $d y A $.
+    $d y N $.
+    $( Unfolding of ~ df-delta0n :  ` N ` and ` A ` are related exactly when
+       their pair is in every class closed under the rules.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0nbr $p |- ( N Delta0n A <-> A. r ( A. n e. NN0 ( ( A. x e. (
+        STerm ` n ) A. y e. ( STerm ` n ) ( ( <. n , ( x =n y ) >. e. r /\ <. n
+        , ( x =/=n y ) >. e. r ) /\ ( <. n , ( x <n y ) >. e. r /\ <. n , ( x
+        -.<n y ) >. e. r ) ) /\ ( <. n , T.n >. e. r /\ <. n , F.n >. e. r ) )
+        /\ A. p A. q ( ( <. n , p >. e. r /\ <. n , q >. e. r ) -> ( <. n , ( p
+        /\n q ) >. e. r /\ <. n , ( p \/n q ) >. e. r ) ) /\ A. t e. ( STerm `
+        n ) A. p ( <. ( n + 1 ) , p >. e. r -> ( <. n , ( A.n ` ( ( ( BVar ` 0
+        ) -.<n ( TBSh ` t ) ) \/n p ) ) >. e. r /\ <. n , ( E.n ` ( ( ( BVar `
+        0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. r ) ) ) -> <. N , A >. e. r ) )
+        $=
+      ( cdelta0n cop wcel cv co wa cltn cfv wral wi wal ceqn cnen csterm ctopn0
+      wbr cnltn cbotn0 cann corn c1 caddc cc0 cbvar ctbsh caln cexn w3a cn0 cab
+      cint df-br df-delta0n eleq2i opex elintab 3bitri ) FDJUEFDKZJLVGEMZAMZBMZ
+      UANKGMZLVHVIVJUBNKVKLOVHVIVJPNKVKLVHVIVJUFNKVKLOOBVHUCQZRAVLRVHUDKVKLVHUG
+      KVKLOOVHIMZKVKLVHHMZKVKLOVHVMVNUHNKVKLVHVMVNUINKVKLOSHTITVHUJUKNVMKVKLVHU
+      LUMQZCMUNQZUFNVMUINUOQKVKLVHVOVPPNVMUHNUPQKVKLOSITCVLRUQEURRZGUSUTZLVQVGV
+      KLSGTFDJVAJVRVGABCEGHIVBVCVQGVGFDVDVEVF $.
+  $}
+
+  ${
+    $d f m $.
+    $( The class of pairs of a level and a semiformula of that level is a
+       class of pairs of nonnegative integers.  Used to show that ~ df-delta0n
+       and ~ df-sigma1n are sets.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nxss $p |- { <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) }
+        C_ ( NN0 X. NN0 ) $=
+      ( cv cn0 wcel csform cfv wa copab cxp wss simprl simprr sformss sseli syl
+      wtru opabssxpd mptru ) BCZDEZACZTFGZEZHZBAIDDJKQUEBADDQUAUDLQUEHUDUBDEQUA
+      UDMUCDUBTNOPRS $.
+  $}
+
+  ${
+    $d f m $.
+    $d f A $.
+    $d f N $.
+    $d m A $.
+    $d m N $.
+    $( Membership in the class of pairs of a level and a semiformula of that
+       level.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nxel $p |- ( <. N , A >. e. { <. m , f >. | ( m e. NN0 /\ f e. (
+        SForm ` m ) ) } <-> ( N e. NN0 /\ A e. ( SForm ` N ) ) ) $=
+      ( cop cv cn0 wcel csform cfv wa copab wb sseli wceq eqidd eleq12d anbi12d
+      id syl cxp delta0nxss opelxp sylib fveq2d biidd opelopabg ibi anim2i ibir
+      sformss impbii ) DAEZCFZGHZBFZUNIJZHZKZCBLZHZDGHZADIJZHZKZVAVEVAVBAGHZKZV
+      AVEMZVAUMGGUAZHVGUTVIUMBCUBNDAGGUCUDUSVBUPVCHZKVECBDAGGUNDOZUOVBURVJVKUND
+      GGVKSZVKGPQVKUPUPUQVCVKUPPVKUNDIVLUEQRUPAOZVBVBVJVDVMVBUFVMUPAVCVCVMSVMVC
+      PQRUGZTUHVEVAVEVGVHVDVFVBVCGADUKNUIVNTUJUL $.
+  $}
+
+  ${
+    $d f m n p q t x y $.
+    $( The class of pairs of a level and a semiformula of that level
+       satisfies the closure condition of ~ df-delta0n .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0nxcl $p |- A. n e. NN0 ( ( A. x e. ( STerm ` n ) A. y e. ( STerm
+        ` n ) ( ( <. n , ( x =n y ) >. e. { <. m , f >. | ( m e. NN0 /\ f e. (
+        SForm ` m ) ) } /\ <. n , ( x =/=n y ) >. e. { <. m , f >. | ( m e. NN0
+        /\ f e. ( SForm ` m ) ) } ) /\ ( <. n , ( x <n y ) >. e. { <. m , f >.
+        | ( m e. NN0 /\ f e. ( SForm ` m ) ) } /\ <. n , ( x -.<n y ) >. e. {
+        <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) } ) ) /\ ( <. n , T.n
+        >. e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) } /\ <. n ,
+        F.n >. e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) } ) ) /\
+        A. p A. q ( ( <. n , p >. e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm
+        ` m ) ) } /\ <. n , q >. e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm
+        ` m ) ) } ) -> ( <. n , ( p /\n q ) >. e. { <. m , f >. | ( m e. NN0 /\
+        f e. ( SForm ` m ) ) } /\ <. n , ( p \/n q ) >. e. { <. m , f >. | ( m
+        e. NN0 /\ f e. ( SForm ` m ) ) } ) ) /\ A. t e. ( STerm ` n ) A. p ( <.
+        ( n + 1 ) , p >. e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) )
+        } -> ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p ) ) >.
+        e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) } /\ <. n , ( E.n
+        ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. { <. m , f >. | (
+        m e. NN0 /\ f e. ( SForm ` m ) ) } ) ) ) $=
+      ( co cop cn0 wcel cfv wa jca wb syl3anc mpbird delta0nxel sylibr cv copab
+      ceqn csform cnen cltn cnltn csterm wral ctopn0 cbotn0 cann corn wi wal c1
+      caddc cc0 cbvar ctbsh caln w3a id adantr simpr stermelnn0 sformeq sformne
+      cexn syl sformlt sformnlt ralrimiva sformtop sformbot simpld sylib simprd
+      wss sformss a1i sseldd sforman sformor ex alrimivv clt nn0p1gt0 stermbvar
+      wbr 0nn0 syl2anc stermoptbshcl sformaln sformexn alrimiv 3jca rgen ) FUAZ
+      AUAZBUAZUCIZJEUAZKLDUAXCUDMLNEDUBZLZWSWTXAUEIZJXDLZNZWSWTXAUFIZJXDLZWSWTX
+      AUGIZJXDLZNZNZBWSUHMZUIZAXOUIZWSUJJXDLZWSUKJXDLZNZNZWSHUAZJXDLZWSGUAZJXDL
+      ZNZWSYBYDULIZJXDLZWSYBYDUMIZJXDLZNZUNZGUOHUOZWSUPUQIZYBJXDLZWSURUSMZCUAZU
+      TMZUGIZYBUMIZVAMZJXDLZWSYPYRUFIZYBULIZVIMZJXDLZNZUNZHUOZCXOUIZVBFKWSKLZYA
+      YMUUJUUKXQXTUUKXPAXOUUKWTXOLZNZXNBXOUUMXAXOLZNZXHXMUUOXEXGUUOUUKXBWSUDMZL
+      ZNXEUUOUUKUUQUUMUUKUUNUUKUUKUULUUKVCZVDVDZUUOUUQUULUUNNZUUOUULUUNUUMUULUU
+      NUUKUULVEVDZUUMUUNVEZOZUUOUUKWTKLZXAKLZUUQUUTPUUSUUOUULUVDUVAWTWSVFVJZUUO
+      UUNUVEUVBXAWSVFVJZWTXAWSVGQROXBDEWSSTUUOUUKXFUUPLZNXGUUOUUKUVHUUSUUOUVHUU
+      TUVCUUOUUKUVDUVEUVHUUTPUUSUVFUVGWTXAWSVHQROXFDEWSSTOUUOXJXLUUOUUKXIUUPLZN
+      XJUUOUUKUVIUUSUUOUVIUUTUVCUUOUUKUVDUVEUVIUUTPUUSUVFUVGWTXAWSVKQROXIDEWSST
+      UUOUUKXKUUPLZNXLUUOUUKUVJUUSUUOUVJUUTUVCUUOUUKUVDUVEUVJUUTPUUSUVFUVGWTXAW
+      SVLQROXKDEWSSTOOVMVMUUKXRXSUUKUUKUJUUPLZNXRUUKUUKUVKUURUUKUUKUVKUURWSVNVJ
+      OUJDEWSSTUUKUUKUKUUPLZNXSUUKUUKUVLUURUUKUUKUVLUURWSVOVJOUKDEWSSTOOUUKYLHG
+      UUKYFYKUUKYFNZYHYJUVMUUKYGUUPLZNYHUVMUUKUVNUUKUUKYFUURVDZUVMUVNYBUUPLZYDU
+      UPLZNZUVMUVPUVQUVMUUKUVPUVMYCUUKUVPNUVMYCYEUUKYFVEZVPYBDEWSSVQVRZUVMUUKUV
+      QUVMYEUUKUVQNUVMYCYEUVSVRYDDEWSSVQVRZOZUVMUUKYBKLZYDKLZUVNUVRPUVOUVMUUPKY
+      BUUPKVSUVMWSVTWAZUVTWBZUVMUUPKYDUWEUWAWBZYBYDWSWCQROYGDEWSSTUVMUUKYIUUPLZ
+      NYJUVMUUKUWHUVOUVMUWHUVRUWBUVMUUKUWCUWDUWHUVRPUVOUWFUWGYBYDWSWDQROYIDEWSS
+      TOWEWFUUKUUICXOUUKYQXOLZNZUUHHUWJYOUUGUWJYONZUUBUUFUWKUUKUUAUUPLZNUUBUWKU
+      UKUWLUWJUUKYOUUKUUKUWIUURVDVDZUWKUWLYTYNUDMZLZUWKUWOYSUWNLZYBUWNLZNZUWKUW
+      PUWQUWKUWPYPYNUHMZLZYRUWSLZNZUWKUWTUXAUWKUWTURYNWGWJZUWKUUKUXCUWMWSWHVJUW
+      KYNKLZURKLZUWTUXCPUWKUXDUWQUWKYOUXDUWQNUWJYOVEYBDEYNSVQZVPZUXEUWKWKWAURYN
+      WIWLRZUWKUWIUXAUWJUWIYOUUKUWIVEVDYQWSWMVJZOZUWKUXDYPKLZYRKLZUWPUXBPUXGUWK
+      UWTUXKUXHYPYNVFVJZUWKUXAUXLUXIYRYNVFVJZYPYRYNVLQRZUWKUXDUWQUXFVRZOUWKUXDY
+      SKLUWCUWOUWRPUXGUWKUWNKYSUWNKVSUWKYNVTWAZUXOWBUWKUWNKYBUXQUXPWBZYSYBYNWDQ
+      RZUWKUUKYTKLUWLUWOPUWMUWKUWNKYTUXQUXSWBYTWSWNWLROUUADEWSSTUWKUUKUUEUUPLZN
+      UUFUWKUUKUXTUWMUWKUXTUUDUWNLZUWKUYAUUCUWNLZUWQNZUWKUYBUWQUWKUYBUXBUXJUWKU
+      XDUXKUXLUYBUXBPUXGUXMUXNYPYRYNVKQRZUXPOUWKUXDUUCKLUWCUYAUYCPUXGUWKUWNKUUC
+      UXQUYDWBUXRUUCYBYNWCQRZUWKUUKUUDKLUXTUYAPUWMUWKUWNKUUDUXQUYEWBUUDWSWOWLRO
+      UUEDEWSSTOWEWPVMWQWR $.
+  $}
+
+  ${
+    $d f m n p q t x y $.
+    $( Every pair in the relation of bounded formulas, the level zero of the
+       arithmetical hierarchy of the Foundation library for Lean is a level
+       with a semiformula of that level.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nss $p |- Delta0n C_ { <. m , f >. | ( m e. NN0 /\ f e. ( SForm `
+        m ) ) } $=
+      ( vn vx vy vp vq vt cv cn0 wcel cfv wa cvv co cop cltn cnltn wral wal cc0
+      csform copab ceqn cnen csterm ctopn0 cbotn0 cann corn wi caddc cbvar caln
+      c1 ctbsh cexn w3a cdelta0n wss cxp nn0ex xpex delta0nxss ssexi delta0nxcl
+      delta0nind mp2an ) BIZJKAIVIUBLKMBAUCZNKCIZDIZEIZUDOPVJKVKVLVMUEOPVJKMVKV
+      LVMQOPVJKVKVLVMROPVJKMMEVKUFLZSDVNSVKUGPVJKVKUHPVJKMMVKFIZPVJKVKGIZPVJKMV
+      KVOVPUIOPVJKVKVOVPUJOPVJKMUKGTFTVKUOULOVOPVJKVKUAUMLZHIUPLZROVOUJOUNLPVJK
+      VKVQVRQOVOUIOUQLPVJKMUKFTHVNSURCJSUSVJUTVJJJVAJJVBVBVCABVDVEDEHABCGFVFDEH
+      VJCNGFVGVH $.
+  $}
+
+  ${
+    $d f m $.
+    $( The relation of bounded formulas, the level zero of the arithmetical
+       hierarchy of the Foundation library for Lean is a set.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0nex $p |- Delta0n e. _V $=
+      ( vm vf cdelta0n cv cn0 wcel csform cfv copab nn0ex xpex delta0nxss ssexi
+      wa cxp delta0nss ) CADZEFBDQGHFNABIZREEOEEJJKBALMBAPM $.
+  $}
+
+  ${
+    $d f m $.
+    $( The class of bounded formulas, the level zero of the arithmetical
+       hierarchy of the Foundation library for Lean is a relation.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nrel $p |- Rel Delta0n $=
+      ( vm vf cdelta0n cv cn0 wcel csform cfv wa copab wrel delta0nss relopabiv
+      wss eqid relss mp2 ) CADZEFBDRGHFIZABJZNTKCKBALSABTTOMCTPQ $.
+  $}
+
+  ${
+    $d f m $.
+    $d f A $.
+    $d f N $.
+    $d m A $.
+    $d m N $.
+    $( The relation of bounded formulas, the level zero of the arithmetical
+       hierarchy of the Foundation library for Lean relates a nonnegative
+       integer ` N ` only to semiformulas of level ` N ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0nsf $p |- ( N Delta0n A -> ( N e. NN0 /\ A e. ( SForm ` N ) ) )
+        $=
+      ( vm vf cdelta0n wbr cop cv cn0 csform cfv wa copab df-br delta0nss sseli
+      wcel sylbi delta0nxel sylib ) BAEFZBAGZCHZIQDHUCJKQLCDMZQZBIQABJKQLUAUBEQ
+      UEBAENEUDUBDCOPRADCBST $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n B $.
+    $d n N $.
+    $d p A $.
+    $d p B $.
+    $d p N $.
+    $d q A $.
+    $d q B $.
+    $d q N $.
+    $d r A $.
+    $d r B $.
+    $d r N $.
+    $d t A $.
+    $d t B $.
+    $d t N $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $( An atomic formula ( equality ) of two semiterms of level ` N ` is a
+       bounded formula of level ` N ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0neq $p |- ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) -> N
+        Delta0n ( A =n B ) ) $=
+      ( vx vy vp cfv wcel wa co cop cltn wral wal eqidd opeq12d eleq12d anbi12d
+      cv oveq12d vn vr vq vt csterm ceqn cdelta0n cnen cnltn ctopn0 cbotn0 cann
+      wbr corn wi c1 caddc cc0 cbvar ctbsh caln cexn w3a cn0 simpr adantr simpl
+      stermdm syl wceq id fveq2d raleqbidv imbi12d albidv 3anbi123d sylc simp1d
+      rspcv simpld ralbidv ex alrimiv wb delta0nbr a1i mpbird ) ACUEGZHZBWHHZIZ
+      CABUFJZUGUMZUASZDSZESZUFJZKZUBSZHZWNWOWPUHJZKZWSHZIZWNWOWPLJZKZWSHZWNWOWP
+      UIJZKZWSHZIZIZEWNUEGZMZDXMMZWNUJKZWSHZWNUKKZWSHZIZIZWNFSZKZWSHZWNUCSZKZWS
+      HZIZWNYBYEULJZKZWSHZWNYBYEUNJZKZWSHZIZUOZUCNZFNZWNUPUQJZYBKZWSHZWNURUSGZU
+      DSUTGZUIJYBUNJVAGZKZWSHZWNUUBUUCLJYBULJVBGZKZWSHZIZUOZFNZUDXMMZVCZUAVDMZC
+      WLKZWSHZUOZUBNZWKUURUBWKUUOUUQWKUUOIZUUQCABUHJZKZWSHZUUTUUQUVCIZCABLJZKZW
+      SHZCABUIJZKZWSHZIZUUTWJCAWPUFJZKZWSHZCAWPUHJZKZWSHZIZCAWPLJZKZWSHZCAWPUIJ
+      ZKZWSHZIZIZEWHMZUVDUVKIZWKWJUUOWIWJVEVFUUTWICWQKZWSHZCXAKZWSHZIZCXEKZWSHZ
+      CXHKZWSHZIZIZEWHMZDWHMZUWGWKWIUUOWIWJVGZVFUUTUXACUJKZWSHZCUKKZWSHZIZUUTUX
+      AUXGIZCYBKZWSHZCYEKZWSHZIZCYIKZWSHZCYLKZWSHZIZUOZUCNZFNZCUPUQJZYBKZWSHZCU
+      UDKZWSHZCUUGKZWSHZIZUOZFNZUDWHMZUUTCVDHZUUOUXHUYAUYLVCZWKUYMUUOWKWIUYMUXB
+      ACVHVIVFWKUUOVEUUNUYNUACVDWNCVJZYAUXHYRUYAUUMUYLUYOXOUXAXTUXGUYOXNUWTDXMW
+      HUYOWNCUEUYOVKZVLZUYOXLUWSEXMWHUYQUYOXDUWMXKUWRUYOWTUWJXCUWLUYOWRUWIWSWSU
+      YOWNCWQWQUYPUYOWQOPUYOWSOZQUYOXBUWKWSWSUYOWNCXAXAUYPUYOXAOPUYRQRUYOXGUWOX
+      JUWQUYOXFUWNWSWSUYOWNCXEXEUYPUYOXEOPUYRQUYOXIUWPWSWSUYOWNCXHXHUYPUYOXHOPU
+      YRQRRVMVMUYOXQUXDXSUXFUYOXPUXCWSWSUYOWNCUJUJUYPUYOUJOPUYRQUYOXRUXEWSWSUYO
+      WNCUKUKUYPUYOUKOPUYRQRRUYOYQUXTFUYOYPUXSUCUYOYHUXMYOUXRUYOYDUXJYGUXLUYOYC
+      UXIWSWSUYOWNCYBYBUYPUYOYBOZPUYRQUYOYFUXKWSWSUYOWNCYEYEUYPUYOYEOPUYRQRUYOY
+      KUXOYNUXQUYOYJUXNWSWSUYOWNCYIYIUYPUYOYIOPUYRQUYOYMUXPWSWSUYOWNCYLYLUYPUYO
+      YLOPUYRQRVNVOVOUYOUULUYKUDXMWHUYQUYOUUKUYJFUYOUUAUYDUUJUYIUYOYTUYCWSWSUYO
+      YSUYBYBYBUYOWNCUPUPUQUYPUYOUPOTUYSPUYRQUYOUUFUYFUUIUYHUYOUUEUYEWSWSUYOWNC
+      UUDUUDUYPUYOUUDOPUYRQUYOUUHUYGWSWSUYOWNCUUGUUGUYPUYOUUGOPUYRQRVNVOVMVPVSV
+      QVRVTUWTUWGDAWHWOAVJZUWSUWFEWHUYTUWMUVRUWRUWEUYTUWJUVNUWLUVQUYTUWIUVMWSWS
+      UYTCCWQUVLUYTCOZUYTWOAWPWPUFUYTVKZUYTWPOZTPUYTWSOZQUYTUWKUVPWSWSUYTCCXAUV
+      OVUAUYTWOAWPWPUHVUBVUCTPVUDQRUYTUWOUWAUWQUWDUYTUWNUVTWSWSUYTCCXEUVSVUAUYT
+      WOAWPWPLVUBVUCTPVUDQUYTUWPUWCWSWSUYTCCXHUWBVUAUYTWOAWPWPUIVUBVUCTPVUDQRRW
+      AVSVQUWFUWHEBWHWPBVJZUVRUVDUWEUVKVUEUVNUUQUVQUVCVUEUVMUUPWSWSVUECCUVLWLVU
+      ECOZVUEAAWPBUFVUEAOZVUEVKZTPVUEWSOZQVUEUVPUVBWSWSVUECCUVOUVAVUFVUEAAWPBUH
+      VUGVUHTPVUIQRVUEUWAUVGUWDUVJVUEUVTUVFWSWSVUECCUVSUVEVUFVUEAAWPBLVUGVUHTPV
+      UIQVUEUWCUVIWSWSVUECCUWBUVHVUFVUEAAWPBUIVUGVUHTPVUIQRRVSVQVTVTWBWCWMUUSWD
+      WKDEUDWLUACUBUCFWEWFWG $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n B $.
+    $d n N $.
+    $d p A $.
+    $d p B $.
+    $d p N $.
+    $d q A $.
+    $d q B $.
+    $d q N $.
+    $d r A $.
+    $d r B $.
+    $d r N $.
+    $d t A $.
+    $d t B $.
+    $d t N $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $( An atomic formula ( inequality ) of two semiterms of level ` N ` is a
+       bounded formula of level ` N ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nne $p |- ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) -> N
+        Delta0n ( A =/=n B ) ) $=
+      ( vx vy vp cfv wcel wa co cop cltn wral wal eqidd opeq12d eleq12d anbi12d
+      cv oveq12d vn vr vq vt csterm cnen cdelta0n ceqn cnltn ctopn0 cbotn0 cann
+      wbr corn wi c1 caddc cc0 cbvar ctbsh caln cexn w3a cn0 simpr adantr simpl
+      stermdm syl wceq id fveq2d raleqbidv imbi12d albidv 3anbi123d sylc simp1d
+      rspcv simpld ralbidv simprd ex alrimiv wb delta0nbr a1i mpbird ) ACUEGZHZ
+      BWIHZIZCABUFJZUGUMZUASZDSZESZUHJZKZUBSZHZWOWPWQUFJZKZWTHZIZWOWPWQLJZKZWTH
+      ZWOWPWQUIJZKZWTHZIZIZEWOUEGZMZDXNMZWOUJKZWTHZWOUKKZWTHZIZIZWOFSZKZWTHZWOU
+      CSZKZWTHZIZWOYCYFULJZKZWTHZWOYCYFUNJZKZWTHZIZUOZUCNZFNZWOUPUQJZYCKZWTHZWO
+      URUSGZUDSUTGZUIJYCUNJVAGZKZWTHZWOUUCUUDLJYCULJVBGZKZWTHZIZUOZFNZUDXNMZVCZ
+      UAVDMZCWMKZWTHZUOZUBNZWLUUSUBWLUUPUURWLUUPIZCABUHJZKZWTHZUURUVAUVDUURIZCA
+      BLJZKZWTHZCABUIJZKZWTHZIZUVAWKCAWQUHJZKZWTHZCAWQUFJZKZWTHZIZCAWQLJZKZWTHZ
+      CAWQUIJZKZWTHZIZIZEWIMZUVEUVLIZWLWKUUPWJWKVEVFUVAWJCWRKZWTHZCXBKZWTHZIZCX
+      FKZWTHZCXIKZWTHZIZIZEWIMZDWIMZUWHWLWJUUPWJWKVGZVFUVAUXBCUJKZWTHZCUKKZWTHZ
+      IZUVAUXBUXHIZCYCKZWTHZCYFKZWTHZIZCYJKZWTHZCYMKZWTHZIZUOZUCNZFNZCUPUQJZYCK
+      ZWTHZCUUEKZWTHZCUUHKZWTHZIZUOZFNZUDWIMZUVACVDHZUUPUXIUYBUYMVCZWLUYNUUPWLW
+      JUYNUXCACVHVIVFWLUUPVEUUOUYOUACVDWOCVJZYBUXIYSUYBUUNUYMUYPXPUXBYAUXHUYPXO
+      UXADXNWIUYPWOCUEUYPVKZVLZUYPXMUWTEXNWIUYRUYPXEUWNXLUWSUYPXAUWKXDUWMUYPWSU
+      WJWTWTUYPWOCWRWRUYQUYPWROPUYPWTOZQUYPXCUWLWTWTUYPWOCXBXBUYQUYPXBOPUYSQRUY
+      PXHUWPXKUWRUYPXGUWOWTWTUYPWOCXFXFUYQUYPXFOPUYSQUYPXJUWQWTWTUYPWOCXIXIUYQU
+      YPXIOPUYSQRRVMVMUYPXRUXEXTUXGUYPXQUXDWTWTUYPWOCUJUJUYQUYPUJOPUYSQUYPXSUXF
+      WTWTUYPWOCUKUKUYQUYPUKOPUYSQRRUYPYRUYAFUYPYQUXTUCUYPYIUXNYPUXSUYPYEUXKYHU
+      XMUYPYDUXJWTWTUYPWOCYCYCUYQUYPYCOZPUYSQUYPYGUXLWTWTUYPWOCYFYFUYQUYPYFOPUY
+      SQRUYPYLUXPYOUXRUYPYKUXOWTWTUYPWOCYJYJUYQUYPYJOPUYSQUYPYNUXQWTWTUYPWOCYMY
+      MUYQUYPYMOPUYSQRVNVOVOUYPUUMUYLUDXNWIUYRUYPUULUYKFUYPUUBUYEUUKUYJUYPUUAUY
+      DWTWTUYPYTUYCYCYCUYPWOCUPUPUQUYQUYPUPOTUYTPUYSQUYPUUGUYGUUJUYIUYPUUFUYFWT
+      WTUYPWOCUUEUUEUYQUYPUUEOPUYSQUYPUUIUYHWTWTUYPWOCUUHUUHUYQUYPUUHOPUYSQRVNV
+      OVMVPVSVQVRVTUXAUWHDAWIWPAVJZUWTUWGEWIVUAUWNUVSUWSUWFVUAUWKUVOUWMUVRVUAUW
+      JUVNWTWTVUACCWRUVMVUACOZVUAWPAWQWQUHVUAVKZVUAWQOZTPVUAWTOZQVUAUWLUVQWTWTV
+      UACCXBUVPVUBVUAWPAWQWQUFVUCVUDTPVUEQRVUAUWPUWBUWRUWEVUAUWOUWAWTWTVUACCXFU
+      VTVUBVUAWPAWQWQLVUCVUDTPVUEQVUAUWQUWDWTWTVUACCXIUWCVUBVUAWPAWQWQUIVUCVUDT
+      PVUEQRRWAVSVQUWGUWIEBWIWQBVJZUVSUVEUWFUVLVUFUVOUVDUVRUURVUFUVNUVCWTWTVUFC
+      CUVMUVBVUFCOZVUFAAWQBUHVUFAOZVUFVKZTPVUFWTOZQVUFUVQUUQWTWTVUFCCUVPWMVUGVU
+      FAAWQBUFVUHVUITPVUJQRVUFUWBUVHUWEUVKVUFUWAUVGWTWTVUFCCUVTUVFVUGVUFAAWQBLV
+      UHVUITPVUJQVUFUWDUVJWTWTVUFCCUWCUVIVUGVUFAAWQBUIVUHVUITPVUJQRRVSVQVTWBWCW
+      DWNUUTWEWLDEUDWMUACUBUCFWFWGWH $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n B $.
+    $d n N $.
+    $d p A $.
+    $d p B $.
+    $d p N $.
+    $d q A $.
+    $d q B $.
+    $d q N $.
+    $d r A $.
+    $d r B $.
+    $d r N $.
+    $d t A $.
+    $d t B $.
+    $d t N $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $( An atomic formula ( less than ) of two semiterms of level ` N ` is a
+       bounded formula of level ` N ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nlt $p |- ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) -> N
+        Delta0n ( A <n B ) ) $=
+      ( vx vy vp cfv wcel wa cltn co cop wral wal eqidd opeq12d eleq12d anbi12d
+      cv oveq12d vn vr vq vt csterm cdelta0n ceqn cnen cnltn ctopn0 cbotn0 cann
+      wbr corn wi c1 caddc cc0 cbvar ctbsh caln cexn w3a cn0 simpr adantr simpl
+      stermdm syl wceq id fveq2d raleqbidv imbi12d albidv 3anbi123d sylc simp1d
+      rspcv simpld ralbidv simprd ex alrimiv wb delta0nbr a1i mpbird ) ACUEGZHZ
+      BWIHZIZCABJKZUFUMZUASZDSZESZUGKZLZUBSZHZWOWPWQUHKZLZWTHZIZWOWPWQJKZLZWTHZ
+      WOWPWQUIKZLZWTHZIZIZEWOUEGZMZDXNMZWOUJLZWTHZWOUKLZWTHZIZIZWOFSZLZWTHZWOUC
+      SZLZWTHZIZWOYCYFULKZLZWTHZWOYCYFUNKZLZWTHZIZUOZUCNZFNZWOUPUQKZYCLZWTHZWOU
+      RUSGZUDSUTGZUIKYCUNKVAGZLZWTHZWOUUCUUDJKYCULKVBGZLZWTHZIZUOZFNZUDXNMZVCZU
+      AVDMZCWMLZWTHZUOZUBNZWLUUSUBWLUUPUURWLUUPIZUURCABUIKZLZWTHZUVACABUGKZLZWT
+      HZCABUHKZLZWTHZIZUURUVDIZUVAWKCAWQUGKZLZWTHZCAWQUHKZLZWTHZIZCAWQJKZLZWTHZ
+      CAWQUIKZLZWTHZIZIZEWIMZUVKUVLIZWLWKUUPWJWKVEVFUVAWJCWRLZWTHZCXBLZWTHZIZCX
+      FLZWTHZCXILZWTHZIZIZEWIMZDWIMZUWHWLWJUUPWJWKVGZVFUVAUXBCUJLZWTHZCUKLZWTHZ
+      IZUVAUXBUXHIZCYCLZWTHZCYFLZWTHZIZCYJLZWTHZCYMLZWTHZIZUOZUCNZFNZCUPUQKZYCL
+      ZWTHZCUUELZWTHZCUUHLZWTHZIZUOZFNZUDWIMZUVACVDHZUUPUXIUYBUYMVCZWLUYNUUPWLW
+      JUYNUXCACVHVIVFWLUUPVEUUOUYOUACVDWOCVJZYBUXIYSUYBUUNUYMUYPXPUXBYAUXHUYPXO
+      UXADXNWIUYPWOCUEUYPVKZVLZUYPXMUWTEXNWIUYRUYPXEUWNXLUWSUYPXAUWKXDUWMUYPWSU
+      WJWTWTUYPWOCWRWRUYQUYPWROPUYPWTOZQUYPXCUWLWTWTUYPWOCXBXBUYQUYPXBOPUYSQRUY
+      PXHUWPXKUWRUYPXGUWOWTWTUYPWOCXFXFUYQUYPXFOPUYSQUYPXJUWQWTWTUYPWOCXIXIUYQU
+      YPXIOPUYSQRRVMVMUYPXRUXEXTUXGUYPXQUXDWTWTUYPWOCUJUJUYQUYPUJOPUYSQUYPXSUXF
+      WTWTUYPWOCUKUKUYQUYPUKOPUYSQRRUYPYRUYAFUYPYQUXTUCUYPYIUXNYPUXSUYPYEUXKYHU
+      XMUYPYDUXJWTWTUYPWOCYCYCUYQUYPYCOZPUYSQUYPYGUXLWTWTUYPWOCYFYFUYQUYPYFOPUY
+      SQRUYPYLUXPYOUXRUYPYKUXOWTWTUYPWOCYJYJUYQUYPYJOPUYSQUYPYNUXQWTWTUYPWOCYMY
+      MUYQUYPYMOPUYSQRVNVOVOUYPUUMUYLUDXNWIUYRUYPUULUYKFUYPUUBUYEUUKUYJUYPUUAUY
+      DWTWTUYPYTUYCYCYCUYPWOCUPUPUQUYQUYPUPOTUYTPUYSQUYPUUGUYGUUJUYIUYPUUFUYFWT
+      WTUYPWOCUUEUUEUYQUYPUUEOPUYSQUYPUUIUYHWTWTUYPWOCUUHUUHUYQUYPUUHOPUYSQRVNV
+      OVMVPVSVQVRVTUXAUWHDAWIWPAVJZUWTUWGEWIVUAUWNUVSUWSUWFVUAUWKUVOUWMUVRVUAUW
+      JUVNWTWTVUACCWRUVMVUACOZVUAWPAWQWQUGVUAVKZVUAWQOZTPVUAWTOZQVUAUWLUVQWTWTV
+      UACCXBUVPVUBVUAWPAWQWQUHVUCVUDTPVUEQRVUAUWPUWBUWRUWEVUAUWOUWAWTWTVUACCXFU
+      VTVUBVUAWPAWQWQJVUCVUDTPVUEQVUAUWQUWDWTWTVUACCXIUWCVUBVUAWPAWQWQUIVUCVUDT
+      PVUEQRRWAVSVQUWGUWIEBWIWQBVJZUVSUVKUWFUVLVUFUVOUVGUVRUVJVUFUVNUVFWTWTVUFC
+      CUVMUVEVUFCOZVUFAAWQBUGVUFAOZVUFVKZTPVUFWTOZQVUFUVQUVIWTWTVUFCCUVPUVHVUGV
+      UFAAWQBUHVUHVUITPVUJQRVUFUWBUURUWEUVDVUFUWAUUQWTWTVUFCCUVTWMVUGVUFAAWQBJV
+      UHVUITPVUJQVUFUWDUVCWTWTVUFCCUWCUVBVUGVUFAAWQBUIVUHVUITPVUJQRRVSVQWBVTWCW
+      DWNUUTWEWLDEUDWMUACUBUCFWFWGWH $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n B $.
+    $d n N $.
+    $d p A $.
+    $d p B $.
+    $d p N $.
+    $d q A $.
+    $d q B $.
+    $d q N $.
+    $d r A $.
+    $d r B $.
+    $d r N $.
+    $d t A $.
+    $d t B $.
+    $d t N $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $( An atomic formula ( not less than ) of two semiterms of level ` N `
+       is a bounded formula of level ` N ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nnlt $p |- ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) -> N
+        Delta0n ( A -.<n B ) ) $=
+      ( vx vy vp cfv wcel wa cnltn co cv cop wral eqidd opeq12d eleq12d anbi12d
+      wal oveq12d vn vr vq vt csterm cdelta0n ceqn cnen cltn ctopn0 cbotn0 cann
+      wbr corn wi c1 caddc cc0 cbvar ctbsh caln cexn w3a cn0 simpr adantr simpl
+      stermdm syl wceq id fveq2d raleqbidv imbi12d albidv 3anbi123d sylc simp1d
+      rspcv simpld ralbidv simprd ex alrimiv wb delta0nbr a1i mpbird ) ACUEGZHZ
+      BWIHZIZCABJKZUFUMZUALZDLZELZUGKZMZUBLZHZWOWPWQUHKZMZWTHZIZWOWPWQUIKZMZWTH
+      ZWOWPWQJKZMZWTHZIZIZEWOUEGZNZDXNNZWOUJMZWTHZWOUKMZWTHZIZIZWOFLZMZWTHZWOUC
+      LZMZWTHZIZWOYCYFULKZMZWTHZWOYCYFUNKZMZWTHZIZUOZUCSZFSZWOUPUQKZYCMZWTHZWOU
+      RUSGZUDLUTGZJKYCUNKVAGZMZWTHZWOUUCUUDUIKYCULKVBGZMZWTHZIZUOZFSZUDXNNZVCZU
+      AVDNZCWMMZWTHZUOZUBSZWLUUSUBWLUUPUURWLUUPIZCABUIKZMZWTHZUURUVACABUGKZMZWT
+      HZCABUHKZMZWTHZIZUVDUURIZUVAWKCAWQUGKZMZWTHZCAWQUHKZMZWTHZIZCAWQUIKZMZWTH
+      ZCAWQJKZMZWTHZIZIZEWINZUVKUVLIZWLWKUUPWJWKVEVFUVAWJCWRMZWTHZCXBMZWTHZIZCX
+      FMZWTHZCXIMZWTHZIZIZEWINZDWINZUWHWLWJUUPWJWKVGZVFUVAUXBCUJMZWTHZCUKMZWTHZ
+      IZUVAUXBUXHIZCYCMZWTHZCYFMZWTHZIZCYJMZWTHZCYMMZWTHZIZUOZUCSZFSZCUPUQKZYCM
+      ZWTHZCUUEMZWTHZCUUHMZWTHZIZUOZFSZUDWINZUVACVDHZUUPUXIUYBUYMVCZWLUYNUUPWLW
+      JUYNUXCACVHVIVFWLUUPVEUUOUYOUACVDWOCVJZYBUXIYSUYBUUNUYMUYPXPUXBYAUXHUYPXO
+      UXADXNWIUYPWOCUEUYPVKZVLZUYPXMUWTEXNWIUYRUYPXEUWNXLUWSUYPXAUWKXDUWMUYPWSU
+      WJWTWTUYPWOCWRWRUYQUYPWROPUYPWTOZQUYPXCUWLWTWTUYPWOCXBXBUYQUYPXBOPUYSQRUY
+      PXHUWPXKUWRUYPXGUWOWTWTUYPWOCXFXFUYQUYPXFOPUYSQUYPXJUWQWTWTUYPWOCXIXIUYQU
+      YPXIOPUYSQRRVMVMUYPXRUXEXTUXGUYPXQUXDWTWTUYPWOCUJUJUYQUYPUJOPUYSQUYPXSUXF
+      WTWTUYPWOCUKUKUYQUYPUKOPUYSQRRUYPYRUYAFUYPYQUXTUCUYPYIUXNYPUXSUYPYEUXKYHU
+      XMUYPYDUXJWTWTUYPWOCYCYCUYQUYPYCOZPUYSQUYPYGUXLWTWTUYPWOCYFYFUYQUYPYFOPUY
+      SQRUYPYLUXPYOUXRUYPYKUXOWTWTUYPWOCYJYJUYQUYPYJOPUYSQUYPYNUXQWTWTUYPWOCYMY
+      MUYQUYPYMOPUYSQRVNVOVOUYPUUMUYLUDXNWIUYRUYPUULUYKFUYPUUBUYEUUKUYJUYPUUAUY
+      DWTWTUYPYTUYCYCYCUYPWOCUPUPUQUYQUYPUPOTUYTPUYSQUYPUUGUYGUUJUYIUYPUUFUYFWT
+      WTUYPWOCUUEUUEUYQUYPUUEOPUYSQUYPUUIUYHWTWTUYPWOCUUHUUHUYQUYPUUHOPUYSQRVNV
+      OVMVPVSVQVRVTUXAUWHDAWIWPAVJZUWTUWGEWIVUAUWNUVSUWSUWFVUAUWKUVOUWMUVRVUAUW
+      JUVNWTWTVUACCWRUVMVUACOZVUAWPAWQWQUGVUAVKZVUAWQOZTPVUAWTOZQVUAUWLUVQWTWTV
+      UACCXBUVPVUBVUAWPAWQWQUHVUCVUDTPVUEQRVUAUWPUWBUWRUWEVUAUWOUWAWTWTVUACCXFU
+      VTVUBVUAWPAWQWQUIVUCVUDTPVUEQVUAUWQUWDWTWTVUACCXIUWCVUBVUAWPAWQWQJVUCVUDT
+      PVUEQRRWAVSVQUWGUWIEBWIWQBVJZUVSUVKUWFUVLVUFUVOUVGUVRUVJVUFUVNUVFWTWTVUFC
+      CUVMUVEVUFCOZVUFAAWQBUGVUFAOZVUFVKZTPVUFWTOZQVUFUVQUVIWTWTVUFCCUVPUVHVUGV
+      UFAAWQBUHVUHVUITPVUJQRVUFUWBUVDUWEUURVUFUWAUVCWTWTVUFCCUVTUVBVUGVUFAAWQBU
+      IVUHVUITPVUJQVUFUWDUUQWTWTVUFCCUWCWMVUGVUFAAWQBJVUHVUITPVUJQRRVSVQWBWBWCW
+      DWNUUTWEWLDEUDWMUACUBUCFWFWGWH $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n N $.
+    $d p N $.
+    $d q N $.
+    $d r N $.
+    $d t N $.
+    $d x N $.
+    $d y N $.
+    $( The true formula is a bounded formula of every level.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0ntop $p |- ( N e. NN0 -> N Delta0n T.n ) $=
+      ( vx vy vp vq vt wcel ctopn0 cv co cop wa cfv wral cbotn0 opeq12d eleq12d
+      wal eqidd anbi12d vn vr cn0 cdelta0n wbr ceqn cnen cltn cnltn csterm cann
+      corn wi c1 caddc cc0 cbvar ctbsh caln cexn id adantr simpr wceq raleqbidv
+      w3a fveq2d imbi12d albidv oveq12d 3anbi123d rspcv simp1d simprd simpld ex
+      sylc alrimiv wb delta0nbr a1i mpbird ) AUCGZAHUDUEZUAIZBIZCIZUFJZKZUBIZGZ
+      WEWFWGUGJZKZWJGZLZWEWFWGUHJZKZWJGZWEWFWGUIJZKZWJGZLZLZCWEUJMZNZBXDNZWEHKZ
+      WJGZWEOKZWJGZLZLZWEDIZKZWJGZWEEIZKZWJGZLZWEXMXPUKJZKZWJGZWEXMXPULJZKZWJGZ
+      LZUMZERZDRZWEUNUOJZXMKZWJGZWEUPUQMZFIURMZUIJXMULJUSMZKZWJGZWEYMYNUHJXMUKJ
+      UTMZKZWJGZLZUMZDRZFXDNZVFZUAUCNZAHKZWJGZUMZUBRZWCUUIUBWCUUFUUHWCUUFLZUUHA
+      OKZWJGZUUKAWHKZWJGZAWLKZWJGZLZAWPKZWJGZAWSKZWJGZLZLZCAUJMZNZBUVENZUUHUUML
+      ZUUKUVGUVHLZAXMKZWJGZAXPKZWJGZLZAXTKZWJGZAYCKZWJGZLZUMZERZDRZAUNUOJZXMKZW
+      JGZAYOKZWJGZAYRKZWJGZLZUMZDRZFUVENZUUKWCUUFUVIUWBUWMVFZWCWCUUFWCVAVBWCUUF
+      VCUUEUWNUAAUCWEAVDZXLUVIYIUWBUUDUWMUWOXFUVGXKUVHUWOXEUVFBXDUVEUWOWEAUJUWO
+      VAZVGZUWOXCUVDCXDUVEUWQUWOWOUURXBUVCUWOWKUUOWNUUQUWOWIUUNWJWJUWOWEAWHWHUW
+      PUWOWHSPUWOWJSZQUWOWMUUPWJWJUWOWEAWLWLUWPUWOWLSPUWRQTUWOWRUUTXAUVBUWOWQUU
+      SWJWJUWOWEAWPWPUWPUWOWPSPUWRQUWOWTUVAWJWJUWOWEAWSWSUWPUWOWSSPUWRQTTVEVEUW
+      OXHUUHXJUUMUWOXGUUGWJWJUWOWEAHHUWPUWOHSPUWRQUWOXIUULWJWJUWOWEAOOUWPUWOOSP
+      UWRQTTUWOYHUWADUWOYGUVTEUWOXSUVNYFUVSUWOXOUVKXRUVMUWOXNUVJWJWJUWOWEAXMXMU
+      WPUWOXMSZPUWRQUWOXQUVLWJWJUWOWEAXPXPUWPUWOXPSPUWRQTUWOYBUVPYEUVRUWOYAUVOW
+      JWJUWOWEAXTXTUWPUWOXTSPUWRQUWOYDUVQWJWJUWOWEAYCYCUWPUWOYCSPUWRQTVHVIVIUWO
+      UUCUWLFXDUVEUWQUWOUUBUWKDUWOYLUWEUUAUWJUWOYKUWDWJWJUWOYJUWCXMXMUWOWEAUNUN
+      UOUWPUWOUNSVJUWSPUWRQUWOYQUWGYTUWIUWOYPUWFWJWJUWOWEAYOYOUWPUWOYOSPUWRQUWO
+      YSUWHWJWJUWOWEAYRYRUWPUWOYRSPUWRQTVHVIVEVKVLVQVMVNVOVPVRWDUUJVSWCBCFHUAAU
+      BEDVTWAWB $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n N $.
+    $d p N $.
+    $d q N $.
+    $d r N $.
+    $d t N $.
+    $d x N $.
+    $d y N $.
+    $( The false formula is a bounded formula of every level.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0nbot $p |- ( N e. NN0 -> N Delta0n F.n ) $=
+      ( vx vy vp vq vt wcel cbotn0 cv co cop wa cfv wral ctopn0 opeq12d eleq12d
+      wal eqidd anbi12d vn vr cn0 cdelta0n wbr ceqn cnen cltn cnltn csterm cann
+      corn wi c1 caddc cc0 cbvar ctbsh caln cexn id adantr simpr wceq raleqbidv
+      w3a fveq2d imbi12d albidv oveq12d 3anbi123d sylc simp1d simprd ex alrimiv
+      rspcv wb delta0nbr a1i mpbird ) AUCGZAHUDUEZUAIZBIZCIZUFJZKZUBIZGZWDWEWFU
+      GJZKZWIGZLZWDWEWFUHJZKZWIGZWDWEWFUIJZKZWIGZLZLZCWDUJMZNZBXCNZWDOKZWIGZWDH
+      KZWIGZLZLZWDDIZKZWIGZWDEIZKZWIGZLZWDXLXOUKJZKZWIGZWDXLXOULJZKZWIGZLZUMZER
+      ZDRZWDUNUOJZXLKZWIGZWDUPUQMZFIURMZUIJXLULJUSMZKZWIGZWDYLYMUHJXLUKJUTMZKZW
+      IGZLZUMZDRZFXCNZVFZUAUCNZAHKZWIGZUMZUBRZWBUUHUBWBUUEUUGWBUUELZAOKZWIGZUUG
+      UUJAWGKZWIGZAWKKZWIGZLZAWOKZWIGZAWRKZWIGZLZLZCAUJMZNZBUVDNZUULUUGLZUUJUVF
+      UVGLZAXLKZWIGZAXOKZWIGZLZAXSKZWIGZAYBKZWIGZLZUMZERZDRZAUNUOJZXLKZWIGZAYNK
+      ZWIGZAYQKZWIGZLZUMZDRZFUVDNZUUJWBUUEUVHUWAUWLVFZWBWBUUEWBVAVBWBUUEVCUUDUW
+      MUAAUCWDAVDZXKUVHYHUWAUUCUWLUWNXEUVFXJUVGUWNXDUVEBXCUVDUWNWDAUJUWNVAZVGZU
+      WNXBUVCCXCUVDUWPUWNWNUUQXAUVBUWNWJUUNWMUUPUWNWHUUMWIWIUWNWDAWGWGUWOUWNWGS
+      PUWNWISZQUWNWLUUOWIWIUWNWDAWKWKUWOUWNWKSPUWQQTUWNWQUUSWTUVAUWNWPUURWIWIUW
+      NWDAWOWOUWOUWNWOSPUWQQUWNWSUUTWIWIUWNWDAWRWRUWOUWNWRSPUWQQTTVEVEUWNXGUULX
+      IUUGUWNXFUUKWIWIUWNWDAOOUWOUWNOSPUWQQUWNXHUUFWIWIUWNWDAHHUWOUWNHSPUWQQTTU
+      WNYGUVTDUWNYFUVSEUWNXRUVMYEUVRUWNXNUVJXQUVLUWNXMUVIWIWIUWNWDAXLXLUWOUWNXL
+      SZPUWQQUWNXPUVKWIWIUWNWDAXOXOUWOUWNXOSPUWQQTUWNYAUVOYDUVQUWNXTUVNWIWIUWNW
+      DAXSXSUWOUWNXSSPUWQQUWNYCUVPWIWIUWNWDAYBYBUWOUWNYBSPUWQQTVHVIVIUWNUUBUWKF
+      XCUVDUWPUWNUUAUWJDUWNYKUWDYTUWIUWNYJUWCWIWIUWNYIUWBXLXLUWNWDAUNUNUOUWOUWN
+      UNSVJUWRPUWQQUWNYPUWFYSUWHUWNYOUWEWIWIUWNWDAYNYNUWOUWNYNSPUWQQUWNYRUWGWIW
+      IUWNWDAYQYQUWOUWNYQSPUWQQTVHVIVEVKVQVLVMVNVNVOVPWCUUIVRWBBCFHUAAUBEDVSVTW
+      A $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n B $.
+    $d n N $.
+    $d p A $.
+    $d p B $.
+    $d p N $.
+    $d q A $.
+    $d q B $.
+    $d q N $.
+    $d r A $.
+    $d r B $.
+    $d r N $.
+    $d t A $.
+    $d t B $.
+    $d t N $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $( The conjunction of two bounded formulas of level ` N ` is one.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nan $p |- ( ( N Delta0n A /\ N Delta0n B ) -> N Delta0n ( A /\n B
+        ) ) $=
+      ( vr vp vq cdelta0n wa co cv cop wcel cfv wral wi opeq12d eleq12d anbi12d
+      wal eqidd vn vx vy vt cann ceqn cnen cltn cnltn csterm ctopn0 cbotn0 corn
+      wbr caddc cc0 cbvar ctbsh caln cexn w3a cn0 cab cint df-delta0n wss simpr
+      c1 abid sylibr intss1 eqsstrid simpl df-br sylib adantr sseldd delta0nrel
+      syl jca cvv brrelex2i csform delta0nsf simpld id fveq2d raleqbidv imbi12d
+      wceq albidv oveq12d 3anbi123d rspcv sylc simp2d biidd spcgv ex alrimiv wb
+      mpd delta0nbr a1i mpbird ) CAGUNZCBGUNZHZCABUEIZGUNZUAJZUBJZUCJZUFIZKZDJZ
+      LZXKXLXMUGIZKZXPLZHZXKXLXMUHIZKZXPLZXKXLXMUIIZKZXPLZHZHZUCXKUJMZNZUBYJNZX
+      KUKKZXPLZXKULKZXPLZHZHZXKEJZKZXPLZXKFJZKZXPLZHZXKYSUUBUEIZKZXPLZXKYSUUBUM
+      IZKZXPLZHZOZFSZESZXKVHUOIZYSKZXPLZXKUPUQMZUDJURMZUIIYSUMIUSMZKZXPLZXKUUSU
+      UTUHIYSUEIUTMZKZXPLZHZOZESZUDYJNZVAZUAVBNZCXIKZXPLZOZDSZXHUVODXHUVLUVNXHU
+      VLHZUVNCABUMIZKZXPLZUVQCAKZXPLZCBKZXPLZHZUVNUVTHZUVQUWBUWDUVQGXPUWAUVQGUV
+      LDVCZVDZXPUBUCUDUADFEVEUVQXPUWGLZUWHXPVFUVQUVLUWIXHUVLVGZUVLDVIVJXPUWGVKV
+      SVLZXHUWAGLZUVLXHXFUWLXFXGVMZCAGVNVOVPVQUVQGXPUWCUWKXHUWCGLZUVLXHXGUWNXFX
+      GVGZCBGVNVOVPVQVTUVQBWALZUWBCUUBKZXPLZHZCAUUBUEIZKZXPLZCAUUBUMIZKZXPLZHZO
+      ZFSZUWEUWFOZXHUWPUVLXHXGUWPUWOCBGVRWBVSVPUVQAWALZCYSKZXPLZUWRHZCUUFKZXPLZ
+      CUUIKZXPLZHZOZFSZESZUXHXHUXJUVLXHXFUXJUWMCAGVRWBVSVPUVQCXNKZXPLZCXRKZXPLZ
+      HZCYBKZXPLZCYEKZXPLZHZHZUCCUJMZNZUBUYMNZCUKKZXPLZCULKZXPLZHZHZUYACVHUOIZY
+      SKZXPLZCUVAKZXPLZCUVDKZXPLZHZOZESZUDUYMNZUVQCVBLZUVLVUAUYAVULVAZXHVUMUVLX
+      HVUMACWCMLZXHXFVUMVUOHUWMACWDVSWEVPUWJUVKVUNUACVBXKCWJZYRVUAUUOUYAUVJVULV
+      UPYLUYOYQUYTVUPYKUYNUBYJUYMVUPXKCUJVUPWFZWGZVUPYIUYLUCYJUYMVURVUPYAUYFYHU
+      YKVUPXQUYCXTUYEVUPXOUYBXPXPVUPXKCXNXNVUQVUPXNTPVUPXPTZQVUPXSUYDXPXPVUPXKC
+      XRXRVUQVUPXRTPVUSQRVUPYDUYHYGUYJVUPYCUYGXPXPVUPXKCYBYBVUQVUPYBTPVUSQVUPYF
+      UYIXPXPVUPXKCYEYEVUQVUPYETPVUSQRRWHWHVUPYNUYQYPUYSVUPYMUYPXPXPVUPXKCUKUKV
+      UQVUPUKTPVUSQVUPYOUYRXPXPVUPXKCULULVUQVUPULTPVUSQRRVUPUUNUXTEVUPUUMUXSFVU
+      PUUEUXMUULUXRVUPUUAUXLUUDUWRVUPYTUXKXPXPVUPXKCYSYSVUQVUPYSTZPVUSQVUPUUCUW
+      QXPXPVUPXKCUUBUUBVUQVUPUUBTPVUSQRVUPUUHUXOUUKUXQVUPUUGUXNXPXPVUPXKCUUFUUF
+      VUQVUPUUFTPVUSQVUPUUJUXPXPXPVUPXKCUUIUUIVUQVUPUUITPVUSQRWIWKWKVUPUVIVUKUD
+      YJUYMVURVUPUVHVUJEVUPUURVUDUVGVUIVUPUUQVUCXPXPVUPUUPVUBYSYSVUPXKCVHVHUOVU
+      QVUPVHTWLVUTPVUSQVUPUVCVUFUVFVUHVUPUVBVUEXPXPVUPXKCUVAUVAVUQVUPUVATPVUSQV
+      UPUVEVUGXPXPVUPXKCUVDUVDVUQVUPUVDTPVUSQRWIWKWHWMWNWOWPUXTUXHEAWAYSAWJZUXS
+      UXGFVVAUXMUWSUXRUXFVVAUXLUWBUWRUWRVVAUXKUWAXPXPVVACCYSAVVACTZVVAWFZPVVAXP
+      TZQVVAUWRWQRVVAUXOUXBUXQUXEVVAUXNUXAXPXPVVACCUUFUWTVVBVVAYSAUUBUUBUEVVCVV
+      AUUBTZWLPVVDQVVAUXPUXDXPXPVVACCUUIUXCVVBVVAYSAUUBUUBUMVVCVVEWLPVVDQRWIWKW
+      RWOUXGUXIFBWAUUBBWJZUWSUWEUXFUWFVVFUWBUWBUWRUWDVVFUWBWQVVFUWQUWCXPXPVVFCC
+      UUBBVVFCTZVVFWFZPVVFXPTZQRVVFUXBUVNUXEUVTVVFUXAUVMXPXPVVFCCUWTXIVVGVVFAAU
+      UBBUEVVFATZVVHWLPVVIQVVFUXDUVSXPXPVVFCCUXCUVRVVGVVFAAUUBBUMVVJVVHWLPVVIQR
+      WIWRWOXBWEWSWTXJUVPXAXHUBUCUDXIUACDFEXCXDXE $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n B $.
+    $d n N $.
+    $d p A $.
+    $d p B $.
+    $d p N $.
+    $d q A $.
+    $d q B $.
+    $d q N $.
+    $d r A $.
+    $d r B $.
+    $d r N $.
+    $d t A $.
+    $d t B $.
+    $d t N $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $( The disjunction of two bounded formulas of level ` N ` is one.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nor $p |- ( ( N Delta0n A /\ N Delta0n B ) -> N Delta0n ( A \/n B
+        ) ) $=
+      ( vr vp vq cdelta0n wa co cv cop wcel cfv wral wi opeq12d eleq12d anbi12d
+      wal eqidd vn vx vy vt corn ceqn cnen cltn cnltn csterm ctopn0 cbotn0 cann
+      wbr caddc cc0 cbvar ctbsh caln cexn w3a cn0 cab cint df-delta0n wss simpr
+      c1 abid sylibr intss1 eqsstrid simpl df-br sylib adantr sseldd delta0nrel
+      syl jca cvv brrelex2i csform delta0nsf simpld id fveq2d raleqbidv imbi12d
+      wceq albidv oveq12d 3anbi123d rspcv sylc simp2d biidd spcgv mpd simprd ex
+      alrimiv wb delta0nbr a1i mpbird ) CAGUNZCBGUNZHZCABUEIZGUNZUAJZUBJZUCJZUF
+      IZKZDJZLZXLXMXNUGIZKZXQLZHZXLXMXNUHIZKZXQLZXLXMXNUIIZKZXQLZHZHZUCXLUJMZNZ
+      UBYKNZXLUKKZXQLZXLULKZXQLZHZHZXLEJZKZXQLZXLFJZKZXQLZHZXLYTUUCUMIZKZXQLZXL
+      YTUUCUEIZKZXQLZHZOZFSZESZXLVHUOIZYTKZXQLZXLUPUQMZUDJURMZUIIYTUEIUSMZKZXQL
+      ZXLUUTUVAUHIYTUMIUTMZKZXQLZHZOZESZUDYKNZVAZUAVBNZCXJKZXQLZOZDSZXIUVPDXIUV
+      MUVOXIUVMHZCABUMIZKZXQLZUVOUVRCAKZXQLZCBKZXQLZHZUWAUVOHZUVRUWCUWEUVRGXQUW
+      BUVRGUVMDVCZVDZXQUBUCUDUADFEVEUVRXQUWHLZUWIXQVFUVRUVMUWJXIUVMVGZUVMDVIVJX
+      QUWHVKVSVLZXIUWBGLZUVMXIXGUWMXGXHVMZCAGVNVOVPVQUVRGXQUWDUWLXIUWDGLZUVMXIX
+      HUWOXGXHVGZCBGVNVOVPVQVTUVRBWALZUWCCUUCKZXQLZHZCAUUCUMIZKZXQLZCAUUCUEIZKZ
+      XQLZHZOZFSZUWFUWGOZXIUWQUVMXIXHUWQUWPCBGVRWBVSVPUVRAWALZCYTKZXQLZUWSHZCUU
+      GKZXQLZCUUJKZXQLZHZOZFSZESZUXIXIUXKUVMXIXGUXKUWNCAGVRWBVSVPUVRCXOKZXQLZCX
+      SKZXQLZHZCYCKZXQLZCYFKZXQLZHZHZUCCUJMZNZUBUYNNZCUKKZXQLZCULKZXQLZHZHZUYBC
+      VHUOIZYTKZXQLZCUVBKZXQLZCUVEKZXQLZHZOZESZUDUYNNZUVRCVBLZUVMVUBUYBVUMVAZXI
+      VUNUVMXIVUNACWCMLZXIXGVUNVUPHUWNACWDVSWEVPUWKUVLVUOUACVBXLCWJZYSVUBUUPUYB
+      UVKVUMVUQYMUYPYRVUAVUQYLUYOUBYKUYNVUQXLCUJVUQWFZWGZVUQYJUYMUCYKUYNVUSVUQY
+      BUYGYIUYLVUQXRUYDYAUYFVUQXPUYCXQXQVUQXLCXOXOVURVUQXOTPVUQXQTZQVUQXTUYEXQX
+      QVUQXLCXSXSVURVUQXSTPVUTQRVUQYEUYIYHUYKVUQYDUYHXQXQVUQXLCYCYCVURVUQYCTPVU
+      TQVUQYGUYJXQXQVUQXLCYFYFVURVUQYFTPVUTQRRWHWHVUQYOUYRYQUYTVUQYNUYQXQXQVUQX
+      LCUKUKVURVUQUKTPVUTQVUQYPUYSXQXQVUQXLCULULVURVUQULTPVUTQRRVUQUUOUYAEVUQUU
+      NUXTFVUQUUFUXNUUMUXSVUQUUBUXMUUEUWSVUQUUAUXLXQXQVUQXLCYTYTVURVUQYTTZPVUTQ
+      VUQUUDUWRXQXQVUQXLCUUCUUCVURVUQUUCTPVUTQRVUQUUIUXPUULUXRVUQUUHUXOXQXQVUQX
+      LCUUGUUGVURVUQUUGTPVUTQVUQUUKUXQXQXQVUQXLCUUJUUJVURVUQUUJTPVUTQRWIWKWKVUQ
+      UVJVULUDYKUYNVUSVUQUVIVUKEVUQUUSVUEUVHVUJVUQUURVUDXQXQVUQUUQVUCYTYTVUQXLC
+      VHVHUOVURVUQVHTWLVVAPVUTQVUQUVDVUGUVGVUIVUQUVCVUFXQXQVUQXLCUVBUVBVURVUQUV
+      BTPVUTQVUQUVFVUHXQXQVUQXLCUVEUVEVURVUQUVETPVUTQRWIWKWHWMWNWOWPUYAUXIEAWAY
+      TAWJZUXTUXHFVVBUXNUWTUXSUXGVVBUXMUWCUWSUWSVVBUXLUWBXQXQVVBCCYTAVVBCTZVVBW
+      FZPVVBXQTZQVVBUWSWQRVVBUXPUXCUXRUXFVVBUXOUXBXQXQVVBCCUUGUXAVVCVVBYTAUUCUU
+      CUMVVDVVBUUCTZWLPVVEQVVBUXQUXEXQXQVVBCCUUJUXDVVCVVBYTAUUCUUCUEVVDVVFWLPVV
+      EQRWIWKWRWOUXHUXJFBWAUUCBWJZUWTUWFUXGUWGVVGUWCUWCUWSUWEVVGUWCWQVVGUWRUWDX
+      QXQVVGCCUUCBVVGCTZVVGWFZPVVGXQTZQRVVGUXCUWAUXFUVOVVGUXBUVTXQXQVVGCCUXAUVS
+      VVHVVGAAUUCBUMVVGATZVVIWLPVVJQVVGUXEUVNXQXQVVGCCUXDXJVVHVVGAAUUCBUEVVKVVI
+      WLPVVJQRWIWRWOWSWTXAXBXKUVQXCXIUBUCUDXJUACDFEXDXEXF $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n N $.
+    $d n U $.
+    $d p A $.
+    $d p N $.
+    $d p U $.
+    $d q A $.
+    $d q N $.
+    $d q U $.
+    $d r A $.
+    $d r N $.
+    $d r U $.
+    $d t A $.
+    $d t N $.
+    $d t U $.
+    $d x A $.
+    $d x N $.
+    $d x U $.
+    $d y A $.
+    $d y N $.
+    $d y U $.
+    $( The bounded quantifier rule:  if ` A ` is one of the bounded formulas
+       of level ` N + 1 ` , then "for all ` x ` less than ` U ` , ` A ` " is
+       one of level ` N ` , where the semiterm ` U ` of level ` N ` is moved
+       under the quantifier by ~ df-tbsh .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nbal $p |- ( ( U e. ( STerm ` N ) /\ ( N + 1 ) Delta0n A ) -> N
+        Delta0n ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` U ) ) \/n A ) ) ) $=
+      ( vr vp vt cfv wcel co cdelta0n wa cv cop wral wi opeq12d eleq12d anbi12d
+      wal eqidd vn vx vy vq csterm c1 caddc wbr cc0 cbvar ctbsh cnltn corn caln
+      ceqn cnen cltn ctopn0 cbotn0 cann cexn w3a cn0 cint df-delta0n simpr abid
+      cab sylibr intss1 eqsstrid df-br sylib adantr sseldd delta0nrel brrelex2i
+      wss syl cvv simpl stermdm wceq id fveq2d raleqbidv imbi12d albidv oveq12d
+      3anbi123d rspcv simp3d biidd spcgv mpd simpld ex alrimiv wb delta0nbr a1i
+      sylc mpbird ) BCUEGZHZCUFUGIZAJUHZKZCUIUJGZBUKGZULIZAUMIZUNGZJUHZUALZUBLZ
+      UCLZUOIZMZDLZHZXOXPXQUPIZMZXTHZKZXOXPXQUQIZMZXTHZXOXPXQULIZMZXTHZKZKZUCXO
+      UEGZNZUBYNNZXOURMZXTHZXOUSMZXTHZKZKZXOELZMZXTHZXOUDLZMZXTHZKZXOUUCUUFUTIZ
+      MZXTHZXOUUCUUFUMIZMZXTHZKZOZUDSZESZXOUFUGIZUUCMZXTHZXOXIFLZUKGZULIZUUCUMI
+      ZUNGZMZXTHZXOXIUVDUQIZUUCUTIZVAGZMZXTHZKZOZESZFYNNZVBZUAVCNZCXMMZXTHZOZDS
+      ZXHUWCDXHUVTUWBXHUVTKZUWBCXIXJUQIZAUTIZVAGZMZXTHZUWEXFAMZXTHZUWBUWJKZUWEJ
+      XTUWKUWEJUVTDVHZVDZXTUBUCFUADUDEVEUWEXTUWNHZUWOXTVRUWEUVTUWPXHUVTVFZUVTDV
+      GVIXTUWNVJVSVKXHUWKJHZUVTXHXGUWRXEXGVFZXFAJVLVMVNVOUWEAVTHZXFUUCMZXTHZCXK
+      UUCUMIZUNGZMZXTHZCUWFUUCUTIZVAGZMZXTHZKZOZESZUWLUWMOZXHUWTUVTXHXGUWTUWSXF
+      AJVPVQVSVNUWEXEUXBCUVGMZXTHZCUVLMZXTHZKZOZESZFXDNZUXMXHXEUVTXEXGWAZVNUWEC
+      XRMZXTHZCYBMZXTHZKZCYFMZXTHZCYIMZXTHZKZKZUCXDNZUBXDNZCURMZXTHZCUSMZXTHZKZ
+      KZCUUCMZXTHZCUUFMZXTHZKZCUUJMZXTHZCUUMMZXTHZKZOZUDSZESZUYBUWECVCHZUVTVUBV
+      UOUYBVBZXHVUPUVTXHXEVUPUYCBCWBVSVNUWQUVSVUQUACVCXOCWCZUUBVUBUUSVUOUVRUYBV
+      URYPUYPUUAVUAVURYOUYOUBYNXDVURXOCUEVURWDZWEZVURYMUYNUCYNXDVUTVURYEUYHYLUY
+      MVURYAUYEYDUYGVURXSUYDXTXTVURXOCXRXRVUSVURXRTPVURXTTZQVURYCUYFXTXTVURXOCY
+      BYBVUSVURYBTPVVAQRVURYHUYJYKUYLVURYGUYIXTXTVURXOCYFYFVUSVURYFTPVVAQVURYJU
+      YKXTXTVURXOCYIYIVUSVURYITPVVAQRRWFWFVURYRUYRYTUYTVURYQUYQXTXTVURXOCURURVU
+      SVURURTPVVAQVURYSUYSXTXTVURXOCUSUSVUSVURUSTPVVAQRRVURUURVUNEVURUUQVUMUDVU
+      RUUIVUGUUPVULVURUUEVUDUUHVUFVURUUDVUCXTXTVURXOCUUCUUCVUSVURUUCTZPVVAQVURU
+      UGVUEXTXTVURXOCUUFUUFVUSVURUUFTPVVAQRVURUULVUIUUOVUKVURUUKVUHXTXTVURXOCUU
+      JUUJVUSVURUUJTPVVAQVURUUNVUJXTXTVURXOCUUMUUMVUSVURUUMTPVVAQRWGWHWHVURUVQU
+      YAFYNXDVUTVURUVPUXTEVURUVBUXBUVOUXSVURUVAUXAXTXTVURUUTXFUUCUUCVURXOCUFUFU
+      GVUSVURUFTWIVVBPVVAQVURUVIUXPUVNUXRVURUVHUXOXTXTVURXOCUVGUVGVUSVURUVGTPVV
+      AQVURUVMUXQXTXTVURXOCUVLUVLVUSVURUVLTPVVAQRWGWHWFWJWKXBWLUYAUXMFBXDUVCBWC
+      ZUXTUXLEVVCUXBUXBUXSUXKVVCUXBWMVVCUXPUXFUXRUXJVVCUXOUXEXTXTVVCCCUVGUXDVVC
+      CTZVVCUVFUXCUNVVCUVEXKUUCUUCUMVVCXIXIUVDXJULVVCXITZVVCUVCBUKVVCWDWEZWIVVC
+      UUCTZWIWEPVVCXTTZQVVCUXQUXIXTXTVVCCCUVLUXHVVDVVCUVKUXGVAVVCUVJUWFUUCUUCUT
+      VVCXIXIUVDXJUQVVEVVFWIVVGWIWEPVVHQRWGWHWKXBUXLUXNEAVTUUCAWCZUXBUWLUXKUWMV
+      VIUXAUWKXTXTVVIXFXFUUCAVVIXFTVVIWDZPVVIXTTZQVVIUXFUWBUXJUWJVVIUXEUWAXTXTV
+      VICCUXDXMVVICTZVVIUXCXLUNVVIXKXKUUCAUMVVIXKTVVJWIWEPVVKQVVIUXIUWIXTXTVVIC
+      CUXHUWHVVLVVIUXGUWGVAVVIUWFUWFUUCAUTVVIUWFTVVJWIWEPVVKQRWGWNXBWOWPWQWRXNU
+      WDWSXHUBUCFXMUACDUDEWTXAXC $.
+  $}
+
+  ${
+    $d n p q r t x y $.
+    $d n A $.
+    $d n N $.
+    $d n U $.
+    $d p A $.
+    $d p N $.
+    $d p U $.
+    $d q A $.
+    $d q N $.
+    $d q U $.
+    $d r A $.
+    $d r N $.
+    $d r U $.
+    $d t A $.
+    $d t N $.
+    $d t U $.
+    $d x A $.
+    $d x N $.
+    $d x U $.
+    $d y A $.
+    $d y N $.
+    $d y U $.
+    $( The bounded quantifier rule:  if ` A ` is one of the bounded formulas
+       of level ` N + 1 ` , then "there is ` x ` less than ` U ` such that ` A
+       ` " is one of level ` N ` , where the semiterm ` U ` of level ` N ` is
+       moved under the quantifier by ~ df-tbsh .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nbex $p |- ( ( U e. ( STerm ` N ) /\ ( N + 1 ) Delta0n A ) -> N
+        Delta0n ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` U ) ) /\n A ) ) ) $=
+      ( vr vp vt cfv wcel co cdelta0n wa cv cop wral wi opeq12d eleq12d anbi12d
+      wal eqidd vn vx vy vq csterm c1 caddc wbr cbvar ctbsh cltn cann cexn ceqn
+      cc0 cnen cnltn ctopn0 cbotn0 corn caln w3a cn0 cint df-delta0n simpr abid
+      cab sylibr intss1 eqsstrid df-br sylib adantr sseldd delta0nrel brrelex2i
+      wss syl cvv simpl stermdm wceq id fveq2d raleqbidv imbi12d albidv oveq12d
+      3anbi123d rspcv simp3d biidd spcgv mpd simprd ex alrimiv wb delta0nbr a1i
+      sylc mpbird ) BCUEGZHZCUFUGIZAJUHZKZCUOUIGZBUJGZUKIZAULIZUMGZJUHZUALZUBLZ
+      UCLZUNIZMZDLZHZXOXPXQUPIZMZXTHZKZXOXPXQUKIZMZXTHZXOXPXQUQIZMZXTHZKZKZUCXO
+      UEGZNZUBYNNZXOURMZXTHZXOUSMZXTHZKZKZXOELZMZXTHZXOUDLZMZXTHZKZXOUUCUUFULIZ
+      MZXTHZXOUUCUUFUTIZMZXTHZKZOZUDSZESZXOUFUGIZUUCMZXTHZXOXIFLZUJGZUQIZUUCUTI
+      ZVAGZMZXTHZXOXIUVDUKIZUUCULIZUMGZMZXTHZKZOZESZFYNNZVBZUAVCNZCXMMZXTHZOZDS
+      ZXHUWCDXHUVTUWBXHUVTKZCXIXJUQIZAUTIZVAGZMZXTHZUWBUWEXFAMZXTHZUWJUWBKZUWEJ
+      XTUWKUWEJUVTDVHZVDZXTUBUCFUADUDEVEUWEXTUWNHZUWOXTVRUWEUVTUWPXHUVTVFZUVTDV
+      GVIXTUWNVJVSVKXHUWKJHZUVTXHXGUWRXEXGVFZXFAJVLVMVNVOUWEAVTHZXFUUCMZXTHZCUW
+      FUUCUTIZVAGZMZXTHZCXKUUCULIZUMGZMZXTHZKZOZESZUWLUWMOZXHUWTUVTXHXGUWTUWSXF
+      AJVPVQVSVNUWEXEUXBCUVGMZXTHZCUVLMZXTHZKZOZESZFXDNZUXMXHXEUVTXEXGWAZVNUWEC
+      XRMZXTHZCYBMZXTHZKZCYFMZXTHZCYIMZXTHZKZKZUCXDNZUBXDNZCURMZXTHZCUSMZXTHZKZ
+      KZCUUCMZXTHZCUUFMZXTHZKZCUUJMZXTHZCUUMMZXTHZKZOZUDSZESZUYBUWECVCHZUVTVUBV
+      UOUYBVBZXHVUPUVTXHXEVUPUYCBCWBVSVNUWQUVSVUQUACVCXOCWCZUUBVUBUUSVUOUVRUYBV
+      URYPUYPUUAVUAVURYOUYOUBYNXDVURXOCUEVURWDZWEZVURYMUYNUCYNXDVUTVURYEUYHYLUY
+      MVURYAUYEYDUYGVURXSUYDXTXTVURXOCXRXRVUSVURXRTPVURXTTZQVURYCUYFXTXTVURXOCY
+      BYBVUSVURYBTPVVAQRVURYHUYJYKUYLVURYGUYIXTXTVURXOCYFYFVUSVURYFTPVVAQVURYJU
+      YKXTXTVURXOCYIYIVUSVURYITPVVAQRRWFWFVURYRUYRYTUYTVURYQUYQXTXTVURXOCURURVU
+      SVURURTPVVAQVURYSUYSXTXTVURXOCUSUSVUSVURUSTPVVAQRRVURUURVUNEVURUUQVUMUDVU
+      RUUIVUGUUPVULVURUUEVUDUUHVUFVURUUDVUCXTXTVURXOCUUCUUCVUSVURUUCTZPVVAQVURU
+      UGVUEXTXTVURXOCUUFUUFVUSVURUUFTPVVAQRVURUULVUIUUOVUKVURUUKVUHXTXTVURXOCUU
+      JUUJVUSVURUUJTPVVAQVURUUNVUJXTXTVURXOCUUMUUMVUSVURUUMTPVVAQRWGWHWHVURUVQU
+      YAFYNXDVUTVURUVPUXTEVURUVBUXBUVOUXSVURUVAUXAXTXTVURUUTXFUUCUUCVURXOCUFUFU
+      GVUSVURUFTWIVVBPVVAQVURUVIUXPUVNUXRVURUVHUXOXTXTVURXOCUVGUVGVUSVURUVGTPVV
+      AQVURUVMUXQXTXTVURXOCUVLUVLVUSVURUVLTPVVAQRWGWHWFWJWKXBWLUYAUXMFBXDUVCBWC
+      ZUXTUXLEVVCUXBUXBUXSUXKVVCUXBWMVVCUXPUXFUXRUXJVVCUXOUXEXTXTVVCCCUVGUXDVVC
+      CTZVVCUVFUXCVAVVCUVEUWFUUCUUCUTVVCXIXIUVDXJUQVVCXITZVVCUVCBUJVVCWDWEZWIVV
+      CUUCTZWIWEPVVCXTTZQVVCUXQUXIXTXTVVCCCUVLUXHVVDVVCUVKUXGUMVVCUVJXKUUCUUCUL
+      VVCXIXIUVDXJUKVVEVVFWIVVGWIWEPVVHQRWGWHWKXBUXLUXNEAVTUUCAWCZUXBUWLUXKUWMV
+      VIUXAUWKXTXTVVIXFXFUUCAVVIXFTVVIWDZPVVIXTTZQVVIUXFUWJUXJUWBVVIUXEUWIXTXTV
+      VICCUXDUWHVVICTZVVIUXCUWGVAVVIUWFUWFUUCAUTVVIUWFTVVJWIWEPVVKQVVIUXIUWAXTX
+      TVVICCUXHXMVVLVVIUXGXLUMVVIXKXKUUCAULVVIXKTVVJWIWEPVVKQRWGWNXBWOWPWQWRXNU
+      WDWSXHUBUCFXMUACDUDEWTXAXC $.
+  $}
+
+  ${
+    $d n p q t x y $.
+    $d n R $.
+    $d p R $.
+    $d q R $.
+    $d t R $.
+    $d x R $.
+    $d y R $.
+    $( Rule induction for the bounded formulas, the level zero of the
+       arithmetical hierarchy of the Foundation library for Lean, in the form
+       used in practice:  if the pairs of the relation that are in ` R ` are
+       closed under the rules, then the relation is included in ` R ` .  The
+       premises of each rule may be assumed in the relation.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0nind2 $p |- ( A. n e. NN0 ( ( A. x e. ( STerm ` n ) A. y e. (
+        STerm ` n ) ( ( <. n , ( x =n y ) >. e. ( R i^i Delta0n ) /\ <. n , ( x
+        =/=n y ) >. e. ( R i^i Delta0n ) ) /\ ( <. n , ( x <n y ) >. e. ( R i^i
+        Delta0n ) /\ <. n , ( x -.<n y ) >. e. ( R i^i Delta0n ) ) ) /\ ( <. n
+        , T.n >. e. ( R i^i Delta0n ) /\ <. n , F.n >. e. ( R i^i Delta0n ) ) )
+        /\ A. p A. q ( ( <. n , p >. e. ( R i^i Delta0n ) /\ <. n , q >. e. ( R
+        i^i Delta0n ) ) -> ( <. n , ( p /\n q ) >. e. ( R i^i Delta0n ) /\ <. n
+        , ( p \/n q ) >. e. ( R i^i Delta0n ) ) ) /\ A. t e. ( STerm ` n ) A. p
+        ( <. ( n + 1 ) , p >. e. ( R i^i Delta0n ) -> ( <. n , ( A.n ` ( ( (
+        BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p ) ) >. e. ( R i^i Delta0n ) /\ <.
+        n , ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. ( R i^i
+        Delta0n ) ) ) ) -> Delta0n C_ R ) $=
+      ( cv co cop cdelta0n wcel wa cltn cnltn cfv wral cann corn wal cin csterm
+      ceqn cnen ctopn0 cbotn0 wi c1 caddc cc0 cbvar ctbsh caln cexn w3a cn0 cvv
+      wss delta0nex inex2 delta0nind mpan inss1 sstrdi ) EHZAHZBHZUCIJDKUAZLVEV
+      FVGUDIJVHLMVEVFVGNIJVHLVEVFVGOIJVHLMMBVEUBPZQAVIQVEUEJVHLVEUFJVHLMMVEGHZJ
+      VHLVEFHZJVHLMVEVJVKRIJVHLVEVJVKSIJVHLMUGFTGTVEUHUIIVJJVHLVEUJUKPZCHULPZOI
+      VJSIUMPJVHLVEVLVMNIVJRIUNPJVHLMUGGTCVIQUOEUPQZKVHDVHUQLVNKVHURKDUSUTABCVH
+      EUQFGVAVBDKVCVD $.
+  $}
+
+  ${
+    $d n p q r t $.
+    $d n R $.
+    $d n V $.
+    $d p R $.
+    $d p V $.
+    $d q R $.
+    $d q V $.
+    $d r R $.
+    $d r V $.
+    $d t R $.
+    $d t V $.
+    $( Rule induction for the Sigma-1 formulas, the level one of the
+       arithmetical hierarchy of the Foundation library for Lean:  every set
+       that satisfies the closure condition of ~ df-sigma1n includes the
+       relation.  See ~ sigma1nind2 for the form that may assume the premises
+       in the relation and needs no set hypothesis.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1nind $p |- ( ( R e. V /\ A. n e. NN0 ( ( A. p ( n Delta0n p -> <.
+        n , p >. e. R ) /\ A. p ( <. ( n + 1 ) , p >. e. R -> <. n , ( E.n ` p
+        ) >. e. R ) ) /\ A. p A. q ( ( <. n , p >. e. R /\ <. n , q >. e. R )
+        -> ( <. n , ( p /\n q ) >. e. R /\ <. n , ( p \/n q ) >. e. R ) ) /\ A.
+        t e. ( STerm ` n ) A. p ( <. ( n + 1 ) , p >. e. R -> ( <. n , ( A.n `
+        ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p ) ) >. e. R /\ <. n , ( E.n
+        ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. R ) ) ) ) ->
+        Sigma1n C_ R ) $=
+      ( vr wcel cv cop wi wal co cfv wa wral eqidd eleq12d imbi12d albidv caddc
+      cdelta0n wbr c1 cexn cann corn cc0 cbvar ctbsh cnltn caln cltn csterm w3a
+      cn0 csigma1n cab cint df-sigma1n wss wceq biidd anbi12d ralbidv 3anbi123d
+      id elabg biimpar intss1 syl eqsstrid ) BDHZCIZFIZUBUCZVNVOJZBHZKZFLZVNUDU
+      AMVOJZBHZVNVOUENJZBHZKZFLZOZVRVNEIZJZBHZOZVNVOWHUFMJZBHZVNVOWHUGMJZBHZOZK
+      ZELZFLZWBVNUHUINZAIUJNZUKMVOUGMULNJZBHZVNWTXAUMMVOUFMUENJZBHZOZKZFLZAVNUN
+      NZPZUOZCUPPZOZUQVPVQGIZHZKZFLZWAXNHZWCXNHZKZFLZOZXOWIXNHZOZWLXNHZWNXNHZOZ
+      KZELZFLZXRXBXNHZXDXNHZOZKZFLZAXIPZUOZCUPPZGURZUSZBACGEFUTXMBYSHZYTBVAVMUU
+      AXLYRXLGBDXNBVBZYQXKCUPUUBYBWGYJWSYPXJUUBXQVTYAWFUUBXPVSFUUBVPVPXOVRUUBVP
+      VCUUBVQVQXNBUUBVQQUUBVGZRZSTUUBXTWEFUUBXRWBXSWDUUBWAWAXNBUUBWAQUUCRZUUBWC
+      WCXNBUUBWCQUUCRSTVDUUBYIWRFUUBYHWQEUUBYDWKYGWPUUBXOVRYCWJUUDUUBWIWIXNBUUB
+      WIQUUCRVDUUBYEWMYFWOUUBWLWLXNBUUBWLQUUCRUUBWNWNXNBUUBWNQUUCRVDSTTUUBYOXHA
+      XIUUBYNXGFUUBXRWBYMXFUUEUUBYKXCYLXEUUBXBXBXNBUUBXBQUUCRUUBXDXDXNBUUBXDQUU
+      CRVDSTVEVFVEVHVIBYSVJVKVL $.
+  $}
+
+  ${
+    $d n p q r t $.
+    $d n A $.
+    $d n N $.
+    $d p A $.
+    $d p N $.
+    $d q A $.
+    $d q N $.
+    $d r A $.
+    $d r N $.
+    $d t A $.
+    $d t N $.
+    $( Unfolding of ~ df-sigma1n :  ` N ` and ` A ` are related exactly when
+       their pair is in every class closed under the rules.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1nbr $p |- ( N Sigma1n A <-> A. r ( A. n e. NN0 ( ( A. p ( n
+        Delta0n p -> <. n , p >. e. r ) /\ A. p ( <. ( n + 1 ) , p >. e. r ->
+        <. n , ( E.n ` p ) >. e. r ) ) /\ A. p A. q ( ( <. n , p >. e. r /\ <.
+        n , q >. e. r ) -> ( <. n , ( p /\n q ) >. e. r /\ <. n , ( p \/n q )
+        >. e. r ) ) /\ A. t e. ( STerm ` n ) A. p ( <. ( n + 1 ) , p >. e. r ->
+        ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p ) ) >. e. r
+        /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. r
+        ) ) ) -> <. N , A >. e. r ) ) $=
+      ( csigma1n wbr cop wcel cv wi wal co cexn cfv wa cann corn cdelta0n caddc
+      cc0 cbvar ctbsh cnltn caln cltn csterm wral w3a cn0 cint df-br df-sigma1n
+      c1 cab eleq2i opex elintab 3bitri ) DBHIDBJZHKVBCLZGLZUAIVCVDJELZKZMGNVCU
+      PUBOVDJVEKZVCVDPQJVEKMGNRVFVCFLZJVEKRVCVDVHSOJVEKVCVDVHTOJVEKRMFNGNVGVCUC
+      UDQZALUEQZUFOVDTOUGQJVEKVCVIVJUHOVDSOPQJVEKRMGNAVCUIQUJUKCULUJZEUQUMZKVKV
+      BVEKMENDBHUNHVLVBACEFGUOURVKEVBDBUSUTVA $.
+  $}
+
+  ${
+    $d f m n p q t $.
+    $( The class of pairs of a level and a semiformula of that level
+       satisfies the closure condition of ~ df-sigma1n .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1nxcl $p |- A. n e. NN0 ( ( A. p ( n Delta0n p -> <. n , p >. e. {
+        <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) } ) /\ A. p ( <. ( n +
+        1 ) , p >. e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) } ->
+        <. n , ( E.n ` p ) >. e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m
+        ) ) } ) ) /\ A. p A. q ( ( <. n , p >. e. { <. m , f >. | ( m e. NN0 /\
+        f e. ( SForm ` m ) ) } /\ <. n , q >. e. { <. m , f >. | ( m e. NN0 /\
+        f e. ( SForm ` m ) ) } ) -> ( <. n , ( p /\n q ) >. e. { <. m , f >. |
+        ( m e. NN0 /\ f e. ( SForm ` m ) ) } /\ <. n , ( p \/n q ) >. e. { <. m
+        , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) } ) ) /\ A. t e. ( STerm `
+        n ) A. p ( <. ( n + 1 ) , p >. e. { <. m , f >. | ( m e. NN0 /\ f e. (
+        SForm ` m ) ) } -> ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t )
+        ) \/n p ) ) >. e. { <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) }
+        /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. {
+        <. m , f >. | ( m e. NN0 /\ f e. ( SForm ` m ) ) } ) ) ) $=
+      ( cv cop cn0 wcel cfv wa co delta0nxel sylibr sseldd mpbird jca syl3anc
+      wb cdelta0n wbr csform copab wi c1 caddc cexn cann corn cbvar ctbsh cnltn
+      wal cc0 caln cltn csterm wral w3a simpr delta0nsf syl ex alrimiv id sylib
+      adantr simprd wss sformss a1i sformexn syl2anc simpld sforman sformor clt
+      alrimivv nn0p1gt0 0nn0 stermoptbshcl stermelnn0 sformnlt sformaln sformlt
+      stermbvar ralrimiva 3jca rgen ) DGZFGZUAUBZWKWLHCGZIJBGWNUCKJLCBUDZJZUEZF
+      UNZWKUFUGMZWLHWOJZWKWLUHKZHWOJZUEZFUNZLZWPWKEGZHWOJZLZWKWLXFUIMZHWOJZWKWL
+      XFUJMZHWOJZLZUEZEUNFUNZWTWKUOUKKZAGZULKZUMMZWLUJMZUPKZHWOJZWKXPXRUQMZWLUI
+      MZUHKZHWOJZLZUEZFUNZAWKURKZUSZUTDIWKIJZXEXOYKYLWRXDYLWQFYLWMWPYLWMLZYLWLW
+      KUCKZJZLZWPYMWMYPYLWMVAWLWKVBVCWLBCWKNZOVDVEYLXCFYLWTXBYLWTLZYLXAYNJZLXBY
+      RYLYSYLYLWTYLVFZVHZYRYSWLWSUCKZJZYRWSIJZUUCYRWTUUDUUCLZYLWTVAWLBCWSNZVGVI
+      ZYRYLWLIJZYSUUCTUUAYRUUBIWLUUBIVJZYRWSVKZVLUUGPWLWKVMVNQRXABCWKNOVDVERYLX
+      NFEYLXHXMYLXHLZXJXLUUKYLXIYNJZLXJUUKYLUULYLYLXHYTVHZUUKUULYOXFYNJZLZUUKYO
+      UUNUUKYLYOUUKWPYPUUKWPXGYLXHVAZVOYQVGVIZUUKYLUUNUUKXGYLUUNLUUKWPXGUUPVIXF
+      BCWKNVGVIZRZUUKYLUUHXFIJZUULUUOTUUMUUKYNIWLYNIVJUUKWKVKVLZUUQPZUUKYNIXFUV
+      AUURPZWLXFWKVPSQRXIBCWKNOUUKYLXKYNJZLXLUUKYLUVDUUMUUKUVDUUOUUSUUKYLUUHUUT
+      UVDUUOTUUMUVBUVCWLXFWKVQSQRXKBCWKNORVDVSYLYIAYJYLXQYJJZLZYHFUVFWTYGUVFWTL
+      ZYBYFUVGYLYAYNJZLYBUVGYLUVHUVFYLWTYLYLUVEYTVHVHZUVGUVHXTUUBJZUVGUVJXSUUBJ
+      ZUUCLZUVGUVKUUCUVGUVKXPWSURKZJZXRUVMJZLZUVGUVNUVOUVGUVNUOWSVRUBZUVGYLUVQU
+      VIWKVTVCUVGUUDUOIJZUVNUVQTUVGUUDUUCUVGWTUUEUVFWTVAUUFVGZVOZUVRUVGWAVLUOWS
+      WGVNQZUVGUVEUVOUVFUVEWTYLUVEVAVHXQWKWBVCZRZUVGUUDXPIJZXRIJZUVKUVPTUVTUVGU
+      VNUWDUWAXPWSWCVCZUVGUVOUWEUWBXRWSWCVCZXPXRWSWDSQZUVGUUDUUCUVSVIZRUVGUUDXS
+      IJUUHUVJUVLTUVTUVGUUBIXSUUIUVGUUJVLZUWHPUVGUUBIWLUWJUWIPZXSWLWSVQSQZUVGYL
+      XTIJUVHUVJTUVIUVGUUBIXTUWJUWLPXTWKWEVNQRYABCWKNOUVGYLYEYNJZLYFUVGYLUWMUVI
+      UVGUWMYDUUBJZUVGUWNYCUUBJZUUCLZUVGUWOUUCUVGUWOUVPUWCUVGUUDUWDUWEUWOUVPTUV
+      TUWFUWGXPXRWSWFSQZUWIRUVGUUDYCIJUUHUWNUWPTUVTUVGUUBIYCUWJUWQPUWKYCWLWSVPS
+      QZUVGYLYDIJUWMUWNTUVIUVGUUBIYDUWJUWRPYDWKVMVNQRYEBCWKNORVDVEWHWIWJ $.
+  $}
+
+  ${
+    $d f m n p q t $.
+    $( Every pair in the relation of Sigma-1 formulas, the level one of the
+       arithmetical hierarchy of the Foundation library for Lean is a level
+       with a semiformula of that level.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1nss $p |- Sigma1n C_ { <. m , f >. | ( m e. NN0 /\ f e. ( SForm `
+        m ) ) } $=
+      ( vn vp vq vt cv cn0 wcel cfv wa cvv cop wi wal co cexn cann corn wral c1
+      csform copab cdelta0n wbr caddc cc0 cbvar ctbsh caln cltn csterm csigma1n
+      cnltn w3a wss cxp nn0ex xpex delta0nxss ssexi sigma1nxcl sigma1nind mp2an
+      ) BGZHIAGVEUBJIKBAUCZLICGZDGZUDUEVGVHMVFIZNDOVGUAUFPVHMVFIZVGVHQJMVFINDOK
+      VIVGEGZMVFIKVGVHVKRPMVFIVGVHVKSPMVFIKNEODOVJVGUGUHJZFGUIJZUNPVHSPUJJMVFIV
+      GVLVMUKPVHRPQJMVFIKNDOFVGULJTUOCHTUMVFUPVFHHUQHHURURUSABUTVAFABCEDVBFVFCL
+      EDVCVD $.
+  $}
+
+  ${
+    $d f m $.
+    $( The relation of Sigma-1 formulas, the level one of the arithmetical
+       hierarchy of the Foundation library for Lean is a set.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1nex $p |- Sigma1n e. _V $=
+      ( vm vf csigma1n cv cn0 wcel csform cfv copab nn0ex xpex delta0nxss ssexi
+      wa cxp sigma1nss ) CADZEFBDQGHFNABIZREEOEEJJKBALMBAPM $.
+  $}
+
+  ${
+    $d f m $.
+    $( The class of Sigma-1 formulas, the level one of the arithmetical
+       hierarchy of the Foundation library for Lean is a relation.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1nrel $p |- Rel Sigma1n $=
+      ( vm vf csigma1n cv cn0 wcel csform cfv wa copab wrel sigma1nss relopabiv
+      wss eqid relss mp2 ) CADZEFBDRGHFIZABJZNTKCKBALSABTTOMCTPQ $.
+  $}
+
+  ${
+    $d f m $.
+    $d f A $.
+    $d f N $.
+    $d m A $.
+    $d m N $.
+    $( The relation of Sigma-1 formulas, the level one of the arithmetical
+       hierarchy of the Foundation library for Lean relates a nonnegative
+       integer ` N ` only to semiformulas of level ` N ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1nsf $p |- ( N Sigma1n A -> ( N e. NN0 /\ A e. ( SForm ` N ) ) )
+        $=
+      ( vm vf csigma1n wbr cop cv cn0 csform cfv wa copab df-br sigma1nss sseli
+      wcel sylbi delta0nxel sylib ) BAEFZBAGZCHZIQDHUCJKQLCDMZQZBIQABJKQLUAUBEQ
+      UEBAENEUDUBDCOPRADCBST $.
+  $}
+
+  ${
+    $d n p q r t $.
+    $d n A $.
+    $d n N $.
+    $d p A $.
+    $d p N $.
+    $d q A $.
+    $d q N $.
+    $d r A $.
+    $d r N $.
+    $d t A $.
+    $d t N $.
+    $( Every bounded formula is a Sigma-1 formula.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1nd0 $p |- ( N Delta0n A -> N Sigma1n A ) $=
+      ( vp vq vt cdelta0n cv cop wcel wi wal c1 co cfv wa eqidd opeq12d eleq12d
+      imbi12d albidv vn wbr csigma1n caddc cexn cann corn cc0 cbvar ctbsh cnltn
+      vr caln cltn csterm w3a cn0 id adantr cvv delta0nrel brrelex2i syl csform
+      wral delta0nsf simpld simpr wceq breq12d oveq12d anbi12d fveq2d raleqbidv
+      3anbi123d rspcv sylc simp1d spcgv mpd ex alrimiv wb sigma1nbr a1i mpbird
+      ) BAFUBZBAUCUBZUAGZCGZFUBZWIWJHZULGZIZJZCKZWILUDMZWJHZWMIZWIWJUENZHZWMIZJ
+      ZCKZOZWNWIDGZHZWMIZOZWIWJXFUFMZHZWMIZWIWJXFUGMZHZWMIZOZJZDKZCKZWSWIUHUINZ
+      EGUJNZUKMWJUGMUMNZHZWMIZWIXTYAUNMWJUFMUENZHZWMIZOZJZCKZEWIUONZVEZUPZUAUQV
+      EZBAHZWMIZJZULKZWGYQULWGYNYPWGYNOZWGYPWGWGYNWGURZUSYSAUTIZBWJFUBZBWJHZWMI
+      ZJZCKZWGYPJZWGUUAYNWGWGUUAYTBAFVAVBVCUSYSUUFBLUDMZWJHZWMIZBWTHZWMIZJZCKZY
+      SUUFUUNOZUUDBXFHZWMIZOZBXJHZWMIZBXMHZWMIZOZJZDKZCKZUUJBYBHZWMIZBYEHZWMIZO
+      ZJZCKZEBUONZVEZYSBUQIZYNUUOUVFUVOUPZWGUVPYNWGUVPABVDNIZWGWGUVPUVROYTABVFV
+      CVGUSWGYNVHYMUVQUABUQWIBVIZXEUUOXSUVFYLUVOUVSWPUUFXDUUNUVSWOUUECUVSWKUUBW
+      NUUDUVSWIBWJWJFUVSURZUVSWJPZVJUVSWLUUCWMWMUVSWIBWJWJUVTUWAQUVSWMPZRZSTUVS
+      XCUUMCUVSWSUUJXBUULUVSWRUUIWMWMUVSWQUUHWJWJUVSWIBLLUDUVTUVSLPVKUWAQUWBRZU
+      VSXAUUKWMWMUVSWIBWTWTUVTUVSWTPQUWBRSTVLUVSXRUVECUVSXQUVDDUVSXIUURXPUVCUVS
+      WNUUDXHUUQUWCUVSXGUUPWMWMUVSWIBXFXFUVTUVSXFPQUWBRVLUVSXLUUTXOUVBUVSXKUUSW
+      MWMUVSWIBXJXJUVTUVSXJPQUWBRUVSXNUVAWMWMUVSWIBXMXMUVTUVSXMPQUWBRVLSTTUVSYJ
+      UVMEYKUVNUVSWIBUOUVTVMUVSYIUVLCUVSWSUUJYHUVKUWDUVSYDUVHYGUVJUVSYCUVGWMWMU
+      VSWIBYBYBUVTUVSYBPQUWBRUVSYFUVIWMWMUVSWIBYEYEUVTUVSYEPQUWBRVLSTVNVOVPVQVR
+      VGUUEUUGCAUTWJAVIZUUBWGUUDYPUWEBBWJAFUWEBPZUWEURZVJUWEUUCYOWMWMUWEBBWJAUW
+      FUWGQUWEWMPRSVSVQVTWAWBWHYRWCWGEAUABULDCWDWEWF $.
+  $}
+
+  ${
+    $d n p q r t $.
+    $d n A $.
+    $d n N $.
+    $d p A $.
+    $d p N $.
+    $d q A $.
+    $d q N $.
+    $d r A $.
+    $d r N $.
+    $d t A $.
+    $d t N $.
+    $( The Sigma-1 formulas are closed under the unbounded existential
+       quantifier.  The hypothesis ` N e. NN0 ` is needed because ` N + 1 ` may
+       be a nonnegative integer when ` N ` is not.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1nexn $p |- ( ( N e. NN0 /\ ( N + 1 ) Sigma1n A ) -> N Sigma1n (
+        E.n ` A ) ) $=
+      ( vn vp vr vq vt wcel c1 co csigma1n wa cfv cv cop wi wal opeq12d eleq12d
+      eqidd cn0 caddc wbr cexn cdelta0n cann corn cbvar ctbsh cnltn caln csterm
+      cc0 cltn wral w3a cab cint df-sigma1n wss abid sylibr intss1 syl eqsstrid
+      simpr df-br sylib adantr sseldd cvv sigma1nrel brrelex2i simpl id breq12d
+      wceq imbi12d albidv oveq12d anbi12d fveq2d raleqbidv 3anbi123d rspcv sylc
+      simp1d simprd spcgv mpd ex alrimiv wb sigma1nbr a1i mpbird ) BUAHZBIUBJZA
+      KUCZLZBAUDMZKUCZCNZDNZUEUCZXCXDOZENZHZPZDQZXCIUBJZXDOZXGHZXCXDUDMZOZXGHZP
+      ZDQZLZXHXCFNZOZXGHZLZXCXDXTUFJZOZXGHZXCXDXTUGJZOZXGHZLZPZFQZDQZXMXCUMUHMZ
+      GNUIMZUJJXDUGJUKMZOZXGHZXCYNYOUNJXDUFJUDMZOZXGHZLZPZDQZGXCULMZUOZUPZCUAUO
+      ZBXAOZXGHZPZEQZWTUUKEWTUUHUUJWTUUHLZWRAOZXGHZUUJUUMKXGUUNUUMKUUHEUQZURZXG
+      GCEFDUSUUMXGUUPHZUUQXGUTUUMUUHUURWTUUHVFZUUHEVAVBXGUUPVCVDVEWTUUNKHZUUHWT
+      WSUUTWQWSVFZWRAKVGVHVIVJUUMAVKHZWRXDOZXGHZBXNOZXGHZPZDQZUUOUUJPZWTUVBUUHW
+      TWSUVBUVAWRAKVLVMVDVIUUMBXDUEUCZBXDOZXGHZPZDQZUVHUUMUVNUVHLZUVLBXTOZXGHZL
+      ZBYDOZXGHZBYGOZXGHZLZPZFQZDQZUVDBYPOZXGHZBYSOZXGHZLZPZDQZGBULMZUOZUUMWQUU
+      HUVOUWFUWOUPZWTWQUUHWQWSVNVIUUSUUGUWPCBUAXCBVQZXSUVOYMUWFUUFUWOUWQXJUVNXR
+      UVHUWQXIUVMDUWQXEUVJXHUVLUWQXCBXDXDUEUWQVOZUWQXDTZVPUWQXFUVKXGXGUWQXCBXDX
+      DUWRUWSRUWQXGTZSZVRVSUWQXQUVGDUWQXMUVDXPUVFUWQXLUVCXGXGUWQXKWRXDXDUWQXCBI
+      IUBUWRUWQITVTUWSRUWTSZUWQXOUVEXGXGUWQXCBXNXNUWRUWQXNTRUWTSVRVSWAUWQYLUWED
+      UWQYKUWDFUWQYCUVRYJUWCUWQXHUVLYBUVQUXAUWQYAUVPXGXGUWQXCBXTXTUWRUWQXTTRUWT
+      SWAUWQYFUVTYIUWBUWQYEUVSXGXGUWQXCBYDYDUWRUWQYDTRUWTSUWQYHUWAXGXGUWQXCBYGY
+      GUWRUWQYGTRUWTSWAVRVSVSUWQUUDUWMGUUEUWNUWQXCBULUWRWBUWQUUCUWLDUWQXMUVDUUB
+      UWKUXBUWQYRUWHUUAUWJUWQYQUWGXGXGUWQXCBYPYPUWRUWQYPTRUWTSUWQYTUWIXGXGUWQXC
+      BYSYSUWRUWQYSTRUWTSWAVRVSWCWDWEWFWGWHUVGUVIDAVKXDAVQZUVDUUOUVFUUJUXCUVCUU
+      NXGXGUXCWRWRXDAUXCWRTUXCVOZRUXCXGTZSUXCUVEUUIXGXGUXCBBXNXAUXCBTUXCXDAUDUX
+      DWBRUXESVRWIWFWJWKWLXBUULWMWTGXACBEFDWNWOWP $.
+  $}
+
+  ${
+    $d n p q r t $.
+    $d n A $.
+    $d n B $.
+    $d n N $.
+    $d p A $.
+    $d p B $.
+    $d p N $.
+    $d q A $.
+    $d q B $.
+    $d q N $.
+    $d r A $.
+    $d r B $.
+    $d r N $.
+    $d t A $.
+    $d t B $.
+    $d t N $.
+    $( The conjunction of two Sigma-1 formulas of level ` N ` is one.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1nan $p |- ( ( N Sigma1n A /\ N Sigma1n B ) -> N Sigma1n ( A /\n B
+        ) ) $=
+      ( vp vr vq vt csigma1n wa cann co cop wcel wi wal opeq12d eleq12d anbi12d
+      cfv eqidd vn wbr cv cdelta0n c1 caddc cexn corn cc0 cbvar ctbsh caln cltn
+      cnltn csterm wral w3a cn0 cab cint df-sigma1n wss simpr sylibr intss1 syl
+      abid eqsstrid simpl df-br sylib adantr sseldd sigma1nrel brrelex2i csform
+      jca cvv sigma1nsf simpld wceq id breq12d imbi12d albidv oveq12d raleqbidv
+      fveq2d 3anbi123d rspcv simp2d biidd spcgv mpd ex alrimiv wb sigma1nbr a1i
+      sylc mpbird ) CAHUBZCBHUBZIZCABJKZHUBZUAUCZDUCZUDUBZXGXHLZEUCZMZNZDOZXGUE
+      UFKZXHLZXKMZXGXHUGSZLZXKMZNZDOZIZXLXGFUCZLZXKMZIZXGXHYDJKZLZXKMZXGXHYDUHK
+      ZLZXKMZIZNZFOZDOZXQXGUIUJSZGUCUKSZUNKXHUHKULSZLZXKMZXGYRYSUMKXHJKUGSZLZXK
+      MZIZNZDOZGXGUOSZUPZUQZUAURUPZCXELZXKMZNZEOZXDUUOEXDUULUUNXDUULIZUUNCABUHK
+      ZLZXKMZUUQCALZXKMZCBLZXKMZIZUUNUUTIZUUQUVBUVDUUQHXKUVAUUQHUULEUSZUTZXKGUA
+      EFDVAUUQXKUVGMZUVHXKVBUUQUULUVIXDUULVCZUULEVGVDXKUVGVEVFVHZXDUVAHMZUULXDX
+      BUVLXBXCVIZCAHVJVKVLVMUUQHXKUVCUVKXDUVCHMZUULXDXCUVNXBXCVCZCBHVJVKVLVMVQU
+      UQBVRMZUVBCYDLZXKMZIZCAYDJKZLZXKMZCAYDUHKZLZXKMZIZNZFOZUVEUVFNZXDUVPUULXD
+      XCUVPUVOCBHVNVOVFVLUUQAVRMZCXHLZXKMZUVRIZCYHLZXKMZCYKLZXKMZIZNZFOZDOZUWHX
+      DUWJUULXDXBUWJUVMCAHVNVOVFVLUUQCXHUDUBZUWLNZDOZCUEUFKZXHLZXKMZCXRLZXKMZNZ
+      DOZIZUXAUXGCYTLZXKMZCUUCLZXKMZIZNZDOZGCUOSZUPZUUQCURMZUULUXLUXAUYAUQZXDUY
+      BUULXDUYBACVPSMZXDXBUYBUYDIUVMACVSVFVTVLUVJUUKUYCUACURXGCWAZYCUXLYQUXAUUJ
+      UYAUYEXNUXDYBUXKUYEXMUXCDUYEXIUXBXLUWLUYEXGCXHXHUDUYEWBZUYEXHTZWCUYEXJUWK
+      XKXKUYEXGCXHXHUYFUYGPUYEXKTZQZWDWEUYEYAUXJDUYEXQUXGXTUXIUYEXPUXFXKXKUYEXO
+      UXEXHXHUYEXGCUEUEUFUYFUYEUETWFUYGPUYHQZUYEXSUXHXKXKUYEXGCXRXRUYFUYEXRTPUY
+      HQWDWERUYEYPUWTDUYEYOUWSFUYEYGUWMYNUWRUYEXLUWLYFUVRUYIUYEYEUVQXKXKUYEXGCY
+      DYDUYFUYEYDTPUYHQRUYEYJUWOYMUWQUYEYIUWNXKXKUYEXGCYHYHUYFUYEYHTPUYHQUYEYLU
+      WPXKXKUYEXGCYKYKUYFUYEYKTPUYHQRWDWEWEUYEUUHUXSGUUIUXTUYEXGCUOUYFWHUYEUUGU
+      XRDUYEXQUXGUUFUXQUYJUYEUUBUXNUUEUXPUYEUUAUXMXKXKUYEXGCYTYTUYFUYEYTTPUYHQU
+      YEUUDUXOXKXKUYEXGCUUCUUCUYFUYEUUCTPUYHQRWDWEWGWIWJWTWKUWTUWHDAVRXHAWAZUWS
+      UWGFUYKUWMUVSUWRUWFUYKUWLUVBUVRUVRUYKUWKUVAXKXKUYKCCXHAUYKCTZUYKWBZPUYKXK
+      TZQUYKUVRWLRUYKUWOUWBUWQUWEUYKUWNUWAXKXKUYKCCYHUVTUYLUYKXHAYDYDJUYMUYKYDT
+      ZWFPUYNQUYKUWPUWDXKXKUYKCCYKUWCUYLUYKXHAYDYDUHUYMUYOWFPUYNQRWDWEWMWTUWGUW
+      IFBVRYDBWAZUVSUVEUWFUVFUYPUVBUVBUVRUVDUYPUVBWLUYPUVQUVCXKXKUYPCCYDBUYPCTZ
+      UYPWBZPUYPXKTZQRUYPUWBUUNUWEUUTUYPUWAUUMXKXKUYPCCUVTXEUYQUYPAAYDBJUYPATZU
+      YRWFPUYSQUYPUWDUUSXKXKUYPCCUWCUURUYQUYPAAYDBUHUYTUYRWFPUYSQRWDWMWTWNVTWOW
+      PXFUUPWQXDGXEUACEFDWRWSXA $.
+  $}
+
+  ${
+    $d n p q r t $.
+    $d n A $.
+    $d n B $.
+    $d n N $.
+    $d p A $.
+    $d p B $.
+    $d p N $.
+    $d q A $.
+    $d q B $.
+    $d q N $.
+    $d r A $.
+    $d r B $.
+    $d r N $.
+    $d t A $.
+    $d t B $.
+    $d t N $.
+    $( The disjunction of two Sigma-1 formulas of level ` N ` is one.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1nor $p |- ( ( N Sigma1n A /\ N Sigma1n B ) -> N Sigma1n ( A \/n B
+        ) ) $=
+      ( vp vr vq vt csigma1n wa corn co cop wcel wi wal opeq12d eleq12d anbi12d
+      cfv eqidd vn wbr cv cdelta0n c1 caddc cexn cann cc0 cbvar ctbsh caln cltn
+      cnltn csterm wral w3a cn0 cab cint df-sigma1n wss simpr sylibr intss1 syl
+      abid eqsstrid simpl df-br sylib adantr sseldd sigma1nrel brrelex2i csform
+      jca cvv sigma1nsf simpld wceq id breq12d imbi12d albidv oveq12d raleqbidv
+      fveq2d 3anbi123d rspcv simp2d biidd spcgv mpd simprd ex alrimiv sigma1nbr
+      sylc wb a1i mpbird ) CAHUBZCBHUBZIZCABJKZHUBZUAUCZDUCZUDUBZXHXILZEUCZMZNZ
+      DOZXHUEUFKZXILZXLMZXHXIUGSZLZXLMZNZDOZIZXMXHFUCZLZXLMZIZXHXIYEUHKZLZXLMZX
+      HXIYEJKZLZXLMZIZNZFOZDOZXRXHUIUJSZGUCUKSZUNKXIJKULSZLZXLMZXHYSYTUMKXIUHKU
+      GSZLZXLMZIZNZDOZGXHUOSZUPZUQZUAURUPZCXFLZXLMZNZEOZXEUUPEXEUUMUUOXEUUMIZCA
+      BUHKZLZXLMZUUOUURCALZXLMZCBLZXLMZIZUVAUUOIZUURUVCUVEUURHXLUVBUURHUUMEUSZU
+      TZXLGUAEFDVAUURXLUVHMZUVIXLVBUURUUMUVJXEUUMVCZUUMEVGVDXLUVHVEVFVHZXEUVBHM
+      ZUUMXEXCUVMXCXDVIZCAHVJVKVLVMUURHXLUVDUVLXEUVDHMZUUMXEXDUVOXCXDVCZCBHVJVK
+      VLVMVQUURBVRMZUVCCYELZXLMZIZCAYEUHKZLZXLMZCAYEJKZLZXLMZIZNZFOZUVFUVGNZXEU
+      VQUUMXEXDUVQUVPCBHVNVOVFVLUURAVRMZCXILZXLMZUVSIZCYILZXLMZCYLLZXLMZIZNZFOZ
+      DOZUWIXEUWKUUMXEXCUWKUVNCAHVNVOVFVLUURCXIUDUBZUWMNZDOZCUEUFKZXILZXLMZCXSL
+      ZXLMZNZDOZIZUXBUXHCUUALZXLMZCUUDLZXLMZIZNZDOZGCUOSZUPZUURCURMZUUMUXMUXBUY
+      BUQZXEUYCUUMXEUYCACVPSMZXEXCUYCUYEIUVNACVSVFVTVLUVKUULUYDUACURXHCWAZYDUXM
+      YRUXBUUKUYBUYFXOUXEYCUXLUYFXNUXDDUYFXJUXCXMUWMUYFXHCXIXIUDUYFWBZUYFXITZWC
+      UYFXKUWLXLXLUYFXHCXIXIUYGUYHPUYFXLTZQZWDWEUYFYBUXKDUYFXRUXHYAUXJUYFXQUXGX
+      LXLUYFXPUXFXIXIUYFXHCUEUEUFUYGUYFUETWFUYHPUYIQZUYFXTUXIXLXLUYFXHCXSXSUYGU
+      YFXSTPUYIQWDWERUYFYQUXADUYFYPUWTFUYFYHUWNYOUWSUYFXMUWMYGUVSUYJUYFYFUVRXLX
+      LUYFXHCYEYEUYGUYFYETPUYIQRUYFYKUWPYNUWRUYFYJUWOXLXLUYFXHCYIYIUYGUYFYITPUY
+      IQUYFYMUWQXLXLUYFXHCYLYLUYGUYFYLTPUYIQRWDWEWEUYFUUIUXTGUUJUYAUYFXHCUOUYGW
+      HUYFUUHUXSDUYFXRUXHUUGUXRUYKUYFUUCUXOUUFUXQUYFUUBUXNXLXLUYFXHCUUAUUAUYGUY
+      FUUATPUYIQUYFUUEUXPXLXLUYFXHCUUDUUDUYGUYFUUDTPUYIQRWDWEWGWIWJWSWKUXAUWIDA
+      VRXIAWAZUWTUWHFUYLUWNUVTUWSUWGUYLUWMUVCUVSUVSUYLUWLUVBXLXLUYLCCXIAUYLCTZU
+      YLWBZPUYLXLTZQUYLUVSWLRUYLUWPUWCUWRUWFUYLUWOUWBXLXLUYLCCYIUWAUYMUYLXIAYEY
+      EUHUYNUYLYETZWFPUYOQUYLUWQUWEXLXLUYLCCYLUWDUYMUYLXIAYEYEJUYNUYPWFPUYOQRWD
+      WEWMWSUWHUWJFBVRYEBWAZUVTUVFUWGUVGUYQUVCUVCUVSUVEUYQUVCWLUYQUVRUVDXLXLUYQ
+      CCYEBUYQCTZUYQWBZPUYQXLTZQRUYQUWCUVAUWFUUOUYQUWBUUTXLXLUYQCCUWAUUSUYRUYQA
+      AYEBUHUYQATZUYSWFPUYTQUYQUWEUUNXLXLUYQCCUWDXFUYRUYQAAYEBJVUAUYSWFPUYTQRWD
+      WMWSWNWOWPWQXGUUQWTXEGXFUACEFDWRXAXB $.
+  $}
+
+  ${
+    $d n p q r t $.
+    $d n A $.
+    $d n N $.
+    $d n U $.
+    $d p A $.
+    $d p N $.
+    $d p U $.
+    $d q A $.
+    $d q N $.
+    $d q U $.
+    $d r A $.
+    $d r N $.
+    $d r U $.
+    $d t A $.
+    $d t N $.
+    $d t U $.
+    $( The bounded quantifier rule:  if ` A ` is one of the Sigma-1 formulas
+       of level ` N + 1 ` , then "for all ` x ` less than ` U ` , ` A ` " is
+       one of level ` N ` , where the semiterm ` U ` of level ` N ` is moved
+       under the quantifier by ~ df-tbsh .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1nbal $p |- ( ( U e. ( STerm ` N ) /\ ( N + 1 ) Sigma1n A ) -> N
+        Sigma1n ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` U ) ) \/n A ) ) ) $=
+      ( vp vr vq vt cfv wcel co csigma1n wa corn cop wi opeq12d eleq12d oveq12d
+      wal eqidd vn csterm c1 caddc wbr cc0 cbvar ctbsh cnltn caln cdelta0n cexn
+      cv cann cltn wral w3a cn0 cab cint df-sigma1n wss simpr sylibr intss1 syl
+      eqsstrid df-br sylib adantr sseldd cvv sigma1nrel brrelex2i simpl stermdm
+      abid wceq breq12d imbi12d albidv anbi12d fveq2d raleqbidv 3anbi123d rspcv
+      id sylc simp3d biidd spcgv mpd simpld ex alrimiv wb sigma1nbr a1i mpbird
+      ) BCUBHZIZCUCUDJZAKUEZLZCUFUGHZBUHHZUIJZAMJZUJHZKUEZUAUMZDUMZUKUEZXKXLNZE
+      UMZIZOZDSZXKUCUDJZXLNZXOIZXKXLULHZNZXOIZOZDSZLZXPXKFUMZNZXOIZLZXKXLYHUNJZ
+      NZXOIZXKXLYHMJZNZXOIZLZOZFSZDSZYAXKXEGUMZUHHZUIJZXLMJZUJHZNZXOIZXKXEUUCUO
+      JZXLUNJZULHZNZXOIZLZOZDSZGXKUBHZUPZUQZUAURUPZCXINZXOIZOZESZXDUVCEXDUUTUVB
+      XDUUTLZUVBCXEXFUOJZAUNJZULHZNZXOIZUVEXBANZXOIZUVBUVJLZUVEKXOUVKUVEKUUTEUS
+      ZUTZXOGUAEFDVAUVEXOUVNIZUVOXOVBUVEUUTUVPXDUUTVCZUUTEVQVDXOUVNVEVFVGXDUVKK
+      IZUUTXDXCUVRXAXCVCZXBAKVHVIVJVKUVEAVLIZXBXLNZXOIZCXGXLMJZUJHZNZXOIZCUVFXL
+      UNJZULHZNZXOIZLZOZDSZUVLUVMOZXDUVTUUTXDXCUVTUVSXBAKVMVNVFVJUVEXAUWBCUUFNZ
+      XOIZCUUKNZXOIZLZOZDSZGWTUPZUWMXDXAUUTXAXCVOZVJUVECXLUKUEZCXLNZXOIZOZDSZUW
+      BCYBNZXOIZOZDSZLZUXFCYHNZXOIZLZCYLNZXOIZCYONZXOIZLZOZFSZDSZUXBUVECURIZUUT
+      UXMUYDUXBUQZXDUYEUUTXDXAUYEUXCBCVPVFVJUVQUUSUYFUACURXKCVRZYGUXMUUAUYDUURU
+      XBUYGXRUXHYFUXLUYGXQUXGDUYGXMUXDXPUXFUYGXKCXLXLUKUYGWGZUYGXLTZVSUYGXNUXEX
+      OXOUYGXKCXLXLUYHUYIPUYGXOTZQZVTWAUYGYEUXKDUYGYAUWBYDUXJUYGXTUWAXOXOUYGXSX
+      BXLXLUYGXKCUCUCUDUYHUYGUCTRUYIPUYJQZUYGYCUXIXOXOUYGXKCYBYBUYHUYGYBTPUYJQV
+      TWAWBUYGYTUYCDUYGYSUYBFUYGYKUXPYRUYAUYGXPUXFYJUXOUYKUYGYIUXNXOXOUYGXKCYHY
+      HUYHUYGYHTPUYJQWBUYGYNUXRYQUXTUYGYMUXQXOXOUYGXKCYLYLUYHUYGYLTPUYJQUYGYPUX
+      SXOXOUYGXKCYOYOUYHUYGYOTPUYJQWBVTWAWAUYGUUPUXAGUUQWTUYGXKCUBUYHWCUYGUUOUW
+      TDUYGYAUWBUUNUWSUYLUYGUUHUWPUUMUWRUYGUUGUWOXOXOUYGXKCUUFUUFUYHUYGUUFTPUYJ
+      QUYGUULUWQXOXOUYGXKCUUKUUKUYHUYGUUKTPUYJQWBVTWAWDWEWFWHWIUXAUWMGBWTUUBBVR
+      ZUWTUWLDUYMUWBUWBUWSUWKUYMUWBWJUYMUWPUWFUWRUWJUYMUWOUWEXOXOUYMCCUUFUWDUYM
+      CTZUYMUUEUWCUJUYMUUDXGXLXLMUYMXEXEUUCXFUIUYMXETZUYMUUBBUHUYMWGWCZRUYMXLTZ
+      RWCPUYMXOTZQUYMUWQUWIXOXOUYMCCUUKUWHUYNUYMUUJUWGULUYMUUIUVFXLXLUNUYMXEXEU
+      UCXFUOUYOUYPRUYQRWCPUYRQWBVTWAWFWHUWLUWNDAVLXLAVRZUWBUVLUWKUVMUYSUWAUVKXO
+      XOUYSXBXBXLAUYSXBTUYSWGZPUYSXOTZQUYSUWFUVBUWJUVJUYSUWEUVAXOXOUYSCCUWDXIUY
+      SCTZUYSUWCXHUJUYSXGXGXLAMUYSXGTUYTRWCPVUAQUYSUWIUVIXOXOUYSCCUWHUVHVUBUYSU
+      WGUVGULUYSUVFUVFXLAUNUYSUVFTUYTRWCPVUAQWBVTWKWHWLWMWNWOXJUVDWPXDGXIUACEFD
+      WQWRWS $.
+  $}
+
+  ${
+    $d n p q r t $.
+    $d n A $.
+    $d n N $.
+    $d n U $.
+    $d p A $.
+    $d p N $.
+    $d p U $.
+    $d q A $.
+    $d q N $.
+    $d q U $.
+    $d r A $.
+    $d r N $.
+    $d r U $.
+    $d t A $.
+    $d t N $.
+    $d t U $.
+    $( The bounded quantifier rule:  if ` A ` is one of the Sigma-1 formulas
+       of level ` N + 1 ` , then "there is ` x ` less than ` U ` such that ` A
+       ` " is one of level ` N ` , where the semiterm ` U ` of level ` N ` is
+       moved under the quantifier by ~ df-tbsh .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1nbex $p |- ( ( U e. ( STerm ` N ) /\ ( N + 1 ) Sigma1n A ) -> N
+        Sigma1n ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` U ) ) /\n A ) ) ) $=
+      ( vp vr vq vt cfv wcel co csigma1n wa cann cop wi opeq12d eleq12d oveq12d
+      wal eqidd vn csterm c1 caddc wbr cc0 cbvar ctbsh cltn cexn cdelta0n cnltn
+      cv corn caln wral w3a cn0 cab cint df-sigma1n wss simpr sylibr intss1 syl
+      eqsstrid df-br sylib adantr sseldd cvv sigma1nrel brrelex2i simpl stermdm
+      abid wceq breq12d imbi12d albidv anbi12d fveq2d raleqbidv 3anbi123d rspcv
+      id sylc simp3d biidd spcgv mpd simprd ex alrimiv wb sigma1nbr a1i mpbird
+      ) BCUBHZIZCUCUDJZAKUEZLZCUFUGHZBUHHZUIJZAMJZUJHZKUEZUAUMZDUMZUKUEZXKXLNZE
+      UMZIZOZDSZXKUCUDJZXLNZXOIZXKXLUJHZNZXOIZOZDSZLZXPXKFUMZNZXOIZLZXKXLYHMJZN
+      ZXOIZXKXLYHUNJZNZXOIZLZOZFSZDSZYAXKXEGUMZUHHZULJZXLUNJZUOHZNZXOIZXKXEUUCU
+      IJZXLMJZUJHZNZXOIZLZOZDSZGXKUBHZUPZUQZUAURUPZCXINZXOIZOZESZXDUVCEXDUUTUVB
+      XDUUTLZCXEXFULJZAUNJZUOHZNZXOIZUVBUVEXBANZXOIZUVJUVBLZUVEKXOUVKUVEKUUTEUS
+      ZUTZXOGUAEFDVAUVEXOUVNIZUVOXOVBUVEUUTUVPXDUUTVCZUUTEVQVDXOUVNVEVFVGXDUVKK
+      IZUUTXDXCUVRXAXCVCZXBAKVHVIVJVKUVEAVLIZXBXLNZXOIZCUVFXLUNJZUOHZNZXOIZCXGX
+      LMJZUJHZNZXOIZLZOZDSZUVLUVMOZXDUVTUUTXDXCUVTUVSXBAKVMVNVFVJUVEXAUWBCUUFNZ
+      XOIZCUUKNZXOIZLZOZDSZGWTUPZUWMXDXAUUTXAXCVOZVJUVECXLUKUEZCXLNZXOIZOZDSZUW
+      BCYBNZXOIZOZDSZLZUXFCYHNZXOIZLZCYLNZXOIZCYONZXOIZLZOZFSZDSZUXBUVECURIZUUT
+      UXMUYDUXBUQZXDUYEUUTXDXAUYEUXCBCVPVFVJUVQUUSUYFUACURXKCVRZYGUXMUUAUYDUURU
+      XBUYGXRUXHYFUXLUYGXQUXGDUYGXMUXDXPUXFUYGXKCXLXLUKUYGWGZUYGXLTZVSUYGXNUXEX
+      OXOUYGXKCXLXLUYHUYIPUYGXOTZQZVTWAUYGYEUXKDUYGYAUWBYDUXJUYGXTUWAXOXOUYGXSX
+      BXLXLUYGXKCUCUCUDUYHUYGUCTRUYIPUYJQZUYGYCUXIXOXOUYGXKCYBYBUYHUYGYBTPUYJQV
+      TWAWBUYGYTUYCDUYGYSUYBFUYGYKUXPYRUYAUYGXPUXFYJUXOUYKUYGYIUXNXOXOUYGXKCYHY
+      HUYHUYGYHTPUYJQWBUYGYNUXRYQUXTUYGYMUXQXOXOUYGXKCYLYLUYHUYGYLTPUYJQUYGYPUX
+      SXOXOUYGXKCYOYOUYHUYGYOTPUYJQWBVTWAWAUYGUUPUXAGUUQWTUYGXKCUBUYHWCUYGUUOUW
+      TDUYGYAUWBUUNUWSUYLUYGUUHUWPUUMUWRUYGUUGUWOXOXOUYGXKCUUFUUFUYHUYGUUFTPUYJ
+      QUYGUULUWQXOXOUYGXKCUUKUUKUYHUYGUUKTPUYJQWBVTWAWDWEWFWHWIUXAUWMGBWTUUBBVR
+      ZUWTUWLDUYMUWBUWBUWSUWKUYMUWBWJUYMUWPUWFUWRUWJUYMUWOUWEXOXOUYMCCUUFUWDUYM
+      CTZUYMUUEUWCUOUYMUUDUVFXLXLUNUYMXEXEUUCXFULUYMXETZUYMUUBBUHUYMWGWCZRUYMXL
+      TZRWCPUYMXOTZQUYMUWQUWIXOXOUYMCCUUKUWHUYNUYMUUJUWGUJUYMUUIXGXLXLMUYMXEXEU
+      UCXFUIUYOUYPRUYQRWCPUYRQWBVTWAWFWHUWLUWNDAVLXLAVRZUWBUVLUWKUVMUYSUWAUVKXO
+      XOUYSXBXBXLAUYSXBTUYSWGZPUYSXOTZQUYSUWFUVJUWJUVBUYSUWEUVIXOXOUYSCCUWDUVHU
+      YSCTZUYSUWCUVGUOUYSUVFUVFXLAUNUYSUVFTUYTRWCPVUAQUYSUWIUVAXOXOUYSCCUWHXIVU
+      BUYSUWGXHUJUYSXGXGXLAMUYSXGTUYTRWCPVUAQWBVTWKWHWLWMWNWOXJUVDWPXDGXIUACEFD
+      WQWRWS $.
+  $}
+
+  ${
+    $d n p q t $.
+    $d n R $.
+    $d p R $.
+    $d q R $.
+    $d t R $.
+    $( Rule induction for the Sigma-1 formulas, the level one of the
+       arithmetical hierarchy of the Foundation library for Lean, in the form
+       used in practice:  if the pairs of the relation that are in ` R ` are
+       closed under the rules, then the relation is included in ` R ` .  The
+       premises of each rule may be assumed in the relation.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1nind2 $p |- ( A. n e. NN0 ( ( A. p ( n Delta0n p -> <. n , p >.
+        e. ( R i^i Sigma1n ) ) /\ A. p ( <. ( n + 1 ) , p >. e. ( R i^i Sigma1n
+        ) -> <. n , ( E.n ` p ) >. e. ( R i^i Sigma1n ) ) ) /\ A. p A. q ( ( <.
+        n , p >. e. ( R i^i Sigma1n ) /\ <. n , q >. e. ( R i^i Sigma1n ) ) ->
+        ( <. n , ( p /\n q ) >. e. ( R i^i Sigma1n ) /\ <. n , ( p \/n q ) >.
+        e. ( R i^i Sigma1n ) ) ) /\ A. t e. ( STerm ` n ) A. p ( <. ( n + 1 ) ,
+        p >. e. ( R i^i Sigma1n ) -> ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n (
+        TBSh ` t ) ) \/n p ) ) >. e. ( R i^i Sigma1n ) /\ <. n , ( E.n ` ( ( (
+        BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. ( R i^i Sigma1n ) ) ) ) ->
+        Sigma1n C_ R ) $=
+      ( cv cdelta0n cop csigma1n wcel wi wal co cexn cfv wa cann corn wral cvv
+      wbr cin c1 caddc cc0 cbvar ctbsh cnltn caln cltn csterm w3a cn0 sigma1nex
+      wss inex2 sigma1nind mpan inss1 sstrdi ) CFZEFZGUAVAVBHBIUBZJZKELVAUCUDMV
+      BHVCJZVAVBNOHVCJKELPVDVADFZHVCJPVAVBVFQMHVCJVAVBVFRMHVCJPKDLELVEVAUEUFOZA
+      FUGOZUHMVBRMUIOHVCJVAVGVHUJMVBQMNOHVCJPKELAVAUKOSULCUMSZIVCBVCTJVIIVCUOIB
+      UNUPAVCCTDEUQURBIUSUT $.
+  $}
+
+  ${
+    $d f m $.
+    $( Lemma for ~ delta0nneg :  the bounded formulas whose negation is
+       bounded form a subclass of ~ df-delta0n .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nneglem1 $p |- { <. m , f >. | ( m Delta0n f /\ m Delta0n ( FNeg
+        ` f ) ) } C_ Delta0n $=
+      ( cv cdelta0n wbr cfneg cfv wa copab simpl ssopab2i opabss sstri ) BCZACZ
+      DEZNOFGDEZHZBAIPBAIDRPBAPQJKBADLM $.
+  $}
+
+  ${
+    $d f m $.
+    $d f A $.
+    $d f N $.
+    $d m A $.
+    $d m N $.
+    $( Lemma for ~ delta0nneg :  membership in the class of bounded formulas
+       whose negation is bounded.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nneglem2 $p |- ( <. N , A >. e. { <. m , f >. | ( m Delta0n f /\
+        m Delta0n ( FNeg ` f ) ) } <-> ( N Delta0n A /\ N Delta0n ( FNeg ` A )
+        ) ) $=
+      ( cop cv cdelta0n wbr cfneg cfv wa copab wcel cvv wceq id breq12d anbi12d
+      syl eqidd wb delta0nneglem1 sylibr delta0nrel brrelex12i fveq2d opelopabg
+      sseli df-br ibi simpl ibir impbii ) DAEZCFZBFZGHZUOUPIJZGHZKZCBLZMZDAGHZD
+      AIJZGHZKZVBVFVBDNMANMKZVBVFUAZVBVCVGVBUNGMVCVAGUNBCUBUHDAGUIUCDAGUDUEZSUT
+      DUPGHZDURGHZKVFCBDANNUODOZUQVJUSVKVLUODUPUPGVLPZVLUPTQVLUODURURGVMVLURTQR
+      UPAOZVJVCVKVEVNDDUPAGVNDTZVNPZQVNDDURVDGVOVNUPAIVPUFQRUGZSUJVFVBVFVGVHVFV
+      CVGVCVEUKVISVQSULUM $.
+  $}
+
+  ${
+    $d f m n p q t x y $.
+    $( Lemma for ~ delta0nneg :  the bounded formulas whose negation is
+       bounded satisfy the closure condition of ~ df-delta0n , because negation
+       exchanges the atoms, the constants, conjunction and disjunction, and the
+       two bounded quantifiers.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0nneglem3 $p |- A. n e. NN0 ( ( A. x e. ( STerm ` n ) A. y e. (
+        STerm ` n ) ( ( <. n , ( x =n y ) >. e. { <. m , f >. | ( m Delta0n f
+        /\ m Delta0n ( FNeg ` f ) ) } /\ <. n , ( x =/=n y ) >. e. { <. m , f
+        >. | ( m Delta0n f /\ m Delta0n ( FNeg ` f ) ) } ) /\ ( <. n , ( x <n y
+        ) >. e. { <. m , f >. | ( m Delta0n f /\ m Delta0n ( FNeg ` f ) ) } /\
+        <. n , ( x -.<n y ) >. e. { <. m , f >. | ( m Delta0n f /\ m Delta0n (
+        FNeg ` f ) ) } ) ) /\ ( <. n , T.n >. e. { <. m , f >. | ( m Delta0n f
+        /\ m Delta0n ( FNeg ` f ) ) } /\ <. n , F.n >. e. { <. m , f >. | ( m
+        Delta0n f /\ m Delta0n ( FNeg ` f ) ) } ) ) /\ A. p A. q ( ( <. n , p
+        >. e. { <. m , f >. | ( m Delta0n f /\ m Delta0n ( FNeg ` f ) ) } /\ <.
+        n , q >. e. { <. m , f >. | ( m Delta0n f /\ m Delta0n ( FNeg ` f ) ) }
+        ) -> ( <. n , ( p /\n q ) >. e. { <. m , f >. | ( m Delta0n f /\ m
+        Delta0n ( FNeg ` f ) ) } /\ <. n , ( p \/n q ) >. e. { <. m , f >. | (
+        m Delta0n f /\ m Delta0n ( FNeg ` f ) ) } ) ) /\ A. t e. ( STerm ` n )
+        A. p ( <. ( n + 1 ) , p >. e. { <. m , f >. | ( m Delta0n f /\ m
+        Delta0n ( FNeg ` f ) ) } -> ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n (
+        TBSh ` t ) ) \/n p ) ) >. e. { <. m , f >. | ( m Delta0n f /\ m Delta0n
+        ( FNeg ` f ) ) } /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) )
+        /\n p ) ) >. e. { <. m , f >. | ( m Delta0n f /\ m Delta0n ( FNeg ` f )
+        ) } ) ) ) $=
+      ( co cdelta0n wbr cfneg cfv wa wcel cn0 syl2anc wceq mpbird jca cop copab
+      cv ceqn cnen cltn cnltn csterm wral ctopn0 cbotn0 cann corn wi wal c1 cc0
+      caddc cbvar ctbsh caln cexn w3a adantr delta0neq delta0nne stermelnn0 syl
+      simpr fnegeq breq2d delta0nneglem2 sylibr fnegne delta0nlt fneglt fnegnlt
+      delta0nnlt ralrimiva id delta0ntop delta0nbot fnegtop simpld sylib simprd
+      a1i fnegbot delta0nan delta0nor csform wss delta0nsf sseldd fnegan fnegor
+      sformss ex alrimivv delta0nbal delta0nbex clt nn0p1gt0 0nn0 stermoptbshcl
+      wb stermbvar sformnlt syl3anc sformor fnegal oveq1d eqtrd sformlt sforman
+      fveq2d fnegex alrimiv 3jca rgen ) FUCZAUCZBUCZUDIZUAEUCZDUCZJKYEYFLMJKNED
+      UBZOZYAYBYCUEIZUAYGOZNZYAYBYCUFIZUAYGOZYAYBYCUGIZUAYGOZNZNZBYAUHMZUIZAYRU
+      IZYAUJUAYGOZYAUKUAYGOZNZNZYAHUCZUAYGOZYAGUCZUAYGOZNZYAUUEUUGULIZUAYGOZYAU
+      UEUUGUMIZUAYGOZNZUNZGUOHUOZYAUPURIZUUEUAYGOZYAUQUSMZCUCZUTMZUGIZUUEUMIZVA
+      MZUAYGOZYAUUSUVAUFIZUUEULIZVBMZUAYGOZNZUNZHUOZCYRUIZVCFPYAPOZUUDUUPUVMUVN
+      YTUUCUVNYSAYRUVNYBYROZNZYQBYRUVPYCYROZNZYKYPUVRYHYJUVRYAYDJKZYAYDLMZJKZNY
+      HUVRUVSUWAUVRUVOUVQUVSUVPUVOUVQUVNUVOVIVDZUVPUVQVIZYBYCYAVEQZUVRUWAYAYIJK
+      ZUVRUVOUVQUWEUWBUWCYBYCYAVFQZUVRUVTYIYAJUVRYBPOZYCPOZUVTYIRUVRUVOUWGUWBYB
+      YAVGVHZUVRUVQUWHUWCYCYAVGVHZYBYCVJQVKSTYDDEYAVLVMUVRUWEYAYILMZJKZNYJUVRUW
+      EUWLUWFUVRUWLUVSUWDUVRUWKYDYAJUVRUWGUWHUWKYDRUWIUWJYBYCVNQVKSTYIDEYAVLVMT
+      UVRYMYOUVRYAYLJKZYAYLLMZJKZNYMUVRUWMUWOUVRUVOUVQUWMUWBUWCYBYCYAVOQZUVRUWO
+      YAYNJKZUVRUVOUVQUWQUWBUWCYBYCYAVRQZUVRUWNYNYAJUVRUWGUWHUWNYNRUWIUWJYBYCVP
+      QVKSTYLDEYAVLVMUVRUWQYAYNLMZJKZNYOUVRUWQUWTUWRUVRUWTUWMUWPUVRUWSYLYAJUVRU
+      WGUWHUWSYLRUWIUWJYBYCVQQVKSTYNDEYAVLVMTTVSVSUVNUUAUUBUVNYAUJJKZYAUJLMZJKZ
+      NUUAUVNUXAUXCUVNUVNUXAUVNVTZYAWAVHZUVNUXCYAUKJKZUVNUVNUXFUXDYAWBVHZUVNUXB
+      UKYAJUXBUKRUVNWCWGVKSTUJDEYAVLVMUVNUXFYAUKLMZJKZNUUBUVNUXFUXIUXGUVNUXIUXA
+      UXEUVNUXHUJYAJUXHUJRUVNWHWGVKSTUKDEYAVLVMTTUVNUUOHGUVNUUIUUNUVNUUINZUUKUU
+      MUXJYAUUJJKZYAUUJLMZJKZNUUKUXJUXKUXMUXJYAUUEJKZYAUUGJKZUXKUXJUXNYAUUELMZJ
+      KZUXJUUFUXNUXQNUXJUUFUUHUVNUUIVIZWDUUEDEYAVLWEZWDZUXJUXOYAUUGLMZJKZUXJUUH
+      UXOUYBNUXJUUFUUHUXRWFUUGDEYAVLWEZWDZUUEUUGYAWIQUXJUXMYAUXPUYAUMIZJKZUXJUX
+      QUYBUYFUXJUXNUXQUXSWFZUXJUXOUYBUYCWFZUXPUYAYAWJQUXJUXLUYEYAJUXJUUEPOZUUGP
+      OZUXLUYERUXJYAWKMZPUUEUYKPWLUXJYAWQWGZUXJUVNUUEUYKOZUXJUXNUVNUYMNUXTUUEYA
+      WMVHWFWNZUXJUYKPUUGUYLUXJUVNUUGUYKOZUXJUXOUVNUYONUYDUUGYAWMVHWFWNZUUEUUGW
+      OQVKSTUUJDEYAVLVMUXJYAUULJKZYAUULLMZJKZNUUMUXJUYQUYSUXJUXNUXOUYQUXTUYDUUE
+      UUGYAWJQUXJUYSYAUXPUYAULIZJKZUXJUXQUYBVUAUYGUYHUXPUYAYAWIQUXJUYRUYTYAJUXJ
+      UYIUYJUYRUYTRUYNUYPUUEUUGWPQVKSTUULDEYAVLVMTWRWSUVNUVLCYRUVNUUTYROZNZUVKH
+      VUCUURUVJVUCUURNZUVEUVIVUDYAUVDJKZYAUVDLMZJKZNUVEVUDVUEVUGVUDVUBUUQUUEJKZ
+      VUEVUCVUBUURUVNVUBVIVDZVUDVUHUUQUXPJKZVUDUURVUHVUJNVUCUURVIUUEDEUUQVLWEZW
+      DZUUEUUTYAWTQVUDVUGYAUVFUXPULIZVBMZJKZVUDVUBVUJVUOVUIVUDVUHVUJVUKWFZUXPUU
+      TYAXAQVUDVUFVUNYAJVUDVUFUVCLMZVBMZVUNVUDUVCPOVUFVURRVUDUUQWKMZPUVCVUSPWLV
+      UDUUQWQWGZVUDUVCVUSOZUVBVUSOZUUEVUSOZNZVUDVVBVVCVUDVVBUUSUUQUHMZOZUVAVVEO
+      ZNZVUDVVFVVGVUDVVFUQUUQXBKZVUDUVNVVIVUCUVNUURUVNUVNVUBUXDVDVDYAXCVHVUDUUQ
+      POZUQPOZVVFVVIXFVUDVVJVVCVUDVUHVVJVVCNVULUUEUUQWMVHZWDZVVKVUDXDWGUQUUQXGQ
+      SZVUDVUBVVGVUIUUTYAXEVHZTZVUDVVJUUSPOZUVAPOZVVBVVHXFVVMVUDVVFVVQVVNUUSUUQ
+      VGVHZVUDVVGVVRVVOUVAUUQVGVHZUUSUVAUUQXHXISZVUDVVJVVCVVLWFZTVUDVVJUVBPOZUY
+      IVVAVVDXFVVMVUDVUSPUVBVUTVWAWNZVUDVUSPUUEVUTVWBWNZUVBUUEUUQXJXISWNUVCXKVH
+      VUDVUQVUMVBVUDVUQUVBLMZUXPULIZVUMVUDVWCUYIVUQVWGRVWDVWEUVBUUEWPQVUDVWFUVF
+      UXPULVUDVVQVVRVWFUVFRVVSVVTUUSUVAVQQXLXMXPXMVKSTUVDDEYAVLVMVUDYAUVHJKZYAU
+      VHLMZJKZNUVIVUDVWHVWJVUDVUBVUHVWHVUIVULUUEUUTYAXAQVUDVWJYAUVBUXPUMIZVAMZJ
+      KZVUDVUBVUJVWMVUIVUPUXPUUTYAWTQVUDVWIVWLYAJVUDVWIUVGLMZVAMZVWLVUDUVGPOVWI
+      VWORVUDVUSPUVGVUTVUDUVGVUSOZUVFVUSOZVVCNZVUDVWQVVCVUDVWQVVHVVPVUDVVJVVQVV
+      RVWQVVHXFVVMVVSVVTUUSUVAUUQXNXISZVWBTVUDVVJUVFPOZUYIVWPVWRXFVVMVUDVUSPUVF
+      VUTVWSWNZVWEUVFUUEUUQXOXISWNUVGXQVHVUDVWNVWKVAVUDVWNUVFLMZUXPUMIZVWKVUDVW
+      TUYIVWNVXCRVXAVWEUVFUUEWOQVUDVXBUVBUXPUMVUDVVQVVRVXBUVBRVVSVVTUUSUVAVPQXL
+      XMXPXMVKSTUVHDEYAVLVMTWRXRVSXSXT $.
+  $}
+
+  ${
+    $d f m n p q t x y $.
+    $d f A $.
+    $d f N $.
+    $d m A $.
+    $d m N $.
+    $d n A $.
+    $d n N $.
+    $d p A $.
+    $d p N $.
+    $d q A $.
+    $d q N $.
+    $d t A $.
+    $d t N $.
+    $d x A $.
+    $d x N $.
+    $d y A $.
+    $d y N $.
+    $( The bounded formulas are closed under negation ~ df-fneg :  the
+       negation of "for all ` x ` less than ` t ` , ` P ` " is "there is ` x `
+       less than ` t ` with the negation of ` P ` ".  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0nneg $p |- ( N Delta0n A -> N Delta0n ( FNeg ` A ) ) $=
+      ( vm vf vn vx vy vp vq vt cdelta0n wbr cfv cop cv wa wcel co wral wal cvv
+      cfneg copab df-br ceqn cnen cltn cnltn csterm ctopn0 cbotn0 cann wi caddc
+      corn cc0 cbvar ctbsh caln cexn w3a cn0 wss delta0nex delta0nneglem1 ssexi
+      delta0nneglem3 delta0nind mp2an sseli sylbi delta0nneglem2 sylib simprd
+      c1 ) BAKLZVPBAUBMKLZVPBANZCOZDOZKLVSVTUBMKLPCDUCZQZVPVQPVPVRKQWBBAKUDKWAV
+      RWAUAQEOZFOZGOZUERNWAQWCWDWEUFRNWAQPWCWDWEUGRNWAQWCWDWEUHRNWAQPPGWCUIMZSF
+      WFSWCUJNWAQWCUKNWAQPPWCHOZNWAQWCIOZNWAQPWCWGWHULRNWAQWCWGWHUORNWAQPUMITHT
+      WCVOUNRWGNWAQWCUPUQMZJOURMZUHRWGUORUSMNWAQWCWIWJUGRWGULRUTMNWAQPUMHTJWFSV
+      AEVBSKWAVCWAKVDDCVEVFFGJDCEIHVGFGJWAEUAIHVHVIVJVKADCBVLVMVN $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

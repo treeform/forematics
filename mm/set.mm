@@ -477516,6 +477516,75 @@ $)
   $}
 
   ${
+    $d x X $.
+    $d x ph $.
+    resincncfg.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> RR ) ) $.
+    $( The sine of a continuous real function is a continuous real function.
+       Mathlib proves this with fun__prop from Real.continuous__sin .  Compare
+       ~ sincncf and ~ resincncf .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    resincncfg $p |- ( ph -> ( x e. X |-> ( sin ` A ) ) e. ( X -cn-> RR ) )
+        $=
+      ( csin cfv cmpt cr ccncf co wcel wf cv wa cncff syl cc wss ax-resscn eqid
+      fvmptelcdm resincl fmptd wb a1i ssid cncfss mp2an sincncf cncfcdm syl2anc
+      sselid mpbird ) ABDCFGZHZDIJKZLZDIUPMZABDUOIUPABNDLOCILUOILABDCIABDCHZUQL
+      DIUTMEDIUTPQUBCUCQUPUAUDAIRSZUPDRJKZLURUSUEVAATUFABCDAUQVBUTVARRSUQVBSTRU
+      GDIRUHUIEUMUJDRIUPUKULUN $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    recoscncfg.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> RR ) ) $.
+    $( The cosine of a continuous real function is a continuous real
+       function.  Mathlib proves this with fun__prop from Real.continuous__cos
+       .  Compare ~ coscncf .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    recoscncfg $p |- ( ph -> ( x e. X |-> ( cos ` A ) ) e. ( X -cn-> RR ) )
+        $=
+      ( ccos cfv cmpt cr ccncf co wcel wf cv wa cncff syl cc wss ax-resscn eqid
+      fvmptelcdm recoscl fmptd wb a1i ssid cncfss mp2an coscncf cncfcdm syl2anc
+      sselid mpbird ) ABDCFGZHZDIJKZLZDIUPMZABDUOIUPABNDLOCILUOILABDCIABDCHZUQL
+      DIUTMEDIUTPQUBCUCQUPUAUDAIRSZUPDRJKZLURUSUEVAATUFABCDAUQVBUTVARRSUQVBSTRU
+      GDIRUHUIEUMUJDRIUPUKULUN $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    $d x B $.
+    rpcxpcncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> RR ) ) $.
+    rpcxpcncf.2 $e |- ( ( ph /\ x e. X ) -> A e. RR+ ) $.
+    rpcxpcncf.3 $e |- ( ph -> B e. RR ) $.
+    $( A continuous positive real function raised to a constant real power
+       is a continuous real function.  Mathlib allows any base when the
+       exponent is nonnegative; here the base is positive.  Compare ~ cxpccncf
+       .  Ported from theorem "ContinuousOn.rpow__const" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Continuity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rpcxpcncf $p |- ( ph -> ( x e. X |-> ( A ^c B ) ) e. ( X -cn-> RR ) )
+        $=
+      ( co cmpt cr ccncf wcel rpred cc wss wb cmnf cc0 wbr ccxp wf cv wa adantr
+      rpcxpcld eqid fmptd ax-resscn a1i ssid cncfss mp2an sselid recnd cioc cle
+      clt wn rpgt0d 0red ltnled mpbid w3a cxr mnfxr elioc2 biimpi simp3d eldifd
+      0re nsyl cxpccncf cncfcdm syl2anc mpbird ) ABECDUAIZJZEKLIZMZEKVRUBZABEVQ
+      KVRABUCEMZUDZVQWCCDGADKMWBHUEUFNVRUGUHAKOPZVREOLIZMVTWAQWDAUIUJABCDEAVSWE
+      BECJWDOOPVSWEPUIOUKEKOULUMFUNADHUOWCCORSUPIZWCCWCCGNZUOWCCSUQTZCWFMZWCSCU
+      RTWHUSWCCGUTWCSCWCVAWGVBVCWICKMZRCURTZWHWIWJWKWHVDZRVEMSKMWIWLQVFVKRSCVGU
+      MVHVIVLVJVMEOKVRVNVOVP $.
+  $}
+
+  ${
     cxpaddlelem.1 $e |- ( ph -> A e. RR ) $.
     cxpaddlelem.2 $e |- ( ph -> 0 <_ A ) $.
     cxpaddlelem.3 $e |- ( ph -> A <_ 1 ) $.

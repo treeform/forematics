@@ -287117,6 +287117,32 @@ $)
   $}
 
   ${
+    odnnmulgr.b $e |- X = ( Base ` G ) $.
+    odnnmulgr.o $e |- O = ( od ` G ) $.
+    odnnmulgr.t $e |- .x. = ( .g ` G ) $.
+    odnnmulgr.z $e |- .0. = ( 0g ` G ) $.
+    $( An element of a monoid whose positive multiple has finite order has
+       finite order.  Converse of ~ odnnmulg .  Ported from theorem
+       "IsOfFinOrder.of__pow" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odnnmulgr $p |- ( ( ( G e. Mnd /\ A e. X /\ N e. NN ) /\ ( O ` ( N .x.
+        A ) ) e. NN ) -> ( O ` A ) e. NN ) $=
+      ( wcel cn co cn0 cc0 syl wceq cdvds nnnn0d cmnd w3a cfv wa wne odcl simpr
+      simpl2 cmul simpl3 nnmulcld nnne0d wbr simpl1 mulgnn0ass syl13anc syl3anc
+      mulgnn0cl odid eqtrd wb oddvdsnn0 mpbird breq1 syl5ibcom cz 0dvds necon3d
+      nnzd sylibd mpd elnnne0 sylanbrc ) CUALZAFLZDMLZUBZDABNZEUCZMLZUDZAEUCZOL
+      ZWBPUEZWBMLWAVOWCVNVOVPVTUHZACEFHIUFQWAVSDUINZPUEWDWAWFWAVSDVQVTUGZVNVOVP
+      VTUJZUKZULWAWBPWFPWAWBPRZPWFSUMZWFPRZWAWBWFSUMZWJWKWAWMWFABNZGRZWAWNVSVRB
+      NZGWAVNVSOLDOLZVOWNWPRVNVOVPVTUNZWAVSWGTWADWHTZWEFBCVSDAHJUOUPWAVRFLZWPGR
+      WAVNWQVOWTWRWSWEFBCDAHJURUQVRBCEFGHIJKUSQUTWAVNVOWFOLWMWOVAWRWEWAWFWITABC
+      WFEFGHIJKVBUQVCWBPWFSVDVEWAWFVFLWKWLVAWAWFWIVIWFVGQVJVHVKWBVLVM $.
+  $}
+
+  ${
     odnnmhm.b $e |- X = ( Base ` G ) $.
     odnnmhm.o $e |- O = ( od ` G ) $.
     odnnmhm.q $e |- P = ( od ` H ) $.

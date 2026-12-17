@@ -328691,6 +328691,284 @@ $)
   $}
 
   ${
+    $d x W $.
+    $d x S $.
+    $d x T $.
+    $d x U $.
+    $d x .0. $.
+    lssdisjral.z $e |- .0. = ( 0g ` W ) $.
+    lssdisjral.s $e |- S = ( LSubSp ` W ) $.
+    $( Two subspaces meet only in zero exactly when every vector of both is
+       zero.  Ported from theorem "Submodule.disjoint__def" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lssdisjral $p |- ( ( W e. LMod /\ T e. S /\ U e. S ) -> ( ( T i^i U ) =
+        { .0. } <-> A. x e. T ( x e. U -> x = .0. ) ) ) $=
+      ( clmod wcel w3a cin csn wceq cv wral wi c0 lss0cl syl2anc wb simp1 simp2
+      wne simp3 elind ne0d eqsn syl ralin bitrdi ) EIJZCBJZDBJZKZCDLZFMNZAOZFNZ
+      AUPPZURDJUSQACPUOUPRUDUQUTUAUOUPFUOCDFUOULUMFCJULUMUNUBZULUMUNUCBCEFGHSTU
+      OULUNFDJVAULUMUNUEBDEFGHSTUFUGAUPFUHUIUSACDUJUK $.
+  $}
+
+  ${
+    $d x y $.
+    $d x W $.
+    $d x S $.
+    $d x T $.
+    $d x U $.
+    $d x .0. $.
+    $d y W $.
+    $d y S $.
+    $d y T $.
+    $d y U $.
+    $d y .0. $.
+    lssdisjral2.z $e |- .0. = ( 0g ` W ) $.
+    lssdisjral2.s $e |- S = ( LSubSp ` W ) $.
+    $( Two subspaces meet only in zero exactly when any two equal vectors of
+       them are zero.  Ported from theorem "Submodule.disjoint__def'" in Lean's
+       Mathlib (Mathlib.Algebra.Module.Submodule.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lssdisjral2 $p |- ( ( W e. LMod /\ T e. S /\ U e. S ) -> ( ( T i^i U )
+        = { .0. } <-> A. x e. T A. y e. U ( x = y -> x = .0. ) ) ) $=
+      ( clmod wcel w3a cin csn wceq cv wi wral lssdisjral ralbii imbi1i bitr4di
+      eqcom biidd ceqsralbv bitri ) FJKDCKECKLDEMGNOAPZEKUGGOZQZADRUGBPZOZUHQZB
+      ERZADRACDEFGHISUMUIADUMUJUGOZUHQZBERUIULUOBEUKUNUHUGUJUCUATUHUHBUGEUNUHUD
+      UEUFTUB $.
+  $}
+
+  ${
+    lssdisjel.z $e |- .0. = ( 0g ` W ) $.
+    $( A vector of the first of two subspaces meeting only in zero lies in
+       the second exactly when it is zero.  Ported from theorem
+       "Submodule.mem__right__iff__eq__zero__of__disjoint" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lssdisjel $p |- ( ( ( W e. LMod /\ T e. S /\ U e. S ) /\ ( ( T i^i U )
+        = { .0. } /\ X e. T ) ) -> ( X e. U <-> X = .0. ) ) $=
+      ( clmod wcel w3a cin csn wceq wa wb simprr ibar syl elin bitrd bitr3id
+      simprl eleq2d elsng ) DHIBAICAIJZBCKZFLZMZEBIZNNZECIZUIUKNZEFMZUJUIUKULOU
+      EUHUIPZUIUKQRUJULEUGIZUMULEUFIUJUOEBCSUJUFUGEUEUHUIUBUCUAUJUIUOUMOUNEFBUD
+      RTT $.
+  $}
+
+  ${
+    lssdisjel2.z $e |- .0. = ( 0g ` W ) $.
+    $( A vector of the second of two subspaces meeting only in zero lies in
+       the first exactly when it is zero.  Ported from theorem
+       "Submodule.mem__left__iff__eq__zero__of__disjoint" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lssdisjel2 $p |- ( ( ( W e. LMod /\ T e. S /\ U e. S ) /\ ( ( T i^i U )
+        = { .0. } /\ X e. U ) ) -> ( X e. T <-> X = .0. ) ) $=
+      ( clmod wcel w3a cin csn wceq wa wb simprr iba syl elin bitrd bitr3id
+      simprl eleq2d elsng ) DHIBAICAIJZBCKZFLZMZECIZNNZEBIZUKUINZEFMZUJUIUKULOU
+      EUHUIPZUIUKQRUJULEUGIZUMULEUFIUJUOEBCSUJUFUGEUEUHUIUBUCUAUJUIUOUMOUNEFCUD
+      RTT $.
+  $}
+
+  ${
+    $d x y $.
+    $d x W $.
+    $d x S $.
+    $d x T $.
+    $d x U $.
+    $d x .0. $.
+    $d x .+ $.
+    $d y W $.
+    $d y S $.
+    $d y T $.
+    $d y U $.
+    $d y .0. $.
+    $d y .+ $.
+    lssdisjadd0.p $e |- .+ = ( +g ` W ) $.
+    lssdisjadd0.z $e |- .0. = ( 0g ` W ) $.
+    lssdisjadd0.s $e |- S = ( LSubSp ` W ) $.
+    $( Two subspaces meet only in zero exactly when a sum of a vector of
+       each is zero only if both are.  Ported from theorem
+       "Submodule.disjoint__iff__add__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lssdisjadd0 $p |- ( ( W e. LMod /\ T e. S /\ U e. S ) -> ( ( T i^i U )
+        = { .0. } <-> A. x e. T A. y e. U ( ( x .+ y ) = .0. -> ( x = .0. /\ y
+        = .0. ) ) ) ) $=
+      ( wcel wceq wi wral wa cfv wb syl adantr clmod w3a cin lssdisjral cminusg
+      csn cv co cgrp cbs simpl1 lmodgrp wss simpl2 lssss simpr sseldd grpinvid1
+      eqid simpl3 syl3anc eqcom bitr3di imbi1d ralbidva anbi2d ceqsralbv bitrdi
+      eqeq1 csubg lsssubg syl2anc subginvclb grpinveq0 anidm imbi12d bitr4d
+      bitrd ) GUALZEDLZFDLZUBZEFUCHUFMAUGZFLZWCHMZNZAEOWCBUGZCUHHMZWEWGHMZPZNZB
+      FOZAEOADEFGHJKUDWBWLWFAEWBWCELZPZWLWCGUEQZQZFLZWEWPHMZPZNZWFWNWLWGWPMZWJN
+      ZBFOWTWNWKXBBFWNWGFLZPZWHXAWJXDWPWGMZWHXAXDGUILZWCGUJQZLZWGXGLXEWHRWNXFXC
+      WNVSXFVSVTWAWMUKZGULSZTWNXHXCWNEXGWCWNVTEXGUMVSVTWAWMUNDEXGGXGUSZKUOSWBWM
+      UPUQZTXDFXGWGWNFXGUMZXCWNWAXMVSVTWAWMUTZDFXGGXKKUOSTWNXCUPUQXGCGWOWCWGHXK
+      IJWOUSZURVAWPWGVBVCVDVEWJWSBWPFXAWIWRWEWGWPHVIVFVGVHWNWQWDWSWEWNFGVJQLZXH
+      WQWDRWNVSWAXPXIXNDFGKVKVLXLXGFGWOWCXKXOVMVLWNWSWEWEPWEWNWRWEWEWNXFXHWRWER
+      XJXLXGGWOWCHXKJXOVNVLVFWEVOVHVPVRVEVQ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x z $.
+    $d x W $.
+    $d x S $.
+    $d x T $.
+    $d x U $.
+    $d x V $.
+    $d x .+ $.
+    $d x .(+) $.
+    $d y z $.
+    $d y W $.
+    $d y S $.
+    $d y T $.
+    $d y U $.
+    $d y V $.
+    $d y .+ $.
+    $d y .(+) $.
+    $d z W $.
+    $d z S $.
+    $d z T $.
+    $d z U $.
+    $d z V $.
+    $d z .+ $.
+    $d z .(+) $.
+    lsmeqbas.v $e |- V = ( Base ` W ) $.
+    lsmeqbas.p $e |- .+ = ( +g ` W ) $.
+    lsmeqbas.s $e |- S = ( LSubSp ` W ) $.
+    lsmeqbas.m $e |- .(+) = ( LSSum ` W ) $.
+    $( The sum of two subspaces is the whole space exactly when every vector
+       is a sum of a vector of each.  Ported from theorem
+       "Submodule.sup__eq__top__iff" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmeqbas $p |- ( ( W e. LMod /\ T e. S /\ U e. S ) -> ( ( T .(+) U ) =
+        V <-> A. x e. V E. y e. T E. z e. U x = ( y .+ z ) ) ) $=
+      ( wcel co wss cv syl syl2anc clmod wceq wrex wral wa wb cmnd cgrp lmodgrp
+      w3a simp1 grpmnd simp2 lssss simp3 lsmssv syl3anc ibar eqss bitr4di dfss3
+      csubg cfv lsssubg lsmelval ralbidv bitrid bitr3d ) JUAOZGFOZHFOZUJZIGHEPZ
+      QZVMIUBZARZBRCRDPUBCHUCBGUCZAIUDZVLVNVMIQZVNUEZVOVLVSVNVTUFVLJUGOZGIQZHIQ
+      ZVSVLJUHOZWAVLVIWDVIVJVKUKZJUISJULSVLVJWBVIVJVKUMZFGIJKMUNSVLVKWCVIVJVKUO
+      ZFHIJKMUNSIEGHJKNUPUQVSVNURSVMIUSUTVNVPVMOZAIUDVLVRAIVMVAVLWHVQAIVLGJVBVC
+      ZOZHWIOZWHVQUFVLVIVJWJWEWFFGJMVDTVLVIVKWKWEWGFHJMVDTBCDEGHJVPLNVETVFVGVH
+      $.
+  $}
+
+  ${
+    $d x y $.
+    $d x z $.
+    $d x W $.
+    $d x S $.
+    $d x T $.
+    $d x U $.
+    $d x .+ $.
+    $d x .(+) $.
+    $d y z $.
+    $d y W $.
+    $d y S $.
+    $d y T $.
+    $d y U $.
+    $d y .+ $.
+    $d y .(+) $.
+    $d z W $.
+    $d z S $.
+    $d z T $.
+    $d z U $.
+    $d z .+ $.
+    $d z .(+) $.
+    $d x ps $.
+    $d y ph $.
+    $d z ph $.
+    lsmral.p $e |- .+ = ( +g ` W ) $.
+    lsmral.s $e |- S = ( LSubSp ` W ) $.
+    lsmral.m $e |- .(+) = ( LSSum ` W ) $.
+    lsmral.h $e |- ( x = ( y .+ z ) -> ( ph <-> ps ) ) $.
+    $( A property holds for every vector of the sum of two subspaces exactly
+       when it holds for every sum of a vector of each.  Ported from theorem
+       "Submodule.forall__mem__sup" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmral $p |- ( ( W e. LMod /\ T e. S /\ U e. S ) -> ( A. x e. ( T .(+)
+        U ) ph <-> A. y e. T A. z e. U ps ) ) $=
+      ( wcel co wral cv syl2anc clmod w3a cmpo crn csubg cfv wceq simp1 lsssubg
+      simp2 simp3 cbs eqid lsmval raleqdv cvv wb ovex a1i rgen2 ralrnmpo bitrdi
+      wa ax-mp ) KUAPZIHPZJHPZUBZACIJGQZRACDEIJDSZESZFQZUCZUDZRZBEJRDIRZVHACVIV
+      NVHIKUEUFZPZJVQPZVIVNUGVHVEVFVRVEVFVGUHZVEVFVGUJHIKMUITVHVEVGVSVTVEVFVGUK
+      HJKMUITDEKULUFZFGIJKWAUMLNUNTUOVLUPPZEJRDIRVOVPUQWBDEIJWBVJIPVKJPVCVJVKFU
+      RUSUTABDECIJVLVMUPVMUMOVAVDVB $.
+  $}
+
+  ${
+    $d x y $.
+    $d x z $.
+    $d x W $.
+    $d x S $.
+    $d x T $.
+    $d x U $.
+    $d x .+ $.
+    $d x .(+) $.
+    $d y z $.
+    $d y W $.
+    $d y S $.
+    $d y T $.
+    $d y U $.
+    $d y .+ $.
+    $d y .(+) $.
+    $d z W $.
+    $d z S $.
+    $d z T $.
+    $d z U $.
+    $d z .+ $.
+    $d z .(+) $.
+    $d x ps $.
+    $d y ph $.
+    $d z ph $.
+    lsmrex.p $e |- .+ = ( +g ` W ) $.
+    lsmrex.s $e |- S = ( LSubSp ` W ) $.
+    lsmrex.m $e |- .(+) = ( LSSum ` W ) $.
+    lsmrex.h $e |- ( x = ( y .+ z ) -> ( ph <-> ps ) ) $.
+    $( A property holds for some vector of the sum of two subspaces exactly
+       when it holds for some sum of a vector of each.  Ported from theorem
+       "Submodule.exists__mem__sup" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmrex $p |- ( ( W e. LMod /\ T e. S /\ U e. S ) -> ( E. x e. ( T .(+)
+        U ) ph <-> E. y e. T E. z e. U ps ) ) $=
+      ( wcel co wrex cv syl2anc clmod w3a cmpo crn csubg cfv wceq simp1 lsssubg
+      simp2 simp3 cbs eqid lsmval rexeqdv cvv wral wb ovex rgen2 rexrnmpo ax-mp
+      wa a1i bitrdi ) KUAPZIHPZJHPZUBZACIJGQZRACDEIJDSZESZFQZUCZUDZRZBEJRDIRZVI
+      ACVJVOVIIKUEUFZPZJVRPZVJVOUGVIVFVGVSVFVGVHUHZVFVGVHUJHIKMUITVIVFVHVTWAVFV
+      GVHUKHJKMUITDEKULUFZFGIJKWBUMLNUNTUOVMUPPZEJUQDIUQVPVQURWCDEIJWCVKIPVLJPV
+      CVKVLFUSVDUTABDECIJVMVNUPVNUMOVAVBVE $.
+  $}
+
+  ${
     $d j k v w .+ $.  $d j k F $.  $d j k v w K $.  $d j k v w N $.
     $d j k v w .x. $.  $d j k v w U $.  $d j k V $.  $d j k v w W $.
     $d j k v w X $.  $d j k v w Y $.  $d j k v w ph $.

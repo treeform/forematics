@@ -593791,6 +593791,427 @@ $)
       XDWFUJVEVDXEXCWJXFPXKABDEWBWSJVCTUQVFVG $.
   $}
 
+  ${
+    $d x y $.
+    lnumvarred.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp
+      x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( The Church numeral of ` N ` applied to the variables of index one and
+       zero reduces to its own body.  This is set.mm infrastructure for lambda
+       calculus, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumvarred $p |- ( N e. NN0 -> ( ( ( LNum ` N ) LApp ( LVar ` 1 ) )
+        LApp ( LVar ` 0 ) ) ( t* ` LBeta ) ( S ` N ) ) $=
+      ( cn0 wcel clnum cfv c1 clvar clapp co cc0 clbeta wbr cvv a1i lvarcl syl
+      crtcl cv cmpo csn cxp cseq 1nn0 0nn0 eqid lnumbeta2 syl3anc fveq1i breq2d
+      id wceq mpbird ) DFGZDHIJKIZLMNKIZLMZDCIZOUAIZPUTDABQQURAUBLMUCFUSUDUENUF
+      ZIZVBPZUQUQURFGZUSFGZVEUQUNUQJFGZVFVHUQUGRJSTUQNFGZVGVIUQUHRNSTABVCURDUSV
+      CUIUJUKUQVAVDUTVBVAVDUOUQDCVCEULRUMUP $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y G $.
+    $d x y $.
+    $d i j T $.
+    $d i j U $.
+    $d i j N $.
+    $d i j F $.
+    $d i j X $.
+    $d i j G $.
+    $d i j Y $.
+    $d i j K $.
+    $d i j V $.
+    lappitersub.t $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { X } ) ) $.
+    lappitersub.u $e |- U = seq 0 ( ( x e. _V , y e. _V |-> ( G LApp x ) ) , (
+      NN0 X. { Y } ) ) $.
+    $( Substitution acts on the iterates of an application through the
+       applied term and the starting term:  if substitution turns ` F ` into `
+       G ` and ` X ` into ` Y ` , it turns the ` N ` -th iterate of ` F ` on `
+       X ` into the ` N ` -th iterate of ` G ` on ` Y ` .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lappitersub $p |- ( ( ( N e. NN0 /\ F e. NN0 /\ X e. NN0 ) /\ ( K e.
+        NN0 /\ V e. NN0 ) /\ ( ( K ( LSub ` F ) V ) = G /\ ( K ( LSub ` X ) V )
+        = Y ) ) -> ( K ( LSub ` ( T ` N ) ) V ) = ( U ` N ) ) $=
+      ( cn0 clsub cfv co wceq syl fveq2d vi vj wcel w3a wa id simp1 cv c1 caddc
+      cc0 oveqd eqeq12d simp3 lappiter0 simpr eqtrd simp2 lsubcl syl3anc eleq1d
+      simpl mpbid eqtr4d lappitersuc lappitercl lsubapp oveq12d nn0indd syl2anc
+      clapp jca ) HNUCZENUCZJNUCZUDZGNUCZINUCZUEZGIEOPQZFRZGIJOPZQZKRZUEZUDZWFV
+      MGIHCPZOPZQZHDPZRZWFUFWFVPVMVPVSWEUGZVMVNVOUGSWFGIUAUHZCPZOPZQZWMDPZRGIUK
+      CPZOPZQZUKDPZRGIUBUHZCPZOPZQZXBDPZRZGIXBUIUJQZCPZOPZQZXHDPZRWKUAUBHWMUKRZ
+      WPWTWQXAXMWOWSGIXMWNWROXMWMUKCXMUFZTTULXMWMUKDXNTUMWMXBRZWPXEWQXFXOWOXDGI
+      XOWNXCOXOWMXBCXOUFZTTULXOWMXBDXPTUMWMXHRZWPXKWQXLXQWOXJGIXQWNXIOXQWMXHCXQ
+      UFZTTULXQWMXHDXRTUMWMHRZWPWIWQWJXSWOWHGIXSWNWGOXSWMHCXSUFZTTULXSWMHDXTTUM
+      WFWTKXAWFWTWCKWFWSWBGIWFWRJOWFVOWRJRWFVPVOWLVMVNVOUNZSZABCENJLUOSTULWFWEW
+      DVPVSWEUNZWAWDUPSZUQWFKNUCZXAKRWFWCNUCZYEWFVOVQVRYFYBWFVSVQVPVSWEURZVQVRV
+      BZSWFVSVRYGVQVRUPZSJIGUSUTWFWCKNYDVAVCABDFNKMUOSVDWFXBNUCZUEZXGUEZXKFXFVK
+      QZXLYLXKVTXEVKQZYMYLXKGIEXCVKQZOPZQZYNYLXJYPGIYLXIYOOYLYJXIYORYLYKYJYKXGV
+      BZWFYJUPSZABCEXBJLVESTULYLVNXCNUCZUEZVSUEYQYNRYLUUAVSYLVNYTYLVPVNYLWFVPYL
+      YKWFYRWFYJVBSZWLSZVMVNVOURSZYLYJVNVOYTYSUUDYLVPVOUUCYASABCEXBJLVFUTVLYLVQ
+      VRYLVSVQYLWFVSUUBYGSZYHSYLVSVRUUEYISVLVLEXCIGVGSUQYLVTFXEXFVKYLWEWAYLWFWE
+      UUBYCSWAWDVBSYKXGUPVHUQYLYJXLYMRYSABDFXBKMVESVDVIVJ $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y G $.
+    $d x y $.
+    $d i j T $.
+    $d i j U $.
+    $d i j N $.
+    $d i j F $.
+    $d i j X $.
+    $d i j G $.
+    $d i j Y $.
+    $d i j C $.
+    lappiterlift.t $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { X } ) ) $.
+    lappiterlift.u $e |- U = seq 0 ( ( x e. _V , y e. _V |-> ( G LApp x ) ) , (
+      NN0 X. { Y } ) ) $.
+    $( Lifting acts on the iterates of an application through the applied
+       term and the starting term:  if lifting turns ` F ` into ` G ` and ` X `
+       into ` Y ` , it turns the ` N ` -th iterate of ` F ` on ` X ` into the `
+       N ` -th iterate of ` G ` on ` Y ` .  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lappiterlift $p |- ( ( ( N e. NN0 /\ F e. NN0 /\ X e. NN0 ) /\ C e. NN0
+        /\ ( ( ( LLift ` F ) ` C ) = G /\ ( ( LLift ` X ) ` C ) = Y ) ) -> ( (
+        LLift ` ( T ` N ) ) ` C ) = ( U ` N ) ) $=
+      ( cn0 wcel cllift cfv wceq syl fveq2d fveq1d vi vj w3a wa id simp1 cv cc0
+      c1 caddc eqeq12d simp3 lappiter0 simpr eqtrd simp2 lliftcl syl2anc eleq1d
+      mpbid clapp simpl lappitersuc lappitercl syl3anc lliftapp oveq12d nn0indd
+      co eqtr4d ) HMNZFMNZIMNZUCZCMNZCFOPPZGQZCIOPZPZJQZUDZUCZWBVKCHDPZOPZPZHEP
+      ZQZWBUEWBVNVKVNVOWAUFZVKVLVMUFRWBCUAUGZDPZOPZPZWIEPZQCUHDPZOPZPZUHEPZQCUB
+      UGZDPZOPZPZWREPZQZCWRUIUJVIZDPZOPZPZXDEPZQWGUAUBHWIUHQZWLWPWMWQXICWKWOXIW
+      JWNOXIWIUHDXIUEZSSTXIWIUHEXJSUKWIWRQZWLXAWMXBXKCWKWTXKWJWSOXKWIWRDXKUEZSS
+      TXKWIWREXLSUKWIXDQZWLXGWMXHXMCWKXFXMWJXEOXMWIXDDXMUEZSSTXMWIXDEXNSUKWIHQZ
+      WLWEWMWFXOCWKWDXOWJWCOXOWIHDXOUEZSSTXOWIHEXPSUKWBWPJWQWBWPVSJWBCWOVRWBWNI
+      OWBVMWNIQWBVNVMWHVKVLVMULZRZABDFMIKUMRSTWBWAVTVNVOWAULZVQVTUNRZUOWBJMNZWQ
+      JQWBVSMNZYAWBVMVOYBXRVNVOWAUPZCIUQURWBVSJMXTUSUTABEGMJLUMRVJWBWRMNZUDZXCU
+      DZXGGXBVAVIZXHYFXGVPXAVAVIZYGYFXGCFWSVAVIZOPZPZYHYFCXFYJYFXEYIOYFYDXEYIQY
+      FYEYDYEXCVBZWBYDUNRZABDFWRIKVCRSTYFVLWSMNZVOYKYHQYFVNVLYFWBVNYFYEWBYLWBYD
+      VBRZWHRZVKVLVMUPRZYFYDVLVMYNYMYQYFVNVMYPXQRABDFWRIKVDVEYFWBVOYOYCRFWSCVFV
+      EUOYFVPGXAXBVAYFWAVQYFWBWAYOXSRVQVTVBRYEXCUNVGUOYFYDXHYGQYMABEGWRJLVCRVJV
+      HUR $.
+  $}
+
+  ${
+    $d x y $.
+    $( The successor term, written lambda n f x . f ( n f x ) in usual
+       notation, applied to the Church numeral of ` N ` reduces to the Church
+       numeral of ` ( N + 1 ) ` .  This is set.mm infrastructure for lambda
+       calculus, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumsucred $p |- ( N e. NN0 -> ( ( LAbs ` ( LAbs ` ( LAbs ` ( ( LVar `
+        1 ) LApp ( ( ( LVar ` 2 ) LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) )
+        ) LApp ( LNum ` N ) ) ( t* ` LBeta ) ( LNum ` ( N + 1 ) ) ) $=
+      ( vx cn0 wcel c1 cfv c2 clapp co cc0 clabs wbr clsub a1i syl syl2anc wceq
+      fveq2d wa jca vy clvar clnum clbeta crtcl 1nn0 lvarcl 2nn0 lappcl2 labscl
+      caddc 0nn0 lnumcl lbetasbeta cllift lsubabs syl3anc 0p1e1 lnumlift eqeq2d
+      id oveq12d mpbid 1p1e2 eqtrd lsubapp oveq2d oveq1d w3a clt 3jca lsubvarlt
+      1lt2 lsubvareq 2pos breq2d cvv cv cmpo csn cxp cseq lnumvarred lbetasapp2
+      eqid lbetasabs lnumbodysuc eqcomd nn0addcld lnumval mpbird lbetastr ) ACD
+      ZEUBFZGUBFZWNHIZJUBFZHIZHIZKFZKFZKFAUCFZHIZWNXBWNHIZWQHIZHIZKFZKFZUDUEFZL
+      ZXHAEUKIZUCFZXILZXCXLXILWMXCJXBXAMFIZXILZXJWMXACDZXBCDZXOWMWTCDZXPWMWSCDZ
+      XRWMWNCDZWRCDZXSWMECDZXTYBWMUFNZEUGOZWMWPCDZWQCDZYAWMWOCDZXTYEWMGCDZYGYHW
+      MUHNZGUGOZYDWOWNUIPZWMJCDZYFYLWMULNZJUGOZWPWQUIPZWNWRUIPZWSUJOZWTUJOWMWMX
+      QWMVAZAUMOZXAXBUNPWMXNXHXCXIWMXNGXBWNMFIZGXBWOMFIZYTHIZGXBWQMFIZHIZHIZKFZ
+      KFZXHWMXNYTGXBWPMFIZUUCHIZHIZKFZKFZUUGWMXNYTGXBWRMFIZHIZKFZKFZUULWMXNGXBW
+      SMFZIZKFZKFZUUPWMXNEXBWTMFZIZKFZUUTWMXNJEUKIZJXBUOFFZUVAIZKFZQZXNUVCQWMXR
+      YLXQUVHYQYMYSWTXBJUPUQWMUVGUVCXNWMUVFUVBKWMUVDEUVEXBUVAUVDEQWMURNWMWMYLUV
+      EXBQYRYMJAUSPZVBRUTVCWMUVBUUSKWMUVBEEUKIZUVEUUQIZKFZQZUVBUUSQWMXSYBXQUVMY
+      PYCYSWSXBEUPUQWMUVLUUSUVBWMUVKUURKWMUVJGUVEXBUUQUVJGQWMVDNUVIVBRUTVCRVEWM
+      UUSUUOKWMUURUUNKWMXTYASZYHXQSZSUURUUNQWMUVNUVOWMXTYAYDYOTWMYHXQYIYSTZTWNW
+      RXBGVFORRVEWMUUOUUKKWMUUNUUJKWMUUMUUIYTHWMYEYFSZUVOSUUMUUIQWMUVQUVOWMYEYF
+      YKYNTUVPTWPWQXBGVFOVGRRVEWMUUKUUFKWMUUJUUEKWMUUIUUDYTHWMUUHUUBUUCHWMYGXTS
+      ZUVOSUUHUUBQWMUVRUVOWMYGXTYJYDTUVPTWOWNXBGVFOVHVGRRVEWMUUFXGKWMUUEXFKWMYT
+      WNUUDXEHWMYBYHXQVIZEGVJLZSYTWNQWMUVSUVTWMYBYHXQYCYIYSVKUVTWMVMNTXBGEVLOZW
+      MUUBXDUUCWQHWMUUAXBYTWNHWMYHXQUUAXBQYIYSXBGVNPUWAVBWMYLYHXQVIZJGVJLZSUUCW
+      QQWMUWBUWCWMYLYHXQYMYIYSVKUWCWMVONTXBGJVLOVBVBRRVEVPVCWMXMXHXKBUAVQVQWNBV
+      RHIVSCWQVTWAJWBZFZKFZKFZXILZWMXHWNAUWDFZHIZKFZKFZXILZUWHWMXGUWKXILZUWMWMX
+      FUWJXILZUWNWMXEUWIXILZXTUWOWMWMUWPYRBUAUWDAUWDWEZWCOYDXEUWIWNWDPXFUWJWFOX
+      GUWKWFOWMUWLUWGXHXIWMUWKUWFKWMUWJUWEKWMUWEUWJWMWMUWEUWJQYRBUAUWDAUWQWGOWH
+      RRVPVCWMXLUWGXHXIWMXKCDXLUWGQWMAEYRYCWIBUAXKWJOVPWKXCXHXLWLP $.
+  $}
+
+  ${
+    $d x y $.
+    $( The addition term, written lambda m n f x . m f ( n f x ) in usual
+       notation, applied to the Church numerals of ` M ` and ` N ` reduces to
+       the Church numeral of ` ( M + N ) ` .  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lnumaddred $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( LAbs ` ( LAbs ` (
+        LAbs ` ( LAbs ` ( ( ( LVar ` 3 ) LApp ( LVar ` 1 ) ) LApp ( ( ( LVar `
+        2 ) LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) ) ) LApp ( LNum ` M )
+        ) LApp ( LNum ` N ) ) ( t* ` LBeta ) ( LNum ` ( M + N ) ) ) $=
+      ( cn0 wcel wa c3 cfv c1 clapp co c2 cc0 clabs wbr syl syl2anc wceq fveq2d
+      clsub jca vx vy clvar clnum clbeta crtcl caddc 3nn0 a1i 1nn0 lappcl2 2nn0
+      lvarcl 0nn0 labscl simpl lnumcl lbetasbeta lsubabs syl3anc 0p1e1 lnumlift
+      cllift oveq12d eqeq2d mpbid 1p1e2 eqtrd 2p1e3 oveq1d oveq2d lsubvareq w3a
+      lsubapp clt 3jca 1lt3 lsubvarlt 2lt3 3pos breq2d simpr lbetasapp1 lnumsub
+      1lt2 2pos lbetastr cvv cmpo csn cxp cseq lnumvarred lbetasapp2 lnumbodycl
+      cv eqid lnumbeta2 lappiteradd eqcomd lbetasabs nn0addcld lnumval mpbird )
+      ACDZBCDZEZFUCGZHUCGZIJZKUCGZXIIJZLUCGZIJZIJZMGZMGZMGZMGAUDGZIJZBUDGZIJZXS
+      XIIJZYAXIIJZXMIJZIJZMGZMGZUEUFGZNZYHABUGJZUDGZYINZYBYLYINXGYBYCXNIJZMGZMG
+      ZMGZYAIJZYINZYRYHYINZYJXGXTYQYINZYACDZYSXGXTLXSXRSGJZYINZUUAXGXRCDZXSCDZU
+      UDXGXQCDZUUEXGXPCDZUUGXGXOCDZUUHXGXJCDZXNCDZUUIXGXHCDZXICDZUUJXGFCDZUULUU
+      NXGUHUIZFUMOZXGHCDZUUMUUQXGUJUIZHUMOZXHXIUKPZXGXLCDZXMCDZUUKXGXKCDZUUMUVA
+      XGKCDZUVCUVDXGULUIZKUMOZUUSXKXIUKPZXGLCDZUVBUVHXGUNUIZLUMOZXLXMUKPZXJXNUK
+      PZXOUOOZXPUOOZXQUOOXGXEUUFXEXFUPZAUQOZXRXSURPXGUUCYQXTYIXGUUCFXSXHSGJZFXS
+      XISGZJZIJZFXSXKSGZJZUVSIJZFXSXMSGZJZIJZIJZMGZMGZMGZYQXGUUCUVTFXSXLSGZJZUW
+      EIJZIJZMGZMGZMGZUWJXGUUCFXSXJSGJZFXSXNSGZJZIJZMGZMGZMGZUWQXGUUCFXSXOSGZJZ
+      MGZMGZMGZUXDXGUUCKXSXPSGZJZMGZMGZUXIXGUUCHXSXQSGZJZMGZUXMXGUUCLHUGJZLXSVC
+      GGZUXNJZMGZQZUUCUXPQXGUUGUVHUUFUYAUVNUVIUVPXQXSLUSUTXGUXTUXPUUCXGUXSUXOMX
+      GUXQHUXRXSUXNUXQHQXGVAUIZXGXEUVHUXRXSQUVOUVILAVBPZVDRVEVFXGUXOUXLMXGUXOHH
+      UGJZUXRUXJJZMGZQZUXOUXLQXGUUHUUQUUFUYGUVMUURUVPXPXSHUSUTXGUYFUXLUXOXGUYEU
+      XKMXGUYDKUXRXSUXJUYDKQXGVGUIZUYCVDRVEVFRVHXGUXLUXHMXGUXKUXGMXGUXKKHUGJZUX
+      RUXEJZMGZQZUXKUXGQXGUUIUVDUUFUYLUVLUVEUVPXOXSKUSUTXGUYKUXGUXKXGUYJUXFMXGU
+      YIFUXRXSUXEUYIFQXGVIUIUYCVDRVEVFRRVHXGUXHUXCMXGUXGUXBMXGUXFUXAMXGUUJUUKEZ
+      UUNUUFEZEUXFUXAQXGUYMUYNXGUUJUUKUUTUVKTXGUUNUUFUUOUVPTZTXJXNXSFVNORRRVHXG
+      UXCUWPMXGUXBUWOMXGUXAUWNMXGUWRUVTUWTUWMIXGUULUUMEZUYNEUWRUVTQXGUYPUYNXGUU
+      LUUMUUPUUSTUYOTXHXIXSFVNOXGUVAUVBEZUYNEUWTUWMQXGUYQUYNXGUVAUVBUVGUVJTZUYO
+      TXLXMXSFVNOVDRRRVHXGUWPUWIMXGUWOUWHMXGUWNUWGMXGUWMUWFUVTIXGUWLUWCUWEIXGUV
+      CUUMEZUYNEUWLUWCQXGUYSUYNXGUVCUUMUVFUUSTZUYOTXKXIXSFVNOVJVKRRRVHXGUWIYPMX
+      GUWHYOMXGUWGYNMXGUVTYCUWFXNIXGUVQXSUVSXIIXGUUNUUFUVQXSQUUOUVPXSFVLPXGUUQU
+      UNUUFVMZHFVONZEUVSXIQXGVUAVUBXGUUQUUNUUFUURUUOUVPVPVUBXGVQUITXSFHVROZVDXG
+      UWCXLUWEXMIXGUWBXKUVSXIIXGUVDUUNUUFVMZKFVONZEUWBXKQXGVUDVUEXGUVDUUNUUFUVE
+      UUOUVPVPVUEXGVSUITXSFKVROVUCVDXGUVHUUNUUFVMZLFVONZEUWEXMQXGVUFVUGXGUVHUUN
+      UUFUVIUUOUVPVPVUGXGVTUITXSFLVROVDVDRRRVHWAVFXGXFUUBXEXFWBZBUQOZXTYQYAWCPX
+      GYRLYAYPSGJZYINZYTXGYPCDZUUBVUKXGYOCDZVULXGYNCDZVUMXGYCCDZUUKVUNXGUUFUUMV
+      UOUVPUUSXSXIUKPZUVKYCXNUKPZYNUOOZYOUOOVUIYPYAURPXGVUJYHYRYIXGVUJKYAXSSGJZ
+      KYAUVRJZIJZKYAUWAJZVUTIJZKYAUWDJZIJZIJZMGZMGZYHXGVUJVVAKYAUWKJZVVDIJZIJZM
+      GZMGZVVHXGVUJKYAYCSGJZKYAUWSJZIJZMGZMGZVVMXGVUJKYAYNSGZJZMGZMGZVVRXGVUJHY
+      AYOSGZJZMGZVWBXGVUJUXQLYAVCGGZVWCJZMGZQZVUJVWEQXGVUMUVHUUBVWIVURUVIVUIYOY
+      ALUSUTXGVWHVWEVUJXGVWGVWDMXGUXQHVWFYAVWCUYBXGXFUVHVWFYAQVUHUVILBVBPZVDRVE
+      VFXGVWDVWAMXGVWDUYDVWFVVSJZMGZQZVWDVWAQXGVUNUUQUUBVWMVUQUURVUIYNYAHUSUTXG
+      VWLVWAVWDXGVWKVVTMXGUYDKVWFYAVVSUYHVWJVDRVEVFRVHXGVWAVVQMXGVVTVVPMXGVUOUU
+      KEZUVDUUBEZEVVTVVPQXGVWNVWOXGVUOUUKVUPUVKTXGUVDUUBUVEVUITZTYCXNYAKVNORRVH
+      XGVVQVVLMXGVVPVVKMXGVVNVVAVVOVVJIXGUUFUUMEZVWOEVVNVVAQXGVWQVWOXGUUFUUMUVP
+      UUSTVWPTXSXIYAKVNOXGUYQVWOEVVOVVJQXGUYQVWOUYRVWPTXLXMYAKVNOVDRRVHXGVVLVVG
+      MXGVVKVVFMXGVVJVVEVVAIXGVVIVVCVVDIXGUYSVWOEVVIVVCQXGUYSVWOUYTVWPTXKXIYAKV
+      NOVJVKRRVHXGVVGYGMXGVVFYFMXGVVAYCVVEYEIXGVUSXSVUTXIIXGXEUVDUUBVUSXSQUVOUV
+      EVUIYAKAWDUTXGUUQUVDUUBVMZHKVONZEVUTXIQXGVWRVWSXGUUQUVDUUBUURUVEVUIVPVWSX
+      GWEUITYAKHVROZVDXGVVCYDVVDXMIXGVVBYAVUTXIIXGUVDUUBVVBYAQUVEVUIYAKVLPVWTVD
+      XGUVHUVDUUBVMZLKVONZEVVDXMQXGVXAVXBXGUVHUVDUUBUVIUVEVUIVPVXBXGWFUITYAKLVR
+      OVDVDRRVHWAVFYBYRYHWGPXGYMYHYKUAUBWHWHXIUAWPIJWIZCXMWJWKLWLZGZMGZMGZYINZX
+      GYGVXFYINZVXHXGYFVXEYINZVXIXGYFYCBVXDGZIJZYINZVXLVXEYINZVXJXGYEVXKYINZVUO
+      VXMXGXFVXOVUHUAUBVXDBVXDWQZWMOVUPYEVXKYCWNPXGVXLAVXCCVXKWJWKLWLZGZYINZVXN
+      XGXEUUMVXKCDZVXSUVOUUSXGXFVXTVUHUAUBVXDBVXPWOOUAUBVXQXIAVXKVXQWQZWRUTXGVX
+      RVXEVXLYIXGVXEVXRXGXEXFVXEVXRQUVOVUHUAUBVXDVXQXIABXMVXPVYAWSPWTWAVFYFVXLV
+      XEWGPYFVXEXAOYGVXFXAOXGYLVXGYHYIXGYKCDYLVXGQXGABUVOVUHXBUAUBYKXCOWAXDYBYH
+      YLWGP $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y $.
+    $d i j S $.
+    $d i j W $.
+    $d i j M $.
+    $d i j N $.
+    lnummuliter.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp
+      x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    lnummuliter.w $e |- W = seq 0 ( ( x e. _V , y e. _V |-> ( ( ( LNum ` N )
+      LApp ( LVar ` 1 ) ) LApp x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( Iterating ` M ` times the application of the Church numeral of ` N `
+       and the variable of index one, starting from the variable of index zero,
+       reduces to the body of the Church numeral of ` ( M x. N ) ` .  This is
+       set.mm infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lnummuliter $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( W ` M ) ( t* ` LBeta
+        ) ( S ` ( M x. N ) ) ) $=
+      ( cn0 wcel cfv cmul co wbr cc0 c1 wceq fveq2d breq12d syl vi vj wa clbeta
+      crtcl id simpl cv caddc oveq1d clvar 0nn0 a1i lvarcl lbetasrefl lappiter0
+      clnum clapp simpr nn0cnd mul02d lnumbody0 eqtrd mpbird cvv csn cxp lnumcl
+      cmpo cseq 1nn0 lappcl2 lbetasapp2 nn0mulcld lnumbodycl lnumbeta2 lbetastr
+      syl2anc eqid syl3anc lappitersuc adddird mullidd oveq2d addcomd nn0indd
+      lappiteradd ) DIJZEIJZUCZWJWHDFKZDELMZCKZUDUEKZNZWJUFWHWIUGWJUAUHZFKZWPEL
+      MZCKZWNNOFKZOELMZCKZWNNZUBUHZFKZXDELMZCKZWNNZXDPUIMZFKZXIELMZCKZWNNZWOUAU
+      BDWPOQZWQWTWSXBWNXNWPOFXNUFZRXNWRXACXNWPOELXOUJRSWPXDQZWQXEWSXGWNXPWPXDFX
+      PUFZRXPWRXFCXPWPXDELXQUJRSWPXIQZWQXJWSXLWNXRWPXIFXRUFZRXRWRXKCXRWPXIELXSU
+      JRSWPDQZWQWKWSWMWNXTWPDFXTUFZRXTWRWLCXTWPDELYAUJRSWJXCOUKKZYBWNNZWJYBIJZY
+      CWJOIJZYDYEWJULUMOUNTZYBUOTWJWTYBXBYBWNWJYDWTYBQYFABFEUQKZPUKKZURMZIYBHUP
+      TWJXBOCKZYBWJXAOCWJEWJEWHWIUSZUTVARYJYBQWJABCGVBUMVCSVDWJXDIJZUCZXHUCZXMY
+      IXEURMZEABVEVEYHAUHURMVIIXGVFVGOVJZKZWNNZYNYOYIXGURMZWNNZYSYQWNNZYRYNXHYI
+      IJZYTYMXHUSYNYGIJZYHIJZUUBYNWIUUCYNWJWIYNYMWJYMXHUGZWJYLUGTYKTZEVHTYNPIJZ
+      UUDUUGYNVKUMZPUNTZYGYHVLVRXEXGYIVMVRYNWIUUDXGIJZUUAUUFUUIYNXFIJZUUJYNXDEY
+      NYMYLUUEWJYLUSTZUUFVNZABCXFGVOTABYPYHEXGYPVSZVPVTYOYSYQVQVRYNXJYOXLYQWNYN
+      YLXJYOQUULABFYIXDYBHWATYNXLEXFUIMZCKZYQYNXKUUOCYNXKXFEUIMZUUOYNXKXFPELMZU
+      IMUUQYNXDPEYNXDUULUTYNPUUHUTYNEUUFUTZWBYNUUREXFUIYNEUUSWCWDVCYNXFEYNXFUUM
+      UTUUSWEVCRYNWIUUKUUPYQQUUFUUMABCYPYHEXFYBGUUNWGVRVCSVDWFVR $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y M $.
+    $d x y N $.
+    $( The term lambda f . m ( n f ) , with the Church numerals of ` M ` and
+       ` N ` for m and n , reduces to the Church numeral of ` ( M x. N ) ` .
+       Proved with ~ lnumbeta1 , ~ lappitersub and ~ lnummuliter .  This is
+       set.mm infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lnummulabs $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( LAbs ` ( ( LNum ` M )
+        LApp ( ( LNum ` N ) LApp ( LVar ` 0 ) ) ) ) ( t* ` LBeta ) ( LNum ` ( M
+        x. N ) ) ) $=
+      ( vx vy cn0 wa cfv cc0 clvar clapp co clabs clbeta wbr c1 syl a1i syl2anc
+      wcel wceq clnum cmul crtcl cvv cmpo csn cxp cseq clsub cllift simpl simpr
+      lnumcl 0nn0 lvarcl lappcl2 eqid lnumbeta1 caddc lliftapp syl3anc lnumlift
+      cv cle 0le0 lliftvarge oveq12d eqtrd 0p1e1 fveq2d oveq2d breq2d mpbid w3a
+      1nn0 3jca jca lsubvareq 0lt1 lsubvarlt lappitersub lbetasstep lnummuliter
+      clt lbetasabs lbetastr nn0mulcld lnumval mpbird ) AESZBESZFZAUAGBUAGZHIGZ
+      JKZJKZLGZABUBKZUAGZMUCGZNWQWRCDUDUDOIGZCVCZJKUEEWNUFUGZHUHZGZLGZLGZWTNZWL
+      WPXFWTNZXHWLWPACDUDUDWMXAJKZXBJKUEXCHUHZGZLGZWTNZXMXFWTNZXIWLWPXMMNZXNWLW
+      POXJAXDGUIGZKZLGZMNZXPWLWPOHWOUJGGZXQKZLGZMNZXTWLWJWOESZYDWJWKUKZWLWMESZW
+      NESZYEWLWKYGWJWKULZBUMPZWLHESZYHYKWLUNQZHUOPZWMWNUPRCDXDWOAXDUQZURRWLYCXS
+      WPMWLYBXRLWLYAXJOXQWLYAWMHOUSKZIGZJKZXJWLYAHWMUJGGZHWNUJGGZJKZYQWLYGYHYKY
+      AYTTYJYMYLWMWNHUTVAWLYRWMYSYPJWLWKYKYRWMTYIYLHBVBRWLYKYKHHVDNZYSYPTYLYLUU
+      AWLVEQHHVFVAVGVHWLYPXAWMJWLYOOIYOOTWLVIQVJVKVHVKVJVLVMWLXSXMWPMWLXRXLLWLW
+      JXAESZYHVNZOESZXJESZFZOXJXAUIGKXJTZOXJWNUIGKWNTZFZVNXRXLTWLUUCUUFUUIWLWJU
+      UBYHYFWLUUDUUBUUDWLVOQZOUOPZYMVPWLUUDUUEUUJWLYGUUBUUEYJUUKWMXAUPRZVQWLUUG
+      UUHWLUUDUUEUUGUUJUULXJOVRRWLYKUUDUUEVNZHOWDNZFUUHWLUUMUUNWLYKUUDUUEYLUUJU
+      ULVPUUNWLVSQVQXJOHVTPVQVPCDXDXKXAXJOAXJWNWNYNXKUQZWAPVJVLVMWPXMWBPWLXLXEW
+      TNZXOWLWJWKUUPYFYICDXDABXKYNUUOWCRXLXEWEPWPXMXFWFRWPXFWEPWLWSXGWQWTWLWRES
+      WSXGTWLABYFYIWGCDWRWHPVLWI $.
+  $}
+
+  ${
+    $d x y $.
+    $( The multiplication term, written lambda m n f . m ( n f ) in usual
+       notation, applied to the Church numerals of ` M ` and ` N ` reduces to
+       the Church numeral of ` ( M x. N ) ` .  This is set.mm infrastructure
+       for lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lnummulred $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( LAbs ` ( LAbs ` (
+        LAbs ` ( ( LVar ` 2 ) LApp ( ( LVar ` 1 ) LApp ( LVar ` 0 ) ) ) ) ) )
+        LApp ( LNum ` M ) ) LApp ( LNum ` N ) ) ( t* ` LBeta ) ( LNum ` ( M x.
+        N ) ) ) $=
+      ( cn0 wcel wa c2 cfv c1 cc0 clapp co clabs wbr clsub a1i syl syl2anc wceq
+      fveq2d jca clvar clnum clbeta crtcl cmul 2nn0 lvarcl lappcl2 labscl simpl
+      1nn0 0nn0 lnumcl lbetasbeta caddc cllift lsubabs syl3anc lnumlift oveq12d
+      0p1e1 eqeq2d mpbid 1p1e2 eqtrd lsubapp oveq2d lsubvareq w3a clt 3jca 1lt2
+      lsubvarlt 2pos breq2d simpr lbetasapp1 lnumsub 0lt1 lbetastr lnummulabs )
+      ACDZBCDZEZFUAGZHUAGZIUAGZJKZJKZLGZLGZLGAUBGZJKZBUBGZJKZWLWNWGJKZJKZLGZUCU
+      DGZMZWRABUEKUBGZWSMZWOXAWSMWDWOWLWHJKZLGZLGZWNJKZWSMZXFWRWSMZWTWDWMXEWSMZ
+      WNCDZXGWDWMIWLWKNGKZWSMZXIWDWKCDZWLCDZXLWDWJCDZXMWDWICDZXOWDWECDZWHCDZXPW
+      DFCDZXQXSWDUFOZFUGPZWDWFCDZWGCDZXRWDHCDZYBYDWDUKOZHUGPZWDICDZYCYGWDULOZIU
+      GPZWFWGUHQZWEWHUHQZWIUIPZWJUIPWDWBXNWBWCUJZAUMPZWKWLUNQWDXKXEWMWSWDXKFWLW
+      ENGKZFWLWFNGZKZFWLWGNGZKZJKZJKZLGZLGZXEWDXKYOFWLWHNGZKZJKZLGZLGZUUCWDXKFW
+      LWINGZKZLGZLGZUUHWDXKHWLWJNGZKZLGZUULWDXKIHUOKZIWLUPGGZUUMKZLGZRZXKUUORWD
+      XOYGXNUUTYLYHYNWJWLIUQURWDUUSUUOXKWDUURUUNLWDUUPHUUQWLUUMUUPHRWDVAOZWDWBY
+      GUUQWLRYMYHIAUSQZUTSVBVCWDUUNUUKLWDUUNHHUOKZUUQUUIKZLGZRZUUNUUKRWDXPYDXNU
+      VFYKYEYNWIWLHUQURWDUVEUUKUUNWDUVDUUJLWDUVCFUUQWLUUIUVCFRWDVDOUVBUTSVBVCSV
+      EWDUUKUUGLWDUUJUUFLWDXQXREZXSXNEZEUUJUUFRWDUVGUVHWDXQXRYAYJTWDXSXNXTYNTZT
+      WEWHWLFVFPSSVEWDUUGUUBLWDUUFUUALWDUUEYTYOJWDYBYCEZUVHEUUEYTRWDUVJUVHWDYBY
+      CYFYITZUVITWFWGWLFVFPVGSSVEWDUUBXDLWDUUAXCLWDYOWLYTWHJWDXSXNYOWLRXTYNWLFV
+      HQWDYQWFYSWGJWDYDXSXNVIZHFVJMZEYQWFRWDUVLUVMWDYDXSXNYEXTYNVKUVMWDVLOTWLFH
+      VMPWDYGXSXNVIZIFVJMZEYSWGRWDUVNUVOWDYGXSXNYHXTYNVKUVOWDVNOTWLFIVMPUTUTSSV
+      EVOVCWDWCXJWBWCVPZBUMPZWMXEWNVQQWDXFIWNXDNGKZWSMZXHWDXDCDZXJUVSWDXCCDZUVT
+      WDXNXRUWAYNYJWLWHUHQZXCUIPUVQXDWNUNQWDUVRWRXFWSWDUVRHWNWLNGKZHWNYPKZHWNYR
+      KZJKZJKZLGZWRWDUVRUWCHWNUUDKZJKZLGZUWHWDUVRHWNXCNGZKZLGZUWKWDUVRUUPIWNUPG
+      GZUWLKZLGZRZUVRUWNRWDUWAYGXJUWRUWBYHUVQXCWNIUQURWDUWQUWNUVRWDUWPUWMLWDUUP
+      HUWOWNUWLUVAWDWCYGUWOWNRUVPYHIBUSQUTSVBVCWDUWMUWJLWDXNXREZYDXJEZEUWMUWJRW
+      DUWSUWTWDXNXRYNYJTWDYDXJYEUVQTZTWLWHWNHVFPSVEWDUWJUWGLWDUWIUWFUWCJWDUVJUW
+      TEUWIUWFRWDUVJUWTUVKUXATWFWGWNHVFPVGSVEWDUWGWQLWDUWCWLUWFWPJWDWBYDXJUWCWL
+      RYMYEUVQWNHAVRURWDUWDWNUWEWGJWDYDXJUWDWNRYEUVQWNHVHQWDYGYDXJVIZIHVJMZEUWE
+      WGRWDUXBUXCWDYGYDXJYHYEUVQVKUXCWDVSOTWNHIVMPUTUTSVEVOVCWOXFWRVTQWDWBWCXBY
+      MUVPABWAQWOWRXAVTQ $.
+  $}
+
+  ${
+    $( The identity term ` ( LAbs `` ( LVar `` 0 ) ) ` applied to a term
+       reduces to that term.  With ~ lnumcl it maps every Church numeral to
+       itself.  This is set.mm infrastructure for lambda calculus, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    labsvar0red $p |- ( A e. NN0 -> ( ( LAbs ` ( LVar ` 0 ) ) LApp A ) ( t*
+        ` LBeta ) A ) $=
+      ( cn0 wcel cc0 clvar cfv clabs clapp co clsub clbeta crtcl wbr a1i lvarcl
+      0nn0 syl id lbetasbeta syl2anc wceq lsubvareq breq2d mpbid ) ABCZDEFZGFAH
+      IZDAUFJFIZKLFZMZUGAUIMUEUFBCZUEUJUEDBCZUKULUEPNZDOQUERZUFASTUEUHAUGUIUEUL
+      UEUHAUAUMUNADUBTUCUD $.
+  $}
+
+  ${
+    $( The constant term ` ( LAbs `` ( LNum `` 0 ) ) ` applied to a term,
+       for example a Church numeral, reduces to the Church numeral of zero.
+       This is set.mm infrastructure for lambda calculus, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    labsnum0red $p |- ( A e. NN0 -> ( ( LAbs ` ( LNum ` 0 ) ) LApp A ) ( t*
+        ` LBeta ) ( LNum ` 0 ) ) $=
+      ( cn0 wcel cc0 clnum cfv clabs clapp co clsub clbeta crtcl wbr a1i lnumcl
+      0nn0 syl id lbetasbeta syl2anc wceq lnumsub syl3anc breq2d mpbid ) ABCZDE
+      FZGFAHIZDAUGJFIZKLFZMZUHUGUJMUFUGBCZUFUKUFDBCZULUMUFPNZDOQUFRZUGASTUFUIUG
+      UHUJUFUMUMUFUIUGUAUNUNUOADDUBUCUDUE $.
+  $}
+
+  ${
+    $( Composition of terms:  if ` F ` applied to ` A ` reduces to ` B ` and
+       ` G ` applied to ` B ` reduces to ` D ` , then the term lambda x . G ( F
+       x ) , with ` F ` and ` G ` lifted under the abstraction, applied to ` A
+       ` reduces to ` D ` .  This is set.mm infrastructure for lambda calculus,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcompred $p |- ( ( ( F e. NN0 /\ G e. NN0 /\ A e. NN0 ) /\ ( ( F LApp A
+        ) ( t* ` LBeta ) B /\ ( G LApp B ) ( t* ` LBeta ) D ) ) -> ( ( LAbs ` (
+        ( ( LLift ` G ) ` 0 ) LApp ( ( ( LLift ` F ) ` 0 ) LApp ( LVar ` 0 ) )
+        ) ) LApp A ) ( t* ` LBeta ) D ) $=
+      ( cn0 wcel clapp co cfv wbr cc0 cllift clsub simpl syl syl2anc wceq jca
+      wa w3a clbeta crtcl clvar clabs simp2 0nn0 a1i lliftcl simp1 lvarcl simp3
+      lappcl2 lbetasbeta lsubapp oveq2d eqtrd lsublift syl3anc lsubvareq breq2d
+      oveq12d mpbid simpr lbetasapp2 lbetastr ) DFGZEFGZAFGZUAZDAHIZBUBUCJZKZEB
+      HIZCVLKZTZTZLEMJJZLDMJJZLUDJZHIZHIZUEJAHIZVNVLKZVOWCCVLKVQWCEVKHIZVLKZWEV
+      NVLKZWDVQWCLAWBNJIZVLKZWFVQWBFGZVIWIVQVRFGZWAFGZWJVQVHLFGZWKVQVJVHVJVPOZV
+      GVHVIUFPZWMVQUGUHZLEUIQZVQVSFGZVTFGZWLVQVGWMWRVQVJVGWNVGVHVIUJPZWPLDUIQZV
+      QWMWSWPLUKPZVSVTUMQZVRWAUMQVQVJVIWNVGVHVIULPZWBAUNQVQWHWEWCVLVQWHLAVRNJIZ
+      LAVSNJIZLAVTNJIZHIZHIZWEVQWHXELAWANJIZHIZXIVQWKWLTZWMVITZTWHXKRVQXLXMVQWK
+      WLWQXCSVQWMVIWPXDSZSVRWAALUOPVQXJXHXEHVQWRWSTZXMTXJXHRVQXOXMVQWRWSXAXBSXN
+      SVSVTALUOPUPUQVQXEEXHVKHVQVHWMVIXEERWOWPXDEALURUSVQXFDXGAHVQVGWMVIXFDRWTW
+      PXDDALURUSVQWMVIXGARWPXDALUTQVBVBUQVAVCVQVMVHWGVQVPVMVJVPVDZVMVOOPWOVKBEV
+      EQWCWEVNVFQVQVPVOXPVMVOVDPWCVNCVFQ $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

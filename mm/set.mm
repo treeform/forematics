@@ -470237,6 +470237,59 @@ $)
   $}
 
   ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x y C $.
+    dvmptcxpc.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptcxpc.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptcxpc.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptcxpc.da $e |- ( ph -> ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) )
+      $.
+    dvmptcxpc.c $e |- ( ph -> C e. RR+ ) $.
+    $( Function-builder for derivative, chain rule for a power with a
+       positive real base.  Uses ~ dvcxp2 .  Ported from theorem
+       "deriv__const__rpow" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Deriv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptcxpc $p |- ( ph -> ( S _D ( x e. X |-> ( C ^c A ) ) ) = ( x e. X
+        |-> ( ( ( log ` C ) x. B ) x. ( C ^c A ) ) ) ) $=
+      ( vy co cmpt cmul cc wcel adantr ccxp cdv cfv cv cr cpr cnelprrecn a1i wa
+      clog rpcnd simpr cxpcld relogcld recnd mulcld crp dvcxp2 syl oveq2 oveq2d
+      wceq dvmptco dvmptcl mul32d mpteq2dva eqtrd ) AFBHECUAOZPUBOBHEUJUCZVHQOZ
+      DQOZPBHVIDQOVHQOZPABNCDENUDZUAOZVIVNQOZFRVHVJGRHRIRUERUFSAUGUHJKAVMRSZUIZ
+      EVMAERSZVPAEMUKZTAVPULUMZVQVIVNAVIRSZVPAVIAEMUNUOZTVTUPLAEUQSRNRVNPUBONRV
+      OPVBMNEURUSVMCEUAUTZVMCVBVNVHVIQWCVAVCABHVKVLABUDHSZUIZVIVHDAWAWDWBTWEECA
+      VRWDVSTJUMABCDFGHIJKLVDVEVFVG $.
+  $}
+
+  ${
+    $d x A $.
+    $( Derivative of a power with a positive real base, as a function of the
+       exponent on the reals.  Real version of ~ dvcxp2 .  Ported from theorem
+       "deriv__const__rpow__id" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Deriv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvrecxp $p |- ( A e. RR+ -> ( RR _D ( x e. RR |-> ( A ^c x ) ) ) = ( x
+        e. RR |-> ( ( log ` A ) x. ( A ^c x ) ) ) ) $=
+      ( crp wcel cr cv ccxp co cmpt cdv clog cfv c1 cc cpr reelprrecn a1i recnd
+      cmul wa simpr 1cnd dvmptid id dvmptcxpc relogcld adantr mulridd mpteq2dva
+      oveq1d eqtrd ) BCDZEAEBAFZGHZIJHAEBKLZMSHZUNSHZIAEUOUNSHZIULAUMMBENEEENOD
+      ULPQZULUMEDZTZUMULUTUARVAUBULAEUSUCULUDZUEULAEUQURVAUPUOUNSVAUOULUONDUTUL
+      UOULBVBUFRUGUHUJUIUK $.
+  $}
+
+  ${
     $d x y u v D $.  $d x y u v J $.  $d x y u K $.
     cxpcn.d $e |- D = ( CC \ ( -oo (,] 0 ) ) $.
     cxpcn.j $e |- J = ( TopOpen ` CCfld ) $.

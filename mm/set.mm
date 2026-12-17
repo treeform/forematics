@@ -624844,6 +624844,51 @@ $)
   $}
 
 
+$(
+###############################################################################
+  INCOMPLETENESS OF ARITHMETIC
+###############################################################################
+
+  This part joins the part on first-order arithmetic with the part on
+  computability theory:  computable relations are definable in the
+  standard model of arithmetic, provability is computably enumerable,
+  and from these Goedel's first incompleteness theorem follows.
+
+  AI generated:  the definitions, statements, proofs and descriptions in this
+  part were written by Claude AI models, not by a human.  Every proof was
+  machine checked by Forematics, metamath.exe and mmverify.py.
+$)
+
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Sigma-1 definable relations
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c Sigma1Rel $.
+
+  $( Extend class notation with the constant ` Sigma1Rel ` . $)
+  csigma1rel $a class Sigma1Rel $.
+
+  ${
+    $d f p x y $.
+    $( Define the class of binary relations on the nonnegative integers
+       that are Sigma-1 definable in the standard model of arithmetic:
+       there is a Sigma-1 formula without free variables, with two unbound
+       indices, that holds exactly when the value of index zero is related
+       to the value of index one.  A partial function is in this class when
+       its graph is so definable.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-sigma1rel $a |- Sigma1Rel = { f | ( f C_ ( NN0 X. NN0 ) /\ E. p (
+      ( 2 Sigma1n p /\ ( FSh ` p ) = p ) /\ A. x e. NN0 A. y e. NN0 ( ( x
+      Consn ( y Consn ( NN0 X. { 0 } ) ) ) ( ( Satn ` ( CCfld |`s NN0 ) )
+      ` p ) ( NN0 X. { 0 } ) <-> x f y ) ) ) } $.
+  $}
+
+
+
 $( Begin $[ set-guidesetc.mm $] $)
 $(
 ###############################################################################
@@ -641313,6 +641358,9 @@ htmldef "TRewn" as 'TRewn ';
 htmldef "FRewn" as 'FRewn ';
  althtmldef "FRewn" as 'FRew<sub>n</sub> ';
  latexdef "FRewn" as "\mathrm{FRew}_n";
+htmldef "Sigma1Rel" as 'Sigma1Rel ';
+ althtmldef "Sigma1Rel" as '&Sigma;<sub>1</sub>Rel ';
+ latexdef "Sigma1Rel" as "\Sigma_1\mathrm{Rel}";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

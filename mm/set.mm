@@ -588492,6 +588492,883 @@ $)
       ( BVar ` 0 ) <n ( Numn ` n ) ) ) ) ) ) ) ) $.
   $}
 
+  ${
+    $( The first equality axiom, reflexivity of equality, is a member of the
+       set ~ df-eqthn of equality axioms.  It corresponds to the constructor
+       equal of IsR0Axiom in the Foundation library for Lean, which adds the
+       equality axioms.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnrefl $p |- ( A.n ` ( ( BVar ` 0 ) =n ( BVar ` 0 ) ) ) e. EQn $=
+      ( cc0 cbvar cfv ceqn co caln c1 cimn c2 ctp c3 cpln cmun cltn ceqthn wcel
+      cun fvex tpid1 elun1 ax-mp df-eqthn eleqtrri ) ABCZUDDEZFCZUFGBCZUDDEZUDU
+      GDEHEFCFCZIBCZUGDEUHUJUDDEHEHEFCFCFCZJZKBCZUJDEZUHUMUGLEUJUDLEDEHEHEFCFCF
+      CFCUNUHUMUGMEUJUDMEDEHEHEFCFCFCFCUNUHUMUGNEUJUDNEHEHEHEFCFCFCFCJZQZOUFULP
+      UFUPPUFUIUKUEFRSUFULUOTUAUBUC $.
+  $}
+
+  ${
+    $( The second equality axiom, symmetry of equality, is a member of the
+       set ~ df-eqthn of equality axioms.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnsym $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n (
+        ( BVar ` 0 ) =n ( BVar ` 1 ) ) ) ) ) e. EQn $=
+      ( c1 cbvar cfv cc0 ceqn co cimn caln c2 ctp c3 cpln cmun cltn ceqthn wcel
+      cun fvex tpid2 elun1 ax-mp df-eqthn eleqtrri ) ABCZDBCZEFZUEUDEFGFHCZHCZU
+      EUEEFHCZUHIBCZUDEFUFUJUEEFGFGFHCHCHCZJZKBCZUJEFZUFUMUDLFUJUELFEFGFGFHCHCH
+      CHCUNUFUMUDMFUJUEMFEFGFGFHCHCHCHCUNUFUMUDNFUJUENFGFGFGFHCHCHCHCJZQZOUHULP
+      UHUPPUIUHUKUGHRSUHULUOTUAUBUC $.
+  $}
+
+  ${
+    $( The third equality axiom, transitivity of equality, is a member of
+       the set ~ df-eqthn of equality axioms.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthntr $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) =n ( BVar ` 1 )
+        ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( BVar ` 2 ) =n ( BVar `
+        0 ) ) ) ) ) ) ) e. EQn $=
+      ( c2 cbvar cfv c1 ceqn co cc0 cimn caln ctp c3 cpln cmun cltn ceqthn wcel
+      cun fvex tpid3 elun1 ax-mp df-eqthn eleqtrri ) ABCZDBCZEFUEGBCZEFZUDUFEFH
+      FHFICICZICZUFUFEFICZUGUFUEEFHFICICZUIJZKBCZUDEFZUGUMUELFUDUFLFEFHFHFICICI
+      CICUNUGUMUEMFUDUFMFEFHFHFICICICICUNUGUMUENFUDUFNFHFHFHFICICICICJZQZOUIULP
+      UIUPPUJUKUIUHIRSUIULUOTUAUBUC $.
+  $}
+
+  ${
+    $( The fourth equality axiom, the compatibility of addition with
+       equality, is a member of the set ~ df-eqthn of equality axioms.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnadd $p |- ( A.n ` ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 3 ) =n (
+        BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3
+        ) +n ( BVar ` 1 ) ) =n ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) ) ) ) ) ) ) )
+        e. EQn $=
+      ( c3 cbvar cfv c2 ceqn co c1 cc0 cpln cimn caln ctp cmun cltn ceqthn wcel
+      cun fvex tpid1 elun2 ax-mp df-eqthn eleqtrri ) ABCZDBCZEFZGBCZHBCZEFZUDUG
+      IFUEUHIFEFJFJFKCKCKCZKCZUHUHEFKCUIUHUGEFJFKCKCUEUGEFUIUEUHEFJFJFKCKCKCLZU
+      KUFUIUDUGMFUEUHMFEFJFJFKCKCKCKCZUFUIUDUGNFUEUHNFJFJFJFKCKCKCKCZLZQZOUKUOP
+      UKUPPUKUMUNUJKRSUKUOULTUAUBUC $.
+  $}
+
+  ${
+    $( The fifth equality axiom, the compatibility of multiplication with
+       equality, is a member of the set ~ df-eqthn of equality axioms.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnmul $p |- ( A.n ` ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 3 ) =n (
+        BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3
+        ) .n ( BVar ` 1 ) ) =n ( ( BVar ` 2 ) .n ( BVar ` 0 ) ) ) ) ) ) ) ) )
+        e. EQn $=
+      ( c3 cbvar cfv c2 ceqn co c1 cc0 cmun cimn caln ctp cpln cltn ceqthn wcel
+      cun fvex tpid2 elun2 ax-mp df-eqthn eleqtrri ) ABCZDBCZEFZGBCZHBCZEFZUDUG
+      IFUEUHIFEFJFJFKCKCKCZKCZUHUHEFKCUIUHUGEFJFKCKCUEUGEFUIUEUHEFJFJFKCKCKCLZU
+      FUIUDUGMFUEUHMFEFJFJFKCKCKCKCZUKUFUIUDUGNFUEUHNFJFJFJFKCKCKCKCZLZQZOUKUOP
+      UKUPPUMUKUNUJKRSUKUOULTUAUBUC $.
+  $}
+
+  ${
+    $( The sixth equality axiom, the compatibility of the order with
+       equality, is a member of the set ~ df-eqthn of equality axioms.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnlt $p |- ( A.n ` ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 3 ) =n (
+        BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3
+        ) <n ( BVar ` 1 ) ) ->n ( ( BVar ` 2 ) <n ( BVar ` 0 ) ) ) ) ) ) ) ) )
+        e. EQn $=
+      ( c3 cbvar cfv c2 ceqn co c1 cc0 cltn cimn caln ctp cpln cmun ceqthn wcel
+      cun fvex tpid3 elun2 ax-mp df-eqthn eleqtrri ) ABCZDBCZEFZGBCZHBCZEFZUDUG
+      IFUEUHIFJFJFJFKCKCKCZKCZUHUHEFKCUIUHUGEFJFKCKCUEUGEFUIUEUHEFJFJFKCKCKCLZU
+      FUIUDUGMFUEUHMFEFJFJFKCKCKCKCZUFUIUDUGNFUEUHNFEFJFJFKCKCKCKCZUKLZQZOUKUOP
+      UKUPPUMUNUKUJKRSUKUOULTUAUBUC $.
+  $}
+
+  ${
+    $( A member of the set ~ df-eqthn of equality axioms is one of the six
+       axioms.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnel $p |- ( A e. EQn -> ( ( A = ( A.n ` ( ( BVar ` 0 ) =n ( BVar `
+        0 ) ) ) \/ A = ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n (
+        ( BVar ` 0 ) =n ( BVar ` 1 ) ) ) ) ) \/ A = ( A.n ` ( A.n ` ( A.n ` ( (
+        ( BVar ` 2 ) =n ( BVar ` 1 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) )
+        ->n ( ( BVar ` 2 ) =n ( BVar ` 0 ) ) ) ) ) ) ) ) \/ ( A = ( A.n ` ( A.n
+        ` ( A.n ` ( A.n ` ( ( ( BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1
+        ) =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3 ) +n ( BVar ` 1 ) ) =n ( ( BVar
+        ` 2 ) +n ( BVar ` 0 ) ) ) ) ) ) ) ) ) \/ A = ( A.n ` ( A.n ` ( A.n ` (
+        A.n ` ( ( ( BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar
+        ` 0 ) ) ->n ( ( ( BVar ` 3 ) .n ( BVar ` 1 ) ) =n ( ( BVar ` 2 ) .n (
+        BVar ` 0 ) ) ) ) ) ) ) ) ) \/ A = ( A.n ` ( A.n ` ( A.n ` ( A.n ` ( ( (
+        BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n
+        ( ( ( BVar ` 3 ) <n ( BVar ` 1 ) ) ->n ( ( BVar ` 2 ) <n ( BVar ` 0 ) )
+        ) ) ) ) ) ) ) ) ) ) $=
+      ( ceqthn wcel cbvar cfv ceqn co caln cimn ctp cpln cmun cltn wceq w3o cvv
+      wo wb eltpg syl cc0 c1 c2 c3 cun df-eqthn eleq2i elun biimpi elex orbi12d
+      bitri mpbid ) ABCZAUADEZUOFGHEZUBDEZUOFGZUOUQFGIGHEHEZUCDEZUQFGURUTUOFGIG
+      IGHEHEHEZJZCZAUDDEZUTFGZURVDUQKGUTUOKGFGIGIGHEHEHEHEZVEURVDUQLGUTUOLGFGIG
+      IGHEHEHEHEZVEURVDUQMGUTUOMGIGIGIGHEHEHEHEZJZCZQZAUPNAUSNAVANOZAVFNAVGNAVH
+      NOZQUNVKUNAVBVIUEZCVKBVNAUFUGAVBVIUHULUIUNVCVLVJVMUNAPCZVCVLRABUJZAUPUSVA
+      PSTUNVOVJVMRVPAVFVGVHPSTUKUM $.
+  $}
+
+  ${
+    $( The equality axiom ~ eqthnrefl is a semiformula of level zero, that
+       is a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnreflsf $p |- ( A.n ` ( ( BVar ` 0 ) =n ( BVar ` 0 ) ) ) e. ( SForm
+        ` 0 ) $=
+      ( cc0 cbvar cfv ceqn co caln csform wcel c1 caddc csterm clt wbr cn0 1nn0
+      wa wb 0nn0 mp2an mpbir 0lt1 stermbvar pm3.2i stermelnn0 ax-mp mp3an 0p1e1
+      sformeq fveq2i eleqtrri sformss sselii sformaln ) ABCZUNDEZFCAGCHZUOAIJEZ
+      GCZHZUOIGCZURUOUTHZUNIKCHZVBPZVBVBVBAILMZUAINHZANHZVBVDQORAIUBSTZVGUCVEUN
+      NHZVHVAVCQOVBVHVGUNIUDUEZVIUNUNIUHUFTZUQIGUGUIUJVFUONHUPUSQRUTNUOIUKVJULU
+      OAUMST $.
+  $}
+
+  ${
+    $( The equality axiom ~ eqthnsym is a semiformula of level zero, that is
+       a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnsymsf $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n
+        ( ( BVar ` 0 ) =n ( BVar ` 1 ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c1 cbvar cfv cc0 ceqn co caln csform wcel caddc c2 wa clt wbr 2nn0 1nn0
+      cn0 wb mp2an mpbir cimn csterm 1lt2 stermbvar 2pos 0nn0 pm3.2i stermelnn0
+      ax-mp sformeq mp3an lkndimcln 1p1e2 fveq2i eleqtrri sselii sformaln 0p1e1
+      sformss ) ABCZDBCZEFZVAUTEFZUAFZGCZGCDHCIZVEDAJFZHCZIZVEAHCZVHVEVJIZVDAAJ
+      FZHCZIZVDKHCZVMVBVOIZVCVOIZVDVOIVPUTKUBCZIZVAVRIZLZVSVTVSAKMNZUCKQIZAQIZV
+      SWBROPAKUDSTZVTDKMNZUEWCDQIZVTWFROUFDKUDSTZUGWCUTQIZVAQIZVPWAROVSWIWEUTKU
+      HUIZVTWJWHVAKUHUIZUTVAKUJUKTVQVTVSLZVTVSWHWEUGWCWJWIVQWMROWLWKVAUTKUJUKTV
+      BVCKULSZVLKHUMUNUOWDVDQIVKVNRPVOQVDKUSWNUPVDAUQSTZVGAHURUNUOWGVEQIVFVIRUF
+      VJQVEAUSWOUPVEDUQST $.
+  $}
+
+  ${
+    $( The equality axiom ~ eqthntr is a semiformula of level zero, that is
+       a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthntrsf $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) =n ( BVar ` 1
+        ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( BVar ` 2 ) =n ( BVar
+        ` 0 ) ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c2 cbvar cfv c1 ceqn co cc0 caln csform wcel caddc c3 wa clt wbr cn0 wb
+      3nn0 mp2an mpbir cimn csterm 2lt3 2nn0 stermbvar 1lt3 1nn0 pm3.2i sformeq
+      stermelnn0 ax-mp mp3an 3pos 0nn0 lkndimcln fveq2i eleqtrri sformss sselii
+      2p1e3 sformaln 1p1e2 0p1e1 ) ABCZDBCZEFZVEGBCZEFZVDVGEFZUAFZUAFZHCZHCZHCG
+      ICJZVMGDKFZICZJZVMDICZVPVMVRJZVLDDKFZICZJZVLAICZWAVLWCJZVKADKFZICZJZVKLIC
+      ZWFVFWHJZVJWHJZVKWHJWIVDLUBCZJZVEWKJZMZWLWMWLALNOZUCLPJZAPJZWLWOQRUDALUES
+      TZWMDLNOZUFWPDPJZWMWSQRUGDLUESTZUHWPVDPJZVEPJZWIWNQRWLXBWRVDLUJUKZWMXCXAV
+      ELUJUKZVDVELUIULTVHWHJZVIWHJZWJXFWMVGWKJZMZWMXHXAXHGLNOZUMWPGPJZXHXJQRUNG
+      LUESTZUHWPXCVGPJZXFXIQRXEXHXMXLVGLUJUKZVEVGLUIULTXGWLXHMZWLXHWRXLUHWPXBXM
+      XGXOQRXDXNVDVGLUIULTVHVILUOSVFVJLUOSZWELIUTUPUQWQVKPJWDWGQUDWHPVKLURXPUSV
+      KAVASTZVTAIVBUPUQWTVLPJVSWBQUGWCPVLAURXQUSVLDVASTZVODIVCUPUQXKVMPJVNVQQUN
+      VRPVMDURXRUSVMGVAST $.
+  $}
+
+  ${
+    $( The equality axiom ~ eqthnadd is a semiformula of level zero, that is
+       a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnaddsf $p |- ( A.n ` ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 3 ) =n (
+        BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3
+        ) +n ( BVar ` 1 ) ) =n ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) ) ) ) ) ) ) )
+        e. ( SForm ` 0 ) $=
+      ( c3 cbvar cfv c2 co c1 cc0 caln csform wcel caddc c4 clt cn0 mp2an mpbir
+      wb 4nn0 stermelnn0 ax-mp ceqn cpln cimn csterm wa wbr 3lt4 3nn0 stermbvar
+      2lt4 2nn0 pm3.2i sformeq mp3an 1lt4 1nn0 4pos stermplncl lkndimcln fveq2i
+      0nn0 3p1e4 eleqtrri sformss sselii sformaln 2p1e3 1p1e2 0p1e1 ) ABCZDBCZU
+      AEZFBCZGBCZUAEZVJVMUBEZVKVNUBEZUAEZUCEZUCEZHCZHCZHCZHCGICJZWCGFKEZICZJZWC
+      FICZWFWCWHJZWBFFKEZICZJZWBDICZWKWBWMJZWADFKEZICZJZWAAICZWPWAWRJZVTAFKEZIC
+      ZJZVTLICZXAVLXCJZVSXCJZVTXCJXDVJLUDCZJZVKXFJZUEZXGXHXGALMUFZUGLNJZANJZXGX
+      JQRUHALUIOPZXHDLMUFZUJXKDNJZXHXNQRUKDLUIOPZULXKVJNJZVKNJZXDXIQRXGXQXMVJLS
+      TXHXRXPVKLSTVJVKLUMUNPVOXCJZVRXCJZXEXSVMXFJZVNXFJZUEZYAYBYAFLMUFZUOXKFNJZ
+      YAYDQRUPFLUIOPZYBGLMUFZUQXKGNJZYBYGQRVAGLUIOPZULXKVMNJZVNNJZXSYCQRYAYJYFV
+      MLSTYBYKYIVNLSTVMVNLUMUNPXTVPXFJZVQXFJZUEZYLYMXGYAYLXMYFVJVMLUROZXHYBYMXP
+      YIVKVNLUROZULXKVPNJZVQNJZXTYNQRYLYQYOVPLSTYMYRYPVQLSTVPVQLUMUNPVOVRLUSOVL
+      VSLUSOZWTLIVBUTVCXLVTNJWSXBQUHXCNVTLVDYSVEVTAVFOPZWOAIVGUTVCXOWANJWNWQQUK
+      WRNWAAVDYTVEWADVFOPZWJDIVHUTVCYEWBNJWIWLQUPWMNWBDVDUUAVEWBFVFOPZWEFIVIUTV
+      CYHWCNJWDWGQVAWHNWCFVDUUBVEWCGVFOP $.
+  $}
+
+  ${
+    $( The equality axiom ~ eqthnmul is a semiformula of level zero, that is
+       a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnmulsf $p |- ( A.n ` ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 3 ) =n (
+        BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3
+        ) .n ( BVar ` 1 ) ) =n ( ( BVar ` 2 ) .n ( BVar ` 0 ) ) ) ) ) ) ) ) )
+        e. ( SForm ` 0 ) $=
+      ( c3 cbvar cfv c2 co c1 cc0 caln csform wcel caddc c4 clt cn0 mp2an mpbir
+      wb 4nn0 stermelnn0 ax-mp ceqn cmun cimn csterm wa wbr 3lt4 3nn0 stermbvar
+      2lt4 2nn0 pm3.2i sformeq mp3an 1lt4 1nn0 4pos stermmuncl lkndimcln fveq2i
+      0nn0 3p1e4 eleqtrri sformss sselii sformaln 2p1e3 1p1e2 0p1e1 ) ABCZDBCZU
+      AEZFBCZGBCZUAEZVJVMUBEZVKVNUBEZUAEZUCEZUCEZHCZHCZHCZHCGICJZWCGFKEZICZJZWC
+      FICZWFWCWHJZWBFFKEZICZJZWBDICZWKWBWMJZWADFKEZICZJZWAAICZWPWAWRJZVTAFKEZIC
+      ZJZVTLICZXAVLXCJZVSXCJZVTXCJXDVJLUDCZJZVKXFJZUEZXGXHXGALMUFZUGLNJZANJZXGX
+      JQRUHALUIOPZXHDLMUFZUJXKDNJZXHXNQRUKDLUIOPZULXKVJNJZVKNJZXDXIQRXGXQXMVJLS
+      TXHXRXPVKLSTVJVKLUMUNPVOXCJZVRXCJZXEXSVMXFJZVNXFJZUEZYAYBYAFLMUFZUOXKFNJZ
+      YAYDQRUPFLUIOPZYBGLMUFZUQXKGNJZYBYGQRVAGLUIOPZULXKVMNJZVNNJZXSYCQRYAYJYFV
+      MLSTYBYKYIVNLSTVMVNLUMUNPXTVPXFJZVQXFJZUEZYLYMXGYAYLXMYFVJVMLUROZXHYBYMXP
+      YIVKVNLUROZULXKVPNJZVQNJZXTYNQRYLYQYOVPLSTYMYRYPVQLSTVPVQLUMUNPVOVRLUSOVL
+      VSLUSOZWTLIVBUTVCXLVTNJWSXBQUHXCNVTLVDYSVEVTAVFOPZWOAIVGUTVCXOWANJWNWQQUK
+      WRNWAAVDYTVEWADVFOPZWJDIVHUTVCYEWBNJWIWLQUPWMNWBDVDUUAVEWBFVFOPZWEFIVIUTV
+      CYHWCNJWDWGQVAWHNWCFVDUUBVEWCGVFOP $.
+  $}
+
+  ${
+    $( The equality axiom ~ eqthnlt is a semiformula of level zero, that is
+       a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnltsf $p |- ( A.n ` ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 3 ) =n (
+        BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3
+        ) <n ( BVar ` 1 ) ) ->n ( ( BVar ` 2 ) <n ( BVar ` 0 ) ) ) ) ) ) ) ) )
+        e. ( SForm ` 0 ) $=
+      ( c3 cbvar cfv c2 co c1 cc0 caln csform wcel caddc c4 wa clt wbr cn0 4nn0
+      wb mp2an mpbir ceqn cltn cimn csterm 3lt4 3nn0 stermbvar 2lt4 2nn0 pm3.2i
+      stermelnn0 ax-mp sformeq mp3an 1lt4 1nn0 4pos 0nn0 lkndimcln 3p1e4 fveq2i
+      sformlt eleqtrri sformss sselii sformaln 2p1e3 1p1e2 0p1e1 ) ABCZDBCZUAEZ
+      FBCZGBCZUAEZVJVMUBEZVKVNUBEZUCEZUCEZUCEZHCZHCZHCZHCGICJZWCGFKEZICZJZWCFIC
+      ZWFWCWHJZWBFFKEZICZJZWBDICZWKWBWMJZWADFKEZICZJZWAAICZWPWAWRJZVTAFKEZICZJZ
+      VTLICZXAVLXCJZVSXCJZVTXCJXDVJLUDCZJZVKXFJZMZXGXHXGALNOZUELPJZAPJZXGXJRQUF
+      ALUGSTZXHDLNOZUHXKDPJZXHXNRQUIDLUGSTZUJXKVJPJZVKPJZXDXIRQXGXQXMVJLUKULZXH
+      XRXPVKLUKULZVJVKLUMUNTVOXCJZVRXCJZXEYAVMXFJZVNXFJZMZYCYDYCFLNOZUOXKFPJZYC
+      YFRQUPFLUGSTZYDGLNOZUQXKGPJZYDYIRQURGLUGSTZUJXKVMPJZVNPJZYAYERQYCYLYHVMLU
+      KULZYDYMYKVNLUKULZVMVNLUMUNTVPXCJZVQXCJZYBYPXGYCMZXGYCXMYHUJXKXQYLYPYRRQX
+      SYNVJVMLVBUNTYQXHYDMZXHYDXPYKUJXKXRYMYQYSRQXTYOVKVNLVBUNTVPVQLUSSVOVRLUSS
+      VLVSLUSSZWTLIUTVAVCXLVTPJWSXBRUFXCPVTLVDYTVEVTAVFSTZWOAIVGVAVCXOWAPJWNWQR
+      UIWRPWAAVDUUAVEWADVFSTZWJDIVHVAVCYGWBPJWIWLRUPWMPWBDVDUUBVEWBFVFSTZWEFIVI
+      VAVCYJWCPJWDWGRURWHPWCFVDUUCVEWCGVFST $.
+  $}
+
+  ${
+    $( The equality axioms ~ df-eqthn are semiformulas of level zero, that
+       is formulas with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnss $p |- EQn C_ ( SForm ` 0 ) $=
+      ( ceqthn cc0 cbvar cfv ceqn co caln c1 cimn c2 ctp c3 cpln cmun cltn wcel
+      cun wss tpssi mp3an df-eqthn eqthnreflsf eqthnsymsf eqthnaddsf eqthnmulsf
+      csform eqthntrsf eqthnltsf unssi eqsstri ) ABCDZUKEFGDZHCDZUKEFZUKUMEFIFG
+      DGDZJCDZUMEFUNUPUKEFIFIFGDGDGDZKZLCDZUPEFZUNUSUMMFUPUKMFEFIFIFGDGDGDGDZUT
+      UNUSUMNFUPUKNFEFIFIFGDGDGDGDZUTUNUSUMOFUPUKOFIFIFIFGDGDGDGDZKZQBUFDZUAURV
+      DVEULVEPUOVEPUQVEPURVERUBUCUGULUOUQVESTVAVEPVBVEPVCVEPVDVERUDUEUHVAVBVCVE
+      STUIUJ $.
+  $}
+
+  ${
+    $( The set ~ df-eqthn of equality axioms is finite.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    eqthnfi $p |- EQn e. Fin $=
+      ( ceqthn cc0 cbvar cfv ceqn co caln c1 cimn c2 ctp cpln cmun cltn cun cfn
+      c3 df-eqthn wcel tpfi unfi mp2an eqeltri ) ABCDZUDEFGDZHCDZUDEFZUDUFEFIFG
+      DGDZJCDZUFEFUGUIUDEFIFIFGDGDGDZKZQCDZUIEFZUGULUFLFUIUDLFEFIFIFGDGDGDGDZUM
+      UGULUFMFUIUDMFEFIFIFGDGDGDGDZUMUGULUFNFUIUDNFIFIFIFGDGDGDGDZKZOZPRUKPSUQP
+      SURPSUEUHUJTUNUOUPTUKUQUAUBUC $.
+  $}
+
+  ${
+    $d j x y $.
+    $( The formula ~ df-born at zero is the false formula: no numeral is
+       below zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    born0 $p |- ( BOrn ` 0 ) = F.n $=
+      ( vx vy vj cc0 cborn cfv cvv cv cbvar cnumn ceqn co corn cmpo wceq cbotn0
+      cn0 c1 wcel ax-mp cmin cif cmpt cseq df-born fveq1i seq1 0nn0 iftrue eqid
+      cz 0z fcbotnn0 elexi fvmpt 3eqtri ) DEFDABGGAHDIFBHJFKLMLNZCQCHZDOZPURRUA
+      LZUBZUCZDUDZFZDVBFZPDEVCABCUEUFDUKSVDVEOULUQVBDUGTDQSVEPOUHCDVAPQVBUSPUTU
+      IVBUJPQUMUNUOTUP $.
+  $}
+
+  ${
+    $d j x y N $.
+    $( The recursion step of the formula ~ df-born : the formula at a
+       successor adds the disjunct saying that the bound variable of index zero
+       equals the numeral of ` N ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bornp1 $p |- ( N e. NN0 -> ( BOrn ` ( N + 1 ) ) = ( ( BOrn ` N ) \/n (
+        ( BVar ` 0 ) =n ( Numn ` N ) ) ) ) $=
+      ( vx vy vj cn0 wcel c1 co cborn cfv cvv cc0 cnumn ceqn corn wceq cmin syl
+      cv eqtrd caddc cbvar cmpo cbotn0 cif cmpt df-born fveq1i a1i cuz id nn0uz
+      cseq eleqtrdi seqp1 eqidd wa wne adantr nn0p1nn nnne0 neneqd simpr eqeq1d
+      cn mtbird iffalsed oveq1d cc pncan1 3eqtrd peano2nn0 fvmptd oveq2d oveq1i
+      nn0cn eqtr4d fvexd elexd oveq1 fveq2d eqid ovex ovmpo syl2anc ) AEFZAGUAH
+      ZIJZAIJZABCKKBSZLUBJZCSZMJZNHZOHZUCZHZWIWKAMJZNHZOHZWFWHAWPDEDSZLPZUDXAGQ
+      HZUEZUFZLUMZJZAWPHZWQWFWHXGWGXEJZWPHZXHWFWHWGXFJZXJWHXKPWFWGIXFBCDUGZUHUI
+      WFALUJJZFXKXJPWFAEXMWFUKZULUNWPXELAUORTWFXIAXGWPWFDWGXDAEXEEWFXEUPWFXAWGP
+      ZUQZXDXCWGGQHZAXPXBUDXCXPXBWGLPXPWGLXPWGVEFZWGLURXPWFXRWFWFXOXNUSZAUTRWGV
+      ARVBXPXAWGLWFXOVCZVDVFVGXPXAWGGQXTVHXPAVIFZXQAPXPWFYAXSAVPRAVJRVKWFWFWGEF
+      XNAVLRXNVMVNTWQXHPWFWIXGAWPAIXFXLUHVOUIVQWFWIKFAKFWQWTPWFAIVRWFAEXNVSBCWI
+      AKKWOWTWPWIWNOHWJWIWNOVTWLAPZWNWSWIOYBWMWRWKNYBWLAMYBUKWAVNVNWPWBWIWSOWCW
+      DWET $.
+  $}
+
+  ${
+    $d x y N $.
+    $( The formula ~ df-born at any number is a semiformula of level one:
+       its only free bound variable has index zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bornsform $p |- ( N e. NN0 -> ( BOrn ` N ) e. ( SForm ` 1 ) ) $=
+      ( vx vy cv cborn cfv c1 wcel cc0 co wceq fveq2 eleq1d cbotn0 cn0 ax-mp wa
+      1nn0 wb a1i csform caddc born0 eqeltri cbvar cnumn ceqn corn simpl bornp1
+      sformbot syl simpr csterm clt wbr 0lt1 0nn0 stermbvar mp2an mpbir syl2anc
+      numnsterm jca stermelnn0 numnnn0 sformeq syl3anc mpbird sformss sselid ex
+      sformor eqeltrd nn0ind ) BDZEFZGUAFZHIEFZVRHCDZEFZVRHZVTGUBJZEFZVRHZAEFZV
+      RHBCAVPIKVQVSVRVPIELMVPVTKVQWAVRVPVTELMVPWCKVQWDVRVPWCELMVPAKVQWFVRVPAELM
+      VSNVRUCGOHZNVRHRGUKPUDVTOHZWBWEWHWBQZWDWAIUEFZVTUFFZUGJZUHJZVRWIWHWDWMKWH
+      WBUIZVTUJULWIWMVRHZWBWLVRHZQZWIWBWPWHWBUMZWIWPWJGUNFZHZWKWSHZQZWIWTXAWTWI
+      WTIGUOUPZUQWGIOHWTXCSRURIGUSUTVAZTWIWHWGXAWNWGWIRTZGVTVCVBVDWIWGWJOHZWKOH
+      ZWPXBSXEXFWIWTXFXDWJGVEPTWIWHXGWNVTVFULWJWKGVGVHVIZVDWIWGWAOHWLOHWOWQSXEW
+      IVROWAGVJZWRVKWIVROWLXIXHVKWAWLGVMVHVIVNVLVO $.
+  $}
+
+  ${
+    $d m n M $.
+    $d m n N $.
+    $( The equation of numerals saying that the sum of the numerals of ` M `
+       and ` N ` is the numeral of ` ( M + N ) ` is an axiom of Cobham's theory
+       ~ df-rzn .  This is the constructor Omega1 of IsR0Axiom in the
+       Foundation library for Lean.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rznadd $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( Numn ` M ) +n ( Numn `
+        N ) ) =n ( Numn ` ( M + N ) ) ) e. R0n ) $=
+      ( vm vn cn0 wcel cnumn cfv cpln co caddc ceqn ceqthn cv cmpo crn cun cimn
+      wceq fveq2d cmun cmul cc0 cbvar cltn cborn cann caln cmpt crzn wrex simpl
+      wa simpr eqidd id oveq1d oveq12d eqeq2d rspc2ev syl3anc eqid ovex elrnmpo
+      oveq2d sylibr elun2 syl elun1 df-rzn eleqtrrdi ) AEFZBEFZUMZAGHZBGHZIJZAB
+      KJZGHZLJZMCDEECNZGHZDNZGHZIJZWAWCKJZGHZLJZOZPZQZCDEEWBWDUAJWAWCUBJGHLJOPD
+      EUCUDHWDUEJZWCUFHZRJWMWLRJUGJUHHUIPQZQZUJVNVTWKFZVTWOFVNVTWJFZWPVNVTWHSZD
+      EUKCEUKZWQVNVLVMVTVTSZWSVLVMULVLVMUNVNVTUOWRWTVTVOWDIJZAWCKJZGHZLJZSCDABE
+      EWAASZWHXDVTXEWEXAWGXCLXEWBVOWDIXEWAAGXEUPZTUQXEWFXBGXEWAAWCKXFUQTURUSWCB
+      SZXDVTVTXGXAVQXCVSLXGWDVPVOIXGWCBGXGUPZTVEXGXBVRGXGWCBAKXHVETURUSUTVACDEE
+      WHVTWIWIVBWEWGLVCVDVFVTWJMVGVHVTWKWNVIVHCDVJVK $.
+  $}
+
+  ${
+    $d m n M $.
+    $d m n N $.
+    $( The equation of numerals saying that the product of the numerals of `
+       M ` and ` N ` is the numeral of ` ( M x. N ) ` is an axiom of Cobham's
+       theory ~ df-rzn .  This is the constructor Omega2 of IsR0Axiom in the
+       Foundation library for Lean.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rznmul $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( Numn ` M ) .n ( Numn `
+        N ) ) =n ( Numn ` ( M x. N ) ) ) e. R0n ) $=
+      ( vm vn cn0 wcel cnumn cfv cmun co cmul ceqn cv cmpo crn cimn wceq fveq2d
+      cun wrex ceqthn cpln caddc cc0 cbvar cltn cborn cann caln cmpt crzn simpl
+      wa simpr eqidd id oveq1d oveq12d eqeq2d rspc2ev syl3anc eqid ovex elrnmpo
+      oveq2d sylibr elun1 syl elun2 df-rzn eleqtrrdi ) AEFZBEFZUMZAGHZBGHZIJZAB
+      KJZGHZLJZUACDEECMZGHZDMZGHZUBJWAWCUCJGHLJNOSZCDEEWBWDIJZWAWCKJZGHZLJZNZOZ
+      DEUDUEHWDUFJZWCUGHZPJWMWLPJUHJUIHUJOZSZSZUKVNVTWOFZVTWPFVNVTWKFZWQVNVTWIQ
+      ZDETCETZWRVNVLVMVTVTQZWTVLVMULVLVMUNVNVTUOWSXAVTVOWDIJZAWCKJZGHZLJZQCDABE
+      EWAAQZWIXEVTXFWFXBWHXDLXFWBVOWDIXFWAAGXFUPZRUQXFWGXCGXFWAAWCKXGUQRURUSWCB
+      QZXEVTVTXHXBVQXDVSLXHWDVPVOIXHWCBGXHUPZRVEXHXCVRGXHWCBAKXIVERURUSUTVACDEE
+      WIVTWJWJVBWFWHLVCVDVFVTWKWNVGVHVTWOWEVIVHCDVJVK $.
+  $}
+
+  ${
+    $d n N $.
+    $d m n $.
+    $( The sentence saying that the elements below the numeral of ` N ` are
+       exactly the numerals of the numbers below ` N ` , with the formula ~
+       df-born , is an axiom of Cobham's theory ~ df-rzn .  This is the
+       constructor Omega3 of IsR0Axiom in the Foundation library for Lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rznbor $p |- ( N e. NN0 -> ( A.n ` ( ( ( ( BVar ` 0 ) <n ( Numn ` N ) )
+        ->n ( BOrn ` N ) ) /\n ( ( BOrn ` N ) ->n ( ( BVar ` 0 ) <n ( Numn ` N
+        ) ) ) ) ) e. R0n ) $=
+      ( vm vn cn0 wcel cfv cnumn cltn co cborn cimn cann caln ceqn crn cun wceq
+      cv fveq2d oveq12d cc0 cbvar ceqthn cpln caddc cmpo cmun cmul cmpt crzn id
+      wrex eqidd oveq2d eqeq2d rspcev syl2anc wb fvex eqid elrnmpt ax-mp sylibr
+      cvv elun2 syl df-rzn eleqtrrdi ) ADEZUAUBFZAGFZHIZAJFZKIZVMVLKIZLIZMFZUCB
+      CDDBRZGFZCRZGFZUDIVRVTUEIGFNIUFOPZBCDDVSWAUGIVRVTUHIGFNIUFOZCDVJWAHIZVTJF
+      ZKIZWEWDKIZLIZMFZUIZOZPZPZUJVIVQWLEZVQWMEVIVQWKEZWNVIVQWIQZCDULZWOVIVIVQV
+      QQZWQVIUKVIVQUMWPWRCADVTAQZWIVQVQWSWHVPMWSWFVNWGVOLWSWDVLWEVMKWSWAVKVJHWS
+      VTAGWSUKZSUNZWSVTAJWTSZTWSWEVMWDVLKXBXATTSUOUPUQVQVDEWOWQURVPMUSCDWIVQWJV
+      DWJUTVAVBVCVQWKWCVEVFVQWLWBVEVFBCVGVH $.
+  $}
+
+  ${
+    $d m n $.
+    $( The equality axioms ~ df-eqthn are axioms of Cobham's theory ~ df-rzn
+       .  This is the constructor equal of IsR0Axiom in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnssrzn $p |- EQn C_ R0n $=
+      ( vm vn ceqthn cn0 cv cnumn cfv cpln co caddc ceqn cmpo crn cun cmun cmul
+      cc0 cbvar cimn ssun1 cltn cborn cann caln cmpt crzn sstri df-rzn sseqtrri
+      ) CCABDDAEZFGZBEZFGZHIUJULJIFGKILMZNZABDDUKUMOIUJULPIFGKILMBDQRGUMUAIZULU
+      BGZSIUQUPSIUCIUDGUEMNZNZUFCUOUSCUNTUOURTUGABUHUI $.
+  $}
+
+  ${
+    $d m n A $.
+    $( A member of Cobham's theory ~ df-rzn is an equality axiom, an
+       equation for the sum or the product of two numerals, or the sentence of
+       ~ rznbor for some number.  These are the four constructors equal,
+       Omega1, Omega2 and Omega3 of IsR0Axiom in the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rznel $p |- ( A e. R0n -> ( ( A e. EQn \/ E. m e. NN0 E. n e. NN0 A = (
+        ( ( Numn ` m ) +n ( Numn ` n ) ) =n ( Numn ` ( m + n ) ) ) ) \/ ( E. m
+        e. NN0 E. n e. NN0 A = ( ( ( Numn ` m ) .n ( Numn ` n ) ) =n ( Numn ` (
+        m x. n ) ) ) \/ E. n e. NN0 A = ( A.n ` ( ( ( ( BVar ` 0 ) <n ( Numn `
+        n ) ) ->n ( BOrn ` n ) ) /\n ( ( BOrn ` n ) ->n ( ( BVar ` 0 ) <n (
+        Numn ` n ) ) ) ) ) ) ) ) $=
+      ( crzn wcel ceqthn cn0 cnumn cfv co ceqn crn cun wo wceq wrex elun wb a1i
+      eqid cpln caddc cmpo cmun cmul cc0 cbvar cltn cborn cimn cann caln df-rzn
+      cv cmpt eleq2i biimpi sylib ovex elrnmpo orbi2i bitri cvv elrnmpt orbi12d
+      elex syl bitrd mpbid ) ADEZAFBCGGBUNZHIZCUNZHIZUAJZVKVMUBJHIZKJZUCZLZMZEZ
+      ABCGGVLVNUDJZVKVMUEJHIZKJZUCZLZCGUFUGIVNUHJZVMUIIZUJJWHWGUJJUKJULIZUOZLZM
+      ZEZNZAFEZAVQOCGPBGPZNZAWDOCGPBGPZAWIOCGPZNZNVJAVTWLMZEZWNVJXBDXAABCUMUPUQ
+      AVTWLQURVJWAWQWMWTWAWQRVJWAWOAVSEZNWQAFVSQXCWPWOBCGGVQAVRVRTVOVPKUSUTVAVB
+      SVJWMAWFEZAWKEZNZWTWMXFRVJAWFWKQSVJXDWRXEWSXDWRRVJBCGGWDAWEWETWBWCKUSUTSV
+      JAVCEXEWSRADVFCGWIAWJVCWJTVDVGVEVHVEVI $.
+  $}
+
+  ${
+    $( The axiom ~ rznadd of Cobham's theory is a semiformula of level zero.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rznaddsf $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( Numn ` M ) +n ( Numn
+        ` N ) ) =n ( Numn ` ( M + N ) ) ) e. ( SForm ` 0 ) ) $=
+      ( cn0 wcel wa cnumn cfv cpln caddc ceqn cc0 csform csterm simpl numnsterm
+      co 0nn0 syl2anc stermelnn0 syl a1i stermplncl nn0addcl wb sformeq syl3anc
+      simpr jca mpbird ) ACDZBCDZEZAFGZBFGZHPZABIPZFGZJPKLGDZUOKMGZDZUQUSDZEZUL
+      UTVAULUMUSDZUNUSDZUTULUJKCDZVCUJUKNZVEULQUAZKAORULUKVEVDUJUKUGZVGKBORUMUN
+      KUBRZULUPCDZVEVAULUJUKVJVFVHABUCRVGKUPORZUHULVEUOCDZUQCDZURVBUDVGULUTVLVI
+      UOKSTULVAVMVKUQKSTUOUQKUEUFUI $.
+  $}
+
+  ${
+    $( The axiom ~ rznmul of Cobham's theory is a semiformula of level zero.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rznmulsf $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( Numn ` M ) .n ( Numn
+        ` N ) ) =n ( Numn ` ( M x. N ) ) ) e. ( SForm ` 0 ) ) $=
+      ( cn0 wcel wa cnumn cfv cmun co cmul ceqn cc0 csform simpl 0nn0 numnsterm
+      csterm syl2anc stermelnn0 syl a1i stermmuncl nn0mulcl jca sformeq syl3anc
+      simpr wb mpbird ) ACDZBCDZEZAFGZBFGZHIZABJIZFGZKILMGDZUOLQGZDZUQUSDZEZULU
+      TVAULUMUSDZUNUSDZUTULUJLCDZVCUJUKNZVEULOUAZLAPRULUKVEVDUJUKUGZVGLBPRUMUNL
+      UBRZULUPCDZVEVAULUJUKVJVFVHABUCRVGLUPPRZUDULVEUOCDZUQCDZURVBUHVGULUTVLVIU
+      OLSTULVAVMVKUQLSTUOUQLUEUFUI $.
+  $}
+
+  ${
+    $( The axiom ~ rznbor of Cobham's theory is a semiformula of level zero.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rznborsf $p |- ( N e. NN0 -> ( A.n ` ( ( ( ( BVar ` 0 ) <n ( Numn ` N )
+        ) ->n ( BOrn ` N ) ) /\n ( ( BOrn ` N ) ->n ( ( BVar ` 0 ) <n ( Numn `
+        N ) ) ) ) ) e. ( SForm ` 0 ) ) $=
+      ( cn0 wcel cc0 cfv co cimn csform c1 wa 1nn0 0nn0 a1i syl2anc jca syl3anc
+      wb syl mpbird sselid cbvar cnumn cltn cborn cann caln csterm clt wbr 0lt1
+      caddc stermbvar mp2an mpbir id numnsterm stermelnn0 ax-mp numnnn0 sformlt
+      bornsform lkndimcln sformss sforman 0p1e1 fveq2i eleqtrrdi sformaln ) ABC
+      ZDUAEZAUBEZUCFZAUDEZGFZVMVLGFZUEFZUFEDHECZVPDIUKFZHEZCZVIVPIHEZVSVIVPWACZ
+      VNWACZVOWACZJZVIWCWDVIVLWACZVMWACZWCVIWFVJIUGEZCZVKWHCZJZVIWIWJWIVIWIDIUH
+      UIZUJIBCZDBCZWIWLQKLDIULUMUNZMVIVIWMWJVIUOZWMVIKMZIAUPNOVIWMVJBCZVKBCZWFW
+      KQWQWRVIWIWRWOVJIUQURMVIVIWSWPAUSRVJVKIUTPSZVIVIWGWPAVARZVLVMIVBNZVIWGWFW
+      DXAWTVMVLIVBNZOVIWMVNBCVOBCWBWEQWQVIWABVNIVCZXBTVIWABVOXDXCTVNVOIVDPSZVRI
+      HVEVFVGVIWNVPBCVQVTQWNVILMVIWABVPXDXETVPDVHNS $.
+  $}
+
+  ${
+    $d m n x $.
+    $( The axioms of Cobham's theory ~ df-rzn are semiformulas of level
+       zero, that is formulas with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rznss $p |- R0n C_ ( SForm ` 0 ) $=
+      ( vm vn vx cn0 cv cnumn cfv ceqn crn wcel wceq wrex eqid eleq1 syl5ibrcom
+      co cun sylbi ssriv unssi crzn ceqthn cpln caddc cmpo cmun cmul cbvar cltn
+      cc0 cborn cimn cann caln cmpt csform df-rzn eqthnss ovex elrnmpo rznaddsf
+      wa rexlimivv rznmulsf cvv wb vex elrnmpt ax-mp rznborsf rexlimiv eqsstri
+      ) UAUBABDDAEZFGZBEZFGZUCPZVMVOUDPFGZHPZUEZIZQZABDDVNVPUFPZVMVOUGPFGZHPZUE
+      ZIZBDUJUHGVPUIPZVOUKGZULPWIWHULPUMPUNGZUOZIZQZQUJUPGZABUQWBWMWNUBWAWNURCW
+      AWNCEZWAJWOVSKZBDLADLWOWNJZABDDVSWOVTVTMVQVRHUSUTWPWQABDDVMDJVODJZVBZWQWP
+      VSWNJVMVOVAWOVSWNNOVCRSTWGWLWNCWGWNWOWGJWOWEKZBDLADLWQABDDWEWOWFWFMWCWDHU
+      SUTWTWQABDDWSWQWTWEWNJVMVOVDWOWEWNNOVCRSCWLWNWOWLJZWOWJKZBDLZWQWOVEJXAXCV
+      FCVGBDWJWOWKVEWKMVHVIXBWQBDWRWQXBWJWNJVOVJWOWJWNNOVKRSTTVL $.
+  $}
+
+  ${
+    $( Cobham's theory ~ df-rzn is a set.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rznex $p |- R0n e. _V $=
+      ( crzn cc0 csform cfv fvex rznss ssexi ) ABCDBCEFG $.
+  $}
+
+  ${
+    $d p A $.
+    $( Membership in the set ~ df-sentn of sentences:  a semiformula of
+       level zero fixed by the shift of free variables ~ df-fsh .  This is a
+       helper lemma for the theories of arithmetic.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rznsentel $p |- ( A e. Sentn <-> ( A e. ( SForm ` 0 ) /\ ( FSh ` A ) =
+        A ) ) $=
+      ( vp csentn wcel cv cfsh cfv wceq csform crab wa df-sentn eleq2i fveq2 id
+      cc0 eqeq12d elrab bitri ) ACDABEZFGZTHZBPIGZJZDAUCDAFGZAHZKCUDABLMUBUFBAU
+      CTAHZUAUETATAFNUGOQRS $.
+  $}
+
+  ${
+    $( The implication ~ df-imn of two codes is a code when the negation of
+       the antecedent is.  This is a helper lemma for the theories of
+       arithmetic.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rznimnn0 $p |- ( ( A e. NN0 /\ B e. NN0 /\ ( FNeg ` A ) e. NN0 ) -> ( A
+        ->n B ) e. NN0 ) $=
+      ( cn0 wcel cfneg cfv w3a cimn co corn simp1 simp2 lkndimval syl2anc simp3
+      wceq fcornn0 eqeltrd ) ACDZBCDZAEFZCDZGZABHIZUABJIZCUCSTUDUEPSTUBKSTUBLZA
+      BMNUCUBTUECDSTUBOUFUABQNR $.
+  $}
+
+  ${
+    $( The shift of free variables ~ df-fsh fixes an implication ~ df-imn
+       when it fixes its consequent and the negation of its antecedent.  This
+       is a helper lemma for the theories of arithmetic.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rznfshim $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ ( FNeg ` A ) e. NN0 ) /\ (
+        ( FSh ` ( FNeg ` A ) ) = ( FNeg ` A ) /\ ( FSh ` B ) = B ) ) -> ( FSh `
+        ( A ->n B ) ) = ( A ->n B ) ) $=
+      ( cn0 wcel cfneg cfv w3a cfsh wceq wa cimn co corn simpl simp1d lkndimval
+      simp2d jca eqeltrd eqtrd syl2anc fveq2d simp3d simpr simpld fshor oveq12d
+      simprd syl eqtr4d ) ACDZBCDZAEFZCDZGZUMHFZUMIZBHFZBIZJZJZABKLZHFZUMBMLZVB
+      VAVCUPURMLZVDVAVCVDHFZVEVAVBVDHVAUKULVBVDIVAUKULUNUOUTNZOVAUKULUNVGQZABPU
+      AZUBVAUNULJZUPCDZURCDZJZJVFVEIVAVJVMVAUNULVAUKULUNVGUCZVHRVAVKVLVAUPUMCVA
+      UQUSUOUTUDZUEZVNSVAURBCVAUQUSVOUHZVHSRRUMBUFUITVAUPUMURBMVPVQUGTVIUJ $.
+  $}
+
+  ${
+    $( The equality axioms ~ df-eqthn are sentences in the sense of ~
+       df-sentn :  the shift of free variables fixes each of them.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    eqthnsent $p |- EQn C_ Sentn $=
+      ( cfv ceqn co caln csentn wcel cfsh wceq wtru cn0 syl syl2anc jca eqeltrd
+      wa oveq12d eqtrd fshal fveq2d fcalnn0 ceqthn cc0 cbvar c1 cimn c2 c3 cpln
+      ctp cmun cltn cun df-eqthn wss eqthnreflsf 0nn0 a1i tcbvarcl fceqnn0 ctsh
+      csform tshbvar fsheq mptru pm3.2i rznsentel mpbir eqthnsymsf cfneg fnegeq
+      1nn0 cnen fcnenn0 rznimnn0 syl3anc w3a 3jca fshne rznfshim eqthntrsf 2nn0
+      eqtr4d tpssi mp3an eqthnaddsf tcplncl tshpln eqthnmulsf tcmuncl eqthnltsf
+      3nn0 tshmun fcltnn0 cnltn fneglt fcnltnn0 fshnlt fshlt unssi eqsstri ) UA
+      UBUCAZXABCZDAZUDUCAZXABCZXAXDBCZUECZDAZDAZUFUCAZXDBCZXEXJXABCZUECZUECZDAZ
+      DAZDAZUIZUGUCAZXJBCZXEXSXDUHCZXJXAUHCZBCZUECZUECZDAZDAZDAZDAZXTXEXSXDUJCZ
+      XJXAUJCZBCZUECZUECZDAZDAZDAZDAZXTXEXSXDUKCZXJXAUKCZUECZUECZUECZDAZDAZDAZD
+      AZUIZULEUMXRUUHEXCEFZXIEFZXQEFZXREUNUUIXCUBVAAZFZXCGAZXCHZOUUMUUOUOUUOIUU
+      NXBGAZDAZXCIXBJFZUUPJFUUNUUQHIXAJFZUUSUURIUBJFZUUSUUTIUPUQZUBURKZUVBXAXAU
+      SLZIUUPXBJIUUPXAUTAZUVDBCZXBIUUSUUSOZUVDJFZUVGOZOUUPUVEHIUVFUVHIUUSUUSUVB
+      UVBMIUVGUVGIUVDXAJIUUTUVDXAHUVAUBVBKZUVBNZUVJMMXAXAVCKIUVDXAUVDXABUVIUVIP
+      QZUVCNXBRLIUUPXBDUVKSQVDVEXCVFVGUUJXIUULFZXIGAZXIHZOUVLUVNVHUVNIUVMXHGAZD
+      AZXIIXHJFZUVOJFUVMUVPHIXGJFZUVQIXEJFZXFJFZXEVIAZJFZUVRIXDJFZUUSUVSIUDJFZU
+      WCUWDIVKUQZUDURKZUVBXDXAUSLZIUUSUWCUVTUVBUWFXAXDUSLZIUWAXDXAVLCZJIUWCUUSU
+      WAUWIHUWFUVBXDXAVJLZIUWCUUSUWIJFUWFUVBXDXAVMLNZXEXFVNVOZXGTKZIUVOXHJIUVOX
+      GGAZDAZXHIUVRUWNJFUVOUWOHUWLIUWNXGJIUVSUVTUWBVPZUWAGAZUWAHZXFGAZXFHZOZOUW
+      NXGHIUWPUXAIUVSUVTUWBUWGUWHUWKVQIUWRUWTIUWQUWIUWAIUWQUWIGAZUWIIUWAUWIGUWJ
+      SIUXBXDUTAZUVDVLCZUWIIUWCUUSOZUXCJFZUVGOZOUXBUXDHIUXEUXGIUWCUUSUWFUVBMIUX
+      FUVGIUXCXDJIUWDUXCXDHUWEUDVBKZUWFNZUVJMMXDXAVRKIUXCXDUVDXAVLUXHUVIPQQUWJW
+      BZIUWSUVDUXCBCZXFIUUSUWCOZUVGUXFOZOUWSUXKHIUXLUXMIUUSUWCUVBUWFMIUVGUXFUVJ
+      UXIMMXAXDVCKIUVDXAUXCXDBUVIUXHPQMMXEXFVSKZUWLNXGRLIUWNXGDUXNSQZUWMNXHRLIU
+      VOXHDUXOSQVDVEXIVFVGUUKXQUULFZXQGAZXQHZOUXPUXRVTUXRIUXQXPGAZDAZXQIXPJFZUX
+      SJFUXQUXTHIXOJFZUYAIXNJFZUYBIXKJFZXMJFZXKVIAZJFZUYCIXJJFZUWCUYDIUFJFZUYHU
+      YIIWAUQZUFURKZUWFXJXDUSLZIUVSXLJFZUWBUYEUWGIUYHUUSUYMUYKUVBXJXAUSLZUWKXEX
+      LVNVOZIUYFXJXDVLCZJIUYHUWCUYFUYPHUYKUWFXJXDVJLZIUYHUWCUYPJFUYKUWFXJXDVMLN
+      ZXKXMVNVOZXNTKZXOTKZIUXSXPJIUXSXOGAZDAZXPIUYBVUBJFUXSVUCHUYTIVUBXOJIVUBXN
+      GAZDAZXOIUYCVUDJFVUBVUEHUYSIVUDXNJIUYDUYEUYGVPZUYFGAZUYFHZXMGAXMHZOZOVUDX
+      NHIVUFVUJIUYDUYEUYGUYLUYOUYRVQIVUHVUIIVUGUYPUYFIVUGUYPGAZUYPIUYFUYPGUYQSI
+      VUKXJUTAZUXCVLCZUYPIUYHUWCOZVULJFZUXFOZOVUKVUMHIVUNVUPIUYHUWCUYKUWFMIVUOU
+      XFIVULXJJIUYIVULXJHUYJUFVBKZUYKNZUXIMMXJXDVRKIVULXJUXCXDVLVUQUXHPQQUYQWBI
+      UVSUYMUWBVPZUWRXLGAZXLHZOZOVUIIVUSVVBIUVSUYMUWBUWGUYNUWKVQIUWRVVAUXJIVUTV
+      ULUVDBCZXLIUYHUUSOZVUOUVGOZOZVUTVVCHIVVDVVEIUYHUUSUYKUVBMIVUOUVGVURUVJMMZ
+      XJXAVCKIVULXJUVDXABVUQUVIPQMMXEXLVSKMMXKXMVSKZUYSNXNRLIVUDXNDVVHSQZUYTNXO
+      RLIVUBXODVVISQZVUANXPRLIUXSXPDVVJSQVDVEXQVFVGXCXIXQEWCWDYIEFZYREFZUUGEFZU
+      UHEUNVVKYIUULFZYIGAZYIHZOVVNVVPWEVVPIVVOYHGAZDAZYIIYHJFZVVQJFVVOVVRHIYGJF
+      ZVVSIYFJFZVVTIYEJFZVWAIXTJFZYDJFZXTVIAZJFZVWBIXSJFZUYHVWCIUGJFZVWGVWHIWKU
+      QZUGURKZUYKXSXJUSLZIUVSYCJFZUWBVWDUWGIYAJFZYBJFZVWLIVWGUWCVWMVWJUWFXSXDWF
+      LZIUYHUUSVWNUYKUVBXJXAWFLZYAYBUSLZUWKXEYCVNVOZIVWEXSXJVLCZJIVWGUYHVWEVWSH
+      VWJUYKXSXJVJLZIVWGUYHVWSJFVWJUYKXSXJVMLNZXTYDVNVOZYETKZYFTKZYGTKZIVVQYHJI
+      VVQYGGAZDAZYHIVVTVXFJFVVQVXGHVXDIVXFYGJIVXFYFGAZDAZYGIVWAVXHJFVXFVXIHVXCI
+      VXHYFJIVXHYEGAZDAZYFIVWBVXJJFVXHVXKHVXBIVXJYEJIVWCVWDVWFVPZVWEGAZVWEHZYDG
+      AYDHZOZOVXJYEHIVXLVXPIVWCVWDVWFVWKVWRVXAVQIVXNVXOIVXMVWSVWEIVXMVWSGAZVWSI
+      VWEVWSGVWTSIVXQXSUTAZVULVLCZVWSIVWGUYHOZVXRJFZVUOOZOVXQVXSHIVXTVYBIVWGUYH
+      VWJUYKMIVYAVUOIVXRXSJIVWHVXRXSHVWIUGVBKZVWJNZVURMMXSXJVRKIVXRXSVULXJVLVYC
+      VUQPQQVWTWBZIUVSVWLUWBVPZUWRYCGAZYCHZOZOVXOIVYFVYIIUVSVWLUWBUWGVWQUWKVQIU
+      WRVYHUXJIVYGYAUTAZYBUTAZBCZYCIVWMVWNOZVYJJFZVYKJFZOZOVYGVYLHIVYMVYPIVWMVW
+      NVWOVWPMIVYNVYOIVYJYAJIVYJVXRUXCUHCZYAIVWGUWCVYJVYQHVWJUWFXSXDWGLIVXRXSUX
+      CXDUHVYCUXHPQZVWONIVYKYBJIVYKVULUVDUHCZYBIUYHUUSVYKVYSHUYKUVBXJXAWGLIVULX
+      JUVDXAUHVUQUVIPQZVWPNMMYAYBVCKIVYJYAVYKYBBVYRVYTPQMMXEYCVSKMMXTYDVSKZVXBN
+      YERLIVXJYEDWUASQZVXCNYFRLIVXHYFDWUBSQZVXDNYGRLIVXFYGDWUCSQZVXENYHRLIVVQYH
+      DWUDSQVDVEYIVFVGVVLYRUULFZYRGAZYRHZOWUEWUGWHWUGIWUFYQGAZDAZYRIYQJFZWUHJFW
+      UFWUIHIYPJFZWUJIYOJFZWUKIYNJFZWULIVWCYMJFZVWFWUMVWKIUVSYLJFZUWBWUNUWGIYJJ
+      FZYKJFZWUOIVWGUWCWUPVWJUWFXSXDWILZIUYHUUSWUQUYKUVBXJXAWILZYJYKUSLZUWKXEYL
+      VNVOZVXAXTYMVNVOZYNTKZYOTKZYPTKZIWUHYQJIWUHYPGAZDAZYQIWUKWVFJFWUHWVGHWVDI
+      WVFYPJIWVFYOGAZDAZYPIWULWVHJFWVFWVIHWVCIWVHYOJIWVHYNGAZDAZYOIWUMWVJJFWVHW
+      VKHWVBIWVJYNJIVWCWUNVWFVPZVXNYMGAYMHZOZOWVJYNHIWVLWVNIVWCWUNVWFVWKWVAVXAV
+      QIVXNWVMVYEIUVSWUOUWBVPZUWRYLGAZYLHZOZOWVMIWVOWVRIUVSWUOUWBUWGWUTUWKVQIUW
+      RWVQUXJIWVPYJUTAZYKUTAZBCZYLIWUPWUQOZWVSJFZWVTJFZOZOWVPWWAHIWWBWWEIWUPWUQ
+      WURWUSMIWWCWWDIWVSYJJIWVSVXRUXCUJCZYJIVWGUWCWVSWWFHVWJUWFXSXDWLLIVXRXSUXC
+      XDUJVYCUXHPQZWURNIWVTYKJIWVTVULUVDUJCZYKIUYHUUSWVTWWHHUYKUVBXJXAWLLIVULXJ
+      UVDXAUJVUQUVIPQZWUSNMMYJYKVCKIWVSYJWVTYKBWWGWWIPQMMXEYLVSKMMXTYMVSKZWVBNY
+      NRLIWVJYNDWWJSQZWVCNYORLIWVHYODWWKSQZWVDNYPRLIWVFYPDWWLSQZWVENYQRLIWUHYQD
+      WWMSQVDVEYRVFVGVVMUUGUULFZUUGGAZUUGHZOWWNWWPWJWWPIWWOUUFGAZDAZUUGIUUFJFZW
+      WQJFWWOWWRHIUUEJFZWWSIUUDJFZWWTIUUCJFZWXAIVWCUUBJFZVWFWXBVWKIUVSUUAJFZUWB
+      WXCUWGIYSJFZYTJFZYSVIAZJFZWXDIVWGUWCWXEVWJUWFXSXDWMLZIUYHUUSWXFUYKUVBXJXA
+      WMLZIWXGXSXDWNCZJIVWGUWCWXGWXKHVWJUWFXSXDWOLZIVWGUWCWXKJFVWJUWFXSXDWPLNZY
+      SYTVNVOZUWKXEUUAVNVOZVXAXTUUBVNVOZUUCTKZUUDTKZUUETKZIWWQUUFJIWWQUUEGAZDAZ
+      UUFIWWTWXTJFWWQWYAHWXRIWXTUUEJIWXTUUDGAZDAZUUEIWXAWYBJFWXTWYCHWXQIWYBUUDJ
+      IWYBUUCGAZDAZUUDIWXBWYDJFWYBWYEHWXPIWYDUUCJIVWCWXCVWFVPZVXNUUBGAUUBHZOZOW
+      YDUUCHIWYFWYHIVWCWXCVWFVWKWXOVXAVQIVXNWYGVYEIUVSWXDUWBVPZUWRUUAGAUUAHZOZO
+      WYGIWYIWYKIUVSWXDUWBUWGWXNUWKVQIUWRWYJUXJIWXEWXFWXHVPZWXGGAZWXGHZYTGAZYTH
+      ZOZOWYJIWYLWYQIWXEWXFWXHWXIWXJWXMVQIWYNWYPIWYMWXKWXGIWYMWXKGAZWXKIWXGWXKG
+      WXLSIWYRVXRUXCWNCZWXKIVWGUWCOZVYAUXFOZOWYRWYSHIWYTXUAIVWGUWCVWJUWFMIVYAUX
+      FVYDUXIMMXSXDWQKIVXRXSUXCXDWNVYCUXHPQQWXLWBIWYOVULUVDUKCZYTIVVFWYOXUBHVVG
+      XJXAWRKIVULXJUVDXAUKVUQUVIPQMMYSYTVSKMMXEUUAVSKMMXTUUBVSKZWXPNUUCRLIWYDUU
+      CDXUCSQZWXQNUUDRLIWYBUUDDXUDSQZWXRNUUERLIWXTUUEDXUESQZWXSNUUFRLIWWQUUFDXU
+      FSQVDVEUUGVFVGYIYRUUGEWCWDWSWT $.
+  $}
+
+  ${
+    $d x y N $.
+    $( The shift of free variables ~ df-fsh fixes the formula ~ df-born ,
+       which has no free variable.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bornfsh $p |- ( N e. NN0 -> ( FSh ` ( BOrn ` N ) ) = ( BOrn ` N ) ) $=
+      ( cborn cfv cfsh wceq cc0 c1 co fveq2 fveq2d eqeq12d cbotn0 cn0 wcel ceqn
+      wa corn syl jca eqeltrd vx vy caddc born0 fveq2i fshbot eqtri cbvar cnumn
+      eqtr4i simpl bornp1 csform sformss bornsform sselid 0nn0 tcbvarcl numnnn0
+      a1i fceqnn0 syl2anc simpr ctsh tshbvar numntsh fsheq oveq12d eqtrd eqtr4d
+      cv fshor ex nn0ind ) UAVKZBCZDCZVPEFBCZDCZVREUBVKZBCZDCZWAEZVTGUCHZBCZDCZ
+      WEEZABCZDCZWHEUAUBAVOFEZVQVSVPVRWJVPVRDVOFBIZJWKKVOVTEZVQWBVPWAWLVPWADVOV
+      TBIZJWMKVOWDEZVQWFVPWEWNVPWEDVOWDBIZJWOKVOAEZVQWIVPWHWPVPWHDVOABIZJWQKVSL
+      VRVSLDCLVRLDUDUEUFUGUDUJVTMNZWCWGWRWCPZWFWAFUHCZVTUICZOHZQHZWEWSWFXCDCZXC
+      WSWEXCDWSWRWEXCEWRWCUKZVTULRZJWSXDWBXBDCZQHZXCWSWAMNZXBMNZPZWBMNZXGMNZPZP
+      XDXHEWSXKXNWSXIXJWSGUMCZMWAGUNWSWRWAXONXEVTUORUPZWSWTMNZXAMNZXJWSFMNZXQXS
+      WSUQUTZFURRZWSWRXRXEVTUSRZWTXAVAVBZSWSXLXMWSWBWAMWRWCVCZXPTWSXGXBMWSXGWTV
+      DCZXAVDCZOHZXBWSXQXRPZYEMNZYFMNZPZPXGYGEWSYHYKWSXQXRYAYBSWSYIYJWSYEWTMWSX
+      SYEWTEXTFVERZYATWSYFXAMWSWRYFXAEXEVTVFRZYBTSSWTXAVGRWSYEWTYFXAOYLYMVHVIZY
+      CTSSWAXBVLRWSWBWAXGXBQYDYNVHVIVIXFVJVMVN $.
+  $}
+
+  ${
+    $d x y N $.
+    $( The shift of free variables ~ df-fsh fixes the negation ~ df-fneg of
+       the formula ~ df-born , which has no free variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bornfshneg $p |- ( N e. NN0 -> ( FSh ` ( FNeg ` ( BOrn ` N ) ) ) = (
+        FNeg ` ( BOrn ` N ) ) ) $=
+      ( cborn cfv cfneg cfsh wceq cc0 c1 co fveq2 fveq2d eqeq12d ctopn0 wcel wa
+      cn0 cann syl syl2anc jca vx vy cv caddc cbotn0 born0 fveq2i fnegbot eqtri
+      fshtop eqtr4i cbvar cnumn cnen ceqn simpl bornp1 csform sformss bornsform
+      corn sselid 0nn0 a1i tcbvarcl numnnn0 fceqnn0 fnegor fnegeq oveq2d 3eqtrd
+      sfnegnn0 fcnenn0 simpr eqeltrd tshbvar numntsh fshne oveq12d eqtrd eqtr4d
+      ctsh fshan ex nn0ind ) UAUCZBCZDCZECZWHFGBCZDCZECZWKFUBUCZBCZDCZECZWOFZWM
+      HUDIZBCZDCZECZWTFZABCZDCZECZXDFUAUBAWFGFZWIWLWHWKXFWHWKEXFWGWJDWFGBJKZKXG
+      LWFWMFZWIWPWHWOXHWHWOEXHWGWNDWFWMBJKZKXILWFWRFZWIXAWHWTXJWHWTEXJWGWSDWFWR
+      BJKZKXKLWFAFZWIXEWHXDXLWHXDEXLWGXCDWFABJKZKXMLWLMWKWLMECMWKMEWKUEDCMWJUED
+      UFUGUHUIZUGUJUIXNUKWMPNZWQXBXOWQOZXAWOGULCZWMUMCZUNIZQIZWTXPXAXTECZXTXPWT
+      XTEXPWTWNXQXRUOIZVAIZDCZWOYBDCZQIZXTXPWSYCDXPXOWSYCFXOWQUPZWMUQRKXPWNPNYB
+      PNZYDYFFXPHURCZPWNHUSXPXOWNYINZYGWMUTRZVBXPXQPNZXRPNZYHXPGPNZYLYNXPVCVDZG
+      VERZXPXOYMYGWMVFRZXQXRVGSWNYBVHSXPYEXSWOQXPYLYMYEXSFYPYQXQXRVISVJVKZKXPYA
+      WPXSECZQIZXTXPWOPNZXSPNZOZWPPNZYSPNZOZOYAYTFXPUUCUUFXPUUAUUBXPYJUUAYKWNHV
+      LRZXPYLYMUUBYPYQXQXRVMSZTXPUUDUUEXPWPWOPXOWQVNZUUGVOXPYSXSPXPYSXQWBCZXRWB
+      CZUNIZXSXPYLYMOZUUJPNZUUKPNZOZOYSUULFXPUUMUUPXPYLYMYPYQTXPUUNUUOXPUUJXQPX
+      PYNUUJXQFYOGVPRZYPVOXPUUKXRPXPXOUUKXRFYGWMVQRZYQVOTTXQXRVRRXPUUJXQUUKXRUN
+      UUQUURVSVTZUUHVOTTWOXSWCRXPWPWOYSXSQUUIUUSVSVTVTYRWAWDWE $.
+  $}
+
+  ${
+    $( The axiom ~ rznadd of Cobham's theory is a sentence in the sense of ~
+       df-sentn .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rznaddsent $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( Numn ` M ) +n (
+        Numn ` N ) ) =n ( Numn ` ( M + N ) ) ) e. Sentn ) $=
+      ( cn0 wcel wa cnumn cfv cpln co ceqn wceq syl2anc numnnn0 syl jca numntsh
+      ctsh oveq12d eqtrd eqeltrd caddc cc0 csform csentn simpl rznaddsf tcplncl
+      cfsh simpr nn0addcl tshpln fsheq rznsentel sylibr ) ACDZBCDZEZAFGZBFGZHIZ
+      ABUAIZFGZJIZUBUCGDZVCUHGZVCKZEVCUDDUQVDVFUQUOUPVDUOUPUEZUOUPUIZABUFLUQVEU
+      TQGZVBQGZJIZVCUQUTCDZVBCDZEZVICDZVJCDZEZEVEVKKUQVNVQUQVLVMUQURCDZUSCDZVLU
+      QUOVRVGAMNZUQUPVSVHBMNZURUSUGLZUQVACDZVMUQUOUPWCVGVHABUJLZVAMNZOUQVOVPUQV
+      IUTCUQVIURQGZUSQGZHIZUTUQVRVSVIWHKVTWAURUSUKLUQWFURWGUSHUQUOWFURKVGAPNUQU
+      PWGUSKVHBPNRSZWBTUQVJVBCUQWCVJVBKWDVAPNZWETOOUTVBULNUQVIUTVJVBJWIWJRSOVCU
+      MUN $.
+  $}
+
+  ${
+    $( The axiom ~ rznmul of Cobham's theory is a sentence in the sense of ~
+       df-sentn .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rznmulsent $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( ( Numn ` M ) .n (
+        Numn ` N ) ) =n ( Numn ` ( M x. N ) ) ) e. Sentn ) $=
+      ( cn0 wcel wa cnumn cfv cmun co ceqn wceq syl2anc numnnn0 syl jca numntsh
+      ctsh oveq12d eqtrd eqeltrd cmul csform cfsh csentn simpl rznmulsf tcmuncl
+      cc0 simpr nn0mulcl tshmun fsheq rznsentel sylibr ) ACDZBCDZEZAFGZBFGZHIZA
+      BUAIZFGZJIZUHUBGDZVCUCGZVCKZEVCUDDUQVDVFUQUOUPVDUOUPUEZUOUPUIZABUFLUQVEUT
+      QGZVBQGZJIZVCUQUTCDZVBCDZEZVICDZVJCDZEZEVEVKKUQVNVQUQVLVMUQURCDZUSCDZVLUQ
+      UOVRVGAMNZUQUPVSVHBMNZURUSUGLZUQVACDZVMUQUOUPWCVGVHABUJLZVAMNZOUQVOVPUQVI
+      UTCUQVIURQGZUSQGZHIZUTUQVRVSVIWHKVTWAURUSUKLUQWFURWGUSHUQUOWFURKVGAPNUQUP
+      WGUSKVHBPNRSZWBTUQVJVBCUQWCVJVBKWDVAPNZWETOOUTVBULNUQVIUTVJVBJWIWJRSOVCUM
+      UN $.
+  $}
+
+  ${
+    $( The axiom ~ rznbor of Cobham's theory is a sentence in the sense of ~
+       df-sentn .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rznborsent $p |- ( N e. NN0 -> ( A.n ` ( ( ( ( BVar ` 0 ) <n ( Numn ` N
+        ) ) ->n ( BOrn ` N ) ) /\n ( ( BOrn ` N ) ->n ( ( BVar ` 0 ) <n ( Numn
+        ` N ) ) ) ) ) e. Sentn ) $=
+      ( cn0 wcel cc0 cfv cltn co cann caln cfsh wa syl syl2anc c1 cnltn eqeltrd
+      wceq jca oveq12d eqtrd cbvar cnumn cborn cimn csform csentn rznborsf 0nn0
+      id cfneg a1i tcbvarcl numnnn0 fcltnn0 sformss bornsform fcnltnn0 rznimnn0
+      sselid fneglt syl3anc sfnegnn0 fcannn0 3jca fveq2d tshbvar numntsh fshnlt
+      w3a eqtr4d bornfsh rznfshim bornfshneg fshlt fshan fshal rznsentel sylibr
+      ctsh ) ABCZDUAEZAUBEZFGZAUCEZUDGZWDWCUDGZHGZIEZDUEECZWHJEZWHQZKWHUFCVTWIW
+      KVTVTWIVTUIZAUGLVTWJWGJEZIEZWHVTWGBCZWMBCWJWNQVTWEBCZWFBCZWOVTWCBCZWDBCZW
+      CUJEZBCZWPVTWABCZWBBCZWRVTDBCZXBXDVTUHUKZDULLZVTVTXCWLAUMLZWAWBUNMZVTNUEE
+      ZBWDNUOVTVTWDXICZWLAUPLZUSZVTWTWAWBOGZBVTXBXCWTXMQXFXGWAWBUTMZVTXBXCXMBCX
+      FXGWAWBUQMPZWCWDURVAZVTWSWRWDUJEZBCZWQXLXHVTXJXRXKWDNVBLZWDWCURVAZWEWFVCM
+      ZVTWMWGBVTWMWEJEZWFJEZHGZWGVTWPWQKZYBBCZYCBCZKZKWMYDQVTYEYHVTWPWQXPXTRVTY
+      FYGVTYBWEBVTWRWSXAVIZWTJEZWTQZWDJEWDQZKZKYBWEQVTYIYMVTWRWSXAXHXLXOVDVTYKY
+      LVTYJXMWTVTYJXMJEZXMVTWTXMJXNVEVTYNWAVSEZWBVSEZOGZXMVTXBXCKZYOBCZYPBCZKZK
+      ZYNYQQVTYRUUAVTXBXCXFXGRVTYSYTVTYOWABVTXDYOWAQXEDVFLZXFPVTYPWBBVTVTYPWBQW
+      LAVGLZXGPRRZWAWBVHLVTYOWAYPWBOUUCUUDSTTXNVJVTVTYLWLAVKLRRWCWDVLLZXPPVTYCW
+      FBVTWSWRXRVIZXQJEXQQZWCJEZWCQZKZKYCWFQVTUUGUUKVTWSWRXRXLXHXSVDVTUUHUUJVTV
+      TUUHWLAVMLVTUUIYOYPFGZWCVTUUBUUIUULQUUEWAWBVNLVTYOWAYPWBFUUCUUDSTRRWDWCVL
+      LZXTPRRWEWFVOLVTYBWEYCWFHUUFUUMSTZYAPWGVPMVTWMWGIUUNVETRWHVQVR $.
+  $}
+
+  ${
+    $d m n x $.
+    $( The axioms of Cobham's theory ~ df-rzn are sentences in the sense of
+       ~ df-sentn .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rznsent $p |- R0n C_ Sentn $=
+      ( vm vn vx cn0 cv cnumn cfv ceqn crn cun csentn wcel wceq wrex eqid eleq1
+      co syl5ibrcom sylbi ssriv crzn ceqthn cpln caddc cmpo cmun cmul cc0 cbvar
+      cltn cborn cimn cann caln cmpt df-rzn eqthnsent ovex elrnmpo wa rexlimivv
+      rznaddsent unssi rznmulsent cvv elrnmpt ax-mp rznborsent rexlimiv eqsstri
+      wb vex ) UAUBABDDAEZFGZBEZFGZUCQZVMVOUDQFGZHQZUEZIZJZABDDVNVPUFQZVMVOUGQF
+      GZHQZUEZIZBDUHUIGVPUJQZVOUKGZULQWIWHULQUMQUNGZUOZIZJZJKABUPWBWMKUBWAKUQCW
+      AKCEZWALWNVSMZBDNADNWNKLZABDDVSWNVTVTOVQVRHURUSWOWPABDDVMDLVODLZUTZWPWOVS
+      KLVMVOVBWNVSKPRVASTVCWGWLKCWGKWNWGLWNWEMZBDNADNWPABDDWEWNWFWFOWCWDHURUSWS
+      WPABDDWRWPWSWEKLVMVOVDWNWEKPRVASTCWLKWNWLLZWNWJMZBDNZWPWNVELWTXBVKCVLBDWJ
+      WNWKVEWKOVFVGXAWPBDWQWPXAWJKLVOVHWNWJKPRVISTVCVCVJ $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

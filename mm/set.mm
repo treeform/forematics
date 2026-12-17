@@ -660402,6 +660402,1103 @@ $)
   $}
 
   ${
+    $( The values of a primitive recursive function given in mapping form
+       are nonnegative integers.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpmptcl $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ x e. NN0 ) -> A
+        e. NN0 ) $=
+      ( cn0 cmpt cprimrec wcel wf wral primrecf eqid fmpt sylibr r19.21bi ) ACB
+      DZEFZBCFZACOCCNGPACHNIACCBNNJKLM $.
+  $}
+
+  ${
+    $( A test with values 1 for true and 0 for false is zero exactly when
+       the condition fails.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpif10 $p |- ( if ( ph , 1 , 0 ) = 0 <-> -. ph ) $=
+      ( c1 cc0 cif wceq wn ifnot eqeq1i prlemif01 bitr3i ) ABCDZCEAFZCBDZCELMKC
+      ACBGHLIJ $.
+  $}
+
+  ${
+    $( The negation of a primitive recursive test (value 1 for true and 0
+       for false) is a primitive recursive test.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpnot $p |- ( ( x e. NN0 |-> if ( ph , 1 , 0 ) ) e. PrimRec -> ( x
+        e. NN0 |-> if ( -. ph , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 c1 cc0 cif cmpt cprimrec wcel wceq wn id 1nn0 primrecmptconst ax-mp
+      w3a a1i 0nn0 3jca primrecmptif0 syl lsetpif10 ifbi mpteq2i eleq1i sylib
+      wb ) BCADEFZGHIZBCUHEJZDEFZGZHIZBCAKZDEFZGZHIUIUIBCDGHIZBCEGHIZPUMUIUIUQU
+      RUILUQUIDCIUQMBDNOQURUIECIURRBENOQSBDEUHTUAULUPHBCUKUOUJUNUGUKUOJAUBUJUND
+      EUCOUDUEUF $.
+  $}
+
+  ${
+    $( The conjunction of two primitive recursive tests (value 1 for true
+       and 0 for false) is a primitive recursive test.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpand $p |- ( ( ( x e. NN0 |-> if ( ph , 1 , 0 ) ) e. PrimRec /\ ( x
+        e. NN0 |-> if ( ps , 1 , 0 ) ) e. PrimRec ) -> ( x e. NN0 |-> if ( ( ph
+        /\ ps ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 c1 cc0 cif cmpt cprimrec wcel wceq simpl 0nn0 primrecmptconst ax-mp
+      wa w3a a1i simpr 3jca primrecmptif0 wn wb lsetpif10 ifbi ifnot eqtri ifan
+      syl eqtr4i mpteq2i eleq1i sylib ) CDAEFGZHIJZCDBEFGZHIJZPZCDUNFKZFUPGZHZI
+      JZCDABPEFGZHZIJURUOCDFHIJZUQQVBURUOVEUQUOUQLVEURFDJVEMCFNORUOUQSTCFUPUNUA
+      UIVAVDICDUTVCUTAUPFGZVCUTAUBZFUPGZVFUSVGUCUTVHKAUDUSVGFUPUEOAFUPUFUGABEFU
+      HUJUKULUM $.
+  $}
+
+  ${
+    $( The disjunction of two primitive recursive tests (value 1 for true
+       and 0 for false) is a primitive recursive test.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpor $p |- ( ( ( x e. NN0 |-> if ( ph , 1 , 0 ) ) e. PrimRec /\ ( x
+        e. NN0 |-> if ( ps , 1 , 0 ) ) e. PrimRec ) -> ( x e. NN0 |-> if ( ( ph
+        \/ ps ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 c1 cc0 cif cmpt cprimrec wcel wa wo w3a simpl simpr primrecmptconst
+      wceq 1nn0 ax-mp a1i 3jca primrecmptif0 wn lsetpif10 ifbi ifnot eqtri ifor
+      syl wb eqtr4i mpteq2i eleq1i sylib ) CDAEFGZHIJZCDBEFGZHIJZKZCDUOFQZUQEGZ
+      HZIJZCDABLEFGZHZIJUSUPURCDEHIJZMVCUSUPURVFUPURNUPUROVFUSEDJVFRCEPSTUACUQE
+      UOUBUIVBVEICDVAVDVAAEUQGZVDVAAUCZUQEGZVGUTVHUJVAVIQAUDUTVHUQEUESAUQEUFUGA
+      BEFUHUKULUMUN $.
+  $}
+
+  ${
+    $( The implication between two primitive recursive tests (value 1 for
+       true and 0 for false) is a primitive recursive test.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpim $p |- ( ( ( x e. NN0 |-> if ( ph , 1 , 0 ) ) e. PrimRec /\ ( x
+        e. NN0 |-> if ( ps , 1 , 0 ) ) e. PrimRec ) -> ( x e. NN0 |-> if ( ( ph
+        -> ps ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 c1 cc0 cif cmpt cprimrec wcel wa wceq wi simpl 1nn0 primrecmptconst
+      w3a ax-mp wb ifbi a1i simpr 3jca primrecmptif0 syl wn lsetpif10 imor ifor
+      wo eqtri eqtr4i mpteq2i eleq1i sylib ) CDAEFGZHIJZCDBEFGZHIJZKZCDUPFLZEUR
+      GZHZIJZCDABMZEFGZHZIJUTUQCDEHIJZUSQVDUTUQVHUSUQUSNVHUTEDJVHOCEPRUAUQUSUBU
+      CCEURUPUDUEVCVGICDVBVFVBAUFZEURGZVFVAVISVBVJLAUGVAVIEURTRVFVIBUJZEFGZVJVE
+      VKSVFVLLABUHVEVKEFTRVIBEFUIUKULUMUNUO $.
+  $}
+
+  ${
+    $d i B $.
+    $( A bounded sum of a test is zero exactly when no index below the bound
+       passes the test.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpsum0 $p |- ( sum_ i e. ( 0 ..^ B ) if ( ps , 1 , 0 ) = 0 <-> -. E.
+        i e. ( 0 ..^ B ) ps ) $=
+      ( cc0 cfzo co c1 cif csu wceq wral wn wrex wb wtru cfn wcel a1i wa cn0 cr
+      fzofi 1nn0 0nn0 pm3.2i ifcl ax-mp nn0rei cle wbr nn0ge0i fsum00 lsetpif10
+      cv mptru ralbii ralnex 3bitri ) DBEFZAGDHZCIDJZUTDJZCUSKZALZCUSKACUSMLVAV
+      CNOUSUTCUSPQODBUBRUTUAQOCUNUSQSZUTGTQZDTQZSUTTQVFVGUCUDUEAGDTUFUGZUHRDUTU
+      IUJVEUTVHUKRULUOVBVDCUSAUMUPACUSUQUR $.
+  $}
+
+  ${
+    $d i n ph $.
+    $d i n x F $.
+    $d i n B $.
+    $d n ps $.
+    lsetpbex.nf $e |- F/ x ph $.
+    lsetpbex.h1 $e |- ( ph -> F e. PrimRec ) $.
+    lsetpbex.h2 $e |- ( ph -> ( x e. NN0 |-> B ) e. PrimRec ) $.
+    lsetpbex.h3 $e |- ( ( ph /\ ( x e. NN0 /\ i e. NN0 ) ) -> ( F ` ( x NCPair
+      i ) ) = if ( ps , 1 , 0 ) ) $.
+    $( Bounded existential quantification preserves primitive recursive
+       tests:  if ` F ` is primitive recursive and its value at the pair of ` x
+       ` and ` i ` is the test of ` ps ` , then the test whether some ` i `
+       below the primitive recursive bound ` B ` satisfies ` ps ` is primitive
+       recursive.  The context ` ph ` may mention ` x ` only bound, ` F/ x ph `
+       .  The proof uses the bounded sum ~ primrecbsum .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpbex $p |- ( ph -> ( x e. NN0 |-> if ( E. i e. ( 0 ..^ B ) ps , 1 ,
+        0 ) ) e. PrimRec ) $=
+      ( vn cn0 co cc0 cfv cmpt wceq c1 cprimrec wcel cncpair cnc2nd cfzo cnc1st
+      cv csu cif wrex wa wn simpr adantr lsetpmptcl syl2anc prlembsumval simpll
+      simplr elfzonn0 sumeq2dv eqtrd eqeq1d lsetpsum0 bitrdi ifbid ifnot eqtrdi
+      syl jca mpteq2da primrecmptid a1i primrecmptpair primrecbsum primrecmptco
+      0nn0 primrecmptconst ax-mp 1nn0 primrecmptif0 mp3an23 eqeltrrd ) ACLCUEZD
+      UAMZKLNKUEZUBOUCMWDUDOEUEZUAMFOEUFPZOZNQZNRUGZPZCLBENDUCMZUHZRNUGZPSACLWI
+      WMGAWBLTZUIZWIWLUJZNRUGWMWOWHWPNRWOWHWKBRNUGZEUFZNQWPWOWGWRNWOWGWKWBWEUAM
+      FOZEUFZWRWOWNDLTZWGWTQAWNUKZWOCLDPSTZWNXAAXCWNIULXBCDUMUNWBEKFDUOUNWOWKWS
+      WQEWOWEWKTZUIZAWNWELTZUIZUIWSWQQXEAXGAWNXDUPXEWNXFAWNXDUQXEXDXFWOXDUKWEDU
+      RVGVHVHJVGUSUTVABDEVBVCVDWLNRVEVFVIACLWGPSTZWJSTZACLWCPSTZWFSTZXHACLWBPST
+      ZXCXJXLACVJVKICWBDVLUNAFSTXKHEKFVMVGCWCWFVNUNXHCLNPSTZCLRPSTZXINLTXMVOCNV
+      PVQRLTXNVRCRVPVQCNRWGVSVTVGWA $.
+  $}
+
+  ${
+    $d i n ph $.
+    $d i n x F $.
+    $d i n B $.
+    $d n ps $.
+    $d c i n x $.
+    $d c F $.
+    $d c ph $.
+    lsetpbal.nf $e |- F/ x ph $.
+    lsetpbal.h1 $e |- ( ph -> F e. PrimRec ) $.
+    lsetpbal.h2 $e |- ( ph -> ( x e. NN0 |-> B ) e. PrimRec ) $.
+    lsetpbal.h3 $e |- ( ( ph /\ ( x e. NN0 /\ i e. NN0 ) ) -> ( F ` ( x NCPair
+      i ) ) = if ( ps , 1 , 0 ) ) $.
+    $( Bounded universal quantification preserves primitive recursive tests:
+       if ` F ` is primitive recursive and its value at the pair of ` x ` and `
+       i ` is the test of ` ps ` , then the test whether every ` i ` below the
+       primitive recursive bound ` B ` satisfies ` ps ` is primitive recursive.
+       The context ` ph ` may mention ` x ` only bound.  Negation of ~ lsetpbex
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpbal $p |- ( ph -> ( x e. NN0 |-> if ( A. i e. ( 0 ..^ B ) ps , 1 ,
+        0 ) ) e. PrimRec ) $=
+      ( vc cn0 cc0 c1 cif cmpt cprimrec wceq wcel syl cfzo co wral wn wb dfral2
+      wrex ifbi ax-mp mpteq2i cv primrecmptid primrecmptco mpan primrecmptconst
+      cfv 1nn0 0nn0 primrecmptif0 mp3an23 wa cncpair cvv eqid fveq2 ifbid simpr
+      eqeq1d ncpaircl 1ex c0ex ifex a1i fvmptd3 lsetpif10 bitrdi eqtrd lsetpbex
+      lsetpnot eqeltrid ) ACLBEMDUAUBZUCZNMOZPCLBUDZEWAUGZUDZNMOZPZQCLWCWGWBWFU
+      EWCWGRBEWAUFWBWFNMUHUIUJACLWENMOPQSWHQSAWDCDEKLKUKZFUPZMRZNMOZPZGAKLWJPQS
+      ZWMQSZAFQSZWNHKLWIPQSWPWNKULKWIFUMUNTWNKLNPQSZKLMPQSZWONLSWQUQKNUOUIMLSWR
+      URKMUOUIKNMWJUSUTTIACUKZLSEUKZLSVAZVAZWSWTVBUBZWMUPXCFUPZMRZNMOZWDNMOXBKX
+      CWLXFLWMVCWMVDWIXCRZWKXENMXGWJXDMWIXCFVEVHVFXBXAXCLSAXAVGWSWTVITXFVCSXBXE
+      NMVJVKVLVMVNXBXEWDNMXBXEBNMOZMRWDXBXDXHMJVHBVOVPVFVQVRWECVSTVT $.
+  $}
+
+  ${
+    $d i A $.
+    $d i L $.
+    $( Membership in the finite set coded by ` L ` only needs the entries
+       below position ` L ` , by ~ ncnthfs .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpelb $p |- ( L e. NN0 -> ( A e. ( LSetn ` L ) <-> ( A =/= 0 /\ E. i
+        e. ( 0 ..^ L ) A = ( L NCNth i ) ) ) ) $=
+      ( cn0 wcel clsetn cc0 co wceq wrex wa wbr w3a simpr adantr 3jca cr nn0red
+      wb ax-mp cfv wne cv cncnth cfzo lsetnel cz clt simplr simplll cle ncnthfs
+      nn0zd wn syl eqtrd simpllr neneqd pm2.65da ltnle syl2anc mpbird sylibr ex
+      elfzo0z pm4.71rd rexbidva wss 0nn0 fzossnn0 rexss bitr4di pm5.32da bitrd
+      ) CDEZACFUAEAGUBZACBUCZUDHZIZBDJZKVPVSBGCUEHZJZKABCUFVOVPVTWBVOVPKZVTVQWA
+      EZVSKZBDJZWBWCVSWEBDWCVQDEZKZVSWDWHVSWDWHVSKZWGCUGEZVQCUHLZMWDWIWGWJWKWCW
+      GVSUIZWICVOVPWGVSUJZUMWIWKCVQUKLZUNZWIWNAGIWIWNKZAVRGWIVSWNWHVSNOWPVOWGWN
+      MVRGIWPVOWGWNWIVOWNWMOWIWGWNWLOWIWNNPVQCULUOUPWPAGWIVPWNVOVPWGVSUQOURUSWI
+      VQQECQEWKWOSWIVQWLRWICWMRVQCUTVAVBPVQCVEVCVDVFVGWADVHZWBWFSGDEWQVIGCVJTVS
+      BWADVKTVLVMVN $.
+  $}
+
+  ${
+    $d i j y L $.
+    $d i j y X $.
+    $( Inclusion of the finite set coded by ` L ` in a class only needs the
+       entries below position ` L ` :  each is zero or in the class.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpssb $p |- ( L e. NN0 -> ( ( LSetn ` L ) C_ X <-> A. i e. ( 0 ..^ L
+        ) ( ( L NCNth i ) = 0 \/ ( L NCNth i ) e. X ) ) ) $=
+      ( vj vy wcel cv cncnth co cc0 wceq wo wa wn simpr adantr wne syl ex mpd
+      cn0 clsetn cfv wss cfzo wral wrex df-ne sylibr eqidd oveq2 eqeq2d syl2anc
+      rspcev jca wb lsetpelb mpbird sseldd orrd ralrimiva mpbid simprd eqnetrrd
+      id simpld neneqd wi eqeq1d eleq1d orbi12d rspcv eqeltrd rexlimdva impbida
+      ord ssrdv ) BUAFZBUBUCZCUDZBAGZHIZJKZWBCFZLZAJBUEIZUFZVRVTMZWEAWFWHWAWFFZ
+      MZWCWDWJWCNZWDWJWKMZVSCWBWJVTWKWHVTWIVRVTOPPWLWBVSFZWBJQZWBBDGZHIZKZDWFUG
+      ZMZWLWNWRWLWKWNWJWKOWBJUHUIWLWIWBWBKZWRWJWIWKWHWIOPWLWBUJWQWTDWAWFWOWAKWP
+      WBWBWOWABHUKULUNUMUOWLVRWMWSUPWJVRWKWHVRWIVRVRVTVRVEZPPPWBDBUQRURUSSUTVAV
+      RWGMZEVSCXBEGZVSFZXCCFZXBXDMZXCWPKZDWFUGZXEXFXCJQZXHXFXDXIXHMZXBXDOXFVRXD
+      XJUPXBVRXDVRVRWGXAPPXCDBUQRVBZVCXFXGXEDWFXFWOWFFZMZXGXEXMXGMZXCWPCXMXGOZX
+      NWPJKZNWPCFZXNWPJXNXCWPJXOXMXIXGXFXIXLXFXIXHXKVFPPVDVGXNXPXQXNWGXPXQLZXMW
+      GXGXFWGXLXBWGXDVRWGOPPPXNXLWGXRVHXMXLXGXFXLOPWEXRAWOWFWAWOKZWCXPWDXQXSWBW
+      PJWAWOBHUKZVIXSWBWPCXTVJVKVLRTVPTVMSVNTSVQVO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( The components of a Cantor pair that is a nonnegative integer are
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpncrcl $p |- ( ( A NCPair B ) e. NN0 -> ( A e. NN0 /\ B e. NN0 ) )
+        $=
+      ( vx vy cn0 wcel wa cncpair co wn c0 cdm cxp cv caddc c1 c2 cbc df-ncpair
+      wceq ovex dmmpo ndmovg mpan cc 0ncn nn0cn mto eleq1 mtbiri syl con4i ) AE
+      FBEFGZABHIZEFZUMJZUNKTZUOJHLEEMTUPUQCDEECNDNZOIPOIQRIZUROIHCDSUSUROUAUBAB
+      EEHUCUDUQUOKEFZUTKUEFUFKUGUHUNKEUIUJUKUL $.
+  $}
+
+  ${
+    $d c d i n $.
+    $( Membership in the finite set coded by a number is a primitive
+       recursive test, with the element and the code paired:  ` x ` is in the
+       set coded by ` L ` exactly when it is nonzero and equals an entry below
+       position ` L ` , by ~ lsetpelb .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpelpr $p |- ( c e. NN0 |-> if ( ( NC1st ` c ) e. ( LSetn ` ( NC2nd
+        ` c ) ) , 1 , 0 ) ) e. PrimRec $=
+      ( vd cn0 cnc1st cfv cnc2nd wcel c1 cc0 cif cmpt cprimrec wtru wceq cncnth
+      co wa syl jca fveq2d vi cv clsetn wn cfzo wrex nftru wne wb simpr nc2ndcl
+      lsetpelb df-ne bitr2di ifbid mpteq2da primrecmptid a1i primrecmpt1st 0nn0
+      anbi1i primrecmptconst 1nn0 primrecmptifeq lsetpnot primrecmpt2nd cncpair
+      primrecmptncnth cvv eqid oveq12d eqeq12d simprl simprr ncpaircl c0ex ifex
+      id 1ex fvmptd3 nc1stpair nc2ndpair eqtrd lsetpbex lsetpand eqeltrrd mptru
+      syl2anc ) ACAUBZDEZWIFEZUCEGZHIJZKZLGMACWJINZUDZWJWKUAUBZOPZNZUAIWKUEPUFZ
+      QZHIJZKZWNLMACXBWMAUGZMWICGZQZXAWLHIXFWLWJIUHZWTQZXAXFWKCGZWLXHUIXFXEXIMX
+      EUJWIUKRWJUAWKULRXGWPWTWJIUMVAUNUOUPMACWPHIJKLGZACWTHIJKLGXCLGMACWOHIJKLG
+      ZXJMACWJKLGZACIKLGZQZACHKLGZXMQZQXKMXNXPMXLXMMACWIKLGZXLXQMAUQURZAWIUSRMI
+      CGZXMXSMUTURZAIVBRZSMXOXMMHCGZXOYBMVCURZAHVBRYASSAWJIHIVDRWOAVERMWSAWKUAB
+      CBUBZDEZDEZYEFEZYDFEZOPZNZHIJZKZXDMBCYFKLGZBCYIKLGZQZBCHKLGZBCIKLGZQZQYLL
+      GMYOYRMYMYNMBCYEKLGZYMMBCYDKLGZYSYTMBUQURZBYDUSRZBYEUSRMBCYGKLGZBCYHKLGZQ
+      YNMUUCUUDMYSUUCUUBBYEVFRMYTUUDUUABYDVFRSBYGYHVHRSMYPYQMYBYPYCBHVBRMXSYQXT
+      BIVBRSSBYFYIHIVDRMXQACWKKLGXRAWIVFRMXEWQCGZQZQZWIWQVGPZYLEUUHDEZDEZUUIFEZ
+      UUHFEZOPZNZHIJZWSHIJUUGBUUHYKUUOCYLVIYLVJYDUUHNZYJUUNHIUUPYFUUJYIUUMUUPYE
+      UUIDUUPYDUUHDUUPVRZTZTUUPYGUUKYHUULOUUPYEUUIFUURTUUPYDUUHFUUQTVKVLUOUUGUU
+      FUUHCGUUGXEUUEMXEUUEVMMXEUUEVNSZWIWQVORUUOVIGUUGUUNHIVSVPVQURVTUUGUUNWSHI
+      UUGUUJWJUUMWRUUGUUIWIDUUGUUFUUIWINUUSWIWQWARZTUUGUUKWKUULWQOUUGUUIWIFUUTT
+      UUGUUFUULWQNUUSWIWQWBRVKVLUOWCWDWPWTAWEWHWFWG $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n L $.
+    $( Membership in the finite set coded by a number is a primitive
+       recursive test, in mapping form:  ~ lsetpelpr .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpel $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |-> L )
+        e. PrimRec ) -> ( x e. NN0 |-> if ( A e. ( LSetn ` L ) , 1 , 0 ) ) e.
+        PrimRec ) $=
+      ( vn cn0 cnc1st cfv cnc2nd clsetn wcel c1 cc0 cif cmpt cprimrec wa fveq2d
+      wceq eleq12d ifbid cv lsetpelpr cncpair simpr simpll simplr jca nc1stpair
+      co syl nc2ndpair eqtrd primrecmptsb2 mp3an1 ) DEDUAZFGZUOHGZIGZJZKLMZNOJA
+      EBNOJAECNOJAEBCIGZJZKLMZNOJDUBABCVCDUTBEJZCEJZPZUOBCUCUIZRZPZUTVGFGZVGHGZ
+      IGZJZKLMVCVIUSVMKLVIUPVJURVLVIUOVGFVFVHUDZQVIUQVKIVIUOVGHVNQQSTVIVMVBKLVI
+      VJBVLVAVIVFVJBRVIVDVEVDVEVHUEVDVEVHUFUGZBCUHUJVIVKCIVIVFVKCRVOBCUKUJQSTUL
+      UMUN $.
+  $}
+
+  ${
+    $d d i n x z F $.
+    $d d i n x z K $.
+    $d d i n z ph $.
+    $d d i n z Y $.
+    lsetpssg.nf $e |- F/ x ph $.
+    lsetpssg.h1 $e |- ( ph -> F e. PrimRec ) $.
+    lsetpssg.h2 $e |- ( ph -> K e. PrimRec ) $.
+    lsetpssg.h3 $e |- ( ( ph /\ ( x e. NN0 /\ z e. NN0 ) ) -> ( F ` ( x NCPair
+      z ) ) = if ( z e. Y , 1 , 0 ) ) $.
+    $( Inclusion of the finite set coded by the value of a primitive
+       recursive function ` K ` in a class ` Y ` depending on the parameter ` x
+       ` is a primitive recursive test, if membership ` z e. Y ` is tested by
+       the primitive recursive function ` F ` at the pair of ` x ` and ` z ` .
+       By ~ lsetpssb and ~ lsetpbal .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpssg $p |- ( ph -> ( x e. NN0 |-> if ( ( LSetn ` ( K ` x ) ) C_ Y ,
+        1 , 0 ) ) e. PrimRec ) $=
+      ( vd cn0 cfv cc0 wcel c1 cmpt cprimrec wa syl vi cv cncnth wceq cfzo wral
+      co wo cif clsetn wss wb adantr simpr primrecfvcl lsetpssb bicomd mpteq2da
+      syl2anc cnc1st cnc2nd cncpair primrecmptid a1i primrecmpt1st primrecmptco
+      jca primrecmpt2nd primrecmptncnth 0nn0 1nn0 primrecmptpair primrecmptifeq
+      ifbid primrecmptconst mpan cvv eqid fveq2d oveq12d eqeq1d eqidd ifbieq12d
+      id simprl simprr ncpaircl 1ex fvex ifex fvmptd3 nc1stpair nc2ndpair eqtrd
+      anassrs ralrimiva ncnthcl oveq2d eleq1d eqeq12d rspcdv mpd ifeq2d eqtr4di
+      simpl ifor lsetpbal eqeltrrd ) ABLBUBZEMZUAUBZUCUGZNUDZXLFOZUHZUANXJUEUGU
+      FZPNUIZQBLXJUJMFUKZPNUIZQRABLXQXSGAXILOZSZXPXRPNYAXRXPYAXJLOZXRXPULYAEROZ
+      XTYBAYCXTIUMAXTUNEXIUOZUSUAXJFUPTUQVNURAXOBXJUAKLKUBZUTMZEMZYEVAMZUCUGZNU
+      DZPYFYIVBUGZDMZUIZQZGAKLYIQROZKLNQROZSZKLPQROZKLYLQROZSZSYNROAYQYTAYOYPAK
+      LYGQROZKLYHQROZSYOAUUAUUBAKLYFQROZYCSUUAAUUCYCAKLYEQROZUUCUUDAKVCVDZKYEVE
+      TZIVGKYFEVFTAUUDUUBUUEKYEVHTVGKYGYHVITZANLOZYPUUHAVJVDKNVOTVGAYRYSAPLOZYR
+      UUIAVKVDKPVOTAKLYKQROZDROZSYSAUUJUUKAUUCYOSUUJAUUCYOUUFUUGVGKYFYIVLTHVGKY
+      KDVFTVGVGKYINPYLVMTAYCBLXJQROZIBLXIQROYCUULBVCBXIEVFVPTAXTXKLOZSZSZXIXKVB
+      UGZYNMZXMPXNPNUIZUIZXOPNUIUUOUUQXMPXIXLVBUGZDMZUIZUUSUUOUUQUUPUTMZEMZUUPV
+      AMZUCUGZNUDZPUVCUVFVBUGZDMZUIZUVBUUOKUUPYMUVJLYNVQYNVRYEUUPUDZYJUVGPYLPUV
+      IUVKYIUVFNUVKYGUVDYHUVEUCUVKYFUVCEUVKYEUUPUTUVKWDZVSZVSUVKYEUUPVAUVLVSVTZ
+      WAUVKPWBUVKYKUVHDUVKYFUVCYIUVFVBUVMUVNVTVSWCUUOUUNUUPLOUUOXTUUMAXTUUMWEZA
+      XTUUMWFZVGZXIXKWGTUVJVQOUUOUVGPUVIWHUVHDWIWJVDWKUUOUVGXMPUVIPUVAUUOUVFXLN
+      UUOUVDXJUVEXKUCUUOUVCXIEUUOUUNUVCXIUDUVQXIXKWLTZVSUUOUUNUVEXKUDUVQXIXKWMT
+      VTZWAUUOPWBUUOUVHUUTDUUOUVCXIUVFXLVBUVRUVSVTVSWCWNUUOXMUVAUURPUUOXICUBZVB
+      UGZDMZUVTFOZPNUIZUDZCLUFZUVAUURUDZUUOYAUWFUUOAXTAUUNXEUVOVGYAUWECLAXTUVTL
+      OUWEJWOWPTUUOUWEUWGCXLLUUOYBUUMSXLLOUUOYBUUMUUOYCXTYBAYCUUNIUMUVOYDUSUVPV
+      GXKXJWQTUUOUVTXLUDZSZUWBUVAUWDUURUWIUWAUUTDUWIUVTXLXIVBUUOUWHUNZWRVSUWIUW
+      CXNPNUWIUVTXLFUWJWSVNWTXAXBXCWNXMXNPNXFXDXGXH $.
+  $}
+
+  ${
+    $d c d i n z $.
+    $( Inclusion between finite sets coded by numbers is a primitive
+       recursive test, with the two codes paired.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpsspr $p |- ( c e. NN0 |-> if ( ( LSetn ` ( NC1st ` c ) ) C_ (
+        LSetn ` ( NC2nd ` c ) ) , 1 , 0 ) ) e. PrimRec $=
+      ( vz vd cn0 cv cnc1st cfv clsetn cnc2nd c1 cc0 cif cmpt cprimrec wcel a1i
+      wtru syl wceq fveq2d wss primrecmptid primrecmpt2nd primrecmpt1st lsetpel
+      nftru syl2anc primrec1st wa cncpair co cvv id eleq12d ifbid simprl simprr
+      eqid jca ncpaircl 1ex c0ex ifex nc2ndpair nc1stpair eqtrd lsetpssg mptru
+      fvmptd3 ) ADAEZFGHGVJIGZHGZUAJKLMNOQABCDCEZIGZVMFGZIGZHGZOZJKLZMZFVLAUFQC
+      DVNMNOZCDVPMNOZVTNOQCDVMMNOZWAWCQCUBPZCVMUCRQCDVOMNOZWBQWCWEWDCVMUDRCVOUC
+      RCVNVPUEUGFNOQUHPQVJDOZBEZDOZUIZUIZVJWGUJUKZVTGWKIGZWKFGZIGZHGZOZJKLZWGVL
+      OZJKLWJCWKVSWQDVTULVTURVMWKSZVRWPJKWSVNWLVQWOWSVMWKIWSUMZTWSVPWNHWSVOWMIW
+      SVMWKFWTTTTUNUOWJWIWKDOWJWFWHQWFWHUPQWFWHUQUSZVJWGUTRWQULOWJWPJKVAVBVCPVI
+      WJWPWRJKWJWLWGWOVLWJWIWLWGSXAVJWGVDRWJWNVKHWJWMVJIWJWIWMVJSXAVJWGVERTTUNU
+      OVFVGVH $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( Inclusion between finite sets coded by numbers is a primitive
+       recursive test, in mapping form:  ~ lsetpsspr .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpss $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |-> B )
+        e. PrimRec ) -> ( x e. NN0 |-> if ( ( LSetn ` A ) C_ ( LSetn ` B ) , 1
+        , 0 ) ) e. PrimRec ) $=
+      ( vn cn0 cnc1st cfv clsetn cnc2nd wss c1 cc0 cmpt cprimrec wcel wa fveq2d
+      cif wceq sseq12d cv lsetpsspr cncpair simpr ifbid simpll simplr nc1stpair
+      co jca syl nc2ndpair eqtrd primrecmptsb2 mp3an1 ) DEDUAZFGZHGZUPIGZHGZJZK
+      LRZMNOAEBMNOAECMNOAEBHGZCHGZJZKLRZMNODUBABCVFDVBBEOZCEOZPZUPBCUCUIZSZPZVB
+      VJFGZHGZVJIGZHGZJZKLRVFVLVAVQKLVLURVNUTVPVLUQVMHVLUPVJFVIVKUDZQQVLUSVOHVL
+      UPVJIVRQQTUEVLVQVEKLVLVNVCVPVDVLVMBHVLVIVMBSVLVGVHVGVHVKUFVGVHVKUGUJZBCUH
+      UKQVLVOCHVLVIVOCSVSBCULUKQTUEUMUNUO $.
+  $}
+
+  ${
+    $( Equality of finite sets coded by numbers is a primitive recursive
+       test, in mapping form.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpeq $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |-> B )
+        e. PrimRec ) -> ( x e. NN0 |-> if ( ( LSetn ` A ) = ( LSetn ` B ) , 1 ,
+        0 ) ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel wa clsetn cfv wss c1 cc0 cif lsetpss simpr simpl
+      wceq syl2anc lsetpand wb eqss bicomi ifbi ax-mp mpteq2i eleq1i sylib ) AD
+      BEFGZADCEFGZHZADBIJZCIJZKZUMULKZHZLMNZEZFGZADULUMRZLMNZEZFGUKADUNLMNEFGAD
+      UOLMNEFGZUSABCOUKUJUIVCUIUJPUIUJQACBOSUNUOATSURVBFADUQVAUPUTUAUQVARUTUPUL
+      UMUBUCUPUTLMUDUEUFUGUH $.
+  $}
+
+  ${
+    $( Equality of finite sets coded by numbers is a primitive recursive
+       test, with the two codes paired.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpeqpr $p |- ( c e. NN0 |-> if ( ( LSetn ` ( NC1st ` c ) ) = ( LSetn
+        ` ( NC2nd ` c ) ) , 1 , 0 ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv clsetn cnc2nd wceq c1 cc0 cif cmpt cprimrec wcel wtru
+      primrecmptid a1i primrecmpt1st syl primrecmpt2nd lsetpeq syl2anc mptru )
+      ABACZDEZFEUDGEZFEHIJKLMNZOABUELMNZABUFLMNZUGOABUDLMNZUHUJOAPQZAUDRSOUJUIU
+      KAUDTSAUEUFUAUBUC $.
+  $}
+
+  ${
+    $( Membership in a union is a primitive recursive test if membership in
+       each part is.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpelun $p |- ( ( ( x e. NN0 |-> if ( A e. U , 1 , 0 ) ) e. PrimRec
+        /\ ( x e. NN0 |-> if ( A e. W , 1 , 0 ) ) e. PrimRec ) -> ( x e. NN0
+        |-> if ( A e. ( U u. W ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 wcel c1 cc0 cif cmpt cprimrec wa wo cun lsetpor wb wceq elun bicomi
+      ifbi ax-mp mpteq2i eleq1i sylib ) AEBCFZGHIJKFAEBDFZGHIJKFLAEUEUFMZGHIZJZ
+      KFAEBCDNFZGHIZJZKFUEUFAOUIULKAEUHUKUGUJPUHUKQUJUGBCDRSUGUJGHTUAUBUCUD $.
+  $}
+
+  ${
+    $( Membership in a singleton is a primitive recursive test, in mapping
+       form.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpelsn $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |-> B )
+        e. PrimRec ) -> ( x e. NN0 |-> if ( A e. { B } , 1 , 0 ) ) e. PrimRec )
+        $=
+      ( cn0 cmpt cprimrec wcel wa c1 cc0 cif csn nfmpt1 nfel1 simpr syl jca a1i
+      wceq primrecmptconst nfan cv simpl adantr lsetpmptcl syl2anc elsng bicomd
+      wb ifbid mpteq2da 1nn0 0nn0 primrecmptifeq eqeltrrd ) ADBEZFGZADCEZFGZHZA
+      DBCSZIJKZEZADBCLGZIJKZEFUTADVBVEUQUSAAUPFADBMNAURFADCMNUAUTAUBDGZHZVAVDIJ
+      VGVDVAVGBDGZVDVAUIVGUQVFVHUTUQVFUQUSUCZUDUTVFOABUEUFBCDUGPUHUJUKUTUTADIEF
+      GZADJEFGZHZHVCFGUTUTVLUTUQUSVIUQUSOQUTVJVKUTIDGZVJVMUTULRAITPUTJDGZVKVNUT
+      UMRAJTPQQABCIJUNPUO $.
+  $}
+
+  ${
+    $( Membership in an unordered pair is a primitive recursive test, in
+       mapping form.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpelpair $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |-> B
+        ) e. PrimRec /\ ( x e. NN0 |-> C ) e. PrimRec ) -> ( x e. NN0 |-> if (
+        A e. { B , C } , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel wceq c1 cc0 cif nfmpt1 nfel1 syl2anc syl jca a1i
+      wa primrecmptconst w3a wo nf3an cv wb simp1 adantr simpr lsetpmptcl elprg
+      cpr bicomd ifbid mpteq2da simp2 1nn0 0nn0 primrecmptifeq lsetpor eqeltrrd
+      simp3 ) AEBFZGHZAECFZGHZAEDFZGHZUAZAEBCIZBDIZUBZJKLZFZAEBCDUKHZJKLZFGVHAE
+      VLVOVCVEVGAAVBGAEBMNAVDGAECMNAVFGAEDMNUCVHAUDEHZSZVKVNJKVQVNVKVQBEHZVNVKU
+      EVQVCVPVRVHVCVPVCVEVGUFZUGVHVPUHABUIOBCDEUJPULUMUNVHAEVIJKLFGHZAEVJJKLFGH
+      ZVMGHVHVCVESZAEJFGHZAEKFGHZSZSVTVHWBWEVHVCVEVSVCVEVGUOQVHWCWDVHJEHZWCWFVH
+      UPRAJTPVHKEHZWDWGVHUQRAKTPQZQABCJKURPVHVCVGSZWESWAVHWIWEVHVCVGVSVCVEVGVAQ
+      WHQABDJKURPVIVJAUSOUT $.
+  $}
+
+  ${
+    $d c d i n z $.
+    $( The test whether the set coded by ` s ` is the union of the set coded
+       by ` g ` and the singleton of ` x ` is primitive recursive, with the
+       parameters paired as ` c = ( s NCPair ( g NCPair x ) ) ` .  For use in
+       the checker of coded derivations.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpeqsnpr $p |- ( c e. NN0 |-> if ( ( LSetn ` ( NC1st ` c ) ) = ( (
+        LSetn ` ( NC1st ` ( NC2nd ` c ) ) ) u. { ( NC2nd ` ( NC2nd ` c ) ) } )
+        , 1 , 0 ) ) e. PrimRec $=
+      ( vd cn0 cnc1st cfv clsetn cnc2nd wceq c1 cc0 cif cmpt cprimrec wcel wtru
+      wss primrecmpt2nd syl syl2anc fveq2d vz cv csn cun nftru primrecmptid a1i
+      wa primrecmpt1st lsetpel lsetpelsn lsetpelun primrec1st cncpair co cvv id
+      eqid sneqd uneq12d eleq12d ifbid simprl simprr jca ncpaircl 1ex c0ex ifex
+      fvmptd3 nc2ndpair nc1stpair eqtrd lsetpssg lsetpss fvex snss ifbi mpteq2i
+      wb ax-mp eleq1i sylib lsetpand unss eqss bicomi mptru ) ACAUBZDEZFEZWIGEZ
+      DEZFEZWLGEZUCZUDZHZIJKZLZMNZOACWKWQPZWQWKPZUHZIJKZLZMNZXAOACXBIJKLMNACXCI
+      JKZLZMNZXGOAUABCBUBZGEZXKDEZGEZDEZFEZXNGEZUCZUDZNZIJKZLZDWQAUEOBCXLXPNIJK
+      LMNZBCXLXRNIJKLMNZYBMNOBCXLLMNZBCXOLMNZYCOBCXKLMNZYEYGOBUFUGZBXKQRZOBCXNL
+      MNZYFOBCXMLMNZYJOYGYKYHBXKUIRBXMQRZBXNUIRBXLXOUJSOYEBCXQLMNZYDYIOYJYMYLBX
+      NQRBXLXQUKSBXLXPXRULSDMNOUMUGOWICNZUAUBZCNZUHZUHZWIYOUNUOZYBEYSGEZYSDEZGE
+      ZDEZFEZUUBGEZUCZUDZNZIJKZYOWQNZIJKYRBYSYAUUICYBUPYBURXKYSHZXTUUHIJUUKXLYT
+      XSUUGUUKXKYSGUUKUQZTUUKXPUUDXRUUFUUKXOUUCFUUKXNUUBDUUKXMUUAGUUKXKYSDUULTT
+      ZTTUUKXQUUEUUKXNUUBGUUMTUSUTVAVBYRYQYSCNYRYNYPOYNYPVCOYNYPVDVEZWIYOVFRUUI
+      UPNYRUUHIJVGVHVIUGVJYRUUHUUJIJYRYTYOUUGWQYRYQYTYOHUUNWIYOVKRYRUUDWNUUFWPY
+      RUUCWMFYRUUBWLDYRUUAWIGYRYQUUAWIHUUNWIYOVLRTZTTYRUUEWOYRUUBWLGUUOTUSUTVAV
+      BVMVNOACWNWKPZWPWKPZUHZIJKZLZMNZXJOACUUPIJKLMNZACUUQIJKZLZMNZUVAOACWMLMNZ
+      ACWJLMNZUVBOACWLLMNZUVFOACWILMNZUVHUVIOAUFUGZAWIQRZAWLUIROUVIUVGUVJAWIUIR
+      ZAWMWJVOSOACWOWKNZIJKZLZMNZUVEOACWOLMNZUVGUVPOUVHUVQUVKAWLQRUVLAWOWJUJSUV
+      OUVDMACUVNUVCUVMUUQVTUVNUVCHWOWKWLGVPVQUVMUUQIJVRWAVSWBWCUUPUUQAWDSUUTXIM
+      ACUUSXHUURXCVTUUSXHHWNWPWKWEUURXCIJVRWAVSWBWCXBXCAWDSXFWTMACXEWSXDWRVTXEW
+      SHWRXDWKWQWFWGXDWRIJVRWAVSWBWCWH $.
+  $}
+
+  ${
+    $d n x $.
+    $d n S $.
+    $d n G $.
+    $d n X $.
+    $( The test whether the set coded by ` S ` is the union of the set coded
+       by ` G ` and the singleton of ` X ` is primitive recursive, in mapping
+       form:  ~ lsetpeqsnpr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpeqsn $p |- ( ( ( x e. NN0 |-> S ) e. PrimRec /\ ( x e. NN0 |-> G )
+        e. PrimRec /\ ( x e. NN0 |-> X ) e. PrimRec ) -> ( x e. NN0 |-> if ( (
+        LSetn ` S ) = ( ( LSetn ` G ) u. { X } ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel clsetn cfv csn cun wceq cc0 cnc1st cnc2nd fveq2d
+      vn c1 syl w3a cncpair co cif simp1 simp2 simp3 primrecmptpair lsetpeqsnpr
+      syl2anc cv wa simpr sneqd uneq12d ifbid simpll simplr nc1stpair nc2ndpair
+      eqeq12d jca eqtrd lsetpncrcl eqeq2d primrecmptsb2 mp3an1 ) AEBFGHZAECFGHZ
+      AEDFGHZUAZVHAECDUBUCZFGHZAEBIJZCIJZDKZLZMZSNUDZFGHZVHVIVJUEVKVIVJVMVHVIVJ
+      UFVHVIVJUGACDUHUJRERUKZOJZIJZWAPJZOJZIJZWDPJZKZLZMZSNUDZFGHVHVMVTRUIABVLV
+      SRWKBEHZVLEHZULZWABVLUBUCZMZULZWKVNVLOJZIJZVLPJZKZLZMZSNUDZVSWQWKWOOJZIJZ
+      WOPJZOJZIJZXGPJZKZLZMZSNUDXDWQWJXMSNWQWCXFWIXLWQWBXEIWQWAWOOWNWPUMZQQWQWF
+      XIWHXKWQWEXHIWQWDXGOWQWAWOPXNQZQQWQWGXJWQWDXGPXOQUNUOVAUPWQXMXCSNWQXFVNXL
+      XBWQXEBIWQWNXEBMWQWLWMWLWMWPUQWLWMWPURZVBZBVLUSTQWQXIWSXKXAWQXHWRIWQXGVLO
+      WQWNXGVLMXQBVLUTTZQQWQXJWTWQXGVLPXRQUNUOVAUPVCWQXCVRSNWQXBVQVNWQWSVOXAVPW
+      QWRCIWQCEHDEHULZWRCMWQWMXSXPCDVDTZCDUSTQWQWTDWQXSWTDMXTCDUTTUNUOVEUPVCVFV
+      GUJ $.
+  $}
+
+  ${
+    $d c d i n z $.
+    $( The test whether the set coded by ` s ` is the union of the set coded
+       by ` g ` and the pair of ` x ` and ` y ` is primitive recursive, with
+       the parameters paired as ` c = ( s NCPair ( g NCPair ( x NCPair y ) ) )
+       ` .  For use in the checker of coded derivations.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpeqprspr $p |- ( c e. NN0 |-> if ( ( LSetn ` ( NC1st ` c ) ) = ( (
+        LSetn ` ( NC1st ` ( NC2nd ` c ) ) ) u. { ( NC1st ` ( NC2nd ` ( NC2nd `
+        c ) ) ) , ( NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) } ) , 1 , 0 ) ) e.
+        PrimRec $=
+      ( vd cn0 cnc1st cfv clsetn cnc2nd wceq c1 cc0 cif cmpt cprimrec wcel wtru
+      primrecmpt2nd syl primrecmpt1st syl2anc fveq2d vz cv cpr cun wss wa nftru
+      primrecmptid a1i lsetpel 3jca lsetpelpair lsetpelun primrec1st cncpair co
+      w3a cvv eqid preq12d uneq12d eleq12d ifbid simprl simprr jca ncpaircl 1ex
+      id c0ex ifex fvmptd3 nc2ndpair nc1stpair eqtrd lsetpssg lsetpss fvex prss
+      lsetpand wb ifbi ax-mp mpteq2i eleq1i sylib unss eqss bicomi mptru ) ACAU
+      BZDEZFEZWKGEZDEZFEZWNGEZDEZWQGEZUCZUDZHZIJKZLZMNZOACWMXAUEZXAWMUEZUFZIJKZ
+      LZMNZXEOACXFIJKLMNACXGIJKZLZMNZXKOAUABCBUBZGEZXODEZGEZDEZFEZXRGEZDEZYAGEZ
+      UCZUDZNZIJKZLZDXAAUGOBCXPXTNIJKLMNZBCXPYDNIJKLMNZYHMNOBCXPLMNZBCXSLMNZYIO
+      BCXOLMNZYKYMOBUHUIZBXOPQZOBCXRLMNZYLOBCXQLMNZYPOYMYQYNBXORQBXQPQZBXRRQBXP
+      XSUJSOYKBCYBLMNZBCYCLMNZUQYJOYKYSYTYOOBCYALMNZYSOYPUUAYRBXRPQZBYARQOUUAYT
+      UUBBYAPQUKBXPYBYCULQBXPXTYDUMSDMNOUNUIOWKCNZUAUBZCNZUFZUFZWKUUDUOUPZYHEUU
+      HGEZUUHDEZGEZDEZFEZUUKGEZDEZUUNGEZUCZUDZNZIJKZUUDXANZIJKUUGBUUHYGUUTCYHUR
+      YHUSXOUUHHZYFUUSIJUVBXPUUIYEUURUVBXOUUHGUVBVIZTUVBXTUUMYDUUQUVBXSUULFUVBX
+      RUUKDUVBXQUUJGUVBXOUUHDUVCTTZTTUVBYBUUOYCUUPUVBYAUUNDUVBXRUUKGUVDTZTUVBYA
+      UUNGUVETUTVAVBVCUUGUUFUUHCNUUGUUCUUEOUUCUUEVDOUUCUUEVEVFZWKUUDVGQUUTURNUU
+      GUUSIJVHVJVKUIVLUUGUUSUVAIJUUGUUIUUDUURXAUUGUUFUUIUUDHUVFWKUUDVMQUUGUUMWP
+      UUQWTUUGUULWOFUUGUUKWNDUUGUUJWKGUUGUUFUUJWKHUVFWKUUDVNQTZTTUUGUUOWRUUPWSU
+      UGUUNWQDUUGUUKWNGUVGTZTUUGUUNWQGUVHTUTVAVBVCVOVPOACWPWMUEZWTWMUEZUFZIJKZL
+      ZMNZXNOACUVIIJKLMNZACUVJIJKZLZMNZUVNOACWOLMNZACWLLMNZUVOOACWNLMNZUVSOACWK
+      LMNZUWAUWBOAUHUIZAWKPQZAWNRQOUWBUVTUWCAWKRQZAWOWLVQSOACWRWMNZWSWMNZUFZIJK
+      ZLZMNZUVROACUWFIJKLMNZACUWGIJKLMNZUWKOACWRLMNZUVTUWLOACWQLMNZUWNOUWAUWOUW
+      DAWNPQZAWQRQUWEAWRWLUJSOACWSLMNZUVTUWMOUWOUWQUWPAWQPQUWEAWSWLUJSUWFUWGAVT
+      SUWJUVQMACUWIUVPUWHUVJWAUWIUVPHWRWSWMWQDVRWQGVRVSUWHUVJIJWBWCWDWEWFUVIUVJ
+      AVTSUVMXMMACUVLXLUVKXGWAUVLXLHWPWTWMWGUVKXGIJWBWCWDWEWFXFXGAVTSXJXDMACXIX
+      CXHXBWAXIXCHXBXHWMXAWHWIXHXBIJWBWCWDWEWFWJ $.
+  $}
+
+  ${
+    $d n x $.
+    $d n S $.
+    $d n G $.
+    $d n X $.
+    $d n Y $.
+    $( The test whether the set coded by ` S ` is the union of the set coded
+       by ` G ` and the pair of ` X ` and ` Y ` is primitive recursive, in
+       mapping form:  ~ lsetpeqprspr .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpeqprs $p |- ( ( ( ( x e. NN0 |-> S ) e. PrimRec /\ ( x e. NN0 |->
+        G ) e. PrimRec ) /\ ( ( x e. NN0 |-> X ) e. PrimRec /\ ( x e. NN0 |-> Y
+        ) e. PrimRec ) ) -> ( x e. NN0 |-> if ( ( LSetn ` S ) = ( ( LSetn ` G )
+        u. { X , Y } ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel clsetn cfv cpr wceq cc0 cnc1st cnc2nd fveq2d syl
+      wa c1 vn cncpair co cun cif simpll simplr simprl simprr primrecmptpair cv
+      syl2anc simpr preq12d uneq12d eqeq12d ifbid jca nc1stpair nc2ndpair eqtrd
+      lsetpeqprspr lsetpncrcl eqeq2d simprd uneq2d primrecmptsb2 mp3an1 ) AFBGH
+      IZAFCGHIZSZAFDGHIZAFEGHIZSZSZVIAFCDEUBUCZUBUCZGHIZAFBJKZCJKZDELZUDZMZTNUE
+      ZGHIZVIVJVNUFVOVJAFVPGHIZVRVIVJVNUGVOVLVMWFVKVLVMUHVKVLVMUIADEUJULACVPUJU
+      LUAFUAUKZOKZJKZWGPKZOKZJKZWJPKZOKZWMPKZLZUDZMZTNUEZGHIVIVRWEUAVBABVQWDUAW
+      SBFIZVQFIZSZWGBVQUBUCZMZSZWSVSVTVPOKZVPPKZLZUDZMZTNUEZWDXEWSVSVQOKZJKZVQP
+      KZOKZXNPKZLZUDZMZTNUEZXKXEWSXCOKZJKZXCPKZOKZJKZYCPKZOKZYFPKZLZUDZMZTNUEXT
+      XEWRYKTNXEWIYBWQYJXEWHYAJXEWGXCOXBXDUMZQQXEWLYEWPYIXEWKYDJXEWJYCOXEWGXCPY
+      LQZQQXEWNYGWOYHXEWMYFOXEWJYCPYMQZQXEWMYFPYNQUNUOUPUQXEYKXSTNXEYBVSYJXRXEY
+      ABJXEXBYABMXEWTXAWTXAXDUFWTXAXDUGZURZBVQUSRQXEYEXMYIXQXEYDXLJXEYCVQOXEXBY
+      CVQMYPBVQUTRZQQXEYGXOYHXPXEYFXNOXEYCVQPYQQZQXEYFXNPYRQUNUOUPUQVAXEXSXJTNX
+      EXRXIVSXEXMVTXQXHXEXLCJXECFIZVPFIZSZXLCMXEXAUUAYOCVPVCRZCVPUSRQXEXOXFXPXG
+      XEXNVPOXEUUAXNVPMUUBCVPUTRZQXEXNVPPUUCQUNUOVDUQVAXEXJWCTNXEXIWBVSXEXHWAVT
+      XEXFDXGEXEDFIEFISZXFDMXEYTUUDXEYSYTUUBVEDEVCRZDEUSRXEUUDXGEMUUEDEUTRUNVFV
+      DUQVAVGVHUL $.
+  $}
+
+  ${
+    $d c d i n z $.
+    $( The test whether the set coded by ` s ` is the union of the sets
+       coded by ` g ` and ` h ` is primitive recursive, with the parameters
+       paired as ` c = ( s NCPair ( g NCPair h ) ) ` .  For use in the checker
+       of coded derivations.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpequnpr $p |- ( c e. NN0 |-> if ( ( LSetn ` ( NC1st ` c ) ) = ( (
+        LSetn ` ( NC1st ` ( NC2nd ` c ) ) ) u. ( LSetn ` ( NC2nd ` ( NC2nd ` c
+        ) ) ) ) , 1 , 0 ) ) e. PrimRec $=
+      ( vd cn0 cnc1st cfv clsetn cnc2nd wceq c1 cc0 cif cmpt cprimrec wcel wtru
+      wss primrecmpt2nd syl syl2anc fveq2d vz cv cun primrecmptid primrecmpt1st
+      wa nftru a1i lsetpel lsetpelun primrec1st cncpair co eqid uneq12d eleq12d
+      cvv id ifbid simprl simprr jca ncpaircl 1ex c0ex ifex nc2ndpair nc1stpair
+      fvmptd3 eqtrd lsetpssg lsetpss lsetpand wb unss ifbi ax-mp mpteq2i eleq1i
+      sylib eqss bicomi mptru ) ACAUBZDEZFEZWDGEZDEZFEZWGGEZFEZUCZHZIJKZLZMNZOA
+      CWFWLPZWLWFPZUFZIJKZLZMNZWPOACWQIJKLMNACWRIJKZLZMNZXBOAUABCBUBZGEZXFDEZGE
+      ZDEZFEZXIGEZFEZUCZNZIJKZLZDWLAUGOBCXGXKNIJKLMNZBCXGXMNIJKLMNZXQMNOBCXGLMN
+      ZBCXJLMNZXROBCXFLMNZXTYBOBUDUHZBXFQRZOBCXILMNZYAOBCXHLMNZYEOYBYFYCBXFUERB
+      XHQRZBXIUERBXGXJUISOXTBCXLLMNZXSYDOYEYHYGBXIQRBXGXLUISBXGXKXMUJSDMNOUKUHO
+      WDCNZUAUBZCNZUFZUFZWDYJULUMZXQEYNGEZYNDEZGEZDEZFEZYQGEZFEZUCZNZIJKZYJWLNZ
+      IJKYMBYNXPUUDCXQUQXQUNXFYNHZXOUUCIJUUFXGYOXNUUBUUFXFYNGUUFURZTUUFXKYSXMUU
+      AUUFXJYRFUUFXIYQDUUFXHYPGUUFXFYNDUUGTTZTTUUFXLYTFUUFXIYQGUUHTTUOUPUSYMYLY
+      NCNYMYIYKOYIYKUTOYIYKVAVBZWDYJVCRUUDUQNYMUUCIJVDVEVFUHVIYMUUCUUEIJYMYOYJU
+      UBWLYMYLYOYJHUUIWDYJVGRYMYSWIUUAWKYMYRWHFYMYQWGDYMYPWDGYMYLYPWDHUUIWDYJVH
+      RTZTTYMYTWJFYMYQWGGUUJTTUOUPUSVJVKOACWIWFPZWKWFPZUFZIJKZLZMNZXEOACUUKIJKL
+      MNZACUULIJKLMNZUUPOACWHLMNZACWELMNZUUQOACWGLMNZUUSOACWDLMNZUVAUVBOAUDUHZA
+      WDQRZAWGUEROUVBUUTUVCAWDUERZAWHWEVLSOACWJLMNZUUTUUROUVAUVFUVDAWGQRUVEAWJW
+      EVLSUUKUULAVMSUUOXDMACUUNXCUUMWRVNUUNXCHWIWKWFVOUUMWRIJVPVQVRVSVTWQWRAVMS
+      XAWOMACWTWNWSWMVNWTWNHWMWSWFWLWAWBWSWMIJVPVQVRVSVTWC $.
+  $}
+
+  ${
+    $d n x $.
+    $d n S $.
+    $d n G $.
+    $d n H $.
+    $( The test whether the set coded by ` S ` is the union of the sets
+       coded by ` G ` and ` H ` is primitive recursive, in mapping form:  ~
+       lsetpequnpr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpequn $p |- ( ( ( x e. NN0 |-> S ) e. PrimRec /\ ( x e. NN0 |-> G )
+        e. PrimRec /\ ( x e. NN0 |-> H ) e. PrimRec ) -> ( x e. NN0 |-> if ( (
+        LSetn ` S ) = ( ( LSetn ` G ) u. ( LSetn ` H ) ) , 1 , 0 ) ) e. PrimRec
+        ) $=
+      ( cn0 cmpt cprimrec wcel clsetn cfv cun wceq cc0 cif cnc1st cnc2nd fveq2d
+      vn c1 syl cncpair co simp1 simp2 simp3 primrecmptpair syl2anc lsetpequnpr
+      cv wa simpr uneq12d eqeq12d ifbid simpll simplr nc1stpair nc2ndpair eqtrd
+      w3a jca lsetpncrcl eqeq2d primrecmptsb2 mp3an1 ) AEBFGHZAECFGHZAEDFGHZUTZ
+      VFAECDUAUBZFGHZAEBIJZCIJZDIJZKZLZSMNZFGHZVFVGVHUCVIVGVHVKVFVGVHUDVFVGVHUE
+      ACDUFUGRERUIZOJZIJZVSPJZOJZIJZWBPJZIJZKZLZSMNZFGHVFVKVRRUHABVJVQRWIBEHZVJ
+      EHZUJZVSBVJUAUBZLZUJZWIVLVJOJZIJZVJPJZIJZKZLZSMNZVQWOWIWMOJZIJZWMPJZOJZIJ
+      ZXEPJZIJZKZLZSMNXBWOWHXKSMWOWAXDWGXJWOVTXCIWOVSWMOWLWNUKZQQWOWDXGWFXIWOWC
+      XFIWOWBXEOWOVSWMPXLQZQQWOWEXHIWOWBXEPXMQQULUMUNWOXKXASMWOXDVLXJWTWOXCBIWO
+      WLXCBLWOWJWKWJWKWNUOWJWKWNUPZVAZBVJUQTQWOXGWQXIWSWOXFWPIWOXEVJOWOWLXEVJLX
+      OBVJURTZQQWOXHWRIWOXEVJPXPQQULUMUNUSWOXAVPSMWOWTVOVLWOWQVMWSVNWOWPCIWOCEH
+      DEHUJZWPCLWOWKXQXNCDVBTZCDUQTQWOWRDIWOXQWRDLXRCDURTQULVCUNUSVDVEUG $.
+  $}
+
+  ${
+    $d c d i n z $.
+    $( The test whether the set coded by ` s ` is the pair of ` x ` and ` y
+       ` is primitive recursive, with the parameters paired as ` c = ( s NCPair
+       ( x NCPair y ) ) ` .  For use in the checker of coded derivations.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpeqpairpr $p |- ( c e. NN0 |-> if ( ( LSetn ` ( NC1st ` c ) ) = { (
+        NC1st ` ( NC2nd ` c ) ) , ( NC2nd ` ( NC2nd ` c ) ) } , 1 , 0 ) ) e.
+        PrimRec $=
+      ( vd cn0 cnc1st cfv cnc2nd wceq c1 cc0 cif cmpt cprimrec wcel wtru wa a1i
+      primrecmpt2nd syl primrecmpt1st fveq2d vz clsetn cpr wss w3a primrecmptid
+      cv nftru 3jca lsetpelpair primrec1st cncpair co cvv eqid id preq12d ifbid
+      eleq12d simprl simprr jca ncpaircl c0ex fvmptd3 nc2ndpair nc1stpair eqtrd
+      1ex ifex lsetpssg lsetpel syl2anc lsetpand wb fvex prss ifbi ax-mp eleq1i
+      mpteq2i sylib eqss bicomi mptru ) ACAUGZDEZUBEZWFFEZDEZWIFEZUCZGZHIJZKZLM
+      ZNACWHWLUDZWLWHUDZOZHIJZKZLMZWPNACWQHIJKLMACWRHIJZKZLMZXBNAUABCBUGZFEZXFD
+      EZFEZDEZXIFEZUCZMZHIJZKZDWLAUHNBCXGKLMZBCXJKLMZBCXKKLMZUEXOLMNXPXQXRNBCXF
+      KLMZXPXSNBUFPZBXFQRNBCXIKLMZXQNBCXHKLMZYANXSYBXTBXFSRBXHQRZBXISRNYAXRYCBX
+      IQRUIBXGXJXKUJRDLMNUKPNWFCMZUAUGZCMZOZOZWFYEULUMZXOEYIFEZYIDEZFEZDEZYLFEZ
+      UCZMZHIJZYEWLMZHIJYHBYIXNYQCXOUNXOUOXFYIGZXMYPHIYSXGYJXLYOYSXFYIFYSUPZTYS
+      XJYMXKYNYSXIYLDYSXHYKFYSXFYIDYTTTZTYSXIYLFUUATUQUSURYHYGYICMYHYDYFNYDYFUT
+      NYDYFVAVBZWFYEVCRYQUNMYHYPHIVIVDVJPVEYHYPYRHIYHYJYEYOWLYHYGYJYEGUUBWFYEVF
+      RYHYMWJYNWKYHYLWIDYHYKWFFYHYGYKWFGUUBWFYEVGRTZTYHYLWIFUUCTUQUSURVHVKNACWJ
+      WHMZWKWHMZOZHIJZKZLMZXENACUUDHIJKLMZACUUEHIJKLMZUUINACWJKLMZACWGKLMZUUJNA
+      CWIKLMZUULNACWFKLMZUUNUUONAUFPZAWFQRZAWISRNUUOUUMUUPAWFSRZAWJWGVLVMNACWKK
+      LMZUUMUUKNUUNUUSUUQAWIQRUURAWKWGVLVMUUDUUEAVNVMUUHXDLACUUGXCUUFWRVOUUGXCG
+      WJWKWHWIDVPWIFVPVQUUFWRHIVRVSWAVTWBWQWRAVNVMXAWOLACWTWNWSWMVOWTWNGWMWSWHW
+      LWCWDWSWMHIVRVSWAVTWBWE $.
+  $}
+
+  ${
+    $d n x $.
+    $d n S $.
+    $d n X $.
+    $d n Y $.
+    $( The test whether the set coded by ` S ` is the pair of ` X ` and ` Y
+       ` is primitive recursive, in mapping form:  ~ lsetpeqpairpr .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpeqpair $p |- ( ( ( x e. NN0 |-> S ) e. PrimRec /\ ( x e. NN0 |-> X
+        ) e. PrimRec /\ ( x e. NN0 |-> Y ) e. PrimRec ) -> ( x e. NN0 |-> if (
+        ( LSetn ` S ) = { X , Y } , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel clsetn cfv cpr wceq cc0 cif cnc1st cnc2nd fveq2d
+      vn c1 syl w3a cncpair co simp1 simp2 primrecmptpair syl2anc lsetpeqpairpr
+      simp3 cv wa simpr preq12d eqeq12d ifbid simpll simplr nc1stpair nc2ndpair
+      jca eqtrd lsetpncrcl eqeq2d primrecmptsb2 mp3an1 ) AEBFGHZAECFGHZAEDFGHZU
+      AZVFAECDUBUCZFGHZAEBIJZCDKZLZSMNZFGHZVFVGVHUDVIVGVHVKVFVGVHUEVFVGVHUIACDU
+      FUGRERUJZOJZIJZVQPJZOJZVTPJZKZLZSMNZFGHVFVKVPRUHABVJVORWEBEHZVJEHZUKZVQBV
+      JUBUCZLZUKZWEVLVJOJZVJPJZKZLZSMNZVOWKWEWIOJZIJZWIPJZOJZWSPJZKZLZSMNWPWKWD
+      XCSMWKVSWRWCXBWKVRWQIWKVQWIOWHWJULZQQWKWAWTWBXAWKVTWSOWKVQWIPXDQZQWKVTWSP
+      XEQUMUNUOWKXCWOSMWKWRVLXBWNWKWQBIWKWHWQBLWKWFWGWFWGWJUPWFWGWJUQZUTZBVJURT
+      QWKWTWLXAWMWKWSVJOWKWHWSVJLXGBVJUSTZQWKWSVJPXHQUMUNUOVAWKWOVNSMWKWNVMVLWK
+      WLCWMDWKCEHDEHUKZWLCLWKWGXIXFCDVBTZCDURTWKXIWMDLXJCDUSTUMVCUOVAVDVEUG $.
+  $}
+
+  ${
+    $d c d i n z $.
+    $( The test whether the set coded by ` s ` is the singleton of ` x ` is
+       primitive recursive, with the parameters paired as ` c = ( s NCPair x )
+       ` .  For use in the checker of coded derivations.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpeqsingpr $p |- ( c e. NN0 |-> if ( ( LSetn ` ( NC1st ` c ) ) = { (
+        NC2nd ` c ) } , 1 , 0 ) ) e. PrimRec $=
+      ( vd cn0 cv cnc1st cfv cnc2nd csn wceq c1 cc0 cif cmpt cprimrec wcel wtru
+      wa a1i syl fveq2d vz clsetn wss nftru primrecmpt2nd primrecmpt1st syl2anc
+      primrecmptid lsetpelsn primrec1st cncpair co cvv eqid sneqd eleq12d ifbid
+      id simprl simprr jca ncpaircl c0ex ifex fvmptd3 nc2ndpair nc1stpair eqtrd
+      1ex lsetpssg lsetpel wb fvex snss ifbi ax-mp mpteq2i eleq1i lsetpand eqss
+      sylib bicomi mptru ) ACADZEFZUBFZWDGFZHZIZJKLZMZNOZPACWFWHUCZWHWFUCZQZJKL
+      ZMZNOZWLPACWMJKLMNOACWNJKLZMZNOZWRPAUABCBDZGFZXBEFZGFZHZOZJKLZMZEWHAUDPBC
+      XCMNOZBCXEMNOZXINOPBCXBMNOZXJXLPBUHRZBXBUESPBCXDMNOZXKPXLXNXMBXBUFSBXDUES
+      BXCXEUIUGENOPUJRPWDCOZUADZCOZQZQZWDXPUKULZXIFXTGFZXTEFZGFZHZOZJKLZXPWHOZJ
+      KLXSBXTXHYFCXIUMXIUNXBXTIZXGYEJKYHXCYAXFYDYHXBXTGYHURZTYHXEYCYHXDYBGYHXBX
+      TEYITTUOUPUQXSXRXTCOXSXOXQPXOXQUSPXOXQUTVAZWDXPVBSYFUMOXSYEJKVIVCVDRVEXSY
+      EYGJKXSYAXPYDWHXSXRYAXPIYJWDXPVFSXSYCWGXSYBWDGXSXRYBWDIYJWDXPVGSTUOUPUQVH
+      VJPACWGWFOZJKLZMZNOZXAPACWGMNOZACWEMNOZYNPACWDMNOZYOYQPAUHRZAWDUESPYQYPYR
+      AWDUFSAWGWEVKUGYMWTNACYLWSYKWNVLYLWSIWGWFWDGVMVNYKWNJKVOVPVQVRWAWMWNAVSUG
+      WQWKNACWPWJWOWIVLWPWJIWIWOWFWHVTWBWOWIJKVOVPVQVRWAWC $.
+  $}
+
+  ${
+    $d n x $.
+    $d n S $.
+    $d n X $.
+    $( The test whether the set coded by ` S ` is the singleton of ` X ` is
+       primitive recursive, in mapping form:  ~ lsetpeqsingpr .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpeqsing $p |- ( ( ( x e. NN0 |-> S ) e. PrimRec /\ ( x e. NN0 |-> X
+        ) e. PrimRec ) -> ( x e. NN0 |-> if ( ( LSetn ` S ) = { X } , 1 , 0 ) )
+        e. PrimRec ) $=
+      ( cn0 cnc1st cfv clsetn cnc2nd csn wceq cc0 cif cmpt cprimrec wcel fveq2d
+      vn c1 wa sneqd cv lsetpeqsingpr cncpair simpr eqeq12d ifbid simpll simplr
+      co jca nc1stpair syl nc2ndpair eqtrd primrecmptsb2 mp3an1 ) QDQUAZEFZGFZU
+      QHFZIZJZRKLZMNOADBMNOADCMNOADBGFZCIZJZRKLZMNOQUBABCVGQVCBDOZCDOZSZUQBCUCU
+      IZJZSZVCVKEFZGFZVKHFZIZJZRKLVGVMVBVRRKVMUSVOVAVQVMURVNGVMUQVKEVJVLUDZPPVM
+      UTVPVMUQVKHVSPTUEUFVMVRVFRKVMVOVDVQVEVMVNBGVMVJVNBJVMVHVIVHVIVLUGVHVIVLUH
+      UJZBCUKULPVMVPCVMVJVPCJVTBCUMULTUEUFUNUOUP $.
+  $}
+
+  ${
+    $d d i l n z $.
+    $d d i l n z A $.
+    $( If membership in ` A ` is a primitive recursive test, then so is the
+       inclusion of the finite set coded by ` l ` in ` A ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpssdec $p |- ( ( n e. NN0 |-> if ( n e. A , 1 , 0 ) ) e. PrimRec ->
+        ( l e. NN0 |-> if ( ( LSetn ` l ) C_ A , 1 , 0 ) ) e. PrimRec ) $=
+      ( vd cn0 cv wcel cc0 cif cmpt cprimrec cfv clsetn wceq syl fveq2d a1i cvv
+      c1 wa vz cid cres wss nfv simpr fvresi sseq1d ifbid mpteq2da primrecmptid
+      cnc2nd primrecmpt2nd id jca primrecmptco primrecid cncpair co eqid simprl
+      simprr ncpaircl fvex fvmptd3 nc2ndpair eqtrd eleq1d 1ex lsetpssg eqeltrrd
+      c0ex ifex ) BEBFZAGZSHIZJZKGZCECFZUBEUCZLZMLZAUDZSHIZJCEVSMLZAUDZSHIZJKVR
+      CEWDWGVRCUEZVRVSEGZTZWCWFSHWJWBWEAWJWAVSMWJWIWAVSNVRWIUFEVSUGOPUHUIUJVRCU
+      ADEDFZULLZVQLZJZVTAWHVRDEWLJKGZVRTWNKGVRWOVRVRDEWKJKGZWOWPVRDUKQDWKUMOVRU
+      NUODWLVQUPOVTKGVRUQQVRWIUAFZEGZTZTZVSWQURUSZWNLZWQVQLZWQAGZSHIZWTXBXAULLZ
+      VQLZXCWTDXAWMXGEWNRWNUTWKXANZWLXFVQXHWKXAULXHUNPPWTWSXAEGWTWIWRVRWIWRVAVR
+      WIWRVBZUOZVSWQVCOXGRGWTXFVQVDQVEWTXFWQVQWTWSXFWQNXJVSWQVFOPVGWTBWQVPXEEVQ
+      RVQUTVNWQNZVOXDSHXKVNWQAXKUNVHUIXIXERGWTXDSHVIVLVMQVEVGVJVK $.
+  $}
+
+  ${
+    $d i j y A $.
+    $d i j y F $.
+    $d i j y L $.
+    $( Membership in the image of the finite set coded by ` L ` only needs
+       the entries below position ` L ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpelimab $p |- ( ( F Fn NN0 /\ L e. NN0 ) -> ( A e. ( F " ( LSetn `
+        L ) ) <-> E. i e. ( 0 ..^ L ) ( ( L NCNth i ) =/= 0 /\ ( F ` ( L NCNth
+        i ) ) = A ) ) ) $=
+      ( vy vj cn0 wcel wa cfv cv wceq wrex cncnth co cc0 syl2anc simpr adantr
+      wb wfn clsetn cima wne cfzo simpl lsetnss nnssnn0 sstri fvelimab lsetpelb
+      wss cn a1i syl mpbid simprd simpld eqnetrrd fveq2d eqtr3d jca ex reximdva
+      mpd rexlimdva eqidd oveq2 eqeq2d rspcev mpbird fveq2 eqeq1d impbid bitrd
+      ) CGUAZDGHZIZACDUBJZUCHZEKZCJZALZEVSMZDBKZNOZPUDZWFCJZALZIZBPDUEOZMZVRVPV
+      SGULZVTWDTVPVQUFWMVRVSUMGDUGUHUIUNEGVSACUJQVRWDWLVRWCWLEVSVRWAVSHZIZWCWLW
+      OWCIZWAWFLZBWKMZWLWPWAPUDZWRWPWNWSWRIZWOWNWCVRWNRSWPVQWNWTTWOVQWCVRVQWNVP
+      VQRZSSWABDUKUOUPZUQWPWQWJBWKWPWEWKHZIZWQWJXDWQIZWGWIXEWAWFPXDWQRZXDWSWQWP
+      WSXCWPWSWRXBURSSUSXEWBWHAXEWAWFCXFUTXDWCWQWPWCXCWOWCRSSVAVBVCVDVEVCVFVRWJ
+      WDBWKVRXCIZWJWDXGWJIZWFVSHZWIWDXHXIWGWFDFKZNOZLZFWKMZIZXHWGXMXHWGWIXGWJRZ
+      URXHXCWFWFLZXMXGXCWJVRXCRSXHWFVGXLXPFWEWKXJWELXKWFWFXJWEDNVHVIVJQVBXHVQXI
+      XNTXGVQWJVRVQXCXASSWFFDUKUOVKXHWGWIXOUQWCWIEWFVSWQWBWHAWAWFCVLVMVJQVCVFVN
+      VO $.
+  $}
+
+  ${
+    $d c d i n F $.
+    $( Membership in the image of a finite set coded by a number under a
+       primitive recursive function ` F ` is a primitive recursive test, with
+       the element and the code paired.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpelimapr $p |- ( F e. PrimRec -> ( c e. NN0 |-> if ( ( NC1st ` c )
+        e. ( F " ( LSetn ` ( NC2nd ` c ) ) ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( vd cprimrec wcel cn0 cnc2nd cfv cncnth co cc0 cnc1st wceq wa c1 cif syl
+      cmpt jca fveq2d vi wne cfzo wrex clsetn cima nfv wfn primrecf ffnd adantr
+      cv wb simpr nc2ndcl lsetpelimab syl2anc bicomd primrecmptid primrecmpt1st
+      ifbid mpteq2da primrecmpt2nd primrecmptncnth primrecmptconst primrecmptco
+      a1i 0nn0 id 1nn0 primrecmptifeq cncpair eqid oveq12d eqeq1d eqidd eqeq12d
+      cvv ifbieq12d simprl simprr ncpaircl c0ex 1ex fvmptd3 nc1stpair nc2ndpair
+      ifex eqtrd ifan df-ne ifbi ax-mp ifnot 3eqtri eqtr4di lsetpbex eqeltrrd
+      wn ) ADEZBFBULZGHZUAULZIJZKUBZXDAHZXALHZMZNZUAKXBUCJUDZOKPZRBFXGAXBUEHUFE
+      ZOKPZRDWTBFXKXMWTBUGZWTXAFEZNZXJXLOKXPXLXJXPAFUHZXBFEZXLXJUMWTXQXOWTFFAAU
+      IUJUKXPXOXRWTXOUNXAUOQXGUAAXBUPUQURVAVBWTXIBXBUACFCULZLHZGHZXSGHZIJZKMZKY
+      CAHZXTLHZMZOKPZPZRZXNWTCFYCRDEZCFKRDEZNZYLCFYHRDEZNZNYJDEWTYMYOWTYKYLWTCF
+      YARDEZCFYBRDEZNYKWTYPYQWTCFXTRDEZYPWTCFXSRDEZYRYSWTCUSVGZCXSUTQZCXTVCQWTY
+      SYQYTCXSVCQSCYAYBVDQZWTKFEZYLUUCWTVHVGCKVEQZSWTYLYNUUDWTCFYERDEZCFYFRDEZN
+      ZCFORDEZYLNZNYNWTUUGUUIWTUUEUUFWTYKWTNUUEWTYKWTUUBWTVISCYCAVFQWTYRUUFUUAC
+      XTUTQSWTUUHYLWTOFEZUUHUUJWTVJVGCOVEQUUDSSCYEYFOKVKQSSCYCKKYHVKQWTBFXARDEZ
+      BFXBRDEUUKWTBUSVGBXAVCQWTXOXCFEZNZNZXAXCVLJZYJHZXDKMZKXHOKPZPZXIOKPZUUNUU
+      PUUOLHZGHZUUOGHZIJZKMZKUVDAHZUVALHZMZOKPZPZUUSUUNCUUOYIUVJFYJVRYJVMXSUUOM
+      ZYDUVEKYHKUVIUVKYCUVDKUVKYAUVBYBUVCIUVKXTUVAGUVKXSUUOLUVKVIZTZTUVKXSUUOGU
+      VLTVNZVOUVKKVPUVKYGUVHOKUVKYEUVFYFUVGUVKYCUVDAUVNTUVKXTUVALUVMTVQVAVSUUNU
+      UMUUOFEUUNXOUULWTXOUULVTWTXOUULWASZXAXCWBQUVJVREUUNUVEKUVIWCUVHOKWDWCWHWH
+      VGWEUUNUVEUUQKUVIKUURUUNUVDXDKUUNUVBXBUVCXCIUUNUVAXAGUUNUUMUVAXAMUVOXAXCW
+      FQZTUUNUUMUVCXCMUVOXAXCWGQVNZVOUUNKVPUUNUVHXHOKUUNUVFXFUVGXGUUNUVDXDAUVQT
+      UUNUVAXALUVPTVQVAVSWIUUTXEUURKPZUUQWSZUURKPZUUSXEXHOKWJXEUVSUMUVRUVTMXDKW
+      KXEUVSUURKWLWMUUQUURKWNWOWPWQWR $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n L $.
+    $d n x F $.
+    $( Membership in the image of a finite set coded by a number under a
+       primitive recursive function ` F ` is a primitive recursive test, in
+       mapping form:  ~ lsetpelimapr .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpelima $p |- ( ( F e. PrimRec /\ ( x e. NN0 |-> A ) e. PrimRec /\ (
+        x e. NN0 |-> L ) e. PrimRec ) -> ( x e. NN0 |-> if ( A e. ( F " ( LSetn
+        ` L ) ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( vn cprimrec wcel cn0 cmpt cnc1st cfv cnc2nd clsetn cima c1 cc0 cif wceq
+      syl fveq2d w3a cv simp1 lsetpelimapr simp2 simp3 3jca wa cncpair co simpr
+      imaeq2d eleq12d ifbid simpll simplr jca nc1stpair nc2ndpair primrecmptsb2
+      eqtrd ) CFGZAHBIFGZAHDIFGZUAZEHEUBZJKZCVFLKZMKZNZGZOPQZIFGZVCVDUAAHBCDMKZ
+      NZGZOPQZIFGVEVMVCVDVEVBVMVBVCVDUCCEUDSVBVCVDUEVBVCVDUFUGABDVQEVLBHGZDHGZU
+      HZVFBDUIUJZRZUHZVLWAJKZCWALKZMKZNZGZOPQVQWCVKWHOPWCVGWDVJWGWCVFWAJVTWBUKZ
+      TWCVIWFCWCVHWEMWCVFWALWITTULUMUNWCWHVPOPWCWDBWGVOWCVTWDBRWCVRVSVRVSWBUOVR
+      VSWBUPUQZBDURSWCWFVNCWCWEDMWCVTWEDRWJBDUSSTULUMUNVAUTS $.
+  $}
+
+  ${
+    $d c d i n z F $.
+    $( Inclusion of the image of a finite set coded by a number under a
+       primitive recursive function ` F ` in another coded set is a primitive
+       recursive test, with the two codes paired.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpimasspr $p |- ( F e. PrimRec -> ( c e. NN0 |-> if ( ( F " ( LSetn
+        ` ( NC1st ` c ) ) ) C_ ( LSetn ` ( NC2nd ` c ) ) , 1 , 0 ) ) e. PrimRec
+        ) $=
+      ( vd cprimrec wcel cn0 cnc1st cfv clsetn cnc2nd wss c1 cc0 cif cmpt wa wb
+      syl a1i fveq2d vz cv ccnv cima nfv wfun cdm primrecf ffun lsetnss nnssnn0
+      wf sstri wceq fdm sseqtrrd funimass3 syl2anc bicomd adantr ifbid mpteq2da
+      primrecmptid primrecmpt2nd jca primrecmptco primrecmpt1st lsetpel cncpair
+      cn id primrec1st co cvv eqid eleq12d simprl simprr ncpaircl 1ex c0ex ifex
+      nc2ndpair nc1stpair eqtrd ibar wfn ffnd elpreima bitr4d lsetpssg eqeltrrd
+      fvmptd3 ) ADEZBFBUBZGHZIHZAUCWOJHZIHZUDZKZLMNZOBFAWQUDWSKZLMNZODWNBFXBXDW
+      NBUEZWNWOFEZPXAXCLMWNXAXCQXFWNXCXAWNAUFZWQAUGZKXCXAQWNFFAULZXGAUHZFFAUIRW
+      NWQFXHWQFKWNWQVJFWPUJUKUMSWNXIXHFUNXJFFAUORUPWQWSAUQURUSUTVAVBWNBUACFCUBZ
+      JHZAHZXKGHZJHZIHZEZLMNZOZGWTXEWNCFXMODEZCFXOODEZXSDEWNCFXLODEZWNPXTWNYBWN
+      WNCFXKODEZYBYCWNCVCSZCXKVDRWNVKVECXLAVFRWNCFXNODEZYAWNYCYEYDCXKVGRCXNVDRC
+      XMXOVHURGDEWNVLSWNXFUAUBZFEZPZPZWOYFVIVMZXSHZYFAHZWSEZLMNZYFWTEZLMNYIYKYJ
+      JHZAHZYJGHZJHZIHZEZLMNZYNYICYJXRUUBFXSVNXSVOXKYJUNZXQUUALMUUCXMYQXPYTUUCX
+      LYPAUUCXKYJJUUCVKZTTUUCXOYSIUUCXNYRJUUCXKYJGUUDTTTVPVAYIYHYJFEYIXFYGWNXFY
+      GVQWNXFYGVRZVEZWOYFVSRUUBVNEYIUUALMVTWAWBSWMYIUUAYMLMYIYQYLYTWSYIYPYFAYIY
+      HYPYFUNUUFWOYFWCRTYIYSWRIYIYRWOJYIYHYRWOUNUUFWOYFWDRTTVPVAWEYIYMYOLMYIYMY
+      GYMPZYOYIYGYMUUGQUUEYGYMWFRWNYOUUGQZYHWNAFWGUUHWNFFAXJWHFYFWSAWIRUTWJVAWE
+      WKWL $.
+  $}
+
+  ${
+    $d n x $.
+    $d n G $.
+    $d n S $.
+    $d n x F $.
+    $( Inclusion of the image of a finite set coded by a number under a
+       primitive recursive function ` F ` in another coded set is a primitive
+       recursive test, in mapping form:  ~ lsetpimasspr .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpimass $p |- ( ( F e. PrimRec /\ ( x e. NN0 |-> G ) e. PrimRec /\ (
+        x e. NN0 |-> S ) e. PrimRec ) -> ( x e. NN0 |-> if ( ( F " ( LSetn ` G
+        ) ) C_ ( LSetn ` S ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( vn cprimrec wcel cn0 cmpt cnc1st cfv clsetn cima cnc2nd wss cc0 cif syl
+      c1 fveq2d cv simp1 lsetpimasspr simp2 simp3 3jca wa cncpair co wceq simpr
+      w3a imaeq2d sseq12d ifbid simpll simplr nc1stpair nc2ndpair primrecmptsb2
+      jca eqtrd ) CFGZAHDIFGZAHBIFGZULZEHCEUAZJKZLKZMZVGNKZLKZOZSPQZIFGZVDVEULA
+      HCDLKZMZBLKZOZSPQZIFGVFVOVDVEVFVCVOVCVDVEUBCEUCRVCVDVEUDVCVDVEUEUFADBVTEV
+      NDHGZBHGZUGZVGDBUHUIZUJZUGZVNCWDJKZLKZMZWDNKZLKZOZSPQVTWFVMWLSPWFVJWIVLWK
+      WFVIWHCWFVHWGLWFVGWDJWCWEUKZTTUMWFVKWJLWFVGWDNWMTTUNUOWFWLVSSPWFWIVQWKVRW
+      FWHVPCWFWGDLWFWCWGDUJWFWAWBWAWBWEUPWAWBWEUQVAZDBURRTUMWFWJBLWFWCWJBUJWNDB
+      USRTUNUOVBUTR $.
+  $}
+
+  ${
+    $d c d i n z $.
+    $d c d i n z F $.
+    $( The test whether the set coded by ` s ` is the union of the image of
+       the set coded by ` g ` under the primitive recursive function ` F ` and
+       the singleton of ` x ` is primitive recursive, with the parameters
+       paired as ` c = ( s NCPair ( g NCPair x ) ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lsetpeqimapr $p |- ( F e. PrimRec -> ( c e. NN0 |-> if ( ( LSetn ` (
+        NC1st ` c ) ) = ( ( F " ( LSetn ` ( NC1st ` ( NC2nd ` c ) ) ) ) u. { (
+        NC2nd ` ( NC2nd ` c ) ) } ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( vd cprimrec wcel cn0 cnc1st cfv clsetn cnc2nd wss cc0 cif primrecmpt2nd
+      c1 cmpt wceq syl syl2anc fveq2d vz cv cima csn cun wa nfv id primrecmptid
+      w3a a1i primrecmpt1st 3jca lsetpelima lsetpelsn primrec1st cncpair co cvv
+      lsetpelun eqid imaeq2d sneqd uneq12d eleq12d ifbid simprl simprr ncpaircl
+      jca 1ex c0ex ifex fvmptd3 nc2ndpair nc1stpair lsetpssg lsetpimass lsetpel
+      eqtrd fvex snss ifbi ax-mp mpteq2i eleq1i sylib lsetpand unss eqss bicomi
+      wb ) ADEZBFBUBZGHZIHZAWNJHZGHZIHZUCZWQJHZUDZUEZKZXCWPKZUFZOLMZPZDEZBFWPXC
+      QZOLMZPZDEWMBFXDOLMPDEBFXEOLMZPZDEZXIWMBUACFCUBZJHZAXPGHZJHZGHZIHZUCZXSJH
+      ZUDZUEZEZOLMZPZGXCWMBUGWMCFXQYBEOLMPDEZCFXQYDEOLMPDEZYHDEWMWMCFXQPDEZCFXT
+      PDEZUJYIWMWMYKYLWMUHZWMCFXPPDEZYKYNWMCUIUKZCXPNRZWMCFXSPDEZYLWMCFXRPDEZYQ
+      WMYNYRYOCXPULRCXRNRZCXSULRUMCXQAXTUNRWMYKCFYCPDEZYJYPWMYQYTYSCXSNRCXQYCUO
+      SCXQYBYDUTSGDEWMUPUKWMWNFEZUAUBZFEZUFZUFZWNUUBUQURZYHHUUFJHZAUUFGHZJHZGHZ
+      IHZUCZUUIJHZUDZUEZEZOLMZUUBXCEZOLMUUECUUFYGUUQFYHUSYHVAXPUUFQZYFUUPOLUUSX
+      QUUGYEUUOUUSXPUUFJUUSUHZTUUSYBUULYDUUNUUSYAUUKAUUSXTUUJIUUSXSUUIGUUSXRUUH
+      JUUSXPUUFGUUTTTZTTVBUUSYCUUMUUSXSUUIJUVATVCVDVEVFUUEUUDUUFFEUUEUUAUUCWMUU
+      AUUCVGWMUUAUUCVHVJZWNUUBVIRUUQUSEUUEUUPOLVKVLVMUKVNUUEUUPUUROLUUEUUGUUBUU
+      OXCUUEUUDUUGUUBQUVBWNUUBVORUUEUULWTUUNXBUUEUUKWSAUUEUUJWRIUUEUUIWQGUUEUUH
+      WNJUUEUUDUUHWNQUVBWNUUBVPRTZTTVBUUEUUMXAUUEUUIWQJUVCTVCVDVEVFVTVQWMBFWTWP
+      KZXBWPKZUFZOLMZPZDEZXOWMBFUVDOLMPDEZBFUVEOLMZPZDEZUVIWMWMBFWRPDEZBFWOPDEZ
+      UJUVJWMWMUVNUVOYMWMBFWQPDEZUVNWMBFWNPDEZUVPUVQWMBUIUKZBWNNRZBWQULRWMUVQUV
+      OUVRBWNULRZUMBWOAWRVRRWMBFXAWPEZOLMZPZDEZUVMWMBFXAPDEZUVOUWDWMUVPUWEUVSBW
+      QNRUVTBXAWOVSSUWCUVLDBFUWBUVKUWAUVEWLUWBUVKQXAWPWQJWAWBUWAUVEOLWCWDWEWFWG
+      UVDUVEBWHSUVHXNDBFUVGXMUVFXEWLUVGXMQWTXBWPWIUVFXEOLWCWDWEWFWGXDXEBWHSXHXL
+      DBFXGXKXFXJWLXGXKQXJXFWPXCWJWKXFXJOLWCWDWEWFWG $.
+  $}
+
+  ${
+    $d n x $.
+    $d n S $.
+    $d n G $.
+    $d n X $.
+    $d n x F $.
+    $( The test whether the set coded by ` S ` is the union of the image of
+       the set coded by ` G ` under the primitive recursive function ` F ` and
+       the singleton of ` X ` is primitive recursive, in mapping form:  ~
+       lsetpeqimapr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpeqima $p |- ( ( ( F e. PrimRec /\ ( x e. NN0 |-> S ) e. PrimRec )
+        /\ ( ( x e. NN0 |-> G ) e. PrimRec /\ ( x e. NN0 |-> X ) e. PrimRec ) )
+        -> ( x e. NN0 |-> if ( ( LSetn ` S ) = ( ( F " ( LSetn ` G ) ) u. { X }
+        ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( vn cprimrec wcel cn0 cmpt wa cnc1st cfv clsetn cnc2nd c1 cc0 syl fveq2d
+      wceq cv cima csn cun cif cncpair co w3a simpll lsetpeqimapr simplr simprl
+      primrecmptpair syl2anc 3jca simpr imaeq2d sneqd uneq12d eqeq12d ifbid jca
+      simprr nc1stpair nc2ndpair eqtrd lsetpncrcl eqeq2d primrecmptsb2 ) CGHZAI
+      BJGHZKZAIDJGHZAIEJGHZKZKZFIFUAZLMZNMZCVQOMZLMZNMZUBZVTOMZUCZUDZTZPQUEZJGH
+      ZVKAIDEUFUGZJGHZUHAIBNMZCDNMZUBZEUCZUDZTZPQUEZJGHVPWIVKWKVPVJWIVJVKVOUICF
+      UJRVJVKVOUKVPVMVNWKVLVMVNULVLVMVNVCADEUMUNUOABWJWRFWHBIHZWJIHZKZVQBWJUFUG
+      ZTZKZWHWLCWJLMZNMZUBZWJOMZUCZUDZTZPQUEZWRXDWHXBLMZNMZCXBOMZLMZNMZUBZXOOMZ
+      UCZUDZTZPQUEXLXDWGYBPQXDVSXNWFYAXDVRXMNXDVQXBLXAXCUPZSSXDWCXRWEXTXDWBXQCX
+      DWAXPNXDVTXOLXDVQXBOYCSZSSUQXDWDXSXDVTXOOYDSURUSUTVAXDYBXKPQXDXNWLYAXJXDX
+      MBNXDXAXMBTXDWSWTWSWTXCUIWSWTXCUKZVBZBWJVDRSXDXRXGXTXIXDXQXFCXDXPXENXDXOW
+      JLXDXAXOWJTYFBWJVERZSSUQXDXSXHXDXOWJOYGSURUSUTVAVFXDXKWQPQXDXJWPWLXDXGWNX
+      IWOXDXFWMCXDXEDNXDDIHEIHKZXEDTXDWTYHYEDEVGRZDEVDRSUQXDXHEXDYHXHETYIDEVERU
+      RUSVHVAVFVIR $.
+  $}
+
+  ${
+    $d d f m $.
+    $( The decoder ` DConcn ` of the conclusions of derivation steps agrees
+       on positive integers with a primitive recursive function, namely the
+       first component of ` ( d - 1 ) ` computed with truncated subtraction ~
+       primrecmptsub .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lsetpdconc $p |- E. f e. PrimRec A. d e. NN ( f ` d ) = ( DConcn ` d )
+        $=
+      ( vm cn0 cv c1 cle cc0 cmin co cnc1st cfv cmpt cprimrec wcel wceq cn wtru
+      wa cvv wbr cif cdconcn wral wrex primrecmptid a1i primrecmptconst syl jca
+      1nn0 primrecmptsub primrecmpt1st mptru eqid breq1d eqidd oveq1d ifbieq12d
+      id fveq2d nnnn0 fvex fvmptd3 nnle1eq1 biimpa 1m1e0 eqtrdi eqcomd wn eqtrd
+      ifeqda df-dconcn fvmpt2 mpan2 eqtr4d fveq1 eqeq1d ralbidv rspcev mp2an
+      rgen ) CDCEZFGUAZHWCFIJZUBZKLZMZNOZBEZWHLZWJUCLZPZBQUDZWJAEZLZWLPZBQUDZAN
+      UEWIRCDWFMNOZWIRCDWCMNOZCDFMNOZSWSRWTXAWTRCUFUGRFDOZXAXBRUKUGCFUHUIUJCWCF
+      ULUICWFUMUIUNWMBQWJQOZWKWJFIJZKLZWLXCWKWJFGUAZHXDUBZKLZXEXCCWJWGXHDWHTWHU
+      OWCWJPZWFXGKXIWDXFHWEHXDXIWCWJFGXIUTZUPXIHUQXIWCWJFIXJURUSVAWJVBXHTOXCXGK
+      VCUGVDXCXGXDKXCXFHXDXDXCXFSZXDHXKXDFFIJHXKWJFFIXCXFWJFPWJVEVFURVGVHVIXCXF
+      VJSXDUQVLVAVKXCXETOWLXEPXDKVCBQXETUCBVMVNVOVPWBWRWNAWHNWOWHPZWQWMBQXLWPWK
+      WLWJWOWHVQVRVSVTWA $.
+  $}
+
+  ${
     $d d D $.
     $( The conclusion accessor ` DConcn ` of a positive integer.  AI
        generated: this statement, its proof and this description were written

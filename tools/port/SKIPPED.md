@@ -1542,6 +1542,24 @@ more sign facts.
 | `card_supportFinset_conj`, `supportFinset_swap_mul_swap`, `center_eq_bot` | open | Not attempted. |
 | `eq_sign_of_surjective_hom`, `sign_sumCongr`, `sign_subtypePerm` | blocked | Need other index types or sum types. |
 
+## Inner product spaces (`Mathlib.Analysis.InnerProductSpace.Basic`, `Orthogonal`, `Projection.Submodule`)
+
+Ported in `agent_ip.py` (anchor `ip2eq`), `agent_ipocv.py` (anchor `ocvcss`)
+and `agent_ipcph.py` (anchor `nmpar`), for `PreHil` and `CPreHil`. The
+orthocomplement works on any subset. The old `~H` development is separate.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `inner_conj_symm`, `inner_eq_zero_symm`, `inner_zero_left`, `inner_self_eq_zero`, `inner_add_left`, `inner_sub_left`, `inner_smul_left`, `inner_smul_right` | exists | `ipcj`, `iporthcom`, `ip0l`, `ipeq0`, `ipdir`, `ipsubdir`, `ipass`, `ipassr` and the `cph` forms |
+| `inner_self_nonneg`, `inner_self_eq_norm_sq`, `norm_inner_le_norm`, `parallelogram_law_with_norm`, `norm_add_sq_eq_norm_sq_add_norm_sq_of_inner_eq_zero`, `inner_eq_sum_norm_sq_div_four`, `ext_inner_left` | exists | `ipge0`, `nmsq`, `ipcau`, `nmpar`, `cphpyth`, `cphipval`, `ip2eq` |
+| `Submodule.mem_orthogonal'`, `inf_orthogonal_eq_bot`, `orthogonal_le`, `le_orthogonal_orthogonal`, `orthogonal_gc`, `top_orthogonal_eq_bot`, `inf_orthogonal`, `isClosed_orthogonal` | exists | `elocv`, `ocvin`, `ocv2ss`, `ocvocv`, `ocvsscon`, `ocv1`, `unocv`, `ocvcss` |
+| `inner_add_add_self`, `inner_sub_sub_self`, `inner_self_conj` | covered | `cph2di`, `cph2subdi`, `ipcj` with equal arguments. |
+| `re_inner_eq_norm_add_mul_self_sub_norm_sub_mul_self_div_four` and the `div_two` forms | open | Proved as `cphreipval` in `agent_ipcph.py` but left out: the doubled Mathlib name does not fit on a 79-character comment line. Could be merged as a helper. |
+| `inner_im_symm`, `norm_inner_symm`, `re_inner_self_nonpos`, `sub_mem_orthogonal_of_inner_left` | open | Easy; not done. |
+| `norm_add_sq_eq_norm_sq_add_norm_sq_iff_real_inner_eq_zero` and relatives | open | Real spaces only; a complex form with `Re` follows from `nmaddsq`. |
+| `IsOrtho.*`, `OrthogonalFamily.*`, `real_inner_*` | blocked | No such notions. |
+| `orthogonal_eq_bot_iff`, `orthogonal_orthogonal_eq_closure` | exists | `pjth`, `cldcss`, with completeness. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

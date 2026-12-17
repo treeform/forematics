@@ -433,10 +433,9 @@ set.mm's `LIdeal` are left ideals. Statements needing the other side use
 | `Ideal.span_pair_add_right_mul` family (12 names including the `sub_*_mul` ones) | ported | `rspprmul1` to `4`, `rspprmulc1` to `4`, `rspprmsub1`, `2`, `rspprmsubc1`, `2` (`agent_idl3.py`); the `z * y` forms hold in any ring with left ideals. |
 | `Ideal.span_pair_comm` | trivial | `prcom` with `fveq2i`. |
 | `Ideal.span_insert_neg` | ported | `rspunneg`. |
-| `Ideal.mem_span_insert'` | open | Not attempted. |
 | `Ideal.span_singleton_abs`, `span_insert_abs`, `span_pair_abs` | open | Need ordered rings. |
 | `Ideal.mem_inf`, `mem_sInf`, `eq_top_of_isUnit_mem`, `span_eq`, `mem_span_singleton`, `span_singleton_le_span_singleton`, `span_singleton_eq_span_singleton`, `span_singleton_eq_top` | exists in a mathbox | `inlidl`, `intlidl`, `lidlunitel`, `rspidlid`, `ellpi`, `dvdsrspss`, `rspsnasso`, `unitpidl1`. Not usable from the main part and not re-proved. |
-| `Ideal.span_union`, `span_insert` | open | set.mm has `lsmidllsp` with the subgroup sum. |
+| `Ideal.span_union`, `span_insert`, `mem_span_insert'` | ported | `rspun`, `rspunsn`, `elrspsnun` (`agent_r17rsp.py`). |
 | `Ideal.mem_iff_of_associated` | blocked | No associated-elements notion in the main part. |
 | `Ideal.factors_decreasing` | hard | Strict ideal inclusion in a domain. |
 | note | wider than Mathlib | `lidldvdscl`, `rspprdvds1`, `rspprdvds2` hold in any ring here, because both divisibility and ideals are left-sided in set.mm. |
@@ -676,7 +675,7 @@ reverse inclusion, so its `f ⊔ g` is set.mm's `( F i^i G )`.
 | `exists_mem_subset_iff` | reverse | Of `elfilss`. |
 | `mem_sup` | exists | `elin` with `( F i^i G )` (`infil`). |
 | `congr_sets` | ported | `filcongr`, with the agreement set `{ x e. X | ( x e. A <-> x e. B ) }`. |
-| `Even.neg_zpow` | blocked | No integer powers of units with lemmas in the main part. |
+| `Even.neg_zpow` | ported | `eexpnegzd` (`agent_r17zpow.py`), for complex numbers with an integer exponent. |
 | `mem_inf_iff`, `mem_inf_of_left`, `inter_mem_inf`, `mem_inf_principal` | blocked | No meet of filters in set.mm. |
 | `empty_mem_iff_bot`, `NeBot` lemmas | blocked | No improper filter. |
 | `mem_principal`, `mem_pure` | blocked | No principal or pure filter notion. |
@@ -803,7 +802,7 @@ Ported in `agent_rest.py` (anchor `cnrest2r`), `agent_hmeo.py` (anchor
 | subspace of a subspace | exists | `restabs`, `restco` |
 | embedding and inducing lemmas | blocked | No embedding or inducing notion. |
 | closure in a closed subspace, interior in an open subspace | blocked | Mathlib only has embedding forms; `closure_subtype` is ported as `restclsel`. |
-| `isOpen_iff_of_cover` | open | Needs a covering family of open sets. |
+| `isOpen_iff_of_cover` | ported | `iunopnb` (`agent_r17top.py`, with `toponcldeq`, `cldrabim`). |
 | `continuousOn_open_iff`, `continuousOn_iff_isClosed`, `ContinuousOn.comp`, `continuousOn_singleton` | ported | `cnrestopnb`, `cnrestcldb`, `cnrestco`, `cnrestsn` (`agent_rest2.py`, anchor `cndis`). |
 | `IsTopologicalBasis.isOpen_iff`, `.isOpen`, `.open_eq_sUnion`, `.exists_subset_of_mem_open`, `.mem_closure_iff`, `.continuous_iff`, `.sdiff_empty`, `isTopologicalBasis_of_isOpen_of_nhds`, `isTopologicalBasis_opens`, `.of_isOpen_of_subset` | exists | `eltg2b`, `bastg`, `eltg3`, `tg2`, `elcls3`, `tgcn`, `basdif0`, `basgen2`, `topbas`, `2basgen` |
 | `IsTopologicalBasis.isOpenMap_iff`, `.dense_iff`, `.nhds_hasBasis`, `.open_eq_iUnion` | blocked | No open maps, dense sets, filter bases here. |
@@ -912,7 +911,7 @@ Ported in `agent_mattpos.py` (anchor `mattposm`), `agent_dmattpos.py` (anchor
 |---|---|---|
 | `Matrix.add_apply`, `sub_apply`, `neg_apply`, `smul_apply`, `one_apply`, `mul_apply`, `ext_iff` | exists | `matplusgcell`, `matsubgcell`, `matinvgcell`, `matvscacell`, `mat1ov`, `matmulcell`, `eqmat` |
 | `transpose_apply`, `transpose_transpose`, `transpose_one`, `transpose_smul`, `transpose_mul` | exists | `ovtpos`, `mattpostpos`, `mattpos1`, `mattposvs`, `mattposm` |
-| `transpose_injective`, `transpose_involutive` | open | Only the biconditional `mattpos11` was ported. |
+| `transpose_injective` | ported | `mattposf1` (`agent_r17tpos.py`). |
 | `diagonal_apply`, `diagonal_zero`, `diagonal_one`, `diagonal_add` and the other `diagonal d` lemmas | blocked | No construction of a diagonal matrix from a vector; `DMat` is the set of diagonal matrices. |
 | `diagonal_apply_ne`, `diagonal_mul_diagonal` | exists for `DMat` | `dmatelnd`, `dmatmul` |
 | `det_one`, `det_transpose`, `det_mul`, `det_zero`, `det_diagonal` | exists | `mdet1`, `mdettpos`, `mdetmul`, `mdet0`, `mdetdiag` |
@@ -957,7 +956,7 @@ and `agent_zn.py` (anchor `znrrg`). One map `ZRHom` serves both `Nat.cast` and
 | `CharP.char_ne_one`, `ringChar_ne_one` | reverse | One direction of `chrnzr`. |
 | `CharTwo.add_cancel_left`, `add_cancel_right`, `add_eq_zero`, `add_eq_iff_eq_add`, `two_nsmul` | ported | `chrtwoaddcanl`, `chrtwoaddcanr`, `chrtwoadd0b`, `chrtwoaddeq`, `chrtwomulg2` (`agent_chr2.py`). |
 | `CharTwo.intCast_cases`, `intCast_eq_ite` | ported | `chrtwozrh01`, `chrtwozrhif` (`agent_chr3.py`); the natural number forms are covered. |
-| `CharTwo.range_intCast`, `natCast_eq_mod` | open | Not attempted. |
+| `CharTwo.range_intCast`, `natCast_eq_mod` | ported | `chrtwozrhrn`, `chrtwozrhmod` (`agent_r17chr.py`). |
 | `add_pow_char` and relatives | exists in a mathbox / hard | `freshmansdream` for commutative rings. |
 | `ZMod.intCast_zmod_eq_zero_iff_dvd`, `intCast_eq_intCast_iff_dvd_sub`, `card`, `intCast_surjective`, `ringChar_zmod_n` | exists | `zndvds0`, `zndvds`, `znhash`, `znzrhfo`, `znchr` |
 | `ZMod.val_*`, `ZMod.cast_*`, `ne_neg_self` | blocked | No `val` or lift map out of `Z/nZ`. |
@@ -981,7 +980,7 @@ and `agent_tx.py` (anchor `txconn`). A set neighborhood is
 | `dense_univ`, `not_isOpen_singleton` | exists | `clstop`, `maxlp`, `perfi` |
 | `Dense.interior_compl`, `Dense.of_closure`, `Dense.closure`, `Dense.nonempty` | reverse | One direction of `densntrdif`, `densclsb`, `densn0`. |
 | `DenseRange.dense_image`, `dense_of_mapsTo`, `DenseRange.comp`, `denseRange_subtypeVal`, `DenseRange.nonempty_iff`, `Continuous.range_subset_closure_image_dense`, `IsTopologicalBasis.dense_iff` | ported | `agent_dens2.py` (anchor `cnclsi`); a dense range is `( ( cls ` K ) ` ran F ) = Y`. |
-| `Dense.induction` | open | Not attempted. |
+| `Dense.induction` | ported | `densrabind` (`agent_r17dens.py`). |
 | `derivedSet_mono`, `derivedSet_subset_closure`, `isClosed_iff_derivedSet_subset`, `closure_eq_self_union_derivedSet`, `derivedSet_closure` | exists | `lpss3`, `lpsscls`, `cldlp`, `clslp`, `lpcls` |
 | `preperfect_iff_subset_derivedSet`, `IsOpen.preperfect`, `preperfect_iff_perfect_closure` | exists | `restperf`, `perfopn`, `perfcls` |
 | `Continuous.image_derivedSet` | ported | `lpima`; `AccPt.map` is a filter statement. |
@@ -1010,7 +1009,7 @@ statement shape in closed, inference and deduction forms before adding more.
 | `Nonempty.preimage'`, `subset_image_sdiff` | exists in a mathbox | `preiman0`, `imadifss` |
 | `image_preimage_inter`, `range_sdiff_image`, `image_inter_nonempty_iff`, `disjoint_image_right` | covered / reverse | Commuted or negated forms of the ported ones. |
 | `insert_image_compl_eq_range`, `InjOn.comp`, `InjOn.image_inter` | ported | `fnimadifsn`, `funcnvresco`, `imainres` (`agent_ima2.py`); InjOn is `Fun `' ( F |` A )`. |
-| `BijOn.comp` | open | Not attempted. |
+| `BijOn.comp` | ported | `f1oresco` (`agent_r17bij.py`). |
 | `image_symmDiff`, subtype, `Sum`, `Option` lemmas | blocked | No matching notion in the main part. |
 
 ## Real numbers as an ordered field (`Mathlib.Algebra.Order.Field.Basic`, `Order.Ring.Abs`, `Order.Group.MinMax`, `Order.Monoid.Unbundled.MinMax`)
@@ -1063,7 +1062,7 @@ function; the index is `( # ` ( X /. ( G ~QG Y ) ) )`.
 | `isSimpleGroup_of_prime_card`, `IsSimpleGroup.prime_card` | exists | `prmgrpsimpgd`, `ablsimpgprmd` |
 | `CommGroup.is_simple_iff_prime_card` | exists | `ablsimpgd` |
 | `Monoid.pow_exponent_eq_one`, `order_dvd_exponent`, `exp_eq_one_iff`, `exponent_ne_zero_of_finite`, `exists_orderOf_eq_exponent`, `exponent_dvd_iff_forall_pow_eq_one`, `Group.exponent_dvd_card`, `mul_comm_of_exponent_two` | exists | `gexid`, `gexod`, `gex1`, `gexcl2`, `gexex`, `gexdvds`, `gexdvds3`, `gex2abl` |
-| `exponent_eq_prime_iff`, `orderOf_eq_two_iff`, `mul_notMem_of_orderOf_eq_two` | open | Not done. |
+| `exponent_eq_prime_iff`, `orderOf_eq_two_iff`, `mul_notMem_of_orderOf_eq_two` | ported | `gexeqprm`, `gex2od2b`, `od2addnel` (`agent_r17gex.py`). |
 | `lcm_orderOf_*`, `exponent_eq_iSup_orderOf`, `exponent_pi`, `exponent_prod` | hard | lcm over a family, products. |
 
 ## Finite set sizes (`Mathlib.Data.Finset.Card`, `Mathlib.Data.Set.Card`, `Mathlib.Data.Fintype.Card`)
@@ -1335,7 +1334,7 @@ where Lean has bottom, so several Lean lemmas change or fail.
 | `csInf_union`, `csInf_insert`, `csSup_Ioc`, `csInf_Ioc` | naming | Generated names never used literally in Mathlib. |
 | `Real.le_sSup_iff`, `Real.sInf_le_iff` | ported | `lesupreps`, `infrleeps` (`agent_xrsup3.py`). |
 | `csSup_insert` | open | About 60 steps. |
-| `EReal.exists_rat_btwn_of_lt`, `lt_iff_exists_real_btwn` | open | Not searched carefully; `qbtwnxr` may cover the first. |
+| `EReal.lt_iff_exists_rat_btwn`, `lt_iff_exists_real_btwn` | ported | `xrltqbtwn`, `xrltrebtwn` (`agent_r17xrb.py`); `exists_rat_btwn_of_lt` is `qbtwnxr`. |
 
 ## Factorials and binomial coefficients (`Mathlib.Data.Nat.Factorial.Basic`, `Choose.Basic`, `Choose.Central`, `Choose.Bounds`)
 
@@ -1474,7 +1473,8 @@ statements change meaning.
 | `summable_nat_add_iff`, `Summable.sum_add_tsum_nat_add`, `tsum_eq_zero_add`, `Summable.tendsto_atTop_zero` | exists | `iserex`, `isumsplit`, `isum1p`, `serf0` |
 | `Summable.of_nonneg_of_le`, `Summable.of_norm`, ratio test, Cauchy product, alternating series test, `tsum_geometric_of_lt_one` | exists | `cvgcmp`, `abscvgcvg`, `cvgrat`, `mertens`, `iseralt`, `geoisum` |
 | `tsum_neg`, `summable_congr` | exists in a mathbox | `isumneg`, `climeldmeq` |
-| `summable_mul_right_iff`, `summable_div_const_iff`, `tsum_geometric_two'`, `Summable.tsum_le_tsum_of_inj` | open | Short from the ported ones. |
+| `summable_mul_right_iff`, `summable_div_const_iff`, `Summable.mul_right`, `tsum_geometric_two'`, `summable_geometric_two`, `Summable.tsum_lt_tsum_of_nonneg` | ported | `agent_isum3.py` (anchor `isumgeohalf`). |
+| `Summable.tsum_le_tsum_of_inj` | hard | Reindexing along an injection. |
 | `Summable.le_tsum` | naming | Generated name with no literal use; ported in `HasSum` form as `iserfvle`. |
 | `summable_abs_iff` | blocked | False for conditional convergence. |
 | `Summable.comp_injective`, `tsum_comm`, `tsum_prod` | hard | Reordering and double series. |
@@ -1491,7 +1491,7 @@ name that appears in Mathlib only in a docstring.
 | `Metric.continuousOn_iff`, `ContinuousOn.mono`, `ContinuousOn.comp`, `continuousOn_const`, `continuousOn_id`, `ContinuousOn.add`, `sub`, `mul`, `div` | exists | `elcncf`, `rescncf`, `cncfco`, `cncfmptc`, `cncfmptid`, `addcncf`, `subcncf`, `mulcncf`, `divcncf` |
 | `ContinuousOn.neg`, `pow`, sums and products, `continuousOn_singleton` | exists in a mathbox | `negcncfg`, `expcnfg`, `fsumcncf`, `fprodcncf`, `cncfdmsn` |
 | `intermediate_value_Icc`, `intermediate_value_Ioo`, `intermediate_value_uIcc`, `IsCompact.exists_isMaxOn`, `IsCompact.bddAbove_image`, `ContinuousOn.image_Icc` | exists | `ivthle`, `ivth`, `ivthicc`, `evth`, `cniccbdd`, `evthicc2` |
-| `ContinuousOn.sInf_image_Icc_le`, `le_sSup_image_Icc`, `exists_mem_uIcc_isFixedPt` | open | About 15 steps each. |
+| `ContinuousOn.sInf_image_Icc_le`, `le_sSup_image_Icc`, `exists_mem_uIcc_isFixedPt` | ported | `cncficcinflb`, `cncficcsupub`, `ivthiccfp3` (`agent_cncf2.py`). |
 | Heine-Cantor in epsilon-delta form | hard | `heicant` is in a mathbox, in uniform-structure form. |
 | `intermediate_value_Ici`, `Continuous.surjective` | blocked | Need limits at infinity. |
 
@@ -1505,7 +1505,8 @@ intersection of two `NeighbVtx` sets.
 |---|---|---|
 | `adj_comm`, `ne_of_adj`, `mem_neighborSet`, `notMem_neighborSet_self`, `neighborSet_top`, `eq_top_iff_forall_ne_adj` | exists | `prcom`, `usgredgne`, `nbusgreledg`, `nbgrnself`, `nbcplgr`, `iscusgredg` |
 | `card_neighborSet_eq_degree`, `degree_eq_card_sub_one`, `complete_graph_degree`, `sum_degrees_eq_twice_card_edges`, `even_card_odd_degree_vertices`, `card_edgeFinset_le_card_choose_two` | exists | `hashnbusgrvd`, `usgruvtxvdb`, `cusgrrusgr`, `finsumvtxdg2size`, `fusgrvtxdgonume`, `fusgrmaxsize` |
-| `Adj.degree_pos_right`, `mem_incidenceSet`, `degree_le_of_le`, `Adj.nontrivial` | open | Not ported. |
+| `Adj.degree_pos_right`, `mem_incidenceSet`, `mk'_mem_incidenceSet_iff`, `incidenceSet_inter_incidenceSet_of_adj`, `adj_of_mem_incidenceSet`, `Adj.nontrivial`, `nontrivial_of_degree_ne_zero` | ported | `agent_sgraph2.py` (anchor `fusgrvtxdgoddex`); the incidence set is `{ e e. E | A e. e }`. |
+| `incidence_other_prop`, `iUnion_incidenceSet`, `encard_commonNeighbors_top` | open | Not attempted. |
 | complement graph, `minDegree`, `maxDegree`, graph support | blocked | Not defined in set.mm. |
 
 ## Ordinals (`Mathlib.SetTheory.Ordinal.Arithmetic`, `Ordinal.Exponential`, `Order.SuccPred.Basic`)
@@ -1521,7 +1522,9 @@ is `suc A`. Very dense area; Richard Penner's mathbox has more.
 | `opow_zero`, `opow_succ`, `one_opow`, `opow_pos`, `opow_lt_opow_iff_right`, `opow_le_opow_iff_right`, `opow_add`, `opow_mul` | exists | `oe0`, `oesuc`, `oe1m`, `oen0`, `oeord`, `oeword`, `oeoa`, `oeoe` |
 | `left_le_opow`, `right_le_opow`, `Order.le_succ_iff_eq_or_le` | exists in a mathbox | `oege1`, `oege2`, `ordsssucb` |
 | `Order.lt_succ_iff`, `Order.succ_le_iff`, `Order.succ_lt_succ_iff`, `Order.succ_injective`, `le_max_iff`, `max_lt_iff` | exists | `onsssuc`, `ordelsuc`, `ordsucelsuc`, `suc11`, `ordssun`, `onunel` |
-| `isSuccLimit_add_iff`, `add_mul_succ`, `lt_add_iff`, `lt_mul_iff` | open | Case analysis on limits or bounded quantifiers. |
+| `isSuccLimit_add_iff`, `lt_add_iff`, `add_le_iff` | ported | `oalimb`, `oaelrex`, `oassral` (`agent_onar2.py`). |
+| `lt_mul_iff` | open | About 75 steps. |
+| `add_mul_succ` | hard | Transfinite induction. |
 | ordinal subtraction, division, logarithm, casts | not applicable | Not defined in set.mm. |
 
 ## Permutations and symmetric groups (`Mathlib.Algebra.Group.End`, `GroupTheory.Perm.Support`, `Perm.Sign`, `SpecificGroups.Alternating`)
@@ -1539,7 +1542,7 @@ more sign facts.
 | `Disjoint.commute`, `sign_one`, alternating group is normal, three-cycles are even | exists in a mathbox | `symgcom2`, `psgnid`, `altgnsg`, `cyc3evpm` |
 | `sign_mul`, `sign_inv`, `sign_swap`, `sign_prod_list_swap`, `mem_alternatingGroup` | exists | `psgnco`, `psgninv`, `psgnpmtr`, `psgnvalii`, `psgnevpmb` |
 | `supportFinset_pow_subset`, `isConj_swap` | hard | Induction over group powers, or building a permutation. |
-| `card_supportFinset_conj`, `supportFinset_swap_mul_swap`, `center_eq_bot` | open | Not attempted. |
+| `card_supportFinset_conj`, `supportFinset_swap_mul_swap` | ported | `hashmvdconj`, `pmtrcomvd` (`agent_perm3.py`). |
 | `eq_sign_of_surjective_hom`, `sign_sumCongr`, `sign_subtypePerm` | blocked | Need other index types or sum types. |
 
 ## Inner product spaces (`Mathlib.Analysis.InnerProductSpace.Basic`, `Orthogonal`, `Projection.Submodule`)

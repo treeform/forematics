@@ -325320,6 +325320,363 @@ $)
   $}
 
   ${
+    lmhmeqlsp.b $e |- B = ( Base ` S ) $.
+    lmhmeqlsp.k $e |- K = ( LSpan ` S ) $.
+    $( Two module homomorphisms which agree on a set of vectors agree on its
+       span.  Compare ~ ghmeqmrc .  Ported from theorem "LinearMap.eqOn__span'"
+       in Lean's Mathlib (Mathlib.LinearAlgebra.Span.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmhmeqlsp $p |- ( ( ( F e. ( S LMHom T ) /\ G e. ( S LMHom T ) /\ X C_
+        B ) /\ ( F |` X ) = ( G |` X ) ) -> ( F |` ( K ` X ) ) = ( G |` ( K ` X
+        ) ) ) $=
+      ( wcel wss cres wceq cfv syl eqid syl2anc wfn wb syl3anc clmhm co w3a cin
+      wa cdm clmod clss simpl1 lmhmlmod1 simpl2 lmhmeql simpr cbs wf lmhmf ffnd
+      simpl3 fnreseql mpbid lspssp lspssv mpbird ) DBCUAUBZJZEVDJZGAKZUCZDGLEGL
+      MZUEZDGFNZLEVKLMZVKDEUDUFZKZVJBUGJZVMBUHNZJZGVMKZVNVJVEVOVEVFVGVIUIZBCDUJ
+      OZVJVEVFVQVSVEVFVGVIUKZBCVPDEVPPZULQVJVIVRVHVIUMVJDARZEARZVGVIVRSVJACUNNZ
+      DVJVEAWEDUOVSAWEBCDHWEPZUPOUQZVJAWEEVJVFAWEEUOWAAWEBCEHWFUPOUQZVEVFVGVIUR
+      ZADEGUSTUTVPGVMFBWBIVATVJWCWDVKAKZVLVNSWGWHVJVOVGWJVTWIGFABHIVBQADEVKUSTV
+      C $.
+  $}
+
+  ${
+    lmhmeqlspb.b $e |- B = ( Base ` S ) $.
+    lmhmeqlspb.k $e |- K = ( LSpan ` S ) $.
+    $( Two module homomorphisms agree on the span of a set of vectors iff
+       they agree on the set.  Biconditional form of ~ lmhmeqlsp .  Ported from
+       theorem "LinearMap.eqOn__span__iff" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmeqlspb $p |- ( ( F e. ( S LMHom T ) /\ G e. ( S LMHom T ) /\ X C_ B
+        ) -> ( ( F |` ( K ` X ) ) = ( G |` ( K ` X ) ) <-> ( F |` X ) = ( G |`
+        X ) ) ) $=
+      ( clmhm co wcel wss w3a cfv cres wceq reseq1 syl resabs1 lmhmlmod1 biimpd
+      clmod simp1 simp3 lspssid syl2anc eqeq12d syl5 lmhmeqlsp ex impbid ) DBCJ
+      KZLZEUMLZGAMZNZDGFOZPZEURPZQZDGPZEGPZQZVAUSGPZUTGPZQZUQVDUSUTGRUQVGVDUQVE
+      VBVFVCUQGURMZVEVBQUQBUCLZUPVHUQUNVIUNUOUPUDBCDUASUNUOUPUEGFABHIUFUGZDGURT
+      SUQVHVFVCQVJEGURTSUHUBUIUQVDVAABCDEFGHIUJUKUL $.
+  $}
+
+  ${
+    lmhmeqlsp2.b $e |- B = ( Base ` S ) $.
+    lmhmeqlsp2.k $e |- K = ( LSpan ` S ) $.
+    $( Two module homomorphisms which agree on a spanning set are equal.
+       Compare ~ ghmeqmrc2 and ~ lspextmo .  Ported from theorem
+       "LinearMap.ext__on" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmeqlsp2 $p |- ( ( ( F e. ( S LMHom T ) /\ G e. ( S LMHom T ) /\ X C_
+        B ) /\ ( ( K ` X ) = B /\ ( F |` X ) = ( G |` X ) ) ) -> F = G ) $=
+      ( wcel cfv wceq cres wa syl reseq2d 3eqtr3d wfn wf lmhmf clmhm co wss w3a
+      simpl simprr jca lmhmeqlsp simprl cbs simpl1 eqid ffnd fnresdm simpl2 ) D
+      BCUAUBZJZEUPJZGAUCZUDZGFKZALZDGMEGMLZNZNZDAMZEAMZDEVEDVAMZEVAMZVFVGVEUTVC
+      NVHVILVEUTVCUTVDUEUTVBVCUFUGABCDEFGHIUHOVEVAADUTVBVCUIZPVEVAAEVJPQVEDARVF
+      DLVEACUJKZDVEUQAVKDSUQURUSVDUKAVKBCDHVKULZTOUMADUNOVEEARVGELVEAVKEVEURAVK
+      ESUQURUSVDUOAVKBCEHVLTOUMAEUNOQ $.
+  $}
+
+  ${
+    lmhmeqlspb2.b $e |- B = ( Base ` S ) $.
+    lmhmeqlspb2.k $e |- K = ( LSpan ` S ) $.
+    $( Two module homomorphisms are equal iff they agree on a spanning set.
+       Biconditional form of ~ lmhmeqlsp2 .  Ported from theorem
+       "Submodule.linearMap__eq__iff__of__span__eq__top" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmeqlspb2 $p |- ( ( ( F e. ( S LMHom T ) /\ G e. ( S LMHom T ) /\ X
+        C_ B ) /\ ( K ` X ) = B ) -> ( F = G <-> ( F |` X ) = ( G |` X ) ) ) $=
+      ( clmhm co wcel wss w3a cfv wceq wa cres wi reseq1 lmhmeqlsp2 expr impbid
+      a1i ) DBCJKZLEUELGAMNZGFOAPZQZDEPZDGREGRPZUIUJSUHDEGTUDUFUGUJUIABCDEFGHIU
+      AUBUC $.
+  $}
+
+  ${
+    lbslmhmeq.v $e |- V = ( Base ` S ) $.
+    lbslmhmeq.j $e |- J = ( LBasis ` S ) $.
+    $( Two module homomorphisms which agree on a basis are equal.  Special
+       case of ~ lmhmeqlsp2 .  Ported from theorem "Module.Basis.ext" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Basis.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lbslmhmeq $p |- ( ( ( F e. ( S LMHom T ) /\ G e. ( S LMHom T ) /\ B e.
+        J ) /\ ( F |` B ) = ( G |` B ) ) -> F = G ) $=
+      ( clmhm co wcel w3a cres wceq wa wss cfv syl jca clspn simpl1 simpl2 3jca
+      simpl3 lbsss eqid lbssp simpr lmhmeqlsp2 ) DBCJKZLZEUKLZAFLZMZDANEANOZPZU
+      LUMAGQZMZABUARZRGOZUPPZPDEOUQUSVBUQULUMURULUMUNUPUBULUMUNUPUCUQUNURULUMUN
+      UPUEZAFGBHIUFSUDUQVAUPUQUNVAVCAFUTGBHIUTUGZUHSUOUPUITTGBCDEUTAHVDUJS $.
+  $}
+
+  ${
+    lmhmeqlsm.u $e |- U = ( LSubSp ` S ) $.
+    lmhmeqlsm.p $e |- .(+) = ( LSSum ` S ) $.
+    $( Two module homomorphisms which agree on two subspaces agree on their
+       sum.  Ported from theorem "LinearMap.eqOn__sup" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.EqLocus).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmhmeqlsm $p |- ( ( ( F e. ( S LMHom T ) /\ G e. ( S LMHom T ) ) /\ ( X
+        e. U /\ Y e. U ) /\ ( ( F |` X ) = ( G |` X ) /\ ( F |` Y ) = ( G |` Y
+        ) ) ) -> ( F |` ( X .(+) Y ) ) = ( G |` ( X .(+) Y ) ) ) $=
+      ( co wcel wa cres wceq w3a cun cfv wss syl clmhm cbs simp1l simp1r simp2l
+      clspn eqid lssss simp2r unssd simp3l simp3r uneq12d resundi jca lmhmeqlsp
+      3jca 3eqtr4g clmod lmhmlmod1 lsmsp syl3anc reseq2d 3eqtr4d ) EBCUAKZLZFVE
+      LZMZGDLZHDLZMZEGNZFGNZOZEHNZFHNZOZMZPZEGHQZBUFRZRZNZFWBNZEGHAKZNFWENVSVFV
+      GVTBUBRZSZPZEVTNZFVTNZOZMWCWDOVSWHWKVSVFVGWGVFVGVKVRUCZVFVGVKVRUDVSGHWFVS
+      VIGWFSVHVIVJVRUEZDGWFBWFUGZIUHTVSVJHWFSVHVIVJVRUIZDHWFBWNIUHTUJUQVSVLVOQV
+      MVPQWIWJVSVLVMVOVPVHVKVNVQUKVHVKVNVQULUMEGHUNFGHUNURUOWFBCEFWAVTWNWAUGZUP
+      TVSWEWBEVSBUSLZVIVJWEWBOVSVFWQWLBCEUTTWMWOADGHWABIWPJVAVBZVCVSWEWBFWRVCVD
+      $.
+  $}
+
+  ${
+    lmhmlspel.v $e |- V = ( Base ` S ) $.
+    lmhmlspel.k $e |- K = ( LSpan ` S ) $.
+    lmhmlspel.l $e |- L = ( LSpan ` T ) $.
+    $( A module homomorphism maps a vector of the span of a set into the
+       span of the image of the set.  Compare ~ lmhmlsp .  Ported from theorem
+       "Submodule.apply__mem__span__image__of__mem__span" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmlspel $p |- ( ( F e. ( S LMHom T ) /\ U C_ V /\ X e. ( K ` U ) ) ->
+        ( F ` X ) e. ( L ` ( F " U ) ) ) $=
+      ( clmhm co wcel wss cfv w3a cima syl syl2anc wfn wf simp1 eqid lmhmf ffnd
+      clmod lmhmlmod1 simp2 lspssv simp3 fnfvima syl3anc wceq lmhmlsp eleqtrd
+      cbs ) DABLMNZCGOZHCEPZNZQZHDPZDUTRZDCRFPZVBDGUAUTGOZVAVCVDNVBGBUQPZDVBURG
+      VGDUBURUSVAUCZGVGABDIVGUDUESUFVBAUGNZUSVFVBURVIVHABDUHSURUSVAUIZCEGAIJUJT
+      URUSVAUKGUTDHULUMVBURUSVDVEUNVHVJABCDEFGIJKUOTUP $.
+  $}
+
+  ${
+    lmhmlspelb.v $e |- V = ( Base ` S ) $.
+    lmhmlspelb.k $e |- K = ( LSpan ` S ) $.
+    lmhmlspelb.l $e |- L = ( LSpan ` T ) $.
+    $( An injective module homomorphism maps a vector into the span of the
+       image of a set iff the vector lies in the span of the set.  Converse of
+       ~ lmhmlspel for injective maps.  Ported from theorem
+       "Submodule.apply__mem__span__image__iff__mem__span" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmhmlspelb $p |- ( ( F e. ( S LMHom T ) /\ F : V -1-1-> C /\ ( U C_ V
+        /\ X e. V ) ) -> ( ( F ` X ) e. ( L ` ( F " U ) ) <-> X e. ( K ` U ) )
+        ) $=
+      ( clmhm co wcel wf1 wss cfv cima syl2anc wa w3a wceq simp1 simp3l lmhmlsp
+      eleq2d wb simp2 simp3r clmod lmhmlmod1 syl lspssv f1elima syl3anc bitr3d
+      ) EBCMNOZHAEPZDHQZIHOZUAZUBZIERZEDFRZSZOZVDEDSGRZOIVEOZVCVFVHVDVCURUTVFVH
+      UCURUSVBUDZURUSUTVAUEZBCDEFGHJKLUFTUGVCUSVAVEHQZVGVIUHURUSVBUIURUSUTVAUJV
+      CBUKOZUTVLVCURVMVJBCEULUMVKDFHBJKUNTHAEIVEUOUPUQ $.
+  $}
+
+  ${
+    lmhmlsppreima.c $e |- C = ( Base ` T ) $.
+    lmhmlsppreima.k $e |- K = ( LSpan ` S ) $.
+    lmhmlsppreima.l $e |- L = ( LSpan ` T ) $.
+    $( The span of the preimage of a set under a module homomorphism is
+       contained in the preimage of the span of the set.  Compare ~
+       ghmmrcpreima .  Ported from theorem "Submodule.span__preimage__le" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Span.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmhmlsppreima $p |- ( ( F e. ( S LMHom T ) /\ Y C_ C ) -> ( K ` ( `' F
+        " Y ) ) C_ ( `' F " ( L ` Y ) ) ) $=
+      ( clmhm wcel wss clmod cfv cima clss syl eqid syl2anc lmhmlmod1 lmhmlmod2
+      co wa ccnv simpl simpr lspcl lmhmpreima lspssid imass2 lspssp syl3anc ) D
+      BCKUCLZGAMZUDZBNLZDUEZGFOZPZBQOZLZURGPZUTMZVCEOUTMUPUNUQUNUOUFZBCDUARUPUN
+      USCQOZLZVBVEUPCNLZUOVGUPUNVHVEBCDUBRZUNUOUGZVFGFACHVFSZJUHTBCUSDVAVFVASZV
+      KUITUPGUSMZVDUPVHUOVMVIVJGFACHJUJTGUSURUKRVAVCUTEBVLIULUM $.
+  $}
+
+  ${
+    $d m F $.
+    $d m P $.
+    $d m U $.
+    $d m S $.
+    $d m T $.
+    $d m V $.
+    $d m K $.
+    $d m Y $.
+    lmhmlspimass.v $e |- V = ( Base ` S ) $.
+    lmhmlspimass.k $e |- K = ( LSpan ` S ) $.
+    lmhmlspimass.y $e |- Y = ( LSubSp ` T ) $.
+    $( The image of the span of a set under a module homomorphism is
+       contained in a subspace iff the image of every vector of the set lies in
+       the subspace.  Ported from theorem "Submodule.map__span__le" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Span.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmhmlspimass $p |- ( ( F e. ( S LMHom T ) /\ U C_ V /\ P e. Y ) -> ( (
+        F " ( K ` U ) ) C_ P <-> A. m e. U ( F ` m ) e. P ) ) $=
+      ( wcel wss cfv cima eqid syl2anc wb syl clmhm co clspn cv wral wceq simp1
+      w3a simp2 lmhmlsp sseq1d clmod cbs lmhmlmod2 simp3 crn imassrn lmhmf frnd
+      wf sstrid lspssb syl3anc wfun cdm ffund fdmd sseqtrrd funimass4 3bitrd )
+      FBCUAUBMZDHNZAIMZUHZFDGOPZANFDPZCUCOZOZANZVPANZEUDFOAMEDUEZVNVOVRAVNVKVLV
+      OVRUFVKVLVMUGZVKVLVMUIZBCDFGVQHJKVQQZUJRUKVNCULMZVMVPCUMOZNVSVTSVNVKWEWBB
+      CFUNTVKVLVMUOVNVPFUPWFFDUQVNHWFFVNVKHWFFUTWBHWFBCFJWFQZURTZUSVAIVPAVQWFCW
+      GLWDVBVCVNFVDDFVEZNVTWASVNHWFFWHVFVNDHWIWCVNHWFFWHVGVHEDAFVIRVJ $.
+  $}
+
+  ${
+    lsmlsp.v $e |- V = ( Base ` W ) $.
+    lsmlsp.s $e |- S = ( LSubSp ` W ) $.
+    lsmlsp.n $e |- N = ( LSpan ` W ) $.
+    lsmlsp.p $e |- .(+) = ( LSSum ` W ) $.
+    $( The sum of a subspace and the span of a set is the span of their
+       union.  Compare ~ lsmsp2 .  Ported from theorem "Submodule.sup__span" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmlsp $p |- ( ( W e. LMod /\ U e. S /\ T C_ V ) -> ( U .(+) ( N ` T )
+        ) = ( N ` ( U u. T ) ) ) $=
+      ( clmod wcel wss w3a cfv co cun wceq simp1 simp2 lspid syl2anc oveq1d syl
+      lssss simp3 lsmsp2 syl3anc eqtr3d ) GLMZDBMZCFNZOZDEPZCEPZAQZDUPAQDCREPZU
+      NUODUPAUNUKULUODSUKULUMTZUKULUMUAZBDEGIJUBUCUDUNUKDFNZUMUQURSUSUNULVAUTBD
+      FGHIUFUEUKULUMUGADCEFGHJKUHUIUJ $.
+  $}
+
+  ${
+    lsmlsp2.v $e |- V = ( Base ` W ) $.
+    lsmlsp2.s $e |- S = ( LSubSp ` W ) $.
+    lsmlsp2.n $e |- N = ( LSpan ` W ) $.
+    lsmlsp2.p $e |- .(+) = ( LSSum ` W ) $.
+    $( The sum of the span of a set and a subspace is the span of their
+       union.  Compare ~ lsmlsp .  Ported from theorem "Submodule.span__sup" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmlsp2 $p |- ( ( W e. LMod /\ U e. S /\ T C_ V ) -> ( ( N ` T ) .(+) U
+        ) = ( N ` ( T u. U ) ) ) $=
+      ( clmod wcel wss w3a cfv co cun wceq simp1 simp2 lspid oveq2d simp3 lssss
+      syl2anc syl lsmsp2 syl3anc eqtr3d ) GLMZDBMZCFNZOZCEPZDEPZAQZUODAQCDREPZU
+      NUPDUOAUNUKULUPDSUKULUMTZUKULUMUAZBDEGIJUBUFUCUNUKUMDFNZUQURSUSUKULUMUDUN
+      ULVAUTBDFGHIUEUGACDEFGHJKUHUIUJ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y A $.
+    $d x y V $.
+    $d x y .x. $.
+    $d x y ph $.
+    $d x y W $.
+    $d x y K $.
+    $d x y F $.
+    $d x y .0. $.
+    lvecvsf1.v $e |- V = ( Base ` W ) $.
+    lvecvsf1.t $e |- .x. = ( .s ` W ) $.
+    lvecvsf1.f $e |- F = ( Scalar ` W ) $.
+    lvecvsf1.k $e |- K = ( Base ` F ) $.
+    lvecvsf1.o $e |- .0. = ( 0g ` F ) $.
+    lvecvsf1.w $e |- ( ph -> W e. LVec ) $.
+    lvecvsf1.a $e |- ( ph -> A e. K ) $.
+    lvecvsf1.n $e |- ( ph -> A =/= .0. ) $.
+    $( Multiplication of vectors by a nonzero scalar is injective.  Function
+       form of ~ lvecvscan .  Ported from theorem "smul__right__injective" in
+       Lean's Mathlib (Mathlib.Algebra.Module.Torsion.Free).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lvecvsf1 $p |- ( ph -> ( x e. V |-> ( A .x. x ) ) : V -1-1-> V ) $=
+      ( vy wcel adantr cv co wral wceq wi wa wf1 clmod lveclmodd simpr lmodvscl
+      syl3anc ralrimiva clvec simprl simprr wne lvecvscan biimpd ralrimivva jca
+      cmpt eqid oveq2 f1mpt sylibr ) ACBUAZDUBZGSZBGUCZVHCRUAZDUBZUDZVGVKUDZUEZ
+      RGUCBGUCZUFGGBGVHVBZUGAVJVPAVIBGAVGGSZUFHUHSZCFSZVRVIAVSVRAHOUITAVTVRPTAV
+      RUJCDEFGHVGJLKMUKULUMAVOBRGGAVRVKGSZUFZUFZVMVNWCCDEFGHVGVKIJKLMNAHUNSWBOT
+      AVTWBPTAVRWAUOAVRWAUPACIUQWBQTURUSUTVABRGGVHVLVQVQVCVGVKCDVDVEVF $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y X $.
+    $d x y V $.
+    $d x y .x. $.
+    $d x y ph $.
+    $d x y W $.
+    $d x y K $.
+    $d x y F $.
+    $d x y .0. $.
+    lvecvsf1b.v $e |- V = ( Base ` W ) $.
+    lvecvsf1b.t $e |- .x. = ( .s ` W ) $.
+    lvecvsf1b.f $e |- F = ( Scalar ` W ) $.
+    lvecvsf1b.k $e |- K = ( Base ` F ) $.
+    lvecvsf1b.o $e |- .0. = ( 0g ` W ) $.
+    lvecvsf1b.w $e |- ( ph -> W e. LVec ) $.
+    lvecvsf1b.xv $e |- ( ph -> X e. V ) $.
+    lvecvsf1b.n $e |- ( ph -> X =/= .0. ) $.
+    $( Multiplication of a nonzero vector by scalars is injective.  Function
+       form of ~ lvecvscan2 .  Ported from theorem "smul__left__injective" in
+       Lean's Mathlib (Mathlib.Algebra.Module.Torsion.Free).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lvecvsf1b $p |- ( ph -> ( x e. K |-> ( x .x. X ) ) : K -1-1-> V ) $=
+      ( vy wcel adantr cv co wral wceq wi wa wf1 clmod lveclmodd simpr lmodvscl
+      cmpt syl3anc ralrimiva simprl simprr wne lvecvscan2 biimpd ralrimivva jca
+      clvec eqid oveq1 f1mpt sylibr ) ABUAZHCUBZFSZBEUCZVHRUAZHCUBZUDZVGVKUDZUE
+      ZREUCBEUCZUFEFBEVHULZUGAVJVPAVIBEAVGESZUFGUHSZVRHFSZVIAVSVRAGOUITAVRUJAVT
+      VRPTVGCDEFGHJLKMUKUMUNAVOBREEAVRVKESZUFZUFZVMVNWCVGVKCDEFGHIJKLMNAGVBSWBO
+      TAVRWAUOAVRWAUPAVTWBPTAHIUQWBQTURUSUTVABREFVHVLVQVQVCVGVKHCVDVEVF $.
+  $}
+
+  ${
+    lbsne0.v $e |- V = ( Base ` W ) $.
+    lbsne0.z $e |- .0. = ( 0g ` W ) $.
+    lbsne0.j $e |- J = ( LBasis ` W ) $.
+    $( A basis of a nonzero module is not empty.  Ported from theorem
+       "Module.Basis.index__nonempty" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Basis.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lbsne0 $p |- ( ( W e. LMod /\ B e. J /\ V =/= { .0. } ) -> B =/= (/) )
+        $=
+      ( clmod wcel csn wne c0 wa wceq clspn cfv fveq2 simpr syl eqid lbssp lsp0
+      simpl eqeq12d biimpd syl5 necon3d imp 3impa ) DIJZABJZCEKZLZAMLZUKULNZUNU
+      OUPAMCUMAMOADPQZQZMUQQZOZUPCUMOZAMUQRUPUTVAUPURCUSUMUPULURCOUKULSABUQCDFH
+      UQUAZUBTUPUKUSUMOUKULUDUQDEGVBUCTUEUFUGUHUIUJ $.
+  $}
+
+  ${
     lspsnvs.v $e |- V = ( Base ` W ) $.
     lspsnvs.f $e |- F = ( Scalar ` W ) $.
     lspsnvs.t $e |- .x. = ( .s ` W ) $.

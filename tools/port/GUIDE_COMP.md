@@ -59,10 +59,10 @@ In the text above one backtick is written doubled; in set.mm it is single.
   module for repeated step patterns, and prove small lemmas first. Build
   often: put finished theorems first in `ALL` and add one at a time.
 - Bound variables need `dvlines`. The verifiers report a missing `$d`.
-- `STOP` for `finish.sh`: the label of the first `$p` after your insertion
-  point in your snapshot. Find it with
-  `awk '/<anchor> \$[ap]/{f=1} f && / \$p /{print $1; exit}' base.mm` after
-  skipping the anchor itself.
+- `STOP` for `finish.sh`: the label of the first real `$p` after your
+  insertion point in your snapshot. The coordinator gives it to you. Do not
+  take a label that only appears inside a comment (`anything` in the guides
+  section is one); the first `$p` after the whole part is `conventions`.
 - `MARKUP` takes one label pattern. If your labels share no prefix, run
   `finish.sh` once per pattern or use a pattern such as `*` that covers them
   (slow but fine).

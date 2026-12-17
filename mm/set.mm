@@ -415590,6 +415590,151 @@ $)
   $}
 
   ${
+    $d x y K $.
+    $d x y S $.
+    recmpmax.1 $e |- K = ( topGen ` ran (,) ) $.
+    $( A nonempty compact set of reals has a greatest element.  Compare ~
+       evth .  Ported from theorem "IsCompact.exists__isGreatest" in Lean's
+       Mathlib (Mathlib.Topology.Order.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    recmpmax $p |- ( ( S C_ RR /\ S =/= (/) /\ ( K |`t S ) e. Comp ) -> E.
+        x e. S A. y e. S y <_ x ) $=
+      ( cr c0 wne co wcel cv cid cres cfv cle wral wrex wceq syl mpbid wss ccmp
+      crest w3a wbr cuni eqid simp3 ccn resabs1 ctopon cioo crn retopon eqeltri
+      simp1 ctg a1i idcn toponuni ax-mp cnrest syl2anc eqeltrrd simp2 resttopon
+      neeq1d eqcomd raleqdv rexeqbidv wa fvresi adantl adantr ralbidva rexbidva
+      evth breq12d ) CFUAZCGHZDCUCIZUBJZUDZBKZLCMZNZAKZWENZOUEZBCPZACQZWDWGOUEZ
+      BCPZACQWCWIBWAUFZPZAWNQWKWCABWEWADWNWNUGEVSVTWBUHWCLFMZCMZWEWADUIIZWCVSWQ
+      WERVSVTWBUPZLCFUJSWCWPDDUIIJZVSWQWRJWCDFUKNZJZWTXBWCDULUMUQNXAEUNUOZURZDF
+      USSWSCWPDDFXBFDUFRXCFDUTVAVBVCVDWCVTWNGHVSVTWBVEWCCWNGWCWACUKNJZCWNRWCXBV
+      SXEXDWSCDFVFVCCWAUTSZVGTVQWCWOWJAWNCWCCWNXFVHZWCWIBWNCXGVIVJTWCWJWMACWCWG
+      CJZVKZWIWLBCXIWDCJZVKWFWDWHWGOXJWFWDRXICWDVLVMXIWHWGRZXJXHXKWCCWGVLVMVNVR
+      VOVPT $.
+  $}
+
+  ${
+    $d x y K $.
+    $d x y S $.
+    recmpmin.1 $e |- K = ( topGen ` ran (,) ) $.
+    $( A nonempty compact set of reals has a least element.  Compare ~ evth2
+       .  Ported from theorem "IsCompact.exists__isLeast" in Lean's Mathlib
+       (Mathlib.Topology.Order.Compact).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    recmpmin $p |- ( ( S C_ RR /\ S =/= (/) /\ ( K |`t S ) e. Comp ) -> E.
+        x e. S A. y e. S x <_ y ) $=
+      ( cr c0 wne co wcel cv cid cres cfv cle wral wrex wceq syl mpbid wss ccmp
+      crest w3a wbr cuni eqid simp3 ccn resabs1 ctopon cioo crn retopon eqeltri
+      simp1 ctg a1i idcn toponuni ax-mp cnrest syl2anc eqeltrrd simp2 resttopon
+      neeq1d eqcomd raleqdv rexeqbidv wa fvresi adantl adantr ralbidva rexbidva
+      evth2 breq12d ) CFUAZCGHZDCUCIZUBJZUDZAKZLCMZNZBKZWENZOUEZBCPZACQZWDWGOUE
+      ZBCPZACQWCWIBWAUFZPZAWNQWKWCABWEWADWNWNUGEVSVTWBUHWCLFMZCMZWEWADUIIZWCVSW
+      QWERVSVTWBUPZLCFUJSWCWPDDUIIJZVSWQWRJWCDFUKNZJZWTXBWCDULUMUQNXAEUNUOZURZD
+      FUSSWSCWPDDFXBFDUFRXCFDUTVAVBVCVDWCVTWNGHVSVTWBVEWCCWNGWCWACUKNJZCWNRWCXB
+      VSXEXDWSCDFVFVCCWAUTSZVGTVQWCWOWJAWNCWCCWNXFVHZWCWIBWNCXGVIVJTWCWJWMACWCW
+      DCJZVKZWIWLBCXIWGCJZVKWFWDWHWGOXIWFWDRZXJXHXKWCCWDVLVMVNXJWHWGRXICWGVLVMV
+      RVOVPT $.
+  $}
+
+  ${
+    $d x y K $.
+    $d x y S $.
+    recmpbnd.1 $e |- K = ( topGen ` ran (,) ) $.
+    $( A compact set of reals is bounded above.  Compare ~ bndth .  Ported
+       from theorem "IsCompact.bddAbove" in Lean's Mathlib
+       (Mathlib.Topology.Order.Compact).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    recmpbnd $p |- ( ( S C_ RR /\ ( K |`t S ) e. Comp ) -> E. x e. RR A. y
+        e. S y <_ x ) $=
+      ( cr co wcel wa cv cid cres cfv cle wbr wral wrex cuni wceq syl wss crest
+      ccmp eqid simpr ccn simpl resabs1 ctopon cioo crn ctg retopon eqeltri a1i
+      idcn toponuni ax-mp cnrest syl2anc bndth resttopon eqcomd raleqdv rexbidv
+      eqeltrrd mpbid fvresi adantl breq1d ralbidva ) CFUAZDCUBGZUCHZIZBJZKCLZMZ
+      AJZNOZBCPZAFQZVPVSNOZBCPZAFQVOVTBVMRZPZAFQWBVOABVQVMDWEWEUDEVLVNUEVOKFLZC
+      LZVQVMDUFGZVOVLWHVQSVLVNUGZKCFUHTVOWGDDUFGHZVLWHWIHVODFUIMZHZWKWMVODUJUKU
+      LMWLEUMUNZUOZDFUPTWJCWGDDFWMFDRSWNFDUQURUSUTVFVAVOWFWAAFVOVTBWECVOCWEVOVM
+      CUIMHZCWESVOWMVLWPWOWJCDFVBUTCVMUQTVCVDVEVGVOWAWDAFVOVTWCBCVOVPCHZIVRVPVS
+      NWQVRVPSVOCVPVHVIVJVKVEVG $.
+  $}
+
+  ${
+    $d x y K $.
+    $d x y S $.
+    recmpbnd2.1 $e |- K = ( topGen ` ran (,) ) $.
+    $( A compact set of reals is bounded below.  Compare ~ recmpmin .
+       Ported from theorem "IsCompact.bddBelow" in Lean's Mathlib
+       (Mathlib.Topology.Order.Compact).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    recmpbnd2 $p |- ( ( S C_ RR /\ ( K |`t S ) e. Comp ) -> E. x e. RR A. y
+        e. S x <_ y ) $=
+      ( cr wss crest co ccmp wcel cv cle wbr wral wrex c0 wceq wi cc0 0re raleq
+      wa ral0 mpbiri breq1 ralbidv rspcev sylancr a1i wne recmpmin simp1 ssrexv
+      w3a syl mpd 3com23 3expa ex pm2.61dne ) CFGZDCHIJKZUCZALZBLZMNZBCOZAFPZCQ
+      CQRZVISVDVJTFKTVFMNZBCOZVIUAVJVLVKBQOVKBUDVKBCQUBUEVHVLATFVETRVGVKBCVETVF
+      MUFUGUHUIUJVDCQUKZVIVBVCVMVIVBVMVCVIVBVMVCUOZVHACPZVIABCDEULVNVBVOVISVBVM
+      VCUMVHACFUNUPUQURUSUTVA $.
+  $}
+
+  ${
+    $d x y z K $.
+    $d x y z S $.
+    recmpsup.1 $e |- K = ( topGen ` ran (,) ) $.
+    $( The supremum of a nonempty compact set of reals belongs to the set.
+       Compare ~ recmpmax .  Ported from theorem "IsCompact.sSup__mem" in
+       Lean's Mathlib (Mathlib.Topology.Order.Compact).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    recmpsup $p |- ( ( S C_ RR /\ S =/= (/) /\ ( K |`t S ) e. Comp ) -> sup
+        ( S , RR , < ) e. S ) $=
+      ( vy vx vz cr wss c0 wne wcel cv cle wbr clt wa sseldd simpr adantr mpd
+      crest ccmp w3a wral wrex csup recmpmax wor ltso a1i simp1 ad2antrr simplr
+      co wn wi breq1 rspcv syl wb lenlt syl2anc mpbid supmax eqeltrd rexlimdva
+      ex ) AGHZAIJZBAUAUNUBKZUCZDLZELZMNZDAUDZEAUEAGOUFZAKZEDABCUGVKVOVQEAVKVMA
+      KZPZVOVQVSVOPZVPVMAVTFGAVMOGOUHVTUIUJVTAGVMVKVHVRVOVHVIVJUKULZVKVRVOUMZQZ
+      WBVTFLZAKZPZWDVMMNZVMWDONUOZWFVOWGVTVOWEVSVORSWFWEVOWGUPVTWERZVNWGDWDAVLW
+      DVMMUQURUSTWFWDGKVMGKZWGWHUTWFAGWDVTVHWEWASWIQVTWJWEWCSWDVMVAVBVCVDWBVEVG
+      VFT $.
+  $}
+
+  ${
+    $d x y z K $.
+    $d x y z S $.
+    recmpinf.1 $e |- K = ( topGen ` ran (,) ) $.
+    $( The infimum of a nonempty compact set of reals belongs to the set.
+       Compare ~ recmpmin .  Ported from theorem "IsCompact.sInf__mem" in
+       Lean's Mathlib (Mathlib.Topology.Order.Compact).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    recmpinf $p |- ( ( S C_ RR /\ S =/= (/) /\ ( K |`t S ) e. Comp ) -> inf
+        ( S , RR , < ) e. S ) $=
+      ( vx vy vz cr wss c0 wne wcel cv cle wbr clt wa sseldd simpr adantr mpd
+      crest ccmp w3a wral wrex cinf recmpmin wor ltso a1i simp1 ad2antrr simplr
+      co wn wi breq2 rspcv syl wb lenlt syl2anc mpbid infmin eqeltrd rexlimdva
+      ex ) AGHZAIJZBAUAUNUBKZUCZDLZELZMNZEAUDZDAUEAGOUFZAKZDEABCUGVKVOVQDAVKVLA
+      KZPZVOVQVSVOPZVPVLAVTFGAVLOGOUHVTUIUJVTAGVLVKVHVRVOVHVIVJUKULZVKVRVOUMZQZ
+      WBVTFLZAKZPZVLWDMNZWDVLONUOZWFVOWGVTVOWEVSVORSWFWEVOWGUPVTWERZVNWGEWDAVMW
+      DVLMUQURUSTWFVLGKZWDGKWGWHUTVTWJWEWCSWFAGWDVTVHWEWASWIQVLWDVAVBVCVDWBVEVG
+      VFT $.
+  $}
+
+  ${
     $d d k m r u w x y z D $.  $d d k w x y z J $.  $d d k m r u w x y z U $.
     $d r w x F $.  $d d k m r w x y z ph $.  $d d k m r u w x y z X $.
     $d x K $.

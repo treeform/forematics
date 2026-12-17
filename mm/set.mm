@@ -448369,6 +448369,104 @@ $)
   $}
 
   ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    dvmptrelog.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptrelog.a $e |- ( ( ph /\ x e. X ) -> A e. RR+ ) $.
+    dvmptrelog.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptrelog.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    $( Function-builder for derivative, chain rule for the natural logarithm
+       of a positive function: the derivative of ` ( log o. f ) ` is ` f `` / f
+       ` .  Mathlib allows any nonzero value of the function, because its real
+       logarithm is even.  Ported from theorem "deriv.log" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Log.Deriv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptrelog $p |- ( ph -> ( S _D ( x e. X |-> ( log ` A ) ) ) = ( x e. X
+        |-> ( B / A ) ) ) $=
+      ( vy clog cmpt cdv co c1 cdiv cr crp cfv cmul cv cc cpr reelprrecn a1i wa
+      wcel simpr relogcld recnd rpreccld rpcnd cres cc0 csn cdif wf1o wf logf1o
+      crn f1of mp1i wss rpcndif0 ssriv feqresmpt oveq2d wceq eqtr3d fveq2 oveq2
+      dvrelog dvmptco dvmptcl rpne0d divrec2d eqcomd mpteq2dva eqtrd ) AEBGCMUA
+      ZNOPBGQCRPZDUBPZNBGDCRPZNABLCDLUCZMUAZQWFRPZESWBWCFUDGTHSSUDUEUIAUFUGIJAW
+      FTUIZUHZWGWJWFAWIUJZUKULWJWHWJWFWKUMUNKASMTUOZOPZSLTWGNZOPLTWHNZAWLWNSOAL
+      UDUPUQURZMVBZTMWPWQMUSWPWQMUTAVAWPWQMVCVDTWPVEALTWPWFVFVGUGVHVIWMWOVJALVN
+      UGVKWFCMVLWFCQRVMVOABGWDWEABUCGUIUHZWEWDWRDCABCDEFGHWRCIUNZJKVPWSWRCIVQVR
+      VSVTWA $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    dvmptsqrt.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptsqrt.a $e |- ( ( ph /\ x e. X ) -> A e. RR+ ) $.
+    dvmptsqrt.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptsqrt.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    $( Function-builder for derivative, chain rule for the square root of a
+       positive function.  Mathlib allows any nonzero value of the function.
+       Ported from theorem "deriv__sqrt" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Sqrt).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmptsqrt $p |- ( ph -> ( S _D ( x e. X |-> ( sqrt ` A ) ) ) = ( x e. X
+        |-> ( B / ( 2 x. ( sqrt ` A ) ) ) ) ) $=
+      ( vy cmpt co c2 cmul cdiv cr crp wcel csqrt cfv cdv c1 cpr reelprrecn a1i
+      cv cc wa simpr rpsqrtcld rpcnd rpmulcld rpreccld wceq dvsqrt fveq2 oveq2d
+      2rp dvmptco dvmptcl rpne0d divrec2d eqcomd mpteq2dva eqtrd ) AEBGCUAUBZMU
+      CNBGUDOVHPNZQNZDPNZMBGDVIQNZMABLCDLUHZUAUBZUDOVNPNZQNZERVHVJFUIGSHRRUIUET
+      AUFUGIJAVMSTZUJZVNVRVMAVQUKULZUMVRVPVRVOVROVNOSTZVRUTUGVSUNUOUMKRLSVNMUCN
+      LSVPMUPALUQUGVMCUAURZVMCUPZVOVIUDQWBVNVHOPWAUSUSVAABGVKVLABUHGTUJZVLVKWCD
+      VIABCDEFGHWCCIUMJKVBWCVIWCOVHVTWCUTUGWCCIULUNZUMWCVIWDVCVDVEVFVG $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x y C $.
+    dvmptcxp.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptcxp.a $e |- ( ( ph /\ x e. X ) -> A e. RR+ ) $.
+    dvmptcxp.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptcxp.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    dvmptcxp.c $e |- ( ph -> C e. CC ) $.
+    $( Function-builder for derivative, chain rule for a constant complex
+       power of a positive function.  Mathlib has a real exponent and allows a
+       nonzero base.  Ported from theorem "deriv__rpow__const" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Pow.Deriv).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptcxp $p |- ( ph -> ( S _D ( x e. X |-> ( A ^c C ) ) ) = ( x e. X
+        |-> ( ( B x. C ) x. ( A ^c ( C - 1 ) ) ) ) ) $=
+      ( vy ccxp co cmpt cmul cr crp cdv c1 cmin cv cc cpr wcel reelprrecn simpr
+      a1i rpcnd adantr cxpcld 1cnd subcld mulcld wceq dvcxp1 syl oveq2d dvmptco
+      wa oveq1 dvmptcl mul32d mulcomd oveq1d eqtrd mpteq2dva ) AFBHCEOPZQUAPBHE
+      CEUBUCPZOPZRPZDRPZQBHDERPZVLRPZQABNCDNUDZEOPZEVQVKOPZRPZFSVJVMGUEHTISSUEU
+      FUGAUHUJJKAVQTUGZVBZVQEWBVQAWAUIUKZAEUEUGZWAMULZUMWBEVSWEWBVQVKWCWBEUBWEW
+      BUNUOUMUPLAWDSNTVRQUAPNTVTQUQMNEURUSVQCEOVCVQCUQVSVLERVQCVKOVCUTVAABHVNVP
+      ABUDHUGZVBZVNEDRPZVLRPVPWGEVLDAWDWFMULZWGCVKWGCJUKZWGEUBWIWGUNUOUMABCDFGH
+      IWJKLVDZVEWGWHVOVLRWGEDWIWKVFVGVHVIVH $.
+  $}
+
+  ${
     $d x y u v D $.  $d x y u v J $.  $d x y u K $.
     cxpcn.d $e |- D = ( CC \ ( -oo (,] 0 ) ) $.
     cxpcn.j $e |- J = ( TopOpen ` CCfld ) $.

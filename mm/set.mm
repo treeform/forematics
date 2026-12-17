@@ -241316,6 +241316,195 @@ $)
   $}
 
   ${
+    xpcsect.t $e |- T = ( C Xc. D ) $.
+    xpcsect.x $e |- X = ( Base ` C ) $.
+    xpcsect.y $e |- Y = ( Base ` D ) $.
+    xpcsect.c $e |- ( ph -> C e. Cat ) $.
+    xpcsect.d $e |- ( ph -> D e. Cat ) $.
+    xpcsect.m $e |- ( ph -> M e. X ) $.
+    xpcsect.n $e |- ( ph -> N e. Y ) $.
+    xpcsect.p $e |- ( ph -> P e. X ) $.
+    xpcsect.q $e |- ( ph -> Q e. Y ) $.
+    xpcsect.s $e |- S = ( Sect ` T ) $.
+    xpcsect.a $e |- A = ( Sect ` C ) $.
+    xpcsect.b $e |- B = ( Sect ` D ) $.
+    $( A morphism of a product category is a section of another one iff each
+       component is a section of the corresponding component.  Used for
+       CategoryTheory.isIso__prod__iff and CategoryTheory.Iso.prod in
+       Mathlib.CategoryTheory.Products.Basic; see ~ xpciso .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpcsect $p |- ( ph -> ( <. F , G >. ( <. M , N >. S <. P , Q >. ) <. K
+        , L >. <-> ( F ( M A P ) K /\ G ( N B Q ) L ) ) ) $=
+      ( cop co wbr chom cfv wcel wa cco ccid wceq w3a cbs xpccat opelxpd xpcbas
+      eqid cxp eleqtrdi issect xpchom2 eleq2d opelxp bitrdi bitrd df-3an adantr
+      3anbi12d simprll simprlr simprrl simprrr ccat xpcid eqeq12d ovex pm5.32da
+      xpcco2 opth anbi12d an6 bitr4d ) AJKUJZLMUJZNOUJZFGUJZHUKULZJNFDUMUNZUKZU
+      OZKOGEUMUNZUKZUOZUPZLFNWPUKZUOZMGOWSUKZUOZUPZUPZLJNFUJNDUQUNZUKZUKZNDURUN
+      ZUNZUSZMKOGUJOEUQUNZUKZUKZOEURUNZUNZUSZUPZUPZJLNFBUKULZKMOGCUKULZUPZAWOXH
+      WLWKWMWNUJWMIUQUNZUKUKZWMIURUNZUNZUSZUPZYBAWOXBXGYJUTZYKAWOWKWMWNIUMUNZUK
+      ZUOZWLWNWMYMUKZUOZYJUTYLAIVAUNZIHYFYHWKWLYMWMWNYRVEYMVEZYFVEZYHVEZUGADEIR
+      UAUBVBAWMPQVFZYRANOPQUCUDVCDEIPQRSTVDZVGAWNUUBYRAFGPQUEUFVCUUCVGVHAYOXBYQ
+      XGYJAYOWKWQWTVFZUOXBAYNUUDWKADEFGIWPWSYMNOPQRSTWPVEZWSVEZUCUDUEUFYSVIVJJK
+      WQWTVKVLAYQWLXCXEVFZUOXGAYPUUGWLADENOIWPWSYMFGPQRSTUUEUUFUEUFUCUDYSVIVJLM
+      XCXEVKVLVPVMXBXGYJVNVLAXHYJYAAXHUPZYJXKXQUJZXMXSUJZUSYAUUHYGUUIYIUUJUUHDE
+      FGNOXOIXIJKWPWSLMNOYFPQRSTUUEUUFANPUOXHUCVOZAOQUOXHUDVOZAFPUOXHUEVOAGQUOX
+      HUFVOXIVEZXOVEZYTUUKUULAWRXAXGVQAWRXAXGVRAXBXDXFVSAXBXDXFVTWFUUHDENOIYHXL
+      XRPQRADWAUOXHUAVOAEWAUOXHUBVOSTXLVEZXRVEZUUAUUKUULWBWCXKXQXMXSLJXJWDMKXPW
+      DWGVLWEVMAYEXBXGYAUTZYBAYEWRXDXNUTZXAXFXTUTZUPUUQAYCUURYDUUSAPDBXIXLJLWPN
+      FSUUEUUMUUOUHUAUCUEVHAQECXOXRKMWSOGTUUFUUNUUPUIUBUDUFVHWHWRXDXNXAXFXTWIVL
+      XBXGYAVNVLWJ $.
+  $}
+
+  ${
+    xpcinv.t $e |- T = ( C Xc. D ) $.
+    xpcinv.x $e |- X = ( Base ` C ) $.
+    xpcinv.y $e |- Y = ( Base ` D ) $.
+    xpcinv.c $e |- ( ph -> C e. Cat ) $.
+    xpcinv.d $e |- ( ph -> D e. Cat ) $.
+    xpcinv.m $e |- ( ph -> M e. X ) $.
+    xpcinv.n $e |- ( ph -> N e. Y ) $.
+    xpcinv.p $e |- ( ph -> P e. X ) $.
+    xpcinv.q $e |- ( ph -> Q e. Y ) $.
+    xpcinv.i $e |- I = ( Inv ` T ) $.
+    xpcinv.u $e |- U = ( Inv ` C ) $.
+    xpcinv.v $e |- V = ( Inv ` D ) $.
+    $( A morphism of a product category is inverse to another one iff each
+       component is inverse to the corresponding component.  This is
+       CategoryTheory.Iso.prod in Mathlib.CategoryTheory.Products.Basic, a
+       construction, together with its converse.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpcinv $p |- ( ph -> ( <. F , G >. ( <. M , N >. I <. P , Q >. ) <. K ,
+        L >. <-> ( F ( M U P ) K /\ G ( N V Q ) L ) ) ) $=
+      ( cop co wbr csect cfv wa cbs eqid xpccat opelxpd xpcbas eleqtrdi xpcsect
+      cxp isinv anbi12d bitrd an4 bitrdi bitr4d ) AHIUJZKLUJZMNUJZDEUJZJUKULZHK
+      MDBUMUNZUKULZKHDMVOUKULZUOZILNECUMUNZUKULZLIENVSUKULZUOZUOZHKMDGUKULZILNE
+      OUKULZUOAVNVPVTUOZVQWAUOZUOZWCAVNVJVKVLVMFUMUNZUKULZVKVJVMVLWIUKULZUOWHAF
+      UPUNZFWIVJVKJVLVMWLUQUGABCFRUAUBURAVLPQVCZWLAMNPQUCUDUSBCFPQRSTUTZVAAVMWM
+      WLADEPQUEUFUSWNVAWIUQZVDAWJWFWKWGAVOVSBCDEWIFHIKLMNPQRSTUAUBUCUDUEUFWOVOU
+      QZVSUQZVBAVOVSBCMNWIFKLHIDEPQRSTUAUBUEUFUCUDWOWPWQVBVEVFVPVTVQWAVGVHAWDVR
+      WEWBAPBVOHKGMDSUHUAUCUEWPVDAQCVSILONETUIUBUDUFWQVDVEVI $.
+  $}
+
+  ${
+    xpciso.t $e |- T = ( C Xc. D ) $.
+    xpciso.x $e |- X = ( Base ` C ) $.
+    xpciso.y $e |- Y = ( Base ` D ) $.
+    xpciso.c $e |- ( ph -> C e. Cat ) $.
+    xpciso.d $e |- ( ph -> D e. Cat ) $.
+    xpciso.m $e |- ( ph -> M e. X ) $.
+    xpciso.n $e |- ( ph -> N e. Y ) $.
+    xpciso.p $e |- ( ph -> P e. X ) $.
+    xpciso.q $e |- ( ph -> Q e. Y ) $.
+    xpciso.i $e |- I = ( Iso ` T ) $.
+    xpciso.u $e |- U = ( Iso ` C ) $.
+    xpciso.v $e |- V = ( Iso ` D ) $.
+    $( A morphism of a product category is an isomorphism iff both of its
+       components are isomorphisms.  Ported from theorem
+       "CategoryTheory.isIso__prod__iff" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Products.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpciso $p |- ( ph -> ( <. F , G >. e. ( <. M , N >. I <. P , Q >. ) <->
+        ( F e. ( M U P ) /\ G e. ( N V Q ) ) ) ) $=
+      ( cop wcel cinv cfv c1st eqid ccat adantr wbr c2nd cbs xpccat cxp opelxpd
+      co wa xpcbas eleqtrdi simpr invisoinvr chom wceq isohom ffvelcdmd xpchom2
+      sseldd eleqtrd 1st2nd2 syl breqtrd xpcinv mpbid simpld inviso1 simprd jca
+      invf simprl simprr mpbird impbida ) AHIUHZKLUHZDEUHZJVBZUIZHKDGVBUIZILEMV
+      BUIZVCZAWMVCZWNWOWQNBHWIWJWKFUJUKZVBZUKZULUKZGBUJUKZKDQXBUMZABUNUIZWMSUOZ
+      AKNUIZWMUAUOZADNUIZWMUCUOZUFWQHXAKDXBVBZUPZIWTUQUKZLECUJUKZVBZUPZWQWIXAXL
+      UHZWSUPXKXOVCWQWIWTXPWSWQFURUKZFWIJWRWJWKXQUMZUEWRUMZAFUNUIZWMABCFPSTUSZU
+      OZAWJXQUIZWMAWJNOUTZXQAKLNOUAUBVABCFNOPQRVDZVEZUOZAWKXQUIZWMAWKYDXQADENOU
+      CUDVAYEVEZUOZAWMVFZVGWQWTDKBVHUKZVBZELCVHUKZVBZUTZUIWTXPVIWQWTWKWJFVHUKZV
+      BZYPWQWKWJJVBZYRWTWQXQFYQJWKWJXRYQUMZUEYBYJYGVJWQWLYSWIWSWQXQFJWRWJWKXRXS
+      YBYGYJUEWDYKVKVMWQBCKLFYLYNYQDENOPQRYLUMYNUMXIAEOUIZWMUDUOZXGALOUIZWMUBUO
+      ZYTVLVNWTYMYOVOVPVQWQBCDEFXBHIWRXAXLKLXMNOPQRXEACUNUIZWMTUOZXGUUDXIUUBXSX
+      CXMUMZVRVSZVTWAWQOCIXLMXMLERUUGUUFUUDUUBUGWQXKXOUUHWBWAWCAWPVCZXQFWIHXJUK
+      ZIXNUKZUHZJWRWJWKXRXSAXTWPYAUOAYCWPYFUOAYHWPYIUOUEUUIWIUULWSUPHUUJXJUPZIU
+      UKXNUPZVCUUIUUMUUNUUINBHGXBKDQUFXCAXDWPSUOZAXFWPUAUOZAXHWPUCUOZAWNWOWEVGU
+      UIOCIMXMLERUGUUGAUUEWPTUOZAUUCWPUBUOZAUUAWPUDUOZAWNWOWFVGWCUUIBCDEFXBHIWR
+      UUJUUKKLXMNOPQRUUOUURUUPUUSUUQUUTXSXCUUGVRWGWAWH $.
+  $}
+
+  ${
+    xpcfac.t $e |- T = ( C Xc. D ) $.
+    xpcfac.x $e |- X = ( Base ` C ) $.
+    xpcfac.y $e |- Y = ( Base ` D ) $.
+    xpcfac.c $e |- ( ph -> C e. Cat ) $.
+    xpcfac.d $e |- ( ph -> D e. Cat ) $.
+    xpcfac.m $e |- ( ph -> M e. X ) $.
+    xpcfac.n $e |- ( ph -> N e. Y ) $.
+    xpcfac.p $e |- ( ph -> P e. X ) $.
+    xpcfac.q $e |- ( ph -> Q e. Y ) $.
+    xpcfac.h $e |- H = ( Hom ` C ) $.
+    xpcfac.j $e |- J = ( Hom ` D ) $.
+    xpcfac.o $e |- O = ( comp ` T ) $.
+    xpcfac.i $e |- I = ( Id ` C ) $.
+    xpcfac.e $e |- E = ( Id ` D ) $.
+    xpcfac.f $e |- ( ph -> F e. ( M H P ) ) $.
+    xpcfac.g $e |- ( ph -> G e. ( N J Q ) ) $.
+    $( Any morphism of a product category factors as a morphism whose left
+       component is an identity followed by a morphism whose right component is
+       an identity.  Ported from theorem "CategoryTheory.Prod.fac" in Lean's
+       Mathlib (Mathlib.CategoryTheory.Products.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpcfac $p |- ( ph -> <. F , G >. = ( <. F , ( E ` Q ) >. ( <. <. M , N
+        >. , <. M , Q >. >. O <. P , Q >. ) <. ( I ` M ) , G >. ) ) $=
+      ( cfv cop co cco eqid catidcl xpcco2 catrid catlid opeq12d eqtrd eqcomd )
+      AHEGUNZUOMKUNZIUOMNUOMEUOUODEUOOUPUPZHIUOZAVHHVGMMUODBUQUNZUPUPZVFINEUOEC
+      UQUNZUPUPZUOVIABCMEDEVLFVJVGIJLHVFMNOPQRSTUGUHUCUDUCUFVJURZVLURZUIUEUFAPB
+      KJMSUGUJUAUCUSUMULAQCGLETUHUKUBUFUSUTAVKHVMIAPBVJKHJMDSUGUJUAUCVNUEULVAAQ
+      CVLGILNETUHUKUBUDVOUFUMVBVCVDVE $.
+  $}
+
+  ${
+    xpcfac2.t $e |- T = ( C Xc. D ) $.
+    xpcfac2.x $e |- X = ( Base ` C ) $.
+    xpcfac2.y $e |- Y = ( Base ` D ) $.
+    xpcfac2.c $e |- ( ph -> C e. Cat ) $.
+    xpcfac2.d $e |- ( ph -> D e. Cat ) $.
+    xpcfac2.m $e |- ( ph -> M e. X ) $.
+    xpcfac2.n $e |- ( ph -> N e. Y ) $.
+    xpcfac2.p $e |- ( ph -> P e. X ) $.
+    xpcfac2.q $e |- ( ph -> Q e. Y ) $.
+    xpcfac2.h $e |- H = ( Hom ` C ) $.
+    xpcfac2.j $e |- J = ( Hom ` D ) $.
+    xpcfac2.o $e |- O = ( comp ` T ) $.
+    xpcfac2.i $e |- I = ( Id ` C ) $.
+    xpcfac2.e $e |- E = ( Id ` D ) $.
+    xpcfac2.f $e |- ( ph -> F e. ( M H P ) ) $.
+    xpcfac2.g $e |- ( ph -> G e. ( N J Q ) ) $.
+    $( Any morphism of a product category factors as a morphism whose right
+       component is an identity followed by a morphism whose left component is
+       an identity.  Ported from theorem "CategoryTheory.Prod.fac'" in Lean's
+       Mathlib (Mathlib.CategoryTheory.Products.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpcfac2 $p |- ( ph -> <. F , G >. = ( <. ( I ` P ) , G >. ( <. <. M , N
+        >. , <. P , N >. >. O <. P , Q >. ) <. F , ( E ` N ) >. ) ) $=
+      ( cfv cop co cco eqid catidcl xpcco2 catlid catrid opeq12d eqtrd eqcomd )
+      ADKUNZIUOHNGUNZUOMNUODNUOUODEUOOUPUPZHIUOZAVHVFHMDUODBUQUNZUPUPZIVGNNUOEC
+      UQUNZUPUPZUOVIABCDNDEVLFVJHVGJLVFIMNOPQRSTUGUHUCUDUEUDVJURZVLURZUIUEUFULA
+      QCGLNTUHUKUBUDUSAPBKJDSUGUJUAUEUSUMUTAVKHVMIAPBVJKHJMDSUGUJUAUCVNUEULVAAQ
+      CVLGILNETUHUKUBUDVOUFUMVBVCVDVE $.
+  $}
+
+  ${
     $d b c d x y B $.  $d b c d x y C $.  $d b c d x y D $.  $d b c d x y H $.
     $d x y ph $.  $d x y R $.  $d x y S $.
     1stfval.t $e |- T = ( C Xc. D ) $.

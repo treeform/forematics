@@ -474911,6 +474911,212 @@ $)
   $}
 
   ${
+    $( The Legendre symbol of coprime integers is ` 1 ` or ` -u 1 ` .
+       Compare ~ lgscl1 and ~ lgsne0 .  Ported from theorem
+       "jacobiSym.eq__one__or__neg__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgspm1 $p |- ( ( A e. ZZ /\ N e. ZZ /\ ( A gcd N ) = 1 ) -> ( ( A /L N
+        ) = 1 \/ ( A /L N ) = -u 1 ) ) $=
+      ( cz wcel cgcd co c1 wceq w3a clgs cneg cc0 wn w3o wo simp3 simp1 syl2anc
+      wne wb simp2 lgsne0 mpbird neneqd ctp lgscl1 eltpi syl 3orel2 sylc orcomd
+      ) ACDZBCDZABEFGHZIZABJFZGKZHZUPGHZUOUPLHZMURUTUSNZURUSOUOUPLUOUPLSZUNULUM
+      UNPUOULUMVBUNTULUMUNQZULUMUNUAZABUBRUCUDUOUPUQLGUEDZVAUOULUMVEVCVDABUFRUP
+      UQLGUGUHURUTUSUIUJUK $.
+  $}
+
+  ${
+    $( The Legendre symbol of an integer not divisible by a prime is ` 1 `
+       or ` -u 1 ` .  Compare ~ lgspm1 .  Ported from theorem
+       "legendreSym.eq__one__or__neg__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsprmpm1 $p |- ( ( A e. ZZ /\ P e. Prime /\ -. P || A ) -> ( ( A /L P
+        ) = 1 \/ ( A /L P ) = -u 1 ) ) $=
+      ( cz wcel cprime cdvds wbr wn w3a cgcd co c1 wceq clgs cneg wo simp1 prmz
+      simp2 syl2anc syl gcdcom simp3 wb coprm mpbid eqtr3d lgspm1 syl3anc ) ACD
+      ZBEDZBAFGHZIZUJBCDZABJKZLMABNKZLMUPLOMPUJUKULQZUMUKUNUJUKULSZBRUAZUMBAJKZ
+      UOLUMUNUJUTUOMUSUQBAUBTUMULUTLMZUJUKULUCUMUKUJULVAUDURUQBAUETUFUGABUHUI
+      $.
+  $}
+
+  ${
+    $( The Legendre symbol of an integer not divisible by a prime is ` -u 1
+       ` if and only if it is not ` 1 ` .  Compare ~ lgsprmpm1 .  Ported from
+       theorem "legendreSym.eq__neg__one__iff__not__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsprmm1b $p |- ( ( A e. ZZ /\ P e. Prime /\ -. P || A ) -> ( ( A /L P
+        ) = -u 1 <-> ( A /L P ) =/= 1 ) ) $=
+      ( cz wcel cprime cdvds wbr wn w3a clgs co c1 cneg wceq wne neg1rr cc0 clt
+      wi neg1lt0 0lt1 0re 1re lttri mp2an ltneii neeq1 mpbiri a1i lgsprmpm1 ord
+      df-ne biimtrid impbid ) ACDBEDBAFGHIZABJKZLMZNZUPLOZURUSSUOURUSUQLOUQLPUQ
+      QRGQLRGUQLRGTUAUQQLPUBUCUDUEUFUPUQLUGUHUIUSUPLNZHUOURUPLULUOUTURABUJUKUMU
+      N $.
+  $}
+
+  ${
+    $( The square of the Legendre symbol of coprime integers is ` 1 ` .
+       Compare ~ lgssq , which squares the upper argument instead.  Ported from
+       theorem "jacobiSym.sq__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgssq1 $p |- ( ( A e. ZZ /\ N e. ZZ /\ ( A gcd N ) = 1 ) -> ( ( A /L N
+        ) ^ 2 ) = 1 ) $=
+      ( cz wcel cgcd co c1 wceq w3a clgs c2 cexp cabs simp1 simp2 lgscl syl2anc
+      cfv cr zred absresq syl simp3 wb lgsabs1 mpbird oveq1d eqtr3d sq1 eqtrdi
+      ) ACDZBCDZABEFGHZIZABJFZKLFZGKLFZGUNUOMRZKLFZUPUQUNUOSDUSUPHUNUOUNUKULUOC
+      DUKULUMNZUKULUMOZABPQTUOUAUBUNURGKLUNURGHZUMUKULUMUCUNUKULVBUMUDUTVAABUEQ
+      UFUGUHUIUJ $.
+  $}
+
+  ${
+    $( The Legendre symbol of zero over an integer greater than one is zero.
+       Compare ~ lgs0 .  Ported from theorem "jacobiSym.zero__left" in Lean's
+       Mathlib (Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    0lgs $p |- ( ( N e. ZZ /\ 1 < N ) -> ( 0 /L N ) = 0 ) $=
+      ( cz wcel c1 clt wbr wa cc0 clgs co wne wceq cgcd 1red simpr gtned neneqd
+      wn a1i mtbird cabs cfv simpl gcd0id syl zred 0red 0le1 ltled letrd absidd
+      cle eqtrd eqeq1d wb 0z lgsne0 syl2anc nne sylib ) ABCZDAEFZGZHAIJZHKZRVDH
+      LVCVEHAMJZDLZVCVGADLVCADVCDAVCNZVAVBOZPQVCVFADVCVFAUAUBZAVCVAVFVJLVAVBUCZ
+      AUDUEVCAVCAVKUFZVCHDAVCUGVHVLHDULFVCUHSVCDAVHVLVIUIUJUKUMUNTVCHBCZVAVEVGU
+      OVMVCUPSVKHAUQURTVDHUSUT $.
+  $}
+
+  ${
+    $( The Legendre symbol of zero over a prime is zero.  Compare ~ 0lgs .
+       Ported from theorem "legendreSym.at__zero" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    0lgsprm $p |- ( P e. Prime -> ( 0 /L P ) = 0 ) $=
+      ( cprime wcel cz c1 clt wbr cc0 clgs co wceq prmz prmgt1 0lgs syl2anc ) A
+      BCADCEAFGHAIJHKALAMANO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y N $.
+    $d x y K $.
+    $( The Legendre symbol of a power is the power of the Legendre symbol,
+       for a nonnegative lower argument.  The proof is by induction, see ~
+       nn0indd .  Compare ~ lgsdirnn0 .  Ported from theorem
+       "jacobiSym.pow__left" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsexpl $p |- ( ( A e. ZZ /\ N e. NN0 /\ K e. NN0 ) -> ( ( A ^ K ) /L N
+        ) = ( ( A /L N ) ^ K ) ) $=
+      ( vx cz wcel cn0 cexp co clgs wceq wa cc0 c1 id oveq2d oveq1d eqeq12d syl
+      cmul vy cv caddc simpl zcnd exp0d simpr nn0zd 1lgs eqtrd lgscl syl2anc cc
+      eqtr4d simpll simplr expp1d zexpcl lgsdirnn0 syl3anc 3eqtrd nn0indd 3impa
+      ) AEFZCGFZBGFABHIZCJIZACJIZBHIZKZVDVELZADUBZHIZCJIZVHVLHIZKAMHIZCJIZVHMHI
+      ZKAUAUBZHIZCJIZVHVSHIZKZAVSNUCIZHIZCJIZVHWDHIZKVJDUABVLMKZVNVQVOVRWHVMVPC
+      JWHVLMAHWHOZPQWHVLMVHHWIPRVLVSKZVNWAVOWBWJVMVTCJWJVLVSAHWJOZPQWJVLVSVHHWK
+      PRVLWDKZVNWFVOWGWLVMWECJWLVLWDAHWLOZPQWLVLWDVHHWMPRVLBKZVNVGVOVIWNVMVFCJW
+      NVLBAHWNOZPQWNVLBVHHWOPRVKVQNVRVKVQNCJIZNVKVPNCJVKAVKAVDVEUDZUEZUFQVKCEFZ
+      WPNKVKCVDVEUGZUHZCUISUJVKVHVKVHVKVDWSVHEFWQXAACUKULUEZUFUNVKVSGFZLZWCLZWF
+      WBVHTIZWGXEWFVTATIZCJIZWAVHTIZXFXEWEXGCJXEAVSXEVKAUMFVKXCWCUOZWRSVKXCWCUP
+      ZUQQXEVTEFZVDVEXHXIKXEVDXCXLXEVKVDXJWQSZXKAVSURULXMXEVKVEXJWTSVTACUSUTXEW
+      AWBVHTXDWCUGQVAXEVHVSXEVKVHUMFXJXBSXKUQUNVBVC $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y N $.
+    $d x y K $.
+    $( The Legendre symbol over a power is the power of the Legendre symbol,
+       for a nonzero lower argument.  The proof is by induction, see ~ nn0indd
+       .  Compare ~ lgsdi .  Ported from theorem "jacobiSym.pow__right" in
+       Lean's Mathlib (Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lgsexpr $p |- ( ( ( A e. ZZ /\ N e. ZZ /\ N =/= 0 ) /\ K e. NN0 ) -> (
+        A /L ( N ^ K ) ) = ( ( A /L N ) ^ K ) ) $=
+      ( vx vy cz wcel cc0 wne cv cexp co clgs wceq c1 oveq2d eqeq12d syl cmul
+      id w3a caddc simp2 zcnd exp0d simp1 lgs1 eqtrd lgscl syl2anc eqtr4d wa cc
+      cn0 simpll simplr expp1d zexpcl simp3 nn0zd expne0d lgsdi syl32anc oveq1d
+      simpr 3eqtrd nn0indd ) AFGZCFGZCHIZUAZACDJZKLZMLZACMLZVLKLZNACHKLZMLZVOHK
+      LZNACEJZKLZMLZVOVTKLZNZACVTOUBLZKLZMLZVOWEKLZNACBKLZMLZVOBKLZNDEBVLHNZVNV
+      RVPVSWLVMVQAMWLVLHCKWLTZPPWLVLHVOKWMPQVLVTNZVNWBVPWCWNVMWAAMWNVLVTCKWNTZP
+      PWNVLVTVOKWOPQVLWENZVNWGVPWHWPVMWFAMWPVLWECKWPTZPPWPVLWEVOKWQPQVLBNZVNWJV
+      PWKWRVMWIAMWRVLBCKWRTZPPWRVLBVOKWSPQVKVROVSVKVRAOMLZOVKVQOAMVKCVKCVHVIVJU
+      CZUDZUEPVKVHWTONVHVIVJUFZAUGRUHVKVOVKVOVKVHVIVOFGXCXAACUIUJUDZUEUKVKVTUNG
+      ZULZWDULZWGWCVOSLZWHXGWGAWACSLZMLZWBVOSLZXHXGWFXIAMXGCVTXGVKCUMGVKXEWDUOZ
+      XBRZVKXEWDUPZUQPXGVHWAFGZVIWAHIVJXJXKNXGVKVHXLXCRXGVIXEXOXGVKVIXLXARZXNCV
+      TURUJXPXGCVTXMXGVKVJXLVHVIVJUSRZXGVTXNUTVAXQAWACVBVCXGWBWCVOSXFWDVEVDVFXG
+      VOVTXGVKVOUMGXLXDRXNUQUKVG $.
+  $}
+
+  ${
+    $( If the Legendre symbol of ` A ` over an odd prime ` P ` is ` -u 1 `
+       and ` P ` divides ` ( ( X ^ 2 ) - ( A x. ( Y ^ 2 ) ) ) ` , then ` P `
+       divides both ` X ` and ` Y ` .  Mathlib also allows ` P = 2 ` .  Ported
+       from theorem "legendreSym.prime__dvd__of__eq__neg__one" in Lean's
+       Mathlib (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsm1dvds $p |- ( ( ( A e. ZZ /\ P e. ( Prime \ { 2 } ) /\ ( A /L P ) =
+        -u 1 ) /\ ( X e. ZZ /\ Y e. ZZ /\ P || ( ( X ^ 2 ) - ( A x. ( Y ^ 2 ) )
+        ) ) ) -> ( P || X /\ P || Y ) ) $=
+      ( cz wcel c2 clgs co c1 wceq cexp cmul cdvds wbr cc0 adantr syl syl3anc
+      wb cprime csn cdif cneg w3a cmin wa cle simpr1 simpl2 eldifi prmz syl2anc
+      wn lgscl zred sqge0d cn0 cn prmnn nnnn0d 2nn0 lgsexpl simpr3 zsqcl simpl1
+      a1i cmo simpr2 zmulcld moddvds mpbird wi oddn2prm jca lgsmodeq mpd eqtr3d
+      lgsdirprm eqtrd oveq2d simpl3 oveq1d 3eqtrd cgcd gcdcom simpr coprm mpbid
+      lgssq1 cc ax-1cn mulm1 ax-mp eqtrdi breqtrd clt neg1lt0 neg1rr 0re ltnlei
+      mpbi pm2.65da notnotrd 2nn prmdvdsexp dvdsmultr2 dvdssub2 syl31anc ) AEFZ
+      BUAGUBZUCFZABHIZJUDZKZUEZCEFZDEFZBCGLIZADGLIZMIZUFINOZUEZUGZBCNOZBDNOZYDB
+      XSNOZYEYDYGBYANOZYDBXTNOZYHYDYIYFYDYFYDYFUNZPXNUHOZYDYJUGZPCBHIZGLIZXNUHY
+      LYMYLYMYLXQBEFZYMEFYDXQYJXPXQXRYBUIZQYDYOYJYDBUAFZYOYDXLYQXJXLXOYCUJZBUAX
+      KUKRZBULRZQZCBUOUMUPUQYLYNXNJMIZXNYLYNXNDBHIGLIZMIZUUBYDYNUUDKYJYDYNXMXTB
+      HIZMIZXMUUCMIUUDYDYNYABHIZUUFYDXSBHIZYNUUGYDXQBURFZGURFZUUHYNKYPYDBYDYQBU
+      SFZYSBUTRZVAZUUJYDVBVGZCGBVCSYDXSBVHIYABVHIKZUUHUUGKZYDUUOYBXPXQXRYBVDZYD
+      UUKXSEFZYAEFZUUOYBTUULYDXQUURYPCVERZYDAXTXJXLXOYCVFZYDXRXTEFZXPXQXRYBVIZD
+      VERZVJZXSYABVKSVLYDUURUUSUUKGBNOUNZUGUUOUUPVMUUTUVEYDUUKUVFUULYDXLUVFYRBV
+      NRVOXSYABVPSVQVRYDXJUVBYQUUGUUFKUVAUVDYSAXTBVSSVTYDUUEUUCXMMYDXRUUIUUJUUE
+      UUCKUVCUUMUUNDGBVCSWAYDXMXNUUCMXJXLXOYCWBWCWDQYLUUCJXNMYLXRYODBWEIZJKUUCJ
+      KYDXRYJUVCQZUUAYLBDWEIZUVGJYLYOXRUVIUVGKUUAUVHBDWFUMYLYJUVIJKZYDYJWGYLYQX
+      RYJUVJTYDYQYJYSQUVHBDWHUMWIVRDBWJSWAVTJWKFUUBXNKWLJWMWNWOWPYKUNZYLXNPWQOU
+      VKWRXNPWSWTXAXBVGXCXDZYDYQXRGUSFZYIYFTYSUVCUVMYDXEVGZDBGXFSVLYDYOXJUVBYIY
+      HVMYTUVAUVDBAXTXGSVQYDYOUURUUSYBYGYHTYTUUTUVEUUQBXSYAXHXIVLYDYQXQUVMYGYET
+      YSYPUVNCBGXFSWIUVLVO $.
+  $}
+
+  ${
     $d a b x y B $.  $d a b h m y L $.  $d a b h m x y N $.  $d a b x y X $.
     $d h m y A $.  $d a b x y Z $.
     lgsdchr.g $e |- G = ( DChr ` N ) $.

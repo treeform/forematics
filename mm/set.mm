@@ -630176,6 +630176,4663 @@ $)
       UBUCLHTHDUCUBUACDTKSUACNOPQR $.
   $}
 
+  ${
+    $d d A $.
+    $d d B $.
+    $d d C $.
+    $d k u m w $.
+    $d k u m w A $.
+    $d k u m w B $.
+    $d k u m w C $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( If a term reduces to ` B ` and to a normal form ` C ` , then ` B `
+       reduces to ` C ` .  From ~ lbetacr and ~ rtrclndm .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lbetasnf $p |- ( ( ( A ( t* ` LBeta ) B /\ A ( t* ` LBeta ) C ) /\ -. C
+        e. dom LBeta ) -> B ( t* ` LBeta ) C ) $=
+      ( vd clbeta crtcl cfv wbr wa cdm wcel wn cn0 wrex simpl syl simpr cvv a1i
+      cv lbetacr syl2anc wrel w3a wceq lbetaex lbetarel 3jca rtrclndm rexlimdva
+      jca breqtrrd ex mpd ) ABEFGZHZACUOHZIZCEJKLZIZBDTZUOHZCVAUOHZIZDMNZBCUOHZ
+      UTUPUQVEUTURUPURUSOZUPUQOPUTURUQVGUPUQQPABCDUAUBUTVDVFDMUTVAMKZIZVDVFVIVD
+      IZBVACUOVJVDVBVIVDQZVBVCOPVJERKZEUCZIZVCUSUDCVAUEVJVNVCUSVJVLVMVLVJUFSVMV
+      JUGSUKVJVDVCVKVBVCQPVJUTUSVJVIUTVIVDOUTVHOPURUSQPUHCVAERUIPULUMUJUN $.
+  $}
+
+  ${
+    $d u v x y $.
+    $d u v x y A $.
+    $d u v x y B $.
+    $d u v x y K $.
+    $d k u m w $.
+    $d k u m w A $.
+    $d k u m w B $.
+    $d k u m w K $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( Iterated complete development is monotone for reduction:  if ` A `
+       reduces to ` B ` , then the ` K ` -th iterate of the complete
+       development of ` A ` reduces to that of ` B ` .  Proved by induction
+       from ~ lparscdmono .  This is set.mm infrastructure for lambda calculus,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcditermono $p |- ( ( A ( t* ` LBeta ) B /\ K e. NN0 ) -> ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) ` K ) ( t* `
+        LBeta ) ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { B
+        } ) ) ` K ) ) $=
+      ( vx vy crtcl cfv wbr cv clcdev cn0 cc0 wceq id fveq2d breq12d wcel syl
+      clbeta cvv cmpo csn cxp cseq c1 caddc lbetascl1 lcditer0 lbetascl2 mpbird
+      co clpar simpr lparsrtrcl breqi sylibr lparscdmono sylib simpl lcditersuc
+      wa nn0indd ) CDUAHIZJZFKZBAUBUBBKLIUCZMCUDUENUFZIZVGVHMDUDUENUFZIZVEJNVII
+      ZNVKIZVEJZGKZVIIZVPVKIZVEJZVPUGUHUMZVIIZVTVKIZVEJZEVIIZEVKIZVEJFGEVGNOZVJ
+      VMVLVNVEWFVGNVIWFPZQWFVGNVKWGQRVGVPOZVJVQVLVRVEWHVGVPVIWHPZQWHVGVPVKWIQRV
+      GVTOZVJWAVLWBVEWJVGVTVIWJPZQWJVGVTVKWKQRVGEOZVJWDVLWEVEWLVGEVIWLPZQWLVGEV
+      KWMQRVFVOVFVFPZVFVMCVNDVEVFCMSZVMCOVFVFWOWNCDUITABCUJTVFDMSZVNDOVFVFWPWNC
+      DUKTABDUJTRULVFVPMSZVCZVSVCZWCVQLIZVRLIZVEJZWSWTXAUNHIZJZXBWSVQVRXCJZXDWS
+      VSXEWRVSUOVQVRXCVEUPUQURVQVRUSTWTXAXCVEUPUQUTWSWAWTWBXAVEWSWQWAWTOWSWRWQW
+      RVSVAVFWQUOTZABCVPVBTWSWQWBXAOXFABDVPVBTRULVD $.
+  $}
+
+  ${
+    $d u v x y $.
+    $d u v x y A $.
+    $d u v x y K $.
+    $d k u m w $.
+    $d k u m w A $.
+    $d k u m w K $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( The ` ( K + 1 ) ` -th iterate of the complete development of ` A ` is
+       the ` K ` -th iterate for the complete development of ` A ` .  This is
+       set.mm infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lcditershift $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( seq 0 ( ( u e. _V ,
+        v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) ` ( K + 1 ) ) = ( seq 0
+        ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { ( LCd ` A ) } ) )
+        ` K ) ) $=
+      ( cn0 wcel cv c1 caddc co clcdev cfv cc0 wceq id oveq1d fveq2d lcditersuc
+      eqeq12d syl vx cvv cmpo csn cxp cseq 0nn0 a1i lcditer0 eqeq2d mpbid lcdcl
+      vy eqtr4d wa simpl simpr 1nn0 nn0addcld nn0indd ) CEFZUAGZHIJZBAUBUBBGKLU
+      CZECUDUEMUFZLZVBVDECKLZUDUEMUFZLZNMHIJZVELZMVHLZNUMGZHIJZVELZVMVHLZNZVNHI
+      JZVELZVNVHLZNDHIJZVELZDVHLZNUAUMDVBMNZVFVKVIVLWDVCVJVEWDVBMHIWDOZPQWDVBMV
+      HWEQSVBVMNZVFVOVIVPWFVCVNVEWFVBVMHIWFOZPQWFVBVMVHWGQSVBVNNZVFVSVIVTWHVCVR
+      VEWHVBVNHIWHOZPQWHVBVNVHWIQSVBDNZVFWBVIWCWJVCWAVEWJVBDHIWJOZPQWJVBDVHWKQS
+      VAVKVGVLVAVKMVELZKLZNZVKVGNVAMEFZWNWOVAUGUHABCMRTVAWMVGVKVAWLCKVAVAWLCNVA
+      OZABCUITQUJUKVAVGEFZVLVGNVAVAWQWPCULTABVGUITUNVAVMEFZUOZVQUOZVSVPKLZVTWTV
+      SVOKLZNZVSXANWTVNEFXCWTVMHWTWSWRWSVQUPVAWRUQTZHEFWTURUHUSABCVNRTWTXBXAVSW
+      TVOVPKWSVQUQQUJUKWTWRVTXANXDABVGVMRTUNUT $.
+  $}
+
+  ${
+    $d a b k n u x $.
+    $d a b k n u x T $.
+    $d k u m w $.
+    $d k u m w T $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( Every term ` T ` is closed from ` ( T + 1 ) ` on:  its free variables
+       have indices below ` T ` .  Proved by induction on terms with ~ ltermind
+       .  Here a term is closed from ` D ` on when substitution at any index at
+       least ` D ` leaves it unchanged.  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lclself $p |- ( T e. NN0 -> A. k e. NN0 A. u e. NN0 ( ( T + 1 ) <_ k ->
+        ( k ( LSub ` T ) u ) = T ) ) $=
+      ( c1 caddc co cle wbr clsub cfv wceq cn0 wral ralbidv wcel syl nn0red jca
+      wi wa vx vn va vb cv clvar clapp clabs oveq1d breq1d fveq2d oveqd eqeq12d
+      imbi12d clt lvarcl 1nn0 a1i nn0addcld lvarle ltp1d lelttrd lclvar syl3anc
+      id simpl simpr lappcl2 syl2anc lapplt1 ltled leadd1d mpbid lclmono lclapp
+      lapplt2 ex labscl labsgt lep1d letrd lclabs ltermind ) UAUEZDEFZCUEZGHZWF
+      AUEZWDIJZFZWDKZSZALMZCLMUBUEZUFJZDEFZWFGHZWFWHWOIJZFZWOKZSZALMZCLMZUCUEZD
+      EFZWFGHZWFWHXDIJZFZXDKZSZALMZCLMZUDUEZDEFZWFGHZWFWHXMIJZFZXMKZSZALMZCLMZX
+      DXMUGFZDEFZWFGHZWFWHYBIJZFZYBKZSZALMZCLMZXDUHJZDEFZWFGHZWFWHYKIJZFZYKKZSZ
+      ALMZCLMZBDEFZWFGHZWFWHBIJZFZBKZSZALMZCLMUABUBUCUDWDWOKZWMXBCLUUGWLXAALUUG
+      WGWQWKWTUUGWEWPWFGUUGWDWODEUUGVEZUIUJUUGWJWSWDWOUUGWIWRWFWHUUGWDWOIUUHUKU
+      LUUHUMUNNNWDXDKZWMXKCLUUIWLXJALUUIWGXFWKXIUUIWEXEWFGUUIWDXDDEUUIVEZUIUJUU
+      IWJXHWDXDUUIWIXGWFWHUUIWDXDIUUJUKULUUJUMUNNNWDXMKZWMXTCLUUKWLXSALUUKWGXOW
+      KXRUUKWEXNWFGUUKWDXMDEUUKVEZUIUJUUKWJXQWDXMUUKWIXPWFWHUUKWDXMIUULUKULUULU
+      MUNNNWDYBKZWMYICLUUMWLYHALUUMWGYDWKYGUUMWEYCWFGUUMWDYBDEUUMVEZUIUJUUMWJYF
+      WDYBUUMWIYEWFWHUUMWDYBIUUNUKULUUNUMUNNNWDYKKZWMYRCLUUOWLYQALUUOWGYMWKYPUU
+      OWEYLWFGUUOWDYKDEUUOVEZUIUJUUOWJYOWDYKUUOWIYNWFWHUUOWDYKIUUPUKULUUPUMUNNN
+      WDBKZWMUUFCLUUQWLUUEALUUQWGUUAWKUUDUUQWEYTWFGUUQWDBDEUUQVEZUIUJUUQWJUUCWD
+      BUUQWIUUBWFWHUUQWDBIUURUKULUURUMUNNNWNLOZUUSWPLOWNWPUOHXCUUSVEZUUSWODUUSU
+      USWOLOUUTWNUPPZDLOZUUSUQURUSZUUSWNWOWPUUSWNUUTQUUSWOUVAQZUUSWPUVCQUUSUUSW
+      NWOGHUUTWNUTPUUSWOUVDVAVBAWPCWNVCVDXDLOZXMLOZTZXLYATZYJUVGUVHTZUVGYDXISAL
+      MCLMZYDXRSALMCLMZTZTYJUVIUVGUVLUVIUVEUVFUVIUVGUVEUVGUVHVFZUVEUVFVFPZUVIUV
+      GUVFUVMUVEUVFVGPZRUVIUVJUVKUVIXELOZYCLOZTZXEYCGHZXLTZTUVJUVIUVRUVTUVIUVPU
+      VQUVIXDDUVNUVBUVIUQURZUSUVIYBDUVIUVEUVFYBLOUVNUVOXDXMVHVIZUWAUSZRUVIUVSXL
+      UVIXDYBGHUVSUVIXDYBUVIXDUVNQZUVIYBUWBQZUVIUVEUVFXDYBUOHUVNUVOXDXMVJVIVKUV
+      IXDYBDUWDUWEUVIDUWAQZVLVMUVIUVHXLUVGUVHVGZXLYAVFPRRAXEXDCYCVNPUVIXNLOZUVQ
+      TZXNYCGHZYATZTUVKUVIUWIUWKUVIUWHUVQUVIXMDUVOUWAUSUWCRUVIUWJYAUVIXMYBGHUWJ
+      UVIXMYBUVIXMUVOQZUWEUVIUVEUVFXMYBUOHUVNUVOXDXMVPVIVKUVIXMYBDUWLUWEUWFVLVM
+      UVIUVHYAUWGXLYAVGPRRAXNXMCYCVNPRRAXDXMYCCVOPVQUVEXLYSUVEXLTZUVEYLLOZTZYLD
+      EFZWFGHXISALMCLMZTYSUWMUWOUWQUWMUVEUWNUVEXLVFZUWMYKDUWMUVEYKLOUWRXDVRPZUV
+      BUWMUQURZUSZRUWMUVPUWPLOZTZXEUWPGHZXLTZTUWQUWMUXCUXEUWMUVPUXBUWMXDDUWRUWT
+      USZUWMYLDUXAUWTUSZRUWMUXDXLUWMXEYLUWPUWMXEUXFQUWMYLUXAQZUWMUWPUXGQUWMXDYK
+      GHXEYLGHUWMXDYKUWMXDUWRQZUWMYKUWSQZUWMUVEXDYKUOHUWRXDVSPVKUWMXDYKDUXIUXJU
+      WMDUWTQVLVMUWMYLUXHVTWAUVEXLVGRRAXEXDCUWPVNPRAXDYLCWBPVQWC $.
+  $}
+
+  ${
+    $d k u m w $.
+    $d k u m w D $.
+    $d k u m w T $.
+    $d k u m w U $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( Substituting a closed term for the variable 0 in a term closed from `
+       ( D + 1 ) ` on gives a term closed from ` D ` on, see ~ lsubsub .  Here
+       a term is closed from ` D ` on when substitution at any index at least `
+       D ` leaves it unchanged.  This is set.mm infrastructure for lambda
+       calculus, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lclsub0 $p |- ( ( ( T e. NN0 /\ U e. NN0 /\ D e. NN0 ) /\ ( A. k e. NN0
+        A. u e. NN0 ( ( D + 1 ) <_ k -> ( k ( LSub ` T ) u ) = T ) /\ A. k e.
+        NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` U ) u ) = U ) ) ) -> A. k e.
+        NN0 A. u e. NN0 ( D <_ k -> ( k ( LSub ` ( 0 ( LSub ` T ) U ) ) u ) = (
+        0 ( LSub ` T ) U ) ) ) $=
+      ( vm vw cn0 wcel c1 co cle wbr wceq wi wral cc0 wa eqeq1d syl caddc clsub
+      w3a cv cfv wtru breq2d oveq1d imbi12d oveq2d imbi2d cbvral2vw a1i anbi12d
+      wb id anbi2d mptru cllift simpl simp1 simp2 3jca 0nn0 jca nn0ge0d lsubsub
+      simpr simp3 nn0red leadd1d mpbid nn0addcld lliftcl syl2anc rspc2dv fveq2d
+      1nn0 mpd eqidd oveq123d eqcomd ex ralrimivva sylbi ) CHIZDHIZBHIZUCZBJUAK
+      ZEUDZLMZWKAUDZCUBUEZKZCNZOZAHPEHPZQWKLMZWKWMDUBUEZKZDNZOZAHPEHPZRZRZWIWJF
+      UDZLMZXGGUDZWNKZCNZOZGHPFHPZQXGLMZXGXIWTKZDNZOZGHPFHPZRZRZBWKLMZWKWMQDWNK
+      ZUBUEKZYBNZOZAHPEHPXFXTUOUFXEXSWIUFWRXMXDXRWRXMUOUFWQXLXHXGWMWNKZCNZOEAFG
+      HHWKXGNZWLXHWPYGYHWKXGWJLYHUPZUGYHWOYFCYHWKXGWMWNYIUHSUIWMXINZYGXKXHYJYFX
+      JCYJWMXIXGWNYJUPZUJSUKULUMXDXRUOUFXCXQXNXGWMWTKZDNZOEAFGHHYHWSXNXBYMYHWKX
+      GQLYIUGYHXAYLDYHWKXGWMWTYIUHSUIYJYMXPXNYJYLXODYJWMXIXGWTYKUJSUKULUMUNUQUR
+      XTYEEAHHXTWKHIZWMHIZRZRZYAYDYQYARZYBYCYRQXAWKJUAKZQWMUSUEUEZWNKZUBUEZKZYC
+      NZYBYCNYRWFWGYOUCZQHIZYNRZRZWSRUUDYRUUHWSYRUUEUUGYRWFWGYOYRWIWFYRXTWIYRYQ
+      XTYQYAUTZXTYPUTTZWIXSUTTZWFWGWHVATYRWIWGUUKWFWGWHVBTYRYPYOYRYQYPUUIXTYPVH
+      TZYNYOVHTZVCYRUUFYNUUFYRVDUMZYRYPYNUULYNYOUTTZVEVEYRWKUUOVFZVECDQWKWMVGTY
+      RUUCYBYCYRQQXADUUBWNYRUUACUBYRWJYSLMZUUACNZYRYAUUQYQYAVHYRBWKJYRBYRWIWHUU
+      KWFWGWHVITVJYRWKUUOVJYRJJHIYRVRUMZVJVKVLYRXLUUQUUROUUQYSXIWNKZCNZOFGYSYTH
+      HXGYSNZXHUUQXKUVAUVBXGYSWJLUVBUPZUGUVBXJUUTCUVBXGYSXIWNUVCUHSUIXIYTNZUVAU
+      URUUQUVDUUTUUACUVDXIYTYSWNUVDUPUJSUKYRXSXMYRXTXSUUJWIXSVHTZXMXRUTTYRWKJUU
+      OUUSVMYRYOUUFYTHIUUMUUNQWMVNVOVPVSVQYRQVTYRWSXBUUPYRXQXCWSWKXIWTKZDNZOFGW
+      KWMHHXGWKNZXNWSXPUVGUVHXGWKQLUVHUPZUGUVHXOUVFDUVHXGWKXIWTUVIUHSUIXIWMNZUV
+      GXBWSUVJUVFXADUVJXIWMWKWTUVJUPUJSUKYRXSXRUVEXMXRVHTUUOUUMVPVSWASVLWBWCWDW
+      E $.
+  $}
+
+  ${
+    $d i k m n p q s t u v w x y $.
+    $d i k m n p q s t u v w x y D $.
+    $d i k m n p q s t u v w x y F $.
+    $d k u m w $.
+    $d k u m w D $.
+    $d k u m w F $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( Lemma for ~ lamdefcl :  a term closed from ` D ` on that computes ` F
+       ` can be replaced by a closed one.  Proved by induction on ` D ` ,
+       substituting the numeral of zero for the variable 0, see ~ lclsub0 .
+       Here a term is closed from ` D ` on when substitution at any index at
+       least ` D ` leaves it unchanged.  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lamdefcllem $p |- ( ( F : NN0 --> NN0 /\ D e. NN0 ) -> A. t e. NN0 ( (
+        A. k e. NN0 A. u e. NN0 ( D <_ k -> ( k ( LSub ` t ) u ) = t ) /\ A. n
+        e. NN0 ( t LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( F ` n ) ) ) ->
+        E. s e. NN0 ( A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` s ) u )
+        = s ) /\ A. n e. NN0 ( s LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` (
+        F ` n ) ) ) ) ) $=
+      ( vw cn0 cfv co wceq wi wral clapp wa cc0 ralbidv syl wtru vx vy vm vp vi
+      vq vv wf cv cle wbr clsub clnum clbeta crtcl wrex c1 breq1d imbi1d anbi1d
+      caddc id wcel simpl simpr jca fveq2d eqeq12d imbi2d oveq1d anbi12d rspcev
+      oveqd ex ralrimiva wb oveq2d eqeq1d cbvralvw breq2d imbi12d bitrd breq12d
+      a1i rexbidv cbvrexvw anbi2d mptru 0nn0 lnumcl 3jca lclnum lclsub0 rspcdva
+      w3a sylib lbetassub lsubapp mpbid lnumsub syl3anc ffvelcdm syl2anc lsubcl
+      mpd sylbi nn0indd ) IIFUHZUAUIZDUIZUJUKZXJAUIZBUIZULJZKZXMLZMZAINZDINZXME
+      UIZUMJZOKZXTFJZUMJZUNUOJZUKZEINZPZQXJUJUKZXJXLGUIZULJZKZYJLZMZAINZDINZYJY
+      AOKZYDYEUKZEINZPZGIUPZMZBINYIXPMZAINZDINZYGPZUUAMZBINUBUIZXJUJUKZXPMZAINZ
+      DINZYGPZUUAMZBINZUUHUQVAKZXJUJUKZXPMZAINZDINZYGPZUUAMZBINZCXJUJUKZXPMZAIN
+      ZDINZYGPZUUAMZBINUAUBCXIQLZUUBUUGBIUVJYHUUFUUAUVJXSUUEYGUVJXRUUDDIUVJXQUU
+      CAIUVJXKYIXPUVJXIQXJUJUVJVBURUSRRUTUSRXIUUHLZUUBUUNBIUVKYHUUMUUAUVKXSUULY
+      GUVKXRUUKDIUVKXQUUJAIUVKXKUUIXPUVKXIUUHXJUJUVKVBURUSRRUTUSRXIUUPLZUUBUVBB
+      IUVLYHUVAUUAUVLXSUUTYGUVLXRUUSDIUVLXQUURAIUVLXKUUQXPUVLXIUUPXJUJUVLVBURUS
+      RRUTUSRXICLZUUBUVIBIUVMYHUVHUUAUVMXSUVGYGUVMXRUVFDIUVMXQUVEAIUVMXKUVDXPUV
+      MXICXJUJUVMVBURUSRRUTUSRXHUUGBIXHXMIVCZPZUUFUUAUVOUUFPZUVNUUFPUUAUVPUVNUU
+      FUVPUVOUVNUVOUUFVDXHUVNVESUVOUUFVEVFYTUUFGXMIYJXMLZYPUUEYSYGUVQYOUUDDIUVQ
+      YNUUCAIUVQYMXPYIUVQYLXOYJXMUVQYKXNXJXLUVQYJXMULUVQVBZVGVMUVRVHVIRRUVQYRYF
+      EIUVQYQYBYDYEUVQYJXMYAOUVRVJURRVKVLSVNVOXHUUHIVCZPZUUOPZUVTUUHUCUIZUJUKZU
+      WBHUIZUDUIZULJZKZUWELZMZHINZUCINZUWEUEUIZUMJZOKZUWLFJZUMJZYEUKZUEINZPZQUW
+      BUJUKZUWBUWDUFUIZULJZKZUXALZMZHINZUCINZUXAUWMOKZUWPYEUKZUEINZPZUFIUPZMZUD
+      INZPZUVCUWAUXOVPTUUOUXNUVTTUUOUWCUWBUWDXNKZXMLZMZHINZUCINZXMUWMOKZUWPYEUK
+      ZUEINZPZUXLMZBINZUXNTUUNUYEBITUUMUYDUUAUXLTUULUXTYGUYCTUULUUIXJUWDXNKZXML
+      ZMZHINZDINZUXTTUUKUYJDIUUKUYJVPTUUJUYIAHIXLUWDLZXPUYHUUIUYLXOUYGXMUYLXLUW
+      DXJXNUYLVBZVQVRVIVSWDRUYKUXTVPTUYJUXSDUCIXJUWBLZUYIUXRHIUYNUUIUWCUYHUXQUY
+      NXJUWBUUHUJUYNVBZVTZUYNUYGUXPXMUYNXJUWBUWDXNUYOVJVRWARVSWDWBYGUYCVPTYFUYB
+      EUEIXTUWLLZYBUYAYDUWPYEUYQYAUWMXMOUYQXTUWLUMUYQVBZVGZVQUYQYCUWOUMUYQXTUWL
+      FUYRVGVGZWCVSWDVKTUUAUWTUWBUWDYKKZYJLZMZHINZUCINZYJUWMOKZUWPYEUKZUEINZPZG
+      IUPZUXLTYTVUIGITYPVUEYSVUHTYPYIXJUWDYKKZYJLZMZHINZDINZVUETYOVUNDIYOVUNVPT
+      YNVUMAHIUYLYMVULYIUYLYLVUKYJUYLXLUWDXJYKUYMVQVRVIVSWDRVUOVUEVPTVUNVUDDUCI
+      UYNVUMVUCHIUYNYIUWTVULVUBUYNXJUWBQUJUYOVTUYNVUKVUAYJUYNXJUWBUWDYKUYOVJVRW
+      ARVSWDWBYSVUHVPTYRVUGEUEIUYQYQVUFYDUWPYEUYQYAUWMYJOUYSVQUYTWCVSWDVKWEVUJU
+      XLVPTVUIUXKGUFIYJUXALZVUEUXGVUHUXJVUPVUDUXFUCIVUPVUCUXEHIVUPVUBUXDUWTVUPV
+      UAUXCYJUXAVUPYKUXBUWBUWDVUPYJUXAULVUPVBZVGVMVUQVHVIRRVUPVUGUXIUEIVUPVUFUX
+      HUWPYEVUPYJUXAUWMOVUQVJURRVKWFWDWBWARUYFUXNVPTUYEUXMBUDIXMUWELZUYDUWSUXLV
+      URUXTUWKUYCUWRVURUXSUWJUCIVURUXRUWIHIVURUXQUWHUWCVURUXPUWGXMUWEVURXNUWFUW
+      BUWDVURXMUWEULVURVBZVGVMVUSVHVIRRVURUYBUWQUEIVURUYAUWNUWPYEVURXMUWEUWMOVU
+      SVJURRVKUSVSWDWBWGWHUXOUVBBIUXOUVNPZUVAUUAVUTUVAPZUXLUUAVVAUWCUWBUWDQQUMJ
+      ZXNKZULJZKZVVCLZMZHINZUCINZVVCUWMOKZUWPYEUKZUEINZPZUXLVVAVVIVVLVVAUUIXJXL
+      VVDKZVVCLZMZAINZDINZVVIVVAUVNVVBIVCZUVSWOZUUTYIXJXLVVBULJKVVBLMAINDINZPZP
+      VVRVVAVVTVWBVVAUVNVVSUVSVVAVUTUVNVUTUVAVDZUXOUVNVEZSZVVAQIVCZVVSVWFVVAWIW
+      DZQWJZSZVVAUVTUVSVVAUXOUVTVVAVUTUXOVWCUXOUVNVDZSZUVTUXNVDZSXHUVSVESWKVVAU
+      UTVWAVVAUVAUUTVUTUVAVEZUUTYGVDSVVAVWFVWAVWGAQDQWLSVFVFAUUHXMVVBDWMSVVRVVI
+      VPTVVRUUIXJUWDVVDKZVVCLZMZHINZDINZVVITVVQVWQDIVVQVWQVPTVVPVWPAHIUYLVVOVWO
+      UUIUYLVVNVWNVVCUYLXLUWDXJVVDUYMVQVRVIVSWDRVWRVVIVPTVWQVVHDUCIUYNVWPVVGHIU
+      YNUUIUWCVWOVVFUYPUYNVWNVVEVVCUYNXJUWBUWDVVDUYOVJVRWARVSWDWBWHWPVVAVVCUGUI
+      ZUMJZOKZVWSFJZUMJZYEUKZUGINZVVLVVAVXDUGIVVAVWSIVCZPZVVCQVVBVWTULJKZOKZQVV
+      BVXCULJKZYEUKZVXDVXGQVVBXMVWTOKZULJKZVXJYEUKZVXKVXGVXLVXCYEUKZVWFVVSPZPVX
+      NVXGVXOVXPVXGYFVXOEIVWSXTVWSLZYBVXLYDVXCYEVXQYAVWTXMOVXQXTVWSUMVXQVBZVGVQ
+      VXQYCVXBUMVXQXTVWSFVXRVGVGWCVXGUVAYGVXGVVAUVAVVAVXFVDZVWMSUUTYGVESVVAVXFV
+      EZWNVXGVWFVVSVWFVXGWIWDZVXGVWFVVSVYAVWHSZVFZVFVXLVXCVVBQWQSVXGVXMVXIVXJYE
+      VXGUVNVWTIVCZPZVXPPVXMVXILVXGVYEVXPVXGUVNVYDVXGVUTUVNVXGVVAVUTVXSVWCSZVWD
+      SVXGVXFVYDVXTVWSWJSVFVYCVFXMVWTVVBQWRSURWSVXGVXIVXAVXJVXCYEVXGVXHVWTVVCOV
+      XGVXFVWFVVSVXHVWTLVXTVYAVYBVVBQVWSWTXAVQVXGVXBIVCZVWFVVSVXJVXCLVXGXHVXFVY
+      GVXGUVTXHVXGUXOUVTVXGVUTUXOVYFVWJSVWLSXHUVSVDSVXTIIVWSFXBXCVYAVYBVVBQVXBW
+      TXAWCWSVOVXEVVLVPZVYHTVXDVVKUGUEIVWSUWLLZVXAVVJVXCUWPYEVYIVWTUWMVVCOVYIVW
+      SUWLUMVYIVBZVGVQVYIVXBUWOUMVYIVWSUWLFVYJVGVGWCVSWDWHWPVFVVAUXMVVMUXLMUDIV
+      VCUWEVVCLZUWSVVMUXLVYKUWKVVIUWRVVLVYKUWJVVHUCIVYKUWIVVGHIVYKUWHVVFUWCVYKU
+      WGVVEUWEVVCVYKUWFVVDUWBUWDVYKUWEVVCULVYKVBZVGVMVYLVHVIRRVYKUWQVVKUEIVYKUW
+      NVVJUWPYEVYKUWEVVCUWMOVYLVJURRVKUSVVAUXOUXNVWKUVTUXNVESVVAUVNVWFVVSVVCIVC
+      VWEVWGVWIXMVVBQXDXAWNXEUXLUUAVPTUXLYIXJXLUXBKZUXALZMZAINZDINZUXAYAOKZYDYE
+      UKZEINZPZUFIUPZUUATUXKWUAUFITUXGVYQUXJVYTTUXGUWTUWBXLUXBKZUXALZMZAINZUCIN
+      ZVYQTUXFWUFUCIUXFWUFVPTUXEWUEHAIUWDXLLZUXDWUDUWTWUHUXCWUCUXAWUHUWDXLUWBUX
+      BWUHVBVQVRVIVSWDRWUGVYQVPTWUFVYPUCDIUWBXJLZWUEVYOAIWUIUWTYIWUDVYNWUIUWBXJ
+      QUJWUIVBZVTWUIWUCVYMUXAWUIUWBXJXLUXBWUJVJVRWARVSWDWBUXJVYTVPTUXIVYSUEEIUW
+      LXTLZUXHVYRUWPYDYEWUKUWMYAUXAOWUKUWLXTUMWUKVBZVGVQWUKUWOYCUMWUKUWLXTFWULV
+      GVGWCVSWDVKWEWUBUUAVPTWUAYTUFGIUXAYJLZVYQYPVYTYSWUMVYPYODIWUMVYOYNAIWUMVY
+      NYMYIWUMVYMYLUXAYJWUMUXBYKXJXLWUMUXAYJULWUMVBZVGVMWUNVHVIRRWUMVYSYREIWUMV
+      YRYQYDYEWUMUXAYJYAOWUNVJURRVKWFWDWBWHWPVNVOXFXG $.
+  $}
+
+  ${
+    $d k n s t u v $.
+    $d k n s t u v F $.
+    $d k u m w $.
+    $d k u m w F $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( A total lambda definable function is computed by a closed term, see ~
+       lamdefred , ~ lclself and ~ lamdefcllem .  Here a term is closed from `
+       D ` on when substitution at any index at least ` D ` leaves it
+       unchanged.  This is set.mm infrastructure for lambda calculus, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lamdefcl $p |- ( ( F : NN0 --> NN0 /\ F e. LamDef ) -> E. t e. NN0 ( A.
+        k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` t ) u ) = t ) /\ A. n e.
+        NN0 ( t LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( F ` n ) ) ) ) $=
+      ( vv vs cn0 wcel wa cv cfv clapp co wbr wral clsub wceq wi ralbidv clbeta
+      wf clamdef clnum crtcl wrex cc0 cle simpl simpr lamdefred syl2anc wb wtru
+      id oveq1d breq1d cbvrexvw a1i mptru sylib c1 caddc syl lclself jca fveq2d
+      oveqd eqeq12d imbi2d anbi12d imbi1d 1nn0 nn0addcld lamdefcllem rspcdva ex
+      mpd rexlimdva ) HHEUBZEUCIZJZFKZDKZUDLZMNZWDELUDLZUAUELZOZDHPZFHUFZUGCKZU
+      HOZWLAKZBKZQLZNZWORZSZAHPZCHPZWOWEMNZWGWHOZDHPZJZBHUFZWBXDBHUFZWKWBVTWAXG
+      VTWAUIZVTWAUJBDEUKULXGWKUMZXIUNXDWJBFHWOWCRZXCWIDHXJXBWFWGWHXJWOWCWEMXJUO
+      ZUPUQTZURUSUTVAWBWJXFFHWBWCHIZJZWJXFXNWJJZWMWLWNGKZQLZNZXPRZSZAHPZCHPZXPW
+      EMNZWGWHOZDHPZJZGHUFZXFXOWCVBVCNZWLUHOZWLWNWCQLZNZWCRZSZAHPZCHPZWJJZYGXOY
+      OWJXOXMYOXOXNXMXNWJUIZWBXMUJVDZAWCCVEVDXNWJUJVFXOYIWRSZAHPZCHPZXDJZYGSZYP
+      YGSBHWCXJUUBYPYGXJUUAYOXDWJXJYTYNCHXJYSYMAHXJWRYLYIXJWQYKWOWCXJWPYJWLWNXJ
+      WOWCQXKVGVHXKVIVJTTXLVKVLXOVTYHHIUUCBHPXOWBVTXOXNWBYQWBXMUIVDXHVDXOWCVBYR
+      VBHIXOVMUSVNABYHCDEGVOULYRVPVRYGXFUMZUUDUNYFXEGBHXPWORZYBXAYEXDUUEYAWTCHU
+      UEXTWSAHUUEXSWRWMUUEXRWQXPWOUUEXQWPWLWNUUEXPWOQUUEUOZVGVHUUFVIVJTTUUEYDXC
+      DHUUEYCXBWGWHUUEXPWOWEMUUFUPUQTVKURUSUTVAVQVSVR $.
+  $}
+
+  ${
+    $d a b c k m p q t u w x y $.
+    $d a b c k m p q t u w x y A $.
+    $d a b c k m p q t u w x y B $.
+    $d a b c k m p q t u w x y K $.
+    $d a b c k m p q t u w x y U $.
+    $d k u m w $.
+    $d k u m w A $.
+    $d k u m w B $.
+    $d k u m w K $.
+    $d k u m w U $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( If a substitution leaves a term unchanged, it also leaves every one
+       step beta reduct unchanged.  Proved by rule induction with ~ lbetaind ;
+       the beta case uses ~ lsubsub .  This is set.mm infrastructure for lambda
+       calculus, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lbetasubinv $p |- ( ( A LBeta B /\ ( K e. NN0 /\ U e. NN0 ) /\ ( K (
+        LSub ` A ) U ) = A ) -> ( K ( LSub ` B ) U ) = B ) $=
+      ( vk vu cn0 wcel wa clsub cfv co wceq wi eqeq1d wral simpl simpr syl jca
+      vx vy vp vq vw vm vt clbeta wbr w3a simp3 cv id oveq1d oveq2d simp1 clabs
+      imbi12d clapp cc0 fveq2d oveqd eqeq12d ralbidv caddc cllift cle 3jca 0nn0
+      c1 nn0ge0 lsubsub labscl lsubapp lsubabs syl3anc eqeq2d mpbid eqtr3d 1nn0
+      a1i wb nn0addcld lliftcl syl2anc lsubcl lapp11 simpld labs11 eqidd simprd
+      oveq123d eqcomd ralrimivva cbvral2vw anbi2i lbetacl2 lbetacl1 rspc2dv mpd
+      ex sylbi anbi1i oveq12d lbetaind simp2 ) ABUHUIZDGHZCGHZIZDCAJKZLZAMZUJZX
+      MDCBJKZLZBMZXGXJXMUKXNEULZFULZXKLZAMZXRXSXOLZBMZNZXMXQNDXSXKLZAMZDXSXOLZB
+      MZNEFDCGGXRDMZYAYFYCYHYIXTYEAYIXRDXSXKYIUMZUNOYIYBYGBYIXRDXSXOYJUNOURXSCM
+      ZYFXMYHXQYKYEXLAYKXSCDXKYKUMZUOOYKYGXPBYKXSCDXOYLUOOURXNXGYDFGPZEGPZXGXJX
+      MUPXRXSUAULZJKZLZYOMZXRXSUBULZJKZLZYSMZNZFGPZEGPXRXSUCULZUQKZUDULZUSLZJKZ
+      LZUUHMZXRXSUTUUGUUEJKZLZJKZLZUUMMZNZFGPZEGPXRXSUULLZUUEMZXRXSUUGJKZLZUUGM
+      ZNZFGPZEGPZXRXSUUFJKZLZUUFMZXRXSUUGUQKZJKZLZUVJMZNZFGPZEGPZXRXSUUEUEULZUS
+      LZJKZLZUVRMZXRXSUUGUVQUSLZJKZLZUWBMZNZFGPZEGPZXRXSUVQUUEUSLZJKZLZUWIMZXRX
+      SUVQUUGUSLZJKZLZUWMMZNZFGPZEGPZYNUAUBABUCUDUEYOUUHMZYSUUMMZIZUUDUUREGUXBU
+      UCUUQFGUXBYRUUKUUBUUPUXBYQUUJYOUUHUXBYPUUIXRXSUXBYOUUHJUWTUXAQZVAVBUXCVCU
+      XBUUAUUOYSUUMUXBYTUUNXRXSUXBYSUUMJUWTUXARZVAVBUXDVCURVDVDYOUUEMZYSUUGMZIZ
+      UUDUVEEGUXGUUCUVDFGUXGYRUUTUUBUVCUXGYQUUSYOUUEUXGYPUULXRXSUXGYOUUEJUXEUXF
+      QZVAVBUXHVCUXGUUAUVBYSUUGUXGYTUVAXRXSUXGYSUUGJUXEUXFRZVAVBUXIVCURVDVDYOUU
+      FMZYSUVJMZIZUUDUVOEGUXLUUCUVNFGUXLYRUVIUUBUVMUXLYQUVHYOUUFUXLYPUVGXRXSUXL
+      YOUUFJUXJUXKQZVAVBUXMVCUXLUUAUVLYSUVJUXLYTUVKXRXSUXLYSUVJJUXJUXKRZVAVBUXN
+      VCURVDVDYOUVRMZYSUWBMZIZUUDUWGEGUXQUUCUWFFGUXQYRUWAUUBUWEUXQYQUVTYOUVRUXQ
+      YPUVSXRXSUXQYOUVRJUXOUXPQZVAVBUXRVCUXQUUAUWDYSUWBUXQYTUWCXRXSUXQYSUWBJUXO
+      UXPRZVAVBUXSVCURVDVDYOUWIMZYSUWMMZIZUUDUWREGUYBUUCUWQFGUYBYRUWLUUBUWPUYBY
+      QUWKYOUWIUYBYPUWJXRXSUYBYOUWIJUXTUYAQZVAVBUYCVCUYBUUAUWOYSUWMUYBYTUWNXRXS
+      UYBYSUWMJUXTUYARZVAVBUYDVCURVDVDYOAMZYSBMZIZUUDYMEGUYGUUCYDFGUYGYRYAUUBYC
+      UYGYQXTYOAUYGYPXKXRXSUYGYOAJUYEUYFQZVAVBUYHVCUYGUUAYBYSBUYGYTXOXRXSUYGYSB
+      JUYEUYFRZVAVBUYIVCURVDVDUUEGHZUUGGHZIZUUQEFGGUYLXRGHZXSGHZIZIZUUKUUPUYPUU
+      KIZUUMUUOUYQUTUVBXRVJVELZUTXSVFKKZUULLZJKZLZUUOMZUUMUUOMUYQUYJUYKUYNUJZUT
+      GHZUYMIZIZUTXRVGUIZIVUCUYQVUGVUHUYQVUDVUFUYQUYJUYKUYNUYQUYLUYJUYQUYPUYLUY
+      PUUKQZUYLUYOQSZUYJUYKQSZUYQUYLUYKVUJUYJUYKRSZUYQUYOUYNUYQUYPUYOVUIUYLUYOR
+      SZUYMUYNRZSZVHUYQVUEUYMVUEUYQVIWAZUYQUYOUYMVUMUYMUYNQZSZTTUYQUYMVUHVURXRV
+      KSTUUEUUGUTXRXSVLSUYQVUBUUMUUOUYQUTUTUVBUUGVUAUULUYQUYTUUEJUYQUYTUQKZUUFM
+      ZUYTUUEMZUYQVUTUVCUYQVUSUVBUSLZUUHMZVUTUVCIZUYQUUJVVBUUHUYQUUJUVHUVBUSLZM
+      ZUUJVVBMUYQUUFGHZUYKIZUYOIVVFUYQVVHUYOUYQVVGUYKUYQUYJVVGVUKUUEVMSVULTZUYQ
+      UYMUYNVURVUOTTUUFUUGXSXRVNSUYQVVEVVBUUJUYQUVHVUSUVBUSUYQUYJUYMUYNUVHVUSMZ
+      VUKVURVUOUUEXSXRVOZVPUNVQVRUYPUUKRVSUYQVUSGHZUVBGHZIZVVHIVVCVVDWBUYQVVNVV
+      HUYQVVLVVMUYQUYTGHZVVLUYQUYJUYRGHZUYSGHZVVOVUKUYQXRVJVURVJGHZUYQVTWAWCUYQ
+      UYNVUEVVQVUOVUPUTXSWDZWEUUEUYSUYRWFZVPZUYTVMSUYQUYKUYMUYNVVMVULVURVUOUUGX
+      SXRWFVPTVVITVUSUVBUUFUUGWGSVRZWHUYQVVOUYJVUTVVAWBZVWAVUKUYTUUEWIZWEVRVAUY
+      QUTWJUYQVUTUVCVWBWKWLOVRWMXAWNUUEUUGUHUIZUVFIZVWEUFULZUGULZUULLZUUEMZVWGV
+      WHUVALZUUGMZNZUGGPUFGPZIZUVPUVFVWNVWEUVDVWMVWGXSUULLZUUEMZVWGXSUVALZUUGMZ
+      NEFUFUGGGXRVWGMZUUTVWQUVCVWSVWTUUSVWPUUEVWTXRVWGXSUULVWTUMZUNOVWTUVBVWRUU
+      GVWTXRVWGXSUVAVXAUNOURXSVWHMZVWQVWJVWSVWLVXBVWPVWIUUEVXBXSVWHVWGUULVXBUMZ
+      UOOVXBVWRVWKUUGVXBXSVWHVWGUVAVXCUOOURWOWPZVWOUVNEFGGVWOUYOIZUVIUVMVXEUVII
+      ZUVLUYRUYSUVALZUQKZMZUVMVXFUYKUYMUYNVXIVXFVWEUYKVXFVWOVWEVXFVXEVWOVXEUVIQ
+      ZVWOUYOQSZVWEVWNQZSZUUEUUGWQZSVXFUYOUYMVXFVXEUYOVXJVWOUYORSZVUQSZVXFUYOUY
+      NVXOVUNSZUUGXSXRVOVPVXFVXHUVJUVLVXFVXGUUGUQVXFVVAVXGUUGMZVXFVUTVVAVXFUVHV
+      USUUFVXFUYJUYMUYNVVJVXFVWEUYJVXMUUEUUGWRZSZVXPVXQVVKVPVXEUVIRVSVXFVVOUYJV
+      WCVXFUYJVVPVVQVVOVXTVXFXRVJVXPVVRVXFVTWAWCZVXFUYNVUEVVQVXQVUEVXFVIWAVVSWE
+      ZVVTVPVXTVWDWEVRVXFVWMVVAVXRNUYRVWHUULLZUUEMZUYRVWHUVALZUUGMZNUFUGUYRUYSG
+      GVWGUYRMZVWJVYDVWLVYFVYGVWIVYCUUEVYGVWGUYRVWHUULVYGUMZUNOVYGVWKVYEUUGVYGV
+      WGUYRVWHUVAVYHUNOURVWHUYSMZVYDVVAVYFVXRVYIVYCUYTUUEVYIVWHUYSUYRUULVYIUMZU
+      OOVYIVYEVXGUUGVYIVWHUYSUYRUVAVYJUOOURVXFVWOVWNVXKVWEVWNRZSVYAVYBWSWTVAVQV
+      RXAWNXBVWFUVQGHZIZVWOVYLIZUWHVWFVWOVYLVXDXCZVYNUWFEFGGVYNUYOIZUWAUWEVYPUW
+      AIZUWDUVBXRXSUVQJKLZUSLZMZUWEVYQUYKVYLIZUYOIVYTVYQWUAUYOVYQUYKVYLVYQVWEUY
+      KVYQVWOVWEVYQVYNVWOVYQVYPVYNVYPUWAQZVYNUYOQZSZVWOVYLQZSZVXLSZVXNSVYQVYNVY
+      LWUDVWOVYLRZSZTVYQUYMUYNVYQUYOUYMVYQVYPUYOWUBVYNUYORZSZVUQSZVYQUYOUYNWUKV
+      UNSZTZTUUGUVQXSXRVNSVYQVYSUWBUWDVYQUVBUUGVYRUVQUSVYQUUTUVCVYQUUTVYRUVQMZV
+      YQUUSVYRUSLZUVRMZUUTWUOIZVYQUVTWUPUVRVYQUYJVYLIZUYOIUVTWUPMVYQWUSUYOVYQUY
+      JVYLVYQVWEUYJWUGVXSSZWUITZWUNTUUEUVQXSXRVNSVYPUWARVSVYQUUSGHZVYRGHZIZWUSI
+      WUQWURWBVYQWVDWUSVYQWVBWVCVYQUYJUYMUYNWVBWUTWULWUMUUEXSXRWFZVPVYQVYLUYMUY
+      NWVCWUIWULWUMUVQXSXRWFZVPTWVATUUSVYRUUEUVQWGSVRZWHVYQVWMUVDXRVWHUULLZUUEM
+      ZXRVWHUVALZUUGMZNZUFUGXRXSGGVWGXRMZVWJWVIVWLWVKWVMVWIWVHUUEWVMVWGXRVWHUUL
+      WVMUMZUNOWVMVWKWVJUUGWVMVWGXRVWHUVAWVNUNOURZVWHXSMZWVIUUTWVKUVCWVPWVHUUSU
+      UEWVPVWHXSXRUULWVPUMZUOOWVPWVJUVBUUGWVPVWHXSXRUVAWVQUOOURZVYQVWOVWNWUFVYK
+      SWULWUMWSWTVYQUUTWUOWVGWKXDVQVRXAWNXBVYMVYNUWSVYOVYNUWQEFGGVYPUWLUWPVYPUW
+      LIZUWOVYRUVBUSLZMZUWPWVSVYLUYKIZUYOIWWAWVSWWBUYOWVSVYLUYKWVSVYNVYLWVSVYPV
+      YNVYPUWLQZWUCSZWUHSZWVSVWEUYKWVSVWOVWEWVSVYNVWOWWDWUESZVXLSZVXNSTWVSUYMUY
+      NWVSUYOUYMWVSVYPUYOWWCWUJSZVUQSZWVSUYOUYNWWHVUNSZTZTUVQUUGXSXRVNSWVSWVTUW
+      MUWOWVSVYRUVQUVBUUGUSWVSWUOUUTWVSVYRUUSUSLZUWIMZWUOUUTIZWVSUWKWWLUWIWVSVY
+      LUYJIZUYOIUWKWWLMWVSWWOUYOWVSVYLUYJWWEWVSVWEUYJWWGVXSSZTZWWKTUVQUUEXSXRVN
+      SVYPUWLRVSWVSWVCWVBIZWWOIWWMWWNWBWVSWWRWWOWVSWVCWVBWVSVYLUYMUYNWVCWWEWWIW
+      WJWVFVPWVSUYJUYMUYNWVBWWPWWIWWJWVEVPTWWQTVYRUUSUVQUUEWGSVRZWHWVSUUTUVCWVS
+      WUOUUTWWSWKWVSVWMUVDWVLUFUGXRXSGGWVOWVRWVSVWOVWNWWFVYKSWWIWWJWSWTXDVQVRXA
+      WNXBXESXNXJXHXGXJXMXFZXHXIQSXNXJXIWWTXHXIRSWSWT $.
+  $}
+
+  ${
+    $d i j x $.
+    $d i j x A $.
+    $d i j x B $.
+    $d i j x K $.
+    $d i j x U $.
+    $d k u m w $.
+    $d k u m w A $.
+    $d k u m w B $.
+    $d k u m w K $.
+    $d k u m w U $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( If a substitution leaves a term unchanged, it also leaves every
+       reduct in several steps unchanged, see ~ lbetasubinv .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lbetassubinv $p |- ( ( A ( t* ` LBeta ) B /\ ( K e. NN0 /\ U e. NN0 )
+        /\ ( K ( LSub ` A ) U ) = A ) -> ( K ( LSub ` B ) U ) = B ) $=
+      ( clbeta cfv cn0 wcel wa clsub co wceq cv syl id fveq2d oveqd simpl simpr
+      eqeq12d vi vx crtcl wbr w3a simp1 wrel lbetarel lbetascl1 lbetascl2 simp3
+      vj a1i wi simp2 jca 3jca lbetasubinv ex rtrclind mpd ) ABEUCFUDZDGHZCGHZI
+      ZDCAJFZKZALZUEZVBDCBJFZKZBLZVBVEVHUFZDCUAMZJFZKZVNLDCUBMZJFZKZVQLZVHDCULM
+      ZJFZKZWALZVLVIUBEAUAULGGBEUGVIUHUMVIVBAGHVMABUINVIVBBGHVMABUJNVNALZVPVGVN
+      AWEVOVFDCWEVNAJWEOZPQWFTVNVQLZVPVSVNVQWGVOVRDCWGVNVQJWGOZPQWHTVNWALZVPWCV
+      NWAWIVOWBDCWIVNWAJWIOZPQWJTVQBLZVSVKVQBWKVRVJDCWKVQBJWKOZPQWLTVBVEVHUKVIW
+      AVQEUDZWDVTUNVIWMIZWDVTWNWDIZWMVEWDUEVTWOWMVEWDWOWNWMWNWDRZVIWMSNWOVCVDWO
+      VEVCWOVIVEWOWNVIWPVIWMRNVBVEVHUONZVCVDRNWOVEVDWQVCVDSNUPWNWDSUQWAVQCDURNU
+      SUSUTVA $.
+  $}
+
+  ${
+    $d k u m w $.
+    $d k u m w A $.
+    $d k u m w B $.
+    $d k u m w D $.
+    $d k u m w $.
+    $d k u m w A $.
+    $d k u m w B $.
+    $d k u m w D $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( A reduct of a term that is closed from ` D ` on is closed from ` D `
+       on, see ~ lbetassubinv .  Here a term is closed from ` D ` on when
+       substitution at any index at least ` D ` leaves it unchanged.  This is
+       set.mm infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lclbetas $p |- ( ( A ( t* ` LBeta ) B /\ A. k e. NN0 A. u e. NN0 ( D <_
+        k -> ( k ( LSub ` A ) u ) = A ) ) -> A. k e. NN0 A. u e. NN0 ( D <_ k
+        -> ( k ( LSub ` B ) u ) = B ) ) $=
+      ( vm vw cv cle co wceq wi cn0 wral wa id eqeq1d simpl syl simpr crtcl cfv
+      clbeta clsub wb wtru breq2d oveq1d imbi12d oveq2d imbi2d cbvral2vw anbi2d
+      wbr a1i mptru wcel w3a jca rspc2dv mpd 3jca lbetassubinv ralrimivva sylbi
+      ex ) BCUCUAUBUNZDEHZIUNZVHAHZBUDUBZJZBKZLZAMNEMNZOZVGDFHZIUNZVQGHZVKJZBKZ
+      LZGMNFMNZOZVIVHVJCUDUBJCKZLZAMNEMNVPWDUEUFVOWCVGVOWCUEUFVNWBVRVQVJVKJZBKZ
+      LEAFGMMVHVQKZVIVRVMWHWIVHVQDIWIPZUGWIVLWGBWIVHVQVJVKWJUHQUIVJVSKZWHWAVRWK
+      WGVTBWKVJVSVQVKWKPUJQUKULUOUMUPWDWFEAMMWDVHMUQZVJMUQZOZOZVIWEWOVIOZVGWNVM
+      URWEWPVGWNVMWPWDVGWPWOWDWOVIRZWDWNRSZVGWCRSWPWLWMWPWNWLWPWOWNWQWDWNTSZWLW
+      MRSZWPWNWMWSWLWMTSZUSWPVIVMWOVITWPWBVNVIVHVSVKJZBKZLFGVHVJMMVQVHKZVRVIWAX
+      CXDVQVHDIXDPZUGXDVTXBBXDVQVHVSVKXEUHQUIVSVJKZXCVMVIXFXBVLBXFVSVJVHVKXFPUJ
+      QUKWPWDWCWRVGWCTSWTXAUTVAVBBCVJVHVCSVFVDVE $.
+  $}
+
+  ${
+    $d k u m w $.
+    $d k u m w A $.
+    $d k u m w D $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( The complete development of a term that is closed from ` D ` on is
+       closed from ` D ` on, see ~ lbetascd and ~ lclbetas .  Here a term is
+       closed from ` D ` on when substitution at any index at least ` D `
+       leaves it unchanged.  This is set.mm infrastructure for lambda calculus,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lclcd $p |- ( ( A e. NN0 /\ A. k e. NN0 A. u e. NN0 ( D <_ k -> ( k (
+        LSub ` A ) u ) = A ) ) -> A. k e. NN0 A. u e. NN0 ( D <_ k -> ( k (
+        LSub ` ( LCd ` A ) ) u ) = ( LCd ` A ) ) ) $=
+      ( cn0 wcel cv cle wbr clsub cfv co wceq wi wral clcdev clbeta crtcl simpl
+      wa lbetascd syl simpr lclbetas syl2anc ) BEFZCDGZHIZUGAGZBJKLBMNAEODEOZTZ
+      BBPKZQRKIZUJUHUGUIULJKLULMNAEODEOUKUFUMUFUJSBUAUBUFUJUCABULCDUDUE $.
+  $}
+
+  ${
+    $d a b c d i j k n x $.
+    $d a b c d i j k n x T $.
+    $d k u m w $.
+    $d k u m w T $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( Lemma for ~ lcllift :  if substituting the next variable at every
+       index from ` c ` on does not change ` T ` , then lifting at ` c ` does
+       not change ` T ` .  Proved by induction on terms with ~ ltermind .  This
+       is set.mm infrastructure for lambda calculus, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lllem $p |- ( T e. NN0 -> A. c e. NN0 ( A. k e. NN0 ( c <_ k -> ( k (
+        LSub ` T ) ( LVar ` ( k + 1 ) ) ) = T ) -> ( ( LLift ` T ) ` c ) = T )
+        ) $=
+      ( vj cle c1 co cfv wceq wi cn0 wral fveq2d ralbidv imbi12d wcel simpl syl
+      wa simpr vx vn va vb vd vi cv wbr caddc clvar clsub cllift clapp clabs id
+      eqeq12d imbi2d fveq1d clt lliftvarlt syl3anc wn 1nn0 a1i nn0addcld lvarcl
+      oveqd lsubvareq syl2anc nn0red nltled breq2d oveq1d oveq12d eqeq1d eqtr3d
+      rspcdva mpd wb lvar11 mpbid ltp1d ltned necomd neneqd pm2.61dan ralrimiva
+      pm2.21dd ex wtru cbvralvw imbi1d breq1d bitrd anbi12d anbi2d lliftapp jca
+      mptru lsubapp lsubcl lapp11 simpld sylib simprd eqeq2d sylbi lliftabs cc0
+      cmin cn 0nn0 nn0ge0d lelttrd ltletrd elnnnn0b nnm1nn0 lsubabs cr leaddsub
+      sylibr lliftcl labs11 lliftvarge oveq2d nn0cnd npcand ltermind ) CUGZBUGZ
+      EUHZYJYJFUIGZUJHZUAUGZUKHZGZYNIZJZBKLZYIYNULHZHZYNIZJZCKLYKYJYMUBUGZUJHZU
+      KHZGZUUEIZJZBKLZYIUUEULHZHZUUEIZJZCKLYKYJYMUCUGZUKHZGZUUOIZJZBKLZYIUUOULH
+      ZHZUUOIZJZCKLZYKYJYMUDUGZUKHZGZUVFIZJZBKLZYIUVFULHZHZUVFIZJZCKLZYKYJYMUUO
+      UVFUMGZUKHZGZUVQIZJZBKLZYIUVQULHZHZUVQIZJZCKLZYKYJYMUUOUNHZUKHZGZUWHIZJZB
+      KLZYIUWHULHZHZUWHIZJZCKLZYKYJYMAUKHZGZAIZJZBKLZYIAULHZHZAIZJZCKLUAAUBUCUD
+      YNUUEIZUUCUUNCKUXHYSUUJUUBUUMUXHYRUUIBKUXHYQUUHYKUXHYPUUGYNUUEUXHYOUUFYJY
+      MUXHYNUUEUKUXHUOZMVGUXIUPUQNUXHUUAUULYNUUEUXHYIYTUUKUXHYNUUEULUXIMURUXIUP
+      ONYNUUOIZUUCUVDCKUXJYSUUTUUBUVCUXJYRUUSBKUXJYQUURYKUXJYPUUQYNUUOUXJYOUUPY
+      JYMUXJYNUUOUKUXJUOZMVGUXKUPUQNUXJUUAUVBYNUUOUXJYIYTUVAUXJYNUUOULUXKMURUXK
+      UPONYNUVFIZUUCUVOCKUXLYSUVKUUBUVNUXLYRUVJBKUXLYQUVIYKUXLYPUVHYNUVFUXLYOUV
+      GYJYMUXLYNUVFUKUXLUOZMVGUXMUPUQNUXLUUAUVMYNUVFUXLYIYTUVLUXLYNUVFULUXMMURU
+      XMUPONYNUVQIZUUCUWFCKUXNYSUWBUUBUWEUXNYRUWABKUXNYQUVTYKUXNYPUVSYNUVQUXNYO
+      UVRYJYMUXNYNUVQUKUXNUOZMVGUXOUPUQNUXNUUAUWDYNUVQUXNYIYTUWCUXNYNUVQULUXOMU
+      RUXOUPONYNUWHIZUUCUWQCKUXPYSUWMUUBUWPUXPYRUWLBKUXPYQUWKYKUXPYPUWJYNUWHUXP
+      YOUWIYJYMUXPYNUWHUKUXPUOZMVGUXQUPUQNUXPUUAUWOYNUWHUXPYIYTUWNUXPYNUWHULUXQ
+      MURUXQUPONYNAIZUUCUXGCKUXRYSUXCUUBUXFUXRYRUXBBKUXRYQUXAYKUXRYPUWTYNAUXRYO
+      UWSYJYMUXRYNAUKUXRUOZMVGUXSUPUQNUXRUUAUXEYNAUXRYIYTUXDUXRYNAULUXSMURUXSUP
+      ONUUDKPZUUNCKUXTYIKPZSZUUJUUMUYBUUJSZUUDYIUSUHZUUMUYCUYDSZUXTUYAUYDUUMUYE
+      UYBUXTUYEUYCUYBUYCUYDQUYBUUJQZRZUXTUYAQZRUYEUYBUYAUYGUXTUYATZRUYCUYDTYIUU
+      DUTVAUYCUYDVBZSZUUDFUIGZUUDIZUUMUYKUYLUJHZUUEIZUYMUYKUUDUYNUUFGZUYNUUEUYK
+      UXTUYNKPZUYPUYNIUYKUYBUXTUYKUYCUYBUYCUYJQZUYFRZUYHRZUYKUYLKPZUYQUYKUUDFUY
+      TFKPZUYKVCVDVEZUYLVFRUYNUUDVHVIUYKYIUUDEUHZUYPUUEIZUYKYIUUDUYKYIUYKUYBUYA
+      UYSUYIRVJUYKUUDUYTVJZUYCUYJTVKUYKUUIVUDVUEJBKUUDYJUUDIZYKVUDUUHVUEVUGYJUU
+      DYIEVUGUOZVLVUGUUGUYPUUEVUGYJUUDYMUYNUUFVUHVUGYLUYLUJVUGYJUUDFUIVUHVMMVNV
+      OOUYKUYCUUJUYRUYBUUJTRUYTVQVRVPUYKVUAUXTUYOUYMVSVUCUYTUYLUUDVTVIWAUYKUYLU
+      UDUYKUUDUYLUYKUUDUYLVUFUYKUUDVUFWBWCWDWEWHWFWIWGUUOKPZUVFKPZSZUVEUVPSZUWG
+      VUKVULSZVUKUEUGZDUGZEUHZVUOVUOFUIGZUJHZUUPGZUUOIZJZDKLZVUNUVAHZUUOIZJZUEK
+      LZVUPVUOVURUVGGZUVFIZJZDKLZVUNUVLHZUVFIZJZUEKLZSZSZUWGVUMVVPVSWJVULVVOVUK
+      WJUVEVVFUVPVVNWJUVEYIVUOEUHZVUTJZDKLZUVCJZCKLZVVFWJUVDVVTCKWJUUTVVSUVCUUT
+      VVSVSWJUUSVVRBDKYJVUOIZYKVVQUURVUTVWBYJVUOYIEVWBUOZVLZVWBUUQVUSUUOVWBYJVU
+      OYMVURUUPVWCVWBYLVUQUJVWBYJVUOFUIVWCVMMZVNVOOWKVDWLNVWAVVFVSWJVVTVVECUEKY
+      IVUNIZVVSVVBUVCVVDVWFVVRVVADKVWFVVQVUPVUTVWFYIVUNVUOEVWFUOZWMZWLNVWFUVBVV
+      CUUOVWFYIVUNUVAVWGMVOOWKVDWNZWJUVPVVQVVHJZDKLZUVNJZCKLZVVNWJUVOVWLCKWJUVK
+      VWKUVNUVKVWKVSWJUVJVWJBDKVWBYKVVQUVIVVHVWDVWBUVHVVGUVFVWBYJVUOYMVURUVGVWC
+      VWEVNVOOWKVDWLNVWMVVNVSWJVWLVVMCUEKVWFVWKVVJUVNVVLVWFVWJVVIDKVWFVVQVUPVVH
+      VWHWLNVWFUVMVVKUVFVWFYIVUNUVLVWGMVOOWKVDWNWOWPWSVVPUWFCKVVPUYASZUWBUWEVWN
+      UWBSZUWDUVBUVMUMGZIZUWEVWOVUIVUJUYAVWQVWOVUKVUIVWOVVPVUKVWOVWNVVPVWNUWBQZ
+      VVPUYAQZRZVUKVVOQZRZVUIVUJQZRVWOVUKVUJVXBVUIVUJTZRVWOVWNUYAVWRVVPUYATRZUU
+      OUVFYIWQVAVWOVWPUVQUWDVWOUVBUUOUVMUVFUMVWOVVSUVCVWOYIUFUGZEUHZVXFVXFFUIGZ
+      UJHZUUPGZUUOIZJZUFKLZVVSVWOVXLUFKVWOVXFKPZSZVXGVXKVXOVXGSZVXKVXFVXIUVGGZU
+      VFIZVXPVXJVXQUMGZUVQIZVXKVXRSZVXPVXFVXIUVRGZVXSUVQVXPVUKVXNVXIKPZSZSVYBVX
+      SIVXPVUKVYDVXPVUIVUJVXPVUKVUIVXPVVPVUKVXPVWNVVPVXPVWOVWNVXPVXOVWOVXOVXGQZ
+      VWOVXNQRZVWRRVWSRVXARZVXCRZVXPVUKVUJVYGVXDRZWRZVXPVXNVYCVXPVXOVXNVYEVWOVX
+      NTRZVXPVXHKPVYCVXPVXFFVYKVUBVXPVCVDVEVXHVFRZWRWRUUOUVFVXIVXFWTRVXPVXGVYBU
+      VQIZVXOVXGTVXPUWAVXGVYMJBKVXFYJVXFIZYKVXGUVTVYMVYNYJVXFYIEVYNUOZVLVYNUVSV
+      YBUVQVYNYJVXFYMVXIUVRVYOVYNYLVXHUJVYNYJVXFFUIVYOVMMVNVOOVXPVWOUWBVYFVWNUW
+      BTRVYKVQVRVPVXPVXJKPZVXQKPZSZVUKSVXTVYAVSVXPVYRVUKVXPVYPVYQVXPVUIVXNVYCVY
+      PVYHVYKVYLUUOVXIVXFXAVAVXPVUJVXNVYCVYQVYIVYKVYLUVFVXIVXFXAVAWRVYJWRVXJVXQ
+      UUOUVFXBRWAZXCWIWGVXMVVSVSZVYTWJVXLVVRUFDKVXFVUOIZVXGVVQVXKVUTWUAVXFVUOYI
+      EWUAUOZVLZWUAVXJVUSUUOWUAVXFVUOVXIVURUUPWUBWUAVXHVUQUJWUAVXFVUOFUIWUBVMMZ
+      VNVOZOWKVDWSXDVWOVVEVVTUEKYIVUNYIIZVVBVVSVVDUVCWUFVVAVVRDKWUFVUPVVQVUTWUF
+      VUNYIVUOEWUFUOZWMZWLNWUFVVCUVBUUOWUFVUNYIUVAWUGMVOOVWOVVOVVFVWOVVPVVOVWTV
+      UKVVOTRZVVFVVNQRVXEVQVRVWOVWKUVNVWOVXGVXRJZUFKLZVWKVWOWUJUFKVXOVXGVXRVXPV
+      XKVXRVYSXEWIWGWUKVWKVSZWULWJWUJVWJUFDKWUAVXGVVQVXRVVHWUCWUAVXQVVGUVFWUAVX
+      FVUOVXIVURUVGWUBWUDVNVOOWKVDWSXDVWOVVMVWLUEKYIWUFVVJVWKVVLUVNWUFVVIVWJDKW
+      UFVUPVVQVVHWUHWLNWUFVVKUVMUVFWUFVUNYIUVLWUGMVOOVWOVVOVVNWUIVVFVVNTRVXEVQV
+      RVNXFWAWIWGXGWIVUIUVEUWRVUIUVESZVUIVVFSZUWRWUMWUNVSWJUVEVVFVUIVWIWPWSWUNU
+      WQCKWUNUYASZUWMUWPWUOUWMSZUWOYIFUIGZUVAHZUNHZIZUWPWUPVUIUYAWUTWUPWUNVUIWU
+      PWUOWUNWUOUWMQZWUNUYAQZRZVUIVVFQZRWUPWUOUYAWVAWUNUYATZRZUUOYIXHVIWUPWUSUW
+      HUWOWUPWURUUOUNWUPWUQVUOEUHZVUTJZDKLZWURUUOIZWUPWUQVXFEUHZVXKJZUFKLZWVIWU
+      PWVLUFKWUPVXNSZWVKVXKWVNWVKSZVXFFXJGZFUIGZWVQFUIGZUJHZUUPGZUUOIZVXKWVOWVQ
+      XIWVQUJHZULHHZUUPGZUUOIZWWAWVOWWDUNHZUWHIZWWEWVOWVPWWBUWIGZWWFUWHWVOVUIWV
+      PKPZWWBKPZWWHWWFIWVOWUNVUIWVOWUOWUNWVOWUPWUOWVOWVNWUPWVNWVKQZWUPVXNQRZWVA
+      RZWVBRWVDRZWVOVXFXKPZWWIWVOVXNXIVXFUSUHZSWWOWVOVXNWWPWVOWVNVXNWWKWUPVXNTR
+      ZWVOXIXIVXFWVOXIXIKPZWVOXLVDZVJZWWTWVOVXFWWQVJZWVOXIWWSXMWVOXIWUQVXFWWTWV
+      OWUQWVOYIFWVOWUOUYAWWMWVERZVUBWVOVCVDZVEVJZWXAWVOXIYIWUQWWTWVOYIWXBVJZWXD
+      WVOYIWXBXMWVOYIWXEWBXNWVNWVKTZXOXNWRVXFXPYAVXFXQRZWVOWVQKPZWWJWVOWVPFWXGW
+      XCVEZWVQVFRZUUOWWBWVPXRVAWVOYIWVPEUHZWWHUWHIZWVOWVKWXKWXFWVOYIXSPFXSPVXFX
+      SPWVKWXKVSWXEWVOFWXCVJWXAYIFVXFXTVAWAWVOUWLWXKWXLJBKWVPYJWVPIZYKWXKUWKWXL
+      WXMYJWVPYIEWXMUOZVLWXMUWJWWHUWHWXMYJWVPYMWWBUWIWXNWXMYLWVQUJWXMYJWVPFUIWX
+      NVMMVNVOOWVOWUPUWMWWLWUOUWMTRWXGVQVRVPWVOWWDKPZVUIWWGWWEVSWVOVUIWXHWWCKPZ
+      WXOWWNWXIWVOWWJWWRWXPWXJWWSXIWWBYBVIUUOWWCWVQXAVAWWNWWDUUOYCVIWAWVOWWDWVT
+      UUOWVOWWCWVSWVQUUPWVOWXHWWRXIWVQEUHWWCWVSIWXIWWSWVOWVQWXIXMXIWVQYDVAYEVOW
+      AWVOWVTVXJUUOWVOWVQVXFWVSVXIUUPWVOVXFFWVOVXFWWQYFWVOFWXCYFYGZWVOWVRVXHUJW
+      VOWVQVXFFUIWXQVMMVNVOWAWIWGWVMWVIVSZWXRWJWVLWVHUFDKWUAWVKWVGVXKVUTWUAVXFV
+      UOWUQEWUBVLWUEOWKVDWSXDWUPVVEWVIWVJJUEKWUQVUNWUQIZVVBWVIVVDWVJWXSVVAWVHDK
+      WXSVUPWVGVUTWXSVUNWUQVUOEWXSUOZWMWLNWXSVVCWURUUOWXSVUNWUQUVAWXTMVOOWUPWUN
+      VVFWVCVUIVVFTRWUPYIFWVFVUBWUPVCVDVEVQVRMXFWAWIWGXGWIYH $.
+  $}
+
+  ${
+    $d c k u m w $.
+    $d c k u m w T $.
+    $d c k u m w C $.
+    $d k u m w $.
+    $d k u m w C $.
+    $d k u m w T $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( Lifting at ` C ` does not change a term that is closed from ` C ` on.
+       Here a term is closed from ` D ` on when substitution at any index at
+       least ` D ` leaves it unchanged.  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lcllift $p |- ( ( ( T e. NN0 /\ C e. NN0 ) /\ A. k e. NN0 A. u e. NN0 (
+        C <_ k -> ( k ( LSub ` T ) u ) = T ) ) -> ( ( LLift ` T ) ` C ) = T )
+        $=
+      ( vm vw cn0 wcel wa cv cle cfv co wceq wi wral wtru id eqeq1d syl wbr a1i
+      vc clsub cllift oveq2d imbi2d cbvralvw ralbidv breq2d oveq1d bitrd anbi2d
+      wb imbi12d mptru c1 caddc clvar simpr simpl 1nn0 nn0addcld lvarcl rspc2dv
+      mpd ex ralrimiva breq1d imbi1d fveq2d lllem rspcdva sylbi ) CGHZBGHZIZBDJ
+      ZKUAZVRAJZCUDLZMZCNZOZAGPZDGPZIZVQBEJZKUAZWHFJZWAMZCNZOZFGPZEGPZIZBCUELZL
+      ZCNZWGWPUNQWFWOVQQWFVSVRWJWAMZCNZOZFGPZDGPZWOQWEXCDGWEXCUNQWDXBAFGVTWJNZW
+      CXAVSXEWBWTCXEVTWJVRWAXERUFSUGUHUBUIXDWOUNQXCWNDEGVRWHNZXBWMFGXFVSWIXAWLX
+      FVRWHBKXFRZUJXFWTWKCXFVRWHWJWAXGUKSUOUIUHUBULUMUPWPVSVRVRUQURMZUSLZWAMZCN
+      ZOZDGPZWSWPXLDGWPVRGHZIZVSXKXOVSIZVSXKXOVSUTXPWMXLXBEFVRXIGGWHVRNZWIVSWLX
+      AXQWHVRBKXQRZUJXQWKWTCXQWHVRWJWAXRUKSUOWJXINZXAXKVSXSWTXJCXSWJXIVRWAXSRUF
+      SUGXPWPWOXPXOWPXOVSVAZWPXNVATVQWOUTTXPXOXNXTWPXNUTTZXPXHGHXIGHXPVRUQYAUQG
+      HXPVBUBVCXHVDTVEVFVGVHWPUCJZVRKUAZXKOZDGPZYBWQLZCNZOZXMWSOUCGBYBBNZYEXMYG
+      WSYIYDXLDGYIYCVSXKYIYBBVRKYIRZVIVJUIYIYFWRCYIYBBWQYJVKSUOWPVOYHUCGPWPVQVO
+      VQWOVAZVOVPVATCDUCVLTWPVQVPYKVOVPUTTVMVFVN $.
+  $}
+
+  ${
+    $d k u m w $.
+    $d k u m w $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( The term ` A ` of ~ lcallstep is closed.  Here a term is closed from
+       ` D ` on when substitution at any index at least ` D ` leaves it
+       unchanged.  This is set.mm infrastructure for lambda calculus, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lclcalla $p |- ( ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs ` ( (
+        LVar ` 1 ) LApp ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( ( ( LVar ` 2 )
+        LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) ) ) ) ) ) e. NN0 /\ A. k
+        e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` ( LAbs ` ( LAbs ` ( ( LVar
+        ` 1 ) LApp ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs ` ( LAbs ` ( ( LVar ` 1
+        ) LApp ( ( ( LVar ` 2 ) LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) )
+        ) ) ) ) ) u ) = ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs ` ( ( LVar
+        ` 1 ) LApp ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( ( ( LVar ` 2 ) LApp
+        ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) ) ) ) ) ) ) ) $=
+      ( c1 cfv c2 co cn0 wcel cle wbr clsub wceq wi wral wa wtru a1i syl jca c5
+      clvar clapp cc0 clabs cv 1nn0 lvarcl 2nn0 lappcl2 syl2anc 0nn0 labscl clt
+      caddc 1lt2 lclvar syl3anc c3 3nn0 1lt3 c4 4nn0 5nn0 1lt5 2lt5 lclapp 5pos
+      4p1e5 breq1d imbi1d ralbidv mpbird lclabs 3p1e4 2p1e3 1p1e2 0p1e1 mptru )
+      CUADZVSVSEUADZVSUBFZUCUADZUBFZUBFZUDDZUDDZUBFZUDDZUBFZUDDZUDDZGHZUCBUEZIJ
+      WMAUEZWKKDFWKLMAGNBGNZOPWLWOPWJGHZWLPWIGHZWPPVSGHZWHGHZWQPCGHZWRWTPUFQZCU
+      GRZPWGGHZWSPWRWFGHZXCXBPWEGHZXDPWDGHZXEPWRWCGHZXFXBPWAGHZWBGHZXGPVTGHZWRX
+      HPEGHZXJXKPUHQZEUGRZXBVTVSUIUJZPUCGHZXIXOPUKQZUCUGRZWAWBUIUJZVSWCUIUJZWDU
+      LRZWEULRZVSWFUIUJZWGULRZVSWHUIUJZWIULRZWJULRPWPXOOZUCCUNFZWMIJZWMWNWJKDFW
+      JLZMZAGNZBGNZOWOPYFYLPWPXOYEXPSPYLCWMIJZYIMZAGNZBGNZPWQWTOZCCUNFZWMIJZWMW
+      NWIKDFWILZMZAGNZBGNZOYPPYQUUCPWQWTYDXASPUUCEWMIJZYTMZAGNZBGNZPWRWSOZUUDWM
+      WNVSKDFVSLZMAGNBGNZUUDWMWNWHKDFWHLMAGNBGNZOZOUUGPUUHUULPWRWSXBYCSPUUJUUKP
+      WTXKCEUMJZUUJXAXLUUMPUOQAEBCUPUQPXCXKOZECUNFZWMIJZWMWNWGKDFWGLZMZAGNZBGNZ
+      OUUKPUUNUUTPXCXKYBXLSPUUTURWMIJZUUQMZAGNZBGNZPWRXDOZUVAUUIMAGNBGNZUVAWMWN
+      WFKDFWFLMAGNBGNZOZOUVDPUVEUVHPWRXDXBYASPUVFUVGPWTURGHZCURUMJZUVFXAUVIPUSQ
+      ZUVJPUTQAURBCUPUQPXEUVIOZURCUNFZWMIJZWMWNWEKDFWELZMZAGNZBGNZOUVGPUVLUVRPX
+      EUVIXTUVKSPUVRVAWMIJZUVOMZAGNZBGNZPXFVAGHZOZVACUNFZWMIJZWMWNWDKDFWDLZMZAG
+      NZBGNZOUWBPUWDUWJPXFUWCXSUWCPVBQSPUWJTWMIJZUWGMZAGNZBGNZPWRXGOZUWKUUIMAGN
+      BGNZUWKWMWNWCKDFWCLMAGNBGNZOZOUWNPUWOUWRPWRXGXBXRSPUWPUWQPWTTGHZCTUMJZUWP
+      XAUWSPVCQZUWTPVDQATBCUPUQZPXHXIOZUWKWMWNWAKDFWALMAGNBGNZUWKWMWNWBKDFWBLMA
+      GNBGNZOZOUWQPUXCUXFPXHXIXNXQSPUXDUXEPXJWROZUWKWMWNVTKDFVTLMAGNBGNZUWPOZOU
+      XDPUXGUXIPXJWRXMXBSPUXHUWPPXKUWSETUMJZUXHXLUXAUXJPVEQATBEUPUQUXBSSAVTVSTB
+      VFRPXOUWSUCTUMJZUXEXPUXAUXKPVGQATBUCUPUQSSAWAWBTBVFRSSAVSWCTBVFRPUWIUWMBG
+      PUWHUWLAGPUWFUWKUWGPUWETWMIUWETLPVHQVIVJVKVKVLSAWDVABVMRPUVQUWABGPUVPUVTA
+      GPUVNUVSUVOPUVMVAWMIUVMVALPVNQVIVJVKVKVLSAWEURBVMRSSAVSWFURBVFRPUUSUVCBGP
+      UURUVBAGPUUPUVAUUQPUUOURWMIUUOURLPVOQVIVJVKVKVLSAWGEBVMRSSAVSWHEBVFRPUUBU
+      UFBGPUUAUUEAGPYSUUDYTPYREWMIYRELPVPQVIVJVKVKVLSAWICBVMRPYKYOBGPYJYNAGPYHY
+      MYIPYGCWMIYGCLPVQQVIVJVKVKVLSAWJUCBVMRSVR $.
+  $}
+
+  ${
+    $d k u m w $.
+    $d k u m w $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( The term ` B ` = lambda k . k 0 of ~ lnumcall is closed.  Here a term
+       is closed from ` D ` on when substitution at any index at least ` D `
+       leaves it unchanged.  This is set.mm infrastructure for lambda calculus,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lclcallb $p |- ( ( LAbs ` ( ( LVar ` 0 ) LApp ( LNum ` 0 ) ) ) e. NN0
+        /\ A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` ( LAbs ` ( ( LVar `
+        0 ) LApp ( LNum ` 0 ) ) ) ) u ) = ( LAbs ` ( ( LVar ` 0 ) LApp ( LNum `
+        0 ) ) ) ) ) $=
+      ( cc0 cfv co cn0 wcel cv cle wbr clsub wceq wi wral wa wtru a1i syl jca
+      c1 clvar clnum clapp clabs lvarcl lnumcl lappcl2 syl2anc labscl caddc clt
+      0nn0 1nn0 lclvar syl3anc lclnum lclapp 0p1e1 breq1d imbi1d ralbidv mpbird
+      0lt1 lclabs mptru ) CUADZCUBDZUCEZUDDZFGZCBHZIJVKAHZVIKDEVILMAFNBFNZOPVJV
+      MPVHFGZVJPVFFGZVGFGZVNPCFGZVOVQPULQZCUERZPVQVPVRCUFRZVFVGUGUHZVHUIRPVNVQO
+      ZCTUJEZVKIJZVKVLVHKDEVHLZMZAFNZBFNZOVMPWBWHPVNVQWAVRSPWHTVKIJZWEMZAFNZBFN
+      ZPVOVPOZWIVKVLVFKDEVFLMAFNBFNZWIVKVLVGKDEVGLMAFNBFNZOZOWLPWMWPPVOVPVSVTSP
+      WNWOPVQTFGZCTUKJZWNVRWQPUMQWRPVCQATBCUNUOPVQWOVRATBCUPRSSAVFVGTBUQRPWGWKB
+      FPWFWJAFPWDWIWEPWCTVKIWCTLPURQUSUTVAVAVBSAVHCBVDRSVE $.
+  $}
+
+  ${
+    $d k u m w $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( The complete development does not change the term ` A ` of ~
+       lcallstep , which is a normal form.  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lcdcalla $p |- ( LCd ` ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs ` (
+        ( LVar ` 1 ) LApp ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( ( ( LVar ` 2
+        ) LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) ) ) ) ) ) ) = ( LAbs `
+        ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs ` (
+        LAbs ` ( ( LVar ` 1 ) LApp ( ( ( LVar ` 2 ) LApp ( LVar ` 1 ) ) LApp (
+        LVar ` 0 ) ) ) ) ) ) ) ) ) ) $=
+      ( va c1 cfv c2 clapp co clcdev wceq wtru cn0 wcel a1i syl lappcl2 syl2anc
+      clabs wa jca eqeq2d mpbid cc0 1nn0 lvarcl 2nn0 0nn0 labscl lcdabs cv wrex
+      clvar wn wne simpr lvarneabs neneqd nrexdv lcdapp lcdvar adantr lappneabs
+      syl3anc oveq12d fveq2d mptru ) BUJCZVEVEDUJCZVEEFZUAUJCZEFZEFZPCZPCZEFZPC
+      ZEFZPCZPCZGCZVQHZIVRVPGCZPCZHZVSIVPJKZWBIVOJKZWCIVEJKZVNJKZWDIBJKZWEWGIUB
+      LZBUCMZIVMJKZWFIWEVLJKZWJWIIVKJKZWKIVJJKZWLIWEVIJKZWMWIIVGJKZVHJKZWNIVFJK
+      ZWEWOIDJKZWQWRIUDLZDUCMZWIVFVENOZIUAJKZWPXBIUELZUAUCMZVGVHNOZVEVINOZVJUFM
+      ZVKUFMZVEVLNOZVMUFMZVEVNNOZVOUFMVPUGMIWAVQVRIVTVPPIVTVOGCZPCZHZVTVPHIWDXN
+      XKVOUGMIXMVPVTIXLVOPIXLVEGCZVNGCZEFZHZXLVOHIWEWFQZVEAUHZPCZHZAJUIUKZQXRIX
+      SYCIWEWFWIXJRIYBAJIXTJKZQZVEYAYEWGYDVEYAULWGYEUBLIYDUMZXTBUNOUOUPZRVEVNAU
+      QMIXQVOXLIXOVEXPVNEIWGXOVEHWHBURMZIXPVMGCZPCZHZXPVNHIWJYKXIVMUGMIYJVNXPIY
+      IVMPIYIXOVLGCZEFZHZYIVMHIWEWKQZYCQYNIYOYCIWEWKWIXHRYGRVEVLAUQMIYMVMYIIXOV
+      EYLVLEYHIYLVKGCZPCZHZYLVLHIWLYRXGVKUGMIYQVLYLIYPVKPIYPVJGCZPCZHZYPVKHIWMU
+      UAXFVJUGMIYTVKYPIYSVJPIYSXOVIGCZEFZHZYSVJHIWEWNQZYCQUUDIUUEYCIWEWNWIXERYG
+      RVEVIAUQMIUUCVJYSIXOVEUUBVIEYHIUUBVGGCZVHGCZEFZHZUUBVIHIWOWPQZVGYAHZAJUIU
+      KZQUUIIUUJUULIWOWPXAXDRIUUKAJYEVGYAYEWQWEYDVGYAULIWQYDWTUSIWEYDWIUSYFVFVE
+      XTUTVAUOUPRVGVHAUQMIUUHVIUUBIUUFVGUUGVHEIUUFVFGCZXOEFZHZUUFVGHIWQWEQZVFYA
+      HZAJUIUKZQUUOIUUPUURIWQWEWTWIRIUUQAJYEVFYAYEWRYDVFYAULWRYEUDLYFXTDUNOUOUP
+      RVFVEAUQMIUUNVGUUFIUUMVFXOVEEIWRUUMVFHWSDURMYHVBSTIXBUUGVHHXCUAURMVBSTVBS
+      TVCSTVCSTVBSTVCSTVBSTVCSTVCSTVD $.
+  $}
+
+  ${
+    $d k u m w $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( The complete development does not change the term ` B ` = lambda k .
+       k 0 of ~ lnumcall .  This is set.mm infrastructure for lambda calculus,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcdcallb $p |- ( LCd ` ( LAbs ` ( ( LVar ` 0 ) LApp ( LNum ` 0 ) ) ) )
+        = ( LAbs ` ( ( LVar ` 0 ) LApp ( LNum ` 0 ) ) ) $=
+      ( va cc0 cfv clapp co clabs clcdev wceq wtru cn0 wcel 0nn0 a1i syl2anc wa
+      syl wn jca eqeq2d mpbid clvar clnum lvarcl lnumcl lappcl2 lcdabs wrex wne
+      cv simpr lvarneabs neneqd nrexdv lcdapp lcdvar clbeta lnumnf lcdnf fveq2d
+      cdm oveq12d mptru ) BUACZBUBCZDEZFCZGCZVFHZIVGVEGCZFCZHZVHIVEJKZVKIVCJKZV
+      DJKZVLIBJKZVMVOILMZBUCPZIVOVNVPBUDPZVCVDUENVEUFPIVJVFVGIVIVEFIVIVCGCZVDGC
+      ZDEZHZVIVEHIVMVNOZVCAUIZFCZHZAJUGQZOWBIWCWGIVMVNVQVRRIWFAJIWDJKZOZVCWEWIV
+      OWHVCWEUHVOWILMIWHUJWDBUKNULUMRVCVDAUNPIWAVEVIIVSVCVTVDDIVOVSVCHVPBUOPIVN
+      VDUPUTKQZVTVDHVRIVOWJVPBUQPVDURNVASTUSSTVB $.
+  $}
+
+  ${
+    $d x y N $.
+    $d k u m w $.
+    $d k u m w N $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( The term ` A ` = lambda g k . g ( lambda m . k ( SUC m ) ) maps
+       lambda k . k N to lambda k . k ( N + 1 ) , up to reduction, with the
+       successor written out as in ~ lnumsucred .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lcallstep $p |- ( N e. NN0 -> ( ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp (
+        LAbs ` ( ( LVar ` 1 ) LApp ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( ( (
+        LVar ` 2 ) LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) ) ) ) ) ) LApp
+        ( LAbs ` ( ( LVar ` 0 ) LApp ( LNum ` N ) ) ) ) ( t* ` LBeta ) ( LAbs `
+        ( ( LVar ` 0 ) LApp ( LNum ` ( N + 1 ) ) ) ) ) $=
+      ( cn0 wcel c1 cfv c2 clapp co cc0 clabs wbr a1i syl syl2anc wa jca eqeq2d
+      wceq mpbid c4 vx vy vk vu clvar clnum caddc cvv cmpo csn cxp clbeta crtcl
+      cv cseq clsub 1nn0 lvarcl 2nn0 lappcl2 labscl id lnumcl lbetasbeta cllift
+      0nn0 lsubabs syl3anc 0p1e1 cle wi wral nn0addcld nn0red eqcomi eqled 0lt1
+      lclvar nn0ge0 lclnum lclmono lclapp lclabs lcllift oveq12d fveq2d lsubapp
+      clt lsubvareq 1p1e2 w3a 3jca 1lt2 lsubvarlt c3 2p1e3 3nn0 3p1e4 4nn0 1lt4
+      2lt4 4pos breq2d lnumsub lbetasabs lbetastr cmin lsubvargt 1m1e0 lnumlift
+      2pos eqid lnumvarred lbetasapp2 lnumbodysuc eqcomd oveq2d lnumval ) ABCZD
+      UEEZXTXTFUEEZXTGHZIUEEZGHZGHZJEZJEZGHZJEZGHZJEZJEYCAUFEZGHZJEZGHZYCADUGHZ
+      UAUBUHUHXTUAUNGHUIBYCUJUKIUOZEZJEZJEZGHZJEZULUMEZKZYOYCYPUFEZGHZJEZUUCKXS
+      YOYCXTAYQEZGHZJEZJEZGHZJEZUUCKZUUDXSYOYCXTYLXTGHZYCGHZGHZJEZJEZGHZJEZUUCK
+      ZUVAUUMUUCKZUUNXSYOYIYLGHZJEZUUCKZUVEUVAUUCKZUVBXSYOYNYIGHZJEZUUCKZUVIUVE
+      UUCKZUVFXSYOIYNYKUPEHZUUCKZUVJXSYKBCZYNBCZUVMXSYJBCZUVNXSXTBCZYIBCZUVPXSD
+      BCZUVQUVSXSUQLZDURMZXSYHBCZUVRXSUVQYGBCZUWBUWAXSYFBCZUWCXSYEBCZUWDXSUVQYD
+      BCZUWEUWAXSYBBCZYCBCZUWFXSYABCZUVQUWGXSFBCZUWIUWJXSUSLZFURMZUWAYAXTUTNZXS
+      IBCZUWHUWNXSVFLZIURMZYBYCUTNZXTYDUTNZYEVAMZYFVAMZXTYGUTNZYHVAMZXTYIUTNZYJ
+      VAMXSYMBCZUVOXSUWHYLBCZUXDUWPXSXSUXEXSVBZAVCMZYCYLUTNZYMVAMZYKYNVDNXSUVLU
+      VIYOUUCXSUVLDYNYJUPEZHZJEZRZUVLUVIRXSUVLIDUGHZIYNVEEEZUXJHZJEZRZUXMXSUVPU
+      WNUVOUXRUXCUWOUXIYJYNIVGVHXSUXQUXLUVLXSUXPUXKJXSUXNDUXOYNUXJUXNDRXSVILZXS
+      UVOUWNOZIUCUNZVJKZUYAUDUNZYNUPEHYNRVKUDBVLUCBVLZOUXOYNRXSUXTUYDXSUVOUWNUX
+      IUWOPXSUXDUWNOZUXNUYAVJKUYAUYCYMUPEZHYMRZVKUDBVLUCBVLZOUYDXSUYEUYHXSUXDUW
+      NUXHUWOPXSUVSUXNBCZOZDUXNVJKZDUYAVJKZUYGVKUDBVLUCBVLZOZOUYHXSUYJUYNXSUVSU
+      YIUVTXSIDUWOUVTVMPXSUYKUYMXSDUXNXSDUVTVNDUXNRXSUXNDVIVOLVPXSUWHUXEOZUYLUY
+      AUYCYCUPEZHYCRVKUDBVLUCBVLZUYLUYAUYCYLUPEZHYLRZVKUDBVLUCBVLZOZOUYMXSUYOVU
+      AXSUWHUXEUWPUXGPZXSUYQUYTXSUWNUVSIDWHKZUYQUWOUVTVUCXSVQLZUDDUCIVRVHXSUWNU
+      VSOZIDVJKZUYBUYSVKUDBVLUCBVLZOZOUYTXSVUEVUHXSUWNUVSUWOUVTPXSVUFVUGXSUVSVU
+      FUVTDVSMXSXSVUGUXFUDIUCAVTMPPUDIYLUCDWAMPPUDYCYLDUCWBMPPUDDYMUCUXNWAMPUDY
+      MIUCWCMPUDIYNUCWDMZWEWFQSXSUXLUVIUVLXSUXKUVHJXSUXKDYNXTUPEZHZDYNYIUPEHZGH
+      ZRZUXKUVHRXSUVQUVROZUVSUVOOZOVUNXSVUOVUPXSUVQUVRUWAUXBPXSUVSUVOUVTUXIPPXT
+      YIYNDWGMXSVUMUVHUXKXSVUKYNVULYIGXSUVSUVOVUKYNRUVTUXIYNDWINXSVULFYNYHUPEZH
+      ZJEZRZVULYIRXSVULDDUGHZUXOVUQHZJEZRZVUTXSUWBUVSUVOVVDUXAUVTUXIYHYNDVGVHXS
+      VVCVUSVULXSVVBVURJXSVVAFUXOYNVUQVVAFRXSWJLZVUIWEWFQSXSVUSYIVULXSVURYHJXSV
+      URFYNVUJHZFYNYGUPEZHZGHZRZVURYHRXSUVQUWCOZUWJUVOOZOVVJXSVVKVVLXSUVQUWCUWA
+      UWTPZXSUWJUVOUWKUXIPPXTYGYNFWGMXSVVIYHVURXSVVFXTVVHYGGXSUVSUWJUVOWKZDFWHK
+      ZOVVFXTRXSVVNVVOXSUVSUWJUVOUVTUWKUXIWLVVOXSWMLZPYNFDWNMXSVVHWOYNYFUPEZHZJ
+      EZRZVVHYGRXSVVHFDUGHZUXOVVQHZJEZRZVVTXSUWDUWJUVOVWDUWSUWKUXIYFYNFVGVHXSVW
+      CVVSVVHXSVWBVVRJXSVWAWOUXOYNVVQVWAWORXSWPLVUIWEWFQSXSVVSYGVVHXSVVRYFJXSVV
+      RTYNYEUPEZHZJEZRZVVRYFRXSVVRWODUGHZUXOVWEHZJEZRZVWHXSUWEWOBCZUVOVWLUWRVWM
+      XSWQLUXIYEYNWOVGVHXSVWKVWGVVRXSVWJVWFJXSVWITUXOYNVWEVWITRXSWRLVUIWEWFQSXS
+      VWGYFVVRXSVWFYEJXSVWFTYNVUJHZTYNYDUPEZHZGHZRZVWFYERXSUVQUWFOZTBCZUVOOZOVW
+      RXSVWSVXAXSUVQUWFUWAUWQPZXSVWTUVOVWTXSWSLZUXIPZPXTYDYNTWGMXSVWQYEVWFXSVWN
+      XTVWPYDGXSUVSVWTUVOWKZDTWHKZOVWNXTRXSVXEVXFXSUVSVWTUVOUVTVXCUXIWLVXFXSWTL
+      PYNTDWNMZXSVWPTYNYBUPEZHZTYNUYPHZGHZRZVWPYDRXSUWGUWHOZVXAOVXLXSVXMVXAXSUW
+      GUWHUWMUWPPZVXDPYBYCYNTWGMXSVXKYDVWPXSVXIYBVXJYCGXSVXITYNYAUPEZHZVWNGHZRZ
+      VXIYBRXSUWIUVQOZVXAOVXRXSVXSVXAXSUWIUVQUWLUWAPZVXDPYAXTYNTWGMXSVXQYBVXIXS
+      VXPYAVWNXTGXSUWJVWTUVOWKZFTWHKZOVXPYARXSVYAVYBXSUWJVWTUVOUWKVXCUXIWLVYBXS
+      XALPYNTFWNMVXGWEQSXSUWNVWTUVOWKZITWHKZOVXJYCRXSVYCVYDXSUWNVWTUVOUWOVXCUXI
+      WLVYDXSXBLPYNTIWNMWEQSWEQSWFQSWFQSWEQSWFQSWEQSWFQSXCSXSUVHUVDUUCKZUVKXSUV
+      HIYIUYFHZUUCKZVYEXSUXDUVRVYGUXHUXBYMYIVDNXSVYFUVDUVHUUCXSVYFIYIUYPHZIYIUY
+      RHZGHZRZVYFUVDRXSUYOUWNUVROZOVYKXSUYOVYLVUBXSUWNUVRUWOUXBPPYCYLYIIWGMXSVY
+      JUVDVYFXSVYHYIVYIYLGXSUWNUVRVYHYIRUWOUXBYIIWINXSXSUWNUVRVYIYLRUXFUWOUXBYI
+      IAXDVHWEQSXCSUVHUVDXEMYOUVIUVEXFNXSUVDUUTUUCKZUVGXSUVDIYLVUQHZUUCKZVYMXSU
+      WBUXEVYOUXAUXGYHYLVDNXSVYNUUTUVDUUCXSVYNIYLVUJHZIYLVVGHZGHZRZVYNUUTRXSVVK
+      UWNUXEOZOVYSXSVVKVYTVVMXSUWNUXEUWOUXGPPXTYGYLIWGMXSVYRUUTVYNXSVYPYCVYQUUS
+      GXSVYPDDXGHZUEEZRZVYPYCRXSUVSUWNUXEWKZVUCOWUCXSWUDVUCXSUVSUWNUXEUVTUWOUXG
+      WLVUDPYLIDXHMXSWUBYCVYPXSWUAIUEWUAIRXSXILWFQSXSVYQDYLVVQHZJEZRZVYQUUSRXSV
+      YQUXNIYLVEEEZVVQHZJEZRZWUGXSUWDUWNUXEWUKUWSUWOUXGYFYLIVGVHXSWUJWUFVYQXSWU
+      IWUEJXSUXNDWUHYLVVQUXSXSXSUWNWUHYLRUXFUWOIAXJNZWEWFQSXSWUFUUSVYQXSWUEUURJ
+      XSWUEFYLVWEHZJEZRZWUEUURRXSWUEVVAWUHVWEHZJEZRZWUOXSUWEUVSUXEWURUWRUVTUXGY
+      EYLDVGVHXSWUQWUNWUEXSWUPWUMJXSVVAFWUHYLVWEVVEWULWEWFQSXSWUNUURWUEXSWUMUUQ
+      JXSWUMFYLVUJHZFYLVWOHZGHZRZWUMUUQRXSVWSUWJUXEOZOWVBXSVWSWVCVXBXSUWJUXEUWK
+      UXGPZPXTYDYLFWGMXSWVAUUQWUMXSWUSXTWUTUUPGXSUVSUWJUXEWKZVVOOWUSXTRXSWVEVVO
+      XSUVSUWJUXEUVTUWKUXGWLVVPPYLFDWNMZXSWUTFYLVXHHZFYLUYPHZGHZRZWUTUUPRXSVXMW
+      VCOWVJXSVXMWVCVXNWVDPYBYCYLFWGMXSWVIUUPWUTXSWVGUUOWVHYCGXSWVGFYLVXOHZWUSG
+      HZRZWVGUUORXSVXSWVCOWVMXSVXSWVCVXTWVDPYAXTYLFWGMXSWVLUUOWVGXSWVKYLWUSXTGX
+      SUWJUXEWVKYLRUWKUXGYLFWINWVFWEQSXSUWNUWJUXEWKZIFWHKZOWVHYCRXSWVNWVOXSUWNU
+      WJUXEUWOUWKUXGWLWVOXSXKLPYLFIWNMWEQSWEQSWFQSWFQSWEQSXCSUVDUUTXEMYOUVEUVAX
+      FNXSUUTUULUUCKZUVCXSUUSUUKUUCKZUWHWVPXSUURUUJUUCKZWVQXSUUQUUIUUCKZWVRXSUU
+      PUUHUUCKZUVQWVSXSXSWVTUXFUAUBYQAYQXLZXMMUWAUUPUUHXTXNNUUQUUIXEMUURUUJXEMU
+      WPUUSUUKYCXNNUUTUULXEMYOUVAUUMXFNXSUUMUUBYOUUCXSUULUUAJXSUUKYTYCGXSUUJYSJ
+      XSUUIYRJXSYRUUIXSXSYRUUIRUXFUAUBYQAWWAXOMXPWFWFXQWFXCSXSUUBUUGYOUUCXSUUAU
+      UFJXSYTUUEYCGXSUUEYTXSYPBCUUEYTRXSADUXFUVTVMUAUBYPXRMXPXQWFXCS $.
+  $}
+
+  ${
+    $d i z N $.
+    $d i z F $.
+    $d k u m w $.
+    $d k u m w F $.
+    $d k u m w N $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( The numeral of ` N ` applied to the terms ` A ` of ~ lcallstep and `
+       B ` = lambda k . k 0 and then to ` F ` reduces to ` F ` applied to the
+       numeral of ` N ` .  Proved with ~ literred .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lnumcall $p |- ( ( N e. NN0 /\ F e. NN0 ) -> ( ( ( ( LNum ` N ) LApp (
+        LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs
+        ` ( LAbs ` ( ( LVar ` 1 ) LApp ( ( ( LVar ` 2 ) LApp ( LVar ` 1 ) )
+        LApp ( LVar ` 0 ) ) ) ) ) ) ) ) ) ) ) LApp ( LAbs ` ( ( LVar ` 0 ) LApp
+        ( LNum ` 0 ) ) ) ) LApp F ) ( t* ` LBeta ) ( F LApp ( LNum ` N ) ) ) $=
+      ( vz vk vu cn0 wcel wa clnum cfv clapp co cc0 clabs wbr a1i fveq2d oveq2d
+      wceq cvv vi c1 clvar c2 clbeta crtcl cv cmpt w3a caddc simpl cle clsub wi
+      wral lclcalla simpld lclcallb eqid id 0nn0 fvex fvmptd3 eleq1d 3jca simpr
+      mpbird lcallstep syl 1nn0 nn0addcld breq12d ralrimiva jca literred breq1d
+      mpbid breq2d lbetasapp1 syl2anc lvarcl lappcl2 lbetasbeta lsubapp lnumsub
+      lnumcl lsubvareq syl3anc oveq12d eqeq2d lbetastr ) BFGZAFGZHZBIJZUBUCJZWP
+      WPUDUCJWPKLMUCJZKLKLNJNJKLNJKLNJNJZKLZWQMIJZKLZNJZKLZAKLZWQWOKLZNJZAKLZUE
+      UFJZOZXGAWOKLZXHOZXDXJXHOWNXCXFXHOZWMXIWNXCBCFWQCUGZIJZKLZNJZUHZJZXHOZXLW
+      NWSMXQJZKLZXRXHOZXSWNWLWRFGZXTFGZUIZWRUAUGZXQJZKLZYFUBUJLZXQJZXHOZUAFUOZH
+      YBWNYEYLWNWLYCYDWLWMUKZWNYCMDUGZULOZYNEUGZWRUMJLWRSUNEFUODFUOZYCYQHWNEDUP
+      PUQWNYDXBFGZWNYRYOYNYPXBUMJLXBSUNEFUODFUOZYRYSHWNEDURPUQWNXTXBFWNCMXPXBFX
+      QTXQUSZXMMSZXOXANUUAXNWTWQKUUAXMMIUUAUTQRQMFGZWNVAPZXBTGWNXANVBPVCZVDVGVE
+      WNYKUAFWNYFFGZHZYKWRWQYFIJZKLZNJZKLZWQYIIJZKLZNJZXHOZUUFUUEUUNWNUUEVFZYFV
+      HVIUUFYHUUJYJUUMXHUUFYGUUIWRKUUFCYFXPUUIFXQTYTXMYFSZXOUUHNUUPXNUUGWQKUUPX
+      MYFIUUPUTQRQUUOUUITGUUFUUHNVBPVCRUUFCYIXPUUMFXQTYTXMYISZXOUULNUUQXNUUKWQK
+      UUQXMYIIUUQUTQRQUUFYFUBUUOUBFGUUFVJPVKUUMTGUUFUULNVBPVCVLVGVMVNUAWRBXQVOV
+      IWNYAXCXRXHWNXTXBWSKUUDRVPVQWNXRXFXCXHWNCBXPXFFXQTYTXMBSZXOXENUURXNWOWQKU
+      URXMBIUURUTQRQYMXFTGWNXENVBPVCVRVQWLWMVFZXCXFAVSVTWNXGMAXEUMJLZXHOZXKWNXE
+      FGZWMUVAWNWQFGZWOFGZUVBWNUUBUVCUUCMWAVIZWNWLUVDYMBWFVIZWQWOWBVTUUSXEAWCVT
+      WNUUTXJXGXHWNUUTMAWQUMJLZMAWOUMJLZKLZSZUUTXJSWNUVCUVDHZUUBWMHZHUVJWNUVKUV
+      LWNUVCUVDUVEUVFVNWNUUBWMUUCUUSVNVNWQWOAMWDVIWNUVIXJUUTWNUVGAUVHWOKWNUUBWM
+      UVGASUUCUUSAMWGVTWNWLUUBWMUVHWOSYMUUCUUSAMBWEWHWIWJVQVRVQXDXGXJWKVT $.
+  $}
+
+  ${
+    $d k u m w $.
+    $d k u m w F $.
+    $d k u m w N $.
+    $d k u m w Y $.
+    $d k u m w x $.
+    $d k u m w y $.
+    $d k u m w z $.
+    $d k u m w i $.
+    $d k u m w j $.
+    $d k u m w n $.
+    $d k u m w a $.
+    $d k u m w b $.
+    $d k u m w f $.
+    $d k u m w g $.
+    $( A term that reduces to the numeral of ` N ` , applied to the terms `
+       A ` and ` B ` of ~ lnumcall and then to ` F ` , reduces to ` F ` applied
+       to the numeral of ` N ` .  This is set.mm infrastructure for lambda
+       calculus, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lnumcall2 $p |- ( ( ( Y ( t* ` LBeta ) ( LNum ` N ) /\ N e. NN0 ) /\ F
+        e. NN0 ) -> ( ( ( Y LApp ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( LAbs `
+        ( ( LVar ` 1 ) LApp ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( ( ( LVar `
+        2 ) LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) ) ) ) ) ) ) LApp (
+        LAbs ` ( ( LVar ` 0 ) LApp ( LNum ` 0 ) ) ) ) LApp F ) ( t* ` LBeta ) (
+        F LApp ( LNum ` N ) ) ) $=
+      ( vk vu clnum cfv wbr cn0 wcel wa clvar clapp clabs simpl wral lbetasapp1
+      co cc0 syl2anc clbeta crtcl c1 c2 syl cv cle clsub wi lclcalla a1i simpld
+      wceq lclcallb simpr lnumcall lbetastr ) CBFGZUAUBGZHZBIJZKZAIJZKZCUCLGZVE
+      VEUDLGVEMRSLGZMRMRNGNGMRNGMRNGNGZMRZVFSFGMRNGZMRZAMRZURVGMRZVIMRZAMRZUSHZ
+      VNAURMRZUSHZVKVPUSHVDVJVMUSHZVCVOVDVHVLUSHZVIIJZVRVDUTVGIJZVSVDVBUTVBVCOZ
+      UTVAOUEVDWASDUFZUGHZWCEUFZVGUHGRVGUMUIEIPDIPZWAWFKVDEDUJUKULCURVGQTVDVTWD
+      WCWEVIUHGRVIUMUIEIPDIPZVTWGKVDEDUNUKULVHVLVIQTVBVCUOZVJVMAQTVDVAVCVQVDVBV
+      AWBUTVAUOUEWHABUPTVKVNVPUQT $.
+  $}
+
+  ${
+    $d E a $.
+    $d G a $.
+    $d P a $.
+    $d Q a $.
+    $d R a $.
+    $d a ph $.
+    lloopcdw.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopcdw.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloopcdw.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopcdw.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopcdw.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloopcdw.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopcdw.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp P
+      ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopcdw.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopcdw.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      E ) u ) = E ) ) $.
+    lloopcdw.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopcdw.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloopcdw.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopcdw.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      R ) u ) = R ) ) $.
+    $( The complete development of the loop term ` W ` built from ` E ` , `
+       G ` and ` R ` is the loop term built from their complete developments:
+       every application in it has a variable at the head.  Here ` P ` and ` Q
+       ` are closed terms fixed by the complete development such that the
+       numeral of ` a ` applied to ` P ` , ` Q ` and ` f ` reduces to ` f `
+       applied to the numeral of ` a ` , for example the terms of ~ lnumcall .
+       This is set.mm infrastructure for lambda calculus, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopcdw $p |- ( ph -> ( LCd ` ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 )
+        LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar `
+        2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( (
+        ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) ) = ( LAbs ` ( LAbs ` (
+        ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` E ) ) LApp ( LAbs `
+        ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P )
+        LApp Q ) LApp ( LCd ` G ) ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp
+        Q ) LApp ( LCd ` R ) ) ) ) ) ) $=
+      ( cc0 clvar cfv clapp co c2 c1 clabs clcdev wceq cn0 wcel 0nn0 a1i lvarcl
+      syl lappcl2 syl2anc 2nn0 1nn0 labscl lcdabs wa cv wn jca wne adantr simpr
+      wrex lappneabs syl3anc neneqd nrexdv lcdapp lvarneabs lcdvar eqeq2d mpbid
+      oveq12d oveq1d fveq2d ) AUDUEUFZCUGUHZDUGUHZHUGUHZUIUEUFZWJUGUHZUJUEUFZCU
+      GUHZDUGUHZIUGUHZUGUHZUKUFZUGUHZWHEUGUHZUGUHZUKUFZUKUFULUFZXAULUFZUKUFZUMZ
+      XBWHHULUFZUGUHZWKWNIULUFZUGUHZUGUHZUKUFZUGUHZWHEULUFZUGUHZUGUHZUKUFZUKUFZ
+      UMAXAUNUOZXEAWTUNUOZXRAWRUNUOZWSUNUOZXSAWIUNUOZWQUNUOZXTAWHUNUOZHUNUOZYBA
+      WGUNUOZDUNUOZYDAWFUNUOZCUNUOZYFAUDUNUOZYHYJAUPUQZUDURUSZKWFCUTVAZNWGDUTVA
+      ZRWHHUTVAZAWPUNUOZYCAWKUNUOZWOUNUOZYPAWJUNUOZYSYQAUIUNUOZYSYTAVBUQZUIURUS
+      ZUUBWJWJUTVAZAWNUNUOZIUNUOZYRAWMUNUOZYGUUDAWLUNUOZYIUUFAUJUNUOZUUGUUHAVCU
+      QZUJURUSZKWLCUTVAZNWMDUTVAZTWNIUTVAZWKWOUTVAZWPVDUSZWIWQUTVAZAYDEUNUOZYAY
+      NUBWHEUTVAZWRWSUTVAZWTVDUSXAVEUSAXDXQXBAXCXPUKAXCWTULUFZUKUFZUMZXCXPUMAXS
+      UVBUUSWTVEUSAUVAXPXCAUUTXOUKAUUTWRULUFZWSULUFZUGUHZUMZUUTXOUMAXTYAVFZWRJV
+      GZUKUFZUMZJUNVMVHZVFUVFAUVGUVKAXTYAUUPUURVIAUVJJUNAUVHUNUOZVFZWRUVIUVMYBY
+      CUVLWRUVIVJAYBUVLYOVKAYCUVLUUOVKAUVLVLZWIWQUVHVNVOVPVQVIWRWSJVRUSAUVEXOUU
+      TAUVCXLUVDXNUGAUVCWIULUFZWQULUFZUGUHZUMZUVCXLUMAYBYCVFZWIUVIUMZJUNVMVHZVF
+      UVRAUVSUWAAYBYCYOUUOVIAUVTJUNUVMWIUVIUVMYDYEUVLWIUVIVJAYDUVLYNVKAYEUVLRVK
+      UVNWHHUVHVNVOVPVQVIWIWQJVRUSAUVQXLUVCAUVOXGUVPXKUGAUVOWHULUFZXFUGUHZUMZUV
+      OXGUMAYDYEVFZWHUVIUMZJUNVMVHZVFUWDAUWEUWGAYDYEYNRVIAUWFJUNUVMWHUVIUVMYFYG
+      UVLWHUVIVJAYFUVLYMVKAYGUVLNVKZUVNWGDUVHVNVOVPVQZVIWHHJVRUSAUWCXGUVOAUWBWH
+      XFUGAUWBWGULUFZDULUFZUGUHZUMZUWBWHUMAYFYGVFZWGUVIUMZJUNVMVHZVFUWMAUWNUWPA
+      YFYGYMNVIAUWOJUNUVMWGUVIUVMYHYIUVLWGUVIVJAYHUVLYLVKAYIUVLKVKZUVNWFCUVHVNV
+      OVPVQVIWGDJVRUSAUWLWHUWBAUWJWGUWKDUGAUWJWFULUFZCULUFZUGUHZUMZUWJWGUMAYHYI
+      VFZWFUVIUMZJUNVMVHZVFUXAAUXBUXDAYHYIYLKVIAUXCJUNUVMWFUVIUVMYJUVLWFUVIVJYJ
+      UVMUPUQUVNUVHUDVSVAVPVQVIWFCJVRUSAUWTWGUWJAUWRWFUWSCUGAYJUWRWFUMYKUDVTUSM
+      WCWAWBPWCWAWBZWDWAWBAUVPWPULUFZUKUFZUMZUVPXKUMAYPUXHUUNWPVEUSAUXGXKUVPAUX
+      FXJUKAUXFWKULUFZWOULUFZUGUHZUMZUXFXJUMAYQYRVFZWKUVIUMZJUNVMVHZVFUXLAUXMUX
+      OAYQYRUUCUUMVIAUXNJUNUVMWKUVIUVMYSYSUVLWKUVIVJAYSUVLUUBVKZUXPUVNWJWJUVHVN
+      VOVPVQVIWKWOJVRUSAUXKXJUXFAUXIWKUXJXIUGAUXIWJULUFZUXQUGUHZUMZUXIWKUMAYSYS
+      VFZWJUVIUMZJUNVMVHZVFUXSAUXTUYBAYSYSUUBUUBVIAUYAJUNUVMWJUVIUVMYTUVLWJUVIV
+      JYTUVMVBUQUVNUVHUIVSVAVPVQVIWJWJJVRUSAUXRWKUXIAUXQWJUXQWJUGAYTUXQWJUMUUAU
+      IVTUSZUYCWCWAWBAUXJWNULUFZXHUGUHZUMZUXJXIUMAUUDUUEVFZWNUVIUMZJUNVMVHZVFUY
+      FAUYGUYIAUUDUUEUULTVIAUYHJUNUVMWNUVIUVMUUFYGUVLWNUVIVJAUUFUVLUUKVKUWHUVNW
+      MDUVHVNVOVPVQVIWNIJVRUSAUYEXIUXJAUYDWNXHUGAUYDWMULUFZUWKUGUHZUMZUYDWNUMAU
+      UFYGVFZWMUVIUMZJUNVMVHZVFUYLAUYMUYOAUUFYGUUKNVIAUYNJUNUVMWMUVIUVMUUGYIUVL
+      WMUVIVJAUUGUVLUUJVKUWQUVNWLCUVHVNVOVPVQVIWMDJVRUSAUYKWNUYDAUYJWMUWKDUGAUY
+      JWLULUFZUWSUGUHZUMZUYJWMUMAUUGYIVFZWLUVIUMZJUNVMVHZVFUYRAUYSVUAAUUGYIUUJK
+      VIAUYTJUNUVMWLUVIUVMUUHUVLWLUVIVJUUHUVMVCUQUVNUVHUJVSVAVPVQVIWLCJVRUSAUYQ
+      WMUYJAUYPWLUWSCUGAUUHUYPWLUMUUIUJVTUSMWCWAWBPWCWAWBWDWAWBWCWAWBWEWAWBWCWA
+      WBAUVDUWBXMUGUHZUMZUVDXNUMAYDUUQVFZUWGVFVUCAVUDUWGAYDUUQYNUBVIUWIVIWHEJVR
+      USAVUBXNUVDAUWBWHXMUGUXEWDWAWBWCWAWBWEWAWBWEWAWB $.
+  $}
+
+  ${
+    $d E a $.
+    $d E k $.
+    $d E u $.
+    $d G a $.
+    $d G k $.
+    $d G u $.
+    $d P a $.
+    $d P k $.
+    $d P u $.
+    $d Q a $.
+    $d Q k $.
+    $d Q u $.
+    $d R a $.
+    $d R k $.
+    $d R u $.
+    $d a ph $.
+    $d k u $.
+    lloopcd1.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopcd1.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloopcd1.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopcd1.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopcd1.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloopcd1.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopcd1.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp P
+      ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopcd1.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopcd1.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      E ) u ) = E ) ) $.
+    lloopcd1.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopcd1.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloopcd1.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopcd1.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      R ) u ) = R ) ) $.
+    $( The complete development of the self application of the loop term ` W
+       ` of ~ lloopcdw , for closed ` E ` , ` G ` and ` R ` :  the first beta
+       step of the self application, with all parts developed.  Here ` P ` and
+       ` Q ` are closed terms fixed by the complete development such that the
+       numeral of ` a ` applied to ` P ` , ` Q ` and ` f ` reduces to ` f `
+       applied to the numeral of ` a ` , for example the terms of ~ lnumcall .
+       This is set.mm infrastructure for lambda calculus, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopcd1 $p |- ( ph -> ( LCd ` ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0
+        ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar
+        ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp (
+        ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp ( LAbs ` ( LAbs
+        ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( (
+        LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q
+        ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) )
+        ) ) ) = ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd `
+        E ) ) LApp ( LAbs ` ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P
+        ) LApp Q ) LApp ( LCd ` E ) ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp (
+        LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp ( LCd ` G )
+        ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` R ) ) )
+        ) ) LApp ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q )
+        LApp ( LCd ` E ) ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) )
+        LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp ( LCd ` G ) ) ) ) ) LApp
+        ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` R ) ) ) ) ) ) LApp (
+        ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp ( LCd ` G ) ) ) ) ) LApp ( ( (
+        ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` R ) ) ) ) ) $=
+      ( cc0 clvar cfv clapp co c2 c1 clabs clcdev wceq cn0 wcel 0nn0 a1i lvarcl
+      clsub syl lappcl2 syl2anc 2nn0 1nn0 labscl lcdbeta lcdabs wa wrex jca wne
+      cv adantr lappneabs syl3anc neneqd nrexdv lcdapp lvarneabs lcdvar oveq12d
+      wn simpr eqeq2d mpbid oveq1d fveq2d eqidd lloopcdw oveq123d caddc lsubabs
+      cllift lcdcl 0p1e1 cle wbr wi wral nn0addcld nn0red eqcomi eqled clt 2pos
+      1p1e2 lclvar nn0ge0 lclmono lclapp lclcd c3 3nn0 2lt3 1lt3 lclabs lcllift
+      2p1e3 lsubapp w3a 3jca 0lt1 lsubvarlt lclsubid lsubvareq 1lt2 ) AUDUEUFZC
+      UGUHZDUGUHZHUGUHZUIUEUFZYKUGUHZUJUEUFZCUGUHZDUGUHZIUGUHZUGUHZUKUFZUGUHZYI
+      EUGUHZUGUHZUKUFZUKUFZUUCUGUHULUFZUDYIHULUFZUGUHZYLYOIULUFZUGUHZUGUHZUKUFZ
+      UGUHZYIEULUFZUGUHZUGUHZUKUFZUKUFZUUOUSUFZUHZUMZUUDUUFUUPUUPUGUHZUUHUGUHZU
+      KUFZUGUHZUUMUGUHZUKUFZUMAUUDUDUUCULUFZUUBULUFZUSUFZUHZUMZUUSAUUBUNUOZUUCU
+      NUOZUVJAUUAUNUOZUVKAYSUNUOZYTUNUOZUVMAYJUNUOZYRUNUOZUVNAYIUNUOZHUNUOZUVPA
+      YHUNUOZDUNUOZUVRAYGUNUOZCUNUOZUVTAUDUNUOZUWBUWDAUPUQZUDURUTZKYGCVAVBZNYHD
+      VAVBZRYIHVAVBZAYQUNUOZUVQAYLUNUOZYPUNUOZUWJAYKUNUOZUWMUWKAUIUNUOZUWMUWNAV
+      CUQZUIURUTZUWPYKYKVAVBZAYOUNUOZIUNUOZUWLAYNUNUOZUWAUWRAYMUNUOZUWCUWTAUJUN
+      UOZUXAUXBAVDUQZUJURUTZKYMCVAVBZNYNDVAVBZTYOIVAVBZYLYPVAVBZYQVEUTZYJYRVAVB
+      ZAUVREUNUOZUVOUWHUBYIEVAVBZYSYTVAVBZUUAVEUTZAUVKUVLUXNUUBVEUTUUBUUCVFVBAU
+      VIUURUUDAUDUDUVFUUPUVHUUQAUVGUUOUSAUVGUUAULUFZUKUFZUMZUVGUUOUMAUVMUXQUXMU
+      UAVGUTAUXPUUOUVGAUXOUUNUKAUXOYSULUFZYTULUFZUGUHZUMZUXOUUNUMAUVNUVOVHZYSJV
+      LZUKUFZUMZJUNVIWBZVHUYAAUYBUYFAUVNUVOUXJUXLVJAUYEJUNAUYCUNUOZVHZYSUYDUYHU
+      VPUVQUYGYSUYDVKAUVPUYGUWIVMAUVQUYGUXIVMAUYGWCZYJYRUYCVNVOVPVQVJYSYTJVRUTA
+      UXTUUNUXOAUXRUUKUXSUUMUGAUXRYJULUFZYRULUFZUGUHZUMZUXRUUKUMAUVPUVQVHZYJUYD
+      UMZJUNVIWBZVHUYMAUYNUYPAUVPUVQUWIUXIVJAUYOJUNUYHYJUYDUYHUVRUVSUYGYJUYDVKA
+      UVRUYGUWHVMAUVSUYGRVMUYIYIHUYCVNVOVPVQVJYJYRJVRUTAUYLUUKUXRAUYJUUFUYKUUJU
+      GAUYJYIULUFZUUEUGUHZUMZUYJUUFUMAUVRUVSVHZYIUYDUMZJUNVIWBZVHUYSAUYTVUBAUVR
+      UVSUWHRVJAVUAJUNUYHYIUYDUYHUVTUWAUYGYIUYDVKAUVTUYGUWGVMAUWAUYGNVMZUYIYHDU
+      YCVNVOVPVQZVJYIHJVRUTAUYRUUFUYJAUYQYIUUEUGAUYQYHULUFZDULUFZUGUHZUMZUYQYIU
+      MAUVTUWAVHZYHUYDUMZJUNVIWBZVHVUHAVUIVUKAUVTUWAUWGNVJZAVUJJUNUYHYHUYDUYHUW
+      BUWCUYGYHUYDVKAUWBUYGUWFVMAUWCUYGKVMZUYIYGCUYCVNVOVPVQVJYHDJVRUTAVUGYIUYQ
+      AVUEYHVUFDUGAVUEYGULUFZCULUFZUGUHZUMZVUEYHUMAUWBUWCVHZYGUYDUMZJUNVIWBZVHV
+      UQAVURVUTAUWBUWCUWFKVJZAVUSJUNUYHYGUYDUYHUWDUYGYGUYDVKUWDUYHUPUQUYIUYCUDV
+      SVBVPVQVJYGCJVRUTAVUPYHVUEAVUNYGVUOCUGAUWDVUNYGUMUWEUDVTUTMWAWDWEPWAWDWEZ
+      WFWDWEAUYKYQULUFZUKUFZUMZUYKUUJUMAUWJVVEUXHYQVGUTAVVDUUJUYKAVVCUUIUKAVVCY
+      LULUFZYPULUFZUGUHZUMZVVCUUIUMAUWKUWLVHZYLUYDUMZJUNVIWBZVHVVIAVVJVVLAUWKUW
+      LUWQUXGVJAVVKJUNUYHYLUYDUYHUWMUWMUYGYLUYDVKAUWMUYGUWPVMZVVMUYIYKYKUYCVNVO
+      VPVQVJYLYPJVRUTAVVHUUIVVCAVVFYLVVGUUHUGAVVFYKULUFZVVNUGUHZUMZVVFYLUMAUWMU
+      WMVHZYKUYDUMZJUNVIWBZVHVVPAVVQVVSAUWMUWMUWPUWPVJZAVVRJUNUYHYKUYDUYHUWNUYG
+      YKUYDVKUWNUYHVCUQUYIUYCUIVSVBVPVQVJYKYKJVRUTAVVOYLVVFAVVNYKVVNYKUGAUWNVVN
+      YKUMUWOUIVTUTZVWAWAWDWEAVVGYOULUFZUUGUGUHZUMZVVGUUHUMAUWRUWSVHZYOUYDUMZJU
+      NVIWBZVHVWDAVWEVWGAUWRUWSUXFTVJAVWFJUNUYHYOUYDUYHUWTUWAUYGYOUYDVKAUWTUYGU
+      XEVMVUCUYIYNDUYCVNVOVPVQVJYOIJVRUTAVWCUUHVVGAVWBYOUUGUGAVWBYNULUFZVUFUGUH
+      ZUMZVWBYOUMAUWTUWAVHZYNUYDUMZJUNVIWBZVHVWJAVWKVWMAUWTUWAUXENVJZAVWLJUNUYH
+      YNUYDUYHUXAUWCUYGYNUYDVKAUXAUYGUXDVMVUMUYIYMCUYCVNVOVPVQVJYNDJVRUTAVWIYOV
+      WBAVWHYNVUFDUGAVWHYMULUFZVUOUGUHZUMZVWHYNUMAUXAUWCVHZYMUYDUMZJUNVIWBZVHVW
+      QAVWRVWTAUXAUWCUXDKVJZAVWSJUNUYHYMUYDUYHUXBUYGYMUYDVKUXBUYHVDUQUYIUYCUJVS
+      VBVPVQVJYMCJVRUTAVWPYNVWHAVWOYMVUOCUGAUXBVWOYMUMUXCUJVTUTMWAWDWEPWAWDWEWF
+      WDWEWAWDWEWGWDWEWAWDWEAUXSUYQUULUGUHZUMZUXSUUMUMAUVRUXKVHZVUBVHVXCAVXDVUB
+      AUVRUXKUWHUBVJVUDVJYIEJVRUTAVXBUUMUXSAUYQYIUULUGVVBWFWDWEWAWDWEWGWDWEWGAU
+      DWHABCDEFGHIJKLMNOPQRSTUAUBUCWIWJWDWEAUURUVEUUDAUURUJUUPUUNUSUFZUHZUKUFZU
+      MZUURUVEUMAUURUDUJWKUHZUDUUPWMUFUFZVXEUHZUKUFZUMZVXHAUUNUNUOZUWDUUPUNUOZV
+      XMAUUKUNUOZUUMUNUOZVXNAUUFUNUOZUUJUNUOZVXPAUVRUUEUNUOZVXRUWHAUVSVXTRHWNUT
+      ZYIUUEVAVBZAUUIUNUOZVXSAUWKUUHUNUOZVYCUWQAUWRUUGUNUOZVYDUXFAUWSVYETIWNUTZ
+      YOUUGVAVBZYLUUHVAVBZUUIVEUTZUUFUUJVAVBZAUVRUULUNUOZVXQUWHAUXKVYKUBEWNUTZY
+      IUULVAVBZUUKUUMVAVBZUWEAUUOUNUOZVXOAVXNVYOVYNUUNVEUTZUUOVEUTZUUNUUPUDWLVO
+      AVXLVXGUURAVXKVXFUKAVXIUJVXJUUPVXEVXIUJUMAWOUQAVXOUWDVHZUDGVLZWPWQZVYSBVL
+      ZUUPUSUFUHUUPUMWRBUNWSGUNWSZVHVXJUUPUMAVYRWUBAVXOUWDVYQUWEVJAVYOUWDVHZVXI
+      VYSWPWQVYSWUAUUQUHUUOUMZWRBUNWSGUNWSZVHWUBAWUCWUEAVYOUWDVYPUWEVJAUXBVXIUN
+      UOZVHZUJVXIWPWQZUJVYSWPWQWUDWRBUNWSGUNWSZVHZVHWUEAWUGWUJAUXBWUFUXCAUDUJUW
+      EUXCWTVJAWUHWUIAUJVXIAUJUXCXAUJVXIUMAVXIUJWOXBUQXCAVXNUXBVHZUJUJWKUHZVYSW
+      PWQVYSWUAVXEUHUUNUMZWRBUNWSGUNWSZVHWUIAWUKWUNAVXNUXBVYNUXCVJAUWNWULUNUOZV
+      HZUIWULWPWQZUIVYSWPWQZWUMWRBUNWSGUNWSZVHZVHWUNAWUPWUTAUWNWUOUWOAUJUJUXCUX
+      CWTVJAWUQWUSAUIWULAUIUWOXAUIWULUMAWULUIXFXBUQXCAVXPVXQVHZWURVYSWUAUUKUSUF
+      ZUHUUKUMWRBUNWSGUNWSZWURVYSWUAUUMUSUFZUHUUMUMWRBUNWSGUNWSZVHZVHWUSAWVAWVF
+      AVXPVXQVYJVYMVJZAWVCWVEAVXRVXSVHZWURVYSWUAUUFUSUFZUHUUFUMWRBUNWSGUNWSZWUR
+      VYSWUAUUJUSUFZUHUUJUMWRBUNWSGUNWSZVHZVHWVCAWVHWVMAVXRVXSVYBVYIVJZAWVJWVLA
+      UVRVXTVHZWURVYSWUAYIUSUFZUHYIUMWRBUNWSGUNWSZWURVYSWUAUUEUSUFZUHUUEUMZWRBU
+      NWSGUNWSZVHZVHWVJAWVOWWAAUVRVXTUWHVYAVJZAWVQWVTAVUIWURVYSWUAYHUSUFZUHYHUM
+      WRBUNWSGUNWSZWURVYSWUADUSUFZUHDUMZWRBUNWSGUNWSZVHZVHWVQAVUIWWHVULAWWDWWGA
+      VURWURVYSWUAYGUSUFZUHYGUMWRBUNWSGUNWSZWURVYSWUACUSUFZUHCUMZWRBUNWSGUNWSZV
+      HZVHWWDAVURWWNVVAAWWJWWMAUWDUWNUDUIXDWQZWWJUWEUWOWWOAXEUQBUIGUDXGVOAUWDUW
+      NVHZUDUIWPWQZVYTWWLWRBUNWSGUNWSZVHZVHWWMAWWPWWSAUWDUWNUWEUWOVJZAWWQWWRAUW
+      NWWQUWOUIXHUTZLVJVJBUDCGUIXIUTVJVJBYGCUIGXJUTAWWPWWQVYTWWFWRBUNWSGUNWSZVH
+      ZVHWWGAWWPWXCWWTAWWQWXBWXAOVJVJBUDDGUIXIUTVJVJBYHDUIGXJUTZAWWPWWQVYTWVSWR
+      BUNWSGUNWSZVHZVHWVTAWWPWXFWWTAWWQWXEWXAAUVSVYTVYSWUAHUSUFUHHUMWRBUNWSGUNW
+      SWXERSBHUDGXKVBZVJVJBUDUUEGUIXIUTVJVJBYIUUEUIGXJUTAVYCUWNVHZUIUJWKUHZVYSW
+      PWQVYSWUAUUIUSUFZUHUUIUMZWRBUNWSGUNWSZVHWVLAWXHWXLAVYCUWNVYHUWOVJAXLUNUOZ
+      WXIUNUOZVHZXLWXIWPWQZXLVYSWPWQZWXKWRBUNWSGUNWSZVHZVHWXLAWXOWXSAWXMWXNWXMA
+      XMUQZAUIUJUWOUXCWTVJAWXPWXRAXLWXIAXLWXTXAXLWXIUMAWXIXLXRXBUQXCAUWKVYDVHZW
+      XQVYSWUAYLUSUFZUHYLUMWRBUNWSGUNWSZWXQVYSWUAUUHUSUFZUHUUHUMWRBUNWSGUNWSZVH
+      ZVHWXRAWYAWYFAUWKVYDUWQVYGVJZAWYCWYEAVVQWXQVYSWUAYKUSUFZUHYKUMWRBUNWSGUNW
+      SZWYIVHZVHWYCAVVQWYJVVTAWYIWYIAUWNWXMUIXLXDWQZWYIUWOWXTWYKAXNUQBXLGUIXGVO
+      ZWYLVJVJBYKYKXLGXJUTAUWRVYEVHZWXQVYSWUAYOUSUFZUHYOUMWRBUNWSGUNWSZWXQVYSWU
+      AUUGUSUFZUHUUGUMZWRBUNWSGUNWSZVHZVHWYEAWYMWYSAUWRVYEUXFVYFVJZAWYOWYRAVWKW
+      XQVYSWUAYNUSUFZUHYNUMWRBUNWSGUNWSZWXQWWFWRBUNWSGUNWSZVHZVHWYOAVWKXUDVWNAX
+      UBXUCAVWRWXQVYSWUAYMUSUFZUHYMUMWRBUNWSGUNWSZWXQWWLWRBUNWSGUNWSZVHZVHXUBAV
+      WRXUHVXAAXUFXUGAUXBWXMUJXLXDWQZXUFUXCWXTXUIAXOUQBXLGUJXGVOAUWDWXMVHZUDXLW
+      PWQZWWRVHZVHXUGAXUJXULAUWDWXMUWEWXTVJZAXUKWWRAWXMXUKWXTXLXHUTZLVJVJBUDCGX
+      LXIUTVJVJBYMCXLGXJUTAXUJXUKWXBVHZVHXUCAXUJXUOXUMAXUKWXBXUNOVJVJBUDDGXLXIU
+      TVJVJBYNDXLGXJUTAXUJXUKVYTWYQWRBUNWSGUNWSZVHZVHWYRAXUJXUQXUMAXUKXUPXUNAUW
+      SVYTVYSWUAIUSUFUHIUMWRBUNWSGUNWSXUPTUABIUDGXKVBZVJVJBUDUUGGXLXIUTVJVJBYOU
+      UGXLGXJUTVJVJBYLUUHXLGXJUTVJVJBXLUUIGWXIXIUTVJBUUIUIGXPUTVJVJBUUFUUJUIGXJ
+      UTAUVRVYKVHZWVQWURVYSWUAUULUSUFZUHUULUMZWRBUNWSGUNWSZVHZVHWVEAXUSXVCAUVRV
+      YKUWHVYLVJZAWVQXVBWXDAWWPWWQVYTXVAWRBUNWSGUNWSZVHZVHXVBAWWPXVFWWTAWWQXVEW
+      XAAUXKVYTVYSWUAEUSUFUHEUMWRBUNWSGUNWSXVEUBUCBEUDGXKVBZVJVJBUDUULGUIXIUTVJ
+      VJBYIUULUIGXJUTVJVJBUUKUUMUIGXJUTVJVJBUIUUNGWULXIUTVJBUUNUJGXPUTVJVJBUJUU
+      OGVXIXIUTVJBUUOUDGXPUTVJBUDUUPGXQUTZWAWGWDWEAVXGUVEUURAVXFUVDUKAVXFUJUUPW
+      VBUHZUJUUPWVDUHZUGUHZUMZVXFUVDUMAWVAUXBVXOVHZVHXVLAWVAXVMWVGAUXBVXOUXCVYQ
+      VJZVJUUKUUMUUPUJXSUTAXVKUVDVXFAXVIUVCXVJUUMUGAXVIUJUUPWVIUHZUJUUPWVKUHZUG
+      UHZUMZXVIUVCUMAWVHXVMVHXVRAWVHXVMWVNXVNVJUUFUUJUUPUJXSUTAXVQUVCXVIAXVOUUF
+      XVPUVBUGAXVOUJUUPWVPUHZUJUUPWVRUHZUGUHZUMZXVOUUFUMAWVOXVMVHXWBAWVOXVMWWBX
+      VNVJYIUUEUUPUJXSUTAXWAUUFXVOAXVSYIXVTUUEUGAXVSUJUUPWWCUHZUJUUPWWEUHZUGUHZ
+      UMZXVSYIUMAVUIXVMVHXWFAVUIXVMVULXVNVJYHDUUPUJXSUTAXWEYIXVSAXWCYHXWDDUGAXW
+      CUJUUPWWIUHZUJUUPWWKUHZUGUHZUMZXWCYHUMAVURXVMVHXWJAVURXVMVVAXVNVJYGCUUPUJ
+      XSUTAXWIYHXWCAXWGYGXWHCUGAUWDUXBVXOXTZUDUJXDWQZVHXWGYGUMAXWKXWLAUWDUXBVXO
+      UWEUXCVYQYAXWLAYBUQVJUUPUJUDYCUTAXVMWWRVHXWHCUMAXVMWWRXVNLVJBCUUPGUJYDUTW
+      AWDWEAXVMWXBVHXWDDUMAXVMWXBXVNOVJBDUUPGUJYDUTWAWDWEZAXVMWXEVHXVTUUEUMAXVM
+      WXEXVNWXGVJBUUEUUPGUJYDUTWAWDWEAXVPUIUUPWXJUHZUKUFZUMZXVPUVBUMAXVPWULVXJW
+      XJUHZUKUFZUMZXWPAVYCUXBVXOXWSVYHUXCVYQUUIUUPUJWLVOAXWRXWOXVPAXWQXWNUKAWUL
+      UIVXJUUPWXJWULUIUMAXFUQXVHWAWGWDWEAXWOUVBXVPAXWNUVAUKAXWNUIUUPWYBUHZUIUUP
+      WYDUHZUGUHZUMZXWNUVAUMAWYAUWNVXOVHZVHXXCAWYAXXDWYGAUWNVXOUWOVYQVJZVJYLUUH
+      UUPUIXSUTAXXBUVAXWNAXWTUUTXXAUUHUGAXWTUIUUPWYHUHZXXFUGUHZUMZXWTUUTUMAVVQX
+      XDVHXXHAVVQXXDVVTXXEVJYKYKUUPUIXSUTAXXGUUTXWTAXXFUUPXXFUUPUGAUWNVXOXXFUUP
+      UMUWOVYQUUPUIYEVBZXXIWAWDWEAXXAUIUUPWYNUHZUIUUPWYPUHZUGUHZUMZXXAUUHUMAWYM
+      XXDVHXXMAWYMXXDWYTXXEVJYOUUGUUPUIXSUTAXXLUUHXXAAXXJYOXXKUUGUGAXXJUIUUPXUA
+      UHZUIUUPWWEUHZUGUHZUMZXXJYOUMAVWKXXDVHXXQAVWKXXDVWNXXEVJYNDUUPUIXSUTAXXPY
+      OXXJAXXNYNXXODUGAXXNUIUUPXUEUHZUIUUPWWKUHZUGUHZUMZXXNYNUMAVWRXXDVHXYAAVWR
+      XXDVXAXXEVJYMCUUPUIXSUTAXXTYNXXNAXXRYMXXSCUGAUXBUWNVXOXTZUJUIXDWQZVHXXRYM
+      UMAXYBXYCAUXBUWNVXOUXCUWOVYQYAXYCAYFUQVJUUPUIUJYCUTAXXDWWRVHXXSCUMAXXDWWR
+      XXELVJBCUUPGUIYDUTWAWDWEAXXDWXBVHXXODUMAXXDWXBXXEOVJBDUUPGUIYDUTWAWDWEAXX
+      DXUPVHXXKUUGUMAXXDXUPXXEXURVJBUUGUUPGUIYDUTWAWDWEWAWDWEWGWDWEWAWDWEAXVJXV
+      SUJUUPXUTUHZUGUHZUMZXVJUUMUMAXUSXVMVHXYFAXUSXVMXVDXVNVJYIUULUUPUJXSUTAXYE
+      UUMXVJAXVSYIXYDUULUGXWMAXVMXVEVHXYDUULUMAXVMXVEXVNXVGVJBUULUUPGUJYDUTWAWD
+      WEWAWDWEWGWDWEWDWE $.
+  $}
+
+  ${
+    $d F f $.
+    $d P a $.
+    $d P f $.
+    $d Q a $.
+    $d Q f $.
+    $d X a $.
+    $d X f $.
+    $d a f $.
+    lloopcall.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopcall.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopcall.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp
+      P ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopcall.y1 $e |- ( ph -> Y ( t* ` LBeta ) ( LNum ` X ) ) $.
+    lloopcall.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopcall.f1 $e |- ( ph -> F e. NN0 ) $.
+    $( A term that reduces to the numeral of ` X ` , applied to ` P ` , ` Q
+       ` and ` F ` , reduces to ` F ` applied to the numeral of ` X ` .  Here `
+       P ` and ` Q ` are closed terms fixed by the complete development such
+       that the numeral of ` a ` applied to ` P ` , ` Q ` and ` f ` reduces to
+       ` f ` applied to the numeral of ` a ` , for example the terms of ~
+       lnumcall .  This is set.mm infrastructure for lambda calculus, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopcall $p |- ( ph -> ( ( ( Y LApp P ) LApp Q ) LApp F ) ( t* ` LBeta
+        ) ( F LApp ( LNum ` X ) ) ) $=
+      ( clapp co wbr cn0 syl2anc oveq1d clnum clbeta crtcl wcel lbetasapp1 wceq
+      cfv cv id fveq2d oveq2d breq12d rspc2dv lbetastr ) AGBOPZCOPZEOPZFUAUGZBO
+      PZCOPZEOPZUBUCUGZQZVAEUROPZVBQZUQVDVBQAUPUTVBQZERUDVCAUOUSVBQZCRUDVFAGURV
+      BQBRUDVGLIGURBUESJUOUSCUESNUPUTEUESAHUHZUAUGZBOPZCOPZDUHZOPZVLVIOPZVBQVEU
+      TVLOPZVLUROPZVBQHDFERRVHFUFZVMVOVNVPVBVQVKUTVLOVQVJUSCOVQVIURBOVQVHFUAVQU
+      IUJZTTTVQVIURVLOVRUKULVLEUFZVOVAVPVDVBVSVLEUTOVSUIZUKVSVLEUROVTTULKMNUMUQ
+      VAVDUNS $.
+  $}
+
+  ${
+    $d E a $.
+    $d E k $.
+    $d E u $.
+    $d G a $.
+    $d G k $.
+    $d G u $.
+    $d P a $.
+    $d P k $.
+    $d P u $.
+    $d Q a $.
+    $d Q k $.
+    $d Q u $.
+    $d R a $.
+    $d R k $.
+    $d R u $.
+    $d Y a $.
+    $d Y k $.
+    $d Y u $.
+    $d a ph $.
+    $d k u $.
+    lloopcd2.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopcd2.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloopcd2.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopcd2.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopcd2.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloopcd2.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopcd2.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp P
+      ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopcd2.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopcd2.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      E ) u ) = E ) ) $.
+    lloopcd2.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopcd2.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloopcd2.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopcd2.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      R ) u ) = R ) ) $.
+    lloopcd2.y1 $e |- ( ph -> Y e. NN0 ) $.
+    $( Two complete developments of the self application of the loop term `
+       W ` of ~ lloopcdw applied to ` Y ` :  the result calls the developed
+       test term on ` Y ` and selects between the developed self application,
+       applied to the call of the step term, and the call of the output term.
+       Here ` P ` and ` Q ` are closed terms fixed by the complete development
+       such that the numeral of ` a ` applied to ` P ` , ` Q ` and ` f `
+       reduces to ` f ` applied to the numeral of ` a ` , for example the terms
+       of ~ lnumcall .  This is set.mm infrastructure for lambda calculus, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopcd2 $p |- ( ph -> ( LCd ` ( LCd ` ( ( ( LAbs ` ( LAbs ` ( ( ( ( (
+        ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 )
+        LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G )
+        ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp (
+        LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp
+        ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 )
+        LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp
+        Q ) LApp R ) ) ) ) ) LApp Y ) ) ) = ( ( ( ( ( ( LCd ` ( LCd ` Y ) )
+        LApp P ) LApp Q ) LApp ( LCd ` ( LCd ` E ) ) ) LApp ( LAbs ` ( ( LCd `
+        ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd
+        ` E ) ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( (
+        LVar ` 1 ) LApp P ) LApp Q ) LApp ( LCd ` G ) ) ) ) ) LApp ( ( ( ( LVar
+        ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` R ) ) ) ) ) LApp ( LAbs ` ( LAbs `
+        ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` E ) ) LApp ( LAbs
+        ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P )
+        LApp Q ) LApp ( LCd ` G ) ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp
+        Q ) LApp ( LCd ` R ) ) ) ) ) ) ) LApp ( ( ( ( ( LLift ` ( LCd ` ( LCd `
+        Y ) ) ) ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` ( LCd ` G ) ) ) ) ) ) LApp
+        ( ( ( ( LCd ` ( LCd ` Y ) ) LApp P ) LApp Q ) LApp ( LCd ` ( LCd ` R )
+        ) ) ) ) $=
+      ( cc0 clvar cfv clapp co c2 c1 clabs clcdev cllift wceq cn0 wcel wa cv wn
+      wrex 0nn0 a1i lvarcl syl lappcl2 syl2anc 2nn0 labscl jca wne adantr simpr
+      1nn0 lappneabs syl3anc neneqd nrexdv lcdapp clsub lcdabs lvarneabs lcdvar
+      lcdbeta oveq12d eqeq2d mpbid oveq1d eqidd lloopcdw oveq123d caddc lsubabs
+      fveq2d lcdcl 0p1e1 cle wbr wi wral nn0addcld nn0red eqcomi eqled clt 2pos
+      1p1e2 lclvar nn0ge0 lclmono lclapp lclcd c3 3nn0 2lt3 1lt3 lclabs lcllift
+      2p1e3 lsubapp 3jca 0lt1 lsubvarlt lclsubid lsubvareq oveq2d oveqd lliftcl
+      w3a 1lt2 eqtrd ) AUFUGUHZCUIUJZDUIUJZHUIUJZUKUGUHZYQUIUJZULUGUHZCUIUJZDUI
+      UJZIUIUJZUIUJZUMUHZUIUJZYOEUIUJZUIUJZUMUHZUMUHZUUIUIUJZJUIUJUNUHZUNUHYOHU
+      NUHZUIUJZUUMYRUUAIUNUHZUIUJZUIUJZUMUHZUIUJZYOEUNUHZUIUJZUIUJZUMUHZUMUHZUV
+      CUIUJZUUOUIUJZUMUHZUIUJZUUTUIUJZUMUHZJUNUHZUIUJZUNUHZUVJUNUHZCUIUJZDUIUJZ
+      UULUNUHZUIUJZUVDUNUHZUFUVMUOUHUHZCUIUJZDUIUJZUUNUNUHZUIUJZUIUJZUMUHZUIUJZ
+      UVOUUSUNUHZUIUJZUIUJZAUUKUVKUNAUUKUUJUNUHZUVJUIUJZUPZUUKUVKUPAUUJUQURZJUQ
+      URZUSZUUJKUTZUMUHZUPZKUQVBVAZUSUWLAUWOUWSAUWMUWNAUUIUQURZUWTUWMAUUHUQURZU
+      WTAUUGUQURZUXAAUUEUQURZUUFUQURZUXBAYPUQURZUUDUQURZUXCAYOUQURZHUQURZUXEAYN
+      UQURZDUQURZUXGAYMUQURZCUQURZUXIAUFUQURZUXKUXMAVCVDZUFVEVFZLYMCVGVHZOYNDVG
+      VHZSYOHVGVHZAUUCUQURZUXFAYRUQURZUUBUQURZUXSAYQUQURZUYBUXTAUKUQURZUYBUYCAV
+      IVDZUKVEVFZUYEYQYQVGVHZAUUAUQURZIUQURZUYAAYTUQURZUXJUYGAYSUQURZUXLUYIAULU
+      QURZUYJUYKAVOVDZULVEVFZLYSCVGVHZOYTDVGVHZUAUUAIVGVHZYRUUBVGVHZUUCVJVFZYPU
+      UDVGVHZAUXGEUQURZUXDUXQUCYOEVGVHZUUEUUFVGVHZUUGVJVFZUUHVJVFZVUDUUIUUIVGVH
+      UEVKAUWRKUQAUWPUQURZUSZUUJUWQVUFUWTUWTVUEUUJUWQVLAUWTVUEVUDVMZVUGAVUEVNZU
+      UIUUIUWPVPVQVRVSVKUUJJKVTVFAUWKUVKUUKAUWJUVIUVJUIAUWJUFUVCUVBWAUHZUJZUPZU
+      WJUVIUPAUWJUFUUIUNUHZUUHUNUHZWAUHZUJZUPZVUKAUXAUWTVUPVUCVUDUUHUUIWEVHAVUO
+      VUJUWJAUFUFVULUVCVUNVUIAVUMUVBWAAVUMUUGUNUHZUMUHZUPZVUMUVBUPAUXBVUSVUBUUG
+      WBVFAVURUVBVUMAVUQUVAUMAVUQUUEUNUHZUUFUNUHZUIUJZUPZVUQUVAUPAUXCUXDUSZUUEU
+      WQUPZKUQVBVAZUSVVCAVVDVVFAUXCUXDUYSVUAVKAVVEKUQVUFUUEUWQVUFUXEUXFVUEUUEUW
+      QVLAUXEVUEUXRVMAUXFVUEUYRVMVUHYPUUDUWPVPVQVRVSVKUUEUUFKVTVFAVVBUVAVUQAVUT
+      UURVVAUUTUIAVUTYPUNUHZUUDUNUHZUIUJZUPZVUTUURUPAUXEUXFUSZYPUWQUPZKUQVBVAZU
+      SVVJAVVKVVMAUXEUXFUXRUYRVKAVVLKUQVUFYPUWQVUFUXGUXHVUEYPUWQVLAUXGVUEUXQVMZ
+      AUXHVUESVMVUHYOHUWPVPVQVRVSVKYPUUDKVTVFAVVIUURVUTAVVGUUMVVHUUQUIAVVGYOUNU
+      HZUULUIUJZUPZVVGUUMUPAUXGUXHUSZYOUWQUPZKUQVBVAZUSVVQAVVRVVTAUXGUXHUXQSVKA
+      VVSKUQVUFYOUWQVUFUXIUXJVUEYOUWQVLAUXIVUEUXPVMAUXJVUEOVMZVUHYNDUWPVPVQVRVS
+      ZVKYOHKVTVFAVVPUUMVVGAVVOYOUULUIAVVOYNUNUHZDUNUHZUIUJZUPZVVOYOUPAUXIUXJUS
+      ZYNUWQUPZKUQVBVAZUSVWFAVWGVWIAUXIUXJUXPOVKZAVWHKUQVUFYNUWQVUFUXKUXLVUEYNU
+      WQVLAUXKVUEUXOVMAUXLVUELVMZVUHYMCUWPVPVQVRVSVKYNDKVTVFAVWEYOVVOAVWCYNVWDD
+      UIAVWCYMUNUHZCUNUHZUIUJZUPZVWCYNUPAUXKUXLUSZYMUWQUPZKUQVBVAZUSVWOAVWPVWRA
+      UXKUXLUXOLVKZAVWQKUQVUFYMUWQVUFUXMVUEYMUWQVLUXMVUFVCVDVUHUWPUFWCVHVRVSVKY
+      MCKVTVFAVWNYNVWCAVWLYMVWMCUIAUXMVWLYMUPUXNUFWDVFNWFWGWHQWFWGWHZWIWGWHAVVH
+      UUCUNUHZUMUHZUPZVVHUUQUPAUXSVXCUYQUUCWBVFAVXBUUQVVHAVXAUUPUMAVXAYRUNUHZUU
+      BUNUHZUIUJZUPZVXAUUPUPAUXTUYAUSZYRUWQUPZKUQVBVAZUSVXGAVXHVXJAUXTUYAUYFUYP
+      VKAVXIKUQVUFYRUWQVUFUYBUYBVUEYRUWQVLAUYBVUEUYEVMZVXKVUHYQYQUWPVPVQVRVSVKY
+      RUUBKVTVFAVXFUUPVXAAVXDYRVXEUUOUIAVXDYQUNUHZVXLUIUJZUPZVXDYRUPAUYBUYBUSZY
+      QUWQUPZKUQVBVAZUSVXNAVXOVXQAUYBUYBUYEUYEVKZAVXPKUQVUFYQUWQVUFUYCVUEYQUWQV
+      LUYCVUFVIVDVUHUWPUKWCVHVRVSVKYQYQKVTVFAVXMYRVXDAVXLYQVXLYQUIAUYCVXLYQUPUY
+      DUKWDVFZVXSWFWGWHAVXEUUAUNUHZUUNUIUJZUPZVXEUUOUPAUYGUYHUSZUUAUWQUPZKUQVBV
+      AZUSVYBAVYCVYEAUYGUYHUYOUAVKAVYDKUQVUFUUAUWQVUFUYIUXJVUEUUAUWQVLAUYIVUEUY
+      NVMVWAVUHYTDUWPVPVQVRVSZVKUUAIKVTVFAVYAUUOVXEAVXTUUAUUNUIAVXTYTUNUHZVWDUI
+      UJZUPZVXTUUAUPAUYIUXJUSZYTUWQUPZKUQVBVAZUSVYIAVYJVYLAUYIUXJUYNOVKZAVYKKUQ
+      VUFYTUWQVUFUYJUXLVUEYTUWQVLAUYJVUEUYMVMVWKVUHYSCUWPVPVQVRVSVKYTDKVTVFAVYH
+      UUAVXTAVYGYTVWDDUIAVYGYSUNUHZVWMUIUJZUPZVYGYTUPAUYJUXLUSZYSUWQUPZKUQVBVAZ
+      USVYPAVYQVYSAUYJUXLUYMLVKZAVYRKUQVUFYSUWQVUFUYKVUEYSUWQVLUYKVUFVOVDVUHUWP
+      ULWCVHVRVSVKYSCKVTVFAVYOYTVYGAVYNYSVWMCUIAUYKVYNYSUPUYLULWDVFNWFWGWHQWFWG
+      WHZWIWGWHWFWGWHWOWGWHWFWGWHAVVAVVOUUSUIUJZUPZVVAUUTUPAUXGUYTUSZVVTUSWUCAW
+      UDVVTAUXGUYTUXQUCVKVWBVKYOEKVTVFAWUBUUTVVAAVVOYOUUSUIVWTWIWGWHWFWGWHWOWGW
+      HWOAUFWJABCDEFGHIKLMNOPQRSTUAUBUCUDWKWLWGWHAVUJUVIUWJAVUJULUVCUVAWAUHZUJZ
+      UMUHZUPZVUJUVIUPAVUJUFULWMUJZUFUVCUOUHUHZWUEUJZUMUHZUPZWUHAUVAUQURZUXMUVC
+      UQURZWUMAUURUQURZUUTUQURZWUNAUUMUQURZUUQUQURZWUPAUXGUULUQURZWURUXQAUXHWUT
+      SHWPVFZYOUULVGVHZAUUPUQURZWUSAUXTUUOUQURZWVCUYFAUYGUUNUQURZWVDUYOAUYHWVEU
+      AIWPVFZUUAUUNVGVHZYRUUOVGVHZUUPVJVFZUUMUUQVGVHZAUXGUUSUQURZWUQUXQAUYTWVKU
+      CEWPVFZYOUUSVGVHZUURUUTVGVHZUXNAUVBUQURZWUOAWUNWVOWVNUVAVJVFZUVBVJVFZUVAU
+      VCUFWNVQAWULWUGVUJAWUKWUFUMAWUIULWUJUVCWUEWUIULUPAWQVDZAWUOUXMUSZUFGUTZWR
+      WSZWVTBUTZUVCWAUHUJUVCUPWTBUQXAGUQXAZUSWUJUVCUPAWVSWWCAWUOUXMWVQUXNVKAWVO
+      UXMUSZWUIWVTWRWSWVTWWBVUIUJUVBUPZWTBUQXAGUQXAZUSWWCAWWDWWFAWVOUXMWVPUXNVK
+      AUYKWUIUQURZUSZULWUIWRWSZULWVTWRWSWWEWTBUQXAGUQXAZUSZUSWWFAWWHWWKAUYKWWGU
+      YLAUFULUXNUYLXBVKAWWIWWJAULWUIAULUYLXCULWUIUPAWUIULWQXDVDXEAWUNUYKUSZULUL
+      WMUJZWVTWRWSWVTWWBWUEUJUVAUPZWTBUQXAGUQXAZUSWWJAWWLWWOAWUNUYKWVNUYLVKAUYC
+      WWMUQURZUSZUKWWMWRWSZUKWVTWRWSZWWNWTBUQXAGUQXAZUSZUSWWOAWWQWXAAUYCWWPUYDA
+      ULULUYLUYLXBVKAWWRWWTAUKWWMAUKUYDXCUKWWMUPAWWMUKXHXDVDXEAWUPWUQUSZWWSWVTW
+      WBUURWAUHZUJUURUPWTBUQXAGUQXAZWWSWVTWWBUUTWAUHZUJUUTUPWTBUQXAGUQXAZUSZUSW
+      WTAWXBWXGAWUPWUQWVJWVMVKZAWXDWXFAWURWUSUSZWWSWVTWWBUUMWAUHZUJUUMUPWTBUQXA
+      GUQXAZWWSWVTWWBUUQWAUHZUJUUQUPWTBUQXAGUQXAZUSZUSWXDAWXIWXNAWURWUSWVBWVIVK
+      ZAWXKWXMAUXGWUTUSZWWSWVTWWBYOWAUHZUJYOUPWTBUQXAGUQXAZWWSWVTWWBUULWAUHZUJU
+      ULUPZWTBUQXAGUQXAZUSZUSWXKAWXPWYBAUXGWUTUXQWVAVKZAWXRWYAAVWGWWSWVTWWBYNWA
+      UHZUJYNUPWTBUQXAGUQXAZWWSWVTWWBDWAUHZUJDUPZWTBUQXAGUQXAZUSZUSWXRAVWGWYIVW
+      JAWYEWYHAVWPWWSWVTWWBYMWAUHZUJYMUPWTBUQXAGUQXAZWWSWVTWWBCWAUHZUJCUPZWTBUQ
+      XAGUQXAZUSZUSWYEAVWPWYOVWSAWYKWYNAUXMUYCUFUKXFWSZWYKUXNUYDWYPAXGVDBUKGUFX
+      IVQAUXMUYCUSZUFUKWRWSZWWAWYMWTBUQXAGUQXAZUSZUSWYNAWYQWYTAUXMUYCUXNUYDVKZA
+      WYRWYSAUYCWYRUYDUKXJVFZMVKVKBUFCGUKXKVFVKVKBYMCUKGXLVFAWYQWYRWWAWYGWTBUQX
+      AGUQXAZUSZUSWYHAWYQXUDXUAAWYRXUCXUBPVKVKBUFDGUKXKVFVKVKBYNDUKGXLVFZAWYQWY
+      RWWAWXTWTBUQXAGUQXAZUSZUSWYAAWYQXUGXUAAWYRXUFXUBAUXHWWAWVTWWBHWAUHUJHUPWT
+      BUQXAGUQXAXUFSTBHUFGXMVHZVKVKBUFUULGUKXKVFVKVKBYOUULUKGXLVFAWVCUYCUSZUKUL
+      WMUJZWVTWRWSWVTWWBUUPWAUHZUJUUPUPZWTBUQXAGUQXAZUSWXMAXUIXUMAWVCUYCWVHUYDV
+      KAXNUQURZXUJUQURZUSZXNXUJWRWSZXNWVTWRWSZXULWTBUQXAGUQXAZUSZUSXUMAXUPXUTAX
+      UNXUOXUNAXOVDZAUKULUYDUYLXBVKAXUQXUSAXNXUJAXNXVAXCXNXUJUPAXUJXNXTXDVDXEAU
+      XTWVDUSZXURWVTWWBYRWAUHZUJYRUPWTBUQXAGUQXAZXURWVTWWBUUOWAUHZUJUUOUPWTBUQX
+      AGUQXAZUSZUSXUSAXVBXVGAUXTWVDUYFWVGVKZAXVDXVFAVXOXURWVTWWBYQWAUHZUJYQUPWT
+      BUQXAGUQXAZXVJUSZUSXVDAVXOXVKVXRAXVJXVJAUYCXUNUKXNXFWSZXVJUYDXVAXVLAXPVDB
+      XNGUKXIVQZXVMVKVKBYQYQXNGXLVFAUYGWVEUSZXURWVTWWBUUAWAUHZUJUUAUPWTBUQXAGUQ
+      XAZXURWVTWWBUUNWAUHZUJUUNUPZWTBUQXAGUQXAZUSZUSXVFAXVNXVTAUYGWVEUYOWVFVKZA
+      XVPXVSAVYJXURWVTWWBYTWAUHZUJYTUPWTBUQXAGUQXAZXURWYGWTBUQXAGUQXAZUSZUSXVPA
+      VYJXWEVYMAXWCXWDAVYQXURWVTWWBYSWAUHZUJYSUPWTBUQXAGUQXAZXURWYMWTBUQXAGUQXA
+      ZUSZUSXWCAVYQXWIVYTAXWGXWHAUYKXUNULXNXFWSZXWGUYLXVAXWJAXQVDBXNGULXIVQAUXM
+      XUNUSZUFXNWRWSZWYSUSZUSXWHAXWKXWMAUXMXUNUXNXVAVKZAXWLWYSAXUNXWLXVAXNXJVFZ
+      MVKVKBUFCGXNXKVFVKVKBYSCXNGXLVFAXWKXWLXUCUSZUSXWDAXWKXWPXWNAXWLXUCXWOPVKV
+      KBUFDGXNXKVFVKVKBYTDXNGXLVFAXWKXWLWWAXVRWTBUQXAGUQXAZUSZUSXVSAXWKXWRXWNAX
+      WLXWQXWOAUYHWWAWVTWWBIWAUHUJIUPWTBUQXAGUQXAXWQUAUBBIUFGXMVHZVKVKBUFUUNGXN
+      XKVFVKVKBUUAUUNXNGXLVFVKVKBYRUUOXNGXLVFVKVKBXNUUPGXUJXKVFVKBUUPUKGXRVFVKV
+      KBUUMUUQUKGXLVFAUXGWVKUSZWXRWWSWVTWWBUUSWAUHZUJUUSUPZWTBUQXAGUQXAZUSZUSWX
+      FAXWTXXDAUXGWVKUXQWVLVKZAWXRXXCXUEAWYQWYRWWAXXBWTBUQXAGUQXAZUSZUSXXCAWYQX
+      XGXUAAWYRXXFXUBAUYTWWAWVTWWBEWAUHUJEUPWTBUQXAGUQXAXXFUCUDBEUFGXMVHZVKVKBU
+      FUUSGUKXKVFVKVKBYOUUSUKGXLVFVKVKBUURUUTUKGXLVFVKVKBUKUVAGWWMXKVFVKBUVAULG
+      XRVFVKVKBULUVBGWUIXKVFVKBUVBUFGXRVFZVKBUFUVCGXSVFZWFWOWGWHAWUGUVIVUJAWUFU
+      VHUMAWUFULUVCWXCUJZULUVCWXEUJZUIUJZUPZWUFUVHUPAWXBUYKWUOUSZUSXXNAWXBXXOWX
+      HAUYKWUOUYLWVQVKZVKUURUUTUVCULYAVFAXXMUVHWUFAXXKUVGXXLUUTUIAXXKULUVCWXJUJ
+      ZULUVCWXLUJZUIUJZUPZXXKUVGUPAWXIXXOUSXXTAWXIXXOWXOXXPVKUUMUUQUVCULYAVFAXX
+      SUVGXXKAXXQUUMXXRUVFUIAXXQULUVCWXQUJZULUVCWXSUJZUIUJZUPZXXQUUMUPAWXPXXOUS
+      XYDAWXPXXOWYCXXPVKYOUULUVCULYAVFAXYCUUMXXQAXYAYOXYBUULUIAXYAULUVCWYDUJZUL
+      UVCWYFUJZUIUJZUPZXYAYOUPAVWGXXOUSXYHAVWGXXOVWJXXPVKYNDUVCULYAVFAXYGYOXYAA
+      XYEYNXYFDUIAXYEULUVCWYJUJZULUVCWYLUJZUIUJZUPZXYEYNUPAVWPXXOUSXYLAVWPXXOVW
+      SXXPVKYMCUVCULYAVFAXYKYNXYEAXYIYMXYJCUIAUXMUYKWUOYJZUFULXFWSZUSXYIYMUPAXY
+      MXYNAUXMUYKWUOUXNUYLWVQYBXYNAYCVDVKUVCULUFYDVFAXXOWYSUSXYJCUPAXXOWYSXXPMV
+      KBCUVCGULYEVFWFWGWHAXXOXUCUSXYFDUPAXXOXUCXXPPVKBDUVCGULYEVFWFWGWHZAXXOXUF
+      USXYBUULUPAXXOXUFXXPXUHVKBUULUVCGULYEVFWFWGWHAXXRUKUVCXUKUJZUMUHZUPZXXRUV
+      FUPAXXRWWMWUJXUKUJZUMUHZUPZXYRAWVCUYKWUOYUAWVHUYLWVQUUPUVCULWNVQAXYTXYQXX
+      RAXYSXYPUMAWWMUKWUJUVCXUKWWMUKUPAXHVDXXJWFWOWGWHAXYQUVFXXRAXYPUVEUMAXYPUK
+      UVCXVCUJZUKUVCXVEUJZUIUJZUPZXYPUVEUPAXVBUYCWUOUSZUSYUEAXVBYUFXVHAUYCWUOUY
+      DWVQVKZVKYRUUOUVCUKYAVFAYUDUVEXYPAYUBUVDYUCUUOUIAYUBUKUVCXVIUJZYUHUIUJZUP
+      ZYUBUVDUPAVXOYUFUSYUJAVXOYUFVXRYUGVKYQYQUVCUKYAVFAYUIUVDYUBAYUHUVCYUHUVCU
+      IAUYCWUOYUHUVCUPUYDWVQUVCUKYFVHZYUKWFWGWHAYUCUKUVCXVOUJZUKUVCXVQUJZUIUJZU
+      PZYUCUUOUPAXVNYUFUSYUOAXVNYUFXWAYUGVKUUAUUNUVCUKYAVFAYUNUUOYUCAYULUUAYUMU
+      UNUIAYULUKUVCXWBUJZUKUVCWYFUJZUIUJZUPZYULUUAUPAVYJYUFUSYUSAVYJYUFVYMYUGVK
+      YTDUVCUKYAVFAYURUUAYULAYUPYTYUQDUIAYUPUKUVCXWFUJZUKUVCWYLUJZUIUJZUPZYUPYT
+      UPAVYQYUFUSYVCAVYQYUFVYTYUGVKYSCUVCUKYAVFAYVBYTYUPAYUTYSYVACUIAUYKUYCWUOY
+      JZULUKXFWSZUSYUTYSUPAYVDYVEAUYKUYCWUOUYLUYDWVQYBYVEAYKVDVKUVCUKULYDVFAYUF
+      WYSUSYVACUPAYUFWYSYUGMVKBCUVCGUKYEVFWFWGWHAYUFXUCUSYUQDUPAYUFXUCYUGPVKBDU
+      VCGUKYEVFWFWGWHAYUFXWQUSYUMUUNUPAYUFXWQYUGXWSVKBUUNUVCGUKYEVFWFWGWHWFWGWH
+      WOWGWHWFWGWHAXXLXYAULUVCXXAUJZUIUJZUPZXXLUUTUPAXWTXXOUSYVHAXWTXXOXXEXXPVK
+      YOUUSUVCULYAVFAYVGUUTXXLAXYAYOYVFUUSUIXYOAXXOXXFUSYVFUUSUPAXXOXXFXXPXXHVK
+      BUUSUVCGULYEVFWFWGWHWFWGWHWOWGWHWGWHWIWGWHWOAUVLUFUVMYOUVPUIUJZUVRUUAUWBU
+      IUJZUIUJZUMUHZUIUJZYOUWGUIUJZUIUJZWAUHZUJZUPZUVLUWIUPAUVLUFUVMUVHUNUHZWAU
+      HZUJZUPZYVRAUVHUQURZUVJUQURZYWBAUVGUQURZWUQYWCAWURUVFUQURZYWEWVBAUVEUQURZ
+      YWFAUVDUQURZWVDYWGAWUOWUOYWHWVQWVQUVCUVCVGVHZWVGUVDUUOVGVHZUVEVJVFZUUMUVF
+      VGVHZWVMUVGUUTVGVHAUWNYWDUEJWPVFZUVHUVJWEVHAYWAYVQUVLAYVTYVPUFUVMAYVSYVOW
+      AAYVSUVGUNUHZUUTUNUHZUIUJZUPZYVSYVOUPAYWEWUQUSZUVGUWQUPZKUQVBVAZUSYWQAYWR
+      YWTAYWEWUQYWLWVMVKAYWSKUQVUFUVGUWQVUFWURYWFVUEUVGUWQVLAWURVUEWVBVMAYWFVUE
+      YWKVMVUHUUMUVFUWPVPVQVRVSVKUVGUUTKVTVFAYWPYVOYVSAYWNYVMYWOYVNUIAYWNUUMUNU
+      HZUVFUNUHZUIUJZUPZYWNYVMUPAWURYWFUSZUUMUWQUPZKUQVBVAZUSYXDAYXEYXGAWURYWFW
+      VBYWKVKAYXFKUQVUFUUMUWQVUFUXGWUTVUEUUMUWQVLVVNAWUTVUEWVAVMVUHYOUULUWPVPVQ
+      VRVSVKUUMUVFKVTVFAYXCYVMYWNAYXAYVIYXBYVLUIAYXAVVOUVPUIUJZUPZYXAYVIUPAWXPV
+      VTUSYXIAWXPVVTWYCVWBVKYOUULKVTVFAYXHYVIYXAAVVOYOUVPUIVWTWIWGWHAYXBUVEUNUH
+      ZUMUHZUPZYXBYVLUPAYWGYXLYWJUVEWBVFAYXKYVLYXBAYXJYVKUMAYXJUVRUUOUNUHZUIUJZ
+      UPZYXJYVKUPAYWHWVDUSZUVDUWQUPZKUQVBVAZUSYXOAYXPYXRAYWHWVDYWIWVGVKAYXQKUQV
+      UFUVDUWQVUFWUOWUOVUEUVDUWQVLAWUOVUEWVQVMZYXSVUHUVCUVCUWPVPVQVRVSVKUVDUUOK
+      VTVFAYXNYVKYXJAYXMYVJUVRUIAYXMVXTUWBUIUJZUPZYXMYVJUPAXVNVYEUSYYAAXVNVYEXW
+      AVYFVKUUAUUNKVTVFAYXTYVJYXMAVXTUUAUWBUIWUAWIWGWHYGWGWHWOWGWHWFWGWHAYWOVVO
+      UWGUIUJZUPZYWOYVNUPAXWTVVTUSYYCAXWTVVTXXEVWBVKYOUUSKVTVFAYYBYVNYWOAVVOYOU
+      WGUIVWTWIWGWHWFWGWHWOYHWGWHAYVQUWIUVLAYVQUFUVMYVMWAUHUJZUFUVMYVNWAUHUJZUI
+      UJZUPZYVQUWIUPAYVMUQURZYVNUQURZUSZUXMUVMUQURZUSZUSYYGAYYJYYLAYYHYYIAYVIUQ
+      URZYVLUQURZYYHAUXGUVPUQURZYYMUXQAWUTYYOWVAUULWPVFZYOUVPVGVHZAYVKUQURZYYNA
+      UVRUQURZYVJUQURZYYRAYWHYYSYWIUVDWPVFZAUYGUWBUQURZYYTUYOAWVEUUUBWVFUUNWPVF
+      ZUUAUWBVGVHZUVRYVJVGVHZYVKVJVFZYVIYVLVGVHAUXGUWGUQURZYYIUXQAWVKUUUGWVLUUS
+      WPVFZYOUWGVGVHVKAUXMYYKUXNAYWDYYKYWMUVJWPVFZVKZVKYVMYVNUVMUFYAVFAYYFUWIYV
+      QAYYDUWFYYEUWHUIAYYDUFUVMYVIWAUHUJZUFUVMYVLWAUHUJZUIUJZUPZYYDUWFUPAYYMYYN
+      USZYYLUSUUUNAUUUOYYLAYYMYYNYYQUUUFVKUUUJVKYVIYVLUVMUFYAVFAUUUMUWFYYDAUUUK
+      UVQUUULUWEUIAUUUKUFUVMWXQUJZUFUVMUVPWAUHZUJZUIUJZUPZUUUKUVQUPAUXGYYOUSZYY
+      LUSUUUTAUUVAYYLAUXGYYOUXQYYPVKUUUJVKYOUVPUVMUFYAVFAUUUSUVQUUUKAUUUPUVOUUU
+      RUVPUIAUUUPUFUVMWYDUJZUFUVMWYFUJZUIUJZUPZUUUPUVOUPAVWGYYLUSUUVEAVWGYYLVWJ
+      UUUJVKYNDUVMUFYAVFAUUVDUVOUUUPAUUVBUVNUUVCDUIAUUVBUFUVMWYJUJZUFUVMWYLUJZU
+      IUJZUPZUUVBUVNUPAVWPYYLUSUUVIAVWPYYLVWSUUUJVKYMCUVMUFYAVFAUUVHUVNUUVBAUUV
+      FUVMUUVGCUIAUXMYYKUUVFUVMUPUXNUUUIUVMUFYFVHAYYLWYSUSUUVGCUPAYYLWYSUUUJMVK
+      BCUVMGUFYEVFWFWGWHAYYLXUCUSUUVCDUPAYYLXUCUUUJPVKBDUVMGUFYEVFWFWGWHZAYYLWW
+      AWVTWWBUUUQUJUVPUPWTBUQXAGUQXAZUSUUURUVPUPAYYLUUVKUUUJAWUTXUFUUVKWVAXUHBU
+      ULUFGXMVHVKBUVPUVMGUFYEVFWFWGWHAUUULULUVSYVKWAUHZUJZUMUHZUPZUUULUWEUPAUUU
+      LWUIUVSUUVLUJZUMUHZUPZUUVOAYYRUXMYYKUUVRUUUEUXNUUUIYVKUVMUFWNVQAUUVQUUVNU
+      UULAUUVPUUVMUMAWUIULUVSUUVLWVRWIWOWGWHAUUVNUWEUUULAUUVMUWDUMAUUVMULUVSUVR
+      WAUHZUJZULUVSYVJWAUHUJZUIUJZUPZUUVMUWDUPAYYSYYTUSZUYKUVSUQURZUSZUSUUWCAUU
+      WDUUWFAYYSYYTUUUAUUUDVKAUYKUUWEUYLAYYKUXMUUWEUUUIUXNUFUVMYIVHZVKZVKUVRYVJ
+      UVSULYAVFAUUWBUWDUUVMAUUVTUVRUUWAUWCUIAUUWFWWAWVTWWBUUVSUJUVRUPWTBUQXAGUQ
+      XAZUSUUVTUVRUPAUUWFUUWIUUWHAYWHWWAWVTWWBUVDWAUHUJUVDUPWTBUQXAGUQXAZUUWIYW
+      IAWUOWUOUSZWWCWWCUSZUSUUWJAUUWKUUWLAWUOWUOWVQWVQVKAWWCWWCXXIXXIVKVKBUVCUV
+      CUFGXLVFBUVDUFGXMVHVKBUVRUVSGULYEVFAUUWAULUVSXVOUJZULUVSUWBWAUHZUJZUIUJZU
+      PZUUWAUWCUPAUYGUUUBUSZUUWFUSUUWQAUUWRUUWFAUYGUUUBUYOUUUCVKUUWHVKUUAUWBUVS
+      ULYAVFAUUWPUWCUUWAAUUWMUWAUUWOUWBUIAUUWMULUVSXWBUJZULUVSWYFUJZUIUJZUPZUUW
+      MUWAUPAVYJUUWFUSUUXBAVYJUUWFVYMUUWHVKYTDUVSULYAVFAUUXAUWAUUWMAUUWSUVTUUWT
+      DUIAUUWSULUVSXWFUJZULUVSWYLUJZUIUJZUPZUUWSUVTUPAVYQUUWFUSUUXFAVYQUUWFVYTU
+      UWHVKYSCUVSULYAVFAUUXEUVTUUWSAUUXCUVSUUXDCUIAUYKUUWEUUXCUVSUPUYLUUWGUVSUL
+      YFVHAUUWFWYSUSUUXDCUPAUUWFWYSUUWHMVKBCUVSGULYEVFWFWGWHAUUWFXUCUSUUWTDUPAU
+      UWFXUCUUWHPVKBDUVSGULYEVFWFWGWHAUUWFWWAWVTWWBUUWNUJUWBUPWTBUQXAGUQXAZUSUU
+      WOUWBUPAUUWFUUXGUUWHAWVEXWQUUXGWVFXWSBUUNUFGXMVHVKBUWBUVSGULYEVFWFWGWHWFW
+      GWHWOWGWHWFWGWHAYYEUUUPUFUVMUWGWAUHZUJZUIUJZUPZYYEUWHUPAUXGUUUGUSZYYLUSUU
+      XKAUUXLYYLAUXGUUUGUXQUUUHVKUUUJVKYOUWGUVMUFYAVFAUUXJUWHYYEAUUUPUVOUUXIUWG
+      UIUUVJAYYLWWAWVTWWBUUXHUJUWGUPWTBUQXAGUQXAZUSUUXIUWGUPAYYLUUXMUUUJAWVKXXF
+      UUXMWVLXXHBUUSUFGXMVHVKBUWGUVMGUFYEVFWFWGWHWFWGWHWGWHYL $.
+  $}
+
+  ${
+    $d E k $.
+    $d E u $.
+    $d G k $.
+    $d G u $.
+    $d P k $.
+    $d P u $.
+    $d Q k $.
+    $d Q u $.
+    $d R k $.
+    $d R u $.
+    $d Y k $.
+    $d Y u $.
+    $d k u $.
+    lloopbeta.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopbeta.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloopbeta.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopbeta.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopbeta.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloopbeta.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopbeta.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp
+      P ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopbeta.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopbeta.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      E ) u ) = E ) ) $.
+    lloopbeta.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopbeta.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloopbeta.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopbeta.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      R ) u ) = R ) ) $.
+    lloopbeta.y1 $e |- ( ph -> Y e. NN0 ) $.
+    $( Two beta steps of the self application of the loop term ` W ` of ~
+       lloopcdw applied to ` Y ` .  Here ` P ` and ` Q ` are closed terms fixed
+       by the complete development such that the numeral of ` a ` applied to `
+       P ` , ` Q ` and ` f ` reduces to ` f ` applied to the numeral of ` a ` ,
+       for example the terms of ~ lnumcall .  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lloopbeta $p |- ( ph -> ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 )
+        LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar `
+        2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( (
+        ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp ( LAbs ` ( LAbs `
+        ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( (
+        LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q
+        ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) )
+        ) ) LApp Y ) ( t* ` LBeta ) ( ( ( ( ( Y LApp P ) LApp Q ) LApp E ) LApp
+        ( LAbs ` ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q )
+        LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( (
+        ( LVar ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 )
+        LApp P ) LApp Q ) LApp R ) ) ) ) LApp ( LAbs ` ( LAbs ` ( ( ( ( ( (
+        LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 )
+        LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G )
+        ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) ) LApp (
+        ( ( ( ( LLift ` Y ) ` 0 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( ( ( Y
+        LApp P ) LApp Q ) LApp R ) ) ) $=
+      ( cc0 clvar cfv clapp co c2 clabs clbeta crtcl wbr cllift wcel clsub 0nn0
+      cn0 a1i lvarcl syl lappcl2 syl2anc 2nn0 1nn0 labscl lbetasbeta wceq caddc
+      c1 lsubabs syl3anc 0p1e1 wa cv cle wral jca nn0addcld nn0red eqcomi eqled
+      wi 1p1e2 2pos lclvar nn0ge0 lclmono lclapp c3 3nn0 2p1e3 2lt3 1lt3 lclabs
+      clt lcllift oveq12d fveq2d mpbid lsubapp w3a 3jca 0lt1 lsubvarlt lclsubid
+      eqeq2d lsubvareq 1lt2 breq2d lbetasapp1 oveq1d lliftcl lbetastr ) AUFUGUH
+      ZCUIUJZDUIUJZHUIUJZUKUGUHZYAUIUJZVLUGUHZCUIUJZDUIUJZIUIUJZUIUJZULUHZUIUJZ
+      XSEUIUJZUIUJZULUHZULUHZYMUIUJZJUIUJZXTYNYFUIUJZULUHZUIUJZYJUIUJZULUHZJUIU
+      JZUMUNUHZUOZUUAJCUIUJZDUIUJZHUIUJZYNUFJUPUHUHZCUIUJZDUIUJZIUIUJZUIUJZULUH
+      ZUIUJZUUEEUIUJZUIUJZUUBUOZYOUUOUUBUOAYNYTUUBUOZJUTUQZUUCAYNUFYMYLURUHZUJZ
+      UUBUOZUUQAYLUTUQZYMUTUQZUVAAYKUTUQZUVBAYIUTUQZYJUTUQZUVDAXTUTUQZYHUTUQZUV
+      EAXSUTUQZHUTUQZUVGAXRUTUQZDUTUQZUVIAXQUTUQZCUTUQZUVKAUFUTUQZUVMUVOAUSVAZU
+      FVBVCZLXQCVDVEZOXRDVDVEZSXSHVDVEZAYGUTUQZUVHAYBUTUQZYFUTUQZUWAAYAUTUQZUWD
+      UWBAUKUTUQZUWDUWEAVFVAZUKVBVCZUWGYAYAVDVEZAYEUTUQZIUTUQZUWCAYDUTUQZUVLUWI
+      AYCUTUQZUVNUWKAVLUTUQZUWLUWMAVGVAZVLVBVCZLYCCVDVEZOYDDVDVEZUAYEIVDVEZYBYF
+      VDVEZYGVHVCZXTYHVDVEZAUVIEUTUQZUVFUVSUCXSEVDVEZYIYJVDVEZYKVHVCZAUVBUVCUXE
+      YLVHVCZYLYMVIVEAUUTYTYNUUBAUUTVLYMYKURUHZUJZULUHZVJZUUTYTVJAUUTUFVLVKUJZU
+      FYMUPUHUHZUXGUJZULUHZVJZUXJAUVDUVOUVCUXOUXDUVPUXFYKYMUFVMVNAUXNUXIUUTAUXM
+      UXHULAUXKVLUXLYMUXGUXKVLVJAVOVAZAUVCUVOVPZUFGVQZVRUOZUXRBVQZYMURUHUJYMVJW
+      EBUTVSGUTVSZVPUXLYMVJAUXQUYAAUVCUVOUXFUVPVTAUVBUVOVPZUXKUXRVRUOUXRUXTUUSU
+      JYLVJZWEBUTVSGUTVSZVPUYAAUYBUYDAUVBUVOUXEUVPVTAUWMUXKUTUQZVPZVLUXKVRUOZVL
+      UXRVRUOUYCWEBUTVSGUTVSZVPZVPUYDAUYFUYIAUWMUYEUWNAUFVLUVPUWNWAVTAUYGUYHAVL
+      UXKAVLUWNWBVLUXKVJAUXKVLVOWCVAWDAUVDUWMVPZVLVLVKUJZUXRVRUOUXRUXTUXGUJYKVJ
+      ZWEBUTVSGUTVSZVPUYHAUYJUYMAUVDUWMUXDUWNVTAUWEUYKUTUQZVPZUKUYKVRUOZUKUXRVR
+      UOZUYLWEBUTVSGUTVSZVPZVPUYMAUYOUYSAUWEUYNUWFAVLVLUWNUWNWAVTAUYPUYRAUKUYKA
+      UKUWFWBUKUYKVJAUYKUKWFWCVAWDAUVEUVFVPZUYQUXRUXTYIURUHZUJYIVJWEBUTVSGUTVSZ
+      UYQUXRUXTYJURUHZUJYJVJWEBUTVSGUTVSZVPZVPUYRAUYTVUEAUVEUVFUXAUXCVTZAVUBVUD
+      AUVGUVHVPZUYQUXRUXTXTURUHZUJXTVJWEBUTVSGUTVSZUYQUXRUXTYHURUHZUJYHVJWEBUTV
+      SGUTVSZVPZVPVUBAVUGVULAUVGUVHUVTUWTVTZAVUIVUKAUVIUVJVPZUYQUXRUXTXSURUHZUJ
+      XSVJWEBUTVSGUTVSZUYQUXRUXTHURUHZUJHVJZWEBUTVSGUTVSZVPZVPVUIAVUNVUTAUVIUVJ
+      UVSSVTZAVUPVUSAUVKUVLVPZUYQUXRUXTXRURUHZUJXRVJWEBUTVSGUTVSZUYQUXRUXTDURUH
+      ZUJDVJZWEBUTVSGUTVSZVPZVPVUPAVVBVVHAUVKUVLUVROVTZAVVDVVGAUVMUVNVPZUYQUXRU
+      XTXQURUHZUJXQVJWEBUTVSGUTVSZUYQUXRUXTCURUHZUJCVJZWEBUTVSGUTVSZVPZVPVVDAVV
+      JVVPAUVMUVNUVQLVTZAVVLVVOAUVOUWEUFUKWRUOZVVLUVPUWFVVRAWGVABUKGUFWHVNAUVOU
+      WEVPZUFUKVRUOZUXSVVNWEBUTVSGUTVSZVPZVPVVOAVVSVWBAUVOUWEUVPUWFVTZAVVTVWAAU
+      WEVVTUWFUKWIVCZMVTVTBUFCGUKWJVCVTVTBXQCUKGWKVCAVVSVVTUXSVVFWEBUTVSGUTVSZV
+      PZVPVVGAVVSVWFVWCAVVTVWEVWDPVTVTBUFDGUKWJVCVTVTBXRDUKGWKVCZAVVSVVTUXSVURW
+      EBUTVSGUTVSZVPZVPVUSAVVSVWIVWCAVVTVWHVWDTVTVTBUFHGUKWJVCVTVTBXSHUKGWKVCAU
+      WAUWEVPZUKVLVKUJZUXRVRUOUXRUXTYGURUHZUJYGVJZWEBUTVSGUTVSZVPVUKAVWJVWNAUWA
+      UWEUWSUWFVTAWLUTUQZVWKUTUQZVPZWLVWKVRUOZWLUXRVRUOZVWMWEBUTVSGUTVSZVPZVPVW
+      NAVWQVXAAVWOVWPVWOAWMVAZAUKVLUWFUWNWAVTAVWRVWTAWLVWKAWLVXBWBWLVWKVJAVWKWL
+      WNWCVAWDAUWBUWCVPZVWSUXRUXTYBURUHZUJYBVJWEBUTVSGUTVSZVWSUXRUXTYFURUHZUJYF
+      VJWEBUTVSGUTVSZVPZVPVWTAVXCVXHAUWBUWCUWHUWRVTZAVXEVXGAUWDUWDVPZVWSUXRUXTY
+      AURUHZUJYAVJWEBUTVSGUTVSZVXLVPZVPVXEAVXJVXMAUWDUWDUWGUWGVTZAVXLVXLAUWEVWO
+      UKWLWRUOZVXLUWFVXBVXOAWOVABWLGUKWHVNZVXPVTVTBYAYAWLGWKVCAUWIUWJVPZVWSUXRU
+      XTYEURUHZUJYEVJWEBUTVSGUTVSZVWSUXRUXTIURUHZUJIVJZWEBUTVSGUTVSZVPZVPVXGAVX
+      QVYCAUWIUWJUWQUAVTZAVXSVYBAUWKUVLVPZVWSUXRUXTYDURUHZUJYDVJWEBUTVSGUTVSZVW
+      SVVFWEBUTVSGUTVSZVPZVPVXSAVYEVYIAUWKUVLUWPOVTZAVYGVYHAUWLUVNVPZVWSUXRUXTY
+      CURUHZUJYCVJWEBUTVSGUTVSZVWSVVNWEBUTVSGUTVSZVPZVPVYGAVYKVYOAUWLUVNUWOLVTZ
+      AVYMVYNAUWMVWOVLWLWRUOZVYMUWNVXBVYQAWPVABWLGVLWHVNAUVOVWOVPZUFWLVRUOZVWAV
+      PZVPVYNAVYRVYTAUVOVWOUVPVXBVTZAVYSVWAAVWOVYSVXBWLWIVCZMVTVTBUFCGWLWJVCVTV
+      TBYCCWLGWKVCAVYRVYSVWEVPZVPVYHAVYRWUCWUAAVYSVWEWUBPVTVTBUFDGWLWJVCVTVTBYD
+      DWLGWKVCAVYRVYSUXSVYAWEBUTVSGUTVSZVPZVPVYBAVYRWUEWUAAVYSWUDWUBUBVTVTBUFIG
+      WLWJVCVTVTBYEIWLGWKVCVTVTBYBYFWLGWKVCVTVTBWLYGGVWKWJVCVTBYGUKGWQVCVTVTBXT
+      YHUKGWKVCAUVIUXBVPZVUPUYQUXRUXTEURUHZUJEVJZWEBUTVSGUTVSZVPZVPVUDAWUFWUJAU
+      VIUXBUVSUCVTZAVUPWUIVWGAVVSVVTUXSWUHWEBUTVSGUTVSZVPZVPWUIAVVSWUMVWCAVVTWU
+      LVWDUDVTVTBUFEGUKWJVCVTVTBXSEUKGWKVCVTVTBYIYJUKGWKVCVTVTBUKYKGUYKWJVCVTBY
+      KVLGWQVCVTVTBVLYLGUXKWJVCVTBYLUFGWQVCZVTBUFYMGWSVCZWTXAXIXBAUXIYTUUTAUXHY
+      SULAUXHVLYMVUAUJZVLYMVUCUJZUIUJZVJZUXHYSVJAUYTUWMUVCVPZVPWUSAUYTWUTVUFAUW
+      MUVCUWNUXFVTZVTYIYJYMVLXCVCAWURYSUXHAWUPYRWUQYJUIAWUPVLYMVUHUJZVLYMVUJUJZ
+      UIUJZVJZWUPYRVJAVUGWUTVPWVEAVUGWUTVUMWVAVTXTYHYMVLXCVCAWVDYRWUPAWVBXTWVCY
+      QUIAWVBVLYMVUOUJZVLYMVUQUJZUIUJZVJZWVBXTVJAVUNWUTVPWVIAVUNWUTVVAWVAVTXSHY
+      MVLXCVCAWVHXTWVBAWVFXSWVGHUIAWVFVLYMVVCUJZVLYMVVEUJZUIUJZVJZWVFXSVJAVVBWU
+      TVPWVMAVVBWUTVVIWVAVTXRDYMVLXCVCAWVLXSWVFAWVJXRWVKDUIAWVJVLYMVVKUJZVLYMVV
+      MUJZUIUJZVJZWVJXRVJAVVJWUTVPWVQAVVJWUTVVQWVAVTXQCYMVLXCVCAWVPXRWVJAWVNXQW
+      VOCUIAUVOUWMUVCXDZUFVLWRUOZVPWVNXQVJAWVRWVSAUVOUWMUVCUVPUWNUXFXEWVSAXFVAV
+      TYMVLUFXGVCAWUTVWAVPWVOCVJAWUTVWAWVAMVTBCYMGVLXHVCWTXIXBAWUTVWEVPWVKDVJAW
+      UTVWEWVAPVTBDYMGVLXHVCWTXIXBZAWUTVWHVPWVGHVJAWUTVWHWVATVTBHYMGVLXHVCWTXIX
+      BAWVCUKYMVWLUJZULUHZVJZWVCYQVJAWVCUYKUXLVWLUJZULUHZVJZWWCAUWAUWMUVCWWFUWS
+      UWNUXFYGYMVLVMVNAWWEWWBWVCAWWDWWAULAUYKUKUXLYMVWLUYKUKVJAWFVAWUOWTXAXIXBA
+      WWBYQWVCAWWAYPULAWWAUKYMVXDUJZUKYMVXFUJZUIUJZVJZWWAYPVJAVXCUWEUVCVPZVPWWJ
+      AVXCWWKVXIAUWEUVCUWFUXFVTZVTYBYFYMUKXCVCAWWIYPWWAAWWGYNWWHYFUIAWWGUKYMVXK
+      UJZWWMUIUJZVJZWWGYNVJAVXJWWKVPWWOAVXJWWKVXNWWLVTYAYAYMUKXCVCAWWNYNWWGAWWM
+      YMWWMYMUIAUWEUVCWWMYMVJUWFUXFYMUKXJVEZWWPWTXIXBAWWHUKYMVXRUJZUKYMVXTUJZUI
+      UJZVJZWWHYFVJAVXQWWKVPWWTAVXQWWKVYDWWLVTYEIYMUKXCVCAWWSYFWWHAWWQYEWWRIUIA
+      WWQUKYMVYFUJZUKYMVVEUJZUIUJZVJZWWQYEVJAVYEWWKVPWXDAVYEWWKVYJWWLVTYDDYMUKX
+      CVCAWXCYEWWQAWXAYDWXBDUIAWXAUKYMVYLUJZUKYMVVMUJZUIUJZVJZWXAYDVJAVYKWWKVPW
+      XHAVYKWWKVYPWWLVTYCCYMUKXCVCAWXGYDWXAAWXEYCWXFCUIAUWMUWEUVCXDZVLUKWRUOZVP
+      WXEYCVJAWXIWXJAUWMUWEUVCUWNUWFUXFXEWXJAXKVAVTYMUKVLXGVCAWWKVWAVPWXFCVJAWW
+      KVWAWWLMVTBCYMGUKXHVCWTXIXBAWWKVWEVPWXBDVJAWWKVWEWWLPVTBDYMGUKXHVCWTXIXBA
+      WWKWUDVPWWRIVJAWWKWUDWWLUBVTBIYMGUKXHVCWTXIXBWTXIXBXAXIXBWTXIXBAWUQWVFVLY
+      MWUGUJZUIUJZVJZWUQYJVJAWUFWUTVPWXMAWUFWUTWUKWVAVTXSEYMVLXCVCAWXLYJWUQAWVF
+      XSWXKEUIWVTAWUTWULVPWXKEVJAWUTWULWVAUDVTBEYMGVLXHVCWTXIXBWTXIXBXAXIXBXLXB
+      UEYNYTJXMVEAUUAUFJYSURUHUJZUUBUOZUUPAYSUTUQZUURWXOAYRUTUQZUVFWXPAUVGYQUTU
+      QZWXQUVTAYPUTUQZWXRAYNUTUQZUWCWXSAUVCUVCWXTUXFUXFYMYMVDVEZUWRYNYFVDVEZYPV
+      HVCZXTYQVDVEZUXCYRYJVDVEUEYSJVIVEAWXNUUOUUAUUBAWXNUFJYRURUHUJZUFJVUCUJZUI
+      UJZVJZWXNUUOVJAWXQUVFVPZUVOUURVPZVPWYHAWYIWYJAWXQUVFWYDUXCVTAUVOUURUVPUEV
+      TZVTYRYJJUFXCVCAWYGUUOWXNAWYEUUMWYFUUNUIAWYEUFJVUHUJZUFJYQURUHUJZUIUJZVJZ
+      WYEUUMVJAUVGWXRVPZWYJVPWYOAWYPWYJAUVGWXRUVTWYCVTWYKVTXTYQJUFXCVCAWYNUUMWY
+      EAWYLUUFWYMUULUIAWYLUFJVUOUJZUFJVUQUJZUIUJZVJZWYLUUFVJAVUNWYJVPWYTAVUNWYJ
+      VVAWYKVTXSHJUFXCVCAWYSUUFWYLAWYQUUEWYRHUIAWYQUFJVVCUJZUFJVVEUJZUIUJZVJZWY
+      QUUEVJAVVBWYJVPXUDAVVBWYJVVIWYKVTXRDJUFXCVCAXUCUUEWYQAXUAUUDXUBDUIAXUAUFJ
+      VVKUJZUFJVVMUJZUIUJZVJZXUAUUDVJAVVJWYJVPXUHAVVJWYJVVQWYKVTXQCJUFXCVCAXUGU
+      UDXUAAXUEJXUFCUIAUVOUURXUEJVJUVPUEJUFXJVEAWYJVWAVPXUFCVJAWYJVWAWYKMVTBCJG
+      UFXHVCWTXIXBAWYJVWEVPXUBDVJAWYJVWEWYKPVTBDJGUFXHVCWTXIXBZAWYJVWHVPWYRHVJA
+      WYJVWHWYKTVTBHJGUFXHVCWTXIXBAWYMVLUUGYPURUHZUJZULUHZVJZWYMUULVJAWYMUXKUUG
+      XUJUJZULUHZVJZXUMAWXSUVOUURXUPWYBUVPUEYPJUFVMVNAXUOXULWYMAXUNXUKULAUXKVLU
+      UGXUJUXPXNXAXIXBAXULUULWYMAXUKUUKULAXUKVLUUGYNURUHZUJZVLUUGVXFUJZUIUJZVJZ
+      XUKUUKVJAWXTUWCVPZUWMUUGUTUQZVPZVPXVAAXVBXVDAWXTUWCWYAUWRVTAUWMXVCUWNAUUR
+      UVOXVCUEUVPUFJXOVEZVTZVTYNYFUUGVLXCVCAXUTUUKXUKAXURYNXUSUUJUIAXVDUXSUXRUX
+      TXUQUJYNVJWEBUTVSGUTVSZVPXURYNVJAXVDXVGXVFAUVCUVCVPZUYAUYAVPZVPXVGAXVHXVI
+      AUVCUVCUXFUXFVTAUYAUYAWUNWUNVTVTBYMYMUFGWKVCVTBYNUUGGVLXHVCAXUSVLUUGVXRUJ
+      ZVLUUGVXTUJZUIUJZVJZXUSUUJVJAVXQXVDVPXVMAVXQXVDVYDXVFVTYEIUUGVLXCVCAXVLUU
+      JXUSAXVJUUIXVKIUIAXVJVLUUGVYFUJZVLUUGVVEUJZUIUJZVJZXVJUUIVJAVYEXVDVPXVQAV
+      YEXVDVYJXVFVTYDDUUGVLXCVCAXVPUUIXVJAXVNUUHXVODUIAXVNVLUUGVYLUJZVLUUGVVMUJ
+      ZUIUJZVJZXVNUUHVJAVYKXVDVPXWAAVYKXVDVYPXVFVTYCCUUGVLXCVCAXVTUUHXVNAXVRUUG
+      XVSCUIAUWMXVCXVRUUGVJUWNXVEUUGVLXJVEAXVDVWAVPXVSCVJAXVDVWAXVFMVTBCUUGGVLX
+      HVCWTXIXBAXVDVWEVPXVODVJAXVDVWEXVFPVTBDUUGGVLXHVCWTXIXBAXVDWUDVPXVKIVJAXV
+      DWUDXVFUBVTBIUUGGVLXHVCWTXIXBWTXIXBXAXIXBWTXIXBAWYFWYQUFJWUGUJZUIUJZVJZWY
+      FUUNVJAWUFWYJVPXWDAWUFWYJWUKWYKVTXSEJUFXCVCAXWCUUNWYFAWYQUUEXWBEUIXUIAWYJ
+      WULVPXWBEVJAWYJWULWYKUDVTBEJGUFXHVCWTXIXBWTXIXBXLXBYOUUAUUOXPVE $.
+  $}
+
+  ${
+    $d C k $.
+    $d C u $.
+    $d E f $.
+    $d G k $.
+    $d G u $.
+    $d G x $.
+    $d G y $.
+    $d P a $.
+    $d P f $.
+    $d P k $.
+    $d P u $.
+    $d P x $.
+    $d P y $.
+    $d Q a $.
+    $d Q f $.
+    $d Q k $.
+    $d Q u $.
+    $d Q x $.
+    $d Q y $.
+    $d R k $.
+    $d R u $.
+    $d V k $.
+    $d V u $.
+    $d V x $.
+    $d V y $.
+    $d X a $.
+    $d X f $.
+    $d Y k $.
+    $d Y u $.
+    $d Y x $.
+    $d Y y $.
+    $d a f $.
+    $d k u $.
+    $d k x $.
+    $d k y $.
+    $d u x $.
+    $d u y $.
+    $d x y $.
+    lloopsel.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopsel.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloopsel.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopsel.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopsel.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloopsel.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopsel.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp P
+      ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopsel.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopsel.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopsel.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloopsel.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopsel.v1 $e |- ( ph -> V e. NN0 ) $.
+    lloopsel.v2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      V ) u ) = V ) ) $.
+    lloopsel.y1 $e |- ( ph -> Y ( t* ` LBeta ) ( LNum ` X ) ) $.
+    lloopsel.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopsel.hc1 $e |- ( ph -> ( E LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum `
+      C ) ) $.
+    lloopsel.hc2 $e |- ( ph -> C e. NN ) $.
+    $( Selection in the loop:  if ` Y ` reduces to the numeral of ` X ` and
+       the test term ` E ` maps it to a positive numeral, the body of the loop,
+       see ~ lloopbeta , reduces to ` V ` applied to the call of the step term
+       ` G ` on ` Y ` .  Here ` P ` and ` Q ` are closed terms fixed by the
+       complete development such that the numeral of ` a ` applied to ` P ` , `
+       Q ` and ` f ` reduces to ` f ` applied to the numeral of ` a ` , for
+       example the terms of ~ lnumcall .  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lloopsel $p |- ( ph -> ( ( ( ( ( Y LApp P ) LApp Q ) LApp E ) LApp (
+        LAbs ` ( V LApp ( ( ( ( ( LLift ` Y ) ` 0 ) LApp P ) LApp Q ) LApp G )
+        ) ) ) LApp ( ( ( Y LApp P ) LApp Q ) LApp R ) ) ( t* ` LBeta ) ( V LApp
+        ( ( ( Y LApp P ) LApp Q ) LApp G ) ) ) $=
+      ( vx vy clapp co cc0 cllift cfv clabs c1 cmin cvv cmpo cn0 csn cxp clbeta
+      cv cseq crtcl wbr clnum wcel lloopcall lbetastr syl2anc lbetascl1 syl a1i
+      0nn0 lliftcl lappcl2 labscl lbetasapp1 nnnn0 eqid lnumbeta2 syl3anc caddc
+      cn wceq nnm1nn0 lappitersuc nn0cnd 1nn0 npcand fveq2d eqeq1d mpbid breq2d
+      clsub lappitercl lbetasbeta wa jca lsubapp wral lclsubid lsublift oveq12d
+      cle wi eqeq2d ) AMDUNUOZEUNUOZIUNUOZKUPMUQURURZDUNUOZEUNUOZJUNUOZUNUOZUSU
+      RZUNUOZXOFUNUOZUNUOZYBCUTVAUOZULUMVBVBYBULVHUNUOVCVDYDVEVFUPVIZURZUNUOZVG
+      VJURZVKZYIKXOJUNUOZUNUOZYJVKZYEYMYJVKAYECVLURZYBUNUOZYDUNUOZYJVKZYQYIYJVK
+      ZYKAYCYPYJVKZYDVDVMZYRAXPYOYJVKZYBVDVMZYTAXPILVLURZUNUOZYJVKUUEYOYJVKUUBA
+      DEGILMNORUAUHUIUBVNUJXPUUEYOVOVPAYAVDVMZUUCAKVDVMZXTVDVMZUUFUFAXSVDVMZJVD
+      VMZUUHAXRVDVMZEVDVMZUUIAXQVDVMZDVDVMZUUKAMVDVMZUPVDVMZUUMAMUUDYJVKUUOUHMU
+      UDVQVRZUUPAVTVSZUPMWAVPZOXQDWBVPZRXREWBVPZUCXSJWBVPZKXTWBVPZYAWCVRZXPYOYB
+      WDVPAXOVDVMZFVDVMUUAAXNVDVMZUULUVEAUUOUUNUVFUUQOMDWBVPRXNEWBVPUEXOFWBVPZY
+      CYPYDWDVPAYQCYGURZYJVKZYSACVDVMZUUCUUAUVIACWJVMZUVJUKCWEVRZUVDUVGULUMYGYB
+      CYDYGWFZWGWHAUVHYIYQYJAYFUTWIUOZYGURZYIWKZUVHYIWKAYFVDVMZUVPAUVKUVQUKCWLV
+      RZULUMYGYBYFYDUVMWMVRAUVOUVHYIAUVNCYGACUTACUVLWNAUTUTVDVMAWOVSWNWPWQWRWSW
+      TWSYEYQYIVOVPAYIUPYHYAXAURUOZYJVKZYNAUUFYHVDVMZUVTUVCAUVQUUCUUAUWAUVRUVDU
+      VGULUMYGYBYFYDUVMXBWHZYAYHXCVPAUVSYMYIYJAUVSUPYHKXAURZUOZUPYHXTXAURUOZUNU
+      OZWKZUVSYMWKAUUGUUHXDZUUPUWAXDZXDUWGAUWHUWIAUUGUUHUFUVBXEAUUPUWAUURUWBXEZ
+      XEKXTYHUPXFVRAUWFYMUVSAUWDKUWEYLUNAUWIUPHVHZXKVKZUWKBVHZUWCUOKWKXLBVDXGHV
+      DXGZXDUWDKWKAUWIUWNUWJUGXEBKYHHUPXHVRAUWEUPYHXSXAURUOZUPYHJXAURZUOZUNUOZW
+      KZUWEYLWKAUUIUUJXDZUWIXDUWSAUWTUWIAUUIUUJUVAUCXEUWJXEXSJYHUPXFVRAUWRYLUWE
+      AUWOXOUWQJUNAUWOUPYHXRXAURUOZUPYHEXAURZUOZUNUOZWKZUWOXOWKAUUKUULXDZUWIXDU
+      XEAUXFUWIAUUKUULUUTRXEUWJXEXREYHUPXFVRAUXDXOUWOAUXAXNUXCEUNAUXAUPYHXQXAUR
+      UOZUPYHDXAURZUOZUNUOZWKZUXAXNWKAUUMUUNXDZUWIXDUXKAUXLUWIAUUMUUNUUSOXEUWJX
+      EXQDYHUPXFVRAUXJXNUXAAUXGMUXIDUNAUUOUUPUWAUXGMWKUUQUURUWBMYHUPXIWHAUWIUWL
+      UWKUWMUXHUODWKXLBVDXGHVDXGZXDUXIDWKAUWIUXMUWJPXEBDYHHUPXHVRXJXMWSAUWIUWLU
+      WKUWMUXBUOEWKXLBVDXGHVDXGZXDUXCEWKAUWIUXNUWJSXEBEYHHUPXHVRXJXMWSAUWIUWLUW
+      KUWMUWPUOJWKXLBVDXGHVDXGZXDUWQJWKAUWIUXOUWJUDXEBJYHHUPXHVRXJXMWSXJXMWSWTW
+      SYEYIYMVOVP $.
+  $}
+
+  ${
+    $d E f $.
+    $d P a $.
+    $d P f $.
+    $d Q a $.
+    $d Q f $.
+    $d R f $.
+    $d X a $.
+    $d X f $.
+    $d a f $.
+    lloophalt.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloophalt.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloophalt.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloophalt.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloophalt.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloophalt.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloophalt.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp
+      P ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloophalt.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloophalt.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloophalt.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloophalt.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloophalt.v1 $e |- ( ph -> V e. NN0 ) $.
+    lloophalt.v2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      V ) u ) = V ) ) $.
+    lloophalt.y1 $e |- ( ph -> Y ( t* ` LBeta ) ( LNum ` X ) ) $.
+    lloophalt.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloophalt.hc1 $e |- ( ph -> ( E LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum `
+      0 ) ) $.
+    $( Halting of the loop:  if ` Y ` reduces to the numeral of ` X ` and
+       the test term ` E ` maps it to the numeral of zero, the body of the loop
+       of ~ lloopsel reduces to the output term ` R ` applied to the numeral of
+       ` X ` .  Here ` P ` and ` Q ` are closed terms fixed by the complete
+       development such that the numeral of ` a ` applied to ` P ` , ` Q ` and
+       ` f ` reduces to ` f ` applied to the numeral of ` a ` , for example the
+       terms of ~ lnumcall .  This is set.mm infrastructure for lambda
+       calculus, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloophalt $p |- ( ph -> ( ( ( ( ( Y LApp P ) LApp Q ) LApp E ) LApp (
+        LAbs ` ( V LApp ( ( ( ( ( LLift ` Y ) ` 0 ) LApp P ) LApp Q ) LApp G )
+        ) ) ) LApp ( ( ( Y LApp P ) LApp Q ) LApp R ) ) ( t* ` LBeta ) ( R LApp
+        ( LNum ` X ) ) ) $=
+      ( clapp co cc0 cllift cfv clabs clbeta crtcl wbr clnum cn0 wcel lloopcall
+      lbetastr syl2anc lbetascl1 syl 0nn0 a1i lliftcl lappcl2 labscl lbetasapp1
+      lfalsered ) ALCUJUKZDUJUKZHUJUKZJULLUMUNUNZCUJUKZDUJUKZIUJUKZUJUKZUOUNZUJ
+      UKZVOEUJUKZUJUKZWDUPUQUNZURZWDEKUSUNZUJUKZWFURWEWIWFURAWEULUSUNZWBUJUKZWD
+      UJUKZWFURZWLWDWFURZWGAWCWKWFURZWDUTVAZWMAVPWJWFURZWBUTVAZWOAVPHWHUJUKZWFU
+      RWSWJWFURWQACDFHKLMNQTUGUHUAVBUIVPWSWJVCVDAWAUTVAZWRAJUTVAVTUTVAZWTUEAVSU
+      TVAZIUTVAXAAVRUTVAZDUTVAZXBAVQUTVAZCUTVAZXCALUTVAZULUTVAZXEALWHWFURXGUGLW
+      HVEVFZXHAVGVHULLVIVDNVQCVJVDQVRDVJVDUBVSIVJVDJVTVJVDWAVKVFZVPWJWBVLVDAVOU
+      TVAZEUTVAWPAVNUTVAZXDXKAXGXFXLXINLCVJVDQVNDVJVDUDVOEVJVDZWCWKWDVLVDAWRWPW
+      NXJXMWBWDVMVDWEWLWDVCVDACDFEKLMNQTUGUHUDVBWEWDWIVCVD $.
+  $}
+
+  ${
+    $d E l $.
+    $d E n $.
+    $d F l $.
+    $d F n $.
+    $d l n $.
+    $( If a term computes the total function ` F ` on numerals, so does its
+       complete development, see ~ lbetasnf .  This is set.mm infrastructure
+       for lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lcompcd $p |- ( ( ( F : NN0 --> NN0 /\ E e. NN0 ) /\ A. n e. NN0 ( E
+        LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( F ` n ) ) ) -> A. n e.
+        NN0 ( ( LCd ` E ) LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( F ` n )
+        ) ) $=
+      ( vl cn0 wcel wa cv clnum cfv clapp co clbeta wbr simpl syl simpr syl2anc
+      wral fveq2d wf crtcl clcdev cdm wn lbetascd lnumcl lbetasapp1 wceq oveq2d
+      id breq12d rspcdva jca ffvelcdm lnumnf lbetasnf ralrimiva wb cbvralvw a1i
+      wtru mptru sylib ) EECUAZBEFZGZBAHZIJZKLZVHCJZIJZMUBJZNZAESZGZBUCJZDHZIJZ
+      KLZVRCJZIJZVMNZDESZVQVIKLZVLVMNZAESZVPWCDEVPVREFZGZBVSKLZVTVMNZWJWBVMNZGZ
+      WBMUDFUEZGWCWIWMWNWIWKWLWIBVQVMNZVSEFZWKWIVFWOWIVGVFWIVPVGVPWHOZVGVOOPZVE
+      VFQPBUFPWIWHWPVPWHQZVRUGPBVQVSUHRWIVNWLAEVRVHVRUIZVJWJVLWBVMWTVIVSBKWTVHV
+      RIWTUKZTUJWTVKWAIWTVHVRCXATTULWIVPVOWQVGVOQPWSUMUNWIWAEFZWNWIVEWHXBWIVGVE
+      WRVEVFOPWSEEVRCUORWAUPPUNWJVTWBUQPURWDWGUSZXCVBWCWFDAEVRVHUIZVTWEWBVLVMXD
+      VSVIVQKXDVRVHIXDUKZTUJXDWAVKIXDVRVHCXETTULUTVAVCVD $.
+  $}
+
+  ${
+    $d C k $.
+    $d C u $.
+    $d E f $.
+    $d E k $.
+    $d E u $.
+    $d G f $.
+    $d G k $.
+    $d G u $.
+    $d P a $.
+    $d P f $.
+    $d P k $.
+    $d P u $.
+    $d Q a $.
+    $d Q f $.
+    $d Q k $.
+    $d Q u $.
+    $d R k $.
+    $d R u $.
+    $d X a $.
+    $d X f $.
+    $d X k $.
+    $d X u $.
+    $d a f $.
+    $d k u $.
+    lloopconv.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopconv.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloopconv.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopconv.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopconv.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloopconv.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopconv.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp
+      P ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopconv.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopconv.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      E ) u ) = E ) ) $.
+    lloopconv.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopconv.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloopconv.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopconv.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      R ) u ) = R ) ) $.
+    lloopconv.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopconv.hc1 $e |- ( ph -> ( E LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum `
+      C ) ) $.
+    lloopconv.hc2 $e |- ( ph -> C e. NN ) $.
+    lloopconv.d1 $e |- ( ph -> ( G LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum `
+      D ) ) $.
+    $( One round of the loop:  if the test term maps the numeral of ` X ` to
+       a positive numeral, the self application of the loop term applied to the
+       numeral of ` X ` reduces to the self application applied to the numeral
+       computed by the step term ` G ` .  Here ` P ` and ` Q ` are closed terms
+       fixed by the complete development such that the numeral of ` a ` applied
+       to ` P ` , ` Q ` and ` f ` reduces to ` f ` applied to the numeral of `
+       a ` , for example the terms of ~ lnumcall .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopconv $p |- ( ph -> ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 )
+        LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar `
+        2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( (
+        ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp ( LAbs ` ( LAbs `
+        ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( (
+        LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q
+        ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) )
+        ) ) LApp ( LNum ` X ) ) ( t* ` LBeta ) ( ( ( LAbs ` ( LAbs ` ( ( ( ( (
+        ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 )
+        LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G )
+        ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp (
+        LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp
+        ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 )
+        LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp
+        Q ) LApp R ) ) ) ) ) LApp ( LNum ` D ) ) ) $=
+      ( cc0 clvar cfv clapp co c2 c1 clabs clnum clbeta crtcl wbr cllift lnumcl
+      cn0 wcel syl lloopbeta 0nn0 lvarcl lappcl2 syl2anc 2nn0 1nn0 labscl wa cv
+      a1i cle clsub wceq wi jca caddc nn0addcld nn0red 0p1e1 eqcomi eqled 1p1e2
+      wral clt 2pos lclvar syl3anc nn0ge0 lclmono lclapp 3nn0 2p1e3 2lt3 lclabs
+      c3 1lt3 lbetasrefl lloopsel lbetastr lloopcall lbetasapp2 ) AUKULUMZEUNUO
+      ZFUNUOZJUNUOZUPULUMZXNUNUOZUQULUMZEUNUOZFUNUOZKUNUOZUNUOZURUMZUNUOZXLGUNU
+      OZUNUOZURUMZURUMZYFUNUOZLUSUMZUNUOZYGYHEUNUOFUNUOZKUNUOZUNUOZUTVAUMZVBZYL
+      YGDUSUMZUNUOZYMVBZYIYPYMVBAYIYJJUNUOYGUKYHVCUMUMEUNUOFUNUOKUNUOUNUOURUMUN
+      UOYJGUNUOUNUOZYMVBYRYLYMVBYNABEFGHIJKYHMNOPQRSTUAUBUCUDUEUFALVEVFYHVEVFZU
+      GLVDVGZVHABCEFGHIJKYGLYHMNOPQRSTUAUCUDUEAYFVEVFZUUAYGVEVFZAYEVEVFZUUAAYDV
+      EVFZUUCAYBVEVFZYCVEVFZUUDAXMVEVFZYAVEVFZUUEAXLVEVFZJVEVFZUUGAXKVEVFZFVEVF
+      ZUUIAXJVEVFZEVEVFZUUKAUKVEVFZUUMUUOAVIVRZUKVJVGZNXJEVKVLZQXKFVKVLZUAXLJVK
+      VLZAXTVEVFZUUHAXOVEVFZXSVEVFZUVAAXNVEVFZUVDUVBAUPVEVFZUVDUVEAVMVRZUPVJVGZ
+      UVGXNXNVKVLZAXRVEVFZKVEVFZUVCAXQVEVFZUULUVIAXPVEVFZUUNUVKAUQVEVFZUVLUVMAV
+      NVRZUQVJVGZNXPEVKVLZQXQFVKVLZUCXRKVKVLZXOXSVKVLZXTVOVGZXMYAVKVLZAUUIGVEVF
+      ZUUFUUSUEXLGVKVLZYBYCVKVLZYDVOVGZYEVOVGZUWFYFYFVKVLZAUUAUUAVPZUKIVQZVSVBZ
+      UWIBVQZYFVTUMUOYFWAWBBVEWKIVEWKZUWLVPZVPUWJUWIUWKYGVTUMUOYGWAWBBVEWKIVEWK
+      AUWHUWMAUUAUUAUWFUWFWCAUWLUWLAUUCUUOVPZUKUQWDUOZUWIVSVBUWIUWKYEVTUMUOYEWA
+      ZWBBVEWKIVEWKZVPUWLAUWNUWQAUUCUUOUWEUUPWCAUVMUWOVEVFZVPZUQUWOVSVBZUQUWIVS
+      VBUWPWBBVEWKIVEWKZVPZVPUWQAUWSUXBAUVMUWRUVNAUKUQUUPUVNWEWCAUWTUXAAUQUWOAU
+      QUVNWFUQUWOWAAUWOUQWGWHVRWIAUUDUVMVPZUQUQWDUOZUWIVSVBUWIUWKYDVTUMUOYDWAZW
+      BBVEWKIVEWKZVPUXAAUXCUXFAUUDUVMUWDUVNWCAUVEUXDVEVFZVPZUPUXDVSVBZUPUWIVSVB
+      ZUXEWBBVEWKIVEWKZVPZVPUXFAUXHUXLAUVEUXGUVFAUQUQUVNUVNWEWCAUXIUXKAUPUXDAUP
+      UVFWFUPUXDWAAUXDUPWJWHVRWIAUUEUUFVPZUXJUWIUWKYBVTUMUOYBWAWBBVEWKIVEWKZUXJ
+      UWIUWKYCVTUMUOYCWAWBBVEWKIVEWKZVPZVPUXKAUXMUXPAUUEUUFUWAUWCWCAUXNUXOAUUGU
+      UHVPZUXJUWIUWKXMVTUMUOXMWAWBBVEWKIVEWKZUXJUWIUWKYAVTUMUOYAWAWBBVEWKIVEWKZ
+      VPZVPUXNAUXQUXTAUUGUUHUUTUVTWCAUXRUXSAUUIUUJVPZUXJUWIUWKXLVTUMUOXLWAWBBVE
+      WKIVEWKZUXJUWIUWKJVTUMUOJWAZWBBVEWKIVEWKZVPZVPUXRAUYAUYEAUUIUUJUUSUAWCAUY
+      BUYDAUUKUULVPZUXJUWIUWKXKVTUMUOXKWAWBBVEWKIVEWKZUXJUWIUWKFVTUMUOFWAZWBBVE
+      WKIVEWKZVPZVPUYBAUYFUYJAUUKUULUURQWCAUYGUYIAUUMUUNVPZUXJUWIUWKXJVTUMUOXJW
+      AWBBVEWKIVEWKZUXJUWIUWKEVTUMUOEWAZWBBVEWKIVEWKZVPZVPUYGAUYKUYOAUUMUUNUUQN
+      WCAUYLUYNAUUOUVEUKUPWLVBZUYLUUPUVFUYPAWMVRBUPIUKWNWOAUUOUVEVPZUKUPVSVBZUW
+      JUYMWBBVEWKIVEWKZVPZVPUYNAUYQUYTAUUOUVEUUPUVFWCZAUYRUYSAUVEUYRUVFUPWPVGZO
+      WCWCBUKEIUPWQVGWCWCBXJEUPIWRVGAUYQUYRUWJUYHWBBVEWKIVEWKZVPZVPUYIAUYQVUDVU
+      AAUYRVUCVUBRWCWCBUKFIUPWQVGWCWCBXKFUPIWRVGZAUYQUYRUWJUYCWBBVEWKIVEWKZVPZV
+      PUYDAUYQVUGVUAAUYRVUFVUBUBWCWCBUKJIUPWQVGWCWCBXLJUPIWRVGAUVAUVEVPZUPUQWDU
+      OZUWIVSVBUWIUWKXTVTUMUOXTWAZWBBVEWKIVEWKZVPUXSAVUHVUKAUVAUVEUVSUVFWCAXCVE
+      VFZVUIVEVFZVPZXCVUIVSVBZXCUWIVSVBZVUJWBBVEWKIVEWKZVPZVPVUKAVUNVURAVULVUMV
+      ULAWSVRZAUPUQUVFUVNWEWCAVUOVUQAXCVUIAXCVUSWFXCVUIWAAVUIXCWTWHVRWIAUVBUVCV
+      PZVUPUWIUWKXOVTUMUOXOWAWBBVEWKIVEWKZVUPUWIUWKXSVTUMUOXSWAWBBVEWKIVEWKZVPZ
+      VPVUQAVUTVVCAUVBUVCUVHUVRWCAVVAVVBAUVDUVDVPZVUPUWIUWKXNVTUMUOXNWAWBBVEWKI
+      VEWKZVVEVPZVPVVAAVVDVVFAUVDUVDUVGUVGWCAVVEVVEAUVEVULUPXCWLVBZVVEUVFVUSVVG
+      AXAVRBXCIUPWNWOZVVHWCWCBXNXNXCIWRVGAUVIUVJVPZVUPUWIUWKXRVTUMUOXRWAWBBVEWK
+      IVEWKZVUPUWIUWKKVTUMUOKWAZWBBVEWKIVEWKZVPZVPVVBAVVIVVMAUVIUVJUVQUCWCAVVJV
+      VLAUVKUULVPZVUPUWIUWKXQVTUMUOXQWAWBBVEWKIVEWKZVUPUYHWBBVEWKIVEWKZVPZVPVVJ
+      AVVNVVQAUVKUULUVPQWCAVVOVVPAUVLUUNVPZVUPUWIUWKXPVTUMUOXPWAWBBVEWKIVEWKZVU
+      PUYMWBBVEWKIVEWKZVPZVPVVOAVVRVWAAUVLUUNUVONWCAVVSVVTAUVMVULUQXCWLVBZVVSUV
+      NVUSVWBAXDVRBXCIUQWNWOAUUOVULVPZUKXCVSVBZUYSVPZVPVVTAVWCVWEAUUOVULUUPVUSW
+      CZAVWDUYSAVULVWDVUSXCWPVGZOWCWCBUKEIXCWQVGWCWCBXPEXCIWRVGAVWCVWDVUCVPZVPV
+      VPAVWCVWHVWFAVWDVUCVWGRWCWCBUKFIXCWQVGWCWCBXQFXCIWRVGAVWCVWDUWJVVKWBBVEWK
+      IVEWKZVPZVPVVLAVWCVWJVWFAVWDVWIVWGUDWCWCBUKKIXCWQVGWCWCBXRKXCIWRVGWCWCBXO
+      XSXCIWRVGWCWCBXCXTIVUIWQVGWCBXTUPIXBVGWCWCBXMYAUPIWRVGAUUIUWBVPZUYBUXJUWI
+      UWKGVTUMUOGWAZWBBVEWKIVEWKZVPZVPUXOAVWKVWNAUUIUWBUUSUEWCAUYBVWMVUEAUYQUYR
+      UWJVWLWBBVEWKIVEWKZVPZVPVWMAUYQVWPVUAAUYRVWOVUBUFWCWCBUKGIUPWQVGWCWCBXLGU
+      PIWRVGWCWCBYBYCUPIWRVGWCWCBUPYDIUXDWQVGWCBYDUQIXBVGWCWCBUQYEIUWOWQVGWCBYE
+      UKIXBVGZVWQWCWCBYFYFUKIWRVGAYSYHYHYMVBYTYHXEVGZUGUHUIXFYIYRYLXGVLAYKYOYMV
+      BZUUBYQAYKKYHUNUOZYMVBVWTYOYMVBVWSAEFHKLYHMNQTVWRUGUCXHUJYKVWTYOXGVLUWGYK
+      YOYGXIVLYIYLYPXGVL $.
+  $}
+
+  ${
+    $d E f $.
+    $d E k $.
+    $d E u $.
+    $d G k $.
+    $d G u $.
+    $d P a $.
+    $d P f $.
+    $d P k $.
+    $d P u $.
+    $d Q a $.
+    $d Q f $.
+    $d Q k $.
+    $d Q u $.
+    $d R f $.
+    $d R k $.
+    $d R u $.
+    $d X a $.
+    $d X f $.
+    $d X k $.
+    $d X u $.
+    $d a f $.
+    $d k u $.
+    lloopout.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopout.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloopout.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopout.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopout.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloopout.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopout.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp P
+      ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopout.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopout.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      E ) u ) = E ) ) $.
+    lloopout.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopout.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloopout.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopout.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      R ) u ) = R ) ) $.
+    lloopout.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopout.hc1 $e |- ( ph -> ( E LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum `
+      0 ) ) $.
+    lloopout.d1 $e |- ( ph -> ( R LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum ` D
+      ) ) $.
+    $( End of the loop:  if the test term maps the numeral of ` X ` to the
+       numeral of zero, the self application of the loop term applied to the
+       numeral of ` X ` reduces to the numeral computed by the output term ` R
+       ` .  Here ` P ` and ` Q ` are closed terms fixed by the complete
+       development such that the numeral of ` a ` applied to ` P ` , ` Q ` and
+       ` f ` reduces to ` f ` applied to the numeral of ` a ` , for example the
+       terms of ~ lnumcall .  This is set.mm infrastructure for lambda
+       calculus, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopout $p |- ( ph -> ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 )
+        LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar `
+        2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( (
+        ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp ( LAbs ` ( LAbs `
+        ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( (
+        LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q
+        ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) )
+        ) ) LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum ` D ) ) $=
+      ( cc0 clvar cfv clapp co c2 c1 clabs clnum clbeta crtcl wbr cllift lnumcl
+      cn0 wcel syl lloopbeta 0nn0 lvarcl lappcl2 syl2anc 2nn0 1nn0 labscl wa cv
+      a1i cle clsub wceq wi jca caddc nn0addcld nn0red 0p1e1 eqcomi eqled 1p1e2
+      wral clt 2pos lclvar syl3anc nn0ge0 lclmono lclapp 3nn0 2p1e3 2lt3 lclabs
+      c3 1lt3 lbetasrefl lloophalt lbetastr ) AUIUJUKZDULUMZEULUMZIULUMZUNUJUKZ
+      XJULUMZUOUJUKZDULUMZEULUMZJULUMZULUMZUPUKZULUMZXHFULUMZULUMZUPUKZUPUKZYBU
+      LUMZKUQUKZULUMZFYDULUMZURUSUKZUTZYFCUQUKZYGUTYEYIYGUTAYEYDDULUMEULUMZIULU
+      MYCUIYDVAUKUKDULUMEULUMJULUMULUMUPUKULUMYJFULUMULUMZYGUTYKYFYGUTYHABDEFGH
+      IJYDLMNOPQRSTUAUBUCUDUEAKVCVDYDVCVDZUFKVBVEZVFABDEFGHIJYCKYDLMNOPQRSTUBUC
+      UDAYBVCVDZYNYCVCVDAYAVCVDZYNAXTVCVDZYOAXRVCVDZXSVCVDZYPAXIVCVDZXQVCVDZYQA
+      XHVCVDZIVCVDZYSAXGVCVDZEVCVDZUUAAXFVCVDZDVCVDZUUCAUIVCVDZUUEUUGAVGVPZUIVH
+      VEZMXFDVIVJZPXGEVIVJZTXHIVIVJZAXPVCVDZYTAXKVCVDZXOVCVDZUUMAXJVCVDZUUPUUNA
+      UNVCVDZUUPUUQAVKVPZUNVHVEZUUSXJXJVIVJZAXNVCVDZJVCVDZUUOAXMVCVDZUUDUVAAXLV
+      CVDZUUFUVCAUOVCVDZUVDUVEAVLVPZUOVHVEZMXLDVIVJZPXMEVIVJZUBXNJVIVJZXKXOVIVJ
+      ZXPVMVEZXIXQVIVJZAUUAFVCVDZYRUUKUDXHFVIVJZXRXSVIVJZXTVMVEZYAVMVEZUVRYBYBV
+      IVJAYNYNVNZUIHVOZVQUTZUVTBVOZYBVRUKUMYBVSVTBVCWIHVCWIZUWCVNZVNUWAUVTUWBYC
+      VRUKUMYCVSVTBVCWIHVCWIAUVSUWDAYNYNUVRUVRWAAUWCUWCAYOUUGVNZUIUOWBUMZUVTVQU
+      TUVTUWBYAVRUKUMYAVSZVTBVCWIHVCWIZVNUWCAUWEUWHAYOUUGUVQUUHWAAUVEUWFVCVDZVN
+      ZUOUWFVQUTZUOUVTVQUTUWGVTBVCWIHVCWIZVNZVNUWHAUWJUWMAUVEUWIUVFAUIUOUUHUVFW
+      CWAAUWKUWLAUOUWFAUOUVFWDUOUWFVSAUWFUOWEWFVPWGAYPUVEVNZUOUOWBUMZUVTVQUTUVT
+      UWBXTVRUKUMXTVSZVTBVCWIHVCWIZVNUWLAUWNUWQAYPUVEUVPUVFWAAUUQUWOVCVDZVNZUNU
+      WOVQUTZUNUVTVQUTZUWPVTBVCWIHVCWIZVNZVNUWQAUWSUXCAUUQUWRUURAUOUOUVFUVFWCWA
+      AUWTUXBAUNUWOAUNUURWDUNUWOVSAUWOUNWHWFVPWGAYQYRVNZUXAUVTUWBXRVRUKUMXRVSVT
+      BVCWIHVCWIZUXAUVTUWBXSVRUKUMXSVSVTBVCWIHVCWIZVNZVNUXBAUXDUXGAYQYRUVMUVOWA
+      AUXEUXFAYSYTVNZUXAUVTUWBXIVRUKUMXIVSVTBVCWIHVCWIZUXAUVTUWBXQVRUKUMXQVSVTB
+      VCWIHVCWIZVNZVNUXEAUXHUXKAYSYTUULUVLWAAUXIUXJAUUAUUBVNZUXAUVTUWBXHVRUKUMX
+      HVSVTBVCWIHVCWIZUXAUVTUWBIVRUKUMIVSZVTBVCWIHVCWIZVNZVNUXIAUXLUXPAUUAUUBUU
+      KTWAAUXMUXOAUUCUUDVNZUXAUVTUWBXGVRUKUMXGVSVTBVCWIHVCWIZUXAUVTUWBEVRUKUMEV
+      SZVTBVCWIHVCWIZVNZVNUXMAUXQUYAAUUCUUDUUJPWAAUXRUXTAUUEUUFVNZUXAUVTUWBXFVR
+      UKUMXFVSVTBVCWIHVCWIZUXAUVTUWBDVRUKUMDVSZVTBVCWIHVCWIZVNZVNUXRAUYBUYFAUUE
+      UUFUUIMWAAUYCUYEAUUGUUQUIUNWJUTZUYCUUHUURUYGAWKVPBUNHUIWLWMAUUGUUQVNZUIUN
+      VQUTZUWAUYDVTBVCWIHVCWIZVNZVNUYEAUYHUYKAUUGUUQUUHUURWAZAUYIUYJAUUQUYIUURU
+      NWNVEZNWAWABUIDHUNWOVEWAWABXFDUNHWPVEAUYHUYIUWAUXSVTBVCWIHVCWIZVNZVNUXTAU
+      YHUYOUYLAUYIUYNUYMQWAWABUIEHUNWOVEWAWABXGEUNHWPVEZAUYHUYIUWAUXNVTBVCWIHVC
+      WIZVNZVNUXOAUYHUYRUYLAUYIUYQUYMUAWAWABUIIHUNWOVEWAWABXHIUNHWPVEAUUMUUQVNZ
+      UNUOWBUMZUVTVQUTUVTUWBXPVRUKUMXPVSZVTBVCWIHVCWIZVNUXJAUYSVUBAUUMUUQUVKUUR
+      WAAXAVCVDZUYTVCVDZVNZXAUYTVQUTZXAUVTVQUTZVUAVTBVCWIHVCWIZVNZVNVUBAVUEVUIA
+      VUCVUDVUCAWQVPZAUNUOUURUVFWCWAAVUFVUHAXAUYTAXAVUJWDXAUYTVSAUYTXAWRWFVPWGA
+      UUNUUOVNZVUGUVTUWBXKVRUKUMXKVSVTBVCWIHVCWIZVUGUVTUWBXOVRUKUMXOVSVTBVCWIHV
+      CWIZVNZVNVUHAVUKVUNAUUNUUOUUTUVJWAAVULVUMAUUPUUPVNZVUGUVTUWBXJVRUKUMXJVSV
+      TBVCWIHVCWIZVUPVNZVNVULAVUOVUQAUUPUUPUUSUUSWAAVUPVUPAUUQVUCUNXAWJUTZVUPUU
+      RVUJVURAWSVPBXAHUNWLWMZVUSWAWABXJXJXAHWPVEAUVAUVBVNZVUGUVTUWBXNVRUKUMXNVS
+      VTBVCWIHVCWIZVUGUVTUWBJVRUKUMJVSZVTBVCWIHVCWIZVNZVNVUMAVUTVVDAUVAUVBUVIUB
+      WAAVVAVVCAUVCUUDVNZVUGUVTUWBXMVRUKUMXMVSVTBVCWIHVCWIZVUGUXSVTBVCWIHVCWIZV
+      NZVNVVAAVVEVVHAUVCUUDUVHPWAAVVFVVGAUVDUUFVNZVUGUVTUWBXLVRUKUMXLVSVTBVCWIH
+      VCWIZVUGUYDVTBVCWIHVCWIZVNZVNVVFAVVIVVLAUVDUUFUVGMWAAVVJVVKAUVEVUCUOXAWJU
+      TZVVJUVFVUJVVMAXBVPBXAHUOWLWMAUUGVUCVNZUIXAVQUTZUYJVNZVNVVKAVVNVVPAUUGVUC
+      UUHVUJWAZAVVOUYJAVUCVVOVUJXAWNVEZNWAWABUIDHXAWOVEWAWABXLDXAHWPVEAVVNVVOUY
+      NVNZVNVVGAVVNVVSVVQAVVOUYNVVRQWAWABUIEHXAWOVEWAWABXMEXAHWPVEAVVNVVOUWAVVB
+      VTBVCWIHVCWIZVNZVNVVCAVVNVWAVVQAVVOVVTVVRUCWAWABUIJHXAWOVEWAWABXNJXAHWPVE
+      WAWABXKXOXAHWPVEWAWABXAXPHUYTWOVEWABXPUNHWTVEWAWABXIXQUNHWPVEAUUAUVNVNZUX
+      MUXAUVTUWBFVRUKUMFVSZVTBVCWIHVCWIZVNZVNUXFAVWBVWEAUUAUVNUUKUDWAAUXMVWDUYP
+      AUYHUYIUWAVWCVTBVCWIHVCWIZVNZVNVWDAUYHVWGUYLAUYIVWFUYMUEWAWABUIFHUNWOVEWA
+      WABXHFUNHWPVEWAWABXRXSUNHWPVEWAWABUNXTHUWOWOVEWABXTUOHWTVEWAWABUOYAHUWFWO
+      VEWABYAUIHWTVEZVWHWAWABYBYBUIHWPVEAYLYDYDYGUTYMYDXCVEUFUGXDYEYKYFXEVJUHYE
+      YFYIXEVJ $.
+  $}
+
+  ${
+    $d C k $.
+    $d C u $.
+    $d E a $.
+    $d E f $.
+    $d E k $.
+    $d E u $.
+    $d G a $.
+    $d G f $.
+    $d G k $.
+    $d G u $.
+    $d P a $.
+    $d P f $.
+    $d P k $.
+    $d P u $.
+    $d Q a $.
+    $d Q f $.
+    $d Q k $.
+    $d Q u $.
+    $d R a $.
+    $d R k $.
+    $d R u $.
+    $d X a $.
+    $d X f $.
+    $d Y a $.
+    $d Y k $.
+    $d Y u $.
+    $d a f $.
+    $d a ph $.
+    $d k u $.
+    lloopdivstep.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopdivstep.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k (
+      LSub ` P ) u ) = P ) ) $.
+    lloopdivstep.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopdivstep.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopdivstep.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k (
+      LSub ` Q ) u ) = Q ) ) $.
+    lloopdivstep.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopdivstep.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a )
+      LApp P ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopdivstep.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopdivstep.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k (
+      LSub ` E ) u ) = E ) ) $.
+    lloopdivstep.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopdivstep.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k (
+      LSub ` G ) u ) = G ) ) $.
+    lloopdivstep.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopdivstep.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k (
+      LSub ` R ) u ) = R ) ) $.
+    lloopdivstep.y1 $e |- ( ph -> Y ( t* ` LBeta ) ( LNum ` X ) ) $.
+    lloopdivstep.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopdivstep.hc1 $e |- ( ph -> ( E LApp ( LNum ` X ) ) ( t* ` LBeta ) (
+      LNum ` C ) ) $.
+    lloopdivstep.hc2 $e |- ( ph -> C e. NN ) $.
+    lloopdivstep.d1 $e |- ( ph -> ( G LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum
+      ` D ) ) $.
+    lloopdivstep.d2 $e |- ( ph -> D e. NN0 ) $.
+    $( The divergence step of the loop:  if ` Y ` reduces to the numeral of
+       ` X ` and the test term maps it to a positive numeral, then two complete
+       developments of the self application of the loop term ` W ` applied to `
+       Y ` reduce to one complete development of the self application of the
+       developed loop term applied to a term that reduces to the numeral
+       computed by the step term.  Here ` P ` and ` Q ` are closed terms fixed
+       by the complete development such that the numeral of ` a ` applied to `
+       P ` , ` Q ` and ` f ` reduces to ` f ` applied to the numeral of ` a ` ,
+       for example the terms of ~ lnumcall .  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lloopdivstep $p |- ( ph -> ( ( LCd ` ( LCd ` ( ( ( LAbs ` ( LAbs ` ( (
+        ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar
+        ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q )
+        LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) )
+        LApp ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E
+        ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar
+        ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P )
+        LApp Q ) LApp R ) ) ) ) ) LApp Y ) ) ) ( t* ` LBeta ) ( LCd ` ( ( (
+        LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` E
+        ) ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( (
+        LVar ` 1 ) LApp P ) LApp Q ) LApp ( LCd ` G ) ) ) ) ) LApp ( ( ( ( LVar
+        ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` R ) ) ) ) ) LApp ( LAbs ` ( LAbs `
+        ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` E ) ) LApp ( LAbs
+        ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P )
+        LApp Q ) LApp ( LCd ` G ) ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp
+        Q ) LApp ( LCd ` R ) ) ) ) ) ) LApp ( ( ( ( LCd ` ( LCd ` Y ) ) LApp P
+        ) LApp Q ) LApp ( LCd ` ( LCd ` G ) ) ) ) ) /\ ( ( ( ( LCd ` ( LCd ` Y
+        ) ) LApp P ) LApp Q ) LApp ( LCd ` ( LCd ` G ) ) ) ( t* ` LBeta ) (
+        LNum ` D ) ) ) $=
+      ( cc0 clvar cfv clapp co c2 c1 clabs clcdev clbeta crtcl wbr clnum cllift
+      cn0 wcel lbetascl1 syl lloopcd2 lcdcl cv clsub wceq wi wral lclcd syl2anc
+      cle 0nn0 a1i lvarcl lappcl2 2nn0 1nn0 labscl wa jca caddc nn0addcld 0p1e1
+      nn0red eqcomi eqled clt 2pos lclvar syl3anc nn0ge0 lclmono lclapp c3 3nn0
+      1p1e2 2lt3 1lt3 lclabs cdm wn lbetascd lbetastr lnumnf lbetasnf lbetascl2
+      2p1e3 lbetasapp1 cn lloopsel eqbrtrd lbetasapp2 wrex wne adantr lappneabs
+      nnnn0 simpr neneqd nrexdv lcdapp breqtrrd lloopcall ) AUNUOUPZEUQURZFUQUR
+      ZJUQURUSUOUPZYQUQURZUTUOUPZEUQURZFUQURZKUQURUQURVAUPUQURYPGUQURUQURVAUPVA
+      UPZUUBUQURMUQURVBUPVBUPZYPJVBUPZUQURZYRUUAKVBUPZUQURZUQURZVAUPZUQURZYPGVB
+      UPZUQURZUQURZVAUPZVAUPZUUOUQURZMVBUPZVBUPZEUQURZFUQURZUUFVBUPZUQURZUQURVB
+      UPZVCVDUPZVEZUVBDVFUPZUVDVEZAUUCUUPVBUPZUVBUQURZUVDVEUVIUVCUVDVEUVEAUUCUU
+      TUUDVBUPZUQURUVHUNUURVGUPUPEUQURFUQURUVAUQURUQURVAUPUQURUUTUUKVBUPZUQURUQ
+      URUVIUVDABEFGHIJKMNOPQRSTUAUBUCUDUEUFUGAMLVFUPZUVDVEZMVHVIZUHMUVLVJVKZVLA
+      BCEFUVKHIUVJUVAUVHLUURNOPQRSTUAAUUDVHVIZUVJVHVIAJVHVIZUVPUBJVMVKZUUDVMVKA
+      UUFVHVIZUVAVHVIZAKVHVIZUVSUDKVMVKZUUFVMVKZAUVSUNIVNZWAVEZUWDBVNZUUFVOUPUR
+      UUFVPZVQBVHVRIVHVRZUWEUWDUWFUVAVOUPURUVAVPVQBVHVRIVHVRUWBAUWAUWEUWDUWFKVO
+      UPURKVPVQBVHVRIVHVRUWHUDUEBKUNIVSVTZBUUFUNIVSVTAUUKVHVIZUVKVHVIAGVHVIZUWJ
+      UFGVMVKZUUKVMVKAUUPVHVIZUVHVHVIZAUUOVHVIZUWOUWMAUUNVHVIZUWOAUUMVHVIZUWPAU
+      UJVHVIZUULVHVIZUWQAUUEVHVIZUUIVHVIZUWRAYPVHVIZUVPUWTAYOVHVIZFVHVIZUXBAYNV
+      HVIZEVHVIZUXCAUNVHVIZUXEUXGAWBWCZUNWDVKZOYNEWEVTZRYOFWEVTZUVRYPUUDWEVTZAU
+      UHVHVIZUXAAYRVHVIZUUGVHVIZUXMAYQVHVIZUXPUXNAUSVHVIZUXPUXQAWFWCZUSWDVKZUXS
+      YQYQWEVTZAUUAVHVIZUVSUXOAYTVHVIZUXDUYAAYSVHVIZUXFUYBAUTVHVIZUYCUYDAWGWCZU
+      TWDVKZOYSEWEVTZRYTFWEVTZUWBUUAUUFWEVTZYRUUGWEVTZUUHWHVKZUUEUUIWEVTZAUXBUW
+      JUWSUXKUWLYPUUKWEVTZUUJUULWEVTZUUMWHVKZUUNWHVKZUYPUUOUUOWEVTZUUPVMVKZAUWM
+      UWEUWDUWFUUPVOUPURUUPVPVQBVHVRIVHVRZUWEUWDUWFUVHVOUPURUVHVPVQBVHVRIVHVRUY
+      QAUWOUWOWIZUWEUWDUWFUUOVOUPURUUOVPVQBVHVRIVHVRZVUAWIZWIUYSAUYTVUBAUWOUWOU
+      YPUYPWJAVUAVUAAUWPUXGWIZUNUTWKURZUWDWAVEUWDUWFUUNVOUPURUUNVPZVQBVHVRIVHVR
+      ZWIVUAAVUCVUFAUWPUXGUYOUXHWJAUYDVUDVHVIZWIZUTVUDWAVEZUTUWDWAVEVUEVQBVHVRI
+      VHVRZWIZWIVUFAVUHVUKAUYDVUGUYEAUNUTUXHUYEWLWJAVUIVUJAUTVUDAUTUYEWNUTVUDVP
+      AVUDUTWMWOWCWPAUWQUYDWIZUTUTWKURZUWDWAVEUWDUWFUUMVOUPURUUMVPZVQBVHVRIVHVR
+      ZWIVUJAVULVUOAUWQUYDUYNUYEWJAUXQVUMVHVIZWIZUSVUMWAVEZUSUWDWAVEZVUNVQBVHVR
+      IVHVRZWIZWIVUOAVUQVVAAUXQVUPUXRAUTUTUYEUYEWLWJAVURVUTAUSVUMAUSUXRWNUSVUMV
+      PAVUMUSXFWOWCWPAUWRUWSWIZVUSUWDUWFUUJVOUPURUUJVPVQBVHVRIVHVRZVUSUWDUWFUUL
+      VOUPURUULVPVQBVHVRIVHVRZWIZWIVUTAVVBVVEAUWRUWSUYLUYMWJAVVCVVDAUWTUXAWIZVU
+      SUWDUWFUUEVOUPURUUEVPVQBVHVRIVHVRZVUSUWDUWFUUIVOUPURUUIVPVQBVHVRIVHVRZWIZ
+      WIVVCAVVFVVIAUWTUXAUXLUYKWJAVVGVVHAUXBUVPWIZVUSUWDUWFYPVOUPURYPVPVQBVHVRI
+      VHVRZVUSUWDUWFUUDVOUPURUUDVPZVQBVHVRIVHVRZWIZWIVVGAVVJVVNAUXBUVPUXKUVRWJA
+      VVKVVMAUXCUXDWIZVUSUWDUWFYOVOUPURYOVPVQBVHVRIVHVRZVUSUWDUWFFVOUPURFVPZVQB
+      VHVRIVHVRZWIZWIVVKAVVOVVSAUXCUXDUXJRWJAVVPVVRAUXEUXFWIZVUSUWDUWFYNVOUPURY
+      NVPVQBVHVRIVHVRZVUSUWDUWFEVOUPUREVPZVQBVHVRIVHVRZWIZWIVVPAVVTVWDAUXEUXFUX
+      IOWJAVWAVWCAUXGUXQUNUSWQVEZVWAUXHUXRVWEAWRWCBUSIUNWSWTAUXGUXQWIZUNUSWAVEZ
+      UWEVWBVQBVHVRIVHVRZWIZWIVWCAVWFVWIAUXGUXQUXHUXRWJZAVWGVWHAUXQVWGUXRUSXAVK
+      ZPWJWJBUNEIUSXBVKWJWJBYNEUSIXCVKAVWFVWGUWEVVQVQBVHVRIVHVRZWIZWIVVRAVWFVWM
+      VWJAVWGVWLVWKSWJWJBUNFIUSXBVKWJWJBYOFUSIXCVKZAVWFVWGUWEVVLVQBVHVRIVHVRZWI
+      ZWIVVMAVWFVWPVWJAVWGVWOVWKAUVQUWEUWDUWFJVOUPURJVPVQBVHVRIVHVRVWOUBUCBJUNI
+      VSVTWJWJBUNUUDIUSXBVKWJWJBYPUUDUSIXCVKAUXMUXQWIZUSUTWKURZUWDWAVEUWDUWFUUH
+      VOUPURUUHVPZVQBVHVRIVHVRZWIVVHAVWQVWTAUXMUXQUYJUXRWJAXDVHVIZVWRVHVIZWIZXD
+      VWRWAVEZXDUWDWAVEZVWSVQBVHVRIVHVRZWIZWIVWTAVXCVXGAVXAVXBVXAAXEWCZAUSUTUXR
+      UYEWLWJAVXDVXFAXDVWRAXDVXHWNXDVWRVPAVWRXDXQWOWCWPAUXNUXOWIZVXEUWDUWFYRVOU
+      PURYRVPVQBVHVRIVHVRZVXEUWDUWFUUGVOUPURUUGVPVQBVHVRIVHVRZWIZWIVXFAVXIVXLAU
+      XNUXOUXTUYIWJAVXJVXKAUXPUXPWIZVXEUWDUWFYQVOUPURYQVPVQBVHVRIVHVRZVXNWIZWIV
+      XJAVXMVXOAUXPUXPUXSUXSWJAVXNVXNAUXQVXAUSXDWQVEZVXNUXRVXHVXPAXGWCBXDIUSWSW
+      TZVXQWJWJBYQYQXDIXCVKAUYAUVSWIZVXEUWDUWFUUAVOUPURUUAVPVQBVHVRIVHVRZVXEUWG
+      VQBVHVRIVHVRZWIZWIVXKAVXRVYAAUYAUVSUYHUWBWJAVXSVXTAUYBUXDWIZVXEUWDUWFYTVO
+      UPURYTVPVQBVHVRIVHVRZVXEVVQVQBVHVRIVHVRZWIZWIVXSAVYBVYEAUYBUXDUYGRWJAVYCV
+      YDAUYCUXFWIZVXEUWDUWFYSVOUPURYSVPVQBVHVRIVHVRZVXEVWBVQBVHVRIVHVRZWIZWIVYC
+      AVYFVYIAUYCUXFUYFOWJAVYGVYHAUYDVXAUTXDWQVEZVYGUYEVXHVYJAXHWCBXDIUTWSWTAUX
+      GVXAWIZUNXDWAVEZVWHWIZWIVYHAVYKVYMAUXGVXAUXHVXHWJZAVYLVWHAVXAVYLVXHXDXAVK
+      ZPWJWJBUNEIXDXBVKWJWJBYSEXDIXCVKAVYKVYLVWLWIZWIVYDAVYKVYPVYNAVYLVWLVYOSWJ
+      WJBUNFIXDXBVKWJWJBYTFXDIXCVKAVYKVYLUWHWIZWIVXTAVYKVYQVYNAVYLUWHVYOUWIWJWJ
+      BUNUUFIXDXBVKWJWJBUUAUUFXDIXCVKWJWJBYRUUGXDIXCVKWJWJBXDUUHIVWRXBVKWJBUUHU
+      SIXIVKWJWJBUUEUUIUSIXCVKAUXBUWJWIZVVKVUSUWDUWFUUKVOUPURUUKVPZVQBVHVRIVHVR
+      ZWIZWIVVDAVYRWUAAUXBUWJUXKUWLWJAVVKVYTVWNAVWFVWGUWEVYSVQBVHVRIVHVRZWIZWIV
+      YTAVWFWUCVWJAVWGWUBVWKAUWKUWEUWDUWFGVOUPURGVPVQBVHVRIVHVRWUBUFUGBGUNIVSVT
+      WJWJBUNUUKIUSXBVKWJWJBYPUUKUSIXCVKWJWJBUUJUULUSIXCVKWJWJBUSUUMIVUMXBVKWJB
+      UUMUTIXIVKWJWJBUTUUNIVUDXBVKWJBUUNUNIXIVKZWUDWJWJBUUOUUOUNIXCVKBUUPUNIVSV
+      TAMUURUVDVEZUVMWIZUVLVCXJZVIXKZWIUURUVLUVDVEAWUFWUHAWUEUVMAMUUQUVDVEZUUQU
+      URUVDVEZWUEAUVNWUIUVOMXLVKAUUQVHVIZWUJAUVNWUKUVOMVMVKZUUQXLVKMUUQUURXMVTU
+      HWJALVHVIWUHUILXNVKWJMUURUVLXOVKZUIAJUVLUQURZUVJUVLUQURZUVDVEZWUNCVFUPZUV
+      DVEZWIZWUQWUGVIXKZWIWUOWUQUVDVEAWUSWUTAWUPWURAJUVJUVDVEZUVLVHVIZWUPAJUUDU
+      VDVEZUUDUVJUVDVEZWVAAUVQWVCUBJXLVKAUVPWVDUVRUUDXLVKJUUDUVJXMVTAUVMWVBUHMU
+      VLXPVKZJUVJUVLXRVTUJWJACVHVIZWUTACXSVIWVFUKCYGVKCXNVKWJWUNWUOWUQXOVKUKXTY
+      AAUVIUVHUVBVBUPZUQURZUVCUVDAUVBWVGUVDVEZUWNUVIWVHUVDVEAUVBVHVIZWVIAUUTVHV
+      IZUVTWVJAUUSVHVIZUXDWVKAUURVHVIZUXFWVLAWUKWVMWULUUQVMVKOUUREWEVTRUUSFWEVT
+      UWCUUTUVAWEVTZUVBXLVKUYRUVBWVGUVHYBVTAUWMWVJWIZUUPNVNZVAUPZVPZNVHYCXKZWIU
+      VCWVHVPAWVOWVSAUWMWVJUYQWVNWJAWVRNVHAWVPVHVIZWIZUUPWVQWWAUWOUWOWVTUUPWVQY
+      DAUWOWVTUYPYEZWWBAWVTYHUUOUUOWVPYFWTYIYJWJUUPUVBNYKVKYLUUCUVIUVCXMVTAUVBU
+      VAUVLUQURZUVDVEWWCUVFUVDVEZUVGAEFHUVALUURNORUAWUMUIUWCYMAKUVLUQURZWWCUVDV
+      EZWWEUVFUVDVEZWIZUVFWUGVIXKZWIWWDAWWHWWIAWWFWWGAKUVAUVDVEZWVBWWFAKUUFUVDV
+      EZUUFUVAUVDVEZWWJAUWAWWKUDKXLVKAUVSWWLUWBUUFXLVKKUUFUVAXMVTWVEKUVAUVLXRVT
+      ULWJADVHVIWWIUMDXNVKWJWWEWWCUVFXOVKUVBWWCUVFXMVTWJ $.
+  $}
+
+  ${
+    $d S u $.
+    $d S v $.
+    $d S w $.
+    $d S z $.
+    $d u v $.
+    $d u w $.
+    $d u z $.
+    $d v w $.
+    $d v z $.
+    $d w z $.
+    $( The iteration of ` S ` from ` X ` , written as in ~ df-klnf , starts
+       at ` X ` , see ~ priterwz0 .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopiter0 $p |- ( X e. V -> ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u
+        ) ) , ( NN0 X. { X } ) ) ` 0 ) = X ) $=
+      ( vw vz wcel cc0 cvv cfv cmpo cn0 csn cxp cseq wceq priterwz0 itercbvwz
+      cv a1i fveq1d eqeq1d mpbid ) EDHZIFGJJFTCKLMENOZIPZKZEQIBAJJBTCKLUFIPZKZE
+      QGFECDRUEUHUJEUEIUGUIUGUIQUEGFABECSUAUBUCUD $.
+  $}
+
+  ${
+    $d S u $.
+    $d S v $.
+    $d S w $.
+    $d S z $.
+    $d u v $.
+    $d u w $.
+    $d u z $.
+    $d v w $.
+    $d v z $.
+    $d w z $.
+    $( The successor step of the iteration of ` S ` written as in ~ df-klnf
+       , see ~ priterwzsuc .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopitersuc $p |- ( K e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> ( S
+        ` u ) ) , ( NN0 X. { X } ) ) ` ( K + 1 ) ) = ( S ` ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` K ) ) ) $=
+      ( vw vz cn0 wcel c1 caddc co cvv cv cfv cmpo cc0 cseq wceq fveq1d csn cxp
+      priterwzsuc itercbvwz a1i fveq2d eqeq12d mpbid ) DHIZDJKLZFGMMFNCOPHEUAUB
+      ZQRZOZDULOZCOZSUJBAMMBNCOPUKQRZOZDUPOZCOZSGFECDUCUIUMUQUOUSUIUJULUPULUPSU
+      IGFABECUDUEZTUIUNURCUIDULUPUTTUFUGUH $.
+  $}
+
+  ${
+    $d S u $.
+    $d S v $.
+    $d S w $.
+    $d S z $.
+    $d u v $.
+    $d u w $.
+    $d u z $.
+    $d v w $.
+    $d v z $.
+    $d w z $.
+    $( The iteration of ` S ` written as in ~ df-klnf stays in ` NN0 ` , see
+       ~ priterwzcl .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopitercl $p |- ( ( S : NN0 --> NN0 /\ X e. NN0 /\ K e. NN0 ) -> (
+        seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` K )
+        e. NN0 ) $=
+      ( vw vz cn0 wf wcel w3a cvv cv cfv cmpo csn cxp cc0 cseq priterwzcl mpbid
+      wceq itercbvwz a1i fveq1d eleq1d ) HHCIEHJDHJKZDFGLLFMCNOHEPQZRSZNZHJDBAL
+      LBMCNOUHRSZNZHJGFECDTUGUJULHUGDUIUKUIUKUBUGGFABECUCUDUEUFUA $.
+  $}
+
+  ${
+    $d H j $.
+    $d H k $.
+    $d H n $.
+    $d H u $.
+    $d P a $.
+    $d P f $.
+    $d P k $.
+    $d P u $.
+    $d P v $.
+    $d Q a $.
+    $d Q f $.
+    $d Q k $.
+    $d Q u $.
+    $d Q v $.
+    $d S a $.
+    $d S f $.
+    $d S j $.
+    $d S k $.
+    $d S n $.
+    $d S u $.
+    $d S v $.
+    $d S w $.
+    $d S z $.
+    $d X a $.
+    $d X f $.
+    $d X j $.
+    $d X k $.
+    $d X n $.
+    $d X u $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a i $.
+    $d a ph $.
+    $d a r $.
+    $d a t $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a z $.
+    $d e f $.
+    $d e k $.
+    $d e n $.
+    $d e u $.
+    $d e v $.
+    $d f g $.
+    $d f i $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f z $.
+    $d g k $.
+    $d g n $.
+    $d g u $.
+    $d g v $.
+    $d i j $.
+    $d i k $.
+    $d i n $.
+    $d i u $.
+    $d j u $.
+    $d j v $.
+    $d k r $.
+    $d k t $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k z $.
+    $d n u $.
+    $d n v $.
+    $d n w $.
+    $d n z $.
+    $d r u $.
+    $d r v $.
+    $d t u $.
+    $d t v $.
+    $d u v $.
+    $d u w $.
+    $d u z $.
+    $d v w $.
+    $d v z $.
+    $d w z $.
+    $d x y $.
+    lloopdivst.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopdivst.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` P ) u ) = P ) ) $.
+    lloopdivst.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopdivst.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopdivst.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` Q ) u ) = Q ) ) $.
+    lloopdivst.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopdivst.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp
+      P ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopdivst.h1 $e |- ( ph -> H : NN0 --> NN0 ) $.
+    lloopdivst.h2 $e |- ( ph -> S : NN0 --> NN0 ) $.
+    lloopdivst.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopdivst.h3 $e |- ( ph -> A. j e. NN0 ( H ` ( seq 0 ( ( u e. _V , v e. _V
+      |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` j ) ) =/= 0 ) $.
+    lloopdivst.z1 $e |- ( ph -> z e. NN0 ) $.
+    lloopdivst.i1 $e |- ( ph -> i e. NN0 ) $.
+    lloopdivst.e1 $e |- ( ph -> e e. NN0 ) $.
+    lloopdivst.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` e ) u ) = e ) ) $.
+    lloopdivst.g1 $e |- ( ph -> g e. NN0 ) $.
+    lloopdivst.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` g ) u ) = g ) ) $.
+    lloopdivst.r1 $e |- ( ph -> r e. NN0 ) $.
+    lloopdivst.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` r ) u ) = r ) ) $.
+    lloopdivst.e6 $e |- ( ph -> A. n e. NN0 ( e LApp ( LNum ` n ) ) ( t* `
+      LBeta ) ( LNum ` ( H ` n ) ) ) $.
+    lloopdivst.g3 $e |- ( ph -> A. n e. NN0 ( g LApp ( LNum ` n ) ) ( t* `
+      LBeta ) ( LNum ` ( S ` n ) ) ) $.
+    lloopdivst.t1 $e |- ( ph -> t ( t* ` LBeta ) ( LNum ` ( seq 0 ( ( u e. _V ,
+      v e. _V |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` i ) ) ) $.
+    lloopdivst.m1 $e |- ( ph -> m e. NN0 ) $.
+    $( Step for ~ lloopdivlem :  for a loop term of the family (built from
+       closed terms ` e ` , ` g ` , ` r ` computing ` H ` and ` S ` , applied
+       to a term ` t ` that reduces to the ` i ` -th iterate of ` S ` from ` X
+       ` , where the search never halts), the developed data form a member of
+       the family for ` ( i + 1 ) ` , and if its ` z ` -th iterated development
+       is not the numeral of ` m ` , then the ` ( z + 1 ) ` -th iterated
+       development of the original term is not.  Here ` P ` and ` Q ` are
+       closed terms fixed by the complete development such that the numeral of
+       ` a ` applied to ` P ` , ` Q ` and ` f ` reduces to ` f ` applied to the
+       numeral of ` a ` , for example the terms of ~ lnumcall .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopdivst $p |- ( ph -> ( ( ( A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k
+        ( LSub ` ( LCd ` e ) ) u ) = ( LCd ` e ) ) /\ A. k e. NN0 A. u e. NN0 (
+        0 <_ k -> ( k ( LSub ` ( LCd ` g ) ) u ) = ( LCd ` g ) ) /\ A. k e. NN0
+        A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` ( LCd ` r ) ) u ) = ( LCd ` r ) )
+        ) /\ ( A. n e. NN0 ( ( LCd ` e ) LApp ( LNum ` n ) ) ( t* ` LBeta ) (
+        LNum ` ( H ` n ) ) /\ A. n e. NN0 ( ( LCd ` g ) LApp ( LNum ` n ) ) (
+        t* ` LBeta ) ( LNum ` ( S ` n ) ) ) /\ ( ( ( ( LCd ` ( LCd ` t ) ) LApp
+        P ) LApp Q ) LApp ( LCd ` ( LCd ` g ) ) ) ( t* ` LBeta ) ( LNum ` ( seq
+        0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` ( i + 1
+        ) ) ) ) /\ ( -. ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0
+        X. { ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q )
+        LApp ( LCd ` e ) ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) )
+        LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp ( LCd ` g ) ) ) ) ) LApp
+        ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` r ) ) ) ) ) LApp (
+        LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` e
+        ) ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( (
+        LVar ` 1 ) LApp P ) LApp Q ) LApp ( LCd ` g ) ) ) ) ) LApp ( ( ( ( LVar
+        ` 0 ) LApp P ) LApp Q ) LApp ( LCd ` r ) ) ) ) ) ) LApp ( ( ( ( LCd ` (
+        LCd ` t ) ) LApp P ) LApp Q ) LApp ( LCd ` ( LCd ` g ) ) ) ) } ) ) ` z
+        ) = ( LNum ` m ) -> -. ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) )
+        , ( NN0 X. { ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp
+        Q ) LApp e ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp (
+        ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp g ) ) ) ) LApp ( ( ( ( LVar ` 0
+        ) LApp P ) LApp Q ) LApp r ) ) ) ) LApp ( LAbs ` ( LAbs ` ( ( ( ( ( (
+        LVar ` 0 ) LApp P ) LApp Q ) LApp e ) LApp ( LAbs ` ( ( ( LVar ` 2 )
+        LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp g )
+        ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp r ) ) ) ) ) LApp t
+        ) } ) ) ` ( z + 1 ) ) = ( LNum ` m ) ) ) ) $=
+      ( vw vx vy cc0 cv cle wbr clcdev cfv clsub co wceq wi cn0 w3a clnum clapp
+      wral clbeta crtcl wa c1 caddc cvv cmpo csn cseq clvar c2 clabs wcel lclcd
+      cxp wn syl2anc 3jca wf jca lcompcd syl itercbvwz a1i fveq1d fveq2d breq2d
+      mpbird lloopitercl syl3anc eleq1d id oveq2d breq12d rspcdva wne cn neeq1d
+      ffvelcdm elnnne0 sylibr lloopdivstep simprd lloopitersuc 0nn0 lvarcl 2nn0
+      adantr lappcl2 1nn0 labscl lcdcl lappneabs simpr eqtrd mpbid lcditershift
+      neneqd nn0cnd eqtr4d lbetascl1 eqid lnumbodycl neeq2d lcditersuc lcditer0
+      lnumval eqeq2d wrex nrexdv lcdapp a1d wrel lbetaex lbetarel simpld neqned
+      cdm cmin nnm1nn0 lcditermono nn0addcld npcand oveq1d breq1d lnumnf eqcomd
+      rtrclndm ex con3d pm2.61dan ) AVGNVHZVIVJZUVMDVHZIVHZVKVLZVMVLVNUVQVOVPDV
+      QWANVQWAZUVNUVMUVOKVHZVKVLZVMVLVNUVTVOVPDVQWANVQWAZUVNUVMUVOSVHZVKVLZVMVL
+      VNUWCVOVPDVQWANVQWAZVRZUVQPVHZVSVLZVTVNUWFQVLZVSVLZWBWCVLZVJPVQWAZUVTUWGV
+      TVNUWFHVLZVSVLZUWJVJPVQWAZWDZEVHZVKVLZVKVLZFVTVNZGVTVNZUVTVKVLZVTVNZLVHZW
+      EWFVNDCWGWGUVOHVLWHVQRWIWPZVGWJZVLZVSVLZUWJVJZVRBVHZDCWGWGUVOVKVLWHZVQVGW
+      KVLZFVTVNZGVTVNZUVQVTVNZWLWKVLZUXOVTVNZWEWKVLZFVTVNZGVTVNZUVTVTVNZVTVNZWM
+      VLZVTVNZUXMUWCVTVNZVTVNZWMVLZWMVLZUYGVTVNZUXBVTVNZWIWPVGWJZVLZOVHZVSVLZVO
+      ZWQZUXIWEWFVNZUXJVQUXMUVPVTVNZUXPUXSUVSVTVNZVTVNZWMVLZVTVNZUXMUWBVTVNZVTV
+      NZWMVLZWMVLZVUEVTVNZUWPVTVNZWIWPVGWJZVLZUYMVOZWQZVPZAUWEUWOUXHAUVRUWAUWDA
+      UVPVQWNZUVNUVMUVOUVPVMVLVNUVPVOVPDVQWANVQWAUVRUNUODUVPVGNWOWRAUVSVQWNZUVN
+      UVMUVOUVSVMVLVNUVSVOVPDVQWANVQWAUWAUPUQDUVSVGNWOWRAUWBVQWNZUVNUVMUVOUWBVM
+      VLVNUWBVOVPDVQWANVQWAUWDURUSDUWBVGNWOWRWSAUWKUWNAVQVQQWTZVUMWDZUVPUWGVTVN
+      ZUWIUWJVJZPVQWAZWDUWKAVUQVUTAVUPVUMUHUNXAUTXAPUVPQXBXCAVQVQHWTZVUNWDZUVSU
+      WGVTVNZUWMUWJVJZPVQWAZWDUWNAVVBVVEAVVAVUNUIUPXAVAXAPUVSHXBXCXAAUXHUXBUXCV
+      DBWGWGVDVHHVLWHUXDVGWJZVLZHVLZVSVLZUWJVJZAVUGVKVLZVKVLZUYIVKVLZUWJVJZVVJA
+      DVVGQVLZVVHFGUWBJNUVPUVSVVGUWPTUAUBUCUDUEUFUGUNUOUPUQURUSAUWPVVGVSVLZUWJV
+      JUWPUXCUXEVLZVSVLZUWJVJZVBAVVPVVRUWPUWJAVVGVVQVSAUXCVVFUXEVVFUXEVOABVDCDR
+      HXDXEXFZXGXHXIAVVGVQWNZVVQVQWNZAVVARVQWNUXCVQWNZVWBUIUJUMCDHUXCRXJXKAVVGV
+      VQVQVVTXLXIZAVUSUVPVVPVTVNZVVOVSVLZUWJVJPVQVVGUWFVVGVOZVURVWEUWIVWFUWJVWG
+      UWGVVPUVPVTVWGUWFVVGVSVWGXMZXGZXNVWGUWHVVOVSVWGUWFVVGQVWHXGXGXOUTVWDXPAVV
+      OVQWNZVVOVGXQZWDVVOXRWNAVWJVWKAVUPVWAVWJUHVWDVQVQVVGQXTWRAVWKVVQQVLZVGXQZ
+      AMVHZUXEVLZQVLZVGXQVWMMVQUXCVWNUXCVOZVWPVWLVGVWQVWOVVQQVWQVWNUXCUXEVWQXMX
+      GXGXSUKUMXPAVVOVWLVGAVVGVVQQVVTXGXSXIXAVVOYAYBAVVDUVSVVPVTVNZVVIUWJVJPVQV
+      VGVWGVVCVWRUWMVVIUWJVWGUWGVVPUVSVTVWIXNVWGUWLVVHVSVWGUWFVVGHVWHXGXGXOVAVW
+      DXPAVVAVWAVVHVQWNUIVWDVQVQVVGHXTWRYCZYDAUXGVVIUXBUWJAUXFVVHVSAUXFVVQHVLZV
+      VHAVWCUXFVWTVOUMCDHUXCRYEXCAVVGVVQHVVTXGUUAXGXHXIWSAUXIVGVOZVULAVXAWDZVUK
+      UYOVXBVUIUYMVXBVUIUYMXQVUFVKVLZUWQVTVNZUYMXQZVXBVXEVXDUYLVEVFWGWGUXQVEVHV
+      TVNWHVQUXKWIWPVGWJZVLZWMVLZWMVLZXQZVXBVXCVQWNZUWQVQWNZVXHVQWNZVXJVXBVUFVQ
+      WNZVXKVXBVUEVQWNZVXOVXNVXBVUDVQWNZVXOVXBVUCVQWNZVXPVXBVUAVQWNZVUBVQWNZVXQ
+      VXBUYQVQWNZUYTVQWNZVXRVXBUXMVQWNZVUMVXTVXBUXLVQWNZGVQWNZVYBVXBUXKVQWNZFVQ
+      WNZVYCVXBVGVQWNZVYEVYGVXBYFXEVGYGZXCAVYFVXAUAYIZUXKFYJZWRAVYDVXAUDYIZUXLG
+      YJZWRZAVUMVXAUNYIUXMUVPYJZWRVXBUYSVQWNZVYAVXBUXPVQWNZUYRVQWNZVYOVXBUXOVQW
+      NZVYRVYPVXBWLVQWNZVYRVYSVXBYHXEWLYGZXCZWUAUXOUXOYJZWRVXBUXSVQWNZVUNVYQVXB
+      UXRVQWNZVYDWUCVXBUXQVQWNZVYFWUDVXBWEVQWNZWUEWUFVXBYKXEWEYGZXCVYIUXQFYJZWR
+      VYKUXRGYJZWRAVUNVXAUPYIUXSUVSYJZWRUXPUYRYJZWRUYSYLZXCUYQUYTYJZWRVXBVYBVUO
+      VXSVYMAVUOVXAURYIUXMUWBYJZWRVUAVUBYJZWRVUCYLZXCVUDYLZXCZWURVUEVUEYJZWRZVU
+      FYMXCVXBUWPVQWNZVXLAWVAVXAAVVSWVAVBUWPVVRUUBXCZYIZUWPYMZXCVXBVXGVQWNZVXMV
+      XBUYLVQWNZWVEAWVFVXAVCYIZVEVFVXFUYLVXFUUCUUDXCVXGYLXCVXCUWQVXHYNXKVXBUYMV
+      XIVXDVXBWVFUYMVXIVOWVGVEVFUYLUUHXCUUEXIVXBVUIVXDUYMVXBVUIVVKVXDVXBVUIUXIV
+      UHVLZVKVLZVOZVUIVVKVOVXBUXIVQWNZWVJAWVKVXAULYICDVUGUXIUUFXCVXBWVIVVKVUIVX
+      BWVHVUGVKVXBWVHVGVUHVLZVUGVXBUXIVGVUHAVXAYOXGVXBVUGVQWNZWVLVUGVOVXBVXNWVA
+      WVMWUTWVCVUFUWPYJZWRCDVUGUUGXCYPXGUUIYQVXBVXNWVAWDZVUFTVHZWMVLZVOZTVQUUJW
+      QZWDVVKVXDVOVXBWVOWVSVXBVXNWVAWUTWVCXAVXBWVRTVQVXBWVPVQWNZWDZVUFWVQWWAVXO
+      VXOWVTVUFWVQXQVXBVXOWVTWURYIZWWBVXBWVTYOVUEVUEWVPYNXKYSUUKXAVUFUWPTUULXCY
+      PXSXIYSUUMAVXAWQZWDZVUJUYNWWDVUJUYNWWDVUJWDZUYMUYKWWEWBWGWNZWBUUNZWDZUYMU
+      YKUWJVJZUYMWBUUSWNWQZVRUYMUYKVOWWEWWHWWIWWJWWEWWFWWGWWFWWEUUOXEWWGWWEUUPX
+      EXAWWEVUIUYKUWJVJZWWIWWDWWKVUJWWDUXIWEUUTVNZWEWFVNZWEWFVNZVUHVLZWWMUYJVLZ
+      UWJVJZWWKWWDWWQWWLUXJVQVVLWIWPVGWJVLZWWLUXJVQVVMWIWPVGWJVLZUWJVJZWWDVVNWW
+      LVQWNZWWTAVVNWWCAVVNVVJVWSUUQYIWWDUXIXRWNZWXAWWDWVKUXIVGXQZWDWXBWWDWVKWXC
+      AWVKWWCULYIZWWDUXIVGAWWCYOUURXAUXIYAYBUXIUVAXCZCDVVLVVMWWLUVBWRWWDWWOWWRW
+      WPWWSUWJWWDWWOWWMUXJVQVVKWIWPVGWJVLZWWRWWDWVMWWMVQWNWWOWXFVOWWDVXNWVAWVMW
+      WDVXOVXOVXNWWDVXPVXOWWDVXQVXPWWDVXRVXSVXQWWDVXTVYAVXRWWDVYBVUMVXTWWDVYCVY
+      DVYBWWDVYEVYFVYCWWDVYGVYEVYGWWDYFXEVYHXCAVYFWWCUAYIZVYJWRAVYDWWCUDYIZVYLW
+      RZAVUMWWCUNYIZVYNWRWWDVYOVYAWWDVYPVYQVYOWWDVYRVYRVYPWWDVYSVYRVYSWWDYHXEVY
+      TXCZWXKWUBWRZWWDWUCVUNVYQWWDWUDVYDWUCWWDWUEVYFWUDWWDWUFWUEWUFWWDYKXEZWUGX
+      CWXGWUHWRWXHWUIWRZAVUNWWCUPYIZWUJWRWUKWRWULXCWUMWRWWDVYBVUOVXSWXIAVUOWWCU
+      RYIZWUNWRWUOWRWUPXCWUQXCZWXQWUSWRAWVAWWCWVBYIZWVNWRZWWDWWLWEWXEWXMUVCCDVU
+      GWWMYRWRWWDVVKVQWNZWXAWXFWWRVOWWDWVMWXTWXSVUGYMXCWXECDVVKWWLYRWRYPWWDUYIV
+      QWNZWXAWWPWWSVOWWDUYHVQWNZUXBVQWNZWYAWWDUYGVQWNZWYDWYBWWDUYFVQWNZWYDWWDUY
+      EVQWNZWYEWWDUYCVQWNZUYDVQWNZWYFWWDUXNVQWNZUYBVQWNZWYGWWDVYBUVQVQWNZWYIWXI
+      WWDVUMWYKWXJUVPYMXCUXMUVQYJWRWWDUYAVQWNZWYJWWDVYPUXTVQWNZWYLWXLWWDWUCUVTV
+      QWNZWYMWXNWWDVUNWYNWXOUVSYMXCZUXSUVTYJWRUXPUXTYJWRUYAYLXCUXNUYBYJWRWWDVYB
+      UWCVQWNZWYHWXIWWDVUOWYPWXPUWBYMXCUXMUWCYJWRUYCUYDYJWRUYEYLXCUYFYLXCZWYQUY
+      GUYGYJWRWWDUWTVQWNZUXAVQWNZWYCWWDUWSVQWNZVYDWYRWWDUWRVQWNZVYFWYTWWDVXLXUA
+      WWDWVAVXLWXRWVDXCUWQYMXCWXGUWRFYJWRWXHUWSGYJWRWWDWYNWYSWYOUVTYMXCUWTUXAYJ
+      WRUYHUXBYJWRWXECDUYIWWLYRWRXOXIWWDWWOVUIWWPUYKUWJWWDWWNUYPVUHWWDWWMUXIWEW
+      FWWDUXIWEWWDUXIWXDYTWWDWEWXMYTUVDZUVEXGWWDWWMUXIUYJXUBXGXOYQYIWWEVUIUYMUY
+      KUWJWWDVUJYOUVFYQWWEWVFWWJWWDWVFVUJAWVFWWCVCYIYIUYLUVGXCWSUYMUYKWBWGUVIXC
+      UVHUVJUVKUVLXA $.
+  $}
+
+  ${
+    $d H a $.
+    $d H d $.
+    $d H e $.
+    $d H g $.
+    $d H i $.
+    $d H j $.
+    $d H k $.
+    $d H m $.
+    $d H n $.
+    $d H p $.
+    $d H q $.
+    $d H r $.
+    $d H t $.
+    $d H u $.
+    $d H w $.
+    $d H x $.
+    $d H y $.
+    $d H z $.
+    $d N e $.
+    $d N g $.
+    $d N i $.
+    $d N m $.
+    $d N r $.
+    $d N t $.
+    $d N x $.
+    $d P a $.
+    $d P d $.
+    $d P e $.
+    $d P f $.
+    $d P g $.
+    $d P h $.
+    $d P i $.
+    $d P k $.
+    $d P m $.
+    $d P p $.
+    $d P q $.
+    $d P r $.
+    $d P t $.
+    $d P u $.
+    $d P v $.
+    $d P w $.
+    $d P x $.
+    $d P y $.
+    $d P z $.
+    $d Q a $.
+    $d Q d $.
+    $d Q e $.
+    $d Q f $.
+    $d Q g $.
+    $d Q h $.
+    $d Q i $.
+    $d Q k $.
+    $d Q m $.
+    $d Q p $.
+    $d Q q $.
+    $d Q r $.
+    $d Q t $.
+    $d Q u $.
+    $d Q v $.
+    $d Q w $.
+    $d Q x $.
+    $d Q y $.
+    $d Q z $.
+    $d S a $.
+    $d S d $.
+    $d S e $.
+    $d S f $.
+    $d S g $.
+    $d S i $.
+    $d S j $.
+    $d S k $.
+    $d S m $.
+    $d S n $.
+    $d S p $.
+    $d S q $.
+    $d S r $.
+    $d S t $.
+    $d S u $.
+    $d S v $.
+    $d S w $.
+    $d S x $.
+    $d S y $.
+    $d S z $.
+    $d X a $.
+    $d X d $.
+    $d X e $.
+    $d X f $.
+    $d X g $.
+    $d X i $.
+    $d X j $.
+    $d X k $.
+    $d X m $.
+    $d X n $.
+    $d X p $.
+    $d X q $.
+    $d X r $.
+    $d X t $.
+    $d X u $.
+    $d X w $.
+    $d X x $.
+    $d X y $.
+    $d X z $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a k $.
+    $d a m $.
+    $d a n $.
+    $d a p $.
+    $d a ph $.
+    $d a q $.
+    $d a r $.
+    $d a t $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a y $.
+    $d a z $.
+    $d d e $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d k $.
+    $d d m $.
+    $d d n $.
+    $d d p $.
+    $d d q $.
+    $d d r $.
+    $d d t $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d y $.
+    $d d z $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e k $.
+    $d e m $.
+    $d e n $.
+    $d e p $.
+    $d e ph $.
+    $d e q $.
+    $d e r $.
+    $d e t $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d f g $.
+    $d f i $.
+    $d f u $.
+    $d f v $.
+    $d f z $.
+    $d g h $.
+    $d g i $.
+    $d g k $.
+    $d g m $.
+    $d g n $.
+    $d g p $.
+    $d g ph $.
+    $d g q $.
+    $d g r $.
+    $d g t $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d h i $.
+    $d h m $.
+    $d h p $.
+    $d h q $.
+    $d h r $.
+    $d h t $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h y $.
+    $d h z $.
+    $d i j $.
+    $d i k $.
+    $d i m $.
+    $d i n $.
+    $d i p $.
+    $d i ph $.
+    $d i q $.
+    $d i r $.
+    $d i t $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d j u $.
+    $d j v $.
+    $d k m $.
+    $d k p $.
+    $d k q $.
+    $d k r $.
+    $d k t $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d m n $.
+    $d m p $.
+    $d m ph $.
+    $d m q $.
+    $d m r $.
+    $d m t $.
+    $d m u $.
+    $d m v $.
+    $d m w $.
+    $d m x $.
+    $d m y $.
+    $d m z $.
+    $d n p $.
+    $d n q $.
+    $d n r $.
+    $d n t $.
+    $d n u $.
+    $d n v $.
+    $d n w $.
+    $d n x $.
+    $d n y $.
+    $d n z $.
+    $d p q $.
+    $d p r $.
+    $d p t $.
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p y $.
+    $d p z $.
+    $d ph r $.
+    $d ph t $.
+    $d ph x $.
+    $d ph z $.
+    $d q r $.
+    $d q t $.
+    $d q u $.
+    $d q v $.
+    $d q w $.
+    $d q y $.
+    $d q z $.
+    $d r t $.
+    $d r u $.
+    $d r v $.
+    $d r w $.
+    $d r x $.
+    $d r y $.
+    $d r z $.
+    $d t u $.
+    $d t v $.
+    $d t w $.
+    $d t x $.
+    $d t y $.
+    $d t z $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d w y $.
+    $d w z $.
+    $d x y $.
+    $d x z $.
+    $d y z $.
+    lloopdivlem.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopdivlem.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` P ) u ) = P ) ) $.
+    lloopdivlem.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopdivlem.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopdivlem.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` Q ) u ) = Q ) ) $.
+    lloopdivlem.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopdivlem.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a )
+      LApp P ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopdivlem.h1 $e |- ( ph -> H : NN0 --> NN0 ) $.
+    lloopdivlem.h2 $e |- ( ph -> S : NN0 --> NN0 ) $.
+    lloopdivlem.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopdivlem.h3 $e |- ( ph -> A. j e. NN0 ( H ` ( seq 0 ( ( u e. _V , v e.
+      _V |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` j ) ) =/= 0 ) $.
+    $( Lemma for ~ lloopdiv :  if the search from ` X ` never halts, then
+       for every ` N ` no ` N ` -th iterate of the complete development of a
+       loop term of the family of ~ lloopdivst is a numeral.  Proved by
+       induction on ` N ` with ~ lloopdivst .  Here ` P ` and ` Q ` are closed
+       terms fixed by the complete development such that the numeral of ` a `
+       applied to ` P ` , ` Q ` and ` f ` reduces to ` f ` applied to the
+       numeral of ` a ` , for example the terms of ~ lnumcall .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopdivlem $p |- ( ( ph /\ N e. NN0 ) -> A. i e. NN0 A. e e. NN0 A. g
+        e. NN0 A. r e. NN0 A. t e. NN0 ( ( ( A. k e. NN0 A. u e. NN0 ( 0 <_ k
+        -> ( k ( LSub ` e ) u ) = e ) /\ A. k e. NN0 A. u e. NN0 ( 0 <_ k -> (
+        k ( LSub ` g ) u ) = g ) /\ A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k (
+        LSub ` r ) u ) = r ) ) /\ ( A. n e. NN0 ( e LApp ( LNum ` n ) ) ( t* `
+        LBeta ) ( LNum ` ( H ` n ) ) /\ A. n e. NN0 ( g LApp ( LNum ` n ) ) (
+        t* ` LBeta ) ( LNum ` ( S ` n ) ) ) /\ t ( t* ` LBeta ) ( LNum ` ( seq
+        0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` i ) ) )
+        -> A. m e. NN0 -. ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , (
+        NN0 X. { ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q )
+        LApp e ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( (
+        ( LVar ` 1 ) LApp P ) LApp Q ) LApp g ) ) ) ) LApp ( ( ( ( LVar ` 0 )
+        LApp P ) LApp Q ) LApp r ) ) ) ) LApp ( LAbs ` ( LAbs ` ( ( ( ( ( (
+        LVar ` 0 ) LApp P ) LApp Q ) LApp e ) LApp ( LAbs ` ( ( ( LVar ` 2 )
+        LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp g )
+        ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp r ) ) ) ) ) LApp t
+        ) } ) ) ` N ) = ( LNum ` m ) ) ) $=
+      ( vx vz vy vq vw vd vp vh cc0 cv cle wbr clsub cfv co wceq cn0 wral clnum
+      wi w3a clapp clbeta crtcl wa cvv cmpo csn cxp clcdev clvar c2 c1 clabs wn
+      cseq caddc id fveq2d eqeq1d notbid ralbidv imbi2d wcel wne a1i lvarcl syl
+      0nn0 adantr lappcl2 syl2anc simpr 2nn0 1nn0 labscl mpbird ralrimiva ex wb
+      eqid wtru eqeq2d cbvralvw biidd breq1d oveq2d sneqd xpeq2d seqeq3d fveq1d
+      3anbi123d imbi12d bitrd oveqd eqeq12d oveq12d oveq1d anbi2d anbi1d breq2d
+      imbi1d wf simp1 simp2 simp3 rspcdva lcdcl mpd lnumbodycl lappneabs neeq2d
+      syl3anc lnumval lcditer0 neeq1d neneqd lloopdivst simpld nn0addcld simprd
+      mptru simpl sylbi nn0indd ) AUTMVAZVBVCZUUQCVAZHVAZVDVEZVFZUUTVGZVKZCVHVI
+      ZMVHVIZUURUUQUUSJVAZVDVEZVFZUVGVGZVKZCVHVIZMVHVIZUURUUQUUSSVAZVDVEZVFZUVN
+      VGZVKZCVHVIZMVHVIZVLZUUTOVAZVJVEZVMVFZUWBPVEVJVEZVNVOVEZVCZOVHVIZUVGUWCVM
+      VFZUWBGVEVJVEZUWFVCZOVHVIZVPZDVAZKVAZCBVQVQUUSGVEVRVHRVSVTUTWGZVEZVJVEZUW
+      FVCZVLZULVAZCBVQVQUUSWAVEVRZVHUTWBVEZEVMVFZFVMVFZUUTVMVFZWCWBVEZUXGVMVFZW
+      DWBVEZEVMVFZFVMVFZUVGVMVFZVMVFZWEVEZVMVFZUXEUVNVMVFZVMVFZWEVEZWEVEZUXSVMV
+      FZUWNVMVFZVSZVTZUTWGZVEZNVAZVJVEZVGZWFZNVHVIZVKZDVHVIZSVHVIZJVHVIZHVHVIZK
+      VHVIUWTUTUYDVEZUYGVGZWFZNVHVIZVKZDVHVIZSVHVIZJVHVIZHVHVIZKVHVIUWTUMVAZUYD
+      VEZUYGVGZWFZNVHVIZVKZDVHVIZSVHVIZJVHVIZHVHVIZKVHVIZUWTVUEWDWHVFZUYDVEZUYG
+      VGZWFZNVHVIZVKZDVHVIZSVHVIZJVHVIZHVHVIZKVHVIZUWTQUYDVEZUYGVGZWFZNVHVIZVKZ
+      DVHVIZSVHVIZJVHVIZHVHVIZKVHVIULUMQUXAUTVGZUYOVUDKVHVVPUYNVUCHVHVVPUYMVUBJ
+      VHVVPUYLVUASVHVVPUYKUYTDVHVVPUYJUYSUWTVVPUYIUYRNVHVVPUYHUYQVVPUYEUYPUYGVV
+      PUXAUTUYDVVPWIWJWKWLWMWNWMWMWMWMWMUXAVUEVGZUYOVUNKVHVVQUYNVUMHVHVVQUYMVUL
+      JVHVVQUYLVUKSVHVVQUYKVUJDVHVVQUYJVUIUWTVVQUYIVUHNVHVVQUYHVUGVVQUYEVUFUYGV
+      VQUXAVUEUYDVVQWIWJWKWLWMWNWMWMWMWMWMUXAVUPVGZUYOVVEKVHVVRUYNVVDHVHVVRUYMV
+      VCJVHVVRUYLVVBSVHVVRUYKVVADVHVVRUYJVUTUWTVVRUYIVUSNVHVVRUYHVURVVRUYEVUQUY
+      GVVRUXAVUPUYDVVRWIWJWKWLWMWNWMWMWMWMWMUXAQVGZUYOVVOKVHVVSUYNVVNHVHVVSUYMV
+      VMJVHVVSUYLVVLSVHVVSUYKVVKDVHVVSUYJVVJUWTVVSUYIVVINVHVVSUYHVVHVVSUYEVVGUY
+      GVVSUXAQUYDVVSWIWJWKWLWMWNWMWMWMWMWMAVUDKVHAUWOVHWOZVPZVUCHVHVWAUUTVHWOZV
+      PZVUBJVHVWCUVGVHWOZVPZVUASVHVWEUVNVHWOZVPZUYTDVHVWGUWNVHWOZVPZUWTUYSVWIUW
+      TVPZUYRNVHVWJUYFVHWOZVPZUYPUYGVWLUYPUYGWPUYAUYGWPZVWLVWMUYAUYFULUNVQVQUXI
+      UXAVMVFVRVHUXCVSVTUTWGZVEZWEVEZWEVEZWPZVWLUXTVHWOZVWHVWPVHWOZVWRVWLUXSVHW
+      OZVXAVWSVWLUXRVHWOZVXAVWLUXQVHWOZVXBVWLUXOVHWOZUXPVHWOZVXCVWLUXFVHWOZUXNV
+      HWOZVXDVWLUXEVHWOZVWBVXFVWLUXDVHWOZFVHWOZVXHVWLUXCVHWOZEVHWOZVXIVWLUTVHWO
+      ZVXKVXMVWLWTWQUTWRWSVWJVXLVWKVWIVXLUWTVWGVXLVWHVWEVXLVWFVWCVXLVWDVWAVXLVW
+      BAVXLVVTUAXAXAXAXAXAXAXAZUXCEXBXCVWJVXJVWKVWIVXJUWTVWGVXJVWHVWEVXJVWFVWCV
+      XJVWDVWAVXJVWBAVXJVVTUDXAXAXAXAXAXAXAZUXDFXBXCZVWJVWBVWKVWIVWBUWTVWGVWBVW
+      HVWEVWBVWFVWCVWBVWDVWAVWBXDXAXAXAXAXAUXEUUTXBXCVWLUXMVHWOZVXGVWLUXHVHWOZU
+      XLVHWOZVXQVWLUXGVHWOZVXTVXRVWLWCVHWOZVXTVYAVWLXEWQWCWRWSZVYBUXGUXGXBXCVWL
+      UXKVHWOZVWDVXSVWLUXJVHWOZVXJVYCVWLUXIVHWOZVXLVYDVWLWDVHWOZVYEVYFVWLXFWQWD
+      WRWSVXNUXIEXBXCVXOUXJFXBXCVWJVWDVWKVWIVWDUWTVWGVWDVWHVWEVWDVWFVWCVWDXDXAX
+      AXAXAUXKUVGXBXCUXHUXLXBXCUXMXGWSUXFUXNXBXCVWLVXHVWFVXEVXPVWJVWFVWKVWIVWFU
+      WTVWGVWFVWHVWEVWFXDXAXAXAUXEUVNXBXCUXOUXPXBXCUXQXGWSUXRXGWSZVYGUXSUXSXBXC
+      ZVWJVWHVWKVWIVWHUWTVWGVWHXDXAXAZVWLVWOVHWOZVWTVWLVWKVYJVWJVWKXDZULUNVWNUY
+      FVWNXLUUAWSVWOXGWSUXTUWNVWPUUBUUDVWLUYGVWQUYAVWLVWKUYGVWQVGVYKULUNUYFUUEW
+      SUUCXHVWLUYPUYAUYGVWLUYAVHWOZUYPUYAVGVWLVWSVWHVYLVYHVYIUXTUWNXBXCBCUYAUUF
+      WSUUGXHUUHXIXJXIXIXIXIXIAVUEVHWOZVPZVUOVPZVYNUURUUQUUSUOVAZVDVEZVFZVYPVGZ
+      VKZCVHVIZMVHVIZUURUUQUUSUPVAZVDVEZVFZWUCVGZVKZCVHVIZMVHVIZUURUUQUUSUNVAZV
+      DVEZVFZWUJVGZVKZCVHVIZMVHVIZVLZVYPUWCVMVFZUWEUWFVCZOVHVIZWUCUWCVMVFZUWJUW
+      FVCZOVHVIZVPZUQVAZURVAZUWPVEZVJVEZUWFVCZVLZVUEUXBVHUXEVYPVMVFZUXHUXKWUCVM
+      VFZVMVFZWEVEZVMVFZUXEWUJVMVFZVMVFZWEVEZWEVEZWVSVMVFZWVEVMVFZVSZVTZUTWGZVE
+      ZUSVAZVJVEZVGZWFZUSVHVIZVKZUQVHVIZUNVHVIZUPVHVIZUOVHVIZURVHVIZVPZVVFVYOWW
+      QXKXMVUOWWPVYNXMVUOWUQWVDWVEUWRUWFVCZVLZWWJVKZUQVHVIZUNVHVIZUPVHVIZUOVHVI
+      ZKVHVIZWWPXMVUNWXDKVHXMVUNUVFWUIWUPVLZUWHWVCVPZWWRVLZVUEUXBVHUXFWVNVMVFZW
+      VPVMVFZWEVEZWEVEZWXLVMVFZWVEVMVFZVSZVTZUTWGZVEZWWGVGZWFZUSVHVIZVKZUQVHVIZ
+      UNVHVIZUPVHVIZHVHVIZWXDXMVUMWYEHVHXMVUMUVFUVMWUPVLZUWMWWRVLZVUEUXBVHUXOWV
+      PVMVFZWEVEZWEVEZWYKVMVFZWVEVMVFZVSZVTZUTWGZVEZWWGVGZWFZUSVHVIZVKZUQVHVIZU
+      NVHVIZJVHVIZWYEXMVULXUCJVHXMVULUWAUWMWWRVLZVUEUXBVHUXTWVEVMVFZVSZVTZUTWGZ
+      VEZWWGVGZWFZUSVHVIZVKZUQVHVIZSVHVIZXUCXMVUKXUOSVHXMVUKUWTVUFWWGVGZWFZUSVH
+      VIZVKZDVHVIZXUOXMVUJXUTDVHXMVUIXUSUWTVUIXUSXKXMVUHXURNUSVHUYFWWFVGZVUGXUQ
+      XVBUYGWWGVUFXVBUYFWWFVJXVBWIWJXNWLXOWQWNWMXVAXUOXKXMXUTXUNDUQVHUWNWVEVGZU
+      WTXUEXUSXUMXVCUWAUWAUWMUWMUWSWWRXVCUWAXPXVCUWMXPXVCUWNWVEUWRUWFXVCWIZXQYC
+      XVCXURXULUSVHXVCXUQXUKXVCVUFXUJWWGXVCVUEUYDXUIXVCUYCXUHUXBUTXVCUYBXUGVHXV
+      CUYAXUFXVCUWNWVEUXTVMXVDXRXSXTYAYBWKWLWMYDXOWQYEWMXUPXUCXKXMXUOXUBSUNVHUV
+      NWUJVGZXUNXUAUQVHXVEXUEWYHXUMWYTXVEUWAWYGUWMUWMWWRWWRXVEUVFUVFUVMUVMUVTWU
+      PXVEUVFXPXVEUVMXPXVEUVSWUOMVHXVEUVRWUNCVHXVEUVQWUMUURXVEUVPWULUVNWUJXVEUV
+      OWUKUUQUUSXVEUVNWUJVDXVEWIZWJYFXVFYGWNWMWMYCXVEUWMXPXVEWWRXPYCXVEXULWYSUS
+      VHXVEXUKWYRXVEXUJWYQWWGXVEVUEXUIWYPXVEXUHWYOUXBUTXVEXUGWYNVHXVEXUFWYMXVEU
+      XTWYLWVEVMXVEUXSWYKUXSWYKVMXVEUXRWYJWEXVEUXQWYIWEXVEUXPWVPUXOVMXVEUVNWUJU
+      XEVMXVFXRXRWJWJZXVGYHYIXSXTYAYBWKWLWMYDWMXOWQYEWMXUDWYEXKXMXUCWYDJUPVHUVG
+      WUCVGZXUBWYCUNVHXVHXUAWYBUQVHXVHWYHWXHWYTWYAXVHWYGWXFUWMWXGWWRWWRXVHUVFUV
+      FUVMWUIWUPWUPXVHUVFXPXVHUVLWUHMVHXVHUVKWUGCVHXVHUVJWUFUURXVHUVIWUEUVGWUCX
+      VHUVHWUDUUQUUSXVHUVGWUCVDXVHWIZWJYFXVIYGWNWMWMXVHWUPXPYCXVHUWLWVCUWHXVHUW
+      KWVBOVHXVHUWIWVAUWJUWFXVHUVGWUCUWCVMXVIYIXQWMYJXVHWWRXPYCXVHWYSWXTUSVHXVH
+      WYRWXSXVHWYQWXRWWGXVHVUEWYPWXQXVHWYOWXPUXBUTXVHWYNWXOVHXVHWYMWXNXVHWYLWXM
+      WVEVMXVHWYKWXLWYKWXLVMXVHWYJWXKWEXVHWYIWXJWEXVHUXOWXIWVPVMXVHUXNWVNUXFVMX
+      VHUXMWVMWEXVHUXLWVLUXHVMXVHUVGWUCUXKVMXVIXRXRWJXRYIWJWJZXVJYHYIXSXTYAYBWK
+      WLWMYDWMWMXOWQYEWMWYFWXDXKXMWYEWXCHUOVHUUTVYPVGZWYDWXBUPVHXVKWYCWXAUNVHXV
+      KWYBWWTUQVHXVKWXHWWSWYAWWJXVKWXFWUQWXGWVDWWRWWRXVKUVFWUBWUIWUIWUPWUPXVKUV
+      EWUAMVHXVKUVDVYTCVHXVKUVCVYSUURXVKUVBVYRUUTVYPXVKUVAVYQUUQUUSXVKUUTVYPVDX
+      VKWIZWJYFXVLYGWNWMWMXVKWUIXPXVKWUPXPYCXVKUWHWUTWVCXVKUWGWUSOVHXVKUWDWURUW
+      EUWFXVKUUTVYPUWCVMXVLYIXQWMYKXVKWWRXPYCXVKWXTWWIUSVHXVKWXSWWHXVKWXRWWEWWG
+      XVKVUEWXQWWDXVKWXPWWCUXBUTXVKWXOWWBVHXVKWXNWWAXVKWXMWVTWVEVMXVKWXLWVSWXLW
+      VSVMXVKWXKWVRWEXVKWXJWVQWEXVKWXIWVOWVPVMXVKUXFWVKWVNVMXVKUUTVYPUXEVMXVLXR
+      YIYIWJWJZXVMYHYIXSXTYAYBWKWLWMYDWMWMWMXOWQYEWMWXEWWPXKXMWXDWWOKURVHUWOWVF
+      VGZWXCWWNUOVHXVNWXBWWMUPVHXVNWXAWWLUNVHXVNWWTWWKUQVHXVNWWSWVJWWJXVNWUQWUQ
+      WVDWVDWWRWVIXVNWUQXPXVNWVDXPXVNUWRWVHWVEUWFXVNUWQWVGVJXVNUWOWVFUWPXVNWIWJ
+      WJYLYCYMWMWMWMWMXOWQYEYJUUMWWQVVEKVHWWQVVTVPZVVDHVHXVOVWBVPZVVCJVHXVPVWDV
+      PZVVBSVHXVQVWFVPZVVADVHXVRVWHVPZUWTVUTXVSUWTVPZVUSNVHXVTVWKVPZVUEUXBVHUXE
+      UUTWAVEZVMVFZUXHUXKUVGWAVEZVMVFZVMVFZWEVEZVMVFZUXEUVNWAVEZVMVFZVMVFZWEVEZ
+      WEVEZXWMVMVFZUWNWAVEZWAVEZEVMVFZFVMVFZXWDWAVEZVMVFZVMVFZVSZVTZUTWGZVEZUYG
+      VGZWFZVUSXWAXXEWWGVGZWFZXXGUSVHUYFWWFUYFVGZXXHXXFXXJWWGUYGXXEXXJWWFUYFVJX
+      XJWIWJXNWLXWAUURUUQUUSXWBVDVEZVFZXWBVGZVKZCVHVIZMVHVIZUURUUQUUSXWDVDVEZVF
+      ZXWDVGZVKZCVHVIZMVHVIZUURUUQUUSXWIVDVEZVFZXWIVGZVKZCVHVIZMVHVIZVLZXWBUWCV
+      MVFZUWEUWFVCZOVHVIZXWDUWCVMVFZUWJUWFVCZOVHVIZVPZXWTUWOWDWHVFZUWPVEZVJVEZU
+      WFVCZVLZXXIUSVHVIZXWAYUAXXGVUSVKZXWAUMBCDEFGHIJKLMNOPRSTXVTVXLVWKXVSVXLUW
+      TXVRVXLVWHXVQVXLVWFXVPVXLVWDXVOVXLVWBWWQVXLVVTVYNVXLWWPAVXLVYMUAXAXAXAXAX
+      AXAXAXAXAZXVTUURUUQUUSEVDVEVFEVGVKCVHVIMVHVIZVWKXVSYUEUWTXVRYUEVWHXVQYUEV
+      WFXVPYUEVWDXVOYUEVWBWWQYUEVVTVYNYUEWWPAYUEVYMUBXAXAXAXAXAXAXAXAXAXVTEWAVE
+      EVGZVWKXVSYUFUWTXVRYUFVWHXVQYUFVWFXVPYUFVWDXVOYUFVWBWWQYUFVVTVYNYUFWWPAYU
+      FVYMUCXAXAXAXAXAXAXAXAXAXVTVXJVWKXVSVXJUWTXVRVXJVWHXVQVXJVWFXVPVXJVWDXVOV
+      XJVWBWWQVXJVVTVYNVXJWWPAVXJVYMUDXAXAXAXAXAXAXAXAXAZXVTUURUUQUUSFVDVEVFFVG
+      VKCVHVIMVHVIZVWKXVSYUHUWTXVRYUHVWHXVQYUHVWFXVPYUHVWDXVOYUHVWBWWQYUHVVTVYN
+      YUHWWPAYUHVYMUEXAXAXAXAXAXAXAXAXAXVTFWAVEFVGZVWKXVSYUIUWTXVRYUIVWHXVQYUIV
+      WFXVPYUIVWDXVOYUIVWBWWQYUIVVTVYNYUIWWPAYUIVYMUFXAXAXAXAXAXAXAXAXAXVTTVAVJ
+      VEZEVMVFFVMVFIVAZVMVFYUKYUJVMVFUWFVCIVHVITVHVIZVWKXVSYULUWTXVRYULVWHXVQYU
+      LVWFXVPYULVWDXVOYULVWBWWQYULVVTVYNYULWWPAYULVYMUGXAXAXAXAXAXAXAXAXAXVTVHV
+      HPYNZVWKXVSYUMUWTXVRYUMVWHXVQYUMVWFXVPYUMVWDXVOYUMVWBWWQYUMVVTVYNYUMWWPAY
+      UMVYMUHXAXAXAXAXAXAXAXAXAXVTVHVHGYNZVWKXVSYUNUWTXVRYUNVWHXVQYUNVWFXVPYUNV
+      WDXVOYUNVWBWWQYUNVVTVYNYUNWWPAYUNVYMUIXAXAXAXAXAXAXAXAXAXVTRVHWOZVWKXVSYU
+      OUWTXVRYUOVWHXVQYUOVWFXVPYUOVWDXVOYUOVWBWWQYUOVVTVYNYUOWWPAYUOVYMUJXAXAXA
+      XAXAXAXAXAXAXVTLVAUWPVEPVEUTWPLVHVIZVWKXVSYUPUWTXVRYUPVWHXVQYUPVWFXVPYUPV
+      WDXVOYUPVWBWWQYUPVVTVYNYUPWWPAYUPVYMUKXAXAXAXAXAXAXAXAXAXVTVYMVWKXVSVYMUW
+      TXVRVYMVWHXVQVYMVWFXVPVYMVWDXVOVYMVWBWWQVYMVVTVYNVYMWWPAVYMXDXAXAXAXAXAXA
+      XAXAXVTVVTVWKXVSVVTUWTXVRVVTVWHXVQVVTVWFXVPVVTVWDXVOVVTVWBWWQVVTXDXAXAXAX
+      AXAXAZXVTVWBVWKXVSVWBUWTXVRVWBVWHXVQVWBVWFXVPVWBVWDXVOVWBXDXAXAXAXAXAZXVT
+      UVFVWKXVTUWAUVFXVTUWTUWAXVSUWTXDZUWAUWMUWSYOWSZUVFUVMUVTYOWSXAXVTVWDVWKXV
+      SVWDUWTXVRVWDVWHXVQVWDVWFXVPVWDXDXAXAXAXAZXVTUVMVWKXVTUWAUVMYUTUVFUVMUVTY
+      PWSXAXVTVWFVWKXVSVWFUWTXVRVWFVWHXVQVWFXDXAXAXAZXVTUVTVWKXVTUWAUVTYUTUVFUV
+      MUVTYQWSXAXVTUWHVWKXVTUWMUWHXVTUWTUWMYUSUWAUWMUWSYPWSZUWHUWLUUNWSXAXVTUWL
+      VWKXVTUWMUWLYVCUWHUWLXDWSXAXVTUWSVWKXVTUWTUWSYUSUWAUWMUWSYQWSXAXVTVWKXDZU
+      UIZUUJXWAXYIXYPWVEXYSUWFVCZVLZVUEUXBVHXWNWVEVMVFZVSZVTZUTWGZVEZWWGVGZWFZU
+      SVHVIZVKZYUAYUBVKUQVHXWTWVEXWTVGZYVGYUAYVOYUBYVQXYIXYIXYPXYPYVFXYTYVQXYIX
+      PYVQXYPXPYVQWVEXWTXYSUWFYVQWIZXQYCYVQYVNXXIUSVHYVQYVMXXHYVQYVLXXEWWGYVQVU
+      EYVKXXDYVQYVJXXCUXBUTYVQYVIXXBVHYVQYVHXXAYVQWVEXWTXWNVMYVRXRXSXTYAYBWKWLW
+      MYDXWAXXPXYBWUPVLZXYPYVFVLZVUEUXBVHXWHWVPVMVFZWEVEZWEVEZYWCVMVFZWVEVMVFZV
+      SZVTZUTWGZVEZWWGVGZWFZUSVHVIZVKZUQVHVIZYVPUQVHVIUNVHXWIWUJXWIVGZYWMYVPUQV
+      HYWOYVTYVGYWLYVOYWOYVSXYIXYPXYPYVFYVFYWOXXPXXPXYBXYBWUPXYHYWOXXPXPYWOXYBX
+      PYWOWUOXYGMVHYWOWUNXYFCVHYWOWUMXYEUURYWOWULXYDWUJXWIYWOWUKXYCUUQUUSYWOWUJ
+      XWIVDYWOWIZWJYFYWPYGWNWMWMYCYWOXYPXPYWOYVFXPYCYWOYWKYVNUSVHYWOYWJYVMYWOYW
+      IYVLWWGYWOVUEYWHYVKYWOYWGYVJUXBUTYWOYWFYVIVHYWOYWEYVHYWOYWDXWNWVEVMYWOYWC
+      XWMYWCXWMVMYWOYWBXWLWEYWOYWAXWKWEYWOWVPXWJXWHVMYWOWUJXWIUXEVMYWPXRXRWJWJZ
+      YWQYHYIXSXTYAYBWKWLWMYDWMXWAXXPWUIWUPVLZXYLWVCVPZYVFVLZVUEUXBVHXWCWVNVMVF
+      ZWVPVMVFZWEVEZWEVEZYXDVMVFZWVEVMVFZVSZVTZUTWGZVEZWWGVGZWFZUSVHVIZVKZUQVHV
+      IZUNVHVIZYWNUNVHVIUPVHXWDWUCXWDVGZYXOYWNUNVHYXQYXNYWMUQVHYXQYWTYVTYXMYWLY
+      XQYWRYVSYWSXYPYVFYVFYXQXXPXXPWUIXYBWUPWUPYXQXXPXPYXQWUHXYAMVHYXQWUGXXTCVH
+      YXQWUFXXSUURYXQWUEXXRWUCXWDYXQWUDXXQUUQUUSYXQWUCXWDVDYXQWIZWJYFYXRYGWNWMW
+      MYXQWUPXPYCYXQWVCXYOXYLYXQWVBXYNOVHYXQWVAXYMUWJUWFYXQWUCXWDUWCVMYXRYIXQWM
+      YJYXQYVFXPYCYXQYXLYWKUSVHYXQYXKYWJYXQYXJYWIWWGYXQVUEYXIYWHYXQYXHYWGUXBUTY
+      XQYXGYWFVHYXQYXFYWEYXQYXEYWDWVEVMYXQYXDYWCYXDYWCVMYXQYXCYWBWEYXQYXBYWAWEY
+      XQYXAXWHWVPVMYXQWVNXWGXWCVMYXQWVMXWFWEYXQWVLXWEUXHVMYXQWUCXWDUXKVMYXRXRXR
+      WJXRYIWJWJZYXSYHYIXSXTYAYBWKWLWMYDWMWMXWAWUQWVDYVFVLZWWJVKZUQVHVIZUNVHVIZ
+      UPVHVIZYXPUPVHVIUOVHXWBVYPXWBVGZYYCYXPUPVHYYEYYBYXOUNVHYYEYYAYXNUQVHYYEYX
+      TYWTWWJYXMYYEWUQYWRWVDYWSYVFYVFYYEWUBXXPWUIWUIWUPWUPYYEWUAXXOMVHYYEVYTXXN
+      CVHYYEVYSXXMUURYYEVYRXXLVYPXWBYYEVYQXXKUUQUUSYYEVYPXWBVDYYEWIZWJYFYYFYGWN
+      WMWMYYEWUIXPYYEWUPXPYCYYEWUTXYLWVCYYEWUSXYKOVHYYEWURXYJUWEUWFYYEVYPXWBUWC
+      VMYYFYIXQWMYKYYEYVFXPYCYYEWWIYXLUSVHYYEWWHYXKYYEWWEYXJWWGYYEVUEWWDYXIYYEW
+      WCYXHUXBUTYYEWWBYXGVHYYEWWAYXFYYEWVTYXEWVEVMYYEWVSYXDWVSYXDVMYYEWVRYXCWEY
+      YEWVQYXBWEYYEWVOYXAWVPVMYYEWVKXWCWVNVMYYEVYPXWBUXEVMYYFXRYIYIWJWJZYYGYHYI
+      XSXTYAYBWKWLWMYDWMWMWMXWAWWOYYDUOVHVIURVHXYQWVFXYQVGZWWNYYDUOVHYYHWWMYYCU
+      PVHYYHWWLYYBUNVHYYHWWKYYAUQVHYYHWVJYXTWWJYYHWUQWUQWVDWVDWVIYVFYYHWUQXPYYH
+      WVDXPYYHWVHXYSWVEUWFYYHWVGXYRVJYYHWVFXYQUWPYYHWIWJWJYLYCYMWMWMWMWMXVTWWPV
+      WKXVSWWPUWTXVRWWPVWHXVQWWPVWFXVPWWPVWDXVOWWPVWBWWQWWPVVTVYNWWPXDXAXAXAXAX
+      AXAXAXWAUWOWDYUQVYFXWAXFWQUUKYRXWAVWBXWBVHWOYURUUTYSWSYRXWAVWDXWDVHWOZYVA
+      UVGYSWSZYRXWAVWFXWIVHWOYVBUVNYSWSYRXWAXWRVHWOZXWSVHWOZXWTVHWOXWAXWQVHWOZV
+      XJYYKXWAXWPVHWOZVXLYYMXWAXWOVHWOZYYNXWAVWHYYOXVTVWHVWKXVSVWHUWTXVRVWHXDXA
+      XAUWNYSWSXWOYSWSYUDXWPEXBXCYUGXWQFXBXCXWAYYIYYLYYJXWDYSWSXWRXWSXBXCYRYTYV
+      DYRXWAYUAYUCYVEUULYTXIXJXIXIXIXIXIUUOUUP $.
+  $}
+
+  ${
+    $d E e $.
+    $d E g $.
+    $d E k $.
+    $d E m $.
+    $d E n $.
+    $d E r $.
+    $d E t $.
+    $d E u $.
+    $d E x $.
+    $d G g $.
+    $d G k $.
+    $d G m $.
+    $d G n $.
+    $d G r $.
+    $d G t $.
+    $d G u $.
+    $d G x $.
+    $d H a $.
+    $d H e $.
+    $d H g $.
+    $d H i $.
+    $d H j $.
+    $d H k $.
+    $d H m $.
+    $d H n $.
+    $d H r $.
+    $d H t $.
+    $d H u $.
+    $d M k $.
+    $d M m $.
+    $d M x $.
+    $d P a $.
+    $d P e $.
+    $d P f $.
+    $d P g $.
+    $d P i $.
+    $d P k $.
+    $d P m $.
+    $d P r $.
+    $d P t $.
+    $d P u $.
+    $d P v $.
+    $d P x $.
+    $d Q a $.
+    $d Q e $.
+    $d Q f $.
+    $d Q g $.
+    $d Q i $.
+    $d Q k $.
+    $d Q m $.
+    $d Q r $.
+    $d Q t $.
+    $d Q u $.
+    $d Q v $.
+    $d Q x $.
+    $d R k $.
+    $d R m $.
+    $d R r $.
+    $d R t $.
+    $d R u $.
+    $d R x $.
+    $d S a $.
+    $d S e $.
+    $d S f $.
+    $d S g $.
+    $d S i $.
+    $d S j $.
+    $d S k $.
+    $d S m $.
+    $d S n $.
+    $d S r $.
+    $d S t $.
+    $d S u $.
+    $d S v $.
+    $d X a $.
+    $d X e $.
+    $d X f $.
+    $d X g $.
+    $d X i $.
+    $d X j $.
+    $d X k $.
+    $d X m $.
+    $d X n $.
+    $d X r $.
+    $d X t $.
+    $d X u $.
+    $d Y k $.
+    $d Y m $.
+    $d Y t $.
+    $d Y x $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a i $.
+    $d a k $.
+    $d a m $.
+    $d a n $.
+    $d a ph $.
+    $d a r $.
+    $d a t $.
+    $d a u $.
+    $d a v $.
+    $d e f $.
+    $d e g $.
+    $d e i $.
+    $d e k $.
+    $d e m $.
+    $d e n $.
+    $d e ph $.
+    $d e r $.
+    $d e t $.
+    $d e u $.
+    $d e v $.
+    $d e x $.
+    $d f g $.
+    $d f i $.
+    $d f u $.
+    $d f v $.
+    $d g i $.
+    $d g k $.
+    $d g m $.
+    $d g n $.
+    $d g ph $.
+    $d g r $.
+    $d g t $.
+    $d g u $.
+    $d g v $.
+    $d g x $.
+    $d i j $.
+    $d i k $.
+    $d i m $.
+    $d i n $.
+    $d i ph $.
+    $d i r $.
+    $d i t $.
+    $d i u $.
+    $d i v $.
+    $d i x $.
+    $d j u $.
+    $d j v $.
+    $d k m $.
+    $d k r $.
+    $d k t $.
+    $d k u $.
+    $d k v $.
+    $d k x $.
+    $d m n $.
+    $d m ph $.
+    $d m r $.
+    $d m t $.
+    $d m u $.
+    $d m v $.
+    $d m x $.
+    $d n r $.
+    $d n t $.
+    $d n u $.
+    $d n v $.
+    $d ph r $.
+    $d ph t $.
+    $d ph x $.
+    $d r t $.
+    $d r u $.
+    $d r v $.
+    $d r x $.
+    $d t u $.
+    $d t v $.
+    $d t x $.
+    $d u v $.
+    $d u x $.
+    $d v x $.
+    lloopdiv.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopdiv.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      P ) u ) = P ) ) $.
+    lloopdiv.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopdiv.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopdiv.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      Q ) u ) = Q ) ) $.
+    lloopdiv.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopdiv.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp P
+      ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopdiv.h1 $e |- ( ph -> H : NN0 --> NN0 ) $.
+    lloopdiv.h2 $e |- ( ph -> S : NN0 --> NN0 ) $.
+    lloopdiv.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopdiv.h3 $e |- ( ph -> A. j e. NN0 ( H ` ( seq 0 ( ( u e. _V , v e. _V
+      |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` j ) ) =/= 0 ) $.
+    lloopdiv.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopdiv.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      E ) u ) = E ) ) $.
+    lloopdiv.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopdiv.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      G ) u ) = G ) ) $.
+    lloopdiv.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopdiv.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub `
+      R ) u ) = R ) ) $.
+    lloopdiv.e6 $e |- ( ph -> A. n e. NN0 ( E LApp ( LNum ` n ) ) ( t* ` LBeta
+      ) ( LNum ` ( H ` n ) ) ) $.
+    lloopdiv.g3 $e |- ( ph -> A. n e. NN0 ( G LApp ( LNum ` n ) ) ( t* ` LBeta
+      ) ( LNum ` ( S ` n ) ) ) $.
+    lloopdiv.y1 $e |- ( ph -> Y ( t* ` LBeta ) ( LNum ` X ) ) $.
+    lloopdiv.m1 $e |- ( ph -> M e. NN0 ) $.
+    $( Divergence of the loop:  if the search from ` X ` never halts, the
+       self application of the loop term built from closed terms computing ` H
+       ` and ` S ` , applied to a term that reduces to the numeral of ` X ` ,
+       reduces to no numeral.  From ~ lloopdivlem and ~ lbetanfcd .  Here ` P `
+       and ` Q ` are closed terms fixed by the complete development such that
+       the numeral of ` a ` applied to ` P ` , ` Q ` and ` f ` reduces to ` f `
+       applied to the numeral of ` a ` , for example the terms of ~ lnumcall .
+       This is set.mm infrastructure for lambda calculus, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopdiv $p |- ( ph -> -. ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 )
+        LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar `
+        2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( (
+        ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp ( LAbs ` ( LAbs `
+        ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( (
+        LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q
+        ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) )
+        ) ) LApp Y ) ( t* ` LBeta ) ( LNum ` M ) ) $=
+      ( vx vm vt vr vg ve vi cc0 clvar cfv clapp co c2 clabs clnum clbeta crtcl
+      c1 wbr wa cv cvv clcdev cmpo cn0 csn cxp cseq wceq wrex wn cdm wcel simpr
+      adantr lnumnf syl lbetanfcd syl2anc wb wtru id fveq2d eqeq1d cbvrexvw a1i
+      mptru sylib eqeq2d notbid cle clsub wi wral 3jca lloopiter0 breq2d mpbird
+      w3a jca biidd breq1d 3anbi123d oveq2d sneqd xpeq2d seqeq3d fveq1d ralbidv
+      imbi12d oveqd eqeq12d imbi2d oveq12d oveq1d anbi2d anbi1d imbi1d rspcdva
+      simpl mpd lloopdivlem 0nn0 lbetascl1 pm2.21dd ex rexlimdva pm2.01da ) AVG
+      VHVIDVJVKEVJVKZLVJVKZVLVHVIZUUJVJVKZVQVHVIDVJVKEVJVKZMVJVKZVJVKZVMVIZVJVK
+      ZUUHFVJVKZVJVKZVMVIZVMVIZUUTVJVKZQVJVKZOVNVIZVOVPVIZVRZAUVEVSZUTVTZCBWAWA
+      CVTZWBVIWCZWDUVBWEZWFZVGWGZVIZUVCWHZUTWDWIZUVEWJZUVFJVTZUVLVIZUVCWHZJWDWI
+      ZUVOUVFUVEUVCVOWKWLWJZUVTAUVEWMUVFOWDWLZUWAAUWBUVEUSWNZOWOWPBCUVBUVCJWQWR
+      UVTUVOWSZUWDWTUVSUVNJUTWDUVQUVGWHZUVRUVMUVCUWEUVQUVGUVLUWEXAXBXCXDXEXFXGU
+      VFUVNUVPUTWDUVFUVGWDWLZVSZUVNUVPUWGUVNVSZUVNUVPUWGUVNWMUWHUVMVAVTZVNVIZWH
+      ZWJZUVNWJVAWDOUWIOWHZUWKUVNUWMUWJUVCUVMUWMUWIOVNUWMXAXBXHXIUWHVGUVQXJVRZU
+      VQUVHLXKVIZVKZLWHZXLZCWDXMZJWDXMZUWNUVQUVHMXKVIZVKZMWHZXLZCWDXMZJWDXMZUWN
+      UVQUVHFXKVIZVKZFWHZXLZCWDXMZJWDXMZXRZLKVTZVNVIZVJVKZUXNNVIVNVIZUVDVRZKWDX
+      MZMUXOVJVKZUXNGVIVNVIZUVDVRZKWDXMZVSZQVGCBWAWAUVHGVIWCWDPWEWFVGWGZVIZVNVI
+      ZUVDVRZXRZUWLVAWDXMZUWHUXMUYDUYHUWHUWTUXFUXLUWGUWTUVNUVFUWTUWFAUWTUVEUKWN
+      WNWNUWGUXFUVNUVFUXFUWFAUXFUVEUMWNWNWNUWGUXLUVNUVFUXLUWFAUXLUVEUOWNWNWNXNU
+      WHUXSUYCUWGUXSUVNUVFUXSUWFAUXSUVEUPWNWNWNUWGUYCUVNUVFUYCUWFAUYCUVEUQWNWNW
+      NXSUWHUYHQPVNVIZUVDVRZUWGUYLUVNUVFUYLUWFAUYLUVEURWNWNWNUWHUYGUYKQUVDUWHUY
+      FPVNUWHPWDWLZUYFPWHUWGUYMUVNUVFUYMUWFAUYMUVEUHWNWNWNBCGWDPXOWPXBXPXQXNUWH
+      UXMUYDVBVTZUYGUVDVRZXRZUVGUVIWDUVAUYNVJVKZWEZWFZVGWGZVIZUWJWHZWJZVAWDXMZX
+      LZUYIUYJXLVBWDQUYNQWHZUYPUYIVUDUYJVUFUXMUXMUYDUYDUYOUYHVUFUXMXTVUFUYDXTVU
+      FUYNQUYGUVDVUFXAZYAYBVUFVUCUWLVAWDVUFVUBUWKVUFVUAUVMUWJVUFUVGUYTUVLVUFUYS
+      UVKUVIVGVUFUYRUVJWDVUFUYQUVBVUFUYNQUVAVJVUGYCYDYEYFYGXCXIYHYIUWHUWTUXFUWN
+      UVQUVHVCVTZXKVIZVKZVUHWHZXLZCWDXMZJWDXMZXRZUYDUYOXRZUVGUVIWDUUPUUHVUHVJVK
+      ZVJVKZVMVIZVMVIZVUTVJVKZUYNVJVKZWEZWFZVGWGZVIZUWJWHZWJZVAWDXMZXLZVBWDXMZV
+      UEVBWDXMVCWDFVUHFWHZVVJVUEVBWDVVLVUPUYPVVIVUDVVLVUOUXMUYDUYDUYOUYOVVLUWTU
+      WTUXFUXFVUNUXLVVLUWTXTVVLUXFXTVVLVUMUXKJWDVVLVULUXJCWDVVLVUKUXIUWNVVLVUJU
+      XHVUHFVVLVUIUXGUVQUVHVVLVUHFXKVVLXAZXBYJVVMYKYLYHYHYBVVLUYDXTVVLUYOXTYBVV
+      LVVHVUCVAWDVVLVVGVUBVVLVVFVUAUWJVVLUVGVVEUYTVVLVVDUYSUVIVGVVLVVCUYRWDVVLV
+      VBUYQVVLVVAUVAUYNVJVVLVUTUUTVUTUUTVJVVLVUSUUSVMVVLVURUURVMVVLVUQUUQUUPVJV
+      VLVUHFUUHVJVVMYCYCXBXBZVVNYMYNYDYEYFYGXCXIYHYIYHUWHUWTUWNUVQUVHVDVTZXKVIZ
+      VKZVVOWHZXLZCWDXMZJWDXMZVUNXRZUXSVVOUXOVJVKZUYAUVDVRZKWDXMZVSZUYOXRZUVGUV
+      IWDUUIUUKUULVVOVJVKZVJVKZVMVIZVJVKZVUQVJVKZVMVIZVMVIZVWNVJVKZUYNVJVKZWEZW
+      FZVGWGZVIZUWJWHZWJZVAWDXMZXLZVBWDXMZVCWDXMZVVKVCWDXMVDWDMVVOMWHZVXEVVKVCW
+      DVXGVXDVVJVBWDVXGVWGVUPVXCVVIVXGVWBVUOVWFUYDUYOUYOVXGUWTUWTVWAUXFVUNVUNVX
+      GUWTXTVXGVVTUXEJWDVXGVVSUXDCWDVXGVVRUXCUWNVXGVVQUXBVVOMVXGVVPUXAUVQUVHVXG
+      VVOMXKVXGXAZXBYJVXHYKYLYHYHVXGVUNXTYBVXGVWEUYCUXSVXGVWDUYBKWDVXGVWCUXTUYA
+      UVDVXGVVOMUXOVJVXHYNYAYHYOVXGUYOXTYBVXGVXBVVHVAWDVXGVXAVVGVXGVWTVVFUWJVXG
+      UVGVWSVVEVXGVWRVVDUVIVGVXGVWQVVCWDVXGVWPVVBVXGVWOVVAUYNVJVXGVWNVUTVWNVUTV
+      JVXGVWMVUSVMVXGVWLVURVMVXGVWKUUPVUQVJVXGVWJUUOUUIVJVXGVWIUUNVMVXGVWHUUMUU
+      KVJVXGVVOMUULVJVXHYCYCXBYCYNXBXBZVXIYMYNYDYEYFYGXCXIYHYIYHYHUWHUWNUVQUVHV
+      EVTZXKVIZVKZVXJWHZXLZCWDXMZJWDXMZVWAVUNXRZVXJUXOVJVKZUXQUVDVRZKWDXMZVWEVS
+      ZUYOXRZUVGUVIWDUUHVXJVJVKZVWJVJVKZVUQVJVKZVMVIZVMVIZVYGVJVKZUYNVJVKZWEZWF
+      ZVGWGZVIZUWJWHZWJZVAWDXMZXLZVBWDXMZVCWDXMZVDWDXMZVXFVDWDXMVEWDLVXJLWHZVYS
+      VXFVDWDWUAVYRVXEVCWDWUAVYQVXDVBWDWUAVYBVWGVYPVXCWUAVXQVWBVYAVWFUYOUYOWUAV
+      XPUWTVWAVWAVUNVUNWUAVXOUWSJWDWUAVXNUWRCWDWUAVXMUWQUWNWUAVXLUWPVXJLWUAVXKU
+      WOUVQUVHWUAVXJLXKWUAXAZXBYJWUBYKYLYHYHWUAVWAXTWUAVUNXTYBWUAVXTUXSVWEWUAVX
+      SUXRKWDWUAVXRUXPUXQUVDWUAVXJLUXOVJWUBYNYAYHYPWUAUYOXTYBWUAVYOVXBVAWDWUAVY
+      NVXAWUAVYMVWTUWJWUAUVGVYLVWSWUAVYKVWRUVIVGWUAVYJVWQWDWUAVYIVWPWUAVYHVWOUY
+      NVJWUAVYGVWNVYGVWNVJWUAVYFVWMVMWUAVYEVWLVMWUAVYDVWKVUQVJWUAVYCUUIVWJVJWUA
+      VXJLUUHVJWUBYCYNYNXBXBZWUCYMYNYDYEYFYGXCXIYHYIYHYHYHUWHVXQVYAUYNVFVTZUYEV
+      IZVNVIZUVDVRZXRZVYPXLZVBWDXMZVCWDXMZVDWDXMZVEWDXMZVYTVEWDXMVFWDVGWUDVGWHZ
+      WULVYTVEWDWUNWUKVYSVDWDWUNWUJVYRVCWDWUNWUIVYQVBWDWUNWUHVYBVYPWUNVXQVXQVYA
+      VYAWUGUYOWUNVXQXTWUNVYAXTWUNWUFUYGUYNUVDWUNWUEUYFVNWUNWUDVGUYEWUNXAXBXBXP
+      YBYQYHYHYHYHUWHAUWFVSWUMVFWDXMUWHAUWFUWHUVFAUWHUWGUVFUWGUVNYSUVFUWFYSWPAU
+      VEYSWPUWGUWFUVNUVFUWFWMWNXSABCVBDEGVEHVDVFIJVAKNUVGPVCRSTUAUBUCUDUEUFUGUH
+      UIUUAWPVGWDWLUWHUUBXEYRUWGLWDWLZUVNUVFWUOUWFAWUOUVEUJWNWNWNYRUWGMWDWLZUVN
+      UVFWUPUWFAWUPUVEULWNWNWNYRUWGFWDWLZUVNUVFWUQUWFAWUQUVEUNWNWNWNYRUWGQWDWLZ
+      UVNUVFWURUWFAWURUVEAUYLWURURQUYKUUCWPWNWNWNYRYTUWGUWBUVNUVFUWBUWFUWCWNWNY
+      RUUDUUEUUFYTUUG $.
+  $}
+
+  ${
+    $d E f $.
+    $d E k $.
+    $d E n $.
+    $d E u $.
+    $d E x $.
+    $d E y $.
+    $d G f $.
+    $d G k $.
+    $d G n $.
+    $d G u $.
+    $d G x $.
+    $d G y $.
+    $d H j $.
+    $d H k $.
+    $d H n $.
+    $d H u $.
+    $d K a $.
+    $d K f $.
+    $d K j $.
+    $d K k $.
+    $d K n $.
+    $d K u $.
+    $d K x $.
+    $d K y $.
+    $d O n $.
+    $d P a $.
+    $d P f $.
+    $d P k $.
+    $d P u $.
+    $d P x $.
+    $d P y $.
+    $d Q a $.
+    $d Q f $.
+    $d Q k $.
+    $d Q u $.
+    $d Q x $.
+    $d Q y $.
+    $d R f $.
+    $d R k $.
+    $d R n $.
+    $d R u $.
+    $d R x $.
+    $d R y $.
+    $d S a $.
+    $d S f $.
+    $d S j $.
+    $d S k $.
+    $d S n $.
+    $d S u $.
+    $d S v $.
+    $d S w $.
+    $d S x $.
+    $d S y $.
+    $d S z $.
+    $d X a $.
+    $d X f $.
+    $d X j $.
+    $d X k $.
+    $d X n $.
+    $d X u $.
+    $d X x $.
+    $d X y $.
+    $d a f $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a y $.
+    $d a z $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f y $.
+    $d f z $.
+    $d j u $.
+    $d j v $.
+    $d j y $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k y $.
+    $d k z $.
+    $d n u $.
+    $d n v $.
+    $d n w $.
+    $d n y $.
+    $d n z $.
+    $d ph x $.
+    $d ph y $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d w z $.
+    $d x y $.
+    lloopconvit.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopconvit.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` P ) u ) = P ) ) $.
+    lloopconvit.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopconvit.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopconvit.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` Q ) u ) = Q ) ) $.
+    lloopconvit.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopconvit.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a )
+      LApp P ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopconvit.h1 $e |- ( ph -> H : NN0 --> NN0 ) $.
+    lloopconvit.h2 $e |- ( ph -> S : NN0 --> NN0 ) $.
+    lloopconvit.o1 $e |- ( ph -> O : NN0 --> NN0 ) $.
+    lloopconvit.x1 $e |- ( ph -> X e. NN0 ) $.
+    lloopconvit.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopconvit.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` E ) u ) = E ) ) $.
+    lloopconvit.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopconvit.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` G ) u ) = G ) ) $.
+    lloopconvit.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopconvit.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub
+      ` R ) u ) = R ) ) $.
+    lloopconvit.e6 $e |- ( ph -> A. n e. NN0 ( E LApp ( LNum ` n ) ) ( t* `
+      LBeta ) ( LNum ` ( H ` n ) ) ) $.
+    lloopconvit.g3 $e |- ( ph -> A. n e. NN0 ( G LApp ( LNum ` n ) ) ( t* `
+      LBeta ) ( LNum ` ( S ` n ) ) ) $.
+    lloopconvit.r3 $e |- ( ph -> A. n e. NN0 ( R LApp ( LNum ` n ) ) ( t* `
+      LBeta ) ( LNum ` ( O ` n ) ) ) $.
+    lloopconvit.k1 $e |- ( ph -> K e. NN0 ) $.
+    lloopconvit.k2 $e |- ( ph -> ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S `
+      u ) ) , ( NN0 X. { X } ) ) ` K ) ) = 0 ) $.
+    lloopconvit.k3 $e |- ( ph -> A. j e. ( 0 ..^ K ) ( H ` ( seq 0 ( ( u e. _V
+      , v e. _V |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` j ) ) =/= 0 ) $.
+    $( Convergence of the loop:  if the search from ` X ` halts first at ` K
+       ` , the self application of the loop term built from closed terms
+       computing ` H ` , ` S ` and ` O ` , applied to the numeral of ` X ` ,
+       reduces to the numeral of the output at the ` K ` -th iterate.  Proved
+       by induction with ~ lloopconv and ~ lloopout .  Here ` P ` and ` Q ` are
+       closed terms fixed by the complete development such that the numeral of
+       ` a ` applied to ` P ` , ` Q ` and ` f ` reduces to ` f ` applied to the
+       numeral of ` a ` , for example the terms of ~ lnumcall .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopconvit $p |- ( ph -> ( ( ( LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 )
+        LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar `
+        2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( (
+        ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp ( LAbs ` ( LAbs `
+        ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( (
+        LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q
+        ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) )
+        ) ) LApp ( LNum ` X ) ) ( t* ` LBeta ) ( LNum ` ( O ` ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { X } ) ) ` K ) ) ) ) $=
+      ( vw vz vx vy cc0 clvar cfv clapp co c2 c1 clabs clnum cvv cv cn0 csn cxp
+      cmpo cseq clbeta crtcl wbr cle nn0red leidd wcel wi id wceq breq1d fveq2d
+      caddc oveq2d breq2d imbi12d 0nn0 a1i lvarcl syl lappcl2 syl2anc 2nn0 1nn0
+      labscl lnumcl lbetasrefl lloopiter0 mpbird a1d simpr adantr clt nn0ltp1le
+      wa wb ltled mpd clsub wral clcdev wf lloopitercl syl3anc itercbvwz fveq1d
+      eleq1d breq12d rspcdva wne cn ffvelcdm cfzo neeq1d sylibr eqcomd lbetastr
+      jca mpbid w3a nn0ge0 lelttrd elnnnn0b 3jca elnnne0 lloopconv lloopitersuc
+      elfzo0 eqtr4d ex nn0indd eqeq1d lloopout ) AVFVGVHZDVIVJZEVIVJZLVIVJZVKVG
+      VHZUUSVIVJZVLVGVHZDVIVJZEVIVJZMVIVJZVIVJZVMVHZVIVJZUUQFVIVJZVIVJZVMVHZVMV
+      HZUVKVIVJZQVNVHZVIVJZOVBVCVOVOVBVPGVHVTVQQVRVSZVFWAZVHZPVHZVNVHZWBWCVHZWD
+      ZUVNOCBVOVOCVPZGVHVTUVOVFWAZVHZPVHZVNVHZUVTWDAUVNUVLUVQVNVHZVIVJZUVTWDZUW
+      HUVSUVTWDUWAAUVNUVLUWDVNVHZVIVJZUVTWDZUWIAOOWEWDZUWLAOAOUSWFWGAAOVQWHZUWM
+      UWLWIZAWJUSAVDVPZOWEWDZUVNUVLUWPUWCVHZVNVHZVIVJZUVTWDZWIVFOWEWDZUVNUVLVFU
+      WCVHZVNVHZVIVJZUVTWDZWIVEVPZOWEWDZUVNUVLUXGUWCVHZVNVHZVIVJZUVTWDZWIZUXGVL
+      WNVJZOWEWDZUVNUVLUXNUWCVHZVNVHZVIVJZUVTWDZWIUWOVDVEOUWPVFWKZUWQUXBUXAUXFU
+      XTUWPVFOWEUXTWJZWLUXTUWTUXEUVNUVTUXTUWSUXDUVLVIUXTUWRUXCVNUXTUWPVFUWCUYAW
+      MWMWOWPWQUWPUXGWKZUWQUXHUXAUXLUYBUWPUXGOWEUYBWJZWLUYBUWTUXKUVNUVTUYBUWSUX
+      JUVLVIUYBUWRUXIVNUYBUWPUXGUWCUYCWMWMWOWPWQUWPUXNWKZUWQUXOUXAUXSUYDUWPUXNO
+      WEUYDWJZWLUYDUWTUXRUVNUVTUYDUWSUXQUVLVIUYDUWRUXPVNUYDUWPUXNUWCUYEWMWMWOWP
+      WQUWPOWKZUWQUWMUXAUWLUYFUWPOOWEUYFWJZWLUYFUWTUWKUVNUVTUYFUWSUWJUVLVIUYFUW
+      RUWDVNUYFUWPOUWCUYGWMWMWOWPWQAUXFUXBAUXFUVNUVNUVTWDZAUVNVQWHZUYHAUVLVQWHZ
+      UVMVQWHZUYIAUVKVQWHZUYLUYJAUVJVQWHZUYLAUVIVQWHZUYMAUVGVQWHZUVHVQWHZUYNAUU
+      RVQWHZUVFVQWHZUYOAUUQVQWHZLVQWHZUYQAUUPVQWHZEVQWHZUYSAUUOVQWHZDVQWHZVUAAV
+      FVQWHZVUCVUEAWRWSZVFWTXASUUODXBXCUBUUPEXBXCZUJUUQLXBXCAUVEVQWHZUYRAUUTVQW
+      HZUVDVQWHZVUHAUUSVQWHZVUKVUIAVKVQWHZVUKVULAXDWSVKWTXAZVUMUUSUUSXBXCAUVCVQ
+      WHZMVQWHZVUJAUVBVQWHZVUBVUNAUVAVQWHZVUDVUPAVLVQWHZVUQVURAXEWSVLWTXASUVADX
+      BXCUBUVBEXBXCULUVCMXBXCUUTUVDXBXCUVEXFXAUURUVFXBXCAUYSFVQWHZUYPVUGUNUUQFX
+      BXCUVGUVHXBXCUVIXFXAUVJXFXAZVUTUVKUVKXBXCAQVQWHZUYKUIQXGXAUVLUVMXBXCUVNXH
+      XAAUXEUVNUVNUVTAUXDUVMUVLVIAUXCQVNAVVAUXCQWKUIBCGVQQXIXAWMWOWPXJXKAUXGVQW
+      HZXPZUXMXPZUXOUXSVVDUXOXPZUXLUXKUXRUVTWDZUXSVVEUXHUXLVVEUXGOVVEUXGVVDVVBU
+      XOVVCVVBUXMAVVBXLXMXMZWFZVVEOVVDUWNUXOVVCUWNUXMAUWNVVBUSXMXMXMZWFZVVEUXGO
+      XNWDZUXOVVDUXOXLVVEVVBUWNVVKUXOXQVVGVVIUXGOXOXCXJZXRVVDUXMUXOVVCUXMXLXMXS
+      VVEVVFUVLUXGUVPVHZVNVHZVIVJZUVLVVMGVHZVNVHZVIVJZUVTWDVVECVVMNVHZVVPDEFHJL
+      MVVMRVVDVUDUXOVVCVUDUXMAVUDVVBSXMXMXMVVDVFJVPZWEWDZVVTUWBDXTVHVJDWKWICVQY
+      AJVQYAZUXOVVCVWBUXMAVWBVVBTXMXMXMVVDDYBVHDWKZUXOVVCVWCUXMAVWCVVBUAXMXMXMV
+      VDVUBUXOVVCVUBUXMAVUBVVBUBXMXMXMVVDVWAVVTUWBEXTVHVJEWKWICVQYAJVQYAZUXOVVC
+      VWDUXMAVWDVVBUCXMXMXMVVDEYBVHEWKZUXOVVCVWEUXMAVWEVVBUDXMXMXMVVDRVPVNVHZDV
+      IVJEVIVJHVPZVIVJVWGVWFVIVJUVTWDHVQYARVQYAZUXOVVCVWHUXMAVWHVVBUEXMXMXMVVDU
+      YTUXOVVCUYTUXMAUYTVVBUJXMXMXMVVDVWAVVTUWBLXTVHVJLWKWICVQYAJVQYAZUXOVVCVWI
+      UXMAVWIVVBUKXMXMXMVVDVUOUXOVVCVUOUXMAVUOVVBULXMXMXMVVDVWAVVTUWBMXTVHVJMWK
+      WICVQYAJVQYAZUXOVVCVWJUXMAVWJVVBUMXMXMXMVVDVUSUXOVVCVUSUXMAVUSVVBUNXMXMXM
+      VVDVWAVVTUWBFXTVHVJFWKWICVQYAJVQYAZUXOVVCVWKUXMAVWKVVBUOXMXMXMVVEVVMVQWHZ
+      UXIVQWHZVVEVQVQGYCZVVAVVBVWMVVDVWNUXOVVCVWNUXMAVWNVVBUGXMXMXMVVDVVAUXOVVC
+      VVAUXMAVVAVVBUIXMXMXMVVGBCGUXGQYDYEVVEVVMUXIVQVVEUXGUVPUWCUVPUWCWKZVVEVCV
+      BBCQGYFZWSYGZYHXJZVVELKVPZVNVHZVIVJZVWSNVHZVNVHZUVTWDZLVVNVIVJZVVSVNVHZUV
+      TWDKVQVVMVWSVVMWKZVXAVXEVXCVXFUVTVXGVWTVVNLVIVXGVWSVVMVNVXGWJZWMZWOVXGVXB
+      VVSVNVXGVWSVVMNVXHWMWMYIVVDVXDKVQYAZUXOVVCVXJUXMAVXJVVBUPXMXMXMVWRYJVVEVV
+      SVQWHZVVSVFYKZXPVVSYLWHVVEVXKVXLVVEVQVQNYCZVWLVXKVVDVXMUXOVVCVXMUXMAVXMVV
+      BUFXMXMXMVWRVQVQVVMNYMXCVVEVXLUXINVHZVFYKZVVEIVPZUWCVHZNVHZVFYKZVXOIVFOYN
+      VJZUXGVXPUXGWKZVXRVXNVFVYAVXQUXINVYAVXPUXGUWCVYAWJWMWMYOVVDVXSIVXTYAZUXOV
+      VCVYBUXMAVYBVVBVAXMXMXMVVEVVBOYLWHZVVKUUAUXGVXTWHVVEVVBVYCVVKVVGVVEUWNVFO
+      XNWDZXPVYCVVEUWNVYDVVIVVEVFUXGOVVEVFVVDVUEUXOVVCVUEUXMAVUEVVBVUFXMXMXMWFV
+      VHVVJVVEVVBVFUXGWEWDVVGUXGUUBXAVVLUUCYSOUUDYPVVLUUEUXGOUUIYPYJVVEVVSVXNVF
+      VVEVVMUXINVWQWMYOXJYSVVSUUFYPVVEMVWTVIVJZVWSGVHZVNVHZUVTWDZMVVNVIVJZVVQUV
+      TWDKVQVVMVXGVYEVYIVYGVVQUVTVXGVWTVVNMVIVXIWOVXGVYFVVPVNVXGVWSVVMGVXHWMWMY
+      IVVDVYHKVQYAZUXOVVCVYJUXMAVYJVVBUQXMXMXMVWRYJUUGVVEUXKVVOUXRVVRUVTVVEUXJV
+      VNUVLVIVVEUXIVVMVNVVEVVMUXIVWQYQWMWOVVEUXQVVQUVLVIVVEUXPVVPVNVVEUXPUXIGVH
+      ZVVPVVEVVBUXPVYKWKVVGBCGUXGQUUHXAVVEVVMUXIGVWQWMUUJWMWOYIXJUVNUXKUXRYRXCU
+      UKUULXCXSAUWKUWHUVNUVTAUWJUWGUVLVIAUWDUVQVNAUVQUWDAOUVPUWCVWOAVWPWSYGZYQW
+      MWOWPYTACUVRDEFHJLMUVQRSTUAUBUCUDUEUJUKULUMUNUOAUVQVQWHUWDVQWHZAVWNVVAUWN
+      VYMUGUIUSBCGOQYDYEAUVQUWDVQVYLYHXJZALUWGVIVJZUVQNVHZVNVHZUVTWDZVYOVFVNVHZ
+      UVTWDAVXDVYRKVQUVQVWSUVQWKZVXAVYOVXCVYQUVTVYTVWTUWGLVIVYTVWSUVQVNVYTWJZWM
+      ZWOVYTVXBVYPVNVYTVWSUVQNWUAWMWMYIUPVYNYJAVYQVYSVYOUVTAVYPVFVNAVYPVFWKUWDN
+      VHZVFWKUTAVYPWUCVFAUVQUWDNVYLWMUUMXJWMWPYTAFVWTVIVJZVWSPVHZVNVHZUVTWDFUWG
+      VIVJZUVSUVTWDKVQUVQVYTWUDWUGWUFUVSUVTVYTVWTUWGFVIWUBWOVYTWUEUVRVNVYTVWSUV
+      QPWUAWMWMYIURVYNYJUUNUVNUWHUVSYRXCAUVSUWFUVNUVTAUVRUWEVNAUVQUWDPVYLWMWMWP
+      YT $.
+  $}
+
+  ${
+    $d E a $.
+    $d E b $.
+    $d E c $.
+    $d E f $.
+    $d E k $.
+    $d E l $.
+    $d E m $.
+    $d E n $.
+    $d E o $.
+    $d E p $.
+    $d E u $.
+    $d G a $.
+    $d G b $.
+    $d G c $.
+    $d G f $.
+    $d G k $.
+    $d G l $.
+    $d G m $.
+    $d G n $.
+    $d G o $.
+    $d G p $.
+    $d G u $.
+    $d H a $.
+    $d H j $.
+    $d H k $.
+    $d H l $.
+    $d H n $.
+    $d H o $.
+    $d H p $.
+    $d H q $.
+    $d H u $.
+    $d I a $.
+    $d I f $.
+    $d I j $.
+    $d I k $.
+    $d I l $.
+    $d I n $.
+    $d I o $.
+    $d I p $.
+    $d I q $.
+    $d I u $.
+    $d O l $.
+    $d O n $.
+    $d O p $.
+    $d P a $.
+    $d P b $.
+    $d P c $.
+    $d P f $.
+    $d P k $.
+    $d P l $.
+    $d P m $.
+    $d P n $.
+    $d P o $.
+    $d P p $.
+    $d P u $.
+    $d P v $.
+    $d Q a $.
+    $d Q b $.
+    $d Q c $.
+    $d Q f $.
+    $d Q k $.
+    $d Q l $.
+    $d Q m $.
+    $d Q n $.
+    $d Q o $.
+    $d Q p $.
+    $d Q u $.
+    $d Q v $.
+    $d R a $.
+    $d R b $.
+    $d R c $.
+    $d R f $.
+    $d R k $.
+    $d R l $.
+    $d R m $.
+    $d R n $.
+    $d R o $.
+    $d R p $.
+    $d R u $.
+    $d S a $.
+    $d S f $.
+    $d S j $.
+    $d S k $.
+    $d S l $.
+    $d S n $.
+    $d S o $.
+    $d S p $.
+    $d S q $.
+    $d S u $.
+    $d S v $.
+    $d Z a $.
+    $d Z b $.
+    $d Z c $.
+    $d Z k $.
+    $d Z l $.
+    $d Z m $.
+    $d Z n $.
+    $d Z o $.
+    $d Z p $.
+    $d Z u $.
+    $d a b $.
+    $d a c $.
+    $d a f $.
+    $d a k $.
+    $d a l $.
+    $d a n $.
+    $d a p $.
+    $d a ph $.
+    $d a u $.
+    $d a v $.
+    $d b c $.
+    $d b f $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b m $.
+    $d b n $.
+    $d b o $.
+    $d b p $.
+    $d b ph $.
+    $d b q $.
+    $d b u $.
+    $d c k $.
+    $d c l $.
+    $d c m $.
+    $d c n $.
+    $d c o $.
+    $d c p $.
+    $d c ph $.
+    $d f l $.
+    $d f p $.
+    $d f u $.
+    $d f v $.
+    $d j l $.
+    $d j o $.
+    $d j p $.
+    $d j u $.
+    $d j v $.
+    $d k l $.
+    $d k p $.
+    $d k u $.
+    $d k v $.
+    $d l n $.
+    $d l o $.
+    $d l p $.
+    $d l ph $.
+    $d l q $.
+    $d l u $.
+    $d l v $.
+    $d m n $.
+    $d n p $.
+    $d n u $.
+    $d n v $.
+    $d o p $.
+    $d o ph $.
+    $d o q $.
+    $d o u $.
+    $d o v $.
+    $d p ph $.
+    $d p q $.
+    $d p u $.
+    $d p v $.
+    $d q u $.
+    $d q v $.
+    $d u v $.
+    lloopfn.p1 $e |- ( ph -> P e. NN0 ) $.
+    lloopfn.p2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` P
+      ) u ) = P ) ) $.
+    lloopfn.p3 $e |- ( ph -> ( LCd ` P ) = P ) $.
+    lloopfn.q1 $e |- ( ph -> Q e. NN0 ) $.
+    lloopfn.q2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` Q
+      ) u ) = Q ) ) $.
+    lloopfn.q3 $e |- ( ph -> ( LCd ` Q ) = Q ) $.
+    lloopfn.ca $e |- ( ph -> A. a e. NN0 A. f e. NN0 ( ( ( ( LNum ` a ) LApp P
+      ) LApp Q ) LApp f ) ( t* ` LBeta ) ( f LApp ( LNum ` a ) ) ) $.
+    lloopfn.h1 $e |- ( ph -> H : NN0 --> NN0 ) $.
+    lloopfn.h2 $e |- ( ph -> S : NN0 --> NN0 ) $.
+    lloopfn.o1 $e |- ( ph -> O : NN0 --> NN0 ) $.
+    lloopfn.i1 $e |- ( ph -> I : NN0 --> NN0 ) $.
+    lloopfn.e1 $e |- ( ph -> E e. NN0 ) $.
+    lloopfn.e5 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` E
+      ) u ) = E ) ) $.
+    lloopfn.g1 $e |- ( ph -> G e. NN0 ) $.
+    lloopfn.g2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` G
+      ) u ) = G ) ) $.
+    lloopfn.r1 $e |- ( ph -> R e. NN0 ) $.
+    lloopfn.r2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` R
+      ) u ) = R ) ) $.
+    lloopfn.e6 $e |- ( ph -> A. n e. NN0 ( E LApp ( LNum ` n ) ) ( t* ` LBeta )
+      ( LNum ` ( H ` n ) ) ) $.
+    lloopfn.g3 $e |- ( ph -> A. n e. NN0 ( G LApp ( LNum ` n ) ) ( t* ` LBeta )
+      ( LNum ` ( S ` n ) ) ) $.
+    lloopfn.r3 $e |- ( ph -> A. n e. NN0 ( R LApp ( LNum ` n ) ) ( t* ` LBeta )
+      ( LNum ` ( O ` n ) ) ) $.
+    lloopfn.z1 $e |- ( ph -> Z e. NN0 ) $.
+    lloopfn.z2 $e |- ( ph -> A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k ( LSub ` Z
+      ) u ) = Z ) ) $.
+    lloopfn.z3 $e |- ( ph -> A. n e. NN0 ( Z LApp ( LNum ` n ) ) ( t* ` LBeta )
+      ( LNum ` ( I ` n ) ) ) $.
+    $( The function computed by the term ` T ` = lambda b . ( W W ) ( Z b )
+       , with the loop term ` W ` of ~ lloopcdw built from closed terms
+       computing ` H ` , ` S ` and ` O ` and a closed term ` Z ` computing ` I
+       ` , is the function in Kleene normal form given by ` S ` , ` H ` , ` I `
+       and ` O ` , see ~ df-klnf .  Convergence is ~ lloopconvit and divergence
+       ~ lloopdiv .  Here ` P ` and ` Q ` are closed terms fixed by the
+       complete development such that the numeral of ` a ` applied to ` P ` , `
+       Q ` and ` f ` reduces to ` f ` applied to the numeral of ` a ` , for
+       example the terms of ~ lnumcall .  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lloopfn $p |- ( ph -> ( LamFn ` ( LAbs ` ( ( ( LAbs ` ( LAbs ` ( ( ( (
+        ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp ( LAbs ` ( ( ( LVar ` 2
+        ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 ) LApp P ) LApp Q ) LApp G
+        ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp R ) ) ) ) LApp (
+        LAbs ` ( LAbs ` ( ( ( ( ( ( LVar ` 0 ) LApp P ) LApp Q ) LApp E ) LApp
+        ( LAbs ` ( ( ( LVar ` 2 ) LApp ( LVar ` 2 ) ) LApp ( ( ( ( LVar ` 1 )
+        LApp P ) LApp Q ) LApp G ) ) ) ) LApp ( ( ( ( LVar ` 0 ) LApp P ) LApp
+        Q ) LApp R ) ) ) ) ) LApp ( Z LApp ( LVar ` 0 ) ) ) ) ) = { <. b , c >.
+        | ( ( b e. NN0 /\ c e. NN0 ) /\ E. l e. NN0 ( ( H ` ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( I ` b ) } ) ) ` l ) ) = 0 /\
+        A. o e. ( 0 ..^ l ) ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) )
+        , ( NN0 X. { ( I ` b ) } ) ) ` o ) ) =/= 0 /\ c = ( O ` ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( I ` b ) } ) ) ` l ) ) )
+        ) } ) $=
+      ( vm vp vq vj cc0 clvar cfv clapp co c2 c1 clabs cv cn0 wcel clnum clbeta
+      wa wbr copab cvv wceq wne cfzo wral w3a a1i lvarcl lappcl2 syl2anc labscl
+      wrex simpl eleq1d simpr anbi12d fveq2d oveq2d breq12d eqtrd sylibr adantr
+      syl cle id eqeq1d elrab sylib wn breq2d jca wb rspcdva clt mpbid pm2.21dd
+      nn0red ex wf syl3anc clsub wi caddc nn0addcld eqcomi eqled lclvar lclmono
+      lclapp c3 lclabs eqeq2d lbetastr wtru cbvralvw mptru clamfn crtcl csn cxp
+      cmpo cseq 0nn0 2nn0 1nn0 lamfnval cbvopabv crab cuz wss c0 ssrab2 sseqtri
+      nn0uz rabn0 uzwo simpld simprd elfzonn0 mpbird elfzolt2 pm2.01d ralrimiva
+      ltnled neqned ffvelcdm lloopitercl lnumcl lbetasbeta lsubapp 0p1e1 nn0ge0
+      1p1e2 2pos 3nn0 2p1e3 2lt3 1lt3 lclsubid oveq12d lbetasapp2 clcdev neeq1d
+      lsubvareq lloopconvit lnumred11 raleqdv 3anbi123d rspcev rexlimdva lnumnf
+      mpd cdm lbetasnf ralnex df-ne ralbii lloopdiv pm2.61dan simp1 simp2 simp3
+      3jca eqcomd impbid pm5.32da opabbidv ) AVIVJVKZDVLVMZEVLVMZLVLVMZVNVJVKZU
+      XPVLVMZVOVJVKZDVLVMZEVLVMZMVLVMZVLVMZVPVKZVLVMZUXNFVLVMZVLVMZVPVKZVPVKZUY
+      HVLVMZQUXLVLVMZVLVMZVPVKZUUAVKZSVQZVRVSZTVQZVRVSZWBZUYLUYNVTVKZVLVMZUYPVT
+      VKZWAUUBVKZWCZWBZSTWDZUYRUAVQZCBWEWECVQZGVKUUEVRUYNOVKZUUCUUDVIUUFZVKZNVK
+      ZVIWFZKVQZVUIVKZNVKZVIWGZKVIVUFWHVMZWIZUYPVUJPVKZWFZWJZUAVRWPZWBZSTWDAUYM
+      JVQZVRVSZVEVQZVRVSZWBZUYLVVDVTVKZVLVMZVVFVTVKZVUBWCZWBZJVEWDZVUEAUYLVRVSZ
+      UYMVVNWFAUYKVRVSZVVOAUYIVRVSZUYJVRVSZVVPAUYHVRVSZVVSVVQAUYGVRVSZVVSAUYFVR
+      VSZVVTAUYDVRVSZUYEVRVSZVWAAUXOVRVSZUYCVRVSZVWBAUXNVRVSZLVRVSZVWDAUXMVRVSZ
+      EVRVSZVWFAUXLVRVSZDVRVSZVWHAVIVRVSZVWJVWLAUUGWKZVIWLXGZUBUXLDWMWNZUEUXMEW
+      MWNZUMUXNLWMWNZAUYBVRVSZVWEAUXQVRVSZUYAVRVSZVWRAUXPVRVSZVXAVWSAVNVRVSZVXA
+      VXBAUUHWKZVNWLXGZVXDUXPUXPWMWNZAUXTVRVSZMVRVSZVWTAUXSVRVSZVWIVXFAUXRVRVSZ
+      VWKVXHAVOVRVSZVXIVXJAUUIWKZVOWLXGZUBUXRDWMWNZUEUXSEWMWNZUOUXTMWMWNZUXQUYA
+      WMWNZUYBWOXGZUXOUYCWMWNZAVWFFVRVSZVWCVWPUQUXNFWMWNZUYDUYEWMWNZUYFWOXGZUYG
+      WOXGZVYCUYHUYHWMWNZAQVRVSZVWJVVRVBVWNQUXLWMWNZUYIUYJWMWNZUYKWOXGUYLVEJUUJ
+      XGVVNVUEWFAVVMVUDJVESTVVDUYNWFZVVFUYPWFZWBZVVHUYRVVLVUCVYJVVEUYOVVGUYQVYJ
+      VVDUYNVRVYHVYIWQZWRVYJVVFUYPVRVYHVYIWSZWRWTVYJVVJUYTVVKVUAVUBVYJVVIUYSUYL
+      VLVYJVVDUYNVTVYKXAXBVYJVVFUYPVTVYLXAXCWTUUKWKXDAVUDVVCSTAUYRVUCVVBAUYRWBZ
+      VUCVVBVYMVUCVVBVYMVUCWBZVULUAVRWPZVVBVYNVYOWBZVFVQZVGVQZXHWCZVGVULUAVRUUL
+      ZWIZVFVYTWPZVVBVYPVYTVIUUMVKZUUNZVYTUUOWGZWUBWUDVYPVYTVRWUCVULUAVRUUPUURU
+      UQWKVYPVYOWUEVYNVYOWSVULUAVRUUSXEVYTVFVGVIUUTWNVYPWUAVVBVFVYTVYPVYQVYTVSZ
+      WBZWUAVVBWUGWUAWBZVYQVRVSZVYQVUIVKZNVKZVIWFZVUPKVIVYQWHVMZWIZUYPWUJPVKZWF
+      ZWJZWBVVBWUHWUIWUQWUHWUIWULWUHWUFWUIWULWBWUGWUFWUAVYPWUFWSXFVULWULUAVYQVR
+      VUFVYQWFZVUKWUKVIWURVUJWUJNWURVUFVYQVUIWURXIZXAZXAXJZXKXLZUVAZWUHWULWUNWU
+      PWUHWUIWULWVBUVBZWUHVUPKWUMWUHVUMWUMVSZWBZVUOVIWVFVUOVIWFZWVFWVGWVGXMZWVF
+      WVGWBZVYQVUMXHWCZWVHWVIVYSWVJVGVYTVUMVYRVUMWFZVYRVUMVYQXHWVKXIXNWVFWUAWVG
+      WUHWUAWVEWUGWUAWSXFXFWVIVUMVYTVSZVUMVRVSZWVGWBZWVIWVMWVGWVFWVMWVGWVFWVEWV
+      MWUHWVEWSZVUMVYQUVCXGXFZWVFWVGWSXOWVLWVNXPWVIVULWVGUAVUMVRVUFVUMWFZVUKVUO
+      VIWVQVUJVUNNWVQVUFVUMVUIWVQXIXAXAXJXKWKUVDXQWVIVUMVYQXRWCZWVJXMWVFWVRWVGW
+      VFWVEWVRWVOVUMVIVYQUVEXGXFWVIVUMVYQWVIVUMWVPYAWVIVYQWVFWUIWVGWUHWUIWVEWVC
+      XFXFYAUVHXSXTYBUVFUVIUVGZWUHUYQWUOVRVSZWBZVUCUYTWUOVTVKZVUBWCZWBZWBWUPWUH
+      WWAWWDWUHUYQWVTWUGUYQWUAVYPUYQWUFVYNUYQVYOVYMUYQVUCVYMUYRUYQAUYRWSZUYOUYQ
+      WSXGXFZXFXFXFWUHVRVRPYCZWUJVRVSZWVTWUGWWGWUAVYPWWGWUFVYNWWGVYOVYMWWGVUCAW
+      WGUYRUKXFZXFXFXFXFZWUHVRVRGYCZVUHVRVSZWUIWWHWUGWWKWUAVYPWWKWUFVYNWWKVYOVY
+      MWWKVUCAWWKUYRUJXFZXFZXFXFXFZWUGWWLWUAVYPWWLWUFVYNWWLVYOVYMWWLVUCVYMVRVRO
+      YCZUYOWWLAWWPUYRULXFVYMUYRUYOWWEUYOUYQWQXGZVRVRUYNOUVJWNZXFZXFXFXFZWVCBCG
+      VYQVUHUVKYDVRVRWUJPUVJWNXOWUHVUCWWCWUGVUCWUAVYPVUCWUFVYNVUCVYOVYMVUCWSZXF
+      XFXFWUHUYTUYIVUHVTVKZVLVMZVUBWCZWXCWWBVUBWCWWCWUGWXDWUAVYPWXDWUFVYNWXDVYO
+      VYMWXDVUCVYMUYTUYIQUYSVLVMZVLVMZVUBWCZWXFWXCVUBWCZWXDVYMUYTVIUYSUYKYEVKVM
+      ZVUBWCZWXGVYMVVPUYSVRVSZWXJAVVPUYRVYGXFVYMUYOWXKWWQUYNUVLXGZUYKUYSUVMWNVY
+      MWXIWXFUYTVUBVYMWXIVIUYSUYIYEVKZVMZVIUYSUYJYEVKVMZVLVMZWFZWXIWXFWFVYMVVQV
+      VRWBZVWLWXKWBZWBWXQVYMWXRWXSVYMVVQVVRAVVQUYRVYDXFZAVVRUYRVYFXFXOVYMVWLWXK
+      AVWLUYRVWMXFZWXLXOZXOUYIUYJUYSVIUVNXGVYMWXPWXFWXIVYMWXNUYIWXOWXEVLVYMWXSV
+      IIVQZXHWCZWYCVUGWXMVMUYIWFYFCVRWIIVRWIZWBWXNUYIWFVYMWXSWYEWYBVYMVVSVVSWBZ
+      WYDWYCVUGUYHYEVKVMUYHWFYFCVRWIIVRWIZWYGWBZWBWYEVYMWYFWYHVYMVVSVVSAVVSUYRV
+      YCXFZWYIXOVYMWYGWYGVYMVVTVWLWBZVIVOYGVMZWYCXHWCWYCVUGUYGYEVKVMUYGWFZYFCVR
+      WIIVRWIZWBWYGVYMWYJWYMVYMVVTVWLAVVTUYRVYBXFWYAXOVYMVXJWYKVRVSZWBZVOWYKXHW
+      CZVOWYCXHWCWYLYFCVRWIIVRWIZWBZWBWYMVYMWYOWYRVYMVXJWYNAVXJUYRVXKXFZVYMVIVO
+      WYAWYSYHXOVYMWYPWYQVYMVOWYKVYMVOWYSYAVOWYKWFVYMWYKVOUVOYIWKYJVYMVWAVXJWBZ
+      VOVOYGVMZWYCXHWCWYCVUGUYFYEVKVMUYFWFZYFCVRWIIVRWIZWBWYQVYMWYTXUCVYMVWAVXJ
+      AVWAUYRVYAXFWYSXOVYMVXBXUAVRVSZWBZVNXUAXHWCZVNWYCXHWCZXUBYFCVRWIIVRWIZWBZ
+      WBXUCVYMXUEXUIVYMVXBXUDAVXBUYRVXCXFZVYMVOVOWYSWYSYHXOVYMXUFXUHVYMVNXUAVYM
+      VNXUJYAVNXUAWFVYMXUAVNUVQYIWKYJVYMVWBVWCWBZXUGWYCVUGUYDYEVKVMUYDWFYFCVRWI
+      IVRWIZXUGWYCVUGUYEYEVKVMUYEWFYFCVRWIIVRWIZWBZWBXUHVYMXUKXUNVYMVWBVWCAVWBU
+      YRVXRXFAVWCUYRVXTXFXOVYMXULXUMVYMVWDVWEWBZXUGWYCVUGUXOYEVKVMUXOWFYFCVRWII
+      VRWIZXUGWYCVUGUYCYEVKVMUYCWFYFCVRWIIVRWIZWBZWBXULVYMXUOXURVYMVWDVWEAVWDUY
+      RVWQXFAVWEUYRVXQXFXOVYMXUPXUQVYMVWFVWGWBZXUGWYCVUGUXNYEVKVMUXNWFYFCVRWIIV
+      RWIZXUGWYCVUGLYEVKVMLWFZYFCVRWIIVRWIZWBZWBXUPVYMXUSXVCVYMVWFVWGAVWFUYRVWP
+      XFZAVWGUYRUMXFZXOVYMXUTXVBVYMVWHVWIWBZXUGWYCVUGUXMYEVKVMUXMWFYFCVRWIIVRWI
+      ZXUGWYCVUGEYEVKVMEWFZYFCVRWIIVRWIZWBZWBXUTVYMXVFXVJVYMVWHVWIAVWHUYRVWOXFA
+      VWIUYRUEXFZXOVYMXVGXVIVYMVWJVWKWBZXUGWYCVUGUXLYEVKZVMUXLWFYFCVRWIIVRWIZXU
+      GWYCVUGDYEVKVMDWFZYFCVRWIIVRWIZWBZWBXVGVYMXVLXVQVYMVWJVWKAVWJUYRVWNXFZAVW
+      KUYRUBXFZXOVYMXVNXVPVYMVWLVXBVIVNXRWCZXVNWYAXUJXVTVYMUVRWKCVNIVIYKYDVYMVW
+      LVXBWBZVIVNXHWCZWYDXVOYFCVRWIIVRWIZWBZWBXVPVYMXWAXWDVYMVWLVXBWYAXUJXOZVYM
+      XWBXWCVYMVXBXWBXUJVNUVPXGZAXWCUYRUCXFZXOXOCVIDIVNYLXGXOXOCUXLDVNIYMXGVYMX
+      WAXWBWYDXVHYFCVRWIIVRWIZWBZWBXVIVYMXWAXWIXWEVYMXWBXWHXWFAXWHUYRUFXFZXOXOC
+      VIEIVNYLXGXOXOCUXMEVNIYMXGZVYMXWAXWBWYDXVAYFCVRWIIVRWIZWBZWBXVBVYMXWAXWMX
+      WEVYMXWBXWLXWFAXWLUYRUNXFZXOXOCVILIVNYLXGXOXOCUXNLVNIYMXGVYMVWRVXBWBZVNVO
+      YGVMZWYCXHWCWYCVUGUYBYEVKVMUYBWFZYFCVRWIIVRWIZWBXUQVYMXWOXWRVYMVWRVXBAVWR
+      UYRVXPXFXUJXOVYMYNVRVSZXWPVRVSZWBZYNXWPXHWCZYNWYCXHWCZXWQYFCVRWIIVRWIZWBZ
+      WBXWRVYMXXAXXEVYMXWSXWTXWSVYMUVSWKZVYMVNVOXUJWYSYHXOVYMXXBXXDVYMYNXWPVYMY
+      NXXFYAYNXWPWFVYMXWPYNUVTYIWKYJVYMVWSVWTWBZXXCWYCVUGUXQYEVKVMUXQWFYFCVRWII
+      VRWIZXXCWYCVUGUYAYEVKVMUYAWFYFCVRWIIVRWIZWBZWBXXDVYMXXGXXJVYMVWSVWTAVWSUY
+      RVXEXFAVWTUYRVXOXFXOVYMXXHXXIVYMVXAVXAWBZXXCWYCVUGUXPYEVKVMUXPWFYFCVRWIIV
+      RWIZXXLWBZWBXXHVYMXXKXXMVYMVXAVXAAVXAUYRVXDXFZXXNXOVYMXXLXXLVYMVXBXWSVNYN
+      XRWCZXXLXUJXXFXXOVYMUWAWKCYNIVNYKYDZXXPXOXOCUXPUXPYNIYMXGVYMVXFVXGWBZXXCW
+      YCVUGUXTYEVKVMUXTWFYFCVRWIIVRWIZXXCWYCVUGMYEVKVMMWFZYFCVRWIIVRWIZWBZWBXXI
+      VYMXXQXYAVYMVXFVXGAVXFUYRVXNXFAVXGUYRUOXFZXOVYMXXRXXTVYMVXHVWIWBZXXCWYCVU
+      GUXSYEVKVMUXSWFYFCVRWIIVRWIZXXCXVHYFCVRWIIVRWIZWBZWBXXRVYMXYCXYFVYMVXHVWI
+      AVXHUYRVXMXFXVKXOVYMXYDXYEVYMVXIVWKWBZXXCWYCVUGUXRYEVKVMUXRWFYFCVRWIIVRWI
+      ZXXCXVOYFCVRWIIVRWIZWBZWBXYDVYMXYGXYJVYMVXIVWKAVXIUYRVXLXFXVSXOVYMXYHXYIV
+      YMVXJXWSVOYNXRWCZXYHWYSXXFXYKVYMUWBWKCYNIVOYKYDVYMVWLXWSWBZVIYNXHWCZXWCWB
+      ZWBXYIVYMXYLXYNVYMVWLXWSWYAXXFXOZVYMXYMXWCVYMXWSXYMXXFYNUVPXGZXWGXOXOCVID
+      IYNYLXGXOXOCUXRDYNIYMXGVYMXYLXYMXWHWBZWBXYEVYMXYLXYQXYOVYMXYMXWHXYPXWJXOX
+      OCVIEIYNYLXGXOXOCUXSEYNIYMXGVYMXYLXYMWYDXXSYFCVRWIIVRWIZWBZWBXXTVYMXYLXYS
+      XYOVYMXYMXYRXYPAXYRUYRUPXFZXOXOCVIMIYNYLXGXOXOCUXTMYNIYMXGXOXOCUXQUYAYNIY
+      MXGXOXOCYNUYBIXWPYLXGXOCUYBVNIYOXGXOXOCUXOUYCVNIYMXGVYMVWFVXSWBZXUTXUGWYC
+      VUGFYEVKVMFWFZYFCVRWIIVRWIZWBZWBXUMVYMYUAYUDVYMVWFVXSXVDAVXSUYRUQXFZXOVYM
+      XUTYUCXWKVYMXWAXWBWYDYUBYFCVRWIIVRWIZWBZWBYUCVYMXWAYUGXWEVYMXWBYUFXWFAYUF
+      UYRURXFZXOXOCVIFIVNYLXGXOXOCUXNFVNIYMXGXOXOCUYDUYEVNIYMXGXOXOCVNUYFIXUAYL
+      XGXOCUYFVOIYOXGXOXOCVOUYGIWYKYLXGXOCUYGVIIYOXGZYUIXOXOCUYHUYHVIIYMXGXOCUY
+      IUYSIVIUWCXGVYMWXOVIUYSQYEVKZVMZVIUYSXVMVMZVLVMZWFZWXOWXEWFVYMVYEVWJWBZWX
+      SWBYUNVYMYUOWXSVYMVYEVWJAVYEUYRVBXFXVRXOWYBXOQUXLUYSVIUVNXGVYMYUMWXEWXOVY
+      MYUKQYULUYSVLVYMWXSWYDWYCVUGYUJVMQWFYFCVRWIIVRWIZWBYUKQWFVYMWXSYUPWYBAYUP
+      UYRVCXFXOCQUYSIVIUWCXGVYMVWLWXKYULUYSWFWYAWXLUYSVIUWHWNUWDYPXSUWDYPXSXNXS
+      ZVYMWXEWXBVUBWCZVVQWXHVYMQVVIVLVMZVVDOVKZVTVKZVUBWCZYURJVRUYNVYHYUSWXEYVA
+      WXBVUBVYHVVIUYSQVLVYHVVDUYNVTVYHXIZXAXBVYHYUTVUHVTVYHVVDUYNOYVCXAXAXCAYVB
+      JVRWIUYRVDXFWWQXQZWXTWXEWXBUYIUWEWNUYTWXFWXCYQWNZXFXFXFXFWUHBCDEFGHVHIJLM
+      NVYQPVUHRWUGVWKWUAVYPVWKWUFVYNVWKVYOVYMVWKVUCXVSXFZXFXFXFWUGXWCWUAVYPXWCW
+      UFVYNXWCVYOVYMXWCVUCXWGXFZXFXFXFWUGDUWFVKDWFZWUAVYPYVHWUFVYNYVHVYOVYMYVHV
+      UCAYVHUYRUDXFZXFZXFXFXFWUGVWIWUAVYPVWIWUFVYNVWIVYOVYMVWIVUCXVKXFZXFXFXFWU
+      GXWHWUAVYPXWHWUFVYNXWHVYOVYMXWHVUCXWJXFZXFXFXFWUGEUWFVKEWFZWUAVYPYVMWUFVY
+      NYVMVYOVYMYVMVUCAYVMUYRUGXFZXFZXFXFXFWUGRVQVTVKZDVLVMEVLVMHVQZVLVMYVQYVPV
+      LVMVUBWCHVRWIRVRWIZWUAVYPYVRWUFVYNYVRVYOVYMYVRVUCAYVRUYRUHXFZXFZXFXFXFWUG
+      VRVRNYCZWUAVYPYWAWUFVYNYWAVYOVYMYWAVUCAYWAUYRUIXFZXFZXFXFXFWWOWWJWWTWUGVW
+      GWUAVYPVWGWUFVYNVWGVYOVYMVWGVUCXVEXFZXFXFXFWUGXWLWUAVYPXWLWUFVYNXWLVYOVYM
+      XWLVUCXWNXFZXFXFXFWUGVXGWUAVYPVXGWUFVYNVXGVYOVYMVXGVUCXYBXFZXFXFXFWUGXYRW
+      UAVYPXYRWUFVYNXYRVYOVYMXYRVUCXYTXFZXFXFXFWUGVXSWUAVYPVXSWUFVYNVXSVYOVYMVX
+      SVUCYUEXFZXFXFXFWUGYUFWUAVYPYUFWUFVYNYUFVYOVYMYUFVUCYUHXFZXFXFXFWUGLVVIVL
+      VMVVDNVKVTVKVUBWCJVRWIZWUAVYPYWJWUFVYNYWJVYOVYMYWJVUCAYWJUYRUSXFZXFZXFXFX
+      FWUGMVVIVLVMVVDGVKVTVKVUBWCJVRWIZWUAVYPYWMWUFVYNYWMVYOVYMYWMVUCAYWMUYRUTX
+      FZXFZXFXFXFWUGFVVIVLVMVVDPVKVTVKVUBWCJVRWIZWUAVYPYWPWUFVYNYWPVYOVYMYWPVUC
+      AYWPUYRVAXFZXFXFXFXFWVCWVDWUHWUNVHVQZVUIVKZNVKZVIWGZVHWUMWIZWVSWUNYXBXPZY
+      XCYRVUPYXAKVHWUMVUMYWRWFZVUOYWTVIYXDVUNYWSNYXDVUMYWRVUIYXDXIXAXAUWGZYSWKY
+      TXLUWIUYTWXCWWBYQWNXOXOUYTUYPWUOUWJXGUXGXOVVAWUQUAVYQVRWURVULWULVURWUNVUT
+      WUPWVAWURVUPKVUQWUMWURVUFVYQVIWHWUSXBUWKWURVUSWUOUYPWURVUJWUJPWUTXAYPUWLU
+      WMXGYBUWNUWPVYNVYOXMZWBZWXFVUAVUBWCZVVBYXGWXGVUCWBZVUAWAUWQVSXMZWBYXHYXGY
+      XIYXJYXGWXGVUCVYNWXGYXFVYMWXGVUCYUQXFXFVYNVUCYXFWXAXFXOYXGUYQYXJVYNUYQYXF
+      WWFXFZUYPUWOXGXOUYTWXFVUAUWRXGYXGBCDEFGHVHIJLMNUYPVUHWXERVYNVWKYXFYVFXFVY
+      NXWCYXFYVGXFVYNYVHYXFYVJXFVYNVWIYXFYVKXFVYNXWHYXFYVLXFVYNYVMYXFYVOXFVYNYV
+      RYXFYVTXFVYNYWAYXFYWCXFVYNWWKYXFWWNXFVYNWWLYXFWWSXFYXGVUKVIWGZUAVRWIZYXAV
+      HVRWIZYXGVULXMZUAVRWIZYXMYXGYXFYXPVYNYXFWSVULUAVRUWSXEYXLYXOUAVRVUKVIUWTU
+      XAXEYXMYXNXPZYXQYRYXLYXAUAVHVRVUFYWRWFZVUKYWTVIYXRVUJYWSNYXRVUFYWRVUIYXRX
+      IXAXAUWGYSWKYTXLVYNVWGYXFYWDXFVYNXWLYXFYWEXFVYNVXGYXFYWFXFVYNXYRYXFYWGXFV
+      YNVXSYXFYWHXFVYNYUFYXFYWIXFVYNYWJYXFYWLXFVYNYWMYXFYWOXFVYNYURYXFVYMYURVUC
+      YVDXFXFYXKUXBXTUXCYBVYMVVAVUCUAVRVYMVUFVRVSZWBZVVAVUCYXTVVAWBZUYTVUSVTVKZ
+      VUBWCZVUCYYAWXDWXCYYBVUBWCYYCYXTWXDVVAVYMWXDYXSYVEXFXFYYABCDEFGHVHIJLMNVU
+      FPVUHRYXTVWKVVAVYMVWKYXSXVSXFXFYXTXWCVVAVYMXWCYXSXWGXFXFYXTYVHVVAVYMYVHYX
+      SYVIXFXFYXTVWIVVAVYMVWIYXSXVKXFXFYXTXWHVVAVYMXWHYXSXWJXFXFYXTYVMVVAVYMYVM
+      YXSYVNXFXFYXTYVRVVAVYMYVRYXSYVSXFXFYXTYWAVVAVYMYWAYXSYWBXFXFYXTWWKVVAVYMW
+      WKYXSWWMXFXFYXTWWGVVAVYMWWGYXSWWIXFXFYXTWWLVVAVYMWWLYXSWWRXFXFYXTVWGVVAVY
+      MVWGYXSXVEXFXFYXTXWLVVAVYMXWLYXSXWNXFXFYXTVXGVVAVYMVXGYXSXYBXFXFYXTXYRVVA
+      VYMXYRYXSXYTXFXFYXTVXSVVAVYMVXSYXSYUEXFXFYXTYUFVVAVYMYUFYXSYUHXFXFYXTYWJV
+      VAVYMYWJYXSYWKXFXFYXTYWMVVAVYMYWMYXSYWNXFXFYXTYWPVVAVYMYWPYXSYWQXFXFYXTYX
+      SVVAVYMYXSWSXFYYAVVAVULYXTVVAWSZVULVURVUTUXDXGYYAVURYXAVHVUQWIZYYAVVAVURY
+      YDVULVURVUTUXEXGVURYYEXPZYYFYRVUPYXAKVHVUQYXEYSWKYTXLUWIUYTWXCYYBYQWNYYAY
+      YBVUAUYTVUBYYAVUSUYPVTYYAUYPVUSYYAVVAVUTYYDVULVURVUTUXFXGUXHXAXNXSYBUWNUX
+      IUXJUXKXD $.
+  $}
+
+  ${
+    $d H a $.
+    $d H b $.
+    $d H c $.
+    $d H e $.
+    $d H g $.
+    $d H j $.
+    $d H k $.
+    $d H l $.
+    $d H m $.
+    $d H n $.
+    $d H o $.
+    $d H r $.
+    $d H t $.
+    $d H u $.
+    $d H z $.
+    $d I a $.
+    $d I b $.
+    $d I c $.
+    $d I e $.
+    $d I f $.
+    $d I g $.
+    $d I j $.
+    $d I k $.
+    $d I l $.
+    $d I m $.
+    $d I n $.
+    $d I o $.
+    $d I r $.
+    $d I t $.
+    $d I u $.
+    $d I z $.
+    $d O a $.
+    $d O b $.
+    $d O c $.
+    $d O e $.
+    $d O g $.
+    $d O k $.
+    $d O l $.
+    $d O m $.
+    $d O n $.
+    $d O o $.
+    $d O r $.
+    $d O t $.
+    $d O u $.
+    $d O z $.
+    $d S a $.
+    $d S b $.
+    $d S c $.
+    $d S e $.
+    $d S f $.
+    $d S g $.
+    $d S j $.
+    $d S k $.
+    $d S l $.
+    $d S m $.
+    $d S n $.
+    $d S o $.
+    $d S r $.
+    $d S t $.
+    $d S u $.
+    $d S v $.
+    $d S z $.
+    $d a b $.
+    $d a c $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a k $.
+    $d a l $.
+    $d a n $.
+    $d a r $.
+    $d a u $.
+    $d a v $.
+    $d a z $.
+    $d b c $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b k $.
+    $d b l $.
+    $d b m $.
+    $d b n $.
+    $d b o $.
+    $d b r $.
+    $d b u $.
+    $d b v $.
+    $d b z $.
+    $d c e $.
+    $d c g $.
+    $d c k $.
+    $d c l $.
+    $d c m $.
+    $d c n $.
+    $d c o $.
+    $d c r $.
+    $d c u $.
+    $d c v $.
+    $d c z $.
+    $d e f $.
+    $d e g $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e m $.
+    $d e n $.
+    $d e o $.
+    $d e r $.
+    $d e t $.
+    $d e u $.
+    $d e v $.
+    $d e z $.
+    $d f g $.
+    $d f l $.
+    $d f r $.
+    $d f u $.
+    $d f v $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g m $.
+    $d g n $.
+    $d g o $.
+    $d g r $.
+    $d g t $.
+    $d g u $.
+    $d g v $.
+    $d g z $.
+    $d j k $.
+    $d j l $.
+    $d j n $.
+    $d j o $.
+    $d j r $.
+    $d j t $.
+    $d j u $.
+    $d j v $.
+    $d j z $.
+    $d k l $.
+    $d k m $.
+    $d k n $.
+    $d k o $.
+    $d k r $.
+    $d k t $.
+    $d k u $.
+    $d k v $.
+    $d k z $.
+    $d l m $.
+    $d l n $.
+    $d l o $.
+    $d l r $.
+    $d l u $.
+    $d l v $.
+    $d l z $.
+    $d m n $.
+    $d m o $.
+    $d m r $.
+    $d m t $.
+    $d m u $.
+    $d m v $.
+    $d m z $.
+    $d n o $.
+    $d n r $.
+    $d n t $.
+    $d n u $.
+    $d n v $.
+    $d n z $.
+    $d o r $.
+    $d o u $.
+    $d o v $.
+    $d o z $.
+    $d r t $.
+    $d r u $.
+    $d r v $.
+    $d r z $.
+    $d t u $.
+    $d t v $.
+    $d t z $.
+    $d u v $.
+    $d u z $.
+    $d v z $.
+    $( Every function in Kleene normal form given by primitive recursive ` S
+       ` , ` H ` , ` I ` and ` O ` , see ~ df-klnf , is lambda definable:  it
+       is computed by the term of ~ lloopfn built from closed terms for the
+       four functions, see ~ lamdefcl , and the terms of ~ lnumcall .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopkl $p |- ( ( ( S e. PrimRec /\ H e. PrimRec ) /\ ( I e. PrimRec /\
+        O e. PrimRec ) ) -> { <. n , m >. | ( ( n e. NN0 /\ m e. NN0 ) /\ E. k
+        e. NN0 ( ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X.
+        { ( I ` n ) } ) ) ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) ( H ` ( seq 0 ( (
+        u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( I ` n ) } ) ) ` j ) )
+        =/= 0 /\ m = ( O ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , (
+        NN0 X. { ( I ` n ) } ) ) ` k ) ) ) ) } e. LamDef ) $=
+      ( wcel wa cfv co wceq cn0 wral clapp syl adantr ve vt vg vr vz vb cc0 cle
+      vc vl vo vf va cprimrec cv wbr clsub clnum clbeta crtcl wrex cvv cmpo csn
+      wi cxp cseq wne cfzo w3a copab clamdef simpl simpr primrecf primreclamdef
+      wf lamdefcl syl2anc wb wtru id fveq2d oveqd eqeq12d imbi2d ralbidv oveq1d
+      breq1d anbi12d cbvrexvw a1i mptru sylib clamfn clvar c1 clabs 0nn0 lvarcl
+      lclcalla simpld lclcallb 2nn0 1nn0 labscl simprd clcdev lcdcalla lcdcallb
+      lappcl2 lnumcall rgen2 lloopfn eleq1d xpeq2d seqeq3d fveq1d eqeq1d neeq1d
+      c2 sneqd 3anbi123d rexbidv cbvopabv cbvralvw oveq2d raleqdv eqeq2d anbi2d
+      biidd bitrd opabbii eqtri eqtrd eqcomd jca ex rexlimdva mpd rspcev sylibr
+      ellamdef ) CUNKZHUNKZLZIUNKZJUNKZLZLZUGEUOZUHUPZUUKBUOZUAUOZUQMZNZUUNOZVE
+      ZBPQZEPQZUUNGUOZURMZRNZUVAHMURMZUSUTMZUPZGPQZLZUAPVAZUVAPKZFUOZPKZLZUUKBA
+      VBVBUUMCMVCZPUVAIMZVDZVFZUGVGZMZHMZUGOZDUOZUVRMZHMZUGVHZDUGUUKVINZQZUVKUV
+      SJMZOZVJZEPVAZLZGFVKZVLKZUUJUULUUKUUMUBUOZUQMZNZUWOOZVEZBPQZEPQZUWOUVBRNZ
+      UVDUVEUPZGPQZLZUBPVAZUVIUUJPPHVQZHVLKZUXFUUJUUEUXGUUJUUFUUEUUFUUIVMZUUDUU
+      EVNSZHVOSZUUJUUEUXHUXJHVPSBUBEGHVRVSUXFUVIVTZUXLWAUXEUVHUBUAPUWOUUNOZUXAU
+      UTUXDUVGUXMUWTUUSEPUXMUWSUURBPUXMUWRUUQUULUXMUWQUUPUWOUUNUXMUWPUUOUUKUUMU
+      XMUWOUUNUQUXMWBZWCWDUXNWEWFWGWGUXMUXCUVFGPUXMUXBUVCUVDUVEUXMUWOUUNUVBRUXN
+      WHWIWGWJWKWLWMWNUUJUVHUWNUAPUUJUUNPKZLZUVHUWNUXPUVHLZUULUUKUUMUCUOZUQMZNZ
+      UXROZVEZBPQZEPQZUXRUVBRNZUVACMURMZUVEUPZGPQZLZUCPVAZUWNUXQUXAUXBUYFUVEUPZ
+      GPQZLZUBPVAZUYJUXQPPCVQZCVLKZUYNUXPUYOUVHUUJUYOUXOUUJUUDUYOUUJUUFUUDUXIUU
+      DUUEVMSZCVOSTTZUXPUYPUVHUUJUYPUXOUUJUUDUYPUYQCVPSTTBUBEGCVRVSUYNUYJVTZUYS
+      WAUYMUYIUBUCPUWOUXROZUXAUYDUYLUYHUYTUWTUYCEPUYTUWSUYBBPUYTUWRUYAUULUYTUWQ
+      UXTUWOUXRUYTUWPUXSUUKUUMUYTUWOUXRUQUYTWBZWCWDVUAWEWFWGWGUYTUYKUYGGPUYTUXB
+      UYEUYFUVEUYTUWOUXRUVBRVUAWHWIWGWJWKWLWMWNUXQUYIUWNUCPUXQUXRPKZLZUYIUWNVUC
+      UYILZUULUUKUUMUDUOZUQMZNZVUEOZVEZBPQZEPQZVUEUVBRNZUVAJMURMZUVEUPZGPQZLZUD
+      PVAZUWNVUDUXAUXBVUMUVEUPZGPQZLZUBPVAZVUQVUDPPJVQZJVLKZVVAVUCVVBUYIUXQVVBV
+      UBUXPVVBUVHUUJVVBUXOUUJUUHVVBUUJUUIUUHUUFUUIVNZUUGUUHVNSZJVOSTTTTZVUCVVCU
+      YIUXQVVCVUBUXPVVCUVHUUJVVCUXOUUJUUHVVCVVEJVPSTTTTBUBEGJVRVSVVAVUQVTZVVGWA
+      VUTVUPUBUDPUWOVUEOZUXAVUKVUSVUOVVHUWTVUJEPVVHUWSVUIBPVVHUWRVUHUULVVHUWQVU
+      GUWOVUEVVHUWPVUFUUKUUMVVHUWOVUEUQVVHWBZWCWDVVIWEWFWGWGVVHVURVUNGPVVHUXBVU
+      LVUMUVEVVHUWOVUEUVBRVVIWHWIWGWJWKWLWMWNVUDVUPUWNUDPVUDVUEPKZLZVUPUWNVVKVU
+      PLZUULUUKUUMUEUOZUQMZNZVVMOZVEZBPQZEPQZVVMUVBRNZUVOURMZUVEUPZGPQZLZUEPVAZ
+      UWNVVLUXAUXBVWAUVEUPZGPQZLZUBPVAZVWEVVLPPIVQZIVLKZVWIVVKVWJVUPVUDVWJVVJVU
+      CVWJUYIUXQVWJVUBUXPVWJUVHUUJVWJUXOUUJUUGVWJUUJUUIUUGVVDUUGUUHVMSZIVOSTTTT
+      TTZVVKVWKVUPVUDVWKVVJVUCVWKUYIUXQVWKVUBUXPVWKUVHUUJVWKUXOUUJUUGVWKVWLIVPS
+      TTTTTTBUBEGIVRVSVWIVWEVTZVWNWAVWHVWDUBUEPUWOVVMOZUXAVVSVWGVWCVWOUWTVVREPV
+      WOUWSVVQBPVWOUWRVVPUULVWOUWQVVOUWOVVMVWOUWPVVNUUKUUMVWOUWOVVMUQVWOWBZWCWD
+      VWPWEWFWGWGVWOVWFVWBGPVWOUXBVVTVWAUVEVWOUWOVVMUVBRVWPWHWIWGWJWKWLWMWNVVLV
+      WDUWNUEPVVLVVMPKZLZVWDUWNVWRVWDLZUWMUWOWOMZOZUBPVAZUWNVWSUGWPMZWQWPMZVXDV
+      XDYAWPMZVXDRNVXCRNRNWRMWRMRNWRMRNWRMWRMZRNZVXCUGURMRNWRMZRNZUUNRNZVXEVXER
+      NZVXDVXFRNZVXHRNZUXRRNZRNZWRMZRNZVXIVUERNZRNZWRMZWRMZVYARNZVVMVXCRNZRNZWR
+      MZPKZUWMVYEWOMZOZLVXBVWSVYFVYHVWSVYDPKZVYFVWSVYBPKZVYCPKZVYIVWSVYAPKZVYLV
+      YJVWSVXTPKZVYLVWSVXSPKZVYMVWSVXQPKZVXRPKZVYNVWSVXJPKZVXPPKZVYOVWSVXIPKZUX
+      OVYQVWSVXGPKZVXHPKZVYSVWSVXCPKZVXFPKZVYTVWSUGPKZWUBWUDVWSWSWLUGWTSZVWSWUC
+      UULUUKUUMVXFUQMNVXFOVEBPQEPQZWUCWUFLVWSBEXAWLZXBZVXCVXFXKVSVWSWUAUULUUKUU
+      MVXHUQMNVXHOVEBPQEPQZWUAWUILVWSBEXCWLZXBZVXGVXHXKVSZVWRUXOVWDVVLUXOVWQVVK
+      UXOVUPVUDUXOVVJVUCUXOUYIUXQUXOVUBUXPUXOUVHUUJUXOVNTTTTTTTZVXIUUNXKVSVWSVX
+      OPKZVYRVWSVXKPKZVXNPKZWUNVWSVXEPKZWUQWUOVWSYAPKZWUQWURVWSXDWLYAWTSZWUSVXE
+      VXEXKVSVWSVXMPKZVUBWUPVWSVXLPKZWUAWUTVWSVXDPKZWUCWVAVWSWQPKZWVBWVCVWSXEWL
+      WQWTSWUHVXDVXFXKVSWUKVXLVXHXKVSVWRVUBVWDVVLVUBVWQVVKVUBVUPVUDVUBVVJVUCVUB
+      UYIUXQVUBVNTTTTTZVXMUXRXKVSVXKVXNXKVSVXOXFSVXJVXPXKVSVWSVYSVVJVYPWULVWRVV
+      JVWDVVLVVJVWQVVKVVJVUPVUDVVJVNTTTZVXIVUEXKVSVXQVXRXKVSVXSXFSVXTXFSZWVFVYA
+      VYAXKVSVWSVWQWUBVYKVWRVWQVWDVVLVWQVNTZWUEVVMVXCXKVSVYBVYCXKVSVYDXFSVWSVYG
+      UWMVWSVYGUFUOZPKZUIUOZPKZLZUJUOZUVNPWVHIMZVDZVFZUGVGZMZHMZUGOZUKUOZWVQMZH
+      MZUGVHZUKUGWVMVINZQZWVJWVRJMZOZVJZUJPVAZLZUFUIVKZUWMVWSABVXFVXHVUECULEGUK
+      UUNUXRHIJVVMUMUFUIUJWUHVWSWUCWUFWUGXGVXFXHMVXFOVWSXIWLWUKVWSWUAWUIWUJXGVX
+      HXHMVXHOVWSXJWLUMUOZURMZVXFRNVXHRNULUOZRNWWOWWNRNUVEUPZULPQUMPQVWSWWPUMUL
+      PPWWOWWMXLXMWLVWRUXGVWDVVLUXGVWQVVKUXGVUPVUDUXGVVJVUCUXGUYIUXQUXGVUBUXPUX
+      GUVHUUJUXGUXOUXKTTTTTTTTVWRUYOVWDVVLUYOVWQVVKUYOVUPVUDUYOVVJVUCUYOUYIUXQU
+      YOVUBUYRTTTTTTVWRVVBVWDVVLVVBVWQVVKVVBVUPVUDVVBVVJVVFTTTTVWRVWJVWDVVLVWJV
+      WQVWMTTWUMVWRUUTVWDVVLUUTVWQVVKUUTVUPVUDUUTVVJVUCUUTUYIUXQUUTVUBUXQUVHUUT
+      UXPUVHVNZUUTUVGVMSTTTTTTWVDVWRUYDVWDVVLUYDVWQVVKUYDVUPVUDUYDVVJVUDUYIUYDV
+      UCUYIVNZUYDUYHVMSTTTTWVEVWRVUKVWDVVLVUKVWQVVLVUPVUKVVKVUPVNZVUKVUOVMSTTVW
+      RUVGVWDVVLUVGVWQVVKUVGVUPVUDUVGVVJVUCUVGUYIUXQUVGVUBUXQUVHUVGWWQUUTUVGVNS
+      TTTTTTVWRUYHVWDVVLUYHVWQVVKUYHVUPVUDUYHVVJVUDUYIUYHWWRUYDUYHVNSTTTTVWRVUO
+      VWDVVLVUOVWQVVLVUPVUOWWSVUKVUOVNSTTWVGVWSVWDVVSVWRVWDVNZVVSVWCVMSVWSVWDVW
+      CWWTVVSVWCVNSXNWWLUWMOVWSWWLUVMWVMUVRMZHMZUGOZWWAUVRMZHMZUGVHZUKWWEQZUVKW
+      XAJMZOZVJZUJPVAZLZGFVKUWMWWKWXLUFUIGFWVHUVAOZWVJUVKOZLZWVLUVMWWJWXKWXOWVI
+      UVJWVKUVLWXOWVHUVAPWXMWXNVMZXOWXOWVJUVKPWXMWXNVNZXOWJWXOWWIWXJUJPWXOWVTWX
+      CWWFWXGWWHWXIWXOWVSWXBUGWXOWVRWXAHWXOWVMWVQUVRWXOWVPUVQUVNUGWXOWVOUVPPWXO
+      WVNUVOWXOWVHUVAIWXPWCYBXPXQZXRZWCXSWXOWWDWXFUKWWEWXOWWCWXEUGWXOWWBWXDHWXO
+      WWAWVQUVRWXRXRWCXTWGWXOWVJUVKWWGWXHWXQWXOWVRWXAJWXSWCWEYCYDWJYEWXLUWLGFWX
+      LUWLVTWAWXKUWKUVMWAWXKWXCUWEDWWEQZWXIVJZUJPVAZUWKWAWXJWYAUJPWAWXCWXCWXGWX
+      TWXIWXIWAWXCYKWXGWXTVTWAWXFUWEUKDWWEWWAUWBOZWXEUWDUGWYCWXDUWCHWYCWWAUWBUV
+      RWYCWBWCWCXTYFWLWAWXIYKYCYDWYBUWKVTWAWYAUWJUJEPWVMUUKOZWXCUWAWXTUWGWXIUWI
+      WYDWXBUVTUGWYDWXAUVSHWYDWVMUUKUVRWYDWBZWCZWCXSWYDUWEDWWEUWFWYDWVMUUKUGVIW
+      YEYGYHWYDWXHUWHUVKWYDWXAUVSJWYFWCYIYCWKWLYLYJWMYMYNWLYOYPYQVXAVYHUBVYEPUW
+      OVYEOZVWTVYGUWMWYGUWOVYEWOWYGWBWCYIUUASUBUWMUUCUUBYRYSYTYRYSYTYRYSYTYRYSY
+      T $.
+  $}
+
+  ${
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f m $.
+    $d f n $.
+    $d f o $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f x $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h m $.
+    $d h n $.
+    $d h o $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h x $.
+    $d i j $.
+    $d i k $.
+    $d i m $.
+    $d i n $.
+    $d i o $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i x $.
+    $d j k $.
+    $d j m $.
+    $d j n $.
+    $d j o $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d k m $.
+    $d k n $.
+    $d k o $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d m n $.
+    $d m o $.
+    $d m s $.
+    $d m u $.
+    $d m v $.
+    $d n o $.
+    $d n s $.
+    $d n u $.
+    $d n v $.
+    $d o s $.
+    $d o u $.
+    $d o v $.
+    $d o x $.
+    $d s u $.
+    $d s v $.
+    $d s x $.
+    $d u v $.
+    $( Membership in the class of functions in Kleene normal form, unfolding
+       ~ df-klnf .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lloopelklnf $p |- ( x e. KlNF <-> E. s e. PrimRec E. h e. PrimRec E. i
+        e. PrimRec E. o e. PrimRec x = { <. n , m >. | ( ( n e. NN0 /\ m e. NN0
+        ) /\ E. k e. NN0 ( ( h ` ( seq 0 ( ( u e. _V , v e. _V |-> ( s ` u ) )
+        , ( NN0 X. { ( i ` n ) } ) ) ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) ( h ` (
+        seq 0 ( ( u e. _V , v e. _V |-> ( s ` u ) ) , ( NN0 X. { ( i ` n ) } )
+        ) ` j ) ) =/= 0 /\ m = ( o ` ( seq 0 ( ( u e. _V , v e. _V |-> ( s ` u
+        ) ) , ( NN0 X. { ( i ` n ) } ) ) ` k ) ) ) ) } ) $=
+      ( vf cv wcel cn0 cfv cc0 wceq wrex cprimrec cklnf wa cvv cmpo csn cxp wne
+      cseq cfzo co wral w3a copab cab df-klnf eleq2i vex id eqeq1d rexbidv elab
+      bitri ) AMZUANVCLMZIMZONHMZONUBGMZCBUCUCCMKMPUDOVEEMPUEUFQUHZPZDMZPQRFMVH
+      PVJPQUGFQVGUIUJUKVFVIJMPRULGOSUBIHUMZRZJTSZETSZDTSZKTSZLUNZNVCVKRZJTSZETS
+      ZDTSZKTSZUAVQVCBCLDEFGHIJKUOUPVPWBLVCAUQVDVCRZVOWAKTWCVNVTDTWCVMVSETWCVLV
+      RJTWCVDVCVKWCURUSUTUTUTUTVAVB $.
+  $}
+
+  ${
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h m $.
+    $d h n $.
+    $d h o $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h x $.
+    $d i j $.
+    $d i k $.
+    $d i m $.
+    $d i n $.
+    $d i o $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i x $.
+    $d j k $.
+    $d j m $.
+    $d j n $.
+    $d j o $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d k m $.
+    $d k n $.
+    $d k o $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d m n $.
+    $d m o $.
+    $d m s $.
+    $d m u $.
+    $d m v $.
+    $d n o $.
+    $d n s $.
+    $d n u $.
+    $d n v $.
+    $d o s $.
+    $d o u $.
+    $d o v $.
+    $d o x $.
+    $d s u $.
+    $d s v $.
+    $d s x $.
+    $d u v $.
+    $( Every function in Kleene normal form is lambda definable, see ~
+       lloopkl .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfsslamdef $p |- KlNF C_ LamDef $=
+      ( vx vn vm vk vu vv vs vi vh vj vo clamdef wcel cn0 cfv cc0 wrex cprimrec
+      cv wa cklnf cvv cmpo csn cxp cseq wceq wne cfzo co wral copab lloopelklnf
+      w3a wi simpr simpl lloopkl syl eqeltrd ex rexlimdvv rexlimivv sylbi ssriv
+      ) AUALASZUAMVFBSZNMCSZNMTDSZEFUBUBESGSZOUCNVGHSZOUDUEPUFZOZISZOPUGJSVLOVN
+      OPUHJPVIUIUJUKVHVMKSZOUGUNDNQTBCULZUGZKRQHRQZIRQGRQVFLMZAFEIHJDCBKGUMVRVS
+      GIRRVJRMVNRMTZVQVSHKRRVTVKRMVORMTZVQVSUOVTWATZVQVSWBVQTZVFVPLWBVQUPWCWBVP
+      LMWBVQUQFEVJJDCBVNVKVOURUSUTVAVAVBVCVDVE $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

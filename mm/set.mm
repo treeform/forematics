@@ -208041,6 +208041,97 @@ $)
       c1 ) ABCHIZSJITDHIZSJIBCDKIHIZSJILATDABCEFMGNAUBUASJABCDABEOGFPQR $.
   $}
 
+  ${
+    $d k M $.
+    $d k N $.
+    $d k P $.
+    $d k ph $.
+    fzoprodsplit.n $e |- ( ph -> N e. ( M ... P ) ) $.
+    fzoprodsplit.a $e |- ( ( ph /\ k e. ( M ..^ P ) ) -> A e. CC ) $.
+    $( Split a finite product over a half-open integer range into two
+       consecutive pieces.  Compare ~ fzosumsplit and ~ fprodsplit .  Ported
+       from theorem "Finset.prod__Ico__consecutive" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Intervals).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzoprodsplit $p |- ( ph -> prod_ k e. ( M ..^ P ) A = ( prod_ k e. ( M
+        ..^ N ) A x. prod_ k e. ( N ..^ P ) A ) ) $=
+      ( cfzo co cin c0 wceq fzodisj a1i cfz wcel cun fzosplit syl fprodsplit
+      cfn fzofi ) AEFIJZFCIJZBECIJZDUDUEKLMAEFCNOAFECPJQUFUDUERMGECFSTUFUBQAECU
+      COHUA $.
+  $}
+
+  ${
+    $d k A $.
+    $d k N $.
+    $d k ph $.
+    geosumgt0.a $e |- ( ph -> A e. RR ) $.
+    geosumgt0.z $e |- ( ph -> 0 <_ A ) $.
+    geosumgt0.n $e |- ( ph -> N e. NN ) $.
+    $( A nonempty geometric sum of a nonnegative real number is positive.
+       Ported from theorem "geom__sum__pos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.GeomSum).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geosumgt0 $p |- ( ph -> 0 < sum_ k e. ( 0 ..^ N ) ( A ^ k ) ) $=
+      ( cc0 c1 cfzo co cv cexp csu 0red wcel a1i adantr wbr cle cfn fzofi wa cr
+      1red cn0 elfzonn0 adantl reexpcld fsumrecl 0lt1 recnd exp0d expge0d oveq2
+      clt cn lbfzo0 sylibr fsumge1 eqbrtrrd ltletrd ) AHIHDJKZBCLZMKZCNZAOAUEAV
+      CVECVCUAPAHDUBQZAVDVCPZUCZBVDABUDPVHERZVHVDUFPAVDDUGUHZUIZUJHIUPSAUKQABHM
+      KZIVFTABABEULUMAVCVEVMCHVGVLVIBVDVJVKAHBTSVHFRUNVDHBMUOADUQPHVCPGDURUSUTV
+      AVB $.
+  $}
+
+  ${
+    dvdspwsubdvds.a $e |- ( ph -> A e. ZZ ) $.
+    dvdspwsubdvds.b $e |- ( ph -> B e. ZZ ) $.
+    dvdspwsubdvds.m $e |- ( ph -> M e. NN ) $.
+    dvdspwsubdvds.n $e |- ( ph -> N e. NN0 ) $.
+    dvdspwsubdvds.d $e |- ( ph -> M || N ) $.
+    $( If ` M ` divides ` N ` , then the difference of the ` M ` -th powers
+       of two integers divides the difference of their ` N ` -th powers.  This
+       is the integer form of a Mathlib lemma that is stated for natural
+       numbers with truncated subtraction.  Compare ~ dvdspwsub .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdspwsubdvds $p |- ( ph -> ( ( A ^ M ) - ( B ^ M ) ) || ( ( A ^ N ) -
+        ( B ^ N ) ) ) $=
+      ( cexp co cmin cdvds zexpcld cz wcel cc0 wbr cn0 cdiv nnnn0d cle wne nnzd
+      wb nnne0d nn0zd dvdsval2 syl3anc mpbid nn0ge0div syl2anc elnn0z dvdspwsub
+      cn sylanbrc cmul zcnd expmuld nn0cnd nncnd divcan2d oveq2d eqtr3d oveq12d
+      breqtrd ) ABDKLZCDKLZMLVHEDUALZKLZVIVJKLZMLBEKLZCEKLZMLNAVHVIVJABDFADHUBZ
+      OACDGVOOAVJPQZRVJUCSZVJTQADENSZVPJADPQDRUDEPQVRVPUFADHUEADHUGZAEIUHDEUIUJ
+      UKAETQDUPQVQIHEDULUMVJUNUQZUOAVKVMVLVNMABDVJURLZKLVKVMABDVJABFUSVTVOUTAWA
+      EBKAEDAEIVAADHVBVSVCZVDVEACWAKLVLVNACDVJACGUSVTVOUTAWAECKWBVDVEVFVG $.
+  $}
+
+  ${
+    dvdspwm1dvds.a $e |- ( ph -> A e. ZZ ) $.
+    dvdspwm1dvds.m $e |- ( ph -> M e. NN ) $.
+    dvdspwm1dvds.n $e |- ( ph -> N e. NN0 ) $.
+    dvdspwm1dvds.d $e |- ( ph -> M || N ) $.
+    $( If ` M ` divides ` N ` , then ` ( ( A ^ M ) - 1 ) ` divides ` ( ( A ^
+       N ) - 1 ) ` for an integer ` A ` .  Mathlib also allows ` M = 0 ` .
+       Compare ~ dvdspwmulm1 .  Ported from theorem
+       "dvd__pow__sub__one__of__dvd" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdspwm1dvds $p |- ( ph -> ( ( A ^ M ) - 1 ) || ( ( A ^ N ) - 1 ) ) $=
+      ( cexp co c1 cmin cdvds 1zzd cz wcel wceq 1exp syl oveq2d dvdspwsubdvds
+      nnzd nn0zd 3brtr3d ) ABCIJZKCIJZLJBDIJZKDIJZLJUEKLJUGKLJMABKCDEANFGHUAAUF
+      KUELACOPUFKQACFUBCRSTAUHKUGLADOPUHKQADGUCDRSTUD $.
+  $}
+
   $( An integer is 0 modulo 2 iff it is even (i.e. divisible by 2), see example
      2 in [ApostolNT] p. 107.  (Contributed by AV, 21-Jul-2021.) $)
   mod2eq0even $p |- ( N e. ZZ -> ( ( N mod 2 ) = 0 <-> 2 || N ) ) $=

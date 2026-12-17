@@ -628285,6 +628285,82 @@ $)
 
 
 $(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Stacks on tapes
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+  A stack of nonnegative integers, see ~ df-stkrec , is written on a tape as
+  one block per entry, starting at the head with the top entry:  the entry
+  ` a ` is ` a ` cells with the symbol 1 followed by one cell with the
+  symbol 2.  The cells to the left of the head and after the last block are
+  blank.  Any number of entries may be written out as long as all the
+  entries that are left out are zero.
+$)
+
+  $c TMBlk $.
+  $c TMStk $.
+  $c TMReal $.
+
+  $( Extend class notation with the block of a stack entry on a tape. $)
+  ctmblk $a class TMBlk $.
+
+  $( Extend class notation with the tape of a stack. $)
+  ctmstk $a class TMStk $.
+
+  $( Extend class notation with the relation of a Turing machine to a
+     function on stacks that it carries out. $)
+  ctmreal $a class TMReal $.
+
+  ${
+    $d a r u v $.
+    $( Define the block of a stack entry in front of a coded sequence of
+       cells:  ` ( a TMBlk r ) ` is the code of ` a ` ones, a two, and then
+       the cells coded by ` r ` .  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-tmblk $a |- TMBlk = ( a e. NN0 , r e. NN0 |-> ( seq 0 (
+        ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) ,
+        ( NN0 X. { ( 2 NCPair r ) } ) ) ` a ) ) $.
+  $}
+
+  ${
+    $d c m u v $.
+    $( Define the tape that shows the first ` m ` entries of the stack
+       ` c ` :  the blocks of the entries from the top, starting at the
+       head, and blank cells elsewhere.  It represents the stack when the
+       entries from ` m ` on are zero.  AI generated:  this definition and
+       its description were written by the Claude Fable 5.2 AI model, not by
+       a human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-tmstk $a |- TMStk = ( c e. NN0 , m e. NN0 |-> ( TMDec ` ( 0 NCPair
+        ( seq 0 ( ( u e. _V , v e. _V |-> ( ( c NCNth ( m - v ) ) TMBlk u ) ) ,
+          ( _I |` NN0 ) ) ` m ) ) ) ) $.
+  $}
+
+  ${
+    $d c d g i k m q y $.
+    $( Define when a Turing machine ` d ` carries out a partial function
+       ` g ` on stacks.  Started in state zero on a tape that represents a
+       stack ` c ` , the machine halts on a tape that represents the stack
+       ` ( g `` c ) ` when ` c ` is in the domain of ` g ` , and it does not
+       halt otherwise.  AI generated:  this definition and its description
+       were written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-tmreal $a |- TMReal = { <. d , g >. | ( d e. TM /\ A. c e. NN0
+        A. m e. NN0 ( A. i e. ( ZZ>= ` m ) ( c NCNth i ) = 0 -> (
+            ( c e. dom g -> E. q e. NN0 E. k e. NN0 (
+                A. i e. ( ZZ>= ` k ) ( ( g ` c ) NCNth i ) = 0
+                /\ ( <. 0 , ( c TMStk m ) >. = <. q , ( ( g ` c ) TMStk k ) >.
+                  \/ <. 0 , ( c TMStk m ) >. ( t* ` ( TMStep ` d ) )
+                    <. q , ( ( g ` c ) TMStk k ) >. )
+                /\ -. <. q , ( ( g ` c ) TMStk k ) >.
+                  e. dom ( TMStep ` d ) ) )
+            /\ ( -. c e. dom g -> A. y ( ( <. 0 , ( c TMStk m ) >. = y
+                  \/ <. 0 , ( c TMStk m ) >. ( t* ` ( TMStep ` d ) ) y )
+                -> y e. dom ( TMStep ` d ) ) ) ) ) ) } $.
+  $}
+
+
+$(
 ###############################################################################
   INCOMPLETENESS OF ARITHMETIC
 ###############################################################################
@@ -644868,6 +644944,15 @@ htmldef "TMComp" as 'TMComp';
 htmldef "PREval" as 'PREval';
  althtmldef "PREval" as 'PREval';
  latexdef "PREval" as "\mathrm{PREval}";
+htmldef "TMBlk" as 'TMBlk';
+ althtmldef "TMBlk" as 'TMBlk';
+ latexdef "TMBlk" as "\mathrm{TMBlk}";
+htmldef "TMStk" as 'TMStk';
+ althtmldef "TMStk" as 'TMStk';
+ latexdef "TMStk" as "\mathrm{TMStk}";
+htmldef "TMReal" as 'TMReal';
+ althtmldef "TMReal" as 'TMReal';
+ latexdef "TMReal" as "\mathrm{TMReal}";
 htmldef "stkWhile" as 'stkWhile';
  althtmldef "stkWhile" as 'stkWhile';
  latexdef "stkWhile" as "\mathrm{stkWhile}";

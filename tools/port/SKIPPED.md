@@ -1598,6 +1598,29 @@ quotient lemmas need no divisibility hypothesis.
 | digit-sum formulas | blocked | No digit sums in set.mm. |
 | `Squarefree` lemmas | open | Not looked at; set.mm's notion is `( mmu ` N ) =/= 0`. |
 
+## Special ring elements: regular, nilpotent, idempotent, irreducible (`Mathlib.Algebra.Regular.Basic`, `GroupWithZero.NonZeroDivisors`, `RingTheory.Nilpotent.*`, `Ring.Idempotent`, `Group.Irreducible.*`, `Prime.Defs`)
+
+Ported in `agent_rrg.py` (anchor `opprdvds`) and `agent_irred.py` (anchor
+`irrednegb`). `RLReg` is Mathlib's left non-zero-divisors. Nilpotent and
+idempotent statements carry explicit hypotheses `( N .^ X ) = .0.` and
+`( X .x. X ) = X`. A worksheet hypothesis must not be named like a set.mm
+label (`id` broke a build).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mem_nonZeroDivisorsLeft_iff`, `mul_left_mem_nonZeroDivisorsLeft_eq_zero_iff`, `IsUnit.isRegular`, `mem_nonZeroDivisors_of_ne_zero` | exists | `isrrg`, `rrgeq0`, `unitrrg`, `domnrrg` |
+| `IsLeftRegular.mul`, `isRegular_one`, `zero_pow`, `pow_ne_zero` | exists in a mathbox | `rrgsubm`, `1rrg`, `ringexp0nn`, `domnexpgn0cl` |
+| `IsRightRegular.*`, right non-zero-divisors | blocked | No right-regular set in set.mm. |
+| `le_nonZeroDivisors_of_noZeroDivisors`, `map_mem_nonZeroDivisors`, `IsLeftRegular.isUnit_of_finite` | open | Not attempted. |
+| `IsNilpotent.neg`, `IsNilpotent.map`, `pow_succ`, `Commute.isNilpotent_mul_right` | open | Not attempted. |
+| `IsNilpotent.isUnit_one_sub`, `Commute.isNilpotent_add` | hard | Geometric sums or binomial expansion. |
+| `IsReduced`, `IsRadical`, `nilpotencyClass` | blocked | No such definitions. |
+| `IsIdempotentElem.zero`, `one`, `iff_eq_zero_or_one` | exists | Instances of `ringrz`, `ringridm`, `domnmuleql`. |
+| `IsIdempotentElem.mul_of_commute`, `add_sub_mul_of_commute`, `map` | open | Not attempted. |
+| `Irreducible.ne_zero`, `not_isUnit`, `ne_one`, `irreducible_iff` | exists | `irredn0`, `irrednu`, `irredn1`, `isirred2` |
+| `Irreducible.isUnit_of_mul_self_dvd`, `not_irreducible_pow`, `Irreducible.map` | open | Not attempted. |
+| `Irreducible.associated_of_dvd`, `Prime` element lemmas | blocked | Associated elements and `RPrime` theorems are only in mathboxes. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

@@ -443962,6 +443962,207 @@ $)
   $}
 
   ${
+    $( The ` N + 1 ` -th derivative is the ` N ` -th derivative of the
+       derivative.  Compare ~ dvnp1 .  Ported from theorem
+       "iteratedDeriv__succ'" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.IteratedDeriv.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvnp1b $p |- ( ( S e. { RR , CC } /\ F e. ( CC ^pm S ) /\ N e. NN0 ) ->
+        ( ( S Dn F ) ` ( N + 1 ) ) = ( ( S Dn ( S _D F ) ) ` N ) ) $=
+      ( cr cc cpr wcel cpm co cn0 w3a c1 cdvn cfv caddc cdv wa wceq jca syl2anc
+      simp1 simp2 1nn0 a1i simp3 dvnadd recnprss dvn1 oveq2d fveq1d 1cnd nn0cnd
+      wss syl addcomd fveq2d 3eqtr3rd ) ADEFGZBEAHIGZCJGZKZCALABMIZNZMIZNZLCOIZ
+      VBNZCAABPIZMIZNCLOIZVBNVAURUSQLJGZUTQVEVGRVAURUSURUSUTUAZURUSUTUBZSVAVKUT
+      VKVAUCUDURUSUTUEZSABLCUFTVACVDVIVAVCVHAMVAAEUMZUSVCVHRVAURVOVLAUGUNVMABUH
+      TUIUJVAVFVJVBVALCVAUKVACVNULUOUPUQ $.
+  $}
+
+  ${
+    $( The functions of class ` C^n ` of order zero are the continuous
+       functions.  Ported from theorem "contDiff__zero" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.ContDiff.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cpn0 $p |- ( S C_ CC -> ( F e. ( ( C^n ` S ) ` 0 ) <-> ( F e. ( CC ^pm
+        S ) /\ F e. ( dom F -cn-> CC ) ) ) ) $=
+      ( cc wss cc0 ccpn cfv wcel cpm co cdvn cdm ccncf wa 0nn0 elcpn mpan2 dvn0
+      cn0 wb eleq1d pm5.32da bitrd ) ACDZBEAFGGHZBCAIJHZEABKJGZBLCMJZHZNZUFBUHH
+      ZNUDESHUEUJTOABEPQUDUFUIUKUDUFNUGBUHABRUAUBUC $.
+  $}
+
+  ${
+    $( The iterated derivatives of a ` C^n ` function up to order ` N ` are
+       continuous.  Ported from theorem "ContDiff.continuous__iteratedDeriv" in
+       Lean's Mathlib (Mathlib.Analysis.Calculus.IteratedDeriv.Defs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cpndvncn $p |- ( ( S e. { RR , CC } /\ F e. ( ( C^n ` S ) ` N ) /\ K e.
+        ( 0 ... N ) ) -> ( ( S Dn F ) ` K ) e. ( dom F -cn-> CC ) ) $=
+      ( cr cc cpr wcel ccpn cfv cc0 cfz co w3a cpm cdvn cdm ccncf wss syl simp1
+      wa cn0 simp3 elfznn0 elfzuz3 cpnord syl3anc simp2 sseldd recnprss syl2anc
+      cuz wb elcpn mpbid simprd ) AEFGHZBDAIJZJZHZCKDLMHZNZBFAOMHZCABPMJBQFRMHZ
+      VCBCUSJZHZVDVEUBZVCUTVFBVCURCUCHZDCUMJHZUTVFSURVAVBUAZVCVBVIURVAVBUDZCDUE
+      TZVCVBVJVLCKDUFTACDUGUHURVAVBUIUJVCAFSZVIVGVHUNVCURVNVKAUKTVMABCUOULUPUQ
+      $.
+  $}
+
+  ${
+    $( The iterated derivatives of a ` C^n ` function up to order ` N ` are
+       defined on the whole domain of the function.  Helper for ~ cpndvndv .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cpndvndm $p |- ( ( S e. { RR , CC } /\ F e. ( ( C^n ` S ) ` N ) /\ K e.
+        ( 0 ... N ) ) -> dom ( ( S Dn F ) ` K ) = dom F ) $=
+      ( cr cc cpr wcel ccpn cfv cc0 cfz co w3a cdvn cdm ccncf wf wceq cpndvncn
+      cncff fdm 3syl ) AEFGHBDAIJJHCKDLMHNCABOMJZBPZFQMHUEFUDRUDPUESABCDTUEFUDU
+      AUEFUDUBUC $.
+  $}
+
+  ${
+    $( The iterated derivatives of a ` C^n ` function below order ` N ` are
+       differentiable on their whole domain.  Ported from theorem
+       "ContDiff.differentiable__iteratedDeriv" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.IteratedDeriv.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cpndvndv $p |- ( ( S e. { RR , CC } /\ F e. ( ( C^n ` S ) ` N ) /\ K e.
+        ( 0 ..^ N ) ) -> dom ( S _D ( ( S Dn F ) ` K ) ) = dom ( ( S Dn F ) ` K
+        ) ) $=
+      ( cr cc cpr wcel ccpn cfv cc0 cfzo w3a cdm wceq syl cpndvndm syl3anc cn0
+      co c1 caddc cdvn cdv cfz simp1 simp2 simp3 fzofzp1 wss cpm recnprss ccncf
+      wa elfzofz elfz3nn0 elcpn syl2anc mpbid simpld elfznn0 dvnp1 dmeqd eqcomd
+      wb 3eqtr3d ) AEFGHZBDAIJJHZCKDLTHZMZCUAUBTZABUCTZJZNZBNZACVLJZUDTZNVPNZVJ
+      VGVHVKKDUETZHZVNVOOVGVHVIUFZVGVHVIUGZVJVIVTVGVHVIUHZKDCUIPABVKDQRVJVMVQVJ
+      AFUJZBFAUKTHZCSHZVMVQOVJVGWDWAAULPZVJWEDVLJVOFUMTHZVJVHWEWHUNZWBVJWDDSHZV
+      HWIVEWGVJCVSHZWJVJVIWKWCCKDUOPZCDUPPABDUQURUSUTVJWKWFWLCDVAPABCVBRVCVJVRV
+      OVJVGVHWKVRVOOWAWBWLABCDQRVDVF $.
+  $}
+
+  ${
+    $( The derivative of a ` C^n ` function of positive order is continuous.
+       Ported from theorem "ContDiff.continuous__deriv" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.ContDiff.Deriv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cpndvcn $p |- ( ( S e. { RR , CC } /\ F e. ( ( C^n ` S ) ` N ) /\ N e.
+        NN ) -> ( S _D F ) e. ( dom F -cn-> CC ) ) $=
+      ( cr cc cpr wcel ccpn cfv cn w3a c1 cdvn co cdv cdm ccncf wss syl syl2anc
+      cpm wceq simp1 recnprss wa cn0 cuz a1i simp3 elnnuz biimpi cpnord syl3anc
+      1nn0 simp2 sseldd wb elcpn mpbid simpld dvn1 simprd eqeltrrd ) ADEFGZBCAH
+      IZIZGZCJGZKZLABMNIZABONZBPEQNZVIAERZBEAUANGZVJVKUBVIVDVMVDVGVHUCZAUDSZVIV
+      NVJVLGZVIBLVEIZGZVNVQUEZVIVFVRBVIVDLUFGZCLUGIGZVFVRRVOWAVIUNUHZVIVHWBVDVG
+      VHUIVHWBCUJUKSALCULUMVDVGVHUOUPVIVMWAVSVTUQVPWCABLURTUSZUTABVATVIVNVQWDVB
+      VC $.
+  $}
+
+  ${
+    $( A ` C^n ` function of positive order is differentiable on its whole
+       domain.  Ported from theorem "ContDiff.differentiable" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.ContDiff.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cpndvdm $p |- ( ( S e. { RR , CC } /\ F e. ( ( C^n ` S ) ` N ) /\ N e.
+        NN ) -> dom ( S _D F ) = dom F ) $=
+      ( cr cc cpr wcel ccpn cfv cn w3a cdv co cdm ccncf wceq cpndvcn cncff fdm
+      wf 3syl ) ADEFGBCAHIIGCJGKABLMZBNZEOMGUCEUBTUBNUCPABCQUCEUBRUCEUBSUA $.
+  $}
+
+  ${
+    cpnitdv.s $e |- ( ph -> S e. { RR , CC } ) $.
+    cpnitdv.n $e |- ( ph -> N e. NN0 ) $.
+    cpnitdv.k $e |- ( ph -> K e. NN0 ) $.
+    cpnitdv.f $e |- ( ph -> F e. ( ( C^n ` S ) ` ( N + K ) ) ) $.
+    $( The ` K ` -th derivative of a function of class ` C^n ` of order ` N
+       + K ` is of class ` C^n ` of order ` N ` .  Ported from theorem
+       "ContDiff.iterate__deriv'" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.ContDiff.Deriv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cpnitdv $p |- ( ph -> ( ( S Dn F ) ` K ) e. ( ( C^n ` S ) ` N ) ) $=
+      ( co cfv wcel cc ccncf wa cvv wss jca cn0 syl2anc cdvn ccpn cpm cdm wf cr
+      cnex a1i cpr elexd caddc wb recnprss nn0addcld elcpn mpbid simpld syl3anc
+      syl dvnf dvnbss elpmi simprd sstrd elpm2r wceq dvnadd nn0cnd fveq2d eqtrd
+      addcomd cc0 cfz cle nn0red nn0addge2 3jca elfz2nn0 sylibr cpndvndm oveq1d
+      wbr w3a 3eltr4d mpbird ) ADBCUAJZKZEBUBKZKLZWGMBUCJZLZEBWGUAJKZWGUDZMNJZL
+      ZOZAWKWOAMPLZBPLZOWMMWGUEZWMBQZOWKAWQWRWQAUGUHABUFMUIZFUJRAWSWTABXALZCWJL
+      ZDSLZWSFAXCEDUKJZWFKZCUDZMNJZLZACXEWHKLZXCXIOZIABMQZXESLZXJXKULAXBXLFBUMU
+      SZAEDGHUNZBCXEUOTUPZUQZHBCDUTURAWMXGBAXBXCXDWMXGQFXQHBCDVAURAXGMCUEZXGBQZ
+      AXCXRXSOXQMBCVBUSVCVDRMBWMWGPPVETAXFXHWLWNAXCXIXPVCAWLDEUKJZWFKZXFAXBXCOX
+      DESLZOWLYAVFAXBXCFXQRAXDYBHGRBCDEVGTAXTXEWFADEADHVHAEGVHVKVIVJAWMXGMNAXBX
+      JDVLXEVMJLZWMXGVFFIAXDXMDXEVNWBZWCYCAXDXMYDHXOADUFLYBYDADHVOGDEVPTVQDXEVR
+      VSBCDXEVTURWAWDRAXLYBWIWPULXNGBWGEUOTWE $.
+  $}
+
+  ${
+    $( The derivative of a function of class ` C^n ` of order ` N + 1 ` is
+       of class ` C^n ` of order ` N ` .  Ported from theorem "ContDiff.deriv'"
+       in Lean's Mathlib (Mathlib.Analysis.Calculus.ContDiff.Deriv).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cpndv $p |- ( ( S e. { RR , CC } /\ F e. ( ( C^n ` S ) ` ( N + 1 ) ) /\
+        N e. NN0 ) -> ( S _D F ) e. ( ( C^n ` S ) ` N ) ) $=
+      ( cr cc cpr wcel c1 caddc ccpn cfv cn0 w3a cdvn cdv wss cpm syl syl2anc
+      co wceq simp1 recnprss cdm ccncf wa simp2 wb simp3 peano2nn0 elcpn simpld
+      mpbid dvn1 1nn0 a1i cpnitdv eqeltrrd ) ADEFGZBCHITZAJKZKGZCLGZMZHABNTZKZA
+      BOTZCVAKVDAEPZBEAQTGZVFVGUAVDUSVHUSVBVCUBZAUCRZVDVIUTVEKBUDEUETGZVDVBVIVL
+      UFZUSVBVCUGZVDVHUTLGZVBVMUHVKVDVCVOUSVBVCUIZCUJRABUTUKSUMULABUNSVDABHCVJV
+      PHLGVDUOUPVNUQUR $.
+  $}
+
+  ${
+    $( A function is of class ` C^n ` of order ` N + 1 ` iff it is
+       differentiable on its whole domain and its derivative is of class ` C^n
+       ` of order ` N ` .  For natural ` N ` the analytic clause of the Mathlib
+       statement is empty.  Ported from theorem "contDiff__succ__iff__deriv" in
+       Lean's Mathlib (Mathlib.Analysis.Calculus.ContDiff.Deriv).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cpnsuc $p |- ( ( S e. { RR , CC } /\ F e. ( CC ^pm S ) /\ N e. NN0 ) ->
+        ( F e. ( ( C^n ` S ) ` ( N + 1 ) ) <-> ( dom ( S _D F ) = dom F /\ ( S
+        _D F ) e. ( ( C^n ` S ) ` N ) ) ) ) $=
+      ( cc wcel co cn0 cfv cdm wceq wa simpl1 simpr simpl3 syl syl3anc jca cdvn
+      ccncf simprd cr cpr cpm w3a c1 caddc ccpn cn nn0p1nn cpndvdm cpndv simpl2
+      cdv wss recnprss elcpn syl2anc dvnp1b adantr simpld eqcomd oveq1d 3eltr4d
+      wb mpbid peano2nn0 mpbird impbida ) AUADUBEZBDAUCFZEZCGEZUDZBCUEUFFZAUGHZ
+      HEZABUMFZIZBIZJZVQCVOHEZKZVMVPKZVTWAWCVIVPVNUHEZVTVIVKVLVPLZVMVPMZWCVLWDV
+      IVKVLVPNZCUIOABVNUJPWCVIVPVLWAWEWFWGABCUKPQVMWBKZVPVKVNABRFHZVSDSFZEZKZWH
+      VKWKVIVKVLWBULWHCAVQRFHZVRDSFZWIWJWHVQVJEZWMWNEZWHWAWOWPKZWHVTWAVMWBMZTWH
+      ADUNZVLWAWQVDWHVIWSVIVKVLWBLAUOOZVIVKVLWBNZAVQCUPUQVETVMWIWMJWBABCURUSWHV
+      SVRDSWHVRVSWHVTWAWRUTVAVBVCQWHWSVNGEZVPWLVDWTWHVLXBXACVFOABVNUPUQVGVH $.
+  $}
+
+  ${
     $d y z C $.  $d y z G $.  $d y z J $.  $d x y z ph $.  $d x y z F $.
     $d z K $.  $d z L $.  $d z S $.  $d z X $.  $d z Y $.
     dvadd.f $e |- ( ph -> F : X --> CC ) $.

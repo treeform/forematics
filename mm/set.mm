@@ -157879,6 +157879,28 @@ $)
       CVDVCVOVMUJVBVCVDUMVBVCVDUNZVBVCVDUOWCCDBDUPUQURVLDVJKVKDUSUTVA $.
   $}
 
+  ${
+    $d x K $.
+    $d x M $.
+    $d x N $.
+    $( The image of a half-open range of integers under a translation
+       written with the constant on the left.  Compare ~ fzoimaadd and ~
+       fzimaaddl .  Ported from theorem "Finset.image__add__left__Ico" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Interval.Finset.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fzoimaaddl $p |- ( ( M e. ZZ /\ N e. ZZ /\ K e. ZZ ) -> ( ( x e. ZZ |->
+        ( K + x ) ) " ( M ..^ N ) ) = ( ( K + M ) ..^ ( K + N ) ) ) $=
+      ( cz wcel w3a cv caddc co cmpt cfzo cima wa simpl3 zcnd addcomd mpteq2dva
+      simpr eqtrd imaeq1d fzoimaadd simp1 simp3 simp2 oveq12d ) CEFZDEFZBEFZGZA
+      EBAHZIJZKZCDLJZMZCBIJZDBIJZLJZBCIJZBDIJZLJUJUOAEUKBIJZKZUNMURUJUMVBUNUJAE
+      ULVAUJUKEFZNZBUKVDBUGUHUIVCOPVDUKUJVCSPQRUAABCDUBTUJUPUSUQUTLUJCBUJCUGUHU
+      IUCPUJBUGUHUIUDPZQUJDBUJDUGUHUIUEPVEQUFT $.
+  $}
+
   $( The difference between two elements in a half-open range of nonnegative
      integers is greater than the negation of the upper bound and less than the
      upper bound of the range.  (Contributed by AV, 20-Mar-2021.) $)

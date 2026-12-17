@@ -605439,6 +605439,365 @@ $)
       WCVAVBVCVDVEVFVGDVHVI $.
   $}
 
+  ${
+    $d u v w z $.
+    $d u v F $.
+    $d w z F $.
+    $d w z X $.
+    $d w z Y $.
+    $( Lemma for ~ covhistsuc :  the operation of the sequence of histories
+       pairs the value of ` F ` before its second argument with its first
+       argument.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    covhistlemov $p |- ( ( X e. _V /\ Y e. _V ) -> ( X ( u e. _V , v e. _V
+        |-> ( ( F ` ( v - 1 ) ) NCPair u ) ) Y ) = ( ( F ` ( Y - 1 ) ) NCPair X
+        ) ) $=
+      ( vw vz cv cvv c1 cmin cfv cncpair wceq oveq1 oveq2 eqeq12d fveq2d oveq1d
+      co cmpo eqid ovex ovmpo vtocl2ga ) FHZGHZBAIIAHZJKTZCLZBHZMTZUAZTZUGJKTZC
+      LZUFMTZNDUGUMTZUPDMTZNDEUMTZEJKTZCLZDMTZNFGDEIIUFDNUNURUQUSUFDUGUMOUFDUPM
+      PQUGENZURUTUSVCUGEDUMPVDUPVBDMVDUOVACUGEJKORSQBAUFUGIIULUQUMUJUFMTUKUFUJM
+      PUHUGNZUJUPUFMVEUIUOCUHUGJKORSUMUBUPUFMUCUDUE $.
+  $}
+
+  ${
+    $d u v F $.
+    $( The history of a function ` F ` on ` NN0 ` :  the term ` ( seq 0 ( (
+       u e. _V , v e. _V |-> ( ( F `` ( v - 1 ) ) NCPair u ) ) , ( _I |`` NN0 )
+       ) `` N ) ` codes the sequence of the values of ` F ` at ` ( N - 1 ) ` ,
+       ... , ` 0 ` , followed by zeros.  The history before ` 0 ` is ` 0 ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    covhist0 $p |- ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F ` ( v - 1 ) )
+        NCPair u ) ) , ( _I |` NN0 ) ) ` 0 ) = 0 $=
+      ( cc0 cvv cv c1 cmin co cfv cncpair cmpo cid cres cseq cz wcel wceq ax-mp
+      cn0 0z seq1 0nn0 fvresi eqtri ) DBAEEAFGHICJBFKILZMTNZDOJZDUGJZDDPQUHUIRU
+      AUFUGDUBSDTQUIDRUCTDUDSUE $.
+  $}
+
+  ${
+    $d u v F $.
+    $( The history of ` F ` before ` ( N + 1 ) ` is the pair of ` ( F `` N )
+       ` and the history before ` N ` , see ~ covhist0 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    covhistsuc $p |- ( N e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F
+        ` ( v - 1 ) ) NCPair u ) ) , ( _I |` NN0 ) ) ` ( N + 1 ) ) = ( ( F ` N
+        ) NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F ` ( v - 1 ) ) NCPair u
+        ) ) , ( _I |` NN0 ) ) ` N ) ) ) $=
+      ( cn0 wcel c1 caddc co cvv cmin cfv cncpair cmpo cid cc0 wceq syl eqtrd
+      cv cres cseq cuz elnn0uz biimpi peano2nn0 fvresi oveq2d fvex covhistlemov
+      seqp1 ovex mp2an eqtrdi cc nn0cn pncan1 fveq2d oveq1d ) DEFZDGHIZBAJJATGK
+      ICLBTMINZOEUAZPUBZLZVAGKIZCLZDVDLZMIZDCLZVHMIUTVEVHVAVBIZVIUTVEVHVAVCLZVB
+      IZVKUTDPUCLFZVEVMQUTVNDUDUEVBVCPDUKRUTVLVAVHVBUTVAEFVLVAQDUFEVAUGRUHSVHJF
+      VAJFVKVIQDVDUIDGHULABCVHVAUJUMUNUTVGVJVHMUTVFDCUTDUOFVFDQDUPDUQRURUSS $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y N $.
+    $d x y u v $.
+    $d u v F $.
+    $( The history of a function from ` NN0 ` to ` NN0 ` is a nonnegative
+       integer.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    covhistcl $p |- ( ( F : NN0 --> NN0 /\ N e. NN0 ) -> ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( ( F ` ( v - 1 ) ) NCPair u ) ) , ( _I |` NN0 ) ) ` N
+        ) e. NN0 ) $=
+      ( vx vy cn0 cv cvv c1 co cfv cncpair cc0 wcel wceq fveq2 eleq1d syl2anc
+      wa wf cmin cmpo cid cres cseq covhist0 0nn0 eqeltri a1i simplr covhistsuc
+      caddc syl simpll ffvelcdm simpr ncpaircl eqeltrd nn0indd ) GGCUAZEHZBAIIA
+      HJUBKCLBHMKUCUDGUENUFZLZGONVCLZGOZFHZVCLZGOZVGJUMKZVCLZGODVCLZGOEFDVBNPVD
+      VEGVBNVCQRVBVGPVDVHGVBVGVCQRVBVJPVDVKGVBVJVCQRVBDPVDVLGVBDVCQRVFVAVENGABC
+      UGUHUIUJVAVGGOZTZVITZVKVGCLZVHMKZGVOVMVKVQPVAVMVIUKZABCVGULUNVOVPGOZVIVQG
+      OVOVAVMVSVAVMVIUOVRGGVGCUPSVNVIUQVPVHURSUSUT $.
+  $}
+
+  ${
+    $d i j x y F $.
+    $d i j x y N $.
+    $d i j x y u v $.
+    $d u v F $.
+    $( Lemma for ~ covhistnth .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    covhistnthlem $p |- ( ( F : NN0 --> NN0 /\ N e. NN0 ) -> A. i e. ( 0
+        ..^ N ) ( ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F ` ( v - 1 ) ) NCPair
+        u ) ) , ( _I |` NN0 ) ) ` N ) NCNth ( ( N - 1 ) - i ) ) = ( F ` i ) )
+        $=
+      ( cn0 cv c1 cmin co cfv cc0 cncnth wceq cfzo wral oveq2 fveq2 wcel adantr
+      vx vy vj cvv cncpair cmpo cid cres cseq caddc oveq1 oveq1d oveq12d eqeq1d
+      wf raleqbidv c0 ral0 fzo0 raleqi mpbir a1i wa simplr covhistsuc cc nn0cnd
+      syl pncan1 1cnd simpr elfzonn0 sub32d subcld npcand eqtrd oveq2d ffvelcdm
+      simpll syl2anc covhistcl cn fzonnsub nnm1nn0 eqeltrd ncnthconssuc syl3anc
+      eqtr3d simpllr eqeq12d rspcv sylc subidd ncnthcons0 fveq2d eqtr4d elnn0uz
+      wo cuz wb sylib fzosplitsni mpbid mpjaodan ralrimiva cbvralvw nn0indd ) F
+      FDUOZUAGZBAUDUDAGHIJDKBGUEJUFUGFUHLUIZKZXIHIJZCGZIJZMJZXMDKZNZCLXIOJZPLXJ
+      KZLHIJZXMIJZMJZXPNZCLLOJZPZUBGZXJKZYFHIJZXMIJZMJZXPNZCLYFOJZPZYFHUJJZXJKZ
+      YNHIJZXMIJZMJZXPNZCLYNOJZPZEXJKZEHIJZXMIJZMJZXPNZCLEOJZPUAUBEXILNZXQYCCXR
+      YDXILLOQUUHXOYBXPUUHXKXSXNYAMXILXJRUUHXLXTXMIXILHIUKULUMUNUPXIYFNZXQYKCXR
+      YLXIYFLOQUUIXOYJXPUUIXKYGXNYIMXIYFXJRUUIXLYHXMIXIYFHIUKULUMUNUPXIYNNZXQYS
+      CXRYTXIYNLOQUUJXOYRXPUUJXKYOXNYQMXIYNXJRUUJXLYPXMIXIYNHIUKULUMUNUPXIENZXQ
+      UUFCXRUUGXIELOQUUKXOUUEXPUUKXKUUBXNUUDMXIEXJRUUKXLUUCXMIXIEHIUKULUMUNUPYE
+      XHYEYCCUQPYCCURYCCYDUQLUSUTVAVBXHYFFSZVCZYMVCZYOYPUCGZIJZMJZUUODKZNZUCYTP
+      UUAUUNUUSUCYTUUNUUOYTSZVCZUUQYFDKZYGUEJZYFUUOIJZMJZUURUVAYOUVCUUPUVDMUVAU
+      ULYOUVCNUUNUULUUTXHUULYMVDTZABDYFVEVHUVAYPYFUUOIUVAYFVFSZYPYFNUVAYFUVFVGZ
+      YFVIVHULUMUVAUUOYLSZUVEUURNUUOYFNZUVAUVIVCZUVEYGYHUUOIJZMJZUURUVKUVCUVLHU
+      JJZMJZUVEUVMUVKUVNUVDUVCMUVKUVNUVDHIJZHUJJUVDUVKUVLUVPHUJUVKYFHUUOUVAUVGU
+      VIUVHTZUVKVJZUVAUUOVFSUVIUVAUUOUVAUUTUUOFSUUNUUTVKZUUOYNVLVHVGTZVMZULUVKU
+      VDHUVKYFUUOUVQUVTVNUVRVOVPVQUVKUVBFSZYGFSZUVLFSUVOUVMNUVAUWBUVIUVAXHUULUW
+      BUUNXHUUTXHUULYMVSTZUVFFFYFDVRVTZTUVAUWCUVIUVAXHUULUWCUWDUVFABDYFWAVTZTUV
+      KUVLUVPFUWAUVKUVDWBSZUVPFSUVKUVIUWGUVAUVIVKZUUOLYFWCVHUVDWDVHWEUVBUVLYGWF
+      WGWHUVKUVIYMUVMUURNZUWHUUMYMUUTUVIWIYKUWICUUOYLXMUUONZYJUVMXPUURUWJYIUVLY
+      GMXMUUOYHIQVQXMUUODRWJWKWLVPUVAUVJVCZUVEUVCLMJZUURUWKUVDLUVCMUWKUVDYFYFIJ
+      LUWKUUOYFYFIUVAUVJVKZVQUWKYFUVAUVGUVJUVHTWMVPVQUWKUWLUVBUURUVAUWLUVBNZUVJ
+      UVAUWBUWCUWNUWEUWFUVBYGWNVTTUWKUUOYFDUWMWOWPVPUVAUUTUVIUVJWRZUVSUVAYFLWSK
+      SZUUTUWOWTUVAUULUWPUVFYFWQXALYFUUOXBVHXCXDVPXEUUSYSUCCYTUUOXMNZUUQYRUURXP
+      UWQUUPYQYOMUUOXMYPIQVQUUOXMDRWJXFXAXG $.
+  $}
+
+  ${
+    $d i F $.
+    $d i N $.
+    $d i I $.
+    $d i u v $.
+    $d u v F $.
+    $( Lookup in the history ~ covhist0 :  for ` I ` below ` N ` , the entry
+       ` ( ( N - 1 ) - I ) ` of the history of ` F ` before ` N ` is ` ( F `` I
+       ) ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    covhistnth $p |- ( ( F : NN0 --> NN0 /\ N e. NN0 /\ I e. ( 0 ..^ N ) )
+        -> ( ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F ` ( v - 1 ) ) NCPair u ) )
+        , ( _I |` NN0 ) ) ` N ) NCNth ( ( N - 1 ) - I ) ) = ( F ` I ) ) $=
+      ( vi cn0 wf wcel cc0 cfzo co cvv cv c1 cmin cfv cncpair cncnth wceq wa wi
+      cmpo cid cres cseq wral covhistnthlem oveq2 fveq2 eqeq12d rspcv com12 syl
+      oveq2d 3impia ) GGCHZEGIZDJEKLZIZEBAMMANOPLCQBNRLUCUDGUEJUFQZEOPLZDPLZSLZ
+      DCQZTZUQURUAVAVBFNZPLZSLZVGCQZTZFUSUGZUTVFUBABFCEUHUTVLVFVKVFFDUSVGDTZVIV
+      DVJVEVMVHVCVASVGDVBPUIUOVGDCUJUKULUMUNUP $.
+  $}
+
+  ${
+    $d k n x F $.
+    $d k n x G $.
+    $d k n x u v $.
+    $d u v F $.
+    $( The history ~ covhist0 of a function defined by course-of-values
+       recursion from a primitive recursive ` G ` is primitive recursive, by
+       primitive recursion ~ primrecmptrec1 with the step that pairs ` ( G `` (
+       k NCPair h ) ) ` with ` h ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primreccovhist $p |- ( ( G e. PrimRec /\ F : NN0 --> NN0 /\ A. n e. NN0
+        ( F ` n ) = ( G ` ( n NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F `
+        ( v - 1 ) ) NCPair u ) ) , ( _I |` NN0 ) ) ` n ) ) ) ) -> ( n e. NN0
+        |-> ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F ` ( v - 1 ) ) NCPair u ) )
+        , ( _I |` NN0 ) ) ` n ) ) e. PrimRec ) $=
+      ( vx cprimrec wcel cn0 cv cfv cvv co cncpair cc0 wceq cmpt a1i syl fveq2
+      vk cmin cmpo cid cres cseq wral w3a cnc2nd 0nn0 primrecmptid primrecmptco
+      wf c1 simp1 mpan primrecmpt2nd ax-mp primrecmptpair mpan2 simp2 covhistcl
+      ralrimiva eqid fmpt sylib fvex fvmptd3 covhist0 eqtrdi wa caddc peano2nn0
+      simpr covhistsuc eqtrd simp3 adantr id oveq12d fveq2d eqeq12d sylc oveq1d
+      rspcv oveq2d syl2anc ncpaircl ovex nc2ndpair 3eqtrd eqtr4d primrecmptrec1
+      ) EGHZIIDUMZCJZDKZWPWPBALLAJUNUBMDKBJNMUCUDIUEOUFZKZNMZEKZPZCIUGZUHZOUAFI
+      FJZEKZXEUIKZNMZQZCIWSQZOIHXDUJRZXDWNXIGHZWNWOXCUOWNFIXFQGHZXLFIXEQGHZWNXM
+      FUKZFXEEULUPXMFIXGQGHZXLXNXPXOFXEUQURFXFXGUSUTSSXDWOIIXJUMZWNWOXCVAZWOWSI
+      HZCIUGXQWOXSCIABDWPVBVCCIIWSXJXJVDZVEVFSXDOXJKOWRKZOXDCOWSYAIXJLXTWPOWRTX
+      KYALHXDOWRVGRVHABDVIVJXDUAJZIHZVKZYBUNVLMZXJKZYBYBWRKZNMZEKZYGNMZYBYBXJKZ
+      NMZXIKZYDYFYBDKZYGNMZYJYDYFYEWRKZYOYDCYEWSYPIXJLXTWPYEWRTYDYCYEIHXDYCVNZY
+      BVMSYPLHYDYEWRVGRVHYDYCYPYOPYQABDYBVOSVPYDYNYIYGNYDYCXCYNYIPZYQXDXCYCWNWO
+      XCVQVRXBYRCYBIWPYBPZWQYNXAYIWPYBDTYSWTYHEYSWPYBWSYGNYSVSWPYBWRTZVTWAWBWEW
+      CWDVPYDYMYHXIKYIYHUIKZNMZYJYDYLYHXIYDYKYGYBNYDCYBWSYGIXJLXTYTYQYGLHYDYBWR
+      VGRVHWFWAYDFYHXHUUBIXILXIVDXEYHPXFYIXGUUANXEYHETXEYHUITVTYDYCYGIHZYHIHYQY
+      DWOYCUUCXDWOYCXRVRYQABDYBVBWGZYBYGWHWGUUBLHYDYIUUANWIRVHYDUUAYGYINYDYCUUC
+      UUAYGPYQUUDYBYGWJWGWFWKWLWM $.
+  $}
+
+  ${
+    $d m n F $.
+    $d m n G $.
+    $d m n u v $.
+    $d u v F $.
+    $( Course-of-values recursion:  a function ` F ` from ` NN0 ` to ` NN0 `
+       whose value at ` n ` is a primitive recursive function ` G ` of ` n `
+       and the history of ` F ` before ` n ` (the code of the earlier values,
+       see ~ covhist0 and ~ covhistnth ) is primitive recursive.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    primreccov $p |- ( ( G e. PrimRec /\ F : NN0 --> NN0 /\ A. n e. NN0 ( F
+        ` n ) = ( G ` ( n NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F ` ( v
+        - 1 ) ) NCPair u ) ) , ( _I |` NN0 ) ) ` n ) ) ) ) -> F e. PrimRec ) $=
+      ( vm cprimrec wcel cn0 wf cv cfv cvv c1 co cncpair wceq cmpt syl fveq2 wa
+      cmin cmpo cid cres cc0 cseq wral w3a simp2 dffn5 sylib simpr simp3 adantr
+      wfn id oveq12d fveq2d eqeq12d rspcv sylc mpteq2dva cbvmptv primreccovhist
+      ffn eqtrd eqeltrid primrecmptid primrecmptpair simp1 primrecmptco syl2anc
+      mpan eqeltrd ) EGHZIIDJZCKZDLZVRVRBAMMAKNUBODLBKPOUCUDIUEUFUGZLZPOZELZQZC
+      IUHZUIZDFIFKZWGVTLZPOZELZRZGWFDFIWGDLZRZWKWFDIUPZDWMQWFVQWNVPVQWEUJIIDVFS
+      FIDUKULWFFIWLWJWFWGIHZUAWOWEWLWJQZWFWOUMWFWEWOVPVQWEUNUOWDWPCWGIVRWGQZVSW
+      LWCWJVRWGDTWQWBWIEWQVRWGWAWHPWQUQVRWGVTTURUSUTVAVBVCVGWFFIWIRGHZVPWKGHWFF
+      IWHRZGHZWRWFWSCIWARGFCIWHWAWGVRVTTVDABCDEVEVHFIWGRGHWTWRFVIFWGWHVJVNSVPVQ
+      WEVKFWIEVLVMVO $.
+  $}
+
+  ${
+    $( Truncated subtraction, as in ~ primrecmptsub , agrees with
+       subtraction when the result is a nonnegative integer.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    covlemsub $p |- ( ( A e. NN0 /\ B e. NN0 /\ B <_ A ) -> if ( A <_ B , 0
+        , ( A - B ) ) = ( A - B ) ) $=
+      ( cn0 wcel cle wbr w3a cc0 cmin co cif wa simpr simp3 adantr cr wb nn0red
+      wceq nn0cnd simp1 letri3 syl2anc mpbir2and subeq0ad mpbird eqcomd ifeq1da
+      simp2 ifid eqtrdi ) ACDZBCDZBAEFZGZABEFZHABIJZKUPUQUQKUQUOUPHUQUQUOUPLZUQ
+      HURUQHSABSZURUSUPUNUOUPMUOUNUPULUMUNNOURAPDBPDUSUPUNLQURAUOULUPULUMUNUAOZ
+      RURBUOUMUPULUMUNUIOZRABUBUCUDURABURAUTTURBVATUEUFUGUHUPUQUJUK $.
+  $}
+
+  ${
+    $d u v F $.
+    $( Lookup of an arbitrary index in the history ~ covhist0 :  the entry `
+       ( ( N - 1 ) - J ) ` of the history of ` F ` before ` N ` , guarded by `
+       J < N ` , is ` ( F `` J ) ` guarded the same way.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    covlook $p |- ( ( F : NN0 --> NN0 /\ N e. NN0 /\ J e. NN0 ) -> if ( J <
+        N , ( ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F ` ( v - 1 ) ) NCPair u )
+        ) , ( _I |` NN0 ) ) ` N ) NCNth ( ( N - 1 ) - J ) ) , 0 ) = if ( J < N
+        , ( F ` J ) , 0 ) ) $=
+      ( cn0 wf wcel w3a clt wbr cvv cv c1 cmin co cfv cncpair cc0 adantr cncnth
+      cmpo cid cres cseq wa cfzo wceq simp1 simp2 simp3 nn0zd elfzo0z syl3anbrc
+      cz simpr covhistnth syl3anc ifeq1da ) FFCGZEFHZDFHZIZDEJKZEBALLAMNOPCQBMR
+      PUBUCFUDSUEQENOPDOPUAPZDCQZSVCVDUFZUTVADSEUGPHZVEVFUHVCUTVDUTVAVBUITVCVAV
+      DUTVAVBUJTZVGVBEUOHVDVHVCVBVDUTVAVBUKTVGEVIULVCVDUPDEUMUNABCDEUQURUS $.
+  $}
+
+  ${
+    $( Lookup in a history is primitive recursive:  for a primitive
+       recursive index ` J ` , the guarded lookup of ~ covlook in the history `
+       ( NC2nd `` p ) ` of length ` ( NC1st `` p ) ` is primitive recursive in
+       ` p ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primreccovlook $p |- ( ( p e. NN0 |-> J ) e. PrimRec -> ( p e. NN0 |->
+        if ( J < ( NC1st ` p ) , ( ( NC2nd ` p ) NCNth ( ( ( NC1st ` p ) - 1 )
+        - J ) ) , 0 ) ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel cfv wbr c1 cmin co cncnth cc0 cif caddc wa simpr
+      cle syl ax-mp cv cnc1st cnc2nd nfmpt1 nfel1 nc1stcl adantr nn0cnd 1cnd wf
+      clt wral primrecf eqid fmpt sylibr r19.21bi subsub4d addcomd oveq2d eqtrd
+      wceq peano2nn0 nn0ltp1le syl2anc mpbid covlemsub syl3anc ifeq1da mpteq2da
+      wb eqtr4d primrecmptid primrecmpt1st a1i primrecmptsuc primrecmptsub mpan
+      primrecmpt2nd primrecmptncnth 0nn0 primrecmptconst primrecmptiflt eqeltrd
+      id syl22anc ) BCADZEFZBCABUAZUBGZUKHZWIUCGZWJIJKAJKZLKZMNZDBCWKWLWJAIOKZR
+      HMWJWPJKZNZLKZMNZDZEWHBCWOWTBWGEBCAUDUEWHWICFZPZWKWNWSMXCWKPZWMWRWLLXDWMW
+      QWRXDWMWJIAOKZJKWQXDWJIAXDWJXCWJCFZWKXCXBXFWHXBQWIUFSUGZUHXDUIZXDAXCACFZW
+      KWHXIBCWHCCWGUJXIBCULWGUMBCCAWGWGUNUOUPUQUGZUHZURXDXEWPWJJXDIAXHXKUSUTVAX
+      DXFWPCFZWPWJRHZWRWQVBXGXDXIXLXJAVCSXDWKXMXCWKQXDXIXFWKXMVKXJXGAWJVDVEVFWJ
+      WPVGVHVLUTVIVJWHWHBCWJDEFZBCWSDEFZBCMDEFZXAEFWHWEXNWHBCWIDEFZXNBVMZBWIVNT
+      ZVOWHBCWRDEFZXOWHBCWPDEFZXTBAVPXNYAXTXSBWJWPVQVRSBCWLDEFZXTXOXQYBXRBWIVST
+      BWLWRVTVRSXPWHMCFXPWABMWBTVOBAWJWSMWCWFWD $.
+  $}
+
+  ${
+    $d n p ph $.
+    $d n p F $.
+    $d n p u v $.
+    $d n B $.
+    $d p C $.
+    $d u v F $.
+    primreccov2.f $e |- ( ph -> F : NN0 --> NN0 ) $.
+    primreccov2.g $e |- ( ph -> ( p e. NN0 |-> B ) e. PrimRec ) $.
+    primreccov2.s $e |- ( ( p = ( n NCPair ( seq 0 ( ( u e. _V , v e. _V |-> (
+      ( F ` ( v - 1 ) ) NCPair u ) ) , ( _I |` NN0 ) ) ` n ) ) /\ ( ph /\ n e.
+      NN0 ) ) -> B = C ) $.
+    primreccov2.e $e |- ( ( ph /\ n e. NN0 ) -> ( F ` n ) = C ) $.
+    $( Course-of-values recursion ~ primreccov in deduction form:  if the
+       value of ` F ` at ` n ` is the value of a primitive recursive mapping at
+       the pair of ` n ` and the history of ` F ` before ` n ` , then ` F ` is
+       primitive recursive.  Entries of the history are read with ~ covlook and
+       ~ primreccovlook .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primreccov2 $p |- ( ph -> F e. PrimRec ) $=
+      ( cn0 cprimrec wcel cv cfv cvv co wceq cmpt wf cmin cncpair cmpo cid cres
+      c1 cseq wral wa eqidd ancoms simpr adantr covhistcl syl2anc ncpaircl fvex
+      cc0 a1i eqeltrrd fvmptd eqtr4d ralrimiva primreccov syl3anc ) AHMDUAZNOMM
+      GUBZFPZGQZVJVJCBRRBPUHUCSGQCPUDSUEUFMUGUTUIQZUDSZVHQZTZFMUJGNOJIAVOFMAVJM
+      OZUKZVKEVNLVQHVMDEMVHRVQVHULHPVMTVQDETKUMVQVPVLMOZVMMOAVPUNZVQVIVPVRAVIVP
+      IUOVSBCGVJUPUQVJVLURUQVQVKERLVKROVQVJGUSVAVBVCVDVEBCFGVHVFVG $.
+  $}
+
+  ${
+    $d k n p F $.
+    $d k p u v $.
+    $d u v F $.
+    $( An example of course-of-values recursion ~ primreccov2 :  a function
+       ` F ` with ` ( F `` 0 ) = 0 ` and ` ( F `` n ) ` equal to ` ( ( F `` (
+       NC2nd `` n ) ) + 1 ) ` for positive ` n ` (the number of right
+       unpairings that reach ` 0 ` , that is the length of the sequence coded
+       by ` n ` , see ~ df-ncnth ) is primitive recursive.  The value at ` (
+       NC2nd `` n ) ` , which is smaller than ` n ` by ~ nc2ndlt , is read from
+       the history with ~ covlook .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecnclen $p |- ( ( F : NN0 --> NN0 /\ ( F ` 0 ) = 0 /\ A. n e. NN (
+        F ` n ) = ( ( F ` ( NC2nd ` n ) ) + 1 ) ) -> F e. PrimRec ) $=
+      ( vv vu vp cn0 cc0 cfv wceq cv cnc2nd c1 caddc co cmin cmpt cprimrec wcel
+      cif ax-mp vk wf wral w3a cnc1st clt wbr cncnth cvv cncpair cmpo cres cseq
+      cn cid simp1 primrecmptid primrecmpt1st 0nn0 primrecmpt2nd primreccovlook
+      primrecmptconst primrecmptsuc primrecmptifeq mp4an wa simpl fveq2d simprr
+      a1i simprl simp1d covhistcl syl2anc nc1stpair eqtrd eqeq1d breq12d oveq1d
+      nc2ndpair oveq12d ifbieq1d ifbieq2d simpr simp2 ad2antrr eqtr4d wn simplr
+      iftrued neqned elnnne0 sylanbrc simp3 fveq2 eqeq12d sylc iffalsed nc2ndcl
+      wne rspcv syl covlook syl3anc nc2ndlt pm2.61dan primreccov2 ) FFBUBZGBHZG
+      IZAJZBHZXKKHZBHZLMNZIZAUNUCZUDZCDEJZUEHZGIZGXTKHZXTUFUGZXSKHZXTLONZYBONZU
+      HNZGSZLMNZSZUAJZGIZGYKKHZYKUFUGZYKDCUIUICJLONBHDJUJNUKUOFULGUMHZYKLONZYMO
+      NZUHNZGSZLMNZSZUABEXHXJXQUPZEFYJPQRZXREFXTPQRZEFGPQRZUUEEFYIPQRZUUCEFXSPQ
+      RUUDEUQEXSURTZGFRUUEUSEGVBTZUUHEFYHPQRZUUFEFYBPQRZUUIUUDUUJUUGEXTUTTYBEVA
+      TEYHVCTEXTGGYIVDVEVJXSYKYOUJNZIZXRYKFRZVFZVFZYAYLYIYTGUUOXTYKGUUOXTUUKUEH
+      ZYKUUOXSUUKUEUULUUNVGZVHUUOUUMYOFRZUUPYKIUULXRUUMVIZUUOXHUUMUURUUOXHXJXQU
+      ULXRUUMVKVLUUSCDBYKVMVNZYKYOVOVNVPZVQUUOYHYSLMUUOYCYNYGYRGUUOYBYMXTYKUFUU
+      OXTYKKUVAVHZUVAVRUUOYDYOYFYQUHUUOYDUUKKHZYOUUOXSUUKKUUQVHUUOUUMUURUVCYOIU
+      USUUTYKYOVTVNVPUUOYEYPYBYMOUUOXTYKLOUVAVSUVBWAWAWBVSWCUUNYLYKBHZUUAIUUNYL
+      VFZUVDXIUUAUVEYKGBUUNYLWDZVHUVEXIGUUAXRXJUUMYLXHXJXQWEWFUVEYLGYTUVFWJWGVP
+      UUNYLWHZVFZUVDYMBHZLMNZUUAUVHYKUNRZXQUVDUVJIZUVHUUMYKGWTUVKXRUUMUVGWIZUVH
+      YKGUUNUVGWDZWKYKWLWMZXRXQUUMUVGXHXJXQWNWFXPUVLAYKUNXKYKIZXLUVDXOUVJXKYKBW
+      OUVPXNUVILMUVPXMYMBXKYKKWOVHVSWPXAWQUVHUUAYTUVJUVHYLGYTUVNWRUVHYSUVILMUVH
+      YSYNUVIGSZUVIUVHXHUUMYMFRZYSUVQIXRXHUUMUVGUUBWFUVMUVHUUMUVRUVMYKWSXBCDBYM
+      YKXCXDUVHYNUVIGUVHUVKYNUVOYKXEXBWJVPVSVPWGXFXG $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

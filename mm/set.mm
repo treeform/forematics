@@ -206398,6 +206398,44 @@ $)
   $}
 
   ${
+    $( A rising factorial starting at a positive integer is at most the
+       power of its last factor.  Compare ~ fallfacleexp .  Ported from theorem
+       "ascFactorial__le__pow__add" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    risefacleexp $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( N + 1 ) RiseFac K
+        ) <_ ( ( N + K ) ^ K ) ) $=
+      ( cn0 wcel wa caddc co cfallfac c1 crisefac cexp cle cc wceq simpl nn0cnd
+      simpr fallfacrisefac syl2anc wbr nn0addcld fallfacleexp eqbrtrrd ) BCDZAC
+      DZEZBAFGZAHGZBIFGAJGZUGAKGZLUFBMDUEUHUINUFBUDUEOZPUDUEQZBARSUFUGCDUEUHUJL
+      TUFBAUKULUAULAUGUBSUC $.
+  $}
+
+  ${
+    $( The factorial of twice a number is at most the product of a power of
+       twice that number and the factorial of the number.  Compare ~ faclbnd8 .
+       Ported from theorem "factorial__two__mul__le" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fac2mulle $p |- ( N e. NN0 -> ( ! ` ( 2 x. N ) ) <_ ( ( ( 2 x. N ) ^ N
+        ) x. ( ! ` N ) ) ) $=
+      ( cn0 wcel caddc co cfa cfv cexp cmul c2 crisefac wceq facrisefac syl2anc
+      cle c1 id nn0red nn0cnd oveq1d peano2nn0 nn0risefaccl nn0addcld nn0expcld
+      faccld nnred nnnn0d nn0ge0d risefacleexp lemul2ad eqbrtrrd 2timesd fveq2d
+      wbr nncnd mulcomd eqtrd 3brtr4d ) ABCZAADEZFGZAFGZUTAHEZIEZJAIEZFGVEAHEZV
+      BIEZOUSVBAPDEZAKEZIEZVAVDOUSUSUSVJVALUSQZVKAAMNUSVIVCVBUSVIUSVHBCUSVIBCAU
+      AVKVHAUBNRUSVCUSUTAUSAAVKVKUCVKUDZRUSVBUSAVKUEZUFUSVBUSVBVMUGUHUSUSUSVIVC
+      OUNVKVKAAUINUJUKUSVEUTFUSAUSAVKSULZUMUSVGVCVBIEVDUSVFVCVBIUSVEUTAHVNTTUSV
+      CVBUSVCVLSUSVBVMUOUPUQUR $.
+  $}
+
+  ${
     $d K m $.  $d M m $.  $d N m $.
     $( If an integer divides another integer, then it also divides any of its
        powers.  (Contributed by Scott Fenton, 7-Apr-2014.)  (Revised by Mario

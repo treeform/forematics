@@ -1774,7 +1774,7 @@ Ported in `agent_lmev.py` (anchor `lmres`), `agent_ucnco.py` (anchor
 | `tendsto_const_nhds`, `tendsto_nhds_unique`, `Filter.Tendsto.prodMk_nhds`, `IsClosed.mem_of_tendsto`, `Metric.tendsto_atTop`, `Filter.Tendsto.cauchySeq`, `cauchySeq_tendsto_of_complete`, `isComplete_iff_isClosed` | exists | `lmconst`, `lmmo`, `txlm`, `lmcld`, `lmmbr2`, `lmcau`, `cmetcau`, `cmetss` |
 | `uniformContinuous_id`, `uniformContinuous_const`, `Metric.uniformContinuous_iff` | exists | `iducn`, `cstucnd`, `metucn` |
 | `tendsto_iff_dist_tendsto_zero`, `cauchySeq_shift`, Banach fixed point, Heine-Cantor | exists in a mathbox | `lmclim2`, `caushft`, `bfp`, `heicant` |
-| subsequences, `tendsto_nhds_of_cauchySeq_of_subseq` | hard | Need `k <_ ( G ` k )` for a strictly increasing index map, by induction. |
+| subsequences, `tendsto_nhds_of_cauchySeq_of_subseq` | open | The index lemma `N <_ ( F ` N )` for strictly increasing integer sequences now exists as `monoidle` (`agent_ordmono.py`). |
 | `LipschitzWith.comp`, Lipschitz image of a Cauchy sequence | open | Combine `metlipucn` and `cauucn`, which sit at different anchors. |
 | Lipschitz maps of bounded sets, `Isometry.*` | blocked | `Bnd` and `Ismty` are mathbox-only. |
 
@@ -1808,6 +1808,21 @@ Ported in `agent_abltor.py` (anchor `oddvdssubg`). Finite order is written
 | `Commute.orderOf_mul_eq_mul_orderOf_of_coprime` | hard | Only the abelian `odadd` exists. |
 | `IsOfFinOrder.of_pow`, `MonoidHom.inv_comp`, `div_comp`, torsion-group closure facts | open | Not attempted. |
 | torsion-free predicates | blocked | Not defined. |
+
+## Order isomorphisms and strictly monotone maps (`Mathlib.Order.Hom.Basic`, `Order.Interval.Set.OrderIso`, `Order.Monotone.Basic`)
+
+Ported in `agent_ordiso.py` (anchor `isoini2`) and `agent_ordmono.py`
+(anchor `monoord2`), in the relational language `H Isom R , S ( A , B )`.
+Structure-based monotone maps (`Monot`) are mathbox-only.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `OrderIso.symm`, `trans`, `refl`, `lt_iff_lt`, `image_Iio`, `apply_symm_apply` | exists | `isocnv`, `isotr`, `isoid`, `isorel`, `isoini`, `f1ocnvfv2` |
+| `OrderIso.image_Ioi`, `isMin_apply`, `map_top'` | naming | Generated duals with no literal use; covered through converse relations. |
+| closed and half-open interval images | blocked | Need the reflexive closure of a strict relation. |
+| `strictMono_nat_of_lt_succ`, `monotone_nat_of_le_succ`, `antitone_nat_of_succ_le`, `StrictMono.lt_iff_lt` for real functions | exists | `smonoord` (mathbox), `monoord`, `monoord2`, `ltord1` |
+| uniqueness of isomorphisms between well-orders | exists | `weisoeq`, `wemoiso` |
+| `Monotone.strictMono_of_injective` | open | No reflexive monotone predicate in the main part. |
 
 ## Areas nobody has looked at yet
 

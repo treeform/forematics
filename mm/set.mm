@@ -416788,6 +416788,160 @@ $)
   $}
 
   ${
+    cauconst.z $e |- Z = ( ZZ>= ` M ) $.
+    $( A constant sequence is a Cauchy sequence.  Compare ~ lmconst and ~
+       lmcau .  Ported from theorem "cauchySeq__const" in Lean's Mathlib
+       (Mathlib.Topology.UniformSpace.Cauchy).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cauconst $p |- ( ( D e. ( *Met ` X ) /\ P e. X /\ M e. ZZ ) -> ( Z X. {
+        P } ) e. ( Cau ` D ) ) $=
+      ( cxmet cfv wcel cz w3a cmopn clm cdm ccau csn cxp wss simp1 syl eqid wbr
+      lmcau wrel lmrel a1i ctopon mopntopon simp2 simp3 lmconst syl3anc releldm
+      syl2anc sseldd ) ADGHIZBDIZCJIZKZALHZMHZNZAOHZEBPQZUSUPVBVCRUPUQURSZAUTDU
+      TUAZUCTUSVAUDZVDBVAUBZVDVBIVGUSUTUEUFUSUTDUGHIZUQURVHUSUPVIVEAUTDVFUHTUPU
+      QURUIUPUQURUJBUTCDEFUKULVDBVAUMUNUO $.
+  $}
+
+  ${
+    $d n D $.
+    $d n F $.
+    $d n G $.
+    $d n J $.
+    $d n X $.
+    $d n Z $.
+    $d n ph $.
+    lmdist.z $e |- Z = ( ZZ>= ` M ) $.
+    lmdist.j $e |- J = ( MetOpen ` D ) $.
+    lmdist.d $e |- ( ph -> D e. ( Met ` X ) ) $.
+    lmdist.m $e |- ( ph -> M e. ZZ ) $.
+    lmdist.f $e |- ( ph -> F : Z --> X ) $.
+    lmdist.g $e |- ( ph -> G : Z --> X ) $.
+    lmdist.p $e |- ( ph -> F ( ~~>t ` J ) P ) $.
+    lmdist.q $e |- ( ph -> G ( ~~>t ` J ) Q ) $.
+    lmdist.h $e |- H = ( n e. Z |-> ( ( F ` n ) D ( G ` n ) ) ) $.
+    $( If two sequences converge in a metric space, the sequence of their
+       distances converges to the distance of the limits.  Compare ~ metdcn and
+       ~ lmcn2 .  Ported from theorem "Filter.Tendsto.dist" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Constructions).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmdist $p |- ( ph -> H ~~> ( P D Q ) ) $=
+      ( co ccnfld ctopn cfv clm wbr cli cxmet wcel ctopon metxmet syl mopntopon
+      cmet ctx eqid metdcn lmcn2 cz cc wf wb cv wa cr adantr ffvelcdmda syl3anc
+      ccn metcl recnd fmptd lmclimf syl2anc mpbid ) AHCDBUBZUCUDUEZUFUEUGZHVQUH
+      UGZACDEFGHIIJVRBKKLMPABKUIUEUJZIKUKUEUJABKUOUEUJZWAOBKULUMBIKNUNUMZWCQRST
+      AWBBIIUPUBVRVJUBUJOBIVRKNVRUQZURUMUAUSAJUTUJLVAHVBVSVTVCPAELEVDZFUEZWEGUE
+      ZBUBZVAHAWELUJZVEZWHWJWBWFKUJWGKUJWHVFUJAWBWIOVGALKWEFQVHALKWEGRVHWFWGBKV
+      KVIVLUAVMVQHVRJLWDMVNVOVP $.
+  $}
+
+  ${
+    $d a b c j k x $.
+    $d a b c j k x C $.
+    $d a b c j k x D $.
+    $d a b c j k x F $.
+    $d a b c j k x G $.
+    $d a b c j k x M $.
+    $d a b c j k x U $.
+    $d a b c j k x V $.
+    $d a b c j k x X $.
+    $d a b c j k x Y $.
+    $d a b c j k x Z $.
+    $d a b c j k x ph $.
+    cauucn.z $e |- Z = ( ZZ>= ` M ) $.
+    cauucn.u $e |- U = ( metUnif ` C ) $.
+    cauucn.v $e |- V = ( metUnif ` D ) $.
+    cauucn.y $e |- ( ph -> Y =/= (/) ) $.
+    cauucn.c $e |- ( ph -> C e. ( *Met ` X ) ) $.
+    cauucn.d $e |- ( ph -> D e. ( *Met ` Y ) ) $.
+    cauucn.m $e |- ( ph -> M e. ZZ ) $.
+    cauucn.f $e |- ( ph -> F : Z --> X ) $.
+    cauucn.h $e |- ( ph -> F e. ( Cau ` C ) ) $.
+    cauucn.g $e |- ( ph -> G e. ( U uCn V ) ) $.
+    $( A uniformly continuous map between extended metric spaces maps Cauchy
+       sequences to Cauchy sequences.  Compare ~ metucn and ~ equivcau .
+       Ported from theorem "UniformContinuous.comp__cauchySeq" in Lean's
+       Mathlib (Mathlib.Topology.UniformSpace.Cauchy).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cauucn $p |- ( ph -> ( G o. F ) e. ( Cau ` D ) ) $=
+      ( vj vk vx va vb vc ccom ccau cfv wcel cv co clt wbr cuz wral wrex crp wa
+      wi wf cxmet c0 wne caun0 syl2anc cpsmet xmetpsmet syl metucn mpbid simprd
+      cucn adantr simpr rsp sylc simplr simplll eqidd iscauf wceq breq2 ralbidv
+      rexbidv rspcv simpllr simp-5l ffvelcdmd uztrn2 oveq1 breq1d fveq2 imbi12d
+      oveq1d oveq2 oveq2d rspc2v ralimdva reximdva ex rexlimdva ralrimiva fvco3
+      mpd sylan simpld fco mpbird ) AFEUHZCUIUJUKUBULZEUJZFUJZUCULZEUJZFUJZCUMZ
+      UDULZUNUOZUCXLUPUJZUQZUBKURZUDUSUQAYCUDUSAXSUSUKZUTZUEULZUFULZBUMZUGULZUN
+      UOZYFFUJZYGFUJZCUMZXSUNUOZVAZUFIUQUEIUQZUGUSURZYCYEYQUDUSUQZYDYQAYRYDAIJF
+      VBZYRAFDHVNUMUKYSYRUTUAAUEUFBCDFHIJUGUDMNABIVCUJUKZEBUIUJUKZIVDVEPTBEIVFV
+      GOAYTBIVHUJUKPBIVIVJACJVCUJUKCJVHUJUKQCJVIVJVKVLZVMVOAYDVPYQUDUSVQVRYEYPY
+      CUGUSYEYIUSUKZUTZYPYCUUDYPUTZXMXPBUMZYIUNUOZUCYAUQZUBKURZYCUUEUUCUUFXSUNU
+      OZUCYAUQZUBKURZUDUSUQZUUIYEUUCYPVSUUEAUUMAYDUUCYPVTAUUAUUMTAUDXPXMBUBUCEG
+      IKLPRAXOKUKZUTXPWAAXLKUKZUTXMWASWBVLVJUULUUIUDYIUSXSYIWCZUUKUUHUBKUUPUUJU
+      UGUCYAXSYIUUFUNWDWEWFWGVRUUEUUHYBUBKUUEUUOUTZUUGXTUCYAUUQXOYAUKZUTZYPUUGX
+      TVAZUUDYPUUOUURWHUUSXMIUKXPIUKYPUUTVAUUSKIXLEUUSAKIEVBZAYDUUCYPUUOUURWISV
+      JZUUEUUOUURVSZWJUUSKIXOEUVBUUSUUOUURUUNUVCUUQUURVPGXOXLKLWKVGWJYOUUTXMYGB
+      UMZYIUNUOZXNYLCUMZXSUNUOZVAUEUFXMXPIIYFXMWCZYJUVEYNUVGUVHYHUVDYIUNYFXMYGB
+      WLWMUVHYMUVFXSUNUVHYKXNYLCYFXMFWNWPWMWOYGXPWCZUVEUUGUVGXTUVIUVDUUFYIUNYGX
+      PXMBWQWMUVIUVFXRXSUNUVIYLXQXNCYGXPFWNWRWMWOWSVGXFWTXAXFXBXCXFXDAUDXQXNCUB
+      UCXKGJKLQRAUVAUUNXOXKUJXQWCSKIXOFEXEXGAUVAUUOXLXKUJXNWCSKIXLFEXEXGAYSUVAK
+      JXKVBAYSYRUUBXHSKIJFEXIVGWBXJ $.
+  $}
+
+  ${
+    $d j k n x $.
+    $d j k n x B $.
+    $d j k n x D $.
+    $d j k n x F $.
+    $d j k n x M $.
+    $d j k n x X $.
+    $d j k n x Z $.
+    $d j k n x ph $.
+    cauleclim.z $e |- Z = ( ZZ>= ` M ) $.
+    cauleclim.d $e |- ( ph -> D e. ( *Met ` X ) ) $.
+    cauleclim.m $e |- ( ph -> M e. ZZ ) $.
+    cauleclim.f $e |- ( ph -> F : Z --> X ) $.
+    cauleclim.b $e |- ( ph -> B : Z --> RR ) $.
+    cauleclim.l $e |- ( ( ph /\ ( j e. Z /\ k e. ( ZZ>= ` j ) ) ) ->
+      ( ( F ` j ) D ( F ` k ) ) <_ ( B ` j ) ) $.
+    cauleclim.c $e |- ( ph -> B ~~> 0 ) $.
+    $( A sequence is a Cauchy sequence if the distance from each term to
+       every later term is bounded by a real sequence ` B ` that converges to
+       zero.  Compare ~ iscauf .  Ported from theorem
+       "cauchySeq__of__le__tendsto__0'" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Cauchy).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cauleclim $p |- ( ph -> F e. ( Cau ` D ) ) $=
+      ( cfv wcel wbr wa vx vn ccau cv co clt cuz wral wrex cabs cz adantr simpr
+      crp wceq eqidd adantlr cc0 cli climi0 cle simp-4l simpllr syl12anc cr syl
+      ffvelcdmd recnd abscld simp-4r rpred leabsd eleqtrdi eluzelz simplr fveq2
+      wf uzid fveq2d breq1d rspcv sylc lelttrd cxr cxmet uztrn2 syl2anc syl3anc
+      wi xmetcl rexrd rpxrd xrlelttr mp2and ralrimiva ex reximdva iscauf mpbird
+      mpd ) AFCUCQRDUDZFQZEUDZFQZCUEZUAUDZUFSZEXAUGQZUHZDIUIZUAUNUHAXJUAUNAXFUN
+      RZTZUBUDZBQZUJQZXFUFSZUBXHUHZDIUIXJXLXNXFDUBBGIJAGUKRXKLULAXKUMAXMIRZXNXN
+      UOXKAXRTXNUPUQABURUSSXKPULUTXLXQXIDIXLXAIRZTZXQXIXTXQTZXGEXHYAXCXHRZTZXEX
+      ABQZVASZYDXFUFSZXGYCAXSYBYEAXKXSXQYBVBZXLXSXQYBVCZYAYBUMZOVDYCYDYDUJQZXFY
+      CIVEXABYCAIVEBVQYGNVFYHVGZYCYDYCYDYKVHVIYCXFAXKXSXQYBVJZVKYCYDYKVLYCXAXHR
+      ZXQYJXFUFSZYCXAUKRZYMYCXAGUGQZRYOYCXAIYPYHJVMGXAVNVFXAVRVFXTXQYBVOXPYNUBX
+      AXHXMXAUOZXOYJXFUFYQXNYDUJXMXABVPVSVTWAWBWCYCXEWDRZYDWDRXFWDRYEYFTXGWIYCC
+      HWEQRZXBHRXDHRYRYCAYSYGKVFYCIHXAFYCAIHFVQYGMVFZYHVGYCIHXCFYTYCXSYBXCIRZYH
+      YIGXCXAIJWFWGVGXBXDCHWJWHYCYDYKWKYCXFYLWLXEYDXFWMWHWNWOWPWQWTWOAUAXDXBCDE
+      FGHIJKLAUUATXDUPAXSTXBUPMWRWS $.
+  $}
+
+  ${
     $d f x D $.  $d f x J $.  $d f x X $.  $d f x Y $.
     metsscmetcld.j $e |- J = ( MetOpen ` D ) $.
     $( A complete subspace of a metric space is closed in the parent space.

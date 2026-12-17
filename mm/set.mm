@@ -410494,6 +410494,34 @@ $)
   $}
 
   ${
+    nmaddsuble.x $e |- X = ( Base ` G ) $.
+    nmaddsuble.n $e |- N = ( norm ` G ) $.
+    nmaddsuble.p $e |- .+ = ( +g ` G ) $.
+    nmaddsuble.m $e |- .- = ( -g ` G ) $.
+    $( The norm of a sum minus the norm of the corresponding difference in a
+       normed group is at most twice the norm of the second term.  Compare ~
+       nmtri3 .  Ported from theorem "norm__add__sub__norm__sub__le__two__mul"
+       in Lean's Mathlib (Mathlib.Analysis.Normed.Group.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmaddsuble $p |- ( ( G e. NrmGrp /\ A e. X /\ B e. X ) -> ( ( N ` ( A
+        .+ B ) ) - ( N ` ( A .- B ) ) ) <_ ( 2 x. ( N ` B ) ) ) $=
+      ( wcel co cfv c2 cle wbr caddc syl3anc cr cngp cmin cmul cgrp wceq ngpgrp
+      w3a simp1 syl simp2 simp3 grpnpcan oveq1d fveq2d grpsubcl nmtri3 syl13anc
+      eqbrtrrd nmcl syl2anc recnd addassd 2timesd oveq2d eqtr4d breqtrd 2re a1i
+      grpcl remulcld lesubadd2d mpbird ) DUALZAGLZBGLZUGZABCMZFNZABEMZFNZUBMOBF
+      NZUCMZPQVRVTWBRMZPQVPVRVTWARMWARMZWCPVPVSBCMZBCMZFNZVRWDPVPWFVQFVPWEABCVP
+      DUDLZVNVOWEAUEVPVMWHVMVNVOUHZDUFUIZVMVNVOUJZVMVNVOUKZGCDEABHJKULSUMUNVPVM
+      VSGLZVOVOWGWDPQWIVPWHVNVOWMWJWKWLGDEABHKUOSZWLWLVSBBCDFGHIJUPUQURVPWDVTWA
+      WARMZRMWCVPVTWAWAVPVTVPVMWMVTTLWIWNVSDFGHIUSUTZVAVPWAVPVMVOWATLWIWLBDFGHI
+      USUTZVAZWRVBVPWBWOVTRVPWAWRVCVDVEVFVPVRVTWBVPVMVQGLZVRTLWIVPWHVNVOWSWJWKW
+      LGCDABHJVISVQDFGHIUSUTWPVPOWAOTLVPVGVHWQVJVKVL $.
+  $}
+
+  ${
     ngpelbl.n $e |- N = ( norm ` G ) $.
     ngpelbl.x $e |- X = ( Base ` G ) $.
     ngpelbl.m $e |- .- = ( -g ` G ) $.

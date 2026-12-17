@@ -580282,6 +580282,551 @@ $)
                       ( prMin ` ( h ` q ) ) ) ) ) ) ) ) ) ) ) $.
   $}
 
+  ${
+    $( The remainder of ` ( ( 4 x. Q ) + R ) ` modulo 4 is ` R ` when ` R `
+       is 0, 1, 2 or 3.  This is set.mm infrastructure for codes of partial
+       recursive functions, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nn0mod4lem $p |- ( ( Q e. NN0 /\ R e. NN0 /\ R < 4 ) -> ( ( ( 4 x. Q )
+        + R ) mod 4 ) = R ) $=
+      ( cn0 wcel c4 clt wbr w3a cmul co caddc cmo cc a1i nn0cnd oveq1d eqtrd wa
+      wceq jca 4cn simp1 mulcomd mulcld simp2 addcomd cr crp cz nn0red 4re 4pos
+      elrpii nn0zd modcyc syl3anc cc0 cle nn0ge0d simp3 modid syl2anc ) ACDZBCD
+      ZBEFGZHZEAIJZBKJZELJZBELJZBVFVIBAEIJZKJZELJZVJVFVHVLELVFVHVKBKJVLVFVGVKBK
+      VFEAEMDVFUANZVFAVCVDVEUBZOZUCPVFVKBVFAEVPVNUDVFBVCVDVEUEZOUFQPVFBUGDZEUHD
+      ZAUIDVMVJSVFBVQUJZVSVFEUKULUMNZVFAVOUNBEAUOUPQVFVRVSRUQBURGZVERVJBSVFVRVS
+      VTWATVFWBVEVFBVQUSVCVDVEUTTBEVAVBQ $.
+  $}
+
+  ${
+    $( The integer quarter of ` ( ( 4 x. Q ) + R ) ` is ` Q ` when ` R ` is
+       0, 1, 2 or 3.  This is set.mm infrastructure for codes of partial
+       recursive functions, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nn0fl4lem $p |- ( ( Q e. NN0 /\ R e. NN0 /\ R < 4 ) -> ( |_ ` ( ( ( 4
+        x. Q ) + R ) / 4 ) ) = Q ) $=
+      ( cn0 wcel c4 clt cmul co caddc cdiv cfl cfv cc0 nn0cnd oveq1d eqtrd wceq
+      a1i cr syl2anc wbr w3a cc 4cn simp1 mulcomd simp2 wne muldivdid fveq2d cz
+      4ne0 nn0zd nn0red 4re redivcld flzadd simp3 cn wb 4nn divfl0 mpbid oveq2d
+      addridd ) ACDZBCDZBEFUAZUBZEAGHZBIHZEJHZKLZAMIHZAVIVMABEJHZKLZIHZVNVIVMAV
+      OIHZKLZVQVIVLVRKVIVLAEGHZBIHZEJHVRVIVKWAEJVIVJVTBIVIEAEUCDVIUDRZVIAVFVGVH
+      UEZNZUFOOVIAEBWDWBVIBVFVGVHUGZNEMUHVIULRZUIPUJVIAUKDVOSDVSVQQVIAWCUMVIBEV
+      IBWEUNESDVIUORWFUPVOAUQTPVIVPMAIVIVHVPMQZVFVGVHURVIVGEUSDZVHWGUTWEWHVIVAR
+      BEVBTVCVDPVIAWDVEP $.
+  $}
+
+  ${
+    $( A nonnegative integer ` N ` from 4 on is four times ` ( q + 1 ) `
+       plus a remainder ` r ` in ` { 0 , 1 , 2 , 3 } ` , where ` q ` is one
+       less than the integer quarter of ` N ` and ` r ` is ` N ` modulo 4.
+       This is set.mm infrastructure for codes of partial recursive functions,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0fl4dec $p |- ( ( N e. NN0 /\ 4 <_ N ) -> ( ( ( |_ ` ( N / 4 ) ) - 1
+        ) e. NN0 /\ ( N mod 4 ) e. ( 0 ..^ 4 ) /\ N = ( ( 4 x. ( ( ( |_ ` ( N /
+        4 ) ) - 1 ) + 1 ) ) + ( N mod 4 ) ) ) ) $=
+      ( cn0 wcel c4 cle wbr wa co c1 cc0 caddc cmul cn a1i syl2anc cr 4re eqtrd
+      wceq cc cdiv cfl cfv cmin cmo cfzo wne simpl 4nn fldivnn0 wn simpr nn0red
+      clt lenltd mpbid wb divfl0 mtbid neqned elnnne0 sylanbrc nnm1nn0 cz nn0zd
+      syl zmodfzo nn0cnd ax-1cn npcand oveq2d mulcomd oveq1d 4pos elrpii eqcomd
+      4cn crp flpmodeq 3jca ) ABCZDAEFZGZADUAHUBUCZIUDHZBCZADUEHZJDUFHCZADWEIKH
+      ZLHZWGKHZSWCWDMCZWFWCWDBCZWDJUGWLWCWADMCZWMWAWBUHZWNWCUINZADUJOZWCWDJWCAD
+      UNFZWDJSZWCWBWRUKWAWBULWCDADPCWCQNWCAWOUMZUOUPWCWAWNWRWSUQWOWPADUROUSUTWD
+      VAVBWDVCVFWCAVDCWNWHWCAWOVEWPADVGOWCWKAWCWKWDDLHZWGKHZAWCWJXAWGKWCWJDWDLH
+      XAWCWIWDDLWCWDIWCWDWQVHZITCWCVINVJVKWCDWDDTCWCVQNXCVLRVMWCAPCDVRCZXBASWTX
+      DWCDQVNVONADVSORVPVT $.
+  $}
+
+  ${
+    $( A nonnegative integer is less than a code of a partial recursive
+       function built from it.  Lemma for ~ prevalcomp .  This is set.mm
+       infrastructure for codes of partial recursive functions, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prevallemlt $p |- ( ( Q e. NN0 /\ R e. NN0 ) -> Q < ( ( 4 x. ( Q + 1 )
+        ) + R ) ) $=
+      ( cn0 wcel wa c1 caddc co c4 cmul nn0red peano2nn0 syl 4nn0 a1i nn0mulcld
+      simpl simpr cr wbr nn0addcld ltp1d 4re nn0ge0d ltled lemulge12d nn0addge1
+      1re clt 1lt4 cle syl2anc letrd ltletrd ) ACDZBCDZEZAAFGHZIURJHZBGHZUQAUOU
+      PQZKZUQURUQUOURCDVAALMZKZUQUTUQUSBUQIURICDUQNOVCPZUOUPRZUAKZUQAVBUBUQURUS
+      UTVDUQUSVEKZVGUQURIVDISDUQUCOZUQURVCUDUQFIFSDUQUHOVIFIUITUQUJOUEUFUQUSSDU
+      PUSUTUKTVHVFUSBUGULUMUN $.
+  $}
+
+  ${
+    $d c h n q $.
+    $( The function ` PREval ` of ~ df-preval is defined on all nonnegative
+       integers.  This is set.mm infrastructure for codes of partial recursive
+       functions, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prevalfn $p |- PREval Fn NN0 $=
+      ( vc vh vn vq cpreval cvv cv cc0 wceq cn0 csn cxp c1 co cnc1st cnc2nd cfv
+      c2 c4 cif caddc cmpt c3 cdiv cfl cmin cmo cprpair ccom cprrec cprmin cmpo
+      csb df-preval nn0frecs1 ) EABFFAGZHIJHKLUPMICJCGMUANUBUPRIOUPUCIPDUPSUDNU
+      EQMUFNUPSUGNZHIDGZOQBGZQZURPQUSQZUHNUQMIUTVAUIUQRIUTVAUJNURUSQUKQTTTUMTTT
+      TULBCDAUNUO $.
+  $}
+
+  ${
+    $d c h n q $.
+    $d c h q C $.
+    $( The value of ` PREval ` at a code ` C ` , unfolded from its
+       definition ~ df-preval with ~ nn0frecsval :  the function coded by ` C `
+       , computed from the values of ` PREval ` at smaller codes.  This is
+       set.mm infrastructure for codes of partial recursive functions, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prevalval $p |- ( C e. NN0 -> ( PREval ` C ) = if ( C = 0 , ( NN0 X. {
+        0 } ) , if ( C = 1 , ( n e. NN0 |-> ( n + 1 ) ) , if ( C = 2 , NC1st ,
+        if ( C = 3 , NC2nd , if ( ( C mod 4 ) = 0 , ( ( ( PREval |` ( 0 ..^ C )
+        ) ` ( NC1st ` ( ( |_ ` ( C / 4 ) ) - 1 ) ) ) prPair ( ( PREval |` ( 0
+        ..^ C ) ) ` ( NC2nd ` ( ( |_ ` ( C / 4 ) ) - 1 ) ) ) ) , if ( ( C mod 4
+        ) = 1 , ( ( ( PREval |` ( 0 ..^ C ) ) ` ( NC1st ` ( ( |_ ` ( C / 4 ) )
+        - 1 ) ) ) o. ( ( PREval |` ( 0 ..^ C ) ) ` ( NC2nd ` ( ( |_ ` ( C / 4 )
+        ) - 1 ) ) ) ) , if ( ( C mod 4 ) = 2 , ( ( ( PREval |` ( 0 ..^ C ) ) `
+        ( NC1st ` ( ( |_ ` ( C / 4 ) ) - 1 ) ) ) prRec ( ( PREval |` ( 0 ..^ C
+        ) ) ` ( NC2nd ` ( ( |_ ` ( C / 4 ) ) - 1 ) ) ) ) , ( prMin ` ( ( PREval
+        |` ( 0 ..^ C ) ) ` ( ( |_ ` ( C / 4 ) ) - 1 ) ) ) ) ) ) ) ) ) ) ) $=
+      ( vq cn0 cc0 wceq c1 co c2 cnc1st c3 cnc2nd c4 cfv cif ifex eqidd eqeq12d
+      oveq12d ifbieq12d vc vh wcel csn cxp caddc cmpt cmo cdiv cfl cmin cpreval
+      cfzo cres cprpair ccom cprrec cprmin cvv nn0ex snex xpex mptex prlemnc1ex
+      cv prlemnc2ex ovex fvex coex df-preval wa simpl ovexd simpll simplr simpr
+      csb fveq2d eqtrd fveq12d coeq12d csbied nn0frecsval mpan2 ) ADUCAEFZDEUDZ
+      UEZAGFZBDBVEGUFHZUGZAIFZJAKFZLAMUHHZEFZAMUIHZUJNZGUKHZJNZULEAUMHUNZNZWQLN
+      ZWSNZUOHZWMGFZWTXBUPZWMIFZWTXBUQHZWQWSNZURNZOZOZOZOZOZOZOZUSUCAULNXPFWEWG
+      XODWFUTEVAVBWHWJXNBDWIUTVCWKJXMVDWLLXLVFWNXCXKWTXBUOVGXDXEXJWTXBWRWSVHXAW
+      SVHVIXFXGXIWTXBUQVGXHURVHPPPPPPPUAUAVEZEFZWGXQGFZWJXQIFZJXQKFZLCXQMUIHZUJ
+      NZGUKHZXQMUHHZEFZCVEZJNZUBVEZNZYGLNZYINZUOHZYEGFZYJYLUPZYEIFZYJYLUQHZYGYI
+      NZURNZOZOZOZVQZOZOZOZOXPUBULAUSUBBCUAVJXQAFZYIWSFZVKZXRWEWGUUFWGXOUUIXQAE
+      EUUGUUHVLZUUIEQRUUIWGQUUIXSWHWJUUEWJXNUUIXQAGGUUJUUIGQRUUIWJQUUIXTWKJUUDJ
+      XMUUIXQAIIUUJUUIIQRUUIJQUUIYAWLLUUCLXLUUIXQAKKUUJUUIKQRUUILQUUICYDUUBXLUS
+      UUIYCGUKVMUUIYGYDFZVKZYFWNYMUUAXCXKUULYEWMEEUULXQAMMUHUUGUUHUUKVNZUULMQZS
+      ZUULEQRUULYJWTYLXBUOUULYHWRYIWSUUGUUHUUKVOZUULYGWQJUULYGYDWQUUIUUKVPUULYC
+      WPGGUKUULYBWOUJUULXQAMMUIUUMUUNSVRUULGQZSVSZVRVTZUULYKXAYIWSUUPUULYGWQLUU
+      RVRVTZSUULYNXDYOYTXEXJUULYEWMGGUUOUUQRUULYJWTYLXBUUSUUTWAUULYPXFYQYSXGXIU
+      ULYEWMIIUUOUULIQRUULYJWTYLXBUQUUSUUTSUULYRXHURUULYGWQYIWSUUPUURVTVRTTTWBT
+      TTTWCWD $.
+  $}
+
+  ${
+    $( The value of ` PREval ` at a code from 4 on, written as four times `
+       ( Q + 1 ) ` plus a remainder ` R ` :  the function built from the
+       functions coded by the components of ` Q ` , or by ` Q ` itself for
+       minimization.  This is set.mm infrastructure for codes of partial
+       recursive functions, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prevalcomp $p |- ( ( Q e. NN0 /\ R e. NN0 /\ R < 4 ) -> ( PREval ` ( (
+        4 x. ( Q + 1 ) ) + R ) ) = if ( R = 0 , ( ( PREval ` ( NC1st ` Q ) )
+        prPair ( PREval ` ( NC2nd ` Q ) ) ) , if ( R = 1 , ( ( PREval ` ( NC1st
+        ` Q ) ) o. ( PREval ` ( NC2nd ` Q ) ) ) , if ( R = 2 , ( ( PREval ` (
+        NC1st ` Q ) ) prRec ( PREval ` ( NC2nd ` Q ) ) ) , ( prMin ` ( PREval `
+        Q ) ) ) ) ) ) $=
+      ( cn0 wcel c4 clt wbr c1 co cpreval cfv cc0 wceq c2 cif c3 a1i syl eqtrd
+      cr vn w3a caddc cmul cmo cdiv cmin cnc1st cfzo cres cnc2nd cprpair cprrec
+      cfl ccom cprmin cv cmpt csn cxp simp1 peano2nn0 nn0mulcld simp2 nn0addcld
+      4nn0 prevalval 0re 3re nn0red 3pos 4re 3lt4 nn0ge0d cn nn0p1nn lemulge11d
+      nnge1d cle nn0addge1 syl2anc letrd ltletrd lttrd neneqd iffalsed 1re 1lt3
+      gtned 2lt3 simp3 nn0mod4lem syl3anc eqidd eqeq12d nn0fl4lem oveq1d nn0cnd
+      2re ax-1cn pncand nc1stcl nc1stle prevallemlt lelttrd nn0frecsres nc2ndcl
+      cc fveq2d nc2ndle oveq12d coeq12d ifbieq12d ) ACDZBCDZBEFGZUBZEAHUCIZUDIZ
+      BUCIZJKZXTEUEIZLMZXTEUFIUNKZHUGIZUHKZJLXTUIIUJZKZYEUKKZYGKZULIZYBHMZYHYJU
+      OZYBNMZYHYJUMIZYEYGKZUPKZOZOZOZBLMZAUHKZJKZAUKKZJKZULIZBHMZUUCUUEUOZBNMZU
+      UCUUEUMIZAJKZUPKZOZOZOXQYAXTPMZUKYTOZYTXQYAXTNMZUHUUPOZUUPXQYAXTHMZUACUAU
+      QHUCIURZUUROZUURXQYAXTLMZCLUSUTZUVAOZUVAXQXTCDZYAUVDMXQXSBXQEXRECDXQVFQZX
+      QXNXRCDZXNXOXPVAZAVBRZVCZXNXOXPVDZVEZXTUAVGRXQUVBUVCUVAXQXTLXQLXTLTDXQVHQ
+      ZXQLPXTUVMPTDXQVIQZXQXTUVLVJZLPFGXQVKQXQPEXTUVNETDXQVLQZUVOPEFGXQVMQXQEXS
+      XTUVPXQXSUVJVJZUVOXQEXRUVPXQXRUVIVJXQEUVFVNXQXRXQXNXRVODUVHAVPRVRVQXQXSTD
+      XOXSXTVSGUVQUVKXSBVTWAWBWCZWDWIWEWFSXQUUSUUTUURXQXTHXQHXTHTDXQWGQZXQHPXTU
+      VSUVNUVOHPFGXQWHQUVRWDWIWEWFSXQUUQUHUUPXQXTNXQNXTNTDXQWSQZXQNPXTUVTUVNUVO
+      NPFGXQWJQUVRWDWIWEWFSXQUUOUKYTXQXTPXQPXTUVNUVRWIWEWFSXQYCUUAYKYSUUFUUNXQY
+      BBLLXQUVGXOXPYBBMUVIUVKXNXOXPWKZXRBWLWMZXQLWNWOXQYHUUCYJUUEULXQYHUUBYGKZU
+      UCXQYFUUBYGXQYEAUHXQYEXRHUGIAXQYDXRHUGXQUVGXOXPYDXRMUVIUVKUWAXRBWPWMWQXQA
+      HXQAUVHWRHXHDXQWTQXASZXIXIXQUVEUUBCDZUUBXTFGUWCUUCMUVLXQXNUWEUVHAXBRZXQUU
+      BAXTXQUUBUWFVJXQAUVHVJZUVOXQXNUUBAVSGUVHAXCRXQXNXOAXTFGZUVHUVKABXDWAZXEJU
+      UBXTXFWMSZXQYJUUDYGKZUUEXQYIUUDYGXQYEAUKUWDXIXIXQUVEUUDCDZUUDXTFGUWKUUEMU
+      VLXQXNUWLUVHAXGRZXQUUDAXTXQUUDUWMVJUWGUVOXQXNUUDAVSGUVHAXJRUWIXEJUUDXTXFW
+      MSZXKXQYLUUGYMYRUUHUUMXQYBBHHUWBXQHWNWOXQYHUUCYJUUEUWJUWNXLXQYNUUIYOYQUUJ
+      UULXQYBBNNUWBXQNWNWOXQYHUUCYJUUEUMUWJUWNXKXQYPUUKUPXQYPAYGKZUUKXQYEAYGUWD
+      XIXQUVEXNUWHUWOUUKMUVLUVHUWIJAXTXFWMSXIXMXMXMS $.
+  $}
+
+  ${
+    $( The code 0 stands for the zero function.  This is set.mm
+       infrastructure for codes of partial recursive functions, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    preval0 $p |- ( PREval ` 0 ) = ( NN0 X. { 0 } ) $=
+      ( vn cc0 cpreval cfv wceq cn0 csn c1 cv caddc co cmpt c2 cnc1st c3 cnc2nd
+      cxp c4 cif ax-mp cmo cdiv cfl cmin cfzo cres ccom cprrec cprmin wcel 0nn0
+      cprpair prevalval eqid iftrue eqtri ) BCDZBBEZFBGQZBHEAFAIHJKLBMENBOEPBRU
+      AKZBEBRUBKUCDHUDKZNDCBBUEKUFZDZVAPDVBDZULKUTHEVCVDUGUTMEVCVDUHKVAVBDUIDSS
+      SSSSZSZUSBFUJUQVFEUKBAUMTURVFUSEBUNURUSVEUOTUP $.
+  $}
+
+  ${
+    $( The code 1 stands for the successor function.  This is set.mm
+       infrastructure for codes of partial recursive functions, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    preval1 $p |- ( PREval ` 1 ) = ( n e. NN0 |-> ( n + 1 ) ) $=
+      ( c1 cpreval cfv wceq cn0 cv caddc co cmpt c2 cnc1st c3 cnc2nd c4 cmo cc0
+      cif ax-mp eqtri cdiv cfl cmin cfzo cres cprpair ccom cprrec csn wcel 1nn0
+      cprmin cxp prevalval wn ax-1ne0 neii iffalse eqid iftrue ) BCDZBBEZAFAGBH
+      IJZBKELBMENBOPIZQEBOUAIUBDBUCIZLDCQBUDIUEZDZVENDVFDZUFIVDBEVGVHUGVDKEVGVH
+      UHIVEVFDULDRRRRRZRZVCVABQEZFQUIUMZVJRZVJBFUJVAVMEUKBAUNSVKUOVMVJEBQUPUQVK
+      VLVJURSTVBVJVCEBUSVBVCVIUTST $.
+  $}
+
+  ${
+    $( The code 2 stands for the first unpairing function ` NC1st `.  This
+       is set.mm infrastructure for codes of partial recursive functions, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    preval2 $p |- ( PREval ` 2 ) = NC1st $=
+      ( vn c2 cpreval cfv wceq cnc1st c3 cnc2nd c4 cmo co cc0 c1 cif ax-mp neii
+      cn0 wn iffalse eqtri cdiv cmin cfzo cres cprpair ccom cprrec cprmin caddc
+      cfl cv cmpt csn cxp wcel 2nn0 prevalval 2ne0 1re 1lt2 gtneii eqid iftrue
+      ) BCDZBBEZFBGEHBIJKZLEBIUAKUJDMUBKZFDCLBUCKUDZDZVGHDVHDZUEKVFMEVIVJUFVFBE
+      VIVJUGKVGVHDUHDNNNNZNZFVDBMEZAQAUKMUIKULZVLNZVLVDBLEZQLUMUNZVONZVOBQUOVDV
+      REUPBAUQOVPRVRVOEBLURPVPVQVOSOTVMRVOVLEBMMBUSUTVAPVMVNVLSOTVEVLFEBVBVEFVK
+      VCOT $.
+  $}
+
+  ${
+    $( The code 3 stands for the second unpairing function ` NC2nd `.  This
+       is set.mm infrastructure for codes of partial recursive functions, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    preval3 $p |- ( PREval ` 3 ) = NC2nd $=
+      ( vn c3 cpreval cfv wceq cnc2nd c4 co cc0 c1 cnc1st c2 cif cn0 ax-mp neii
+      wn iffalse eqtri gtneii cmo cdiv cfl cmin cfzo cres cprpair cprrec cprmin
+      ccom caddc cmpt csn cxp wcel 3nn0 prevalval 3ne0 1re 1lt3 2re 2lt3 iftrue
+      cv eqid ) BCDZBBEZFBGUAHZIEBGUBHUCDJUDHZKDCIBUEHUFZDZVIFDVJDZUGHVHJEVKVLU
+      JVHLEVKVLUHHVIVJDUIDMMMZMZFVFBLEZKVNMZVNVFBJEZANAVDJUKHULZVPMZVPVFBIEZNIU
+      MUNZVSMZVSBNUOVFWBEUPBAUQOVTQWBVSEBIURPVTWAVSROSVQQVSVPEBJJBUSUTTPVQVRVPR
+      OSVOQVPVNEBLLBVAVBTPVOKVNROSVGVNFEBVEVGFVMVCOS $.
+  $}
+
+  ${
+    $( The function coded by four times one more than the pair of ` A ` and
+       ` B ` is the pairing of the functions coded by ` A ` and ` B `.  This is
+       set.mm infrastructure for codes of partial recursive functions, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prevalpair $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( PREval ` ( 4 x. ( ( A
+        NCPair B ) + 1 ) ) ) = ( ( PREval ` A ) prPair ( PREval ` B ) ) ) $=
+      ( cn0 wcel wa c4 cncpair co caddc cmul cc0 cpreval cfv cprpair a1i fveq2d
+      c1 wceq cif eqtrd 4nn0 ncpaircl peano2nn0 nn0mulcld nn0cnd addridd cnc1st
+      syl cnc2nd ccom c2 cprrec cprmin clt 0nn0 4pos prevalcomp syl3anc iftrued
+      wbr eqidd nc1stpair nc2ndpair oveq12d eqtr3d ) ACDBCDEZFABGHZQIHZJHZKIHZL
+      MZVILMALMZBLMZNHZVFVJVILVFVIVFVIVFFVHFCDVFUAOVFVGCDZVHCDABUBZVGUCUHUDUEUF
+      PVFVKVGUGMZLMZVGUIMZLMZNHZVNVFVKKKRZWAKQRVRVTUJKUKRVRVTULHVGLMUMMSSZSZWAV
+      FVOKCDZKFUNUTZVKWDRVPWEVFUOOWFVFUPOVGKUQURVFWBWAWCVFKVAUSTVFVRVLVTVMNVFVQ
+      ALABVBPVFVSBLABVCPVDTVE $.
+  $}
+
+  ${
+    $( The function coded by one more than four times one more than the pair
+       of ` A ` and ` B ` is the composition of the functions coded by ` A `
+       and ` B `.  This is set.mm infrastructure for codes of partial recursive
+       functions, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prevalco $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( PREval ` ( ( 4 x. ( ( A
+        NCPair B ) + 1 ) ) + 1 ) ) = ( ( PREval ` A ) o. ( PREval ` B ) ) ) $=
+      ( cn0 wcel wa c4 cncpair co c1 caddc cmul cpreval cfv ccom wceq cif eqtrd
+      cc0 a1i fveq2d cnc1st cnc2nd cprrec cprmin cprpair clt ncpaircl 1nn0 1lt4
+      c2 wbr prevalcomp syl3anc ax-1ne0 neii iffalsed eqidd nc1stpair nc2ndpair
+      wn iftrued coeq12d ) ACDBCDEZFABGHZIJHKHIJHLMZVDUAMZLMZVDUBMZLMZNZALMZBLM
+      ZNVCVEIIOZVJIUJOVGVIUCHVDLMUDMPZPZVJVCVEIROZVGVIUEHZVOPZVOVCVDCDICDZIFUFU
+      KZVEVROABUGVSVCUHSVTVCUISVDIULUMVCVPVQVOVPUTVCIRUNUOSUPQVCVMVJVNVCIUQVAQV
+      CVGVKVIVLVCVFALABURTVCVHBLABUSTVBQ $.
+  $}
+
+  ${
+    $( The function coded by two more than four times one more than the pair
+       of ` A ` and ` B ` is the primitive recursion of the functions coded by
+       ` A ` and ` B `.  This is set.mm infrastructure for codes of partial
+       recursive functions, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prevalrec $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( PREval ` ( ( 4 x. ( ( A
+        NCPair B ) + 1 ) ) + 2 ) ) = ( ( PREval ` A ) prRec ( PREval ` B ) ) )
+        $=
+      ( cn0 wcel c4 co c1 caddc c2 cpreval cfv cprrec wceq cif cc0 a1i iffalsed
+      wn neii eqtrd cncpair cmul cnc1st cnc2nd cprmin ccom cprpair clt ncpaircl
+      wa wbr 2nn0 2lt4 prevalcomp syl3anc 2ne0 1re 1lt2 eqidd iftrued nc1stpair
+      gtneii fveq2d nc2ndpair oveq12d ) ACDBCDUJZEABUAFZGHFUBFIHFJKZVGUCKZJKZVG
+      UDKZJKZLFZAJKZBJKZLFVFVHIIMZVMVGJKUEKZNZVMVFVHIGMZVJVLUFZVRNZVRVFVHIOMZVJ
+      VLUGFZWANZWAVFVGCDICDZIEUHUKZVHWDMABUIWEVFULPWFVFUMPVGIUNUOVFWBWCWAWBRVFI
+      OUPSPQTVFVSVTVRVSRVFIGGIUQURVBSPQTVFVPVMVQVFIUSUTTVFVJVNVLVOLVFVIAJABVAVC
+      VFVKBJABVDVCVET $.
+  $}
+
+  ${
+    $( The function coded by three more than four times ` ( A + 1 ) ` is the
+       minimization of the function coded by ` A `.  This is set.mm
+       infrastructure for codes of partial recursive functions, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prevalmin $p |- ( A e. NN0 -> ( PREval ` ( ( 4 x. ( A + 1 ) ) + 3 ) ) =
+        ( prMin ` ( PREval ` A ) ) ) $=
+      ( cn0 wcel c4 c1 caddc co c3 cpreval cfv c2 wceq cif cc0 wn neii iffalsed
+      a1i eqtrd gtneii cmul cnc1st cnc2nd cprrec cprmin ccom cprpair clt wbr id
+      3nn0 3lt4 prevalcomp syl3anc 3ne0 1re 1lt3 2re 2lt3 ) ABCZDAEFGUAGHFGIJZH
+      KLZAUBJIJZAUCJIJZUDGZAIJUEJZMZVFUTVAHELZVCVDUFZVGMZVGUTVAHNLZVCVDUGGZVJMZ
+      VJUTUTHBCZHDUHUIZVAVMLUTUJVNUTUKRVOUTULRAHUMUNUTVKVLVJVKOUTHNUOPRQSUTVHVI
+      VGVHOUTHEEHUPUQTPRQSUTVBVEVFVBOUTHKKHURUSTPRQS $.
+  $}
+
+  ${
+    $( The codes below 4 stand for partial recursive functions.  Lemma for ~
+       prevalpartrec .  This is set.mm infrastructure for codes of partial
+       recursive functions, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prevallt4 $p |- ( ( N e. NN0 /\ N < 4 ) -> ( PREval ` N ) e. PartRec )
+        $=
+      ( vn cn0 wcel c4 cc0 c1 cpr c2 c3 wo cpreval cpartrec wceq fveq2 eqeltrdi
+      cfv eqtrdi jaoi syl clt wbr wa cun cfzo co cz simpl a1i elfzo0z syl3anbrc
+      4z simpr fzo0to42pr eleqtrdi elun sylib elpri csn cxp preval0 partrec0 cv
+      caddc cmpt preval1 partrecsuc cnc1st preval2 partrec1st cnc2nd partrec2nd
+      preval3 ) ACDZAEUAUBZUCZAFGHZDZAIJHZDZKZALQZMDZVPAVQVSUDZDWAVPAFEUEUFZWDV
+      PVNEUGDZVOAWEDVNVOUHWFVPULUIVNVOUMAEUJUKUNUOAVQVSUPUQVRWCVTVRAFNZAGNZKWCA
+      FGURWGWCWHWGWBCFUSUTZMWGWBFLQWIAFLOVARVBPWHWBBCBVCGVDUFVEZMWHWBGLQWJAGLOB
+      VFRBVGPSTVTAINZAJNZKWCAIJURWKWCWLWKWBVHMWKWBILQVHAILOVIRVJPWLWBVKMWLWBJLQ
+      VKAJLOVMRVLPSTST $.
+  $}
+
+  ${
+    $d x y C $.
+    $( Every code stands for a partial recursive function, by strong
+       induction on the code with ~ nn0sinds .  This is set.mm infrastructure
+       for codes of partial recursive functions, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prevalpartrec $p |- ( C e. NN0 -> ( PREval ` C ) e. PartRec ) $=
+      ( vy cpreval cfv cpartrec wcel wceq fveq2 eleq1d cn0 cc0 c1 co wa wbr clt
+      c4 syl2anc syl nn0red vx cv cmin cfz wral cle cmo cdiv cfl cnc1st cprpair
+      cnc2nd ccom cprrec cprmin cif caddc cmul cfzo w3a simpll nn0fl4dec simp3d
+      c2 simpr fveq2d simp1d simp2d elfzonn0 elfzolt2 prevalcomp syl3anc simplr
+      eqtrd nc1stcl nn0zd nc1stle prevallemlt breqtrrd lelttrd syl3anbrc fzoval
+      elfzo0z eleqtrd rspcdva nc2ndcl nc2ndle partrecpair partrecco partrecmin1
+      cz partrecrec ifcld eqeltrd prevallt4 cr simpl lelttric mpjaodan nn0sinds
+      wo 4re a1i ex ) UAUBZCDZEFZBUBZCDZEFZACDZEFUABAXEXHGXFXIEXEXHCHIXEAGXFXKE
+      XEACHIXEJFZXJBKXELUCMUDMZUEZXGXLXNNZQXEUFOZXGXEQPOZXOXPNZXFXEQUGMZKGZXEQU
+      HMUIDLUCMZUJDZCDZYAULDZCDZUKMZXSLGZYCYEUMZXSVDGZYCYEUNMZYACDZUODZUPZUPZUP
+      ZEXRXFQYALUQMURMXSUQMZCDZYOXRXEYPCXRYAJFZXSKQUSMFZXEYPGZXRXLXPYRYSYTUTXLX
+      NXPVAZXOXPVEXEVBRZVCZVFXRYRXSJFZXSQPOZYQYOGXRYRYSYTUUBVGZXRYSUUDXRYRYSYTU
+      UBVHZXSQVISZXRYSUUEUUGXSKQVJSYAXSVKVLVNXRXTYFYNEXRYCEFZYEEFZYFEFXRXJUUIBX
+      MYBXHYBGXIYCEXHYBCHIXLXNXPVMZXRYBKXEUSMZXMXRYBJFZXEWKFZYBXEPOYBUULFXRYRUU
+      MUUFYAVOSZXRXEUUAVPZXRYBYAXEXRYBUUOTXRYAUUFTZXRXEUUATZXRYRYBYAUFOUUFYAVQS
+      XRYAYPXEPXRYRUUDYAYPPOUUFUUHYAXSVRRUUCVSZVTYBXEWCWAXRUUNUULXMGUUPKXEWBSZW
+      DWEZXRXJUUJBXMYDXHYDGXIYEEXHYDCHIUUKXRYDUULXMXRYDJFZUUNYDXEPOYDUULFXRYRUV
+      BUUFYAWFSZUUPXRYDYAXEXRYDUVCTUUQUURXRYRYDYAUFOUUFYAWGSUUSVTYDXEWCWAUUTWDW
+      EZYCYEWHRXRYGYHYMEXRUUIUUJYHEFUVAUVDYCYEWIRXRYIYJYLEXRUUIUUJYJEFUVAUVDYCY
+      EWLRXRYKEFZYLEFXRXJUVEBXMYAXHYAGXIYKEXHYACHIUUKXRYAUULXMXRYRUUNYAXEPOYAUU
+      LFUUFUUPUUSYAXEWCWAUUTWDWEYKWJSWMWMWMWNXOXQNXLXQXGXLXNXQVAXOXQVEXEWORXOQW
+      PFZXEWPFXPXQXAUVFXOXBXCXOXEXLXNWQTQXEWRRWSXDWT $.
+  $}
+
+  ${
+    $( ` PREval ` maps codes to partial recursive functions.  This is set.mm
+       infrastructure for codes of partial recursive functions, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prevalf $p |- PREval : NN0 --> PartRec $=
+      ( vx cn0 cpartrec cpreval wf wfn cv wcel wral prevalfn prevalpartrec rgen
+      cfv ffnfv mpbir2an ) BCDEDBFAGZDMCHZABIJQABPKLABCDNO $.
+  $}
+
+  ${
+    $d a b f g $.
+    $d f g n $.
+    $( Every partial recursive function has a code:  the range of ` PREval `
+       contains the basic functions and is closed under the operations, so it
+       contains ` PartRec ` by ~ partrecmin .  This is set.mm infrastructure
+       for codes of partial recursive functions, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecsspreval $p |- PartRec C_ ran PREval $=
+      ( vg cpreval cvv wcel cn0 cv c1 caddc co cfv cprpair cprrec wral prevalfn
+      wa mp2an fnfvelrn c2 a1i eleq1d vn vf va vb crn cc0 csn cxp cnc1st cnc2nd
+      cmpt cprmin ccom w3a cpartrec wss wfn nn0ex fnex preval0 eqeltrri preval1
+      rnex 0nn0 1nn0 pm3.2i preval2 2nn0 c3 preval3 3nn0 c4 cmul prevalmin 4nn0
+      id peano2nn0 syl nn0mulcld nn0addcld syl2anc eqeltrrd prevalco prevalpair
+      cncpair ncpaircl prevalrec 3jca ralrimiva wb wceq coeq2 oveq2 ralrn ax-mp
+      3anbi123d sylibr jca rgen fveq2 coeq1 oveq1 ralbidv anbi12d mpbir 3pm3.2i
+      partrecmin ) BUEZCDEUFUGUHZXHDZUAEUAFGHIUKZXHDZOZUIXHDZUJXHDZOZUBFZULJZXH
+      DZXQAFZUMZXHDZXQXTKIZXHDZXQXTLIZXHDZUNZAXHMZOZUBXHMZUNUOXHUPBBEUQZECDBCDN
+      URECBUSPVCXMXPYJXJXLUFBJZXIXHUTYKUFEDYLXHDNVDEUFBQPVAGBJZXKXHUAVBYKGEDZYM
+      XHDNVEEGBQPVAVFXNXORBJZUIXHVGYKREDZYOXHDNVHERBQPVAVIBJZUJXHVJYKVIEDZYQXHD
+      NVKEVIBQPVAVFYJUCFZBJZULJZXHDZYTXTUMZXHDZYTXTKIZXHDZYTXTLIZXHDZUNZAXHMZOZ
+      UCEMZUUKUCEYSEDZUUBUUJUUMVLYSGHIZVMIZVIHIZBJZUUAXHYSVNUUMYKUUPEDUUQXHDYKU
+      UMNSUUMUUOVIUUMVLUUNVLEDZUUMVOSUUMUUMUUNEDUUMVPYSVQVRVSYRUUMVKSVTEUUPBQWA
+      WBUUMYTUDFZBJZUMZXHDZYTUUTKIZXHDZYTUUTLIZXHDZUNZUDEMZUUJUUMUVGUDEUUMUUSED
+      OZUVBUVDUVFUVIVLYSUUSWEIZGHIZVMIZGHIZBJZUVAXHYSUUSWCUVIYKUVMEDUVNXHDYKUVI
+      NSZUVIUVLGUVIVLUVKUURUVIVOSUVIUVJEDUVKEDYSUUSWFUVJVQVRVSZYNUVIVESVTEUVMBQ
+      WAWBUVIUVLBJZUVCXHYSUUSWDUVIYKUVLEDUVQXHDUVOUVPEUVLBQWAWBUVIUVLRHIZBJZUVE
+      XHYSUUSWGUVIYKUVREDUVSXHDUVOUVIUVLRUVPYPUVIVHSVTEUVRBQWAWBWHWIYKUUJUVHWJN
+      UUIUVGAUDEBXTUUTWKZUUDUVBUUFUVDUUHUVFUVTUUCUVAXHXTUUTYTWLTUVTUUEUVCXHXTUU
+      TYTKWMTUVTUUGUVEXHXTUUTYTLWMTWPWNWOWQWRWSYKYJUULWJNYIUUKUBUCEBXQYTWKZXSUU
+      BYHUUJUWAXRUUAXHXQYTULWTTUWAYGUUIAXHUWAYBUUDYDUUFYFUUHUWAYAUUCXHXQYTXTXAT
+      UWAYCUUEXHXQYTXTKXBTUWAYEUUGXHXQYTXTLXBTWPXCXDWNWOXEXFXHUBAUACXGP $.
+  $}
+
+  ${
+    $( The functions coded by nonnegative integers are exactly the partial
+       recursive functions.  This is set.mm infrastructure for codes of partial
+       recursive functions, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prevalrn $p |- ran PREval = PartRec $=
+      ( cpreval crn cpartrec cn0 wf wss prevalf frn ax-mp partrecsspreval eqssi
+      ) ABZCDCAELCFGDCAHIJK $.
+  $}
+
+  ${
+    $( ` PREval ` maps the codes onto the partial recursive functions.  This
+       is set.mm infrastructure for codes of partial recursive functions, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prevalfo $p |- PREval : NN0 -onto-> PartRec $=
+      ( cn0 cpartrec cpreval wfo wf crn wceq prevalf prevalrn dffo2 mpbir2an )
+      ABCDABCECFBGHIABCJK $.
+  $}
+
+  ${
+    $d c F $.
+    $( A function is partial recursive if and only if it has a code.  The
+       statement is the same as in Mathlib up to the coding of programs by
+       numbers.  Ported from theorem "Nat.Partrec.Code.exists__code" in Lean's
+       Mathlib (Mathlib.Computability.PartrecCode).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    partreccodeb $p |- ( F e. PartRec <-> E. c e. NN0 F = ( PREval ` c ) )
+        $=
+      ( cpartrec wcel cpreval crn cv cfv wceq cn0 wrex prevalrn eleq2i prevalfn
+      wfn wb fvelrnb ax-mp eqcom rexbii bitri bitr3i ) ACDAEFZDZABGEHZIZBJKZUCC
+      ALMUDUEAIZBJKZUGEJOUDUIPNBJAEQRUHUFBJUEASTUAUB $.
+  $}
+
+  ${
+    $d c F $.
+    $( Every partial recursive function has a code.  This is set.mm
+       infrastructure for codes of partial recursive functions, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    partreccode $p |- ( F e. PartRec -> E. c e. NN0 F = ( PREval ` c ) ) $=
+      ( cpartrec wcel cv cpreval cfv wceq cn0 wrex partreccodeb biimpi ) ACDABE
+      FGHBIJABKL $.
+  $}
+
+  ${
+    $( There are only countably many partial recursive functions.  This is
+       set.mm infrastructure for codes of partial recursive functions, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecctb $p |- PartRec ~<_ _om $=
+      ( cpartrec cn0 cdom wbr com cen cvv cpreval wfo nn0ex prevalfo fodomg mp2
+      wcel cn nn0ennn nnenom entri domentr mp2an ) ABCDZBEFDAECDBGNBAHIUAJKBAHG
+      LMBOEPQRABEST $.
+  $}
+
+  ${
+    $( Not every function from the nonnegative integers to themselves is
+       partial recursive:  there are only countably many partial recursive
+       functions ( ~ partrecctb ) but uncountably many such functions.  This is
+       set.mm infrastructure for codes of partial recursive functions, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mapnn0nsspartrec $p |- -. ( NN0 ^m NN0 ) C_ PartRec $=
+      ( cn0 cmap co cpartrec wss com csdm wbr cen c2o cdom omex canth2 sdomentr
+      cpw pw2en mp2an wcel ax-mp cvv nnsdom sdomdom mapdom1 sdomdomtr cn nnenom
+      nn0ennn entri ensym mapen wn wi partrecex ssdomg partrecctb domtr sylancl
+      2onn domnsym syl mt2 ) AABCZDEZFVBGHZFFFBCZGHZVEVBIHZVDFJFBCZGHZVHVEKHZVF
+      FFOZGHVKVHIHVIFLMFLPFVKVHNQJFKHZVJJFGHZVLJFRVMURJUASJFUBSJFFUCSFVHVEUDQFA
+      IHZVNVGAFIHVNAUEFUGUFUHAFUISZVOFAFAUJQFVEVBNQVCVBFKHZVDUKVCVBDKHZDFKHVPDT
+      RVCVQULUMVBDTUNSUOVBDFUPUQVBFUSUTVA $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

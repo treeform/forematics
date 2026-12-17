@@ -643765,6 +643765,2306 @@ $(
   theory.
 $)
 
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The pairing ` NPair ` of two primitive recursive functions given by
+       mappings is primitive recursive:  it is the polynomial ~ npairval .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynmptnpair $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> ( A NPair B ) ) e. PrimRec ) $=
+      ( vn cn0 cmpt cprimrec wcel wa cv cnc1st cfv cnc2nd cnpair co w3a jca syl
+      caddc primrecmptadd cmul wceq nc1stcl npairval primrecmptid primrecmpt1st
+      nc2ndcl mpteq2ia a1i primrecmpt2nd primrecmptmul simpl simpr primrecmptop
+      eqeltrid 3jca ) AEBFGHZAECFGHZIZDEDJZKLZUTMLZNOZFZGHZUQURPAEBCNOFGHUSVEUQ
+      URUSVDDEVAVBSOZVFUAOZVBSOZFZGDEVCVHUTEHZVAEHZVBEHZIVCVHUBVJVKVLUTUCUTUGQV
+      AVBUDRUHUSDEVGFGHZDEVBFGHZIVIGHUSVMVNUSDEVFFGHZVOIVMUSVOVOUSDEVAFGHZVNIVO
+      USVPVNUSDEUTFGHZVPVQUSDUEUIZDUTUFRUSVQVNVRDUTUJRZQDVAVBTRZVTQDVFVFUKRVSQD
+      VGVBTRUOUQURULUQURUMUPABCDNUNR $.
+  $}
+
+  ${
+    $( The pairing ` NPair ` of the two components of the Cantor pairing is
+       primitive recursive, so ` NPair ` is a primitive recursive function of
+       two arguments.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynnpairpr $p |- ( x e. NN0 |-> ( ( NC1st ` x ) NPair ( NC2nd ` x ) )
+        ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd cnpair co cmpt cprimrec wcel wtru primrecmptid
+      wa a1i primrecmpt1st syl primrecmpt2nd jca prsynmptnpair mptru ) ABACZDEZ
+      UBFEZGHIJKZLABUCIJKZABUDIJKZNUELUFUGLABUBIJKZUFUHLAMOZAUBPQLUHUGUIAUBRQSA
+      UCUDTQUA $.
+  $}
+
+  ${
+    $( The constructor ` BVar ` of bound variables of terms is a primitive
+       recursive function.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynbvarpr $p |- BVar e. PrimRec $=
+      ( vx cbvar cn0 cv cnpair co c1 caddc cmpt cprimrec df-bvar wcel wtru 0nn0
+      cc0 wa a1i primrecmptconst syl primrecmptid prsynmptnpair primrecmptsuc
+      jca mptru eqeltri ) BACOADZEFZGHFIZJAKUHJLZMACUGIJLZUIMACOIJLZACUFIJLZPUJ
+      MUKULMOCLZUKUMMNQAORSULMATQUCAOUFUASAUGUBSUDUE $.
+  $}
+
+  ${
+    $( The constructor ` FVar ` of free variables of terms is a primitive
+       recursive function.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynfvarpr $p |- FVar e. PrimRec $=
+      ( vx cfvar cn0 c1 cv cnpair co caddc cmpt cprimrec df-fvar wcel wtru 1nn0
+      wa a1i primrecmptconst syl primrecmptid jca prsynmptnpair primrecmptsuc
+      mptru eqeltri ) BACDAEZFGZDHGIZJAKUGJLZMACUFIJLZUHMACDIJLZACUEIJLZOUIMUJU
+      KMDCLZUJULMNPADQRUKMASPTADUEUARAUFUBRUCUD $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The sum ` +n ` of two primitive recursive functions given by mappings
+       is primitive recursive, by ~ tcplnval and ~ prsynmptnpair .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynmptpln $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |-> B
+        ) e. PrimRec ) -> ( x e. NN0 |-> ( A +n B ) ) e. PrimRec ) $=
+      ( vn cn0 cmpt cprimrec wcel wa cv cnc1st cfv cpln co cnpair prsynmptnpair
+      c4 jca syl a1i cnc2nd w3a c1 caddc wceq nc1stcl nc2ndcl tcplnval mpteq2ia
+      4nn0 primrecmptconst primrecmptid primrecmpt1st primrecmpt2nd simpl simpr
+      primrecmptsuc eqeltrid 3jca primrecmptop ) AEBFGHZAECFGHZIZDEDJZKLZVDUALZ
+      MNZFZGHZVAVBUBAEBCMNFGHVCVIVAVBVCVHDEQVEVFONZONZUCUDNZFZGDEVGVLVDEHZVEEHZ
+      VFEHZIVGVLUEVNVOVPVDUFVDUGRVEVFUHSUIVCDEVKFGHZVMGHVCDEQFGHZDEVJFGHZIVQVCV
+      RVSVCQEHZVRVTVCUJTDQUKSVCDEVEFGHZDEVFFGHZIVSVCWAWBVCDEVDFGHZWAWCVCDULTZDV
+      DUMSVCWCWBWDDVDUNSRDVEVFPSRDQVJPSDVKUQSURVAVBUOVAVBUPUSABCDMUTS $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The product ` .n ` of two primitive recursive functions given by
+       mappings is primitive recursive, by ~ tcmunval and ~ prsynmptnpair .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynmptmun $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |-> B
+        ) e. PrimRec ) -> ( x e. NN0 |-> ( A .n B ) ) e. PrimRec ) $=
+      ( vn cn0 cmpt cprimrec wcel wa cv cnc1st cfv cmun co cnpair prsynmptnpair
+      c5 jca syl a1i cnc2nd w3a c1 caddc wceq nc1stcl nc2ndcl tcmunval mpteq2ia
+      5nn0 primrecmptconst primrecmptid primrecmpt1st primrecmpt2nd simpl simpr
+      primrecmptsuc eqeltrid 3jca primrecmptop ) AEBFGHZAECFGHZIZDEDJZKLZVDUALZ
+      MNZFZGHZVAVBUBAEBCMNFGHVCVIVAVBVCVHDEQVEVFONZONZUCUDNZFZGDEVGVLVDEHZVEEHZ
+      VFEHZIVGVLUEVNVOVPVDUFVDUGRVEVFUHSUIVCDEVKFGHZVMGHVCDEQFGHZDEVJFGHZIVQVCV
+      RVSVCQEHZVRVTVCUJTDQUKSVCDEVEFGHZDEVFFGHZIVSVCWAWBVCDEVDFGHZWAWCVCDULTZDV
+      DUMSVCWCWBWDDVDUNSRDVEVFPSRDQVJPSDVKUQSURVAVBUOVAVBUPUSABCDMUTS $.
+  $}
+
+  ${
+    $( The constructor ` BVar ` in mapping form is primitive recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynbvarmpt $p |- ( x e. NN0 |-> ( BVar ` x ) ) e. PrimRec $=
+      ( cn0 cv cbvar cfv cmpt cprimrec wcel wa primrecmptid a1i prsynbvarpr jca
+      wtru primrecmptco syl mptru ) ABACZDEFGHZNABRFGHZDGHZISNTUATNAJKUANLKMARD
+      OPQ $.
+  $}
+
+  ${
+    $( The constructor ` FVar ` in mapping form is primitive recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynfvarmpt $p |- ( x e. NN0 |-> ( FVar ` x ) ) e. PrimRec $=
+      ( cn0 cv cfvar cfv cmpt cprimrec wcel wa primrecmptid a1i prsynfvarpr jca
+      wtru primrecmptco syl mptru ) ABACZDEFGHZNABRFGHZDGHZISNTUATNAJKUANLKMARD
+      OPQ $.
+  $}
+
+  ${
+    $( The constructor ` +n ` of sums of terms, as a function of the Cantor
+       pair of its two arguments, is primitive recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsynplnpr $p |- ( x e. NN0 |-> ( ( NC1st ` x ) +n ( NC2nd ` x ) ) ) e.
+        PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd cpln co cmpt cprimrec wcel wa primrecmptid a1i
+      wtru primrecmpt1st syl primrecmpt2nd jca prsynmptpln mptru ) ABACZDEZUBFE
+      ZGHIJKZOABUCIJKZABUDIJKZLUEOUFUGOABUBIJKZUFUHOAMNZAUBPQOUHUGUIAUBRQSAUCUD
+      TQUA $.
+  $}
+
+  ${
+    $( The constructor ` .n ` of products of terms, as a function of the
+       Cantor pair of its two arguments, is primitive recursive.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsynmunpr $p |- ( x e. NN0 |-> ( ( NC1st ` x ) .n ( NC2nd ` x ) ) ) e.
+        PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd cmun co cmpt cprimrec wcel wa primrecmptid a1i
+      wtru primrecmpt1st syl primrecmpt2nd jca prsynmptmun mptru ) ABACZDEZUBFE
+      ZGHIJKZOABUCIJKZABUDIJKZLUEOUFUGOABUBIJKZUFUHOAMNZAUBPQOUHUGUIAUBRQSAUCUD
+      TQUA $.
+  $}
+
+  ${
+    $d z A $.
+    $d z I $.
+    $( Lemma for ~ prsynunp :  the test used in the bounded search for the
+       inverse of ` NPair ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynunplem1 $p |- ( ( A e. NN0 /\ I e. NN0 ) -> ( ( ( z e. NN0 |-> if
+        ( ( NC1st ` z ) = ( ( NC1st ` ( NC2nd ` z ) ) NPair ( NC2nd ` ( NC2nd `
+        z ) ) ) , 0 , 1 ) ) ` ( A NCPair I ) ) = 0 <-> A = ( ( NC1st ` I )
+        NPair ( NC2nd ` I ) ) ) ) $=
+      ( cn0 wcel co cnc1st cfv cnc2nd cnpair wceq cc0 c1 cif cvv fveq2d oveq12d
+      eqeq12d ifbid a1i wa cncpair cv cmpt eqid id ncpaircl c0ex ifex nc1stpair
+      1ex fvmptd3 nc2ndpair eqtrd eqeq1d wb prlemifz01 bitrd ) BDECDEUAZBCUBFZA
+      DAUCZGHZVAIHZGHZVCIHZJFZKZLMNZUDZHZLKBCGHZCIHZJFZKZLMNZLKZVNUSVJVOLUSVJUT
+      GHZUTIHZGHZVRIHZJFZKZLMNZVOUSAUTVHWCDVIOVIUEVAUTKZVGWBLMWDVBVQVFWAWDVAUTG
+      WDUFZPWDVDVSVEVTJWDVCVRGWDVAUTIWEPZPWDVCVRIWFPQRSBCUGWCOEUSWBLMUHUKUITULU
+      SWBVNLMUSVQBWAVMBCUJUSVSVKVTVLJUSVRCGBCUMZPUSVRCIWGPQRSUNUOVPVNUPUSVNUQTU
+      R $.
+  $}
+
+  ${
+    $d i n z y $.
+    $d i y $.
+    $d i y n $.
+    $d i y z $.
+    $( Lemma for ~ prsynunp :  the inverse search of ` NPair ` as an
+       instance of the bounded minimization ~ primrecbmin .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsynunplem2 $p |- ( y e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( ( y + 1 )
+        NCPair ( y + 1 ) ) ) | y = ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) } u. {
+        ( ( y + 1 ) NCPair ( y + 1 ) ) } ) , RR , < ) ) = ( y e. NN0 |-> ( ( n
+        e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( NC2nd ` n ) ) | ( ( z e. NN0 |-> if
+        ( ( NC1st ` z ) = ( ( NC1st ` ( NC2nd ` z ) ) NPair ( NC2nd ` ( NC2nd `
+        z ) ) ) , 0 , 1 ) ) ` ( ( NC1st ` n ) NCPair i ) ) = 0 } u. { ( NC2nd `
+        n ) } ) , RR , < ) ) ` ( y NCPair ( ( y + 1 ) NCPair ( y + 1 ) ) ) ) )
+        $=
+      ( cn0 cv cnc1st cfv cnc2nd co wceq cc0 c1 cncpair crab cr clt wcel wa syl
+      cnpair caddc cfzo csn cun cinf cif cmpt id a1i nn0addcld jca prlembminval
+      1nn0 ncpaircl wb adantr simpr elfzonn0 prsynunplem1 rabbidva uneq1d eqtrd
+      infeq1d eqcomd mpteq2ia ) AEAFZCFZGHVHIHUAJKZCLVGMUBJZVJNJZUCJZOZVKUDZUEZ
+      PQUFZVGVKNJDEDFZGHVHNJBEBFZGHVRIHZGHVSIHUAJKLMUGUHZHLKCLVQIHZUCJOWAUDUEPQ
+      UFUHHZVGERZWBVPWCWBVGVHNJVTHLKZCVLOZVNUEZPQUFZVPWCWCVKERZSWBWGKWCWCWHWCUI
+      ZWCVJERZWJSWHWCWJWJWCVGMWIMERWCUNUJUKZWKULVJVJUOTULVGCDVTVKUMTWCPWFVOQWCW
+      EVMVNWCWDVICVLWCVHVLRZSZWCVHERZSWDVIUPWMWCWNWCWCWLWIUQWMWLWNWCWLURVHVKUST
+      ULBVGVHUTTVAVBVDVCVEVF $.
+  $}
+
+  ${
+    $d i n z y $.
+    $d i y $.
+    $d i y n $.
+    $d i y z $.
+    $( Unpairing of ` NPair ` by bounded search:  the least ` i ` below ` (
+       ( y + 1 ) NCPair ( y + 1 ) ) ` whose components have ` y ` as their `
+       NPair ` pair, or the bound if there is none, is primitive recursive.
+       Its value at a pair is given by ~ prsynunpval .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsynunp $p |- ( y e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( ( y + 1 ) NCPair
+        ( y + 1 ) ) ) | y = ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) } u. { ( ( y
+        + 1 ) NCPair ( y + 1 ) ) } ) , RR , < ) ) e. PrimRec $=
+      ( vn vz cn0 cv cnc1st cfv cnc2nd co cc0 c1 cmpt cprimrec wcel wtru wa a1i
+      syl jca cnpair wceq caddc cncpair cfzo crab csn cun clt cinf prsynunplem2
+      cif primrecmptid primrecmptsuc primrecmptpair primrecmpt1st primrecmpt2nd
+      prsynmptnpair 0nn0 primrecmptconst primrecmptifeq mptru primrecbmin ax-mp
+      cr 1nn0 primrecmptco eqeltri ) AEAFZBFZGHVJIHUAJUBBKVILUCJZVKUDJZUEJUFVLU
+      GUHVEUIUJMAEVIVLUDJZCECFZGHVJUDJDEDFZGHZVOIHZGHZVQIHZUAJZUBKLULMZHKUBBKVN
+      IHZUEJUFWBUGUHVEUIUJMZHMZNADBCUKWDNOZPAEVMMNOZWCNOZQWEPWFWGPAEVIMNOZAEVLM
+      NOZQWFPWHWIWHPAUMRZPAEVKMNOZWKQWIPWKWKPWHWKWJAVIUNSZWLTAVKVKUOSTAVIVLUOSW
+      GPWANOZWGWMPDEVPMNOZDEVTMNOZQZDEKMNOZDELMNOZQZQWMPWPWSPWNWOPDEVOMNOZWNWTP
+      DUMRZDVOUPSPDEVRMNOZDEVSMNOZQWOPXBXCPDEVQMNOZXBPWTXDXADVOUQSZDVQUPSPXDXCX
+      EDVQUQSTDVRVSURSTPWQWRPKEOZWQXFPUSRDKUTSPLEOZWRXGPVFRDLUTSTTDVPVTKLVASVBB
+      CWAVCVDRTAVMWCVGSVBVH $.
+  $}
+
+  ${
+    $d i j n z y A $.
+    $d i j n z y B $.
+    $d i y $.
+    $d i y A $.
+    $d i y B $.
+    $d i y j $.
+    $d i y n $.
+    $d i y z $.
+    $( The unpairing ~ prsynunp at the pair ` ( A NPair B ) ` is the Cantor
+       pair of ` A ` and ` B ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynunpval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( ( y e. NN0 |-> inf (
+        ( { i e. ( 0 ..^ ( ( y + 1 ) NCPair ( y + 1 ) ) ) | y = ( ( NC1st ` i )
+        NPair ( NC2nd ` i ) ) } u. { ( ( y + 1 ) NCPair ( y + 1 ) ) } ) , RR ,
+        < ) ) ` ( A NPair B ) ) = ( A NCPair B ) ) $=
+      ( cn0 wcel wa cnpair co cnc1st cfv cnc2nd wceq cc0 c1 cncpair clt jca syl
+      wbr vz vn vj cv caddc cfzo crab csn cun cinf cmpt cif prsynunplem2 fveq1i
+      cr a1i eqid id oveq1d oveq12d fveq2d npaircl fvex fvmptd3 eqtrd nn0addcld
+      cvv ncpaircl prlembminval nn0red simpr cle npairge1 simpl nn0leltp1 mpbid
+      1nn0 wb w3a wi ncpairlt1 mpd npairge2 ncpairlt2 lttrd nc1stpair nc2ndpair
+      3jca ltled eqcomd prsynunplem1 mpbird a1d elfzonn0 elfzolt2 neneqd adantr
+      ltned nc1stcl nc2ndcl npairopth biimpd simpld simprd ncpair1st2nd ex syld
+      sylbid mtod prlembmineq ) BEFZCEFZGZBCHIZAEAUDZDUDZJKXPLKHIMDNXOOUEIZXQPI
+      ZUFIUGXRUHUIUOQUJUKZKZXNXPPIUAEUAUDZJKYALKZJKYBLKHIMNOULUKZKNMDNXNOUEIZYD
+      PIZUFIUGYEUHUIUOQUJZBCPIZXMXTXNYEPIZUBEUBUDZJKXPPIYCKNMDNYILKZUFIUGYJUHUI
+      UOQUJUKZKZYFXMXTXNAEXOXRPIZYKKZUKZKZYLXTYPMXMXNXSYOAUADUBUMUNUPXMAXNYNYLE
+      YOVGYOUQXOXNMZYMYHYKYQXOXNXRYEPYQURZYQXQYDXQYDPYQXOXNOUEYRUSZYSUTUTVABCVB
+      ZYLVGFXMYHYKVCUPVDVEXMXNEFZYEEFZGYLYFMXMUUAUUBYTXMYDEFZUUCGUUBXMUUCUUCXMX
+      NOYTOEFXMVQUPVFZUUDRYDYDVHSZRXNDUBYCYEVISVEXMXNYGDUCYCYEUUEBCVHZXMYGYEXMY
+      GUUFVJZXMYEUUEVJZXMYGYDCPIZYEUUGXMUUIXMUUCXLGUUIEFXMUUCXLUUDXKXLVKZRYDCVH
+      SVJUUHXMBYDQTZYGUUIQTZXMBXNVLTZUUKBCVMXMXKUUAGUUMUUKVRXMXKUUAXKXLVNZYTRBX
+      NVOSVPXMXKXLUUCVSUUKUULVTXMXKXLUUCUUNUUJUUDWHBCYDWASWBXMCYDQTZUUIYEQTZXMC
+      XNVLTZUUOBCWCXMXLUUAGUUQUUOVRXMXLUUAUUJYTRCXNVOSVPXMUUCXLUUCVSUUOUUPVTXMU
+      UCXLUUCUUDUUJUUDWHYDCYDWDSWBWEWIXMXNYGPIYCKNMZYGYEQTXMUURXNYGJKZYGLKZHIZM
+      ZXMUVAXNXMUUSBUUTCHBCWFBCWGUTWJXMUUAYGEFZGUURUVBVRXMUUAUVCYTUUFRUAXNYGWKS
+      WLWMXMUCUDZNYGUFIFZGZXNUVDPIYCKNMZUVDYGMZUVFUVDYGUVFUVDYGUVFUVDUVFUVEUVDE
+      FZXMUVEVKZUVDYGWNSZVJUVFUVEUVDYGQTUVJUVDNYGWOSWRWPUVFUVGXNUVDJKZUVDLKZHIM
+      ZUVHUVFUUAUVIGUVGUVNVRUVFUUAUVIXMUUAUVEYTWQUVKRUAXNUVDWKSUVFUVNBUVLMZCUVM
+      MZGZUVHUVFUVNUVQUVFXMUVLEFZUVMEFZGZGUVNUVQVRUVFXMUVTUVFXKXLXMXKUVEUUNWQXM
+      XLUVEUUJWQRUVFUVRUVSUVFUVIUVRUVKUVDWSSUVFUVIUVSUVKUVDWTSRRBCUVLUVMXASXBUV
+      FUVQUVHUVFUVQGZYGUVDUWAYGUVLUVMPIZUVDUWABUVLCUVMPUWAUVOUVPUVFUVQVKZXCUWAU
+      VOUVPUWCXDUTUWAUVIUWBUVDMUVFUVIUVQUVKWQUVDXESVEWJXFXGXHXIXJVE $.
+  $}
+
+  ${
+    $d z A $.
+    $d z I $.
+    $( Lemma for ~ prsyncdec :  the test used in the bounded search for the
+       inverse of the coding of tagged codes.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyncdeclem1 $p |- ( ( A e. NN0 /\ I e. NN0 ) -> ( ( ( z e. NN0 |-> if
+        ( ( NC1st ` z ) = ( ( ( NC1st ` ( NC2nd ` z ) ) NPair ( NC2nd ` ( NC2nd
+        ` z ) ) ) + 1 ) , 0 , 1 ) ) ` ( A NCPair I ) ) = 0 <-> A = ( ( ( NC1st
+        ` I ) NPair ( NC2nd ` I ) ) + 1 ) ) ) $=
+      ( cn0 wcel co cnc1st cfv cnc2nd cnpair c1 wceq cc0 cif cvv fveq2d oveq12d
+      caddc oveq1d eqeq12d wa cncpair cv cmpt eqid ifbid ncpaircl c0ex 1ex ifex
+      id a1i fvmptd3 nc1stpair nc2ndpair eqtrd eqeq1d wb prlemifz01 bitrd ) BDE
+      CDEUAZBCUBFZADAUCZGHZVCIHZGHZVEIHZJFZKRFZLZMKNZUDZHZMLBCGHZCIHZJFZKRFZLZM
+      KNZMLZVRVAVMVSMVAVMVBGHZVBIHZGHZWBIHZJFZKRFZLZMKNZVSVAAVBVKWHDVLOVLUEVCVB
+      LZVJWGMKWIVDWAVIWFWIVCVBGWIUKZPWIVHWEKRWIVFWCVGWDJWIVEWBGWIVCVBIWJPZPWIVE
+      WBIWKPQSTUFBCUGWHOEVAWGMKUHUIUJULUMVAWGVRMKVAWABWFVQBCUNVAWEVPKRVAWCVNWDV
+      OJVAWBCGBCUOZPVAWBCIWLPQSTUFUPUQVTVRURVAVRUSULUT $.
+  $}
+
+  ${
+    $d i n z x $.
+    $d i x $.
+    $d i x n $.
+    $d i x z $.
+    $( Lemma for ~ prsyncdec :  the decoding search as an instance of the
+       bounded minimization ~ primrecbmin .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyncdeclem2 $p |- ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x
+        ) ) | x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x
+        NCPair x ) } ) , RR , < ) ) = ( x e. NN0 |-> ( ( n e. NN0 |-> inf ( ( {
+        i e. ( 0 ..^ ( NC2nd ` n ) ) | ( ( z e. NN0 |-> if ( ( NC1st ` z ) = (
+        ( ( NC1st ` ( NC2nd ` z ) ) NPair ( NC2nd ` ( NC2nd ` z ) ) ) + 1 ) , 0
+        , 1 ) ) ` ( ( NC1st ` n ) NCPair i ) ) = 0 } u. { ( NC2nd ` n ) } ) ,
+        RR , < ) ) ` ( x NCPair ( x NCPair x ) ) ) ) $=
+      ( cn0 cv cnc1st cfv cnc2nd co c1 wceq cc0 cncpair crab cr clt wcel wa syl
+      cnpair caddc cfzo csn cun cinf cif id jca ncpaircl prlembminval wb adantr
+      cmpt simpr elfzonn0 prsyncdeclem1 rabbidva uneq1d infeq1d eqcomd mpteq2ia
+      eqtrd ) AEAFZCFZGHVEIHUAJKUBJLZCMVDVDNJZUCJZOZVGUDZUEZPQUFZVDVGNJDEDFZGHV
+      ENJBEBFZGHVNIHZGHVOIHUAJKUBJLMKUGUNZHMLCMVMIHZUCJOVQUDUEPQUFUNHZVDERZVRVL
+      VSVRVDVENJVPHMLZCVHOZVJUEZPQUFZVLVSVSVGERZSVRWCLVSVSWDVSUHZVSVSVSSWDVSVSV
+      SWEWEUIVDVDUJTUIVDCDVPVGUKTVSPWBVKQVSWAVIVJVSVTVFCVHVSVEVHRZSZVSVEERZSVTV
+      FULWGVSWHVSVSWFWEUMWGWFWHVSWFUOVEVGUPTUIBVDVEUQTURUSUTVCVAVB $.
+  $}
+
+  ${
+    $d i n z x $.
+    $d i x $.
+    $d i x n $.
+    $d i x z $.
+    $( Decoding of tagged codes by bounded search:  the least ` i ` below `
+       ( x NCPair x ) ` whose components ` t ` and ` a ` give ` x = ( ( t NPair
+       a ) + 1 ) ` , or the bound if there is none, is primitive recursive.  At
+       a code it is the Cantor pair of the tag and the argument, ~ prsyncdecval
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyncdec $p |- ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) )
+        | x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x
+        ) } ) , RR , < ) ) e. PrimRec $=
+      ( vn vz cn0 cv cnc1st cfv cnc2nd co c1 cc0 cmpt cprimrec wcel wtru wa a1i
+      jca syl cnpair caddc wceq cncpair cfzo crab csn cun cr cinf prsyncdeclem2
+      clt primrecmptid primrecmptpair primrecmpt1st primrecmpt2nd prsynmptnpair
+      primrecmptsuc 0nn0 primrecmptconst primrecmptifeq mptru primrecbmin ax-mp
+      cif 1nn0 primrecmptco eqeltri ) AEAFZBFZGHVJIHUAJKUBJUCBLVIVIUDJZUEJUFVKU
+      GUHUIULUJMAEVIVKUDJZCECFZGHVJUDJDEDFZGHZVNIHZGHZVPIHZUAJZKUBJZUCLKVEMZHLU
+      CBLVMIHZUEJUFWBUGUHUIULUJMZHMZNADBCUKWDNOZPAEVLMNOZWCNOZQWEPWFWGPAEVIMNOZ
+      AEVKMNOZQWFPWHWIWHPAUMRZPWHWHQWIPWHWHWJWJSAVIVIUNTSAVIVKUNTWGPWANOZWGWKPD
+      EVOMNOZDEVTMNOZQZDELMNOZDEKMNOZQZQWKPWNWQPWLWMPDEVNMNOZWLWRPDUMRZDVNUOTPD
+      EVSMNOZWMPDEVQMNOZDEVRMNOZQWTPXAXBPDEVPMNOZXAPWRXCWSDVNUPTZDVPUOTPXCXBXDD
+      VPUPTSDVQVRUQTDVSURTSPWOWPPLEOZWOXEPUSRDLUTTPKEOZWPXFPVFRDKUTTSSDVOVTLKVA
+      TVBBCWAVCVDRSAVLWCVGTVBVH $.
+  $}
+
+  ${
+    $d i j n z x T $.
+    $d i j n z x A $.
+    $d i x $.
+    $d i x A $.
+    $d i x T $.
+    $d i x j $.
+    $d i x n $.
+    $d i x z $.
+    $( The decoding ~ prsyncdec at the code ` ( ( T NPair A ) + 1 ) ` is the
+       Cantor pair of the tag ` T ` and the argument ` A ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsyncdecval $p |- ( ( T e. NN0 /\ A e. NN0 ) -> ( ( x e. NN0 |-> inf (
+        ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i ) NPair ( NC2nd
+        ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` ( ( T NPair A )
+        + 1 ) ) = ( T NCPair A ) ) $=
+      ( cn0 wcel wa cnpair co c1 cnc1st cfv cnc2nd wceq cc0 cncpair clt jca syl
+      caddc vz vn vj cv cfzo crab csn cun cr cinf cmpt cif prsyncdeclem2 fveq1i
+      a1i cvv eqid id oveq12d fveq2d npaircl 1nn0 nn0addcld fvex eqtrd ncpaircl
+      fvmptd3 prlembminval nn0red simpr wbr npaircodegt1 w3a wi simpl ncpairlt1
+      3jca mpd npaircodegt ncpairlt2 lttrd nc1stpair nc2ndpair oveq1d eqcomd wb
+      ltled prsyncdeclem1 mpbird elfzonn0 elfzolt2 ltned neneqd nc1stcl nc2ndcl
+      a1d adantr npaircodeeq biimpd simpld simprd ncpair1st2nd syld sylbid mtod
+      ex prlembmineq ) CEFZBEFZGZCBHIZJTIZAEAUDZDUDZKLXNMLHIJTINDOXMXMPIZUEIUFX
+      OUGUHUIQUJUKZLZXLXNPIUAEUAUDZKLXRMLZKLXSMLHIJTINOJULUKZLONDOXLXLPIZUEIUFY
+      AUGUHUIQUJZCBPIZXJXQXLYAPIZUBEUBUDZKLXNPIXTLONDOYEMLZUEIUFYFUGUHUIQUJUKZL
+      ZYBXJXQXLAEXMXOPIZYGLZUKZLZYHXQYLNXJXLXPYKAUADUBUMUNUOXJAXLYJYHEYKUPYKUQX
+      MXLNZYIYDYGYMXMXLXOYAPYMURZYMXMXLXMXLPYNYNUSUSUTXJXKJCBVAJEFXJVBUOVCZYHUP
+      FXJYDYGVDUOVGVEXJXLEFZYAEFZGYHYBNXJYPYQYOXJYPYPGYQXJYPYPYOYORXLXLVFSZRXLD
+      UBXTYAVHSVEXJXLYCDUCXTYAYRCBVFZXJYCYAXJYCYSVIZXJYAYRVIZXJYCXLBPIZYAYTXJUU
+      BXJYPXIGUUBEFXJYPXIYOXHXIVJZRXLBVFSVIUUAXJCXLQVKZYCUUBQVKZBCVLXJXHXIYPVMU
+      UDUUEVNXJXHXIYPXHXIVOZUUCYOVQCBXLVPSVRXJBXLQVKZUUBYAQVKZBCVSXJYPXIYPVMUUG
+      UUHVNXJYPXIYPYOUUCYOVQXLBXLVTSVRWAWGXJXLYCPIXTLONZYCYAQVKXJUUIXLYCKLZYCML
+      ZHIZJTIZNZXJUUMXLXJUULXKJTXJUUJCUUKBHCBWBCBWCUSWDWEXJYPYCEFZGUUIUUNWFXJYP
+      UUOYOYSRUAXLYCWHSWIWPXJUCUDZOYCUEIFZGZXLUUPPIXTLONZUUPYCNZUURUUPYCUURUUPY
+      CUURUUPUURUUQUUPEFZXJUUQVJZUUPYCWJSZVIUURUUQUUPYCQVKUVBUUPOYCWKSWLWMUURUU
+      SXLUUPKLZUUPMLZHIJTINZUUTUURYPUVAGUUSUVFWFUURYPUVAXJYPUUQYOWQUVCRUAXLUUPW
+      HSUURUVFCUVDNZBUVENZGZUUTUURUVFUVIUURXJUVDEFZUVEEFZGZGUVFUVIWFUURXJUVLUUR
+      XHXIXJXHUUQUUFWQXJXIUUQUUCWQRUURUVJUVKUURUVAUVJUVCUUPWNSUURUVAUVKUVCUUPWO
+      SRRBUVECUVDWRSWSUURUVIUUTUURUVIGZYCUUPUVMYCUVDUVEPIZUUPUVMCUVDBUVEPUVMUVG
+      UVHUURUVIVJZWTUVMUVGUVHUVOXAUSUVMUVAUVNUUPNUURUVAUVIUVCWQUUPXBSVEWEXFXCXD
+      XEXGVE $.
+  $}
+
+  ${
+    $d i x $.
+    $d i x A $.
+    $d i x T $.
+    $( The tag of a code, computed from the decoding ~ prsyncdec .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntagcode $p |- ( ( T e. NN0 /\ A e. NN0 ) -> ( NC1st ` ( ( x e. NN0
+        |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i )
+        NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` (
+        ( T NPair A ) + 1 ) ) ) = T ) $=
+      ( cn0 wcel wa cnpair co c1 caddc cnc1st cfv cnc2nd wceq cncpair cfzo crab
+      cv cc0 csn cun cr clt cinf cmpt prsyncdecval fveq2d nc1stpair eqtrd ) CEF
+      BEFGZCBHIJKIAEASZDSZLMUMNMHIJKIODTULULPIZQIRUNUAUBUCUDUEUFMZLMCBPIZLMCUKU
+      OUPLABCDUGUHCBUIUJ $.
+  $}
+
+  ${
+    $d i x $.
+    $d i x A $.
+    $d i x T $.
+    $( The argument of a code, computed from the decoding ~ prsyncdec .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynargcode $p |- ( ( T e. NN0 /\ A e. NN0 ) -> ( NC2nd ` ( ( x e. NN0
+        |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i )
+        NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` (
+        ( T NPair A ) + 1 ) ) ) = A ) $=
+      ( cn0 wcel wa cnpair co c1 caddc cnc1st cfv cnc2nd wceq cncpair cfzo crab
+      cv cc0 csn cun cr clt cinf cmpt prsyncdecval fveq2d nc2ndpair eqtrd ) CEF
+      BEFGZCBHIJKIAEASZDSZLMUMNMHIJKIODTULULPIZQIRUNUAUBUCUDUEUFMZNMCBPIZNMBUKU
+      OUPNABCDUGUHCBUIUJ $.
+  $}
+
+  ${
+    $d i x y $.
+    $d i x y A $.
+    $d i x y B $.
+    $d i x y T $.
+    $( The first component of a pair argument of a code, computed from the
+       decodings ~ prsyncdec and ~ prsynunp .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynfstcode $p |- ( ( T e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( NC1st `
+        ( ( y e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( ( y + 1 ) NCPair ( y + 1 ) )
+        ) | y = ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) } u. { ( ( y + 1 ) NCPair
+        ( y + 1 ) ) } ) , RR , < ) ) ` ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i
+        e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i )
+        ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` ( ( T NPair ( A NPair
+        B ) ) + 1 ) ) ) ) ) = A ) $=
+      ( cn0 wcel cnpair co c1 caddc cnc1st cfv cnc2nd wceq cncpair syl fveq2d
+      cv w3a cc0 cfzo crab csn cun cr clt cinf wa simp1 simp2 simp3 jca npaircl
+      cmpt prsyncdecval nc2ndpair eqtrd prsynunpval nc1stpair ) EGHZCGHZDGHZUAZ
+      ECDIJZIJKLJAGATZFTZMNVHONIJZKLJPFUBVGVGQJZUCJUDVJUEUFUGUHUIUPNZONZBGBTZVI
+      PFUBVMKLJZVNQJZUCJUDVOUEUFUGUHUIUPZNZMNCDQJZMNZCVEVQVRMVEVQVFVPNZVRVEVLVF
+      VPVEVLEVFQJZONZVFVEVKWAOVEVBVFGHZUJZVKWAPVEVBWCVBVCVDUKVEVCVDUJZWCVEVCVDV
+      BVCVDULVBVCVDUMUNZCDUORUNZAVFEFUQRSVEWDWBVFPWGEVFURRUSSVEWEVTVRPWFBCDFUTR
+      USSVEWEVSCPWFCDVARUS $.
+  $}
+
+  ${
+    $d i x y $.
+    $d i x y A $.
+    $d i x y B $.
+    $d i x y T $.
+    $( The second component of a pair argument of a code, computed from the
+       decodings ~ prsyncdec and ~ prsynunp .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynsndcode $p |- ( ( T e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( NC2nd `
+        ( ( y e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( ( y + 1 ) NCPair ( y + 1 ) )
+        ) | y = ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) } u. { ( ( y + 1 ) NCPair
+        ( y + 1 ) ) } ) , RR , < ) ) ` ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i
+        e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i )
+        ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` ( ( T NPair ( A NPair
+        B ) ) + 1 ) ) ) ) ) = B ) $=
+      ( cn0 wcel cnpair co c1 caddc cv cfv cnc2nd wceq cncpair syl fveq2d eqtrd
+      w3a cnc1st cc0 cfzo crab csn cun cr clt cinf wa simp1 simp2 simp3 npaircl
+      cmpt jca prsyncdecval nc2ndpair prsynunpval ) EGHZCGHZDGHZUAZECDIJZIJKLJA
+      GAMZFMZUBNVGONIJZKLJPFUCVFVFQJZUDJUEVIUFUGUHUIUJUPNZONZBGBMZVHPFUCVLKLJZV
+      MQJZUDJUEVNUFUGUHUIUJUPZNZONCDQJZONZDVDVPVQOVDVPVEVONZVQVDVKVEVOVDVKEVEQJ
+      ZONZVEVDVJVTOVDVAVEGHZUKZVJVTPVDVAWBVAVBVCULVDVBVCUKZWBVDVBVCVAVBVCUMVAVB
+      VCUNUQZCDUORUQZAVEEFURRSVDWCWAVEPWFEVEUSRTSVDWDVSVQPWEBCDFUTRTSVDWDVRDPWE
+      CDUSRT $.
+  $}
+
+  ${
+    $d i x $.
+    $d i x c $.
+    $( The tag of a code is given by a primitive recursive function, see ~
+       prsyntagcode , ~ prsynargcode , ~ prsynfstcode and ~ prsynsndcode .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntagpr $p |- ( c e. NN0 |-> ( NC1st ` ( ( x e. NN0 |-> inf ( ( { i
+        e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i )
+        ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` c ) ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd cnpair co c1 caddc wceq cc0 cmpt cprimrec wcel
+      wtru a1i syl cncpair cfzo crab csn cun cr clt cinf primrecmptid prsyncdec
+      wa jca primrecmptco primrecmpt1st mptru ) CDCEZADAEZBEZFGURHGIJKLJMBNUQUQ
+      UAJZUBJUCUSUDUEUFUGUHOZGZFGOPQZRCDVAOPQZVBRCDUPOPQZUTPQZUKVCRVDVEVDRCUISV
+      ERABUJSULCUPUTUMTCVAUNTUO $.
+  $}
+
+  ${
+    $d i x $.
+    $d i x c $.
+    $( The argument of a code is given by a primitive recursive function,
+       see ~ prsyntagcode , ~ prsynargcode , ~ prsynfstcode and ~ prsynsndcode
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynargpr $p |- ( c e. NN0 |-> ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i
+        e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i )
+        ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` c ) ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd cnpair co c1 caddc wceq cc0 cmpt cprimrec wcel
+      wtru a1i syl cncpair cfzo crab csn cun cr clt cinf primrecmptid prsyncdec
+      wa jca primrecmptco primrecmpt2nd mptru ) CDCEZADAEZBEZFGURHGIJKLJMBNUQUQ
+      UAJZUBJUCUSUDUEUFUGUHOZGZHGOPQZRCDVAOPQZVBRCDUPOPQZUTPQZUKVCRVDVEVDRCUISV
+      ERABUJSULCUPUTUMTCVAUNTUO $.
+  $}
+
+  ${
+    $d i x y $.
+    $d i x y c $.
+    $( The first component of the pair argument of a code is given by a
+       primitive recursive function, see ~ prsyntagcode , ~ prsynargcode , ~
+       prsynfstcode and ~ prsynsndcode .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynfstpr $p |- ( c e. NN0 |-> ( NC1st ` ( ( y e. NN0 |-> inf ( ( { i
+        e. ( 0 ..^ ( ( y + 1 ) NCPair ( y + 1 ) ) ) | y = ( ( NC1st ` i ) NPair
+        ( NC2nd ` i ) ) } u. { ( ( y + 1 ) NCPair ( y + 1 ) ) } ) , RR , < ) )
+        ` ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) |
+        x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x )
+        } ) , RR , < ) ) ` c ) ) ) ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd co c1 wceq cc0 cmpt cprimrec wcel wtru a1i syl
+      caddc cnpair cncpair cfzo crab csn cun cr clt cinf primrecmptid prsyncdec
+      wa jca primrecmptco primrecmpt2nd prsynunp primrecmpt1st mptru ) DEDFZAEA
+      FZCFZGHVAIHUAJZKTJLCMUTUTUBJZUCJUDVCUEUFUGUHUINZHZIHZBEBFZVBLCMVGKTJZVHUB
+      JZUCJUDVIUEUFUGUHUINZHZGHNOPZQDEVKNOPZVLQDEVFNOPZVJOPZULVMQVNVOQDEVENOPZV
+      NQDEUSNOPZVDOPZULVPQVQVRVQQDUJRVRQACUKRUMDUSVDUNSDVEUOSVOQBCUPRUMDVFVJUNS
+      DVKUQSUR $.
+  $}
+
+  ${
+    $d i x y $.
+    $d i x y c $.
+    $( The second component of the pair argument of a code is given by a
+       primitive recursive function, see ~ prsyntagcode , ~ prsynargcode , ~
+       prsynfstcode and ~ prsynsndcode .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynsndpr $p |- ( c e. NN0 |-> ( NC2nd ` ( ( y e. NN0 |-> inf ( ( { i
+        e. ( 0 ..^ ( ( y + 1 ) NCPair ( y + 1 ) ) ) | y = ( ( NC1st ` i ) NPair
+        ( NC2nd ` i ) ) } u. { ( ( y + 1 ) NCPair ( y + 1 ) ) } ) , RR , < ) )
+        ` ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) |
+        x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x )
+        } ) , RR , < ) ) ` c ) ) ) ) ) e. PrimRec $=
+      ( cn0 cv cfv cnc2nd co caddc wceq cc0 cncpair cmpt cprimrec wcel wtru a1i
+      c1 syl cnc1st cnpair cfzo crab csn cun cr clt cinf primrecmptid prsyncdec
+      wa jca primrecmptco primrecmpt2nd prsynunp mptru ) DEDFZAEAFZCFZUAGUTHGUB
+      IZSJIKCLUSUSMIZUCIUDVBUEUFUGUHUINZGZHGZBEBFZVAKCLVFSJIZVGMIZUCIUDVHUEUFUG
+      UHUINZGZHGNOPZQDEVJNOPZVKQDEVENOPZVIOPZULVLQVMVNQDEVDNOPZVMQDEURNOPZVCOPZ
+      ULVOQVPVQVPQDUJRVQQACUKRUMDURVCUNTDVDUOTVNQBCUPRUMDVEVIUNTDVJUOTUQ $.
+  $}
+
+  ${
+    $d a b c f i t x y $.
+    $d i x $.
+    $d i x a $.
+    $d i x c $.
+    $d i x f $.
+    $d i x t $.
+    $( There is a primitive recursive function giving the tag of every code,
+       namely ~ prsyntagpr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntagex $p |- E. f e. PrimRec A. t e. NN0 A. a e. NN0 ( f ` ( ( t
+        NPair a ) + 1 ) ) = t $=
+      ( vc vx vi cn0 cv cnc1st cfv cnpair co c1 wceq cncpair cprimrec wcel wral
+      caddc fveq2d cnc2nd cc0 cfzo crab csn cun cr cinf cmpt wrex prsyntagpr wa
+      clt cvv eqid id npaircl 1nn0 a1i nn0addcld fvmptd3 prsyncdecval nc1stpair
+      fvex eqtrd rgen2 fveq1 eqeq1d ralbidv rspcev mp2an ) DGDHZEGEHZFHZIJVNUAJ
+      KLMSLNFUBVMVMOLZUCLUDVOUEUFUGUMUHUIZJZIJZUIZPQAHZCHZKLZMSLZVSJZVTNZCGRZAG
+      RZWCBHZJZVTNZCGRZAGRZBPUJEFDUKWEACGGVTGQWAGQULZWDVTWAOLZIJZVTWMWDWCVPJZIJ
+      ZWOWMDWCVRWQGVSUNVSUOVLWCNZVQWPIWRVLWCVPWRUPTTWMWBMVTWAUQMGQWMURUSUTWQUNQ
+      WMWPIVDUSVAWMWPWNIEWAVTFVBTVEVTWAVCVEVFWLWGBVSPWHVSNZWKWFAGWSWJWECGWSWIWD
+      VTWCWHVSVGVHVIVIVJVK $.
+  $}
+
+  ${
+    $d a b c f i t x y $.
+    $d i x $.
+    $d i x a $.
+    $d i x c $.
+    $d i x f $.
+    $d i x t $.
+    $( There is a primitive recursive function giving the argument of every
+       code, namely ~ prsynargpr .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynargex $p |- E. f e. PrimRec A. t e. NN0 A. a e. NN0 ( f ` ( ( t
+        NPair a ) + 1 ) ) = a $=
+      ( vc vx vi cn0 cv cfv cnc2nd cnpair co c1 wceq cncpair cprimrec wcel wral
+      caddc fveq2d cnc1st cc0 cfzo crab csn cun cr cinf cmpt wrex prsynargpr wa
+      clt cvv eqid id npaircl 1nn0 a1i nn0addcld fvmptd3 prsyncdecval nc2ndpair
+      fvex eqtrd rgen2 fveq1 eqeq1d ralbidv rspcev mp2an ) DGDHZEGEHZFHZUAIVNJI
+      KLMSLNFUBVMVMOLZUCLUDVOUEUFUGUMUHUIZIZJIZUIZPQAHZCHZKLZMSLZVSIZWANZCGRZAG
+      RZWCBHZIZWANZCGRZAGRZBPUJEFDUKWEACGGVTGQWAGQULZWDVTWAOLZJIZWAWMWDWCVPIZJI
+      ZWOWMDWCVRWQGVSUNVSUOVLWCNZVQWPJWRVLWCVPWRUPTTWMWBMVTWAUQMGQWMURUSUTWQUNQ
+      WMWPJVDUSVAWMWPWNJEWAVTFVBTVEVTWAVCVEVFWLWGBVSPWHVSNZWKWFAGWSWJWECGWSWIWD
+      WAWCWHVSVGVHVIVIVJVK $.
+  $}
+
+  ${
+    $d a b c f i t x y $.
+    $d i x y $.
+    $d i x y a $.
+    $d i x y b $.
+    $d i x y c $.
+    $d i x y f $.
+    $d i x y t $.
+    $( There is a primitive recursive function giving the first component of
+       the pair argument of every code, namely ~ prsynfstpr .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsynfstex $p |- E. f e. PrimRec A. t e. NN0 A. a e. NN0 A. b e. NN0 (
+        f ` ( ( t NPair ( a NPair b ) ) + 1 ) ) = a $=
+      ( vc vx vi vy cn0 cv cnc1st cfv cnc2nd co c1 wceq wcel wral fveq2d syl cr
+      cnpair caddc cc0 cncpair cfzo crab csn cinf cmpt cprimrec wrex prsynfstpr
+      cun clt w3a cvv eqid id simp1 simp2 simp3 jca npaircl 1nn0 nn0addcld fvex
+      wa fvmptd3 prsyncdecval nc2ndpair eqtrd prsynunpval nc1stpair rgen3 fveq1
+      a1i eqeq1d ralbidv rspcev mp2an ) EIEJZFIFJZGJZKLWDMLUBNZOUCNPGUDWCWCUENZ
+      UFNUGWFUHUNUAUOUIUJZLZMLZHIHJZWEPGUDWJOUCNZWKUENZUFNUGWLUHUNUAUOUIUJZLZKL
+      ZUJZUKQAJZCJZDJZUBNZUBNZOUCNZWPLZWRPZDIRZCIRZAIRZXBBJZLZWRPZDIRZCIRZAIRZB
+      UKULFHGEUMXDACDIIIWQIQZWRIQZWSIQZUPZXCWRWSUENZKLZWRXQXCXBWGLZMLZWMLZKLZXS
+      XQEXBWOYCIWPUQWPURWBXBPZWNYBKYDWIYAWMYDWHXTMYDWBXBWGYDUSSSSSXQXAOXQXNWTIQ
+      ZVHZXAIQXQXNYEXNXOXPUTXQXOXPVHZYEXQXOXPXNXOXPVAXNXOXPVBVCZWRWSVDTVCZWQWTV
+      DTOIQXQVEVQVFYCUQQXQYBKVGVQVIXQYBXRKXQYBWTWMLZXRXQYAWTWMXQYAWQWTUENZMLZWT
+      XQXTYKMXQYFXTYKPYIFWTWQGVJTSXQYFYLWTPYIWQWTVKTVLSXQYGYJXRPYHHWRWSGVMTVLSV
+      LXQYGXSWRPYHWRWSVNTVLVOXMXGBWPUKXHWPPZXLXFAIYMXKXECIYMXJXDDIYMXIXCWRXBXHW
+      PVPVRVSVSVSVTWA $.
+  $}
+
+  ${
+    $d a b c f i t x y $.
+    $d i x y $.
+    $d i x y a $.
+    $d i x y b $.
+    $d i x y c $.
+    $d i x y f $.
+    $d i x y t $.
+    $( There is a primitive recursive function giving the second component
+       of the pair argument of every code, namely ~ prsynsndpr .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsynsndex $p |- E. f e. PrimRec A. t e. NN0 A. a e. NN0 A. b e. NN0 (
+        f ` ( ( t NPair ( a NPair b ) ) + 1 ) ) = b $=
+      ( vc vx vi vy cn0 cv cfv cnc2nd co c1 wceq cncpair wcel wral fveq2d syl
+      cnc1st cnpair caddc cc0 cfzo crab csn cun cr clt cinf cprimrec prsynsndpr
+      cmpt wrex w3a cvv eqid id wa simp1 simp2 simp3 jca npaircl 1nn0 nn0addcld
+      fvex fvmptd3 prsyncdecval nc2ndpair eqtrd prsynunpval rgen3 fveq1 ralbidv
+      a1i eqeq1d rspcev mp2an ) EIEJZFIFJZGJZUAKWCLKUBMZNUCMOGUDWBWBPMZUEMUFWEU
+      GUHUIUJUKUNZKZLKZHIHJZWDOGUDWINUCMZWJPMZUEMUFWKUGUHUIUJUKUNZKZLKZUNZULQAJ
+      ZCJZDJZUBMZUBMZNUCMZWOKZWROZDIRZCIRZAIRZXABJZKZWROZDIRZCIRZAIRZBULUOFHGEU
+      MXCACDIIIWPIQZWQIQZWRIQZUPZXBWQWRPMZLKZWRXPXBXAWFKZLKZWLKZLKZXRXPEXAWNYBI
+      WOUQWOURWAXAOZWMYALYCWHXTWLYCWGXSLYCWAXAWFYCUSSSSSXPWTNXPXMWSIQZUTZWTIQXP
+      XMYDXMXNXOVAXPXNXOUTZYDXPXNXOXMXNXOVBXMXNXOVCVDZWQWRVETVDZWPWSVETNIQXPVFV
+      QVGYBUQQXPYALVHVQVIXPYAXQLXPYAWSWLKZXQXPXTWSWLXPXTWPWSPMZLKZWSXPXSYJLXPYE
+      XSYJOYHFWSWPGVJTSXPYEYKWSOYHWPWSVKTVLSXPYFYIXQOYGHWQWRGVMTVLSVLXPYFXRWROY
+      GWQWRVKTVLVNXLXFBWOULXGWOOZXKXEAIYLXJXDCIYLXIXCDIYLXHXBWRXAXGWOVOVRVPVPVP
+      VSVT $.
+  $}
+
+  ${
+    $d i x $.
+    $d i x c $.
+    $( The test whether a number is a code ` ( ( t NPair a ) + 1 ) ` is
+       primitive recursive, see ~ prsyniscode .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyniscpr $p |- ( c e. NN0 |-> if ( c = ( ( ( NC1st ` ( ( x e. NN0 |->
+        inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i ) NPair (
+        NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` c ) )
+        NPair ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x )
+        ) | x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair
+        x ) } ) , RR , < ) ) ` c ) ) ) + 1 ) , 1 , 0 ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd cnpair co c1 cc0 cmpt cprimrec wcel wa a1i jca
+      wtru syl caddc wceq cncpair cfzo crab csn cun cinf primrecmptid prsyncdec
+      primrecmptco primrecmpt1st primrecmpt2nd prsynmptnpair primrecmptsuc 1nn0
+      cr clt cif primrecmptconst 0nn0 primrecmptifeq mptru ) CDCEZVDADAEZBEZFGV
+      FHGIJKUAJUBBLVEVEUCJZUDJUEVGUFUGUQURUHMZGZFGZVIHGZIJZKUAJZUBKLUSMNOZSCDVD
+      MNOZCDVMMNOZPZCDKMNOZCDLMNOZPZPVNSVQVTSVOVPVOSCUIQZSCDVLMNOZVPSCDVJMNOZCD
+      VKMNOZPWBSWCWDSCDVIMNOZWCSVOVHNOZPWESVOWFWAWFSABUJQRCVDVHUKTZCVIULTSWEWDW
+      GCVIUMTRCVJVKUNTCVLUOTRSVRVSSKDOZVRWHSUPQCKUTTSLDOZVSWISVAQCLUTTRRCVDVMKL
+      VBTVC $.
+  $}
+
+  ${
+    $d a b c i t x y X $.
+    $d i x $.
+    $d i x X $.
+    $d i x a $.
+    $d i x c $.
+    $d i x t $.
+    $( The test ~ prsyniscpr is the characteristic function of the set of
+       codes, the range of ` ( ( t NPair a ) + 1 ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsyniscode $p |- ( X e. NN0 -> ( ( c e. NN0 |-> if ( c = ( ( ( NC1st `
+        ( ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( (
+        NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR
+        , < ) ) ` c ) ) NPair ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^
+        ( x NCPair x ) ) | x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) }
+        u. { ( x NCPair x ) } ) , RR , < ) ) ` c ) ) ) + 1 ) , 1 , 0 ) ) ` X )
+        = if ( X e. ran ( t e. NN0 , a e. NN0 |-> ( ( t NPair a ) + 1 ) ) , 1 ,
+        0 ) ) $=
+      ( cn0 wcel cnc1st cfv cnc2nd cnpair co caddc wceq cc0 fveq2d oveq1d syl
+      c1 cv cncpair cfzo crab csn cun cr clt cinf cmpt cif cmpo crn cvv eqid id
+      oveq12d eqeq12d ifbid 1ex c0ex ifex a1i fvmptd3 wa w3a cprimrec prsyncdec
+      wrex adantr jca primrecfvcl nc1stcl nc2ndcl 3jca eqeq2d oveq2d rspc2ev ex
+      simpr simpld simprd prsyncdecval nc1stpair eqtrd eqtr4d rexlimdvva impbid
+      nc2ndpair wb ovex elrnmpo bitr4d ) DGHZDFGFUAZWOAGAUAZCUAZIJWQKJLMTNMOCPW
+      PWPUBMZUCMUDWRUEUFUGUHUIUJZJZIJZWTKJZLMZTNMZOZTPUKZUJZJDDWSJZIJZXHKJZLMZT
+      NMZOZTPUKZDBEGGBUAZEUAZLMZTNMZULZUMHZTPUKWNFDXFXNGXGUNXGUOWODOZXEXMTPYAWO
+      DXDXLYAUPZYAXCXKTNYAXAXIXBXJLYAWTXHIYAWODWSYBQZQYAWTXHKYCQUQRURUSWNUPZXNU
+      NHWNXMTPUTVAVBVCVDWNXMXTTPWNXMDXROZEGVIBGVIZXTWNXMYFWNXMYFWNXMVEZXIGHZXJG
+      HZXMVFYFYGYHYIXMYGXHGHZYHYGWSVGHZWNVEYJYGYKWNYKYGACVHVCWNWNXMYDVJVKWSDVLS
+      ZXHVMSYGYJYIYLXHVNSWNXMVTVOYEXMDXIXPLMZTNMZOBEXIXJGGXOXIOZXRYNDYOXQYMTNYO
+      XOXIXPLYOUPRRVPXPXJOZYNXLDYPYMXKTNYPXPXJXILYPUPVQRVPVRSVSWNYEXMBEGGWNXOGH
+      ZXPGHZVEZVEZYEXMYTYEVEZDXRXLYTYEVTZUUAXLXRWSJZIJZUUCKJZLMZTNMXRUUAXKUUFTN
+      UUAXIUUDXJUUELUUAXHUUCIUUADXRWSUUBQZQUUAXHUUCKUUGQUQRUUAUUFXQTNUUAUUDXOUU
+      EXPLUUAUUDXOXPUBMZIJZXOUUAUUCUUHIUUAYSUUCUUHOUUAYQYRYTYQYEYTYQYRWNYSVTZWA
+      VJYTYRYEYTYQYRUUJWBVJVKZAXPXOCWCSZQUUAYSUUIXOOUUKXOXPWDSWEUUAUUEUUHKJZXPU
+      UAUUCUUHKUULQUUAYSUUMXPOUUKXOXPWISWEUQRWEWFVSWGWHXTYFWJWNBEGGXRDXSXSUOXQT
+      NWKWLVCWMUSWE $.
+  $}
+
+  ${
+    $d i x y $.
+    $d i x y c $.
+    $( The test whether a number is a code ` ( ( t NPair ( a NPair b ) ) + 1
+       ) ` whose argument is a pair is primitive recursive, see ~ prsynispcode
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynisppr $p |- ( c e. NN0 |-> if ( c = ( ( ( NC1st ` ( ( x e. NN0 |->
+        inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i ) NPair (
+        NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` c ) )
+        NPair ( ( NC1st ` ( ( y e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( ( y + 1 )
+        NCPair ( y + 1 ) ) ) | y = ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) } u. {
+        ( ( y + 1 ) NCPair ( y + 1 ) ) } ) , RR , < ) ) ` ( NC2nd ` ( ( x e.
+        NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st ` i )
+        NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) ) ` c
+        ) ) ) ) NPair ( NC2nd ` ( ( y e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( ( y +
+        1 ) NCPair ( y + 1 ) ) ) | y = ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) }
+        u. { ( ( y + 1 ) NCPair ( y + 1 ) ) } ) , RR , < ) ) ` ( NC2nd ` ( ( x
+        e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( ( NC1st `
+        i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR , < ) )
+        ` c ) ) ) ) ) ) + 1 ) , 1 , 0 ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd co c1 cc0 cmpt cprimrec wcel wtru a1i jca syl
+      wa cnpair caddc wceq cncpair cfzo crab csn cun clt primrecmptid prsyncdec
+      cinf primrecmptco primrecmpt1st primrecmpt2nd prsynmptnpair primrecmptsuc
+      cr cif prsynunp 1nn0 primrecmptconst 0nn0 primrecmptifeq mptru ) DEDFZVFA
+      EAFZCFZGHVHIHUAJZKUBJUCCLVGVGUDJZUEJUFVJUGUHURUIULMZHZGHZVLIHZBEBFZVIUCCL
+      VOKUBJZVPUDJZUEJUFVQUGUHURUIULMZHZGHZVSIHZUAJZUAJZKUBJZUCKLUSMNOZPDEVFMNO
+      ZDEWDMNOZTZDEKMNOZDELMNOZTZTWEPWHWKPWFWGWFPDUJQZPDEWCMNOZWGPDEVMMNOZDEWBM
+      NOZTWMPWNWOPDEVLMNOZWNPWFVKNOZTWPPWFWQWLWQPACUKQRDVFVKUMSZDVLUNSPDEVTMNOZ
+      DEWAMNOZTWOPWSWTPDEVSMNOZWSPDEVNMNOZVRNOZTXAPXBXCPWPXBWRDVLUOSXCPBCUTQRDV
+      NVRUMSZDVSUNSPXAWTXDDVSUOSRDVTWAUPSRDVMWBUPSDWCUQSRPWIWJPKEOZWIXEPVAQDKVB
+      SPLEOZWJXFPVCQDLVBSRRDVFWDKLVDSVE $.
+  $}
+
+  ${
+    $d a b c i t x y X $.
+    $d i x y $.
+    $d i x y X $.
+    $d i x y a $.
+    $d i x y b $.
+    $d i x y c $.
+    $d i x y t $.
+    $( The test ~ prsynisppr is the characteristic function of the set of
+       codes whose argument is a pair.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynispcode $p |- ( X e. NN0 -> ( ( c e. NN0 |-> if ( c = ( ( ( NC1st
+        ` ( ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x = ( ( (
+        NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) } ) , RR
+        , < ) ) ` c ) ) NPair ( ( NC1st ` ( ( y e. NN0 |-> inf ( ( { i e. ( 0
+        ..^ ( ( y + 1 ) NCPair ( y + 1 ) ) ) | y = ( ( NC1st ` i ) NPair (
+        NC2nd ` i ) ) } u. { ( ( y + 1 ) NCPair ( y + 1 ) ) } ) , RR , < ) ) `
+        ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) | x
+        = ( ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x ) }
+        ) , RR , < ) ) ` c ) ) ) ) NPair ( NC2nd ` ( ( y e. NN0 |-> inf ( ( { i
+        e. ( 0 ..^ ( ( y + 1 ) NCPair ( y + 1 ) ) ) | y = ( ( NC1st ` i ) NPair
+        ( NC2nd ` i ) ) } u. { ( ( y + 1 ) NCPair ( y + 1 ) ) } ) , RR , < ) )
+        ` ( NC2nd ` ( ( x e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( x NCPair x ) ) |
+        x = ( ( ( NC1st ` i ) NPair ( NC2nd ` i ) ) + 1 ) } u. { ( x NCPair x )
+        } ) , RR , < ) ) ` c ) ) ) ) ) ) + 1 ) , 1 , 0 ) ) ` X ) = if ( E. t e.
+        NN0 E. a e. NN0 E. b e. NN0 X = ( ( t NPair ( a NPair b ) ) + 1 ) , 1 ,
+        0 ) ) $=
+      ( cn0 wcel cnc1st cfv cnc2nd cnpair co c1 caddc wceq fveq2d syl cfzo crab
+      cv cc0 cncpair csn cun cr clt cinf cmpt cif wrex cvv eqid oveq12d eqeq12d
+      id oveq1d ifbid 1ex c0ex a1i fvmptd3 wa w3a cprimrec prsyncdec adantr jca
+      ifex primrecfvcl nc1stcl prsynunp nc2ndcl 3jca simpr eqeq2d oveq2d simp1d
+      rspc3ev ex simp2d simp3d npaircl prsyncdecval nc1stpair eqtrd prsynunpval
+      nc2ndpair eqtr4d rexlimdvvva impbid ) EIJZEHIHUCZWOAIAUCZDUCZKLWQMLNOZPQO
+      RDUDWPWPUEOZUAOUBWSUFUGUHUIUJUKZLZKLZXAMLZBIBUCZWRRDUDXDPQOZXEUEOZUAOUBXF
+      UFUGUHUIUJUKZLZKLZXHMLZNOZNOZPQOZRZPUDULZUKZLEEWTLZKLZXQMLZXGLZKLZXTMLZNO
+      ZNOZPQOZRZPUDULZECUCZFUCZGUCZNOZNOZPQOZRZGIUMFIUMCIUMZPUDULWNHEXOYGIXPUNX
+      PUOWOERZXNYFPUDYPWOEXMYEYPURZYPXLYDPQYPXBXRXKYCNYPXAXQKYPWOEWTYQSZSYPXIYA
+      XJYBNYPXHXTKYPXCXSXGYPXAXQMYRSSZSYPXHXTMYSSUPUPUSUQUTWNURZYGUNJWNYFPUDVAV
+      BVKVCVDWNYFYOPUDWNYFYOWNYFYOWNYFVEZXRIJZYAIJZYBIJZVFZYFVEYOUUAUUEYFUUAUUB
+      UUCUUDUUAXQIJZUUBUUAWTVGJZWNVEUUFUUAUUGWNUUGUUAADVHVCWNWNYFYTVIVJWTEVLTZX
+      QVMTUUAXTIJZUUCUUAXGVGJZXSIJZVEUUIUUAUUJUUKUUJUUABDVNVCUUAUUFUUKUUHXQVOTV
+      JXGXSVLTZXTVMTUUAUUIUUDUULXTVOTVPWNYFVQVJYNYFEXRYKNOZPQOZREXRYAYJNOZNOZPQ
+      OZRCFGXRYAYBIIIYHXRRZYMUUNEUURYLUUMPQUURYHXRYKNUURURUSUSVRYIYARZUUNUUQEUU
+      SUUMUUPPQUUSYKUUOXRNUUSYIYAYJNUUSURUSVSUSVRYJYBRZUUQYEEUUTUUPYDPQUUTUUOYC
+      XRNUUTYJYBYANUUTURVSVSUSVRWATWBWNYNYFCFGIIIWNYHIJZYIIJZYJIJZVFZVEZYNYFUVE
+      YNVEZEYMYEUVEYNVQZUVFYEYMWTLZKLZUVHMLZXGLZKLZUVKMLZNOZNOZPQOYMUVFYDUVOPQU
+      VFXRUVIYCUVNNUVFXQUVHKUVFEYMWTUVGSZSUVFYAUVLYBUVMNUVFXTUVKKUVFXSUVJXGUVFX
+      QUVHMUVPSSZSUVFXTUVKMUVQSUPUPUSUVFUVOYLPQUVFUVIYHUVNYKNUVFUVIYHYKUEOZKLZY
+      HUVFUVHUVRKUVFUVAYKIJZVEZUVHUVRRUVFUVAUVTUVEUVAYNUVEUVAUVBUVCWNUVDVQZVTVI
+      UVFUVBUVCVEZUVTUVFUVBUVCUVEUVBYNUVEUVAUVBUVCUWBWCVIUVEUVCYNUVEUVAUVBUVCUW
+      BWDVIVJZYIYJWETVJZAYKYHDWFTZSUVFUWAUVSYHRUWEYHYKWGTWHUVFUVLYIUVMYJNUVFUVL
+      YIYJUEOZKLZYIUVFUVKUWGKUVFUVKYKXGLZUWGUVFUVJYKXGUVFUVJUVRMLZYKUVFUVHUVRMU
+      WFSUVFUWAUWJYKRUWEYHYKWJTWHSUVFUWCUWIUWGRUWDBYIYJDWITWHZSUVFUWCUWHYIRUWDY
+      IYJWGTWHUVFUVMUWGMLZYJUVFUVKUWGMUWKSUVFUWCUWLYJRUWDYIYJWJTWHUPUPUSWHWKWBW
+      LWMUTWH $.
+  $}
+
+  ${
+    $( The product of two characteristic values is the characteristic value
+       of the conjunction.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynif01mul $p |- ( if ( ph , 1 , 0 ) x. if ( ps , 1 , 0 ) ) = if ( (
+        ph /\ ps ) , 1 , 0 ) $=
+      ( c1 cc0 cif cmul co wa wceq iftrue oveq1d cc wcel ax-1cn 0cn ifcli ax-mp
+      mullid a1i eqtrd ibar ifbid wn iffalse mul02 id intnanrd iffalsed pm2.61i
+      eqtr4d ) AACDEZBCDEZFGZABHZCDEZIAUMULUOAUMCULFGZULAUKCULFACDJKUPULIZAULLM
+      ZUQBCDLNOPZULRQSTABUNCDABUAUBTAUCZUMDUOUTUMDULFGZDUTUKDULFACDUDKVADIZUTUR
+      VBUSULUEQSTUTUNCDUTABUTUFUGUHUJUI $.
+  $}
+
+  ${
+    prsynstf.f $e |- F = ( c e. NN0 |-> if ( ( NC2nd ` c ) e. ( STerm ` ( NC1st
+      ` c ) ) , 1 , 0 ) ) $.
+    $( Lemma for ~ prsynstermpr :  the semiterm test maps ` NN0 ` to ` NN0 `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynstf $p |- F : NN0 --> NN0 $=
+      ( cv cnc2nd cfv cnc1st csterm wcel c1 cc0 cif cn0 wral wf 1nn0 0nn0 ifcld
+      a1i rgen fmpt mpbi ) BDZEFUCGFHFIZJKLZMIZBMNMMAOUFBMUCMIZUDJKMJMIUGPSKMIU
+      GQSRTBMMUEACUAUB $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    prsynstval.f $e |- F = ( c e. NN0 |-> if ( ( NC2nd ` c ) e. ( STerm ` (
+      NC1st ` c ) ) , 1 , 0 ) ) $.
+    $( Lemma for ~ prsynstermpr :  the value of the semiterm test at a pair.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynstval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( F ` ( A NCPair B ) ) =
+        if ( B e. ( STerm ` A ) , 1 , 0 ) ) $=
+      ( cn0 wcel wa cncpair cfv cnc2nd cnc1st csterm cc0 cif cvv fveq2d eleq12d
+      c1 ifbid co cv wceq id ncpaircl 1ex c0ex ifex fvmptd3 nc2ndpair nc1stpair
+      a1i eqtrd ) AFGBFGHZABIUAZCJUOKJZUOLJZMJZGZSNOZBAMJZGZSNOUNDUODUBZKJZVCLJ
+      ZMJZGZSNOUTFCPEVCUOUCZVGUSSNVHVDUPVFURVHVCUOKVHUDZQVHVEUQMVHVCUOLVIQQRTAB
+      UEUTPGUNUSSNUFUGUHULUIUNUSVBSNUNUPBURVAABUJUNUQAMABUKQRTUM $.
+  $}
+
+  ${
+    $d a b n p u v F $.
+    $d a b c n p u v $.
+    $d i x y $.
+    $d i x y F $.
+    $d i x y a $.
+    $d i x y b $.
+    $d i x y c $.
+    $d i x y n $.
+    $d i x y p $.
+    $d i x y u $.
+    $d i x y v $.
+    prsynstcov.f $e |- F = ( c e. NN0 |-> if ( ( NC2nd ` c ) e. ( STerm ` (
+      NC1st ` c ) ) , 1 , 0 ) ) $.
+    $( Lemma for ~ prsynstermpr :  the semiterm test is primitive recursive,
+       by course-of-values recursion ~ primreccov2 with the bound fixed.  A
+       number of the shape of a sum or product of the decoded parts calls the
+       test at those parts, which are smaller; by ~ sterminv every other number
+       is not a term.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynstcov $p |- F e. PrimRec $=
+      ( vp cn0 cprimrec wcel cfv cnc2nd co c1 wceq cc0 clt wa syl fveq2d adantr
+      cmpt jca vv vu vx vi vy vn va vb wf prsynstf cv cnc1st caddc cncpair cfzo
+      cnpair crab csn cun cr cinf cbvar wbr cfvar czeron conen cpln cmin cncnth
+      cif cmul cmun cvv cmpo cres cseq primrecmptid primrecmpt1st primrecmpt2nd
+      cid a1i prsyncdec primrecmptco prsynbvarpr primrecmptconst primrecmptiflt
+      id 1nn0 0nn0 primrecmptpair primreccovlook primrecmptifeq simpl nc1stpair
+      prsynfvarpr eqtrd eqeq12d breq12d ifbid eqidd oveq12d nc2ndpair ifbieq12d
+      eqeq1d csterm simpr eleq1d wb nc1stcl nc2ndcl primrecfvcl bitrd eqcomd wn
+      mpbird iftrued w3a ncpaircl 3jca breqtrrd wi ncpairlt2 breqtrd prsynstval
+      mpd covlookf eqtr4d wrex wo simprd prsyncdecval ex rexlimdva ioran sylibr
+      mtod c4 stermelnn0 c5 ifeqda tczeronn0 tconenn0 prsynmptpln primrecmptmul
+      prsynunp prsynmptmun simprr simprl covhistcl oveq1d eleq12d 1ex c0ex ifex
+      stermbvar stermfvar stermzero stermone tcplngt1 ncpair1st2nd prsynif01mul
+      fvmptd3 tcplngt2 stermpln tcmungt1 tcmungt2 stermmun w3o tcbvarval simpld
+      tcfvarval tcplnval npaircl prsynunpval tcmunval orim12d rexlimdvva 3ioran
+      4nn0 5nn0 sterminv iffalsed primreccov2 ax-mp ) EEAUIZAFGABCUJUWEUAUBDUKZ
+      ULHZIHZUWHUCEUCUKZUDUKZULHUWJIHUPJZKUMJLUDMUWIUWIUNJZUOJUQUWLURUSUTNVASZH
+      ZIHZVBHZLZUWOUWGULHZNVCZKMVJZUWHUWOVDHZLZKUWHVELZKUWHVFLZKUWHUWOUEEUEUKZU
+      WKLUDMUXEKUMJZUXFUNJZUOJUQUXGURUSUTNVASZHZULHZUXIIHZVGJZLZUWRUXJUNJZUWGNV
+      CZUWFIHZUWGKVHJZUXNVHJZVIJZMVJZUWRUXKUNJZUWGNVCZUXPUXQUYAVHJZVIJZMVJZVKJZ
+      UWHUXJUXKVLJZLZUYFMVJZVJZVJZVJZVJZVJZUFUKZIHZUYPUWMHZIHZVBHZLZUYRUYOULHZN
+      VCZKMVJZUYPUYRVDHZLZKUYPVELZKUYPVFLZKUYPUYRUXHHZULHZVUHIHZVGJZLZVUAVUIUNJ
+      ZUYONVCZUYOUBUAVMVMUAUKKVHJAHUBUKUNJVNVTEVOMVPHZUYOKVHJZVUMVHJZVIJZMVJZVU
+      AVUJUNJZUYONVCZVUOVUPVUTVHJZVIJZMVJZVKJZUYPVUIVUJVLJZLZVVEMVJZVJZVJZVJZVJ
+      ZVJZUFADUWEWGUWEDEUWHSFGZDEUWPSFGZOZDEUWTSFGZDEUYMSFGZOZODEUYNSFGUWEVVPVV
+      SUWEVVNVVOUWEDEUWGSFGZVVNUWEDEUWFSFGZVVTVWAUWEDVQWADUWFVRPZDUWGVSPZUWEDEU
+      WOSFGZVBFGZOVVOUWEVWDVWEUWEDEUWNSFGZVWDUWEVVNUWMFGZOVWFUWEVVNVWGVWCVWGUWE
+      UCUDWBZWATDUWHUWMWCPDUWNVSPZVWEUWEWDWATDUWOVBWCPTUWEVVQVVRUWEVWDDEUWRSFGZ
+      OZDEKSFGZDEMSFGZOZOVVQUWEVWKVWNUWEVWDVWJVWIUWEVVTVWJVWBDUWGVRPZTUWEVWLVWM
+      UWEKEGZVWLVWPUWEWHWADKWEPZUWEMEGZVWMVWRUWEWIWADMWEPZTTDUWOUWRKMWFPUWEVVND
+      EUXASFGZOZVWLDEUYLSFGZOZOVVRUWEVXAVXCUWEVVNVWTVWCUWEVWDVDFGZOVWTUWEVWDVXD
+      VWIVXDUWEWOWATDUWOVDWCPTUWEVWLVXBVWQUWEVVNDEVESFGZOZVWLDEUYKSFGZOZOVXBUWE
+      VXFVXHUWEVVNVXEVWCUWEVEEGZVXEVXIUWEUUAWADVEWEPTUWEVWLVXGVWQUWEVVNDEVFSFGZ
+      OZVWLDEUYJSFGZOZOVXGUWEVXKVXMUWEVVNVXJVWCUWEVFEGZVXJVXNUWEUUBWADVFWEPTUWE
+      VWLVXLVWQUWEVVNDEUXLSFGZOZDEUYFSFGZDEUYISFGZOZOVXLUWEVXPVXSUWEVVNVXOVWCUW
+      EDEUXJSFGZDEUXKSFGZOZVXOUWEVXTVYAUWEDEUXISFGZVXTUWEVWDUXHFGZOVYCUWEVWDVYD
+      VWIVYDUWEUEUDUUEZWATDUWOUXHWCPZDUXIVRPZUWEVYCVYAVYFDUXIVSPZTZDUXJUXKUUCPT
+      UWEVXQVXRUWEDEUXTSFGZDEUYESFGZOVXQUWEVYJVYKUWEDEUXNSFGZVYJUWEVWJVXTOVYLUW
+      EVWJVXTVWOVYGTDUWRUXJWJPUXNDWKPUWEDEUYASFGZVYKUWEVWJVYAOVYMUWEVWJVYAVWOVY
+      HTDUWRUXKWJPUYADWKPTDUXTUYEUUDPZUWEVVNDEUYGSFGZOZVXQVWMOZOVXRUWEVYPVYQUWE
+      VVNVYOVWCUWEVYBVYOVYIDUXJUXKUUFPTUWEVXQVWMVYNVWSTTDUWHUYGUYFMWLPTTDUWHUXL
+      UYFUYIWLPTTDUWHVFKUYJWLPTTDUWHVEKUYKWLPTTDUWHUXAKUYLWLPTTDUWHUWPUWTUYMWLP
+      UWFUYOVUOUNJZLZUWEUYOEGZOZOZUWQUYTUWTUYMVUCVVLWUBUWHUYPUWPUYSWUBUWGUYOIWU
+      BUWGVYRULHZUYOWUBUWFVYRULVYSWUAWMZQWUBVYTVUOEGZOZWUCUYOLWUBVYTWUEVYSUWEVY
+      TUUGZWUBWUAWUEWUBUWEVYTVYSUWEVYTUUHWUGTUAUBAUYOUUIPTZUYOVUOWNPWPZQZWUBUWO
+      UYRVBWUBUWNUYQIWUBUWHUYPUWMWUJQQZQWQWUBUWSVUBKMWUBUWOUYRUWRVUANWUKWUBUWGU
+      YOULWUIQZWRWSWUBUXBVUEKUYLKVVKWUBUWHUYPUXAVUDWUJWUBUWOUYRVDWUKQWQWUBKWTZW
+      UBUXCVUFKUYKKVVJWUBUWHUYPVEWUJXDWUMWUBUXDVUGKUYJKVVIWUBUWHUYPVFWUJXDWUMWU
+      BUXMVULUYFUYIVVEVVHWUBUWHUYPUXLVUKWUJWUBUXJVUIUXKVUJVGWUBUXIVUHULWUBUWOUY
+      RUXHWUKQZQZWUBUXIVUHIWUNQZXAWQWUBUXTVUSUYEVVDVKWUBUXOVUNUXSMVURMWUBUXNVUM
+      UWGUYONWUBUWRVUAUXJVUIUNWULWUOXAZWUIWRWUBUXPVUOUXRVUQVIWUBUXPVYRIHZVUOWUB
+      UWFVYRIWUDQWUBWUFWURVUOLWUHUYOVUOXBPWPZWUBUXQVUPUXNVUMVHWUBUWGUYOKVHWUIUU
+      JZWUQXAXAWUBMWTZXCWUBUYBVVAUYDMVVCMWUBUYAVUTUWGUYONWUBUWRVUAUXKVUJUNWULWU
+      PXAZWUIWRWUBUXPVUOUYCVVBVIWUSWUBUXQVUPUYAVUTVHWUTWVBXAXAWVAXCXAZWUBUYHVVG
+      UYFMVVEMWUBUWHUYPUYGVVFWUJWUBUXJVUIUXKVUJVLWUOWUPXAWQWVCWVAXCXCXCXCXCXCWU
+      AUYOAHUYPVUAXEHZGZKMVJZVVMWUABUYOBUKZIHZWVGULHZXEHZGZKMVJWVFEAVMCWVGUYOLZ
+      WVKWVEKMWVLWVHUYPWVJWVDWVLWVGUYOIWVLWGZQWVLWVIVUAXEWVLWVGUYOULWVMQQUUKWSU
+      WEVYTXFZWVFVMGWUAWVEKMUULUUMUUNWAUVBWUAVVMWVFWUAUYTVUCVVLWVFWUAUYTOZWVFVU
+      CWVOWVEVUBKMWVOWVEUYSWVDGZVUBWVOUYPUYSWVDWUAUYTXFXGWVOVUAEGZUYREGZOZWVPVU
+      BXHWVOWVQWVRWVOVYTWVQWUAVYTUYTWVNRZUYOXIZPWVOUYQEGZWVRWVOVWGUYPEGZOZWWBWV
+      OVWGWWCVWGWVOVWHWAWVOVYTWWCWVTUYOXJZPTUWMUYPXKZPUYQXJZPTUYRVUAUUOPXLWSXMW
+      UAUYTXNZOZVUEKVVKWVFWWIVUEOZWVFKWWJWVEKMWWJWVEVUDWVDGZWWJWVSWWKWWJWVQWVRW
+      WJVYTWVQWWIVYTVUEWUAVYTWWHWVNRZRZWWAPWWJWWBWVRWWJWWDWWBWWJVWGWWCVWGWWJVWH
+      WAWWJVYTWWCWWMWWEPTWWFPWWGPTUYRVUAUUPPWWJUYPVUDWVDWWIVUEXFXGXOXPXMWWIVUEX
+      NZOZVUFKVVJWVFWWOVUFOZWVFKWWPWVEKMWWPWVEVEWVDGZWWPWVQWWQWWPVYTWVQWWOVYTVU
+      FWWIVYTWWNWWLRZRWWAPVUAUUQPWWPUYPVEWVDWWOVUFXFXGXOXPXMWWOVUFXNZOZVUGKVVIW
+      VFWWTVUGOZWVFKWXAWVEKMWXAWVEVFWVDGZWXAWVQWXBWXAVYTWVQWWTVYTVUGWWOVYTWWSWW
+      RRZRWWAPVUAUURPWXAUYPVFWVDWWTVUGXFXGXOXPXMWWTVUGXNZOZVULVVEVVHWVFWXEVULOZ
+      VVEVUIWVDGZVUJWVDGZOZKMVJZWVFWXFVVEWXGKMVJZWXHKMVJZVKJZWXJWXFVUSWXKVVDWXL
+      VKWXFVUSVUMAHZWXKWXFUWEVYTVUMEGZXQZVUNOZVUSWXNLZWXFWXPVUNWXFUWEVYTWXOWXEU
+      WEVULWWTUWEWXDWWOUWEWWSWWIUWEWWNWUAUWEWWHUWEVYTWMRRRRZRZWXEVYTVULWWTVYTWX
+      DWXCRZRZWXFWVQVUIEGZOZWXOWXFWVQWYCWXFVYTWVQWYBWWAPZWXFVUHEGZWYCWXFVYDWVRO
+      ZWYFWXFVYDWVRVYDWXFVYEWAWXFWWBWVRWXFWWDWWBWXFVWGWWCVWGWXFVWHWAWXFVYTWWCWY
+      BWWEPZTWWFPWWGPTUXHUYRXKZPZVUHXIZPZTZVUAVUIXRZPXSWXFVUMVUAUYPUNJZUYONWXFV
+      UIUYPNVCZVUMWYONVCZWXFVUIVUKUYPNWXFWYCVUJEGZOZVUIVUKNVCWXFWYCWYRWYLWXFWYF
+      WYRWYJVUHXJZPZTZVUIVUJUUSPWXEVULXFZXTWXFWVQWYCWWCXQZWYPWYQYAZWXFWVQWYCWWC
+      WYEWYLWYHXSVUAVUIUYPYBZPYEWXFVYTWYOUYOLZWYBUYOUUTZPZYCTUAUBAVUMUYOYFZPWXF
+      WYDWXNWXKLZWYMVUAVUIABCYDZPWPWXFVVDVUTAHZWXLWXFUWEVYTVUTEGZXQZVVAOZVVDXUM
+      LZWXFXUOVVAWXFUWEVYTXUNWXTWYBWXFWVQWYROZXUNWXFWVQWYRWYEXUATZVUAVUJXRZPXSW
+      XFVUTWYOUYONWXFVUJUYPNVCZVUTWYONVCZWXFVUJVUKUYPNWXFWYSVUJVUKNVCXUBVUIVUJU
+      VCPXUCXTWXFWVQWYRWWCXQZXVAXVBYAZWXFWVQWYRWWCWYEXUAWYHXSVUAVUJUYPYBZPYEXUI
+      YCTUAUBAVUTUYOYFZPWXFXURXUMWXLLZXUSVUAVUJABCYDZPWPXAWXMWXJLZWXFWXGWXHUVAZ
+      WAWPWXFWVEWXIKMWXFWVEVUKWVDGZWXIWXFUYPVUKWVDXUCXGWXFWVQWYCWYRXQZXVKWXIXHW
+      XFWVQWYCWYRWYEWYLXUAXSVUIVUJVUAUVDPXLWSYGWXEVULXNZOZVVGVVEMWVFXVNVVGOZVVE
+      WXJWVFXVOVVEWXMWXJXVOVUSWXKVVDWXLVKXVOVUSWXNWXKXVOWXQWXRXVOWXPVUNXVOUWEVY
+      TWXOXVNUWEVVGWXEUWEXVMWXSRRZXVNVYTVVGWXEVYTXVMWYARZRZXVOWYDWXOXVOWVQWYCXV
+      OVYTWVQXVRWWAPZXVOWYFWYCXVOWYGWYFXVOVYDWVRVYDXVOVYEWAXVOWWBWVRXVOWWDWWBXV
+      OVWGWWCVWGXVOVWHWAXVOVYTWWCXVRWWEPZTWWFPWWGPTWYIPZWYKPZTZWYNPXSXVOVUMWYOU
+      YONXVOWYPWYQXVOVUIVVFUYPNXVOWYSVUIVVFNVCXVOWYCWYRXWBXVOWYFWYRXWAWYTPZTZVU
+      IVUJUVEPXVNVVGXFZXTXVOXUDXUEXVOWVQWYCWWCXVSXWBXVTXSXUFPYEXVOVYTXUGXVRXUHP
+      ZYCTXUJPXVOWYDXUKXWCXULPWPXVOVVDXUMWXLXVOXUPXUQXVOXUOVVAXVOUWEVYTXUNXVPXV
+      RXVOXURXUNXVOWVQWYRXVSXWDTZXUTPXSXVOVUTWYOUYONXVOXVAXVBXVOVUJVVFUYPNXVOWY
+      SVUJVVFNVCXWEVUIVUJUVFPXWFXTXVOXVCXVDXVOWVQWYRWWCXVSXWDXVTXSXVEPYEXWGYCTX
+      VFPXVOXURXVGXWHXVHPWPXAXVIXVOXVJWAWPXVOWVEWXIKMXVOWVEVVFWVDGZWXIXVOUYPVVF
+      WVDXWFXGXVOXVLXWIWXIXHXVOWVQWYCWYRXVSXWBXWDXSVUIVUJVUAUVGPXLWSYGXVNVVGXNZ
+      OZWVFMXWKWVEKMXWKWVEUGUKZVUANVCZUYPXWLVBHZLZOZUGEYHZUYPXWLVDHZLZUGEYHZYIZ
+      VUFVUGYIZUYPXWLUHUKZVGJZLZUYPXWLXXCVLJZLZYIZUHWVDYHUGWVDYHZUVHZXWKXXAXNZX
+      XBXNZXXIXNZXQXXJXNXWKXXKXXLXXMXWKXWQXNZXWTXNZOXXKXWKXXNXXOXWKXWQUYTXVNWWH
+      XWJWXEWWHXVMWWTWWHWXDWWOWWHWWSWWIWWHWWNWUAWWHXFRRRRRXWKXWPUYTUGEXWKXWLEGZ
+      OZXWPUYTXXQXWPOZUYPXWNUYSXXRXWMXWOXXQXWPXFYJZXXRUYSXWNUWMHZIHZVBHXWNXXRUY
+      RXYAVBXXRUYQXXTIXXRUYPXWNUWMXXSQQQXXRXYAXWLVBXXRXYAMXWLUNJZIHZXWLXXRXXTXY
+      BIXXRXXTMXWLUPJKUMJZUWMHZXYBXXRXWNXYDUWMXXRXXPXWNXYDLXXQXXPXWPXWKXXPXFZRZ
+      XWLUVIPQXXRVWRXXPOZXYEXYBLXXRVWRXXPVWRXXRWIWAXYGTZUCXWLMUDYKPWPQXXRXYHXYC
+      XWLLXYIMXWLXBPWPQWPYGYLYMYPXWKXWTVUEXVNWWNXWJWXEWWNXVMWWTWWNWXDWWOWWNWWSW
+      WIWWNXFRRRRXWKXWSVUEUGEXXQXWSVUEXXQXWSOZUYPXWRVUDXXQXWSXFZXYJVUDXWRUWMHZI
+      HZVDHXWRXYJUYRXYMVDXYJUYQXYLIXYJUYPXWRUWMXYKQQQXYJXYMXWLVDXYJXYMKXWLUNJZI
+      HZXWLXYJXYLXYNIXYJXYLKXWLUPJKUMJZUWMHZXYNXYJXWRXYPUWMXYJXXPXWRXYPLXXQXXPX
+      WSXYFRZXWLUVKPQXYJVWPXXPOZXYQXYNLXYJVWPXXPVWPXYJWHWAXYRTZUCXWLKUDYKPWPQXY
+      JXYSXYOXWLLXYTKXWLXBPWPQWPYGYLYMYPTXWQXWTYNYOXWKWWSWXDOXXLXWKWWSWXDXVNWWS
+      XWJWXEWWSXVMWWTWWSWXDWWOWWSXFRRRXVNWXDXWJWXEWXDXVMWWTWXDXFRRTVUFVUGYNYOXW
+      KXXIVULVVGYIZXWKXVMXWJOYUAXNXWKXVMXWJXVNXVMXWJWXEXVMXFRXVNXWJXFTVULVVGYNY
+      OXWKXXHYUAUGUHWVDWVDXWKXWLWVDGZXXCWVDGZOZOZXXEVULXXGVVGYUEXXEVULYUEXXEOZU
+      YPXXDVUKYUEXXEXFZYUFVUKXXDUWMHZIHZUXHHZULHZYUJIHZVGJXXDYUFVUIYUKVUJYULVGY
+      UFVUHYUJULYUFUYRYUIUXHYUFUYQYUHIYUFUYPXXDUWMYUGQQQZQYUFVUHYUJIYUMQXAYUFYU
+      KXWLYULXXCVGYUFYUKXWLXXCUNJZULHZXWLYUFYUJYUNULYUFYUJXWLXXCUPJZUXHHZYUNYUF
+      YUIYUPUXHYUFYUIYQYUPUNJZIHZYUPYUFYUHYURIYUFYUHYQYUPUPJKUMJZUWMHZYURYUFXXD
+      YUTUWMYUFXXPXXCEGZOZXXDYUTLYUFXXPYVBYUEXXPXXEYUEYUBXXPYUEYUBYUCXWKYUDXFZU
+      VJXWLVUAYRPZRYUEYVBXXEYUEYUCYVBYUEYUBYUCYVDYJXXCVUAYRPZRTZXWLXXCUVLPQYUFY
+      QEGZYUPEGZOZYVAYURLYUFYVHYVIYVHYUFUVSWAYUFYVCYVIYVGXWLXXCUVMZPTZUCYUPYQUD
+      YKPWPQYUFYVJYUSYUPLYVLYQYUPXBPWPQYUFYVCYUQYUNLZYVGUEXWLXXCUDUVNZPWPZQYUFY
+      VCYUOXWLLZYVGXWLXXCWNZPWPYUFYULYUNIHZXXCYUFYUJYUNIYVOQYUFYVCYVRXXCLZYVGXW
+      LXXCXBZPWPXAWPYGYLYUEXXGVVGYUEXXGOZUYPXXFVVFYUEXXGXFZYWAVVFXXFUWMHZIHZUXH
+      HZULHZYWEIHZVLJXXFYWAVUIYWFVUJYWGVLYWAVUHYWEULYWAUYRYWDUXHYWAUYQYWCIYWAUY
+      PXXFUWMYWBQQQZQYWAVUHYWEIYWHQXAYWAYWFXWLYWGXXCVLYWAYWFYUOXWLYWAYWEYUNULYW
+      AYWEYUQYUNYWAYWDYUPUXHYWAYWDYSYUPUNJZIHZYUPYWAYWCYWIIYWAYWCYSYUPUPJKUMJZU
+      WMHZYWIYWAXXFYWKUWMYWAYVCXXFYWKLYWAXXPYVBYUEXXPXXGYVERYUEYVBXXGYVFRTZXWLX
+      XCUVOPQYWAYSEGZYVIOZYWLYWILYWAYWNYVIYWNYWAUVTWAYWAYVCYVIYWMYVKPTZUCYUPYSU
+      DYKPWPQYWAYWOYWJYUPLYWPYSYUPXBPWPQYWAYVCYVMYWMYVNPWPZQYWAYVCYVPYWMYVQPWPY
+      WAYWGYVRXXCYWAYWEYUNIYWQQYWAYVCYVSYWMYVTPWPXAWPYGYLUVPUVQYPXSXXAXXBXXIUVR
+      YOXWKWVEXXJXWKWVEOZWVQWVEOXXJYWRWVQWVEYWRVYTWVQXWKVYTWVEXVNVYTXWJXVQRRWWA
+      PXWKWVEXFTVUAUYPUGUHUWAPYLYPUWBXMYTYTYTYTYTYTXMWPUWCUWD $.
+  $}
+
+  ${
+    $d a b c n p u v $.
+    $( The semiterm test is primitive recursive:  the function that is ` 1 `
+       at the Cantor pair of ` n ` and ` t ` if ` t ` is the code of a term
+       with bound variables below ` n ` , and ` 0 ` otherwise.  Foundation
+       proves the analogous fact in
+       Foundation/FirstOrder/Syntax/Classical/PrimrecCoding.lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynstermpr $p |- ( c e. NN0 |-> if ( ( NC2nd ` c ) e. ( STerm ` (
+        NC1st ` c ) ) , 1 , 0 ) ) e. PrimRec $=
+      ( cn0 cv cnc2nd cfv cnc1st csterm wcel c1 cc0 cif cmpt eqid prsynstcov )
+      ABACZDEOFEGEHIJKLZAPMN $.
+  $}
+
+  ${
+    $d a b c f i n t x y $.
+    $( There is a primitive recursive function that decides, at the Cantor
+       pair of ` n ` and ` t ` , whether ` t ` is the code of a semiterm with
+       bound variables below ` n ` , namely ~ prsynstermpr .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsynstermex $p |- E. f e. PrimRec A. n e. NN0 A. t e. NN0 ( f ` ( n
+        NCPair t ) ) = if ( t e. ( STerm ` n ) , 1 , 0 ) $=
+      ( vc cn0 cv cnc2nd cfv cnc1st csterm wcel c1 cc0 cif cprimrec wceq fveq2d
+      wral cvv eleq12d cmpt cncpair co wrex prsynstermpr wa eqid ifbid ncpaircl
+      id 1ex c0ex ifex a1i fvmptd3 nc2ndpair nc1stpair eqtrd rgen2 fveq1 eqeq1d
+      ralbidv rspcev mp2an ) DEDFZGHZVEIHZJHZKZLMNZUAZOKCFZAFZUBUCZVKHZVMVLJHZK
+      ZLMNZPZAERZCERZVNBFZHZVRPZAERZCERZBOUDDUEVSCAEEVLEKVMEKUFZVOVNGHZVNIHZJHZ
+      KZLMNZVRWGDVNVJWLEVKSVKUGVEVNPZVIWKLMWMVFWHVHWJWMVEVNGWMUJZQWMVGWIJWMVEVN
+      IWNQQTUHVLVMUIWLSKWGWKLMUKULUMUNUOWGWKVQLMWGWHVMWJVPVLVMUPWGWIVLJVLVMUQQT
+      UHURUSWFWABVKOWBVKPZWEVTCEWOWDVSAEWOWCVOVRVNWBVKUTVAVBVBVCVD $.
+  $}
+
+  ${
+    $( A characteristic value is ` 1 ` exactly when the condition holds.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynif10 $p |- ( if ( ph , 1 , 0 ) = 1 <-> ph ) $=
+      ( c1 cc0 cif wceq wb iftrue id 2thd wne ax-1ne0 necomi a1i neneqd iffalse
+      wn eqeq1d mtbird 2falsed pm2.61i ) AABCDZBEZAFAUBAABCGAHIAPZUBAUCUBCBEUCC
+      BCBJUCBCKLMNUCUACBABCOQRUCHST $.
+  $}
+
+  ${
+    $( A semiterm with bound variables below ` N ` is a semiterm with bound
+       variables below any larger bound.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynstup $p |- ( ( A e. ( STerm ` N ) /\ M e. NN0 /\ N <_ M ) -> A e.
+        ( STerm ` M ) ) $=
+      ( csterm cfv wcel cn0 cle wbr w3a cuz wa wss simp1 stermdm simp3 cz nn0zd
+      syl jca wb simp2 eluz mpbird stermmono sseldd ) ACDEZFZBGFZCBHIZJZUGBDEZA
+      UKCGFZBCKEFZLUGULMUKUMUNUKUHUMUHUIUJNZACOSZUKUNUJUHUIUJPUKCQFZBQFZLUNUJUA
+      UKUQURUKCUPRUKBUHUIUJUBRTCBUCSUDTBCUESUOUF $.
+  $}
+
+  ${
+    $d a b t A $.
+    $d a b t N $.
+    $( Every semiterm is a semiterm with bound variables below its own code,
+       by structural induction with ~ stermind .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsynstself $p |- ( A e. ( STerm ` N ) -> A e. ( STerm ` A ) ) $=
+      ( vt va csterm cfv wcel cn0 wa clt wbr czeron syl jca wceq fveq2d eleq12d
+      conen id elrab vb cv crab cbvar wi wral cfvar cpln co cin w3a wss stermdm
+      simpr adantr tcbvarcl tcbvargt stermbvar mpbird sylibr ralrimiva tcfvarcl
+      cmun wb ex stermfvar tczeronn0 stermzero tconenn0 stermone simpld elinel1
+      a1i sylib simprd tcplncl cle tcplngt1 ltled prsynstup tcplngt2 stermplncl
+      nn0red tcmuncl tcmungt1 tcmungt2 stermmuncl ralrimivva stermind sseldd
+      3jca ) ABEFZGZAHGZAAEFZGZWMACUBZWQEFZGZCHUCZGWNWPIWMWLWTAWMBHGZDUBZBJKZXB
+      UDFZWTGZUEZDHUFZXBUGFZWTGZDHUFZIZLWTGZRWTGZIZXBUAUBZUHUIZWTGZXBXOVCUIZWTG
+      ZIZUAWTWLUJZUFDYAUFZUKZIWLWTULWMXAYCABUMWMXKXNYBWMXGXJWMXFDHWMXBHGZIZXCXE
+      YEXCIZXDHGZXDXDEFZGZIXEYFYGYIYFYDYGYEYDXCWMYDUNZUOZXBUPMZYFYIXBXDJKZYFYDY
+      MYKXBUQMYFYGYDIYIYMVDYFYGYDYLYKNXBXDURMUSNWSYICXDHWQXDOZWQXDWRYHYNSZYNWQX
+      DEYOPQTUTVEVAWMXIDHYEXHHGZXHXHEFZGZIXIYEYPYRYEYDYPYJXBVBMZYEYPYDIYRYEYPYD
+      YSYJNXBXHVFMNWSYRCXHHWQXHOZWQXHWRYQYTSZYTWQXHEUUAPQTUTVANWMXLXMWMLHGZLLEF
+      ZGZIXLWMUUBUUDUUBWMVGVMZWMUUBUUDUUELVHMNWSUUDCLHWQLOZWQLWRUUCUUFSZUUFWQLE
+      UUGPQTUTWMRHGZRREFZGZIXMWMUUHUUJUUHWMVIVMZWMUUHUUJUUKRVJMNWSUUJCRHWQROZWQ
+      RWRUUIUULSZUULWQREUUMPQTUTNWMXTDUAYAYAWMXBYAGZXOYAGZIZIZXQXSUUQXPHGZXPXPE
+      FZGZIXQUUQUURUUTUUQYDXOHGZIZUURUUQYDUVAUUQYDXBXBEFZGZUUQXBWTGZYDUVDIUUQUU
+      NUVEUUQUUNUUOWMUUPUNZVKXBWTWLVLMWSUVDCXBHWQXBOZWQXBWRUVCUVGSZUVGWQXBEUVHP
+      QTVNZVKZUUQUVAXOXOEFZGZUUQXOWTGZUVAUVLIUUQUUOUVMUUQUUNUUOUVFVOXOWTWLVLMWS
+      UVLCXOHWQXOOZWQXOWRUVKUVNSZUVNWQXOEUVOPQTVNZVKZNZXBXOVPMZUUQXBUUSGZXOUUSG
+      ZIUUTUUQUVTUWAUUQUVDUURXBXPVQKZUKUVTUUQUVDUURUWBUUQYDUVDUVIVOZUVSUUQXBXPU
+      UQXBUVJWCZUUQXPUVSWCZUUQUVBXBXPJKUVRXBXOVRMVSWKXBXPXBVTMUUQUVLUURXOXPVQKZ
+      UKUWAUUQUVLUURUWFUUQUVAUVLUVPVOZUVSUUQXOXPUUQXOUVQWCZUWEUUQUVBXOXPJKUVRXB
+      XOWAMVSWKXOXPXOVTMNXBXOXPWBMNWSUUTCXPHWQXPOZWQXPWRUUSUWISZUWIWQXPEUWJPQTU
+      TUUQXRHGZXRXREFZGZIXSUUQUWKUWMUUQUVBUWKUVRXBXOWDMZUUQXBUWLGZXOUWLGZIUWMUU
+      QUWOUWPUUQUVDUWKXBXRVQKZUKUWOUUQUVDUWKUWQUWCUWNUUQXBXRUWDUUQXRUWNWCZUUQUV
+      BXBXRJKUVRXBXOWEMVSWKXBXRXBVTMUUQUVLUWKXOXRVQKZUKUWPUUQUVLUWKUWSUWGUWNUUQ
+      XOXRUWHUWRUUQUVBXOXRJKUVRXBXOWFMVSWKXOXRXOVTMNXBXOXRWGMNWSUWMCXRHWQXROZWQ
+      XRWRUWLUWTSZUWTWQXREUXAPQTUTNWHWKNWTBDUAWIMWMSWJWSWPCAHWQAOZWQAWRWOUXBSZU
+      XBWQAEUXCPQTVNVO $.
+  $}
+
+  ${
+    $d a b t A $.
+    $d a b t N $.
+    $d a b t K $.
+    $d a b t U $.
+    $( Substitution of any number into a semiterm gives a nonnegative
+       integer, by structural induction with ~ stermind .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prsyntsubstcl $p |- ( ( A e. ( STerm ` N ) /\ K e. NN0 /\ U e. NN0 ) ->
+        ( ( K TSubst U ) ` A ) e. NN0 ) $=
+      ( vt va cfv wcel cn0 wa czeron conen syl adantr wceq fveq2d jca id eleq1d
+      elrab vb csterm w3a ctsubst co cv crab clt wbr cbvar wral cfvar cpln cmun
+      cin wss simp1 stermdm simpr tcbvarcl simp2 simp3 tsubstbvar eqtrd eqeltrd
+      wi wn wne neqned 3jca tsubstbvarne pm2.61dan sylibr ex ralrimiva tcfvarcl
+      mpd tsubstfvar tczeronn0 a1i tsubstzero tconenn0 tsubstone simpld elinel1
+      simprd tcplncl tsubstpln tcmuncl tsubstmun ralrimivva stermind sseldd
+      sylib ) ADUBGZHZCIHZBIHZUCZAIHZACBUDUEZGZIHZWSAEUFZXAGZIHZEIUGZHWTXCJWSWO
+      XGAWSDIHZFUFZDUHUIZXIUJGZXGHZVFZFIUKZXIULGZXGHZFIUKZJZKXGHZLXGHZJZXIUAUFZ
+      UMUEZXGHZXIYBUNUEZXGHZJZUAXGWOUOZUKFYHUKZUCZJWOXGUPWSXHYJWSWPXHWPWQWRUQZA
+      DURMWSXRYAYIWSXNXQWSXMFIWSXIIHZJZXJXLYMXJJZXKIHZXKXAGZIHZJXLYNYOYQYNYLYOY
+      MYLXJWSYLUSZNZXIUTZMYNXICOZYQYNUUAJZYPBIUUBYPCUJGZXAGZBUUBXKUUCXAUUBXICUJ
+      YNUUAUSPPUUBWQWRJZUUDBOUUBWQWRYNWQUUAYMWQXJWSWQYLWPWQWRVAZNZNZNYNWRUUAYMW
+      RXJWSWRYLWPWQWRVBZNZNZNZQBCVCMVDUULVEYNUUAVGZJZYPXKIUUNXICVHZYPXKOZUUNXIC
+      YNUUMUSVIUUNWQWRYLUCZUUOUUPVFUUNWQWRYLYNWQUUMUUHNYNWRUUMUUKNYNYLUUMYSNZVJ
+      XIBCVKMVQUUNYLYOUURYTMVEVLQXFYQEXKIXDXKOZXEYPIUUSXDXKXAUUSRPSTVMVNVOWSXPF
+      IYMXOIHZXOXAGZIHZJXPYMUUTUVBYMYLUUTYRXIVPMZYMUVAXOIYMUUQUVAXOOYMWQWRYLUUG
+      UUJYRVJXIBCVRMUVCVEQXFUVBEXOIXDXOOZXEUVAIUVDXDXOXAUVDRPSTVMVOQWSXSXTWSKIH
+      ZKXAGZIHZJXSWSUVEUVGUVEWSVSVTZWSUVFKIWSUUEUVFKOWSWQWRUUFUUIQZBCWAMUVHVEQX
+      FUVGEKIXDKOZXEUVFIUVJXDKXAUVJRPSTVMWSLIHZLXAGZIHZJXTWSUVKUVMUVKWSWBVTZWSU
+      VLLIWSUUEUVLLOUVIBCWCMUVNVEQXFUVMELIXDLOZXEUVLIUVOXDLXAUVORPSTVMQWSYGFUAY
+      HYHWSXIYHHZYBYHHZJZJZYDYFUVSYCIHZYCXAGZIHZJYDUVSUVTUWBUVSYLYBIHZJZUVTUVSY
+      LUWCUVSYLXIXAGZIHZUVSXIXGHZYLUWFJUVSUVPUWGUVSUVPUVQWSUVRUSZWDXIXGWOWEMXFU
+      WFEXIIXDXIOZXEUWEIUWIXDXIXAUWIRPSTWNZWDUVSUWCYBXAGZIHZUVSYBXGHZUWCUWLJUVS
+      UVQUWMUVSUVPUVQUWHWFYBXGWOWEMXFUWLEYBIXDYBOZXEUWKIUWNXDYBXAUWNRPSTWNZWDQZ
+      XIYBWGMUVSUWAUWEUWKUMUEZIUVSUUEUWDJZUWAUWQOUVSUUEUWDUVSWQWRWSWQUVRUUFNWSW
+      RUVRUUINQUWPQZXIYBBCWHMUVSUWFUWLJZUWQIHUVSUWFUWLUVSYLUWFUWJWFUVSUWCUWLUWO
+      WFQZUWEUWKWGMVEQXFUWBEYCIXDYCOZXEUWAIUXBXDYCXAUXBRPSTVMUVSYEIHZYEXAGZIHZJ
+      YFUVSUXCUXEUVSUWDUXCUWPXIYBWIMUVSUXDUWEUWKUNUEZIUVSUWRUXDUXFOUWSXIYBBCWJM
+      UVSUWTUXFIHUXAUWEUWKWIMVEQXFUXEEYEIXDYEOZXEUXDIUXGXDYEXAUXGRPSTVMQWKVJQXG
+      DFUAWLMYKWMXFXCEAIXDAOZXEXBIUXHXDAXAUXHRPSTWNWF $.
+  $}
+
+  ${
+    prsyntbshf.f $e |- F = ( c e. NN0 |-> if ( c e. ( STerm ` c ) , ( TBSh ` c
+      ) , 0 ) ) $.
+    $( Lemma for ~ prsyntbshpr :  the guarded shift ` TBSh ` of bound
+       variables maps ` NN0 ` to ` NN0 ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntbshf $p |- F : NN0 --> NN0 $=
+      ( cv csterm cfv wcel ctbsh cc0 cif cn0 wf wa c1 caddc simpr stermoptbshcl
+      wral co syl stermelnn0 wn 0nn0 a1i ifclda rgen fmpt mpbi ) BDZUIEFGZUIHFZ
+      IJZKGZBKRKKALUMBKUIKGZUJUKIKUNUJMZUKUINOSZEFGZUKKGUOUJUQUNUJPUIUIQTUKUPUA
+      TIKGUNUJUBMUCUDUEUFBKKULACUGUH $.
+  $}
+
+  ${
+    $d a b n p u v F $.
+    $d a b c n p u v $.
+    $d i x y $.
+    $d i x y F $.
+    $d i x y a $.
+    $d i x y b $.
+    $d i x y c $.
+    $d i x y n $.
+    $d i x y p $.
+    $d i x y u $.
+    $d i x y v $.
+    prsyntbshcov.f $e |- F = ( c e. NN0 |-> if ( c e. ( STerm ` c ) , ( TBSh `
+      c ) , 0 ) ) $.
+    $( Lemma for ~ prsyntbshpr :  the shift ` TBSh ` of bound variables,
+       guarded by the semiterm test ~ prsynstermpr , is primitive recursive by
+       course-of-values recursion ~ primreccov2 on the unfolded form with the
+       primitive recursive decodings in place of ` CTag ` , ` CArg ` , ` CFst `
+       and ` CSnd ` .  Every case of ~ sterminv is checked with the constructor
+       equations.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntbshcov $p |- F e. PrimRec $=
+      ( cnc1st cfv co cnc2nd c1 cc0 cif wceq clt c4 c5 syl fveq2d eqtrd oveq12d
+      cmin ifbieq12d vv vu vp vx vi vy vn va vb cn0 wf cprimrec wcel prsyntbshf
+      cv cncpair csterm cmpt cnpair caddc cfzo crab csn cun cr cbvar wbr cncnth
+      cinf cpln cmun cvv cmpo cid cres id wa primrecmptid a1i primrecmpt1st jca
+      cseq primrecmptpair prsynstermpr primrecmptco primrecmpt2nd primrecmptsuc
+      1nn0 primrecmptconst prsyncdec 0nn0 4nn0 primreccovlook 5nn0 simpl eqeq1d
+      primrecmptifeq nc1stpair breq12d nc2ndpair eqidd ctbsh eleq12d simpr fvex
+      oveq1d c0ex ifex fvmptd3 wrex wo czeron adantr simprd prsyncdecval breq1d
+      conen oveq2d iftrued eqcomd ex rexlimdva wne 0re ltneii necomi neneqd 1re
+      iffalsed jaod c2 2re 3re stermelnn0 w3a 3jca covlookf prsynstself eqtr4d
+      c3 prsynbvarpr prsynunp prsynmptpln prsynmptmun simprr covhistcl sterminv
+      simprl cfvar w3o tcbvarval tbshbvar tcfvarval 0lt1 1lt4 tbshfvar df-zeron
+      1lt5 2nn0 2pos 2lt4 2lt5 tbshzero df-onen 3nn0 3pos 3lt4 tbshone tcplnval
+      simpld npaircl prsynunpval tcplncl tcplngt1 tcplngt2 tbshpln tcmunval 4re
+      3lt5 4pos 5pos tcmuncl tcmungt1 tcmungt2 tbshmun rexlimdvva 3jaod ifeq1da
+      4lt5 mpd eqid prsynstval wb prsynif10 bitrd ifbid primreccov2 ax-mp ) UJU
+      JAUKZAULUMABCUNUWSUAUBUCUOZDEZUXAUPFZBUJBUOZGEUXCDEUQEUMHIJURZEZHKZUXAUDU
+      JUDUOZUEUOZDEUXHGEUSFZHUTFKUEIUXGUXGUPFZVAFVBUXJVCVDVELVIURZEZDEZIKZUXLGE
+      ZHUTFZVFEZUXMMKZUXOUFUJUFUOZUXIKUEIUXSHUTFZUXTUPFZVAFVBUYAVCVDVELVIURZEZD
+      EZUXALVGZUWTGEZUXAHSFZUYDSFZVHFZIJZUYCGEZUXALVGZUYFUYGUYKSFZVHFZIJZVJFZUX
+      MNKZUYJUYOVKFZUXAJZJZJZIJZUGUOZVUCUPFZUXDEZHKZVUCUXKEZDEZIKZVUGGEZHUTFZVF
+      EZVUHMKZVUJUYBEZDEZVUCLVGZVUCUBUAVLVLUAUOHSFAEUBUOUPFVMVNUJVOIWBZEZVUCHSF
+      ZVUOSFZVHFZIJZVUNGEZVUCLVGZVURVUSVVCSFZVHFZIJZVJFZVUHNKZVVBVVGVKFZVUCJZJZ
+      JZIJZUGAUCUWSVPUWSUCUJUXEURULUMZUCUJHURULUMZVQZUCUJVUAURULUMZUCUJIURULUMZ
+      VQZVQUCUJVUBURULUMUWSVVQVVTUWSVVOVVPUWSUCUJUXBURULUMZUXDULUMZVQVVOUWSVWAV
+      WBUWSUCUJUXAURULUMZVWCVQVWAUWSVWCVWCUWSUCUJUWTURULUMZVWCVWDUWSUCVRVSUCUWT
+      VTOZVWEWAUCUXAUXAWCOVWBUWSBWDVSWAUCUXBUXDWEOUWSHUJUMZVVPVWFUWSWHVSUCHWIOW
+      AUWSVVRVVSUWSUCUJUXMURULUMZVVSVQZUCUJUXQURULUMZUCUJUYTURULUMZVQZVQVVRUWSV
+      WHVWKUWSVWGVVSUWSUCUJUXLURULUMZVWGUWSVWCUXKULUMZVQVWLUWSVWCVWMVWEVWMUWSUD
+      UEWJVSWAUCUXAUXKWEOZUCUXLVTOZUWSIUJUMZVVSVWPUWSWKVSUCIWIOZWAUWSVWIVWJUWSU
+      CUJUXPURULUMZVFULUMZVQVWIUWSVWRVWSUWSUCUJUXOURULUMZVWRUWSVWLVWTVWNUCUXLWF
+      OZUCUXOWGOVWSUWSUUAVSWAUCUXPVFWEOUWSVWGUCUJMURULUMZVQZUCUJUYPURULUMZUCUJU
+      YSURULUMZVQZVQVWJUWSVXCVXFUWSVWGVXBVWOUWSMUJUMZVXBVXGUWSWLVSUCMWIOWAUWSVX
+      DVXEUWSUCUJUYJURULUMZUCUJUYOURULUMZVQZVXDUWSVXHVXIUWSUCUJUYDURULUMZVXHUWS
+      UCUJUYCURULUMZVXKUWSVWTUYBULUMZVQVXLUWSVWTVXMVXAVXMUWSUFUEUUBVSWAUCUXOUYB
+      WEOZUCUYCVTOUYDUCWMOUWSUCUJUYKURULUMZVXIUWSVXLVXOVXNUCUYCWFOUYKUCWMOWAZUC
+      UYJUYOUUCOUWSVWGUCUJNURULUMZVQZUCUJUYRURULUMZVWCVQZVQVXEUWSVXRVXTUWSVWGVX
+      QVWOUWSNUJUMZVXQVYAUWSWNVSUCNWIOWAUWSVXSVWCUWSVXJVXSVXPUCUYJUYOUUDOVWEWAW
+      AUCUXMNUYRUXAWQOWAWAUCUXMMUYPUYSWQOWAWAUCUXMIUXQUYTWQOVWQWAWAUCUXEHVUAIWQ
+      OUWTVUCVURUPFZKZUWSVUCUJUMZVQZVQZUXFVUFVUAIVVMIVYFUXEVUEHVYFUXBVUDUXDVYFU
+      XAVUCUXAVUCUPVYFUXAVYBDEZVUCVYFUWTVYBDVYCVYEWOZPVYFVYDVURUJUMZVQZVYGVUCKV
+      YFVYDVYIVYCUWSVYDUUEZVYFVYEVYIVYFUWSVYDVYCUWSVYDUUHVYKWAUAUBAVUCUUFOWAZVU
+      CVURWROQZVYMRPWPVYFUXNVUIUXQUYTVULVVLVYFUXMVUHIVYFUXLVUGDVYFUXAVUCUXKVYMP
+      ZPZWPVYFUXPVUKVFVYFUXOVUJHUTVYFUXLVUGGVYNPZXFPVYFUXRVUMUYPUYSVVHVVKVYFUXM
+      VUHMVYOWPVYFUYJVVBUYOVVGVJVYFUYEVUPUYIIVVAIVYFUYDVUOUXAVUCLVYFUYCVUNDVYFU
+      XOVUJUYBVYPPZPZVYMWSVYFUYFVURUYHVUTVHVYFUYFVYBGEZVURVYFUWTVYBGVYHPVYFVYJV
+      YSVURKVYLVUCVURWTOQZVYFUYGVUSUYDVUOSVYFUXAVUCHSVYMXFZVYRRRVYFIXAZTZVYFUYL
+      VVDUYNIVVFIVYFUYKVVCUXAVUCLVYFUYCVUNGVYQPZVYMWSVYFUYFVURUYMVVEVHVYTVYFUYG
+      VUSUYKVVCSWUAWUDRRWUBTZRVYFUYQVVIUYRUXAVVJVUCVYFUXMVUHNVYOWPVYFUYJVVBUYOV
+      VGVKWUCWUERVYMTTTWUBTVYEVUCAEZVUCVUCUQEZUMZVVMIJZVVNVYEWUFWUHVUCXBEZIJZWU
+      IVYEBVUCUXCUXCUQEZUMZUXCXBEZIJZWUKUJAVLCUXCVUCKZWUMWUHWUNIWUJIWUPUXCVUCWU
+      LWUGWUPVPZWUPUXCVUCUQWUQPXCWUPUXCVUCXBWUQPWUPIXATUWSVYDXDZWUKVLUMVYEWUHWU
+      JIVUCXBXEXGXHVSXIVYEWUHVVMWUJIVYEWUHVQZUHUOZVUCLVGZVUCWUTVFEZKZVQZUHUJXJZ
+      VUCWUTUUIEZKZUHUJXJZXKZVUCXLKZVUCXQKZXKZVUCWUTUIUOZVJFZKZVUCWUTWVMVKFZKZX
+      KZUIWUGXJUHWUGXJZUUJZVVMWUJKZWUSVYDWUHVQWVTWUSVYDWUHVYEVYDWUHWURXMVYEWUHX
+      DWAVUCVUCUHUIUUGOWUSWVIWWAWVLWVSWUSWVEWWAWVHWUSWVDWWAUHUJWUSWUTUJUMZVQZWV
+      DWWAWWCWVDVQZVVMWUTHUTFZVFEZWUJWWDVVMIIKZWWFIMKZWUTUYBEZDEZWVBLVGZWVBVUQE
+      ZWVBHSFZWWJSFZVHFZIJZWWIGEZWVBLVGZWWLWWMWWQSFZVHFZIJZVJFZINKZWWPWXAVKFZWV
+      BJZJZJZWWFWWDVVMWVBUXKEZDEZIKZWXHGEZHUTFZVFEZWXIMKZWXKUYBEZDEZWVBLVGZWWLW
+      WMWXPSFZVHFZIJZWXOGEZWVBLVGZWWLWWMWYASFZVHFZIJZVJFZWXINKZWXTWYEVKFZWVBJZJ
+      ZJWXGWWDVUIWXJVULVVLWXMWYJWWDVUHWXIIWWDVUGWXHDWWDVUCWVBUXKWWDWVAWVCWWCWVD
+      XDXNZPZPZWPWWDVUKWXLVFWWDVUJWXKHUTWWDVUGWXHGWYLPZXFPWWDVUMWXNVVHVVKWYFWYI
+      WWDVUHWXIMWYMWPWWDVVBWXTVVGWYEVJWWDVUPWXQVVAIWXSIWWDVUOWXPVUCWVBLWWDVUNWX
+      ODWWDVUJWXKUYBWYNPZPZWYKWSWWDVURWWLVUTWXRVHWWDVUCWVBVUQWYKPZWWDVUSWWMVUOW
+      XPSWWDVUCWVBHSWYKXFZWYPRRWWDIXAZTZWWDVVDWYBVVFIWYDIWWDVVCWYAVUCWVBLWWDVUN
+      WXOGWYOPZWYKWSWWDVURWWLVVEWYCVHWYQWWDVUSWWMVVCWYASWYRXUARRWYSTZRWWDVVIWYG
+      VVJVUCWYHWVBWWDVUHWXINWYMWPWWDVVBWXTVVGWYEVKWYTXUBRWYKTTTWWDWXJWWGWXMWYJW
+      WFWXFWWDWXIIIWWDWXIIWUTUPFZDEZIWWDWXHXUCDWWDWXHIWUTUSFHUTFZUXKEZXUCWWDWVB
+      XUEUXKWWDWWBWVBXUEKWWCWWBWVDWUSWWBXDZXMZWUTUUKOPWWDVWPWWBVQZXUFXUCKWWDVWP
+      WWBVWPWWDWKVSXUHWAZUDWUTIUEXOOQZPWWDXUIXUDIKXUJIWUTWROQZWPWWDWXLWWEVFWWDW
+      XKWUTHUTWWDWXKXUCGEZWUTWWDWXHXUCGXUKPWWDXUIXUMWUTKXUJIWUTWTOQZXFPWWDWXNWW
+      HWYFWYIWXBWXEWWDWXIIMXULWPWWDWXTWWPWYEWXAVJWWDWXQWWKWXSIWWOIWWDWXPWWJWVBL
+      WWDWXOWWIDWWDWXKWUTUYBXUNPZPZXPWWDWXRWWNWWLVHWWDWXPWWJWWMSXUPXRXRWYSTZWWD
+      WYBWWRWYDIWWTIWWDWYAWWQWVBLWWDWXOWWIGXUOPZXPWWDWYCWWSWWLVHWWDWYAWWQWWMSXU
+      RXRXRWYSTZRWWDWYGWXCWYHWVBWXDWVBWWDWXIINXULWPWWDWXTWWPWYEWXAVKXUQXUSRWWDW
+      VBXATTTQWWDWWGWWFWXFWYSXSQWWDWUJWWFWWDWUJWVBXBEZWWFWWDVUCWVBXBWYKPWWDWWBX
+      UTWWFKXUHWUTUULOQXTQYAYBWUSWVGWWAUHUJWWCWVGWWAWWCWVGVQZVVMWVFWUJXVAVVMHNK
+      ZWWJWVFLVGZWVFVUQEZWVFHSFZWWJSFZVHFZIJZWWQWVFLVGZXVDXVEWWQSFZVHFZIJZVKFZW
+      VFJZWVFXVAVVMHMKZXVHXVLVJFZXVNJZXVNXVAVVMHIKZWWFXVQJZXVQXVAVVMWVFUXKEZDEZ
+      IKZXVTGEZHUTFZVFEZXWAMKZXWCUYBEZDEZWVFLVGZXVDXVEXWHSFZVHFZIJZXWGGEZWVFLVG
+      ZXVDXVEXWMSFZVHFZIJZVJFZXWANKZXWLXWQVKFZWVFJZJZJXVSXVAVUIXWBVULVVLXWEXXBX
+      VAVUHXWAIXVAVUGXVTDXVAVUCWVFUXKWWCWVGXDZPZPZWPXVAVUKXWDVFXVAVUJXWCHUTXVAV
+      UGXVTGXXDPZXFPXVAVUMXWFVVHVVKXWRXXAXVAVUHXWAMXXEWPXVAVVBXWLVVGXWQVJXVAVUP
+      XWIVVAIXWKIXVAVUOXWHVUCWVFLXVAVUNXWGDXVAVUJXWCUYBXXFPZPZXXCWSXVAVURXVDVUT
+      XWJVHXVAVUCWVFVUQXXCPZXVAVUSXVEVUOXWHSXVAVUCWVFHSXXCXFZXXHRRXVAIXAZTZXVAV
+      VDXWNVVFIXWPIXVAVVCXWMVUCWVFLXVAVUNXWGGXXGPZXXCWSXVAVURXVDVVEXWOVHXXIXVAV
+      USXVEVVCXWMSXXJXXMRRXXKTZRXVAVVIXWSVVJVUCXWTWVFXVAVUHXWANXXEWPXVAVVBXWLVV
+      GXWQVKXXLXXNRXXCTTTXVAXWBXVRXWEXXBWWFXVQXVAXWAHIXVAXWAHWUTUPFZDEZHXVAXVTX
+      XODXVAXVTHWUTUSFHUTFZUXKEZXXOXVAWVFXXQUXKXVAWWBWVFXXQKWWCWWBWVGXUGXMZWUTU
+      UMOPXVAVWFWWBVQZXXRXXOKXVAVWFWWBVWFXVAWHVSXXSWAZUDWUTHUEXOOQZPXVAXXTXXPHK
+      XYAHWUTWROQZWPXVAXWDWWEVFXVAXWCWUTHUTXVAXWCXXOGEZWUTXVAXVTXXOGXYBPXVAXXTX
+      YDWUTKXYAHWUTWTOQZXFPXVAXWFXVOXWRXXAXVPXVNXVAXWAHMXYCWPXVAXWLXVHXWQXVLVJX
+      VAXWIXVCXWKIXVGIXVAXWHWWJWVFLXVAXWGWWIDXVAXWCWUTUYBXYEPZPZXPXVAXWJXVFXVDV
+      HXVAXWHWWJXVESXYGXRXRXXKTZXVAXWNXVIXWPIXVKIXVAXWMWWQWVFLXVAXWGWWIGXYFPZXP
+      XVAXWOXVJXVDVHXVAXWMWWQXVESXYIXRXRXXKTZRXVAXWSXVBXWTWVFXVMWVFXVAXWAHNXYCW
+      PXVAXWLXVHXWQXVLVKXYHXYJRXVAWVFXATTTQXVAXVRWWFXVQXVAHIHIYCXVAIHIHYDUUNYEY
+      FVSYGYIQXVAXVOXVPXVNXVAHMHMYCXVAHMYHUUOYEVSYGYIQXVAXVBXVMWVFXVAHNHNYCXVAH
+      NYHUURYEVSYGYIQXVAWUJWVFXVAWUJWVFXBEZWVFXVAVUCWVFXBXXCPXVAWWBXYKWVFKXXSWU
+      TUUPOQXTQYAYBYJWUSWVJWWAWVKWUSWVJWWAWUSWVJVQZVVMXLWUJXYLVVMYKNKZIUYBEZDEZ
+      XLLVGZXLVUQEZXLHSFZXYOSFZVHFZIJZXYNGEZXLLVGZXYQXYRYUBSFZVHFZIJZVKFZXLJZXL
+      XYLVVMYKMKZYUAYUFVJFZYUHJZYUHXYLVVMYKIKZIHUTFZVFEZYUKJZYUKXYLVVMXLUXKEZDE
+      ZIKZYUPGEZHUTFZVFEZYUQMKZYUSUYBEZDEZXLLVGZXYQXYRYVDSFZVHFZIJZYVCGEZXLLVGZ
+      XYQXYRYVISFZVHFZIJZVJFZYUQNKZYVHYVMVKFZXLJZJZJYUOXYLVUIYURVULVVLYVAYVRXYL
+      VUHYUQIXYLVUGYUPDXYLVUCXLUXKWUSWVJXDZPZPZWPXYLVUKYUTVFXYLVUJYUSHUTXYLVUGY
+      UPGYVTPZXFPXYLVUMYVBVVHVVKYVNYVQXYLVUHYUQMYWAWPXYLVVBYVHVVGYVMVJXYLVUPYVE
+      VVAIYVGIXYLVUOYVDVUCXLLXYLVUNYVCDXYLVUJYUSUYBYWBPZPZYVSWSXYLVURXYQVUTYVFV
+      HXYLVUCXLVUQYVSPZXYLVUSXYRVUOYVDSXYLVUCXLHSYVSXFZYWDRRXYLIXAZTZXYLVVDYVJV
+      VFIYVLIXYLVVCYVIVUCXLLXYLVUNYVCGYWCPZYVSWSXYLVURXYQVVEYVKVHYWEXYLVUSXYRVV
+      CYVISYWFYWIRRYWGTZRXYLVVIYVOVVJVUCYVPXLXYLVUHYUQNYWAWPXYLVVBYVHVVGYVMVKYW
+      HYWJRYVSTTTXYLYURYULYVAYVRYUNYUKXYLYUQYKIXYLYUQYKIUPFZDEZYKXYLYUPYWKDXYLY
+      UPYKIUSFHUTFZUXKEZYWKXYLXLYWMUXKXLYWMKXYLUUQVSPXYLYKUJUMZVWPVQZYWNYWKKXYL
+      YWOVWPYWOXYLUUSVSVWPXYLWKVSWAZUDIYKUEXOOQZPXYLYWPYWLYKKYWQYKIWROQZWPXYLYU
+      TYUMVFXYLYUSIHUTXYLYUSYWKGEZIXYLYUPYWKGYWRPXYLYWPYWTIKYWQYKIWTOQZXFPXYLYV
+      BYUIYVNYVQYUJYUHXYLYUQYKMYWSWPXYLYVHYUAYVMYUFVJXYLYVEXYPYVGIXYTIXYLYVDXYO
+      XLLXYLYVCXYNDXYLYUSIUYBYXAPZPZXPXYLYVFXYSXYQVHXYLYVDXYOXYRSYXCXRXRYWGTZXY
+      LYVJYUCYVLIYUEIXYLYVIYUBXLLXYLYVCXYNGYXBPZXPXYLYVKYUDXYQVHXYLYVIYUBXYRSYX
+      EXRXRYWGTZRXYLYVOXYMYVPXLYUGXLXYLYUQYKNYWSWPXYLYVHYUAYVMYUFVKYXDYXFRXYLXL
+      XATTTQXYLYULYUNYUKXYLYKIYKIYCXYLIYKIYKYDUUTYEYFVSYGYIQXYLYUIYUJYUHXYLYKMY
+      KMYCXYLYKMYLUVAYEVSYGYIQXYLXYMYUGXLXYLYKNYKNYCXYLYKNYLUVBYEVSYGYIQXYLWUJX
+      LXYLWUJXLXBEZXLXYLVUCXLXBYVSPYXGXLKXYLUVCVSQXTQYAWUSWVKWWAWUSWVKVQZVVMXQW
+      UJYXHVVMYTNKZXYOXQLVGZXQVUQEZXQHSFZXYOSFZVHFZIJZYUBXQLVGZYXKYXLYUBSFZVHFZ
+      IJZVKFZXQJZXQYXHVVMYTMKZYXOYXSVJFZYYAJZYYAYXHVVMYTIKZYUNYYDJZYYDYXHVVMXQU
+      XKEZDEZIKZYYGGEZHUTFZVFEZYYHMKZYYJUYBEZDEZXQLVGZYXKYXLYYOSFZVHFZIJZYYNGEZ
+      XQLVGZYXKYXLYYTSFZVHFZIJZVJFZYYHNKZYYSUUUDVKFZXQJZJZJYYFYXHVUIYYIVULVVLYY
+      LUUUIYXHVUHYYHIYXHVUGYYGDYXHVUCXQUXKWUSWVKXDZPZPZWPYXHVUKYYKVFYXHVUJYYJHU
+      TYXHVUGYYGGUUUKPZXFPYXHVUMYYMVVHVVKUUUEUUUHYXHVUHYYHMUUULWPYXHVVBYYSVVGUU
+      UDVJYXHVUPYYPVVAIYYRIYXHVUOYYOVUCXQLYXHVUNYYNDYXHVUJYYJUYBUUUMPZPZUUUJWSY
+      XHVURYXKVUTYYQVHYXHVUCXQVUQUUUJPZYXHVUSYXLVUOYYOSYXHVUCXQHSUUUJXFZUUUORRY
+      XHIXAZTZYXHVVDUUUAVVFIUUUCIYXHVVCYYTVUCXQLYXHVUNYYNGUUUNPZUUUJWSYXHVURYXK
+      VVEUUUBVHUUUPYXHVUSYXLVVCYYTSUUUQUUUTRRUUURTZRYXHVVIUUUFVVJVUCUUUGXQYXHVU
+      HYYHNUUULWPYXHVVBYYSVVGUUUDVKUUUSUUVARUUUJTTTYXHYYIYYEYYLUUUIYUNYYDYXHYYH
+      YTIYXHYYHYTIUPFZDEZYTYXHYYGUUVBDYXHYYGYTIUSFHUTFZUXKEZUUVBYXHXQUUVDUXKXQU
+      UVDKYXHUVDVSPYXHYTUJUMZVWPVQZUUVEUUVBKYXHUUVFVWPUUVFYXHUVEVSVWPYXHWKVSWAZ
+      UDIYTUEXOOQZPYXHUUVGUUVCYTKUUVHYTIWROQZWPYXHYYKYUMVFYXHYYJIHUTYXHYYJUUVBG
+      EZIYXHYYGUUVBGUUVIPYXHUUVGUUVKIKUUVHYTIWTOQZXFPYXHYYMYYBUUUEUUUHYYCYYAYXH
+      YYHYTMUUVJWPYXHYYSYXOUUUDYXSVJYXHYYPYXJYYRIYXNIYXHYYOXYOXQLYXHYYNXYNDYXHY
+      YJIUYBUUVLPZPZXPYXHYYQYXMYXKVHYXHYYOXYOYXLSUUVNXRXRUUURTZYXHUUUAYXPUUUCIY
+      XRIYXHYYTYUBXQLYXHYYNXYNGUUVMPZXPYXHUUUBYXQYXKVHYXHYYTYUBYXLSUUVPXRXRUUUR
+      TZRYXHUUUFYXIUUUGXQYXTXQYXHYYHYTNUUVJWPYXHYYSYXOUUUDYXSVKUUVOUUVQRYXHXQXA
+      TTTQYXHYYEYUNYYDYXHYTIYTIYCYXHIYTIYTYDUVFYEYFVSYGYIQYXHYYBYYCYYAYXHYTMYTM
+      YCYXHYTMYMUVGYEVSYGYIQYXHYXIYXTXQYXHYTNYTNYCYXHYTNYMUVSYEVSYGYIQYXHWUJXQY
+      XHWUJXQXBEZXQYXHVUCXQXBUUUJPUUVRXQKYXHUVHVSQXTQYAYJWUSWVRWWAUHUIWUGWUGWUS
+      WUTWUGUMZWVMWUGUMZVQZVQZWVOWWAWVQUUWBWVOWWAUUWBWVOVQZVVMWUTXBEZWVMXBEZVJF
+      ZWUJUUWCVVMWUTWVNLVGZWVNVUQEZWVNHSFZWUTSFZVHFZIJZWVMWVNLVGZUUWHUUWIWVMSFZ
+      VHFZIJZVJFZUUWFUUWCVVMMMKZUUWQMNKZUUWLUUWPVKFZWVNJZJZUUWQUUWCVVMMIKZWUTWV
+      MUSFZHUTFZVFEZUUXBJZUUXBUUWCVVMWVNUXKEZDEZIKZUUXHGEZHUTFZVFEZUUXIMKZUUXKU
+      YBEZDEZWVNLVGZUUWHUUWIUUXPSFZVHFZIJZUUXOGEZWVNLVGZUUWHUUWIUUYASFZVHFZIJZV
+      JFZUUXINKZUUXTUUYEVKFZWVNJZJZJUUXGUUWCVUIUUXJVULVVLUUXMUUYJUUWCVUHUUXIIUU
+      WCVUGUUXHDUUWCVUCWVNUXKUUWBWVOXDZPZPZWPUUWCVUKUUXLVFUUWCVUJUUXKHUTUUWCVUG
+      UUXHGUUYLPZXFPUUWCVUMUUXNVVHVVKUUYFUUYIUUWCVUHUUXIMUUYMWPUUWCVVBUUXTVVGUU
+      YEVJUUWCVUPUUXQVVAIUUXSIUUWCVUOUUXPVUCWVNLUUWCVUNUUXODUUWCVUJUUXKUYBUUYNP
+      ZPZUUYKWSUUWCVURUUWHVUTUUXRVHUUWCVUCWVNVUQUUYKPZUUWCVUSUUWIVUOUUXPSUUWCVU
+      CWVNHSUUYKXFZUUYPRRUUWCIXAZTZUUWCVVDUUYBVVFIUUYDIUUWCVVCUUYAVUCWVNLUUWCVU
+      NUUXOGUUYOPZUUYKWSUUWCVURUUWHVVEUUYCVHUUYQUUWCVUSUUWIVVCUUYASUUYRUVUARRUU
+      YSTZRUUWCVVIUUYGVVJVUCUUYHWVNUUWCVUHUUXINUUYMWPUUWCVVBUUXTVVGUUYEVKUUYTUV
+      UBRUUYKTTTUUWCUUXJUUXCUUXMUUYJUUXFUUXBUUWCUUXIMIUUWCUUXIMUUXDUPFZDEZMUUWC
+      UUXHUVUCDUUWCUUXHMUUXDUSFHUTFZUXKEZUVUCUUWCWVNUVUEUXKUUWCWWBWVMUJUMZVQZWV
+      NUVUEKUUWCWWBUVUGUUWBWWBWVOUUWBUUVSWWBUUWBUUVSUUVTWUSUUWAXDZUVJZWUTVUCYNO
+      ZXMZUUWBUVUGWVOUUWBUUVTUVUGUUWBUUVSUUVTUVUIXNZWVMVUCYNOZXMZWAZWUTWVMUVIOP
+      UUWCVXGUUXDUJUMZVQZUVUFUVUCKUUWCVXGUVUQVXGUUWCWLVSUUWCUVUHUVUQUVUPWUTWVMU
+      VKZOWAZUDUUXDMUEXOOQZPUUWCUVURUVUDMKUVUTMUUXDWROQZWPUUWCUUXLUUXEVFUUWCUUX
+      KUUXDHUTUUWCUUXKUVUCGEZUUXDUUWCUUXHUVUCGUVVAPUUWCUVURUVVCUUXDKUVUTMUUXDWT
+      OQZXFPUUWCUUXNUUWRUUYFUUYIUUWQUUXAUUWCUUXIMMUVVBWPUUWCUUXTUUWLUUYEUUWPVJU
+      UWCUUXQUUWGUUXSIUUWKIUUWCUUXPWUTWVNLUUWCUUXPWUTWVMUPFZDEZWUTUUWCUUXOUVVED
+      UUWCUUXOUUXDUYBEZUVVEUUWCUUXKUUXDUYBUVVDPUUWCUVUHUVVGUVVEKZUVUPUFWUTWVMUE
+      UVLZOQZPUUWCUVUHUVVFWUTKZUVUPWUTWVMWRZOQZXPUUWCUUXRUUWJUUWHVHUUWCUUXPWUTU
+      UWISUVVMXRXRUUYSTZUUWCUUYBUUWMUUYDIUUWOIUUWCUUYAWVMWVNLUUWCUUYAUVVEGEZWVM
+      UUWCUUXOUVVEGUVVJPUUWCUVUHUVVOWVMKZUVUPWUTWVMWTZOQZXPUUWCUUYCUUWNUUWHVHUU
+      WCUUYAWVMUUWISUVVRXRXRUUYSTZRUUWCUUYGUUWSUUYHWVNUUWTWVNUUWCUUXIMNUVVBWPUU
+      WCUUXTUUWLUUYEUUWPVKUVVNUVVSRUUWCWVNXATTTQUUWCUUXCUUXFUUXBUUWCMIMIYCUUWCI
+      MIMYDUVTYEYFVSYGYIQUUWCUUWRUUWQUUXAUUWCMXAXSQUUWCUUWLUUWDUUWPUUWEVJUUWCUU
+      WLWUTWUTUQEZUMZUUWDIJZUUWDUUWCUUWLWUTAEZUVWBUUWCUWSWVNUJUMZWWBYOZUUWGVQUU
+      WLUVWCKUUWCUVWEUUWGUUWCUWSUVWDWWBUUWBUWSWVOWUSUWSUUWAVYEUWSWUHUWSVYDWOXMX
+      MZXMZUUWCUVUHUVWDUVUPWUTWVMUVMOZUVULYPUUWCUVUHUUWGUVUPWUTWVMUVNOWAUAUBAWU
+      TWVNYQOUUWCBWUTWUOUVWBUJAVLCUXCWUTKZWUMUVWAWUNIUUWDIUVWIUXCWUTWULUVVTUVWI
+      VPZUVWIUXCWUTUQUVWJPXCUVWIUXCWUTXBUVWJPUVWIIXATZUVULUVWBVLUMZUUWCUVWAUUWD
+      IWUTXBXEXGXHZVSXIQUUWCUVWAUUWDIUUWCUUVSUVWAUUWBUUVSWVOUVUJXMWUTVUCYRZOXSQ
+      UUWCUUWPWVMWVMUQEZUMZUUWEIJZUUWEUUWCUUWPWVMAEZUVWQUUWCUWSUVWDUVUGYOZUUWMV
+      QUUWPUVWRKUUWCUVWSUUWMUUWCUWSUVWDUVUGUVWGUVWHUVUOYPUUWCUVUHUUWMUVUPWUTWVM
+      UVOOWAUAUBAWVMWVNYQOUUWCBWVMWUOUVWQUJAVLCUXCWVMKZWUMUVWPWUNIUUWEIUVWTUXCW
+      VMWULUVWOUVWTVPZUVWTUXCWVMUQUVXAPXCUVWTUXCWVMXBUVXAPUVWTIXATZUVUOUVWQVLUM
+      ZUUWCUVWPUUWEIWVMXBXEXGXHZVSXIQUUWCUVWPUUWEIUUWCUUVTUVWPUUWBUUVTWVOUVUMXM
+      WVMVUCYRZOXSQRQUUWCWUJUUWFUUWCWUJWVNXBEZUUWFUUWCVUCWVNXBUUYKPUUWCUVUHUVXF
+      UUWFKUVUPWUTWVMUVPOQXTQYAUUWBWVQWWAUUWBWVQVQZVVMUUWDUUWEVKFZWUJUVXGVVMWUT
+      WVPLVGZWVPVUQEZWVPHSFZWUTSFZVHFZIJZWVMWVPLVGZUVXJUVXKWVMSFZVHFZIJZVKFZUVX
+      HUVXGVVMNNKZUVXSWVPJZUVXSUVXGVVMNMKZUVXNUVXRVJFZUVYAJZUVYAUVXGVVMNIKZUUXF
+      UVYDJZUVYDUVXGVVMWVPUXKEZDEZIKZUVYGGEZHUTFZVFEZUVYHMKZUVYJUYBEZDEZWVPLVGZ
+      UVXJUVXKUVYOSFZVHFZIJZUVYNGEZWVPLVGZUVXJUVXKUVYTSFZVHFZIJZVJFZUVYHNKZUVYS
+      UWUDVKFZWVPJZJZJUVYFUVXGVUIUVYIVULVVLUVYLUWUIUVXGVUHUVYHIUVXGVUGUVYGDUVXG
+      VUCWVPUXKUUWBWVQXDZPZPZWPUVXGVUKUVYKVFUVXGVUJUVYJHUTUVXGVUGUVYGGUWUKPZXFP
+      UVXGVUMUVYMVVHVVKUWUEUWUHUVXGVUHUVYHMUWULWPUVXGVVBUVYSVVGUWUDVJUVXGVUPUVY
+      PVVAIUVYRIUVXGVUOUVYOVUCWVPLUVXGVUNUVYNDUVXGVUJUVYJUYBUWUMPZPZUWUJWSUVXGV
+      URUVXJVUTUVYQVHUVXGVUCWVPVUQUWUJPZUVXGVUSUVXKVUOUVYOSUVXGVUCWVPHSUWUJXFZU
+      WUORRUVXGIXAZTZUVXGVVDUWUAVVFIUWUCIUVXGVVCUVYTVUCWVPLUVXGVUNUVYNGUWUNPZUW
+      UJWSUVXGVURUVXJVVEUWUBVHUWUPUVXGVUSUVXKVVCUVYTSUWUQUWUTRRUWURTZRUVXGVVIUW
+      UFVVJVUCUWUGWVPUVXGVUHUVYHNUWULWPUVXGVVBUVYSVVGUWUDVKUWUSUWVARUWUJTTTUVXG
+      UVYIUVYEUVYLUWUIUUXFUVYDUVXGUVYHNIUVXGUVYHNUUXDUPFZDEZNUVXGUVYGUWVBDUVXGU
+      VYGNUUXDUSFHUTFZUXKEZUWVBUVXGWVPUWVDUXKUVXGUVUHWVPUWVDKUVXGWWBUVUGUUWBWWB
+      WVQUVUKXMZUUWBUVUGWVQUVUNXMZWAZWUTWVMUVQOPUVXGVYAUVUQVQZUWVEUWVBKUVXGVYAU
+      VUQVYAUVXGWNVSUVXGUVUHUVUQUWVHUVUSOWAZUDUUXDNUEXOOQZPUVXGUWVIUWVCNKUWVJNU
+      UXDWROQZWPUVXGUVYKUUXEVFUVXGUVYJUUXDHUTUVXGUVYJUWVBGEZUUXDUVXGUVYGUWVBGUW
+      VKPUVXGUWVIUWVMUUXDKUWVJNUUXDWTOQZXFPUVXGUVYMUVYBUWUEUWUHUVYCUVYAUVXGUVYH
+      NMUWVLWPUVXGUVYSUVXNUWUDUVXRVJUVXGUVYPUVXIUVYRIUVXMIUVXGUVYOWUTWVPLUVXGUV
+      YOUVVFWUTUVXGUVYNUVVEDUVXGUVYNUVVGUVVEUVXGUVYJUUXDUYBUWVNPUVXGUVUHUVVHUWV
+      HUVVIOQZPUVXGUVUHUVVKUWVHUVVLOQZXPUVXGUVYQUVXLUVXJVHUVXGUVYOWUTUVXKSUWVPX
+      RXRUWURTZUVXGUWUAUVXOUWUCIUVXQIUVXGUVYTWVMWVPLUVXGUVYTUVVOWVMUVXGUVYNUVVE
+      GUWVOPUVXGUVUHUVVPUWVHUVVQOQZXPUVXGUWUBUVXPUVXJVHUVXGUVYTWVMUVXKSUWVRXRXR
+      UWURTZRUVXGUWUFUVXTUWUGWVPUVXSWVPUVXGUVYHNNUWVLWPUVXGUVYSUVXNUWUDUVXRVKUW
+      VQUWVSRUVXGWVPXATTTQUVXGUVYEUUXFUVYDUVXGNINIYCUVXGININYDUWAYEYFVSYGYIQUVX
+      GUVYBUVYCUVYAUVXGNMNMYCUVXGMNMNUVRUWIYEYFVSYGYIQUVXGUVXTUVXSWVPUVXGNXAXSQ
+      UVXGUVXNUUWDUVXRUUWEVKUVXGUVXNUVWBUUWDUVXGUVXNUVWCUVWBUVXGUWSWVPUJUMZWWBY
+      OZUVXIVQUVXNUVWCKUVXGUWWAUVXIUVXGUWSUWVTWWBUUWBUWSWVQUVWFXMZUVXGUVUHUWVTU
+      WVHWUTWVMUWBOZUWVFYPUVXGUVUHUVXIUWVHWUTWVMUWCOWAUAUBAWUTWVPYQOUVXGBWUTWUO
+      UVWBUJAVLCUVWKUWVFUVWLUVXGUVWMVSXIQUVXGUVWAUUWDIUVXGUUVSUVWAUUWBUUVSWVQUV
+      UJXMUVWNOXSQUVXGUVXRUVWQUUWEUVXGUVXRUVWRUVWQUVXGUWSUWVTUVUGYOZUVXOVQUVXRU
+      VWRKUVXGUWWDUVXOUVXGUWSUWVTUVUGUWWBUWWCUWVGYPUVXGUVUHUVXOUWVHWUTWVMUWDOWA
+      UAUBAWVMWVPYQOUVXGBWVMWUOUVWQUJAVLCUVXBUWVGUVXCUVXGUVXDVSXIQUVXGUVWPUUWEI
+      UVXGUUVTUVWPUUWBUUVTWVQUVUMXMUVXEOXSQRQUVXGWUJUVXHUVXGWUJWVPXBEZUVXHUVXGV
+      UCWVPXBUWUJPUVXGUVUHUWWEUVXHKUWVHWUTWVMUWEOQXTQYAYJUWFUWGUWJUWHYSVYEVUFWU
+      HVVMIVYEVUFWUHHIJZHKZWUHVYEVUEUWWFHVYEVYDVYDVQVUEUWWFKVYEVYDVYDWURWURWAVU
+      CVUCUXDBUXDUWKUWLOWPUWWGWUHUWMVYEWUHUWNVSUWOUWPYSUWQUWR $.
+  $}
+
+  ${
+    $d a b c n p u v $.
+    $( The shift ` TBSh ` of bound variables of terms agrees on semiterms
+       with a primitive recursive function, see ~ prsyntbshval .  Foundation
+       proves the analogous fact in
+       Foundation/FirstOrder/Syntax/Classical/PrimrecCoding.lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntbshpr $p |- ( c e. NN0 |-> if ( c e. ( STerm ` c ) , ( TBSh ` c )
+        , 0 ) ) e. PrimRec $=
+      ( cn0 cv csterm cfv wcel ctbsh cc0 cif cmpt eqid prsyntbshcov ) ABACZMDEF
+      MGEHIJZANKL $.
+  $}
+
+  ${
+    $d c A $.
+    $d c N $.
+    $( The primitive recursive function ~ prsyntbshpr agrees with the shift
+       ` TBSh ` of bound variables on semiterms.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntbshval $p |- ( A e. ( STerm ` N ) -> ( ( c e. NN0 |-> if ( c e. (
+        STerm ` c ) , ( TBSh ` c ) , 0 ) ) ` A ) = ( TBSh ` A ) ) $=
+      ( csterm cfv wcel cn0 cv ctbsh cc0 cif cmpt cvv eqid wceq id fveq2d eqidd
+      eleq12d ifbieq12d stermelnn0 fvex c0ex ifex a1i fvmptd3 prsynstself eqtrd
+      iftrued ) ABDEFZACGCHZUKDEZFZUKIEZJKZLZEAADEZFZAIEZJKZUSUJCAUOUTGUPMUPNUK
+      AOZUMURUNJUSJVAUKAULUQVAPZVAUKADVBQSVAUKAIVBQVAJRTABUAUTMFUJURUSJAIUBUCUD
+      UEUFUJURUSJABUGUIUH $.
+  $}
+
+  ${
+    $d c f n t $.
+    $( There is a primitive recursive function that agrees with the shift `
+       TBSh ` of bound variables on all semiterms, namely ~ prsyntbshpr .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntbshex $p |- E. f e. PrimRec A. n e. NN0 A. t e. ( STerm ` n ) ( f
+        ` t ) = ( TBSh ` t ) $=
+      ( vc cn0 cv csterm cfv wcel ctbsh cc0 cmpt cprimrec wceq wral prsyntbshpr
+      cif wrex wa ralbidv simpr prsyntbshval rgen2 fveq1 eqeq1d rspcev mp2an
+      syl ) DEDFZUIGHIUIJHKQLZMIAFZUJHZUKJHZNZACFZGHZOZCEOZUKBFZHZUMNZAUPOZCEOZ
+      BMRDPUNCAEUPUOEIZUKUPIZSVEUNVDVEUAUKUODUBUHUCVCURBUJMUSUJNZVBUQCEVFVAUNAU
+      PVFUTULUMUKUSUJUDUETTUFUG $.
+  $}
+
+  ${
+    prsyntshf.f $e |- F = ( c e. NN0 |-> if ( c e. ( STerm ` c ) , ( TSh ` c )
+      , 0 ) ) $.
+    $( Lemma for ~ prsyntshpr :  the guarded shift ` TSh ` of free variables
+       maps ` NN0 ` to ` NN0 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntshf $p |- F : NN0 --> NN0 $=
+      ( cv csterm cfv wcel ctsh cc0 cif cn0 wf wa simpr stermoptshcl stermelnn0
+      wral syl wn 0nn0 a1i ifclda rgen fmpt mpbi ) BDZUFEFZGZUFHFZIJZKGZBKQKKAL
+      UKBKUFKGZUHUIIKULUHMZUIUGGZUIKGUMUHUNULUHNUFUFORUIUFPRIKGULUHSMTUAUBUCBKK
+      UJACUDUE $.
+  $}
+
+  ${
+    $d a b n p u v F $.
+    $d a b c n p u v $.
+    $d i x y $.
+    $d i x y F $.
+    $d i x y a $.
+    $d i x y b $.
+    $d i x y c $.
+    $d i x y n $.
+    $d i x y p $.
+    $d i x y u $.
+    $d i x y v $.
+    prsyntshcov.f $e |- F = ( c e. NN0 |-> if ( c e. ( STerm ` c ) , ( TSh ` c
+      ) , 0 ) ) $.
+    $( Lemma for ~ prsyntshpr :  the shift ` TSh ` of free variables,
+       guarded by the semiterm test ~ prsynstermpr , is primitive recursive by
+       course-of-values recursion ~ primreccov2 on the unfolded form with the
+       primitive recursive decodings in place of ` CTag ` , ` CArg ` , ` CFst `
+       and ` CSnd ` .  Every case of ~ sterminv is checked with the constructor
+       equations.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntshcov $p |- F e. PrimRec $=
+      ( cnc1st cfv co cnc2nd c1 cc0 cif wceq clt c4 c5 syl fveq2d eqtrd oveq12d
+      cmin ifbieq12d vv vu vp vx vi vy vn va vb cprimrec wcel prsyntshf cncpair
+      cn0 wf cv csterm cmpt cnpair caddc cfzo crab csn cun cr cinf cfvar cncnth
+      wbr cpln cmun cvv cmpo cid cres cseq id wa primrecmptid a1i primrecmpt1st
+      jca primrecmptpair prsynstermpr primrecmptco 1nn0 prsyncdec primrecmpt2nd
+      primrecmptconst 4nn0 primreccovlook 5nn0 primrecmptifeq 0nn0 simpl eqeq1d
+      primrecmptsuc nc1stpair oveq1d breq12d nc2ndpair eqidd ctsh eleq12d simpr
+      fvex c0ex ifex fvmptd3 wo czeron adantr simprd prsyncdecval breq1d oveq2d
+      wrex conen wne ltneii neneqd iffalsed eqcomd ex rexlimdva iftrued jaod c2
+      0re 1re necomi 2re c3 3re stermelnn0 w3a 3jca covlookf prsynstself eqtr4d
+      prsynfvarpr prsynunp prsynmptpln prsynmptmun simprr simprl cbvar sterminv
+      covhistcl w3o tcbvarval 0lt1 4pos 5pos tshbvar tcfvarval tshfvar df-zeron
+      2nn0 1lt2 2lt4 2lt5 tshzero df-onen 3nn0 1lt3 3lt4 tshone simpld tcplnval
+      3lt5 npaircl prsynunpval 1lt4 tcplncl tcplngt1 tcplngt2 tcmunval 1lt5 4re
+      tshpln 4lt5 tcmuncl tcmungt1 tcmungt2 tshmun rexlimdvva 3jaod mpd ifeq1da
+      eqid prsynstval wb prsynif10 bitrd ifbid primreccov2 ax-mp ) UNUNAUOZAUJU
+      KABCULUWSUAUBUCUPZDEZUXAUMFZBUNBUPZGEUXCDEUQEUKHIJURZEZHKZUXAUDUNUDUPZUEU
+      PZDEUXHGEUSFZHUTFKUEIUXGUXGUMFZVAFVBUXJVCVDVELVFURZEZDEZHKZUXLGEZHUTFZVGE
+      ZUXMMKZUXOUFUNUFUPZUXIKUEIUXSHUTFZUXTUMFZVAFVBUYAVCVDVELVFURZEZDEZUXALVIZ
+      UWTGEZUXAHSFZUYDSFZVHFZIJZUYCGEZUXALVIZUYFUYGUYKSFZVHFZIJZVJFZUXMNKZUYJUY
+      OVKFZUXAJZJZJZIJZUGUPZVUCUMFZUXDEZHKZVUCUXKEZDEZHKZVUGGEZHUTFZVGEZVUHMKZV
+      UJUYBEZDEZVUCLVIZVUCUBUAVLVLUAUPHSFAEUBUPUMFVMVNUNVOIVPZEZVUCHSFZVUOSFZVH
+      FZIJZVUNGEZVUCLVIZVURVUSVVCSFZVHFZIJZVJFZVUHNKZVVBVVGVKFZVUCJZJZJZIJZUGAU
+      CUWSVQUWSUCUNUXEURUJUKZUCUNHURUJUKZVRZUCUNVUAURUJUKZUCUNIURUJUKZVRZVRUCUN
+      VUBURUJUKUWSVVQVVTUWSVVOVVPUWSUCUNUXBURUJUKZUXDUJUKZVRVVOUWSVWAVWBUWSUCUN
+      UXAURUJUKZVWCVRVWAUWSVWCVWCUWSUCUNUWTURUJUKZVWCVWDUWSUCVSVTUCUWTWAOZVWEWB
+      UCUXAUXAWCOVWBUWSBWDVTWBUCUXBUXDWEOUWSHUNUKZVVPVWFUWSWFVTUCHWIOZWBUWSVVRV
+      VSUWSUCUNUXMURUJUKZVVPVRZUCUNUXQURUJUKZUCUNUYTURUJUKZVRZVRVVRUWSVWIVWLUWS
+      VWHVVPUWSUCUNUXLURUJUKZVWHUWSVWCUXKUJUKZVRVWMUWSVWCVWNVWEVWNUWSUDUEWGVTWB
+      UCUXAUXKWEOZUCUXLWAOZVWGWBUWSVWJVWKUWSUCUNUXPURUJUKZVGUJUKZVRVWJUWSVWQVWR
+      UWSUCUNUXOURUJUKZVWQUWSVWMVWSVWOUCUXLWHOZUCUXOWQOVWRUWSUUAVTWBUCUXPVGWEOU
+      WSVWHUCUNMURUJUKZVRZUCUNUYPURUJUKZUCUNUYSURUJUKZVRZVRVWKUWSVXBVXEUWSVWHVX
+      AVWPUWSMUNUKZVXAVXFUWSWJVTUCMWIOWBUWSVXCVXDUWSUCUNUYJURUJUKZUCUNUYOURUJUK
+      ZVRZVXCUWSVXGVXHUWSUCUNUYDURUJUKZVXGUWSUCUNUYCURUJUKZVXJUWSVWSUYBUJUKZVRV
+      XKUWSVWSVXLVWTVXLUWSUFUEUUBVTWBUCUXOUYBWEOZUCUYCWAOUYDUCWKOUWSUCUNUYKURUJ
+      UKZVXHUWSVXKVXNVXMUCUYCWHOUYKUCWKOWBZUCUYJUYOUUCOUWSVWHUCUNNURUJUKZVRZUCU
+      NUYRURUJUKZVWCVRZVRVXDUWSVXQVXSUWSVWHVXPVWPUWSNUNUKZVXPVXTUWSWLVTUCNWIOWB
+      UWSVXRVWCUWSVXIVXRVXOUCUYJUYOUUDOVWEWBWBUCUXMNUYRUXAWMOWBWBUCUXMMUYPUYSWM
+      OWBWBUCUXMHUXQUYTWMOUWSIUNUKZVVSVYAUWSWNVTUCIWIOWBWBUCUXEHVUAIWMOUWTVUCVU
+      RUMFZKZUWSVUCUNUKZVRZVRZUXFVUFVUAIVVMIVYFUXEVUEHVYFUXBVUDUXDVYFUXAVUCUXAV
+      UCUMVYFUXAVYBDEZVUCVYFUWTVYBDVYCVYEWOZPVYFVYDVURUNUKZVRZVYGVUCKVYFVYDVYIV
+      YCUWSVYDUUEZVYFVYEVYIVYFUWSVYDVYCUWSVYDUUFVYKWBUAUBAVUCUUIOWBZVUCVURWROQZ
+      VYMRPWPVYFUXNVUIUXQUYTVULVVLVYFUXMVUHHVYFUXLVUGDVYFUXAVUCUXKVYMPZPZWPVYFU
+      XPVUKVGVYFUXOVUJHUTVYFUXLVUGGVYNPZWSPVYFUXRVUMUYPUYSVVHVVKVYFUXMVUHMVYOWP
+      VYFUYJVVBUYOVVGVJVYFUYEVUPUYIIVVAIVYFUYDVUOUXAVUCLVYFUYCVUNDVYFUXOVUJUYBV
+      YPPZPZVYMWTVYFUYFVURUYHVUTVHVYFUYFVYBGEZVURVYFUWTVYBGVYHPVYFVYJVYSVURKVYL
+      VUCVURXAOQZVYFUYGVUSUYDVUOSVYFUXAVUCHSVYMWSZVYRRRVYFIXBZTZVYFUYLVVDUYNIVV
+      FIVYFUYKVVCUXAVUCLVYFUYCVUNGVYQPZVYMWTVYFUYFVURUYMVVEVHVYTVYFUYGVUSUYKVVC
+      SWUAWUDRRWUBTZRVYFUYQVVIUYRUXAVVJVUCVYFUXMVUHNVYOWPVYFUYJVVBUYOVVGVKWUCWU
+      ERVYMTTTWUBTVYEVUCAEZVUCVUCUQEZUKZVVMIJZVVNVYEWUFWUHVUCXCEZIJZWUIVYEBVUCU
+      XCUXCUQEZUKZUXCXCEZIJZWUKUNAVLCUXCVUCKZWUMWUHWUNIWUJIWUPUXCVUCWULWUGWUPVQ
+      ZWUPUXCVUCUQWUQPXDWUPUXCVUCXCWUQPWUPIXBTUWSVYDXEZWUKVLUKVYEWUHWUJIVUCXCXF
+      XGXHVTXIVYEWUHVVMWUJIVYEWUHVRZUHUPZVUCLVIZVUCWUTUUGEZKZVRZUHUNXQZVUCWUTVG
+      EZKZUHUNXQZXJZVUCXKKZVUCXRKZXJZVUCWUTUIUPZVJFZKZVUCWUTWVMVKFZKZXJZUIWUGXQ
+      UHWUGXQZUUJZVVMWUJKZWUSVYDWUHVRWVTWUSVYDWUHVYEVYDWUHWURXLVYEWUHXEWBVUCVUC
+      UHUIUUHOWUSWVIWWAWVLWVSWUSWVEWWAWVHWUSWVDWWAUHUNWUSWUTUNUKZVRZWVDWWAWWCWV
+      DVRZVVMWVBWUJWWDVVMINKZWUTUYBEZDEZWVBLVIZWVBVUQEZWVBHSFZWWGSFZVHFZIJZWWFG
+      EZWVBLVIZWWIWWJWWNSFZVHFZIJZVKFZWVBJZWVBWWDVVMIMKZWWMWWRVJFZWWTJZWWTWWDVV
+      MIHKZWUTHUTFZVGEZWXCJZWXCWWDVVMWVBUXKEZDEZHKZWXHGEZHUTFZVGEZWXIMKZWXKUYBE
+      ZDEZWVBLVIZWWIWWJWXPSFZVHFZIJZWXOGEZWVBLVIZWWIWWJWYASFZVHFZIJZVJFZWXINKZW
+      XTWYEVKFZWVBJZJZJWXGWWDVUIWXJVULVVLWXMWYJWWDVUHWXIHWWDVUGWXHDWWDVUCWVBUXK
+      WWDWVAWVCWWCWVDXEXMZPZPZWPWWDVUKWXLVGWWDVUJWXKHUTWWDVUGWXHGWYLPZWSPWWDVUM
+      WXNVVHVVKWYFWYIWWDVUHWXIMWYMWPWWDVVBWXTVVGWYEVJWWDVUPWXQVVAIWXSIWWDVUOWXP
+      VUCWVBLWWDVUNWXODWWDVUJWXKUYBWYNPZPZWYKWTWWDVURWWIVUTWXRVHWWDVUCWVBVUQWYK
+      PZWWDVUSWWJVUOWXPSWWDVUCWVBHSWYKWSZWYPRRWWDIXBZTZWWDVVDWYBVVFIWYDIWWDVVCW
+      YAVUCWVBLWWDVUNWXOGWYOPZWYKWTWWDVURWWIVVEWYCVHWYQWWDVUSWWJVVCWYASWYRXUARR
+      WYSTZRWWDVVIWYGVVJVUCWYHWVBWWDVUHWXINWYMWPWWDVVBWXTVVGWYEVKWYTXUBRWYKTTTW
+      WDWXJWXDWXMWYJWXFWXCWWDWXIIHWWDWXIIWUTUMFZDEZIWWDWXHXUCDWWDWXHIWUTUSFHUTF
+      ZUXKEZXUCWWDWVBXUEUXKWWDWWBWVBXUEKWWCWWBWVDWUSWWBXEZXLZWUTUUKOPWWDVYAWWBV
+      RZXUFXUCKWWDVYAWWBVYAWWDWNVTXUHWBZUDWUTIUEXNOQZPWWDXUIXUDIKXUJIWUTWROQZWP
+      WWDWXLWXEVGWWDWXKWUTHUTWWDWXKXUCGEZWUTWWDWXHXUCGXUKPWWDXUIXUMWUTKXUJIWUTX
+      AOQZWSPWWDWXNWXAWYFWYIWXBWWTWWDWXIIMXULWPWWDWXTWWMWYEWWRVJWWDWXQWWHWXSIWW
+      LIWWDWXPWWGWVBLWWDWXOWWFDWWDWXKWUTUYBXUNPZPZXOWWDWXRWWKWWIVHWWDWXPWWGWWJS
+      XUPXPXPWYSTZWWDWYBWWOWYDIWWQIWWDWYAWWNWVBLWWDWXOWWFGXUOPZXOWWDWYCWWPWWIVH
+      WWDWYAWWNWWJSXURXPXPWYSTZRWWDWYGWWEWYHWVBWWSWVBWWDWXIINXULWPWWDWXTWWMWYEW
+      WRVKXUQXUSRWWDWVBXBTTTQWWDWXDWXFWXCWWDIHIHXSWWDIHYIUULXTVTYAYBQWWDWXAWXBW
+      WTWWDIMIMXSWWDIMYIUUMXTVTYAYBQWWDWWEWWSWVBWWDININXSWWDINYIUUNXTVTYAYBQWWD
+      WUJWVBWWDWUJWVBXCEZWVBWWDVUCWVBXCWYKPWWDWWBXUTWVBKXUHWUTUUOOQYCQYDYEWUSWV
+      GWWAUHUNWWCWVGWWAWWCWVGVRZVVMWXFWUJXVAVVMHHKZWXFHMKZWWGWVFLVIZWVFVUQEZWVF
+      HSFZWWGSFZVHFZIJZWWNWVFLVIZXVEXVFWWNSFZVHFZIJZVJFZHNKZXVIXVMVKFZWVFJZJZJZ
+      WXFXVAVVMWVFUXKEZDEZHKZXVTGEZHUTFZVGEZXWAMKZXWCUYBEZDEZWVFLVIZXVEXVFXWHSF
+      ZVHFZIJZXWGGEZWVFLVIZXVEXVFXWMSFZVHFZIJZVJFZXWANKZXWLXWQVKFZWVFJZJZJXVSXV
+      AVUIXWBVULVVLXWEXXBXVAVUHXWAHXVAVUGXVTDXVAVUCWVFUXKWWCWVGXEZPZPZWPXVAVUKX
+      WDVGXVAVUJXWCHUTXVAVUGXVTGXXDPZWSPXVAVUMXWFVVHVVKXWRXXAXVAVUHXWAMXXEWPXVA
+      VVBXWLVVGXWQVJXVAVUPXWIVVAIXWKIXVAVUOXWHVUCWVFLXVAVUNXWGDXVAVUJXWCUYBXXFP
+      ZPZXXCWTXVAVURXVEVUTXWJVHXVAVUCWVFVUQXXCPZXVAVUSXVFVUOXWHSXVAVUCWVFHSXXCW
+      SZXXHRRXVAIXBZTZXVAVVDXWNVVFIXWPIXVAVVCXWMVUCWVFLXVAVUNXWGGXXGPZXXCWTXVAV
+      URXVEVVEXWOVHXXIXVAVUSXVFVVCXWMSXXJXXMRRXXKTZRXVAVVIXWSVVJVUCXWTWVFXVAVUH
+      XWANXXEWPXVAVVBXWLVVGXWQVKXXLXXNRXXCTTTXVAXWBXVBXWEXXBWXFXVRXVAXWAHHXVAXW
+      AHWUTUMFZDEZHXVAXVTXXODXVAXVTHWUTUSFHUTFZUXKEZXXOXVAWVFXXQUXKXVAWWBWVFXXQ
+      KWWCWWBWVGXUGXLZWUTUUPOPXVAVWFWWBVRZXXRXXOKXVAVWFWWBVWFXVAWFVTXXSWBZUDWUT
+      HUEXNOQZPXVAXXTXXPHKXYAHWUTWROQZWPXVAXWDWXEVGXVAXWCWUTHUTXVAXWCXXOGEZWUTX
+      VAXVTXXOGXYBPXVAXXTXYDWUTKXYAHWUTXAOQZWSPXVAXWFXVCXWRXXAXVNXVQXVAXWAHMXYC
+      WPXVAXWLXVIXWQXVMVJXVAXWIXVDXWKIXVHIXVAXWHWWGWVFLXVAXWGWWFDXVAXWCWUTUYBXY
+      EPZPZXOXVAXWJXVGXVEVHXVAXWHWWGXVFSXYGXPXPXXKTZXVAXWNXVJXWPIXVLIXVAXWMWWNW
+      VFLXVAXWGWWFGXYFPZXOXVAXWOXVKXVEVHXVAXWMWWNXVFSXYIXPXPXXKTZRXVAXWSXVOXWTW
+      VFXVPWVFXVAXWAHNXYCWPXVAXWLXVIXWQXVMVKXYHXYJRXVAWVFXBTTTQXVAXVBWXFXVRXVAH
+      XBYFQXVAWUJWXFXVAWUJWVFXCEZWXFXVAVUCWVFXCXXCPXVAWWBXYKWXFKXXSWUTUUQOQYCQY
+      DYEYGWUSWVJWWAWVKWUSWVJWWAWUSWVJVRZVVMXKWUJXYLVVMYHNKZIUYBEZDEZXKLVIZXKVU
+      QEZXKHSFZXYOSFZVHFZIJZXYNGEZXKLVIZXYQXYRYUBSFZVHFZIJZVKFZXKJZXKXYLVVMYHMK
+      ZYUAYUFVJFZYUHJZYUHXYLVVMYHHKZIHUTFZVGEZYUKJZYUKXYLVVMXKUXKEZDEZHKZYUPGEZ
+      HUTFZVGEZYUQMKZYUSUYBEZDEZXKLVIZXYQXYRYVDSFZVHFZIJZYVCGEZXKLVIZXYQXYRYVIS
+      FZVHFZIJZVJFZYUQNKZYVHYVMVKFZXKJZJZJYUOXYLVUIYURVULVVLYVAYVRXYLVUHYUQHXYL
+      VUGYUPDXYLVUCXKUXKWUSWVJXEZPZPZWPXYLVUKYUTVGXYLVUJYUSHUTXYLVUGYUPGYVTPZWS
+      PXYLVUMYVBVVHVVKYVNYVQXYLVUHYUQMYWAWPXYLVVBYVHVVGYVMVJXYLVUPYVEVVAIYVGIXY
+      LVUOYVDVUCXKLXYLVUNYVCDXYLVUJYUSUYBYWBPZPZYVSWTXYLVURXYQVUTYVFVHXYLVUCXKV
+      UQYVSPZXYLVUSXYRVUOYVDSXYLVUCXKHSYVSWSZYWDRRXYLIXBZTZXYLVVDYVJVVFIYVLIXYL
+      VVCYVIVUCXKLXYLVUNYVCGYWCPZYVSWTXYLVURXYQVVEYVKVHYWEXYLVUSXYRVVCYVISYWFYW
+      IRRYWGTZRXYLVVIYVOVVJVUCYVPXKXYLVUHYUQNYWAWPXYLVVBYVHVVGYVMVKYWHYWJRYVSTT
+      TXYLYURYULYVAYVRYUNYUKXYLYUQYHHXYLYUQYHIUMFZDEZYHXYLYUPYWKDXYLYUPYHIUSFHU
+      TFZUXKEZYWKXYLXKYWMUXKXKYWMKXYLUURVTPXYLYHUNUKZVYAVRZYWNYWKKXYLYWOVYAYWOX
+      YLUUSVTVYAXYLWNVTWBZUDIYHUEXNOQZPXYLYWPYWLYHKYWQYHIWROQZWPXYLYUTYUMVGXYLY
+      USIHUTXYLYUSYWKGEZIXYLYUPYWKGYWRPXYLYWPYWTIKYWQYHIXAOQZWSPXYLYVBYUIYVNYVQ
+      YUJYUHXYLYUQYHMYWSWPXYLYVHYUAYVMYUFVJXYLYVEXYPYVGIXYTIXYLYVDXYOXKLXYLYVCX
+      YNDXYLYUSIUYBYXAPZPZXOXYLYVFXYSXYQVHXYLYVDXYOXYRSYXCXPXPYWGTZXYLYVJYUCYVL
+      IYUEIXYLYVIYUBXKLXYLYVCXYNGYXBPZXOXYLYVKYUDXYQVHXYLYVIYUBXYRSYXEXPXPYWGTZ
+      RXYLYVOXYMYVPXKYUGXKXYLYUQYHNYWSWPXYLYVHYUAYVMYUFVKYXDYXFRXYLXKXBTTTQXYLY
+      ULYUNYUKXYLYHHYHHXSXYLHYHHYHYJUUTXTYKVTYAYBQXYLYUIYUJYUHXYLYHMYHMXSXYLYHM
+      YLUVAXTVTYAYBQXYLXYMYUGXKXYLYHNYHNXSXYLYHNYLUVBXTVTYAYBQXYLWUJXKXYLWUJXKX
+      CEZXKXYLVUCXKXCYVSPYXGXKKXYLUVCVTQYCQYDWUSWVKWWAWUSWVKVRZVVMXRWUJYXHVVMYM
+      NKZXYOXRLVIZXRVUQEZXRHSFZXYOSFZVHFZIJZYUBXRLVIZYXKYXLYUBSFZVHFZIJZVKFZXRJ
+      ZXRYXHVVMYMMKZYXOYXSVJFZYYAJZYYAYXHVVMYMHKZYUNYYDJZYYDYXHVVMXRUXKEZDEZHKZ
+      YYGGEZHUTFZVGEZYYHMKZYYJUYBEZDEZXRLVIZYXKYXLYYOSFZVHFZIJZYYNGEZXRLVIZYXKY
+      XLYYTSFZVHFZIJZVJFZYYHNKZYYSUUUDVKFZXRJZJZJYYFYXHVUIYYIVULVVLYYLUUUIYXHVU
+      HYYHHYXHVUGYYGDYXHVUCXRUXKWUSWVKXEZPZPZWPYXHVUKYYKVGYXHVUJYYJHUTYXHVUGYYG
+      GUUUKPZWSPYXHVUMYYMVVHVVKUUUEUUUHYXHVUHYYHMUUULWPYXHVVBYYSVVGUUUDVJYXHVUP
+      YYPVVAIYYRIYXHVUOYYOVUCXRLYXHVUNYYNDYXHVUJYYJUYBUUUMPZPZUUUJWTYXHVURYXKVU
+      TYYQVHYXHVUCXRVUQUUUJPZYXHVUSYXLVUOYYOSYXHVUCXRHSUUUJWSZUUUORRYXHIXBZTZYX
+      HVVDUUUAVVFIUUUCIYXHVVCYYTVUCXRLYXHVUNYYNGUUUNPZUUUJWTYXHVURYXKVVEUUUBVHU
+      UUPYXHVUSYXLVVCYYTSUUUQUUUTRRUUURTZRYXHVVIUUUFVVJVUCUUUGXRYXHVUHYYHNUUULW
+      PYXHVVBYYSVVGUUUDVKUUUSUUVARUUUJTTTYXHYYIYYEYYLUUUIYUNYYDYXHYYHYMHYXHYYHY
+      MIUMFZDEZYMYXHYYGUUVBDYXHYYGYMIUSFHUTFZUXKEZUUVBYXHXRUUVDUXKXRUUVDKYXHUVD
+      VTPYXHYMUNUKZVYAVRZUUVEUUVBKYXHUUVFVYAUUVFYXHUVEVTVYAYXHWNVTWBZUDIYMUEXNO
+      QZPYXHUUVGUUVCYMKUUVHYMIWROQZWPYXHYYKYUMVGYXHYYJIHUTYXHYYJUUVBGEZIYXHYYGU
+      UVBGUUVIPYXHUUVGUUVKIKUUVHYMIXAOQZWSPYXHYYMYYBUUUEUUUHYYCYYAYXHYYHYMMUUVJ
+      WPYXHYYSYXOUUUDYXSVJYXHYYPYXJYYRIYXNIYXHYYOXYOXRLYXHYYNXYNDYXHYYJIUYBUUVL
+      PZPZXOYXHYYQYXMYXKVHYXHYYOXYOYXLSUUVNXPXPUUURTZYXHUUUAYXPUUUCIYXRIYXHYYTY
+      UBXRLYXHYYNXYNGUUVMPZXOYXHUUUBYXQYXKVHYXHYYTYUBYXLSUUVPXPXPUUURTZRYXHUUUF
+      YXIUUUGXRYXTXRYXHYYHYMNUUVJWPYXHYYSYXOUUUDYXSVKUUVOUUVQRYXHXRXBTTTQYXHYYE
+      YUNYYDYXHYMHYMHXSYXHHYMHYMYJUVFXTYKVTYAYBQYXHYYBYYCYYAYXHYMMYMMXSYXHYMMYN
+      UVGXTVTYAYBQYXHYXIYXTXRYXHYMNYMNXSYXHYMNYNUVKXTVTYAYBQYXHWUJXRYXHWUJXRXCE
+      ZXRYXHVUCXRXCUUUJPUUVRXRKYXHUVHVTQYCQYDYGWUSWVRWWAUHUIWUGWUGWUSWUTWUGUKZW
+      VMWUGUKZVRZVRZWVOWWAWVQUUWBWVOWWAUUWBWVOVRZVVMWUTXCEZWVMXCEZVJFZWUJUUWCVV
+      MWUTWVNLVIZWVNVUQEZWVNHSFZWUTSFZVHFZIJZWVMWVNLVIZUUWHUUWIWVMSFZVHFZIJZVJF
+      ZUUWFUUWCVVMMMKZUUWQMNKZUUWLUUWPVKFZWVNJZJZUUWQUUWCVVMMHKZWUTWVMUSFZHUTFZ
+      VGEZUUXBJZUUXBUUWCVVMWVNUXKEZDEZHKZUUXHGEZHUTFZVGEZUUXIMKZUUXKUYBEZDEZWVN
+      LVIZUUWHUUWIUUXPSFZVHFZIJZUUXOGEZWVNLVIZUUWHUUWIUUYASFZVHFZIJZVJFZUUXINKZ
+      UUXTUUYEVKFZWVNJZJZJUUXGUUWCVUIUUXJVULVVLUUXMUUYJUUWCVUHUUXIHUUWCVUGUUXHD
+      UUWCVUCWVNUXKUUWBWVOXEZPZPZWPUUWCVUKUUXLVGUUWCVUJUUXKHUTUUWCVUGUUXHGUUYLP
+      ZWSPUUWCVUMUUXNVVHVVKUUYFUUYIUUWCVUHUUXIMUUYMWPUUWCVVBUUXTVVGUUYEVJUUWCVU
+      PUUXQVVAIUUXSIUUWCVUOUUXPVUCWVNLUUWCVUNUUXODUUWCVUJUUXKUYBUUYNPZPZUUYKWTU
+      UWCVURUUWHVUTUUXRVHUUWCVUCWVNVUQUUYKPZUUWCVUSUUWIVUOUUXPSUUWCVUCWVNHSUUYK
+      WSZUUYPRRUUWCIXBZTZUUWCVVDUUYBVVFIUUYDIUUWCVVCUUYAVUCWVNLUUWCVUNUUXOGUUYO
+      PZUUYKWTUUWCVURUUWHVVEUUYCVHUUYQUUWCVUSUUWIVVCUUYASUUYRUVUARRUUYSTZRUUWCV
+      VIUUYGVVJVUCUUYHWVNUUWCVUHUUXINUUYMWPUUWCVVBUUXTVVGUUYEVKUUYTUVUBRUUYKTTT
+      UUWCUUXJUUXCUUXMUUYJUUXFUUXBUUWCUUXIMHUUWCUUXIMUUXDUMFZDEZMUUWCUUXHUVUCDU
+      UWCUUXHMUUXDUSFHUTFZUXKEZUVUCUUWCWVNUVUEUXKUUWCWWBWVMUNUKZVRZWVNUVUEKUUWC
+      WWBUVUGUUWBWWBWVOUUWBUUVSWWBUUWBUUVSUUVTWUSUUWAXEZUVIZWUTVUCYOOZXLZUUWBUV
+      UGWVOUUWBUUVTUVUGUUWBUUVSUUVTUVUIXMZWVMVUCYOOZXLZWBZWUTWVMUVJOPUUWCVXFUUX
+      DUNUKZVRZUVUFUVUCKUUWCVXFUVUQVXFUUWCWJVTUUWCUVUHUVUQUVUPWUTWVMUVLZOWBZUDU
+      UXDMUEXNOQZPUUWCUVURUVUDMKUVUTMUUXDWROQZWPUUWCUUXLUUXEVGUUWCUUXKUUXDHUTUU
+      WCUUXKUVUCGEZUUXDUUWCUUXHUVUCGUVVAPUUWCUVURUVVCUUXDKUVUTMUUXDXAOQZWSPUUWC
+      UUXNUUWRUUYFUUYIUUWQUUXAUUWCUUXIMMUVVBWPUUWCUUXTUUWLUUYEUUWPVJUUWCUUXQUUW
+      GUUXSIUUWKIUUWCUUXPWUTWVNLUUWCUUXPWUTWVMUMFZDEZWUTUUWCUUXOUVVEDUUWCUUXOUU
+      XDUYBEZUVVEUUWCUUXKUUXDUYBUVVDPUUWCUVUHUVVGUVVEKZUVUPUFWUTWVMUEUVMZOQZPUU
+      WCUVUHUVVFWUTKZUVUPWUTWVMWRZOQZXOUUWCUUXRUUWJUUWHVHUUWCUUXPWUTUUWISUVVMXP
+      XPUUYSTZUUWCUUYBUUWMUUYDIUUWOIUUWCUUYAWVMWVNLUUWCUUYAUVVEGEZWVMUUWCUUXOUV
+      VEGUVVJPUUWCUVUHUVVOWVMKZUVUPWUTWVMXAZOQZXOUUWCUUYCUUWNUUWHVHUUWCUUYAWVMU
+      UWISUVVRXPXPUUYSTZRUUWCUUYGUUWSUUYHWVNUUWTWVNUUWCUUXIMNUVVBWPUUWCUUXTUUWL
+      UUYEUUWPVKUVVNUVVSRUUWCWVNXBTTTQUUWCUUXCUUXFUUXBUUWCMHMHXSUUWCHMHMYJUVNXT
+      YKVTYAYBQUUWCUUWRUUWQUUXAUUWCMXBYFQUUWCUUWLUUWDUUWPUUWEVJUUWCUUWLWUTWUTUQ
+      EZUKZUUWDIJZUUWDUUWCUUWLWUTAEZUVWBUUWCUWSWVNUNUKZWWBYPZUUWGVRUUWLUVWCKUUW
+      CUVWEUUWGUUWCUWSUVWDWWBUUWBUWSWVOWUSUWSUUWAVYEUWSWUHUWSVYDWOXLXLZXLZUUWCU
+      VUHUVWDUVUPWUTWVMUVOOZUVULYQUUWCUVUHUUWGUVUPWUTWVMUVPOWBUAUBAWUTWVNYROUUW
+      CBWUTWUOUVWBUNAVLCUXCWUTKZWUMUVWAWUNIUUWDIUVWIUXCWUTWULUVVTUVWIVQZUVWIUXC
+      WUTUQUVWJPXDUVWIUXCWUTXCUVWJPUVWIIXBTZUVULUVWBVLUKZUUWCUVWAUUWDIWUTXCXFXG
+      XHZVTXIQUUWCUVWAUUWDIUUWCUUVSUVWAUUWBUUVSWVOUVUJXLWUTVUCYSZOYFQUUWCUUWPWV
+      MWVMUQEZUKZUUWEIJZUUWEUUWCUUWPWVMAEZUVWQUUWCUWSUVWDUVUGYPZUUWMVRUUWPUVWRK
+      UUWCUVWSUUWMUUWCUWSUVWDUVUGUVWGUVWHUVUOYQUUWCUVUHUUWMUVUPWUTWVMUVQOWBUAUB
+      AWVMWVNYROUUWCBWVMWUOUVWQUNAVLCUXCWVMKZWUMUVWPWUNIUUWEIUVWTUXCWVMWULUVWOU
+      VWTVQZUVWTUXCWVMUQUVXAPXDUVWTUXCWVMXCUVXAPUVWTIXBTZUVUOUVWQVLUKZUUWCUVWPU
+      UWEIWVMXCXFXGXHZVTXIQUUWCUVWPUUWEIUUWCUUVTUVWPUUWBUUVTWVOUVUMXLWVMVUCYSZO
+      YFQRQUUWCWUJUUWFUUWCWUJWVNXCEZUUWFUUWCVUCWVNXCUUYKPUUWCUVUHUVXFUUWFKUVUPW
+      UTWVMUWAOQYCQYDUUWBWVQWWAUUWBWVQVRZVVMUUWDUUWEVKFZWUJUVXGVVMWUTWVPLVIZWVP
+      VUQEZWVPHSFZWUTSFZVHFZIJZWVMWVPLVIZUVXJUVXKWVMSFZVHFZIJZVKFZUVXHUVXGVVMNN
+      KZUVXSWVPJZUVXSUVXGVVMNMKZUVXNUVXRVJFZUVYAJZUVYAUVXGVVMNHKZUUXFUVYDJZUVYD
+      UVXGVVMWVPUXKEZDEZHKZUVYGGEZHUTFZVGEZUVYHMKZUVYJUYBEZDEZWVPLVIZUVXJUVXKUV
+      YOSFZVHFZIJZUVYNGEZWVPLVIZUVXJUVXKUVYTSFZVHFZIJZVJFZUVYHNKZUVYSUWUDVKFZWV
+      PJZJZJUVYFUVXGVUIUVYIVULVVLUVYLUWUIUVXGVUHUVYHHUVXGVUGUVYGDUVXGVUCWVPUXKU
+      UWBWVQXEZPZPZWPUVXGVUKUVYKVGUVXGVUJUVYJHUTUVXGVUGUVYGGUWUKPZWSPUVXGVUMUVY
+      MVVHVVKUWUEUWUHUVXGVUHUVYHMUWULWPUVXGVVBUVYSVVGUWUDVJUVXGVUPUVYPVVAIUVYRI
+      UVXGVUOUVYOVUCWVPLUVXGVUNUVYNDUVXGVUJUVYJUYBUWUMPZPZUWUJWTUVXGVURUVXJVUTU
+      VYQVHUVXGVUCWVPVUQUWUJPZUVXGVUSUVXKVUOUVYOSUVXGVUCWVPHSUWUJWSZUWUORRUVXGI
+      XBZTZUVXGVVDUWUAVVFIUWUCIUVXGVVCUVYTVUCWVPLUVXGVUNUVYNGUWUNPZUWUJWTUVXGVU
+      RUVXJVVEUWUBVHUWUPUVXGVUSUVXKVVCUVYTSUWUQUWUTRRUWURTZRUVXGVVIUWUFVVJVUCUW
+      UGWVPUVXGVUHUVYHNUWULWPUVXGVVBUVYSVVGUWUDVKUWUSUWVARUWUJTTTUVXGUVYIUVYEUV
+      YLUWUIUUXFUVYDUVXGUVYHNHUVXGUVYHNUUXDUMFZDEZNUVXGUVYGUWVBDUVXGUVYGNUUXDUS
+      FHUTFZUXKEZUWVBUVXGWVPUWVDUXKUVXGUVUHWVPUWVDKUVXGWWBUVUGUUWBWWBWVQUVUKXLZ
+      UUWBUVUGWVQUVUNXLZWBZWUTWVMUVROPUVXGVXTUVUQVRZUWVEUWVBKUVXGVXTUVUQVXTUVXG
+      WLVTUVXGUVUHUVUQUWVHUVUSOWBZUDUUXDNUEXNOQZPUVXGUWVIUWVCNKUWVJNUUXDWROQZWP
+      UVXGUVYKUUXEVGUVXGUVYJUUXDHUTUVXGUVYJUWVBGEZUUXDUVXGUVYGUWVBGUWVKPUVXGUWV
+      IUWVMUUXDKUWVJNUUXDXAOQZWSPUVXGUVYMUVYBUWUEUWUHUVYCUVYAUVXGUVYHNMUWVLWPUV
+      XGUVYSUVXNUWUDUVXRVJUVXGUVYPUVXIUVYRIUVXMIUVXGUVYOWUTWVPLUVXGUVYOUVVFWUTU
+      VXGUVYNUVVEDUVXGUVYNUVVGUVVEUVXGUVYJUUXDUYBUWVNPUVXGUVUHUVVHUWVHUVVIOQZPU
+      VXGUVUHUVVKUWVHUVVLOQZXOUVXGUVYQUVXLUVXJVHUVXGUVYOWUTUVXKSUWVPXPXPUWURTZU
+      VXGUWUAUVXOUWUCIUVXQIUVXGUVYTWVMWVPLUVXGUVYTUVVOWVMUVXGUVYNUVVEGUWVOPUVXG
+      UVUHUVVPUWVHUVVQOQZXOUVXGUWUBUVXPUVXJVHUVXGUVYTWVMUVXKSUWVRXPXPUWURTZRUVX
+      GUWUFUVXTUWUGWVPUVXSWVPUVXGUVYHNNUWVLWPUVXGUVYSUVXNUWUDUVXRVKUWVQUWVSRUVX
+      GWVPXBTTTQUVXGUVYEUUXFUVYDUVXGNHNHXSUVXGHNHNYJUVSXTYKVTYAYBQUVXGUVYBUVYCU
+      VYAUVXGNMNMXSUVXGMNMNUVTUWBXTYKVTYAYBQUVXGUVXTUVXSWVPUVXGNXBYFQUVXGUVXNUU
+      WDUVXRUUWEVKUVXGUVXNUVWBUUWDUVXGUVXNUVWCUVWBUVXGUWSWVPUNUKZWWBYPZUVXIVRUV
+      XNUVWCKUVXGUWWAUVXIUVXGUWSUWVTWWBUUWBUWSWVQUVWFXLZUVXGUVUHUWVTUWVHWUTWVMU
+      WCOZUWVFYQUVXGUVUHUVXIUWVHWUTWVMUWDOWBUAUBAWUTWVPYROUVXGBWUTWUOUVWBUNAVLC
+      UVWKUWVFUVWLUVXGUVWMVTXIQUVXGUVWAUUWDIUVXGUUVSUVWAUUWBUUVSWVQUVUJXLUVWNOY
+      FQUVXGUVXRUVWQUUWEUVXGUVXRUVWRUVWQUVXGUWSUWVTUVUGYPZUVXOVRUVXRUVWRKUVXGUW
+      WDUVXOUVXGUWSUWVTUVUGUWWBUWWCUWVGYQUVXGUVUHUVXOUWVHWUTWVMUWEOWBUAUBAWVMWV
+      PYROUVXGBWVMWUOUVWQUNAVLCUVXBUWVGUVXCUVXGUVXDVTXIQUVXGUVWPUUWEIUVXGUUVTUV
+      WPUUWBUUVTWVQUVUMXLUVXEOYFQRQUVXGWUJUVXHUVXGWUJWVPXCEZUVXHUVXGVUCWVPXCUWU
+      JPUVXGUVUHUWWEUVXHKUWVHWUTWVMUWFOQYCQYDYGUWGUWHUWIUWJYTVYEVUFWUHVVMIVYEVU
+      FWUHHIJZHKZWUHVYEVUEUWWFHVYEVYDVYDVRVUEUWWFKVYEVYDVYDWURWURWBVUCVUCUXDBUX
+      DUWKUWLOWPUWWGWUHUWMVYEWUHUWNVTUWOUWPYTUWQUWR $.
+  $}
+
+  ${
+    $d a b c n p u v $.
+    $( The shift ` TSh ` of free variables of terms agrees on semiterms with
+       a primitive recursive function, see ~ prsyntshval .  Foundation proves
+       the analogous fact in
+       Foundation/FirstOrder/Syntax/Classical/PrimrecCoding.lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntshpr $p |- ( c e. NN0 |-> if ( c e. ( STerm ` c ) , ( TSh ` c ) ,
+        0 ) ) e. PrimRec $=
+      ( cn0 cv csterm cfv wcel ctsh cc0 cif cmpt eqid prsyntshcov ) ABACZMDEFMG
+      EHIJZANKL $.
+  $}
+
+  ${
+    $d c A $.
+    $d c N $.
+    $( The primitive recursive function ~ prsyntshpr agrees with the shift `
+       TSh ` of free variables on semiterms.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntshval $p |- ( A e. ( STerm ` N ) -> ( ( c e. NN0 |-> if ( c e. (
+        STerm ` c ) , ( TSh ` c ) , 0 ) ) ` A ) = ( TSh ` A ) ) $=
+      ( csterm cfv wcel cn0 cv ctsh cc0 cif cmpt cvv eqid wceq id eleq12d eqidd
+      fveq2d ifbieq12d stermelnn0 fvex c0ex ifex a1i fvmptd3 prsynstself eqtrd
+      iftrued ) ABDEFZACGCHZUKDEZFZUKIEZJKZLZEAADEZFZAIEZJKZUSUJCAUOUTGUPMUPNUK
+      AOZUMURUNJUSJVAUKAULUQVAPZVAUKADVBSQVAUKAIVBSVAJRTABUAUTMFUJURUSJAIUBUCUD
+      UEUFUJURUSJABUGUIUH $.
+  $}
+
+  ${
+    $d c f n t $.
+    $( There is a primitive recursive function that agrees with the shift `
+       TSh ` of free variables on all semiterms, namely ~ prsyntshpr .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntshex $p |- E. f e. PrimRec A. n e. NN0 A. t e. ( STerm ` n ) ( f
+        ` t ) = ( TSh ` t ) $=
+      ( vc cn0 csterm cfv wcel ctsh cc0 cmpt cprimrec wceq wral wrex prsyntshpr
+      cv cif wa ralbidv simpr prsyntshval syl rgen2 fveq1 eqeq1d rspcev mp2an )
+      DEDQZUIFGHUIIGJRKZLHAQZUJGZUKIGZMZACQZFGZNZCENZUKBQZGZUMMZAUPNZCENZBLODPU
+      NCAEUPUOEHZUKUPHZSVEUNVDVEUAUKUODUBUCUDVCURBUJLUSUJMZVBUQCEVFVAUNAUPVFUTU
+      LUMUKUSUJUEUFTTUGUH $.
+  $}
+
+  ${
+    prsyntsubstf.guardedsubstitution $e |- F = ( c e. NN0 |-> if ( ( NC2nd ` c
+      ) e. ( STerm ` ( NC2nd ` c ) ) , ( ( ( NC1st ` ( NC1st ` c ) ) TSubst (
+      NC2nd ` ( NC1st ` c ) ) ) ` ( NC2nd ` c ) ) , 0 ) ) $.
+    $( Lemma for ~ prsyntsubstpr :  the guarded substitution maps ` NN0 ` to
+       ` NN0 ` , by ~ prsyntsubstcl .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntsubstf $p |- F : NN0 --> NN0 $=
+      ( cv cnc2nd cfv csterm wcel cnc1st ctsubst co cc0 cif cn0 wral wf nc1stcl
+      wa w3a syl simpr id adantr nc2ndcl 3jca prsyntsubstcl wn 0nn0 ifclda rgen
+      a1i fmpt mpbi ) BDZEFZUOGFHZUOUNIFZIFZUQEFZJKFZLMZNHZBNONNAPVBBNUNNHZUPUT
+      LNVCUPRZUPURNHZUSNHZSUTNHVDUPVEVFVCUPUAVDUQNHZVEVDVCVGVCVCUPVCUBUCUNQTZUQ
+      QTVDVGVFVHUQUDTUEUOUSURUOUFTLNHVCUPUGRUHUKUIUJBNNVAACULUM $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    prsyntsubstpv.guardedsubstitution $e |- F = ( c e. NN0 |-> if ( ( NC2nd ` c
+      ) e. ( STerm ` ( NC2nd ` c ) ) , ( ( ( NC1st ` ( NC1st ` c ) ) TSubst (
+      NC2nd ` ( NC1st ` c ) ) ) ` ( NC2nd ` c ) ) , 0 ) ) $.
+    $( Lemma for ~ prsyntsubstpr :  the value of the guarded substitution at
+       a pair of the parameters and the term.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntsubstpv $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( F ` ( A NCPair B )
+        ) = if ( B e. ( STerm ` B ) , ( ( ( NC1st ` A ) TSubst ( NC2nd ` A ) )
+        ` B ) , 0 ) ) $=
+      ( cn0 wcel co cfv cnc2nd csterm cnc1st ctsubst cc0 cif cvv fveq2d eleq12d
+      oveq12d fveq12d wa cncpair cv wceq eqidd ifbieq12d ncpaircl fvex c0ex a1i
+      id ifex fvmptd3 nc2ndpair nc1stpair eqtrd ) AFGBFGUAZABUBHZCIURJIZUSKIZGZ
+      USURLIZLIZVBJIZMHZIZNOZBBKIZGZBALIZAJIZMHZIZNOUQDURDUCZJIZVOKIZGZVOVNLIZL
+      IZVRJIZMHZIZNOVGFCPEVNURUDZVQVAWBNVFNWCVOUSVPUTWCVNURJWCUKZQZWCVOUSKWEQRW
+      CVOUSWAVEWCVSVCVTVDMWCVRVBLWCVNURLWDQZQWCVRVBJWFQSWETWCNUEUFABUGVGPGUQVAV
+      FNUSVEUHUIULUJUMUQVAVIVFNVMNUQUSBUTVHABUNZUQUSBKWGQRUQUSBVEVLUQVCVJVDVKMU
+      QVBALABUOZQUQVBAJWHQSWGTUQNUEUFUP $.
+  $}
+
+  ${
+    $d a b n p u v F $.
+    $d a b c n p u v $.
+    $d i x y $.
+    $d i x y F $.
+    $d i x y a $.
+    $d i x y b $.
+    $d i x y c $.
+    $d i x y n $.
+    $d i x y p $.
+    $d i x y u $.
+    $d i x y v $.
+    prsyntsubstcov.guardedsubstitution $e |- F = ( c e. NN0 |-> if ( ( NC2nd `
+      c ) e. ( STerm ` ( NC2nd ` c ) ) , ( ( ( NC1st ` ( NC1st ` c ) ) TSubst (
+      NC2nd ` ( NC1st ` c ) ) ) ` ( NC2nd ` c ) ) , 0 ) ) $.
+    $( Lemma for ~ prsyntsubstpr :  the substitution, as a function of the
+       Cantor pair of the pair of its parameters and the term and guarded by
+       the semiterm test ~ prsynstermpr , is primitive recursive by
+       course-of-values recursion ~ primreccov2 , with the parameters fixed
+       during the recursion.  Every case of ~ sterminv is checked with the
+       constructor equations.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntsubstcov $p |- F e. PrimRec $=
+      ( vp cnc1st cfv cnc2nd cncpair co cc0 cif wceq clt c4 c5 syl fveq2d eqtrd
+      ifbieq12d oveq2d vv vu vx vi vy vn va vb wf cprimrec wcel prsyntsubstf cv
+      cn0 csterm cmpt cbvar cnpair caddc cfzo crab csn cun cinf wbr cmin cncnth
+      c1 cr cpln cmun cvv cmpo cid cres cseq id a1i primrecmpt1st primrecmpt2nd
+      primrecmptpair primrecmptco 1nn0 primrecmptconst 4nn0 primreccovlook 5nn0
+      wa jca primrecmptifeq 0nn0 simpl nc1stpair oveq12d eqeq1d nc2ndpair eqidd
+      breq12d ctsubst simpr wrex czeron conen adantr simprd breq1d prsyncdecval
+      wo nc2ndcl ifeq2d iftrued nc1stcl eqcomd wb iffalsed wne ltneii neneqd wi
+      0re w3a 3jca mpd ex rexlimdva 1re jaod c2 c3 stermelnn0 ncpaircl breqtrrd
+      2re 3re ncpairlt2 breqtrd covlookf prsyntsubstpv prsynstself eqtr4d cfvar
+      primrecmptid prsynstermpr prsynbvarpr prsyncdec prsynmptpln simprr simprl
+      prsynunp prsynmptmun covhistcl eqeq12d eleq12d fveq12d fvex c0ex ifex w3o
+      oveq1d fvmptd3 sterminv tcbvarval tsubstbvar wn tcbvareq mtbird 4pos 5pos
+      neqned tsubstbvarne pm2.61dan tcfvarval tcfvarnebvar 1lt4 1lt5 tsubstfvar
+      2nn0 tczeronebvar 2lt4 2lt5 tsubstzero df-onen 3nn0 tconenebvar 3lt4 3lt5
+      df-zeron tsubstone tcplnval prsynunpval tcplnnebvar tcplngt1 ncpair1st2nd
+      simpld tcplngt2 tsubstpln tcmunval tcmunnebvar 4re 4lt5 tcmungt1 tcmungt2
+      npaircl necomi tsubstmun rexlimdvva 3jaod eqid prsynstval prsynif10 bitrd
+      ifeq1da ifbid primreccov2 ax-mp ) UNUNAUIZAUJUKABCULUXPUAUBDUMZEFZGFZUXSH
+      IZBUNBUMZGFZUYAEFZUOFUKVHJKUPZFZVHLZUXSUXREFZEFZUQFZLZUYGGFZUXSUCUNUCUMZU
+      DUMZEFUYMGFURIZVHUSILUDJUYLUYLHIZUTIVAUYOVBVCVIMVDUPZFZEFZNLZUYGUYQGFZUEU
+      NUEUMZUYNLUDJVUAVHUSIZVUBHIZUTIVAVUCVBVCVIMVDUPZFZEFZHIZUXRMVEZUXQGFZUXRV
+      HVFIZVUGVFIZVGIZJKZUYGVUEGFZHIZUXRMVEZVUIVUJVUOVFIZVGIZJKZVJIZUYROLZVUMVU
+      SVKIZUXSKZKZKZJKZUFUMZGFZVVHHIZUYDFZVHLZVVHVVGEFZEFZUQFZLZVVLGFZVVHUYPFZE
+      FZNLZVVLVVQGFZVUDFZEFZHIZVVGMVEZVVGUBUAVLVLUAUMVHVFIAFUBUMHIVMVNUNVOJVPFZ
+      VVGVHVFIZVWCVFIZVGIZJKZVVLVWAGFZHIZVVGMVEZVWEVWFVWKVFIZVGIZJKZVJIZVVROLZV
+      WIVWOVKIZVVHKZKZKZJKZUFADUXPVQUXPDUNUYEUPUJUKZDUNVHUPUJUKZWHZDUNVVEUPUJUK
+      ZDUNJUPUJUKZWHZWHDUNVVFUPUJUKUXPVXEVXHUXPVXCVXDUXPDUNUXTUPUJUKZUYDUJUKZWH
+      VXCUXPVXIVXJUXPDUNUXSUPUJUKZVXKWHVXIUXPVXKVXKUXPDUNUXRUPUJUKZVXKUXPDUNUXQ
+      UPUJUKZVXLVXMUXPDUUBVRDUXQVSPZDUXRVTPZVXOWIDUXSUXSWAPVXJUXPBUUCVRWIDUXTUY
+      DWBPUXPVHUNUKZVXDVXPUXPWCVRDVHWDPWIUXPVXFVXGUXPVXKDUNUYIUPUJUKZWHZDUNUYKU
+      PUJUKZDUNVVDUPUJUKZWHZWHVXFUXPVXRVYAUXPVXKVXQVXOUXPDUNUYHUPUJUKZUQUJUKZWH
+      VXQUXPVYBVYCUXPDUNUYGUPUJUKZVYBUXPVXLVYDVXNDUXRVSPZDUYGVSPVYCUXPUUDVRWIDU
+      YHUQWBPWIUXPVXSVXTUXPVYDVXSVYEDUYGVTPUXPDUNUYRUPUJUKZDUNNUPUJUKZWHZDUNVUT
+      UPUJUKZDUNVVCUPUJUKZWHZWHVXTUXPVYHVYKUXPVYFVYGUXPDUNUYQUPUJUKZVYFUXPVXKUY
+      PUJUKZWHVYLUXPVXKVYMVXOVYMUXPUCUDUUEVRWIDUXSUYPWBPZDUYQVSPZUXPNUNUKZVYGVY
+      PUXPWEVRDNWDPWIUXPVYIVYJUXPDUNVUMUPUJUKZDUNVUSUPUJUKZWHZVYIUXPVYQVYRUXPDU
+      NVUGUPUJUKZVYQUXPVYDDUNVUFUPUJUKZWHVYTUXPVYDWUAVYEUXPDUNVUEUPUJUKZWUAUXPD
+      UNUYTUPUJUKZVUDUJUKZWHWUBUXPWUCWUDUXPVYLWUCVYNDUYQVTPWUDUXPUEUDUUIVRWIDUY
+      TVUDWBPZDVUEVSPWIDUYGVUFWAPVUGDWFPUXPDUNVUOUPUJUKZVYRUXPVYDDUNVUNUPUJUKZW
+      HWUFUXPVYDWUGVYEUXPWUBWUGWUEDVUEVTPWIDUYGVUNWAPVUODWFPWIZDVUMVUSUUFPUXPVY
+      FDUNOUPUJUKZWHZDUNVVBUPUJUKZVXKWHZWHVYJUXPWUJWULUXPVYFWUIVYOUXPOUNUKZWUIW
+      UMUXPWGVRDOWDPWIUXPWUKVXKUXPVYSWUKWUHDVUMVUSUUJPVXOWIWIDUYROVVBUXSWJPWIWI
+      DUYRNVUTVVCWJPWIWIDUXSUYIUYKVVDWJPUXPJUNUKZVXGWUNUXPWKVRDJWDPWIWIDUYEVHVV
+      EJWJPUXQVVGVWEHIZLZUXPVVGUNUKZWHZWHZUYFVVKVVEJVXAJWUSUYEVVJVHWUSUXTVVIUYD
+      WUSUXSVVHUXSVVHHWUSUXRVVGGWUSUXRWUOEFZVVGWUSUXQWUOEWUPWURWLZQWUSWUQVWEUNU
+      KZWHZWUTVVGLWUSWUQWVBWUPUXPWUQUUGZWUSWURWVBWUSUXPWUQWUPUXPWUQUUHWVDWIUAUB
+      AVVGUUKPWIZVVGVWEWMPRZQZWVGWNQWOWUSUYJVVOUYKVVDVVPVWTWUSUXSVVHUYIVVNWVGWU
+      SUYHVVMUQWUSUYGVVLEWUSUXRVVGEWVFQZQQUULWUSUYGVVLGWVHQWUSUYSVVSVUTVVCVWPVW
+      SWUSUYRVVRNWUSUYQVVQEWUSUXSVVHUYPWVGQZQZWOWUSVUMVWIVUSVWOVJWUSVUHVWDVULJV
+      WHJWUSVUGVWCUXRVVGMWUSUYGVVLVUFVWBHWVHWUSVUEVWAEWUSUYTVVTVUDWUSUYQVVQGWVI
+      QQZQWNZWVFWRWUSVUIVWEVUKVWGVGWUSVUIWUOGFZVWEWUSUXQWUOGWVAQWUSWVCWVMVWELWV
+      EVVGVWEWPPRZWUSVUJVWFVUGVWCVFWUSUXRVVGVHVFWVFUUSZWVLWNWNWUSJWQZSZWUSVUPVW
+      LVURJVWNJWUSVUOVWKUXRVVGMWUSUYGVVLVUNVWJHWVHWUSVUEVWAGWVKQWNZWVFWRWUSVUIV
+      WEVUQVWMVGWVNWUSVUJVWFVUOVWKVFWVOWVRWNWNWVPSZWNWUSVVAVWQVVBUXSVWRVVHWUSUY
+      RVVROWVJWOWUSVUMVWIVUSVWOVKWVQWVSWNWVGSSSWVPSWURVVGAFZVVHVVHUOFZUKZVXAJKZ
+      VXBWURWVTWWBVVHVVMVVPWSIZFZJKZWWCWURBVVGUYBUYBUOFZUKZUYBUYCEFZUYCGFZWSIZF
+      ZJKWWFUNAVLCUYAVVGLZWWHWWBWWLJWWEJWWMUYBVVHWWGWWAWWMUYAVVGGWWMVQZQZWWMUYB
+      VVHUOWWOQUUMWWMUYBVVHWWKWWDWWMWWIVVMWWJVVPWSWWMUYCVVLEWWMUYAVVGEWWNQZQWWM
+      UYCVVLGWWPQWNWWOUUNWWMJWQSUXPWUQWTZWWFVLUKWURWWBWWEJVVHWWDUUOUUPUUQVRUUTW
+      URWWBVXAWWEJWURWWBWHZUGUMZVVHMVEZVVHWWSUQFZLZWHZUGUNXAZVVHWWSUUAFZLZUGUNX
+      AZXHZVVHXBLZVVHXCLZXHZVVHWWSUHUMZVJIZLZVVHWWSWXLVKIZLZXHZUHWWAXAUGWWAXAZU
+      URZVXAWWELZWWRVVHUNUKZWWBWHWXSWWRWYAWWBWURWYAWWBWURWUQWYAWWQVVGXIPZXDZWUR
+      WWBWTWIVVHVVHUGUHUVAPWWRWXHWXTWXKWXRWWRWXDWXTWXGWWRWXCWXTUGUNWWRWWSUNUKZW
+      HZWXCWXTWYEWXCWHZWWSVVMLZWXTWYFWYGWHZVXAVVPWWEWYHVXAWXAVVNLZVVPJNLZVVLWWS
+      VUDFZEFZHIZVVGMVEZVWEVWFWYMVFIZVGIZJKZVVLWYKGFZHIZVVGMVEZVWEVWFWYSVFIZVGI
+      ZJKZVJIZJOLZWYQXUCVKIZWXAKZKZKZVVPWYHVXAWYIVVPWXAUYPFZEFZNLZVVLXUJGFZVUDF
+      ZEFZHIZVVGMVEZVWEVWFXUPVFIZVGIZJKZVVLXUNGFZHIZVVGMVEZVWEVWFXVBVFIZVGIZJKZ
+      VJIZXUKOLZXUTXVFVKIZWXAKZKZKZXUIWYHVVOWYIVVPVWTVVPXVKWYHVVHWXAVVNWYFWXBWY
+      GWYFWWTWXBWYEWXCWTXEZXDZWOWYHVVPWQWYHVVSXULVWPVWSXVGXVJWYHVVRXUKNWYHVVQXU
+      JEWYHVVHWXAUYPXVNQZQZWOWYHVWIXUTVWOXVFVJWYHVWDXUQVWHJXUSJWYHVWCXUPVVGMWYH
+      VWBXUOVVLHWYHVWAXUNEWYHVVTXUMVUDWYHVVQXUJGXVOQQZQTZXFWYHVWGXURVWEVGWYHVWC
+      XUPVWFVFXVRTTWYHJWQZSZWYHVWLXVCVWNJXVEJWYHVWKXVBVVGMWYHVWJXVAVVLHWYHVWAXU
+      NGXVQQTZXFWYHVWMXVDVWEVGWYHVWKXVBVWFVFXWATTXVSSZWNWYHVWQXVHVWRVVHXVIWXAWY
+      HVVRXUKOXVPWOWYHVWIXUTVWOXVFVKXVTXWBWNXVNSSSWYHWYIXVKXUHVVPWYHXULWYJXVGXV
+      JXUDXUGWYHXUKJNWYHXUKJWWSHIZEFZJWYHXUJXWCEWYHXUJJWWSURIVHUSIZUYPFZXWCWYHW
+      XAXWEUYPWYHWYDWXAXWELZWYFWYDWYGWYEWYDWXCWWRWYDWTZXDZXDZWWSUVBZPQWYHWUNWYD
+      WHZXWFXWCLZWYHWUNWYDWUNWYHWKVRXWJWIZUCWWSJUDXGZPRZQWYHXWLXWDJLZXWNJWWSWMZ
+      PRZWOWYHXUTWYQXVFXUCVJWYHXUQWYNXUSJWYPJWYHXUPWYMVVGMWYHXUOWYLVVLHWYHXUNWY
+      KEWYHXUMWWSVUDWYHXUMXWCGFZWWSWYHXUJXWCGXWPQWYHXWLXWTWWSLZXWNJWWSWPZPRQZQT
+      ZXFWYHXURWYOVWEVGWYHXUPWYMVWFVFXXDTTXVSSZWYHXVCWYTXVEJXUBJWYHXVBWYSVVGMWY
+      HXVAWYRVVLHWYHXUNWYKGXXCQTZXFWYHXVDXUAVWEVGWYHXVBWYSVWFVFXXFTTXVSSZWNWYHX
+      VHXUEXVIWXAXUFWXAWYHXUKJOXWSWOWYHXUTWYQXVFXUCVKXXEXXGWNWYHWXAWQSSXJRWYHWY
+      IVVPXUHWYHWWSVVMUQWYFWYGWTQZXKRWYHWWEVVPWYHWWEVVNWWDFZVVPWYHWWEWXAWWDFZXX
+      IWYHVVHWXAWWDXVNQWYHWXAVVNWWDXXHQRWYHVVMUNUKZVVPUNUKZWHZXXIVVPLWYHXXKXXLW
+      YHVVLUNUKZXXKWYHWUQXXNWYFWUQWYGWYEWUQWXCWWRWUQWYDWURWUQWWBWWQXDZXDZXDZXDV
+      VGXLZPZVVLXLZPWYHXXNXXLXXSVVLXIZPWIVVPVVMUVCPRXMRWYFWYGUVDZWHZVXAWXAWWEXY
+      CVXAXUGWXAXYCVXAXUHXUGXYCVXAXUIXUHXYCVXAXVLXUIXYCVVOWYIVVPVWTVVPXVKXYCVVH
+      WXAVVNWYFWXBXYBXVMXDZWOXYCVVPWQXYCVVSXULVWPVWSXVGXVJXYCVVRXUKNXYCVVQXUJEX
+      YCVVHWXAUYPXYDQZQZWOXYCVWIXUTVWOXVFVJXYCVWDXUQVWHJXUSJXYCVWCXUPVVGMXYCVWB
+      XUOVVLHXYCVWAXUNEXYCVVTXUMVUDXYCVVQXUJGXYEQQZQTZXFXYCVWGXURVWEVGXYCVWCXUP
+      VWFVFXYHTTXYCJWQZSZXYCVWLXVCVWNJXVEJXYCVWKXVBVVGMXYCVWJXVAVVLHXYCVWAXUNGX
+      YGQTZXFXYCVWMXVDVWEVGXYCVWKXVBVWFVFXYKTTXYISZWNXYCVWQXVHVWRVVHXVIWXAXYCVV
+      RXUKOXYFWOXYCVWIXUTVWOXVFVKXYJXYLWNXYDSSSXYCWYIXVKXUHVVPXYCXULWYJXVGXVJXU
+      DXUGXYCXUKJNXYCXUKXWDJXYCXUJXWCEXYCXUJXWFXWCXYCWXAXWEUYPXYCWYDXWGWYFWYDXY
+      BXWIXDZXWKPQXYCXWLXWMXYCWUNWYDWUNXYCWKVRXYMWIZXWOPRZQXYCXWLXWQXYNXWRPRZWO
+      XYCXUTWYQXVFXUCVJXYCXUQWYNXUSJWYPJXYCXUPWYMVVGMXYCXUOWYLVVLHXYCXUNWYKEXYC
+      XUMWWSVUDXYCXUMXWTWWSXYCXUJXWCGXYOQXYCXWLXXAXYNXXBPRQZQTZXFXYCXURWYOVWEVG
+      XYCXUPWYMVWFVFXYRTTXYISZXYCXVCWYTXVEJXUBJXYCXVBWYSVVGMXYCXVAWYRVVLHXYCXUN
+      WYKGXYQQTZXFXYCXVDXUAVWEVGXYCXVBWYSVWFVFXYTTTXYISZWNXYCXVHXUEXVIWXAXUFWXA
+      XYCXUKJOXYPWOXYCXUTWYQXVFXUCVKXYSYUAWNXYCWXAWQSSXJRXYCWYIVVPXUHXYCWYIWYGW
+      YFXYBWTZXYCWYDXXKWHZWYIWYGXNXYCWYDXXKXYMXYCXXNXXKXYCWUQXXNWYFWUQXYBXXQXDX
+      XRPZXXTPZWIWWSVVMUVEPUVFXORXYCWYJXUDXUGXYCJNJNXPXYCJNXTUVGXQVRXRXORXYCXUE
+      XUFWXAXYCJOJOXPXYCJOXTUVHXQVRXRXORXYCWWEWXAXYCWWEXXJWXAXYCVVHWXAWWDXYDQXY
+      CWWSVVMXPZXXJWXALZXYCWWSVVMYUBUVIXYCXXKXXLWYDYAZYUFYUGXSXYCXXKXXLWYDYUEXY
+      CXXNXXLYUDXYAPXYMYBWWSVVPVVMUVJPYCRXMRUVKYDYEWWRWXFWXTUGUNWYEWXFWXTWYEWXF
+      WHZVXAWXEWWEYUIVXAVHOLZXUFWXEKZWXEYUIVXAVHNLZXUDYUKKZYUKYUIVXAWXEVVNLZVVP
+      YUMKZYUMYUIVXAYUNVVPWXEUYPFZEFZNLZVVLYUPGFZVUDFZEFZHIZVVGMVEZVWEVWFYVBVFI
+      ZVGIZJKZVVLYUTGFZHIZVVGMVEZVWEVWFYVHVFIZVGIZJKZVJIZYUQOLZYVFYVLVKIZWXEKZK
+      ZKYUOYUIVVOYUNVVPVWTVVPYVQYUIVVHWXEVVNWYEWXFWTZWOYUIVVPWQYUIVVSYURVWPVWSY
+      VMYVPYUIVVRYUQNYUIVVQYUPEYUIVVHWXEUYPYVRQZQZWOYUIVWIYVFVWOYVLVJYUIVWDYVCV
+      WHJYVEJYUIVWCYVBVVGMYUIVWBYVAVVLHYUIVWAYUTEYUIVVTYUSVUDYUIVVQYUPGYVSQQZQT
+      ZXFYUIVWGYVDVWEVGYUIVWCYVBVWFVFYWBTTYUIJWQZSZYUIVWLYVIVWNJYVKJYUIVWKYVHVV
+      GMYUIVWJYVGVVLHYUIVWAYUTGYWAQTZXFYUIVWMYVJVWEVGYUIVWKYVHVWFVFYWETTYWCSZWN
+      YUIVWQYVNVWRVVHYVOWXEYUIVVRYUQOYVTWOYUIVWIYVFVWOYVLVKYWDYWFWNYVRSSSYUIYUN
+      YVQYUMVVPYUIYURYULYVMYVPXUDYUKYUIYUQVHNYUIYUQVHWWSHIZEFZVHYUIYUPYWGEYUIYU
+      PVHWWSURIVHUSIZUYPFZYWGYUIWXEYWIUYPYUIWYDWXEYWILWYEWYDWXFXWHXDZWWSUVLPQYU
+      IVXPWYDWHZYWJYWGLYUIVXPWYDVXPYUIWCVRYWKWIZUCWWSVHUDXGPRZQYUIYWLYWHVHLYWMV
+      HWWSWMPRZWOYUIYVFWYQYVLXUCVJYUIYVCWYNYVEJWYPJYUIYVBWYMVVGMYUIYVAWYLVVLHYU
+      IYUTWYKEYUIYUSWWSVUDYUIYUSYWGGFZWWSYUIYUPYWGGYWNQYUIYWLYWPWWSLYWMVHWWSWPP
+      RQZQTZXFYUIYVDWYOVWEVGYUIYVBWYMVWFVFYWRTTYWCSZYUIYVIWYTYVKJXUBJYUIYVHWYSV
+      VGMYUIYVGWYRVVLHYUIYUTWYKGYWQQTZXFYUIYVJXUAVWEVGYUIYVHWYSVWFVFYWTTTYWCSZW
+      NYUIYVNYUJYVOWXEXUFWXEYUIYUQVHOYWOWOYUIYVFWYQYVLXUCVKYWSYXAWNYUIWXEWQSSXJ
+      RYUIYUNVVPYUMYUIWXEVVNYUIYUCWXEVVNXPYUIWYDXXKYWKYUIXXNXXKYUIWUQXXNWYEWUQW
+      XFXXPXDXXRPZXXTPZWIWWSVVMUVMPXRXORYUIYULXUDYUKYUIVHNVHNXPYUIVHNYFUVNXQVRX
+      RXORYUIYUJXUFWXEYUIVHOVHOXPYUIVHOYFUVOXQVRXRXORYUIWWEWXEYUIWWEWXEWWDFZWXE
+      YUIVVHWXEWWDYVRQYUIYUHYXDWXELYUIXXKXXLWYDYXCYUIXXNXXLYXBXYAPYWKYBWWSVVPVV
+      MUVPPRXMRYDYEYGWWRWXIWXTWXJWWRWXIWXTWWRWXIWHZVXAXBWWEYXEVXAYHOLZVVLJVUDFZ
+      EFZHIZVVGMVEZVWEVWFYXIVFIZVGIZJKZVVLYXGGFZHIZVVGMVEZVWEVWFYXOVFIZVGIZJKZV
+      KIZXBKZXBYXEVXAYHNLZYXMYXSVJIZYYAKZYYAYXEVXAXBVVNLZVVPYYDKZYYDYXEVXAYYEVV
+      PXBUYPFZEFZNLZVVLYYGGFZVUDFZEFZHIZVVGMVEZVWEVWFYYMVFIZVGIZJKZVVLYYKGFZHIZ
+      VVGMVEZVWEVWFYYSVFIZVGIZJKZVJIZYYHOLZYYQUUUCVKIZXBKZKZKYYFYXEVVOYYEVVPVWT
+      VVPUUUHYXEVVHXBVVNWWRWXIWTZWOYXEVVPWQYXEVVSYYIVWPVWSUUUDUUUGYXEVVRYYHNYXE
+      VVQYYGEYXEVVHXBUYPUUUIQZQZWOYXEVWIYYQVWOUUUCVJYXEVWDYYNVWHJYYPJYXEVWCYYMV
+      VGMYXEVWBYYLVVLHYXEVWAYYKEYXEVVTYYJVUDYXEVVQYYGGUUUJQQZQTZXFYXEVWGYYOVWEV
+      GYXEVWCYYMVWFVFUUUMTTYXEJWQZSZYXEVWLYYTVWNJUUUBJYXEVWKYYSVVGMYXEVWJYYRVVL
+      HYXEVWAYYKGUUULQTZXFYXEVWMUUUAVWEVGYXEVWKYYSVWFVFUUUPTTUUUNSZWNYXEVWQUUUE
+      VWRVVHUUUFXBYXEVVRYYHOUUUKWOYXEVWIYYQVWOUUUCVKUUUOUUUQWNUUUISSSYXEYYEUUUH
+      YYDVVPYXEYYIYYBUUUDUUUGYYCYYAYXEYYHYHNYXEYYHYHJHIZEFZYHYXEYYGUUUREYXEYYGY
+      HJURIVHUSIZUYPFZUUURYXEXBUUUTUYPXBUUUTLYXEUWGVRQYXEYHUNUKZWUNWHZUUVAUUURL
+      YXEUUVBWUNUUVBYXEUVQVRWUNYXEWKVRWIZUCJYHUDXGPRZQYXEUUVCUUUSYHLUUVDYHJWMPR
+      ZWOYXEYYQYXMUUUCYXSVJYXEYYNYXJYYPJYXLJYXEYYMYXIVVGMYXEYYLYXHVVLHYXEYYKYXG
+      EYXEYYJJVUDYXEYYJUUURGFZJYXEYYGUUURGUUVEQYXEUUVCUUVGJLUUVDYHJWPPRQZQTZXFY
+      XEYYOYXKVWEVGYXEYYMYXIVWFVFUUVITTUUUNSZYXEYYTYXPUUUBJYXRJYXEYYSYXOVVGMYXE
+      YYRYXNVVLHYXEYYKYXGGUUVHQTZXFYXEUUUAYXQVWEVGYXEYYSYXOVWFVFUUVKTTUUUNSZWNY
+      XEUUUEYXFUUUFXBYXTXBYXEYYHYHOUUVFWOYXEYYQYXMUUUCYXSVKUUVJUUVLWNYXEXBWQSSX
+      JRYXEYYEVVPYYDYXEXBVVNYXEXXKXBVVNXPYXEXXNXXKYXEWUQXXNWWRWUQWXIXXOXDXXRPZX
+      XTPZVVMUVRPXRXORYXEYYBYYCYYAYXEYHNYHNXPYXEYHNYMUVSXQVRXRXORYXEYXFYXTXBYXE
+      YHOYHOXPYXEYHOYMUVTXQVRXRXORYXEWWEXBYXEWWEXBWWDFZXBYXEVVHXBWWDUUUIQYXEXXM
+      UUVOXBLYXEXXKXXLUUVNYXEXXNXXLUUVMXYAPWIVVPVVMUWAPRXMRYDWWRWXJWXTWWRWXJWHZ
+      VXAXCWWEUUVPVXAYIOLZYXTXCKZXCUUVPVXAYINLZYYCUUVRKZUUVRUUVPVXAXCVVNLZVVPUU
+      VTKZUUVTUUVPVXAUUWAVVPXCUYPFZEFZNLZVVLUUWCGFZVUDFZEFZHIZVVGMVEZVWEVWFUUWI
+      VFIZVGIZJKZVVLUUWGGFZHIZVVGMVEZVWEVWFUUWOVFIZVGIZJKZVJIZUUWDOLZUUWMUUWSVK
+      IZXCKZKZKUUWBUUVPVVOUUWAVVPVWTVVPUUXDUUVPVVHXCVVNWWRWXJWTZWOUUVPVVPWQUUVP
+      VVSUUWEVWPVWSUUWTUUXCUUVPVVRUUWDNUUVPVVQUUWCEUUVPVVHXCUYPUUXEQZQZWOUUVPVW
+      IUUWMVWOUUWSVJUUVPVWDUUWJVWHJUUWLJUUVPVWCUUWIVVGMUUVPVWBUUWHVVLHUUVPVWAUU
+      WGEUUVPVVTUUWFVUDUUVPVVQUUWCGUUXFQQZQTZXFUUVPVWGUUWKVWEVGUUVPVWCUUWIVWFVF
+      UUXITTUUVPJWQZSZUUVPVWLUUWPVWNJUUWRJUUVPVWKUUWOVVGMUUVPVWJUUWNVVLHUUVPVWA
+      UUWGGUUXHQTZXFUUVPVWMUUWQVWEVGUUVPVWKUUWOVWFVFUUXLTTUUXJSZWNUUVPVWQUUXAVW
+      RVVHUUXBXCUUVPVVRUUWDOUUXGWOUUVPVWIUUWMVWOUUWSVKUUXKUUXMWNUUXESSSUUVPUUWA
+      UUXDUUVTVVPUUVPUUWEUUVSUUWTUUXCYYCUUVRUUVPUUWDYINUUVPUUWDYIJHIZEFZYIUUVPU
+      UWCUUXNEUUVPUUWCYIJURIVHUSIZUYPFZUUXNUUVPXCUUXPUYPXCUUXPLUUVPUWBVRQUUVPYI
+      UNUKZWUNWHZUUXQUUXNLUUVPUUXRWUNUUXRUUVPUWCVRWUNUUVPWKVRWIZUCJYIUDXGPRZQUU
+      VPUUXSUUXOYILUUXTYIJWMPRZWOUUVPUUWMYXMUUWSYXSVJUUVPUUWJYXJUUWLJYXLJUUVPUU
+      WIYXIVVGMUUVPUUWHYXHVVLHUUVPUUWGYXGEUUVPUUWFJVUDUUVPUUWFUUXNGFZJUUVPUUWCU
+      UXNGUUYAQUUVPUUXSUUYCJLUUXTYIJWPPRQZQTZXFUUVPUUWKYXKVWEVGUUVPUUWIYXIVWFVF
+      UUYETTUUXJSZUUVPUUWPYXPUUWRJYXRJUUVPUUWOYXOVVGMUUVPUUWNYXNVVLHUUVPUUWGYXG
+      GUUYDQTZXFUUVPUUWQYXQVWEVGUUVPUUWOYXOVWFVFUUYGTTUUXJSZWNUUVPUUXAUUVQUUXBX
+      CYXTXCUUVPUUWDYIOUUYBWOUUVPUUWMYXMUUWSYXSVKUUYFUUYHWNUUVPXCWQSSXJRUUVPUUW
+      AVVPUUVTUUVPXCVVNUUVPXXKXCVVNXPUUVPXXNXXKUUVPWUQXXNWWRWUQWXJXXOXDXXRPZXXT
+      PZVVMUWDPXRXORUUVPUUVSYYCUUVRUUVPYINYINXPUUVPYINYNUWEXQVRXRXORUUVPUUVQYXT
+      XCUUVPYIOYIOXPUUVPYIOYNUWFXQVRXRXORUUVPWWEXCUUVPWWEXCWWDFZXCUUVPVVHXCWWDU
+      UXEQUUVPXXMUUYKXCLUUVPXXKXXLUUYJUUVPXXNXXLUUYIXYAPWIVVPVVMUWHPRXMRYDYGWWR
+      WXQWXTUGUHWWAWWAWWRWWSWWAUKZWXLWWAUKZWHZWHZWXNWXTWXPUUYOWXNWXTUUYOWXNWHZV
+      XAWWSWWDFZWXLWWDFZVJIZWWEUUYPVXAVVLWWSHIZVVGMVEZVWEVWFUUYTVFIZVGIZJKZVVLW
+      XLHIZVVGMVEZVWEVWFUVUEVFIZVGIZJKZVJIZUUYSUUYPVXANNLZUVUJNOLZUVUDUVUIVKIZW
+      XMKZKZUVUJUUYPVXAWXMVVNLZVVPUVUOKZUVUOUUYPVXAUVUPVVPWXMUYPFZEFZNLZVVLUVUR
+      GFZVUDFZEFZHIZVVGMVEZVWEVWFUVVDVFIZVGIZJKZVVLUVVBGFZHIZVVGMVEZVWEVWFUVVJV
+      FIZVGIZJKZVJIZUVUSOLZUVVHUVVNVKIZWXMKZKZKUVUQUUYPVVOUVUPVVPVWTVVPUVVSUUYP
+      VVHWXMVVNUUYOWXNWTZWOUUYPVVPWQUUYPVVSUVUTVWPVWSUVVOUVVRUUYPVVRUVUSNUUYPVV
+      QUVUREUUYPVVHWXMUYPUVVTQZQZWOUUYPVWIUVVHVWOUVVNVJUUYPVWDUVVEVWHJUVVGJUUYP
+      VWCUVVDVVGMUUYPVWBUVVCVVLHUUYPVWAUVVBEUUYPVVTUVVAVUDUUYPVVQUVURGUVWAQQZQT
+      ZXFUUYPVWGUVVFVWEVGUUYPVWCUVVDVWFVFUVWDTTUUYPJWQZSZUUYPVWLUVVKVWNJUVVMJUU
+      YPVWKUVVJVVGMUUYPVWJUVVIVVLHUUYPVWAUVVBGUVWCQTZXFUUYPVWMUVVLVWEVGUUYPVWKU
+      VVJVWFVFUVWGTTUVWESZWNUUYPVWQUVVPVWRVVHUVVQWXMUUYPVVRUVUSOUVWBWOUUYPVWIUV
+      VHVWOUVVNVKUVWFUVWHWNUVVTSSSUUYPUVUPUVVSUVUOVVPUUYPUVUTUVUKUVVOUVVRUVUJUV
+      UNUUYPUVUSNNUUYPUVUSNWWSWXLURIZHIZEFZNUUYPUVURUVWJEUUYPUVURNUVWIURIVHUSIZ
+      UYPFZUVWJUUYPWXMUVWLUYPUUYPWYDWXLUNUKZWHZWXMUVWLLUUYPWYDUVWNUUYOWYDWXNUUY
+      OUUYLWYDUUYOUUYLUUYMWWRUUYNWTZUWNZWWSVVHYJPZXDZUUYOUVWNWXNUUYOUUYMUVWNUUY
+      OUUYLUUYMUVWPXEZWXLVVHYJPZXDZWIZWWSWXLUWIPQUUYPVYPUVWIUNUKZWHZUVWMUVWJLUU
+      YPVYPUVXDVYPUUYPWEVRUUYPUVWOUVXDUVXCWWSWXLUXCZPWIZUCUVWINUDXGPRZQUUYPUVXE
+      UVWKNLUVXGNUVWIWMPRZWOUUYPUVVHUVUDUVVNUVUIVJUUYPUVVEUVUAUVVGJUVUCJUUYPUVV
+      DUUYTVVGMUUYPUVVCWWSVVLHUUYPUVVCWWSWXLHIZEFZWWSUUYPUVVBUVXJEUUYPUVVBUVWIV
+      UDFZUVXJUUYPUVVAUVWIVUDUUYPUVVAUVWJGFZUVWIUUYPUVURUVWJGUVXHQUUYPUVXEUVXMU
+      VWILUVXGNUVWIWPPRQUUYPUVWOUVXLUVXJLZUVXCUEWWSWXLUDUWJZPRZQUUYPUVWOUVXKWWS
+      LZUVXCWWSWXLWMZPRTZXFUUYPUVVFUVUBVWEVGUUYPUVVDUUYTVWFVFUVXSTTUVWESZUUYPUV
+      VKUVUFUVVMJUVUHJUUYPUVVJUVUEVVGMUUYPUVVIWXLVVLHUUYPUVVIUVXJGFZWXLUUYPUVVB
+      UVXJGUVXPQUUYPUVWOUVYAWXLLZUVXCWWSWXLWPZPRTZXFUUYPUVVLUVUGVWEVGUUYPUVVJUV
+      UEVWFVFUVYDTTUVWESZWNUUYPUVVPUVULUVVQWXMUVUMWXMUUYPUVUSNOUVXIWOUUYPUVVHUV
+      UDUVVNUVUIVKUVXTUVYEWNUUYPWXMWQSSXJRUUYPUVUPVVPUVUOUUYPWXMVVNUUYPWYDUVWNX
+      XKYAZWXMVVNXPUUYPWYDUVWNXXKUVWSUVXBUUYPXXNXXKUUYPWUQXXNUUYOWUQWXNWWRWUQUU
+      YNXXOXDZXDZXXRPZXXTPZYBWWSWXLVVMUWKPXRXORUUYPUVUKUVUJUVUNUUYPNWQXKRUUYPUV
+      UDUUYQUVUIUUYRVJUUYPUVUDWWSWWSUOFUKZUUYQJKZUUYQUUYPUVUDUUYTAFZUVYLUUYPUXP
+      WUQUUYTUNUKZYAZUVUAWHZUVUDUVYMLZUUYPUVYOUVUAUUYPUXPWUQUVYNUUYOUXPWXNWWRUX
+      PUUYNWURUXPWWBUXPWUQWLXDXDZXDZUVYHUUYPXXNWYDWHZUVYNUUYPXXNWYDUVYIUVWSWIZV
+      VLWWSYKZPYBUUYPUUYTVVLVVHHIZVVGMUUYPWWTUUYTUWUCMVEZUUYPWWSWXMVVHMUUYPUVWO
+      WWSWXMMVEUVXCWWSWXLUWLPUVVTYLUUYPXXNWYDWYAYAZWWTUWUDXSZUUYPXXNWYDWYAUVYIU
+      VWSUUYOWYAWXNWWRWYAUUYNWYCXDZXDZYBVVLWWSVVHYOZPYCUUYPWUQUWUCVVGLZUVYHVVGU
+      WMZPZYPWIUAUBAUUYTVVGYQZPUUYPUVYTUVYMUVYLLZUWUAVVLWWSABCYRZPRUUYPUVYKUUYQ
+      JUUYPUUYLUVYKUUYOUUYLWXNUVWQXDWWSVVHYSZPXKRUUYPUVUIWXLWXLUOFUKZUUYRJKZUUY
+      RUUYPUVUIUVUEAFZUWURUUYPUXPWUQUVUEUNUKZYAZUVUFWHZUVUIUWUSLZUUYPUWVAUVUFUU
+      YPUXPWUQUWUTUVYSUVYHUUYPXXNUVWNWHZUWUTUUYPXXNUVWNUVYIUVXBWIZVVLWXLYKZPYBU
+      UYPUVUEUWUCVVGMUUYPWXLVVHMVEZUVUEUWUCMVEZUUYPWXLWXMVVHMUUYPUVWOWXLWXMMVEU
+      VXCWWSWXLUWOPUVVTYLUUYPXXNUVWNWYAYAZUWVGUWVHXSZUUYPXXNUVWNWYAUVYIUVXBUWUH
+      YBVVLWXLVVHYOZPYCUWULYPWIUAUBAUVUEVVGYQZPUUYPUWVDUWUSUWURLZUWVEVVLWXLABCY
+      RZPRUUYPUWUQUUYRJUUYPUUYMUWUQUUYOUUYMWXNUVWTXDWXLVVHYSZPXKRWNRUUYPWWEUUYS
+      UUYPWWEWXMWWDFZUUYSUUYPVVHWXMWWDUVVTQUUYPXXMUVWOWHZUWVPUUYSLUUYPXXMUVWOUU
+      YPXXKXXLUVYJUUYPXXNXXLUVYIXYAPWIUVXCWIWWSWXLVVPVVMUWPPRXMRYDUUYOWXPWXTUUY
+      OWXPWHZVXAUUYQUUYRVKIZWWEUWVRVXAUVUMUWVSUWVRVXAOOLZUVUMWXOKZUVUMUWVRVXAON
+      LZUVUJUWWAKZUWWAUWVRVXAWXOVVNLZVVPUWWCKZUWWCUWVRVXAUWWDVVPWXOUYPFZEFZNLZV
+      VLUWWFGFZVUDFZEFZHIZVVGMVEZVWEVWFUWWLVFIZVGIZJKZVVLUWWJGFZHIZVVGMVEZVWEVW
+      FUWWRVFIZVGIZJKZVJIZUWWGOLZUWWPUWXBVKIZWXOKZKZKUWWEUWVRVVOUWWDVVPVWTVVPUW
+      XGUWVRVVHWXOVVNUUYOWXPWTZWOUWVRVVPWQUWVRVVSUWWHVWPVWSUWXCUWXFUWVRVVRUWWGN
+      UWVRVVQUWWFEUWVRVVHWXOUYPUWXHQZQZWOUWVRVWIUWWPVWOUWXBVJUWVRVWDUWWMVWHJUWW
+      OJUWVRVWCUWWLVVGMUWVRVWBUWWKVVLHUWVRVWAUWWJEUWVRVVTUWWIVUDUWVRVVQUWWFGUWX
+      IQQZQTZXFUWVRVWGUWWNVWEVGUWVRVWCUWWLVWFVFUWXLTTUWVRJWQZSZUWVRVWLUWWSVWNJU
+      WXAJUWVRVWKUWWRVVGMUWVRVWJUWWQVVLHUWVRVWAUWWJGUWXKQTZXFUWVRVWMUWWTVWEVGUW
+      VRVWKUWWRVWFVFUWXOTTUWXMSZWNUWVRVWQUWXDVWRVVHUWXEWXOUWVRVVRUWWGOUWXJWOUWV
+      RVWIUWWPVWOUWXBVKUWXNUWXPWNUWXHSSSUWVRUWWDUWXGUWWCVVPUWVRUWWHUWWBUWXCUWXF
+      UVUJUWWAUWVRUWWGONUWVRUWWGOUVWIHIZEFZOUWVRUWWFUWXQEUWVRUWWFOUVWIURIVHUSIZ
+      UYPFZUWXQUWVRWXOUWXSUYPUWVRUVWOWXOUWXSLUWVRWYDUVWNUUYOWYDWXPUVWRXDZUUYOUV
+      WNWXPUVXAXDZWIZWWSWXLUWQPQUWVRWUMUVXDWHZUWXTUWXQLUWVRWUMUVXDWUMUWVRWGVRUW
+      VRUVWOUVXDUWYCUVXFPWIZUCUVWIOUDXGPRZQUWVRUWYDUWXROLUWYEOUVWIWMPRZWOUWVRUW
+      WPUVUDUWXBUVUIVJUWVRUWWMUVUAUWWOJUVUCJUWVRUWWLUUYTVVGMUWVRUWWKWWSVVLHUWVR
+      UWWKUVXKWWSUWVRUWWJUVXJEUWVRUWWJUVXLUVXJUWVRUWWIUVWIVUDUWVRUWWIUWXQGFZUVW
+      IUWVRUWWFUWXQGUWYFQUWVRUWYDUWYHUVWILUWYEOUVWIWPPRQUWVRUVWOUVXNUWYCUVXOPRZ
+      QUWVRUVWOUVXQUWYCUVXRPRTZXFUWVRUWWNUVUBVWEVGUWVRUWWLUUYTVWFVFUWYJTTUWXMSZ
+      UWVRUWWSUVUFUWXAJUVUHJUWVRUWWRUVUEVVGMUWVRUWWQWXLVVLHUWVRUWWQUVYAWXLUWVRU
+      WWJUVXJGUWYIQUWVRUVWOUVYBUWYCUVYCPRTZXFUWVRUWWTUVUGVWEVGUWVRUWWRUVUEVWFVF
+      UWYLTTUWXMSZWNUWVRUWXDUWVTUWXEWXOUVUMWXOUWVRUWWGOOUWYGWOUWVRUWWPUVUDUWXBU
+      VUIVKUWYKUWYMWNUWVRWXOWQSSXJRUWVRUWWDVVPUWWCUWVRWXOVVNUWVRUVYFWXOVVNXPUWV
+      RWYDUVWNXXKUWYAUWYBUWVRXXNXXKUWVRWUQXXNUUYOWUQWXPUVYGXDZXXRPZXXTPZYBWWSWX
+      LVVMUWRPXRXORUWVRUWWBUVUJUWWAUWVRONONXPUWVRNONOUWSUWTXQUXDVRXRXORUWVRUWVT
+      UVUMWXOUWVROWQXKRUWVRUVUDUUYQUVUIUUYRVKUWVRUVUDUVYLUUYQUWVRUVUDUVYMUVYLUW
+      VRUVYPUVYQUWVRUVYOUVUAUWVRUXPWUQUVYNUUYOUXPWXPUVYRXDZUWYNUWVRUVYTUVYNUWVR
+      XXNWYDUWYOUWYAWIZUWUBPYBUWVRUUYTUWUCVVGMUWVRWWTUWUDUWVRWWSWXOVVHMUWVRUVWO
+      WWSWXOMVEUWYCWWSWXLUXAPUWXHYLUWVRUWUEUWUFUWVRXXNWYDWYAUWYOUWYAUUYOWYAWXPU
+      WUGXDZYBUWUIPYCUWVRWUQUWUJUWYNUWUKPZYPWIUWUMPUWVRUVYTUWUNUWYRUWUOPRUWVRUV
+      YKUUYQJUWVRUUYLUVYKUUYOUUYLWXPUVWQXDUWUPPXKRUWVRUVUIUWURUUYRUWVRUVUIUWUSU
+      WURUWVRUWVBUWVCUWVRUWVAUVUFUWVRUXPWUQUWUTUWYQUWYNUWVRUWVDUWUTUWVRXXNUVWNU
+      WYOUWYBWIZUWVFPYBUWVRUVUEUWUCVVGMUWVRUWVGUWVHUWVRWXLWXOVVHMUWVRUVWOWXLWXO
+      MVEUWYCWWSWXLUXBPUWXHYLUWVRUWVIUWVJUWVRXXNUVWNWYAUWYOUWYBUWYSYBUWVKPYCUWY
+      TYPWIUWVLPUWVRUWVDUWVMUXUAUWVNPRUWVRUWUQUUYRJUWVRUUYMUWUQUUYOUUYMWXPUVWTX
+      DUWVOPXKRWNRUWVRWWEUWVSUWVRWWEWXOWWDFZUWVSUWVRVVHWXOWWDUWXHQUWVRUWVQUXUBU
+      WVSLUWVRXXMUVWOUWVRXXKXXLUWYPUWVRXXNXXLUWYOXYAPWIUWYCWIWWSWXLVVPVVMUXEPRX
+      MRYDYGUXFUXGYCUXLYTWURVVKWWBVXAJWURVVKWWBVHJKZVHLZWWBWURVVJUXUCVHWURWYAWY
+      AWHVVJUXUCLWURWYAWYAWYBWYBWIVVHVVHUYDBUYDUXHUXIPWOUXUDWWBXNWURWWBUXJVRUXK
+      UXMYTUXNUXO $.
+  $}
+
+  ${
+    $d a b c n p u v $.
+    $( Substitution in terms agrees on semiterms with a primitive recursive
+       function of the Cantor pair of the pair of the parameters and the term,
+       see ~ prsyntsubstval .  Foundation proves the analogous fact in
+       Foundation/FirstOrder/Syntax/Classical/PrimrecCoding.lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntsubstpr $p |- ( c e. NN0 |-> if ( ( NC2nd ` c ) e. ( STerm ` (
+        NC2nd ` c ) ) , ( ( ( NC1st ` ( NC1st ` c ) ) TSubst ( NC2nd ` ( NC1st
+        ` c ) ) ) ` ( NC2nd ` c ) ) , 0 ) ) e. PrimRec $=
+      ( cn0 cv cnc2nd cfv csterm wcel cnc1st ctsubst co cc0 cmpt prsyntsubstcov
+      cif eqid ) ABACZDEZQFEGQPHEZHERDEIJEKNLZASOM $.
+  $}
+
+  ${
+    $d c A $.
+    $d c K $.
+    $d c N $.
+    $d c U $.
+    $( The primitive recursive function ~ prsyntsubstpr agrees with the
+       substitution on semiterms.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntsubstval $p |- ( ( K e. NN0 /\ U e. NN0 /\ A e. ( STerm ` N ) )
+        -> ( ( c e. NN0 |-> if ( ( NC2nd ` c ) e. ( STerm ` ( NC2nd ` c ) ) , (
+        ( ( NC1st ` ( NC1st ` c ) ) TSubst ( NC2nd ` ( NC1st ` c ) ) ) ` (
+        NC2nd ` c ) ) , 0 ) ) ` ( ( K NCPair U ) NCPair A ) ) = ( ( K TSubst U
+        ) ` A ) ) $=
+      ( cn0 wcel csterm cfv cncpair co cnc2nd cnc1st ctsubst cc0 cif fveq2d syl
+      wceq eqtrd w3a cv cmpt eqid id eleq12d oveq12d fveq12d eqidd ifbieq12d wa
+      cvv simp1 simp2 jca ncpaircl simp3 stermelnn0 fvex c0ex fvmptd3 nc2ndpair
+      ifex a1i nc1stpair prsynstself iftrued ) CFGZBFGZADHIGZUAZCBJKZAJKZEFEUBZ
+      LIZVOHIZGZVOVNMIZMIZVRLIZNKZIZOPZUCZIZAAHIZGZACBNKZIZOPZWIVKWEVMLIZWKHIZG
+      ZWKVMMIZMIZWNLIZNKZIZOPZWJVKEVMWCWSFWDULWDUDVNVMSZVQWMWBOWROWTVOWKVPWLWTV
+      NVMLWTUEZQZWTVOWKHXBQUFWTVOWKWAWQWTVSWOVTWPNWTVRWNMWTVNVMMXAQZQWTVRWNLXCQ
+      UGXBUHWTOUIUJVKVLFGZAFGZUKZVMFGVKXDXEVKVHVIUKZXDVKVHVIVHVIVJUMVHVIVJUNUOZ
+      CBUPRVKVJXEVHVIVJUQZADURRUOZVLAUPRWSULGVKWMWROWKWQUSUTVCVDVAVKWMWGWROWIOV
+      KWKAWLWFVKXFWKASXJVLAVBRZVKWKAHXKQUFVKWKAWQWHVKWOCWPBNVKWOVLMIZCVKWNVLMVK
+      XFWNVLSXJVLAVERZQVKXGXLCSXHCBVERTVKWPVLLIZBVKWNVLLXMQVKXGXNBSXHCBVBRTUGXK
+      UHVKOUIUJTVKWGWIOVKVJWGXIADVFRVGT $.
+  $}
+
+  ${
+    $d c f k n t u $.
+    $( There is a primitive recursive function that agrees with substitution
+       on all semiterms, with the parameters and the term passed as a Cantor
+       pair, namely ~ prsyntsubstpr .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prsyntsubstex $p |- E. f e. PrimRec A. k e. NN0 A. u e. NN0 A. n e. NN0
+        A. t e. ( STerm ` n ) ( f ` ( ( k NCPair u ) NCPair t ) ) = ( ( k
+        TSubst u ) ` t ) $=
+      ( vc cn0 cnc2nd cfv csterm wcel cnc1st ctsubst cprimrec wceq wral ralbidv
+      cv co wa cc0 cif cmpt cncpair wrex prsyntsubstpr w3a simpll simplr simprr
+      3jca prsyntsubstval syl ralrimivva rgen2 fveq1 eqeq1d rspcev mp2an ) FGFR
+      ZHIZVAJIKVAUTLIZLIVBHIMSIUAUBUCZNKDRZARZUDSBRZUDSZVCIZVFVDVEMSIZOZBERZJIZ
+      PZEGPZAGPZDGPZVGCRZIZVIOZBVLPZEGPZAGPZDGPZCNUEFUFVNDAGGVDGKZVEGKZTZVJEBGV
+      LWFVKGKZVFVLKZTZTZWDWEWHUGVJWJWDWEWHWDWEWIUHWDWEWIUIWFWGWHUJUKVFVEVDVKFUL
+      UMUNUOWCVPCVCNVQVCOZWBVODGWKWAVNAGWKVTVMEGWKVSVJBVLWKVRVHVIVGVQVCUPUQQQQQ
+      URUS $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

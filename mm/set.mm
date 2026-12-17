@@ -598834,6 +598834,476 @@ $)
       EQWCWEVNVFQVQVPVOXPVMVOVDPWCVNCVFQ $.
   $}
 
+  ${
+    $d x y $.
+    $d i j S $.
+    $d i j N $.
+    lnumbodynf.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp
+      x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( The body of a Church numeral is a normal form.  Proved by induction
+       with ~ lbetanfvar and ~ lbetanfvarapp .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbodynf $p |- ( N e. NN0 -> -. ( S ` N ) e. dom LBeta ) $=
+      ( vi vj cv cfv wcel wn cc0 c1 co wceq id fveq2d eleq1d notbid cn0 0nn0 wa
+      clbeta caddc clvar lbetanfvar ax-mp lnumbody0 eleq1i mtbir clapp simpr wb
+      cdm 1nn0 a1i simpl lnumbodycl syl lbetanfvarapp mtbird lnumbodysuc mpbird
+      syl2anc ex nn0ind ) FHZCIZUCUNZJZKLCIZVIJZKGHZCIZVIJZKZVMMUDNZCIZVIJZKZDC
+      IZVIJZKFGDVGLOZVJVLWCVHVKVIWCVGLCWCPQRSVGVMOZVJVOWDVHVNVIWDVGVMCWDPQRSVGV
+      QOZVJVSWEVHVRVIWEVGVQCWEPQRSVGDOZVJWBWFVHWAVIWFVGDCWFPQRSVLLUEIZVIJZLTJWH
+      KUALUFUGVKWGVIABCEUHUIUJVMTJZVPVTWIVPUBZVTMUEIVNUKNZVIJZKWJWLVOWIVPULWJMT
+      JZVNTJZWLVOUMWMWJUOUPWJWIWNWIVPUQZABCVMEURUSVNMUTVDVAWJVSWLWJVRWKVIWJWIVR
+      WKOWOABCVMEVBUSRSVCVEVF $.
+  $}
+
+  ${
+    $d x y $.
+    $( A Church numeral is a normal form:  it does not reduce in one step.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumnf $p |- ( N e. NN0 -> -. ( LNum ` N ) e. dom LBeta ) $=
+      ( vx vy cn0 wcel clnum cfv clbeta cdm wn cvv c1 clvar cv cc0 clabs syl wb
+      lbetanfabs mtbird clapp co cmpo csn cxp cseq lnumbodynf lnumbodycl labscl
+      id eqid wceq lnumval eleq1d notbid mpbird ) ADEZAFGZHIZEZJABCKKLMGBNUAUBU
+      CDOMGUDUEOUFZGZPGZPGZUSEZJUQVEVCUSEZUQVFVBUSEZUQUQVGJUQUJZBCVAAVAUKZUGQUQ
+      VBDEZVFVGRUQUQVJVHBCVAAVIUHQZVBSQTUQVCDEZVEVFRUQVJVLVKVBUIQVCSQTUQUTVEUQU
+      RVDUSUQUQURVDULVHBCAUMQUNUOUP $.
+  $}
+
+  ${
+    $( A term reduces to at most one Church numeral.  This follows from the
+       uniqueness of normal forms ~ lbetanfuniq , since numerals are normal
+       forms by ~ lnumnf .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumred11 $p |- ( ( ( M e. NN0 /\ N e. NN0 ) /\ ( A ( t* ` LBeta ) (
+        LNum ` M ) /\ A ( t* ` LBeta ) ( LNum ` N ) ) ) -> M = N ) $=
+      ( cn0 wcel wa clnum cfv clbeta crtcl wbr wceq cdm wn simpr syl lnumnf jca
+      simpl lbetanfuniq wb lnum11 syl2anc mpbid ) BDEZCDEZFZABGHZIJHZKZACGHZUIK
+      ZFZFZUHUKLZBCLZUNUJUHIMZENZFZULUKUQENZFZFUOUNUSVAUNUJURUNUMUJUGUMOZUJULSP
+      UNUEURUNUGUEUGUMSZUEUFSPZBQPRUNULUTUNUMULVBUJULOPUNUFUTUNUGUFVCUEUFOPZCQP
+      RRAUHUKTPUNUEUFUOUPUAVDVEBCUBUCUD $.
+  $}
+
+  ${
+    $d x y z T $.
+    $( The relation computed by a lambda term is a function, because a term
+       reduces to at most one numeral, see ~ lnumred11 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lamfnfun $p |- ( T e. NN0 -> Fun ( LamFn ` T ) ) $=
+      ( vx vy vz cn0 wcel cfv cv wbr wa wi wal syl clnum simpr simpl simprd jca
+      wrel alrimiv clamfn wceq wfun cxp relxp wss id lamfnss relss mpi clapp co
+      clbeta crtcl wb lamfnbr mpbid simpld lnumred11 ex dffun2 sylibr ) AEFZAUA
+      GZSZBHZCHZVDIZVFDHZVDIZJZVGVIUBZKZDLZCLZBLZJVDUCVCVEVPVCEEUDZSZVEEEUEVCVD
+      VQUFZVRVEKVCVCVSVCUGAUHMVDVQUIMUJVCVOBVCVNCVCVMDVCVKVLVCVKJZVGEFZVIEFZJZA
+      VFNGUKULZVGNGUMUNGZIZWDVINGWEIZJZJVLVTWCWHVTWAWBVTVFEFZWAVTWIWAJZWFVTVHWJ
+      WFJZVTVKVHVCVKOZVHVJPMVTVCVHWKUOVCVKPZAVGVFUPMUQZURQVTWIWBVTWIWBJZWGVTVJW
+      OWGJZVTVKVJWLVHVJOMVTVCVJWPUOWMAVIVFUPMUQZURQRVTWFWGVTWJWFWNQVTWOWGWQQRRW
+      DVGVIUSMUTTTTRBCDVDVAVB $.
+  $}
+
+  ${
+    $( The function computed by a lambda term is a partial function on the
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lamfnpm $p |- ( T e. NN0 -> ( LamFn ` T ) e. ( NN0 ^pm NN0 ) ) $=
+      ( cn0 wcel clamfn cfv wfun cdm wss crn cpm co id lamfnfun syl cxp lamfnss
+      dmss dmxpss a1i sstrd rnss rnxpss prlempm syl3anc ) ABCZADEZFZUFGZBHUFIZB
+      HUFBBJKCUEUEUGUELZAMNUEUHBBOZGZBUEUFUKHZUHULHUEUEUMUJAPNZUFUKQNULBHUEBBRS
+      TUEUIUKIZBUEUMUIUOHUNUFUKUANUOBHUEBBUBSTUFUCUD $.
+  $}
+
+  ${
+    $d t x $.
+    $( Every lambda definable function is a partial function on the
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lamdefss $p |- LamDef C_ ( NN0 ^pm NN0 ) $=
+      ( vx vt clamdef cn0 cpm co cv wcel clamfn cfv wceq wrex ellamdef wa simpl
+      lamfnpm syl simpr eleq1d mpbird ex rexlimiv sylbi ssriv ) ACDDEFZAGZCHUFB
+      GZIJZKZBDLUFUEHZBUFMUIUJBDUGDHZUIUJUKUINZUJUHUEHZULUKUMUKUIOUGPQULUFUHUEU
+      KUIRSTUAUBUCUD $.
+  $}
+
+  ${
+    $d n x y T $.
+    $d n x y F $.
+    $( A criterion for the function computed by a term:  if the term applied
+       to every numeral reduces to the numeral of the value of a total function
+       ` F ` , then it computes ` F ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lamfneq $p |- ( ( T e. NN0 /\ F : NN0 --> NN0 /\ A. n e. NN0 ( T LApp (
+        LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( F ` n ) ) ) -> ( LamFn ` T ) = F
+        ) $=
+      ( vx vy cn0 wcel cv clnum cfv clapp co wbr syl wa mpbid simpld jca fveq2d
+      wfun wf clbeta crtcl wral w3a clamfn wrel simp1 lamfnfun funrel ffun wceq
+      simp2 simpl simpr wb lamfnbr ffvelcdm syl2anc simprd simp3 oveq2d breq12d
+      id rspcv sylc lnumred11 wfn ffn fnbrfvb ex cxp wss fssxp ssbrd brxp sylib
+      mpd wi funbrfv breq2d mpbird impbid eqbrrdv ) AFGZFFCUAZABHZIJZKLZWGCJZIJ
+      ZUBUCJZMZBFUDZUEZDEAUFJZCWOWPTZWPUGWOWEWQWEWFWNUHZAUINWPUJNWOCTZCUGWOWFWS
+      WEWFWNUMZFFCUKZNCUJNWODHZEHZWPMZXBXCCMZWOXDXEWOXDOZXBCJZXCULZXEXFXGFGZXCF
+      GZOZAXBIJZKLZXGIJZWLMZXMXCIJZWLMZOZOXHXFXKXRXFXIXJXFWFXBFGZXIXFWOWFWOXDUN
+      ZWTNZXFXSXJXFXSXJOZXQXFXDYBXQOZWOXDUOXFWEXDYCUPZXFWOWEXTWRNAXCXBUQZNPZQZQ
+      ZFFXBCURUSXFXSXJYGUTRXFXOXQXFXSWNXOYHXFWOWNXTWEWFWNVAZNWMXOBXBFWGXBULZWIX
+      MWKXNWLYJWHXLAKYJWGXBIYJVDZSVBYJWJXGIYJWGXBCYKSSVCVEZVFXFYBXQYFUTRRXMXGXC
+      VGNXFCFVHZXSXHXEUPXFWFYMYAFFCVINYHFXBXCCVJUSPVKWOXEXDWOXEOZXDYCYNYBXQYNXB
+      XCFFVLZMZYBYNXEYPWOXEUOZYNCYOXBXCYNWFCYOVMYNWOWFWOXEUNZWTNZFFCVNNVOVRXBXC
+      FFVPVQZYNXOXQYNXSWNXOYNXSXJYTQYNWOWNYRYINYLVFYNXNXPXMWLYNXGXCIYNXEXHYQYNW
+      SXEXHVSYNWFWSYSXANXBXCCVTNVRSWAPRYNWEYDYNWOWEYRWRNYENWBVKWCWD $.
+  $}
+
+  ${
+    $d n t $.
+    $d n t T $.
+    $d n t F $.
+    $( A total function is lambda definable when a term applied to every
+       numeral reduces to the numeral of its value, see ~ lamfneq .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lamdeftot $p |- ( ( T e. NN0 /\ F : NN0 --> NN0 /\ A. n e. NN0 ( T LApp
+        ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( F ` n ) ) ) -> F e. LamDef )
+        $=
+      ( vt cn0 wcel wf cv clnum cfv clapp clbeta crtcl wbr wral w3a clamfn wceq
+      co wrex clamdef simp1 wa simpr fveq2d eqeq2d simp2 lamfneq syl3anc eqcomd
+      simp3 rspcedvd ellamdef sylibr ) AEFZEECGZABHZIJKSUQCJIJLMJNBEOZPZCDHZQJZ
+      RZDETCUAFUSVBCAQJZRDAEUOUPURUBZUSUTARZUCZVAVCCVFUTAQUSVEUDUEUFUSVCCUSUOUP
+      URVCCRVDUOUPURUGUOUPURUKABCUHUIUJULDCUMUN $.
+  $}
+
+  ${
+    $( The identity function on the nonnegative integers is lambda
+       definable, computed by the term ` ( LAbs `` ( LVar `` 0 ) ) ` , see ~
+       labsvar0red .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lamdefid $p |- ( _I |` NN0 ) e. LamDef $=
+      ( vn cc0 clvar cfv clabs cn0 wcel cid cres wf cv clnum clapp clbeta crtcl
+      co wbr wtru syl ax-mp wral w3a clamdef 0nn0 lvarcl labscl mptru wf1o f1oi
+      a1i f1of lnumcl labsvar0red wceq fvresi fveq2d breq2d mpbird rgen 3pm3.2i
+      id lamdeftot ) BCDZEDZFGZFFHFIZJZVDAKZLDZMPZVHVFDZLDZNODZQZAFUAZUBVFUCGVE
+      VGVOVERVCFGZVERBFGZVPVQRUDUJBUESVCUFSUGFFVFUHVGFUIFFVFUKTVNAFVHFGZVNVJVIV
+      MQZVRVIFGZVSVRVRVTVRVAZVHULSVIUMSVRVLVIVJVMVRVKVHLVRVRVKVHUNWAFVHUOSUPUQU
+      RUSUTVDAVFVBT $.
+  $}
+
+  ${
+    $( The constant function zero on the nonnegative integers is lambda
+       definable, computed by the term ` ( LAbs `` ( LNum `` 0 ) ) ` , see ~
+       labsnum0red .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lamdef0 $p |- ( NN0 X. { 0 } ) e. LamDef $=
+      ( vn cc0 clnum cfv clabs cn0 wcel csn cxp wf cv clapp co wtru 0nn0 lnumcl
+      wbr a1i syl ax-mp clbeta crtcl wral w3a labscl mptru fconst6g labsnum0red
+      clamdef id wceq fvconst2g syl2anc fveq2d breq2d mpbird 3pm3.2i lamdeftot
+      rgen ) BCDZEDZFGZFFFBHIZJZVAAKZCDZLMZVEVCDZCDZUAUBDZQZAFUCZUDVCUIGVBVDVLV
+      BNUTFGZVBNBFGZVMVNNORBPSUTUESUFVNVDOFBFUGTVKAFVEFGZVKVGUTVJQZVOVFFGZVPVOV
+      OVQVOUJZVEPSVFUHSVOVIUTVGVJVOVHBCVOVNVOVHBUKVNVOORVRFBVEFULUMUNUOUPUSUQVA
+      AVCURT $.
+  $}
+
+  ${
+    $d k n $.
+    $( The successor function on the nonnegative integers is lambda
+       definable, see ~ lnumsucred .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lamdefsuc $p |- ( n e. NN0 |-> ( n + 1 ) ) e. LamDef $=
+      ( vk c1 clvar cfv c2 clapp cc0 clabs cn0 wcel caddc clnum wtru a1i lvarcl
+      co syl lappcl2 syl2anc cv cmpt wf clbeta crtcl wbr wral clamdef 1nn0 2nn0
+      w3a 0nn0 labscl mptru eqid id nn0addcld fmpti lnumsucred wceq oveq1d ovex
+      fvmpt fveq2d breq2d mpbird rgen 3pm3.2i lamdeftot ax-mp ) CDEZFDEZVKGQZHD
+      EZGQZGQZIEZIEZIEZJKZJJAJAUAZCLQZUBZUCZVSBUAZMEGQZWEWCEZMEZUDUEEZUFZBJUGZU
+      KWCUHKVTWDWKVTNVRJKZVTNVQJKZWLNVPJKZWMNVKJKZVOJKZWNNCJKZWOWQNUIOCPRZNVMJK
+      ZVNJKZWPNVLJKZWOWSNFJKZXAXBNUJOFPRWRVLVKSTNHJKZWTXCNULOHPRVMVNSTVKVOSTVPU
+      MRVQUMRVRUMRUNAJJWBWCWCUOZWAJKZWACXEUPWQXEUIOUQURWJBJWEJKZWJWFWECLQZMEZWI
+      UFZXFXFXIXFUPZWEUSRXFWHXHWFWIXFWGXGMXFXFWGXGUTXJAWEWBXGJWCWAWEUTZWAWECLXK
+      UPVAXDWECLVBVCRVDVEVFVGVHVSBWCVIVJ $.
+  $}
+
+  ${
+    $( A constant function given by a numeral:  the abstraction of a numeral
+       applied to any term reduces to the numeral.  This generalizes ~
+       labsnum0red .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    labsnumred $p |- ( ( K e. NN0 /\ A e. NN0 ) -> ( ( LAbs ` ( LNum ` K )
+        ) LApp A ) ( t* ` LBeta ) ( LNum ` K ) ) $=
+      ( cn0 wa clnum cfv clabs clapp co clbeta wbr crtcl cc0 clsub simpl lnumcl
+      wcel syl simpr lbetabeta syl2anc wceq 0nn0 a1i lnumsub syl3anc lbetasstep
+      breq2d mpbid ) BCQZACQZDZBEFZGFAHIZUMJKZUNUMJLFKULUNMAUMNFIZJKZUOULUMCQZU
+      KUQULUJURUJUKOZBPRUJUKSZUMATUAULUPUMUNJULUJMCQZUKUPUMUBUSVAULUCUDUTAMBUEU
+      FUHUIUNUMUGR $.
+  $}
+
+  ${
+    $d n K $.
+    $( Every constant function on the nonnegative integers is lambda
+       definable, computed by the abstraction of a numeral, see ~ labsnumred .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lamdefconst $p |- ( K e. NN0 -> ( NN0 X. { K } ) e. LamDef ) $=
+      ( vn cn0 wcel clnum cfv clabs csn cxp wf cv clapp clbeta crtcl wbr lnumcl
+      co wral syl syl2anc clamdef id labscl fconst6g simpl labsnumred fvconst2g
+      wa simpr wceq fveq2d breq2d mpbird ralrimiva lamdeftot syl3anc ) ACDZAEFZ
+      GFZCDZCCCAHIZJZUSBKZEFZLQZVCVAFZEFZMNFZOZBCRVAUADUQURCDZUTUQUQVJUQUBZAPSU
+      RUCSUQUQVBVKCACUDSUQVIBCUQVCCDZUHZVIVEURVHOZVMUQVDCDZVNUQVLUEZVMVLVOUQVLU
+      IZVCPSVDAUFTVMVGURVEVHVMVFAEVMUQVLVFAUJVPVQCAVCCUGTUKULUMUNUSBVAUOUP $.
+  $}
+
+  ${
+    $d n t F $.
+    $( A total lambda definable function is computed by a term that applied
+       to every numeral reduces to the numeral of the value, see ~ lamfnbr .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lamdefred $p |- ( ( F : NN0 --> NN0 /\ F e. LamDef ) -> E. t e. NN0 A.
+        n e. NN0 ( t LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( F ` n ) ) )
+        $=
+      ( cn0 wf wcel wa cv cfv wceq wrex clnum simpr eqidd wb simpl mpbid fveq1d
+      wbr syl clamdef clamfn clapp clbeta crtcl wral ellamdef sylib wfn fnbrfvb
+      co ffn syl2anc breq123d simprd eqcomd fveq2d breq2d ralrimiva ex reximdva
+      lamfnbr mpd ) DDCEZCUAFZGZCAHZUBIZJZADKZVGBHZLIUCUKZVKCIZLIZUDUEIZSZBDUFZ
+      ADKVFVEVJVDVEMACUGUHVFVIVQADVFVGDFZGZVIVQVSVIGZVPBDVTVKDFZGZVLVKVHIZLIZVO
+      SZVPWBWAWCDFGZWEWBVKWCVHSZWFWEGZWBVKVMCSZWGWBVMVMJZWIWBVMNWBCDUIZWAWJWIOW
+      BVDWKWBVFVDWBVSVFWBVTVSVTWAPZVSVIPTZVFVRPTVDVEPTDDCULTVTWAMDVKVMCUJUMQWBV
+      KVKVMWCCVHWBVKNWBVTVIWLVSVIMTZWBVKCVHWNRUNQWBVRWGWHOWBVSVRWMVFVRMTVGWCVKV
+      BTQUOWBWDVNVLVOWBWCVMLWBVKVHCWBCVHWNUPRUQURQUSUTVAVC $.
+  $}
+
+  ${
+    $d f g k m n $.
+    $d f g k m n F $.
+    $d f g k m n G $.
+    $( The composition of two total lambda definable functions is lambda
+       definable, computed by the term of ~ lcompred .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lamdefco $p |- ( ( ( F : NN0 --> NN0 /\ F e. LamDef ) /\ ( G : NN0 -->
+        NN0 /\ G e. LamDef ) ) -> ( G o. F ) e. LamDef ) $=
+      ( vf vk vg cn0 wcel wa cv clnum cfv clapp wbr simpl syl simpr syl2anc cc0
+      co fveq2d vm vn clamdef clbeta crtcl wral wrex ccom lamdefred clvar clabs
+      wf cllift 0nn0 a1i lliftcl lvarcl lappcl2 labscl fco w3a lnumcl 3jca wceq
+      id oveq2d breq12d rspcv sylc ffvelcdm jca lcompred fvco3 breq2d ralrimiva
+      mpbird lamdeftot syl3anc ex rexlimdva mpd ) FFAULZAUCGZHZFFBULZBUCGZHZHZC
+      IZDIZJKZLSZWJAKZJKZUDUEKZMZDFUFZCFUGZBAUHZUCGZWHWBWCWRWHWDWBWDWGNZWBWCNZO
+      WHWDWCXAWBWCPOCDAUIQWHWQWTCFWHWIFGZHZWQWTXDWQHZEIZUAIZJKZLSZXGBKZJKZWOMZU
+      AFUFZEFUGZWTXEWEWFXNXEWGWEXEWHWGXEXDWHXDWQNZWHXCNZOWDWGPZOZWEWFNZOXEWGWFX
+      RWEWFPOEUABUIQXEXMWTEFXEXFFGZHZXMWTYAXMHZRXFUMKKZRWIUMKKZRUJKZLSZLSZUKKZF
+      GZFFWSULZYHUBIZJKZLSZYKWSKZJKZWOMZUBFUFWTYBYGFGZYIYBYCFGZYFFGZYQYBXTRFGZY
+      RYBYAXTYAXMNZXEXTPZOYTYBUNUOZRXFUPQYBYDFGZYEFGZYSYBXCYTUUDYBXDXCYBXEXDYBY
+      AXEUUAXEXTNZOXOOZWHXCPZOUUCRWIUPQYBYTUUEUUCRUQOYDYEURQYCYFURQYGUSOYBWEWBY
+      JYBWGWEYBWHWGYBXDWHUUGXPOZXQOXSOYBWDWBYBWHWDUUIXAOXBOFFFBAUTQYBYPUBFYBYKF
+      GZHZYPYMYKAKZBKZJKZWOMZUUKXCXTYLFGZVAZWIYLLSZUULJKZWOMZXFUUSLSZUUNWOMZHZH
+      UUOUUKUUQUVCUUKXCXTUUPUUKXDXCUUKXEXDUUKYAXEUUKYBYAYBUUJNZUUAOZUUFOZXOOZUU
+      HOUUKYAXTUVEUUBOUUKUUJUUPYBUUJPZYKVBOVCUUKUUTUVBUUKUUJWQUUTUVHUUKXEWQUVFX
+      DWQPOWPUUTDYKFWJYKVDZWLUURWNUUSWOUVIWKYLWILUVIWJYKJUVIVEZTVFUVIWMUULJUVIW
+      JYKAUVJTTVGVHVIUUKUULFGZXMUVBUUKWBUUJUVKUUKWDWBUUKWHWDUUKXDWHUVGXPOXAOXBO
+      ZUVHFFYKAVJQUUKYBXMUVDYAXMPOXLUVBUAUULFXGUULVDZXIUVAXKUUNWOUVMXHUUSXFLUVM
+      XGUULJUVMVEZTVFUVMXJUUMJUVMXGUULBUVNTTVGVHVIVKVKYLUUSUUNWIXFVLOUUKYOUUNYM
+      WOUUKYNUUMJUUKWBUUJYNUUMVDUVLUVHFFYKBAVMQTVNVPVOYHUBWSVQVRVSVTWAVSVTWA $.
+  $}
+
+  ${
+    $( The self application term ` ( LAbs `` ( ( LVar `` 0 ) LApp ( LVar ``
+       0 ) ) ) ` is a normal form.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lomegawnf $p |- -. ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) e. dom
+        LBeta $=
+      ( cc0 clvar cfv clapp co clabs clbeta cdm wcel wn wtru cn0 a1i lbetanfvar
+      0nn0 syl wb lvarcl syl2anc mtbird lbetanfvarapp lappcl2 lbetanfabs mptru
+      ) ABCZUEDEZFCGHZIZJKUHUFUGIZKUIUEUGIZKALIZUJJUKKOMZANPKUKUELIZUIUJQULKUKU
+      MULARPZUEAUASTKUFLIZUHUIQKUMUMUOUNUNUEUEUBSUFUCPTUD $.
+  $}
+
+  ${
+    $( Substituting the self application term ` ( LAbs `` ( ( LVar `` 0 )
+       LApp ( LVar `` 0 ) ) ) ` in its own body gives the term Omega.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lomegasub $p |- ( 0 ( LSub ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) (
+        LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) ) = ( ( LAbs ` ( ( LVar ` 0
+        ) LApp ( LVar ` 0 ) ) ) LApp ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 )
+        ) ) ) $=
+      ( cc0 clvar cfv clapp co clabs clsub wceq wtru cn0 wcel wa a1i lvarcl syl
+      0nn0 jca lappcl2 syl2anc labscl lsubapp lsubvareq oveq12d eqeq2d mpbid
+      mptru ) AABCZUGDEZFCZUHGCEZUIUIDEZHZIUJAUIUGGCEZUMDEZHZULIUGJKZUPLZAJKZUI
+      JKZLZLUOIUQUTIUPUPIURUPURIPMZANOZVBQIURUSVAIUHJKZUSIUPUPVCVBVBUGUGRSUHTOZ
+      QQUGUGUIAUAOIUNUKUJIUMUIUMUIDIURUSUMUIHVAVDUIAUBSZVEUCUDUEUF $.
+  $}
+
+  ${
+    $( The term Omega reduces in one step to itself.  Here ` ( LAbs `` ( (
+       LVar `` 0 ) LApp ( LVar `` 0 ) ) ) ` applies its argument to itself and
+       ` ( ( LAbs `` ( ( LVar `` 0 ) LApp ( LVar `` 0 ) ) ) LApp ( LAbs `` ( (
+       LVar `` 0 ) LApp ( LVar `` 0 ) ) ) ) ` is the term usually called Omega.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lomegabeta $p |- ( ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) LApp (
+        LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) ) LBeta ( ( LAbs ` ( ( LVar
+        ` 0 ) LApp ( LVar ` 0 ) ) ) LApp ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar `
+        0 ) ) ) ) $=
+      ( cc0 clvar cfv clapp co clabs clbeta wbr wtru clsub cn0 wcel 0nn0 lvarcl
+      a1i syl lappcl2 syl2anc labscl lbetabeta lomegasub breq2d mpbid mptru
+      wceq ) ABCZUFDEZFCZUHDEZUIGHZIUIAUHUGJCEZGHZUJIUGKLZUHKLZULIUFKLZUOUMIAKL
+      ZUOUPIMOANPZUQUFUFQRZIUMUNURUGSPUGUHTRIUKUIUIGUKUIUEIUAOUBUCUD $.
+  $}
+
+  ${
+    $d a b B $.
+    $( The only one step reduct of the term Omega is Omega itself.  Here ` (
+       LAbs `` ( ( LVar `` 0 ) LApp ( LVar `` 0 ) ) ) ` applies its argument to
+       itself and ` ( ( LAbs `` ( ( LVar `` 0 ) LApp ( LVar `` 0 ) ) ) LApp (
+       LAbs `` ( ( LVar `` 0 ) LApp ( LVar `` 0 ) ) ) ) ` is the term usually
+       called Omega.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lomegainv $p |- ( ( ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) LApp
+        ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) ) LBeta B -> B = ( ( LAbs
+        ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) LApp ( LAbs ` ( ( LVar ` 0 )
+        LApp ( LVar ` 0 ) ) ) ) ) $=
+      ( va vb cc0 cfv clapp clbeta wbr wceq clsub cn0 wrex wcel a1i syl syl2anc
+      co wa simpr simpl clvar cv w3o 0nn0 lvarcl lappcl2 labscl jca lbetaappinv
+      clabs id labs11 mpbid eqcomd fveq2d oveqd eqeq2d lomegasub rexlimdva wrel
+      wb ex cdm lbetarel releldm wn lomegawnf pm2.21dd 3jaod mpd ) DUAEZVKFQZUJ
+      EZVMFQZAGHZVMBUBZUJEIZADVMVPJEZQZIZRZBKLZVMVPGHZAVPVMFQIZRZBKLZVMCUBZGHZA
+      VMWGFQIZRZCKLZUCZAVNIZVOVMKMZWNRZVORWLVOWOVOVOWNWNVOVLKMZWNVOVKKMZWQWPVOD
+      KMZWQWRVOUDNDUEZOZWTVKVKUFZPVLUGOZXBUHVOUKUHVMVMABCUIOVOWBWMWFWKVOWAWMBKV
+      OVPKMZRZWAWMXDWARZADVMVLJEZQZIZWMXEVTXHXEWAVTXDWASZVQVTSOXEVSXGAXEVRXFDVM
+      XEVPVLJXEVLVPXEVQVLVPIZXEWAVQXIVQVTTOXEWPXCVQXJVAXEWQWQWPXEWRWQWRXEUDNWSO
+      ZXKXAPXEXDXCXDWATVOXCSOVLVPULPUMUNUOUPUQUMXEXGVNAXGVNIXEURNUQUMVBUSVOWEWM
+      BKXDWEWMXDWERZVMGVCMZWMXLGUTZWCXMXNXLVDNXLWEWCXDWESWCWDTOVMVPGVEPXMVFZXLV
+      GNVHVBUSVOWJWMCKVOWGKMRZWJWMXPWJRZXMWMXQXNWHXMXNXQVDNXQWJWHXPWJSWHWITOVMW
+      GGVEPXOXQVGNVHVBUSVIVJ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y B $.
+    $( The term Omega reduces in several steps only to itself, so it has no
+       normal form.  Here ` ( LAbs `` ( ( LVar `` 0 ) LApp ( LVar `` 0 ) ) ) `
+       applies its argument to itself and ` ( ( LAbs `` ( ( LVar `` 0 ) LApp (
+       LVar `` 0 ) ) ) LApp ( LAbs `` ( ( LVar `` 0 ) LApp ( LVar `` 0 ) ) ) )
+       ` is the term usually called Omega.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lomegared $p |- ( ( ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) LApp
+        ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) ) ( t* ` LBeta ) B -> B =
+        ( ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 ) ) ) LApp ( LAbs ` ( ( LVar
+        ` 0 ) LApp ( LVar ` 0 ) ) ) ) ) $=
+      ( vx vy cc0 clvar cfv clapp co clabs clbeta wbr wcel wceq cvv wa cv elsni
+      a1i jca syl crtcl csn wrel wi wal w3a lbetaex lbetarel simpr simpl breq1d
+      wral mpbid lomegainv velsn sylibr ex alrimiv rgen ovex snid 3jca rtrclinv
+      id ) DEFZVEGHIFZVFGHZAJUAFKZAVGUBZLZAVGMVHJNLZJUCZOZBPZCPZJKZVOVILZUDZCUE
+      ZBVIULZVGVILZVHOZUFVJVHVMVTWBVHVKVLVKVHUGRVLVHUHRSVTVHVSBVIVNVILZVRCWCVPV
+      QWCVPOZVOVGMZVQWDVGVOJKZWEWDVPWFWCVPUIWDVNVGVOJWDWCVNVGMWCVPUJVNVGQTUKUMV
+      OUNTCVGUOUPUQURUSRVHWAVHWAVHVGVFVFGUTVARVHVDSVBBCVGAVIJNVCTAVGQT $.
+  $}
+
+  ${
+    $d d x y $.
+    $( The term ` ( LAbs `` ( ( LLift `` ( ( LAbs `` ( ( LVar `` 0 ) LApp (
+       LVar `` 0 ) ) ) LApp ( LAbs `` ( ( LVar `` 0 ) LApp ( LVar `` 0 ) ) ) )
+       ) `` 0 ) ) ` , which ignores its argument and returns Omega, computes
+       the empty function:  no application of it reduces to a numeral, by the
+       Church-Rosser theorem ~ lbetacr and ~ lomegared .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lamfnomega $p |- ( LamFn ` ( LAbs ` ( ( LLift ` ( ( LAbs ` ( ( LVar ` 0
+        ) LApp ( LVar ` 0 ) ) ) LApp ( LAbs ` ( ( LVar ` 0 ) LApp ( LVar ` 0 )
+        ) ) ) ) ` 0 ) ) ) = (/) $=
+      ( vx vy vd cc0 cfv clapp co clabs c0 wtru cn0 wcel a1i syl syl2anc cv wbr
+      clbeta wa wceq cllift clamfn wrel wfun 0nn0 lvarcl lappcl2 labscl lliftcl
+      clvar lamfnfun funrel mptru rel0 crtcl clnum wn clsub id wb lamfnbr mpbid
+      wrex simpld lnumcl lbetasbeta lsublift syl3anc breq2d simprd cdm lbetarel
+      lbetacr lomegabeta releldm cvv w3a lbetaex jca simpr lnumnf 3jca rtrclndm
+      adantr simpl lomegared eqtrd eleq1d mpbird pm2.21dd rexlimdva mpd pm2.01i
+      ex br0 2false eqbrriv ) ABDDUJEZWRFGZHEZWTFGZUAEEZHEZUBEZIXDUCZJXDUDZXEJX
+      CKLZXFJXBKLZXGJXAKLZDKLZXHJWTKLZXKXIJWSKLZXKJWRKLZXMXLJXJXMXJJUEMZDUFZNZX
+      PWRWRUGZOWSUHZNZXSWTWTUGZOXNDXAUIZOXBUHZNXCUKNXDULNUMUNAPZBPZXDQZYCYDIQYE
+      YEXACPZRUOEZQZYDUPEZYFYGQZSZCKVCZYEUQZYEXCYCUPEZFGZXAYGQZYOYIYGQZYLYEYODY
+      NXBUREGZYGQZYPYEXHYNKLZYSYEXIXJXHYEXKXKXIYEXLXKYEXMXMXLYEXJXMXJYEUEMZXONZ
+      UUBXQOXRNZUUCXTOZUUAYAOZYEYCKLZYTYEUUFYDKLZYEUUFUUGSZYQYEYEUUHYQSZYEUSYEX
+      GYEUUIUTYEXHXGUUEYBNXCYDYCVANVBZVDZVDYCVENZXBYNVFOYEYRXAYOYGYEXIXJYTYRXAT
+      UUDUUAUULXAYNDVGVHVIVBYEUUHYQUUJVJYOXAYICVMOYEYKYMCKYEYFKLZSZYKYMUUNYKSZY
+      IRVKZLZYMUUOUUQXAUUPLZUUORUCZXAXARQZUURUUSUUOVLMZUUTUUOVNMXAXARVOOUUOYIXA
+      UUPUUOYIYFXAUUORVPLZUUSSZYJUUQUQZVQYIYFTUUOUVCYJUVDUUOUVBUUSUVBUUOVRMUVAV
+      SUUOYKYJUUNYKVTZYHYJVTNUUNUVDYKYEUVDUUMYEUUGUVDYEUUFUUGUUKVJYDWANWDWDZWBY
+      IYFRVPWCNUUOYHYFXATUUOYKYHUVEYHYJWENYFWFNWGWHWIUVFWJWNWKWLWMYCYDWOWPWQ $.
+  $}
+
+  ${
+    $( The nowhere defined function is lambda definable, see ~ lamfnomega .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lamdefempty $p |- (/) e. LamDef $=
+      ( vt c0 clamdef wcel cv clamfn cfv wceq cn0 wrex cc0 clvar clapp co clabs
+      wtru syl lappcl2 syl2anc labscl cllift 0nn0 a1i lvarcl lliftcl lamfnomega
+      mptru eqcomi id fveq2d eqeq2d rspcev mp2an ellamdef mpbir ) BCDBAEZFGZHZA
+      IJZKKLGZUTMNZOGZVBMNZUAGGZOGZIDZBVEFGZHZUSVFPVDIDZVFPVCIDZKIDZVIPVBIDZVLV
+      JPVAIDZVLPUTIDZVNVMPVKVNVKPUBUCZKUDQZVPUTUTRSVATQZVQVBVBRSVOKVCUESVDTQUGV
+      GBUFUHURVHAVEIUPVEHZUQVGBVRUPVEFVRUIUJUKULUMABUNUO $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

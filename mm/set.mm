@@ -598418,6 +598418,734 @@ $)
         ` i ) ) ) $.
   $}
 
+  ${
+    $d i n u v $.
+    $d i n N $.
+    $d i n I $.
+    $( The value of ~ df-ncnth :  the entry ` I ` of the sequence coded by `
+       N ` is the first component of the ` I ` -fold right unpairing of ` N ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthval $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( N NCNth I ) = ( NC1st `
+        ( seq 0 ( ( u e. _V , v e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } ) )
+        ` I ) ) ) $=
+      ( vn vi cn0 cv cvv cnc2nd cfv cmpo csn cxp cseq cnc1st cncnth wceq fveq2d
+      cc0 id sneqd xpeq2d seqeq3d fveq1d fveq2 df-ncnth fvex ovmpo ) EFDCGGFHZB
+      AIIBHJKLZGEHZMZNZTOZKZPKCUKGDMZNZTOZKZPKQUJUSKZPKULDRZUPVAPVBUJUOUSVBUNUR
+      UKTVBUMUQGVBULDVBUAUBUCUDUESUJCRVAUTPUJCUSUFSABFEUGUTPUHUI $.
+  $}
+
+  ${
+    $d u v $.
+    $( The right unpairings of a nonnegative integer, used in ~ df-ncnth ,
+       are nonnegative integers.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthitcl $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } ) ) ` I ) e. NN0 ) $=
+      ( cn0 cnc2nd wf wcel cvv cfv cmpo csn cxp cc0 cseq nc2ndf pritercl mp3an1
+      cv ) EEFGDEHCEHCBAIIBSFJKEDLMNOJEHPABDFCQR $.
+  $}
+
+  ${
+    $d u v $.
+    $( The entries of the sequence coded by a nonnegative integer are
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthcl $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( N NCNth I ) e. NN0 ) $=
+      ( vu vv cn0 wcel wa cncnth co cvv cnc2nd cfv cmpo csn cxp cc0 cseq cnc1st
+      cv ncnthval ncnthitcl nc1stcl syl eqeltrd ) BEFAEFGZBAHIACDJJCSKLMEBNOPQL
+      ZRLZEDCABTUEUFEFUGEFDCABUAUFUBUCUD $.
+  $}
+
+  ${
+    $d u v $.
+    $( The first entry of the sequence coded by ` N ` is the first component
+       of ` N ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnth0 $p |- ( N e. NN0 -> ( N NCNth 0 ) = ( NC1st ` N ) ) $=
+      ( vu vv cn0 wcel cc0 cncnth co cvv cv cnc2nd cfv cmpo csn cxp cseq cnc1st
+      wceq 0nn0 ncnthval mpan2 priterval0 fveq2d eqtrd ) ADEZAFGHZFBCIIBJKLMDAN
+      OFPLZQLZAQLUEFDEUFUHRSCBFATUAUEUGAQCBAKDUBUCUD $.
+  $}
+
+  ${
+    $d u v $.
+    $( The ` ( I + 1 ) ` -fold right unpairing of ` N ` is the ` I ` -fold
+       right unpairing of the second component of ` N ` , by ~ priteradd .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthitsuc $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } ) ) ` ( I + 1 ) ) = ( seq 0
+        ( ( u e. _V , v e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { ( NC2nd ` N ) }
+        ) ) ` I ) ) $=
+      ( cn0 wcel wa c1 caddc co cvv cv cnc2nd cfv cmpo csn cxp cc0 cseq wceq
+      1nn0 priteradd mpan2 adantl 0p1e1 fveq2i pritervalsuc ax-mp eqtr3i fveq2d
+      0nn0 priterval0 eqtrid adantr sneqd xpeq2d seqeq3d fveq1d eqtrd ) DEFZCEF
+      ZGZCHIJBAKKBLMNOZEDPQRSZNZCVCEHVDNZPZQZRSZNZCVCEDMNZPZQZRSZNVAVEVJTZUTVAH
+      EFVOUAABDMCHUBUCUDVBCVIVNVBVHVMVCRVBVGVLEVBVFVKUTVFVKTVAUTVFRVDNZMNZVKRHI
+      JZVDNZVFVQVRHVDUEUFREFVSVQTUKABDMRUGUHUIUTVPDMABDMEULUJUMUNUOUPUQURUS $.
+  $}
+
+  ${
+    $d u v $.
+    $( The entry ` ( I + 1 ) ` of the sequence coded by ` N ` is the entry `
+       I ` of the sequence coded by the second component of ` N ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthsuc $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( N NCNth ( I + 1 ) ) = (
+        ( NC2nd ` N ) NCNth I ) ) $=
+      ( vu vv cn0 wcel wa c1 cncnth cvv cnc2nd cfv csn cxp cc0 cseq cnc1st wceq
+      co ncnthval caddc cv cmpo peano2nn0 sylan2 ncnthitsuc eqtrd nc2ndcl sylan
+      fveq2d eqtr4d ) BEFZAEFZGZBAHUASZISZACDJJCUBKLUCZEBKLZMNOPLZQLZURAISZUNUP
+      UOUQEBMNOPLZQLZUTUMULUOEFUPVCRAUDDCUOBTUEUNVBUSQDCABUFUJUGULUREFUMVAUTRBU
+      HDCAURTUIUK $.
+  $}
+
+  ${
+    $d u v $.
+    $( The first entry of the sequence coded by the pair of ` A ` and ` L `
+       is ` A ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthcons0 $p |- ( ( A e. NN0 /\ L e. NN0 ) -> ( ( A NCPair L ) NCNth 0
+        ) = A ) $=
+      ( cn0 wcel wa cncpair co cc0 cncnth cnc1st wceq ncpaircl ncnth0 nc1stpair
+      cfv syl eqtrd ) ACDBCDEZABFGZHIGZSJOZARSCDTUAKABLSMPABNQ $.
+  $}
+
+  ${
+    $d u v $.
+    $( The sequence coded by the pair of ` A ` and ` L ` continues after its
+       first entry with the sequence coded by ` L ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    ncnthconssuc $p |- ( ( A e. NN0 /\ L e. NN0 /\ I e. NN0 ) -> ( ( A
+        NCPair L ) NCNth ( I + 1 ) ) = ( L NCNth I ) ) $=
+      ( cn0 wcel w3a cncpair co c1 caddc cncnth cnc2nd cfv simp1 simp2 ncpaircl
+      wceq syl2anc simp3 ncnthsuc nc2ndpair oveq1d eqtrd ) ADEZCDEZBDEZFZACGHZB
+      IJHKHZUHLMZBKHZCBKHUGUHDEZUFUIUKQUGUDUEULUDUEUFNZUDUEUFOZACPRUDUEUFSBUHTR
+      UGUJCBKUGUDUEUJCQUMUNACUARUBUC $.
+  $}
+
+  ${
+    $d u v $.
+    $( The second component of a positive integer is smaller than it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    nc2ndlt $p |- ( N e. NN -> ( NC2nd ` N ) < N ) $=
+      ( cn wcel cfv caddc co cn0 syl nn0red nn0addcl syl2anc clt cc0 wceq wa wb
+      wbr cr cle c2 cnc2nd cnc1st nc2ndcl nc1stcl nnre wne cncpair ncpair1st2nd
+      nnnn0 nnne0 eqnetrd neneqd ncpaireq0 mtbid nn0ge0d mtbird neqned sylanbrc
+      jca add20 elnnne0 nngt0 ltaddpos mpbid nn0cnd addcomd breqtrd cbc cz bccl
+      2z a1i nn0addge2 leadd1d ncpairval eqtr3d ncpairtri oveq1d eqtrd breqtrrd
+      c1 ltletrd ) ABCZAUADZAUBDZWDEFZWDEFZAWCWDWCAGCZWDGCZAUIZAUCHZIZWCWGWCWFG
+      CZWIWGGCWCWEGCZWIWMWCWHWNWJAUDHZWKWEWDJKZWKWFWDJKIAUEWCWDWDWFEFZWGLWCMWFL
+      QZWDWQLQZWCWFBCZWRWCWMWFMUFWTWPWCWFMWCWFMNZWEMNWDMNOZWCWEWDUGFZMNZXBWCXCM
+      WCXCAMWCWHXCANWJAUHHZAUJUKULWCWNWIXDXBPWOWKWEWDUMKUNWCWERCZMWESQZOWDRCZMW
+      DSQZOXAXBPWCXFXGWCWEWOIWCWEWOUOUSWCXHXIWLWCWDWKUOUSWEWDUTKUPUQWFVAURWFVBH
+      WCWFRCZXHWRWSPWCWFWPIZWLWFWDVCKVDWCWDWFWCWDWKVEWCWFWPVEVFVGWCWGWFTVHFZWFE
+      FZWDEFZASWCWFXMSQZWGXNSQWCXJXLGCZXOXKWCWMTVICZXPWPXQWCVKVLTWFVJKZWFXLVMKW
+      CWFXMWDXKWCXMWCXPWMXMGCXRWPXLWFJKIWLVNVDWCAWFWAEFTVHFZWDEFZXNWCXCAXTXEWCW
+      NWIXCXTNWOWKWEWDVOKVPWCXSXMWDEWCWMXSXMNWPWFVQHVRVSVTWB $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y I $.
+    $d x y u v $.
+    $d u v $.
+    $( Lemma for ~ ncnthit0 :  while the ` I ` -fold right unpairing of ` N
+       ` is not zero, its sum with ` I ` is at most ` N ` , because each
+       unpairing of a positive integer decreases it, see ~ nc2ndlt .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthitle $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } ) ) ` I ) =/= 0 -> ( I + (
+        seq 0 ( ( u e. _V , v e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } ) ) `
+        I ) ) <_ N ) ) $=
+      ( cn0 wcel cnc2nd cfv cc0 wne caddc co cle wi c1 wceq fveq2 neeq1d adantr
+      wbr vx vy cv cvv cmpo csn cxp id oveq12d breq1d imbi12d priterval0 oveq2d
+      cseq cc nn0cn addlid syl eqtrd nn0re leidd eqbrtrd a1d simplr nn0red 1red
+      wa readdcld simpll peano2nn0 ncnthitcl syl2anc nn0cnd 1cnd add32d addassd
+      clt pritervalsuc cn nc2nd0 eqtrdi eqeq1d necon3d elnnne0 sylanbrc nc2ndlt
+      imbitrrid imp wb nn0ltp1le mpbid leadd2d simpr mpd letrd ex nn0indd ) DEF
+      ZUAUCZBAUDUDBUCGHUEEDUFUGIUNZHZIJZWSXAKLZDMTZNIWTHZIJZIXEKLZDMTZNUBUCZWTH
+      ZIJZXIXJKLZDMTZNZXIOKLZWTHZIJZXOXPKLZDMTZNCWTHZIJZCXTKLZDMTZNUAUBCWSIPZXB
+      XFXDXHYDXAXEIWSIWTQZRYDXCXGDMYDWSIXAXEKYDUHYEUIUJUKWSXIPZXBXKXDXMYFXAXJIW
+      SXIWTQZRYFXCXLDMYFWSXIXAXJKYFUHYGUIUJUKWSXOPZXBXQXDXSYHXAXPIWSXOWTQZRYHXC
+      XRDMYHWSXOXAXPKYHUHYIUIUJUKWSCPZXBYAXDYCYJXAXTIWSCWTQZRYJXCYBDMYJWSCXAXTK
+      YJUHYKUIUJUKWRXHXFWRXGDDMWRXGIDKLZDWRXEDIKABDGEULUMWRDUOFYLDPDUPDUQURUSWR
+      DDUTVAVBVCWRXIEFZVGZXNVGZXQXSYOXQVGZXRXLDYPXOXPYPXIOYPXIYOYMXQWRYMXNVDZSZ
+      VEZYPVFZVHYPXPYOXPEFZXQYOWRXOEFZUUAWRYMXNVIZYOYMUUBYQXIVJURABXODVKVLSZVEZ
+      VHYPXIXJYSYPXJYOXJEFZXQYOWRYMUUFUUCYQABXIDVKVLSZVEZVHYPDYOWRXQUUCSVEYPXRX
+      IXPOKLZKLZXLMYPXRXIXPKLOKLUUJYPXIOXPYPXIYRVMZYPVNZYPXPUUDVMZVOYPXIXPOUUKU
+      UMUULVPUSYPUUIXJMTZUUJXLMTYPXPXJVQTZUUNYPXPXJGHZXJVQYOXPUUPPZXQYOYMUUQYQA
+      BDGXIVRURZSYPXJVSFZUUPXJVQTYPUUFXKUUSUUGYOXQXKYOXJIXPIXJIPZXPIPYOUUPIPUUT
+      UUPIGHIXJIGQVTWAYOXPUUPIUURWBWGWCWHZXJWDWEXJWFURVBYPUUAUUFUUOUUNWIUUDUUGX
+      PXJWJVLWKYPUUIXJXIYPXPOUUEYTVHUUHYSWLWKVBYPXKXMUVAYOXNXQYNXNWMSWNWOWPWQ
+      $.
+  $}
+
+  ${
+    $d u v $.
+    $( The ` I ` -fold right unpairing of ` N ` is zero when ` N <_ I ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthit0 $p |- ( ( N e. NN0 /\ I e. NN0 /\ N <_ I ) -> ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } ) ) ` I ) = 0 ) $=
+      ( cn0 cle wbr w3a cvv cv cnc2nd cfv cc0 adantr nn0red 3adant3 cr wb mpbid
+      wcel cmpo csn cxp cseq idd wne wa caddc co simp2 ncnthitcl readdcld simp1
+      wceq wi ncnthitle imp simp3 letrd leaddle0 syl2anc nn0le0eq0 ex pm2.61dne
+      syl ) DETZCETZDCFGZHZCBAIIBJKLUAEDUBUCMUDLZMUNZVJMVIVKUEVIVJMUFZVKVIVLUGZ
+      VJMFGZVKVMCVJUHUIZCFGZVNVMVODCVMCVJVMCVIVGVLVFVGVHUJNOZVMVJVIVJETZVLVFVGV
+      RVHABCDUKPNZOZULVMDVIVFVLVFVGVHUMNOVQVIVLVODFGZVFVGVLWAUOVHABCDUPPUQVIVHV
+      LVFVGVHURNUSVMCQTVJQTVPVNRVQVTCVJUTVASVMVRVNVKRVSVJVBVESVCVD $.
+  $}
+
+  ${
+    $d u v $.
+    $( The sequence coded by ` N ` has finite support:  its entries from ` N
+       ` on are zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthfs $p |- ( ( N e. NN0 /\ I e. NN0 /\ N <_ I ) -> ( N NCNth I ) = 0
+        ) $=
+      ( vu vv cn0 wcel cle wbr w3a cncnth co cvv cv cnc2nd cfv cmpo csn cxp cc0
+      cnc1st cseq wceq ncnthval 3adant3 ncnthit0 fveq2d nc1st0 eqtrdi eqtrd ) B
+      EFZAEFZBAGHZIZBAJKZACDLLCMNOPEBQRSUAOZTOZSUJUKUNUPUBULDCABUCUDUMUPSTOSUMU
+      OSTDCABUEUFUGUHUI $.
+  $}
+
+  ${
+    $d u v $.
+    $( Zero codes the sequence of zeros.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthz $p |- ( I e. NN0 -> ( 0 NCNth I ) = 0 ) $=
+      ( cn0 wcel cc0 cle wbr cncnth co wceq nn0ge0 0nn0 ncnthfs mp3an1 mpdan )
+      ABCZDAEFZDAGHDIZAJDBCOPQKADLMN $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ ncntheq :  two right unpairings agree when the next ones
+       agree and the sequences agree at the current entry.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    ncntheqlem $p |- ( ( ( M e. NN0 /\ N e. NN0 /\ K e. NN0 ) /\ ( ( M
+        NCNth K ) = ( N NCNth K ) /\ ( seq 0 ( ( u e. _V , v e. _V |-> ( NC2nd
+        ` u ) ) , ( NN0 X. { M } ) ) ` ( K + 1 ) ) = ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } ) ) ` ( K + 1 ) ) ) ) -> ( seq
+        0 ( ( u e. _V , v e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { M } ) ) ` K )
+        = ( seq 0 ( ( u e. _V , v e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } )
+        ) ` K ) ) $=
+      ( cn0 wcel cncnth co wceq cvv cnc2nd cfv csn cxp cc0 cseq cncpair syl2anc
+      syl w3a c1 caddc cv wa cnc1st simpl1 simpl3 ncnthval simprl eqtr3d simpl2
+      cmpo eqtrd pritervalsuc simprr oveq12d ncnthitcl ncpair1st2nd 3eqtr3d ) D
+      FGZEFGZCFGZUAZDCHIZECHIZJZCUBUCIZBAKKBUDLMUMZFDNOPQZMZVHVIFENOPQZMZJZUEZU
+      EZCVJMZUFMZVQLMZRIZCVLMZUFMZWALMZRIZVQWAVPVRWBVSWCRVPVRVFWBVPVEVRVFVPVAVC
+      VEVRJVAVBVCVOUGZVAVBVCVOUHZABCDUISVDVGVNUJUKVPVBVCVFWBJVAVBVCVOULZWFABCEU
+      ISUNVPVSVMWCVPVKVSVMVPVCVKVSJWFABDLCUOTVDVGVNUPUKVPVCVMWCJWFABELCUOTUNUQV
+      PVQFGZVTVQJVPVAVCWHWEWFABCDURSVQUSTVPWAFGZWDWAJVPVBVCWIWGWFABCEURSWAUSTUT
+      $.
+  $}
+
+  ${
+    $d i k w x y M $.
+    $d i k w x y N $.
+    $d i k w x y u v $.
+    $d u v $.
+    $( Two nonnegative integers are equal exactly when the sequences they
+       code are equal, see ~ df-ncnth .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncntheq $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( M = N <-> A. i e. NN0 ( M
+        NCNth i ) = ( N NCNth i ) ) ) $=
+      ( vu vk cn0 wcel wa wceq cncnth co wral cc0 cfv caddc cle wbr syl breq2d
+      wi vv vx vy vw oveq1 ralrimivw a1i cvv cnc2nd cmpo csn cxp simpl nn0addcl
+      cv cseq nn0red leidd cc nn0cn addlid breqtrrd oveq2 imbi1d ralbidv simplr
+      c1 simp-4l simp-4r readdcld nn0addge1 syl2anc simpr nn0cnd addrid breqtrd
+      cr letrd ncnthit0 syl3anc nn0addge2 eqtr4d ex ralrimiva w3a simpld simprd
+      3jca eqeq12d rspcv sylc 1cnd add32d addassd eqtrd peano2nn0 simpllr fveq2
+      imbi12d mpd ncntheqlem cbvralvw sylib nn0indd mpdan 0nn0 ax-mp priterval0
+      jca adantr 3eqtr3d impbid ) BFGZCFGZHZBCIZBAUOZJKZCXQJKZIZAFLZXPYATXOXPXT
+      AFBCXQJUEUFUGXOYAXPXOYAHZMDUAUHUHDUOUINUJZFBUKULMUPZNZMYCFCUKULMUPZNZBCYB
+      BCOKZMYHOKZPQZYEYGIZYBYHYHYIPYBYHYBYHYBXOYHFGZXOYAUMBCUNRZUQURYBYHUSGZYIY
+      HIYBYLYNYMYHUTRYHVARVBYBYHEUOZYHOKZPQZYOYDNZYOYFNZIZTZEFLZYJYKTZYBYLUUBYM
+      YBYHYOUBUOZOKZPQZYTTZEFLYHYOMOKZPQZYTTZEFLYHYOUCUOZOKZPQZYTTZEFLZYHYOUUKV
+      GOKZOKZPQZYTTZEFLZUUBUBUCYHUUDMIZUUGUUJEFUVAUUFUUIYTUVAUUEUUHYHPUUDMYOOVC
+      SVDVEUUDUUKIZUUGUUNEFUVBUUFUUMYTUVBUUEUULYHPUUDUUKYOOVCSVDVEUUDUUPIZUUGUU
+      SEFUVCUUFUURYTUVCUUEUUQYHPUUDUUPYOOVCSVDVEUUDYHIZUUGUUAEFUVDUUFYQYTUVDUUE
+      YPYHPUUDYHYOOVCSVDVEYBUUJEFYBYOFGZHZUUIYTUVFUUIHZYRMYSUVGXMUVEBYOPQYRMIXM
+      XNYAUVEUUIVHZYBUVEUUIVFZUVGBYHYOUVGBUVHUQZUVGBCUVJUVGCXMXNYAUVEUUIVIZUQZV
+      JZUVGYOUVIUQZUVGBVQGXNBYHPQUVJUVKBCVKVLUVGYHUUHYOPUVFUUIVMUVGYOUSGUUHYOIU
+      VGYOUVIVNYOVORVPZVRUADYOBVSVTUVGXNUVECYOPQYSMIUVKUVIUVGCYHYOUVLUVMUVNUVGC
+      VQGXMCYHPQUVLUVHCBWAVLUVOVRUADYOCVSVTWBWCWDYBUUKFGZHZUUOHZYHUDUOZUUPOKZPQ
+      ZUVSYDNZUVSYFNZIZTZUDFLUUTUVRUWEUDFUVRUVSFGZHZUWAUWDUWGUWAHZXMXNUWFWEBUVS
+      JKZCUVSJKZIZUVSVGOKZYDNZUWLYFNZIZHUWDUWHXMXNUWFUWHXMXNUWHXOYAYBUVPUUOUWFU
+      WAVHZWFZWFUWHXMXNUWQWGUVRUWFUWAVFZWHUWHUWKUWOUWHUWFYAUWKUWRUWHXOYAUWPWGXT
+      UWKAUVSFXQUVSIXRUWIXSUWJXQUVSBJVCXQUVSCJVCWIWJWKUWHYHUWLUUKOKZPQZUWOUWHYH
+      UVTUWSPUWGUWAVMUWHUWSUVSUUKOKVGOKUVTUWHUVSVGUUKUWHUVSUWRVNZUWHWLZUWHUUKYB
+      UVPUUOUWFUWAVIVNZWMUWHUVSUUKVGUXAUXCUXBWNWOVBUWHUWLFGZUUOUWTUWOTZUWHUWFUX
+      DUWRUVSWPRUVQUUOUWFUWAWQUUNUXEEUWLFYOUWLIZUUMUWTYTUWOUXFUULUWSYHPYOUWLUUK
+      OUESUXFYRUWMYSUWNYOUWLYDWRYOUWLYFWRWIWSWJWKWTXIUADUVSBCXAVLWCWDUWEUUSUDEF
+      UVSYOIZUWAUURUWDYTUXGUVTUUQYHPUVSYOUUPOUESUXGUWBYRUWCYSUVSYOYDWRUVSYOYFWR
+      WIWSXBXCXDXEMFGUUBUUCTXFUUAUUCEMFYOMIZYQYJYTYKUXHYPYIYHPYOMYHOUESUXHYRYEY
+      SYGYOMYDWRYOMYFWRWIWSWJXGRWTXOYEBIZYAXOXMUXIXMXNUMUADBUIFXHRXJXOYGCIZYAXO
+      XNUXJXMXNVMUADCUIFXHRXJXKWCXL $.
+  $}
+
+  ${
+    $d n u v $.
+    $d u v $.
+    $( The entries of coded sequences, see ~ df-ncnth , as a function of the
+       Cantor pair of the code and the index, are primitive recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecncnth $p |- ( n e. NN0 |-> ( ( NC1st ` n ) NCNth ( NC2nd ` n ) )
+        ) e. PrimRec $=
+      ( vu vv cn0 cv cnc1st cfv cnc2nd cncnth co cmpt cvv cmpo csn cxp cc0 cseq
+      cprimrec wcel wceq nc1stcl ncnthval mpteq2ia primrec2nd primreciter ax-mp
+      nc2ndcl syl2anc primrec1st primrecmptco mp2an eqeltri ) ADAEZFGZUMHGZIJZK
+      ADUOBCLLBEHGMDUNNOPQGZFGZKZRADUPURUMDSUNDSUODSUPURTUMUAUMUGCBUOUNUBUHUCAD
+      UQKRSZFRSUSRSHRSUTUDCBHAUEUFUIAUQFUJUKUL $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $d n u v $.
+    $d u v $.
+    $( Substitution form of ~ primrecncnth :  an entry of a coded sequence,
+       with code and index given by primitive recursive mappings, is primitive
+       recursive.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecmptncnth $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0
+        |-> B ) e. PrimRec ) -> ( x e. NN0 |-> ( A NCNth B ) ) e. PrimRec ) $=
+      ( vn cn0 cv cnc1st cfv cnc2nd cncnth cmpt cprimrec wcel primrecncnth wceq
+      co wa fveq2d syl eqtrd cncpair simpr simpl nc1stpair primrecmptsb2 mp3an1
+      nc2ndpair oveq12d ) DEDFZGHZUIIHZJPZKLMAEBKLMAECKLMAEBCJPZKLMDNABCUMDULBE
+      MCEMQZUIBCUAPZOZQZUJBUKCJUQUJUOGHZBUQUIUOGUNUPUBZRUQUNURBOUNUPUCZBCUDSTUQ
+      UKUOIHZCUQUIUOIUSRUQUNVACOUTBCUGSTUHUEUF $.
+  $}
+
+  ${
+    $d u v w z $.
+    $d w z X $.
+    $d w z Y $.
+    $( Lemma for ~ nconessuc :  the operation of the sequence of codes of
+       blocks of ones pairs ` 1 ` with its first argument.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    nconeslemov $p |- ( ( X e. _V /\ Y e. _V ) -> ( X ( u e. _V , v e. _V
+        |-> ( 1 NCPair u ) ) Y ) = ( 1 NCPair X ) ) $=
+      ( vw vz cv cvv c1 cncpair cmpo wceq oveq1 oveq2 eqeq12d eqeq1d eqidd eqid
+      co ovex ovmpo vtocl2ga ) EGZFGZBAHHIBGZJSZKZSZIUCJSZLCUDUGSZICJSZLCDUGSZU
+      KLEFCDHHUCCLUHUJUIUKUCCUDUGMUCCIJNOUDDLUJULUKUDDCUGNPBAUCUDHHUFUIUGUIUEUC
+      IJNAGUDLUIQUGRIUCJTUAUB $.
+  $}
+
+  ${
+    $d u v $.
+    $( The code of a block of zero ones is ` 0 ` .  The code of a block of `
+       K ` ones followed by zeros is written as a sequence ~ df-seq whose
+       operation pairs ` 1 ` with the previous value.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    ncones0 $p |- ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , (
+        NN0 X. { 0 } ) ) ` 0 ) = 0 $=
+      ( cc0 cvv c1 cv cncpair co cmpo cn0 csn cxp cseq cfv cz wcel wceq 0z seq1
+      0nn0 ax-mp fvconst2g mp2an eqtri ) CBADDEBFGHIZJCKLZCMNZCUFNZCCOPUGUHQRUE
+      UFCSUACJPZUIUHCQTTJCCJUBUCUD $.
+  $}
+
+  ${
+    $d u v $.
+    $( The code of a block of ` ( K + 1 ) ` ones is the pair of ` 1 ` and
+       the code of a block of ` K ` ones.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    nconessuc $p |- ( K e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> ( 1
+        NCPair u ) ) , ( NN0 X. { 0 } ) ) ` ( K + 1 ) ) = ( 1 NCPair ( seq 0 (
+        ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` K ) ) )
+        $=
+      ( cn0 wcel c1 caddc co cvv cv cncpair cmpo cc0 csn cxp cseq cfv wceq fvex
+      cuz elnn0uz biimpi seqp1 syl nconeslemov mp2an eqtrdi ) CDEZCFGHZBAIIFBJK
+      HLZDMNOZMPZQZCULQZUIUKQZUJHZFUNKHZUHCMTQEZUMUPRUHURCUAUBUJUKMCUCUDUNIEUOI
+      EUPUQRCULSUIUKSABUNUOUEUFUG $.
+  $}
+
+  ${
+    $d x y K $.
+    $d x y u v $.
+    $d u v $.
+    $( The code of a block of ones is a nonnegative integer.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    nconescl $p |- ( K e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> ( 1
+        NCPair u ) ) , ( NN0 X. { 0 } ) ) ` K ) e. NN0 ) $=
+      ( vx vy wtru cn0 wcel cvv c1 cv cncpair co cc0 cfv wceq fveq2 eleq1d a1i
+      wa cmpo csn cxp cseq tru caddc ncones0 0nn0 eqeltri simplr nconessuc 1nn0
+      syl simpr ncpaircl syl2anc eqeltrd nn0indd mpan ) FCGHCBAIIJBKLMUAGNUBUCN
+      UDZOZGHZUEFDKZUTOZGHNUTOZGHZEKZUTOZGHZVGJUFMZUTOZGHVBDECVCNPVDVEGVCNUTQRV
+      CVGPVDVHGVCVGUTQRVCVJPVDVKGVCVJUTQRVCCPVDVAGVCCUTQRVFFVENGABUGUHUISFVGGHZ
+      TZVITZVKJVHLMZGVNVLVKVOPFVLVIUJABVGUKUMVNJGHZVIVOGHVPVNULSVMVIUNJVHUOUPUQ
+      URUS $.
+  $}
+
+  ${
+    $d i j x y K $.
+    $d i j x y u v $.
+    $d u v $.
+    $( Lemma for ~ nconesnth .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    nconesnthlem $p |- ( K e. NN0 -> A. i e. NN0 ( ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` K ) NCNth i ) = if (
+        i < K , 1 , 0 ) ) $=
+      ( wtru cn0 wcel c1 co cc0 cncnth clt wbr cif wceq wral eqeq12d syl adantr
+      ifbid vx vy vj cvv cv cncpair cmpo csn cxp cseq cfv tru caddc fveq2 breq2
+      oveq1d ralbidv ncones0 oveq1i ncnthz eqtrid wn nn0nlt0 iffalse eqtr4d a1i
+      rgen wa simplr nconessuc simpr oveq2d 1nn0 ncnthcons0 mpan 3eqtrd nn0p1nn
+      nconescl cn nngt0 breq1d mpbird iftrued cmin nn0cnd npcand neqned elnnne0
+      1cnd wne sylanbrc nnm1nn0 ncnthconssuc mp3an1 syl2anc simpllr oveq2 breq1
+      eqtr3d rspcv sylc cr wb nn0red ltsubadd syl3anc eqtrd pm2.61dan ralrimiva
+      1red cbvralvw sylib nn0indd ) EDFGDBAUDUDHBUEUFIUGFJUHUIJUJZUKZCUEZKIZXPD
+      LMZHJNZOZCFPZULEUAUEZXNUKZXPKIZXPYBLMZHJNZOZCFPJXNUKZXPKIZXPJLMZHJNZOZCFP
+      ZUBUEZXNUKZXPKIZXPYNLMZHJNZOZCFPZYNHUMIZXNUKZXPKIZXPUUALMZHJNZOZCFPZYAUAU
+      BDYBJOZYGYLCFUUHYDYIYFYKUUHYCYHXPKYBJXNUNUPUUHYEYJHJYBJXPLUOTQUQYBYNOZYGY
+      SCFUUIYDYPYFYRUUIYCYOXPKYBYNXNUNUPUUIYEYQHJYBYNXPLUOTQUQYBUUAOZYGUUFCFUUJ
+      YDUUCYFUUEUUJYCUUBXPKYBUUAXNUNUPUUJYEUUDHJYBUUAXPLUOTQUQYBDOZYGXTCFUUKYDX
+      QYFXSUUKYCXOXPKYBDXNUNUPUUKYEXRHJYBDXPLUOTQUQYMEYLCFXPFGZYIJYKUULYIJXPKIJ
+      YHJXPKABURUSXPUTVAUULYJVBYKJOXPVCYJHJVDRVEVGVFEYNFGZVHZYTVHZUUBUCUEZKIZUU
+      PUUALMZHJNZOZUCFPUUGUUOUUTUCFUUOUUPFGZVHZUUPJOZUUTUVBUVCVHZUUQHUUSUVDUUQH
+      YOUFIZUUPKIZUVEJKIZHUVBUUQUVFOZUVCUVBUUBUVEUUPKUVBUUMUUBUVEOUUOUUMUVAEUUM
+      YTVISZABYNVJRUPZSUVDUUPJUVEKUVBUVCVKZVLUVBUVGHOZUVCUVBYOFGZUVLUVBUUMUVMUV
+      IABYNVRRZHFGZUVMUVLVMHYOVNVORSVPUVDUURHJUVDUURJUUALMZUVBUVPUVCUVBUUMUVPUV
+      IUUMUUAVSGUVPYNVQUUAVTRRSUVDUUPJUUALUVKWAWBWCVEUVBUVCVBZVHZUUQUUPHWDIZYNL
+      MZHJNZUUSUVRUUQUVFYOUVSKIZUWAUVBUVHUVQUVJSUVRUVEUVSHUMIZKIZUVFUWBUVRUWCUU
+      PUVEKUVRUUPHUVRUUPUVBUVAUVQUUOUVAVKSZWEUVRWIWFVLUVRUVMUVSFGZUWDUWBOZUVBUV
+      MUVQUVNSUVRUUPVSGZUWFUVRUVAUUPJWJUWHUWEUVRUUPJUVBUVQVKWGUUPWHWKUUPWLRZUVO
+      UVMUWFUWGVMHUVSYOWMWNWOWSUVRUWFYTUWBUWAOZUWIUUNYTUVAUVQWPYSUWJCUVSFXPUVSO
+      ZYPUWBYRUWAXPUVSYOKWQUWKYQUVTHJXPUVSYNLWRTQWTXAVPUVRUVTUURHJUVRUUPXBGHXBG
+      YNXBGUVTUURXCUVRUUPUWEXDUVRXJUVRYNUVBUUMUVQUVISXDUUPHYNXEXFTXGXHXIUUTUUFU
+      CCFUUPXPOZUUQUUCUUSUUEUUPXPUUBKWQUWLUURUUDHJUUPXPUUALWRTQXKXLXMVO $.
+  $}
+
+  ${
+    $d i K $.
+    $d i I $.
+    $d i u v $.
+    $d u v $.
+    $( The entries of the code of a block of ` K ` ones:  ` 1 ` below ` K `
+       and ` 0 ` from ` K ` on.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    nconesnth $p |- ( ( K e. NN0 /\ I e. NN0 ) -> ( ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` K ) NCNth I ) = if (
+        I < K , 1 , 0 ) ) $=
+      ( vi cn0 wcel cvv c1 cv cncpair co cmpo cc0 csn cncnth clt wbr cif wceq
+      cxp cseq cfv wral wi nconesnthlem oveq2 breq1 ifbid eqeq12d rspcv syl imp
+      com12 ) DFGZCFGZDBAHHIBJKLMFNOUANUBUCZCPLZCDQRZINSZTZUOUQEJZPLZVBDQRZINSZ
+      TZEFUDZUPVAUEABEDUFUPVGVAVFVAECFVBCTZVCURVEUTVBCUQPUGVHVDUSINVBCDQUHUIUJU
+      KUNULUM $.
+  $}
+
+  ${
+    $d k m x u v $.
+    $d u v $.
+    $( The code of a block of ` k ` ones, as a function of ` k ` , is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecncones $p |- ( k e. NN0 |-> ( seq 0 ( ( u e. _V , v e. _V |-> (
+        1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` k ) ) e. PrimRec $=
+      ( vm vx cn0 cv cvv c1 cncpair co cc0 cfv cmpt cprimrec fveq2 wcel fvmptd3
+      wtru a1i cmpo csn cxp cseq cbvmptv cnc2nd 0nn0 1nn0 primrecmptconst ax-mp
+      primrecmptid primrecmpt2nd primrecmptpair mp2an wf nconescl fmpti ncones0
+      eqid fvex eqtrdi wa caddc simpr peano2nn0 syl wceq nconessuc eqtrd oveq2d
+      fveq2d ncpaircl syl2anc ovex nc2ndpair 3eqtrd eqtr4d primrecmptrec1 mptru
+      eqeltri ) CFCGZBAHHIBGJKUAFLUBUCLUDZMZNDFDGZWBMZNZOCDFWCWEWAWDWBPUEWFOQSL
+      CEFIEGZUFMZJKZNZWFLFQSUGTZWJOQZSEFINOQZEFWHNOQZWLIFQWMUHEIUIUJEFWGNOQWNEU
+      KEWGULUJEIWHUMUNTFFWFUOSDFFWEWFWFUSZABWDUPUQTSLWFMLWBMZLSDLWEWPFWFHWOWDLW
+      BPWKWPHQSLWBUTTRABURVASWAFQZVBZWAIVCKZWFMZIWCJKZWAWAWFMZJKZWJMZWRWTWSWBMZ
+      XAWRDWSWEXEFWFHWOWDWSWBPWRWQWSFQSWQVDZWAVEVFXEHQWRWSWBUTTRWRWQXEXAVGXFABW
+      AVHVFVIWRXDWAWCJKZWJMIXGUFMZJKZXAWRXCXGWJWRXBWCWAJWRDWAWEWCFWFHWOWDWAWBPX
+      FWCHQWRWAWBUTTRVJVKWREXGWIXIFWJHWJUSWGXGVGWHXHIJWGXGUFPVJWRWQWCFQZXGFQXFW
+      RWQXJXFABWAUPVFZWAWCVLVMXIHQWRIXHJVNTRWRXHWCIJWRWQXJXHWCVGXFXKWAWCVOVMVJV
+      PVQVRVSVT $.
+  $}
+
+  ${
+    $d n x y $.
+    $d n x y T $.
+    $d n x y K $.
+    $d n x y B $.
+    $d u v $.
+    $( Lemma for ~ primrecfinfn :  a function ` T ` with values in ` NN0 ` ,
+       restricted to ` ( 0 ..^ B ) ` and extended by the default ` K ` , is
+       primitive recursive, by induction on ` B ` with ~ primrecmptifeq .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecfinfnlem $p |- ( ( ( ( Fun T /\ ran T C_ NN0 ) /\ K e. NN0 ) /\
+        B e. NN0 ) -> ( n e. NN0 |-> if ( n e. ( dom T i^i ( 0 ..^ B ) ) , ( T
+        ` n ) , K ) ) e. PrimRec ) $=
+      ( cn0 wa wcel cc0 cfzo co cin cif cmpt cprimrec eleq2d ifbid eleq1d simpr
+      wceq syl vx vy wfun crn wss cv cdm c1 caddc oveq2 ineq2d mpteq2dv wn noel
+      cfv c0 fzo0 ineq2i in0 eqtri mtbir iffalse ax-mp mpteq2ia primrecmptconst
+      eleq2i a1i eqeltrid iftrue simpllr fzonn0p1 eqeltrd biantrud elin bitr4di
+      bicomd bitrd fveq2d ifbieq1d eqtr4d csn cun elnn0uz sylib fzosplitsn elun
+      wo cuz bitrdi velsn orbi2i wb biorf orcom bitr4d anbi2d 3bitr4g pm2.61dan
+      mpteq2dva adantr jca simp-4r simp-4l fvelrn syl2anc sseldd primrecmptifeq
+      primrecmptid ifclda eqeltrrd nn0indd ) BUCZBUDZEUEZFZDEGZFZCECUFZBUGZHUAU
+      FZIJZKZGZXRBUOZDLZMZNGCEXRXSHHIJZKZGZYDDLZMZNGCEXRXSHUBUFZIJZKZGZYDDLZMZN
+      GZCEXRXSHYLUHUIJZIJZKZGZYDDLZMZNGCEXRXSHAIJZKZGZYDDLZMZNGUAUBAXTHSZYFYKNU
+      UJCEYEYJUUJYCYIYDDUUJYBYHXRUUJYAYGXSXTHHIUJUKOPULQXTYLSZYFYQNUUKCEYEYPUUK
+      YCYOYDDUUKYBYNXRUUKYAYMXSXTYLHIUJUKOPULQXTYSSZYFUUDNUULCEYEUUCUULYCUUBYDD
+      UULYBUUAXRUULYAYTXSXTYSHIUJUKOPULQXTASZYFUUINUUMCEYEUUHUUMYCUUGYDDUUMYBUU
+      FXRUUMYAUUEXSXTAHIUJUKOPULQXQYKCEDMZNCEYJDYJDSZXREGZYIUMUUOYIXRUPGXRUNYHU
+      PXRYHXSUPKUPYGUPXSHUQURXSUSUTVFVAYIYDDVBVCVGVDXQXPUUNNGXOXPRCDVETVHXQYLEG
+      ZFZYRFZCEXRYLSZYLXSGZYLBUOZDLZYPLZMZUUDNUURUVEUUDSYRUURCEUVDUUCUURUUPFZUU
+      TUVDUUCSUVFUUTFZUVDUVCUUCUVGUUTUVDUVCSUVFUUTRZUUTUVCYPVITUVGUUBUVAYDUVBDU
+      VGUUBXRXSGZUVAUVGUVIUUBUVGUVIUVIXRYTGZFZUUBUVGUVJUVIUVGXRYLYTUVHUVGUUQYLY
+      TGXQUUQUUPUUTVJYLVKTVLVMXRXSYTVNZVOVPUVGXRYLXSUVHQVQUVGXRYLBUVHVRVSVTUVFU
+      UTUMZFZUVDYPUUCUVNUVMUVDYPSUVFUVMRZUUTUVCYPVBTUVNUUBYOYDDUVNUVKUVIXRYMGZF
+      UUBYOUVNUVJUVPUVIUVNUVJUVPUUTWGZUVPUVNUVJUVPXRYLWAZGZWGZUVQUVNUVJXRYMUVRW
+      BZGUVTUVNYTUWAXRUVNYLHWHUOGZYTUWASUVNUUQUWBXQUUQUUPUVMVJYLWCWDHYLWETOXRYM
+      UVRWFWIUVSUUTUVPCYLWJWKWIUVNUVMUVPUVQWLUVOUVMUVPUUTUVPWGUVQUUTUVPWMUUTUVP
+      WNWITWOWPUVLXRXSYMVNWQPVTWRWSWTUUSCEXRMNGZCEYLMNGZFZCEUVCMNGZYRFUVENGUURU
+      WEYRUURUWCUWDUWCUURCXHVGUURUUQUWDXQUUQRCYLVETXAWTUUSUWFYRUURUWFYRUURUVCEG
+      UWFUURUVAUVBDEUURUVAFZXMEUVBXLXNXPUUQUVAXBUWGXLUVAUVBXMGXLXNXPUUQUVAXCUUR
+      UVARYLBXDXEXFXOXPUUQUVAUMVJXICUVCVETWTUURYRRXACXRYLUVCYPXGXEXJXK $.
+  $}
+
+  ${
+    $d n s x z $.
+    $d n s x z T $.
+    $d n s x z K $.
+    $d u v $.
+    $( A finite function ` T ` from a set of nonnegative integers to
+       nonnegative integers, extended by a default value ` K ` outside its
+       domain, is primitive recursive.  This is used for transition tables of
+       Turing machines.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecfinfn $p |- ( ( ( Fun T /\ T e. Fin ) /\ ( dom T C_ NN0 /\ ran T
+        C_ NN0 ) /\ K e. NN0 ) -> ( n e. NN0 |-> if ( n e. dom T , ( T ` n ) ,
+        K ) ) e. PrimRec ) $=
+      ( vs vx vz cfn wcel wa cn0 wss cv clt wbr wnel cprimrec syl cc0 co wceq
+      wfun cdm crn w3a wi wral wrex cfv cif cmpt simp1 simprd dmfi simp2 simpld
+      wb ssnn0fi mpbid c1 caddc cfzo cin cfz cle ad3antrrr simpr sseldd simpllr
+      simplr breq2 neleq1 imbi12d rspcv df-nel imbitrdi con2d mpd nn0red lenltd
+      wn mpbird elfz2nn0 syl3anbrc cz nn0zd fzval3 eleqtrd ex ssrdv dfss2 sylib
+      sylc eleq2d ifbid mpteq2dv simpll simp3 peano2nn0 primrecfinfnlem syl2anc
+      jca eqeltrrd rexlimdva ) AUAZAGHZIZAUBZJKZAUCJKZIZCJHZUDZDLZELZMNZXNXGOZU
+      EZEJUFZDJUGZBJBLZXGHZXTAUHZCUIZUJZPHZXLXGGHZXSXLXEYFXLXDXEXFXJXKUKZULAUMQ
+      XLXHYFXSUPXLXHXIXFXJXKUNZUOZEXGDUQQURXLXRYEDJXLXMJHZIZXRYEYKXRIZBJXTXGRXM
+      USUTSZVASZVBZHZYBCUIZUJZYDPYLBJYQYCYLYPYAYBCYLYOXGXTYLXGYNKYOXGTYLFXGYNYL
+      FLZXGHZYSYNHYLYTIZYSRXMVCSZYNUUAYSJHZYJYSXMVDNZYSUUBHUUAXGJYSXLXHYJXRYTYI
+      VEYLYTVFZVGZXLYJXRYTVHZUUAUUDXMYSMNZVTZUUAYTUUIUUEUUAUUHYTUUAUUHYSXGOZYTV
+      TUUAUUCXRUUHUUJUEZUUFYKXRYTVIXQUUKEYSJXNYSTXOUUHXPUUJXNYSXMMVJXNYSXGVKVLV
+      MWLYSXGVNVOVPVQUUAYSXMUUAYSUUFVRUUAXMUUGVRVSWAYSXMWBWCUUAXMWDHUUBYNTUUAXM
+      UUGWERXMWFQWGWHWIXGYNWJWKWMWNWOYLXDXIIZXKIYMJHZYRPHYLUULXKYLXDXIYLXLXDXLY
+      JXRWPZXLXDXEYGUOQYLXLXIUUNXLXHXIYHULQXAYLXLXKUUNXFXJXKWQQXAYLYJUUMXLYJXRV
+      IXMWRQYMABCWSWTXBWHXCVQ $.
+  $}
+
+  ${
+    $d i N $.
+    $d u v $.
+    $( The entries equal to ` 1 ` of the sequence coded by ` N ` have
+       indices below ` N ` , see ~ ncnthfs .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthcntss $p |- ( N e. NN0 -> { i e. NN0 | ( N NCNth i ) = 1 } C_ ( 0
+        ..^ N ) ) $=
+      ( cn0 wcel cv cncnth co c1 wceq cc0 cfzo wi wral wa wbr adantr wne nn0red
+      crab ex wss cz clt simpr simpl nn0zd cle wn ncnthfs 0ne1 eqnetrd necon2bd
+      3expa a1i ltnled sylibrd imp elfzo0z syl3anbrc ralrimiva rabss sylibr ) B
+      CDZBAEZFGZHIZVDJBKGZDZLZACMVFACSVGUAVCVIACVCVDCDZNZVFVHVKVFNVJBUBDZVDBUCO
+      ZVHVKVJVFVCVJUDZPVKVLVFVKBVCVJUEZUFPVKVFVMVKVFBVDUGOZUHVMVKVPVEHVKVPVEHQV
+      KVPNZVEJHVCVJVPVEJIVDBUIUMJHQVQUJUNUKTULVKVDBVKVDVNRVKBVORUOUPUQVDBURUSTU
+      TVFACVGVAVB $.
+  $}
+
+  ${
+    $d i N $.
+    $d u v $.
+    $( The sequence coded by ` N ` has finitely many entries equal to ` 1 `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthcntfi $p |- ( N e. NN0 -> { i e. NN0 | ( N NCNth i ) = 1 } e. Fin
+        ) $=
+      ( cn0 wcel cc0 cfzo co cfn cv cncnth c1 wceq wss fzofi ncnthcntss sylancr
+      crab ssfi ) BCDEBFGZHDBAIJGKLACQZSMTHDEBNABOSTRP $.
+  $}
+
+  ${
+    $d i k N $.
+    $d u v $.
+    $( The number of entries equal to ` 1 ` of the sequence coded by ` N `
+       is a sum over the indices below ` N ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ncnthcnt $p |- ( N e. NN0 -> ( # ` { i e. NN0 | ( N NCNth i ) = 1 } ) =
+        sum_ i e. ( 0 ..^ N ) if ( ( N NCNth i ) = 1 , 1 , 0 ) ) $=
+      ( vk cn0 wcel cc0 cfzo co cv cncnth c1 wceq crab cif csu chash cfv eqeq1d
+      oveq2 ifbid cfn wss fzofi ncnthcntss sumhash sylancr wb elfzonn0 baib syl
+      elrab sumeq2i cbvsumv eqtri eqtr3di ) BDEZFBGHZCIZBAIZJHZKLZADMZEZKFNZCOZ
+      VBPQZUQVAKFNZAOZUPUQUAEVBUQUBVEVFLFBUCABUDVBUQCUEUFVEUQBURJHZKLZKFNZCOVHU
+      QVDVKCURUQEZVCVJKFVLURDEZVCVJUGURBUHVCVMVJVAVJAURDUSURLUTVIKUSURBJSRUKUIU
+      JTULUQVKVGCAURUSLZVJVAKFVNVIUTKURUSBJSRTUMUNUO $.
+  $}
+
+  ${
+    $d i m n x $.
+    $d u v $.
+    $( The number of entries equal to ` 1 ` of a coded sequence, as a
+       function of the code, is primitive recursive, by ~ ncnthcnt and ~
+       primrecbsum .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecncnt $p |- ( n e. NN0 |-> ( # ` { i e. NN0 | ( n NCNth i ) = 1 }
+        ) ) e. PrimRec $=
+      ( vx vm cn0 cv cncnth co c1 wceq cfv cmpt cprimrec cc0 cnc2nd cnc1st wcel
+      wa ax-mp eqtrd crab chash oveq1 eqeq1d rabbidv fveq2d cbvmptv cncpair cif
+      cfzo csu primrecmptid primrecmpt1st primrecmptncnth mp2an primrecmptconst
+      primrecmpt2nd 1nn0 pm3.2i 0nn0 primrecmptifeq primrecbsum simpr nc2ndpair
+      simpl oveq2d sumeq1d nc1stpair oveq1d adantr sumeq2dv fveq2 oveq12d ifbid
+      syl eqid simplll elfzonn0 ncpaircl syl2anc fvmptd3 simpll ncnthcnt eqtr4d
+      ifcli a1i primrecmptsb2 mp3an eqeltri ) BEBFZAFZGHZIJZAEUAZUBKZLCECFZWKGH
+      ZIJZAEUAZUBKZLZMBCEWOWTWJWPJZWNWSUBXBWMWRAEXBWLWQIWJWPWKGUCUDUEUFUGBENWJO
+      KZUJHZWJPKZWKUHHZDEDFZPKZXGOKZGHZIJZINUIZLZKZAUKZLMQZCEWPLMQZXQXAMQXMMQZX
+      PDEXJLMQZDEILMQZRXTDENLMQZRXRXSXTDEXHLMQZDEXILMQZXSDEXGLMQZYBDULZDXGUMSYD
+      YCYEDXGUQSDXHXIUNUOIEQXTURDIUPSZUSXTYAYFNEQYAUTDNUPSUSDXJIINVAUOABXMVBSCU
+      LZYGCWPWPWTBXOWPEQZYHRZWJWPWPUHHZJZRZXONWPUJHZWRINUIZAUKZWTYLXOYMWPWKUHHZ
+      XMKZAUKZYOYLXOYMXNAUKYRYLXDYMXNAYLXCWPNUJYLXCYJOKZWPYLWJYJOYIYKVCZUFYLYIY
+      SWPJYIYKVEZWPWPVDVOTVFVGYLYMXNYQAYLXNYQJWKYMQZYLXFYPXMYLXEWPWKUHYLXEYJPKZ
+      WPYLWJYJPYTUFYLYIUUCWPJUUAWPWPVHVOTVIUFVJVKTYLYMYQYNAYLUUBRZYQYPPKZYPOKZG
+      HZIJZINUIZYNUUDDYPXLUUIEXMEXMVPXGYPJZXKUUHINUUJXJUUGIUUJXHUUEXIUUFGXGYPPV
+      LXGYPOVLVMUDVNUUDYHWKEQZYPEQYHYHYKUUBVQZUUDUUBUUKYLUUBVCWKWPVRVOZWPWKVSVT
+      UUIEQUUDUUHINEURUTWEWFWAUUDUUHWRINUUDUUGWQIUUDUUEWPUUFWKGUUDYHUUKUUEWPJUU
+      LUUMWPWKVHVTUUDYHUUKUUFWKJUULUUMWPWKVDVTVMUDVNTVKTYLYHWTYOJYHYHYKWBAWPWCV
+      OWDWGWHWI $.
+  $}
+
+  ${
+    $d u v $.
+    $( A conditional of ` 1 ` and ` 0 ` is ` 1 ` exactly when its condition
+       holds.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    if10eq1 $p |- ( if ( ph , 1 , 0 ) = 1 <-> ph ) $=
+      ( c1 cc0 cif wceq iffalse wne 0ne1 a1i eqnetrd neneqd con4i iftrue impbii
+      wn ) ABCDZBEZAAQAOZPBRPCBABCFCBGRHIJKLABCMN $.
+  $}
+
+  ${
+    $d i z K $.
+    $d i z u v $.
+    $d u v $.
+    $( The code of a block of ` K ` ones has exactly ` K ` entries equal to
+       ` 1 ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    nconescnt $p |- ( K e. NN0 -> ( # ` { i e. NN0 | ( ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` K ) NCNth i ) = 1
+        } ) = K ) $=
+      ( vz cn0 wcel cvv c1 cv cncpair co cmpo cc0 cfv cncnth wceq chash eqeq1d
+      wa csn cxp cseq crab cfzo oveq2 elrab clt wbr cif if10eq1 bitrdi pm5.32da
+      nconesnth cz nn0z biantrurd anbi2d w3a elfzo0z 3anass bitri bitr4di bitrd
+      bitrid eqrdv fveq2d hashfzo0 eqtrd ) DFGZDBAHHIBJKLMFNUAUBNUCOZCJZPLZIQZC
+      FUDZRONDUELZRODVJVOVPRVJEVOVPEJZVOGVQFGZVKVQPLZIQZTZVJVQVPGZVNVTCVQFVLVQQ
+      VMVSIVLVQVKPUFSUGVJWAVRVQDUHUIZTZWBVJVRVTWCVJVRTZVTWCINUJZIQWCWEVSWFIABVQ
+      DUNSWCUKULUMVJWDVRDUOGZWCTZTZWBVJWCWHVRVJWGWCDUPUQURWBVRWGWCUSWIVQDUTVRWG
+      WCVAVBVCVDVEVFVGDVHVI $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

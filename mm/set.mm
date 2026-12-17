@@ -577795,6 +577795,45 @@ $)
 
 
 $(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Codes of partial recursive functions
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c PREval $.
+
+  $( Extend class notation with the evaluation of codes of partial recursive
+     functions. $)
+  cpreval $a class PREval $.
+
+  ${
+    $d c h n q $.
+    $( Define the partial recursive function coded by a nonnegative integer.
+       The codes 0, 1, 2 and 3 stand for the zero function, the successor
+       function and the two unpairing functions.  A code ` c ` from 4 on is
+       four times ` ( q + 1 ) ` plus a remainder, and it stands for the
+       pairing, the composition or the primitive recursion of the functions
+       coded by the two components of ` q ` when the remainder is 0, 1 or 2,
+       and for the minimization of the function coded by ` q ` when it is 3.
+       Every nonnegative integer is a code.  This follows Nat.Partrec.Code
+       and its eval in Lean's Mathlib.  AI generated:  this definition and
+       its description were written by the Claude Fable 5.2 AI model, not by
+       a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-preval $a |- PREval = frecs ( < , NN0 , ( c e. _V , h e. _V |->
+        if ( c = 0 , ( NN0 X. { 0 } ) ,
+          if ( c = 1 , ( n e. NN0 |-> ( n + 1 ) ) ,
+            if ( c = 2 , NC1st , if ( c = 3 , NC2nd ,
+                [_ ( ( |_ ` ( c / 4 ) ) - 1 ) / q ]_ if ( ( c mod 4 ) = 0 ,
+                  ( ( h ` ( NC1st ` q ) ) prPair ( h ` ( NC2nd ` q ) ) ) ,
+                  if ( ( c mod 4 ) = 1 ,
+                    ( ( h ` ( NC1st ` q ) ) o. ( h ` ( NC2nd ` q ) ) ) ,
+                    if ( ( c mod 4 ) = 2 ,
+                      ( ( h ` ( NC1st ` q ) ) prRec ( h ` ( NC2nd ` q ) ) ) ,
+                      ( prMin ` ( h ` q ) ) ) ) ) ) ) ) ) ) ) $.
+  $}
+
+
+$(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Lambda calculus
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
@@ -596127,6 +596166,9 @@ htmldef "TMFn" as 'TMFn';
 htmldef "TMComp" as 'TMComp';
  althtmldef "TMComp" as 'TMComp';
  latexdef "TMComp" as "\mathrm{TMComp}";
+htmldef "PREval" as 'PREval';
+ althtmldef "PREval" as 'PREval';
+ latexdef "PREval" as "\mathrm{PREval}";
 /* Elementary geometry (extension)  */
 htmldef "LineM" as 'LineM';
  althtmldef "LineM" as 'Line<sub>M</sub>';

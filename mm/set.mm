@@ -115634,6 +115634,214 @@ $)
       TXCXBAVMJXCCAVPVQVTWAWAWBWCWD $.
   $}
 
+  ${
+    $( The disjoint union of the union and the intersection of two sets is
+       equinumerous to their disjoint union.  Compare ~ undjudom .  Ported from
+       theorem "Cardinal.mk__union__add__mk__inter" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unindjuen $p |- ( ( A e. V /\ B e. W ) -> ( ( A u. B ) |_| ( A i^i B )
+        ) ~~ ( A |_| B ) ) $=
+      ( wcel cun cin cdju cen wbr cvv c0 wceq endjudisj mp3an3 syl2anc breqtrdi
+      syl enrefg djuen wa cdif simpl simpr difexg undif2 ensymd inex1g djuassen
+      disjdif syl3anc entr incom inss1 ssdisj mp2an eqtri uneq1i inundif 3eqtri
+      wss uncom ) ACEZBDEZUAZABFZABGZHZABAUBZVGHZHZIJZVKABHZIJZVHVMIJVEVHAVIHZV
+      GHZIJZVPVKIJZVLVEVFVOIJVGVGIJZVQVEVOVFVEVOAVIFZVFIVEVCVIKEZVOVTIJZVCVDUCZ
+      VEVDWAVCVDUDBADUERZVCWAAVIGLMZWBABUJZAVICKNOPABUFQUGVEVGKEZVSVEVCWGWCABCU
+      HRZVGKSRVFVOVGVGTPVEVCWAWGVRWCWDWHAVIVGCKKUIUKVHVPVKULPVEAAIJZVJBIJVNVEVC
+      WIWCACSRVEVJVIVGFZBIVEWAWGVJWJIJZWDWHWAWGVIVGGZLMWKWLVGVIGZLVIVGUMVGAVAWE
+      WMLMABUNWFVGAVIUOUPUQVIVGKKNOPWJVGVIFBAGZVIFBVIVGVBVGWNVIABUMURBAUSUTQAAV
+      JBTPVHVKVMULP $.
+  $}
+
+  ${
+    $( Adding a new element to a set gives a set equinumerous to its
+       disjoint union with ` 1o ` .  Compare ~ dju1en .  Ported from theorem
+       "Cardinal.mk__insert" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unsnendju $p |- ( ( A e. V /\ B e. W /\ -. B e. A ) -> ( A u. { B } )
+        ~~ ( A |_| 1o ) ) $=
+      ( wcel wn w3a c1o cdju csn cun cen wbr cin wceq simp1 enrefg syl ensymd
+      c0 simp2 ensn1g simp3 disjsn sylibr djuenun syl3anc ) ACEZBDEZBAEFZGZAHIZ
+      ABJZKZUKAALMZHUMLMAUMNTOZULUNLMUKUHUOUHUIUJPACQRUKUMHUKUIUMHLMUHUIUJUABDU
+      BRSUKUJUPUHUIUJUCABUDUEAAHUMUFUGS $.
+  $}
+
+  ${
+    $( Adding an element to a set gives a set dominated by its disjoint
+       union with ` 1o ` .  See ~ unsnendju for equality.  Ported from theorem
+       "Cardinal.mk__insert__le" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unsndomdju $p |- ( ( A e. V /\ B e. W ) -> ( A u. { B } ) ~<_ ( A |_|
+        1o ) ) $=
+      ( wcel wa csn cun cdju cdom wbr c1o cen simpl cvv snex undjudom mpan2 syl
+      syl2anc enrefg simpr ensn1g djuen domentr ) ACEZBDEZFZABGZHZAUIIZJKZUKALI
+      ZMKZUJUMJKUHUFULUFUGNZUFUIOEULBPAUICOQRSUHAAMKZUILMKZUNUHUFUPUOACUASUHUGU
+      QUFUGUBBDUCSAAUILUDTUJUKUMUET $.
+  $}
+
+  ${
+    $( The disjoint union of a difference with the removed subset is
+       equinumerous to the original set.  Compare ~ endjudisj .  Ported from
+       theorem "Cardinal.mk__sdiff__add__mk" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    difdjuen $p |- ( ( A e. V /\ B C_ A ) -> ( ( A \ B ) |_| B ) ~~ A ) $=
+      ( wcel wss cdif cdju cun cen cvv wbr simpl difexg syl simpr ssexg syl2anc
+      wa cin wceq disjdifr endjudisj mp3an3 undif1 ssequn2 sylib eqtrid breqtrd
+      c0 ) ACDZBAEZRZABFZBGZUMBHZAIULUMJDZBJDZUNUOIKZULUJUPUJUKLZABCMNULUKUJUQU
+      JUKOZUSBACPQUPUQUMBSUITURBAUAUMBJJUBUCQULUOABHZAABUDULUKVAATUTBAUEUFUGUH
+      $.
+  $}
+
+  ${
+    $( The disjoint union of a subset and its complement is equinumerous to
+       the whole set.  Compare ~ difdjuen .  Ported from theorem
+       "Cardinal.mk__sum__compl" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    djudifen $p |- ( ( B e. V /\ A C_ B ) -> ( A |_| ( B \ A ) ) ~~ B ) $=
+      ( wcel wss cdif cdju cun cen cvv wbr simpr simpl ssexg syl2anc difexg syl
+      wa cin wceq c0 disjdif endjudisj mp3an3 undif sylib breqtrd ) BCDZABEZRZA
+      BAFZGZAUKHZBIUJAJDZUKJDZULUMIKZUJUIUHUNUHUILZUHUIMZABCNOUJUHUOURBACPQUNUO
+      AUKSUATUPABUBAUKJJUCUDOUJUIUMBTUQABUEUFUG $.
+  $}
+
+  ${
+    $( A set is dominated by the disjoint union of its difference with
+       another set and that other set.  Compare ~ difdjuen .  Ported from
+       theorem "Cardinal.le__mk__sdiff__add__mk" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domdifdju $p |- ( ( A e. V /\ B e. W ) -> A ~<_ ( ( A \ B ) |_| B ) )
+        $=
+      ( wcel wa cdif cun cdom wbr cdju cvv simpl difexg syl simpr unexg syl2anc
+      wss ssun1 undif1 sseqtrri ssdomg mpi undjudom domtr ) ACEZBDEZFZAABGZBHZI
+      JZUKUJBKZIJZAUMIJUIUKLEZULUIUJLEZUHUOUIUGUPUGUHMABCNOZUGUHPZUJBLDQRUOAUKS
+      ULAABHUKABTABUAUBAUKLUCUDOUIUPUHUNUQURUJBLDUERAUKUMUFR $.
+  $}
+
+  ${
+    $( The preimage of a subset of the range of a one-to-one function is
+       equinumerous to it.  Compare ~ f1imaeng .  Ported from theorem
+       "Cardinal.mk__preimage__of__injective__of__subset__range" in Lean's
+       Mathlib (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    f1cnvimaen $p |- ( ( F : A -1-1-> B /\ C C_ ran F /\ C e. V ) -> ( `' F
+        " C ) ~~ C ) $=
+      ( wf1 crn wss wcel w3a ccnv cima cen simp1 wf1o f1f1orn f1ocnv f1of1 3syl
+      wbr syl simp2 simp3 f1imaeng syl3anc ) ABDFZCDGZHZCEIZJZUGADKZFZUHUIUKCLC
+      MTUJUFULUFUHUINUFAUGDOUGAUKOULABDPAUGDQUGAUKRSUAUFUHUIUBUFUHUIUCUGACUKEUD
+      UE $.
+  $}
+
+  ${
+    $( The preimage of a subset of the codomain of a one-to-one onto
+       function is equinumerous to it.  Compare ~ f1cnvimaen .  Ported from
+       theorem "Cardinal.mk__preimage__equiv" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1ocnvimaen $p |- ( ( F : A -1-1-onto-> B /\ C C_ B /\ C e. V ) -> ( `'
+        F " C ) ~~ C ) $=
+      ( wf1o wss wcel w3a ccnv wf1 cima cen wbr simp1 f1ocnv f1of1 simp2 simp3
+      syl f1imaeng syl3anc ) ABDFZCBGZCEHZIZBADJZKZUDUEUGCLCMNUFBAUGFZUHUFUCUIU
+      CUDUEOABDPTBAUGQTUCUDUERUCUDUESBACUGEUAUB $.
+  $}
+
+  ${
+    $( The preimage of a set under a one-to-one function is dominated by the
+       set.  Compare ~ f1cnvimaen .  Ported from theorem
+       "Cardinal.mk__preimage__of__injective" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1cnvimadom $p |- ( ( F : A -1-1-> B /\ C e. V ) -> ( `' F " C ) ~<_ C
+        ) $=
+      ( wf1 wcel wa ccnv cima crn cin cen wbr cdom wfun syl cvv wss syl2anc mpi
+      wceq simpl f1fun cnvimainrn simpr inex2g inss1 f1cnvimaen mp3an2 eqbrtrrd
+      inss2 ssdomg endomtr ) ABDFZCEGZHZDIZCJZDKZCLZMNVACONZUSCONUQURVAJZUSVAMU
+      QDPZVCUSUBUQUOVDUOUPUCZABDUDQCDUEQUQUOVARGZVCVAMNZVEUQUPVFUOUPUFZCUTEUGQU
+      OVAUTSVFVGUTCUHABVADRUIUJTUKUQUPVBVHUPVACSVBUTCULVACEUMUAQUSVACUNT $.
+  $}
+
+  ${
+    $( A set is strictly dominated by the set of functions from it to any
+       set with at least two elements.  Generalizes ~ canth2g .  Ported from
+       theorem "Cardinal.cantor'" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    canthmap $p |- ( ( A e. V /\ 1o ~< B ) -> A ~< ( B ^m A ) ) $=
+      ( wcel c1o csdm wbr wa c2o cmap co cdom cpw simpl canth2g pw2eng sdomentr
+      cen syl syl2anc simpr 1sdom2dom sylib mapdom1 sdomdomtr ) ACDZEBFGZHZAIAJ
+      KZFGZUIBAJKZLGZAUKFGUHAAMZFGZUMUIRGZUJUHUFUNUFUGNZACOSUHUFUOUPACPSAUMUIQT
+      UHIBLGZULUHUGUQUFUGUABUBUCIBAUDSAUIUKUET $.
+  $}
+
+  ${
+    $d x A $.
+    $( The set of functions into the empty set is dominated by ` 1o ` .
+       Compare ~ map0b and ~ map0e .  Ported from theorem
+       "Cardinal.zero__power__le" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Order).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    map0dom1 $p |- ( (/) ^m A ) ~<_ 1o $=
+      ( vx c1o cvv wcel c0 cmap co wss cdom wbr 1oex cv wceq wf wa elmapi sylib
+      csn f00 simpld velsn sylibr df1o2 eleqtrrdi ssriv ssdomg mp2 ) CDEFAGHZCI
+      UICJKLBUICBMZUIEZUJFSZCUKUJFNZUJULEUKUMAFNZUKAFUJOUMUNPUJFAQAUJTRUABFUBUC
+      UDUEUFUICDUGUH $.
+  $}
+
+  ${
+    $( A set of functions into a nonempty set is nonempty.  Compare ~ map0g
+       .  Ported from theorem "Cardinal.power__pos" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Order).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    0sdommap $p |- ( ( (/) ~< A /\ B e. V ) -> (/) ~< ( A ^m B ) ) $=
+      ( c0 csdm wbr wcel wa cmap co wne simpl wb relsdom brrelex2i 0sdomg mpbid
+      cvv syl wceq simpr map0g syl2anc biimpd syl6 necon3d ovex ax-mp sylibr
+      mpd ) DAEFZBCGZHZABIJZDKZDUNEFZUMADKZUOUMUKUQUKULLZUMARGZUKUQMUMUKUSURDAE
+      NOSZARPSQUMUNDADUMUNDTZADTZBDKZHZVBUMVAVDUMUSULVAVDMUTUKULUAABRCUBUCUDVBV
+      CLUEUFUJUNRGUPUOMABIUGUNRPUHUI $.
+  $}
+
   $( An infinite set is equinumerous to itself added with one.  (Contributed by
      Mario Carneiro, 15-May-2015.) $)
   infdju1 $p |- ( _om ~<_ A -> ( A |_| 1o ) ~~ A ) $=

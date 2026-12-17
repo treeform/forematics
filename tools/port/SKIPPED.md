@@ -1676,6 +1676,21 @@ Ported in `agent_volleb.py` (anchor `mbfmulc2`). Outer measure is
 | `Measurable.const_add`, `add_const` | open | Generated names; literal uses not checked. |
 | `Monotone.measurable` | hard | Probably long. |
 
+## Natural isomorphisms, functor categories, opposite categories (`Mathlib.CategoryTheory.NatIso`, `Functor.Category`, `Opposites`)
+
+Ported in `agent_natiso.py` (anchor `fucpropd`). Zhi Wang's mathbox has much
+opposite-category and functor-composition material.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `NatTrans.vcomp_app`, `id_app`, `NatIso.isIso_of_isIso_app`, `NatTrans.isIso_iff_isIso_app`, `NatIso.ofComponents` | exists | `fuccoval`, `natidfv`, `fuciso`, `invfuc` |
+| `NatTrans.ext`, initial and terminal objects in the opposite, `NatTrans.op`, horizontal composition | exists in a mathbox | `nateq`, `oppcinito`, `oppctermo`, `natoppf`, `fuco22` |
+| `op_comp`, `op_id`, `isIso_op`, `op_inv`, `Functor.op`, `op_epi_of_mono`, split monos in the opposite | exists | `oppcco`, `oppcid`, `oppciso`, `oppcinv`, `funcoppc`, `oppcmon`, `oppcsect` |
+| `NatIso.cancel_natIso_inv_left`, `inv_inv_app` | covered | The ported `fucisorcan`, `fucinvfv` applied to the inverse. |
+| `NatIso.cancel_natIso_hom_right_assoc`, `NatIso.isIso_map_iff` | open | Not attempted. |
+| `Prod.isIso_prod_iff` and other product category facts | open | No isomorphism lemma for `Xc.`; needs a two-way inverse argument. |
+| subcategory inclusion facts | open | Not attempted; `rescfth`, `fullsubc`, `subcid` exist. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

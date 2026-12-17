@@ -236657,6 +236657,41 @@ $)
   $}
 
   ${
+    $d k l B $.  $d k l C $.  $d k l D $.  $d k l F $.  $d k l G $.
+    $d k l H $.  $d k l J $.  $d k l M $.  $d k l S $.  $d k l T $.
+    $d k l X $.  $d k l Y $.  $d k l ph $.  $d k l $.
+    ffthsplitepi.b $e |- B = ( Base ` C ) $.
+    ffthsplitepi.h $e |- H = ( Hom ` C ) $.
+    ffthsplitepi.j $e |- J = ( Hom ` D ) $.
+    ffthsplitepi.f $e |- ( ph -> F ( ( C Full D ) i^i ( C Faith D ) ) G ) $.
+    ffthsplitepi.x $e |- ( ph -> X e. B ) $.
+    ffthsplitepi.y $e |- ( ph -> Y e. B ) $.
+    ffthsplitepi.m $e |- ( ph -> M e. ( X H Y ) ) $.
+    ffthsplitepi.s $e |- S = ( Sect ` C ) $.
+    ffthsplitepi.t $e |- T = ( Sect ` D ) $.
+    $( A fully faithful functor preserves and reflects split epimorphisms:
+       the image of ` M ` has a section if and only if ` M ` has one.  Compare
+       ~ fthsect .  Ported from theorem
+       "CategoryTheory.Functor.isSplitEpi__iff" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.EpiMono).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ffthsplitepi $p |- ( ph -> ( E. l e. ( ( F ` Y ) J ( F ` X ) ) l ( ( F
+        ` Y ) T ( F ` X ) ) ( ( X G Y ) ` M ) <-> E. k e. ( Y H X ) k ( Y S X )
+        M ) ) $=
+      ( cv co cfv wbr wrex crn wfo wceq cful cfth cin wa brin sylib simpld forn
+      fullfo syl rexeqdv wfn fofn breq1 rexrn bitr3d wcel simprd adantr fthsect
+      wb simpr rexbidva bitr4d ) AOUEZLMNIUFUGZNHUGZMHUGZFUFZUHZOVSVTKUFZUIZGUE
+      ZNMIUFZUGZVRWAUHZGNMJUFZUIZWELNMEUFUHZGWIUIAWBOWFUJZUIZWDWJAWBOWLWCAWIWCW
+      FUKZWLWCULABCDHIJKNMPRQAHICDUMUFZUHZHICDUNUFZUHZAHIWOWQUOUHWPWRUPSHIWOWQU
+      QURZUSUATVAZWIWCWFUTVBVCAWFWIVDZWMWJVMAWNXAWTWIWCWFVEVBWBWHOGWIWFVQWGVRWA
+      VFVGVBVHAWKWHGWIAWEWIVIZUPBCDEFHIJWELNMPQAWRXBAWPWRWSVJVKANBVIXBUAVKAMBVI
+      XBTVKAXBVNALMNJUFVIXBUBVKUCUDVLVOVP $.
+  $}
+
+  ${
     $d x y A $.  $d x y C $.  $d x y D $.  $d x y ph $.  $d x y F $.
     $d x y G $.  $d x y H $.  $d x y R $.
     fthres2b.a $e |- A = ( Base ` C ) $.

@@ -215119,6 +215119,183 @@ $)
   $}
 
   ${
+    $( The valuation of a prime at itself is ` 1 ` .  Compare ~ pcid .
+       Ported from theorem "Nat.Prime.multiplicity__self" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcprm $p |- ( P e. Prime -> ( P pCnt P ) = 1 ) $=
+      ( cprime wcel c1 cexp co cpc prmz zcnd exp1d oveq2d cz wceq 1z pcid mpan2
+      eqtr3d ) ABCZAADEFZGFZAAGFDRSAAGRARAAHIJKRDLCTDMNDAOPQ $.
+  $}
+
+  ${
+    $( The valuation of a prime at a different prime is ` 0 ` .  Compare ~
+       pceq0 .  Ported from theorem "multiplicity__primes" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcprmne $p |- ( ( P e. Prime /\ Q e. Prime /\ P =/= Q ) -> ( P pCnt Q )
+        = 0 ) $=
+      ( cprime wcel wne w3a cpc co cc0 wceq cdvds wbr wn simp3 neneqd c2 cuz wb
+      syl syl2anc cfv simp1 prmuz2 simp2 dvdsprm mtbird cn prmnn pceq0 mpbird )
+      ACDZBCDZABEZFZABGHIJZABKLZMZUNUPABJZUNABUKULUMNOUNAPQUADZULUPURRUNUKUSUKU
+      LUMUBZAUCSUKULUMUDZBAUETUFUNUKBUGDZUOUQRUTUNULVBVABUHSABUITUJ $.
+  $}
+
+  ${
+    $( Dividing by ` ( P ^ K ) ` lowers the ` P ` -adic valuation by ` K ` .
+       Unlike in Mathlib, no divisibility is needed, because the quotient is a
+       rational number.  Compare ~ pcdiv .  Ported from theorem
+       "Nat.multiplicity__div__pow" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcdivexp $p |- ( ( P e. Prime /\ ( N e. ZZ /\ N =/= 0 ) /\ K e. NN0 )
+        -> ( P pCnt ( N / ( P ^ K ) ) ) = ( ( P pCnt N ) - K ) ) $=
+      ( cprime wcel cz cc0 wne wa cn0 w3a cexp co cdiv cmin cn wceq simp1 simp2
+      cpc prmnn syl simp3 nnexpcld pcdiv syl3anc pcidlem syl2anc oveq2d eqtrd )
+      ADEZCFECGHIZBJEZKZACABLMZNMTMZACTMZAUOTMZOMZUQBOMUNUKULUOPEUPUSQUKULUMRZU
+      KULUMSUNABUNUKAPEUTAUAUBUKULUMUCZUDCUOAUEUFUNURBUQOUNUKUMURBQUTVABAUGUHUI
+      UJ $.
+  $}
+
+  ${
+    $( Dividing by ` P ` lowers the ` P ` -adic valuation by ` 1 ` .  Unlike
+       in Mathlib, no divisibility is needed, because the quotient is a
+       rational number.  Compare ~ pcdiv .  Ported from theorem
+       "Nat.multiplicity__div" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcdivprm $p |- ( ( P e. Prime /\ ( N e. ZZ /\ N =/= 0 ) ) -> ( P pCnt (
+        N / P ) ) = ( ( P pCnt N ) - 1 ) ) $=
+      ( cprime wcel cz cc0 wne wa cdiv co cpc cmin c1 cn wceq simpl simpr prmnn
+      syl pcdiv syl3anc pcprm oveq2d eqtrd ) ACDZBEDBFGHZHZABAIJKJZABKJZAAKJZLJ
+      ZUIMLJUGUEUFANDZUHUKOUEUFPZUEUFQUGUEULUMARSBAATUAUGUJMUILUGUEUJMOUMAUBSUC
+      UD $.
+  $}
+
+  ${
+    $( Dividing by a number not divisible by ` P ` does not change the ` P `
+       -adic valuation.  Unlike in Mathlib, no divisibility is needed, because
+       the quotient is a rational number.  Compare ~ pcdiv .  Ported from
+       theorem "Nat.multiplicity__div'" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcdivndvds $p |- ( ( P e. Prime /\ ( N e. ZZ /\ N =/= 0 ) /\ ( M e. NN
+        /\ -. P || M ) ) -> ( P pCnt ( N / M ) ) = ( P pCnt N ) ) $=
+      ( cprime wcel cz cc0 wne wa cn cdvds wbr wn w3a co cpc cmin syl2anc eqtrd
+      wceq simp1 simp2 simp3 simpld pcdiv syl3anc simprd wb pceq0 mpbird oveq2d
+      cdiv cn0 pczcl nn0cnd subid1d ) ADEZCFECGHIZBJEZABKLMZIZNZACBULOPOZACPOZG
+      QOZVDVBVCVDABPOZQOZVEVBUQURUSVCVGTUQURVAUAZUQURVAUBZVBUSUTUQURVAUCZUDZCBA
+      UEUFVBVFGVDQVBVFGTZUTVBUSUTVJUGVBUQUSVLUTUHVHVKABUIRUJUKSVBVDVBVDVBUQURVD
+      UMEVHVIACUNRUOUPS $.
+  $}
+
+  ${
+    $( The ` P ` -adic valuation of a positive integer is less than the
+       integer.  Compare ~ pcdvds .  Ported from theorem
+       "Nat.multiplicity__lt__self" in Lean's Mathlib
+       (Mathlib.Data.Nat.PadicValNat).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcltself $p |- ( ( P e. Prime /\ N e. NN ) -> ( P pCnt N ) < N ) $=
+      ( cprime wcel cn wa co cexp simpl simpr pccld nn0red prmnn nnexpcld nnred
+      cpc syl c2 wbr syl2anc cuz cfv cn0 clt prmuz2 bernneq3 cdvds pcdvds cz wi
+      cle nnzd dvdsle mpd ltletrd ) ACDZBEDZFZABPGZAUSHGZBURUSURABUPUQIZUPUQJZK
+      ZLURUTURAUSURUPAEDVAAMQVCNZOURBVBOURARUAUBDZUSUCDUSUTUDSURUPVEVAAUEQVCAUS
+      UFTURUTBUGSZUTBUKSZABUHURUTUIDUQVFVGUJURUTVDULVBUTBUMTUNUO $.
+  $}
+
+  ${
+    $( The ` P ` -adic valuation of a least common multiple is the larger of
+       the two valuations.  This is the pointwise form of
+       "Nat.factorization__lcm" in Mathlib.Data.Nat.Factorization.Basic, where
+       "multiplicity" and "factorization" agree at primes.  Compare ~ pcgcd .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    pclcm $p |- ( ( P e. Prime /\ A e. NN /\ B e. NN ) -> ( P pCnt ( A lcm
+        B ) ) = if ( ( P pCnt A ) <_ ( P pCnt B ) , ( P pCnt B ) , ( P pCnt A )
+        ) ) $=
+      ( wcel cn cpc co wceq wa cmin cc0 nnzd wne nnne0d jca pccld nn0cnd adantr
+      cz eqtrd cprime w3a cle wbr clcm cif caddc cgcd simp1 wo wn simp2 neanior
+      simp3 sylib lcmn0cl syl21anc gcdnncl syl2anc pncand cmul syl3anc cabs cfv
+      pcmul lcmgcd nnmulcld nnnn0d nn0ge0d absidd oveq2d eqtr3d oveq1d syl31anc
+      nnred simpr pcgcd1 pncan2d iftrue syl eqtr4d gcdcom cn0 nn0red clt ltnled
+      cc mpbird ltled iffalse pm2.61dan ) CUADZAEDZBEDZUBZCAFGZCBFGZUCUDZCABUEG
+      ZFGZWRWQWPUFZHWOWRIZWTWQXAXBWTWPWQUGGZWPJGZWQXBWTXCCABUHGZFGZJGZXDWOWTXGH
+      ZWRWOWTXFUGGZXFJGWTXGWOWTXFWOWTWOCWSWLWMWNUIZWOASDZBSDZAKHBKHUJUKZWSEDWOA
+      WLWMWNULZLZWOBWLWMWNUNZLZWOAKMZBKMZIXMWOXRXSWOAXNNZWOBXPNZOAKBKUMUOABUPUQ
+      ZPQWOXFWOCXEXJWOWMWNXEEDXNXPABURUSZPQUTWOXIXCXFJWOXICABVAGZFGZXCWOCWSXEVA
+      GZFGZXIYEWOWLWSSDZWSKMZIXESDZXEKMZIYGXIHXJWOYHYIWOWSYBLWOWSYBNOWOYJYKWOXE
+      YCLWOXEYCNOWSXECVEVBWOYFYDCFWOYFYDVCVDZYDWOXKXLYFYLHXOXQABVFUSWOYDWOYDWOA
+      BXNXPVGZVOWOYDWOYDYMVHVIVJTVKVLWOWLXKXRIXLXSIYEXCHXJWOXKXRXOXTOWOXLXSXQYA
+      OABCVEVBTVMVLZRXBXFWPXCJXBWLXKXLWRXFWPHWOWLWRXJRWOXKWRXORWOXLWRXQRWOWRVPZ
+      ABCVQVNVKTXBWPWQWOWPWGDZWRWOWPWOCAXJXNPZQZRWOWQWGDZWRWOWQWOCBXJXPPZQZRVRT
+      XBWRXAWQHYOWRWQWPVSVTWAWOWRUKZIZWTWPXAUUCWTXCWQJGZWPUUCWTXGUUDWOXHUUBYNRU
+      UCXFWQXCJUUCCBAUHGZFGZXFWQUUCUUEXECFUUCXLXKUUEXEHWOXLUUBXQRZWOXKUUBXORZBA
+      WBUSVKUUCWLXLXKWQWPUCUDUUFWQHWOWLUUBXJRUUGUUHUUCWQWPUUCWQWOWQWCDUUBYTRWDZ
+      UUCWPWOWPWCDUUBYQRWDZUUCWQWPWEUDUUBWOUUBVPZUUCWQWPUUIUUJWFWHWIBACVQVNVLVK
+      TUUCWPWQWOYPUUBYRRWOYSUUBUUARUTTUUCUUBXAWPHUUKWRWQWPWJVTWAWK $.
+  $}
+
+  ${
+    $( The Euler ` phi ` function of a prime times a multiple of it.  This
+       is the prime case of "Nat.totient__mul__of__dvd" in Mathlib, whose
+       former name "Nat.totient__mul__of__prime__of__dvd" is kept there as a
+       deprecated alias.  Compare ~ phimul .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    phimulprmdvds $p |- ( ( P e. Prime /\ N e. NN /\ P || N ) -> ( phi ` (
+        P x. N ) ) = ( P x. ( phi ` N ) ) ) $=
+      ( wcel cn cdvds wbr cmul co cphi cfv c1 cexp syl nncnd eqtrd syl2anc wceq
+      oveq1d cn0 syl3anc cprime w3a cpc cmin cdiv caddc simp1 prmnn simp2 pccld
+      expp1d nnexpcld mulcomd pcdvds wb nndivdvds mpbid mulassd nnne0d divcan2d
+      oveq2d fveq2d cgcd peano2nn0 wn pcndvds2 cz nnzd coprm rpexp1i mpd phimul
+      eqtr3d nn0p1nn phiprmpw nn0cnd pncan1 pcelnn mpbird nnm1nn0 expcld expm1t
+      wi cc simp3 eqtr4d mulcld phicld ) AUACZBDCZABEFZUBZABGHZIJZAAABUCHZKUDHZ
+      LHZAKUDHZGHZBAWOLHZUEHZIJZGHZGHZABIJZGHWLWNWTWRGHZXBGHZXDWLWNAWOKUFHZLHZI
+      JZXBGHZXGWLXIXAGHZIJZWNXKWLXLWMIWLXLAWTXAGHZGHZWMWLXLAWTGHZXAGHXOWLXIXPXA
+      GWLXIWTAGHXPWLAWOWLAWLWIADCZWIWJWKUGZAUHMZNZWLABXRWIWJWKUIZUJZUKWLWTAWLWT
+      WLAWOXSYBULZNZXTUMORWLAWTXAXTYDWLXAWLWTBEFZXADCZWLWIWJYEXRYAABUNPWLWJWTDC
+      ZYEYFUOYAYCBWTUPPUQZNUROWLXNBAGWLBWTWLBYANYDWLWTYCUSUTZVAOVBWLXIDCYFXIXAV
+      CHKQZXMXKQWLAXHXSWLWOSCZXHSCZYBWOVDMZULYHWLAXAVCHKQZYJWLAXAEFVEZYNWLWIWJY
+      OXRYAABVFPWLWIXAVGCZYOYNUOXRWLXAYHVHZAXAVIPUQZWLAVGCZYPYLYNYJWCWLAXSVHZYQ
+      YMAXAXHVJTVKXIXAVLTVMWLXJXFXBGWLXJAXHKUDHZLHZWRGHZXFWLWIXHDCZXJUUCQXRWLYK
+      UUDYBWOVNMAXHVOPWLUUBWTWRGWLUUAWOALWLWOWDCUUAWOQWLWOYBVPWOVQMVAROROWLXGAW
+      SGHZXBGHXDWLXFUUEXBGWLAWQGHZWRGHXFUUEWLUUFWTWRGWLUUFWQAGHZWTWLAWQXTWLAWPX
+      TWLWODCZWPSCWLUUHWKWIWJWKWEWLWIWJUUHWKUOXRYAABVRPVSZWOVTMWAZUMWLAWDCUUHWT
+      UUGQXTUUIAWOWBPWFRWLAWQWRXTUUJWLWRWLXQWRSCXSAVTMVPZURVMRWLAWSXBXTWLWQWRUU
+      JUUKWGWLXBWLXAYHWHNUROOWLXEXCAGWLXEWTIJZXBGHZXCWLXNIJZXEUUMWLXNBIYIVBWLYG
+      YFWTXAVCHKQZUUNUUMQYCYHWLYNUUOYRWLYSYPYKYNUUOWCYTYQYBAXAWOVJTVKWTXAVLTVMW
+      LUULWSXBGWLWIUUHUULWSQXRUUIAWOVOPROVAWF $.
+  $}
+
+  ${
     $d A n $.  $d N n $.  $d P n $.
     $( If a positive integer divides a prime power, it is a prime power.
        (Contributed by AV, 25-Jul-2021.) $)

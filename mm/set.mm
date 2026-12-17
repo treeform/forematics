@@ -594813,6 +594813,1442 @@ $)
       0 ) Consn ( TBSh o. s ) ) ) ) + 1 ) , x ) ) ) ) ) ) ) $.
   $}
 
+  ${
+    $d g s x $.
+    $d g s x S $.
+    $( The simultaneous substitution ~ df-trewn of the terms ` ( S `` i ) `
+       for the bound variables in a term is a function defined by recursion
+       over all smaller codes.  Simultaneous substitution corresponds to
+       rewriting, Rew, in the Foundation library for Lean.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    trewnfrecs $p |- ( S e. V -> ( TRewn ` S ) = frecs ( < , NN0 , ( x e.
+        _V , g e. _V |-> if ( ( CTag ` x ) = 0 , ( S ` ( CArg ` x ) ) , if ( (
+        CTag ` x ) = 4 , ( ( g ` ( CFst ` x ) ) +n ( g ` ( CSnd ` x ) ) ) , if
+        ( ( CTag ` x ) = 5 , ( ( g ` ( CFst ` x ) ) .n ( g ` ( CSnd ` x ) ) ) ,
+        x ) ) ) ) ) ) $=
+      ( vs wcel cn0 clt cvv cv cctag cfv cc0 wceq ccarg cif cmpo cfrecs eqidd
+      co c4 ccfst ccsnd cpln c5 cmun ctrewn df-trewn biidd id fveq12d ifbieq12d
+      mpoeq3dv frecseq123 syl3anc elex wfn eqid nn0frecs1 nn0ex fnex mp2an a1i
+      fvmptd3 ) BDFZEBGHACIIAJZKLZMNZVFOLZEJZLZVGUANVFUBLCJZLZVFUCLVLLZUDTVGUEN
+      VMVNUFTVFPPZPZQZRZGHACIIVHVIBLZVOPZQZRZIUGIACEUHVJBNZHHNGGNVQWANVRWBNWCHS
+      WCGSWCACIIVPVTWCVHVHVKVOVSVOWCVHUIWCVIVIVJBWCUJWCVISUKWCVOSULUMGGHHVQWAUN
+      UOBDUPWBIFZVEWBGUQGIFWDWBWAWBURUSUTGIWBVAVBVCVD $.
+  $}
+
+  ${
+    $d g s x $.
+    $d g s x S $.
+    $( The simultaneous substitution ~ df-trewn in a term is a function on `
+       NN0 ` .  Simultaneous substitution corresponds to rewriting, Rew, in the
+       Foundation library for Lean.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnfn $p |- ( S e. V -> ( TRewn ` S ) Fn NN0 ) $=
+      ( vx vg wcel ctrewn cfv cn0 wfn clt cvv cv cctag cc0 wceq ccarg ccfst cif
+      c4 co ccsnd cpln cmun cmpo cfrecs eqid nn0frecs1 trewnfrecs fneq1d mpbiri
+      c5 ) ABEZAFGZHIHJCDKKCLZMGZNOUNPGAGUOSOUNQGDLZGZUNUAGUPGZUBTUOUKOUQURUCTU
+      NRRRUDZUEZHIUTUSUTUFUGULHUMUTCADBUHUIUJ $.
+  $}
+
+  ${
+    $d g s x $.
+    $d g s x S $.
+    $d g x N $.
+    $( The value of the simultaneous substitution ~ df-trewn at a code ` N `
+       , unfolded from its definition with ~ nn0frecs2 .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnval $p |- ( ( S e. V /\ N e. NN0 ) -> ( ( TRewn ` S ) ` N ) = if (
+        ( CTag ` N ) = 0 , ( S ` ( CArg ` N ) ) , if ( ( CTag ` N ) = 4 , ( ( (
+        ( TRewn ` S ) |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) +n ( ( ( TRewn ` S ) |`
+        ( 0 ..^ N ) ) ` ( CSnd ` N ) ) ) , if ( ( CTag ` N ) = 5 , ( ( ( (
+        TRewn ` S ) |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) .n ( ( ( TRewn ` S ) |` (
+        0 ..^ N ) ) ` ( CSnd ` N ) ) ) , N ) ) ) ) $=
+      ( vx vg wcel cn0 cfv cc0 co cvv cctag wceq ccarg c4 cpln cmun cif fveq2d
+      c5 wa ctrewn cfzo cres cv ccfst ccsnd cmpo cfrecs simpl trewnfrecs fveq1d
+      clt syl simpr eqid nn0frecs2 eqtrd eqcomd reseq1d oveq2d elexd fvex resex
+      fvexd ovexd ifexd eqidd eqeq12d fveq12d oveq12d ifbieq12d ovmpoga syl3anc
+      a1i ) ACFZBGFZUAZBAUBHZHZBVSIBUCJZUDZDEKKDUEZLHZIMZWCNHZAHZWDOMZWCUFHZEUE
+      ZHZWCUGHZWJHZPJZWDTMZWKWMQJZWCRZRZRZUHZJZBLHZIMZBNHZAHZXBOMZBUFHZWBHZBUGH
+      ZWBHZPJZXBTMZXHXJQJZBRZRZRZVRVTBGUMWTUIZWAUDZWTJZXAVRVTBXQHZXSVRBVSXQVRVP
+      VSXQMVPVQUJDAECUKUNZULVRVQXTXSMVPVQUOZXQWTBXQUPUQUNURVRXRWBBWTVRXQVSWAVRV
+      SXQYAUSUTVAURVRBKFWBKFZXPKFXAXPMVRBGYBVBZYCVRVSWAAUBVCVDVOVRXCXEXOKKVRXDA
+      VEVRXFXKXNKKVRXHXJPVFVRXLXMBKKVRXHXJQVFYDVGVGVGDEBWBKKWSXPWTKWCBMZWJWBMZU
+      AZWEXCWGWRXEXOYGWDXBIIYGWCBLYEYFUJZSZYGIVHVIYGWFXDAYGWCBNYHSSYGWHXFWNWQXK
+      XNYGWDXBOOYIYGOVHVIYGWKXHWMXJPYGWIXGWJWBYEYFUOZYGWCBUFYHSVJZYGWLXIWJWBYJY
+      GWCBUGYHSVJZVKYGWOXLWPWCXMBYGWDXBTTYIYGTVHVIYGWKXHWMXJQYKYLVKYHVLVLVLWTUP
+      VMVNUR $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-trewn replaces the bound variable of
+       index ` A ` by the term ` ( S `` A ) ` .  Simultaneous substitution
+       corresponds to rewriting, Rew, in the Foundation library for Lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnbvar $p |- ( ( S e. V /\ A e. NN0 ) -> ( ( TRewn ` S ) ` ( BVar `
+        A ) ) = ( S ` A ) ) $=
+      ( wcel cn0 wa cbvar cfv ctrewn ccarg cctag cc0 wceq c4 ccfst cfzo cif syl
+      co eqtrd cres ccsnd cpln c5 simpl simpr tcbvarcl trewnval syl2anc iftrued
+      cmun tcbvartag tcbvararg fveq2d ) BCDZAEDZFZAGHZBIHZHZURJHZBHZABHUQUTURKH
+      ZLMZVBVCNMUROHUSLURPSUAZHZURUBHVEHZUCSVCUDMVFVGUKSURQQZQZVBUQUOUREDZUTVIM
+      UOUPUEUQUPVJUOUPUFZAUGRBURCUHUIUQVDVBVHUQUPVDVKAULRUJTUQVAABUQUPVAAMVKAUM
+      RUNT $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-trewn leaves a free variable
+       unchanged.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnfvar $p |- ( ( S e. V /\ A e. NN0 ) -> ( ( TRewn ` S ) ` ( FVar `
+        A ) ) = ( FVar ` A ) ) $=
+      ( wcel cn0 cfv c5 cc0 co cif c4 c1 wne ltneii a1i eqnetrd neneqd iffalsed
+      wceq eqtrd cfvar ctrewn cctag ccfst cfzo cres ccsnd cmun cpln ccarg simpl
+      wa simpr tcfvarcl syl trewnval syl2anc tcfvartag 0re 0lt1 necomi 1re 1lt4
+      1lt5 ) BCDZAEDZULZAUAFZBUBFZFZVHUCFZGSZVHUDFVIHVHUEIUFZFZVHUGFVMFZUHIZVHJ
+      ZVHVGVJVKKSZVNVOUIIZVQJZVQVGVJVKHSZVHUJFBFZVTJZVTVGVEVHEDZVJWCSVEVFUKVGVF
+      WDVEVFUMZAUNUOBVHCUPUQVGWAWBVTVGVKHVGVKLHVGVFVKLSWEAURUOZLHMVGHLHLUSUTNVA
+      OPQRTVGVRVSVQVGVKKVGVKLKWFLKMVGLKVBVCNOPQRTVGVLVPVHVGVKGVGVKLGWFLGMVGLGVB
+      VDNOPQRT $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-trewn leaves the constant zero
+       unchanged.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnzero $p |- ( S e. V -> ( ( TRewn ` S ) ` 0n ) = 0n ) $=
+      ( wcel czeron cfv c5 wceq cc0 co cif c4 a1i c2 wne ltneii neneqd iffalsed
+      eqnetrd eqtrd 2re ctrewn cctag ccfst cfzo cres ccsnd cmun ccarg tczeronn0
+      cpln cn0 id trewnval syl2anc tczerotag 0re 2pos necomi 2lt4 2lt5 ) ABCZDA
+      UAEZEZDUBEZFGZDUCEVBHDUDIUEZEZDUFEVFEZUGIZDJZDVAVCVDKGZVGVHUJIZVJJZVJVAVC
+      VDHGZDUHEAEZVMJZVMVAVADUKCZVCVPGVAULVQVAUILADBUMUNVAVNVOVMVAVDHVAVDMHVDMG
+      VAUOLZMHNVAHMHMUPUQOURLRPQSVAVKVLVJVAVDKVAVDMKVRMKNVAMKTUSOLRPQSVAVEVIDVA
+      VDFVAVDMFVRMFNVAMFTUTOLRPQS $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-trewn leaves the constant one
+       unchanged.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnone $p |- ( S e. V -> ( ( TRewn ` S ) ` 1n ) = 1n ) $=
+      ( wcel conen cfv c5 wceq cc0 co cif c4 a1i c3 wne ltneii eqnetrd iffalsed
+      neneqd eqtrd 3re cctag ccfst cfzo cres ccsnd cmun cpln ccarg cn0 tconenn0
+      ctrewn id trewnval syl2anc tconetag 0re 3pos necomi 3lt4 3lt5 ) ABCZDAUKE
+      ZEZDUAEZFGZDUBEVBHDUCIUDZEZDUEEVFEZUFIZDJZDVAVCVDKGZVGVHUGIZVJJZVJVAVCVDH
+      GZDUHEAEZVMJZVMVAVADUICZVCVPGVAULVQVAUJLADBUMUNVAVNVOVMVAVDHVAVDMHVDMGVAU
+      OLZMHNVAHMHMUPUQOURLPRQSVAVKVLVJVAVDKVAVDMKVRMKNVAMKTUSOLPRQSVAVEVIDVAVDF
+      VAVDMFVRMFNVAMFTUTOLPRQS $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-trewn in a sum substitutes in both
+       summands.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnpln $p |- ( ( S e. V /\ A e. NN0 /\ B e. NN0 ) -> ( ( TRewn ` S )
+        ` ( A +n B ) ) = ( ( ( TRewn ` S ) ` A ) +n ( ( TRewn ` S ) ` B ) ) )
+        $=
+      ( wcel cn0 cpln co cfv cc0 c4 wceq cif syl2anc fveq2d clt wbr nn0frecsres
+      eqtrd syl3anc w3a ctrewn ccfst cfzo cres ccsnd cctag c5 ccarg simp1 simp2
+      cmun simp3 tcplncl trewnval tcplntag wne 0re ltneii necomi eqnetrd neneqd
+      4pos a1i iffalsed iftrued tcplnfst tcplngt1 tcplnsnd tcplngt2 oveq12d ) C
+      DEZAFEZBFEZUAZABGHZCUBIZIZVPUCIZVQJVPUDHUEZIZVPUFIZVTIZGHZAVQIZBVQIZGHVOV
+      RVPUGIZKLZWDWGUHLWAWCULHVPMZMZWDVOVRWGJLZVPUIICIZWJMZWJVOVLVPFEZVRWMLVLVM
+      VNUJVOVMVNWNVLVMVNUKZVLVMVNUMZABUNNZCVPDUONVOWKWLWJVOWGJVOWGKJVOVMVNWHWOW
+      PABUPNZKJUQVOJKJKURVCUSUTVDVAVBVESVOWHWDWIWRVFSVOWAWEWCWFGVOWAAVTIZWEVOVS
+      AVTVOVMVNVSALWOWPABVGNOVOWNVMAVPPQZWSWELWQWOVOVMVNWTWOWPABVHNVQAVPRTSVOWC
+      BVTIZWFVOWBBVTVOVMVNWBBLWOWPABVINOVOWNVNBVPPQZXAWFLWQWPVOVMVNXBWOWPABVJNV
+      QBVPRTSVKS $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-trewn in a product substitutes in both
+       factors.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnmun $p |- ( ( S e. V /\ A e. NN0 /\ B e. NN0 ) -> ( ( TRewn ` S )
+        ` ( A .n B ) ) = ( ( ( TRewn ` S ) ` A ) .n ( ( TRewn ` S ) ` B ) ) )
+        $=
+      ( wcel cn0 cmun co cfv cc0 c5 wceq cif c4 syl2anc wne ltneii necomi eqtrd
+      a1i w3a ctrewn ccfst cfzo cres ccsnd cctag cpln ccarg simp1 simp2 tcmuncl
+      simp3 trewnval tcmuntag 0re 5pos eqnetrd neneqd iffalsed 4re 4lt5 iftrued
+      tcmunfst clt wbr tcmungt1 nn0frecsres syl3anc tcmunsnd tcmungt2 oveq12d
+      fveq2d ) CDEZAFEZBFEZUAZABGHZCUBIZIZVRUCIZVSJVRUDHUEZIZVRUFIZWBIZGHZAVSIZ
+      BVSIZGHVQVTVRUGIZKLZWFVRMZWFVQVTWINLZWCWEUHHZWKMZWKVQVTWIJLZVRUIICIZWNMZW
+      NVQVNVRFEZVTWQLVNVOVPUJVQVOVPWRVNVOVPUKZVNVOVPUMZABULOZCVRDUNOVQWOWPWNVQW
+      IJVQWIKJVQVOVPWJWSWTABUOOZKJPVQJKJKUPUQQRTURUSUTSVQWLWMWKVQWINVQWIKNXBKNP
+      VQNKNKVAVBQRTURUSUTSVQWJWFVRXBVCSVQWCWGWEWHGVQWCAWBIZWGVQWAAWBVQVOVPWAALW
+      SWTABVDOVMVQWRVOAVRVEVFZXCWGLXAWSVQVOVPXDWSWTABVGOVSAVRVHVISVQWEBWBIZWHVQ
+      WDBWBVQVOVPWDBLWSWTABVJOVMVQWRVPBVRVEVFZXEWHLXAWTVQVOVPXFWSWTABVKOVSBVRVH
+      VISVLS $.
+  $}
+
+  ${
+    $d g s x $.
+    $( The simultaneous substitution ~ df-frewn is defined on all codes.
+       Simultaneous substitution corresponds to rewriting, Rew, in the
+       Foundation library for Lean.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnfn $p |- FRewn Fn NN0 $=
+      ( vx vg vs cfrewn cvv cn0 cmap co cv cctag cfv c4 clt wbr ccfst cnpair c1
+      caddc cc0 cif ctrewn ccsnd c6 cdc cbvar ctbsh ccom cconsn ccarg cmpt cmpo
+      c8 df-frewn nn0frecs1 ) DABEECFFGHAIZJKZLMNUPUOOKZCIZUAKZKUOUBKZUSKPHPHQR
+      HUPUCMNUOUPULMNUPURUQBIZKKURUTVAKKPHPHQRHUPQSUDMNUPSUEKUFURUGUHHUOUIKVAKK
+      PHQRHUOTTTTUJUKABCUMUN $.
+  $}
+
+  ${
+    $d g s x $.
+    $d g s x N $.
+    $( The value of the simultaneous substitution ~ df-frewn at a code ` N `
+       , a function of the substitution ` s ` , unfolded from its definition
+       with ~ nn0frecsval .  Simultaneous substitution corresponds to
+       rewriting, Rew, in the Foundation library for Lean.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    frewnval $p |- ( N e. NN0 -> ( FRewn ` N ) = ( s e. ( NN0 ^m NN0 ) |->
+        if ( ( CTag ` N ) < 4 , ( ( ( CTag ` N ) NPair ( ( ( TRewn ` s ) ` (
+        CFst ` N ) ) NPair ( ( TRewn ` s ) ` ( CSnd ` N ) ) ) ) + 1 ) , if ( (
+        CTag ` N ) < 6 , N , if ( ( CTag ` N ) < 8 , ( ( ( CTag ` N ) NPair ( (
+        ( ( FRewn |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) ` s ) NPair ( ( ( FRewn |`
+        ( 0 ..^ N ) ) ` ( CSnd ` N ) ) ` s ) ) ) + 1 ) , if ( ( CTag ` N ) < ;
+        1 0 , ( ( ( CTag ` N ) NPair ( ( ( FRewn |` ( 0 ..^ N ) ) ` ( CArg ` N
+        ) ) ` ( ( BVar ` 0 ) Consn ( TBSh o. s ) ) ) ) + 1 ) , N ) ) ) ) ) ) $=
+      ( cn0 co cfv c4 clt wbr cnpair c1 caddc c6 c8 cif breq12d oveq12d fveq12d
+      fveq2d eqidd ifbieq12d vx vg wcel cmap cctag ccfst cv ctrewn ccsnd cfrewn
+      cc0 cfzo cres cbvar ctbsh ccom cconsn ccarg cmpt wceq ovex mptex df-frewn
+      cdc cvv wa simpl simpr mpteq2dv nn0frecsval mpan2 ) ACUCBCCUDDZAUEEZFGHZV
+      MAUFEZBUGZUHEZEZAUIEZVQEZIDZIDZJKDZVMLGHZAVMMGHZVMVPVOUJUKAULDUMZEZEZVPVS
+      WFEZEZIDZIDZJKDZVMJUKVDZGHZVMUKUNEUOVPUPUQDZAUREZWFEZEZIDZJKDZANZNZNZNZUS
+      ZVEUCAUJEXFUTBVLXECCUDVAVBUABVLUAUGZUEEZFGHZXHXGUFEZVQEZXGUIEZVQEZIDZIDZJ
+      KDZXHLGHZXGXHMGHZXHVPXJUBUGZEZEZVPXLXSEZEZIDZIDZJKDZXHWNGHZXHWPXGUREZXSEZ
+      EZIDZJKDZXGNZNZNZNZUSXFUBUJAVEUAUBBVCXGAUTZXSWFUTZVFZBVLYPXEYSXIVNXPYOWCX
+      DYSXHVMFFGYSXGAUEYQYRVGZRZYSFSOYSXOWBJJKYSXHVMXNWAIUUAYSXKVRXMVTIYSXJVOVQ
+      YSXGAUFYTRZRYSXLVSVQYSXGAUIYTRZRPPYSJSZPYSXQWDXGYNAXCYSXHVMLLGUUAYSLSOYTY
+      SXRWEYFYMWMXBYSXHVMMMGUUAYSMSOYSYEWLJJKYSXHVMYDWKIUUAYSYAWHYCWJIYSVPVPXTW
+      GYSXJVOXSWFYQYRVHZUUBQYSVPSZQYSVPVPYBWIYSXLVSXSWFUUEUUCQUUFQPPUUDPYSYGWOY
+      LXGXAAYSXHVMWNWNGUUAYSWNSOYSYKWTJJKYSXHVMYJWSIUUAYSWPWPYIWRYSYHWQXSWFUUEY
+      SXGAURYTRQYSWPSQPUUDPYTTTTTVIVJVK $.
+  $}
+
+  ${
+    $d s N $.
+    $d s S $.
+    $( The value of ~ df-frewn at a code ` N ` and a substitution ` S ` .
+       Lemma for the equations of simultaneous substitution at each formula
+       constructor.  Simultaneous substitution corresponds to rewriting, Rew,
+       in the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnlemval $p |- ( ( N e. NN0 /\ S e. ( NN0 ^m NN0 ) ) -> ( ( FRewn `
+        N ) ` S ) = if ( ( CTag ` N ) < 4 , ( ( ( CTag ` N ) NPair ( ( ( TRewn
+        ` S ) ` ( CFst ` N ) ) NPair ( ( TRewn ` S ) ` ( CSnd ` N ) ) ) ) + 1 )
+        , if ( ( CTag ` N ) < 6 , N , if ( ( CTag ` N ) < 8 , ( ( ( CTag ` N )
+        NPair ( ( ( ( FRewn |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) ` S ) NPair ( ( (
+        FRewn |` ( 0 ..^ N ) ) ` ( CSnd ` N ) ) ` S ) ) ) + 1 ) , if ( ( CTag `
+        N ) < ; 1 0 , ( ( ( CTag ` N ) NPair ( ( ( FRewn |` ( 0 ..^ N ) ) ` (
+        CArg ` N ) ) ` ( ( BVar ` 0 ) Consn ( TBSh o. S ) ) ) ) + 1 ) , N ) ) )
+        ) ) $=
+      ( vs cn0 co cfv clt wbr ctrewn cnpair c1 caddc cif cvv biidd eqidd fveq2d
+      oveq12d ifbieq12d ifexd wcel cmap wa cctag c4 ccfst cv ccsnd c6 c8 cfrewn
+      cc0 cfzo cres cdc cbvar ctbsh ccom cconsn ccarg cmpt simpl frewnval simpr
+      wceq syl fveq12d coeq2d ovexd elexd fvmptd ) BDUAZADDUBEZUAZUCZCABUDFZUEG
+      HZVPBUFFZCUGZIFZFZBUHFZVTFZJEZJEZKLEZVPUIGHZBVPUJGHZVPVSVRUKULBUMEUNZFZFZ
+      VSWBWIFZFZJEZJEZKLEZVPKULUOGHZVPULUPFZUQVSURZUSEZBUTFWIFZFZJEZKLEZBMZMZMZ
+      MZVQVPVRAIFZFZWBXIFZJEZJEZKLEZWGBWHVPAWJFZAWLFZJEZJEZKLEZWQVPWRUQAURZUSEZ
+      XAFZJEZKLEZBMZMZMZMVMBUKFZNVOVLYHCVMXHVAVEVLVNVBZBCVCVFVOVSAVEZUCZVQVQWFX
+      GXNYGYKVQOYKWEXMKKLYKVPVPWDXLJYKVPPZYKWAXJWCXKJYKVRVRVTXIYKVSAIVOYJVDZQZY
+      KVRPVGYKWBWBVTXIYNYKWBPVGRRYKKPZRYKWGWGBXFBYFYKWGOYKBPZYKWHWHWPXEXSYEYKWH
+      OYKWOXRKKLYKVPVPWNXQJYLYKWKXOWMXPJYKVSAWJYMQYKVSAWLYMQRRYORYKWQWQXDBYDBYK
+      WQOYKXCYCKKLYKVPVPXBYBJYLYKWTYAXAYKWRWRWSXTUSYKWRPYKVSAUQYMVHRQRYORYPSSSS
+      VLVNVDVOVQXNYGNNVOXMKLVIVOWGBYFNNVOBDYIVJZVOWHXSYENNVOXRKLVIVOWQYDBNNVOYC
+      KLVIYQTTTTVK $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-frewn in an equation substitutes in
+       both terms with ~ df-trewn .  Simultaneous substitution corresponds to
+       rewriting, Rew, in the Foundation library for Lean.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    frewneq $p |- ( ( S e. ( NN0 ^m NN0 ) /\ ( A e. NN0 /\ B e. NN0 ) /\ (
+        ( ( TRewn ` S ) ` A ) e. NN0 /\ ( ( TRewn ` S ) ` B ) e. NN0 ) ) -> ( (
+        FRewn ` ( A =n B ) ) ` S ) = ( ( ( TRewn ` S ) ` A ) =n ( ( TRewn ` S )
+        ` B ) ) ) $=
+      ( cn0 co wcel wa cfv ceqn cfrewn cc0 cnpair c1 caddc clt wbr cif wceq syl
+      oveq12d cmap ctrewn w3a cctag ccfst ccsnd c4 c6 cfzo cres cdc cbvar ctbsh
+      c8 cconsn ccarg simp2 fceqnn0 simp1 frewnlemval syl2anc fceqtaglt iftrued
+      ccom eqtrd fceqtag fceqfst fveq2d fceqsnd eqidd simp3 fceqval eqtr4d ) CD
+      DUAEFZADFBDFGZACUBHZHZDFBVPHZDFGZUCZCABIEZJHHZKVQVRLEZLEZMNEZVQVRIEZVTWBW
+      AUDHZWAUEHZVPHZWAUFHZVPHZLEZLEZMNEZWEVTWBWGUGOPZWNWGUHOPWAWGUNOPWGCWHJKWA
+      UIEUJZHHCWJWPHHLELEMNEWGMKUKOPWGKULHUMCVDUOEWAUPHWPHHLEMNEWAQQQZQZWNVTWAD
+      FZVNWBWRRVTVOWSVNVOVSUQZABURSVNVOVSUSCWAUTVAVTWOWNWQVTVOWOWTABVBSVCVEVTWM
+      WDMMNVTWGKWLWCLVTVOWGKRWTABVFSVTWIVQWKVRLVTWHAVPVTVOWHARWTABVGSVHVTWJBVPV
+      TVOWJBRWTABVISVHTTVTMVJTVEVTVSWFWERVNVOVSVKVQVRVLSVM $.
+  $}
+
+  ${
+    $( Simultaneous substitution in a negated equation substitutes in both
+       terms.  Simultaneous substitution corresponds to rewriting, Rew, in the
+       Foundation library for Lean.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnne $p |- ( ( S e. ( NN0 ^m NN0 ) /\ ( A e. NN0 /\ B e. NN0 ) /\ (
+        ( ( TRewn ` S ) ` A ) e. NN0 /\ ( ( TRewn ` S ) ` B ) e. NN0 ) ) -> ( (
+        FRewn ` ( A =/=n B ) ) ` S ) = ( ( ( TRewn ` S ) ` A ) =/=n ( ( TRewn `
+        S ) ` B ) ) ) $=
+      ( cn0 co wcel wa cfv cnen cfrewn c1 cnpair caddc clt wbr cc0 cif wceq syl
+      oveq12d cmap ctrewn w3a cctag ccfst ccsnd c4 c6 cfzo cres cdc cbvar ctbsh
+      c8 cconsn ccarg simp2 fcnenn0 simp1 frewnlemval syl2anc fcnetaglt iftrued
+      ccom eqtrd fcnetag fcnefst fveq2d fcnesnd eqidd simp3 fcneval eqtr4d ) CD
+      DUAEFZADFBDFGZACUBHZHZDFBVPHZDFGZUCZCABIEZJHHZKVQVRLEZLEZKMEZVQVRIEZVTWBW
+      AUDHZWAUEHZVPHZWAUFHZVPHZLEZLEZKMEZWEVTWBWGUGNOZWNWGUHNOWAWGUNNOWGCWHJPWA
+      UIEUJZHHCWJWPHHLELEKMEWGKPUKNOWGPULHUMCVDUOEWAUPHWPHHLEKMEWAQQQZQZWNVTWAD
+      FZVNWBWRRVTVOWSVNVOVSUQZABURSVNVOVSUSCWAUTVAVTWOWNWQVTVOWOWTABVBSVCVEVTWM
+      WDKKMVTWGKWLWCLVTVOWGKRWTABVFSVTWIVQWKVRLVTWHAVPVTVOWHARWTABVGSVHVTWJBVPV
+      TVOWJBRWTABVISVHTTVTKVJTVEVTVSWFWERVNVOVSVKVQVRVLSVM $.
+  $}
+
+  ${
+    $( Simultaneous substitution in an order comparison substitutes in both
+       terms.  Simultaneous substitution corresponds to rewriting, Rew, in the
+       Foundation library for Lean.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnlt $p |- ( ( S e. ( NN0 ^m NN0 ) /\ ( A e. NN0 /\ B e. NN0 ) /\ (
+        ( ( TRewn ` S ) ` A ) e. NN0 /\ ( ( TRewn ` S ) ` B ) e. NN0 ) ) -> ( (
+        FRewn ` ( A <n B ) ) ` S ) = ( ( ( TRewn ` S ) ` A ) <n ( ( TRewn ` S )
+        ` B ) ) ) $=
+      ( cn0 co wcel wa cfv cltn c2 cnpair c1 caddc clt wbr cc0 cif wceq oveq12d
+      syl cmap ctrewn w3a cfrewn cctag ccfst ccsnd c4 c6 c8 cfzo cres cdc cbvar
+      ctbsh ccom cconsn ccarg simp2 fcltnn0 simp1 frewnlemval syl2anc fclttaglt
+      iftrued eqtrd fclttag fcltfst fveq2d fcltsnd eqidd simp3 fcltval eqtr4d )
+      CDDUAEFZADFBDFGZACUBHZHZDFBVQHZDFGZUCZCABIEZUDHHZJVRVSKEZKEZLMEZVRVSIEZWA
+      WCWBUEHZWBUFHZVQHZWBUGHZVQHZKEZKEZLMEZWFWAWCWHUHNOZWOWHUINOWBWHUJNOWHCWIU
+      DPWBUKEULZHHCWKWQHHKEKELMEWHLPUMNOWHPUNHUOCUPUQEWBURHWQHHKELMEWBQQQZQZWOW
+      AWBDFZVOWCWSRWAVPWTVOVPVTUSZABUTTVOVPVTVACWBVBVCWAWPWOWRWAVPWPXAABVDTVEVF
+      WAWNWELLMWAWHJWMWDKWAVPWHJRXAABVGTWAWJVRWLVSKWAWIAVQWAVPWIARXAABVHTVIWAWK
+      BVQWAVPWKBRXAABVJTVISSWALVKSVFWAVTWGWFRVOVPVTVLVRVSVMTVN $.
+  $}
+
+  ${
+    $( Simultaneous substitution in a negated order comparison substitutes
+       in both terms.  Simultaneous substitution corresponds to rewriting, Rew,
+       in the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnnlt $p |- ( ( S e. ( NN0 ^m NN0 ) /\ ( A e. NN0 /\ B e. NN0 ) /\ (
+        ( ( TRewn ` S ) ` A ) e. NN0 /\ ( ( TRewn ` S ) ` B ) e. NN0 ) ) -> ( (
+        FRewn ` ( A -.<n B ) ) ` S ) = ( ( ( TRewn ` S ) ` A ) -.<n ( ( TRewn `
+        S ) ` B ) ) ) $=
+      ( cn0 co wcel wa cfv cnltn c3 cnpair c1 caddc clt wbr cc0 cif syl oveq12d
+      wceq cmap ctrewn w3a cfrewn cctag ccfst ccsnd c4 c6 cfzo cres cbvar ctbsh
+      cdc ccom cconsn ccarg simp2 fcnltnn0 simp1 frewnlemval syl2anc fcnlttaglt
+      c8 iftrued eqtrd fcnlttag fcnltfst fveq2d fcnltsnd eqidd fcnltval eqtr4d
+      simp3 ) CDDUAEFZADFBDFGZACUBHZHZDFBVQHZDFGZUCZCABIEZUDHHZJVRVSKEZKEZLMEZV
+      RVSIEZWAWCWBUEHZWBUFHZVQHZWBUGHZVQHZKEZKEZLMEZWFWAWCWHUHNOZWOWHUINOWBWHVD
+      NOWHCWIUDPWBUJEUKZHHCWKWQHHKEKELMEWHLPUNNOWHPULHUMCUOUPEWBUQHWQHHKELMEWBQ
+      QQZQZWOWAWBDFZVOWCWSTWAVPWTVOVPVTURZABUSRVOVPVTUTCWBVAVBWAWPWOWRWAVPWPXAA
+      BVCRVEVFWAWNWELLMWAWHJWMWDKWAVPWHJTXAABVGRWAWJVRWLVSKWAWIAVQWAVPWIATXAABV
+      HRVIWAWKBVQWAVPWKBTXAABVJRVISSWALVKSVFWAVTWGWFTVOVPVTVNVRVSVLRVM $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-frewn leaves the true formula
+       unchanged.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewntop $p |- ( S e. ( NN0 ^m NN0 ) -> ( ( FRewn ` T.n ) ` S ) = T.n )
+        $=
+      ( cn0 cmap co wcel ctopn0 cfrewn cfv cctag c6 clt wbr c8 cc0 cnpair caddc
+      c1 cif a1i eqtrd ccfst cfzo cres ccsnd cdc cbvar ctbsh ccom cconsn ctrewn
+      ccarg c4 wceq fctopnn0 frewnlemval syl2anc fctoptagnlt fctoptaglt iftrued
+      id wn iffalsed ) ABBCDEZAFGHHZFIHZJKLZFVEMKLVEAFUAHZGNFUBDUCZHHAFUDHZVHHH
+      ODODQPDVEQNUEKLVENUFHUGAUHUIDFUKHVHHHODQPDFRRZRZFVCVDVEULKLZVEVGAUJHZHVIV
+      MHODODQPDZVKRZVKVCFBEZVCVDVOUMVPVCUNSVCUTAFUOUPVCVLVNVKVLVAVCUQSVBTVCVFFV
+      JVFVCURSUST $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-frewn leaves the false formula
+       unchanged.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnbot $p |- ( S e. ( NN0 ^m NN0 ) -> ( ( FRewn ` F.n ) ` S ) = F.n )
+        $=
+      ( cn0 cmap co wcel cbotn0 cfrewn cfv cctag c6 clt wbr c8 cc0 cnpair caddc
+      c1 cif a1i eqtrd ccfst cfzo cres ccsnd cdc cbvar ctbsh ccom cconsn ctrewn
+      ccarg c4 wceq fcbotnn0 frewnlemval syl2anc fcbottagnlt fcbottaglt iftrued
+      id wn iffalsed ) ABBCDEZAFGHHZFIHZJKLZFVEMKLVEAFUAHZGNFUBDUCZHHAFUDHZVHHH
+      ODODQPDVEQNUEKLVENUFHUGAUHUIDFUKHVHHHODQPDFRRZRZFVCVDVEULKLZVEVGAUJHZHVIV
+      MHODODQPDZVKRZVKVCFBEZVCVDVOUMVPVCUNSVCUTAFUOUPVCVLVNVKVLVAVCUQSVBTVCVFFV
+      JVFVCURSUST $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-frewn in a conjunction substitutes in
+       both parts.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnan $p |- ( ( S e. ( NN0 ^m NN0 ) /\ ( A e. NN0 /\ B e. NN0 ) /\ (
+        ( ( FRewn ` A ) ` S ) e. NN0 /\ ( ( FRewn ` B ) ` S ) e. NN0 ) ) -> ( (
+        FRewn ` ( A /\n B ) ) ` S ) = ( ( ( FRewn ` A ) ` S ) /\n ( ( FRewn ` B
+        ) ` S ) ) ) $=
+      ( cn0 co wcel cfrewn cfv c6 cnpair c1 caddc cc0 clt wbr cif c4 wceq eqtrd
+      syl cmap wa w3a cann cctag ccfst cfzo cres ccsnd c8 cdc cbvar ccom cconsn
+      ctbsh ccarg ctrewn simp2 fcannn0 simp1 frewnlemval syl2anc wn 4re ltnsymi
+      6re ax-mp a1i fcantag breq1d mtbird iffalsed fcantagnlt fcantaglt iftrued
+      fcanfst fveq2d simpld fcanlt1 nn0frecsres syl3anc fveq12d fcansnd fcanlt2
+      4lt6 eqidd simprd oveq12d simp3 fcanval eqtr4d ) CDDUAEFZADFZBDFZUBZCAGHZ
+      HZDFCBGHZHZDFUBZUCZCABUDEZGHHZIWQWSJEZJEZKLEZWQWSUDEZXAXCXBUEHZCXBUFHZGMX
+      BUGEUHZHZHZCXBUIHZXJHZHZJEZJEZKLEZXFXAXCXHUJNOZXRXHKMUKNOXHMULHUOCUMUNEXB
+      UPHXJHHJEKLEXBPZPZXRXAXCXHINOZXBYAPZYAXAXCXHQNOZXHXICUQHZHXMYEHJEJEKLEZYC
+      PZYCXAXBDFZWLXCYGRXAWOYHWLWOWTURZABUSTZWLWOWTUTCXBVAVBXAYDYFYCXAYDIQNOZYK
+      VCZXAQINOYLWEQIVDVFVEVGVHXAXHIQNXAWOXHIRYIABVITZVJVKVLSXAYBXBYAXAWOYBVCYI
+      ABVMTVLSXAXSXRXTXAWOXSYIABVNTVOSXAXQXEKKLXAXHIXPXDJYMXAXLWQXOWSJXACCXKWPX
+      AXKAXJHZWPXAXIAXJXAWOXIARYIABVPTVQXAYHWMAXBNOZYNWPRYJXAWMWNYIVRXAWOYOYIAB
+      VSTGAXBVTWASXACWFZWBXACCXNWRXAXNBXJHZWRXAXMBXJXAWOXMBRYIABWCTVQXAYHWNBXBN
+      OZYQWRRYJXAWMWNYIWGXAWOYRYIABWDTGBXBVTWASYPWBWHWHXAKWFWHSXAWTXGXFRWLWOWTW
+      IWQWSWJTWK $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-frewn in a disjunction substitutes in
+       both parts.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnor $p |- ( ( S e. ( NN0 ^m NN0 ) /\ ( A e. NN0 /\ B e. NN0 ) /\ (
+        ( ( FRewn ` A ) ` S ) e. NN0 /\ ( ( FRewn ` B ) ` S ) e. NN0 ) ) -> ( (
+        FRewn ` ( A \/n B ) ) ` S ) = ( ( ( FRewn ` A ) ` S ) \/n ( ( FRewn ` B
+        ) ` S ) ) ) $=
+      ( cn0 co wcel cfrewn cfv c7 cnpair c1 caddc cc0 clt wbr cif c4 wceq eqtrd
+      syl cmap wa w3a corn cctag ccfst cfzo cres ccsnd c8 cdc cbvar ccom cconsn
+      ctbsh ccarg c6 ctrewn simp2 fcornn0 simp1 frewnlemval syl2anc wn 4lt7 4re
+      7re ltnsymi ax-mp a1i fcortag breq1d mtbird iffalsed fcortagnlt fcortaglt
+      iftrued fcorfst fveq2d simpld fcorlt1 nn0frecsres syl3anc fveq12d fcorsnd
+      eqidd simprd fcorlt2 oveq12d simp3 fcorval eqtr4d ) CDDUAEFZADFZBDFZUBZCA
+      GHZHZDFCBGHZHZDFUBZUCZCABUDEZGHHZIWRWTJEZJEZKLEZWRWTUDEZXBXDXCUEHZCXCUFHZ
+      GMXCUGEUHZHZHZCXCUIHZXKHZHZJEZJEZKLEZXGXBXDXIUJNOZXSXIKMUKNOXIMULHUOCUMUN
+      EXCUPHXKHHJEKLEXCPZPZXSXBXDXIUQNOZXCYBPZYBXBXDXIQNOZXIXJCURHZHXNYFHJEJEKL
+      EZYDPZYDXBXCDFZWMXDYHRXBWPYIWMWPXAUSZABUTTZWMWPXAVACXCVBVCXBYEYGYDXBYEIQN
+      OZYLVDZXBQINOYMVEQIVFVGVHVIVJXBXIIQNXBWPXIIRYJABVKTZVLVMVNSXBYCXCYBXBWPYC
+      VDYJABVOTVNSXBXTXSYAXBWPXTYJABVPTVQSXBXRXFKKLXBXIIXQXEJYNXBXMWRXPWTJXBCCX
+      LWQXBXLAXKHZWQXBXJAXKXBWPXJARYJABVRTVSXBYIWNAXCNOZYOWQRYKXBWNWOYJVTXBWPYP
+      YJABWATGAXCWBWCSXBCWFZWDXBCCXOWSXBXOBXKHZWSXBXNBXKXBWPXNBRYJABWETVSXBYIWO
+      BXCNOZYRWSRYKXBWNWOYJWGXBWPYSYJABWHTGBXCWBWCSYQWDWIWIXBKWFWISXBXAXHXGRWMW
+      PXAWJWRWTWKTWL $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-frewn in a universal quantification
+       substitutes in the body with the lifted substitution, which keeps the
+       index zero and shifts the other terms with ~ df-tbsh .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnal $p |- ( ( S e. ( NN0 ^m NN0 ) /\ A e. NN0 /\ ( ( FRewn ` A ) `
+        ( ( BVar ` 0 ) Consn ( TBSh o. S ) ) ) e. NN0 ) -> ( ( FRewn ` ( A.n `
+        A ) ) ` S ) = ( A.n ` ( ( FRewn ` A ) ` ( ( BVar ` 0 ) Consn ( TBSh o.
+        S ) ) ) ) ) $=
+      ( cn0 co wcel cc0 cfv cfrewn c8 cnpair c1 caddc clt wbr cif c6 wceq eqtrd
+      c4 syl cmap cbvar ctbsh ccom cconsn w3a caln cctag ccarg cfzo ccfst ccsnd
+      cres cdc ctrewn simp2 fcalnn0 frewnlemval syl2anc wn 4lt8 4re 8re ltnsymi
+      simp1 ax-mp a1i fcaltag breq1d mtbird iffalsed 6lt8 6re fcaltaglt iftrued
+      fcaltagnlt fcalarg fveq2d nn0frecsres syl3anc eqidd fveq12d oveq12d simp3
+      fcallt fcalval eqtr4d ) BCCUADEZACEZFUBGUCBUDUEDZAHGZGZCEZUFZBAUGGZHGGZIW
+      LJDZKLDZWLUGGZWNWPWOUHGZWJWOUIGZHFWOUJDUMZGZGZJDZKLDZWRWNWPWTKFUNMNZXFWOO
+      ZXFWNWPWTIMNZWTBWOUKGZXBGGBWOULGZXBGGJDJDKLDZXHOZXHWNWPWTPMNZWOXMOZXMWNWP
+      WTSMNZWTXJBUOGZGXKXQGJDJDKLDZXOOZXOWNWOCEZWHWPXSQWNWIXTWHWIWMUPZAUQTZWHWI
+      WMVEBWOURUSWNXPXRXOWNXPISMNZYCUTZWNSIMNYDVASIVBVCVDVFVGWNWTISMWNWIWTIQYAA
+      VHTZVIVJVKRWNXNWOXMWNXNIPMNZYFUTZWNPIMNYGVLPIVMVCVDVFVGWNWTIPMYEVIVJVKRWN
+      XIXLXHWNWIXIUTYAAVPTVKRWNXGXFWOWNWIXGYAAVNTVORWNXEWQKKLWNWTIXDWLJYEWNWJWJ
+      XCWKWNXCAXBGZWKWNXAAXBWNWIXAAQYAAVQTVRWNXTWIAWOMNZYHWKQYBYAWNWIYIYAAWETHA
+      WOVSVTRWNWJWAWBWCWNKWAWCRWNWMWSWRQWHWIWMWDWLWFTWG $.
+  $}
+
+  ${
+    $( Simultaneous substitution ~ df-frewn in an existential quantification
+       substitutes in the body with the lifted substitution, which keeps the
+       index zero and shifts the other terms with ~ df-tbsh .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnex $p |- ( ( S e. ( NN0 ^m NN0 ) /\ A e. NN0 /\ ( ( FRewn ` A ) `
+        ( ( BVar ` 0 ) Consn ( TBSh o. S ) ) ) e. NN0 ) -> ( ( FRewn ` ( E.n `
+        A ) ) ` S ) = ( E.n ` ( ( FRewn ` A ) ` ( ( BVar ` 0 ) Consn ( TBSh o.
+        S ) ) ) ) ) $=
+      ( cn0 co wcel cc0 cfv cfrewn c9 cnpair c1 caddc clt wbr cif c6 wceq eqtrd
+      c4 syl cmap cbvar ctbsh ccom cconsn w3a cexn cctag ccarg cfzo cres cdc c8
+      ccfst ccsnd ctrewn simp2 fcexnn0 simp1 frewnlemval syl2anc wn 4re ltnsymi
+      4lt9 9re a1i fcextag breq1d mtbird iffalsed 6lt9 6re fcextagnlt fcextaglt
+      iftrued fcexarg fveq2d fcexlt nn0frecsres syl3anc fveq12d oveq12d fcexval
+      ax-mp eqidd simp3 eqtr4d ) BCCUADEZACEZFUBGUCBUDUEDZAHGZGZCEZUFZBAUGGZHGG
+      ZIWMJDZKLDZWMUGGZWOWQWPUHGZWKWPUIGZHFWPUJDUKZGZGZJDZKLDZWSWOWQXAKFULMNZXG
+      WPOZXGWOWQXAUMMNZXABWPUNGZXCGGBWPUOGZXCGGJDJDKLDZXIOZXIWOWQXAPMNZWPXNOZXN
+      WOWQXASMNZXAXKBUPGZGXLXRGJDJDKLDZXPOZXPWOWPCEZWIWQXTQWOWJYAWIWJWNUQZAURTZ
+      WIWJWNUSBWPUTVAWOXQXSXPWOXQISMNZYDVBZWOSIMNYEVESIVCVFVDWEVGWOXAISMWOWJXAI
+      QYBAVHTZVIVJVKRWOXOWPXNWOXOIPMNZYGVBZWOPIMNYHVLPIVMVFVDWEVGWOXAIPMYFVIVJV
+      KRWOXJXMXIWOWJXJVBYBAVNTVKRWOXHXGWPWOWJXHYBAVOTVPRWOXFWRKKLWOXAIXEWMJYFWO
+      WKWKXDWLWOXDAXCGZWLWOXBAXCWOWJXBAQYBAVQTVRWOYAWJAWPMNZYIWLQYCYBWOWJYJYBAV
+      STHAWPVTWARWOWKWFWBWCWOKWFWCRWOWNWTWSQWIWJWNWGWMWDTWH $.
+  $}
+
+  ${
+    $( The lifted substitution used by ~ df-frewn under a quantifier keeps
+       the bound variable of index zero.  Simultaneous substitution corresponds
+       to rewriting, Rew, in the Foundation library for Lean.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    frewnlift0 $p |- ( S e. V -> ( ( ( BVar ` 0 ) Consn ( TBSh o. S ) ) ` 0
+        ) = ( BVar ` 0 ) ) $=
+      ( wcel cc0 cbvar cfv cvv ctbsh ccom cconsn co wceq fvex a1i cn0 wfn nn0ex
+      tbshfn fnex syl2anc mp2an id coexg consn0 ) ABCZDEFZGCZHAIZGCZDUFUHJKFUFL
+      UGUEDEMNUEHGCZUEUIUJUEHOPOGCUJRQOGHSUANUEUBHAGBUCTUFUHGGUDT $.
+  $}
+
+  ${
+    $( The lifted substitution used by ~ df-frewn under a quantifier sends
+       the index ` K + 1 ` to the term ` ( S `` K ) ` with its bound variables
+       shifted by ~ df-tbsh .  Simultaneous substitution corresponds to
+       rewriting, Rew, in the Foundation library for Lean.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    frewnliftp1 $p |- ( ( S Fn NN0 /\ K e. NN0 ) -> ( ( ( BVar ` 0 ) Consn
+        ( TBSh o. S ) ) ` ( K + 1 ) ) = ( TBSh ` ( S ` K ) ) ) $=
+      ( cn0 wfn wcel wa c1 caddc co cc0 cbvar cfv ctbsh ccom cvv wceq a1i nn0ex
+      fnex syl2anc cconsn tbshfn mp2an simpl coexg simpr consnp1 syl3anc fvco2
+      fvex eqtrd ) ACDZBCEZFZBGHIJKLZMANZUAILZBUPLZBALMLZUNUOOEZUPOEZUMUQURPUTU
+      NJKUJQUNMOEZAOEZVAVBUNMCDCOEZVBUBRCOMSUCQUNULVDVCULUMUDZVDUNRQCOASTMAOOUE
+      TULUMUFZUOUPBOOUGUHUNULUMURUSPVEVFCMABUITUK $.
+  $}
+
+  ${
+    $( A nonzero index below ` N + 1 ` minus one is below ` N ` .  Lemma for
+       the lifted substitution.  Simultaneous substitution corresponds to
+       rewriting, Rew, in the Foundation library for Lean.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    frewnlemfzo $p |- ( ( N e. NN0 /\ K e. ( 0 ..^ ( N + 1 ) ) /\ K =/= 0 )
+        -> ( K - 1 ) e. ( 0 ..^ N ) ) $=
+      ( cn0 wcel cc0 c1 caddc co cfzo wne w3a cz clt wbr cn simp2 syl cr nn0red
+      cmin elfzonn0 simp3 elnnne0 sylanbrc nnm1nn0 simp1 nn0zd elfzolt2 1re a1i
+      wb ltsubadd syl3anc mpbird elfzo0z syl3anbrc ) BCDZAEBFGHZIHDZAEJZKZAFTHZ
+      CDZBLDVBBMNZVBEBIHDVAAODZVCVAACDZUTVEVAUSVFUQUSUTPZAURUAQZUQUSUTUBAUCUDAU
+      EQVABUQUSUTUFZUGVAVDAURMNZVAUSVJVGAEURUHQVAARDFRDZBRDVDVJUKVAAVHSVKVAUIUJ
+      VABVISAFBULUMUNVBBUOUP $.
+  $}
+
+  ${
+    $d k S $.
+    $d k M $.
+    $( The lifted substitution used by ~ df-frewn under a quantifier maps
+       the substitution of semiterms with ` M ` bound variables to a
+       substitution of semiterms with ` M + 1 ` bound variables.  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnliftf $p |- ( S : NN0 --> ( STerm ` M ) -> ( ( BVar ` 0 ) Consn (
+        TBSh o. S ) ) : NN0 --> ( STerm ` ( M + 1 ) ) ) $=
+      ( vk cn0 csterm cfv cc0 wceq cbvar c1 co ctbsh cvv wcel a1i nn0ex syl2anc
+      wa ffvelcdmd syl wf cmin ccom cif caddc cconsn cmpt fvex wfn tbshfn mp2an
+      cv fnex id fex consnval clt wbr 0nn0 stermdm nn0p1gt0 peano2nn0 stermbvar
+      coexg wb mpbird adantr wn simpll wne simplr simpr neqned elnnne0 sylanbrc
+      cn nnm1nn0 fvco3 stermoptbshcl eqeltrd ifclda fmpt3d ) DBEFZAUAZCDCULZGHZ
+      GIFZWEJUBKZLAUCZFZUDZBJUEKZEFZWGWIUFKZWDWGMNZWIMNZWNCDWKUGHWOWDGIUHOWDLMN
+      ZAMNZWPWQWDLDUIDMNZWQUJPDMLUMUKOWDWDWSWRWDUNZWSWDPODWCMAUOQLAMMVDQWGWICMM
+      UPQWDWEDNZRZWFWGWJWMXBWGWMNZWFWDXCXAWDXCGWLUQURZWDBDNZXDWDGAFZWCNXEWDDWCG
+      AWTGDNZWDUSOZSXFBUTTZBVATWDWLDNZXGXCXDVEWDXEXJXIBVBTXHGWLVCQVFVGVGXBWFVHZ
+      RZWJWHAFZLFZWMXLWDWHDNZWJXNHWDXAXKVIZXLWEVPNZXOXLXAWEGVJXQWDXAXKVKXLWEGXB
+      XKVLVMWEVNVOWEVQTZDWCWHLAVRQXLXMWCNXNWMNXLDWCWHAXPXRSXMBVSTVTWAWB $.
+  $}
+
+  ${
+    $( The lifted substitution of ~ frewnliftf as a member of a set of
+       functions.  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnliftel $p |- ( S e. ( ( STerm ` M ) ^m NN0 ) -> ( ( BVar ` 0 )
+        Consn ( TBSh o. S ) ) e. ( ( STerm ` ( M + 1 ) ) ^m NN0 ) ) $=
+      ( csterm cfv cn0 cmap co wcel c1 caddc cc0 cbvar ctbsh ccom cconsn elmapi
+      wf id syl cvv frewnliftf wb fvex nn0ex elmapg mp2an sylibr ) ABCDZEFGHZEB
+      IJGZCDZKLDMANOGZQZULUKEFGHZUIEUHAQZUMUIUIUOUIRAUHEPSABUASUKTHETHUNUMUBUJC
+      UCUDUKEULTTUEUFUG $.
+  $}
+
+  ${
+    $( The lifted substitution of a substitution of semiterms is a function
+       from indices to codes, as required by ~ df-frewn .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnliftcl $p |- ( S : NN0 --> ( STerm ` M ) -> ( ( BVar ` 0 ) Consn (
+        TBSh o. S ) ) e. ( NN0 ^m NN0 ) ) $=
+      ( cn0 csterm cfv wf cc0 cbvar ctbsh ccom cconsn co cmap wcel c1 caddc wss
+      id frewnliftf nn0ex syl stermss a1i fss syl2anc elmap sylibr ) CBDEAFZCCG
+      HEIAJKLZFZUICCMLNUHCBOPLZDEZUIFZULCQZUJUHUHUMUHRABSUAUNUHUKUBUCCULCUIUDUE
+      CCUITTUFUG $.
+  $}
+
+  ${
+    $( A substitution of semiterms is a function from indices to codes.
+       Lemma for the closure of semiformulas under ~ df-frewn .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnlemmap $p |- ( S e. ( ( STerm ` M ) ^m NN0 ) -> S e. ( NN0 ^m NN0
+        ) ) $=
+      ( csterm cfv cn0 cmap co cvv wcel wss nn0ex stermss mapss mp2an sseli ) B
+      CDZEFGZEEFGZAEHIPEJQRJKBLPEEHMNO $.
+  $}
+
+  ${
+    $d a b c d t y z $.
+    $d a b c d t y z A $.
+    $d a b c d t y z N $.
+    $d a b c d t y z S $.
+    $d a b c d t y z M $.
+    $( Simultaneous substitution ~ df-trewn of semiterms with ` M ` bound
+       variables in a semiterm gives a semiterm with ` M ` bound variables.
+       Proved by structural induction with ~ stermind .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewncl $p |- ( ( A e. ( STerm ` N ) /\ S : NN0 --> ( STerm ` M ) ) ->
+        ( ( TRewn ` S ) ` A ) e. ( STerm ` M ) ) $=
+      ( vt cfv wcel cn0 wa czeron conen syl cvv wceq syl2anc jca fveq2d eleq12d
+      id eqidd va vb csterm wf ctrewn cv crab clt cbvar wi wral cfvar cpln cmun
+      wbr co cin w3a wss simpl stermdm simpr adantr tcbvarcl nn0ex a1i ffvelcdm
+      fex trewnbvar eqeltrd elrab sylibr ralrimiva tcfvarcl trewnfvar stermfvar
+      cc0 0nn0 tczeronn0 trewnzero stermzero tconenn0 trewnone stermone elinel1
+      ex simpld tcplncl trewnpln syl3anc stermplncl tcmuncl trewnmun stermmuncl
+      sylib simprd ralrimivva 3jca stermind sseldd ) ADUCFZGZHCUCFZBUDZIZAHGZAB
+      UEFZFZXCGZXEAEUFZXGFZXCGZEHUGZGXFXIIXEXAXMAXEDHGZUAUFZDUHUOZXOUIFZXMGZUJZ
+      UAHUKZXOULFZXMGZUAHUKZIZJXMGZKXMGZIZXOUBUFZUMUPZXMGZXOYHUNUPZXMGZIZUBXMXA
+      UQZUKUAYNUKZURZIXAXMUSXEXNYPXEXBXNXBXDUTZADVALXEYDYGYOXEXTYCXEXSUAHXEXOHG
+      ZIZXPXRYSXPIZXQHGZXQXGFZXCGZIXRYTUUAUUCYTYRUUAYSYRXPXEYRVBZVCZXOVDLYTUUBX
+      OBFZXCYTBMGZYRUUBUUFNYSUUGXPXEUUGYRXEXDHMGZUUGXBXDVBZUUHXEVEVFHXCMBVHOZVC
+      ZVCUUEXOBMVIOYTXDYRUUFXCGYSXDXPXEXDYRUUIVCVCUUEHXCXOBVGOVJPXLUUCEXQHXJXQN
+      ZXKUUBXCXCUULXJXQXGUULSQUULXCTRVKVLWFVMXEYBUAHYSYAHGZYAXGFZXCGZIYBYSUUMUU
+      OYSYRUUMUUDXOVNLYSUUNYAXCYSUUGYRUUNYANUUKUUDXOBMVOOYSCHGZYRYAXCGXEUUPYRXE
+      VQBFZXCGZUUPXEXDVQHGZUURUUIUUSXEVRVFHXCVQBVGOUUQCVALZVCUUDXOCVPOVJPXLUUOE
+      YAHXJYANZXKUUNXCXCUVAXJYAXGUVASQUVAXCTRVKVLVMPXEYEYFXEJHGZJXGFZXCGZIYEXEU
+      VBUVDUVBXEVSVFXEUVCJXCXEUUGUVCJNUUJBMVTLXEUUPJXCGUUTCWALVJPXLUVDEJHXJJNZX
+      KUVCXCXCUVEXJJXGUVESQUVEXCTRVKVLXEKHGZKXGFZXCGZIYFXEUVFUVHUVFXEWBVFXEUVGK
+      XCXEUUGUVGKNUUJBMWCLXEUUPKXCGUUTCWDLVJPXLUVHEKHXJKNZXKUVGXCXCUVIXJKXGUVIS
+      QUVIXCTRVKVLPXEYMUAUBYNYNXEXOYNGZYHYNGZIZIZYJYLUVMYIHGZYIXGFZXCGZIYJUVMUV
+      NUVPUVMYRYHHGZUVNUVMYRXOXGFZXCGZUVMXOXMGZYRUVSIUVMUVJUVTUVMUVJUVKXEUVLVBZ
+      WGXOXMXAWELXLUVSEXOHXJXONZXKUVRXCXCUWBXJXOXGUWBSQUWBXCTRVKWOZWGZUVMUVQYHX
+      GFZXCGZUVMYHXMGZUVQUWFIUVMUVKUWGUVMUVJUVKUWAWPYHXMXAWELXLUWFEYHHXJYHNZXKU
+      WEXCXCUWHXJYHXGUWHSQUWHXCTRVKWOZWGZXOYHWHOUVMUVOUVRUWEUMUPZXCUVMUUGYRUVQU
+      VOUWKNXEUUGUVLUUJVCZUWDUWJXOYHBMWIWJUVMUVSUWFUWKXCGUVMYRUVSUWCWPZUVMUVQUW
+      FUWIWPZUVRUWECWKOVJPXLUVPEYIHXJYINZXKUVOXCXCUWOXJYIXGUWOSQUWOXCTRVKVLUVMY
+      KHGZYKXGFZXCGZIYLUVMUWPUWRUVMYRUVQUWPUWDUWJXOYHWLOUVMUWQUVRUWEUNUPZXCUVMU
+      UGYRUVQUWQUWSNUWLUWDUWJXOYHBMWMWJUVMUVSUWFUWSXCGUWMUWNUVRUWECWNOVJPXLUWRE
+      YKHXJYKNZXKUWQXCXCUWTXJYKXGUWTSQUWTXCTRVKVLPWQWRPXMDUAUBWSLYQWTXLXIEAHXJA
+      NZXKXHXCXCUXAXJAXGUXASQUXAXCTRVKWOWP $.
+  $}
+
+  ${
+    $d a b n p x y z w v k u j $.
+    $d a b n p x y z w v k u j A $.
+    $d a b n p x y z w v k u j N $.
+    $d a b n p x y z w v k u j S $.
+    $d a b n p x y z w v k u j M $.
+    $( Simultaneous substitution ~ df-frewn of semiterms with ` M ` bound
+       variables in a semiformula gives a semiformula with ` M ` bound
+       variables.  Proved by structural induction with ~ sformind .
+       Simultaneous substitution corresponds to rewriting, Rew, in the
+       Foundation library for Lean.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewncl $p |- ( ( A e. ( SForm ` N ) /\ S : NN0 --> ( STerm ` M ) ) ->
+        ( ( FRewn ` A ) ` S ) e. ( SForm ` M ) ) $=
+      ( vw vz vu vk cfv wcel cn0 wa wral wceq syl adantr eqidd eleq12d cbvralvw
+      fveq2d vy vx vp vn va vb csform csterm wf cv cfrewn cmap co cop ceqn cnen
+      copab cltn cnltn ctopn0 cbotn0 cann corn wi caddc caln ctrewn frewnlemmap
+      c1 cexn simpr simpld stermelnn0 simprd jca elmapi trewncl syl2anc frewneq
+      syl3anc wb sformeq eqeltrd ralrimiva fceqnn0 fveq12d ralbidv id raleqbidv
+      mpbird oveq12d opelopabga frewnne sformne fcnenn0 frewnlt sformlt fcltnn0
+      ralbii bitri bitrdi frewnnlt sformnlt fcnltnn0 frewntop sformtop fctopnn0
+      ralrimivva a1i frewnbot sformbot fcbotnn0 sformss sseli mpbid sylib rspcv
+      mpd frewnan sforman fcannn0 frewnor sformor fcornn0 ex cbvar ctbsh cconsn
+      cc0 frewnliftel frewnal sformaln fcalnn0 frewnex sformexn fcexnn0 opeq12d
+      ccom peano2nn0 cvv sformind simpl sfnegdm 0nn0 ffvelcdm fvex nn0ex elmapg
+      stermdm ) ADUGIZJZKCUHIZBUIZLZEUJZAUKIZIZCUGIZJZEUULKULUMZMZBUUPIZUURJZUU
+      NUUQFUJZUGIZJZEUVDUHIZKULUMZMZFKMZUVAUUNDAUNZGUJZUAUJZUKIZIZHUJZUGIZJZGUV
+      PUHIZKULUMZMZHKMZUBUAUQZJZUVJUUNDUCUJZUNZUWCJZUCUUJMZUWDUUNUDUJZUWEUNZUWC
+      JZUCUWIUGIZMZUDKMZUWHUUNUWIUEUJZUFUJZUOUMZUNUWCJZUWIUWOUWPUPUMZUNUWCJZLZU
+      WIUWOUWPURUMZUNUWCJZUWIUWOUWPUSUMZUNUWCJZLZLZUFUWIUHIZMUEUXHMZUDKMZUWIUTU
+      NUWCJZUWIVAUNUWCJZLZUDKMZLZUWIUWOUNUWCJZUWIUWPUNUWCJZLZUWIUWOUWPVBUMZUNUW
+      CJZUWIUWOUWPVCUMZUNUWCJZLZVDZUFUWLMUEUWLMZUDKMZUWIVIVEUMZUWOUNUWCJZUWIUWO
+      VFIZUNUWCJZUWIUWOVJIZUNUWCJZLZVDZUEUYGUGIZMZUDKMZLZLUWNUUNUXOUYRUUNUXJUXN
+      UUNUXIUDKUUNUWIKJZLZUXGUEUFUXHUXHUYTUWOUXHJZUWPUXHJZLZLZUXAUXFVUDUWRUWTVU
+      DUWRUUOUWQUKIZIZUVEJZEUVHMZFKMZVUDVUHFKVUDUVDKJZLZVUGEUVHVUKUUOUVHJZLZVUF
+      UWOUUOVGIZIZUWPVUNIZUOUMZUVEVUMUUOKKULUMJZUWOKJZUWPKJZLZVUOKJZVUPKJZLZVUF
+      VUQNVUMVULVURVUKVULVKZUUOUVDVHZOZVUMVUSVUTVUKVUSVULVUDVUSVUJVUDVUAVUSVUDV
+      UAVUBUYTVUCVKZVLZUWOUWIVMOZPPVUKVUTVULVUDVUTVUJVUDVUBVUTVUDVUAVUBVVHVNZUW
+      PUWIVMOZPPVOZVUMVVBVVCVUMVUOUVGJZVVBVUMVUAKUVGUUOUIZVVNVUKVUAVULVUDVUAVUJ
+      VVIPPVUMVULVVOVVEUUOUVGKVPOZUWOUUOUVDUWIVQVRZVUOUVDVMOZVUMVUPUVGJZVVCVUMV
+      UBVVOVVSVUKVUBVULVUDVUBVUJVVKPPVVPUWPUUOUVDUWIVQVRZVUPUVDVMOZVOZUWOUWPUUO
+      VSVTVUMVUQUVEJZVVNVVSLZVUMVVNVVSVVQVVTVOZVUMVUJVVBVVCVWCVWDWAVUKVUJVULVUD
+      VUJVKPZVVRVWAVUOVUPUVDWBVTWJWCWDWDVUDUYSUWQKJZLUWRVUIWAVUDUYSVWGUYTUYSVUC
+      UUNUYSVKZPZVUDVUSVUTVWGVVJVVLUWOUWPWEVRVOUWBVUIUBUAUWIUWQKKUBUJZUWINZUVMU
+      WQNZLZUWBUVLVUEIZUVQJZGUVTMZHKMZVUIVWMUWAVWPHKVWMUVRVWOGUVTVWMUVOVWNUVQUV
+      QVWMUVLUVLUVNVUEVWMUVMUWQUKVWKVWLVKTVWMUVLQWFVWMUVQQRWGWGVWQVWNUVEJZGUVHM
+      ZFKMVUIVWPVWSHFKUVPUVDNZVWOVWRGUVTUVHVWTUVSUVGKKULVWTUVPUVDUHVWTWHZTVWTKQ
+      WKZVWTVWNVWNUVQUVEVWTVWNQVWTUVPUVDUGVXATZRWISVWSVUHFKVWRVUGGEUVHUVLUUONZV
+      WNVUFUVEUVEVXDUVLUUOVUEVXDWHZTVXDUVEQZRSWSWTXAWLOWJVUDUWTUUOUWSUKIZIZUVEJ
+      ZEUVHMZFKMZVUDVXJFKVUKVXIEUVHVUMVXHVUOVUPUPUMZUVEVUMVURVVAVVDVXHVXLNVVGVV
+      MVWBUWOUWPUUOWMVTVUMVXLUVEJZVWDVWEVUMVUJVVBVVCVXMVWDWAVWFVVRVWAVUOVUPUVDW
+      NVTWJWCWDWDVUDUYSUWSKJZLUWTVXKWAVUDUYSVXNVWIVUDVUSVUTVXNVVJVVLUWOUWPWOVRV
+      OUWBVXKUBUAUWIUWSKKVWKUVMUWSNZLZUWBUVLVXGIZUVQJZGUVTMZHKMZVXKVXPUWAVXSHKV
+      XPUVRVXRGUVTVXPUVOVXQUVQUVQVXPUVLUVLUVNVXGVXPUVMUWSUKVWKVXOVKTVXPUVLQWFVX
+      PUVQQRWGWGVXTVXQUVEJZGUVHMZFKMVXKVXSVYBHFKVWTVXRVYAGUVTUVHVXBVWTVXQVXQUVQ
+      UVEVWTVXQQVXCRWISVYBVXJFKVYAVXIGEUVHVXDVXQVXHUVEUVEVXDUVLUUOVXGVXETVXFRSW
+      SWTXAWLOWJVOVUDUXCUXEVUDUXCUUOUXBUKIZIZUVEJZEUVHMZFKMZVUDVYFFKVUKVYEEUVHV
+      UMVYDVUOVUPURUMZUVEVUMVURVVAVVDVYDVYHNVVGVVMVWBUWOUWPUUOWPVTVUMVYHUVEJZVW
+      DVWEVUMVUJVVBVVCVYIVWDWAVWFVVRVWAVUOVUPUVDWQVTWJWCWDWDVUDUYSUXBKJZLUXCVYG
+      WAVUDUYSVYJVWIVUDVUSVUTVYJVVJVVLUWOUWPWRVRVOUWBVYGUBUAUWIUXBKKVWKUVMUXBNZ
+      LZUWBUVLVYCIZUVQJZGUVTMZHKMZVYGVYLUWAVYOHKVYLUVRVYNGUVTVYLUVOVYMUVQUVQVYL
+      UVLUVLUVNVYCVYLUVMUXBUKVWKVYKVKTVYLUVLQWFVYLUVQQRWGWGVYPVYMUVEJZGUVHMZFKM
+      VYGVYOVYRHFKVWTVYNVYQGUVTUVHVXBVWTVYMVYMUVQUVEVWTVYMQVXCRWISVYRVYFFKVYQVY
+      EGEUVHVXDVYMVYDUVEUVEVXDUVLUUOVYCVXETVXFRSWSWTXAWLOWJVUDUXEUUOUXDUKIZIZUV
+      EJZEUVHMZFKMZVUDWUBFKVUKWUAEUVHVUMVYTVUOVUPUSUMZUVEVUMVURVVAVVDVYTWUDNVVG
+      VVMVWBUWOUWPUUOXBVTVUMWUDUVEJZVWDVWEVUMVUJVVBVVCWUEVWDWAVWFVVRVWAVUOVUPUV
+      DXCVTWJWCWDWDVUDUYSUXDKJZLUXEWUCWAVUDUYSWUFVWIVUDVUSVUTWUFVVJVVLUWOUWPXDV
+      RVOUWBWUCUBUAUWIUXDKKVWKUVMUXDNZLZUWBUVLVYSIZUVQJZGUVTMZHKMZWUCWUHUWAWUKH
+      KWUHUVRWUJGUVTWUHUVOWUIUVQUVQWUHUVLUVLUVNVYSWUHUVMUXDUKVWKWUGVKTWUHUVLQWF
+      WUHUVQQRWGWGWULWUIUVEJZGUVHMZFKMWUCWUKWUNHFKVWTWUJWUMGUVTUVHVXBVWTWUIWUIU
+      VQUVEVWTWUIQVXCRWISWUNWUBFKWUMWUAGEUVHVXDWUIVYTUVEUVEVXDUVLUUOVYSVXETVXFR
+      SWSWTXAWLOWJVOVOXHWDUUNUXMUDKUYTUXKUXLUYTUXKUUOUTUKIZIZUVEJZEUVHMZFKMZUYT
+      WURFKUYTVUJLZWUQEUVHWUTVULLZWUPUTUVEWVAVURWUPUTNWVAVULVURWUTVULVKVVFOZUUO
+      XEOWVAVUJUTUVEJWUTVUJVULUYTVUJVKPZUVDXFOWCWDWDUYTUYSUTKJZLUXKWUSWAUYTUYSW
+      VDVWHWVDUYTXGXIVOUWBWUSUBUAUWIUTKKVWKUVMUTNZLZUWBUVLWUOIZUVQJZGUVTMZHKMZW
+      USWVFUWAWVIHKWVFUVRWVHGUVTWVFUVOWVGUVQUVQWVFUVLUVLUVNWUOWVFUVMUTUKVWKWVEV
+      KTWVFUVLQWFWVFUVQQRWGWGWVJWVGUVEJZGUVHMZFKMWUSWVIWVLHFKVWTWVHWVKGUVTUVHVX
+      BVWTWVGWVGUVQUVEVWTWVGQVXCRWISWVLWURFKWVKWUQGEUVHVXDWVGWUPUVEUVEVXDUVLUUO
+      WUOVXETVXFRSWSWTXAWLOWJUYTUXLUUOVAUKIZIZUVEJZEUVHMZFKMZUYTWVPFKWUTWVOEUVH
+      WVAWVNVAUVEWVAVURWVNVANWVBUUOXJOWVAVUJVAUVEJWVCUVDXKOWCWDWDUYTUYSVAKJZLUX
+      LWVQWAUYTUYSWVRVWHWVRUYTXLXIVOUWBWVQUBUAUWIVAKKVWKUVMVANZLZUWBUVLWVMIZUVQ
+      JZGUVTMZHKMZWVQWVTUWAWWCHKWVTUVRWWBGUVTWVTUVOWWAUVQUVQWVTUVLUVLUVNWVMWVTU
+      VMVAUKVWKWVSVKTWVTUVLQWFWVTUVQQRWGWGWWDWWAUVEJZGUVHMZFKMWVQWWCWWFHFKVWTWW
+      BWWEGUVTUVHVXBVWTWWAWWAUVQUVEVWTWWAQVXCRWISWWFWVPFKWWEWVOGEUVHVXDWWAWVNUV
+      EUVEVXDUVLUUOWVMVXETVXFRSWSWTXAWLOWJVOWDVOUUNUYFUYQUUNUYEUDKUYTUYDUEUFUWL
+      UWLUYTUWOUWLJZUWPUWLJZLZLZUXRUYCWWJUXRLZUXTUYBWWKUXTUUOUXSUKIZIZUVEJZEUVH
+      MZFKMZWWKWWOFKWWKVUJLZWWNEUVHWWQVULLZWWMUUOUWOUKIZIZUUOUWPUKIZIZVBUMZUVEW
+      WRVURVVAWWTKJZWXBKJZLZWWMWXCNWWRVULVURWWQVULVKZVVFOZWWRVUSVUTWWQVUSVULWWK
+      VUSVUJWWJVUSUXRWWJWWGVUSWWJWWGWWHUYTWWIVKZVLUWLKUWOUWIXMZXNOPZPPWWQVUTVUL
+      WWKVUTVUJWWJVUTUXRWWJWWHVUTWWJWWGWWHWXIVNUWLKUWPWXJXNOPZPPVOZWWRWXDWXEWWR
+      WWTUVEJZWXDWWRUVLWWSIZUVEJZGUVHMZWXNWWRWXOUVQJZGUVTMZHKMZWXQWWRWXNEUVHMZF
+      KMZWXTWWQWYBVULWWKWYBVUJWWKUXPWYBWWKUXPUXQWWJUXRVKZVLWWKUYSVUSLUXPWYBWAWW
+      KUYSVUSWWJUYSUXRUYTUYSWWIVWHPPZWXKVOUWBWYBUBUAUWIUWOKKVWKUVMUWONZLZUWBWXT
+      WYBWYFUWAWXSHKWYFUVRWXRGUVTWYFUVOWXOUVQUVQWYFUVLUVLUVNWWSWYFUVMUWOUKVWKWY
+      EVKTWYFUVLQWFWYFUVQQRWGWGWXTWXQFKMWYBWXSWXQHFKVWTWXRWXPGUVTUVHVXBVWTWXOWX
+      OUVQUVEVWTWXOQVXCRWIZSWXQWYAFKWXPWXNGEUVHVXDWXOWWTUVEUVEVXDUVLUUOWWSVXETV
+      XFRZSWSWTZXAWLOXOPPWYBWWTUVQJZEUVTMZHKMWXTWYAWYKFHKUVDUVPNZWXNWYJEUVHUVTW
+      YLUVGUVSKKULWYLUVDUVPUHWYLWHZTWYLKQWKZWYLWWTWWTUVEUVQWYLWWTQWYLUVDUVPUGWY
+      MTZRWISWYKWXSHKWYJWXREGUVTUUOUVLNZWWTWXOUVQUVQWYPUUOUVLWWSWYPWHZTWYPUVQQZ
+      RSWSWTZXPWWRVUJWXTWXQVDWWQVUJVULWWKVUJVKPZWXSWXQHUVDKWYGXQOXRWWRVULWXQWXN
+      VDWXGWXPWXNGUUOUVHWYHXQOXRZUVEKWWTUVDXMZXNOZWWRWXBUVEJZWXEWWRUVLWXAIZUVEJ
+      ZGUVHMZXUDWWRXUEUVQJZGUVTMZHKMZXUGWWRXUDEUVHMZFKMZXUJWWQXULVULWWKXULVUJWW
+      KUXQXULWWKUXPUXQWYCVNWWKUYSVUTLUXQXULWAWWKUYSVUTWYDWXLVOUWBXULUBUAUWIUWPK
+      KVWKUVMUWPNZLZUWBXUJXULXUNUWAXUIHKXUNUVRXUHGUVTXUNUVOXUEUVQUVQXUNUVLUVLUV
+      NWXAXUNUVMUWPUKVWKXUMVKTXUNUVLQWFXUNUVQQRWGWGXUJXUGFKMXULXUIXUGHFKVWTXUHX
+      UFGUVTUVHVXBVWTXUEXUEUVQUVEVWTXUEQVXCRWIZSXUGXUKFKXUFXUDGEUVHVXDXUEWXBUVE
+      UVEVXDUVLUUOWXAVXETVXFRZSWSWTXAWLOXOPPXULWXBUVQJZEUVTMZHKMXUJXUKXURFHKWYL
+      XUDXUQEUVHUVTWYNWYLWXBWXBUVEUVQWYLWXBQWYORWISXURXUIHKXUQXUHEGUVTWYPWXBXUE
+      UVQUVQWYPUUOUVLWXAWYQTWYRRSWSWTXPWWRVUJXUJXUGVDWYTXUIXUGHUVDKXUOXQOXRWWRV
+      ULXUGXUDVDWXGXUFXUDGUUOUVHXUPXQOXRZUVEKWXBXUBXNOZVOZUWOUWPUUOXSVTWWRWXCUV
+      EJZWXNXUDLZWWRWXNXUDXUAXUSVOZWWRVUJWXDWXEXVBXVCWAWYTXUCXUTWWTWXBUVDXTVTWJ
+      WCWDWDWWKUYSUXSKJZLUXTWWPWAWWKUYSXVEWYDWWKVUSVUTXVEWXKWXLUWOUWPYAVRVOUWBW
+      WPUBUAUWIUXSKKVWKUVMUXSNZLZUWBUVLWWLIZUVQJZGUVTMZHKMZWWPXVGUWAXVJHKXVGUVR
+      XVIGUVTXVGUVOXVHUVQUVQXVGUVLUVLUVNWWLXVGUVMUXSUKVWKXVFVKTXVGUVLQWFXVGUVQQ
+      RWGWGXVKXVHUVEJZGUVHMZFKMWWPXVJXVMHFKVWTXVIXVLGUVTUVHVXBVWTXVHXVHUVQUVEVW
+      TXVHQVXCRWISXVMWWOFKXVLWWNGEUVHVXDXVHWWMUVEUVEVXDUVLUUOWWLVXETVXFRSWSWTXA
+      WLOWJWWKUYBUUOUYAUKIZIZUVEJZEUVHMZFKMZWWKXVQFKWWQXVPEUVHWWRXVOWWTWXBVCUMZ
+      UVEWWRVURVVAWXFXVOXVSNWXHWXMXVAUWOUWPUUOYBVTWWRXVSUVEJZXVCXVDWWRVUJWXDWXE
+      XVTXVCWAWYTXUCXUTWWTWXBUVDYCVTWJWCWDWDWWKUYSUYAKJZLUYBXVRWAWWKUYSXWAWYDWW
+      KVUSVUTXWAWXKWXLUWOUWPYDVRVOUWBXVRUBUAUWIUYAKKVWKUVMUYANZLZUWBUVLXVNIZUVQ
+      JZGUVTMZHKMZXVRXWCUWAXWFHKXWCUVRXWEGUVTXWCUVOXWDUVQUVQXWCUVLUVLUVNXVNXWCU
+      VMUYAUKVWKXWBVKTXWCUVLQWFXWCUVQQRWGWGXWGXWDUVEJZGUVHMZFKMXVRXWFXWIHFKVWTX
+      WEXWHGUVTUVHVXBVWTXWDXWDUVQUVEVWTXWDQVXCRWISXWIXVQFKXWHXVPGEUVHVXDXWDXVOU
+      VEUVEVXDUVLUUOXVNVXETVXFRSWSWTXAWLOWJVOYEXHWDUUNUYPUDKUYTUYNUEUYOUYTUWOUY
+      OJZLZUYHUYMXWKUYHLZUYJUYLXWLUYJUUOUYIUKIZIZUVEJZEUVHMZFKMZXWLXWPFKXWLVUJL
+      ZXWOEUVHXWRVULLZXWNYIYFIYGUUOYRYHUMZWWSIZVFIZUVEXWSVURVUSXXAKJZXWNXXBNXWS
+      VULVURXWRVULVKZVVFOZXWRVUSVULXWLVUSVUJXWKVUSUYHXWKXWJVUSUYTXWJVKUYOKUWOUY
+      GXMXNOPZPPZXWSXXAUVDVIVEUMZUGIZJZXXCXWSWXOXXIJZGXXHUHIZKULUMZMZXXJXWSWXTX
+      XNXWSWYBWXTXWRWYBVULXWLWYBVUJXWLUYHWYBXWKUYHVKXWLUYGKJZVUSLUYHWYBWAXWLXXO
+      VUSXWKXXOUYHXWKUYSXXOUYTUYSXWJVWHPZUWIYSOPXXFVOUWBWYBUBUAUYGUWOKKVWJUYGNZ
+      WYELZUWBWXTWYBXXRUWAWXSHKXXRUVRWXRGUVTXXRUVOWXOUVQUVQXXRUVLUVLUVNWWSXXRUV
+      MUWOUKXXQWYEVKTXXRUVLQWFXXRUVQQRWGWGWYIXAWLOXOPPWYSXPXWSXXHKJZWXTXXNVDXWS
+      VUJXXSXWRVUJVULXWLVUJVKPZUVDYSOWXSXXNHXXHKUVPXXHNZWXRXXKGUVTXXMXYAUVSXXLK
+      KULXYAUVPXXHUHXYAWHZTXYAKQWKXYAWXOWXOUVQXXIXYAWXOQXYAUVPXXHUGXYBTRWIXQOXR
+      XWSXWTXXMJZXXNXXJVDXWSVULXYCXXDUUOUVDYJOXXKXXJGXWTXXMUVLXWTNZWXOXXAXXIXXI
+      XYDUVLXWTWWSXYDWHTXYDXXIQRXQOXRZXXIKXXAXXHXMXNOZUWOUUOYKVTXWSXXBUVEJZXXJX
+      YEXWSVUJXXCXYGXXJWAXXTXYFXXAUVDYLVRWJWCWDWDXWLUYSUYIKJZLUYJXWQWAXWLUYSXYH
+      XWKUYSUYHXXPPZXWLVUSXYHXXFUWOYMOVOUWBXWQUBUAUWIUYIKKVWKUVMUYINZLZUWBUVLXW
+      MIZUVQJZGUVTMZHKMZXWQXYKUWAXYNHKXYKUVRXYMGUVTXYKUVOXYLUVQUVQXYKUVLUVLUVNX
+      WMXYKUVMUYIUKVWKXYJVKTXYKUVLQWFXYKUVQQRWGWGXYOXYLUVEJZGUVHMZFKMXWQXYNXYQH
+      FKVWTXYMXYPGUVTUVHVXBVWTXYLXYLUVQUVEVWTXYLQVXCRWISXYQXWPFKXYPXWOGEUVHVXDX
+      YLXWNUVEUVEVXDUVLUUOXWMVXETVXFRSWSWTXAWLOWJXWLUYLUUOUYKUKIZIZUVEJZEUVHMZF
+      KMZXWLYUAFKXWRXYTEUVHXWSXYSXXAVJIZUVEXWSVURVUSXXCXYSYUCNXXEXXGXYFUWOUUOYN
+      VTXWSYUCUVEJZXXJXYEXWSVUJXXCYUDXXJWAXXTXYFXXAUVDYOVRWJWCWDWDXWLUYSUYKKJZL
+      UYLYUBWAXWLUYSYUEXYIXWLVUSYUEXXFUWOYPOVOUWBYUBUBUAUWIUYKKKVWKUVMUYKNZLZUW
+      BUVLXYRIZUVQJZGUVTMZHKMZYUBYUGUWAYUJHKYUGUVRYUIGUVTYUGUVOYUHUVQUVQYUGUVLU
+      VLUVNXYRYUGUVMUYKUKVWKYUFVKTYUGUVLQWFYUGUVQQRWGWGYUKYUHUVEJZGUVHMZFKMYUBY
+      UJYUMHFKVWTYUIYULGUVTUVHVXBVWTYUHYUHUVQUVEVWTYUHQVXCRWISYUMYUAFKYULXYTGEU
+      VHVXDYUHXYSUVEUVEVXDUVLUUOXYRVXETVXFRSWSWTXAWLOWJVOYEWDWDVOVOUWCUDUCUEUFU
+      UAOUUNDKJZUWNUWHVDUUNUUKYUNUUKUUMUUBZADUUCOZUWMUWHUDDKUWIDNZUWKUWGUCUWLUU
+      JYUQUWIDUGYUQWHZTYUQUWJUWFUWCUWCYUQUWIDUWEUWEYURYUQUWEQYQYUQUWCQRWIXQOXRU
+      UNUUKUWHUWDVDYUOUWGUWDUCAUUJUWEANZUWFUVKUWCUWCYUSDDUWEAYUSDQYUSWHYQYUSUWC
+      QRXQOXRUUNYUNAKJZLUWDUVJWAUUNYUNYUTYUPUUNUUKYUTYUOUUJKADXMXNOVOUWBUVJUBUA
+      DAKKVWJDNZUVMANZLZUWBUVLUUPIZUVQJZGUVTMZHKMZUVJYVCUWAYVFHKYVCUVRYVEGUVTYV
+      CUVOYVDUVQUVQYVCUVLUVLUVNUUPYVCUVMAUKYVAYVBVKTYVCUVLQWFYVCUVQQRWGWGYVGYVD
+      UVEJZGUVHMZFKMUVJYVFYVIHFKVWTYVEYVHGUVTUVHVXBVWTYVDYVDUVQUVEVWTYVDQVXCRWI
+      SYVIUVIFKYVHUVFGEUVHVXDYVDUUQUVEUVEVXDUVLUUOUUPVXETVXFRSWSWTXAWLOXOUUNCKJ
+      ZUVJUVAVDUUNYIBIZUULJZYVJUUNUUMYIKJZYVLUUKUUMVKZYVMUUNUUDXIKUULYIBUUEVRYV
+      KCUUIOUVIUVAFCKUVDCNZUVFUUSEUVHUUTYVOUVGUULKKULYVOUVDCUHYVOWHZTYVOKQWKYVO
+      UUQUUQUVEUURYVOUUQQYVOUVDCUGYVPTRWIXQOXRUUNBUUTJZUVAUVCVDUUNYVQUUMYVNUUNU
+      ULYTJZKYTJZYVQUUMWAYVRUUNCUHUUFXIYVSUUNUUGXIUULKBYTYTUUHVRWJUUSUVCEBUUTUU
+      OBNZUUQUVBUURUURYVTUUOBUUPYVTWHTYVTUURQRXQOXR $.
+  $}
+
+  ${
+    $d a b c d t y z $.
+    $d a b c d t y z A $.
+    $d a b c d t y z N $.
+    $d a b c d t y z S $.
+    $d a b c d t y z R $.
+    $d a b c d t y z V $.
+    $d a b c d t y z W $.
+    $( Simultaneous substitution ~ df-trewn in a semiterm with ` N ` bound
+       variables only depends on the terms substituted for the indices below `
+       N ` .  Proved by structural induction with ~ stermind .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnres $p |- ( ( A e. ( STerm ` N ) /\ ( S e. V /\ R e. W ) /\ ( S |`
+        ( 0 ..^ N ) ) = ( R |` ( 0 ..^ N ) ) ) -> ( ( TRewn ` S ) ` A ) = ( (
+        TRewn ` R ) ` A ) ) $=
+      ( vt cfv wcel wa wceq cn0 czeron conen syl adantr jca id fveq2d eqeq12d
+      va vb csterm cc0 cfzo co cres w3a ctrewn cv crab clt wbr cbvar wral cfvar
+      wi cpln cmun cin wss simp1 stermdm simpr tcbvarcl simp2 trewnbvar syl2anc
+      simpld cz nn0zd elfzo0z syl3anbrc fvres simp3 fveq1d eqtr3d simprd eqtr4d
+      eqtrd elrab sylibr ex ralrimiva tcfvarcl trewnfvar tczeronn0 a1i tconenn0
+      trewnzero trewnone elinel1 sylib tcplncl trewnpln syl3anc oveq12d tcmuncl
+      trewnmun ralrimivva 3jca stermind sseldd ) ADUCHZIZCEIZBFIZJZCUDDUEUFZUGZ
+      BXIUGZKZUHZALIZACUIHZHZABUIHZHZKZXMAGUJZXOHZXTXQHZKZGLUKZIXNXSJXMXDYDAXMD
+      LIZUAUJZDULUMZYFUNHZYDIZUQZUALUOZYFUPHZYDIZUALUOZJZMYDIZNYDIZJZYFUBUJZURU
+      FZYDIZYFYSUSUFZYDIZJZUBYDXDUTZUOUAUUEUOZUHZJXDYDVAXMYEUUGXMXEYEXEXHXLVBZA
+      DVCOZXMYOYRUUFXMYKYNXMYJUALXMYFLIZJZYGYIUUKYGJZYHLIZYHXOHZYHXQHZKZJYIUULU
+      UMUUPUULUUJUUMUUKUUJYGXMUUJVDZPZYFVEOUULUUNYFBHZUUOUULUUNYFCHZUUSUULXFUUJ
+      UUNUUTKUUKXFYGXMXFUUJXMXFXGXEXHXLVFZVIZPZPUURYFCEVGVHUULUUTYFXKHZUUSUULYF
+      XJHZUUTUVDUULYFXIIZUVEUUTKUULUUJDVJIYGUVFUURUULDUUKYEYGXMYEUUJUUIPPVKUUKY
+      GVDYFDVLVMZYFXICVNOUULYFXJXKUUKXLYGXMXLUUJXEXHXLVOPPVPVQUULUVFUVDUUSKUVGY
+      FXIBVNOVTVTUULXGUUJUUOUUSKUUKXGYGXMXGUUJXMXFXGUVAVRZPZPUURYFBFVGVHVSQYCUU
+      PGYHLXTYHKZYAUUNYBUUOUVJXTYHXOUVJRZSUVJXTYHXQUVKSTWAWBWCWDXMYMUALUUKYLLIZ
+      YLXOHZYLXQHZKZJYMUUKUVLUVOUUKUUJUVLUUQYFWEOUUKUVMYLUVNUUKXFUUJUVMYLKUVCUU
+      QYFCEWFVHUUKXGUUJUVNYLKUVIUUQYFBFWFVHVSQYCUVOGYLLXTYLKZYAUVMYBUVNUVPXTYLX
+      OUVPRZSUVPXTYLXQUVQSTWAWBWDQXMYPYQXMMLIZMXOHZMXQHZKZJYPXMUVRUWAUVRXMWGWHX
+      MUVSMUVTXMXFUVSMKUVBCEWJOXMXGUVTMKUVHBFWJOVSQYCUWAGMLXTMKZYAUVSYBUVTUWBXT
+      MXOUWBRZSUWBXTMXQUWCSTWAWBXMNLIZNXOHZNXQHZKZJYQXMUWDUWGUWDXMWIWHXMUWENUWF
+      XMXFUWENKUVBCEWKOXMXGUWFNKUVHBFWKOVSQYCUWGGNLXTNKZYAUWEYBUWFUWHXTNXOUWHRZ
+      SUWHXTNXQUWISTWAWBQXMUUDUAUBUUEUUEXMYFUUEIZYSUUEIZJZJZUUAUUCUWMYTLIZYTXOH
+      ZYTXQHZKZJUUAUWMUWNUWQUWMUUJYSLIZUWNUWMUUJYFXOHZYFXQHZKZUWMYFYDIZUUJUXAJU
+      WMUWJUXBUWMUWJUWKXMUWLVDZVIYFYDXDWLOYCUXAGYFLXTYFKZYAUWSYBUWTUXDXTYFXOUXD
+      RZSUXDXTYFXQUXESTWAWMZVIZUWMUWRYSXOHZYSXQHZKZUWMYSYDIZUWRUXJJUWMUWKUXKUWM
+      UWJUWKUXCVRYSYDXDWLOYCUXJGYSLXTYSKZYAUXHYBUXIUXLXTYSXOUXLRZSUXLXTYSXQUXMS
+      TWAWMZVIZYFYSWNVHUWMUWOUWTUXIURUFZUWPUWMUWOUWSUXHURUFZUXPUWMXFUUJUWRUWOUX
+      QKXMXFUWLUVBPZUXGUXOYFYSCEWOWPUWMUWSUWTUXHUXIURUWMUUJUXAUXFVRZUWMUWRUXJUX
+      NVRZWQVTUWMXGUUJUWRUWPUXPKXMXGUWLUVHPZUXGUXOYFYSBFWOWPVSQYCUWQGYTLXTYTKZY
+      AUWOYBUWPUYBXTYTXOUYBRZSUYBXTYTXQUYCSTWAWBUWMUUBLIZUUBXOHZUUBXQHZKZJUUCUW
+      MUYDUYGUWMUUJUWRUYDUXGUXOYFYSWRVHUWMUYEUWTUXIUSUFZUYFUWMUYEUWSUXHUSUFZUYH
+      UWMXFUUJUWRUYEUYIKUXRUXGUXOYFYSCEWSWPUWMUWSUWTUXHUXIUSUXSUXTWQVTUWMXGUUJU
+      WRUYFUYHKUYAUXGUXOYFYSBFWSWPVSQYCUYGGUUBLXTUUBKZYAUYEYBUYFUYJXTUUBXOUYJRZ
+      SUYJXTUUBXQUYKSTWAWBQWTXAQYDDUAUBXBOUUHXCYCXSGALXTAKZYAXPYBXRUYLXTAXOUYLR
+      ZSUYLXTAXQUYMSTWAWMVR $.
+  $}
+
+  ${
+    $d k N $.
+    $d k S $.
+    $d k R $.
+    $( If two substitutions agree below ` N ` , their lifts used by ~
+       df-frewn under a quantifier agree below ` N + 1 ` .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnliftres $p |- ( ( N e. NN0 /\ ( S Fn NN0 /\ R Fn NN0 ) /\ ( S |` (
+        0 ..^ N ) ) = ( R |` ( 0 ..^ N ) ) ) -> ( ( ( BVar ` 0 ) Consn ( TBSh
+        o. S ) ) |` ( 0 ..^ ( N + 1 ) ) ) = ( ( ( BVar ` 0 ) Consn ( TBSh o. R
+        ) ) |` ( 0 ..^ ( N + 1 ) ) ) ) $=
+      ( vk cn0 wcel wfn wa cc0 co cres wceq cfv ctbsh cmpt cvv a1i eqtrd adantr
+      syl2anc cfzo w3a cbvar ccom cconsn c1 caddc cv cmin cif fvex tbshfn nn0ex
+      fnex mp2an simp2 simpld coexg consnval reseq1d 0nn0 fzossnn0 ax-mp resmpt
+      wss wne simp1 simpr neqned frewnlemfzo syl3anc elfzonn0 fvco2 fvres simp3
+      wn syl fveq1d eqtr3d fveq2d simprd eqtr4d ifeq2da mpteq2dva ) CEFZBEGZAEG
+      ZHZBICUAJZKZAWIKZLZUBZIUCMZNBUDZUEJZICUFUGJZUAJZKZDWRDUHZILZWNWTUFUIJZNAU
+      DZMZUJZOZWNXCUEJZWRKZWMWSDWRXAWNXBWOMZUJZOZXFWMWSDEXJOZWRKZXKWMWPXLWRWMWN
+      PFZWOPFZWPXLLXNWMIUCUKQZWMNPFZBPFZXOXQWMNEGEPFZXQULUMEPNUNUOQZWMWFXSXRWMW
+      FWGWEWHWLUPZUQZXSWMUMQZEPBUNTNBPPURTWNWODPPUSTUTXMXKLZWMWREVEZYDIEFYEVAIW
+      QVBVCZDEWRXJVDVCQRWMDWRXJXEWMWTWRFZHZXAXIXDWNYHXAVPZHZXIXBAMZNMZXDYJXIXBB
+      MZNMZYLYJWFXBEFZXIYNLYHWFYIWMWFYGYBSSYJXBWIFZYOYJWEYGWTIVFYPYHWEYIWMWEYGW
+      EWHWLVGSSYHYGYIWMYGVHSYJWTIYHYIVHVIWTCVJVKZXBCVLVQZENBXBVMTYJYMYKNYJYMXBW
+      KMZYKYJXBWJMZYMYSYJYPYTYMLYQXBWIBVNVQYJXBWJWKYHWLYIWMWLYGWEWHWLVOSSVRVSYJ
+      YPYSYKLYQXBWIAVNVQRVTRYJWGYOXDYLLYHWGYIWMWGYGWMWFWGYAWAZSSYRENAXBVMTWBWCW
+      DRWMXHDEXEOZWRKZXFWMXGUUBWRWMXNXCPFZXGUUBLXPWMXQAPFZUUDXTWMWGXSUUEUUAYCEP
+      AUNTNAPPURTWNXCDPPUSTUTUUCXFLZWMYEUUFYFDEWRXEVDVCQRWB $.
+  $}
+
+  ${
+    $d a b n p x y z w v k u j q r $.
+    $d a b n p x y z w v k u j q r A $.
+    $d a b n p x y z w v k u j q r N $.
+    $d a b n p x y z w v k u j q r S $.
+    $d a b n p x y z w v k u j q r R $.
+    $d a b n p x y z w v k u j q r M $.
+    $( Simultaneous substitution ~ df-frewn of semiterms in a semiformula
+       with ` N ` bound variables only depends on the terms substituted for the
+       indices below ` N ` .  Proved by structural induction with ~ sformind ,
+       using ~ frewnliftres under quantifiers.  Simultaneous substitution
+       corresponds to rewriting, Rew, in the Foundation library for Lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnres $p |- ( ( A e. ( SForm ` N ) /\ ( S : NN0 --> ( STerm ` M ) /\
+        R : NN0 --> ( STerm ` M ) ) /\ ( S |` ( 0 ..^ N ) ) = ( R |` ( 0 ..^ N
+        ) ) ) -> ( ( FRewn ` A ) ` S ) = ( ( FRewn ` A ) ` R ) ) $=
+      ( vw vz vu vj cfv wcel cn0 wa wceq wi wral adantr syl eqidd eqeq12d vv vx
+      vy vk vp vn va vb csform csterm wf cc0 cfzo co cres w3a cfrewn simp3 cmap
+      cv cop copab ceqn cnen cltn cnltn ctopn0 cbotn0 cann corn caddc caln cexn
+      c1 ctrewn frewnlemmap simpld stermelnn0 simprd jca elmapi trewncl syl2anc
+      simpr frewneq syl3anc trewnres oveq12d eqtrd eqtr4d ex ralrimiva wb simpl
+      fceqnn0 reseq12d fveq2d fveq12d imbi12d ralbidv id biidd raleqbidv ralbii
+      cbvralvw bitri bitrdi opelopabga mpbird frewnne fcnenn0 frewnnlt frewntop
+      frewnlt ralrimivva a1i frewnbot sformss sseli frewncl frewnan mpbid sylib
+      rspcv mpd frewnor ctbsh ccom frewnliftf frewnal wfn peano2nn0 frewnliftel
+      cconsn ffn frewnex opeq12d eleq12d cvv elmapg fcnltnn0 cbvar frewnliftres
+      fcltnn0 fctopnn0 fcannn0 fcornn0 fcalnn0 fcexnn0 simp1 sfnegdm simp2 0nn0
+      fcbotnn0 sformind ffvelcdm stermdm fvex nn0ex ) AEUIJZKZLDUJJZCUKZLUVBBUK
+      ZMZCULEUMUNZUOZBUVFUOZNZUPZUVICAUQJZJZBUVKJZNZUVAUVEUVIURUVJUVGUAUTZUVFUO
+      ZNZUVLUVOUVKJZNZOZUAUVBLUSUNZPZUVIUVNOZUVJFUTZUVFUOZUVPNZUWDUVKJZUVRNZOZU
+      AUWAPZFUWAPZUWBUVJUWIUAGUTZUJJZLUSUNZPZFUWNPZGLPZUWKUVJEAVAZHUTZULUBUTZUM
+      UNZUOZIUTZUXAUOZNZUWSUCUTZUQJZJZUXCUXGJZNZOZIUDUTZUJJZLUSUNZPZHUXNPZUDLPZ
+      UBUCVBZKZUWQUVJEUEUTZVAZUXRKZUEUUTPZUXSUVJUFUTZUXTVAZUXRKZUEUYDUIJZPZUFLP
+      ZUYCUVJUYDUGUTZUHUTZVCUNZVAUXRKZUYDUYJUYKVDUNZVAUXRKZMZUYDUYJUYKVEUNZVAUX
+      RKZUYDUYJUYKVFUNZVAUXRKZMZMZUHUYDUJJZPUGVUCPZUFLPZUYDVGVAUXRKZUYDVHVAUXRK
+      ZMZUFLPZMZUYDUYJVAUXRKZUYDUYKVAUXRKZMZUYDUYJUYKVIUNZVAUXRKZUYDUYJUYKVJUNZ
+      VAUXRKZMZOZUHUYGPUGUYGPZUFLPZUYDVNVKUNZUYJVAUXRKZUYDUYJVLJZVAUXRKZUYDUYJV
+      MJZVAUXRKZMZOZUGVVBUIJZPZUFLPZMZMUYIUVJVUJVVMUVJVUEVUIUVJVUDUFLUVJUYDLKZM
+      ZVUBUGUHVUCVUCVVOUYJVUCKZUYKVUCKZMZMZUYPVUAVVSUYMUYOVVSUYMUWDULUYDUMUNZUO
+      ZUVOVVTUOZNZUWDUYLUQJZJZUVOVWDJZNZOZUAUWNPZFUWNPZGLPZVVSVWJGLVVSUWLLKZMZV
+      WIFUWNVWMUWDUWNKZMZVWHUAUWNVWOUVOUWNKZMZVWCVWGVWQVWCMZVWEUYJUVOVOJZJZUYKV
+      WSJZVCUNZVWFVWRVWEUYJUWDVOJZJZUYKVXCJZVCUNZVXBVWRUWDLLUSUNZKZUYJLKZUYKLKZ
+      MZVXDLKZVXELKZMZVWEVXFNVWRVWNVXHVWQVWNVWCVWOVWNVWPVWMVWNWDQQZUWDUWLVPZRZV
+      WRVXIVXJVWQVXIVWCVWOVXIVWPVWMVXIVWNVVSVXIVWLVVSVVPVXIVVSVVPVVQVVOVVRWDZVQ
+      ZUYJUYDVRRZQQQQVWQVXJVWCVWOVXJVWPVWMVXJVWNVVSVXJVWLVVSVVQVXJVVSVVPVVQVXRV
+      SZUYKUYDVRRZQQQQVTZVWRVXLVXMVWRVXDUWMKZVXLVWRVVPLUWMUWDUKZVYDVWQVVPVWCVWO
+      VVPVWPVWMVVPVWNVVSVVPVWLVXSQQQQZVWRVWNVYEVXOUWDUWMLWAZRZUYJUWDUWLUYDWBWCV
+      XDUWLVRRVWRVXEUWMKZVXMVWRVVQVYEVYIVWQVVQVWCVWOVVQVWPVWMVVQVWNVVSVVQVWLVYA
+      QQQQZVYHUYKUWDUWLUYDWBWCVXEUWLVRRVTZUYJUYKUWDWEWFVWRVXDVWTVXEVXAVCVWRVVPV
+      WNVWPMZVWCVXDVWTNVYFVWRVWNVWPVXOVWQVWPVWCVWOVWPWDQZVTZVWQVWCWDZUYJUVOUWDU
+      YDUWNUWNWGWFZVWRVVQVYLVWCVXEVXANVYJVYNVYOUYKUVOUWDUYDUWNUWNWGWFZWHWIVWRUV
+      OVXGKZVXKVWTLKZVXALKZMZVWFVXBNVWRVWPVYRVYMUVOUWLVPZRZVYCVWRVYSVYTVWRVWTUW
+      MKZVYSVWRVVPLUWMUVOUKZWUDVYFVWRVWPWUEVYMUVOUWMLWAZRZUYJUVOUWLUYDWBWCVWTUW
+      LVRRVWRVXAUWMKZVYTVWRVVQWUEWUHVYJWUGUYKUVOUWLUYDWBWCVXAUWLVRRVTZUYJUYKUVO
+      WEWFWJWKWLWLWLVVSVVNUYLLKZMUYMVWKWMVVSVVNWUJVVOVVNVVRUVJVVNWDZQZVVSVXIVXJ
+      WUJVXTVYBUYJUYKWOWCVTUXQVWKUBUCUYDUYLLLUWTUYDNZUXFUYLNZMZUXQUWSVVTUOZUXCV
+      VTUOZNZUWSVWDJZUXCVWDJZNZOZIUXNPZHUXNPZUDLPZVWKWUOUXPWVDUDLWUOUXOWVCHUXNW
+      UOUXKWVBIUXNWUOUXEWURUXJWVAWUOUXBWUPUXDWUQWUOUWSUWSUXAVVTWUOUWSSZWUOULULU
+      WTUYDUMWUOULSWUMWUNWNWHZWPWUOUXCUXCUXAVVTWUOUXCSZWVGWPTWUOUXHWUSUXIWUTWUO
+      UWSUWSUXGVWDWUOUXFUYLUQWUMWUNWDWQZWVFWRWUOUXCUXCUXGVWDWVIWVHWRTWSWTWTWTWV
+      EWVBIUWNPZHUWNPZGLPVWKWVDWVKUDGLUXLUWLNZWVCWVJHUXNUWNWVLUXMUWMLLUSWVLUXLU
+      WLUJWVLXAWQWVLLSWHZWVLWVBWVBIUXNUWNWVMWVLWVBXBXCXCXEWVKVWJGLWVKVWAWUQNZVW
+      EWUTNZOZIUWNPZFUWNPVWJWVJWVQHFUWNUWSUWDNZWVBWVPIUWNWVRWURWVNWVAWVOWVRWUPV
+      WAWUQWUQWVRUWSUWDVVTVVTWVRXAZWVRVVTSWPWVRWUQSTZWVRWUSVWEWUTWUTWVRUWSUWDVW
+      DWVSWQWVRWUTSTWSWTXEWVQVWIFUWNWVPVWHIUAUWNUXCUVONZWVNVWCWVOVWGWWAVWAVWAWU
+      QVWBWWAVWASWWAUXCUVOVVTVVTWWAXAZWWAVVTSWPTZWWAVWEVWEWUTVWFWWAVWESWWAUXCUV
+      OVWDWWBWQTWSXEXDXFXDXFXGXHRXIVVSUYOVWCUWDUYNUQJZJZUVOWWDJZNZOZUAUWNPZFUWN
+      PZGLPZVVSWWJGLVWMWWIFUWNVWOWWHUAUWNVWQVWCWWGVWRWWEVWTVXAVDUNZWWFVWRWWEVXD
+      VXEVDUNZWWLVWRVXHVXKVXNWWEWWMNVXQVYCVYKUYJUYKUWDXJWFVWRVXDVWTVXEVXAVDVYPV
+      YQWHWIVWRVYRVXKWUAWWFWWLNWUCVYCWUIUYJUYKUVOXJWFWJWKWLWLWLVVSVVNUYNLKZMUYO
+      WWKWMVVSVVNWWNWULVVSVXIVXJWWNVXTVYBUYJUYKXKWCVTUXQWWKUBUCUYDUYNLLWUMUXFUY
+      NNZMZUXQWURUWSWWDJZUXCWWDJZNZOZIUXNPZHUXNPZUDLPZWWKWWPUXPWXBUDLWWPUXOWXAH
+      UXNWWPUXKWWTIUXNWWPUXEWURUXJWWSWWPUXBWUPUXDWUQWWPUWSUWSUXAVVTWWPUWSSZWWPU
+      LULUWTUYDUMWWPULSWUMWWOWNWHZWPWWPUXCUXCUXAVVTWWPUXCSZWXEWPTWWPUXHWWQUXIWW
+      RWWPUWSUWSUXGWWDWWPUXFUYNUQWUMWWOWDWQZWXDWRWWPUXCUXCUXGWWDWXGWXFWRTWSWTWT
+      WTWXCWWTIUWNPZHUWNPZGLPWWKWXBWXIUDGLWVLWXAWXHHUXNUWNWVMWVLWWTWWTIUXNUWNWV
+      MWVLWWTXBXCXCXEWXIWWJGLWXIWVNWWEWWRNZOZIUWNPZFUWNPWWJWXHWXLHFUWNWVRWWTWXK
+      IUWNWVRWURWVNWWSWXJWVTWVRWWQWWEWWRWWRWVRUWSUWDWWDWVSWQWVRWWRSTWSWTXEWXLWW
+      IFUWNWXKWWHIUAUWNWWAWVNVWCWXJWWGWWCWWAWWEWWEWWRWWFWWAWWESWWAUXCUVOWWDWWBW
+      QTWSXEXDXFXDXFXGXHRXIVTVVSUYRUYTVVSUYRVWCUWDUYQUQJZJZUVOWXMJZNZOZUAUWNPZF
+      UWNPZGLPZVVSWXSGLVWMWXRFUWNVWOWXQUAUWNVWQVWCWXPVWRWXNVWTVXAVEUNZWXOVWRWXN
+      VXDVXEVEUNZWYAVWRVXHVXKVXNWXNWYBNVXQVYCVYKUYJUYKUWDXNWFVWRVXDVWTVXEVXAVEV
+      YPVYQWHWIVWRVYRVXKWUAWXOWYANWUCVYCWUIUYJUYKUVOXNWFWJWKWLWLWLVVSVVNUYQLKZM
+      UYRWXTWMVVSVVNWYCWULVVSVXIVXJWYCVXTVYBUYJUYKUUDWCVTUXQWXTUBUCUYDUYQLLWUMU
+      XFUYQNZMZUXQWURUWSWXMJZUXCWXMJZNZOZIUXNPZHUXNPZUDLPZWXTWYEUXPWYKUDLWYEUXO
+      WYJHUXNWYEUXKWYIIUXNWYEUXEWURUXJWYHWYEUXBWUPUXDWUQWYEUWSUWSUXAVVTWYEUWSSZ
+      WYEULULUWTUYDUMWYEULSWUMWYDWNWHZWPWYEUXCUXCUXAVVTWYEUXCSZWYNWPTWYEUXHWYFU
+      XIWYGWYEUWSUWSUXGWXMWYEUXFUYQUQWUMWYDWDWQZWYMWRWYEUXCUXCUXGWXMWYPWYOWRTWS
+      WTWTWTWYLWYIIUWNPZHUWNPZGLPWXTWYKWYRUDGLWVLWYJWYQHUXNUWNWVMWVLWYIWYIIUXNU
+      WNWVMWVLWYIXBXCXCXEWYRWXSGLWYRWVNWXNWYGNZOZIUWNPZFUWNPWXSWYQXUAHFUWNWVRWY
+      IWYTIUWNWVRWURWVNWYHWYSWVTWVRWYFWXNWYGWYGWVRUWSUWDWXMWVSWQWVRWYGSTWSWTXEX
+      UAWXRFUWNWYTWXQIUAUWNWWAWVNVWCWYSWXPWWCWWAWXNWXNWYGWXOWWAWXNSWWAUXCUVOWXM
+      WWBWQTWSXEXDXFXDXFXGXHRXIVVSUYTVWCUWDUYSUQJZJZUVOXUBJZNZOZUAUWNPZFUWNPZGL
+      PZVVSXUHGLVWMXUGFUWNVWOXUFUAUWNVWQVWCXUEVWRXUCVWTVXAVFUNZXUDVWRXUCVXDVXEV
+      FUNZXUJVWRVXHVXKVXNXUCXUKNVXQVYCVYKUYJUYKUWDXLWFVWRVXDVWTVXEVXAVFVYPVYQWH
+      WIVWRVYRVXKWUAXUDXUJNWUCVYCWUIUYJUYKUVOXLWFWJWKWLWLWLVVSVVNUYSLKZMUYTXUIW
+      MVVSVVNXULWULVVSVXIVXJXULVXTVYBUYJUYKUUAWCVTUXQXUIUBUCUYDUYSLLWUMUXFUYSNZ
+      MZUXQWURUWSXUBJZUXCXUBJZNZOZIUXNPZHUXNPZUDLPZXUIXUNUXPXUTUDLXUNUXOXUSHUXN
+      XUNUXKXURIUXNXUNUXEWURUXJXUQXUNUXBWUPUXDWUQXUNUWSUWSUXAVVTXUNUWSSZXUNULUL
+      UWTUYDUMXUNULSWUMXUMWNWHZWPXUNUXCUXCUXAVVTXUNUXCSZXVCWPTXUNUXHXUOUXIXUPXU
+      NUWSUWSUXGXUBXUNUXFUYSUQWUMXUMWDWQZXVBWRXUNUXCUXCUXGXUBXVEXVDWRTWSWTWTWTX
+      VAXURIUWNPZHUWNPZGLPXUIXUTXVGUDGLWVLXUSXVFHUXNUWNWVMWVLXURXURIUXNUWNWVMWV
+      LXURXBXCXCXEXVGXUHGLXVGWVNXUCXUPNZOZIUWNPZFUWNPXUHXVFXVJHFUWNWVRXURXVIIUW
+      NWVRWURWVNXUQXVHWVTWVRXUOXUCXUPXUPWVRUWSUWDXUBWVSWQWVRXUPSTWSWTXEXVJXUGFU
+      WNXVIXUFIUAUWNWWAWVNVWCXVHXUEWWCWWAXUCXUCXUPXUDWWAXUCSWWAUXCUVOXUBWWBWQTW
+      SXEXDXFXDXFXGXHRXIVTVTXOWLUVJVUHUFLVVOVUFVUGVVOVUFVWCUWDVGUQJZJZUVOXVKJZN
+      ZOZUAUWNPZFUWNPZGLPZVVOXVQGLVVOVWLMZXVPFUWNXVSVWNMZXVOUAUWNXVTVWPMZVWCXVN
+      XWAVWCMZXVLVGXVMXWBVXHXVLVGNXWBVWNVXHXWAVWNVWCXVTVWNVWPXVSVWNWDQQVXPRZUWD
+      XMRXWBVYRXVMVGNXWBVWPVYRXWAVWPVWCXVTVWPWDQWUBRZUVOXMRWJWKWLWLWLVVOVVNVGLK
+      ZMVUFXVRWMVVOVVNXWEWUKXWEVVOUUEXPVTUXQXVRUBUCUYDVGLLWUMUXFVGNZMZUXQWURUWS
+      XVKJZUXCXVKJZNZOZIUXNPZHUXNPZUDLPZXVRXWGUXPXWMUDLXWGUXOXWLHUXNXWGUXKXWKIU
+      XNXWGUXEWURUXJXWJXWGUXBWUPUXDWUQXWGUWSUWSUXAVVTXWGUWSSZXWGULULUWTUYDUMXWG
+      ULSWUMXWFWNWHZWPXWGUXCUXCUXAVVTXWGUXCSZXWPWPTXWGUXHXWHUXIXWIXWGUWSUWSUXGX
+      VKXWGUXFVGUQWUMXWFWDWQZXWOWRXWGUXCUXCUXGXVKXWRXWQWRTWSWTWTWTXWNXWKIUWNPZH
+      UWNPZGLPXVRXWMXWTUDGLWVLXWLXWSHUXNUWNWVMWVLXWKXWKIUXNUWNWVMWVLXWKXBXCXCXE
+      XWTXVQGLXWTWVNXVLXWINZOZIUWNPZFUWNPXVQXWSXXCHFUWNWVRXWKXXBIUWNWVRWURWVNXW
+      JXXAWVTWVRXWHXVLXWIXWIWVRUWSUWDXVKWVSWQWVRXWISTWSWTXEXXCXVPFUWNXXBXVOIUAU
+      WNWWAWVNVWCXXAXVNWWCWWAXVLXVLXWIXVMWWAXVLSWWAUXCUVOXVKWWBWQTWSXEXDXFXDXFX
+      GXHRXIVVOVUGVWCUWDVHUQJZJZUVOXXDJZNZOZUAUWNPZFUWNPZGLPZVVOXXJGLXVSXXIFUWN
+      XVTXXHUAUWNXWAVWCXXGXWBXXEVHXXFXWBVXHXXEVHNXWCUWDXQRXWBVYRXXFVHNXWDUVOXQR
+      WJWKWLWLWLVVOVVNVHLKZMVUGXXKWMVVOVVNXXLWUKXXLVVOUUNXPVTUXQXXKUBUCUYDVHLLW
+      UMUXFVHNZMZUXQWURUWSXXDJZUXCXXDJZNZOZIUXNPZHUXNPZUDLPZXXKXXNUXPXXTUDLXXNU
+      XOXXSHUXNXXNUXKXXRIUXNXXNUXEWURUXJXXQXXNUXBWUPUXDWUQXXNUWSUWSUXAVVTXXNUWS
+      SZXXNULULUWTUYDUMXXNULSWUMXXMWNWHZWPXXNUXCUXCUXAVVTXXNUXCSZXYCWPTXXNUXHXX
+      OUXIXXPXXNUWSUWSUXGXXDXXNUXFVHUQWUMXXMWDWQZXYBWRXXNUXCUXCUXGXXDXYEXYDWRTW
+      SWTWTWTXYAXXRIUWNPZHUWNPZGLPXXKXXTXYGUDGLWVLXXSXYFHUXNUWNWVMWVLXXRXXRIUXN
+      UWNWVMWVLXXRXBXCXCXEXYGXXJGLXYGWVNXXEXXPNZOZIUWNPZFUWNPXXJXYFXYJHFUWNWVRX
+      XRXYIIUWNWVRWURWVNXXQXYHWVTWVRXXOXXEXXPXXPWVRUWSUWDXXDWVSWQWVRXXPSTWSWTXE
+      XYJXXIFUWNXYIXXHIUAUWNWWAWVNVWCXYHXXGWWCWWAXXEXXEXXPXXFWWAXXESWWAUXCUVOXX
+      DWWBWQTWSXEXDXFXDXFXGXHRXIVTWLVTUVJVVAVVLUVJVUTUFLVVOVUSUGUHUYGUYGVVOUYJU
+      YGKZUYKUYGKZMZMZVUMVURXYNVUMMZVUOVUQXYOVUOVWCUWDVUNUQJZJZUVOXYPJZNZOZUAUW
+      NPZFUWNPZGLPZXYOYUBGLXYOVWLMZYUAFUWNYUDVWNMZXYTUAUWNYUEVWPMZVWCXYSYUFVWCM
+      ZXYQUVOUYJUQJZJZUVOUYKUQJZJZVIUNZXYRYUGXYQUWDYUHJZUWDYUJJZVIUNZYULYUGVXHV
+      XKYUMLKZYUNLKZMZXYQYUONYUGVWNVXHYUFVWNVWCYUEVWNVWPYUDVWNWDQQZVXPRZYUGVXIV
+      XJYUFVXIVWCYUEVXIVWPYUDVXIVWNXYOVXIVWLXYNVXIVUMXYNXYKVXIXYNXYKXYLVVOXYMWD
+      ZVQZUYGLUYJUYDXRZXSRQZQQQQYUFVXJVWCYUEVXJVWPYUDVXJVWNXYOVXJVWLXYNVXJVUMXY
+      NXYLVXJXYNXYKXYLYVAVSZUYGLUYKYVCXSRQZQQQQVTZYUGYUPYUQYUGYUMUWLUIJZKZYUPYU
+      GXYKVYEYVIYUFXYKVWCYUEXYKVWPYUDXYKVWNXYOXYKVWLXYNXYKVUMYVBQQQQQZYUGVWNVYE
+      YUSVYGRZUYJUWDUWLUYDXTWCYVHLYUMUWLXRZXSRYUGYUNYVHKZYUQYUGXYLVYEYVMYUFXYLV
+      WCYUEXYLVWPYUDXYLVWNXYOXYLVWLXYNXYLVUMYVEQQQQQZYVKUYKUWDUWLUYDXTWCYVHLYUN
+      YVLXSRVTZUYJUYKUWDYAWFYUGYUMYUIYUNYUKVIYUGVWCYUMYUINZYUFVWCWDZYUGWVNYUMUX
+      CYUHJZNZOZIUWNPZVWCYVPOZYUGWURUWSYUHJZYVRNZOZIUWNPZHUWNPZYWAYUGYWEIUXNPZH
+      UXNPZUDLPZYWGYUGYWBUAUWNPZFUWNPZGLPZYWJYUFYWMVWCYUEYWMVWPYUDYWMVWNXYOYWMV
+      WLXYOVUKYWMXYOVUKVULXYNVUMWDZVQXYOVVNVXIMVUKYWMWMXYOVVNVXIXYNVVNVUMVVOVVN
+      XYMWUKQQZYVDVTUXQYWMUBUCUYDUYJLLWUMUXFUYJNZMZUXQYWJYWMYWQUXPYWIUDLYWQUXOY
+      WHHUXNYWQUXKYWEIUXNYWQUXEWURUXJYWDYWQUXBWUPUXDWUQYWQUWSUWSUXAVVTYWQUWSSZY
+      WQULULUWTUYDUMYWQULSWUMYWPWNWHZWPYWQUXCUXCUXAVVTYWQUXCSZYWSWPTYWQUXHYWCUX
+      IYVRYWQUWSUWSUXGYUHYWQUXFUYJUQWUMYWPWDWQZYWRWRYWQUXCUXCUXGYUHYXAYWTWRTWSW
+      TWTWTYWJYWGGLPYWMYWIYWGUDGLWVLYWHYWFHUXNUWNWVMWVLYWEYWEIUXNUWNWVMWVLYWEXB
+      XCXCZXEYWGYWLGLYWGYWAFUWNPYWLYWFYWAHFUWNWVRYWEYVTIUWNWVRWURWVNYWDYVSWVTWV
+      RYWCYUMYVRYVRWVRUWSUWDYUHWVSWQWVRYVRSTZWSWTZXEYWAYWKFUWNYVTYWBIUAUWNWWAWV
+      NVWCYVSYVPWWCWWAYUMYUMYVRYUIWWAYUMSWWAUXCUVOYUHWWBWQTZWSZXEXDXFXDXFXGXHRY
+      BQQQQYWMYWBUAUXNPZFUXNPZUDLPYWJYWLYXHGUDLUWLUXLNZYWKYXGFUWNUXNYXIUWMUXMLL
+      USYXIUWLUXLUJYXIXAWQYXILSWHZYXIYWBYWBUAUWNUXNYXJYXIYWBXBXCXCXEYXHYWIUDLYX
+      HWUPVWBNZYWCYUINZOZUAUXNPZHUXNPYWIYXGYXNFHUXNUWDUWSNZYWBYXMUAUXNYXOVWCYXK
+      YVPYXLYXOVWAWUPVWBVWBYXOUWDUWSVVTVVTYXOXAZYXOVVTSWPYXOVWBSTZYXOYUMYWCYUIY
+      UIYXOUWDUWSYUHYXPWQYXOYUISTZWSWTXEYXNYWHHUXNYXMYWEUAIUXNUVOUXCNZYXKWURYXL
+      YWDYXSWUPWUPVWBWUQYXSWUPSYXSUVOUXCVVTVVTYXSXAZYXSVVTSWPTZYXSYWCYWCYUIYVRY
+      XSYWCSYXSUVOUXCYUHYXTWQTZWSXEXDXFXDXFYCYUGVWLYWJYWGOYUFVWLVWCYUEVWLVWPYUD
+      VWLVWNXYOVWLWDQQQZYWIYWGUDUWLLYXBYDRYEYUGVWNYWGYWAOYUSYWFYWAHUWDUWNYXDYDR
+      YEYUGVWPYWAYWBOYUFVWPVWCYUEVWPWDQZYVTYWBIUVOUWNYXFYDRYEYEZYUGVWCYUNYUKNZY
+      VQYUGWVNYUNUXCYUJJZNZOZIUWNPZVWCYYFOZYUGWURUWSYUJJZYYGNZOZIUWNPZHUWNPZYYJ
+      YUGYYNIUXNPZHUXNPZUDLPZYYPYUGYYKUAUWNPZFUWNPZGLPZYYSYUFUUUBVWCYUEUUUBVWPY
+      UDUUUBVWNXYOUUUBVWLXYOVULUUUBXYOVUKVULYWNVSXYOVVNVXJMVULUUUBWMXYOVVNVXJYW
+      OYVFVTUXQUUUBUBUCUYDUYKLLWUMUXFUYKNZMZUXQYYSUUUBUUUDUXPYYRUDLUUUDUXOYYQHU
+      XNUUUDUXKYYNIUXNUUUDUXEWURUXJYYMUUUDUXBWUPUXDWUQUUUDUWSUWSUXAVVTUUUDUWSSZ
+      UUUDULULUWTUYDUMUUUDULSWUMUUUCWNWHZWPUUUDUXCUXCUXAVVTUUUDUXCSZUUUFWPTUUUD
+      UXHYYLUXIYYGUUUDUWSUWSUXGYUJUUUDUXFUYKUQWUMUUUCWDWQZUUUEWRUUUDUXCUXCUXGYU
+      JUUUHUUUGWRTWSWTWTWTYYSYYPGLPUUUBYYRYYPUDGLWVLYYQYYOHUXNUWNWVMWVLYYNYYNIU
+      XNUWNWVMWVLYYNXBXCXCZXEYYPUUUAGLYYPYYJFUWNPUUUAYYOYYJHFUWNWVRYYNYYIIUWNWV
+      RWURWVNYYMYYHWVTWVRYYLYUNYYGYYGWVRUWSUWDYUJWVSWQWVRYYGSTWSWTZXEYYJYYTFUWN
+      YYIYYKIUAUWNWWAWVNVWCYYHYYFWWCWWAYUNYUNYYGYUKWWAYUNSWWAUXCUVOYUJWWBWQTWSZ
+      XEXDXFXDXFXGXHRYBQQQQUUUBYYKUAUXNPZFUXNPZUDLPYYSUUUAUUUMGUDLYXIYYTUUULFUW
+      NUXNYXJYXIYYKYYKUAUWNUXNYXJYXIYYKXBXCXCXEUUUMYYRUDLUUUMYXKYYLYUKNZOZUAUXN
+      PZHUXNPYYRUUULUUUPFHUXNYXOYYKUUUOUAUXNYXOVWCYXKYYFUUUNYXQYXOYUNYYLYUKYUKY
+      XOUWDUWSYUJYXPWQYXOYUKSTWSWTXEUUUPYYQHUXNUUUOYYNUAIUXNYXSYXKWURUUUNYYMYYA
+      YXSYYLYYLYUKYYGYXSYYLSYXSUVOUXCYUJYXTWQTWSXEXDXFXDXFYCYUGVWLYYSYYPOYYCYYR
+      YYPUDUWLLUUUIYDRYEYUGVWNYYPYYJOYUSYYOYYJHUWDUWNUUUJYDRYEYUGVWPYYJYYKOYYDY
+      YIYYKIUVOUWNUUUKYDRYEYEZWHWIYUGVYRVXKYUILKZYUKLKZMZXYRYULNYUGVWPVYRYYDWUB
+      RZYVGYUGUUURUUUSYUGYUIYVHKZUUURYUGXYKWUEUUVBYVJYUGVWPWUEYYDWUFRZUYJUVOUWL
+      UYDXTWCYVHLYUIYVLXSRYUGYUKYVHKZUUUSYUGXYLWUEUUVDYVNUUVCUYKUVOUWLUYDXTWCYV
+      HLYUKYVLXSRVTZUYJUYKUVOYAWFWJWKWLWLWLXYOVVNVUNLKZMVUOYUCWMXYOVVNUUVFYWOXY
+      OVXIVXJUUVFYVDYVFUYJUYKUUFWCVTUXQYUCUBUCUYDVUNLLWUMUXFVUNNZMZUXQWURUWSXYP
+      JZUXCXYPJZNZOZIUXNPZHUXNPZUDLPZYUCUUVHUXPUUVNUDLUUVHUXOUUVMHUXNUUVHUXKUUV
+      LIUXNUUVHUXEWURUXJUUVKUUVHUXBWUPUXDWUQUUVHUWSUWSUXAVVTUUVHUWSSZUUVHULULUW
+      TUYDUMUUVHULSWUMUUVGWNWHZWPUUVHUXCUXCUXAVVTUUVHUXCSZUUVQWPTUUVHUXHUUVIUXI
+      UUVJUUVHUWSUWSUXGXYPUUVHUXFVUNUQWUMUUVGWDWQZUUVPWRUUVHUXCUXCUXGXYPUUVSUUV
+      RWRTWSWTWTWTUUVOUUVLIUWNPZHUWNPZGLPYUCUUVNUUWAUDGLWVLUUVMUUVTHUXNUWNWVMWV
+      LUUVLUUVLIUXNUWNWVMWVLUUVLXBXCXCXEUUWAYUBGLUUWAWVNXYQUUVJNZOZIUWNPZFUWNPY
+      UBUUVTUUWDHFUWNWVRUUVLUUWCIUWNWVRWURWVNUUVKUUWBWVTWVRUUVIXYQUUVJUUVJWVRUW
+      SUWDXYPWVSWQWVRUUVJSTWSWTXEUUWDYUAFUWNUUWCXYTIUAUWNWWAWVNVWCUUWBXYSWWCWWA
+      XYQXYQUUVJXYRWWAXYQSWWAUXCUVOXYPWWBWQTWSXEXDXFXDXFXGXHRXIXYOVUQVWCUWDVUPU
+      QJZJZUVOUUWEJZNZOZUAUWNPZFUWNPZGLPZXYOUUWKGLYUDUUWJFUWNYUEUUWIUAUWNYUFVWC
+      UUWHYUGUUWFYUIYUKVJUNZUUWGYUGUUWFYUMYUNVJUNZUUWMYUGVXHVXKYURUUWFUUWNNYUTY
+      VGYVOUYJUYKUWDYFWFYUGYUMYUIYUNYUKVJYYEUUUQWHWIYUGVYRVXKUUUTUUWGUUWMNUUVAY
+      VGUUVEUYJUYKUVOYFWFWJWKWLWLWLXYOVVNVUPLKZMVUQUUWLWMXYOVVNUUWOYWOXYOVXIVXJ
+      UUWOYVDYVFUYJUYKUUGWCVTUXQUUWLUBUCUYDVUPLLWUMUXFVUPNZMZUXQWURUWSUUWEJZUXC
+      UUWEJZNZOZIUXNPZHUXNPZUDLPZUUWLUUWQUXPUUXCUDLUUWQUXOUUXBHUXNUUWQUXKUUXAIU
+      XNUUWQUXEWURUXJUUWTUUWQUXBWUPUXDWUQUUWQUWSUWSUXAVVTUUWQUWSSZUUWQULULUWTUY
+      DUMUUWQULSWUMUUWPWNWHZWPUUWQUXCUXCUXAVVTUUWQUXCSZUUXFWPTUUWQUXHUUWRUXIUUW
+      SUUWQUWSUWSUXGUUWEUUWQUXFVUPUQWUMUUWPWDWQZUUXEWRUUWQUXCUXCUXGUUWEUUXHUUXG
+      WRTWSWTWTWTUUXDUUXAIUWNPZHUWNPZGLPUUWLUUXCUUXJUDGLWVLUUXBUUXIHUXNUWNWVMWV
+      LUUXAUUXAIUXNUWNWVMWVLUUXAXBXCXCXEUUXJUUWKGLUUXJWVNUUWFUUWSNZOZIUWNPZFUWN
+      PUUWKUUXIUUXMHFUWNWVRUUXAUUXLIUWNWVRWURWVNUUWTUUXKWVTWVRUUWRUUWFUUWSUUWSW
+      VRUWSUWDUUWEWVSWQWVRUUWSSTWSWTXEUUXMUUWJFUWNUUXLUUWIIUAUWNWWAWVNVWCUUXKUU
+      WHWWCWWAUUWFUUWFUUWSUUWGWWAUUWFSWWAUXCUVOUUWEWWBWQTWSXEXDXFXDXFXGXHRXIVTW
+      KXOWLUVJVVKUFLVVOVVIUGVVJVVOUYJVVJKZMZVVCVVHUUXOVVCMZVVEVVGUUXPVVEVWCUWDV
+      VDUQJZJZUVOUUXQJZNZOZUAUWNPZFUWNPZGLPZUUXPUUYCGLUUXPVWLMZUUYBFUWNUUYEVWNM
+      ZUUYAUAUWNUUYFVWPMZVWCUUXTUUYGVWCMZUUXRULUUBJZYGUVOYHYNUNZYUHJZVLJZUUXSUU
+      YHUUXRUUYIYGUWDYHYNUNZYUHJZVLJZUUYLUUYHVXHVXIUUYNLKZUUXRUUYONUUYHVWNVXHUU
+      YGVWNVWCUUYFVWNVWPUUYEVWNWDQQZVXPRZUUYGVXIVWCUUYFVXIVWPUUYEVXIVWNUUXPVXIV
+      WLUUXOVXIVVCUUXOUUXNVXIVVOUUXNWDZVVJLUYJVVBXRXSRQZQQQQZUUYHUUYNUWLVNVKUNZ
+      UIJZKZUUYPUUYHUUXNLUVUBUJJZUUYMUKZUVUDUUYGUUXNVWCUUYFUUXNVWPUUYEUUXNVWNUU
+      XPUUXNVWLUUXOUUXNVVCUUYSQQQQQZUUYHVYEUVUFUUYHVWNVYEUUYQVYGRZUWDUWLYIRUYJU
+      UYMUVUBVVBXTWCUVUCLUUYNUVUBXRZXSRZUYJUWDYJWFUUYHUUYNUUYKVLUUYHUUYMULVVBUM
+      UNZUOZUUYJUVUKUOZNZUUYNUUYKNZUUYHVVNUWDLYKZUVOLYKZMVWCUVUNUUYGVVNVWCUUYFV
+      VNVWPUUYEVVNVWNUUXPVVNVWLUUXOVVNVVCVVOVVNUUXNWUKQZQZQQQQUUYHUVUPUVUQUUYHV
+      YEUVUPUVUHLUWMUWDYORUUYHWUEUVUQUUYHVWPWUEUUYGVWPVWCUUYFVWPWDQZWUFRZLUWMUV
+      OYORVTUUYGVWCWDUVOUWDUYDUUCWFUUYHUVULUXCUVUKUOZNZUUYNYVRNZOZIUVUELUSUNZPZ
+      UVUNUVUOOZUUYHUWSUVUKUOZUVVBNZYWDOZIUVVFPZHUVVFPZUVVGUUYHUVVKIUXNPZHUXNPZ
+      UDLPZUVVMUUYHUWDUVUKUOZUVOUVUKUOZNZYVPOZUAUWNPZFUWNPZGLPZUVVPUUYGUVWCVWCU
+      UYFUVWCVWPUUYEUVWCVWNUUXPUVWCVWLUUXPVVCUVWCUUXOVVCWDUUXPVVBLKZVXIMVVCUVWC
+      WMUUXPUVWDVXIUUXOUVWDVVCUUXOVVNUVWDUVURUYDYLRQUUYTVTUXQUVWCUBUCVVBUYJLLUW
+      TVVBNZYWPMZUXQUVVPUVWCUVWFUXPUVVOUDLUVWFUXOUVVNHUXNUVWFUXKUVVKIUXNUVWFUXE
+      UVVJUXJYWDUVWFUXBUVVIUXDUVVBUVWFUWSUWSUXAUVUKUVWFUWSSZUVWFULULUWTVVBUMUVW
+      FULSUVWEYWPWNWHZWPUVWFUXCUXCUXAUVUKUVWFUXCSZUVWHWPTUVWFUXHYWCUXIYVRUVWFUW
+      SUWSUXGYUHUVWFUXFUYJUQUVWEYWPWDWQZUVWGWRUVWFUXCUXCUXGYUHUVWJUVWIWRTWSWTWT
+      WTUVVPUVVKIUWNPZHUWNPZGLPUVWCUVVOUVWLUDGLWVLUVVNUVWKHUXNUWNWVMWVLUVVKUVVK
+      IUXNUWNWVMWVLUVVKXBXCXCXEUVWLUVWBGLUVWLUVVQUVVBNZYVSOZIUWNPZFUWNPUVWBUVWK
+      UVWOHFUWNWVRUVVKUVWNIUWNWVRUVVJUVWMYWDYVSWVRUVVIUVVQUVVBUVVBWVRUWSUWDUVUK
+      UVUKWVSWVRUVUKSWPWVRUVVBSTYXCWSWTXEUVWOUVWAFUWNUVWNUVVTIUAUWNWWAUVWMUVVSY
+      VSYVPWWAUVVQUVVQUVVBUVVRWWAUVVQSWWAUXCUVOUVUKUVUKWWBWWAUVUKSWPTYXEWSXEXDX
+      FXDXFXGXHRYBQQQQUVWCUVVTUAUXNPZFUXNPZUDLPUVVPUVWBUVWQGUDLYXIUVWAUVWPFUWNU
+      XNYXJYXIUVVTUVVTUAUWNUXNYXJYXIUVVTXBXCXCXEUVWQUVVOUDLUVWQUVVIUVVRNZYXLOZU
+      AUXNPZHUXNPUVVOUVWPUVWTFHUXNYXOUVVTUVWSUAUXNYXOUVVSUVWRYVPYXLYXOUVVQUVVIU
+      VVRUVVRYXOUWDUWSUVUKUVUKYXPYXOUVUKSWPYXOUVVRSTYXRWSWTXEUVWTUVVNHUXNUVWSUV
+      VKUAIUXNYXSUVWRUVVJYXLYWDYXSUVVIUVVIUVVRUVVBYXSUVVISYXSUVOUXCUVUKUVUKYXTY
+      XSUVUKSWPTYYBWSXEXDXFXDXFYCUUYHUVUBLKZUVVPUVVMOUUYHVWLUVXAUUYGVWLVWCUUYFV
+      WLVWPUUYEVWLVWNUUXPVWLWDQQQUWLYLRUVVOUVVMUDUVUBLUXLUVUBNZUVVNUVVLHUXNUVVF
+      UVXBUXMUVUELLUSUVXBUXLUVUBUJUVXBXAWQUVXBLSWHZUVXBUVVKUVVKIUXNUVVFUVXCUVXB
+      UVVKXBXCXCYDRYEUUYHUUYMUVVFKZUVVMUVVGOUUYHVWNUVXDUUYQUWDUWLYMRUVVLUVVGHUU
+      YMUVVFUWSUUYMNZUVVKUVVEIUVVFUVXEUVVJUVVCYWDUVVDUVXEUVVIUVULUVVBUVVBUVXEUW
+      SUUYMUVUKUVUKUVXEXAZUVXEUVUKSWPUVXEUVVBSTUVXEYWCUUYNYVRYVRUVXEUWSUUYMYUHU
+      VXFWQUVXEYVRSTWSWTYDRYEUUYHUUYJUVVFKZUVVGUVVHOUUYHVWPUVXGUVUTUVOUWLYMRUVV
+      EUVVHIUUYJUVVFUXCUUYJNZUVVCUVUNUVVDUVUOUVXHUVULUVULUVVBUVUMUVXHUVULSUVXHU
+      XCUUYJUVUKUVUKUVXHXAZUVXHUVUKSWPTUVXHUUYNUUYNYVRUUYKUVXHUUYNSUVXHUXCUUYJY
+      UHUVXIWQTWSYDRYEYEZWQWIUUYHVYRVXIUUYKLKZUUXSUUYLNUUYHVWPVYRUVUTWUBRZUVUAU
+      UYHUUYKUVUCKZUVXKUUYHUUXNLUVUEUUYJUKZUVXMUVUGUUYHWUEUVXNUVVAUVOUWLYIRUYJU
+      UYJUVUBVVBXTWCUVUCLUUYKUVUIXSRZUYJUVOYJWFWJWKWLWLWLUUXPVVNVVDLKZMVVEUUYDW
+      MUUXPVVNUVXPUVUSUUXPVXIUVXPUUYTUYJUUHRVTUXQUUYDUBUCUYDVVDLLWUMUXFVVDNZMZU
+      XQWURUWSUUXQJZUXCUUXQJZNZOZIUXNPZHUXNPZUDLPZUUYDUVXRUXPUVYDUDLUVXRUXOUVYC
+      HUXNUVXRUXKUVYBIUXNUVXRUXEWURUXJUVYAUVXRUXBWUPUXDWUQUVXRUWSUWSUXAVVTUVXRU
+      WSSZUVXRULULUWTUYDUMUVXRULSWUMUVXQWNWHZWPUVXRUXCUXCUXAVVTUVXRUXCSZUVYGWPT
+      UVXRUXHUVXSUXIUVXTUVXRUWSUWSUXGUUXQUVXRUXFVVDUQWUMUVXQWDWQZUVYFWRUVXRUXCU
+      XCUXGUUXQUVYIUVYHWRTWSWTWTWTUVYEUVYBIUWNPZHUWNPZGLPUUYDUVYDUVYKUDGLWVLUVY
+      CUVYJHUXNUWNWVMWVLUVYBUVYBIUXNUWNWVMWVLUVYBXBXCXCXEUVYKUUYCGLUVYKWVNUUXRU
+      VXTNZOZIUWNPZFUWNPUUYCUVYJUVYNHFUWNWVRUVYBUVYMIUWNWVRWURWVNUVYAUVYLWVTWVR
+      UVXSUUXRUVXTUVXTWVRUWSUWDUUXQWVSWQWVRUVXTSTWSWTXEUVYNUUYBFUWNUVYMUUYAIUAU
+      WNWWAWVNVWCUVYLUUXTWWCWWAUUXRUUXRUVXTUUXSWWAUUXRSWWAUXCUVOUUXQWWBWQTWSXEX
+      DXFXDXFXGXHRXIUUXPVVGVWCUWDVVFUQJZJZUVOUVYOJZNZOZUAUWNPZFUWNPZGLPZUUXPUWU
+      AGLUUYEUVYTFUWNUUYFUVYSUAUWNUUYGVWCUVYRUUYHUVYPUUYKVMJZUVYQUUYHUVYPUUYNVM
+      JZUWUCUUYHVXHVXIUUYPUVYPUWUDNUUYRUVUAUVUJUYJUWDYPWFUUYHUUYNUUYKVMUVXJWQWI
+      UUYHVYRVXIUVXKUVYQUWUCNUVXLUVUAUVXOUYJUVOYPWFWJWKWLWLWLUUXPVVNVVFLKZMVVGU
+      WUBWMUUXPVVNUWUEUVUSUUXPVXIUWUEUUYTUYJUUIRVTUXQUWUBUBUCUYDVVFLLWUMUXFVVFN
+      ZMZUXQWURUWSUVYOJZUXCUVYOJZNZOZIUXNPZHUXNPZUDLPZUWUBUWUGUXPUWUMUDLUWUGUXO
+      UWULHUXNUWUGUXKUWUKIUXNUWUGUXEWURUXJUWUJUWUGUXBWUPUXDWUQUWUGUWSUWSUXAVVTU
+      WUGUWSSZUWUGULULUWTUYDUMUWUGULSWUMUWUFWNWHZWPUWUGUXCUXCUXAVVTUWUGUXCSZUWU
+      PWPTUWUGUXHUWUHUXIUWUIUWUGUWSUWSUXGUVYOUWUGUXFVVFUQWUMUWUFWDWQZUWUOWRUWUG
+      UXCUXCUXGUVYOUWURUWUQWRTWSWTWTWTUWUNUWUKIUWNPZHUWNPZGLPUWUBUWUMUWUTUDGLWV
+      LUWULUWUSHUXNUWNWVMWVLUWUKUWUKIUXNUWNWVMWVLUWUKXBXCXCXEUWUTUWUAGLUWUTWVNU
+      VYPUWUINZOZIUWNPZFUWNPUWUAUWUSUWVCHFUWNWVRUWUKUWVBIUWNWVRWURWVNUWUJUWVAWV
+      TWVRUWUHUVYPUWUIUWUIWVRUWSUWDUVYOWVSWQWVRUWUISTWSWTXEUWVCUVYTFUWNUWVBUVYS
+      IUAUWNWWAWVNVWCUWVAUVYRWWCWWAUVYPUVYPUWUIUVYQWWAUVYPSWWAUXCUVOUVYOWWBWQTW
+      SXEXDXFXDXFXGXHRXIVTWKWLWLVTVTUXRUFUEUGUHUUORUVJELKZUYIUYCOUVJUVAUWVDUVAU
+      VEUVIUUJZAEUUKRZUYHUYCUFELUYDENZUYFUYBUEUYGUUTUWVGUYDEUIUWVGXAZWQUWVGUYEU
+      YAUXRUXRUWVGUYDEUXTUXTUWVHUWVGUXTSYQUWVGUXRSYRXCYDRYEUVJUVAUYCUXSOUWVEUYB
+      UXSUEAUUTUXTANZUYAUWRUXRUXRUWVIEEUXTAUWVIESUWVIXAYQUWVIUXRSYRYDRYEUVJUWVD
+      ALKZMUXSUWQWMUVJUWVDUWVJUWVFUVJUVAUWVJUWVEUUTLAEXRXSRVTUXQUWQUBUCEALLUWTE
+      NZUXFANZMZUXQUWSUVFUOZUXCUVFUOZNZUWSUVKJZUXCUVKJZNZOZIUXNPZHUXNPZUDLPZUWQ
+      UWVMUXPUWWBUDLUWVMUXOUWWAHUXNUWVMUXKUWVTIUXNUWVMUXEUWVPUXJUWVSUWVMUXBUWVN
+      UXDUWVOUWVMUWSUWSUXAUVFUWVMUWSSZUWVMULULUWTEUMUWVMULSUWVKUWVLWNWHZWPUWVMU
+      XCUXCUXAUVFUWVMUXCSZUWWEWPTUWVMUXHUWVQUXIUWVRUWVMUWSUWSUXGUVKUWVMUXFAUQUW
+      VKUWVLWDWQZUWWDWRUWVMUXCUXCUXGUVKUWWGUWWFWRTWSWTWTWTUWWCUWVTIUWNPZHUWNPZG
+      LPUWQUWWBUWWIUDGLWVLUWWAUWWHHUXNUWNWVMWVLUWVTUWVTIUXNUWNWVMWVLUWVTXBXCXCX
+      EUWWIUWPGLUWWIUWEUWVONZUWGUWVRNZOZIUWNPZFUWNPUWPUWWHUWWMHFUWNWVRUWVTUWWLI
+      UWNWVRUWVPUWWJUWVSUWWKWVRUWVNUWEUWVOUWVOWVRUWSUWDUVFUVFWVSWVRUVFSWPWVRUWV
+      OSTWVRUWVQUWGUWVRUWVRWVRUWSUWDUVKWVSWQWVRUWVRSTWSWTXEUWWMUWOFUWNUWWLUWIIU
+      AUWNWWAUWWJUWFUWWKUWHWWAUWEUWEUWVOUVPWWAUWESWWAUXCUVOUVFUVFWWBWWAUVFSWPTW
+      WAUWGUWGUWVRUVRWWAUWGSWWAUXCUVOUVKWWBWQTWSXEXDXFXDXFXGXHRYBUVJDLKZUWQUWKO
+      UVJULCJZUVBKZUWWNUVJUVCULLKZUWWPUVJUVCUVDUVAUVEUVIUULZVQZUWWQUVJUUMXPLUVB
+      ULCUUPWCUWWODUUQRUWPUWKGDLUWLDNZUWOUWJFUWNUWAUWWTUWMUVBLLUSUWWTUWLDUJUWWT
+      XAWQUWWTLSWHZUWWTUWIUWIUAUWNUWAUWXAUWWTUWIXBXCXCYDRYEUVJCUWAKZUWKUWBOUVJU
+      WXBUVCUWWSUVJUVBYSKZLYSKZUWXBUVCWMUWXCUVJDUJUURXPZUWXDUVJUUSXPZUVBLCYSYSY
+      TWCXIUWJUWBFCUWAUWDCNZUWIUVTUAUWAUWXGUWFUVQUWHUVSUWXGUWEUVGUVPUVPUWXGUWDC
+      UVFUVFUWXGXAZUWXGUVFSWPUWXGUVPSTUWXGUWGUVLUVRUVRUWXGUWDCUVKUWXHWQUWXGUVRS
+      TWSWTYDRYEUVJBUWAKZUWBUWCOUVJUWXIUVDUVJUVCUVDUWWRVSUVJUWXCUWXDUWXIUVDWMUW
+      XEUWXFUVBLBYSYSYTWCXIUVTUWCUABUWAUVOBNZUVQUVIUVSUVNUWXJUVGUVGUVPUVHUWXJUV
+      GSUWXJUVOBUVFUVFUWXJXAZUWXJUVFSWPTUWXJUVLUVLUVRUVMUWXJUVLSUWXJUVOBUVKUWXK
+      WQTWSYDRYEYE $.
+  $}
+
+  ${
+    $d a b c d t y z $.
+    $d a b c d t y z A $.
+    $d a b c d t y z N $.
+    $( Simultaneous substitution ~ df-trewn of each bound variable by itself
+       does not change a semiterm.  Proved by structural induction with ~
+       stermind .  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    trewnid $p |- ( A e. ( STerm ` N ) -> ( ( TRewn ` BVar ) ` A ) = A ) $=
+      ( vt va cfv wcel cn0 cbvar wceq wa czeron conen id syl cvv fveq2d eqeq12d
+      jca elrab sylibr vb csterm ctrewn cv crab clt wbr wi wral cfvar cpln cmun
+      co cin w3a wss stermdm simpr adantr tcbvarcl wfn tcbvarf ax-mp nn0ex fnex
+      wf ffn mp2an a1i trewnbvar syl2anc ralrimiva tcfvarcl trewnfvar tczeronn0
+      trewnzero tconenn0 trewnone simpld elinel1 sylib tcplncl trewnpln syl3anc
+      ex simprd oveq12d eqtrd tcmuncl trewnmun ralrimivva 3jca stermind sseldd
+      ) ABUBEZFZAGFZAHUCEZEZAIZWPACUDZWREZXAIZCGUEZFWQWTJWPWOXDAWPBGFZDUDZBUFUG
+      ZXFHEZXDFZUHZDGUIZXFUJEZXDFZDGUIZJZKXDFZLXDFZJZXFUAUDZUKUMZXDFZXFXSULUMZX
+      DFZJZUAXDWOUNZUIDYEUIZUOZJWOXDUPWPXEYGWPWPXEWPMZABUQNWPXOXRYFWPXKXNWPXJDG
+      WPXFGFZJZXGXIYJXGJZXHGFZXHWREZXHIZJXIYKYLYNYKYIYLYJYIXGWPYIURZUSZXFUTNYKH
+      OFZYIYNYJYQXGWPYQYIYQWPHGVAZGOFYQGGHVFYRVBGGHVGVCVDGOHVEVHVIZUSZUSYPXFHOV
+      JVKRXCYNCXHGXAXHIZXBYMXAXHUUAXAXHWRUUAMZPUUBQSTWEVLWPXMDGYJXLGFZXLWREZXLI
+      ZJXMYJUUCUUEYJYIUUCYOXFVMNYJYQYIUUEYTYOXFHOVNVKRXCUUECXLGXAXLIZXBUUDXAXLU
+      UFXAXLWRUUFMZPUUGQSTVLRWPXPXQWPKGFZKWREZKIZJXPWPUUHUUJUUHWPVOVIWPYQUUJYSH
+      OVPNRXCUUJCKGXAKIZXBUUIXAKUUKXAKWRUUKMZPUULQSTWPLGFZLWREZLIZJXQWPUUMUUOUU
+      MWPVQVIWPYQUUOYSHOVRNRXCUUOCLGXALIZXBUUNXALUUPXALWRUUPMZPUUQQSTRWPYDDUAYE
+      YEWPXFYEFZXSYEFZJZJZYAYCUVAXTGFZXTWREZXTIZJYAUVAUVBUVDUVAYIXSGFZUVBUVAYIX
+      FWREZXFIZUVAXFXDFZYIUVGJUVAUURUVHUVAUURUUSWPUUTURZVSXFXDWOVTNXCUVGCXFGXAX
+      FIZXBUVFXAXFUVJXAXFWRUVJMZPUVKQSWAZVSZUVAUVEXSWREZXSIZUVAXSXDFZUVEUVOJUVA
+      UUSUVPUVAUURUUSUVIWFXSXDWOVTNXCUVOCXSGXAXSIZXBUVNXAXSUVQXAXSWRUVQMZPUVRQS
+      WAZVSZXFXSWBVKUVAUVCUVFUVNUKUMZXTUVAYQYIUVEUVCUWAIWPYQUUTYSUSZUVMUVTXFXSH
+      OWCWDUVAUVFXFUVNXSUKUVAYIUVGUVLWFZUVAUVEUVOUVSWFZWGWHRXCUVDCXTGXAXTIZXBUV
+      CXAXTUWEXAXTWRUWEMZPUWFQSTUVAYBGFZYBWREZYBIZJYCUVAUWGUWIUVAYIUVEUWGUVMUVT
+      XFXSWIVKUVAUWHUVFUVNULUMZYBUVAYQYIUVEUWHUWJIUWBUVMUVTXFXSHOWJWDUVAUVFXFUV
+      NXSULUWCUWDWGWHRXCUWICYBGXAYBIZXBUWHXAYBUWKXAYBWRUWKMZPUWLQSTRWKWLRXDBDUA
+      WMNYHWNXCWTCAGXAAIZXBWSXAAUWMXAAWRUWMMZPUWNQSWAWF $.
+  $}
+
+  ${
+    $( The lift of the identity substitution ` BVar ` used by ~ df-frewn
+       under a quantifier is ` BVar ` again, by ~ tbshbvar .  Simultaneous
+       substitution corresponds to rewriting, Rew, in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnliftbvar $p |- ( ( BVar ` 0 ) Consn ( TBSh o. BVar ) ) = BVar $=
+      ( vk cc0 cbvar cfv ctbsh co cn0 cmpt wceq c1 cvv wcel nn0ex fnex mp2an wa
+      wfn simpr fveq2d syl ccom cconsn cv cmin cif fvex tbshfn wf tcbvarf ax-mp
+      ffn coexg consnval eqcomd wn caddc a1i wne simpl elnnne0 sylanbrc nnm1nn0
+      cn neqned fvco2 syl2anc tbshbvar eqtrd nn0cnd npcan1 mpteq2ia eqtri dffn5
+      cc ifeqda mpbi eqtr4i ) BCDZECUAZUBFZAGAUCZCDZHZCVTAGWABIZVRWAJUDFZVSDZUE
+      ZHZWCVRKLVSKLZVTWHIBCUFEKLZCKLZWIEGQGKLZWJUGMGKENOCGQZWLWKGGCUHWMUIGGCUKU
+      JZMGKCNOECKKULOVRVSAKKUMOAGWGWBWAGLZWDVRWFWBWOWDPZBWACWPWABWOWDRUNSWOWDUO
+      ZPZWFWEJUPFZCDZWBWRWFWECDEDZWTWRWMWEGLZWFXAIWMWRWNUQWRWAVCLZXBWRWOWABURXC
+      WOWQUSZWRWABWOWQRVDWAUTVAWAVBTZGECWEVEVFWRXBXAWTIXEWEVGTVHWRWSWACWRWAVNLW
+      SWAIWRWAXDVIWAVJTSVHVOVKVLWMCWCIWNAGCVMVPVQ $.
+  $}
+
+  ${
+    $d a b n p x y z w v k u j $.
+    $d a b n p x y z w v k u j A $.
+    $d a b n p x y z w v k u j N $.
+    $( Simultaneous substitution ~ df-frewn of each bound variable by itself
+       does not change a semiformula.  Proved by structural induction with ~
+       sformind .  Simultaneous substitution corresponds to rewriting, Rew, in
+       the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    frewnid $p |- ( A e. ( SForm ` N ) -> ( ( FRewn ` A ) ` BVar ) = A ) $=
+      ( vy vx cfv wcel cop cbvar cfrewn wceq cn0 co adantr simpr syl jca fveq2d
+      wa wb eqidd vp vn va vb csform cv copab wral ceqn cnen cltn csterm ctopn0
+      cnltn cbotn0 cann corn wi c1 caddc caln cexn ctrewn cmap wf tcbvarf nn0ex
+      elmap mpbir a1i simpld stermelnn0 trewnid eqeltrd frewneq syl3anc oveq12d
+      simprd fceqnn0 syl2anc fveq12d eqeq12d opelopabga frewnne fcnenn0 frewnlt
+      fcltnn0 frewnnlt fcnltnn0 ralrimivva ralrimiva frewntop fctopnn0 frewnbot
+      eqtrd mpbird fcbotnn0 sformss sseli mpbid frewnan fcannn0 frewnor fcornn0
+      ex cc0 ctbsh ccom frewnliftbvar peano2nn0 frewnal fcalnn0 frewnex fcexnn0
+      cconsn sformind id sfnegdm opeq12d eleq12d raleqbidv rspcv mpd ) ABUEEZFZ
+      BAGZHCUFZIEZEZYGJZDCUGZFZHAIEZEZAJZYEBUAUFZGZYKFZUAYDUHZYLYEUBUFZYPGZYKFZ
+      UAYTUEEZUHZUBKUHZYSYEYTUCUFZUDUFZUILZGYKFZYTUUFUUGUJLZGYKFZRZYTUUFUUGUKLZ
+      GYKFZYTUUFUUGUNLZGYKFZRZRZUDYTULEZUHUCUUSUHZUBKUHZYTUMGYKFZYTUOGYKFZRZUBK
+      UHZRZYTUUFGYKFZYTUUGGYKFZRZYTUUFUUGUPLZGYKFZYTUUFUUGUQLZGYKFZRZURZUDUUCUH
+      UCUUCUHZUBKUHZYTUSUTLZUUFGYKFZYTUUFVAEZGYKFZYTUUFVBEZGYKFZRZURZUCUVRUEEZU
+      HZUBKUHZRZRUUEYEUVFUWIYEUVAUVEYEUUTUBKYEYTKFZRZUURUCUDUUSUUSUWKUUFUUSFZUU
+      GUUSFZRZRZUULUUQUWOUUIUUKUWOUUIHUUHIEZEZUUHJZUWOUWQUUFHVCEZEZUUGUWSEZUILZ
+      UUHUWOHKKVDLFZUUFKFZUUGKFZRZUWTKFZUXAKFZRZUWQUXBJUWKUXCUWNYEUXCUWJUXCYEUX
+      CKKHVEVFKKHVGVGVHVIVJMZMZUWOUXDUXEUWOUWLUXDUWOUWLUWMUWKUWNNZVKZUUFYTVLOZU
+      WOUWMUXEUWOUWLUWMUXLVRZUUGYTVLOZPZUWOUXGUXHUWOUWTUUFKUWOUWLUWTUUFJUXMUUFY
+      TVMOZUXNVNUWOUXAUUGKUWOUWMUXAUUGJUXOUUGYTVMOZUXPVNPZUUFUUGHVOVPUWOUWTUUFU
+      XAUUGUIUXRUXSVQWOUWOUWJUUHKFZRUUIUWRSUWOUWJUYAUWKUWJUWNYEUWJNZMZUWOUXDUXE
+      UYAUXNUXPUUFUUGVSVTPYJUWRDCYTUUHKKDUFZYTJZYGUUHJZRZYIUWQYGUUHUYGHHYHUWPUY
+      GYGUUHIUYEUYFNZQUYGHTWAUYHWBWCOWPUWOUUKHUUJIEZEZUUJJZUWOUYJUWTUXAUJLZUUJU
+      WOUXCUXFUXIUYJUYLJUXKUXQUXTUUFUUGHWDVPUWOUWTUUFUXAUUGUJUXRUXSVQWOUWOUWJUU
+      JKFZRUUKUYKSUWOUWJUYMUYCUWOUXDUXEUYMUXNUXPUUFUUGWEVTPYJUYKDCYTUUJKKUYEYGU
+      UJJZRZYIUYJYGUUJUYOHHYHUYIUYOYGUUJIUYEUYNNZQUYOHTWAUYPWBWCOWPPUWOUUNUUPUW
+      OUUNHUUMIEZEZUUMJZUWOUYRUWTUXAUKLZUUMUWOUXCUXFUXIUYRUYTJUXKUXQUXTUUFUUGHW
+      FVPUWOUWTUUFUXAUUGUKUXRUXSVQWOUWOUWJUUMKFZRUUNUYSSUWOUWJVUAUYCUWOUXDUXEVU
+      AUXNUXPUUFUUGWGVTPYJUYSDCYTUUMKKUYEYGUUMJZRZYIUYRYGUUMVUCHHYHUYQVUCYGUUMI
+      UYEVUBNZQVUCHTWAVUDWBWCOWPUWOUUPHUUOIEZEZUUOJZUWOVUFUWTUXAUNLZUUOUWOUXCUX
+      FUXIVUFVUHJUXKUXQUXTUUFUUGHWHVPUWOUWTUUFUXAUUGUNUXRUXSVQWOUWOUWJUUOKFZRUU
+      PVUGSUWOUWJVUIUYCUWOUXDUXEVUIUXNUXPUUFUUGWIVTPYJVUGDCYTUUOKKUYEYGUUOJZRZY
+      IVUFYGUUOVUKHHYHVUEVUKYGUUOIUYEVUJNZQVUKHTWAVULWBWCOWPPPWJWKYEUVDUBKUWKUV
+      BUVCUWKUVBHUMIEZEZUMJZUWKUXCVUOUXJHWLOUWKUWJUMKFZRUVBVUOSUWKUWJVUPUYBVUPU
+      WKWMVJPYJVUODCYTUMKKUYEYGUMJZRZYIVUNYGUMVURHHYHVUMVURYGUMIUYEVUQNZQVURHTW
+      AVUSWBWCOWPUWKUVCHUOIEZEZUOJZUWKUXCVVBUXJHWNOUWKUWJUOKFZRUVCVVBSUWKUWJVVC
+      UYBVVCUWKWQVJPYJVVBDCYTUOKKUYEYGUOJZRZYIVVAYGUOVVEHHYHVUTVVEYGUOIUYEVVDNZ
+      QVVEHTWAVVFWBWCOWPPWKPYEUVQUWHYEUVPUBKUWKUVOUCUDUUCUUCUWKUUFUUCFZUUGUUCFZ
+      RZRZUVIUVNVVJUVIRZUVKUVMVVKUVKHUVJIEZEZUVJJZVVKVVMHUUFIEZEZHUUGIEZEZUPLZU
+      VJVVKUXCUXFVVPKFZVVRKFZRZVVMVVSJVVJUXCUVIUWKUXCVVIUXJMMZVVKUXDUXEVVJUXDUV
+      IVVJVVGUXDVVJVVGVVHUWKVVINZVKUUCKUUFYTWRZWSOMZVVJUXEUVIVVJVVHUXEVVJVVGVVH
+      VWDVRUUCKUUGVWEWSOMZPZVVKVVTVWAVVKVVPUUFKVVKUVGVVPUUFJZVVKUVGUVHVVJUVINZV
+      KVVKUWJUXDRUVGVWISVVKUWJUXDVVJUWJUVIUWKUWJVVIUYBMMZVWFPYJVWIDCYTUUFKKUYEY
+      GUUFJZRZYIVVPYGUUFVWMHHYHVVOVWMYGUUFIUYEVWLNZQVWMHTWAVWNWBWCOWTZVWFVNVVKV
+      VRUUGKVVKUVHVVRUUGJZVVKUVGUVHVWJVRVVKUWJUXERUVHVWPSVVKUWJUXEVWKVWGPYJVWPD
+      CYTUUGKKUYEYGUUGJZRZYIVVRYGUUGVWRHHYHVVQVWRYGUUGIUYEVWQNZQVWRHTWAVWSWBWCO
+      WTZVWGVNPZUUFUUGHXAVPVVKVVPUUFVVRUUGUPVWOVWTVQWOVVKUWJUVJKFZRUVKVVNSVVKUW
+      JVXBVWKVVKUXDUXEVXBVWFVWGUUFUUGXBVTPYJVVNDCYTUVJKKUYEYGUVJJZRZYIVVMYGUVJV
+      XDHHYHVVLVXDYGUVJIUYEVXCNZQVXDHTWAVXEWBWCOWPVVKUVMHUVLIEZEZUVLJZVVKVXGVVP
+      VVRUQLZUVLVVKUXCUXFVWBVXGVXIJVWCVWHVXAUUFUUGHXCVPVVKVVPUUFVVRUUGUQVWOVWTV
+      QWOVVKUWJUVLKFZRUVMVXHSVVKUWJVXJVWKVVKUXDUXEVXJVWFVWGUUFUUGXDVTPYJVXHDCYT
+      UVLKKUYEYGUVLJZRZYIVXGYGUVLVXLHHYHVXFVXLYGUVLIUYEVXKNZQVXLHTWAVXMWBWCOWPP
+      XEWJWKYEUWGUBKUWKUWEUCUWFUWKUUFUWFFZRZUVSUWDVXOUVSRZUWAUWCVXPUWAHUVTIEZEZ
+      UVTJZVXPVXRXFHEXGHXHXOLZVVOEZVAEZUVTVXPUXCUXDVYAKFZVXRVYBJVXOUXCUVSUWKUXC
+      VXNUXJMMZVXOUXDUVSVXOVXNUXDUWKVXNNUWFKUUFUVRWRWSOMZVXPVYAUUFKVXPVYAVVPUUF
+      VXPVXTHVVOVXTHJVXPXIVJQVXPUVSVWIVXOUVSNVXPUVRKFZUXDRUVSVWISVXPVYFUXDVXOVY
+      FUVSVXOUWJVYFUWKUWJVXNUYBMZYTXJOMVYEPYJVWIDCUVRUUFKKUYDUVRJZVWLRZYIVVPYGU
+      UFVYIHHYHVVOVYIYGUUFIVYHVWLNZQVYIHTWAVYJWBWCOWTWOZVYEVNZUUFHXKVPVXPVYAUUF
+      VAVYKQWOVXPUWJUVTKFZRUWAVXSSVXPUWJVYMVXOUWJUVSVYGMZVXPUXDVYMVYEUUFXLOPYJV
+      XSDCYTUVTKKUYEYGUVTJZRZYIVXRYGUVTVYPHHYHVXQVYPYGUVTIUYEVYONZQVYPHTWAVYQWB
+      WCOWPVXPUWCHUWBIEZEZUWBJZVXPVYSVYAVBEZUWBVXPUXCUXDVYCVYSWUAJVYDVYEVYLUUFH
+      XMVPVXPVYAUUFVBVYKQWOVXPUWJUWBKFZRUWCVYTSVXPUWJWUBVYNVXPUXDWUBVYEUUFXNOPY
+      JVYTDCYTUWBKKUYEYGUWBJZRZYIVYSYGUWBWUDHHYHVYRWUDYGUWBIUYEWUCNZQWUDHTWAWUE
+      WBWCOWPPXEWKWKPPYKUBUAUCUDXPOYEBKFZUUEYSURYEYEWUFYEXQZABXROZUUDYSUBBKYTBJ
+      ZUUBYRUAUUCYDWUIYTBUEWUIXQZQWUIUUAYQYKYKWUIYTBYPYPWUJWUIYPTXSWUIYKTXTYAYB
+      OYCYEYEYSYLURWUGYRYLUAAYDYPAJZYQYFYKYKWUKBBYPAWUKBTWUKXQXSWUKYKTXTYBOYCYE
+      WUFAKFZRYLYOSYEWUFWULWUHYEYEWULWUGYDKABWRWSOPYJYODCBAKKUYDBJZYGAJZRZYIYNY
+      GAWUOHHYHYMWUOYGAIWUMWUNNZQWUOHTWAWUPWBWCOWT $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

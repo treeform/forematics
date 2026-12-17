@@ -617124,6 +617124,3923 @@ $)
   $}
 
   ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    tmdlprv.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlprv.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlprv.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlprv.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlprv.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlprv.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( A sentence is in the deductively closed set ` H ` exactly when ` H `
+       proves it.  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlprv $p |- ( ( ph /\ A e. ( SForm ` 0 ) ) -> ( A e. H <-> H |-n A )
+        ) $=
+      ( cc0 csform cfv wcel wa cprvn wbr wss cvv w3a simpl syl adantr fvex a1i
+      jca ssexg simpr 3jca prvnax ex cv wi wral wceq eqidd id breq12d eleq12d
+      imbi12d rspcv sylc impbid ) ACLMNZOZPZCDOZDCQRZVGVHVIVGVHPZDVESZDTOZVHUAV
+      IVJVKVLVHVGVKVHVGAVKAVFUBZFUCZUDVGVLVHVGVKVETOZPVLVGVKVOVNVOVGLMUEUFUGDVE
+      TUHUCUDVGVHUIUJCDTUKUCULVGVFDEUMZQRZVPDOZUNZEVEUOZVIVHUNZAVFUIVGAVTVMGUCV
+      SWAECVEVPCUPZVQVIVRVHWBDDVPCQWBDUQZWBURZUSWBVPCDDWDWCUTVAVBVCVD $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    tmdlneg.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlneg.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlneg.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlneg.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlneg.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlneg.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( The negation of a sentence is in the consistent and complete set ` H
+       ` exactly when the sentence is not.  This is part of the Henkin term
+       model, with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdlneg $p |- ( ( ph /\ A e. ( SForm ` 0 ) ) -> ( ( FNeg ` A ) e. H <->
+        -. A e. H ) ) $=
+      ( cc0 csform cfv wcel wa cfneg wn cbotn0 simpl syl adantr cprvn wbr w3a
+      cn0 0nn0 a1i sformbot simpr wb jca tmdlprv mpbid sfnegcl 3jca prvndcon
+      mpbird ex mtod cv wo wral wceq id eqidd eleq12d fveq12d orbi12d rspcv
+      sylc ord impbid ) ACLMNZOZPZCQNZDOZCDOZRZVPVRVTVPVRPZVSSDOZVPWBRZVRVPAWCA
+      VOTZHUAUBWAVSWBWAVSPZWBDSUCUDZWESVNOZDCUCUDZDVQUCUDZUEWFWEWGWHWIWELUFOZWG
+      WJWEUGUHLUIUAZWEVSWHWAVSUJWEVPVSWHUKWEAVOWAAVSVPAVRWDUBUBZWAVOVSVPVOVRAVO
+      UJZUBUBZULABCDEFGHIJKUMUAUNWEVRWIWAVRVSVPVRUJUBWEAVQVNOZPVRWIUKWEAWOWLWEV
+      OWOWNCLUOUAULABVQDEFGHIJKUMUAUNUPCSDUQUAWEAWGPWBWFUKWEAWGWLWKULABSDEFGHIJ
+      KUMUAURUSUTUSVPVSVRVPVOEVAZDOZWPQNZDOZVBZEVNVCZVSVRVBZWMVPAXAWDIUAWTXBECV
+      NWPCVDZWQVSWSVRXCWPCDDXCVEZXCDVFZVGXCWRVQDDXCWPCQQXCQVFXDVHXEVGVIVJVKVLVM
+      $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    tmdlan.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlan.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlan.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlan.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdlan.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlan.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( A conjunction of sentences is in the deductively closed set ` H `
+       exactly when both parts are.  This is part of the Henkin term model,
+       with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdlan $p |- ( ( ph /\ ( A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 ) ) )
+        -> ( ( A /\n B ) e. H <-> ( A e. H /\ B e. H ) ) ) $=
+      ( cc0 csform cfv wcel wa cann co cprvn wbr w3a simpr simpld adantr simprd
+      wb simpl cn0 0nn0 a1i wss sformss sseldd 3jca sforman syl mpbird jca
+      tmdlprv mpbid eqthnpan1 eqthnpan2 ex prvnlani impbid ) ACMNOZPZDVGPZQZQZC
+      DRSZEPZCEPZDEPZQZVKVMVPVKVMQZVNVOVQVNECTUAZVQVHVIEVLTUAZUBZVRVQVHVIVSVKVH
+      VMVKVHVIAVJUCZUDZUEZVKVIVMVKVHVIWAUFZUEZVQVMVSVKVMUCVQAVLVGPZQZVMVSUGZVQA
+      WFVKAVMAVJUHZUEZVQWFVJVKVJVMWAUEVQMUIPZCUIPZDUIPZUBZWFVJUGZVQWKWLWMWKVQUJ
+      UKVQVGUICVGUIULZVQMUMZUKZWCUNVQVGUIDWRWEUNUOCDMUPZUQURUSABVLEFGHIJKLUTZUQ
+      VAUOZCDEVBUQVQAVHQZVNVRUGZVQAVHWJWCUSABCEFGHIJKLUTZUQURVQVOEDTUAZVQVTXEXA
+      CDEVCUQVQAVIQZVOXEUGZVQAVIWJWEUSABDEFGHIJKLUTZUQURUSVDVKVPVMVKVPQZVMVSXIE
+      VGULZVJVRXEQZUBVSXIXJVJXKVKXJVPVKAXJWIGUQUEVKVJVPWAUEZXIVRXEXIVNVRXIVNVOV
+      KVPUCZUDXIXBXCXIAVHVKAVPWIUEZVKVHVPWBUEZUSXDUQVAXIVOXEXIVNVOXMUFXIXFXGXIA
+      VIXNVKVIVPWDUEZUSXHUQVAUSUOCDEVEUQXIWGWHXIAWFXNXIWFVJXLXIWNWOXIWKWLWMWKXI
+      UJUKXIVGUICWPXIWQUKZXOUNXIVGUIDXQXPUNUOWSUQURUSWTUQURVDVF $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    tmdlor.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlor.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlor.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlor.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdlor.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlor.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( A disjunction of sentences is in the consistent and complete set ` H
+       ` exactly when one of the parts is.  This is part of the Henkin term
+       model, with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdlor $p |- ( ( ph /\ ( A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 ) ) )
+        -> ( ( A \/n B ) e. H <-> ( A e. H \/ B e. H ) ) ) $=
+      ( cc0 csform cfv wcel wa corn co wo wn simpr adantr cfneg cprvn wbr wss
+      w3a simpl syl ioran sylib simpld wb jca tmdlneg mpbird sfnegcl tmdlprv
+      mpbid simprd 3jca eqthnpnor cn0 0nn0 a1i sformss sseldd sformor pm2.21dd
+      pm2.18da ex eqthnpor1 cvv fvex ssexg eqthnpor2 jaod impbid ) ACMNOZPZDVTP
+      ZQZQZCDRSZEPZCEPZDEPZTZWDWFWIWDWFQZWIWJWIUAZQZWFWIWJWFWKWDWFUBUCWLWEUDOZE
+      PZWFUAZWLWNEWMUEUFZWLEVTUGZWCECUDOZUEUFZEDUDOZUEUFZQZUHWPWLWQWCXBWJWQWKWD
+      WQWFWDAWQAWCUIZGUJZUCUCWJWCWKWDWCWFAWCUBZUCUCZWLWSXAWLWREPZWSWLXGWGUAZWLX
+      HWHUAZWLWKXHXIQWJWKUBWGWHUKULZUMWLAWAQZXGXHUNWLAWAWJAWKWDAWFXCUCUCZWJWAWK
+      WDWAWFWDWAWBXEUMZUCUCZUOABCEFGHIJKLUPUJUQWLAWRVTPZQXGWSUNWLAXOXLWLWAXOXNC
+      MURUJUOABWREFGHIJKLUSUJUTWLWTEPZXAWLXPXIWLXHXIXJVAWLAWBQZXPXIUNWLAWBXLWJW
+      BWKWDWBWFWDWAWBXEVAZUCUCZUOABDEFGHIJKLUPUJUQWLAWTVTPZQXPXAUNWLAXTXLWLWBXT
+      XSDMURUJUOABWTEFGHIJKLUSUJUTUOVBCDEVCUJWLAWMVTPZQWNWPUNWLAYAXLWLWEVTPZYAW
+      LYBWCXFWLMVDPZCVDPZDVDPZUHZYBWCUNZWLYCYDYEYCWLVEVFWLVTVDCVTVDUGZWLMVGZVFZ
+      XNVHWLVTVDDYJXSVHVBCDMVIZUJUQZWEMURUJUOABWMEFGHIJKLUSUJUQWLAYBQZWNWOUNWLA
+      YBXLYLUOABWEEFGHIJKLUPUJUTVJVKVLWDWGWFWHWDWGWFWDWGQZWFEWEUEUFZYNWQWBECUEU
+      FZUHYOYNWQWBYPWDWQWGXDUCWDWBWGXRUCZYNWGYPWDWGUBYNXKWGYPUNYNAWAWDAWGXCUCZW
+      DWAWGXMUCZUOABCEFGHIJKLUSUJUTVBCDEVMUJYNYMWFYOUNZYNAYBYRYNYBWCWDWCWGXEUCY
+      NYFYGYNYCYDYEYCYNVEVFYNVTVDCYHYNYIVFZYSVHYNVTVDDUUAYQVHVBYKUJUQUOABWEEFGH
+      IJKLUSZUJUQVLWDWHWFWDWHQZWFYOUUCEVNPZWAEDUEUFZUHYOUUCUUDWAUUEWDUUDWHWDWQV
+      TVNPZQUUDWDWQUUFXDUUFWDMNVOVFUOEVTVNVPUJUCWDWAWHXMUCZUUCWHUUEWDWHUBUUCXQW
+      HUUEUNUUCAWBWDAWHXCUCZWDWBWHXRUCZUOABDEFGHIJKLUSUJUTVBCDEVNVQUJUUCYMYTUUC
+      AYBUUHUUCYBWCWDWCWHXEUCUUCYFYGUUCYCYDYEYCUUCVEVFUUCVTVDCYHUUCYIVFZUUGVHUU
+      CVTVDDUUJUUIVHVBYKUJUQUOUUBUJUQVLVRVS $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d u ph $.
+    $d u A $.
+    $d u H $.
+    tmdlex.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlex.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlex.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlex.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdlex.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlex.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( An existential sentence is in the set ` H ` with witnesses exactly
+       when some closed instance is.  This is part of the Henkin term model,
+       with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdlex $p |- ( ( ph /\ A e. ( SForm ` 1 ) ) -> ( ( E.n ` A ) e. H <->
+        E. u e. ( STerm ` 0 ) ( 0 ( FSubst ` A ) u ) e. H ) ) $=
+      ( c1 csform cfv wcel wa cexn cc0 cv cfsubst co csterm wrex wi wral simpr
+      simpl syl wceq eqidd id fveq12d eleq12d oveq123d rexbidv imbi12d rspcv
+      sylc cprvn wbr w3a adantr wb caddc 0p1e1 a1i fveq2d eleqtrrd jca
+      sformopsubstlw tmdlprv mpbid 3jca prvnqei cn0 0nn0 wss sformss sseldd
+      sformexn mpbird ex rexlimdva impbid ) ACLMNZOZPZCQNZDOZRBSZCTNZUAZDOZBRUB
+      NZUCZWGWFESZQNZDOZRWJWPTNZUAZDOZBWNUCZUDZEWEUEZWIWOUDZAWFUFZWGAXDAWFUGZJU
+      HXCXEECWEWPCUIZWRWIXBWOXHWQWHDDXHWPCQQXHQUJXHUKZULXHDUJZUMXHXAWMBWNXHWTWL
+      DDXHRRWJWJWSWKXHWPCTTXHTUJXIULXHRUJXHWJUJUNXJUMUOUPUQURWGWMWIBWNWGWJWNOZP
+      ZWMWIXLWMPZWIDWHUSUTZXMWFXKDWLUSUTZVAXNXMWFXKXOXLWFWMWGWFXKXFVBVBZXLXKWMW
+      GXKUFVBZXMWMXOXLWMUFXMAWLRMNZOZPWMXOVCXMAXSXLAWMWGAXKXGVBVBZXMCRLVDUAZMNZ
+      OZXKPXSXMYCXKXMCWEYBXPXMYALMYALUIXMVEVFVGVHZXQVICWJRVJUHVIABWLDEFGHIJKVKU
+      HVLVMCDWJVNUHXMAWHXROZPWIXNVCXMAYEXTXMYEYCYDXMRVOOZCVOOZPYEYCVCXMYFYGYFXM
+      VPVFXMWEVOCWEVOVQXMLVRVFXPVSVICRVTUHWAVIABWHDEFGHIJKVKUHWAWBWCWD $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d u ph $.
+    $d u A $.
+    $d u H $.
+    tmdlal.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlal.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlal.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlal.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdlal.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlal.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( A universal sentence is in the set ` H ` with witnesses exactly when
+       all its closed instances are, by negation with ~ fnegal and ~
+       sfnegopsubst and ~ tmdlex .  This is part of the Henkin term model, with
+       no Lean counterpart (Foundation proves completeness by proof search).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlal $p |- ( ( ph /\ A e. ( SForm ` 1 ) ) -> ( ( A.n ` A ) e. H <->
+        A. u e. ( STerm ` 0 ) ( 0 ( FSubst ` A ) u ) e. H ) ) $=
+      ( c1 csform cfv wcel wa caln cc0 cv cfsubst co csterm wral cprvn wbr w3a
+      simpr adantr wb simpl caddc wceq 0p1e1 a1i fveq2d eleqtrrd cn0 0nn0 wss
+      sformss sseldd jca sformaln syl mpbird tmdlprv mpbid 3jca prvnqai
+      sformopsubstlw ralrimiva ex wn wrex cfneg cexn fnegal tmdlneg eqeltrrd
+      sfnegcl tmdlex 1nn0 eqthnpstm sfnegopsubst eleq1d bitrd biimpd reximdva
+      mpd rexnal sylib con4d impbid ) ACLMNZOZPZCQNZDOZRBSZCTNUAZDOZBRUBNZUCZWP
+      WRXCWPWRPZXABXBXDWSXBOZPZXADWTUDUEZXFWOXEDWQUDUEZUFXGXFWOXEXHXDWOXEWPWOWR
+      AWOUGZUHUHXDXEUGZXFWRXHXDWRXEWPWRUGUHXFAWQRMNZOZPZWRXHUIXFAXLXDAXEWPAWRAW
+      OUJZUHUHZXDXLXEWPXLWRWPXLCRLUKUAZMNZOZWPCWNXQXIWPXPLMXPLULWPUMUNUOUPZWPRU
+      QOZCUQOZPXLXRUIWPXTYAXTWPURUNZWPWNUQCWNUQUSWPLUTUNXIVAZVBCRVCVDVEZUHUHVBA
+      BWQDEFGHIJKVFVDVGVHCDWSVIVDXFAWTXKOZPZXAXGUIXFAYEXOXFXRXEPZYEXFXRXEXDXRXE
+      WPXRWRXSUHUHXJVBCWSRVJZVDVBABWTDEFGHIJKVFVDVEVKVLWPWRXCWPWRVMZXCVMZWPYIPZ
+      XAVMZBXBVNZYJYKRWSCVONZTNUAZDOZBXBVNZYMYKYNVPNZDOZYQYKWQVONZYRDYKYAYTYRUL
+      WPYAYIYCUHCVQVDYKYTDOZYIWPYIUGYKXMUUAYIUIYKAXLWPAYIXNUHZWPXLYIYDUHVBABWQD
+      EFGHIJKVRVDVEVSYKAYNWNOZPYSYQUIYKAUUCUUBYKWOUUCWPWOYIXIUHZCLVTVDVBABYNDEF
+      GHIJKWAVDVGYKYPYLBXBYKXEPZYPYLUUEYPWTVONZDOZYLUUEYOUUFDUUEWOWSLUBNOZXTUFY
+      OUUFULUUEWOUUHXTYKWOXEUUDUHUUEXELUQOZPUUHUUEXEUUIYKXEUGZUUIUUEWBUNVBWSLWC
+      VDYKXTXEWPXTYIYBUHUHVHCWSRLWDVDWEUUEYFUUGYLUIUUEAYEYKAXEUUBUHUUEYGYEUUEXR
+      XEYKXRXEWPXRYIXSUHUHUUJVBYHVDVBABWTDEFGHIJKVRVDWFWGWHWIXABXBWJWKVLWLWM $.
+  $}
+
+  ${
+    $d xO yO $.
+    $d xO A $.
+    $d xO B $.
+    $d xO H $.
+    $d yO A $.
+    $d yO B $.
+    $d yO H $.
+    tmdlrbr.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( Two closed terms are related by ` R ` exactly when their equation is
+       in ` H ` .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlrbr $p |- ( A R B <-> ( ( A e. ( STerm ` 0 ) /\ B e. ( STerm ` 0 )
+        ) /\ ( A =n B ) e. H ) ) $=
+      ( cv ceqn co wcel cc0 csterm cfv wceq wa simpl simpr oveq12d eleq1d
+      brab2a ) EHZFHZIJZDKABIJZDKEFABLMNZUFCUBAOZUCBOZPZUDUEDUIUBAUCBIUGUHQUGUH
+      RSTGUA $.
+  $}
+
+  ${
+    $d xO yO $.
+    $d xO H $.
+    $d yO H $.
+    tmdlrex.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( The relation ` R ` of provable equality of closed terms is a set.
+       This is part of the Henkin term model, with no Lean counterpart
+       (Foundation proves completeness by proof search).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlrex $p |- R e. _V $=
+      ( cc0 csterm cfv cxp fvex xpex cv wcel wa ceqn co copab opabssxp eqsstri
+      ssexi ) AFGHZUAIZUAUAFGJZUCKACLZUAMDLZUAMNUDUEOPBMZNCDQUBEUFCDUAUARST $.
+  $}
+
+  ${
+    $d xO yO $.
+    $d xO H $.
+    $d yO H $.
+    tmdlrrel.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( The relation ` R ` of provable equality of closed terms is a
+       relation.  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlrrel $p |- Rel R $=
+      ( cv cc0 csterm cfv wcel wa ceqn co relopabi ) CFZGHIZJDFZPJKOQLMBJKCDAEN
+      $.
+  $}
+
+  ${
+    $d p u x y z xO yO $.
+    $d p ph $.
+    $d p H $.
+    $d p R $.
+    $d u ph $.
+    $d u H $.
+    $d x ph $.
+    $d x H $.
+    $d x R $.
+    $d y ph $.
+    $d y H $.
+    $d y R $.
+    $d z ph $.
+    $d z H $.
+    $d z R $.
+    $d xO ph $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO H $.
+    tmdler.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdler.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdler.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdler.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdler.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdler.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdler.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( Provable equality is an equivalence relation on the closed terms, by
+       ~ eqthnprefl , ~ eqthnpsym and ~ eqthnptr .  This is part of the Henkin
+       term model, with no Lean counterpart (Foundation proves completeness by
+       proof search).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    tmdler $p |- ( ph -> R Er ( STerm ` 0 ) ) $=
+      ( vx vy vz cc0 csterm cfv wrel tmdlrrel a1i cv wbr wa wcel ceqn co simpr
+      tmdlrbr sylib simpld simprd jca cprvn csform wb id adantr eqthnpsfeq syl
+      tmdlprv mpbid ceqthn wss wi cpamn pamneqss sstrd eqthnpsym mpd mpbird
+      sylibr w3a 3jca eqthnptr eqthnprefl ex impbid iserd ) AOPQRSTZCCUAACDFGNU
+      BUCAOUDZPUDZCUEZUFZWDWBUGZWCWBUGZUFZWDWCUHUIZDUGZUFWDWCCUEWFWIWKWFWGWHWFW
+      HWGWFWHWGUFZWCWDUHUIZDUGZWFWEWLWNUFZAWEUJWCWDCDFGNUKZULZUMZUNWFWHWGWRUMUO
+      ZWFWKDWJUPUEZWFDWMUPUEZWTWFWNXAWFWLWNWQUNWFAWMRUQTZUGZUFZWNXAURZWFAXCAAWE
+      AUSZUTZWFWLXCWRWCWDRVAZVBUOABWMDEHIJKLMVCZVBVDWFVEDVFZDXBVFZUFZWLUFXAWTVG
+      WFXLWLWFXJXKAXJWEAVEVHDVEVHVFAVIUCAAVHDVFXFMVBVJZUTAXKWEAAXKXFHVBZUTUOWRU
+      OWCWDDVKVBVLWFAWJXBUGZUFWKWTURWFAXOXGWFWIXOWSWDWCRVAVBUOABWJDEHIJKLMVCVBV
+      MUOWDWCCDFGNUKVNAWEWDQUDZCUEZUFZUFZWHXPWBUGZUFZWCXPUHUIZDUGZUFWCXPCUEXSYA
+      YCXSWHXTXSWHWGXSWLWNXSWEWOXSWEXQAXRUJZUMWPULZUMZUMZXSWGXTXSWGXTUFZWDXPUHU
+      IZDUGZXSXQYHYJUFXSWEXQYDUNWDXPCDFGNUKULZUMZUNZUOZXSYCDYBUPUEZXSXADYIUPUEZ
+      UFZYOXSXAYPXSWNXAXSWLWNYEUNXSXDXEXSAXCAAXRXFUTZXSWLXCYFXHVBUOXIVBVDXSYJYP
+      XSYHYJYKUNXSAYIXBUGZUFYJYPURXSAYSYRXSYHYSYLWDXPRVAVBUOABYIDEHIJKLMVCVBVDU
+      OXSXLWHWGXTVOZUFYQYOVGXSXLYTXSXJXKAXJXRXMUTAXKXRXNUTUOXSWHWGXTYGXSWHWGYFU
+      NYMVPUOWCWDXPDVQVBVLXSAYBXBUGZUFYCYOURXSAUUAYRXSYAUUAYNWCXPRVAVBUOABYBDEH
+      IJKLMVCVBVMUOWCXPCDFGNUKVNAWHWCWCCUEZAWHUUBAWHUFZWHWHUFZWCWCUHUIZDUGZUFZU
+      UBUUCUUDUUFUUCWHWHAWHUJZUUHUOZUUCUUFDUUEUPUEZUUCXLWHUFUUJUUCXLWHUUCXJXKAX
+      JWHXMUTAXKWHXNUTUOUUHUOWCDVRVBUUCAUUEXBUGZUFUUFUUJURUUCAUUKAAWHXFUTUUCUUD
+      UUKUUIWCWCRVAVBUOABUUEDEHIJKLMVCVBVMUOWCWCCDFGNUKZVNVSAUUBWHAUUBUFZWHWHUU
+      MUUDUUFUUMUUBUUGAUUBUJUULULUMUMVSVTWA $.
+  $}
+
+  ${
+    $d p u xO yO $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p C $.
+    $d p D $.
+    $d p H $.
+    $d p R $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO C $.
+    $d xO D $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO C $.
+    $d yO D $.
+    $d yO H $.
+    tmdlcadd.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlcadd.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlcadd.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlcadd.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlcadd.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlcadd.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlcadd.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( Provable equality of closed terms is compatible with addition, by ~
+       eqthnpadd .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlcadd $p |- ( ph -> ( ( A R C /\ B R D ) -> ( A +n B ) R ( C +n D )
+        ) ) $=
+      ( wbr wa cpln co cc0 csterm cfv wcel ceqn simpr simpld tmdlrbr sylib
+      simprd jca stermplncl syl cprvn csform wb id adantr eqthnpsfeq tmdlprv
+      mpbid ceqthn wss wi cpamn pamneqss a1i sstrd eqthnpadd mpd mpbird sylibr
+      ex ) ACEGSZDFGSZTZCDUAUBZEFUAUBZGSZAVRTZVSUCUDUEZUFZVTWCUFZTZVSVTUGUBZHUF
+      ZTWAWBWFWHWBWDWEWBCWCUFZDWCUFZTWDWBWIWJWBWIEWCUFZWBWIWKTZCEUGUBZHUFZWBVPW
+      LWNTWBVPVQAVRUHZUICEGHJKRUJUKZUIZUIWBWJFWCUFZWBWJWRTZDFUGUBZHUFZWBVQWSXAT
+      WBVPVQWOULDFGHJKRUJUKZUIZUIUMCDUCUNUOWBWKWRTWEWBWKWRWBWIWKWQULWBWJWRXCULU
+      MEFUCUNUOUMZWBWHHWGUPSZWBHWMUPSZHWTUPSZTZXEWBXFXGWBWNXFWBWLWNWPULWBAWMUCU
+      QUEZUFZTWNXFURWBAXJAAVRAUSZUTZWBWLXJWQCEUCVAUOUMABWMHILMNOPQVBUOVCWBXAXGW
+      BWSXAXBULWBAWTXIUFZTXAXGURWBAXMXLWBWSXMXCDFUCVAUOUMABWTHILMNOPQVBUOVCUMWB
+      VDHVEZHXIVEZTZWLWSTZTXHXEVFWBXPXQWBXNXOAXNVRAVDVGHVDVGVEAVHVIAAVGHVEXKQUO
+      VJUTAXOVRAAXOXKLUOUTUMWBWLWSWQXCUMUMCEDFHVKUOVLWBAWGXIUFZTWHXEURWBAXRXLWB
+      WFXRXDVSVTUCVAUOUMABWGHILMNOPQVBUOVMUMVSVTGHJKRUJVNVO $.
+  $}
+
+  ${
+    $d p u xO yO $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p C $.
+    $d p D $.
+    $d p H $.
+    $d p R $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO C $.
+    $d xO D $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO C $.
+    $d yO D $.
+    $d yO H $.
+    tmdlcmul.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlcmul.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlcmul.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlcmul.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlcmul.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlcmul.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlcmul.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( Provable equality of closed terms is compatible with multiplication,
+       by ~ eqthnpmul .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlcmul $p |- ( ph -> ( ( A R C /\ B R D ) -> ( A .n B ) R ( C .n D )
+        ) ) $=
+      ( wbr wa cmun co cc0 csterm cfv wcel ceqn simpr simpld tmdlrbr sylib
+      simprd jca stermmuncl syl cprvn csform wb id adantr eqthnpsfeq tmdlprv
+      mpbid ceqthn wss wi cpamn pamneqss a1i sstrd eqthnpmul mpd mpbird sylibr
+      ex ) ACEGSZDFGSZTZCDUAUBZEFUAUBZGSZAVRTZVSUCUDUEZUFZVTWCUFZTZVSVTUGUBZHUF
+      ZTWAWBWFWHWBWDWEWBCWCUFZDWCUFZTWDWBWIWJWBWIEWCUFZWBWIWKTZCEUGUBZHUFZWBVPW
+      LWNTWBVPVQAVRUHZUICEGHJKRUJUKZUIZUIWBWJFWCUFZWBWJWRTZDFUGUBZHUFZWBVQWSXAT
+      WBVPVQWOULDFGHJKRUJUKZUIZUIUMCDUCUNUOWBWKWRTWEWBWKWRWBWIWKWQULWBWJWRXCULU
+      MEFUCUNUOUMZWBWHHWGUPSZWBHWMUPSZHWTUPSZTZXEWBXFXGWBWNXFWBWLWNWPULWBAWMUCU
+      QUEZUFZTWNXFURWBAXJAAVRAUSZUTZWBWLXJWQCEUCVAUOUMABWMHILMNOPQVBUOVCWBXAXGW
+      BWSXAXBULWBAWTXIUFZTXAXGURWBAXMXLWBWSXMXCDFUCVAUOUMABWTHILMNOPQVBUOVCUMWB
+      VDHVEZHXIVEZTZWLWSTZTXHXEVFWBXPXQWBXNXOAXNVRAVDVGHVDVGVEAVHVIAAVGHVEXKQUO
+      VJUTAXOVRAAXOXKLUOUTUMWBWLWSWQXCUMUMCEDFHVKUOVLWBAWGXIUFZTWHXEURWBAXRXLWB
+      WFXRXDVSVTUCVAUOUMABWGHILMNOPQVBUOVMUMVSVTGHJKRUJVNVO $.
+  $}
+
+  ${
+    $d p u xO yO $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p C $.
+    $d p D $.
+    $d p H $.
+    $d p R $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO C $.
+    $d xO D $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO C $.
+    $d yO D $.
+    $d yO H $.
+    tmdlclt.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlclt.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlclt.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlclt.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlclt.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlclt.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlclt.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( Membership of an order atom in ` H ` is compatible with provable
+       equality, by ~ eqthnplt .  This is part of the Henkin term model, with
+       no Lean counterpart (Foundation proves completeness by proof search).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlclt $p |- ( ph -> ( ( A R C /\ B R D ) -> ( ( A <n B ) e. H -> ( C
+        <n D ) e. H ) ) ) $=
+      ( wbr wa cltn co wcel wi cprvn ceqn w3a cc0 csterm cfv simpr simpld
+      tmdlrbr sylib simprd csform wb id adantr eqthnpsfeq syl jca tmdlprv mpbid
+      eqthnpsflt 3jca ceqthn wss cpamn pamneqss a1i sstrd eqthnplt mpd mpbird
+      ex ) ACEGSZDFGSZTZCDUAUBZHUCZEFUAUBZHUCZUDAVSTZWAWCWDWATZWCHWBUESZWEHCEUF
+      UBZUESZHDFUFUBZUESZHVTUESZUGZWFWEWHWJWKWDWHWAWDWGHUCZWHWDCUHUIUJZUCZEWNUC
+      ZTZWMWDVQWQWMTWDVQVRAVSUKZULCEGHJKRUMUNZUOWDAWGUHUPUJZUCZTWMWHUQWDAXAAAVS
+      AURZUSZWDWQXAWDWQWMWSULZCEUHUTVAVBABWGHILMNOPQVCVAVDUSWDWJWAWDWIHUCZWJWDD
+      WNUCZFWNUCZTZXEWDVRXHXETWDVQVRWRUODFGHJKRUMUNZUOWDAWIWTUCZTXEWJUQWDAXJXCW
+      DXHXJWDXHXEXIULZDFUHUTVAVBABWIHILMNOPQVCVAVDUSWEWAWKWDWAUKWEAVTWTUCZTWAWK
+      UQWEAXLWDAWAXCUSZWEWOXFTXLWEWOXFWDWOWAWDWOWPXDULUSWDXFWAWDXFXGXKULUSVBCDU
+      HVEVAVBABVTHILMNOPQVCVAVDVFWEVGHVHZHWTVHZTZWQXHTZTWLWFUDWEXPXQWEXNXOWDXNW
+      AAXNVSAVGVIHVGVIVHAVJVKAAVIHVHXBQVAVLUSUSWDXOWAAXOVSAAXOXBLVAUSUSVBWEWQXH
+      WDWQWAXDUSWDXHWAXKUSVBVBCEDFHVMVAVNWEAWBWTUCZTWCWFUQWEAXRXMWEWPXGTXRWEWPX
+      GWDWPWAWDWOWPXDUOUSWDXGWAWDXFXGXKUOUSVBEFUHVEVAVBABWBHILMNOPQVCVAVOVPVP
+      $.
+  $}
+
+  ${
+    tmdlqstr.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    $( The structure ` Q ` of closed terms with the term operations and the
+       order slot is a structure.  This is part of the Henkin term model, with
+       no Lean counterpart (Foundation proves completeness by proof search).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlqstr $p |- Q Struct <. 1 , ; 1 0 >. $=
+      ( cnx cbs cfv cc0 csterm cop cplusg cpln cmulr cmun ctp cple csn cun c1
+      cdc cstr c3 eqid rngstr 10nn plendx strle1 3lt10 strleun eqbrtri ) ADEFGH
+      FZIDJFKIDLFMINZDOFZBIPZQRRGSZITCRUAUNUNUKUMUJKUKMUKUBUCULUNBUDUEUFUGUHUI
+      $.
+  $}
+
+  ${
+    tmdlqex.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    $( The structure ` Q ` of closed terms is a set.  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlqex $p |- Q e. _V $=
+      ( cnx cbs cfv cc0 csterm cop cplusg cpln cmulr cmun ctp cple csn cun cvv
+      tpex snex unex eqeltri ) ADEFGHFIZDJFKIZDLFMIZNZDOFBIZPZQRCUFUHUCUDUESUGT
+      UAUB $.
+  $}
+
+  ${
+    $d xO yO $.
+    $d xO H $.
+    $d yO H $.
+    tmdllex.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    $( The order ` L ` of closed terms is a set.  This is part of the Henkin
+       term model, with no Lean counterpart (Foundation proves completeness by
+       proof search).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    tmdllex $p |- L e. _V $=
+      ( cc0 csterm cfv cxp fvex xpex cv wcel wa cltn co ceqn wo copab opabssxp
+      eqsstri ssexi ) BFGHZUCIZUCUCFGJZUEKBCLZUCMDLZUCMNUFUGOPAMUFUGQPAMRZNCDSU
+      DEUHCDUCUCTUAUB $.
+  $}
+
+  ${
+    $d xO yO $.
+    $d xO A $.
+    $d xO B $.
+    $d xO H $.
+    $d yO A $.
+    $d yO B $.
+    $d yO H $.
+    tmdllbr.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    $( Two closed terms are related by ` L ` exactly when their order atom
+       or their equation is in ` H ` .  This is part of the Henkin term model,
+       with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdllbr $p |- ( A L B <-> ( ( A e. ( STerm ` 0 ) /\ B e. ( STerm ` 0 )
+        ) /\ ( ( A <n B ) e. H \/ ( A =n B ) e. H ) ) ) $=
+      ( cv cltn co wcel ceqn wo cc0 csterm cfv wceq wa simpl simpr oveq12d
+      eleq1d orbi12d brab2a ) EHZFHZIJZCKZUEUFLJZCKZMABIJZCKZABLJZCKZMEFABNOPZU
+      ODUEAQZUFBQZRZUHULUJUNURUGUKCURUEAUFBIUPUQSZUPUQTZUAUBURUIUMCURUEAUFBLUSU
+      TUAUBUCGUD $.
+  $}
+
+  ${
+    tmdlqbas.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    $( The base set of the structure ` Q ` of closed terms.  This is part of
+       the Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlqbas $p |- ( STerm ` 0 ) = ( Base ` Q ) $=
+      ( cc0 csterm cfv cvv wcel cbs wceq fvex c1 cdc cop tmdlqstr baseid cnx
+      csn cplusg cpln cmulr cmun ctp cple cun snsstp1 ssun1 sstri sseqtrri
+      strfv ax-mp ) DEFZGHULAIFJDEKULAIGLLDMNABCOPQIFULNZRZUMQSFTNZQUAFUBNZUCZQ
+      UDFBNRZUEZAUNUQUSUMUOUPUFUQURUGUHCUIUJUK $.
+  $}
+
+  ${
+    $d x y $.
+    $d x L $.
+    $d x Q $.
+    $d y L $.
+    $d y Q $.
+    tmdlqadd.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    $( The addition of the structure ` Q ` of closed terms.  This is part of
+       the Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlqadd $p |- +n = ( +g ` Q ) $=
+      ( cpln cvv wcel cplusg cfv wceq vx vy cn0 c4 cv cnpair co c1 caddc cmpo
+      df-pln nn0ex mpoex eqeltri cc0 cdc cop tmdlqstr plusgid cnx csn cbs
+      csterm cmulr cmun ctp cple cun snsstp2 ssun1 sstri sseqtrri strfv ax-mp )
+      DEFDAGHIDJKLLMJNKNOPOPQRPZSEJKTJKLLVDUAUAUBUCDAGEQQUDUEUFABCUGUHUIGHDUFZU
+      JZUIUKHUDULHUFZVEUIUMHUNUFZUOZUIUPHBUFUJZUQZAVFVIVKVGVEVHURVIVJUSUTCVAVBV
+      C $.
+  $}
+
+  ${
+    $d x y $.
+    $d x L $.
+    $d x Q $.
+    $d y L $.
+    $d y Q $.
+    tmdlqmul.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    $( The multiplication of the structure ` Q ` of closed terms.  This is
+       part of the Henkin term model, with no Lean counterpart (Foundation
+       proves completeness by proof search).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlqmul $p |- .n = ( .r ` Q ) $=
+      ( cmun cvv wcel cmulr cfv wceq vx vy cn0 c5 cv cnpair co c1 caddc cmpo
+      df-mun nn0ex mpoex eqeltri cc0 cdc cop tmdlqstr mulridx cnx csn cbs
+      csterm cplusg cpln ctp cple cun snsstp3 ssun1 sstri sseqtrri strfv ax-mp
+      ) DEFDAGHIDJKLLMJNKNOPOPQRPZSEJKTJKLLVDUAUAUBUCDAGEQQUDUEUFABCUGUHUIGHDUF
+      ZUJZUIUKHUDULHUFZUIUMHUNUFZVEUOZUIUPHBUFUJZUQZAVFVIVKVGVHVEURVIVJUSUTCVAV
+      BVC $.
+  $}
+
+  ${
+    $d xO yO $.
+    $d xO H $.
+    $d yO H $.
+    tmdlqle.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlqle.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    $( The order of the structure ` Q ` of closed terms.  This is part of
+       the Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlqle $p |- L = ( le ` Q ) $=
+      ( cvv wcel cple cfv wceq tmdllex c1 cc0 cdc cop tmdlqstr pleid cnx csn
+      cbs csterm cplusg cpln cmulr cmun ctp cun ssun2 sseqtrri strfv ax-mp ) CH
+      ICAJKLBCDEFMCAJHNNOPQACGRSTJKCQUAZTUBKOUCKQTUDKUEQTUFKUGQUHZUNUIAUNUOUJGU
+      KULUM $.
+  $}
+
+  ${
+    $d p u xO yO $.
+    $d p ph $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO H $.
+    tmdlbas.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlbas.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlbas.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlbas.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlbas.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlbas.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlbas.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlbas.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlbas.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdlbas.hw $e |- W = ( Q /s R ) $.
+    $( The base set of the Henkin term model ` W ` is the set of classes of
+       closed terms modulo provable equality.  This is part of the Henkin term
+       model, with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdlbas $p |- ( ph -> ( Base ` W ) = ( ( STerm ` 0 ) /. R ) ) $=
+      ( cc0 csterm cfv cqs cbs cvv cqus co wceq a1i tmdlqbas wcel tmdlrex
+      tmdlqex qusbas eqcomd ) AUAUBUCZDUDGUEUCADCGUQUFUFGCDUGUHUIATUJUQCUEUCUIA
+      CFSUKUJDUFULADEIJQUMUJCUFULACFSUNUJUOUP $.
+  $}
+
+  ${
+    $d x xO yO $.
+    $d x A $.
+    $d x H $.
+    $d x R $.
+    $d xO A $.
+    $d xO H $.
+    $d yO A $.
+    $d yO H $.
+    tmdlfv.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( The value of the quotient map of closed terms.  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlfv $p |- ( A e. ( STerm ` 0 ) -> ( ( x e. ( STerm ` 0 ) |-> [ x ] R
+        ) ` A ) = [ A ] R ) $=
+      ( cv cec cc0 csterm cfv cmpt eceq1 eqid cvv wcel tmdlrex ecexg ax-mp
+      fvmpt ) ABAHZCIZBCIZJKLZAUEUCMZUBBCNUFOCPQUDPQCDEFGRBPCSTUA $.
+  $}
+
+  ${
+    $d a b c d p u xO yO $.
+    $d a ph $.
+    $d a A $.
+    $d a B $.
+    $d a H $.
+    $d a L $.
+    $d a Q $.
+    $d a R $.
+    $d a W $.
+    $d b ph $.
+    $d b A $.
+    $d b B $.
+    $d b H $.
+    $d b L $.
+    $d b Q $.
+    $d b R $.
+    $d b W $.
+    $d c ph $.
+    $d c A $.
+    $d c B $.
+    $d c H $.
+    $d c L $.
+    $d c Q $.
+    $d c R $.
+    $d c W $.
+    $d d ph $.
+    $d d A $.
+    $d d B $.
+    $d d H $.
+    $d d L $.
+    $d d Q $.
+    $d d R $.
+    $d d W $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO H $.
+    tmdladd.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdladd.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdladd.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdladd.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdladd.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdladd.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdladd.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdladd.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdladd.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdladd.hw $e |- W = ( Q /s R ) $.
+    $( The addition of the Henkin term model on classes of closed terms, by
+       ~ qusaddval .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdladd $p |- ( ( ph /\ A e. ( STerm ` 0 ) /\ B e. ( STerm ` 0 ) ) -> (
+        [ A ] R ( +g ` W ) [ B ] R ) = [ ( A +n B ) ] R ) $=
+      ( cplusg cfv cpln cc0 csterm cvv vd vc va vb cqus co wceq a1i cbs
+      tmdlqbas tmdler wcel tmdlqex cv tmdlcadd wa stermplncl adantl tmdlqadd
+      eqid qusaddval ) AFEIUCUDZUEIUFUGUDZCDUHUIUJUKULIEFUMUNUOAUBUPVKEUQUDUOAE
+      HUAURUPABFGJKLMNOPQRSUSEUHUTAEHUAVAUPABUKVBULVBUJVBZUIVBZFGJKLMNOPQRSVCVL
+      VKUTVMVKUTVDVLVMUEUNVKUTAVLVMUFVEVFEHUAVGVJVHVI $.
+  $}
+
+  ${
+    $d a b c d p u xO yO $.
+    $d a ph $.
+    $d a H $.
+    $d a L $.
+    $d a Q $.
+    $d a R $.
+    $d a W $.
+    $d a X $.
+    $d a Y $.
+    $d b ph $.
+    $d b H $.
+    $d b L $.
+    $d b Q $.
+    $d b R $.
+    $d b W $.
+    $d b X $.
+    $d b Y $.
+    $d c ph $.
+    $d c H $.
+    $d c L $.
+    $d c Q $.
+    $d c R $.
+    $d c W $.
+    $d c X $.
+    $d c Y $.
+    $d d ph $.
+    $d d H $.
+    $d d L $.
+    $d d Q $.
+    $d d R $.
+    $d d W $.
+    $d d X $.
+    $d d Y $.
+    $d p ph $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO H $.
+    $d xO X $.
+    $d xO Y $.
+    $d yO ph $.
+    $d yO H $.
+    $d yO X $.
+    $d yO Y $.
+    tmdladdcl.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdladdcl.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdladdcl.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdladdcl.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdladdcl.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdladdcl.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdladdcl.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdladdcl.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdladdcl.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdladdcl.hw $e |- W = ( Q /s R ) $.
+    $( The addition of the Henkin term model is closed, by ~ qusaddf .  This
+       is part of the Henkin term model, with no Lean counterpart (Foundation
+       proves completeness by proof search).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdladdcl $p |- ( ( ph /\ X e. ( Base ` W ) /\ Y e. ( Base ` W ) ) -> (
+        X ( +g ` W ) Y ) e. ( Base ` W ) ) $=
+      ( cbs cfv wcel w3a cplusg co cc0 csterm cqs cxp wf simp1 cpln cvv vd vc
+      va vb cqus wceq a1i tmdlqbas tmdler tmdlqex cv tmdlcadd wa stermplncl
+      adantl tmdlqadd eqid qusaddf syl simp2 tmdlbas eleqtrd simp3 fovcdm
+      syl3anc eleqtrrd ) AHGUCUDZUEZIWCUEZUFZHIGUGUDZUHZUIUJUDZDUKZWCWFWJWJULWJ
+      WGUMZHWJUEIWJUEWHWJUEWFAWKAWDWEUNZADCWGUOGWIUPUQURUSUTGCDVAUHVBAUBVCWICUC
+      UDVBACFUAVDVCABDEJKLMNOPQRSVECUPUEACFUAVFVCABUSVGUTVGURVGZUQVGZDEJKLMNOPQ
+      RSVHWMWIUEWNWIUEVIWMWNUOUHWIUEAWMWNUIVJVKCFUAVLWGVMVNVOWFHWCWJAWDWEVPWFAW
+      CWJVBWLABCDEFGJKLMNOPQRSTUAUBVQVOZVRWFIWCWJAWDWEVSWOVRHIWJWJWJWGVTWAWOWB
+      $.
+  $}
+
+  ${
+    $d a b c d p u xO yO $.
+    $d a ph $.
+    $d a A $.
+    $d a B $.
+    $d a H $.
+    $d a L $.
+    $d a Q $.
+    $d a R $.
+    $d a W $.
+    $d b ph $.
+    $d b A $.
+    $d b B $.
+    $d b H $.
+    $d b L $.
+    $d b Q $.
+    $d b R $.
+    $d b W $.
+    $d c ph $.
+    $d c A $.
+    $d c B $.
+    $d c H $.
+    $d c L $.
+    $d c Q $.
+    $d c R $.
+    $d c W $.
+    $d d ph $.
+    $d d A $.
+    $d d B $.
+    $d d H $.
+    $d d L $.
+    $d d Q $.
+    $d d R $.
+    $d d W $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO H $.
+    tmdlmul.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlmul.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlmul.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlmul.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlmul.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlmul.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlmul.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlmul.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlmul.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdlmul.hw $e |- W = ( Q /s R ) $.
+    $( The multiplication of the Henkin term model on classes of closed
+       terms, by ~ qusmulval .  This is part of the Henkin term model, with no
+       Lean counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlmul $p |- ( ( ph /\ A e. ( STerm ` 0 ) /\ B e. ( STerm ` 0 ) ) -> (
+        [ A ] R ( .r ` W ) [ B ] R ) = [ ( A .n B ) ] R ) $=
+      ( cmulr cfv cmun cc0 csterm cvv vd vc va vb cqus co wceq a1i cbs tmdlqbas
+      tmdler wcel tmdlqex cv tmdlcmul wa stermmuncl adantl tmdlqmul eqid
+      qusmulval ) AFEIUCUDZUEIUFUGUDZCDUHUIUJUKULIEFUMUNUOAUBUPVKEUQUDUOAEHUAUR
+      UPABFGJKLMNOPQRSUSEUHUTAEHUAVAUPABUKVBULVBUJVBZUIVBZFGJKLMNOPQRSVCVLVKUTV
+      MVKUTVDVLVMUEUNVKUTAVLVMUFVEVFEHUAVGVJVHVI $.
+  $}
+
+  ${
+    $d a b c d p u xO yO $.
+    $d a ph $.
+    $d a H $.
+    $d a L $.
+    $d a Q $.
+    $d a R $.
+    $d a W $.
+    $d a X $.
+    $d a Y $.
+    $d b ph $.
+    $d b H $.
+    $d b L $.
+    $d b Q $.
+    $d b R $.
+    $d b W $.
+    $d b X $.
+    $d b Y $.
+    $d c ph $.
+    $d c H $.
+    $d c L $.
+    $d c Q $.
+    $d c R $.
+    $d c W $.
+    $d c X $.
+    $d c Y $.
+    $d d ph $.
+    $d d H $.
+    $d d L $.
+    $d d Q $.
+    $d d R $.
+    $d d W $.
+    $d d X $.
+    $d d Y $.
+    $d p ph $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO H $.
+    $d xO X $.
+    $d xO Y $.
+    $d yO ph $.
+    $d yO H $.
+    $d yO X $.
+    $d yO Y $.
+    tmdlmulcl.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlmulcl.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlmulcl.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlmulcl.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlmulcl.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlmulcl.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlmulcl.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlmulcl.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlmulcl.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdlmulcl.hw $e |- W = ( Q /s R ) $.
+    $( The multiplication of the Henkin term model is closed, by ~ qusmulf .
+       This is part of the Henkin term model, with no Lean counterpart
+       (Foundation proves completeness by proof search).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlmulcl $p |- ( ( ph /\ X e. ( Base ` W ) /\ Y e. ( Base ` W ) ) -> (
+        X ( .r ` W ) Y ) e. ( Base ` W ) ) $=
+      ( cbs cfv wcel w3a cmulr co cc0 csterm cqs cxp wf simp1 cmun cvv vd vc va
+      vb cqus wceq a1i tmdlqbas tmdler tmdlqex cv tmdlcmul wa stermmuncl adantl
+      tmdlqmul eqid qusmulf syl simp2 tmdlbas eleqtrd simp3 fovcdm syl3anc
+      eleqtrrd ) AHGUCUDZUEZIWCUEZUFZHIGUGUDZUHZUIUJUDZDUKZWCWFWJWJULWJWGUMZHWJ
+      UEIWJUEWHWJUEWFAWKAWDWEUNZADCWGUOGWIUPUQURUSUTGCDVAUHVBAUBVCWICUCUDVBACFU
+      AVDVCABDEJKLMNOPQRSVECUPUEACFUAVFVCABUSVGUTVGURVGZUQVGZDEJKLMNOPQRSVHWMWI
+      UEWNWIUEVIWMWNUOUHWIUEAWMWNUIVJVKCFUAVLWGVMVNVOWFHWCWJAWDWEVPWFAWCWJVBWLA
+      BCDEFGJKLMNOPQRSTUAUBVQVOZVRWFIWCWJAWDWEVSWOVRHIWJWJWJWGVTWAWOWB $.
+  $}
+
+  ${
+    $d p u xO yO $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p C $.
+    $d p D $.
+    $d p H $.
+    $d p R $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO C $.
+    $d xO D $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO C $.
+    $d yO D $.
+    $d yO H $.
+    tmdlceq.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlceq.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlceq.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlceq.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlceq.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlceq.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlceq.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( Membership of an equation in ` H ` is compatible with provable
+       equality, since ` R ` is an equivalence relation by ~ tmdler .  This is
+       part of the Henkin term model, with no Lean counterpart (Foundation
+       proves completeness by proof search).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlceq $p |- ( ph -> ( ( A R C /\ B R D ) -> ( ( A =n B ) e. H -> ( C
+        =n D ) e. H ) ) ) $=
+      ( wbr wa ceqn co wcel wi cc0 csterm cfv wer id tmdler syl adantr simpr
+      simpld ersym tmdlrbr sylib simprd jca sylibr ertr mpd ex ) ACEGSZDFGSZTZC
+      DUAUBHUCZEFUAUBHUCZUDAVFTZVGVHVIVGTZEUEUFUGZUCZFVKUCZTZVHVJEFGSZVNVHTVJED
+      GSZVETVOVJVPVEVJECGSZCDGSZTVPVJVQVRVJCEGVKVIVKGUHZVGAVSVFAAVSAUIABGHIJKLM
+      NOPQRUJUKULULZVIVDVGVIVDVEAVFUMZUNZULUOVJCVKUCZDVKUCZTZVGTVRVJWEVGVJWCWDV
+      IWCVGVIWCVLVIWCVLTZCEUAUBHUCZVIVDWFWGTWBCEGHJKRUPUQUNUNULVIWDVGVIWDVMVIWD
+      VMTZDFUAUBHUCZVIVEWHWITVIVDVEWAURZDFGHJKRUPUQUNUNULUSVIVGUMUSCDGHJKRUPUTU
+      SVJECDGVKVTVAVBVIVEVGWJULUSVJEDFGVKVTVAVBEFGHJKRUPUQURVCVC $.
+  $}
+
+  ${
+    $d p u xO yO $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p C $.
+    $d p D $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO C $.
+    $d xO D $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO C $.
+    $d yO D $.
+    $d yO H $.
+    tmdllcomp.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdllcomp.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdllcomp.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdllcomp.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdllcomp.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdllcomp.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdllcomp.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdllcomp.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdllcomp.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdllcomp.hw $e |- W = ( Q /s R ) $.
+    $( The order ` L ` of closed terms is compatible with provable equality.
+       This is part of the Henkin term model, with no Lean counterpart
+       (Foundation proves completeness by proof search).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdllcomp $p |- ( ph -> ( ( A R C /\ B R D ) -> ( A L B <-> C L D ) ) )
+        $=
+      ( wbr wa wb cltn co wcel ceqn wo wi simpr id adantr tmdlclt syl mpd cc0
+      csterm cfv wer tmdler simpld ersym simprd jca impbid tmdlceq orbi12d
+      tmdllbr a1i tmdlrbr sylib ibar bitr4d 3bitr4d ex ) ACEHUEZDFHUEZUFZCDJUEZ
+      EFJUEZUGAWBUFZCDUHUIIUJZCDUKUIIUJZULZEFUHUIIUJZEFUKUIIUJZULZWCWDWEWFWIWGW
+      JWEWFWIWEWBWFWIUMZAWBUNZWEAWBWLUMAAWBAUOZUPZABCDEFHILMNOPQRSTUAUQURUSWEEC
+      HUEZFDHUEZUFZWIWFUMZWEWPWQWECEHUTVAVBZAWTHVCZWBAAXAWNABHILMNOPQRSTUAVDURU
+      PZWEVTWAWMVEZVFWEDFHWTXBWEVTWAWMVGZVFVHZWEAWRWSUMWOABEFCDHILMNOPQRSTUAUQU
+      RUSVIWEWGWJWEWBWGWJUMZWMWEAWBXFUMWOABCDEFHILMNOPQRSTUAVJURUSWEWRWJWGUMZXE
+      WEAWRXGUMWOABEFCDHILMNOPQRSTUAVJURUSVIVKWEWCCWTUJZDWTUJZUFZWHUFZWHWCXKUGW
+      ECDIJMNUBVLVMWEXJWHXKUGWEXHXIWEXHEWTUJZWEXHXLUFZCEUKUIIUJZWEVTXMXNUFXCCEH
+      IMNUAVNVOVEZVEWEXIFWTUJZWEXIXPUFZDFUKUIIUJZWEWAXQXRUFXDDFHIMNUAVNVOVEZVEV
+      HXJWHVPURVQWEWDXLXPUFZWKUFZWKWDYAUGWEEFIJMNUBVLVMWEXTWKYAUGWEXLXPWEXHXLXO
+      VGWEXIXPXSVGVHXTWKVPURVQVRVS $.
+  $}
+
+  ${
+    $d a b c d p u x xO yO $.
+    $d a ph $.
+    $d a A $.
+    $d a B $.
+    $d a H $.
+    $d a L $.
+    $d a Q $.
+    $d a R $.
+    $d a W $.
+    $d b ph $.
+    $d b A $.
+    $d b B $.
+    $d b H $.
+    $d b L $.
+    $d b Q $.
+    $d b R $.
+    $d b W $.
+    $d c ph $.
+    $d c A $.
+    $d c B $.
+    $d c H $.
+    $d c L $.
+    $d c Q $.
+    $d c R $.
+    $d c W $.
+    $d d ph $.
+    $d d A $.
+    $d d B $.
+    $d d H $.
+    $d d L $.
+    $d d Q $.
+    $d d R $.
+    $d d W $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u H $.
+    $d x ph $.
+    $d x A $.
+    $d x B $.
+    $d x H $.
+    $d x L $.
+    $d x Q $.
+    $d x R $.
+    $d x W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO H $.
+    tmdlle.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlle.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlle.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlle.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdlle.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlle.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlle.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlle.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlle.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdlle.hw $e |- W = ( Q /s R ) $.
+    $( The order relation of the Henkin term model on classes of closed
+       terms, by ~ imasleval .  This is part of the Henkin term model, with no
+       Lean counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlle $p |- ( ( ph /\ A e. ( STerm ` 0 ) /\ B e. ( STerm ` 0 ) ) -> (
+        [ A ] R ( le ` W ) [ B ] R <-> ( ( A <n B ) e. H \/ ( A =n B ) e. H ) )
+        ) $=
+      ( cc0 csterm cfv wcel w3a vx cv cec cmpt cple wbr cltn co ceqn wo cqs cvv
+      va vb vc vd cqus wceq a1i cbs tmdlqbas eqid tmdlrex tmdlqex qusval quslem
+      tmdlqle wa wb simpr simpld simp2 adantr tmdlfv syl simp3 3eqtr3d wer
+      simp1 tmdler erth mpbird simprd jca wi tmdllcomp mpd ex imasleval breq12d
+      tmdllbr ibar bitr4d 3bitr3d ) ACUCUDUEZUFZDXBUFZUGZCUHXBUHUIFUJUKZUEZDXFU
+      EZIULUEZUMCDHUMZCFUJZDFUJZXIUMCDUNUOGUFCDUPUOGUFUQZAXBFUREIXFXIHXBCDUSUTV
+      AVBVCAUHFEIXFXBUSUSIEFVDUOVEAUBVFZXBEVGUEVEAEHUAVHVFZXFVIZFUSUFAFGKLSVJVF
+      ZEUSUFAEHUAVKVFZVLXOAUHFEIXFXBUSUSXNXOXPXQXRVMXRXIVIEGHKLTUAVNAUTUIZXBUFZ
+      VAUIZXBUFZVOZVBUIZXBUFZVCUIZXBUFZVOZUGZXSXFUEZYDXFUEZVEZYAXFUEZYFXFUEZVEZ
+      VOZXSYAHUMYDYFHUMVPZYIYPVOZXSYDFUMZYAYFFUMZVOZYQYRYSYTYRYSXSFUJZYDFUJZVEY
+      RYJYKUUBUUCYRYLYOYIYPVQZVRYRXTYJUUBVEYIXTYPYIXTYBAYCYHVSZVRVTZUHXSFGKLSWA
+      WBYRYEYKUUCVEYIYEYPYIYEYGAYCYHWCZVRVTUHYDFGKLSWAWBWDYRXSYDFXBYIXBFWEZYPYI
+      AUUHAYCYHWFZABFGJKLMNOPQRSWGWBVTZUUFWHWIYRYTYAFUJZYFFUJZVEYRYMYNUUKUULYRY
+      LYOUUDWJYRYBYMUUKVEYIYBYPYIXTYBUUEWJVTZUHYAFGKLSWAWBYRYGYNUULVEYIYGYPYIYE
+      YGUUGWJVTUHYFFGKLSWAWBWDYRYAYFFXBUUJUUMWHWIWKYRAUUAYQWLYIAYPUUIVTABXSYAYD
+      YFEFGHIJKLMNOPQRSTUAUBWMWBWNWOWPXEXGXKXHXLXIXEXCXGXKVEAXCXDVSZUHCFGKLSWAW
+      BXEXDXHXLVEAXCXDWCZUHDFGKLSWAWBWQXEXJXCXDVOZXMVOZXMXJUUQVPXECDGHKLTWRVFXE
+      UUPXMUUQVPXEXCXDUUNUUOWKUUPXMWSWBWTXA $.
+  $}
+
+  ${
+    $d x y $.
+    $d x A $.
+    $d y A $.
+    $d x R $.
+    $d y R $.
+    $d x ch $.
+    $d y ps $.
+    tmdlralqs.rq1 $e |- R e. _V $.
+    tmdlralqs.rq2 $e |- ( x = [ y ] R -> ( ps <-> ch ) ) $.
+    $( A universal quantifier over a quotient set is a universal quantifier
+       over the representatives.  This is part of the Henkin term model, with
+       no Lean counterpart (Foundation proves completeness by proof search).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlralqs $p |- ( A. x e. ( A /. R ) ps <-> A. y e. A ch ) $=
+      ( cqs wral cv wcel cec wi ecelqsi rspcv syl com12 ralrimiv wceq wrex
+      elqsi wa r19.29 biimparc a1i rexlimiv sylan2 ralrimiva impbii ) ACEFIZJZB
+      DEJZULBDEDKZELZULBUOUNFMZUKLULBNEUNFGOABCUPUKHPQRSUMACUKCKZUKLUMUQUPTZDEU
+      AZADEUQFUBUMUSUCBURUCZDEUAABURDEUDUTADEUTANUOURABHUEUFUGQUHUIUJ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x A $.
+    $d y A $.
+    $d x R $.
+    $d y R $.
+    $d x ch $.
+    $d y ps $.
+    tmdlrexqs.rq1 $e |- R e. _V $.
+    tmdlrexqs.rq2 $e |- ( x = [ y ] R -> ( ps <-> ch ) ) $.
+    $( An existential quantifier over a quotient set is an existential
+       quantifier over the representatives, by ~ tmdlralqs .  This is part of
+       the Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlrexqs $p |- ( E. x e. ( A /. R ) ps <-> E. y e. A ch ) $=
+      ( wn cqs wral wrex cv cec wceq notbid tmdlralqs notbii dfrex2 3bitr4i ) A
+      IZCEFJZKZIBIZDEKZIACUBLBDELUCUEUAUDCDEFGCMDMFNOABHPQRACUBSBDEST $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    tmdliadd0.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdliadd0.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdliadd0.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdliadd0.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdliadd0.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdliadd0.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( Instance of the PA minus axiom ~ pamnadd0 (zero is a right identity)
+       at closed terms, in ` H ` .  This is part of the Henkin term model, with
+       no Lean counterpart (Foundation proves completeness by proof search).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdliadd0 $p |- ( ( ph /\ A e. ( STerm ` 0 ) ) -> ( ( A +n 0n ) =n A )
+        e. H ) $=
+      ( cc0 csterm cfv wcel wa czeron cpln co ceqn cprvn wbr cbvar cfsubst c1
+      csform caln w3a clt 0lt1 a1i cn0 wb 1nn0 0nn0 jca stermbvar syl mpbird
+      stermzero stermplncl eqthnpsfeq simpr cpamn wss simpl pamnadd0 sseldd
+      pamnadd0sf tmdlprv mpbid 3jca prvnqai ctsubst wceq eqthnpstm eqthnpsbeq
+      stermelnn0 tsubstpln tsubstbvar eqthnptsb oveq12d eqtrd breqtrd ) ACLMNZO
+      ZPZCQRSZCTSZDOZDWIUAUBZWGDLCLUCNZQRSZWLTSZUDNSZWIUAWGWNUEUFNOZWFDWNUGNZUA
+      UBZUHDWOUAUBWGWPWFWRWGWMUEMNZOZWLWSOZPZWPWGWTXAWGXAQWSOZPWTWGXAXCWGXALUEU
+      IUBZXDWGUJUKWGUEULOZLULOZPXAXDUMWGXEXFXEWGUNUKZXFWGUOUKZUPLUEUQURUSZWGXEX
+      CXGUEUTURZUPWLQUEVAURXIUPZWMWLUEVBURAWFVCZWGWQDOZWRWGVDDWQWGAVDDVEAWFVFZK
+      URWQVDOWGVGUKVHWGAWQLUFNZOZPXMWRUMWGAXPXNXPWGVIUKUPABWQDEFGHIJKVJURVKVLWN
+      DCVMURWGWOWMLCVNSZNZWLXQNZTSZWIWGXBCWSOZXFPZPWOXTVOWGXBYBXKWGYAXFWGWFXEPY
+      AWGWFXEXLXGUPCUEVPURXHUPUPWMWLCLUEVQURWGXRWHXSCTWGXRXSQXQNZRSZWHWGXFCULOZ
+      PZWLULOZQULOZPZPXRYDVOWGYFYIWGXFYEXHWGWFYEXLCLVRURZUPZWGYGYHWGXAYGXIWLUEV
+      RURWGXCYHXJQUEVRURUPUPWLQCLVSURWGXSCYCQRWGYFXSCVOYKCLVTURZWGQWEOZYEXFUHYC
+      QVOWGYMYEXFWGXFYMXHLUTURZYJXHVLQCLWAURWBWCYLWBWCWDWGAWIXOOZPWJWKUMWGAYOXN
+      WGWHWEOZWFPYOWGYPWFWGWFYMPYPWGWFYMXLYNUPCQLVAURXLUPWHCLVBURUPABWIDEFGHIJK
+      VJURUS $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    tmdliaddcom.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdliaddcom.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H )
+      ) $.
+    tmdliaddcom.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdliaddcom.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p
+      ) e. H ) ) $.
+    tmdliaddcom.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H ->
+      E. u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdliaddcom.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( Instance of the PA minus axiom ~ pamnaddcom (commutativity of
+       addition) at closed terms, in ` H ` .  This is part of the Henkin term
+       model, with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdliaddcom $p |- ( ( ph /\ ( A e. ( STerm ` 0 ) /\ B e. ( STerm ` 0 )
+        ) ) -> ( ( A +n B ) =n ( B +n A ) ) e. H ) $=
+      ( cc0 csterm cfv wcel wa cpln co ceqn cprvn wbr c1 cbvar cfsubst csform
+      caln w3a caddc c2 clt 1lt2 a1i cn0 wb 2nn0 1nn0 jca stermbvar syl mpbird
+      2pos 0nn0 stermplncl eqthnpsfeq wceq 1p1e2 fveq2d eleqtrrd simpr simpld
+      eqthnpstm sformopsubstlw simprd cpamn wss simpl pamnaddcom sseldd
+      pamnaddcomsf tmdlprv mpbid 3jca eqthnpai2 prvnqai ctsubst eqthnpsbeq
+      stermelnn0 tsubstpln tsubstbvar wne 0re 0lt1 ltneii wi tsubstbvarne mpd
+      oveq12d eqtrd oveqd eqthnptsb breqtrd ) ACMNOZPZDXCPZQZQZCDRSZDCRSZTSZEPZ
+      EXJUAUBZXGEMDUCCUCUDOZMUDOZRSZXNXMRSZTSZUEOSZUEOZSZXJUAXGXRUCUFOPZXEEXRUG
+      OUAUBZUHEXTUAUBXGYAXEYBXGXQUCUCUISZUFOZPZCUCNOPZQYAXGYEYFXGXQUJUFOZYDXGXO
+      UJNOZPZXPYHPZQZXQYGPZXGYIYJXGXMYHPZXNYHPZQYIXGYMYNXGYMUCUJUKUBZYOXGULUMXG
+      UJUNPZUCUNPZQYMYOUOXGYPYQYPXGUPUMZYQXGUQUMZURUCUJUSUTVAZXGYNMUJUKUBZUUAXG
+      VBUMXGYPMUNPZQYNUUAUOXGYPUUBYRUUBXGVCUMZURMUJUSUTVAZURXMXNUJVDUTXGYNYMQYJ
+      XGYNYMUUDYTURXNXMUJVDUTURZXOXPUJVEUTZXGYCUJUFYCUJVFXGVGUMVHVIXGXDYQQYFXGX
+      DYQXGXDXEAXFVJZVKZYSURCUCVLUTURXQCUCVMUTXGXDXEUUGVNZXGYLXDEXQUGOUGOZUAUBZ
+      UHYBXGYLXDUUKUUFUUHXGUUJEPZUUKXGVOEUUJXGAVOEVPAXFVQZLUTUUJVOPXGVRUMVSXGAU
+      UJMUFOZPZQUULUUKUOXGAUUOUUMUUOXGVTUMURABUUJEFGHIJKLWAUTWBWCXQECWDUTWCXRED
+      WEUTXGXTMDCXNRSZXNCRSZTSZUEOZSZXJXGXSUUSMDXGXRUURUEXGXRXOUCCWFSZOZXPUVAOZ
+      TSZUURXGYKCYHPZYQQZQXRUVDVFXGYKUVFUUEXGUVEYQXGXDYPQUVEXGXDYPUUHYRURCUJVLU
+      TZYSURURXOXPCUCUJWGUTXGUVBUUPUVCUUQTXGUVBXMUVAOZXNUVAOZRSZUUPXGYQCUNPZQZX
+      MUNPZXNUNPZQZQUVBUVJVFXGUVLUVOXGYQUVKYSXGXDUVKUUHCMWHUTZURZXGUVMUVNXGYMUV
+      MYTXMUJWHUTZXGYNUVNUUDXNUJWHUTZURURXMXNCUCWIUTXGUVHCUVIXNRXGUVLUVHCVFUVQC
+      UCWJUTZXGMUCWKZUVIXNVFZUWAXGMUCWLWMWNUMXGYQUVKUUBUHUWAUWBWOXGYQUVKUUBYSUV
+      PUUCWCMCUCWPUTWQZWRWSXGUVCUVIUVHRSZUUQXGUVLUVNUVMQZQUVCUWDVFXGUVLUWEUVQXG
+      UVNUVMUVSUVRURURXNXMCUCWIUTXGUVIXNUVHCRUWCUVTWRWSWRWSVHWTXGUUTUUPMDWFSZOZ
+      UUQUWFOZTSZXJXGUUPYHPZUUQYHPZQZDYHPZUUBQZQUUTUWIVFXGUWLUWNXGUWJUWKXGUVEYN
+      QUWJXGUVEYNUVGUUDURCXNUJVDUTXGYNUVEQUWKXGYNUVEUUDUVGURXNCUJVDUTURXGUWMUUB
+      XGXEYPQUWMXGXEYPUUIYRURDUJVLUTUUCURURUUPUUQDMUJWGUTXGUWGXHUWHXITXGUWGCUWF
+      OZXNUWFOZRSZXHXGUUBDUNPZQZUVKUVNQZQUWGUWQVFXGUWSUWTXGUUBUWRUUCXGXEUWRUUID
+      MWHUTZURZXGUVKUVNUVPUVSURURCXNDMWIUTXGUWOCUWPDRXGXDUWRUUBUHUWOCVFXGXDUWRU
+      UBUUHUXAUUCWCCDMXAUTZXGUWSUWPDVFUXBDMWJUTZWRWSXGUWHUWPUWORSZXIXGUWSUVNUVK
+      QZQUWHUXEVFXGUWSUXFUXBXGUVNUVKUVSUVPURURXNCDMWIUTXGUWPDUWOCRUXDUXCWRWSWRW
+      SWSXBXGAXJUUNPZQXKXLUOXGAUXGUUMXGXHXCPZXIXCPZQUXGXGUXHUXIXGXFUXHUUGCDMVDU
+      TXGXEXDQUXIXGXEXDUUIUUHURDCMVDUTURXHXIMVEUTURABXJEFGHIJKLWAUTVA $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    tmdlimul1.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlimul1.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlimul1.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlimul1.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlimul1.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlimul1.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( Instance of the PA minus axiom ~ pamnmul1 (one is a right identity)
+       at closed terms, in ` H ` .  This is part of the Henkin term model, with
+       no Lean counterpart (Foundation proves completeness by proof search).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlimul1 $p |- ( ( ph /\ A e. ( STerm ` 0 ) ) -> ( ( A .n 1n ) =n A )
+        e. H ) $=
+      ( cc0 csterm cfv wcel wa conen cmun co ceqn cprvn wbr cbvar cfsubst c1
+      csform caln w3a clt 0lt1 a1i cn0 wb 1nn0 0nn0 jca stermbvar syl mpbird
+      stermone stermmuncl eqthnpsfeq simpr cpamn wss simpl pamnmul1 sseldd
+      pamnmul1sf tmdlprv mpbid 3jca prvnqai ctsubst wceq eqthnpstm eqthnpsbeq
+      stermelnn0 tsubstmun tsubstbvar eqthnptsb oveq12d eqtrd breqtrd ) ACLMNZO
+      ZPZCQRSZCTSZDOZDWIUAUBZWGDLCLUCNZQRSZWLTSZUDNSZWIUAWGWNUEUFNOZWFDWNUGNZUA
+      UBZUHDWOUAUBWGWPWFWRWGWMUEMNZOZWLWSOZPZWPWGWTXAWGXAQWSOZPWTWGXAXCWGXALUEU
+      IUBZXDWGUJUKWGUEULOZLULOZPXAXDUMWGXEXFXEWGUNUKZXFWGUOUKZUPLUEUQURUSZWGXEX
+      CXGUEUTURZUPWLQUEVAURXIUPZWMWLUEVBURAWFVCZWGWQDOZWRWGVDDWQWGAVDDVEAWFVFZK
+      URWQVDOWGVGUKVHWGAWQLUFNZOZPXMWRUMWGAXPXNXPWGVIUKUPABWQDEFGHIJKVJURVKVLWN
+      DCVMURWGWOWMLCVNSZNZWLXQNZTSZWIWGXBCWSOZXFPZPWOXTVOWGXBYBXKWGYAXFWGWFXEPY
+      AWGWFXEXLXGUPCUEVPURXHUPUPWMWLCLUEVQURWGXRWHXSCTWGXRXSQXQNZRSZWHWGXFCULOZ
+      PZWLULOZQULOZPZPXRYDVOWGYFYIWGXFYEXHWGWFYEXLCLVRURZUPZWGYGYHWGXAYGXIWLUEV
+      RURWGXCYHXJQUEVRURUPUPWLQCLVSURWGXSCYCQRWGYFXSCVOYKCLVTURZWGQWEOZYEXFUHYC
+      QVOWGYMYEXFWGXFYMXHLUTURZYJXHVLQCLWAURWBWCYLWBWCWDWGAWIXOOZPWJWKUMWGAYOXN
+      WGWHWEOZWFPYOWGYPWFWGWFYMPYPWGWFYMXLYNUPCQLVAURXLUPWHCLVBURUPABWIDEFGHIJK
+      VJURUS $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    tmdlimulcom.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlimulcom.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H )
+      ) $.
+    tmdlimulcom.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlimulcom.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p
+      ) e. H ) ) $.
+    tmdlimulcom.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H ->
+      E. u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlimulcom.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( Instance of the PA minus axiom ~ pamnmulcom (commutativity of
+       multiplication) at closed terms, in ` H ` .  This is part of the Henkin
+       term model, with no Lean counterpart (Foundation proves completeness by
+       proof search).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    tmdlimulcom $p |- ( ( ph /\ ( A e. ( STerm ` 0 ) /\ B e. ( STerm ` 0 )
+        ) ) -> ( ( A .n B ) =n ( B .n A ) ) e. H ) $=
+      ( cc0 csterm cfv wcel wa cmun co ceqn cprvn wbr c1 cbvar cfsubst csform
+      caln w3a caddc c2 clt 1lt2 a1i cn0 wb 2nn0 1nn0 jca stermbvar syl mpbird
+      2pos 0nn0 stermmuncl eqthnpsfeq wceq 1p1e2 fveq2d eleqtrrd simpr simpld
+      eqthnpstm sformopsubstlw simprd cpamn wss simpl pamnmulcom sseldd
+      pamnmulcomsf tmdlprv mpbid 3jca eqthnpai2 prvnqai ctsubst eqthnpsbeq
+      stermelnn0 tsubstmun tsubstbvar wne 0re 0lt1 ltneii wi tsubstbvarne mpd
+      oveq12d eqtrd oveqd eqthnptsb breqtrd ) ACMNOZPZDXCPZQZQZCDRSZDCRSZTSZEPZ
+      EXJUAUBZXGEMDUCCUCUDOZMUDOZRSZXNXMRSZTSZUEOSZUEOZSZXJUAXGXRUCUFOPZXEEXRUG
+      OUAUBZUHEXTUAUBXGYAXEYBXGXQUCUCUISZUFOZPZCUCNOPZQYAXGYEYFXGXQUJUFOZYDXGXO
+      UJNOZPZXPYHPZQZXQYGPZXGYIYJXGXMYHPZXNYHPZQYIXGYMYNXGYMUCUJUKUBZYOXGULUMXG
+      UJUNPZUCUNPZQYMYOUOXGYPYQYPXGUPUMZYQXGUQUMZURUCUJUSUTVAZXGYNMUJUKUBZUUAXG
+      VBUMXGYPMUNPZQYNUUAUOXGYPUUBYRUUBXGVCUMZURMUJUSUTVAZURXMXNUJVDUTXGYNYMQYJ
+      XGYNYMUUDYTURXNXMUJVDUTURZXOXPUJVEUTZXGYCUJUFYCUJVFXGVGUMVHVIXGXDYQQYFXGX
+      DYQXGXDXEAXFVJZVKZYSURCUCVLUTURXQCUCVMUTXGXDXEUUGVNZXGYLXDEXQUGOUGOZUAUBZ
+      UHYBXGYLXDUUKUUFUUHXGUUJEPZUUKXGVOEUUJXGAVOEVPAXFVQZLUTUUJVOPXGVRUMVSXGAU
+      UJMUFOZPZQUULUUKUOXGAUUOUUMUUOXGVTUMURABUUJEFGHIJKLWAUTWBWCXQECWDUTWCXRED
+      WEUTXGXTMDCXNRSZXNCRSZTSZUEOZSZXJXGXSUUSMDXGXRUURUEXGXRXOUCCWFSZOZXPUVAOZ
+      TSZUURXGYKCYHPZYQQZQXRUVDVFXGYKUVFUUEXGUVEYQXGXDYPQUVEXGXDYPUUHYRURCUJVLU
+      TZYSURURXOXPCUCUJWGUTXGUVBUUPUVCUUQTXGUVBXMUVAOZXNUVAOZRSZUUPXGYQCUNPZQZX
+      MUNPZXNUNPZQZQUVBUVJVFXGUVLUVOXGYQUVKYSXGXDUVKUUHCMWHUTZURZXGUVMUVNXGYMUV
+      MYTXMUJWHUTZXGYNUVNUUDXNUJWHUTZURURXMXNCUCWIUTXGUVHCUVIXNRXGUVLUVHCVFUVQC
+      UCWJUTZXGMUCWKZUVIXNVFZUWAXGMUCWLWMWNUMXGYQUVKUUBUHUWAUWBWOXGYQUVKUUBYSUV
+      PUUCWCMCUCWPUTWQZWRWSXGUVCUVIUVHRSZUUQXGUVLUVNUVMQZQUVCUWDVFXGUVLUWEUVQXG
+      UVNUVMUVSUVRURURXNXMCUCWIUTXGUVIXNUVHCRUWCUVTWRWSWRWSVHWTXGUUTUUPMDWFSZOZ
+      UUQUWFOZTSZXJXGUUPYHPZUUQYHPZQZDYHPZUUBQZQUUTUWIVFXGUWLUWNXGUWJUWKXGUVEYN
+      QUWJXGUVEYNUVGUUDURCXNUJVDUTXGYNUVEQUWKXGYNUVEUUDUVGURXNCUJVDUTURXGUWMUUB
+      XGXEYPQUWMXGXEYPUUIYRURDUJVLUTUUCURURUUPUUQDMUJWGUTXGUWGXHUWHXITXGUWGCUWF
+      OZXNUWFOZRSZXHXGUUBDUNPZQZUVKUVNQZQUWGUWQVFXGUWSUWTXGUUBUWRUUCXGXEUWRUUID
+      MWHUTZURZXGUVKUVNUVPUVSURURCXNDMWIUTXGUWOCUWPDRXGXDUWRUUBUHUWOCVFXGXDUWRU
+      UBUUHUXAUUCWCCDMXAUTZXGUWSUWPDVFUXBDMWJUTZWRWSXGUWHUWPUWORSZXIXGUWSUVNUVK
+      QZQUWHUXEVFXGUWSUXFUXBXGUVNUVKUVSUVPURURXNCDMWIUTXGUWPDUWOCRUXDUXCWRWSWRW
+      SWSXBXGAXJUUNPZQXKXLUOXGAUXGUUMXGXHXCPZXIXCPZQUXGXGUXHUXIXGXFUXHUUGCDMVDU
+      TXGXEXDQUXIXGXEXDUUIUUHURDCMVDUTURXHXIMVEUTURABXJEFGHIJKLWAUTVA $.
+  $}
+
+  ${
+    $d p u $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d u ph $.
+    $d u A $.
+    $d u H $.
+    tmdlirr.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlirr.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlirr.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlirr.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlirr.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlirr.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( No closed term is provably less than itself in ` H ` , by the PA
+       minus axiom ~ pamnltirr .  This is part of the Henkin term model, with
+       no Lean counterpart (Foundation proves completeness by proof search).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlirr $p |- ( ( ph /\ A e. ( STerm ` 0 ) ) -> -. ( A <n A ) e. H ) $=
+      ( cc0 csterm cfv wcel wa cltn co cfneg wn cbvar cnltn cfsubst cn0 wceq c1
+      clt wbr 0lt1 a1i wb 1nn0 0nn0 jca stermbvar syl mpbird stermelnn0 fneglt
+      fveq2d oveqd csform w3a eqthnpsflt simpr eqthnpstm 3jca sfnegopsubst
+      ctsubst eqthnpsblt tsubstbvar oveq12d eqtrd eqtr3d cv wral caln cpamn wss
+      simpl pamnltirr sseldd sformnlt tmdlal mpbid eqidd id oveq123d eleq12d
+      rspcv sylc eqeltrrd tmdlneg ) ACLMNZOZPZCCQRZSNZDOZWQDOTZWPLCLUANZXAUBRZU
+      CNZRZWRDWPLCXAXAQRZSNZUCNZRZXDWRWPXGXCLCWPXFXBUCWPXAUDOZXIPXFXBUEWPXIXIWP
+      XAUFMNZOZXIWPXKLUFUGUHZXLWPUIUJWPUFUDOZLUDOZPXKXLUKWPXMXNXMWPULUJZXNWPUMU
+      JZUNLUFUOUPUQZXAUFURUPZXRUNXAXAUSUPUTVAWPXHLCXEUCNRZSNZWRWPXEUFVBNZOZCXJO
+      ZXNVCXHXTUEWPYBYCXNWPXKXKPZYBWPXKXKXQXQUNZXAXAUFVDUPWPWOXMPYCWPWOXMAWOVEZ
+      XOUNCUFVFUPZXPVGXECLUFVHUPWPXSWQSWPXSXALCVIRNZYHQRZWQWPYDYCXNPZPXSYIUEWPY
+      DYJYEWPYCXNYGXPUNUNXAXACLUFVJUPWPYHCYHCQWPXNCUDOZPYHCUEWPXNYKXPWPWOYKYFCL
+      URUPUNCLVKUPZYLVLVMUTVMVNWPWOLBVOZXCRZDOZBWNVPZXDDOZYFWPXBVQNZDOZYPWPVRDY
+      RWPAVRDVSAWOVTZKUPYRVROWPWAUJWBWPAXBYAOZPYSYPUKWPAUUAYTWPUUAYDYEWPXMXIXIV
+      CUUAYDUKWPXMXIXIXOXRXRVGXAXAUFWCUPUQUNABXBDEFGHIJKWDUPWEYOYQBCWNYMCUEZYNX
+      DDDUUBLLYMCXCXCUUBXCWFUUBLWFUUBWGWHUUBDWFWIWJWKWLWPAWQLVBNOZPWSWTUKWPAUUC
+      YTWPWOWOPUUCWPWOWOYFYFUNCCLVDUPUNABWQDEFGHIJKWMUPWE $.
+  $}
+
+  ${
+    $d p u xO yO $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u A $.
+    $d u B $.
+    $d u H $.
+    $d u L $.
+    $d u Q $.
+    $d u R $.
+    $d u W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO H $.
+    tmdllt.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdllt.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdllt.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdllt.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdllt.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdllt.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdllt.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdllt.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdllt.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdllt.hw $e |- W = ( Q /s R ) $.
+    $( The strict order of the Henkin term model on classes of closed terms:
+       ` ( lt `` W ) ` is the order ` ( le `` W ) ` minus the identity by ~
+       pltval , and an order atom in ` H ` excludes the equation by ~ tmdlirr .
+       This is part of the Henkin term model, with no Lean counterpart
+       (Foundation proves completeness by proof search).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdllt $p |- ( ( ph /\ A e. ( STerm ` 0 ) /\ B e. ( STerm ` 0 ) ) -> (
+        [ A ] R ( lt ` W ) [ B ] R <-> ( A <n B ) e. H ) ) $=
+      ( cc0 csterm cfv wcel w3a cec cplt wbr cltn co ceqn wn wa wo cple wne cvv
+      wb cqus ovex eqeltri a1i tmdlrex ecexg ax-mp eqid pltval syl3anc simp1
+      simp2 simp3 3jca tmdlle syl wceq tmdlrbr jca ibar bitr4d wer tmdler erth
+      bitr3d necon3bbid bicomd anbi12d bitrd pm5.61 adantr tmdlirr simpr wi
+      erref sylibr ersym tmdlclt mpd ex mtod pm4.71d ) ACUCUDUEZUFZDXCUFZUGZCFU
+      HZDFUHZIUIUEZUJZCDUKULGUFZCDUMULGUFZUNZUOZXKXFXJXKXLUPZXMUOZXNXFXJXGXHIUQ
+      UEZUJZXGXHURZUOZXPXFIUSUFZXGUSUFZXHUSUFZXJXTUTYAXFIEFVAULUSUBEFVAVBVCVDYB
+      XFFUSUFZYBFGKLSVEZCUSFVFVGVDYCXFYDYCYEDUSFVFVGVDUSUSUSXIIXQXGXHXQVHXIVHVI
+      VJXFXRXOXSXMXFXFXRXOUTXFAXDXEAXDXEVKZAXDXEVLZAXDXEVMZVNABCDEFGHIJKLMNOPQR
+      STUAUBVOVPXFXMXSXFXLXGXHXFCDFUJZXLXGXHVQXFYIXDXEUOZXLUOZXLYIYKUTXFCDFGKLS
+      VRZVDXFYJXLYKUTXFXDXEYGYHVSYJXLVTVPWAXFCDFXCXFAXCFWBZYFABFGJKLMNOPQRSWCVP
+      ZYGWDWEWFWGWHWIXPXNUTXFXKXLWJVDWIXFXKXMXFXKXMXFXKUOZXLCCUKULGUFZYOAXDUOYP
+      UNYOAXDXFAXKYFWKZXFXDXKYGWKZVSABCGJMNOPQRWLVPYOXLYPYOXLUOZXKYPYOXKXLXFXKW
+      MWKYSCCFUJZDCFUJZUOZXKYPWNZYSYTUUAYSCFXCYOYMXLXFYMXKYNWKWKZYOXDXLYRWKZWOY
+      SCDFXCUUDYSYKYIYSYJXLYSXDXEUUEYOXEXLXFXEXKYHWKWKVSYOXLWMVSYLWPWQVSYSAUUBU
+      UCWNYOAXLYQWKABCDCCFGJKLMNOPQRSWRVPWSWSWTXAWTXBWA $.
+  $}
+
+  ${
+    $d e p u x y xO yO $.
+    $d e ph $.
+    $d e H $.
+    $d e L $.
+    $d e Q $.
+    $d e R $.
+    $d e W $.
+    $d p ph $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u H $.
+    $d x ph $.
+    $d x H $.
+    $d x L $.
+    $d x Q $.
+    $d x R $.
+    $d x W $.
+    $d y ph $.
+    $d y H $.
+    $d y L $.
+    $d y Q $.
+    $d y R $.
+    $d y W $.
+    $d xO ph $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO H $.
+    tmdl0g.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdl0g.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdl0g.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdl0g.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdl0g.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdl0g.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdl0g.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdl0g.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdl0g.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdl0g.hw $e |- W = ( Q /s R ) $.
+    $( The zero of the Henkin term model is the class of ` 0n ` , by ~
+       ismgmid and the PA minus axioms in ` H ` .  This is part of the Henkin
+       term model, with no Lean counterpart (Foundation proves completeness by
+       proof search).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    tmdl0g $p |- ( ph -> ( 0g ` W ) = [ 0n ] R ) $=
+      ( czeron cec cbs cfv wcel vx cv cplusg co wceq wa wral c0g cc0 csterm cqs
+      cn0 0nn0 a1i stermzero syl tmdlrex ecelqsi id tmdlbas eleqtrrd vy cpln
+      w3a adantr simpr 3jca tmdladd wbr ceqn jca stermplncl tmdliaddcom tmdlrbr
+      sylibr tmdliadd0 wer tmdler ertr mpd erth mpbid eqtrd ralrimiva wb eqidd
+      oveq12d eqeq12d anbi12d tmdlralqs mpbird raleqdv ve eqid wrex ralbidv
+      rspcev ismgmid ) AUADUBZGUCUDZUEZXDUFUGZGUHUDZUIZXGUJZXGXDXHUIZXGUJZUKZUF
+      XEULZUKZGUMUDZXDUJAXFXNAXDUNUOUDZDUPZXEAUAXQUEZXDXRUEAUNUQUEZXSXTAURUSUNU
+      TVAZXQUADDEIJQVBZVCVAAAXEXRUJAVDZABCDEFGHIJKLMNOPQRSTVEVAZVFAXNXMUFXRULZA
+      YEXDVGUGZDUBZXHUIZYGUJZYGXDXHUIZYGUJZUKZVGXQULZAYLVGXQAYFXQUEZUKZYIYKYOYH
+      UAYFVHUIZDUBZYGYOAXSYNVIYHYQUJYOAXSYNAAYNYCVJZAXSYNYAVJZAYNVKZVLABUAYFCDE
+      FGHIJKLMNOPQRSTVMVAYOYPYFDVNZYQYGUJYOYPYFUAVHUIZDVNZUUBYFDVNZUKUUAYOUUCUU
+      DYOYPXQUEZUUBXQUEZUKZYPUUBVOUIEUEZUKUUCYOUUGUUHYOUUEUUFYOXSYNUKZUUEYOXSYN
+      YSYTVPZUAYFUNVQVAZYOYNXSUKUUFYOYNXSYTYSVPYFUAUNVQVAZVPYOAUUIUKUUHYOAUUIYR
+      UUJVPABUAYFEHKLMNOPVRVAVPYPUUBDEIJQVSVTYOUUFYNUKZUUBYFVOUIEUEZUKUUDYOUUMU
+      UNYOUUFYNUULYTVPYOYOUUNYOAYNYRYTVPABYFEHKLMNOPWAVAVPUUBYFDEIJQVSVTZVPYOYP
+      UUBYFDXQAXQDWBZYNAAUUPYCABDEHIJKLMNOPQWCVAVJZWDWEYOYPYFDXQUUQUUKWFWGWHYOY
+      JUUBDUBZYGYOAYNXSVIYJUURUJYOAYNXSYRYTYSVLABYFUACDEFGHIJKLMNOPQRSTVMVAYOUU
+      DUURYGUJUUOYOUUBYFDXQUUQUULWFWGWHVPWIYEYMWJAXMYLUFVGXQDYBXGYGUJZXJYIXLYKU
+      USXIYHXGYGUUSXDXDXGYGXHUUSXDWKZUUSVDZWLUVAWMUUSXKYJXGYGUUSXGYGXDXDXHUVAUU
+      TWLUVAWMWNWOUSWPAXMUFXEXRYDWQWPVPZAUFXEXHXDWRGXPXEWSXPWSXHWSAXOWRUGZXGXHU
+      IZXGUJZXGUVCXHUIZXGUJZUKZUFXEULZWRXEWTUVBUVIXNWRXDXEUVCXDUJZUVHXMUFXEUVJU
+      VEXJUVGXLUVJUVDXIXGXGUVJUVCXDXGXGXHUVJVDZUVJXGWKZWLUVLWMUVJUVFXKXGXGUVJXG
+      XGUVCXDXHUVLUVKWLUVLWMWNXAXBVAXCWG $.
+  $}
+
+  ${
+    $d e p u x y xO yO $.
+    $d e ph $.
+    $d e H $.
+    $d e L $.
+    $d e Q $.
+    $d e R $.
+    $d e W $.
+    $d p ph $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u H $.
+    $d x ph $.
+    $d x H $.
+    $d x L $.
+    $d x Q $.
+    $d x R $.
+    $d x W $.
+    $d y ph $.
+    $d y H $.
+    $d y L $.
+    $d y Q $.
+    $d y R $.
+    $d y W $.
+    $d xO ph $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO H $.
+    tmdl1r.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdl1r.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdl1r.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdl1r.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdl1r.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdl1r.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdl1r.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdl1r.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdl1r.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdl1r.hw $e |- W = ( Q /s R ) $.
+    $( The unity of the Henkin term model is the class of ` 1n ` , by ~
+       ismgmid and the PA minus axioms in ` H ` .  This is part of the Henkin
+       term model, with no Lean counterpart (Foundation proves completeness by
+       proof search).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    tmdl1r $p |- ( ph -> ( 1r ` W ) = [ 1n ] R ) $=
+      ( conen cec cbs cfv wcel vx cv cmulr co wceq wa wral cur cc0 csterm cqs
+      cn0 0nn0 a1i stermone syl tmdlrex ecelqsi id tmdlbas eleqtrrd vy cmun w3a
+      adantr simpr 3jca tmdlmul wbr ceqn jca stermmuncl tmdlimulcom tmdlrbr
+      sylibr tmdlimul1 wer tmdler ertr mpd erth mpbid eqtrd ralrimiva wb eqidd
+      oveq12d eqeq12d anbi12d tmdlralqs mpbird raleqdv ve cmgp eqid mgpbas
+      ringidval mgpplusg wrex ralbidv rspcev ismgmid ) AUADUBZGUCUDZUEZXHUFUGZG
+      UHUDZUIZXKUJZXKXHXLUIZXKUJZUKZUFXIULZUKZGUMUDZXHUJAXJXRAXHUNUOUDZDUPZXIAU
+      AYAUEZXHYBUEAUNUQUEZYCYDAURUSUNUTVAZYAUADDEIJQVBZVCVAAAXIYBUJAVDZABCDEFGH
+      IJKLMNOPQRSTVEVAZVFAXRXQUFYBULZAYIXHVGUGZDUBZXLUIZYKUJZYKXHXLUIZYKUJZUKZV
+      GYAULZAYPVGYAAYJYAUEZUKZYMYOYSYLUAYJVHUIZDUBZYKYSAYCYRVIYLUUAUJYSAYCYRAAY
+      RYGVJZAYCYRYEVJZAYRVKZVLABUAYJCDEFGHIJKLMNOPQRSTVMVAYSYTYJDVNZUUAYKUJYSYT
+      YJUAVHUIZDVNZUUFYJDVNZUKUUEYSUUGUUHYSYTYAUEZUUFYAUEZUKZYTUUFVOUIEUEZUKUUG
+      YSUUKUULYSUUIUUJYSYCYRUKZUUIYSYCYRUUCUUDVPZUAYJUNVQVAZYSYRYCUKUUJYSYRYCUU
+      DUUCVPYJUAUNVQVAZVPYSAUUMUKUULYSAUUMUUBUUNVPABUAYJEHKLMNOPVRVAVPYTUUFDEIJ
+      QVSVTYSUUJYRUKZUUFYJVOUIEUEZUKUUHYSUUQUURYSUUJYRUUPUUDVPYSYSUURYSAYRUUBUU
+      DVPABYJEHKLMNOPWAVAVPUUFYJDEIJQVSVTZVPYSYTUUFYJDYAAYADWBZYRAAUUTYGABDEHIJ
+      KLMNOPQWCVAVJZWDWEYSYTYJDYAUVAUUOWFWGWHYSYNUUFDUBZYKYSAYRYCVIYNUVBUJYSAYR
+      YCUUBUUDUUCVLABYJUACDEFGHIJKLMNOPQRSTVMVAYSUUHUVBYKUJUUSYSUUFYJDYAUVAUUPW
+      FWGWHVPWIYIYQWJAXQYPUFVGYADYFXKYKUJZXNYMXPYOUVCXMYLXKYKUVCXHXHXKYKXLUVCXH
+      WKZUVCVDZWLUVEWMUVCXOYNXKYKUVCXKYKXHXHXLUVEUVDWLUVEWMWNWOUSWPAXQUFXIYBYHW
+      QWPVPZAUFXIXLXHWRGWSUDZXTXIGUVGUVGWTZXIWTXAGXTUVGUVHXTWTXBGXLUVGUVHXLWTXC
+      AXSWRUGZXKXLUIZXKUJZXKUVIXLUIZXKUJZUKZUFXIULZWRXIXDUVFUVOXRWRXHXIUVIXHUJZ
+      UVNXQUFXIUVPUVKXNUVMXPUVPUVJXMXKXKUVPUVIXHXKXKXLUVPVDZUVPXKWKZWLUVRWMUVPU
+      VLXOXKXKUVPXKXKUVIXHXLUVRUVQWLUVRWMWNXEXFVAXGWG $.
+  $}
+
+  ${
+    $d k p u xO yO $.
+    $d k ph $.
+    $d k H $.
+    $d k L $.
+    $d k Q $.
+    $d k R $.
+    $d k S $.
+    $d k W $.
+    $d p ph $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO H $.
+    $d xO S $.
+    $d yO ph $.
+    $d yO H $.
+    $d yO S $.
+    tmdlasg.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlasg.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlasg.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlasg.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlasg.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlasg.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlasg.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlasg.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlasg.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdlasg.hw $e |- W = ( Q /s R ) $.
+    $( The assignment of the classes of a family of closed terms is an
+       assignment in the Henkin term model.  This is part of the Henkin term
+       model, with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdlasg $p |- ( ( ph /\ S : NN0 --> ( STerm ` 0 ) ) -> ( k e. NN0 |-> [
+        ( S ` k ) ] R ) e. ( ( Base ` W ) ^m NN0 ) ) $=
+      ( cn0 cc0 csterm cfv wf wa cbs cv cec cmpt cvv wcel fvex a1i nn0ex cqs
+      simpr adantr ffvelcdmd tmdlrex ecelqsi syl wceq simpl tmdlbas eleqtrrd
+      fmpttd elmapdd ) AUCUDUEUFZEUGZUHZIUIUFZUCFUCFUJZEUFZDUKZULUMUMVNUMUNVMIU
+      IUOUPUCUMUNVMUQUPVMFUCVQVNVMVOUCUNZUHZVQVKDURZVNVSVPVKUNVQVTUNVSUCVKVOEVM
+      VLVRAVLUSUTVMVRUSVAVKVPDDGKLSVBVCVDVMVNVTVEZVRVMAWAAVLVFABCDGHIJKLMNOPQRS
+      TUAUBVGVDUTVHVIVJ $.
+  $}
+
+  ${
+    $( The free variables are closed terms.  This is part of the Henkin term
+       model, with no Lean counterpart (Foundation proves completeness by proof
+       search).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdlfvarf $p |- FVar : NN0 --> ( STerm ` 0 ) $=
+      ( cn0 cc0 csterm cfv cfvar wf wfn vx cv wcel wral tcfvarf ffn ax-mp 0nn0
+      stermfvar mpan rgen ffnfv mpbir2an ) ABCDZEFEAGZHIZEDUAJZHAKAAEFUBLAAEMNU
+      DHABAJUCAJUDOUCBPQRHAUAEST $.
+  $}
+
+  ${
+    $d k p u xO yO $.
+    $d k ph $.
+    $d k H $.
+    $d k L $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d p ph $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO H $.
+    tmdlf0.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlf0.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlf0.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlf0.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdlf0.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlf0.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlf0.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlf0.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlf0.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdlf0.hw $e |- W = ( Q /s R ) $.
+    $( The canonical free assignment, sending each free variable to its
+       class, is an assignment in the Henkin term model.  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlf0 $p |- ( ph -> ( k e. NN0 |-> [ ( FVar ` k ) ] R ) e. ( ( Base `
+        W ) ^m NN0 ) ) $=
+      ( cn0 cc0 csterm cfv cfvar wf cv cec cmpt cbs cmap co wcel tmdlfvarf
+      tmdlasg mpan2 ) AUBUCUDUEUFUGEUBEUHUFUEDUIUJHUKUEUBULUMUNUOABCDUFEFGHIJKL
+      MNOPQRSTUAUPUQ $.
+  $}
+
+  ${
+    $d k xO yO $.
+    $d k A $.
+    $d k H $.
+    $d k R $.
+    $d k S $.
+    $d xO A $.
+    $d xO H $.
+    $d xO S $.
+    $d yO A $.
+    $d yO H $.
+    $d yO S $.
+    tmdlbsfv.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    $( The value of the assignment of the classes of a family of terms.
+       This is part of the Henkin term model, with no Lean counterpart
+       (Foundation proves completeness by proof search).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlbsfv $p |- ( A e. NN0 -> ( ( k e. NN0 |-> [ ( S ` k ) ] R ) ` A ) =
+        [ ( S ` A ) ] R ) $=
+      ( cv cfv cec cn0 cmpt wceq fveq2 eceq1d eqid cvv wcel tmdlrex ecexg ax-mp
+      fvmpt ) DADIZCJZBKZACJZBKZLDLUFMZUDANUEUGBUDACOPUIQBRSUHRSBEFGHTUGRBUAUBU
+      C $.
+  $}
+
+  ${
+    $d a b k p t u xO yO $.
+    $d a ph $.
+    $d a A $.
+    $d a H $.
+    $d a L $.
+    $d a N $.
+    $d a Q $.
+    $d a R $.
+    $d a S $.
+    $d a W $.
+    $d b ph $.
+    $d b A $.
+    $d b H $.
+    $d b L $.
+    $d b N $.
+    $d b Q $.
+    $d b R $.
+    $d b S $.
+    $d b W $.
+    $d k ph $.
+    $d k A $.
+    $d k H $.
+    $d k L $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d k S $.
+    $d k W $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d p L $.
+    $d p N $.
+    $d p Q $.
+    $d p R $.
+    $d p S $.
+    $d p W $.
+    $d t ph $.
+    $d t A $.
+    $d t H $.
+    $d t L $.
+    $d t N $.
+    $d t Q $.
+    $d t R $.
+    $d t S $.
+    $d t W $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO H $.
+    $d xO N $.
+    $d xO S $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO H $.
+    $d yO N $.
+    $d yO S $.
+    tmdltv.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdltv.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdltv.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdltv.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p ) e.
+      H ) ) $.
+    tmdltv.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdltv.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdltv.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdltv.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdltv.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdltv.hw $e |- W = ( Q /s R ) $.
+    $( Term lemma for the Henkin term model:  the value of a semiterm at the
+       assignment of the classes of closed terms ` S ` and the canonical free
+       assignment is the class of the rewritten term.  Proved by induction with
+       ~ stermind .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdltv $p |- ( ( ph /\ S : NN0 --> ( STerm ` 0 ) /\ A e. ( STerm ` N )
+        ) -> ( ( k e. NN0 |-> [ ( S ` k ) ] R ) ( ( TValn ` W ) ` A ) ( k e.
+        NN0 |-> [ ( FVar ` k ) ] R ) ) = [ ( ( TRewn ` S ) ` A ) ] R ) $=
+      ( cn0 cc0 csterm cfv wf wcel w3a cv cec cmpt cfvar ctvaln co ctrewn wceq
+      vt crab wa va clt wbr cbvar wi wral czeron conen vb cpln cmun cin wss
+      simp3 stermdm syl simpr adantr tcbvarcl cvv cbs cmap cqus ovex eqeltri
+      a1i simp1 simp2 tmdlasg syl2anc tmdlf0 jca tvalnbvar syl3anc tmdlbsfv
+      eqtrd nn0ex fex trewnbvar eceq1d eqtr4d id fveq2d eqidd oveq123d eqeq12d
+      elrab sylibr ex ralrimiva tcfvarcl tvalnfvar trewnfvar tczeronn0 c0g
+      tvalnzero tmdl0g trewnzero tconenn0 cur tvalnone tmdl1r trewnone simpld
+      elinel1 sylib simprd tcplncl cplusg tvalnpln oveq12d elinel2 trewncl
+      tmdladd trewnpln tcmuncl cmulr tvalnmun tmdlmul trewnmun ralrimivva 3jca
+      stermind sseldd ) AUEUFUGUHZFUIZCJUGUHZUJZUKZCUEUJZGUEGULZFUHEUMUNZGUEUUM
+      UOUHEUMUNZCKUPUHZUHZUQZCFURUHZUHZEUMZUSZUUKCUUNUUOUTULZUUPUHZUQZUVCUUSUHZ
+      EUMZUSZUTUEVAZUJUULUVBVBUUKUUIUVICUUKJUEUJZVCULZJVDVEZUVKVFUHZUVIUJZVGZVC
+      UEVHZUVKUOUHZUVIUJZVCUEVHZVBZVIUVIUJZVJUVIUJZVBZUVKVKULZVLUQZUVIUJZUVKUWD
+      VMUQZUVIUJZVBZVKUVIUUIVNZVHVCUWJVHZUKZVBUUIUVIVOUUKUVJUWLUUKUUJUVJAUUHUUJ
+      VPZCJVQVRUUKUVTUWCUWKUUKUVPUVSUUKUVOVCUEUUKUVKUEUJZVBZUVLUVNUWOUVLVBZUVMU
+      EUJZUUNUUOUVMUUPUHZUQZUVMUUSUHZEUMZUSZVBUVNUWPUWQUXBUWPUWNUWQUWOUWNUVLUUK
+      UWNVSZVTZUVKWAVRUWPUWSUVKFUHZEUMZUXAUWPUWSUVKUUNUHZUXFUWPKWBUJZUUNKWCUHUE
+      WDUQZUJZUUOUXIUJZVBZUWNUWSUXGUSUWOUXHUVLUUKUXHUWNUXHUUKKDEWEUQWBUDDEWEWFW
+      GWHZVTZVTUWOUXLUVLUUKUXLUWNUUKUXJUXKUUKAUUHUXJAUUHUUJWIZAUUHUUJWJZABDEFGH
+      IKLMNOPQRSTUAUBUCUDWKWLUUKAUXKUXOABDEGHIKLMNOPQRSTUAUBUCUDWMVRWNZVTZVTUXD
+      UVKUUNUUOWBKWOWPUWPUWNUXGUXFUSUXDUVKEFGHMNUAWQVRWRUWPUWTUXEEUWPFWBUJZUWNU
+      WTUXEUSUWOUXSUVLUUKUXSUWNUUKUUHUEWBUJZUXSUXPUXTUUKWSWHUEUUGWBFWTWLZVTZVTU
+      XDUVKFWBXAWLXBXCWNUVHUXBUTUVMUEUVCUVMUSZUVEUWSUVGUXAUYCUUNUUNUUOUUOUVDUWR
+      UYCUVCUVMUUPUYCXDZXEUYCUUNXFUYCUUOXFXGUYCUVFUWTEUYCUVCUVMUUSUYDXEXBXHXIXJ
+      XKXLUUKUVRVCUEUWOUVQUEUJZUUNUUOUVQUUPUHZUQZUVQUUSUHZEUMZUSZVBUVRUWOUYEUYJ
+      UWOUWNUYEUXCUVKXMVRUWOUYGUVQEUMZUYIUWOUYGUVKUUOUHZUYKUWOUXHUXLUWNUYGUYLUS
+      UXNUXRUXCUVKUUNUUOWBKXNWPUWOUWNUYLUYKUSUXCUVKEUOGHMNUAWQVRWRUWOUYHUVQEUWO
+      UXSUWNUYHUVQUSUYBUXCUVKFWBXOWLXBXCWNUVHUYJUTUVQUEUVCUVQUSZUVEUYGUVGUYIUYM
+      UUNUUNUUOUUOUVDUYFUYMUVCUVQUUPUYMXDZXEUYMUUNXFUYMUUOXFXGUYMUVFUYHEUYMUVCU
+      VQUUSUYNXEXBXHXIXJXLWNUUKUWAUWBUUKVIUEUJZUUNUUOVIUUPUHZUQZVIUUSUHZEUMZUSZ
+      VBUWAUUKUYOUYTUYOUUKXPWHUUKUYQVIEUMZUYSUUKUYQKXQUHZVUAUUKUXHUXLUYQVUBUSUX
+      MUXQUUNUUOWBKXRWLUUKAVUBVUAUSUXOABDEHIKLMNOPQRSTUAUBUCUDXSVRWRUUKUYRVIEUU
+      KUXSUYRVIUSUYAFWBXTVRXBXCWNUVHUYTUTVIUEUVCVIUSZUVEUYQUVGUYSVUCUUNUUNUUOUU
+      OUVDUYPVUCUVCVIUUPVUCXDZXEVUCUUNXFVUCUUOXFXGVUCUVFUYREVUCUVCVIUUSVUDXEXBX
+      HXIXJUUKVJUEUJZUUNUUOVJUUPUHZUQZVJUUSUHZEUMZUSZVBUWBUUKVUEVUJVUEUUKYAWHUU
+      KVUGVJEUMZVUIUUKVUGKYBUHZVUKUUKUXHUXLVUGVULUSUXMUXQUUNUUOWBKYCWLUUKAVULVU
+      KUSUXOABDEHIKLMNOPQRSTUAUBUCUDYDVRWRUUKVUHVJEUUKUXSVUHVJUSUYAFWBYEVRXBXCW
+      NUVHVUJUTVJUEUVCVJUSZUVEVUGUVGVUIVUMUUNUUNUUOUUOUVDVUFVUMUVCVJUUPVUMXDZXE
+      VUMUUNXFVUMUUOXFXGVUMUVFVUHEVUMUVCVJUUSVUNXEXBXHXIXJWNUUKUWIVCVKUWJUWJUUK
+      UVKUWJUJZUWDUWJUJZVBZVBZUWFUWHVURUWEUEUJZUUNUUOUWEUUPUHZUQZUWEUUSUHZEUMZU
+      SZVBUWFVURVUSVVDVURUWNUWDUEUJZVUSVURUWNUUNUUOUVKUUPUHZUQZUVKUUSUHZEUMZUSZ
+      VURUVKUVIUJZUWNVVJVBVURVUOVVKVURVUOVUPUUKVUQVSZYFZUVKUVIUUIYGVRUVHVVJUTUV
+      KUEUVCUVKUSZUVEVVGUVGVVIVVNUUNUUNUUOUUOUVDVVFVVNUVCUVKUUPVVNXDZXEVVNUUNXF
+      VVNUUOXFXGVVNUVFVVHEVVNUVCUVKUUSVVOXEXBXHXIYHZYFZVURVVEUUNUUOUWDUUPUHZUQZ
+      UWDUUSUHZEUMZUSZVURUWDUVIUJZVVEVWBVBVURVUPVWCVURVUOVUPVVLYIZUWDUVIUUIYGVR
+      UVHVWBUTUWDUEUVCUWDUSZUVEVVSUVGVWAVWEUUNUUNUUOUUOUVDVVRVWEUVCUWDUUPVWEXDZ
+      XEVWEUUNXFVWEUUOXFXGVWEUVFVVTEVWEUVCUWDUUSVWFXEXBXHXIYHZYFZUVKUWDYJWLVURV
+      VAVVHVVTVLUQZEUMZVVCVURVVAVVIVWAKYKUHZUQZVWJVURVVAVVGVVSVWKUQZVWLVURUXHUX
+      LUWNVVEVBZVVAVWMUSUUKUXHVUQUXMVTZUUKUXLVUQUXQVTZVURUWNVVEVVQVWHWNZUVKUUNU
+      WDUUOWBKYLWPVURVVGVVIVVSVWAVWKVURUWNVVJVVPYIZVURVVEVWBVWGYIZYMWRVURAVVHUU
+      GUJZVVTUUGUJZVWLVWJUSUUKAVUQUXOVTZVURUVKUUIUJZUUHVWTVURVUOVXCVVMUVKUVIUUI
+      YNVRUUKUUHVUQUXPVTZUVKFUFJYOWLZVURUWDUUIUJZUUHVXAVURVUPVXFVWDUWDUVIUUIYNV
+      RVXDUWDFUFJYOWLZABVVHVVTDEHIKLMNOPQRSTUAUBUCUDYPWPWRVURVVBVWIEVURUXSUWNVV
+      EVVBVWIUSUUKUXSVUQUYAVTZVVQVWHUVKUWDFWBYQWPXBXCWNUVHVVDUTUWEUEUVCUWEUSZUV
+      EVVAUVGVVCVXIUUNUUNUUOUUOUVDVUTVXIUVCUWEUUPVXIXDZXEVXIUUNXFVXIUUOXFXGVXIU
+      VFVVBEVXIUVCUWEUUSVXJXEXBXHXIXJVURUWGUEUJZUUNUUOUWGUUPUHZUQZUWGUUSUHZEUMZ
+      USZVBUWHVURVXKVXPVURUWNVVEVXKVVQVWHUVKUWDYRWLVURVXMVVHVVTVMUQZEUMZVXOVURV
+      XMVVIVWAKYSUHZUQZVXRVURVXMVVGVVSVXSUQZVXTVURUXHUXLVWNVXMVYAUSVWOVWPVWQUVK
+      UUNUWDUUOWBKYTWPVURVVGVVIVVSVWAVXSVWRVWSYMWRVURAVWTVXAVXTVXRUSVXBVXEVXGAB
+      VVHVVTDEHIKLMNOPQRSTUAUBUCUDUUAWPWRVURVXNVXQEVURUXSUWNVVEVXNVXQUSVXHVVQVW
+      HUVKUWDFWBUUBWPXBXCWNUVHVXPUTUWGUEUVCUWGUSZUVEVXMUVGVXOVYBUUNUUNUUOUUOUVD
+      VXLVYBUVCUWGUUPVYBXDZXEVYBUUNXFVYBUUOXFXGVYBUVFVXNEVYBUVCUWGUUSVYCXEXBXHX
+      IXJWNUUCUUDWNUVIJVCVKUUEVRUWMUUFUVHUVBUTCUEUVCCUSZUVEUURUVGUVAVYDUUNUUNUU
+      OUUOUVDUUQVYDUVCCUUPVYDXDZXEVYDUUNXFVYDUUOXFXGVYDUVFUUTEVYDUVCCUUSVYEXEXB
+      XHXIYHYI $.
+  $}
+
+  ${
+    $( A family of closed terms is a family of codes.  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlsnn $p |- ( S e. ( ( STerm ` 0 ) ^m NN0 ) -> S e. ( NN0 ^m NN0 ) )
+        $=
+      ( cc0 csterm cfv cn0 cmap co cvv wcel wss nn0ex stermss mapss mp2an sseli
+      ) BCDZEFGZEEFGZAEHIPEJQRJKBLPEEHMNO $.
+  $}
+
+  ${
+    $d i k p u xO yO $.
+    $d i ph $.
+    $d i H $.
+    $d i L $.
+    $d i Q $.
+    $d i R $.
+    $d i S $.
+    $d i W $.
+    $d i Y $.
+    $d k ph $.
+    $d k H $.
+    $d k L $.
+    $d k Q $.
+    $d k R $.
+    $d k S $.
+    $d k W $.
+    $d k Y $.
+    $d p ph $.
+    $d p H $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO H $.
+    $d xO S $.
+    $d xO Y $.
+    $d yO ph $.
+    $d yO H $.
+    $d yO S $.
+    $d yO Y $.
+    tmdlcons.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlcons.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlcons.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlcons.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlcons.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlcons.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlcons.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlcons.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlcons.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdlcons.hw $e |- W = ( Q /s R ) $.
+    $( Extending the assignment of the classes of a family of closed terms
+       by the class of ` Y ` gives the assignment of the extended family, by ~
+       frewnxconsneq .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlcons $p |- ( ( ph /\ S : NN0 --> ( STerm ` 0 ) /\ Y e. ( STerm ` 0
+        ) ) -> ( [ Y ] R Consn ( k e. NN0 |-> [ ( S ` k ) ] R ) ) = ( k e. NN0
+        |-> [ ( ( Y Consn S ) ` k ) ] R ) ) $=
+      ( cn0 cc0 csterm cfv wf wcel w3a cv cconsn co cec cmpt wfn cvv wceq vi c1
+      caddc wral wa tmdlrex ecexg ax-mp eqid fnmpti a1i nn0ex mptex 3jca 0nn0
+      tmdlbsfv syl simp3 elexd simp2 fex syl2anc consn0 eceq1d eqtrd adantr
+      simpr consnp1 syl3anc peano2nn0 3eqtr4d ralrimiva jca frewnxconsneq
+      eqcomd ) AUDUEUFUGZEUHZJWNUIZUJZFUDFUKZJEULUMZUGZDUNZUOZJDUNZFUDWREUGDUNZ
+      UOZULUMZWQXBUDUPZXCUQUIZXEUQUIZUJZUEXBUGZXCURZUSUKZUTVAUMZXBUGZXMXEUGZURZ
+      USUDVBZVCZVCXBXFURWQXJXSWQXGXHXIXGWQFUDXAXBDUQUIZXAUQUIDGLMTVDZWTUQDVEVFX
+      BVGVHVIXHWQXTXHYAJUQDVEVFVIXIWQFUDXDVJVKVIVLWQXLXRWQXKUEWSUGZDUNZXCWQUEUD
+      UIZXKYCURYDWQVMVIUEDWSFGLMTVNVOWQYBJDWQJUQUIZEUQUIZYBJURWQJWNAWOWPVPVQZWQ
+      WOUDUQUIZYFAWOWPVRYHWQVJVIUDWNUQEVSVTZJEUQUQWAVTWBWCWQXQUSUDWQXMUDUIZVCZX
+      NWSUGZDUNZXMEUGZDUNZXOXPYKYLYNDYKYEYFYJYLYNURWQYEYJYGWDWQYFYJYIWDWQYJWEZJ
+      EXMUQUQWFWGWBYKXNUDUIZXOYMURYKYJYQYPXMWHVOXNDWSFGLMTVNVOYKYJXPYOURYPXMDEF
+      GLMTVNVOWIWJWKWKXCXEUSXBUQUQWLVOWM $.
+  $}
+
+  ${
+    $d k p s u xO yO $.
+    $d k ph $.
+    $d k A $.
+    $d k C $.
+    $d k H $.
+    $d k L $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d p ph $.
+    $d p A $.
+    $d p C $.
+    $d p H $.
+    $d p L $.
+    $d p N $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d s ph $.
+    $d s A $.
+    $d s C $.
+    $d s H $.
+    $d s L $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d s W $.
+    $d u ph $.
+    $d u A $.
+    $d u C $.
+    $d u H $.
+    $d u L $.
+    $d u N $.
+    $d u Q $.
+    $d u R $.
+    $d u W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO C $.
+    $d xO H $.
+    $d xO N $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO C $.
+    $d yO H $.
+    $d yO N $.
+    tmdltratom.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdltratom.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdltratom.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdltratom.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p
+      ) e. H ) ) $.
+    tmdltratom.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H ->
+      E. u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdltratom.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdltratom.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO
+      e. ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdltratom.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO
+      e. ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdltratom.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. (
+      +g ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L
+      >. } ) $.
+    tmdltratom.hw $e |- W = ( Q /s R ) $.
+    $( Truth lemma for the Henkin term model, atomic formulas, by ~ tmdltv ,
+       ~ tmdllt and ~ tmdlneg .  Lemma for ~ tmdltrind .  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdltratom $p |- ( ( ph /\ A e. ( STerm ` N ) /\ C e. ( STerm ` N ) )
+        -> ( ( A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ]
+        R ) ( ( Satn ` W ) ` ( A =n C ) ) ( k e. NN0 |-> [ ( FVar ` k ) ] R )
+        <-> ( ( FRewn ` ( A =n C ) ) ` s ) e. H ) /\ A. s e. ( ( STerm ` 0 ) ^m
+        NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R ) ( ( Satn ` W ) ` ( A =/=n C )
+        ) ( k e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn ` ( A =/=n C ) ) `
+        s ) e. H ) ) /\ ( A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ (
+        s ` k ) ] R ) ( ( Satn ` W ) ` ( A <n C ) ) ( k e. NN0 |-> [ ( FVar ` k
+        ) ] R ) <-> ( ( FRewn ` ( A <n C ) ) ` s ) e. H ) /\ A. s e. ( ( STerm
+        ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R ) ( ( Satn ` W ) ` ( A
+        -.<n C ) ) ( k e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn ` ( A -.<n
+        C ) ) ` s ) e. H ) ) ) ) $=
+      ( csterm cfv wcel w3a cn0 cv cec cmpt cfvar ceqn co csatn wbr cfrewn wb
+      cc0 cmap wral cnen wa cltn cnltn ctrewn ctvaln wceq cbs cvv cqus ovex
+      eqeltri a1i adantr simp2 stermelnn0 syl simp3 3jca satneqb wf simp1 simpr
+      elmapi jca tmdlasg tmdlf0 ibar bitr4d tmdltv eqeq12d wer tmdler trewncl
+      erth tmdlrbr bitrd tmdlsnn frewneq eleq1d ralrimiva wn wne satnneb
+      necon3abid cfneg frewnne fnegeq eqtr4d csform eqthnpsfeq tmdlneg cplt
+      satnltb breq12d tmdllt frewnlt satnnltb notbid frewnnlt fneglt eqthnpsflt
+      ) ACJUFUGZUHZDYFUHZUIZGUJGUKZLUKZUGFULUMZGUJYJUNUGFULUMZCDUOUPZKUQUGZUGUR
+      ZYKYNUSUGUGZHUHZUTZLVAUFUGZUJVBUPZVCZYLYMCDVDUPZYOUGURZYKUUCUSUGUGZHUHZUT
+      ZLUUAVCZVEYLYMCDVFUPZYOUGURZYKUUIUSUGUGZHUHZUTZLUUAVCZYLYMCDVGUPZYOUGURZY
+      KUUOUSUGUGZHUHZUTZLUUAVCZVEYIUUBUUHYIYSLUUAYIYKUUAUHZVEZYPCYKVHUGZUGZDUVC
+      UGZUOUPZHUHZYRUVBYPYLYMCKVIUGZUGUPZYLYMDUVHUGUPZVJZUVGUVBYPYLKVKUGUJVBUPZ
+      UHZYMUVLUHZVEZUVKVEZUVKUVBKVLUHZCUJUHZDUJUHZUIZYPUVPUTUVBUVQUVRUVSYIUVQUV
+      AUVQYIKEFVMUPVLUEEFVMVNVOVPVQUVBYGUVRYIYGUVAAYGYHVRVQZCJVSVTZUVBYHUVSYIYH
+      UVAAYGYHWAVQZDJVSVTZWBZCYLDYMVLKWCVTUVBUVOUVKUVPUTUVBUVMUVNUVBAUJYTYKWDZV
+      EUVMUVBAUWFYIAUVAAYGYHWEZVQZUVBUVAUWFYIUVAWFZYKYTUJWGVTZWHABEFYKGHIKMNOPQ
+      RSTUAUBUCUDUEWIVTUVBAUVNUWHABEFGHIKMNOPQRSTUAUBUCUDUEWJVTWHZUVOUVKWKVTWLU
+      VBUVKUVDUVEFURZUVGUVBUVKUVDFULZUVEFULZVJUWLUVBUVIUWMUVJUWNUVBAUWFYGUIUVIU
+      WMVJUVBAUWFYGUWHUWJUWAWBABCEFYKGHIJKMNOPQRSTUAUBUCUDUEWMVTZUVBAUWFYHUIUVJ
+      UWNVJUVBAUWFYHUWHUWJUWCWBABDEFYKGHIJKMNOPQRSTUAUBUCUDUEWMVTZWNUVBUVDUVEFY
+      TYIYTFWOZUVAYIAUWQUWGABFHMNOPQRSTUAUBWPVTVQUVBYGUWFVEUVDYTUHZUVBYGUWFUWAU
+      WJWHCYKVAJWQVTZWRWLUVBUWLUWRUVEYTUHZVEZUVGVEZUVGUWLUXBUTUVBUVDUVEFHNOUBWS
+      VPUVBUXAUVGUXBUTUVBUWRUWTUWSUVBYHUWFVEUWTUVBYHUWFUWCUWJWHDYKVAJWQVTZWHZUX
+      AUVGWKVTWLWTZWTUVBYQUVFHUVBYKUJUJVBUPUHZUVRUVSVEZUVDUJUHZUVEUJUHZVEZUIZYQ
+      UVFVJUVBUXFUXGUXJUVBUVAUXFUWIYKXAVTUVBUVRUVSUWBUWDWHUVBUXHUXIUVBUWRUXHUWS
+      UVDVAVSVTUVBUWTUXIUXCUVEVAVSVTWHZWBZCDYKXBVTXCWLXDYIUUGLUUAUVBUUDUVGXEZUU
+      FUVBUUDUVIUVJXFZUXNUVBUUDUVOUXOVEZUXOUVBUVTUUDUXPUTUWECYLDYMVLKXGVTUVBUVO
+      UXOUXPUTUWKUVOUXOWKVTWLUVBUVGUVIUVJUXEXHWTUVBUUFUVFXIUGZHUHZUXNUVBUUEUXQH
+      UVBUUEUVDUVEVDUPZUXQUVBUXKUUEUXSVJUXMCDYKXJVTUVBUXJUXQUXSVJUXLUVDUVEXKVTX
+      LXCUVBAUVFVAXMUGZUHZVEUXRUXNUTUVBAUYAUWHUVBUXAUYAUXDUVDUVEVAXNVTWHABUVFHM
+      PQRSTUAXOVTWTWLXDWHYIUUNUUTYIUUMLUUAUVBUUJUVDUVEVFUPZHUHZUULUVBUUJUVIUVJK
+      XPUGZURZUYCUVBUUJUVOUYEVEZUYEUVBUVTUUJUYFUTUWECYLDYMVLKXQVTUVBUVOUYEUYFUT
+      UWKUVOUYEWKVTWLUVBUYEUWMUWNUYDURZUYCUVBUVIUWMUVJUWNUYDUWOUWPXRUVBAUWRUWTU
+      IUYGUYCUTUVBAUWRUWTUWHUWSUXCWBABUVDUVEEFHIKMNOPQRSTUAUBUCUDUEXSVTWTZWTUVB
+      UUKUYBHUVBUXKUUKUYBVJUXMCDYKXTVTXCWLXDYIUUSLUUAUVBUUPUYCXEZUURUVBUUPUYEXE
+      ZUYIUVBUUPUVOUYJVEZUYJUVBUVTUUPUYKUTUWECYLDYMVLKYAVTUVBUVOUYJUYKUTUWKUVOU
+      YJWKVTWLUVBUYEUYCUYHYBWTUVBUURUYBXIUGZHUHZUYIUVBUUQUYLHUVBUUQUVDUVEVGUPZU
+      YLUVBUXKUUQUYNVJUXMCDYKYCVTUVBUXJUYLUYNVJUXLUVDUVEYDVTXLXCUVBAUYBUXTUHZVE
+      UYMUYIUTUVBAUYOUWHUVBUXAUYOUXDUVDUVEVAYEVTWHABUYBHMPQRSTUAXOVTWTWLXDWHWH
+      $.
+  $}
+
+  ${
+    $d k p s u xO yO $.
+    $d k ph $.
+    $d k H $.
+    $d k L $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d p ph $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d s ph $.
+    $d s H $.
+    $d s L $.
+    $d s Q $.
+    $d s R $.
+    $d s W $.
+    $d u ph $.
+    $d u H $.
+    $d xO ph $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO H $.
+    tmdltrconst.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdltrconst.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H )
+      ) $.
+    tmdltrconst.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdltrconst.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p
+      ) e. H ) ) $.
+    tmdltrconst.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H ->
+      E. u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdltrconst.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdltrconst.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO
+      e. ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdltrconst.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO
+      e. ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdltrconst.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. (
+      +g ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L
+      >. } ) $.
+    tmdltrconst.hw $e |- W = ( Q /s R ) $.
+    $( Truth lemma for the Henkin term model, true and false.  Lemma for ~
+       tmdltrind .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdltrconst $p |- ( ph -> ( A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e.
+        NN0 |-> [ ( s ` k ) ] R ) ( ( Satn ` W ) ` T.n ) ( k e. NN0 |-> [ (
+        FVar ` k ) ] R ) <-> ( ( FRewn ` T.n ) ` s ) e. H ) /\ A. s e. ( (
+        STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R ) ( ( Satn ` W )
+        ` F.n ) ( k e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn ` F.n ) ` s )
+        e. H ) ) ) $=
+      ( cn0 cv cfv cec cmpt cfvar ctopn0 csatn wbr cfrewn wcel wb cc0 csterm
+      cmap co wral cbotn0 wa cbs wf id adantr simpr elmapi syl jca tmdlasg
+      tmdlf0 cvv cqus ovex eqeltri a1i satntopb mpbird cprvn csform wss fvex
+      ssexg prvntop 0nn0 sformtop tmdlprv wceq tmdlsnn frewntop eleq1d 2thd
+      ralrimiva wn satnbotb frewnbot mtbird 2falsed ) AEUCEUDZIUDZUEDUFUGZEUCWS
+      UHUEDUFUGZUIHUJUEZUEUKZWTUIULUEUEZFUMZUNZIUOUPUEZUCUQURZUSXAXBUTXCUEUKZWT
+      UTULUEUEZFUMZUNZIXIUSAXGIXIAWTXIUMZVAZXDXFXOXDXAHVBUEUCUQURZUMZXBXPUMZVAZ
+      XOXQXRXOAUCXHWTVCZVAXQXOAXTAAXNAVDZVEZXOXNXTAXNVFZWTXHUCVGVHVIABCDWTEFGHJ
+      KLMNOPQRSTUAUBVJVHXOAXRYBABCDEFGHJKLMNOPQRSTUAUBVKVHVIXOHVLUMZXDXSUNAYDXN
+      YDAHCDVMURVLUBCDVMVNVOVPVEZXAXBVLHVQVHVRXOXFUIFUMZXOYFFUIVSUKZXOFVLUMZYGA
+      YHXNAFUOVTUEZWAZYIVLUMZVAYHAYJYKAAYJYAMVHYKAUOVTWBVPVIFYIVLWCVHVEFVLWDVHX
+      OAUIYIUMZVAYFYGUNXOAYLYBXOUOUCUMZYLYMXOWEVPUOWFVHVIABUIFJMNOPQRWGVHVRXOXE
+      UIFXOWTUCUCUQURUMZXEUIWHXOXNYNYCWTWIVHZWTWJVHWKVRWLWMAXMIXIXOXJXLXOYDXJWN
+      YEXAXBVLHWOVHXOXLUTFUMZAYPWNZXNAAYQYAOVHVEXOXKUTFXOYNXKUTWHYOWTWPVHWKWQWR
+      WMVI $.
+  $}
+
+  ${
+    $d k p s u v xO yO $.
+    $d k ph $.
+    $d k A $.
+    $d k C $.
+    $d k H $.
+    $d k L $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d p ph $.
+    $d p A $.
+    $d p C $.
+    $d p H $.
+    $d p L $.
+    $d p N $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d s ph $.
+    $d s A $.
+    $d s C $.
+    $d s H $.
+    $d s L $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d s W $.
+    $d u ph $.
+    $d u H $.
+    $d v ph $.
+    $d v A $.
+    $d v C $.
+    $d v H $.
+    $d v L $.
+    $d v N $.
+    $d v Q $.
+    $d v R $.
+    $d v W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO C $.
+    $d xO H $.
+    $d xO N $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO C $.
+    $d yO H $.
+    $d yO N $.
+    tmdltrbin.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdltrbin.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdltrbin.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdltrbin.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdltrbin.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdltrbin.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdltrbin.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdltrbin.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdltrbin.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdltrbin.hw $e |- W = ( Q /s R ) $.
+    $( Truth lemma for the Henkin term model, conjunction and disjunction,
+       by ~ tmdlan and ~ tmdlor .  Lemma for ~ tmdltrind .  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdltrbin $p |- ( ( ph /\ A e. ( SForm ` N ) /\ C e. ( SForm ` N ) ) ->
+        ( ( A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R )
+        ( ( Satn ` W ) ` A ) ( k e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn
+        ` A ) ` s ) e. H ) /\ A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |->
+        [ ( s ` k ) ] R ) ( ( Satn ` W ) ` C ) ( k e. NN0 |-> [ ( FVar ` k ) ]
+        R ) <-> ( ( FRewn ` C ) ` s ) e. H ) ) -> ( A. s e. ( ( STerm ` 0 ) ^m
+        NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R ) ( ( Satn ` W ) ` ( A /\n C ) )
+        ( k e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn ` ( A /\n C ) ) ` s )
+        e. H ) /\ A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k )
+        ] R ) ( ( Satn ` W ) ` ( A \/n C ) ) ( k e. NN0 |-> [ ( FVar ` k ) ] R
+        ) <-> ( ( FRewn ` ( A \/n C ) ) ` s ) e. H ) ) ) ) $=
+      ( csform cfv wcel w3a cn0 cv cec cmpt cfvar csatn wbr cfrewn wb cc0
+      csterm cmap co wral wa cann corn vv cvv cqus ovex eqeltri a1i adantr wss
+      sformss simp2 sseldd simp3 3jca satnanb syl simpr simpld wceq id eqidd
+      fveq12d eceq1d mpteq2dv breq12d fveq2d eleq12d bibi12d rspcv sylc simprd
+      anbi12d bitrd simp1 wf elmapi jca frewncl tmdlan bitr4d tmdlsnn frewnan
+      eleq1d ralrimiva cbvralvw mpbid wo satnorb orbi12d tmdlor frewnor ex ) AC
+      JUFUGZUHZDXRUHZUIZGUJGUKZLUKZUGZFULZUMZGUJYBUNUGFULUMZCKUOUGZUGZUPZYCCUQU
+      GZUGZHUHZURZLUSUTUGZUJVAVBZVCZYFYGDYHUGZUPZYCDUQUGZUGZHUHZURZLYPVCZVDZYFY
+      GCDVEVBZYHUGZUPZYCUUFUQUGZUGZHUHZURZLYPVCZYFYGCDVFVBZYHUGZUPZYCUUNUQUGZUG
+      ZHUHZURZLYPVCZVDYAUUEVDZUUMUVAUVBGUJYBVGUKZUGZFULZUMZYGUUGUPZUVCUUIUGZHUH
+      ZURZVGYPVCZUUMUVBUVJVGYPUVBUVCYPUHZVDZUVGUVCYKUGZUVCYTUGZVEVBZHUHZUVIUVMU
+      VGUVNHUHZUVOHUHZVDZUVQUVMUVGUVFYGYIUPZUVFYGYRUPZVDZUVTUVMKVHUHZCUJUHZDUJU
+      HZUIZUVGUWCURUVMUWDUWEUWFUVBUWDUVLYAUWDUUEUWDYAKEFVIVBVHUEEFVIVJVKVLVMVMU
+      VMXRUJCXRUJVNUVMJVOVLZUVBXSUVLYAXSUUEAXSXTVPVMVMZVQZUVMXRUJDUWHUVBXTUVLYA
+      XTUUEAXSXTVRVMVMZVQZVSZCUVFDYGVHKVTWAUVMUWAUVRUWBUVSUVMUVLYQUWAUVRURZUVBU
+      VLWBZUVBYQUVLUVBYQUUDYAUUEWBZWCVMYNUWNLUVCYPYCUVCWDZYJUWAYMUVRUWQYFUVFYGY
+      GYIUWQGUJYEUVEUWQYDUVDFUWQYBYBYCUVCUWQWEZUWQYBWFWGWHWIZUWQYGWFZWJUWQYLUVN
+      HHUWQYCUVCYKUWRWKUWQHWFZWLWMWNWOZUVMUVLUUDUWBUVSURZUWOUVBUUDUVLUVBYQUUDUW
+      PWPVMUUCUXCLUVCYPUWQYSUWBUUBUVSUWQYFUVFYGYGYRUWSUWTWJUWQUUAUVOHHUWQYCUVCY
+      TUWRWKUXAWLWMWNWOZWQWRUVMAUVNUSUFUGZUHZUVOUXEUHZVDZVDZUVQUVTURUVMAUXHUVBA
+      UVLYAAUUEAXSXTWSVMVMUVMUXFUXGUVMXSUJYOUVCWTZVDUXFUVMXSUXJUWIUVMUVLUXJUWOU
+      VCYOUJXAWAZXBCUVCUSJXCWAZUVMXTUXJVDUXGUVMXTUXJUWKUXKXBDUVCUSJXCWAZXBXBZAB
+      UVNUVOHMPQRSTUAXDWAXEUVMUVHUVPHUVMUVCUJUJVAVBUHZUWEUWFVDZUVNUJUHZUVOUJUHZ
+      VDZUIZUVHUVPWDUVMUXOUXPUXSUVMUVLUXOUWOUVCXFWAUVMUWEUWFUWJUWLXBUVMUXQUXRUV
+      MUXEUJUVNUXEUJVNUVMUSVOVLZUXLVQUVMUXEUJUVOUYAUXMVQXBVSZCDUVCXGWAXHXEXIUVK
+      UUMURUVBUVJUULVGLYPUVCYCWDZUVGUUHUVIUUKUYCUVFYFYGYGUUGUYCGUJUVEYEUYCUVDYD
+      FUYCYBYBUVCYCUYCWEZUYCYBWFWGWHWIZUYCYGWFZWJUYCUVHUUJHHUYCUVCYCUUIUYDWKUYC
+      HWFZWLWMXJVLXKUVBUVFYGUUOUPZUVCUUQUGZHUHZURZVGYPVCZUVAUVBUYKVGYPUVMUYHUVN
+      UVOVFVBZHUHZUYJUVMUYHUVRUVSXLZUYNUVMUYHUWAUWBXLZUYOUVMUWGUYHUYPURUWMCUVFD
+      YGVHKXMWAUVMUWAUVRUWBUVSUXBUXDXNWRUVMUXIUYNUYOURUXNABUVNUVOHMPQRSTUAXOWAX
+      EUVMUYIUYMHUVMUXTUYIUYMWDUYBCDUVCXPWAXHXEXIUYLUVAURUVBUYKUUTVGLYPUYCUYHUU
+      PUYJUUSUYCUVFYFYGYGUUOUYEUYFWJUYCUYIUURHHUYCUVCYCUUQUYDWKUYGWLWMXJVLXKXBX
+      Q $.
+  $}
+
+  ${
+    $d k p s u v y z xO yO $.
+    $d k ph $.
+    $d k A $.
+    $d k H $.
+    $d k L $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d p L $.
+    $d p N $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d s ph $.
+    $d s A $.
+    $d s H $.
+    $d s L $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d s W $.
+    $d u ph $.
+    $d u A $.
+    $d u H $.
+    $d u L $.
+    $d u N $.
+    $d u Q $.
+    $d u R $.
+    $d u W $.
+    $d v ph $.
+    $d v A $.
+    $d v H $.
+    $d v L $.
+    $d v N $.
+    $d v Q $.
+    $d v R $.
+    $d v W $.
+    $d y ph $.
+    $d y A $.
+    $d y H $.
+    $d y L $.
+    $d y N $.
+    $d y Q $.
+    $d y R $.
+    $d y W $.
+    $d z ph $.
+    $d z A $.
+    $d z H $.
+    $d z L $.
+    $d z N $.
+    $d z Q $.
+    $d z R $.
+    $d z W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO H $.
+    $d xO N $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO H $.
+    $d yO N $.
+    tmdltrquant.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdltrquant.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H )
+      ) $.
+    tmdltrquant.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdltrquant.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p
+      ) e. H ) ) $.
+    tmdltrquant.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H ->
+      E. u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdltrquant.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdltrquant.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO
+      e. ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdltrquant.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO
+      e. ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdltrquant.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. (
+      +g ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L
+      >. } ) $.
+    tmdltrquant.hw $e |- W = ( Q /s R ) $.
+    $( Truth lemma for the Henkin term model, quantifiers:  the classes of
+       closed terms are all elements of the model by ~ tmdlralqs , and an
+       instance is a rewriting by ~ frewnxinst .  Lemma for ~ tmdltrind .  This
+       is part of the Henkin term model, with no Lean counterpart (Foundation
+       proves completeness by proof search).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdltrquant $p |- ( ( ph /\ N e. NN0 /\ A e. ( SForm ` ( N + 1 ) ) ) ->
+        ( A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R ) (
+        ( Satn ` W ) ` A ) ( k e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn `
+        A ) ` s ) e. H ) -> ( A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |->
+        [ ( s ` k ) ] R ) ( ( Satn ` W ) ` ( A.n ` A ) ) ( k e. NN0 |-> [ (
+        FVar ` k ) ] R ) <-> ( ( FRewn ` ( A.n ` A ) ) ` s ) e. H ) /\ A. s e.
+        ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R ) ( ( Satn `
+        W ) ` ( E.n ` A ) ) ( k e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn `
+        ( E.n ` A ) ) ` s ) e. H ) ) ) ) $=
+      ( cn0 wcel c1 caddc co csform cfv w3a cv cec cmpt cfvar csatn wbr cfrewn
+      wb cc0 csterm cmap wral caln cexn wa vv cbvar ctbsh ccom cconsn cfsubst
+      vy vz cqs cbs cvv cqus ovex eqeltri a1i adantr wss sformss simp3 sseldd
+      jca satnalb syl wf simp1 simpr elmapi tmdlasg tmdlf0 ibar bitr4d wceq
+      tmdlbas raleqdv bitrd tmdlrex id eqidd oveq12d breq12d tmdlralqs 3jca
+      tmdlcons breq1d consncl fveq12d eceq1d mpteq2dv fveq2d eleq12d bibi12d
+      rspcv sylc frewnxinst eleq1d ralbidva cbvralvw frewnliftf frewncl 0p1e1
+      eleqtrd tmdlal tmdlsnn frewnal ralrimiva mpbid wrex satnexb rexeqdv
+      tmdlrexqs rexbidva cbvrexvw tmdlex frewnex ex ) AIUEUFZCIUGUHUIZUJUKZUFZU
+      LZFUEFUMZKUMZUKZEUNZUOZFUEUUHUPUKEUNUOZCJUQUKZUKZURZUUICUSUKZUKZGUFZUTZKV
+      AVBUKZUEVCUIZVDZUULUUMCVEUKZUUNUKZURZUUIUVDUSUKZUKZGUFZUTZKUVBVDZUULUUMCV
+      FUKZUUNUKZURZUUIUVLUSUKZUKZGUFZUTZKUVBVDZVGUUGUVCVGZUVKUVSUVTFUEUUHVHUMZU
+      KZEUNZUOZUUMUVEURZUWAUVGUKZGUFZUTZVHUVBVDZUVKUVTUWHVHUVBUVTUWAUVBUFZVGZUW
+      EVAVIUKVJUWAVKVLUIZUUQUKZVEUKZGUFZUWGUWKUWEVABUMZUWMVMUKZUIZGUFZBUVAVDZUW
+      OUWKUWEVAVNUMZUWQUIZGUFZVNUVAVDZUWTUWKUWEUXAEUNZUWDVLUIZUUMUUOURZVNUVAVDZ
+      UXDUWKUWEVOUMZUWDVLUIZUUMUUOURZVOUVAEVPZVDZUXHUWKUWEUXKVOJVQUKZVDZUXMUWKU
+      WEUWDUXNUEVCUIZUFZUUMUXPUFZVGZUXOVGZUXOUWKJVRUFZCUEUFZVGZUWEUXTUTUWKUYAUY
+      BUVTUYAUWJUUGUYAUVCUYAUUGJDEVSUIVRUDDEVSVTWAWBWCWCUVTUYBUWJUUGUYBUVCUUGUU
+      EUECUUEUEWDUUGUUDWEWBAUUCUUFWFZWGWCWCZWHZCUWDUUMVRJVOWIWJUWKUXSUXOUXTUTUW
+      KUXQUXRUWKAUEUVAUWAWKZVGUXQUWKAUYGUVTAUWJUUGAUVCAUUCUUFWLZWCWCZUWKUWJUYGU
+      VTUWJWMZUWAUVAUEWNWJZWHABDEUWAFGHJLMNOPQRSTUAUBUCUDWOWJUWKAUXRUYIABDEFGHJ
+      LMNOPQRSTUAUBUCUDWPWJWHZUXSUXOWQWJWRUWKUXKVOUXNUXLUVTUXNUXLWSZUWJUUGUYMUV
+      CUUGAUYMUYHABDEGHJLMNOPQRSTUAUBUCUDWTWJWCWCZXAXBUXMUXHUTUWKUXKUXGVOVNUVAE
+      EGMNUAXCZUXIUXEWSZUXJUXFUUMUUMUUOUYPUXIUXEUWDUWDVLUYPXDUYPUWDXEXFUYPUUMXE
+      XGZXHWBXBUWKUXGUXCVNUVAUWKUXAUVAUFZVGZUXGUXAUWAVLUIZUUQUKZGUFZUXCUYSUXGFU
+      EUUHUYTUKZEUNZUOZUUMUUOURZVUBUYSUXFVUEUUMUUOUYSAUYGUYRULUXFVUEWSUYSAUYGUY
+      RUWKAUYRUYIWCUWKUYGUYRUYKWCZUWKUYRWMZXIABDEUWAFGHJUXALMNOPQRSTUAUBUCUDXJW
+      JXKUYSUYTUVBUFZUVCVUFVUBUTZUYSUYRUWJVGVUIUYSUYRUWJVUHUWKUWJUYRUYJWCWHUXAU
+      WAUVAXLWJUWKUVCUYRUVTUVCUWJUUGUVCWMWCWCUUTVUJKUYTUVBUUIUYTWSZUUPVUFUUSVUB
+      VUKUULVUEUUMUUMUUOVUKFUEUUKVUDVUKUUJVUCEVUKUUHUUHUUIUYTVUKXDZVUKUUHXEXMXN
+      XOVUKUUMXEXGVUKUURVUAGGVUKUUIUYTUUQVULXPVUKGXEXQXRXSXTXBUYSUXBVUAGUYSUUFU
+      YGUYRULUXBVUAWSUYSUUFUYGUYRUWKUUFUYRUVTUUFUWJUUGUUFUVCUYDWCWCZWCVUGVUHXIC
+      UWAUUDUXAYAWJYBWRZYCXBUXDUWTUTUWKUXCUWSVNBUVAUXAUWPWSZUXBUWRGGVUOVAVAUXAU
+      WPUWQVUOVAXEVUOXDXFVUOGXEXQZYDWBXBUWKAUWMUGUJUKZUFZVGZUWOUWTUTUWKAVURUYIU
+      WKUWMVAUGUHUIZUJUKZVUQUWKUUFUEVUTVBUKUWLWKZVGUWMVVAUFUWKUUFVVBVUMUWKUYGVV
+      BUYKUWAVAYEWJWHCUWLVUTUUDYFWJUWKVUTUGUJVUTUGWSUWKYGWBXPYHZWHZABUWMGLOPQRS
+      TYIWJWRUWKUWFUWNGUWKUWAUEUEVCUIUFZUYBUWMUEUFZULZUWFUWNWSUWKVVEUYBVVFUWKUW
+      JVVEUYJUWAYJWJUYEUWKVUQUEUWMVUQUEWDUWKUGWEWBVVCWGXIZCUWAYKWJYBWRYLUWIUVKU
+      TUVTUWHUVJVHKUVBUWAUUIWSZUWEUVFUWGUVIVVIUWDUULUUMUUMUVEVVIFUEUWCUUKVVIUWB
+      UUJEVVIUUHUUHUWAUUIVVIXDZVVIUUHXEXMXNXOZVVIUUMXEZXGVVIUWFUVHGGVVIUWAUUIUV
+      GVVJXPVVIGXEZXQXRYDWBYMUVTUWDUUMUVMURZUWAUVOUKZGUFZUTZVHUVBVDZUVSUVTVVQVH
+      UVBUWKVVNUWMVFUKZGUFZVVPUWKVVNUWSBUVAYNZVVTUWKVVNUXCVNUVAYNZVWAUWKVVNUXGV
+      NUVAYNZVWBUWKVVNUXKVOUXLYNZVWCUWKVVNUXKVOUXNYNZVWDUWKVVNUXSVWEVGZVWEUWKUY
+      CVVNVWFUTUYFCUWDUUMVRJVOYOWJUWKUXSVWEVWFUTUYLUXSVWEWQWJWRUWKUXKVOUXNUXLUY
+      NYPXBVWDVWCUTUWKUXKUXGVOVNUVAEUYOUYQYQWBXBUWKUXGUXCVNUVAVUNYRXBVWBVWAUTUW
+      KUXCUWSVNBUVAVUPYSWBXBUWKVUSVVTVWAUTVVDABUWMGLOPQRSTYTWJWRUWKVVOVVSGUWKVV
+      GVVOVVSWSVVHCUWAUUAWJYBWRYLVVRUVSUTUVTVVQUVRVHKUVBVVIVVNUVNVVPUVQVVIUWDUU
+      LUUMUUMUVMVVKVVLXGVVIVVOUVPGGVVIUWAUUIUVOVVJXPVVMXQXRYDWBYMWHUUB $.
+  $}
+
+  ${
+    $d k s x y $.
+    $d k A $.
+    $d k H $.
+    $d k N $.
+    $d k R $.
+    $d k W $.
+    $d s A $.
+    $d s H $.
+    $d s N $.
+    $d s R $.
+    $d s W $.
+    $d x A $.
+    $d x H $.
+    $d x N $.
+    $d x R $.
+    $d x W $.
+    $d y A $.
+    $d y H $.
+    $d y N $.
+    $d y R $.
+    $d y W $.
+    $( Membership in the class of pairs of a level and a code with the
+       property of the truth lemma ~ tmdltrind .  This is part of the Henkin
+       term model, with no Lean counterpart (Foundation proves completeness by
+       proof search).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    tmdltrlem $p |- ( ( N e. _V /\ A e. _V ) -> ( <. N , A >. e. { <. x , y
+        >. | A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R
+        ) ( ( Satn ` W ) ` y ) ( k e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( (
+        FRewn ` y ) ` s ) e. H ) } <-> A. s e. ( ( STerm ` 0 ) ^m NN0 ) ( ( k
+        e. NN0 |-> [ ( s ` k ) ] R ) ( ( Satn ` W ) ` A ) ( k e. NN0 |-> [ (
+        FVar ` k ) ] R ) <-> ( ( FRewn ` A ) ` s ) e. H ) ) ) $=
+      ( cn0 cv cfv cec cmpt cfvar csatn wbr cfrewn wcel wb cc0 csterm cmap co
+      wral cvv wceq wa eqidd simpr fveq2d breq123d fveq12d eleq12d bibi12d
+      ralbidv opelopabga ) EJEKZIKZLDMNZEJUROLDMNZBKZHPLZLZQZUSVBRLZLZFSZTZIUAU
+      BLJUCUDZUEUTVACVCLZQZUSCRLZLZFSZTZIVJUEABGCUFUFAKGUGZVBCUGZUHZVIVPIVJVSVE
+      VLVHVOVSUTUTVAVAVDVKVSUTUIVSVBCVCVQVRUJZUKVSVAUIULVSVGVNFFVSUSUSVFVMVSVBC
+      RVTUKVSUSUIUMVSFUIUNUOUPUQ $.
+  $}
+
+  ${
+    $d a b k n p s u x y xO yO $.
+    $d a ph $.
+    $d a A $.
+    $d a H $.
+    $d a L $.
+    $d a N $.
+    $d a Q $.
+    $d a R $.
+    $d a W $.
+    $d b ph $.
+    $d b A $.
+    $d b H $.
+    $d b L $.
+    $d b N $.
+    $d b Q $.
+    $d b R $.
+    $d b W $.
+    $d k ph $.
+    $d k A $.
+    $d k H $.
+    $d k L $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d n ph $.
+    $d n A $.
+    $d n H $.
+    $d n L $.
+    $d n N $.
+    $d n Q $.
+    $d n R $.
+    $d n W $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d p L $.
+    $d p N $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d s ph $.
+    $d s A $.
+    $d s H $.
+    $d s L $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d s W $.
+    $d u ph $.
+    $d u A $.
+    $d u H $.
+    $d u L $.
+    $d u N $.
+    $d u Q $.
+    $d u R $.
+    $d u W $.
+    $d x ph $.
+    $d x A $.
+    $d x H $.
+    $d x L $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d x W $.
+    $d y ph $.
+    $d y A $.
+    $d y H $.
+    $d y L $.
+    $d y N $.
+    $d y Q $.
+    $d y R $.
+    $d y W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO H $.
+    $d xO N $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO H $.
+    $d yO N $.
+    tmdltrind.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdltrind.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdltrind.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdltrind.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdltrind.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdltrind.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdltrind.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdltrind.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdltrind.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdltrind.hw $e |- W = ( Q /s R ) $.
+    $( Truth lemma for the Henkin term model:  a semiformula is satisfied at
+       the assignment of the classes of a family of closed terms and the
+       canonical free assignment exactly when its rewriting by the family is in
+       ` H ` .  The proof is by induction with ~ sformind .  This is part of
+       the Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdltrind $p |- ( ( ph /\ A e. ( SForm ` N ) ) -> A. s e. ( ( STerm ` 0
+        ) ^m NN0 ) ( ( k e. NN0 |-> [ ( s ` k ) ] R ) ( ( Satn ` W ) ` A ) ( k
+        e. NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn ` A ) ` s ) e. H ) ) $=
+      ( csform cfv wcel wa cop cn0 cv cec cmpt cfvar vy csatn wbr cfrewn wb cc0
+      csterm cmap co wral vx copab simpr vn sfnegdm syl va vb ceqn cnen cltn
+      cnltn ctopn0 cbotn0 cann corn wi c1 caddc caln cexn w3a id simpld simprd
+      simp2d simp3d tmdltratom syl3anc cvv vex ovex tmdltrlem mp2an anbi12i
+      sylibr ralrimivvva tmdltrconst adantr fctopnn0 elexi fcbotnn0 ralrimiva
+      jca tmdltrbin imbi12i tmdltrquant fvex ralrimivva sformind wceq fveq2d
+      opeq1d eleq1d raleqbidv rspcv sylc opeq2 elexd syl2anc mpbid ) ACIUEUFZUG
+      ZUHZICUIZFUJFUKZKUKZUFEULUMZFUJYJUNUFEULUMZUOUKZJUPUFZUFUQYKYNURUFUFGUGUS
+      KUTVAUFUJVBVCZVDVEUOVFZUGZYLYMCYOUFUQYKCURUFUFGUGUSKYPVDZYHYGILUKZUIZYQUG
+      ZLYFVDZYRAYGVGZYHIUJUGZVHUKZYTUIZYQUGZLUUFUEUFZVDZVHUJVDZUUCYHYGUUEUUDCIV
+      IVJZAUUKYGAUUFVKUKZVLUKZVMVCZUIYQUGZUUFUUMUUNVNVCZUIYQUGZUHZUUFUUMUUNVOVC
+      ZUIYQUGZUUFUUMUUNVPVCZUIYQUGZUHZUHZVLUUFVAUFZVDVKUVFVDVHUJVDZUUFVQUIYQUGZ
+      UUFVRUIYQUGZUHZVHUJVDZUHZUUFUUMUIYQUGZUUFUUNUIYQUGZUHZUUFUUMUUNVSVCZUIYQU
+      GZUUFUUMUUNVTVCZUIYQUGZUHZWAZVLUUIVDVKUUIVDVHUJVDZUUFWBWCVCZUUMUIYQUGZUUF
+      UUMWDUFZUIYQUGZUUFUUMWEUFZUIYQUGZUHZWAZVKUWCUEUFZVDVHUJVDZUHZUHUUKAUVLUWM
+      AUVGUVKAUVEVHVKVLUJUVFUVFAUUFUJUGZUUMUVFUGZUUNUVFUGZWFZUHZYLYMUUOYOUFUQYK
+      UUOURUFUFGUGUSKYPVDZYLYMUUQYOUFUQYKUUQURUFUFGUGUSKYPVDZUHZYLYMUUTYOUFUQYK
+      UUTURUFUFGUGUSKYPVDZYLYMUVBYOUFUQYKUVBURUFUFGUGUSKYPVDZUHZUHZUVEUWRAUWOUW
+      PUXEUWRAUWQUWRWGZWHUWRUWNUWOUWPUWRAUWQUXFWIZWJUWRUWNUWOUWPUXGWKABUUMUUNDE
+      FGHUUFJKLMNOPQRSTUAUBUCUDWLWMUUSUXAUVDUXDUUPUWSUURUWTUUFWNUGZUUOWNUGUUPUW
+      SUSVHWOZUUMUUNVMWPVEUOUUOEFGUUFJKWQWRUXHUUQWNUGUURUWTUSUXIUUMUUNVNWPVEUOU
+      UQEFGUUFJKWQWRWSUVAUXBUVCUXCUXHUUTWNUGUVAUXBUSUXIUUMUUNVOWPVEUOUUTEFGUUFJ
+      KWQWRUXHUVBWNUGUVCUXCUSUXIUUMUUNVPWPVEUOUVBEFGUUFJKWQWRWSWSWTXAAUVJVHUJAU
+      WNUHYLYMVQYOUFUQYKVQURUFUFGUGUSKYPVDZYLYMVRYOUFUQYKVRURUFUFGUGUSKYPVDZUHZ
+      UVJAUXLUWNABDEFGHJKLMNOPQRSTUAUBUCUDXBXCUVHUXJUVIUXKUXHVQWNUGUVHUXJUSUXIV
+      QUJXDXEVEUOVQEFGUUFJKWQWRUXHVRWNUGUVIUXKUSUXIVRUJXFXEVEUOVREFGUUFJKWQWRWS
+      WTXGXHAUWBUWLAUWAVHVKVLUJUUIUUIAUWNUUMUUIUGZUUNUUIUGZWFZUHZYLYMUUMYOUFUQY
+      KUUMURUFUFGUGUSKYPVDZYLYMUUNYOUFUQYKUUNURUFUFGUGUSKYPVDZUHZYLYMUVPYOUFUQY
+      KUVPURUFUFGUGUSKYPVDZYLYMUVRYOUFUQYKUVRURUFUFGUGUSKYPVDZUHZWAZUWAUXPAUXMU
+      XNUYCUXPAUXOUXPWGZWHUXPUWNUXMUXNUXPAUXOUYDWIZWJUXPUWNUXMUXNUYEWKABUUMUUND
+      EFGHUUFJKLMNOPQRSTUAUBUCUDXIWMUVOUXSUVTUYBUVMUXQUVNUXRUXHUUMWNUGZUVMUXQUS
+      UXIVKWOZVEUOUUMEFGUUFJKWQWRUXHUUNWNUGUVNUXRUSUXIVLWOVEUOUUNEFGUUFJKWQWRWS
+      UVQUXTUVSUYAUXHUVPWNUGUVQUXTUSUXIUUMUUNVSWPVEUOUVPEFGUUFJKWQWRUXHUVRWNUGU
+      VSUYAUSUXIUUMUUNVTWPVEUOUVREFGUUFJKWQWRWSXJWTXAAUWJVHVKUJUWKAUWNUUMUWKUGZ
+      UHZUHZUXQYLYMUWEYOUFUQYKUWEURUFUFGUGUSKYPVDZYLYMUWGYOUFUQYKUWGURUFUFGUGUS
+      KYPVDZUHZWAZUWJUYJAUWNUYHUYNUYJAUYIUYJWGZWHUYJUWNUYHUYJAUYIUYOWIZWHUYJUWN
+      UYHUYPWIABUUMDEFGHUUFJKLMNOPQRSTUAUBUCUDXKWMUWDUXQUWIUYMUWCWNUGUYFUWDUXQU
+      SUUFWBWCWPUYGVEUOUUMEFGUWCJKWQWRUWFUYKUWHUYLUXHUWEWNUGUWFUYKUSUXIUUMWDXLV
+      EUOUWEEFGUUFJKWQWRUXHUWGWNUGUWHUYLUSUXIUUMWEXLVEUOUWGEFGUUFJKWQWRWSXJWTXM
+      XHXHYQVHLVKVLXNVJXCUUJUUCVHIUJUUFIXOZUUHUUBLUUIYFUYQUUFIUEUYQWGZXPUYQUUGU
+      UAYQUYQUUFIYTUYRXQXRXSXTYAUUBYRLCYFYTCXOUUAYIYQYTCIYBXRXTYAYHIWNUGCWNUGYR
+      YSUSYHIUJUULYCYHCYFUUDYCVEUOCEFGIJKWQYDYE $.
+  $}
+
+  ${
+    $d k p s u xO yO $.
+    $d k ph $.
+    $d k A $.
+    $d k H $.
+    $d k L $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d k S $.
+    $d k W $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d p L $.
+    $d p N $.
+    $d p Q $.
+    $d p R $.
+    $d p S $.
+    $d p W $.
+    $d s ph $.
+    $d s A $.
+    $d s H $.
+    $d s L $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d s S $.
+    $d s W $.
+    $d u ph $.
+    $d u A $.
+    $d u H $.
+    $d u L $.
+    $d u N $.
+    $d u Q $.
+    $d u R $.
+    $d u S $.
+    $d u W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO H $.
+    $d xO N $.
+    $d xO S $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO H $.
+    $d yO N $.
+    $d yO S $.
+    tmdltruth.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdltruth.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdltruth.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdltruth.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdltruth.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdltruth.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdltruth.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdltruth.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdltruth.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdltruth.hw $e |- W = ( Q /s R ) $.
+    $( Truth lemma for the Henkin term model:  a semiformula is satisfied at
+       the assignment of the classes of the closed terms ` S ` and the
+       canonical free assignment exactly when its rewriting by ` S ` is in ` H
+       ` , by ~ tmdltrind .  This is part of the Henkin term model, with no
+       Lean counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdltruth $p |- ( ( ph /\ A e. ( SForm ` N ) /\ S : NN0 --> ( STerm ` 0
+        ) ) -> ( ( k e. NN0 |-> [ ( S ` k ) ] R ) ( ( Satn ` W ) ` A ) ( k e.
+        NN0 |-> [ ( FVar ` k ) ] R ) <-> ( ( FRewn ` A ) ` S ) e. H ) ) $=
+      ( csform cfv wcel cn0 cc0 csterm wf w3a cmap co cv vs cec cmpt cfvar
+      csatn wbr cfrewn wb wral simp3 cvv fvex a1i nn0ex elmapg syl2anc mpbird
+      wa simp1 simp2 jca tmdltrind syl wceq id eqidd fveq12d eceq1d mpteq2dv
+      breq12d fveq2d eleq12d bibi12d rspcv sylc ) ACJUEUFUGZUHUIUJUFZFUKZULZFWL
+      UHUMUNZUGZGUHGUOZUPUOZUFZEUQZURZGUHWQUSUFEUQURZCKUTUFUFZVAZWRCVBUFZUFZHUG
+      ZVCZUPWOVDZGUHWQFUFZEUQZURZXBXCVAZFXEUFZHUGZVCZWNWPWMAWKWMVEWNWLVFUGZUHVF
+      UGZWPWMVCXQWNUIUJVGVHXRWNVIVHWLUHFVFVFVJVKVLWNAWKVMXIWNAWKAWKWMVNAWKWMVOV
+      PABCDEGHIJKUPLMNOPQRSTUAUBUCUDVQVRXHXPUPFWOWRFVSZXDXMXGXOXSXAXLXBXBXCXSGU
+      HWTXKXSWSXJEXSWQWQWRFXSVTZXSWQWAWBWCWDXSXBWAWEXSXFXNHHXSWRFXEXTWFXSHWAWGW
+      HWIWJ $.
+  $}
+
+  ${
+    $d k p u xO yO $.
+    $d k ph $.
+    $d k A $.
+    $d k H $.
+    $d k L $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u A $.
+    $d u H $.
+    $d u L $.
+    $d u Q $.
+    $d u R $.
+    $d u W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO H $.
+    tmdlsatf0.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlsatf0.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlsatf0.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlsatf0.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlsatf0.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlsatf0.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlsatf0.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlsatf0.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlsatf0.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdlsatf0.hw $e |- W = ( Q /s R ) $.
+    $( A formula of level 0 is satisfied in the Henkin term model at the
+       canonical assignments exactly when it is in ` H ` , by ~ tmdltruth and ~
+       prvnleidr .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlsatf0 $p |- ( ( ph /\ A e. ( SForm ` 0 ) ) -> ( ( k e. NN0 |-> [ (
+        FVar ` k ) ] R ) ( ( Satn ` W ) ` A ) ( k e. NN0 |-> [ ( FVar ` k ) ] R
+        ) <-> A e. H ) ) $=
+      ( cc0 csform cfv wcel wa cn0 cv cfvar cec cmpt csatn wbr cfrewn csterm wf
+      w3a wb simpl simpr tmdlfvarf a1i 3jca tmdltruth syl cfzo co cres cbvar
+      wceq c0 fzo0 reseq2i res0 eqtri eqtr4i prvnleidr eleq1d bitrd ) ACUCUDUEU
+      FZUGZFUHFUIUJUEEUKULZWCCIUMUEUEUNZUJCUOUEUEZGUFZCGUFWBAWAUHUCUPUEUJUQZURW
+      DWFUSWBAWAWGAWAUTAWAVAZWGWBVBVCZVDABCDEUJFGHUCIJKLMNOPQRSTUAUBVEVFWBWECGW
+      BWAWGUJUCUCVGVHZVIZVJWJVIZVKZURWECVKWBWAWGWMWHWIWMWBWKVLWLWKUJVLVIVLWJVLU
+      JUCVMZVNUJVOVPWLVJVLVIVLWJVLVJWNVNVJVOVPVQVCVDCUJUCUCVRVFVSVT $.
+  $}
+
+  ${
+    $d k p u xO yO $.
+    $d k ph $.
+    $d k A $.
+    $d k B $.
+    $d k H $.
+    $d k L $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u A $.
+    $d u B $.
+    $d u H $.
+    $d u L $.
+    $d u Q $.
+    $d u R $.
+    $d u W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO B $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO B $.
+    $d yO H $.
+    tmdlsat0.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlsat0.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlsat0.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlsat0.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlsat0.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlsat0.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlsat0.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlsat0.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlsat0.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdlsat0.hw $e |- W = ( Q /s R ) $.
+    $( A formula of level 0 is satisfied in the Henkin term model at any
+       bound assignment and the canonical free assignment exactly when it is in
+       ` H ` , by ~ tmdlsatf0 and ~ satnisform0 .  This is part of the Henkin
+       term model, with no Lean counterpart (Foundation proves completeness by
+       proof search).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    tmdlsat0 $p |- ( ( ph /\ A e. ( SForm ` 0 ) /\ B e. ( ( Base ` W ) ^m
+        NN0 ) ) -> ( B ( ( Satn ` W ) ` A ) ( k e. NN0 |-> [ ( FVar ` k ) ] R )
+        <-> A e. H ) ) $=
+      ( cc0 csform cfv wcel cbs cn0 cmap co w3a cv cfvar cec cmpt csatn wbr cvv
+      wb cqus ovex eqeltri a1i simp2 simp3 simp1 tmdlf0 syl 3jca satnisform0 wa
+      jca tmdlsatf0 bitrd ) ACUDUEUFUGZDJUHUFUIUJUKZUGZULZDGUIGUMUNUFFUOUPZCJUQ
+      UFUFZURZVTVTWAURZCHUGZVSJUSUGZVPVRVTVQUGZWFULZULWBWCUTVSWEVPWGWEVSJEFVAUK
+      USUCEFVAVBVCVDAVPVRVEZVSVRWFWFAVPVRVFVSAWFAVPVRVGZABEFGHIJKLMNOPQRSTUAUBU
+      CVHVIZWJVJVJCDVTVTUSJVKVIVSAVPVLWCWDUTVSAVPWIWHVMABCEFGHIJKLMNOPQRSTUAUBU
+      CVNVIVO $.
+  $}
+
+  ${
+    $d a b t $.
+    $d a A $.
+    $d a B $.
+    $d a F $.
+    $d a G $.
+    $d a N $.
+    $d a W $.
+    $d b A $.
+    $d b B $.
+    $d b F $.
+    $d b G $.
+    $d b N $.
+    $d b W $.
+    $d t A $.
+    $d t B $.
+    $d t F $.
+    $d t G $.
+    $d t N $.
+    $d t W $.
+    $( In any structure, the value of a semiterm fixed by the free shift `
+       TSh ` does not depend on the free assignment.  Proved by induction with
+       ~ stermind .  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlfrtv $p |- ( ( ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W
+        ) ^m NN0 ) /\ G e. ( ( Base ` W ) ^m NN0 ) ) /\ ( A e. ( STerm ` N ) /\
+        ( TSh ` A ) = A ) ) -> ( B ( ( TValn ` W ) ` A ) F ) = ( B ( ( TValn `
+        W ) ` A ) G ) ) $=
+      ( cbs cfv cn0 cmap co wcel w3a csterm ctsh wceq wa ctvaln simpr simprd wi
+      vt cv crab va clt wbr cbvar wral cfvar czeron conen vb cpln cmun cin wss
+      simpld stermdm syl adantr tcbvarcl cvv cc0 wf simpl simp1d elmapi 0nn0
+      a1i ffvelcdmd elfvex simp2d jca tvalnbvar syl3anc simp3d eqtr4d a1d id
+      fveq2d eqeq12d eqidd oveq123d imbi12d elrab sylibr ex ralrimiva tcfvarcl
+      c1 caddc cr nn0re ltp1 gtned neneqd wb peano2nn0 tcfvareq syl2anc mtbird
+      tshfvar eqeq1d pm2.21d tczeronn0 c0g tvalnzero tconenn0 cur tvalnone
+      elinel1 sylib tcplncl cplusg tvalnpln tshpln eqtr3d elinel2 stermoptshcl
+      stermelnn0 tcplneq mpbid mpd oveq12d eqtrd tcmuncl cmulr tvalnmun tshmun
+      tcmuneq ralrimivva 3jca stermind sseldd ) BFGHZIJKZLZCYQLZDYQLZMZAENHZLZA
+      OHZAPZQZQZUUEBCAFRHZHZKZBDUUIKZPZUUGUUCUUEUUAUUFSZTUUGAILZUUEUULUAZUUGAUB
+      UCZOHZUUPPZBCUUPUUHHZKZBDUUSKZPZUAZUBIUDZLUUNUUOQUUGUUBUVDAUUGEILZUEUCZEU
+      FUGZUVFUHHZUVDLZUAZUEIUIZUVFUJHZUVDLZUEIUIZQZUKUVDLZULUVDLZQZUVFUMUCZUNKZ
+      UVDLZUVFUVSUOKZUVDLZQZUMUVDUUBUPZUIUEUWEUIZMZQUUBUVDUQUUGUVEUWGUUGUUCUVEU
+      UGUUCUUEUUMURZAEUSUTUUGUVOUVRUWFUUGUVKUVNUUGUVJUEIUUGUVFILZQZUVGUVIUWJUVG
+      QZUVHILZUVHOHZUVHPZBCUVHUUHHZKZBDUWOKZPZUAZQUVIUWKUWLUWSUWKUWIUWLUWJUWIUV
+      GUUGUWISZVAZUVFVBUTUWKUWRUWNUWKUWPUVFBHZUWQUWKFVCLZYRYSQZUWIUWPUXBPUWJUXC
+      UVGUUGUXCUWIUUGVDBHZYPLUXCUUGIYPVDBUUGYRIYPBVEUUGYRYSYTUUAUUFVFZVGZBYPIVH
+      UTVDILUUGVIVJVKUXEFGVLUTZVAVAZUWJUXDUVGUUGUXDUWIUUGYRYSUXGUUGYRYSYTUXFVMV
+      NZVAVAUXAUVFBCVCFVOVPUWKUXCYRYTQZUWIUWQUXBPUXIUWJUXKUVGUUGUXKUWIUUGYRYTUX
+      GUUGYRYSYTUXFVQVNZVAVAUXAUVFBDVCFVOVPVRVSVNUVCUWSUBUVHIUUPUVHPZUURUWNUVBU
+      WRUXMUUQUWMUUPUVHUXMUUPUVHOUXMVTZWAUXNWBUXMUUTUWPUVAUWQUXMBBCCUUSUWOUXMUU
+      PUVHUUHUXNWAZUXMBWCZUXMCWCWDUXMBBDDUUSUWOUXOUXPUXMDWCWDWBWEWFWGWHWIUUGUVM
+      UEIUWJUVLILZUVLOHZUVLPZBCUVLUUHHZKZBDUXTKZPZUAZQUVMUWJUXQUYDUWJUWIUXQUWTU
+      VFWJUTUWJUXSUYCUWJUXSUVFWKWLKZUJHZUVLPZUWJUYGUYEUVFPZUWJUYEUVFUWJUVFUYEUW
+      JUWIUVFWMLZUWTUVFWNUTZUWJUYIUVFUYEUFUGUYJUVFWOUTWPWQUWJUYEILZUWIUYGUYHWRU
+      WJUWIUYKUWTUVFWSUTUWTUYEUVFWTXAXBUWJUXRUYFUVLUWJUWIUXRUYFPUWTUVFXCUTXDXBX
+      EVNUVCUYDUBUVLIUUPUVLPZUURUXSUVBUYCUYLUUQUXRUUPUVLUYLUUPUVLOUYLVTZWAUYMWB
+      UYLUUTUYAUVAUYBUYLBBCCUUSUXTUYLUUPUVLUUHUYMWAZUYLBWCZUYLCWCWDUYLBBDDUUSUX
+      TUYNUYOUYLDWCWDWBWEWFWGWIVNUUGUVPUVQUUGUKILZUKOHZUKPZBCUKUUHHZKZBDUYSKZPZ
+      UAZQUVPUUGUYPVUCUYPUUGXFVJUUGVUBUYRUUGUYTFXGHZVUAUUGUXCUXDUYTVUDPUXHUXJBC
+      VCFXHXAUUGUXCUXKVUAVUDPUXHUXLBDVCFXHXAVRVSVNUVCVUCUBUKIUUPUKPZUURUYRUVBVU
+      BVUEUUQUYQUUPUKVUEUUPUKOVUEVTZWAVUFWBVUEUUTUYTUVAVUAVUEBBCCUUSUYSVUEUUPUK
+      UUHVUFWAZVUEBWCZVUECWCWDVUEBBDDUUSUYSVUGVUHVUEDWCWDWBWEWFWGUUGULILZULOHZU
+      LPZBCULUUHHZKZBDVULKZPZUAZQUVQUUGVUIVUPVUIUUGXIVJUUGVUOVUKUUGVUMFXJHZVUNU
+      UGUXCUXDVUMVUQPUXHUXJBCVCFXKXAUUGUXCUXKVUNVUQPUXHUXLBDVCFXKXAVRVSVNUVCVUP
+      UBULIUUPULPZUURVUKUVBVUOVURUUQVUJUUPULVURUUPULOVURVTZWAVUSWBVURUUTVUMUVAV
+      UNVURBBCCUUSVULVURUUPULUUHVUSWAZVURBWCZVURCWCWDVURBBDDUUSVULVUTVVAVURDWCW
+      DWBWEWFWGVNUUGUWDUEUMUWEUWEUUGUVFUWELZUVSUWELZQZQZUWAUWCVVEUVTILZUVTOHZUV
+      TPZBCUVTUUHHZKZBDVVIKZPZUAZQUWAVVEVVFVVMVVEUWIUVSILZVVFVVEUWIUVFOHZUVFPZB
+      CUVFUUHHZKZBDVVQKZPZUAZVVEUVFUVDLZUWIVWAQVVEVVBVWBVVEVVBVVCUUGVVDSZURZUVF
+      UVDUUBXLUTUVCVWAUBUVFIUUPUVFPZUURVVPUVBVVTVWEUUQVVOUUPUVFVWEUUPUVFOVWEVTZ
+      WAVWFWBVWEUUTVVRUVAVVSVWEBBCCUUSVVQVWEUUPUVFUUHVWFWAZVWEBWCZVWECWCWDVWEBB
+      DDUUSVVQVWGVWHVWEDWCWDWBWEWFXMZURZVVEVVNUVSOHZUVSPZBCUVSUUHHZKZBDVWMKZPZU
+      AZVVEUVSUVDLZVVNVWQQVVEVVCVWRVVEVVBVVCVWCTZUVSUVDUUBXLUTUVCVWQUBUVSIUUPUV
+      SPZUURVWLUVBVWPVWTUUQVWKUUPUVSVWTUUPUVSOVWTVTZWAVXAWBVWTUUTVWNUVAVWOVWTBB
+      CCUUSVWMVWTUUPUVSUUHVXAWAZVWTBWCZVWTCWCWDVWTBBDDUUSVWMVXBVXCVWTDWCWDWBWEW
+      FXMZURZUVFUVSXNXAVVEVVHVVLVVEVVHQZVVJVVSVWOFXOHZKZVVKVXFVVJVVRVWNVXGKZVXH
+      VXFUXCUXDUWIVVNQZVVJVXIPVVEUXCVVHUUGUXCVVDUXHVAZVAZVVEUXDVVHUUGUXDVVDUXJV
+      AZVAVVEVXJVVHVVEUWIVVNVWJVXEVNZVAZUVFBUVSCVCFXPVPVXFVVRVVSVWNVWOVXGVXFVVP
+      VVTVXFVVPVWLVXFVVOVWKUNKZUVTPZVVPVWLQZVXFVVGVXPUVTVXFVXJVVGVXPPVXOUVFUVSX
+      QUTVVEVVHSXRVXFVVOILZVWKILZQZVXJVXQVXRWRVVEVYAVVHVVEVXSVXTVVEVVOUUBLZVXSV
+      VEUVFUUBLZVYBVVEVVBVYCVWDUVFUVDUUBXSUTUVFEXTUTVVOEYAUTVVEVWKUUBLZVXTVVEUV
+      SUUBLZVYDVVEVVCVYEVWSUVSUVDUUBXSUTUVSEXTUTVWKEYAUTVNZVAVXOVVOVWKUVFUVSYBX
+      AYCZURVVEVWAVVHVVEUWIVWAVWITZVAYDVXFVWLVWPVXFVVPVWLVYGTVVEVWQVVHVVEVVNVWQ
+      VXDTZVAYDYEYFVXFUXCUXKVXJVVKVXHPVXLVVEUXKVVHUUGUXKVVDUXLVAZVAVXOUVFBUVSDV
+      CFXPVPVRWHVNUVCVVMUBUVTIUUPUVTPZUURVVHUVBVVLVYKUUQVVGUUPUVTVYKUUPUVTOVYKV
+      TZWAVYLWBVYKUUTVVJUVAVVKVYKBBCCUUSVVIVYKUUPUVTUUHVYLWAZVYKBWCZVYKCWCWDVYK
+      BBDDUUSVVIVYMVYNVYKDWCWDWBWEWFWGVVEUWBILZUWBOHZUWBPZBCUWBUUHHZKZBDVYRKZPZ
+      UAZQUWCVVEVYOWUBVVEUWIVVNVYOVWJVXEUVFUVSYGXAVVEVYQWUAVVEVYQQZVYSVVSVWOFYH
+      HZKZVYTWUCVYSVVRVWNWUDKZWUEWUCUXCUXDVXJVYSWUFPVVEUXCVYQVXKVAZVVEUXDVYQVXM
+      VAVVEVXJVYQVXNVAZUVFBUVSCVCFYIVPWUCVVRVVSVWNVWOWUDWUCVVPVVTWUCVVPVWLWUCVV
+      OVWKUOKZUWBPZVXRWUCVYPWUIUWBWUCVXJVYPWUIPWUHUVFUVSYJUTVVEVYQSXRWUCVYAVXJW
+      UJVXRWRVVEVYAVYQVYFVAWUHVVOVWKUVFUVSYKXAYCZURVVEVWAVYQVYHVAYDWUCVWLVWPWUC
+      VVPVWLWUKTVVEVWQVYQVYIVAYDYEYFWUCUXCUXKVXJVYTWUEPWUGVVEUXKVYQVYJVAWUHUVFB
+      UVSDVCFYIVPVRWHVNUVCWUBUBUWBIUUPUWBPZUURVYQUVBWUAWULUUQVYPUUPUWBWULUUPUWB
+      OWULVTZWAWUMWBWULUUTVYSUVAVYTWULBBCCUUSVYRWULUUPUWBUUHWUMWAZWULBWCZWULCWC
+      WDWULBBDDUUSVYRWUNWUOWULDWCWDWBWEWFWGVNYLYMVNUVDEUEUMYNUTUWHYOUVCUUOUBAIU
+      UPAPZUURUUEUVBUULWUPUUQUUDUUPAWUPUUPAOWUPVTZWAWUQWBWUPUUTUUJUVAUUKWUPBBCC
+      UUSUUIWUPUUPAUUHWUQWAZWUPBWCZWUPCWCWDWUPBBDDUUSUUIWURWUSWUPDWCWDWBWEWFXMT
+      YD $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z G $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Q $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Atoms:  in any structure, satisfaction of a semiformula fixed by the
+       free shift ` FSh ` does not depend on the free assignment, by ~ tmdlfrtv
+       .  Lemma for ~ tmdlfrind .  This is part of the Henkin term model, with
+       no Lean counterpart (Foundation proves completeness by proof search).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlfratom $p |- ( ( W e. _V /\ A e. ( STerm ` N ) /\ C e. ( STerm ` N
+        ) ) -> ( ( ( ( FSh ` ( A =n C ) ) = ( A =n C ) -> A. u e. ( ( Base ` W
+        ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. s e. ( ( Base ` W ) ^m
+        NN0 ) ( u ( ( Satn ` W ) ` ( A =n C ) ) t <-> u ( ( Satn ` W ) ` ( A =n
+        C ) ) s ) ) /\ ( ( FSh ` ( A =/=n C ) ) = ( A =/=n C ) -> A. u e. ( (
+        Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. s e. ( ( Base `
+        W ) ^m NN0 ) ( u ( ( Satn ` W ) ` ( A =/=n C ) ) t <-> u ( ( Satn ` W )
+        ` ( A =/=n C ) ) s ) ) ) /\ ( ( ( FSh ` ( A <n C ) ) = ( A <n C ) -> A.
+        u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. s e. (
+        ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W ) ` ( A <n C ) ) t <-> u ( (
+        Satn ` W ) ` ( A <n C ) ) s ) ) /\ ( ( FSh ` ( A -.<n C ) ) = ( A -.<n
+        C ) -> A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 )
+        A. s e. ( ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W ) ` ( A -.<n C ) ) t
+        <-> u ( ( Satn ` W ) ` ( A -.<n C ) ) s ) ) ) ) ) $=
+      ( cvv wcel csterm cfv w3a ceqn co cfsh wceq cv csatn wbr wb cbs cn0 cmap
+      wral wi cnen wa cltn cnltn ctvaln simp1 adantr simp2 stermelnn0 syl simp3
+      satneqb syl3anc simpr jca ibar bitr4d ctsh 3jca stermoptshcl fsheq
+      syl2anc eqtr3d fceqeq mpbid simpld tmdlfrtv simprd eqeq12d bitrd
+      ralrimiva ex wne satnneb fshne fcneeq neeq12d cplt satnltb fshlt fclteq
+      breq12d wn satnnltb fshnlt fcnlteq notbid ) FHIZCEJKZIZDWNIZLZCDMNZOKZWRP
+      ZAQZBQZWRFRKZKZSZXAGQZXDSZTZGFUAKUBUCNZUDZBXIUDZAXIUDZUEZCDUFNZOKZXNPZXAX
+      BXNXCKZSZXAXFXQSZTZGXIUDZBXIUDZAXIUDZUEZUGCDUHNZOKZYEPZXAXBYEXCKZSZXAXFYH
+      SZTZGXIUDZBXIUDZAXIUDZUEZCDUINZOKZYPPZXAXBYPXCKZSZXAXFYSSZTZGXIUDZBXIUDZA
+      XIUDZUEZUGWQXMYDWQWTXLWQWTUGZXKAXIUUGXAXIIZUGZXJBXIUUIXBXIIZUGZXHGXIUUKXF
+      XIIZUGZXEXAXFCFUJKZKZNZXAXFDUUNKZNZPZXGUUMXEXAXBUUONZXAXBUUQNZPZUUSUUMXEU
+      UHUUJUGZUVBUGZUVBUUMWMCUBIZDUBIZXEUVDTUUKWMUULUUIWMUUJUUGWMUUHWQWMWTWMWOW
+      PUKZULULULULZUUKUVEUULUUIUVEUUJUUGUVEUUHWQUVEWTWQWOUVEWMWOWPUMZCEUNUOZULU
+      LULULZUUKUVFUULUUIUVFUUJUUGUVFUUHWQUVFWTWQWPUVFWMWOWPUPZDEUNUOZULULULULZC
+      XADXBHFUQURUUMUVCUVBUVDTUUMUUHUUJUUKUUHUULUUIUUHUUJUUGUUHUSULULZUUKUUJUUL
+      UUIUUJUSULZUTUVCUVBVAUOVBUUMUUTUUPUVAUURUUMUUHUUJUULLZWOCVCKZCPZUGZUUTUUP
+      PZUUMUUHUUJUULUVOUVPUUKUULUSZVDZUUKUVTUULUUIUVTUUJUUGUVTUUHUUGWOUVSWQWOWT
+      UVIULUUGUVSDVCKZDPZUUGUVRUWDMNZWRPZUVSUWEUGZUUGWSUWFWRUUGUVEUVFUGZUVRUBIZ
+      UWDUBIZUGZWSUWFPWQUWIWTWQUVEUVFUVJUVMUTZULZWQUWLWTWQUWJUWKWQUVRWNIZUWJWQW
+      OUWOUVICEVEUOUVREUNUOWQUWDWNIZUWKWQWPUWPUVLDEVEUOUWDEUNUOUTZULZCDVFVGWQWT
+      USVHUUGUWLUWIUWGUWHTUWRUWNUVRUWDCDVIVGVJZVKUTULULULCXAXBXFEFVLZVGUUMUVQWP
+      UWEUGZUVAUURPZUWCUUKUXAUULUUIUXAUUJUUGUXAUUHUUGWPUWEWQWPWTUVLULUUGUVSUWEU
+      WSVMUTULULULDXAXBXFEFVLZVGVNVOUUMXGUUHUULUGZUUSUGZUUSUUMWMUVEUVFXGUXETUVH
+      UVKUVNCXADXFHFUQURUUMUXDUUSUXETUUMUUHUULUVOUWBUTUXDUUSVAUOVBVBVPVPVPVQWQX
+      PYCWQXPUGZYBAXIUXFUUHUGZYABXIUXGUUJUGZXTGXIUXHUULUGZXRUUPUURVRZXSUXIXRUUT
+      UVAVRZUXJUXIXRUVCUXKUGZUXKUXIWMUVEUVFXRUXLTUXHWMUULUXGWMUUJUXFWMUUHWQWMXP
+      UVGULULULULZUXHUVEUULUXGUVEUUJUXFUVEUUHWQUVEXPUVJULULULULZUXHUVFUULUXGUVF
+      UUJUXFUVFUUHWQUVFXPUVMULULULULZCXADXBHFVSURUXIUVCUXKUXLTUXIUUHUUJUXHUUHUU
+      LUXGUUHUUJUXFUUHUSULULZUXHUUJUULUXGUUJUSULZUTUVCUXKVAUOVBUXIUUTUUPUVAUURU
+      XIUVQUVTUWAUXIUUHUUJUULUXPUXQUXHUULUSZVDZUXHUVTUULUXGUVTUUJUXFUVTUUHUXFWO
+      UVSWQWOXPUVIULUXFUVSUWEUXFUVRUWDUFNZXNPZUWHUXFXOUXTXNUXFUWIUWLXOUXTPWQUWI
+      XPUWMULZWQUWLXPUWQULZCDVTVGWQXPUSVHUXFUWLUWIUYAUWHTUYCUYBUVRUWDCDWAVGVJZV
+      KUTULULULUWTVGUXIUVQUXAUXBUXSUXHUXAUULUXGUXAUUJUXFUXAUUHUXFWPUWEWQWPXPUVL
+      ULUXFUVSUWEUYDVMUTULULULUXCVGWBVOUXIXSUXDUXJUGZUXJUXIWMUVEUVFXSUYETUXMUXN
+      UXOCXADXFHFVSURUXIUXDUXJUYETUXIUUHUULUXPUXRUTUXDUXJVAUOVBVBVPVPVPVQUTWQYO
+      UUFWQYGYNWQYGUGZYMAXIUYFUUHUGZYLBXIUYGUUJUGZYKGXIUYHUULUGZYIUUPUURFWCKZSZ
+      YJUYIYIUUTUVAUYJSZUYKUYIYIUVCUYLUGZUYLUYIWMUVEUVFYIUYMTUYHWMUULUYGWMUUJUY
+      FWMUUHWQWMYGUVGULULULULZUYHUVEUULUYGUVEUUJUYFUVEUUHWQUVEYGUVJULULULULZUYH
+      UVFUULUYGUVFUUJUYFUVFUUHWQUVFYGUVMULULULULZCXADXBHFWDURUYIUVCUYLUYMTUYIUU
+      HUUJUYHUUHUULUYGUUHUUJUYFUUHUSULULZUYHUUJUULUYGUUJUSULZUTUVCUYLVAUOVBUYIU
+      UTUUPUVAUURUYJUYIUVQUVTUWAUYIUUHUUJUULUYQUYRUYHUULUSZVDZUYHUVTUULUYGUVTUU
+      JUYFUVTUUHUYFWOUVSWQWOYGUVIULUYFUVSUWEUYFUVRUWDUHNZYEPZUWHUYFYFVUAYEUYFUW
+      IUWLYFVUAPWQUWIYGUWMULZWQUWLYGUWQULZCDWEVGWQYGUSVHUYFUWLUWIVUBUWHTVUDVUCU
+      VRUWDCDWFVGVJZVKUTULULULUWTVGUYIUVQUXAUXBUYTUYHUXAUULUYGUXAUUJUYFUXAUUHUY
+      FWPUWEWQWPYGUVLULUYFUVSUWEVUEVMUTULULULUXCVGWGVOUYIYJUXDUYKUGZUYKUYIWMUVE
+      UVFYJVUFTUYNUYOUYPCXADXFHFWDURUYIUXDUYKVUFTUYIUUHUULUYQUYSUTUXDUYKVAUOVBV
+      BVPVPVPVQWQYRUUEWQYRUGZUUDAXIVUGUUHUGZUUCBXIVUHUUJUGZUUBGXIVUIUULUGZYTUYK
+      WHZUUAVUJYTUYLWHZVUKVUJYTUVCVULUGZVULVUJWMUVEUVFYTVUMTVUIWMUULVUHWMUUJVUG
+      WMUUHWQWMYRUVGULULULULZVUIUVEUULVUHUVEUUJVUGUVEUUHWQUVEYRUVJULULULULZVUIU
+      VFUULVUHUVFUUJVUGUVFUUHWQUVFYRUVMULULULULZCXADXBHFWIURVUJUVCVULVUMTVUJUUH
+      UUJVUIUUHUULVUHUUHUUJVUGUUHUSULULZVUIUUJUULVUHUUJUSULZUTUVCVULVAUOVBVUJUY
+      LUYKVUJUUTUUPUVAUURUYJVUJUVQUVTUWAVUJUUHUUJUULVUQVURVUIUULUSZVDZVUIUVTUUL
+      VUHUVTUUJVUGUVTUUHVUGWOUVSWQWOYRUVIULVUGUVSUWEVUGUVRUWDUINZYPPZUWHVUGYQVV
+      AYPVUGUWIUWLYQVVAPWQUWIYRUWMULZWQUWLYRUWQULZCDWJVGWQYRUSVHVUGUWLUWIVVBUWH
+      TVVDVVCUVRUWDCDWKVGVJZVKUTULULULUWTVGVUJUVQUXAUXBVUTVUIUXAUULVUHUXAUUJVUG
+      UXAUUHVUGWPUWEWQWPYRUVLULVUGUVSUWEVVEVMUTULULULUXCVGWGWLVOVUJUUAUXDVUKUGZ
+      VUKVUJWMUVEUVFUUAVVFTVUNVUOVUPCXADXFHFWIURVUJUXDVUKVVFTVUJUUHUULVUQVUSUTU
+      XDVUKVAUOVBVBVPVPVPVQUTUT $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z G $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Q $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( True and false:  satisfaction does not depend on the free assignment.
+       Lemma for ~ tmdlfrind .  This is part of the Henkin term model, with no
+       Lean counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlfrconst $p |- ( W e. _V -> ( ( ( FSh ` T.n ) = T.n -> A. u e. ( (
+        Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. s e. ( ( Base `
+        W ) ^m NN0 ) ( u ( ( Satn ` W ) ` T.n ) t <-> u ( ( Satn ` W ) ` T.n )
+        s ) ) /\ ( ( FSh ` F.n ) = F.n -> A. u e. ( ( Base ` W ) ^m NN0 ) A. t
+        e. ( ( Base ` W ) ^m NN0 ) A. s e. ( ( Base ` W ) ^m NN0 ) ( u ( ( Satn
+        ` W ) ` F.n ) t <-> u ( ( Satn ` W ) ` F.n ) s ) ) ) ) $=
+      ( cvv wcel ctopn0 cfsh cfv wceq cv csatn wbr wb cbs cn0 cmap co wral wi
+      cbotn0 wa simpr adantr jca id satntopb syl mpbird 2thd ralrimiva a1d wn
+      satnbotb 2falsed ) CEFZGHIGJZAKZBKZGCLIZIZMZURDKZVAMZNZDCOIPQRZSZBVFSZAVF
+      SZTUAHIUAJZURUSUAUTIZMZURVCVKMZNZDVFSZBVFSZAVFSZTUPVIUQUPVHAVFUPURVFFZUBZ
+      VGBVFVSUSVFFZUBZVEDVFWAVCVFFZUBZVBVDWCVBVRVTUBZWCVRVTWAVRWBVSVRVTUPVRUCUD
+      UDZWAVTWBVSVTUCUDUEWCUPVBWDNWAUPWBVSUPVTUPUPVRUPUFUDUDUDZURUSECUGUHUIWCVD
+      VRWBUBZWCVRWBWEWAWBUCUEWCUPVDWGNWFURVCECUGUHUIUJUKUKUKULUPVQVJUPVPAVFVSVO
+      BVFWAVNDVFWCVLVMWCUPVLUMWFURUSECUNUHWCUPVMUMWFURVCECUNUHUOUKUKUKULUE $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z G $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Q $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Conjunction and disjunction:  in any structure, satisfaction of a
+       semiformula fixed by the free shift ` FSh ` does not depend on the free
+       assignment, if this holds for the parts.  Lemma for ~ tmdlfrind .  This
+       is part of the Henkin term model, with no Lean counterpart (Foundation
+       proves completeness by proof search).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlfrbin $p |- ( ( W e. _V /\ A e. ( SForm ` N ) /\ C e. ( SForm ` N )
+        ) -> ( ( ( ( FSh ` A ) = A -> A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. (
+        ( Base ` W ) ^m NN0 ) A. s e. ( ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W
+        ) ` A ) t <-> u ( ( Satn ` W ) ` A ) s ) ) /\ ( ( FSh ` C ) = C -> A. u
+        e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. s e. ( (
+        Base ` W ) ^m NN0 ) ( u ( ( Satn ` W ) ` C ) t <-> u ( ( Satn ` W ) ` C
+        ) s ) ) ) -> ( ( ( FSh ` ( A /\n C ) ) = ( A /\n C ) -> A. u e. ( (
+        Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. s e. ( ( Base `
+        W ) ^m NN0 ) ( u ( ( Satn ` W ) ` ( A /\n C ) ) t <-> u ( ( Satn ` W )
+        ` ( A /\n C ) ) s ) ) /\ ( ( FSh ` ( A \/n C ) ) = ( A \/n C ) -> A. u
+        e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. s e. ( (
+        Base ` W ) ^m NN0 ) ( u ( ( Satn ` W ) ` ( A \/n C ) ) t <-> u ( ( Satn
+        ` W ) ` ( A \/n C ) ) s ) ) ) ) ) $=
+      ( cvv wcel csform cfv w3a cfsh wceq vc cv vd csatn wbr ve wb cbs cn0 cmap
+      co wral wi wa cann corn simpl simp1d adantr simp2d sformss sseli syl
+      simp3d satnanb syl3anc simpr jca sformopshcl fshan syl2anc eqtr3d fcaneq
+      mpbid simpld mpd id eqidd breq12d bibi12d ralbidv rspcv sylc biidd simprd
+      anbi12d bitrd bitr4d ralrimiva ex wo satnorb fshor fcoreq orbi12d
+      cbvralvw ralbii bitri imbi2i anbi12i imbi1i sylibr ) FHIZCEJKZIZDWRIZLZCM
+      KZCNZOPZQPZCFRKZKZSZXDTPZXGSZUAZTFUBKUCUDUEZUFZQXLUFZOXLUFZUGZDMKZDNZXDXE
+      DXFKZSZXDXIXSSZUAZTXLUFZQXLUFZOXLUFZUGZUHZCDUIUEZMKZYHNZAPZBPZYHXFKZSZYKG
+      PZYMSZUAZGXLUFZBXLUFZAXLUFZUGZCDUJUEZMKZUUBNZYKYLUUBXFKZSZYKYOUUESZUAZGXL
+      UFZBXLUFZAXLUFZUGZUHZUGXCYKYLXGSZYKYOXGSZUAZGXLUFZBXLUFZAXLUFZUGZXRYKYLXS
+      SZYKYOXSSZUAZGXLUFZBXLUFZAXLUFZUGZUHZUUMUGXAYGUUMXAYGUHZUUAUULUVIYJYTUVIY
+      JUHZYSAXLUVJYKXLIZUHZYRBXLUVLYLXLIZUHZYQGXLUVNYOXLIZUHZYNUUOUVBUHZYPUVPYN
+      UUNUVAUHZUVQUVPWQCUCIZDUCIZYNUVRUAUVNWQUVOUVLWQUVMUVJWQUVKUVIWQYJUVIWQWSW
+      TXAYGUKZULZUMUMUMUMZUVNUVSUVOUVLUVSUVMUVJUVSUVKUVIUVSYJUVIWSUVSUVIWQWSWTU
+      WAUNZWRUCCEUOZUPUQZUMUMUMUMZUVNUVTUVOUVLUVTUVMUVJUVTUVKUVIUVTYJUVIWTUVTUV
+      IWQWSWTUWAURZWRUCDUWEUPUQZUMUMUMUMZCYKDYLHFUSUTUVPUUNUUOUVAUVBUVPUVOUUNYK
+      XIXGSZUAZTXLUFZUUPUVNUVOVAZUVPUVMYKXEXGSZUWKUAZTXLUFZQXLUFZUWMUVNUVMUVOUV
+      LUVMVAUMZUVPUVKXOUWRUVNUVKUVOUVLUVKUVMUVJUVKVAUMUMZUVNXOUVOUVLXOUVMUVJXOU
+      VKUVJXCXOUVJXCXRUVJXBXQUIUEZYHNZXCXRUHZUVJYIUXAYHUVJUVSUVTUHZXBUCIZXQUCIZ
+      UHZYIUXANUVIUXDYJUVIUVSUVTUWFUWIVBZUMZUVIUXGYJUVIUXEUXFUVIXBWRIZUXEUVIWSU
+      XJUWDCEVCUQWRUCXBUWEUPUQUVIXQWRIZUXFUVIWTUXKUWHDEVCUQWRUCXQUWEUPUQVBZUMZC
+      DVDVEUVIYJVAVFUVJUXGUXDUXBUXCUAUXMUXIXBXQCDVGVEVHZVIUVIXPYJUVIXPYFXAYGVAZ
+      VIZUMVJUMUMUMXNUWROYKXLXDYKNZXMUWQQXLUXQXKUWPTXLUXQXHUWOXJUWKUXQXDYKXEXEX
+      GUXQVKZUXQXEVLZVMUXQXDYKXIXIXGUXRUXQXIVLZVMVNVOVOVPZVQUWQUWMQYLXLXEYLNZUW
+      PUWLTXLUYBUWOUUNUWKUWKUYBYKYKXEYLXGUYBYKVLZUYBVKZVMUYBUWKVRVNVOVPZVQUWLUU
+      PTYOXLXIYONZUUNUUNUWKUUOUYFUUNVRUYFYKYKXIYOXGUYFYKVLZUYFVKZVMVNVPZVQUVPUV
+      OUVAYKXIXSSZUAZTXLUFZUVCUWNUVPUVMYKXEXSSZUYJUAZTXLUFZQXLUFZUYLUWSUVPUVKYE
+      UYPUWTUVNYEUVOUVLYEUVMUVJYEUVKUVJXRYEUVJXCXRUXNVSUVIYFYJUVIXPYFUXOVSZUMVJ
+      UMUMUMYDUYPOYKXLUXQYCUYOQXLUXQYBUYNTXLUXQXTUYMYAUYJUXQXDYKXEXEXSUXRUXSVMU
+      XQXDYKXIXIXSUXRUXTVMVNVOVOVPZVQUYOUYLQYLXLUYBUYNUYKTXLUYBUYMUVAUYJUYJUYBY
+      KYKXEYLXSUYCUYDVMUYBUYJVRVNVOVPZVQUYKUVCTYOXLUYFUVAUVAUYJUVBUYFUVAVRUYFYK
+      YKXIYOXSUYGUYHVMVNVPZVQVTWAUVPWQUVSUVTYPUVQUAUWCUWGUWJCYKDYOHFUSUTWBWCWCW
+      CWDUVIUUDUUKUVIUUDUHZUUJAXLVUAUVKUHZUUIBXLVUBUVMUHZUUHGXLVUCUVOUHZUUFUUOU
+      VBWEZUUGVUDUUFUUNUVAWEZVUEVUDWQUVSUVTUUFVUFUAVUCWQUVOVUBWQUVMVUAWQUVKUVIW
+      QUUDUWBUMUMUMUMZVUCUVSUVOVUBUVSUVMVUAUVSUVKUVIUVSUUDUWFUMUMUMUMZVUCUVTUVO
+      VUBUVTUVMVUAUVTUVKUVIUVTUUDUWIUMUMUMUMZCYKDYLHFWFUTVUDUUNUUOUVAUVBVUDUVOU
+      WMUUPVUCUVOVAZVUDUVMUWRUWMVUCUVMUVOVUBUVMVAUMZVUDUVKXOUWRVUCUVKUVOVUBUVKU
+      VMVUAUVKVAUMUMZVUCXOUVOVUBXOUVMVUAXOUVKVUAXCXOVUAXCXRVUAXBXQUJUEZUUBNZUXC
+      VUAUUCVUMUUBVUAUXDUXGUUCVUMNUVIUXDUUDUXHUMZUVIUXGUUDUXLUMZCDWGVEUVIUUDVAV
+      FVUAUXGUXDVUNUXCUAVUPVUOXBXQCDWHVEVHZVIUVIXPUUDUXPUMVJUMUMUMUYAVQUYEVQUYI
+      VQVUDUVOUYLUVCVUJVUDUVMUYPUYLVUKVUDUVKYEUYPVULVUCYEUVOVUBYEUVMVUAYEUVKVUA
+      XRYEVUAXCXRVUQVSUVIYFUUDUYQUMVJUMUMUMUYRVQUYSVQUYTVQWIWAVUDWQUVSUVTUUGVUE
+      UAVUGVUHVUICYKDYOHFWFUTWBWCWCWCWDVBWDUVHYGUUMUUTXPUVGYFUUSXOXCUUSXDYLXGSZ
+      XDYOXGSZUAZGXLUFZBXLUFZOXLUFXOUURVVBAOXLYKXDNZUUQVVABXLVVCUUPVUTGXLVVCUUN
+      VURUUOVUSVVCYKXDYLYLXGVVCVKZVVCYLVLZVMVVCYKXDYOYOXGVVDVVCYOVLZVMVNVOVOWJV
+      VBXNOXLVVBXHVUSUAZGXLUFZQXLUFXNVVAVVHBQXLYLXENZVUTVVGGXLVVIVURXHVUSVUSVVI
+      XDXDYLXEXGVVIXDVLZVVIVKZVMVVIVUSVRVNVOWJVVHXMQXLVVGXKGTXLYOXINZXHXHVUSXJV
+      VLXHVRVVLXDXDYOXIXGVVLXDVLZVVLVKZVMVNWJWKWLWKWLWMUVFYEXRUVFXDYLXSSZXDYOXS
+      SZUAZGXLUFZBXLUFZOXLUFYEUVEVVSAOXLVVCUVDVVRBXLVVCUVCVVQGXLVVCUVAVVOUVBVVP
+      VVCYKXDYLYLXSVVDVVEVMVVCYKXDYOYOXSVVDVVFVMVNVOVOWJVVSYDOXLVVSXTVVPUAZGXLU
+      FZQXLUFYDVVRVWABQXLVVIVVQVVTGXLVVIVVOXTVVPVVPVVIXDXDYLXEXSVVJVVKVMVVIVVPV
+      RVNVOWJVWAYCQXLVVTYBGTXLVVLXTXTVVPYAVVLXTVRVVLXDXDYOXIXSVVMVVNVMVNWJWKWLW
+      KWLWMWNWOWP $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z G $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Q $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Quantifiers:  in any structure, satisfaction of a semiformula fixed
+       by the free shift ` FSh ` does not depend on the free assignment, if
+       this holds for the body.  Lemma for ~ tmdlfrind .  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlfrquant $p |- ( ( W e. _V /\ N e. NN0 /\ A e. ( SForm ` ( N + 1 ) )
+        ) -> ( ( ( FSh ` A ) = A -> A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( (
+        Base ` W ) ^m NN0 ) A. s e. ( ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W )
+        ` A ) t <-> u ( ( Satn ` W ) ` A ) s ) ) -> ( ( ( FSh ` ( A.n ` A ) ) =
+        ( A.n ` A ) -> A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W )
+        ^m NN0 ) A. s e. ( ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W ) ` ( A.n ` A
+        ) ) t <-> u ( ( Satn ` W ) ` ( A.n ` A ) ) s ) ) /\ ( ( FSh ` ( E.n ` A
+        ) ) = ( E.n ` A ) -> A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base `
+        W ) ^m NN0 ) A. s e. ( ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W ) ` ( E.n
+        ` A ) ) t <-> u ( ( Satn ` W ) ` ( E.n ` A ) ) s ) ) ) ) ) $=
+      ( cvv wcel cn0 c1 caddc co csform cfv w3a cfsh wceq vc cv vd csatn wbr ve
+      wb cbs cmap wral wi caln cexn wa va cconsn simpl simp1d adantr simp3d
+      sformss sseli syl satnalb syl2anc simpr jca ibar bitr4d consncl
+      sformopshcl fshal eqtr3d fcaleq mpbid mpd id eqidd breq12d bibi12d
+      ralbidv rspcv sylc biidd ralbidva bitrd ralrimiva ex wrex satnexb fshex
+      fcexeq rexbidva cbvralvw ralbii bitri imbi2i imbi1i sylibr ) EGHZDIHZCDJK
+      LZMNZHZOZCPNZCQZRSZTSZCEUANZNZUBZXEUCSZXHUBZUDZUCEUENZIUFLZUGZTXNUGZRXNUG
+      ZUHZCUINZPNZXSQZASZBSZXSXGNZUBZYBFSZYDUBZUDZFXNUGZBXNUGZAXNUGZUHZCUJNZPNZ
+      YMQZYBYCYMXGNZUBZYBYFYPUBZUDZFXNUGZBXNUGZAXNUGZUHZUKZUHXDYBYCXHUBZYBYFXHU
+      BZUDZFXNUGZBXNUGZAXNUGZUHZUUDUHXBXRUUDXBXRUKZYLUUCUULYAYKUULYAUKZYJAXNUUM
+      YBXNHZUKZYIBXNUUOYCXNHZUKZYHFXNUUQYFXNHZUKZYEULSZYBUMLZYFXHUBZULXMUGZYGUU
+      SYEUVAYCXHUBZULXMUGZUVCUUSYEUUNUUPUKZUVEUKZUVEUUSWQCIHZYEUVGUDUUQWQUURUUO
+      WQUUPUUMWQUUNUULWQYAUULWQWRXAXBXRUNZUOZUPUPUPUPZUUQUVHUURUUOUVHUUPUUMUVHU
+      UNUULUVHYAUULXAUVHUULWQWRXAUVIUQZWTICWSURZUSUTZUPZUPUPUPZCYBYCGEULVAVBUUS
+      UVFUVEUVGUDUUSUUNUUPUUQUUNUURUUOUUNUUPUUMUUNVCUPUPZUUQUUPUURUUOUUPVCUPZVD
+      UVFUVEVEUTVFUUSUVDUVBULXMUUSUUTXMHZUKZUURUVDUVAXJXHUBZUDZUCXNUGZUVDUVBUDZ
+      UUSUURUVSUUQUURVCZUPUVTUUPUVAXFXHUBZUWAUDZUCXNUGZTXNUGZUWCUUSUUPUVSUVRUPU
+      VTUVAXNHZXQUWIUVTUVSUUNUWJUUSUVSVCUUSUUNUVSUVQUPUUTYBXMVGZVBUUSXQUVSUUQXQ
+      UURUUOXQUUPUUMXQUUNUUMXDXQUUMXCUINZXSQZXDUUMXTUWLXSUUMUVHXCIHZXTUWLQUVOUU
+      LUWNYAUULXCWTHZUWNUULXAUWOUVLCWSVHUTWTIXCUVMUSUTZUPZCVIVBUULYAVCVJUUMUWNU
+      VHUWMXDUDUWQUVOXCCVKVBVLUULXRYAXBXRVCZUPVMUPUPUPUPXPUWIRUVAXNXEUVAQZXOUWH
+      TXNUWSXLUWGUCXNUWSXIUWFXKUWAUWSXEUVAXFXFXHUWSVNZUWSXFVOVPUWSXEUVAXJXJXHUW
+      TUWSXJVOVPVQVRVRVSZVTUWHUWCTYCXNXFYCQZUWGUWBUCXNUXBUWFUVDUWAUWAUXBUVAUVAX
+      FYCXHUXBUVAVOUXBVNVPUXBUWAWAVQVRVSZVTUWBUWDUCYFXNXJYFQZUVDUVDUWAUVBUXDUVD
+      WAUXDUVAUVAXJYFXHUXDUVAVOUXDVNVPVQVSZVTWBWCUUSYGUUNUURUKZUVCUKZUVCUUSWQUV
+      HYGUXGUDUVKUVPCYBYFGEULVAVBUUSUXFUVCUXGUDUUSUUNUURUVQUWEVDUXFUVCVEUTVFVFW
+      DWDWDWEUULYOUUBUULYOUKZUUAAXNUXHUUNUKZYTBXNUXIUUPUKZYSFXNUXJUURUKZYQUVBUL
+      XMWFZYRUXKYQUVDULXMWFZUXLUXKYQUVFUXMUKZUXMUXKWQUVHYQUXNUDUXJWQUURUXIWQUUP
+      UXHWQUUNUULWQYOUVJUPUPUPUPZUXJUVHUURUXIUVHUUPUXHUVHUUNUULUVHYOUVNUPZUPUPU
+      PZCYBYCGEULWGVBUXKUVFUXMUXNUDUXKUUNUUPUXJUUNUURUXIUUNUUPUXHUUNVCUPUPZUXJU
+      UPUURUXIUUPVCUPZVDUVFUXMVEUTVFUXKUVDUVBULXMUXKUVSUKZUURUWCUWDUXKUURUVSUXJ
+      UURVCZUPUXTUUPUWIUWCUXKUUPUVSUXSUPUXTUWJXQUWIUXTUVSUUNUWJUXKUVSVCUXKUUNUV
+      SUXRUPUWKVBUXKXQUVSUXJXQUURUXIXQUUPUXHXQUUNUXHXDXQUXHXCUJNZYMQZXDUXHYNUYB
+      YMUXHUVHUWNYNUYBQUXPUULUWNYOUWPUPZCWHVBUULYOVCVJUXHUWNUVHUYCXDUDUYDUXPXCC
+      WIVBVLUULXRYOUWRUPVMUPUPUPUPUXAVTUXCVTUXEVTWJWCUXKYRUXFUXLUKZUXLUXKWQUVHY
+      RUYEUDUXOUXQCYBYFGEULWGVBUXKUXFUXLUYEUDUXKUUNUURUXRUYAVDUXFUXLVEUTVFVFWDW
+      DWDWEVDWEUUKXRUUDUUJXQXDUUJXEYCXHUBZXEYFXHUBZUDZFXNUGZBXNUGZRXNUGXQUUIUYJ
+      ARXNYBXEQZUUHUYIBXNUYKUUGUYHFXNUYKUUEUYFUUFUYGUYKYBXEYCYCXHUYKVNZUYKYCVOV
+      PUYKYBXEYFYFXHUYLUYKYFVOVPVQVRVRWKUYJXPRXNUYJXIUYGUDZFXNUGZTXNUGXPUYIUYNB
+      TXNYCXFQZUYHUYMFXNUYOUYFXIUYGUYGUYOXEXEYCXFXHUYOXEVOUYOVNVPUYOUYGWAVQVRWK
+      UYNXOTXNUYMXLFUCXNYFXJQZXIXIUYGXKUYPXIWAUYPXEXEYFXJXHUYPXEVOUYPVNVPVQWKWL
+      WMWLWMWNWOWP $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z G $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Q $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Membership in the class of pairs of a level and a code with the
+       property proved by induction in ~ tmdlfrind .  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlfrlem $p |- ( ( N e. _V /\ A e. _V ) -> ( <. N , A >. e. { <. x , y
+        >. | ( ( FSh ` y ) = y -> A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( (
+        Base ` W ) ^m NN0 ) A. s e. ( ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W )
+        ` y ) t <-> u ( ( Satn ` W ) ` y ) s ) ) } <-> ( ( FSh ` A ) = A -> A.
+        u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. s e. (
+        ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W ) ` A ) t <-> u ( ( Satn ` W ) `
+        A ) s ) ) ) ) $=
+      ( cv cfsh cfv wceq csatn wbr wb cbs cn0 cmap co wral wi cvv wa simpr
+      fveq2d eqeq12d eqidd breq123d bibi12d ralbidv imbi12d opelopabga ) BIZJKZ
+      UMLZCIZDIZUMGMKZKZNZUPHIZUSNZOZHGPKQRSZTZDVDTZCVDTZUAEJKZELZUPUQEURKZNZUP
+      VAVJNZOZHVDTZDVDTZCVDTZUAABFEUBUBAIFLZUMELZUCZUOVIVGVPVSUNVHUMEVSUMEJVQVR
+      UDZUEVTUFVSVFVOCVDVSVEVNDVDVSVCVMHVDVSUTVKVBVLVSUPUPUQUQUSVJVSUPUGZVSUMEU
+      RVTUEZVSUQUGUHVSUPUPVAVAUSVJWAWBVSVAUGUHUIUJUJUJUKUL $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z G $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Q $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( In any structure, satisfaction of a semiformula fixed by the free
+       shift ` FSh ` does not depend on the free assignment.  The proof is the
+       induction with ~ sformind that proves godel1ind for the standard model,
+       for a general structure.  This is part of the Henkin term model, with no
+       Lean counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlfrind $p |- ( ( W e. _V /\ A e. ( SForm ` N ) ) -> ( ( FSh ` A ) =
+        A -> A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A.
+        s e. ( ( Base ` W ) ^m NN0 ) ( u ( ( Satn ` W ) ` A ) t <-> u ( ( Satn
+        ` W ) ` A ) s ) ) ) $=
+      ( cvv wcel csform cfv wa cop vy cv cfsh wceq csatn wbr wb cbs cn0 cmap co
+      wral wi vx copab vp simpr vn sfnegdm syl va vb ceqn cnen cltn cnltn
+      csterm ctopn0 cbotn0 cann corn c1 caddc caln cexn w3a id simpld simprd
+      simp2d simp3d tmdlfratom syl3anc vex ovex tmdlfrlem mp2an anbi12i sylibr
+      ralrimivvva tmdlfrconst adantr fctopnn0 elexi fcbotnn0 ralrimiva jca
+      tmdlfrbin imbi12i tmdlfrquant fvex ralrimivva sformind fveq2d opeq1d
+      eleq1d raleqbidv rspcv sylc opeq2 elexd syl2anc mpbid ) EGHZCDIJZHZKZDCLZ
+      MNZOJXKPANZBNZXKEQJZJZRXLFNZXORSFETJUAUBUCZUDBXQUDAXQUDUEUFMUGZHZCOJCPXLX
+      MCXNJZRXLXPXTRSFXQUDBXQUDAXQUDUEZXIXHDUHNZLZXRHZUHXGUDZXSXFXHUIZXIDUAHZUJ
+      NZYBLZXRHZUHYHIJZUDZUJUAUDZYEXIXHYGYFCDUKULZXFYMXHXFYHUMNZUNNZUOUCZLXRHZY
+      HYOYPUPUCZLXRHZKZYHYOYPUQUCZLXRHZYHYOYPURUCZLXRHZKZKZUNYHUSJZUDUMUUHUDUJU
+      AUDZYHUTLXRHZYHVALXRHZKZUJUAUDZKZYHYOLXRHZYHYPLXRHZKZYHYOYPVBUCZLXRHZYHYO
+      YPVCUCZLXRHZKZUEZUNYKUDUMYKUDUJUAUDZYHVDVEUCZYOLXRHZYHYOVFJZLXRHZYHYOVGJZ
+      LXRHZKZUEZUMUVEIJZUDUJUAUDZKZKYMXFUUNUVOXFUUIUUMXFUUGUJUMUNUAUUHUUHXFYHUA
+      HZYOUUHHZYPUUHHZVHZKZYQOJYQPXLXMYQXNJZRXLXPUWARSFXQUDBXQUDAXQUDUEZYSOJYSP
+      XLXMYSXNJZRXLXPUWCRSFXQUDBXQUDAXQUDUEZKZUUBOJUUBPXLXMUUBXNJZRXLXPUWFRSFXQ
+      UDBXQUDAXQUDUEZUUDOJUUDPXLXMUUDXNJZRXLXPUWHRSFXQUDBXQUDAXQUDUEZKZKZUUGUVT
+      XFUVQUVRUWKUVTXFUVSUVTVIZVJUVTUVPUVQUVRUVTXFUVSUWLVKZVLUVTUVPUVQUVRUWMVMA
+      BYOYPYHEFVNVOUUAUWEUUFUWJYRUWBYTUWDYHGHZYQGHYRUWBSUJVPZYOYPUOVQUFMABYQYHE
+      FVRVSUWNYSGHYTUWDSUWOYOYPUPVQUFMABYSYHEFVRVSVTUUCUWGUUEUWIUWNUUBGHUUCUWGS
+      UWOYOYPUQVQUFMABUUBYHEFVRVSUWNUUDGHUUEUWISUWOYOYPURVQUFMABUUDYHEFVRVSVTVT
+      WAWBXFUULUJUAXFUVPKUTOJUTPXLXMUTXNJZRXLXPUWPRSFXQUDBXQUDAXQUDUEZVAOJVAPXL
+      XMVAXNJZRXLXPUWRRSFXQUDBXQUDAXQUDUEZKZUULXFUWTUVPABEFWCWDUUJUWQUUKUWSUWNU
+      TGHUUJUWQSUWOUTUAWEWFUFMABUTYHEFVRVSUWNVAGHUUKUWSSUWOVAUAWGWFUFMABVAYHEFV
+      RVSVTWAWHWIXFUVDUVNXFUVCUJUMUNUAYKYKXFUVPYOYKHZYPYKHZVHZKZYOOJYOPXLXMYOXN
+      JZRXLXPUXERSFXQUDBXQUDAXQUDUEZYPOJYPPXLXMYPXNJZRXLXPUXGRSFXQUDBXQUDAXQUDU
+      EZKZUUROJUURPXLXMUURXNJZRXLXPUXJRSFXQUDBXQUDAXQUDUEZUUTOJUUTPXLXMUUTXNJZR
+      XLXPUXLRSFXQUDBXQUDAXQUDUEZKZUEZUVCUXDXFUXAUXBUXOUXDXFUXCUXDVIZVJUXDUVPUX
+      AUXBUXDXFUXCUXPVKZVLUXDUVPUXAUXBUXQVMABYOYPYHEFWJVOUUQUXIUVBUXNUUOUXFUUPU
+      XHUWNYOGHZUUOUXFSUWOUMVPZUFMABYOYHEFVRVSUWNYPGHUUPUXHSUWOUNVPUFMABYPYHEFV
+      RVSVTUUSUXKUVAUXMUWNUURGHUUSUXKSUWOYOYPVBVQUFMABUURYHEFVRVSUWNUUTGHUVAUXM
+      SUWOYOYPVCVQUFMABUUTYHEFVRVSVTWKWAWBXFUVLUJUMUAUVMXFUVPYOUVMHZKZKZUXFUVGO
+      JUVGPXLXMUVGXNJZRXLXPUYCRSFXQUDBXQUDAXQUDUEZUVIOJUVIPXLXMUVIXNJZRXLXPUYER
+      SFXQUDBXQUDAXQUDUEZKZUEZUVLUYBXFUVPUXTUYHUYBXFUYAUYBVIZVJUYBUVPUXTUYBXFUY
+      AUYIVKZVJUYBUVPUXTUYJVKABYOYHEFWLVOUVFUXFUVKUYGUVEGHUXRUVFUXFSYHVDVEVQUXS
+      UFMABYOUVEEFVRVSUVHUYDUVJUYFUWNUVGGHUVHUYDSUWOYOVFWMUFMABUVGYHEFVRVSUWNUV
+      IGHUVJUYFSUWOYOVGWMUFMABUVIYHEFVRVSVTWKWAWNWIWIXRUJUHUMUNWOULWDYLYEUJDUAY
+      HDPZYJYDUHYKXGUYKYHDIUYKVIZWPUYKYIYCXRUYKYHDYBUYLWQWRWSWTXAYDXSUHCXGYBCPY
+      CXJXRYBCDXBWRWTXAXIDGHCGHXSYASXIDUAYNXCXICXGYFXCUFMABCDEFVRXDXE $.
+  $}
+
+  ${
+    $d s t u $.
+    $d s A $.
+    $d s B $.
+    $d s F $.
+    $d s G $.
+    $d s N $.
+    $d s W $.
+    $d t A $.
+    $d t B $.
+    $d t F $.
+    $d t G $.
+    $d t N $.
+    $d t W $.
+    $d u A $.
+    $d u B $.
+    $d u F $.
+    $d u G $.
+    $d u N $.
+    $d u W $.
+    $( In any structure, satisfaction of a semiformula fixed by the free
+       shift ` FSh ` does not depend on the free assignment, by ~ tmdlfrind .
+       This generalizes godel1fr from the standard model.  This is part of the
+       Henkin term model, with no Lean counterpart (Foundation proves
+       completeness by proof search).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    tmdlfr $p |- ( ( W e. _V /\ ( A e. ( SForm ` N ) /\ ( FSh ` A ) = A )
+        /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0 ) /\ G
+        e. ( ( Base ` W ) ^m NN0 ) ) ) -> ( B ( ( Satn ` W ) ` A ) F <-> B ( (
+        Satn ` W ) ` A ) G ) ) $=
+      ( cvv wcel csform cfv cfsh wceq wa cbs cn0 cmap co w3a csatn wbr vs cv wb
+      wral simp3 simp3d vt simp2d vu simp1d simp2 simprd wi simp1 simpld
+      tmdlfrind syl2anc mpd id eqidd breq12d bibi12d ralbidv rspcv sylc biidd )
+      FGHZAEIJHZAKJALZMZBFNJOPQZHZCVKHZDVKHZRZRZVNBCAFSJJZTZBUAUBZVQTZUCZUAVKUD
+      ZVRBDVQTZUCZVPVLVMVNVGVJVOUEZUFVPVMBUGUBZVQTZVTUCZUAVKUDZUGVKUDZWBVPVLVMV
+      NWEUHVPVLUIUBZWFVQTZWKVSVQTZUCZUAVKUDZUGVKUDZUIVKUDZWJVPVLVMVNWEUJVPVIWQV
+      PVHVIVGVJVOUKZULVPVGVHVIWQUMVGVJVOUNVPVHVIWRUOUIUGAEFUAUPUQURWPWJUIBVKWKB
+      LZWOWIUGVKWSWNWHUAVKWSWLWGWMVTWSWKBWFWFVQWSUSZWSWFUTVAWSWKBVSVSVQWTWSVSUT
+      VAVBVCVCVDVEWIWBUGCVKWFCLZWHWAUAVKXAWGVRVTVTXABBWFCVQXABUTXAUSVAXAVTVFVBV
+      CVDVEWAWDUADVKVSDLZVRVRVTWCXBVRVFXBBBVSDVQXBBUTXBUSVAVBVDVE $.
+  $}
+
+  ${
+    $d b f k p u xO yO $.
+    $d b ph $.
+    $d b A $.
+    $d b H $.
+    $d b L $.
+    $d b Q $.
+    $d b R $.
+    $d b W $.
+    $d f ph $.
+    $d f A $.
+    $d f H $.
+    $d f L $.
+    $d f Q $.
+    $d f R $.
+    $d f W $.
+    $d k ph $.
+    $d k A $.
+    $d k H $.
+    $d k L $.
+    $d k Q $.
+    $d k R $.
+    $d k W $.
+    $d p ph $.
+    $d p A $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d u ph $.
+    $d u A $.
+    $d u H $.
+    $d u L $.
+    $d u Q $.
+    $d u R $.
+    $d u W $.
+    $d xO ph $.
+    $d xO A $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO A $.
+    $d yO H $.
+    tmdlsent.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlsent.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlsent.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlsent.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlsent.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlsent.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlsent.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlsent.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e.
+      ( STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlsent.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g
+      ` ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. }
+      ) $.
+    tmdlsent.hw $e |- W = ( Q /s R ) $.
+    $( A sentence is true in the Henkin term model exactly when it is in ` H
+       ` , by ~ tmdlsat0 and the independence of the free assignment ~ tmdlfr .
+       This is part of the Henkin term model, with no Lean counterpart
+       (Foundation proves completeness by proof search).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlsent $p |- ( ( ph /\ A e. Sentn ) -> ( W |=n A <-> A e. H ) ) $=
+      ( csentn wcel wa cmodn wbr vk cn0 cv cfvar cfv cec cmpt csatn cbs cmap co
+      vf wral simpl tmdlf0 syl adantr vb simpr wb cvv cc0 csform cqus ovex
+      eqeltri a1i cfsh wceq rznsentel mpbid simpld jca modnsform id eqidd
+      breq12d ralbidv rspcv sylc tmdlsatf0 ex w3a 3jca tmdlsat0 mpbird tmdlfr
+      ralrimiva impbid ) ACUBUCZUDZHCUEUFZCFUCZWQWRWSWQWRUDZUGUHUGUIUJUKEULUMZX
+      ACHUNUKUKZUFZWSWTXAHUOUKUHUPUQZUCZXAURUIZXBUFZURXDUSZXCWQXEWRWQAXEAWPUTZA
+      BDEUGFGHIJKLMNOPQRSTUAVAVBZVCZWTXEVDUIZXFXBUFZURXDUSZVDXDUSZXHXKWTWRXOWQW
+      RVEWQWRXOVFZWRWQHVGUCZCVHVIUKUCZUDXPWQXQXRXQWQHDEVJUQVGUADEVJVKVLVMZWQXRC
+      VNUKCVOZWQWPXRXTUDZAWPVEWPYAVFWQCVPVMVQZVRZVSCURVHVGHVDVTVBZVCVQXNXHVDXAX
+      DXLXAVOZXMXGURXDYEXLXAXFXFXBYEWAYEXFWBWCWDWEWFXGXCURXAXDXFXAVOZXAXAXFXAXB
+      YFXAWBYFWAWCWEWFWTAXRUDXCWSVFWTAXRWQAWRXIVCWQXRWRYCVCVSABCDEUGFGHIJKLMNOP
+      QRSTUAWGVBVQWHWQWSWRWQWSUDZWRXOYGXNVDXDYGXLXDUCZUDZXMURXDYIXFXDUCZUDZXLXA
+      XBUFZXMYKYLWSYIWSYJYGWSYHWQWSVEVCVCYKAXRYHWIYLWSVFYKAXRYHYIAYJYGAYHWQAWSX
+      IVCVCVCYIXRYJYGXRYHWQXRWSYCVCVCVCYIYHYJYGYHVEVCZWJABCXLDEUGFGHIJKLMNOPQRS
+      TUAWKVBWLYKXQYAYHXEYJWIZWIYLXMVFYKXQYAYNYIXQYJYGXQYHWQXQWSXSVCVCVCYIYAYJY
+      GYAYHWQYAWSYBVCVCVCYKYHXEYJYMYIXEYJYGXEYHWQXEWSXJVCVCVCYIYJVEWJWJCXLXAXFV
+      HHWMVBVQWNWNWQXPWSYDVCWLWHWO $.
+  $}
+
+  ${
+    $d p q u x y xO yO $.
+    $d p ph $.
+    $d p H $.
+    $d p L $.
+    $d p Q $.
+    $d p R $.
+    $d p W $.
+    $d q ph $.
+    $d q H $.
+    $d q L $.
+    $d q Q $.
+    $d q R $.
+    $d q W $.
+    $d u ph $.
+    $d u H $.
+    $d u L $.
+    $d u Q $.
+    $d u R $.
+    $d u W $.
+    $d x ph $.
+    $d x H $.
+    $d x L $.
+    $d x Q $.
+    $d x R $.
+    $d x W $.
+    $d y ph $.
+    $d y H $.
+    $d y L $.
+    $d y Q $.
+    $d y R $.
+    $d y W $.
+    $d xO ph $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO H $.
+    tmdlsrg.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlsrg.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) ) $.
+    tmdlsrg.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlsrg.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlsrg.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E. u
+      e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlsrg.h6 $e |- ( ph -> PAmn C_ H ) $.
+    tmdlsrg.hr $e |- R = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( xO =n yO ) e. H ) } $.
+    tmdlsrg.hl $e |- L = { <. xO , yO >. | ( ( xO e. ( STerm ` 0 ) /\ yO e. (
+      STerm ` 0 ) ) /\ ( ( xO <n yO ) e. H \/ ( xO =n yO ) e. H ) ) } $.
+    tmdlsrg.hq $e |- Q = ( { <. ( Base ` ndx ) , ( STerm ` 0 ) >. , <. ( +g `
+      ndx ) , +n >. , <. ( .r ` ndx ) , .n >. } u. { <. ( le ` ndx ) , L >. } )
+      $.
+    tmdlsrg.hw $e |- W = ( Q /s R ) $.
+    $( The Henkin term model is a commutative semiring:  the axioms of PA
+       minus are in ` H ` , hence true in it by ~ tmdlsent , and ~ pamnsrg
+       applies.  This is part of the Henkin term model, with no Lean
+       counterpart (Foundation proves completeness by proof search).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdlsrg $p |- ( ph -> W e. SRing ) $=
+      ( vx vy cbs cfv cplusg cmulr cur c0g vq eqid cv tmdladdcl tmdlmulcl cc0
+      csterm cqs czeron cec wceq id tmdl0g syl wcel cn0 0nn0 a1i stermzero
+      tmdlrex ecelqsi eqeltrd tmdlbas eleqtrrd conen tmdl1r stermone cmodn wbr
+      cpamn wa wss adantr simpr sseldd csentn wb pamnsent jca tmdlsent mpbird
+      ralrimiva pamnsrg ) AUAUBGUCUDZGUEUDZGUFUDZGUGUDZGGUHUDZUIWLUJWMUJWNUJWPU
+      JWOUJABCDEFGUAUKZUBUKZHIJKLMNOPQRSTULABCDEFGWQWRHIJKLMNOPQRSTUMAWPUNUOUDZ
+      DUPZWLAWPUQDURZWTAAWPXAUSAUTZABCDEFGHIJKLMNOPQRSTVAVBAUQWSVCZXAWTVCAUNVDV
+      CZXCXDAVEVFZUNVGVBWSUQDDEIJQVHZVIVBVJAAWLWTUSXBABCDEFGHIJKLMNOPQRSTVKVBZV
+      LAWOWTWLAWOVMDURZWTAAWOXHUSXBABCDEFGHIJKLMNOPQRSTVNVBAVMWSVCZXHWTVCAXDXIX
+      EUNVOVBWSVMDXFVIVBVJXGVLAGUIUKZVPVQZUIVRAXJVRVCZVSZXKXJEVCZXMVREXJAVREVTZ
+      XLAAXOXBPVBWAAXLWBZWCXMAXJWDVCZVSXKXNWEXMAXQAAXLXBWAXMVRWDXJVRWDVTXMWFVFX
+      PWCWGABXJCDEFGHIJKLMNOPQRSTWHVBWIWJWK $.
+  $}
+
+  ${
     $d a b j t $.
     $d a A $.
     $d a B $.

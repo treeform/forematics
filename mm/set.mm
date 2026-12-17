@@ -406679,6 +406679,79 @@ $)
       BCFJLMVJTWBVRVTXCUSVKVL $.
   $}
 
+  ${
+    $d x ph $.  $d x A $.  $d x F $.  $d x L $.  $d x M $.  $d x N $.
+    $d x S $.  $d x T $.  $d x V $.  $d x .0. $.
+    nmoeqmul.n $e |- N = ( S normOp T ) $.
+    nmoeqmul.v $e |- V = ( Base ` S ) $.
+    nmoeqmul.l $e |- L = ( norm ` S ) $.
+    nmoeqmul.m $e |- M = ( norm ` T ) $.
+    nmoeqmul.z $e |- .0. = ( 0g ` S ) $.
+    nmoeqmul.1 $e |- ( ph -> S e. NrmGrp ) $.
+    nmoeqmul.2 $e |- ( ph -> T e. NrmGrp ) $.
+    nmoeqmul.3 $e |- ( ph -> F e. ( S GrpHom T ) ) $.
+    nmoeqmul.4 $e |- ( ph -> A e. RR ) $.
+    nmoeqmul.5 $e |- ( ph -> { .0. } C. V ) $.
+    nmoeqmul.6 $e |- ( ph -> A. x e. V
+      ( M ` ( F ` x ) ) = ( A x. ( L ` x ) ) ) $.
+    $( A group homomorphism on a nontrivial normed group which multiplies
+       every norm by ` A ` has operator norm ` A ` .  Compare ~ nmoid .  Ported
+       from theorem "ContinuousLinearMap.homothety__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmoeqmul $p |- ( ph -> ( N ` F ) = A ) $=
+      ( cfv cngp wcel cghm co cxr nmocl syl3anc rexrd cv cmul cle wbr wa cbs cr
+      wral adantr wf eqid ghmf simpr ffvelcdmd nmcl syl2anc wceq r19.21bi eqled
+      syl ralrimiva cc0 csn wrex wex wpss pssnel df-rex sylibr ad2antrr wne clt
+      wi wn velsn sylnib neqned wb nmgt0 mpbid elrpd nmge0 breqtrd prodge0ld ex
+      rexlimdva mpd nmolb syl311anc nmoge0 xrrege0 syl22anc isnghm2 mpbird nmoi
+      cnghm eqbrtrrd lemul1d xrletrid ) AFIUCZCADUDUEZEUDUEZFDEUFUGUEZXKUHUEZQR
+      SDEFILUIUJZACTUKABULZFUCZHUCZCXQGUCZUMUGZUNUOZBJUSZXKCUNUOZAYBBJAXQJUEZUP
+      ZXSYAYFXMXREUQUCZUEZXSURUEAXMYERUTZYFJYGXQFAJYGFVAZYEAXNYJSDEFJYGMYGVBZVC
+      VKUTAYEVDZVEZXREHYGYKOVFVGAXSYAVHBJUBVIZVJVLAXLXMXNCURUEZVMCUNUOZYCYDWDQR
+      STAXQKVNZUEZWEZBJVOZYPAYEYSUPBVPZYTAYQJVQUUAUABYQJVRVKYSBJVSVTZAYSYPBJYFY
+      SYPYFYSUPZCXTAYOYEYSTWAZUUCXTYFXTURUEZYSYFXLYEUUEAXLYEQUTZYLXQDGJMNVFVGUT
+      UUCXQKWBZVMXTWCUOZUUCXQKUUCYRXQKVHYFYSVDBKWFWGWHYFUUGUUHWIZYSYFXLYEUUIUUF
+      YLXQDGJKMNPWJVGUTWKWLZYFVMYAUNUOYSYFVMXSYAUNYFXMYHVMXSUNUOYIYMXREHYGYKOWM
+      VGYNWNUTWOWPWQWRBCDEFGHIJLMNOWSWTWRZAYTCXKUNUOZUUBAYSUULBJYFYSUULUUCUULYA
+      XKXTUMUGZUNUOZYFUUNYSYFXSYAUUMUNYNYFFDEXGUGUEZYEXSUUMUNUOAUUOYEAUUOXKURUE
+      ZAXOYOVMXKUNUOZYDUUPXPTAXLXMXNUUQQRSDEFILXAUJUUKXKCXBXCZAXLXMXNUUOUUPWIQR
+      SDEFILXDUJXEUTYLDEFGHIJXQLMNOXFVGXHUTUUCCXKXTUUDAUUPYEYSUURWAUUJXIXEWPWQW
+      RXJ $.
+  $}
+
+  ${
+    $d x F $.  $d x N $.  $d x S $.  $d x T $.  $d x V $.  $d x .0. $.
+    nmosn.n $e |- N = ( S normOp T ) $.
+    nmosn.v $e |- V = ( Base ` S ) $.
+    nmosn.z $e |- .0. = ( 0g ` S ) $.
+    $( A group homomorphism on a trivial normed group has operator norm
+       zero.  Compare ~ nmo0 .  Ported from theorem
+       "ContinuousLinearMap.opNorm__subsingleton" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmosn $p |- ( ( ( S e. NrmGrp /\ T e. NrmGrp /\ F e. ( S GrpHom T ) )
+        /\ V = { .0. } ) -> ( N ` F ) = 0 ) $=
+      ( vx wcel wceq cfv cc0 syl a1i cle wbr cr eqid cngp cghm co w3a csn simpl
+      wa cxr nmocl 0xr cv cnm cmul wral cbs simp2d adantr simp3d ghmf ffvelcdmd
+      simpr nmcl syl2anc c0g simplr eleqtrd elsni fveq2d ghmid eqtrd nm0 simp1d
+      wf recnd mul02d eqtr4d eqled ralrimiva wi 0re 0le0 nmolb syl311anc nmoge0
+      mpd xrletrid ) AUAKZBUAKZCABUBUCKZUDZEFUEZLZUGZCDMZNWMWJWNUHKWJWLUFZABCDG
+      UIONUHKWMUJPWMJUKZCMZBULMZMZNWPAULMZMZUMUCZQRZJEUNZWNNQRZWMXCJEWMWPEKZUGZ
+      WSXBXGWHWQBUOMZKWSSKWMWHXFWMWGWHWIWOUPZUQZXGEXHWPCXGWIEXHCVMWMWIXFWMWGWHW
+      IWOURZUQZABCEXHHXHTZUSOWMXFVAZUTWQBWRXHXMWRTZVBVCXGWSNXBXGWSBVDMZWRMZNXGW
+      QXPWRXGWQFCMZXPXGWPFCXGWPWKKWPFLXGWPEWKXNWJWLXFVEVFWPFVGOVHXGWIXRXPLXLABC
+      FXPIXPTZVIOVJVHXGWHXQNLXJBWRXPXOXSVKOVJXGXAXGXAXGWGXFXASKWMWGXFWMWGWHWIWO
+      VLZUQXNWPAWTEHWTTZVBVCVNVOVPVQVRWMWGWHWINSKZNNQRZXDXEVSXTXIXKYBWMVTPYCWMW
+      APJNABCWTWRDEGHYAXOWBWCWEWMWJNWNQRWOABCDGWDOWF $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

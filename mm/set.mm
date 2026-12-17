@@ -433560,6 +433560,36 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y D $.
+    $d y ph $.
+    limccj.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    limccj.2 $e |- ( ph -> C e. ( ( x e. A |-> B ) limCC D ) ) $.
+    $( The complex conjugate of a function has as limit the conjugate of its
+       limit.  Compare ~ limcco and ~ limcre .  Ported from theorem
+       "Filter.Tendsto.conj" in Lean's Mathlib (Mathlib.Analysis.RCLike.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    limccj $p |- ( ph -> ( * ` C ) e. ( ( x e. A |-> ( * ` B ) ) limCC D )
+        ) $=
+      ( vy cc ccj cfv cv wcel wne wa cmpt co wceq fveq2 adantrr simpr cjcld wfn
+      ccncf wf cjf ffn ax-mp dffn5 mpbi cjcncf eqeltrri a1i climc limccl sselid
+      cnmptlimc simprr fveq2d limcco ) ABICJEEKLZDIMZKLZDKLFABMCNZDJNDEOGUAAVCJ
+      NZPVCAVFUBUCHAIJEJVDVBIJVDQZJJUERZNAKVGVHKJUDZKVGSJJKUFVIUGJJKUHUIIJKUJUK
+      ULUMUNABCDQZFUORJEFVJUPHUQVCEKTURVCDKTAVEDESZPPDEKAVEVKUSUTVA $.
+  $}
+
+  ${
     $d a g k u v x y z A $.  $d a g k u v x y z C $.  $d a g k u v x y F $.
     $d a g k u v y B $.  $d a g k u v y ph $.
     limciun.1 $e |- ( ph -> A e. Fin ) $.

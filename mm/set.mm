@@ -219829,6 +219829,353 @@ $)
   $}
 
   ${
+    $( The product of an integer and its successor is even.  Compare ~
+       mulsucdiv2z .  Ported from theorem "Int.even__mul__succ__self" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    2dvdsmulsuc $p |- ( N e. ZZ -> 2 || ( N x. ( N + 1 ) ) ) $=
+      ( cz wcel c2 c1 caddc co cmul cdvds wbr cdiv mulsucdiv2z peano2zd zmulcld
+      wb id evend2 syl mpbird ) ABCZDAAEFGZHGZIJZUBDKGBCZALTUBBCUCUDOTAUATPZTAU
+      EMNUBQRS $.
+  $}
+
+  ${
+    $( The product of an integer and its predecessor is even.  Compare ~
+       2dvdsmulsuc .  Ported from theorem "Int.even__mul__pred__self" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    2dvdsmulpred $p |- ( N e. ZZ -> 2 || ( N x. ( N - 1 ) ) ) $=
+      ( cz wcel c2 c1 cmin co caddc cmul cdvds wbr peano2zm 2dvdsmulsuc id zcnd
+      syl 1cnd npcand oveq2d mulcomd eqtrd breqtrd ) ABCZDAEFGZUDEHGZIGZAUDIGZJ
+      UCUDBCDUFJKALZUDMPUCUFUDAIGUGUCUEAUDIUCAEUCAUCNOZUCQRSUCUDAUCUDUHOUITUAUB
+      $.
+  $}
+
+  ${
+    n2dvdsaddbd.m $e |- ( ph -> M e. ZZ ) $.
+    n2dvdsaddbd.n $e |- ( ph -> N e. ZZ ) $.
+    $( A sum of integers is odd if and only if the first summand is odd
+       exactly when the second is even.  Compare ~ n2dvdssubbd and ~ opeo .
+       Ported from theorem "Int.odd__add" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    n2dvdsaddbd $p |- ( ph -> ( -. 2 || ( M + N ) <-> ( -. 2 || M <-> 2 ||
+        N ) ) ) $=
+      ( c2 caddc co cdvds wbr wn wb 2dvdsaddbd notbid nbbn bitr4di ) AFBCGHIJZK
+      FBIJZFCIJZLZKRKSLAQTABCDEMNRSOP $.
+  $}
+
+  ${
+    2dvdsexpd.m $e |- ( ph -> M e. ZZ ) $.
+    2dvdsexpd.n $e |- ( ph -> N e. NN ) $.
+    $( A power of an integer with positive exponent is even if and only if
+       the integer is even.  Compare ~ 2dvdsexpbd .  Ported from theorem
+       "Int.even__pow'" in Lean's Mathlib (Mathlib.Algebra.Group.Int.Even).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    2dvdsexpd $p |- ( ph -> ( 2 || ( M ^ N ) <-> 2 || M ) ) $=
+      ( c2 cexp co cdvds wbr cc0 wne nnnn0d 2dvdsexpbd nnne0d biantrud bitr4d
+      wa ) AFBCGHIJFBIJZCKLZRSABCDACEMNATSACEOPQ $.
+  $}
+
+  ${
+    n2dvdsexpd.m $e |- ( ph -> M e. ZZ ) $.
+    n2dvdsexpd.n $e |- ( ph -> N e. NN ) $.
+    $( A power of an integer with positive exponent is odd if and only if
+       the integer is odd.  Compare ~ n2dvdsexpbd .  Ported from theorem
+       "Int.odd__pow'" in Lean's Mathlib (Mathlib.Algebra.Ring.Int.Parity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    n2dvdsexpd $p |- ( ph -> ( -. 2 || ( M ^ N ) <-> -. 2 || M ) ) $=
+      ( c2 cexp co cdvds wbr 2dvdsexpd notbid ) AFBCGHIJFBIJABCDEKL $.
+  $}
+
+  ${
+    $( The successor of an integer is odd if and only if the integer is
+       even.  Compare ~ oddp1even .  Ported from theorem "odd__add__one" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Parity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    n2dvdsp1 $p |- ( N e. ZZ -> ( -. 2 || ( N + 1 ) <-> 2 || N ) ) $=
+      ( cz wcel c2 cdvds wbr c1 caddc co oddp1even con1bid ) ABCDAEFDAGHIEFAJK
+      $.
+  $}
+
+  ${
+    $( The predecessor of an integer is odd if and only if the integer is
+       even.  Compare ~ oddm1even .  Ported from theorem "odd__sub__one" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Parity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    n2dvdsm1b $p |- ( N e. ZZ -> ( -. 2 || ( N - 1 ) <-> 2 || N ) ) $=
+      ( cz wcel c2 cdvds wbr c1 cmin co oddm1even con1bid ) ABCDAEFDAGHIEFAJK
+      $.
+  $}
+
+  ${
+    $( The sum of an integer and its successor is odd.  Compare ~ 2tp1odd .
+       Ported from theorem "odd__add__self__one'" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Parity).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    n2dvdsaddsuc $p |- ( N e. ZZ -> -. 2 || ( N + ( N + 1 ) ) ) $=
+      ( cz wcel c1 caddc co c2 cmul wceq cdvds wbr wn id 2timesd oveq1d addassd
+      zcnd 1cnd eqtrd eqcomd 2tp1odd syl2anc ) ABCZUCAADEFEFZGAHFZDEFZIGUDJKLUC
+      MZUCUFUDUCUFAAEFZDEFUDUCUEUHDEUCAUCAUGQZNOUCAADUIUIUCRPSTAUDUAUB $.
+  $}
+
+  ${
+    $( Two integers with an odd sum are different.  Compare ~ zneo .  Ported
+       from theorem "Int.ne__of__odd__add" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    n2dvdsaddne $p |- ( ( M e. ZZ /\ N e. ZZ /\ -. 2 || ( M + N ) ) -> M
+        =/= N ) $=
+      ( cz wcel c2 caddc co cdvds wbr wn w3a simp3 wceq wa cmul 2z simp1 adantr
+      wne a1i dvdsmul1 syl2anc zcnd 2timesd simpr oveq2d eqtrd breqtrd necon3bd
+      ex mpd ) ACDZBCDZEABFGZHIZJZKZUPABSULUMUPLUQUOABUQABMZUOUQURNZEEAOGZUNHUS
+      ECDZULEUTHIVAUSPTUQULURULUMUPQRZEAUAUBUSUTAAFGUNUSAUSAVBUCUDUSABAFUQURUEU
+      FUGUHUJUIUK $.
+  $}
+
+  ${
+    $( The successor of an integer has remainder 0 modulo 2 if and only if
+       the integer has remainder 1.  Compare ~ oddp1even .  Ported from theorem
+       "Nat.succ__mod__two__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Nat.Even).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    p1mod2eq0 $p |- ( N e. ZZ -> ( ( ( N + 1 ) mod 2 ) = 0 <-> ( N mod 2 )
+        = 1 ) ) $=
+      ( cz wcel c1 caddc co c2 cmo cc0 wceq cdvds wn wb id peano2zd mod2eq0even
+      wbr syl oddp1even bitr4d mod2eq1n2dvds ) ABCZADEFZGHFIJZGAKQLZAGHFDJUBUDG
+      UCKQZUEUBUCBCUDUFMUBAUBNOUCPRASTAUAT $.
+  $}
+
+  ${
+    $( The successor of an integer has remainder 1 modulo 2 if and only if
+       the integer has remainder 0.  Compare ~ p1mod2eq0 .  Ported from theorem
+       "Nat.succ__mod__two__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Nat.Even).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    p1mod2eq1 $p |- ( N e. ZZ -> ( ( ( N + 1 ) mod 2 ) = 1 <-> ( N mod 2 )
+        = 0 ) ) $=
+      ( cz wcel c1 caddc co c2 cmo wceq cdvds wbr cc0 wn peano2zd mod2eq1n2dvds
+      wb id syl n2dvdsp1 bitrd mod2eq0even bitr4d ) ABCZADEFZGHFDIZGAJKZAGHFLIU
+      CUEGUDJKMZUFUCUDBCUEUGPUCAUCQNUDORASTAUAUB $.
+  $}
+
+  ${
+    $( The remainders modulo 2 of an integer and of its successor add up to
+       1.  Compare ~ p1mod2eq0 .  Ported from theorem
+       "Nat.mod__two__add__succ__mod__two" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Parity).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mod2addp1 $p |- ( N e. ZZ -> ( ( N mod 2 ) + ( ( N + 1 ) mod 2 ) ) = 1
+        ) $=
+      ( cz wcel c2 cdvds wbr cmo co c1 caddc wceq wa cc0 simpr simpl syl mpbird
+      wb oveq12d eqtrdi mod2eq0even p1mod2eq1 mod2eq1n2dvds p1mod2eq0 pm2.61dan
+      0p1e1 wn 1p0e1 ) ABCZDAEFZADGHZAIJHDGHZJHZIKUIUJLZUMMIJHIUNUKMULIJUNUKMKZ
+      UJUIUJNUNUIUOUJRUIUJOZAUAPQZUNULIKZUOUQUNUIURUORUPAUBPQSUFTUIUJUGZLZUMIMJ
+      HIUTUKIULMJUTUKIKZUSUIUSNUTUIVAUSRUIUSOZAUCPQZUTULMKZVAVCUTUIVDVARVBAUDPQ
+      SUHTUE $.
+  $}
+
+  ${
+    $( The remainder of an integer modulo 2 is not 1 if and only if it is 0.
+       Compare ~ mod2eq0even .  Ported from theorem "Int.emod__two__ne__one" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Int.Even).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mod2ne1 $p |- ( N e. ZZ -> ( ( N mod 2 ) =/= 1 <-> ( N mod 2 ) = 0 ) )
+        $=
+      ( cz wcel c2 cmo co cc0 c1 wne wn cdvds mod2eq0even mod2eq1n2dvds con2bid
+      wceq wbr bitrd df-ne bitr4di bicomd ) ABCZADEFZGOZUBHIZUAUCUBHOZJZUDUAUCD
+      AKPZUFALUAUEUGAMNQUBHRST $.
+  $}
+
+  ${
+    $( The remainder of an integer modulo 2 is not 0 if and only if it is 1.
+       Compare ~ mod2eq1n2dvds .  Ported from theorem "Int.emod__two__ne__zero"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Int.Even).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mod2ne0 $p |- ( N e. ZZ -> ( ( N mod 2 ) =/= 0 <-> ( N mod 2 ) = 1 ) )
+        $=
+      ( c2 cmo co cc0 wne wceq wn cz wcel c1 df-ne cdvds wbr mod2eq0even notbid
+      mod2eq1n2dvds bitr4d bitrid ) ABCDZEFTEGZHZAIJZTKGZTELUCUBBAMNZHUDUCUAUEA
+      OPAQRS $.
+  $}
+
+  ${
+    $( An integer and its square have the same remainder modulo 2.  Compare
+       ~ 2dvdsmulpred .  Ported from theorem "Int.sq__emod__two" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sqmod2 $p |- ( N e. ZZ -> ( ( N ^ 2 ) mod 2 ) = ( N mod 2 ) ) $=
+      ( cz wcel c2 cexp co cmo wceq cmin cdvds wbr c1 cmul 2dvdsmulpred id zcnd
+      1cnd subdid mulridd oveq2d eqtrd sqvald oveq1d eqtr4d breqtrd cn wb zsqcl
+      2nn a1i moddvds syl3anc mpbird ) ABCZADEFZDGFADGFHZDUOAIFZJKZUNDAALIFMFZU
+      QJANUNUSAAMFZAIFZUQUNUSUTALMFZIFVAUNAALUNAUNOZPZVDUNQRUNVBAUTIUNAVDSTUAUN
+      UOUTAIUNAVDUBUCUDUEUNDUFCZUOBCUNUPURUGVEUNUIUJAUHVCUOADUKULUM $.
+  $}
+
+  ${
+    $( The square of an odd integer has remainder 1 modulo 4.  Compare ~
+       sqoddm1div8z .  Ported from theorem
+       "Int.sq__emod__four__eq__one__of__odd" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqoddmod4 $p |- ( ( N e. ZZ /\ -. 2 || N ) -> ( ( N ^ 2 ) mod 4 ) = 1 )
+        $=
+      ( cz wcel c2 cdvds wbr wn co c4 cmo c1 wceq c8 4z a1i 8nn mp2an wb mpbird
+      syl3anc wa cexp cmin nnzi simpl zsqcl 1zzd zsubcld cmul 2z dvdsmul1 4t2e8
+      syl breqtri cdiv sqoddm1div8z cc0 wne nnne0i dvdsval2 dvdstrd 4nn moddvds
+      cn cr clt 4re 1lt4 1mod eqtrdi ) ABCZDAEFGZUAZADUBHZIJHZKIJHZKVMVOVPLZIVN
+      KUCHZEFZVMIMVRIBCZVMNOMBCZVMMPUDOZVMVNKVMVKVNBCZVKVLUEAUFUMZVMUGZUHZIMEFV
+      MIIDUIHZMEVTDBCIWGEFNUJIDUKQULUNOVMMVREFZVRMUOHBCZAUPVMWAMUQURZVRBCWHWIRW
+      BWJVMMPUSOWFMVRUTTSVAVMIVDCZWCKBCVQVSRWKVMVBOWDWEVNKIVCTSIVECKIVFFVPKLVGV
+      HIVIQVJ $.
+  $}
+
+  ${
+    $( Twice the floor of half an even integer is the integer.  Compare ~
+       evend2 .  Ported from theorem "Int.two__mul__ediv__two__of__even" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Int.Even).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    evenfl $p |- ( ( N e. ZZ /\ 2 || N ) -> ( 2 x. ( |_ ` ( N / 2 ) ) ) = N
+        ) $=
+      ( cz wcel c2 cdvds wbr wa cdiv co cfl cfv cmul wceq simpr wb simpl evend2
+      syl mpbid flid oveq2d zcnd 2cnd cc0 wne 2ne0 a1i divcan2d eqtrd ) ABCZDAE
+      FZGZDADHIZJKZLIDUMLIAULUNUMDLULUMBCZUNUMMULUKUOUJUKNULUJUKUOOUJUKPZAQRSUM
+      TRUAULADULAUPUBULUCDUDUEULUFUGUHUI $.
+  $}
+
+  ${
+    $( Twice the floor of half an odd integer is its predecessor.  Compare ~
+       oddm1d2 .  Ported from theorem "Int.two__mul__ediv__two__of__odd" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    oddflm1 $p |- ( ( N e. ZZ /\ -. 2 || N ) -> ( 2 x. ( |_ ` ( N / 2 ) ) )
+        = ( N - 1 ) ) $=
+      ( cz wcel c2 wbr wa cdiv co cfl cfv cmul c1 caddc zcnd cc0 wceq wb halfre
+      a1i eqtrd cdvds wn cmin simpl 1cnd npcand oveq1d subcld 2cnd 2ne0 divdird
+      wne eqtr3d fveq2d cr simpr oddm1d2 syl flzadd syl2anc cle halfge0 halflt1
+      mpbid clt 0p1e1 breqtrri pm3.2i flbi mp2an mpbir oveq2d addridd divcan2d
+      0z ) ABCZDAUAEUBZFZDADGHZIJZKHDALUCHZDGHZKHWAVRVTWBDKVRVTWBLDGHZMHZIJZWBV
+      RVSWDIVRWALMHZDGHVSWDVRWFADGVRALVRAVPVQUDZNZVRUEZUFUGVRWALDVRALWHWIUHZWIV
+      RUIZDOULVRUJSZUKUMUNVRWEWBWCIJZMHZWBVRWBBCZWCUOCZWEWNPVRVQWOVPVQUPVRVPVQW
+      OQWGAUQURVDZWPVRRSWCWBUSUTVRWNWBOMHWBVRWMOWBMWMOPZVRWROWCVAEZWCOLMHZVEEZF
+      ZWSXAVBWCLWTVEVCVFVGVHWPOBCWRXBQRVOWCOVIVJVKSVLVRWBVRWBWQNVMTTTVLVRWADWJW
+      KWLVNT $.
+  $}
+
+  ${
+    $( One less than twice an integer is odd.  Compare ~ 2tp1odd .  Ported
+       from theorem "Nat.two__not__dvd__two__mul__sub__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Nat.Even).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2tm1odd $p |- ( N e. ZZ -> -. 2 || ( ( 2 x. N ) - 1 ) ) $=
+      ( cz wcel c2 cmul co c1 cmin cdvds wbr wn caddc 2z a1i id syl2anc zmulcld
+      dvdsmul1 zcnd 1cnd npcand breqtrrd wb 1zzd zsubcld oddp1even syl mpbird )
+      ABCZDDAEFZGHFZIJKZDUKGLFZIJZUIDUJUMIUIDBCZUIDUJIJUOUIMNZUIOZDARPUIUJGUIUJ
+      UIDAUPUQQZSUITUAUBUIUKBCULUNUCUIUJGURUIUDUEUKUFUGUH $.
+  $}
+
+  ${
+    $d n N $.
+    $( Every integer is twice an integer or one more than twice an integer.
+       Compare ~ zeo3 , ~ even2n and ~ odd2np1 .  Ported from theorem
+       "Int.even__or__odd'" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zeoex $p |- ( N e. ZZ -> E. n e. ZZ ( N = ( 2 x. n ) \/ N = ( ( 2 x. n
+        ) + 1 ) ) ) $=
+      ( cz wcel c2 cdvds wbr cv cmul co wceq c1 caddc wrex even2n eqcoms reximi
+      wo wn syl biimpi orc adantl wa odd2np1 biimpa olc zeo3 mpjaodan ) BCDZEBF
+      GZBEAHIJZKZBULLMJZKZRZACNZUKSZUKUQUJUKULBKZACNZUQUKUTABOUAUSUPACUPBULUMUO
+      UBPQTUCUJURUDUNBKZACNZUQUJURVBABUEUFVAUPACUPBUNUOUMUGPQTBUHUI $.
+  $}
+
+  ${
+    $( A positive even integer is greater than 1.  Compare ~ nnehalf .
+       Ported from theorem "Nat.one__lt__of__ne__zero__of__even" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Nat.Even).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nnevengt1 $p |- ( ( N e. NN /\ 2 || N ) -> 1 < N ) $=
+      ( cn wcel c2 cdvds wbr wa c1 clt simpr wceq n2dvds1 breq2 mtbiri necon2ai
+      wne syl cr cle wb 1red simpl nnred nnge1 leltne syl3anc mpbird ) ABCZDAEF
+      ZGZHAIFZAHPZUJUIULUHUIJUIAHAHKUIDHEFLAHDEMNOQUJHRCARCHASFZUKULTUJUAUJAUHU
+      IUBZUCUJUHUMUNAUDQHAUEUFUG $.
+  $}
+
+  ${
     prmeqorrpd.p $e |- ( ph -> P e. Prime ) $.
     prmeqorrpd.n $e |- ( ph -> N e. NN ) $.
     prmeqorrpd.le $e |- ( ph -> N <_ P ) $.

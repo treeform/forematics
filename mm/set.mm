@@ -232488,6 +232488,128 @@ $)
       TUPSUGAUPUJAFVBUDUPUAUGUMULUN $.
   $}
 
+  ${
+    $d k z B $.  $d k z C $.  $d k z F $.  $d k z H $.  $d k z X $.
+    $d k z .x. $.  $d k z .1. $.  $d k z ph $.  $d k z $.
+    $d k z Y $.  $d k z G $.
+    cateqpost.b $e |- B = ( Base ` C ) $.
+    cateqpost.h $e |- H = ( Hom ` C ) $.
+    cateqpost.o $e |- .x. = ( comp ` C ) $.
+    cateqpost.i $e |- .1. = ( Id ` C ) $.
+    cateqpost.c $e |- ( ph -> C e. Cat ) $.
+    cateqpost.x $e |- ( ph -> X e. B ) $.
+    cateqpost.y $e |- ( ph -> Y e. B ) $.
+    cateqpost.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    cateqpost.g $e |- ( ph -> G e. ( X H Y ) ) $.
+    $( Two morphisms ` F , G : X --> Y ` are equal if every morphism out of
+       ` Y ` gives the same composite with both.  Compare ~ epii .  Ported from
+       theorem "CategoryTheory.eq__of__comp__left__eq" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Category.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cateqpost $p |- ( ph -> ( A. z e. B A. k e. ( Y H z ) ( k ( <. X , Y >.
+        .x. z ) F ) = ( k ( <. X , Y >. .x. z ) G ) -> F = G ) ) $=
+      ( cv cop co wceq wral cfv wa simpr oveq2d oveqd eqeq12d raleqbidv catidcl
+      rspcdv oveq1d syld catlid biimpd ) AGUBZHKLUCZBUBZEUDZUDZUTIVCUDZUEZGLVBJ
+      UDZUFZBCUFZLFUGZHVALEUDZUDZVJIVKUDZUEZHIUEZAVIUTHVKUDZUTIVKUDZUEZGLLJUDZU
+      FZVNAVHVTBLCSAVBLUEZUHZVFVRGVGVSWBVBLLJAWAUIZUJWBVDVPVEVQWBVCVKUTHWBVBLVA
+      EWCUJZUKWBVCVKUTIWDUKULUMUOAVRVNGVJVSACDFJLMNPQSUNAUTVJUEZUHZVPVLVQVMWFUT
+      VJHVKAWEUIZUPWFUTVJIVKWGUPULUOUQAVNVOAVLHVMIACDEFHJKLMNPQROSTURACDEFIJKLM
+      NPQROSUAURULUSUQ $.
+  $}
+
+  ${
+    $d k z B $.  $d k z C $.  $d k z F $.  $d k z H $.  $d k z X $.
+    $d k z .x. $.  $d k z .1. $.  $d k z ph $.  $d k z $.
+    catidpost.b $e |- B = ( Base ` C ) $.
+    catidpost.h $e |- H = ( Hom ` C ) $.
+    catidpost.o $e |- .x. = ( comp ` C ) $.
+    catidpost.i $e |- .1. = ( Id ` C ) $.
+    catidpost.c $e |- ( ph -> C e. Cat ) $.
+    catidpost.x $e |- ( ph -> X e. B ) $.
+    catidpost.f $e |- ( ph -> F e. ( X H X ) ) $.
+    $( An endomorphism ` F ` of ` X ` is the identity if composing any
+       morphism out of ` X ` with it gives that morphism back.  Compare ~
+       catlid .  Ported from theorem "CategoryTheory.id__of__comp__left__id" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Category.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    catidpost $p |- ( ph -> ( A. z e. B A. k e. ( X H z ) ( k ( <. X , X >.
+        .x. z ) F ) = k -> F = ( .1. ` X ) ) ) $=
+      ( co wceq wral cv cop cfv wa simpr oveq2d oveqd eqeq12d raleqbidv catidcl
+      eqidd rspcdv oveq1d syld catlid eqeq1d biimpd ) AGUAZHJJUBZBUAZERZRZURSZG
+      JUTIRZTZBCTZJFUCZHUSJERZRZVGSZHVGSZAVFURHVHRZURSZGJJIRZTZVJAVEVOBJCPAUTJS
+      ZUDZVCVMGVDVNVQUTJJIAVPUEZUFVQVBVLURURVQVAVHURHVQUTJUSEVRUFUGVQURUKUHUIUL
+      AVMVJGVGVNACDFIJKLNOPUJAURVGSZUDZVLVIURVGVTURVGHVHAVSUEZUMWAUHULUNAVJVKAV
+      IHVGACDEFHIJJKLNOPMPQUOUPUQUN $.
+  $}
+
+  ${
+    $d k z B $.  $d k z C $.  $d k z F $.  $d k z H $.  $d k z X $.
+    $d k z .x. $.  $d k z .1. $.  $d k z ph $.  $d k z $.
+    $d k z Y $.  $d k z G $.
+    cateqpre.b $e |- B = ( Base ` C ) $.
+    cateqpre.h $e |- H = ( Hom ` C ) $.
+    cateqpre.o $e |- .x. = ( comp ` C ) $.
+    cateqpre.i $e |- .1. = ( Id ` C ) $.
+    cateqpre.c $e |- ( ph -> C e. Cat ) $.
+    cateqpre.x $e |- ( ph -> X e. B ) $.
+    cateqpre.y $e |- ( ph -> Y e. B ) $.
+    cateqpre.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    cateqpre.g $e |- ( ph -> G e. ( X H Y ) ) $.
+    $( Two morphisms ` F , G : X --> Y ` are equal if every morphism into `
+       X ` gives the same composite with both.  Compare ~ moni .  Ported from
+       theorem "CategoryTheory.eq__of__comp__right__eq" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Category.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cateqpre $p |- ( ph -> ( A. z e. B A. k e. ( z H X ) ( F ( <. z , X >.
+        .x. Y ) k ) = ( G ( <. z , X >. .x. Y ) k ) -> F = G ) ) $=
+      ( cv cop co wceq wral cfv wa simpr oveq1d opeq1d eqeq12d raleqbidv rspcdv
+      oveqd catidcl oveq2d syld catrid biimpd ) AHGUBZBUBZKUCZLEUDZUDZIVAVDUDZU
+      EZGVBKJUDZUFZBCUFZHKFUGZKKUCZLEUDZUDZIVKVMUDZUEZHIUEZAVJHVAVMUDZIVAVMUDZU
+      EZGKKJUDZUFZVPAVIWBBKCRAVBKUEZUHZVGVTGVHWAWDVBKKJAWCUIZUJWDVEVRVFVSWDVDVM
+      HVAWDVCVLLEWDVBKKWEUKUJZUOWDVDVMIVAWFUOULUMUNAVTVPGVKWAACDFJKMNPQRUPAVAVK
+      UEZUHZVRVNVSVOWHVAVKHVMAWGUIZUQWHVAVKIVMWIUQULUNURAVPVQAVNHVOIACDEFHJKLMN
+      PQROSTUSACDEFIJKLMNPQROSUAUSULUTUR $.
+  $}
+
+  ${
+    $d k z B $.  $d k z C $.  $d k z F $.  $d k z H $.  $d k z X $.
+    $d k z .x. $.  $d k z .1. $.  $d k z ph $.  $d k z $.
+    catidpre.b $e |- B = ( Base ` C ) $.
+    catidpre.h $e |- H = ( Hom ` C ) $.
+    catidpre.o $e |- .x. = ( comp ` C ) $.
+    catidpre.i $e |- .1. = ( Id ` C ) $.
+    catidpre.c $e |- ( ph -> C e. Cat ) $.
+    catidpre.x $e |- ( ph -> X e. B ) $.
+    catidpre.f $e |- ( ph -> F e. ( X H X ) ) $.
+    $( An endomorphism ` F ` of ` X ` is the identity if composing it with
+       any morphism into ` X ` gives that morphism back.  Compare ~ catrid .
+       Ported from theorem "CategoryTheory.id__of__comp__right__id" in Lean's
+       Mathlib (Mathlib.CategoryTheory.Category.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    catidpre $p |- ( ph -> ( A. z e. B A. k e. ( z H X ) ( F ( <. z , X >.
+        .x. X ) k ) = k -> F = ( .1. ` X ) ) ) $=
+      ( co wceq wral cv cop wa simpr oveq1d opeq1d oveqd eqidd raleqbidv rspcdv
+      cfv eqeq12d catidcl oveq2d syld catrid eqeq1d biimpd ) AHGUAZBUAZJUBZJERZ
+      RZUSSZGUTJIRZTZBCTZHJFUKZJJUBZJERZRZVHSZHVHSZAVGHUSVJRZUSSZGJJIRZTZVLAVFV
+      QBJCPAUTJSZUCZVDVOGVEVPVSUTJJIAVRUDZUEVSVCVNUSUSVSVBVJHUSVSVAVIJEVSUTJJVT
+      UFUEUGVSUSUHULUIUJAVOVLGVHVPACDFIJKLNOPUMAUSVHSZUCZVNVKUSVHWBUSVHHVJAWAUD
+      ZUNWCULUJUOAVLVMAVKHVHACDEFHIJJKLNOPMPQUPUQURUO $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

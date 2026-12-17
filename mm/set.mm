@@ -666119,6 +666119,47 @@ $)
       SGUTTVAVJVBVCUIZVNVOTACIZJKVDAVRQNJKVDSCVEMVKVQVNVOABFVFVIACDEFGHVGVH $.
   $}
 
+  ${
+    $d a c d f g h n p t $.
+    $d a T $.
+    $d c T $.
+    $d d T $.
+    $d f T $.
+    $d g T $.
+    $d h T $.
+    $d n T $.
+    $d p T $.
+    $d t T $.
+    $( Goedel's first incompleteness theorem for decidable theories:  ~
+       gincrfirstpr with the computable enumerability of the theorems of ` T `
+       obtained from ~ prvncece , that is, from primitive recursive functions
+       deciding the set ` Drvn ` of derivation codes and the theory ` T ` and
+       computing the negation ` FNeg ` on formulas.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prvncefirst $p |- ( ( ( R0n C_ T /\ T C_ ( SForm ` 0 ) /\ A. a ( ( ( 0
+        Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 ) |=n a
+        ) ) /\ ( E. c e. PrimRec A. d e. NN0 ( c ` d ) = if ( d e. Drvn , 1 , 0
+        ) /\ E. h e. PrimRec A. p e. ( SForm ` 0 ) ( h ` p ) = ( FNeg ` p ) /\
+        E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. T , 1 , 0 ) ) /\ ( E.
+        h e. PrimRec A. n e. ( SForm ` 1 ) ( h ` n ) = ( FNeg ` ( 0 ( FSubst `
+        n ) ( Numn ` n ) ) ) /\ E. c e. PrimRec A. n e. NN0 ( c ` n ) = if ( (
+        n e. ( SForm ` 1 ) /\ ( FSh ` n ) = n ) , 1 , 0 ) ) ) -> E. g e. Sentn
+        ( -. T |-n g /\ -. T |-n ( FNeg ` g ) ) ) $=
+      ( vf cc0 cfv cv wbr wceq wa cprvn wral cprimrec wrex crzn csform csigma1n
+      wss cfsh ccnfld cn0 cress co cmodn wi wal w3a cdrvn wcel c1 cfneg cfsubst
+      cif cnumn cab cdm cpartrec wn csentn simp1 simp2d jca prvncece syl simpld
+      simp2 simp3 simprd 3jca gincrfirstpr ) UABUDZBKUBLZUDZKGMZUCNVTUELVTOPBVT
+      QNPUFUGUHUIVTUJNUKGULZUMZIMZHMZLWCUNUOUPKUSOIUGRHSTFMZDMZLWEUQLOFVRRDSTWE
+      AMLWEBUOUPKUSOFUGRASTUMZEMZWFLKWHUTLWHURLUIUQLOEUPUBLZRDSTZWHWDLWHWIUOWHU
+      ELWHOPUPKUSOEUGRHSTZPZUMZWBBWEQNFVAJMVBOJVCTZWJWKUMZPBCMZQNVDBWPUQLQNVDPC
+      VETWMWBWOWBWGWLVFZWMWNWJWKWMWGVSPWNWMWGVSWBWGWLVLWMVQVSWAWQVGVHABJDFHIVIV
+      JWMWJWKWBWGWLVMZVKWMWJWKWRVNVOVHBJCDEFGHVPVJ $.
+  $}
+
 
 $( Begin $[ set-guidesetc.mm $] $)
 $(

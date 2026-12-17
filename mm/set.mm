@@ -575484,6 +575484,484 @@ $)
     df-tmcomp $a |- TMComp = ( TMFn " TM ) $.
   $}
 
+  ${
+    $( Membership in the class of Turing machines of ~ df-tm .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    eltm $p |- ( D e. TM <-> ( D e. ( ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 }
+        ) ^pm ( NN0 X. NN0 ) ) /\ D e. Fin ) ) $=
+      ( ctm wcel cn0 cxp c1 cneg cc0 ctp cpm co cfn cin df-tm eleq2i elin bitri
+      wa ) ABCADDEZFGHFIESJKZLMZCATCALCRBUAANOATLPQ $.
+  $}
+
+  ${
+    $( A Turing machine is a function.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmfun $p |- ( D e. TM -> Fun D ) $=
+      ( ctm wcel cn0 cxp c1 cneg cc0 ctp cpm co wfun cfn eltm simplbi pmfun syl
+      ) ABCZADDEZFGHFIEZSJKCZALRUAAMCANOTSAPQ $.
+  $}
+
+  ${
+    $( The transitions of a Turing machine are defined on pairs of a state
+       and a symbol.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmdmss $p |- ( D e. TM -> dom D C_ ( NN0 X. NN0 ) ) $=
+      ( ctm wcel cdm cn0 cxp c1 cneg cc0 ctp wf wss cpm co wa cfn simplbi elpmi
+      eltm syl simprd ) ABCZADZEEFZGHIGJFZAKZUCUDLZUBAUEUDMNCZUFUGOUBUHAPCASQUE
+      UDARTUA $.
+  $}
+
+  ${
+    $( A Turing machine maps a state and a symbol to a new state, a symbol
+       and a head move.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmf $p |- ( D e. TM -> D : dom D --> ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1
+        } ) ) $=
+      ( ctm wcel cdm cn0 cxp c1 cneg cc0 ctp wf wss cpm co wa cfn simplbi elpmi
+      eltm syl simpld ) ABCZADZEEFZGHIGJFZAKZUCUDLZUBAUEUDMNCZUFUGOUBUHAPCASQUE
+      UDARTUA $.
+  $}
+
+  ${
+    $( The empty set is a Turing machine, the machine without transitions.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tm0 $p |- (/) e. TM $=
+      ( c0 ctm wcel cn0 cxp c1 cneg cc0 ctp cpm co cfn cvv wa wf wss nn0ex xpex
+      tpex pm3.2i f0 0ss elpm2r ax-mp 0fi eltm mpbir2an ) ABCADDEZFGZHFIZEZUHJK
+      CZALCUKMCZUHMCZNZAUKAOZAUHPZNZNULUOURUMUNUHUJDDQQRZUIHFSRUSTUPUQUKUAUHUBT
+      TUKUHAAMMUCUDUEAUFUG $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $( Value of the step function ` TMStep ` of ~ df-tmstep at a machine.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmstepval $p |- ( D e. V -> ( TMStep ` D ) = ( c e. { e e. ( NN0 X. (
+        NN0 ^m ZZ ) ) | <. ( 1st ` e ) , ( ( 2nd ` e ) ` 0 ) >. e. dom D } |->
+        [_ ( D ` <. ( 1st ` c ) , ( ( 2nd ` c ) ` 0 ) >. ) / a ]_ <. ( 1st ` (
+        1st ` a ) ) , ( i e. ZZ |-> if ( ( i + ( 2nd ` a ) ) = 0 , ( 2nd ` (
+        1st ` a ) ) , ( ( 2nd ` c ) ` ( i + ( 2nd ` a ) ) ) ) ) >. ) ) $=
+      ( vd wcel cvv ctmstep cfv cv c1st cc0 c2nd cop cn0 cz wceq cmpt cmap crab
+      cdm co cxp caddc cif csb elex dmeq eleq2d rabbidv fveq1 csbeq1d mpteq12dv
+      df-tmstep nn0ex ovex xpex rabex mptex fvmpt syl ) ADHAIHAJKFBLZMKNVDOKKPZ
+      AUCZHZBQQRUAUDZUEZUBZEFLZMKNVKOKZKPZAKZELZMKZMKCRCLVOOKUFUDZNSVPOKVQVLKUG
+      TPZUHZTZSADUIGAFVEGLZUCZHZBVIUBZEVMWAKZVRUHZTVTIJWAASZFWDWFVJVSWGWCVGBVIW
+      GWBVFVEWAAUJUKULWGEWEVNVRVMWAAUMUNUOBCEFGUPFVJVSVGBVIQVHUQQRUAURUSUTVAVBV
+      C $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $( The step function of a Turing machine is a function.  This also holds
+       when ` D ` is not a set, since then the value is empty.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmstepfun $p |- Fun ( TMStep ` D ) $=
+      ( vc ve va vi cvv wcel ctmstep cfv wfun cv c1st cc0 c2nd cop cn0 cz co c0
+      wceq cdm cmap cxp crab caddc cif csb funmpt wb tmstepval funeq syl mpbiri
+      cmpt wn fun0 fvprc pm2.61i ) AFGZAHIZJZUSVABCKZLIMVBNIIOAUAGCPPQUBRUCUDZD
+      BKZLIMVDNIZIOAIDKZLIZLIEQEKVFNIUERZMTVGNIVHVEIUFUNOUGZUNZJZBVCVIUHUSUTVJT
+      VAVKUIACEFDBUJUTVJUKULUMUSUOZVASJZUPVLUTSTVAVMUIAHUQUTSUKULUMUR $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $( The domain of the step function of a machine:  the configurations
+       whose state and scanned symbol have a transition.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmstepdm $p |- ( D e. V -> dom ( TMStep ` D ) = { e e. ( NN0 X. ( NN0
+        ^m ZZ ) ) | <. ( 1st ` e ) , ( ( 2nd ` e ) ` 0 ) >. e. dom D } ) $=
+      ( vc va vi wcel cfv cdm cv c1st cc0 c2nd cop cn0 cz co wceq cmpt cvv cmap
+      ctmstep cxp crab caddc tmstepval dmeqd wral opex csbex rgenw dmmptg ax-mp
+      cif csb eqtrdi ) ACGZAUBHZIDBJZKHLUSMHHNAIGBOOPUAQUCUDZEDJZKHLVAMHZHNAHZE
+      JZKHZKHZFPFJVDMHUEQZLRVEMHVGVBHUNSZNZUOZSZIZUTUQURVKABFCEDUFUGVJTGZDUTUHV
+      LUTRVMDUTEVCVIVFVHUIUJUKDUTVJTULUMUP $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $d a c d e i m n Q $.
+    $d a c d e i m n T $.
+    $d a c d e i m n V $.
+    $( A configuration is in the domain of the step function if and only if
+       its state and scanned symbol have a transition.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmstepdmel $p |- ( ( D e. V /\ Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) -> ( <.
+        Q , T >. e. dom ( TMStep ` D ) <-> <. Q , ( T ` 0 ) >. e. dom D ) ) $=
+      ( ve wcel cn0 cop cfv cdm c1st cc0 c2nd wceq syl2anc fveq2 fveq1d opeq12d
+      syl eleq1d cz cmap co w3a ctmstep cv cxp crab simp1 tmstepdm eleq2d simp2
+      wb simp3 opelxpi elrab3 op1stg op2ndg 3bitrd ) ADFZBGFZCGUAUBUCZFZUDZBCHZ
+      AUEIJZFVEEUFZKIZLVGMIZIZHZAJZFZEGVBUGZUHZFZVEKIZLVEMIZIZHZVLFZBLCIZHZVLFV
+      DVFVOVEVDUTVFVONUTVAVCUIAEDUJSUKVDVEVNFZVPWAUMVDVAVCWDUTVAVCULZUTVAVCUNZB
+      CGVBUOOVMWAEVEVNVGVENZVKVTVLWGVHVQVJVSVGVEKPWGLVIVRVGVEMPQRTUPSVDVTWCVLVD
+      VQBVSWBVDVAVCVQBNWEWFBCGVBUQOVDLVRCVDVAVCVRCNWEWFBCGVBUROQRTUS $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n C $.
+    $d a c d e i m n D $.
+    $d a c d e i m n V $.
+    $( Value of the step function of a machine at a configuration in its
+       domain, written with the transition ` ( D ` <. ( 1st ` C ) , ( ( 2nd ` C
+       ) ` 0 ) >. ) ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmstepfv2 $p |- ( ( D e. V /\ C e. dom ( TMStep ` D ) ) -> ( ( TMStep `
+        D ) ` C ) = <. ( 1st ` ( 1st ` ( D ` <. ( 1st ` C ) , ( ( 2nd ` C ) ` 0
+        ) >. ) ) ) , ( i e. ZZ |-> if ( ( i + ( 2nd ` ( D ` <. ( 1st ` C ) , (
+        ( 2nd ` C ) ` 0 ) >. ) ) ) = 0 , ( 2nd ` ( 1st ` ( D ` <. ( 1st ` C ) ,
+        ( ( 2nd ` C ) ` 0 ) >. ) ) ) , ( ( 2nd ` C ) ` ( i + ( 2nd ` ( D ` <. (
+        1st ` C ) , ( ( 2nd ` C ) ` 0 ) >. ) ) ) ) ) ) >. ) $=
+      ( vc ve va wcel cfv cv c1st cc0 c2nd cop cz co wceq cmpt fveq2 fveq2d cdm
+      ctmstep wa cn0 cmap cxp caddc cif csb simpl tmstepval syl fveq1d tmstepdm
+      crab simpr eleqtrd opeq12d csbeq1d ifeq2d mpteq2dv opeq2d csbeq2dv oveq2d
+      eqtrd fvex eqeq1d ifbieq12d csbie eqtrdi eqid opex fvmpt ) BDHZABUBIZUAZH
+      ZUCZAVOIAEFJZKILVSMIINBUAHFUDUDOUEPUFUOZGEJZKIZLWAMIZIZNZBIZGJZKIZKIZCOCJ
+      ZWGMIZUGPZLQZWHMIZWLWCIZUHZRZNZUIZRZIZAKIZLAMIZIZNZBIZKIZKIZCOWJXFMIZUGPZ
+      LQZXGMIZXJXCIZUHZRZNZVRAVOWTVRVNVOWTQVNVQUJZBFCDGEUKULUMVRAVTHXAXPQVRAVPV
+      TVNVQUPVRVNVPVTQXQBFDUNULUQEAWSXPVTWTWAAQZWSGXFWICOWMWNWLXCIZUHZRZNZUIZXP
+      XRWSGXFWRUIYCXRGWFXFWRXRWEXEBXRWBXBWDXDWAAKSXRLWCXCWAAMSZUMURTUSXRGXFWRYB
+      XRWQYAWIXRCOWPXTXRWMWOXSWNXRWLWCXCYDUMUTVAVBVCVEGXFYBXPXEBVFWGXFQZWIXHYAX
+      OYEWHXGKWGXFKSZTYECOXTXNYEWMXKWNXSXLXMYEWLXJLYEWKXIWJUGWGXFMSVDZVGYEWHXGM
+      YFTYEWLXJXCYGTVHVAURVIVJWTVKXHXOVLVMULVE $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $d a c d e i m n Q $.
+    $d a c d e i m n T $.
+    $d a c d e i m n R $.
+    $d a c d e i m n S $.
+    $d a c d e i m n M $.
+    $d a c d e i m n V $.
+    $( Value of the step function of a machine at a configuration ` <. Q , T
+       >. ` whose state and scanned symbol have the transition ` <. <. R , S >.
+       , M >. ` :  the new state is ` R ` , the symbol ` S ` is written at cell
+       zero and the tape is shifted by ` M ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmstepfv $p |- ( ( ( D e. V /\ Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) /\ ( R
+        e. NN0 /\ S e. NN0 /\ M e. ZZ ) /\ ( <. Q , ( T ` 0 ) >. e. dom D /\ (
+        D ` <. Q , ( T ` 0 ) >. ) = <. <. R , S >. , M >. ) ) -> ( ( TMStep ` D
+        ) ` <. Q , T >. ) = <. R , ( i e. ZZ |-> if ( ( i + M ) = 0 , S , ( T `
+        ( i + M ) ) ) ) >. ) $=
+      ( wcel cn0 cz cc0 cfv cop wceq c1st c2nd syl syl2anc eqtrd cmap co w3a wa
+      cdm ctmstep cv caddc cif simp1 simp3 simpl wb tmstepdmel mpbird tmstepfv2
+      cmpt simp2 op1stg op2ndg fveq1d opeq12d fveq2d cvv opex a1i oveq2d eqeq1d
+      simpr fveq12d ifbieq12d mpteq2dv ) AHIZBJIZEJKUAUBZIZUCZCJIZDJIZGKIZUCZBL
+      EMZNZAUEIZWCAMZCDNZGNZOZUDZUCZBENZAUFMZMZWKPMZLWKQMZMZNZAMZPMZPMZFKFUGZWR
+      QMZUHUBZLOZWSQMZXCWOMZUIZUQZNZCFKXAGUHUBZLOZDXJEMZUIZUQZNWJVMWKWLUEIZWMXI
+      OWJVQVMVQWAWIUJZVMVNVPUJRWJXOWDWJWIWDVQWAWIUKZWDWHULRWJVQXOWDUMXPABEHUNRU
+      OWKAFHUPSWJWTCXHXNWJWTWFPMZCWJWSWFPWJWSWGPMZWFWJWRWGPWJWRWEWGWJWQWCAWJWNB
+      WPWBWJVNVPWNBOWJVQVNXPVMVNVPURRZWJVQVPXPVMVNVPUKRZBEJVOUSSWJLWOEWJVNVPWOE
+      OXTYABEJVOUTSZVAVBVCWJWIWHXQWDWHVIRTZVCWJWFVDIZVTXSWFOYDWJCDVEVFZWJWAVTVQ
+      WAWIURZVRVSVTUKRZWFGVDKUSSTZVCWJVRVSXRCOWJWAVRYFVRVSVTUJRZWJWAVSYFVRVSVTU
+      RRZCDJJUSSTWJFKXGXMWJXDXKXEXFDXLWJXCXJLWJXBGXAUHWJXBWGQMZGWJWRWGQYCVCWJYD
+      VTYKGOYEYGWFGVDKUTSTVGZVHWJXEWFQMZDWJWSWFQYHVCWJVRVSYMDOYIYJCDJJUTSTWJXCX
+      JWOEYBYLVJVKVLVBT $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n C $.
+    $d a c d e i m n D $.
+    $( The step function of a Turing machine maps configurations to
+       configurations.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmstepcl $p |- ( ( D e. TM /\ C e. dom ( TMStep ` D ) ) -> ( ( TMStep `
+        D ) ` C ) e. ( NN0 X. ( NN0 ^m ZZ ) ) ) $=
+      ( vi ve ctm wcel cfv wa c1st cc0 c2nd cop cz wceq cn0 cxp c1 wf syl xp2nd
+      ctmstep cdm cv caddc co cif cmpt cmap tmstepfv2 cneg ctp simpl crab simpr
+      tmstepdm eleqtrd fveq2 fveq1d opeq12d eleq1d elrab sylib simprd ffvelcdmd
+      tmf xp1st adantr simpld elmapi w3a wss neg1z 0z 1z 3pm3.2i negex c0ex 1ex
+      tpss mpbi sselid zaddcld ifcld eqid fmptd nn0ex zex elmap opelxpi syl2anc
+      sylibr eqeltrd ) BEFZABUAGZUBZFZHZAWNGAIGZJAKGZGZLZBGZIGZIGZCMCUCZXBKGZUD
+      UEZJNZXCKGZXGWSGZUFZUGZLZOOMUHUEZPZABCEUIWQXDOFZXLXNFZXMXOFWQXCOOPZFZXPWQ
+      XBXRQUJZJQUKZPZFZXSWQBUBZYBXABWQWMYDYBBRWMWPULZBVESWQAXOFZXAYDFZWQADUCZIG
+      ZJYHKGZGZLZYDFZDXOUMZFYFYGHWQAWOYNWMWPUNWQWMWOYNNYEBDEUOSUPYMYGDAXOYHANZY
+      LXAYDYOYIWRYKWTYHAIUQYOJYJWSYHAKUQURUSUTVAVBZVCVDZXBXRYAVFSZXCOOVFSWQMOXL
+      RXQWQCMXKOXLWQXEMFZHZXHXIXJOWQXIOFZYSWQXSUUAYRXCOOTSVGYTMOXGWSWQMOWSRZYSW
+      QWSXNFZUUBWQYFUUCWQYFYGYPVHAOXNTSWSOMVISVGYTXEXFWQYSUNWQXFMFYSWQYAMXFXTMF
+      ZJMFZQMFZVJYAMVKUUDUUEUUFVLVMVNVOXTJQMQVPVQVRVSVTWQYCXFYAFYQXBXRYATSWAVGW
+      BVDWCXLWDWEOMXLWFWGWHWKXDXLOXNWIWJWL $.
+  $}
+
+  ${
+    $d x D $.
+    $( The step function of a Turing machine is a function from its domain
+       to the configurations.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmstepf $p |- ( D e. TM -> ( TMStep ` D ) : dom ( TMStep ` D ) --> (
+        NN0 X. ( NN0 ^m ZZ ) ) ) $=
+      ( vx ctm wcel ctmstep cfv cdm wfn cv cn0 cz cmap co cxp wral wf tmstepfun
+      wfun funfn mpbi a1i tmstepcl ralrimiva ffnfv sylanbrc ) ACDZAEFZUGGZHZBIZ
+      UGFJJKLMNZDZBUHOUHUKUGPUIUFUGRUIAQUGSTUAUFULBUHUJAUBUCBUHUKUGUDUE $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $( The step function of a Turing machine is a relation between
+       configurations.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmsteprel $p |- ( D e. TM -> ( TMStep ` D ) C_ ( ( NN0 X. ( NN0 ^m ZZ )
+        ) X. ( NN0 X. ( NN0 ^m ZZ ) ) ) ) $=
+      ( ve ctm wcel ctmstep cfv cdm cn0 cz cmap co cxp wf wss tmstepf fssxp syl
+      cv c1st cc0 c2nd cop crab tmstepdm ssrab2 eqsstrdi xpss1 sstrd ) ACDZAEFZ
+      UJGZHHIJKLZLZULULLZUIUKULUJMUJUMNAOUKULUJPQUIUKULNUMUNNUIUKBRZSFTUOUAFFUB
+      AGDZBULUCULABCUDUPBULUEUFUKULULUGQUH $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $( The machine without transitions never steps:  its step function is
+       empty.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmstep0 $p |- ( TMStep ` (/) ) = (/) $=
+      ( vc ve va vi c0 ctmstep cfv cv c1st cc0 c2nd cop wcel cn0 cz co wceq cvv
+      cmpt ax-mp cdm cmap cxp crab caddc cif csb 0ex tmstepval wn wral noel dm0
+      eleq2i mtbir rgenw rabeq0 mpbir mpteq1 mpt0 3eqtri ) EFGZABHZIGJVCKGGLZEU
+      AZMZBNNOUBPUCZUDZCAHZIGJVIKGZGLEGCHZIGZIGDODHVKKGUEPZJQVLKGVMVJGUFSLUGZSZ
+      AEVNSZEERMVBVOQUHEBDRCAUITVHEQZVOVPQVQVFUJZBVGUKVRBVGVFVDEMVDULVEEVDUMUNU
+      OUPVFBVGUQURAVHEVNUSTAVNUTVA $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $( Value of ` TMFn ` of ~ df-tmfn at a machine:  the relation between
+       inputs and outputs of the machine.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmfnval $p |- ( D e. V -> ( TMFn ` D ) = { <. n , m >. | ( ( n e. NN0
+        /\ m e. NN0 ) /\ E. c e. ( { <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ n )
+        , 1 , 0 ) ) >. } u. ( ( t* ` ( TMStep ` D ) ) " { <. 0 , ( i e. ZZ |->
+        if ( i e. ( 0 ..^ n ) , 1 , 0 ) ) >. } ) ) ( -. c e. dom ( TMStep ` D )
+        /\ m = ( # ` ( `' ( 2nd ` c ) " { 1 } ) ) ) ) } ) $=
+      ( vd wcel cvv ctmfn cfv cv cn0 wa ctmstep cdm cima wceq cc0 crtcl wn c2nd
+      ccnv c1 csn chash cz cfzo cif cmpt cop cun wrex copab elex fveq2d imaeq1d
+      fveq2 uneq2d dmeqd eleq2d notbid anbi1d rexeqbidv anbi2d opabbidv df-tmfn
+      co cxp nn0ex xpex opabssxp ssexi fvmpt syl ) AEHAIHAJKDLZMHCLZMHNZFLZAOKZ
+      PZHZUAZVQVSUBKUCUDUEQUFKRZNZFSBUGBLSVPUHVHHUDSUIUJUKUEZVTTKZWFQZULZUMZNZD
+      CUNZRAEUOGAVRVSGLZOKZPZHZUAZWDNZFWFWNTKZWFQZULZUMZNZDCUNWLIJWMARZXCWKDCXD
+      XBWJVRXDWRWEFXAWIXDWTWHWFXDWSWGWFXDWNVTTWMAOURZUPUQUSXDWQWCWDXDWPWBXDWOWA
+      VSXDWNVTXEUTVAVBVCVDVEVFBCDFGVGWLMMVIMMVJVJVKWJDCMMVLVMVNVO $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $( The function computed by a Turing machine is a relation on the
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmfnss $p |- ( TMFn ` D ) C_ ( NN0 X. NN0 ) $=
+      ( vn vm vc vd vi cv cn0 wcel wa ctmstep cfv cdm c1 csn cima cc0 wss ctmfn
+      cvv wn c2nd ccnv chash wceq cz cfzo cif cmpt cop crtcl cun wrex copab cxp
+      co wral opabssxp rgenw df-tmfn fvmptss ax-mp ) BGZHICGZHIJDGZEGKLZMIUAVDV
+      EUBLUCNOPUDLUEJDQFUFFGQVCUGUPINQUHUIUJOZVFUKLVGPULUMZJBCUNZHHUOZRZETUQASL
+      VJRVKETVHBCHHURUSETVIVJASFCBDEUTVAVB $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n D $.
+    $d a c d e i m n N $.
+    $d a c d e i m n M $.
+    $d a c d e i m n V $.
+    $( The function computed by a Turing machine relates ` N ` to ` M ` if
+       and only if the machine started on ` N ` ones reaches a halting
+       configuration with ` M ` ones.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmfnbr $p |- ( D e. V -> ( N ( TMFn ` D ) M <-> ( ( N e. NN0 /\ M e.
+        NN0 ) /\ E. c e. ( { <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0
+        ) ) >. } u. ( ( t* ` ( TMStep ` D ) ) " { <. 0 , ( i e. ZZ |-> if ( i
+        e. ( 0 ..^ N ) , 1 , 0 ) ) >. } ) ) ( -. c e. dom ( TMStep ` D ) /\ M =
+        ( # ` ( `' ( 2nd ` c ) " { 1 } ) ) ) ) ) ) $=
+      ( vn vm wcel cfv cv cn0 wa c1 csn cima wceq cc0 cz cfzo ctmfn wbr ctmstep
+      cdm wn c2nd ccnv chash co cif cmpt cop crtcl cun wrex copab tmfnval breqd
+      simpl oveq2d eleq2d ifbid mpteq2dv opeq2d sneqd imaeq2d uneq12d rexeqbidv
+      simpr eqeq1d anbi2d eqid brab2a bitrdi ) AEIZDCAUAJZUBDCGKZLIHKZLIMFKZAUC
+      JZUDIUEZVRVSUFJUGNOPUHJZQZMZFRBSBKZRVQTUIZIZNRUJZUKZULZOZVTUMJZWKPZUNZUOZ
+      MGHUPZUBDLICLIMWACWBQZMZFRBSWERDTUIZIZNRUJZUKZULZOZWLXDPZUNZUOZMVOVPWPDCA
+      BHGEFUQURWOXGGHDCLLWPVQDQZVRCQZMZWDWRFWNXFXJWKXDWMXEXJWJXCXJWIXBRXJBSWHXA
+      XJWGWTNRXJWFWSWEXJVQDRTXHXIUSUTVAVBVCVDVEZXJWKXDWLXKVFVGXJWCWQWAXJVRCWBXH
+      XIVIVJVKVHWPVLVMVN $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n N $.
+    $( The initial tape of a Turing machine with ` N ` ones is a tape.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tminitcl $p |- ( i e. ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0 ) ) e. ( NN0
+        ^m ZZ ) $=
+      ( cz cv cc0 cfzo co wcel c1 cif cmpt cn0 cmap wf eqid 1nn0 0nn0 ifcli a1i
+      fmpti nn0ex zex elmap mpbir ) ACADZEBFGHZIEJZKZLCMGHCLUHNACLUGUHUHOUGLHUE
+      CHUFIELPQRSTLCUHUAUBUCUD $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n N $.
+    $( The initial tape for input ` N ` has ` N ` ones.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tminitones $p |- ( N e. NN0 -> ( # ` ( `' ( i e. ZZ |-> if ( i e. ( 0
+        ..^ N ) , 1 , 0 ) ) " { 1 } ) ) = N ) $=
+      ( cn0 wcel cz cv cc0 cfzo co c1 cif cmpt ccnv csn chash crab eqid wceq wa
+      cfv cima mptpreima wn wo 1ex elsn2 eqcom eqif 3bitri biantru ax-1ne0 neii
+      intnan biorfri bitri bitr4i rabbii cin dfin5 fzossz sseqin2 eqtr3i 3eqtri
+      wss mpbi fveq2i hashfzo0 eqtrid ) BCDAEAFGBHIZDZJGKZLZMJNZUAZOTVIOTBVNVIO
+      VNVKVMDZAEPVJAEPZVIAEVKVMVLVLQUBVOVJAEVOVJJJRZSZVJUCZJGRZSZUDZVJVOVKJRJVK
+      RWBVKJUEUFVKJUGVJJJGUHUIVJVRWBVQVJJQUJWAVRVTVSJGUKULUMUNUOUPUQEVIURZVPVIA
+      EVIUSVIEVDWCVIRGBUTVIEVAVEVBVCVFBVGVH $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $( The machine without transitions halts at once, so it computes the
+       identity function on the nonnegative integers.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmfn0 $p |- ( TMFn ` (/) ) = ( _I |` NN0 ) $=
+      ( vn vm vc vi c0 cfv cv cn0 wcel wceq wa cid cres c2nd ccnv chash cc0 cun
+      cima eqtri ctmfn copab ctmstep cdm wn c1 csn cz cfzo co cif cmpt cop wrex
+      crtcl cvv 0ex tmfnval wb tmstep0 fveq2i wrel crn wss ccom rel0 pm3.2i dm0
+      rn0 uneq12i un0 reseq2i res0 eqimssi co01 cotrrtrclfv imaeq1i 0ima uneq2i
+      ax-mp rexeqi opex eleq1 notbid fveq2 cnveqd imaeq1d fveq2d eqeq2d anbi12d
+      rexsn bitri noel dmeqi eleq2i mtbir biantrur bitr4i c0ex zex mptex cnveqi
+      op2nd tminitones eqtrid bitrid adantr anass pm5.32ri anbi2i anabs5 3bitri
+      pm5.32i opabbii opabresid eqtr4i ) EUAFZAGZHIZBGZXRJZKZABUBZLHMXQXSXTHIZK
+      ZCGZEUCFZUDZIZUEZXTYFNFZOZUFUGZSZPFZJZKZCQDUHDGQXRUIUJIUFQUKZULZUMZUGZYGU
+      OFZUUASZRZUNZKZABUBZYCEUPIZXQUUGJUQEDBAUPCURVTUUFYBABUUFYEYAKZYBYEUUEYAXS
+      UUEYAUSYDUUEXTYTNFZOZYMSZPFZJZXSYAUUEYTYHIZUEZUUNKZUUNUUEYQCUUAUNUUQYQCUU
+      DUUAUUDUUAERUUAUUCEUUAUUCEUUASEUUBEUUAUUBEUOFZEYGEUOUTVAUUHEVBZKZLEUDZEVC
+      ZRZMZEVDZEEVEZEVDZKZKUUREJUUTUVHUUHUUSUQVFVGUVEUVGUVDEUVDLEMEUVCELUVCEERE
+      UVAEUVBEVHVIVJEVKTVLLVMTVNUVFEEVOVNVGVGEUPVPVTTVQUUAVRTVSUUAVKTWAYQUUQCYT
+      QYSWBYFYTJZYJUUPYPUUNUVIYIUUOYFYTYHWCWDUVIYOUUMXTUVIYNUULPUVIYLUUKYMUVIYK
+      UUJYFYTNWEWFWGWHWIWJWKWLUUPUUNUUOYTEIYTWMYHEYTYHUVAEYGEUTWNVHTWOWPWQWRXSU
+      UMXRXTXSUUMYSOZYMSZPFXRUULUVKPUUKUVJYMUUJYSQYSWSDUHYRWTXAXCXBVQVADXRXDXEW
+      IXFXGXMUUIXSYDYAKZKXSYBKYBXSYDYAXHUVLYBXSYAYDXSXTXRHWCXIXJXSYAXKXLWLXNTAB
+      HXOXP $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $( The operation ` TMFn ` is a function on the universe.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmfnfn $p |- TMFn Fn _V $=
+      ( vd vn vm vc vi cvv cv cn0 wcel wa ctmstep cfv cdm wn c2nd c1 cima nn0ex
+      csn cc0 ccnv chash wceq cz cfzo co cif cmpt cop crtcl cun copab ctmfn cxp
+      wrex xpex opabssxp ssexi df-tmfn fnmpti ) AFBGZHICGZHIJDGZAGKLZMINVBVCOLU
+      APSQUBLUCJDTEUDEGTVAUEUFIPTUGUHUISZVDUJLVEQUKUOZJBCULZUMVGHHUNHHRRUPVFBCH
+      HUQURECBDAUSUT $.
+  $}
+
+  ${
+    $d a c d e i m n $.
+    $d a c d e i m n F $.
+    $( A function is Turing computable if and only if some Turing machine
+       computes it.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    eltmcomp $p |- ( F e. TMComp <-> E. d e. TM F = ( TMFn ` d ) ) $=
+      ( ctmcomp wcel ctmfn ctm cima cv cfv wceq df-tmcomp eleq2i cvv wfn wss wa
+      wrex wb tmfnfn ssv pm3.2i fvelimab ax-mp eqcom rexbii 3bitri ) ACDAEFGZDZ
+      BHEIZAJZBFQZAUIJZBFQCUGAKLEMNZFMOZPUHUKRUMUNSFTUABMFAEUBUCUJULBFUIAUDUEUF
+      $.
+  $}
+
+  ${
+    $( The identity function on the nonnegative integers is Turing
+       computable, see ~ tmfn0 .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmcompid $p |- ( _I |` NN0 ) e. TMComp $=
+      ( cid cn0 cres ctmfn ctm cima ctmcomp c0 cfv tmfn0 cvv wfn wss w3a tmfnfn
+      wcel ssv tm0 3pm3.2i fnfvima ax-mp eqeltrri df-tmcomp eleqtrri ) ABCZDEFZ
+      GHDIZUEUFJDKLZEKMZHEPZNUGUFPUHUIUJOEQRSKEDHTUAUBUCUD $.
+  $}
+
 
 $( Begin $[ set-guidesetc.mm $] $)
 $(

@@ -612548,6 +612548,1193 @@ $)
       XGR $.
   $}
 
+  ${
+    $d j u v w x y $.
+    $d j u v w x y ph $.
+    $d j u v w x y A $.
+    $d j u v w x y F $.
+    $d j u v w x y H $.
+    $d j u v w x y K $.
+    $d j u v w x y R $.
+    $d j u v w x y S $.
+    $d j u v w x y V $.
+    priterimlem1.v $e |- ( ph -> R e. V ) $.
+    priterimlem1.f $e |- ( ph -> Fun R ) $.
+    priterimlem1.s $e |- ( ph -> S : NN0 --> NN0 ) $.
+    priterimlem1.a $e |- ( ph -> A e. NN0 ) $.
+    priterimlem1.h $e |- ( ph -> A. x e. NN0 ( ( H ` x ) = 0 <-> -. ( F ` x )
+      e. dom R ) ) $.
+    priterimlem1.t $e |- ( ph -> A. x e. NN0 ( ( H ` x ) =/= 0 -> ( F ` x ) R (
+      F ` ( S ` x ) ) ) ) $.
+    $( Lemma for ~ priterimhalt :  if no iterate of ` S ` at ` A ` below ` K
+       ` has halted, the image under ` F ` of the ` K ` -th iterate is reached
+       from the image of ` A ` in the relation ` R ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    priterimlem1 $p |- ( ( ph /\ K e. NN0 ) -> ( A. j e. ( 0 ..^ K ) ( H `
+        ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` j
+        ) ) =/= 0 -> ( ( F ` A ) = ( F ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S
+        ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) \/ ( F ` A ) ( t* ` R ) ( F ` (
+        seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K )
+        ) ) ) ) $=
+      ( cfv cc0 vw vy cv cvv cmpo cn0 csn cxp cseq wne cfzo wral wceq crtcl wbr
+      co wo wi c1 caddc oveq2 raleqdv fveq2d eqeq2d breq2d orbi12d imbi12d wcel
+      fveq2 priterval0 syl eqcomd orcd wa simpr wb simpllr priterlemsplit mpbid
+      a1d simpld simplr mpd wrel simplll wfun funrel jca adantr simprd pritercl
+      wf syl3anc neeq1d breq12d pritervalsuc mpbird rtrclbr1 syl2anc rtrclstepr
+      rspcv breq1d ex jaod olcd nn0indd ) AHUCDCUDUDDUCGSUEUFEUGUHTUIZSJSTUJZHT
+      UAUCZUKUPZULZEISZXIXGSZISZUMZXLXNFUNSZUOZUQZURXHHTTUKUPZULZXLTXGSZISZUMZX
+      LYBXPUOZUQZURXHHTUBUCZUKUPZULZXLYFXGSZISZUMZXLYJXPUOZUQZURZXHHTYFUSUTUPZU
+      KUPZULZXLYOXGSZISZUMZXLYSXPUOZUQZURXHHTKUKUPZULZXLKXGSZISZUMZXLUUFXPUOZUQ
+      ZURUAUBKXITUMZXKXTXRYEUUJXHHXJXSXITTUKVAVBUUJXOYCXQYDUUJXNYBXLUUJXMYAIXIT
+      XGVIVCZVDUUJXNYBXLXPUUKVEVFVGXIYFUMZXKYHXRYMUULXHHXJYGXIYFTUKVAVBUULXOYKX
+      QYLUULXNYJXLUULXMYIIXIYFXGVIVCZVDUULXNYJXLXPUUMVEVFVGXIYOUMZXKYQXRUUBUUNX
+      HHXJYPXIYOTUKVAVBUUNXOYTXQUUAUUNXNYSXLUUNXMYRIXIYOXGVIVCZVDUUNXNYSXLXPUUO
+      VEVFVGXIKUMZXKUUDXRUUIUUPXHHXJUUCXIKTUKVAVBUUPXOUUGXQUUHUUPXNUUFXLUUPXMUU
+      EIXIKXGVIVCZVDUUPXNUUFXLXPUUQVEVFVGAYEXTAYCYDAYBXLAYAEIAEUFVHZYAEUMPCDEGU
+      FVJVKVCVLVMVTAYFUFVHZVNZYNVNZYQUUBUVAYQVNZUUAYTUVBYMUUAUVBYHYMUVBYHYIJSZT
+      UJZUVBYQYHUVDVNZUVAYQVOUVBUUSYQUVEVPAUUSYNYQVQZCDEGHJYFVRVKVSZWAUUTYNYQWB
+      WCUVBYKUUAYLUVBYKUUAUVBYKVNZFLVHZFWDZVNZXLYSFUOZUUAUVBUVKYKUVBUVIUVJUVBAU
+      VIAUUSYNYQWEZMVKUVBFWFZUVJUVBAUVNUVMNVKFWGVKWHZWIUVHUVLYJYSFUOZUVBUVPYKUV
+      BUVPYJYIGSZISZFUOZUVBUVDUVSUVBYHUVDUVGWJUVBBUCZJSZTUJZUVTISZUVTGSZISZFUOZ
+      URZBUFULZUVDUVSURZUVBAUWHUVMRVKUVBYIUFVHZUWHUWIURUVBUFUFGWLZUURUUSUWJUVBA
+      UWKUVMOVKUVBAUURUVMPVKUVFCDEGYFWKWMUWGUWIBYIUFUVTYIUMZUWBUVDUWFUVSUWLUWAU
+      VCTUVTYIJVIWNUWLUWCYJUWEUVRFUVTYIIVIUWLUWDUVQIUVTYIGVIVCWOVGXAVKWCWCUVBYS
+      UVRYJFUVBYRUVQIUVBUUSYRUVQUMUVFCDEGYFWPVKVCVEWQZWIUVHXLYJYSFUVBYKVOXBWQXL
+      YSFLWRWSXCUVBYLUUAUVBYLVNUVKYLUVPUUAUVBUVKYLUVOWIUVBYLVOUVBUVPYLUWMWIXLYJ
+      YSFLWTWMXCXDWCXEXCXF $.
+  $}
+
+  ${
+    $d j k l u v w x y z $.
+    $d j k l u v w x y z ph $.
+    $d j k l u v w x y z A $.
+    $d j k l u v w x y z B $.
+    $d j k l u v w x y z F $.
+    $d j k l u v w x y z H $.
+    $d j k l u v w x y z R $.
+    $d j k l u v w x y z S $.
+    $d j k l u v w x y z V $.
+    priterimlem2.v $e |- ( ph -> R e. V ) $.
+    priterimlem2.f $e |- ( ph -> Fun R ) $.
+    priterimlem2.s $e |- ( ph -> S : NN0 --> NN0 ) $.
+    priterimlem2.a $e |- ( ph -> A e. NN0 ) $.
+    priterimlem2.h $e |- ( ph -> A. x e. NN0 ( ( H ` x ) = 0 <-> -. ( F ` x )
+      e. dom R ) ) $.
+    priterimlem2.t $e |- ( ph -> A. x e. NN0 ( ( H ` x ) =/= 0 -> ( F ` x ) R (
+      F ` ( S ` x ) ) ) ) $.
+    $( Lemma for ~ priterimhalt :  every element that is the image of ` A `
+       under ` F ` or reached from it in the functional relation ` R ` is the
+       image of an iterate of ` S ` at ` A ` , and the earlier iterates have
+       not halted.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    priterimlem2 $p |- ( ph -> ( ( ( F ` A ) = B \/ ( F ` A ) ( t* ` R ) B
+        ) -> E. k e. NN0 ( B = ( F ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u
+        ) ) , ( NN0 X. { A } ) ) ` k ) ) /\ A. j e. ( 0 ..^ k ) ( H ` ( seq 0 (
+        ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0
+        ) ) ) $=
+      ( cn0 vw vz vy vl cfv wceq cv cvv cmpo csn cxp cc0 cseq cfzo co wral wrex
+      wne wa crtcl wbr wi wcel 0nn0 priterval0 syl fveq2d eqcomd c0 ral0 raleqi
+      fzo0 mpbir a1i jca fveq2 eqeq2d oveq2 raleqdv anbi12d rspcev eqeq1 anbi1d
+      sylancr rexbidv biimpcd simpr wfun wrel simpl relrtrclfv syl2anc brrelex2
+      funrel fvex adantr cbvrexvw caddc simplr peano2nn0 simp-4l simpllr simpld
+      c1 breq1d mpbid funbrfv sylc wn cdm releldm eleq1d wb wf pritercl syl3anc
+      eqeq1d notbid bibi12d rspcv mpd con2bid df-ne sylibr breq12d pritervalsuc
+      neeq1d imbi12d breq2d mpbird eqtr3d simprd ex rexlimdva biimtrid rtrclind
+      priterlemsplit jaod ) AEKUEZFUFZFJUGZDCUHUHDUGHUEUITEUJUKULUMZUEZKUEZUFZI
+      UGUUBUELUEULURZIULUUAUNUOZUPZUSZJTUQZYSFGUTUEZVAZAYSUUDUFZUUHUSZJTUQZYTUU
+      JVBAULTVCYSULUUBUEZKUEZUFZUUFIULULUNUOZUPZUSZUUOVDAUURUUTAUUQYSAUUPEKAETV
+      CZUUPEUFQCDEHTVEVFVGVHUUTAUUTUUFIVIUPUUFIVJUUFIUUSVIULVLVKVMVNVOUUNUVAJUL
+      TUUAULUFZUUMUURUUHUUTUVCUUDUUQYSUVCUUCUUPKUUAULUUBVPVGVQUVCUUFIUUGUUSUUAU
+      LULUNVRVSVTWAWDZYTUUOUUJYTUUNUUIJTYTUUMUUEUUHYSFUUDWBWCWEWFVFAUULUUJAUULU
+      SZUULUUJAUULWGZUAUGZUUDUFZUUHUSZJTUQUBUGZUUDUFZUUHUSZJTUQZUUOUCUGZUUDUFZU
+      UHUSZJTUQZUUJUVEUBGYSUAUCUHUHFUVEGWHZGWIZUVEAUVRAUULWJZOVFGWNZVFZYSUHVCUV
+      EEKWOVNUVEUUKWIZUULFUHVCUVEGMVCZUVSUWCUVEAUWDUVTNVFUWBGMWKWLUVFYSFUUKWMWL
+      UVGYSUFZUVIUUNJTUWEUVHUUMUUHUVGYSUUDWBWCWEUVGUVJUFZUVIUVLJTUWFUVHUVKUUHUV
+      GUVJUUDWBWCWEUVGUVNUFZUVIUVPJTUWGUVHUVOUUHUVGUVNUUDWBWCWEUVJFUFZUVLUUIJTU
+      WHUVKUUEUUHUVJFUUDWBWCWEAUUOUULUVDWPUVEUVNUVJGVAZUVQUVMVBUVQUVNUDUGZUUBUE
+      ZKUEZUFZUUFIULUWJUNUOZUPZUSZUDTUQUVEUWIUSZUVMUVPUWPJUDTUUAUWJUFZUVOUWMUUH
+      UWOUWRUUDUWLUVNUWRUUCUWKKUUAUWJUUBVPVGVQUWRUUFIUUGUWNUUAUWJULUNVRVSVTWQUW
+      QUWPUVMUDTUWQUWJTVCZUSZUWPUVMUWTUWPUSZUWJXDWRUOZTVCZUVJUXBUUBUEZKUEZUFZUU
+      FIULUXBUNUOZUPZUSZUVMUXAUWSUXCUWQUWSUWPWSZUWJWTVFUXAUXFUXHUXAUWLGUEZUVJUX
+      EUXAUVRUWLUVJGVAZUXKUVJUFUXAAUVRAUULUWIUWSUWPXAZOVFZUXAUWIUXLUVEUWIUWSUWP
+      XBZUXAUVNUWLUVJGUXAUWMUWOUWTUWPWGZXCZXEXFUWLUVJGXGXHUXAUVRUWLUXEGVAZUXKUX
+      EUFUXNUXAUXRUWLUWKHUEZKUEZGVAZUXAUWKLUEZULURZUYAUXAUYBULUFZXIZUYCUXAUWLGX
+      JZVCZUYEUXAUVNUYFVCZUYGUXAUVSUWIUYHUXAUVRUVSUXNUWAVFUXOUVNUVJGXKWLUXAUVNU
+      WLUYFUXQXLXFUXAUYDUYGUXABUGZLUEZULUFZUYIKUEZUYFVCZXIZXMZBTUPZUYDUYGXIZXMZ
+      UXAAUYPUXMRVFUXAUWKTVCZUYPUYRVBUXATTHXNZUVBUWSUYSUXAAUYTUXMPVFUXAAUVBUXMQ
+      VFUXJCDEHUWJXOXPZUYOUYRBUWKTUYIUWKUFZUYKUYDUYNUYQVUBUYJUYBULUYIUWKLVPZXQV
+      UBUYMUYGVUBUYLUWLUYFUYIUWKKVPZXLXRXSXTVFYAYBXFUYBULYCYDZUXAUYJULURZUYLUYI
+      HUEZKUEZGVAZVBZBTUPZUYCUYAVBZUXAAVUKUXMSVFUXAUYSVUKVULVBVUAVUJVULBUWKTVUB
+      VUFUYCVUIUYAVUBUYJUYBULVUCYGVUBUYLUWLVUHUXTGVUDVUBVUGUXSKUYIUWKHVPVGYEYHX
+      TVFYAYAUXAUXEUXTUWLGUXAUXDUXSKUXAUWSUXDUXSUFUXJCDEHUWJYFVFVGYIYJUWLUXEGXG
+      XHYKUXAUXHUWOUYCUSZUXAUWOUYCUXAUWMUWOUXPYLVUEVOUXAUWSUXHVUMXMUXJCDEHILUWJ
+      YQVFYJVOUVLUXIJUXBTUUAUXBUFZUVKUXFUUHUXHVUNUUDUXEUVJVUNUUCUXDKUUAUXBUUBVP
+      VGVQVUNUUFIUUGUXGUUAUXBULUNVRVSVTWAWLYMYNYOYMYPYAYMYR $.
+  $}
+
+  ${
+    $d j k u v x $.
+    $d j k u v x ph $.
+    $d j k u v x A $.
+    $d j k u v x B $.
+    $d j k u v x F $.
+    $d j k u v x H $.
+    $d j k u v x R $.
+    $d j k u v x S $.
+    $d j k u v x V $.
+    priterimhalt.v $e |- ( ph -> R e. V ) $.
+    priterimhalt.f $e |- ( ph -> Fun R ) $.
+    priterimhalt.s $e |- ( ph -> S : NN0 --> NN0 ) $.
+    priterimhalt.a $e |- ( ph -> A e. NN0 ) $.
+    priterimhalt.h $e |- ( ph -> A. x e. NN0 ( ( H ` x ) = 0 <-> -. ( F ` x )
+      e. dom R ) ) $.
+    priterimhalt.t $e |- ( ph -> A. x e. NN0 ( ( H ` x ) =/= 0 -> ( F ` x ) R (
+      F ` ( S ` x ) ) ) ) $.
+    $( Simulation of a functional relation ` R ` by iteration:  if ` F `
+       maps every ` x ` with ` ( H `` x ) =/= 0 ` to an element related by ` R
+       ` to the image of ` ( S `` x ) ` , and ` ( H `` x ) = 0 ` exactly when
+       the image of ` x ` is not in the domain of ` R ` , then the halted
+       elements reached from ` ( F `` A ) ` are the images of the iterates of `
+       S ` at ` A ` at the first halting time.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    priterimhalt $p |- ( ph -> ( ( ( ( F ` A ) = B \/ ( F ` A ) ( t* ` R )
+        B ) /\ -. B e. dom R ) <-> E. k e. NN0 ( B = ( F ` ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` k ) ) /\ ( H ` ( seq 0
+        ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` k ) ) = 0
+        /\ A. j e. ( 0 ..^ k ) ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u
+        ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 ) ) ) $=
+      ( cn0 cfv wceq crtcl wbr wo cdm wcel wn wa cvv cmpo csn cxp cc0 cseq cfzo
+      cv wne co wral w3a wrex priterimlem2 imp adantrr wi simpld simpllr eleq1d
+      simpr notbid mpbid wb simplll syl wf simplr pritercl syl3anc fveq2 eqeq1d
+      bibi12d rspcv mpd mpbird simprd 3jca reximdva adantrl simpr3 priterimlem1
+      ex adantr simpr1 eqcomd eqeq2d breq2d orbi12d simpr2 simpll jca rexlimdva
+      impbid ) AEKUAZFUBZXDFGUCUAZUDZUEZFGUFZUGZUHZUIZFJUQZDCUJUJDUQHUAUKTEULUM
+      UNUOZUAZKUAZUBZXOLUAZUNUBZIUQXNUALUAUNURIUNXMUPUSUTZVAZJTVBZAXLYBAXLUIXQX
+      TUIZJTVBZYBAXHYDXKAXHYDABCDEFGHIJKLMNOPQRSVCVDVEAXKYDYBVFXHAXKUIZYCYAJTYE
+      XMTUGZUIZYCYAYGYCUIZXQXSXTYHXQXTYGYCVJZVGZYHXSXPXIUGZUHZYHXKYLAXKYFYCVHYH
+      XJYKYHFXPXIYJVIVKVLYHBUQZLUAZUNUBZYMKUAZXIUGZUHZVMZBTUTZXSYLVMZYHAYTAXKYF
+      YCVNZRVOYHXOTUGZYTUUAVFZYHTTHVPZETUGZYFUUCYHAUUEUUBPVOYHAUUFUUBQVOYEYFYCV
+      QCDEHXMVRZVSYSUUABXOTYMXOUBZYOXSYRYLUUHYNXRUNYMXOLVTWAUUHYQYKUUHYPXPXIYMX
+      OKVTVIVKWBWCZVOWDWEYHXQXTYIWFWGWLWHWIWDWLAYAXLJTAYFUIZYAXLUUJYAUIZXHXKUUK
+      XDXPUBZXDXPXFUDZUEZXHUUKXTUUNUUJXQXSXTWJUUJXTUUNVFYAABCDEGHIKLXMMNOPQRSWK
+      WMWDUUKUULXEUUMXGUUKXPFXDUUKFXPUUJXQXSXTWNWOZWPUUKXPFXDXFUUOWQWRVLUUKYLXK
+      UUKXSYLUUJXQXSXTWSUUKYTUUAUUKAYTAYFYAWTZRVOUUKUUCUUDUUKUUEUUFYFUUCUUKAUUE
+      UUPPVOUUKAUUFUUPQVOAYFYAVQUUGVSUUIVOWDVLUUKYKXJUUKXPFXIUUOVIVKVLXAWLXBXC
+      $.
+  $}
+
+  ${
+    $d c j k u v x $.
+    $d c j k u v x ph $.
+    $d c j k u v x A $.
+    $d c j k u v x F $.
+    $d c j k u v x G $.
+    $d c j k u v x H $.
+    $d c j k u v x M $.
+    $d c j k u v x O $.
+    $d c j k u v x R $.
+    $d c j k u v x S $.
+    $d c j k u v x V $.
+    priterimrun.v $e |- ( ph -> R e. V ) $.
+    priterimrun.f $e |- ( ph -> Fun R ) $.
+    priterimrun.s $e |- ( ph -> S : NN0 --> NN0 ) $.
+    priterimrun.a $e |- ( ph -> A e. NN0 ) $.
+    priterimrun.h $e |- ( ph -> A. x e. NN0 ( ( H ` x ) = 0 <-> -. ( F ` x ) e.
+      dom R ) ) $.
+    priterimrun.t $e |- ( ph -> A. x e. NN0 ( ( H ` x ) =/= 0 -> ( F ` x ) R (
+      F ` ( S ` x ) ) ) ) $.
+    priterimrun.g $e |- ( ph -> A. x e. NN0 ( G ` ( F ` x ) ) = ( O ` x ) ) $.
+    $( Simulation of a functional relation ` R ` by iteration, with output:
+       under the hypotheses of ~ priterimhalt , if ` G ` maps the image of each
+       ` x ` to ` ( O `` x ) ` , then ` M ` is the value of ` G ` at a halted
+       element reached from ` ( F `` A ) ` exactly when ` M ` is the output of
+       the iterate of ` S ` at ` A ` at the first halting time.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    priterimrun $p |- ( ph -> ( E. c e. ( { ( F ` A ) } u. ( ( t* ` R ) " {
+        ( F ` A ) } ) ) ( -. c e. dom R /\ M = ( G ` c ) ) <-> E. k e. NN0 ( (
+        H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) )
+        ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) ( H ` ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 /\ M = ( O ` ( seq 0
+        ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` k ) ) ) )
+        ) $=
+      ( cv cdm wcel wn cfv wceq wa csn crtcl cima cun wrex cvv cmpo cn0 cxp cc0
+      cseq wne cfzo co wral w3a wex wbr wo df-rex wb vex elrtrclun mp2an anbi1i
+      fvex anass bitr4i exbii priterimhalt anbi1d exbidv bitrid rexcom4 r19.41v
+      bitri bitr2i 3anass fveq2 eqeq2d anbi2d ceqsexv rexbii bitrdi simpl wi wf
+      syl simpr pritercl syl3anc fveq2d eqeq12d rspcv mpd df-3an rexbidva bitrd
+      bitr4di ) APUDZFUEUFUGZMXJKUHZUIZUJZPEJUHZUKZFULUHZXPUMUNZUOZIUDZDCUPUPDU
+      DGUHUQUREUKUSUTVAZUHZLUHUTUIZHUDYAUHLUHUTVBHUTXTVCVDVEZUJZMYBJUHZKUHZUIZU
+      JZIURUOZYCYDMYBNUHZUIZVFZIURUOAXSXJYFUIZYCYDVFZIURUOZXMUJZPVGZYJXSXOXJUIX
+      OXJXQVHVIZXKUJZXMUJZPVGZAYRXSXJXRUFZXNUJZPVGUUBXNPXRVJUUDUUAPUUDYSXNUJUUA
+      UUCYSXNXOUPUFXJUPUFUUCYSVKEJVPPVLXOXJFUPUPVMVNVOYSXKXMVQVRVSWFAUUAYQPAYTY
+      PXMABCDEXJFGHIJLOQRSTUAUBVTWAWBWCYRYOXMUJZPVGZIURUOZYJUUGUUEIURUOZPVGYRUU
+      EIPURWDUUHYQPYOXMIURWEVSWGUUFYIIURUUFYNYEXMUJZUJZPVGYIUUEUUJPUUEYNYEUJZXM
+      UJUUJYOUUKXMYNYCYDWHVOYNYEXMVQWFVSUUIYIPYFYBJVPYNXMYHYEYNXLYGMXJYFKWIWJWK
+      WLWFWMWFWNAYIYMIURAXTURUFZUJZYIYEYLUJYMUUMYHYLYEUUMYGYKMUUMBUDZJUHZKUHZUU
+      NNUHZUIZBURVEZYGYKUIZUUMAUUSAUULWOZUCWRUUMYBURUFZUUSUUTWPUUMURURGWQZEURUF
+      ZUULUVBUUMAUVCUVASWRUUMAUVDUVATWRAUULWSCDEGXTWTXAUURUUTBYBURUUNYBUIZUUPYG
+      UUQYKUVEUUOYFKUUNYBJWIXBUUNYBNWIXCXDWRXEWJWKYCYDYLXFXIXGXH $.
+  $}
+
+  ${
+    $( Lemma for ~ tmfnpartrec :  the code of the new state, the written
+       symbol and the move of a transition is a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprvcl $p |- ( Z e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) -> ( ( 1st
+        ` ( 1st ` Z ) ) NCPair ( ( 2nd ` ( 1st ` Z ) ) NCPair ( if ( ( 2nd ` Z
+        ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` Z ) = 0 , 1 , 0 ) ) ) ) e. NN0 ) $=
+      ( cn0 cxp c1 cc0 wcel c1st cfv c2nd wceq cif cncpair xp1st syl 1nn0 ifcli
+      co 0nn0 ncpaircl syl2anc cneg ctp xp2nd mp2an a1i ) ABBCZDUAEDUBZCFZAGHZG
+      HZBFZUIIHZAIHZDJZDEKZUMEJZDEKZLQZLQZBFZUJUSLQBFUHUIUFFZUKAUFUGMZUIBBMNUHU
+      LBFZURBFZUTUHVAVCVBUIBBUCNVDUHUOBFUQBFVDUNDEBORPUPDEBORPUOUQSUDUEULURSTUJ
+      USST $.
+  $}
+
+  ${
+    $( Lemma for ~ tmfnpartrec :  the coding of the right side of a
+       transition maps into the nonnegative integers.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmprpmf $p |- ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1
+        NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair (
+        if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) )
+        ) ) ) ) : ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) --> NN0 $=
+      ( cn0 cxp c1 cneg cc0 ctp cv c1st cfv c2nd wceq cncpair co cmpt eqid wcel
+      cif tmprvcl 1nn0 ncpaircl mpan syl fmpti ) ABBCDEFDGCZBDAHZIJZIJUGKJUFKJZ
+      DLDFRUHFLDFRMNMNMNZMNZAUEUJOZUKPUFUEQUIBQZUJBQZUFSDBQULUMTDUIUAUBUCUD $.
+  $}
+
+  ${
+    $d y Z $.
+    $( Lemma for ~ tmfnpartrec :  value of the coding of the right side of a
+       transition.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprpmfv $p |- ( Z e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) -> ( ( y
+        e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` (
+        1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) =
+        1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) ` Z ) = ( 1
+        NCPair ( ( 1st ` ( 1st ` Z ) ) NCPair ( ( 2nd ` ( 1st ` Z ) ) NCPair (
+        if ( ( 2nd ` Z ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` Z ) = 0 , 1 , 0 ) )
+        ) ) ) ) $=
+      ( c1 cv c1st cfv c2nd wceq cc0 cif cncpair co cn0 cxp fveq2 fveq2d eqeq1d
+      cneg ifbid oveq12d ctp cmpt oveq2d eqid ovex fvmpt ) ABCADZEFZEFZUHGFZUGG
+      FZCHZCIJZUKIHZCIJZKLZKLZKLZKLZCBEFZEFZUTGFZBGFZCHZCIJZVCIHZCIJZKLZKLZKLZK
+      LMMNCRICUANZAVKUSUBZUGBHZURVJCKVMUIVAUQVIKVMUHUTEUGBEOZPVMUJVBUPVHKVMUHUT
+      GVNPVMUMVEUOVGKVMULVDCIVMUKVCCUGBGOZQSVMUNVFCIVMUKVCIVOQSTTTUCVLUDCVJKUEU
+      F $.
+  $}
+
+  ${
+    $d y D $.
+    $( Lemma for ~ tmfnpartrec :  the transition table of a Turing machine
+       coded on nonnegative integers is a finite function from nonnegative
+       integers to nonnegative integers.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprtab $p |- ( D e. TM -> ( ( Fun ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1
+        , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` (
+        1st ` y ) ) NCPair ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd `
+        y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o. `' NCPair ) ) /\ ( ( y e. ( ( NN0
+        X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` ( 1st ` y ) )
+        NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) = 1 , 1 , 0 )
+        NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o. `' NCPair ) )
+        e. Fin ) /\ ( dom ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> (
+        1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair
+        ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 )
+        ) ) ) ) ) o. ( D o. `' NCPair ) ) C_ NN0 /\ ran ( ( y e. ( ( NN0 X. NN0
+        ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair (
+        ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if
+        ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o. `' NCPair ) ) C_ NN0 )
+        ) ) $=
+      ( wcel cn0 cxp c1 cc0 c1st cfv c2nd wceq cif cncpair co ccnv wfun cfn cdm
+      wss ax-mp ctm cneg ctp cv cmpt ccom wa crn wf tmprpmf ffun wf1o ncpaircnv
+      tmfun f1ofun sylancl sylancr cima ncpairf funcnvcnv cpm eltm simprbi dmfi
+      funco syl imafi dmcoss dmco sseqtri ssfi fundmfibi mpbird jca f1odm sstri
+      wb rncoss frn pm3.2i a1i ) BUACZADDEZFUBGFUCEZFAUDZHIZHIWFJIWEJIZFKFGLWGG
+      KFGLMNMNMNMNUEZBMOZUFZUFZPZWKQCZUGWKRZDSZWKUHZDSZUGZWBWLWMWBWHPZWJPZWLWDD
+      WHUIZWSAUJZWDDWHUKTWBBPWIPZWTBUNDWCWIULZXCUMDWCWIUOTBWIVEUPWHWJVEUQZWBWMW
+      NQCZWBWIOZBRZURZQCZWNXISXFWBXGPZXHQCZXJMPZXKWCDMUIXMUSWCDMUKTMUTTWBBQCZXL
+      WBBWDWCVANCXNBVBVCBVDVFXGXHVGUQWNWJRZXIWHWJVHZBWIVIVJXIWNVKUPWBWLWMXFVQXE
+      WKVLVFVMVNWRWBWOWQWNXODXPXOWIRZDBWIVHXDXQDKUMDWCWIVOTVJVPWPWHUHZDWHWJVRXA
+      XRDSXBWDDWHVSTVPVTWAVN $.
+  $}
+
+  ${
+    $d q Q $.
+    $d q Y $.
+    $d q D $.
+    $d y Q $.
+    $d y Y $.
+    $d y D $.
+    $d q y $.
+    $( Lemma for ~ tmfnpartrec :  the lookup function ` L ` of the coded
+       transition table at the code of a state ` Q ` and a symbol ` Y ` is the
+       code of the transition, or ` 0 ` when there is none.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmprlk $p |- ( ( D e. TM /\ Q e. NN0 /\ Y e. NN0 ) -> ( ( q e. NN0 |->
+        if ( q e. dom ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1
+        NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair (
+        if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) )
+        ) ) ) ) o. ( D o. `' NCPair ) ) , ( ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1
+        , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` (
+        1st ` y ) ) NCPair ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd `
+        y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o. `' NCPair ) ) ` q ) , 0 ) ) ` ( Q
+        NCPair Y ) ) = if ( <. Q , Y >. e. dom D , ( 1 NCPair ( ( 1st ` ( 1st `
+        ( D ` <. Q , Y >. ) ) ) NCPair ( ( 2nd ` ( 1st ` ( D ` <. Q , Y >. ) )
+        ) NCPair ( if ( ( 2nd ` ( D ` <. Q , Y >. ) ) = 1 , 1 , 0 ) NCPair if (
+        ( 2nd ` ( D ` <. Q , Y >. ) ) = 0 , 1 , 0 ) ) ) ) ) , 0 ) ) $=
+      ( wcel cn0 cncpair co c1 cc0 c1st cfv c2nd wceq cif cdm syl ax-mp eqtrd
+      ctm w3a cxp cneg ctp cmpt ccnv ccom ncpaircl 3adant1 eleq1 fveq2 ifbieq1d
+      cv cop eqid fvex c0ex ifex fvmpt crn wss rncoss tmf frn tmprpmf sseqtrrdi
+      wf fdm sstrid dmcosseq 3ad2ant1 eleq2d wfun wb ncpaircnv f1ofun eleqtrrdi
+      wf1o f1odm dmfco sylancr fveq2i ncpairf1o opelxpi f1ocnvfv1 eqtrid eleq1d
+      df-ov bitrd ifbid wa simpl1 tmfun funco sylancl simpr adantr fvco syl2anc
+      mpbird fveq2d ffvelcdm tmprpmfv ifeq1da ) BUAFZCGFZDGFZUBZCDHIZEGEUNZAGGU
+      CZJUDKJUEUCZJAUNZLMZLMXONMXNNMZJOJKPXPKOJKPHIHIHIHIUFZBHUGZUHZUHZQZFZXKXT
+      MZKPZUFZMZCDUOZBQZFZXJXTMZKPZYIJYGBMZLMZLMYMNMYLNMZJOJKPYNKOJKPHIHIHIHIZK
+      PXIYFXJYAFZYJKPZYKXIXJGFZYFYQOXGXHYRXFCDUIUJZEXJYDYQGYEXKXJOYBYPYCYJKXKXJ
+      YAUKXKXJXTULUMYEUPYPYJKXJXTUQURUSUTRXIYPYIYJKXIYPXJXSQZFZYIXIYAYTXJXFXGYA
+      YTOZXHXFXSVAZXQQZVBUUBXFUUCBVAZUUDBXRVCXFUUEXMUUDXFYHXMBVHZUUEXMVBBVDZYHX
+      MBVERXMGXQVHUUDXMOAVFXMGXQVISVGVJXQXSVKRVLVMXIUUAXJXRMZYHFZYIXIXRVNZXJXRQ
+      ZFZUUAUUIVOGXLXRVSZUUJVPGXLXRVQSZXIXJGUUKYSUUMUUKGOVPGXLXRVTSVRZXJBXRWAWB
+      XIUUHYGYHXIUUHYGHMZXRMZYGXJUUPXRCDHWIWCXIXLGHVSYGXLFZUUQYGOWDXGXHUURXFCDG
+      GWEUJXLGYGHWFWBWGZWHWJZWJWKTXIYIYJYOKXIYIWLZYJYLXQMZYOUVAYJXJXSMZXQMZUVBU
+      VAXSVNZUUAYJUVDOUVAXFUVEXFXGXHYIWMZXFBVNUUJUVEBWNUUNBXRWOWPRUVAUUAYIXIYIW
+      QZXIUUAYIVOYIUUTWRXAXJXQXSWSWTUVAUVCYLXQUVAUVCUUHBMZYLUVAUUJUULUVCUVHOUUN
+      XIUULYIUUOWRXJBXRWSWBUVAUUHYGBXIUUHYGOYIUUSWRXBTXBTUVAYLXMFZUVBYOOUVAUUFY
+      IUVIUVAXFUUFUVFUUGRUVGYHXMYGBXCWTAYLXDRTXET $.
+  $}
+
+  ${
+    $d q D $.
+    $d y D $.
+    $d q y $.
+    $( Lemma for ~ tmfnpartrec :  the lookup function ` L ` of the coded
+       transition table of a Turing machine is primitive recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprlkpr $p |- ( D e. TM -> ( q e. NN0 |-> if ( q e. dom ( ( y e. ( (
+        NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` ( 1st ` y )
+        ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) = 1 , 1 , 0
+        ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o. `' NCPair )
+        ) , ( ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair (
+        ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( (
+        2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) )
+        o. ( D o. `' NCPair ) ) ` q ) , 0 ) ) e. PrimRec ) $=
+      ( wcel cn0 cxp c1 cc0 cv c1st cfv c2nd wceq cif cncpair co cmpt ccom wss
+      wa ctm cneg ctp ccnv wfun cfn cdm crn cprimrec tmprtab simpld simprd 0nn0
+      a1i primrecfinfn syl3anc ) BUADZAEEFGUBHGUCFGAIZJKZJKUSLKURLKZGMGHNUTHMGH
+      NOPOPOPOPQBOUDRRZUEVAUFDTZVAUGZESVAUHESTZHEDZCECIZVCDVFVAKHNQUIDUQVBVDABU
+      JZUKUQVBVDVGULVEUQUMUNVACHUOUP $.
+  $}
+
+  ${
+    $d p L $.
+    $( Lemma for ~ tmfnpartrec :  the halting test on coded configurations
+       is primitive recursive when the lookup function ` L ` is.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmprhpr $p |- ( L e. PrimRec -> ( p e. NN0 |-> ( NC1st ` ( L ` ( (
+        NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) e.
+        PrimRec ) $=
+      ( cprimrec wcel cn0 cv cnc1st cfv cnc2nd cncpair co cmpt primrecmptid a1i
+      primrecmpt1st syl primrecmpt2nd primrecmptpair syl2anc id primrecmptco )
+      ACDZBEBFZGHZUCIHZIHZGHZJKZAHZLCDZBEUIGHLCDUBBEUHLCDZUBUJUBBEUDLCDZBEUGLCD
+      ZUKUBBEUCLCDZULUNUBBMNZBUCOPUBBEUFLCDZUMUBBEUELCDZUPUBUNUQUOBUCQPBUEQPBUF
+      OPBUDUGRSUBTBUHAUASBUIOP $.
+  $}
+
+  ${
+    $d p L $.
+    $( Lemma for ~ tmfnpartrec :  the step function on coded configurations
+       is primitive recursive when the lookup function ` L ` is.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmprspr $p |- ( L e. PrimRec -> ( p e. NN0 |-> ( ( NC1st ` ( NC2nd ` (
+        L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) )
+        ) NCPair if ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st `
+        p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( (
+        ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` p ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) , if ( ( NC2nd ` ( NC2nd
+        ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` p ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st `
+        ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` p ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair (
+        ( NC1st ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) )
+        ) e. PrimRec ) $=
+      ( cprimrec wcel cn0 cnc1st cfv cnc2nd cncpair cmpt wceq primrecmpt1st syl
+      co c1 primrecmpt2nd primrecmptpair syl2anc wa jca cv cif primrecmptid a1i
+      id primrecmptco 1nn0 primrecmptconst ax-mp primrecmptifeq ) ACDZBEBUAZFGZ
+      ULHGZHGZFGZINZAGZHGZFGZJCDZBEUSHGZHGZFGZOKVBFGZUNFGZINZUOHGZINZVCHGZOKVFV
+      EVHINZINZVFHGZVFFGZVKINZINZUBZUBZJCDZBEUTVRINJCDUKBEUSJCDZVAUKBEURJCDZVTU
+      KBEUQJCDZUKWAUKBEUMJCDZBEUPJCDZWBUKBEULJCDZWCWEUKBUCUDZBULLMUKBEUOJCDZWDU
+      KBEUNJCDZWGUKWEWHWFBULPMZBUNPMZBUOLMBUMUPQRUKUEBUQAUFRBURPMZBUSLMUKBEVDJC
+      DZBEOJCDZSBEVIJCDZBEVQJCDZSVSUKWLWMUKBEVCJCDZWLUKBEVBJCDZWPUKVTWQWKBUSPMZ
+      BVBPMZBVCLMWMUKOEDWMUGBOUHUIUDZTUKWNWOUKBEVGJCDZBEVHJCDZWNUKBEVEJCDZBEVFJ
+      CDZXAUKWQXCWRBVBLMZUKWHXDWIBUNLMZBVEVFQRUKWGXBWJBUOPMZBVGVHQRUKBEVJJCDZWM
+      SBEVLJCDZBEVPJCDZSWOUKXHWMUKWPXHWSBVCPMWTTUKXIXJUKXDBEVKJCDZXIXFUKXCXBXKX
+      EXGBVEVHQRZBVFVKQRUKBEVMJCDZBEVOJCDZXJUKXDXMXFBVFPMUKBEVNJCDZXKXNUKXDXOXF
+      BVFLMXLBVNVKQRBVMVOQRTBVJOVLVPUJRTBVDOVIVQUJRBUTVRQR $.
+  $}
+
+  ${
+    $d a b u v $.
+    $( Lemma for ~ tmfnpartrec :  the sequence of blocks of ones of ~
+       nconessuc with other bound variables.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprones $p |- seq 0 ( ( a e. _V , b e. _V |-> ( 1 NCPair a ) ) , ( NN0
+        X. { 0 } ) ) = seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0
+        X. { 0 } ) ) $=
+      ( cvv c1 cv cncpair co cmpo wceq cn0 cc0 csn cxp cseq oveq2 eqidd cbvmpov
+      seqeq2 ax-mp ) CDEEFCGZHIZJZBAEEFBGZHIZJZKUDLMNOZMPUGUHMPKCDBAEEUCUFUFUBU
+      EFHQDGAGKUFRSUDUGUHMTUA $.
+  $}
+
+  ${
+    $d k p $.
+    $d a b k p $.
+    $d u v k p $.
+    $d a b u v $.
+    $( Lemma for ~ tmfnpartrec :  the input coding, which maps ` n ` to the
+       code of the initial configuration with ` n ` ones on the tape, is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmpripr $p |- ( p e. NN0 |-> ( 0 NCPair ( 0 NCPair ( seq 0 ( ( a e. _V
+        , b e. _V |-> ( 1 NCPair a ) ) , ( NN0 X. { 0 } ) ) ` p ) ) ) ) e.
+        PrimRec $=
+      ( vk vu vv cn0 cc0 cmpt cprimrec wcel cv cvv c1 cncpair co primrecmptpair
+      cmpo cseq cfv csn cxp primrecmptconst ax-mp tmprones fveq1i mpteq2i fveq2
+      0nn0 cbvmptv eqtr4i primrecncones eqeltri mp2an ) AGHIJKZAGHALZBCMMNBLOPR
+      GHUAUBZHSZTZOPZIJKZAGHUTOPIJKHGKUOUIAHUCUDZUOAGUSIZJKVAVBVCDGDLZEFMMNELOP
+      RUQHSZTZIZJVCAGUPVETZIVGAGUSVHUPURVEFEBCUEUFUGDAGVFVHVDUPVEUHUJUKFEDULUMA
+      HUSQUNAHUTQUN $.
+  $}
+
+  ${
+    $d i n p $.
+    $( Lemma for ~ tmfnpartrec :  the output decoding, which counts the ones
+       on both halves of a coded tape, is primitive recursive.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmpropr $p |- ( p e. NN0 |-> ( ( # ` { i e. NN0 | ( ( NC1st ` ( NC2nd `
+        p ) ) NCNth i ) = 1 } ) + ( # ` { i e. NN0 | ( ( NC2nd ` ( NC2nd ` p )
+        ) NCNth i ) = 1 } ) ) ) e. PrimRec $=
+      ( vn cn0 cv cnc2nd cfv cncnth co c1 wceq crab cmpt cprimrec primrecmpt2nd
+      chash wcel ax-mp oveq1 mp2an caddc primrecncnt primrecmptid primrecmpt1st
+      cnc1st eqeq1d rabbidv fveq2d adantl primrecmptsb1 primrecmptadd ) BDBEZFG
+      ZUEGZAEZHIZJKZADLZPGZMNQZBDUMFGZUOHIZJKZADLZPGZMNQZBDUSVEUAIMNQCDCEZUOHIZ
+      JKZADLZPGZMNQZBDUNMNQZUTACUBZBDUMMNQZVMBDULMNQVOBUCBULORZBUMUDRBUNUSCVKVG
+      UNKZVKUSKUNDQVQVJURPVQVIUQADVQVHUPJVGUNUOHSUFUGUHUIUJTVLBDVAMNQZVFVNVOVRV
+      PBUMORBVAVECVKVGVAKZVKVEKVADQVSVJVDPVSVIVCADVSVHVBJVGVAUOHSUFUGUHUIUJTBUS
+      VEUKT $.
+  $}
+
+  ${
+    $d p X $.
+    $( Lemma for ~ tmfnpartrec :  a nonnegative integer ` X ` codes the
+       configuration with state ` ( NC1st `` X ) ` and the tape decoded from `
+       ( NC2nd `` X ) ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprdecfv $p |- ( ( F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` (
+        NC2nd ` p ) ) >. ) /\ X e. NN0 ) -> ( F ` X ) = <. ( NC1st ` X ) , (
+        TMDec ` ( NC2nd ` X ) ) >. ) $=
+      ( cn0 cv cnc1st cfv cnc2nd ctmdec cop cmpt wceq wcel fveq1 fveq2d opeq12d
+      fveq2 eqid opex fvmpt sylan9eq ) ACDCEZFGZUBHGZIGZJZKZLBDMBAGBUGGBFGZBHGZ
+      IGZJZBAUGNCBUFUKDUGUBBLZUCUHUEUJUBBFQULUDUIIUBBHQOPUGRUHUJSTUA $.
+  $}
+
+  ${
+    $( Lemma for ~ tmfnpartrec :  decoding the new state, the written symbol
+       and the two move flags from the code of a transition.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmprvdec $p |- ( Z e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) -> ( ( (
+        NC1st ` ( ( 1st ` ( 1st ` Z ) ) NCPair ( ( 2nd ` ( 1st ` Z ) ) NCPair (
+        if ( ( 2nd ` Z ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` Z ) = 0 , 1 , 0 ) )
+        ) ) ) = ( 1st ` ( 1st ` Z ) ) /\ ( NC1st ` ( NC2nd ` ( ( 1st ` ( 1st `
+        Z ) ) NCPair ( ( 2nd ` ( 1st ` Z ) ) NCPair ( if ( ( 2nd ` Z ) = 1 , 1
+        , 0 ) NCPair if ( ( 2nd ` Z ) = 0 , 1 , 0 ) ) ) ) ) ) = ( 2nd ` ( 1st `
+        Z ) ) ) /\ ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( ( 1st ` ( 1st ` Z ) )
+        NCPair ( ( 2nd ` ( 1st ` Z ) ) NCPair ( if ( ( 2nd ` Z ) = 1 , 1 , 0 )
+        NCPair if ( ( 2nd ` Z ) = 0 , 1 , 0 ) ) ) ) ) ) ) = if ( ( 2nd ` Z ) =
+        1 , 1 , 0 ) /\ ( NC2nd ` ( NC2nd ` ( NC2nd ` ( ( 1st ` ( 1st ` Z ) )
+        NCPair ( ( 2nd ` ( 1st ` Z ) ) NCPair ( if ( ( 2nd ` Z ) = 1 , 1 , 0 )
+        NCPair if ( ( 2nd ` Z ) = 0 , 1 , 0 ) ) ) ) ) ) ) = if ( ( 2nd ` Z ) =
+        0 , 1 , 0 ) ) ) ) $=
+      ( cn0 cxp c1 cc0 wcel c1st cfv c2nd wceq cncpair co cnc1st cnc2nd syl2anc
+      mp2an nc1stpair nc2ndpair fveq2d jca cneg ctp cif wa xp1st syl xp2nd 1nn0
+      0nn0 ifcli ncpaircl a1i eqtrd eqtrdi ) ABBCZDUAEDUBZCFZAGHZGHZURIHZAIHZDJ
+      ZDEUCZVAEJZDEUCZKLZKLZKLZMHUSJZVHNHZMHZUTJZUDVJNHZMHZVCJZVMNHZVEJZUDUQVIV
+      LUQUSBFZVGBFZVIUQURUOFZVRAUOUPUEZURBBUEUFZUQUTBFZVFBFZVSUQVTWCWAURBBUGUFZ
+      WDUQVCBFZVEBFZWDVBDEBUHUIUJZVDDEBUHUIUJZVCVEUKPULZUTVFUKOZUSVGQOUQVKVGMHZ
+      UTUQVJVGMUQVRVSVJVGJWBWKUSVGROZSUQWCWDWLUTJWEWJUTVFQOUMTUQVOVQUQVNVFMHZVC
+      UQVMVFMUQVMVGNHZVFUQVJVGNWMSUQWCWDWOVFJWEWJUTVFROUMZSWFWGWNVCJWHWIVCVEQPU
+      NUQVPVFNHZVEUQVMVFNWPSWFWGWQVEJWHWIVCVERPUNTT $.
+  $}
+
+  ${
+    $( Lemma for ~ tmfnpartrec :  the right side of a transition is the
+       ordered triple of its components.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprzop $p |- ( Z e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) -> Z = <.
+        <. ( 1st ` ( 1st ` Z ) ) , ( 2nd ` ( 1st ` Z ) ) >. , ( 2nd ` Z ) >. )
+        $=
+      ( cn0 cxp c1 cneg cc0 ctp wcel c1st cfv c2nd cop 1st2nd2 xp1st syl opeq1d
+      wceq eqtrd ) ABBCZDEFDGZCHZAAIJZAKJZLUBIJUBKJLZUCLASTMUAUBUDUCUAUBSHUBUDQ
+      ASTNUBBBMOPR $.
+  $}
+
+  ${
+    $d q X $.
+    $d q D $.
+    $d y X $.
+    $d y D $.
+    $d q y $.
+    $d p X $.
+    $( Lemma for ~ tmfnpartrec :  the lookup at the state and the scanned
+       symbol of a coded configuration ` X ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprlkp $p |- ( ( ( D e. TM /\ ( L = ( q e. NN0 |-> if ( q e. dom ( ( y
+        e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` (
+        1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) =
+        1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o.
+        `' NCPair ) ) , ( ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> (
+        1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair
+        ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 )
+        ) ) ) ) ) o. ( D o. `' NCPair ) ) ` q ) , 0 ) ) /\ H = ( p e. NN0 |-> (
+        NC1st ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) /\ ( S = ( p e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( L ` ( (
+        NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) NCPair
+        if ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p )
+        NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` p ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) , if ( ( NC2nd ` ( NC2nd
+        ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` p ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st `
+        ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` p ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair (
+        ( NC1st ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) )
+        ) /\ F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` ( NC2nd ` p ) ) >.
+        ) ) ) /\ X e. NN0 ) -> ( L ` ( ( NC1st ` X ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` X ) ) ) ) ) = if ( <. ( NC1st ` X ) , ( NC1st ` ( NC2nd ` (
+        NC2nd ` X ) ) ) >. e. dom D , ( 1 NCPair ( ( 1st ` ( 1st ` ( D ` <. (
+        NC1st ` X ) , ( NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) >. ) ) ) NCPair ( (
+        2nd ` ( 1st ` ( D ` <. ( NC1st ` X ) , ( NC1st ` ( NC2nd ` ( NC2nd ` X
+        ) ) ) >. ) ) ) NCPair ( if ( ( 2nd ` ( D ` <. ( NC1st ` X ) , ( NC1st `
+        ( NC2nd ` ( NC2nd ` X ) ) ) >. ) ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` (
+        D ` <. ( NC1st ` X ) , ( NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) >. ) ) = 0
+        , 1 , 0 ) ) ) ) ) , 0 ) ) $=
+      ( wcel cn0 c1 cc0 cfv wceq cif cncpair co cnc1st cnc2nd ctm cxp cneg c1st
+      cv ctp c2nd cmpt ccnv cdm wa ctmdec cop w3a simpl simp2l syl fveq1d simp1
+      ccom simpr nc1stcl nc2ndcl tmprlk syl3anc eqtrd ) BUAJZFHKHUEZAKKUBLUCMLU
+      FUBLAUEZUDNZUDNVJUGNVIUGNZLOLMPVKMOLMPQRQRQRQRUHBQUIUTUTZUJJVHVLNMPUHZOZE
+      IKIUEZSNZVOTNZTNZSNQRFNZSNUHOZUKZCIKVSTNZSNWBTNZTNZSNLOWCSNZVQSNZQRVRTNZQ
+      RWDTNLOWFWEWGQRZQRWFTNWFSNWHQRQRPPQRUHODIKVPVQULNUMUHOUKZUNZGKJZUKZGSNZGT
+      NZTNZSNZQRZFNWQVMNZWMWPUMZBUJJLWSBNZUDNZUDNXAUGNWTUGNZLOLMPXBMOLMPQRQRQRQ
+      RMPZWLWQFVMWLWJVNWJWKUOZVGVNVTWIUPUQURWLVGWMKJZWPKJZWRXCOWLWJVGXDVGWAWIUS
+      UQWLWKXEWJWKVAZGVBUQWLWOKJZXFWLWNKJZXHWLWKXIXGGVCUQWNVCUQWOVBUQABWMWPHVDV
+      EVF $.
+  $}
+
+  ${
+    $d p X $.
+    $d p L $.
+    $( Lemma for ~ tmfnpartrec :  value of the halting test on coded
+       configurations.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprhfv $p |- ( ( H = ( p e. NN0 |-> ( NC1st ` ( L ` ( ( NC1st ` p )
+        NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) /\ X e. NN0 ) -> (
+        H ` X ) = ( NC1st ` ( L ` ( ( NC1st ` X ) NCPair ( NC1st ` ( NC2nd ` (
+        NC2nd ` X ) ) ) ) ) ) ) $=
+      ( cn0 cv cnc1st cfv cnc2nd cncpair co cmpt wceq wcel fveq1 fveq2d oveq12d
+      id eqid fvex fvmpt sylan9eq ) ADEDFZGHZUCIHZIHZGHZJKZBHZGHZLZMCENCAHCUKHC
+      GHZCIHZIHZGHZJKZBHZGHZCAUKODCUJUREUKUCCMZUIUQGUSUHUPBUSUDULUGUOJUSUCCGUSR
+      ZPUSUFUNGUSUEUMIUSUCCIUTPPPQPPUKSUQGTUAUB $.
+  $}
+
+  ${
+    $d p X $.
+    $d p L $.
+    $( Lemma for ~ tmfnpartrec :  value of the step function on coded
+       configurations.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprsfv $p |- ( ( S = ( p e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( L ` ( (
+        NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) NCPair
+        if ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p )
+        NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` p ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) , if ( ( NC2nd ` ( NC2nd
+        ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` p ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st `
+        ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` p ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair (
+        ( NC1st ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) )
+        ) /\ X e. NN0 ) -> ( S ` X ) = ( ( NC1st ` ( NC2nd ` ( L ` ( ( NC1st `
+        X ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) ) ) ) ) NCPair if ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` X ) NCPair (
+        NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) ) ) ) ) ) ) = 1 , ( ( ( NC1st ` (
+        NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` X ) NCPair ( NC1st ` ( NC2nd ` (
+        NC2nd ` X ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` X ) ) ) NCPair (
+        NC2nd ` ( NC2nd ` ( NC2nd ` X ) ) ) ) , if ( ( NC2nd ` ( NC2nd ` (
+        NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` X ) NCPair ( NC1st ` ( NC2nd ` (
+        NC2nd ` X ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` X ) ) NCPair (
+        ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` X ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` X ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd
+        ` X ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` X ) ) ) NCPair ( (
+        NC1st ` ( NC1st ` ( NC2nd ` X ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` X ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` X )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` X ) ) ) ) ) ) ) ) )
+        ) $=
+      ( cn0 cv cnc1st cfv cnc2nd cncpair co c1 wceq cmpt fveq2d oveq12d eqeq12d
+      cif wcel ifbieq12d fveq1 id eqidd eqid ovex fvmpt sylan9eq ) ADEDFZGHZUHI
+      HZIHZGHZJKZBHZIHZGHZUOIHZIHZGHZLMZUQGHZUJGHZJKZUKIHZJKZURIHZLMZVBVAVDJKZJ
+      KZVBIHZVBGHZVHJKZJKZRZRZJKZNZMCESCAHCVQHCGHZCIHZIHZGHZJKZBHZIHZGHZWDIHZIH
+      ZGHZLMZWFGHZVSGHZJKZVTIHZJKZWGIHZLMZWKWJWMJKZJKZWKIHZWKGHZWQJKZJKZRZRZJKZ
+      CAVQUADCVPXEEVQUHCMZUPWEVOXDJXFUOWDGXFUNWCIXFUMWBBXFUIVRULWAJXFUHCGXFUBZO
+      XFUKVTGXFUJVSIXFUHCIXGOZOZOPOOZOXFUTWIVEVNWNXCXFUSWHLLXFURWGGXFUQWFIXFUOW
+      DIXJOZOZOXFLUCZQXFVCWLVDWMJXFVAWJVBWKJXFUQWFGXKOZXFUJVSGXHOZPXFUKVTIXIOZP
+      XFVGWPVIVMWRXBXFVFWOLLXFURWGIXLOXMQXFVBWKVHWQJXOXFVAWJVDWMJXNXPPZPXFVJWSV
+      LXAJXFVBWKIXOOXFVKWTVHWQJXFVBWKGXOOXQPPTTPVQUDWEXDJUEUFUG $.
+  $}
+
+  ${
+    $d p X $.
+    $d p L $.
+    $d q X $.
+    $d q D $.
+    $d y X $.
+    $d y D $.
+    $d p q y $.
+    $( Lemma for ~ tmfnpartrec :  the halting test is ` 0 ` at a coded
+       configuration exactly when the machine has no transition for its state
+       and scanned symbol.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprhval $p |- ( ( ( D e. TM /\ ( L = ( q e. NN0 |-> if ( q e. dom ( (
+        y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` (
+        1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) =
+        1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o.
+        `' NCPair ) ) , ( ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> (
+        1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair
+        ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 )
+        ) ) ) ) ) o. ( D o. `' NCPair ) ) ` q ) , 0 ) ) /\ H = ( p e. NN0 |-> (
+        NC1st ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) /\ ( S = ( p e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( L ` ( (
+        NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) NCPair
+        if ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p )
+        NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` p ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) , if ( ( NC2nd ` ( NC2nd
+        ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` p ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st `
+        ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` p ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair (
+        ( NC1st ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) )
+        ) /\ F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` ( NC2nd ` p ) ) >.
+        ) ) ) /\ X e. NN0 ) -> ( ( H ` X ) = 0 <-> -. <. ( NC1st ` X ) , (
+        NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) >. e. dom D ) ) $=
+      ( wcel cn0 c1 cc0 cfv wceq cif cncpair co cnc1st cnc2nd ctm cxp cneg c1st
+      cv ctp c2nd cmpt ccnv ccom cdm wa ctmdec cop w3a simpl simp2r syl tmprhfv
+      wn simpr syl2anc tmprlkp fveq2d eqtrd eqtrdi wf simp1 tmf adantr ffvelcdm
+      fvif tmprvcl 1nn0 nc1stpair mpan ifeq1da nc1st0 a1i ifeq2d eqtr4di eqeq1d
+      ifnot prlemifz01 bitrdi ) BUAJZFHKHUEZAKKUBLUCMLUFUBZLAUEZUDNZUDNWJUGNWIU
+      GNZLOLMPWKMOLMPQRQRQRQRUHBQUIUJUJZUKJWGWLNMPUHOZEIKIUEZSNZWNTNZTNZSNQRFNZ
+      SNUHOZULZCIKWRTNZSNXATNZTNZSNLOXBSNZWPSNZQRWQTNZQRXCTNLOXEXDXFQRZQRXETNXE
+      SNXGQRQRPPQRUHODIKWOWPUMNUNUHOULZUOZGKJZULZGENZMOGSNZGTNTNSNZUNZBUKZJZUTZ
+      MLPZMOXRXKXLXSMXKXLXQLMPZXSXKXLXQLMSNZPZXTXKXLXQLXOBNZUDNZUDNYDUGNYCUGNZL
+      OLMPYEMOLMPQRQRQRZQRZSNZYAPZYBXKXLXQYGMPZSNZYIXKXLXMXNQRFNZSNZYKXKWSXJXLY
+      MOXKXIWSXIXJUPZWFWMWSXHUQURXIXJVAEFGIUSVBXKYLYJSABCDEFGHIVCVDVEXQYGMSVLVF
+      XKXQYHLYAXKXQULZYFKJZYHLOZYOYCWHJZYPYOXPWHBVGZXQYRXKYSXQXKWFYSXKXIWFYNWFW
+      TXHVHURBVIURVJXKXQVAXPWHXOBVKVBYCVMURLKJYPYQVNLYFVOVPURVQVEXKXQYAMLYAMOXK
+      VRVSVTVEXQMLWCWAWBXRWDWE $.
+  $}
+
+  ${
+    $d p X $.
+    $d p L $.
+    $d q X $.
+    $d q D $.
+    $d y X $.
+    $d y D $.
+    $d p q y $.
+    $( Lemma for ~ tmfnpartrec :  the halting test is ` 0 ` at a coded
+       configuration exactly when the decoded configuration has no successor
+       under the step relation of the machine.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprsim1 $p |- ( ( ( D e. TM /\ ( L = ( q e. NN0 |-> if ( q e. dom ( (
+        y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` (
+        1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) =
+        1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o.
+        `' NCPair ) ) , ( ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> (
+        1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair
+        ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 )
+        ) ) ) ) ) o. ( D o. `' NCPair ) ) ` q ) , 0 ) ) /\ H = ( p e. NN0 |-> (
+        NC1st ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) /\ ( S = ( p e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( L ` ( (
+        NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) NCPair
+        if ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p )
+        NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` p ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) , if ( ( NC2nd ` ( NC2nd
+        ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` p ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st `
+        ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` p ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair (
+        ( NC1st ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) )
+        ) /\ F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` ( NC2nd ` p ) ) >.
+        ) ) ) /\ X e. NN0 ) -> ( ( H ` X ) = 0 <-> -. ( F ` X ) e. dom ( TMStep
+        ` D ) ) ) $=
+      ( wcel cn0 c1 cc0 cfv wceq cif cncpair co cnc1st cnc2nd ctm cxp cneg c1st
+      cv ctp c2nd cmpt ccnv ccom cdm wa ctmdec cop w3a wn tmprhval simpl simp3r
+      ctmstep syl simpr tmprdecfv syl2anc eleq1d wb nc1stcl nc2ndcl tmdecstepdm
+      simp1 syl3anc bitrd notbid bitr4d ) BUAJZFHKHUEZAKKUBLUCMLUFUBLAUEZUDNZUD
+      NVRUGNVQUGNZLOLMPVSMOLMPQRQRQRQRUHBQUIUJUJZUKJVPVTNMPUHOEIKIUEZSNZWATNZTN
+      ZSNQRFNZSNUHOULZCIKWETNZSNWGTNZTNZSNLOWHSNZWCSNZQRWDTNZQRWITNLOWKWJWLQRZQ
+      RWKTNWKSNWMQRQRPPQRUHOZDIKWBWCUMNUNUHOZULZUOZGKJZULZGENMOGSNZGTNZTNSNUNBU
+      KJZUPGDNZBUTNUKZJZUPABCDEFGHIUQWSXEXBWSXEWTXAUMNUNZXDJZXBWSXCXFXDWSWOWRXC
+      XFOWSWQWOWQWRURZVOWFWNWOUSVAWQWRVBZDGIVCVDVEWSVOWTKJZXAKJZXGXBVFWSWQVOXHV
+      OWFWPVJVAWSWRXJXIGVGVAWSWRXKXIGVHVAXABWTVIVKVLVMVN $.
+  $}
+
+  ${
+    $d p X $.
+    $d p L $.
+    $d q X $.
+    $d q D $.
+    $d y X $.
+    $d y D $.
+    $d p q y $.
+    $( Lemma for ~ tmfnpartrec :  value of the step function at a coded
+       configuration with a transition, in the form of ~ tmdecstepfv .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprsval $p |- ( ( ( ( D e. TM /\ ( L = ( q e. NN0 |-> if ( q e. dom (
+        ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st `
+        ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y )
+        = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o.
+        `' NCPair ) ) , ( ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> (
+        1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair
+        ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 )
+        ) ) ) ) ) o. ( D o. `' NCPair ) ) ` q ) , 0 ) ) /\ H = ( p e. NN0 |-> (
+        NC1st ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) /\ ( S = ( p e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( L ` ( (
+        NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) NCPair
+        if ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p )
+        NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` p ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) , if ( ( NC2nd ` ( NC2nd
+        ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` p ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st `
+        ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` p ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair (
+        ( NC1st ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) )
+        ) /\ F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` ( NC2nd ` p ) ) >.
+        ) ) ) /\ X e. NN0 ) /\ <. ( NC1st ` X ) , ( NC1st ` ( NC2nd ` ( NC2nd `
+        X ) ) ) >. e. dom D ) -> ( S ` X ) = ( ( 1st ` ( 1st ` ( D ` <. ( NC1st
+        ` X ) , ( NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) >. ) ) ) NCPair if ( (
+        2nd ` ( D ` <. ( NC1st ` X ) , ( NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) >.
+        ) ) = 1 , ( ( ( 2nd ` ( 1st ` ( D ` <. ( NC1st ` X ) , ( NC1st ` (
+        NC2nd ` ( NC2nd ` X ) ) ) >. ) ) ) NCPair ( NC1st ` ( NC2nd ` X ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` X ) ) ) ) , if ( ( 2nd ` ( D ` <.
+        ( NC1st ` X ) , ( NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) >. ) ) = 0 , ( (
+        NC1st ` ( NC2nd ` X ) ) NCPair ( ( 2nd ` ( 1st ` ( D ` <. ( NC1st ` X )
+        , ( NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) >. ) ) ) NCPair ( NC2nd ` (
+        NC2nd ` ( NC2nd ` X ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` X ) ) )
+        NCPair ( ( NC1st ` ( NC1st ` ( NC2nd ` X ) ) ) NCPair ( ( 2nd ` ( 1st `
+        ( D ` <. ( NC1st ` X ) , ( NC1st ` ( NC2nd ` ( NC2nd ` X ) ) ) >. ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` X ) ) ) ) ) ) ) ) ) ) $=
+      ( cn0 c1 cc0 cfv wceq cif cncpair co cnc1st cnc2nd syl ctm wcel cneg c1st
+      cv cxp ctp c2nd cmpt ccnv ccom cdm wa ctmdec cop w3a simpl simp3l tmprsfv
+      simplr syl2anc tmprlkp simpr iftrue eqtrd fveq2d wf ffvelcdm tmprvcl 1nn0
+      simp1 tmf nc2ndpair tmprvdec simpld simprd eqeq1d oveq1d oveq2d ifbieq12d
+      mpan oveq12d if10eq1 wb ifbi ax-mp ifbieq2i oveq2i eqtrdi ) BUAUBZFHJHUEZ
+      AJJUFKUCLKUGUFZKAUEZUDMZUDMWNUHMWMUHMZKNKLOWOLNKLOPQPQPQPQUIBPUJUKUKZULUB
+      WKWPMLOUINEIJIUEZRMZWQSMZSMZRMPQFMZRMUINUMZCIJXASMZRMXCSMZSMZRMKNXDRMZWSR
+      MZPQWTSMZPQXESMKNXGXFXHPQZPQXGSMXGRMXIPQPQOOPQUINZDIJWRWSUNMUOUINZUMZUPZG
+      JUBZUMZGRMZGSMZSMZRMZUOZBULZUBZUMZGCMZXPXSPQFMZSMZRMZYFSMZSMZRMZKNZYHRMZX
+      QRMZPQZXRSMZPQZYISMZKNZYMYLYOPQZPQZYMSMZYMRMZYSPQZPQZOZOZPQZXTBMZUDMZUDMZ
+      UUHUHMZKNZUUIUHMZYMPQZYOPQZUUKLNZYMUUMYOPQZPQZUUAUUBUUQPQZPQZOZOZPQZYCXJX
+      NYDUUGNYCXMXJYCXOXMXOYBUQZXMXNUQTZWJXBXJXKURTXMXNYBUTCFGIUSVAYCUUGUUJUULK
+      LOZKNZUUOUUPKLOZKNZUURUUTOZOZPQUVCYCYGUUJUUFUVKPYCYGUUJUUMUVFUVHPQPQPQZRM
+      ZUUJYCYFUVLRYCYFKUVLPQZSMZUVLYCYEUVNSYCYEYBUVNLOZUVNYCXOYEUVPNUVDABCDEFGH
+      IVBTYCYBUVPUVNNXOYBVCZYBUVNLVDTVEVFYCUVLJUBZUVOUVLNZYCUUHWLUBZUVRYCYAWLBV
+      GZYBUVTYCWJUWAYCXMWJUVEWJXBXLVKTBVLTUVQYAWLXTBVHVAZUUHVITKJUBUVRUVSVJKUVL
+      VMWATVEZVFYCUVMUUJNZUVLSMZRMZUUMNZYCUWDUWGUMZUWESMZRMZUVFNZUWISMZUVHNZUMZ
+      YCUVTUWHUWNUMUWBUUHVNTZVOZVOVEYCYKUVGYPUUEUUOUVJYCYJUVFKYCYJUWJUVFYCYIUWI
+      RYCYHUWESYCYFUVLSUWCVFZVFZVFYCUWKUWMYCUWHUWNUWOVPZVOVEVQYCYNUUNYOPYCYLUUM
+      YMPYCYLUWFUUMYCYHUWERUWQVFYCUWDUWGUWPVPVEZVRVRYCYRUVIYTUUDUURUUTYCYQUVHKY
+      CYQUWLUVHYCYIUWISUWRVFYCUWKUWMUWSVPVEVQYCYSUUQYMPYCYLUUMYOPUWTVRZVSYCUUCU
+      USUUAPYCYSUUQUUBPUXAVSVSVTVTWBUVKUVBUUJPUVGUULUVJUVAUUOUULWCUVIUUPWDUVJUV
+      ANUUPWCUVIUUPUURUUTWEWFWGWHWIVE $.
+  $}
+
+  ${
+    $d p X $.
+    $d p L $.
+    $d p D $.
+    $d q X $.
+    $d q D $.
+    $d y X $.
+    $d y D $.
+    $d p q y $.
+    $( Lemma for ~ tmfnpartrec :  if the halting test is not ` 0 ` at a
+       coded configuration, the step relation of the machine takes the decoded
+       configuration to the decoded value of the step function.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmprsim2 $p |- ( ( ( D e. TM /\ ( L = ( q e. NN0 |-> if ( q e. dom ( (
+        y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` (
+        1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) =
+        1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o.
+        `' NCPair ) ) , ( ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> (
+        1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair
+        ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 )
+        ) ) ) ) ) o. ( D o. `' NCPair ) ) ` q ) , 0 ) ) /\ H = ( p e. NN0 |-> (
+        NC1st ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) /\ ( S = ( p e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( L ` ( (
+        NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) NCPair
+        if ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p )
+        NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` p ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) , if ( ( NC2nd ` ( NC2nd
+        ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` p ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st `
+        ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` p ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair (
+        ( NC1st ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) )
+        ) /\ F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` ( NC2nd ` p ) ) >.
+        ) ) ) /\ X e. NN0 ) -> ( ( H ` X ) =/= 0 -> ( F ` X ) ( TMStep ` D ) (
+        F ` ( S ` X ) ) ) ) $=
+      ( wcel cn0 c1 cc0 cfv wceq cncpair co cnc1st cnc2nd syl ctm cxp cneg c1st
+      cv ctp c2nd cif cmpt ccnv ccom cdm wa ctmdec cop w3a ctmstep simpl simp3r
+      wne wbr simplr tmprdecfv syl2anc wn simpr neneq wb tmprhval con2bid simp1
+      nc1stcl nc2ndcl tmdecstepdm syl3anc eqeltrd wfun tmstepfun funfvbrb ax-mp
+      mpbird sylib fveq2d 3jca wf tmf ffvelcdm tmprzop jca tmdecstepfv tmprsval
+      eqtrd xp1st xp2nd tmdecstepcl ncpaircl nc1stpair nc2ndpair opeq12d eqtr4d
+      breq2d mpbid ex ) BUAJZFHKHUEZAKKUBZLUCMLUFZUBZLAUEZUDNZUDNXJUGNXIUGNZLOL
+      MUHXKMOLMUHPQPQPQPQUIBPUJUKUKZULJXEXLNMUHUIOEIKIUEZRNZXMSNZSNZRNPQFNZRNUI
+      OUMZCIKXQSNZRNXSSNZSNZRNLOXTRNZXORNZPQXPSNZPQYASNLOYCYBYDPQZPQYCSNYCRNYEP
+      QPQUHUHPQUIOZDIKXNXOUNNUOUIOZUMZUPZGKJZUMZGENZMUTZGDNZGCNZDNZBUQNZVAZYKYM
+      UMZYNYNYQNZYQVAZYRYSYNYQULZJZUUAYSYNGRNZGSNZUNNUOZUUBYSYGYJYNUUFOYSYIYGYS
+      YKYIYKYMURZYIYJURTZXDXRYFYGUSTZYIYJYMVBZDGIVCVDZYSUUFUUBJZUUDUUESNZRNUOZB
+      ULZJZYSUUPYLMOZVEZYSYMUURYKYMVFYLMVGTYSUUQUUPYSYKUUQUUPVEVHUUGABCDEFGHIVI
+      TVJWAZYSXDUUDKJZUUEKJZUULUUPVHYSYIXDUUHXDXRYHVKTZYSYJUUTUUJGVLTZYSYJUVAUU
+      JGVMTZUUEBUUDVNVOWAVPYQVQUUCUUAVHBVRYNYQVSVTWBYSYTYPYNYQYSYTUUNBNZUDNZUDN
+      ZUVEUGNZLOUVFUGNZUUERNZPQUUMSNZPQUVHMOUVJUVIUVKPQZPQUVJSNUVJRNUVLPQPQUHUH
+      ZUNNZUOZYPYSYTUUFYQNZUVOYSYNUUFYQUUKWCYSXDUUTUVAUPUUPUVEUVGUVIUOUVHUOOZUM
+      UVPUVOOYSXDUUTUVAUVBUVCUVDWDYSUUPUVQUUSYSUVEXHJZUVQYSUUOXHBWEZUUPUVRYSXDU
+      VSUVBBWFTUUSUUOXHUUNBWGVDZUVEWHTWIUUEBUUDUVGUVIUVHWJVDWLYSYPUVGUVMPQZRNZU
+      WASNZUNNZUOZUVOYSYPUWADNZUWEYSYOUWADYSYKUUPUMYOUWAOYSYKUUPUUGUUSWIABCDEFG
+      HIWKTWCYSYGUWAKJZUWFUWEOUUIYSUVGKJZUVMKJZUWGYSUVFXFJZUWHYSUVRUWJUVTUVEXFX
+      GWMTZUVFKKWMTZYSUVAUVIKJZUWIUVDYSUWJUWMUWKUVFKKWNTUUEUVIUVHWOVDZUVGUVMWPV
+      DDUWAIVCVDWLYSUWBUVGUWDUVNYSUWHUWIUWBUVGOUWLUWNUVGUVMWQVDYSUWCUVMUNYSUWHU
+      WIUWCUVMOUWLUWNUVGUVMWRVDWCWSWLWTXAXBXC $.
+  $}
+
+  ${
+    $d p X $.
+    $d z X $.
+    $d i X $.
+    $d i p z $.
+    $( Lemma for ~ tmfnpartrec :  the number of ones on the tape of the
+       decoded configuration is the output decoding of the code.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmprout $p |- ( ( ( F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` (
+        NC2nd ` p ) ) >. ) /\ O = ( p e. NN0 |-> ( ( # ` { i e. NN0 | ( ( NC1st
+        ` ( NC2nd ` p ) ) NCNth i ) = 1 } ) + ( # ` { i e. NN0 | ( ( NC2nd ` (
+        NC2nd ` p ) ) NCNth i ) = 1 } ) ) ) /\ G = ( z e. _V |-> ( # ` ( `' (
+        2nd ` z ) " { 1 } ) ) ) ) /\ X e. NN0 ) -> ( G ` ( F ` X ) ) = ( O ` X
+        ) ) $=
+      ( cn0 cv cnc1st cfv cnc2nd wceq cncnth co c1 crab chash caddc fveq2d cmpt
+      ctmdec cop cvv c2nd ccnv csn cima w3a wcel simpl1 simpr tmprdecfv syl2anc
+      simpl3 fveq1d eqtrd opex fveq2 cnveqd imaeq1d eqid fvex fvmpt ax-mp op2nd
+      wa eqtrdi cnveqi imaeq1i fveq2i nc2ndcl syl tmdecout simpl2 oveq1d eqeq1d
+      rabbidv oveq12d ovex eqtr4d ) CGHGIZJKWBLKZUBKUCUAMZEGHWCJKZBIZNOZPMZBHQZ
+      RKZWCLKZWFNOZPMZBHQZRKZSOZUAZMZDAUDAIZUEKZUFZPUGZUHZRKZUAZMZUIZFHUJZVGZFC
+      KZDKZFLKZJKZWFNOZPMZBHQZRKZXLLKZWFNOZPMZBHQZRKZSOZFEKZXIXKXLUBKZUFZXBUHZR
+      KZYCXIXKFJKZYEUCZUEKZUFZXBUHZRKZYHXIXKYJXEKZYNXIXKYJDKYOXIXJYJDXIWDXHXJYJ
+      MWDWRXFXHUKXGXHULZCFGUMUNTXIYJDXEWDWRXFXHUOUPUQYJUDUJYOYNMYIYEURAYJXDYNUD
+      XEWSYJMZXCYMRYQXAYLXBYQWTYKWSYJUEUSUTVATXEVBYMRVCVDVEVHYMYGRYLYFXBYKYEYIY
+      EFJVCXLUBVCVFVIVJVKVHXIXLHUJZYHYCMXIXHYRYPFVLVMXLBVNVMUQXIYDFWQKZYCXIFEWQ
+      WDWRXFXHVOUPXIXHYSYCMYPGFWPYCHWQWBFMZWJXQWOYBSYTWIXPRYTWHXOBHYTWGXNPYTWEX
+      MWFNYTWCXLJWBFLUSZTVPVQVRTYTWNYARYTWMXTBHYTWLXSPYTWKXRWFNYTWCXLLUUATVPVQV
+      RTVSWQVBXQYBSVTVDVMUQWA $.
+  $}
+
+  ${
+    $d p N $.
+    $d i N $.
+    $d a b p $.
+    $d p u v $.
+    $d a b u v $.
+    $d i u v $.
+    $( Lemma for ~ tmfnpartrec :  the input coding of ` N ` decodes to the
+       initial configuration of ~ df-tmfn .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprinit $p |- ( ( ( F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` (
+        NC2nd ` p ) ) >. ) /\ I = ( p e. NN0 |-> ( 0 NCPair ( 0 NCPair ( seq 0
+        ( ( a e. _V , b e. _V |-> ( 1 NCPair a ) ) , ( NN0 X. { 0 } ) ) ` p ) )
+        ) ) ) /\ N e. NN0 ) -> ( F ` ( I ` N ) ) = <. 0 , ( i e. ZZ |-> if ( i
+        e. ( 0 ..^ N ) , 1 , 0 ) ) >. ) $=
+      ( vu vv cn0 cv cfv ctmdec wceq cc0 cvv cncpair co wcel syl cnc1st cmpt c1
+      cnc2nd cop cmpo csn cxp cseq wa cfzo cif simplr fveq1d simpr fveq2 oveq2d
+      cz eqid ovex fvmpt eqtrd tmprones fveq1i oveq2i eqtrdi fveq2d simpll 0nn0
+      nconescl ncpaircl tmprdecfv syl2anc nc1stpair nc2ndpair tmdecones opeq12d
+      mpan ) BEJEKZUALVSUDLMLUEUBNZCEJOOVSFGPPUCFKQRUFJOUGUHZOUIZLZQRZQRZUBZNZU
+      JZDJSZUJZDCLZBLZOODHIPPUCHKQRUFWAOUIZLZQRZQRZUALZWPUDLZMLZUEZOAURAKODUKRS
+      UCOULUBZUEWJWLWPBLZWTWJWKWPBWJWKOODWBLZQRZQRZWPWJWKDWFLZXEWJDCWFVTWGWIUMU
+      NWJWIXFXENWHWIUOZEDWEXEJWFVSDNZWDXDOQXHWCXCOQVSDWBUPUQUQWFUSOXDQUTVATVBXD
+      WOOQXCWNOQDWBWMIHFGVCVDVEVEVFVGWJVTWPJSZXBWTNVTWGWIVHWJWOJSZXIWJWNJSZXJWJ
+      WIXKXGIHDVJTOJSZXKXJVIOWNVKVRTZXLXJXIVIOWOVKVRTBWPEVLVMVBWJWQOWSXAWJXJWQO
+      NZXMXLXJXNVIOWOVNVRTWJWSWOMLZXAWJWRWOMWJXJWRWONZXMXLXJXPVIOWOVOVRTVGWJWIX
+      OXANXGIHADVPTVBVQVB $.
+  $}
+
+  ${
+    $d a b c i j k m n p q u v x y z $.
+    $d c j k m n u v x $.
+    $d c j k m n u v x L $.
+    $d c j k m n u v x H $.
+    $d c j k m n u v x S $.
+    $d c j k m n u v x F $.
+    $d c j k m n u v x I $.
+    $d c j k m n u v x O $.
+    $d c j k m n u v x G $.
+    $d c j k m n u v x D $.
+    $d a b i p q y z $.
+    $d a b i p q y z D $.
+    $d p L $.
+    $( Lemma for ~ tmfnpartrec :  the function computed by a Turing machine
+       is partial recursive, with the coding functions given by hypotheses.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmprmain $p |- ( ( ( D e. TM /\ ( L = ( q e. NN0 |-> if ( q e. dom ( (
+        y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> ( 1 NCPair ( ( 1st ` (
+        1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair ( if ( ( 2nd ` y ) =
+        1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 ) ) ) ) ) ) o. ( D o.
+        `' NCPair ) ) , ( ( ( y e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) |-> (
+        1 NCPair ( ( 1st ` ( 1st ` y ) ) NCPair ( ( 2nd ` ( 1st ` y ) ) NCPair
+        ( if ( ( 2nd ` y ) = 1 , 1 , 0 ) NCPair if ( ( 2nd ` y ) = 0 , 1 , 0 )
+        ) ) ) ) ) o. ( D o. `' NCPair ) ) ` q ) , 0 ) ) /\ H = ( p e. NN0 |-> (
+        NC1st ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) /\ ( S = ( p e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( L ` ( (
+        NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) NCPair
+        if ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p )
+        NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` (
+        NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC1st ` ( NC2nd ` p ) ) )
+        NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) , if ( ( NC2nd ` ( NC2nd
+        ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd `
+        ( NC2nd ` p ) ) ) ) ) ) ) ) ) = 1 , ( ( NC1st ` ( NC2nd ` p ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` ( NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st `
+        ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` p ) ) ) ) ) , ( ( NC2nd ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair (
+        ( NC1st ` ( NC1st ` ( NC2nd ` p ) ) ) NCPair ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` ( L ` ( ( NC1st ` p ) NCPair ( NC1st ` ( NC2nd ` ( NC2nd ` p )
+        ) ) ) ) ) ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` p ) ) ) ) ) ) ) ) )
+        ) /\ F = ( p e. NN0 |-> <. ( NC1st ` p ) , ( TMDec ` ( NC2nd ` p ) ) >.
+        ) ) ) /\ ( I = ( p e. NN0 |-> ( 0 NCPair ( 0 NCPair ( seq 0 ( ( a e. _V
+        , b e. _V |-> ( 1 NCPair a ) ) , ( NN0 X. { 0 } ) ) ` p ) ) ) ) /\ O =
+        ( p e. NN0 |-> ( ( # ` { i e. NN0 | ( ( NC1st ` ( NC2nd ` p ) ) NCNth i
+        ) = 1 } ) + ( # ` { i e. NN0 | ( ( NC2nd ` ( NC2nd ` p ) ) NCNth i ) =
+        1 } ) ) ) /\ G = ( z e. _V |-> ( # ` ( `' ( 2nd ` z ) " { 1 } ) ) ) ) )
+        -> ( TMFn ` D ) e. PartRec ) $=
+      ( wcel cn0 cfv wceq co vn vm vk vu vv vj vc vx ctm cv cxp c1 cneg cc0 ctp
+      c1st c2nd cif cncpair cmpt ccnv ccom cdm cnc1st cnc2nd ctmdec cop w3a cvv
+      cmpo csn cseq cncnth crab chash caddc cima ctmfn wne cfzo wral wrex copab
+      wa cpartrec ctmstep wn cz crtcl cun simpl simp1 syl tmfnval simpr3 fveq1d
+      fveq2 cnveqd imaeq1d fveq2d eqid fvmpt ax-mp eqtrdi eqeq2d anbi2d rexbidv
+      vex fvex simp3r simpr1 jca tmprinit syl2anc sneqd imaeq2d uneq12d rexeqdv
+      simprl a1i wfun tmstepfun cprimrec simp3l simp2l tmprlkpr eqeltrd tmprspr
+      wf primrecf tmpripr primrecfvcl wb tmprsim1 sylan ralrimiva wbr wi bitr3d
+      tmprsim2 simpr2 3jca tmprout priterimrun pm5.32da opabbidv simp2r tmprhpr
+      eqtrd tmpropr primrecrun ) CUIPZJLQLUJZAQQUKULUMUNULUOUKULAUJZUPRZUPRUUOU
+      QRUUNUQRZULSULUNURUUPUNSULUNURUSTUSTUSTUSTUTCUSVAVBVBZVCPUUMUUQRUNURUTZSZ
+      HMQMUJZVDRZUUTVERZVERZVDRUSTJRZVDRUTZSZWDZDMQUVDVERZVDRUVHVERZVERZVDRULSU
+      VIVDRZUVBVDRZUSTUVCVERZUSTUVJVERULSUVLUVKUVMUSTZUSTUVLVERUVLVDRUVNUSTUSTU
+      RURUSTUTZSZFMQUVAUVBVFRVGUTSZWDZVHZIMQUNUNUUTNOVIVIULNUJUSTVJQUNVKUKUNVLR
+      USTUSTUTZSZKMQUVLEUJZVMTULSEQVNVORUVCUWBVMTULSEQVNVORVPTUTZSZGBVIBUJZUQRZ
+      VAZULVKZVQZVORZUTZSZVHZWDZCVRRZUAUJZQPZUBUJZQPZWDZUCUJZUDUEVIVIUDUJDRVJQU
+      WPIRZVKUKUNVLZRZHRUNSUFUJUXCRHRUNVSUFUNUXAVTTWAUWRUXDKRSVHUCQWBZWDZUAUBWC
+      ZWEUWNUWOUWTUGUJZCWFRZVCZPWGZUWRUXHUQRZVAZUWHVQZVORZSZWDZUGUNEWHUWBUNUWPV
+      TTPULUNURUTVGZVKZUXIWIRZUXSVQZWJZWBZWDZUAUBWCZUXGUWNUULUWOUYESUWNUVSUULUV
+      SUWMWKZUULUVGUVRWLWMZCEUBUAUIUGWNWMUWNUYDUXFUAUBUWNUWTUYCUXEUWNUWTWDZUXKU
+      WRUXHGRZSZWDZUGUYBWBZUYCUXEUYHUYKUXQUGUYBUYHUYJUXPUXKUYHUYIUXOUWRUYHUYIUX
+      HUWKRZUXOUYHUXHGUWKUYHUWNUWLUWNUWTWKZUVSUWAUWDUWLWOWMZWPUXHVIPUYMUXOSUGXH
+      BUXHUWJUXOVIUWKUWEUXHSZUWIUXNVOUYPUWGUXMUWHUYPUWFUXLUWEUXHUQWQWRWSWTUWKXA
+      UXNVOXIXBXCXDXEXFXGUYHUYKUGUXBFRZVKZUXTUYRVQZWJZWBUYLUXEUYHUYKUGUYTUYBUYH
+      UYRUXSUYSUYAUYHUYQUXRUYHUVQUWAWDUWQUYQUXRSUYHUVQUWAUYHUWNUVQUYNUWNUVSUVQU
+      YFUULUVGUVPUVQXJWMWMZUYHUWNUWAUYNUVSUWAUWDUWLXKZWMXLUWNUWQUWSXSZEFIUWPMNO
+      XMXNXOZUYHUYRUXSUXTVUDXPXQXRUYHUHUEUDUXBUXIDUFUCFGHUWRKVIUGUXIVIPUYHCWFXI
+      XTUXIYAUYHCYBXTUYHDYCPZQQDYIUYHUWNVUEUYNUWNDUVOYCUWNUVSUVPUYFUULUVGUVPUVQ
+      YDWMUWNJYCPZUVOYCPUWNJUURYCUWNUVSUUSUYFUULUUSUVFUVRYEWMUWNUULUURYCPUYGACL
+      YFWMYGZJMYHWMYGZWMDYJWMUYHIYCPZUWQUXBQPUYHUWNVUIUYNUWNIUVTYCVUBUVTYCPUWNM
+      NOYKXTYGZWMVUCIUWPYLXNUYHUHUJZHRZUNSVUKFRZUXJPWGYMZUHQUYHUVSVUKQPZVUNUYHU
+      WNUVSUYNUYFWMZACDFHJVUKLMYNYOYPUYHVULUNVSVUMVUKDRFRUXIYQYRZUHQUYHUVSVUOVU
+      QVUPACDFHJVUKLMYTYOYPUYHVUMGRVUKKRSZUHQUYHUVQUWDUWLVHVUOVURUYHUVQUWDUWLVU
+      AUYHUWNUWDUYNUVSUWAUWDUWLUUAZWMUYOUUBBEFGKVUKMUUCYOYPUUDYSYSUUEUUFUUIUWNV
+      UEHYCPZWDVUIKYCPZWDUXGWEPUWNVUEVUTVUHUWNHUVEYCUWNUVSUVFUYFUULUUSUVFUVRUUG
+      WMUWNVUFUVEYCPVUGJMUUHWMYGXLUWNVUIVVAVUJUWNKUWCYCVUSUWCYCPUWNEMUUJXTYGXLU
+      EUDDUFUCUBUAHIKUUKXNYG $.
+  $}
+
+  ${
+    $d a b c i j k m n p q u v x y z $.
+    $d a b c i j k m n p q u v x y z $.
+    $d a b c i j k m n p q u v x y z D $.
+    $( The function computed by a Turing machine is partial recursive.  The
+       configurations of the machine are coded by nonnegative integers, one
+       step of the machine is a primitive recursive function of the code (the
+       transition table is a finite function, ~ primrecfinfn ), and the run
+       until the first halting configuration is partial recursive by ~
+       primrecrun .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmfnpartrec $p |- ( D e. TM -> ( TMFn ` D ) e. PartRec ) $=
+      ( vq vy vp va vi vz cn0 cv c1 cc0 cfv wceq cif cncpair cmpt cnc1st cnc2nd
+      co eqid vb ctm wcel cxp cneg ctp c1st c2nd ccnv cdm wa ctmdec cop w3a cvv
+      ccom cmpo csn cseq cncnth crab chash caddc cima ctmfn cpartrec pm3.2i a1i
+      id 3jca 3pm3.2i jca tmprmain syl ) AUBUCZVOBHBIZCHHUDJUEKJUFUDJCIZUGLZUGL
+      VRUHLVQUHLZJMJKNVSKMJKNOSOSOSOSPAOUIUPUPZUJUCVPVTLKNPZWAMZDHDIZQLZWCRLZRL
+      ZQLOSWALZQLPZWHMZUKZDHWGRLZQLWKRLZRLZQLJMWLQLZWEQLZOSWFRLZOSWMRLJMWOWNWPO
+      SZOSWORLWOQLWQOSOSNNOSPZWRMZDHWDWEULLUMPZWTMZUKZUNZDHKKWCEUAUOUOJEIOSUQHK
+      URUDKUSLOSOSPZXDMZDHWOFIZUTSJMFHVAVBLWFXFUTSJMFHVAVBLVCSPZXGMZGUOGIUHLUIJ
+      URVDVBLPZXIMZUNZUKAVELVFUCVOXCXKVOVOWJXBVOVIWJVOWBWIWATWHTVGVHXBVOWSXAWRT
+      WTTVGVHVJXKVOXEXHXJXDTXGTXITVKVHVLCGAWRFWTXIWHXDWAXGBDEUAVMVN $.
+  $}
+
+  ${
+    $d d f $.
+    $( Every Turing computable function is partial recursive.  This is one
+       half of the equivalence of Turing machines and partial recursive
+       functions.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcompsspartrec $p |- TMComp C_ PartRec $=
+      ( vf vd ctmcomp cpartrec cv wcel ctmfn cfv wceq wrex eltmcomp tmfnpartrec
+      ctm eleq1 syl5ibrcom rexlimiv sylbi ssriv ) ACDAEZCFSBEZGHZIZBMJSDFZSBKUB
+      UCBMTMFUCUBUADFTLSUADNOPQR $.
+  $}
+
 
 $( Begin $[ set-guidesetc.mm $] $)
 $(

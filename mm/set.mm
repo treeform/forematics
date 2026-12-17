@@ -471086,6 +471086,84 @@ $)
   $}
 
   ${
+    $d k p N $.
+    $d k p A $.
+    $( The divisor function is positive for a real exponent.  Mathlib states
+       this for natural exponents.  Compare ~ sgmnncl .  Ported from theorem
+       "ArithmeticFunction.sigma__pos" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Misc).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sgmpos $p |- ( ( A e. RR /\ N e. NN ) -> 0 < ( A sigma N ) ) $=
+      ( vp vk cr wcel cn wa cc0 cv cdvds wbr crab ccxp co csu simpr syl simpl
+      c1 csgm clt cfn dvdsfi c0 wne 1nn cz nnzd 1dvds breq1 elrab sylanbrc ne0i
+      elrabi nnrpd simpld rpcxpcld fsumrpcl rpgt0d cc wceq recnd sgmval syl2anc
+      a1i breqtrrd ) AEFZBGFZHZICJZBKLZCGMZDJZANOZDPZABUAOZUBVJVPVJVMVODVJVIVMU
+      CFVHVIQZCBUDRVJTVMFZVMUEUFVJTGFZTBKLZVSVTVJUGVFVJBUHFWAVJBVRUIBUJRVLWACTG
+      VKTBKUKULUMVMTUNRVJVNVMFZHZVNAWCVNWCWBVNGFVJWBQVLCVNGUORUPWCVHVIVJWBSUQUR
+      USUTVJAVAFVIVQVPVBVJAVHVISVCVRABDCVDVEVG $.
+  $}
+
+  ${
+    $d k p N $.
+    $d k p A $.
+    $d k p B $.
+    $( The divisor function is monotone in the exponent.  Mathlib states
+       this for natural exponents.  Compare ~ sgmpos .  Ported from theorem
+       "ArithmeticFunction.sigma__mono" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Misc).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sgmmono $p |- ( ( ( A e. RR /\ B e. RR /\ N e. NN ) /\ A <_ B ) -> ( A
+        sigma N ) <_ ( B sigma N ) ) $=
+      ( vp vk cr wcel cn cle wbr wa cv ccxp csu csgm syl simpr adantr rpcxpcld
+      co w3a cdvds crab simpl3 dvdsfi elrabi nnrpd simpl1 rpred simpl2 c1 nnred
+      cfn nnge1d jca cxplea syl3anc fsumle cc wceq recnd sgmval syl2anc 3brtr4d
+      ) AFGZBFGZCHGZUAZABIJZKZDLCUBJZDHUCZELZAMTZENZVLVMBMTZENZACOTZBCOTZIVJVLV
+      NVPEVJVGVLUMGVEVFVGVIUDZDCUEPVJVMVLGZKZVNWBVMAWBVMWBWAVMHGVJWAQVKDVMHUFPZ
+      UGZVJVEWAVEVFVGVIUHZRZSUIWBVPWBVMBWDVJVFWAVEVFVGVIUJZRZSUIWBVMFGZUKVMIJZK
+      VEVFKVIVNVPIJWBWIWJWBVMWCULWBVMWCUNUOWBVEVFWFWHUOVJVIWAVHVIQRVMABUPUQURVJ
+      AUSGVGVRVOUTVJAWEVAVTACEDVBVCVJBUSGVGVSVQUTVJBWGVAVTBCEDVBVCVD $.
+  $}
+
+  ${
+    $d k p N $.
+    $d k p A $.
+    $( The divisor function with a real exponent is ` 1 ` only at ` 1 ` .
+       Mathlib states this for natural exponents.  Compare ~ sgm1 .  Ported
+       from theorem "ArithmeticFunction.sigma__eq__one__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Misc).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sgmeq1 $p |- ( ( A e. RR /\ N e. NN ) -> ( ( A sigma N ) = 1 <-> N = 1
+        ) ) $=
+      ( vp vk cr wcel cn wa csgm co c1 wceq wne ccxp caddc cdvds wbr syl simpr
+      cc 1red simplr nnrpd simpll rpcxpcld rpred readdcld crab csu recnd sgmval
+      syl2anc cfn dvdsfi elrabi adantr fsumrecl eqeltrd ltaddrpd cle oveq1 1cxp
+      cv cpr ax-1cn a1i rpcnd jca 1nn necomd sumpr oveq1d eqtrd rpge0d cz 1dvds
+      nnzd breq1 elrab sylanbrc iddvds prssd fsumless eqbrtrrd breqtrrd ltletrd
+      gtned ex necon4d oveq2d simpl simpld sgm1 impbid ) AEFZBGFZHZABIJZKLZBKLZ
+      WQBKWRKWQBKMZWRKMWQXAHZKWRXBUAZXBKKBANJZOJZWRXCXBKXDXCXBXDXBBAXBBWOWPXAUB
+      ZUCWOWPXAUDZUEZUFUGXBWRCVCZBPQZCGUHZDVCZANJZDUIZEXBATFZWPWRXNLXBAXGUJZXFA
+      BDCUKULZXBXKXMDXBWPXKUMFXFCBUNRZXBXLXKFZHZXMXTXLAXTXLXTXSXLGFXBXSSXJCXLGU
+      ORUCXBWOXSXGUPUEZUFZUQURXBKXDXCXHUSXBXEXNWRUTXBKBVDZXMDUIZXEXNUTXBYDKANJZ
+      XDOJXEXBKBXMYEDXDGGXLKANVAXLBANVAXBYETFXDTFXBYEKTXBXOYEKLXPAVBRZKTFXBVEVF
+      URXBXDXHVGVHXBKGFZWPYGXBVIVFZXFVHXBBKWQXASVJVKXBYEKXDOYFVLVMXBXKXMYCDXRYB
+      XTXMYAVNXBKBXKXBYGKBPQZKXKFYHXBBVOFZYIXBBXFVQZBVPRXJYICKGXIKBPVRVSVTXBWPB
+      BPQZBXKFXFXBYJYLYKBWARXJYLCBGXIBBPVRVSVTWBWCWDXQWEWFWGWHWIWQWTWSWQWTHZWRA
+      KIJZKYMBKAIWQWTSWJYMXOYNKLYMAYMWOWPWQWTWKWLUJAWMRVMWHWN $.
+  $}
+
+  ${
     ppiublem1.1 $e |- ( N <_ 6 /\ ( ( P e. Prime /\ 4 <_ P ) ->
       ( ( P mod 6 ) e. ( N ... 5 ) -> ( P mod 6 ) e. { 1 , 5 } ) ) ) $.
     ppiublem1.2 $e |- M e. NN0 $.

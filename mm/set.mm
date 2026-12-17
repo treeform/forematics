@@ -574053,6 +574053,161 @@ $)
     df-lamdef $a |- LamDef = ran LamFn $.
   $}
 
+  ${
+    lnumbody0.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp x
+      ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( The body of the Church numeral of zero is the variable with index
+       zero, see ~ df-lnum .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbody0 $p |- ( S ` 0 ) = ( LVar ` 0 ) $=
+      ( cc0 cfv cn0 clvar csn cxp cvv c1 cv clapp co cmpo wcel wceq ax-mp eqtri
+      cseq fveq1i cz 0z seq1 0nn0 fvex fvconst2 ) ECFZEGEHFZIJZFZUJUIEABKKLHFAM
+      NOPZUKEUAZFZULECUNDUBEUCQUOULRUDUMUKEUESTEGQULUJRUFGUJEEHUGUHST $.
+  $}
+
+  ${
+    $d a b x y $.
+    $d a b N $.
+    $d a b S $.
+    lnumbodysuc.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp
+      x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( The body of the Church numeral of a successor applies the variable
+       with index one to the body of the numeral, see ~ df-lnum .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbodysuc $p |- ( N e. NN0 -> ( S ` ( N + 1 ) ) = ( ( LVar ` 1 ) LApp
+        ( S ` N ) ) ) $=
+      ( va vb cn0 wcel c1 co cvv clvar cfv cv clapp cmpo cc0 wceq oveq2 csn cxp
+      caddc cseq cuz id nn0uz eleqtrdi seqp1 eqidd cbvmpov oveqi fvex eqid ovex
+      syl ovmpo mp2an eqtri eqtrdi fveq1i oveq2i 3eqtr4g ) DHIZDJUCKZABLLJMNZAO
+      ZPKZQZHRMNUAUBZRUDZNZVFDVKNZPKZVECNVFDCNZPKVDVLVMVEVJNZVIKZVNVDDRUENZIVLV
+      QSVDDHVRVDUFUGUHVIVJRDUIUPVQVMVPFGLLVFFOZPKZQZKZVNVIWAVMVPABFGLLVHVTVTVGV
+      SVFPTBOGOZSVTUJUKULVMLIVPLIWBVNSDVKUMVEVJUMFGVMVPLLVTVNWAVNVSVMVFPTWCVPSV
+      NUJWAUNVFVMPUOUQURUSUTVECVKEVAVOVMVFPDCVKEVAVBVC $.
+  $}
+
+  ${
+    $d n x y $.
+    $d n N $.
+    $( The value of the Church numerals, see ~ df-lnum .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lnumval $p |- ( N e. NN0 -> ( LNum ` N ) = ( LAbs ` ( LAbs ` ( seq 0 (
+        ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp x ) ) , ( NN0 X. { ( LVar `
+        0 ) } ) ) ` N ) ) ) ) $=
+      ( vn cv cvv c1 clvar cfv clapp co cmpo cn0 cc0 csn cxp clabs clnum fveq2d
+      cseq wceq fveq2 df-lnum fvex fvmpt ) DCDEZABFFGHIAEJKLMNHIOPNTZIZQIZQICUG
+      IZQIZQIMRUFCUAZUIUKQULUHUJQUFCUGUBSSABDUCUKQUDUE $.
+  $}
+
+  ${
+    $d x y $.
+    $( The Church numeral of zero.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnum0 $p |- ( LNum ` 0 ) = ( LAbs ` ( LAbs ` ( LVar ` 0 ) ) ) $=
+      ( vx vy cc0 clnum cfv cvv c1 clvar cv clapp co cmpo cn0 csn cxp cseq wcel
+      clabs wceq fveq2i 0nn0 lnumval ax-mp eqid lnumbody0 eqtri ) CDEZCABFFGHEA
+      IJKLMCHEZNOCPZEZREZREZUHREZRECMQUGULSUAABCUBUCUKUMRUJUHRABUIUIUDUETTUF $.
+  $}
+
+  ${
+    $d x y $.
+    $( The Church numeral of one.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnum1 $p |- ( LNum ` 1 ) = ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( LVar
+        ` 0 ) ) ) ) $=
+      ( vx vy c1 clnum cfv cvv clvar cv clapp cmpo cn0 cc0 csn clabs wcel ax-mp
+      co wceq fveq2i eqtri cxp cseq 1nn0 lnumval caddc 0p1e1 lnumbodysuc eqtr3i
+      0nn0 eqid lnumbody0 oveq2i ) CDEZCABFFCGEZAHIQJKLGEZMUALUBZEZNEZNEZUNUOIQ
+      ZNEZNECKOUMUSRUCABCUDPURVANUQUTNUQUNLUPEZIQZUTLCUEQZUPEZUQVCVDCUPUFSLKOVE
+      VCRUIABUPLUPUJZUGPUHVBUOUNIABUPVFUKULTSST $.
+  $}
+
+  ${
+    $d m n t $.
+    $d m n t T $.
+    $( The value of ` LamFn ` :  the graph of the partial function computed
+       by the lambda term ` T ` , see ~ df-lamfn .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lamfnval $p |- ( T e. NN0 -> ( LamFn ` T ) = { <. n , m >. | ( ( n e.
+        NN0 /\ m e. NN0 ) /\ ( T LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` m
+        ) ) } ) $=
+      ( vt cv cn0 wcel wa clnum cfv clapp co clbeta crtcl wbr copab clamfn wceq
+      oveq1 nn0ex breq1d anbi2d opabbidv df-lamfn cxp xpex opabssxp ssexi fvmpt
+      ) DACEZFGBEZFGHZDEZUJIJZKLZUKIJZMNJZOZHZCBPULAUNKLZUPUQOZHZCBPZFQUMARZUSV
+      BCBVDURVAULVDUOUTUPUQUMAUNKSUAUBUCDBCUDVCFFUEFFTTUFVACBFFUGUHUI $.
+  $}
+
+  ${
+    $d m n N $.
+    $d m n M $.
+    $d m n T $.
+    $( The binary relation of the partial function computed by a lambda
+       term.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lamfnbr $p |- ( T e. NN0 -> ( N ( LamFn ` T ) M <-> ( ( N e. NN0 /\ M
+        e. NN0 ) /\ ( T LApp ( LNum ` N ) ) ( t* ` LBeta ) ( LNum ` M ) ) ) )
+        $=
+      ( vn vm cn0 wcel clamfn cfv wbr cv wa clnum clapp clbeta crtcl copab wceq
+      co fveq2d lamfnval breqd simpl oveq2d simpr breq12d eqid brab2a bitrdi )
+      AFGZCBAHIZJCBDKZFGEKZFGLAULMIZNSZUMMIZOPIZJZLDEQZJCFGBFGLACMIZNSZBMIZUQJZ
+      LUJUKUSCBAEDUAUBURVCDECBFFUSULCRZUMBRZLZUOVAUPVBUQVFUNUTANVFULCMVDVEUCTUD
+      VFUMBMVDVEUETUFUSUGUHUI $.
+  $}
+
+  ${
+    $d m n T $.
+    $( The partial function computed by a lambda term is a relation on the
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lamfnss $p |- ( T e. NN0 -> ( LamFn ` T ) C_ ( NN0 X. NN0 ) ) $=
+      ( vn vm cn0 wcel clamfn cfv cv wa clnum clapp clbeta crtcl copab lamfnval
+      co wbr cxp wss opabssxp a1i eqsstrd ) ADEZAFGBHZDECHZDEIAUDJGKPUEJGLMGQZI
+      BCNZDDRZACBOUGUHSUCUFBCDDTUAUB $.
+  $}
+
+  ${
+    $d m n t $.
+    $d t F $.
+    $( Membership in the class of lambda definable functions:  the functions
+       computed by some lambda term.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ellamdef $p |- ( F e. LamDef <-> E. t e. NN0 F = ( LamFn ` t ) ) $=
+      ( vn vm clamdef wcel cv clamfn cfv wceq cn0 wrex crn df-lamdef eleq2i wfn
+      wa clnum nn0ex bitri wb clapp co clbeta crtcl wbr copab cxp xpex opabssxp
+      ssexi df-lamfn fnmpti fvelrnb ax-mp eqcom rexbii ) BEFZAGZHIZBJZAKLZBUTJZ
+      AKLURBHMZFZVBEVDBNOHKPVEVBUAAKCGZKFDGZKFQUSVFRIUBUCVGRIUDUEIUFZQCDUGZHVIK
+      KUHKKSSUIVHCDKKUJUKADCULUMAKBHUNUOTVAVCAKUTBUPUQT $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

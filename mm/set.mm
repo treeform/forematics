@@ -215587,6 +215587,83 @@ $)
   $}
 
   ${
+    $( A prime power is not divisible by another prime.  Compare ~ pcprmne
+       and ~ pcexp .  Ported from theorem "multiplicity__prime__prime__pow" in
+       Lean's Mathlib (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    pcprmexp0 $p |- ( ( ( P e. Prime /\ Q e. Prime /\ P =/= Q ) /\ N e. NN0
+        ) -> ( P pCnt ( Q ^ N ) ) = 0 ) $=
+      ( cprime wcel wne w3a cn0 wa cexp co cpc cmul cc0 cq cz wceq simpl1 syl
+      cn simpl2 prmnn nnq nnne0d simpr nn0zd pcexp pcprmne adantr oveq2d nn0cnd
+      syl121anc mul01d 3eqtrd ) ADEZBDEZABFZGZCHEZIZABCJKLKZCABLKZMKZCNMKNUTUOB
+      OEZBNFCPEVAVCQUOUPUQUSRUTBTEZVDUTUPVEUOUPUQUSUABUBSZBUCSUTBVFUDUTCURUSUEZ
+      UFBACUGULUTVBNCMURVBNQUSABUHUIUJUTCUTCVGUKUMUN $.
+  $}
+
+  ${
+    $( The valuation at ` P ` of a product of a power of ` P ` and a power
+       of another prime ` Q ` .  Compare ~ pcid .  Ported from theorem
+       "multiplicity__mul__pow__left" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcmulexpl $p |- ( ( ( P e. Prime /\ Q e. Prime /\ P =/= Q ) /\ ( N e.
+        NN0 /\ M e. NN0 ) ) -> ( P pCnt ( ( P ^ N ) x. ( Q ^ M ) ) ) = N ) $=
+      ( cprime wcel wne cn0 wa cexp co cpc caddc cc0 cz wceq prmnn syl nnexpcld
+      cn w3a cmul simpl1 simprl nnzd nnne0d simpl2 simprr pcmul syl122anc nn0zd
+      pcid syl2anc simpl pcprmexp0 oveq12d nn0cnd addridd 3eqtrd ) AEFZBEFZABGZ
+      UAZDHFZCHFZIZIZAADJKZBCJKZUBKLKZAVHLKZAVILKZMKZDNMKDVGUTVHOFVHNGVIOFVINGV
+      JVMPUTVAVBVFUCZVGVHVGADVGUTATFVNAQRVCVDVEUDZSZUEVGVHVPUFVGVIVGBCVGVABTFUT
+      VAVBVFUGBQRVCVDVEUHZSZUEVGVIVRUFVHVIAUIUJVGVKDVLNMVGUTDOFVKDPVNVGDVOUKDAU
+      LUMVGVCVEVLNPVCVFUNVQABCUOUMUPVGDVGDVOUQURUS $.
+  $}
+
+  ${
+    $( The valuation at ` Q ` of a product of a power of another prime ` P `
+       and a power of ` Q ` .  Compare ~ pcmulexpl .  Ported from theorem
+       "multiplicity__mul__pow__right" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcmulexpr $p |- ( ( ( P e. Prime /\ Q e. Prime /\ P =/= Q ) /\ ( N e.
+        NN0 /\ M e. NN0 ) ) -> ( Q pCnt ( ( P ^ N ) x. ( Q ^ M ) ) ) = M ) $=
+      ( cprime wcel wne w3a cn0 wa cexp co cmul cpc simpl1 prmnn nnexpcld nncnd
+      cn syl simprl simpl2 simprr mulcomd oveq2d wceq simpl3 3jca jca pcmulexpl
+      necomd syl2anc eqtrd ) AEFZBEFZABGZHZDIFZCIFZJZJZBADKLZBCKLZMLZNLBVCVBMLZ
+      NLZCVAVDVEBNVAVBVCVAVBVAADVAUNASFUNUOUPUTOZAPTUQURUSUAZQRVAVCVABCVAUOBSFU
+      NUOUPUTUBZBPTUQURUSUCZQRUDUEVAUOUNBAGZHUSURJVFCUFVAUOUNVKVIVGVAABUNUOUPUT
+      UGUKUHVAUSURVJVHUIBADCUJULUM $.
+  $}
+
+  ${
+    $( Multiplying by the prime raises the valuation by one.  Mathlib asks
+       only ` 1 < P ` .  Compare ~ pcprm and ~ pcmul .  Ported from theorem
+       "multiplicity__base__mul" in Lean's Mathlib
+       (Mathlib.Data.Nat.PadicValNat).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcmulprm $p |- ( ( P e. Prime /\ N e. NN ) -> ( P pCnt ( P x. N ) ) = (
+        ( P pCnt N ) + 1 ) ) $=
+      ( cprime wcel cn wa cmul co cpc caddc c1 cz cc0 wne wceq simpl prmnn nnzd
+      syl nnne0d simpr pcmul syl122anc pcprm oveq1d 1cnd nn0cnd addcomd 3eqtrd
+      pccl ) ACDZBEDZFZAABGHIHZAAIHZABIHZJHZKUPJHUPKJHUMUKALDAMNBLDBMNUNUQOUKUL
+      PZUMAUMUKAEDURAQSZRUMAUSTUMBUKULUAZRUMBUTTABAUBUCUMUOKUPJUMUKUOKOURAUDSUE
+      UMKUPUMUFUMUPABUJUGUHUI $.
+  $}
+
+  ${
     $( The Euler ` phi ` function of a prime times a multiple of it.  This
        is the prime case of "Nat.totient__mul__of__dvd" in Mathlib, whose
        former name "Nat.totient__mul__of__prime__of__dvd" is kept there as a

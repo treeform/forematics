@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity) and [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence) and [ninth batch](#public-proofs-of-collection-countability-and-recursion) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -505,3 +505,52 @@ For the two Cauchy criteria, `arch` gives an index beyond which the bound C/n fa
 The 65 results from earlier revisions include 55 labels prefixed with `hist-` to distinguish them from existing formulations. For example, `hist-fcoresf1` gives a bijection onto the intermediate image when a composition is injective.
 
 Forematics, Metamath and mmverify.py verified all 63,440 proofs. Metamath checked markup and mathbox independence. Comparison with the core, optional editions and quarantine found no duplicate statements up to variable renaming. The additions introduce no axioms, symbols or definitions.
+
+## Public proofs of collection, countability and recursion
+
+These 111 additions build on [the core at 1cf8146](https://github.com/treeform/forematics/commit/1cf814606b2d437774d143032c31122bdd59afa1). Counts include supporting lemmas, adaptations and historical formulations. The tables link to the source revisions. The proofs retain individual contributor credits.
+
+### Collection and countability from iset.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Collection, strong collection, subset collection and replacement (`iset-coll`, `iset-strcoll`, `iset-sscoll`, `strcollnf`, `sscoll2`, `repizf2`) | Benoît Jubin and Jim Kingdon, using a proof by Jeff Madsen | 9 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Set induction with explicit and implicit substitution, and existence of an inductive set (`iset-setind`, `setindel`, `setindis`, `iset-inf`) | Jim Kingdon, Mario Carneiro and Benoît Jubin | 6 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| The power set of the ordinal one and its successor (`pw1on`, `pw1ne1`, `sucpw1nel3`) | Jim Kingdon and James E. Hanson | 3 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Enumeration of inhabited sets, finitely enumerable sets, finite sets and the natural numbers (`iset-ctm`, `enumct`, `finct`, `omct`) | Jim Kingdon | 4 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Enumerating a union from a family of enumerations and the union of two countable sets (`ctiunct`, `ctiunctal`, `unct`) | Jim Kingdon | 3 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+
+All 25 statements preserve the source conclusions, hypotheses and mandatory distinct-variable conditions. OpenAI Codex proved five schemes that iset.mm takes as axioms. They appear here as theorems.
+
+| Source scheme | Forematics theorem | Derivation |
+| --- | --- | --- |
+| [Subset collection](https://us.metamath.org/ileuni/ax-sscoll.html) | `iset-sscoll` | The target’s power set contains a suitable subset for every parameter. The proof expands Jeff Madsen’s `indexa`. |
+| [Strong collection](https://us.metamath.org/ileuni/ax-strcoll.html) | `iset-strcoll` | The boundedness theorem `bnd` provides a set of witnesses. Subset collection removes elements that witness no input. |
+| [Collection](https://us.metamath.org/ileuni/ax-coll.html) | `iset-coll` | The first conjunct of the conclusion under the existential quantifier in `strcollnf` suffices. |
+| [Set induction](https://us.metamath.org/ileuni/ax-setind.html) | `iset-setind` | Apply `setind` to the class of sets satisfying the formula. |
+| [Infinity](https://us.metamath.org/ileuni/ax-iinf.html) | `iset-inf` | Expand the restricted universal quantifier in `zfinf2`. |
+
+The countability proofs use an extra point in the target of an enumeration to accommodate empty sets. In `ctiunct`, the hypotheses supply the enumerations used to enumerate the union. The port of `iset-ctm` uses `djudoml`, `fodomnum` and `fodomr`. The `iset-` prefix avoids a collision with the Turing machine symbol.
+
+### Fixed points, recursion and number theory
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Abian’s fixed-point criterion, quantifier-free transfinite recursion, two-factor product bijection and interval intersections (`abianfp`, `tfrqfree`, `cbcpcp`, `iint`) | Frédéric Liné, Norman Megill and Scott Fenton, with revisions by David Abernethy and Mario Carneiro | 19 | [set.mm 24-Apr-2017 · 6e31799](https://github.com/metamath/set.mm/blob/6e31799f35ee6d8cf289294a99cfb8a5061819cd/set.mm) |
+| Well-founded recursion by taking the union of compatible partial solutions, including existence and uniqueness (`hist-wfr1`, `wfr2c`, `hist-wfr3`) | Scott Fenton, with a revision by Mario Carneiro | 15 | [set.mm 29-Nov-2017 · 18ce9ac](https://github.com/metamath/set.mm/blob/18ce9ac2bc6c16b4fd0df8ae2e1fe56e13b02f2a/set.mm) |
+| Hereditary classes and the intersection of transitive relations containing a given relation (`lem1frege76a`, `lem2frege76a`) | Richard Penner | 2 | [set.mm 13-Jun-2020 · d8e0e4c](https://github.com/metamath/set.mm/blob/d8e0e4cf46e6874b9b072c3981893b046575aff6/set.mm) |
+| Infinite descent in positive integers, cancellation modulo a prime, division with remainder and values of the odd completion of the Liouville function (`nndesc0d`, `prmmodmulcand`, `nndivremd`, `liouoddprmd`) | Zhi Wang | 17 | [PR 5560](https://github.com/metamath/set.mm/pull/5560) · [2b857b3](https://github.com/metamath/set.mm/blob/2b857b375741305241151385c0fcc6d9c9933a8e/set.mm) |
+
+The 53 proofs from earlier set.mm revisions include five labels prefixed with `hist-` for distinct formulations of well-founded recursion. The proof of `abianfp` uses transfinite iteration to characterize the existence of a fixed point. The 17 results from PR 5560 come from an earlier revision of Zhi Wang’s work on the Liouville function.
+
+### Singletons, quotients and descending chains
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Classes of singleton subsets, recovery by union, preservation of disjointness and the singleton test for unique existence (`nf-unipw1`, `nf-pw1disj`, `nf-pw111`, `nf-dfeu2`) | Scott Fenton, with a syllogism by Norman Megill, adapted with OpenAI Codex using the existing `Singletons` class | 26 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Quotients of singleton restrictions and universal relations, Cartesian product classes and the converse of the range Cartesian product (`dmressnqs`, `n0xpdmqs`, `ecxpg`, `cnvxrn`) | Peter Mazsa, with expanded steps by Benoit Jubin and Scott Fenton | 6 | [mazsa/set.mm · ef2cb59](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm) · [CC0](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/LICENSE) |
+| A family of nonempty sets admitting a point-deleting subset operator has no finite member (`infchn`) | Jerry James’s statement, generalized and reproved by OpenAI Codex using Jeff Hankins’s minimality lemma | 1 | [jamesjer/set.mm · cd33684](https://github.com/jamesjer/set.mm/blob/cd336844dc416ed16a3ea91cba272bfeaa9df7fb/set.mm#L577057-L577069) · [CC0](https://github.com/jamesjer/set.mm/blob/cd336844dc416ed16a3ea91cba272bfeaa9df7fb/set.mm#L21-L23) |
+
+The nf.mm ports express the class of singleton subsets of A as the intersection of its power class with Scott Fenton’s existing class of singletons. For `infchn`, OpenAI Codex removed the requirement that the family itself be a set. If the family had a finite member, it would have a minimal member among that member’s subsets, contradicting the deletion property.
+
+Forematics, Metamath and mmverify.py verified all 63,721 proofs. Metamath checked markup and mathbox independence. All 111 new proofs avoid the axiom of choice. The subset collection proof uses only extensionality, replacement and power set beyond logic and definitions. The additions introduce no axioms, symbols or definitions.

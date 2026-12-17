@@ -372741,6 +372741,477 @@ $)
       UN $.
   $}
 
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    cmpclsss.1 $e |- X = U. J $.
+    $( If every point of a compact set ` S ` has an open neighborhood whose
+       closure is included in ` U ` , then ` S ` has an open neighborhood whose
+       closure is included in ` U ` .  This is the covering step in the proofs
+       of "IsCompact.exists__isOpen__closure__subset" and
+       "SeparatedNhds.of__isCompact__isCompact" in Mathlib.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmpclsss $p |- ( ( J e. Top /\ ( S C_ X /\ ( J |`t S ) e. Comp ) /\ A.
+        x e. S E. y e. J ( x e. y /\ ( ( cls ` J ) ` y ) C_ U ) ) -> E. x e. J
+        ( S C_ x /\ ( ( cls ` J ) ` x ) C_ U ) ) $=
+      ( vd vw vc vv wcel wss wa cv cfv wrex wral cfn syl2anc ctop crest co ccmp
+      ccl w3a cuni crab cpw simp3 eluni2 fveq2 sseq1d rexrab bitri ancom rexbii
+      cin wceq bitr4i biimpri ralimi dfss3 sylibr wi simp1 ssrab2 elpw2g mpbiri
+      syl simp2r wb simp2l cmpsub mpbid unieq sseq2d pweq rexeqdv imbi12d rspcv
+      ineq1d sylc mpd adantr simprl sylib simpld elpwid a1i sstrd uniopn simprr
+      elin ciun simprd sselda elssuni sseqtrrdi clscld ralrimiva iuncld syl3anc
+      ccld elrab uniiun sscls ss2iun eqsstrid clsss2 iunss sseq2 anbi12d rspcev
+      jca rexlimdvaa ) EUALZCFMZECUBUCUDLZNZAOZBOZLZYBEUEPZPZDMZNZBEQZACRZUFZCH
+      OZUGZMZHIOZYDPZDMZIEUHZUIZSURZQZCYAMZYAYDPZDMZNZAEQZYJCYQUGZMZYTYJYAUUFLZ
+      ACRZUUGYJYIUUIXQXTYIUJYHUUHACUUHYHUUHYFYCNZBEQZYHUUHYCBYQQUUKBYAYQUKYPYFY
+      CBIEYNYBUSYOYEDYNYBYDULUMUNUOYGUUJBEYCYFUPUQUTVAVBVJACUUFVCVDYJYQEUIZLZCJ
+      OZUGZMZYMHUUNUIZSURZQZVEZJUULRZUUGYTVEZYJXQUUMXQXTYIVFZXQUUMYQEMZYPIEVGZY
+      QEUAVHVIVJYJXSUVAXQXRXSYIVKYJXQXRXSUVAVLUVCXQXRXSYIVMCEFJHGVNTVOUUTUVBJYQ
+      UULUUNYQUSZUUPUUGUUSYTUVFUUOUUFCUUNYQVPVQUVFYMHUURYSUVFUUQYRSUUNYQVRWBVSV
+      TWAWCWDYJYMUUEHYSYJYKYSLZYMNZNZYLELZYMYLYDPZDMZNZUUEUVIXQYKEMUVJYJXQUVHUV
+      CWEZUVIYKYQEUVIYKYQUVIYKYRLZYKSLZUVIUVGUVOUVPNYJUVGYMWFYKYRSWNWGZWHWIZUVD
+      UVIUVEWJWKYKEWLTUVIYMUVLYJUVGYMWMUVIUVKKYKKOZYDPZWOZDUVIUWAEXDPZLZYLUWAMU
+      VKUWAMUVIXQUVPUVTUWBLZKYKRUWCUVNUVIUVOUVPUVQWPUVIUWDKYKUVIUVSYKLZNZXQUVSF
+      MZUWDUVIXQUWEUVNWEZUWFUVSEUGZFUWFUVSELZUVSUWIMUWFUWJUVTDMZUWFUVSYQLUWJUWK
+      NUVIYKYQUVSUVRWQYPUWKIUVSEYNUVSUSYOUVTDYNUVSYDULUMXEWGZWHUVSEWRVJGWSZUVSE
+      FGWTTXAKYKUVTEFGXBXCUVIYLKYKUVSWOZUWAKYKXFUVIUVSUVTMZKYKRUWNUWAMUVIUWOKYK
+      UWFXQUWGUWOUWHUWMUVSEFGXGTXAKYKUVSUVTXHVJXIUWAYLEFGXJTUVIUWKKYKRUWADMUVIU
+      WKKYKUWFUWJUWKUWLWPXAKYKUVTDXKVDWKXOUUDUVMAYLEYAYLUSZUUAYMUUCUVLYAYLCXLUW
+      PUUBUVKDYAYLYDULUMXMXNTXPWD $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    regcmpcls.1 $e |- X = U. J $.
+    $( In a regular space, a neighborhood of a compact set contains the
+       closure of an open set containing the compact set.  Compare ~ regsep and
+       ~ nrmsep3 .  Ported from theorem
+       "IsCompact.exists__isOpen__closure__subset" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Regular).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    regcmpcls $p |- ( ( J e. Reg /\ ( S C_ X /\ ( J |`t S ) e. Comp ) /\ U
+        e. ( ( nei ` J ) ` S ) ) -> E. x e. J ( S C_ x /\ ( ( cls ` J ) ` x )
+        C_ U ) ) $=
+      ( vy creg wcel wss crest co wa cfv cv wrex syl adantr syl2anc syl3anc w3a
+      ccmp cnei ccl cnt ctop wral simp1 regtop simp2 simp3 ntropn simp2l neiint
+      neii1 wb mpbid sselda regsep ralrimiva cmpclsss ntrss2 sstr2 com12 anim2d
+      wi reximdv mpd ) DHIZBEJZDBKLUBIZMZCBDUCNNIZUAZBAOZJZVODUDNZNZCDUENNZJZMZ
+      ADPZVPVRCJZMZADPVNDUFIZVLVOGOZIWFVQNVSJMGDPZABUGWBVNVIWEVIVLVMUHZDUIQZVIV
+      LVMUJVNWGABVNVOBIZMVIVSDIZVOVSIWGVNVIWJWHRVNWKWJVNWECEJZWKWIVNWEVMWLWIVIV
+      LVMUKZBDCEFUOSZCDEFULSRVNBVSVOVNVMBVSJZWMVNWEVJWLVMWOUPWIVIVJVKVMUMWNBDCE
+      FUNTUQURGVOVSDUSTUTAGBVSDEFVATVNWAWDADVNVTWCVPVNVSCJZVTWCVFVNWEWLWPWIWNCD
+      EFVBSVTWPWCVRVSCVCVDQVEVGVH $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    regcmpsep.1 $e |- X = U. J $.
+    $( In a regular space, a compact set and a disjoint closed set have
+       disjoint open neighborhoods.  Compare ~ regsep2 and ~ nrmsep .  Ported
+       from theorem "SeparatedNhds.of__isCompact__isClosed" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Regular).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    regcmpsep $p |- ( ( J e. Reg /\ ( S C_ X /\ ( J |`t S ) e. Comp ) /\ (
+        T e. ( Clsd ` J ) /\ ( S i^i T ) = (/) ) ) -> E. x e. J E. y e. J ( S
+        C_ x /\ T C_ y /\ ( x i^i y ) = (/) ) ) $=
+      ( wcel wss wa cfv cin c0 wceq w3a cv cdif wrex syl syl2anc creg ccmp ccld
+      crest co ccl cnei simp1 simp2 ctop regtop simp3l cldopn simp3r wb reldisj
+      simp2l mpbid opnneiss syl3anc regcmpcls ad2antrr simplr elssuni sseqtrrdi
+      clscld simprl incom simprr ssdifin0 eqtrid cldss sscls ssrind disjdif a1i
+      cuni sseq0 3jca sseq2 ineq2 eqeq1d 3anbi23d rspcev ex reximdva mpd ) EUAH
+      ZCFIZECUDUEUBHZJZDEUCKZHZCDLMNZJZOZCAPZIZWQEUFKKZFDQZIZJZAERZWRDBPZIZWQXD
+      LZMNZOZBERZAERWPWHWKWTCEUGKKHZXCWHWKWOUHZWHWKWOUIWPEUJHZWTEHZCWTIZXJWPWHX
+      LXKEUKSZWPWMXMWHWKWMWNULZDEFGUMSWPWNXNWHWKWMWNUNWPWIWNXNUOWHWIWJWOUQCDFUP
+      SURCEWTUSUTACWTEFGVAUTWPXBXIAEWPWQEHZJZXBXIXRXBJZFWSQZEHZWRDXTIZWQXTLZMNZ
+      OZXIXSWSWLHZYAXSXLWQFIZYFWPXLXQXBXOVBZXSWQEVQZFXSXQWQYIIWPXQXBVCWQEVDSGVE
+      ZWQEFGVFTWSEFGUMSXSWRYBYDXRWRXAVGXSDWSLZMNZYBXSYKWSDLZMDWSVHXSXAYMMNXRWRX
+      AVIWSFDVJSVKXSDFIZYLYBUOWPYNXQXBWPWMYNXPDEFGVLSVBDWSFUPSURXSYCWSXTLZIYOMN
+      ZYDXSWQWSXTXSXLYGWQWSIYHYJWQEFGVMTVNYPXSWSFVOVPYCYOVRTVSXHYEBXTEXDXTNZXEY
+      BXGYDWRXDXTDVTYQXFYCMXDXTWQWAWBWCWDTWEWFWG $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    hauscmpsep.1 $e |- X = U. J $.
+    $( In a Hausdorff space, two disjoint compact sets have disjoint open
+       neighborhoods.  Compare ~ hauscmplem and ~ hausnei .  Ported from
+       theorem "SeparatedNhds.of__isCompact__isCompact" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hauscmpsep $p |- ( ( ( J e. Haus /\ ( S C_ X /\ ( J |`t S ) e. Comp )
+        /\ ( T C_ X /\ ( J |`t T ) e. Comp ) ) /\ ( S i^i T ) = (/) ) -> E. x
+        e. J E. y e. J ( S C_ x /\ T C_ y /\ ( x i^i y ) = (/) ) ) $=
+      ( vv wcel wss wa cin c0 wceq cv cfv wrex syl adantr syl2anc vw crest ccmp
+      cha co w3a cdif ctop wral simpl1 haustop simpl2 crab eqid simpl3l simpl3r
+      ccl wn simpl2l sselda simpr disjel sylanbrc hauscmplem ralrimiva cmpclsss
+      eldif syl3anc ccld ad2antrr simplr elssuni sseqtrrdi clscld cldopn simprl
+      cuni incom simprr ssdifin0 eqtrid wb reldisj mpbid sscls ssrind a1i sseq0
+      disjdif 3jca sseq2 ineq2 eqeq1d 3anbi23d rspcev ex reximdva mpd ) EUDIZCF
+      JZECUBUEUCIZKZDFJZEDUBUEUCIZKZUFZCDLMNZKZCAOZJZXIEUQPZPZFDUGZJZKZAEQZXJDB
+      OZJZXIXQLZMNZUFZBEQZAEQXHEUHIZXBXIXQIXQXKPXMJKBEQZACUIXPXHWSYCWSXBXEXGUJZ
+      EUKRZWSXBXEXGULXHYDACXHXICIZKZHBUAXIDEXIUAOZIYIXKPFHOUGJKUAEQHEUMZFGYJUNX
+      HWSYGYESXHXCYGXCXDWSXBXGUOZSXHXDYGXCXDWSXBXGUPSYHXIFIXIDIURZXIXMIXHCFXIWT
+      XAWSXEXGUSUTYHXGYGYLXHXGYGXFXGVASXHYGVACDXIVBTXIFDVGVCVDVEABCXMEFGVFVHXHX
+      OYBAEXHXIEIZKZXOYBYNXOKZFXLUGZEIZXJDYPJZXIYPLZMNZUFZYBYOXLEVIPIZYQYOYCXIF
+      JZUUBXHYCYMXOYFVJZYOXIEVQZFYOYMXIUUEJXHYMXOVKXIEVLRGVMZXIEFGVNTXLEFGVORYO
+      XJYRYTYNXJXNVPYODXLLZMNZYRYOUUGXLDLZMDXLVRYOXNUUIMNYNXJXNVSXLFDVTRWAYOXCU
+      UHYRWBXHXCYMXOYKVJDXLFWCRWDYOYSXLYPLZJUUJMNZYTYOXIXLYPYOYCUUCXIXLJUUDUUFX
+      IEFGWETWFUUKYOXLFWIWGYSUUJWHTWJYAUUABYPEXQYPNZXRYRXTYTXJXQYPDWKUULXSYSMXQ
+      YPXIWLWMWNWOTWPWQWR $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    hauscmpsepsn.1 $e |- X = U. J $.
+    $( In a Hausdorff space, a compact set and a point outside it have
+       disjoint open neighborhoods.  Compare ~ hauscmplem and ~ regsep2 .
+       Ported from theorem "IsCompact.separation__of__notMem" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hauscmpsepsn $p |- ( ( J e. Haus /\ ( S C_ X /\ ( J |`t S ) e. Comp )
+        /\ A e. ( X \ S ) ) -> E. x e. J E. y e. J ( S C_ x /\ A e. y /\ ( x
+        i^i y ) = (/) ) ) $=
+      ( wcel wss crest co ccmp wa w3a cv cin c0 wceq wrex syl cha cdif simp1 wn
+      csn simp2 simp3 eldif sylib simpld ctop haustop cmprestsn jca 3jca simprd
+      snssd disjsn sylibr hauscmpsep syl2anc wb snssg 3anbi2d 2rexbidv mpbird )
+      EUAHZDFIEDJKLHMZCFDUBHZNZDAOZIZCBOZHZVKVMPQRZNZBESAESVLCUEZVMIZVONZBESAES
+      ZVJVGVHVQFIZEVQJKLHZMZNDVQPQRZVTVJVGVHWCVGVHVIUCZVGVHVIUFVJWAWBVJCFVJCFHZ
+      CDHUDZVJVIWFWGMVGVHVIUGCFDUHUIZUJZUQVJEUKHZWBVJVGWJWEEULTCEUMTUNUOVJWGWDV
+      JWFWGWHUPDCURUSABDVQEFGUTVAVJVPVSABEEVJVNVRVLVOVJWFVNVRVBWICVMFVCTVDVEVF
+      $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    $d o p x c J $.
+    $d o p X $.
+    $d u v x y c d A $.
+    $d u v J $.
+    $d u v X $.
+    $d o p $.
+    $d u v $.
+    cmphausnrm.1 $e |- X = U. J $.
+    $( A compact Hausdorff space is normal.  Mathlib states this for compact
+       R_1 spaces, which include compact Hausdorff spaces.  Compare ~
+       hauscmpsep .  Ported from theorem
+       "NormalSpace.of__compactSpace__r1Space" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Regular).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmphausnrm $p |- ( ( J e. Haus /\ J e. Comp ) -> J e. Nrm ) $=
+      ( vc vd vx vy wcel ccmp wa cv cin c0 wceq wss w3a wrex wral syl crest cha
+      ctop wi ccld cfv cnrm simpl haustop co simpll simprl cldss simplr syl2anc
+      cmpcld jca simprr 3jca hauscmpsep ex ralrimivva isnrm3 sylanbrc ) AUAHZAI
+      HZJZAUBHZDKZEKZLMNZVHFKZOVIGKZOVKVLLMNPGAQFAQZUCZEAUDUEZRDVORAUFHVFVDVGVD
+      VEUGAUHSVFVNDEVOVOVFVHVOHZVIVOHZJZJZVDVHBOZAVHTUIIHZJZVIBOZAVITUIIHZJZPZV
+      NVSVDWBWEVDVEVRUJVSVTWAVSVPVTVFVPVQUKZVHABCULSVSVEVPWAVDVEVRUMZWGVHAUOUNU
+      PVSWCWDVSVQWCVFVPVQUQZVIABCULSVSVEVQWDWHWIVIAUOUNUPURWFVJVMFGVHVIABCUSUTS
+      VAFGADEVBVC $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    $d o p x c J $.
+    $d o p X $.
+    $d u v x y c d A $.
+    $d u v J $.
+    $d u v X $.
+    $d o p $.
+    $d u v $.
+    regcmpnrm.1 $e |- X = U. J $.
+    $( A compact regular space is normal.  Mathlib states this for regular
+       Lindelof spaces, which include compact regular spaces.  Compare ~
+       regcmpsep .  Ported from theorem
+       "NormalSpace.of__regularSpace__lindelofSpace" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Regular).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    regcmpnrm $p |- ( ( J e. Reg /\ J e. Comp ) -> J e. Nrm ) $=
+      ( vc vd vx vy wcel ccmp wa cv cin c0 wceq wss wrex wral syl adantr jca wi
+      creg ctop w3a ccld cfv cnrm simpl regtop crest simpll simprl cldss simplr
+      cmpcld syl2anc simprr simpr regcmpsep syl3anc ralrimivva isnrm3 sylanbrc
+      co ex ) AUBHZAIHZJZAUCHZDKZEKZLMNZVJFKZOVKGKZOVMVNLMNUDGAPFAPZUAZEAUEUFZQ
+      DVQQAUGHVHVFVIVFVGUHAUIRVHVPDEVQVQVHVJVQHZVKVQHZJZJZVLVOWAVLJZVFVJBOZAVJU
+      JVDIHZJZVSVLJVOWAVFVLVFVGVTUKSWAWEVLWAWCWDWAVRWCVHVRVSULZVJABCUMRWAVGVRWD
+      VFVGVTUNWFVJAUOUPTSWBVSVLWAVSVLVHVRVSUQSWAVLURTFGVJVKABCUSUTVEVAFGADEVBVC
+      $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    $d o p x c J $.
+    $d o p X $.
+    $d u v x y c d A $.
+    $d u v J $.
+    $d u v X $.
+    $d o p $.
+    $d u v $.
+    cmphausreg.1 $e |- X = U. J $.
+    $( A compact Hausdorff space is regular.  In Mathlib this follows from
+       the instances "NormalSpace.of__compactSpace__r1Space" and
+       "T4Space.t3Space" .  Compare ~ hauscmpsepsn .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmphausreg $p |- ( ( J e. Haus /\ J e. Comp ) -> J e. Reg ) $=
+      ( vx vc vo vp cha wcel ccmp wa creg cv wn wss wrex wral cfv adantr syl c0
+      cin wceq w3a wi ccld crest cdif simpll simprl cldss simplr cmpcld syl2anc
+      co jca simprr simpr eldif sylanbrc hauscmpsepsn syl3anc ralrimivva ctopon
+      ex wb ctop simpl haustop toptopon sylib isreg2 mpbird ) AHIZAJIZKZALIZDMZ
+      EMZINZVSFMZOVRGMZIWAWBUBUAUCUDGAPFAPZUEZDBQEAUFRZQZVPWDEDWEBVPVSWEIZVRBIZ
+      KZKZVTWCWJVTKZVNVSBOZAVSUGUOJIZKZVRBVSUHIZWCWJVNVTVNVOWIUISWJWNVTWJWLWMWJ
+      WGWLVPWGWHUJZVSABCUKTWJVOWGWMVNVOWIULWPVSAUMUNUPSWKWHVTWOWJWHVTVPWGWHUQSW
+      JVTURVRBVSUSUTFGVRVSABCVAVBVEVCVPABVDRIZVQWFVFVPAVGIZWQVPVNWRVNVOVHAVITAB
+      CVJVKDFABGEVLTVM $.
+  $}
+
+  ${
+    cmpimacld.1 $e |- X = U. J $.
+    cmpimacld.2 $e |- Y = U. K $.
+    $( A continuous function from a compact space to a Hausdorff space maps
+       closed sets to closed sets.  Compare ~ cmphaushmeo .  Ported from
+       theorem "Continuous.isClosedMap" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmpimacld $p |- ( ( ( J e. Comp /\ K e. Haus /\ F e. ( J Cn K ) ) /\ A
+        e. ( Clsd ` J ) ) -> ( F " A ) e. ( Clsd ` K ) ) $=
+      ( ccmp wcel cha ccn co w3a ccld cfv wa cima crest syl2anc wss crn imassrn
+      simpl2 wf simpl3 cnf syl frnd sstrid simpl1 cmpcld imacmp hauscmp syl3anc
+      simpr ) CIJZDKJZBCDLMJZNZACOPJZQZURBARZFUADVCSMIJZVCDOPJUQURUSVAUDVBVCBUB
+      FBAUCVBEFBVBUSEFBUEUQURUSVAUFZBCDEFGHUGUHUIUJVBUSCASMIJZVDVEVBUQVAVFUQURU
+      SVAUKUTVAUPACULTABCDUMTVCDFHUNUO $.
+  $}
+
+  ${
+    cmpcnvimacmp.2 $e |- Y = U. K $.
+    $( The preimage of a compact set under a continuous function from a
+       compact space to a Hausdorff space is compact.  Compare ~ imacmp .
+       Ported from theorem "IsCompact.preimage__continuous" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmpcnvimacmp $p |- ( ( ( J e. Comp /\ K e. Haus /\ F e. ( J Cn K ) ) /\
+        ( S C_ Y /\ ( K |`t S ) e. Comp ) ) -> ( J |`t ( `' F " S ) ) e. Comp )
+        $=
+      ( ccmp wcel cha ccn co w3a wss crest wa ccnv cima ccld cfv syl2anc simpl1
+      simpl3 simpl2 simprl simprr hauscmp syl3anc cnclima cmpcld ) CGHZDIHZBCDJ
+      KHZLZAEMZDANKGHZOZOZUJBPAQZCRSHZCURNKGHUJUKULUPUAUQULADRSHZUSUJUKULUPUBUQ
+      UKUNUOUTUJUKULUPUCUMUNUOUDUMUNUOUEADEFUFUGABCDUHTURCUIT $.
+  $}
+
+  ${
+    hausclsima.1 $e |- X = U. J $.
+    hausclsima.2 $e |- Y = U. K $.
+    $( If the closure of a set is compact and ` F ` is a continuous function
+       into a Hausdorff space, then the image of the closure is the closure of
+       the image.  Mathlib only asks ` F ` to be continuous on the closure.
+       Compare ~ cnclsi .  Ported from theorem "image__closure__of__isCompact"
+       in Lean's Mathlib (Mathlib.Topology.Separation.Hausdorff).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    hausclsima $p |- ( ( ( K e. Haus /\ F e. ( J Cn K ) ) /\ ( S C_ X /\ (
+        J |`t ( ( cls ` J ) ` S ) ) e. Comp ) ) -> ( F " ( ( cls ` J ) ` S ) )
+        = ( ( cls ` K ) ` ( F " S ) ) ) $=
+      ( cha wcel co wa wss ccl cfv crest ccmp cima syl2anc syl ccn ccld imassrn
+      simplr simprl cnclsi simpll crn wf cnf frnd sstrid simprr hauscmp syl3anc
+      imacmp ctop cntop1 sscls imass2 clsss2 eqssd ) DIJZBCDUAKJZLZAEMZCACNOOZP
+      KQJZLZLZBVGRZBARZDNOOZVJVDVFVKVMMVCVDVIUDZVEVFVHUEZABCDEGUFSVJVKDUBOJZVLV
+      KMZVMVKMVJVCVKFMDVKPKQJZVPVCVDVIUGVJVKBUHFBVGUCVJEFBVJVDEFBUIVNBCDEFGHUJT
+      UKULVJVDVHVRVNVEVFVHUMVGBCDUPSVKDFHUNUOVJAVGMZVQVJCUQJZVFVSVJVDVTVNBCDURT
+      VOACEGUSSAVGBUTTVKVLDFHVASVB $.
+  $}
+
+  ${
+    hausclscmp.1 $e |- X = U. J $.
+    $( In a Hausdorff space, the closure of a subset of a compact set is
+       compact.  Mathlib states this for R_1 spaces.  Compare ~ cmpcldss .
+       Ported from theorem "IsCompact.closure__of__subset" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hausclscmp $p |- ( ( J e. Haus /\ ( T C_ X /\ ( J |`t T ) e. Comp ) /\
+        S C_ T ) -> ( J |`t ( ( cls ` J ) ` S ) ) e. Comp ) $=
+      ( cha wcel wss crest co ccmp w3a ccl cfv ccld simp2l simp2r ctop syl2anc
+      wa simp1 haustop simp3 sstrd clscld 3jca hauscmp syl3anc clsss2 cmpcldss
+      syl ) CFGZBDHZCBIJKGZTZABHZLZUMUNACMNNZCONZGZLURBHZCURIJKGUQUMUNUTULUMUNU
+      PPZULUMUNUPQZUQCRGZADHUTUQULVDULUOUPUAZCUBUKUQABDULUOUPUCZVBUDACDEUESUFUQ
+      BUSGZUPVAUQULUMUNVGVEVBVCBCDEUGUHVFBACDEUISBURCDEUJS $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    $d o p x c J $.
+    $d o p X $.
+    $d u v x y c d A $.
+    $d u v J $.
+    $d u v X $.
+    $d o p $.
+    $d u v $.
+    nrmrestcld.1 $e |- X = U. J $.
+    $( A closed subspace of a normal space is normal.  In Mathlib this is
+       "Topology.IsClosedEmbedding.normalSpace" applied to
+       "IsClosed.isClosedEmbedding__subtypeVal" .  Compare ~ cnrmi .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    nrmrestcld $p |- ( ( J e. Nrm /\ A e. ( Clsd ` J ) ) -> ( J |`t A ) e.
+        Nrm ) $=
+      ( vc vd vx vy vu vv cnrm wcel wa cv cin c0 wceq wss w3a syl2anc cfv crest
+      ccld co ctop wrex wi wral cvv simpl nrmtop syl simpr elexd resttop simpll
+      adantr simplr simprl simprr 3jca nrmsep ad3antrrr simplrl elrestr syl3anc
+      restcldr simplrr simpr1 cuni eqid cldss sseqtrrd ssind simpr2 inss1 ss2in
+      restuni mp2an simpr3 sseq0 sylancr sseq2 eqeq1d 3anbi13d 3anbi23d rspc2ev
+      ineq1 ineq2 ex rexlimdvva mpd ralrimivva isnrm3 sylanbrc ) BKLZABUCUAZLZM
+      ZBAUBUDZUELZENZFNZOPQZXBGNZRZXCHNZRZXEXGOZPQZSZHWTUFGWTUFZUGZFWTUCUAZUHEX
+      NUHWTKLWSBUELZAUILXAWSWPXOWPWRUJBUKULZWSAWQWPWRUMZUNABUIUOTWSXMEFXNXNWSXB
+      XNLZXCXNLZMZMZXDXLYAXDMZXBINZRZXCJNZRZYCYEOZPQZSZJBUFIBUFZXLYBWPXBWQLZXCW
+      QLZXDSYJYAWPXDWPWRXTUPZUQYBYKYLXDYAYKXDYAWRXRYKWPWRXTURZWSXRXSUSZAXBBVGTU
+      QYAYLXDYAWRXSYLYNWSXRXSUTZAXCBVGTUQYAXDUMVAIJXBXCBVBTYBYIXLIJBBYBYCBLZYEB
+      LZMZMZYIXLYTYIMZYCAOZWTLZYEAOZWTLZXBUUBRZXCUUDRZUUBUUDOZPQZSZXLUUAWPWRYQU
+      UCYAWPXDYSYIYMVCZYAWRXDYSYIYNVCZYBYQYRYIVDYCABKWQVEVFUUAWPWRYRUUEUUKUULYB
+      YQYRYIVHYEABKWQVEVFUUAUUFUUGUUIUUAXBYCAYTYDYFYHVIYAXBARXDYSYIYAXBWTVJZAYA
+      XRXBUUMRYOXBWTUUMUUMVKZVLULWSAUUMQZXTWSXOACRZUUOXPWSWRUUPXQABCDVLULABCDVR
+      TUQZVMVCVNUUAXCYEAYTYDYFYHVOYAXCARXDYSYIYAXCUUMAYAXSXCUUMRYPXCWTUUMUUNVLU
+      LUUQVMVCVNUUAUUHYGRZYHUUIUUBYCRUUDYERUURYCAVPYEAVPUUBYCUUDYEVQVSYTYDYFYHV
+      TUUHYGWAWBVAXKUUJUUFXHUUBXGOZPQZSGHUUBUUDWTWTXEUUBQZXFUUFXJUUTXHXEUUBXBWC
+      UVAXIUUSPXEUUBXGWHWDWEXGUUDQZXHUUGUUTUUIUUFXGUUDXCWCUVBUUSUUHPXGUUDUUBWIW
+      DWFWGVFWJWKWLWJWMGHWTEFWNWO $.
+  $}
+
+  ${
+    $d c d v w x y z J $.
+    $d c d v w x y z S $.
+    $d c d v w x y z T $.
+    $d c d v w x y z U $.
+    $d c d v w x y z X $.
+    $d c d v w x y z A $.
+    $d c d v w x y z $.
+    $d o p x c J $.
+    $d o p X $.
+    $d u v x y c d A $.
+    $d u v J $.
+    $d u v X $.
+    $d o p $.
+    $d u v $.
+    $d u w x y z V $.
+    $d u w x y z $.
+    regrest.1 $e |- X = U. J $.
+    $( A subspace of a regular space is regular.  In Mathlib this is the
+       instance for subtypes, proved with "Topology.IsInducing.regularSpace" .
+       Compare ~ resthaus .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    regrest $p |- ( ( J e. Reg /\ A e. V ) -> ( J |`t A ) e. Reg ) $=
+      ( vy vz vx vu vw creg wcel wa cin cv cfv wss cvv adantr syl3anc co restin
+      crest eqcomd ctop ccl wrex wral simpl regtop simpr inex1g resttop syl2anc
+      syl wceq simprl wb elrest mpbid ad2antrr simprr eleqtrd elin sylib simpld
+      regsep ad3antrrr elrestr simprrl simprd sylanbrc a1i eqid restcls elssuni
+      inss2 cuni sseqtrrdi inss1 clsss simprrr sstrd eqsstrd sseqtrrd jca eleq2
+      ssrind fveq2 sseq1d anbi12d rspcev rexlimdvaa ralrimivva isreg eqeltrrd
+      mpd ) BKLZACLZMZBADNZUCUAZBAUCUAZKWTXCXBABKCDEUBUDWTXBUELZFOZGOZLZXFXBUFP
+      ZPZHOZQZMZGXBUGZFXJUHHXBUHXBKLWTBUELZXARLZXDWTWRXNWRWSUIZBUJUOZWTWSXOWRWS
+      UKADCULUOZXABRUMUNWTXMHFXBXJWTXJXBLZXEXJLZMZMZXJIOZXANZUPZIBUGZXMYBXSYFWT
+      XSXTUQYBWRXOXSYFURWTWRYAXPSWTXOYAXRSIXJXABKRUSUNUTYBYEXMIBYBYCBLZYEMZMZXE
+      JOZLZYJBUFPZPZYCQZMZJBUGZXMYIWRYGXEYCLZYPWTWRYAYHXPVAZYBYGYEUQYIYQXEXALZY
+      IXEYDLYQYSMYIXEXJYDYBXTYHWTXSXTVBSYBYGYEVBZVCXEYCXAVDVEZVFJXEYCBVGTYIYOXM
+      JBYIYJBLZYOMZMZYJXANZXBLZXEUUELZUUEXHPZXJQZMZXMUUDWRXOUUBUUFYIWRUUCYRSWTX
+      OYAYHUUCXRVHYIUUBYOUQZYJXABKRVITUUDUUGUUIUUDYKYSUUGYIUUBYKYNVJYIYSUUCYIYQ
+      YSUUAVKSXEYJXAVDVLUUDUUHYDXJUUDUUHUUEYLPZXANZYDUUDXNXADQZUUEXAQZUUHUUMUPW
+      TXNYAYHUUCXQVHZUUNUUDADVQVMUUOUUDYJXAVQVMUUEBXBDXAEXBVNVOTUUDUULYCXAUUDUU
+      LYMYCUUDXNYJDQUUEYJQZUULYMQUUPUUDYJBVRZDUUDUUBYJUURQUUKYJBVPUOEVSUUQUUDYJ
+      XAVTVMYJUUEBDEWATYIUUBYKYNWBWCWHWDYIYEUUCYTSWEWFXLUUJGUUEXBXFUUEUPZXGUUGX
+      KUUIXFUUEXEWGUUSXIUUHXJXFUUEXHWIWJWKWLUNWMWQWMWQWNHFGXBWOVLWP $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

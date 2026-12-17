@@ -570896,6 +570896,174 @@ $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
 
+  ${
+    $( The usual order on the nonnegative integers is well-founded, a
+       partial order and set-like, which are the conditions of ~ fpr1 , ~ fpr2
+       and ~ fpr3 .  Compare ~ ltweuz .  This is set.mm infrastructure for
+       codes of terms and formulas, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nn0frecswf $p |- ( < Fr NN0 /\ < Po NN0 /\ < Se NN0 ) $=
+      ( cn0 clt wfr wpo wse wwe cc0 cuz cfv ltweuz wceq nn0uz weeq2 ax-mp mpbir
+      wb wefr wor weso cvv sopo wcel nn0ex exse 3pm3.2i ) ABCZABDZABEZABFZUFUIG
+      HIZBFZGJAUJKUIUKPLAUJBMNOZABQNABRZUGUIUMULABSNABUANATUBUHUCABTUDNUE $.
+  $}
+
+  ${
+    $( The predecessors of a nonnegative integer under ` < ` are the
+       nonnegative integers below it.  Compare ~ prednn0 .  This is set.mm
+       infrastructure for codes of terms and formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0frecspred $p |- ( N e. NN0 -> Pred ( < , NN0 , N ) = ( 0 ..^ N ) )
+        $=
+      ( cn0 wcel clt cpred cc0 c1 cmin co cfz cfzo prednn0 wceq nn0z fzoval syl
+      cz eqtr4d ) ABCZBDAEFAGHIJIZFAKIZALSAQCUATMANFAOPR $.
+  $}
+
+  ${
+    nn0frecs1.1 $e |- F = frecs ( < , NN0 , G ) $.
+    $( A function defined by recursion over all smaller nonnegative integers
+       is a function on ` NN0 ` .  Special case of ~ fpr1 .  This is set.mm
+       infrastructure for codes of terms and formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0frecs1 $p |- F Fn NN0 $=
+      ( cn0 clt wfr wpo wse w3a wfn nn0frecswf fpr1 ax-mp ) DEFDEGDEHIADJKDEABC
+      LM $.
+  $}
+
+  ${
+    nn0frecs2.1 $e |- F = frecs ( < , NN0 , G ) $.
+    $( The value of a function defined by recursion over all smaller
+       nonnegative integers at ` N ` is computed from its restriction to the
+       integers below ` N ` .  Special case of ~ fpr2 .  This is set.mm
+       infrastructure for codes of terms and formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0frecs2 $p |- ( N e. NN0 -> ( F ` N ) = ( N G ( F |` ( 0 ..^ N ) ) )
+        ) $=
+      ( cn0 wcel cfv clt cpred cres co cc0 cfzo wfr wpo wse w3a wceq nn0frecswf
+      fpr2 mpan nn0frecspred reseq2d oveq2d eqtrd ) CEFZCAGZCAEHCIZJZBKZCALCMKZ
+      JZBKEHNEHOEHPQUFUGUJRSEHABCDTUAUFUIULCBUFUHUKACUBUCUDUE $.
+  $}
+
+  ${
+    $d g x $.
+    $d D g x $.
+    $d F g x $.
+    $d N g x $.
+    nn0frecsval.1 $e |- F = frecs ( < , NN0 , ( x e. _V , g e. _V |-> C ) ) $.
+    nn0frecsval.2 $e |- ( ( x = N /\ g = ( F |` ( 0 ..^ N ) ) ) -> C = D ) $.
+    $( The value of a function defined by recursion over all smaller
+       nonnegative integers, given by an expression ` C ` in the argument ` x `
+       and the restriction ` g ` of the function to the integers below ` x ` .
+       This is the form used to compute recursive functions on codes.  This is
+       set.mm infrastructure for codes of terms and formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0frecsval $p |- ( ( N e. NN0 /\ D e. V ) -> ( F ` N ) = D ) $=
+      ( cn0 wcel wa cfv cc0 cfzo co cres cvv cmpo wceq nn0frecs2 simpl wfun wfn
+      adantr elexd nn0frecs1 fnfun ax-mp ovex resfunexg mp2an a1i simpr ovmpoga
+      eqid syl3anc eqtrd ) FJKZCGKZLZFEMZFENFOPZQZADRRBSZPZCUSVBVFTUTEVEFHUAUEV
+      AFRKVDRKZUTVFCTVAFJUSUTUBUFVGVAEUCZVCRKVGEJUDVHEVEHUGJEUHUINFOUJEVCRUKULU
+      MUSUTUNADFVDRRBCVEGIVEUPUOUQUR $.
+  $}
+
+  ${
+    $( The restriction of a function to the integers below ` N ` has the
+       value of the function at each smaller nonnegative integer.  Used to read
+       off earlier values in a recursion of the form of ~ nn0frecsval .  This
+       is set.mm infrastructure for codes of terms and formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0frecsres $p |- ( ( N e. NN0 /\ M e. NN0 /\ M < N ) -> ( ( F |` ( 0
+        ..^ N ) ) ` M ) = ( F ` M ) ) $=
+      ( cn0 wcel clt wbr w3a cc0 cfzo co cres wceq simp2 simp1 nn0zd simp3 3jca
+      cfv cz elfzo0z sylibr fvres syl ) CDEZBDEZBCFGZHZBICJKZEZBAUILSBASMUHUFCT
+      EZUGHUJUHUFUKUGUEUFUGNUHCUEUFUGOPUEUFUGQRBCUAUBBUIAUCUD $.
+  $}
+
+  ${
+    $d F n $.
+    $d G n $.
+    $d H n $.
+    nn0frecs3.1 $e |- F = frecs ( < , NN0 , G ) $.
+    $( A function on ` NN0 ` that satisfies the equation of a recursion over
+       all smaller nonnegative integers is the function defined by that
+       recursion.  Special case of ~ fpr3 .  This is set.mm infrastructure for
+       codes of terms and formulas, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nn0frecs3 $p |- ( ( H Fn NN0 /\ A. n e. NN0 ( H ` n ) = ( n G ( H |` (
+        0 ..^ n ) ) ) ) -> F = H ) $=
+      ( cv cfv cc0 cfzo co cres wceq cn0 wral wfn clt wcel nn0frecspred reseq2d
+      cpred oveq2d eqeq2d ralbiia wfr wpo wse w3a nn0frecswf fpr3 mpan sylan2br
+      wa ) AFZDGZUMDHUMIJZKZCJZLZAMNDMOZUNUMDMPUMTZKZCJZLZAMNZBDLZVCURAMUMMQZVB
+      UQUNVFVAUPUMCVFUTUODUMRSUAUBUCMPUDMPUEMPUFUGUSVDULVEUHAMPBCDEUIUJUK $.
+  $}
+
+  ${
+    $d n S $.
+    $( Strong induction on the nonnegative integers for sets:  a set of
+       nonnegative integers that contains every ` n ` whose smaller nonnegative
+       integers it contains is ` NN0 ` .  Special case of ~ frpoind .  This is
+       set.mm infrastructure for codes of terms and formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0frecsind $p |- ( ( S C_ NN0 /\ A. n e. NN0 ( ( 0 ..^ n ) C_ S -> n
+        e. S ) ) -> S = NN0 ) $=
+      ( cn0 wss cc0 cv cfzo co wcel wi wral wa cpred nn0frecspred sseq1d imbi1d
+      clt wceq ralbiia wfr wpo wse w3a nn0frecswf frpoind mpan sylan2br eqcomd
+      ) ACDZEBFZGHZADZUJAIZJZBCKZLCAUOUICQUJMZADZUMJZBCKZCARZURUNBCUJCIZUQULUMV
+      AUPUKAUJNOPSCQTCQUACQUBUCUIUSLUTUDBCAQUEUFUGUH $.
+  $}
+
+  ${
+    $d m n $.
+    $d m ph $.
+    nn0frecsinds.1 $e |- ( n e. NN0 -> ( A. m e. ( 0 ..^ n ) [. m / n ]. ph ->
+      ph ) ) $.
+    $( Strong induction on the nonnegative integers for a wff:  if ` ph `
+       holds at ` n ` whenever it holds at all smaller nonnegative integers ` m
+       ` , then it holds everywhere.  Special case of ~ frpoinsg .  Compare ~
+       nn0sinds .  This is set.mm infrastructure for codes of terms and
+       formulas, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0frecsinds $p |- A. n e. NN0 ph $=
+      ( cn0 clt wfr wpo wse w3a wral nn0frecswf cv wcel wsbc cpred wi cc0 cfzo
+      co nn0frecspred raleqdv imbi1d mpbird adantl frpoinsg ax-mp ) EFGEFHEFIJZ
+      ACEKLACBEFCMZENZACBMOZBEFUIPZKZAQZUHUJUNUKBRUISTZKZAQDUJUMUPAUJUKBULUOUIU
+      AUBUCUDUEUFUG $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

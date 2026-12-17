@@ -275810,6 +275810,339 @@ $)
       VHABDWOEFGHIJKLMVKVLWPWQWSWGTWHWIWJWK $.
   $}
 
+  ${
+    $d g h k u w x y A $.
+    $d g h k u w x y G $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y Z $.
+    $d g h k u w x y .(+) $.
+    $d g h k u w x y .~ $.
+    gafxorb.o $e |- .~ = { <. x , y >. | ( { x , y } C_ Y /\ E. g e. X ( g .(+)
+      x ) = y ) } $.
+    gafxorb.b $e |- X = ( Base ` G ) $.
+    gafxorb.z $e |- Z = { u e. Y | A. h e. X ( h .(+) u ) = u } $.
+    $( A point is fixed by every group element iff every point of its orbit
+       equals it.  Here ` Z ` is the set of fixed points, written as in ~
+       sylow2a .  Ported from theorem "MulAction.mem__fixedPoints'" in Lean's
+       Mathlib (Mathlib.GroupTheory.GroupAction.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxorb $p |- ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) -> ( A e. Z <-> A.
+        w e. [ A ] .~ w = A ) ) $=
+      ( vk wcel wa wceq cga co cv wral cec wb simpr crab eleq2i eqeq12d ralbidv
+      oveq2 id elrab3 bitrid syl wrex oveq1 eqeq1d cbvrexvw bitrdi adantr rspcv
+      gaorbel impcom adantll biimpd rexlimdva sylbid ralrimiv ex simplr gaelorb
+      eqcom wi adantlr eqeq1 mpd ralrimiva impbid bitrd ) FJLUAUBRZELRZSZEMRZIU
+      CZEFUBZETZIKUDZCUCZETZCEGUEZUDZWDWCWEWIUFWBWCUGWEEWFDUCZFUBZWNTZIKUDZDLUH
+      ZRWCWIMWREPUIWQWIDELWNETZWPWHIKWSWOWGWNEWNEWFFULWSUMUJUKUNUOUPWDWIWMWDWIW
+      MWDWISZWKCWLWTWJWLRZQUCZEFUBZWJTZQKUQZWKWDXAXEUFWIWDXAWGWJTZIKUQXEABEWJFG
+      HIJKLNOVDXFXDIQKWFXBTZWGXCWJWFXBEFURZUSUTVAVBWTXDWKQKWTXBKRZSZXDWKXJXDEWJ
+      TWKXJXCEWJWIXIXCETZWDXIWIXKWHXKIXBKXGWGXCEXHUSVCVEVFUSEWJVNVAVGVHVIVJVKWD
+      WMWIWDWMSZWHIKXLWFKRZSZWMWHWDWMXMVLXNWGWLRZWMWHVOWDXMXOWMABEWFFGHJKLNOVMV
+      PWKWHCWGWLWJWGEVQVCUPVRVSVKVTWA $.
+  $}
+
+  ${
+    $d g h k u w x y A $.
+    $d g h k u w x y G $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y Z $.
+    $d g h k u w x y .(+) $.
+    $d g h k u w x y .~ $.
+    gafxsn.o $e |- .~ = { <. x , y >. | ( { x , y } C_ Y /\ E. g e. X ( g .(+)
+      x ) = y ) } $.
+    gafxsn.b $e |- X = ( Base ` G ) $.
+    gafxsn.z $e |- Z = { u e. Y | A. h e. X ( h .(+) u ) = u } $.
+    $( A point is fixed by every group element iff its orbit is the
+       singleton of the point.  Lean states that the orbit is a subsingleton,
+       which is the same since the orbit contains the point.  This generalizes
+       ~ sylow2alem1 .  Ported from theorem
+       "MulAction.subsingleton__orbit__iff__mem__fixedPoints" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gafxsn $p |- ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) -> ( A e. Z <-> [ A
+        ] .~ = { A } ) ) $=
+      ( vw cga co wcel wceq wa cv cec wral csn gafxorb c0 wne wb gaorbn0 bitr4d
+      eqsn syl ) EIKQRSDKSUAZDLSPUBDTPDFUCZUDZUODUETZABPCDEFGHIJKLMNOUFUNUOUGUH
+      UQUPUIABDEFGIJKMNUJPUODULUMUK $.
+  $}
+
+  ${
+    $d g h k u w x y A $.
+    $d g h k u w x y G $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y Z $.
+    $d g h k u w x y .(+) $.
+    $d g h k u w x y .~ $.
+    gafxhash.o $e |- .~ = { <. x , y >. | ( { x , y } C_ Y /\ E. g e. X ( g
+      .(+) x ) = y ) } $.
+    gafxhash.b $e |- X = ( Base ` G ) $.
+    gafxhash.z $e |- Z = { u e. Y | A. h e. X ( h .(+) u ) = u } $.
+    $( A point is fixed by every group element iff its orbit has exactly one
+       element.  Ported from theorem
+       "MulAction.mem__fixedPoints__iff__card__orbit__eq__one" in Lean's
+       Mathlib (Mathlib.GroupTheory.GroupAction.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxhash $p |- ( ( .(+) e. ( G GrpAct Y ) /\ A e. Y ) -> ( A e. Z <-> (
+        # ` [ A ] .~ ) = 1 ) ) $=
+      ( wcel wa wceq adantr cvv cga co cec csn chash cfv c1 gafxsn simpr fveq2d
+      hashsng syl eqtrd gaorbself gaset wer gaorber ecss ssexd hash1elsn impbid
+      ex bitrd ) EIKUAUBPZDKPZQZDLPDFUCZDUDZRZVGUEUFZUGRZABCDEFGHIJKLMNOUHVFVIV
+      KVFVIVKVFVIQZVJVHUEUFZUGVLVGVHUEVFVIUIUJVFVMUGRZVIVFVEVNVDVEUIDKUKULSUMVB
+      VFVKVIVFVKQVGDTVFVKUIVFDVGPVKABDEFGIJKMNUNSVFVGTPVKVFVGKTVDKTPVEEIKUOSVFD
+      FKVDKFUPVEABEFGIJKMNUQSURUSSUTVBVAVC $.
+  $}
+
+  ${
+    $d g h k u w x y A $.
+    $d g h k u w x y H $.
+    $d g h k u w x y S $.
+    $d g h k u w x y X $.
+    $d g h k u w x y .(+) $.
+    gafxsta.h $e |- H = { u e. X | ( u .(+) A ) = A } $.
+    $( A point is fixed by every element of a subset ` S ` of the group, for
+       example a subgroup, iff ` S ` is contained in the stabilizer ` H ` of
+       the point, as in ~ gastacl .  Ported from theorem
+       "MulAction.mem__fixedPoints__iff__le__stabilizer" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.FixedPoints).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxsta $p |- ( S C_ X -> ( A. h e. S ( h .(+) A ) = A <-> S C_ H ) )
+        $=
+      ( wss cv co wceq wral crab wa sseq2i ssrab oveq1 eqeq1d cbvralvw anbi2i
+      3bitri baibr ) DFIZDGIZEJZBCKZBLZEDMZUDDAJZBCKZBLZAGNZIUEULADMZOUEUIOFUMD
+      HPULAGDQUNUIUEULUHAEDUJUFLUKUGBUJUFBCRSTUAUBUC $.
+  $}
+
+  ${
+    $d g h k u w x y G $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y .0. $.
+    $d g h k u w x y .(+) $.
+    gafxby1.zero $e |- .0. = ( 0g ` G ) $.
+    $( Every point is fixed by the identity element.  Ported from theorem
+       "MulAction.fixedBy__one__eq__univ" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.FixedPoints).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxby1 $p |- ( .(+) e. ( G GrpAct Y ) -> { u e. Y | ( .0. .(+) u ) = u
+        } = Y ) $=
+      ( cga co wcel cv wceq crab wral gagrpid ralrimiva rabid2 sylibr eqcomd )
+      BCDGHIZDEAJZBHTKZADLZSUAADMDUBKSUAADTBCDEFNOUAADPQR $.
+  $}
+
+  ${
+    $d g h k u w x y B $.
+    $d g h k u w x y G $.
+    $d g h k u w x y N $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y .(+) $.
+    gafxbyinv.b $e |- X = ( Base ` G ) $.
+    gafxbyinv.n $e |- N = ( invg ` G ) $.
+    $( A group element and its inverse fix the same points.  Ported from
+       theorem "MulAction.fixedBy__inv" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.FixedPoints).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxbyinv $p |- ( ( .(+) e. ( G GrpAct Y ) /\ B e. X ) -> { u e. Y | (
+        ( N ` B ) .(+) u ) = u } = { u e. Y | ( B .(+) u ) = u } ) $=
+      ( cga co wcel wa cfv cv wceq wb simpl adantr simplr simpr syl13anc bitrdi
+      gainveq eqcom rabbidva ) CDGJKLZBFLZMZBENAOZCKUJPZBUJCKZUJPZAGUIUJGLZMZUK
+      UJULPZUMUOUGUHUNUNUKUPQUIUGUNUGUHRSUGUHUNTUIUNUAZUQBUJUJCDEFGHIUDUBUJULUE
+      UCUF $.
+  $}
+
+  ${
+    $d g h k u w x y B $.
+    $d g h k u w x y C $.
+    $d g h k u w x y G $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y .+ $.
+    $d g h k u w x y .(+) $.
+    gafxbymul.b $e |- X = ( Base ` G ) $.
+    gafxbymul.p $e |- .+ = ( +g ` G ) $.
+    $( A point fixed by two group elements is fixed by their product.
+       Ported from theorem "MulAction.fixedBy__mul" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.FixedPoints).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxbymul $p |- ( ( .(+) e. ( G GrpAct Y ) /\ B e. X /\ C e. X ) -> ( {
+        u e. Y | ( B .(+) u ) = u } i^i { u e. Y | ( C .(+) u ) = u } ) C_ { u
+        e. Y | ( ( B .+ C ) .(+) u ) = u } ) $=
+      ( cga co wcel w3a cv wceq crab cin wa inrab simpll1 simpll2 simpll3 gaass
+      simplr syl13anc simprr oveq2d simprl 3eqtrd ex ss2rabdv eqsstrid ) EFHKLM
+      ZBGMZCGMZNZBAOZELZURPZAHQCURELZURPZAHQRUTVBSZAHQBCDLURELZURPZAHQUTVBAHTUQ
+      VCVEAHUQURHMZSZVCVEVGVCSZVDBVAELZUSURVHUNUOUPVFVDVIPUNUOUPVFVCUAUNUOUPVFV
+      CUBUNUOUPVFVCUCUQVFVCUEBCURDEFGHIJUDUFVHVAURBEVGUTVBUGUHVGUTVBUIUJUKULUM
+      $.
+  $}
+
+  ${
+    $d g h k u w x y A $.
+    $d g h k u w x y B $.
+    $d g h k u w x y G $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y .(+) $.
+    gafxbyga.b $e |- X = ( Base ` G ) $.
+    $( Acting with a group element keeps a point in the set of points fixed
+       by that element, and only points of this set are mapped into it.  Ported
+       from theorem "MulAction.smul__mem__fixedBy__iff__mem__fixedBy" in Lean's
+       Mathlib (Mathlib.GroupTheory.GroupAction.FixedPoints).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxbyga $p |- ( ( .(+) e. ( G GrpAct Y ) /\ ( B e. X /\ A e. Y ) ) ->
+        ( ( B .(+) A ) e. { u e. Y | ( B .(+) u ) = u } <-> A e. { u e. Y | ( B
+        .(+) u ) = u } ) ) $=
+      ( cga co wcel wa wceq cv wb syl oveq2 id eqeq12d elrab3 crab simpl simprl
+      cxp wf gaf simprr fovcdmd galcan syl13anc 3bitr4d ) DEGIJKZCFKZBGKZLZLZCC
+      BDJZDJZUQMZUQBMZUQCANZDJZVAMZAGUAZKZBVDKZUPULUMUQGKZUNUSUTOULUOUBZULUMUNU
+      CZUPCBGFGDUPULFGUDGDUEVHDEFGHUFPVIULUMUNUGZUHZVJCUQBDEFGHUIUJUPVGVEUSOVKV
+      CUSAUQGVAUQMZVBURVAUQVAUQCDQVLRSTPUPUNVFUTOVJVCUTABGVABMZVBUQVABVABCDQVMR
+      STPUK $.
+  $}
+
+  ${
+    $d g h k u w x y A $.
+    $d g h k u w x y B $.
+    $d g h k u w x y G $.
+    $d g h k u w x y N $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y .(+) $.
+    gafxbyga2.b $e |- X = ( Base ` G ) $.
+    gafxbyga2.n $e |- N = ( invg ` G ) $.
+    $( Acting with the inverse of a group element keeps a point in the set
+       of points fixed by that element, and only points of this set are mapped
+       into it.  Ported from theorem
+       "MulAction.smul__inv__mem__fixedBy__iff__mem__fixedBy" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.FixedPoints).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxbyga2 $p |- ( ( .(+) e. ( G GrpAct Y ) /\ ( B e. X /\ A e. Y ) ) ->
+        ( ( ( N ` B ) .(+) A ) e. { u e. Y | ( B .(+) u ) = u } <-> A e. { u e.
+        Y | ( B .(+) u ) = u } ) ) $=
+      ( cga co wcel wa wceq crab syl syl2anc jca eleq2d cfv cv simpl cgrp gagrp
+      wb simprl grpinvcl simprr gafxbyga gafxbyinv 3bitr3d ) DEHKLMZCGMZBHMZNZN
+      ZCFUAZBDLZURAUBZDLUTOAHPZMZBVAMZUSCUTDLUTOAHPZMBVDMUQUMURGMZUONZNVBVCUFUQ
+      UMVFUMUPUCZUQVEUOUQEUDMZUNVEUQUMVHVGDEHUEQUMUNUOUGZGEFCIJUHRUMUNUOUISSABU
+      RDEGHIUJQUQVAVDUSUQUMUNVAVDOVGVIACDEFGHIJUKRZTUQVAVDBVJTUL $.
+  $}
+
+  ${
+    $d g h k u w x y G $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y Z $.
+    $d g h k u w x y .(+) $.
+    gafxiin.b $e |- X = ( Base ` G ) $.
+    gafxiin.z $e |- Z = { u e. Y | A. h e. X ( h .(+) u ) = u } $.
+    $( The set ` Z ` of points fixed by every group element, written as in ~
+       sylow2a , is the intersection of the sets of points fixed by each group
+       element.  Ported from theorem "MulAction.fixed__eq__iInter__fixedBy" in
+       Lean's Mathlib (Mathlib.GroupTheory.GroupAction.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gafxiin $p |- ( .(+) e. ( G GrpAct Y ) -> Z = |^|_ h e. X { u e. Y | (
+        h .(+) u ) = u } ) $=
+      ( cga co wcel cv wceq wral crab ciin c0 wne syl cgrp gagrp grpbn0 eqtr4id
+      iinrab ) BDFJKLZGCMAMZBKUGNZCEOAFPZCEUHAFPQZIUFERSZUJUINUFDUALUKBDFUBEDHU
+      CTUHCAEFUETUD $.
+  $}
+
+  ${
+    $d g h k u w x y A $.
+    $d g h k u w x y B $.
+    $d g h k u w x y G $.
+    $d g h k u w x y X $.
+    $d g h k u w x y Y $.
+    $d g h k u w x y .(+) $.
+    $d g h k u w x y .~ $.
+    gaorbdisj.o $e |- .~ = { <. x , y >. | ( { x , y } C_ Y /\ E. g e. X ( g
+      .(+) x ) = y ) } $.
+    gaorbdisj.b $e |- X = ( Base ` G ) $.
+    $( Two orbits are either equal or disjoint.  Ported from theorem
+       "MulAction.orbit.eq__or__disjoint" in Lean's Mathlib
+       (Mathlib.GroupTheory.GroupAction.Blocks).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gaorbdisj $p |- ( .(+) e. ( G GrpAct Y ) -> ( [ A ] .~ = [ B ] .~ \/ (
+        [ A ] .~ i^i [ B ] .~ ) = (/) ) ) $=
+      ( cga co wcel wer cec wceq cin c0 wo gaorber erdisj syl ) EHJMNOJFPCFQZDF
+      QZRUEUFSTRUAABEFGHIJKLUBCDFJUCUD $.
+  $}
+
+  ${
+    $d g h k u w x y A $.
+    $d g h k u w x y F $.
+    $d g h k u w x y G $.
+    $d g h k u w x y X $.
+    $d g h k u w x y .+ $.
+    $d g h k u w x y .~ $.
+    gaidorb.b $e |- X = ( Base ` G ) $.
+    gaidorb.p $e |- .+ = ( +g ` G ) $.
+    gaidorb.f $e |- F = ( x e. X , y e. X |-> ( x .+ y ) ) $.
+    gaidorb.o $e |- .~ = { <. x , y >. | ( { x , y } C_ X /\ E. g e. X ( g F x
+      ) = y ) } $.
+    $( The left regular action of a group on itself, as in ~ gaid2 , is
+       transitive: the orbit of every element is the whole group.  Ported from
+       theorem "MulAction.Regular.isPretransitive" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Action.Pretransitive).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gaidorb $p |- ( ( G e. Grp /\ A e. X ) -> [ A ] .~ = X ) $=
+      ( vw vh wcel co cv wceq syl2anc cgrp cec cga wer gaid2 adantr gaorber syl
+      ecss wrex csg cfv simpll simpr simplr eqid grpsubcl syl3anc oveq12 ovmpoa
+      wa ovex grpnpcan eqtrd oveq1 eqeq1d rspcev wb gaorbel mpbird ssrdv eqssd
+      ex ) HUAPZCIPZVAZCEUBZIVPCEIVPGHIUCQPZIEUDVNVRVOABDGHIJKLUEUFZABGEFHIIMJU
+      GUHUIVPNIVQVPNRZIPZVTVQPZVPWAVAZWBORZCGQZVTSZOIUJZWCVTCHUKULZQZIPZWICGQZV
+      TSZWGWCVNWAVOWJVNVOWAUMZVPWAUNZVNVOWAUOZIHWHVTCJWHUPZUQURZWCWKWICDQZVTWCW
+      JVOWKWRSWQWOABWICIIARZBRZDQWRGWSWIWTCDUSLWICDVBUTTWCVNWAVOWRVTSWMWNWOIDHW
+      HVTCJKWPVCURVDWFWLOWIIWDWISWEWKVTWDWICGVEVFVGTWCVRVOWBWGVHVPVRWAVSUFWOABC
+      VTGEFOHIIMJVITVJVMVKVL $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

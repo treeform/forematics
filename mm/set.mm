@@ -688223,6 +688223,96 @@ $)
   $}
 
   ${
+    $d x K $.
+    $d x L $.
+    $d x M $.
+    $( The characteristic function of a set of three nonnegative integers is
+       primitive recursive:  ~ lsetpelpair , ~ lsetpelsn and ~ lsetpelun with
+       constant functions.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamndectp $p |- ( ( K e. NN0 /\ L e. NN0 /\ M e. NN0 ) -> ( x e. NN0
+        |-> if ( x e. { K , L , M } , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 wcel w3a cv ctp c1 cc0 cif cpr csn cprimrec a1i primrecmptconst syl
+      cmpt syl2anc cun wceq df-tp eleq2i ifbi ax-mp mpteq2ia primrecmptid simp1
+      wb simp2 lsetpelpair syl3anc simp3 lsetpelsn lsetpelun eqeltrid ) BEFZCEF
+      ZDEFZGZAEAHZBCDIZFZJKLZSAEVBBCMZDNZUAZFZJKLZSZOAEVEVJVEVJUBZVBEFVDVIUJVLV
+      CVHVBBCDUCUDVDVIJKUEUFPUGVAAEVBVFFJKLSOFZAEVBVGFJKLSOFZVKOFVAAEVBSOFZAEBS
+      OFZAECSOFZVMVOVAAUHPZVAURVPURUSUTUIABQRVAUSVQURUSUTUKACQRAVBBCULUMVAVOAED
+      SOFZVNVRVAUTVSURUSUTUNADQRAVBDUOTAVBVFVGUPTUQ $.
+  $}
+
+  ${
+    $d x K $.
+    $d x L $.
+    $( The characteristic function of a set of two nonnegative integers is
+       primitive recursive:  ~ lsetpelpair , ~ lsetpelsn and ~ lsetpelun with
+       constant functions.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamndecpr2 $p |- ( ( K e. NN0 /\ L e. NN0 ) -> ( x e. NN0 |-> if ( x e.
+        { K , L } , 1 , 0 ) ) e. PrimRec ) $=
+      ( cn0 wcel wa cv cprimrec cpr c1 cc0 cif primrecmptid a1i primrecmptconst
+      cmpt simpl syl simpr lsetpelpair syl3anc ) BDEZCDEZFZADAGZPHEZADBPHEZADCP
+      HEZADUEBCIEJKLPHEUFUDAMNUDUBUGUBUCQABORUDUCUHUBUCSACORAUEBCTUA $.
+  $}
+
+  ${
+    $( The characteristic function of PA minus ~ df-pamn is primitive
+       recursive:  the equality axioms are decided by ~ rzndeceqpr , and the
+       other axioms form a finite set of constants.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamndecpr $p |- ( p e. NN0 |-> if ( p e. PAmn , 1 , 0 ) ) e. PrimRec $=
+      ( cn0 wcel c1 cc0 cif cmpt cfv czeron cpln co ceqn caln cltn cun cprimrec
+      cmun sselii lsetpelun mp2an cv cpamn ceqthn cbvar ctp corn cann cexn cimn
+      c2 conen cnltn cpr wceq df-pamn eleq2i ifbi ax-mp a1i mpteq2ia rzndeceqpr
+      csform sformss pamnadd0sf pamnaddasssf pamnaddcomsf pamndectp pamnaddeqsf
+      wb mp3an pamn0lesf pamn0lt1sf pamn1lesf pamnaddltsf pamnmul0sf pamnmul1sf
+      pamnmulasssf pamnmulcomsf pamnmulltsf pamndistrsf pamnltirrsf pamnlttrisf
+      pamnlttrsf pamndecpr2 eqeltri ) ABAUAZUBCZDEFZGABWFUCEUDHZIJKWILKMHZUJUDH
+      ZDUDHZJKWIJKWKWLWIJKZJKLKMHMHMHZWMWIWLJKLKMHMHZUEZWLWINKZWIWLNKZWIWLLKUFK
+      WKWIJKZWLLKUGKUHHUIKMHMHZIWINKZIWILKUFKMHZIUKNKZUEZOZXAUKWINKUKWILKUFKUIK
+      MHZWKWLNKZWSWMNKUIKMHMHMHZWIIQKILKMHZUEZOZWIUKQKWILKMHZWKWLQKZWIQKWKWLWIQ
+      KZQKLKMHMHMHZXNWIWLQKLKMHMHZUEZOZXGXAUGKWKWIQKZXNNKUIKMHMHMHZWKWMQKXMXSJK
+      LKMHMHMHZWIWIULKMHZUEZOZXGWQUGKWKWINKUIKMHMHMHZWQWLWILKWRUFKUFKMHMHZUMZOZ
+      OZCZDEFZGZPABWHYKWHYKUNZWFBCWGYJVIYMUBYIWFUOUPWGYJDEUQURUSUTABWFUCCDEFGPC
+      ABWFYHCDEFGPCZYLPCAVAABWFYDCDEFGPCZABWFYGCDEFGPCZYNABWFXRCDEFGPCZABWFYCCD
+      EFGPCZYOABWFXKCDEFGPCZABWFXQCDEFGPCZYQABWFXECDEFGPCZABWFXJCDEFGPCZYSABWFW
+      PCDEFGPCZABWFXDCDEFGPCZUUAWJBCWNBCWOBCUUCEVBHZBWJEVCZVDRUUEBWNUUFVERUUEBW
+      OUUFVFRAWJWNWOVGVJWTBCXBBCXCBCUUDUUEBWTUUFVHRUUEBXBUUFVKRUUEBXCUUFVLRAWTX
+      BXCVGVJAWFWPXDSTXFBCXHBCXIBCUUBUUEBXFUUFVMRUUEBXHUUFVNRUUEBXIUUFVORAXFXHX
+      IVGVJAWFXEXJSTXLBCXOBCXPBCYTUUEBXLUUFVPRUUEBXOUUFVQRUUEBXPUUFVRRAXLXOXPVG
+      VJAWFXKXQSTXTBCYABCYBBCYRUUEBXTUUFVSRUUEBYAUUFVTRUUEBYBUUFWARAXTYAYBVGVJA
+      WFXRYCSTYEBCYFBCYPUUEBYEUUFWCRUUEBYFUUFWBRAYEYFWDTAWFYDYGSTAWFUCYHSTWE $.
+  $}
+
+  ${
+    $d p t x $.
+    $( PA minus ~ df-pamn is decidable:  some primitive recursive function
+       is ` 1 ` exactly at its members, namely ~ pamndecpr .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamndecex $p |- E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. PAmn
+        , 1 , 0 ) $=
+      ( vx cn0 cv cpamn wcel c1 cc0 cif cmpt cprimrec cfv wceq wral eleq1 ifbid
+      wrex cbvmptv pamndecpr eqeltri eqid 1ex c0ex ifex fvmpt rgen fveq1 eqeq1d
+      ralbidv rspcev mp2an ) CDCEZFGZHIJZKZLGBEZUPMZUQFGZHIJZNZBDOZUQAEZMZUTNZB
+      DOZALRUPBDUTKLCBDUOUTUMUQNUNUSHIUMUQFPQZSBTUAVABDCUQUOUTDUPVGUPUBUSHIUCUD
+      UEUFUGVFVBAUPLVCUPNZVEVABDVHVDURUTUQVCUPUHUIUJUKUL $.
+  $}
+
+  ${
     $d d D $.
     $( The conclusion accessor ` DConcn ` of a positive integer.  AI
        generated: this statement, its proof and this description were written

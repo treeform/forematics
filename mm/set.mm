@@ -325323,6 +325323,68 @@ $)
   $}
 
   ${
+    lmodcombo.v $e |- V = ( Base ` W ) $.
+    lmodcombo.p $e |- .+ = ( +g ` W ) $.
+    lmodcombo.t $e |- .x. = ( .s ` W ) $.
+    lmodcombo.f $e |- F = ( Scalar ` W ) $.
+    lmodcombo.k $e |- K = ( Base ` F ) $.
+    lmodcombo.q $e |- .+^ = ( +g ` F ) $.
+    lmodcombo.u $e |- .1. = ( 1r ` F ) $.
+    lmodcombo.w $e |- ( ph -> W e. LMod ) $.
+    lmodcombo.a $e |- ( ph -> A e. K ) $.
+    lmodcombo.b $e |- ( ph -> B e. K ) $.
+    lmodcombo.h $e |- ( ph -> ( A .+^ B ) = .1. ) $.
+    lmodcombo.x $e |- ( ph -> X e. V ) $.
+    $( The scalar products of a vector with two scalars adding up to one add
+       up to the vector.  Compare ~ lmodvsadd1sub .  Ported from theorem
+       "Convex.combo__self" in Lean's Mathlib (Mathlib.Algebra.Module.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lmodcombo $p |- ( ph -> ( ( A .x. X ) .+ ( B .x. X ) ) = X ) $=
+      ( clmod wcel wceq lmodvsdir syl13anc oveq1d lmodvs1 syl2anc eqtrd eqtr3d
+      co ) ABCEUOZLFUOZBLFUOCLFUODUOZLAKUEUFZBIUFCIUFLJUFZUQURUGTUAUBUDDEBCFHIJ
+      KLMNPOQRUHUIAUQGLFUOZLAUPGLFUCUJAUSUTVALUGTUDFGHJKLMPOSUKULUMUN $.
+  $}
+
+  ${
+    lmodcombosub.v $e |- V = ( Base ` W ) $.
+    lmodcombosub.p $e |- .+ = ( +g ` W ) $.
+    lmodcombosub.m $e |- .- = ( -g ` W ) $.
+    lmodcombosub.t $e |- .x. = ( .s ` W ) $.
+    lmodcombosub.f $e |- F = ( Scalar ` W ) $.
+    lmodcombosub.k $e |- K = ( Base ` F ) $.
+    lmodcombosub.q $e |- .+^ = ( +g ` F ) $.
+    lmodcombosub.u $e |- .1. = ( 1r ` F ) $.
+    lmodcombosub.w $e |- ( ph -> W e. LMod ) $.
+    lmodcombosub.a $e |- ( ph -> A e. K ) $.
+    lmodcombosub.b $e |- ( ph -> B e. K ) $.
+    lmodcombosub.h $e |- ( ph -> ( A .+^ B ) = .1. ) $.
+    lmodcombosub.x $e |- ( ph -> X e. V ) $.
+    lmodcombosub.y $e |- ( ph -> Y e. V ) $.
+    $( A combination of two vectors with scalars adding up to one, written
+       as the second scalar times the difference plus the first vector.
+       Compare ~ lmodcombo .  Ported from theorem
+       "Convex.combo__eq__smul__sub__add" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmodcombosub $p |- ( ph -> ( ( A .x. X ) .+ ( B .x. Y ) ) = ( ( B .x. (
+        Y .- X ) ) .+ X ) ) $=
+      ( co lmodsubdi lmodcombo eqcomd oveq12d cabl wcel wceq clmod syl lmodvscl
+      lmodabl syl3anc ablsubaddcan syl13anc ablcom 3eqtrd ) ACNMJUIFUIZMDUIZBMF
+      UIZCNFUIZDUIZAVGVICMFUIZJUIZVHVKDUIZDUIZVIVHDUIZVJAVFVLMVMDACFHIJKLNMORST
+      QUCUEUHUGUJAVMMABCDEFGHIKLMOPRSTUAUBUCUDUEUFUGUKULUMALUNUOZVIKUOZVHKUOZVK
+      KUOZVNVOUPALUQUOZVPUCLUTURZAVTCIUOZNKUOVQUCUEUHCFHIKLNOSRTUSVAZAVTBIUOMKU
+      OZVRUCUDUGBFHIKLMOSRTUSVAZAVTWBWDVSUCUEUGCFHIKLMOSRTUSVAKDLJVIVHVKOPQVBVC
+      AVPVQVRVOVJUPWAWCWEKDLVIVHOPVDVAVEUL $.
+  $}
+
+  ${
     lmodvscom.v $e |- V = ( Base ` W ) $.
     lmodvscom.t $e |- .x. = ( .s ` W ) $.
     lmodvscom.f $e |- F = ( Scalar ` W ) $.

@@ -576093,6 +576093,717 @@ $)
       ) $.
   $}
 
+  ${
+    $d g n x $.
+    $d g x N $.
+    $d n N $.
+    $( Unfolding of the recursion ~ df-flv defining the levels of a number:
+       the value of ` FLv ` at a nonnegative integer ` N ` , computed from the
+       values of ` FLv ` below ` N ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flvval $p |- ( N e. NN0 -> ( FLv ` N ) = if ( ( CTag ` N ) < 4 , ( (
+        TLv ` ( CFst ` N ) ) i^i ( TLv ` ( CSnd ` N ) ) ) , if ( ( N = T.n \/ N
+        = F.n ) , NN0 , if ( ( ( CTag ` N ) = 6 \/ ( CTag ` N ) = 7 ) , ( ( (
+        FLv |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) i^i ( ( FLv |` ( 0 ..^ N ) ) ` (
+        CSnd ` N ) ) ) , if ( ( ( CTag ` N ) = 8 \/ ( CTag ` N ) = 9 ) , { n e.
+        NN0 | ( n + 1 ) e. ( ( FLv |` ( 0 ..^ N ) ) ` ( CArg ` N ) ) } , (/) )
+        ) ) ) ) $=
+      ( vx vg cn0 wcel cctag cfv c4 clt ccfst ctlv cin wceq wo c0 fveq2d eqeq1d
+      cif ifex wbr ccsnd ctopn0 cbotn0 c6 c7 cflv cc0 cfzo co c8 c9 cv c1 caddc
+      cres ccarg crab cvv fvex inex1 nn0ex rabex df-flv wa simpl breq1d ineq12d
+      0ex orbi12d simpr fveq12d rabbidv ifbieq1d ifbieq12d ifbieq2d nn0frecsval
+      eleq2d mpan2 ) BEFBGHZIJUAZBKHZLHZBUBHZLHZMZBUCNZBUDNZOZEVTUENZVTUFNZOZWB
+      UGUHBUIUJUPZHZWDWMHZMZVTUKNZVTULNZOZAUMUNUOUJZBUQHZWMHZFZAEURZPSZSZSZSZUS
+      FBUGHXHNWAWFXGWCWEWBLUTVAWIEXFVBWLWPXEWNWOWBWMUTVAWSXDPXCAEVBVCVITTTTCCUM
+      ZGHZIJUAZXIKHZLHZXIUBHZLHZMZXIUCNZXIUDNZOZEXJUENZXJUFNZOZXLDUMZHZXNYCHZMZ
+      XJUKNZXJULNZOZWTXIUQHZYCHZFZAEURZPSZSZSZSXHDUGBUSCDAVDXIBNZYCWMNZVEZXKWAX
+      PYPWFXGYSXJVTIJYSXIBGYQYRVFZQZVGYSXMWCXOWEYSXLWBLYSXIBKYTQZQYSXNWDLYSXIBU
+      BYTQZQVHYSXSWIYOXFEYSXQWGXRWHYSXIBUCYTRYSXIBUDYTRVJYSYBWLYFYNWPXEYSXTWJYA
+      WKYSXJVTUEUUARYSXJVTUFUUARVJYSYDWNYEWOYSXLWBYCWMYQYRVKZUUBVLYSXNWDYCWMUUD
+      UUCVLVHYSYIWSYMXDPYSYGWQYHWRYSXJVTUKUUARYSXJVTULUUARVJYSYLXCAEYSYKXBWTYSY
+      JXAYCWMUUDYSXIBUQYTQVLVRVMVNVOVPVOVQVS $.
+  $}
+
+  ${
+    $d n A $.
+    $d n B $.
+    $( The levels of the code ` ( A =n B ) ` of an equation are the common
+       levels of the two terms.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flveq $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FLv ` ( A =n B ) ) = ( (
+        TLv ` A ) i^i ( TLv ` B ) ) ) $=
+      ( vn cn0 wcel wa ceqn co cflv cfv ccfst ctlv ccsnd cin wceq syl2anc eqtrd
+      wo cif fveq2d cctag c4 clt wbr ctopn0 cbotn0 c6 c7 cc0 cfzo cres c8 c9 cv
+      c1 caddc ccarg crab c0 simpl fceqnn0 flvval syl fceqtaglt iftrued fceqfst
+      simpr fceqsnd ineq12d ) ADEZBDEZFZABGHZIJZVMKJZLJZVMMJZLJZNZALJZBLJZNVLVN
+      VMUAJZUBUCUDZVSVMUEOVMUFORDWBUGOWBUHORVOIUIVMUJHUKZJVQWDJNWBULOWBUMORCUNU
+      OUPHVMUQJWDJECDURUSSSSZSZVSVLVMDEZVNWFOVLVJVKWGVJVKUTZVJVKVGZABVAPCVMVBVC
+      VLWCVSWEVLVJVKWCWHWIABVDPVEQVLVPVTVRWAVLVOALVLVJVKVOAOWHWIABVFPTVLVQBLVLV
+      JVKVQBOWHWIABVHPTVIQ $.
+  $}
+
+  ${
+    $d n A $.
+    $d n B $.
+    $( The levels of the code ` ( A =/=n B ) ` of a negated equation are the
+       common levels of the two terms.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flvne $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FLv ` ( A =/=n B ) ) = ( (
+        TLv ` A ) i^i ( TLv ` B ) ) ) $=
+      ( vn cn0 wcel wa cnen co cflv cfv ccfst ctlv ccsnd cin wceq syl2anc eqtrd
+      wo cif fveq2d cctag c4 clt wbr ctopn0 cbotn0 c6 c7 cc0 cfzo cres c8 c9 cv
+      c1 caddc ccarg crab c0 simpl fcnenn0 flvval syl fcnetaglt iftrued fcnefst
+      simpr fcnesnd ineq12d ) ADEZBDEZFZABGHZIJZVMKJZLJZVMMJZLJZNZALJZBLJZNVLVN
+      VMUAJZUBUCUDZVSVMUEOVMUFORDWBUGOWBUHORVOIUIVMUJHUKZJVQWDJNWBULOWBUMORCUNU
+      OUPHVMUQJWDJECDURUSSSSZSZVSVLVMDEZVNWFOVLVJVKWGVJVKUTZVJVKVGZABVAPCVMVBVC
+      VLWCVSWEVLVJVKWCWHWIABVDPVEQVLVPVTVRWAVLVOALVLVJVKVOAOWHWIABVFPTVLVQBLVLV
+      JVKVQBOWHWIABVHPTVIQ $.
+  $}
+
+  ${
+    $d n A $.
+    $d n B $.
+    $( The levels of the code ` ( A <n B ) ` of an order comparison are the
+       common levels of the two terms.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flvlt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FLv ` ( A <n B ) ) = ( (
+        TLv ` A ) i^i ( TLv ` B ) ) ) $=
+      ( vn cn0 wcel wa cltn co cflv cfv ccfst ctlv ccsnd cin wceq syl2anc eqtrd
+      wo cif fveq2d cctag c4 clt wbr ctopn0 cbotn0 c6 c7 cc0 cfzo cres c8 c9 cv
+      c1 caddc ccarg crab c0 simpl fcltnn0 flvval syl fclttaglt iftrued fcltfst
+      simpr fcltsnd ineq12d ) ADEZBDEZFZABGHZIJZVMKJZLJZVMMJZLJZNZALJZBLJZNVLVN
+      VMUAJZUBUCUDZVSVMUEOVMUFORDWBUGOWBUHORVOIUIVMUJHUKZJVQWDJNWBULOWBUMORCUNU
+      OUPHVMUQJWDJECDURUSSSSZSZVSVLVMDEZVNWFOVLVJVKWGVJVKUTZVJVKVGZABVAPCVMVBVC
+      VLWCVSWEVLVJVKWCWHWIABVDPVEQVLVPVTVRWAVLVOALVLVJVKVOAOWHWIABVFPTVLVQBLVLV
+      JVKVQBOWHWIABVHPTVIQ $.
+  $}
+
+  ${
+    $d n A $.
+    $d n B $.
+    $( The levels of the code ` ( A -.<n B ) ` of a negated order comparison
+       are the common levels of the two terms.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flvnlt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FLv ` ( A -.<n B ) ) = ( (
+        TLv ` A ) i^i ( TLv ` B ) ) ) $=
+      ( vn cn0 wcel wa cnltn co cflv cfv ccfst ctlv ccsnd cin wceq wo cif eqtrd
+      syl2anc fveq2d cctag c4 clt wbr ctopn0 cbotn0 c6 c7 cfzo cres c8 c9 cv c1
+      cc0 caddc ccarg crab c0 simpl fcnltnn0 flvval fcnlttaglt iftrued fcnltfst
+      simpr syl fcnltsnd ineq12d ) ADEZBDEZFZABGHZIJZVMKJZLJZVMMJZLJZNZALJZBLJZ
+      NVLVNVMUAJZUBUCUDZVSVMUEOVMUFOPDWBUGOWBUHOPVOIUOVMUIHUJZJVQWDJNWBUKOWBULO
+      PCUMUNUPHVMUQJWDJECDURUSQQQZQZVSVLVMDEZVNWFOVLVJVKWGVJVKUTZVJVKVFZABVASCV
+      MVBVGVLWCVSWEVLVJVKWCWHWIABVCSVDRVLVPVTVRWAVLVOALVLVJVKVOAOWHWIABVESTVLVQ
+      BLVLVJVKVQBOWHWIABVHSTVIR $.
+  $}
+
+  ${
+    $( Every nonnegative integer is a level of the code ` T.n ` of true .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    flvtop $p |- ( FLv ` T.n ) = NN0 $=
+      ( vn ctopn0 cflv cfv wceq cbotn0 wo cn0 cctag c6 c7 ccfst cc0 cfzo co cin
+      wcel cif ctlv eqtri cres ccsnd c8 c9 cv c1 caddc ccarg crab c0 c4 clt wbr
+      fctopnn0 flvval ax-mp fctoptagnlt iffalsei eqid orci iftruei ) BCDZBBEZBF
+      EZGZHBIDZJEVFKEGBLDZCMBNOUAZDBUBDZVHDPVFUCEVFUDEGAUEUFUGOBUHDVHDQAHUIUJRR
+      ZRZHVBVFUKULUMZVGSDVISDPZVKRZVKBHQVBVNEUNABUOUPVLVMVKUQURTVEHVJVCVDBUSUTV
+      AT $.
+  $}
+
+  ${
+    $( Every nonnegative integer is a level of the code ` F.n ` of false .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    flvbot $p |- ( FLv ` F.n ) = NN0 $=
+      ( vn cbotn0 cflv cfv ctopn0 wceq wo cn0 cctag c6 c7 ccfst cc0 cfzo co cin
+      wcel cif ctlv eqtri cres ccsnd c8 c9 cv c1 caddc ccarg crab c0 c4 clt wbr
+      fcbotnn0 flvval ax-mp fcbottagnlt iffalsei eqid olci iftruei ) BCDZBEFZBB
+      FZGZHBIDZJFVFKFGBLDZCMBNOUAZDBUBDZVHDPVFUCFVFUDFGAUEUFUGOBUHDVHDQAHUIUJRR
+      ZRZHVBVFUKULUMZVGSDVISDPZVKRZVKBHQVBVNFUNABUOUPVLVMVKUQURTVEHVJVDVCBUSUTV
+      AT $.
+  $}
+
+  ${
+    $d n A $.
+    $d n B $.
+    $( The levels of the code ` ( A /\n B ) ` of a conjunction are the
+       common levels of the two formulas.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flvan $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FLv ` ( A /\n B ) ) = ( (
+        FLv ` A ) i^i ( FLv ` B ) ) ) $=
+      ( vn cn0 wcel co cflv cfv cin c6 wceq wo cif ctopn0 cbotn0 c4 clt syl2anc
+      wbr eqtrd wa cann ccfst cc0 cfzo cres ccsnd cctag c7 c8 c9 cv caddc ccarg
+      c1 crab c0 ctlv simpl simpr fcannn0 flvval syl 4lt6 4re 6re ltnsymi ax-mp
+      wn a1i fcantag breq1d mtbird iffalsed wne fcannetop fcannebot jca neanior
+      sylib orcd iftrued fcanfst fveq2d fcanlt1 syl3anc fcansnd fcanlt2 ineq12d
+      nn0frecsres ) ADEZBDEZUAZABUBFZGHZWNUCHZGUDWNUEFUFZHZWNUGHZWQHZIZAGHZBGHZ
+      IWMWOWNUHHZJKZXDUIKZLZXAXDUJKXDUKKLCULUOUMFWNUNHWQHECDUPUQMZMZXAWMWOWNNKW
+      NOKLZDXIMZXIWMWOXDPQSZWPURHWSURHIZXKMZXKWMWNDEZWOXNKWMWKWLXOWKWLUSZWKWLUT
+      ZABVARZCWNVBVCWMXLXMXKWMXLJPQSZXSVIZWMPJQSXTVDPJVEVFVGVHVJWMXDJPQWMWKWLXE
+      XPXQABVKRZVLVMVNTWMXJDXIWMWNNVOZWNOVOZUAXJVIWMYBYCWMWKWLYBXPXQABVPRWMWKWL
+      YCXPXQABVQRVRWNNWNOVSVTVNTWMXGXAXHWMXEXFYAWAWBTWMWRXBWTXCWMWRAWQHZXBWMWPA
+      WQWMWKWLWPAKXPXQABWCRWDWMXOWKAWNQSZYDXBKXRXPWMWKWLYEXPXQABWERGAWNWJWFTWMW
+      TBWQHZXCWMWSBWQWMWKWLWSBKXPXQABWGRWDWMXOWLBWNQSZYFXCKXRXQWMWKWLYGXPXQABWH
+      RGBWNWJWFTWIT $.
+  $}
+
+  ${
+    $d n A $.
+    $d n B $.
+    $( The levels of the code ` ( A \/n B ) ` of a disjunction are the
+       common levels of the two formulas.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flvor $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FLv ` ( A \/n B ) ) = ( (
+        FLv ` A ) i^i ( FLv ` B ) ) ) $=
+      ( vn cn0 wcel co cflv cfv cin wceq c7 wo cif ctopn0 cbotn0 c4 clt syl2anc
+      wbr eqtrd wa corn ccfst cc0 cfzo cres ccsnd cctag c6 c8 c9 cv caddc ccarg
+      c1 crab c0 ctlv simpl simpr fcornn0 flvval syl 4lt7 4re 7re ltnsymi ax-mp
+      wn a1i fcortag breq1d mtbird iffalsed wne fcornetop fcornebot jca neanior
+      sylib olcd iftrued fcorfst fveq2d fcorlt1 syl3anc fcorsnd fcorlt2 ineq12d
+      nn0frecsres ) ADEZBDEZUAZABUBFZGHZWNUCHZGUDWNUEFUFZHZWNUGHZWQHZIZAGHZBGHZ
+      IWMWOWNUHHZUIJZXDKJZLZXAXDUJJXDUKJLCULUOUMFWNUNHWQHECDUPUQMZMZXAWMWOWNNJW
+      NOJLZDXIMZXIWMWOXDPQSZWPURHWSURHIZXKMZXKWMWNDEZWOXNJWMWKWLXOWKWLUSZWKWLUT
+      ZABVARZCWNVBVCWMXLXMXKWMXLKPQSZXSVIZWMPKQSXTVDPKVEVFVGVHVJWMXDKPQWMWKWLXF
+      XPXQABVKRZVLVMVNTWMXJDXIWMWNNVOZWNOVOZUAXJVIWMYBYCWMWKWLYBXPXQABVPRWMWKWL
+      YCXPXQABVQRVRWNNWNOVSVTVNTWMXGXAXHWMXFXEYAWAWBTWMWRXBWTXCWMWRAWQHZXBWMWPA
+      WQWMWKWLWPAJXPXQABWCRWDWMXOWKAWNQSZYDXBJXRXPWMWKWLYEXPXQABWERGAWNWJWFTWMW
+      TBWQHZXCWMWSBWQWMWKWLWSBJXPXQABWGRWDWMXOWLBWNQSZYFXCJXRXQWMWKWLYGXPXQABWH
+      RGBWNWJWFTWIT $.
+  $}
+
+  ${
+    $d n A $.
+    $( The levels of the code ` ( A.n `` A ) ` of a universal quantification
+       are the ` n ` such that ` ( n + 1 ) ` is a level of ` A ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    flvaln $p |- ( A e. NN0 -> ( FLv ` ( A.n ` A ) ) = { n e. NN0 | ( n + 1
+        ) e. ( FLv ` A ) } ) $=
+      ( cn0 wcel cfv cflv c8 wo cif c6 c7 ctopn0 cbotn0 c4 clt wbr syl wn eqtrd
+      wceq caln cv c1 caddc co ccarg cc0 cfzo cres crab cctag c9 c0 ccfst ccsnd
+      cin ctlv id fcalnn0 flvval 4lt8 4re 8re ltnsymi a1i fcaltag breq1d mtbird
+      ax-mp iffalsed wne wa fcalnetop fcalnebot jca neanior sylib ltneii necomi
+      6re 6lt8 neii eqeq1d 7lt8 ioran sylibr orcd iftrued fcalarg fveq2d fcallt
+      7re nn0frecsres syl3anc eleq2d rabbidv ) ACDZAUAEZFEZBUBUCUDUEZWRUFEZFUGW
+      RUHUEUIZEZDZBCUJZWTAFEZDZBCUJWQWSWRUKEZGTZXHULTZHZXEUMIZXEWQWSXHJTZXHKTZH
+      ZWRUNEZXBEWRUOEZXBEUPZXLIZXLWQWSWRLTWRMTHZCXSIZXSWQWSXHNOPZXPUQEXQUQEUPZY
+      AIZYAWQWRCDZWSYDTWQWQYEWQURZAUSQZBWRUTQWQYBYCYAWQYBGNOPZYHRZWQNGOPYIVANGV
+      BVCVDVIVEWQXHGNOWQWQXIYFAVFQZVGVHVJSWQXTCXSWQWRLVKZWRMVKZVLXTRWQYKYLWQWQY
+      KYFAVMQWQWQYLYFAVNQVOWRLWRMVPVQVJSWQXOXRXLWQXMRZXNRZVLXORWQYMYNWQXMGJTZYO
+      RWQGJJGJGVTWAVRVSWBVEWQXHGJYJWCVHWQXNGKTZYPRWQGKKGKGWLWDVRVSWBVEWQXHGKYJW
+      CVHVOXMXNWEWFVJSWQXKXEUMWQXIXJYJWGWHSWQXDXGBCWQXCXFWTWQXCAXBEZXFWQXAAXBWQ
+      WQXAATYFAWIQWJWQYEWQAWROPZYQXFTYGYFWQWQYRYFAWKQFAWRWMWNSWOWPS $.
+  $}
+
+  ${
+    $d n A $.
+    $( The levels of the code ` ( E.n `` A ) ` of an existential
+       quantification are the ` n ` such that ` ( n + 1 ) ` is a level of ` A `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    flvexn $p |- ( A e. NN0 -> ( FLv ` ( E.n ` A ) ) = { n e. NN0 | ( n + 1
+        ) e. ( FLv ` A ) } ) $=
+      ( cn0 wcel cfv cflv c9 wo cif c6 c7 ctopn0 cbotn0 c4 clt wbr syl wn eqtrd
+      wceq cexn cv c1 caddc co ccarg cc0 cfzo cres crab cctag c8 c0 ccfst ccsnd
+      cin ctlv id fcexnn0 flvval 4lt9 4re 9re ltnsymi a1i fcextag breq1d mtbird
+      ax-mp iffalsed wne wa fcexnetop fcexnebot jca neanior sylib ltneii necomi
+      6re 6lt9 neii eqeq1d 7lt9 ioran sylibr olcd iftrued fcexarg fveq2d fcexlt
+      7re nn0frecsres syl3anc eleq2d rabbidv ) ACDZAUAEZFEZBUBUCUDUEZWRUFEZFUGW
+      RUHUEUIZEZDZBCUJZWTAFEZDZBCUJWQWSWRUKEZULTZXHGTZHZXEUMIZXEWQWSXHJTZXHKTZH
+      ZWRUNEZXBEWRUOEZXBEUPZXLIZXLWQWSWRLTWRMTHZCXSIZXSWQWSXHNOPZXPUQEXQUQEUPZY
+      AIZYAWQWRCDZWSYDTWQWQYEWQURZAUSQZBWRUTQWQYBYCYAWQYBGNOPZYHRZWQNGOPYIVANGV
+      BVCVDVIVEWQXHGNOWQWQXJYFAVFQZVGVHVJSWQXTCXSWQWRLVKZWRMVKZVLXTRWQYKYLWQWQY
+      KYFAVMQWQWQYLYFAVNQVOWRLWRMVPVQVJSWQXOXRXLWQXMRZXNRZVLXORWQYMYNWQXMGJTZYO
+      RWQGJJGJGVTWAVRVSWBVEWQXHGJYJWCVHWQXNGKTZYPRWQGKKGKGWLWDVRVSWBVEWQXHGKYJW
+      CVHVOXMXNWEWFVJSWQXKXEUMWQXJXIYJWGWHSWQXDXGBCWQXCXFWTWQXCAXBEZXFWQXAAXBWQ
+      WQXAATYFAWIQWJWQYEWQAWROPZYQXFTYGYFWQWQYRYFAWKQFAWRWMWNSWOWPS $.
+  $}
+
+  ${
+    $d n p $.
+    $d n N $.
+    $d p N $.
+    $( Value of ` SForm ` of ~ df-sform :  the codes of semiformulas with `
+       N ` bound variables are the numbers that have ` N ` as a level.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sformval $p |- ( N e. NN0 -> ( SForm ` N ) = { p e. NN0 | N e. ( FLv `
+        p ) } ) $=
+      ( vn cv cflv cfv wcel crab csform wceq eleq1 rabbidv df-sform nn0ex rabex
+      cn0 fvmpt ) CACDZBDEFZGZBPHASGZBPHPIRAJTUABPRASKLCBMUABPNOQ $.
+  $}
+
+  ${
+    $d p A $.
+    $d p N $.
+    $( Membership in ` ( SForm `` N ) ` :  a code of a semiformula with ` N
+       ` bound variables is a nonnegative integer that has ` N ` as a level.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sformel $p |- ( N e. NN0 -> ( A e. ( SForm ` N ) <-> ( A e. NN0 /\ N e.
+        ( FLv ` A ) ) ) ) $=
+      ( vp cn0 wcel csform cfv cv cflv crab wa sformval eleq2d wceq fveq2 elrab
+      bitrdi ) BDEZABFGZEABCHZIGZEZCDJZEADEBAIGZEZKRSUCABCLMUBUECADTANUAUDBTAIO
+      MPQ $.
+  $}
+
+  ${
+    $d n p $.
+    $d n N $.
+    $( The codes of semiformulas are nonnegative integers.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sformss $p |- ( SForm ` N ) C_ NN0 $=
+      ( vn vp cv cflv cfv wcel cn0 crab wss wral csform ssrab2 a1i rgen fvmptss
+      df-sform ax-mp ) BDZCDEFGZCHIZHJZBHKALFHJUBBHUBSHGTCHMNOBHUAHALBCQPR $.
+  $}
+
+  ${
+    $( The code ` ( A =n B ) ` of an equation is a semiformula with ` N `
+       bound variables exactly when both parts are semiterms with ` N ` bound
+       variables.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sformeq $p |- ( ( N e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( ( A =n B ) e.
+        ( SForm ` N ) <-> ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) ) ) $=
+      ( cn0 wcel w3a ceqn co csform cfv ctlv wa csterm wb syl syl2anc biantrurd
+      cflv bitr4d stermel simp1 sformel simp2 simp3 fceqnn0 cin wceq flveq elin
+      eleq2d bitrdi bitrd anbi12d ) CDEZADEZBDEZFZABGHZCIJEZCAKJZEZCBKJZEZLZACM
+      JZEZBVEEZLUQUSCURRJZEZVDUQUSURDEZVILZVIUQUNUSVKNUNUOUPUAZURCUBOUQVJVIUQUO
+      UPVJUNUOUPUCZUNUOUPUDZABUEPQSUQVICUTVBUFZEVDUQVHVOCUQUOUPVHVOUGVMVNABUHPU
+      JCUTVBUIUKULUQVFVAVGVCUQVFUOVALZVAUQUNVFVPNVLACTOUQUOVAVMQSUQVGUPVCLZVCUQ
+      UNVGVQNVLBCTOUQUPVCVNQSUMS $.
+  $}
+
+  ${
+    $( The code ` ( A =/=n B ) ` of a negated equation is a semiformula with
+       ` N ` bound variables exactly when both parts are semiterms with ` N `
+       bound variables.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sformne $p |- ( ( N e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( ( A =/=n B )
+        e. ( SForm ` N ) <-> ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) ) )
+        $=
+      ( cn0 wcel w3a cnen co csform cfv ctlv wa csterm wb syl syl2anc biantrurd
+      cflv bitr4d stermel simp1 sformel simp2 simp3 fcnenn0 cin wceq flvne elin
+      eleq2d bitrdi bitrd anbi12d ) CDEZADEZBDEZFZABGHZCIJEZCAKJZEZCBKJZEZLZACM
+      JZEZBVEEZLUQUSCURRJZEZVDUQUSURDEZVILZVIUQUNUSVKNUNUOUPUAZURCUBOUQVJVIUQUO
+      UPVJUNUOUPUCZUNUOUPUDZABUEPQSUQVICUTVBUFZEVDUQVHVOCUQUOUPVHVOUGVMVNABUHPU
+      JCUTVBUIUKULUQVFVAVGVCUQVFUOVALZVAUQUNVFVPNVLACTOUQUOVAVMQSUQVGUPVCLZVCUQ
+      UNVGVQNVLBCTOUQUPVCVNQSUMS $.
+  $}
+
+  ${
+    $( The code ` ( A <n B ) ` of an order comparison is a semiformula with
+       ` N ` bound variables exactly when both parts are semiterms with ` N `
+       bound variables.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sformlt $p |- ( ( N e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( ( A <n B ) e.
+        ( SForm ` N ) <-> ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) ) ) $=
+      ( cn0 wcel w3a cltn co csform cfv ctlv wa csterm wb syl syl2anc biantrurd
+      cflv bitr4d stermel simp1 sformel simp2 simp3 fcltnn0 cin wceq flvlt elin
+      eleq2d bitrdi bitrd anbi12d ) CDEZADEZBDEZFZABGHZCIJEZCAKJZEZCBKJZEZLZACM
+      JZEZBVEEZLUQUSCURRJZEZVDUQUSURDEZVILZVIUQUNUSVKNUNUOUPUAZURCUBOUQVJVIUQUO
+      UPVJUNUOUPUCZUNUOUPUDZABUEPQSUQVICUTVBUFZEVDUQVHVOCUQUOUPVHVOUGVMVNABUHPU
+      JCUTVBUIUKULUQVFVAVGVCUQVFUOVALZVAUQUNVFVPNVLACTOUQUOVAVMQSUQVGUPVCLZVCUQ
+      UNVGVQNVLBCTOUQUPVCVNQSUMS $.
+  $}
+
+  ${
+    $( The code ` ( A -.<n B ) ` of a negated order comparison is a
+       semiformula with ` N ` bound variables exactly when both parts are
+       semiterms with ` N ` bound variables.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sformnlt $p |- ( ( N e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( ( A -.<n B )
+        e. ( SForm ` N ) <-> ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) ) )
+        $=
+      ( cn0 wcel w3a cnltn co csform cfv ctlv csterm cflv syl syl2anc biantrurd
+      wa wb bitr4d stermel simp1 sformel simp2 simp3 fcnltnn0 cin flvnlt eleq2d
+      wceq elin bitrdi bitrd anbi12d ) CDEZADEZBDEZFZABGHZCIJEZCAKJZEZCBKJZEZQZ
+      ACLJZEZBVEEZQUQUSCURMJZEZVDUQUSURDEZVIQZVIUQUNUSVKRUNUOUPUAZURCUBNUQVJVIU
+      QUOUPVJUNUOUPUCZUNUOUPUDZABUEOPSUQVICUTVBUFZEVDUQVHVOCUQUOUPVHVOUIVMVNABU
+      GOUHCUTVBUJUKULUQVFVAVGVCUQVFUOVAQZVAUQUNVFVPRVLACTNUQUOVAVMPSUQVGUPVCQZV
+      CUQUNVGVQRVLBCTNUQUPVCVNPSUMS $.
+  $}
+
+  ${
+    $( The code ` T.n ` of true is a semiformula with any number of bound
+       variables.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sformtop $p |- ( N e. NN0 -> T.n e. ( SForm ` N ) ) $=
+      ( cn0 wcel ctopn0 csform cfv cflv wa fctopnn0 a1i id flvtop eleqtrrdi jca
+      wb sformel syl mpbird ) ABCZDAEFCZDBCZADGFZCZHZSUAUCUASIJSABUBSKZLMNSSTUD
+      OUEDAPQR $.
+  $}
+
+  ${
+    $( The code ` F.n ` of false is a semiformula with any number of bound
+       variables.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sformbot $p |- ( N e. NN0 -> F.n e. ( SForm ` N ) ) $=
+      ( cn0 wcel cbotn0 csform cfv cflv wa fcbotnn0 a1i id flvbot eleqtrrdi jca
+      wb sformel syl mpbird ) ABCZDAEFCZDBCZADGFZCZHZSUAUCUASIJSABUBSKZLMNSSTUD
+      OUEDAPQR $.
+  $}
+
+  ${
+    $( The code ` ( A /\n B ) ` of a conjunction is a semiformula with ` N `
+       bound variables exactly when both parts are semiformulas with ` N `
+       bound variables.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sforman $p |- ( ( N e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( ( A /\n B )
+        e. ( SForm ` N ) <-> ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) ) )
+        $=
+      ( cn0 wcel w3a cann co csform cfv cflv wa simp1 sformel syl simp2 syl2anc
+      wb biantrurd bitr4d simp3 fcannn0 cin wceq flvan eleq2d elin bitrdi bitrd
+      anbi12d ) CDEZADEZBDEZFZABGHZCIJZEZCAKJZEZCBKJZEZLZAUPEZBUPEZLUNUQCUOKJZE
+      ZVBUNUQUODEZVFLZVFUNUKUQVHRUKULUMMZUOCNOUNVGVFUNULUMVGUKULUMPZUKULUMUAZAB
+      UBQSTUNVFCURUTUCZEVBUNVEVLCUNULUMVEVLUDVJVKABUEQUFCURUTUGUHUIUNVCUSVDVAUN
+      VCULUSLZUSUNUKVCVMRVIACNOUNULUSVJSTUNVDUMVALZVAUNUKVDVNRVIBCNOUNUMVAVKSTU
+      JT $.
+  $}
+
+  ${
+    $( The code ` ( A \/n B ) ` of a disjunction is a semiformula with ` N `
+       bound variables exactly when both parts are semiformulas with ` N `
+       bound variables.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sformor $p |- ( ( N e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( ( A \/n B )
+        e. ( SForm ` N ) <-> ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) ) )
+        $=
+      ( cn0 wcel w3a corn co csform cfv cflv wa simp1 sformel syl simp2 syl2anc
+      wb biantrurd bitr4d simp3 fcornn0 cin wceq flvor eleq2d elin bitrdi bitrd
+      anbi12d ) CDEZADEZBDEZFZABGHZCIJZEZCAKJZEZCBKJZEZLZAUPEZBUPEZLUNUQCUOKJZE
+      ZVBUNUQUODEZVFLZVFUNUKUQVHRUKULUMMZUOCNOUNVGVFUNULUMVGUKULUMPZUKULUMUAZAB
+      UBQSTUNVFCURUTUCZEVBUNVEVLCUNULUMVEVLUDVJVKABUEQUFCURUTUGUHUIUNVCUSVDVAUN
+      VCULUSLZUSUNUKVCVMRVIACNOUNULUSVJSTUNVDUMVALZVAUNUKVDVNRVIBCNOUNUMVAVKSTU
+      JT $.
+  $}
+
+  ${
+    $d n A $.
+    $d n N $.
+    $( The code ` ( A.n `` A ) ` of a universal quantification is a
+       semiformula with ` N ` bound variables exactly when ` A ` is a
+       semiformula with ` ( N + 1 ) ` bound variables.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sformaln $p |- ( ( N e. NN0 /\ A e. NN0 ) -> ( ( A.n ` A ) e. ( SForm `
+        N ) <-> A e. ( SForm ` ( N + 1 ) ) ) ) $=
+      ( vn cn0 wcel wa caln cfv csform c1 caddc co cflv simpl sformel biantrurd
+      wb syl bitr4d wceq simpr fcalnn0 cv crab flvaln eleq2d oveq1 eleq1d elrab
+      bitrdi bitrd peano2nn0 ) BDEZADEZFZAGHZBIHEZBJKLZAMHZEZAURIHEZUOUQBUPMHZE
+      ZUTUOUQUPDEZVCFZVCUOUMUQVEQUMUNNZUPBORUOVDVCUOUNVDUMUNUAZAUBRPSUOVCUMUTFZ
+      UTUOVCBCUCZJKLZUSEZCDUDZEVHUOVBVLBUOUNVBVLTVGACUERUFVKUTCBDVIBTVJURUSVIBJ
+      KUGUHUIUJUOUMUTVFPSUKUOVAUNUTFZUTUOURDEZVAVMQUOUMVNVFBULRAURORUOUNUTVGPSS
+      $.
+  $}
+
+  ${
+    $d n A $.
+    $d n N $.
+    $( The code ` ( E.n `` A ) ` of an existential quantification is a
+       semiformula with ` N ` bound variables exactly when ` A ` is a
+       semiformula with ` ( N + 1 ) ` bound variables.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sformexn $p |- ( ( N e. NN0 /\ A e. NN0 ) -> ( ( E.n ` A ) e. ( SForm `
+        N ) <-> A e. ( SForm ` ( N + 1 ) ) ) ) $=
+      ( vn cn0 wcel wa cexn cfv csform c1 caddc co cflv simpl sformel biantrurd
+      wb syl bitr4d wceq simpr fcexnn0 cv crab flvexn eleq2d oveq1 eleq1d elrab
+      bitrdi bitrd peano2nn0 ) BDEZADEZFZAGHZBIHEZBJKLZAMHZEZAURIHEZUOUQBUPMHZE
+      ZUTUOUQUPDEZVCFZVCUOUMUQVEQUMUNNZUPBORUOVDVCUOUNVDUMUNUAZAUBRPSUOVCUMUTFZ
+      UTUOVCBCUCZJKLZUSEZCDUDZEVHUOVBVLBUOUNVBVLTVGACUERUFVKUTCBDVIBTVJURUSVIBJ
+      KUGUHUIUJUOUMUTVFPSUKUOVAUNUTFZUTUOURDEZVAVMQUOUMVNVFBULRAURORUOUNUTVGPSS
+      $.
+  $}
+
+  ${
+    $( A nonnegative integer less than ` 4 ` is ` 0 ` , ` 1 ` , ` 2 ` or ` 3
+       ` .  Used to split the atoms of formulas by their tag.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    flvtag4 $p |- ( ( T e. NN0 /\ T < 4 ) -> ( ( T = 0 \/ T = 1 ) \/ ( T =
+        2 \/ T = 3 ) ) ) $=
+      ( cn0 wcel c4 clt wbr wa cc0 c1 cpr c2 c3 wo wceq cun cfzo co w3a elpri
+      cz simpl 4z a1i simpr 3jca elfzo0z fzo0to42pr eleqtrdi elun sylib orim12i
+      sylibr syl ) ABCZADEFZGZAHIJZCZAKLJZCZMZAHNAINMZAKNALNMZMUPAUQUSOZCVAUPAH
+      DPQZVDUPUNDTCZUORAVECUPUNVFUOUNUOUAVFUPUBUCUNUOUDUEADUFULUGUHAUQUSUIUJURV
+      BUTVCAHISAKLSUKUM $.
+  $}
+
+  ${
+    $d a b n X $.
+    $d a b n N $.
+    $d a b $.
+    $d g x $.
+    $( Inversion for semiformulas:  a semiformula with ` N ` bound variables
+       is an atom of two semiterms with ` N ` bound variables, true or false, a
+       conjunction or disjunction of two semiformulas with ` N ` bound
+       variables, or a quantification of a semiformula with ` ( N + 1 ) ` bound
+       variables.  This is the case analysis used in proofs by induction on
+       semiformulas.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sforminv $p |- ( ( N e. NN0 /\ X e. ( SForm ` N ) ) -> ( ( E. a e. (
+        STerm ` N ) E. b e. ( STerm ` N ) ( ( X = ( a =n b ) \/ X = ( a =/=n b
+        ) ) \/ ( X = ( a <n b ) \/ X = ( a -.<n b ) ) ) \/ ( X = T.n \/ X = F.n
+        ) ) \/ ( E. a e. ( SForm ` N ) E. b e. ( SForm ` N ) ( X = ( a /\n b )
+        \/ X = ( a \/n b ) ) \/ E. a e. ( SForm ` ( N + 1 ) ) ( X = ( A.n ` a )
+        \/ X = ( E.n ` a ) ) ) ) ) $=
+      ( cn0 wcel cfv wa co wceq wo caddc simpr syl eleqtrd adantr cnpair oveq1d
+      c1 eqeq2d vn vx vg csform cctag c4 clt wbr cv ceqn cnen cltn cnltn csterm
+      wrex ctopn0 cbotn0 cann corn caln cexn ccfst ccsnd ctlv cdm cin c6 c7 cc0
+      cflv cfzo cres c8 c9 ccarg crab c0 cif simpl sformel simprd simpld flvval
+      wb mpbid iftrued elinel1 elfvdm wfn cvv cuz czeron conen df-tlv nn0frecs1
+      c5 cmpo ax-mp eleqtrdi jca stermel mpbird elinel2 c2 c3 ctagltnn0 syl2anc
+      fndm flvtag4 cc w3a nn0cnd ccodepair syl3anc simp3d eqtrd fceqval fcneval
+      eqtr4d orim12d fcltval fcnltval mpd oveq1 orbi12d oveq2 rspc2ev orcd olcd
+      ex wn iffalsed dmres elfzonn0 fvres id eqeltrdi jaoi fveq2 pm2.61dan noel
+      6cn 7cn fcanval fcorval eleq1d elrab sylib peano2nn0 8cn ccodetag fcalval
+      9cn fcexval rspcev pm2.21i ) AEFZBAUDGZFZHZBUEGZUFUGUHZBCUIZDUIZUJIZJZBUV
+      CUVDUKIZJZKZBUVCUVDULIZJZBUVCUVDUMIZJZKZKZDAUNGZUOCUVPUOZBUPJBUQJKZKZBUVC
+      UVDURIZJZBUVCUVDUSIZJZKZDUURUOCUURUOZBUVCUTGZJZBUVCVAGZJZKZCASLIZUDGZUOZK
+      ZKZUUTUVBHZUVSUWNUWPUVQUVRUWPBVBGZUVPFZBVCGZUVPFZBUWQUWSUJIZJZBUWQUWSUKIZ
+      JZKZBUWQUWSULIZJZBUWQUWSUMIZJZKZKZUVQUWPUWRUWQEFZAUWQVDGZFZHZUWPUXLUXNUWP
+      UWQVDVEZEUWPUXNUWQUXPFUWPAUXMUWSVDGZVFZFZUXNUWPAUVBUXRUVREUVAVGJZUVAVHJZK
+      ZUWQVJVIBVKIZVLZGZUWSUYDGZVFZUVAVMJZUVAVNJZKZUAUIZSLIZBVOGZUYDGZFZUAEVPZV
+      QVRZVRZVRZVRZUXRUUTAUYTFZUVBUUTABVJGZUYTUUTBEFZAVUBFZUUTUUSVUCVUDHZUUQUUS
+      MUUTUUQUUSVUEWDUUQUUSVSZBAVTNWEZWAUUTVUCVUBUYTJUUTVUCVUDVUGWBZUABWCNOZPUW
+      PUVBUXRUYSUUTUVBMZWFOZAUXMUXQWGNZAUWQVDWHNVDEWIUXPEJVDUBUCWJWJUBUIZUEGZVI
+      JVUMVOGSLIWKGVUNSJEVUMWLJVUMWMJKEVUNUFJVUNWPJKVUMVBGUCUIZGVUMVCGVUOGVFVQV
+      RVRVRVRWQUBUCWNWOEVDXHWRZWSZVULWTUWPUUQUWRUXOWDUUTUUQUVBVUFPZUWQAXANXBUWP
+      UWTUWSEFZAUXQFZHZUWPVUSVUTUWPUWSUXPEUWPVUTUWSUXPFUWPUXSVUTVUKAUXMUXQXCNZA
+      UWSVDWHNVUPWSZVVBWTUWPUUQUWTVVAWDVURUWSAXANXBUWPUVAVIJZUVASJZKZUVAXDJZUVA
+      XEJZKZKZUXKUWPUVAEFZUVBVVJUWPVUCUVBVVKUUTVUCUVBVUHPZVUJUFBXFXGZVUJUVAXIXG
+      UWPVVFUXEVVIUXJUWPVVDUXBVVEUXDUWPVVDUXBUWPVVDHZBVIUWQUWSQIZQIZSLIZUXAVVNB
+      UVAVVOQIZSLIZVVQUWPBVVSJZVVDUWPUXLVUSVVTUWPVUCUVAXJFZUWQXJFZUXLVUSVVTXKZV
+      VLUWPUVAVVMXLUWPUWQVUQXLBXMZXNXOZPVVNVVRVVPSLVVNUVAVIVVOQUWPVVDMRRXPVVNUX
+      LVUSUXAVVQJUWPUXLVVDVUQPUWPVUSVVDVVCPUWQUWSXQXGXSYJUWPVVEUXDUWPVVEHZBSVVO
+      QIZSLIZUXCVWFBVVSVWHUWPVVTVVEVWEPVWFVVRVWGSLVWFUVASVVOQUWPVVEMRRXPVWFUXLV
+      USUXCVWHJUWPUXLVVEVUQPUWPVUSVVEVVCPUWQUWSXRXGXSYJXTUWPVVGUXGVVHUXIUWPVVGU
+      XGUWPVVGHZBXDVVOQIZSLIZUXFVWIBVVSVWKUWPVVTVVGVWEPVWIVVRVWJSLVWIUVAXDVVOQU
+      WPVVGMRRXPVWIUXLVUSUXFVWKJUWPUXLVVGVUQPUWPVUSVVGVVCPUWQUWSYAXGXSYJUWPVVHU
+      XIUWPVVHHZBXEVVOQIZSLIZUXHVWLBVVSVWNUWPVVTVVHVWEPVWLVVRVWMSLVWLUVAXEVVOQU
+      WPVVHMRRXPVWLUXLVUSUXHVWNJUWPUXLVVHVUQPUWPVUSVVHVVCPUWQUWSYBXGXSYJXTXTYCU
+      VOUXKBUWQUVDUJIZJZBUWQUVDUKIZJZKZBUWQUVDULIZJZBUWQUVDUMIZJZKZKCDUWQUWSUVP
+      UVPUVCUWQJZUVIVWSUVNVXDVXEUVFVWPUVHVWRVXEUVEVWOBUVCUWQUVDUJYDTVXEUVGVWQBU
+      VCUWQUVDUKYDTYEVXEUVKVXAUVMVXCVXEUVJVWTBUVCUWQUVDULYDTVXEUVLVXBBUVCUWQUVD
+      UMYDTYEYEUVDUWSJZVWSUXEVXDUXJVXFVWPUXBVWRUXDVXFVWOUXABUVDUWSUWQUJYFTVXFVW
+      QUXCBUVDUWSUWQUKYFTYEVXFVXAUXGVXCUXIVXFVWTUXFBUVDUWSUWQULYFTVXFVXBUXHBUVD
+      UWSUWQUMYFTYEYEYGXNYHYHUUTUVBYKZHZUVRUWOVXHUVRHZUVSUWNVXIUVRUVQVXHUVRMYIY
+      HVXHUVRYKZHZUYBUWOVXKUYBHZUWNUVSVXLUWEUWMVXLUWQUURFZUWSUURFZBUWQUWSURIZJZ
+      BUWQUWSUSIZJZKZUWEVXLVXMUXLAUWQVJGZFZHZVXLUXLVYAVXLUWQUYCFZUXLVXLUWQUYCVJ
+      VEZVFZFVYCVXLUWQUYDVEZVYEVXLAUYEFZUWQVYFFVXLAUYGFZVYGVXLAUYRUYGVXKAUYRFZU
+      YBVXKAUYSUYRVXHAUYSFVXJVXHAUYTUYSUUTVUAVXGVUIPVXHUVBUXRUYSUUTVXGMYLOPVXKU
+      VREUYRVXHVXJMYLOZPVXLUYBUYGUYQVXKUYBMZWFOZAUYEUYFWGNZAUWQUYDWHNVJUYCYMZWS
+      UWQUYCVYDWGNZUWQBYNNZVXLAUYEVXTVYMVXLVYCUYEVXTJVYOUWQUYCVJYONOWTVXLUUQVXM
+      VYBWDVXKUUQUYBVXHUUQVXJUUTUUQVXGVUFPPZPZUWQAVTNXBVXLVXNVUSAUWSVJGZFZHZVXL
+      VUSVYTVXLUWSUYCFZVUSVXLUWSVYEFWUBVXLUWSVYFVYEVXLAUYFFZUWSVYFFVXLVYHWUCVYL
+      AUYEUYFXCNZAUWSUYDWHNVYNWSUWSUYCVYDWGNZUWSBYNNZVXLAUYFVYSWUDVXLWUBUYFVYSJ
+      WUEUWSUYCVJYONOWTVXLUUQVXNWUAWDVYRUWSAVTNXBVXLUYBVXSVYKVXLUXTVXPUYAVXRVXL
+      UXTVXPVXLUXTHZBVGVVOQIZSLIZVXOWUGBVVSWUIVXLVVTUXTVXLUXLVUSVVTVXLVUCVWAVWB
+      VWCVXKVUCUYBVXHVUCVXJUUTVUCVXGVUHPPZPVXLUYBVWAVYKUXTVWAUYAUXTUVAVGXJUXTYP
+      UUBYQUYAUVAVHXJUYAYPUUCYQYRNVXLUWQVYPXLVWDXNXOZPWUGVVRWUHSLWUGUVAVGVVOQVX
+      LUXTMRRXPWUGUXLVUSVXOWUIJVXLUXLUXTVYPPVXLVUSUXTWUFPUWQUWSUUDXGXSYJVXLUYAV
+      XRVXLUYAHZBVHVVOQIZSLIZVXQWULBVVSWUNVXLVVTUYAWUKPWULVVRWUMSLWULUVAVHVVOQV
+      XLUYAMRRXPWULUXLVUSVXQWUNJVXLUXLUYAVYPPVXLVUSUYAWUFPUWQUWSUUEXGXSYJXTYCUW
+      DVXSBUWQUVDURIZJZBUWQUVDUSIZJZKCDUWQUWSUURUURVXEUWAWUPUWCWURVXEUVTWUOBUVC
+      UWQUVDURYDTVXEUWBWUQBUVCUWQUVDUSYDTYEVXFWUPVXPWURVXRVXFWUOVXOBUVDUWSUWQUR
+      YFTVXFWUQVXQBUVDUWSUWQUSYFTYEYGXNYHYIVXKUYBYKZHZUYJUWOWUTUYJHZUWNUVSWVAUW
+      MUWEWVAUYMUWLFZBUYMUTGZJZBUYMVAGZJZKZUWMWVAWVBUYMEFZUWKUYMVJGZFZHZWVAWVHW
+      VJWVAUYMUYCFZWVHWVAUYMVYEFWVLWVAUYMVYFVYEWVAUWKUYNFZUYMVYFFWVAUUQWVMWVAAU
+      YPFUUQWVMHWVAAUYQUYPWUTAUYQFZUYJWUTAUYRUYQVXKVYIWUSVYJPWUTUYBUYGUYQVXKWUS
+      MYLOZPWVAUYJUYPVQWUTUYJMZWFOUYOWVMUAAEUYKAJUYLUWKUYNUYKASLYDUUFUUGUUHWAZU
+      WKUYMUYDWHNVYNWSUYMUYCVYDWGNZUYMBYNNZWVAUWKUYNWVIWVQWVAWVLUYNWVIJWVRUYMUY
+      CVJYONOWTWVAUWKEFZWVBWVKWDWVAUUQWVTWUTUUQUYJVXKUUQWUSVYQPPAUUINUYMUWKVTNX
+      BWVAUYJWVGWVPWVAUYHWVDUYIWVFWVAUYHWVDWVAUYHHZBVMUYMQIZSLIZWVCWWABUVAUYMQI
+      ZSLIZWWCWVABWWEJZUYHWVAVVKWVHWWFWVAVUCVWAVVKWVHWWFXKWUTVUCUYJVXKVUCWUSWUJ
+      PPWVAUYJVWAWVPUYHVWAUYIUYHUVAVMXJUYHYPUUJYQUYIUVAVNXJUYIYPUUMYQYRNBUUKXGX
+      OZPWWAWWDWWBSLWWAUVAVMUYMQWVAUYHMRRXPWWAWVHWVCWWCJWVAWVHUYHWVSPUYMUULNXSY
+      JWVAUYIWVFWVAUYIHZBVNUYMQIZSLIZWVEWWHBWWEWWJWVAWWFUYIWWGPWWHWWDWWISLWWHUV
+      AVNUYMQWVAUYIMRRXPWWHWVHWVEWWJJWVAWVHUYIWVSPUYMUUNNXSYJXTYCUWJWVGCUYMUWLU
+      VCUYMJZUWGWVDUWIWVFWWKUWFWVCBUVCUYMUTYSTWWKUWHWVEBUVCUYMVAYSTYEUUOXGYIYIW
+      UTUYJYKZHZAVQFZUWOWWMAUYQVQWUTWVNWWLWVOPWWMUYJUYPVQWUTWWLMYLOWWNUWOAUUAUU
+      PNYTYTYTYT $.
+  $}
+
+  ${
+    $d a b k m n p R $.
+    $( Structural induction on semiformulas of all levels at once.  The
+       property of a semiformula ` p ` with ` n ` bound variables is ` <. n , p
+       >. e. R ` .  If it holds for all atoms of semiterms, for true and false,
+       is preserved by conjunction and disjunction at each level, and passes
+       from a semiformula with ` ( n + 1 ) ` bound variables to its two
+       quantifications with ` n ` bound variables, then it holds for every
+       semiformula.  The proof is by strong induction on the code with ~
+       nn0frecsind , using ~ sforminv .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sformind $p |- ( ( ( A. n e. NN0 A. a e. ( STerm ` n ) A. b e. ( STerm
+        ` n ) ( ( <. n , ( a =n b ) >. e. R /\ <. n , ( a =/=n b ) >. e. R ) /\
+        ( <. n , ( a <n b ) >. e. R /\ <. n , ( a -.<n b ) >. e. R ) ) /\ A. n
+        e. NN0 ( <. n , T.n >. e. R /\ <. n , F.n >. e. R ) ) /\ ( A. n e. NN0
+        A. a e. ( SForm ` n ) A. b e. ( SForm ` n ) ( ( <. n , a >. e. R /\ <.
+        n , b >. e. R ) -> ( <. n , ( a /\n b ) >. e. R /\ <. n , ( a \/n b )
+        >. e. R ) ) /\ A. n e. NN0 A. a e. ( SForm ` ( n + 1 ) ) ( <. ( n + 1 )
+        , a >. e. R -> ( <. n , ( A.n ` a ) >. e. R /\ <. n , ( E.n ` a ) >. e.
+        R ) ) ) ) -> A. n e. NN0 A. p e. ( SForm ` n ) <. n , p >. e. R ) $=
+      ( vk cop wcel wa wral cn0 wi wceq adantr simpr eleq1d simprd syl clt mpd
+      vm cv ceqn co cnen cltn cnltn csterm ctopn0 cbotn0 cann corn csform caddc
+      cfv c1 caln cexn crab cc0 cfzo wss simpl wo sforminv syl2anc simpld opeq2
+      wrex syl5ibrcom jaod ralimi r19.23v ralbii bitri sylib opeq2d wbr sformss
+      id cz sseli nn0zd fcanlt1 breqtrrd 3jca elfzo0z sylibr ssel eleq1 imbi12d
+      w3a ralbidv elrab fveq2 eleq2d opeq1 rspcv fcanlt2 jca eqeltrd ex fcorlt1
+      fcorlt2 ralrimivva ralim fcallt peano2nn0 fcexlt ralrimiva r19.26 anbi12i
+      imbitrdi biimpri pm2.04 syl5 cbvralvw exp31 com3r ssrab2 nn0frecsind mpan
+      ralrimiv eqcomd rabid2 ralcom wb ralss ax-mp raleqbidv ) BUBZDUBZEUBZUCUD
+      ZGZAHZYKYLYMUEUDZGZAHZIZYKYLYMUFUDZGZAHZYKYLYMUGUDZGZAHZIZIZEYKUHUOZJZDUU
+      IJZBKJYKUIGZAHZYKUJGZAHZIZBKJIZYKYLGZAHZYKYMGZAHZIZYKYLYMUKUDZGZAHZYKYLYM
+      ULUDZGZAHZIZLZEYKUMUOZJZDUVKJZBKJYKUPUNUDZYLGZAHZYKYLUQUOZGZAHZYKYLURUOZG
+      ZAHZIZLZDUVNUMUOZJZBKJIZIZFUBZCUBZGZAHZCUWIUMUOZJZFKJZYKUWJGZAHZCUVKJZBKJ
+      UWHUWJUWMHZUWLLZCKJZFKJZUWOUWHUWTFKJZCKJZUXBUWHKUXCCKUSZMUXDUWHUXEKUWHUTU
+      AUBZVAUDZUXEVBZUXFUXEHZLZUAKJZUXEKMZUWHUXJUAKUXFKHZUXHUWHUXIUXMUXHUWHUXIU
+      XMUXHIZUWHIZUXMUXFUWMHZUWIUXFGZAHZLZFKJZIUXIUXOUXMUXTUXNUXMUWHUXMUXHVCZNU
+      XOUWHUXTUXNUWHOUXNUWHUXTLZUWHUXNUXFUVKHZUUKUUPIZUVMUWFIZIZYKUXFGZAHZLZLZB
+      KJZUYBUXNUYJBKUXNYKKHZIZUYCUYIUYMUYCIZUYFUYHUYNUYFIZUXFYNMZUXFYQMZVDZUXFU
+      UAMZUXFUUDMZVDZVDZEUUIVIZDUUIVIZUXFUIMZUXFUJMZVDZVDZUXFUVCMZUXFUVFMZVDZEU
+      VKVIZDUVKVIZUXFUVQMZUXFUVTMZVDZDUWEVIZVDZVDZUYHUYNVUSUYFUYNUYLUYCVUSUYMUY
+      LUYCUXNUYLONZUYMUYCOYKUXFDEVEVFNUYOVUHUYHVURUYOVUDUYHVUGUYOUUKVUDUYHLZUYO
+      UUKUUPUYOUYDUYEUYNUYFOZVGZVGUUKVUBUYHLZEUUIJZDUUIJZVVAUUJVVEDUUIUUHVVDEUU
+      IUUHUYRUYHVUAUUHUYPUYHUYQUUHUYHUYPYPUUHYPYSUUHYTUUGUUHVTZVGZVGUYPUYGYOAUX
+      FYNYKVHPVJUUHUYHUYQYSUUHYPYSVVHQUYQUYGYRAUXFYQYKVHPVJVKUUHUYSUYHUYTUUHUYH
+      UYSUUCUUHUUCUUFUUHYTUUGVVGQZVGUYSUYGUUBAUXFUUAYKVHPVJUUHUYHUYTUUFUUHUUCUU
+      FVVIQUYTUYGUUEAUXFUUDYKVHPVJVKVKVLVLVVFVUCUYHLZDUUIJVVAVVEVVJDUUIVUBUYHEU
+      UIVMVNVUCUYHDUUIVMVOVPRUYOUUPVUGUYHLUYOUUKUUPVVCQUUPVUEUYHVUFUUPUYHVUEUUM
+      UUPUUMUUOUUPVTZVGVUEUYGUULAUXFUIYKVHPVJUUPUYHVUFUUOUUPUUMUUOVVKQVUFUYGUUN
+      AUXFUJYKVHPVJVKRVKUYOVUMUYHVUQUYOUVMVUMUYHLZUYOUVMUWFUYOUYDUYEVVBQZVGUYNU
+      VMVVLLZUYFUYNUVJVUKUYHLZLZEUVKJZDUVKJZVVNUYNVVPDEUVKUVKUYNYLUVKHZYMUVKHZI
+      ZIZUVJVVOVWBUVJIZVUIUYHVUJVWCVUIUYHVWCVUIIZUYGUVDAVWDUXFUVCYKVWCVUIOZVQVW
+      DUVEUVHVWDUVBUVIVWDUUSUVAVWDVVSUUSVWCVVSVUIVWBVVSUVJVWBVVSVVTUYNVWAOZVGZN
+      ZNVWDYLUWMHZUWIYLGZAHZLZFKJZVVSUUSLZVWDYLKHZVWMVWDYLUXEHZVWOVWMIZVWDYLUXG
+      HZVWPVWDVWOUXFWAHZYLUXFSVRZWLZVWRVWDVWOVWSVWTVWCVWOVUIVWBVWOUVJVWBVVSVWOV
+      WGUVKKYLYKVSZWBRNZNZVWDUXFVWCUXMVUIVWBUXMUVJUYNUXMVWAUYMUXMUYCUXNUXMUYLUY
+      ANNZNNZNWCZVWDYLUVCUXFSVWDVWOYMKHZYLUVCSVRVXDVWCVXHVUIVWBVXHUVJVWBVVTVXHV
+      WBVVSVVTVWFQZUVKKYMVXBWBRNZNZYLYMWDVFVWEWEWFYLUXFWGZWHVWDUXHVWRVWPLZVWCUX
+      HVUIVWBUXHUVJUYNUXHVWAUYMUXHUYCUXNUXHUYLUXMUXHONNZNNZNZUXGUXEYLWIZRTUXCVW
+      MCYLKUWJYLMZUWTVWLFKVXRUWSVWIUWLVWKUWJYLUWMWJVXRUWKVWJAUWJYLUWIVHPWKWMWNZ
+      VPQVWDUYLVWMVWNLZVWCUYLVUIVWBUYLUVJUYNUYLVWAVUTNNZNZVWLVWNFYKKUWIYKMZVWIV
+      VSVWKUUSVYCUWMUVKYLUWIYKUMWOZWPVYCVWJUURAUWIYKYLWQPWKWRZRTTVWDVVTUVAVWCVV
+      TVUIVWBVVTUVJVXINZNVWDYMUWMHZUWIYMGZAHZLZFKJZVVTUVALZVWDVXHVYKVWDYMUXEHZV
+      XHVYKIZVWDYMUXGHZVYMVWDVXHVWSYMUXFSVRZWLZVYOVWDVXHVWSVYPVXKVXGVWDYMUVCUXF
+      SVWDVWOVXHYMUVCSVRVXDVXKYLYMWSVFVWEWEWFYMUXFWGZWHVWDUXHVYOVYMLZVXPUXGUXEY
+      MWIZRTUXCVYKCYMKUWJYMMZUWTVYJFKWUAUWSVYGUWLVYIUWJYMUWMWJWUAUWKVYHAUWJYMUW
+      IVHPWKWMWNZVPQVWDUYLVYKVYLLZVYBVYJVYLFYKKVYCVYGVVTVYIUVAVYCUWMUVKYMVYDWPV
+      YCVYHUUTAUWIYKYMWQPWKWRZRTTWTVWCUVJVUIVWBUVJOZNTVGXAXBVWCVUJUYHVWCVUJIZUY
+      GUVGAWUFUXFUVFYKVWCVUJOZVQWUFUVEUVHWUFUVBUVIWUFUUSUVAWUFVVSUUSVWCVVSVUJVW
+      HNWUFVWMVWNWUFVWOVWMWUFVWPVWQWUFVWRVWPWUFVXAVWRWUFVWOVWSVWTVWCVWOVUJVXCNZ
+      WUFUXFVWCUXMVUJVXFNWCZWUFYLUVFUXFSWUFVWOVXHYLUVFSVRWUHVWCVXHVUJVXJNZYLYMX
+      CVFWUGWEWFVXLWHWUFUXHVXMVWCUXHVUJVXONZVXQRTVXSVPQWUFUYLVXTVWCUYLVUJVYANZV
+      YERTTWUFVVTUVAVWCVVTVUJVYFNWUFVYKVYLWUFVXHVYKWUFVYMVYNWUFVYOVYMWUFVYQVYOW
+      UFVXHVWSVYPWUJWUIWUFYMUVFUXFSWUFVWOVXHYMUVFSVRWUHWUJYLYMXDVFWUGWEWFVYRWHW
+      UFUXHVYSWUKVYTRTWUBVPQWUFUYLWUCWULWUDRTTWTVWCUVJVUJWUENTQXAXBVKXBXEVVRUVM
+      VVOEUVKJZDUVKJZVVLVVRUVLWUMLZDUVKJUVMWUNLVVQWUODUVKUVJVVOEUVKXFVLUVLWUMDU
+      VKXFRWUNVULUYHLZDUVKJVVLWUMWUPDUVKVUKUYHEUVKVMVNVULUYHDUVKVMVOXMRNTUYOUWF
+      VUQUYHLZUYOUVMUWFVVMQUYNUWFWUQLZUYFUYNUWDVUPUYHLZLZDUWEJZWURUYNWUTDUWEUYN
+      YLUWEHZIZUWDWUSWVCUWDIZVUNUYHVUOWVDVUNUYHWVDVUNIZUYGUVRAWVEUXFUVQYKWVDVUN
+      OZVQWVEUVSUWBWVEUVPUWCWVEWVBUVPWVDWVBVUNWVCWVBUWDUYNWVBOZNZNWVEVWMWVBUVPL
+      ZWVEVWOVWMWVEVWPVWQWVEVWRVWPWVEVXAVWRWVEVWOVWSVWTWVDVWOVUNWVCVWOUWDWVCWVB
+      VWOWVGUWEKYLUVNVSWBRNZNZWVEUXFWVDUXMVUNWVCUXMUWDUYNUXMWVBVXENNZNWCWVEYLUV
+      QUXFSWVEVWOYLUVQSVRWVKYLXGRWVFWEWFVXLWHWVEUXHVXMWVDUXHVUNWVCUXHUWDUYNUXHW
+      VBVXNNNZNVXQRTVXSVPQWVEUVNKHZVWMWVILZWVDWVNVUNWVCWVNUWDWVCUYLWVNUYNUYLWVB
+      VUTNYKXHRNZNVWLWVIFUVNKUWIUVNMZVWIWVBVWKUVPWVQUWMUWEYLUWIUVNUMWOWPWVQVWJU
+      VOAUWIUVNYLWQPWKWRZRTTWVDUWDVUNWVCUWDOZNTVGXAXBWVDVUOUYHWVDVUOIZUYGUWAAWV
+      TUXFUVTYKWVDVUOOZVQWVTUVSUWBWVTUVPUWCWVTWVBUVPWVDWVBVUOWVHNWVTVWMWVIWVTVW
+      OVWMWVTVWPVWQWVTVWRVWPWVTVXAVWRWVTVWOVWSVWTWVDVWOVUOWVJNZWVTUXFWVDUXMVUOW
+      VLNWCWVTYLUVTUXFSWVTVWOYLUVTSVRWWBYLXIRWWAWEWFVXLWHWVTUXHVXMWVDUXHVUOWVMN
+      VXQRTVXSVPQWVTWVNWVOWVDWVNVUOWVPNWVRRTTWVDUWDVUOWVSNTQXAXBVKXBXJWVAUWFWUS
+      DUWEJWUQUWDWUSDUWEXFVUPUYHDUWEVMXMRNTVKVKTXBXBXJUYKUWHUYCUYHLZBKJZUXTUWHU
+      YFBKJZUYKWWDWWEUWHWWEUYDBKJZUYEBKJZIUWHUYDUYEBKXKWWFUUQWWGUWGUUKUUPBKXKUV
+      MUWFBKXKXLVOXNUYKUYFWWCLZBKJWWEWWDLUYJWWHBKUYCUYFUYHXOVLUYFWWCBKXFRXPWWCU
+      XSBFKYKUWIMZUYCUXPUYHUXRWWIUVKUWMUXFYKUWIUMWOWPWWIUYGUXQAYKUWIUXFWQPWKXQX
+      MRNTWTUXCUXTCUXFKUWJUXFMZUWTUXSFKWWJUWSUXPUWLUXRUWJUXFUWMWJWWJUWKUXQAUWJU
+      XFUWIVHPWKWMWNWHXRXSYCUXEKVBUXKUXLUXCCKXTUXEUAYAYBRYDUXCCKYEVPUWTCFKKYFVP
+      UWNUXAFKUWMKVBUWNUXAYGUWIVSUWLCUWMKYHYIVNWHUWNUWRFBKVYCUWLUWQCUWMUVKVYDVY
+      CUWKUWPAUWIYKUWJWQPYJXQVP $.
+  $}
+
   $c FNeg $.
 
   $( Extend class notation with the constant ` FNeg ` . $)

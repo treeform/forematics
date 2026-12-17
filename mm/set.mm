@@ -258643,6 +258643,55 @@ $)
       $.
   $}
 
+  ${
+    clatdisjml.b $e |- B = ( Base ` K ) $.
+    clatdisjml.l $e |- .<_ = ( le ` K ) $.
+    clatdisjml.m $e |- ./\ = ( meet ` K ) $.
+    clatdisjml.z $e |- .0. = ( 0. ` K ) $.
+    clatdisjml.kc $e |- ( ph -> K e. CLat ) $.
+    clatdisjml.xb $e |- ( ph -> X e. B ) $.
+    clatdisjml.yb $e |- ( ph -> Y e. B ) $.
+    clatdisjml.zb $e |- ( ph -> Z e. B ) $.
+    clatdisjml.h1 $e |- ( ph -> ( X ./\ Y ) = .0. ) $.
+    $( In a complete lattice, the meet of an element disjoint from a second
+       element with any third element is still disjoint from the second
+       element.  Compare ~ clatdisjmono .  Ported from theorem
+       "Disjoint.inf__left" in Lean's Mathlib (Mathlib.Order.Disjoint).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    clatdisjml $p |- ( ph -> ( ( X ./\ Z ) ./\ Y ) = .0. ) $=
+      ( wcel syl3anc clat ccla clatl syl latmcl wbr latmle1 latref clatdisjmono
+      co syl2anc ) ABCDEGFIEUJZFHGJKLMNACUASZFBSZIBSZULBSACUBSUMNCUCUDZOQBCEFIJ
+      LUETOPPAUMUNUOULFDUFUPOQBCDEFIJKLUGTAUMGBSGGDUFUPPBCDGJKUHUKRUI $.
+  $}
+
+  ${
+    clatdisjmr.b $e |- B = ( Base ` K ) $.
+    clatdisjmr.l $e |- .<_ = ( le ` K ) $.
+    clatdisjmr.m $e |- ./\ = ( meet ` K ) $.
+    clatdisjmr.z $e |- .0. = ( 0. ` K ) $.
+    clatdisjmr.kc $e |- ( ph -> K e. CLat ) $.
+    clatdisjmr.xb $e |- ( ph -> X e. B ) $.
+    clatdisjmr.yb $e |- ( ph -> Y e. B ) $.
+    clatdisjmr.zb $e |- ( ph -> Z e. B ) $.
+    clatdisjmr.h1 $e |- ( ph -> ( X ./\ Y ) = .0. ) $.
+    $( In a complete lattice, an element disjoint from a second element is
+       disjoint from the meet of the second element with any third element.
+       Compare ~ clatdisjmono .  Ported from theorem "Disjoint.inf__right" in
+       Lean's Mathlib (Mathlib.Order.Disjoint).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatdisjmr $p |- ( ph -> ( X ./\ ( Y ./\ Z ) ) = .0. ) $=
+      ( wcel syl3anc clat ccla clatl syl latmcl wbr latref syl2anc clatdisjmono
+      co latmle1 ) ABCDEGFFHGIEUJZJKLMNOOACUASZGBSZIBSZULBSACUBSUMNCUCUDZPQBCEG
+      IJLUETPAUMFBSFFDUFUPOBCDFJKUGUHAUMUNUOULGDUFUPPQBCDEGIJKLUKTRUI $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

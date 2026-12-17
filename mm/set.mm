@@ -326669,6 +326669,86 @@ $)
       $.
   $}
 
+  ${
+    rspun.k $e |- K = ( RSpan ` R ) $.
+    rspun.b $e |- B = ( Base ` R ) $.
+    rspun.s $e |- .(+) = ( LSSum ` R ) $.
+    rspun.r $e |- ( ph -> R e. Ring ) $.
+    rspun.g $e |- ( ph -> G C_ B ) $.
+    rspun.h $e |- ( ph -> H C_ B ) $.
+    $( The span of a union of two sets of ring elements is the sum of their
+       spans.  Compare ~ lsmsp2 and ~ lsmidllsp .  Ported from theorem
+       "Ideal.span__union" in Lean's Mathlib (Mathlib.RingTheory.Ideal.Span).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rspun $p |- ( ph -> ( K ` ( G u. H ) ) = ( ( K ` G ) .(+) ( K ` H ) ) )
+        $=
+      ( cun cfv wcel wss cbs eqtri rspcl co crglmod wceq crg rlmlmod syl rlmbas
+      clmod crsp clspn rspval lspun syl3anc clidl eqid syl2anc lsmidllsp eqtr4d
+      ) AEFNGOZEGOZFGOZNGOZUTVACUAADUBOZUHPZEBQZFBQZUSVBUCADUDPZVDKDUEUFLMEFGBV
+      CBDROVCROIDUGSGDUIOVCUJOHDUKSULUMABCDUTVAGIJHKAVGVEUTDUNOZPKLBDVHEGHIVHUO
+      ZTUPAVGVFVAVHPKMBDVHFGHIVITUPUQUR $.
+  $}
+
+  ${
+    rspunsn.k $e |- K = ( RSpan ` R ) $.
+    rspunsn.b $e |- B = ( Base ` R ) $.
+    rspunsn.s $e |- .(+) = ( LSSum ` R ) $.
+    rspunsn.r $e |- ( ph -> R e. Ring ) $.
+    rspunsn.x $e |- ( ph -> X e. B ) $.
+    rspunsn.g $e |- ( ph -> G C_ B ) $.
+    $( The span of a set with one ring element added is the sum of the span
+       of the element and the span of the set.  Compare ~ rspun .  Ported from
+       theorem "Ideal.span__insert" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rspunsn $p |- ( ph -> ( K ` ( { X } u. G ) ) = ( ( K ` { X } ) .(+) ( K
+        ` G ) ) ) $=
+      ( csn snssd rspun ) ABCDGNEFHIJKAGBLOMP $.
+  $}
+
+  ${
+    $d a B $.
+    $d a G $.
+    $d a K $.
+    $d a R $.
+    $d a X $.
+    $d a Y $.
+    $d a .+ $.
+    $d a .x. $.
+    $d a ph $.
+    elrspsnun.k $e |- K = ( RSpan ` R ) $.
+    elrspsnun.b $e |- B = ( Base ` R ) $.
+    elrspsnun.p $e |- .+ = ( +g ` R ) $.
+    elrspsnun.t $e |- .x. = ( .r ` R ) $.
+    elrspsnun.r $e |- ( ph -> R e. Ring ) $.
+    elrspsnun.x $e |- ( ph -> X e. B ) $.
+    elrspsnun.y $e |- ( ph -> Y e. B ) $.
+    elrspsnun.g $e |- ( ph -> G C_ B ) $.
+    $( A ring element is in the span of a set with one more element iff
+       adding some multiple of the added element to it gives an element of the
+       span of the set.  Compare ~ lspsnunel2 .  Ported from theorem
+       "Ideal.mem__span__insert'" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Span).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    elrspsnun $p |- ( ph -> ( X e. ( K ` ( { Y } u. G ) ) <-> E. a e. B ( X
+        .+ ( a .x. Y ) ) e. ( K ` G ) ) ) $=
+      ( cfv cbs crglmod csca cminusg csg rlmbas eqtri rlmplusg eqid cmulr cvsca
+      cplusg rlmvsca cid cnx baseid strfvi rlmsca2 fveq2i crsp clspn rspval crg
+      wcel clmod rlmlmod syl lspsnunel2 ) ACEFJDUASZUBSZVIUCSZBVHUDSZGBVHHIBDTS
+      ZVHTSLDUEUFCDUKSVHUKSMDUGUFVKUHEDUISVHUJSNDULUFVIUHBDUMSZTSZVITSBVLVNLDTU
+      NTSVLUOVLUHUPUFVMVITDUQURUFVJUHGDUSSVHUTSKDVAUFADVBVCVHVDVCODVEVFPQRVG $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

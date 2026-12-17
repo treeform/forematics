@@ -470322,6 +470322,38 @@ $)
   $}
 
   ${
+    $d p P $.
+    $( A prime is squarefree.  Compare ~ issqf and ~ pcprm .  Ported from
+       theorem "Prime.squarefree" in Lean's Mathlib
+       (Mathlib.Algebra.Squarefree.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqfprm $p |- ( P e. Prime -> ( mmu ` P ) =/= 0 ) $=
+      ( vp cprime wcel cmu cfv cc0 wne cv cpc co c1 cle wbr wral wa a1i eqbrtrd
+      wceq syl oveq1 breq1d simplr simpll simpr pcprmne syl3anc 0le1 simpl 1le1
+      pcprm pm2.61ne ralrimiva cn wb prmnn issqf mpbird ) ACDZAEFGHZBIZAJKZLMNZ
+      BCOZUSVCBCUSVACDZPZVCAAJKZLMNVAAVAASVBVGLMVAAAJUAUBVFVAAHZPZVBGLMVIVEUSVH
+      VBGSUSVEVHUCUSVEVHUDVFVHUEVAAUFUGGLMNVIUHQRVFVGLLMVFUSVGLSUSVEUIAUKTLLMNV
+      FUJQRULUMUSAUNDUTVDUOAUPABUQTUR $.
+  $}
+
+  ${
+    $( The number ` 1 ` is squarefree.  Compare ~ sqfprm and ~ dvdssqf .
+       Ported from theorem "squarefree__one" in Lean's Mathlib
+       (Mathlib.Algebra.Squarefree.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqf1 $p |- ( mmu ` 1 ) =/= 0 $=
+      ( c2 cmu cfv cc0 wne c1 cprime wcel 2prm sqfprm ax-mp cn cdvds wbr wi 2nn
+      1nn cz 2z 1dvds dvdssqf mp3an ) ABCDEZFBCDEZAGHUCIAJKALHFLHFAMNZUCUDOPQAR
+      HUESATKAFUAUBK $.
+  $}
+
+  ${
     $d k n p q x y z G $.  $d n p q x z N $.  $d n p z S $.
     sqff1o.1 $e |- S = { x e. NN | ( ( mmu ` x ) =/= 0 /\ x || N ) } $.
     sqff1o.2 $e |- F = ( n e. S |-> { p e. Prime | p || n } ) $.

@@ -152400,6 +152400,261 @@ $)
       ARS $.
   $}
 
+  ${
+    $( Plus infinity times minus infinity is minus infinity.  Compare ~
+       xmulpnfpnf .  Ported from theorem "EReal.top__mul__bot" in Lean's
+       Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmulpnfmnf $p |- ( +oo *e -oo ) = -oo $=
+      ( cpnf cxr wcel cc0 clt wbr cmnf cxmu co wceq pnfxr 0ltpnf xmulmnf1 mp2an
+      ) ABCDAEFAGHIGJKLAMN $.
+  $}
+
+  ${
+    $( Minus infinity times plus infinity is minus infinity.  Compare ~
+       xmulpnfmnf .  Ported from theorem "EReal.bot__mul__top" in Lean's
+       Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmulmnfpnf $p |- ( -oo *e +oo ) = -oo $=
+      ( cpnf cxr wcel cc0 clt wbr cmnf cxmu co wceq pnfxr 0ltpnf xmulmnf2 mp2an
+      ) ABCDAEFGAHIGJKLAMN $.
+  $}
+
+  ${
+    $( Minus infinity times minus infinity is plus infinity.  Compare ~
+       xmulpnfpnf .  Ported from theorem "EReal.bot__mul__bot" in Lean's
+       Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmulmnfmnf $p |- ( -oo *e -oo ) = +oo $=
+      ( cmnf cxr wcel cc0 clt wbr cxmu cpnf wceq mnfxr mnflt0 xmulmnf1n mp2an
+      co ) ABCADEFAAGNHIJKALM $.
+  $}
+
+  ${
+    $( The product of two negated extended reals.  Extended real version of
+       ~ mul2neg .  Ported from theorem "neg__mul__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmul2neg $p |- ( ( A e. RR* /\ B e. RR* ) -> ( -e A *e -e B ) = ( A *e
+        B ) ) $=
+      ( wcel wa cxne cxmu co wceq simpl simpr xnegcld xmulneg1 syl2anc xmulneg2
+      cxr xnegeq syl xmulcld xnegneg 3eqtrd ) AOCZBOCZDZAEBEZFGZAUDFGZEZABFGZEZ
+      EZUHUCUAUDOCUEUGHUAUBIZUCBUAUBJZKAUDLMUCUFUIHUGUJHABNUFUIPQUCUHOCUJUHHUCA
+      BUKULRUHSQT $.
+  $}
+
+  ${
+    $( Distribution of a real factor over extended real subtraction.
+       Mathlib needs a nonnegative factor, but since ` ( +oo +e -oo ) = 0 `
+       here any real factor works.  Compare ~ xadddi .  Ported from theorem
+       "EReal.mul__sub__of__nonneg__of__ne__top" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xsubdi $p |- ( ( A e. RR /\ B e. RR* /\ C e. RR* ) -> ( A *e ( B +e -e
+        C ) ) = ( ( A *e B ) +e -e ( A *e C ) ) ) $=
+      ( cr wcel cxr w3a cxne cxad co cxmu wceq simp1 simp2 simp3 xnegcld xadddi
+      syl3anc rexrd xmulneg2 syl2anc oveq2d eqtrd ) ADEZBFEZCFEZGZABCHZIJKJZABK
+      JZAUHKJZIJZUJACKJHZIJUGUDUEUHFEUIULLUDUEUFMZUDUEUFNUGCUDUEUFOZPABUHQRUGUK
+      UMUJIUGAFEUFUKUMLUGAUNSUOACTUAUBUC $.
+  $}
+
+  ${
+    $( Distribution of a real factor over extended real subtraction.
+       Mathlib needs a nonnegative factor, but since ` ( +oo +e -oo ) = 0 `
+       here any real factor works.  Compare ~ xadddir .  Ported from theorem
+       "EReal.sub__mul__of__nonneg__of__ne__top" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xsubdir $p |- ( ( A e. RR* /\ B e. RR* /\ C e. RR ) -> ( ( A +e -e B )
+        *e C ) = ( ( A *e C ) +e -e ( B *e C ) ) ) $=
+      ( cxr wcel cr w3a cxne cxad cxmu wceq simp1 simp2 xnegcld xadddir syl3anc
+      co simp3 rexrd xmulneg1 syl2anc oveq2d eqtrd ) ADEZBDEZCFEZGZABHZIQCJQZAC
+      JQZUHCJQZIQZUJBCJQHZIQUGUDUHDEUFUIULKUDUEUFLUGBUDUEUFMZNUDUEUFRZAUHCOPUGU
+      KUMUJIUGUECDEUKUMKUNUGCUOSBCTUAUBUC $.
+  $}
+
+  ${
+    $( An extended real other than minus infinity minus minus infinity is
+       plus infinity.  Ported from theorem "EReal.sub__bot" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xsubmnf $p |- ( ( A e. RR* /\ A =/= -oo ) -> ( A +e -e -oo ) = +oo ) $=
+      ( cxr wcel cmnf wne wa cxne cxad co cpnf xnegmnf oveq2i xaddpnf1 eqtrid )
+      ABCADEFADGZHIAJHIJOJAHKLAMN $.
+  $}
+
+  ${
+    $( An extended real other than plus infinity minus plus infinity is
+       minus infinity.  Mathlib needs no hypothesis, but here ` ( +oo +e -oo )
+       = 0 ` .  Ported from theorem "EReal.sub__top" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xsubpnf $p |- ( ( A e. RR* /\ A =/= +oo ) -> ( A +e -e +oo ) = -oo ) $=
+      ( cxr wcel cpnf wne wa cxne cxad co cmnf xnegpnf oveq2i xaddmnf1 eqtrid )
+      ABCADEFADGZHIAJHIJOJAHKLAMN $.
+  $}
+
+  ${
+    $( Plus infinity minus an extended real other than plus infinity is plus
+       infinity.  Ported from theorem "EReal.top__sub" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpnfsub $p |- ( ( A e. RR* /\ A =/= +oo ) -> ( +oo +e -e A ) = +oo ) $=
+      ( cxr wcel cpnf wne wa cxne cmnf cxad co simpl xnegcld simpr wb xnegeqmnf
+      wceq syl necon3bid mpbird xaddpnf2 syl2anc ) ABCZADEZFZAGZBCUEHEZDUEIJDPU
+      DAUBUCKZLUDUFUCUBUCMUDUEHADUDUBUEHPADPNUGAOQRSUETUA $.
+  $}
+
+  ${
+    $( Minus infinity minus an extended real other than minus infinity is
+       minus infinity.  Mathlib needs no hypothesis, but here ` ( -oo +e +oo )
+       = 0 ` .  Ported from theorem "EReal.bot__sub" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmnfsub $p |- ( ( A e. RR* /\ A =/= -oo ) -> ( -oo +e -e A ) = -oo ) $=
+      ( cxr wcel cmnf wne wa cxne cpnf cxad co simpl xnegcld simpr wb xnegeqpnf
+      wceq syl necon3bid mpbird xaddmnf2 syl2anc ) ABCZADEZFZAGZBCUEHEZDUEIJDPU
+      DAUBUCKZLUDUFUCUBUCMUDUEHADUDUBUEHPADPNUGAOQRSUETUA $.
+  $}
+
+  ${
+    $( An extended real plus a real is plus infinity iff the extended real
+       is.  Compare ~ xaddeqpnf .  Ported from theorem
+       "EReal.add__coe__eq__top__iff" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xaddeqpnf1 $p |- ( ( A e. RR* /\ B e. RR ) -> ( ( A +e B ) = +oo <-> A
+        = +oo ) ) $=
+      ( cxr wcel cr wa cxad co cpnf wceq cxne xpncan adantr oveq1d cmnf wne syl
+      simpr xaddpnf2 syl2anc rexrd renepnfd wb xnegeqmnf necon3bid mpbird eqtrd
+      xnegcld eqtr3d ex wi renemnfd oveq1 eqeq1d biimprcd impbid ) ACDZBEDZFZAB
+      GHZIJZAIJZUSVAVBUSVAFZUTBKZGHZAIUSVEAJVAABLMVCVEIVDGHZIVCUTIVDGUSVARNUSVF
+      IJZVAUSVDCDVDOPZVGUSBUSBUQURRZUAZUHUSVHBIPUSBVIUBUSVDOBIUSBCDZVDOJBIJUCVJ
+      BUDQUEUFVDSTMUGUIUJUSIBGHZIJZVBVAUKUSVKBOPVMVJUSBVIULBSTVBVAVMVBUTVLIAIBG
+      UMUNUOQUP $.
+  $}
+
+  ${
+    $( A real plus an extended real is plus infinity iff the extended real
+       is.  Compare ~ xaddeqpnf1 .  Ported from theorem
+       "EReal.coe__add__eq__top__iff" in Lean's Mathlib
+       (Mathlib.Data.EReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xaddeqpnf2 $p |- ( ( A e. RR /\ B e. RR* ) -> ( ( A +e B ) = +oo <-> B
+        = +oo ) ) $=
+      ( cr wcel cxr wa cxad co cpnf simpl rexrd simpr xaddcom syl2anc eqeq1d wb
+      wceq xaddeqpnf1 bitrd ) ACDZBEDZFZABGHZIQBAGHZIQZBIQZUBUCUDIUBAEDUAUCUDQU
+      BATUAJZKTUALZABMNOUBUATUEUFPUHUGBARNS $.
+  $}
+
+  ${
+    $( A real minus the sum of an extended real and that real.  Compare ~
+       xnpcan .  Ported from theorem "EReal.sub__add__cancel__right" in Lean's
+       Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xsubaddcan1 $p |- ( ( A e. RR* /\ B e. RR ) -> ( B +e -e ( A +e B ) ) =
+        -e A ) $=
+      ( cxr wcel cr wa cxad cxne wceq simpl simpr xnegdi syl2anc oveq2d xnegcld
+      co rexrd xaddcld xaddcom xnpcan 3eqtrd ) ACDZBEDZFZBABGPHZGPBAHZBHZGPZGPZ
+      UHBGPZUFUDUEUHBGUDUBBCDZUEUHIUBUCJZUDBUBUCKZQZABLMNUDUKUHCDUIUJIUNUDUFUGU
+      DAULOZUDBUNORBUHSMUDUFCDUCUJUFIUOUMUFBTMUA $.
+  $}
+
+  ${
+    $( A real minus the sum of that real and an extended real.  Compare ~
+       xsubaddcan1 .  Ported from theorem "EReal.sub__add__cancel__left" in
+       Lean's Mathlib (Mathlib.Data.EReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xsubaddcan2 $p |- ( ( A e. RR* /\ B e. RR ) -> ( B +e -e ( B +e A ) ) =
+        -e A ) $=
+      ( cxr wcel cr wa cxad co cxne wceq simpr rexrd xaddcom syl2anc xnegeq syl
+      simpl oveq2d xsubaddcan1 eqtrd ) ACDZBEDZFZBBAGHZIZGHBABGHZIZGHAIUCUEUGBG
+      UCUDUFJZUEUGJUCBCDUAUHUCBUAUBKLUAUBQBAMNUDUFOPRABST $.
+  $}
+
+  ${
+    $d x A $.
+    $( An extended real is plus infinity iff every real is less than it.
+       Compare ~ xrpnf .  Ported from theorem "EReal.eq__top__iff__forall__lt"
+       in Lean's Mathlib (Mathlib.Data.EReal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xreqpnf $p |- ( A e. RR* -> ( A = +oo <-> A. x e. RR x < A ) ) $=
+      ( cxr wcel cpnf wceq cv clt wbr cr wral breq2 wa breq1 simpr rspcdva cmnf
+      a1i wn cc0 wi ltpnf ralbidv mpbiri adantr ltnrd pm2.65da wne wo simpl 0re
+      rgen 0xr nltmnf mtbiri necon2ai syl xrnemnf biimpi syl2anc ord mpd impbid
+      ax-mp ex ) BCDZBEFZAGZBHIZAJKZVGVJUAVFVGVJVHEHIZAJKVKAJVHUBULVGVIVKAJBEVH
+      HLUCUDRVFVJVGVFVJMZBJDZSVGVLVMBBHIZVLVMMZVIVNAJBVHBBHNVLVJVMVFVJOZUEVLVMO
+      ZPVOBVQUFUGVLVMVGVLVFBQUHZVMVGUIZVFVJUJVLTBHIZVRVLVIVTAJTVHTBHNVPTJDVLUKR
+      PVTBQBQFVTTQHIZTCDWASUMTUNVDBQTHLUOUPUQVFVRMVSBURUSUTVAVBVEVC $.
+  $}
+
+  ${
+    $d x A $.
+    $( An extended real is minus infinity iff it is less than every real.
+       Compare ~ xreqpnf .  Ported from theorem
+       "EReal.eq__bot__iff__forall__lt" in Lean's Mathlib
+       (Mathlib.Data.EReal.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xreqmnf $p |- ( A e. RR* -> ( A = -oo <-> A. x e. RR A < x ) ) $=
+      ( cxr wcel cmnf wceq cv clt wbr cr wral breq1 wa breq2 simpr rspcdva cpnf
+      a1i wn cc0 wi mnflt ralbidv mpbiri adantr ltnrd pm2.65da wne wo simpl 0re
+      rgen 0xr pnfnlt mtbiri necon2ai syl xrnepnf biimpi syl2anc ord mpd impbid
+      ax-mp ex ) BCDZBEFZBAGZHIZAJKZVGVJUAVFVGVJEVHHIZAJKVKAJVHUBULVGVIVKAJBEVH
+      HLUCUDRVFVJVGVFVJMZBJDZSVGVLVMBBHIZVLVMMZVIVNAJBVHBBHNVLVJVMVFVJOZUEVLVMO
+      ZPVOBVQUFUGVLVMVGVLVFBQUHZVMVGUIZVFVJUJVLBTHIZVRVLVIVTAJTVHTBHNVPTJDVLUKR
+      PVTBQBQFVTQTHIZTCDWASUMTUNVDBQTHLUOUPUQVFVRMVSBURUSUTVAVBVEVC $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

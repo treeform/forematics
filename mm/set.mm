@@ -328676,6 +328676,30 @@ $)
   $}
 
   ${
+    lmhmeqcodisj.u $e |- U = ( LSubSp ` S ) $.
+    lmhmeqcodisj.p $e |- .(+) = ( LSSum ` S ) $.
+    lmhmeqcodisj.v $e |- V = ( Base ` S ) $.
+    $( Two module homomorphisms which agree on two subspaces whose sum is
+       the whole module are equal.  Compare ~ lmhmeqlsm .  Ported from theorem
+       "LinearMap.ext__on__codisjoint" in Lean's Mathlib
+       (Mathlib.Algebra.Module.Submodule.EqLocus).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lmhmeqcodisj $p |- ( ( ( ( F e. ( S LMHom T ) /\ G e. ( S LMHom T ) )
+        /\ ( X e. U /\ Y e. U ) /\ ( ( F |` X ) = ( G |` X ) /\ ( F |` Y ) = (
+        G |` Y ) ) ) /\ ( X .(+) Y ) = V ) -> F = G ) $=
+      ( co wcel wa cres wceq syl reseq2d 3eqtr3d clmhm w3a lmhmeqlsm simp1l wfn
+      simpl simpr cbs cfv wf eqid lmhmf ffn fnresdm simp1r ) EBCUAMZNZFUPNZOHDN
+      IDNOZEHPFHPQEIPFIPQOZUBZHIAMZGQZOZEGPZFGPZEFVDEVBPZFVBPZVEVFVDVAVGVHQVAVC
+      UFZABCDEFHIJKUCRVDVBGEVAVCUGZSVDVBGFVJSTVDUQVEEQZVDVAUQVIUQURUSUTUDRUQEGU
+      EZVKUQGCUHUIZEUJVLGVMBCELVMUKZULGVMEUMRGEUNRRVDURVFFQZVDVAURVIUQURUSUTUOR
+      URFGUEZVOURGVMFUJVPGVMBCFLVNULGVMFUMRGFUNRRT $.
+  $}
+
+  ${
     lmhmlspel.v $e |- V = ( Base ` S ) $.
     lmhmlspel.k $e |- K = ( LSpan ` S ) $.
     lmhmlspel.l $e |- L = ( LSpan ` T ) $.

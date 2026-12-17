@@ -21,7 +21,7 @@ This builds the generator and verifies the current `mm/set.mm`. It writes the tr
 
 Open `tmp/explorer/index.html` for the tree. Scroll down or choose **Proof Explorer** for the contents and statement search. Everything works directly from disk. To choose another database or output directory, use `./forematics explore DATABASE.mm OUTPUT_DIR` after building with `nimble build -d:release`.
 
-Jump to the [ZFC axioms](https://forematics.treeform.org/#zfc) or [100 mathematical theorems](https://forematics.treeform.org/#theorems) above Contents. The guide follows [Freek Wiedijk’s list](https://www.cs.ru.nl/~freek/100/) and uses the [Metamath 100](https://us.metamath.org/mm_100.html) proof labels. The generator resolves labels in each edition so page numbers can change. The guide appears once all seven ZFC axioms are present.
+Jump to the [ZFC axioms](https://forematics.treeform.org/#zfc) or [100 mathematical theorems](https://forematics.treeform.org/#theorems) above Contents. The guide follows [Freek Wiedijk’s list](https://www.cs.ru.nl/~freek/100/) and links to proofs from the [Metamath 100](https://us.metamath.org/mm_100.html) and Forematics. Each edition counts proved, partially proved and missing entries by looking up theorem labels. Partial entries link to the specific results available. The guide appears once all seven ZFC axioms are present.
 
 The contents group numbered sections by part and chapter. Each section has its own page, and its subsections appear as numbered headings on that page. For example, `tmp/explorer/section114.html` opens “1.2.4 Logical negation” in chapter 1.2, “Propositional calculus.” Each proof row links to its premises and the statement it applies. Hover over a row to compare it with the preceding row. Green marks added terms, and rose marks removed terms in the row above. Focusing a proof link with the keyboard also shows the comparison. For logical theorems in `set.mm`, the table shows the deduction steps. The verifier also checks the underlying syntax steps.
 
@@ -66,8 +66,6 @@ Big thanks to the https://github.com/david-a-wheeler/mmverify.py project which w
 
 ## Bundled Metamath database
 
-The bundled `mm/set.mm` started from the [December 14, 2026 upstream revision](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm). Since then AI models have added new theorems to it, so it is no longer identical to upstream.
+The bundled `mm/set.mm` started from the [December 14, 2026 upstream revision](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm). It includes additional proofs from Metamath contributors. See [proof sources and credits](mm/SOURCES.md) for the original authors, revisions and adaptations.
 
-The first goal of this effort is to port proofs from Lean's [Mathlib](https://github.com/leanprover-community/mathlib4) to `set.mm`.
-
-Every added theorem is marked as AI generated in its comment, which names the model that wrote it.
+Forematics also develops new proofs, including ports from Lean’s [Mathlib](https://github.com/leanprover-community/mathlib4). The `AI generated:` marker identifies submissions written for this fork. Imported proofs retain the credits and AI disclosures supplied by their authors.

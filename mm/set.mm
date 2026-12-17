@@ -270302,6 +270302,65 @@ $)
   $}
 
   ${
+    $( Conjugation does not change the number of moved points.  Compare ~
+       f1omvdconj .  Ported from theorem "Equiv.Perm.card__supportFinset__conj"
+       in Lean's Mathlib (Mathlib.GroupTheory.Perm.Support.Finset.Card).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    hashmvdconj $p |- ( ( A e. V /\ F : A --> A /\ G : A -1-1-onto-> A ) ->
+        ( # ` dom ( ( ( G o. F ) o. `' G ) \ _I ) ) = ( # ` dom ( F \ _I ) ) )
+        $=
+      ( wcel wf wf1o w3a ccom ccnv cid cdif cdm chash cfv cima wceq wss cvv syl
+      simp2 simp3 f1omvdconj syl2anc cen wbr wf1 f1of1 difss dmss ax-mp a1i fdm
+      fveq2d sseqtrd simp1 ssexd f1imaeng syl3anc hasheni eqtrd ) ADEZAABFZAACG
+      ZHZCBICJIKLMZNOCBKLZMZPZNOZVHNOZVEVFVINVEVCVDVFVIQVBVCVDUAZVBVCVDUBZABCUC
+      UDUNVEVIVHUEUFZVJVKQVEAACUGZVHARVHSEVNVEVDVOVMAACUHTVEVHBMZAVHVPRZVEVGBRV
+      QBKUIVGBUJUKULVEVCVPAQVLAABUMTUOZVEVHADVBVCVDUPVRUQAAVHCSURUSVIVHUTTVA $.
+  $}
+
+  ${
+    pmtrcomvd.t $e |- T = ( pmTrsp ` D ) $.
+    $( The product of two transpositions sharing exactly one point moves the
+       three points involved.  Compare ~ pmtrmvd and ~ pmtr3ncom .  Ported from
+       theorem "Equiv.Perm.supportFinset__swap__mul__swap" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pmtrcomvd $p |- ( ( D e. V /\ ( X e. D /\ Y e. D /\ Z e. D ) /\ ( X =/=
+        Y /\ X =/= Z /\ Y =/= Z ) ) -> dom ( ( ( T ` { X , Y } ) o. ( T ` { Y ,
+        Z } ) ) \ _I ) = { X , Y , Z } ) $=
+      ( wcel w3a wne cpr cfv wceq prssd syl3anc syl2anc 3jca pmtrprfv eqnetrd
+      wss ccom cid cdm ctp cun mvdco a1i c2o cen wbr simp1 simp21 simp22 simp31
+      cdif neneqd enpr2d pmtrmvd simp23 simp33 uneq12d tpid1g syl tpid2g tpid3g
+      sseqtrd unssd sstrd pmtrf fvco3 necomd simp32 pmtrprfv3 fveq2d eqtrd fcod
+      wf wfn ffnd fnelnfp mpbird 3eqtrd prcom fveq2i fveq1i eqtr3id tpssi eqssd
+      wb ) ACHZDAHZEAHZFAHZIZDEJZDFJZEFJZIZIZDEKZBLZEFKZBLZUAZUBUOUCZDEFUDZWSXE
+      WTXBUEZXFWSXEXAUBUOUCZXCUBUOUCZUEZXGXEXJTWSXAXCUFUGWSXHWTXIXBWSWJWTATZWTU
+      HUIUJZXHWTMWJWNWRUKZWSDEAWJWKWLWMWRULZWJWKWLWMWRUMZNZWSDEAAXNXOWSDEWJWNWO
+      WPWQUNZUPUQZAWTBCGUROWSWJXBATZXBUHUIUJZXIXBMXMWSEFAXOWJWKWLWMWRUSZNZWSEFA
+      AXOYAWSEFWJWNWOWPWQUTZUPUQZAXBBCGUROVAVFWSWTXBXFWSDEXFWSWKDXFHXNDAEFVBVCW
+      SWLEXFHXOEADFVDVCZNWSEFXFYEWSWMFXFHYAFADEVEVCNVGVHWSDXEHZEXEHZFXEHZXFXETW
+      SYFDXDLZDJZWSYIDXALZDWSYIDXCLZXALZYKWSAAXCVQZWKYIYMMWSWJXSXTYNXMYBYDAXBBC
+      GVIOZXNAADXAXCVJPWSYLDXAWSWJWLWMWKIWQEDJZFDJZIYLDMXMWSWLWMWKXOYAXNQWSWQYP
+      YQYCWSDEXQVKZWSDFWJWNWOWPWQVLZVKQABCEFDGVMOVNVOWSYKEDWSWJWKWLWOIYKEMXMWSW
+      KWLWOXNXOXQQABCDEGRPYRSSWSXDAVRZWKYFYJWIWSAAXDWSAAAXAXCWSWJXKXLAAXAVQXMXP
+      XRAWTBCGVIOYOVPVSZXNAXDDVTPWAWSYGEXDLZEJZWSUUBFEWSUUBEXCLZXALZFXALZFWSYNW
+      LUUBUUEMYOXOAAEXAXCVJPWSUUDFXAWSWJWLWMWQIUUDFMXMWSWLWMWQXOYAYCQABCEFGRPVN
+      WSWJWNWRUUFFMXMWSWKWLWMXNXOYAQWSWOWPWQXQYSYCQABCDEFGVMOWBWSEFYCVKZSWSYTWL
+      YGUUCWIUUAXOAXDEVTPWAWSYHFXDLZFJZWSUUHDFWSUUHFXCLZXALZEXALZDWSYNWMUUHUUKM
+      YOYAAAFXAXCVJPWSUUJEXAWSUUJFFEKZBLZLZEFUUNXCUUMXBBFEWCWDWEWSWJWMWLFEJZIUU
+      OEMXMWSWMWLUUPYAXOUUGQABCFEGRPWFVNWSUULEEDKZBLZLZDEUURXAUUQWTBEDWCWDWEWSW
+      JWLWKYPIUUSDMXMWSWLWKYPXOXNYRQABCEDGRPWFWBYSSWSYTWMYHUUIWIUUAYAAXDFVTPWAD
+      EFXEWGOWH $.
+  $}
+
+  ${
     pmtrdifel.t $e |- T = ran ( pmTrsp ` ( N \ { K } ) ) $.
     pmtrdifel.r $e |- R = ran ( pmTrsp ` N ) $.
     ${

@@ -410844,6 +410844,288 @@ $)
   $}
 
   ${
+    $d x y A $.  $d x y D $.  $d x y S $.  $d x y X $.
+    metdsge0.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    $( The distance from a point to a set is nonnegative.  A form of ~
+       metdsf for a single point.  Ported from theorem "Metric.infDist__nonneg"
+       in Lean's Mathlib (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    metdsge0 $p |- ( ( D e. ( *Met ` X ) /\ S C_ X /\ A e. X ) -> 0 <_ ( F
+        ` A ) ) $=
+      ( cxmet cfv wcel wss w3a cxr cc0 cle wbr cpnf cicc co wa wf simp1 syl2anc
+      simp2 metdsf simp3 ffvelcdmd elxrge0 sylib simprd ) DGIJKZEGLZCGKZMZCFJZN
+      KZOUPPQZUOUPORSTZKUQURUAUOGUSCFUOULUMGUSFUBULUMUNUCULUMUNUEABDEFGHUFUDULU
+      MUNUGUHUPUIUJUK $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y S $.  $d x y X $.
+    metdsemp.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    $( The distance from a point to the empty set is plus infinity.  Ported
+       from theorem "Metric.infEDist__empty" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdsemp $p |- ( ( S = (/) /\ A e. X ) -> ( F ` A ) = +oo ) $=
+      ( wcel c0 wceq cfv cv cmpt crn cxr clt cinf cpnf eqtrdi co metdsval rneqd
+      mpteq1 mpt0 rn0 infeq1d xrinf0 sylan9eqr ) CGIEJKZCFLBECBMDUAZNZOZPQRZSAB
+      CDEFGHUBUJUNJPQRSUJPUMJQUJUMJOJUJULJUJULBJUKNJBEJUKUDBUKUETUCUFTUGUHTUI
+      $.
+  $}
+
+  ${
+    $d x y A $.  $d x y B $.  $d x y D $.  $d x y X $.
+    metdssn.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. { B } |-> ( x D y ) ) , RR* , < ) ) $.
+    $( The distance from a point to a singleton is the distance to its
+       element.  Ported from theorem "Metric.infEDist__singleton" in Lean's
+       Mathlib (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdssn $p |- ( ( D e. ( *Met ` X ) /\ A e. X /\ B e. X ) -> ( F ` A )
+        = ( A D B ) ) $=
+      ( cfv wcel co csn cxr clt cinf crn wceq syl cvv eqtrd cxmet cv cmpt simp2
+      w3a metdsval cop oveq2 adantl simp3 ovex a1i fmptsnd rneqd rnsnopg eqtr3d
+      infeq1d wor xrltso xmetcl infsn sylancr ) EGUAIJZCGJZDGJZUEZCFIZCDEKZLZMN
+      OZVHVFVGBDLZCBUBZEKZUCZPZMNOZVJVFVDVGVPQVCVDVEUDABCEVKFGHUFRVFMVOVINVFDVH
+      UGLZPZVOVIVFVQVNVFBDVMVHGSVLDQVMVHQVFVLDCEUHUIVCVDVEUJZVHSJVFCDEUKULUMUNV
+      FVEVRVIQVSDVHGUORUPUQTVFMNURVHMJVJVHQUSCDEGUTMVHNVAVBT $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y S $.  $d x y T $.  $d x y X $.
+    metdsss.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    metdsss.g $e |- G = ( x e. X |->
+      inf ( ran ( y e. T |-> ( x D y ) ) , RR* , < ) ) $.
+    $( The distance from a point to a set is antitone in the set: the
+       distance to a larger set is smaller.  Ported from theorem
+       "Metric.infEDist__anti" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdsss $p |- ( ( ( D e. ( *Met ` X ) /\ S C_ T /\ T C_ X ) /\ A e. X )
+        -> ( G ` A ) <_ ( F ` A ) ) $=
+      ( cfv wcel wss wa cmpt crn cxr clt syl cxmet w3a cv co cinf cle wbr mptss
+      simpl2 rnss simpll1 simplr simpll3 simpr sseldd syl3anc ralrimiva rnmptss
+      wral xmetcl eqid infxrss syl2anc wceq metdsval 3brtr4d ) DIUALMZEFNZFINZU
+      BZCIMZOZBFCBUCZDUDZPZQZRSUEZBEVNPZQZRSUEZCHLZCGLZUFVLVSVPNZVPRNZVQVTUFUGV
+      LVRVONZWCVLVHWEVGVHVIVKUIBEFVNUHTVRVOUJTVLVNRMZBFUSWDVLWFBFVLVMFMZOZVGVKV
+      MIMWFVGVHVIVKWGUKVJVKWGULWHFIVMVGVHVIVKWGUMVLWGUNUOCVMDIUTUPUQBFVNRVOVOVA
+      URTVSVPVBVCVLVKWAVQVDVJVKUNZABCDFHIKVETVLVKWBVTVDWIABCDEGIJVETVF $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y R $.  $d x y S $.  $d x y X $.
+    metdslt.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    $( The distance from a point to a set is less than ` R ` iff some point
+       of the set is at distance less than ` R ` .  Compare ~ metdsge .  Ported
+       from theorem "Metric.infEDist__lt__iff" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdslt $p |- ( ( ( D e. ( *Met ` X ) /\ S C_ X /\ A e. X ) /\ R e. RR*
+        ) -> ( ( F ` A ) < R <-> E. y e. S ( A D y ) < R ) ) $=
+      ( cfv wcel cxr wa clt wbr co wrex c0 wn wb cxmet wss w3a cbl cin wne wceq
+      cv cle cpnf cicc wf simpl1 simpl2 metdsf syl2anc simpl3 ffvelcdmd eliccxr
+      cc0 simpr xrltnle metdsge notbid bitrd bitr4di inn0 bitrdi simpll1 simplr
+      syl df-ne simpll3 simpll2 sseldd elbl2 syl22anc rexbidva ) DHUAJKZFHUBZCH
+      KZUCZELKZMZCGJZENOZBUHZCEDUDJPZKZBFQZCWGDPENOZBFQWDWFFWHUEZRUFZWJWDWFWLRU
+      GZSZWMWDWFEWEUIOZSZWOWDWELKZWCWFWQTWDWEUTUJUKPZKWRWDHWSCGWDVSVTHWSGULVSVT
+      WAWCUMVSVTWAWCUNABDFGHIUOUPVSVTWAWCUQURWEUTUJUSVKWBWCVAWEEVBUPWDWPWNABCDE
+      FGHIVCVDVEWLRVLVFBFWHVGVHWDWIWKBFWDWGFKZMZVSWCWAWGHKWIWKTVSVTWAWCWTVIWBWC
+      WTVJVSVTWAWCWTVMXAFHWGVSVTWAWCWTVNWDWTVAVOWGDCEHVPVQVRVE $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y J $.  $d x y S $.  $d x y X $.
+    metdscld.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    metdscld.j $e |- J = ( MetOpen ` D ) $.
+    $( A point is in a closed set iff its distance to the set is zero.
+       Compare ~ metdseq0 .  Ported from theorem
+       "Metric.mem__iff__infEDist__zero__of__closed" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdscld $p |- ( ( D e. ( *Met ` X ) /\ S e. ( Clsd ` J ) /\ A e. X )
+        -> ( A e. S <-> ( F ` A ) = 0 ) ) $=
+      ( cxmet cfv wcel ccld w3a cc0 wceq ccl wss syl wb simp1 cuni eqid mopnuni
+      simp2 cldss sseqtrrd simp3 metdseq0 syl3anc cldcls eleq2d bitrd bicomd )
+      DHKLMZEGNLMZCHMZOZCFLPQZCEMZUSUTCEGRLLZMZVAUSUPEHSURUTVCUAUPUQURUBZUSEGUC
+      ZHUSUQEVESUPUQURUFZEGVEVEUDUGTUSUPHVEQVDDGHJUETUHUPUQURUIABCDEFGHIJUJUKUS
+      VBECUSUQVBEQVFEGULTUMUNUO $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y J $.  $d x y S $.  $d x y X $.
+    metdsgt0.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    metdsgt0.j $e |- J = ( MetOpen ` D ) $.
+    $( The distance from a point to a set is positive iff the point is not
+       in the closure of the set.  Ported from theorem
+       "Metric.infEDist__pos__iff__notMem__closure" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdsgt0 $p |- ( ( D e. ( *Met ` X ) /\ S C_ X /\ A e. X ) -> ( 0 < ( F
+        ` A ) <-> -. A e. ( ( cls ` J ) ` S ) ) ) $=
+      ( cxmet cfv wcel wss w3a cc0 clt wbr cxr cpnf wne ccl wn cle 0xr a1i cicc
+      wb co wf simp1 simp2 metdsf syl2anc simp3 ffvelcdmd syl metdsge0 xrleltne
+      eliccxr syl3anc metdseq0 necon3abid bitrd ) DHKLMZEHNZCHMZOZPCFLZQRZVIPUA
+      ZCEGUBLLMZUCVHPSMZVISMZPVIUDRVJVKUHVMVHUEUFVHVIPTUGUIZMVNVHHVOCFVHVEVFHVO
+      FUJVEVFVGUKVEVFVGULABDEFHIUMUNVEVFVGUOUPVIPTUTUQABCDEFHIURPVIUSVAVHVLVIPA
+      BCDEFGHIJVBVCVD $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y S $.  $d x y X $.
+    metdsbldisj.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    $( The ball around a point whose radius is the distance to a set is
+       disjoint from the set.  Stated for the extended distance.  Ported from
+       theorem "Metric.disjoint__ball__infDist" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdsbldisj $p |- ( ( D e. ( *Met ` X ) /\ S C_ X /\ A e. X ) -> ( ( A
+        ( ball ` D ) ( F ` A ) ) i^i S ) = (/) ) $=
+      ( cxmet cfv wcel wss w3a cbl co cin c0 incom cc0 cpnf cle wbr wceq cxr wf
+      simp1 simp2 metdsf syl2anc simp3 ffvelcdmd eliccxr syl xrleidd wb metdsge
+      cicc mpdan mpbid eqtr3id ) DGIJKZEGLZCGKZMZCCFJZDNJOZEPEVFPZQEVFRVDVEVEUA
+      UBZVGQUCZVDVEVDVESTUQOZKVEUDKZVDGVJCFVDVAVBGVJFUEVAVBVCUFVAVBVCUGABDEFGHU
+      HUIVAVBVCUJUKVESTULUMZUNVDVKVHVIUOVLABCDVEEFGHUPURUSUT $.
+  $}
+
+  ${
+    $d x y A $.  $d x y B $.  $d x y D $.  $d x y S $.  $d x y X $.
+    metdsltnel.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    $( A point whose distance from ` A ` is less than the distance from ` A
+       ` to a set is not in the set.  Stated for the extended distance.  Ported
+       from theorem "Metric.notMem__of__dist__lt__infDist" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdsltnel $p |- ( ( D e. ( *Met ` X ) /\ S C_ X /\ A e. X ) -> ( ( A D
+        B ) < ( F ` A ) -> -. B e. S ) ) $=
+      ( cxmet cfv wcel co wbr cle syl3anc cxr cc0 cpnf syl2anc wss wn wa simpl1
+      w3a simpl2 simpr simpl3 metdsle syl22anc wceq sseldd xmetsym breqtrd cicc
+      clt wb simp1 simp2 metdsf simp3 ffvelcdmd eliccxr syl adantr xmetcl mpbid
+      wf xrlenlt ex con2d ) EHJKLZFHUAZCHLZUEZDFLZCDEMZCGKZUPNZVOVPVSUBZVOVPUCZ
+      VRVQONZVTWAVRDCEMZVQOWAVLVMVPVNVRWCONVLVMVNVPUDZVLVMVNVPUFZVOVPUGZVLVMVNV
+      PUHZABDCEFGHIUIUJWAVLDHLZVNWCVQUKWDWAFHDWEWFULZWGDCEHUMPUNWAVRQLZVQQLZWBV
+      TUQVOWJVPVOVRRSUOMZLWJVOHWLCGVOVLVMHWLGVHVLVMVNURVLVMVNUSABEFGHIUTTVLVMVN
+      VAVBVRRSVCVDVEWAVLVNWHWKWDWGWICDEHVFPVRVQVITVGVJVK $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y S $.  $d x y X $.
+    $d x y z $.  $d z A $.  $d z D $.  $d z F $.  $d z R $.
+    $d z S $.  $d z T $.  $d z X $.
+    metdscbldisj.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    metdscbldisj.t $e |- T = { z e. X | ( A D z ) <_ R } $.
+    $( A closed ball around a point whose radius is less than the distance
+       from the point to a set is disjoint from the set.  Ported from theorem
+       "Metric.disjoint__closedEBall__of__lt__infEDist" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdscbldisj $p |- ( ( ( ( D e. ( *Met ` X ) /\ S C_ X /\ A e. X ) /\ R
+        e. RR* ) /\ R < ( F ` A ) ) -> ( T i^i S ) = (/) ) $=
+      ( cfv wcel cxr wa clt wbr co syl cxmet wss w3a cv wn wral c0 wceq simplll
+      cin simp1 simp3 simpr crab eleq2i rabid bitri sylib simpld xmetcl syl3anc
+      cle simpllr cc0 cpnf cicc wf simp2 metdsf syl2anc ffvelcdmd simprd simplr
+      eliccxr xrlelttrd wi metdsltnel mpd ralrimiva disj sylibr ) EJUAMNZGJUBZD
+      JNZUCZFONZPZFDIMZQRZPZCUDZGNUEZCHUFHGUJUGUHWJWLCHWJWKHNZPZDWKESZWHQRZWLWN
+      WOFWHWNWBWDWKJNZWOONWNWEWBWEWFWIWMUIZWBWCWDUKZTWNWEWDWRWBWCWDULZTWNWQWOFV
+      BRZWNWMWQXAPZWJWMUMWMWKXACJUNZNXBHXCWKLUOXACJUPUQURZUSDWKEJUTVAWEWFWIWMVC
+      WNWEWHONZWRWEWHVDVEVFSZNXEWEJXFDIWEWBWCJXFIVGWSWBWCWDVHABEGIJKVIVJWTVKWHV
+      DVEVNTTWNWQXAXDVLWGWIWMVMVOWNWEWPWLVPWRABDWKEGIJKVQTVRVSCHGVTWA $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y S $.  $d x y X $.
+    metdspnf.f $e |- F = ( x e. X |->
+      inf ( ran ( y e. S |-> ( x D y ) ) , RR* , < ) ) $.
+    $( In a metric space, the distance from a point to a set is plus
+       infinity iff the set is empty.  Ported from theorem
+       "Metric.infEDist__eq__top__iff" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdspnf $p |- ( ( D e. ( Met ` X ) /\ S C_ X /\ A e. X ) -> ( ( F ` A
+        ) = +oo <-> S = (/) ) ) $=
+      ( cmet cfv wcel wss w3a cpnf wceq c0 wne wa cr wf simpl1 simpl2 ffvelcdmd
+      simpr metdsre syl3anc simpl3 renepnfd ex necon4d wi simp3 metdsemp expcom
+      syl impbid ) DGIJKZEGLZCGKZMZCFJZNOZEPOZUTEPVANUTEPQZVANQUTVDRZVAVEGSCFVE
+      UQURVDGSFTUQURUSVDUAUQURUSVDUBUTVDUDABDEFGHUEUFUQURUSVDUGUCUHUIUJUTUSVCVB
+      UKUQURUSULVCUSVBABCDEFGHUMUNUOUP $.
+  $}
+
+  ${
+    $d x y A $.  $d x y D $.  $d x y S $.  $d x y X $.
+    metdsblss.g $e |- G = ( x e. X |->
+      inf ( ran ( y e. ( X \ S ) |-> ( x D y ) ) , RR* , < ) ) $.
+    $( The ball around a point whose radius is the distance to the
+       complement of a set is a subset of the set.  Stated for the extended
+       distance.  Ported from theorem "Metric.ball__infDist__compl__subset" in
+       Lean's Mathlib (Mathlib.Topology.MetricSpace.HausdorffDistance).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    metdsblss $p |- ( ( D e. ( *Met ` X ) /\ S C_ X /\ A e. X ) -> ( A (
+        ball ` D ) ( G ` A ) ) C_ S ) $=
+      ( cxmet cfv wcel wss w3a co cdif wceq syl3anc cc0 cpnf syl c0 simp1 difss
+      cbl cin a1i simp3 metdsbldisj wb cicc wf metdsf syl2anc ffvelcdmd eliccxr
+      cxr blssm reldisj mpbid simp2 dfss4 sylib sseqtrd ) DGIJKZEGLZCGKZMZCCFJZ
+      DUDJNZGGEOZOZEVGVIVJUEUAPZVIVKLZVGVDVJGLZVFVLVDVEVFUBZVNVGGEUCUFZVDVEVFUG
+      ZABCDVJFGHUHQVGVIGLZVLVMUIVGVDVFVHUPKZVRVOVQVGVHRSUJNZKVSVGGVTCFVGVDVNGVT
+      FUKVOVPABDVJFGHULUMVQUNVHRSUOTDCVHGUQQVIVJGURTUSVGVEVKEPVDVEVFUTEGVAVBVC
+      $.
+  $}
+
+  ${
     $d a b c u v w x y z J $.  $d u w x y z K $.  $d a b c u v x y z .+ $.
     addcn.j $e |- J = ( TopOpen ` CCfld ) $.
     ${

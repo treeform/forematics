@@ -1796,6 +1796,19 @@ ported for odd primes. "Square mod P" is `E. x e. ZZ P || ( ( x ^ 2 ) - A )`.
 | `sigma_zero_apply`, `sigma_apply_prime_pow`, `isMultiplicative_sigma` | exists | `0sgm`, `sgmppw`, `sgmmul` |
 | `sigma_pos`, `sigma_eq_one_iff`, `sigma_mono` | open | Not attempted. |
 
+## Finite order in monoids and abelian groups (`Mathlib.GroupTheory.OrderOfElement`, `Algebra.Group.Hom.Basic`)
+
+Ported in `agent_abltor.py` (anchor `oddvdssubg`). Finite order is written
+`( O ` A ) e. NN`; commuting is a hypothesis `( A .+ B ) = ( B .+ A )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `isOfFinOrder_inv_iff`, `IsOfFinOrder.one`, `Subgroup.commute_of_normal_of_disjoint`, `Subgroup.mul_injective_of_disjoint` | exists | `odinv`, `od1`, `nsgcom`, `subgdisjb` |
+| the torsion subgroup and the kernel of multiplication by `N` | exists | `torsubg`, `oddvdssubg` |
+| `Commute.orderOf_mul_eq_mul_orderOf_of_coprime` | hard | Only the abelian `odadd` exists. |
+| `IsOfFinOrder.of_pow`, `MonoidHom.inv_comp`, `div_comp`, torsion-group closure facts | open | Not attempted. |
+| torsion-free predicates | blocked | Not defined. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

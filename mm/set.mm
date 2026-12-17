@@ -459513,6 +459513,63 @@ $)
       FBUGUHUIUKUQULUJ $.
   $}
 
+  ${
+    $( An integer is at most the floor of the logarithm of a positive real
+       to an integer base iff the power of the base is at most the real.
+       Compare ~ fllogbd .  Ported from theorem "Nat.le__log__iff__pow__le" in
+       Lean's Mathlib (Mathlib.Data.Nat.Log).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lefllogb $p |- ( ( B e. ( ZZ>= ` 2 ) /\ K e. ZZ /\ X e. RR+ ) -> ( K <_
+        ( |_ ` ( B logb X ) ) <-> ( B ^ K ) <_ X ) ) $=
+      ( c2 cuz cfv wcel cz crp w3a cexp co cle wbr clogb wb simp1 syl2anc bitrd
+      cfl cn eluz2nn nnrpd simp2 rpexpcl simp3 logbleb syl3anc nnlogbexp breq1d
+      syl wceq cr relogbzcl flge bicomd ) ADEFGZBHGZCIGZJZABKLZCMNZBACOLZTFMNZU
+      TVBBVCMNZVDUTVBAVAOLZVCMNZVEUTUQVAIGZUSVBVGPUQURUSQZUTAIGURVHUTAUTUQAUAGV
+      IAUBUKUCUQURUSUDZABUERUQURUSUFZAVACUGUHUTVFBVCMUTUQURVFBULVIVJABUIRUJSUTV
+      CUMGZURVEVDPUTUQUSVLVIVKACUNRVJVCBUORSUP $.
+  $}
+
+  ${
+    $( The floor of the logarithm of a positive real to an integer base is
+       less than an integer iff the real is less than the power of the base.
+       Ported from theorem "Nat.log__lt__iff__lt__pow" in Lean's Mathlib
+       (Mathlib.Data.Nat.Log).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fllogblt $p |- ( ( B e. ( ZZ>= ` 2 ) /\ K e. ZZ /\ X e. RR+ ) -> ( ( |_
+        ` ( B logb X ) ) < K <-> X < ( B ^ K ) ) ) $=
+      ( c2 cuz cfv wcel cz crp w3a co cle wbr wn clt syl2anc syl ltnled rpred
+      cr clogb cfl cexp lefllogb notbid simp1 simp3 relogbzcl reflcl simp2 zred
+      cn eluz2nn nnrpd rpexpcl 3bitr4d ) ADEFGZBHGZCIGZJZBACUAKZUBFZLMZNABUCKZC
+      LMZNVBBOMCVDOMUTVCVEABCUDUEUTVBBUTVATGZVBTGUTUQUSVFUQURUSUFZUQURUSUGZACUH
+      PVAUIQUTBUQURUSUJZUKRUTCVDUTCVHSUTVDUTAIGURVDIGUTAUTUQAULGVGAUMQUNVIABUOP
+      SRUP $.
+  $}
+
+  ${
+    $( The ` P ` -adic valuation of a positive integer is at most the floor
+       of its logarithm to the base ` P ` .  Ported from theorem
+       "multiplicity__le__nat__log" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pclefllogb $p |- ( ( P e. Prime /\ N e. NN ) -> ( P pCnt N ) <_ ( |_ `
+        ( P logb N ) ) ) $=
+      ( cprime wcel cn wa cpc co clogb cfl cfv cle wbr cdvds pcdvds cz wi simpl
+      cexp syl prmz zexpcld simpr dvdsle syl2anc mpd c2 cuz crp wb prmuz2 nn0zd
+      pccl nnrpd lefllogb syl3anc mpbird ) ACDZBEDZFZABGHZABIHJKLMZAVASHZBLMZUT
+      VCBNMZVDABOUTVCPDUSVEVDQUTAVAUTURAPDURUSRZAUATABUMZUBURUSUCZVCBUDUEUFUTAU
+      GUHKDZVAPDBUIDVBVDUJUTURVIVFAUKTUTVAVGULUTBVHUNAVABUOUPUQ $.
+  $}
+
   $( Example for ~ logbgcd1irr .  The logarithm of nine to base two is
      irrational.  (Contributed by AV, 29-Dec-2022.) $)
   2logb9irr $p |- ( 2 logb 9 ) e. ( RR \ QQ ) $=

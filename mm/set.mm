@@ -420854,6 +420854,236 @@ $)
       AEFUVRYNUVSYQUVPXNCAYQYMUVQJUVTXOXPXQXRXSXTYBYCAYGYDXJ $.
   $}
 
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $d w x y z C $.
+    $d w x y z D $.
+    $( Condition for a closed interval to be a subset of an open-below,
+       closed-above interval.  Compare ~ iccssico .  Ported from theorem
+       "Icc__subset__Ioc" in Lean's Mathlib (Mathlib.Order.Interval.Set.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iccssioc $p |- ( ( ( A e. RR* /\ B e. RR* ) /\ ( A < C /\ D <_ B ) ) ->
+        ( C [,] D ) C_ ( A (,] B ) ) $=
+      ( vx vy vz vw cicc clt cle cioc df-ioc df-icc cv xrltletr xrletr ixxss12
+      ) EFGHABCDIJKKKLJKEFGMEFGNACHOZPSDBQR $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( An open interval is connected.  With ` +oo ` or ` -oo ` as an
+       endpoint this covers open rays.  Compare ~ iccconn .  Ported from
+       theorem "isPreconnected__Ioo" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iooconn $p |- ( ( topGen ` ran (,) ) |`t ( A (,) B ) ) e. Conn $=
+      ( vx vy cioo crn ctg cfv co crest cconn wcel cv cicc wral iccssioo2 rgen2
+      wss cr wb ioossre reconn ax-mp mpbir ) EFGHABEIZJIKLZCMZDMZNIUERZDUEOCUEO
+      ZUICDUEUEABUGUHPQUESRUFUJTABUACDUEUBUCUD $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( A closed-below, open-above interval is connected.  With ` B = +oo `
+       this covers closed rays.  Compare ~ iccconn .  Ported from theorem
+       "isPreconnected__Ico" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    icoconn $p |- ( ( A e. RR /\ B e. RR* ) -> ( ( topGen ` ran (,) ) |`t (
+        A [,) B ) ) e. Conn ) $=
+      ( vx vy cr wcel cxr wa cioo crn ctg cfv cico co crest cconn cicc wss wral
+      cv iccssico2 adantl ralrimivva wb icossre reconn syl mpbird ) AEFBGFHZIJK
+      LABMNZONPFZCTZDTZQNUJRZDUJSCUJSZUIUNCDUJUJULUJFUMUJFHUNUIABULUMUAUBUCUIUJ
+      ERUKUOUDABUECDUJUFUGUH $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( An open-below, closed-above interval is connected.  With ` A = -oo `
+       this covers closed rays.  Compare ~ iccconn .  Ported from theorem
+       "isPreconnected__Ioc" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iocconn $p |- ( ( A e. RR* /\ B e. RR ) -> ( ( topGen ` ran (,) ) |`t (
+        A (,] B ) ) e. Conn ) $=
+      ( vx vy cxr wcel cr wa cioo wss wral clt wbr cle adantr w3a elioc2 biimpa
+      co cv crn ctg cfv cioc crest cconn cicc simpl simpr simp2d adantrr simp3d
+      rexrd adantrl iccssioc syl22anc ralrimivva wb iocssre reconn syl mpbird )
+      AEFZBGFZHZIUAUBUCABUDSZUESUFFZCTZDTZUGSVFJZDVFKCVFKZVEVJCDVFVFVEVHVFFZVIV
+      FFZHZHVCBEFZAVHLMZVIBNMZVJVEVCVNVCVDUHOVEVOVNVEBVCVDUIUMOVEVLVPVMVEVLHVHG
+      FZVPVHBNMZVEVLVRVPVSPABVHQRUJUKVEVMVQVLVEVMHVIGFZAVILMZVQVEVMVTWAVQPABVIQ
+      RULUNABVHVIUOUPUQVEVFGJVGVKURABUSCDVFUTVAVB $.
+  $}
+
+  ${
+    $( The interior of a closed-below, open-above interval in the standard
+       topology on ` RR ` is the corresponding open interval.  Compare ~ iccntr
+       .  Ported from theorem "interior__Ico" in Lean's Mathlib
+       (Mathlib.Topology.Order.DenselyOrdered).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    icontr $p |- ( ( A e. RR /\ B e. RR ) -> ( ( int ` ( topGen ` ran (,) )
+        ) ` ( A [,) B ) ) = ( A (,) B ) ) $=
+      ( cr wcel wa cico co cioo crn ctg cfv cnt cicc ctop wss retop a1i iccssre
+      icossicc uniretop ntrss syl3anc iccntr sseqtrd iooretop ioossico syl22anc
+      sstrid ssntr eqssd ) ACDBCDEZABFGZHIJKZLKZKZABHGZUKUOABMGZUNKZUPUKUMNDZUQ
+      COULUQOZUOUROUSUKPQZABRZUTUKABSZQUQULUMCTUAUBABUCUDUKUSULCOUPUMDZUPULOZUP
+      UOOVAUKULUQCVCVBUHVDUKABUEQVEUKABUFQULUMUPCTUIUGUJ $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $( The interior of an open-below, closed-above interval in the standard
+       topology on ` RR ` is the corresponding open interval.  Compare ~ iccntr
+       .  Ported from theorem "interior__Ioc" in Lean's Mathlib
+       (Mathlib.Topology.Order.DenselyOrdered).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iocntr $p |- ( ( A e. RR /\ B e. RR ) -> ( ( int ` ( topGen ` ran (,) )
+        ) ` ( A (,] B ) ) = ( A (,) B ) ) $=
+      ( vx vy vz vw cr wcel wa cioc cioo crn ctg cfv wss a1i uniretop clt cxr
+      co cicc ctop retop iccssre iocssicc ntrss syl3anc iccntr sseqtrd iooretop
+      cnt sstrid cle df-ioo df-ioc wbr idd xrltle ixxssixx ssntr syl22anc eqssd
+      cv ) AGHBGHIZABJTZKLMNZUKNZNZABKTZVDVHABUATZVGNZVIVDVFUBHZVJGOVEVJOZVHVKO
+      VLVDUCPZABUDZVMVDABUEZPVJVEVFGQUFUGABUHUIVDVLVEGOVIVFHZVIVEOZVIVHOVNVDVEV
+      JGVPVOULVQVDABUJPVRVDCDEFABJRRRUMKCDEUNCDEUOASHFVCZSHIAVSRUPUQVSBURUSPVEV
+      FVIGQUTVAVB $.
+  $}
+
+  ${
+    $( An open interval is a neighborhood of each of its points.  With ` +oo
+       ` or ` -oo ` as an endpoint this covers open rays.  Ported from theorem
+       "Ioo__mem__nhds" in Lean's Mathlib (Mathlib.Topology.Order.OrderClosed).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ioonei $p |- ( X e. ( A (,) B ) -> ( A (,) B ) e. ( ( nei ` ( topGen `
+        ran (,) ) ) ` { X } ) ) $=
+      ( cioo crn ctg cfv ctop wcel co csn cnei retop iooretop opnneip mp3an12 )
+      DEFGZHIABDJZQICRIRCKQLGGIMABNCQROP $.
+  $}
+
+  ${
+    $( A closed interval is a neighborhood of each point of the open
+       interval with the same endpoints.  Ported from theorem "Icc__mem__nhds"
+       in Lean's Mathlib (Mathlib.Topology.Order.OrderClosed).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iccnei $p |- ( ( A e. RR /\ B e. RR /\ X e. ( A (,) B ) ) -> ( A [,] B
+        ) e. ( ( nei ` ( topGen ` ran (,) ) ) ` { X } ) ) $=
+      ( cr wcel cioo co w3a crn ctg cfv ctop csn cnei cicc wss retop a1i ioonei
+      simp3 syl ioossicc iccssre 3adant3 uniretop ssnei2 syl22anc ) ADEZBDEZCAB
+      FGZEZHZFIJKZLEZUJCMZUMNKKZEZUJABOGZPZURDPZURUPEUNULQRULUKUQUHUIUKTABCSUAU
+      SULABUBRUHUIUTUKABUCUDUOUMURUJDUEUFUG $.
+  $}
+
+  ${
+    $( A closed-below, open-above interval is a neighborhood of each point
+       of the open interval with the same endpoints.  With ` B = +oo ` this is
+       the statement for closed rays.  Ported from theorem "Ico__mem__nhds" in
+       Lean's Mathlib (Mathlib.Topology.Order.OrderClosed).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iconei $p |- ( ( A e. RR /\ B e. RR* /\ X e. ( A (,) B ) ) -> ( A [,) B
+        ) e. ( ( nei ` ( topGen ` ran (,) ) ) ` { X } ) ) $=
+      ( cr wcel cxr cioo w3a crn ctg cfv ctop csn cnei cico wss retop a1i simp3
+      co ioonei syl ioossico icossre 3adant3 uniretop ssnei2 syl22anc ) ADEZBFE
+      ZCABGTZEZHZGIJKZLEZUKCMZUNNKKZEZUKABOTZPZUSDPZUSUQEUOUMQRUMULURUIUJULSABC
+      UAUBUTUMABUCRUIUJVAULABUDUEUPUNUSUKDUFUGUH $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $( An open-below, closed-above interval is a neighborhood of each point
+       of the open interval with the same endpoints.  With ` A = -oo ` this is
+       the statement for closed rays.  Ported from theorem "Ioc__mem__nhds" in
+       Lean's Mathlib (Mathlib.Topology.Order.OrderClosed).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iocnei $p |- ( ( A e. RR* /\ B e. RR /\ X e. ( A (,) B ) ) -> ( A (,] B
+        ) e. ( ( nei ` ( topGen ` ran (,) ) ) ` { X } ) ) $=
+      ( vx vy vz vw cxr wcel cr cioo co w3a crn ctg cfv cioc wss a1i clt ioonei
+      ctop csn cnei retop simp3 syl cle df-ioo df-ioc cv wa wbr xrltle ixxssixx
+      idd iocssre 3adant3 uniretop ssnei2 syl22anc ) AHIZBJIZCABKLZIZMZKNOPZUBI
+      ZVDCUCZVGUDPPZIZVDABQLZRZVLJRZVLVJIVHVFUESVFVEVKVBVCVEUFABCUAUGVMVFDEFGAB
+      QTTTUHKDEFUIDEFUJVBGUKZHIULAVOTUMUPVOBUNUOSVBVCVNVEABUQURVIVGVLVDJUSUTVA
+      $.
+  $}
+
+  ${
+    $( A closed interval is a neighborhood of a real number iff the number
+       lies in the open interval with the same endpoints.  Ported from theorem
+       "Icc__mem__nhds__iff" in Lean's Mathlib
+       (Mathlib.Topology.Order.DenselyOrdered).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iccneib $p |- ( ( A e. RR /\ B e. RR /\ X e. RR ) -> ( ( A [,] B ) e. (
+        ( nei ` ( topGen ` ran (,) ) ) ` { X } ) <-> X e. ( A (,) B ) ) ) $=
+      ( cr wcel w3a cicc co csn cioo crn ctg cfv cnei wss ctop wb retop 3adant3
+      cnt simp3 snssd iccssre uniretop neiint syl3anc iccntr sseq2d bitrd snssg
+      a1i wceq syl bitr4d ) ADEZBDEZCDEZFZABGHZCIZJKLMZNMMEZUTABJHZOZCVCEZURVBU
+      TUSVATMMZOZVDURVAPEZUTDOUSDOZVBVGQVHURRUKURCDUOUPUQUAZUBUOUPVIUQABUCSUTVA
+      USDUDUEUFURVFVCUTUOUPVFVCULUQABUGSUHUIURUQVEVDQVJCVCDUJUMUN $.
+  $}
+
+  ${
+    $( A closed-below, open-above interval with real endpoints is a
+       neighborhood of a real number iff the number lies in the open interval
+       with the same endpoints.  Ported from theorem "Ico__mem__nhds__iff" in
+       Lean's Mathlib (Mathlib.Topology.Order.DenselyOrdered).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iconeib $p |- ( ( A e. RR /\ B e. RR /\ X e. RR ) -> ( ( A [,) B ) e. (
+        ( nei ` ( topGen ` ran (,) ) ) ` { X } ) <-> X e. ( A (,) B ) ) ) $=
+      ( cr wcel w3a cico co csn cioo crn ctg cfv cnei wss ctop wb retop 3adant3
+      cnt a1i simp3 snssd wa cicc icossicc iccssre sstrid uniretop syl3anc wceq
+      neiint icontr sseq2d bitrd snssg syl bitr4d ) ADEZBDEZCDEZFZABGHZCIZJKLMZ
+      NMMEZVDABJHZOZCVGEZVBVFVDVCVETMMZOZVHVBVEPEZVDDOVCDOZVFVKQVLVBRUAVBCDUSUT
+      VAUBZUCUSUTVMVAUSUTUDVCABUEHDABUFABUGUHSVDVEVCDUIULUJVBVJVGVDUSUTVJVGUKVA
+      ABUMSUNUOVBVAVIVHQVNCVGDUPUQUR $.
+  $}
+
   $( A countable subset of the reals has empty interior.  (Contributed by Mario
      Carneiro, 26-Jul-2014.) $)
   rectbntr0 $p |- ( ( A C_ RR /\ A ~<_ NN ) ->

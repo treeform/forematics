@@ -460005,6 +460005,27 @@ $)
       VDADKADIJXBXHVCVSXCXDXEXF $.
   $}
 
+  ${
+    $( The central binomial coefficients are strictly increasing, stated for
+       consecutive terms.  Compare ~ bcp1ctr .  Ported from theorem
+       "centralBinom__strictMono" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Central).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcctrlt $p |- ( N e. NN0 -> ( ( 2 x. N ) _C N ) < ( ( 2 x. ( N + 1 ) )
+        _C ( N + 1 ) ) ) $=
+      ( cn0 wcel c2 cmul co cbc c1 caddc cdiv clt wbr 1red a1i remulcld cc0 cle
+      cr nnrpd mpbid id nn0red readdcld nn0p1nn nnred nnne0d redivcld 1lt2 0le2
+      2re crp nn0le2x leadd1d divge1 syl3anc lemulge11d ltletrd cfz fzctr bccl2
+      cn syl ltmulgt11d bcp1ctr breqtrrd ) ABCZDAEFZAGFZVHDVGHIFZAHIFZJFZEFZEFZ
+      DVJEFVJGFKVFHVLKLVHVMKLVFHDVLVFMZDRCVFUJNZVFDVKVOVFVIVJVFVGHVFDAVOVFAVFUA
+      UBZOZVNUCZVFVJAUDZUEVFVJVSUFUGZOZHDKLVFUHNVFDVKVOVTPDQLVFUINVFVJUKCVIRCVJ
+      VIQLZHVKQLVFVJVSSVRVFAVGQLWBAULVFAVGHVPVQVNUMTVJVIUNUOUPUQVFVLVHWAVFVHVFA
+      PVGURFCVHVACAUSAVGUTVBSVCTAVDVE $.
+  $}
+
   $( Convert a bound on a power to a bound on the exponent.  (Contributed by
      Mario Carneiro, 11-Mar-2014.) $)
   efexple $p |- ( ( ( A e. RR /\ 1 < A ) /\ N e. ZZ /\ B e. RR+ ) ->

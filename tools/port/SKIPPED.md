@@ -1761,6 +1761,21 @@ has many `limCC` lemmas, which count as existing.
 | `Filter.Tendsto.sub_const`, `mul_const`, `const_add`, `eventually_ne`, `eventually_lt` (for `~~>r`), conjugate (for `limCC`) | open | Easy corollaries. |
 | squeeze and order of limits for `limCC` | hard | Need a limit-point hypothesis and an epsilon-delta proof. |
 
+## Sequences, Cauchy sequences, uniform and Lipschitz maps (`Mathlib.Topology.UniformSpace.*`, `Topology.MetricSpace.Cauchy`, `EMetricSpace.Lipschitz`)
+
+Ported in `agent_lmev.py` (anchor `lmres`), `agent_ucnco.py` (anchor
+`ucncn`), `agent_metlip.py` (anchor `metucn`) and `agent_caulm.py` (anchor
+`lmcau`). Lipschitz maps are stated with an explicit bound and `R e. RR+`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `tendsto_const_nhds`, `tendsto_nhds_unique`, `Filter.Tendsto.prodMk_nhds`, `IsClosed.mem_of_tendsto`, `Metric.tendsto_atTop`, `Filter.Tendsto.cauchySeq`, `cauchySeq_tendsto_of_complete`, `isComplete_iff_isClosed` | exists | `lmconst`, `lmmo`, `txlm`, `lmcld`, `lmmbr2`, `lmcau`, `cmetcau`, `cmetss` |
+| `uniformContinuous_id`, `uniformContinuous_const`, `Metric.uniformContinuous_iff` | exists | `iducn`, `cstucnd`, `metucn` |
+| `tendsto_iff_dist_tendsto_zero`, `cauchySeq_shift`, Banach fixed point, Heine-Cantor | exists in a mathbox | `lmclim2`, `caushft`, `bfp`, `heicant` |
+| subsequences, `tendsto_nhds_of_cauchySeq_of_subseq` | hard | Need `k <_ ( G ` k )` for a strictly increasing index map, by induction. |
+| `LipschitzWith.comp`, Lipschitz image of a Cauchy sequence | open | Combine `metlipucn` and `cauucn`, which sit at different anchors. |
+| Lipschitz maps of bounded sets, `Isometry.*` | blocked | `Bnd` and `Ismty` are mathbox-only. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

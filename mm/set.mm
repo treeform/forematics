@@ -480325,6 +480325,406 @@ $)
   $}
 
   ${
+    $( The arcsine of zero is zero.  Compare ~ atan0 .  Ported from theorem
+       "Real.arcsin__zero" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asin0 $p |- ( arcsin ` 0 ) = 0 $=
+      ( cc0 casin cfv cneg wceq neg0 fveq2i cc wcel 0cn asinneg ax-mp eqtr3i wb
+      asincl eqneg mpbi ) ABCZRDZEZRAEZADZBCZRSUBABFGAHIZUCSEJAKLMRHIZTUANUDUEJ
+      AOLRPLQ $.
+  $}
+
+  ${
+    $( The arccosine of zero is pi/2.  Ported from theorem
+       "Real.arccos__zero" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acos0 $p |- ( arccos ` 0 ) = ( _pi / 2 ) $=
+      ( cc0 cacos cfv cpi c2 cdiv co cmin casin cc wcel 0cn acosval ax-mp asin0
+      wceq oveq2i eqtri halfpire recni subid1 ) ABCZDEFGZAHGZUCUBUCAICZHGZUDAJK
+      UBUFPLAMNUEAUCHOQRUCJKUDUCPUCSTUCUANR $.
+  $}
+
+  ${
+    $( The arcsine of -1 is -pi/2.  Compare ~ asin1 .  Ported from theorem
+       "Real.arcsin__neg__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asinneg1 $p |- ( arcsin ` -u 1 ) = -u ( _pi / 2 ) $=
+      ( c1 cneg casin cfv cpi c2 cdiv co cc wcel wceq ax-1cn ax-mp asin1 negeqi
+      asinneg eqtri ) ABCDZACDZBZEFGHZBAIJRTKLAPMSUANOQ $.
+  $}
+
+  ${
+    $( The arccosine of -1 is pi.  Compare ~ acos1 .  Ported from theorem
+       "Real.arccos__neg__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acosneg1 $p |- ( arccos ` -u 1 ) = _pi $=
+      ( c1 cneg cacos cfv cpi cc0 cmin co wcel wceq ax-1cn acosneg ax-mp oveq2i
+      cc acos1 eqtri picn subid1 ) ABCDZEFGHZETEACDZGHZUAAOITUCJKALMUBFEGPNQEOI
+      UAEJRESMQ $.
+  $}
+
+  ${
+    $( The arcsine is pi/2 minus the arccosine.  Compare ~ acosval .  Ported
+       from theorem "Real.arcsin__eq__pi__div__two__sub__arccos" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asinacos $p |- ( A e. CC -> ( arcsin ` A ) = ( ( _pi / 2 ) - ( arccos `
+        A ) ) ) $=
+      ( cc wcel cpi c2 cdiv co cacos cfv cmin casin acosval oveq2d halfpire a1i
+      recni asincl nncand eqtrd eqcomd ) ABCZDEFGZAHIZJGZAKIZUAUDUBUBUEJGZJGUEU
+      AUCUFUBJALMUAUBUEUBBCUAUBNPOAQRST $.
+  $}
+
+  ${
+    $( The arcsine is one-to-one.  Mathlib states it on ` ( -u 1 [,] 1 ) ` ;
+       here it holds on all of ` CC ` by ~ sinasin .  Ported from theorem
+       "Real.arcsin__inj" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asin11 $p |- ( ( A e. CC /\ B e. CC ) -> ( ( arcsin ` A ) = ( arcsin `
+        B ) <-> A = B ) ) $=
+      ( cc wcel wa casin cfv wceq csin fveq2 simpl sinasin simpr eqeq12d biimpd
+      syl syl5 wi a1i impbid ) ACDZBCDZEZAFGZBFGZHZABHZUFUDIGZUEIGZHZUCUGUDUEIJ
+      UCUJUGUCUHAUIBUCUAUHAHUAUBKALPUCUBUIBHUAUBMBLPNOQUGUFRUCABFJST $.
+  $}
+
+  ${
+    $( The arccosine is one-to-one.  Mathlib states it on ` ( -u 1 [,] 1 ) `
+       ; here it holds on all of ` CC ` by ~ cosacos .  Ported from theorem
+       "Real.arccos__inj" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acos11 $p |- ( ( A e. CC /\ B e. CC ) -> ( ( arccos ` A ) = ( arccos `
+        B ) <-> A = B ) ) $=
+      ( cc wcel wa cacos cfv wceq ccos fveq2 simpl cosacos simpr eqeq12d biimpd
+      syl syl5 wi a1i impbid ) ACDZBCDZEZAFGZBFGZHZABHZUFUDIGZUEIGZHZUCUGUDUEIJ
+      UCUJUGUCUHAUIBUCUAUHAHUAUBKALPUCUBUIBHUAUBMBLPNOQUGUFRUCABFJST $.
+  $}
+
+  ${
+    $( The arctangent is one-to-one on its domain.  Mathlib states it for
+       reals.  Ported from theorem "Real.arctan__inj" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    atan11 $p |- ( ( A e. dom arctan /\ B e. dom arctan ) -> ( ( arctan ` A
+        ) = ( arctan ` B ) <-> A = B ) ) $=
+      ( catan cdm wcel wa cfv wceq fveq2 simpl tanatan syl simpr eqeq12d biimpd
+      ctan syl5 wi a1i impbid ) ACDZEZBUAEZFZACGZBCGZHZABHZUGUEPGZUFPGZHZUDUHUE
+      UFPIUDUKUHUDUIAUJBUDUBUIAHUBUCJAKLUDUCUJBHUBUCMBKLNOQUHUGRUDABCIST $.
+  $}
+
+  ${
+    $( The arcsine vanishes only at zero.  Ported from theorem
+       "Real.arcsin__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asineq0 $p |- ( A e. CC -> ( ( arcsin ` A ) = 0 <-> A = 0 ) ) $=
+      ( casin cfv cc0 wceq cc wcel asin0 eqeq2i wb 0cn asin11 mpan2 bitr3id ) A
+      BCZDEODBCZEZAFGZADEZPDOHIRDFGQSJKADLMN $.
+  $}
+
+  ${
+    $( The arccosine is pi/2 only at zero.  Ported from theorem
+       "Real.arccos__eq__pi__div__two" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acoseqhpi $p |- ( A e. CC -> ( ( arccos ` A ) = ( _pi / 2 ) <-> A = 0 )
+        ) $=
+      ( cacos cfv cpi c2 cdiv co wceq cc0 cc wcel acos0 eqeq2i 0cn acos11 mpan2
+      wb bitr3id ) ABCZDEFGZHSIBCZHZAJKZAIHZUATSLMUCIJKUBUDQNAIOPR $.
+  $}
+
+  ${
+    $( The arctangent vanishes only at zero.  Ported from theorem
+       "Real.arctan__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ataneq0 $p |- ( A e. dom arctan -> ( ( arctan ` A ) = 0 <-> A = 0 ) )
+        $=
+      ( catan cfv cc0 wceq cdm atan0 eqeq2i wb cr 0re atanre ax-mp atan11 mpan2
+      wcel bitr3id ) ABCZDERDBCZEZABFZPZADEZSDRGHUBDUAPZTUCIDJPUDKDLMADNOQ $.
+  $}
+
+  ${
+    $( The sine of the arctangent.  Compare ~ cosatan .  Ported from theorem
+       "Real.sin__arctan" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sinatan $p |- ( A e. dom arctan -> ( sin ` ( arctan ` A ) ) = ( A / (
+        sqrt ` ( 1 + ( A ^ 2 ) ) ) ) ) $=
+      ( catan cdm wcel cfv csin c1 c2 cexp co caddc csqrt cdiv cmul ctan cc cc0
+      ccos wne wceq atancl cosatanne0 tanmulcos syl2anc tanatan cosatan oveq12d
+      eqtr3d wa atandm4 biimpi simpld 1cnd sqcld addcld sqrtcld simprd cnsqrt00
+      wb syl necon3bid mpbird divrecd eqtr4d ) ABCDZABEZFEZAGGAHIJZKJZLEZMJZNJZ
+      AVJMJVEVFOEZVFREZNJZVGVLVEVFPDVNQSVOVGTAUAAUBVFUCUDVEVMAVNVKNAUEAUFUGUHVE
+      AVJVEAPDZVIQSZVEVPVQUIAUJUKZULZVEVIVEGVHVEUMVEAVSUNUOZUPVEVJQSVQVEVPVQVRU
+      QVEVJQVIQVEVIPDVJQTVIQTUSVTVIURUTVAVBVCVD $.
+  $}
+
+  ${
+    $( The square of the cosine of the arctangent.  Ported from theorem
+       "Real.cos__sq__arctan" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cossqatan $p |- ( A e. dom arctan -> ( ( cos ` ( arctan ` A ) ) ^ 2 ) =
+        ( 1 / ( 1 + ( A ^ 2 ) ) ) ) $=
+      ( catan cdm wcel c1 cfv ctan c2 cexp co caddc cdiv ccos cc cc0 wne atancl
+      wceq cosatanne0 oveq2d rec1ptansq syl2anc tanatan oveq1d eqtr3d ) ABCDZEE
+      ABFZGFZHIJZKJZLJZUGMFZHIJZEEAHIJZKJZLJUFUGNDULOPUKUMRAQASUGUAUBUFUJUOELUF
+      UIUNEKUFUHAHIAUCUDTTUE $.
+  $}
+
+  ${
+    $( The arctangent of a real number as an arcsine.  Ported from theorem
+       "Real.arctan__eq__arcsin" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    atanasin $p |- ( A e. RR -> ( arctan ` A ) = ( arcsin ` ( A / ( sqrt `
+        ( 1 + ( A ^ 2 ) ) ) ) ) ) $=
+      ( cr wcel catan cfv csin casin c1 c2 cexp co caddc csqrt cdiv cc cre cneg
+      cpi wceq syl cioo atanrecl recnd rere atanbnd eqeltrd asinsin syl2anc cdm
+      atanre sinatan fveq2d eqtr3d ) ABCZADEZFEZGEZUOAHAIJKLKMENKZGEUNUOOCUOPEZ
+      RINKZQUTUAKZCUQUOSUNUOAUBZUCUNUSUOVAUNUOBCUSUOSVBUOUDTAUEUFUOUGUHUNUPURGU
+      NADUICUPURSAUJAUKTULUM $.
+  $}
+
+  ${
+    $( The cosine of the arctangent of a real number is positive.  Ported
+       from theorem "Real.cos__arctan__pos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cosatangt0 $p |- ( A e. RR -> 0 < ( cos ` ( arctan ` A ) ) ) $=
+      ( cr wcel catan cfv cpi cdiv cneg cioo cc0 ccos clt wbr atanbnd cosq14gt0
+      c2 co syl ) ABCADEZFPGQZHTIQCJSKELMANSOR $.
+  $}
+
+  ${
+    $( Double-angle formula for the tangent.  Compare ~ sin2t and ~ tanadd .
+       Ported from theorem "Complex.tan__two__mul" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tan2t $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 /\ ( cos ` ( 2 x. A ) )
+        =/= 0 ) -> ( tan ` ( 2 x. A ) ) = ( ( 2 x. ( tan ` A ) ) / ( 1 - ( (
+        tan ` A ) ^ 2 ) ) ) ) $=
+      ( cc wcel ccos cfv cc0 wne c2 cmul co ctan caddc c1 cmin cdiv wceq 2times
+      w3a syl fveq2d cexp simp1 jca simp2 simp3 neeq1d mpbid tanadd eqtrd tancl
+      wa 3jca syl2anc sqval oveq2d oveq12d eqtr4d ) ABCZADEFGZHAIJZDEZFGZRZUTKE
+      ZAKEZVELJZMVEVEIJZNJZOJZHVEIJZMVEHUAJZNJZOJVCVDAALJZKEZVIVCUTVMKVCURUTVMP
+      URUSVBUBZAQSZTVCURURUKZUSUSVMDEZFGZRZUKVNVIPVCVQVTVCURURVOVOUCVCUSUSVSURU
+      SVBUDZWAVCVBVSURUSVBUEVCVAVRFVCUTVMDVPTUFUGULUCAAUHSUIVCVJVFVLVHOVCVEBCZV
+      JVFPVCURUSWBVOWAAUJUMZVEQSVCVKVGMNVCWBVKVGPWCVEUNSUOUPUQ $.
+  $}
+
+  ${
+    $( Where it is defined, the tangent vanishes exactly at the integer
+       multiples of pi.  Compare ~ sineq0 .  Ported from theorem
+       "Complex.tan__eq__zero__iff'" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    taneq0 $p |- ( ( A e. CC /\ ( cos ` A ) =/= 0 ) -> ( ( tan ` A ) = 0
+        <-> ( A / _pi ) e. ZZ ) ) $=
+      ( cc wcel ccos cfv cc0 wne wa ctan wceq csin cdiv co cpi cz tanval eqeq1d
+      wb simpl sincld coscld simpr diveq0 syl3anc sineq0 syl 3bitrd ) ABCZADEZF
+      GZHZAIEZFJAKEZUILMZFJZUMFJZANLMOCZUKULUNFAPQUKUMBCUIBCUJUOUPRUKAUHUJSZTUK
+      AURUAUHUJUBUMUIUCUDUKUHUPUQRURAUEUFUG $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arccosine lies between 0 and pi.  This combines
+       Mathlib's Real.arccos__nonneg and Real.arccos__le__pi.  Compare ~
+       asinrebnd .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    acosrebnd $p |- ( A e. ( -u 1 [,] 1 ) -> ( arccos ` A ) e. ( 0 [,] _pi
+        ) ) $=
+      ( c1 cneg cicc co wcel cacos cfv cre cc0 cpi cr wceq acosrecl rere syl cc
+      wss neg1rr 1re iccssre mp2an sseli recnd acosbnd eqeltrrd ) ABCZBDEZFZAGH
+      ZIHZUJJKDEZUIUJLFUKUJMANUJOPUIAQFUKULFUIAUHLAUGLFBLFUHLRSTUGBUAUBUCUDAUEP
+      UF $.
+  $}
+
+  ${
+    $( The arccosine undoes the cosine between 0 and pi, endpoints included.
+       Compare ~ acoscos and ~ reasinsin .  Ported from theorem
+       "Real.arccos__cos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    reacoscos $p |- ( A e. ( 0 [,] _pi ) -> ( arccos ` ( cos ` A ) ) = A )
+        $=
+      ( cc0 cpi cicc co wcel cfv casin cmin cc wceq 0re pire csin cneg halfpire
+      cr syl fveq2d eqtr3d ccos cacos cdiv wss iccssre mp2an sseli recnd coscld
+      c2 acosval recni subcld sinneg negsubdi2d sinhalfpim eqtrd sincld asinneg
+      a1i df-neg eqcomi picn subaddrii iccshftli reasinsin negeqd 3eqtrd oveq2d
+      pidiv2halves nncand ) ABCDEZFZAUAGZUBGZCUJUCEZVNHGZIEZVPVPAIEZIEAVMVNJFVO
+      VRKVMAVMAVLQABQFCQFVLQUDLMBCUEUFUGUHZUIVNUKRVMVQVSVPIVMVQAVPIEZNGZHGZOZWA
+      OZVSVMWBOZHGZVQWDVMWFVNHVMWENGZWFVNVMWAJFWHWFKVMAVPVTVPJFVMVPPULZUTZUMZWA
+      UNRVMWHVSNGZVNVMWEVSNVMAVPVTWJUOZSVMAJFWLVNKVTAUPRUQTSVMWBJFWGWDKVMWAWKUR
+      WBUSRTVMWCWAVMWAVPOZVPDEFWCWAKBCWNVPVPALMPWNBVPIEVPVAVBCVPVPVCWIWIVJVDVEW
+      AVFRVGWMVHVIVMVPAWJVTVKVH $.
+  $}
+
+  ${
+    $( The tangent of the arccosine.  Mathlib needs no hypothesis because of
+       its junk values.  Ported from theorem "Real.tan__arccos" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tanacos $p |- ( ( A e. CC /\ A =/= 0 ) -> ( tan ` ( arccos ` A ) ) = (
+        ( sqrt ` ( 1 - ( A ^ 2 ) ) ) / A ) ) $=
+      ( cc wcel cc0 wne wa cacos ctan csin ccos cdiv co c1 cexp cmin csqrt wceq
+      cfv c2 syl simpl acoscl simpr cosacos neeq1d mpbird syl2anc sinacos eqtrd
+      tanval oveq12d ) ABCZADEZFZAGRZHRZUOIRZUOJRZKLZMASNLOLPRZAKLUNUOBCZURDEZU
+      PUSQUNULVAULUMUAZAUBTUNVBUMULUMUCUNURADUNULURAQVCAUDTZUEUFUOUJUGUNUQUTURA
+      KUNULUQUTQVCAUHTVDUKUI $.
+  $}
+
+  ${
+    $( The tangent of the arcsine.  Mathlib needs no hypothesis because of
+       its junk values.  Ported from theorem "Real.tan__arcsin" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tanasin $p |- ( ( A e. CC /\ ( A ^ 2 ) =/= 1 ) -> ( tan ` ( arcsin ` A
+        ) ) = ( A / ( sqrt ` ( 1 - ( A ^ 2 ) ) ) ) ) $=
+      ( cc wcel c2 cexp co c1 wne wa casin cfv ctan cdiv cc0 wceq syl necon3bid
+      wb syl2anc mpbird csin ccos csqrt simpl asincl simpr necomd subeq0 subcld
+      cmin 1cnd sqcld cnsqrt00 cosasin neeq1d tanval sinasin oveq12d eqtrd ) AB
+      CZADEFZGHZIZAJKZLKZVDUAKZVDUBKZMFZAGVAUJFZUCKZMFVCVDBCZVGNHZVEVHOVCUTVKUT
+      VBUDZAUEPVCVLVJNHZVCVNVINHZVCVOGVAHVCVAGUTVBUFUGVCVINGVAVCGBCVABCVINOZGVA
+      ORVCUKZVCAVMULZGVAUHSQTVCVJNVINVCVIBCVJNOVPRVCGVAVQVRUIVIUMPQTVCVGVJNVCUT
+      VGVJOVMAUNPZUOTVDUPSVCVFAVGVJMVCUTVFAOVMAUQPVSURUS $.
+  $}
+
+  ${
+    $( The arcsine is strictly increasing between -1 and 1.  This is
+       Mathlib's Real.strictMonoOn__arcsin, stated as an equivalence like ~
+       atanord .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    asinord $p |- ( ( A e. ( -u 1 [,] 1 ) /\ B e. ( -u 1 [,] 1 ) ) -> ( A <
+        B <-> ( arcsin ` A ) < ( arcsin ` B ) ) ) $=
+      ( c1 cneg cicc co wcel casin cfv clt wbr csin asinrebnd syl cc wceq sseli
+      cr recnd sinasin wa cpi c2 cdiv simpl simpr sinord syl2anc wss neg1rr 1re
+      wb iccssre mp2an breq12d bitrd bicomd ) ACDZCEFZGZBUSGZUAZAHIZBHIZJKZABJK
+      ZVBVEVCLIZVDLIZJKZVFVBVCUBUCUDFZDVJEFZGZVDVKGZVEVIULVBUTVLUTVAUEZAMNVBVAV
+      MUTVAUFZBMNVCVDUGUHVBVGAVHBJVBAOGVGAPVBAVBUTARGVNUSRAURRGCRGUSRUIUJUKURCU
+      MUNZQNSATNVBBOGVHBPVBBVBVABRGVOUSRBVPQNSBTNUOUPUQ $.
+  $}
+
+  ${
+    $( Subtraction formula for the tangent.  Mathlib does not need the
+       cosine of ` ( A - B ) ` to be nonzero because of its junk values.
+       Compare ~ tanadd .  Ported from theorem "Complex.tan__sub'" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tansub $p |- ( ( ( A e. CC /\ B e. CC ) /\ ( ( cos ` A ) =/= 0 /\ ( cos
+        ` B ) =/= 0 /\ ( cos ` ( A - B ) ) =/= 0 ) ) -> ( tan ` ( A - B ) ) = (
+        ( ( tan ` A ) - ( tan ` B ) ) / ( 1 + ( ( tan ` A ) x. ( tan ` B ) ) )
+        ) ) $=
+      ( cc wcel wa ccos cfv cc0 wne cmin ctan cneg caddc cmul cdiv wceq syl2anc
+      co c1 eqtrd w3a simpll simplr negsubd fveq2d negcld jca simpr1 simpr2 syl
+      cosneg neeq1d mpbird simpr3 3jca tanadd eqtr3d tanneg tancl mulneg2d 1cnd
+      oveq2d mulcld subnegd oveq12d ) ACDZBCDZEZAFGHIZBFGZHIZABJRZFGZHIZUAZEZVL
+      KGZAKGZBLZKGZMRZSVRVTNRZJRZORZVRBKGZJRZSVRWENRZMRZORVPAVSMRZKGZVQWDVPWIVL
+      KVPABVFVGVOUBZVFVGVOUCZUDZUEVPVFVSCDZEZVIVSFGZHIZWIFGZHIZUAZEWJWDPVPWOWTV
+      PVFWNWKVPBWLUFUGVPVIWQWSVHVIVKVNUHZVPWQVKVHVIVKVNUIZVPWPVJHVPVGWPVJPWLBUK
+      UJULUMVPWSVNVHVIVKVNUNVPWRVMHVPWIVLFWMUEULUMUOUGAVSUPUJUQVPWAWFWCWHOVPWAV
+      RWELZMRWFVPVTXCVRMVPVGVKVTXCPWLXBBURQZVBVPVRWEVPVFVIVRCDWKXAAUSQZVPVGVKWE
+      CDWLXBBUSQZUDTVPWCSWGLZJRWHVPWBXGSJVPWBVRXCNRXGVPVTXCVRNXDVBVPVRWEXEXFUTT
+      VBVPSWGVPVAVPVRWEXEXFVCVDTVET $.
+  $}
+
+  ${
     $d k m n A $.  $d m F $.
     atantayl.1 $e |- F = ( n e. NN |-> ( ( ( _i x.
       ( ( -u _i ^ n ) - ( _i ^ n ) ) ) / 2 ) x. ( ( A ^ n ) / n ) ) ) $.

@@ -596709,6 +596709,33 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Sequences coded by nonnegative integers
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c NCNth $.
+
+  $( Extend class notation with the entries of a coded sequence. $)
+  cncnth $a class NCNth $.
+
+  ${
+    $d i n u v $.
+    $( Define the entries of the sequence coded by a nonnegative integer.
+       The code ` n ` is read as the Cantor pair of its first entry and the
+       code of the rest, so ` ( n NCNth i ) ` unpairs to the right ` i `
+       times and then takes the left component.  Zero codes the sequence of
+       zeros, and every sequence of nonnegative integers with finitely many
+       nonzero entries has exactly one code.  AI generated:  this definition
+       and its description were written by the Claude Fable 5.2 AI model, not
+       by a human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-ncnth $a |- NCNth = ( n e. NN0 , i e. NN0 |-> ( NC1st ` ( seq 0 (
+        ( u e. _V , v e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { n } ) )
+        ` i ) ) ) $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Codes of partial recursive functions
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
@@ -604920,6 +604947,33 @@ $)
       UBZUPJZEUUAUVJUPYSUVIYTYRYPEYPMBSYOWOWPWQWRWSXDUUOUVKELVEBEWTNWGZVEXAQVKY
       QYGCYJPXBXCUUBELYMUVLQXEYMYKEYJYHDEYJMXFXGXHXIYGAYAXJVJGPUDZHPXKZYGHOZURY
       HYBOUVMUVNUVOXOHXLXPXMPHGYGXNNXQXRXS $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Coded tapes
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c TMDec $.
+
+  $( Extend class notation with the decoding of tapes. $)
+  ctmdec $a class TMDec $.
+
+  ${
+    $d c i $.
+    $( Define the tape coded by a nonnegative integer.  The code is the
+       Cantor pair of two coded sequences, see ~ df-ncnth :  the second one
+       gives the cells from the head to the right, the first one gives the
+       cells to the left of the head, nearest first.  Every tape with
+       finitely many nonzero cells has exactly one code.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-tmdec $a |- TMDec = ( c e. NN0 |-> ( i e. ZZ |-> if ( 0 <_ i ,
+        ( ( NC2nd ` c ) NCNth i ) ,
+        ( ( NC1st ` c ) NCNth ( -u i - 1 ) ) ) ) ) $.
   $}
 
 
@@ -621453,6 +621507,12 @@ htmldef "TMComp" as 'TMComp';
 htmldef "PREval" as 'PREval';
  althtmldef "PREval" as 'PREval';
  latexdef "PREval" as "\mathrm{PREval}";
+htmldef "NCNth" as 'NCNth';
+ althtmldef "NCNth" as 'NCNth';
+ latexdef "NCNth" as "\mathrm{NCNth}";
+htmldef "TMDec" as 'TMDec';
+ althtmldef "TMDec" as 'TMDec';
+ latexdef "TMDec" as "\mathrm{TMDec}";
 htmldef "LPar" as 'LPar';
  althtmldef "LPar" as 'LPar';
  latexdef "LPar" as "\mathrm{LPar}";

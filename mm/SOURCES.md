@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The table records additional contributions imported on 17 December 2026.
-Each revision links to the source used for the port. The counts cover 4,910
+Each revision links to the source used for the port. The counts cover 5,923
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
 
@@ -41,6 +41,7 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 | Strong induction on upper sets of integers (`uzindstr`, `uzindstr2`) | BTernaryTau | 2 | [set.mm at e2a07a2](https://github.com/BTernaryTau/set.mm/blob/e2a07a269050ad33c30bcee6b8f932dcabcac07e/set.mm) · [CC0](https://github.com/BTernaryTau/set.mm/blob/e2a07a269050ad33c30bcee6b8f932dcabcac07e/LICENSE) |
 | Cube roots of unity and equilateral triangles (`morjexp`, `moreqgd`, `moreqgi`) | Jorge Agra, with Claude and Codex | 6 | [morley.mm at 7bb5a1d](https://github.com/jorge-agra/morley-metamath/blob/7bb5a1d2c8679e95099df7bf72b84f88e96f929c/morley.mm) · [CC0](https://github.com/jorge-agra/morley-metamath/blob/7bb5a1d2c8679e95099df7bf72b84f88e96f929c/README.md#license-and-sources) |
 | Propositional inferences for tactics (`hsplit`, `impnegd`) | GinoGiotto | 8 | [file1.mm](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/file1.mm) · [file2.mm at 631843b](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/file2.mm) · [CC0](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/LICENSE) |
+| Logic, set theory, transfinite recursion (`tfrfun`), arithmetic, algebra, topology and graph theory | Jim Kingdon, Norman Megill, Mario Carneiro, Benoit Jubin, Alexander van der Vekens and other iset.mm contributors credited individually | 1,013 | [iset.mm at 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) · [CC0](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/LICENSE) |
 
 ## Adaptations
 
@@ -55,4 +56,5 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 * Two of Wang’s proofs, `fprodabsf` and `domnpweq0`, give alternative derivations of `fprodabs2` and `domnexpeq0b` with different variable orderings. Later proofs use these variants.
 * The two set theory developments introduce `_U`, `FunU` and `TrPred`. The port of PR 2576 expands Norman Megill’s `syl6rbbr`, Benoit Jubin’s `bj-19.23bit` and Peter Mazsa’s `eqeltr`. The induction proofs use Glauco Siliprandi’s `uzwo4`, moved to the main library.
 * The older submissions use current dependency labels. In particular, `abc3` uses the existing `cu3addd` in place of `abc3d`. Agra’s `morlemj`, `morlemeqd` and `morlemeqi` become `morjexp`, `moreqgd` and `moreqgi`. The main Morley result was already present.
+* The [Intuitionistic Logic Explorer](https://us.metamath.org/ileuni/mmil.html) proofs form a separate mathbox. Each replays against matching statements in this classical database. No intuitionistic axioms or definitions were imported. The original assertions, hypotheses and required distinct-variable conditions are preserved. The prefix `iset-` disambiguates 65 labels. Quoted references to iset.mm point back to the source.
 * Nineteen new symbols each have a syntax declaration and a definition. The ports add no new logical axioms.

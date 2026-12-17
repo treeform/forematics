@@ -419082,6 +419082,136 @@ $)
   $}
 
   ${
+    $( An element of the unit interval is at most one.  Compare ~ elicc01 .
+       Ported from theorem "unitInterval.le__one" in Lean's Mathlib
+       (Mathlib.Topology.UnitInterval).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    elunitle1 $p |- ( A e. ( 0 [,] 1 ) -> A <_ 1 ) $=
+      ( cc0 c1 cicc co wcel cr cle wbr elicc01 simp3bi ) ABCDEFAGFBAHIACHIAJK
+      $.
+  $}
+
+  ${
+    $( One minus an element of the unit interval is nonnegative.  Compare ~
+       iirev .  Ported from theorem "unitInterval.one__sub__nonneg" in Lean's
+       Mathlib (Mathlib.Topology.UnitInterval).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iirevge0 $p |- ( X e. ( 0 [,] 1 ) -> 0 <_ ( 1 - X ) ) $=
+      ( cc0 c1 cicc co wcel cmin cle wbr iirev cr elicc01 simp2bi syl ) ABCDEZF
+      CAGEZOFZBPHIZAJQPKFRPCHIPLMN $.
+  $}
+
+  ${
+    $( One minus an element of the unit interval is at most one.  Compare ~
+       iirev .  Ported from theorem "unitInterval.one__sub__le__one" in Lean's
+       Mathlib (Mathlib.Topology.UnitInterval).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iirevle1 $p |- ( X e. ( 0 [,] 1 ) -> ( 1 - X ) <_ 1 ) $=
+      ( cc0 c1 cicc co wcel cmin cle wbr iirev cr elicc01 simp3bi syl ) ABCDEZF
+      CAGEZOFZPCHIZAJQPKFBPHIRPLMN $.
+  $}
+
+  ${
+    $( The product of two elements of the unit interval is at most the first
+       factor.  Compare ~ iimulcl .  Ported from theorem
+       "unitInterval.mul__le__left" in Lean's Mathlib
+       (Mathlib.Topology.UnitInterval).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iimulle1 $p |- ( ( A e. ( 0 [,] 1 ) /\ B e. ( 0 [,] 1 ) ) -> ( A x. B )
+        <_ A ) $=
+      ( cc0 c1 cicc co wcel wa cmul cle simpr wbr elicc01 simp1bi syl 1re simpl
+      cr a1i simp2bi simp3bi lemul2ad cc wceq recnd mulrid breqtrd ) ACDEFZGZBU
+      HGZHZABIFADIFZAJUKBDAUKUJBRGZUIUJKZUJUMCBJLZBDJLZBMZNODRGUKPSUKUIARGZUIUJ
+      QZUIURCAJLZADJLZAMZNOZUKUIUTUSUIURUTVAVBTOUKUJUPUNUJUMUOUPUQUAOUBUKAUCGUL
+      AUDUKAVCUEAUFOUG $.
+  $}
+
+  ${
+    $( The product of two elements of the unit interval is at most the
+       second factor.  Compare ~ iimulcl .  Ported from theorem
+       "unitInterval.mul__le__right" in Lean's Mathlib
+       (Mathlib.Topology.UnitInterval).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iimulle2 $p |- ( ( A e. ( 0 [,] 1 ) /\ B e. ( 0 [,] 1 ) ) -> ( A x. B )
+        <_ B ) $=
+      ( cc0 c1 cicc co wcel wa cmul cle simpl wbr elicc01 simp1bi syl 1re simpr
+      cr a1i simp2bi simp3bi lemul1ad cc wceq recnd mullid breqtrd ) ACDEFZGZBU
+      HGZHZABIFDBIFZBJUKADBUKUIARGZUIUJKZUIUMCAJLZADJLZAMZNODRGUKPSUKUJBRGZUIUJ
+      QZUJURCBJLZBDJLZBMZNOZUKUJUTUSUJURUTVAVBTOUKUIUPUNUIUMUOUPUQUAOUBUKBUCGUL
+      BUDUKBVCUEBUFOUG $.
+  $}
+
+  ${
+    $( A real number lies in the unit interval iff one minus it does.
+       Compare ~ iirev .  Ported from theorem "Set.Icc.mem__iff__one__sub__mem"
+       in Lean's Mathlib (Mathlib.Algebra.Order.Interval.Set.Instances).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iirevb $p |- ( X e. RR -> ( X e. ( 0 [,] 1 ) <-> ( 1 - X ) e. ( 0 [,] 1
+        ) ) ) $=
+      ( cr wcel cc0 c1 cicc co cmin wi iirev a1i cc wceq recn ax-1cn nncan mpan
+      syl eleq1d sylibd impbid ) ABCZADEFGZCZEAHGZUCCZUDUFIUBAJKUBUFEUEHGZUCCZU
+      DUFUHIUBUEJKUBUGAUCUBALCZUGAMZANELCUIUJOEAPQRSTUA $.
+  $}
+
+  ${
+    $( One half is at most one minus a real number iff the number is at most
+       one half.  Ported from theorem "unitInterval.half__le__symm__iff" in
+       Lean's Mathlib (Mathlib.Topology.UnitInterval).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    halfle1m $p |- ( T e. RR -> ( ( 1 / 2 ) <_ ( 1 - T ) <-> T <_ ( 1 / 2 )
+        ) ) $=
+      ( cr wcel c1 c2 cdiv co cmin cle wbr wb halfre 1re lesub 1mhlfehlf breq2i
+      mp3an12 bitrdi ) ABCZDEFGZDAHGIJZADTHGZIJZATIJTBCDBCSUAUCKLMTDANQUBTAIOPR
+      $.
+  $}
+
+  ${
+    $( Twice a real number minus one lies in the unit interval iff the
+       number lies in the second half of the unit interval.  Compare ~ iihalf2
+       .  Ported from theorem "unitInterval.two__mul__sub__one__mem__iff" in
+       Lean's Mathlib (Mathlib.Topology.UnitInterval).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iihalf2b $p |- ( T e. RR -> ( ( ( 2 x. T ) - 1 ) e. ( 0 [,] 1 ) <-> T
+        e. ( ( 1 / 2 ) [,] 1 ) ) ) $=
+      ( cr wcel c2 cmul co c1 cc0 cle wbr w3a cicc 2re syl wb 1re bitr4d breq2i
+      mp3an23 bitrdi cmin cdiv remulcl mpan peano2rem id 2thd subge0 mpan2 2pos
+      clt pm3.2i ledivmul mp3an13 caddc lesubadd 1p1e2 lemul2 3anbi123d elicc01
+      wa 2t1e2 halfre elicc2i 3bitr4g ) ABCZDAEFZGUAFZBCZHVHIJZVHGIJZKVFGDUBFZA
+      IJZAGIJZKVHHGLFCAVLGLFCVFVIVFVJVMVKVNVFVIVFVFVGBCZVIDBCZVFVOMDAUCUDZVGUEN
+      VFUFUGVFVJGVGIJZVMVFVOVJVROZVQVOGBCZVSPVGGUHUINVTVFVPHDUKJZVAZVMVROPVPWAM
+      UJULZGADUMUNQVFVKVGDIJZVNVFVKVGGGUOFZIJZWDVFVOVKWFOZVQVOVTVTWGPPVGGGUPSNW
+      EDVGIUQRTVFVNVGDGEFZIJZWDVFVTWBVNWIOPWCAGDURSWHDVGIVBRTQUSVHUTVLGAVCPVDVE
+      $.
+  $}
+
+  ${
     $d J v $.  $d A v $.  $d B v $.  $d C v $.
     icoopnst.1 $e |- J = ( MetOpen ` ( ( abs o. - ) |`
                                     ( ( A [,] B ) X. ( A [,] B ) ) ) ) $.

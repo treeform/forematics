@@ -586783,6 +586783,85 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Theories of arithmetic
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c EQn $.
+
+  $( Extend class notation with the constant ` EQn ` . $)
+  ceqthn $a class EQn $.
+
+  ${
+    $( Define the equality axioms of arithmetic, as a set of six sentences:
+       equality is reflexive, symmetric and transitive, and addition,
+       multiplication and the order respect it.  Equality is an ordinary
+       relation symbol of the calculus, so theories of arithmetic contain
+       these axioms.  AI generated:  this definition and its description
+       were written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-eqthn $a |- EQn = ( { ( A.n ` ( ( BVar ` 0 ) =n ( BVar ` 0 ) ) ) ,
+      ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( ( BVar ` 0
+      ) =n ( BVar ` 1 ) ) ) ) ) , ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2
+      ) =n ( BVar ` 1 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( (
+      BVar ` 2 ) =n ( BVar ` 0 ) ) ) ) ) ) ) } u. { ( A.n ` ( A.n ` ( A.n
+      ` ( A.n ` ( ( ( BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1 )
+      =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3 ) +n ( BVar ` 1 ) ) =n ( (
+      BVar ` 2 ) +n ( BVar ` 0 ) ) ) ) ) ) ) ) ) , ( A.n ` ( A.n ` ( A.n
+      ` ( A.n ` ( ( ( BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1 )
+      =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3 ) .n ( BVar ` 1 ) ) =n ( (
+      BVar ` 2 ) .n ( BVar ` 0 ) ) ) ) ) ) ) ) ) , ( A.n ` ( A.n ` ( A.n
+      ` ( A.n ` ( ( ( BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1 )
+      =n ( BVar ` 0 ) ) ->n ( ( ( BVar ` 3 ) <n ( BVar ` 1 ) ) ->n ( (
+      BVar ` 2 ) <n ( BVar ` 0 ) ) ) ) ) ) ) ) ) } ) $.
+  $}
+
+  $c BOrn $.
+
+  $( Extend class notation with the constant ` BOrn ` . $)
+  cborn $a class BOrn $.
+
+  ${
+    $d j x y $.
+    $( Define the formula saying that the bound variable of index zero
+       equals one of the numerals below a given number: the value at ` N `
+       is the disjunction of ` ( ( BVar `` 0 ) =n ( Numn `` i ) ) ` for ` i
+       ` less than ` N ` , starting from the false formula.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-born $a |- BOrn = seq 0 ( ( x e. _V , y e. _V |-> ( x \/n ( ( BVar
+      ` 0 ) =n ( Numn ` y ) ) ) ) , ( j e. NN0 |-> if ( j = 0 , F.n , ( j
+      - 1 ) ) ) ) $.
+  $}
+
+  $c R0n $.
+
+  $( Extend class notation with the constant ` R0n ` . $)
+  crzn $a class R0n $.
+
+  ${
+    $d m n $.
+    $( Define Cobham's theory R0 of arithmetic, as a set of sentences: the
+       equality axioms, the sums and products of numerals, and for every
+       number the sentence saying that the elements below its numeral are
+       exactly the smaller numerals.  It is the weak base theory of the
+       first incompleteness theorem in the Foundation library for Lean.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-rzn $a |- R0n = ( ( EQn u. ran ( m e. NN0 , n e. NN0 |-> ( ( (
+      Numn ` m ) +n ( Numn ` n ) ) =n ( Numn ` ( m + n ) ) ) ) ) u. ( ran
+      ( m e. NN0 , n e. NN0 |-> ( ( ( Numn ` m ) .n ( Numn ` n ) ) =n (
+      Numn ` ( m x. n ) ) ) ) u. ran ( n e. NN0 |-> ( A.n ` ( ( ( ( BVar
+      ` 0 ) <n ( Numn ` n ) ) ->n ( BOrn ` n ) ) /\n ( ( BOrn ` n ) ->n (
+      ( BVar ` 0 ) <n ( Numn ` n ) ) ) ) ) ) ) ) $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -615096,6 +615175,15 @@ htmldef "Satn" as 'Satn ';
 htmldef "|=n" as '|=n ';
  althtmldef "|=n" as '&#8872;<sub>n</sub> ';
  latexdef "|=n" as "\models_n";
+htmldef "EQn" as 'EQn ';
+ althtmldef "EQn" as 'EQ<sub>n</sub> ';
+ latexdef "EQn" as "\mathrm{EQ}_n";
+htmldef "BOrn" as 'BOrn ';
+ althtmldef "BOrn" as 'BOr<sub>n</sub> ';
+ latexdef "BOrn" as "\mathrm{BOr}_n";
+htmldef "R0n" as 'R0n ';
+ althtmldef "R0n" as 'R0<sub>n</sub> ';
+ latexdef "R0n" as "\mathsf{R_0}";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

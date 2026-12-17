@@ -415733,6 +415733,117 @@ $)
       WDMVJVKVLVMVNVOVP $.
   $}
 
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $d w x y z C $.
+    $d w x y z F $.
+    $d w x y z ph $.
+    cncficcsupub.1 $e |- ( ph -> A e. RR ) $.
+    cncficcsupub.2 $e |- ( ph -> B e. RR ) $.
+    cncficcsupub.3 $e |- ( ph -> F e. ( ( A [,] B ) -cn-> RR ) ) $.
+    cncficcsupub.4 $e |- ( ph -> C e. ( A [,] B ) ) $.
+    $( A value of a continuous real function on a closed interval is at most
+       the supremum of its range.  The proof uses ~ evthicc .  Ported from
+       theorem "ContinuousOn.le__sSup__image__Icc" in Lean's Mathlib
+       (Mathlib.Topology.Order.Compact).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cncficcsupub $p |- ( ph -> ( F ` C ) <_ sup ( ran F , RR , < ) ) $=
+      ( vz vw vy vx cfv cr wcel cv cle wbr wral crn cicc co ccncf wf cncff frnd
+      syl wfn ffnd fnfvelrn syl2anc ne0d wrex w3a wb elicc2 mpbid simp1d simp2d
+      simp3d letrd evthicc simpld wa ffvelcdmda adantr simpr simpll breq1 ralrn
+      mpbird wceq breq2 ralbidv rspcev rexlimdva2 mpd suprubd ) AJKEUAZDENZABCU
+      BUCZOEAEWBOUDUCPWBOEUEHWBOEUFUHZUGAVTWAAEWBUIZDWBPZWAVTPAWBOEWCUJZIWBDEUK
+      ULZUMALQENZMQZENZRSZLWBTZMWBUNZKQZJQZRSZKVTTZJOUNZAWMWOENWNENRSKWBTJWBUNA
+      MLJKBCEFGABDCFADOPZBDRSZDCRSZAWEWSWTXAUOZIABOPCOPWEXBUPFGBCDUQULURZUSGAWS
+      WTXAXCUTAWSWTXAXCVAVBHVCVDAWLWRMWBAWIWBPZVEZWLVEZWJOPZWNWJRSZKVTTZWRXEXGW
+      LAWBOWIEWCVFVGXFXIWLXEWLVHXFWDXIWLUPXFAWDAXDWLVIWFUHXHWKKLWBEWNWHWJRVJVKU
+      HVLWQXIJWJOWOWJVMWPXHKVTWOWJWNRVNVOVPULVQVRWGVS $.
+  $}
+
+  ${
+    $d w x y A $.
+    $d w x y B $.
+    $d w x y C $.
+    $d w x y F $.
+    $d w x y ph $.
+    cncficcinflb.1 $e |- ( ph -> A e. RR ) $.
+    cncficcinflb.2 $e |- ( ph -> B e. RR ) $.
+    cncficcinflb.3 $e |- ( ph -> F e. ( ( A [,] B ) -cn-> RR ) ) $.
+    cncficcinflb.4 $e |- ( ph -> C e. ( A [,] B ) ) $.
+    $( The infimum of the range of a continuous real function on a closed
+       interval is at most each of its values.  The proof uses ~ cncficcbdlb .
+       Ported from theorem "ContinuousOn.sInf__image__Icc__le" in Lean's
+       Mathlib (Mathlib.Topology.Order.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cncficcinflb $p |- ( ph -> inf ( ran F , RR , < ) <_ ( F ` C ) ) $=
+      ( vx vw vy cr cv cle wbr wral wrex cfv wcel crn wss cinf cicc co ccncf wf
+      clt cncff syl frnd cncficcbdlb syl3anc wb ffnd breq2 ralrn rexbidv mpbird
+      wfn fnfvelrn syl2anc infrelb ) AEUAZMUBJNZKNZOPZKVDQZJMRZDESZVDTZVDMUHUCV
+      JOPABCUDUEZMEAEVLMUFUETZVLMEUGHVLMEUIUJZUKAVIVELNESZOPZLVLQZJMRZABMTCMTVM
+      VRFGHJLBCEULUMAVHVQJMAEVLUTZVHVQUNAVLMEVNUOZVGVPKLVLEVFVOVEOUPUQUJURUSAVS
+      DVLTVKVTIVLDEVAVBJKVJVDVCUM $.
+  $}
+
+  ${
+    $d c x y A $.
+    $d c x y B $.
+    $d c x y F $.
+    $d c x y M $.
+    $d c x y N $.
+    $d c x y ph $.
+    ivthiccfp3.1 $e |- ( ph -> A e. RR ) $.
+    ivthiccfp3.2 $e |- ( ph -> B e. RR ) $.
+    ivthiccfp3.3 $e |- ( ph -> M = if ( A <_ B , A , B ) ) $.
+    ivthiccfp3.4 $e |- ( ph -> N = if ( A <_ B , B , A ) ) $.
+    ivthiccfp3.5 $e |- ( ph -> F e. ( ( M [,] N ) -cn-> RR ) ) $.
+    ivthiccfp3.6 $e |- ( ph -> A <_ ( F ` A ) ) $.
+    ivthiccfp3.7 $e |- ( ph -> ( F ` B ) <_ B ) $.
+    $( A continuous real function ` F ` on the closed interval between ` A `
+       and ` B ` (in either order) with ` A <_ ( F `` A ) ` and ` ( F `` B ) <_
+       B ` has a fixed point.  Here ` M ` and ` N ` are the minimum and the
+       maximum of ` A ` and ` B ` .  Compare ~ ivthiccfp , which needs ` A <_ B
+       ` .  The proof applies ~ ivthicc to ` ( ( F `` y ) - y ) ` between ` B `
+       and ` A ` .  Ported from theorem "exists__mem__uIcc__isFixedPt" in
+       Lean's Mathlib (Mathlib.Topology.Order.IntermediateValue).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ivthiccfp3 $p |- ( ph -> E. c e. ( M [,] N ) ( F ` c ) = c ) $=
+      ( vy cc0 wcel cle wbr cr vx cv cicc cfv cmin cmpt wceq wrex crn cif ifcld
+      eqeltrd min2 syl2anc eqbrtrd max2 breqtrrd w3a elicc2 mpbir3and min1 max1
+      co wb ssidd cc ccncf wf cncff syl feqmptd wss ax-resscn ssid cncfss mp2an
+      sselid eqeltrrd iccssre sstrdi cncfmptid subcncf ffvelcdmda resubcld eqid
+      wa sselda fmptd ivthicc 0red eqidd simpr fveq2d oveq12d ffvelcdmd suble0d
+      fvmptd mpbird subge0d sseldd wfn ffnd fvelrnb mpbid eqeq1d recnd subeq0ad
+      bitrd biimpd reximdva mpd ) AGUBZOEFUCVCZOUBZDUDZXNUEVCZUFZUDZPUGZGXMUHZX
+      LDUDZXLUGZGXMUHAPXQUIZQZXTACXQUDZBXQUDZUCVCZYCPAUAEFXMXQCBAEBCRSZBCUJZTJA
+      YHBCTHIUKULZAFYHCBUJZTKAYHCBTIHUKULZACXMQZCTQZECRSZCFRSZIAEYICRJABTQZYNYI
+      CRSHIBCUMUNUOACYKFRAYQYNCYKRSHIBCUPUNKUQAETQZFTQZYMYNYOYPURVDYJYLEFCUSUNU
+      TZABXMQZYQEBRSZBFRSZHAEYIBRJAYQYNYIBRSHIBCVAUNUOABYKFRAYQYNBYKRSHIBCVBUNK
+      UQAYRYSUUAYQUUBUUCURVDYJYLEFBUSUNUTZAXMVEAOXOXNXMADOXMXOUFXMVFVGVCZAOXMTD
+      ADXMTVGVCZQXMTDVHLXMTDVIVJZVKAUUFUUEDTVFVLVFVFVLZUUFUUEVLVMVFVNXMTVFVOVPL
+      VQVRAXMVFVLUUHOXMXNUFUUEQAXMTVFAYRYSXMTVLYJYLEFVSUNZVMVTAVFVEOXMVFWAUNWBA
+      XMTUAUBXQAOXMXPTXQAXNXMQWFXOXNAXMTXNDUUGWCAXMTXNUUIWGWDXQWEWHZWCWIAPYGQZP
+      TQZYEPRSZPYFRSZAWJAYECDUDZCUEVCZPRAOCXPUUPXMXQTAXQWKZAXNCUGZWFZXOUUOXNCUE
+      UUSXNCDAUURWLZWMUUTWNYTAUUOCAXMTCDUUGYTWOZIWDZWQZAUUPPRSUUOCRSNAUUOCUVAIW
+      PWRUOAPBDUDZBUEVCZYFRAPUVERSBUVDRSMAUVDBAXMTBDUUGUUDWOZHWSWRAOBXPUVEXMXQT
+      UUQAXNBUGZWFZXOUVDXNBUEUVHXNBDAUVGWLZWMUVIWNUUDAUVDBUVFHWDZWQZUQAYETQYFTQ
+      UUKUULUUMUUNURVDAYEUUPTUVCUVBULAYFUVETUVKUVJULYEYFPUSUNUTWTAXQXMXAYDXTVDA
+      XMTXQUUJXBGXMPXQXCVJXDAXSYBGXMAXLXMQZWFZXSYBUVMXSYAXLUEVCZPUGYBUVMXRUVNPU
+      VMOXLXPUVNXMXQTUVMXQWKUVMXNXLUGZWFZXOYAXNXLUEUVPXNXLDUVMUVOWLZWMUVQWNAUVL
+      WLUVMYAXLAXMTXLDUUGWCZAXMTXLUUIWGZWDWQXEUVMYAXLUVMYAUVRXFUVMXLUVSXFXGXHXI
+      XJXK $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

@@ -347204,6 +347204,378 @@ $)
   $}
 
   ${
+    ascldrngf1.a $e |- A = ( algSc ` W ) $.
+    ascldrngf1.f $e |- F = ( Scalar ` W ) $.
+    ascldrngf1.k $e |- K = ( Base ` F ) $.
+    ascldrngf1.v $e |- V = ( Base ` W ) $.
+    ascldrngf1.w $e |- ( ph -> W e. AssAlg ) $.
+    ascldrngf1.d $e |- ( ph -> F e. DivRing ) $.
+    ascldrngf1.z $e |- ( ph -> W e. NzRing ) $.
+    $( The algebra scalar injection of a nonzero associative algebra over a
+       division ring is one-to-one.  Mathlib assumes a faithful action, which
+       holds in this case.  Compare ~ drnghmf1 .  Ported from theorem
+       "FaithfulSMul.algebraMap__injective" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ascldrngf1 $p |- ( ph -> A : K -1-1-> V ) $=
+      ( c0g cfv eqid casa wcel crh co asclrhm syl drnghmf1 ) ADECFBCNOZFNOZIJUD
+      PUEPAFQRBCFSTRKBCFGHUAUBLMUC $.
+  $}
+
+  ${
+    ascldrngeq.a $e |- A = ( algSc ` W ) $.
+    ascldrngeq.f $e |- F = ( Scalar ` W ) $.
+    ascldrngeq.k $e |- K = ( Base ` F ) $.
+    ascldrngeq.v $e |- V = ( Base ` W ) $.
+    ascldrngeq.w $e |- ( ph -> W e. AssAlg ) $.
+    ascldrngeq.d $e |- ( ph -> F e. DivRing ) $.
+    ascldrngeq.z $e |- ( ph -> W e. NzRing ) $.
+    ascldrngeq.r $e |- ( ph -> R e. K ) $.
+    ascldrngeq.s $e |- ( ph -> S e. K ) $.
+    $( Two scalars of a division ring have the same image in a nonzero
+       associative algebra iff they are equal.  Compare ~ ply1scleq .  Ported
+       from theorem "algebraMap.coe__inj" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ascldrngeq $p |- ( ph -> ( ( A ` R ) = ( A ` S ) <-> R = S ) ) $=
+      ( wcel cfv wceq wf1 wb ascldrngf1 f1fveq syl12anc ) AFGBUACFRDFRCBSDBSTCD
+      TUBABEFGHIJKLMNOUCPQFGCDBUDUE $.
+  $}
+
+  ${
+    ascldrngeq0.a $e |- A = ( algSc ` W ) $.
+    ascldrngeq0.f $e |- F = ( Scalar ` W ) $.
+    ascldrngeq0.k $e |- K = ( Base ` F ) $.
+    ascldrngeq0.w $e |- ( ph -> W e. AssAlg ) $.
+    ascldrngeq0.d $e |- ( ph -> F e. DivRing ) $.
+    ascldrngeq0.z $e |- ( ph -> W e. NzRing ) $.
+    ascldrngeq0.r $e |- ( ph -> R e. K ) $.
+    $( A scalar of a division ring is mapped to zero in a nonzero
+       associative algebra iff it is zero.  Compare ~ ascl0 .  Ported from
+       theorem "algebraMap.coe__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ascldrngeq0 $p |- ( ph -> ( ( A ` R ) = ( 0g ` W ) <-> R = ( 0g ` F ) )
+        ) $=
+      ( c0g cfv eqid casa wcel crh co asclrhm syl drnghmeq0 ) ACEDFBDNOZFNOZIUD
+      PUEPAFQRBDFSTRJBDFGHUAUBKLMUC $.
+  $}
+
+  ${
+    ascldrngeq1.a $e |- A = ( algSc ` W ) $.
+    ascldrngeq1.f $e |- F = ( Scalar ` W ) $.
+    ascldrngeq1.k $e |- K = ( Base ` F ) $.
+    ascldrngeq1.v $e |- V = ( Base ` W ) $.
+    ascldrngeq1.w $e |- ( ph -> W e. AssAlg ) $.
+    ascldrngeq1.d $e |- ( ph -> F e. DivRing ) $.
+    ascldrngeq1.z $e |- ( ph -> W e. NzRing ) $.
+    ascldrngeq1.r $e |- ( ph -> R e. K ) $.
+    $( A scalar of a division ring is mapped to one in a nonzero associative
+       algebra iff it is one.  Compare ~ ascl1 .  Ported from theorem
+       "FaithfulSMul.algebraMap__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ascldrngeq1 $p |- ( ph -> ( ( A ` R ) = ( 1r ` W ) <-> R = ( 1r ` F ) )
+        ) $=
+      ( cfv cur wceq wcel syl casa clmod assalmod crg assaring ascl1 eqeq2d wf1
+      wb ascldrngf1 cdr drngring eqid ringidcl f1fveq syl12anc bitr3d ) ACBPZDQ
+      PZBPZRZURGQPZRCUSRZAUTVBURABDGHIAGUASZGUBSLGUCTAVDGUDSLGUETUFUGAEFBUHCESU
+      SESZVAVCUIABDEFGHIJKLMNUJOADUDSZVEADUKSVFMDULTEDUSJUSUMUNTEFCUSBUOUPUQ $.
+  $}
+
+  ${
+    asclsubassa.a $e |- A = ( algSc ` W ) $.
+    asclsubassa.f $e |- F = ( Scalar ` W ) $.
+    asclsubassa.k $e |- K = ( Base ` F ) $.
+    asclsubassa.l $e |- L = ( LSubSp ` W ) $.
+    $( A subalgebra of an associative algebra, that is a subring which is
+       also a subspace, contains every lifted scalar.  Compare ~ issubassa2 .
+       Ported from theorem "Subalgebra.algebraMap__mem" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    asclsubassa $p |- ( ( W e. AssAlg /\ ( S e. ( SubRing ` W ) /\ S e. L )
+        /\ R e. K ) -> ( A ` R ) e. S ) $=
+      ( casa wcel csubrg cfv wa w3a crn wss simp2r wb simp2l issubassa2 syl2anc
+      simp1 mpbid simp3 wfn asclfn fnfvelrn mpan syl sseldd ) GLMZCGNOMZCFMZPZB
+      EMZQZARZCBAOZUSUPUTCSZUNUOUPURTUSUNUOUPVBUAUNUQURUEUNUOUPURUBACFGHKUCUDUF
+      USURVAUTMZUNUQURUGAEUHURVCADEGHIJUIEBAUJUKULUM $.
+  $}
+
+  ${
+    rnascllss.c $e |- C = ( algSc ` W ) $.
+    rnascllss.l $e |- L = ( LSubSp ` W ) $.
+    $( The lifted scalars of an associative algebra form a subspace.
+       Compare ~ rnasclsubrg and ~ rnascl .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rnascllss $p |- ( W e. AssAlg -> ran C e. L ) $=
+      ( casa wcel crn wss ssid csubrg wb id rnasclsubrg issubassa2 mpdan mpbiri
+      cfv ) CFGZAHZBGZTTIZTJSTCKRGUAUBLSACDSMNATBCDEOPQ $.
+  $}
+
+  ${
+    rnasclasp.a $e |- A = ( AlgSpan ` W ) $.
+    rnasclasp.v $e |- V = ( Base ` W ) $.
+    rnasclasp.l $e |- L = ( LSubSp ` W ) $.
+    rnasclasp.c $e |- C = ( algSc ` W ) $.
+    $( The algebraic span of a set of vectors contains every lifted scalar.
+       Compare ~ aspval2 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rnasclasp $p |- ( ( W e. AssAlg /\ S C_ V ) -> ran C C_ ( A ` S ) ) $=
+      ( casa wcel wss wa cfv crn asplss csubrg wb simpl aspsubrg syl2anc mpbid
+      issubassa2 ) FKLZCEMZNZCAOZDLZBPUHMZACDEFGHIQUGUEUHFROLUIUJSUEUFTACEFGHUA
+      BUHDFJIUDUBUC $.
+  $}
+
+  ${
+    aspssp.a $e |- A = ( AlgSpan ` W ) $.
+    aspssp.v $e |- V = ( Base ` W ) $.
+    aspssp.l $e |- L = ( LSubSp ` W ) $.
+    $( The algebraic span of a subset of a subalgebra is included in the
+       subalgebra.  ( ~ lspssp analog.)  Ported from theorem
+       "Algebra.adjoin__le" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aspssp $p |- ( ( W e. AssAlg /\ ( T e. ( SubRing ` W ) /\ T e. L ) /\ S
+        C_ T ) -> ( A ` S ) C_ T ) $=
+      ( casa wcel csubrg cfv wa wss w3a simp1 simp2l subrgss syl3anc simp3 wceq
+      syl aspss simp2r aspid sseqtrd ) FJKZCFLMKZCDKZNZBCOZPZBAMZCAMZCUMUHCEOZU
+      LUNUOOUHUKULQZUMUIUPUHUIUJULRZCEFHSUCUHUKULUAACBEFGHUDTUMUHUIUJUOCUBUQURU
+      HUIUJULUEACDEFGHIUFTUG $.
+  $}
+
+  ${
+    aspssb.a $e |- A = ( AlgSpan ` W ) $.
+    aspssb.v $e |- V = ( Base ` W ) $.
+    aspssb.l $e |- L = ( LSubSp ` W ) $.
+    $( The algebraic span of a set of vectors is included in a subalgebra
+       iff the set is.  Compare ~ aspssp .  Ported from theorem
+       "Algebra.adjoin__le__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aspssb $p |- ( ( W e. AssAlg /\ ( T e. ( SubRing ` W ) /\ T e. L ) /\ S
+        C_ V ) -> ( ( A ` S ) C_ T <-> S C_ T ) ) $=
+      ( casa wcel csubrg cfv wa wss w3a simp1 simp3 aspssid simpr syl2anc sstrd
+      adantr simpl1 simpl2 aspssp syl3anc impbida ) FJKZCFLMKCDKNZBEOZPZBAMZCOZ
+      BCOZULUNNBUMCULBUMOZUNULUIUKUPUIUJUKQUIUJUKRABEFGHSUAUCULUNTUBULUONUIUJUO
+      UNUIUJUKUOUDUIUJUKUOUEULUOTABCDEFGHIUFUGUH $.
+  $}
+
+  ${
+    aspsnssp.a $e |- A = ( AlgSpan ` W ) $.
+    aspsnssp.v $e |- V = ( Base ` W ) $.
+    aspsnssp.l $e |- L = ( LSubSp ` W ) $.
+    $( The algebraic span of a single element of a subalgebra is included in
+       the subalgebra.  Compare ~ aspssp .  Ported from theorem
+       "Algebra.adjoin__singleton__le" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aspsnssp $p |- ( ( W e. AssAlg /\ ( T e. ( SubRing ` W ) /\ T e. L ) /\
+        X e. T ) -> ( A ` { X } ) C_ T ) $=
+      ( casa wcel csubrg cfv wa w3a csn wss simp1 simp2 simp3 aspssp syl3anc
+      snssd ) EJKZBELMKBCKNZFBKZOZUDUEFPZBQUHAMBQUDUEUFRUDUEUFSUGFBUDUEUFTUCAUH
+      BCDEGHIUAUB $.
+  $}
+
+  ${
+    aspeq.a $e |- A = ( AlgSpan ` W ) $.
+    aspeq.v $e |- V = ( Base ` W ) $.
+    aspeq.l $e |- L = ( LSubSp ` W ) $.
+    $( A subalgebra which contains a set of vectors and is included in its
+       algebraic span equals that span.  Compare ~ aspid .  Ported from theorem
+       "Algebra.adjoin__eq__of__le" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aspeq $p |- ( ( ( W e. AssAlg /\ ( T e. ( SubRing ` W ) /\ T e. L ) /\
+        S C_ T ) /\ T C_ ( A ` S ) ) -> ( A ` S ) = T ) $=
+      ( casa wcel csubrg cfv wa wss w3a aspssp adantr simpr eqssd ) FJKCFLMKCDK
+      NBCOPZCBAMZOZNUBCUAUBCOUCABCDEFGHIQRUAUCST $.
+  $}
+
+  ${
+    asp0.a $e |- A = ( AlgSpan ` W ) $.
+    asp0.v $e |- V = ( Base ` W ) $.
+    asp0.l $e |- L = ( LSubSp ` W ) $.
+    asp0.c $e |- C = ( algSc ` W ) $.
+    $( The algebraic span of the empty set is the set of lifted scalars, the
+       smallest subalgebra.  ( ~ lsp0 analog.)  Ported from theorem
+       "Algebra.adjoin__empty" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    asp0 $p |- ( W e. AssAlg -> ( A ` (/) ) = ran C ) $=
+      ( casa wcel c0 cfv crn csubrg wa wss id rnasclsubrg 0ss rnascllss syl jca
+      a1i aspssp syl3anc rnasclasp mpan2 eqssd ) EJKZLAMZBNZUJUJULEOMKZULCKZPLU
+      LQZUKULQUJRZUJUMUNUJBEIUPSUJUJUNUPBCEIHUAUBUCUOUJULTUDALULCDEFGHUEUFUJLDQ
+      ULUKQDTABLCDEFGHIUGUHUI $.
+  $}
+
+  ${
+    aspbas.a $e |- A = ( AlgSpan ` W ) $.
+    aspbas.v $e |- V = ( Base ` W ) $.
+    aspbas.l $e |- L = ( LSubSp ` W ) $.
+    $( The algebraic span of the whole base set is the base set.  ( ~ lspbas
+       analog.)  Ported from theorem "Algebra.adjoin__univ" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aspbas $p |- ( W e. AssAlg -> ( A ` V ) = V ) $=
+      ( casa wcel csubrg cfv wceq crg assaring subrgid syl clmod assalmod lss1
+      id aspid syl3anc ) DHIZUCCDJKIZCBIZCAKCLUCTUCDMIUDDNCDFOPUCDQIUEDRBCDFGSP
+      ACBCDEFGUAUB $.
+  $}
+
+  ${
+    lspssasp.a $e |- A = ( AlgSpan ` W ) $.
+    lspssasp.v $e |- V = ( Base ` W ) $.
+    lspssasp.l $e |- L = ( LSubSp ` W ) $.
+    lspssasp.n $e |- N = ( LSpan ` W ) $.
+    $( The linear span of a set of vectors is included in its algebraic
+       span.  Ported from theorem "Algebra.span__le__adjoin" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lspssasp $p |- ( ( W e. AssAlg /\ S C_ V ) -> ( N ` S ) C_ ( A ` S ) )
+        $=
+      ( casa wcel wss wa clmod cfv simpl assalmod syl asplss aspssid syl3anc
+      lspssp ) FKLZBEMZNZFOLZBAPZCLBUHMBDPUHMUFUDUGUDUEQFRSABCEFGHITABEFGHUACBU
+      HDFIJUCUB $.
+  $}
+
+  ${
+    aspsnid.a $e |- A = ( AlgSpan ` W ) $.
+    aspsnid.v $e |- V = ( Base ` W ) $.
+    $( A vector belongs to the algebraic span of its singleton.  ( ~ lspsnid
+       analog.)  Ported from theorem "Algebra.self__mem__adjoin__singleton" in
+       Lean's Mathlib (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aspsnid $p |- ( ( W e. AssAlg /\ X e. V ) -> X e. ( A ` { X } ) ) $=
+      ( casa wcel wa csn cfv wss simpl simpr snssd aspssid syl2anc wb snssg syl
+      mpbird ) CGHZDBHZIZDDJZAKZHZUEUFLZUDUBUEBLUHUBUCMUDDBUBUCNZOAUEBCEFPQUDUC
+      UGUHRUIDUFBSTUA $.
+  $}
+
+  ${
+    asplsp.a $e |- A = ( AlgSpan ` W ) $.
+    asplsp.v $e |- V = ( Base ` W ) $.
+    asplsp.l $e |- L = ( LSubSp ` W ) $.
+    asplsp.n $e |- N = ( LSpan ` W ) $.
+    $( The algebraic span of the linear span of a set of vectors is the
+       algebraic span of the set.  Ported from theorem "Algebra.adjoin__span"
+       in Lean's Mathlib (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asplsp $p |- ( ( W e. AssAlg /\ S C_ V ) -> ( A ` ( N ` S ) ) = ( A ` S
+        ) ) $=
+      ( casa wcel wss wa cfv csubrg simpl aspsubrg syl3anc syl2anc jca lspssasp
+      asplss aspssp clmod assalmod syl simpr lspssv lspssid aspss eqssd ) FKLZB
+      EMZNZBDOZAOZBAOZUOUMURFPOLZURCLZNUPURMUQURMUMUNQZUOUSUTABEFGHRABCEFGHIUCU
+      AABCDEFGHIJUBAUPURCEFGHIUDSUOUMUPEMZBUPMZURUQMVAUOFUELZUNVBUOUMVDVAFUFUGZ
+      UMUNUHZBDEFHJUITUOVDUNVCVEVFBDEFHJUJTAUPBEFGHUKSUL $.
+  $}
+
+  ${
+    aspsnascl.a $e |- A = ( AlgSpan ` W ) $.
+    aspsnascl.v $e |- V = ( Base ` W ) $.
+    aspsnascl.l $e |- L = ( LSubSp ` W ) $.
+    aspsnascl.c $e |- C = ( algSc ` W ) $.
+    aspsnascl.f $e |- F = ( Scalar ` W ) $.
+    aspsnascl.k $e |- K = ( Base ` F ) $.
+    $( The algebraic span of a lifted scalar is the set of lifted scalars.
+       Compare ~ asp0 .  Ported from theorem
+       "Algebra.adjoin__singleton__algebraMap" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aspsnascl $p |- ( ( W e. AssAlg /\ R e. K ) -> ( A ` { ( C ` R ) } ) =
+        ran C ) $=
+      ( casa wcel wa cfv wss syl csn crn csubrg simpl rnasclsubrg rnascllss jca
+      simpr wfn asclfn fnfvelrn aspsnssp syl3anc subrgss sseldd snssd rnasclasp
+      mpan syl2anc eqssd ) HOPZCEPZQZCBRZUAZARZBUBZVCVAVGHUCRPZVGFPZQVDVGPZVFVG
+      SVAVBUDZVCVHVIVCBHLVKUEZVCVAVIVKBFHLKUFTUGVCVBVJVAVBUHBEUIVBVJBDEHLMNUJEC
+      BUKURTZAVGFGHVDIJKULUMVCVAVEGSVGVFSVKVCVDGVCVGGVDVCVHVGGSVLVGGHJUNTVMUOUP
+      ABVEFGHIJKLUQUSUT $.
+  $}
+
+  ${
+    aspsn1.a $e |- A = ( AlgSpan ` W ) $.
+    aspsn1.v $e |- V = ( Base ` W ) $.
+    aspsn1.l $e |- L = ( LSubSp ` W ) $.
+    aspsn1.c $e |- C = ( algSc ` W ) $.
+    aspsn1.f $e |- F = ( Scalar ` W ) $.
+    aspsn1.u $e |- .1. = ( 1r ` W ) $.
+    $( The algebraic span of the unit is the set of lifted scalars.  Compare
+       ~ aspsnascl .  Ported from theorem "Algebra.adjoin__singleton__one" in
+       Lean's Mathlib (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aspsn1 $p |- ( W e. AssAlg -> ( A ` { .1. } ) = ran C ) $=
+      ( casa wcel cur cfv csn crn eqid assalmod assaring ascl1 sneqd fveq2d cbs
+      eqtr4di wceq id crg assasca ringidcl syl aspsnascl syl2anc eqtr3d ) GNOZD
+      PQZBQZRZAQZCRZAQBSZUQUTVBAUQUSCUQUSGPQCUQBDGKLGUAGUBUCMUGUDUEUQUQURDUFQZO
+      ZVAVCUHUQUIUQDUJOVEDGLUKVDDURVDTZURTULUMABURDVDEFGHIJKLVFUNUOUP $.
+  $}
+
+  ${
     $d x y z G $.  $d x y z W $.
     zlmassa.w $e |- W = ( ZMod ` G ) $.
     $( The ` ZZ ` -module operation turns a ring into an associative algebra

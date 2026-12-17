@@ -452914,6 +452914,287 @@ $)
   $}
 
   ${
+    deg1scllt.d $e |- D = ( deg1 ` R ) $.
+    deg1scllt.p $e |- P = ( Poly1 ` R ) $.
+    deg1scllt.k $e |- K = ( Base ` R ) $.
+    deg1scllt.a $e |- A = ( algSc ` P ) $.
+    $( A constant polynomial has degree less than one.  Compare ~ deg1sclle
+       .  Ported from theorem "Polynomial.degree__C__lt" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    deg1scllt $p |- ( ( R e. Ring /\ F e. K ) -> ( D ` ( A ` F ) ) < 1 ) $=
+      ( crg wcel wa cfv cc0 c1 cbs cxr eqid a1i ply1sclcl syl 0xr 1xr deg1sclle
+      deg1xrcl clt wbr 0lt1 xrlelttrd ) DKLEFLMZEANZBNZOPUKULCQNZLUMRLAUNCDEFHJ
+      IUNSZUAUNBCDULGHUOUFUBORLUKUCTPRLUKUDTABCDEFGHIJUEOPUGUHUKUITUJ $.
+  $}
+
+  ${
+    deg1pwldg.d $e |- D = ( deg1 ` R ) $.
+    deg1pwldg.p $e |- P = ( Poly1 ` R ) $.
+    deg1pwldg.x $e |- X = ( var1 ` R ) $.
+    deg1pwldg.n $e |- N = ( mulGrp ` P ) $.
+    deg1pwldg.e $e |- .^ = ( .g ` N ) $.
+    deg1pwldg.o $e |- .1. = ( 1r ` R ) $.
+    $( The leading coefficient of a power of the variable is one, over a
+       nonzero ring.  Compare ~ vr1pwmon1p .  Ported from theorem
+       "Polynomial.leadingCoeff__X__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    deg1pwldg $p |- ( ( R e. NzRing /\ F e. NN0 ) -> ( ( coe1 ` ( F .^ X )
+        ) ` ( D ` ( F .^ X ) ) ) = .1. ) $=
+      ( cnzr wcel cn0 wa co cfv cmn1 cco1 wceq eqid vr1pwmon1p mon1pldg syl ) C
+      OPFQPRFHESZCUATZPUHATUHUBTTDUCFBCEUIGHJKLMUIUDZUEACDUHUIINUJUFUG $.
+  $}
+
+  ${
+    deg1xaddcldg.d $e |- D = ( deg1 ` R ) $.
+    deg1xaddcldg.p $e |- P = ( Poly1 ` R ) $.
+    deg1xaddcldg.x $e |- X = ( var1 ` R ) $.
+    deg1xaddcldg.k $e |- K = ( Base ` R ) $.
+    deg1xaddcldg.a $e |- A = ( algSc ` P ) $.
+    deg1xaddcldg.q $e |- .+ = ( +g ` P ) $.
+    deg1xaddcldg.o $e |- .1. = ( 1r ` R ) $.
+    $( The leading coefficient of the variable plus a constant is one, over
+       a nonzero ring.  Compare ~ mon1pxaddc .  Ported from theorem
+       "Polynomial.leadingCoeff__X__add__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    deg1xaddcldg $p |- ( ( R e. NzRing /\ N e. K ) -> ( ( coe1 ` ( X .+ ( A
+        ` N ) ) ) ` ( D ` ( X .+ ( A ` N ) ) ) ) = .1. ) $=
+      ( cnzr wcel wa cfv co cmn1 cco1 wceq eqid mon1pxaddc mon1pldg syl ) EQRHG
+      RSIHATDUAZEUBTZRUIBTUIUCTTFUDACDEGUJHIKLMNOUJUEZUFBEFUIUJJPUKUGUH $.
+  $}
+
+  ${
+    deg1xsubcldg.d $e |- D = ( deg1 ` R ) $.
+    deg1xsubcldg.p $e |- P = ( Poly1 ` R ) $.
+    deg1xsubcldg.x $e |- X = ( var1 ` R ) $.
+    deg1xsubcldg.k $e |- K = ( Base ` R ) $.
+    deg1xsubcldg.a $e |- A = ( algSc ` P ) $.
+    deg1xsubcldg.m $e |- .- = ( -g ` P ) $.
+    deg1xsubcldg.o $e |- .1. = ( 1r ` R ) $.
+    deg1xsubcldg.nz $e |- ( ph -> R e. NzRing ) $.
+    deg1xsubcldg.cr $e |- ( ph -> R e. CRing ) $.
+    deg1xsubcldg.c $e |- ( ph -> N e. K ) $.
+    $( The leading coefficient of the variable minus a constant is one, over
+       a nonzero commutative ring.  Compare ~ ply1remlem .  Ported from theorem
+       "Polynomial.leadingCoeff__X__sub__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    deg1xsubcldg $p |- ( ph -> ( ( coe1 ` ( X .- ( A ` N ) ) ) ` ( D ` ( X
+        .- ( A ` N ) ) ) ) = .1. ) $=
+      ( cfv co cmn1 wcel cco1 wceq c1 ce1 ccnv c0g csn cima cbs eqid ply1remlem
+      simp1d mon1pldg syl ) AJIBUAHUBZEUCUAZUDZUSCUAZUSUEUAUAFUFAVAVBUGUFUSEUHU
+      AZUAUIEUJUAZUKULIUKUFABDUMUAZCDEUTUSGHIVCJVDLVEUNNMPOUSUNVCUNRSTUTUNZKVDU
+      NUOUPCEFUSUTKQVFUQUR $.
+  $}
+
+  ${
+    deg1subc.p $e |- P = ( Poly1 ` R ) $.
+    deg1subc.d $e |- D = ( deg1 ` R ) $.
+    deg1subc.r $e |- ( ph -> R e. Ring ) $.
+    deg1subc.b $e |- B = ( Base ` P ) $.
+    deg1subc.m $e |- .- = ( -g ` P ) $.
+    deg1subc.k $e |- K = ( Base ` R ) $.
+    deg1subc.a $e |- A = ( algSc ` P ) $.
+    deg1subc.f $e |- ( ph -> F e. B ) $.
+    deg1subc.c $e |- ( ph -> C e. K ) $.
+    deg1subc.l $e |- ( ph -> 0 < ( D ` F ) ) $.
+    $( Subtracting a constant from a polynomial of positive degree does not
+       change the degree.  Compare ~ deg1addc .  Ported from theorem
+       "Polynomial.degree__sub__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    deg1subc $p |- ( ph -> ( D ` ( F .- ( A ` C ) ) ) = ( D ` F ) ) $=
+      ( cfv crg wcel ply1sclcl syl2anc cc0 cxr deg1xrcl syl deg1sclle xrlelttrd
+      0xr a1i cle wbr deg1sub ) ACEGHDBUAZJFKLMNORAGUBUCZDIUCZUQCUCZMSBCFGDIKQP
+      NUDUEZAUQEUAZUFHEUAZAUTVBUGUCVACEFGUQLKNUHUIUFUGUCAULUMAHCUCVCUGUCRCEFGHL
+      KNUHUIAURUSVBUFUNUOMSBEFGDILKPQUJUETUKUP $.
+  $}
+
+  ${
+    coe1sclmulvr1.p $e |- P = ( Poly1 ` R ) $.
+    coe1sclmulvr1.x $e |- X = ( var1 ` R ) $.
+    coe1sclmulvr1.a $e |- A = ( algSc ` P ) $.
+    coe1sclmulvr1.k $e |- K = ( Base ` R ) $.
+    coe1sclmulvr1.t $e |- .xb = ( .r ` P ) $.
+    coe1sclmulvr1.z $e |- .0. = ( 0g ` R ) $.
+    $( The coefficients of a constant times the variable.  Compare ~
+       coe1sclmulfv and ~ coe1vr1fv .  Ported from theorem
+       "Polynomial.coeff__C__mul__X" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coe1sclmulvr1 $p |- ( ( R e. Ring /\ C e. K /\ N e. NN0 ) -> ( ( coe1 `
+        ( ( A ` C ) .xb X ) ) ` N ) = if ( N = 1 , C , .0. ) ) $=
+      ( wcel cfv co wceq cif crg cn0 w3a cco1 c1 cur cmulr cbs simp1 simp2 eqid
+      wa vr1cl syl jca simp3 coe1sclmulfv syl3anc coe1vr1fv syl2anc eqtrd ovif2
+      oveq2d eqtrdi ringridm ringrz ifeq12d ) DUAPZBFPZGUBPZUCZGBAQHERUDQQZGUES
+      ZBDUFQZDUGQZRZBIVORZTZVMBITVKVLBVMVNITZVORZVRVKVLBGHUDQQZVORZVTVKVHVIHCUH
+      QZPZULVJVLWBSVHVIVJUIZVKVIWDVHVIVJUJZVKVHWDWEWCCDHKJWCUKZUMUNUOVHVIVJUPZA
+      WCCDEVOFBHGJWGMLNVOUKZUQURVKWAVSBVOVKVHVJWAVSSWEWHCDVNGHIJKOVNUKZUSUTVCVA
+      VMBVNIVOVBVDVKVMVPBVQIVKVHVIVPBSWEWFFDVOVNBMWIWJVEUTVKVHVIVQISWEWFFDVOBIM
+      WIOVFUTVGVA $.
+  $}
+
+  ${
+    deg1sclmulvr1.d $e |- D = ( deg1 ` R ) $.
+    deg1sclmulvr1.p $e |- P = ( Poly1 ` R ) $.
+    deg1sclmulvr1.k $e |- K = ( Base ` R ) $.
+    deg1sclmulvr1.a $e |- A = ( algSc ` P ) $.
+    deg1sclmulvr1.t $e |- .xb = ( .r ` P ) $.
+    deg1sclmulvr1.x $e |- X = ( var1 ` R ) $.
+    deg1sclmulvr1.z $e |- .0. = ( 0g ` R ) $.
+    $( A nonzero constant times the variable has degree one.  Compare ~
+       deg1mulvr1 .  Ported from theorem "Polynomial.degree__C__mul__X" in
+       Lean's Mathlib (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    deg1sclmulvr1 $p |- ( ( R e. Ring /\ C e. K /\ C =/= .0. ) -> ( D ` ( (
+        A ` C ) .xb X ) ) = 1 ) $=
+      ( wcel cfv co c1 crg wne w3a cc0 caddc cbs c0g eqid cdif cnzr simp1 simp2
+      csn simp3 eldifsn sylanbrc ringelnzr syl2anc ply1sclcl deg1mulvr1 deg1scl
+      ply1scln0 oveq1d eqtrd 0p1e1 eqtrdi ) EUAQZBGQZBIUBZUCZBARZHFSCRZUDTUESZT
+      VJVLVKCRZTUESVMVJDUFRZCDEFVKHDUGRZJKVOUHZNVPUHZOVJVGBGIUMUIQZEUJQVGVHVIUK
+      ZVJVHVIVSVGVHVIULZVGVHVIUNBGIUOUPGEBIPLUQURVJVGVHVKVOQVTWAAVODEBGKMLVQUSU
+      RADEGBVPIKMPVRLVBUTVJVNUDTUEACDEBGIJKLMPVAVCVDVEVF $.
+  $}
+
+  ${
+    ldg1sclmulvr1.d $e |- D = ( deg1 ` R ) $.
+    ldg1sclmulvr1.p $e |- P = ( Poly1 ` R ) $.
+    ldg1sclmulvr1.k $e |- K = ( Base ` R ) $.
+    ldg1sclmulvr1.a $e |- A = ( algSc ` P ) $.
+    ldg1sclmulvr1.t $e |- .xb = ( .r ` P ) $.
+    ldg1sclmulvr1.x $e |- X = ( var1 ` R ) $.
+    ldg1sclmulvr1.z $e |- .0. = ( 0g ` R ) $.
+    $( The leading coefficient of a nonzero constant times the variable is
+       the constant.  Compare ~ deg1sclmulvr1 .  Ported from theorem
+       "Polynomial.leadingCoeff__C__mul__X" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ldg1sclmulvr1 $p |- ( ( R e. Ring /\ C e. K /\ C =/= .0. ) -> ( ( coe1
+        ` ( ( A ` C ) .xb X ) ) ` ( D ` ( ( A ` C ) .xb X ) ) ) = C ) $=
+      ( wcel cfv c1 wceq crg wne w3a co cco1 deg1sclmulvr1 fveq2d cif cn0 simp1
+      simp2 1nn0 a1i coe1sclmulvr1 syl3anc eqid iftrue ax-mp eqtrdi eqtrd ) EUA
+      QZBGQZBIUBZUCZBARHFUDZCRZVEUERZRSVGRZBVDVFSVGABCDEFGHIJKLMNOPUFUGVDVHSSTZ
+      BIUHZBVDVAVBSUIQZVHVJTVAVBVCUJVAVBVCUKVKVDULUMABDEFGSHIKOMLNPUNUOVIVJBTSU
+      PVIBIUQURUSUT $.
+  $}
+
+  ${
+    mon1ppwaddc.p $e |- P = ( Poly1 ` R ) $.
+    mon1ppwaddc.x $e |- X = ( var1 ` R ) $.
+    mon1ppwaddc.n $e |- N = ( mulGrp ` P ) $.
+    mon1ppwaddc.e $e |- .^ = ( .g ` N ) $.
+    mon1ppwaddc.k $e |- K = ( Base ` R ) $.
+    mon1ppwaddc.a $e |- A = ( algSc ` P ) $.
+    mon1ppwaddc.q $e |- .+ = ( +g ` P ) $.
+    mon1ppwaddc.m $e |- M = ( Monic1p ` R ) $.
+    $( A positive power of the variable plus a constant is monic, over a
+       nonzero ring.  Compare ~ mon1pxaddc .  Ported from theorem
+       "Polynomial.monic__X__pow__add__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Monic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mon1ppwaddc $p |- ( ( R e. NzRing /\ F e. NN /\ C e. K ) -> ( ( F .^ X
+        ) .+ ( A ` C ) ) e. M ) $=
+      ( wcel cnzr cn w3a cfv cmn1 cbs cdg1 eqid crg simp1 nzrring syl cn0 simp2
+      nnnn0d vr1pwmon1p syl2anc simp3 ply1sclcl cc0 cxr deg1xrcl 0xr a1i deg1pw
+      wceq nnred rexrd eqeltrd cle wbr deg1sclle clt nngt0d xrlelttrd mon1paddl
+      co breqtrrd eleqtrrdi ) EUATZGUBTZBHTZUCZGKFVQZBAUDZDVQEUEUDZIWCCUFUDZEUG
+      UDZCDEWDWEWFLWHUHZWCVTEUITZVTWAWBUJZEUKULZWGUHZRWFUHZWCVTGUMTZWDWFTWKWCGV
+      TWAWBUNZUOZGCEFWFJKLMNOWNUPUQWCWJWBWEWGTZWLVTWAWBURZAWGCEBHLQPWMUSUQZWCWE
+      WHUDZUTWDWHUDZWCWRXAVATWTWGWHCEWEWILWMVBULUTVATWCVCVDWCXBGVAWCVTWOXBGVFWK
+      WQWHCEFGJKWILMNOVEUQZWCGWCGWPVGVHVIWCWJWBXAUTVJVKWLWSAWHCEBHWILPQVLUQWCUT
+      GXBVMWCGWPVNXCVRVOVPSVS $.
+  $}
+
+  ${
+    deg1pwaddc.d $e |- D = ( deg1 ` R ) $.
+    deg1pwaddc.p $e |- P = ( Poly1 ` R ) $.
+    deg1pwaddc.x $e |- X = ( var1 ` R ) $.
+    deg1pwaddc.n $e |- N = ( mulGrp ` P ) $.
+    deg1pwaddc.e $e |- .^ = ( .g ` N ) $.
+    deg1pwaddc.k $e |- K = ( Base ` R ) $.
+    deg1pwaddc.a $e |- A = ( algSc ` P ) $.
+    deg1pwaddc.q $e |- .+ = ( +g ` P ) $.
+    $( A positive power of the variable plus a constant has degree equal to
+       the exponent, over a nonzero ring.  Compare ~ deg1xaddc .  Ported from
+       theorem "Polynomial.degree__X__pow__add__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    deg1pwaddc $p |- ( ( R e. NzRing /\ F e. NN /\ C e. K ) -> ( D ` ( ( F
+        .^ X ) .+ ( A ` C ) ) ) = F ) $=
+      ( wcel cnzr cn w3a co cfv cdg1 fveq1i cbs eqid crg simp1 nzrring syl cmn1
+      cn0 simp2 nnnn0d vr1pwmon1p syl2anc mon1pcl simp3 cc0 clt nngt0d breqtrrd
+      wceq deg1pw deg1addc eqtrd eqtrid ) FUATZHUBTZBITZUCZHKGUDZBAUEEUDZCUEVPF
+      UFUEZUEZHVPCVQLUGVNVRVOVQUEZHVNADUHUEZBVQDEFVOIMVQUIZVNVKFUJTVKVLVMUKZFUL
+      UMVTUIZSQRVNVOFUNUEZTZVOVTTVNVKHUOTZWEWBVNHVKVLVMUPZUQZHDFGWDJKMNOPWDUIZU
+      RUSVTDFVOWDMWCWIUTUMVKVLVMVAVNVBHVSVCVNHWGVDVNVKWFVSHVFWBWHVQDFGHJKWAMNOP
+      VGUSZVEVHWJVIVJ $.
+  $}
+
+  ${
+    deg1pwaddcldg.d $e |- D = ( deg1 ` R ) $.
+    deg1pwaddcldg.p $e |- P = ( Poly1 ` R ) $.
+    deg1pwaddcldg.x $e |- X = ( var1 ` R ) $.
+    deg1pwaddcldg.n $e |- N = ( mulGrp ` P ) $.
+    deg1pwaddcldg.e $e |- .^ = ( .g ` N ) $.
+    deg1pwaddcldg.k $e |- K = ( Base ` R ) $.
+    deg1pwaddcldg.a $e |- A = ( algSc ` P ) $.
+    deg1pwaddcldg.q $e |- .+ = ( +g ` P ) $.
+    deg1pwaddcldg.o $e |- .1. = ( 1r ` R ) $.
+    $( The leading coefficient of a positive power of the variable plus a
+       constant is one, over a nonzero ring.  Compare ~ mon1ppwaddc .  Ported
+       from theorem "Polynomial.leadingCoeff__X__pow__add__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    deg1pwaddcldg $p |- ( ( R e. NzRing /\ F e. NN /\ C e. K ) -> ( ( coe1
+        ` ( ( F .^ X ) .+ ( A ` C ) ) ) ` ( D ` ( ( F .^ X ) .+ ( A ` C ) ) ) )
+        = .1. ) $=
+      ( cnzr wcel cn w3a co cfv cmn1 cco1 wceq eqid mon1ppwaddc mon1pldg syl )
+      FUBUCIUDUCBJUCUEILHUFBAUGEUFZFUHUGZUCUOCUGUOUIUGUGGUJABDEFHIJUPKLNOPQRSTU
+      PUKZULCFGUOUPMUAUQUMUN $.
+  $}
+
+  ${
     drnguc1p.p $e |- P = ( Poly1 ` R ) $.
     drnguc1p.b $e |- B = ( Base ` P ) $.
     drnguc1p.z $e |- .0. = ( 0g ` P ) $.

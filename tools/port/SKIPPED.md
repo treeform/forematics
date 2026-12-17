@@ -1914,7 +1914,8 @@ cardinals are written with the disjoint union.
 | `mk_eq_two_iff` | exists in a mathbox | `en2pr` |
 | `WellFounded.has_min`, `min_mem`, `not_lt_min`, well-order on a subset | exists | `fri`, `frminex`, `wess`, `frss`, `weinxp` |
 | `Cardinal.mk_image_eq_of_injOn` | ported | `fnresimaen` (`agent_o23card.py`). |
-| `two_le_iff'`, `mk_eq_two_iff'`, `WellFounded.not_rel_apply_succ` | open | 25 to 40 steps each. |
+| `Cardinal.two_le_iff'` | ported | `2domne` (`agent_o26card.py`). |
+| `mk_eq_two_iff'`, `WellFounded.not_rel_apply_succ` | open | 25 to 40 steps each. |
 | `StrictMono.id_le` for well-orders, `Function.Injective.isWellOrder`, `mk_le_mk_mul_of_mk_preimage_le` | hard | Transfinite argument or sums over fibres. |
 
 ## Uniform convergence (`Mathlib.Topology.UniformSpace.UniformConvergence`)
@@ -1953,7 +1954,8 @@ MapsTo `( F " A ) C_ B`, SurjOn `B C_ ( F " A )`, BijOn
 | `injOn_of_injective`, `InjOn.image_eq_image_iff`, `LeftInverse.injective`, `RightInverse.surjective`, `mapsTo_preimage` | exists | `funres11`, `f1imaeq`, `fcof1`, `fcofo`, `funimacnvss` |
 | `EqOn.symm`, `trans`, `*.congr`, `MapsTo.mono`, `union`, `inter`, `SurjOn.mono`, `union`, `RightInvOn.*` | covered | One or two steps of equality or subset lemmas, or the left-inverse forms with letters swapped. |
 | `eqOn_singleton`, `InjOn.preimage_image_inter`, `InjOn.mem_image_iff`, `BijOn.inter`, `BijOn.union`, `BijOn.subset_right`, `LeftInvOn.comp` | ported | `agent_o23fn.py` (anchor `coresidf1o`). |
-| `injOn_pair`, `BijOn.insert`, `LeftInvOn.image_inter` | open | 35 to 40 steps each. |
+| `injOn_pair`, `BijOn.insert` | ported | `funcnvrespr`, `f1oresunsn` (`agent_o26fn.py`). |
+| `LeftInvOn.image_inter` | open | Element chasing, over 40 steps. |
 | `invFunOn` lemmas, `SurjOn.exists_bijOn_subset` | blocked | No inverse-on-a-set construction in the main part. |
 
 ## Words, third pass (`Mathlib.Data.List.Basic`, `Algebra.BigOperators.Group.List.Basic`)
@@ -1991,7 +1993,8 @@ Ported in `agent_geosum.py` (anchor `pwm1geoser`) and `agent_geosum2.py`
 |---|---|---|
 | `sum_range_succ_comm`, `sum_Ico_succ_top`, `sum_range_reflect`, `eq_sum_range_sub`, `sum_range_id_mul_two`, `sum_Ico_eq_sum_range`, `geom_sum_eq`, `geom_sum_mul`, `Commute.geom_sum₂_mul` | exists | `fsump1`, `fzosump1`, `fsumrev`, `telfsumo`, `arisum2`, `fsumshft`, `geoser`, `pwm1geoser`, `pwdif` |
 | `Finset.prod_Ico_consecutive`, `geom_sum_pos`, `dvd_pow_sub_one_of_dvd` | ported | `fzoprodsplit`, `geosumgt0`, `dvdspwm1dvds` (`agent_o23geo.py`); the integer form of `Nat.pow_sub_pow_dvd_pow_sub_pow` is the helper `dvdspwsubdvds`. |
-| `zero_geom_sum`, `neg_one_geom_sum`, two-variable `geom_sum₂` lemmas, `geom_sum_lt` | open | Case splits, reindexing or sign analysis; 30 steps and more. |
+| `zero_geom_sum`, `neg_one_geom_sum` | ported | `geosum0`, `geosumm1` (`agent_o26geo.py`). |
+| two-variable `geom_sum₂` lemmas, `geom_sum_lt` | open | Reindexing or sign analysis; 30 steps and more. |
 | `prod_Ico_eq_div`, `prod_range_succ_div_prod` | blocked | Division of products needs a commutative group. |
 
 ## Compactness, third pass (`Mathlib.Topology.Compactness.Compact`, `LocallyCompact`, `Topology.Order.Compact`)
@@ -2037,7 +2040,7 @@ Ported in `agent_fil2.py` (anchor `cnfcf`). Mathlib's `f ≤ g` is `g C_ f`.
 | Mathlib | Status | Note |
 |---|---|---|
 | `ClusterPt.of_le_nhds`, `ClusterPt.mono`, `Ultrafilter.clusterPt_iff`, `isCompact_iff_ultrafilter_le_nhds`, `Ultrafilter.map`, `le_nhds_iff` | exists | `flimfcls`, `fclsss2`, `uffclsflim`, `ufilcmp`, `fmufil`, `flimopn` |
-| `tendsto_const_nhds`, `clusterPt_principal_iff`, `Ultrafilter.inf_neBot_iff` | open | About 30 steps each. |
+| `tendsto_const_nhds`, `clusterPt_principal_iff`, `Ultrafilter.inf_neBot_iff`, `Filter.map_const` | ported | `flfconst`, `fclsfgnei`, `ufilfilssb`, `fmconst` (`agent_o26fil.py`). |
 | `Ultrafilter.finite_sUnion_mem_iff` | hard | Induction over finite sets. |
 
 ## Polynomials, third pass (`Mathlib.Algebra.Polynomial.Degree.*`, `Div`, `Monic`, `Eval.Defs`)
@@ -2069,7 +2072,8 @@ Ported in `agent_mat4.py` (anchor `mattposf1`) and `agent_mat4b.py` (anchor
 | Mathlib | Status | Note |
 |---|---|---|
 | `Matrix.IsSymm.ext_iff`, `isSymm_zero`, `isSymm_one`, `isSymm_diagonal`, `one_mulVec`, `mulVec_mulVec`, `mul_add`, `smul_mul`, `det_fin_two` | exists | `tpossym`, `mattpos0`, `mattpos1`, `dmattpos`, `1mavmul`, `mavmulass`, `mamudi`, `mamuvs1`, `m2detleib` |
-| `Matrix.mulVec_neg`, `mulVec_sub`, `mulVec_smul`, `smul_mulVec`, `isSymm_smul_iff` | open | Same pattern as `mavmuldi`, about 60 steps each. |
+| `Matrix.mulVec_neg`, `neg_mulVec`, `mulVec_sub`, `sub_mulVec`, `mulVec_smul`, `smul_mulVec` | ported | `agent_o26mat.py` (anchor `mavmuldir`). |
+| `Matrix.isSymm_smul_iff` | open | Needs an invertible scalar. |
 | `Matrix.IsSymm.pow` | hard | Induction. |
 | `IsSymm.map`, `submatrix`, `fromBlocks` | blocked | No matching constructions. |
 
@@ -2108,7 +2112,8 @@ Ported in `agent_ply3c.py` (anchor `dgrsubl`, complex `Poly`) and
 | `natDegree_C`, `natDegree_X`, `natDegree_pow`, `natDegree_mul`, `natDegree_add_le`, `natDegree_comp`, `coeff_add`, `coeff_mul`, `leadingCoeff_mul`, `card_roots'`, `root_mul`, `dvd_iff_isRoot` (complex) | exists | `0dgr`, `dgrid`, `dgrpow`, `dgrmul`, `dgradd`, `dgrco`, `coeadd`, `coemul`, `coemulhi`, `fta1`, `ofmulrt`, `facth` |
 | `eval_add`, `eval_mul`, `eval_sub`, `eval_neg`, `eval_pow`, `eval_smul` (`Poly1`) | exists | `evl1addfv`, `evl1mulfv`, `evl1subfv`, `evl1negfv`, `evl1expfv`, `evl1vsfv` |
 | `Monic.mul`, `Monic.pow` | exists in a mathbox | `mon1psubm` |
-| `degree_X_sub_C_le`, `monic_X_pow_sub_C`, `leadingCoeff_X_sub_C` without `CRing`, derivative facts for complex polynomials | open | Not attempted or needs bookkeeping. |
+| `degree_X_sub_C_le`, `monic_X_pow_sub_C`, `degree_X_pow_sub_C`, `leadingCoeff_X_pow_sub_C` | ported | `agent_o26ply.py` (anchor `deg1pwaddcldg`). |
+| `leadingCoeff_X_sub_C` without `CRing`, derivative facts for complex polynomials | open | Not attempted. |
 
 ## Product topology, third pass (`Mathlib.Topology.Constructions.SumProd`)
 
@@ -2133,7 +2138,8 @@ division ring of scalars and a nonzero algebra.
 |---|---|---|
 | `Algebra.adjoin_mono`, `subset_adjoin`, `adjoin_eq`, `adjoin_eq_ring_closure` | exists | `aspss`, `aspssid`, `aspid`, `aspval2` |
 | `Algebra.adjoin_union`, `adjoin_eq_span`, `adjoin_induction`, `AlgHom` lemmas | blocked | No sup of subalgebras, no induction principle, no algebra homomorphisms in the main part. |
-| `Algebra.adjoin_insert_adjoin`, `Algebra.algebraMap_self` | open | 30 to 40 steps. |
+| `Algebra.adjoin_insert_adjoin`, `adjoin_insert_algebraMap` | ported | `aspunsnasp`, `aspunsnascl` (`agent_o26assa.py`). |
+| `Algebra.algebraMap_self` | open | Needs the unit of `ringLMod`. |
 
 ## Zero objects and isomorphic objects under functors (`Mathlib.CategoryTheory.Limits.Shapes.ZeroObjects`, `Functor.FullyFaithful`)
 
@@ -2179,8 +2185,130 @@ Ported in `agent_lsm3.py` (anchor `lsmhash`) and `agent_lsm3b.py` (anchor
 | Mathlib | Status | Note |
 |---|---|---|
 | modular law, `Subgroup.card_dvd_of_le`, `sup_comm`, `sup_assoc`, `sup_le`, `Submodule.mem_sup`, `Subgroup.mul_injective_of_disjoint` | exists | `lsmmod`, `lagsubgss`, `lsmcom`, `lsmass`, `lsmlub`, `lsmelval`, `subgdisjb` |
-| `Submonoid.closure_mul_le`, `Submonoid.disjoint_def'`, `Submodule.sub_mem_sup`, `Subgroup.normalizer_le_normalizer_sup_normal`, `Set.inter_mul_union_subset_union` | open | Not attempted. |
+| `Submonoid.closure_mul_le`, `sup_eq_closure_mul`, `disjoint_def'`, `Set.inter_mul_union_subset_union`, `union_mul_inter_subset_union` | ported | `agent_o26lsm.py` (anchor `lsmnsg`). |
+| `Submodule.sub_mem_sup` | exists | `lsmelvalmi` with `lsssubg`. |
+| `Subgroup.normalizer_le_normalizer_sup_normal` | hard | Well over 40 steps. |
 | `Subgroup.iSup_normal`, `IsComplement'` facts | blocked | Indexed suprema, no complement predicate. |
+
+## Arithmetic functions (`Mathlib.NumberTheory.ArithmeticFunction.Moebius`, `VonMangoldt`, `NumberTheory.Chebyshev`, `PrimeCounting`)
+
+Ported in `agent_arith.py` (anchor `chpub`). Squarefree is written
+`( mmu ` A ) =/= 0`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `moebius_apply_of_squarefree`, `abs_moebius_le_one`, `isMultiplicative_moebius`, `coe_moebius_mul_coe_zeta`, `vonMangoldt_apply_prime`, `vonMangoldt_nonneg`, `vonMangoldt_sum`, `Chebyshev.psi_nonneg`, `theta_mono`, `theta_le_psi`, `monotone_primeCounting`, `sigma_one_apply_prime_pow`, `primorial_pos` | exists | `muval2`, `mule1`, `mumul`, `musum`, `vmaprm`, `vmage0`, `vmasum`, `chpge0`, `chtwordi`, `chtlepsi`, `ppiwordi`, `1sgmppw`, `prmocl` |
+| `sum_moebius_mul_log_eq`, `theta_le_log4_mul_x`, `psi_eq_sum_theta`, `primorial_le_four_pow` | hard | Mobius inversion, case splits or induction. |
+| `sigma_eq_zero`, `sigma_pos_iff` | blocked | `sigma` is only defined on `NN`. |
+| `theta_eq_log_primorial`, `sigma_eq_sum_div` | open | Reindexing. |
+
+## Infinite sums in topological groups (`Mathlib.Topology.Algebra.InfiniteSum.*`)
+
+Ported in `agent_tsms.py` (anchor `tlmtgp`). Where the additive name is
+never used literally, the declared multiplicative name is cited.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `hasSum_zero`, `HasSum.add`, `HasSum.neg`, `HasSum.sub`, `HasSum.unique`, `HasSum.map`, `Equiv.hasSum_iff`, `HasSum.add_disjoint`, `HasSum.prod_fiberwise` | exists | `tsms0`, `tsmsadd`, `tsmsinv`, `tsmssub`, `haustsms`, `tsmsmhm`, `tsmsf1o`, `tsmssplit`, `tsmsxp` |
+| `HasSum.smul_const` | hard | The needed homomorphism is only in a mathbox. |
+| `HasSum.update`, `tsum_zero`, `tsum_add`, `Summable.hasSum` | blocked | No function update notation and no `tsum` operator. |
+
+## Complex logarithm and argument (`Mathlib.Analysis.SpecialFunctions.Complex.Log`, `Complex.Arg`)
+
+Ported in `agent_clog.py` (anchor `loggenegrec`). The argument is
+`( Im ` ( log ` A ) )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Complex.log_re`, `log_one`, `log_neg_one`, `log_I`, `exp_log`, `neg_pi_lt_log_im`, `abs_arg_le_pi`, `cos_arg`, `exp_two_pi_mul_I`, `exp_pi_mul_I`, `norm_exp` | exists | `relog`, `log1`, `logm1`, `logi`, `eflog`, `logimcl`, `abslogimle`, `cosargd`, `ef2pi`, `efipi`, `absef` |
+| `Complex.arg_conj`, `arg_inv`, `exp_eq_exp_iff_exists_int` | exists in a mathbox | `argcj`, `arginv`, `ef11d` |
+| `Complex.log_conj` with arg not pi, `arg_eq_pi_div_two_iff`, `arg_lt_pi_iff`, `arg_le_pi_div_two_iff` | open | Case analysis on real and imaginary parts. |
+| `Complex.log_zero`, `arg_zero`, `arg_exp`, `Real.Angle` forms | blocked | Log of 0 is undefined; no `toIocMod`, no angles. |
+
+## Integrals and measurable functions, another pass (`Mathlib.MeasureTheory.Integral.Bochner.Set`, `IntervalIntegral.Basic`)
+
+Ported in `agent_itg4.py` (anchor `ditgsubcom2`) and `agent_itg4b.py`
+(anchor `coscn`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `integral_Icc_eq_integral_Ioo`, `integral_zero`, `integrable_zero` | exists | `itgioo`, `itgz`, `ibl0` |
+| `Measurable.re`, `Measurable.im`, `Integrable.re` | reverse | One direction of `ismbfcn`, `iblcn`. |
+| `Measurable.clog` | hard | `log` is not continuous on `CC`. |
+| `integrableOn_Icc_iff_integrableOn_Ioc` and relatives, `intervalIntegral.integral_mono_interval` | open | Same proof as `itgioc`; not attempted. |
+
+## Sizes of finite sets, third pass (`Mathlib.Data.Finset.Card`, `Data.Fintype.Card`, `Combinatorics.Enumerative.DoubleCounting`, `Combinatorics.Pigeonhole`)
+
+Ported in `agent_hash3.py` (anchor `hashinn0`) and `agent_hash3s.py` (anchor
+`hashrabrex`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Fintype.card_le_of_injective`, `Fintype.card_fun`, `Fintype.card_perm`, `card_powersetCard`, `card_product`, `card_powerset`, `card_biUnion` | exists | `hashf1dmcdm`, `hashmap`, `hashfac`, `hashbc`, `hashxp`, `hashpw`, `hashiun` |
+| `Finset.card_eq_sum_ones`, `exists_ne_map_eq_of_card_lt_of_maps_to` | exists in a mathbox | `1enum`, `hashnexinj` |
+| `Finset.card_biUnion_le`, `exists_card_fiber_lt_of_card_lt_mul` | hard | Induction, or about 60 steps. |
+| `Set.ncard_exchange'`, `powersetCard_eq_empty`, `card_mul_eq_card_mul` | open | Not attempted. |
+
+## Continuous function compositions (`Mathlib.Analysis.SpecialFunctions.Exp`, `Pow.Continuity`, `Analysis.RCLike.Basic`)
+
+Ported in `agent_cncf3.py` (anchor `sqrtcn`): a standard function applied to
+a continuous function, in `-cn->` form.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `ContinuousOn.const_mul` | exists in a mathbox | `mulc1cncfg` |
+| `ContinuousOn.comp`, `intermediate_value_Icc'`, `continuousOn_iff_continuous_restrict` | exists | `cncfcompt2`, `ivthle2`, `cncfcn` |
+| `ContinuousOn.rpow_const`, real sine and cosine into `RR`, `const_cpow` with nonzero exponent | open | Not done. |
+| `ContinuousOn.strictMonoOn_of_injOn_Icc'` | hard | Not attempted. |
+
+## Lattice disjointness and complements (`Mathlib.Order.Lattice`, `Order.Disjoint`)
+
+Ported in `agent_lat3.py` (anchor `clatglbeq1sn`). Disjoint is
+`( X ./\ Y ) = .0.`, codisjoint `( X .\/ Y ) = .1.`; bounded distributive
+lattices are stated as `DLat` plus `CLat`. This replaces the older note that
+these lemmas were blocked.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `sup_congr_left`, `sup_eq_sup_iff_left`, `inf_eq_sup`, `inf_lt_sup`, `inf_le_sup`, `sup_left_idem`, `le_iff_exists_sup`, `sSup_insert`, `sSup_pair`, `sSup_empty`, `sInf_le_sSup`, `bot_sup_eq`, `sup_eq_bot_iff`, `le_bot_iff` | exists | `latjcongld`, `latjcongl`, `latmeqj`, `latmltj`, `latmlej`, `latjlidm`, `latleexj`, `clatlubins`, `clatlubpr`, `clatlub0`, `clatglblelub`, `clatj01`, `clatjeq0`, `clatle0` |
+| `Disjoint.mono_left`, `Disjoint.sup_left`, `IsCompl.inf_right_eq_bot_iff` | covered | Commuted forms or instances of the ported ones. |
+| `codisjoint_inf_left`, `Codisjoint.mono`, `Codisjoint.ne` | naming | Generated by `to_dual`, never used literally. |
+| `IsCompl.Antitone`, `IsCompl.sup_inf`, `sup_left_inj_of_disjoint` | open | 30 to 45 steps each. |
+| monotone maps between posets | blocked | `Monot` is only in a mathbox. |
+
+## Division identities and characteristic (`Mathlib.Algebra.Group.Basic`, `Algebra.CharP.Algebra`)
+
+Ported in `agent_drng3.py` (anchor `dvrhalfsub`) and `agent_drng3c.py`
+(anchor `domnchr`). The `dvr` theorems hold for units of any ring.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `inv_mul_eq_div`, `mul_div_right_comm`, `div_mul_eq_div_div`, `mul_div_mul_comm`, `same_add_div` | reverse | Of `flddvinvmul`, `flddvmul`, `flddvdv1`, `fldmuldvdv`, `dvraddidl`. |
+| `div_div_self`, `div_self_mul_self`, `one_div_ne_zero` | covered | Instances of `drngdvid`, `drngdvcan1`, `drngdvn0`. |
+| `neg_div_neg_eq`, `inv_neg`, `mul_div_assoc`, `div_one`, `map_inv₀`, `map_div₀`, `RingHom.injective` for division rings, `Subfield.inv_mem` | exists | `dvr2neg`, `unitinvneg`, `dvrass`, `dvr1`, `rhmunitinv`, `rhmdvr`, `drnghmf1`, `sdrginvcl` |
+| `mul_inv_rev` for division rings | exists in a mathbox | `drnginvmuld` |
+| `Subfield.closure` lemmas | blocked | `fldGen` is only in a mathbox. |
+
+## Inverse trigonometric functions and tangent (`Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse`, `Arctan`, `Complex`)
+
+Ported in `agent_atan.py` (anchor `atancn`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Real.sin_arcsin`, `arcsin_sin`, `cos_arcsin`, `sin_arccos`, `cos_arccos`, `arcsin_neg`, `arcsin_one`, `tan_arctan`, `arctan_tan`, `arctan_zero`, `arctan_one`, `arctan_neg`, `arctan_mem_Ioo`, `arctan_strictMono`, `cos_arctan` | exists | `sinasin`, `reasinsin`, `cosasin`, `sinacos`, `cosacos`, `asinneg`, `asin1`, `tanatan`, `atantan`, `atan0`, `atan1`, `atanneg`, `atanbnd`, `atanord`, `cosatan` |
+| `arcsin_eq_pi_div_two`, `arccos_eq_zero`, `arccos_eq_pi`, `tan_int_mul_pi_div_two` | blocked | Depend on Mathlib's values outside the domain. |
+| `arcsin_nonneg`, `arcsin_pos`, `arccos_pos`, `arccos_le_pi_div_two`, `sin_arctan_pos` | open | Follow from `asinord` and `asin0` with a few order steps. |
+| `arcsin_eq_arctan`, `arctan_inv_of_pos`, `arctan_add`, `Complex.tan_conj` | hard | Need facts only in a mathbox, or conjugates of sine and cosine. |
+
+## Cyclic groups and group exponent, second pass (`Mathlib.GroupTheory.Exponent`, `SpecificGroups.Cyclic.Subgroup`)
+
+Ported in `agent_cyg2.py` (anchor `cygghmend`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Monoid.exponent_dvd`, `IsCyclic.iff_exponent_eq_card`, `isCyclic_of_subsingleton`, `IsOfFinOrder.powers_eq_image_range_orderOf` | exists | `gexdvds2`, `cyggexb`, `0cyg`, `odf1o2` |
+| `Monoid.exponent_eq_iSup_orderOf`, `IsCyclic.image_range_orderOf` | open | Unbounded supremum convention, or about 40 steps. |
+| `IsCyclic.card_pow_eq_one_le`, `Subgroup.isCyclic`, `IsCyclic.card_orderOf_eq_totient`, `Monoid.exponent_prod` | hard | Over 40 steps. |
 
 ## Areas nobody has looked at yet
 

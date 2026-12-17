@@ -602279,6 +602279,1348 @@ $)
       UVOUUMSADEFYAXGQWDXBTRYDYIXCQXDXDXEXDXFXD $.
   $}
 
+  ${
+    $d j A $.
+    $d j E $.
+    $( The numeral substitution of an assignment extended by ` A ` in front
+       is the numeral substitution of the assignment extended by the numeral of
+       ` A ` , by ~ frewnxconsneq .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndnumcons $p |- ( ( A e. NN0 /\ E : NN0 --> NN0 ) -> ( Numn o. ( A
+        Consn E ) ) = ( ( Numn ` A ) Consn ( Numn o. E ) ) ) $=
+      ( vj cn0 wcel wf wa cnumn cconsn co cfv cc0 a1i cvv jca syl syl2anc fvco3
+      wceq adantr ccom wfn cmap w3a cv c1 caddc wral numnf simpl simpr wb nn0ex
+      elmapg mpbird consncl elmapi fco ffn numnnn0 3jca consn0 fveq2d peano2nn0
+      0nn0 eqtrd consnp1 eqtr4d ralrimiva frewnxconsneq ) ADEZDDBFZGZHABIJZUAZD
+      UBZAHKZDEZHBUAZDDUCJZEZUDZLVOKZVQSZCUEZUFUGJZVOKZWEVSKZSZCDUHZGZGVOVQVSIJ
+      SVMWBWKVMVPVRWAVMDDVOFZVPVMDDHFZDDVNFZWLWMVMUIMZVMVNVTEZWNVMVKBVTEZGZWPVM
+      VKWQVKVLUJZVMWQVLVKVLUKZVMDNEZXAGZWQVLULVMXAXAXAVMUMMZXCOZDDBNNUNPUOZOZAB
+      DUPPVNDDUQPZDDDHVNURQDDVOUSPVMVKVRWSAUTPVMWADDVSFZVMWMVLXHWOWTDDDHBURQVMX
+      BWAXHULXDDDVSNNUNPUOVAVMWDWJVMWCLVNKZHKZVQVMWNLDEZWCXJSXGXKVMVEMDDLHVNRQV
+      MXIAHVMWRXIASXFABDVTVBPVCVFVMWICDVMWEDEZGZWGWEBKZHKZWHXMWGWFVNKZHKZXOXMWN
+      WFDEZWGXQSVMWNXLXGTXMXLXRVMXLUKZWEVDPDDWFHVNRQXMXPXNHXMVKWQXLUDXPXNSXMVKW
+      QXLVMVKXLWSTVMWQXLXETXSVAABWEDVTVGPVCVFXMVLXLWHXOSVMVLXLWTTXSDDWEHBRQVHVI
+      OOVQVSCVODVTVJP $.
+  $}
+
+  ${
+    $( Two sequences extended in front agree at every positive index, by ~
+       consnp1 .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndconsne $p |- ( ( ( A e. V /\ C e. V /\ S e. W ) /\ ( J e. NN0 /\ J
+        =/= 0 ) ) -> ( ( A Consn S ) ` J ) = ( ( C Consn S ) ` J ) ) $=
+      ( wcel w3a cn0 wa cconsn co cfv c1 wceq syl fveq2d 3jca consnp1 eqtr3d cc
+      cc0 wne cmin caddc simpr simpld nn0cnd npcan1 simpl simp1d simp3d elnnne0
+      cn sylibr nnm1nn0 simp2d eqtr4d ) AEGZBEGZCFGZHZDIGZDUBUCZJZJZDACKLZMZDNU
+      DLZCMZDBCKLZMZVFVINUELZVGMZVHVJVFVMDVGVFDUAGVMDOVFDVFVCVDVBVEUFZUGUHDUIPZ
+      QVFUSVAVIIGZHVNVJOVFUSVAVQVFUSUTVAVBVEUJZUKVFUSUTVAVRULZVFDUNGZVQVFVEVTVO
+      DUMUODUPPZRACVIEFSPTVFVMVKMZVLVJVFVMDVKVPQVFUTVAVQHWBVJOVFUTVAVQVFUSUTVAV
+      RUQVSWARBCVIEFSPTUR $.
+  $}
+
+  ${
+    $d a b e g $.
+    $d a A $.
+    $d a C $.
+    $d a N $.
+    $d b A $.
+    $d b C $.
+    $d b N $.
+    $d e A $.
+    $d e C $.
+    $d e N $.
+    $d g A $.
+    $d g C $.
+    $d g N $.
+    $( Completeness of ` R0n ` for the atomic formula ` ( A =n C ) ` without
+       free variables:  for every bound assignment it is proved if true and
+       refuted if false in the standard model, by ~ rznsceq and ~ rznsreq .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndeq $p |- ( ( A e. ( STerm ` N ) /\ C e. ( STerm ` N ) ) -> ( ( FSh
+        ` ( A =n C ) ) = ( A =n C ) -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m
+        NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A =n C ) ) g -> R0n |-n
+        ( ( FRewn ` ( A =n C ) ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` ( A =n C ) ) g -> R0n |-n ( FNeg ` ( ( FRewn ` ( A
+        =n C ) ) ` ( Numn o. e ) ) ) ) ) ) ) $=
+      ( va vb cfv wcel wa co wceq cn0 wbr crzn cprvn wi syl jca adantr cv cress
+      csterm ceqn cfsh ccnfld csatn cnumn ccom wn cfneg cmap wral wf ctsh simpr
+      cfrewn simpld elmapi simprd simpl stermelnn0 stermoptshcl fsheq eqtr3d wb
+      fceqeq rznsceq rznsreq ralrimivva id breq12d coeq2d fveq2d imbi12d notbid
+      mpbid eqidd anbi12d biidd cbvral2vw sylib ex ) AEUCHZIZBWDIZJZABUDKZUEHZW
+      HLZCUAZDUAZWHUFMUBKUGHHZNZOUHWKUIZWHUQHZHZPNZQZWNUJZOWQUKHZPNZQZJZDMMULKZ
+      UMCXEUMZWGWJJZFUAZGUAZWMNZOUHXHUIZWPHZPNZQZXJUJZOXLUKHZPNZQZJZGXEUMFXEUMX
+      FXGXSFGXEXEXGXHXEIZXIXEIZJZJZXNXRYCMMXHUNZYAJZWEAUOHZALZJZWFBUOHZBLZJZJZJ
+      ZXNYCYEYLYCYDYAYCXTYDYCXTYAXGYBUPZURXHMMUSRYCXTYAYNUTSYCYHYKYCWEYGXGWEYBW
+      GWEWJWEWFVATZTXGYGYBXGYGYJXGYFYIUDKZWHLZYGYJJZXGWIYPWHXGAMIZBMIZJZYFMIZYI
+      MIZJZJWIYPLXGUUAUUDXGYSYTXGWEYSYOAEVBRXGWFYTWGWFWJWEWFUPTZBEVBRSZXGUUBUUC
+      XGYFWDIZUUBXGWEUUGYOAEVCRYFEVBRXGYIWDIZUUCXGWFUUHUUEBEVCRYIEVBRSZSABVDRWG
+      WJUPVEXGUUDUUAJYQYRVFXGUUDUUAUUIUUFSYFYIABVGRVQZURTSYCWFYJXGWFYBUUETXGYJY
+      BXGYGYJUUJUTTSSSZABXHXIEVHRYCYMXRUUKABXHXIEVIRSVJXSXDWKXIWMNZWRQZUULUJZXB
+      QZJFGCDXEXEXHWKLZXNUUMXRUUOUUPXJUULXMWRUUPXHWKXIXIWMUUPVKZUUPXIVRVLZUUPOO
+      XLWQPUUPOVRZUUPXKWOWPUUPXHWKUHUUQVMVNZVLVOUUPXOUUNXQXBUUPXJUULUURVPUUPOOX
+      PXAPUUSUUPXLWQUKUUTVNVLVOVSXIWLLZUUMWSUUOXCUVAUULWNWRWRUVAWKWKXIWLWMUVAWK
+      VRUVAVKVLZUVAWRVTVOUVAUUNWTXBXBUVAUULWNUVBVPUVAXBVTVOVSWAWBWC $.
+  $}
+
+  ${
+    $d a b e g $.
+    $d a A $.
+    $d a C $.
+    $d a N $.
+    $d b A $.
+    $d b C $.
+    $d b N $.
+    $d e A $.
+    $d e C $.
+    $d e N $.
+    $d g A $.
+    $d g C $.
+    $d g N $.
+    $( Completeness of ` R0n ` for the atomic formula ` ( A =/=n C ) `
+       without free variables:  for every bound assignment it is proved if true
+       and refuted if false in the standard model, by ~ rznscne and ~ rznsrne .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndne $p |- ( ( A e. ( STerm ` N ) /\ C e. ( STerm ` N ) ) -> ( ( FSh
+        ` ( A =/=n C ) ) = ( A =/=n C ) -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0
+        ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A =/=n C ) ) g -> R0n
+        |-n ( ( FRewn ` ( A =/=n C ) ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn `
+        ( CCfld |`s NN0 ) ) ` ( A =/=n C ) ) g -> R0n |-n ( FNeg ` ( ( FRewn `
+        ( A =/=n C ) ) ` ( Numn o. e ) ) ) ) ) ) ) $=
+      ( va vb cfv wcel wa co wceq cn0 wbr crzn cprvn wi syl jca adantr cv cress
+      csterm cnen cfsh ccnfld csatn cnumn ccom wn cfneg cmap wral wf ctsh simpr
+      cfrewn simpld elmapi simprd simpl stermelnn0 stermoptshcl fshne eqtr3d wb
+      fcneeq rznscne rznsrne ralrimivva id breq12d coeq2d fveq2d imbi12d notbid
+      mpbid eqidd anbi12d biidd cbvral2vw sylib ex ) AEUCHZIZBWDIZJZABUDKZUEHZW
+      HLZCUAZDUAZWHUFMUBKUGHHZNZOUHWKUIZWHUQHZHZPNZQZWNUJZOWQUKHZPNZQZJZDMMULKZ
+      UMCXEUMZWGWJJZFUAZGUAZWMNZOUHXHUIZWPHZPNZQZXJUJZOXLUKHZPNZQZJZGXEUMFXEUMX
+      FXGXSFGXEXEXGXHXEIZXIXEIZJZJZXNXRYCMMXHUNZYAJZWEAUOHZALZJZWFBUOHZBLZJZJZJ
+      ZXNYCYEYLYCYDYAYCXTYDYCXTYAXGYBUPZURXHMMUSRYCXTYAYNUTSYCYHYKYCWEYGXGWEYBW
+      GWEWJWEWFVATZTXGYGYBXGYGYJXGYFYIUDKZWHLZYGYJJZXGWIYPWHXGAMIZBMIZJZYFMIZYI
+      MIZJZJWIYPLXGUUAUUDXGYSYTXGWEYSYOAEVBRXGWFYTWGWFWJWEWFUPTZBEVBRSZXGUUBUUC
+      XGYFWDIZUUBXGWEUUGYOAEVCRYFEVBRXGYIWDIZUUCXGWFUUHUUEBEVCRYIEVBRSZSABVDRWG
+      WJUPVEXGUUDUUAJYQYRVFXGUUDUUAUUIUUFSYFYIABVGRVQZURTSYCWFYJXGWFYBUUETXGYJY
+      BXGYGYJUUJUTTSSSZABXHXIEVHRYCYMXRUUKABXHXIEVIRSVJXSXDWKXIWMNZWRQZUULUJZXB
+      QZJFGCDXEXEXHWKLZXNUUMXRUUOUUPXJUULXMWRUUPXHWKXIXIWMUUPVKZUUPXIVRVLZUUPOO
+      XLWQPUUPOVRZUUPXKWOWPUUPXHWKUHUUQVMVNZVLVOUUPXOUUNXQXBUUPXJUULUURVPUUPOOX
+      PXAPUUSUUPXLWQUKUUTVNVLVOVSXIWLLZUUMWSUUOXCUVAUULWNWRWRUVAWKWKXIWLWMUVAWK
+      VRUVAVKVLZUVAWRVTVOUVAUUNWTXBXBUVAUULWNUVBVPUVAXBVTVOVSWAWBWC $.
+  $}
+
+  ${
+    $d a b e g $.
+    $d a A $.
+    $d a C $.
+    $d a N $.
+    $d b A $.
+    $d b C $.
+    $d b N $.
+    $d e A $.
+    $d e C $.
+    $d e N $.
+    $d g A $.
+    $d g C $.
+    $d g N $.
+    $( Completeness of ` R0n ` for the atomic formula ` ( A <n C ) ` without
+       free variables:  for every bound assignment it is proved if true and
+       refuted if false in the standard model, by ~ rznsclt and ~ rznsrlt .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndlt $p |- ( ( A e. ( STerm ` N ) /\ C e. ( STerm ` N ) ) -> ( ( FSh
+        ` ( A <n C ) ) = ( A <n C ) -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m
+        NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A <n C ) ) g -> R0n |-n
+        ( ( FRewn ` ( A <n C ) ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` ( A <n C ) ) g -> R0n |-n ( FNeg ` ( ( FRewn ` ( A
+        <n C ) ) ` ( Numn o. e ) ) ) ) ) ) ) $=
+      ( va vb cfv wcel wa co wceq cn0 wbr crzn cprvn wi syl jca adantr cv cress
+      csterm cltn cfsh ccnfld csatn cnumn ccom wn cfneg cmap wral wf ctsh simpr
+      cfrewn simpld elmapi simprd simpl stermelnn0 stermoptshcl fshlt eqtr3d wb
+      fclteq rznsclt rznsrlt ralrimivva id breq12d coeq2d fveq2d imbi12d notbid
+      mpbid eqidd anbi12d biidd cbvral2vw sylib ex ) AEUCHZIZBWDIZJZABUDKZUEHZW
+      HLZCUAZDUAZWHUFMUBKUGHHZNZOUHWKUIZWHUQHZHZPNZQZWNUJZOWQUKHZPNZQZJZDMMULKZ
+      UMCXEUMZWGWJJZFUAZGUAZWMNZOUHXHUIZWPHZPNZQZXJUJZOXLUKHZPNZQZJZGXEUMFXEUMX
+      FXGXSFGXEXEXGXHXEIZXIXEIZJZJZXNXRYCMMXHUNZYAJZWEAUOHZALZJZWFBUOHZBLZJZJZJ
+      ZXNYCYEYLYCYDYAYCXTYDYCXTYAXGYBUPZURXHMMUSRYCXTYAYNUTSYCYHYKYCWEYGXGWEYBW
+      GWEWJWEWFVATZTXGYGYBXGYGYJXGYFYIUDKZWHLZYGYJJZXGWIYPWHXGAMIZBMIZJZYFMIZYI
+      MIZJZJWIYPLXGUUAUUDXGYSYTXGWEYSYOAEVBRXGWFYTWGWFWJWEWFUPTZBEVBRSZXGUUBUUC
+      XGYFWDIZUUBXGWEUUGYOAEVCRYFEVBRXGYIWDIZUUCXGWFUUHUUEBEVCRYIEVBRSZSABVDRWG
+      WJUPVEXGUUDUUAJYQYRVFXGUUDUUAUUIUUFSYFYIABVGRVQZURTSYCWFYJXGWFYBUUETXGYJY
+      BXGYGYJUUJUTTSSSZABXHXIEVHRYCYMXRUUKABXHXIEVIRSVJXSXDWKXIWMNZWRQZUULUJZXB
+      QZJFGCDXEXEXHWKLZXNUUMXRUUOUUPXJUULXMWRUUPXHWKXIXIWMUUPVKZUUPXIVRVLZUUPOO
+      XLWQPUUPOVRZUUPXKWOWPUUPXHWKUHUUQVMVNZVLVOUUPXOUUNXQXBUUPXJUULUURVPUUPOOX
+      PXAPUUSUUPXLWQUKUUTVNVLVOVSXIWLLZUUMWSUUOXCUVAUULWNWRWRUVAWKWKXIWLWMUVAWK
+      VRUVAVKVLZUVAWRVTVOUVAUUNWTXBXBUVAUULWNUVBVPUVAXBVTVOVSWAWBWC $.
+  $}
+
+  ${
+    $d a b e g $.
+    $d a A $.
+    $d a C $.
+    $d a N $.
+    $d b A $.
+    $d b C $.
+    $d b N $.
+    $d e A $.
+    $d e C $.
+    $d e N $.
+    $d g A $.
+    $d g C $.
+    $d g N $.
+    $( Completeness of ` R0n ` for the atomic formula ` ( A -.<n C ) `
+       without free variables:  for every bound assignment it is proved if true
+       and refuted if false in the standard model, by ~ rznscnlt and ~ rznsrnlt
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndnlt $p |- ( ( A e. ( STerm ` N ) /\ C e. ( STerm ` N ) ) -> ( ( FSh
+        ` ( A -.<n C ) ) = ( A -.<n C ) -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0
+        ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A -.<n C ) ) g -> R0n
+        |-n ( ( FRewn ` ( A -.<n C ) ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn `
+        ( CCfld |`s NN0 ) ) ` ( A -.<n C ) ) g -> R0n |-n ( FNeg ` ( ( FRewn `
+        ( A -.<n C ) ) ` ( Numn o. e ) ) ) ) ) ) ) $=
+      ( va vb cfv wcel wa co wceq cn0 wbr crzn cprvn wi syl jca adantr cnltn cv
+      csterm cfsh ccnfld cress csatn cnumn ccom cfrewn wn cfneg cmap wral simpr
+      wf ctsh simpld elmapi simprd simpl stermelnn0 stermoptshcl fshnlt fcnlteq
+      eqtr3d wb mpbid rznscnlt rznsrnlt ralrimivva eqidd breq12d coeq2d imbi12d
+      id fveq2d notbid anbi12d biidd cbvral2vw sylib ex ) AEUCHZIZBWDIZJZABUAKZ
+      UDHZWHLZCUBZDUBZWHUEMUFKUGHHZNZOUHWKUIZWHUJHZHZPNZQZWNUKZOWQULHZPNZQZJZDM
+      MUMKZUNCXEUNZWGWJJZFUBZGUBZWMNZOUHXHUIZWPHZPNZQZXJUKZOXLULHZPNZQZJZGXEUNF
+      XEUNXFXGXSFGXEXEXGXHXEIZXIXEIZJZJZXNXRYCMMXHUPZYAJZWEAUQHZALZJZWFBUQHZBLZ
+      JZJZJZXNYCYEYLYCYDYAYCXTYDYCXTYAXGYBUOZURXHMMUSRYCXTYAYNUTSYCYHYKYCWEYGXG
+      WEYBWGWEWJWEWFVATZTXGYGYBXGYGYJXGYFYIUAKZWHLZYGYJJZXGWIYPWHXGAMIZBMIZJZYF
+      MIZYIMIZJZJWIYPLXGUUAUUDXGYSYTXGWEYSYOAEVBRXGWFYTWGWFWJWEWFUOTZBEVBRSZXGU
+      UBUUCXGYFWDIZUUBXGWEUUGYOAEVCRYFEVBRXGYIWDIZUUCXGWFUUHUUEBEVCRYIEVBRSZSAB
+      VDRWGWJUOVFXGUUDUUAJYQYRVGXGUUDUUAUUIUUFSYFYIABVERVHZURTSYCWFYJXGWFYBUUET
+      XGYJYBXGYGYJUUJUTTSSSZABXHXIEVIRYCYMXRUUKABXHXIEVJRSVKXSXDWKXIWMNZWRQZUUL
+      UKZXBQZJFGCDXEXEXHWKLZXNUUMXRUUOUUPXJUULXMWRUUPXHWKXIXIWMUUPVPZUUPXIVLVMZ
+      UUPOOXLWQPUUPOVLZUUPXKWOWPUUPXHWKUHUUQVNVQZVMVOUUPXOUUNXQXBUUPXJUULUURVRU
+      UPOOXPXAPUUSUUPXLWQULUUTVQVMVOVSXIWLLZUUMWSUUOXCUVAUULWNWRWRUVAWKWKXIWLWM
+      UVAWKVLUVAVPVMZUVAWRVTVOUVAUUNWTXBXBUVAUULWNUVBVRUVAXBVTVOVSWAWBWC $.
+  $}
+
+  ${
+    $d a b e g $.
+    $( Completeness of ` R0n ` for the constant ` T.n ` :  it is true in the
+       standard model under every assignment, and it is proved by ~ prvntop .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndtop $p |- ( ( FSh ` T.n ) = T.n -> A. e e. ( NN0 ^m NN0 ) A. g e. (
+        NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` T.n ) g -> R0n |-n
+        ( ( FRewn ` T.n ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s
+        NN0 ) ) ` T.n ) g -> R0n |-n ( FNeg ` ( ( FRewn ` T.n ) ` ( Numn o. e )
+        ) ) ) ) ) $=
+      ( va vb ctopn0 cfv wceq cv cn0 wbr crzn cprvn wi wa wral wcel cvv breq12d
+      syl imbi12d cfsh ccnfld cress co csatn cnumn ccom cfrewn cfneg cmap rznex
+      wn a1i prvntop cc0 csterm simpr simpld rznsnumf rznsmap frewntop breqtrrd
+      wf elmapi a1d cbs stdnmap eleqtrdi simprd wb ovex satntopb mpbird pm2.24d
+      jca ralrimivva eqidd coeq2d fveq2d notbid anbi12d biidd cbvral2vw sylib
+      id ) EUAFEGZCHZDHZEUBIUCUDZUEFFZJZKUFWGUGZEUHFZFZLJZMZWKULZKWNUIFZLJZMZNZ
+      DIIUJUDZOCXBOAHZBHZWJJZKUFXCUGZWMFZLJZMZXEULZKXGUIFZLJZMZNZBXBOAXBOWFXACD
+      XBXBWFWGXBPZWHXBPZNZNZWPWTXRWOWKXRKEWNLXRKQPZKELJXSXRUKUMKQUNSXRWLXBPZWNE
+      GXRIUOUPFWLVCZXTXRIIWGVCZYAXRXOYBXRXOXPWFXQUQZURZWGIIVDSWGUSSWLUOUTSWLVAS
+      VBVEXRWKWSXRWKWGWIVFFIUJUDZPZWHYEPZNZXRYFYGXRWGXBYEYDVGVHXRWHXBYEXRXOXPYC
+      VIVGVHVOXRWIQPZWKYHVJYIXRUBIUCVKUMWGWHQWIVLSVMVNVOVPXAXNXCWHWJJZXHMZYJULZ
+      XLMZNCDABXBXBWGXCGZWPYKWTYMYNWKYJWOXHYNWGXCWHWHWJYNWEZYNWHVQRZYNKKWNXGLYN
+      KVQZYNWLXFWMYNWGXCUFYOVRVSZRTYNWQYLWSXLYNWKYJYPVTYNKKWRXKLYQYNWNXGUIYRVSR
+      TWAWHXDGZYKXIYMXMYSYJXEXHXHYSXCXCWHXDWJYSXCVQYSWERZYSXHWBTYSYLXJXLXLYSYJX
+      EYTVTYSXLWBTWAWCWD $.
+  $}
+
+  ${
+    $d a b e g $.
+    $( Completeness of ` R0n ` for the constant ` F.n ` :  it is false in
+       the standard model under every assignment, and its negation ` T.n ` is
+       proved by ~ prvntop .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndbot $p |- ( ( FSh ` F.n ) = F.n -> A. e e. ( NN0 ^m NN0 ) A. g e. (
+        NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` F.n ) g -> R0n |-n
+        ( ( FRewn ` F.n ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s
+        NN0 ) ) ` F.n ) g -> R0n |-n ( FNeg ` ( ( FRewn ` F.n ) ` ( Numn o. e )
+        ) ) ) ) ) $=
+      ( va vb cbotn0 cfv wceq cv cn0 wbr crzn cprvn wi cfneg wa wral cvv ctopn0
+      wcel syl cfsh ccnfld cress csatn cnumn ccom cfrewn cmap ovex a1i satnbotb
+      co wn pm2.21d rznex prvntop cc0 csterm wf simpld elmapi rznsnumf frewnbot
+      simpr rznsmap fveq2d fnegbot eqtrd breqtrrd a1d jca ralrimivva id breq12d
+      eqidd coeq2d imbi12d notbid anbi12d biidd cbvral2vw sylib ) EUAFEGZCHZDHZ
+      EUBIUCULZUDFFZJZKUEWDUFZEUGFZFZLJZMZWHUMZKWKNFZLJZMZOZDIIUHULZPCWSPAHZBHZ
+      WGJZKUEWTUFZWJFZLJZMZXBUMZKXDNFZLJZMZOZBWSPAWSPWCWRCDWSWSWCWDWSSZWEWSSZOZ
+      OZWMWQXOWHWLXOWFQSZWNXPXOUBIUCUIUJWDWEQWFUKTUNXOWPWNXOKRWOLXOKQSZKRLJXQXO
+      UOUJKQUPTXOWOENFZRXOWKENXOWIWSSZWKEGXOIUQURFWIUSZXSXOIIWDUSZXTXOXLYAXOXLX
+      MWCXNVDUTWDIIVATWDVBTWIUQVETWIVCTVFXRRGXOVGUJVHVIVJVKVLWRXKWTWEWGJZXEMZYB
+      UMZXIMZOCDABWSWSWDWTGZWMYCWQYEYFWHYBWLXEYFWDWTWEWEWGYFVMZYFWEVOVNZYFKKWKX
+      DLYFKVOZYFWIXCWJYFWDWTUEYGVPVFZVNVQYFWNYDWPXIYFWHYBYHVRYFKKWOXHLYIYFWKXDN
+      YJVFVNVQVSWEXAGZYCXFYEXJYKYBXBXEXEYKWTWTWEXAWGYKWTVOYKVMVNZYKXEVTVQYKYDXG
+      XIXIYKYBXBYLVRYKXIVTVQVSWAWB $.
+  $}
+
+  ${
+    $d a b e g $.
+    $d a N $.
+    $d a P $.
+    $d a Q $.
+    $d b N $.
+    $d b P $.
+    $d b Q $.
+    $d e N $.
+    $d e P $.
+    $d e Q $.
+    $d g N $.
+    $d g P $.
+    $d g Q $.
+    $( Completeness of ` R0n ` for a conjunction of bounded formulas with
+       the completeness property:  the parts have no free variables when the
+       conjunction has none, by ~ fcaneq , and the proofs or refutations of the
+       parts combine, by ~ prvnlani , ~ eqthnpor1 and ~ eqthnpor2 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndan $p |- ( ( ( N Delta0n P /\ ( ( FSh ` P ) = P -> A. e e. ( NN0 ^m
+        NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` P )
+        g -> R0n |-n ( ( FRewn ` P ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` P ) g -> R0n |-n ( FNeg ` ( ( FRewn ` P ) ` ( Numn
+        o. e ) ) ) ) ) ) ) /\ ( N Delta0n Q /\ ( ( FSh ` Q ) = Q -> A. e e. (
+        NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` Q ) g -> R0n |-n ( ( FRewn ` Q ) ` ( Numn o. e ) ) ) /\ ( -. e ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` Q ) g -> R0n |-n ( FNeg ` ( ( FRewn ` Q )
+        ` ( Numn o. e ) ) ) ) ) ) ) ) -> ( ( FSh ` ( P /\n Q ) ) = ( P /\n Q )
+        -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` ( P /\n Q ) ) g -> R0n |-n ( ( FRewn ` ( P /\n Q )
+        ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( P
+        /\n Q ) ) g -> R0n |-n ( FNeg ` ( ( FRewn ` ( P /\n Q ) ) ` ( Numn o. e
+        ) ) ) ) ) ) ) $=
+      ( wbr cfv wceq cn0 crzn cprvn wi wn cfneg wcel syl adantr breq12d imbi12d
+      wa va vb cdelta0n cfsh cv ccnfld cress co csatn cnumn ccom cmap wral cann
+      cfrewn cc0 csform wss rznss csterm wf simpl simpld delta0nsf simprd simpr
+      w3a a1i elmapi rznsnumf jca frewncl wb cvv ovex sformss sseldd 3jca mpbid
+      satnanb sformopshcl fshan eqtr3d fcaneq mpd id eqidd coeq2d fveq2d notbid
+      anbi12d biidd rspc2v sylc prvnlani rznsmap frewnan breqtrrd ex corn mtbid
+      ianor sylib sfnegcl eqthnpor1 rznex eqthnpor2 jaod fnegan eqtrd cbvral2vw
+      wo ralrimivva ) EAUCFZAUDGZAHZCUEZDUEZAUFIUGUHZUIGZGZFZJUJXQUKZAUOGZGZKFZ
+      LZYBMZJYENGZKFZLZTZDIIULUHZUMCYMUMZLZTZEBUCFZBUDGZBHZXQXRBXTGZFZJYCBUOGZG
+      ZKFZLZUUAMZJUUCNGZKFZLZTZDYMUMCYMUMZLZTZTZABUNUHZUDGZUUOHZXQXRUUOXTGZFZJY
+      CUUOUOGZGZKFZLZUUSMZJUVANGZKFZLZTZDYMUMCYMUMZUUNUUQTZUAUEZUBUEZUURFZJUJUV
+      KUKZUUTGZKFZLZUVMMZJUVONGZKFZLZTZUBYMUMUAYMUMUVIUVJUWBUAUBYMYMUVJUVKYMOZU
+      VLYMOZTZTZUVQUWAUWFUVMUVPUWFUVMTZJUVNYDGZUVNUUBGZUNUHZUVOKUWGJUPUQGZURZUW
+      HUWKOZUWIUWKOZTZJUWHKFZJUWIKFZTZVGJUWJKFUWGUWLUWOUWRUWLUWGUSVHUWGUWMUWNUW
+      FUWMUVMUWFAEUQGZOZIUPUTGUVNVAZTUWMUWFUWTUXAUVJUWTUWEUUNUWTUUQUUNEIOZUWTUU
+      NXNUXBUWTTUUNXNYOYPUUMVBZVCAEVDPVEQZQUWFIIUVKVAZUXAUWFUWCUXEUWFUWCUWDUVJU
+      WEVFZVCUVKIIVIPUVKVJPZVKAUVNUPEVLPZQUWFUWNUVMUWFBUWSOZUXATUWNUWFUXIUXAUVJ
+      UXIUWEUUNUXIUUQUUNUXBUXIUUNYQUXBUXITUUNYQUULYPUUMVFZVCBEVDPVEQZQUXGVKBUVN
+      UPEVLPZQVKUWGUWPUWQUWGUVKUVLYAFZUWPUWGUXMUVKUVLYTFZUWGUVMUXMUXNTZUWFUVMVF
+      UWFUVMUXOVMZUVMUWFXSVNOZAIOZBIOZVGUXPUWFUXQUXRUXSUXQUWFUFIUGVOVHUVJUXRUWE
+      UVJUWSIAUWSIURUVJEVPVHZUXDVQZQUVJUXSUWEUVJUWSIBUXTUXKVQZQVRAUVKBUVLVNXSVT
+      PZQVSZVCUWFUXMUWPLZUVMUWFUYEUXMMZJUWHNGZKFZLZUWFUWEYNUYEUYITZUXFUVJYNUWEU
+      VJXPYNUVJXPYSUVJXOYRUNUHZUUOHZXPYSTZUVJUUPUYKUUOUVJUXRUXSTZXOIOZYRIOZTZTU
+      UPUYKHUVJUYNUYQUVJUXRUXSUYAUYBVKZUVJUYOUYPUVJUWSIXOUXTUVJUWTXOUWSOUXDAEWA
+      PVQUVJUWSIYRUXTUVJUXIYRUWSOUXKBEWAPVQVKZVKABWBPUUNUUQVFWCUVJUYQUYNTUYLUYM
+      VMUVJUYQUYNUYSUYRVKXOYRABWDPVSZVCUUNYOUUQUUNXNYOUXCVEQWEQYLUYJUVKXRYAFZUW
+      PLZVUAMZUYHLZTCDUVKUVLYMYMXQUVKHZYGVUBYKVUDVUEYBVUAYFUWPVUEXQUVKXRXRYAVUE
+      WFZVUEXRWGZRZVUEJJYEUWHKVUEJWGZVUEYCUVNYDVUEXQUVKUJVUFWHZWIZRSVUEYHVUCYJU
+      YHVUEYBVUAVUHWJVUEJJYIUYGKVUIVUEYEUWHNVUKWIRSWKXRUVLHZVUBUYEVUDUYIVULVUAU
+      XMUWPUWPVULUVKUVKXRUVLYAVULUVKWGZVULWFZRZVULUWPWLSVULVUCUYFUYHUYHVULVUAUX
+      MVUOWJVULUYHWLSWKWMWNZVCQWEUWGUXNUWQUWGUXMUXNUYDVEUWFUXNUWQLZUVMUWFVUQUXN
+      MZJUWINGZKFZLZUWFUWEUUKVUQVVATZUXFUVJUUKUWEUVJYSUUKUVJXPYSUYTVEUUNUULUUQU
+      UNYQUULUXJVEQWEQUUJVVBUVKXRYTFZUWQLZVVCMZVUTLZTCDUVKUVLYMYMVUEUUEVVDUUIVV
+      FVUEUUAVVCUUDUWQVUEXQUVKXRXRYTVUFVUGRZVUEJJUUCUWIKVUIVUEYCUVNUUBVUJWIZRSV
+      UEUUFVVEUUHVUTVUEUUAVVCVVGWJVUEJJUUGVUSKVUIVUEUUCUWINVVHWIRSWKVULVVDVUQVV
+      FVVAVULVVCUXNUWQUWQVULUVKUVKXRUVLYTVUMVUNRZVULUWQWLSVULVVEVURVUTVUTVULVVC
+      UXNVVIWJVULVUTWLSWKWMWNZVCQWEVKVRUWHUWIJWOPUWFUVOUWJHZUVMUWFUVNYMOZUYNUWH
+      IOZUWIIOZTZVGVVKUWFVVLUYNVVOUWFUXAVVLUXGUVNUPWPPUVJUYNUWEUYRQUWFVVMVVNUWF
+      UWKIUWHUWKIURUWFUPVPVHZUXHVQUWFUWKIUWIVVPUXLVQVKZVRABUVNWQPZQWRWSUWFUVRUV
+      TUWFUVRTZJUYGVUSWTUHZUVSKVVSUYFVURXLZJVVTKFZVVSUXOMVWAVVSUVMUXOUWFUVRVFUW
+      FUXPUVRUYCQXAUXMUXNXBXCVVSUYFVWBVURVVSUYFVWBVVSUYFTZUWLVUSUWKOZUYHVGVWBVW
+      CUWLVWDUYHUWLVWCUSVHVVSVWDUYFUWFVWDUVRUWFUWNVWDUXLUWIUPXDPQQVWCUYFUYHVVSU
+      YFVFVVSUYIUYFUWFUYIUVRUWFUYEUYIVUPVEQQWEVRUYGVUSJXEPWSVVSVURVWBVVSVURTZJV
+      NOZUYGUWKOZVUTVGVWBVWEVWFVWGVUTVVSVWFVURUWFVWFUVRVWFUWFXFVHQQVVSVWGVURUWF
+      VWGUVRUWFUWMVWGUXHUWHUPXDPQQVWEVURVUTVVSVURVFVVSVVAVURUWFVVAUVRUWFVUQVVAV
+      VJVEQQWEVRUYGVUSJVNXGPWSXHWEUWFUVSVVTHUVRUWFUVSUWJNGZVVTUWFUVOUWJNVVRWIUW
+      FVVOVWHVVTHVVQUWHUWIXIPXJQWRWSVKXMUWBUVHXQUVLUURFZUVBLZVWIMZUVFLZTUAUBCDY
+      MYMUVKXQHZUVQVWJUWAVWLVWMUVMVWIUVPUVBVWMUVKXQUVLUVLUURVWMWFZVWMUVLWGRZVWM
+      JJUVOUVAKVWMJWGZVWMUVNYCUUTVWMUVKXQUJVWNWHWIZRSVWMUVRVWKUVTUVFVWMUVMVWIVW
+      OWJVWMJJUVSUVEKVWPVWMUVOUVANVWQWIRSWKUVLXRHZVWJUVCVWLUVGVWRVWIUUSUVBUVBVW
+      RXQXQUVLXRUURVWRXQWGVWRWFRZVWRUVBWLSVWRVWKUVDUVFUVFVWRVWIUUSVWSWJVWRUVFWL
+      SWKXKXCWS $.
+  $}
+
+  ${
+    $d a b e g $.
+    $d a N $.
+    $d a P $.
+    $d a Q $.
+    $d b N $.
+    $d b P $.
+    $d b Q $.
+    $d e N $.
+    $d e P $.
+    $d e Q $.
+    $d g N $.
+    $d g P $.
+    $d g Q $.
+    $( Completeness of ` R0n ` for a disjunction of bounded formulas with
+       the completeness property:  the parts have no free variables when the
+       disjunction has none, by ~ fcoreq , and the proofs or refutations of the
+       parts combine, by ~ prvnlani , ~ eqthnpor1 and ~ eqthnpor2 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndor $p |- ( ( ( N Delta0n P /\ ( ( FSh ` P ) = P -> A. e e. ( NN0 ^m
+        NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` P )
+        g -> R0n |-n ( ( FRewn ` P ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` P ) g -> R0n |-n ( FNeg ` ( ( FRewn ` P ) ` ( Numn
+        o. e ) ) ) ) ) ) ) /\ ( N Delta0n Q /\ ( ( FSh ` Q ) = Q -> A. e e. (
+        NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` Q ) g -> R0n |-n ( ( FRewn ` Q ) ` ( Numn o. e ) ) ) /\ ( -. e ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` Q ) g -> R0n |-n ( FNeg ` ( ( FRewn ` Q )
+        ` ( Numn o. e ) ) ) ) ) ) ) ) -> ( ( FSh ` ( P \/n Q ) ) = ( P \/n Q )
+        -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` ( P \/n Q ) ) g -> R0n |-n ( ( FRewn ` ( P \/n Q )
+        ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( P
+        \/n Q ) ) g -> R0n |-n ( FNeg ` ( ( FRewn ` ( P \/n Q ) ) ` ( Numn o. e
+        ) ) ) ) ) ) ) $=
+      ( wbr cfv wceq cn0 crzn cprvn wi wn cfneg wcel syl adantr breq12d imbi12d
+      wa va vb cdelta0n cfsh cv ccnfld cress co csatn cnumn ccom cmap wral corn
+      cfrewn wo simpr wb cvv w3a ovex a1i csform sformss simpl simpld delta0nsf
+      wss simprd sseldd 3jca satnorb mpbid cc0 rznss csterm elmapi rznsnumf jca
+      wf frewncl sformopshcl fshor eqtr3d fcoreq mpd eqidd coeq2d fveq2d notbid
+      id anbi12d biidd rspc2v sylc eqthnpor1 ex rznex eqthnpor2 rznsmap frewnor
+      jaod breqtrrd cann mtbid ioran sylib prvnlani fnegor ralrimivva cbvral2vw
+      sfnegcl eqtrd ) EAUCFZAUDGZAHZCUEZDUEZAUFIUGUHZUIGZGZFZJUJXQUKZAUOGZGZKFZ
+      LZYBMZJYENGZKFZLZTZDIIULUHZUMCYMUMZLZTZEBUCFZBUDGZBHZXQXRBXTGZFZJYCBUOGZG
+      ZKFZLZUUAMZJUUCNGZKFZLZTZDYMUMCYMUMZLZTZTZABUNUHZUDGZUUOHZXQXRUUOXTGZFZJY
+      CUUOUOGZGZKFZLZUUSMZJUVANGZKFZLZTZDYMUMCYMUMZUUNUUQTZUAUEZUBUEZUURFZJUJUV
+      KUKZUUTGZKFZLZUVMMZJUVONGZKFZLZTZUBYMUMUAYMUMUVIUVJUWBUAUBYMYMUVJUVKYMOZU
+      VLYMOZTZTZUVQUWAUWFUVMUVPUWFUVMTZJUVNYDGZUVNUUBGZUNUHZUVOKUWGUVKUVLYAFZUV
+      KUVLYTFZUPZJUWJKFZUWGUVMUWMUWFUVMUQUWFUVMUWMURZUVMUWFXSUSOZAIOZBIOZUTUWOU
+      WFUWPUWQUWRUWPUWFUFIUGVAVBUVJUWQUWEUVJEVCGZIAUWSIVHUVJEVDVBZUUNAUWSOZUUQU
+      UNEIOZUXAUUNXNUXBUXATUUNXNYOYPUUMVEZVFAEVGPVIQZVJZQUVJUWRUWEUVJUWSIBUWTUU
+      NBUWSOZUUQUUNUXBUXFUUNYQUXBUXFTUUNYQUULYPUUMUQZVFBEVGPVIQZVJZQVKAUVKBUVLU
+      SXSVLPZQVMUWGUWKUWNUWLUWGUWKUWNUWGUWKTZJVNVCGZVHZUWIUXLOZJUWHKFZUTUWNUXKU
+      XMUXNUXOUXMUXKVOVBUWGUXNUWKUWFUXNUVMUWFUXFIVNVPGUVNVTZTUXNUWFUXFUXPUVJUXF
+      UWEUXHQUWFIIUVKVTZUXPUWFUWCUXQUWFUWCUWDUVJUWEUQZVFUVKIIVQPUVKVRPZVSBUVNVN
+      EWAPZQQUXKUWKUXOUWGUWKUQUWGUWKUXOLZUWKUWFUYAUVMUWFUYAUWKMZJUWHNGZKFZLZUWF
+      UWEYNUYAUYETZUXRUVJYNUWEUVJXPYNUVJXPYSUVJXOYRUNUHZUUOHZXPYSTZUVJUUPUYGUUO
+      UVJUWQUWRTZXOIOZYRIOZTZTUUPUYGHUVJUYJUYMUVJUWQUWRUXEUXIVSZUVJUYKUYLUVJUWS
+      IXOUWTUVJUXAXOUWSOUXDAEWBPVJUVJUWSIYRUWTUVJUXFYRUWSOUXHBEWBPVJVSZVSABWCPU
+      UNUUQUQWDUVJUYMUYJTUYHUYIURUVJUYMUYJUYOUYNVSXOYRABWEPVMZVFUUNYOUUQUUNXNYO
+      UXCVIQWFQYLUYFUVKXRYAFZUXOLZUYQMZUYDLZTCDUVKUVLYMYMXQUVKHZYGUYRYKUYTVUAYB
+      UYQYFUXOVUAXQUVKXRXRYAVUAWKZVUAXRWGZRZVUAJJYEUWHKVUAJWGZVUAYCUVNYDVUAXQUV
+      KUJVUBWHZWIZRSVUAYHUYSYJUYDVUAYBUYQVUDWJVUAJJYIUYCKVUEVUAYEUWHNVUGWIRSWLX
+      RUVLHZUYRUYAUYTUYEVUHUYQUWKUXOUXOVUHUVKUVKXRUVLYAVUHUVKWGZVUHWKZRZVUHUXOW
+      MSVUHUYSUYBUYDUYDVUHUYQUWKVUKWJVUHUYDWMSWLWNWOZVFQQWFVKUWHUWIJWPPWQUWGUWL
+      UWNUWGUWLTZJUSOZUWHUXLOZJUWIKFZUTUWNVUMVUNVUOVUPUWGVUNUWLUWFVUNUVMVUNUWFW
+      RVBQQUWGVUOUWLUWFVUOUVMUWFUXAUXPTVUOUWFUXAUXPUVJUXAUWEUXDQUXSVSAUVNVNEWAP
+      ZQQVUMUWLVUPUWGUWLUQUWGUWLVUPLZUWLUWFVURUVMUWFVURUWLMZJUWINGZKFZLZUWFUWEU
+      UKVURVVBTZUXRUVJUUKUWEUVJYSUUKUVJXPYSUYPVIUUNUULUUQUUNYQUULUXGVIQWFQUUJVV
+      CUVKXRYTFZVUPLZVVDMZVVALZTCDUVKUVLYMYMVUAUUEVVEUUIVVGVUAUUAVVDUUDVUPVUAXQ
+      UVKXRXRYTVUBVUCRZVUAJJUUCUWIKVUEVUAYCUVNUUBVUFWIZRSVUAUUFVVFUUHVVAVUAUUAV
+      VDVVHWJVUAJJUUGVUTKVUEVUAUUCUWINVVIWIRSWLVUHVVEVURVVGVVBVUHVVDUWLVUPVUPVU
+      HUVKUVKXRUVLYTVUIVUJRZVUHVUPWMSVUHVVFVUSVVAVVAVUHVVDUWLVVJWJVUHVVAWMSWLWN
+      WOZVFQQWFVKUWHUWIJUSWSPWQXBWFUWFUVOUWJHZUVMUWFUVNYMOZUYJUWHIOZUWIIOZTZUTV
+      VLUWFVVMUYJVVPUWFUXPVVMUXSUVNVNWTPUVJUYJUWEUYNQUWFVVNVVOUWFUXLIUWHUXLIVHU
+      WFVNVDVBZVUQVJUWFUXLIUWIVVQUXTVJVSZVKABUVNXAPZQXCWQUWFUVRUVTUWFUVRTZJUYCV
+      UTXDUHZUVSKVVTUXMUYCUXLOZVUTUXLOZTZUYDVVATZUTJVWAKFVVTUXMVWDVWEUXMVVTVOVB
+      VVTVWBVWCUWFVWBUVRUWFVUOVWBVUQUWHVNXLPQUWFVWCUVRUWFUXNVWCUXTUWIVNXLPQVSVV
+      TUYDVVAVVTUYBUYDVVTUYBVUSVVTUWMMUYBVUSTVVTUVMUWMUWFUVRUQUWFUWOUVRUXJQXEUW
+      KUWLXFXGZVFUWFUYEUVRUWFUYAUYEVULVIQWFVVTVUSVVAVVTUYBVUSVWFVIUWFVVBUVRUWFV
+      URVVBVVKVIQWFVSVKUYCVUTJXHPUWFUVSVWAHUVRUWFUVSUWJNGZVWAUWFUVOUWJNVVSWIUWF
+      VVPVWGVWAHVVRUWHUWIXIPXMQXCWQVSXJUWBUVHXQUVLUURFZUVBLZVWHMZUVFLZTUAUBCDYM
+      YMUVKXQHZUVQVWIUWAVWKVWLUVMVWHUVPUVBVWLUVKXQUVLUVLUURVWLWKZVWLUVLWGRZVWLJ
+      JUVOUVAKVWLJWGZVWLUVNYCUUTVWLUVKXQUJVWMWHWIZRSVWLUVRVWJUVTUVFVWLUVMVWHVWN
+      WJVWLJJUVSUVEKVWOVWLUVOUVANVWPWIRSWLUVLXRHZVWIUVCVWKUVGVWQVWHUUSUVBUVBVWQ
+      XQXQUVLXRUURVWQXQWGVWQWKRZVWQUVBWMSVWQVWJUVDUVFUVFVWQVWHUUSVWRWJVWQUVFWMS
+      WLXKXGWQ $.
+  $}
+
+  ${
+    $( If the shift ` TSh ` fixes ` ( TBSh `` A ) ` , as it does for the
+       bound of a bounded quantifier without free variables, then the numeral
+       instance of the semiterm ` A ` is a ground term.  Uses ~ trewnxlift and
+       ~ eqthnptbsh , and avoids the injectivity of ` TBSh ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rzndgnd $p |- ( ( E : NN0 --> NN0 /\ A e. ( STerm ` N ) /\ ( TSh ` (
+        TBSh ` A ) ) = ( TBSh ` A ) ) -> ( ( ( TRewn ` ( Numn o. E ) ) ` A ) e.
+        ( STerm ` 0 ) /\ ( TSh ` ( ( TRewn ` ( Numn o. E ) ) ` A ) ) = ( (
+        TRewn ` ( Numn o. E ) ) ` A ) ) ) $=
+      ( cn0 wf csterm cfv wcel ctbsh ctsh wceq ccom ctrewn cc0 wa syl jca eqtrd
+      trewncl eqtr3d w3a cnumn simp2 simp1 rznsnumf trewnxtsh rznsnumtsh fveq2d
+      fveq1d stermoptshcl eqthnptbsh cbvar cconsn co trewnxlift stermoptshtbsh
+      simp3 ) DDBEZACFGZHZAIGZJGZVAKZUAZAUBBLZMGZGZNFGZHZVGJGZVGKVDUTDVHVEEZOZV
+      IVDUTVKURUTVCUCZVDURVKURUTVCUDZBUEPZQZAVENCSPZVDVJAJGZVFGZVGVDVJVRJVELZMG
+      ZGZVSVDVLVJWBKVPAVENCUFPVDVRWAVFVDVTVEMVDURVTVEKVNBUGPUHUIRVDVSVGIGZVGVDV
+      SIGZVSWCVDVSVHHZWDVSKVDVRUSHZVKOZWEVDWFVKVDUTWFVMACUJPVOQZVRVENCSPVSUKPVD
+      WDVANULGIVELUMUNMGZGZWCVDVRIGZWIGZWDWJVDWGWLWDKWHVRVENCUOPVDWKVAWIVDVBWKV
+      AVDUTVBWKKVMACUPPURUTVCUQTUHTVDVLWJWCKVPAVENCUOPRTVDVIWCVGKVQVGUKPRRQ $.
+  $}
+
+  ${
+    $( Under the hypothesis of ~ rzndgnd , ` R0n ` proves that the numeral
+       instance of ` A ` equals the numeral of its value, by ~ rzntnum and ~
+       rznsgval .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndgnum $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ A e. (
+        STerm ` N ) /\ ( TSh ` ( TBSh ` A ) ) = ( TBSh ` A ) ) -> R0n |-n ( ( (
+        TRewn ` ( Numn o. E ) ) ` A ) =n ( Numn ` ( E ( ( TValn ` ( CCfld |`s
+        NN0 ) ) ` A ) F ) ) ) ) $=
+      ( cn0 co wcel csterm cfv ctsh wceq w3a crzn cnumn ceqn cprvn cvv jca syl
+      wa wf cmap ctbsh ctrewn ccnfld cress ctvaln cc0 wbr simp1 simpld wb nn0ex
+      ccom a1i elmapg mpbird simprd simp2 simp3 rzndgnd rzntnum rznsgval fveq2d
+      3jca oveq2d breqtrd ) EEBUAZCEEUBFZGZTZADHIGZAUCIZJIVMKZLZMANBUNUDIIZBCVP
+      UEEUFFUGIZIFZNIZOFZVPBCAVQIFZNIZOFPVOBVIGZVJTZVPUHHIGVPJIVPKTZTMVTPUIVOWD
+      WEVOWCVJVOWCVHVOVHVJVKVLVNUJZUKZVOEQGZWHTWCVHULVOWHWHWHVOUMUOZWIREEBQQUPS
+      UQVOVHVJWFURRZVOVHVLVNLWEVOVHVLVNWGVKVLVNUSZVKVLVNUTVEABDVASRVPBCVBSVOVSW
+      BVPOVOVRWANVOVHVLWDLVRWAKVOVHVLWDWGWKWJVEABBCDVCSVDVFVG $.
+  $}
+
+  ${
+    $d i j x $.
+    $d i A $.
+    $d i B $.
+    $d i E $.
+    $d i K $.
+    $d i N $.
+    $d j A $.
+    $d j B $.
+    $d j E $.
+    $d j K $.
+    $d j N $.
+    $d x A $.
+    $d x B $.
+    $d x E $.
+    $d x K $.
+    $d x N $.
+    $( Proof of a bounded universal statement in ` R0n ` :  if the bound ` A
+       ` has a ground numeral instance provably equal to the numeral of ` K ` ,
+       and the body ` B ` , without free variables, is proved at every numeral
+       less than ` K ` , then the numeral instance of the bounded universal
+       statement is proved.  Uses the generalization rule ~ prvnqgen , the
+       bounded quantifier rule ~ rznsbql and the Leibniz rule ~ prvnlerwp .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndall $p |- ( ( ( E : NN0 --> NN0 /\ A e. ( STerm ` N ) /\ K e. NN0 )
+        /\ ( B e. ( SForm ` ( N + 1 ) ) /\ ( FSh ` B ) = B ) /\ ( ( TSh ` ( (
+        TRewn ` ( Numn o. E ) ) ` A ) ) = ( ( TRewn ` ( Numn o. E ) ) ` A ) /\
+        R0n |-n ( ( ( TRewn ` ( Numn o. E ) ) ` A ) =n ( Numn ` K ) ) /\ A. x
+        e. ( 0 ..^ K ) R0n |-n ( ( FRewn ` B ) ` ( ( Numn ` x ) Consn ( Numn o.
+        E ) ) ) ) ) -> R0n |-n ( ( FRewn ` ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh
+        ` A ) ) \/n B ) ) ) ` ( Numn o. E ) ) ) $=
+      ( cn0 cfv wcel w3a co wceq wa crzn cprvn wbr cc0 syl jca adantr vi csterm
+      vj wf c1 caddc csform cfsh cnumn ccom ctrewn ctsh ceqn cconsn cfrewn cfzo
+      wral cbvar ctbsh cnltn corn caln csentn wss cfvar cfsubst rznsent a1i clt
+      cv 0nn0 nn0p1gt0 peano2nn0 stermbvar mpbird simp1 simp2d rznsnumf trewncl
+      wb simp1d stermoptbshcl stermelnn0 3jca sformnlt simp2 frewnliftf frewncl
+      simpld sformss sseldd sformor 0p1e1 fveq2d eleqtrd cltn cimn csn cun cmap
+      stermfvar cvv fvex nn0ex elmapg consncl elmapi ceqthn eqthnpsflt rzntexth
+      eqthnprefl simp3 rzntextp simprd wi simp3d numnsterm eqthnplt simpr eqidd
+      mpd oveq12d breq12d rspcv sylc elfzonn0 eqthnpsfeq eqthnpsym consn0 eqtrd
+      id breqtrrd wne ffvelcdmd oveq2d breqtrd ralrimiva prvnddedr stermoptshcl
+      sformopshcl rzndconsne pm2.61dane prvnlerwp rznsbql prvndmp fneglt oveq1d
+      cfneg lkndimval tshbvar stermoptshtbsh frewnxfsh frewnxlifttsh rznsnumtsh
+      fshor fshnlt coeq2d fveq12d oveqd rznsalin prvnqgen rznsalsh ) GGDUDZBFUB
+      HIZEGIZJZCFUEUFKZUGHIZCUHHZCLZMZBUIDUJZUKHHZULHZUVMLZNUVMEUIHZUMKZOPZNAVJ
+      ZUIHZUVLUNKZCUOHZHZOPZAQEUPKZUQZJZJZNQURHZUVMUSHZUTKZUWIUSUVLUJZUNKZUWBHZ
+      VAKZVBHZUVLUWIBUSHUTKCVAKVBHUOHHZOUWHNVCVDZUWOUEUGHZIZNQQVEHZUWOUHHZVFHZK
+      ZOPZJNUWPOPUWHUWRUWTUXEUWRUWHVGVHUWHUWOQUEUFKZUGHZUWSUWHUWOUXGIZUWKUXGIZU
+      WNUXGIZMZUWHUXIUXJUWHUXIUWIUXFUBHZIZUWJUXLIZMZUWHUXMUXNUWHUXMQUXFVIPZUWHQ
+      GIZUXPUXQUWHVKVHZQVLRUWHUXFGIZUXQMUXMUXPVTUWHUXSUXQUWHUXQUXSUXRQVMRZUXRSQ
+      UXFVNRVOZUWHUVMQUBHZIZUXNUWHUVDGUYBUVLUDZMUYCUWHUVDUYDUWHUVCUVDUVEUVFUVKU
+      WGVPZVQZUWHUVCUYDUWHUVCUVDUVEUYEWAZDVRRZSBUVLQFVSRZUVMQWBRZSUWHUXSUWIGIZU
+      WJGIZJUXIUXOVTUWHUXSUYKUYLUXTUWHUXMUYKUYAUWIUXFWCRZUWHUXNUYLUYJUWJUXFWCRZ
+      WDUWIUWJUXFWERVOZUWHUVHGUXLUWMUDZMZUXJUWHUVHUYPUWHUVHUVJUVFUVKUWGWFZWIZUW
+      HUYDUYPUYHUVLQWGRSZCUWMUXFUVGWHRZSUWHUXSUWKGIZUWNGIZJUXHUXKVTUWHUXSVUBVUC
+      UXTUWHUXGGUWKUXGGVDUWHUXFWJVHZUYOWKZUWHUXGGUWNVUDVUAWKZWDUWKUWNUXFWLRVOUW
+      HUXFUEUGUXFUELUWHWMVHWNWOUWHNUXAUVMUTKZUXAUVLUNKZUWBHZVAKZUXDOUWHNUXAUVMW
+      PKZVUIWQKZVUJOUWHNVUKWRWSZVUIOPZNVULOPZUWHVUIQUGHZIZVUMUXAUVPWPKZOPZVUMVU
+      RVUIWQKZOPZJVUNUWHVUQVUSVVAUWHUVHGUYBVUHUDZMVUQUWHUVHVVBUYSUWHVUHUYBGWTKZ
+      IZVVBUWHUXAUYBIZUVLVVCIZMZVVDUWHVVEVVFUWHUXQUXQMVVEUWHUXQUXQUXRUXRSQQXARZ
+      UWHVVFUYDUYHUWHUYBXBIZGXBIZMZVVFUYDVTZUWHVVIVVJVVIUWHQUBXCVHVVJUWHXDVHSZU
+      YBGUVLXBXBXEZRVOSZUXAUVLUYBXFRVUHUYBGXGRZSCVUHQUVGWHRZUWHVUMUXAUXAUMKOPZV
+      UMUVQOPZVUMVUKOPZJZVUSUWHVVRVVSVVTUWHXHVUMVDVUMVUPVDMZVVEMVVRUWHVWBVVEUWH
+      VWBVVTUWHVUKVUPIZVWBVVTMUWHVVEUYCMVWCUWHVVEUYCVVHUYISUXAUVMQXIRZVUKXJRZWI
+      ZVVHSUXAVUMXKRUWHUVRVVSUWHUVOUVRUWFUVFUVKUWGXLZVQVUKUVQXMRUWHVWBVVTVWEXNW
+      DUWHVWBVVEVVEMZUYCUVPUYBIZMZMZMVWAVUSXOUWHVWBVWKVWFUWHVWHVWJUWHVVEVVEVVHV
+      VHSUWHUYCVWIUYIUWHUVEUXQMVWIUWHUVEUXQUWHUVCUVDUVEUYEXPZUXRSQEXQRSSSUXAUXA
+      UVMUVPVUMXRRYAUWHNVUTOPZVVAUWHNUXAUAVJZUIHZUMKZVUIWQKOPZUAUWEUQZVWMUWHVWQ
+      UAUWEUWHVWNUWEIZMZNVWPWRWSZVUIOPZVWQVWTVXAVWOUVLUNKZUWBHZOPZVXBVWTNVXDOPZ
+      VXEVWTVWSUWFVXFUWHVWSXSZUWHUWFVWSUWHUVOUVRUWFVWGXPTUWDVXFAVWNUWEUVSVWNLZN
+      NUWCVXDOVXHNXTVXHUWAVXCUWBVXHUVTVWOUVLUVLUNVXHUVSVWNUIVXHYKWNVXHUVLXTYBWN
+      YCYDYEVWPVXDXMRVWTXHVXAVDVXAVUPVDMZUVHGUYBVXCUDZVVBMZMZVXAUCVJZVXCHZVXMVU
+      HHZUMKZOPZUCQUVGUPKZUQZJVXEVXBXOVWTVXIVXLVXSVWTVXIVXAVWPOPZVWTVWPVUPIZVXI
+      VXTMVWTVVEVWOUYBIZMZVYAVWTVVEVYBUWHVVEVWSVVHTZVWTVWNGIZUXQMVYBVWTVYEUXQVW
+      TVWSVYEVXGVWNEYFRUWHUXQVWSUXRTSQVWNXQRZSZUXAVWOQYGRZVWPXJRZWIZVWTUVHVXKUW
+      HUVHVWSUYSTVWTVXJVVBVWTVXCVVCIZVXJVWTVYBVVFMZVYKVWTVYBVVFVYFVWTVVFUYDUWHU
+      YDVWSUYHTZVWTVVKVVLUWHVVKVWSVVMTZVVNRVOSZVWOUVLUYBXFRVXCUYBGXGRZUWHVVBVWS
+      VVPTSSVWTVXQUCVXRVWTVXMVXRIZMZVXQVXMQVYRVXMQLZMZVXAVWOUXAUMKZVXPOVYTVXTVX
+      AWUAOPZVYRVXTVYSVWTVXTVYQVWTVXIVXTVYIXNTTVYTVXIVYCMVXTWUBXOVYTVXIVYCVYRVX
+      IVYSVWTVXIVYQVYJTZTVYRVYCVYSVWTVYCVYQVYGTTSUXAVWOVXAYHRYAVYTVXNVWOVXOUXAU
+      MVYTVXNQVXCHZVWOVYTVXMQVXCVYRVYSXSZWNVYTVYLWUDVWOLVYRVYLVYSVWTVYLVYQVYOTT
+      VWOUVLUYBVVCYIRYJVYTVXOQVUHHZUXAVYTVXMQVUHWUEWNVYTVVGWUFUXALVYRVVGVYSVWTV
+      VGVYQUWHVVGVWSVVOTTTUXAUVLUYBVVCYIRYJYBYLVYRVXMQYMZMZVXAVXNVXNUMKZVXPOWUH
+      VXIVXNUYBIZMVXAWUIOPWUHVXIWUJVYRVXIWUGWUCTWUHGUYBVXMVXCVYRVXJWUGVWTVXJVYQ
+      VYPTTVYRVXMGIZWUGVYRVYQWUKVWTVYQXSVXMUVGYFRTZYNSVXNVXAXKRWUHVXNVXOVXNUMWU
+      HVYBVVEVVFJZWUKWUGMZMVXNVXOLWUHWUMWUNWUHVYBVVEVVFVYRVYBWUGVWTVYBVYQVYFTTV
+      YRVVEWUGVWTVVEVYQVYDTTWUHVVFUYDVYRUYDWUGVWTUYDVYQVYMTTWUHVVKVVLVYRVVKWUGV
+      WTVVKVYQVYNTTVVNRVOWDWUHWUKWUGWULVYRWUGXSSSVWOUXAUVLVXMUYBVVCUUARYOYPUUBY
+      QWDCVUHVXCVXAUCUVGUUCRYAVWTVYAVXBVWQXOVYHVWPVUINYRRYAYQUWHVVEUVEVUQJVWRVW
+      MXOUWHVVEUVEVUQVVHVWLVVQWDVUIUXAUAEUUDRYAVUKVUTXMRWDVURVUIVUMUUERUWHVWCVU
+      NVUOXOVWDVUKVUINYRRYAUWHVULVUKUUHHZVUIVAKZVUJUWHVUKGIZVUIGIZMVULWUPLUWHWU
+      QWURUWHVUPGVUKVUPGVDUWHQWJVHZVWDWKUWHVUPGVUIWUSVVQWKSVUKVUIUUIRUWHWUOVUGV
+      UIVAUWHUXAGIZUVMGIZMWUOVUGLUWHWUTWVAUWHVVEWUTVVHUXAQWCRUWHUYCWVAUYIUVMQWC
+      RSUXAUVMUUFRUUGYJYPUWHUXDQUXAUWOVFHZKZVUJUWHUXCWVBQUXAUWHUXBUWOVFUWHUXBUW
+      KUHHZUWNUHHZVAKZUWOUWHVUBVUCMZWVDGIZWVEGIZMZMUXBWVFLUWHWVGWVJUWHVUBVUCVUE
+      VUFSUWHWVHWVIUWHUXGGWVDVUDUWHUXIWVDUXGIUYOUWKUXFYTRWKUWHUXGGWVEVUDUWHUXJW
+      VEUXGIVUAUWNUXFYTRWKSSUWKUWNUUORUWHWVDUWKWVEUWNVAUWHWVDUWIULHZUWJULHZUTKZ
+      UWKUWHUYKUYLMZWVKGIZWVLGIZMZMWVDWVMLUWHWVNWVQUWHUYKUYLUYMUYNSUWHWVOWVPUWH
+      WVKUXLIZWVOUWHUXMWVRUYAUWIUXFYSRWVKUXFWCRUWHWVLUXLIZWVPUWHUXNWVSUYJUWJUXF
+      YSRWVLUXFWCRSSUWIUWJUUPRUWHWVKUWIWVLUWJUTUWHUXQWVKUWILUXRQUUJRUWHWVLUVNUS
+      HZUWJUWHUYCWVLWVTLUYIUVMQUUKRUWHUVNUVMUSUWHUVOUVRUWFVWGWAWNYJYBYJUWHWVEUL
+      UWMUJZUVIUOHZHZUWNUWHUYQWVEWWCLUYTCUWMUXFUVGUULRUWHWWAUWMWWBUWBUWHUVICUOU
+      WHUVHUVJUYRXNWNUWHWWAUWIUSULUVLUJZUJZUNKZUWMUWHUYDWWAWWFLUYHUVLQUUMRUWHWW
+      EUWLUWIUNUWHWWDUVLUSUWHUVCWWDUVLLUYGDUUNRUUQYOYJUURYJYBYJWNUUSUWHUVDUVHUY
+      DVVEMZJWVCVUJLUWHUVDUVHWWGUYFUYSUWHUYDVVEUYHVVHSWDBCUVLUXAFUUTRYJYLWDUWON
+      UVARUWHUVDUVHUYDJUWQUWPLUWHUVDUVHUYDUYFUYSUYHWDBCUVLFUVBRYL $.
+  $}
+
+  ${
+    $( Proof of a bounded existential statement in ` R0n ` from a witness:
+       if the bound ` A ` has a numeral instance provably equal to the numeral
+       of ` K ` , and the body ` B ` is proved at the numeral of some ` I < K `
+       , then the numeral instance of the bounded existential statement is
+       proved, by ~ prvnqei and ~ rznplt .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndwit $p |- ( ( ( E : NN0 --> NN0 /\ A e. ( STerm ` N ) /\ B e. (
+        SForm ` ( N + 1 ) ) ) /\ ( K e. NN0 /\ R0n |-n ( ( ( TRewn ` ( Numn o.
+        E ) ) ` A ) =n ( Numn ` K ) ) ) /\ ( I e. NN0 /\ I < K /\ R0n |-n ( (
+        FRewn ` B ) ` ( ( Numn ` I ) Consn ( Numn o. E ) ) ) ) ) -> R0n |-n ( (
+        FRewn ` ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` A ) ) /\n B ) ) ) ` ( Numn
+        o. E ) ) ) $=
+      ( cn0 cfv wcel co w3a crzn cprvn wbr wa cc0 a1i syl jca 3jca wf csterm c1
+      caddc csform cnumn ccom ctrewn ceqn clt cconsn cbvar ctbsh cltn cann cexn
+      cfrewn cfsubst nn0p1gt0 wb peano2nn0 stermbvar mpbird simp1 simp2d simp1d
+      0nn0 rznsnumf trewncl stermoptbshcl stermelnn0 sformlt frewnliftf frewncl
+      simp3d wss sformss sseldd sforman wceq 0p1e1 fveq2d simp3 numnsterm rznss
+      eleqtrd eqthnpsflt cmap cvv nn0ex elmapg consncl elmapi ceqthn eqthnssrzn
+      fvex eqthnprefl simp2 simprd wi simpld eqthnpsym rznplt eqthnplt prvnlani
+      mpd rznsexin breqtrrd prvnqei rznsexsh ) GGCUAZAFUBHIZBFUCUDJZUEHIZKZEGIZ
+      LAUFCUGZUHHHZEUFHZUIJMNZOZDGIZDEUJNZLDUFHZXQUKJZBUQHZHZMNZKZKZLPULHZXRUMH
+      ZUNJZYKUMXQUGUKJZYFHZUOJZUPHZXQYKAUMHUNJBUOJUPHUQHHZMYJYPUCUEHZIZYDPUBHZI
+      ZLPYDYPURHJZMNZKLYQMNYJYTUUBUUDYJYPPUCUDJZUEHZYSYJYPUUFIZYMUUFIZYOUUFIZOZ
+      YJUUHUUIYJUUHYKUUEUBHZIZYLUUKIZOZYJUULUUMYJUULPUUEUJNZYJPGIZUUOUUPYJVGQZP
+      USRYJUUEGIZUUPOUULUUOUTYJUURUUPYJUUPUURUUQPVARZUUQSPUUEVBRVCZYJXRUUAIZUUM
+      YJXLGUUAXQUAZOUVAYJXLUVBYJXKXLXNXOYAYIVDZVEZYJXKUVBYJXKXLXNUVCVFCVHRZSAXQ
+      PFVIRZXRPVJRZSYJUURYKGIZYLGIZKUUHUUNUTYJUURUVHUVIUUSYJUULUVHUUTYKUUEVKRYJ
+      UUMUVIUVGYLUUEVKRTYKYLUUEVLRVCZYJXNGUUKYNUAZOUUIYJXNUVKYJXKXLXNUVCVOZYJUV
+      BUVKUVEXQPVMRSBYNUUEXMVNRZSYJUURYMGIZYOGIZKUUGUUJUTYJUURUVNUVOUUSYJUUFGYM
+      UUFGVPYJUUEVQQZUVJVRYJUUFGYOUVPUVMVRTYMYOUUEVSRVCYJUUEUCUEUUEUCVTYJWAQWBW
+      FYJYBUUPOUUBYJYBUUPYJYBYCYHXOYAYIWCZVFZUUQSPDWDRZYJLYDXRUNJZYGUOJZUUCMYJL
+      PUEHZVPZUVTUWBIZYGUWBIZOZLUVTMNZYHOZKLUWAMNYJUWCUWFUWHUWCYJWEQZYJUWDUWEYJ
+      UUBUVAOUWDYJUUBUVAUVSUVFSYDXRPWGRYJXNGUUAYEUAZOUWEYJXNUWJUVLYJYEUUAGWHJZI
+      ZUWJYJUUBXQUWKIZOUWLYJUUBUWMUVSYJUWMUVBUVEYJUUAWIIZGWIIZOUWMUVBUTYJUWNUWO
+      UWNYJPUBWPQUWOYJWJQSUUAGXQWIWIWKRVCSYDXQUUAWLRYEUUAGWMRSBYEPXMVNRSYJUWGYH
+      YJLYDYDUIJMNZLXSXRUIJMNZLYDXSUNJMNZKZUWGYJUWPUWQUWRYJWNLVPZUWCOZUUBOUWPYJ
+      UXAUUBYJUWTUWCUWTYJWOQUWISZUVSSYDLWQRYJXTUWQYJXPXTXOYAYIWRZWSYJUXAUVAXSUU
+      AIZOZOXTUWQWTYJUXAUXEUXBYJUVAUXDUVFYJXPUUPOUXDYJXPUUPYJXPXTUXCXAZUUQSPEWD
+      RZSSXRXSLXBRXFYJYBXPYCKUWRYJYBXPYCUVRUXFYJYBYCYHUVQVETDEXCRTYJUXAUUBUUBOZ
+      UXDUVAOZOZOUWSUWGWTYJUXAUXJUXBYJUXHUXIYJUUBUUBUVSUVSSYJUXDUVAUXGUVFSSSYDY
+      DXSXRLXDRXFYJYBYCYHUVQVOSTUVTYGLXERYJXLXNUVBUUBOZKUUCUWAVTYJXLXNUXKUVDUVL
+      YJUVBUUBUVEUVSSTABXQYDFXGRXHTYPLYDXIRYJXLXNUVBKYRYQVTYJXLXNUVBUVDUVLUVETA
+      BXQFXJRXH $.
+  $}
+
+  ${
+    $d a b e g i x $.
+    $d a A $.
+    $d a N $.
+    $d a P $.
+    $d b A $.
+    $d b N $.
+    $d b P $.
+    $d e A $.
+    $d e N $.
+    $d e P $.
+    $d g A $.
+    $d g N $.
+    $d g P $.
+    $d i A $.
+    $d i N $.
+    $d i P $.
+    $d x A $.
+    $d x N $.
+    $d x P $.
+    $( Completeness of ` R0n ` for a bounded universal quantifier whose body
+       has the completeness property:  the bound and the body have no free
+       variables when the formula has none, and the formula is proved or
+       refuted by ~ rzndall and ~ rzndwit , with the semantics of ~ rznsalsat .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndbal $p |- ( ( A e. ( STerm ` N ) /\ ( ( N + 1 ) Delta0n P /\ ( (
+        FSh ` P ) = P -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` P ) g -> R0n |-n ( ( FRewn ` P ) ` (
+        Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` P ) g -> R0n
+        |-n ( FNeg ` ( ( FRewn ` P ) ` ( Numn o. e ) ) ) ) ) ) ) ) -> ( ( FSh `
+        ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` A ) ) \/n P ) ) ) = ( A.n ` ( (
+        ( BVar ` 0 ) -.<n ( TBSh ` A ) ) \/n P ) ) -> A. e e. ( NN0 ^m NN0 ) A.
+        g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A.n ` ( (
+        ( BVar ` 0 ) -.<n ( TBSh ` A ) ) \/n P ) ) ) g -> R0n |-n ( ( FRewn ` (
+        A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` A ) ) \/n P ) ) ) ` ( Numn o. e )
+        ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A.n ` ( ( ( BVar ` 0 )
+        -.<n ( TBSh ` A ) ) \/n P ) ) ) g -> R0n |-n ( FNeg ` ( ( FRewn ` ( A.n
+        ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` A ) ) \/n P ) ) ) ` ( Numn o. e ) ) )
+        ) ) ) ) $=
+      ( cfv wcel co wbr wceq cn0 crzn cprvn wi cfneg wa syl adantr jca breq12d
+      va vb vx vi csterm c1 caddc cdelta0n cfsh ccnfld cress csatn cnumn cfrewn
+      cv ccom wn cmap wral cc0 cbvar ctbsh cnltn corn caln wf ctvaln w3a csform
+      ctrewn ctsh ceqn cconsn cfzo simpr simpld elmapi simpl cbs nn0srg stdnmap
+      csrg a1i eleqtrdi simprd 3jca tvalncl stdnbas eleqtrrdi delta0nsf sformss
+      wss clt stermdm nn0p1gt0 wb peano2nn0 0nn0 stermbvar mpbird stermoptbshcl
+      stermelnn0 sformnlt sseldd sformopshcl fshor sformor eqtr3d fcaleq fcoreq
+      fshal stermoptshcl fshnlt fcnlteq rzndgnum elfzolt2 elfzonn0 rznsalsat id
+      mpbid rzndgnd eqidd imbi12d sylc mpd consncl coeq2d fveq2d notbid anbi12d
+      biidd rspc2v rzndnumcons breqtrd ex cann cexn cvv frewnxneg eqtrd oveq12d
+      rspcv ralrimiva rzndall wrex mtbid rexanali sylibr cltn sfnegcl numnsterm
+      rznsnumf fvex elmapg eqtr4d rzndwit sformaln fnegal fnegor fnegnlt oveq1d
+      nn0ex fveq1d breqtrrd rexlimdva ralrimivva cbvral2vw sylib ) AEUEFGZEUFUG
+      HZBUHIZBUIFZBJZCUOZDUOZBUJKUKHZULFZFZIZLUMUVNUPZBUNFZFZMIZNZUVSUQZLUWBOFZ
+      MIZNZPZDKKURHZUSCUWJUSZNZPZPZUTVAFZAVBFZVCHZBVDHZVEFZUIFZUWSJZUVNUVOUWSUV
+      QFZIZLUVTUWSUNFZFZMIZNZUXCUQZLUXEOFZMIZNZPZDUWJUSCUWJUSZUWNUXAPZUAUOZUBUO
+      ZUXBIZLUMUXOUPZUXDFZMIZNZUXQUQZLUXSOFZMIZNZPZUBUWJUSUAUWJUSUXMUXNUYFUAUBU
+      WJUWJUXNUXOUWJGZUXPUWJGZPZPZUYAUYEUYJUXQUXTUYJUXQPZKKUXOVFZUVIUXOUXPAUVPV
+      GFFHZKGZVHZBUVJVIFZGZUVMPZAUXRVJFFZVKFUYSJZLUYSUYMUMFVLHMIZLUCUOZUMFUXRVM
+      HZUWAFZMIZUCUTUYMVNHZUSZVHZVHUXTUYKUYOUYRVUHUYKUYLUVIUYNUYJUYLUXQUYJUYGUY
+      LUYJUYGUYHUXNUYIVOZVPZUXOKKVQQZRZUYJUVIUXQUXNUVIUYIUWNUVIUXAUVIUWMVRZRRZR
+      UYJUYNUXQUYJUYMUVPVSFZKUYJUVPWBGZUXOVUOKURHZGZUXPVUQGZPZUVIVHUYMVUOGUYJVU
+      PVUTUVIVUPUYJVTWCUYJVURVUSUYJUXOUWJVUQVUJWAWDUYJUXPUWJVUQUYJUYGUYHVUIWEZW
+      AWDSVUNWFAUXOUXPEUVPWGQWHWIZRWFUYKUYQUVMUYJUYQUXQUXNUYQUYIUWNUYQUXAUWNUVJ
+      KGZUYQUWNUVKVVCUYQPUWNUVKUWLUVIUWMVOZVPBUVJWJQWEZRZRZRUYJUVMUXQUXNUVMUYIU
+      XNUWQUIFZUWQJZUVMUXNVVHUVLVDHZUWRJZVVIUVMPZUXNUWRUIFZVVJUWRUXNUWQKGZBKGZP
+      ZVVHKGZUVLKGZPZPVVMVVJJUXNVVPVVSUXNVVNVVOUWNVVNUXAUWNUYPKUWQUYPKWLZUWNUVJ
+      WKWCZUWNUWQUYPGZUWOUVJUEFZGZUWPVWCGZPZUWNVWDVWEUWNVWDUTUVJWMIZUWNEKGZVWGU
+      WNUVIVWHVUMAEWNQZEWOQUWNVVCUTKGZPVWDVWGWPUWNVVCVWJUWNVWHVVCVWIEWQQZVWJUWN
+      WRWCZSUTUVJWSQWTZUWNUVIVWEVUMAEXAQZSUWNVVCUWOKGZUWPKGZVHVWBVWFWPUWNVVCVWO
+      VWPVWKUWNVWDVWOVWMUWOUVJXBQZUWNVWEVWPVWNUWPUVJXBQZWFUWOUWPUVJXCQWTZXDZRUW
+      NVVOUXAUWNUYPKBVWAVVEXDZRSZUXNVVQVVRUXNUYPKVVHUWNVVTUXAVWARZUXNVWBVVHUYPG
+      UWNVWBUXAVWSRUWQUVJXEQXDUXNUYPKUVLVXCUXNUYQUVLUYPGVVFBUVJXEQXDSZSUWQBXFQU
+      XNVVMVEFZUWSJZVVMUWRJZUXNUWTVXEUWSUXNUWRKGZVVMKGZPUWTVXEJUXNVXHVXIUWNVXHU
+      XAUWNUYPKUWRVWAUWNUWRUYPGZVWBUYQPZUWNVWBUYQVWSVVESUWNVVCVVNVVOVHVXJVXKWPU
+      WNVVCVVNVVOVWKVWTVXAWFUWQBUVJXGQWTZXDZRZUXNUYPKVVMVXCUXNVXJVVMUYPGUWNVXJU
+      XAVXLRUWRUVJXEQXDZSUWRXKQUWNUXAVOXHUXNVXIVXHPVXFVXGWPUXNVXIVXHVXOVXNSVVMU
+      WRXIQXTXHUXNVVSVVPPVVKVVLWPUXNVVSVVPVXDVXBSVVHUVLUWQBXJQXTZWEZRRSUYKUYTVU
+      AVUGUYJUYTUXQUYJUYSUTUEFZGZUYTUYJUYLUVIUWPVKFZUWPJZVHVXSUYTPUYJUYLUVIVYAV
+      UKVUNUXNVYAUYIUXNUWOVKFZUWOJZVYAUXNVYBVXTVCHZUWQJZVYCVYAPZUXNVVHVYDUWQUXN
+      VWOVWPPZVYBKGZVXTKGZPZPVVHVYDJUXNVYGVYJUXNVWOVWPUWNVWOUXAVWQRUWNVWPUXAVWR
+      RSZUXNVYHVYIUXNVYBVWCGZVYHUXNVWDVYLUWNVWDUXAVWMRUWOUVJXLQVYBUVJXBQUXNVXTV
+      WCGZVYIUXNVWEVYMUWNVWEUXAVWNRUWPUVJXLQVXTUVJXBQSZSUWOUWPXMQUXNVVIUVMVXPVP
+      XHUXNVYJVYGPVYEVYFWPUXNVYJVYGVYNVYKSVYBVXTUWOUWPXNQXTWERZWFAUXOEYAQWERUYJ
+      VUAUXQUYJUYLUYHPZUVIVYAVHVUAUYJVYPUVIVYAUYJUYLUYHVUKVVASVUNVYOWFAUXOUXPEX
+      OQZRUYKVUEUCVUFUYKVUBVUFGZPZLUMVUBUXOVMHZUPZUWAFZVUDMVYSVYTUXPUVRIZLWUBMI
+      ZVYSVUBUYMWMIZWUCVYSVYRWUEUYKVYRVOZVUBUTUYMXPQVYSVUBKGZUDUOZUYMWMIZWUHUXO
+      VMHZUXPUVRIZNZUDKUSZWUEWUCNZVYSVYRWUGWUFVUBUYMXQQZUYKWUMVYRUYKUXQWUMUYJUX
+      QVOUYJUXQWUMWPZUXQUYJUYIUVIUYQVHWUPUYJUYIUVIUYQVUIVUNVVGWFABUDUXOUXPEXRQZ
+      RXTRWULWUNUDVUBKWUHVUBJZWUIWUEWUKWUCWURWUHVUBUYMUYMWMWURXSZWURUYMYBTWURWU
+      JVYTUXPUXPUVRWURWUHVUBUXOUXOVMWUSWURUXOYBUUAWURUXPYBTYCUUBYDYEVYSWUCWUDNZ
+      WUCUQZLWUBOFZMIZNZVYSVYTUWJGZUYHPUWKWUTWVDPZVYSWVEUYHVYSWUGUYGPWVEVYSWUGU
+      YGWUOUYKUYGVYRUYJUYGUXQVUJRRSVUBUXOKYFQUYKUYHVYRUYJUYHUXQVVARRSUYKUWKVYRU
+      YJUWKUXQUXNUWKUYIUXNUVMUWKVXQUWNUWLUXAUWNUVKUWLVVDWERYERZRRUWIWVFVYTUVOUV
+      RIZWUDNZWVHUQZWVCNZPCDVYTUXPUWJUWJUVNVYTJZUWDWVIUWHWVKWVLUVSWVHUWCWUDWVLU
+      VNVYTUVOUVOUVRWVLXSZWVLUVOYBTZWVLLLUWBWUBMWVLLYBZWVLUVTWUAUWAWVLUVNVYTUMW
+      VMYGYHZTYCWVLUWEWVJUWGWVCWVLUVSWVHWVNYIWVLLLUWFWVBMWVOWVLUWBWUBOWVPYHTYCY
+      JUVOUXPJZWVIWUTWVKWVDWVQWVHWUCWUDWUDWVQVYTVYTUVOUXPUVRWVQVYTYBWVQXSZTZWVQ
+      WUDYKYCWVQWVJWVAWVCWVCWVQWVHWUCWVSYIWVQWVCYKYCYJYLYDVPYEVYSWUAVUCUWAVYSWU
+      GUYLPWUAVUCJVYSWUGUYLWUOUYKUYLVYRVULRSVUBUXOYMQYHYNUUCWFWFUCABUXOUYMEUUDQ
+      YOUYJUYBUYDUYJUYBPZWUIWUKUQZPZUDKUUEZUYDWVTWUMUQWWCWVTUXQWUMUYJUYBVOUYJWU
+      PUYBWUQRUUFWUIWUKUDKUUGUUHWVTWWBUYDUDKWVTWUHKGZPZWWBUYDWWEWWBPZLUXRUWOUWP
+      UUIHZBOFZYPHZYQFZUNFZFZUYCMWWFUYLUVIWWHUYPGZVHZUYNVUAPZWWDWUILWUHUMFZUXRV
+      MHZWWHUNFFZMIZVHZVHLWWLMIWWFWWNWWOWWTWWFUYLUVIWWMWWEUYLWWBWVTUYLWWDUYJUYL
+      UYBVUKRRRZWWEUVIWWBWVTUVIWWDUYJUVIUYBVUNRRRWWEWWMWWBWVTWWMWWDUYJWWMUYBUYJ
+      UYQWWMVVGBUVJUUJQRRRWFWWFUYNVUAWWEUYNWWBWVTUYNWWDUYJUYNUYBVVBRRRWWEVUAWWB
+      WVTVUAWWDUYJVUAUYBVYQRRRSWWFWWDWUIWWSWWEWWDWWBWVTWWDVORZWWFWUIWWAWWEWWBVO
+      ZVPWWFLUMWUJUPZUWAFZOFZWWRMWWFWWALWXFMIZWWFWUIWWAWXCWEWWFWUKLWXEMIZNZWWAW
+      XGNZWWFWUJUWJGZUYHPUWKWXIWXJPZWWFWXKUYHWWFWWDUYGPWXKWWFWWDUYGWXBWWEUYGWWB
+      WVTUYGWWDUYJUYGUYBVUJRRRSWUHUXOKYFQWWEUYHWWBWVTUYHWWDUYJUYHUYBVVARRRSWWEU
+      WKWWBWVTUWKWWDUYJUWKUYBWVGRRRUWIWXLWUJUVOUVRIZWXHNZWXMUQZWXGNZPCDWUJUXPUW
+      JUWJUVNWUJJZUWDWXNUWHWXPWXQUVSWXMUWCWXHWXQUVNWUJUVOUVOUVRWXQXSZWXQUVOYBTZ
+      WXQLLUWBWXEMWXQLYBZWXQUVTWXDUWAWXQUVNWUJUMWXRYGYHZTYCWXQUWEWXOUWGWXGWXQUV
+      SWXMWXSYIWXQLLUWFWXFMWXTWXQUWBWXEOWYAYHTYCYJWVQWXNWXIWXPWXJWVQWXMWUKWXHWX
+      HWVQWUJWUJUVOUXPUVRWVQWUJYBWVRTZWVQWXHYKYCWVQWXOWWAWXGWXGWVQWXMWUKWYBYIWV
+      QWXGYKYCYJYLYDWEYEWWFWXFWWQUWAFZOFZWWRWWFWXEWYCOWWFWXDWWQUWAWWFWWDUYLPWXD
+      WWQJWWFWWDUYLWXBWXASWUHUXOYMQYHYHWWFUYQKVXRWWQVFZPWWRWYDJWWFUYQWYEWWEUYQW
+      WBWVTUYQWWDUYJUYQUYBVVGRRRWWFWWQVXRKURHZGZWYEWWFWWPVXRGZUXRWYFGZPWYGWWFWY
+      HWYIWWFWWDVWJPWYHWWFWWDVWJWXBWWEVWJWWBWVTVWJWWDUYJVWJUYBUXNVWJUYIUWNVWJUX
+      AVWLRRRRRSUTWUHUUKQWWFWYIKVXRUXRVFZWWEWYJWWBWVTWYJWWDUYJWYJUYBUYJUYLWYJVU
+      KUXOUULQZRRRWWFVXRYRGZKYRGZPWYIWYJWPWWFWYLWYMWYLWWFUTUEUUMWCWYMWWFUVBWCSV
+      XRKUXRYRYRUUNQWTSWWPUXRVXRYFQWWQVXRKVQQSBWWQUTUVJYSQUUOYNWFWFAWWHUXOWUHUY
+      MEUUPQWWEUYCWWLJZWWBWVTWYNWWDUYJWYNUYBUYJUXRUWSOFZUNFZFZUYCWWLUYJUWSEVIFG
+      ZWYJPWYQUYCJUYJWYRWYJUXNWYRUYIUWNWYRUXAUWNWYRVXJVXLUWNVWHVXHPWYRVXJWPUWNV
+      WHVXHVWIVXMSUWREUUQQWTRRWYKSUWSUXRUTEYSQUYJUXRWYPWWKUYJWYOWWJUNUYJWYOUWRO
+      FZYQFZWWJUYJVXHWYOWYTJUXNVXHUYIVXNRUWRUURQUYJWYSWWIYQUYJWYSUWQOFZWWHYPHZW
+      WIUYJVVPWYSXUBJUXNVVPUYIVXBRUWQBUUSQUYJXUAWWGWWHYPUYJVYGXUAWWGJUXNVYGUYIV
+      YKRUWOUWPUUTQUVAYTYHYTYHUVCXHRRRUVDYOUVEYEYOSUVFUYFUXLUVNUXPUXBIZUXFNZXUC
+      UQZUXJNZPUAUBCDUWJUWJUXOUVNJZUYAXUDUYEXUFXUGUXQXUCUXTUXFXUGUXOUVNUXPUXPUX
+      BXUGXSZXUGUXPYBTZXUGLLUXSUXEMXUGLYBZXUGUXRUVTUXDXUGUXOUVNUMXUHYGYHZTYCXUG
+      UYBXUEUYDUXJXUGUXQXUCXUIYIXUGLLUYCUXIMXUJXUGUXSUXEOXUKYHTYCYJUXPUVOJZXUDU
+      XGXUFUXKXULXUCUXCUXFUXFXULUVNUVNUXPUVOUXBXULUVNYBXULXSTZXULUXFYKYCXULXUEU
+      XHUXJUXJXULXUCUXCXUMYIXULUXJYKYCYJUVGUVHYO $.
+  $}
+
+  ${
+    $d a b e g i x $.
+    $d a A $.
+    $d a N $.
+    $d a P $.
+    $d b A $.
+    $d b N $.
+    $d b P $.
+    $d e A $.
+    $d e N $.
+    $d e P $.
+    $d g A $.
+    $d g N $.
+    $d g P $.
+    $d i A $.
+    $d i N $.
+    $d i P $.
+    $d x A $.
+    $d x N $.
+    $d x P $.
+    $( Completeness of ` R0n ` for a bounded existential quantifier whose
+       body has the completeness property:  the bound and the body have no free
+       variables when the formula has none, and the formula is proved or
+       refuted by ~ rzndall and ~ rzndwit , with the semantics of ~ rznsexsat .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndbex $p |- ( ( A e. ( STerm ` N ) /\ ( ( N + 1 ) Delta0n P /\ ( (
+        FSh ` P ) = P -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` P ) g -> R0n |-n ( ( FRewn ` P ) ` (
+        Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` P ) g -> R0n
+        |-n ( FNeg ` ( ( FRewn ` P ) ` ( Numn o. e ) ) ) ) ) ) ) ) -> ( ( FSh `
+        ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` A ) ) /\n P ) ) ) = ( E.n ` ( ( (
+        BVar ` 0 ) <n ( TBSh ` A ) ) /\n P ) ) -> A. e e. ( NN0 ^m NN0 ) A. g
+        e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( E.n ` ( ( (
+        BVar ` 0 ) <n ( TBSh ` A ) ) /\n P ) ) ) g -> R0n |-n ( ( FRewn ` ( E.n
+        ` ( ( ( BVar ` 0 ) <n ( TBSh ` A ) ) /\n P ) ) ) ` ( Numn o. e ) ) ) /\
+        ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( E.n ` ( ( ( BVar ` 0 ) <n (
+        TBSh ` A ) ) /\n P ) ) ) g -> R0n |-n ( FNeg ` ( ( FRewn ` ( E.n ` ( (
+        ( BVar ` 0 ) <n ( TBSh ` A ) ) /\n P ) ) ) ` ( Numn o. e ) ) ) ) ) ) )
+        $=
+      ( cfv wcel co wbr wceq cn0 crzn cprvn wi cfneg wa adantr syl jca breq12d
+      va vb vi vx csterm c1 caddc cdelta0n cfsh ccnfld cress csatn cnumn cfrewn
+      cv ccom wn cmap wral cc0 cbvar ctbsh cltn cann cexn ctvaln clt wrex simpr
+      cconsn wb csform w3a simpl simpld delta0nsf simprd rznsexsat mpbid ctrewn
+      3jca wf ceqn elmapi cbs csrg nn0srg a1i stdnmap tvalncl stdnbas eleqtrrdi
+      eleqtrdi ctsh stermdm nn0p1gt0 peano2nn0 0nn0 stermbvar mpbird stermelnn0
+      stermoptbshcl stermoptshcl fshlt sformss sformlt sseldd sformopshcl fshan
+      wss sforman fshex eqtr3d fcexeq fcaneq fclteq rzndgnum consncl mpd coeq2d
+      eqidd fveq2d imbi12d notbid anbi12d biidd rspc2v sylc rzndnumcons breqtrd
+      id rzndwit ex rexlimdva cnltn corn caln eqtrd cvv frewnxneg cfzo elfzolt2
+      sfnegcl sfnegopsh rzndgnd elfzonn0 mtbid ralinexa oveq12d rspcv numnsterm
+      sylibr rznsnumf fvex nn0ex elmapg eqtr4d ralrimiva sformexn fnegex fnegan
+      rzndall fneglt oveq1d fveq1d breqtrrd ralrimivva cbvral2vw sylib ) AEUEFG
+      ZEUFUGHZBUHIZBUIFZBJZCUOZDUOZBUJKUKHZULFZFZIZLUMUVOUPZBUNFZFZMIZNZUVTUQZL
+      UWCOFZMIZNZPZDKKURHZUSCUWKUSZNZPZPZUTVAFZAVBFZVCHZBVDHZVEFZUIFZUWTJZUVOUV
+      PUWTUVRFZIZLUWAUWTUNFZFZMIZNZUXDUQZLUXFOFZMIZNZPZDUWKUSCUWKUSZUWOUXBPZUAU
+      OZUBUOZUXCIZLUMUXPUPZUXEFZMIZNZUXRUQZLUXTOFZMIZNZPZUBUWKUSUAUWKUSUXNUXOUY
+      GUAUBUWKUWKUXOUXPUWKGZUXQUWKGZPZPZUYBUYFUYKUXRUYAUYKUXRPZUCUOZUXPUXQAUVQV
+      FFFHZVGIZUYMUXPVJHZUXQUVSIZPZUCKVHZUYAUYLUXRUYSUYKUXRVIUYKUXRUYSVKZUXRUYK
+      UYJUVJBUVKVLFZGZVMUYTUYKUYJUVJVUBUXOUYJVIZUXOUVJUYJUWOUVJUXBUVJUWNVNZQQZU
+      XOVUBUYJUWOVUBUXBUWOUVKKGZVUBUWOUVLVUFVUBPUWOUVLUWMUVJUWNVIZVOBUVKVPRVQZQ
+      ZQZWAABUCUXPUXQEVRRZQVSUYLUYRUYAUCKUYLUYMKGZPZUYRUYAVUMUYRPZKKUXPWBZUVJVU
+      BVMZUYNKGZLAUXSVTFFZUYNUMFWCHMIZPZVULUYOLUYMUMFUXSVJHZUWBFZMIZVMZVMUYAVUN
+      VUPVUTVVDVUNVUOUVJVUBVUMVUOUYRUYLVUOVULUYKVUOUXRUYKUYHVUOUYKUYHUYIVUCVOZU
+      XPKKWDRZQQQZVUMUVJUYRUYLUVJVULUYKUVJUXRVUEQQQVUMVUBUYRUYLVUBVULUYKVUBUXRV
+      UJQQQWAVUNVUQVUSVUMVUQUYRUYLVUQVULUYKVUQUXRUYKUYNUVQWEFZKUYKUVQWFGZUXPVVH
+      KURHZGZUXQVVJGZPZUVJVMUYNVVHGUYKVVIVVMUVJVVIUYKWGWHUYKVVKVVLUYKUXPUWKVVJV
+      VEWIWMUYKUXQUWKVVJUYKUYHUYIVUCVQZWIWMSVUEWAAUXPUXQEUVQWJRWKWLZQQQVUMVUSUY
+      RUYLVUSVULUYKVUSUXRUYKVUOUYIPZUVJUWQWNFZUWQJZVMVUSUYKVVPUVJVVRUYKVUOUYIVV
+      FVVNSVUEUXOVVRUYJUXOUWPWNFZUWPJZVVRUXOVVSVVQVCHZUWRJZVVTVVRPZUXOUWRUIFZVW
+      AUWRUXOUWPKGZUWQKGZPZVVSKGZVVQKGZPZPVWDVWAJUXOVWGVWJUXOVWEVWFUWOVWEUXBUWO
+      UWPUVKUEFZGZVWEUWOVWLUTUVKVGIZUWOEKGZVWMUWOUVJVWNVUDAEWORZEWPRUWOVUFUTKGZ
+      PVWLVWMVKUWOVUFVWPUWOVWNVUFVWOEWQRZVWPUWOWRWHZSUTUVKWSRWTZUWPUVKXARZQUWOV
+      WFUXBUWOUWQVWKGZVWFUWOUVJVXAVUDAEXBRZUWQUVKXARZQSZUXOVWHVWIUXOVVSVWKGZVWH
+      UXOVWLVXEUWOVWLUXBVWSQUWPUVKXCRVVSUVKXARUXOVVQVWKGZVWIUXOVXAVXFUWOVXAUXBV
+      XBQUWQUVKXCRVVQUVKXARSZSUWPUWQXDRUXOVWDUWRJZUVNUXOVWDUVMVDHZUWSJZVXHUVNPZ
+      UXOUWSUIFZVXIUWSUXOUWRKGZBKGZPZVWDKGZUVMKGZPZPVXLVXIJUXOVXOVXRUXOVXMVXNUW
+      OVXMUXBUWOVUAKUWRVUAKXJZUWOUVKXEWHZUWOUWRVUAGZVWLVXAPZUWOVWLVXAVWSVXBSUWO
+      VUFVWEVWFVMVYAVYBVKUWOVUFVWEVWFVWQVWTVXCWAUWPUWQUVKXFRWTZXGZQUWOVXNUXBUWO
+      VUAKBVXTVUHXGZQSZUXOVXPVXQUXOVUAKVWDUWOVXSUXBVXTQZUXOVYAVWDVUAGUWOVYAUXBV
+      YCQUWRUVKXHRXGUXOVUAKUVMVYGUXOVUBUVMVUAGVUIBUVKXHRXGSZSUWRBXIRUXOVXLVEFZU
+      WTJZVXLUWSJZUXOUXAVYIUWTUXOUWSKGZVXLKGZPUXAVYIJUXOVYLVYMUWOVYLUXBUWOVUAKU
+      WSVXTUWOUWSVUAGZVYAVUBPZUWOVYAVUBVYCVUHSUWOVUFVXMVXNVMVYNVYOVKUWOVUFVXMVX
+      NVWQVYDVYEWAUWRBUVKXKRWTZXGZQZUXOVUAKVXLVYGUXOVYNVXLVUAGUWOVYNUXBVYPQUWSU
+      VKXHRXGZSUWSXLRUWOUXBVIXMUXOVYMVYLPVYJVYKVKUXOVYMVYLVYSVYRSVXLUWSXNRVSXMU
+      XOVXRVXOPVXJVXKVKUXOVXRVXOVYHVYFSVWDUVMUWRBXORVSZVOXMUXOVWJVWGPVWBVWCVKUX
+      OVWJVWGVXGVXDSVVSVVQUWPUWQXPRVSVQQZWAAUXPUXQEXQRZQQQSVUNVULUYOVVCVUMVULUY
+      RUYLVULVIQZVUNUYOUYQVUMUYRVIZVOVUNLUMUYPUPZUWBFZVVBMVUNUYQLWUFMIZVUNUYOUY
+      QWUDVQVUNUYQWUGNZUYQUQZLWUFOFZMIZNZVUNUYPUWKGZUYIPUWLWUHWULPZVUNWUMUYIVUN
+      VULUYHPWUMVUNVULUYHWUCVUMUYHUYRUYLUYHVULUYKUYHUXRVVEQQQSUYMUXPKXRRVUMUYIU
+      YRUYLUYIVULUYKUYIUXRVVNQQQSVUMUWLUYRUYLUWLVULUYKUWLUXRUXOUWLUYJUXOUVNUWLU
+      XOVXHUVNVYTVQZUWOUWMUXBUWOUVLUWMVUGVQQXSQZQQQUWJWUNUYPUVPUVSIZWUGNZWUQUQZ
+      WUKNZPCDUYPUXQUWKUWKUVOUYPJZUWEWURUWIWUTWVAUVTWUQUWDWUGWVAUVOUYPUVPUVPUVS
+      WVAYKZWVAUVPYATZWVALLUWCWUFMWVALYAZWVAUWAWUEUWBWVAUVOUYPUMWVBXTYBZTYCWVAU
+      WFWUSUWHWUKWVAUVTWUQWVCYDWVALLUWGWUJMWVDWVAUWCWUFOWVEYBTYCYEUVPUXQJZWURWU
+      HWUTWULWVFWUQUYQWUGWUGWVFUYPUYPUVPUXQUVSWVFUYPYAWVFYKZTZWVFWUGYFYCWVFWUSW
+      UIWUKWUKWVFWUQUYQWVHYDWVFWUKYFYCYEYGYHVOXSVUNWUEVVAUWBVUNVULVUOPWUEVVAJVU
+      NVULVUOWUCVVGSUYMUXPYIRYBYJWAWAABUXPUYMUYNEYLRYMYNXSYMUYKUYCUYEUYKUYCPZLU
+      XSUWPUWQYOHZBOFZYPHZYQFZUNFZFZUYDMWVIVUOUVJVUQVMZWVKVUAGZWVKUIFZWVKJZPZVU
+      RWNFVURJZVUSLUDUOZUMFZUXSVJHZWVKUNFFZMIZUDUTUYNUUAHZUSZVMZVMLWVOMIWVIWVPW
+      VTWWIWVIVUOUVJVUQUYKVUOUYCVVFQZUYKUVJUYCVUEQUYKVUQUYCVVOQWAWVIWVQWVSUYKWV
+      QUYCUYKVUBWVQVUJBUVKUUCRQWVIWVRUVMOFZWVKWVIVUBWVRWWKJUYKVUBUYCVUJQZBUVKUU
+      DRWVIUVMBOUYKUVNUYCUXOUVNUYJWUOQQYBYRSWVIWWAVUSWWHUYKWWAUYCUYKVURUTUEFZGZ
+      WWAUYKVUOUVJVVRVMWWNWWAPUYKVUOUVJVVRVVFVUEWUAWAAUXPEUUERVQQUYKVUSUYCWUBQW
+      VIWWFUDWWGWVIWWBWWGGZPZLUMWWBUXPVJHZUPZUWBFZOFZWWEMWWPWWQUXQUVSIZUQZLWWTM
+      IZWWPWWBUYNVGIZWXBWWPWWOWXDWVIWWOVIZWWBUTUYNUUBRWWPWWBKGZUYOWUINZUCKUSZWX
+      DWXBNZWWPWWOWXFWXEWWBUYNUUFRZWVIWXHWWOWVIUYSUQWXHWVIUXRUYSUYKUYCVIUYKUYTU
+      YCVUKQUUGUYOUYQUCKUUHUULQWXGWXIUCWWBKUYMWWBJZUYOWXDWUIWXBWXKUYMWWBUYNUYNV
+      GWXKYKZWXKUYNYATWXKUYQWXAWXKUYPWWQUXQUXQUVSWXKUYMWWBUXPUXPVJWXLWXKUXPYAUU
+      IWXKUXQYATYDYCUUJYHXSWWPWXALWWSMIZNZWXBWXCNZWWPWWQUWKGZUYIPUWLWXNWXOPZWWP
+      WXPUYIWWPWXFUYHPWXPWWPWXFUYHWXJWVIUYHWWOUYKUYHUYCVVEQQSWWBUXPKXRRWVIUYIWW
+      OUYKUYIUYCVVNQQSWVIUWLWWOUYKUWLUYCWUPQQUWJWXQWWQUVPUVSIZWXMNZWXRUQZWXCNZP
+      CDWWQUXQUWKUWKUVOWWQJZUWEWXSUWIWYAWYBUVTWXRUWDWXMWYBUVOWWQUVPUVPUVSWYBYKZ
+      WYBUVPYATZWYBLLUWCWWSMWYBLYAZWYBUWAWWRUWBWYBUVOWWQUMWYCXTYBZTYCWYBUWFWXTU
+      WHWXCWYBUVTWXRWYDYDWYBLLUWGWWTMWYEWYBUWCWWSOWYFYBTYCYEWVFWXSWXNWYAWXOWVFW
+      XRWXAWXMWXMWVFWWQWWQUVPUXQUVSWVFWWQYAWVGTZWVFWXMYFYCWVFWXTWXBWXCWXCWVFWXR
+      WXAWYGYDWVFWXCYFYCYEYGYHVQXSWWPWWTWWDUWBFZOFZWWEWWPWWSWYHOWWPWWRWWDUWBWWP
+      WXFVUOPWWRWWDJWWPWXFVUOWXJWVIVUOWWOWWJQSWWBUXPYIRYBYBWWPVUBKWWMWWDWBZPWWE
+      WYIJWWPVUBWYJWVIVUBWWOWWLQWWPWWDWWMKURHZGZWYJWWPWWCWWMGZUXSWYKGZPWYLWWPWY
+      MWYNWWPWXFVWPPWYMWWPWXFVWPWXJWVIVWPWWOUYKVWPUYCUXOVWPUYJUWOVWPUXBVWRQQQQS
+      UTWWBUUKRWWPWYNKWWMUXSWBZWVIWYOWWOUYKWYOUYCUYKVUOWYOVVFUXPUUMRZQQWWPWWMYS
+      GZKYSGZPWYNWYOVKWWPWYQWYRWYQWWPUTUEUUNWHWYRWWPUUOWHSWWMKUXSYSYSUUPRWTSWWC
+      UXSWWMXRRWWDWWMKWDRSBWWDUTUVKYTRUUQYJUURWAWAUDAWVKUXPUYNEUVBRUYKUYDWVOJUY
+      CUYKUXSUWTOFZUNFZFZUYDWVOUYKUWTEVLFGZWYOPXUAUYDJUYKXUBWYOUXOXUBUYJUWOXUBU
+      XBUWOXUBVYNVYPUWOVWNVYLPXUBVYNVKUWOVWNVYLVWOVYQSUWSEUUSRWTQQWYPSUWTUXSUTE
+      YTRUYKUXSWYTWVNUYKWYSWVMUNUYKWYSUWSOFZYQFZWVMUYKVYLWYSXUDJUXOVYLUYJVYRQUW
+      SUUTRUYKXUCWVLYQUYKXUCUWROFZWVKYPHZWVLUYKVXOXUCXUFJUXOVXOUYJVYFQUWRBUVARU
+      YKXUEWVJWVKYPUYKVWGXUEWVJJUXOVWGUYJVXDQUWPUWQUVCRUVDYRYBYRYBUVEXMQUVFYMSU
+      VGUYGUXMUVOUXQUXCIZUXGNZXUGUQZUXKNZPUAUBCDUWKUWKUXPUVOJZUYBXUHUYFXUJXUKUX
+      RXUGUYAUXGXUKUXPUVOUXQUXQUXCXUKYKZXUKUXQYATZXUKLLUXTUXFMXUKLYAZXUKUXSUWAU
+      XEXUKUXPUVOUMXULXTYBZTYCXUKUYCXUIUYEUXKXUKUXRXUGXUMYDXUKLLUYDUXJMXUNXUKUX
+      TUXFOXUOYBTYCYEUXQUVPJZXUHUXHXUJUXLXUPXUGUXDUXGUXGXUPUVOUVOUXQUVPUXCXUPUV
+      OYAXUPYKTZXUPUXGYFYCXUPXUIUXIUXKUXKXUPXUGUXDXUQYDXUPUXKYFYCYEUVHUVIYM $.
+  $}
+
+  ${
+    $d e f g m $.
+    $d e A $.
+    $d e N $.
+    $d e U $.
+    $d e V $.
+    $d f A $.
+    $d f N $.
+    $d f U $.
+    $d f V $.
+    $d g A $.
+    $d g N $.
+    $d g U $.
+    $d g V $.
+    $d m A $.
+    $d m N $.
+    $d m U $.
+    $d m V $.
+    $( Membership in the class of pairs of a level and a formula with the
+       completeness property of ` R0n ` :  if the formula has no free
+       variables, then for all assignments ` e ` of its bound variables and ` g
+       ` of its free variables, it is proved when true and refuted when false
+       under ` e ` in the standard model.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndrel $p |- ( ( N e. V /\ A e. U ) -> ( <. N , A >. e. { <. m , f >.
+        | ( ( FSh ` f ) = f -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) (
+        ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) `
+        ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g ->
+        R0n |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } <-> ( (
+        FSh ` A ) = A -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` A ) g -> R0n |-n ( ( FRewn ` A ) ` (
+        Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) g -> R0n
+        |-n ( FNeg ` ( ( FRewn ` A ) ` ( Numn o. e ) ) ) ) ) ) ) ) $=
+      ( cv cfsh cfv wceq cn0 wbr crzn cfrewn cprvn wi wral fveq2d cress co ccom
+      ccnfld csatn cnumn wn cfneg wa cmap biidd id eqeq12d eqidd fveq1d breq12d
+      breq123d imbi12d notbid anbi12d ralbidv opelopabg ) DIZJKZVCLZCIZEIZVCUDM
+      UAUBUEKZKZNZOUFVFUCZVCPKZKZQNZRZVJUGZOVMUHKZQNZRZUIZEMMUJUBZSZCWASZRZWDAJ
+      KZALZVFVGAVHKZNZOVKAPKZKZQNZRZWHUGZOWJUHKZQNZRZUIZEWASZCWASZRFDGAHBFIGLWD
+      UKVCALZVEWFWCWSWTVDWEVCAWTVCAJWTULZTXAUMWTWBWRCWAWTVTWQEWAWTVOWLVSWPWTVJW
+      HVNWKWTVFVFVGVGVIWGWTVFUNWTVCAVHXATWTVGUNUQZWTOOVMWJQWTOUNZWTVKVLWIWTVCAP
+      XATUOZUPURWTVPWMVRWOWTVJWHXBUSWTOOVQWNQXCWTVMWJUHXDTUPURUTVAVAURVB $.
+  $}
+
+  ${
+    $d e f g m $.
+    $d e A $.
+    $d e N $.
+    $d f A $.
+    $d f N $.
+    $d g A $.
+    $d g N $.
+    $d m A $.
+    $d m N $.
+    $( A bounded formula with the completeness property is in the class used
+       for the rule induction ~ delta0nind2 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndgin $p |- ( ( N Delta0n A /\ ( ( FSh ` A ) = A -> A. e e. ( NN0 ^m
+        NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` A )
+        g -> R0n |-n ( ( FRewn ` A ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` A ) g -> R0n |-n ( FNeg ` ( ( FRewn ` A ) ` ( Numn
+        o. e ) ) ) ) ) ) ) -> <. N , A >. e. ( { <. m , f >. | ( ( FSh ` f ) =
+        f -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` ( Numn o. e ) )
+        ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg `
+        ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n ) ) $=
+      ( cdelta0n wbr cfsh cfv wceq cv cn0 crzn cprvn wi wa wral wcel cvv ccnfld
+      cress co csatn cnumn ccom cfrewn wn cfneg cmap cop copab simpr delta0nrel
+      cin wb simpl brrelex12i syl rzndrel mpbird df-br sylib jca elin sylibr )
+      FAGHZAIJAKBLZDLZAUAMUBUCUDJZJHZNUEVHUFZAUGJJZOHPVKUHNVMUIJOHPQDMMUJUCZRBV
+      NRPZQZFAUKZCLZIJVRKVHVIVRVJJHZNVLVRUGJJZOHPVSUHNVTUIJOHPQDVNRBVNRPECULZSZ
+      VQGSZQVQWAGUOSVPWBWCVPWBVOVGVOUMVPFTSATSQZWBVOUPVPVGWDVGVOUQZFAGUNURUSATB
+      CDEFTUTUSVAVPVGWCWEFAGVBVCVDVQWAGVEVF $.
+  $}
+
+  ${
+    $d e f g m $.
+    $d e A $.
+    $d e N $.
+    $d f A $.
+    $d f N $.
+    $d g A $.
+    $d g N $.
+    $d m A $.
+    $d m N $.
+    $( A member of the class used for the rule induction ~ delta0nind2 is a
+       bounded formula with the completeness property.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rzndgout $p |- ( <. N , A >. e. ( { <. m , f >. | ( ( FSh ` f ) = f ->
+        A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` ( Numn o. e ) ) ) /\ (
+        -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg ` ( (
+        FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n ) -> ( N Delta0n A
+        /\ ( ( FSh ` A ) = A -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) (
+        ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) g -> R0n |-n ( ( FRewn ` A ) `
+        ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) g ->
+        R0n |-n ( FNeg ` ( ( FRewn ` A ) ` ( Numn o. e ) ) ) ) ) ) ) ) $=
+      ( cv cfsh cfv wceq cn0 wbr crzn cprvn wi wa wral cdelta0n wcel cvv ccnfld
+      cop cress co csatn cnumn ccom cfrewn wn cfneg cmap copab cin sylib simprd
+      id elin df-br sylibr simpld delta0nrel brrelex12i syl rzndrel mpbid jca
+      wb ) FAUBZCGZHIVIJBGZDGZVIUAKUCUDUEIZILZMUFVJUGZVIUHIIZNLOVMUIMVOUJINLOPD
+      KKUKUDZQBVPQOECULZRUMSZFARLZAHIAJVJVKAVLILZMVNAUHIIZNLOVTUIMWAUJINLOPDVPQ
+      BVPQOZVRVHRSZVSVRVHVQSZWCVRVRWDWCPVRUPVHVQRUQUNZUOFARURUSZVRWDWBVRWDWCWEU
+      TVRFTSATSPZWDWBVGVRVSWGWFFARVAVBVCATBCDEFTVDVCVEVF $.
+  $}
+
+  ${
+    $d e f g m n p q t x y $.
+    $( The bounded formulas with the completeness property of ` R0n `
+       satisfy the closure condition of the rule induction ~ delta0nind2 , by
+       the case lemmas ~ rzndeq , ~ rzndtop , ~ rzndan , ~ rzndbal and the
+       others.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndcl $p |- A. n e. NN0 ( ( A. x e. ( STerm ` n ) A. y e. ( STerm ` n
+        ) ( ( <. n , ( x =n y ) >. e. ( { <. m , f >. | ( ( FSh ` f ) = f -> A.
+        e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s
+        NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` ( Numn o. e ) ) ) /\ ( -.
+        e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg ` ( ( FRewn
+        ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n ) /\ <. n , ( x =/=n y )
+        >. e. ( { <. m , f >. | ( ( FSh ` f ) = f -> A. e e. ( NN0 ^m NN0 ) A.
+        g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n
+        |-n ( ( FRewn ` f ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn o. e )
+        ) ) ) ) ) } i^i Delta0n ) ) /\ ( <. n , ( x <n y ) >. e. ( { <. m , f
+        >. | ( ( FSh ` f ) = f -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 )
+        ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f )
+        ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g ->
+        R0n |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i
+        Delta0n ) /\ <. n , ( x -.<n y ) >. e. ( { <. m , f >. | ( ( FSh ` f )
+        = f -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` ( Numn o. e ) )
+        ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg `
+        ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n ) ) ) /\ ( <. n
+        , T.n >. e. ( { <. m , f >. | ( ( FSh ` f ) = f -> A. e e. ( NN0 ^m NN0
+        ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g
+        -> R0n |-n ( ( FRewn ` f ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn
+        o. e ) ) ) ) ) ) } i^i Delta0n ) /\ <. n , F.n >. e. ( { <. m , f >. |
+        ( ( FSh ` f ) = f -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( (
+        e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` (
+        Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n
+        |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n )
+        ) ) /\ A. p A. q ( ( <. n , p >. e. ( { <. m , f >. | ( ( FSh ` f ) = f
+        -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` ( Numn o. e ) )
+        ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg `
+        ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n ) /\ <. n , q
+        >. e. ( { <. m , f >. | ( ( FSh ` f ) = f -> A. e e. ( NN0 ^m NN0 ) A.
+        g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n
+        |-n ( ( FRewn ` f ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn o. e )
+        ) ) ) ) ) } i^i Delta0n ) ) -> ( <. n , ( p /\n q ) >. e. ( { <. m , f
+        >. | ( ( FSh ` f ) = f -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 )
+        ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f )
+        ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g ->
+        R0n |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i
+        Delta0n ) /\ <. n , ( p \/n q ) >. e. ( { <. m , f >. | ( ( FSh ` f ) =
+        f -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` ( Numn o. e ) )
+        ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg `
+        ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n ) ) ) /\ A. t
+        e. ( STerm ` n ) A. p ( <. ( n + 1 ) , p >. e. ( { <. m , f >. | ( (
+        FSh ` f ) = f -> A. e e. ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` (
+        Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n
+        |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n )
+        -> ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p ) ) >.
+        e. ( { <. m , f >. | ( ( FSh ` f ) = f -> A. e e. ( NN0 ^m NN0 ) A. g
+        e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n
+        |-n ( ( FRewn ` f ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg ` ( ( FRewn ` f ) ` ( Numn o. e )
+        ) ) ) ) ) } i^i Delta0n ) /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh
+        ` t ) ) /\n p ) ) >. e. ( { <. m , f >. | ( ( FSh ` f ) = f -> A. e e.
+        ( NN0 ^m NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` f ) g -> R0n |-n ( ( FRewn ` f ) ` ( Numn o. e ) ) ) /\ ( -. e (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` f ) g -> R0n |-n ( FNeg ` ( ( FRewn ` f
+        ) ` ( Numn o. e ) ) ) ) ) ) } i^i Delta0n ) ) ) ) $=
+      ( cfv wbr crzn cprvn wi wa wral cdelta0n wcel syl2anc cv ceqn co cop cfsh
+      wceq ccnfld cn0 cress csatn cnumn ccom cfrewn wn cfneg cmap cin cnen cltn
+      copab cnltn csterm ctopn0 cbotn0 cann corn wal caddc cc0 cbvar ctbsh caln
+      cexn w3a simpr adantr delta0neq rzndeq rzndgin delta0nne rzndne delta0nlt
+      jca rzndlt delta0nnlt rzndnlt ralrimiva delta0ntop syl rzndtop delta0nbot
+      c1 id rzndbot simpld rzndgout simprd delta0nan rzndan delta0nor rzndor ex
+      a1i alrimivv delta0nbal rzndbal delta0nbex rzndbex alrimiv 3jca rgen ) HU
+      AZAUAZBUAZUBUCZUDEUAZUEKXPUFDUAZFUAZXPUGUHUIUCUJKZKLZMUKXQULZXPUMKKZNLOXT
+      UNMYBUOKNLOPFUHUHUPUCZQDYCQOGEUTRUQZSZXLXMXNURUCZUDYDSZPZXLXMXNUSUCZUDYDS
+      ZXLXMXNVAUCZUDYDSZPZPZBXLVBKZQZAYOQZXLVCUDYDSZXLVDUDYDSZPZPZXLJUAZUDYDSZX
+      LIUAZUDYDSZPZXLUUBUUDVEUCZUDYDSZXLUUBUUDVFUCZUDYDSZPZOZIVGJVGZXLWLVHUCZUU
+      BUDYDSZXLVIVJKZCUAZVKKZVAUCUUBVFUCVLKZUDYDSZXLUUPUURUSUCUUBVEUCVMKZUDYDSZ
+      PZOZJVGZCYOQZVNHUHXLUHSZUUAUUMUVFUVGYQYTUVGYPAYOUVGXMYOSZPZYNBYOUVIXNYOSZ
+      PZYHYMUVKYEYGUVKXLXORLZXOUEKXOUFXQXRXOXSKLZMYAXOUMKKZNLOUVMUNMUVNUOKNLOPF
+      YCQDYCQOZYEUVKUVHUVJUVLUVIUVHUVJUVGUVHVOVPZUVIUVJVOZXMXNXLVQTUVKUVHUVJUVO
+      UVPUVQXMXNDFXLVRTXODEFGXLVSTUVKXLYFRLZYFUEKYFUFXQXRYFXSKLZMYAYFUMKKZNLOUV
+      SUNMUVTUOKNLOPFYCQDYCQOZYGUVKUVHUVJUVRUVPUVQXMXNXLVTTUVKUVHUVJUWAUVPUVQXM
+      XNDFXLWATYFDEFGXLVSTWCUVKYJYLUVKXLYIRLZYIUEKYIUFXQXRYIXSKLZMYAYIUMKKZNLOU
+      WCUNMUWDUOKNLOPFYCQDYCQOZYJUVKUVHUVJUWBUVPUVQXMXNXLWBTUVKUVHUVJUWEUVPUVQX
+      MXNDFXLWDTYIDEFGXLVSTUVKXLYKRLZYKUEKYKUFXQXRYKXSKLZMYAYKUMKKZNLOUWGUNMUWH
+      UOKNLOPFYCQDYCQOZYLUVKUVHUVJUWFUVPUVQXMXNXLWETUVKUVHUVJUWIUVPUVQXMXNDFXLW
+      FTYKDEFGXLVSTWCWCWGWGUVGYRYSUVGXLVCRLZVCUEKVCUFXQXRVCXSKLZMYAVCUMKKZNLOUW
+      KUNMUWLUOKNLOPFYCQDYCQOZYRUVGUVGUWJUVGWMZXLWHWIUWMUVGDFWJXCVCDEFGXLVSTUVG
+      XLVDRLZVDUEKVDUFXQXRVDXSKLZMYAVDUMKKZNLOUWPUNMUWQUOKNLOPFYCQDYCQOZYSUVGUV
+      GUWOUWNXLWKWIUWRUVGDFWNXCVDDEFGXLVSTWCWCUVGUULJIUVGUUFUUKUVGUUFPZUUHUUJUW
+      SXLUUGRLZUUGUEKUUGUFXQXRUUGXSKLZMYAUUGUMKKZNLOUXAUNMUXBUOKNLOPFYCQDYCQOZU
+      UHUWSXLUUBRLZXLUUDRLZUWTUWSUXDUUBUEKUUBUFXQXRUUBXSKLZMYAUUBUMKKZNLOUXFUNM
+      UXGUOKNLOPFYCQDYCQOZUWSUUCUXDUXHPZUWSUUCUUEUVGUUFVOZWOUUBDEFGXLWPWIZWOZUW
+      SUXEUUDUEKUUDUFXQXRUUDXSKLZMYAUUDUMKKZNLOUXMUNMUXNUOKNLOPFYCQDYCQOZUWSUUE
+      UXEUXOPZUWSUUCUUEUXJWQUUDDEFGXLWPWIZWOZUUBUUDXLWRTUWSUXIUXPUXCUXKUXQUUBUU
+      DDFXLWSTUUGDEFGXLVSTUWSXLUUIRLZUUIUEKUUIUFXQXRUUIXSKLZMYAUUIUMKKZNLOUXTUN
+      MUYAUOKNLOPFYCQDYCQOZUUJUWSUXDUXEUXSUXLUXRUUBUUDXLWTTUWSUXIUXPUYBUXKUXQUU
+      BUUDDFXLXATUUIDEFGXLVSTWCXBXDUVGUVECYOUVGUUQYOSZPZUVDJUYDUUOUVCUYDUUOPZUU
+      TUVBUYEXLUUSRLZUUSUEKUUSUFXQXRUUSXSKLZMYAUUSUMKKZNLOUYGUNMUYHUOKNLOPFYCQD
+      YCQOZUUTUYEUYCUUNUUBRLZUYFUYDUYCUUOUVGUYCVOVPZUYEUYJUXHUYEUUOUYJUXHPZUYDU
+      UOVOUUBDEFGUUNWPWIZWOZUUBUUQXLXETUYEUYCUYLUYIUYKUYMUUQUUBDFXLXFTUUSDEFGXL
+      VSTUYEXLUVARLZUVAUEKUVAUFXQXRUVAXSKLZMYAUVAUMKKZNLOUYPUNMUYQUOKNLOPFYCQDY
+      CQOZUVBUYEUYCUYJUYOUYKUYNUUBUUQXLXGTUYEUYCUYLUYRUYKUYMUUQUUBDFXLXHTUVADEF
+      GXLVSTWCXBXIWGXJXK $.
+  $}
+
+  ${
+    $d e f g m n p q t x y $.
+    $d e A $.
+    $d e N $.
+    $d f A $.
+    $d f N $.
+    $d g A $.
+    $d g N $.
+    $d m A $.
+    $d m N $.
+    $d n A $.
+    $d n N $.
+    $d p A $.
+    $d p N $.
+    $d q A $.
+    $d q N $.
+    $d t A $.
+    $d t N $.
+    $d x A $.
+    $d x N $.
+    $d y A $.
+    $d y N $.
+    $( Completeness of ` R0n ` for bounded formulas, the core of Sigma-1
+       completeness in the Foundation library for Lean:  for a bounded formula
+       ` A ` without free variables and all assignments ` e ` , ` g ` , if the
+       standard model satisfies ` A ` under ` e ` then ` R0n ` proves the
+       numeral instance of ` A ` by ` e ` , and otherwise ` R0n ` refutes it.
+       Proved by the rule induction ~ delta0nind2 with ~ rzndcl .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndind $p |- ( N Delta0n A -> ( ( FSh ` A ) = A -> A. e e. ( NN0 ^m
+        NN0 ) A. g e. ( NN0 ^m NN0 ) ( ( e ( ( Satn ` ( CCfld |`s NN0 ) ) ` A )
+        g -> R0n |-n ( ( FRewn ` A ) ` ( Numn o. e ) ) ) /\ ( -. e ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` A ) g -> R0n |-n ( FNeg ` ( ( FRewn ` A ) ` ( Numn
+        o. e ) ) ) ) ) ) ) $=
+      ( vf vn vx vy vp vq cdelta0n wbr cop cv cfv co wi wa wral wcel vm vt cfsh
+      wceq ccnfld cn0 cress csatn crzn cnumn ccom cfrewn cprvn cfneg cmap copab
+      wn id df-br sylib ceqn cin cnen cltn cnltn csterm ctopn0 cbotn0 cann corn
+      wal c1 caddc cc0 cbvar ctbsh caln cexn w3a rzndcl delta0nind2 ax-mp sseli
+      wss syl cvv wb delta0nrel brrelex12i rzndrel mpbid ) DAKLZDAMZENZUCOWNUDB
+      NZCNZWNUEUFUGPUHOZOLZUIUJWOUKZWNULOOZUMLQWRUQUIWTUNOUMLQRCUFUFUOPZSBXASQU
+      AEUPZTZAUCOAUDWOWPAWQOLZUIWSAULOOZUMLQXDUQUIXEUNOUMLQRCXASBXASQZWLWMKTZXC
+      WLWLXGWLURZDAKUSUTKXBWMFNZGNZHNZVAPMXBKVBZTXIXJXKVCPMXLTRXIXJXKVDPMXLTXIX
+      JXKVEPMXLTRRHXIVFOZSGXMSXIVGMXLTXIVHMXLTRRXIINZMXLTXIJNZMXLTRXIXNXOVIPMXL
+      TXIXNXOVJPMXLTRQJVKIVKXIVLVMPXNMXLTXIVNVOOZUBNVPOZVEPXNVJPVQOMXLTXIXPXQVD
+      PXNVIPVROMXLTRQIVKUBXMSVSFUFSKXBWDGHUBBECUAFJIVTGHUBXBFJIWAWBWCWEWLDWFTAW
+      FTRZXCXFWGWLWLXRXHDAKWHWIWEAWFBECUADWFWJWEWK $.
+  $}
+
+  ${
+    $d e g $.
+    $d e A $.
+    $d e E $.
+    $d e F $.
+    $d e N $.
+    $d g A $.
+    $d g E $.
+    $d g F $.
+    $d g N $.
+    $( Completeness of ` R0n ` for bounded formulas, the core of Sigma-1
+       completeness in the Foundation library for Lean, for given assignments:
+       if a bounded formula ` A ` without free variables is true in the
+       standard model with ` E ` as the bound assignment, then ` R0n ` proves
+       its numeral instance, and if it is false, then ` R0n ` refutes it.  Form
+       of ~ rzndind .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndcomp $p |- ( ( N Delta0n A /\ ( FSh ` A ) = A /\ ( E e. ( NN0 ^m
+        NN0 ) /\ F e. ( NN0 ^m NN0 ) ) ) -> ( ( E ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` A ) F -> R0n |-n ( ( FRewn ` A ) ` ( Numn o. E ) ) ) /\ ( -. E ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` A ) F -> R0n |-n ( FNeg ` ( ( FRewn ` A )
+        ` ( Numn o. E ) ) ) ) ) ) $=
+      ( ve vg wbr cfv wceq cn0 wa cnumn cprvn wi wn cfneg eqidd breq12d imbi12d
+      crzn cdelta0n cfsh cmap co wcel w3a cv ccnfld cress csatn ccom wral simp3
+      cfrewn simp2 simp1 rzndind syl mpd id coeq2d fveq2d notbid anbi12d rspc2v
+      biidd sylc ) DAUAGZAUBHAIZBJJUCUDZUECVJUEKZUFZVKEUGZFUGZAUHJUIUDUJHHZGZTL
+      VMUKZAUNHZHZMGZNZVPOZTVSPHZMGZNZKZFVJULEVJULZBCVOGZTLBUKZVRHZMGZNZWHOZTWJ
+      PHZMGZNZKZVHVIVKUMVLVIWGVHVIVKUOVLVHVIWGNVHVIVKUPAEFDUQURUSWFWQBVNVOGZWKN
+      ZWROZWONZKEFBCVJVJVMBIZWAWSWEXAXBVPWRVTWKXBVMBVNVNVOXBUTZXBVNQRZXBTTVSWJM
+      XBTQZXBVQWIVRXBVMBLXCVAVBZRSXBWBWTWDWOXBVPWRXDVCXBTTWCWNMXEXBVSWJPXFVBRSV
+      DVNCIZWSWLXAWPXGWRWHWKWKXGBBVNCVOXGBQXGUTRZXGWKVFSXGWTWMWOWOXGWRWHXHVCXGW
+      OVFSVDVEVG $.
+  $}
+
+  ${
+    $d f A $.
+    $( Completeness of ` R0n ` for bounded sentences, the core of Sigma-1
+       completeness in the Foundation library for Lean:  every bounded sentence
+       true in the standard model is provable in ` R0n ` .  With ~ rznmsnd , `
+       R0n ` proves exactly the true bounded sentences.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rzndsnt $p |- ( ( 0 Delta0n A /\ ( FSh ` A ) = A ) -> ( ( CCfld |`s NN0
+        ) |=n A -> R0n |-n A ) ) $=
+      ( vf cc0 wbr cfv wceq wa cn0 co crzn cprvn cnumn wcel a1i cvv adantr cres
+      syl cbvar c0 cdelta0n cfsh ccnfld cress cmodn ccom cfrewn csatn cmap wral
+      cbs cv wf numnf nn0ex jca elmapg mpbird stdnmap eleqtrdi simpr csform w3a
+      wb ovex simpl delta0nsf 3jca satnimodn0 mpbid eqidd id breq12d rspcv sylc
+      simprd wi wn cfneg rzndcomp simpld csterm cfzo rznsnumf fzo0 reseq2i res0
+      mpd eqtri eqtr4i prvnleidr breqtrd ex ) CAUADZAUBEAFZGZUCHUDIZAUEDZJAKDWP
+      WRGZJLLUFZAUGEEZAKWSLLAWQUHEEZDZJXAKDZWSLWQUKEHUIIZMZLBULZXBDZBXEUJZXCWPX
+      FWRWPLHHUIIZXEWPLXJMZHHLUMZXLWPUNNZWPHOMZXNGXKXLVDWPXNXNXNWPUONZXOUPHHLOO
+      UQRURZUSUTZPWSWRXIWPWRVAWPWRXIVDZWRWPWQOMZACVBEMZXFVCXRWPXSXTXFXSWPUCHUDV
+      ENWPCHMZXTWPWNYAXTGWNWOVFZACVGRVPZXQVHALBOWQVIRPVJXHXCBLXEXGLFZLLXGLXBYDL
+      VKYDVLVMVNVOWSXCXDVQZXCVRJXAVSEKDVQZWSWNWOXKXKGZVCYEYFGWSWNWOYGWPWNWRYBPW
+      PWOWRWNWOVAPWSXKXKWPXKWRXPPZYHUPVHALLCVTRWAWHWPXAAFZWRWPXTHCWBEWTUMZWTCCW
+      CIZQZSYKQZFZVCYIWPXTYJYNYCWPXLYJXMLWDRYNWPYLTYMYLWTTQTYKTWTCWEZWFWTWGWIYM
+      STQTYKTSYOWFSWGWIWJNVHAWTCCWKRPWLWM $.
+  $}
+
+  ${
+    $d f A $.
+    $( Completeness of ` R0n ` for bounded sentences, negative part:  every
+       bounded sentence false in the standard model is refuted in ` R0n ` .
+       With ~ rzndsnt , ` R0n ` decides every bounded sentence.  At level 0 the
+       numeral instance is the sentence itself, by ~ prvnleidr .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rzndsntn $p |- ( ( 0 Delta0n A /\ ( FSh ` A ) = A ) -> ( -. ( CCfld |`s
+        NN0 ) |=n A -> R0n |-n ( FNeg ` A ) ) ) $=
+      ( vf cc0 wbr cfv wa cn0 co crzn cprvn cnumn simpr cvv wcel a1i syl adantr
+      cres cbvar c0 cdelta0n cfsh wceq ccnfld cress cmodn wn cfneg cv csatn cbs
+      cmap wrex wral wb csform w3a simpl delta0nsf simprd wf numnf nn0ex elmapg
+      ovex jca mpbird stdnmap eleqtrdi 3jca satnimodn0 mtbid rexnal sylibr ccom
+      cfrewn wi eleqtrrdi rzndcomp csterm cfzo rznsnumf fzo0 reseq2i res0 eqtri
+      mpd eqtr4i prvnleidr fveq2d breqtrd ex rexlimdva ) CAUADZAUBEAUCZFZUDGUEH
+      ZAUFDZUGZIAUHEZJDZWPWSFZKBUIZAWQUJEEDZUGZBWQUKEGULHZUMZXAXBXDBXFUNZUGXGXB
+      WRXHWPWSLWPWRXHUOZWSWPWQMNZACUPENZKXFNZUQXIWPXJXKXLXJWPUDGUEVEOWPCGNZXKWP
+      WNXMXKFWNWOURZACUSPUTZWPKGGULHZXFWPKXPNZGGKVAZXRWPVBOZWPGMNZXTFXQXRUOWPXT
+      XTXTWPVCOZYAVFGGKMMVDPVGZVHVIVJAKBMWQVKPQVLXDBXFVMVNXBXEXABXFXBXCXFNZFZXE
+      XAYDXEFZIKKVOZAVPEEZUHEZWTJYEXEIYHJDZYDXELYDXEYIVQZXEYDXDIYGJDVQZYJYDWNWO
+      XQXCXPNZFZUQYKYJFYDWNWOYMXBWNYCWPWNWSXNQQXBWOYCWPWOWSWNWOLQQYDXQYLXBXQYCW
+      PXQWSYBQQYDXCXFXPXBYCLVHVRVFVJAKXCCVSPUTQWGYEYGAUHYDYGAUCZXEXBYNYCWPYNWSW
+      PXKGCVTEYFVAZYFCCWAHZRZSYPRZUCZUQYNWPXKYOYSXOWPXRYOXSKWBPYSWPYQTYRYQYFTRT
+      YPTYFCWCZWDYFWEWFYRSTRTYPTSYTWDSWEWFWHOVJAYFCCWIPQQQWJWKWLWMWGWL $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

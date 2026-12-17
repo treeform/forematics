@@ -571334,6 +571334,417 @@ $)
       ) ) ) $.
   $}
 
+  ${
+    $d x X $.
+    $( Value of ` CTag ` of ~ df-ctag at a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ctagval $p |- ( X e. NN0 -> ( CTag ` X ) = ( 1st ` ( `' NPair ` ( X - 1
+        ) ) ) ) $=
+      ( vx cv c1 cmin co cnpair ccnv cfv c1st cn0 cctag wceq oveq1 df-ctag fvex
+      fveq2d fvmpt ) BABCZDEFZGHZIZJIADEFZUAIZJIKLSAMZUBUDJUETUCUASADENQQBOUDJP
+      R $.
+  $}
+
+  ${
+    $d x X $.
+    $( Value of ` CArg ` of ~ df-carg at a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cargval $p |- ( X e. NN0 -> ( CArg ` X ) = ( 2nd ` ( `' NPair ` ( X - 1
+        ) ) ) ) $=
+      ( vx cv c1 cmin co cnpair ccnv cfv c2nd cn0 ccarg wceq oveq1 df-carg fvex
+      fveq2d fvmpt ) BABCZDEFZGHZIZJIADEFZUAIZJIKLSAMZUBUDJUETUCUASADENQQBOUDJP
+      R $.
+  $}
+
+  ${
+    $d x X $.
+    $( Value of ` CFst ` of ~ df-cfst at a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cfstval $p |- ( X e. NN0 -> ( CFst ` X ) = ( 1st ` ( `' NPair ` ( CArg
+        ` X ) ) ) ) $=
+      ( vx ccarg cfv cnpair ccnv c1st cn0 ccfst wceq fveq2 fveq2d df-cfst fvmpt
+      cv fvex ) BABOZCDZEFZDZGDACDZSDZGDHIQAJZTUBGUCRUASQACKLLBMUBGPN $.
+  $}
+
+  ${
+    $d x X $.
+    $( Value of ` CSnd ` of ~ df-csnd at a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    csndval $p |- ( X e. NN0 -> ( CSnd ` X ) = ( 2nd ` ( `' NPair ` ( CArg
+        ` X ) ) ) ) $=
+      ( vx ccarg cfv cnpair ccnv c2nd cn0 ccsnd wceq fveq2 fveq2d df-csnd fvmpt
+      cv fvex ) BABOZCDZEFZDZGDACDZSDZGDHIQAJZTUBGUCRUASQACKLLBMUBGPN $.
+  $}
+
+  ${
+    $( The value of ` CTag ` at the code ` ( ( T NPair A ) + 1 ) ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ctagcode $p |- ( ( T e. NN0 /\ A e. NN0 ) -> ( CTag ` ( ( T NPair A ) +
+        1 ) ) = T ) $=
+      ( cn0 wcel wa cnpair co caddc cctag cmin ccnv c1st wceq npaircl peano2nn0
+      c1 cfv syl ctagval fveq2d cc nn0cnd pncan1 npaircnv1st 3eqtrd ) BCDACDEZB
+      AFGZPHGZIQZUHPJGZFKZQZLQZUGUKQZLQBUFUHCDZUIUMMUFUGCDUOBANZUGORUHSRUFULUNL
+      UFUJUGUKUFUGUADUJUGMUFUGUPUBUGUCRTTBAUDUE $.
+  $}
+
+  ${
+    $( The value of ` CArg ` at the code ` ( ( T NPair A ) + 1 ) ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cargcode $p |- ( ( T e. NN0 /\ A e. NN0 ) -> ( CArg ` ( ( T NPair A ) +
+        1 ) ) = A ) $=
+      ( cn0 wcel wa cnpair co caddc ccarg cmin ccnv c2nd wceq npaircl peano2nn0
+      c1 cfv syl cargval fveq2d cc nn0cnd pncan1 npaircnv2nd 3eqtrd ) BCDACDEZB
+      AFGZPHGZIQZUHPJGZFKZQZLQZUGUKQZLQAUFUHCDZUIUMMUFUGCDUOBANZUGORUHSRUFULUNL
+      UFUJUGUKUFUGUADUJUGMUFUGUPUBUGUCRTTBAUDUE $.
+  $}
+
+  ${
+    $( The value of ` CFst ` at the code ` ( ( T NPair ( A NPair B ) ) + 1 )
+       ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cfstcode $p |- ( ( T e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( ( T
+        NPair ( A NPair B ) ) + 1 ) ) = A ) $=
+      ( cn0 wcel w3a cnpair co caddc ccfst ccarg ccnv c1st wceq npaircl syl2anc
+      c1 cfv syl fveq2d simp1 simp2 simp3 peano2nn0 cargcode npaircnv1st 3eqtrd
+      cfstval ) CDEZADEZBDEZFZCABGHZGHZQIHZJRZUOKRZGLZRZMRZUMURRZMRZAULUODEZUPU
+      TNULUNDEZVCULUIUMDEZVDUIUJUKUAZULUJUKVEUIUJUKUBZUIUJUKUCZABOPZCUMOPUNUDSU
+      OUHSULUSVAMULUQUMURULUIVEUQUMNVFVIUMCUEPTTULUJUKVBANVGVHABUFPUG $.
+  $}
+
+  ${
+    $( The value of ` CSnd ` at the code ` ( ( T NPair ( A NPair B ) ) + 1 )
+       ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    csndcode $p |- ( ( T e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( ( T
+        NPair ( A NPair B ) ) + 1 ) ) = B ) $=
+      ( cn0 wcel w3a cnpair co caddc ccsnd ccarg ccnv c2nd wceq npaircl syl2anc
+      c1 cfv syl fveq2d simp1 simp2 simp3 peano2nn0 cargcode npaircnv2nd 3eqtrd
+      csndval ) CDEZADEZBDEZFZCABGHZGHZQIHZJRZUOKRZGLZRZMRZUMURRZMRZBULUODEZUPU
+      TNULUNDEZVCULUIUMDEZVDUIUJUKUAZULUJUKVEUIUJUKUBZUIUJUKUCZABOPZCUMOPUNUDSU
+      OUHSULUSVAMULUQUMURULUIVEUQUMNVFVIUMCUEPTTULUJUKVBBNVGVHABUFPUG $.
+  $}
+
+  ${
+    $( Outside the range of ` NPair ` , the ` 1st ` component of its
+       converse is the empty set.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ccode1st0 $p |- ( -. A e. ran NPair -> ( 1st ` ( `' NPair ` A ) ) = (/)
+        ) $=
+      ( cnpair crn wcel wn ccnv cfv c1st c0 cdm df-rn eleq2i notbii ndmfv sylbi
+      wceq fveq2d 1st0 eqtrdi ) ABCZDZEZABFZGZHGIHGIUBUDIHUBAUCJZDZEUDIPUAUFTUE
+      ABKLMAUCNOQRS $.
+  $}
+
+  ${
+    $( Outside the range of ` NPair ` , the ` 2nd ` component of its
+       converse is the empty set.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ccode2nd0 $p |- ( -. A e. ran NPair -> ( 2nd ` ( `' NPair ` A ) ) = (/)
+        ) $=
+      ( cnpair crn wcel wn ccnv cfv c2nd c0 cdm df-rn eleq2i notbii ndmfv sylbi
+      wceq fveq2d 2nd0 eqtrdi ) ABCZDZEZABFZGZHGIHGIUBUDIHUBAUCJZDZEUDIPUAUFTUE
+      ABKLMAUCNOQRS $.
+  $}
+
+  ${
+    $( If the ` 1st ` component of the converse of ` NPair ` at ` A ` is a
+       complex number, then ` A ` is in the range of ` NPair ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ccodedm $p |- ( ( 1st ` ( `' NPair ` A ) ) e. CC -> A e. ran NPair ) $=
+      ( cnpair crn wcel ccnv cfv c1st cc wn c0 wceq ccode1st0 0ncn eleq1 mtbiri
+      syl con4i ) ABCDZABEFGFZHDZRISJKZTIALUATJHDMSJHNOPQ $.
+  $}
+
+  ${
+    $( If the ` 2nd ` component of the converse of ` NPair ` at ` A ` is a
+       complex number, then ` A ` is in the range of ` NPair ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ccodedm2 $p |- ( ( 2nd ` ( `' NPair ` A ) ) e. CC -> A e. ran NPair )
+        $=
+      ( cnpair crn wcel ccnv cfv c2nd cc wn c0 wceq ccode2nd0 0ncn eleq1 mtbiri
+      syl con4i ) ABCDZABEFGFZHDZRISJKZTIALUATJHDMSJHNOPQ $.
+  $}
+
+  ${
+    $( An element of the range of ` NPair ` is the pair of the components of
+       its converse, which are nonnegative integers.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ccodern $p |- ( A e. ran NPair -> ( ( 1st ` ( `' NPair ` A ) ) e. NN0
+        /\ ( 2nd ` ( `' NPair ` A ) ) e. NN0 /\ A = ( ( 1st ` ( `' NPair ` A )
+        ) NPair ( 2nd ` ( `' NPair ` A ) ) ) ) ) $=
+      ( cnpair crn wcel ccnv cfv c1st cn0 c2nd co wceq cxp wf1o npairf1 f1f1orn
+      wf1 ax-mp a1i syl2anc syl id f1ocnvdm xp1st f1ocnvfv2 npairfv eqtr3d 3jca
+      xp2nd ) ABCZDZABEFZGFZHDZUKIFZHDZAULUNBJZKUJUKHHLZDZUMUJUQUIBMZUJURUSUJUQ
+      HBPUSNUQHBOQRZUJUAZUQUIABUBSZUKHHUCTUJURUOVBUKHHUHTUJUKBFZAUPUJUSUJVCAKUT
+      VAUQUIABUDSUJURVCUPKVBUKUETUFUG $.
+  $}
+
+  ${
+    $( A nonnegative integer whose tag ` ( CTag `` X ) ` is a complex number
+       is a code with that tag and the argument ` ( CArg `` X ) ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ccodetag $p |- ( ( X e. NN0 /\ ( CTag ` X ) e. CC ) -> ( ( CTag ` X )
+        e. NN0 /\ ( CArg ` X ) e. NN0 /\ X = ( ( ( CTag ` X ) NPair ( CArg ` X
+        ) ) + 1 ) ) ) $=
+      ( cn0 wcel cctag cc wa ccarg cnpair co c1 caddc wceq cmin ccnv c1st simpl
+      cfv ctagval syl eqeltrd c2nd crn w3a simpr ccodedm ccodern simp1d cargval
+      eqeltrrd simp2d nn0cnd npcan1 simp3d oveq12d eqtr4d oveq1d eqtr3d 3jca )
+      ABCZADQZECZFZUTBCAGQZBCAUTVCHIZJKIZLVBUTAJMIZHNQZOQZBVBUSUTVHLUSVAPZARSZV
+      BVHBCZVGUAQZBCZVFVHVLHIZLZVBVFHUBCZVKVMVOUCVBVHECVPVBUTVHEVJUSVAUDUIVFUES
+      VFUFSZUGTVBVCVLBVBUSVCVLLVIAUHSZVBVKVMVOVQUJTVBVFJKIZAVEVBAECVSALVBAVIUKA
+      ULSVBVFVDJKVBVFVNVDVBVKVMVOVQUMVBUTVHVCVLHVJVRUNUOUPUQUR $.
+  $}
+
+  ${
+    $( The tag ` ( CTag `` X ) ` of a nonnegative integer is either a
+       nonnegative integer or the empty set.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ctagdich $p |- ( X e. NN0 -> ( ( CTag ` X ) e. NN0 \/ ( CTag ` X ) =
+        (/) ) ) $=
+      ( cn0 wcel c1 cmin co cnpair crn cctag cfv c0 wceq ccnv c1st c2nd ccodern
+      wo simp1d imbitrrid syl6 ctagval eleq1d orc ccode1st0 eqeq1d olc pm2.61d
+      wn ) ABCZADEFZGHCZAIJZBCZULKLZQZUIUKUMUOUKUMUIUJGMJZNJZBCZUKURUPOJZBCUJUQ
+      USGFLUJPRUIULUQBAUAZUBSUMUNUCTUIUKUHZUNUOVAUNUIUQKLUJUDUIULUQKUTUESUNUMUF
+      TUG $.
+  $}
+
+  ${
+    $( The empty set is not an extended real number.  Used to show that a
+       tag below a bound is a nonnegative integer, see ~ ctagltnn0 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ccode0nxr $p |- -. (/) e. RR* $=
+      ( c0 cxr wcel cr cpnf wceq cmnf w3o wn w3a 0ncn recn mto cuni cpw eqnetri
+      cc pwne0 necomi neii df-pnf df-mnf 3pm3.2i 3ioran mpbir elxr mtbir ) ABCA
+      DCZAEFZAGFZHZUKIUHIZUIIZUJIZJULUMUNUHAQCKALMAEEAEQNZOAUAUORPSTAGGAGEOAUBE
+      RPSTUCUHUIUJUDUEAUFUG $.
+  $}
+
+  ${
+    $( A tag ` ( CTag `` X ) ` that is less than something is a nonnegative
+       integer.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ctagltnn0 $p |- ( ( X e. NN0 /\ ( CTag ` X ) < A ) -> ( CTag ` X ) e.
+        NN0 ) $=
+      ( cn0 wcel cctag cfv clt wbr wa c0 wceq wo simpl ctagdich syl wn wi simpr
+      cxr ltrelxr brel simpld ccode0nxr eleq1 mtbiri con2i orel2 mpd ) BCDZBEFZ
+      AGHZIZUJCDZUJJKZLZUMULUIUOUIUKMBNOULUNPZUOUMQULUJSDZUPULUQASDZULUKUQURIUI
+      UKRUJASSGTUAOUBUNUQUNUQJSDUCUJJSUDUEUFOUNUMUGOUH $.
+  $}
+
+  ${
+    $( A nonnegative integer whose tag ` ( CTag `` X ) ` is less than
+       something is a code, see ~ ccodetag .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ccodetaglt $p |- ( ( X e. NN0 /\ ( CTag ` X ) < A ) -> ( ( CTag ` X )
+        e. NN0 /\ ( CArg ` X ) e. NN0 /\ X = ( ( ( CTag ` X ) NPair ( CArg ` X
+        ) ) + 1 ) ) ) $=
+      ( cn0 wcel cctag cfv clt wbr wa cc ccarg cnpair co c1 caddc w3a ctagltnn0
+      wceq simpl nn0cnd ccodetag syl2anc ) BCDZBEFZAGHZIZUCUDJDUDCDBKFZCDBUDUGL
+      MNOMRPUCUESUFUDABQTBUAUB $.
+  $}
+
+  ${
+    $( A nonnegative integer whose tag ` ( CTag `` X ) ` equals a complex
+       number is a code, see ~ ccodetag .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ccodetageq $p |- ( ( X e. NN0 /\ ( CTag ` X ) = A /\ A e. CC ) -> ( (
+        CTag ` X ) e. NN0 /\ ( CArg ` X ) e. NN0 /\ X = ( ( ( CTag ` X ) NPair
+        ( CArg ` X ) ) + 1 ) ) ) $=
+      ( cn0 wcel cctag cfv wceq cc ccarg cnpair co c1 caddc simp1 simp2 eqeltrd
+      w3a simp3 ccodetag syl2anc ) BCDZBEFZAGZAHDZQZUAUBHDUBCDBIFZCDBUBUFJKLMKG
+      QUAUCUDNUEUBAHUAUCUDOUAUCUDRPBST $.
+  $}
+
+  ${
+    $( A nonnegative integer whose tag ` ( CTag `` X ) ` and part ` ( CFst
+       `` X ) ` are complex numbers is a code whose argument is a pair, see
+       also ~ ccodepair2 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ccodepair $p |- ( ( X e. NN0 /\ ( CTag ` X ) e. CC /\ ( CFst ` X ) e.
+        CC ) -> ( ( CFst ` X ) e. NN0 /\ ( CSnd ` X ) e. NN0 /\ X = ( ( ( CTag
+        ` X ) NPair ( ( CFst ` X ) NPair ( CSnd ` X ) ) ) + 1 ) ) ) $=
+      ( cn0 wcel cctag cfv cc ccfst w3a ccsnd cnpair co c1 caddc wceq ccnv c1st
+      ccarg syl eqeltrd simp3d simp1 cfstval crn simp3 eqeltrrd ccodedm ccodern
+      simp1d csndval simp2d simp2 ccodetag syl2anc oveq12d eqtr4d oveq2d oveq1d
+      c2nd eqtrd 3jca ) ABCZADEZFCZAGEZFCZHZVDBCAIEZBCAVBVDVGJKZJKZLMKZNVFVDAQE
+      ZJOEZPEZBVFVAVDVMNVAVCVEUAZAUBRZVFVMBCZVLUREZBCZVKVMVQJKZNZVFVKJUCCZVPVRV
+      THVFVMFCWAVFVDVMFVOVAVCVEUDUEVKUFRVKUGRZUHSVFVGVQBVFVAVGVQNVNAUIRZVFVPVRV
+      TWBUJSVFAVBVKJKZLMKZVJVFVBBCZVKBCZAWENZVFVAVCWFWGWHHVNVAVCVEUKAULUMTVFWDV
+      ILMVFVKVHVBJVFVKVSVHVFVPVRVTWBTVFVDVMVGVQJVOWCUNUOUPUQUSUT $.
+  $}
+
+  ${
+    $( A nonnegative integer whose tag ` ( CTag `` X ) ` and part ` ( CSnd
+       `` X ) ` are complex numbers is a code whose argument is a pair, see
+       also ~ ccodepair .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ccodepair2 $p |- ( ( X e. NN0 /\ ( CTag ` X ) e. CC /\ ( CSnd ` X ) e.
+        CC ) -> ( ( CFst ` X ) e. NN0 /\ ( CSnd ` X ) e. NN0 /\ X = ( ( ( CTag
+        ` X ) NPair ( ( CFst ` X ) NPair ( CSnd ` X ) ) ) + 1 ) ) ) $=
+      ( cn0 wcel cctag cfv cc ccsnd w3a ccfst cnpair co c1 caddc wceq ccnv c1st
+      ccarg syl eqeltrd simp3d simp1 cfstval c2nd crn csndval eqeltrrd ccodedm2
+      simp3 ccodern simp1d simp2d ccodetag syl2anc oveq12d eqtr4d oveq2d oveq1d
+      simp2 eqtrd 3jca ) ABCZADEZFCZAGEZFCZHZAIEZBCVDBCAVBVGVDJKZJKZLMKZNVFVGAQ
+      EZJOEZPEZBVFVAVGVMNVAVCVEUAZAUBRZVFVMBCZVLUCEZBCZVKVMVQJKZNZVFVKJUDCZVPVR
+      VTHVFVQFCWAVFVDVQFVFVAVDVQNVNAUERZVAVCVEUHUFVKUGRVKUIRZUJSVFVDVQBWBVFVPVR
+      VTWCUKSVFAVBVKJKZLMKZVJVFVBBCZVKBCZAWENZVFVAVCWFWGWHHVNVAVCVEURAULUMTVFWD
+      VILMVFVKVHVBJVFVKVSVHVFVPVRVTWCTVFVGVMVDVQJVOWBUNUOUPUQUSUT $.
+  $}
+
+  ${
+    $( The argument ` ( CArg `` X ) ` of a code is less than the code.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    carglt $p |- ( ( X e. NN0 /\ ( CTag ` X ) e. CC ) -> ( CArg ` X ) < X )
+        $=
+      ( cn0 wcel cctag cfv cc wa ccarg cnpair co c1 caddc clt wbr wceq ccodetag
+      simp1d simp2d npaircodegt syl2anc simp3d breqtrrd ) ABCADEZFCGZAHEZUCUEIJ
+      KLJZAMUDUCBCZUEBCZUEUFMNUDUGUHAUFOZAPZQUDUGUHUIUJRUEUCSTUDUGUHUIUJUAUB $.
+  $}
+
+  ${
+    $( The part ` ( CFst `` X ) ` of the argument of a code is less than the
+       code, under the premises of ~ ccodepair .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cfstlt $p |- ( ( X e. NN0 /\ ( CTag ` X ) e. CC /\ ( CFst ` X ) e. CC )
+        -> ( CFst ` X ) < X ) $=
+      ( cn0 wcel cctag cfv cc ccfst w3a ccsnd cnpair co c1 caddc clt ccarg wceq
+      wa wbr simp1d jca simp1 simp2 ccodetag syl2anc ccodepair npairnestgt1 syl
+      simp2d simp3d breqtrrd ) ABCZADEZFCZAGEZFCZHZUNULUNAIEZJKJKLMKZANUPULBCZU
+      NBCZUQBCZQZQUNURNRUPUSVBUPUSAOEZBCZAULVCJKLMKPZUPUKUMUSVDVEHUKUMUOUAUKUMU
+      OUBAUCUDSUPUTVAUPUTVAAURPZAUEZSUPUTVAVFVGUHTTUNUQULUFUGUPUTVAVFVGUIUJ $.
+  $}
+
+  ${
+    $( The part ` ( CSnd `` X ) ` of the argument of a code is less than the
+       code, under the premises of ~ ccodepair .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    csndlt $p |- ( ( X e. NN0 /\ ( CTag ` X ) e. CC /\ ( CFst ` X ) e. CC )
+        -> ( CSnd ` X ) < X ) $=
+      ( cn0 wcel cctag cfv cc ccfst w3a ccsnd cnpair co c1 caddc clt ccarg wceq
+      wa wbr simp1d jca simp1 simp2 ccodetag syl2anc ccodepair npairnestgt2 syl
+      simp2d simp3d breqtrrd ) ABCZADEZFCZAGEZFCZHZAIEZULUNUQJKJKLMKZANUPULBCZU
+      NBCZUQBCZQZQUQURNRUPUSVBUPUSAOEZBCZAULVCJKLMKPZUPUKUMUSVDVEHUKUMUOUAUKUMU
+      OUBAUCUDSUPUTVAUPUTVAAURPZAUEZSUPUTVAVFVGUHTTUNUQULUFUGUPUTVAVFVGUIUJ $.
+  $}
+
+  ${
+    $( The part ` ( CFst `` X ) ` of the argument of a code is less than the
+       code, under the premises of ~ ccodepair2 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cfstlt2 $p |- ( ( X e. NN0 /\ ( CTag ` X ) e. CC /\ ( CSnd ` X ) e. CC
+        ) -> ( CFst ` X ) < X ) $=
+      ( cn0 wcel cctag cfv cc ccsnd w3a ccfst cnpair co c1 caddc clt ccarg wceq
+      wa wbr simp1d jca simp1 simp2 ccodetag ccodepair2 simp2d npairnestgt1 syl
+      syl2anc simp3d breqtrrd ) ABCZADEZFCZAGEZFCZHZAIEZULUQUNJKJKLMKZANUPULBCZ
+      UQBCZUNBCZQZQUQURNRUPUSVBUPUSAOEZBCZAULVCJKLMKPZUPUKUMUSVDVEHUKUMUOUAUKUM
+      UOUBAUCUHSUPUTVAUPUTVAAURPZAUDZSUPUTVAVFVGUETTUQUNULUFUGUPUTVAVFVGUIUJ $.
+  $}
+
+  ${
+    $( The part ` ( CSnd `` X ) ` of the argument of a code is less than the
+       code, under the premises of ~ ccodepair2 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    csndlt2 $p |- ( ( X e. NN0 /\ ( CTag ` X ) e. CC /\ ( CSnd ` X ) e. CC
+        ) -> ( CSnd ` X ) < X ) $=
+      ( cn0 wcel cctag cfv cc ccsnd w3a ccfst cnpair co c1 caddc clt ccarg wceq
+      wa wbr simp1d jca simp1 simp2 ccodetag ccodepair2 simp2d npairnestgt2 syl
+      syl2anc simp3d breqtrrd ) ABCZADEZFCZAGEZFCZHZUNULAIEZUNJKJKLMKZANUPULBCZ
+      UQBCZUNBCZQZQUNURNRUPUSVBUPUSAOEZBCZAULVCJKLMKPZUPUKUMUSVDVEHUKUMUOUAUKUM
+      UOUBAUCUHSUPUTVAUPUTVAAURPZAUDZSUPUTVAVFVGUETTUQUNULUFUGUPUTVAVFVGUIUJ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

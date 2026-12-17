@@ -431069,6 +431069,188 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y D $.
+    $d y ph $.
+    limcabs.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    limcabs.2 $e |- ( ph -> C e. ( ( x e. A |-> B ) limCC D ) ) $.
+    $( The absolute value of a function has as limit the absolute value of
+       its limit.  Compare ~ limcco .  Ported from theorem
+       "Filter.Tendsto.norm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Continuity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    limcabs $p |- ( ph -> ( abs ` C ) e. ( ( x e. A |-> ( abs ` B ) ) limCC
+        D ) ) $=
+      ( vy cc cabs cfv cv wcel wa cr cmpt co wceq fveq2 wne adantrr simpr recnd
+      abscld ccncf wfn wf absf ffn ax-mp dffn5 mpbi abscncf eqeltrri a1i limccl
+      climc sselid cnmptlimc simprr fveq2d limcco ) ABICJEEKLZDIMZKLZDKLFABMCNZ
+      DJNDEUAGUBAVEJNZOZVFVIVEAVHUCUEUDHAIJEPVFVDIJVFQZJPUFRZNAKVJVKKJUGZKVJSJP
+      KUHVLUIJPKUJUKIJKULUMUNUOUPABCDQZFURRJEFVMUQHUSVEEKTUTVEDKTAVGDESZOODEKAV
+      GVNVAVBVC $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y D $.
+    $d y ph $.
+    limcre.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    limcre.2 $e |- ( ph -> C e. ( ( x e. A |-> B ) limCC D ) ) $.
+    $( The real part of a function has as limit the real part of its limit.
+       Compare ~ limcco .  Ported from theorem "Filter.Tendsto.re" in Lean's
+       Mathlib (Mathlib.Analysis.RCLike.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    limcre $p |- ( ph -> ( Re ` C ) e. ( ( x e. A |-> ( Re ` B ) ) limCC D
+        ) ) $=
+      ( vy cc cre cfv cv wcel wa cr cmpt co wceq fveq2 wne simpr recld recnd wf
+      adantrr ccncf wfn ref ffn ax-mp dffn5 recncf eqeltrri climc limccl sselid
+      mpbi a1i cnmptlimc simprr fveq2d limcco ) ABICJEEKLZDIMZKLZDKLFABMCNZDJND
+      EUAGUFAVEJNZOZVFVIVEAVHUBUCUDHAIJEPVFVDIJVFQZJPUGRZNAKVJVKKJUHZKVJSJPKUEV
+      LUIJPKUJUKIJKULURUMUNUSABCDQZFUORJEFVMUPHUQVEEKTUTVEDKTAVGDESZOODEKAVGVNV
+      AVBVC $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y D $.
+    $d y ph $.
+    limcim.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    limcim.2 $e |- ( ph -> C e. ( ( x e. A |-> B ) limCC D ) ) $.
+    $( The imaginary part of a function has as limit the imaginary part of
+       its limit.  Compare ~ limcco .  Ported from theorem "Filter.Tendsto.im"
+       in Lean's Mathlib (Mathlib.Analysis.RCLike.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    limcim $p |- ( ph -> ( Im ` C ) e. ( ( x e. A |-> ( Im ` B ) ) limCC D
+        ) ) $=
+      ( vy cc cim cfv cv wcel wa cr cmpt co wceq fveq2 wne simpr imcld recnd wf
+      adantrr ccncf wfn imf ffn ax-mp dffn5 imcncf eqeltrri climc limccl sselid
+      mpbi a1i cnmptlimc simprr fveq2d limcco ) ABICJEEKLZDIMZKLZDKLFABMCNZDJND
+      EUAGUFAVEJNZOZVFVIVEAVHUBUCUDHAIJEPVFVDIJVFQZJPUGRZNAKVJVKKJUHZKVJSJPKUEV
+      LUIJPKUJUKIJKULURUMUNUSABCDQZFUORJEFVMUPHUQVEEKTUTVEDKTAVGDESZOODEKAVGVNV
+      AVBVC $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x N $.
+    $d x ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y D $.
+    $d y N $.
+    $d y ph $.
+    limcexp.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    limcexp.2 $e |- ( ph -> C e. ( ( x e. A |-> B ) limCC D ) ) $.
+    limcexp.3 $e |- ( ph -> N e. NN0 ) $.
+    $( The limit of a power of a function, for a fixed nonnegative integer
+       exponent ` N ` .  Compare ~ limcco .  Ported from theorem
+       "Filter.Tendsto.pow" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Monoid).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    limcexp $p |- ( ph -> ( C ^ N ) e. ( ( x e. A |-> ( B ^ N ) ) limCC D )
+        ) $=
+      ( vy cc cexp co cv wcel wne wa cmpt oveq1 adantrr simpr cn0 adantr expcld
+      ccncf expcncf syl climc limccl sselid cnmptlimc wceq simprr oveq1d limcco
+      ) ABKCLEEGMNZDKOZGMNZDGMNFABOCPZDLPDEQHUAAURLPZRURGAVAUBAGUCPZVAJUDUEIAKL
+      ELUSUQAVBKLUSSLLUFNPJKGUGUHABCDSZFUINLEFVCUJIUKUREGMTULURDGMTAUTDEUMZRRDE
+      GMAUTVDUNUOUP $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x E $.
+    $d x ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y D $.
+    $d y E $.
+    $d y ph $.
+    limcmulc.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    limcmulc.2 $e |- ( ph -> C e. ( ( x e. A |-> B ) limCC D ) ) $.
+    limcmulc.3 $e |- ( ph -> E e. CC ) $.
+    $( The limit of a function multiplied on the left by a constant ` E ` .
+       Compare ~ limcco .  Ported from theorem "Filter.Tendsto.const__mul" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.Monoid.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    limcmulc $p |- ( ph -> ( E x. C ) e. ( ( x e. A |-> ( E x. B ) ) limCC
+        D ) ) $=
+      ( vy cc cmul co cv wcel wne wa cmpt oveq2 adantrr adantr simpr ccncf eqid
+      mulcld mulc1cncf climc limccl sselid cnmptlimc wceq simprr oveq2d limcco
+      syl ) ABKCLEGEMNZDGKOZMNZGDMNFABOCPZDLPDEQHUAAURLPZRGURAGLPZVAJUBAVAUCUFI
+      AKLELUSUQAVBKLUSSZLLUDNPJKGVCVCUEUGUPABCDSZFUHNLEFVDUIIUJUREGMTUKURDGMTAU
+      TDEULZRRDEGMAUTVEUMUNUO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x D $.
+    $d x ph $.
+    limceq.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    limceq.2 $e |- ( ( ph /\ x e. A ) -> C e. CC ) $.
+    limceq.3 $e |- ( ( ph /\ x e. ( A \ { D } ) ) -> B = C ) $.
+    $( Two functions which agree outside the point ` D ` have the same
+       limits at ` D ` .  Compare ~ limcdif and ~ rlimeq .  Ported from theorem
+       "tendsto__nhdsWithin__congr" in Lean's Mathlib
+       (Mathlib.Topology.NhdsWithin).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    limceq $p |- ( ph -> ( ( x e. A |-> B ) limCC D ) = ( ( x e. A |-> C )
+        limCC D ) ) $=
+      ( cmpt cres climc co wceq resmpt ax-mp cc eqid fmptd limcdif csn cdif wss
+      mpteq2dva difss 3eqtr4g oveq1d 3eqtr4d ) ABCDJZCFUAZUBZKZFLMBCEJZUKKZFLMU
+      IFLMUMFLMAULUNFLABUKDJZBUKEJZULUNABUKDEIUDUKCUCZULUONCUJUEZBCUKDOPUQUNUPN
+      URBCUKEOPUFUGACFUIABCDQUIGUIRSTACFUMABCEQUMHUMRSTUH $.
+  $}
+
+  ${
     $d a g k u v x y z A $.  $d a g k u v x y z C $.  $d a g k u v x y F $.
     $d a g k u v y B $.  $d a g k u v y ph $.
     limciun.1 $e |- ( ph -> A e. Fin ) $.

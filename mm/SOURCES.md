@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering) and [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity) and [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -457,3 +457,51 @@ Of the 100 proofs from earlier revisions, 47 have labels prefixed with `hist-` t
 The ports from Scott Fenton’s nf.mm use the core’s set operations and functions. In particular, `nf-enprmap` pairs two-valued functions with subsets of their domain, and `nf-sbthlem3` follows from the core’s Schröder–Bernstein theorem `sbth`.
 
 Forematics, Metamath and mmverify.py verified all 63,245 proofs. Metamath checked markup and mathbox independence. Comparison with the core, optional editions and quarantine found no duplicate statements up to variable renaming. The additions introduce no axioms, symbols or definitions.
+
+## Public proofs of sign changes, finite support and convergence
+
+These 128 additions build on [the core at 7d24cc7](https://github.com/treeform/forematics/commit/7d24cc7431f964ba8a732cf0fb8ae09cec6dcfa1). The counts include supporting lemmas and historical formulations. Each table links to the source revisions. The proofs retain individual contributor credits.
+
+### Coefficient sign changes and bijections
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Rule of signs for coefficient words under multiplication by `x − C` with positive `C` and nonzero constant term (`signw`, `signwlem`, `signsvtn0idx`) | Thierry Arnoux, with expanded steps by Stefan O'Rear, Alexander van der Vekens and Norman Megill | 23 | [Dante-Broggi/set.mm · b51b214](https://github.com/Dante-Broggi/set.mm/blob/b51b2148ba9ead8951d8ad55db1cf0e938cd72f7/set.mm) · [CC0](https://github.com/Dante-Broggi/set.mm/blob/b51b2148ba9ead8951d8ad55db1cf0e938cd72f7/LICENSE) |
+| Bijections between function spaces and equinumerosity with the range of an injection (`nf-enmap1lem5`, `nf-enmap2lem5`, `nf-sbthlem2`) | Scott Fenton, adapted with OpenAI Codex | 9 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Precomposition with a function distributes over the tail cross product (`nf-txpcofun`) | Scott Fenton, adapted with OpenAI Codex using Benoit Jubin’s proofs of `coindir`, `coindirss` and `comodular` | 1 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+Thierry Arnoux’s `signw` counts sign changes in a list of real coefficients in ascending degree, skipping zeros. For a nonzero constant term and positive C, multiplication by the linear factor x − C increases the count by a positive odd integer. The proof uses the coefficient formulas from the previous batch. The port renames the index lemma to `signsvtn0idx` to keep the existing label intact.
+
+### Finite sums, polynomials and convergence from iset.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Finite support as vanishing outside a finite subset of the domain (`isfsuppfi`, `isfsuppfid`, `fsuppfiss`, `fsuppssal`) | Alexander van der Vekens, Steven Nguyen and Jim Kingdon, using a result by Thierry Arnoux | 4 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| A bound in the four-square theorem and the integral domain of residues modulo a prime (`4sqlem13m`, `znidom`) | Mario Carneiro, with revisions by Alexander van der Vekens and Jim Kingdon | 2 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Reindexing finite sums, applying homomorphisms, summing by rows and multiplying by constants (`gsumf1ofi`, `gsummhmfi`, `gsum2dfi`, `gsummulc1fi`) | Mario Carneiro, with revisions by Alexander van der Vekens, Jim Kingdon and Steven Nguyen | 10 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Finite bags, multivariate power series multiplication, and the zero and unit polynomials (`psrbagfsuppub`, `psrmulvalfifi`, `psr1fi`, `mpl0fi`, `mpl1fi`) | Jim Kingdon, Mario Carneiro and Stefan O’Rear, with revisions by Alexander van der Vekens and Steven Nguyen | 9 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Real and complex Cauchy sequences with an explicit convergence rate (`climrecvg1n`, `climcvg1n`) and comparison with a geometric series (`cvgcmp2n`) | Jim Kingdon | 3 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Ratio tests for series starting at one or at any integer (`cvgratnn`, `cvgratz`) | Norman Megill, with revisions by Jim Kingdon | 2 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+
+The 30 ports preserve the source hypotheses, conclusions and mandatory distinct-variable conditions. OpenAI Codex adapted the [finite-support criterion](https://us.metamath.org/ileuni/isfsuppfi.html) to the core’s `isfsupp`. The support itself serves as the finite set in one direction. In the other direction, any finite set outside which the function equals its designated zero contains the support. The proof expands Thierry Arnoux’s `suppiniseg` to avoid a dependency across mathboxes.
+
+For the two Cauchy criteria, `arch` gives an index beyond which the bound C/n falls below a given positive tolerance. The core’s `caucvg` then gives convergence. The [ratio test](https://us.metamath.org/ileuni/cvgratz.html) allows a complex series to start at any integer.
+
+### Earlier results from set.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Subspace bases and subbases, compact generation, meets and joins of covers, limits (`restsubbas`, `hist-kgen2ss`, `hist-fnejoin2`, `hist-cxplim`) | Mario Carneiro, Jeff Hankins and Frédéric Liné | 18 | [set.mm 7-May-2015 · 28e899c](https://github.com/metamath/set.mm/blob/28e899c4fc45f4d60abcd6bb7b2bd52d70324b9f/set.mm) |
+| Transfinite recursion via well-founded recursion (`tfrALTlem`) | Scott Fenton | 1 | [set.mm 30-Jun-2017 · f04e35d](https://github.com/metamath/set.mm/blob/f04e35d8529e1e5b3ca6414029cf6250ecc59018/set.mm) |
+| The real field as a restriction of the complex field, exponential and logarithmic group isomorphisms, and support under left multiplication (`hist-rearchi`, `hist-reefgim`, `hist-reloggim`, `hist-rrgsupp`) | Thierry Arnoux, Mario Carneiro and Stefan O'Rear | 23 | [set.mm 13-Jun-2019 · 683488c](https://github.com/metamath/set.mm/blob/683488c3b778492e30ab3a83f361be1786835faf/set.mm) |
+| Additive-group isomorphism from a ring to its scalar matrices (`scmatgim`) | Alexander van der Vekens | 1 | [set.mm 30-Dec-2019 · 4792d5a](https://github.com/metamath/set.mm/blob/4792d5a993b4b68e85fae7a035debcd710c95e57/set.mm) |
+| Rays expressed directly by betweenness, collinearity and reflection in Tarski geometry (`hist-ishlg`, `hist-hltr`, `hist-mirbtwnhl`) | Thierry Arnoux | 15 | [set.mm 9-Mar-2020 · 2ff0920](https://github.com/metamath/set.mm/blob/2ff0920897f9d93e2abb0140c94f73a6efabcba7/set.mm) |
+| Length-two closed walks without a simple-graph assumption and conditional evaluation of restricted relations (`hist-numclwwlkovf2`, `hist-fvmptopab`) | Alexander van der Vekens | 2 | [set.mm · 12bb7eb](https://github.com/metamath/set.mm/blob/12bb7eb6c55846d2205b71fcac3ef3ef422b56d8/set.mm) |
+| Removing the preimage of the last element of a finite successor ordinal without a separate sethood hypothesis on the source (`hist-dif1enlem`) | BTernaryTau | 1 | [set.mm · 5f2ff96](https://github.com/metamath/set.mm/blob/5f2ff96be94fd04a83bead004fe848671a0c088e/set.mm) |
+| Surreal sums as an image of a Cartesian product intersected with the surreals (`addscllem1`) | Scott Fenton | 1 | [set.mm · 8921053](https://github.com/metamath/set.mm/blob/89210536dbbf40700d027e44f0b1841a7288c47f/set.mm) |
+| Equivalence of separation by neighborhoods and by open neighborhoods (`isnrm4lem2`, `isnrm4lem3`) | Zhi Wang | 2 | [set.mm · 89b88d1](https://github.com/metamath/set.mm/blob/89b88d14e9aa4c68e848bbaaa5f784de04ce4215/set.mm) |
+| An injective composition gives a bijection from the restricted domain of the first map onto the intermediate image (`hist-fcoresf1`) | Gérard Lang and Alexander van der Vekens | 1 | [set.mm · 0b6b89c](https://github.com/metamath/set.mm/blob/0b6b89c9f79efae5d2103bbe16c185a0e2107960/set.mm) |
+
+The 65 results from earlier revisions include 55 labels prefixed with `hist-` to distinguish them from existing formulations. For example, `hist-fcoresf1` gives a bijection onto the intermediate image when a composition is injective.
+
+Forematics, Metamath and mmverify.py verified all 63,440 proofs. Metamath checked markup and mathbox independence. Comparison with the core, optional editions and quarantine found no duplicate statements up to variable renaming. The additions introduce no axioms, symbols or definitions.

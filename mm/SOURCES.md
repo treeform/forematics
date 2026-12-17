@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion) and [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry) and [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -604,3 +604,69 @@ The nf.mm results use the existing class of singletons and equivalence classes u
 The group sums and free module results use explicit expressions for the support of a function. In the geometry proofs, `hist-opphllem3` and `hist-opphllem4` treat special cases used to prove the more general `hist-opphllem6` and `hist-opphllem5` respectively.
 
 Forematics, Metamath and mmverify.py verified all 63,867 proofs. Metamath also checked markup and mathbox independence. The 130 additions introduce no axioms, symbols or definitions. All existing statements and proofs are unchanged.
+
+## Public proofs of completeness, polynomial matrices and derivatives
+
+These 172 additions build on [the core at c07afdb](https://github.com/treeform/forematics/commit/c07afdb8599b62f270a6535675649dbe0d68d6c4). Counts include supporting lemmas, adaptations and historical formulations. Individual proofs credit their contributors. The tables link to the source revisions.
+
+### Completeness and induction from iset.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Intersections of inhabited classes of ordinals and the cardinality of well-orderable and finite sets (`onintonm`, `cardcl`, `ficardon`) | Mario Carneiro and Jim Kingdon | 3 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Real-number completeness for sequences with a reciprocal error bound (`iset-caucvg`, `caucvgre`) | Jim Kingdon, with a new proof of the first statement by OpenAI Codex | 2 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Negative trichotomy, extrema of pairs of real numbers and the power set of the ordinal one (`ltntri`, `maxclpr`, `minclpr`, `pw1ninf`) | Jim Kingdon | 4 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Existential elimination, successor characterization, transitivity and induction on finite ordinals (`bj-exlimmp`, `bj-nn0suc`, `bj-nntrans2`, `bj-findis`, `bj-findisg`, `bj-findes`) | Benoît Jubin, adapted by OpenAI Codex | 9 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Chain rule by composition of limits on a punctured domain (`iset-dvcoapbr`) | Mario Carneiro, with revisions by Jim Kingdon | 1 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+
+Jim Kingdon’s [real-number completeness statement](https://us.metamath.org/ileuni/axcaucvg.html) also appears as the axiom `ax-caucvg` in iset.mm. Here `iset-caucvg` proves that exact statement from `cvg1n`. The proof uses a bound of 1/n, handles equal indices separately and translates the source’s order and reciprocal notation. The proof of `caucvgre` then uses this theorem in place of the axiom. Neither proof uses Choice.
+
+The chain rule `iset-dvcoapbr` uses `iset-limccoap`. It requires that no other point in the domain of the inner function have the same image as the point of differentiation. The port interprets numerical apartness as inequality. The existing `dvcobr` treats the more general case.
+
+### Polynomial matrices, lattices and earlier set.mm editions
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| The union of all tails of a directed set (`tailuni`) | Jeff Hankins | 1 | [set.mm 7-May-2015 · 051a304](https://github.com/metamath/set.mm/blob/051a3042311f076ec9403066ac59ee2a242293d4/set.mm) |
+| Integer tail suprema, Cauchy sequences and uniqueness of sums from subspaces meeting only at zero (`hist-limsupgle`, `caucvglem2`, `lssdisjb`) | Norman Megill, Mario Carneiro and Stefan O'Rear | 12 | [set.mm 10-Nov-2015 · 80e5dc9](https://github.com/metamath/set.mm/blob/80e5dc999a7fc9ffee6f519fb1816ee32be0d772/set.mm) |
+| Orbit-stabilizer bijection on cosets, complete lattice of closed subspaces and continuous extension of a difference quotient (`hist-orbsta`, `mreclatdemo`, `hist-ftc1lem6`) | Mario Carneiro and Stefan O'Rear, using Zhi Wang’s proof of `mreclat` | 7 | [set.mm 14-Jun-2016 · fc5a647](https://github.com/metamath/set.mm/blob/fc5a6473134afc11aefd3e13ed34427929b00ad4/set.mm) |
+| Explicit support in direct products, group sums, power series and linear spans (`hist-dprdfadd`, `hist-gsummulgz`, `hist-mpllsslem`, `hist-ellspd`) | Mario Carneiro and Stefan O'Rear, with expanded steps by Norman Megill | 22 | [set.mm 21-Apr-2017 · 1dd6d44](https://github.com/metamath/set.mm/blob/1dd6d4495f3599a3dac94821286432765463b78e/set.mm) |
+| Uniqueness of a supremum and the domain of a sequence of dyadic square covers (`spweu`, `hist-dya2iocrfn`) | Norman Megill and Thierry Arnoux | 2 | [set.mm 27-Nov-2017 · 4c362a8](https://github.com/metamath/set.mm/blob/4c362a8ae58c7aa054ed4b841fdba970cff57441/set.mm) |
+| Solvability of a square linear system on column vectors when the determinant is a unit (`lsesolex`) | Alexander van der Vekens | 1 | [set.mm 21-Feb-2019 · b978425](https://github.com/metamath/set.mm/blob/b97842546c461b79cce6d398a074c43420062439/set.mm) |
+| Explicit ring isomorphism from matrices over polynomials to polynomials over matrices via coefficient matrices (`pmatcollpw1dst`, `pmattomply1coe1`, `pmattomply1rngiso`) | Alexander van der Vekens, with expanded steps by Norman Megill | 24 | [set.mm 25-Oct-2019 · 9e48eb4](https://github.com/metamath/set.mm/blob/9e48eb44b81526d21fa8643ff0af65cb7a7b85fd/set.mm) |
+
+The proof of `pmattomply1rngiso` builds the isomorphism explicitly by collecting the coefficient matrices of a polynomial matrix. In `mreclatdemo`, Stefan O’Rear’s proof that closed subspaces form a complete lattice uses Zhi Wang’s `mreclat`. This discharges the extra hypothesis of `mreclatdemoBAD`. Both the original conditional proof and its historical comment remain in place.
+
+### Polynomial roots, arithmetic and geometry
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| How removing a positive root changes the degree and sign variations of a real polynomial, with factorization steps for Descartes’ rule (`dscdegt`, `descartlem1par`, `dscmultstep`, `dscxfact`) | Umit Teoman Dogan | 32 | [PR 5358](https://github.com/metamath/set.mm/pull/5358) · [b172e31](https://github.com/metamath/set.mm/blob/b172e31f2f9a655b25f9021eaba14f39b41735bb/set.mm) |
+| Cancellation modulo real numbers and primes, multiplicative identities and domain tests for Liouville’s function and prime Omega (`modaddcand`, `prmmulfzocand`, `fmulmuliffd`, `liourcl`, `bomrcl`) | Zhi Wang | 11 | [PR 5560](https://github.com/metamath/set.mm/pull/5560) · [f6eff48](https://github.com/metamath/set.mm/blob/f6eff48e87cecba2183a06d26bd7b4974b5f92be/set.mm) |
+| Collinear points on a common ray or on opposite sides of a given point (`hlorbtwn`) | Jorge Agra | 1 | [PR 5432](https://github.com/metamath/set.mm/pull/5432) · [28f5567](https://github.com/metamath/set.mm/blob/28f5567c57af9341949c5b5a1ab7b52b4c83e972/set.mm) |
+| Extending the upper endpoint of a half-open integer interval (`elfzonn0elfzo`) | Alexander van der Vekens | 1 | [PR 5005](https://github.com/metamath/set.mm/pull/5005) · [b2008c6](https://github.com/metamath/set.mm/blob/b2008c69f1cfa9a144d157a60eea248201becb24/set.mm) |
+
+Nine proofs from the Descartes revision expand the steps for sign-change abbreviations directly. The port omits the redundant abbreviation lemmas.
+
+### Contributor branches
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Order of vanishing, its characterization by vanishing derivatives and its behavior under differentiation (`rmulbg`, `rmul2i`, `rmulpnf`, `rmuldv`) | Thierry Arnoux, adapted by OpenAI Codex | 11 | [Dante-Broggi/set.mm · b51b214](https://github.com/Dante-Broggi/set.mm/blob/b51b2148ba9ead8951d8ad55db1cf0e938cd72f7/set.mm#L391730-L392009) · [CC0](https://github.com/Dante-Broggi/set.mm/blob/b51b2148ba9ead8951d8ad55db1cf0e938cd72f7/LICENSE) |
+| Strictly increasing words, repeated letters and finiteness at fixed length over a finite alphabet (`upwordsing`, `tworepnotupword`, `upwrdfi`) | Ender Ting, adapted by OpenAI Codex | 7 | [ProgramCrafter/set.mm · 57c3fab](https://github.com/ProgramCrafter/set.mm/blob/57c3fab8d06ef8b724b6b37d6bd6d21e9cb4dee2/set.mm#L758889-L759010) · [CC0](https://github.com/ProgramCrafter/set.mm/blob/57c3fab8d06ef8b724b6b37d6bd6d21e9cb4dee2/LICENSE) |
+
+Thierry Arnoux’s draft uses a new symbol, `rMul`. The port writes its value directly as the number of positive integers n for which all derivatives of orders below n vanish at the given point, counting the function itself as derivative zero. At a root where the derivative exists, `rmuldv` shows that the function’s order is one plus its derivative’s order, including the infinite case. The port uses no new definition or hypothesis.
+
+Ender Ting’s `UpWord` is expanded to its defining condition on adjacent letters. The port proves `upwordisword` by class inclusion and uses the original argument for irreflexivity of `<` directly inside `tworepnotupword`.
+
+### Products of relations and operations on classes
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Parallel products of relations, their domains and ranges, and preservation of functions and bijections (`nf-brpprod`, `nf-dmpprod`, `nf-fnpprod`, `nf-f1opprod`) | Scott Fenton, adapted with OpenAI Codex using `brpprod` as revised by Mario Carneiro | 9 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Union, intersection and power classes described by singleton subsets (`nf-dfuni3`, `nf-dfint3`, `nf-dfpw2`) | Scott Fenton, adapted with OpenAI Codex using `SSet` and `Singletons` | 5 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Fixed points and values of the domain, range, union and Cartesian product functions (`nf-fixexg`, `nf-fvdomfn`, `nf-fvranfn`, `nf-cupvalg`, `nf-ovcross`) | Scott Fenton, adapted with OpenAI Codex | 7 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+The nf.mm ports express the operations using the existing ZFC classes and relations. They require no axioms of New Foundations.
+
+Forematics, Metamath and mmverify.py verified all 64,309 proofs. Metamath also checked markup and mathbox independence. The additions introduce no axioms, symbols or definitions. All existing statements and proofs are unchanged.

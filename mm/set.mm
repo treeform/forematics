@@ -365037,6 +365037,348 @@ $)
   $}
 
   ${
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    $d i j Y $.
+    $d i j I $.
+    mavmulneg2.a $e |- A = ( N Mat R ) $.
+    mavmulneg2.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmulneg2.b $e |- B = ( Base ` R ) $.
+    mavmulneg2.v $e |- I = ( invg ` R ) $.
+    mavmulneg2.r $e |- ( ph -> R e. Ring ) $.
+    mavmulneg2.n $e |- ( ph -> N e. Fin ) $.
+    mavmulneg2.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmulneg2.y $e |- ( ph -> Y e. ( B ^m N ) ) $.
+    $( The product of a square matrix with the negative of a vector is the
+       negative of the product.  Ported from theorem "Matrix.mulVec__neg" in
+       Lean's Mathlib (Mathlib.Data.Matrix.Mul).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmulneg2 $p |- ( ph -> ( X .X. ( I o. Y ) ) = ( I o. ( X .X. Y ) ) )
+        $=
+      ( co wcel adantr vi vj ccom cv cfv cmpt cmulr cgsu crg eqid cvv cfn fvexi
+      cbs a1i wf cgrp ringgrp syl grpinvf cmap elmapi syl2anc elmapdd mavmulval
+      fco wa simpr fvco3 oveq2d simplr matecl syl3anc ffvelcdmd ringmneg2 eqtrd
+      wceq mpteq2dva c0g ccmn ringcmn cmnd ringmnd cmhm cghm cabl ringabl sylib
+      invghm ghmmhm ringcl fvexd fsuppmptdm gsummptmhm mavmulfv fveq2d mavmulcl
+      eqtr4d fcompt ) AHFIUCZERZUAGUAUDZHIERZUEZFUEZUFZFXCUCZAXAUAGDUBGXBUBUDZH
+      RZXHWTUEZDUGUEZRZUFZUHRZUFXFABCDXKEUAUBGUIHWTJKLXKUJZNOPACGWTUKULCUKSACDU
+      NLUMUOOACCFUPZGCIUPZGCWTUPADUQSZXPADUISZXRNDURUSCDFLMUTUSZAICGVARZSZXQQIC
+      GVBUSZGCCFIVFVCVDVEAUAGXNXEAXBGSZVGZXNDUBGXIXHIUEZXKRZUFZUHRZFUEZXEYEXNDU
+      BGYGFUEZUFZUHRYJYEXMYLDUHYEUBGXLYKYEXHGSZVGZXLXIYFFUEZXKRYKYNXJYOXIXKYNXQ
+      YMXJYOVQYEXQYMAXQYDYCTTZYEYMVHZGCXHFIVIVCVJYNCDXKFXIYFLXOMYEXSYMAXSYDNTZT
+      ZYNYDYMHBUNUESZXICSZAYDYMVKYQYEYTYMAYTYDPTZTBDXBXHCHGJLVLVMZYNGCXHIYPYQVN
+      ZVOVPVRVJYEUBGCYGDDFULDVSUEZLUUEUJADVTSZYDAXSUUFNDWAUSTADWBSZYDAXSUUGNDWC
+      USTAGULSYDOTZAFDDWDRSZYDAFDDWERSZUUIADWFSZUUJAXSUUKNDWGUSCDFLMWIWHDDFWJUS
+      TYNXSUUAYFCSYGCSYSUUCUUDCDXKXIYFLXOWKVMZYEUBGYHCUKYGUUEYHUJUUHUULYEDVSWLW
+      MWNVPYEXDYIFYEBCDXKEUBXBGUIHIJKLXOYRUUHUUBAYBYDQTAYDVHWOWPWRVRVPAXPGCXCUP
+      ZXGXFVQXTAXCYASUUMABCDXKEGHIJKLXONOPQWQXCCGVBUSUAFXCGCCWSVCWR $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    $d i j Y $.
+    $d i j I $.
+    $d i j W $.
+    mavmulneg1.a $e |- A = ( N Mat R ) $.
+    mavmulneg1.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmulneg1.b $e |- B = ( Base ` R ) $.
+    mavmulneg1.v $e |- I = ( invg ` R ) $.
+    mavmulneg1.w $e |- W = ( invg ` A ) $.
+    mavmulneg1.r $e |- ( ph -> R e. Ring ) $.
+    mavmulneg1.n $e |- ( ph -> N e. Fin ) $.
+    mavmulneg1.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmulneg1.y $e |- ( ph -> Y e. ( B ^m N ) ) $.
+    $( The product of the negative of a square matrix with a vector is the
+       negative of the product.  Ported from theorem "Matrix.neg__mulVec" in
+       Lean's Mathlib (Mathlib.Data.Matrix.Mul).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmulneg1 $p |- ( ph -> ( ( W ` X ) .X. Y ) = ( I o. ( X .X. Y ) ) )
+        $=
+      ( wcel vi vj cfv co cv cmpt ccom cmulr cgsu crg eqid cgrp cbs cfn syl2anc
+      matgrp grpinvcl mavmulval wa wceq adantr simplr simpr matinvgcell syl3anc
+      jca oveq1d matecl wf cmap elmapi syl ffvelcdmd ringmneg1 mpteq2dva oveq2d
+      eqtrd c0g ccmn ringcmn cmnd ringmnd cmhm cghm ringabl invghm sylib ghmmhm
+      cabl ringcl cvv fvexd fsuppmptdm gsummptmhm fveq2d eqtr4d ringgrp grpinvf
+      mavmulfv mavmulcl fcompt ) AIHUCZJEUDZUAGUAUEZIJEUDZUCZFUCZUFZFXEUGZAXCUA
+      GDUBGXDUBUEZXBUDZXJJUCZDUHUCZUDZUFZUIUDZUFXHABCDXMEUAUBGUJXBJKLMXMUKZPQAB
+      ULTZIBUMUCZTZXBXSTAGUNTZDUJTZXRQPBDGKUPUORXSBHIXSUKZOUQUOSURAUAGXPXGAXDGT
+      ZUSZXPDUBGXDXJIUDZXLXMUDZUFZUIUDZFUCZXGYEXPDUBGYGFUCZUFZUIUDYJYEXOYLDUIYE
+      UBGXNYKYEXJGTZUSZXNYFFUCZXLXMUDYKYNXKYOXLXMYNYBXTYDYMUSXKYOUTYEYBYMAYBYDP
+      VAZVAZYEXTYMAXTYDRVAZVAZYNYDYMAYDYMVBZYEYMVCZVFBXSDXDXJGFHIKYCNOVDVEVGYNC
+      DXMFYFXLMXQNYQYNYDYMXTYFCTZYTUUAYSBDXDXJCIGKMVHVEZYNGCXJJYEGCJVIZYMAUUDYD
+      AJCGVJUDZTZUUDSJCGVKVLVAVAUUAVMZVNVQVOVPYEUBGCYGDDFUNDVRUCZMUUHUKADVSTZYD
+      AYBUUIPDVTVLVAADWATZYDAYBUUJPDWBVLVAAYAYDQVAZAFDDWCUDTZYDAFDDWDUDTZUULADW
+      ITZUUMAYBUUNPDWEVLCDFMNWFWGDDFWHVLVAYNYBUUBXLCTYGCTYQUUCUUGCDXMYFXLMXQWJV
+      EZYEUBGYHCWKYGUUHYHUKUUKUUOYEDVRWLWMWNVQYEXFYIFYEBCDXMEUBXDGUJIJKLMXQYPUU
+      KYRAUUFYDSVAAYDVCWSWOWPVOVQACCFVIZGCXEVIZXIXHUTADULTZUUPAYBUURPDWQVLCDFMN
+      WRVLAXEUUETUUQABCDXMEGIJKLMXQPQRSWTXECGVKVLUAFXEGCCXAUOWP $.
+  $}
+
+  ${
+    mavmulneg12.a $e |- A = ( N Mat R ) $.
+    mavmulneg12.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmulneg12.b $e |- B = ( Base ` R ) $.
+    mavmulneg12.v $e |- I = ( invg ` R ) $.
+    mavmulneg12.w $e |- W = ( invg ` A ) $.
+    mavmulneg12.r $e |- ( ph -> R e. Ring ) $.
+    mavmulneg12.n $e |- ( ph -> N e. Fin ) $.
+    mavmulneg12.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmulneg12.y $e |- ( ph -> Y e. ( B ^m N ) ) $.
+    $( The product of the negative of a square matrix with the negative of a
+       vector is the product of the matrix with the vector.  Ported from
+       theorem "Matrix.neg__mulVec__neg" in Lean's Mathlib
+       (Mathlib.Data.Matrix.Mul).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmulneg12 $p |- ( ph -> ( ( W ` X ) .X. ( I o. Y ) ) = ( X .X. Y ) )
+        $=
+      ( ccom cfv co cvv cfn wcel cbs fvexi a1i wf cgrp crg ringgrp grpinvf cmap
+      syl elmapi fco syl2anc elmapdd mavmulneg1 mavmulneg2 coeq2d cid cres ccnv
+      coass wceq grpinvcnv wf1o grpinvf1o f1ococnv2 eqtr3d coeq1d eqid mavmulcl
+      cmulr fcoi2 eqtrd eqtr3id 3eqtrd ) AIHUAFJTZEUBFIWAEUBZTFFIJEUBZTZTZWCABC
+      DEFGHIWAKLMNOPQRACGWAUCUDCUCUEACDUFMUGUHQACCFUIZGCJUIZGCWAUIADUJUEZWFADUK
+      UEWHPDULUOZCDFMNUMUOAJCGUNUBZUEWGSJCGUPUOGCCFJUQURUSUTAWBWDFABCDEFGIJKLMN
+      PQRSVAVBAWEFFTZWCTZWCFFWCVFAWLVCCVDZWCTZWCAWKWMWCAFFVEZTZWKWMAWOFFAWHWOFV
+      GWICDFMNVHUOVBACCFVIWPWMVGACDFMNWIVJCCFVKUOVLVMAGCWCUIZWNWCVGAWCWJUEWQABC
+      DDVPUAZEGIJKLMWRVNPQRSVOWCCGUPUOGCWCVQUOVRVSVT $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y N $.
+    $d x y R $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y Z $.
+    $d x y .- $.
+    $d x y ph $.
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    $d i j Y $.
+    $d i j Z $.
+    $d i j .- $.
+    mavmulsubdi.a $e |- A = ( N Mat R ) $.
+    mavmulsubdi.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmulsubdi.b $e |- B = ( Base ` R ) $.
+    mavmulsubdi.s $e |- .- = ( -g ` R ) $.
+    mavmulsubdi.r $e |- ( ph -> R e. Ring ) $.
+    mavmulsubdi.n $e |- ( ph -> N e. Fin ) $.
+    mavmulsubdi.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmulsubdi.y $e |- ( ph -> Y e. ( B ^m N ) ) $.
+    mavmulsubdi.z $e |- ( ph -> Z e. ( B ^m N ) ) $.
+    $( The product of a square matrix with a difference of vectors is the
+       difference of the products.  Ported from theorem "Matrix.mulVec__sub" in
+       Lean's Mathlib (Mathlib.Data.Matrix.Mul).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmulsubdi $p |- ( ph -> ( X .X. ( Y oF .- Z ) ) = ( ( X .X. Y ) oF .-
+        ( X .X. Z ) ) ) $=
+      ( co vi vj vx vy cof cv cfv cmulr cmpt cgsu crg eqid cvv cfn wcel cbs a1i
+      fvexi cgrp wa ringgrp syl grpsubcl 3expb sylan cmap wf elmapi off elmapdd
+      inidm mavmulval wfn wceq adantr simpr fnfvof syl2anc oveq2d simplr matecl
+      ffnd jca syl3anc ffvelcdmd ringsubdi mpteq2dva cabl ringcl gsummptfidmsub
+      eqtrd ringabl ovexd offval2 eqtr4d ) AHIJFUEZTZETZUAGDUBGUAUFZUBUFZHTZWTI
+      UGZDUHUGZTZUIZUJTZDUBGXAWTJUGZXCTZUIZUJTZFTZUIZHIETZHJETZWPTAWRUAGDUBGXAW
+      TWQUGZXCTZUIZUJTZUIXLABCDXCEUAUBGUKHWQKLMXCULZOPQACGWQUMUNCUMUOACDUPMURUQ
+      PAUCUDGGGFCCCIJUNUNADUSUOZUCUFZCUOZUDUFZCUOZUTYAYCFTCUOZADUKUOZXTODVAVBXT
+      YBYDYECDFYAYCMNVCVDVEAICGVFTZUOGCIVGZRICGVHVBZAJYGUOGCJVGZSJCGVHVBZPPGVKV
+      IVJVLAUAGXRXKAWSGUOZUTZXRDUBGXDXHFTZUIZUJTXKYMXQYODUJYMUBGXPYNYMWTGUOZUTZ
+      XPXAXBXGFTZXCTYNYQXOYRXAXCYQIGVMZJGVMZUTGUNUOZYPUTXOYRVNYQYSYTYQGCIYMYHYP
+      AYHYLYIVOVOZWBYQGCJYMYJYPAYJYLYKVOVOZWBWCYQUUAYPYMUUAYPAUUAYLPVOZVOYMYPVP
+      ZWCGFIJUNWTVQVRVSYQCDXCFXAXBXGMXSNYMYFYPAYFYLOVOVOZYQYLYPHBUPUGUOZXACUOZA
+      YLYPVTUUEYMUUGYPAUUGYLQVOVOBDWSWTCHGKMWAWDZYQGCWTIUUBUUEWEZYQGCWTJUUCUUEW
+      EZWFWKWGVSYMUBGCXDXHXEDXIFMNADWHUOZYLAYFUULODWLVBVOUUDYQYFUUHXBCUOXDCUOUU
+      FUUIUUJCDXCXAXBMXSWIWDYQYFUUHXGCUOXHCUOUUFUUIUUKCDXCXAXGMXSWIWDXEULXIULWJ
+      WKWGWKAUAGXFXJFXMXNUNUMUMPYMDXEUJWMYMDXIUJWMABCDXCEUAUBGUKHIKLMXSOPQRVLAB
+      CDXCEUAUBGUKHJKLMXSOPQSVLWNWO $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    $d i j Y $.
+    $d i j Z $.
+    $d i j .- $.
+    $d i j S $.
+    mavmulsubdir.a $e |- A = ( N Mat R ) $.
+    mavmulsubdir.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmulsubdir.b $e |- B = ( Base ` R ) $.
+    mavmulsubdir.s $e |- .- = ( -g ` R ) $.
+    mavmulsubdir.q $e |- S = ( -g ` A ) $.
+    mavmulsubdir.r $e |- ( ph -> R e. Ring ) $.
+    mavmulsubdir.n $e |- ( ph -> N e. Fin ) $.
+    mavmulsubdir.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmulsubdir.y $e |- ( ph -> Y e. ( Base ` A ) ) $.
+    mavmulsubdir.z $e |- ( ph -> Z e. ( B ^m N ) ) $.
+    $( The product of a difference of square matrices with a vector is the
+       difference of the products.  Ported from theorem "Matrix.sub__mulVec" in
+       Lean's Mathlib (Mathlib.Data.Matrix.Mul).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmulsubdir $p |- ( ph -> ( ( X S Y ) .X. Z ) = ( ( X .X. Z ) oF .- (
+        Y .X. Z ) ) ) $=
+      ( vi vj co cv cfv cmpt cgsu cof crg eqid cgrp wcel cbs cfn matgrp syl2anc
+      cmulr grpsubcl syl3anc mavmulval wceq adantr jca simplr simpr matsubgcell
+      wa oveq1d matecl wf cmap elmapi syl ffvelcdmd ringsubdir mpteq2dva oveq2d
+      eqtrd cabl ringabl ringcl gsummptfidmsub cvv ovexd offval2 eqtr4d ) AIJEU
+      DZKFUDZUBHDUCHUBUEZUCUEZIUDZWKKUFZDURUFZUDZUGZUHUDZDUCHWJWKJUDZWMWNUDZUGZ
+      UHUDZGUDZUGZIKFUDZJKFUDZGUIUDAWIUBHDUCHWJWKWHUDZWMWNUDZUGZUHUDZUGXCABCDWN
+      FUBUCHUJWHKLMNWNUKZQRABULUMZIBUNUFZUMZJXLUMZWHXLUMAHUOUMZDUJUMZXKRQBDHLUP
+      UQSTXLBEIJXLUKZPUSUTUAVAAUBHXIXBAWJHUMZVHZXIDUCHWOWSGUDZUGZUHUDXBXSXHYADU
+      HXSUCHXGXTXSWKHUMZVHZXGWLWRGUDZWMWNUDXTYCXFYDWMWNYCXPXMXNVHXRYBVHXFYDVBXS
+      XPYBAXPXRQVCVCZYCXMXNXSXMYBAXMXRSVCVCZXSXNYBAXNXRTVCVCZVDYCXRYBAXRYBVEZXS
+      YBVFZVDBXLDEWJWKGHIJLXQPOVGUTVIYCCDWNGWLWRWMNXJOYEYCXRYBXMWLCUMZYHYIYFBDW
+      JWKCIHLNVJUTZYCXRYBXNWRCUMZYHYIYGBDWJWKCJHLNVJUTZYCHCWKKXSHCKVKZYBAYNXRAK
+      CHVLUDUMYNUAKCHVMVNVCVCYIVOZVPVSVQVRXSUCHCWOWSWPDWTGNOADVTUMZXRAXPYPQDWAV
+      NVCAXOXRRVCYCXPYJWMCUMZWOCUMYEYKYOCDWNWLWMNXJWBUTYCXPYLYQWSCUMYEYMYOCDWNW
+      RWMNXJWBUTWPUKWTUKWCVSVQVSAUBHWQXAGXDXEUOWDWDRXSDWPUHWEXSDWTUHWEABCDWNFUB
+      UCHUJIKLMNXJQRSUAVAABCDWNFUBUCHUJJKLMNXJQRTUAVAWFWG $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    $d i j Y $.
+    $d i j K $.
+    $d i j .x. $.
+    $d i j .xb $.
+    mavmulvs1.a $e |- A = ( N Mat R ) $.
+    mavmulvs1.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmulvs1.b $e |- B = ( Base ` R ) $.
+    mavmulvs1.t $e |- .x. = ( .r ` R ) $.
+    mavmulvs1.e $e |- .xb = ( .s ` A ) $.
+    mavmulvs1.r $e |- ( ph -> R e. Ring ) $.
+    mavmulvs1.n $e |- ( ph -> N e. Fin ) $.
+    mavmulvs1.k $e |- ( ph -> K e. B ) $.
+    mavmulvs1.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmulvs1.y $e |- ( ph -> Y e. ( B ^m N ) ) $.
+    $( The product of a scalar multiple of a square matrix with a vector is
+       the scalar multiple of the product.  Ported from theorem
+       "Matrix.smul__mulVec" in Lean's Mathlib (Mathlib.Data.Matrix.Mul).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmulvs1 $p |- ( ph -> ( ( K .xb X ) .X. Y ) = ( ( N X. { K } ) oF .x.
+        ( X .X. Y ) ) ) $=
+      ( vi vj co cv cfv cmpt cgsu csn cxp cof crg cfn wcel cbs jca eqid matvscl
+      syl2anc mavmulval wceq adantr simplr simpr matvscacell syl3anc oveq1d w3a
+      wa matecl wf cmap elmapi syl ffvelcdmd ringass eqtrd mpteq2dva oveq2d c0g
+      3jca ringcl cvv fvexd fsuppmptdm gsummulc2 ovexd fconstmpt offval2 eqtr4d
+      a1i ) AHJEUDZKGUDZUBIHDUCIUBUEZUCUEZJUDZWOKUFZFUDZUGZUHUDZFUDZUGZIHUIUJZJ
+      KGUDZFUKUDAWMUBIDUCIWNWOWLUDZWQFUDZUGZUHUDZUGXBABCDFGUBUCIULWLKLMNOQRAIUM
+      UNZDULUNZVIHCUNZJBUOUFZUNZVIZWLXLUNAXIXJRQUPAXKXMSTUPBXLHDECIJNLXLUQZPURU
+      SUAUTAUBIXHXAAWNIUNZVIZXHDUCIHWRFUDZUGZUHUDXAXQXGXSDUHXQUCIXFXRXQWOIUNZVI
+      ZXFHWPFUDZWQFUDZXRYAXEYBWQFYAXJXNXPXTVIXEYBVAXQXJXTAXJXPQVBZVBZYAXKXMXQXK
+      XTAXKXPSVBZVBZXQXMXTAXMXPTVBVBZUPYAXPXTAXPXTVCZXQXTVDZUPBXLDEFWNWOCIHJLXO
+      NPOVEVFVGYAXJXKWPCUNZWQCUNZVHYCXRVAYEYAXKYKYLYGYAXPXTXMYKYIYJYHBDWNWOCJIL
+      NVJVFZYAICWOKXQICKVKZXTAYNXPAKCIVLUDUNYNUAKCIVMVNVBVBYJVOZWACDFHWPWQNOVPU
+      SVQVRVSXQICDFUCUMWRHDVTUFZNYPUQOYDAXIXPRVBZYFYAXJYKYLWRCUNYEYMYOCDFWPWQNO
+      WBVFZXQUCIWSCWCWRYPWSUQYQYRXQDVTWDWEWFVQVRVQAUBIHWTFXCXDUMCWCRYFXQDWSUHWG
+      XCUBIHUGVAAUBIHWHWKABCDFGUBUCIULJKLMNOQRTUAUTWIWJ $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y N $.
+    $d x y R $.
+    $d x y K $.
+    $d x y Y $.
+    $d x y .x. $.
+    $d x y ph $.
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    $d i j Y $.
+    $d i j K $.
+    $d i j .x. $.
+    mavmulvs2.a $e |- A = ( N Mat R ) $.
+    mavmulvs2.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmulvs2.b $e |- B = ( Base ` R ) $.
+    mavmulvs2.t $e |- .x. = ( .r ` R ) $.
+    mavmulvs2.r $e |- ( ph -> R e. CRing ) $.
+    mavmulvs2.n $e |- ( ph -> N e. Fin ) $.
+    mavmulvs2.k $e |- ( ph -> K e. B ) $.
+    mavmulvs2.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmulvs2.y $e |- ( ph -> Y e. ( B ^m N ) ) $.
+    $( The product of a square matrix over a commutative ring with a scalar
+       multiple of a vector is the scalar multiple of the product.  Ported from
+       theorem "Matrix.mulVec__smul" in Lean's Mathlib
+       (Mathlib.Data.Matrix.Mul).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmulvs2 $p |- ( ph -> ( X .X. ( ( N X. { K } ) oF .x. Y ) ) = ( ( N
+        X. { K } ) oF .x. ( X .X. Y ) ) ) $=
+      ( co vi vj vx vy csn cxp cof cfv cmpt cgsu crg ccrg wcel crngring syl cvv
+      cv cfn cbs fvexi a1i wa ringcl 3expb sylan fconst6g cmap elmapi inidm off
+      wf elmapdd mavmulval adantr ffnd eqidd oveq2d simplr simpr matecl syl3anc
+      ofc1 ffvelcdmd crng12d eqtrd mpteq2dva c0g eqid fsuppmptdm gsummulc2 wceq
+      fvexd ovexd fconstmpt offval2 eqtr4d ) AIHGUEUFZJEUGZTZFTZUAHGDUBHUAUQZUB
+      UQZITZXBJUHZETZUIZUJTZETZUIZWQIJFTZWRTAWTUAHDUBHXCXBWSUHZETZUIZUJTZUIXIAB
+      CDEFUAUBHUKIWSKLMNADULUMZDUKUMZODUNUOZPRACHWSUPURCUPUMACDUSMUTVAPAUCUDHHH
+      ECCCWQJURURAXPUCUQZCUMZUDUQZCUMZVBXRXTETCUMZXQXPXSYAYBCDEXRXTMNVCVDVEAGCU
+      MZHCWQVKQHGCVFUOAJCHVGTUMHCJVKZSJCHVHUOZPPHVIVJVLVMAUAHXNXHAXAHUMZVBZXNDU
+      BHGXEETZUIZUJTXHYGXMYIDUJYGUBHXLYHYGXBHUMZVBZXLXCGXDETZETYHYKXKYLXCEYGHGX
+      DEJURCXBAHURUMYFPVNZAYCYFQVNZYGHCJAYDYFYEVNZVOYKXDVPWBVQYKCDEXCGXDMNYGXOY
+      JAXOYFOVNVNYKYFYJIBUSUHUMZXCCUMZAYFYJVRYGYJVSZYGYPYJAYPYFRVNVNBDXAXBCIHKM
+      VTWAZYGYCYJYNVNYKHCXBJYGYDYJYOVNYRWCZWDWEWFVQYGHCDEUBURXEGDWGUHZMUUAWHNAX
+      PYFXQVNZYMYNYKXPYQXDCUMXECUMYGXPYJUUBVNYSYTCDEXCXDMNVCWAZYGUBHXFCUPXEUUAX
+      FWHYMUUCYGDWGWLWIWJWEWFWEAUAHGXGEWQXJURCUPPYNYGDXFUJWMWQUAHGUIWKAUAHGWNVA
+      ABCDEFUAUBHUKIJKLMNXQPRSVMWOWP $.
+  $}
+
+  ${
     $d k A $.  $d k M $.  $d i j k N $.  $d k R $.  $d i j k Y $.
     $d i j k Z $.  $d i j k ph $.
     mvmumamul1.x $e |- .X. = ( R maMul <. M , N , { (/) } >. ) $.

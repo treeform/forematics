@@ -351179,6 +351179,29 @@ $)
   $}
 
   ${
+    $d x y A $.
+    $d x y B $.
+    $d x y N $.
+    $d x y R $.
+    $d y T $.
+    mattposf1.a $e |- A = ( N Mat R ) $.
+    mattposf1.b $e |- B = ( Base ` A ) $.
+    mattposf1.t $e |- T = ( x e. B |-> tpos x ) $.
+    $( Transposition is a one-to-one map on square matrices.  Compare ~
+       mattpos11 .  Ported from theorem "Matrix.transpose__injective" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Matrix.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mattposf1 $p |- T : B -1-1-> B $=
+      ( vy wf1 cv ctpos wcel wral wceq wi mattposcl rgen wa biimpd rgen2 tposeq
+      mattpos11 f1mpt mpbir2an ) CCEKALZMZCNZACOUHJLZMZPZUGUJPZQZJCOACOUIACBCDU
+      GFGHRSUNAJCCUGCNUJCNTULUMBCDFUGUJGHUDUAUBAJCCUHUKEIUGUJUCUEUF $.
+  $}
+
+  ${
     $d B r $.  $d M r $.  $d N r $.  $d R r $.
     madetsumid.a $e |- A = ( N Mat R ) $.
     madetsumid.b $e |- B = ( Base ` A ) $.

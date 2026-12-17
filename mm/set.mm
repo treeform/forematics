@@ -373749,6 +373749,64 @@ $)
   $}
 
   ${
+    $d k F $.
+    $d k G $.
+    $d k N $.
+    $d k ph $.
+    lmeq.z $e |- Z = ( ZZ>= ` M ) $.
+    lmeq.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    lmeq.f $e |- ( ph -> F : Z --> X ) $.
+    lmeq.g $e |- ( ph -> G : Z --> X ) $.
+    lmeq.n $e |- ( ph -> N e. Z ) $.
+    lmeq.e $e |- ( ( ph /\ k e. ( ZZ>= ` N ) ) -> ( F ` k ) = ( G ` k ) ) $.
+    $( Two sequences that agree from some index ` N ` on have the same
+       limits.  Compare ~ climeq and ~ lmres .  Ported from theorem
+       "Filter.tendsto__congr'" in Lean's Mathlib
+       (Mathlib.Order.Filter.Tendsto).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmeq $p |- ( ph -> ( F ( ~~>t ` J ) P <-> G ( ~~>t ` J ) P ) ) $=
+      ( cfv wbr wcel cc clm cuz cres cvv wf wss cpm co ctopon toponmax syl cnex
+      a1i uzssz zsscn sstri eqsstri elpm2r syl22anc eleqtrdi eluzelz lmres wceq
+      cz cv wral ralrimiva wfn wb ffnd sseqtrrdi fvreseq syl21anc mpbird breq1d
+      uzss bitrd bitr4d ) ADBFUAQZRZEHUBQZUCZBVSRZEBVSRAVTDWAUCZBVSRWCABDFHILAI
+      FSZTUDSZJIDUEJTUFZDITUGUHZSAFIUIQSWELIFUJUKZWFAULUMZMWGAJGUBQZTKWKVDTGUNU
+      OUPUQUMZITJDFUDURUSAHWKSZHVDSAHJWKOKUTZGHVAUKZVBAWDWBBVSAWDWBVCZCVEZDQWQE
+      QVCZCWAVFZAWRCWAPVGADJVHEJVHWAJUFWPWSVIAJIDMVJAJIENVJAWAWKJAWMWAWKUFWNGHV
+      PUKKVKCJWADEVLVMVNVOVQABEFHILAWEWFJIEUEWGEWHSWIWJNWLITJEFUDURUSWOVBVR $.
+  $}
+
+  ${
+    $d k F $.
+    $d k N $.
+    $d k P $.
+    $d k Z $.
+    $d k ph $.
+    lmconstev.z $e |- Z = ( ZZ>= ` M ) $.
+    lmconstev.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    lmconstev.n $e |- ( ph -> N e. Z ) $.
+    lmconstev.p $e |- ( ph -> P e. X ) $.
+    lmconstev.f $e |- ( ph -> F : Z --> X ) $.
+    lmconstev.e $e |- ( ( ph /\ k e. ( ZZ>= ` N ) ) -> ( F ` k ) = P ) $.
+    $( A sequence that is constant from some index ` N ` on converges to
+       that constant value.  Compare ~ lmconst .  Ported from theorem
+       "tendsto__atTop__of__eventually__const" in Lean's Mathlib
+       (Mathlib.Topology.Neighborhoods).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmconstev $p |- ( ph -> F ( ~~>t ` J ) P ) $=
+      ( cfv wbr wcel cuz syl clm csn ctopon cz eleqtrdi eluzel2 lmconst syl3anc
+      cxp wf fconst6g cv wceq adantr simpr uztrn2 syl2anc fvconst2g eqtr4d lmeq
+      wa mpbird ) ADBEUAPZQIBUBUIZBVCQZAEHUCPRBHRZFUDRZVEKMAGFSPZRVGAGIVHLJUEFG
+      UFTBEFHIJUGUHABCDVDEFGHIJKNAVFIHVDUJMIBHUKTLACULZGSPRZVAZVIDPBVIVDPZOVKVF
+      VIIRZVLBUMAVFVJMUNVKGIRZVJVMAVNVJLUNAVJUOFVIGIJUPUQIBVIHURUQUSUTVB $.
+  $}
+
+  ${
     $d j k u x y F $.  $d j k u x y J $.  $d j k M $.  $d j k u P $.
     $d k u S $.  $d j k u y ph $.  $d j k u x y X $.  $d j k u x Z $.
     lmff.1 $e |- Z = ( ZZ>= ` M ) $.

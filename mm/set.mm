@@ -311660,6 +311660,185 @@ $)
   $}
 
   ${
+    rimeq0.b $e |- B = ( Base ` R ) $.
+    rimeq0.0 $e |- .0. = ( 0g ` R ) $.
+    rimeq0.z $e |- Z = ( 0g ` S ) $.
+    $( A ring isomorphism maps an element to zero exactly when the element
+       is zero.  Compare ~ f1ghm0to0 .  Ported from theorem
+       "RingEquiv.map__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Equiv).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rimeq0 $p |- ( ( F e. ( R RingIso S ) /\ X e. B ) -> ( ( F ` X ) = Z
+        <-> X = .0. ) ) $=
+      ( crs co wcel wa cghm cbs cfv wceq syl adantr wf1 wb crh rimrhm wf1o eqid
+      rhmghm rimf1o f1of1 simpr f1ghm0to0 syl3anc ) DBCKLMZEAMZNDBCOLMZACPQZDUA
+      ZUNEDQGREFRUBUMUOUNUMDBCUCLMUOBCDUDBCDUGSTUMUQUNUMAUPDUEUQAUPBCDHUPUFZUHA
+      UPDUISTUMUNUJAUPBCDFEGHURIJUKUL $.
+  $}
+
+  ${
+    rimne0.b $e |- B = ( Base ` R ) $.
+    rimne0.0 $e |- .0. = ( 0g ` R ) $.
+    rimne0.z $e |- Z = ( 0g ` S ) $.
+    $( A ring isomorphism maps an element to a nonzero element exactly when
+       the element is nonzero.  Compare ~ rimeq0 .  Ported from theorem
+       "RingEquiv.map__ne__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Equiv).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rimne0 $p |- ( ( F e. ( R RingIso S ) /\ X e. B ) -> ( ( F ` X ) =/= Z
+        <-> X =/= .0. ) ) $=
+      ( crs co wcel wa cfv rimeq0 necon3bid ) DBCKLMEAMNEDOGEFABCDEFGHIJPQ $.
+  $}
+
+  ${
+    rimeq1.b $e |- B = ( Base ` R ) $.
+    rimeq1.1 $e |- .1. = ( 1r ` R ) $.
+    rimeq1.n $e |- N = ( 1r ` S ) $.
+    $( A ring isomorphism maps an element to the unity exactly when the
+       element is the unity.  Compare ~ rimeq0 .  Ported from theorem
+       "RingEquiv.map__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Equiv).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rimeq1 $p |- ( ( F e. ( R RingIso S ) /\ X e. B ) -> ( ( F ` X ) = N
+        <-> X = .1. ) ) $=
+      ( crs co wcel wa cfv wceq crh rimrhm adantr syl rhm1 eqeq2d cbs wf1o eqid
+      wf1 wb rimf1o f1of1 simpr crg rhmrcl1 ringidcl jca f1fveq syl2anc bitr3d
+      ) EBCKLMZGAMZNZGEOZDEOZPZVAFPGDPZUTVBFVAUTEBCQLMZVBFPURVEUSBCERSZBCDEFIJU
+      ATUBUTACUCOZEUFZUSDAMZNVCVDUGURVHUSURAVGEUDVHAVGBCEHVGUEUHAVGEUITSUTUSVIU
+      RUSUJUTBUKMZVIUTVEVJVFBCEULTABDHIUMTUNAVGGDEUOUPUQ $.
+  $}
+
+  ${
+    rimne1.b $e |- B = ( Base ` R ) $.
+    rimne1.1 $e |- .1. = ( 1r ` R ) $.
+    rimne1.n $e |- N = ( 1r ` S ) $.
+    $( A ring isomorphism maps an element to a value other than the unity
+       exactly when the element is not the unity.  Compare ~ rimeq1 .  Ported
+       from theorem "RingEquiv.map__ne__one__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Equiv).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rimne1 $p |- ( ( F e. ( R RingIso S ) /\ X e. B ) -> ( ( F ` X ) =/= N
+        <-> X =/= .1. ) ) $=
+      ( crs co wcel wa cfv rimeq1 necon3bid ) EBCKLMGAMNGEOFGDABCDEFGHIJPQ $.
+  $}
+
+  ${
+    rimunit.b $e |- B = ( Base ` R ) $.
+    $( A ring isomorphism maps an element to a unit exactly when the element
+       is a unit.  Compare ~ elrhmunit .  Ported from theorem
+       "MulEquiv.isUnit__map" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Equiv).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rimunit $p |- ( ( F e. ( R RingIso S ) /\ X e. B ) -> ( ( F ` X ) e. (
+        Unit ` S ) <-> X e. ( Unit ` R ) ) ) $=
+      ( crs co wcel wa cfv cui ccnv crh simpl syl rimrhm elrhmunit sylan ex cbs
+      rimcnv wceq wf1o eqid rimf1o simpr f1ocnvfv1 syl2anc adantr eleq1d impbid
+      mpbid ) DBCGHIZEAIZJZEDKZCLKIZEBLKZIZUPURUTUPURJZUQDMZKZUSIZUTUPVBCBNHIZU
+      RVDUPVBCBGHIZVEUPUNVFUNUOOZBCDUBPCBVBQPUQCBVBRSVAVCEUSUPVCEUCZURUPACUAKZD
+      UDZUOVHUPUNVJVGAVIBCDFVIUEUFPUNUOUGAVIEDUHUIUJUKUMTUPUTURUPDBCNHIZUTURUPU
+      NVKVGBCDQPEBCDRSTUL $.
+  $}
+
+  ${
+    rimker.b $e |- B = ( Base ` R ) $.
+    rimker.0 $e |- .0. = ( 0g ` R ) $.
+    rimker.z $e |- Z = ( 0g ` S ) $.
+    $( The kernel of a ring isomorphism is trivial.  Compare ~ rhmkerinj .
+       Ported from theorem "RingHom.ker__coe__equiv" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Maps).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rimker $p |- ( F e. ( R RingIso S ) -> ( `' F " { Z } ) = { .0. } ) $=
+      ( crs co wcel cbs cfv wf1 ccnv csn cima wceq syl wf1o rimf1o f1of1 crh wb
+      eqid rimrhm rhmkerinj mpbid ) DBCJKLZACMNZDOZDPFQREQSZUJAUKDUAULAUKBCDGUK
+      UFZUBAUKDUCTUJDBCUDKLULUMUEBCDUGAUKBCDEFGUNHIUHTUI $.
+  $}
+
+  ${
+    rhmker1.1 $e |- .1. = ( 1r ` R ) $.
+    rhmker1.z $e |- Z = ( 0g ` S ) $.
+    $( The unity is not in the kernel of a ring homomorphism into a nonzero
+       ring.  Compare ~ rhm1ne0 .  Ported from theorem
+       "RingHom.one__notMem__ker" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Maps).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rhmker1 $p |- ( ( F e. ( R RingHom S ) /\ S e. NzRing ) -> -. .1. e. (
+        `' F " { Z } ) ) $=
+      ( crh co wcel cnzr wa cfv wne ccnv csn cima cbs eqid syl wceq wfun adantr
+      wn rhm1ne0 wf rhmf ffun fvimacnvi elsni sylan ex necon3ad mpd ) DABHIJZBK
+      JZLZCDMZENCDOEPZQJZUDABCDEFGUEUQUTUREUQUTUREUAZUQDUBZUTVAUOVBUPUOARMZBRMZ
+      DUFVBVCVDABDVCSVDSUGVCVDDUHTUCVBUTLURUSJVACUSDUIUREUJTUKULUMUN $.
+  $}
+
+  ${
+    rhmkerne.b $e |- B = ( Base ` R ) $.
+    rhmkerne.z $e |- Z = ( 0g ` S ) $.
+    $( The kernel of a ring homomorphism into a nonzero ring is not the
+       whole ring.  Compare ~ rhmker1 .  Ported from theorem
+       "RingHom.ker__ne__top" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Maps).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rhmkerne $p |- ( ( F e. ( R RingHom S ) /\ S e. NzRing ) -> ( `' F " {
+        Z } ) =/= B ) $=
+      ( crh co wcel cnzr wa ccnv csn cima cur cfv wn wne crg rhmrcl1 adantr syl
+      eqid ringidcl rhmker1 nelne1 syl2anc necomd ) DBCHIJZCKJZLZADMENOZULBPQZA
+      JZUNUMJRAUMSULBTJZUOUJUPUKBCDUAUBABUNFUNUDZUEUCBCUNDEUQGUFUNAUMUGUHUI $.
+  $}
+
+  ${
+    $d x B $.
+    $d x C $.
+    $d x F $.
+    $d x R $.
+    $d x S $.
+    $d x Z $.
+    $d x .0. $.
+    $d x ph $.
+    drnghmf1.b $e |- B = ( Base ` R ) $.
+    drnghmf1.c $e |- C = ( Base ` S ) $.
+    drnghmf1.0 $e |- .0. = ( 0g ` R ) $.
+    drnghmf1.z $e |- Z = ( 0g ` S ) $.
+    drnghmf1.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    drnghmf1.r $e |- ( ph -> R e. DivRing ) $.
+    drnghmf1.s $e |- ( ph -> S e. NzRing ) $.
+    $( A ring homomorphism from a division ring to a nonzero ring is
+       injective.  This is "RingHom.injective" as used in Lean's Mathlib, for
+       division rings.  Compare ~ drnghmeq0 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    drnghmf1 $p |- ( ph -> F : B -1-1-> C ) $=
+      ( vx wceq wcel co adantr wf1 cv cfv wi wral crh cdr cnzr drnghmeq0 biimpd
+      wa simpr ralrimiva cghm wb rhmghm syl ghmf1 mpbird ) ABCFUAZPUBZFUCHQZVAG
+      QZUDZPBUEZAVDPBAVABRZUKZVBVCVGVABDEFGHIKLAFDEUFSRZVFMTADUGRVFNTAEUHRVFOTA
+      VFULUIUJUMAFDEUNSRZUTVEUOAVHVIMDEFUPUQPBCDEFGHIJKLURUQUS $.
+  $}
+
+  ${
     drngasscan1.b $e |- B = ( Base ` R ) $.
     drngasscan1.0 $e |- .0. = ( 0g ` R ) $.
     drngasscan1.t $e |- .x. = ( .r ` R ) $.

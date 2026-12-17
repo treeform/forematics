@@ -386792,6 +386792,146 @@ $)
   $}
 
   ${
+    $( The product of two compact subspaces is a compact subspace of the
+       product topology.  Compare ~ txcmp .  Ported from theorem
+       "IsCompact.prod" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmprestxp $p |- ( ( ( J |`t A ) e. Comp /\ ( K |`t B ) e. Comp ) -> ( (
+        J tX K ) |`t ( A X. B ) ) e. Comp ) $=
+      ( crest co ccmp wcel wa ctx cxp cvv wceq ctop simpl cmptop restrcl simpld
+      syl simprd simpr txrest syl22anc txcmp syl2anc eqeltrd ) CAEFZGHZDBEFZGHZ
+      IZCDJFABKEFZUGUIJFZGUKCLHZDLHZALHZBLHZULUMMUKUNUPUKUGNHZUNUPIUKUHURUHUJOZ
+      UGPSACQSZRUKUOUQUKUINHZUOUQIUKUJVAUHUJUAZUIPSBDQSZRUKUNUPUTTUKUOUQVCTABCD
+      LLLLUBUCUKUHUJUMGHUSVBUGUIUDUEUF $.
+  $}
+
+  ${
+    $d j k J $.
+    $d j k K $.
+    $( The product of two locally compact spaces is locally compact.
+       Compare ~ txnlly and ~ txcmp .  Ported from theorem
+       "Prod.locallyCompactSpace" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.LocallyCompact).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    txllycmp $p |- ( ( J e. N-Locally Comp /\ K e. N-Locally Comp ) -> ( J
+        tX K ) e. N-Locally Comp ) $=
+      ( vj vk ccmp cv txcmp txnlly ) EABCDCFDFGH $.
+  $}
+
+  ${
+    $( A subset of a discrete space is compact iff it is finite.  Compare ~
+       discmp .  Ported from theorem "isCompact__iff__finite" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    disrestcmp $p |- ( ( X e. V /\ S C_ X ) -> ( ( ~P X |`t S ) e. Comp <->
+        S e. Fin ) ) $=
+      ( wcel wss wa cpw crest co ccmp cfn restdis eleq1d discmp bitr4di ) CBDAC
+      EFZCGAHIZJDAGZJDAKDPQRJCABLMANO $.
+  $}
+
+  ${
+    $( A compact subspace whose subspace topology is discrete is finite.
+       Compare ~ discmp .  Ported from theorem "IsCompact.finite" in Lean's
+       Mathlib (Mathlib.Topology.Compactness.Compact).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmpdisfi $p |- ( ( ( J |`t S ) e. Comp /\ ( J |`t S ) = ~P S ) -> S e.
+        Fin ) $=
+      ( crest co ccmp wcel cpw wceq wa cfn eleq1 biimpac discmp sylibr ) BACDZE
+      FZOAGZHZIQEFZAJFRPSOQEKLAMN $.
+  $}
+
+  ${
+    cmprestid.1 $e |- X = U. J $.
+    $( A space is compact iff its underlying set is a compact subspace.
+       Compare ~ restid .  Ported from theorem "isCompact__univ__iff" in Lean's
+       Mathlib (Mathlib.Topology.Compactness.Compact).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmprestid $p |- ( J e. V -> ( ( J |`t X ) e. Comp <-> J e. Comp ) ) $=
+      ( wcel crest co ccmp restid eleq1d ) ABEACFGAHABCDIJ $.
+  $}
+
+  ${
+    $( A subspace with at most one point is compact.  Compare ~ cmprestsn .
+       Ported from theorem "Set.Subsingleton.isCompact" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.Compact).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cmprestsnss $p |- ( ( J e. Top /\ S C_ { A } ) -> ( J |`t S ) e. Comp )
+        $=
+      ( ctop wcel csn wss wa crest ccmp simpl snfi simpr ssfi sylancr cmprestfi
+      cfn co syl2anc ) CDEZBAFZGZHZTBQEZCBIRJETUBKUCUAQEUBUDALTUBMUABNOBCPS $.
+  $}
+
+  ${
+    $d u J $.
+    $d u P $.
+    $d u X $.
+    llycmpnei.1 $e |- X = U. J $.
+    $( Every point of a locally compact space has a compact neighborhood.
+       Compare ~ nllyi .  Ported from theorem
+       "WeaklyLocallyCompactSpace.exists__compact__mem__nhds" in Lean's Mathlib
+       (Mathlib.Topology.Defs.Filter).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    llycmpnei $p |- ( ( J e. N-Locally Comp /\ P e. X ) -> E. u e. ( ( nei
+        ` J ) ` { P } ) ( J |`t u ) e. Comp ) $=
+      ( ccmp cnlly wcel wa cv wss crest co csn cnei cfv wrex simpl syl simpr
+      ctop nllytop topopn nllyi syl3anc reximi ) CFGHZBDHZIZAJZDKZCUJLMFHZIZABN
+      COPPZQZULAUNQUIUGDCHZUHUOUGUHRZUICUAHZUPUIUGURUQFCUBSCDEUCSUGUHTAFBDCUDUE
+      UMULAUNUKULTUFS $.
+  $}
+
+  ${
+    $d u J $.
+    $d u P $.
+    $d u U $.
+    $d u X $.
+    llycmpntr.1 $e |- X = U. J $.
+    $( In a locally compact space, every open set contains a compact set
+       with a given point of the open set in its interior.  Compare ~ nllyi .
+       Ported from theorem "exists__compact__subset" in Lean's Mathlib
+       (Mathlib.Topology.Compactness.LocallyCompact).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    llycmpntr $p |- ( ( J e. N-Locally Comp /\ U e. J /\ P e. U ) -> E. u (
+        ( J |`t u ) e. Comp /\ P e. ( ( int ` J ) ` u ) /\ u C_ U ) ) $=
+      ( ccmp cnlly wcel w3a cv crest co cnt cfv wss wrex wa syl ad2antrr simprr
+      csn cnei nllyi simplr ctop simp1 nllytop neii1 syl2anc cuni simp2 elssuni
+      wb sseqtrrdi simp3 sseldd ntrelnei syl3anc mpbird simprl 3jca ex reximdva
+      wex mpd rexex ) DGHIZCDIZBCIZJZDAKZLMGIZBVLDNOOIZVLCPZJZABUBZDUCOOZQZVPAV
+      EVKVOVMRZAVRQVSAGBCDUDVKVTVPAVRVKVLVRIZRZVTVPWBVTRZVMVNVOWBVOVMUAWCVNWAVK
+      WAVTUEZWCDUFIZVLEPZBEIZVNWAUNVKWEWAVTVKVHWEVHVIVJUGGDUHSTZWCWEWAWFWHWDVQD
+      VLEFUIUJVKWGWAVTVKCEBVKCDUKZEVKVICWIPVHVIVJULCDUMSFUOVHVIVJUPUQTBVLDEFURU
+      SUTWBVOVMVAVBVCVDVFVPAVRVGS $.
+  $}
+
+  ${
     $d X a b c d e $.  $d J a b c d e $.
     hausdiag.x $e |- X = U. J $.
     $( A topology is Hausdorff iff the diagonal set is closed in the topology's

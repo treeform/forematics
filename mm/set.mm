@@ -321681,6 +321681,38 @@ $)
   $}
 
   ${
+    lspbas.v $e |- V = ( Base ` W ) $.
+    lspbas.n $e |- N = ( LSpan ` W ) $.
+    $( The span of the base set of a left module is the base set.  Compare ~
+       rspbas .  Ported from theorem "Submodule.span__univ" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lspbas $p |- ( W e. LMod -> ( N ` V ) = V ) $=
+      ( clmod wcel clss cfv wceq id eqid lss1 lspid syl2anc ) CFGZPBCHIZGBAIBJP
+      KQBCDQLZMQBACRENO $.
+  $}
+
+  ${
+    lspin.s $e |- S = ( LSubSp ` W ) $.
+    lspin.n $e |- N = ( LSpan ` W ) $.
+    $( The span of the intersection of two subspaces is the intersection.
+       Compare ~ lssincl .  Ported from theorem "Submodule.span__inter" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Span.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lspin $p |- ( ( W e. LMod /\ T e. S /\ U e. S ) -> ( N ` ( T i^i U ) )
+        = ( T i^i U ) ) $=
+      ( clmod wcel w3a cin cfv wceq simp1 lssincl lspid syl2anc ) EHIZBAIZCAIZJ
+      RBCKZAIUADLUAMRSTNABCEFOAUADEFGPQ $.
+  $}
+
+  ${
     $d t T $.  $d t U $.  $d t V $.  $d t W $.
     lspss.v $e |- V = ( Base ` W ) $.
     lspss.n $e |- N = ( LSpan ` W ) $.

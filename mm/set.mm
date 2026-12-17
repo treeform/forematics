@@ -619584,6 +619584,999 @@ $)
       UUJVRIIXLCJWFWHWIWJWKEYIYKXKXPWLWMURWNWO $.
   $}
 
+  ${
+    $d t F $.
+    $d x F $.
+    $d x T $.
+    $d x t $.
+    $( Value of the step of the simulation of the loop of a fuel function `
+       F ` : at a state ` T ` , a pair of a stack and a fuel, it raises the
+       fuel if ` F ` has no result yet, and else replaces the stack by the
+       result.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprsfv $p |- ( T e. NN0 -> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( (
+        NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 ,
+        ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` T ) = if ( ( F ` T ) =
+        0 , ( ( NC1st ` T ) NCPair ( ( NC2nd ` T ) + 1 ) ) , ( if ( ( F ` T ) =
+        0 , 0 , ( ( F ` T ) - 1 ) ) NCPair ( NC2nd ` T ) ) ) ) $=
+      ( vx cn0 cfv cc0 wceq cnc1st cnc2nd c1 caddc co cncpair cif fveq2d oveq1d
+      cmin oveq12d ifbieq12d cv cmpt id eqeq1d eqidd eqeq12d eqid fvmpt vtoclga
+      ovex ifex ) DUAZAEAUAZCFZGHZUMIFZUMJFZKLMZNMZUOGUNKRMZOZUQNMZOZUBZFZULCFZ
+      GHZULIFZULJFZKLMZNMZVGGVFKRMZOZVINMZOZHBVDFZBCFZGHZBIFZBJFZKLMZNMZVRGVQKR
+      MZOZVTNMZOZHDBEULBHZVEVPVOWFWGULBVDWGUCZPWGVGVRVKVNWBWEWGVFVQGWGULBCWHPZU
+      DZWGVHVSVJWANWGULBIWHPWGVIVTKLWGULBJWHPZQSWGVMWDVIVTNWGVGVRGVLGWCWJWGGUEW
+      GVFVQKRWIQTWKSTUFAULVCVOEVDUMULHZUOVGUSVBVKVNWLUNVFGWLUMULCWLUCZPZUDZWLUP
+      VHURVJNWLUMULIWMPWLUQVIKLWLUMULJWMPZQSWLVAVMUQVINWLUOVGGUTGVLWOWLGUEWLUNV
+      FKRWNQTWPSTVDUGVGVKVNVHVJNUJVMVINUJUKUHUI $.
+  $}
+
+  ${
+    $d t F $.
+    $( The step ~ stkprsfv raises the fuel when the fuel function has no
+       result yet.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprs0 $p |- ( ( T e. NN0 /\ ( F ` T ) = 0 ) -> ( ( t e. NN0 |-> if (
+        ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if (
+        ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` T
+        ) = ( ( NC1st ` T ) NCPair ( ( NC2nd ` T ) + 1 ) ) ) $=
+      ( cn0 wcel cfv cc0 wceq wa cv cnc1st cnc2nd c1 caddc co cncpair cmin cmpt
+      cif stkprsfv adantr iftrue adantl eqtrd ) BDEZBCFZGHZIBADAJZCFZGHZUHKFUHL
+      FZMNOPOUJGUIMQOSUKPOSRFZUGBKFBLFZMNOPOZUGGUFMQOSUMPOZSZUNUEULUPHUGABCTUAU
+      GUPUNHUEUGUNUOUBUCUD $.
+  $}
+
+  ${
+    $d t F $.
+    $( The step ~ stkprsfv replaces the stack by the result when the fuel
+       function has one.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprs1 $p |- ( ( T e. NN0 /\ ( F ` T ) =/= 0 ) -> ( ( t e. NN0 |-> if
+        ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if
+        ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) `
+        T ) = ( ( ( F ` T ) - 1 ) NCPair ( NC2nd ` T ) ) ) $=
+      ( cn0 wcel cfv cc0 wne wceq cnc1st cnc2nd c1 caddc cncpair cmin ifnefalse
+      co cif adantl eqtrd wa cv cmpt stkprsfv adantr oveq1d ) BDEZBCFZGHZUAZBAD
+      AUBZCFZGIZUKJFUKKFZLMQNQUMGULLOQRUNNQRUCFZUHGIZGUHLOQZRZBKFZNQZUQUSNQUJUO
+      UPBJFUSLMQNQZUTRZUTUGUOVBIUIABCUDUEUIVBUTIUGUHGVAUTPSTUJURUQUSNUIURUQIUGU
+      HGGUQPSUFT $.
+  $}
+
+  ${
+    $d x T $.
+    $d x t $.
+    $( The halting test of the simulation of a loop is the top of the stack
+       of the state.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprhv $p |- ( T e. NN0 -> ( ( t e. NN0 |-> ( NC1st ` ( NC1st ` t ) )
+        ) ` T ) = ( NC1st ` ( NC1st ` T ) ) ) $=
+      ( vx cv cn0 cnc1st cfv cmpt wceq fveq2d eqeq12d eqid fvex fvmpt vtoclga
+      id ) CDZAEADZFGZFGZHZGZQFGZFGZIBUAGZBFGZFGZICBEQBIZUBUEUDUGUHQBUAUHPZJUHU
+      CUFFUHQBFUIJJKAQTUDEUARQIZSUCFUJRQFUJPJJUALUCFMNO $.
+  $}
+
+  ${
+    $d t F $.
+    $d n t F $.
+    $d t F $.
+    $d n F $.
+    $d n t $.
+    $( The step ~ stkprsfv of the simulation of the loop of a primitive
+       recursive fuel function is primitive recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkprsrec $p |- ( F e. PrimRec -> ( t e. NN0 |-> if ( ( F ` t ) = 0 , (
+        ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0
+        , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) e. PrimRec ) $=
+      ( vn cprimrec wcel cn0 cv cfv cmpt c1 co cncpair cc0 wceq cmin mpan ax-mp
+      cif primrecmptpair syl cnc1st cnc2nd caddc primrecmptid primrecmpt1st a1i
+      primrecmptco primrecmpt2nd primrecmptsuc mp2an id eqeq1d oveq1d ifbieq12d
+      primrecpred eqidd adantl primrecmptsb1 mpan2 primrecmptif0 syl3anc ) BDEZ
+      AFAGZBHZIDEZAFVCUAHZVCUBHZJUCKZLKZIDEZAFVDMNZMVDJOKZRZVGLKZIDEZAFVKVIVNRI
+      DEAFVCIDEZVBVEAUDZAVCBUGPZVJVBAFVFIDEZAFVHIDEZVJVPVSVQAVCUEQAFVGIDEZVTVPW
+      AVQAVCUHQZAVGUIQAVFVHSUJUFVBAFVMIDEZVOVBVEWCVRCFCGZMNZMWDJOKZRZIDEVEWCCUO
+      AVDVMCWGWDVDNZWGVMNVDFEWHWEVKMWFMVLWHWDVDMWHUKZULWHMUPWHWDVDJOWIUMUNUQURP
+      TWCWAVOWBAVMVGSUSTAVIVNVDUTVA $.
+  $}
+
+  ${
+    $d d h o X $.
+    $d d h o Y $.
+    $d d h o F $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o X $.
+    $d d h o Y $.
+    $( The relation given by a fuel function, see ~ klnffubri , in terms of
+       its values.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprgfbr $p |- ( ( X e. NN0 /\ Y e. NN0 ) -> ( X { <. d , h >. | ( ( d
+        e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 )
+        ) } Y <-> E. o e. NN0 ( F ` ( X NCPair o ) ) = ( Y + 1 ) ) ) $=
+      ( cn0 wcel wa cv cncpair co cfv c1 caddc wceq wrex id eleq1d oveq1d copab
+      anbi1d fveq2d eqeq1d rexbidv anbi12d anbi2d eqeq2d brabg biantrurd bitr4d
+      wbr eqid ) DGHZEGHZIZDEFJZGHZAJZGHZIZUQBJZKLZCMZUSNOLZPZBGQZIZFAUAZULUPDV
+      BKLZCMZENOLZPZBGQZIZVNVHUNUTIZVKVEPZBGQZIVOFADEGGVIUQDPZVAVPVGVRVSURUNUTV
+      SUQDGVSRZSUBVSVFVQBGVSVDVKVEVSVCVJCVSUQDVBKVTTUCUDUEUFUSEPZVPUPVRVNWAUTUO
+      UNWAUSEGWARZSUGWAVQVMBGWAVEVLVKWAUSENOWBTUHUEUFVIUMUIUPUPVNUPRUJUK $.
+  $}
+
+  ${
+    $d d h o t $.
+    $d d h o t F $.
+    $d d h o T $.
+    $d d h o Y $.
+    $d w F $.
+    $d w T $.
+    $d w Y $.
+    $d w d $.
+    $d w h $.
+    $d w o $.
+    $d w t $.
+    $( One step of the simulation ~ stkprsfv from a state whose stack has a
+       nonzero top keeps the result of the loop ~ df-stkwhile of the relation
+       of the fuel function.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprstep $p |- ( ( F : NN0 --> NN0 /\ T e. NN0 /\ ( NC1st ` ( NC1st `
+        T ) ) =/= 0 ) -> ( ( NC1st ` ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( (
+        NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 ,
+        ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` T ) ) ( stkWhile ` {
+        <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d
+        NCPair o ) ) = ( h + 1 ) ) } ) Y -> ( NC1st ` T ) ( stkWhile ` { <. d ,
+        h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) )
+        = ( h + 1 ) ) } ) Y ) ) $=
+      ( cn0 wcel cnc1st cfv cc0 cv wceq c1 co cncpair wa wbr syl wne w3a cnc2nd
+      vw wf caddc cmin cif cmpt wrex copab cstkwhile wi id simpld simp2d simprd
+      stkprs0 syl2anc fveq2d nc1stcl peano2nn0 nc1stpair eqtrd breq1d biimpd cn
+      nc2ndcl simp1d ffvelcdm elnnne0 sylanbrc nnm1nn0 ncpair1st2nd nn0cnd 1cnd
+      wex jca npcand eqtr4d klnffubri syl3anc adantr simpr stkprs1 mpbid breq2d
+      ovex anbi12d spcev cvv klnffuex a1i simp3d stkwhilestep mpbird pm2.61dane
+      wb ex ) HHEUEZBHIZBJKZJKLUAZUBZBAHAMZEKZLNZXEJKXEUCKZOUFPQPXGLXFOUGPUHXHQ
+      PUHUIKZJKZFGMZHICMZHIRXKDMQPEKXLOUFPNDHUJRGCUKZULKZSZXBFXNSZUMBEKZLXDXQLN
+      ZRZXOXPXSXJXBFXNXSXJXBBUCKZOUFPZQPZJKZXBXSXIYBJXSXAXRXIYBNXSWTXAXCXSXDXRX
+      SUNZUOUPZXSXDXRYDUQABEURUSUTXSXBHIZYAHIZYCXBNXSXAYFYEBVAZTXSXTHIZYGXSXAYI
+      YEBVHZTXTVBTXBYAVCUSVDVEVFXDXQLUAZRZXOXPYLXORZXPXBUDMZXMSZYNFXNSZRZUDVQZY
+      MXBXQOUGPZXMSZYSFXNSZRZYRYMYTUUAYLYTXOYLYFYSHIZRYIXBXTQPZEKZYSOUFPZNYTYLY
+      FUUCYLXAYFYLWTXAXCYLXDYKYLUNZUOZUPZYHTZYLXQVGIZUUCYLXQHIZYKUUKYLWTXAUULYL
+      WTXAXCUUHVIUUIHHBEVJUSZYLXDYKUUGUQZXQVKVLXQVMTZVRYLXAYIUUIYJTZYLUUEXQUUFY
+      LUUDBEYLXAUUDBNUUIBVNTUTYLXQOYLXQUUMVOYLVPVSVTXBYSCDEXTGWAWBWCYMXOUUAYLXO
+      WDYLXOUUAWRXOYLXJYSFXNYLXJYSXTQPZJKZYSYLXIUUQJYLXAYKXIUUQNUUIUUNABEWEUSUT
+      YLUUCYIUURYSNUUOUUPYSXTVCUSVDVEWCWFVRYQUUBUDYSXQOUGWHYNYSNZYOYTYPUUAUUSYN
+      YSXBXMUUSUNZWGUUSYNYSFXNUUTVEWIWJTYLXPYRWRZXOYLXMWKIZYFXCUVAUVBYLCDEGWLWM
+      UUJYLWTXAXCUUHWNUDXMWKXBFWOWBWCWPWSWQ $.
+  $}
+
+  ${
+    $d d h j o t u v $.
+    $d d h j o u v A $.
+    $d d h j o t u v F $.
+    $d d h j o u v K $.
+    $d i l n z $.
+    $d i l n z A $.
+    $d i l n z F $.
+    $d i l n z K $.
+    $d i l n z d $.
+    $d i l n z h $.
+    $d i l n z j $.
+    $d i l n z o $.
+    $d i l n z t $.
+    $d i l n z u $.
+    $d i l n z v $.
+    $( If the simulation ~ stkprsfv started at a state ` A ` halts after ` K
+       ` steps, see ~ stkprhv , then the loop ~ df-stkwhile of the relation of
+       the fuel function leads from the stack of ` A ` to the stack of the
+       final state.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprfw $p |- ( ( ( F e. PrimRec /\ A e. NN0 /\ K e. NN0 ) /\ ( ( ( t
+        e. NN0 |-> ( NC1st ` ( NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( (
+        NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) )
+        NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) = 0 /\
+        A. j e. ( 0 ..^ K ) ( ( t e. NN0 |-> ( NC1st ` ( NC1st ` t ) ) ) ` (
+        seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , (
+        ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0
+        , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A
+        } ) ) ` j ) ) =/= 0 ) ) -> ( NC1st ` A ) ( stkWhile ` { <. d , h >. | (
+        ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h +
+        1 ) ) } ) ( NC1st ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |->
+        if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , (
+        if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) )
+        ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) ) $=
+      ( vi wcel cn0 cfv cc0 wceq cnc1st caddc co adantr vn vl vz w3a cvv cnc2nd
+      cprimrec cv c1 cncpair cmin cif cmpt cmpo csn cxp cseq wne cfzo wral wrex
+      wa copab cstkwhile wbr cc id simpld simp3d nn0cnd addlid wi oveq2d eqeq1d
+      syl imbi1d ralbidv eqidd wb klnffuex a1i simp1d stkprsrec primrecf simp2d
+      wf pritercl syl3anc nc1stcl stkprhv simprd eqtr3d stkwhile0 mpbird addrid
+      0nn0 simpr fveq2d breq1d ex ralrimiva add32 addass eqtrd peano2nn0 oveq1d
+      1cnd imbi12d rspcv sylc mpd pritervalsuc mpbid nn0p1nn nn0nnaddcl syl2anc
+      cn clt eqeltrrd nngt0 cr nn0red ltaddpos elfzo0 syl3anbrc neeq1d eqnetrrd
+      breqtrd stkprstep cbvralvw sylib nn0indd mpdan mpsyl priterval0 ) HUGLZDM
+      LZIMLZUDZIBAUEUEBUHCMCUHZHNZOPZYTQNZYTUFNZUIRSUJSUUBOUUAUIUKSULUUDUJSULUM
+      ZNUNMDUOUPOUQZNZCMUUCQNUMZNZOPZFUHZUUFNZUUHNZOURZFOIUSSZUTZVBZVBZOUUFNZQN
+      ZUUGQNZJUHZMLEUHZMLVBUVBGUHUJSHNUVCUIRSPGMVAVBJEVCZVDNZVEZDQNZUVAUVEVEUUR
+      OIRSZIPZUVFUURIVFLUVIUURIUURYPYQYRUURYSUUQUURVGZVHZVIZVJIVKVOOMLUURKUHZIR
+      SZIPZUVMUUFNZQNZUVAUVEVEZVLZKMUTZUVIUVFVLZWPUURYRUVTUVLUURUVMUAUHZRSZIPZU
+      VRVLZKMUTUVMORSZIPZUVRVLZKMUTUVMUBUHZRSZIPZUVRVLZKMUTZUVMUWIUIRSZRSZIPZUV
+      RVLZKMUTZUVTUAUBIUWBOPZUWEUWHKMUWSUWDUWGUVRUWSUWCUWFIUWSUWBOUVMRUWSVGVMVN
+      VPVQUWBUWIPZUWEUWLKMUWTUWDUWKUVRUWTUWCUWJIUWTUWBUWIUVMRUWTVGVMVNVPVQUWBUW
+      NPZUWEUWQKMUXAUWDUWPUVRUXAUWCUWOIUXAUWBUWNUVMRUXAVGVMVNVPVQUWBIPZUWEUVSKM
+      UXBUWDUVOUVRUXBUWCUVNIUXBUWBIUVMRUXBVGVMVNVPVQUURUWHKMUURUVMMLZVBZUWGUVRU
+      XDUWGVBZUVRUVAUVAUVEVEZUXDUXFUWGUURUXFUXCUURUXFUVAUVAPZUURUVAVRUURUVDUELZ
+      UVAMLZUVAQNZOPUXFUXGVSUXHUUREGHJVTWAUURUUGMLZUXIUURMMUUEWFZYQYRUXKUURUUEU
+      GLZUXLUURYPUXMUURYPYQYRUVKWBZCHWCVOUUEWDVOZUURYPYQYRUVKWEZUVLABDUUEIWGWHZ
+      UUGWIVOUURUUIUXJOUURUXKUUIUXJPUXQCUUGWJVOUURUUJUUPUURYSUUQUVJWKZVHWLUVDUE
+      UVAUVAWMWHWNTTUXEUVQUVAUVAUVEUXEUVPUUGQUXEUVMIUUFUXEUWFUVMIUXEUVMVFLUWFUV
+      MPUXEUVMUXDUXCUWGUURUXCWQTVJUVMWOVOUXDUWGWQWLWRWRWSWNWTXAUURUWIMLZVBZUWMV
+      BZUCUHZUWNRSZIPZUYBUUFNZQNZUVAUVEVEZVLZUCMUTUWRUYAUYHUCMUYAUYBMLZVBZUYDUY
+      GUYJUYDVBZUYEUUENZQNZUVAUVEVEZUYGUYKUYBUIRSZUUFNZQNZUVAUVEVEZUYNUYKUYOUWI
+      RSZIPZUYRUYKUYSUYCIUYKUYSUYBUWIRSUIRSZUYCUYKUYBVFLZUIVFLZUWIVFLZUYSVUAPUY
+      KUYBUYJUYIUYDUYAUYIWQZTZVJZUYKXGZUYKUWIUYJUXSUYDUYAUXSUYIUXTUXSUWMUURUXSW
+      QZTTTZVJZUYBUIUWIXBWHUYKVUBVUDVUCVUAUYCPVUGVUKVUHUYBUWIUIXCWHXDUYJUYDWQZX
+      DUYKUYOMLZUWMUYTUYRVLZUYJVUMUYDUYJUYIVUMVUEUYBXEVOTUYJUWMUYDUYAUWMUYIUXTU
+      WMWQTTUWLVUNKUYOMUVMUYOPZUWKUYTUVRUYRVUOUWJUYSIVUOUVMUYOUWIRVUOVGZXFVNVUO
+      UVQUYQUVAUVEVUOUVPUYPQVUOUVMUYOUUFVUPWRWRWSXHXIXJXKUYKUYQUYMUVAUVEUYKUYPU
+      YLQUYKUYIUYPUYLPVUFABDUUEUYBXLVOWRWSXMUYKMMHWFZUYEMLZUYFQNZOURUYNUYGVLUYJ
+      VUQUYDUYAVUQUYIUXTVUQUWMUURVUQUXSUURYPVUQUXNHWDVOTTTTUYKUXLYQUYIVURUYJUXL
+      UYDUYAUXLUYIUXTUXLUWMUURUXLUXSUXOTTTTUYJYQUYDUYAYQUYIUXTYQUWMUURYQUXSUXPT
+      TTTVUFABDUUEUYBWGWHZUYKUYEUUHNZVUSOUYKVURVVAVUSPVUTCUYEWJVOUYKUYBUUOLZUUP
+      VVAOURZUYKUYIIXQLUYBIXRVEVVBVUFUYKUYCIXQVULUYKUYIUWNXQLZUYCXQLVUFUYKUXSVV
+      DVUJUWIXNVOZUYBUWNXOXPXSUYKUYBUYCIXRUYKOUWNXRVEZUYBUYCXRVEZUYKVVDVVFVVEUW
+      NXTVOUYKUWNYALUYBYALVVFVVGVSUYKUWNUYJUWNMLZUYDUYAVVHUYIUXTVVHUWMUXTUXSVVH
+      VUIUWIXEVOTTTYBUYKUYBVUFYBUWNUYBYCXPXMVULYHUYBIYDYEUYJUUPUYDUYAUUPUYIUXTU
+      UPUWMUURUUPUXSUURUUJUUPUXRWKTTTTUUNVVCFUYBUUOUUKUYBPZUUMVVAOVVIUULUYEUUHV
+      VIUUKUYBUUFVVIVGWRWRYFXIXJYGCUYEEGHUVAJYIWHXKWTXAUYHUWQUCKMUYBUVMPZUYDUWP
+      UYGUVRVVJUYCUWOIVVJUYBUVMUWNRVVJVGZXFVNVVJUYFUVQUVAUVEVVJUYEUVPQVVJUYBUVM
+      UUFVVKWRWRWSXHYJYKYLYMUVSUWAKOMUVMOPZUVOUVIUVRUVFVVLUVNUVHIVVLUVMOIRVVLVG
+      ZXFVNVVLUVQUUTUVAUVEVVLUVPUUSQVVLUVMOUUFVVMWRWRWSXHXIYNXKUURUUTUVGUVAUVEU
+      URUUSDQUURYQUUSDPUXPABDUUEMYOVOWRWSXM $.
+  $}
+
+  ${
+    $d j t u v $.
+    $d j u v A $.
+    $d j t u v F $.
+    $d j u v K $.
+    $d j u v P $.
+    $d j u v X $.
+    $( One more step of the simulation ~ stkprsfv from a state whose stack
+       has a nonzero top, see ~ stkprhv .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkpradv $p |- ( ( ( F e. PrimRec /\ A e. NN0 /\ K e. NN0 ) /\ ( X e.
+        NN0 /\ P e. NN0 /\ ( NC1st ` X ) =/= 0 ) /\ ( ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair
+        ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 )
+        ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` K ) = ( X
+        NCPair P ) /\ A. j e. ( 0 ..^ K ) ( ( t e. NN0 |-> ( NC1st ` ( NC1st `
+        t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> if ( ( F `
+        t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F `
+        t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) ,
+        ( NN0 X. { A } ) ) ` j ) ) =/= 0 ) ) -> ( ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( (
+        NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) )
+        NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` ( K + 1 ) ) =
+        ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd
+        ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair (
+        NC2nd ` t ) ) ) ) ` ( X NCPair P ) ) /\ A. j e. ( 0 ..^ ( K + 1 ) ) ( (
+        t e. NN0 |-> ( NC1st ` ( NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( (
+        NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) )
+        NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 )
+        ) $=
+      ( wcel cn0 w3a cnc1st cfv cc0 wne cv wceq co syl cprimrec cnc2nd c1 caddc
+      cvv cncpair cmin cif cmpt cmpo csn cxp cseq cfzo wral wa id simp1d simp3d
+      pritervalsuc simpld fveq2d eqtrd simprd stkprsrec primrecf simp2d syl3anc
+      wf pritercl stkprhv nc1stpair syl2anc eqnetrd jca priterlemsplit mpbird
+      wb ) GUAJZDKJZHKJZLZIKJZEKJZIMNZOPZLZHBAUEUEBQCKCQZGNZORZWHMNZWHUBNZUCUDS
+      UFSWJOWIUCUGSUHWLUFSUHUIZNUJKDUKULOUMZNZIEUFSZRZFQWNNCKWKMNUIZNOPZFOHUNSU
+      OZUPZLZHUCUDSZWNNZWPWMNZRWSFOXCUNSUOZXBXDWOWMNZXEXBWAXDXGRXBVSVTWAXBWBWGX
+      AXBUQZURZUSZABDWMHUTTXBWOWPWMXBWQWTXBWBWGXAXHUSZVAZVBVCXBXFWTWOWRNZOPZUPZ
+      XBWTXNXBWQWTXKVDXBXMWEOXBXMWOMNZMNZWEXBWOKJZXMXQRXBKKWMVIZVTWAXRXBWMUAJZX
+      SXBVSXTXBVSVTWAXIURCGVETWMVFTXBVSVTWAXIVGXJABDWMHVJVHCWOVKTXBXPIMXBXPWPMN
+      ZIXBWOWPMXLVBXBWCWDYAIRXBWCWDWFXBWBWGXAXHVGZURXBWCWDWFYBVGIEVLVMVCVBVCXBW
+      CWDWFYBUSVNVOXBWAXFXOVRXJABDWMFWRHVPTVQVO $.
+  $}
+
+  ${
+    $d j l p q r s t u v w $.
+    $d j l p q r s u v w A $.
+    $d j l p q r s t u v w F $.
+    $d j l p q r s u v w K $.
+    $d j l p q r s u v w P $.
+    $d j l p q r s u v w Q $.
+    $d j l p q r s u v w X $.
+    $d j l p q r s u v w Y $.
+    stkprhit.hp1 $e |- ( ph -> F e. PrimRec ) $.
+    stkprhit.hp2 $e |- ( ph -> A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` (
+      p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+      NCPair q ) ) ) ) $.
+    stkprhit.hp3 $e |- ( ph -> A e. NN0 ) $.
+    stkprhit.hp4 $e |- ( ph -> X e. NN0 ) $.
+    stkprhit.hp5 $e |- ( ph -> Y e. NN0 ) $.
+    stkprhit.hp6 $e |- ( ph -> Q e. NN0 ) $.
+    stkprhit.hp7 $e |- ( ph -> ( NC1st ` X ) =/= 0 ) $.
+    stkprhit.hp8 $e |- ( ph -> ( F ` ( X NCPair Q ) ) = ( Y + 1 ) ) $.
+    $( If the simulation ~ stkprsfv reaches a state with the stack ` X ` and
+       a fuel for which the fuel function has a result, then it reaches the
+       stack ` Y ` of that result.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprhit $p |- ( ( ph /\ ( K e. NN0 /\ P e. NN0 ) /\ ( ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t )
+        NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t )
+        - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` K ) =
+        ( X NCPair P ) /\ A. j e. ( 0 ..^ K ) ( ( t e. NN0 |-> ( NC1st ` (
+        NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> if
+        ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if
+        ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) `
+        u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 /\ ( F ` ( X NCPair P ) ) =/=
+        0 ) ) -> Y e. { s e. NN0 | E. l e. NN0 E. w e. NN0 ( ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t )
+        NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t )
+        - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` l ) =
+        ( s NCPair w ) /\ A. j e. ( 0 ..^ l ) ( ( t e. NN0 |-> ( NC1st ` (
+        NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> if
+        ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if
+        ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) `
+        u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 ) } ) $=
+      ( cn0 wcel wa cvv cv cfv cc0 wceq cnc1st cnc2nd c1 caddc cncpair cmin cif
+      co cmpt cmpo csn cxp cseq wne cfzo wral wrex crab id simp1d simp2d simpld
+      w3a syl simprd cprimrec 3jca simp3d jca stkpradv syl3anc ncpaircl syl2anc
+      peano2nn0 stkprs1 eqtrd wf primrecf ffvelcdm nn0cnd npcand eqcomd cle wbr
+      1cnd wi elnnne0 sylanbrc nnm1nn0 klnffuneq mp2and nc2ndpair fveq2d eqeq1d
+      oveq12d oveq2d biidd raleqbidv anbi12d eqeq2d anbi1d rspc2ev oveq1d elrab
+      cn rexbidv ) AKUGUHZGUGUHZUIZKDCUJUJDUKEUGEUKZJULZUMUNZYDUOULZYDUPULZUQUR
+      VBUSVBYFUMYEUQUTVBVAYHUSVBVAVCZULVDUGFVEVFUMVGZULLGUSVBZUNZIUKYJULEUGYGUO
+      ULVCULUMVHZIUMKVIVBVJZYKJULZUMVHZVQZVQZMUGUHZRUKZYJULZMBUKZUSVBZUNZYMIUMY
+      TVIVBZVJZUIZBUGVKZRUGVKZMUUANUKZUUBUSVBZUNZUUFUIZBUGVKZRUGVKZNUGVLUHYRAYS
+      YRAYCYQYRVMZVNZUCVRZYRKUQURVBZUGUHZYBUUSYJULZMGUSVBZUNZYMIUMUUSVIVBZVJZUI
+      ZUUIYRYAUUTYRYAYBYRAYCYQUUPVOZVPZKWHVRYRYAYBUVGVSZYRUVCUVEYRUVAYOUQUTVBZY
+      KUPULZUSVBZUVBYRUVAYKYIULZUVLYRUVAUVMUNZUVEYRJVTUHZFUGUHZYAVQLUGUHZYBLUOU
+      LUMVHZVQYLYNUIUVNUVEUIYRUVOUVPYAYRAUVOUUQSVRZYRAUVPUUQUAVRUVHWAYRUVQYBUVR
+      YRAUVQUUQUBVRZUVIYRAUVRUUQUEVRWAYRYLYNYRYLYNYPYRAYCYQUUPWBZVNYRYLYNYPUWAV
+      OWCCDEFGIJKLWDWEZVPYRYKUGUHZYPUVMUVLUNYRUVQYBUWCUVTUVILGWFWGZYRYLYNYPUWAW
+      BZEYKJWIWGWJYRUVJMUVKGUSYRYOUVJUQURVBZUNZLHUSVBJULMUQURVBUNZUVJMUNZYRUWFY
+      OYRYOUQYRYOYRUGUGJWKZUWCYOUGUHZYRUVOUWJUVSJWLVRUWDUGUGYKJWMWGZWNYRWSWOWPY
+      RAUWHUUQUFVRYRQUKZPUKZUSVBJULZUMVHUWNOUKZWQWRUIUWMUWPUSVBJULUWOUNWTOUGVJP
+      UGVJQUGVJZUVQYBHUGUHZVQUVJUGUHZYSUIUWGUWHUIUWIWTYRAUWQUUQTVRYRUVQYBUWRUVT
+      UVIYRAUWRUUQUDVRWAYRUWSYSYRYOXSUHZUWSYRUWKYPUWTUWLUWEYOXAXBYOXCVRUURWCJGH
+      LUVJMOPQXDWEXEYRUVQYBUVKGUNUVTUVILGXFWGXIWJYRUVNUVEUWBVSWCUUGUVFUVAUUCUNZ
+      UVEUIRBUUSGUGUGYTUUSUNZUUDUXAUUFUVEUXBUUAUVAUUCUXBYTUUSYJUXBVMZXGXHUXBYMY
+      MIUUEUVDUXBYTUUSUMVIUXCXJUXBYMXKXLXMUUBGUNZUXAUVCUVEUXDUUCUVBUVAUXDUUBGMU
+      SUXDVMXJXNXOXPWEUUOUUINMUGUUJMUNZUUNUUHRUGUXEUUMUUGBUGUXEUULUUDUUFUXEUUKU
+      UCUUAUXEUUJMUUBUSUXEVMXQXNXOXTXTXRXB $.
+  $}
+
+  ${
+    $d i j k l p q r s t u v w $.
+    $d i j k l p q r s u v w A $.
+    $d i j k l p q r s u v w D $.
+    $d i j k l p q r s t u v w F $.
+    $d i j k l p q r s u v w Q $.
+    $d i j k l p q r s u v w X $.
+    $d i j k l p q r s u v w Y $.
+    $d a b m n $.
+    $d a b m n A $.
+    $d a b m n D $.
+    $d a b m n F $.
+    $d a b m n Q $.
+    $d a b m n X $.
+    $d a b m n Y $.
+    $d a b m n i $.
+    $d a b m n j $.
+    $d a b m n k $.
+    $d a b m n l $.
+    $d a b m n p $.
+    $d a b m n ph $.
+    $d a b m n q $.
+    $d a b m n r $.
+    $d a b m n s $.
+    $d a b m n t $.
+    $d a b m n u $.
+    $d a b m n v $.
+    $d a b m n w $.
+    stkprclimb.hp1 $e |- ( ph -> F e. PrimRec ) $.
+    stkprclimb.hp2 $e |- ( ph -> A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F `
+      ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+      NCPair q ) ) ) ) $.
+    stkprclimb.hp3 $e |- ( ph -> A e. NN0 ) $.
+    stkprclimb.hp4 $e |- ( ph -> X e. NN0 ) $.
+    stkprclimb.hp5 $e |- ( ph -> Y e. NN0 ) $.
+    stkprclimb.hp6 $e |- ( ph -> Q e. NN0 ) $.
+    stkprclimb.hp7 $e |- ( ph -> ( NC1st ` X ) =/= 0 ) $.
+    stkprclimb.hp8 $e |- ( ph -> ( F ` ( X NCPair Q ) ) = ( Y + 1 ) ) $.
+    $( If the simulation ~ stkprsfv reaches a state with the stack ` X ` ,
+       and ` Y ` is the result of the fuel function at ` X ` with the fuel ` Q
+       ` , then the simulation reaches the stack ` Y ` : it raises the fuel
+       until there is a result.  Induction on the missing fuel ` D ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprclimb $p |- ( ( ph /\ D e. NN0 ) -> A. k e. NN0 A. i e. NN0 ( ( (
+        seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , (
+        ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0
+        , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A
+        } ) ) ` k ) = ( X NCPair i ) /\ A. j e. ( 0 ..^ k ) ( ( t e. NN0 |-> (
+        NC1st ` ( NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e.
+        NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1
+        ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t
+        ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 /\ Q <_ ( i + D ) )
+        -> Y e. { s e. NN0 | E. l e. NN0 E. w e. NN0 ( ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair
+        ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 )
+        ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` l ) = ( s
+        NCPair w ) /\ A. j e. ( 0 ..^ l ) ( ( t e. NN0 |-> ( NC1st ` ( NC1st `
+        t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> if ( ( F `
+        t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F `
+        t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) ,
+        ( NN0 X. { A } ) ) ` j ) ) =/= 0 ) } ) ) $=
+      ( vn vm va vb cv cvv cn0 cfv cc0 wceq cnc1st cnc2nd c1 caddc cncpair cmin
+      co cif cmpt cmpo csn cxp cseq wne cfzo wral cle wbr w3a wa wrex crab wcel
+      wi biidd id oveq2d breq2d 3anbi123d imbi1d adantr simpr simpld simprd jca
+      ralbidv simp1d simp2d syl cn nn0p1nn eqnetrd simp3d nn0cnd addrid breqtrd
+      nnne0 cc oveq1d fveq2d neeq1d anbi1d eqeq12d imbi12d breq1d eqeq2d anbi2d
+      anbi12d eqeq1d rspc3v syl3anc mpd stkprhit ralrimivva raleqbidv cbvral2vw
+      3jca sylib cprimrec stkpradv ncpaircl syl2anc stkprs0 nc1stpair nc2ndpair
+      ex eqtrd oveq12d 1cnd add32 addass breqtrrd peano2nn0 pm2.61dane nn0indd
+      rspc2v ) AKULZDCUMUMDULEUNEULZLUOZUPUQZUUEURUOZUUEUSUOZUTVAVDVBVDUUGUPUUF
+      UTVCVDVEUUIVBVDVEVFZUOVGUNFVHVIUPVJZUOZMIULZVBVDZUQZJULUUKUOEUNUUHURUOVFU
+      OUPVKZJUPUUDVLVDZVMZHUUMUHULZVAVDZVNVOZVPZNSULZUUKUOOULBULVBVDUQUUPJUPUVC
+      VLVDVMVQBUNVRSUNVROUNVSVTZWAZIUNVMZKUNVMUUOUURHUUMUPVAVDZVNVOZVPZUVDWAZIU
+      NVMZKUNVMZUUOUURHUUMUIULZVAVDZVNVOZVPZUVDWAZIUNVMZKUNVMZUUOUURHUUMUVMUTVA
+      VDZVAVDZVNVOZVPZUVDWAZIUNVMZKUNVMZUUOUURHUUMGVAVDZVNVOZVPZUVDWAZIUNVMZKUN
+      VMUHUIGUUSUPUQZUVFUVKKUNUWLUVEUVJIUNUWLUVBUVIUVDUWLUUOUUOUURUURUVAUVHUWLU
+      UOWBUWLUURWBUWLUUTUVGHVNUWLUUSUPUUMVAUWLWCWDWEWFWGWMWMUUSUVMUQZUVFUVRKUNU
+      WMUVEUVQIUNUWMUVBUVPUVDUWMUUOUUOUURUURUVAUVOUWMUUOWBUWMUURWBUWMUUTUVNHVNU
+      WMUUSUVMUUMVAUWMWCWDWEWFWGWMWMUUSUVTUQZUVFUWEKUNUWNUVEUWDIUNUWNUVBUWCUVDU
+      WNUUOUUOUURUURUVAUWBUWNUUOWBUWNUURWBUWNUUTUWAHVNUWNUUSUVTUUMVAUWNWCWDWEWF
+      WGWMWMUUSGUQZUVFUWKKUNUWOUVEUWJIUNUWOUVBUWIUVDUWOUUOUUOUURUURUVAUWHUWOUUO
+      WBUWOUURWBUWOUUTUWGHVNUWOUUSGUUMVAUWOWCWDWEWFWGWMWMAUJULZUUKUOZMUKULZVBVD
+      ZUQZUUPJUPUWPVLVDZVMZHUWRUPVAVDZVNVOZVPZUVDWAZUKUNVMUJUNVMUVLAUXFUJUKUNUN
+      AUWPUNVTZUWRUNVTZVQZVQZUXEUVDUXJUXEVQZAUXIUWTUXBUWSLUOZUPVKZVPZUVDUXJAUXE
+      AAUXIAWCZWHWHUXKUXGUXHUXJUXGUXEUXJUXGUXHAUXIWIZWJWHUXJUXHUXEUXJUXGUXHUXPW
+      KWHZWLUXKUWTUXBUXMUXKUWTUXBUXDUXJUXEWIZWNUXKUWTUXBUXDUXRWOUXKUXLMHVBVDZLU
+      OZUPUXKUXTUPVKZHUWRVNVOZVQZUXLUXTUQZUXKUYAUYBUXJUYAUXEAUYAUXIAUXTNUTVAVDZ
+      UPAAUXTUYEUQUXOUGWPAUYEWQVTZUYEUPVKANUNVTZUYFAAUYGUXOUDWPNWRWPUYEXDWPWSWH
+      WHZUXKHUXCUWRVNUXKUWTUXBUXDUXRWTUXKUWRXEVTZUXCUWRUQUXKUWRUXQXAUWRXBWPXCWL
+      UXKRULZQULZVBVDZLUOZUPVKZUYKPULZVNVOZVQZUYJUYOVBVDZLUOZUYMUQZWAZPUNVMQUNV
+      MRUNVMZUYCUYDWAZUXJVUBUXEAVUBUXIAAVUBUXOUAWPWHWHUXKMUNVTZHUNVTZUXHVUBVUCW
+      AUXJVUDUXEAVUDUXIAAVUDUXOUCWPZWHWHUXJVUEUXEAVUEUXIAAVUEUXOUEWPWHWHUXQVUAV
+      UCMUYKVBVDZLUOZUPVKZUYPVQZMUYOVBVDZLUOZVUHUQZWAUYAHUYOVNVOZVQZVULUXTUQZWA
+      RQPMHUWRUNUNUNUYJMUQZUYQVUJUYTVUMVUQUYNVUIUYPVUQUYMVUHUPVUQUYLVUGLVUQUYJM
+      UYKVBVUQWCZXFXGZXHXIVUQUYSVULUYMVUHVUQUYRVUKLVUQUYJMUYOVBVURXFXGVUSXJXKUY
+      KHUQZVUJVUOVUMVUPVUTVUIUYAUYPVUNVUTVUHUXTUPVUTVUGUXSLVUTUYKHMVBVUTWCZWDXG
+      ZXHVUTUYKHUYOVNVVAXLXOVUTVUHUXTVULVVBXMXKUYOUWRUQZVUOUYCVUPUYDVVCVUNUYBUY
+      AVVCUYOUWRHVNVVCWCZWEXNVVCVULUXLUXTVVCVUKUWSLVVCUYOUWRMVBVVDWDXGXPXKXQXRX
+      SXSUYHWSYDABCDEFUWRHJLUWPMNOPQRSTUAUBUCUDUEUFUGXTZXRYMYAUXFUVJUULUWSUQZUU
+      RUXDVPZUVDWAUJUKKIUNUNUWPUUDUQZUXEVVGUVDVVHUWTVVFUXBUURUXDUXDVVHUWQUULUWS
+      VVHUWPUUDUUKVVHWCZXGXPZVVHUUPUUPJUXAUUQVVHUWPUUDUPVLVVIWDVVHUUPWBYBZVVHUX
+      DWBWFWGUWRUUMUQZVVGUVIUVDVVLVVFUUOUURUURUXDUVHVVLUWSUUNUULVVLUWRUUMMVBVVL
+      WCZWDXMZVVLUURWBZVVLUXCUVGHVNVVLUWRUUMUPVAVVMXFWEWFWGYCYEAUVMUNVTZVQZUVSV
+      QZUWTUXBHUWRUVTVAVDZVNVOZVPZUVDWAZUKUNVMUJUNVMUWFVVRVWBUJUKUNUNVVRUXIVQZV
+      WAUVDVWCVWAVQZUVDUXLUPVWDUXLUPUQZVQZUWPUTVAVDZUUKUOZMUWRUTVAVDZVBVDZUQZUU
+      PJUPVWGVLVDZVMZHVWIUVMVAVDZVNVOZVPZUVDVWFVWKVWMVWOVWFVWHUWSURUOZUWSUSUOZU
+      TVAVDZVBVDZVWJVWFVWHUWSUUJUOZVWTVWFVWHVXAUQZVWMVWFLYFVTZFUNVTZUXGVPVUDUXH
+      MURUOUPVKZVPUWTUXBVQVXBVWMVQVWFVXCVXDUXGVWDVXCVWEVWCVXCVWAVVRVXCUXIVVQVXC
+      UVSAVXCVVPAAVXCUXOTWPWHWHWHWHWHVWDVXDVWEVWCVXDVWAVVRVXDUXIVVQVXDUVSAVXDVV
+      PAAVXDUXOUBWPWHWHWHWHWHVWDUXGVWEVWCUXGVWAVWCUXGUXHVVRUXIWIZWJZWHZWHYDVWFV
+      UDUXHVXEVWDVUDVWEVWCVUDVWAVVRVUDUXIVVQVUDUVSAVUDVVPVUFWHWHWHZWHWHZVWDUXHV
+      WEVWCUXHVWAVWCUXGUXHVXFWKZWHZWHZVWDVXEVWEVWCVXEVWAVVRVXEUXIVVQVXEUVSAVXEV
+      VPAAVXEUXOUFWPWHWHWHWHWHYDVWFUWTUXBVWDUWTVWEVWDUWTUXBVVTVWCVWAWIZWNZWHVWD
+      UXBVWEVWDUWTUXBVVTVXNWOZWHWLCDEFUWRJLUWPMYGXRZWJVWFUWSUNVTZVWEVXAVWTUQVWD
+      VXRVWEVWCVXRVWAVWCVUDUXHVXRVXIVXKMUWRYHYIWHWHVWDVWEWIEUWSLYJYIYNVWFVWQMVW
+      SVWIVBVWFVUDUXHVWQMUQVXJVXMMUWRYKYIVWFVWRUWRUTVAVWFVUDUXHVWRUWRUQVXJVXMMU
+      WRYLYIXFYOYNVWFVXBVWMVXQWKVWFHVVSVWNVNVWDVVTVWEVWDUWTUXBVVTVXNWTWHVWFVWNU
+      WRUVMVAVDUTVAVDZVVSVWFUYIUTXEVTZUVMXEVTZVWNVXSUQVWFUWRVXMXAZVWFYPZVWFUVMV
+      WDVVPVWEVWCVVPVWAVVRVVPUXIVVQVVPUVSAVVPWIWHWHWHWHXAZUWRUTUVMYQXRVWFUYIVYA
+      VXTVXSVVSUQVYBVYDVYCUWRUVMUTYRXRYNYSYDVWFUVSVWPUVDWAZVWDUVSVWEVWCUVSVWAVV
+      RUVSUXIVVQUVSWIWHWHWHVWFVWGUNVTZVWIUNVTZUVSVYEWAVWDVYFVWEVWCVYFVWAVWCUXGV
+      YFVXGUWPYTWPWHWHVWDVYGVWEVWCVYGVWAVWCUXHVYGVXKUWRYTWPWHWHUVQVYEVWHUUNUQZV
+      WMUVOVPZUVDWAKIVWGVWIUNUNUUDVWGUQZUVPVYIUVDVYJUUOVYHUURVWMUVOUVOVYJUULVWH
+      UUNVYJUUDVWGUUKVYJWCZXGXPVYJUUPUUPJUUQVWLVYJUUDVWGUPVLVYKWDVYJUUPWBYBVYJU
+      VOWBWFWGUUMVWIUQZVYIVWPUVDVYLVYHVWKVWMVWMUVOVWOVYLUUNVWJVWHVYLUUMVWIMVBVY
+      LWCZWDXMVYLVWMWBVYLUVNVWNHVNVYLUUMVWIUVMVAVYMXFWEWFWGUUCYIXSXSVWDUXMVQZAU
+      XIUXNUVDVWDAUXMVWCAVWAVVRAUXIVVQAUVSAAVVPUXOWHWHWHWHWHVYNUXGUXHVWDUXGUXMV
+      XHWHVWDUXHUXMVXLWHWLVYNUWTUXBUXMVWDUWTUXMVXOWHVWDUXBUXMVXPWHVWDUXMWIYDVVE
+      XRUUAYMYAVWBUWDVVFUURVVTVPZUVDWAUJUKKIUNUNVVHVWAVYOUVDVVHUWTVVFUXBUURVVTV
+      VTVVJVVKVVHVVTWBWFWGVVLVYOUWCUVDVVLVVFUUOUURUURVVTUWBVVNVVOVVLVVSUWAHVNVV
+      LUWRUUMUVTVAVVMXFWEWFWGYCYEUUB $.
+  $}
+
+  ${
+    $d d h j l o p q r s t u v w x y $.
+    $d d h j l o p q r s u v w x y A $.
+    $d d h j l o p q r s t u v w x y F $.
+    $d a b c i k $.
+    $d a b c i k A $.
+    $d a b c i k F $.
+    $d a b c i k d $.
+    $d a b c i k h $.
+    $d a b c i k j $.
+    $d a b c i k l $.
+    $d a b c i k o $.
+    $d a b c i k p $.
+    $d a b c i k q $.
+    $d a b c i k r $.
+    $d a b c i k s $.
+    $d a b c i k t $.
+    $d a b c i k u $.
+    $d a b c i k v $.
+    $d a b c i k w $.
+    $d a b c i k x $.
+    $d a b c i k y $.
+    $( The stacks reached by the simulation ~ stkprsfv from the state ` A `
+       are closed under the steps of the relation of a monotone fuel function,
+       see ~ stkprclimb .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprcl $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e. NN0
+        ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) )
+        = ( F ` ( p NCPair q ) ) ) ) /\ A e. NN0 ) -> A. x e. { s e. NN0 | E. l
+        e. NN0 E. w e. NN0 ( ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |->
+        if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , (
+        if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) )
+        ` u ) ) , ( NN0 X. { A } ) ) ` l ) = ( s NCPair w ) /\ A. j e. ( 0 ..^
+        l ) ( ( t e. NN0 |-> ( NC1st ` ( NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t )
+        NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t )
+        - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` j ) )
+        =/= 0 ) } A. y ( ( ( NC1st ` x ) =/= 0 /\ x { <. d , h >. | ( ( d e.
+        NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) }
+        y ) -> y e. { s e. NN0 | E. l e. NN0 E. w e. NN0 ( ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t )
+        NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t )
+        - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { A } ) ) ` l ) =
+        ( s NCPair w ) /\ A. j e. ( 0 ..^ l ) ( ( t e. NN0 |-> ( NC1st ` (
+        NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> if
+        ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if
+        ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) `
+        u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 ) } ) ) $=
+      ( wa cn0 adantr vc va vb vk vi cprimrec cv cncpair co cfv cc0 wne cle wbr
+      wcel wceq wi wral cnc1st c1 caddc wrex copab cvv cnc2nd cmin cif cmpt csn
+      cmpo cxp cseq cfzo crab wal simprd vex eleq1d anbi1d oveq1d fveq2d eqeq1d
+      simpr rexbidv anbi12d anbi2d eqeq2d eqid brab sylib oveq2d cbvrexvw elrab
+      id biidd raleqbidv cbvrex2vw w3a simpld cr nn0red syl2anc 3jca stkprclimb
+      nn0addge2 mpdan 3anbi123d imbi1d breq2d rspc2v mpd ex rexlimdvv rexlimdva
+      sylc alrimiv ralrimiva ) KUFUOZOUGZNUGZUHUIKUJZUKULXTMUGZUMUNRXSYBUHUIKUJ
+      YAUPUQMSURNSUROSURZRZGSUOZRZAUGZUSUJUKULZYGBUGZPUGZSUOZHUGZSUOZRZYJJUGZUH
+      UIZKUJZYLUTVAUIZUPZJSVBZRZPHVCZUNZRZYIQUGZEDVDVDEUGFSFUGZKUJZUKUPZUUFUSUJ
+      ZUUFVEUJZUTVAUIUHUIUUHUKUUGUTVFUIVGUUJUHUIVGVHUJVJSGVIVKUKVLZUJZLUGZCUGZU
+      HUIZUPZIUGUUKUJFSUUIUSUJVHUJUKULZIUKUUEVMUIZURZRZCSVBZQSVBZLSVNZUOZUQZBVO
+      AUVCYFYGUVCUOZRZUVEBUVGUUDUVDUVGUUDRZYGUAUGZUHUIZKUJZYIUTVAUIZUPZUASVBZUV
+      DUVHYGYOUHUIZKUJZUVLUPZJSVBZUVNUVHYGSUOZYISUOZRZUVRUVHUUCUWAUVRRZUVHYHUUC
+      UVGUUDWCZVPUUAUVSYMRZUVPYRUPZJSVBZRUWBPHYGYIUUBAVQBVQYJYGUPZYNUWDYTUWFUWG
+      YKUVSYMUWGYJYGSUWGWNZVRVSUWGYSUWEJSUWGYQUVPYRUWGYPUVOKUWGYJYGYOUHUWHVTWAW
+      BWDWEYLYIUPZUWDUWAUWFUVRUWIYMUVTUVSUWIYLYISUWIWNZVRWFUWIUWEUVQJSUWIYRUVLU
+      VPUWIYLYIUTVAUWJVTWGWDWEUUBWHWIWJZVPUVQUVMJUASYOUVIUPZUVPUVKUVLUWLUVOUVJK
+      UWLYOUVIYGUHUWLWNWKWAWBWLWJUVHUVMUVDUASUVHUVISUOZRZUVMUVDUWNUVMRZUBUGZUUK
+      UJZYGUCUGZUHUIZUPZUUQIUKUWPVMUIZURZRZUCSVBUBSVBZUVDUWNUXDUVMUVHUXDUWMUVHU
+      ULYGUUNUHUIZUPZUUSRZCSVBZQSVBZUXDUVHUVSUXIUVHUVFUVSUXIRUVGUVFUUDYFUVFWCTU
+      VBUXILYGSUUMYGUPZUVAUXHQSUXJUUTUXGCSUXJUUPUXFUUSUXJUUOUXEUULUXJUUMYGUUNUH
+      UXJWNVTWGVSWDWDWMWJZVPUXGUXCUWQUXEUPZUXBRQCUBUCSSUUEUWPUPZUXFUXLUUSUXBUXM
+      UULUWQUXEUXMUUEUWPUUKUXMWNZWAWBUXMUUQUUQIUURUXAUXMUUEUWPUKVMUXNWKUXMUUQWO
+      WPWEUUNUWRUPZUXLUWTUXBUXOUXEUWSUWQUXOUUNUWRYGUHUXOWNWKWGVSWQWJTTUWOUXCUVD
+      UBUCSSUWOUWPSUOZUWRSUOZRZUXCUVDUQUWOUXRRZUXCUVDUXSUXCRZUWTUXBUVIUWRUVIVAU
+      IZUMUNZWRZUVDUXTUWTUXBUYBUXTUWTUXBUXSUXCWCZWSUXTUWTUXBUYDVPUXTUVIWTUOUXQU
+      YBUXTUVIUXSUWMUXCUWOUWMUXRUWNUWMUVMUVHUWMWCTZTTXAUXSUXQUXCUXSUXPUXQUWOUXR
+      WCZVPTUVIUWRXEXBXCUXTUXRUDUGZUUKUJZYGUEUGZUHUIZUPZUUQIUKUYGVMUIZURZUVIUYI
+      UVIVAUIZUMUNZWRZUVDUQZUESURUDSURZUYCUVDUQZUXSUXRUXCUYFTUXSUYRUXCUWOUYRUXR
+      UWOUWMUYRUYEUWOCDEFGUVIUVIUEIUDKYGYILMNOQUWNXRUVMUVHXRUWMUVGXRUUDYFXRUVFY
+      FXRYCYFYDYEYFWNZWSZWSTTTTUWNYCUVMUVHYCUWMUVGYCUUDYFYCUVFYFXRYCVUAVPTTTTUW
+      NYEUVMUVHYEUWMUVGYEUUDYFYEUVFYFYDYEUYTVPTTTTUWNUVSUVMUVHUVSUWMUVHUVSUXIUX
+      KWSTTUWNUVTUVMUVHUVTUWMUVHUVSUVTUVHUWAUVRUWKWSVPTTUYEUWNYHUVMUVHYHUWMUVHY
+      HUUCUWCWSTTUWNUVMWCXDXFTTUYQUYSUWQUYJUPZUXBUYOWRZUVDUQUDUEUWPUWRSSUYGUWPU
+      PZUYPVUCUVDVUDUYKVUBUYMUXBUYOUYOVUDUYHUWQUYJVUDUYGUWPUUKVUDWNZWAWBVUDUUQU
+      UQIUYLUXAVUDUYGUWPUKVMVUEWKVUDUUQWOWPVUDUYOWOXGXHUYIUWRUPZVUCUYCUVDVUFVUB
+      UWTUXBUXBUYOUYBVUFUYJUWSUWQVUFUYIUWRYGUHVUFWNZWKWGVUFUXBWOVUFUYNUYAUVIUMV
+      UFUYIUWRUVIVAVUGVTXIXGXHXJXOXKXLXLXMXKXLXNXKXLXPXQ $.
+  $}
+
+  ${
+    $d d h j k o p q r t u v $.
+    $d d h j k o p q r t u v F $.
+    $d d h j k o p q r u v M $.
+    $d d h j k o p q r u v N $.
+    $d l s w x y $.
+    $d l s w x y F $.
+    $d l s w x y M $.
+    $d l s w x y N $.
+    $d l s w x y d $.
+    $d l s w x y h $.
+    $d l s w x y j $.
+    $d l s w x y k $.
+    $d l s w x y o $.
+    $d l s w x y p $.
+    $d l s w x y q $.
+    $d l s w x y r $.
+    $d l s w x y t $.
+    $d l s w x y u $.
+    $d l s w x y v $.
+    $( If the loop ~ df-stkwhile of the relation of a monotone primitive
+       recursive fuel function leads from ` N ` to ` M ` , then the simulation
+       ~ stkprsfv started at ` ( N NCPair 0 ) ` halts with the stack ` M ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprbw $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e. NN0
+        ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) )
+        = ( F ` ( p NCPair q ) ) ) ) /\ N e. NN0 /\ N ( stkWhile ` { <. d , h
+        >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) =
+        ( h + 1 ) ) } ) M ) -> E. k e. NN0 ( ( ( t e. NN0 |-> ( NC1st ` ( NC1st
+        ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> if ( ( F
+        ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) , ( if ( ( F
+        ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t ) ) ) ) ` u ) )
+        , ( NN0 X. { ( N NCPair 0 ) } ) ) ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) (
+        ( t e. NN0 |-> ( NC1st ` ( NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( (
+        NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) )
+        NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { ( N NCPair 0 ) } ) ) `
+        j ) ) =/= 0 /\ M = ( NC1st ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t e.
+        NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1
+        ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair ( NC2nd ` t
+        ) ) ) ) ` u ) ) , ( NN0 X. { ( N NCPair 0 ) } ) ) ` k ) ) ) ) $=
+      ( wcel cfv cc0 wa wceq cn0 vl vw vs vx vy cprimrec cv cncpair wne cle wbr
+      co wi wral caddc wrex copab cstkwhile w3a cvv cnc1st cnc2nd cmin cif cmpt
+      c1 cmpo csn cxp cseq cfzo crab wal klnffuex a1i id simp1d simp2d ncpaircl
+      0nn0 syl2anc stkprcl priterval0 syl c0 ral0 fzo0 raleqi jca fveq2d eqeq1d
+      mpbir oveq2d biidd raleqbidv anbi12d eqeq2d anbi1d rspc2ev syl3anc oveq1d
+      rexbidv elrab sylanbrc simp3d stkwhileinv simpld sylib simpr wf stkprsrec
+      simprd adantr primrecf pritercl stkprhv nc1stpair eqcomd 3anbi123d rspcev
+      eqtrd 3jca ex rexlimdvv mpd ) HUFOZMUGZLUGZUHULHPZQUIYHKUGZUJUKRYGYJUHULH
+      PYISUMKTUNLTUNMTUNZRZJTOZJINUGZTODUGZTORYNGUGUHULHPYOVFUOULSGTUPRNDUQZURP
+      UKZUSZUAUGZBAUTUTBUGCTCUGZHPZQSZYTVAPZYTVBPZVFUOULUHULUUBQUUAVFVCULVDUUDU
+      HULVDVEZPVGTJQUHULZVHVIQVJZPZIUBUGZUHULZSZEUGUUGPCTUUCVAPVEZPQUIZEQYSVKUL
+      ZUNZRZUBTUPZUATUPZFUGZUUGPZUULPZQSZUUMEQUUSVKULZUNZIUUTVAPZSZUSZFTUPZYRIT
+      OZUURYRIUUHUCUGZUUIUHULZSZUUORZUBTUPZUATUPZUCTVLZOZUVIUURRYRUVQIVAPZQSZYR
+      YPUTOZUDUGZVAPQUIUWAUEUGZYPUKRUWBUVPOUMUEVMUDUVPUNZJUVPOZYQRUVQUVSRUVTYRD
+      GHNVNVOYRYLUUFTOZUWCYRYLYMYQYRVPZVQZYRYMQTOZUWEYRYLYMYQUWFVRZUWHYRVTVOZJQ
+      VSWAZUDUEUBABCUUFDEGHUCKLMNUAWBWAYRUWDYQYRYMUUHJUUIUHULZSZUUORZUBTUPZUATU
+      PZUWDUWIYRUWHUWHQUUGPZUUFSZUUMEQQVKULZUNZRZUWPUWJUWJYRUWRUWTYRUWEUWRUWKAB
+      UUFUUETWCWDUWTYRUWTUUMEWEUNUUMEWFUUMEUWSWEQWGWHWLVOWIUWNUXAUWQUWLSZUWTRUA
+      UBQQTTYSQSZUWMUXBUUOUWTUXCUUHUWQUWLUXCYSQUUGUXCVPZWJWKUXCUUMUUMEUUNUWSUXC
+      YSQQVKUXDWMUXCUUMWNWOWPUUIQSZUXBUWRUWTUXEUWLUUFUWQUXEUUIQJUHUXEVPWMWQWRWS
+      WTUVOUWPUCJTUVJJSZUVNUWOUATUXFUVMUWNUBTUXFUVLUWMUUOUXFUVKUWLUUHUXFUVJJUUI
+      UHUXFVPXAWQWRXBXBXCXDYRYLYMYQUWFXEWIUDUEUVPYPUTJIXFWTZXGUVOUURUCITUVJISZU
+      VNUUQUATUXHUVMUUPUBTUXHUVLUUKUUOUXHUVKUUJUUHUXHUVJIUUIUHUXHVPXAWQWRXBXBXC
+      XHZXLYRUUPUVHUAUBTTYRYSTOZUUITOZRZUUPUVHUMYRUXLRZUUPUVHUXMUUPRZUXJUUHUULP
+      ZQSZUUOIUUHVAPZSZUSZUVHUXMUXJUUPUXMUXJUXKYRUXLXIZXGXMZUXNUXPUUOUXRUXNUXOU
+      VRQUXNUXOUXQVAPZUVRUXNUUHTOZUXOUYBSUXNTTUUEXJZUWEUXJUYCUXMUYDUUPYRUYDUXLY
+      RUUEUFOZUYDYRYFUYEYRYFYKUWGXGCHXKWDUUEXNWDXMXMUXMUWEUUPYRUWEUXLUWKXMXMUYA
+      ABUUFUUEYSXOWTCUUHXPWDUXNUXQIVAUXNUXQUUJVAPZIUXNUUHUUJVAUXNUUKUUOUXMUUPXI
+      ZXGWJUXNUVIUXKUYFISUXMUVIUUPYRUVIUXLYRUVIUURUXIXGXMXMUXMUXKUUPUXMUXJUXKUX
+      TXLXMIUUIXQWAYAZWJYAUXMUVSUUPYRUVSUXLYRUVQUVSUXGXLXMXMYAUXNUUKUUOUYGXLUXN
+      UXQIUYHXRYBUVGUXSFYSTUUSYSSZUVBUXPUVDUUOUVFUXRUYIUVAUXOQUYIUUTUUHUULUYIUU
+      SYSUUGUYIVPZWJZWJWKUYIUUMUUMEUVCUUNUYIUUSYSQVKUYJWMUYIUUMWNWOUYIUVEUXQIUY
+      IUUTUUHVAUYKWJWQXSXTWAYCYCYDYE $.
+  $}
+
+  ${
+    $d d h j k m n o p q r t u v $.
+    $d d h j k m n o p q r t u v F $.
+    $d x y $.
+    $d x y F $.
+    $d x y d $.
+    $d x y h $.
+    $d x y j $.
+    $d x y k $.
+    $d x y m $.
+    $d x y n $.
+    $d x y o $.
+    $d x y p $.
+    $d x y q $.
+    $d x y r $.
+    $d x y t $.
+    $d x y u $.
+    $d x y v $.
+    $( The loop ~ df-stkwhile of the relation of a monotone primitive
+       recursive fuel function is in Kleene normal form, see ~ klnfi : the
+       simulation ~ stkprsfv raises the fuel until the fuel function has a
+       result and stops when the top of the stack is zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkprwhileeq $p |- ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) -> ( stkWhile ` { <. d , h >. | ( ( d
+        e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 )
+        ) } ) = { <. n , m >. | ( ( n e. NN0 /\ m e. NN0 ) /\ E. k e. NN0 ( ( (
+        t e. NN0 |-> ( NC1st ` ( NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( (
+        NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) )
+        NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { ( ( t e. NN0 |-> ( t
+        NCPair 0 ) ) ` n ) } ) ) ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) ( ( t e.
+        NN0 |-> ( NC1st ` ( NC1st ` t ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |->
+        ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( ( NC2nd
+        ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) NCPair (
+        NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { ( ( t e. NN0 |-> ( t NCPair 0 )
+        ) ` n ) } ) ) ` j ) ) =/= 0 /\ m = ( NC1st ` ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , ( ( NC1st ` t ) NCPair ( (
+        NC2nd ` t ) + 1 ) ) , ( if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) )
+        NCPair ( NC2nd ` t ) ) ) ) ` u ) ) , ( NN0 X. { ( ( t e. NN0 |-> ( t
+        NCPair 0 ) ) ` n ) } ) ) ` k ) ) ) ) } ) $=
+      ( cv cfv cc0 wa wceq cn0 vx vy cprimrec wcel cncpair co wne cle wbr wi c1
+      wral caddc wrex copab cstkwhile cvv cnc1st cnc2nd cmin cif cmpt cmpo cseq
+      csn cxp cfzo w3a wrel stkwhilerel a1i relopab stkwhiledmss opabssxp ax-mp
+      cdm wss dmss dmxpss sstri simpr klnffuex stkwhiless ssbri syl brxp simpld
+      sylib id adantr simprd stkprbw syl3anc wb oveq1d eqid fvmpt sneqd seqeq3d
+      ovex xpeq2d fveq1d fveq2d eqeq1d neeq1d ralbidv eqeq2d rexbidv mpbird vex
+      3anbi123d eleq1d anbi1d anbi12d anbi2d biidd brab sylanbrc sylbi ncpaircl
+      ex 0nn0 syl2anc simp1d simp2d jca stkprfw nc1stpair simp3d eqcomd breq12d
+      3jca mpbid rexlimdva sylbid syl5 impbid stkeqrel ) JUCUDZMOZLOZUEUFJPZQUG
+      UUAKOZUHUIRYTUUCUEUFJPUUBSUJKTULLTULMTULZRZUAUBNOZTUDDOZTUDRUUFIOUEUFJPUU
+      GUKUMUFSITUNRNDUOZUPPZHOZTUDZGOZTUDZRZFOZBAUQUQBOCTCOZJPZQSZUUPURPZUUPUSP
+      ZUKUMUFUEUFUURQUUQUKUTUFVAUUTUEUFVAVBPVCZTUUJCTUUPQUEUFZVBZPZVEZVFZQVDZPZ
+      CTUUSURPVBZPZQSZEOZUVGPZUVIPZQUGZEQUUOVGUFZULZUULUVHURPZSZVHZFTUNZRZHGUOZ
+      UUIVIUUEUUHVJVKUWCVIUUEUWBHGVLVKUUIVPTVQUUEUUHVMVKUWCVPZTVQUUEUWDTTVFZVPZ
+      TUWCUWEVQUWDUWFVQUWAHGTTVNUWCUWEVRVOTTVSVTVKUUEUAOZTUDZRZUWGUBOZUUIUIZUWG
+      UWJUWCUIZUWIUWKUWLUWIUWKRZUWHUWJTUDZRZUUOUVATUWGUVCPZVEZVFZQVDZPZUVIPZQSZ
+      UVLUWSPZUVIPZQUGZEUVPULZUWJUWTURPZSZVHZFTUNZUWLUWMUWGUWJUWEUIZUWOUWMUWKUX
+      KUWIUWKWAZUUIUWEUWGUWJUUHUQUDUUIUWEVQDIJNWBUUHUQWCVOWDWEUWGUWJTTWFWHUWMUX
+      JUUOUVATUWGQUEUFZVEZVFZQVDZPZUVIPZQSZUVLUXPPZUVIPZQUGZEUVPULZUWJUXQURPZSZ
+      VHZFTUNZUWMUUEUWHUWKUYGUWIUUEUWKUWIUUEUWHUWIWIZWGZWJUWIUWHUWKUWIUUEUWHUYH
+      WKZWJUXLABCDEFIJUWJUWGKLMNWLWMUWIUXJUYGWNUWKUWIUXIUYFFTUWIUXBUXSUXFUYCUXH
+      UYEUWIUXAUXRQUWIUWTUXQUVIUWIUUOUWSUXPUWIUWRUXOUVAQUWIUWQUXNTUWIUWPUXMUWIU
+      WHUWPUXMSUYJCUWGUVBUXMTUVCUUPUWGSZUUPUWGQUEUYKWIWOUVCWPUWGQUEWTWQWEWRXAWS
+      ZXBZXCXDUWIUXEUYBEUVPUWIUXDUYAQUWIUXCUXTUVIUWIUVLUWSUXPUYLXBXCXEXFUWIUXGU
+      YDUWJUWIUWTUXQURUYMXCXGXKXHZWJXIUWBUWHUUMRZUXBUXFUULUXGSZVHZFTUNZRUWOUXJR
+      ZHGUWGUWJUWCUAXJUBXJUUJUWGSZUUNUYOUWAUYRUYTUUKUWHUUMUYTUUJUWGTUYTWIZXLXMU
+      YTUVTUYQFTUYTUVKUXBUVQUXFUVSUYPUYTUVJUXAQUYTUVHUWTUVIUYTUUOUVGUWSUYTUVFUW
+      RUVAQUYTUVEUWQTUYTUVDUWPUYTUUJUWGUVCVUAXCWRXAWSZXBZXCXDUYTUVOUXEEUVPUYTUV
+      NUXDQUYTUVMUXCUVIUYTUVLUVGUWSVUBXBXCXEXFUYTUVRUXGUULUYTUVHUWTURVUCXCXGXKX
+      HXNUULUWJSZUYOUWOUYRUXJVUDUUMUWNUWHVUDUULUWJTVUDWIZXLXOVUDUYQUXIFTVUDUXBU
+      XBUXFUXFUYPUXHVUDUXBXPVUDUXFXPVUDUULUWJUXGVUEXDXKXHXNUWCWPXQZXRYAUWLUXJUW
+      IUWKUWLUYSUXJVUFUWOUXJWAXSUWIUXJUYGUWKUYNUWIUYFUWKFTUWIUUOTUDZRZUYFUWKVUH
+      UYFRZUXMURPZUYDUUIUIZUWKVUIYSUXMTUDZVUGVHUXSUYCRVUKVUIYSVULVUGVUHYSUYFUWI
+      YSVUGUWIYSUUDUYIWGWJWJVUHVULUYFUWIVULVUGUWIUWHQTUDZVULUYJVUMUWIYBVKZUWGQX
+      TYCWJWJVUHVUGUYFUWIVUGWAWJYLVUIUXSUYCVUIUXSUYCUYEVUHUYFWAZYDVUIUXSUYCUYEV
+      UOYEYFABCUXMDEIJUUONYGYCVUIVUJUWGUYDUWJUUIVUIUWHVUMVUJUWGSVUHUWHUYFUWIUWH
+      VUGUYJWJWJVUHVUMUYFUWIVUMVUGVUNWJWJUWGQYHYCVUIUWJUYDVUIUXSUYCUYEVUOYIYJYK
+      YMYAYNYOYPYQYR $.
+  $}
+
+  ${
+    $d d h o p q r $.
+    $d d h o p q r F $.
+    $d j k m n t u v $.
+    $d j k m n t u v F $.
+    $d j k m n t u v d $.
+    $d j k m n t u v h $.
+    $d j k m n t u v o $.
+    $d j k m n t u v p $.
+    $d j k m n t u v q $.
+    $d j k m n t u v r $.
+    $( The loop ~ df-stkwhile of the relation of a monotone primitive
+       recursive fuel function is partial recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkprwhile $p |- ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) -> ( stkWhile ` { <. d , h >. | ( ( d
+        e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 )
+        ) } ) e. PartRec ) $=
+      ( vt cprimrec wcel cv cncpair co cfv cc0 wa wceq cn0 cnc1st cmpt vn vm vk
+      vu vv vj wne cle wbr wi wral c1 caddc wrex copab cstkwhile cvv cnc2nd cif
+      cmin cmpo csn cxp cseq cfzo w3a stkprwhileeq cklnf stkprsrec primrecmptid
+      cpartrec adantr primrecmpt1st a1i jca 0nn0 primrecmptconst primrecmptpair
+      ax-mp mp2an primrec1st pm3.2i klnfi syl2anc klnfeq eleqtrdi eqeltrd ) CIJ
+      ZFKZEKZLMCNZOUGWJDKZUHUIPWIWLLMCNWKQUJDRUKERUKFRUKZPZGKZRJAKZRJPWOBKLMCNW
+      PULUMMQBRUNPGAUOUPNUAKZRJUBKZRJPUCKZUDUEUQUQUDKHRHKZCNZOQZWTSNZWTURNZULUM
+      MLMXBOXAULUTMUSXDLMUSTZNVARWQHRWTOLMTZNVBVCOVDZNZHRXCSNTZNOQUFKXGNXINOUGU
+      FOWSVEMUKWRXHSNQVFUCRUNPUAUBUOZVKUEUDHAUFUCUBUABCDEFGVGWNXJVHVKWNXEIJZXII
+      JZPXFIJZSIJZPZXJVHJWNXKXLWHXKWMHCVIVLXLWNHRXCTIJZXLHRWTTIJZXPHVJZHWTVMVSH
+      XCVMVSVNVOXOWNXMXNXQHROTIJZXMXRORJXSVPHOVQVSHWTOVRVTWAWBVNUEUDXEUFUCUBUAX
+      IXFSWCWDWEWFWG $.
+  $}
+
+  ${
+    $d d e h o p q r w $.
+    $d d e h o p q r w G $.
+    $( The loop ~ df-stkwhile of a partial recursive function is partial
+       recursive: it is the relation of a monotone primitive recursive fuel
+       function by ~ klnfpartrecfu , so ~ stkprwhile applies.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkprwhilepr $p |- ( G e. PartRec -> ( stkWhile ` G ) e. PartRec ) $=
+      ( vp vq ve vr vd vh vo vw cpartrec wcel cv cncpair co cfv wa cn0 cprimrec
+      wceq wral cc0 wne cle wbr wi caddc wrex copab cstkwhile cab klnfpartrecfu
+      c1 sseli klnfelfu mpbid simprr fveq2d simplr simprl stkprwhile syl2anc ex
+      eqeltrd rexlimdva mpd ) AJKZBLZCLZMNDLZOZUAUBVHELZUCUDPVGVKMNVIOVJSUEEQTC
+      QTBQTZAFLZQKGLZQKPVMHLMNVIOVNULUFNSHQUGPFGUHZSZPZDRUGZAUIOZJKZVFAVLILVOSP
+      DRUGIUJZKVRJWAAIDGHECBFUKUMIADGHJECBFUNUOVFVQVTDRVFVIRKZPZVQVTWCVQPZVSVOU
+      IOZJWDAVOUIWCVLVPUPUQWDWBVLWEJKVFWBVQURWCVLVPUSGHVIECBFUTVAVCVBVDVE $.
+  $}
+
+  ${
+    $d c f g n $.
+    $( Every stack program ~ df-stkrec is partial recursive.  The seven
+       operations are primitive recursive, the partial recursive functions are
+       closed under composition ~ partrecco and under the loop ~ df-stkwhile by
+       ~ stkprwhilepr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecsspartrec $p |- StkRec C_ PartRec $=
+      ( vc vf vg vn cpartrec wcel cn0 cv cfv co cnc2nd cncpair cmpt wa cprimrec
+      cc0 ax-mp primrecmptpair mp2an primrecpartrec cvv cnc1st c1 wceq cmin cif
+      caddc w3a ccom cstkwhile cstkrec wss partrecex primrecmptid primrecmpt1st
+      primrecmptsuc primrecmpt2nd primrecpred id eqeq1d oveq1d ifbieq12d adantl
+      wral eqidd primrecmptsb1 0nn0 primrecmptconst primrec2nd pm3.2i partrecco
+      3pm3.2i stkprwhilepr adantr jca rgen2 stkrecmin ) EUAFAGAHZUBIZUCUGJZVRKI
+      ZLJMZEFZAGVSPUDZPVSUCUEJZUFZWALJMZEFZAGPVRLJMZEFZUHZKEFZAGVSVRLJMZEFZNZAG
+      WAUBIZVSWAKIZLJZLJMZEFZAGWQUBIZVSWPWQKIZLJZLJZLJMZEFZNZNZBHZCHZUIEFZXIUJI
+      EFZNZCEVDBEVDZUHUKEULUMWKXHXNWCWHWJWBOFZWCAGVTMOFZAGWAMOFZXOAGVSMOFZXPAGV
+      RMOFZXRAUNZAVRUOQZAVSUPQXSXQXTAVRUQQZAVTWARSWBTQWGOFZWHAGWFMOFZXQYCDGDHZP
+      UDZPYEUCUEJZUFZMOFXRYDDURYAAVSWFDYHYEVSUDZYHWFUDVSGFYIYFWDPYGPWEYIYEVSPYI
+      USZUTYIPVEYIYEVSUCUEYJVAVBVCVFSYBAWFWARSWGTQWIOFZWJAGPMOFZXSYKPGFYLVGAPVH
+      QXTAPVRRSWITQVLWOXGWLWNKOFWLVIKTQWMOFZWNXRXSYMYAXTAVSVRRSWMTQVJWTXFWSOFZW
+      TAGWPMOFZAGWRMOFZYNXQYOYBAWAUOQZXRAGWQMOFZYPYAXQYRYBAWAUQQZAVSWQRSAWPWRRS
+      WSTQXEOFZXFAGXAMOFZAGXDMOFZYTYRUUAYSAWQUOQXRAGXCMOFZUUBYAYOAGXBMOFZUUCYQY
+      RUUDYSAWQUQQAWPXBRSAVSXCRSAXAXDRSXETQVJVJXMBCEEXIEFZXJEFZNXKXLXIXJVKUUEXL
+      UUFXIVMVNVOVPVLEBCUAAVQS $.
+  $}
+
+  ${
+    $( A stack program is a partial recursive function, see ~
+       stkrecsspartrec .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprel $p |- ( G e. StkRec -> G e. PartRec ) $=
+      ( cstkrec cpartrec stkrecsspartrec sseli ) BCADE $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d x y n $.
+    $d n x y $.
+    $d n x y F $.
+    $d a b w z $.
+    $d a b w z F $.
+    $d a b w z n $.
+    $d a b w z x $.
+    $d a b w z y $.
+    $( A partial function on ` NN0 ` is recovered from the stack program on
+       the top of the stack, see ~ stktopbr : push the argument on the empty
+       stack, run, and read the top.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkprtopeq $p |- ( F e. ( NN0 ^pm NN0 ) -> F = ( NC1st o. ( { <. x , y
+        >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y = ( ( F ` ( NC1st ` x )
+        ) NCPair ( NC2nd ` x ) ) ) } o. ( n e. NN0 |-> ( n NCPair 0 ) ) ) ) )
+        $=
+      ( cn0 co wcel cnc1st cv cfv cdm cncpair wceq cc0 syl a1i wa wbr wb cvv va
+      vb vz vw cpm cnc2nd w3a copab cmpt ccom wrel wss elpmi simpld frel simprd
+      wf relco dmcoss sstri eqid dmmptss wfun ffun funbrfv2b adantr oveq1d ovex
+      id stkbrmpt 0nn0 ncpaircl syl2anc vex stkbrcot stktopbr bitrd stkbrco wfn
+      nc1stf ffn ax-mp simpr prlempmeldm mpbid fnbrfvb sylancr nc1stpair eqeq1d
+      bitr3d pm5.32da bitr4d stkeqrel ) DEEUEFGZUAUBDHAIZEGWOHJZDKZGBIWPDJWOUFJ
+      LFMUGABUHZCECIZNLFZUIZUJZUJZWNWQEDUQZDUKWNXDWQEULZEEDUMZUNZWQEDUOOXCUKWNH
+      XBURPWNXDXEXFUPXCKZEULWNXHXAKZEXHXBKXIHXBUSWRXAUSUTCEWTXAXAVAVBUTPWNUAIZE
+      GZQZXJUBIZDRZXJWQGZXJDJZXMMZQZXJXMXCRZWNXNXRSZXKWNDVCZXTWNXDYAXGWQEDVDOXJ
+      XMDVEOVFXLXSXOXPNLFZXMHRZQXRXLXOUCHXBETYBTXJXMXLXJUCIZXBRXJNLFZYDWRRZXOYD
+      YBMQZXLUDWRXAETYEEXJYDXLXKXJUDIZXARYHYEMSXLWNXKXLVIZUPZWTYEXJYHCWSXJMZWSX
+      JNLYKVIVGWSNLVHXJNLVHVJOXLXKNEGZYEEGYJYLXLVKPZXJNVLVMYJYDTGXLUCVNPVOXLXKY
+      LYFYGSYJYMABXJNDYDVPVMVQYBTGXLXPNLVHPYJXMTGXLUBVNPVRXLXOYCXQXLXOQZYBHJZXM
+      MZYCXQYNHEVSZYBEGZYPYCSEEHUQYQVTEEHWAWBYNXPEGZYLYRYNXOYSXLXOWCYNWNXOYSSXL
+      WNXOXLWNXKYIUNVFDXJWDOWEZXLYLXOYMVFZXPNVLVMEYBXMHWFWGYNYOXPXMYNYSYLYOXPMY
+      TUUAXPNWHVMWIWJWKVQWLWM $.
+  $}
+
+  ${
+    $d n G $.
+    $( Running a stack program on the stack with the single entry ` n ` and
+       reading the top gives a partial recursive function.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkprco $p |- ( G e. StkRec -> ( NC1st o. ( G o. ( n e. NN0 |-> ( n
+        NCPair 0 ) ) ) ) e. PartRec ) $=
+      ( cstkrec wcel cpartrec cn0 cc0 cncpair cmpt ccom cnc1st stkprel cprimrec
+      cv co primrecmptid 0nn0 primrecmptconst ax-mp partrecco mp2an partrec1st
+      primrecmptpair primrecpartrec mpan2 mpan 3syl ) BCDBEDZBAFANZGHOIZJZEDZKU
+      KJEDZBLUHUJEDZULUJMDZUNAFUIIMDAFGIMDZUOAPGFDUPQAGRSAUIGUCUAUJUDSBUJTUEKED
+      ULUMUBKUKTUFUG $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d x y $.
+    $d x y F $.
+    $d n F $.
+    $d n x $.
+    $d n y $.
+    $( A partial function on ` NN0 ` is partial recursive if and only if the
+       stack program applying it to the top of the stack, see ~ stktopbr , is a
+       stack program ~ df-stkrec .  Together with ~ stkrecsspartrec : stack
+       programs are a model of computation equivalent to the partial recursive
+       functions.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecpartrec $p |- ( F e. ( NN0 ^pm NN0 ) -> ( F e. PartRec <-> { <. x
+        , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y = ( ( F ` ( NC1st `
+        x ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec ) ) $=
+      ( vn cn0 cpm co wcel cpartrec cv cnc1st cfv cdm cnc2nd cncpair wceq copab
+      w3a cstkrec ccom partrecstk a1i cc0 cmpt stkprco stkprtopeq eleq1d impbid
+      wi imbitrrid ) CEEFGHZCIHZAJZEHUMKLZCMHBJUNCLUMNLOGPRABQZSHZULUPUIUKABCUA
+      UBUPULUKKUODEDJUCOGUDTTZIHDUOUEUKCUQIABDCUFUGUJUH $.
+  $}
+
+  ${
+    $d g n $.
+    $d g n F $.
+    $d x y $.
+    $d x y F $.
+    $d x y g $.
+    $d x y n $.
+    $( Stack programs are a fourth model of computation equivalent to the
+       partial recursive functions: a function is partial recursive if and only
+       if it is computed by a stack program ` g ` started on the stack with the
+       single entry ` n ` , reading the top of the result.  See also ~
+       stkrecsspartrec and ~ stkrecpartrec .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkreceq $p |- ( F e. PartRec <-> E. g e. StkRec F = ( NC1st o. ( g o.
+        ( n e. NN0 |-> ( n NCPair 0 ) ) ) ) ) $=
+      ( vx vy cpartrec wcel cnc1st cv cn0 cc0 cncpair co cmpt ccom wceq cstkrec
+      wrex cfv cdm cnc2nd copab partrecstk partrecpm sseli stkprtopeq id coeq1d
+      w3a cpm syl coeq2d eqeq2d rspcev syl2anc eleq1 syl5ibrcom rexlimiv impbii
+      stkprco ) CFGZCHAIZBJBIKLMNZOZOZPZAQRZVADIZJGVHHSZCTGEIVICSVHUASLMPUIDEUB
+      ZQGCHVJVCOZOZPZVGDECUCVACJJUJMZGVMFVNCUDUEDEBCUFUKVFVMAVJQVBVJPZVEVLCVOVD
+      VKHVOVBVJVCVOUGUHULUMUNUOVFVAAQVBQGVAVFVEFGBVBUTCVEFUPUQURUS $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

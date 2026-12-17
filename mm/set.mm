@@ -401825,6 +401825,35 @@ $)
   $}
 
   ${
+    $d c r x D $.  $d c r x J $.  $d c r x S $.  $d c r x X $.
+    $d c r x $.
+    metdensiun.1 $e |- J = ( MetOpen ` D ) $.
+    $( A subset of a metric space is dense iff for every positive radius the
+       balls around its points cover the space.  Compare ~ metdens .  Ported
+       from theorem "Metric.dense__iff__iUnion__ball" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Pseudo.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metdensiun $p |- ( ( D e. ( *Met ` X ) /\ S C_ X ) -> ( ( ( cls ` J ) `
+        S ) = X <-> A. r e. RR+ U_ c e. S ( c ( ball ` D ) r ) = X ) ) $=
+      ( vx cfv wcel wss wa wceq cv co c0 wral crp simpr bitr4di ccl cbl cin wne
+      cxmet ciun metdens ralcom bitrdi wrex incom neeq1i bitri cxr wb ad3antrrr
+      simpl simpllr rpxrd simplr sseldd blcom syl22anc rexbidva bitrid ralbidva
+      eliun dfss3 ad2antrr blssm syl3anc ralrimiva iunss sylibr biantrurd bitrd
+      inn0 eqss ) ADUEIJZBDKZLZBCUAIIDMZHNZENZAUBIZOZBUCZPUDZHDQZERQZFBFNZWDWEO
+      ZUFZDMZERQWAWBWHERQHDQWJHABCDEGUGWHHEDRUHUIWAWIWNERWAWDRJZLZWIDWMKZWNWPWI
+      WCWMJZHDQWQWPWHWRHDWPWCDJZLZWHWCWLJZFBUJZWRWHWKWFJZFBUJZWTXBWHBWFUCZPUDXD
+      WGXEPWFBUKULFBWFVQUMWTXCXAFBWTWKBJZLZVSWDUNJZWSWKDJZXCXAUOWAVSWOWSXFVSVTU
+      QZUPXGWDWAWOWSXFURUSWPWSXFUTXGBDWKWAVTWOWSXFVSVTSZUPWTXFSVAWKAWCWDDVBVCVD
+      VEFWCBWLVGTVFHDWMVHTWPWQWMDKZWQLWNWPXLWQWPWLDKZFBQXLWPXMFBWPXFLZVSXIXHXMW
+      AVSWOXFXJVIXNBDWKWAVTWOXFXKVIWPXFSVAXNWDWAWOXFUTUSAWKWDDVJVKVLFBWLDVMVNVO
+      WMDVRTVPVFVP $.
+  $}
+
+  ${
     $d r s x y z C $.  $d r s x y J $.  $d r s x y K $.  $d s y R $.  $d y S $.
     $d r s x y z D $.  $d r x y ph $.  $d r s x y z X $.  $d a b x C $.
     $d a b x D $.  $d a b x J $.  $d a b x K $.  $d a b x X $.

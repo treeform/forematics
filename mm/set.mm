@@ -573920,6 +573920,216 @@ $)
     df-labs $a |- LAbs = ( x e. NN0 |-> ( ( 3 x. x ) + 2 ) ) $.
   $}
 
+  ${
+    $d n N $.
+    $( The value of the variable constructor of lambda terms, see ~ df-lvar
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lvarval $p |- ( N e. NN0 -> ( LVar ` N ) = ( 3 x. N ) ) $=
+      ( vn c3 cv cmul co cn0 clvar oveq2 df-lvar ovex fvmpt ) BACBDZEFCAEFGHMAC
+      EIBJCAEKL $.
+  $}
+
+  ${
+    $( A variable term is a nonnegative integer.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lvarcl $p |- ( N e. NN0 -> ( LVar ` N ) e. NN0 ) $=
+      ( cn0 wcel clvar cfv c3 cmul co lvarval 3nn0 nn0mulcl mpan eqeltrd ) ABCZ
+      ADEFAGHZBAIFBCNOBCJFAKLM $.
+  $}
+
+  ${
+    $( The variable constructor maps nonnegative integers to nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lvarf $p |- LVar : NN0 --> NN0 $=
+      ( vn cn0 c3 cv cmul co clvar df-lvar wcel 3nn0 nn0mulcl mpan fmpti ) ABBC
+      ADZEFZGAHCBINBIOBIJCNKLM $.
+  $}
+
+  ${
+    $( The variable constructor of lambda terms is one-to-one.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lvar11 $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( LVar ` M ) = ( LVar ` N
+        ) <-> M = N ) ) $=
+      ( cn0 wcel wa clvar cfv wceq c3 co simpl lvarval syl simpr eqeq12d nn0cnd
+      cmul cc 3cn a1i cc0 wne 3ne0 mulcand bitrd ) ACDZBCDZEZAFGZBFGZHIAQJZIBQJ
+      ZHABHUHUIUKUJULUHUFUIUKHUFUGKZALMUHUGUJULHUFUGNZBLMOUHABIUHAUMPUHBUNPIRDU
+      HSTIUAUBUHUCTUDUE $.
+  $}
+
+  ${
+    $d x A $.
+    $( The value of the abstraction constructor of lambda terms, see ~
+       df-labs .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    labsval $p |- ( A e. NN0 -> ( LAbs ` A ) = ( ( 3 x. A ) + 2 ) ) $=
+      ( vx c3 cv cmul co caddc cn0 clabs wceq oveq2 oveq1d df-labs ovex fvmpt
+      c2 ) BACBDZEFZPGFCAEFZPGFHIQAJRSPGQACEKLBMSPGNO $.
+  $}
+
+  ${
+    $( An abstraction is a nonnegative integer.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    labscl $p |- ( A e. NN0 -> ( LAbs ` A ) e. NN0 ) $=
+      ( cn0 wcel clabs cfv c3 cmul co caddc labsval 3nn0 nn0mulcl mpan nn0addcl
+      c2 2nn0 sylancl eqeltrd ) ABCZADEFAGHZOIHZBAJSTBCZOBCUABCFBCSUBKFALMPTONQ
+      R $.
+  $}
+
+  ${
+    $( The abstraction constructor maps nonnegative integers to nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    labsf $p |- LAbs : NN0 --> NN0 $=
+      ( vx cn0 c3 cv cmul co c2 caddc clabs df-labs wcel 3nn0 nn0mulcl nn0addcl
+      mpan 2nn0 sylancl fmpti ) ABBCADZEFZGHFZIAJSBKZTBKZGBKUABKCBKUBUCLCSMOPTG
+      NQR $.
+  $}
+
+  ${
+    $( The abstraction constructor of lambda terms is one-to-one.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    labs11 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( ( LAbs ` A ) = ( LAbs ` B
+        ) <-> A = B ) ) $=
+      ( cn0 wcel wa clabs cfv wceq c3 cmul co c2 caddc labsval cc nn0cnd mulcld
+      syl a1i bitrd simpl simpr eqeq12d 3cn 2cn addcan2d cc0 wne 3ne0 mulcand )
+      ACDZBCDZEZAFGZBFGZHZIAJKZIBJKZHZABHUMUPUQLMKZURLMKZHUSUMUNUTUOVAUMUKUNUTH
+      UKULUAZANRUMULUOVAHUKULUBZBNRUCUMUQURLUMIAIODUMUDSZUMAVBPZQUMIBVDUMBVCPZQ
+      LODUMUESUFTUMABIVEVFVDIUGUHUMUISUJT $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( The value of the application constructor of lambda terms, see ~
+       df-lapp .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lappval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A LApp B ) = ( ( 3 x. ( A
+        NCPair B ) ) + 1 ) ) $=
+      ( vx vy cn0 c3 cv cncpair co cmul c1 caddc clapp wceq oveq1 oveq2d oveq1d
+      oveq2 df-lapp ovex ovmpo ) CDABEEFCGZDGZHIZJIZKLIFABHIZJIZKLIMFAUCHIZJIZK
+      LIUBANZUEUIKLUJUDUHFJUBAUCHOPQUCBNZUIUGKLUKUHUFFJUCBAHRPQCDSUGKLTUA $.
+  $}
+
+  ${
+    $( An application is a nonnegative integer, provided the Cantor pair of
+       the two terms is one (which holds by the closure of ` NCPair ` ).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lappcl $p |- ( ( A e. NN0 /\ B e. NN0 /\ ( A NCPair B ) e. NN0 ) -> ( A
+        LApp B ) e. NN0 ) $=
+      ( cn0 wcel cncpair co w3a clapp c3 cmul c1 caddc wceq simp1 simp2 lappval
+      syl2anc 3nn0 a1i simp3 nn0mulcl 1nn0 nn0addcl eqeltrd ) ACDZBCDZABEFZCDZG
+      ZABHFZIUGJFZKLFZCUIUEUFUJULMUEUFUHNUEUFUHOABPQUIUKCDZKCDZULCDUIICDZUHUMUO
+      UIRSUEUFUHTIUGUAQUNUIUBSUKKUCQUD $.
+  $}
+
+  ${
+    $( A variable term is never an abstraction, because three does not
+       divide two.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lvarneabs $p |- ( ( M e. NN0 /\ A e. NN0 ) -> ( LVar ` M ) =/= ( LAbs `
+        A ) ) $=
+      ( cn0 wcel wa cfv wceq c3 c2 cdvds wbr wn cz 3z a1i co syl nn0zd dvdsmul1
+      cmul clvar clabs cle clt 2lt3 2re 3re ltnlei mpbi cn 2nn dvdsle mp2an mto
+      caddc simpl lvarval simpr labsval eqeq12d syl2anc breq2 syl5ibcom zmulcld
+      wi wb 2z jca dvdsadd2b syl3anc sylibrd sylbid mtod neqned ) BCDZACDZEZBUA
+      FZAUBFZVQVRVSGZHIJKZWALVQWAHIUCKZIHUDKWBLUEIHUFUGUHUIHMDZIUJDWAWBVENUKHIU
+      LUMUNOVQVTHBTPZHATPZIUOPZGZWAVQVRWDVSWFVQVOVRWDGVOVPUPZBUQQVQVPVSWFGVOVPU
+      RZAUSQUTVQWGHWFJKZWAVQHWDJKZWGWJVQWCBMDWKWCVQNOZVQBWHRHBSVAWDWFHJVBVCVQWC
+      IMDZWEMDZHWEJKZEWAWJVFWLWMVQVGOVQWNWOVQHAWLVQAWIRZVDVQWCAMDWOWLWPHASVAVHH
+      IWEVIVJVKVLVMVN $.
+  $}
+
+  ${
+    $( The variable term with index zero is zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lvar0 $p |- ( LVar ` 0 ) = 0 $=
+      ( cc0 clvar cfv c3 cmul cn0 wcel wceq 0nn0 lvarval ax-mp 3cn mul01i eqtri
+      co ) ABCZDAEOZAAFGPQHIAJKDLMN $.
+  $}
+
+  ${
+    $( The variable term with index one is three.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lvar1 $p |- ( LVar ` 1 ) = 3 $=
+      ( c1 clvar cfv c3 cmul cn0 wcel wceq 1nn0 lvarval ax-mp 3cn mulridi eqtri
+      co ) ABCZDAEOZDAFGPQHIAJKDLMN $.
+  $}
+
+  ${
+    $( A lambda term is smaller than its abstraction.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    labsgt $p |- ( A e. NN0 -> A < ( LAbs ` A ) ) $=
+      ( cn0 wcel c3 co c2 caddc clabs cfv clt id nn0red cr 3re a1i remulcld 2re
+      cmul readdcld nn0ge0d c1 cle wbr 1le3 lemulge12d crp 2rp ltaddrpd lelttrd
+      labsval breqtrrd ) ABCZADAREZFGEZAHIJULAUMUNULAULKZLZULDADMCULNOZUPPZULUM
+      FURFMCULQOSULADUPUQULAUOTUADUBUCULUDOUEULUMFURFUFCULUGOUHUIAUJUK $.
+  $}
+
+  ${
+    $( A variable index is at most the variable term.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lvarle $p |- ( N e. NN0 -> N <_ ( LVar ` N ) ) $=
+      ( cn0 wcel c3 cmul co clvar cfv cle id nn0red cr 3re a1i nn0ge0d wbr 1le3
+      c1 lemulge12d lvarval breqtrrd ) ABCZADAEFAGHIUBADUBAUBJZKDLCUBMNUBAUCORD
+      IPUBQNSATUA $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

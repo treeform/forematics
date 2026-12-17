@@ -242669,6 +242669,287 @@ $)
       EVIFGHVCVDVEVFVGVH $.
   $}
 
+  ${
+    zeroohomeq1.b $e |- B = ( Base ` C ) $.
+    zeroohomeq1.h $e |- H = ( Hom ` C ) $.
+    zeroohomeq1.c $e |- ( ph -> C e. Cat ) $.
+    zeroohomeq1.o $e |- ( ph -> O e. ( ZeroO ` C ) ) $.
+    zeroohomeq1.x $e |- ( ph -> X e. B ) $.
+    zeroohomeq1.f $e |- ( ph -> F e. ( O H X ) ) $.
+    zeroohomeq1.g $e |- ( ph -> G e. ( O H X ) ) $.
+    $( Any two morphisms out of a zero object are equal.  Compare ~
+       initohomeq .  Ported from theorem
+       "CategoryTheory.Limits.IsZero.eq__of__src" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Limits.Shapes.ZeroObjects).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    zeroohomeq1 $p |- ( ph -> F = G ) $=
+      ( cinito cfv wcel ctermo wa cbs ccat czeroo iszeroi syl2anc simprd simpld
+      initohomeq ) ABCDEFGHIJKAGCPQRZGCSQRZAGCUAQRZUIUJTZACUBRGCUCQRUKULTKLCGUD
+      UEUFUGMNOUH $.
+  $}
+
+  ${
+    zeroohomeq2.b $e |- B = ( Base ` C ) $.
+    zeroohomeq2.h $e |- H = ( Hom ` C ) $.
+    zeroohomeq2.c $e |- ( ph -> C e. Cat ) $.
+    zeroohomeq2.o $e |- ( ph -> O e. ( ZeroO ` C ) ) $.
+    zeroohomeq2.x $e |- ( ph -> X e. B ) $.
+    zeroohomeq2.f $e |- ( ph -> F e. ( X H O ) ) $.
+    zeroohomeq2.g $e |- ( ph -> G e. ( X H O ) ) $.
+    $( Any two morphisms into a zero object are equal.  Compare ~ termohomeq
+       .  Ported from theorem "CategoryTheory.Limits.IsZero.eq__of__tgt" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Limits.Shapes.ZeroObjects).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    zeroohomeq2 $p |- ( ph -> F = G ) $=
+      ( cinito cfv wcel wa simprd ctermo ccat czeroo iszeroi syl2anc termohomeq
+      cbs ) ABCDEFGHIJKAGCPQRZGCUAQRZAGCUGQRZUHUISZACUBRGCUCQRUJUKSKLCGUDUETTMN
+      OUF $.
+  $}
+
+  ${
+    zerooepi.b $e |- B = ( Base ` C ) $.
+    zerooepi.h $e |- H = ( Hom ` C ) $.
+    zerooepi.e $e |- E = ( Epi ` C ) $.
+    zerooepi.c $e |- ( ph -> C e. Cat ) $.
+    zerooepi.o $e |- ( ph -> O e. ( ZeroO ` C ) ) $.
+    zerooepi.x $e |- ( ph -> X e. B ) $.
+    zerooepi.f $e |- ( ph -> F e. ( X H O ) ) $.
+    $( Any morphism into a zero object is an epimorphism.  Compare ~
+       initoepi .  Ported from theorem "CategoryTheory.Limits.IsZero.epi" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Limits.Shapes.ZeroObjects).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    zerooepi $p |- ( ph -> F e. ( X E O ) ) $=
+      ( cinito cfv wcel ctermo wa cbs ccat czeroo iszeroi syl2anc simprd simpld
+      initoepi ) ABCDEFGHIJKLAGCPQRZGCSQRZAGCUAQRZUIUJTZACUBRGCUCQRUKULTLMCGUDU
+      EUFUGNOUH $.
+  $}
+
+  ${
+    zeroomon.b $e |- B = ( Base ` C ) $.
+    zeroomon.h $e |- H = ( Hom ` C ) $.
+    zeroomon.m $e |- M = ( Mono ` C ) $.
+    zeroomon.c $e |- ( ph -> C e. Cat ) $.
+    zeroomon.o $e |- ( ph -> O e. ( ZeroO ` C ) ) $.
+    zeroomon.x $e |- ( ph -> X e. B ) $.
+    zeroomon.f $e |- ( ph -> F e. ( O H X ) ) $.
+    $( Any morphism out of a zero object is a monomorphism.  This is the
+       dual of ~ zerooepi .  Compare ~ termomon .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    zeroomon $p |- ( ph -> F e. ( O M X ) ) $=
+      ( cinito cfv wcel wa simprd ctermo ccat czeroo iszeroi syl2anc termomon
+      cbs ) ABCDEFGHIJKLAGCPQRZGCUAQRZAGCUGQRZUHUISZACUBRGCUCQRUJUKSLMCGUDUETTN
+      OUF $.
+  $}
+
+  ${
+    zerooiso.c $e |- ( ph -> C e. Cat ) $.
+    zerooiso.a $e |- ( ph -> A e. ( ZeroO ` C ) ) $.
+    zerooiso.bz $e |- ( ph -> B e. ( ZeroO ` C ) ) $.
+    zerooiso.f $e |- ( ph -> F e. ( A ( Hom ` C ) B ) ) $.
+    $( Any morphism between zero objects is an isomorphism.  Compare ~
+       initoiso .  Ported from theorem "CategoryTheory.Limits.IsZero.isIso" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Limits.Shapes.ZeroObjects).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    zerooiso $p |- ( ph -> F e. ( A ( Iso ` C ) B ) ) $=
+      ( cinito cfv wcel ctermo cbs wa ccat iszeroi syl2anc simprd simpld czeroo
+      initoiso ) ABCDEFABDJKZLZBDMKZLZABDNKZLZUDUFOZADPLZBDUAKZLUHUIOFGDBQRSTAC
+      UCLZCUELZACUGLZULUMOZAUJCUKLUNUOOFHDCQRSTIUB $.
+  $}
+
+  ${
+    zeroocic.c $e |- ( ph -> C e. Cat ) $.
+    zeroocic.a $e |- ( ph -> A e. ( ZeroO ` C ) ) $.
+    zeroocic.bz $e |- ( ph -> B e. ( ZeroO ` C ) ) $.
+    $( Any two zero objects are isomorphic.  This is the statement behind
+       the construction IsZero.iso in Mathlib.  Compare ~ initoeu1w .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    zeroocic $p |- ( ph -> A ( ~=c ` C ) B ) $=
+      ( cinito cfv wcel ctermo cbs wa ccat czeroo iszeroi syl2anc simprd simpld
+      initoeu1w ) ABCDEABDHIZJZBDKIZJZABDLIZJZUBUDMZADNJZBDOIZJUFUGMEFDBPQRSACU
+      AJZCUCJZACUEJZUJUKMZAUHCUIJULUMMEGDCPQRST $.
+  $}
+
+  ${
+    $d m B $.  $d m D $.  $d m E $.  $d m F $.  $d m G $.
+    $d m X $.  $d m Y $.  $d m ph $.
+    funccic.b $e |- B = ( Base ` D ) $.
+    funccic.f $e |- ( ph -> F ( D Func E ) G ) $.
+    funccic.x $e |- ( ph -> X e. B ) $.
+    funccic.y $e |- ( ph -> Y e. B ) $.
+    funccic.i $e |- ( ph -> X ( ~=c ` D ) Y ) $.
+    $( A functor maps isomorphic objects to isomorphic objects.  This is the
+       statement behind the construction Functor.mapIso in Mathlib.  Compare ~
+       funciso .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funccic $p |- ( ph -> ( F ` X ) ( ~=c ` E ) ( F ` Y ) ) $=
+      ( vm cfv co wcel wbr eqid adantr cv ciso wex ccic ccat cop cfunc wa df-br
+      sylib funcrcl syl simpld cic mpbid simprd funcf1 ffvelcdmd funciso brcici
+      cbs simpr ex exlimdv mpd ) ANUAZGHCUBOZPQZNUCZGEOZHEOZDUDORZAGHCUDORVIMAB
+      CNVGGHVGSZIACUEQZDUEQZAEFUFZCDUGPZQZVNVOUHAEFVQRZVRJEFVQUIUJCDVPUKULZUMKL
+      UNUOAVHVLNAVHVLAVHUHZDVAOZDVFGHFPODUBOZVJVKWCSZWBSZAVOVHAVNVOVTUPTAVJWBQV
+      HABWBGEABWBCDEFIWEJUQZKURTAVKWBQVHABWBHEWFLURTWABCDEFVGWCVFGHIVMWDAVSVHJT
+      AGBQVHKTAHBQVHLTAVHVBUSUTVCVDVE $.
+  $}
+
+  ${
+    $d m n B $.  $d m n C $.  $d m n D $.  $d m n F $.
+    $d m n G $.  $d m n H $.  $d m n X $.  $d m n Y $.
+    $d m n ph $.
+    ffthcic.b $e |- B = ( Base ` C ) $.
+    ffthcic.h $e |- H = ( Hom ` C ) $.
+    ffthcic.f $e |- ( ph -> F ( ( C Full D ) i^i ( C Faith D ) ) G ) $.
+    ffthcic.x $e |- ( ph -> X e. B ) $.
+    ffthcic.y $e |- ( ph -> Y e. B ) $.
+    $( A fully faithful functor preserves and reflects isomorphic objects.
+       This is the statement behind the construction
+       Functor.FullyFaithful.preimageIso in Mathlib.  Compare ~ ffthiso and ~
+       funccic .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ffthcic $p |- ( ph -> ( X ( ~=c ` C ) Y <-> ( F ` X ) ( ~=c ` D ) ( F `
+        Y ) ) ) $=
+      ( cfv wbr wa co adantr wcel vn ccic cfunc cful cfth cin brin sylib simpld
+      vm fullfunc ssbri syl simpr funccic ex cv ciso wex c0 wceq wrex chom eqid
+      wne wss cbs cop df-br funcrcl simprd funcf1 ffvelcdmd isohom sseldd fulli
+      ccat simplr eleq1 biimpcd ffthiso sylibrd ne0i syl6 rexlimdva mpd exlimdv
+      wi cic brcic 3imtr4d impbid ) AHICUBOPZHEOZIEOZDUBOPZAWMWPAWMQBCDEFHIJAEF
+      CDUCRZPZWMAEFCDUDRZPZWRAWTEFCDUERZPZAEFWSXAUFPWTXBQLEFWSXAUGUHZUIZWSWQEFC
+      DUKULUMZSAHBTZWMMSAIBTZWMNSAWMUNUOUPAUAUQZWNWODUROZRZTZUAUSHICUROZRZUTVEZ
+      WPWMAXKXNUAAXKXNAXKQZXHUJUQZHIFROZVAZUJHIGRZVBXNXOBCDXHUJEFGDVCOZHIJXTVDZ
+      KAWTXKXDSZAXFXKMSZAXGXKNSZXOXJWNWOXTRZXHAXJYEVFXKADVGOZDXTXIWNWOYFVDZYAXI
+      VDZACVQTZDVQTZAEFVHZWQTZYIYJQAWRYLXEEFWQVIUHCDYKVJUMZVKZABYFHEABYFCDEFJYG
+      XEVLZMVMZABYFIEYONVMZVNSAXKUNVOVPXOXRXNUJXSXOXPXSTZQZXRXPXMTZXNYSXRXQXJTZ
+      YTYSXKXRUUAWHAXKYRVRXRXKUUAXHXQXJVSVTUMYSBCDXPEFGXLXIHIJKXOXBYRAXBXKAWTXB
+      XCVKSSXOXFYRYCSXOXGYRYDSXOYRUNXOWTYRYBSXLVDZYHWAWBXMXPWCWDWEWFUPWGAYFDUAX
+      IWNWOYHYGYNYPYQWIABCXLHIUUBJAYIYJYMUIMNWJWKWL $.
+  $}
+
+  ${
+    $d b d h k B $.
+    $d b d h k C $.
+    $d b d h k D $.
+    $d b d h k F $.
+    $d b d h k G $.
+    $d b d h k H $.
+    $d b d h k X $.
+    $d b d h k ph $.
+    ffthinito.b $e |- B = ( Base ` C ) $.
+    ffthinito.h $e |- H = ( Hom ` C ) $.
+    ffthinito.f $e |- ( ph -> F ( ( C Full D ) i^i ( C Faith D ) ) G ) $.
+    ffthinito.x $e |- ( ph -> X e. B ) $.
+    ffthinito.o $e |- ( ph -> ( F ` X ) e. ( InitO ` D ) ) $.
+    $( A fully faithful functor reflects initial objects: if the image of `
+       X ` is initial, so is ` X ` .  Compare ~ ffthf1o .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ffthinito $p |- ( ph -> X e. ( InitO ` C ) ) $=
+      ( vh vb vk cfv wcel co wbr vd cinito cv weu wral wa chom cbs oveq2 eleq2d
+      wceq eubidv eqid ccat cop cfunc cful cfth cin sylib simpld fullfunc ssbri
+      brin df-br funcrcl simprd isinitoi mpdan adantr wf funcf1 simpr ffvelcdmd
+      syl rspcdva c1o cen wb wf1o ffthf1o ovex f1oeng mpan enen1 euen1b 3bitr3g
+      cvv mpbird ralrimiva isinito ) AHCUBQRNUCHOUCZGSZRNUDZOBUEAWNOBAWLBRZUFZW
+      NPUCZHEQZWLEQZDUGQZSZRZPUDZWPWQWRUAUCZWTSZRZPUDZXCUADUHQZWSXDWSUKZXFXBPXI
+      XEXAWQXDWSWRWTUIUJULAXGUAXHUEZWOAWRXHRZXJAWRDUBQRXKXJUFMAXHDPWTWRUAXHUMZW
+      TUMZACUNRZDUNRZAEFUOZCDUPSZRZXNXOUFAEFXQTZXRAEFCDUQSZTZXSAYAEFCDURSZTZAEF
+      XTYBUSTZYAYCUFKEFXTYBVDUTVAXTXQEFCDVBVCVOZEFXQVEUTCDXPVFVOZVGVHVIVGVJWPBX
+      HWLEABXHEVKWOABXHCDEFIXLYEVLVJAWOVMZVNVPWPWMVQVRTZXAVQVRTZWNXCWPWMXAVRTZY
+      HYIVSWPWMXAHWLFSZVTZYJWPBCDEFGWTHWLIJXMAYDWOKVJAHBRWOLVJYGWAWMWHRYLYJHWLG
+      WBWMXAWHYKWCWDVOWMXAVQWEVONWMWFPXAWFWGWIWJABCNGHOIJAXNXOYFVALWKWI $.
+  $}
+
+  ${
+    $d b d h k B $.
+    $d b d h k C $.
+    $d b d h k D $.
+    $d b d h k F $.
+    $d b d h k G $.
+    $d b d h k H $.
+    $d b d h k X $.
+    $d b d h k ph $.
+    ffthtermo.b $e |- B = ( Base ` C ) $.
+    ffthtermo.h $e |- H = ( Hom ` C ) $.
+    ffthtermo.f $e |- ( ph -> F ( ( C Full D ) i^i ( C Faith D ) ) G ) $.
+    ffthtermo.x $e |- ( ph -> X e. B ) $.
+    ffthtermo.o $e |- ( ph -> ( F ` X ) e. ( TermO ` D ) ) $.
+    $( A fully faithful functor reflects terminal objects: if the image of `
+       X ` is terminal, so is ` X ` .  Compare ~ ffthf1o .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ffthtermo $p |- ( ph -> X e. ( TermO ` C ) ) $=
+      ( vh vb vk cfv wcel co wbr vd ctermo cv weu wral wa chom cbs oveq1 eleq2d
+      wceq eubidv eqid ccat cop cfunc cful cfth cin sylib simpld fullfunc ssbri
+      brin df-br funcrcl simprd istermoi mpdan adantr wf funcf1 simpr ffvelcdmd
+      syl rspcdva c1o cen wb wf1o ffthf1o ovex f1oeng mpan enen1 euen1b 3bitr3g
+      cvv mpbird ralrimiva istermo ) AHCUBQRNUCOUCZHGSZRNUDZOBUEAWNOBAWLBRZUFZW
+      NPUCZWLEQZHEQZDUGQZSZRZPUDZWPWQUAUCZWSWTSZRZPUDZXCUADUHQZWRXDWRUKZXFXBPXI
+      XEXAWQXDWRWSWTUIUJULAXGUAXHUEZWOAWSXHRZXJAWSDUBQRXKXJUFMAXHDPWTWSUAXHUMZW
+      TUMZACUNRZDUNRZAEFUOZCDUPSZRZXNXOUFAEFXQTZXRAEFCDUQSZTZXSAYAEFCDURSZTZAEF
+      XTYBUSTZYAYCUFKEFXTYBVDUTVAXTXQEFCDVBVCVOZEFXQVEUTCDXPVFVOZVGVHVIVGVJWPBX
+      HWLEABXHEVKWOABXHCDEFIXLYEVLVJAWOVMZVNVPWPWMVQVRTZXAVQVRTZWNXCWPWMXAVRTZY
+      HYIVSWPWMXAWLHFSZVTZYJWPBCDEFGWTWLHIJXMAYDWOKVJYGAHBRWOLVJWAWMWHRYLYJWLHG
+      WBWMXAWHYKWCWDVOWMXAVQWEVONWMWFPXAWFWGWIWJABCNGHOIJAXNXOYFVALWKWI $.
+  $}
+
+  ${
+    ffthzeroo.b $e |- B = ( Base ` C ) $.
+    ffthzeroo.h $e |- H = ( Hom ` C ) $.
+    ffthzeroo.f $e |- ( ph -> F ( ( C Full D ) i^i ( C Faith D ) ) G ) $.
+    ffthzeroo.x $e |- ( ph -> X e. B ) $.
+    ffthzeroo.o $e |- ( ph -> ( F ` X ) e. ( ZeroO ` D ) ) $.
+    $( A fully faithful functor reflects zero objects.  Compare ~ ffthinito
+       and ~ ffthtermo .  Ported from theorem
+       "CategoryTheory.Limits.IsZero.of__full__of__faithful__of__isZero" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Limits.Shapes.ZeroObjects).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ffthzeroo $p |- ( ph -> X e. ( ZeroO ` C ) ) $=
+      ( czeroo cfv wcel wa co wbr simpld cinito ctermo cbs chom eqid ccat cfunc
+      cop cful cfth cin sylib fullfunc ssbri syl df-br funcrcl simprd ffvelcdmd
+      brin funcf1 iszeroo mpbid ffthinito ffthtermo jca mpbird ) AHCNOPHCUAOPZH
+      CUBOPZQAVHVIABCDEFGHIJKLAHEOZDUAOPZVJDUBOPZAVJDNOPVKVLQMADUCOZDDUDOZVJVMU
+      EZVNUEACUFPZDUFPZAEFUHZCDUGRZPZVPVQQAEFVSSZVTAEFCDUIRZSZWAAWCEFCDUJRZSZAE
+      FWBWDUKSWCWEQKEFWBWDUTULTWBVSEFCDUMUNUOZEFVSUPULCDVRUQUOZURABVMHEABVMCDEF
+      IVOWFVALUSVBVCZTVDABCDEFGHIJKLAVKVLWHURVEVFABCGHIJAVPVQWGTLVBVG $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

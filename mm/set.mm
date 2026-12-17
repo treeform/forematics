@@ -195034,6 +195034,174 @@ $)
       UMDUNTUO $.
   $}
 
+  ${
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgmulc1.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgmulc1.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgmulc1.3 $e |- ( ph -> C e. CC ) $.
+    cvgmulc1.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgmulc1.5 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) x. C ) ) $.
+    cvgmulc1.6 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    $( Multiplying the terms of a convergent series by a constant on the
+       right gives a convergent series.  Compare ~ cvgmulc2 .  Ported from
+       theorem "Summable.mul__right" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgmulc1 $p |- ( ph -> seq M ( + , G ) e. dom ~~> ) $=
+      ( cv wcel wa cfv cmul co cc adantr mulcomd eqtrd cvgmulc2 ) ABCDEFGHIJKAC
+      NZGOZPZUEEQUEDQZBRSBUHRSLUGUHBKABTOUFJUAUBUCMUD $.
+  $}
+
+  ${
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgmulc1b.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgmulc1b.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgmulc1b.3 $e |- ( ph -> C e. CC ) $.
+    cvgmulc1b.4 $e |- ( ph -> C =/= 0 ) $.
+    cvgmulc1b.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgmulc1b.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) x. C ) ) $.
+    $( Multiplying the terms of a series on the right by a nonzero constant
+       does not change whether it converges.  Compare ~ cvgmulc2b .  Ported
+       from theorem "summable__mul__right__iff" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgmulc1b $p |- ( ph -> ( seq M ( + , G ) e. dom ~~> <-> seq M ( + , F
+        ) e. dom ~~> ) ) $=
+      ( cv wcel wa cfv cmul co cc adantr mulcomd eqtrd cvgmulc2b ) ABCDEFGHIJKL
+      ACNZGOZPZUEEQUEDQZBRSBUHRSMUGUHBLABTOUFJUAUBUCUD $.
+  $}
+
+  ${
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgdivcb.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgdivcb.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgdivcb.3 $e |- ( ph -> C e. CC ) $.
+    cvgdivcb.4 $e |- ( ph -> C =/= 0 ) $.
+    cvgdivcb.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgdivcb.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) / C ) ) $.
+    $( Dividing the terms of a series by a nonzero constant does not change
+       whether it converges.  Compare ~ cvgdivc .  Ported from theorem
+       "summable__div__const__iff" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgdivcb $p |- ( ph -> ( seq M ( + , G ) e. dom ~~> <-> seq M ( + , F )
+        e. dom ~~> ) ) $=
+      ( c1 cdiv co reccld wcel cfv adantr recne0d cv wa cmul cc0 divrec2d eqtrd
+      cc wne cvgmulc2b ) ANBOPZCDEFGHIABJKQABJKUALACUBZGRZUCZULESULDSZBOPUKUOUD
+      PMUNUOBLABUHRUMJTABUEUIUMKTUFUGUJ $.
+  $}
+
+  ${
+    $d k n $.
+    $( The geometric series 1 + 1/2 + 1/4 + ... converges.  Compare ~
+       isumgeohalf .  Ported from theorem "summable__geometric__two" in Lean's
+       Mathlib (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvggeohalf $p |- seq 0 ( + , ( n e. NN0 |-> ( ( 1 / 2 ) ^ n ) ) ) e.
+        dom ~~> $=
+      ( vk caddc cn0 c1 c2 cdiv co cv cexp cmpt cc0 cseq wcel cc halfcn a1i clt
+      wtru wbr cli cdm cabs cfv cle halfge0 halfre absidi ax-mp halflt1 eqbrtri
+      wceq wa eqid oveq2 simpr expcld fvmptd3 cvggeo mptru ) CADEFGHZAIZJHZKZLM
+      UAUBNSVABVDVAONZSPQVAUCUDZERTSVFVAERLVAUETVFVAULUFVAUGUHUIUJUKQSBIZDNZUMZ
+      AVGVCVAVGJHDVDOVDUNVBVGVAJUOSVHUPZVIVAVGVEVIPQVJUQURUSUT $.
+  $}
+
+  ${
+    $d k n $.
+    $d k A $.
+    $d k ph $.
+    isumgeohalf2.1 $e |- ( ph -> A e. CC ) $.
+    $( The series A/2 + A/4 + A/8 + ... sums to ` A ` .  Mathlib states it
+       for real numbers.  Compare ~ geo2lim and ~ isumgeohalf .  Ported from
+       theorem "tsum__geometric__two'" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isumgeohalf2 $p |- ( ph -> sum_ k e. NN0 ( ( A / 2 ) / ( 2 ^ k ) ) = A
+        ) $=
+      ( vn c2 cdiv co cn0 c1 cv cexp csu cmul cc0 wcel cc a1i expcld 2cnd nn0uz
+      cmpt 0zd wa eqid oveq2 simpr halfcn fvmptd3 caddc cseq cli cdm cvggeohalf
+      wne divcld isummulc2 nn0zd exprecd oveq2d adantr expne0d divrecd sumeq2dv
+      2ne0 eqtr4d eqtrd isumgeohalf oveq2i divcan1d eqtrid eqtr3d ) ABFGHZIJFGH
+      ZCKZLHZCMZNHZIVMFVOLHZGHZCMZBAVRIVMVPNHZCMWAAVPVMCEIVNEKZLHZUBZOIUAAUCAVO
+      IPZUDZEVOWDVPIWEQWEUEWCVOVNLUFAWFUGZWGVNVOVNQPWGUHRWHSZUIWIUJWEOUKULUMPAE
+      UNRABFDATZFOUOZAVERZUPZUQAIWBVTCWGWBVMJVSGHZNHVTWGVPWNVMNWGFVOWGTZWKWGVER
+      ZWGVOWHURZUSUTWGVMVSAVMQPWFWMVAWGFVOWOWHSWGFVOWOWPWQVBVCVFVDVGAVRVMFNHBVQ
+      FVMNCVHVIABFDWJWLVJVKVL $.
+  $}
+
+  ${
+    $d k C $.
+    $d k D $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k N $.
+    $d k Z $.
+    $d k ph $.
+    isumlt2.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumlt2.2 $e |- ( ph -> M e. ZZ ) $.
+    isumlt2.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumlt2.4 $e |- ( ( ph /\ k e. Z ) -> A e. RR ) $.
+    isumlt2.5 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = B ) $.
+    isumlt2.6 $e |- ( ( ph /\ k e. Z ) -> B e. RR ) $.
+    isumlt2.7 $e |- ( ( ph /\ k e. Z ) -> A <_ B ) $.
+    isumlt2.8 $e |- ( ( ph /\ k e. Z ) -> 0 <_ A ) $.
+    isumlt2.9 $e |- ( ph -> seq M ( + , G ) e. dom ~~> ) $.
+    isumlt2.10 $e |- ( k = N -> A = C ) $.
+    isumlt2.11 $e |- ( k = N -> B = D ) $.
+    isumlt2.12 $e |- ( ph -> N e. Z ) $.
+    isumlt2.13 $e |- ( ph -> C < D ) $.
+    $( Strict comparison of infinite sums of nonnegative real numbers: only
+       the larger series needs to converge.  Compare ~ isumlt .  Ported from
+       theorem "Summable.tsum__lt__tsum__of__nonneg" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumlt2 $p |- ( ph -> sum_ k e. Z A < sum_ k e. Z B ) $=
+      ( cuz cfv cz wcel uzid syl eleqtrrdi cv wa cr eqeltrd cc0 cle simpl simpr
+      wbr breqtrrd syl2anc breq12d mpbird cvgcmp isumlt ) ABCDEFGHIJKLMNOPQRAFH
+      GIIKLAIIUEUFZKAIUGUHIVGUHMIUIUJLUKAFULZKUHZUMZVHHUFZCUNPQUOVJVHGUFZBUNNOU
+      OTAVHVGUHZUMZAVIUPVLUQUTAVMURZVNVHVGKAVMUSLUKZVJUPBVLUQSNVAVBVNAVIVLVKUQU
+      TZVOVPVJVQBCUQUTRVJVLBVKCUQNPVCVDVBVETUAUBUCUDVF $.
+  $}
+
   $( The recurring decimal 0.999..., which is defined as the infinite sum 0.9 +
      0.09 + 0.009 + ... i.e. ` 9 / 1 0 ^ 1 + 9 / 1 0 ^ 2 + 9 / 1 0 ^ 3 `
      ` + ... ` , is exactly equal to 1, according to ZF set theory.

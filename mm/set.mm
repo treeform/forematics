@@ -289951,6 +289951,380 @@ $)
   $}
 
   ${
+    $( Reversing a word followed by one symbol puts the symbol in front of
+       the reversed word.  Compare ~ revccat and ~ revs1 .  Ported from theorem
+       "List.reverse__concat'" in Lean's Mathlib (Mathlib.Data.List.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    revccats1 $p |- ( ( W e. Word V /\ S e. V ) -> ( reverse ` ( W ++ <" S
+        "> ) ) = ( <" S "> ++ ( reverse ` W ) ) ) $=
+      ( cword wcel wa cs1 cconcat co creverse cfv wceq simpl simpr s1cl revccat
+      syl syl2anc revs1 oveq1i eqtrdi ) CBDZEZABEZFZCAGZHIJKZUFJKZCJKZHIZUFUIHI
+      UEUCUFUBEZUGUJLUCUDMUEUDUKUCUDNABOQBCUFPRUHUFUIHASTUA $.
+  $}
+
+  ${
+    $( Reversing a symbol followed by a word puts the symbol after the
+       reversed word.  Compare ~ revccats1 .  Ported from theorem
+       "List.reverse__cons'" in Lean's Mathlib (Mathlib.Data.List.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    revs1ccat $p |- ( ( W e. Word V /\ S e. V ) -> ( reverse ` ( <" S "> ++
+        W ) ) = ( ( reverse ` W ) ++ <" S "> ) ) $=
+      ( cword wcel wa cs1 cconcat co creverse cfv wceq simpr s1cl simpl revccat
+      syl syl2anc revs1 oveq2i eqtrdi ) CBDZEZABEZFZAGZCHIJKZCJKZUFJKZHIZUHUFHI
+      UEUFUBEZUCUGUJLUEUDUKUCUDMABNQUCUDOBUFCPRUIUFUHHASTUA $.
+  $}
+
+  ${
+    $( A word followed by a symbol is the reversal of the symbol followed by
+       the reversed word.  Compare ~ revs1ccat .  Ported from theorem
+       "List.concat__eq__reverse__cons" in Lean's Mathlib
+       (Mathlib.Data.List.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ccats1rev $p |- ( ( W e. Word V /\ S e. V ) -> ( W ++ <" S "> ) = (
+        reverse ` ( <" S "> ++ ( reverse ` W ) ) ) ) $=
+      ( cword wcel wa cs1 creverse cfv cconcat wceq simpl revcl simpr revs1ccat
+      co syl syl2anc revrev oveq1d eqtrd eqcomd ) CBDZEZABEZFZAGZCHIZJPHIZCUGJP
+      ZUFUIUHHIZUGJPZUJUFUHUCEZUEUIULKUFUDUMUDUELZBCMQUDUENABUHORUFUKCUGJUFUDUK
+      CKUNBCSQTUAUB $.
+  $}
+
+  ${
+    $( Reversal of words is injective.  Compare ~ revrev .  Ported from
+       theorem "List.reverse__injective" in Lean's Mathlib
+       (Mathlib.Data.List.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    revinj $p |- ( ( W e. Word V /\ U e. Word V ) -> ( ( reverse ` W ) = (
+        reverse ` U ) -> W = U ) ) $=
+      ( creverse cfv wceq cword wcel wa fveq2 simpl revrev syl eqeq12d imbitrid
+      simpr ) CDEZADEZFQDEZRDEZFCBGZHZAUAHZIZCAFQRDJUDSCTAUDUBSCFUBUCKBCLMUDUCT
+      AFUBUCPBALMNO $.
+  $}
+
+  ${
+    $d x y V $.
+    $( Reversal is a bijection from the words over ` V ` onto themselves.
+       Compare ~ revinj and ~ revrev .  Ported from theorem
+       "List.reverse__bijective" in Lean's Mathlib (Mathlib.Data.List.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    revf1o $p |- ( x e. Word V |-> ( reverse ` x ) ) : Word V -1-1-onto->
+        Word V $=
+      ( vy cv creverse cfv cmpt wtru wceq wcel revcl adantl wa fveq2 revrev syl
+      eqeq2d imbitrid eqcom imbitrdi wf1o ccnv eqid simprr simprl impbid simpld
+      cword f1ocnv2d mptru ) BUHZUKAUKADZEFZGZUAZHUOUNUBCUKCDZEFZGIHACUKUKUMUQU
+      NUNUCULUKJZUMUKJHBULKLUPUKJZUQUKJHBUPKLHURUSMMZULUQIZUPUMIZUTVAUMUPIZVBVA
+      UMUQEFZIUTVCULUQENUTVDUPUMUTUSVDUPIHURUSUDBUPOPQRUMUPSTUTVBUQULIZVAVBUQUM
+      EFZIUTVEUPUMENUTVFULUQUTURVFULIHURUSUEBULOPQRUQULSTUFUIUGUJ $.
+  $}
+
+  ${
+    $( Two words repeating a symbol the same positive number of times are
+       equal iff the symbols are equal.  Compare ~ repswfsts .  Ported from
+       theorem "List.replicate__right__inj" in Lean's Mathlib
+       (Mathlib.Data.List.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    repsw11 $p |- ( ( S e. V /\ T e. V /\ N e. NN ) -> ( ( S repeatS N ) =
+        ( T repeatS N ) <-> S = T ) ) $=
+      ( wcel cn w3a creps co wceq cc0 fveq1 simp1 simp3 repswfsts syl2anc simp2
+      cfv eqeq12d imbitrid wi oveq1 a1i impbid ) ADEZBDEZCFEZGZACHIZBCHIZJZABJZ
+      UKKUIRZKUJRZJUHULKUIUJLUHUMAUNBUHUEUGUMAJUEUFUGMUEUFUGNZACDOPUHUFUGUNBJUE
+      UFUGQUOBCDOPSTULUKUAUHABCHUBUCUD $.
+  $}
+
+  ${
+    $( Two words repeating the same symbol are equal iff they have the same
+       length.  Compare ~ repswlen .  Ported from theorem
+       "List.replicate__left__inj" in Lean's Mathlib (Mathlib.Data.List.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    repsw11len $p |- ( ( S e. V /\ M e. NN0 /\ N e. NN0 ) -> ( ( S repeatS
+        M ) = ( S repeatS N ) <-> M = N ) ) $=
+      ( wcel cn0 w3a creps co wceq chash cfv fveq2 simp1 simp2 repswlen syl2anc
+      simp3 eqeq12d imbitrid wi oveq2 a1i impbid ) ADEZBFEZCFEZGZABHIZACHIZJZBC
+      JZUKUIKLZUJKLZJUHULUIUJKMUHUMBUNCUHUEUFUMBJUEUFUGNZUEUFUGOABDPQUHUEUGUNCJ
+      UOUEUFUGRACDPQSTULUKUAUHBCAHUBUCUD $.
+  $}
+
+  ${
+    $d i S $.
+    $d i V $.
+    $d i W $.
+    $( A word is the repetition of ` S ` as often as its length iff all its
+       symbols are ` S ` .  Compare ~ repsdf2 and ~ repswsymballbi .  Ported
+       from theorem "List.eq__replicate__length" in Lean's Mathlib
+       (Mathlib.Data.List.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    wrdeqrepsw $p |- ( ( W e. Word V /\ S e. V ) -> ( W = ( S repeatS ( # `
+        W ) ) <-> A. i e. ( 0 ..^ ( # ` W ) ) ( W ` i ) = S ) ) $=
+      ( cword wcel wa chash cfv creps co wceq cv cc0 cfzo wral w3a cn0 wb simpr
+      simpl lencl syl repsdf2 syl2anc eqidd jca biantrurd df-3an bitr4di bitr4d
+      ) DCEFZACFZGZDADHIZJKLZULUOUOLZBMDIALBNUOOKPZQZURUNUMUORFZUPUSSULUMTUNULU
+      TULUMUAZCDUBUCABUOCDUDUEUNURULUQGZURGUSUNVBURUNULUQVAUNUOUFUGUHULUQURUIUJ
+      UK $.
+  $}
+
+  ${
+    $( The word without its first symbol, of a nonempty word followed by a
+       symbol, is the word without its first symbol followed by the symbol.
+       Compare ~ pfxccatin12 .  Ported from theorem
+       "List.tail__append__singleton__of__ne__nil" in Lean's Mathlib
+       (Mathlib.Data.List.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    swrd1ccats1 $p |- ( ( W e. Word V /\ S e. V /\ W =/= (/) ) -> ( ( W ++
+        <" S "> ) substr <. 1 , ( # ` ( W ++ <" S "> ) ) >. ) = ( ( W substr <.
+        1 , ( # ` W ) >. ) ++ <" S "> ) ) $=
+      ( wcel cconcat co c1 chash cfv cop csubstr caddc wceq syl oveq2d cpfx cfz
+      cuz syl2anc oveq2i cword c0 wne w3a cs1 simp1 ccatws1len opeq2d cc0 simp3
+      cmin cn lennncl elnnuz sylib eluzfz1 fz1ssfz0 sseli cz nnzd uzid peano2uz
+      eluzfz2 s1len eleqtrrdi wa wi simp2 s1cl pfxccatin12 mp2and nncnd pncan2d
+      eqid 1cnd pfxid eqtr3di eqtr4d eqtrd ) CBUAZDZABDZCUBUCZUDZCAUEZEFZGWFHIZ
+      JZKFWFGCHIZGLFZJZKFZCGWIJKFZWEEFZWDWHWKWFKWDWGWJGWDWAWGWJMWAWBWCUFZBCAUGN
+      UHOWDWLWMWEWJWIUKFZPFZEFZWNWDGUIWIQFZDZWJWIWIWEHIZLFZQFZDZWLWRMZWDGGWIQFZ
+      DZWTWDWIGRIDZXGWDWIULDZXHWDWAWCXIWOWAWBWCUJBCUMSZWIUNUOGWIUPNXFWSGWIUQURN
+      WDWJWIWJQFZXCWDWJWIRIZDZWJXKDWDWIXLDZXMWDWIUSDXNWDWIXJUTWIVANWIWIVBNWIWJV
+      CNXBWJWIQXAGWILAVDZTTVEWDWAWEVTDZWTXDVFXEVGWOWDWBXPWAWBWCVHABVINZCWEWIGWJ
+      BWIVNVJSVKWDWQWEWMEWDWQWEGPFZWEWDWPGWEPWDWIGWDWIXJVLWDVOVMOWDWEXAPFZWEXRW
+      DXPXSWEMXQBWEVPNXAGWEPXOTVQVROVSVS $.
+  $}
+
+  ${
+    $( The prefix of length ` ( I + 1 ) ` without its first ` I ` symbols is
+       the singleton word of the symbol at ` I ` .  Compare ~ swrds1 .  Ported
+       from theorem "List.drop__take__succ__eq__cons__getElem" in Lean's
+       Mathlib (Mathlib.Data.List.Flatten).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pfxp1swrd $p |- ( ( W e. Word V /\ I e. ( 0 ..^ ( # ` W ) ) ) -> ( ( W
+        prefix ( I + 1 ) ) substr <. I , ( I + 1 ) >. ) = <" ( W ` I ) "> ) $=
+      ( cword wcel cc0 chash cfv cfzo co wa caddc cpfx cop csubstr cs1 cfz wceq
+      c1 syl cn0 simpr elfzonn0 fzonn0p1 elfzofz cz nn0zd uzid peano2uz eluzfz2
+      cuz wi simpl fzofzp1 swrdpfx syl2anc mp2and swrds1 eqtrd ) CBDEZAFCGHZIJE
+      ZKZCASLJZMJAVDNZOJZCVEOJZACHPVCAFVDQJEZVDAVDQJEZVFVGRZVCAFVDIJEZVHVCAUAEZ
+      VKVCVBVLUTVBUBZAVAUCTZAUDTAFVDUETVCVDAUKHZEZVIVCAVOEZVPVCAUFEVQVCAVNUGAUH
+      TAAUITAVDUJTVCUTVDFVAQJEZVHVIKVJULUTVBUMVCVBVRVMFVAAUNTAVDVDBCUOUPUQBACUR
+      US $.
+  $}
+
+  ${
+    gsumwn0len.z $e |- .0. = ( 0g ` G ) $.
+    $( A word whose sum is not zero has positive length.  Compare ~ gsum0 .
+       Ported from theorem "List.length__pos__of__prod__ne__one" in Lean's
+       Mathlib (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumwn0len $p |- ( ( W e. Word B /\ ( G gsum W ) =/= .0. ) -> ( # ` W )
+        e. NN ) $=
+      ( cword wcel cgsu co wne wa c0 chash cfv cn simpl simpr wceq oveq2 gsum0
+      eqtrdi necon3i syl lennncl syl2anc ) CAFGZBCHIZDJZKZUFCLJZCMNOGUFUHPUIUHU
+      JUFUHQCLUGDCLRUGBLHIDCLBHSBDETUAUBUCACUDUE $.
+  $}
+
+  ${
+    gsumfstswrd.b $e |- B = ( Base ` G ) $.
+    gsumfstswrd.p $e |- .+ = ( +g ` G ) $.
+    $( The sum of a nonempty word is its first symbol plus the sum of the
+       rest.  Compare ~ wrdeqs1cat and ~ gsumccat .  Ported from theorem
+       "List.headI__mul__tail__prod__of__ne__nil" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumfstswrd $p |- ( ( G e. Mnd /\ W e. Word B /\ W =/= (/) ) -> ( ( W `
+        0 ) .+ ( G gsum ( W substr <. 1 , ( # ` W ) >. ) ) ) = ( G gsum W ) )
+        $=
+      ( cmnd wcel cword c0 wne w3a cgsu co cc0 cfv c1 wceq syl2anc syl cop cfzo
+      chash csubstr cs1 cconcat simp2 simp3 wrdeqs1cat oveq2d cn lennncl lbfzo0
+      simp1 sylibr wrdsymbcl s1cl swrdcl gsumccat syl3anc gsumws1 oveq1d 3eqtrd
+      eqcomd ) CGHZDAIZHZDJKZLZCDMNZODPZCDQDUCPZUAUDNZMNZBNZVIVJCVKUEZVMUFNZMNZ
+      CVPMNZVNBNZVOVIDVQCMVIVGVHDVQRVEVGVHUGZVEVGVHUHZADUISUJVIVEVPVFHZVMVFHZVR
+      VTRVEVGVHUNVIVKAHZWCVIVGOOVLUBNHZWEWAVIVLUKHZWFVIVGVHWGWAWBADULSVLUMUOOAD
+      UPSZVKAUQTVIVGWDWAADQVLURTABCVPVMEFUSUTVIVSVKVNBVIWEVSVKRWHAVKCEVATVBVCVD
+      $.
+  $}
+
+  ${
+    gsumsplins.b $e |- B = ( Base ` G ) $.
+    gsumsplins.p $e |- .+ = ( +g ` G ) $.
+    $( In a commutative monoid, inserting a symbol into a word adds it to
+       the sum.  Compare ~ gsumspl and ~ gsumccatsn .  Ported from theorem
+       "List.CommMonoid.prod__insertIdx" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumsplins $p |- ( ( G e. CMnd /\ W e. Word B /\ ( I e. ( 0 ... ( # ` W
+        ) ) /\ X e. B ) ) -> ( G gsum ( W splice <. I , I , <" X "> >. ) ) = (
+        X .+ ( G gsum W ) ) ) $=
+      ( wcel co w3a cgsu cconcat wceq syl syl2anc syl3anc oveq1d 3eqtrd gsumwcl
+      ccmn cword cc0 chash cfv cfz wa cs1 cotp csplice cop csubstr simp2 simp3l
+      cpfx simp3r s1cl 3jca splval oveq2d simp1 cmnmnd pfxcl ccatws1cl gsumccat
+      cmnd swrdcl gsumccatsn cmn32 syl13anc gsumpfxswrd cmncom eqtrd ) CUAIZEAU
+      BZIZDUCEUDUEZUFJZIZFAIZUGZKZCEDDFUHZUIUJJZLJZCELJZFBJZFWFBJZWBWECEDUOJZLJ
+      ZFBJZCEDVQUKULJZLJZBJZWJWMBJZFBJZWGWBWECWIWCMJZWLMJZLJZCWQLJZWMBJZWNWBWDW
+      RCLWBVPVSVSWCVOIZKWDWRNVNVPWAUMZWBVSVSXBVNVPVSVTUNZXDWBVTXBVNVPVSVTUPZFAU
+      QOURWCEDDVOVRVRVOUSPUTWBCVFIZWQVOIZWLVOIZWSXANWBVNXFVNVPWAVAZCVBOZWBWIVOI
+      ZVTXGWBVPXKXCAEDVCOZXEAWIFVDPWBVPXHXCAEDVQVGOZABCWQWLGHVEQWBWTWKWMBWBXFXK
+      VTWTWKNXJXLXEABCWIFGHVHQRSWBVNWJAIZVTWMAIZWNWPNXIWBXFXKXNXJXLACWIGTPXEWBX
+      FXHXOXJXMACWLGTPABCWJFWMGHVIVJWBWOWFFBWBXFVPVSWOWFNXJXCXDABCDEGHVKQRSWBVN
+      WFAIZVTWGWHNXIWBXFVPXPXJXCACEGTPXEABCWFFGHVLQVM $.
+  $}
+
+  ${
+    gsumsplers.b $e |- B = ( Base ` G ) $.
+    gsumsplers.p $e |- .+ = ( +g ` G ) $.
+    $( In a commutative monoid, a symbol of a word plus the sum of the word
+       with that symbol deleted is the sum of the word.  Compare ~ gsumsplins .
+       Ported from theorem "List.CommMonoid.mul__prod__eraseIdx" in Lean's
+       Mathlib (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumsplers $p |- ( ( G e. CMnd /\ W e. Word B /\ I e. ( 0 ..^ ( # ` W )
+        ) ) -> ( ( W ` I ) .+ ( G gsum ( W splice <. I , ( I + 1 ) , (/) >. ) )
+        ) = ( G gsum W ) ) $=
+      ( wcel cc0 cfv co w3a c0 cgsu cconcat wceq syl syl2anc eqtrd syl3anc ccmn
+      cword chash cfzo c1 caddc cotp csplice cpfx cop csubstr cfz simp2 elfzofz
+      simp3 fzofzp1 wrd0 a1i 3jca splval pfxcl ccatrid oveq1d oveq2d cmnd simp1
+      cmnmnd swrdcl gsumccat gsumwcl wrdsymbcl cmn32 syl13anc mndcl gsumpfxswrd
+      cmncom gsumpfxp1 eqtr3d ) CUAHZEAUBZHZDIEUCJZUDKHZLZDEJZCEDDUEUFKZMUGUHKZ
+      NKZBKWECEDUIKZNKZCEWFWBUJUKKZNKZBKZBKZCENKZWDWHWMWEBWDWHCWIWKOKZNKZWMWDWG
+      WPCNWDWGWIMOKZWKOKZWPWDWADIWBULKZHZWFWTHZMVTHZLWGWSPVSWAWCUMZWDXAXBXCWDWC
+      XAVSWAWCUOZDIWBUNQWDWCXBXEIWBDUPQZXCWDAUQURUSMEWFDVTWTWTVTUTRWDWRWIWKOWDW
+      IVTHZWRWIPWDWAXGXDAEDVAQZAWIVBQVCSVDWDCVEHZXGWKVTHZWQWMPWDVSXIVSWAWCVFZCV
+      GQZXHWDWAXJXDAEWFWBVHQZABCWIWKFGVITSVDWDWJWEBKZWLBKZWNWOWDXOWMWEBKZWNWDVS
+      WJAHZWEAHZWLAHZXOXPPXKWDXIXGXQXLXHACWIFVJRZWDWAWCXRXDXEDAEVKRZWDXIXJXSXLX
+      MACWKFVJRZABCWJWEWLFGVLVMWDVSWMAHZXRXPWNPXKWDXIXQXSYCXLXTYBABCWJWLFGVNTYA
+      ABCWMWEFGVPTSWDCEWFUIKNKZWLBKZXOWOWDYDXNWLBWDXIWAWCYDXNPXLXDXEABCDEFGVQTV
+      CWDXIWAXBYEWOPXLXDXFABCWFEFGVOTVRVRS $.
+  $}
+
+  ${
+    gsumsplset.b $e |- B = ( Base ` G ) $.
+    gsumsplset.p $e |- .+ = ( +g ` G ) $.
+    $( The sum of a word with the symbol at ` I ` replaced by ` X ` is the
+       sum of the prefix of length ` I ` , plus ` X ` , plus the sum of the
+       rest after ` I ` .  Compare ~ gsumspl .  Ported from theorem
+       "List.prod__set" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumsplset $p |- ( ( G e. Mnd /\ W e. Word B /\ ( I e. ( 0 ..^ ( # ` W
+        ) ) /\ X e. B ) ) -> ( G gsum ( W splice <. I , ( I + 1 ) , <" X "> >.
+        ) ) = ( ( ( G gsum ( W prefix I ) ) .+ X ) .+ ( G gsum ( W substr <. (
+        I + 1 ) , ( # ` W ) >. ) ) ) ) $=
+      ( cmnd wcel cword cc0 co w3a cgsu cconcat wceq syl syl2anc syl3anc cfv wa
+      chash cfzo c1 caddc cs1 cotp csplice cop csubstr cfz simp2 simp3l elfzofz
+      cpfx simp3r s1cl 3jca splval oveq2d simp1 pfxcl ccatws1cl swrdcl gsumccat
+      fzofzp1 gsumccatsn oveq1d 3eqtrd ) CIJZEAKZJZDLEUCUAZUDMJZFAJZUBZNZCEDDUE
+      UFMZFUGZUHUIMZOMCEDUPMZVTPMZEVSVNUJUKMZPMZOMZCWCOMZCWDOMZBMZCWBOMFBMZWHBM
+      VRWAWECOVRVMDLVNULMZJZVSWKJZVTVLJZNWAWEQVKVMVQUMZVRWLWMWNVRVOWLVKVMVOVPUN
+      ZDLVNUORVRVOWMWPLVNDVGRVRVPWNVKVMVOVPUQZFAURRUSVTEVSDVLWKWKVLUTSVAVRVKWCV
+      LJZWDVLJZWFWIQVKVMVQVBZVRWBVLJZVPWRVRVMXAWOAEDVCRZWQAWBFVDSVRVMWSWOAEVSVN
+      VERABCWCWDGHVFTVRWGWJWHBVRVKXAVPWGWJQWTXBWQABCWBFGHVHTVIVJ $.
+  $}
+
+  ${
+    $d i B $.
+    $d i G $.
+    $d i W $.
+    $d i Y $.
+    $d i .+ $.
+    gsumwcomr.b $e |- B = ( Base ` G ) $.
+    gsumwcomr.p $e |- .+ = ( +g ` G ) $.
+    $( An element that commutes with every symbol of a word commutes with
+       the sum of the word.  Compare ~ cntzsubm and ~ gsumwsubmcl .  Ported
+       from theorem "Commute.list__prod__right" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumwcomr $p |- ( ( G e. Mnd /\ W e. Word B /\ Y e. B ) -> ( A. i e. (
+        0 ..^ ( # ` W ) ) ( Y .+ ( W ` i ) ) = ( ( W ` i ) .+ Y ) -> ( Y .+ ( G
+        gsum W ) ) = ( ( G gsum W ) .+ Y ) ) ) $=
+      ( wcel cword cfv co wceq wral wa simpl3 syl2anc simpl2 syl wb cmnd w3a cv
+      cc0 chash cfzo cgsu csn ccntz csubmnd simpl1 snssd eqid cntzsubm wf wrdfn
+      wss wfn elcntzsn simpr wrdsymbcl biantrurd bitr4d bitrdi biimprd ralimdva
+      eqcom imp ffnfv a1i mpbir2and iswrdi gsumwsubmcl mpbid simprd eqcomd ex )
+      DUAIZEAJIZFAIZUBZFCUCZEKZBLZWCFBLZMZCUDEUEKZUFLZNZFDEUGLZBLZWJFBLZMWAWIOZ
+      WLWKWMWJAIZWLWKMZWMWJFUHZDUIKZKZIZWNWOOZWMWRDUJKIZEWRJIZWSWMVRWPAUQXAVRVS
+      VTWIUKWMFAVRVSVTWIPZULAWPDWQGWQUMZUNQWMWHWREUOZXBWMXEEWHURZWCWRIZCWHNZWMV
+      SXFVRVSVTWIRAEUPSWAWIXHWAWFXGCWHWAWBWHIZOZXGWFXJXGWEWDMZWFXJXGWCAIZXKOZXK
+      XJVTXGXMTVRVSVTXIPABDWCFWQGHXDUSSXJXLXKXJVSXIXLVRVSVTXIRWAXIUTWBAEVAQVBVC
+      WEWDVGVDVEVFVHXEXFXHOTWMCWHWREVIVJVKWRWGEVLSWRDEVMQWMVTWSWTTXCABDWJFWQGHX
+      DUSSVNVOVPVQ $.
+  $}
+
+  ${
+    $d i B $.
+    $d i G $.
+    $d i W $.
+    $d i Y $.
+    $d i .+ $.
+    gsumwcoml.b $e |- B = ( Base ` G ) $.
+    gsumwcoml.p $e |- .+ = ( +g ` G ) $.
+    $( If every symbol of a word commutes with an element, so does the sum
+       of the word.  Compare ~ gsumwcomr .  Ported from theorem
+       "Commute.list__prod__left" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumwcoml $p |- ( ( G e. Mnd /\ W e. Word B /\ Y e. B ) -> ( A. i e. (
+        0 ..^ ( # ` W ) ) ( ( W ` i ) .+ Y ) = ( Y .+ ( W ` i ) ) -> ( ( G gsum
+        W ) .+ Y ) = ( Y .+ ( G gsum W ) ) ) ) $=
+      ( cmnd wcel cword w3a cv cfv co wceq cc0 chash wral eqcom cfzo gsumwcomr
+      cgsu ralbii 3imtr4g ) DIJEAKJFAJLFCMENZBOZUFFBOZPZCQERNUAOZSFDEUCOZBOZUKF
+      BOZPUHUGPZCUJSUMULPABCDEFGHUBUNUICUJUHUGTUDUMULTUE $.
+  $}
+
+  ${
     $d k l A $.  $d l B $.  $d l G $.  $d l X $.
     gsumconstf.k $e |- F/_ k X $.
     gsumconstf.b $e |- B = ( Base ` G ) $.

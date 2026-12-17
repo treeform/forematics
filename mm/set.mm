@@ -181430,6 +181430,290 @@ $)
       FGHIJKUDLMNOPQRSTUAUBUCVDVEVFVGVGVHVIVGVOVPVREINVMVNVJVKVLVI $.
   $}
 
+  ${
+    $d n r R $.
+    $( Value of the reflexive-transitive closure built as the union of all
+       powers of a relation.  Compare ~ dfrtrclrec2 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rtrclrecfv $p |- ( R e. V -> ( t*rec ` R ) = U_ n e. NN0 ( R ^r n ) )
+        $=
+      ( vr wcel cvv cn0 cv crelexp co ciun crtrcl cfv wceq elex nn0ex iunex a1i
+      ovex oveq1 iuneq2d df-rtrclrec fvmptg syl2anc ) ACEZAFEBGABHZIJZKZFEZALMU
+      HNACOUIUEBGUGPAUFISQRDABGDHZUFIJZKUHFFLUJANBGUKUGUJAUFITUABDUBUCUD $.
+  $}
+
+  ${
+    $d x z R $.
+    $d z V $.
+    $( The reflexive-transitive closure of a relation, as the intersection
+       of all transitive relations containing it and the identity on its field.
+       Compare ~ trclfv .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclfv $p |- ( ( R e. V /\ Rel R ) -> ( t* ` R ) = |^| { z | ( ( _I |`
+        ( dom R u. ran R ) ) C_ z /\ R C_ z /\ ( z o. z ) C_ z ) } ) $=
+      ( vx wcel cvv cid cdm crn cun cres wss ccom w3a cab cint crtcl cfv wceq
+      cv wrel wa elex adantr c0 wne crtrcl cuni relfld syl reseq2d rtrclreclem2
+      simpr simpl eqsstrrd rtrclreclem1 rtrclreclem3 fvex sseq2 coeq12d sseq12d
+      wb 3anbi123d elabg ax-mp a1i mpbir3and ne0i intex sylib dmeq rneq uneq12d
+      id sseq1d sseq1 biidd abbidv inteqd df-rtrcl fvmptg syl2anc ) BCEZBUAZUBZ
+      BFEZGBHZBIZJZKZATZLZBWKLZWKWKMZWKLZNZAOZPZFEZBQRWRSWCWFWDBCUCUDWEWQUEUFZW
+      SWEBUGRZWQEZWTWEXBWJXALZBXALZXAXAMZXALZWEWJGBUHUHZKXAWEXGWIGWEWDXGWISWCWD
+      UMZBUIUJUKWEBCXHWCWDUNZULUOWEBCXIUPWEBXHUQXBXCXDXFNZVBZWEXAFEXKBUGURWPXJA
+      XAFWKXASZWLXCWMXDWOXFWKXAWJUSWKXABUSXLWNXEWKXAXLWKXAWKXAXLVNZXMUTXMVAVCVD
+      VEVFVGWQXAVHUJWQVIVJDBGDTZHZXNIZJZKZWKLZXNWKLZWONZAOZPWRFFQXNBSZYBWQYCYAW
+      PAYCXSWLXTWMWOWOYCXRWJWKYCXQWIGYCXOWGXPWHXNBVKXNBVLVMUKVOXNBWKVPYCWOVQVCV
+      RVSDAVTWAWB $.
+  $}
+
+  ${
+    $( Prepending a step of a relation to a path in its transitive closure
+       gives a path in the transitive closure.  Ported from theorem
+       "Relation.TransGen.head" in Lean's Mathlib (Mathlib.Logic.Relation).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    trclfvcoss1 $p |- ( R e. V -> ( ( t+ ` R ) o. R ) C_ ( t+ ` R ) ) $=
+      ( wcel ctcl cfv ccom wss trclfvlb coss2 syl trclfvcotr sstrd ) ABCZADEZAF
+      ZNNFZNMANGOPGABHANNIJABKL $.
+  $}
+
+  ${
+    $( Prepending a step of a relation to a path in its reflexive-transitive
+       closure gives a path in the reflexive-transitive closure.  Ported from
+       theorem "Relation.ReflTransGen.head" in Lean's Mathlib
+       (Mathlib.Logic.Relation).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclfvcoss1 $p |- ( ( R e. V /\ Rel R ) -> ( ( t* ` R ) o. R ) C_ ( t*
+        ` R ) ) $=
+      ( wcel wrel wa crtcl cfv ccom crtrcl simpl rtrclreclem1 dfrtrcl2 sseqtrrd
+      wss simpr coss2 syl rtrclreclem3 coeq12d sseq12d mpbird sstrd ) ABCZADZEZ
+      AFGZAHZUFUFHZUFUEAUFNUGUHNUEAAIGZUFUEABUCUDJKUEAUCUDOZLZMAUFUFPQUEUHUFNUI
+      UIHZUINUEAUJRUEUHULUFUIUEUFUIUFUIUKUKSUKTUAUB $.
+  $}
+
+  ${
+    $( Appending a step of a relation to a path in its reflexive-transitive
+       closure gives a path in the reflexive-transitive closure.  Ported from
+       theorem "Relation.ReflTransGen.tail" in Lean's Mathlib
+       (Mathlib.Logic.Relation).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclfvcoss2 $p |- ( ( R e. V /\ Rel R ) -> ( R o. ( t* ` R ) ) C_ ( t*
+        ` R ) ) $=
+      ( wcel wrel wa crtcl cfv ccom crtrcl simpl rtrclreclem1 dfrtrcl2 sseqtrrd
+      wss simpr coss1 syl rtrclreclem3 coeq12d sseq12d mpbird sstrd ) ABCZADZEZ
+      AAFGZHZUFUFHZUFUEAUFNUGUHNUEAAIGZUFUEABUCUDJKUEAUCUDOZLZMAUFUFPQUEUHUFNUI
+      UIHZUINUEAUJRUEUHULUFUIUEUFUIUFUIUKUKSUKTUAUB $.
+  $}
+
+  ${
+    $d x R $.
+    $d x V $.
+    $( The transitive closure of a relation is included in its
+       reflexive-transitive closure.  Ported from theorem
+       "Relation.transGen__le__reflTransGen" in Lean's Mathlib
+       (Mathlib.Logic.Relation).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    trclssrtrcl $p |- ( ( R e. V /\ Rel R ) -> ( t+ ` R ) C_ ( t* ` R ) )
+        $=
+      ( vx wcel wrel wa ctcl cfv wss ccom cab cint crtcl wceq simpl syl coeq12d
+      cv sseq12d cvv trclfv crtrcl rtrclreclem1 dfrtrcl2 rtrclreclem3 mpbird wb
+      simpr sseqtrrd fvex sseq2 id anbi12d elabg ax-mp mpbir2and intss1 eqsstrd
+      a1i ) ABDZAEZFZAGHZACRZIZVDVDJZVDIZFZCKZLZAMHZVBUTVCVJNUTVAOZCABUAPVBVKVI
+      DZVJVKIVBVMAVKIZVKVKJZVKIZVBAAUBHZVKVBABVLUCVBAUTVAUHZUDZUIVBVPVQVQJZVQIV
+      BAVRUEVBVOVTVKVQVBVKVQVKVQVSVSQVSSUFVMVNVPFZUGZVBVKTDWBAMUJVHWACVKTVDVKNZ
+      VEVNVGVPVDVKAUKWCVFVOVDVKWCVDVKVDVKWCULZWDQWDSUMUNUOUSUPVKVIUQPUR $.
+  $}
+
+  ${
+    $d z R $.
+    $d z S $.
+    $d z W $.
+    $( The reflexive-transitive closure is monotone.  Compare ~ trclfvss .
+       Ported from theorem "Relation.ReflTransGen.mono" in Lean's Mathlib
+       (Mathlib.Logic.Relation).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclfvss $p |- ( ( S e. W /\ Rel S /\ R C_ S ) -> ( t* ` R ) C_ ( t* `
+        S ) ) $=
+      ( vz wcel wrel wss w3a crtcl cfv cid cdm crn cun ccom cvv syl2anc syl a1i
+      wceq cres cab cint simp3 simp1 ssexg simp2 relss sylc rtrclfv dmss unss12
+      cv rnss ssres2 wi ax-gen ssintab mpbir sseqtrrd sstrd crtrcl rtrclreclem3
+      wal dfrtrcl2 coeq12d sseq12d mpbird wb sseq2 id 3anbi123d elabg mpbir3and
+      fvex ax-mp intss1 eqsstrd ) BCEZBFZABGZHZAIJZKALZAMZNZUAZDUMZGZAWHGZWHWHO
+      ZWHGZHZDUBZUCZBIJZWBAPEZAFZWCWOTWBWAVSWQVSVTWAUDZVSVTWAUEZABCUFQWBWAVTWRW
+      SVSVTWAUGZABUHUIDAPUJQWBWPWNEZWOWPGWBXBWGWPGZAWPGZWPWPOZWPGZWBWGKBLZBMZNZ
+      UAZWPWBWFXIGZWGXJGWBWDXGGZWEXHGZXKWBWAXLWSABUKRWBWAXMWSABUNRWDXGWEXHULQWF
+      XIKUORWBXJXJWHGZBWHGZWLHZDUBUCZWPXJXQGZWBXRXPXNUPZDVDXSDXNXOWLUEUQXPDXJUR
+      USSWBVSVTWPXQTWTXADBCUJQZUTVAWBABWPWSWBBXQWPBXQGZWBYAXPXOUPZDVDYBDXNXOWLU
+      GUQXPDBURUSSXTUTVAWBXFBVBJZYCOZYCGWBBXAVCWBXEYDWPYCWBWPYCWPYCWBBXAVEZYEVF
+      YEVGVHXBXCXDXFHZVIZWBWPPEYGBIVOWMYFDWPPWHWPTZWIXCWJXDWLXFWHWPWGVJWHWPAVJY
+      HWKXEWHWPYHWHWPWHWPYHVKZYIVFYIVGVLVMVPSVNWPWNVQRVR $.
+  $}
+
+  ${
+    $d z R $.
+    $d z V $.
+    $( The reflexive-transitive closure of a relation which is transitive
+       and reflexive on its field is the relation itself.  Compare ~ cotrtrclfv
+       .  Ported from theorem "Relation.reflTransGen__eq__self" in Lean's
+       Mathlib (Mathlib.Logic.Relation).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cotrrtrclfv $p |- ( ( ( R e. V /\ Rel R ) /\ ( ( _I |` ( dom R u. ran R
+        ) ) C_ R /\ ( R o. R ) C_ R ) ) -> ( t* ` R ) = R ) $=
+      ( vz wcel wrel wa cid cdm crn cun cres wss ccom crtcl cfv cv w3a wceq syl
+      sseq2 cab rtrclfv adantr simprl ssidd simprr wb simpll id coeq12d sseq12d
+      cint 3anbi123d elabg mpbir3and intss1 crtrcl rtrclreclem1 simplr dfrtrcl2
+      eqsstrd sseqtrrd eqssd ) ABDZAEZFZGAHAIJKZALZAAMZALZFZFZANOZAVLVMVGCPZLZA
+      VNLZVNVNMZVNLZQZCUAZULZAVFVMWARVKCABUBUCVLAVTDZWAALVLWBVHAALZVJVFVHVJUDVL
+      AUEVFVHVJUFVLVDWBVHWCVJQZUGVDVEVKUHZVSWDCABVNARZVOVHVPWCVRVJVNAVGTVNAATWF
+      VQVIVNAWFVNAVNAWFUIZWGUJWGUKUMUNSUOAVTUPSVAVLAAUQOVMVLABWEURVLAVDVEVKUSUT
+      VBVC $.
+  $}
+
+  ${
+    $d n x y R $.
+    $d n x y V $.
+    $( The converse of the reflexive-transitive closure is the
+       reflexive-transitive closure of the converse.  Ported from theorem
+       "Relation.reflTransGen__swap" in Lean's Mathlib
+       (Mathlib.Logic.Relation).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnvrtrclfv $p |- ( ( R e. V /\ Rel R ) -> `' ( t* ` R ) = ( t* ` `' R )
+        ) $=
+      ( vn vx vy wcel wrel wa crtcl cfv ccnv cn0 cv crelexp ciun wceq syl eqtrd
+      relcnv a1i co crtrcl simpr dfrtrcl2 rtrclrecfv cnveqd reliun mprgbir wrex
+      simpl cop vex opelcnv eliun bitri rexbii bitr4i eqrelriiv simpll iuneq2dv
+      relexpcnv syl2anc cvv cnvexg eqtr4d ) ABFZAGZHZAIJZKZCLAKZCMZNUAZOZVKIJZV
+      HVJCLAVLNUAZKZOZVNVHVJCLVPOZKZVRVHVIVSVHVIAUBJZVSVHAVFVGUCUDVHVFWAVSPVFVG
+      UJZACBUEQRUFVTVRPVHDEVTVRVSSVRGVQGZCLCLVQUGWCVLLFZVPSTUHDMZEMZUKZVTFZWFWE
+      UKZVPFZCLUIZWGVRFZWHWIVSFWKWEWFVSDULZEULZUMCWILVPUNUOWLWGVQFZCLUIWKCWGLVQ
+      UNWOWJCLWEWFVPWMWNUMUPUOUQURTRVHCLVQVMVHWDHWDVFVQVMPVHWDUCVFVGWDUSAVLBVAV
+      BUTRVHVOVKUBJZVNVHVKVKGVHASTUDVHVKVCFZWPVNPVHVFWQWBABVDQVKCVCUEQRVE $.
+  $}
+
+  ${
+    $( If a relation is included in the transitive closure of another, so is
+       its transitive closure.  Compare ~ trclfvss .  Ported from theorem
+       "Relation.TransGen.closed" in Lean's Mathlib (Mathlib.Logic.Relation).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    trclfvss2 $p |- ( ( R e. V /\ S e. W /\ R C_ ( t+ ` S ) ) -> ( t+ ` R )
+        C_ ( t+ ` S ) ) $=
+      ( wcel ctcl cfv wss w3a cvv simp1 fvex a1i simp3 trclfvss syl3anc trclidm
+      wceq simp2 syl sseqtrd ) ACEZBDEZABFGZHZIZAFGZUDFGZUDUFUBUDJEZUEUGUHHUBUC
+      UEKUIUFBFLMUBUCUENAUDCJOPUFUCUHUDRUBUCUESBDQTUA $.
+  $}
+
+  ${
+    $( An asymmetric relation is irreflexive.  Ported from theorem
+       "Std.Asymm.irrefl" in Lean's Mathlib (Mathlib.Order.Defs.Unbundled).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asymirr $p |- ( ( R i^i `' R ) = (/) -> ( R i^i _I ) = (/) ) $=
+      ( ccnv cin c0 wceq cid wss inss1 cdm cres inss2 iss cnveqi cnvresid eqtri
+      mpbi eqtr4i cnvin eqsstri eqsstrri ssini sseq2 mpbii ss0 syl ) AABZCZDEZA
+      FCZDGZUIDEUHUIUGGUJUIAUFAFHUIUIBZUFUKFUIIZJZUIUKUMBUMUIUMUIFGUIUMEAFKUILP
+      ZMULNOUNQUKUFFBZCUFAFRUFUOHSTUAUGDUIUBUCUIUDUE $.
+  $}
+
+  ${
+    $( An asymmetric relation is antisymmetric.  Compare ~ intasym .  Ported
+       from theorem "Std.Asymm.antisymm" in Lean's Mathlib
+       (Mathlib.Order.Defs.Unbundled).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    asymantisym $p |- ( ( R i^i `' R ) = (/) -> ( R i^i `' R ) C_ _I ) $=
+      ( ccnv cin c0 wceq cid wss 0ss sseq1 mpbiri ) AABCZDEKFGDFGFHKDFIJ $.
+  $}
+
+  ${
+    $( A transitive irreflexive relation is asymmetric.  Compare ~ po2nr .
+       Ported from theorem "asymm__of__isTrans__of__irrefl" in Lean's Mathlib
+       (Mathlib.Order.Defs.Unbundled).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    trirrasym $p |- ( ( ( R o. R ) C_ R /\ ( R i^i _I ) = (/) ) -> ( R i^i
+        `' R ) = (/) ) $=
+      ( ccom wss cid cin c0 wceq wa ccnv cdm idresdmsscocnv1 a1i cnvin cnvcnvss
+      cres inss2 sstri sstrd wrel ax-mp eqsstri inss1 coss12d simpl resss ssind
+      simpr sseqtrd ss0 syl dmeqd dmresi 3eqtr3g wb relcnv relin2 reldm0 sylibr
+      dm0 ) AABZACZADEZFGZHZAAIZEZJZFGZVFFGZVDDVGOZJFJVGFVDVJFVDVJFCVJFGVDVJVBF
+      VDVJADVDVJVFIZVFBZAVJVLCVDVFKLVDVLUTAVDVKAVFAVKACVDVKVEVEIZEZAAVEMVNVMAVE
+      VMPANQUALVFACVDAVEUBLUCVAVCUDRRVJDCVDDVGUELUFVAVCUGUHVJUIUJUKVGULUSUMVFSZ
+      VIVHUNVESVOAUOAVEUPTVFUQTUR $.
+  $}
+
+  ${
+    $( The pullback of a transitive relation along a function, related
+       elements being those whose images are related, is transitive.  Compare ~
+       cotr .  Ported from theorem "IsTrans.comap" in Lean's Mathlib
+       (Mathlib.Logic.Relation).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cotrcnvco $p |- ( ( Fun F /\ ( R o. R ) C_ R ) -> ( ( `' F o. ( R o. F
+        ) ) o. ( `' F o. ( R o. F ) ) ) C_ ( `' F o. ( R o. F ) ) ) $=
+      ( wfun ccom wss ccnv coass cid crn cres funcocnv2 resss a1i eqsstrd coss1
+      wa syl eqsstrrid coss2 eqsstrid wceq wrel relco coi2 ax-mp sseqtrd adantr
+      simpr sstrd ) BCZAADZAEZPZBFZABDZDZUPDUNUOUPDZDZUPUNUOUPGUMUQUOEURUPEUMUQ
+      ABUPDZDZUOABUPGUMUTAUODZUOUJUTVAEZULUJUSUOEVBUJUSBUNDZUODZUOBUNUOGUJVDHUO
+      DZUOUJVCHEVDVEEUJVCHBIZJZHBKVGHEUJHVFLMNVCHUOOQVEUOUAZUJUOUBVHABUCUOUDUEM
+      UFRUSUOASQUGUMVAUKBDZUOAABGUMULVIUOEUJULUHUKABOQRUITUQUOUNSQT $.
+  $}
+
+  ${
+    $( The pullback of a symmetric relation along a class ` F ` , related
+       elements being those whose images are related, is symmetric.  Compare ~
+       cnvsym .  Ported from theorem "Std.Symm.comap" in Lean's Mathlib
+       (Mathlib.Logic.Relation).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnvsymcnvco $p |- ( `' R C_ R -> `' ( `' F o. ( R o. F ) ) C_ ( `' F o.
+        ( R o. F ) ) ) $=
+      ( ccnv wss ccom cnvco cocnvcnv2 coeq1i 3eqtri coass eqtri coss1 coss2 syl
+      eqsstrid ) ACZADZBCZABEZEZCZRPBEZEZTUARPEZBEZUCUASCZRCEUFBEUERSFUFBGUFUDB
+      ABFHIRPBJKQUBSDUCTDPABLUBSRMNO $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

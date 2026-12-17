@@ -376467,6 +376467,46 @@ $)
       UVAAUUPYJYDUUPOZYEUURYHUUTYDUUPLMXJUWQYFUUSYGYDUUPXNXKXLWJTXDXMXCXAXC $.
   $}
 
+  ${
+    $d c g i w x y z A $.
+    $d c g i w x y z F $.
+    $d c g i w x y z J $.
+    $d c g i w x y z $.
+    $( In a second-countable space, every indexed family of open sets has a
+       countable subfamily with the same union.  Compare ~ 2ndcunictb .  Ported
+       from theorem "TopologicalSpace.isOpen__iUnion__countable" in Lean's
+       Mathlib (Mathlib.Topology.Bases).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2ndciunctb $p |- ( ( J e. 2ndc /\ F : A --> J ) -> E. x e. ~P A ( x ~<_
+        _om /\ U_ i e. x ( F ` i ) = U_ i e. A ( F ` i ) ) ) $=
+      ( vc vg vy vz wcel wa cv com cdom wbr wceq cfv wss syl adantr vw c2ndc wf
+      cuni crn ciun cpw wrex simpl simpr frn 2ndcunictb syl2anc wral wex simprl
+      elpwi sseldd wb wfn fvelrnb mpbid ralrimiva cvv wi vex fveq2 eqeq1d ac6sg
+      ffnd ax-mp rnex elpw sylibr fnrndomg simprrl domtr imassrn unissi simprrr
+      cima a1i simprr fveq2d id eqeq12d rspccva sylan fnfvelrn fnfvima eqeltrrd
+      syl3anc ssrdv uniss eqsstrrd eqssd wfun ffun funiunfv fnima eqtrd 3eqtr4d
+      ex unieqd jca breq1 iuneq1 anbi12d rspcev exlimddv rexlimddv ) EUBJZBEDUC
+      ZKZFLZMNOZXOUDZDUEZUDZPZKZALZMNOZCYBCLDQZUFZCBYDUFZPZKZABUGZUHZFXRUGZXNXL
+      XRERZYAFYKUHXLXMUIXNXMYLXLXMUJZBEDUKSFXREULUMXNXOYKJZYAKZKZXOBGLZUCZHLZYQ
+      QZDQZYSPZHXOUNZKZYJGYPILZDQZYSPZIBUHZHXOUNZUUDGUOZYPUUHHXOYPYSXOJZKZYSXRJ
+      ZUUHUULXOXRYSYPXOXRRZUUKYPYNUUNXNYNYAUPXOXRUQSTYPUUKUJURYPUUMUUHUSZUUKYPD
+      BUTZUUOYPBEDXNXMYOYMTZVJZIBYSDVASTVBVCXOVDJZUUIUUJVEFVFZUUGUUBHIXOBGVDUUE
+      YTPUUFUUAYSUUEYTDVGVHVIVKSYPUUDKZYQUEZYIJZUVBMNOZCUVBYDUFZYFPZKZYJUVAUVBB
+      RZUVCUVAYRUVHYPYRUUCUPZXOBYQUKSZUVBBYQGVFVLVMVNUVAUVDUVFUVAUVBXONOZXPUVDU
+      VAYQXOUTZUVKUVAXOBYQUVIVJZUUSUVLUVKVEUUTXOVDYQVOVKSYPXPUUDXNYNXPXTVPTUVBX
+      OMVQUMUVADUVBWAZUDZXSUVEYFUVAUVOXSUVOXSRUVAUVNXRDUVBVRVSWBUVAXSXQUVOYPXTU
+      UDXNYNXPXTVTTUVAXOUVNRXQUVORUVAUAXOUVNUVAUALZXOJZUVPUVNJUVAUVQKZUVPYQQZDQ
+      ZUVPUVNUVAUUCUVQUVTUVPPZYPYRUUCWCUUBUWAHUVPXOYSUVPPZUUAUVTYSUVPUWBYTUVSDY
+      SUVPYQVGWDUWBWEWFWGWHUVRUUPUVHUVSUVBJZUVTUVNJUVAUUPUVQYPUUPUUDUURTZTUVAUV
+      HUVQUVJTUVAUVLUVQUWCUVMXOUVPYQWIWHBUVBDUVSWJWLWKXCWMXOUVNWNSWOWPUVADWQZUV
+      EUVOPUVAXMUWEYPXMUUDUUQTBEDWRSZCUVBDWSSUVAYFDBWAZUDZXSUVAUWEYFUWHPUWFCBDW
+      SSUVAUWGXRUVAUUPUWGXRPUWDBDWTSXDXAXBXEYHUVGAUVBYIYBUVBPZYCUVDYGUVFYBUVBMN
+      XFUWIYEUVEYFCYBUVBYDXGVHXHXIUMXJXK $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

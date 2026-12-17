@@ -611836,6 +611836,3299 @@ $)
           /\ ( stkWhile ` f ) e. s ) ) } $.
   $}
 
+  ${
+    $d g x y z $.
+    $d g x y G $.
+    $d g G $.
+    $d g V $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $( Value of the loop ~ df-stkwhile of a set.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkwhileval $p |- ( G e. V -> ( stkWhile ` G ) = { <. x , y >. | ( ( x
+        e. NN0 /\ y e. NN0 ) /\ ( ( x = y \/ x ( t* ` ( G |` { z e. NN0 | (
+        NC1st ` z ) =/= 0 } ) ) y ) /\ ( NC1st ` y ) = 0 ) ) } ) $=
+      ( vg wcel cvv cstkwhile cfv cv cn0 wa wceq cnc1st cc0 cres crtcl wbr wo
+      wne crab copab elex id reseq1d fveq2d breqd orbi2d anbi1d anbi2d opabbidv
+      df-stkwhile cxp wss opabssxp nn0ex xpex ssex ax-mp fvmpt syl ) DEGDHGDIJA
+      KZLGBKZLGMZVCVDNZVCVDDCKOJPUACLUBZQZRJZSZTZVDOJPNZMZMZABUCZNDEUDFDVEVFVCV
+      DFKZVGQZRJZSZTZVLMZMZABUCVOHIVPDNZWBVNABWCWAVMVEWCVTVKVLWCVSVJVFWCVRVIVCV
+      DWCVQVHRWCVPDVGWCUEUFUGUHUIUJUKULABCFUMVOLLUNZUOVOHGVMABLLUPVOWDLLUQUQURU
+      SUTVAVB $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y G $.
+    $d x y z $.
+    $d x y z G $.
+    $d x y z V $.
+    $( The loop ~ df-stkwhile of a set is a relation on the nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhiless $p |- ( G e. V -> ( stkWhile ` G ) C_ ( NN0 X. NN0 ) ) $=
+      ( vx vy vz wcel cstkwhile cfv cv cn0 wa wceq cnc1st cc0 wne crab cres wbr
+      crtcl wo copab cxp stkwhileval wss opabssxp a1i eqsstrd ) ABFZAGHCIZJFDIZ
+      JFKUIUJLUIUJAEIMHNOEJPQSHRTUJMHNLKZKCDUAZJJUBZCDEABUCULUMUDUHUKCDJJUEUFUG
+      $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y G $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y $.
+    $d x y G $.
+    $d x y V $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y z $.
+    $( The loop ~ df-stkwhile relates two stacks when the second is reached
+       from the first by steps of ` G ` from stacks with nonzero top, and the
+       top of the second is zero.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhilebr $p |- ( ( G e. V /\ X e. NN0 /\ Y e. NN0 ) -> ( X ( stkWhile
+        ` G ) Y <-> ( ( X = Y \/ X ( t* ` ( G |` { z e. NN0 | ( NC1st ` z ) =/=
+        0 } ) ) Y ) /\ ( NC1st ` Y ) = 0 ) ) ) $=
+      ( vx vy wcel cn0 cfv wbr cv wa wceq cnc1st cc0 wo syl id anbi12d w3a crab
+      cstkwhile wne crtcl copab simp1 stkwhileval breqd wb 3simpc eleq1d anbi1d
+      cres eqeq1d breq1d orbi12d anbi2d eqeq2d breq2d fveq2d brabg bitr4d bitrd
+      eqid ibar ) BCHZDIHZEIHZUAZDEBUCJZKDEFLZIHZGLZIHZMZVLVNNZVLVNBALOJPUDAIUB
+      UNUEJZKZQZVNOJZPNZMZMZFGUFZKZDENZDEVRKZQZEOJZPNZMZVJVKWEDEVJVGVKWENVGVHVI
+      UGFGABCUHRUIVJVHVIMZWFWLUJVGVHVIUKWMWFWMWLMZWLWDVHVOMZDVNNZDVNVRKZQZWBMZM
+      WNFGDEIIWEVLDNZVPWOWCWSWTVMVHVOWTVLDIWTSZULUMWTVTWRWBWTVQWPVSWQWTVLDVNXAU
+      OWTVLDVNVRXAUPUQUMTVNENZWOWMWSWLXBVOVIVHXBVNEIXBSZULURXBWRWIWBWKXBWPWGWQW
+      HXBVNEDXCUSXBVNEDVRXCUTUQXBWAWJPXBVNEOXCVAUOTTWEVEVBWMWLVFVCRVD $.
+  $}
+
+  ${
+    $d z X $.
+    $( The loop ~ df-stkwhile steps only from stacks with nonzero top.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhiledm $p |- ( X e. dom ( G |` { z e. NN0 | ( NC1st ` z ) =/= 0 } )
+        -> ( X e. NN0 /\ ( NC1st ` X ) =/= 0 ) ) $=
+      ( cv cnc1st cfv cc0 wne cn0 crab cres cdm wcel wa cin dmres elinel1 sylbi
+      eleq2i wceq id fveq2d neeq1d elrab sylib ) CBADZEFZGHZAIJZKLZMZCUIMZCIMCE
+      FZGHZNUKCUIBLZOZMULUJUPCBUIPSCUIUOQRUHUNACIUFCTZUGUMGUQUFCEUQUAUBUCUDUE
+      $.
+  $}
+
+  ${
+    $d z A $.
+    $( A stack from which the loop ~ df-stkwhile reaches a nonnegative
+       integer is a nonnegative integer.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhilertnn0 $p |- ( ( G e. V /\ B e. NN0 /\ A ( t* ` ( G |` { z e.
+        NN0 | ( NC1st ` z ) =/= 0 } ) ) B ) -> A e. NN0 ) $=
+      ( wcel cn0 cv cnc1st cfv cc0 wne crab cres crtcl wbr w3a wa cvv adantr wn
+      cdm stkwhiledm simpld adantl wrel simp1 resexg syl relres a1i simp3 simpr
+      wceq jca rtrclndm syl3anc simp2 eqeltrd pm2.61dan ) DEFZCGFZBCDAHIJKLAGMZ
+      NZOJPZQZBVDUBFZBGFZVGVHVFVGVHBIJKLADBUCUDUEVFVGUAZRZBCGVJVDSFZVDUFZRZVEVI
+      BCUNVFVMVIVFVKVLVFVAVKVAVBVEUGDVCEUHUIVLVFDVCUJUKUOTVFVEVIVAVBVEULTVFVIUM
+      BCVDSUPUQVFVBVIVAVBVEURTUSUT $.
+  $}
+
+  ${
+    $d z X $.
+    $d z G $.
+    $d z V $.
+    $d z X $.
+    $d z Y $.
+    $( The loop ~ df-stkwhile does nothing at a stack whose top is zero.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhile0 $p |- ( ( G e. V /\ X e. NN0 /\ ( NC1st ` X ) = 0 ) -> ( X (
+        stkWhile ` G ) Y <-> Y = X ) ) $=
+      ( vz wcel cn0 cnc1st cfv cc0 wceq wbr wa wne wo simpr adantr syl syl3anc
+      wb w3a cstkwhile crab cres crtcl simp1 simp2 cxp wss stkwhiless ssbrd mpd
+      cv brxp sylib simprd stkwhilebr mpbid simpld idd cvv cdm wn resexg relres
+      wrel a1i jca simp3 stkwhiledm necon2bi rtrclndm ex jaod eqcomd eqidd orcd
+      mpbird breq2 syl5ibrcom impbid ) ABFZCGFZCHIZJKZUAZCDAUBIZLZDCKZWFWHWIWFW
+      HMZCDWJCDKZCDAEUMHIJNEGUCZUDZUEIZLZOZWKWJWPDHIJKZWJWHWPWQMZWFWHPZWJWBWCDG
+      FZWHWRTWFWBWHWBWCWEUFZQZWFWCWHWBWCWEUGZQWJWCWTWJCDGGUHZLZWCWTMWJWHXEWSWJW
+      GXDCDWJWBWGXDUIXBABUJRUKULCDGGUNUOUPEABCDUQSURUSWJWKWKWOWJWKUTWJWOWKWJWOM
+      WMVAFZWMVFZMZWOCWMVBFZVCZWKWJXHWOWJXFXGWJWBXFXBAWLBVDRXGWJAWLVEVGVHQWJWOP
+      WJXJWOWFXJWHWFWEXJWBWCWEVIZXIWDJXIWCWDJNEACVJUPVKRQQCDWMVAVLSVMVNULVOVMWF
+      WHWICCWGLZWFXLCCKZCCWNLZOZWEMZWFXOWEWFXMXNWFCVPVQXKVHWFWBWCWCXLXPTXAXCXCE
+      ABCCUQSVRDCCWGVSVTWA $.
+  $}
+
+  ${
+    $d w z G $.
+    $d w V $.
+    $d w z X $.
+    $d w Y $.
+    $d z G $.
+    $d z V $.
+    $d z X $.
+    $d z Y $.
+    $d z w $.
+    $( The loop ~ df-stkwhile at a stack with nonzero top makes one step of
+       ` G ` and continues.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhilestep $p |- ( ( G e. V /\ X e. NN0 /\ ( NC1st ` X ) =/= 0 ) -> (
+        X ( stkWhile ` G ) Y <-> E. w ( X G w /\ w ( stkWhile ` G ) Y ) ) ) $=
+      ( vz wcel cn0 cnc1st cfv cc0 wbr wa wceq adantr mpd simprd syl3anc jca ex
+      wne w3a cstkwhile cv crab cres crtcl wn simp3 neneqd wo simpr simp1 simp2
+      wex cxp wss stkwhiless syl ssbrd brxp sylib stkwhilebr mpbid fveq2 eqeq1d
+      wb syl5ibrcom mtod cvv resexg relres a1i simpld rtrclcasel syl2anc simprl
+      wrel ord vex brresi simprr olcd stkwhilertnn0 mpbird eximdv fveq2d neeq1d
+      elrab sylibr breq2 syl5ibcom rtrclbr1 syld rtrclstepl jaod exlimdv impbid
+      id ) BCGZDHGZDIJZKUAZUBZDEBUCJZLZDAUDZBLZXGEXELZMZAUOZXDXFXKXDXFMZDXGBFUD
+      ZIJZKUAZFHUEZUFZLZXGEXQUGJZLZMZAUOZXKXLDENZUHZYBXLYCXBKNZXLXBKXDXCXFWTXAX
+      CUIZOUJXLYEYCEIJZKNZXLYCDEXSLZUKZYHXLXFYJYHMZXDXFULZXLWTXAEHGZXFYKVGZXDWT
+      XFWTXAXCUMZOZXDXAXFWTXAXCUNZOXLXAYMXLDEHHUPZLZXAYMMXLXFYSYLXLXEYRDEXLWTXE
+      YRUQZYPBCURZUSUTPDEHHVAVBQZFBCDEVCZRVDZQZYCXBYGKDEIVEVFVHVIZXLYCYBXLXQVJG
+      ZXQVRZMZYIYCYBUKXDUUIXFXDUUGUUHXDWTUUGYOBXPCVKUSUUHXDBXPVLVMSZOXLYDYIUUFX
+      LYCYIXLYJYHUUDVNVSPADEXQVJVOVPVSPXLYAXJAXLYAXJXLYAMZXHXIUUKDXPGZXHUUKXRUU
+      LXHMZXLXRXTVQXPDXGBAVTWAZVBQUUKXIXGENZXTUKZYHMZUUKUUPYHUUKXTUUOXLXRXTWBZW
+      CXLYHYAUUEOSUUKWTXGHGZYMXIUUQVGZXLWTYAYPOZUUKWTYMXTUUSUVAXLYMYAUUBOZUURFX
+      GEBCWDRUVBFBCXGEVCZRWESTWFPTXDXJXFAXDXJXFXDXJMZXFYKUVDYJYHUVDYIYCUVDUUPYI
+      UVDUUPYHUVDXIUUQXDXHXIWBZUVDWTUUSYMUUTXDWTXJYOOZUVDUUSYMUVDXGEYRLZUUSYMMU
+      VDXIUVGUVEUVDXEYRXGEUVDWTYTUVFUUAUSUTPXGEHHVAVBZVNUVDUUSYMUVHQZUVCRVDZVNU
+      VDUUOYIXTUVDUUODEXQLZYIUVDXRUUOUVKUVDUUMXRUVDUULXHUVDXAXCMUULUVDXAXCXDXAX
+      JYQOZXDXCXJYFOSXOXCFDHXMDNZXNXBKUVMXMDIUVMWSWGWHWIWJXDXHXIVQSUUNWJZXGEDXQ
+      WKWLUVDUVKYIUVDUVKMUUIUVKYIUVDUUIUVKXDUUIXJUUJOZOUVDUVKULDEXQVJWMVPTWNUVD
+      XTYIUVDXTMUUIXRXTYIUVDUUIXTUVOOUVDXRXTUVNOUVDXTULDXGEXQVJWORTWPPWCUVDUUPY
+      HUVJQSUVDWTXAYMYNUVFUVLUVIUUCRWETWQWR $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d A s $.
+    $d V s $.
+    $( Membership in ` StkRec ` :  a set belongs to it if and only if it
+       belongs to every class closed as in ~ df-stkrec .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    elstkrec $p |- ( A e. V -> ( A e. StkRec <-> A. s ( ( ( ( c e. NN0 |->
+        ( ( ( NC1st ` c ) + 1 ) NCPair ( NC2nd ` c ) ) ) e. s /\ ( c e. NN0 |->
+        ( if ( ( NC1st ` c ) = 0 , 0 , ( ( NC1st ` c ) - 1 ) ) NCPair ( NC2nd `
+        c ) ) ) e. s /\ ( c e. NN0 |-> ( 0 NCPair c ) ) e. s ) /\ ( ( NC2nd e.
+        s /\ ( c e. NN0 |-> ( ( NC1st ` c ) NCPair c ) ) e. s ) /\ ( ( c e. NN0
+        |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( ( NC1st ` c ) NCPair ( NC2nd `
+        ( NC2nd ` c ) ) ) ) ) e. s /\ ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` (
+        NC2nd ` c ) ) ) NCPair ( ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` c )
+        ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) e. s ) ) /\ A. f
+        e. s A. g e. s ( ( f o. g ) e. s /\ ( stkWhile ` f ) e. s ) ) -> A e. s
+        ) ) ) $=
+      ( cstkrec wcel cn0 cv cnc1st cfv c1 co cnc2nd cncpair cmpt cc0 w3a wa cif
+      caddc wceq cmin ccom cstkwhile wral cab cint wi df-stkrec eleq2i elintabg
+      wal bitrid ) AGHAFIFJZKLZMUBNUPOLZPNQEJZHFIUQRUCRUQMUDNUAURPNQUSHFIRUPPNQ
+      USHSOUSHFIUQUPPNQUSHTFIURKLZUQUROLZPNPNQUSHFIVAKLUQUTVAOLPNPNPNQUSHTTBJZC
+      JUEUSHVBUFLUSHTCUSUGBUSUGSZEUHUIZHADHVCAUSHUJEUNGVDABCEFUKULVCEADUMUO $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s $.
+    $d f g s c $.
+    $( Adding one to the top entry is a stack program, see ~ df-stkrec .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecinc $p |- ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( NC2nd `
+        c ) ) ) e. StkRec $=
+      ( vs vf vg cn0 cv cnc1st cfv c1 caddc co cnc2nd cncpair cmpt wcel cc0 w3a
+      wa wral cvv cstkrec wceq cmin cif cstkwhile wi wal simp11 ax-gen wb nn0ex
+      ccom mptex elstkrec ax-mp mpbir ) AEAFZGHZIJKUQLHZMKZNZUAOZVABFZOZAEURPUB
+      PURIUCKUDUSMKNVCOZAEPUQMKNVCOZQLVCOAEURUQMKNVCORAEUSGHZURUSLHZMKMKNVCOAEV
+      HGHURVGVHLHMKMKMKNVCORRZCFZDFULVCOVJUEHVCORDVCSCVCSZQVDUFZBUGZVLBVDVEVFVI
+      VKUHUIVATOVBVMUJAEUTUKUMVACDTBAUNUOUP $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s $.
+    $d f g s c $.
+    $( Subtracting one from the top entry is a stack program, see ~
+       df-stkrec .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecdec $p |- ( c e. NN0 |-> ( if ( ( NC1st ` c ) = 0 , 0 , ( ( NC1st
+        ` c ) - 1 ) ) NCPair ( NC2nd ` c ) ) ) e. StkRec $=
+      ( vs vf vg cn0 cv cnc1st cfv cc0 wceq c1 co cnc2nd cncpair cmpt wcel wral
+      w3a wa cvv cmin cif cstkrec caddc cstkwhile wi wal simp12 ax-gen wb nn0ex
+      ccom mptex elstkrec ax-mp mpbir ) AEAFZGHZIJIURKUALUBUQMHZNLZOZUCPZAEURKU
+      DLUSNLOBFZPZVAVCPZAEIUQNLOVCPZRMVCPAEURUQNLOVCPSAEUSGHZURUSMHZNLNLOVCPAEV
+      HGHURVGVHMHNLNLNLOVCPSSZCFZDFULVCPVJUEHVCPSDVCQCVCQZRVEUFZBUGZVLBVDVEVFVI
+      VKUHUIVATPVBVMUJAEUTUKUMVACDTBAUNUOUP $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s $.
+    $d f g s c $.
+    $( Pushing a zero is a stack program, see ~ df-stkrec .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkrecpush $p |- ( c e. NN0 |-> ( 0 NCPair c ) ) e. StkRec $=
+      ( vs vf vg cn0 cc0 cv cncpair co cmpt cstkrec cnc1st cfv c1 cnc2nd w3a wa
+      wcel wral cvv caddc wceq cmin cif cstkwhile wi wal simp13 ax-gen wb nn0ex
+      ccom mptex elstkrec ax-mp mpbir ) AEFAGZHIZJZKRZAEUQLMZNUAIUQOMZHIJBGZRZA
+      EVAFUBFVANUCIUDVBHIJVCRZUSVCRZPOVCRAEVAUQHIJVCRQAEVBLMZVAVBOMZHIHIJVCRAEV
+      HLMVAVGVHOMHIHIHIJVCRQQZCGZDGULVCRVJUEMVCRQDVCSCVCSZPVFUFZBUGZVLBVDVEVFVI
+      VKUHUIUSTRUTVMUJAEURUKUMUSCDTBAUNUOUP $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d c f g s $.
+    $( Popping the top entry is a stack program, see ~ df-stkrec .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecpop $p |- NC2nd e. StkRec $=
+      ( vc vs vf vg cnc2nd cstkrec wcel cn0 cv cnc1st cfv c1 co cncpair cc0 w3a
+      cmpt wa wral cvv caddc wceq cmin cif ccom cstkwhile wi wal simplld ax-gen
+      simp2 wb prlemnc2ex elstkrec ax-mp mpbir ) EFGZAHAIZJKZLUAMUREKZNMQBIZGAH
+      USOUBOUSLUCMUDUTNMQVAGAHOURNMQVAGPZEVAGZAHUSURNMQVAGZRAHUTJKZUSUTEKZNMNMQ
+      VAGAHVFJKUSVEVFEKNMNMNMQVAGRZRZCIZDIUEVAGVIUFKVAGRDVASCVASZPZVCUGZBUHZVLB
+      VKVCVDVGVBVHVJUKUIUJETGUQVMULUMECDTBAUNUOUP $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s $.
+    $d f g s c $.
+    $( Duplicating the top entry is a stack program, see ~ df-stkrec .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecdup $p |- ( c e. NN0 |-> ( ( NC1st ` c ) NCPair c ) ) e. StkRec
+        $=
+      ( vs vf vg cn0 cv cnc1st cfv cncpair co cmpt cstkrec c1 cnc2nd cc0 w3a wa
+      wcel wral cvv caddc wceq cmin cif ccom cstkwhile wal simp2 simplrd ax-gen
+      wi wb nn0ex mptex elstkrec ax-mp mpbir ) AEAFZGHZURIJZKZLRZAEUSMUAJURNHZI
+      JKBFZRAEUSOUBOUSMUCJUDVCIJKVDRAEOURIJKVDRPZNVDRZVAVDRZQAEVCGHZUSVCNHZIJIJ
+      KVDRAEVIGHUSVHVINHIJIJIJKVDRQZQZCFZDFUEVDRVLUFHVDRQDVDSCVDSZPZVGUKZBUGZVO
+      BVNVFVGVJVEVKVMUHUIUJVATRVBVPULAEUTUMUNVACDTBAUOUPUQ $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s $.
+    $d f g s c $.
+    $( Exchanging the two top entries is a stack program, see ~ df-stkrec .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecswap $p |- ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( (
+        NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) e. StkRec $=
+      ( vs vf vg cn0 cv cnc2nd cfv cnc1st cncpair co cmpt cstkrec c1 cc0 w3a wa
+      wcel wral cvv caddc wceq cmin cif ccom cstkwhile wal simp2 simprld ax-gen
+      wi wb nn0ex mptex elstkrec ax-mp mpbir ) AEAFZGHZIHZURIHZUSGHZJKJKZLZMRZA
+      EVANUAKUSJKLBFZRAEVAOUBOVANUCKUDUSJKLVFRAEOURJKLVFRPZGVFRAEVAURJKLVFRQZVD
+      VFRZAEVBIHVAUTVBGHJKJKJKLVFRZQQZCFZDFUEVFRVLUFHVFRQDVFSCVFSZPZVIUKZBUGZVO
+      BVNVHVIVJVGVKVMUHUIUJVDTRVEVPULAEVCUMUNVDCDTBAUOUPUQ $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s $.
+    $d f g s c $.
+    $( Moving the third entry to the top is a stack program, see ~ df-stkrec
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecrot $p |- ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) )
+        NCPair ( ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair (
+        NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) e. StkRec $=
+      ( vs vf vg cn0 cv cnc2nd cfv cnc1st cncpair co cmpt cstkrec c1 cc0 w3a wa
+      wcel wral cvv caddc wceq cmin cif ccom cstkwhile wal simp2 simprrd ax-gen
+      wi wb nn0ex mptex elstkrec ax-mp mpbir ) AEAFZGHZGHZIHURIHZUSIHZUTGHJKJKJ
+      KZLZMRZAEVANUAKUSJKLBFZRAEVAOUBOVANUCKUDUSJKLVFRAEOURJKLVFRPZGVFRAEVAURJK
+      LVFRQZAEVBVAUTJKJKLVFRZVDVFRZQQZCFZDFUEVFRVLUFHVFRQDVFSCVFSZPZVJUKZBUGZVO
+      BVNVHVIVJVGVKVMUHUIUJVDTRVEVPULAEVCUMUNVDCDTBAUOUPUQ $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( Lemma for the closure of ` StkRec ` :  a class closed as in ~
+       df-stkrec contains the composition of two members and the loop ~
+       df-stkwhile of the first.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecopcl $p |- ( ( F e. StkRec /\ G e. StkRec ) -> ( ( ( ( c e. NN0
+        |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( NC2nd ` c ) ) ) e. s /\ ( c e. NN0
+        |-> ( if ( ( NC1st ` c ) = 0 , 0 , ( ( NC1st ` c ) - 1 ) ) NCPair (
+        NC2nd ` c ) ) ) e. s /\ ( c e. NN0 |-> ( 0 NCPair c ) ) e. s ) /\ ( (
+        NC2nd e. s /\ ( c e. NN0 |-> ( ( NC1st ` c ) NCPair c ) ) e. s ) /\ ( (
+        c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( ( NC1st ` c ) NCPair
+        ( NC2nd ` ( NC2nd ` c ) ) ) ) ) e. s /\ ( c e. NN0 |-> ( ( NC1st ` (
+        NC2nd ` ( NC2nd ` c ) ) ) NCPair ( ( NC1st ` c ) NCPair ( ( NC1st ` (
+        NC2nd ` c ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) e. s
+        ) ) /\ A. f e. s A. g e. s ( ( f o. g ) e. s /\ ( stkWhile ` f ) e. s )
+        ) -> ( ( F o. G ) e. s /\ ( stkWhile ` F ) e. s ) ) ) $=
+      ( cstkrec wcel wa cn0 cv cnc1st cfv co cnc2nd cncpair cmpt cc0 wceq ccom
+      c1 caddc cmin cif w3a cstkwhile wral wal elstkrec ibi 19.21bi imp adantlr
+      wi adantll jca simp3 adantl id coeq1d eleq1d fveq2d anbi12d coeq2d anbi1d
+      rspc2va syl2anc ex ) CGHZDGHZIZFJFKZLMZUAUBNVLOMZPNQEKZHFJVMRSRVMUAUCNUDV
+      NPNQVOHFJRVLPNQVOHUEZOVOHFJVMVLPNQVOHIFJVNLMZVMVNOMZPNPNQVOHFJVRLMVMVQVRO
+      MPNPNPNQVOHIIZAKZBKZTZVOHZVTUFMZVOHZIZBVOUGAVOUGZUEZCDTZVOHZCUFMZVOHZIZVK
+      WHIZCVOHZDVOHZIWGWMWNWOWPVIWHWOVJVIWHWOVIWHWOUNZEVIWQEUHCABGEFUIUJUKULUMV
+      JWHWPVIVJWHWPVJWHWPUNZEVJWREUHDABGEFUIUJUKULUOUPWHWGVKVPVSWGUQURWFWMCWATZ
+      VOHZWLIABCDVOVOVTCSZWCWTWEWLXAWBWSVOXAVTCWAXAUSZUTVAXAWDWKVOXAVTCUFXBVBVA
+      VCWADSZWTWJWLXCWSWIVOXCWADCXCUSVDVAVEVFVGVH $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s F $.
+    $d f g s G $.
+    $d c f g s $.
+    $d c f g s F $.
+    $d c f g s G $.
+    $( The composition of two stack programs is a stack program.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecco $p |- ( ( F e. StkRec /\ G e. StkRec ) -> ( F o. G ) e. StkRec
+        ) $=
+      ( vc vs vf vg cstkrec wcel wa ccom cn0 cnc1st cfv cnc2nd cncpair cmpt cc0
+      cv co cvv c1 caddc wceq cmin cif w3a cstkwhile wral stkrecopcl simpl syl6
+      wi wal alrimiv wb elexd simpr coexg syl2anc elstkrec syl mpbird ) AGHZBGH
+      ZIZABJZGHZCKCRZLMZUAUBSVHNMZOSPDRZHCKVIQUCQVIUAUDSUEVJOSPVKHCKQVHOSPVKHUF
+      NVKHCKVIVHOSPVKHICKVJLMZVIVJNMZOSOSPVKHCKVMLMVIVLVMNMOSOSOSPVKHIIERZFRJVK
+      HVNUGMVKHIFVKUHEVKUHUFZVFVKHZULZDUMZVEVQDVEVOVPAUGMVKHZIVPEFABDCUIVPVSUJU
+      KUNVEVFTHZVGVRUOVEATHBTHVTVEAGVCVDUJUPVEBGVCVDUQUPABTTURUSVFEFTDCUTVAVB
+      $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s F $.
+    $d c f g s $.
+    $d c f g s F $.
+    $( The loop ~ df-stkwhile of a stack program is a stack program.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecwhile $p |- ( F e. StkRec -> ( stkWhile ` F ) e. StkRec ) $=
+      ( vc vs vf vg cstkrec wcel cn0 cv cnc1st cfv c1 co cnc2nd cncpair cc0 w3a
+      cmpt wa cstkwhile caddc wceq cmin cif ccom wi wal stkrecopcl anidms simpr
+      wral syl6 alrimiv cvv wb fvex elstkrec ax-mp sylibr ) AFGZBHBIZJKZLUAMVAN
+      KZOMRCIZGBHVBPUBPVBLUCMUDVCOMRVDGBHPVAOMRVDGQNVDGBHVBVAOMRVDGSBHVCJKZVBVC
+      NKZOMOMRVDGBHVFJKVBVEVFNKOMOMOMRVDGSSDIZEIUEVDGVGTKVDGSEVDUKDVDUKQZATKZVD
+      GZUFZCUGZVIFGZUTVKCUTVHAAUEVDGZVJSZVJUTVHVOUFDEAACBUHUIVNVJUJULUMVIUNGVMV
+      LUOATUPVIDEUNCBUQURUS $.
+  $}
+
+  ${
+    $d c f g s $.
+    $d f g s S $.
+    $d s V $.
+    $d s S $.
+    $d s V $.
+    $d s c $.
+    $d s f $.
+    $d s g $.
+    $( Minimality of ` StkRec ` :  it is contained in every set closed under
+       the operations of ~ df-stkrec .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecmin $p |- ( ( S e. V /\ ( ( ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1
+        ) NCPair ( NC2nd ` c ) ) ) e. S /\ ( c e. NN0 |-> ( if ( ( NC1st ` c )
+        = 0 , 0 , ( ( NC1st ` c ) - 1 ) ) NCPair ( NC2nd ` c ) ) ) e. S /\ ( c
+        e. NN0 |-> ( 0 NCPair c ) ) e. S ) /\ ( ( NC2nd e. S /\ ( c e. NN0 |->
+        ( ( NC1st ` c ) NCPair c ) ) e. S ) /\ ( ( c e. NN0 |-> ( ( NC1st ` (
+        NC2nd ` c ) ) NCPair ( ( NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) )
+        ) ) e. S /\ ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) )
+        NCPair ( ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair (
+        NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) e. S ) ) /\ A. f e. S A. g
+        e. S ( ( f o. g ) e. S /\ ( stkWhile ` f ) e. S ) ) ) -> StkRec C_ S )
+        $=
+      ( vs wcel cn0 cv cnc1st cfv co cnc2nd cncpair cmpt wa wral eleq2d anbi12d
+      w3a caddc cc0 wceq cmin cif ccom cstkwhile cstkrec cab cint df-stkrec wss
+      c1 id 3anbi123d raleqbidv elabg biimpar intss1 syl eqsstrid ) ADGZEHEIZJK
+      ZUMUALVCMKZNLOZAGZEHVDUBUCUBVDUMUDLUEVENLOZAGZEHUBVCNLOZAGZTZMAGZEHVDVCNL
+      OZAGZPZEHVEJKZVDVEMKZNLNLOZAGZEHVRJKVDVQVRMKNLNLNLOZAGZPZPZBIZCIUFZAGZWEU
+      GKZAGZPZCAQZBAQZTZPZUHVFFIZGZVHWOGZVJWOGZTZMWOGZVNWOGZPZVSWOGZWAWOGZPZPZW
+      FWOGZWHWOGZPZCWOQZBWOQZTZFUIZUJZABCFEUKWNAXMGZXNAULVBXOWMXLWMFADWOAUCZWSV
+      LXFWDXKWLXPWPVGWQVIWRVKXPWOAVFXPUNZRXPWOAVHXQRXPWOAVJXQRUOXPXBVPXEWCXPWTV
+      MXAVOXPWOAMXQRXPWOAVNXQRSXPXCVTXDWBXPWOAVSXQRXPWOAWAXQRSSXPXJWKBWOAXQXPXI
+      WJCWOAXQXPXGWGXHWIXPWOAWFXQRXPWOAWHXQRSUPUPUOUQURAXMUSUTVA $.
+  $}
+
+  ${
+    $d c X $.
+    $d c F $.
+    stkbrmpt.h $e |- ( c = X -> E = F ) $.
+    stkbrmpt.ev $e |- E e. _V $.
+    stkbrmpt.fv $e |- F e. _V $.
+    $( The relation given by a mapping on the nonnegative integers, used for
+       the operations of ~ df-stkrec .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkbrmpt $p |- ( X e. NN0 -> ( X ( c e. NN0 |-> E ) Y <-> Y = F ) ) $=
+      ( cn0 wcel cmpt wbr wceq cfv wfn wb eqid fnmpti fnbrfvb mpan fvmpt eqeq1d
+      bitr3d eqcom bitrdi ) CIJZCDEIAKZLZBDMZDBMUFCUGNZDMZUHUIUGIOUFUKUHPEIAUGG
+      UGQZRICDUGSTUFUJBDECABIUGFULHUAUBUCBDUDUE $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack operation that adds one to the top entry.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkincbr $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( A NCPair R ) ( c e.
+        NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( NC2nd ` c ) ) ) Y <-> Y = ( (
+        A + 1 ) NCPair R ) ) ) $=
+      ( cn0 wcel cncpair co cnc1st cfv c1 caddc cnc2nd id syl2anc fveq2d oveq1d
+      wceq oveq12d ovex wa cv cmpt wb simpld simprd ncpaircl stkbrmpt nc1stpair
+      wbr syl nc2ndpair eqeq2d bitrd ) AEFZBEFZUAZABGHZCDEDUBZIJZKLHZUSMJZGHZUC
+      UJZCURIJZKLHZURMJZGHZRZCAKLHZBGHZRUQUREFZVDVIUDUQUOUPVLUQUOUPUQNZUEZUQUOU
+      PVMUFZABUGOVCVHURCDUSURRZVAVFVBVGGVPUTVEKLVPUSURIVPNZPQVPUSURMVQPSVAVBGTV
+      FVGGTUHUKUQVHVKCUQVFVJVGBGUQVEAKLUQUOUPVEARVNVOABUIOQUQUOUPVGBRVNVOABULOS
+      UMUN $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack operation that pushes a zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkpushbr $p |- ( R e. NN0 -> ( R ( c e. NN0 |-> ( 0 NCPair c ) ) Y <->
+        Y = ( 0 NCPair R ) ) ) $=
+      ( cn0 wcel cc0 cv cncpair co cmpt wbr wceq wb id oveq2d ovex stkbrmpt syl
+      eqidd eqeq2d bitrd ) ADEZABCDFCGZHIZJKZBFAHIZLZUGUBUBUEUGMUBNUDUFABCUCALZ
+      UCAFHUHNOFUCHPFAHPQRUBUFUFBUBUFSTUA $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack operation that duplicates the top entry.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkdupbr $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( A NCPair R ) ( c e.
+        NN0 |-> ( ( NC1st ` c ) NCPair c ) ) Y <-> Y = ( A NCPair ( A NCPair R
+        ) ) ) ) $=
+      ( cn0 wcel wa cncpair co cv cnc1st cfv cmpt wbr wceq wb id simpld syl2anc
+      ovex simprd ncpaircl fveq2d oveq12d stkbrmpt syl nc1stpair oveq1d eqeq2d
+      bitrd ) AEFZBEFZGZABHIZCDEDJZKLZUOHIZMNZCUNKLZUNHIZOZCAUNHIZOUMUNEFZURVAP
+      UMUKULVCUMUKULUMQZRZUMUKULVDUAZABUBSUQUTUNCDUOUNOZUPUSUOUNHVGUOUNKVGQZUCV
+      HUDUPUOHTUSUNHTUEUFUMUTVBCUMUSAUNHUMUKULUSAOVEVFABUGSUHUIUJ $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack operation that exchanges the two top entries.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkswapbr $p |- ( ( A e. NN0 /\ B e. NN0 /\ R e. NN0 ) -> ( ( A NCPair
+        ( B NCPair R ) ) ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( (
+        NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) Y <-> Y = ( B NCPair
+        ( A NCPair R ) ) ) ) $=
+      ( cn0 wcel cncpair cnc2nd cfv cnc1st wceq ncpaircl syl2anc fveq2d oveq12d
+      co id ovex nc2ndpair w3a cv cmpt wbr wb simp1d simp2d simp3d stkbrmpt syl
+      nc1stpair eqtrd eqeq2d bitrd ) AFGZBFGZCFGZUAZABCHQZHQZDEFEUBZIJZKJZVAKJZ
+      VBIJZHQZHQZUCUDZDUTIJZKJZUTKJZVIIJZHQZHQZLZDBACHQZHQZLURUTFGZVHVOUEURUOUS
+      FGZVRURUOUPUQURRZUFZURUPUQVSURUOUPUQVTUGZURUOUPUQVTUHZBCMNZAUSMNVGVNUTDEV
+      AUTLZVCVJVFVMHWEVBVIKWEVAUTIWERZOZOWEVDVKVEVLHWEVAUTKWFOWEVBVIIWGOPPVCVFH
+      SVJVMHSUIUJURVNVQDURVJBVMVPHURVJUSKJZBURVIUSKURUOVSVIUSLWAWDAUSTNZOURUPUQ
+      WHBLWBWCBCUKNULURVKAVLCHURUOVSVKALWAWDAUSUKNURVLUSIJZCURVIUSIWIOURUPUQWJC
+      LWBWCBCTNULPPUMUN $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack operation that moves the third entry to the top.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrotbr $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ R e. NN0 )
+        ) -> ( ( A NCPair ( B NCPair ( C NCPair R ) ) ) ( c e. NN0 |-> ( (
+        NC1st ` ( NC2nd ` ( NC2nd ` c ) ) ) NCPair ( ( NC1st ` c ) NCPair ( (
+        NC1st ` ( NC2nd ` c ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) )
+        ) ) ) Y <-> Y = ( C NCPair ( A NCPair ( B NCPair R ) ) ) ) ) $=
+      ( cn0 wcel wa cncpair co cnc2nd cnc1st wceq simpld syl2anc fveq2d oveq12d
+      cfv eqtrd cv cmpt wb id simprd ncpaircl ovex stkbrmpt nc2ndpair nc1stpair
+      wbr syl eqeq2d bitrd ) AGHZBGHZIZCGHZDGHZIZIZABCDJKZJKZJKZEFGFUAZLSZLSZMS
+      ZVEMSZVFMSZVGLSZJKZJKZJKZUBUKZEVDLSZLSZMSZVDMSZVPMSZVQLSZJKZJKZJKZNZECABD
+      JKZJKZJKZNVAVDGHZVOWEUCVAUOVCGHZWIVAUOUPVAUQUTVAUDZOZOZVAUPVBGHZWJVAUOUPW
+      LUEZVAURUSWNVAURUSVAUQUTWKUEZOZVAURUSWPUEZCDUFPZBVBUFPZAVCUFPVNWDVDEFVEVD
+      NZVHVRVMWCJXAVGVQMXAVFVPLXAVEVDLXAUDZQZQZQXAVIVSVLWBJXAVEVDMXBQXAVJVTVKWA
+      JXAVFVPMXCQXAVGVQLXDQRRRVHVMJUGVRWCJUGUHULVAWDWHEVAVRCWCWGJVAVRVBMSZCVAVQ
+      VBMVAVQVCLSZVBVAVPVCLVAUOWJVPVCNWMWTAVCUIPZQVAUPWNXFVBNWOWSBVBUIPTZQVAURU
+      SXECNWQWRCDUJPTVAVSAWBWFJVAUOWJVSANWMWTAVCUJPVAVTBWADJVAVTVCMSZBVAVPVCMXG
+      QVAUPWNXIBNWOWSBVBUJPTVAWAVBLSZDVAVQVBLXHQVAURUSXJDNWQWRCDUIPTRRRUMUN $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack operation that subtracts one from the top entry, at a top
+       entry ` ( A + 1 ) ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkdecbr $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( ( A + 1 ) NCPair R ) (
+        c e. NN0 |-> ( if ( ( NC1st ` c ) = 0 , 0 , ( ( NC1st ` c ) - 1 ) )
+        NCPair ( NC2nd ` c ) ) ) Y <-> Y = ( A NCPair R ) ) ) $=
+      ( cn0 wcel c1 co cncpair cnc1st cfv cc0 wceq cif cnc2nd id syl2anc fveq2d
+      cmin syl wa caddc cv wbr wb simpld peano2nn0 simprd ncpaircl eqeq1d eqidd
+      cmpt oveq1d ifbieq12d oveq12d ovex stkbrmpt wne nc1stpair nn0p1nn eqnetrd
+      cn nnne0 ifnefalse eqtrd cc nn0cnd 1cnd pncan nc2ndpair eqeq2d bitrd ) AE
+      FZBEFZUAZAGUBHZBIHZCDEDUCZJKZLMZLVSGSHZNZVROKZIHZULUDZCVQJKZLMZLWFGSHZNZV
+      QOKZIHZMZCABIHZMVOVQEFZWEWLUEVOVPEFZVNWNVOVMWOVOVMVNVOPZUFZAUGTZVOVMVNWPU
+      HZVPBUIQWDWKVQCDVRVQMZWBWIWCWJIWTVTWGLWALWHWTVSWFLWTVRVQJWTPZRZUJWTLUKWTV
+      SWFGSXBUMUNWTVRVQOXARUOWBWCIUPWIWJIUPUQTVOWKWMCVOWIAWJBIVOWIVPGSHZAVOWIWH
+      XCVOWFLURWIWHMVOWFVPLVOWOVNWFVPMWRWSVPBUSQZVOVPVBFZVPLURVOVMXEWQAUTTVPVCT
+      VAWFLLWHVDTVOWFVPGSXDUMVEVOAVFFGVFFXCAMVOAWQVGVOVHAGVIQVEVOWOVNWJBMWRWSVP
+      BVJQUOVKVL $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack operation that subtracts one from the top entry, at a
+       positive top entry.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkdecbrnn $p |- ( ( A e. NN /\ R e. NN0 ) -> ( ( A NCPair R ) ( c e.
+        NN0 |-> ( if ( ( NC1st ` c ) = 0 , 0 , ( ( NC1st ` c ) - 1 ) ) NCPair (
+        NC2nd ` c ) ) ) Y <-> Y = ( ( A - 1 ) NCPair R ) ) ) $=
+      ( wcel cn0 cncpair co cnc1st cfv cc0 wceq c1 cif cnc2nd id syl2anc fveq2d
+      cmin syl cn wa cv wbr wb simpld nnnn0 simprd ncpaircl eqeq1d eqidd oveq1d
+      cmpt ifbieq12d oveq12d stkbrmpt wne nc1stpair eqnetrd ifnefalse nc2ndpair
+      ovex nnne0 eqtrd eqeq2d bitrd ) AUAEZBFEZUBZABGHZCDFDUCZIJZKLZKVLMSHZNZVK
+      OJZGHZUMUDZCVJIJZKLZKVSMSHZNZVJOJZGHZLZCAMSHZBGHZLVIVJFEZVRWEUEVIAFEZVHWH
+      VIVGWIVIVGVHVIPZUFZAUGTZVIVGVHWJUHZABUIQVQWDVJCDVKVJLZVOWBVPWCGWNVMVTKVNK
+      WAWNVLVSKWNVKVJIWNPZRZUJWNKUKWNVLVSMSWPULUNWNVKVJOWORUOVOVPGVBWBWCGVBUPTV
+      IWDWGCVIWBWFWCBGVIWBWAWFVIVSKUQWBWALVIVSAKVIWIVHVSALWLWMABURQZVIVGAKUQWKA
+      VCTUSVSKKWAUTTVIVSAMSWQULVDVIWIVHWCBLWLWMABVAQUOVEVF $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack operation that subtracts one from the top entry does
+       nothing at a top entry zero.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkdecbr0 $p |- ( R e. NN0 -> ( ( 0 NCPair R ) ( c e. NN0 |-> ( if ( (
+        NC1st ` c ) = 0 , 0 , ( ( NC1st ` c ) - 1 ) ) NCPair ( NC2nd ` c ) ) )
+        Y <-> Y = ( 0 NCPair R ) ) ) $=
+      ( cn0 wcel cc0 cncpair co cnc1st cfv wceq c1 cif cnc2nd id syl2anc fveq2d
+      cmin oveq12d ovex cv cmpt wbr wb 0nn0 a1i ncpaircl eqeq1d eqidd ifbieq12d
+      oveq1d stkbrmpt syl nc1stpair iftrue nc2ndpair eqeq2d bitrd ) ADEZFAGHZBC
+      DCUAZIJZFKZFVBLRHZMZVANJZGHZUBUCZBUTIJZFKZFVILRHZMZUTNJZGHZKZBUTKUSUTDEZV
+      HVOUDUSFDEZUSVPVQUSUEUFZUSOZFAUGPVGVNUTBCVAUTKZVEVLVFVMGVTVCVJFVDFVKVTVBV
+      IFVTVAUTIVTOZQZUHVTFUIVTVBVILRWBUKUJVTVAUTNWAQSVEVFGTVLVMGTULUMUSVNUTBUSV
+      LFVMAGUSVJVLFKUSVQUSVJVRVSFAUNPVJFVKUOUMUSVQUSVMAKVRVSFAUPPSUQUR $.
+  $}
+
+  ${
+    $( The stack operation that pops the top entry.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkpopbr $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( A NCPair R ) NC2nd Y
+        <-> Y = R ) ) $=
+      ( cn0 wcel wa cncpair co cnc2nd wbr wceq cfv wb ncpaircl wfn nc2ndf ax-mp
+      wf ffn fnbrfvb mpan syl nc2ndpair eqeq1d bitr3d eqcom bitrdi ) ADEBDEFZAB
+      GHZCIJZBCKZCBKUHUIILZCKZUJUKUHUIDEZUMUJMZABNIDOZUNUODDIRUPPDDISQDUICITUAU
+      BUHULBCABUCUDUEBCUFUG $.
+  $}
+
+  ${
+    $d z ph $.
+    $d z ps $.
+    $d z Q $.
+    $d z R $.
+    $d z S $.
+    $d z U $.
+    $d z V $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    stkbrco.h1 $e |- ( ph -> ( X R z <-> ( ps /\ z = V ) ) ) $.
+    stkbrco.h2 $e |- ( ph -> V e. W ) $.
+    stkbrco.h3 $e |- ( ph -> X e. S ) $.
+    stkbrco.h4 $e |- ( ph -> Y e. U ) $.
+    $( Composition with a relation that has a functional specification, used
+       to evaluate stack programs step by step.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkbrco $p |- ( ph -> ( X ( Q o. R ) Y <-> ( ps /\ V Q Y ) ) ) $=
+      ( wbr wa wex wcel wb ccom cv brcog syl2anc wceq anbi1d exbidv anass exbii
+      19.42v bitri bitrdi breq1 ceqsexgv syl anbi2d bitrd ) AJKDEUAPZJCUBZEPZUS
+      KDPZQZCRZBHKDPZQZAJFSKGSURVCTNOCJKDEFGUCUDAVCBUSHUEZVAQZCRZQZVEAVCBVFQZVA
+      QZCRZVIAVBVKCAUTVJVALUFUGVLBVGQZCRVIVKVMCBVFVAUHUIBVGCUJUKULAVHVDBAHISVHV
+      DTMVAVDCHIUSHKDUMUNUOUPUQUQ $.
+  $}
+
+  ${
+    $d z ph $.
+    $d z ps $.
+    $d z Q $.
+    $d z R $.
+    $d z S $.
+    $d z U $.
+    $d z V $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    stkbrcot.h1 $e |- ( ph -> ( X R z <-> z = V ) ) $.
+    stkbrcot.h2 $e |- ( ph -> V e. W ) $.
+    stkbrcot.h3 $e |- ( ph -> X e. S ) $.
+    stkbrcot.h4 $e |- ( ph -> Y e. U ) $.
+    $( Composition with a relation that is a function at ` X ` , used to
+       evaluate stack programs step by step, see ~ stkbrco .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkbrcot $p |- ( ph -> ( X ( Q o. R ) Y <-> V Q Y ) ) $=
+      ( wbr wa wex wcel wb bitrd ccom cv brcog syl2anc wceq anbi1d exbidv breq1
+      ceqsexgv syl ) AIJCDUAOZIBUBZDOZULJCOZPZBQZGJCOZAIERJFRUKUPSMNBIJCDEFUCUD
+      AUPULGUEZUNPZBQZUQAUOUSBAUMURUNKUFUGAGHRUTUQSLUNUQBGHULGJCUHUIUJTT $.
+  $}
+
+  ${
+    $d u v S $.
+    $d k n A $.
+    $d k n K $.
+    $d k n S $.
+    $d k n V $.
+    $d k n u v $.
+    $d k n $.
+    $d k n A $.
+    $d k n K $.
+    $d k n S $.
+    $d k n V $.
+    $d k n u $.
+    $d k n v $.
+    $( If an iterate of a partial function on ` NN0 ` at ` A ` is a
+       nonnegative integer, then so is ` A ` .  The iterate is written as in ~
+       priterval0 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkitnn0 $p |- ( ( S e. ( NN0 ^pm NN0 ) /\ A e. V /\ K e. NN0 ) -> ( (
+        seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K )
+        e. NN0 -> A e. NN0 ) ) $=
+      ( vn cn0 wcel cv cfv cc0 wi wa wceq id fveq2d eleq1d imbi1d syl vk cpm co
+      cvv cmpo csn cxp c1 caddc simpr priterval0 biimpd cdm simplr pritervalsuc
+      cseq wb simpll simpld prlempmeldm bitr4d wss wf elpmi simprd ssel nn0indd
+      syld 3impa ) DHHUBUCIZCFIZEHIEBAUDUDBJDKUEHCUFUGLUPZKZHIZCHIZMZVJVKNZGJZV
+      LKZHIZVOMLVLKZHIZVOMUAJZVLKZHIZVOMZWCUHUIUCZVLKZHIZVOMVPGUAEVRLOZVTWBVOWJ
+      VSWAHWJVRLVLWJPQRSVRWCOZVTWEVOWKVSWDHWKVRWCVLWKPQRSVRWGOZVTWIVOWLVSWHHWLV
+      RWGVLWLPQRSVREOZVTVNVOWMVSVMHWMVREVLWMPQRSVQWBVOVQWACHVQVKWACOVJVKUJABCDF
+      UKTRULVQWCHIZNZWFNZWIWEVOWPWIWDDUMZIZWEWPWIWRWPWIWDDKZHIZWRWPWHWSHWPWNWHW
+      SOVQWNWFUNABCDWCUOTRWPVJWRWTUQWPVJVKVQWNWFURUSZDWDUTTVAULWPWQHVBZWRWEMWPV
+      JXBXAVJWQHDVCXBHHDVDVETWQHWDVFTVHWOWFUJVHVGVI $.
+  $}
+
+  ${
+    $d u v S $.
+    $( The ` ( K + 1 ) ` -fold iterate at ` A ` is the ` K ` -fold iterate
+       at ` ( S `` A ) ` , see ~ priteradd .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkitsh $p |- ( ( A e. V /\ K e. NN0 ) -> ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` ( K + 1 ) ) = ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( S ` A ) } ) ) ` K ) ) $=
+      ( wcel cn0 wa c1 caddc co cvv cv cfv csn cxp cc0 cseq wceq cmpo simpr a1i
+      1nn0 priteradd syl2anc 0p1e1 fveq2i 0nn0 pritervalsuc ax-mp eqtr3i fveq2d
+      priterval0 eqtrid adantr sneqd xpeq2d seqeq3d fveq1d eqtrd ) CFGZEHGZIZEJ
+      KLBAMMBNDOUAZHCPQRSZOZEVEHJVFOZPZQZRSZOZEVEHCDOZPZQZRSZOVDVCJHGZVGVLTVBVC
+      UBVQVDUDUCABCDEJUEUFVDEVKVPVDVJVOVERVDVIVNHVDVHVMVBVHVMTVCVBVHRVFOZDOZVMR
+      JKLZVFOZVHVSVTJVFUGUHRHGWAVSTUIABCDRUJUKULVBVRCDABCDFUNUMUOUPUQURUSUTVA
+      $.
+  $}
+
+  ${
+    $( The loop ~ df-stkwhile is a relation.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhilerel $p |- Rel ( stkWhile ` G ) $=
+      ( cvv wcel cstkwhile cfv cn0 cxp wss stkwhiless relxp relss mpi syl wn c0
+      wrel rel0 wceq wb fvprc releq mpbiri pm2.61i ) ABCZADEZPZUDUEFFGZHZUFABIU
+      HUGPUFFFJUEUGKLMUDNZUFOPZQUIUEORUFUJSADTUEOUAMUBUC $.
+  $}
+
+  ${
+    $d u v S $.
+    $d a k n s t w y $.
+    $d a k n s t w y A $.
+    $d a k n s t w y G $.
+    $d a k n s t w y K $.
+    $d a k n s t w y S $.
+    $d a k n s t w y V $.
+    $d a k n s t w y Y $.
+    $d a k n s t w y ph $.
+    $d a k n s t w y u $.
+    $d a k n s t w y v $.
+    stkfor.h1 $e |- ( ph -> G e. V ) $.
+    stkfor.h2 $e |- ( ph -> S e. ( NN0 ^pm NN0 ) ) $.
+    stkfor.h3 $e |- ( ( ph /\ ( k e. NN0 /\ s e. NN0 ) ) -> ( ( ( k + 1 )
+      NCPair s ) G y <-> ( s e. dom S /\ y = ( k NCPair ( S ` s ) ) ) ) ) $.
+    $( A counting loop of stack programs:  if one step of ` G ` decreases a
+       positive top entry by one and applies the partial function ` S ` to the
+       rest of the stack, then the loop ~ df-stkwhile applies the iterate of `
+       S ` as many times as the top entry says, and is undefined if some
+       iterate is undefined.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkfor $p |- ( ( ph /\ ( K e. NN0 /\ A e. NN0 ) ) -> ( ( K NCPair A ) (
+        stkWhile ` G ) Y <-> ( ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) ,
+        ( NN0 X. { A } ) ) ` K ) e. NN0 /\ Y = ( 0 NCPair ( seq 0 ( ( u e. _V ,
+        v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) ) ) ) $=
+      ( cn0 wa cncpair cc0 wceq vt va vn vw wcel cvv cstkwhile cfv wbr cmpo csn
+      co cv cxp cseq wi stkwhilerel brrelex2i a1i ovex eleq1 mpbiri adantl wral
+      wb wal simprr simpl simprl c1 caddc id oveq1d breq1d fveq2d eleq1d oveq2d
+      eqeq2d anbi12d bibi12d albidv ralbidv cnc1st adantr 0nn0 ncpaircl syl2anc
+      simprd nc1stpair stkwhile0 syl3anc ibar bitrd priterval0 bitr4d ralrimiva
+      syl alrimiv cdm wex wne simpld peano2nn0 nn0p1nn eqnetrd stkwhilestep jca
+      cn nnne0 anbi1d exbidv anass exbii 19.42v bitri bitrdi breq1 anbi2i simpr
+      ceqsexv prlempmeldm mpbid sneqd xpeq2d seqeq3d fveq1d rspcv breq2d eqeq1d
+      cpm sylc anbi2d spvv pm5.32da stkitsh fvex stkitnn0 biimprd syld adantrd
+      pm4.71rd cbvalvw ralbii cbvralvw sylib nn0indd spcgv com12 pm5.21ndd ) AI
+      PUEZEPUEZQZQZKUFUEZIERULZKHUGUHZUIZIDCUFUFDUMFUHUJZPEUKZUNZSUOZUHZPUEZKSU
+      VBRULZTZQZUUQUUNUPUUMUUOKUUPHUQURUSUVFUUNUPUUMUVEUUNUVCUVEUUNUVDUFUESUVBR
+      UTKUVDUFVAVBVCUSUUMUUOUAUMZUUPUIZUVCUVGUVDTZQZVEZUAVFZUUNUUQUVFVEZUPUUMUU
+      KIUBUMZRULZUVGUUPUIZIUURPUVNUKZUNZSUOZUHZPUEZUVGSUVTRULZTZQZVEZUAVFZUBPVD
+      ZUVLAUUJUUKVGUUMAUUJUWGAUULVHAUUJUUKVIAUCUMZUVNRULZUVGUUPUIZUWHUVSUHZPUEZ
+      UVGSUWKRULZTZQZVEZUAVFZUBPVDSUVNRULZUVGUUPUIZSUVSUHZPUEZUVGSUWTRULZTZQZVE
+      ZUAVFZUBPVDGUMZUVNRULZUVGUUPUIZUXGUVSUHZPUEZUVGSUXJRULZTZQZVEZUAVFZUBPVDZ
+      UXGVJVKULZUVNRULZUVGUUPUIZUXRUVSUHZPUEZUVGSUYARULZTZQZVEZUAVFZUBPVDZUWGUC
+      GIUWHSTZUWQUXFUBPUYIUWPUXEUAUYIUWJUWSUWOUXDUYIUWIUWRUVGUUPUYIUWHSUVNRUYIV
+      LZVMVNUYIUWLUXAUWNUXCUYIUWKUWTPUYIUWHSUVSUYJVOZVPUYIUWMUXBUVGUYIUWKUWTSRU
+      YKVQVRVSVTWAWBUWHUXGTZUWQUXPUBPUYLUWPUXOUAUYLUWJUXIUWOUXNUYLUWIUXHUVGUUPU
+      YLUWHUXGUVNRUYLVLZVMVNUYLUWLUXKUWNUXMUYLUWKUXJPUYLUWHUXGUVSUYMVOZVPUYLUWM
+      UXLUVGUYLUWKUXJSRUYNVQVRVSVTWAWBUWHUXRTZUWQUYGUBPUYOUWPUYFUAUYOUWJUXTUWOU
+      YEUYOUWIUXSUVGUUPUYOUWHUXRUVNRUYOVLZVMVNUYOUWLUYBUWNUYDUYOUWKUYAPUYOUWHUX
+      RUVSUYPVOZVPUYOUWMUYCUVGUYOUWKUYASRUYQVQVRVSVTWAWBUWHITZUWQUWFUBPUYRUWPUW
+      EUAUYRUWJUVPUWOUWDUYRUWIUVOUVGUUPUYRUWHIUVNRUYRVLZVMVNUYRUWLUWAUWNUWCUYRU
+      WKUVTPUYRUWHIUVSUYSVOZVPUYRUWMUWBUVGUYRUWKUVTSRUYTVQVRVSVTWAWBAUXFUBPAUVN
+      PUEZQZUXEUAVUBUWSVUAUVGUWRTZQZUXDVUBUWSVUCVUDVUBHJUEZUWRPUEZUWRWCUHSTZUWS
+      VUCVEAVUEVUAMWDVUBSPUEZVUAVUFVUHVUBWEUSZVUBAVUAVUBVLWHZSUVNWFWGVUBVUHVUAV
+      UGVUIVUJSUVNWIWGHJUWRUVGWJWKVUBVUAVUCVUDVEVUJVUAVUCWLWQWMVUBUXAVUAUXCVUCV
+      UBUWTUVNPVUBVUAUWTUVNTVUJCDUVNFPWNWQZVPVUBUXBUWRUVGVUBUWTUVNSRVUKVQVRVSWO
+      WRWPAUXGPUEZQZUXQQZUXRLUMZRULZUDUMZUUPUIZUXRUURPVUOUKZUNZSUOZUHZPUEZVUQSV
+      VBRULZTZQZVEZUDVFZLPVDZUYHVUNVVHLPVUNVUOPUEZQZVVGUDVVKVURVUOFWSUEZUXGUURP
+      VUOFUHZUKZUNZSUOZUHZPUEZVUQSVVQRULZTZQZQZVVFVVKVURVVLUXGVVMRULZVUQUUPUIZQ
+      ZVWBVVKVURVUPBUMZHUIZVWFVUQUUPUIZQZBWTZVWEVVKVUEVUPPUEZVUPWCUHZSXAVURVWJV
+      EVVKAVUEVVKAVULVVKVUMUXQVVKVUNVVJVVKVLZXBZXBZXBZMWQVVKUXRPUEZVVJVWKVVKVUL
+      VWQVVKAVULVWOWHZUXGXCWQZVVKVUNVVJVWMWHZUXRVUOWFWGVVKVWLUXRSVVKVWQVVJVWLUX
+      RTVWSVWTUXRVUOWIWGVVKUXRXHUEZUXRSXAVVKVULVXAVWRUXGXDWQUXRXIWQXEBHJVUPVUQX
+      FWKVVKVWJVVLVWFVWCTZVWHQZBWTZQZVWEVVKVWJVVLVXBQZVWHQZBWTZVXEVVKVWIVXGBVVK
+      VWGVXFVWHVVKAVULVVJQZQVWGVXFVEVVKAVXIVWPVVKVULVVJVWRVWTXGXGOWQXJXKVXHVVLV
+      XCQZBWTVXEVXGVXJBVVLVXBVWHXLXMVVLVXCBXNXOXPVXDVWDVVLVWHVWDBVWCUXGVVMRUTVW
+      FVWCVUQUUPXQXTXRXPWMVVKVVLVWDVWAVVKVVLQZVWCUVGUUPUIZVVRUVGVVSTZQZVEZUAVFZ
+      VWDVWAVEZVXKVVMPUEZUXQVXPVXKVVLVXRVVKVVLXSVXKFPPYJULUEZVVLVXRVEZVVKVXSVVL
+      VVKAVXSVWPNWQZWDFVUOYAZWQYBVVKUXQVVLVVKVUMUXQVWNWHWDUXPVXPUBVVMPUVNVVMTZU
+      XOVXOUAVYCUXIVXLUXNVXNVYCUXHVWCUVGUUPVYCUVNVVMUXGRVYCVLZVQVNVYCUXKVVRUXMV
+      XMVYCUXJVVQPVYCUXGUVSVVPVYCUVRVVOUURSVYCUVQVVNPVYCUVNVVMVYDYCYDYEYFZVPVYC
+      UXLVVSUVGVYCUXJVVQSRVYEVQVRVSVTWAYGYKVXOVXQUAUDUVGVUQTZVXLVWDVXNVWAVYFUVG
+      VUQVWCUUPVYFVLZYHVYFVXMVVTVVRVYFUVGVUQVVSVYGYIYLVTYMWQYNWMVVKVVFVWAVWBVVK
+      VVCVVRVVEVVTVVKVVBVVQPVVKVVJVULVVBVVQTVWTVWRCDVUOFUXGPYOWGZVPVVKVVDVVSVUQ
+      VVKVVBVVQSRVYHVQVRVSVVKVWAVVLVVKVVRVVLVVTVVKVVRVXRVVLVVKVXSVVMUFUEZVULVVR
+      VXRUPVYAVYIVVKVUOFYPUSVWRCDVVMFUXGUFYQWKVVKVVLVXRVVKVXSVXTVYAVYBWQYRYSYTU
+      UAWMWOWRWPVVIVUPUVGUUPUIZVVCUVGVVDTZQZVEZUAVFZLPVDUYHVVHVYNLPVVGVYMUDUAVU
+      QUVGTZVURVYJVVFVYLVYOVUQUVGVUPUUPVYOVLZYHVYOVVEVYKVVCVYOVUQUVGVVDVYPYIYLV
+      TUUBUUCVYNUYGLUBPVUOUVNTZVYMUYFUAVYQVYJUXTVYLUYEVYQVUPUXSUVGUUPVYQVUOUVNU
+      XRRVYQVLZVQVNVYQVVCUYBVYKUYDVYQVVBUYAPVYQUXRVVAUVSVYQVUTUVRUURSVYQVUSUVQP
+      VYQVUOUVNVYRYCYDYEYFZVPVYQVVDUYCUVGVYQVVBUYASRVYSVQVRVSVTWAUUDXOUUEUUFWGU
+      WFUVLUBEPUVNETZUWEUVKUAVYTUVPUVHUWDUVJVYTUVOUUOUVGUUPVYTUVNEIRVYTVLZVQVNV
+      YTUWAUVCUWCUVIVYTUVTUVBPVYTIUVSUVAVYTUVRUUTUURSVYTUVQUUSPVYTUVNEWUAYCYDYE
+      YFZVPVYTUWBUVDUVGVYTUVTUVBSRWUBVQVRVSVTWAYGYKUUNUVLUVMUVKUVMUAKUFUVGKTZUV
+      HUUQUVJUVFWUCUVGKUUOUUPWUCVLZYHWUCUVIUVEUVCWUCUVGKUVDWUDYIYLVTUUGUUHWQUUI
+      $.
+  $}
+
+  ${
+    $d u v S $.
+    $d k s y $.
+    $d k s y A $.
+    $d k s y G $.
+    $d k s y K $.
+    $d k s y S $.
+    $d k s y V $.
+    $d k s y Y $.
+    $d k s y ph $.
+    $d k s y u $.
+    $d k s y v $.
+    stkfort.h1 $e |- ( ph -> G e. V ) $.
+    stkfort.h2 $e |- ( ph -> S : NN0 --> NN0 ) $.
+    stkfort.h3 $e |- ( ( ph /\ ( k e. NN0 /\ s e. NN0 ) ) -> ( ( ( k + 1 )
+      NCPair s ) G y <-> y = ( k NCPair ( S ` s ) ) ) ) $.
+    $( A counting loop of stack programs with a total step, see ~ stkfor .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkfort $p |- ( ( ph /\ ( K e. NN0 /\ A e. NN0 ) ) -> ( ( K NCPair A )
+        ( stkWhile ` G ) Y <-> Y = ( 0 NCPair ( seq 0 ( ( u e. _V , v e. _V |->
+        ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) ) ) $=
+      ( cn0 wcel wa cncpair co cstkwhile cfv wbr cvv cmpo csn cxp cc0 cseq wceq
+      cv wf cpm prlemfpm syl c1 caddc cdm simprr wb fdm eleq2d adantr biantrurd
+      mpbird bitrd stkfor simpl simprl pritercl syl3anc bitr4d ) AIPQZEPQZRZRZI
+      ESTKHUAUBUCIDCUDUDDUKFUBUEPEUFUGUHUIUBZPQZKUHVQSTUJZRVSABCDEFGHIJKLMAPPFU
+      LZFPPUMTQNFUNUOAGUKZPQZLUKZPQZRZRZWAUPUQTWCSTBUKZHUCWGWAWCFUBSTUJZWCFURZQ
+      ZWHROWFWJWHWFWJWDAWBWDUSAWJWDUTWEAWIPWCAVTWIPUJNPPFVAUOVBVCVEVDVFVGVPVRVS
+      VPVTVNVMVRVPAVTAVOVHNUOAVMVNUSAVMVNVICDEFIVJVKVDVL $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y P $.
+    $d x y Q $.
+    $d x y ph $.
+    stkeqrel.e1 $e |- ( ph -> Rel P ) $.
+    stkeqrel.e2 $e |- ( ph -> Rel Q ) $.
+    stkeqrel.e3 $e |- ( ph -> dom P C_ NN0 ) $.
+    stkeqrel.e4 $e |- ( ph -> dom Q C_ NN0 ) $.
+    stkeqrel.e5 $e |- ( ( ph /\ x e. NN0 ) -> ( x P y <-> x Q y ) ) $.
+    $( Two relations on stacks are equal if they agree on stacks, that is on
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkeqrel $p |- ( ph -> P = Q ) $=
+      ( cv cn0 wcel wbr wn wa cdm wrel adantr simpr wb releldm syl2anc ex sseld
+      syld con3d imp 2falsed pm2.61dan eqbrrdv ) ABCDEFGABKZLMZULCKZDNZULUNENZU
+      AJAUMOZPUOUPAUQUOOAUOUMAUOULDQZMZUMAUOUSAUOPDRZUOUSAUTUOFSAUOTULUNDUBUCUD
+      AURLULHUEUFUGUHAUQUPOAUPUMAUPULEQZMZUMAUPVBAUPPERZUPVBAVCUPGSAUPTULUNEUBU
+      CUDAVALULIUEUFUGUHUIUJUK $.
+  $}
+
+  ${
+    $( The domain of a loop ~ df-stkwhile consists of stacks, that is of
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhiledmss $p |- dom ( stkWhile ` G ) C_ NN0 $=
+      ( cvv wcel cstkwhile cfv cdm cn0 wss cxp stkwhiless dmss dmxpss sstrdi wn
+      syl c0 fvprc dmeqd dm0 eqtrdi 0ss eqsstrdi pm2.61i ) ABCZADEZFZGHUDUFGGIZ
+      FZGUDUEUGHUFUHHABJUEUGKOGGLMUDNZUFPGUIUFPFPUIUEPADQRSTGUAUBUC $.
+  $}
+
+  ${
+    $( Adding one to the top entry maps stacks to stacks.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkincf $p |- ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( NC2nd ` c
+        ) ) ) : NN0 --> NN0 $=
+      ( cn0 cv cnc1st cfv c1 caddc co cnc2nd cncpair cmpt eqid wcel nc1stcl syl
+      id peano2nn0 nc2ndcl ncpaircl syl2anc fmpti ) ABBACZDEZFGHZUBIEZJHZABUFKZ
+      UGLUBBMZUDBMZUEBMZUFBMUHUCBMZUIUHUHUKUHPZUBNOUCQOUHUHUJULUBROUDUESTUA $.
+  $}
+
+  ${
+    $d c A $.
+    $d c R $.
+    $( Value of the stack operation that adds one to the top entry.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkincfv $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( c e. NN0 |-> ( ( (
+        NC1st ` c ) + 1 ) NCPair ( NC2nd ` c ) ) ) ` ( A NCPair R ) ) = ( ( A +
+        1 ) NCPair R ) ) $=
+      ( cn0 wcel wa cncpair co cnc1st cfv c1 caddc cnc2nd wceq id fveq2d oveq1d
+      cvv oveq12d syl2anc cv cmpt eqid simpld simprd ncpaircl fvmptd3 nc1stpair
+      ovex a1i nc2ndpair eqtrd ) ADEZBDEZFZABGHZCDCUAZIJZKLHZUQMJZGHZUBZJUPIJZK
+      LHZUPMJZGHZAKLHZBGHUOCUPVAVFDVBRVBUCUQUPNZUSVDUTVEGVHURVCKLVHUQUPIVHOZPQV
+      HUQUPMVIPSUOUMUNUPDEUOUMUNUOOZUDZUOUMUNVJUEZABUFTVFREUOVDVEGUIUJUGUOVDVGV
+      EBGUOVCAKLUOUMUNVCANVKVLABUHTQUOUMUNVEBNVKVLABUKTSUL $.
+  $}
+
+  ${
+    $d u v c $.
+    $d c B $.
+    $d c K $.
+    $d c R $.
+    $d k n $.
+    $d k n B $.
+    $d k n K $.
+    $d k n R $.
+    $d k n c $.
+    $d k n u $.
+    $d k n v $.
+    $( Iterating the stack operation that adds one to the top entry.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkitinc $p |- ( ( B e. NN0 /\ R e. NN0 /\ K e. NN0 ) -> ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair (
+        NC2nd ` c ) ) ) ` u ) ) , ( NN0 X. { ( B NCPair R ) } ) ) ` K ) = ( ( B
+        + K ) NCPair R ) ) $=
+      ( cn0 wcel cv cfv c1 caddc co cncpair cc0 wceq id fveq2d oveq2d oveq1d vn
+      vk cvv cnc1st cnc2nd cmpt cmpo csn cseq wa eqeq12d simpld simprd ncpaircl
+      cxp syl2anc priterval0 nn0cnd addridd eqtr4d pritervalsuc eqtrd nn0addcld
+      syl stkincfv 1cnd addassd nn0indd 3impa ) CGHZDGHZEGHEBAUCUCBIFGFIZUDJKLM
+      VLUEJNMUFZJUGGCDNMZUHUOOUIZJZCELMZDNMZPZVJVKUJZUAIZVOJZCWALMZDNMZPOVOJZCO
+      LMZDNMZPUBIZVOJZCWHLMZDNMZPZWHKLMZVOJZCWMLMZDNMZPVSUAUBEWAOPZWBWEWDWGWQWA
+      OVOWQQZRWQWCWFDNWQWAOCLWRSTUKWAWHPZWBWIWDWKWSWAWHVOWSQZRWSWCWJDNWSWAWHCLW
+      TSTUKWAWMPZWBWNWDWPXAWAWMVOXAQZRXAWCWODNXAWAWMCLXBSTUKWAEPZWBVPWDVRXCWAEV
+      OXCQZRXCWCVQDNXCWAECLXDSTUKVTWEVNWGVTVNGHZWEVNPVTVJVKXEVTVJVKVTQZULZVTVJV
+      KXFUMCDUNUPABVNVMGUQVDVTWFCDNVTCVTCXGURUSTUTVTWHGHZUJZWLUJZWNWJKLMZDNMZWP
+      XJWNWKVMJZXLXJWNWIVMJZXMXJXHWNXNPXJVTXHXJXIWLXJQZULZUMZABVNVMWHVAVDXJWIWK
+      VMXJXIWLXOUMRVBXJWJGHVKXMXLPXJCWHXJVJVKXJVTXHXPULZULZXQVCXJVJVKXRUMWJDFVE
+      UPVBXJXKWODNXJCWHKXJCXSURXJWHXQURXJVFVGTVBVHVI $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack program that adds the two top entries, see ~ stkadd .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkaddbr $p |- ( ( A e. NN0 /\ B e. NN0 /\ R e. NN0 ) -> ( ( A NCPair (
+        B NCPair R ) ) ( c e. NN0 |-> ( ( ( NC1st ` c ) + ( NC1st ` ( NC2nd ` c
+        ) ) ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) Y <-> Y = ( ( A + B ) NCPair
+        R ) ) ) $=
+      ( cn0 wcel cncpair co cnc1st cnc2nd caddc wceq id ncpaircl syl2anc fveq2d
+      cfv oveq12d ovex w3a cmpt wbr simp1d simp2d simp3d stkbrmpt syl nc1stpair
+      cv wb nc2ndpair eqtrd eqeq2d bitrd ) AFGZBFGZCFGZUAZABCHIZHIZDEFEUJZJRZVB
+      KRZJRZLIZVDKRZHIZUBUCZDVAJRZVAKRZJRZLIZVKKRZHIZMZDABLIZCHIZMUSVAFGZVIVPUK
+      USUPUTFGZVSUSUPUQURUSNZUDZUSUQURVTUSUPUQURWAUEZUSUPUQURWAUFZBCOPZAUTOPVHV
+      OVADEVBVAMZVFVMVGVNHWFVCVJVEVLLWFVBVAJWFNZQWFVDVKJWFVBVAKWGQZQSWFVDVKKWHQ
+      SVFVGHTVMVNHTUGUHUSVOVRDUSVMVQVNCHUSVJAVLBLUSUPVTVJAMWBWEAUTUIPUSVLUTJRZB
+      USVKUTJUSUPVTVKUTMWBWEAUTULPZQUSUQURWIBMWCWDBCUIPUMSUSVNUTKRZCUSVKUTKWJQU
+      SUQURWKCMWCWDBCULPUMSUNUO $.
+  $}
+
+  ${
+    $d k s u v w x y z $.
+    $d k s u v w x y z c $.
+    $( Adding the two top entries of the stack is a stack program.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkadd $p |- ( c e. NN0 |-> ( ( ( NC1st ` c ) + ( NC1st ` ( NC2nd ` c )
+        ) ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) e. StkRec $=
+      ( cnc2nd cn0 cv cfv cnc1st cncpair co caddc cc0 wceq cstkrec a1i wcel wbr
+      syl cvv syl2anc ovex bitrd vx vy vz vu vv vw vk vs cmpt c1 ccom cstkwhile
+      cmin cif wtru wrel relco wfun funmpt funrel ax-mp cdm dmcoss stkwhiledmss
+      wss sstri eqid dmmptss wa simprd ncpair1st2nd eqcomd nc2ndcl oveq2d eqtrd
+      id breq1d cmpo csn cseq wb nc1stcl ncpaircl stkrecswap stkrecinc stkrecco
+      cxp jca mp2an stkrecdec wf stkincf simpld stkdecbr vex stkbrcot stkswapbr
+      syl3anc stkincbr peano2nn0 fveq2d oveq1d oveq12d fvmptd3 stkfort stkitinc
+      elexi eqeq2d 0nn0 nn0addcld stkpopbr nn0cnd addcomd stkbrmpt bitr4d mptru
+      stkeqrel stkrecpop stkrecwhile eqeltrri ) BACADZBEZFEZYAFEZYBBEZGHGHUIZAC
+      YDUJIHZYBGHZUIZUKZYFUKZACYDJKJYDUJUMHUNYBGHUIZUKZULEZUKZACYDYCIHZYEGHZUIZ
+      LYOYRKUOUAUBYOYRYOUPUOBYNUQMYRUPZUOYRURYSACYQUSYRUTVAMYOVBZCVEUOYTYNVBCBY
+      NVCYMVDVFMYRVBCVEUOACYQYRYRVGVHMUOUADZCNZVIZUUAUBDZYOOZUUDUUAFEZUUABEZFEZ
+      IHZUUGBEZGHZKZUUAUUDYROZUUCUUEUUDUUHUUFIHZUUJGHZKZUULUUCUUEUUFUUHUUJGHZGH
+      ZUUDYOOZUUPUUCUUAUURUUDYOUUCUUAUUFUUGGHZUURUUCUUTUUAUUCUUBUUTUUAKUUCUOUUB
+      UUCVPZVJZUUAVKPVLUUCUUGUUQUUFGUUCUUQUUGUUCUUGCNZUUQUUGKUUCUUBUVCUVBUUAVMP
+      ZUUGVKPVLVNVOVQUUCUUSJUUOGHZUUDBOZUUPUUCUCBYNQQUVEQUURUUDUUCUURUCDZYNOZUV
+      GJUUFUDUEQQUDDYIEVRCUUQVSWGJVTEZGHZKZUVGUVEKUUCUUCUUFCNZUUQCNZVIUVHUVKWAU
+      VAUUCUVLUVMUUCUUBUVLUVBUUAWBPZUUCUUHCNZUUJCNZUVMUUCUVCUVOUVDUUGWBPZUUCUVC
+      UVPUVDUUGVMPZUUHUUJWCRWHUUCUFUEUDUUQYIUGYMUUFQUVGUHYMQNUUCYMLYKLNZYLLNYML
+      NZYJLNZYFLNZUVSUWBYILNUWAAWDZAWEYFYIWFWIUWCYJYFWFWIAWJYKYLWFWIZXGMCCYIWKU
+      UCAWLMUUCUGDZCNZUHDZCNZVIZVIZUWEUJIHZUWGGHZUFDZYMOZUWMUWEUWGFEZUJIHZUWGBE
+      ZGHZGHZKZUWMUWEUWGYIEZGHZKUWJUWNUWKUWOUWQGHZGHZUWMYMOZUWTUWJUWLUXDUWMYMUW
+      JUWGUXCUWKGUWJUXCUWGUWJUWHUXCUWGKUWJUWFUWHUWJUUCUWIUWJVPVJZVJZUWGVKPVLVNV
+      QUWJUXEUWEUXCGHZUWMYKOZUWTUWJUCYKYLQQUXHQUXDUWMUWJUWFUXCCNZUXDUVGYLOUVGUX
+      HKWAUWJUWFUWHUXFWMZUWJUWOCNZUWQCNZUXJUWJUWHUXLUXGUWGWBPZUWJUWHUXMUXGUWGVM
+      PZUWOUWQWCRUWEUXCUVGAWNRUXHQNUWJUWEUXCGSMZUXDQNUWJUWKUXCGSMUWMQNUWJUFWOMZ
+      WPUWJUXIUWOUWEUWQGHZGHZUWMYJOZUWTUWJUCYJYFQQUXSQUXHUWMUWJUWFUXLUXMUXHUVGY
+      FOUVGUXSKWAUXKUXNUXOUWEUWOUWQUVGAWQWRUXSQNUWJUWOUXRGSMZUXPUXQWPUWJUXTUWPU
+      XRGHZUWMYFOZUWTUWJUCYFYIQQUYBQUXSUWMUWJUXLUXRCNZUXSUVGYIOUVGUYBKWAUXNUWJU
+      WFUXMUYDUXKUXOUWEUWQWCRUWOUXRUVGAWSRUYBQNUWJUWPUXRGSMUYAUXQWPUWJUWPCNZUWF
+      UXMUYCUWTWAUWJUXLUYEUXNUWOWTPUXKUXOUWPUWEUWQUWMAWQWRTTTTUWJUWSUXBUWMUWJUW
+      RUXAUWEGUWJUXAUWRUWJAUWGYHUWRCYIQYIVGYAUWGKZYGUWPYBUWQGUYFYDUWOUJIUYFYAUW
+      GFUYFVPZXAXBUYFYAUWGBUYGXAXCUXGUWRQNUWJUWPUWQGSMXDVLVNXHTXERUUCUVJUVEUVGU
+      UCUVIUUOJGUUCUVOUVPUVLUVIUUOKUVQUVRUVNUEUDUUHUUJUUFAXFWRVNXHTUVEQNUUCJUUO
+      GSMUURQNUUCUUFUUQGSMUUDQNUUCUBWOMWPUUCJCNZUUOCNZUVFUUPWAUYHUUCXIMUUCUUNCN
+      UVPUYIUUCUUHUUFUVQUVNXJUVRUUNUUJWCRJUUOUUDXKRTTUUCUUOUUKUUDUUCUUNUUIUUJGU
+      UCUUHUUFUUCUUHUVQXLUUCUUFUVNXLXMXBXHTUUCUUBUUMUULWAUVBYQUUKUUAUUDAYAUUAKZ
+      YPUUIYEUUJGUYJYDUUFYCUUHIUYJYAUUAFUYJVPZXAUYJYBUUGFUYJYAUUABUYKXAZXAXCUYJ
+      YBUUGBUYLXAXCYPYEGSUUIUUJGSXNPXOXQXPBLNYNLNZYOLNXRUVTUYMUWDYMXSVABYNWFWIX
+      T $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The step of the stack program for triangular numbers, see ~ stkstri .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkstribr $p |- ( ( A e. NN0 /\ B e. NN0 /\ R e. NN0 ) -> ( ( A NCPair
+        ( B NCPair R ) ) ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( ( (
+        NC1st ` ( NC2nd ` c ) ) + ( ( NC1st ` c ) + 1 ) ) NCPair ( NC2nd ` (
+        NC2nd ` c ) ) ) ) ) Y <-> Y = ( ( A + 1 ) NCPair ( ( B + ( A + 1 ) )
+        NCPair R ) ) ) ) $=
+      ( cn0 wcel cncpair co cnc1st cfv c1 caddc cnc2nd wceq id ncpaircl syl2anc
+      fveq2d oveq12d w3a cmpt wbr simp1d simp2d simp3d oveq1d ovex stkbrmpt syl
+      cv wb nc1stpair nc2ndpair eqtrd eqeq2d bitrd ) AFGZBFGZCFGZUAZABCHIZHIZDE
+      FEUKZJKZLMIZVDNKZJKZVFMIZVGNKZHIZHIZUBUCZDVCJKZLMIZVCNKZJKZVOMIZVPNKZHIZH
+      IZOZDALMIZBWCMIZCHIZHIZOVAVCFGZVMWBULVAURVBFGZWGVAURUSUTVAPZUDZVAUSUTWHVA
+      URUSUTWIUEZVAURUSUTWIUFZBCQRZAVBQRVLWAVCDEVDVCOZVFVOVKVTHWNVEVNLMWNVDVCJW
+      NPZSUGZWNVIVRVJVSHWNVHVQVFVOMWNVGVPJWNVDVCNWOSZSWPTWNVGVPNWQSTTVFVKHUHVOV
+      THUHUIUJVAWAWFDVAVOWCVTWEHVAVNALMVAURWHVNAOWJWMAVBUMRUGZVAVRWDVSCHVAVQBVO
+      WCMVAVQVBJKZBVAVPVBJVAURWHVPVBOWJWMAVBUNRZSVAUSUTWSBOWKWLBCUMRUOWRTVAVSVB
+      NKZCVAVPVBNWTSVAUSUTXACOWKWLBCUNRUOTTUPUQ $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y z c $.
+    $( The step of the stack program for triangular numbers:  add one to the
+       top entry and add the result to the second entry.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkstri $p |- ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( ( ( NC1st
+        ` ( NC2nd ` c ) ) + ( ( NC1st ` c ) + 1 ) ) NCPair ( NC2nd ` ( NC2nd `
+        c ) ) ) ) ) e. StkRec $=
+      ( vz cn0 cnc2nd cfv cnc1st cncpair co cmpt cstkrec wceq wtru a1i wcel wbr
+      caddc syl cvv wb ovex vx vy cv ccom c1 wrel relco funmpt funrel ax-mp cdm
+      wfun wss dmcoss eqid dmmptss wa simprd ncpair1st2nd eqcomd nc2ndcl oveq2d
+      sstri id eqtrd breq1d nc1stcl ncpaircl syl2anc stkincbr stkbrcot stkdupbr
+      vex peano2nn0 stkrotbr syl22anc stkaddbr nn0addcld stkswapbr bitrd fveq2d
+      syl3anc oveq1d oveq12d stkbrmpt bitr4d stkeqrel mptru stkrecswap stkrecco
+      stkadd mp2an stkrecrot stkrecdup stkrecinc eqeltrri ) ACAUCZDEZFEZWQFEZWR
+      DEZGHGHIZACWTWSPHXAGHIZUDZACXAFEWTWSXADEGHGHGHIZUDZACWTWQGHIZUDZACWTUEPHZ
+      WRGHZIZUDZACXIWSXIPHZXAGHZGHZIZJXLXPKLUAUBXLXPXLUFLXHXKUGMXPUFZLXPULXQACX
+      OUHXPUIUJMXLUKZCUMLXRXKUKCXHXKUNACXJXKXKUOUPVCMXPUKCUMLACXOXPXPUOUPMLUAUC
+      ZCNZUQZXSUBUCZXLOZYBXSFEZUEPHZXSDEZFEZYEPHZYFDEZGHZGHZKZXSYBXPOZYAYCYDYGY
+      IGHZGHZYBXLOZYLYAXSYOYBXLYAXSYDYFGHZYOYAYQXSYAXTYQXSKYALXTYAVDURZXSUSQUTY
+      AYFYNYDGYAYNYFYAYFCNZYNYFKYAXTYSYRXSVAQZYFUSQUTVBVEVFYAYPYEYNGHZYBXHOZYLY
+      ABXHXKRRUUARYOYBYAYDCNZYNCNZYOBUCZXKOUUEUUAKSYAXTUUCYRXSVGQZYAYGCNZYICNZU
+      UDYAYSUUGYTYFVGQZYAYSUUHYTYFVAQZYGYIVHVIZYDYNUUEAVJVIUUARNYAYEYNGTMZYORNY
+      AYDYNGTMYBRNYAUBVMMZVKYAUUBYEUUAGHZYBXFOZYLYABXFXGRRUUNRUUAYBYAYECNZUUDUU
+      AUUEXGOUUEUUNKSYAUUCUUPUUFYDVNQZUUKYEYNUUEAVLVIUUNRNYAYEUUAGTMZUULUUMVKYA
+      UUOYGYEYEYIGHZGHZGHZYBXDOZYLYABXDXERRUVARUUNYBYAUUPUUPUUGUUHUUNUUEXEOUUEU
+      VAKSUUQUUQUUIUUJYEYEYGYIUUEAVOVPUVARNYAYGUUTGTMZUURUUMVKYAUVBYHUUSGHZYBXB
+      OZYLYABXBXCRRUVDRUVAYBYAUUGUUPUUSCNZUVAUUEXCOUUEUVDKSUUIUUQYAUUPUUHUVFUUQ
+      UUJYEYIVHVIYGYEUUSUUEAVQWBUVDRNYAYHUUSGTMUVCUUMVKYAYHCNUUPUUHUVEYLSYAYGYE
+      UUIUUQVRUUQUUJYHYEYIYBAVSWBVTVTVTVTVTYAXTYMYLSYRXOYKXSYBAWQXSKZXIYEXNYJGU
+      VGWTYDUEPUVGWQXSFUVGVDZWAWCZUVGXMYHXAYIGUVGWSYGXIYEPUVGWRYFFUVGWQXSDUVHWA
+      ZWAUVIWDUVGWRYFDUVJWAWDWDXIXNGTYEYJGTWEQWFWGWHXHJNZXKJNXLJNXFJNZXGJNUVKXD
+      JNZXEJNUVLXBJNXCJNUVMAWIAWKXBXCWJWLAWMXDXEWJWLAWNXFXGWJWLAWOXHXKWJWLWP $.
+  $}
+
+  ${
+    $( The step ~ stkstri maps stacks to stacks.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkstrif $p |- ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( ( (
+        NC1st ` ( NC2nd ` c ) ) + ( ( NC1st ` c ) + 1 ) ) NCPair ( NC2nd ` (
+        NC2nd ` c ) ) ) ) ) : NN0 --> NN0 $=
+      ( cn0 cv cnc1st cfv c1 caddc co cnc2nd cncpair cmpt eqid wcel nc1stcl syl
+      id peano2nn0 nc2ndcl ncpaircl syl2anc nn0addcld fmpti ) ABBACZDEZFGHZUCIE
+      ZDEZUEGHZUFIEZJHZJHZABUKKZULLUCBMZUEBMZUJBMZUKBMUMUDBMZUNUMUMUPUMPZUCNOUD
+      QOZUMUHBMUIBMZUOUMUGUEUMUFBMZUGBMUMUMUTUQUCROZUFNOURUAUMUTUSVAUFROUHUISTU
+      EUJSTUB $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c R $.
+    $( Value of the step ~ stkstri .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkstrifv $p |- ( ( A e. NN0 /\ B e. NN0 /\ R e. NN0 ) -> ( ( c e. NN0
+        |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( ( ( NC1st ` ( NC2nd ` c ) ) + ( (
+        NC1st ` c ) + 1 ) ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ` ( A NCPair
+        ( B NCPair R ) ) ) = ( ( A + 1 ) NCPair ( ( B + ( A + 1 ) ) NCPair R )
+        ) ) $=
+      ( cn0 wcel cncpair co cnc1st cfv c1 caddc cnc2nd cvv wceq oveq12d syl2anc
+      id fveq2d eqtrd w3a cv cmpt eqid oveq1d simp1d simp2d simp3d ncpaircl a1i
+      ovex fvmptd3 nc1stpair nc2ndpair ) AEFZBEFZCEFZUAZABCGHZGHZDEDUBZIJZKLHZV
+      AMJZIJZVCLHZVDMJZGHZGHZUCZJUTIJZKLHZUTMJZIJZVLLHZVMMJZGHZGHZAKLHZBVSLHZCG
+      HZGHURDUTVIVREVJNVJUDVAUTOZVCVLVHVQGWBVBVKKLWBVAUTIWBRZSUEZWBVFVOVGVPGWBV
+      EVNVCVLLWBVDVMIWBVAUTMWCSZSWDPWBVDVMMWESPPURUOUSEFZUTEFURUOUPUQURRZUFZURU
+      PUQWFURUOUPUQWGUGZURUOUPUQWGUHZBCUIQZAUSUIQVRNFURVLVQGUKUJULURVLVSVQWAGUR
+      VKAKLURUOWFVKAOWHWKAUSUMQUEZURVOVTVPCGURVNBVLVSLURVNUSIJZBURVMUSIURUOWFVM
+      USOWHWKAUSUNQZSURUPUQWMBOWIWJBCUMQTWLPURVPUSMJZCURVMUSMWNSURUPUQWOCOWIWJB
+      CUNQTPPT $.
+  $}
+
+  ${
+    $d u v c $.
+    $d c K $.
+    $d c R $.
+    $d k n $.
+    $d k n K $.
+    $d k n R $.
+    $d k n c $.
+    $d k n u $.
+    $d k n v $.
+    $( Iterating the step ~ stkstri from two zeros gives the counter and the
+       triangular number.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkitstri $p |- ( ( R e. NN0 /\ K e. NN0 ) -> ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( ( ( NC1st `
+        ( NC2nd ` c ) ) + ( ( NC1st ` c ) + 1 ) ) NCPair ( NC2nd ` ( NC2nd ` c
+        ) ) ) ) ) ` u ) ) , ( NN0 X. { ( 0 NCPair ( 0 NCPair R ) ) } ) ) ` K )
+        = ( K NCPair ( ( ( K + 1 ) _C 2 ) NCPair R ) ) ) $=
+      ( cn0 wcel cv cfv c1 caddc co cncpair cc0 c2 cbc wceq id fveq2d oveq1d vn
+      vk cvv cnc1st cnc2nd cmpt cmpo csn cxp cseq oveq12d eqeq12d 0nn0 ncpaircl
+      a1i syl2anc priterval0 syl ncpairtri ax-mp cn 2nn bc0k oveq1i 00id oveq2i
+      eqtri eqtr4d wa simpld simprd pritervalsuc eqtrd peano2nn0 bccl stkstrifv
+      cz 2z syl3anc eqcomd oveq2d nn0indd ancoms ) DFGZCFGZDBAUCUCBHEFEHZUDIJKL
+      ZWFUEIZUDIWGKLWHUEIMLMLUFZIUGFNNCMLZMLZUHUINUJZIZDDJKLZOPLZCMLZMLZQZWEWDW
+      RWEUAHZWLIZWSWSJKLZOPLZCMLZMLZQNWLIZNNJKLZOPLZCMLZMLZQUBHZWLIZXJXJJKLZOPL
+      ZCMLZMLZQZXLWLIZXLXLJKLZOPLZCMLZMLZQWRUAUBDWSNQZWTXEXDXIYBWSNWLYBRZSYBWSN
+      XCXHMYCYBXBXGCMYBXAXFOPYBWSNJKYCTTTUKULWSXJQZWTXKXDXOYDWSXJWLYDRZSYDWSXJX
+      CXNMYEYDXBXMCMYDXAXLOPYDWSXJJKYETTTUKULWSXLQZWTXQXDYAYFWSXLWLYFRZSYFWSXLX
+      CXTMYGYFXBXSCMYFXAXROPYFWSXLJKYGTTTUKULWSDQZWTWMXDWQYHWSDWLYHRZSYHWSDXCWP
+      MYIYHXBWOCMYHXAWNOPYHWSDJKYITTTUKULWEXEWKXIWEWKFGZXEWKQWENFGZWJFGZYJYKWEU
+      MUOZWEYKWEYLYMWERNCUNUPNWJUNUPABWKWIFUQURXIWKQWEXHWJNMXGNCMXGNNKLZNXGNOPL
+      ZNKLZYNYKXGYPQUMNUSUTYONNKOVAGYONQVBOVCUTVDVGVEVGVDVFUOVHWEXJFGZVIZXPVIZX
+      QXLXMXLKLZCMLZMLZYAYSXQXOWIIZUUBYSXQXKWIIZUUCYSYQXQUUDQYSWEYQYSYRXPYSRZVJ
+      ZVKZABWKWIXJVLURYSXKXOWIYSYRXPUUEVKSVMYSYQXMFGZWEUUCUUBQUUGYSXLFGZOVQGZUU
+      HYSYQUUIUUGXJVNURZUUJYSVRUOOXLVOUPYSWEYQUUFVJXJXMCEVPVSVMYSUUAXTXLMYSYTXS
+      CMYSXSYTYSUUIXSYTQUUKXLUSURVTTWAVMWBWCWC $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack program for triangular numbers, see ~ stktri .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stktribr $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( A NCPair R ) ( c e.
+        NN0 |-> ( ( ( ( NC1st ` c ) + 1 ) _C 2 ) NCPair ( NC2nd ` c ) ) ) Y <->
+        Y = ( ( ( A + 1 ) _C 2 ) NCPair R ) ) ) $=
+      ( cn0 wcel cncpair co cnc1st cfv c1 caddc c2 cbc cnc2nd id syl2anc fveq2d
+      wceq oveq1d wa cv cmpt wbr wb simpld simprd ncpaircl oveq12d stkbrmpt syl
+      ovex nc1stpair nc2ndpair eqeq2d bitrd ) AEFZBEFZUAZABGHZCDEDUBZIJZKLHZMNH
+      ZVAOJZGHZUCUDZCUTIJZKLHZMNHZUTOJZGHZSZCAKLHZMNHZBGHZSUSUTEFZVGVMUEUSUQURV
+      QUSUQURUSPZUFZUSUQURVRUGZABUHQVFVLUTCDVAUTSZVDVJVEVKGWAVCVIMNWAVBVHKLWAVA
+      UTIWAPZRTTWAVAUTOWBRUIVDVEGULVJVKGULUJUKUSVLVPCUSVJVOVKBGUSVIVNMNUSVHAKLU
+      SUQURVHASVSVTABUMQTTUSUQURVKBSVSVTABUNQUIUOUP $.
+  $}
+
+  ${
+    $d k s u v w x y z $.
+    $d k s u v w x y z c $.
+    $( Replacing the top entry ` n ` by the triangular number ` ( ( n + 1 )
+       _C 2 ) ` is a stack program.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktri $p |- ( c e. NN0 |-> ( ( ( ( NC1st ` c ) + 1 ) _C 2 ) NCPair (
+        NC2nd ` c ) ) ) e. StkRec $=
+      ( vz cnc2nd ccom cn0 cfv cncpair co cc0 wceq cstkrec a1i wcel wbr syl cvv
+      wb syl2anc ovex bitrd vx vy vu vv vw vk vs cv cnc1st cmpt caddc cstkwhile
+      c1 cmin cif c2 cbc wtru wrel relco wfun funmpt funrel cdm wss dmcoss eqid
+      ax-mp dmmptss sstri wa simprd ncpair1st2nd eqcomd breq1d nc1stcl ncpaircl
+      id nc2ndcl stkpushbr vex stkbrcot 0nn0 stkrotbr syl22anc cmpo csn cxp jca
+      stkrecrot stkstri stkrecco mp2an stkrecdec elexi wf stkstrif oveq2d eqtrd
+      cseq simpld stkdecbr stkstribr syl3anc peano2nn0 nn0addcld fveq2d oveq12d
+      oveq1d fvmptd3 eqeq2d stkfort stkitstri stkpopbr stkbrmpt bitr4d stkeqrel
+      cz 2z bccl mptru stkrecpop stkrecwhile stkrecpush eqeltrri ) CCDZAEAUHZCF
+      ZCFZUIFYGUIFZYHUIFZYICFGHGHGHUJZAEYJUMUKHZYKYMUKHZYIGHZGHZUJZDZYLDZYLDZAE
+      YJIJIYJUMUNHUOYHGHUJZDZULFZDZYLDZAEIYGGHZUJZDZUUGDZAEYMUPUQHZYHGHZUJZKUUI
+      UULJURUAUBUUIUULUUIUSURUUHUUGUTLUULUSZURUULVAUUMAEUUKVBUULVCVHLUUIVDZEVEU
+      RUUNUUGVDEUUHUUGVFAEUUFUUGUUGVGVIVJLUULVDEVEURAEUUKUULUULVGVILURUAUHZEMZV
+      KZUUOUBUHZUUINZUURUUOUIFZUMUKHZUPUQHZUUOCFZGHZJZUUOUURUULNZUUQUUSUUTUVCGH
+      ZUURUUINZUVEUUQUUOUVGUURUUIUUQUVGUUOUUQUUPUVGUUOJUUQURUUPUUQVRZVLZUUOVMOV
+      NVOUUQUVHIUVGGHZUURUUHNZUVEUUQBUUHUUGPPUVKPUVGUURUUQUVGEMZUVGBUHZUUGNUVNU
+      VKJQUUQUUTEMZUVCEMZUVMUUQUUPUVOUVJUUOVPOZUUQUUPUVPUVJUUOVSOZUUTUVCVQRZUVG
+      UVNAVTOUVKPMUUQIUVGGSLZUVGPMUUQUUTUVCGSLUURPMUUQUBWALZWBUUQUVLIUVKGHZUURU
+      UENZUVEUUQBUUEUUGPPUWBPUVKUURUUQUVKEMZUVKUVNUUGNUVNUWBJQUUQIEMZUVMUWDUWEU
+      UQWCLZUVSIUVGVQRUVKUVNAVTOUWBPMUUQIUVKGSLZUVTUWAWBUUQUWCUUTIIUVCGHZGHZGHZ
+      UURUUDNZUVEUUQBUUDYLPPUWJPUWBUURUUQUWEUWEUVOUVPUWBUVNYLNUVNUWJJQUWFUWFUVQ
+      UVRIIUUTUVCUVNAWDWEUWJPMUUQUUTUWIGSLZUWGUWAWBUUQUWKIUUTUVDGHZGHZUURYFNZUV
+      EUUQBYFUUCPPUWNPUWJUURUUQUWJUVNUUCNZUVNIUUTUCUDPPUCUHYQFWFEUWIWGWHIWTFZGH
+      ZJZUVNUWNJUUQUUQUVOUWIEMZVKUWPUWSQUVIUUQUVOUWTUVQUUQUWEUWHEMZUWTUWFUUQUWE
+      UVPUXAUWFUVRIUVCVQRIUWHVQRWIUUQUEUDUCUWIYQUFUUBUUTPUVNUGUUBPMUUQUUBKYTKMZ
+      UUAKMUUBKMZYSKMZYLKMZUXBYRKMZUXEUXDUXEYQKMUXFAWJZAWKYLYQWLWMUXGYRYLWLWMUX
+      GYSYLWLWMAWNYTUUAWLWMZWOLEEYQWPUUQAWQLUUQUFUHZEMZUGUHZEMZVKZVKZUXIUMUKHZU
+      XKGHZUEUHZUUBNZUXQUXIUXKUIFZUMUKHZUXKCFZUIFZUXTUKHZUYACFZGHZGHZGHZJZUXQUX
+      IUXKYQFZGHZJUXNUXRUXOUXSUYBUYDGHZGHZGHZUXQUUBNZUYHUXNUXPUYMUXQUUBUXNUXKUY
+      LUXOGUXNUXKUXSUYAGHZUYLUXNUYOUXKUXNUXLUYOUXKJUXNUXJUXLUXNUUQUXMUXNVRVLZVL
+      ZUXKVMOVNUXNUYAUYKUXSGUXNUYKUYAUXNUYAEMZUYKUYAJUXNUXLUYRUYQUXKVSOZUYAVMOV
+      NWRWSWRVOUXNUYNUXIUYLGHZUXQYTNZUYHUXNBYTUUAPPUYTPUYMUXQUXNUXJUYLEMZUYMUVN
+      UUANUVNUYTJQUXNUXJUXLUYPXAZUXNUXSEMZUYKEMZVUBUXNUXLVUDUYQUXKVPOZUXNUYBEMZ
+      UYDEMZVUEUXNUYRVUGUYSUYAVPOZUXNUYRVUHUYSUYAVSOZUYBUYDVQRUXSUYKVQRUXIUYLUV
+      NAXBRUYTPMUXNUXIUYLGSLZUYMPMUXNUXOUYLGSLUXQPMUXNUEWALZWBUXNVUAUYBUXIUXSUY
+      DGHGHZGHZUXQYSNZUYHUXNBYSYLPPVUNPUYTUXQUXNUXJVUDVUGVUHUYTUVNYLNUVNVUNJQVU
+      CVUFVUIVUJUXIUXSUYBUYDUVNAWDWEVUNPMUXNUYBVUMGSLZVUKVULWBUXNVUOUXSUYBUXIUY
+      DGHZGHZGHZUXQYRNZUYHUXNBYRYLPPVUSPVUNUXQUXNVUGUXJVUDVUHVUNUVNYLNUVNVUSJQV
+      UIVUCVUFVUJUYBUXIUXSUYDUVNAWDWEVUSPMUXNUXSVURGSLZVUPVULWBUXNVUTUXTUYCVUQG
+      HZGHZUXQYLNZUYHUXNBYLYQPPVVCPVUSUXQUXNVUDVUGVUQEMZVUSUVNYQNUVNVVCJQVUFVUI
+      UXNUXJVUHVVEVUCVUJUXIUYDVQRUXSUYBVUQUVNAXCXDVVCPMUXNUXTVVBGSLVVAVULWBUXNU
+      XTEMZUYCEMUXJVUHVVDUYHQUXNVUDVVFVUFUXSXEOZUXNUYBUXTVUIVVGXFVUCVUJUXTUYCUX
+      IUYDUXQAWDWETTTTTUXNUYGUYJUXQUXNUYFUYIUXIGUXNUYIUYFUXNAUXKYPUYFEYQPYQVGYG
+      UXKJZYMUXTYOUYEGVVHYJUXSUMUKVVHYGUXKUIVVHVRZXGXIZVVHYNUYCYIUYDGVVHYKUYBYM
+      UXTUKVVHYHUYAUIVVHYGUXKCVVIXGZXGVVJXHVVHYHUYACVVKXGXHXHUYQUYFPMUXNUXTUYEG
+      SLXJVNWRXKTXLRUUQUWRUWNUVNUUQUWQUWMIGUUQUVPUVOUWQUWMJUVRUVQUDUCUVCUUTAXMR
+      WRXKTUWNPMUUQIUWMGSLZUWLUWAWBUUQUWOUWMUURCNZUVEUUQBCCPPUWMPUWNUURUUQUWEUW
+      MEMZUWNUVNCNUVNUWMJQUWFUUQUVOUVDEMZVVNUVQUUQUVBEMZUVPVVOUUQUVAEMZUPXRMZVV
+      PUUQUVOVVQUVQUUTXEOVVRUUQXSLUPUVAXTRUVRUVBUVCVQRZUUTUVDVQRIUWMUVNXNRUWMPM
+      UUQUUTUVDGSLVVLUWAWBUUQUVOVVOVVMUVEQUVQVVSUUTUVDUURXNRTTTTTTUUQUUPUVFUVEQ
+      UVJUUKUVDUUOUURAYGUUOJZUUJUVBYHUVCGVVTYMUVAUPUQVVTYJUUTUMUKVVTYGUUOUIVVTV
+      RZXGXIXIVVTYGUUOCVWAXGXHUUJYHGSUVBUVCGSXOOXPXQYAUUHKMZUUGKMZUUIKMUUEKMZVW
+      CVWBUUDKMZUXEVWDYFKMZUUCKMZVWECKMZVWHVWFYBYBCCWLWMUXCVWGUXHUUBYCVHYFUUCWL
+      WMUXGUUDYLWLWMAYDZUUEUUGWLWMVWIUUHUUGWLWMYE $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack program that pairs the two top entries, see ~ stkpair .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkpairbr $p |- ( ( A e. NN0 /\ B e. NN0 /\ R e. NN0 ) -> ( ( A NCPair
+        ( B NCPair R ) ) ( c e. NN0 |-> ( ( ( NC1st ` c ) NCPair ( NC1st ` (
+        NC2nd ` c ) ) ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) Y <-> Y = ( ( A
+        NCPair B ) NCPair R ) ) ) $=
+      ( cn0 wcel cncpair cnc1st cfv cnc2nd wceq ncpaircl syl2anc fveq2d oveq12d
+      co id ovex nc1stpair w3a cv cmpt wbr wb simp1d simp2d simp3d stkbrmpt syl
+      nc2ndpair eqtrd eqeq2d bitrd ) AFGZBFGZCFGZUAZABCHQZHQZDEFEUBZIJZVAKJZIJZ
+      HQZVCKJZHQZUCUDZDUTIJZUTKJZIJZHQZVJKJZHQZLZDABHQZCHQZLURUTFGZVHVOUEURUOUS
+      FGZVRURUOUPUQURRZUFZURUPUQVSURUOUPUQVTUGZURUOUPUQVTUHZBCMNZAUSMNVGVNUTDEV
+      AUTLZVEVLVFVMHWEVBVIVDVKHWEVAUTIWERZOWEVCVJIWEVAUTKWFOZOPWEVCVJKWGOPVEVFH
+      SVLVMHSUIUJURVNVQDURVLVPVMCHURVIAVKBHURUOVSVIALWAWDAUSTNURVKUSIJZBURVJUSI
+      URUOVSVJUSLWAWDAUSUKNZOURUPUQWHBLWBWCBCTNULPURVMUSKJZCURVJUSKWIOURUPUQWJC
+      LWBWCBCUKNULPUMUN $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y z c $.
+    $( Replacing the two top entries by their Cantor pair is a stack
+       program.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkpair $p |- ( c e. NN0 |-> ( ( ( NC1st ` c ) NCPair ( NC1st ` ( NC2nd
+        ` c ) ) ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) e. StkRec $=
+      ( vz cn0 cnc1st cfv cnc2nd co cncpair cmpt cstkrec wceq wtru a1i wcel wbr
+      syl cvv wb ovex bitrd vx vy cv caddc c1 cbc ccom wrel relco funmpt funrel
+      c2 wfun ax-mp cdm wss dmcoss eqid dmmptss sstri wa id simprd ncpair1st2nd
+      eqcomd nc2ndcl oveq2d eqtrd breq1d nc1stcl stkswapbr syl3anc vex stkbrcot
+      ncpaircl stkdupbr stkrotbr syl22anc stkaddbr nn0addcld stktribr peano2nn0
+      syl2anc cz 2z bccl ncpairval oveq1d eqeq2d fveq2d oveq12d stkbrmpt bitr4d
+      stkeqrel mptru stkadd stktri stkrecco mp2an stkrecrot stkrecswap eqeltrri
+      stkrecdup ) ACAUCZDEZXDFEZDEZUDGXFFEZHGIZACXEUEUDGULUFGXFHGIZUGZXIUGZACXH
+      DEXEXGXHFEHGHGHGIZUGZACXEXDHGIZUGZACXGXEXHHGHGZIZUGZACXEXGHGZXHHGZIZJXSYB
+      KLUAUBXSYBXSUHLXPXRUIMYBUHZLYBUMYCACYAUJYBUKUNMXSUOZCUPLYDXRUOCXPXRUQACXQ
+      XRXRURUSUTMYBUOCUPLACYAYBYBURUSMLUAUCZCNZVAZYEUBUCZXSOZYHYEDEZYEFEZDEZHGZ
+      YKFEZHGZKZYEYHYBOZYGYIYHYJYLUDGZUEUDGZULUFGZYLUDGZYNHGZKZYPYGYIYJYLYNHGZH
+      GZYHXSOZUUCYGYEUUEYHXSYGYEYJYKHGZUUEYGUUGYEYGYFUUGYEKYGLYFYGVBVCZYEVDPVEY
+      GYKUUDYJHYGUUDYKYGYKCNZUUDYKKYGYFUUIUUHYEVFPZYKVDPVEVGVHVIYGUUFYLYJYNHGZH
+      GZYHXPOZUUCYGBXPXRQQUULQUUEYHYGYJCNZYLCNZYNCNZUUEBUCZXROUUQUULKRYGYFUUNUU
+      HYEVJPZYGUUIUUOUUJYKVJPZYGUUIUUPUUJYKVFPZYJYLYNUUQAVKVLUULQNYGYLUUKHSMZUU
+      EQNYGYJUUDHSMYHQNYGUBVMMZVNYGUUMYLUULHGZYHXNOZUUCYGBXNXOQQUVCQUULYHYGUUOU
+      UKCNZUULUUQXOOUUQUVCKRUUSYGUUNUUPUVEUURUUTYJYNVOWCYLUUKUUQAVPWCUVCQNYGYLU
+      ULHSMZUVAUVBVNYGUVDYJYLUUDHGZHGZYHXLOZUUCYGBXLXMQQUVHQUVCYHYGUUOUUOUUNUUP
+      UVCUUQXMOUUQUVHKRUUSUUSUURUUTYLYLYJYNUUQAVQVRUVHQNYGYJUVGHSMZUVFUVBVNYGUV
+      IYRUUDHGZYHXKOZUUCYGBXKXIQQUVKQUVHYHYGUUNUUOUUDCNZUVHUUQXIOUUQUVKKRUURUUS
+      YGUUOUUPUVMUUSUUTYLYNVOWCZYJYLUUDUUQAVSVLUVKQNYGYRUUDHSMZUVJUVBVNYGUVLYTU
+      UDHGZYHXIOZUUCYGBXIXJQQUVPQUVKYHYGYRCNZUVMUVKUUQXJOUUQUVPKRYGYJYLUURUUSVT
+      ZUVNYRUUDUUQAWAWCUVPQNYGYTUUDHSMUVOUVBVNYGYTCNZUUOUUPUVQUUCRYGYSCNZULWDNZ
+      UVTYGUVRUWAUVSYRWBPUWBYGWEMULYSWFWCUUSUUTYTYLYNYHAVSVLTTTTTTYGUUBYOYHYGUU
+      AYMYNHYGYMUUAYGUUNUUOYMUUAKUURUUSYJYLWGWCVEWHWITYGYFYQYPRUUHYAYOYEYHAXDYE
+      KZXTYMXHYNHUWCXEYJXGYLHUWCXDYEDUWCVBZWJUWCXFYKDUWCXDYEFUWDWJZWJWKUWCXFYKF
+      UWEWJWKXTXHHSYMYNHSWLPWMWNWOXPJNZXRJNXSJNXNJNZXOJNUWFXLJNZXMJNUWGXKJNZXIJ
+      NZUWHUWJXJJNUWIAWPZAWQXIXJWRWSUWKXKXIWRWSAWTXLXMWRWSAXCXNXOWRWSAXAXPXRWRW
+      SXB $.
+  $}
+
+  ${
+    $( The loop ~ df-stkwhile does nothing at a stack with top zero.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhilez $p |- ( ( G e. V /\ S e. NN0 ) -> ( ( 0 NCPair S ) ( stkWhile
+        ` G ) Y <-> Y = ( 0 NCPair S ) ) ) $=
+      ( wcel cn0 wa cc0 cncpair co cnc1st cfv wceq cstkwhile wbr wb simpld 0nn0
+      id syl2anc a1i simprd ncpaircl nc1stpair stkwhile0 syl3anc ) BCEZAFEZGZUG
+      HAIJZFEZUJKLHMZUJDBNLODUJMPUIUGUHUISZQUIHFEZUHUKUNUIRUAZUIUGUHUMUBZHAUCTU
+      IUNUHULUOUPHAUDTBCUJDUEUF $.
+  $}
+
+  ${
+    $d z G $.
+    $d z S $.
+    $d z T $.
+    $d z V $.
+    $d z W $.
+    $d z Y $.
+    $d z ph $.
+    stkwhile1.h1 $e |- ( ph -> G e. W ) $.
+    stkwhile1.h2 $e |- ( ph -> T e. NN ) $.
+    stkwhile1.h3 $e |- ( ph -> S e. NN0 ) $.
+    stkwhile1.h4 $e |- ( ph -> V e. NN0 ) $.
+    stkwhile1.h5 $e |- ( ph -> ( ( T NCPair S ) G z <-> z = ( 0 NCPair V ) ) )
+      $.
+    $( A loop ~ df-stkwhile whose body clears a nonzero top entry runs once.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhile1 $p |- ( ph -> ( ( T NCPair S ) ( stkWhile ` G ) Y <-> Y = ( 0
+        NCPair V ) ) ) $=
+      ( cncpair wbr cc0 wceq wcel cn0 syl2anc co cstkwhile cfv cv wa wex cnc1st
+      wne wb cn nnnn0 syl ncpaircl nc1stpair nnne0 eqnetrd stkwhilestep syl3anc
+      anbi1d exbidv ovex breq1 ceqsexv bitrdi bitrd stkwhilez ) ADCNUAZHEUBUCZO
+      ZPFNUAZHVHOZHVJQZAVIVGBUDZEOZVMHVHOZUEZBUFZVKAEGRZVGSRZVGUGUCZPUHVIVQUIIA
+      DSRZCSRZVSADUJRZWAJDUKULZKDCUMTAVTDPAWAWBVTDQWDKDCUNTAWCDPUHJDUOULUPBEGVG
+      HUQURAVQVMVJQZVOUEZBUFVKAVPWFBAVNWEVOMUSUTVOVKBVJPFNVAVMVJHVHVBVCVDVEAVRF
+      SRVKVLUIILFEGHVFTVE $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The step of the enumeration of pairs, see ~ stkenum .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkenumbr $p |- ( ( A e. NN0 /\ B e. NN0 /\ R e. NN0 ) -> ( ( A NCPair
+        ( B NCPair R ) ) ( c e. NN0 |-> ( if ( ( NC1st ` c ) = 0 , ( ( NC1st `
+        ( NC2nd ` c ) ) + 1 ) , ( ( NC1st ` c ) - 1 ) ) NCPair ( if ( ( NC1st `
+        c ) = 0 , 0 , ( ( NC1st ` ( NC2nd ` c ) ) + 1 ) ) NCPair ( NC2nd ` (
+        NC2nd ` c ) ) ) ) ) Y <-> Y = ( if ( A = 0 , ( B + 1 ) , ( A - 1 ) )
+        NCPair ( if ( A = 0 , 0 , ( B + 1 ) ) NCPair R ) ) ) ) $=
+      ( cn0 wcel cncpair co cnc1st cfv cc0 wceq cnc2nd c1 caddc cmin cif fveq2d
+      syl2anc w3a cv cmpt wbr wb id simp1d simp2d simp3d ncpaircl eqeq1d oveq1d
+      ifbieq12d eqidd oveq12d ovex stkbrmpt syl nc1stpair nc2ndpair eqtrd bitrd
+      eqeq2d ) AFGZBFGZCFGZUAZABCHIZHIZDEFEUBZJKZLMZVJNKZJKZOPIZVKOQIZRZVLLVORZ
+      VMNKZHIZHIZUCUDZDVIJKZLMZVINKZJKZOPIZWCOQIZRZWDLWGRZWENKZHIZHIZMZDALMZBOP
+      IZAOQIZRZWOLWPRZCHIZHIZMVGVIFGZWBWNUEVGVDVHFGZXBVGVDVEVFVGUFZUGZVGVEVFXCV
+      GVDVEVFXDUHZVGVDVEVFXDUIZBCUJTZAVHUJTWAWMVIDEVJVIMZVQWIVTWLHXIVLWDVOVPWGW
+      HXIVKWCLXIVJVIJXIUFZSZUKZXIVNWFOPXIVMWEJXIVJVINXJSZSULZXIVKWCOQXKULUMXIVR
+      WJVSWKHXIVLWDLVOLWGXLXILUNXNUMXIVMWENXMSUOUOVQVTHUPWIWLHUPUQURVGWMXADVGWI
+      WRWLWTHVGWDWOWGWHWPWQVGWCALVGVDXCWCAMXEXHAVHUSTZUKZVGWFBOPVGWFVHJKZBVGWEV
+      HJVGVDXCWEVHMXEXHAVHUTTZSVGVEVFXQBMXFXGBCUSTVAULZVGWCAOQXOULUMVGWJWSWKCHV
+      GWDWOLWGLWPXPVGLUNXSUMVGWKVHNKZCVGWEVHNXRSVGVEVFXTCMXFXGBCUTTVAUOUOVCVB
+      $.
+  $}
+
+  ${
+    $( The step ~ stkenum maps stacks to stacks.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkenumf $p |- ( c e. NN0 |-> ( if ( ( NC1st ` c ) = 0 , ( ( NC1st ` (
+        NC2nd ` c ) ) + 1 ) , ( ( NC1st ` c ) - 1 ) ) NCPair ( if ( ( NC1st ` c
+        ) = 0 , 0 , ( ( NC1st ` ( NC2nd ` c ) ) + 1 ) ) NCPair ( NC2nd ` (
+        NC2nd ` c ) ) ) ) ) : NN0 --> NN0 $=
+      ( cn0 cv cnc1st cfv cc0 wceq cnc2nd c1 co cif cncpair nc2ndcl syl nc1stcl
+      wcel adantr ifclda ncpaircl syl2anc caddc cmin cmpt id peano2nn0 wn wa cn
+      eqid wne simpr neqned elnnne0 sylanbrc nnm1nn0 0nn0 a1i fmpti ) ABBACZDEZ
+      FGZUSHEZDEZIUAJZUTIUBJZKZVAFVDKZVBHEZLJZLJZABVJUCZVKUIUSBPZVFBPVIBPZVJBPV
+      LVAVDVEBVLVDBPZVAVLVCBPZVNVLVBBPZVOVLVLVPVLUDZUSMNZVBONVCUENZQVLVAUFZUGZU
+      TUHPZVEBPWAUTBPZUTFUJWBVLWCVTVLVLWCVQUSONQWAUTFVLVTUKULUTUMUNUTUONRVLVGBP
+      VHBPZVMVLVAFVDBVLFBPZVAWEVLUPUQQVLVNVTVSQRVLVPWDVRVBMNVGVHSTVFVISTUR $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c R $.
+    $( Value of the step ~ stkenum .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkenumfv $p |- ( ( A e. NN0 /\ B e. NN0 /\ R e. NN0 ) -> ( ( c e. NN0
+        |-> ( if ( ( NC1st ` c ) = 0 , ( ( NC1st ` ( NC2nd ` c ) ) + 1 ) , ( (
+        NC1st ` c ) - 1 ) ) NCPair ( if ( ( NC1st ` c ) = 0 , 0 , ( ( NC1st ` (
+        NC2nd ` c ) ) + 1 ) ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ` ( A
+        NCPair ( B NCPair R ) ) ) = ( if ( A = 0 , ( B + 1 ) , ( A - 1 ) )
+        NCPair ( if ( A = 0 , 0 , ( B + 1 ) ) NCPair R ) ) ) $=
+      ( cn0 wcel cncpair co cnc1st cfv cc0 wceq cnc2nd c1 caddc cmin cif fveq2d
+      oveq1d syl2anc w3a cv cmpt cvv eqid eqeq1d ifbieq12d eqidd oveq12d simp1d
+      id simp2d simp3d ncpaircl ovex a1i fvmptd3 nc1stpair nc2ndpair eqtrd ) AE
+      FZBEFZCEFZUAZABCGHZGHZDEDUBZIJZKLZVGMJZIJZNOHZVHNPHZQZVIKVLQZVJMJZGHZGHZU
+      CZJVFIJZKLZVFMJZIJZNOHZVTNPHZQZWAKWDQZWBMJZGHZGHZAKLZBNOHZANPHZQZWKKWLQZC
+      GHZGHVDDVFVRWJEVSUDVSUEVGVFLZVNWFVQWIGWQVIWAVLVMWDWEWQVHVTKWQVGVFIWQUKZRZ
+      UFZWQVKWCNOWQVJWBIWQVGVFMWRRZRSZWQVHVTNPWSSUGWQVOWGVPWHGWQVIWAKVLKWDWTWQK
+      UHXBUGWQVJWBMXARUIUIVDVAVEEFZVFEFVDVAVBVCVDUKZUJZVDVBVCXCVDVAVBVCXDULZVDV
+      AVBVCXDUMZBCUNTZAVEUNTWJUDFVDWFWIGUOUPUQVDWFWNWIWPGVDWAWKWDWEWLWMVDVTAKVD
+      VAXCVTALXEXHAVEURTZUFZVDWCBNOVDWCVEIJZBVDWBVEIVDVAXCWBVELXEXHAVEUSTZRVDVB
+      VCXKBLXFXGBCURTUTSZVDVTANPXISUGVDWGWOWHCGVDWAWKKWDKWLXJVDKUHXMUGVDWHVEMJZ
+      CVDWBVEMXLRVDVBVCXNCLXFXGBCUSTUTUIUIUT $.
+  $}
+
+  ${
+    $d q x y z $.
+    $d q x y z c $.
+    $( The step of the enumeration of pairs in the order of ~ df-ncpair is a
+       stack program:  the two top entries ` a ` , ` b ` become ` ( b + 1 ) ` ,
+       ` 0 ` if ` a = 0 ` and ` ( a - 1 ) ` , ` ( b + 1 ) ` otherwise, see ~
+       ncpairsuc and ~ ncpair0suc .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkenum $p |- ( c e. NN0 |-> ( if ( ( NC1st ` c ) = 0 , ( ( NC1st ` (
+        NC2nd ` c ) ) + 1 ) , ( ( NC1st ` c ) - 1 ) ) NCPair ( if ( ( NC1st ` c
+        ) = 0 , 0 , ( ( NC1st ` ( NC2nd ` c ) ) + 1 ) ) NCPair ( NC2nd ` (
+        NC2nd ` c ) ) ) ) ) e. StkRec $=
+      ( vz cnc2nd cn0 cc0 cncpair co ccom wceq cstkrec a1i wcel wb adantr bitrd
+      wbr cvv syl2anc ovex stkbrcot vx vy vq cv cmpt cfv cnc1st caddc cstkwhile
+      c1 cmin cif wtru wrel relco wfun funmpt funrel ax-mp cdm wss eqid dmmptss
+      dmcoss sstri wa id simprd ncpair1st2nd eqcomd nc2ndcl oveq2d eqtrd breq1d
+      simpr oveq1d 0nn0 nc1stcl ncpaircl stkpushbr stkincbr peano2nn0 stkswapbr
+      syl vex stkdupbr stkrecpush stkrecrot stkrecco mp2an stkrecswap stkrecinc
+      syl3anc stkrecdec stkrecpop elexi stkwhilez stkpopbr cn nn0p1nn stkwhile1
+      iftrued eqeq2d fveq2d eqeq1d ifbieq12d eqidd stkbrmpt bitr4d wn biidd wne
+      oveq12d sylanbrc stkdecbrnn stkdecbr stkrotbr syl22anc iffalsed pm2.61dan
+      neqned elnnne0 nnm1nn0 stkeqrel mptru stkrecwhile stkrecdup eqeltrri ) CA
+      DEAUDZFGZUEZADYICUFZUGUFZYIUGUFZYLCUFZFGFGUEZHZYKHZADYNUJUHGYLFGUEZHZCHZC
+      HZUIUFZHZYPHZCHZYKADYOUGUFYNYMYOCUFFGFGFGUEZHZUUGHZYPHZUUGHZYSHZUUGHZADYN
+      EIZEYNUJUKGZULYLFGUEZHZYPHZUUPHZCHZUIUFZHZADYNYIFGUEZHZYPHZYSHZYKHZADUUNY
+      MUJUHGZUUOULZUUNEUVHULZYOFGZFGZUEZJUVGUVMIUMUAUBUVGUVMUVGUNUMUVFYKUOKUVMU
+      NZUMUVMUPUVNADUVLUQUVMURUSKUVGUTZDVAUMUVOYKUTDUVFYKVDADYJYKYKVBVCVEKUVMUT
+      DVAUMADUVLUVMUVMVBVCKUMUAUDZDLZVFZUVPUGUFZEIZUVPUBUDZUVGPZUVPUWAUVMPZMUVR
+      UVTVFZUWBUWAUVTUVPCUFZUGUFZUJUHGZUVSUJUKGZULZUVTEUWGULZUWECUFZFGZFGZIZUWC
+      UWDUWBUWAUWGEUWKFGZFGZIZUWNUWDUWBEUWFUWKFGZFGZUWAUVGPZUWQUWDUWBUVSUWRFGZU
+      WAUVGPZUWTUVRUWBUXBMZUVTUVRUVPUXAUWAUVGUVRUVPUVSUWEFGZUXAUVRUXDUVPUVRUVQU
+      XDUVPIUVRUMUVQUVRVGVHZUVPVIWDVJUVRUWEUWRUVSFUVRUWRUWEUVRUWEDLZUWRUWEIUVRU
+      VQUXFUXEUVPVKWDZUWEVIWDVJVLVMVNZNUWDUXAUWSUWAUVGUWDUVSEUWRFUVRUVTVOZVPVNO
+      UWDUWTEUWSFGZUWAUVFPZUWQUWDBUVFYKQQUXJQUWSUWAUWDUWSDLZUWSBUDZYKPUXMUXJIMU
+      VRUXLUVTUVREDLZUWRDLZUXLUXNUVRVQKZUVRUWFDLZUWKDLZUXOUVRUXFUXQUXGUWEVRWDZU
+      VRUXFUXRUXGUWEVKWDZUWFUWKVSRZEUWRVSRNZUWSUXMAVTWDUXJQLZUWDEUWSFSZKUVRUWSQ
+      LZUVTUYEUVREUWRFSZKNZUVRUWAQLZUVTUYHUVRUBWEKZNZTUWDUXKEUJUHGZUWSFGZUWAUVE
+      PZUWQUWDBUVEYSQQUYLQUXJUWAUWDUXNUXLUXJUXMYSPUXMUYLIZMUVRUXNUVTUXPNZUYBEUW
+      SUXMAWARUYLQLZUWDUYKUWSFSZKZUVRUYCUVTUYCUVRUYDKNUYJTUWDUYMEUYKUWRFGZFGZUW
+      AUVDPZUWQUWDBUVDYPQQUYTQUYLUWAUWDUYKDLZUXNUXOUYLUXMYPPUXMUYTIZMUVRVUBUVTU
+      VRUXNVUBUXPEWBWDZNZUYOUVRUXOUVTUYANZUYKEUWRUXMAWCWMUYTQLZUWDEUYSFSZKZUVRU
+      YPUVTUYPUVRUYQKNZUYJTUWDVUAEUYTFGZUWAUVBPZUWQUWDBUVBUVCQQVUKQUYTUWAUWDUXN
+      UYSDLZUYTUXMUVCPUXMVUKIZMUYOUVRVUMUVTUVRVUBUXOVUMVUDUYAUYKUWRVSRZNEUYSUXM
+      AWFRVUKQLZUWDEUYTFSZKZUVRVUGUVTVUGUVRVUHKNZUYJTUWDVULVUKUWAUUFPZUWQUWDBUU
+      FUVAQQVUKQVUKUWAUWDUUTQLZUYTDLZVUKUXMUVAPVUNMVVAUWDUUTJUUSJLZCJLZUUTJLZUU
+      RJLZUUPJLZVVCUUQJLZYPJLZVVFUUMJLZVVGVVHUULJLZUUGJLZVVJUUKJLZYSJLZVVKUUJJL
+      ZVVLVVMUUIJLZVVIVVOUUHJLZVVLVVPYKJLZVVLVVQAWGZAWHZYKUUGWIWJVVTUUHUUGWIWJA
+      WKZUUIYPWIWJVVTUUJUUGWIWJAWLZUUKYSWIWJVVTUULUUGWIWJAWNZUUMUUPWIWJVWAUUQYP
+      WIWJVWCUURUUPWIWJWOUUSCWIWJZWPZKUVRVVBUVTUVRUXNVUMVVBUXPVUOEUYSVSRNZUYTUU
+      TQUXMWQRVURUVRVUPUVTVUPUVRVUQKNZUYJTUWDVUTUYTUWAUUEPZUWQUWDBUUECQQUYTQVUK
+      UWAUWDUXNVVBVUKUXMCPVUCMUYOVWFEUYTUXMWRRVUIVWGUYJTUWDVWHUYLUWAUUDPZUWQUWD
+      BUUDYPQQUYLQUYTUWAUWDUXNVUBUXOUYTUXMYPPUYNMUYOVUEVUFEUYKUWRUXMAWCWMUYRVUS
+      UYJTUWDVWIEUWPFGZUWACPZUWQUWDBCUUCQQVWJQUYLUWAUWDUCUWSUYKUUBUWPQUXMUUBQLZ
+      UWDUUBJUUAJLZVVDUUBJLZYTJLZVVDVWMYRJLZVVNVWOYQJLZVVRVWPVVRVVIVWQVVSVWAYKY
+      PWIWJVVSYQYKWIWJVWBYRYSWIWJWOYTCWIWJWOUUACWIWJZWPZKUVRUYKWSLZUVTUVRUXNVWT
+      UXPEWTWDNUYBUVRUWPDLZUVTUVRUWGDLZUWODLZVXAUVRUXQVXBUXSUWFWBWDZUVRUXNUXRVX
+      CUXPUXTEUWKVSRZUWGUWOVSRNZUWDUYLUCUDZUUBPUWSVXGUUAPZVXGVWJIZUWDBUUACQQUWS
+      QUYLVXGUWDVUBUXLUYLUXMCPUXMUWSIMVUEUYBUYKUWSUXMWRRUYEUWDUYFKVUJUVRVXGQLZU
+      VTVXJUVRUCWEKZNZTUWDVXHUWRVXGYTPZVXIUWDBYTCQQUWRQUWSVXGUWDUXNUXOUWSUXMCPU
+      XMUWRIMUYOVUFEUWRUXMWRRUWRQLZUWDUWFUWKFSZKUYGVXLTUWDVXMUWGUWKFGZVXGYRPZVX
+      IUWDBYRYSQQVXPQUWRVXGUWDUXQUXRUWRUXMYSPUXMVXPIMUVRUXQUVTUXSNUVRUXRUVTUXTN
+      ZUWFUWKUXMAWARVXPQLZUWDUWGUWKFSZKUVRVXNUVTVXNUVRVXOKNVXLTUWDVXQEVXPFGZVXG
+      YQPZVXIUWDBYQYKQQVYAQVXPVXGUWDVXPDLZVXPUXMYKPUXMVYAIMUVRVYCUVTUVRVXBUXRVY
+      CVXDUXTUWGUWKVSRZNVXPUXMAVTWDVYAQLZUWDEVXPFSZKUVRVXSUVTVXSUVRVXTKNVXLTUWD
+      VYBUWPVXGYKPZVXIUWDBYKYPQQUWPQVYAVXGUWDUXNVXBUXRVYAUXMYPPUXMUWPIMUYOUVRVX
+      BUVTVXDNVXREUWGUWKUXMAWCWMUWPQLUWDUWGUWOFSKUVRVYEUVTVYEUVRVYFKNVXLTUWDVXA
+      VYGVXIMVXFUWPVXGAVTWDOOOOOXAVWJQLUWDEUWPFSKVUJUYJTUWDUXNVXAVWKUWQMUYOVXFE
+      UWPUWAWRROOOOOOOOOUWDUWPUWMUWAUWDUWMUWPUWDUWIUWGUWLUWOFUWDUVTUWGUWHUXIXBU
+      WDUWJEUWKFUWDUVTEUWGUXIXBVPXMVJXCOUVRUWCUWNMZUVTUVRUVQVYHUXEUVLUWMUVPUWAA
+      YIUVPIZUVIUWIUVKUWLFVYIUUNUVTUVHUUOUWGUWHVYIYNUVSEVYIYIUVPUGVYIVGZXDZXEZV
+      YIYMUWFUJUHVYIYLUWEUGVYIYIUVPCVYJXDZXDVPZVYIYNUVSUJUKVYKVPXFVYIUVJUWJYOUW
+      KFVYIUUNUVTEUVHEUWGVYLVYIEXGVYNXFVYIYLUWECVYMXDXMXMUVIUVKFSUWIUWLFSXHWDZN
+      XIUVRUVTXJZVFZUWBUWNUWCVYQUWBUWAUWHVXPFGZIZUWNVYQUWBUXBVYSVYQUWBUXBUXBUVR
+      UXCVYPUXHNVYQUXBXKOVYQUXBEUXAFGZUWAUVFPZVYSVYQBUVFYKQQVYTQUXAUWAVYQUXADLZ
+      UXAUXMYKPUXMVYTIMUVRWUBVYPUVRUVSDLZUXOWUBUVRUVQWUCUXEUVPVRWDZUYAUVSUWRVSR
+      NZUXAUXMAVTWDVYTQLZVYQEUXAFSZKUVRUXAQLZVYPWUHUVRUVSUWRFSKNUVRUYHVYPUYINZT
+      VYQWUAUYKUXAFGZUWAUVEPZVYSVYQBUVEYSQQWUJQVYTUWAVYQUXNWUBVYTUXMYSPUXMWUJIM
+      UVRUXNVYPUXPNZWUEEUXAUXMAWARWUJQLZVYQUYKUXAFSZKUVRWUFVYPWUFUVRWUGKNWUITVY
+      QWUKUVSUYSFGZUWAUVDPZVYSVYQBUVDYPQQWUOQWUJUWAVYQVUBWUCUXOWUJUXMYPPUXMWUOI
+      ZMUVRVUBVYPVUDNZUVRWUCVYPWUDNZUVRUXOVYPUYANZUYKUVSUWRUXMAWCWMWUOQLZVYQUVS
+      UYSFSZKZUVRWUMVYPWUMUVRWUNKNWUITVYQWUPUVSWUOFGZUWAUVBPZVYSVYQBUVBUVCQQWVD
+      QWUOUWAVYQWUCVUMWUOUXMUVCPUXMWVDIMWUSUVRVUMVYPVUONZUVSUYSUXMAWFRWVDQLZVYQ
+      UVSWUOFSZKUVRWVAVYPWVAUVRWVBKNZWUITVYQWVEEUWHVYAFGZFGZUWAUUFPZVYSVYQBUUFU
+      VAQQWVKQWVDUWAVYQUCWUOUVSUUTWVJQUXMVVAVYQVWEKVYQWUCUVSEXLUVSWSLZWUSVYQUVS
+      EUVRVYPVOZYAUVSYBXNZUVRWUODLZVYPUVRWUCVUMWVPWUDVUOUVSUYSVSRNZVYQUWHDLZVYA
+      DLZWVJDLZVYQWVMWVRWVOUVSYCWDZUVRWVSVYPUVRUXNVYCWVSUXPVYDEVXPVSRNUWHVYAVSR
+      ZVYQWVDVXGUUTPWUOVXGUUSPZVXGWVKIZVYQBUUSCQQWUOQWVDVXGVYQWUCWVPWVDUXMCPWUQ
+      MWUSWVQUVSWUOUXMWRRWVCUVRWVGVYPWVGUVRWVHKNZUVRVXJVYPVXKNZTVYQWWCUWHUYSFGZ
+      VXGUURPZWWDVYQBUURUUPQQWWGQWUOVXGVYQWVMVUMWUOUXMUUPPUXMWWGIMWVOWVFUVSUYSU
+      XMAXORWWGQLZVYQUWHUYSFSZKWVIWWFTVYQWWHUYKUWHUWRFGZFGZVXGUUQPZWWDVYQBUUQYP
+      QQWWLQWWGVXGVYQWVRVUBUXOWWGUXMYPPUXMWWLIMWWAWURWUTUWHUYKUWRUXMAWCWMWWLQLZ
+      VYQUYKWWKFSZKUVRWWIVYPWWIUVRWWJKNWWFTVYQWWMEWWKFGZVXGUUMPZWWDVYQBUUMUUPQQ
+      WWPQWWLVXGVYQUXNWWKDLZWWLUXMUUPPUXMWWPIMWULVYQWVRUXOWWRWWAWUTUWHUWRVSREWW
+      KUXMAXPRWWPQLZVYQEWWKFSZKUVRWWNVYPWWNUVRWWOKNWWFTVYQWWQUWFEUWHUWKFGZFGZFG
+      ZVXGUULPZWWDVYQBUULUUGQQWXCQWWPVXGVYQUXNWVRUXQUXRWWPUXMUUGPUXMWXCIMWULWWA
+      UVRUXQVYPUXSNZUVRUXRVYPUXTNZEUWHUWFUWKUXMAXQXRWXCQLZVYQUWFWXBFSZKUVRWWSVY
+      PWWSUVRWWTKNWWFTVYQWXDUWGWXBFGZVXGUUKPZWWDVYQBUUKYSQQWXIQWXCVXGVYQUXQWXBD
+      LZWXCUXMYSPUXMWXIIMWXEVYQUXNWXADLZWXKWULVYQWVRUXRWXLWWAWXFUWHUWKVSREWXAVS
+      RUWFWXBUXMAWARWXIQLZVYQUWGWXBFSZKUVRWXGVYPWXGUVRWXHKNWWFTVYQWXJUWHUWPFGZV
+      XGUUJPZWWDVYQBUUJUUGQQWXOQWXIVXGVYQVXBUXNWVRUXRWXIUXMUUGPUXMWXOIMUVRVXBVY
+      PVXDNZWULWWAWXFUWGEUWHUWKUXMAXQXRWXOQLZVYQUWHUWPFSZKUVRWXMVYPWXMUVRWXNKNW
+      WFTVYQWXPUWGUWHUWOFGZFGZVXGUUIPZWWDVYQBUUIYPQQWYAQWXOVXGVYQWVRVXBVXCWXOUX
+      MYPPUXMWYAIMWWAWXQUVRVXCVYPVXENUWHUWGUWOUXMAWCWMWYAQLZVYQUWGWXTFSZKUVRWXR
+      VYPWXRUVRWXSKNWWFTVYQWYBEUWGWXAFGZFGZVXGUUHPZWWDVYQBUUHUUGQQWYFQWYAVXGVYQ
+      VXBWVRUXNUXRWYAUXMUUGPUXMWYFIMWXQWWAWULWXFUWGUWHEUWKUXMAXQXRWYFQLZVYQEWYE
+      FSZKUVRWYCVYPWYCUVRWYDKNWWFTVYQWYGWVJVXGYKPZWWDVYQBYKUUGQQWVJQWYFVXGVYQUX
+      NVXBWVRUXRWYFUXMUUGPUXMWVJIZMWULWXQWWAWXFEUWGUWHUWKUXMAXQXRWVJQLZVYQUWHVY
+      AFSZKZUVRWYHVYPWYHUVRWYIKNWWFTVYQWVTWYJWWDMWWBWVJVXGAVTWDOOOOOOOOOOXAWVKQ
+      LZVYQEWVJFSZKWWEWUITVYQWVLWVJUWAUUEPZVYSVYQBUUECQQWVJQWVKUWAVYQUXNWVTWVKU
+      XMCPWYKMWULWWBEWVJUXMWRRWYNUVRWYOVYPWYOUVRWYPKNWUITVYQWYQEVYRFGZUWAUUDPZV
+      YSVYQBUUDYPQQWYRQWVJUWAVYQWVRUXNVYCWVJUXMYPPUXMWYRIZMWWAWULUVRVYCVYPVYDNZ
+      UWHEVXPUXMAWCWMWYRQLZVYQEVYRFSZKZUVRWYLVYPWYLUVRWYMKNWUITVYQWYSWYRUWACPZV
+      YSVYQBCUUCQQWYRQWYRUWAVYQVWLVYRDLZWYRUXMUUCPWYTMVWLVYQVWSKVYQWVRVYCXUFWWA
+      XUAUWHVXPVSRZVYRUUBQUXMWQRXUDUVRXUBVYPXUBUVRXUCKNWUITVYQUXNXUFXUEVYSMWULX
+      UGEVYRUWAWRROOOOOOOOOVYQVYRUWMUWAVYQUWMVYRVYQUWIUWHUWLVXPFVYQUVTUWGUWHWVN
+      XSVYQUWJUWGUWKFVYQUVTEUWGWVNXSVPXMVJXCOUVRVYHVYPVYONXIXTYDYEUVFJLZVVRUVGJ
+      LUVEJLZVVNXUHUVDJLZVVIXUIUVBJLZUVCJLXUJUUFJLZUVAJLZXUKUUEJLZVVDXULUUDJLZV
+      VIXUNVVDUUCJLZXUOWOVWNXUPVWRUUBYFUSCUUCWIWJVWAUUDYPWIWJWOUUECWIWJVVEXUMVW
+      DUUTYFUSUUFUVAWIWJAYGUVBUVCWIWJVWAUVDYPWIWJVWBUVEYSWIWJVVSUVFYKWIWJYH $.
+  $}
+
+  ${
+    $( The successor of the code of a pair in the enumeration order of ~
+       df-ncpair , see ~ ncpairsuc and ~ ncpair0suc .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    ncpairsucif $p |- ( N e. NN0 -> ( N + 1 ) = ( if ( ( NC1st ` N ) = 0 ,
+        ( ( NC2nd ` N ) + 1 ) , ( ( NC1st ` N ) - 1 ) ) NCPair if ( ( NC1st ` N
+        ) = 0 , 0 , ( ( NC2nd ` N ) + 1 ) ) ) ) $=
+      ( cn0 wcel cfv cc0 wceq c1 caddc co cncpair wa eqcomd oveq1d adantr simpr
+      cif syl eqtrd iftrued oveq12d cnc1st cmin ncpair1st2nd nc2ndcl ncpair0suc
+      cnc2nd id eqtr4d wn cc nc1stcl nn0cnd npcan syl2anc cn wne neqned elnnne0
+      1cnd sylanbrc nnm1nn0 ncpairsuc iffalsed pm2.61dan ) ABCZAUADZEFZAGHIZVGA
+      UFDZGHIZVFGUBIZPZVGEVJPZJIZFVEVGKZVHVFVIJIZGHIZVNVEVHVQFZVGVEAVPGHVEVPAAU
+      CLMZNVOVQVJEJIZVNVOVQEVIJIZGHIZVTVOVPWAGHVOVFEVIJVEVGOZMMVOVIBCZWBVTFVEWD
+      VGVEVEWDVEUGZAUDQZNVIUEQRVOVLVJVMEJVOVGVJVKWCSVOVGEVJWCSTUHRVEVGUIZKZVHVQ
+      VNVEVRWGVSNWHVQVKVJJIZVNWHVQVKGHIZVIJIZGHIZWIWHVPWKGHWHVFWJVIJWHWJVFWHVFU
+      JCGUJCWJVFFWHVFVEVFBCZWGVEVEWMWEAUKQNZULWHUSVFGUMUNLMMWHVKBCZWDWLWIFWHVFU
+      OCZWOWHWMVFEUPWPWNWHVFEVEWGOZUQVFURUTVFVAQVEWDWGWFNVKVIVBUNRWHVLVKVMVJJWH
+      VGVJVKWQVCWHVGEVJWQVCTUHRVD $.
+  $}
+
+  ${
+    $d u v c $.
+    $d c N $.
+    $d c R $.
+    $d k n $.
+    $d k n N $.
+    $d k n R $.
+    $d k n c $.
+    $d k n u $.
+    $d k n v $.
+    $( Iterating the step ~ stkenum ` N ` times from two zeros gives the two
+       components of ` N ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkitenum $p |- ( ( R e. NN0 /\ N e. NN0 ) -> ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( ( c e. NN0 |-> ( if ( ( NC1st ` c ) = 0 , ( ( NC1st ` (
+        NC2nd ` c ) ) + 1 ) , ( ( NC1st ` c ) - 1 ) ) NCPair ( if ( ( NC1st ` c
+        ) = 0 , 0 , ( ( NC1st ` ( NC2nd ` c ) ) + 1 ) ) NCPair ( NC2nd ` (
+        NC2nd ` c ) ) ) ) ) ` u ) ) , ( NN0 X. { ( 0 NCPair ( 0 NCPair R ) ) }
+        ) ) ` N ) = ( ( NC1st ` N ) NCPair ( ( NC2nd ` N ) NCPair R ) ) ) $=
+      ( cn0 wcel cnc1st cfv cc0 wceq cnc2nd c1 co cncpair fveq2d oveq1d oveq12d
+      id syl vn vk cvv cv cmin cif cmpt cmpo csn cxp cseq eqeq12d 0nn0 ncpaircl
+      caddc a1i syl2anc priterval0 nc1st0 nc2nd0 oveq1i eqtr4d wa simpld simprd
+      oveq12i pritervalsuc nc1stcl nc2ndcl stkenumfv syl3anc ncpairsucif adantr
+      eqtrd peano2nn0 wn cn wne simpr neqned elnnne0 sylanbrc nnm1nn0 nc1stpair
+      ifclda nc2ndpair nn0indd ancoms ) DFGZCFGZDBAUCUCBUDEFEUDZHIZJKZWKLIZHIMU
+      ONZWLMUENUFWMJWOUFWNLIONONUGZIUHFJJCONZONZUIUJJUKZIZDHIZDLIZCONZONZKZWJWI
+      XEWJUAUDZWSIZXFHIZXFLIZCONZONZKJWSIZJHIZJLIZCONZONZKUBUDZWSIZXQHIZXQLIZCO
+      NZONZKZXQMUONZWSIZYDHIZYDLIZCONZONZKXEUAUBDXFJKZXGXLXKXPYJXFJWSYJSZPYJXHX
+      MXJXOOYJXFJHYKPYJXIXNCOYJXFJLYKPQRULXFXQKZXGXRXKYBYLXFXQWSYLSZPYLXHXSXJYA
+      OYLXFXQHYMPYLXIXTCOYLXFXQLYMPQRULXFYDKZXGYEXKYIYNXFYDWSYNSZPYNXHYFXJYHOYN
+      XFYDHYOPYNXIYGCOYNXFYDLYOPQRULXFDKZXGWTXKXDYPXFDWSYPSZPYPXHXAXJXCOYPXFDHY
+      QPYPXIXBCOYPXFDLYQPQRULWJXLWRXPWJWRFGZXLWRKWJJFGZWQFGZYRYSWJUMUPZWJYSWJYT
+      UUAWJSJCUNUQJWQUNUQABWRWPFURTXPWRKWJXMJXOWQOUSXNJCOUTVAVFUPVBWJXQFGZVCZYC
+      VCZYEXSJKZXTMUONZXSMUENZUFZUUEJUUFUFZCONZONZYIUUDYEYBWPIZUUKUUDYEXRWPIZUU
+      LUUDUUBYEUUMKUUDWJUUBUUDUUCYCUUDSZVDZVEZABWRWPXQVGTUUDXRYBWPUUDUUCYCUUNVE
+      PVNUUDXSFGZXTFGZWJUULUUKKUUDUUBUUQUUPXQVHTZUUDUUBUURUUPXQVITZUUDWJUUBUUOV
+      DXSXTCEVJVKVNUUDYFUUHYHUUJOUUDYFUUHUUIONZHIZUUHUUDYDUVAHUUDUUBYDUVAKUUPXQ
+      VLTZPUUDUUHFGZUUIFGZUVBUUHKUUDUUEUUFUUGFUUDUUFFGZUUEUUDUURUVFUUTXTVOTZVMU
+      UDUUEVPZVCZXSVQGZUUGFGUVIUUQXSJVRUVJUUDUUQUVHUUSVMUVIXSJUUDUVHVSVTXSWAWBX
+      SWCTWEZUUDUUEJUUFFUUDYSUUEYSUUDUMUPVMUUDUVFUVHUVGVMWEZUUHUUIWDUQVNUUDYGUU
+      ICOUUDYGUVALIZUUIUUDYDUVALUVCPUUDUVDUVEUVMUUIKUVKUVLUUHUUIWFUQVNQRVBWGWHW
+      H $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c C $.
+    $d c R $.
+    $( The stack program that unpairs the top entry, see ~ stkunp .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkunpbr $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( A NCPair R ) ( c e.
+        NN0 |-> ( ( NC1st ` ( NC1st ` c ) ) NCPair ( ( NC2nd ` ( NC1st ` c ) )
+        NCPair ( NC2nd ` c ) ) ) ) Y <-> Y = ( ( NC1st ` A ) NCPair ( ( NC2nd `
+        A ) NCPair R ) ) ) ) $=
+      ( cn0 wcel wa cncpair co cv cnc1st cfv cnc2nd cmpt wceq id syl2anc fveq2d
+      oveq12d ovex wbr wb simpld simprd ncpaircl syl nc1stpair nc2ndpair eqeq2d
+      stkbrmpt bitrd ) AEFZBEFZGZABHIZCDEDJZKLZKLZUQMLZUPMLZHIZHIZNUAZCUOKLZKLZ
+      VDMLZUOMLZHIZHIZOZCAKLZAMLZBHIZHIZOUNUOEFZVCVJUBUNULUMVOUNULUMUNPZUCZUNUL
+      UMVPUDZABUEQVBVIUOCDUPUOOZURVEVAVHHVSUQVDKVSUPUOKVSPZRZRVSUSVFUTVGHVSUQVD
+      MWARVSUPUOMVTRSSURVAHTVEVHHTUJUFUNVIVNCUNVEVKVHVMHUNVDAKUNULUMVDAOVQVRABU
+      GQZRUNVFVLVGBHUNVDAMWBRUNULUMVGBOVQVRABUHQSSUIUK $.
+  $}
+
+  ${
+    $d k s u v w x y z $.
+    $d k s u v w x y z c $.
+    $( Replacing the top entry by its two components ~ df-nc1st and ~
+       df-nc2nd is a stack program.  It enumerates the pairs with ~ stkenum .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkunp $p |- ( c e. NN0 |-> ( ( NC1st ` ( NC1st ` c ) ) NCPair ( (
+        NC2nd ` ( NC1st ` c ) ) NCPair ( NC2nd ` c ) ) ) ) e. StkRec $=
+      ( vz cnc2nd cn0 cfv cnc1st cncpair co cc0 wceq cstkrec a1i wbr syl cvv wb
+      wcel syl2anc ovex bitrd vx vy vu vv vw vk vs cv cmpt caddc cmin cstkwhile
+      c1 cif ccom wtru wrel relco wfun funmpt funrel ax-mp cdm wss eqid dmmptss
+      dmcoss sstri simprd ncpair1st2nd eqcomd breq1d nc1stcl ncpaircl stkpushbr
+      wa id nc2ndcl vex stkbrcot 0nn0 stkrotbr syl22anc cmpo csn cseq stkrecrot
+      cxp jca stkenum stkrecco mp2an stkrecdec elexi wf stkenumf eqtrd stkdecbr
+      oveq2d simpld stkenumbr syl3anc peano2nn0 adantr wn cn wne neqned elnnne0
+      simpr nnm1nn0 ifclda fveq2d eqeq1d oveq1d ifbieq12d eqidd oveq12d fvmptd3
+      sylanbrc eqeq2d stkfort stkitenum stkpopbr stkbrmpt bitr4d stkeqrel mptru
+      stkrecpop stkrecwhile stkrecpush eqeltrri ) CADAUHZCEZCEZFEYMFEZYNFEZYOCE
+      GHGHGHUIZADYPIJZYQUMUJHZYPUMUKHZUNZYSIYTUNZYOGHZGHZUIZUOZYRUOZYRUOZADYSIU
+      UAUNYNGHUIZUOZULEZUOZYRUOZADIYMGHZUIZUOZUUPUOZADYPFEZYPCEZYNGHZGHZUIZKUUR
+      UVCJUPUAUBUURUVCUURUQUPUUQUUPURLUVCUQZUPUVCUSUVDADUVBUTUVCVAVBLUURVCZDVDU
+      PUVEUUPVCDUUQUUPVGADUUOUUPUUPVEVFVHLUVCVCDVDUPADUVBUVCUVCVEVFLUPUAUHZDQZV
+      PZUVFUBUHZUURMZUVIUVFFEZFEZUVKCEZUVFCEZGHZGHZJZUVFUVIUVCMZUVHUVJUVKUVNGHZ
+      UVIUURMZUVQUVHUVFUVSUVIUURUVHUVSUVFUVHUVGUVSUVFJUVHUPUVGUVHVQZVIZUVFVJNVK
+      VLUVHUVTIUVSGHZUVIUUQMZUVQUVHBUUQUUPOOUWCOUVSUVIUVHUVSDQZUVSBUHZUUPMUWFUW
+      CJPUVHUVKDQZUVNDQZUWEUVHUVGUWGUWBUVFVMNZUVHUVGUWHUWBUVFVRNZUVKUVNVNRZUVSU
+      WFAVONUWCOQUVHIUVSGSLZUVSOQUVHUVKUVNGSLUVIOQUVHUBVSLZVTUVHUWDIUWCGHZUVIUU
+      NMZUVQUVHBUUNUUPOOUWNOUWCUVIUVHUWCDQZUWCUWFUUPMUWFUWNJPUVHIDQZUWEUWPUWQUV
+      HWALZUWKIUVSVNRUWCUWFAVONUWNOQUVHIUWCGSLZUWLUWMVTUVHUWOUVKIIUVNGHZGHZGHZU
+      VIUUMMZUVQUVHBUUMYROOUXBOUWNUVIUVHUWQUWQUWGUWHUWNUWFYRMUWFUXBJPUWRUWRUWIU
+      WJIIUVKUVNUWFAWBWCUXBOQUVHUVKUXAGSLZUWSUWMVTUVHUXCIUVPGHZUVICMZUVQUVHBCUU
+      LOOUXEOUXBUVIUVHUXBUWFUULMZUWFIUVKUCUDOOUCUHUUFEWDDUXAWEWHIWFEZGHZJZUWFUX
+      EJUVHUVHUWGUXADQZVPUXGUXJPUWAUVHUWGUXKUWIUVHUWQUWTDQZUXKUWRUVHUWQUWHUXLUW
+      RUWJIUVNVNRIUWTVNRWIUVHUEUDUCUXAUUFUFUUKUVKOUWFUGUUKOQUVHUUKKUUIKQZUUJKQU
+      UKKQZUUHKQZYRKQZUXMUUGKQZUXPUXOUXPUUFKQUXQAWGZAWJYRUUFWKWLUXRUUGYRWKWLUXR
+      UUHYRWKWLAWMUUIUUJWKWLZWNLDDUUFWOUVHAWPLUVHUFUHZDQZUGUHZDQZVPZVPZUXTUMUJH
+      ZUYBGHZUEUHZUUKMZUYHUXTUYBFEZIJZUYBCEZFEZUMUJHZUYJUMUKHZUNZUYKIUYNUNZUYLC
+      EZGHZGHZGHZJZUYHUXTUYBUUFEZGHZJUYEUYIUYFUYJUYMUYRGHZGHZGHZUYHUUKMZVUBUYEU
+      YGVUGUYHUUKUYEUYBVUFUYFGUYEUYBUYJUYLGHZVUFUYEVUIUYBUYEUYCVUIUYBJUYEUYAUYC
+      UYEUVHUYDUYEVQVIZVIZUYBVJNVKUYEUYLVUEUYJGUYEVUEUYLUYEUYLDQZVUEUYLJUYEUYCV
+      ULVUKUYBVRNZUYLVJNVKWSWQWSVLUYEVUHUXTVUFGHZUYHUUIMZVUBUYEBUUIUUJOOVUNOVUG
+      UYHUYEUYAVUFDQZVUGUWFUUJMUWFVUNJPUYEUYAUYCVUJWTZUYEUYJDQZVUEDQZVUPUYEUYCV
+      URVUKUYBVMNZUYEUYMDQZUYRDQZVUSUYEVULVVAVUMUYLVMNZUYEVULVVBVUMUYLVRNZUYMUY
+      RVNRUYJVUEVNRUXTVUFUWFAWRRVUNOQUYEUXTVUFGSLZVUGOQUYEUYFVUFGSLUYHOQUYEUEVS
+      LZVTUYEVUOUYMUXTUYJUYRGHGHZGHZUYHUUHMZVUBUYEBUUHYROOVVHOVUNUYHUYEUYAVURVV
+      AVVBVUNUWFYRMUWFVVHJPVUQVUTVVCVVDUXTUYJUYMUYRUWFAWBWCVVHOQUYEUYMVVGGSLZVV
+      EVVFVTUYEVVIUYJUYMUXTUYRGHZGHZGHZUYHUUGMZVUBUYEBUUGYROOVVMOVVHUYHUYEVVAUY
+      AVURVVBVVHUWFYRMUWFVVMJPVVCVUQVUTVVDUYMUXTUYJUYRUWFAWBWCVVMOQUYEUYJVVLGSL
+      ZVVJVVFVTUYEVVNUYPUYQVVKGHZGHZUYHYRMZVUBUYEBYRUUFOOVVQOVVMUYHUYEVURVVAVVK
+      DQZVVMUWFUUFMUWFVVQJPVUTVVCUYEUYAVVBVVSVUQVVDUXTUYRVNRUYJUYMVVKUWFAXAXBVV
+      QOQUYEUYPVVPGSLVVOVVFVTUYEUYPDQUYQDQUYAVVBVVRVUBPUYEUYKUYNUYODUYEUYNDQZUY
+      KUYEVVAVVTVVCUYMXCNZXDUYEUYKXEZVPZUYJXFQZUYODQVWCVURUYJIXGVWDUYEVURVWBVUT
+      XDVWCUYJIUYEVWBXJXHUYJXIXTUYJXKNXLUYEUYKIUYNDUYEUWQUYKUWQUYEWALXDUYEVVTVW
+      BVWAXDXLVUQVVDUYPUYQUXTUYRUYHAWBWCTTTTTUYEVUAVUDUYHUYEUYTVUCUXTGUYEVUCUYT
+      UYEAUYBUUEUYTDUUFOUUFVEYMUYBJZUUBUYPUUDUYSGVWEYSUYKYTUUAUYNUYOVWEYPUYJIVW
+      EYMUYBFVWEVQZXMZXNZVWEYQUYMUMUJVWEYNUYLFVWEYMUYBCVWFXMZXMXOZVWEYPUYJUMUKV
+      WGXOXPVWEUUCUYQYOUYRGVWEYSUYKIYTIUYNVWHVWEIXQVWJXPVWEYNUYLCVWIXMXRXRVUKUY
+      TOQUYEUYPUYSGSLXSVKWSYATYBRUVHUXIUXEUWFUVHUXHUVPIGUVHUWHUWGUXHUVPJUWJUWIU
+      DUCUVNUVKAYCRWSYATUXEOQUVHIUVPGSLUXDUWMVTUVHUWQUVPDQZUXFUVQPUWRUVHUVLDQZU
+      VODQZVWKUVHUWGVWLUWIUVKVMNUVHUVMDQZUWHVWMUVHUWGVWNUWIUVKVRNUWJUVMUVNVNRUV
+      LUVOVNRIUVPUVIYDRTTTTTUVHUVGUVRUVQPUWBUVBUVPUVFUVIAYMUVFJZUUSUVLUVAUVOGVW
+      OYPUVKFVWOYMUVFFVWOVQZXMZXMVWOUUTUVMYNUVNGVWOYPUVKCVWQXMVWOYMUVFCVWPXMXRX
+      RUUSUVAGSUVLUVOGSYENYFYGYHUUQKQZUUPKQZUURKQUUNKQZVWSVWRUUMKQZUXPVWTCKQUUL
+      KQZVXAYIUXNVXBUXSUUKYJVBCUULWKWLUXRUUMYRWKWLAYKZUUNUUPWKWLVXCUUQUUPWKWLYL
+      $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y A $.
+    $d x y F $.
+    $d x y R $.
+    $d x y Y $.
+    $( The partial function that applies ` F ` to the top entry of a stack:
+       it is defined at a stack exactly when ` F ` is defined at the top entry.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopbr $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( A NCPair R ) { <. x ,
+        y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y = ( ( F ` ( NC1st ` x
+        ) ) NCPair ( NC2nd ` x ) ) ) } Y <-> ( A e. dom F /\ Y = ( ( F ` A )
+        NCPair R ) ) ) ) $=
+      ( cn0 wcel wa cvv cncpair co cnc1st cfv cnc2nd w3a fveq2d 3anbi123d biidd
+      wceq cv cdm copab wbr wi relopab brrelex2i ovex eleq1 mpbiri adantl wb id
+      a1i simpld simprd ncpaircl syl2anc eleq1d oveq12d eqeq2d eqeq1d nc1stpair
+      brabg adantr oveq1d bitrd nc2ndpair oveq2d 3anass bitrdi biantrurd bitr4d
+      eqid ex pm5.21ndd ) CGHZDGHZIZFJHZCDKLZFAUAZGHZWBMNZEUBZHZBUAZWDENZWBONZK
+      LZTZPZABUCZUDZCWEHZFCENZDKLZTZIZWNVTUEVSWAFWMWLABUFUGUNWSVTUEVSWRVTWOWRVT
+      WQJHWPDKUHFWQJUIUJUKUNVSVTWNWSULVSVTIZWNWAGHZWSIZWSWTWNXAWOWRPZXBWTWNXAWO
+      FWPWAONZKLZTZPZXCWTWNXAWAMNZWEHZFXHENZXDKLZTZPZXGWTXAVTWNXMULWTVQVRXAWTVQ
+      VRWTVSVTWTUMZUOZUOWTVQVRXOUPCDUQURZWTVSVTXNUPWLXAXIWGXKTZPXMABWAFGJWMWBWA
+      TZWCXAWFXIWKXQXRWBWAGXRUMZUSXRWDXHWEXRWBWAMXSQZUSXRWJXKWGXRWHXJWIXDKXRWDX
+      HEXTQXRWBWAOXSQUTVARWGFTZXAXAXIXIXQXLYAXASYAXISYAWGFXKYAUMVBRWMVNVDURWTXA
+      XAXIWOXLXFWTXASZWTXHCWEVSXHCTVTCDVCVEZUSWTXKXEFWTXJWPXDKWTXHCEYCQVFVARVGW
+      TXAXAWOWOXFWRYBWTWOSWTXEWQFWTXDDWPKVSXDDTVTCDVHVEVIVARVGXAWOWRVJVKWTXAWSX
+      PVLVMVOVP $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $( The domain of the partial function on the top entry, see ~ stktopbr ,
+       consists of stacks.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopdm $p |- dom { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F
+        /\ y = ( ( F ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } C_ NN0 $=
+      ( cv cn0 wcel cnc1st cfv cdm cnc2nd cncpair wceq w3a copab 3anass opabbii
+      co wa dmeqi dmopabss eqsstri ) ADZEFZUBGHZCIFZBDUDCHUBJHKQLZMZABNZIUCUEUF
+      RZRZABNZIEUHUKUGUJABUCUEUFOPSUIABETUA $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y A $.
+    $d x y F $.
+    $d x y R $.
+    $d x y Y $.
+    $( The partial function on the top entry, see ~ stktopbr , for a
+       function defined everywhere.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopbrf $p |- ( ( F : NN0 --> NN0 /\ A e. NN0 /\ R e. NN0 ) -> ( ( A
+        NCPair R ) { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y =
+        ( ( F ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } Y <-> Y = ( ( F ` A
+        ) NCPair R ) ) ) $=
+      ( cn0 wf wcel w3a cncpair co cv cnc1st cfv cdm cnc2nd wceq copab wbr fdm
+      wa wb stktopbr 3adant1 simp2 3ad2ant1 eleqtrrd biantrurd bitr4d ) GGEHZCG
+      IZDGIZJZCDKLFAMZGIUONOZEPZIBMUPEOUOQOKLRJABSTZCUQIZFCEODKLRZUBZUTULUMURVA
+      UCUKABCDEFUDUEUNUSUTUNCGUQUKULUMUFUKULUQGRUMGGEUAUGUHUIUJ $.
+  $}
+
+  ${
+    $( The identity on stacks as a mapping.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkidf $p |- ( c e. NN0 |-> c ) : NN0 --> NN0 $=
+      ( cn0 cv cmpt eqid wcel id fmpti ) ABBACZABIDZJEIBFGH $.
+  $}
+
+  ${
+    $d u v c $.
+    $d c A $.
+    $d c K $.
+    $d k n $.
+    $d k n A $.
+    $d k n K $.
+    $d k n c $.
+    $d k n u $.
+    $d k n v $.
+    $( Iterating the identity on stacks.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkitid $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( ( c e. NN0 |-> c ) ` u ) ) , ( NN0 X. { A } ) ) ` K ) = A ) $=
+      ( vn vk cn0 wcel cvv cv cfv cc0 wceq id fveq2d eqeq1d wa simpld simprd c1
+      cmpt cmpo csn cxp cseq caddc priterval0 pritervalsuc syl eqtrd eqid elexd
+      co fvmptd3 nn0indd ancoms ) DHIZCHIZDBAJJBKEHEKZUBZLUCHCUDUEMUFZLZCNZUSUR
+      VDUSFKZVBLZCNMVBLZCNGKZVBLZCNZVHUAUGUNZVBLZCNVDFGDVEMNZVFVGCVMVEMVBVMOPQV
+      EVHNZVFVICVNVEVHVBVNOPQVEVKNZVFVLCVOVEVKVBVOOPQVEDNZVFVCCVPVEDVBVPOPQABCV
+      AHUHUSVHHIZRZVJRZVLCVALZCVSVLVIVALZVTVSVQVLWANVSUSVQVSVRVJVSOZSZTABCVAVHU
+      IUJVSVICVAVSVRVJWBTPUKVSECUTCHVAJVAULUTCNOVSUSVQWCSZVSCHWDUMUOUKUPUQUQ $.
+  $}
+
+  ${
+    $d x y $.
+    $d c k m o s u v w $.
+    $d c k m o s u v w x $.
+    $d c k m o s u v w y $.
+    $( The zero function on the top of the stack is a stack program:  clear
+       the top entry with a loop.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktop0 $p |- { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom ( NN0
+        X. { 0 } ) /\ y = ( ( ( NN0 X. { 0 } ) ` ( NC1st ` x ) ) NCPair ( NC2nd
+        ` x ) ) ) } e. StkRec $=
+      ( vc vu cv cn0 wcel cfv cc0 cncpair wceq cstkrec wtru a1i wbr cvv syl2anc
+      co wa bitrd vm vo vv vw vk vs cnc1st csn cxp cdm cnc2nd w3a copab c1 cmin
+      cif cmpt cstkwhile wrel stkwhilerel relopab wss stkwhiledmss ncpair1st2nd
+      stktopdm simpr syl eqcomd breq1d cmpo wb id nc1stcl nc2ndcl jca stkrecdec
+      cseq elexi wf stkidf caddc simprd simpld stkdecbr eqid vex fvmptd3 oveq2d
+      biidd eqeq2d stkfort stkitid 0nn0 fconst6 ax-mp eleqtrrd biantrurd adantr
+      fdm fvconst2g oveq1d anbi2d bitr4d stktopbr stkeqrel stkrecwhile eqeltrd
+      mptru ) AEZFGXIUGHZFIUHUIZUJZGBEXJXKHXIUKHJRKULZABUMZLGMXNCFCEZUGHZIKIXPU
+      NUORUPXOUKHJRUQZURHZLMXRXNMUAUBXRXNXRUSMXQUTNXNUSMXMABVANXRUJFVBMXQVCNXNU
+      JFVBMABXKVENMUAEZFGZSZXSUBEZXROZXSUGHZXLGZYBYDXKHZXSUKHZJRZKZSZXSYBXNOZYA
+      YCYBIYGJRZKZYJYAYCYDYGJRZYBXROZYMYAXSYNYBXRYAYNXSYAXTYNXSKMXTVFZXSVDVGVHZ
+      VIYAYOYBIYDDUCPPDECFXOUQZHVJFYGUHUIIVQHZJRZKZYMYAYAYDFGZYGFGZSYOUUAVKYAVL
+      YAUUBUUCYAXTUUBYPXSVMVGZYAXTUUCYPXSVNVGZVOYAUDUCDYGYRUEXQYDPYBUFXQPGYAXQL
+      CVPZVRNFFYRVSYACVTNYAUEEZFGZUFEZFGZSZSZUUGUNWARUUIJRUDEZXQOZUUMUUGUUIJRZK
+      ZUUMUUGUUIYRHZJRZKUULUUNUUNUUPUULUUNWIUULUUHUUJUUNUUPVKUULUUHUUJUULYAUUKU
+      ULVLWBZWCUULUUHUUJUUSWBZUUGUUIUUMCWDQTUULUUOUURUUMUULUUIUUQUUGJUULUUQUUIU
+      ULCUUIXOUUIFYRPYRWEXOUUIKVLUUTUUIPGUULUFWFNWGVHWHWJTWKQYAYTYLYBYAYSYGIJYA
+      UUCUUBYSYGKUUEUUDUCDYGYDCWLQWHWJTTYAYMYEYMSYJYAYEYMYAYDFXLUUDXLFKZYAFFXKV
+      SUVAFIFWMWNFFXKWSWONWPWQYAYIYMYEYAYHYLYBYAYFIYGJYAIFGZUUBYFIKMUVBXTUVBMWM
+      NWRUUDFIYDFWTQXAWJXBXCTYAYKYNYBXNOZYJYAXSYNYBXNYQVIYAUUBUUCUVCYJVKUUDUUEA
+      BYDYGXKYBXDQTXCXEVHMXQLGZXRLGUVDMUUFNXQXFVGXGXH $.
+  $}
+
+  ${
+    $d n x y $.
+    $d x y $.
+    $d x y n $.
+    $d c m o $.
+    $d c m o n $.
+    $d c m o x $.
+    $d c m o y $.
+    $( The successor function on the top of the stack is a stack program.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopsuc $p |- { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom ( n
+        e. NN0 |-> ( n + 1 ) ) /\ y = ( ( ( n e. NN0 |-> ( n + 1 ) ) ` ( NC1st
+        ` x ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec $=
+      ( vc cv cn0 wcel cnc1st cfv c1 caddc cdm cnc2nd cncpair wceq wtru a1i wbr
+      co syl vm vo cmpt w3a copab cstkrec wrel wfun funmpt funrel ax-mp relopab
+      eqid dmmptss stktopdm wa simpr ncpair1st2nd eqcomd breq1d nc1stcl nc2ndcl
+      wb stkincbr syl2anc bitrd wf peano2nn0 fmpti eleqtrrd biantrurd id oveq1d
+      wss fdm ovex fvmpt eqeq2d anbi2d bitr4d stktopbr stkeqrel stkrecinc mptru
+      eqeltrd ) AEZFGWFHIZCFCEZJKSZUCZLZGBEWGWJIWFMINSOUDZABUEZUFGPWMDFDEZHIJKS
+      WNMINSZUCZUFPWPWMPUAUBWPWMWPUGZPWPUHWQDFWOUIWPUJUKQWMUGPWLABULQWPLFVNPDFW
+      OWPWPUMUNQWMLFVNPABWJUOQPUAEZFGZUPZWRUBEZWPRZWRHIZWKGZXAXCWJIZWRMIZNSZOZU
+      PZWRXAWMRZWTXBXAXCJKSZXFNSZOZXIWTXBXCXFNSZXAWPRZXMWTWRXNXAWPWTXNWRWTWSXNW
+      ROPWSUQZWRURTUSZUTWTXCFGZXFFGZXOXMVCWTWSXRXPWRVATZWTWSXSXPWRVBTZXCXFXADVD
+      VEVFWTXMXDXMUPXIWTXDXMWTXCFWKXTWKFOZWTFFWJVGYBCFFWIWJWJUMZWHVHVIFFWJVOUKQ
+      VJVKWTXHXMXDWTXGXLXAWTXEXKXFNWTXRXEXKOXTCXCWIXKFWJWHXCOZWHXCJKYDVLVMYCXCJ
+      KVPVQTVMVRVSVTVFWTXJXNXAWMRZXIWTWRXNXAWMXQUTWTXRXSYEXIVCXTYAABXCXFWJXAWAV
+      EVFVTWBUSWPUFGPDWCQWEWD $.
+  $}
+
+  ${
+    $d x y $.
+    $d c m o z $.
+    $d c m o z x $.
+    $d c m o z y $.
+    $( The first unpairing function ~ df-nc1st on the top of the stack is a
+       stack program.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktop1st $p |- { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom
+        NC1st /\ y = ( ( NC1st ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } e.
+        StkRec $=
+      ( vc cn0 wcel cnc1st cfv cnc2nd cncpair wceq cstkrec wtru a1i wbr syl cvv
+      cv co syl2anc bitrd vm vo vz cdm w3a copab cmpt ccom relco relopab dmcoss
+      wrel wss eqid dmmptss sstrid stktopdm wa simpr ncpair1st2nd eqcomd breq1d
+      nc1stcl nc2ndcl stkunpbr ovex adantr stkbrcot stkswapbr ncpaircl stkpopbr
+      wb vex syl3anc wf nc1stf fdm ax-mp eleqtrrd biantrurd eqidd oveq1d eqeq2d
+      anbi2d bitr4d stktopbr stkeqrel stkrecpop stkrecswap stkunp eqeltrd mptru
+      stkrecco ) AQZDEWNFGZFUDZEBQWOFGWNHGIRJUEZABUFZKELWRHCDCQZHGZFGWSFGZWTHGI
+      RIRUGZUHZCDXAFGXAHGWTIRIRZUGZUHZKLXFWRLUAUBXFWRXFULLXCXEUIMWRULLWQABUJMLX
+      FUDXEUDZDXCXEUKXGDUMLCDXDXEXEUNUOMUPWRUDDUMLABFUQMLUAQZDEZURZXHUBQZXFNZXH
+      FGZWPEZXKXMFGZXHHGZIRZJZURZXHXKWRNZXJXLXRXSXJXLXMXPIRZXKXFNZXRXJXHYAXKXFX
+      JYAXHXJXIYAXHJLXIUSZXHUTOVAZVBXJYBXOXMHGZXPIRZIRZXKXCNZXRXJUCXCXEPPYGPYAX
+      KXJXMDEZXPDEZYAUCQZXENYKYGJVLXJXIYIYCXHVCOZXJXIYJYCXHVDOZXMXPYKCVESYGPEZX
+      JXOYFIVFZMLYAPEZXIYPLXMXPIVFMVGLXKPEZXIYQLUBVMMVGZVHXJYHYEXQIRZXKHNZXRXJU
+      CHXBPPYSPYGXKXJXODEZYEDEZYJYGYKXBNYKYSJVLXJYIUUAYLXMVCOZXJYIUUBYLXMVDOZYM
+      XOYEXPYKCVIVNYSPEXJYEXQIVFMLYNXIYNLYOMVGYRVHXJUUBXQDEZYTXRVLUUDXJUUAYJUUE
+      UUCYMXOXPVJSYEXQXKVKSTTTXJXRXSXSXJXNXRXJXMDWPYLWPDJZXJDDFVOUUFVPDDFVQVRMV
+      SVTXJXRXRXNXJXQXQXKXJXOXOXPIXJXOWAWBWCWDWETXJXTYAXKWRNZXSXJXHYAXKWRYDVBXJ
+      YIYJUUGXSVLYLYMABXMXPFXKWFSTWEWGVALXCKEZXEKEZXFKELHKEZXBKEZUUHUUJLWHMUUKL
+      CWIMHXBWMSUUILCWJMXCXEWMSWKWL $.
+  $}
+
+  ${
+    $d x y $.
+    $d c m o z $.
+    $d c m o z x $.
+    $d c m o z y $.
+    $( The second unpairing function ~ df-nc2nd on the top of the stack is a
+       stack program.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktop2nd $p |- { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom
+        NC2nd /\ y = ( ( NC2nd ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } e.
+        StkRec $=
+      ( vc cn0 wcel cnc1st cfv cnc2nd cdm cncpair wceq cstkrec wtru a1i wbr syl
+      cv co cvv syl2anc vm vo w3a copab cmpt ccom wrel relco relopab dmcoss wss
+      vz dmmptss sstrid stktopdm wa simpr ncpair1st2nd eqcomd breq1d wb nc1stcl
+      eqid nc2ndcl stkunpbr ovex adantr vex stkbrcot ncpaircl stkpopbr bitrd wf
+      nc2ndf fdm ax-mp eleqtrrd biantrurd eqidd oveq1d eqeq2d stktopbr stkeqrel
+      anbi2d bitr4d stkrecpop stkunp stkrecco eqeltrd mptru ) AQZDEWKFGZHIZEBQW
+      LHGWKHGJRKUCZABUDZLEMWOHCDCQZFGZFGWQHGWPHGJRJRZUEZUFZLMWTWOMUAUBWTWOWTUGM
+      HWSUHNWOUGMWNABUINMWTIWSIZDHWSUJXADUKMCDWRWSWSVCUMNUNWOIDUKMABHUONMUAQZDE
+      ZUPZXBUBQZWTOZXBFGZWMEZXEXGHGZXBHGZJRZKZUPZXBXEWOOZXDXFXLXMXDXFXGXJJRZXEW
+      TOZXLXDXBXOXEWTXDXOXBXDXCXOXBKMXCUQZXBURPUSZUTXDXPXGFGZXKJRZXEHOZXLXDULHW
+      SSSXTSXOXEXDXGDEZXJDEZXOULQZWSOYDXTKVAXDXCYBXQXBVBPZXDXCYCXQXBVDPZXGXJYDC
+      VETXTSEXDXSXKJVFNMXOSEZXCYGMXGXJJVFNVGMXESEZXCYHMUBVHNVGVIXDXSDEZXKDEZYAX
+      LVAXDYBYIYEXGVBPXDXIDEZYCYJXDYBYKYEXGVDPYFXIXJVJTXSXKXEVKTVLVLXDXLXMXMXDX
+      HXLXDXGDWMYEWMDKZXDDDHVMYLVNDDHVOVPNVQVRXDXLXLXHXDXKXKXEXDXIXIXJJXDXIVSVT
+      WAWDWEVLXDXNXOXEWOOZXMXDXBXOXEWOXRUTXDYBYCYMXMVAYEYFABXGXJHXEWBTVLWEWCUSM
+      HLEZWSLEZWTLEYNMWFNYOMCWGNHWSWHTWIWJ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d x y G $.
+    $d m o z $.
+    $d m o z F $.
+    $d m o z G $.
+    $d m o z x $.
+    $d m o z y $.
+    $( The composition of two partial functions on the top of the stack is
+       computed by the composition of the stack programs.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stktopco $p |- ( ( ( F e. ( NN0 ^pm NN0 ) /\ G e. ( NN0 ^pm NN0 ) ) /\
+        ( { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y = ( ( F ` (
+        NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec /\ { <. x , y >. | (
+        x e. NN0 /\ ( NC1st ` x ) e. dom G /\ y = ( ( G ` ( NC1st ` x ) )
+        NCPair ( NC2nd ` x ) ) ) } e. StkRec ) ) -> { <. x , y >. | ( x e. NN0
+        /\ ( NC1st ` x ) e. dom ( F o. G ) /\ y = ( ( ( F o. G ) ` ( NC1st ` x
+        ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec ) $=
+      ( cn0 co wcel wa cv cfv cdm cncpair wceq a1i wbr syl cvv syl2anc adantr
+      wb vm vo vz cpm cnc1st cnc2nd w3a copab cstkrec ccom relco relopab dmcoss
+      wrel wss stktopdm sstrid simpr ncpair1st2nd eqcomd breq1d nc1stcl nc2ndcl
+      stktopbr vex stkbrco id simpld simprd prlempmeldm mpbid pm5.32da bitrd wi
+      ovex sseli pm4.71rd wfun pmfun fvco oveq1d eqeq2d anbi12d bicomd stkeqrel
+      dmfco bitr4d stkrecco eqeltrd ) CEEUDFZGZDWJGZHZAIZEGZWNUEJZCKZGBIZWPCJWN
+      UFJZLFMUGABUHZUIGZWOWPDKZGWRWPDJWSLFMUGABUHZUIGZHZHZWOWPCDUJZKZGWRWPXGJWS
+      LFMUGZABUHZWTXCUJZUIXFXKXJXFUAUBXKXJXKUNXFWTXCUKNXJUNXFXIABULNXFXKKXCKZEW
+      TXCUMXLEUOXFABDUPNUQXJKEUOXFABXGUPNXFUAIZEGZHZXMUBIZXKOZXMUEJZXHGZXPXRXGJ
+      ZXMUFJZLFZMZHZXMXPXJOZXOXQXRXBGZXRDJZWQGZXPYGCJZYALFZMZHZHZYDXOXQXRYALFZX
+      PXKOZYMXOXMYNXPXKXOYNXMXOXNYNXMMXFXNURZXMUSPUTZVAXOYOYFYGYALFZXPWTOZHYMXO
+      YFUCWTXCQQYRQYNXPXOXREGZYAEGZYNUCIZXCOYFUUBYRMHTXOXNYTYPXMVBPZXOXNUUAYPXM
+      VCPZABXRYADUUBVDRYRQGXOYGYALVONXFYNQGZXNUUEXFXRYALVONSXFXPQGZXNUUFXFUBVEN
+      SVFXOYFYSYLXOYFHZYGEGZUUAYSYLTUUGYFUUHXOYFURZUUGWLYFUUHTXOWLYFXFWLXNXFWKW
+      LXFWMXEXFVGZVHVISZSDXRVJPVKXOUUAYFUUDSABYGYACXPVDRVLVMVMXOYDYMXOYDYFYDHYM
+      XOYDYFYDYFVNXOXSYFYCXHXBXRCDUMVPSNVQXOYFYDYLUUGXSYHYCYKUUGDVRZYFXSYHTXOUU
+      LYFXOWLUULUUKEEDVSPSZUUIXRCDWFRUUGYBYJXPUUGXTYIYALUUGUULYFXTYIMUUMUUIXRCD
+      VTRWAWBWCVLVMWDVMXOYEYNXPXJOZYDXOXMYNXPXJYQVAXOYTUUAUUNYDTUUCUUDABXRYAXGX
+      PVDRVMWGWEUTXFXAXDXKUIGXFXAXDXFWMXEUUJVIZVHXFXAXDUUOVIWTXCWHRWI $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d x y G $.
+    $d c m o z $.
+    $d c m o z F $.
+    $d c m o z G $.
+    $d c m o z x $.
+    $d c m o z y $.
+    $( The pairing ~ df-prpair of two partial functions on the top of the
+       stack is a stack program:  duplicate the argument, compute both
+       functions and pair the results.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktoppair $p |- ( ( ( F e. ( NN0 ^pm NN0 ) /\ G e. ( NN0 ^pm NN0 ) )
+        /\ ( { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y = ( ( F
+        ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec /\ { <. x , y >.
+        | ( x e. NN0 /\ ( NC1st ` x ) e. dom G /\ y = ( ( G ` ( NC1st ` x ) )
+        NCPair ( NC2nd ` x ) ) ) } e. StkRec ) ) -> { <. x , y >. | ( x e. NN0
+        /\ ( NC1st ` x ) e. dom ( F prPair G ) /\ y = ( ( ( F prPair G ) ` (
+        NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec ) $=
+      ( vc cn0 co wcel wa cfv cncpair wceq cstkrec a1i wbr cvv wb syl2anc bitrd
+      adantr vm vo vz cpm cv cnc1st cdm cnc2nd w3a copab cprpair cmpt ccom wrel
+      relco relopab dmcoss wss eqid dmmptss sstrid stktopdm ncpair1st2nd eqcomd
+      simpr syl breq1d nc1stcl nc2ndcl stkdupbr ovex stkbrcot ncpaircl stktopbr
+      vex stkbrco id simpld prlempmeldm mpbid stkswapbr syl3anc simprd pm5.32da
+      stkpairbr cin wfn elexd prpairfn fndmd eleq2d elin bitrdi anbi1d prpairfv
+      jca sylibr oveq1d eqeq2d anass bicomd bitr4d stkeqrel stkrecswap stkrecco
+      stkpair stkrecdup eqeltrd ) CFFUDGZHZDXIHZIZAUEZFHZXMUFJZCUGZHBUEZXOCJXMU
+      HJZKGLUIABUJZMHZXNXODUGZHXQXODJXRKGLUIABUJZMHZIZIZXNXOCDUKGZUGZHXQXOYFJXR
+      KGLUIZABUJZEFEUEZUFJZYJUHJZUFJZKGYLUHJZKGULZEFYMYKYNKGKGULZUMZYBUMZYPUMZX
+      SUMZEFYKYJKGZULZUMZMYEUUCYIYEUAUBUUCYIUUCUNYEYTUUBUONYIUNYEYHABUPNYEUUCUG
+      UUBUGZFYTUUBUQUUDFURYEEFUUAUUBUUBUSUTNVAYIUGFURYEABYFVBNYEUAUEZFHZIZUUEUB
+      UEZUUCOZUUEUFJZYGHZUUHUUJYFJZUUEUHJZKGZLZIZUUEUUHYIOZUUGUUIUUJXPHZUUJYAHZ
+      UUHUUJCJZUUJDJZKGZUUMKGZLZIZIZUUPUUGUUIUUJUUMKGZUUHUUCOZUVFUUGUUEUVGUUHUU
+      CUUGUVGUUEUUGUUFUVGUUELYEUUFVEZUUEVCVFVDZVGUUGUVHUUJUVGKGZUUHYTOZUVFUUGUC
+      YTUUBPPUVKPUVGUUHUUGUUJFHZUUMFHZUVGUCUEZUUBOUVOUVKLQUUGUUFUVMUVIUUEVHVFZU
+      UGUUFUVNUVIUUEVIVFZUUJUUMUVOEVJRUVKPHZUUGUUJUVGKVKZNYEUVGPHZUUFUVTYEUUJUU
+      MKVKNTYEUUHPHZUUFUWAYEUBVONTZVLUUGUVLUURUUTUVGKGZUUHYSOZIUVFUUGUURUCYSXSP
+      PUWCPUVKUUHUUGUVMUVGFHZUVKUVOXSOUURUVOUWCLIQUVPUUGUVMUVNUWEUVPUVQUUJUUMVM
+      RABUUJUVGCUVOVNRUWCPHZUUGUUTUVGKVKZNYEUVRUUFUVRYEUVSNTUWBVPUUGUURUWDUVEUU
+      GUURIZUWDUUJUUTUUMKGZKGZUUHYROZUVEUWHUCYRYPPPUWJPUWCUUHUWHUUTFHZUVMUVNUWC
+      UVOYPOUVOUWJLQUWHUURUWLUUGUURVEUWHXJUURUWLQUUGXJUURYEXJUUFYEXJXKYEXLYDYEV
+      QZVRZVRTZTCUUJVSVFVTZUUGUVMUURUVPTZUUGUVNUURUVQTZUUTUUJUUMUVOEWAWBUWJPHZU
+      WHUUJUWIKVKZNUUGUWFUURYEUWFUUFUWFYEUWGNTTUUGUWAUURUWBTZVLUWHUWKUUSUVAUWIK
+      GZUUHYQOZIUVEUWHUUSUCYQYBPPUXBPUWJUUHUWHUVMUWIFHZUWJUVOYBOUUSUVOUXBLIQUWQ
+      UWHUWLUVNUXDUWPUWRUUTUUMVMRABUUJUWIDUVOVNRUXBPHZUWHUVAUWIKVKZNUUGUWSUURYE
+      UWSUUFUWSYEUWTNTTUXAVPUWHUUSUXCUVDUWHUUSIZUXCUUTUVAUUMKGZKGZUUHYOOZUVDUXG
+      UCYOYPPPUXIPUXBUUHUXGUVAFHZUWLUVNUXBUVOYPOUVOUXILQUXGUUSUXKUWHUUSVEUXGXKU
+      USUXKQUWHXKUUSUUGXKUURYEXKUUFYEXJXKUWNWCTZTTDUUJVSVFVTZUWHUWLUUSUWPTZUWHU
+      VNUUSUWRTZUVAUUTUUMUVOEWAWBUXIPHUXGUUTUXHKVKNUWHUXEUUSUUGUXEUURYEUXEUUFUX
+      EYEUXFNTTTUWHUWAUUSUXATVLUXGUWLUXKUVNUXJUVDQUXNUXMUXOUUTUVAUUMUUHEWEWBSWD
+      SSWDSSSUUGUUPUVFUUGUUPUURUUSIZUVDIZUVFUUGUUPUXPUUOIUXQUUGUUKUXPUUOUUGUUKU
+      UJXPYAWFZHZUXPUUGYGUXRUUJUUGUXRYFUUGCPHZDPHZYFUXRWGUUGCXIUWOWHZUUGDXIUXLW
+      HZCDPPWIRWJWKUUJXPYAWLZWMWNUUGUXPUUOUVDUUGUXPIZUUNUVCUUHUYEUULUVBUUMKUYEU
+      XTUYAIUXSUULUVBLUYEUXTUYAUUGUXTUXPUYBTUUGUYAUXPUYCTWPUYEUXPUXSUUGUXPVEUYD
+      WQCDUUJPPWORWRWSWDSUURUUSUVDWTWMXASUUGUUQUVGUUHYIOZUUPUUGUUEUVGUUHYIUVJVG
+      UUGUVMUVNUYFUUPQUVPUVQABUUJUUMYFUUHVNRSXBXCVDYEYTMHZUUBMHZUUCMHYEYSMHZXTU
+      YGYEYRMHZYPMHZUYIYEYQMHZYCUYJYEYOMHZUYKUYLUYMYEEXFNUYKYEEXDNZYOYPXERYEXTY
+      CYEXLYDUWMWCZWCYQYBXERUYNYRYPXERYEXTYCUYOVRYSXSXERUYHYEEXGNYTUUBXERXH $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d t w $.
+    $d t w F $.
+    $d t w x $.
+    $d t w y $.
+    $( The partial function on the top entry, see ~ stktopbr , of a partial
+       function on ` NN0 ` is a partial function on ` NN0 ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stktoppm $p |- ( F e. ( NN0 ^pm NN0 ) -> { <. x , y >. | ( x e. NN0 /\
+        ( NC1st ` x ) e. dom F /\ y = ( ( F ` ( NC1st ` x ) ) NCPair ( NC2nd `
+        x ) ) ) } e. ( NN0 ^pm NN0 ) ) $=
+      ( vw vt cn0 co wcel cv cnc1st cfv cdm cnc2nd cncpair wceq copab wa fveq2d
+      w3a cvv cpm wss crn funopab4 df-3an opabbii funeqi mpbir a1i stktopdm wbr
+      wfun wex vex elrn simpr wb id eleq1d oveq12d eqeq2d 3anbi123d eqeq1d eqid
+      biidd brabg mp2an sylib simp3d simp2d simpl prlempmeldm syl mpbid nc2ndcl
+      simp1d ncpaircl syl2anc eqeltrd ex exlimdv biimtrid ssrdv prlempm syl3anc
+      ) CFFUAGZHZAIZFHZWHJKZCLZHZBIZWJCKZWHMKZNGZOZSZABPZULZWSLFUBZWSUCZFUBWSWF
+      HWTWGWTWIWLQZWQQZABPZULXCABWPUDWSXEWRXDABWIWLWQUEUFUGUHUIXAWGABCUJUIWGDXB
+      FDIZXBHEIZXFWSUKZEUMWGXFFHZEXFWSDUNZUOWGXHXIEWGXHXIWGXHQZXFXGJKZCKZXGMKZN
+      GZFXKXGFHZXLWKHZXFXOOZXKXHXPXQXRSZWGXHUPXGTHXFTHXHXSUQEUNXJWRXPXQWMXOOZSX
+      SABXGXFTTWSWHXGOZWIXPWLXQWQXTYAWHXGFYAURZUSYAWJXLWKYAWHXGJYBRZUSYAWPXOWMY
+      AWNXMWOXNNYAWJXLCYCRYAWHXGMYBRUTVAVBWMXFOZXPXPXQXQXTXRYDXPVEYDXQVEYDWMXFX
+      OYDURVCVBWSVDVFVGVHZVIXKXMFHZXNFHZXOFHXKXQYFXKXPXQXRYEVJXKWGXQYFUQWGXHVKC
+      XLVLVMVNXKXPYGXKXPXQXRYEVPXGVOVMXMXNVQVRVSVTWAWBWCWSWDWE $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y A $.
+    $d x y F $.
+    $d x y R $.
+    $d w A $.
+    $d w F $.
+    $d w R $.
+    $d w x $.
+    $d w y $.
+    $( The domain of the partial function on the top entry, see ~ stktopbr .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopeldm $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( A NCPair R ) e. dom
+        { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y = ( ( F ` (
+        NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } <-> A e. dom F ) ) $=
+      ( vw cn0 wcel wa cncpair co cv cnc1st cfv cdm cnc2nd wceq w3a copab wex
+      wbr wb ncpaircl eldmg syl stktopbr exbidv bitrd 19.42v ovex isseti bitr4i
+      biantru bitrdi ) CGHDGHIZCDJKZALZGHUQMNZEOZHBLURENUQPNJKQRABSZOHZCUSHZFLZ
+      CENZDJKZQZIZFTZVBUOVAUPVCUTUAZFTZVHUOUPGHVAVJUBCDUCFUPUTGUDUEUOVIVGFABCDE
+      VCUFUGUHVHVBVFFTZIVBVBVFFUIVKVBFVEVDDJUJUKUMULUN $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y A $.
+    $d x y F $.
+    $d x y R $.
+    $( Value of the partial function on the top entry, see ~ stktopbr .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopfv $p |- ( ( F e. ( NN0 ^pm NN0 ) /\ A e. dom F /\ R e. NN0 ) ->
+        ( { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y = ( ( F ` (
+        NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } ` ( A NCPair R ) ) = ( ( F ` A
+        ) NCPair R ) ) $=
+      ( cn0 cpm co wcel cdm w3a cv cnc1st cfv cnc2nd cncpair wceq copab syl wa
+      wfun wbr id simp1d stktoppm pmfun simp2d eqidd jca wb wf wss elpmi simprd
+      sseldd simp3d stktopbr syl2anc mpbird funbrfv sylc ) EFFGHZIZCEJZIZDFIZKZ
+      ALZFIVHMNZVDIBLVIENVHONPHQKABRZUAZCDPHZCENDPHZVJUBZVLVJNVMQVGVJVBIZVKVGVC
+      VOVGVCVEVFVGUCZUDZABEUESFFVJUFSVGVNVEVMVMQZTZVGVEVRVGVCVEVFVPUGZVGVMUHUIV
+      GCFIVFVNVSUJVGVDFCVGVDFEUKZVDFULZVGVCWAWBTVQFFEUMSUNVTUOVGVCVEVFVPUPABCDE
+      VMUQURUSVLVMVJUTVA $.
+  $}
+
+  ${
+    $d e G $.
+    $( Lemma for ~ stktoprec :  the domain of the step of primitive
+       recursion.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkstepdm $p |- dom ( e e. dom G |-> ( ( NC1st ` e ) NCPair ( ( ( NC1st
+        ` ( NC2nd ` e ) ) + 1 ) NCPair ( G ` e ) ) ) ) = dom G $=
+      ( cv cnc1st cfv cnc2nd c1 caddc cncpair cvv wcel cdm wral cmpt wceq rgenw
+      co ovex dmmptg ax-mp ) ACZDEZUAFEDEGHQUABEIQZIQZJKZABLZMAUFUDNLUFOUEAUFUB
+      UCIRPAUFUDJST $.
+  $}
+
+  ${
+    $d e E $.
+    $d e E $.
+    $d e G $.
+    $( Lemma for ~ stktoprec :  value of the step of primitive recursion.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkstepfv $p |- ( ( G e. ( NN0 ^pm NN0 ) /\ E e. dom G ) -> ( ( e e.
+        dom G |-> ( ( NC1st ` e ) NCPair ( ( ( NC1st ` ( NC2nd ` e ) ) + 1 )
+        NCPair ( G ` e ) ) ) ) ` E ) = ( ( NC1st ` E ) NCPair ( ( ( NC1st ` (
+        NC2nd ` E ) ) + 1 ) NCPair ( G ` E ) ) ) ) $=
+      ( cn0 cpm co wcel cdm wa cv cnc1st cfv cnc2nd c1 caddc cncpair cvv fveq2d
+      id oveq12d cmpt eqid wceq oveq1d simprd ovex a1i fvmptd3 ) CDDEFGZBCHZGZI
+      ZABAJZKLZUMMLZKLZNOFZUMCLZPFZPFZBKLZBMLZKLZNOFZBCLZPFZPFZUJAUJUTUAZQVHUBU
+      MBUCZUNVAUSVFPVIUMBKVISZRVIUQVDURVEPVIUPVCNOVIUOVBKVIUMBMVJRRUDVIUMBCVJRT
+      TULUIUKULSUEVGQGULVAVFPUFUGUH $.
+  $}
+
+  ${
+    $d e G $.
+    $( Lemma for ~ stktoprec :  the step of primitive recursion is a partial
+       function on ` NN0 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stksteppm $p |- ( G e. ( NN0 ^pm NN0 ) -> ( e e. dom G |-> ( ( NC1st `
+        e ) NCPair ( ( ( NC1st ` ( NC2nd ` e ) ) + 1 ) NCPair ( G ` e ) ) ) )
+        e. ( NN0 ^pm NN0 ) ) $=
+      ( cn0 cpm co cdm cv cnc1st cfv cnc2nd c1 caddc cncpair wss simprd nc1stcl
+      wcel syl ncpaircl syl2anc cmpt crn funmpt a1i stkstepdm wf elpmi eqsstrid
+      wfun wral wa adantr sseldd nc2ndcl peano2nn0 simpld prlempmeldm ralrimiva
+      id wb mpbid eqid rnmptss prlempm syl3anc ) BCCDEZQZABFZAGZHIZVIJIZHIZKLEZ
+      VIBIZMEZMEZUAZUIZVQFZCNVQUBCNZVQVFQVRVGAVHVPUCUDVGVSVHCABUEVGVHCBUFVHCNZC
+      CBUGOZUHVGVPCQZAVHUJVTVGWCAVHVGVIVHQZUKZVJCQZVOCQZWCWEVICQZWFWEVHCVIVGWAW
+      DWBULWEVGWDWEUSZOZUMZVIPRWEVMCQZVNCQZWGWEVLCQZWLWEVKCQZWNWEWHWOWKVIUNRVKP
+      RVLUORWEWDWMWJWEVGWDWMUTWEVGWDWIUPBVIUQRVAVMVNSTVJVOSTURAVHVPCVQVQVBVCRVQ
+      VDVE $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y G $.
+    $d x y e $.
+    $d e G $.
+    $d e x $.
+    $d e y $.
+    $d c m o z $.
+    $d c m o z G $.
+    $d c m o z e $.
+    $d c m o z x $.
+    $d c m o z y $.
+    $( Lemma for ~ stktoprec :  the step of primitive recursion on the top
+       of the stack is a stack program.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopstep $p |- ( ( G e. ( NN0 ^pm NN0 ) /\ { <. x , y >. | ( x e. NN0
+        /\ ( NC1st ` x ) e. dom G /\ y = ( ( G ` ( NC1st ` x ) ) NCPair ( NC2nd
+        ` x ) ) ) } e. StkRec ) -> { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x )
+        e. dom ( e e. dom G |-> ( ( NC1st ` e ) NCPair ( ( ( NC1st ` ( NC2nd `
+        e ) ) + 1 ) NCPair ( G ` e ) ) ) ) /\ y = ( ( ( e e. dom G |-> ( (
+        NC1st ` e ) NCPair ( ( ( NC1st ` ( NC2nd ` e ) ) + 1 ) NCPair ( G ` e )
+        ) ) ) ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec ) $=
+      ( vc vz cn0 co wcel cfv cncpair wceq cstkrec a1i wbr cvv wb syl2anc bitrd
+      adantr vm vo cpm cv cnc1st cdm cnc2nd copab wa caddc cmpt ccom wrel relco
+      w3a c1 relopab dmcoss wss eqid dmmptss sstrid stktopdm simpr ncpair1st2nd
+      syl eqcomd breq1d nc1stcl nc2ndcl stkdupbr vex stkbrcot ncpaircl stktopbr
+      ovex stkbrco simpld prlempmeldm mpbid stkswapbr syl3anc stkunpbr stkpopbr
+      id stkincbr peano2nn0 stkrotbr syl22anc stkpairbr stkstepdm eleq2d anbi1d
+      pm5.32da oveq1d eqeq2d bicomd bitr4d stkeqrel stkpair stkrecswap stkrecco
+      stkstepfv stkrecrot stkrecinc stkrecpop stkunp simprd stkrecdup eqeltrd )
+      DGGUCHIZAUDZGIZXLUEJZDUFZIBUDZXNDJXLUGJZKHLUOABUHZMIZUIZXMXNCXOCUDZUEJYAU
+      GJUEJUPUJHYADJKHKHUKZUFZIXPXNYBJXQKHLUOZABUHZEGEUDZUEJZYFUGJZUEJZKHYHUGJZ
+      KHUKZEGYIYGYJKHKHUKZULZYKULZYLULZEGYJUEJYGYIYJUGJKHKHKHUKZULZEGYGUPUJHYHK
+      HUKZULZUGULZYLULZEGYGUEJYGUGJYHKHKHUKZULZYLULZUUBULZYLULZXRULZEGYGYFKHZUK
+      ZULZMXTUUJYEXTUAUBUUJYEUUJUMXTUUGUUIUNNYEUMXTYDABUQNXTUUJUFUUIUFZGUUGUUIU
+      RUUKGUSXTEGUUHUUIUUIUTVANVBYEUFGUSXTABYBVCNXTUAUDZGIZUIZUULUBUDZUUJOZUULU
+      EJZYCIZUUOUUQYBJZUULUGJZKHZLZUIZUULUUOYEOZUUNUUPUUQXOIZUUOUUQUEJZUUQUGJZU
+      EJZUPUJHZUUQDJZKHZKHZUUTKHZLZUIZUVCUUNUUPUUQUUTKHZUUOUUJOZUVOUUNUULUVPUUO
+      UUJUUNUVPUULUUNUUMUVPUULLXTUUMVDZUULVEVFVGZVHUUNUVQUUQUVPKHZUUOUUGOZUVOUU
+      NFUUGUUIPPUVTPUVPUUOUUNUUQGIZUUTGIZUVPFUDZUUIOUWDUVTLQUUNUUMUWBUVRUULVIVF
+      ZUUNUUMUWCUVRUULVJVFZUUQUUTUWDEVKRUVTPIZUUNUUQUVPKVPZNXTUVPPIZUUMUWIXTUUQ
+      UUTKVPNTXTUUOPIZUUMUWJXTUBVLNTZVMUUNUWAUVEUVJUVPKHZUUOUUFOZUIUVOUUNUVEFUU
+      FXRPPUWLPUVTUUOUUNUWBUVPGIZUVTUWDXROUVEUWDUWLLUIQUWEUUNUWBUWCUWNUWEUWFUUQ
+      UUTVNRABUUQUVPDUWDVORUWLPIZUUNUVJUVPKVPZNXTUWGUUMUWGXTUWHNTUWKVQUUNUVEUWM
+      UVNUUNUVEUIZUWMUUQUVJUUTKHZKHZUUOUUEOZUVNUWQFUUEYLPPUWSPUWLUUOUWQUVJGIZUW
+      BUWCUWLUWDYLOUWDUWSLQUWQUVEUXAUUNUVEVDZUWQXKUVEUXAQUUNXKUVEXTXKUUMXTXKXSX
+      TWEZVRTTZDUUQVSVFVTZUUNUWBUVEUWETZUUNUWCUVEUWFTZUVJUUQUUTUWDEWAWBUWSPIZUW
+      QUUQUWRKVPZNUUNUWOUVEXTUWOUUMUWOXTUWPNTTUUNUWJUVEUWKTZVMUWQUWTUVFUVGUWRKH
+      ZKHZUUOUUDOZUVNUWQFUUDUUBPPUXLPUWSUUOUWQUWBUWRGIZUWSUWDUUBOUWDUXLLQUXFUWQ
+      UXAUWCUXNUXEUXGUVJUUTVNRZUUQUWRUWDEWCRUXLPIZUWQUVFUXKKVPZNUUNUXHUVEXTUXHU
+      UMUXHXTUXINTTUXJVMUWQUXMUVGUVFUWRKHZKHZUUOUUCOZUVNUWQFUUCYLPPUXSPUXLUUOUW
+      QUVFGIZUVGGIZUXNUXLUWDYLOUWDUXSLQUUNUYAUVEUUNUWBUYAUWEUUQVIVFZTZUUNUYBUVE
+      UUNUWBUYBUWEUUQVJVFZTZUXOUVFUVGUWRUWDEWAWBUXSPIZUWQUVGUXRKVPZNUUNUXPUVEXT
+      UXPUUMUXPXTUXQNTTUXJVMUWQUXTUVHUVGUGJZUXRKHZKHZUUOUUAOZUVNUWQFUUAUUBPPUYK
+      PUXSUUOUWQUYBUXRGIZUXSUWDUUBOUWDUYKLQUYFUWQUYAUXNUYMUYDUXOUVFUWRVNRZUVGUX
+      RUWDEWCRUYKPIZUWQUVHUYJKVPZNUUNUYGUVEXTUYGUUMUYGXTUYHNTTUXJVMUWQUYLUYIUVH
+      UXRKHZKHZUUOYTOZUVNUWQFYTYLPPUYRPUYKUUOUWQUVHGIZUYIGIZUYMUYKUWDYLOUWDUYRL
+      QUUNUYTUVEUUNUYBUYTUYEUVGVIVFZTZUUNVUAUVEUUNUYBVUAUYEUVGVJVFTZUYNUVHUYIUX
+      RUWDEWAWBUYRPIZUWQUYIUYQKVPZNUUNUYOUVEXTUYOUUMUYOXTUYPNTTUXJVMUWQUYSUYQUU
+      OYSOZUVNUWQFYSUGPPUYQPUYRUUOUWQVUAUYQGIZUYRUWDUGOUWDUYQLQVUDUWQUYTUYMVUHV
+      UCUYNUVHUXRVNRUYIUYQUWDWDRUYQPIZUWQUVHUXRKVPZNUUNVUEUVEXTVUEUUMVUEXTVUFNT
+      TUXJVMUWQVUGUVIUXRKHZUUOYQOZUVNUWQFYQYRPPVUKPUYQUUOUWQUYTUYMUYQUWDYROUWDV
+      UKLQVUCUYNUVHUXRUWDEWFRVUKPIZUWQUVIUXRKVPZNUUNVUIUVEXTVUIUUMVUIXTVUJNTTUX
+      JVMUWQVULUVJUVIUVFUUTKHZKHZKHZUUOYOOZUVNUWQFYOYPPPVUQPVUKUUOUWQUVIGIZUYAU
+      XAUWCVUKUWDYPOUWDVUQLQUUNVUSUVEUUNUYTVUSVUBUVHWGVFTZUYDUXEUXGUVIUVFUVJUUT
+      UWDEWHWIVUQPIZUWQUVJVUPKVPZNUUNVUMUVEXTVUMUUMVUMXTVUNNTTUXJVMUWQVURUVIUVJ
+      VUOKHZKHZUUOYNOZUVNUWQFYNYLPPVVDPVUQUUOUWQUXAVUSVUOGIZVUQUWDYLOUWDVVDLQUX
+      EVUTUUNVVFUVEUUNUYAUWCVVFUYCUWFUVFUUTVNRTZUVJUVIVUOUWDEWAWBVVDPIZUWQUVIVV
+      CKVPZNUUNVVAUVEXTVVAUUMVVAXTVVBNTTUXJVMUWQVVEUVKVUOKHZUUOYMOZUVNUWQFYMYKP
+      PVVJPVVDUUOUWQVUSUXAVVFVVDUWDYKOUWDVVJLQVUTUXEVVGUVIUVJVUOUWDEWJWBVVJPIZU
+      WQUVKVUOKVPZNUUNVVHUVEXTVVHUUMVVHXTVVINTTUXJVMUWQVVKUVFUVKUUTKHZKHZUUOYKO
+      ZUVNUWQFYKYLPPVVOPVVJUUOUWQUVKGIZUYAUWCVVJUWDYLOUWDVVOLQUWQVUSUXAVVQVUTUX
+      EUVIUVJVNRZUYDUXGUVKUVFUUTUWDEWAWBVVOPIUWQUVFVVNKVPNUUNVVLUVEXTVVLUUMVVLX
+      TVVMNTTUXJVMUWQUYAVVQUWCVVPUVNQUYDVVRUXGUVFUVKUUTUUOEWJWBSSSSSSSSSSSWNSSS
+      UUNUVCUVOUUNUVCUVEUVBUIUVOUUNUURUVEUVBUUNYCXOUUQYCXOLUUNCDWKNWLWMUUNUVEUV
+      BUVNUWQUVAUVMUUOUWQUUSUVLUUTKUWQXKUVEUUSUVLLUXDUXBCUUQDXCRWOWPWNSWQSUUNUV
+      DUVPUUOYEOZUVCUUNUULUVPUUOYEUVSVHUUNUWBUWCVVSUVCQUWEUWFABUUQUUTYBUUOVORSW
+      RWSVGXTUUGMIZUUIMIZUUJMIXTUUFMIZXSVVTXTUUEMIZYLMIZVWBXTUUDMIZUUBMIZVWCXTU
+      UCMIZVWDVWEXTUUAMIZVWFVWGXTYTMIZVWDVWHXTYSMIZUGMIZVWIXTYQMIZYRMIZVWJXTYOM
+      IZYPMIZVWLXTYNMIZVWDVWNXTYMMIZYKMIZVWPXTVWRVWDVWQVWRXTEWTNZVWDXTEXANZYKYL
+      XBRVWSYMYKXBRVWTYNYLXBRVWOXTEXDNYOYPXBRVWMXTEXENYQYRXBRVWKXTXFNYSUGXBRVWT
+      YTYLXBRVWFXTEXGNZUUAUUBXBRVWTUUCYLXBRVXAUUDUUBXBRVWTUUEYLXBRXTXKXSUXCXHUU
+      FXRXBRVWAXTEXINUUGUUIXBRXJ $.
+  $}
+
+  ${
+    $d k n $.
+    $d k n A $.
+    $d k n F $.
+    $d k n G $.
+    $d k n K $.
+    $( Lemma for ~ stktoprec :  if a primitive recursion ~ df-prrec is
+       defined at ` ( A NCPair K ) ` , then its first function is defined at `
+       A ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecdmf $p |- ( ( ( F e. ( NN0 ^pm NN0 ) /\ G e. ( NN0 ^pm NN0 ) ) /\
+        A e. NN0 /\ K e. NN0 ) -> ( ( A NCPair K ) e. dom ( F prRec G ) -> A e.
+        dom F ) ) $=
+      ( vn vk cn0 co wcel wa cncpair cdm wi cv cc0 wceq id oveq2d eleq1d imbi1d
+      cprrec c1 caddc prrecdm0 biimpd wb simpll simpld simprd simplr prrecdmsuc
+      cpm cfv syl12anc simpl syl6 simpr syld nn0indd 3impa ) BGGULHZICVAIJZAGIZ
+      DGIADKHZBCUAHZLZIZABLIZMZVBVCJZAENZKHZVFIZVHMAOKHZVFIZVHMAFNZKHZVFIZVHMZA
+      VPUBUCHZKHZVFIZVHMVIEFDVKOPZVMVOVHWCVLVNVFWCVKOAKWCQRSTVKVPPZVMVRVHWDVLVQ
+      VFWDVKVPAKWDQRSTVKVTPZVMWBVHWEVLWAVFWEVKVTAKWEQRSTVKDPZVMVGVHWFVLVDVFWFVK
+      DAKWFQRSTVJVOVHABCUDUEVJVPGIZJZVSJZWBVRVHWIWBVRAVPVQVEUMKHKHCLIZJZVRWIWBW
+      KWIVBVCWGWBWKUFWIVBVCVJWGVSUGZUHWIVBVCWLUIVJWGVSUJABCVPUKUNUEVRWJUOUPWHVS
+      UQURUSUT $.
+  $}
+
+  ${
+    $d u v x y e G $.
+    $d x y $.
+    $d x y A $.
+    $d x y F $.
+    $d x y G $.
+    $d x y J $.
+    $d x y R $.
+    $d x y e $.
+    $d x y u $.
+    $d x y v $.
+    $d e A $.
+    $d e F $.
+    $d e G $.
+    $d e J $.
+    $d e R $.
+    $d e u $.
+    $d e v $.
+    $d e x $.
+    $d e y $.
+    $d k n $.
+    $d k n A $.
+    $d k n F $.
+    $d k n G $.
+    $d k n J $.
+    $d k n R $.
+    $d k n e $.
+    $d k n u $.
+    $d k n v $.
+    $d k n x $.
+    $d k n y $.
+    $( Lemma for ~ stktoprec :  the iterates of the step of primitive
+       recursion on stacks, see ~ stkstepfv , are defined exactly as long as
+       the primitive recursion ~ df-prrec is defined, and they carry its
+       values.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkitrec $p |- ( ( ( ( F e. ( NN0 ^pm NN0 ) /\ G e. ( NN0 ^pm NN0 ) )
+        /\ ( A e. dom F /\ R e. NN0 ) ) /\ J e. NN0 ) -> ( ( ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom (
+        e e. dom G |-> ( ( NC1st ` e ) NCPair ( ( ( NC1st ` ( NC2nd ` e ) ) + 1
+        ) NCPair ( G ` e ) ) ) ) /\ y = ( ( ( e e. dom G |-> ( ( NC1st ` e )
+        NCPair ( ( ( NC1st ` ( NC2nd ` e ) ) + 1 ) NCPair ( G ` e ) ) ) ) ` (
+        NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } ` u ) ) , ( NN0 X. { ( ( A
+        NCPair ( 0 NCPair ( F ` A ) ) ) NCPair R ) } ) ) ` J ) e. NN0 <-> ( A
+        NCPair J ) e. dom ( F prRec G ) ) /\ ( ( A NCPair J ) e. dom ( F prRec
+        G ) -> ( seq 0 ( ( u e. _V , v e. _V |-> ( { <. x , y >. | ( x e. NN0
+        /\ ( NC1st ` x ) e. dom ( e e. dom G |-> ( ( NC1st ` e ) NCPair ( ( (
+        NC1st ` ( NC2nd ` e ) ) + 1 ) NCPair ( G ` e ) ) ) ) /\ y = ( ( ( e e.
+        dom G |-> ( ( NC1st ` e ) NCPair ( ( ( NC1st ` ( NC2nd ` e ) ) + 1 )
+        NCPair ( G ` e ) ) ) ) ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } ` u
+        ) ) , ( NN0 X. { ( ( A NCPair ( 0 NCPair ( F ` A ) ) ) NCPair R ) } ) )
+        ` J ) = ( ( A NCPair ( J NCPair ( ( F prRec G ) ` ( A NCPair J ) ) ) )
+        NCPair R ) ) ) ) $=
+      ( cn0 co wcel wa cfv cncpair wceq cc0 syl2anc adantr vn vk cpm cdm cv cvv
+      cnc1st cnc2nd c1 caddc cmpt w3a copab cmpo csn cxp cprrec wb wi id fveq2d
+      eleq1d oveq2d bibi12d oveq12d oveq1d eqeq12d imbi12d anbi12d wf wss elpmi
+      cseq simpld syl simprd sseldd 0nn0 a1i prlempmeldm mpbid ncpaircl eqeltrd
+      priterval0 prrecdm0 mpbird prrecfv0 eqtr4d a1d jca pritervalsuc stksteppm
+      2thd stktoppm bitr4d stktopdm sseld pm4.71rd bitrd mpd prrecpm stktopeldm
+      simpr stkstepdm eleq2d pm5.32da anbi1d prrecdmsuc eqtrd eleqtrrd stktopfv
+      syl3anc stkstepfv nc1stpair nc2ndpair prrecfvsuc eqcomd ex nn0indd ) HKKU
+      CLZMZIXTMZNZEHUDZMZFKMZNZNZUAUEZDCUFUFDUEAUEZKMYJUGOZGIUDZGUEZUGOYMUHOUGO
+      UIUJLYMIOPLPLUKZUDZMBUEYKYNOYJUHOPLQULABUMZOUNKEREHOZPLZPLZFPLZUOUPRVMZOZ
+      KMZEYIPLZHIUQLZUDZMZURZUUGUUBEYIUUDUUEOZPLZPLZFPLZQZUSZNRUUAOZKMZERPLZUUF
+      MZURZUURUUOERUUQUUEOZPLZPLZFPLZQZUSZNUBUEZUUAOZKMZEUVFPLZUUFMZURZUVJUVGEU
+      VFUVIUUEOZPLZPLZFPLZQZUSZNZUVFUIUJLZUUAOZKMZEUVSPLZUUFMZURZUWCUVTEUVSUWBU
+      UEOZPLZPLZFPLZQZUSZNJUUAOZKMZEJPLZUUFMZURZUWNUWKEJUWMUUEOZPLZPLZFPLZQZUSZ
+      NUAUBJYIRQZUUHUUSUUNUVEUXBUUCUUPUUGUURUXBUUBUUOKUXBYIRUUAUXBUTZVAZVBUXBUU
+      DUUQUUFUXBYIREPUXCVCZVBZVDUXBUUGUURUUMUVDUXFUXBUUBUUOUULUVCUXDUXBUUKUVBFP
+      UXBUUJUVAEPUXBYIRUUIUUTPUXCUXBUUDUUQUUEUXEVAVEVCVFVGVHVIYIUVFQZUUHUVKUUNU
+      VQUXGUUCUVHUUGUVJUXGUUBUVGKUXGYIUVFUUAUXGUTZVAZVBUXGUUDUVIUUFUXGYIUVFEPUX
+      HVCZVBZVDUXGUUGUVJUUMUVPUXKUXGUUBUVGUULUVOUXIUXGUUKUVNFPUXGUUJUVMEPUXGYIU
+      VFUUIUVLPUXHUXGUUDUVIUUEUXJVAVEVCVFVGVHVIYIUVSQZUUHUWDUUNUWJUXLUUCUWAUUGU
+      WCUXLUUBUVTKUXLYIUVSUUAUXLUTZVAZVBUXLUUDUWBUUFUXLYIUVSEPUXMVCZVBZVDUXLUUG
+      UWCUUMUWIUXPUXLUUBUVTUULUWHUXNUXLUUKUWGFPUXLUUJUWFEPUXLYIUVSUUIUWEPUXMUXL
+      UUDUWBUUEUXOVAVEVCVFVGVHVIYIJQZUUHUWOUUNUXAUXQUUCUWLUUGUWNUXQUUBUWKKUXQYI
+      JUUAUXQUTZVAZVBUXQUUDUWMUUFUXQYIJEPUXRVCZVBZVDUXQUUGUWNUUMUWTUYAUXQUUBUWK
+      UULUWSUXSUXQUUKUWRFPUXQUUJUWQEPUXQYIJUUIUWPPUXRUXQUUDUWMUUEUXTVAVEVCVFVGV
+      HVIYHUUSUVEYHUUPUURYHUUOYTKYHYTKMZUUOYTQYHYSKMZYFUYBYHEKMZYRKMZUYCYHYDKEY
+      HYDKHVJZYDKVKZYHYAUYFUYGNZYHYAYBYHYCYGYHUTZVNZVNZKKHVLZVOVPYHYEYFYHYCYGUY
+      IVPZVNZVQZYHRKMZYQKMZUYEUYPYHVRVSYHYEUYQUYNYHYAYEUYQURUYKHEVTVOWARYQWBSEY
+      RWBSYHYEYFUYMVPYSFWBSZCDYTYPKWDVOZUYRWCYHUURYEUYNYHYCUYDUURYEURUYJUYOEHIW
+      ESWFWMYHUVDUURYHUUOYTUVCUYSYHUVBYSFPYHUVAYREPYHUUTYQRPYHYCUYDUUTYQQUYJUYO
+      EHIWGSVCVCVFWHWIWJYHUVFKMZNZUVRNZUWDUWJVUBUWAUVJUVNYLMZNZUWCVUBUWAUVHVUCN
+      ZVUDVUBUWAUVHUVGYPUDZMZNZVUEVUBUWAVUGVUHVUBUWAUVGYPOZKMZVUGVUBUVTVUIKVUBU
+      YTUVTVUIQZVUBYHUYTVUBVUAUVRVUBUTZVNZVPZCDYTYPUVFWKVOZVBVUBYPXTMZVUGVUJURV
+      UBYNXTMZVUPVUBYBVUQVUBYAYBVUBYCYGVUBYHUYTVUMVNZVNZVPZGIWLVOZABYNWNVOYPUVG
+      VTVOWOVUBVUGUVHVUBVUFKUVGVUFKVKVUBABYNWPVSWQWRWSVUBUVHVUGVUCVUBUVHNZVUGUV
+      NYOMZVUCVVBVUGUVOVUFMZVVCVVBUVGUVOVUFVVBUVJUVPVVBUVHUVJVUBUVHXCVUBUVKUVHV
+      UBUVKUVQVUBVUAUVRVULVPZVNZTWAZVUBUVQUVHVUBUVKUVQVVEVPZTWTVBVVBUVNKMZYFVVD
+      VVCURVVBUYDUVMKMZVVIVUBUYDUVHVUBYDKEVUBUYFUYGVUBYAUYHVUBYAYBVUSVNUYLVOVPV
+      UBYEYFVUBYCYGVURVPZVNVQZTVVBUYTUVLKMZVVJVUBUYTUVHVUNTVVBUVJVVMVVGVVBUUEXT
+      MZUVJVVMURZVUBVVNUVHVVNVUBHIXAVSZTUUEUVIVTZVOWAUVFUVLWBZSEUVMWBSVUBYFUVHV
+      UBYEYFVVKVPZTABUVNFYNXBSWSVVBYOYLUVNYOYLQZVVBGIXDZVSXEWSXFWSVUBUVHUVJVUCV
+      VFXGWSVUBYCUYDUYTNZUWCVUDURZVUSVUBUYDUYTVVLVUNWJEHIUVFXHSZWOVUBUWCUWIVUBU
+      WCNZUVTUVNYNOZFPLZUWHVWEUVTUVOYPOZVWGVWEUVTVUIVWHVUBVUKUWCVUOTVWEUVGUVOYP
+      VWEUVJUVPVWEUVJVUCVWEUWCVUDVUBUWCXCVUBVWCUWCVWDTWAZVNZVUBUVQUWCVVHTWTVAXI
+      VWEVUQVVCYFVWHVWGQVUBVUQUWCVVATVWEUVNYLYOVWEUVJVUCVWIVPZVVTVWEVWAVSXJVUBY
+      FUWCVVSTABUVNFYNXKXLXIVWEVWFUWGFPVWEVWFEUVSUVNIOZPLZPLZUWGVWEVWFUVNUGOZUV
+      NUHOZUGOZUIUJLZVWLPLZPLZVWNVWEYBVUCVWFVWTQVUBYBUWCVUTTVWKGUVNIXMSVWEVWOEV
+      WSVWMPVWEUYDVVJVWOEQVUBUYDUWCVVLTZVWEUYTVVMVVJVUBUYTUWCVUNTZVWEUVJVVMVWJV
+      WEVVNVVOVUBVVNUWCVVPTVVQVOWAZVVRSZEUVMXNSVWEVWRUVSVWLPVWEVWQUVFUIUJVWEVWQ
+      UVMUGOZUVFVWEVWPUVMUGVWEUYDVVJVWPUVMQVXAVXDEUVMXOSVAVWEUYTVVMVXEUVFQVXBVX
+      CUVFUVLXNSXIVFVFVEXIVWEVWMUWFEPVWEVWLUWEUVSPVWEUWEVWLVWEYCVWBUWEVWLQVUBYC
+      UWCVUSTVWEUYDUYTVXAVXBWJEHIUVFXPSXQVCVCXIVFXIXRWJXS $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d x y G $.
+    $d c e j m o s t u v z $.
+    $d c e j m o s t u v z F $.
+    $d c e j m o s t u v z G $.
+    $d c e j m o s t u v z x $.
+    $d c e j m o s t u v z y $.
+    $( The primitive recursion ~ df-prrec of two partial functions on the
+       top of the stack is a stack program:  unpair the argument into ` a ` and
+       ` k ` , compute the first function at ` a ` and run a counting loop ` k
+       ` times whose step applies the second function, see ~ stkitrec .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stktoprec $p |- ( ( ( F e. ( NN0 ^pm NN0 ) /\ G e. ( NN0 ^pm NN0 ) ) /\
+        ( { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x ) e. dom F /\ y = ( ( F ` (
+        NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec /\ { <. x , y >. | (
+        x e. NN0 /\ ( NC1st ` x ) e. dom G /\ y = ( ( G ` ( NC1st ` x ) )
+        NCPair ( NC2nd ` x ) ) ) } e. StkRec ) ) -> { <. x , y >. | ( x e. NN0
+        /\ ( NC1st ` x ) e. dom ( F prRec G ) /\ y = ( ( ( F prRec G ) ` (
+        NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } e. StkRec ) $=
+      ( vc cn0 co wcel wa cfv cnc2nd cncpair wceq cstkrec a1i wbr cvv wb adantr
+      syl2anc ve vm vo vz vu vv vt vj vs cpm cv cnc1st cdm w3a cprrec cmpt ccom
+      copab caddc cc0 cmin cif cstkwhile wrel relco relopab dmcoss eqid dmmptss
+      wss sstrid stktopdm simpr ncpair1st2nd syl eqcomd breq1d nc1stcl stkunpbr
+      c1 nc2ndcl ovex vex stkbrcot ncpaircl stkdupbr stktopbr stkbrco id simpld
+      prlempmeldm mpbid stkpushbr 0nn0 stkpairbr syl3anc stkswapbr cmpo csn cxp
+      cseq jca stkrecswap simprd stktopstep stkrecco stkrecdec stksteppm simprr
+      elexd stktoppm oveq2d simprl stkdecbr pm5.32da bitrd eleq1d fveq2d eqeq2d
+      anbi12d stktopeldm anbi1d stktopfv bitr4d stkfor wi stkitrec mpd stkpopbr
+      prrecpm oveq1d anbi2d nc2ndpair eqtrd biimprd stkrecdmf pm4.71rd stkeqrel
+      syld adantrd stkrecpop stkrecwhile stkpair stkrecpush stkrecdup eqeltrd
+      stkunp ) CFFUJGZHZDUUHHZIZAUKZFHZUULULJZCUMZHBUKZUUNCJUULKJZLGMUNABURZNHZ
+      UUMUUNDUMZHUUPUUNDJUUQLGMUNABURNHZIZIZUUMUUNCDUOGZUMZHUUPUUNUVDJUUQLGMUNZ
+      ABURZKEFEUKZULJZULJUVIKJUVHKJZLGLGZUPZUQZKUQZUVLUQZKUQZEFUVJULJZUVIUVJKJZ
+      LGLGUPZUUMUUNUAUUTUAUKZULJUVTKJULJVTUSGUVTDJLGLGUPZUMZHUUPUUNUWAJUUQLGMUN
+      ABURZUQZUVSUQZEFUVIUTMUTUVIVTVAGVBUVJLGUPZUQZVCJZUQZUVSUQZEFUVIUVQLGUVRLG
+      UPZUQZUVSUQZUWKUQZEFUTUVHLGUPZUQZUURUQZEFUVIUVHLGUPZUQZUVLUQZNUVCUWTUVGUV
+      CUBUCUWTUVGUWTVDUVCUWSUVLVEOUVGVDUVCUVFABVFOUVCUWTUMUVLUMZFUWSUVLVGUXAFVJ
+      UVCEFUVKUVLUVLVHVIOVKUVGUMFVJUVCABUVDVLOUVCUBUKZFHZIZUXBUCUKZUWTPZUXBULJZ
+      UVEHZUXEUXGUVDJZUXBKJZLGZMZIZUXBUXEUVGPZUXDUXFUXGULJZUUOHZUXOUXGKJZLGZUVE
+      HZUXEUXOUXQUXRUVDJZLGZLGZKJZKJZUXJLGZMZIZIZUXMUXDUXFUXGUXJLGZUXEUWTPZUYHU
+      XDUXBUYIUXEUWTUXDUYIUXBUXDUXCUYIUXBMUVCUXCVMZUXBVNVOVPZVQUXDUYJUXOUXQUXJL
+      GZLGZUXEUWSPZUYHUXDUDUWSUVLQQUYNQUYIUXEUXDUXGFHZUXJFHZUYIUDUKZUVLPUYRUYNM
+      RUXDUXCUYPUYKUXBVRVOZUXDUXCUYQUYKUXBWAVOZUXGUXJUYREVSTUYNQHZUXDUXOUYMLWBZ
+      OUVCUYIQHZUXCVUCUVCUXGUXJLWBOSUVCUXEQHZUXCVUDUVCUCWCOSZWDUXDUYOUXOUYNLGZU
+      XEUWQPZUYHUXDUDUWQUWRQQVUFQUYNUXEUXDUXOFHZUYMFHZUYNUYRUWRPUYRVUFMRUXDUYPV
+      UHUYSUXGVRVOZUXDUXQFHZUYQVUIUXDUYPVUKUYSUXGWAVOZUYTUXQUXJWETZUXOUYMUYREWF
+      TVUFQHZUXDUXOUYNLWBZOUVCVUAUXCVUAUVCVUBOSVUEWDUXDVUGUXPUXOCJZUYNLGZUXEUWP
+      PZIUYHUXDUXPUDUWPUURQQVUQQVUFUXEUXDVUHUYNFHZVUFUYRUURPUXPUYRVUQMIRVUJUXDV
+      UHVUIVUSVUJVUMUXOUYMWETZABUXOUYNCUYRWGTVUQQHZUXDVUPUYNLWBZOUVCVUNUXCVUNUV
+      CVUOOSVUEWHUXDUXPVURUYGUXDUXPIZVURUTVUQLGZUXEUWNPZUYGVVCUDUWNUWOQQVVDQVUQ
+      UXEVVCVUQFHZVUQUYRUWOPUYRVVDMRVVCVUPFHZVUSVVFVVCUXPVVGUXDUXPVMZVVCUUIUXPV
+      VGRUXDUUIUXPUVCUUIUXCUVCUUIUUJUVCUUKUVBUVCWIZWJZWJSSZCUXOWKVOWLZUXDVUSUXP
+      VUTSZVUPUYNWETVUQUYREWMVOVVDQHZVVCUTVUQLWBZOUXDVVAUXPUVCVVAUXCVVAUVCVVBOS
+      SUXDVUDUXPVUESZWDVVCVVEUTVUPLGZUYNLGZUXEUWMPZUYGVVCUDUWMUWKQQVVRQVVDUXEVV
+      CUTFHZVVGVUSVVDUYRUWKPUYRVVRMRUXDVVTUXPUVCVVTUXCVVTUVCWNOSSZVVLVVMUTVUPUY
+      NUYREWOWPVVRQHZVVCVVQUYNLWBZOUXDVVNUXPUVCVVNUXCVVNUVCVVOOSSVVPWDVVCVVSUXO
+      VVQUYMLGZLGZUXEUWLPZUYGVVCUDUWLUVSQQVWEQVVRUXEVVCVVQFHZVUHVUIVVRUYRUVSPUY
+      RVWEMRVVCVVTVVGVWGVWAVVLUTVUPWETZUXDVUHUXPVUJSZUXDVUIUXPVUMSZVVQUXOUYMUYR
+      EWQWPVWEQHZVVCUXOVWDLWBZOUXDVWBUXPUVCVWBUXCVWBUVCVWCOSSVVPWDVVCVWFUXOVVQL
+      GZUYMLGZUXEUWJPZUYGVVCUDUWJUWKQQVWNQVWEUXEVVCVUHVWGVUIVWEUYRUWKPUYRVWNMRV
+      WIVWHVWJUXOVVQUYMUYREWOWPVWNQHZVVCVWMUYMLWBZOUXDVWKUXPUVCVWKUXCVWKUVCVWLO
+      SSVVPWDVVCVWOUXQVWMUXJLGZLGZUXEUWIPZUYGVVCUDUWIUVSQQVWSQVWNUXEVVCVWMFHZVU
+      KUYQVWNUYRUVSPUYRVWSMRVVCVUHVWGVXAVWIVWHUXOVVQWETZUXDVUKUXPVULSZUXDUYQUXP
+      UYTSZVWMUXQUXJUYREWQWPVWSQHZVVCUXQVWRLWBZOUXDVWPUXPUVCVWPUXCVWPUVCVWQOSSV
+      VPWDVVCVWTUXSUTUYBUXJLGZLGZUXEUVPPZIUYGVVCUXSUDUVPUWHQQVXHQVWSUXEVVCVWSUY
+      RUWHPZUXSUYRUTUXQUEUFQQUEUKUWCJWRFVWRWSWTUTXAJZLGZMZIZUXSUYRVXHMZIVVCVXJV
+      XKFHZVXMIZVXNVVCVVCVUKVWRFHZIVXJVXQRVVCWIVVCVUKVXRVXCVVCVXAUYQVXRVXBVXDVW
+      MUXJWETXBVVCUGUFUEVWRUWCUHUWGUXQQUYRUIVVCUWGNVVCUWENHZUWFNHZUWGNHZVVCUWDN
+      HZUVSNHZVXSVVCVYCUWCNHZVYBVYCVVCEXCZOZUXDVYDUXPUVCVYDUXCUVCUUJUVAVYDUVCUU
+      IUUJVVJXDZUVCUUSUVAUVCUUKUVBVVIXDZXDABUADXETZSSUVSUWCXFZTVYFUWDUVSXFZTVXT
+      VVCEXGZOUWEUWFXFZTXJUXDUWCUUHHZUXPUVCVYNUXCUVCUWAUUHHZVYNUVCUUJVYOVYGUADX
+      HVOZABUWAXKVOSSVVCUHUKZFHZUIUKZFHZIZIZVYQVTUSGZVYSLGZUGUKZUWGPZVYSULJZUWB
+      HZWUEVYQWUGUWAJZVYSKJZLGZLGZMZIZVYSUWCUMZHZWUEVYQVYSUWCJZLGZMZIZWUBWUFWUC
+      WUGWUJLGZLGZWUEUWGPZWUNWUBWUDWVBWUEUWGWUBVYSWVAWUCLWUBWVAVYSWUBVYTWVAVYSM
+      VVCVYRVYTXIZVYSVNVOVPZXLVQWUBWVCVYQWVALGZWUEUWEPZWUNWUBUDUWEUWFQQWVFQWVBW
+      UEWUBVYRWVAFHZWVBUYRUWFPUYRWVFMRVVCVYRVYTXMZWUBWUGFHZWUJFHZWVHWUBVYTWVJWV
+      DVYSVRVOZWUBVYTWVKWVDVYSWAVOZWUGWUJWETVYQWVAUYREXNTWVFQHZWUBVYQWVALWBZOVV
+      CWVBQHZWUAUXDWVPUXPUVCWVPUXCWVPUVCWUCWVALWBOSSSVVCWUEQHZWUAUXDWVQUXPUVCWV
+      QUXCWVQUVCUGWCOSSSZWDWUBWVGWUGVYQWUJLGZLGZWUEUWDPZWUNWUBUDUWDUVSQQWVTQWVF
+      WUEWUBVYRWVJWVKWVFUYRUVSPUYRWVTMRWVIWVLWVMVYQWUGWUJUYREWQWPWVTQHZWUBWUGWV
+      SLWBZOVVCWVNWUAUXDWVNUXPUVCWVNUXCWVNUVCWVOOSSSWVRWDWUBWWAWUHWUIWVSLGZWUEU
+      VSPZIWUNWUBWUHUDUVSUWCQQWWDQWVTWUEWUBWVJWVSFHZWVTUYRUWCPWUHUYRWWDMIRWVLWU
+      BVYRWVKWWFWVIWVMVYQWUJWETABWUGWVSUWAUYRWGTWWDQHWUBWUIWVSLWBOVVCWWBWUAUXDW
+      WBUXPUVCWWBUXCWWBUVCWWCOSSSWVRWHWUBWUHWWEWUMWUBWUHIZWUIFHZVYRWVKWWEWUMRWW
+      GWUHWWHWUBWUHVMZWWGVYOWUHWWHRWUBVYOWUHVVCVYOWUAUXDVYOUXPUVCVYOUXCVYPSSSSZ
+      UWAWUGWKVOWLWUBVYRWUHWVISWUBWVKWUHWVMSZWUIVYQWUJWUEEWQWPXOXPXPXPXPWUBWUTW
+      VAWUOHZWUEVYQWVAUWCJZLGZMZIZWUNWUBWUPWWLWUSWWOWUBVYSWVAWUOWVEXQWUBWURWWNW
+      UEWUBWUQWWMVYQLWUBVYSWVAUWCWVEXRXLXSXTWUBWWPWUHWWOIWUNWUBWWLWUHWWOWUBWVJW
+      VKWWLWUHRWVLWVMABWUGWUJUWAYATYBWUBWUHWWOWUMWWGWWNWULWUEWWGWWMWUKVYQLWWGVY
+      OWUHWVKWWMWUKMWWJWWIWWKABWUGWUJUWAYCWPXLXSXOXPXPYDYETVVCVXPUXSVXMVVCVXPUX
+      SRZUXSVXKVXGMZYFZVVCUUKUXPUYQIZIVUKWWQWWSIVVCUUKWWTVVCUUIUUJVVKUXDUUJUXPU
+      VCUUJUXCVYGSSXBVVCUXPUYQVVHVXDXBXBVXCABUFUEUXOUXJUACDUXQYGTZWJYBXPVVCUXSV
+      XMVXOVVCUXSIZVXLVXHUYRWXBVXKVXGUTLWXBUXSWWRVVCUXSVMZVVCWWSUXSVVCWWQWWSWXA
+      XDSYHXLXSXOXPVXHQHZVVCUTVXGLWBZOUXDVXEUXPUVCVXEUXCVXEUVCVXFOSSVVPWHVVCUXS
+      VXIUYFWXBVXIVXGUXEUVOPZUYFWXBUDUVOKQQVXGQVXHUXEWXBVVTVXGFHZVXHUYRKPUYRVXG
+      MRVVCVVTUXSVWASWXBUYBFHZUYQWXGWXBVUHUYAFHZWXHVVCVUHUXSVWISWXBVUKUXTFHZWXI
+      VVCVUKUXSVXCSWXBUXSWXJWXCWXBUVDUUHHZUXSWXJRVVCWXKUXSUXDWXKUXPUVCWXKUXCWXK
+      UVCCDYJOSZSSUVDUXRWKVOWLUXQUXTWETUXOUYAWETZVVCUYQUXSVXDSZUYBUXJWETUTVXGUY
+      RYITVXGQHZWXBUYBUXJLWBZOVVCWXDUXSUXDWXDUXPUVCWXDUXCWXDUVCWXEOSSSVVCVUDUXS
+      VVPSZWDWXBWXFUYBULJZUYCUXJLGZLGZUXEUVNPZUYFWXBUDUVNUVLQQWXTQVXGUXEWXBWXHU
+      YQVXGUYRUVLPUYRWXTMRWXMWXNUYBUXJUYREVSTWXTQHZWXBWXRWXSLWBZOVVCWXOUXSUXDWX
+      OUXPUVCWXOUXCWXOUVCWXPOSSSWXQWDWXBWYAWXSUXEUVMPZUYFWXBUDUVMKQQWXSQWXTUXEW
+      XBWXRFHZWXSFHZWXTUYRKPUYRWXSMRWXBWXHWYEWXMUYBVRVOWXBUYCFHZUYQWYFWXBWXHWYG
+      WXMUYBWAVOZWXNUYCUXJWETWXRWXSUYRYITWXSQHZWXBUYCUXJLWBZOVVCWYBUXSUXDWYBUXP
+      UVCWYBUXCWYBUVCWYCOSSSWXQWDWXBWYDUYCULJZUYELGZUXEKPZUYFWXBUDKUVLQQWYLQWXS
+      UXEWXBWYGUYQWXSUYRUVLPUYRWYLMRWYHWXNUYCUXJUYREVSTWYLQHWXBWYKUYELWBOVVCWYI
+      UXSUXDWYIUXPUVCWYIUXCWYIUVCWYJOSSSWXQWDWXBWYKFHZUYEFHZWYMUYFRWXBWYGWYNWYH
+      UYCVRVOWXBUYDFHZUYQWYOWXBWYGWYPWYHUYCWAVOWXNUYDUXJWETWYKUYEUXEYITXPXPXPXP
+      XOXPXPXPXPXPXPXOXPXPXPXPUXDUYHUXPUXMIZUXMUXDUYHUXPUXHUXEUXOUXQUXILGZLGZKJ
+      ZKJZUXJLGZMZIZIWYQUXDUYGXUDUXPUXDUXSUXHUYFXUCUXDUXRUXGUVEUXDUYPUXRUXGMUYS
+      UXGVNVOZXQZUXDUYEXUBUXEUXDUYDXUAUXJLUXDUYCWYTKUXDUYBWYSKUXDUYAWYRUXOLUXDU
+      XTUXIUXQLUXDUXRUXGUVDXUEXRXLXLXRXRYKXSXTYLUXDXUDUXMUXPUXDUXHXUCUXLUXDUXHI
+      ZXUBUXKUXEXUGXUAUXIUXJLXUGXUAWYRKJZUXIXUGWYTWYRKXUGVUHWYRFHZWYTWYRMUXDVUH
+      UXHVUJSXUGVUKUXIFHZXUIUXDVUKUXHVULSZXUGUXHXUJUXDUXHVMXUGWXKUXHXUJRUXDWXKU
+      XHWXLSUVDUXGWKVOWLZUXQUXIWETUXOWYRYMTXRXUGVUKXUJXUHUXIMXUKXULUXQUXIYMTYNY
+      KXSXOYLXPUXDUXMUXPUXDUXHUXPUXLUXDUXHUXSUXPUXDUXSUXHXUFYOUXDUUKVUHVUKUXSUX
+      PYFUVCUUKUXCVVJSVUJVULUXOCDUXQYPWPYSYTYQYDXPUXDUXNUYIUXEUVGPZUXMUXDUXBUYI
+      UXEUVGUYLVQUXDUYPUYQXUMUXMRUYSUYTABUXGUXJUVDUXEWGTXPYDYRVPUVCUWSNHZUVLNHZ
+      UWTNHUVCUWQNHZUWRNHZXUNUVCUWPNHZUUSXUPUVCUWNNHZUWONHZXURUVCUWMNHZUWKNHZXU
+      SUVCUWLNHZVYCXVAUVCUWJNHZXVBXVCUVCUWINHZVYCXVDUVCUVPNHZUWHNHZXVEUVCUVONHZ
+      KNHZXVFUVCUVNNHZXUOXVHUVCUVMNHZXVIXVJUVCXVIXUOXVKXVIUVCUUAOZXUOUVCEUUGOZK
+      UVLXFTXVLUVMKXFTXVMUVNUVLXFTXVLUVOKXFTUVCVYAXVGUVCVXSVXTVYAUVCVYBVYCVXSUV
+      CVYCVYDVYBVYCUVCVYEOZVYIVYJTXVNVYKTVXTUVCVYLOVYMTUWGUUBVOUVPUWHXFTXVNUWIU
+      VSXFTXVBUVCEUUCOZUWJUWKXFTXVNUWLUVSXFTXVOUWMUWKXFTXUTUVCEUUDOUWNUWOXFTUVC
+      UUSUVAVYHWJUWPUURXFTXUQUVCEUUEOUWQUWRXFTXVMUWSUVLXFTUUF $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y G $.
+    $d x y P $.
+    $d z X $.
+    $d x y V $.
+    $d x y X $.
+    $d x y Y $.
+    $d z G $.
+    $d z P $.
+    $d z V $.
+    $d z X $.
+    $d z Y $.
+    $d z x $.
+    $d z y $.
+    $( Invariant rule for the loop ~ df-stkwhile :  a class ` P ` that is
+       kept by the steps of ` G ` from stacks with nonzero top contains the
+       result of the loop, whose top is zero.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhileinv $p |- ( ( G e. V /\ A. x e. P A. y ( ( ( NC1st ` x ) =/= 0
+        /\ x G y ) -> y e. P ) /\ ( X e. P /\ X ( stkWhile ` G ) Y ) ) -> ( Y
+        e. P /\ ( NC1st ` Y ) = 0 ) ) $=
+      ( vz wcel cv cnc1st cfv cc0 wbr wa wceq cn0 syl jca adantr wral cstkwhile
+      wne wi wal w3a crab crtcl wo simp3r wb simp1 cxp wss stkwhiless ssbrd mpd
+      cres brxp sylib simpld simprd stkwhilebr mpbid simp3l eleq1 syl5ibcom cvv
+      syl3anc resexg relres a1i simp2 vex brresi id fveq2d neeq1d elrab simprbi
+      wrel anim1i sylbi imim1i alimi ralimi simpr rtrclinv ex jaod ) DEIZAJZKLZ
+      MUCZWLBJZDNZOZWOCIZUDZBUEZACUAZFCIZFGDUBLZNZOZUFZGCIZGKLMPZXFFGPZFGDHJZKL
+      ZMUCZHQUGZURZUHLNZUIZXGXFXPXHXFXDXPXHOZWKXAXBXDUJZXFWKFQIZGQIZXDXQUKWKXAX
+      EULZXFXSXTXFFGQQUMZNZXSXTOXFXDYCXRXFXCYBFGXFWKXCYBUNYADEUORUPUQFGQQUSUTZV
+      AXFXSXTYDVBHDEFGVCVIVDZVAXFXIXGXOXFXBXIXGWKXAXBXDVEZFGCVFVGXFXOXGXFXOOZXN
+      VHIZXNWAZOZWLWOXNNZWRUDZBUEZACUAZXBXOOXGXFYJXOXFYHYIXFWKYHYADXMEVJRYIXFDX
+      MVKVLSTXFYNXOXFXAYNWKXAXEVMWTYMACWSYLBYKWQWRYKWLXMIZWPOWQXMWLWODBVNVOYOWN
+      WPYOWLQIWNXLWNHWLQXJWLPZXKWMMYPXJWLKYPVPVQVRVSVTWBWCWDWEWFRTYGXBXOXFXBXOY
+      FTXFXOWGSABFGCXNVHWHVIWIWJUQXFXPXHYEVBS $.
+  $}
+
+  ${
+    $d m n x A $.
+    $d m n x F $.
+    $d m n x N $.
+    $d n x $.
+    $d n x A $.
+    $d n x F $.
+    $d n x N $.
+    $d n x V $.
+    $d n x m $.
+    $( The relation given by a minimization ~ df-prmin of a partial
+       function.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkminbr $p |- ( ( F e. V /\ A e. NN0 /\ N e. NN0 ) -> ( A ( prMin ` F
+        ) N <-> ( ( F ` ( A NCPair N ) ) = 0 /\ A. m e. ( 0 ..^ N ) ( F ` ( A
+        NCPair m ) ) e. NN ) ) ) $=
+      ( vx vn wcel cn0 cfv wa cncpair co cc0 wceq cv cn cfzo wral anbi12d copab
+      w3a cprmin wbr simp1 prminval syl breqd wb id eleq1d anbi1d oveq1d fveq2d
+      eqeq1d ralbidv anbi2d oveq2d biidd raleqbidv eqid brabg 3adant1 biantrurd
+      bitrd 3simpc bitr4d ) CEHZAIHZDIHZUBZADCUCJZUDZVIVJKZADLMZCJZNOZABPZLMZCJ
+      ZQHZBNDRMZSZKZKZWDVKVMADFPZIHZGPZIHZKZWFWHLMZCJZNOZWFVRLMZCJZQHZBNWHRMZSZ
+      KZKZFGUAZUDZWEVKVLXAADVKVHVLXAOVHVIVJUEFBGCEUFUGUHVIVJXBWEUIVHWTVIWIKZAWH
+      LMZCJZNOZWABWQSZKZKWEFGADIIXAWFAOZWJXCWSXHXIWGVIWIXIWFAIXIUJZUKULXIWMXFWR
+      XGXIWLXENXIWKXDCXIWFAWHLXJUMUNUOXIWPWABWQXIWOVTQXIWNVSCXIWFAVRLXJUMUNUKUP
+      TTWHDOZXCVNXHWDXKWIVJVIXKWHDIXKUJZUKUQXKXFVQXGWCXKXEVPNXKXDVOCXKWHDALXLUR
+      UNUOXKWAWABWQWBXKWHDNRXLURXKWAUSUTTTXAVAVBVCVEVKVNWDVHVIVJVFVDVG $.
+  $}
+
+  ${
+    $d d i k m n s x y $.
+    $d d i k m n s x y A $.
+    $d d i k m n s x y F $.
+    $d d i k m n s x y G $.
+    $d d i k m n s x y R $.
+    $d d i k m n s x y V $.
+    $d d i k m n s x y Y $.
+    $d d i k m n s x y ph $.
+    stkminloop.m1 $e |- ( ph -> G e. V ) $.
+    stkminloop.m2 $e |- ( ph -> F e. ( NN0 ^pm NN0 ) ) $.
+    stkminloop.m3 $e |- ( ph -> A e. NN0 ) $.
+    stkminloop.m4 $e |- ( ph -> R e. NN0 ) $.
+    stkminloop.step $e |- ( ( ph /\ ( n e. NN0 /\ ( A NCPair n ) e. dom F ) )
+      -> ( ( ( ( F ` ( A NCPair ( n + 1 ) ) ) NCPair ( ( A NCPair ( n + 1 ) )
+      NCPair R ) ) = y /\ ( A NCPair ( n + 1 ) ) e. dom F ) <-> ( ( F ` ( A
+      NCPair n ) ) NCPair ( ( A NCPair n ) NCPair R ) ) G y ) ) $.
+    $( Lemma for ~ stktopmin :  the search loop of minimization.  If one
+       step of ` G ` moves from the stack with entries ` ( F `` ( A NCPair n )
+       ) ` and ` ( A NCPair n ) ` to the next ` n ` , then the loop ~
+       df-stkwhile stops exactly at the least ` n ` where ` F ` is zero, as in
+       ~ df-prmin .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkminloop $p |- ( ( ph /\ ( A NCPair 0 ) e. dom F ) -> ( ( ( F ` ( A
+        NCPair 0 ) ) NCPair ( ( A NCPair 0 ) NCPair R ) ) ( stkWhile ` G ) Y
+        <-> ( A e. dom ( prMin ` F ) /\ Y = ( 0 NCPair ( ( A NCPair ( ( prMin `
+        F ) ` A ) ) NCPair R ) ) ) ) ) $=
+      ( cc0 cncpair wcel wceq cn0 adantr vi vm vs vx vd vk co cdm cfv cstkwhile
+      wa wbr cprmin cv cn cfzo wral w3a cab cnc1st wne wi wal id simpld syl vex
+      eqeq1d biidd 3anbi123d rexbidv oveq2d fveq2d oveq1d oveq12d eqeq2d eleq1d
+      wrex elab raleqbidv cbvrexvw bitri c1 caddc simprd peano2nn0 simp1d mpbid
+      breq1d simp2d jca bicomd ancom eqcom anbi2i bitrdi csn simp3d prlempmeldm
+      wb sseldd ncpaircl syl2anc nc1stpair eqtrd mpbird sylibr rspcev rexlimdva
+      sylib 3jca ex 0nn0 a1i eqidd c0 ovex syl3anc ax-mp eqtr3d stkminbr nn0cnd
+      cvv mpd imbi1d ralbidv ralrimiva imbi12d cbvralvw clt cle cr nn0red simpr
+      elfzo0z syl3anbrc rspcv sylc nnnn0d wex cun cpm wf elpmi eqnetrrd elnnne0
+      wss sylanbrc ralsng ralunb cuz eleq2i fzosplitsn raleqdv biimtrid alrimdv
+      nn0uz ral0 fzo0 raleqi mpbir stkwhileinv stkwhilerel brrelex2i elabg wrel
+      ralrimiv wfun funrel releldm sylancr funbrfv eqcomd simpll simprl prminpm
+      prminfun addlid stkwhilez addridd funfvbrb nn0addge1 1cnd addcomd addassd
+      cc wo eqtr4d breqtrd leloe nn0zd eqeltrd jaod ltletrd nnne0d stkwhilestep
+      ltp1d eqnetrd anbi1d exbidv bitrd anass exbii 19.42v breq1 ceqsexv simprr
+      cz nn0indd breq2d impbid ) ACOPUGZFUHZQZUKZUXLFUIZUXLDPUGZPUGZIGUJUIZULZC
+      FUMUIZUHQZIOCCUYAUIZPUGZDPUGZPUGZRZUKZUXOUXTUYHUXOUXTUKZICUAUNZPUGZFUIZUY
+      KDPUGZPUGZRZUYKUXMQZCUBUNZPUGZFUIZUOQZUBOUYJUPUGZUQZURZUASVRZUYHUYIIUCUNZ
+      UYNRZUYPVUBURZUASVRZUCUSZQZVUDUYIVUJIUTUIZORZUYIGHQZUDUNZUTUIZOVAZVUNBUNZ
+      GULZUKZVUQVUIQZVBZBVCZUDVUIUQZUXRVUIQZUXTUKVUJVULUKUYIAVUMUYIAUXNUYIUXOUX
+      TUYIVDZVEZVEZJVFUYIAVVCVVGAVVBUDVUIAVUNVUIQZVVABVVHVUNCEUNZPUGZFUIZVVJDPU
+      GZPUGZRZVVJUXMQZUYTUBOVVIUPUGZUQZURZESVRZAVVAVVHVUNUYNRZUYPVUBURZUASVRZVV
+      SVUHVWBUCVUNUDVGVUEVUNRZVUGVWAUASVWCVUFVVTUYPUYPVUBVUBVWCVUEVUNUYNVWCVDVH
+      VWCUYPVIVWCVUBVIVJVKVSVWAVVRUAESUYJVVIRZVVTVVNUYPVVOVUBVVQVWDUYNVVMVUNVWD
+      UYLVVKUYMVVLPVWDUYKVVJFVWDUYJVVICPVWDVDZVLZVMVWDUYKVVJDPVWFVNVOVPVWDUYKVV
+      JUXMVWFVQVWDUYTUYTUBVUAVVPVWDUYJVVIOUPVWEVLVWDUYTVIVTVJWAWBAVVRVVAESAVVIS
+      QZUKZVVRVVAVWHVVRUKZVUSVUTVWIVUSUKZVUQUYNRZUYPVUBURZUASVRZVUTVWJVVIWCWDUG
+      ZSQZVUQCVWNPUGZFUIZVWPDPUGZPUGZRZVWPUXMQZUYTUBOVWNUPUGZUQZURZVWMVWJVWGVWO
+      VWJAVWGVWJVWHVVRVWJVWIVUSVWJVDZVEZVEZWEZVVIWFZVFVWJVWTVXAVXCVWJVXAVWTVWJV
+      VMVUQGULZVXAVWTUKZVWJVURVXJVWJVUPVURVWJVWIVUSVXEWEZWEVWJVUNVVMVUQGVWJVVNV
+      VOVVQVWJVWHVVRVXFWEZWGZWIWHVWJAVWGVVOUKZUKZVXJVXKWTZVWJAVXOVWJAVWGVXGVEVW
+      JVWGVVOVXHVWJVVNVVOVVQVXMWJZWKWKVXPVXJVWSVUQRZVXAUKZVXKVXPVXTVXJNWLVXTVXA
+      VXSUKVXKVXSVXAWMVXSVWTVXAVWSVUQWNWOWBWPZVFWHZWEVWJVXAVWTVYBVEVWJVXCUYTUBV
+      VPVVIWQZUUAZUQZVWJVVQUYTUBVYCUQZUKVYEVWJVVQVYFVWJVVNVVOVVQVXMWRVWJVYFVVKU
+      OQZVWJVVKSQZVVKOVAVYGVWJVVOVYHVXRVWJFSSUUBUGZQZVVOVYHWTZVWIVYJVUSVWHVYJVV
+      RAVYJVWGKTTTZFVVJWSZVFWHZVWJVUOVVKOVWJVUOVVMUTUIZVVKVWJVUNVVMUTVXNVMVWJVY
+      HVVLSQZVYOVVKRZVYNVWJVVJSQZDSQZVYPVWJUXMSVVJVWJUXMSFUUCZUXMSUUGZVWJVYJVYT
+      WUAUKZVYLSSFUUDZVFWEVXRXAVWIVYSVUSVWHVYSVVRAVYSVWGMTTTVVJDXBZXCVVKVVLXDZX
+      CXEVWJVUPVURVXLVEUUEVVKUUFUUHVWJVWGVYFVYGWTVXHUYTVYGUBVVISUYQVVIRZUYSVVKU
+      OWUFUYRVVJFWUFUYQVVICPWUFVDVLVMVQZUUIVFXFWKUYTUBVVPVYCUUJXGVWJUYTUBVXBVYD
+      VWJVVIOUUKUIZQZVXBVYDRVWJVWGWUIVXHSWUHVVIUUQUULXJOVVIUUMVFUUNXFXKVWLVXDUA
+      VWNSUYJVWNRZVWKVWTUYPVXAVUBVXCWUJUYNVWSVUQWUJUYLVWQUYMVWRPWUJUYKVWPFWUJUY
+      JVWNCPWUJVDZVLZVMWUJUYKVWPDPWULVNVOZVPWUJUYKVWPUXMWULVQWUJUYTUYTUBVUAVXBW
+      UJUYJVWNOUPWUKVLWUJUYTVIVTVJXHXCVUHVWMUCVUQBVGVUEVUQRZVUGVWLUASWUNVUFVWKU
+      YPUYPVUBVUBWUNVUEVUQUYNWUNVDVHWUNUYPVIWUNVUBVIVJVKVSXGXLXLXIUUOUUPUVGVFUY
+      IVVDUXTUYIUXRUYNRZUYPVUBURZUASVRZVVDUYIOSQZUXRUXRRZUXNUYTUBOOUPUGZUQZURZW
+      UQWURUYIXMXNUYIWUSUXNWVAUYIUXRXOUYIAUXNVVFWEWVAUYIWVAUYTUBXPUQUYTUBUURUYT
+      UBWUTXPOUUSUUTUVAXNXKWUPWVBUAOSUYJORZWUOWUSUYPUXNVUBWVAWVCUYNUXRUXRWVCUYL
+      UXPUYMUXQPWVCUYKUXLFWVCUYJOCPWVCVDZVLZVMWVCUYKUXLDPWVEVNVOZVPWVCUYKUXLUXM
+      WVEVQWVCUYTUYTUBVUAWUTWVCUYJOOUPWVDVLWVCUYTVIVTVJXHXCVUHWUQUCUXRUXPUXQPXQ
+      VUEUXRRZVUGWUPUASWVGVUFWUOUYPUYPVUBVUBWVGVUEUXRUYNWVGVDVHWVGUYPVIWVGVUBVI
+      VJVKVSXGUYIUXOUXTVVEWEZWKUDBVUIGHUXRIUVBXRZVEUYIIYCQZVUJVUDWTUYIUXTWVJWVH
+      UXRIUXSGUVCUVDVFVUHVUDUCIYCVUEIRZVUGVUCUASWVKVUFUYOUYPUYPVUBVUBWVKVUEIUYN
+      WVKVDVHWVKUYPVIWVKVUBVIVJVKUVEVFWHUYIVUCUYHUASUYIUYJSQZUKZVUCUYHWVMVUCUKZ
+      UYBUYGWVNUYAUVFZCUYJUYAULZUYBUYAUVHZWVOFUVQZUYAUVIXSWVNWVPUYLORZVUBUKZWVN
+      WVSVUBWVNVUKUYLOWVNVUKUYNUTUIZUYLWVNIUYNUTWVNUYOUYPVUBWVNWVMVUCWVNVDZWEZW
+      GZVMWVNUYLSQZUYMSQZWWAUYLRWVNUYPWWEWVNUYOUYPVUBWWCWJZWVNVYJUYPWWEWTWVMVYJ
+      VUCUYIVYJWVLUYIAVYJVVGKVFTTZFUYKWSVFWHWVNUYKSQVYSWWFWVNUXMSUYKWVNVYTWUAWV
+      NVYJWUBWWHWUCVFWEWWGXAWVMVYSVUCUYIVYSWVLUYIAVYSVVGMVFTTUYKDXBXCUYLUYMXDXC
+      XEWVMVULVUCUYIVULWVLUYIVUJVULWVIWETTXTZWVNUYOUYPVUBWWCWRWKWVNVYJCSQZWVLWV
+      PWVTWTWWHWVMWWJVUCUYIWWJWVLUYIAWWJVVGLVFTTWVNUYIWVLWVNWVMVUCWWBVEWECUBFUY
+      JVYIYAXRXFZCUYJUYAUVJUVKWVNIOUYMPUGZUYFWVNIUYNWWLWWDWVNUYLOUYMPWWIVNXEWVN
+      UYMUYEOPWVNUYKUYDDPWVNUYJUYCCPWVNUYCUYJWVNWVPUYCUYJRZWWKWVQWVPWWMVBWVRCUY
+      JUYAUVLXSVFUVMVLVNVLXEWKXLXIYDXLUXOUYHUXTUXOUYHUKZUXTUXRUYFUXSULZWWNAUYBW
+      WOAUXNUYHUVNUXOUYBUYGUVOAUYBUKZOUYCWDUGZUYCRZWWOWWPUYCUWFQWWRWWPUYCWWPUYB
+      UYCSQZWWPAUYBWWPVDZWEZWWPUYAVYIQZUYBWWSWTZWXBWWPFUVPXNZUYACWSZVFWHZYBUYCU
+      VRVFWWPWURUYJUYCWDUGZUYCRZUYNUYFUXSULZVBZUASUQZWWRWWOVBZWURWWPXMXNWWPWWPW
+      WSWXKWWTWXFWWPUYJUEUNZWDUGZUYCRZWXIVBZUASUQUYJOWDUGZUYCRZWXIVBZUASUQZUYJU
+      FUNZWDUGZUYCRZWXIVBZUASUQZUYJWYAWCWDUGZWDUGZUYCRZWXIVBZUASUQZWXKUEUFUYCWX
+      MORZWXPWXSUASWYKWXOWXRWXIWYKWXNWXQUYCWYKWXMOUYJWDWYKVDVLVHYEYFWXMWYARZWXP
+      WYDUASWYLWXOWYCWXIWYLWXNWYBUYCWYLWXMWYAUYJWDWYLVDVLVHYEYFWXMWYFRZWXPWYIUA
+      SWYMWXOWYHWXIWYMWXNWYGUYCWYMWXMWYFUYJWDWYMVDVLVHYEYFWXMUYCRZWXPWXJUASWYNW
+      XOWXHWXIWYNWXNWXGUYCWYNWXMUYCUYJWDWYNVDVLVHYEYFWWPVVIOWDUGZUYCRZVVMUYFUXS
+      ULZVBZESUQWXTWWPWYRESWWPVWGUKZWYPWYQWYSWYPUKZWYQUYFUYFUXSULZWYTXUAUYFUYFR
+      ZWYTUYFXOWYTVUMUYESQZXUAXUBWTWYSVUMWYPWWPVUMVWGWWPAVUMWWPAUYBWWTVEZJVFZTT
+      WYTUYDSQZVYSXUCWYTWWJWWSXUFWYSWWJWYPWWPWWJVWGWWPAWWJXUDLVFZTTWYTUYBWWSWYS
+      UYBWYPWWPUYBVWGWXATTWYTWXBWXCWYSWXBWYPWWPWXBVWGWXDTTWXEVFWHCUYCXBXCWYSVYS
+      WYPWWPVYSVWGWWPAVYSXUDMVFZTTUYDDXBXCUYEGHUYFUVSXCXFWYTVVMUYFUYFUXSWYTVVMU
+      YDFUIZUYEPUGUYFWYTVVKXUIVVLUYEPWYTVVJUYDFWYTVVIUYCCPWYTWYOVVIUYCWYTVVIWYT
+      VVIWYTWWPVWGWYTWYSWYPWYTVDZVEWEYBUVTWYTWYSWYPXUJWEXTVLZVMWYTVVJUYDDPXUKVN
+      VOWYTXUIOUYEPWYSXUIORZWYPWWPXULVWGWWPXULUYTUBOUYCUPUGZUQZWWPCUYCUYAULZXUL
+      XUNUKZWWPUYBXUOWXAUYBXUOWTZWWPWVQXUQWVRCUYAUWAXSXNWHWWPVYJWWJWWSXUOXUPWTW
+      WPAVYJXUDKVFZXUGWXFCUBFUYCVYIYAXRWHZVEZTTVNXEWIXFXLYGWYRWXSEUASVVIUYJRZWY
+      PWXRWYQWXIXVAWYOWXQUYCXVAVVIUYJOWDXVAVDZVNVHXVAVVMUYNUYFUXSXVAVVKUYLVVLUY
+      MPXVAVVJUYKFXVAVVIUYJCPXVBVLZVMXVAVVJUYKDPXVCVNVOWIZYHYIXJWWPWYASQZUKZWYE
+      UKZVVIWYFWDUGZUYCRZWYQVBZESUQWYJXVGXVJESXVGVWGUKZXVIWYQXVKXVIUKZWYQVXAVWS
+      UYFUXSULZUKZXVLVXAXVMXVLVXAVWQSQZXVLVWNUYCYJULZVWNUYCRZUWGZXVOXVLVWNUYCYK
+      ULZXVRXVLVWNVWNWYAWDUGZUYCYKXVLVWNYLQZXVEVWNXVTYKULXVLVWNXVLVWGVWOXVLXVGV
+      WGXVLXVKXVIXVLVDZVEZWEZVXIVFZYMZXVLWWPXVEXVLXVFWYEXVLXVGVWGXWCVEZVEWEZVWN
+      WYAUWBXCXVLXVHXVTUYCXVLXVHVVIWCWYAWDUGZWDUGXVTXVLWYFXWIVVIWDXVLWYAWCXVLWY
+      AXWHYBZXVLUWCZUWDVLXVLVVIWCWYAXVLVVIXWDYBXWKXWJUWEUWHXVLXVKXVIXWBWEXTZUWI
+      ZXVLXWAUYCYLQXVSXVRWTXWFXVLUYCXVLUYBWWSXVKUYBXVIXVGUYBVWGXVFUYBWYEWWPUYBX
+      VEWXATTTTXVLWXBWXCXVKWXBXVIXVGWXBVWGXVFWXBWYEWWPWXBXVEWXDTTTTWXEVFWHZYMZV
+      WNUYCUWJXCWHXVLXVPXVOXVQXVLXVPXVOXVLXVPUKZVWQXWPVWNXUMQZXUNVWQUOQZXWPVWOU
+      YCUXHQZXVPXWQXVLVWOXVPXWETXVLXWSXVPXVLUYCXWNUWKZTXVLXVPYNVWNUYCYOYPXVLXUN
+      XVPXVKXUNXVIXVGXUNVWGXVFXUNWYEWWPXUNXVEWWPXULXUNXUSWETTTTZTUYTXWRUBVWNXUM
+      UYQVWNRZUYSVWQUOXXBUYRVWPFXXBUYQVWNCPXXBVDVLVMVQYQYRYSXLXVLXVQXVOXVLXVQUK
+      ZVWQOSXXCVWQXUIOXXCVWPUYDFXXCVWNUYCCPXVLXVQYNVLVMXVLXULXVQXVKXULXVIXVGXUL
+      VWGXVFXULWYEWWPXULXVEXUTTTTTTXEWURXXCXMXNUWLXLUWMYDXVLVYJVXAXVOWTXVKVYJXV
+      IXVGVYJVWGXVFVYJWYEWWPVYJXVEXURTTTTZFVWPWSVFXFXVLXVTUYCRZXVMXWLXVLVWOWYEX
+      XEXVMVBZXWEXVLXVFWYEXWGWEWYDXXFUAVWNSWUJWYCXXEWXIXVMWUJWYBXVTUYCWUJUYJVWN
+      WYAWDWUKVNVHWUJUYNVWSUYFUXSWUMWIYHYQYRYDWKXVLWYQVXAVWTVUQUYFUXSULZUKZBYTZ
+      UKZXVNXVLWYQVXAXXHUKZBYTZXXJXVLWYQVXKXXGUKZBYTZXXLXVLWYQVXJXXGUKZBYTZXXNX
+      VLVUMVVMSQZVYOOVAWYQXXPWTXVKVUMXVIXVGVUMVWGXVFVUMWYEWWPVUMXVEXUETTTTXVLVY
+      HVYPXXQXVLVVOVYHXVLVVOVYHXVLVVKXVLVVIXUMQZXUNVYGXVLVWGXWSVVIUYCYJULXXRXWD
+      XWTXVLVVIVWNUYCXVLVVIXWDYMZXWFXWOXVLVVIXXSUWQXWMUWNVVIUYCYOYPXXAUYTVYGUBV
+      VIXUMWUGYQYRZYSZXVLVYJVYKXXDVYMVFZXFZXYBWHXVLVYRVYSVYPXVLUXMSVVJXVLVYTWUA
+      XVLVYJWUBXXDWUCVFWEXYCXAXVKVYSXVIXVGVYSVWGXVFVYSWYEWWPVYSXVEXUHTTTTWUDXCZ
+      VVKVVLXBXCXVLVYOVVKOXVLVYHVYPVYQXYAXYDWUEXCXVLVVKXXTUWOUWRBGHVVMUYFUWPXRX
+      VLXXOXXMBXVLVXJVXKXXGXVLVXPVXQXVLAVXOXVKAXVIXVGAVWGXVFAWYEWWPAXVEXUDTTTTX
+      VLVWGVVOXWDXYCWKWKVYAVFUWSUWTUXAXXMXXKBVXAVWTXXGUXBUXCWPVXAXXHBUXDWPXXIXV
+      MVXAXXGXVMBVWSVWQVWRPXQVUQVWSUYFUXSUXEUXFWOWPXFXLYGXVJWYIEUASXVAXVIWYHWYQ
+      WXIXVAXVHWYGUYCXVAVVIUYJWYFWDXVBVNVHXVDYHYIXJUXIXCWXJWXLUAOSWVCWXHWWRWXIW
+      WOWVCWXGWWQUYCWVCUYJOUYCWDWVDVNVHWVCUYNUXRUYFUXSWVFWIYHYQYRYDXCWWNIUYFUXR
+      UXSUXOUYBUYGUXGUXJXFXLUXK $.
+  $}
+
+  ${
+    $d m A $.
+    $d m F $.
+    $d m A $.
+    $d m F $.
+    $( Lemma for ~ stktopmin :  where a minimization ~ df-prmin is defined,
+       the function is defined at the first candidate.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkmindm0 $p |- ( ( F e. ( NN0 ^pm NN0 ) /\ A e. dom ( prMin ` F ) ) ->
+        ( A NCPair 0 ) e. dom F ) $=
+      ( vm cn0 co wcel cfv cdm wa cc0 wceq cncpair simpr cn simprd wb a1i mpbid
+      syl adantr cpm cprmin oveq2d fveq2d cv cfzo wral wbr id prminfun funfvbrb
+      wfun ax-mp simpld wf wss prminpm elpmi sseldd prlempmeldm stkminbr eqtr3d
+      syl3anc eqeltrd mpbird wn wne neqned elnnne0 sylanbrc lbfzo0 sylibr rspcv
+      0nn0 eleq1d sylc nnnn0d pm2.61dan ) BDDUAEZFZABUBGZHZFZIZAWAGZJKZAJLEZBHF
+      ZWDWFIZWHWGBGZDFZWIWJJDWIAWELEZBGZWJJWIWLWGBWIWEJALWDWFMUCUDWIWMJKZACUEZL
+      EZBGZNFZCJWEUFEZUGZWDWNWTIZWFWDAWEWAUHZXAWDWCXBWDVTWCWDUIZOZWCXBPZWDWAULX
+      EBUJAWAUKUMQRWDVTADFWEDFZXBXAPWDVTWCXCUNZWDWBDAWDWBDWAUOZWBDUPZWDWAVSFZXH
+      XIIXJWDBUQQZDDWAURSOXDUSWDWCXFXDWDXJWCXFPXKWAAUTSRZACBWEVSVAVCRZTUNVBJDFW
+      IVNQVDWIVTWHWKPZWDVTWFXGTBWGUTZSVEWDWFVFZIZWHWKXQWJXQJWSFZWTWJNFZXQWENFZX
+      RXQXFWEJVGXTWDXFXPXLTXQWEJWDXPMVHWEVIVJWEVKVLXQWNWTWDXAXPXMTOWRXSCJWSWOJK
+      ZWQWJNYAWPWGBYAWOJALYAUIUCUDVOVMVPVQXQVTXNWDVTXPXGTXOSVEVR $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d c m n o t z $.
+    $d c m n o t z F $.
+    $d c m n o t z x $.
+    $d c m n o t z y $.
+    $( The minimization ~ df-prmin of a partial function on the top of the
+       stack is a stack program:  search with a loop for the least ` n ` where
+       the function is zero at ` ( a NCPair n ) ` , see ~ stkminloop .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopmin $p |- ( ( F e. ( NN0 ^pm NN0 ) /\ { <. x , y >. | ( x e. NN0
+        /\ ( NC1st ` x ) e. dom F /\ y = ( ( F ` ( NC1st ` x ) ) NCPair ( NC2nd
+        ` x ) ) ) } e. StkRec ) -> { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x )
+        e. dom ( prMin ` F ) /\ y = ( ( ( prMin ` F ) ` ( NC1st ` x ) ) NCPair
+        ( NC2nd ` x ) ) ) } e. StkRec ) $=
+      ( vc cn0 co wcel cfv cnc2nd cncpair wceq cstkrec wa a1i wbr cvv wb adantr
+      syl2anc bitrd vm vo vz vt vn cpm cv cnc1st cdm w3a copab cprmin cmpt ccom
+      c1 caddc cstkwhile cc0 wrel relco relopab dmcoss wss eqid sstrid stktopdm
+      dmmptss ncpair1st2nd syl eqcomd breq1d nc1stcl nc2ndcl ncpaircl stkpushbr
+      simpr ovex vex stkbrcot 0nn0 stkswapbr syl3anc stkpairbr stkdupbr stkbrco
+      stktopbr id simprd stkrecdup stkrecco stkpair stkrecswap stkrecinc stkunp
+      stkrecpop elexd simpld prlempmeldm mpbid elpmi stkpopbr stkunpbr stkincbr
+      simprr sseldd peano2nn0 simprl nc1stpair nc2ndpair oveq1d oveq12d anbi12d
+      eleq1d fveq2d eqeq2d ancom eqcom anbi2i bitr4di bicomd stkminloop prminpm
+      wf bitri pm5.32da anbi2d stkmindm0 syl2an ex adantrd pm4.71rd stkrecwhile
+      bitr4d stkeqrel stkrecpush eqeltrd ) CEEUFFZGZAUGZEGZYSUHHZCUIZGBUGZUUACH
+      YSIHZJFKUJABUKZLGZMZYTUUACULHZUIZGUUCUUAUUHHUUDJFKUJZABUKZIDEDUGZUHHZUHHU
+      UMIHUULIHZJFJFUMZUNZIUNZUUEDEUUMUULJFUMZUNZDEUUMUUNUHHZJFUUNIHZJFUMZUNZDE
+      UUTUUMUVAJFJFUMZUNZDEUUMUOUPFUUNJFUMZUNZUVDUNZUUOUNZIUNZUQHZUNZUUEUNZUURU
+      NZUVBUNZUVDUNZDEURUULJFZUMZUNZLUUGUVSUUKUUGUAUBUVSUUKUVSUSUUGUVPUVRUTNUUK
+      USUUGUUJABVANUUGUVSUIUVRUIZEUVPUVRVBUVTEVCUUGDEUVQUVRUVRVDVGNVEUUKUIEVCUU
+      GABUUHVFNUUGUAUGZEGZMZUWAUBUGZUVSOZUWAUHHZUUIGZUWDUWFUUHHZUWAIHZJFZKZMZUW
+      AUWDUUKOZUWCUWEUWFURJFZUUBGZUWGUWDUWFUWHJFZIHZUWIJFZKZMZMZUWLUWCUWEUWFUWI
+      JFZUWDUVSOZUXAUWCUWAUXBUWDUVSUWCUXBUWAUWCUWBUXBUWAKUUGUWBVPZUWAVHVIVJZVKU
+      WCUXCURUXBJFZUWDUVPOZUXAUWCUCUVPUVRPPUXFPUXBUWDUWCUXBEGZUXBUCUGZUVROUXIUX
+      FKQUWCUWFEGZUWIEGZUXHUWCUWBUXJUXDUWAVLVIZUWCUWBUXKUXDUWAVMVIZUWFUWIVNSUXB
+      UXIDVOVIUXFPGZUWCURUXBJVQZNUUGUXBPGZUWBUXPUUGUWFUWIJVQNRUUGUWDPGZUWBUXQUU
+      GUBVRNRZVSUWCUXGUWFURUWIJFZJFZUWDUVOOZUXAUWCUCUVOUVDPPUXTPUXFUWDUWCUREGZU
+      XJUXKUXFUXIUVDOUXIUXTKQUUGUYBUWBUYBUUGVTNRZUXLUXMURUWFUWIUXIDWAWBUXTPGZUW
+      CUWFUXSJVQZNUUGUXNUWBUXNUUGUXONRUXRVSUWCUYAUWNUWIJFZUWDUVNOZUXAUWCUCUVNUV
+      BPPUYFPUXTUWDUWCUXJUYBUXKUXTUXIUVBOUXIUYFKQUXLUYCUXMUWFURUWIUXIDWCWBUYFPG
+      ZUWCUWNUWIJVQZNUUGUYDUWBUYDUUGUYENRUXRVSUWCUYGUWNUYFJFZUWDUVMOZUXAUWCUCUV
+      MUURPPUYJPUYFUWDUWCUWNEGZUXKUYFUXIUUROUXIUYJKQUWCUXJUYBUYLUXLUYCUWFURVNSZ
+      UXMUWNUWIUXIDWDSUYJPGZUWCUWNUYFJVQZNUUGUYHUWBUYHUUGUYINRUXRVSUWCUYKUWOUWN
+      CHZUYFJFZUWDUVLOZMUXAUWCUWOUCUVLUUEPPUYQPUYJUWDUWCUYLUYFEGZUYJUXIUUEOUWOU
+      XIUYQKMQUYMUWCUYLUXKUYSUYMUXMUWNUWIVNSABUWNUYFCUXIWFSUYQPGZUWCUYPUYFJVQZN
+      UUGUYNUWBUYNUUGUYONRUXRWEUWCUWOUYRUWTUWCUWOMZUYRUWGURUWPUWIJFZJFZUWDUUQOZ
+      MUWTVUBUWGUCUUQUVKPPVUDPUYQUWDVUBVUBUWOUYQUXIUVKOUWGUXIVUDKMQVUBWGUWCUWOV
+      PVUBUDUWFUWIUECUVJPUXIVUBUVJLVUBUVILGZILGZUVJLGZVUBUVHLGZUUOLGZVUFVUBUVGL
+      GZUVDLGZVUIVUBUVELGZUVFLGZVUKVUBUVCLGZVULVUMVUBUUSLGZUVBLGZVUOVUBUUFUURLG
+      ZVUPUWCUUFUWOUUGUUFUWBUUGYRUUFUUGWGZWHZRRVURVUBDWIZNUUEUURWJZSVUQVUBDWKZN
+      UUSUVBWJZSVULVUBDWLZNZUVCUVDWJZSVUNVUBDWMZNUVEUVFWJZSVVFUVGUVDWJZSVUJVUBD
+      WNZNUVHUUOWJZSVUGVUBWONUVIIWJZSWPUWCYRUWOUUGYRUWBUUGYRUUFVUSWQRZRZUWCUXJU
+      WOUXLRZUWCUXKUWOUXMRZVUBUEUGZEGZUWFVVRJFZUUBGZMZMZVVTCHZVVTUWIJFZJFZUDUGZ
+      UVJOZUWFVVRUOUPFZJFZCHZVWJUWIJFZJFZVWGKZVWJUUBGZMZVWCVWHVWOVWGVWMKZMZVWPV
+      WCVWHVVTUHHZVVTIHZUOUPFZJFZUUBGZVWGVXBCHZVXBUWIJFZJFZKZMZVWRVWCVWHVWEVWGU
+      VIOZVXHVWCUCUVIIPPVWEPVWFVWGVWCVWDEGZVWEEGZVWFUXIIOUXIVWEKQVWCVWAVXJVUBVV
+      SVWAXDZVWCYRVWAVXJQVUBYRVWBVVORZCVVTWRVIWSVWCVVTEGZUXKVXKVWCUUBEVVTVWCUUB
+      ECYCZUUBEVCZVWCYRVXOVXPMVXMEECWTVIWHVXLXEZVUBUXKVWBVVQRZVVTUWIVNSVWDVWEUX
+      IXASVWEPGZVWCVVTUWIJVQZNVUBVWFPGZVWBUWCVYAUWOUUGVYAUWBVYAUUGVWDVWEJVQNRRR
+      VUBVWGPGZVWBUWCVYBUWOUUGVYBUWBVYBUUGUDVRNRRRZVSVWCVXIVWSVWTUWIJFZJFZVWGUV
+      HOZVXHVWCUCUVHUUOPPVYEPVWEVWGVWCVXNUXKVWEUXIUUOOUXIVYEKQVXQVXRVVTUWIUXIDX
+      BSVYEPGZVWCVWSVYDJVQZNVUBVXSVWBUWCVXSUWOUUGVXSUWBVXSUUGVXTNRRRVYCVSVWCVYF
+      VWTVWSUWIJFZJFZVWGUVGOZVXHVWCUCUVGUVDPPVYJPVYEVWGVWCVWSEGZVWTEGZUXKVYEUXI
+      UVDOUXIVYJKQVWCVXNVYLVXQVVTVLVIZVWCVXNVYMVXQVVTVMVIZVXRVWSVWTUWIUXIDWAWBV
+      YJPGZVWCVWTVYIJVQZNVUBVYGVWBUWCVYGUWOUUGVYGUWBVYGUUGVYHNRRRVYCVSVWCVYKVXA
+      VYIJFZVWGUVEOZVXHVWCUCUVEUVFPPVYRPVYJVWGVWCVYMVYIEGZVYJUXIUVFOUXIVYRKQVYO
+      VWCVYLUXKVYTVYNVXRVWSUWIVNSVWTVYIUXIDXCSVYRPGZVWCVXAVYIJVQZNVUBVYPVWBUWCV
+      YPUWOUUGVYPUWBVYPUUGVYQNRRRVYCVSVWCVYSVWSVXAUWIJFZJFZVWGUVCOZVXHVWCUCUVCU
+      VDPPWUDPVYRVWGVWCVXAEGZVYLUXKVYRUXIUVDOUXIWUDKQVWCVYMWUFVYOVWTXFVIZVYNVXR
+      VXAVWSUWIUXIDWAWBWUDPGZVWCVWSWUCJVQZNVUBWUAVWBUWCWUAUWOUUGWUAUWBWUAUUGWUB
+      NRRRVYCVSVWCWUEVXEVWGUUSOZVXHVWCUCUUSUVBPPVXEPWUDVWGVWCVYLWUFUXKWUDUXIUVB
+      OUXIVXEKQVYNWUGVXRVWSVXAUWIUXIDWCWBVXEPGZVWCVXBUWIJVQZNVUBWUHVWBUWCWUHUWO
+      UUGWUHUWBWUHUUGWUINRRRVYCVSVWCWUJVXBVXEJFZVWGUUEOZVXHVWCUCUUEUURPPWUMPVXE
+      VWGVWCVXBEGZUXKVXEUXIUUROUXIWUMKQVWCVYLWUFWUOVYNWUGVWSVXAVNSZVXRVXBUWIUXI
+      DWDSWUMPGVWCVXBVXEJVQNVUBWUKVWBUWCWUKUWOUUGWUKUWBWUKUUGWULNRRRVYCVSVWCWUO
+      VXEEGZWUNVXHQWUPVWCWUOUXKWUQWUPVXRVXBUWIVNSABVXBVXECVWGWFSTTTTTTTVWCVXCVW
+      OVXGVWQVWCVXBVWJUUBVWCVWSUWFVXAVWIJVWCUXJVVSVWSUWFKVUBUXJVWBVVPRZVUBVVSVW
+      AXGZUWFVVRXHSVWCVWTVVRUOUPVWCUXJVVSVWTVVRKWURWUSUWFVVRXISXJXKZXMVWCVXFVWM
+      VWGVWCVXDVWKVXEVWLJVWCVXBVWJCWUTXNVWCVXBVWJUWIJWUTXJXKXOXLTVWPVWOVWNMVWRV
+      WNVWOXPVWNVWQVWOVWMVWGXQXRYDXSXTYASVUDPGZVUBURVUCJVQZNUWCUYTUWOUUGUYTUWBU
+      YTUUGVUANRRUWCUXQUWOUXRRZWEVUBUWGVUEUWSVUBUWGMZVUEVUCUWDUUPOZUWSWVDUCUUPI
+      PPVUCPVUDUWDWVDUYBVUCEGZVUDUXIIOUXIVUCKQVUBUYBUWGUWCUYBUWOUYCRRWVDUWPEGZU
+      XKWVFWVDUXJUWHEGZWVGVUBUXJUWGVVPRWVDUWGWVHVUBUWGVPWVDUUHYQGZUWGWVHQZVUBWV
+      IUWGUWCWVIUWOUUGWVIUWBWVIUUGCYBZNRRRUUHUWFWRZVIWSUWFUWHVNSZVUBUXKUWGVVQRZ
+      UWPUWIVNSURVUCUXIXASVUCPGZWVDUWPUWIJVQZNVUBWVAUWGUWCWVAUWOUUGWVAUWBWVAUUG
+      WVBNRRRVUBUXQUWGWVCRZVSWVDWVEUWPUHHZUWRJFZUWDIOZUWSWVDUCIUUOPPWVSPVUCUWDW
+      VDWVGUXKVUCUXIUUOOUXIWVSKQWVMWVNUWPUWIUXIDXBSWVSPGWVDWVRUWRJVQNVUBWVOUWGU
+      WCWVOUWOUUGWVOUWBWVOUUGWVPNRRRWVQVSWVDWVREGZUWREGZWVTUWSQWVDWVGWWAWVMUWPV
+      LVIWVDUWQEGZUXKWWBWVDWVGWWCWVMUWPVMVIWVNUWQUWIVNSWVRUWRUWDXASTTYETYETTTTT
+      TUWCUXAUWOUWLMUWLUWCUWTUWLUWOUWCUWGUWSUWKUWCUWGMZUWRUWJUWDWWDUWQUWHUWIJWW
+      DUXJWVHUWQUWHKUWCUXJUWGUXLRWWDUWGWVHUWCUWGVPWWDWVIWVJWVIWWDWVKNWVLVIWSUWF
+      UWHXISXJXOYEYFUWCUWLUWOUWCUWGUWOUWKUWCUWGUWOUWCYRUWGUWOUWGVVNUWGWGUWFCYGY
+      HYIYJYKYMTUWCUWMUXBUWDUUKOZUWLUWCUWAUXBUWDUUKUXEVKUWCUXJUXKWWEUWLQUXLUXMA
+      BUWFUWIUUHUWDWFSTYMYNVJUUGUVPLGZUVRLGZUVSLGUUGUVOLGZVULWWFUUGUVNLGZVUQWWH
+      UUGUVMLGZVURWWIUUGUVLLGZUUFWWJUUGUUQLGZUVKLGZWWKUUGUUPLGZVUGWWLUUGVUGVUJW
+      WNVUGUUGWONZVUJUUGVVKNZIUUOWJSWWOUUPIWJSUUGVUHWWMUUGVUFVUGVUHUUGVUIVUJVUF
+      UUGVUKVULVUIUUGVUMVUNVUKUUGVUOVULVUMUUGVUPVUQVUOUUGUUFVURVUPVUTVURUUGVVAN
+      ZVVBSVUQUUGVVCNZVVDSVULUUGVVENZVVGSVUNUUGVVHNVVISWWSVVJSWWPVVLSWWOVVMSUVJ
+      YLVIUUQUVKWJSVUTUVLUUEWJSWWQUVMUURWJSWWRUVNUVBWJSWWSUVOUVDWJSWWGUUGDYONUV
+      PUVRWJSYP $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d h n p q $.
+    $d h n p q F $.
+    $d h n p q x $.
+    $d h n p q y $.
+    $( Every partial recursive function can be computed on the top of the
+       stack by a stack program:  the partial function that replaces the top
+       entry ` a ` of a stack by ` ( F `` a ) ` , defined exactly when ` F ` is
+       defined at ` a ` , belongs to ` StkRec ` .  The stack programs are built
+       in ~ stktop0 , ~ stktopsuc , ~ stktop1st , ~ stktop2nd , ~ stktopco , ~
+       stktoppair , ~ stktoprec and ~ stktopmin .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    partrecstk $p |- ( F e. PartRec -> { <. x , y >. | ( x e. NN0 /\ (
+        NC1st ` x ) e. dom F /\ y = ( ( F ` ( NC1st ` x ) ) NCPair ( NC2nd ` x
+        ) ) ) } e. StkRec ) $=
+      ( wcel cfv cdm cncpair co wceq copab cstkrec biidd id dmeqd eleq2d fveq1d
+      w3a oveq1d eqeq2d 3anbi123d vh vn vp vq cv cn0 cnc1st cnc2nd cc0 c1 caddc
+      csn cxp cmpt ccom cprpair cprrec cprmin opabbidv eleq1d stktop0 stktopsuc
+      stktop1st stktop2nd cpartrec wa cpm partrecpm anim12i stktopco stktoppair
+      sseli sylan stktoprec stktopmin partrecind ) AUEZUFDZVQUGEZUAUEZFZDZBUEZV
+      SVTEZVQUHEZGHZIZQZABJZKDVRVSUFUIULUMZFZDZWCVSWJEZWEGHZIZQZABJZKDVRVSUBUFU
+      BUEUJUKHUNZFZDZWCVSWREZWEGHZIZQZABJZKDVRVSUGFZDZWCVSUGEZWEGHZIZQZABJZKDVR
+      VSUHFZDZWCVSUHEZWEGHZIZQZABJZKDVRVSUCUEZFZDZWCVSXTEZWEGHZIZQZABJZKDZVRVSU
+      DUEZFZDZWCVSYIEZWEGHZIZQZABJZKDZVRVSXTYIUOZFZDZWCVSYREZWEGHZIZQZABJZKDZVR
+      VSXTYIUPHZFZDZWCVSUUGEZWEGHZIZQZABJZKDZVRVSXTYIUQHZFZDZWCVSUUPEZWEGHZIZQZ
+      ABJZKDZVRVSCFZDZWCVSCEZWEGHZIZQZABJZKDVRVSXTUREZFZDZWCVSUVLEZWEGHZIZQZABJ
+      ZKDZUAUCUDUBCVTWJIZWIWQKUWAWHWPABUWAVRVRWBWLWGWOUWAVRLUWAWAWKVSUWAVTWJUWA
+      MZNOUWAWFWNWCUWAWDWMWEGUWAVSVTWJUWBPRSTUSUTVTWRIZWIXEKUWCWHXDABUWCVRVRWBW
+      TWGXCUWCVRLUWCWAWSVSUWCVTWRUWCMZNOUWCWFXBWCUWCWDXAWEGUWCVSVTWRUWDPRSTUSUT
+      VTUGIZWIXLKUWEWHXKABUWEVRVRWBXGWGXJUWEVRLUWEWAXFVSUWEVTUGUWEMZNOUWEWFXIWC
+      UWEWDXHWEGUWEVSVTUGUWFPRSTUSUTVTUHIZWIXSKUWGWHXRABUWGVRVRWBXNWGXQUWGVRLUW
+      GWAXMVSUWGVTUHUWGMZNOUWGWFXPWCUWGWDXOWEGUWGVSVTUHUWHPRSTUSUTVTXTIZWIYGKUW
+      IWHYFABUWIVRVRWBYBWGYEUWIVRLUWIWAYAVSUWIVTXTUWIMZNOUWIWFYDWCUWIWDYCWEGUWI
+      VSVTXTUWJPRSTUSUTVTYIIZWIYPKUWKWHYOABUWKVRVRWBYKWGYNUWKVRLUWKWAYJVSUWKVTY
+      IUWKMZNOUWKWFYMWCUWKWDYLWEGUWKVSVTYIUWLPRSTUSUTVTYRIZWIUUEKUWMWHUUDABUWMV
+      RVRWBYTWGUUCUWMVRLUWMWAYSVSUWMVTYRUWMMZNOUWMWFUUBWCUWMWDUUAWEGUWMVSVTYRUW
+      NPRSTUSUTVTUUGIZWIUUNKUWOWHUUMABUWOVRVRWBUUIWGUULUWOVRLUWOWAUUHVSUWOVTUUG
+      UWOMZNOUWOWFUUKWCUWOWDUUJWEGUWOVSVTUUGUWPPRSTUSUTVTUUPIZWIUVCKUWQWHUVBABU
+      WQVRVRWBUURWGUVAUWQVRLUWQWAUUQVSUWQVTUUPUWQMZNOUWQWFUUTWCUWQWDUUSWEGUWQVS
+      VTUUPUWRPRSTUSUTVTUVLIZWIUVSKUWSWHUVRABUWSVRVRWBUVNWGUVQUWSVRLUWSWAUVMVSU
+      WSVTUVLUWSMZNOUWSWFUVPWCUWSWDUVOWEGUWSVSVTUVLUWTPRSTUSUTVTCIZWIUVKKUXAWHU
+      VJABUXAVRVRWBUVFWGUVIUXAVRLUXAWAUVEVSUXAVTCUXAMZNOUXAWFUVHWCUXAWDUVGWEGUX
+      AVSVTCUXBPRSTUSUTABVAABUBVBABVCABVDXTVEDZYIVEDZVFZXTUFUFVGHZDZYIUXFDZVFZY
+      HYQVFZUUFUXCUXGUXDUXHVEUXFXTVHVLZVEUXFYIVHVLVIZABXTYIVJVMUXEUXIUXJUUOUXLA
+      BXTYIVKVMUXEUXIUXJUVDUXLABXTYIVNVMUXCUXGYHUVTUXKABXTVOVMVP $.
+  $}
+
+  ${
+    $d a b d z $.
+    $d a b d z G $.
+    $d a b d z V $.
+    $( The loop ~ df-stkwhile of a function is a function:  the loop stops
+       at the first stack with top zero.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhilefun $p |- ( ( G e. V /\ Fun G ) -> Fun ( stkWhile ` G ) ) $=
+      ( va vb wcel cfv wbr wceq cnc1st cc0 simprd simpld adantr cn0 syl syl3anc
+      vz wa wn jca vd wfun cstkwhile cv wi wal stkwhilerel a1i id wb stkwhiless
+      wrel cxp wss ssbrd mpd brxp sylib simpr stkwhile0 mpbid wne crab cres cvv
+      eqtr4d crtcl cdm resexg relres funres wo stkwhilebr fveq2 syl5ibrcom mtod
+      eqeq1d ord stkwhiledm necon2bi rtrclfunhalt pm2.61dan ex alrimiv dffun2
+      sylibr ) ABEZAUBZRZAUCFZULZCUDZDUDZWJGZWLUAUDZWJGZRZWMWOHZUEZUAUFZDUFZCUF
+      ZRWJUBWIWKXBWKWIAUGUHWIXACWIWTDWIWSUAWIWQWRWIWQRZWLIFZJHZWRXCXERZWMWLWOXF
+      WNWMWLHZXCWNXEXCWNWPXCWIWQXCUIZKZLZMXFWGWLNEZXEWNXGUJXCWGXEXCWGWHXCWIWQXH
+      LZLZMZXCXKXEXCXKWMNEZXCWLWMNNUMZGZXKXORXCWNXQXJXCWJXPWLWMXCWGWJXPUNXMABUK
+      OZUOUPWLWMNNUQURZLZMZXCXEUSZABWLWMUTPVAXFWPWOWLHZXCWPXEXCWNWPXIKZMXFWGXKX
+      EWPYCUJXNYAYBABWLWOUTPVAVFXCXESZRZAQUDIFJVBQNVCZVDZVEEZYHUBZRWLWMYHVGFZGZ
+      WMYHVHZEZSZRWLWOYKGZWOYMEZSZRWRYFYIYJYFYIYHULZYFYIYSYFWGYIXCWGYEXMMAYGBVI
+      OYSYFAYGVJUHTLYFWHYJXCWHYEXCWGWHXLKMYGAVKOTYFYLYOYFWLWMHZSYLYFYTXEXCYEUSZ
+      YFXEYTWMIFZJHZXCUUCYEXCYTYLVLZUUCXCWNUUDUUCRZXJXCWGXKXOWNUUEUJXMXTXCXKXOX
+      SKQABWLWMVMPVAZKMZYTXDUUBJWLWMIVNVQVOVPYFYTYLXCUUDYEXCUUDUUCUUFLMVRUPYFUU
+      CYOUUGYNUUBJYNXOUUBJVBQAWMVSKVTOTYFYPYRYFWLWOHZSYPYFUUHXEUUAYFXEUUHWOIFZJ
+      HZXCUUJYEXCUUHYPVLZUUJXCWPUUKUUJRZYDXCWGXKWONEZWPUULUJXMXTXCXKUUMXCWLWOXP
+      GZXKUUMRXCWPUUNYDXCWJXPWLWOXRUOUPWLWONNUQURKQABWLWOVMPVAZKMZUUHXDUUIJWLWO
+      IVNVQVOVPYFUUHYPXCUUKYEXCUUKUUJUUOLMVRUPYFUUJYRUUPYQUUIJYQUUMUUIJVBQAWOVS
+      KVTOTWLWMWOYHVEWAPWBWCWDWDWDTCDUAWJWEWF $.
+  $}
+
+  ${
+    $( The loop ~ df-stkwhile maps partial functions on ` NN0 ` to partial
+       functions on ` NN0 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkwhilepm $p |- ( G e. ( NN0 ^pm NN0 ) -> ( stkWhile ` G ) e. ( NN0
+        ^pm NN0 ) ) $=
+      ( cn0 cpm co wcel cstkwhile cfv wfun cdm wss crn elex stkwhilefun syl2anc
+      cvv pmfun stkwhiledmss a1i cxp syl stkwhiless rnss rnxpss prlempm syl3anc
+      sstrdi ) ABBCDZEZAFGZHZUIIBJZUIKZBJUIUGEUHAOEZAHUJAUGLZBBAPAOMNUKUHAQRUHU
+      LBBSZKZBUHUIUOJZULUPJUHUMUQUNAOUATUIUOUBTBBUCUFUIUDUE $.
+  $}
+
+  ${
+    $( Subtracting one from the top entry maps stacks to stacks.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkdecf $p |- ( c e. NN0 |-> ( if ( ( NC1st ` c ) = 0 , 0 , ( ( NC1st `
+        c ) - 1 ) ) NCPair ( NC2nd ` c ) ) ) : NN0 --> NN0 $=
+      ( cn0 cv cnc1st cfv cc0 wceq c1 cmin co cif cnc2nd cncpair cmpt eqid wcel
+      0nn0 a1i adantr syl wn wa cn wne id nc1stcl simpr neqned elnnne0 sylanbrc
+      nnm1nn0 ifclda nc2ndcl ncpaircl syl2anc fmpti ) ABBACZDEZFGZFURHIJZKZUQLE
+      ZMJZABVCNZVDOUQBPZVABPVBBPZVCBPVEUSFUTBVEFBPZUSVGVEQRSVEUSUAZUBZURUCPZUTB
+      PVIURBPZURFUDVJVEVKVHVEVEVKVEUEZUQUFTSVIURFVEVHUGUHURUIUJURUKTULVEVEVFVLU
+      QUMTVAVBUNUOUP $.
+  $}
+
+  ${
+    $( Pushing a zero maps stacks to stacks.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkpushf $p |- ( c e. NN0 |-> ( 0 NCPair c ) ) : NN0 --> NN0 $=
+      ( cn0 cc0 cv cncpair co cmpt eqid wcel 0nn0 a1i id ncpaircl syl2anc fmpti
+      ) ABBCADZEFZABQGZRHPBIZCBIZSQBITSJKSLCPMNO $.
+  $}
+
+  ${
+    $( Duplicating the top entry maps stacks to stacks.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkdupf $p |- ( c e. NN0 |-> ( ( NC1st ` c ) NCPair c ) ) : NN0 --> NN0
+        $=
+      ( cn0 cv cnc1st cfv cncpair co cmpt eqid wcel id nc1stcl ncpaircl syl2anc
+      syl fmpti ) ABBACZDEZQFGZABSHZTIQBJZRBJZUASBJUAUAUBUAKZQLOUCRQMNP $.
+  $}
+
+  ${
+    $( Exchanging the two top entries maps stacks to stacks.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    stkswapf $p |- ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( (
+        NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) : NN0 --> NN0 $=
+      ( cn0 cv cnc2nd cfv cnc1st cncpair co cmpt eqid wcel nc2ndcl syl ncpaircl
+      id nc1stcl syl2anc fmpti ) ABBACZDEZFEZSFEZTDEZGHZGHZABUEIZUFJSBKZUABKZUD
+      BKZUEBKUGTBKZUHUGUGUJUGOZSLMZTPMUGUBBKZUCBKZUIUGUGUMUKSPMUGUJUNULTLMUBUCN
+      QUAUDNQR $.
+  $}
+
+  ${
+    $( Moving the third entry to the top maps stacks to stacks.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrotf $p |- ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) )
+        NCPair ( ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair (
+        NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) : NN0 --> NN0 $=
+      ( cn0 cv cnc2nd cfv cnc1st cncpair co cmpt eqid wcel nc2ndcl syl ncpaircl
+      id nc1stcl syl2anc fmpti ) ABBACZDEZDEZFEZSFEZTFEZUADEZGHZGHZGHZABUHIZUIJ
+      SBKZUBBKZUGBKZUHBKUJUABKZUKUJTBKZUMUJUJUNUJOZSLMZTLMZUAPMUJUCBKZUFBKZULUJ
+      UJURUOSPMUJUDBKZUEBKZUSUJUNUTUPTPMUJUMVAUQUALMUDUENQUCUFNQUBUGNQR $.
+  $}
+
+  ${
+    $d c f g $.
+    $( Every stack program is a partial function on stacks, that is on ` NN0
+       ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecpm $p |- StkRec C_ ( NN0 ^pm NN0 ) $=
+      ( vc vf vg cn0 cpm co cvv wcel cv cnc1st cfv cnc2nd cncpair cmpt prlemfpm
+      cc0 wa wf ax-mp pm3.2i c1 caddc wceq cmin cif ccom cstkwhile wral cstkrec
+      w3a ovex stkincf stkdecf stkpushf 3pm3.2i nc2ndf stkdupf stkswapf stkrotf
+      wss copm stkwhilepm adantr jca rgen2 stkrecmin mp2an ) DDEFZGHADAIZJKZUAU
+      BFVILKZMFNZVHHZADVJPUCPVJUAUDFUEVKMFNZVHHZADPVIMFNZVHHZUJZLVHHZADVJVIMFNZ
+      VHHZQZADVKJKZVJVKLKZMFMFNZVHHZADWDJKVJWCWDLKMFMFMFNZVHHZQZQZBIZCIZUFVHHZW
+      KUGKVHHZQZCVHUHBVHUHZUJUIVHUTDDEUKVRWJWPVMVOVQDDVLRVMAULVLOSDDVNRVOAUMVNO
+      SDDVPRVQAUNVPOSUOWBWIVSWADDLRVSUPLOSDDVTRWAAUQVTOSTWFWHDDWERWFAURWEOSDDWG
+      RWHAUSWGOSTTWOBCVHVHWKVHHZWLVHHZQWMWNWKWLVAWQWNWRWKVBVCVDVEUOVHBCGAVFVG
+      $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    $d x y V $.
+    $d n z $.
+    $d n z F $.
+    $d n z V $.
+    $d n z x $.
+    $d n z y $.
+    $( The partial function on the top entry, see ~ stktopbr , is the
+       pairing ~ df-prpair of ` F ` after the first unpairing function with the
+       second unpairing function.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stktopeq $p |- ( F e. V -> { <. x , y >. | ( x e. NN0 /\ ( NC1st ` x )
+        e. dom F /\ y = ( ( F ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) ) } = (
+        ( F o. NC1st ) prPair NC2nd ) ) $=
+      ( vn vz wcel cv cn0 cnc1st cfv cdm cnc2nd cncpair co wceq cmpt fveq2d cvv
+      wa w3a copab crab ccom cprpair df-mpt eleq1d anbi1i df-3an bitr4i opabbii
+      id elrab eqtri oveq12d cbvmptv eqtr3i a1i cin prlemnc1ex coexg prlemnc2ex
+      mpan2 prpairval sylancl wral elin wf nc2ndf fdm ax-mp eleq2i anbi2i bitri
+      ancom wfun wb nc1stf ffun biimpri dmfco sylancr pm5.32i eqriv sylib fvco3
+      elinel2 mpan syl oveq1d rgen mpteq12 mp2an eqtrd eqtr4d ) CDGZAHZIGZWQJKZ
+      CLZGZBHWSCKZWQMKZNOZPZUAZABUBZEFHZJKZWTGZFIUCZEHZJKZCKZXLMKZNOZQZCJUDZMUE
+      OZXGXQPWPAXKXDQZXGXQXTWQXKGZXETZABUBXGABXKXDUFYBXFABYBWRXATZXETXFYAYCXEXJ
+      XAFWQIXHWQPZXIWSWTYDXHWQJYDULRUGUMUHWRXAXEUIUJUKUNAEXKXDXPWQXLPZXBXNXCXON
+      YEWSXMCYEWQXLJYEULZRRYEWQXLMYFRUOUPUQURWPXSEXRLZMLZUSZXLXRKZXONOZQZXQWPXR
+      SGZMSGXSYLPWPJSGYMUTCJDSVAVCVBEXRMSSVDVEYLXQPZWPYIXKPYKXPPZEYIVFYNEYIXKXL
+      YIGZXLIGZXMWTGZTZXLXKGYPYQXLYGGZTZYSYPYTYQTZUUAYPYTXLYHGZTUUBXLYGYHVGUUCY
+      QYTYHIXLIIMVHYHIPVIIIMVJVKVLZVMVNYTYQVOVNYQYTYRYQJVPZXLJLZGZYTYRVQIIJVHZU
+      UEVRIIJVSVKUUGYQUUFIXLUUHUUFIPVRIIJVJVKVLVTXLCJWAWBWCVNXJYRFXLIXHXLPZXIXM
+      WTUUIXHXLJUUIULRUGUMUJWDYOEYIYPYJXNXONYPYQYJXNPZYPUUCYQXLYGYHWGUUDWEUUHYQ
+      UUJVRIIXLCJWFWHWIWJWKEYIYKXKXPWLWMURWNWO $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

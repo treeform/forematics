@@ -594760,6 +594760,60 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Simultaneous substitution
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c TRewn $.
+
+  $( Extend class notation with the constant ` TRewn ` . $)
+  ctrewn $a class TRewn $.
+
+  ${
+    $d g s x $.
+    $( Define simultaneous substitution in a term: ` ( ( TRewn `` S ) `` A
+       ) ` is the term ` A ` with every bound variable of index ` i `
+       replaced by the term ` ( S `` i ) ` , for a function ` S ` from
+       indices to terms.  It corresponds to rewriting of terms in the
+       Foundation library for Lean.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-trewn $a |- TRewn = ( s e. _V |-> frecs ( < , NN0 , ( x e. _V , g
+      e. _V |-> if ( ( CTag ` x ) = 0 , ( s ` ( CArg ` x ) ) , if ( (
+      CTag ` x ) = 4 , ( ( g ` ( CFst ` x ) ) +n ( g ` ( CSnd ` x ) ) ) ,
+      if ( ( CTag ` x ) = 5 , ( ( g ` ( CFst ` x ) ) .n ( g ` ( CSnd ` x
+      ) ) ) , x ) ) ) ) ) ) $.
+  $}
+
+  $c FRewn $.
+
+  $( Extend class notation with the constant ` FRewn ` . $)
+  cfrewn $a class FRewn $.
+
+  ${
+    $d g s x $.
+    $( Define simultaneous substitution in a formula: ` ( ( FRewn `` A ) ``
+       S ) ` is the formula ` A ` with every bound variable of index ` i `
+       replaced by the term ` ( S `` i ) ` .  Under a quantifier the index
+       zero is kept, and the other indices are replaced by the terms of ` S
+       ` with their bound variables shifted.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-frewn $a |- FRewn = frecs ( < , NN0 , ( x e. _V , g e. _V |-> ( s
+      e. ( NN0 ^m NN0 ) |-> if ( ( CTag ` x ) < 4 , ( ( ( CTag ` x )
+      NPair ( ( ( TRewn ` s ) ` ( CFst ` x ) ) NPair ( ( TRewn ` s ) ` (
+      CSnd ` x ) ) ) ) + 1 ) , if ( ( CTag ` x ) < 6 , x , if ( ( CTag `
+      x ) < 8 , ( ( ( CTag ` x ) NPair ( ( ( g ` ( CFst ` x ) ) ` s )
+      NPair ( ( g ` ( CSnd ` x ) ) ` s ) ) ) + 1 ) , if ( ( CTag ` x ) <
+      ; 1 0 , ( ( ( CTag ` x ) NPair ( ( g ` ( CArg ` x ) ) ` ( ( BVar `
+      0 ) Consn ( TBSh o. s ) ) ) ) + 1 ) , x ) ) ) ) ) ) ) $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -627522,6 +627576,12 @@ htmldef "Delta0n" as 'Delta0n ';
 htmldef "Sigma1n" as 'Sigma1n ';
  althtmldef "Sigma1n" as '&Sigma;<sub>1n</sub> ';
  latexdef "Sigma1n" as "\Sigma_{1n}";
+htmldef "TRewn" as 'TRewn ';
+ althtmldef "TRewn" as 'TRew<sub>n</sub> ';
+ latexdef "TRewn" as "\mathrm{TRew}_n";
+htmldef "FRewn" as 'FRewn ';
+ althtmldef "FRewn" as 'FRew<sub>n</sub> ';
+ latexdef "FRewn" as "\mathrm{FRew}_n";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

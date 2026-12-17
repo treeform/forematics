@@ -293590,6 +293590,437 @@ $)
       UR $.
   $}
 
+  ${
+    $d x E $.
+    $d x G $.
+    $d x N $.
+    $d x V $.
+    $d x X $.
+    $d x .0. $.
+    $d x .x. $.
+    gexnn.b $e |- X = ( Base ` G ) $.
+    gexnn.e $e |- E = ( gEx ` G ) $.
+    gexnn.t $e |- .x. = ( .g ` G ) $.
+    gexnn.z $e |- .0. = ( 0g ` G ) $.
+    $( If a positive multiple of every element is the identity, the exponent
+       is positive.  Compare ~ gexlem2 .  Ported from theorem
+       "Monoid.exponent__pos__of__exists" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexnn $p |- ( ( G e. V /\ N e. NN /\ A. x e. X ( N .x. x ) = .0. ) -> E
+        e. NN ) $=
+      ( wcel cn cv co wceq wral w3a c1 cfz gexlem2 elfznn syl ) DFMENMEAOBPHQAG
+      RSCTEUAPMCNMABCDEFGHIJKLUBCEUCUD $.
+  $}
+
+  ${
+    $d x E $.
+    $d x G $.
+    $d x N $.
+    $d x V $.
+    $d x X $.
+    $d x .0. $.
+    $d x .x. $.
+    gexle.b $e |- X = ( Base ` G ) $.
+    gexle.e $e |- E = ( gEx ` G ) $.
+    gexle.t $e |- .x. = ( .g ` G ) $.
+    gexle.z $e |- .0. = ( 0g ` G ) $.
+    $( The exponent is at most any positive integer whose multiples of all
+       elements are the identity.  Compare ~ gexlem2 .  Ported from theorem
+       "Monoid.exponent__min'" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexle $p |- ( ( G e. V /\ N e. NN /\ A. x e. X ( N .x. x ) = .0. ) -> E
+        <_ N ) $=
+      ( wcel cn cv co wceq wral w3a c1 cfz cle wbr gexlem2 elfzle2 syl ) DFMENM
+      EAOBPHQAGRSCTEUAPMCEUBUCABCDEFGHIJKLUDCTEUEUF $.
+  $}
+
+  ${
+    submgexid.h $e |- H = ( G |`s S ) $.
+    submgexid.e $e |- E = ( gEx ` H ) $.
+    submgexid.t $e |- .x. = ( .g ` G ) $.
+    submgexid.z $e |- .0. = ( 0g ` G ) $.
+    $( The exponent of a submonoid annihilates each of its elements,
+       computed in the whole monoid.  Compare ~ gexid .  Ported from theorem
+       "Submonoid.pow__exponent__eq__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    submgexid $p |- ( ( S e. ( SubMnd ` G ) /\ A e. S ) -> ( E .x. A ) =
+        .0. ) $=
+      ( csubmnd cfv wcel co wceq cvv cress eqid syl wa c0g cmg cn0 ovex eqeltri
+      simpl cbs gexcl ax-mp a1i simpr syl3anc submbas eleqtrd gexid eqtrd subm0
+      submmulg eqtr4d ) BELMNZABNZUAZDACOZFUBMZGVCVDDAFUCMZOZVEVCVADUDNZVBVDVGP
+      VAVBUGZVHVCFQNVHFEBROQHEBRUEUFDFQFUHMZVJSZIUIUJUKVAVBULZBCVFEFDAJHVFSZUSU
+      MVCAVJNVGVEPVCABVJVLVCVABVJPVIBFEHUNTUOAVFDFVJVEVKIVMVESUPTUQVCVAGVEPVIBF
+      EGHKURTUT $.
+  $}
+
+  ${
+    $d m y E $.
+    $d m y G $.
+    $d m y O $.
+    $d m y X $.
+    $d m y $.
+    gexlcmfdvds.b $e |- X = ( Base ` G ) $.
+    gexlcmfdvds.e $e |- E = ( gEx ` G ) $.
+    gexlcmfdvds.o $e |- O = ( od ` G ) $.
+    $( In a finite group, the least common multiple of the orders of the
+       elements divides the exponent.  See ~ gexlcmf for equality.  Ported from
+       theorem "Monoid.lcm__orderOf__dvd__exponent" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexlcmfdvds $p |- ( ( G e. Grp /\ X e. Fin ) -> ( _lcm ` ran O ) || E )
+        $=
+      ( vm vy wcel cfn cv cdvds wbr wral cfv wb cn0 ax-mp cz wa crn clcmf simpl
+      gexod sylan ralrimiva wfn wf odf ffn a1i breq1 ralrn syl mpbird wss simpr
+      cgrp cn gexcl2 syl2anc nnzd frn nn0ssz sstri fnfi lcmfdvdsb syl3anc mpbid
+      rnfi ) BUSJZDKJZUAZHLZAMNZHCUBZOZVQUCPAMNZVNVRILZCPZAMNZIDOZVNWBIDVNVLVTD
+      JWBVLVMUDZVTABCDEFGUEUFUGVNCDUHZVRWCQWEVNDRCUIZWEBCDEGUJZDRCUKSULZVPWBHID
+      CVOWAAMUMUNUOUPVNATJVQTUQZVQKJZVRVSQVNAVNVLVMAUTJWDVLVMURZABDEFVAVBVCWIVN
+      VQRTWFVQRUQWGDRCVDSVEVFULVNCKJZWJVNWEVMWLWHWKDCVGVBCVKUOHAVQVHVIVJ $.
+  $}
+
+  ${
+    $d x z E $.
+    $d x z G $.
+    $d x z O $.
+    $d x z X $.
+    $d x z $.
+    gexlcmf.b $e |- X = ( Base ` G ) $.
+    gexlcmf.e $e |- E = ( gEx ` G ) $.
+    gexlcmf.o $e |- O = ( od ` G ) $.
+    $( The exponent of a finite group is the least common multiple of the
+       orders of its elements.  Ported from theorem
+       "Monoid.lcm__orderOf__eq__exponent" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexlcmf $p |- ( ( G e. Grp /\ X e. Fin ) -> ( _lcm ` ran O ) = E ) $=
+      ( vx vz wcel cfn wa cfv cn0 cdvds wbr cz wss ax-mp syl2anc cgrp crn clcmf
+      wceq wf odf frn nn0ssz sstri a1i wfn ffn simpr fnfi rnfi syl lcmfcl simpl
+      cn gexcl2 nnnn0d gexlcmfdvds wral breq1 dvdslcmf adantr rspcdva ralrimiva
+      cv fnfvelrn wb nn0zd gexdvds2 mpbird dvdseq syl22anc ) BUAJZDKJZLZCUBZUCM
+      ZNJZANJWAAOPAWAOPZWAAUDVSVTQRZVTKJZWBWDVSVTNQDNCUEZVTNRBCDEGUFZDNCUGSUHUI
+      UJZVSCKJZWEVSCDUKZVRWIWJVSWFWJWGDNCULSUJZVQVRUMZDCUNTCUOUPZVTUQTZVSAVSVQV
+      RAUSJVQVRURZWLABDEFUTTVAABCDEFGVBVSWCHVIZCMZWAOPZHDVCZVSWRHDVSWPDJZLZIVIZ
+      WAOPZWRIVTWQXBWQWAOVDVSXCIVTVCZWTVSWDWEXDWHWMIVTVETVFXAWJWTWQVTJVSWJWTWKV
+      FVSWTUMDWPCVJTVGVHVSVQWAQJWCWSVKWOVSWAWNVLHABWACDEFGVMTVNWAAVOVP $.
+  $}
+
+  ${
+    $d w x y E $.
+    $d w x y G $.
+    $d w x y O $.
+    $d w x y X $.
+    $d w x y $.
+    gexsup.b $e |- X = ( Base ` G ) $.
+    gexsup.e $e |- E = ( gEx ` G ) $.
+    gexsup.o $e |- O = ( od ` G ) $.
+    $( The exponent of a finite abelian group is the largest order of an
+       element.  Compare ~ gexex .  Ported from theorem
+       "Monoid.exponent__eq__max'__orderOf" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexsup $p |- ( ( G e. Abel /\ X e. Fin ) -> E = sup ( ran O , RR , < )
+        ) $=
+      ( vw vx vy wcel wa cr clt a1i syl simpr syl2anc cv cn0 cabl cfn csup ltso
+      crn wor cgrp cn simpl ablgrp gexcl2 nnred cfv wceq wrex gexex wfn odf ffn
+      wb wf ax-mp fvelrnb mpbird cle wbr wn wral adantr gexodle ralrimiva breq1
+      syl3anc ralrn r19.21bi wss nn0ssre sstri sseldd lenlt mpbid supmax eqcomd
+      frn ) BUAKZDUBKZLZCUEZMNUCAWGHMWHANMNUFWGUDOWGAWGBUGKZWFAUHKZWGWEWIWEWFUI
+      ZBUJPZWEWFQABDEFUKRZULZWGAWHKZISCUMAUNIDUOZWGWEWJWPWKWMIABCDEFGUPRWGCDUQZ
+      WOWPUTWQWGDTCVAZWQBCDEGURZDTCUSVBOZIDACVCPVDWGHSZWHKZLZXAAVEVFZAXANVFVGZW
+      GXDHWHWGXDHWHVHZJSZCUMZAVEVFZJDVHZWGXIJDWGXGDKZLWIWJXKXIWGWIXKWLVIWGWJXKW
+      MVIWGXKQXGABCDEFGVJVMVKWGWQXFXJUTWTXDXIHJDCXAXHAVEVLVNPVDVOXCXAMKAMKZXDXE
+      UTXCWHMXAWHMVPXCWHTMWRWHTVPWSDTCWDVBVQVROWGXBQVSWGXLXBWNVIXAAVTRWAWBWC $.
+  $}
+
+  ${
+    mulgmodhash.b $e |- X = ( Base ` G ) $.
+    mulgmodhash.t $e |- .x. = ( .g ` G ) $.
+    $( In a finite group, a multiple of an element depends only on the
+       multiplier modulo the order of the group.  Compare ~ odmod .  Ported
+       from theorem "zpow__mod__card" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mulgmodhash $p |- ( ( ( G e. Grp /\ X e. Fin /\ A e. X ) /\ N e. ZZ )
+        -> ( ( N mod ( # ` X ) ) .x. A ) = ( N .x. A ) ) $=
+      ( cgrp wcel cfn w3a cz wa chash cfv cn co wceq jca syl3anc c0g cmo simpl1
+      simpr c0 wne simpl3 ne0d simpl2 hashnncl syl mpbird eqid odfiid mulgmodid
+      wb ) CHIZEJIZAEIZKZDLIZMZUQVAENOZPIZMUSVCABQCUAOZRZMDVCUBQABQDABQRUQURUSV
+      AUCZVBVAVDUTVAUDVBVDEUEUFZVBEAUQURUSVAUGZUHVBURVDVHUPUQURUSVAUIZEUJUKULSV
+      BUSVFVIVBUQURUSVFVGVJVIABCEVEFGVEUMZUNTSEBCVCDAVEFVKGUOT $.
+  $}
+
+  ${
+    $d i x A $.
+    $d i x B $.
+    $d i x C $.
+    $d i x F $.
+    $d i x G $.
+    $d i x K $.
+    $d i x O $.
+    $d i x .x. $.
+    $d i x $.
+    odcycsubm.b $e |- B = ( Base ` G ) $.
+    odcycsubm.t $e |- .x. = ( .g ` G ) $.
+    odcycsubm.f $e |- F = ( x e. NN0 |-> ( x .x. A ) ) $.
+    odcycsubm.c $e |- C = ran F $.
+    odcycsubm.o $e |- O = ( od ` G ) $.
+    odcycsubm.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( For an element of finite order, the submonoid of its nonnegative
+       multiples is the subgroup it generates.  Compare ~ cycsubmel and ~
+       cycsubg2 .  Ported from theorem "IsOfFinOrder.powers__eq__zpowers" in
+       Lean's Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    odcycsubm $p |- ( ( G e. Grp /\ A e. B /\ ( O ` A ) e. NN ) -> C = ( K
+        ` { A } ) ) $=
+      ( wcel cz wss cn0 wceq vi cgrp cfv cn w3a csn cv co cmpt crn nn0ssz mptss
+      ax-mp eqsstri rnss a1i simp1 simp2 eqid cycsubg2 syl2anc sseqtrrd wral wa
+      wrex cmo simpr simp3 adantr zmodcl 3jca c0g odmod eqcomd eqeq2d cycsubmel
+      oveq1 rspcev sylibr ralrimiva rnmptss syl eqsstrd eqssd ) GUBPZBCPZBIUCZU
+      DPZUEZDBUFHUCZWIDAQAUGZBEUHZUIZUJZWJDWNRWIDFUJZWNMFWMRWOWNRFASWLUIZWMLSQR
+      WPWMRUKASQWLULUMUNFWMUOUMUNUPWIWEWFWJWNTWEWFWHUQZWEWFWHURZABEWMGHCJKWMUSZ
+      OUTVAZVBWIWJWNDWTWIWLDPZAQVCWNDRWIXAAQWIWKQPZVDZWLUAUGZBEUHZTZUASVEZXAXCW
+      KWGVFUHZSPZWLXHBEUHZTZXGXCXBWHXIWIXBVGZWIWHXBWEWFWHVHVIZWKWGVJVAXCXJWLXCW
+      EWFXBUEWHXJWLTXCWEWFXBWIWEXBWQVIWIWFXBWRVIXLVKXMBEGWKICGVLUCZJNKXNUSVMVAV
+      NXFXKUAXHSXDXHTXEXJWLXDXHBEVQVOVRVAABCDEUAFGWLJKLMVPVSVTAQWLDWMWSWAWBWCWD
+      $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x F $.
+    $d x G $.
+    $d x K $.
+    $d x .x. $.
+    ficycsubm.b $e |- B = ( Base ` G ) $.
+    ficycsubm.t $e |- .x. = ( .g ` G ) $.
+    ficycsubm.f $e |- F = ( x e. NN0 |-> ( x .x. A ) ) $.
+    ficycsubm.c $e |- C = ran F $.
+    ficycsubm.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( In a finite group, the submonoid of nonnegative multiples of an
+       element is the subgroup it generates.  Compare ~ odcycsubm .  Ported
+       from theorem "powers__eq__zpowers" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ficycsubm $p |- ( ( G e. Grp /\ B e. Fin /\ A e. B ) -> C = ( K ` { A }
+        ) ) $=
+      ( cgrp wcel cfn w3a cod cfv cn csn wceq simp1 simp3 eqid odcl2 odcycsubm
+      syl3anc ) GNOZCPOZBCOZQUIUKBGRSZSTODBUAHSUBUIUJUKUCUIUJUKUDBGULCIULUEZUFA
+      BCDEFGHULIJKLUMMUGUH $.
+  $}
+
+  ${
+    $d i n x y B $.
+    $d i n x y G $.
+    $d i n x y .x. $.
+    $d i n x y $.
+    cygmndgen.b $e |- B = ( Base ` G ) $.
+    cygmndgen.t $e |- .x. = ( .g ` G ) $.
+    $( A finite cyclic group has an element of which every element is a
+       nonnegative multiple.  Compare ~ iscyg3 .  Ported from theorem
+       "IsCyclic.exists__monoid__generator" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cygmndgen $p |- ( ( G e. CycGrp /\ B e. Fin ) -> E. x e. B A. y e. B E.
+        i e. NN0 y = ( i .x. x ) ) $=
+      ( vn wcel wa cv co wceq cz wrex cn0 syl cfv adantr ccyg wral simpl iscyg3
+      cfn cgrp biimpi simprd cod cmo w3a cn cyggrp simpr 3jca odcl2 syl3anc c0g
+      eqid odmod syl2anc eqeq2d biimprd wi zmodcl oveq1 rspcev ex syld ralimdva
+      rexlimdva reximdva mpd ) FUAJZCUEJZKZBLZILZALZDMZNZIOPZBCUBZACPZVQELZVSDM
+      ZNZEQPZBCUBZACPVPFUFJZWDVPVNWJWDKZVNVOUCZVNWKABCDIFGHUDUGRUHVPWCWIACVPVSC
+      JZKZWBWHBCWNVQCJZKZWAWHIOWPVROJZKZWAVQVRVSFUISZSZUJMZVSDMZNZWHWRXCWAWRXBV
+      TVQWRWJWMWQUKWTULJZXBVTNWRWJWMWQWPWJWQWNWJWOVPWJWMVPVNWJWLFUMRTZTTWPWMWQW
+      NWMWOVPWMUNZTTWPWQUNZUOWPXDWQWNXDWOWNWJVOWMXDXEVPVOWMVNVOUNTXFVSFWSCGWSUS
+      ZUPUQTTZVSDFVRWSCFURSZGXHHXJUSUTVAVBVCWRXAQJZXCWHVDWRWQXDXKXGXIVRWTVEVAXK
+      XCWHWGXCEXAQWEXANWFXBVQWEXAVSDVFVBVGVHRVIVKVJVLVM $.
+  $}
+
+  ${
+    $d n x y B $.
+    $d n x y G $.
+    $d n x y O $.
+    $d n x y X $.
+    $d n x y .x. $.
+    $d n x y $.
+    cygnn0genod.b $e |- B = ( Base ` G ) $.
+    cygnn0genod.t $e |- .x. = ( .g ` G ) $.
+    cygnn0genod.o $e |- O = ( od ` G ) $.
+    $( In a finite group, an element of which every element is a nonnegative
+       multiple has the order of the group.  Compare ~ cyggenod .  Ported from
+       theorem "orderOf__eq__card__of__forall__mem__powers" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cygnn0genod $p |- ( ( ( G e. Grp /\ B e. Fin /\ X e. B ) /\ A. y e. B
+        E. n e. NN0 y = ( n .x. X ) ) -> ( O ` X ) = ( # ` B ) ) $=
+      ( vx wcel cv co wceq cn0 wrex wral wa cz cgrp cfn w3a cfv chash cmpt crab
+      crn simpl3 simpr wss nn0ssz ssrexv ax-mp ralimi syl simpl1 eqid iscyggen2
+      wi wb mpbir2and simpl2 cyggenod syl2anc mpbid simprd ) EUALZBUBLZGBLZUCZA
+      MDMZGCNOZDPQZABRZSZVJGFUDBUEUDOZVPGDTVLKMCNUFUHBOKBUGZLZVJVQSZVPVSVJVMDTQ
+      ZABRZVHVIVJVOUIVPVOWBVKVOUJVNWAABPTUKVNWAUTULVMDPTUMUNUOUPVPVHVSVJWBSVAVH
+      VIVJVOUQZKABCDVREGHIVRURZUSUPVBVPVHVIVSVTVAWCVHVIVJVOVCKBCDVREFGHIWDJVDVE
+      VFVG $.
+  $}
+
+  ${
+    $d n x y B $.
+    $d n x y G $.
+    $d n x y O $.
+    $d n x y $.
+    cygodex.b $e |- B = ( Base ` G ) $.
+    cygodex.o $e |- O = ( od ` G ) $.
+    $( A cyclic group has an element whose order is the order of the group,
+       or zero if the group is infinite.  Compare ~ cyggenod2 .  Ported from
+       theorem "IsCyclic.exists__ofOrder__eq__natCard" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cygodex $p |- ( G e. CycGrp -> E. x e. B ( O ` x ) = if ( B e. Fin , (
+        # ` B ) , 0 ) ) $=
+      ( vn vy ccyg wcel cv cfv cfn chash cc0 cif wceq wrex eqid syl cz cmg cmpt
+      co crn crab wne wral cgrp iscyg2 biimpi simprd simpld cyggenod2 ralrimiva
+      c0 wa r19.2z syl2anc wss wi ssrab2 ssrexv ax-mp ) CIJZAKZDLBMJBNLOPQZAGUA
+      GKHKCUBLZUDUCUEBQZHBUFZRZVGABRZVEVJUPUGZVGAVJUHZVKVECUIJZVMVEVOVMUQHBVHGV
+      JCEVHSZVJSZUJUKZULVEVOVNVEVOVMVRUMVOVGAVJHBVHGVJCDVFEVPVQFUNUOTVGAVJURUSV
+      JBUTVKVLVAVIHBVBVGAVJBVCVDT $.
+  $}
+
+  ${
+    $d x B $.
+    $d x G $.
+    $d x N $.
+    $d x .0. $.
+    $d x .x. $.
+    cygmulgne0.b $e |- B = ( Base ` G ) $.
+    cygmulgne0.t $e |- .x. = ( .g ` G ) $.
+    cygmulgne0.z $e |- .0. = ( 0g ` G ) $.
+    $( In a finite cyclic group, for every positive integer less than the
+       order of the group some multiple is not the identity.  Compare ~ gexmin
+       .  Ported from theorem "exists__pow__ne__one__of__isCyclic" in Lean's
+       Mathlib (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cygmulgne0 $p |- ( ( ( G e. CycGrp /\ B e. Fin ) /\ ( N e. NN /\ N < (
+        # ` B ) ) ) -> E. x e. B ( N .x. x ) =/= .0. ) $=
+      ( ccyg wcel cfn wa cn chash cfv clt wbr cgex cv co wne wrex simpll simprl
+      simprr wceq simplr eqid cyggex syl2anc breqtrrd gexmin syl3anc ) DJKZBLKZ
+      MZENKZEBOPZQRZMZMZUOUREDSPZQREATCUAFUBABUCUOUPVAUDZUQURUTUEVBEUSVCQUQURUT
+      UFVBUOUPVCUSUGVDUOUPVAUHBVCDGVCUIZUJUKULACVCDEJBFGVEHIUMUN $.
+  $}
+
+  ${
+    $d x B $.
+    $d x G $.
+    $d x O $.
+    iscygodleb.b $e |- B = ( Base ` G ) $.
+    iscygodleb.o $e |- O = ( od ` G ) $.
+    $( A finite group is cyclic iff some element has order at least the
+       order of the group.  Compare ~ iscygod and ~ iscygodle .  Ported from
+       theorem "isCyclic__iff__exists__natCard__le__orderOf" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iscygodleb $p |- ( ( G e. Grp /\ B e. Fin ) -> ( G e. CycGrp <-> E. x
+        e. B ( # ` B ) <_ ( O ` x ) ) ) $=
+      ( cgrp wcel cfn wa ccyg cv cfv chash wceq wrex cle wbr cr syl3anc iscygod
+      wb simpll simplr simpr odcl2 nnred cn0 hashcl syl nn0red syl2anc odlehash
+      cn letri3 biantrurd bitr4d rexbidva bitrd ) CGHZBIHZJZCKHALZDMZBNMZOZABPV
+      EVDQRZABPABCDEFUAVBVFVGABVBVCBHZJZVFVDVEQRZVGJZVGVIVDSHVESHVFVKUBVIVDVIUT
+      VAVHVDUNHUTVAVHUCZUTVAVHUDZVBVHUEZVCCDBEFUFTUGVIVEVIVAVEUHHVMBUIUJUKVDVEU
+      OULVIVJVGVIUTVAVHVJVLVMVNVCCDBEFUMTUPUQURUS $.
+  $}
+
+  ${
+    0subgcyg.z $e |- .0. = ( 0g ` G ) $.
+    0subgcyg.h $e |- H = ( G |`s { .0. } ) $.
+    $( The trivial subgroup is cyclic.  Compare ~ 0cyg .  Ported from
+       theorem "Bot.isCyclic" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    0subgcyg $p |- ( G e. Grp -> H e. CycGrp ) $=
+      ( cgrp wcel cbs cfv c1o cen wbr ccyg csn csubg 0subg subggrp syl wceq cvv
+      subgbas c0g fvexi ensn1g ax-mp a1i eqbrtrrd eqid 0cyg syl2anc ) AFGZBFGZB
+      HIZJKLBMGUKCNZAOIGZULACDPZUNABEQRUKUNUMJKUKUOUNUMSUPUNABEUARUNJKLZUKCTGUQ
+      CAUBDUCCTUDUEUFUGUMBUMUHUIUJ $.
+  $}
+
+  ${
+    odhashle.b $e |- X = ( Base ` G ) $.
+    odhashle.o $e |- O = ( od ` G ) $.
+    odhashle.t $e |- .x. = ( .g ` G ) $.
+    odhashle.z $e |- .0. = ( 0g ` G ) $.
+    odhashle.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The subgroup generated by an element has at most as many elements as
+       any positive integer whose multiple of the element is the identity.
+       Compare ~ odhash2 .  Ported from theorem "card__zpowers__le" in Lean's
+       Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    odhashle $p |- ( ( ( G e. Grp /\ A e. X ) /\ ( N e. NN /\ ( N .x. A ) =
+        .0. ) ) -> ( # ` ( K ` { A } ) ) <_ N ) $=
+      ( wcel wa cn wceq cfv cle syl3anc cgrp co csn chash simpll simplr w3a cc0
+      cz wne simprl nnzd 3jca nnne0d simprr jca odnncl syl2anc odhash2 wbr odle
+      eqbrtrd ) CUANZAGNZOZEPNZEABUBHQZOZOZAUCDRUDRZAFRZESVIVCVDVKPNZVJVKQVCVDV
+      HUEZVCVDVHUFZVIVCVDEUINZUGEUHUJZVGOVLVIVCVDVOVMVNVIEVEVFVGUKZULUMVIVPVGVI
+      EVQUNVEVFVGUOZUPABCEFGHIJKLUQURACDFGIJMUSTVIVDVFVGVKESUTVNVQVRABCEFGHIJKL
+      VATVB $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-

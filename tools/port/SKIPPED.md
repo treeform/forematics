@@ -1743,6 +1743,20 @@ separate.
 | `antilipschitz` forms | blocked | Need completeness. |
 | `norm_smul`, `dist_smul₀` | exists | `nmvs`, `nlmdsdi` |
 
+## Limits of functions at a point and at infinity (`Mathlib.Topology.Algebra.Monoid`, `Topology.Order.OrderClosed`, `Analysis.Normed.Group.Continuity`, `Topology.NhdsWithin`)
+
+Ported in `agent_rlimfn.py` (anchor `rlimno1`, for `~~>r`) and
+`agent_limcfn.py` (anchor `limcco`, for `limCC`). Glauco Siliprandi's mathbox
+has many `limCC` lemmas, which count as existing.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Filter.Tendsto.add`, `sub`, `mul`, `div`, `neg`, `norm`, `re`, `im`, composition, uniqueness, order of limits (for `~~>r`) | exists | `rlimadd`, `rlimsub`, `rlimmul`, `rlimdiv`, `rlimneg`, `rlimabs`, `rlimre`, `rlimim`, `rlimcn1`, `rlimuni`, `rlimle` |
+| `Filter.Tendsto.add`, `sub`, `mul`, `div`, `neg`, constants, identity (for `limCC`) | exists in a mathbox | `addlimc`, `sublimc`, `mullimc`, `divlimc`, `neglimc`, `constlimc`, `idlimc` |
+| `tendsto_nhds_unique`, composition, `ContinuousAt.tendsto`, restriction, epsilon-delta form (for `limCC`) | exists | `limcmo`, `limcco`, `cnplimc`, `limcres`, `ellimc3` |
+| `Filter.Tendsto.sub_const`, `mul_const`, `const_add`, `eventually_ne`, `eventually_lt` (for `~~>r`), conjugate (for `limCC`) | open | Easy corollaries. |
+| squeeze and order of limits for `limCC` | hard | Need a limit-point hypothesis and an epsilon-delta proof. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

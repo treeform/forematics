@@ -306096,6 +306096,511 @@ $)
       KUMABUJULHBDUIEFUHGIJKUNUCUDUEUG $.
   $}
 
+  ${
+    rrglcan.e $e |- E = ( RLReg ` R ) $.
+    rrglcan.b $e |- B = ( Base ` R ) $.
+    rrglcan.t $e |- .x. = ( .r ` R ) $.
+    rrglcan.0 $e |- .0. = ( 0g ` R ) $.
+    rrglcan.r $e |- ( ph -> R e. Ring ) $.
+    rrglcan.xe $e |- ( ph -> X e. E ) $.
+    rrglcan.y $e |- ( ph -> Y e. B ) $.
+    rrglcan.z $e |- ( ph -> Z e. B ) $.
+    $( A left-regular element can be cancelled on the left.  Compare ~
+       unitlcan and ~ domnlcanb .  Ported from theorem
+       "mul__cancel__left__mem__nonZeroDivisorsLeft" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.NonZeroDivisors).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrglcan $p |- ( ph -> ( ( X .x. Y ) = ( X .x. Z ) <-> Y = Z ) ) $=
+      ( co wceq wcel csg cfv eqid rrgss sselid ringsubdi eqeq1d crg wb ringgrpd
+      grpsubcld rrgeq0 syl3anc bitr3d cgrp ringcld grpsubeq0 3bitr3d ) AFGDRZFI
+      DRZCUAUBZRZHSZGIVARZHSZUSUTSZGISZAFVDDRZHSZVCVEAVHVBHABCDVAFGIKLVAUCZNAEB
+      FBCEJKUDOUEZPQUFUGACUHTFETVDBTVIVEUINOABCVAGIKVJACNUJZPQUKBCDEFVDHJKLMULU
+      MUNACUOTZUSBTUTBTVCVFUIVLABCDFGKLNVKPUPABCDFIKLNVKQUPBCVAUSUTHKMVJUQUMAVM
+      GBTIBTVEVGUIVLPQBCVAGIHKMVJUQUMUR $.
+  $}
+
+  ${
+    rrgmuleql.e $e |- E = ( RLReg ` R ) $.
+    rrgmuleql.b $e |- B = ( Base ` R ) $.
+    rrgmuleql.t $e |- .x. = ( .r ` R ) $.
+    rrgmuleql.u $e |- .1. = ( 1r ` R ) $.
+    rrgmuleql.r $e |- ( ph -> R e. Ring ) $.
+    rrgmuleql.xe $e |- ( ph -> X e. E ) $.
+    rrgmuleql.y $e |- ( ph -> Y e. B ) $.
+    $( A left-regular element is fixed by right multiplication only by the
+       unity.  Compare ~ unitmuleql .  Ported from theorem
+       "IsLeftRegular.mul__left__eq__self__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Regular.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrgmuleql $p |- ( ph -> ( ( X .x. Y ) = X <-> Y = .1. ) ) $=
+      ( co wceq rrgss sselid wcel ringridmd eqeq2d c0g cfv crg ringidcl rrglcan
+      eqid syl bitr3d ) AGHDPZGEDPZQUKGQHEQAULGUKABCDEGJKLMAFBGBCFIJRNSUAUBABCD
+      FGHCUCUDZEIJKUMUHMNOACUETEBTMBCEJLUFUIUGUJ $.
+  $}
+
+  ${
+    $d y B $.
+    $d y E $.
+    $d y R $.
+    $d y X $.
+    $d y Y $.
+    $d y ph $.
+    $d y .x. $.
+    $d y .0. $.
+    rrgfacr.e $e |- E = ( RLReg ` R ) $.
+    rrgfacr.b $e |- B = ( Base ` R ) $.
+    rrgfacr.t $e |- .x. = ( .r ` R ) $.
+    rrgfacr.0 $e |- .0. = ( 0g ` R ) $.
+    rrgfacr.r $e |- ( ph -> R e. Ring ) $.
+    rrgfacr.x $e |- ( ph -> X e. B ) $.
+    rrgfacr.y $e |- ( ph -> Y e. B ) $.
+    rrgfacr.xye $e |- ( ph -> ( X .x. Y ) e. E ) $.
+    $( If a product is left-regular, so is its right factor.  Ported from
+       theorem "IsLeftRegular.of__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Regular.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrgfacr $p |- ( ph -> Y e. E ) $=
+      ( vy wcel co ad2antrr cv wceq wi wral wa crg simplr ringassd simpr oveq2d
+      ringrzd 3eqtrd wb rrgeq0 syl3anc mpbid ex ralrimiva isrrg sylanbrc ) AGBR
+      ZGQUAZDSZHUBZVBHUBZUCZQBUDGEROAVFQBAVBBRZUEZVDVEVHVDUEZFGDSZVBDSZHUBZVEVI
+      VKFVCDSFHDSHVIBCDFGVBJKACUFRZVGVDMTZAFBRVGVDNTZAVAVGVDOTAVGVDUGZUHVIVCHFD
+      VHVDUIUJVIBCDFHJKLVNVOUKULVIVMVJERZVGVLVEUMVNAVQVGVDPTVPBCDEVJVBHIJKLUNUO
+      UPUQURQBCDEGHIJKLUSUT $.
+  $}
+
+  ${
+    $d y B $.
+    $d y E $.
+    $d y R $.
+    $d y X $.
+    $d y Y $.
+    $d y ph $.
+    $d y .x. $.
+    $d y .0. $.
+    rrgmulb.e $e |- E = ( RLReg ` R ) $.
+    rrgmulb.b $e |- B = ( Base ` R ) $.
+    rrgmulb.t $e |- .x. = ( .r ` R ) $.
+    rrgmulb.0 $e |- .0. = ( 0g ` R ) $.
+    rrgmulb.r $e |- ( ph -> R e. Ring ) $.
+    rrgmulb.xe $e |- ( ph -> X e. E ) $.
+    rrgmulb.y $e |- ( ph -> Y e. B ) $.
+    $( Multiplying on the left by a left-regular element does not change
+       left regularity.  This includes Mathlib's IsLeftRegular.mul .  Ported
+       from theorem "mul__isLeftRegular__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Regular.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrgmulb $p |- ( ph -> ( ( X .x. Y ) e. E <-> Y e. E ) ) $=
+      ( vy co wcel wa adantr rrgss sselid simpr rrgfacr cv wceq wi wral ringcld
+      crg ad3antrrr simplr ringassd eqtr3d wb rrgeq0 syl3anc mpbid ex ralrimiva
+      simpllr isrrg sylanbrc impbida ) AFGDQZERZGERZAVFSBCDEFGHIJKLACUJRZVFMTAF
+      BRZVFAEBFBCEIJUANUBZTAGBRZVFOTAVFUCUDAVGSZVEBRVEPUEZDQZHUFZVMHUFZUGZPBUHV
+      FVLBCDFGJKAVHVGMTAVIVGVJTAVKVGOTUIVLVQPBVLVMBRZSZVOVPVSVOSZGVMDQZHUFZVPVT
+      FWADQZHUFZWBVTVNWCHVTBCDFGVMJKAVHVGVRVOMUKZAVIVGVRVOVJUKAVKVGVRVOOUKZVLVR
+      VOULZUMVSVOUCUNVTVHFERZWABRWDWBUOWEAWHVGVRVONUKVTBCDGVMJKWEWFWGUIBCDEFWAH
+      IJKLUPUQURVTVHVGVRWBVPUOWEAVGVRVOVAWGBCDEGVMHIJKLUPUQURUSUTPBCDEVEHIJKLVB
+      VCVD $.
+  $}
+
+  ${
+    rrglinv.e $e |- E = ( RLReg ` R ) $.
+    rrglinv.b $e |- B = ( Base ` R ) $.
+    rrglinv.t $e |- .x. = ( .r ` R ) $.
+    rrglinv.0 $e |- .0. = ( 0g ` R ) $.
+    rrglinv.u $e |- .1. = ( 1r ` R ) $.
+    rrglinv.r $e |- ( ph -> R e. Ring ) $.
+    rrglinv.x $e |- ( ph -> X e. B ) $.
+    rrglinv.y $e |- ( ph -> Y e. B ) $.
+    rrglinv.yx1 $e |- ( ph -> ( Y .x. X ) = .1. ) $.
+    $( An element with a left inverse is left-regular.  Compare ~ unitrrg .
+       Ported from theorem "isLeftRegular__of__mul__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.Regular.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrglinv $p |- ( ph -> X e. E ) $=
+      ( wcel syl co cui cfv crg wss eqid unitrrg 1unit sseldd eqeltrd rrgfacr )
+      ABCDFHGIJKLMOQPAHGDUAEFRACUBUCZFEACUDSZULFUEOCULFJULUFZUGTAUMEULSOCULEUNN
+      UHTUIUJUK $.
+  $}
+
+  ${
+    rrgn0.e $e |- E = ( RLReg ` R ) $.
+    rrgn0.0 $e |- .0. = ( 0g ` R ) $.
+    $( In a nonzero ring, a left-regular element is nonzero.  Compare ~
+       rrgnz .  Ported from theorem "IsLeftRegular.ne__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Regular).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrgn0 $p |- ( ( R e. NzRing /\ X e. E ) -> X =/= .0. ) $=
+      ( cnzr wcel wa wn wne simpr rrgnz adantr nelne2 syl2anc ) AGHZCBHZIRDBHJZ
+      CDKQRLQSRABDEFMNCDBOP $.
+  $}
+
+  ${
+    rrg0.e $e |- E = ( RLReg ` R ) $.
+    rrg0.b $e |- B = ( Base ` R ) $.
+    rrg0.0 $e |- .0. = ( 0g ` R ) $.
+    $( The zero of a ring is left-regular iff the ring has only one element.
+       Compare ~ 0unit and ~ rrgnz .  Ported from theorem
+       "isLeftRegular__zero__iff__subsingleton" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Regular).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrg0 $p |- ( R e. Ring -> ( .0. e. E <-> B ~~ 1o ) ) $=
+      ( crg wcel cur cfv wceq c1o cen wbr wa cmulr eqid adantr syl2anc co simpl
+      ringidcl ringlz wi simpr rrgeq0i mpd cui wss unitrrg 0unit biimpar sseldd
+      impbida 0ring01eqbi bitr4d ) BHIZDCIZBJKZDLZAMNOURUSVAURUSPZDUTBQKZUADLZV
+      AVBURUTAIZVDURUSUBURVEUSABUTFUTRZUCSZABVCUTDFVCRZGUDTVBUSVEVDVAUEURUSUFVG
+      ABVCCDUTDEFVHGUGTUHURVAPBUIKZCDURVICUJVABVICEVIRZUKSURDVIIVABVIUTDVJGVFUL
+      UMUNUOABUTDFGVFUPUQ $.
+  $}
+
+  ${
+    $d x y E $.
+    $d x y N $.
+    $d x y R $.
+    $d x y X $.
+    $d x y ph $.
+    $d x y .^ $.
+    rrgexpcl.e $e |- E = ( RLReg ` R ) $.
+    rrgexpcl.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    rrgexpcl.r $e |- ( ph -> R e. Ring ) $.
+    rrgexpcl.xe $e |- ( ph -> X e. E ) $.
+    rrgexpcl.n0 $e |- ( ph -> N e. NN0 ) $.
+    $( Any power of a left-regular element is left-regular.  Ported from
+       theorem "IsLeftRegular.pow" in Lean's Mathlib
+       (Mathlib.Algebra.Regular.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrgexpcl $p |- ( ph -> ( N .^ X ) e. E ) $=
+      ( vx vy wcel co cfv cmnd eqid syl wss cn0 id cbs cmgp cur mgpbas mgpplusg
+      cmulr crg ringmgp rrgss a1i cv w3a simp3 c0g 3ad2ant1 simp2 sselid mpbird
+      rrgmulb ringidval cui unitrrg 1unit sseldd mulgnn0subcl syl3anc ) AAEUANF
+      CNEFDOCNAUBKJALMBUCPZBUHPZCDBUDPZEQFBUEPZVIBVKVKRZVIRZUFHBVJVKVMVJRZUGABU
+      INZVKQNIBVKVMUJSCVITAVIBCGVNUKZULALUMZCNZMUMZCNZUNZVRVTVJOCNWAAVSWAUOZWBV
+      IBVJCVRVTBUPPZGVNVOWDRAVSVPWAIUQAVSWAURWBCVIVTVQWCUSVAUTBVLVKVMVLRZVBABVC
+      PZCVLAVPWFCTIBWFCGWFRZVDSAVPVLWFNIBWFVLWGWEVESVFVGVH $.
+  $}
+
+  ${
+    rrgexpb.e $e |- E = ( RLReg ` R ) $.
+    rrgexpb.b $e |- B = ( Base ` R ) $.
+    rrgexpb.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    rrgexpb.r $e |- ( ph -> R e. Ring ) $.
+    rrgexpb.x $e |- ( ph -> X e. B ) $.
+    rrgexpb.nn $e |- ( ph -> N e. NN ) $.
+    $( A positive power of an element is left-regular iff the element is.
+       Ported from theorem "IsLeftRegular.pow__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Regular.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rrgexpb $p |- ( ph -> ( ( N .^ X ) e. E <-> X e. E ) ) $=
+      ( co wcel cfv eqid adantr syl wceq wa cmulr cmin c0g crg cmgp mgpbas cmnd
+      c1 ringmgp cn nnm1nn0 mulgnn0cld caddc cc nncnd npcan1 mgpplusg mulgnn0p1
+      cn0 oveq1d syl3anc eqtr3d simpr eqeltrrd rrgfacr nnnn0d rrgexpcl impbida
+      ) AFGENZDOZGDOZAVKUAZBCCUBPZDFUIUCNZGENZGCUDPZHIVNQZVQQACUEOZVKKRAVPBOVKA
+      BECUFPZVOGBCVTVTQZIUGZJAVSVTUHOZKCVTWAUJSZAFUKOVOUTOZMFULSZLUMRAGBOZVKLRV
+      MVJVPGVNNZDAVJWHTVKAVOUIUNNZGENZVJWHAWIFGEAFUOOWIFTAFMUPFUQSVAAWCWEWGWJWH
+      TWDWFLBVNEVTVOGWBJCVNVTWAVRURUSVBVCRAVKVDVEVFAVLUACDEFGHJAVSVLKRAVLVDAFUT
+      OVLAFMVGRVHVI $.
+  $}
+
+  ${
+    $d y B $.
+    $d y C $.
+    $d y E $.
+    $d y F $.
+    $d y K $.
+    $d y R $.
+    $d y S $.
+    $d y X $.
+    $d y ph $.
+    $d y .x. $.
+    $d y .0. $.
+    rhmf1rrg.e $e |- E = ( RLReg ` R ) $.
+    rhmf1rrg.k $e |- K = ( RLReg ` S ) $.
+    rhmf1rrg.b $e |- B = ( Base ` R ) $.
+    rhmf1rrg.c $e |- C = ( Base ` S ) $.
+    rhmf1rrg.t $e |- .x. = ( .r ` R ) $.
+    rhmf1rrg.0 $e |- .0. = ( 0g ` R ) $.
+    rhmf1rrg.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmf1rrg.f1 $e |- ( ph -> F : B -1-1-> C ) $.
+    rhmf1rrg.x $e |- ( ph -> X e. B ) $.
+    rhmf1rrg.fxk $e |- ( ph -> ( F ` X ) e. K ) $.
+    $( An element whose image under an injective ring homomorphism is
+       left-regular is itself left-regular.  Mathlib states it for two-sided
+       non-zero-divisors; the same proof gives the left-sided form.  Ported
+       from theorem "mem__nonZeroDivisors__of__injective" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.NonZeroDivisors).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rhmf1rrg $p |- ( ph -> X e. E ) $=
+      ( vy wcel cv co wceq wi wral wa cfv c0g cmulr ad2antrr simplr eqid rhmmul
+      crh syl3anc simpr fveq2d rhm0 syl eqtrd eqtr3d crg rhmrcl2 rhmf ffvelcdmd
+      wb wf rrgeq0 mpbid eqtr4d rhmrcl1 ring0cl f1fveq syl12anc ralrimiva isrrg
+      wf1 ex sylanbrc ) AJBUCZJUBUDZFUEZKUFZWDKUFZUGZUBBUHJGUCTAWHUBBAWDBUCZUIZ
+      WFWGWJWFUIZWDHUJZKHUJZUFZWGWKWLEUKUJZWMWKJHUJZWLEULUJZUEZWOUFZWLWOUFZWKWE
+      HUJZWRWOWKHDEUQUEUCZWCWIXAWRUFAXBWIWFRUMZAWCWIWFTUMAWIWFUNZJWDDEFWQHBNPWQ
+      UOZUPURWKXAWMWOWKWEKHWJWFUSUTWKXBWMWOUFXCDEHKWOQWOUOZVAVBZVCVDWKEVEUCZWPI
+      UCZWLCUCWSWTVIWKXBXHXCDEHVFVBAXIWIWFUAUMWKBCWDHWKXBBCHVJXCBCDEHNOVGVBXDVH
+      CEWQIWPWLWOMOXEXFVKURVLXGVMWKBCHVTZWIKBUCZWNWGVIAXJWIWFSUMXDWKDVEUCZXKWKX
+      BXLXCDEHVNVBBDKNQVOVBBCWDKHVPVQVLWAVRUBBDFGJKLNPQVSWB $.
+  $}
+
+  ${
+    ringexpeq0le.b $e |- B = ( Base ` R ) $.
+    ringexpeq0le.0 $e |- .0. = ( 0g ` R ) $.
+    ringexpeq0le.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringexpeq0le.r $e |- ( ph -> R e. Ring ) $.
+    ringexpeq0le.x $e |- ( ph -> X e. B ) $.
+    ringexpeq0le.m0 $e |- ( ph -> M e. NN0 ) $.
+    ringexpeq0le.n0 $e |- ( ph -> N e. NN0 ) $.
+    ringexpeq0le.le $e |- ( ph -> M <_ N ) $.
+    ringexpeq0le.mx0 $e |- ( ph -> ( M .^ X ) = .0. ) $.
+    $( If a power of an element is zero, so is every higher power.  Ported
+       from theorem "pow__eq__zero__of__le" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringexpeq0le $p |- ( ph -> ( N .^ X ) = .0. ) $=
+      ( co wcel cn0 cmin cmulr cfv nn0cnd npcand oveq1d cmgp cmnd wceq crg eqid
+      caddc ringmgp syl cle nn0sub2 syl3anc mgpbas mgpplusg mulgnn0dir syl13anc
+      wbr eqtr3d oveq2d mulgnn0cld ringrzd 3eqtrd ) AFGDRZFEUARZGDRZEGDRZCUBUCZ
+      RZVJHVLRHAVIEULRZGDRZVHVMAVNFGDAFEAFOUDAENUDUEUFACUGUCZUHSZVITSZETSZGBSVO
+      VMUIACUJSVQLCVPVPUKZUMUNZAVSFTSEFUOVBVRNOPEFUPUQZNMBVLDVPVIEGBCVPVTIURZKC
+      VLVPVTVLUKZUSUTVAVCAVKHVJVLQVDABCVLVJHIWDJLABDVPVIGWCKWAWBMVEVFVG $.
+  $}
+
+  ${
+    domnexpeq0.b $e |- B = ( Base ` R ) $.
+    domnexpeq0.0 $e |- .0. = ( 0g ` R ) $.
+    domnexpeq0.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    domnexpeq0.rd $e |- ( ph -> R e. Domn ) $.
+    domnexpeq0.x $e |- ( ph -> X e. B ) $.
+    domnexpeq0.n0 $e |- ( ph -> N e. NN0 ) $.
+    domnexpeq0.nx0 $e |- ( ph -> ( N .^ X ) = .0. ) $.
+    $( In a domain, an element with a zero power is zero.  Mathlib states it
+       for reduced monoids, and every domain is reduced.  Compare ~ domnmsq0 .
+       Ported from theorem "eq__zero__of__pow__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnexpeq0 $p |- ( ph -> X = .0. ) $=
+      ( co wceq wne wcel adantr syl cnzr crlreg cfv cdomn domnnzr eqid domnring
+      wa crg simpr domnrrg syl3anc cn0 rrgexpcl rrgn0 syl2anc ex necon4d mpd )
+      AEFDOZGPFGPNAFGUTGAFGQZUTGQZAVAUHZCUARZUTCUBUCZRVBVCCUDRZVDAVFVAKSZCUETVC
+      CVEDEFVEUFZJVCVFCUIRVGCUGTVCVFFBRZVAFVERVGAVIVALSAVAUJBCVEFGHVHIUKULAEUMR
+      VAMSUNCVEUTGVHIUOUPUQURUS $.
+  $}
+
+  ${
+    domnexpeq0b.b $e |- B = ( Base ` R ) $.
+    domnexpeq0b.0 $e |- .0. = ( 0g ` R ) $.
+    domnexpeq0b.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    domnexpeq0b.rd $e |- ( ph -> R e. Domn ) $.
+    domnexpeq0b.x $e |- ( ph -> X e. B ) $.
+    domnexpeq0b.nn $e |- ( ph -> N e. NN ) $.
+    $( In a domain, a positive power of an element is zero iff the element
+       is zero.  Mathlib states it for reduced monoids, and every domain is
+       reduced.  Ported from theorem "pow__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    domnexpeq0b $p |- ( ph -> ( ( N .^ X ) = .0. <-> X = .0. ) ) $=
+      ( co wceq wa wcel adantr c1 syl cn0 nnnn0d domnexpeq0 oveq2d crg domnring
+      cdomn simpr ring0cl 1nn0 a1i cle wbr cn cmgp cfv eqid mgpbas ringexpeq0le
+      nnge1 mulg1 eqtrd impbida ) AEFDNZGOZFGOZAVEPBCDEFGHIJACUGQZVEKRAFBQVELRA
+      EUAQZVEAEMUBZRAVEUHUCAVFPZVDEGDNGVJFGEDAVFUHUDVJBCDSEGGHIJVJVGCUEQZAVGVFK
+      RCUFTZVJVKGBQZVLBCGHIUITZSUAQVJUJUKAVHVFVIRASEULUMZVFAEUNQVOMEUTTRVJVMSGD
+      NGOVNBDCUOUPZGBCVPVPUQHURJVATUSVBVC $.
+  $}
+
+  ${
+    unitexpne0.un $e |- U = ( Unit ` R ) $.
+    unitexpne0.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    unitexpne0.0 $e |- .0. = ( 0g ` R ) $.
+    unitexpne0.rn $e |- ( ph -> R e. NzRing ) $.
+    unitexpne0.xu $e |- ( ph -> X e. U ) $.
+    unitexpne0.n0 $e |- ( ph -> N e. NN0 ) $.
+    $( In a nonzero ring, no power of a unit is zero, that is, a unit is not
+       nilpotent.  The contrapositive is Mathlib's IsNilpotent.not__isUnit .
+       Ported from theorem "IsUnit.not__isNilpotent" in Lean's Mathlib
+       (Mathlib.RingTheory.Nilpotent.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitexpne0 $p |- ( ph -> ( N .^ X ) =/= .0. ) $=
+      ( co wcel wn wne cfv syl eqid csubmnd cn0 crg nzrring unitsubm submmulgcl
+      cmgp cnzr syl3anc cur wceq nzrnz neneqd wb 0unit mtbird nelne2 syl2anc )
+      AEFDNZCOZGCOZPUSGQACBUGRZUAROZEUBOFCOUTABUCOZVCABUHOZVDKBUDSZBCVBHVBTUESM
+      LCDVBEFIUFUIAVABUJRZGUKZAVGGAVEVGGQKBVGGVGTZJULSUMAVDVAVHUNVFBCVGGHJVIUOS
+      UPUSGCUQUR $.
+  $}
+
+  ${
+    ringidmmul1sub.b $e |- B = ( Base ` R ) $.
+    ringidmmul1sub.t $e |- .x. = ( .r ` R ) $.
+    ringidmmul1sub.0 $e |- .0. = ( 0g ` R ) $.
+    ringidmmul1sub.u $e |- .1. = ( 1r ` R ) $.
+    ringidmmul1sub.m $e |- .- = ( -g ` R ) $.
+    ringidmmul1sub.r $e |- ( ph -> R e. Ring ) $.
+    ringidmmul1sub.x $e |- ( ph -> X e. B ) $.
+    $( An element is idempotent iff its product with its complement ` ( .1.
+       .- X ) ` is zero.  Ported from theorem
+       "isIdempotentElem__iff__mul__one__sub__self" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Idempotent).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringidmmul1sub $p |- ( ph -> ( ( X .x. X ) = X <-> ( X .x. ( .1. .- X )
+        ) = .0. ) ) $=
+      ( co wceq crg wcel ringidcl syl ringsubdi ringridmd oveq1d eqeq1d cgrp wb
+      eqtrd ringgrpd ringcld grpsubeq0 syl3anc eqcom bitrdi bitr2d ) AGEGFPDPZH
+      QGGGDPZFPZHQZUQGQZAUPURHAUPGEDPZUQFPURABCDFGEGIJMNOACRSEBSNBCEILTUAOUBAVA
+      GUQFABCDEGIJLNOUCUDUHUEAUSGUQQZUTACUFSGBSUQBSUSVBUGACNUIOABCDGGIJNOOUJBCF
+      GUQHIKMUKULGUQUMUNUO $.
+  $}
+
+  ${
+    ringidm1submul.b $e |- B = ( Base ` R ) $.
+    ringidm1submul.t $e |- .x. = ( .r ` R ) $.
+    ringidm1submul.0 $e |- .0. = ( 0g ` R ) $.
+    ringidm1submul.u $e |- .1. = ( 1r ` R ) $.
+    ringidm1submul.m $e |- .- = ( -g ` R ) $.
+    ringidm1submul.r $e |- ( ph -> R e. Ring ) $.
+    ringidm1submul.x $e |- ( ph -> X e. B ) $.
+    $( An element is idempotent iff the product of its complement ` ( .1. .-
+       X ) ` with it is zero.  Ported from theorem
+       "isIdempotentElem__iff__one__sub__mul__self" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Idempotent).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringidm1submul $p |- ( ph -> ( ( X .x. X ) = X <-> ( ( .1. .- X ) .x. X
+        ) = .0. ) ) $=
+      ( co wceq crg wcel ringidcl ringsubdir ringlidmd oveq1d eqtrd eqeq1d cgrp
+      syl wb ringgrpd ringcld grpsubeq0 syl3anc eqcom bitrdi bitr2d ) AEGFPGDPZ
+      HQGGGDPZFPZHQZUQGQZAUPURHAUPEGDPZUQFPURABCDFEGGIJMNACRSEBSNBCEILTUGOOUAAV
+      AGUQFABCDEGIJLNOUBUCUDUEAUSGUQQZUTACUFSGBSUQBSUSVBUHACNUIOABCDGGIJNOOUJBC
+      FGUQHIKMUKULGUQUMUNUO $.
+  $}
+
+  ${
+    ringidm1subb.b $e |- B = ( Base ` R ) $.
+    ringidm1subb.t $e |- .x. = ( .r ` R ) $.
+    ringidm1subb.u $e |- .1. = ( 1r ` R ) $.
+    ringidm1subb.m $e |- .- = ( -g ` R ) $.
+    ringidm1subb.r $e |- ( ph -> R e. Ring ) $.
+    ringidm1subb.x $e |- ( ph -> X e. B ) $.
+    $( The complement ` ( .1. .- X ) ` of an element is idempotent iff the
+       element is.  This includes Mathlib's IsIdempotentElem.one__sub .  Ported
+       from theorem "IsIdempotentElem.one__sub__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Idempotent).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringidm1subb $p |- ( ph -> ( ( ( .1. .- X ) .x. ( .1. .- X ) ) = ( .1.
+        .- X ) <-> ( X .x. X ) = X ) ) $=
+      ( co wceq c0g cfv eqid wcel syl ringgrpd crg ringidcl ringidmmul1sub cabl
+      grpsubcld ringabl ablnncan oveq2d eqeq1d bitrd ringidm1submul bitr4d ) AE
+      GFNZUNDNUNOZUNGDNZCPQZOZGGDNGOAUOUNEUNFNZDNZUQOURABCDEFUNUQHIUQRZJKLABCFE
+      GHKACLUAACUBSZEBSLBCEHJUCTZMUFUDAUTUPUQAUSGUNDABCFEGHKAVBCUESLCUGTVCMUHUI
+      UJUKABCDEFGUQHIVAJKLMULUM $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y N $.
+    $d x y R $.
+    $d x y X $.
+    $d x y ph $.
+    $d x y .x. $.
+    $d x y .^ $.
+    ringidmexp.b $e |- B = ( Base ` R ) $.
+    ringidmexp.t $e |- .x. = ( .r ` R ) $.
+    ringidmexp.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringidmexp.r $e |- ( ph -> R e. Ring ) $.
+    ringidmexp.x $e |- ( ph -> X e. B ) $.
+    ringidmexp.ide $e |- ( ph -> ( X .x. X ) = X ) $.
+    ringidmexp.nn $e |- ( ph -> N e. NN ) $.
+    $( Every positive power of an idempotent element is the element itself.
+       This includes Mathlib's IsIdempotentElem.pow__succ__eq .  Ported from
+       theorem "IsIdempotentElem.pow__eq" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Idempotent).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringidmexp $p |- ( ph -> ( N .^ X ) = X ) $=
+      ( vx co wcel wceq syl elsni vy csn cn snidg cmgp cfv cmnd mgpbas mgpplusg
+      id eqid crg ringmgp snssd cv w3a simp2 simp3 oveq12d 3ad2ant1 mulgnnsubcl
+      eqtrd eqeltrd syl3anc ) AFGEPZGUBZQZVEGRAAFUCQGVFQZVGAUJNAGBQVHLGBUDSZAOU
+      ABDVFECUEUFZFUGGBCVJVJUKZHUHJCDVJVKIUIACULQVJUGQKCVJVKUMSAGBLUNAOUOZVFQZU
+      AUOZVFQZUPZVLVNDPZGVFVPVQGGDPZGVPVLGVNGDVPVMVLGRAVMVOUQVLGTSVPVOVNGRAVMVO
+      URVNGTSUSAVMVRGRVOMUTVBAVMVHVOVIUTVCVAVDVEGTS $.
+  $}
+
+  ${
+    ringidmnil.b $e |- B = ( Base ` R ) $.
+    ringidmnil.t $e |- .x. = ( .r ` R ) $.
+    ringidmnil.0 $e |- .0. = ( 0g ` R ) $.
+    ringidmnil.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringidmnil.r $e |- ( ph -> R e. Ring ) $.
+    ringidmnil.x $e |- ( ph -> X e. B ) $.
+    ringidmnil.ide $e |- ( ph -> ( X .x. X ) = X ) $.
+    ringidmnil.n0 $e |- ( ph -> N e. NN0 ) $.
+    ringidmnil.nx0 $e |- ( ph -> ( N .^ X ) = .0. ) $.
+    $( An idempotent element with a zero power is zero.  Ported from theorem
+       "IsIdempotentElem.eq__zero__of__isNilpotent" in Lean's Mathlib
+       (Mathlib.RingTheory.Nilpotent.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringidmnil $p |- ( ph -> X = .0. ) $=
+      ( wceq co adantr cn wcel cc0 wa crg simpr ringidmexp eqtr3d cur ringlidmd
+      cfv eqid oveq1d cmgp mgpbas ringidval mulg0 syl eqtrd ringlzd elnn0 sylib
+      cn0 wo mpjaodan ) AFUAUBZGHRFUCRZAVFUDZFGESZGHVHBCDEFGIJLACUEUBZVFMTAGBUB
+      ZVFNTAGGDSGRVFOTAVFUFUGAVIHRZVFQTUHAVGUDZCUIUKZGDSZGHVMBCDVNGIJVNULZAVJVG
+      MTZAVKVGNTZUJVMVOHGDSHVMVNHGDVMVIVNHVMVIUCGESZVNVMFUCGEAVGUFUMVMVKVSVNRVR
+      BECUNUKZGVNBCVTVTULZIUOCVNVTWAVPUPLUQURUSAVLVGQTUHUMVMBCDGHIJKVQVRUTUSUHA
+      FVCUBVFVGVDPFVAVBVE $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

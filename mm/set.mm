@@ -421827,6 +421827,352 @@ $)
   $}
 
   ${
+    $( The Lebesgue measure of the real line is infinite.  The outer measure
+       version is ~ ovolre .  Ported from theorem "Real.volume__univ" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Measure.Lebesgue.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    volre $p |- ( vol ` RR ) = +oo $=
+      ( cr cvol cfv covol cpnf cdm wcel wceq rembl mblvol ax-mp ovolre eqtri )
+      ABCZADCZEABFGNOHIAJKLM $.
+  $}
+
+  ${
+    $( The Lebesgue measure of a closed interval unbounded above is
+       infinite.  The outer measure version is ~ ovolicopnf .  Ported from
+       theorem "Real.volume__Ici" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Measure.Lebesgue.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    volicopnf $p |- ( A e. RR -> ( vol ` ( A [,) +oo ) ) = +oo ) $=
+      ( cr wcel cpnf cico cvol cfv covol cdm wceq icombl1 mblvol syl ovolicopnf
+      co eqtrd ) ABCZADEOZFGZRHGZDQRFICSTJAKRLMANP $.
+  $}
+
+  ${
+    $( The Lebesgue measure of an open interval unbounded above is infinite.
+       The proof compares it with ~ ovolicopnf .  Ported from theorem
+       "Real.volume__Ioi" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Measure.Lebesgue.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    volioopnf $p |- ( A e. RR -> ( vol ` ( A (,) +oo ) ) = +oo ) $=
+      ( cr wcel cpnf cioo co cvol cfv covol cdm wceq cxr ioombl1 syl mblvol cle
+      rexr wbr wss a1i caddc cico peano2re ovolicopnf pnfxr ltp1 pnfge icossioo
+      c1 clt syl22anc ioossre ovolss syl2anc eqbrtrrd ovolcl xgepnf mpbid eqtrd
+      wb ) ABCZADEFZGHZVBIHZDVAVBGJCZVCVDKVAALCZVEAQZAMNVBONVADVDPRZVDDKZVAAUIU
+      AFZDUBFZIHZDVDPVAVJBCVLDKAUCVJUDNVAVKVBSZVBBSZVLVDPRVAVFDLCZAVJUJRDDPRZVM
+      VGVOVAUETZAUFVAVOVPVQDUGNADVJDUHUKVNVAADULTZVKVBUMUNUOVAVDLCZVHVIUTVAVNVS
+      VRVBUPNVDUQNURUS $.
+  $}
+
+  ${
+    $( The Lebesgue measure of an open interval unbounded below is infinite.
+       If its outer measure were a real number ` X ` , it would contain an
+       interval of length ` X + 1 ` .  Ported from theorem "Real.volume__Iio"
+       in Lean's Mathlib (Mathlib.MeasureTheory.Measure.Lebesgue.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    volioomnf $p |- ( A e. RR -> ( vol ` ( -oo (,) A ) ) = +oo ) $=
+      ( cr wcel cmnf cioo co cvol cfv covol cpnf wceq ax-mp cc0 cxr cle wbr wss
+      wn a1i clt cdm ioombl mblvol cicc ioossre ovolcl ovolge0 elxrge0 mpbir2an
+      c1 caddc wa cmin simpl simpr peano2re syl resubcld 0red lelttrd ltsubposd
+      ltp1d mpbid ltled ovolioo syl3anc recnd nncand eqtrd mnfxr rexrd ioossioo
+      mnfle syl22anc ovolss syl2anc eqbrtrrd ltnled pm2.65da xrge0nre eqtrid
+      leidd ) ABCZDAEFZGHZWDIHZJWDGUACWEWFKDAUBWDUCLWCWFMJUDFCZWFBCZRWFJKWGWCWG
+      WFNCZMWFOPZWDBQZWIDAUEZWDUFLWKWJWLWDUGLZWFUHUISWCWHWFUJUKFZWFOPZWCWHULZAW
+      NUMFZAEFZIHZWNWFOWPWSAWQUMFZWNWPWQBCWCWQAOPWSWTKWPAWNWCWHUNZWPWHWNBCWCWHU
+      OZWFUPUQZURZXAWPWQAXDXAWPMWNTPWQATPWPMWFWNWPUSXBXCWJWPWMSWPWFXBVBZUTWPWNA
+      XCXAVAVCVDWQAVEVFWPAWNWPAXAVGWPWNXCVGVHVIWPWRWDQZWKWSWFOPWPDNCZANCDWQOPZA
+      AOPXFXGWPVJSWPAXAVKWPWQNCXHWPWQXDVKWQVMUQWPAXAWBDAWQAVLVNWKWPWLSWRWDVOVPV
+      QWPWFWNTPWORXEWPWFWNXBXCVRVCVSWFVTVPWA $.
+  $}
+
+  ${
+    $( A closed subset of the real numbers is Lebesgue measurable.  Compare
+       ~ opnmbl .  Ported from theorem "IsClosed.measurableSet" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Constructions.BorelSpace.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cldmbl $p |- ( A e. ( Clsd ` ( topGen ` ran (,) ) ) -> A e. dom vol )
+        $=
+      ( cioo crn ctg cfv ccld wcel cdif cvol cdm wss uniretop cldss dfss4 sylib
+      cr wceq cldopn opnmbl syl cmmbl eqeltrrd ) ABCDEZFEGZPPAHZHZAIJZUDAPKUFAQ
+      AUCPLMAPNOUDUEUGGZUFUGGUDUEUCGUHAUCPLRUESTUEUATUB $.
+  $}
+
+  ${
+    $( The Lebesgue measure of a closed interval unbounded below is
+       infinite.  The proof uses ~ volioomnf .  Ported from theorem
+       "Real.volume__Iic" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Measure.Lebesgue.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    voliocmnf $p |- ( A e. RR -> ( vol ` ( -oo (,] A ) ) = +oo ) $=
+      ( wcel cpnf cmnf cioc cvol cfv cle wbr wceq cioo volioomnf cdm wss ioombl
+      cr co a1i syl cxr crn ctg ccld iocmnfcld cldmbl csn cdif iocdifub syl2anc
+      mnfxr difss eqsstrrd volss syl3anc eqbrtrrd wb covol mblvol mblss eqeltrd
+      rexr ovolcl xgepnf mpbid ) APBZCDAEQZFGZHIZVGCJZVEDAKQZFGZCVGHALVEVJFMZBZ
+      VFVLBZVJVFNVKVGHIVMVEDAORVEVFKUAUBGUCGBVNAUDVFUESZVEVJVFAUFZUGZVFVEDTBZAT
+      BVQVJJVRVEUJRAVADAUHUIVQVFNVEVFVPUKRULVJVFUMUNUOVEVGTBVHVIUPVEVGVFUQGZTVE
+      VNVGVSJVOVFURSVEVFPNZVSTBVEVNVTVOVFUSSVFVBSUTVGVCSVD $.
+  $}
+
+  ${
+    $( The symmetric difference of two measurable sets is measurable.
+       Ported from theorem "MeasurableSet.symmDiff" in Lean's Mathlib
+       (Mathlib.MeasureTheory.MeasurableSpace.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    symdifmbl $p |- ( ( A e. dom vol /\ B e. dom vol ) -> ( A /_\ B ) e.
+        dom vol ) $=
+      ( cvol cdm wcel wa csymdif cdif cun df-symdif difmbl ancoms unmbl syl2anc
+      eqeltrid ) ACDZEZBPEZFZABGABHZBAHZIZPABJSTPEUAPEZUBPEABKRQUCBAKLTUAMNO $.
+  $}
+
+  ${
+    $( A countable set of real numbers is Lebesgue measurable.  Ported from
+       theorem "Set.Countable.measurableSet" in Lean's Mathlib
+       (Mathlib.MeasureTheory.MeasurableSpace.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ctbmbl $p |- ( ( A C_ RR /\ A ~<_ NN ) -> A e. dom vol ) $=
+      ( cr wss cn cdom wbr wa covol cfv cc0 wceq cvol cdm simpl ovolctb2 nulmbl
+      wcel syl2anc ) ABCZADEFZGSAHIJKALMQSTNAOAPR $.
+  $}
+
+  ${
+    $( A countable set of real numbers has Lebesgue measure zero.  The outer
+       measure version is ~ ovolctb2 .  Ported from theorem
+       "Set.Countable.measure__zero" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    volctb $p |- ( ( A C_ RR /\ A ~<_ NN ) -> ( vol ` A ) = 0 ) $=
+      ( cr wss cn cdom wbr wa cvol cfv cc0 cdm wcel wceq ctbmbl mblvol ovolctb2
+      covol syl eqtrd ) ABCADEFGZAHIZAQIZJTAHKLUAUBMANAORAPS $.
+  $}
+
+  ${
+    $( A finite set of real numbers is Lebesgue measurable.  Ported from
+       theorem "Set.Finite.measurableSet" in Lean's Mathlib
+       (Mathlib.MeasureTheory.MeasurableSpace.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    finmbl $p |- ( ( A e. Fin /\ A C_ RR ) -> A e. dom vol ) $=
+      ( cfn wcel cr wss covol cfv cc0 wceq cvol cdm simpr ovolfi nulmbl syl2anc
+      wa ) ABCZADEZPRAFGHIAJKCQRLAMANO $.
+  $}
+
+  ${
+    $( A finite set of real numbers has Lebesgue measure zero.  The outer
+       measure version is ~ ovolfi .  Ported from theorem
+       "Set.Finite.measure__zero" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    volfi $p |- ( ( A e. Fin /\ A C_ RR ) -> ( vol ` A ) = 0 ) $=
+      ( cfn wcel cr wss wa cvol cfv covol cc0 cdm wceq finmbl mblvol syl ovolfi
+      eqtrd ) ABCADEFZAGHZAIHZJRAGKCSTLAMANOAPQ $.
+  $}
+
+  ${
+    $( The union of two sets of real numbers is a null set exactly when both
+       are null sets.  Compare ~ ovolunnul .  Ported from theorem
+       "measure__union__null__iff" in Lean's Mathlib
+       (Mathlib.MeasureTheory.OuterMeasure.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ovolunnulb $p |- ( ( A C_ RR /\ B C_ RR ) -> ( ( vol* ` ( A u. B ) ) =
+        0 <-> ( ( vol* ` A ) = 0 /\ ( vol* ` B ) = 0 ) ) ) $=
+      ( cr wss wa cun covol cfv cc0 wceq ssun1 a1i simpl simpr adantr ovolssnul
+      unssd syl3anc ssun2 jca simpll simplr simprr ovolunnul simprl impbida
+      eqtrd ) ACDZBCDZEZABFZGHZIJZAGHZIJZBGHIJZEZUJUMEZUOUPURAUKDZUKCDZUMUOUSUR
+      ABKLUJUTUMUJABCUHUIMUHUINQOZUJUMNZAUKPRURBUKDZUTUMUPVCURBASLVAVBBUKPRTUJU
+      QEZULUNIVDUHUIUPULUNJUHUIUQUAUHUIUQUBUJUOUPUCABUDRUJUOUPUEUGUF $.
+  $}
+
+  ${
+    $( Removing a null set does not change the outer measure of a set of
+       real numbers.  Compare ~ ovolunnul .  Ported from theorem
+       "measure__sdiff__null" in Lean's Mathlib
+       (Mathlib.MeasureTheory.OuterMeasure.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ovoldifnul $p |- ( ( A C_ RR /\ B C_ RR /\ ( vol* ` B ) = 0 ) -> ( vol*
+        ` ( A \ B ) ) = ( vol* ` A ) ) $=
+      ( wss covol cfv cc0 wceq w3a cdif cxr wcel ovolcl syl cle wbr a1i syl2anc
+      cr ovolss cun simp1 ssdifssd difss ssun1 undif1 simp2 unssd simp3 syl3anc
+      sseqtrri ovolunnul breqtrd xrletrid ) ARCZBRCZBDEFGZHZABIZDEZADEZUQURRCZU
+      SJKUQARBUNUOUPUAZUBZURLMUQUNUTJKVBALMUQURACZUNUSUTNOVDUQABUCPVBURASQUQUTU
+      RBTZDEZUSNUQAVECZVERCUTVFNOVGUQAABTVEABUDABUEUJPUQURBRVCUNUOUPUFZUGAVESQU
+      QVAUOUPVFUSGVCVHUNUOUPUHURBUKUIULUM $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $d x G $.
+    $d x ph $.
+    mbfmin.1 $e |- ( ph -> F : A --> RR ) $.
+    mbfmin.2 $e |- ( ph -> F e. MblFn ) $.
+    mbfmin.3 $e |- ( ph -> G : A --> RR ) $.
+    mbfmin.4 $e |- ( ph -> G e. MblFn ) $.
+    mbfmin.5 $e |- H = ( x e. A |->
+      if ( ( F ` x ) <_ ( G ` x ) , ( F ` x ) , ( G ` x ) ) ) $.
+    $( The minimum of two measurable functions is measurable.  It is their
+       sum minus their maximum, see ~ mbfmax .  Ported from theorem
+       "Measurable.min" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Constructions.BorelSpace.Order).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbfmin $p |- ( ph -> H e. MblFn ) $=
+      ( caddc cof co cfv cmpt cmin cr wcel recnd cle wbr cif cmbf cvol cdm fdmd
+      cv mbfdm eqeltrrd wa ffvelcdmda readdcld ifcld feqmptd offval2 eqidd wceq
+      syl minaddmaxd subadd2d mpbird mpteq2dva eqtrd eqtr4di mbfadd eqid mbfmax
+      mbfsub ) ADELMNZBCBUHZDOZVKEOZUAUBZVMVLUCZPZQMNZFUDAVQBCVNVLVMUCZPZFAVQBC
+      VLVMLNZVOQNZPVSABCVTVOQVJVPUEUFZRRADUFZCWBACRDGUGADUDSWCWBSHDUIUSUJZAVKCS
+      UKZVLVMACRVKDGULZACRVKEIULZUMZWEVNVMVLRWGWFUNZABCVLVMLDEWBRRWDWFWGABCRDGU
+      OABCREIUOUPAVPUQUPABCWAVRWEWAVRURVRVOLNVTURWEVLVMWFWGUTWEVTVOVRWEVTWHTWEV
+      OWITWEVRWEVNVLVMRWFWGUNTVAVBVCVDKVEAVJVPADEHJVFABCDEVPGHIJVPVGVHVIUJ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x ph $.
+    mbfdivc.1 $e |- ( ph -> C e. CC ) $.
+    mbfdivc.2 $e |- ( ph -> C =/= 0 ) $.
+    mbfdivc.3 $e |- ( ( ph /\ x e. A ) -> B e. V ) $.
+    mbfdivc.4 $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    $( A measurable function divided by a nonzero constant is measurable.
+       Compare ~ mbfmulc2 .  Ported from theorem "Measurable.div__const" in
+       Lean's Mathlib (Mathlib.MeasureTheory.Group.Arithmetic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbfdivc $p |- ( ph -> ( x e. A |-> ( B / C ) ) e. MblFn ) $=
+      ( cdiv co cmpt c1 cmul cmbf cv wcel wa adantr mbfmptcl divrec2d mpteq2dva
+      cc cc0 wne reccld mbfmulc2 eqeltrd ) ABCDEKLZMBCNEKLZDOLZMPABCUJULABQCRZS
+      DEABCDFJIUAAEUDRUMGTAEUEUFUMHTUBUCABCDUKFAEGHUGIJUHUI $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    mbfltmbl.1 $e |- ( ( ph /\ x e. A ) -> B e. RR ) $.
+    mbfltmbl.2 $e |- ( ( ph /\ x e. A ) -> C e. RR ) $.
+    mbfltmbl.3 $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    mbfltmbl.4 $e |- ( ph -> ( x e. A |-> C ) e. MblFn ) $.
+    $( The set where one measurable real function is less than another is
+       measurable.  Ported from theorem "measurableSet__lt" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Constructions.BorelSpace.Order).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbfltmbl $p |- ( ph -> { x e. A | B < C } e. dom vol ) $=
+      ( cmin co cmpt cmnf cc0 clt wbr crab wcel wa cr ccnv cioo cima cdm cv cxr
+      cvol eqid mptpreima 0xr elioomnf ax-mp resubcld biantrurd bitr4id sublt0d
+      wb bitrd rabbidva eqtrid cmbf wf cof mbfdm2 eqidd offval2 mbfsub eqeltrrd
+      fmpttd mbfima syl2anc ) ABCDEJKZLZUAMNUBKZUCZDEOPZBCQZUGUDZAVOVLVNRZBCQVQ
+      BCVLVNVMVMUHUIAVSVPBCABUECRSZVSVLNOPZVPVTVSVLTRZWASZWANUFRVSWCUQUJNVLUKUL
+      VTWBWAVTDEFGUMZUNUOVTDEFGUPURUSUTAVMVARCTVMVBVOVRRABCDLZBCELZJVCKVMVAABCD
+      EJWEWFVRTTABCDTHFVDFGAWEVEAWFVEVFAWEWFHIVGVHABCVLTWDVICMNVMVJVKVH $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    mbflembl.1 $e |- ( ( ph /\ x e. A ) -> B e. RR ) $.
+    mbflembl.2 $e |- ( ( ph /\ x e. A ) -> C e. RR ) $.
+    mbflembl.3 $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    mbflembl.4 $e |- ( ph -> ( x e. A |-> C ) e. MblFn ) $.
+    $( The set where one measurable real function is less than or equal to
+       another is measurable.  It is the complement of the set in ~ mbfltmbl .
+       Ported from theorem "measurableSet__le" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Constructions.BorelSpace.Order).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbflembl $p |- ( ph -> { x e. A | B <_ C } e. dom vol ) $=
+      ( cle wbr crab clt cdif cvol cdm wn cv wcel wa lenltd rabbidva eqtr4di cr
+      notrab mbfdm2 mbfltmbl difmbl syl2anc eqeltrd ) ADEJKZBCLZCEDMKZBCLZNZOPZ
+      AULUMQZBCLUOAUKUQBCABRCSTDEFGUAUBUMBCUEUCACUPSUNUPSUOUPSABCDUDHFUFABCEDGF
+      IHUGCUNUHUIUJ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    mbfeqmbl.1 $e |- ( ( ph /\ x e. A ) -> B e. RR ) $.
+    mbfeqmbl.2 $e |- ( ( ph /\ x e. A ) -> C e. RR ) $.
+    mbfeqmbl.3 $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    mbfeqmbl.4 $e |- ( ph -> ( x e. A |-> C ) e. MblFn ) $.
+    $( The set where two measurable real functions agree is measurable.  It
+       is the intersection of two sets from ~ mbflembl .  Ported from theorem
+       "measurableSet__eq__fun" in Lean's Mathlib
+       (Mathlib.MeasureTheory.MeasurableSpace.Constructions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbfeqmbl $p |- ( ph -> { x e. A | B = C } e. dom vol ) $=
+      ( wceq crab cle wbr cin cvol cdm wa cv wcel mbflembl rabbidva inrab inmbl
+      letri3d eqtr4di syl2anc eqeltrd ) ADEJZBCKZDELMZBCKZEDLMZBCKZNZOPZAUIUJUL
+      QZBCKUNAUHUPBCABRCSQDEFGUDUAUJULBCUBUEAUKUOSUMUOSUNUOSABCDEFGHITABCEDGFIH
+      TUKUMUCUFUG $.
+  $}
+
+  ${
     $d m n x y z A $.  $d m y z B $.  $d n t x y z ph $.  $d m n x y z Z $.
     $d m t z G $.
     mbfsup.1 $e |- Z = ( ZZ>= ` M ) $.

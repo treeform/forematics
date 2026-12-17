@@ -689192,6 +689192,346 @@ $)
       TBUKULVDVGUMUNUOVHAVAUPUNUQUR $.
   $}
 
+  ${
+    $d p r s $.
+    $d p r s A $.
+    $d p r s T $.
+    $d p r s U $.
+    $d r s V $.
+    $( Cut for theories:  if ` T ` proves every axiom of ` U ` , then ` T `
+       proves every theorem of ` U ` .  A proof from ` U ` uses a finite set `
+       s ` of axioms ( ~ prvnbr ), so it is a proof from ` ( T u. s ) ` , and ~
+       prvnledis discharges ` s ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncut $p |- ( ( T e. V /\ A. p e. U T |-n p /\ U |-n A ) -> T |-n A )
+        $=
+      ( vs vr wcel cv cprvn wbr wral cfneg cima cun clkn cfn cvv syl adantr w3a
+      csn cpw cin wrex simp3 wa wrel prvnrel brrelex12 sylancr prvnbr mpbid wss
+      wb ssun2 vex elpw mpbir a1i simpr elinel2 elind wceq imaeq2 uneq1d eleq1d
+      rspcev sylan ex simp1 unexg sylancl simprd syl2anc sylibrd wi elpwi simp2
+      elinel1 ssralv sylc prvnledis syld rexlimdva mpd ) BDHZBEIJKZECLZCAJKZUAZ
+      MFIZNZAUBZOZPHZFCUCZQUDZUEZBAJKZWKWJWSWGWIWJUFZWKCRHZARHZUGZWJWSUOWKJUHWJ
+      XDUIXACAJUJUKZACRRFULSUMWKWPWTFWRWKWLWRHZUGZWPBWLOZAJKZWTXGWPMGIZNZWNOZPH
+      ZGXHUCZQUDZUEZXIXGWPXPXGWLXOHWPXPXGXNQWLWLXNHZXGXQWLXHUNWLBUPWLXHFUQZURUS
+      UTXGXFWLQHZWKXFVAZWLWQQVBSZVCXMWPGWLXOXJWLVDZXLWOPYBXKWMWNXJWLMVEVFVGVHVI
+      VJXGXHRHZXCXIXPUOXGWGWLRHYCWKWGXFWGWIWJVKTXRBWLDRVLVMWKXCXFWKXBXCXEVNTAXH
+      RRGULVOVPXGXSWHEWLLZXIWTVQYAXGWLCUNZWIYDXGWLWQHZYEXGXFYFXTWLWQQVTSWLCVRSW
+      KWIXFWGWIWJVSTWHEWLCWAWBEABWLWCVOWDWEWF $.
+  $}
+
+  ${
+    $d p T $.
+    $( A theory proves each of its axioms, by ~ prvnax .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prvncutax $p |- ( T C_ ( SForm ` 0 ) -> A. p e. T T |-n p ) $=
+      ( cc0 csform cfv wss cv cprvn wbr wcel cvv simpl fvex adantr simpr prvnax
+      wa ssex syl3anc ralrimiva ) ACDEZFZABGZHIZBAUBUCAJZQUBAKJZUEUDUBUELUBUFUE
+      AUACDMRNUBUEOUCAKPST $.
+  $}
+
+  ${
+    $d A T U p $.
+    $( If ` T ` proves every axiom of ` U ` , then ` ( T u. U ) ` and ` T `
+       prove the same formulas:  one direction is ~ prvncut , the other is
+       monotonicity ~ prvnss .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncutun $p |- ( ( A. p e. U T |-n p /\ T C_ ( SForm ` 0 ) /\ U e. W )
+        -> ( ( T u. U ) |-n A <-> T |-n A ) ) $=
+      ( cv cprvn wbr wral cc0 csform cfv wss wcel w3a cvv wi syl 3expia syl2anc
+      cun simp2 fvex ssex prvncutax simp1 jca ralunb sylibr prvncut simp3 unexg
+      wa ssun1 prvnss mpan impbid ) BEFGHZECIZBJKLZMZCDNZOZBCUAZAGHZBAGHZVCBPNZ
+      UREVDIZVEVFQVCVAVGUSVAVBUBZBUTJKUCUDRZVCUREBIZUSUMVHVCVKUSVCVAVKVIBEUERUS
+      VAVBUFUGUREBCUHUIVGVHVEVFABVDPEUJSTVCVDPNZVFVEQZVCVGVBVLVJUSVAVBUKBCPDULT
+      BVDMZVLVMBCUNVNVLVFVEABVDPUOSUPRUQ $.
+  $}
+
+  ${
+    $d A T p $.
+    $( A theory ` T ` that proves the axioms of R0 has the same theorems as
+       ` ( T u. R0n ) ` , by ~ prvncutun .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncutunrz $p |- ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) ) -> (
+        ( T u. R0n ) |-n A <-> T |-n A ) ) $=
+      ( cv cprvn wbr crzn wral cc0 csform cfv wss cvv wcel cun prvncutun mp3an3
+      wb rznex ) BCDEFCGHBIJKLGMNBGOAEFBAEFRSABGMCPQ $.
+  $}
+
+  ${
+    $d A T p $.
+    $( A theory that proves the axioms of R0 proves every theorem of R0, by
+       ~ prvncut .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncutrz $p |- ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) ) -> (
+        R0n |-n A -> T |-n A ) ) $=
+      ( cv cprvn wbr crzn wral cc0 csform cfv wss wa cvv wcel wi simpr fvex syl
+      ssex simpl prvncut 3expia syl2anc ) BCDEFCGHZBIJKZLZMZBNOZUEGAEFZBAEFZPUH
+      UGUIUEUGQBUFIJRTSUEUGUAUIUEUJUKABGNCUBUCUD $.
+  $}
+
+  ${
+    $d A T p $.
+    $( Sigma-1 completeness for theories that prove the axioms of R0:  such
+       a theory proves every Sigma-1 sentence true in the standard model.  This
+       is ~ rznsgsnt with ~ prvncutrz .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncutsg $p |- ( ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) ) /\ (
+        0 Sigma1n A /\ ( FSh ` A ) = A ) ) -> ( ( CCfld |`s NN0 ) |=n A -> T
+        |-n A ) ) $=
+      ( cv cprvn wbr crzn wral cc0 csform cfv wss csigma1n cfsh wceq ccnfld cn0
+      wa cress wi co cmodn rznsgsnt adantl prvncutrz adantr syld ) BCDEFCGHBIJK
+      LRZIAMFANKAORZRPQSUAAUBFZGAEFZBAEFZUIUJUKTUHAUCUDUHUKULTUIABCUEUFUG $.
+  $}
+
+  ${
+    $d A K T p $.
+    $( Sigma-1 completeness at numerals for theories that prove the axioms
+       of R0:  if a Sigma-1 formula of level 1 without free variables holds at
+       the numeral of ` K ` , the theory proves that instance.  This is ~
+       rznsginst with ~ prvncutrz .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncutsgi $p |- ( ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) ) /\ (
+        1 Sigma1n A /\ ( FSh ` A ) = A ) /\ K e. NN0 ) -> ( ( CCfld |`s NN0 )
+        |=n ( 0 ( FSubst ` A ) ( Numn ` K ) ) -> T |-n ( 0 ( FSubst ` A ) (
+        Numn ` K ) ) ) ) $=
+      ( cv cprvn wbr crzn wral cc0 csform cfv wss wa c1 csigma1n cn0 co wi syl
+      cfsh wceq wcel w3a ccnfld cress cnumn cmodn 3simpc rznsginst biimpd simp1
+      cfsubst prvncutrz syld ) BDEFGDHIBJKLMNZOAPGAUALAUBNZCQUCZUDZUEQUFRJCUGLA
+      UMLRZUHGZHUTFGZBUTFGZUSUQURNZVAVBSUPUQURUIVDVAVBACUJUKTUSUPVBVCSUPUQURULU
+      TBDUNTUO $.
+  $}
+
+  ${
+    $d x p $.
+    $d x F $.
+    $d x T $.
+    $d p F $.
+    $d p T $.
+    $( A characteristic function given by a primitive recursive ` F ` is
+       primitive recursive as a mapping, since ` F ` is a function on ` NN0 ` (
+       ~ primrecf ).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel1wdecmpt $p |- ( ( F e. PrimRec /\ A. p e. NN0 ( F ` p ) = if ( p
+        e. T , 1 , 0 ) ) -> ( x e. NN0 |-> if ( x e. T , 1 , 0 ) ) e. PrimRec )
+        $=
+      ( cprimrec wcel cv cfv c1 cc0 cif wceq cn0 wral wa cmpt wfn primrecf ffn
+      wf syl dffn5 sylib adantr simpr fveq2 eleq1 ifbid eqeq12d rspcv mpteq2dva
+      simplr sylc eqtrd simpl eqeltrrd ) CEFZDGZCHZURBFZIJKZLZDMNZOZCAMAGZBFZIJ
+      KZPZEVDCAMVECHZPZVHUQCVJLZVCUQCMQZVKUQMMCTVLCRMMCSUAAMCUBUCUDVDAMVIVGVDVE
+      MFZOVMVCVIVGLZVDVMUEUQVCVMULVBVNDVEMURVELZUSVIVAVGURVECUFVOUTVFIJURVEBUGU
+      HUIUJUMUKUNUQVCUOUP $.
+  $}
+
+  ${
+    $d p t x $.
+    $d p t x T $.
+    $d p t x U $.
+    $( The union of two sets with primitive recursive characteristic
+       functions has a primitive recursive characteristic function, by ~
+       lsetpor .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel1wdecun $p |- ( ( ( x e. NN0 |-> if ( x e. T , 1 , 0 ) ) e.
+        PrimRec /\ ( x e. NN0 |-> if ( x e. U , 1 , 0 ) ) e. PrimRec ) -> E. t
+        e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. ( T u. U ) , 1 , 0 ) ) $=
+      ( cn0 cv wcel c1 cc0 cif cmpt cprimrec wa cun cfv wceq wral wrex wo ax-mp
+      lsetpor wb elun ifbi mpteq2i eleq1i sylibr eleq1 ifbid eqid 1ex c0ex ifex
+      fvmpt rgen fveq1 eqeq1d ralbidv rspcev mpan2 syl ) AFAGZCHZIJKLMHAFVCDHZI
+      JKLMHNZAFVCCDOZHZIJKZLZMHZEGZBGZPZVLVGHZIJKZQZEFRZBMSZVFAFVDVETZIJKZLZMHV
+      KVDVEAUBVJWBMAFVIWAVHVTUCVIWAQVCCDUDVHVTIJUEUAUFUGUHVKVLVJPZVPQZEFRZVSWDE
+      FAVLVIVPFVJVCVLQVHVOIJVCVLVGUIUJVJUKVOIJULUMUNUOUPVRWEBVJMVMVJQZVQWDEFWFV
+      NWCVPVLVMVJUQURUSUTVAVB $.
+  $}
+
+  ${
+    $d p t x $.
+    $d p t x T $.
+    $d p t x U $.
+    $( The union of two decidable sets (sets with a primitive recursive
+       characteristic function) is decidable, by ~ godel1wdecmpt and ~
+       godel1wdecun .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel1wdec $p |- ( ( E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e.
+        T , 1 , 0 ) /\ E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. U , 1
+        , 0 ) ) -> E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. ( T u. U )
+        , 1 , 0 ) ) $=
+      ( vx cv cfv wcel c1 cc0 cif wceq wral cprimrec wrex wa cmpt godel1wdecmpt
+      cn0 rexlimiva cun anim12i godel1wdecun syl ) DFZAFZGZUEBHIJKLDSMZANOZUGUE
+      CHIJKLDSMZANOZPESEFZBHIJKQNHZESULCHIJKQNHZPUGUEBCUAHIJKLDSMANOUIUMUKUNUHU
+      MANEBUFDRTUJUNANECUFDRTUBEABCDUCUD $.
+  $}
+
+  ${
+    $d p t T $.
+    $( If a theory ` T ` is decidable, so is ` ( T u. R0n ) ` , by ~
+       godel1wdec and ~ rzndecex .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel1wdecrz $p |- ( E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e.
+        T , 1 , 0 ) -> E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. ( T u.
+        R0n ) , 1 , 0 ) ) $=
+      ( cv cfv wcel c1 cc0 cif wceq wral cprimrec wrex crzn rzndecex godel1wdec
+      cn0 cun mpan2 ) CDZADEZTBFGHIJCQKALMUATNFGHIJCQKALMUATBNRFGHIJCQKALMACOAB
+      NCPS $.
+  $}
+
+  ${
+    $d a p T $.
+    $( A theory ` T ` that proves the axioms of R0 and is sound on Sigma-1
+       sentences gives a theory ` ( T u. R0n ) ` that contains them and is
+       sound on Sigma-1 sentences, since both prove the same formulas ( ~
+       prvncutunrz ).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel1whyp $p |- ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) /\ A. a
+        ( ( ( 0 Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0
+        ) |=n a ) ) -> ( R0n C_ ( T u. R0n ) /\ ( T u. R0n ) C_ ( SForm ` 0 )
+        /\ A. a ( ( ( 0 Sigma1n a /\ ( FSh ` a ) = a ) /\ ( T u. R0n ) |-n a )
+        -> ( CCfld |`s NN0 ) |=n a ) ) ) $=
+      ( cv cprvn wbr crzn wral cc0 csform cfv wss csigma1n cfsh wceq ccnfld wal
+      wa wi a1i cn0 cress co cmodn w3a cun ssun2 simp2 rznss unssd simp3 3simpa
+      wb prvncutunrz anbi2d imbi1d albidv syl mpbird 3jca ) ABDEFBGHZAIJKZLZICD
+      ZMFVDNKVDORZAVDEFZRZPUAUBUCVDUDFZSZCQZUEZGAGUFZLZVLVBLVEVLVDEFZRZVHSZCQZV
+      MVKGAUGTVKAGVBVAVCVJUHGVBLVKUITUJVKVQVJVAVCVJUKVKVAVCRZVQVJUMVAVCVJULVRVP
+      VICVRVOVGVHVRVNVFVEVDABUNUOUPUQURUSUT $.
+  $}
+
+  ${
+    $d g p T $.
+    $( A theory ` T ` that proves the axioms of R0 is incomplete exactly
+       when ` ( T u. R0n ) ` is, by ~ prvncutunrz .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    godel1winc $p |- ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) ) -> (
+        E. g e. Sentn ( -. ( T u. R0n ) |-n g /\ -. ( T u. R0n ) |-n ( FNeg ` g
+        ) ) <-> E. g e. Sentn ( -. T |-n g /\ -. T |-n ( FNeg ` g ) ) ) ) $=
+      ( cv cprvn wbr crzn cc0 csform cfv wss wa cun wn cfneg csentn prvncutunrz
+      wral notbid anbi12d rexbidv ) ACDEFCGRAHIJKLZAGMZBDZEFZNZUCUDOJZEFZNZLAUD
+      EFZNZAUGEFZNZLBPUBUFUKUIUMUBUEUJUDACQSUBUHULUGACQSTUA $.
+  $}
+
+  ${
+    $d a g p t T $.
+    $( Goedel's first incompleteness theorem:  a theory ` T ` (a set of
+       codes of formulas) that proves the axioms ` R0n ` of Cobham's theory R0,
+       is Sigma-1 sound for the standard model and is decidable (has a
+       primitive recursive characteristic function) is incomplete:  some
+       sentence ` g ` is neither provable nor refutable in ` T ` .  This is ~
+       godel1 applied to ` ( T u. R0n ) ` , which contains R0, is sound ( ~
+       godel1whyp ) and decidable ( ~ godel1wdecrz ) and is incomplete exactly
+       when ` T ` is ( ~ godel1winc ).  The Lean theorem assumes a Delta-1
+       definable theory and soundness on Sigma-1 sentences in the sense of the
+       hierarchy of Foundation; here decidability is a primitive recursive
+       characteristic function and soundness is stated for the codes ` 0
+       Sigma1n a ` .  Ported from theorem "incomplete" in the Foundation
+       library for Lean (Foundation.FirstOrder.Incompleteness.First).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    godel1w $p |- ( ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) /\ A. a (
+        ( ( 0 Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 )
+        |=n a ) ) /\ E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. T , 1 ,
+        0 ) ) -> E. g e. Sentn ( -. T |-n g /\ -. T |-n ( FNeg ` g ) ) ) $=
+      ( cv cprvn wbr crzn wral cc0 cfv wss wceq wa cn0 wi wal wrex wn csform co
+      csigma1n cfsh ccnfld cress cmodn w3a c1 cif cprimrec cun cfneg godel1whyp
+      wcel csentn godel1wdecrz anim12i godel1 wb 3simpa godel1winc adantr mpbid
+      syl ) BDFZGHDIJZBKUALZMZKEFZUCHVJUDLVJNOZBVJGHOUEPUFUBVJUGHZQERZUHZVFAFLZ
+      VFBUOUIKUJNDPJAUKSZOZBIULZCFZGHTVRVSUMLZGHTOCUPSZBVSGHTBVTGHTOCUPSZVQIVRM
+      VRVHMVKVRVJGHOVLQERUHZVOVFVRUOUIKUJNDPJAUKSZOWAVNWCVPWDBDEUNABDUQURAVRCDE
+      USVEVNWAWBUTZVPVNVGVIOWEVGVIVMVABCDVBVEVCVD $.
+  $}
+
+  ${
+    $d a p A K T $.
+    $( For a Sigma-1 formula ` A ` of level 1 without free variables and a
+       theory ` T ` that proves the axioms of R0 and is sound for Sigma-1
+       sentences, ` T ` proves the instance of ` A ` at the numeral of ` K `
+       exactly when ` A ` holds in the standard model with ` K ` for its bound
+       variable.  This is ~ gincinst for ` ( T u. R0n ) ` with ~ godel1whyp and
+       ~ prvncutunrz .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel1winst $p |- ( ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) /\ A.
+        a ( ( ( 0 Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s
+        NN0 ) |=n a ) ) /\ ( 1 Sigma1n A /\ ( FSh ` A ) = A ) /\ K e. NN0 ) ->
+        ( T |-n ( 0 ( FSubst ` A ) ( Numn ` K ) ) <-> ( NN0 X. { K } ) ( ( Satn
+        ` ( CCfld |`s NN0 ) ) ` A ) ( NN0 X. { 0 } ) ) ) $=
+      ( cv cprvn wbr crzn cc0 cfv wss csigma1n cfsh wceq wa cn0 co wi w3a cress
+      wral csform ccnfld cmodn wal c1 wcel cun cnumn cfsubst csn csatn wb simp1
+      cxp 3simpa syl prvncutunrz godel1whyp gincinst syl3an1 bitr3d ) BDFGHDIUB
+      ZBJUCKZLZJEFZMHVGNKVGOPZBVGGHPUDQUARZVGUEHZSEUFZTZUGAMHANKAOPZCQUHZTZBIUI
+      ZJCUJKAUKKRZGHZBVQGHZQCULUPQJULUPAVIUMKKHZVOVDVFPZVRVSUNVOVLWAVLVMVNUOVDV
+      FVKUQURVQBDUSURVLIVPLVPVELVHVPVGGHPVJSEUFTVMVNVRVTUNBDEUTAVPCEVAVBVC $.
+  $}
+
+  ${
+    $d g p t T $.
+    $( A true theory that proves the axioms ` R0n ` of R0 and is decidable
+       (has a primitive recursive characteristic function) does not prove some
+       true sentence.  This is ~ godel1true applied to ` ( T u. R0n ) ` , which
+       is true by ~ rznmstd , decidable by ~ godel1wdecrz and has the same
+       theorems as ` T ` by ~ prvncutunrz .  The Lean theorem
+       exists__true__but__unprovable__sentence__of__RE__of__sigma1sound assumes
+       only soundness on Sigma-1 sentences.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel1wtrue $p |- ( ( ( A. p e. R0n T |-n p /\ T C_ ( SForm ` 0 ) /\ A.
+        p e. T ( CCfld |`s NN0 ) |=n p ) /\ E. t e. PrimRec A. p e. NN0 ( t ` p
+        ) = if ( p e. T , 1 , 0 ) ) -> E. g e. Sentn ( ( CCfld |`s NN0 ) |=n g
+        /\ -. T |-n g ) ) $=
+      ( cv cprvn wbr crzn wral cc0 cfv wss cn0 cmodn w3a wcel wrex csentn a1i
+      wa csform ccnfld cress co c1 cif wceq cprimrec wn ssun2 simp2 rznss unssd
+      cun rznmstd jca ralunb sylibr 3jca godel1wdecrz anim12i godel1true syl wb
+      simp3 3simpa prvncutunrz notbid anbi2d rexbidv adantr mpbid ) BDEZFGDHIZB
+      JUAKZLZUBMUCUDZVMNGZDBIZOZVMAEKZVMBPUEJUFUGDMIAUHQZTZVQCEZNGZBHUNZWDFGZUI
+      ZTZCRQZWEBWDFGZUIZTZCRQZWCHWFLZWFVOLZVRDWFIZOZWAVMWFPUEJUFUGDMIAUHQZTWJVT
+      WRWBWSVTWOWPWQWOVTHBUJSVTBHVOVNVPVSUKHVOLVTULSUMVTVSVRDHIZTWQVTVSWTVNVPVS
+      VEWTVTDUOSUPVRDBHUQURUSABDUTVAAWFCDVBVCVTWJWNVDZWBVTVNVPTZXAVNVPVSVFXBWIW
+      MCRXBWHWLWEXBWGWKWDBDVGVHVIVJVCVKVL $.
+  $}
+
 
 $( Begin $[ set-algorithm-tools.mm $] $)
 

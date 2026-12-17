@@ -609668,6 +609668,72 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Stack programs
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+  A stack of nonnegative integers is a coded sequence, see ~ df-ncnth :  the
+  code is the Cantor pair of the top entry and the code of the rest, and
+  below the finitely many nonzero entries there are zeros.  Stack programs
+  are built from seven operations with composition and a loop.  They are a
+  step between partial recursive functions and Turing machines:  the
+  operations are easy to carry out on a tape, and every partial recursive
+  function can be computed on the top of the stack.
+$)
+
+  $c stkWhile $.
+  $c StkRec $.
+
+  $( Extend class notation with the loop of stack programs. $)
+  cstkwhile $a class stkWhile $.
+
+  $( Extend class notation with the class of functions computed by stack
+     programs. $)
+  cstkrec $a class StkRec $.
+
+  ${
+    $d g x y z $.
+    $( Define the loop of stack programs.  The partial function ` g ` is
+       applied repeatedly as long as the top entry of the stack is not
+       zero, and the result is the first stack reached whose top entry is
+       zero.  The function is undefined when no such stack is reached.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable 5.2
+       AI, 17-Dec-2026.) $)
+    df-stkwhile $a |- stkWhile = ( g e. _V |-> { <. x , y >. |
+        ( ( x e. NN0 /\ y e. NN0 ) /\ ( ( x = y \/ x ( t* ` ( g |`
+                { z e. NN0 | ( NC1st ` z ) =/= 0 } ) ) y )
+            /\ ( NC1st ` y ) = 0 ) ) } ) $.
+  $}
+
+  ${
+    $d c f g s $.
+    $( Define the class of functions computed by stack programs.  It is the
+       smallest class of partial functions on stacks that contains seven
+       operations and is closed under composition and under the loop of
+       ~ df-stkwhile .  The operations are:  add one to the top entry,
+       subtract one from it unless it is zero, push a zero, pop the top
+       entry, duplicate the top entry, exchange the two top entries, and
+       move the third entry to the top.  AI generated:  this definition and
+       its description were written by the Claude Fable 5.2 AI model, not by
+       a human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-stkrec $a |- StkRec = |^| { s | ( (
+          ( c e. NN0 |-> ( ( ( NC1st ` c ) + 1 ) NCPair ( NC2nd ` c ) ) ) e. s
+          /\ ( c e. NN0 |-> ( if ( ( NC1st ` c ) = 0 , 0 ,
+                ( ( NC1st ` c ) - 1 ) ) NCPair ( NC2nd ` c ) ) ) e. s
+          /\ ( c e. NN0 |-> ( 0 NCPair c ) ) e. s )
+        /\ ( ( NC2nd e. s /\ ( c e. NN0 |-> ( ( NC1st ` c ) NCPair c ) ) e. s )
+          /\ ( ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair
+                ( ( NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) e. s
+            /\ ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) ) NCPair
+                ( ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair
+                    ( NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) e. s ) )
+        /\ A. f e. s A. g e. s ( ( f o. g ) e. s
+          /\ ( stkWhile ` f ) e. s ) ) } $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Codes of partial recursive functions
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
@@ -641428,6 +641494,12 @@ htmldef "TMComp" as 'TMComp';
 htmldef "PREval" as 'PREval';
  althtmldef "PREval" as 'PREval';
  latexdef "PREval" as "\mathrm{PREval}";
+htmldef "stkWhile" as 'stkWhile';
+ althtmldef "stkWhile" as 'stkWhile';
+ latexdef "stkWhile" as "\mathrm{stkWhile}";
+htmldef "StkRec" as 'StkRec';
+ althtmldef "StkRec" as 'StkRec';
+ latexdef "StkRec" as "\mathrm{StkRec}";
 htmldef "KlNF" as 'KlNF';
  althtmldef "KlNF" as 'KlNF';
  latexdef "KlNF" as "\mathrm{KlNF}";

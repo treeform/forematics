@@ -390845,6 +390845,385 @@ $)
   $}
 
   ${
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x X $.
+    $d x Y $.
+    $d x Z $.
+    $d x ph $.
+    cnmpt1fst.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmpt1fst.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmpt1fst.l $e |- ( ph -> L e. ( TopOn ` Z ) ) $.
+    cnmpt1fst.a $e |- ( ph -> ( x e. X |-> A ) e. ( J Cn ( K tX L ) ) ) $.
+    $( The first coordinate of a continuous function into a product space is
+       continuous.  Compare ~ cnmpt11f and ~ tx1cn .  Ported from theorem
+       "Continuous.fst" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmpt1fst $p |- ( ph -> ( x e. X |-> ( 1st ` A ) ) e. ( J Cn K ) ) $=
+      ( c1st cfv cmpt ccn co wcel ctopon cxp cres cv wa wceq ctx wf jca txtopon
+      syl cnf2 syl3anc fvmptelcdm fvres mpteq2dva tx1cn cnmpt11f eqeltrrd ) ABG
+      CNHIUAZUBZOZPBGCNOZPDEQRABGVAVBABUCGSUDCUSSVAVBUEABGCUSADGTOSEFUFRZUSTOSZ
+      BGCPZDVCQRSGUSVEUGJAEHTOSZFITOSZUDZVDAVFVGKLUHZEFHIUIUJMVEDVCGUSUKULUMCUS
+      NUNUJUOABCUTDVCEGJMAVHUTVCEQRSVIEFHIUPUJUQUR $.
+  $}
+
+  ${
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x X $.
+    $d x Y $.
+    $d x Z $.
+    $d x ph $.
+    cnmpt1snd.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmpt1snd.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmpt1snd.l $e |- ( ph -> L e. ( TopOn ` Z ) ) $.
+    cnmpt1snd.a $e |- ( ph -> ( x e. X |-> A ) e. ( J Cn ( K tX L ) ) ) $.
+    $( The second coordinate of a continuous function into a product space
+       is continuous.  Compare ~ cnmpt11f and ~ tx2cn .  Ported from theorem
+       "Continuous.snd" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmpt1snd $p |- ( ph -> ( x e. X |-> ( 2nd ` A ) ) e. ( J Cn L ) ) $=
+      ( c2nd cfv cmpt ccn co wcel ctopon cxp cres cv wa wceq ctx wf jca txtopon
+      syl cnf2 syl3anc fvmptelcdm fvres mpteq2dva tx2cn cnmpt11f eqeltrrd ) ABG
+      CNHIUAZUBZOZPBGCNOZPDFQRABGVAVBABUCGSUDCUSSVAVBUEABGCUSADGTOSEFUFRZUSTOSZ
+      BGCPZDVCQRSGUSVEUGJAEHTOSZFITOSZUDZVDAVFVGKLUHZEFHIUIUJMVEDVCGUSUKULUMCUS
+      NUNUJUOABCUTDVCFGJMAVHUTVCFQRSVIEFHIUPUJUQUR $.
+  $}
+
+  ${
+    $d x y $.
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x X $.
+    $d x Y $.
+    $d x ph $.
+    $d y F $.
+    $d y J $.
+    $d y K $.
+    $d y L $.
+    $d y X $.
+    $d y Y $.
+    $d y ph $.
+    cnmpt2fv1.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmpt2fv1.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmpt2fv1.f $e |- ( ph -> F e. ( J Cn L ) ) $.
+    $( A continuous function of the first coordinate is continuous on the
+       product space.  Compare ~ cnmpt1st .  Ported from theorem
+       "Continuous.fst'" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmpt2fv1 $p |- ( ph -> ( x e. X , y e. Y |-> ( F ` x ) ) e. ( ( J tX K
+        ) Cn L ) ) $=
+      ( cv cnmpt1st cnmpt21f ) ABCBMDEFEGHIJKABCEFHIJKNLO $.
+  $}
+
+  ${
+    $d x y $.
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x X $.
+    $d x Y $.
+    $d x ph $.
+    $d y F $.
+    $d y J $.
+    $d y K $.
+    $d y L $.
+    $d y X $.
+    $d y Y $.
+    $d y ph $.
+    cnmpt2fv2.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmpt2fv2.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmpt2fv2.f $e |- ( ph -> F e. ( K Cn L ) ) $.
+    $( A continuous function of the second coordinate is continuous on the
+       product space.  Compare ~ cnmpt2nd .  Ported from theorem
+       "Continuous.snd'" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmpt2fv2 $p |- ( ph -> ( x e. X , y e. Y |-> ( F ` y ) ) e. ( ( J tX K
+        ) Cn L ) ) $=
+      ( cv cnmpt2nd cnmpt21f ) ABCCMDEFFGHIJKABCEFHIJKNLO $.
+  $}
+
+  ${
+    $d y J $.
+    $d y K $.
+    $d y P $.
+    $d y X $.
+    $d y Y $.
+    $d y ph $.
+    cnmptopc1.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmptopc1.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmptopc1.p $e |- ( ph -> P e. X ) $.
+    $( Pairing a fixed point with the variable is a continuous map into the
+       product space.  Compare ~ cnmpt1t .  Ported from theorem
+       "Continuous.prodMk__right" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmptopc1 $p |- ( ph -> ( y e. Y |-> <. P , y >. ) e. ( K Cn ( J tX K )
+        ) ) $=
+      ( cv cnmptc cnmptid cnmpt1t ) ABCBKEDEGIABCEDGFIHJLABEGIMN $.
+  $}
+
+  ${
+    $d x J $.
+    $d x K $.
+    $d x P $.
+    $d x X $.
+    $d x Y $.
+    $d x ph $.
+    cnmptopc2.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmptopc2.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmptopc2.p $e |- ( ph -> P e. Y ) $.
+    $( Pairing the variable with a fixed point is a continuous map into the
+       product space.  Compare ~ cnmpt1t .  Ported from theorem
+       "Continuous.prodMk__left" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmptopc2 $p |- ( ph -> ( x e. X |-> <. x , P >. ) e. ( J Cn ( J tX K )
+        ) ) $=
+      ( cv cnmptid cnmptc cnmpt1t ) ABBKCDDEFHABDFHLABCDEFGHIJMN $.
+  $}
+
+  ${
+    $d x J $.
+    $d x X $.
+    $d x ph $.
+    cnmptdiag.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    $( The diagonal map of a space into its square is continuous.  Compare ~
+       hausdiag .  Ported from theorem "continuous__diag" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmptdiag $p |- ( ph -> ( x e. X |-> <. x , x >. ) e. ( J Cn ( J tX J )
+        ) ) $=
+      ( cv cnmptid cnmpt1t ) ABBFZICCCDEABCDEGZJH $.
+  $}
+
+  ${
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x P $.
+    $d x X $.
+    $d x Y $.
+    $d x ph $.
+    cnmptov1.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmptov1.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmptov1.f $e |- ( ph -> F e. ( ( J tX K ) Cn L ) ) $.
+    cnmptov1.p $e |- ( ph -> P e. Y ) $.
+    $( A continuous function on a product space is continuous in its first
+       argument.  Compare ~ cnmpt12f .  Ported from theorem
+       "Continuous.curry__left" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmptov1 $p |- ( ph -> ( x e. X |-> ( x F P ) ) e. ( J Cn L ) ) $=
+      ( cv cnmptid cnmptc cnmpt12f ) ABBNCDEEFGHJABEHJOABCEFHIJKMPLQ $.
+  $}
+
+  ${
+    $d y F $.
+    $d y J $.
+    $d y K $.
+    $d y L $.
+    $d y P $.
+    $d y X $.
+    $d y Y $.
+    $d y ph $.
+    cnmptov2.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmptov2.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmptov2.f $e |- ( ph -> F e. ( ( J tX K ) Cn L ) ) $.
+    cnmptov2.p $e |- ( ph -> P e. X ) $.
+    $( A continuous function on a product space is continuous in its second
+       argument.  Compare ~ cnmpt12f .  Ported from theorem
+       "Continuous.curry__right" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmptov2 $p |- ( ph -> ( y e. Y |-> ( P F y ) ) e. ( K Cn L ) ) $=
+      ( cv cnmptc cnmptid cnmpt12f ) ABCBNDFEFGIKABCFEIHKJMOABFIKPLQ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x z $.
+    $d y z $.
+    $d z A $.
+    $d x B $.
+    $d y B $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x P $.
+    $d x X $.
+    $d x Y $.
+    $d x ph $.
+    $d y J $.
+    $d y K $.
+    $d y L $.
+    $d y P $.
+    $d y X $.
+    $d y Y $.
+    $d y ph $.
+    $d z J $.
+    $d z K $.
+    $d z L $.
+    $d z P $.
+    $d z X $.
+    $d z Y $.
+    $d z ph $.
+    cnmpt2fix1.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmpt2fix1.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmpt2fix1.a $e |- ( ph -> ( x e. X , y e. Y |-> A ) e. ( ( J tX K ) Cn L )
+      ) $.
+    cnmpt2fix1.p $e |- ( ph -> P e. X ) $.
+    cnmpt2fix1.s $e |- ( ( x = P /\ y = z ) -> A = B ) $.
+    $( Fixing the first argument of a continuous function of two variables
+       gives a continuous function.  Compare ~ cnmpt12 .  Ported from theorem
+       "Continuous.uncurry__left" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmpt2fix1 $p |- ( ph -> ( z e. Y |-> B ) e. ( K Cn L ) ) $=
+      ( cv cnmptc cnmptid cnmpt12 ) ADBCGDREFIHIJLKLNADGIHLKNMPSADILNTMNOQUA $.
+  $}
+
+  ${
+    $d x y $.
+    $d x z $.
+    $d y z $.
+    $d z A $.
+    $d x B $.
+    $d y B $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x P $.
+    $d x X $.
+    $d x Y $.
+    $d x ph $.
+    $d y J $.
+    $d y K $.
+    $d y L $.
+    $d y P $.
+    $d y X $.
+    $d y Y $.
+    $d y ph $.
+    $d z J $.
+    $d z K $.
+    $d z L $.
+    $d z P $.
+    $d z X $.
+    $d z Y $.
+    $d z ph $.
+    cnmpt2fix2.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnmpt2fix2.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnmpt2fix2.a $e |- ( ph -> ( x e. X , y e. Y |-> A ) e. ( ( J tX K ) Cn L )
+      ) $.
+    cnmpt2fix2.p $e |- ( ph -> P e. Y ) $.
+    cnmpt2fix2.s $e |- ( ( x = z /\ y = P ) -> A = B ) $.
+    $( Fixing the second argument of a continuous function of two variables
+       gives a continuous function.  Compare ~ cnmpt12 .  Ported from theorem
+       "Continuous.uncurry__right" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnmpt2fix2 $p |- ( ph -> ( z e. X |-> B ) e. ( J Cn L ) ) $=
+      ( cv cnmptid cnmptc cnmpt12 ) ADBCDRGEFHHIJKKLMADHKMSADGHIKLMNPTMNOQUA $.
+  $}
+
+  ${
+    $d a c d $.
+    $d a c d R $.
+    $d a c d S $.
+    $( The product of two T1 spaces is T1.  This is the unnamed instance for
+       T1Space on a binary product type in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  Compare ~ txhaus .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    txt1 $p |- ( ( R e. Fre /\ S e. Fre ) -> ( R tX S ) e. Fre ) $=
+      ( va vc vd ct1 wcel wa ctop csn ccld cfv cuni wral t1top syl cxp vex eqid
+      cv ctx co anim12i txtop cop xpsn t1sncld syl2an eqeltrrid an4s ralrimivva
+      txcld wceq sneq eleq1d ralxp sylibr txuni raleqdv mpbid jca ist1 ) AFGZBF
+      GZHZABUAUBZIGZCTZJZVFKLZGZCVFMZNZHVFFGVEVGVMVEAIGZBIGZHZVGVCVNVDVOAOBOUCZ
+      ABUDPVEVKCAMZBMZQZNZVMVEDTZETZUEZJZVJGZEVSNDVRNWAVEWFDEVRVSVCWBVRGZVDWCVS
+      GZWFVCWGHZVDWHHZHWEWBJZWCJZQZVJWBWCDRERUFWIWKAKLGWLBKLGWMVJGWJWBAVRVRSZUG
+      WCBVSVSSZUGWKWLABULUHUIUJUKVKWFCDEVRVSVHWDUMVIWEVJVHWDUNUOUPUQVEVKCVTVLVE
+      VPVTVLUMVQABVRVSWNWOURPUSUTVAVFVLCVLSVBUQ $.
+  $}
+
+  ${
+    cnelcls2.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    cnelcls2.k $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    cnelcls2.l $e |- ( ph -> L e. ( TopOn ` Z ) ) $.
+    cnelcls2.f $e |- ( ph -> F e. ( ( J tX K ) Cn L ) ) $.
+    cnelcls2.s $e |- ( ph -> S C_ X ) $.
+    cnelcls2.t $e |- ( ph -> T C_ Y ) $.
+    cnelcls2.u $e |- ( ph -> U C_ Z ) $.
+    cnelcls2.m $e |- ( ph -> ( F " ( S X. T ) ) C_ U ) $.
+    cnelcls2.a $e |- ( ph -> A e. ( ( cls ` J ) ` S ) ) $.
+    cnelcls2.b $e |- ( ph -> B e. ( ( cls ` K ) ` T ) ) $.
+    $( If a continuous function of two variables maps a product of sets into
+       a set, it maps each pair of closure points into the closure of that set.
+       Compare ~ cnelcls and ~ txcls .  Ported from theorem
+       "map__mem__closure<HTML>&#8322;</HTML>" in Lean's Mathlib
+       (Mathlib.Topology.Constructions.SumProd).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnelcls2 $p |- ( ph -> ( A F B ) e. ( ( cls ` L ) ` U ) ) $=
+      ( co cop cfv ccl df-ov ctx ccn wcel cxp cuni wss wa xpss12 syl2anc ctopon
+      cima wceq jca txtopon syl toponuni sseqtrd opelxpd txcls eleqtrrd cnelcls
+      eqid syl3anc eqeltrid ) ABCGUDBCUEZGUFZFJUGUFUFZBCGUHAGHIUIUDZJUJUDUKDEUL
+      ZVPUMZUNZFJUMZUNZUOGVQUSFUNZVMVQVPUGUFUFZUKZUOVNVOUKQAVSWAAVQKLULZVRADKUN
+      ZELUNZVQWEUNRSDKELUPUQAVPWEURUFUKZWEVRUTAHKURUFUKZILURUFUKZUOZWHAWIWJNOVA
+      ZHIKLVBVCWEVPVDVCVEAFMVTTAJMURUFUKMVTUTPMJVDVCVEVAAWBWDUAAVMDHUGUFUFZEIUG
+      UFUFZULZWCABCWMWNUBUCVFAWKWFWGUOWCWOUTWLAWFWGRSVADEHIKLVGUQVHVAVMVQFGVPJV
+      RVTVRVJVTVJVIVKVL $.
+  $}
+
+  ${
     $d y A $.  $d y J $.  $d y K $.  $d y R $.  $d y X $.
     imasnopn.1 $e |- X = U. J $.
     $( If a relation graph is open, then an image set of a singleton is also

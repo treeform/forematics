@@ -401871,6 +401871,136 @@ $)
       $.
   $}
 
+  ${
+    $d c d x y $.
+    $d c d x y C $.
+    $d c d x y D $.
+    $d c d x y F $.
+    $d c d x y J $.
+    $d c d x y K $.
+    $d c d x y U $.
+    $d c d x y V $.
+    $d c d x y X $.
+    $d c d x y Y $.
+    $d c d x y ph $.
+    metucncn.u $e |- U = ( metUnif ` C ) $.
+    metucncn.v $e |- V = ( metUnif ` D ) $.
+    metucncn.x $e |- ( ph -> X =/= (/) ) $.
+    metucncn.y $e |- ( ph -> Y =/= (/) ) $.
+    metucncn.c $e |- ( ph -> C e. ( *Met ` X ) ) $.
+    metucncn.d $e |- ( ph -> D e. ( *Met ` Y ) ) $.
+    metucncn.j $e |- J = ( MetOpen ` C ) $.
+    metucncn.k $e |- K = ( MetOpen ` D ) $.
+    metucncn.h $e |- ( ph -> F e. ( U uCn V ) ) $.
+    $( A uniformly continuous map between extended metric spaces is
+       continuous.  Compare ~ ucncn and ~ metucn .  Ported from theorem
+       "UniformContinuous.continuous" in Lean's Mathlib
+       (Mathlib.Topology.UniformSpace.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    metucncn $p |- ( ph -> F e. ( J Cn K ) ) $=
+      ( vx vy vc vd ccn co wcel wf cv clt wbr cfv wi wral crp wrex cxmet cpsmet
+      wa cucn xmetpsmet syl metucn mpbid simpld simprd r19.12 ralimi ralcom jca
+      sylib wb metcn syl2anc mpbird ) AEFGUDUEUFZIJEUGZTUHZUAUHZBUEUBUHUIUJVQEU
+      KVREUKCUEUCUHUIUJULUAIUMZUBUNUOZUCUNUMTIUMZURZAVPWAAVPVSTIUMUBUNUOZUCUNUM
+      ZAEDHUSUEUFVPWDURSATUABCDEHIJUBUCKLMNABIUPUKUFZBIUQUKUFOBIUTVAACJUPUKUFZC
+      JUQUKUFPCJUTVAVBVCZVDAVTTIUMZUCUNUMZWAAWDWIAVPWDWGVEWCWHUCUNVSUBTUNIVFVGV
+      AVTUCTUNIVHVJVIAWEWFVOWBVKOPTUCUBUABCEFGIJQRVLVMVN $.
+  $}
+
+  ${
+    $d c d x y $.
+    $d c d x y C $.
+    $d c d x y D $.
+    $d c d x y F $.
+    $d c d x y R $.
+    $d c d x y U $.
+    $d c d x y V $.
+    $d c d x y X $.
+    $d c d x y Y $.
+    $d c d x y ph $.
+    metlipucn.u $e |- U = ( metUnif ` C ) $.
+    metlipucn.v $e |- V = ( metUnif ` D ) $.
+    metlipucn.x $e |- ( ph -> X =/= (/) ) $.
+    metlipucn.y $e |- ( ph -> Y =/= (/) ) $.
+    metlipucn.c $e |- ( ph -> C e. ( Met ` X ) ) $.
+    metlipucn.d $e |- ( ph -> D e. ( Met ` Y ) ) $.
+    metlipucn.f $e |- ( ph -> F : X --> Y ) $.
+    metlipucn.r $e |- ( ph -> R e. RR+ ) $.
+    metlipucn.l $e |- ( ( ph /\ ( x e. X /\ y e. X ) ) ->
+      ( ( F ` x ) D ( F ` y ) ) <_ ( R x. ( x C y ) ) ) $.
+    $( A map between metric spaces with a Lipschitz bound ` R ` is uniformly
+       continuous.  Compare ~ metucn and ~ equivcau .  Ported from theorem
+       "LipschitzWith.uniformContinuous" in Lean's Mathlib
+       (Mathlib.Topology.EMetricSpace.Lipschitz).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metlipucn $p |- ( ph -> F e. ( U uCn V ) ) $=
+      ( vc vd cucn co wcel wf cv clt wbr cfv wi wral crp wrex wa cdiv simpr syl
+      simpl rpdivcld cmul cmet cr simpll simprl simprr metcl syl3anc ltmuldiv2d
+      simplr rpred cle syl12anc ffvelcdmd remulcld lelttr mpand ralrimivva wceq
+      sylbird breq2 imbi1d 2ralbidv rspcev syl2anc ralrimiva jca cpsmet metxmet
+      cxmet xmetpsmet 3syl metucn mpbird ) AHGIUCUDUEJKHUFZBUGZCUGZDUDZUAUGZUHU
+      IZWPHUJZWQHUJZEUDZUBUGZUHUIZUKZCJULBJULZUAUMUNZUBUMULZUOAWOXIRAXHUBUMAXDU
+      MUEZUOZXDFUPUDZUMUEWRXLUHUIZXEUKZCJULBJULZXHXKXDFAXJUQXKAFUMUEZAXJUSSURUT
+      XKXNBCJJXKWPJUEZWQJUEZUOZUOZXMFWRVAUDZXDUHUIZXEXTWRXDFXTDJVBUJUEZXQXRWRVC
+      UEXTAYCAXJXSVDZPURXKXQXRVEZXKXQXRVFZWPWQDJVGVHZXTXDAXJXSVJVKZXTAXPYDSURZV
+      IXTXCYAVLUIZYBXEXTAXQXRYJYDYEYFTVMXTXCVCUEZYAVCUEXDVCUEYJYBUOXEUKXTEKVBUJ
+      UEZXAKUEXBKUEYKXTAYLYDQURXTJKWPHXTAWOYDRURZYEVNXTJKWQHYMYFVNXAXBEKVGVHXTF
+      WRXTFYIVKYGVOYHXCYAXDVPVHVQVTVRXGXOUAXLUMWSXLVSZXFXNBCJJYNWTXMXEWSXLWRUHW
+      AWBWCWDWEWFWGABCDEGHIJKUAUBLMNOAYCDJWJUJUEDJWHUJUEPDJWIDJWKWLAYLEKWJUJUEE
+      KWHUJUEQEKWIEKWKWLWMWN $.
+  $}
+
+  ${
+    $d c d x y $.
+    $d c d x y C $.
+    $d c d x y D $.
+    $d c d x y F $.
+    $d c d x y J $.
+    $d c d x y K $.
+    $d c d x y R $.
+    $d c d x y X $.
+    $d c d x y Y $.
+    $d c d x y ph $.
+    metlipcn.j $e |- J = ( MetOpen ` C ) $.
+    metlipcn.k $e |- K = ( MetOpen ` D ) $.
+    metlipcn.c $e |- ( ph -> C e. ( Met ` X ) ) $.
+    metlipcn.d $e |- ( ph -> D e. ( Met ` Y ) ) $.
+    metlipcn.f $e |- ( ph -> F : X --> Y ) $.
+    metlipcn.r $e |- ( ph -> R e. RR+ ) $.
+    metlipcn.l $e |- ( ( ph /\ ( x e. X /\ y e. X ) ) ->
+      ( ( F ` x ) D ( F ` y ) ) <_ ( R x. ( x C y ) ) ) $.
+    $( A map between metric spaces with a Lipschitz bound ` R ` is
+       continuous.  Compare ~ metcn and ~ metlipucn .  Ported from theorem
+       "LipschitzWith.continuous" in Lean's Mathlib
+       (Mathlib.Topology.EMetricSpace.Lipschitz).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metlipcn $p |- ( ph -> F e. ( J Cn K ) ) $=
+      ( wcel crp vc vd ccn co wf cv clt wbr cfv wi wral wrex wa cdiv simpll syl
+      simpr rpdivcld cmul cmet cr simplll simpllr metcl simplr rpred ltmuldiv2d
+      syl3anc cle syl12anc ffvelcdmd remulcld lelttr mpand ralrimiva wceq breq2
+      sylbird imbi1d ralbidv rspcev syl2anc jca cxmet wb metxmet metcn mpbird )
+      AGHIUCUDSZJKGUEZBUFZCUFZDUDZUAUFZUGUHZWKGUIZWLGUIZEUDZUBUFZUGUHZUJZCJUKZU
+      ATULZUBTUKZBJUKZUMZAWJXEPAXDBJAWKJSZUMZXCUBTXHWSTSZUMZWSFUNUDZTSWMXKUGUHZ
+      WTUJZCJUKZXCXJWSFXHXIUQXJAFTSZAXGXIUOQUPURXJXMCJXJWLJSZUMZXLFWMUSUDZWSUGU
+      HZWTXQWMWSFXQDJUTUISZXGXPWMVASXQAXTAXGXIXPVBZNUPAXGXIXPVCZXJXPUQZWKWLDJVD
+      VHZXQWSXHXIXPVEVFZXQAXOYAQUPZVGXQWRXRVIUHZXSWTXQAXGXPYGYAYBYCRVJXQWRVASZX
+      RVASWSVASYGXSUMWTUJXQEKUTUISZWPKSWQKSYHXQAYIYAOUPXQJKWKGXQAWJYAPUPZYBVKXQ
+      JKWLGYJYCVKWPWQEKVDVHXQFWMXQFYFVFYDVLYEWRXRWSVMVHVNVRVOXBXNUAXKTWNXKVPZXA
+      XMCJYKWOXLWTWNXKWMUGVQVSVTWAWBVOVOWCADJWDUISZEKWDUISZWIXFWEAXTYLNDJWFUPAY
+      IYMOEKWFUPBUBUACDEGHIJKLMWGWBWH $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

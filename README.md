@@ -31,6 +31,8 @@ Run the explorer regression tests after building with `python3 tests/test_explor
 
 Choose **Watch it grow** to see the tree emerge from its axioms. Hover over a red seed to read the axiom and click to open its page. Gold stars mark landmark proofs. Pinch or hold Ctrl while scrolling to zoom, drag to pan, or click a leaf cluster to unfold a section into individual statements. The standalone `tmp/explorer/tree.html` also zooms with the wheel alone. Press `/` to find a label such as `ax-mp` or `pythag`, and `Home` to return to the whole tree.
 
+Check **AI submitted** under **Watch it grow** to highlight theorems whose comments carry the fork’s “AI generated” marker. Larger blossoms indicate sections with more submissions. Select a blossom to see the individual proofs in red. The filter also narrows tree search. The Proof Explorer below still covers the entire database.
+
 The branches group subjects from the contents. Hovering over a section traces up to six other sections its proofs draw on most often. Each proof counts a reference once, even if it applies the same statement several times. Within a section, frequently cited statements sit near the center. Each proof shows one local connection when available. Hover over a proof to highlight its visible sources. These links come from the steps shown in the Proof Explorer.
 
 The drawing uses Canvas and the explorer’s local fonts. The overview loads an index of labels, sections and axiom formulas. Individual formulas and references load by section as you explore, directly from disk.

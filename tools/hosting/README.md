@@ -4,11 +4,21 @@ Cloudflare R2 serves [forematics.treeform.org](https://forematics.treeform.org/)
 from the bucket `forematics-treeform-org`. Each release is a static snapshot.
 Running `nimble tree` builds the files locally. Publishing them is a separate step.
 
-For a new snapshot, use the filenames listed after the first line of
-`tmp/explorer/.forematics-explorer`. Upload those files at the root of the
-bucket with the corresponding HTML, JavaScript, CSS, text and WOFF content
-types. Keep the manifest and all other build files private. Publish a complete
-edition together since inserting a theorem can renumber many proof pages.
+Inserting a theorem can renumber many proof pages. Each new edition therefore
+gets its own directory in the bucket, such as `tree-1ec2623/`. This keeps
+the tree, proof pages and search index together and preserves older links.
+
+1. Build from a fixed database revision. Upload only the files listed after
+   the first line of `tmp/explorer/.forematics-explorer` under a new
+   `tree-` prefix. Set the corresponding HTML, JavaScript, CSS, text and WOFF
+   content types. Keep the manifest and other build files private.
+2. Verify the files and test the new edition at its explicit `index.html`.
+3. For the three root entry pages only, copy the new edition's `search.html`,
+   `tree.html` and `index.html` with a `<base href="/tree-1ec2623/">` in
+   the head, using the new edition's prefix. Change the homepage's
+   `href="#main"` links to `href="/#main"` so they scroll within the homepage.
+   Publish the root `index.html` last. Leave the files in the edition
+   directory and the offline build unchanged.
 
 ## Home page
 

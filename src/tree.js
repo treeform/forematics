@@ -3,9 +3,12 @@
 (() => {
   "use strict";
   const {sections, labels, kinds, uses, axioms} = treeData;
+  const aiIds = new Set(treeData.aiProofs);
   const $ = id => document.getElementById(id);
   const canvas = $("tree"), ctx = canvas.getContext("2d");
   const landing = !!$("browse");
+  const aiToggle = $("ai-only");
+  let aiOnly = false;
   const {sin, cos, PI, sqrt, min, max, abs, hypot} = Math;
   const tau = 2 * PI;
   const clamp = (x, a, b) => min(b, max(a, x));
@@ -56,12 +59,13 @@
       [701,292,56,76],[783,276,65,62],[814,347,47,59],[579,279,60,54],
       [694,391,42,62],[784,422,44,47],[927,253,54,41],[476,389,43,51]]]
   ].map(([name, parts, palette, tag, clusters]) =>
-    ({name, parts, palette, tag, clusters, items:[]}));
+    ({name, parts, palette, tag, clusters, items:[], aiCount:0}));
 
   for (const [i, s] of sections.entries()) {
     s.last = (sections[i + 1]?.first || labels.length + 1) - 1;
     s.size = s.last + 1 - s.first;
     s.proofs = 0;
+    s.aiCount = 0;
     s.group = bundled && boughs.find(b => b.parts.includes(parseInt(s.number, 10)));
     if (!s.group) s.group = boughs[Math.floor(i / sections.length * boughs.length)];
     s.group.items.push(s);
@@ -71,6 +75,7 @@
       byId.push(s);
       if (kinds[id-1] === "T") {
         s.proofs++;
+        if (aiIds.has(id)) s.aiCount++;
         if (bundled && landmarks.has(labels[id-1])) {
           const star = {id, name:landmarks.get(labels[id-1]), section:s};
           stars.push(star);
@@ -79,10 +84,20 @@
       }
       if (kinds[id-1] === "A") roots.push({id, section:s});
     }
+    s.group.aiCount += s.aiCount;
   }
   const nProofs = sections.reduce((n,s) => n + s.proofs, 0);
-  $("counts").textContent = count(nProofs) + (nProofs === 1 ? " theorem" : " theorems") +
-    " · " + count(sections.length) + (sections.length === 1 ? " section" : " sections");
+  const aiSections = sections.filter(s=>s.aiCount).sort((a,b)=>b.aiCount-a.aiCount);
+  const aiCount = n => count(n) + (n===1 ? " AI proof" : " AI proofs");
+  const matchesAI = node => node.id ? aiIds.has(node.id) : node.aiCount>0;
+  const faded = .17;
+  function updateCounts() {
+    const total=aiOnly ? aiSections.length : sections.length;
+    const proofs=aiOnly ? aiCount(aiIds.size) : count(nProofs)+(nProofs===1 ? " theorem" : " theorems");
+    $("counts").textContent=proofs+" · "+count(total)+(total===1 ? " section" : " sections");
+  }
+  $("ai-filter").hidden=$("ai-help").hidden=!aiIds.size;
+  updateCounts();
 
   // Seeded variation keeps locations stable across redraws and repeated visits.
   let seed = 714839;
@@ -389,9 +404,9 @@
     const overview=clamp(2-zoom,0,1);
     let ratio=1+clamp(height/width-.85,0,.6);
     centerY=height/2;
-    if (landing && width<=680 && height>460) {
-      centerY+=overview*46;
-      ratio=min(ratio,(height-270)/(fit*910));
+    if (width<=680 && height>460) {
+      centerY+=overview*57;
+      ratio=min(ratio,(height-294)/(fit*910));
     }
     scale=zoom*fit;
     stretch=1+overview*(ratio-1);
@@ -468,6 +483,22 @@
     if (stroke) { ctx.lineWidth=w; ctx.strokeStyle=stroke; ctx.stroke(); }
   }
   const paper = "#faf7ed";
+  const petals = "#a6364b";
+  function blossom(p,r) {
+    // Use the same section centre as its leaves and expanded proof spiral.
+    ctx.beginPath();
+    for (let i=0; i<5; i++) {
+      const q=shift(p,tau*i/5-PI/2,r*.53);
+      ctx.moveTo(q.x+r*.46,q.y);
+      ctx.arc(q.x,q.y,r*.46,0,tau);
+    }
+    ctx.strokeStyle=paper;
+    ctx.lineWidth=2.4;
+    ctx.stroke();
+    ctx.fillStyle=petals;
+    ctx.fill();
+    disk(p,r*.28,"#ffdc7c");
+  }
   function seedMark(p,r) {
     disk(p,r,paper,"#9b4025",1.2);
     disk(p,r*.65,"#b34a27");
@@ -506,16 +537,22 @@
     return box;
   }
   function drawOverview() {
-    for (const s of sections) {
-      if (scale>=5 && showDetails()) break;
+    const alpha=ctx.globalAlpha;
+    for (const s of aiOnly ? aiSections : sections) {
+      if (!aiOnly && scale>=5 && showDetails()) break;
       const p=screen(s);
       if (!visible(p,40) || (showDetails() && s.radius*scale>=42)) continue;
-      hits.push({node:s,p,r:clamp(s.radius*scale*1.6,9,42)});
+      if (aiOnly) {
+        const r=clamp((4+sqrt(s.aiCount)*.65)*sqrt(scale),3.3,20);
+        blossom(p,r);
+        hits.push({node:s,p,r:max(10,r+3)});
+      } else hits.push({node:s,p,r:clamp(s.radius*scale*1.6,9,42)});
     }
     for (const star of stars) {
       if (showDetails() && star.section.radius*scale>=42) continue;
       const p=screen(star);
       if (!visible(p,60)) continue;
+      ctx.globalAlpha=alpha*(aiOnly && !matchesAI(star) ? faded : 1);
       starMark(p,clamp(11*scale,4,14));
       const box=zoom>1.7 ? label(star.name,point(p.x,p.y+27),19,"center","#713b13",true,true):null;
       hits.push({node:star,p,r:14,box});
@@ -523,6 +560,7 @@
     if (sapling) {
       for (const s of sections) {
         if (showDetails() && s.radius*scale>=42) continue;
+        ctx.globalAlpha=alpha*(aiOnly && !s.aiCount ? faded : 1);
         const p=screen(s);
         const box=label(shorten(s.title,28),point(p.x,p.y+20),clamp(20*scale,13,22),
           "center",s.ink,false,true);
@@ -530,6 +568,7 @@
       }
     } else if (zoom<1.65) for (const g of boughs) {
       if (!g.tag || !g.items.length) continue;
+      ctx.globalAlpha=alpha*(aiOnly && !g.aiCount ? faded : 1);
       let [x,y]=g.tag;
       if (width<780 && zoom<=1.25) {
         if (![1,2,6,10,11,12,17].includes(g.parts[0])) continue;
@@ -540,7 +579,8 @@
         if (g.parts[0]===10) { y=1; }
       }
       const tag=screen(point(x,y));
-      const anchor=g.items.reduce((a,b)=>dist(a,{x,y})<dist(b,{x,y})?a:b);
+      const items=aiOnly && g.aiCount ? g.items.filter(s=>s.aiCount) : g.items;
+      const anchor=items.reduce((a,b)=>dist(a,{x,y})<dist(b,{x,y})?a:b);
       const target=screen(anchor);
       const t=angle(tag,target);
       const align = width<780 || y<205 || y>575 ? "center" : x<720 ? "right" : "left";
@@ -558,6 +598,7 @@
       const box=label(text,tag,size,align);
       hits.push({node:g,p:tag,r:9,box});
     }
+    ctx.globalAlpha=alpha;
   }
   function drawRootsOverlay() {
     for (const node of roots) {
@@ -617,22 +658,30 @@
       const p=screen(s), r=s.radius*scale;
       if (!visible(p,r+20)) continue;
       if (r < 42) {
+        if (aiOnly && s.aiCount) {
+          if (r>13) titles.push(s);
+          continue;
+        }
+        ctx.globalAlpha=aiOnly ? faded : 1;
         if (scale>=5) {
           disk(p,r*.6,s.ink+"38",s.ink,.8);
           disk(p,max(2,r*.16),s.ink);
           hits.push({node:s,p,r});
         }
-        if (scale>1.6 && r>10 && !s.stars.length) titles.push(s);
+        if (!aiOnly && scale>1.6 && r>10 && !s.stars.length) titles.push(s);
         continue;
       }
       layout(s);
+      const active=!aiOnly || s.aiCount>0;
+      ctx.globalAlpha=active ? 1 : faded;
       disk(p,r,paper,s.ink,1.2);
       disk(p,r*.958,null,s.ink+"60",.7);
       const step = r/sqrt(s.size);
       const detailed = r>=83 && step>5;
       if (!detailed) hits.push({node:s,p,r});
-      if (detailed && !animation) loadSection(s);
+      if (active && detailed && !animation) loadSection(s);
       if (s.rows && detailed) {
+        if (aiOnly) ctx.globalAlpha=faded;
         // One local source per proof prevents dense diagrams becoming opaque.
         // Inspecting a node brings all its direct references to the foreground.
         ctx.beginPath();
@@ -649,17 +698,22 @@
       for (const node of s.ranked) {
         const q=screen(node);
         if (!visible(q,12)) continue;
+        const match=!aiOnly || matchesAI(node);
+        ctx.globalAlpha=match ? 1 : faded;
         const size=clamp(step*.25,1,4.5)*(1+Math.log1p(uses[node.id-1])*.065);
         const kind=kinds[node.id-1];
-        if (kind==="A") seedMark(q,max(size,3));
+        if (aiOnly && match) disk(q,max(2.3,size*1.25),petals,paper,.8);
+        else if (kind==="A") seedMark(q,max(size,3));
         else if (node.name) starMark(q,clamp(step*.45,5,11));
         else disk(q,size,kind==="T"?s.ink:kind==="D"?"#b67b39":"#877961",paper,.7);
-        if (detailed) {
+        if (detailed && match) {
           const box = step>17 ? label(labels[node.id-1],point(q.x,q.y+size+10),
             clamp(step*.55,12,17),"center","#243d31",false,true):null;
           hits.push({node,p:q,r:clamp(step*.65,6,16),box});
         }
       }
+      if (!active) continue;
+      ctx.globalAlpha=1;
       const title=point(p.x,p.y-r-14);
       if (visible(title,20)) {
         const box=label(shorten(s.title,clamp(Math.floor(r/4),12,48)),title,
@@ -667,19 +721,21 @@
         if (box) hits.push({node:s,p:title,box,r:4});
       }
     }
-    titles.sort((a,b)=>b.proofs-a.proofs);
+    ctx.globalAlpha=1;
+    titles.sort((a,b)=>aiOnly ? b.aiCount-a.aiCount : b.proofs-a.proofs);
     for (const s of titles) {
       const p=screen(s);
       if (!visible(p,-30)) continue;
       if (boxes.some(([x,y,right,bottom])=>p.x>x-96 && p.x<right+96 && p.y>y-71 && p.y<bottom+62)) continue;
-      disk(p,4,s.ink,paper,1.5);
-      const box=label(shorten(s.title,26),point(p.x,p.y+18),17,"center","#243d31");
+      if (!aiOnly) disk(p,4,s.ink,paper,1.5);
+      const box=label(shorten(s.title,26),point(p.x,p.y+(aiOnly?30:18)),17,"center","#243d31");
       hits.push({node:s,p,r:8,box});
     }
   }
   function getHit(p) {
     let best=Infinity, result, caption;
     for (const {node,p:q,r,box} of hits) {
+      if (aiOnly && !matchesAI(node)) continue;
       if (box && p.x>=box[0] && p.x<=box[2] && p.y>=box[1] && p.y<=box[3]) caption=node;
       const d=dist(p,q);
       if (d>r) continue;
@@ -693,7 +749,9 @@
     const p=screen(node);
     if (!visible(p,30)) return;
     if (node.items) {
-      for (const s of node.items) disk(screen(s),3,paper,s.ink,1.2);
+      for (const s of node.items) {
+        if (!aiOnly || s.aiCount) disk(screen(s),3,paper,s.ink,1.2);
+      }
       return;
     }
     const sources = node.id ? (row(node)?.[1]||[]).map(id=>{
@@ -701,6 +759,7 @@
       return showDetails() && s.radius*scale>=42 ? statement(id) : s;
     }) : node.sources.map(([id])=>byFirst.get(id));
     for (const a of new Set(sources)) {
+      if (aiOnly && !matchesAI(a)) continue;
       const q=screen(a), d=dist(p,q);
       if (d<8 || !visible(q)) continue;
       const mid=shift(mix(p,q,.5),angle(p,q)+PI/2,min(d*.15,90));
@@ -732,12 +791,13 @@
     hits.length=boxes.length=0;
     if (dirty) paintScene();
     ctx.clearRect(0,0,width,height);
+    ctx.globalAlpha=aiOnly ? .22 : 1;
     ctx.drawImage(scene,0,0,width,height);
     ctx.lineJoin="round";
-    if (growth) ctx.globalAlpha=clamp((growth.progress-.87)/.13,0,1);
+    ctx.globalAlpha=growth ? clamp((growth.progress-.87)/.13,0,1) : 1;
     drawOverview();
     if (showDetails()) drawSections();
-    if (growth) ctx.globalAlpha=clamp(growth.progress/.05,0,1);
+    ctx.globalAlpha=(aiOnly ? faded : 1)*(growth ? clamp(growth.progress/.05,0,1) : 1);
     drawRootsOverlay();
     ctx.globalAlpha=1;
     if (!growth) highlight(hover || pinned);
@@ -777,7 +837,7 @@
         const id=node.id, kind=kinds[id-1];
         const ax=axioms[id];
         if (!ax) loadSection(node.section);
-        add(tip,"small",(node.name?"Landmark proof":names[kind])+" · "+labels[id-1]);
+        add(tip,"small",(aiIds.has(id)?"AI submitted":node.name?"Landmark proof":names[kind])+" · "+labels[id-1]);
         add(tip,"h2",node.name || (ax && ax[1] ? shorten(ax[1],92) : node.section.title));
         const math=ax?.[0] || row(node)?.[0];
         if (!math && node.section.failed) add(tip,"p","Open the statement to see its formula.");
@@ -793,12 +853,15 @@
         add(tip,"small",count(uses[id-1])+(uses[id-1]===1?" direct use":" direct uses")+" · Open "+(kind==="T"?"proof":"statement")+" ↗");
       } else if (node.items) {
         add(tip,"h2",bundled?node.name:node.items[0].title);
-        add(tip,"small",node.items.length+" sections · Zoom in");
+        add(tip,"small",(aiOnly ? aiCount(node.aiCount) : node.items.length+" sections")+" · Zoom in");
       } else {
         add(tip,"small","Section "+node.number);
         add(tip,"h2",node.title);
-        if (node.sources.length) add(tip,"p","Draws most from "+byFirst.get(node.sources[0][0]).title);
-        add(tip,"small",count(node.proofs)+(node.proofs===1?" theorem":" theorems")+" · Explore "+count(node.size)+(node.size===1?" statement":" statements"));
+        if (aiOnly) add(tip,"small",aiCount(node.aiCount)+" · Explore proofs");
+        else {
+          if (node.sources.length) add(tip,"p","Draws most from "+byFirst.get(node.sources[0][0]).title);
+          add(tip,"small",count(node.proofs)+(node.proofs===1?" theorem":" theorems")+" · Explore "+count(node.size)+(node.size===1?" statement":" statements"));
+        }
       }
     }
     if (!node) return;
@@ -811,6 +874,8 @@
     const s=node?.section || node;
     $("masthead").hidden=!!node || zoom>1.22;
     $("location").hidden=!$("masthead").hidden || !!growth;
+    const host=$("masthead").hidden ? $("location") : $("actions");
+    if ($("ai-filter").parentNode!==host) host.append($("ai-filter"));
     $("key").hidden=zoom>1.22;
     $("hint").hidden=zoom>1.22;
     $("open-page").hidden=$("where").hidden=!node;
@@ -818,11 +883,12 @@
     links.replaceChildren();
     if (!node) return;
     const id=node.id;
-    $("where").textContent=id?names[kinds[id-1]]+" · "+labels[id-1]:
-      "Section "+s.number+" · "+count(s.size)+" statements";
+    $("where").textContent=id?(aiIds.has(id)?"AI submitted":names[kinds[id-1]])+" · "+labels[id-1]:
+      "Section "+s.number+" · "+(aiOnly?aiCount(s.aiCount):count(s.size)+" statements");
     $("open-page").textContent=(node.name || (id && axioms[id]?.[1]) || (id?labels[id-1]:s.title))+"\u00a0↗";
     $("open-page").href=page(node);
-    const refs=id ? row(node)?.[1] : s.sources.map(([first])=>first);
+    let refs=id ? row(node)?.[1] : s.sources.map(([first])=>first);
+    if (aiOnly) refs=refs?.filter(ref=>id ? aiIds.has(ref) : byFirst.get(ref).aiCount);
     if (refs?.length) {
       add(links,"span",id?"Uses":"Sources");
       for (const ref of refs.slice(0,5)) {
@@ -893,6 +959,19 @@
     travel(node,r/(s.radius*fit),node);
   }
   function home() {travel(origin,1)}
+  aiToggle.onchange=()=>{
+    aiOnly=aiToggle.checked;
+    inspect();
+    closeSearch();
+    updateCounts();
+    if (aiOnly && pinned && !matchesAI(pinned)) {
+      if (pinned.section?.aiCount) visit(pinned.section);
+      else home();
+    } else {
+      showLocation(pinned);
+      redraw();
+    }
+  };
   function manual() {
     stop();
     inspect();
@@ -1012,11 +1091,12 @@
     const matches=[];
     if (q) {
       const words=q.split(/\s+/);
-      for (const s of sections) {
+      for (const s of aiOnly ? aiSections : sections) {
         const name=(s.number+" "+s.title+" "+s.chapter).toLowerCase();
         if (words.every(w=>name.includes(w))) matches.push([s,s.number===q || s.title.toLowerCase()===q ? 0 : 3]);
       }
       for (let i=0;i<labels.length;i++) {
+        if (aiOnly && !aiIds.has(i+1)) continue;
         const name=labels[i].toLowerCase();
         const title=landmarks.get(labels[i]) || axioms[i+1]?.[1] || "";
         const rank=name===q?0:name.startsWith(q)?1:words.every(w=>title.toLowerCase().includes(w))?2:
@@ -1024,21 +1104,23 @@
         if (rank!==-1) matches.push([i+1,rank]);
       }
       matches.sort((a,b)=>a[1]-b[1]);
+    } else if (aiOnly) {
+      for (const s of aiSections) matches.push([s]);
     } else {
       for (const node of [...roots.filter(r=>r.primary).slice(2,4), ...stars]) matches.push([node.id]);
       if (!matches.length) matches.push([sections[0]]);
     }
     results.replaceChildren();
     results.hidden=false;
-    if (!q) add(results,"p","Explore the tree");
-    if (!matches.length) add(results,"p","No matching label or section");
+    if (!q) add(results,"p",aiOnly ? "Sections with the most AI proofs" : "Explore the tree");
+    if (!matches.length) add(results,"p",aiOnly ? "No matching AI proof or section" : "No matching label or section");
     for (const [match] of matches.slice(0,40)) {
       const node=typeof match==="number" ? statement(match) : match;
       const id=node.id;
       const title=id ? node.name || shorten(axioms[id]?.[1] || labels[id-1],60) : node.title;
       const button=add(results,"button",title);
-      add(button,"small",id ? names[kinds[id-1]]+" · "+labels[id-1]+" · "+node.section.number :
-        "Section "+node.number+" · "+count(node.size)+" statements");
+      add(button,"small",id ? (aiIds.has(id)?"AI submitted":names[kinds[id-1]])+" · "+labels[id-1]+" · "+node.section.number :
+        "Section "+node.number+" · "+(aiOnly?aiCount(node.aiCount):count(node.size)+" statements"));
       button.onclick=()=>visit(node);
     }
     selected=results.querySelector("button");

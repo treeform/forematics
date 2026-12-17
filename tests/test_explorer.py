@@ -122,6 +122,7 @@ class ExplorerTest(unittest.TestCase):
         self.assertIn("tree.html", contents.links)
         for page in (contents, pages["tree.html"]):
             self.assertIn("tree", page.ids)
+            self.assertIn("ai-only", page.ids)
             self.assertEqual(page.tags.count("canvas"), 1)
             self.assertTrue({"tree-index.js", "tree.js", "tree.css"} <= set(page.links))
         self.assertLess(contents.tags.index("canvas"), contents.tags.index("main"))
@@ -201,13 +202,17 @@ class ExplorerTest(unittest.TestCase):
         self.database.write_text(DATABASE + """\
 $c <tag> $.
 syntax $a <tag> T $.
+$( AI generated: definitions are not proofs. $)
 df-base $a |- T $.
 $(
 =-=-=-=-
 More proofs
 =-=-=-=-
 $)
+$( AI
+   generated: this proof was submitted by an AI model. $)
 repeat $p |- T $= twice twice join $.
+$( Proof prepared with AI assistance. $)
 result $p |- T $= repeat base join $.
 """)
 
@@ -226,6 +231,7 @@ result $p |- T $= repeat base join $.
             "base", "other", "join", "twice", "syntax", "df-base", "repeat", "result"
         ])
         self.assertEqual(tree["kinds"], "AAATSDTT")
+        self.assertEqual(tree["aiProofs"], [7])
         self.assertEqual(tree["uses"], [2, 0, 3, 1, 0, 0, 1, 0])
         self.assertEqual(set(tree["axioms"]), {"1", "2", "3"})
         self.assertIn("<sample> & a forward reference to twice", tree["axioms"]["1"][1])
@@ -243,6 +249,7 @@ result $p |- T $= repeat base join $.
         preview = self.run_cli("explore", self.database, self.site, "--theorems", "1")
         self.assertEqual(preview.returncode, 0, preview.stderr)
         self.assertEqual(index()["uses"], [1, 0, 1, 0])
+        self.assertEqual(index()["aiProofs"], [])
         self.assertEqual(len(section(1)), 4)
         self.assertFalse((self.site / "tree-7.js").exists())
 

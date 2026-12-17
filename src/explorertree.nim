@@ -25,7 +25,7 @@ type TreeIndex* = object
   sections, axioms: JsonNode
   labels: seq[string]
   kinds: string
-  uses, sectionOf: seq[int]
+  uses, sectionOf, aiProofs: seq[int]
   # Retain formulas and references only for the section being written.
   statements: JsonNode
   sources: CountTable[int]
@@ -56,6 +56,10 @@ proc addStatement*(tree: var TreeIndex, outDir: string, a: Assertion,
   tree.kinds.add a.kind[0]
   tree.uses.add 0
   tree.sectionOf.add section.first
+  # The fork marks new submissions explicitly, sometimes across a line break.
+  # Older proofs crediting AI assistance do not carry this marker.
+  if a.kind == "Theorem" and "AI generated:" in a.comment.splitWhitespace().join(" "):
+    tree.aiProofs.add a.number
   let math = inference(ctx, a)
   if a.kind == "Axiom":
     let markup = synopsis(ctx, a.comment)
@@ -78,7 +82,8 @@ proc addStatement*(tree: var TreeIndex, outDir: string, a: Assertion,
 
 proc writeTree*(tree: TreeIndex, outDir: string) =
   let data = %*{"sections": tree.sections, "labels": tree.labels,
-    "kinds": tree.kinds, "uses": tree.uses, "axioms": tree.axioms}
+    "kinds": tree.kinds, "uses": tree.uses, "axioms": tree.axioms,
+    "aiProofs": tree.aiProofs}
   writeFile(outDir / "tree-index.js", "const treeData = " & $data & ";\n")
   writeFile(outDir / "tree.html", treeHtml)
   writeFile(outDir / "tree.css", treeCss)

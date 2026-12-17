@@ -64,8 +64,24 @@ svg {width:18px;height:18px;stroke:currentColor;fill:none;stroke-linecap:round;s
   font-size:14px;
 }
 button.pill:hover, label.pill:focus-within {border-color:#967542;background:#fffdf6}
-#grow {white-space:nowrap;margin-top:23px;gap:7px;padding:0 17px 0 13px;height:38px;color:#3d523e}
+#actions {width:fit-content;margin-top:23px}
+#grow {white-space:nowrap;gap:7px;padding:0 17px 0 13px;height:38px;color:#3d523e}
 #grow svg {width:16px;stroke-width:1}
+#ai-filter {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  width:fit-content;
+  min-height:36px;
+  margin:3px auto 0;
+  padding:0 6px;
+  color:#3d523e;
+  cursor:pointer;
+  pointer-events:auto;
+}
+#ai-only {width:16px;height:16px;margin:0;cursor:pointer;accent-color:#195c47}
+#ai-filter:has(:checked) {color:#165440;font-weight:600}
+#location #ai-filter {margin:7px 0 0;padding:0;min-height:28px}
 #tools,#controls {right:var(--gutter);display:flex;align-items:center;gap:11px}
 #tools {z-index:2}
 #finder {position:relative}
@@ -94,6 +110,9 @@ input:not(:placeholder-shown)+kbd {display:none}
 #key {display:grid;gap:10px;color:#474638;font:18px var(--book)}
 #key span {display:flex;align-items:center;gap:10px}
 #key svg {width:21px;height:21px}
+#ai-key svg {flex-shrink:0}
+#tree-view:not(:has(#ai-only:checked)) #ai-key,
+#tree-view:has(#ai-only:checked) #key span:not(#ai-key) {display:none}
 #controls {flex-direction:column;align-items:flex-end}
 #hint {font-size:16px}
 #hint b {padding:0 4px;font-weight:normal}
@@ -157,7 +176,7 @@ noscript {position:absolute;top:50%;left:10%}
   #tree-view {--gutter:18px}
   #masthead h1 {font-size:clamp(30px,4.7vw,42px);margin:14px 0 9px}
   #counts {font-size:16px}
-  #grow {margin-top:13px}
+  #actions {margin-top:13px}
   #key {font-size:16px;gap:6px}
   #key span {gap:6px}
 }
@@ -181,7 +200,9 @@ noscript {position:absolute;top:50%;left:10%}
   #masthead h1 {font-size:clamp(31px,7.4vw,45px);line-height:1}
   #masthead h1 br {display:none}
   #grow {height:34px;font-size:13px}
+  #ai-filter {font-size:13px;margin-top:0}
   #key {font-size:15px;gap:3px}
+  #ai-key {max-width:calc(100vw - 214px)}
   #controls .pill {height:38px}
   #controls button {width:30px}
   #location {max-width:calc(100vw - 112px);padding:10px 14px}
@@ -192,11 +213,12 @@ noscript {position:absolute;top:50%;left:10%}
 @media (max-height:530px) {
   #counts, #hint, #key {display:none}
   #masthead {bottom:var(--gutter)}
-  #grow {position:absolute;left:0;bottom:0;margin-top:3px}
+  #actions {position:absolute;left:0;bottom:0}
   #masthead h1 {font-size:26px}
   #location {max-height:65vh;overflow:auto}
 }
-@media (min-width:681px) and (min-height:531px) and (max-height:920px) and (max-aspect-ratio:17/10) {
+@media (min-width:681px) and (min-height:531px) and (max-aspect-ratio:31/20),
+       (min-width:681px) and (min-height:531px) and (max-height:920px) and (max-aspect-ratio:17/10) {
   #masthead {bottom:var(--gutter)}
-  #grow {position:absolute;left:0;bottom:115px}
+  #actions {position:absolute;left:0;bottom:115px}
 }

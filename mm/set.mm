@@ -314427,6 +314427,456 @@ $)
   $}
 
   ${
+    $d k A $.
+    $d k B $.
+    $d k C $.
+    $d k G $.
+    $d k ph $.
+    $d k .+ $.
+    gsummptsdif.b $e |- B = ( Base ` G ) $.
+    gsummptsdif.p $e |- .+ = ( +g ` G ) $.
+    gsummptsdif.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptsdif.a $e |- ( ph -> A e. Fin ) $.
+    gsummptsdif.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptsdif.c $e |- ( ph -> C C_ A ) $.
+    $( A finite sum in a commutative monoid over a set ` A ` splits into the
+       sums over a subset ` C ` and over its complement.  Compare ~
+       gsummptfidmsplit .  Ported from theorem "Finset.sum__sdiff" in Lean's
+       Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    gsummptsdif $p |- ( ph -> ( ( G gsum ( k e. ( A \ C ) |-> X ) ) .+ ( G
+        gsum ( k e. C |-> X ) ) ) = ( G gsum ( k e. A |-> X ) ) ) $=
+      ( cmpt cgsu co cdif wceq eqcomd cin disjdifr a1i cun wss gsummptfidmsplit
+      c0 undifr sylib ) AGFBHOPQGFBDRZHOPQGFDHOPQEQABCUJDEFGHIJKLMUJDUAUGSADBUB
+      UCAUJDUDZBADBUEUKBSNDBUHUITUFT $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k C $.
+    $d k G $.
+    $d k ph $.
+    $d k .+ $.
+    $d k .- $.
+    gsummptsdifsub.b $e |- B = ( Base ` G ) $.
+    gsummptsdifsub.p $e |- .+ = ( +g ` G ) $.
+    gsummptsdifsub.m $e |- .- = ( -g ` G ) $.
+    gsummptsdifsub.g $e |- ( ph -> G e. Abel ) $.
+    gsummptsdifsub.a $e |- ( ph -> A e. Fin ) $.
+    gsummptsdifsub.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptsdifsub.c $e |- ( ph -> C C_ A ) $.
+    $( A finite sum in an abelian group over the complement of a subset ` C
+       ` of ` A ` is the sum over ` A ` minus the sum over ` C ` .  Ported from
+       theorem "Finset.sum__sdiff__eq__sub" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptsdifsub $p |- ( ph -> ( G gsum ( k e. ( A \ C ) |-> X ) ) = ( (
+        G gsum ( k e. A |-> X ) ) .- ( G gsum ( k e. C |-> X ) ) ) ) $=
+      ( cmpt cgsu co wcel cdif wceq cabl ccmn ablcmn gsummptsdif cgrp wb ablgrp
+      syl ralrimiva gsummptcl cfn ssfi syl2anc wral ssralv sylc difss grpsubadd
+      wss a1i syl13anc mpbird eqcomd ) AGFBIQRSZGFDIQRSZHSZGFBDUAZIQRSZAVHVJUBZ
+      VJVGESVFUBZABCDEFGIJKAGUCTZGUDTMGUEUJZNOPUFAGUGTZVFCTVGCTVJCTVKVLUHAVMVOM
+      GUIUJACFGBIJVNNAICTZFBOUKZULACFGDIJVNABUMTZDBVAZDUMTNPBDUNUOAVSVPFBUPZVPF
+      DUPPVQVPFDBUQURULACFGVIIJVNAVRVIBVAZVIUMTNWAABDUSVBZBVIUNUOAWAVTVPFVIUPWB
+      VQVPFVIBUQURULCEGHVFVGVJJKLUTVCVDVE $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k Y $.
+    $d k ph $.
+    $d k .+ $.
+    $d k .- $.
+    gsummptdifsnsub.b $e |- B = ( Base ` G ) $.
+    gsummptdifsnsub.p $e |- .+ = ( +g ` G ) $.
+    gsummptdifsnsub.m $e |- .- = ( -g ` G ) $.
+    gsummptdifsnsub.g $e |- ( ph -> G e. Abel ) $.
+    gsummptdifsnsub.a $e |- ( ph -> A e. Fin ) $.
+    gsummptdifsnsub.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptdifsnsub.n $e |- ( ph -> M e. A ) $.
+    gsummptdifsnsub.y $e |- ( ph -> Y e. B ) $.
+    gsummptdifsnsub.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    $( Removing an index ` M ` from a finite sum in an abelian group
+       subtracts its term.  Compare ~ gsumdifsnd .  Ported from theorem
+       "Finset.sum__erase__eq__sub" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptdifsnsub $p |- ( ph -> ( G gsum ( k e. ( A \ { M } ) |-> X ) ) =
+        ( ( G gsum ( k e. A |-> X ) ) .- Y ) ) $=
+      ( co csn cdif cmpt cgsu snssd gsummptsdifsub ccmn wcel cmnd ablcmn cmnmnd
+      cabl syl gsumsnd oveq2d eqtrd ) AFEBGUAZUBIUCUDTFEBIUCUDTZFEUQIUCUDTZHTUR
+      JHTABCUQDEFHIKLMNOPAGBQUEUFAUSJURHAICJEFGBKAFUGUHZFUIUHAFULUHUTNFUJUMFUKU
+      MQRSUNUOUP $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k M $.
+    $d k Y $.
+    $d k ph $.
+    $d k .+ $.
+    gsummptsnadd.b $e |- B = ( Base ` G ) $.
+    gsummptsnadd.p $e |- .+ = ( +g ` G ) $.
+    gsummptsnadd.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptsnadd.a $e |- ( ph -> A e. Fin ) $.
+    gsummptsnadd.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptsnadd.n $e |- ( ph -> M e. A ) $.
+    gsummptsnadd.y $e |- ( ph -> Y e. B ) $.
+    gsummptsnadd.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    $( A finite sum in a commutative monoid is the term at an index ` M `
+       plus the sum over the other indices.  Compare ~ gsumdifsnd , which adds
+       the term on the right.  Ported from theorem "Finset.add__sum__erase" in
+       Lean's Mathlib (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    gsummptsnadd $p |- ( ph -> ( Y .+ ( G gsum ( k e. ( A \ { M } ) |-> X )
+        ) ) = ( G gsum ( k e. A |-> X ) ) ) $=
+      ( cmpt co wcel csn cdif cgsu ccmn wceq cfn wss a1i ssfi syl2anc ralrimiva
+      difss wral ssralv sylc gsummptcl cmncom syl3anc cmnmnd syl gsumsnd oveq2d
+      cmnd eqtr4d snssd gsummptsdif eqtrd ) AIFEBGUAZUBZHRUCSZDSZVJFEVHHRUCSZDS
+      ZFEBHRUCSAVKVJIDSZVMAFUDTZICTVJCTVKVNUELPACEFVIHJLABUFTVIBUGZVIUFTMVPABVH
+      ULUHZBVIUIUJAVPHCTZEBUMVREVIUMVQAVREBNUKVREVIBUNUOUPCDFIVJJKUQURAVLIVJDAH
+      CIEFGBJAVOFVCTLFUSUTOPQVAVBVDABCVHDEFHJKLMNAGBOVEVFVG $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k S $.
+    $d k ph $.
+    $d k .+ $.
+    gsummptindif.b $e |- B = ( Base ` G ) $.
+    gsummptindif.p $e |- .+ = ( +g ` G ) $.
+    gsummptindif.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptindif.a $e |- ( ph -> A e. Fin ) $.
+    gsummptindif.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    $( A finite sum in a commutative monoid is the sum over the indices in `
+       S ` plus the sum over the indices not in ` S ` .  Ported from theorem
+       "Finset.sum__filter__add__sum__filter__not" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptindif $p |- ( ph -> ( ( G gsum ( k e. ( A i^i S ) |-> X ) ) .+ (
+        G gsum ( k e. ( A \ S ) |-> X ) ) ) = ( G gsum ( k e. A |-> X ) ) ) $=
+      ( cmpt cgsu co cin cdif wceq a1i c0 inindif cun inundif gsummptfidmsplit
+      eqcomi eqcomd ) AGFBHNOPGFBEQZHNOPGFBERZHNOPDPABCUHUIDFGHIJKLMUHUIQUASABE
+      UBTBUHUIUCZSAUJBBEUDUFTUEUG $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k S $.
+    $d k ph $.
+    $d k .+ $.
+    gsummptifsplit.b $e |- B = ( Base ` G ) $.
+    gsummptifsplit.p $e |- .+ = ( +g ` G ) $.
+    gsummptifsplit.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptifsplit.a $e |- ( ph -> A e. Fin ) $.
+    gsummptifsplit.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptifsplit.f $e |- ( ( ph /\ k e. A ) -> Y e. B ) $.
+    $( A finite sum in a commutative monoid of a conditional term splits
+       into the sum of the first branch over the indices in ` S ` and the sum
+       of the second branch over the other indices.  Ported from theorem
+       "Finset.sum__ite" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Piecewise).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptifsplit $p |- ( ph -> ( G gsum ( k e. A |-> if ( k e. S , X , Y
+        ) ) ) = ( ( G gsum ( k e. ( A i^i S ) |-> X ) ) .+ ( G gsum ( k e. ( A
+        \ S ) |-> Y ) ) ) ) $=
+      ( wcel cmpt cgsu co syl cin cv cif cdif wa ifcl syl2anc gsummptindif wceq
+      simpr elinel2 iftrue mpteq2dva oveq2d wn eldifn iffalse oveq12d eqtr3d )
+      AGFBEUAZFUBZEPZHIUCZQZRSZGFBEUDZVCQZRSZDSGFBVCQRSGFUTHQZRSZGFVFIQZRSZDSAB
+      CDEFGVCJKLMAVABPUEHCPICPVCCPNOVBHICUFUGUHAVEVJVHVLDAVDVIGRAFUTVCHAVAUTPZU
+      EZVBVCHUIVNVMVBAVMUJVABEUKTVBHIULTUMUNAVGVKGRAFVFVCIAVAVFPZUEZVBUOZVCIUIV
+      PVOVQAVOUJVABEUPTVBHIUQTUMUNURUS $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k G $.
+    $d k S $.
+    $d k ph $.
+    $d k .0. $.
+    gsummptifres.b $e |- B = ( Base ` G ) $.
+    gsummptifres.z $e |- .0. = ( 0g ` G ) $.
+    gsummptifres.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptifres.a $e |- ( ph -> A e. Fin ) $.
+    gsummptifres.e $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    $( A finite sum in a commutative monoid whose terms are zero outside ` S
+       ` is the sum over the indices in ` S ` .  Ported from theorem
+       "Finset.sum__ite__mem" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Piecewise).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptifres $p |- ( ph -> ( G gsum ( k e. A |-> if ( k e. S , X , .0.
+        ) ) ) = ( G gsum ( k e. ( A i^i S ) |-> X ) ) ) $=
+      ( wcel cmpt cgsu co syl cfn syl2anc cv cif cin cplusg cdif eqid cmnd ccmn
+      cfv cmnmnd mndidcl adantr gsummptifsplit wceq diffi gsumz eqtrd wss inss1
+      oveq2d a1i ssfi wral ralrimiva ssralv sylc gsummptcl mndrid ) AFEBEUAZDNG
+      HUBOPQZFEBDUCZGOPQZHFUDUIZQZVLAVJVLFEBDUEZHOPQZVMQVNABCVMDEFGHIVMUFZKLMAH
+      CNZVIBNAFUGNZVRAFUHNVSKFUJRZCFHIJUKRULUMAVPHVLVMAVSVOSNZVPHUNVTABSNZWALBD
+      UORVOEFSHJUPTUTUQAVSVLCNVNVLUNVTACEFVKGIKAWBVKBURZVKSNLWCABDUSVAZBVKVBTAW
+      CGCNZEBVCWEEVKVCWDAWEEBMVDWEEVKBVEVFVGCVMFVLHIVQJVHTUQ $.
+  $}
+
+  ${
+    $d k A $.
+    $d k R $.
+    $d k S $.
+    $d k ph $.
+    $d k .0. $.
+    $d k .1. $.
+    $d k .x. $.
+    gsummptboole.z $e |- .0. = ( 0g ` R ) $.
+    gsummptboole.u $e |- .1. = ( 1r ` R ) $.
+    gsummptboole.x $e |- .x. = ( .g ` R ) $.
+    gsummptboole.r $e |- ( ph -> R e. Ring ) $.
+    gsummptboole.a $e |- ( ph -> A e. Fin ) $.
+    $( A finite sum in a ring of terms equal to one on ` S ` and zero
+       elsewhere is the number of indices in ` S ` , as a multiple of one.
+       Ported from theorem "Finset.sum__boole" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Ring.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptboole $p |- ( ph -> ( R gsum ( k e. A |-> if ( k e. S , .1. ,
+        .0. ) ) ) = ( ( # ` ( A i^i S ) ) .x. .1. ) ) $=
+      ( wcel cmpt cgsu co cfv syl cfn cv cif cin chash cbs crg ringcmn ringidcl
+      eqid ccmn adantr gsummptifres cmnd wceq ringmnd gsumconst syl3anc eqtrd
+      infi ) ACGBGUAZDNFHUBOPQCGBDUCZFOPQZVAUDRFEQZABCUERZDGCFHVDUIZIACUFNZCUJN
+      LCUGSMAFVDNZUTBNAVFVGLVDCFVEJUHSZUKULACUMNZVATNZVGVBVCUNAVFVILCUOSABTNVJM
+      BDUSSVHVAVDEGCFVEKUPUQUR $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k C $.
+    $d k M $.
+    $d k ph $.
+    $d k .<_ $.
+    $d k .0. $.
+    gsummptssle.b $e |- B = ( Base ` M ) $.
+    gsummptssle.l $e |- .<_ = ( le ` M ) $.
+    gsummptssle.z $e |- .0. = ( 0g ` M ) $.
+    gsummptssle.m $e |- ( ph -> M e. oMnd ) $.
+    gsummptssle.n $e |- ( ph -> M e. CMnd ) $.
+    gsummptssle.a $e |- ( ph -> A e. Fin ) $.
+    gsummptssle.x $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptssle.c $e |- ( ph -> C C_ A ) $.
+    gsummptssle.h $e |- ( ( ph /\ k e. ( A \ C ) ) -> .0. .<_ X ) $.
+    $( In an ordered commutative monoid, a finite sum over a subset ` C ` of
+       ` A ` is at most the sum over ` A ` , if the terms outside ` C ` are
+       nonnegative.  Compare ~ gsumge0 .  Ported from theorem
+       "Finset.sum__le__sum__of__subset__of__nonneg" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptssle $p |- ( ph -> ( M gsum ( k e. C |-> X ) ) .<_ ( M gsum ( k
+        e. A |-> X ) ) ) $=
+      ( co wcel cmpt cgsu cdif cplusg cfv cmnd wceq omndmnd syl cfn wss syl2anc
+      comnd ssfi wral ralrimiva ssralv sylc gsummptcl eqid mndlid mndidcl difss
+      wbr diffi cv eldifi sylan2 gsumge0 omndadd syl131anc eqbrtrrd gsummptsdif
+      a1i breqtrd ) AGEDHUAUBSZGEBDUCZHUAUBSZVPGUDUEZSZGEBHUAUBSFAIVPVSSZVPVTFA
+      GUFTZVPCTZWAVPUGAGUMTZWBMGUHUIZACEGDHJNABUJTZDBUKZDUJTOQBDUNULAWGHCTZEBUO
+      ZWHEDUOQAWHEBPUPZWHEDBUQURUSZCVSGVPIJVSUTZLVAULAWDICTZVRCTWCIVRFVDWAVTFVD
+      MAWBWMWECGIJLVBUIACEGVQHJNAWFVQBUKZVQUJTZOWNABDVCVNZBVQUNULAWNWIWHEVQUOWP
+      WJWHEVQBUQURUSWKAVQCEFGHIJKLMNAWFWOOBDVEUIEVFZVQTAWQBTWHWQBDVGPVHRVICVSFG
+      IVRVPJKWLVJVKVLABCDVSEGHJWLNOPQVMVO $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k C $.
+    $d k M $.
+    $d k ph $.
+    $d k .<_ $.
+    $d k .0. $.
+    gsummptssge.b $e |- B = ( Base ` M ) $.
+    gsummptssge.l $e |- .<_ = ( le ` M ) $.
+    gsummptssge.z $e |- .0. = ( 0g ` M ) $.
+    gsummptssge.m $e |- ( ph -> M e. oMnd ) $.
+    gsummptssge.n $e |- ( ph -> M e. CMnd ) $.
+    gsummptssge.a $e |- ( ph -> A e. Fin ) $.
+    gsummptssge.x $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptssge.c $e |- ( ph -> C C_ A ) $.
+    gsummptssge.h $e |- ( ( ph /\ k e. ( A \ C ) ) -> X .<_ .0. ) $.
+    $( In an ordered commutative monoid, a finite sum over ` A ` is at most
+       the sum over a subset ` C ` , if the terms outside ` C ` are
+       nonpositive.  Compare ~ gsumle0 .  Ported from theorem
+       "Finset.sum__le__sum__of__subset__of__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptssge $p |- ( ph -> ( M gsum ( k e. A |-> X ) ) .<_ ( M gsum ( k
+        e. C |-> X ) ) ) $=
+      ( co wcel cdif cmpt cgsu cfv eqid gsummptsdif comnd wbr cfn wss difss a1i
+      cplusg ssfi syl2anc wral ralrimiva ssralv sylc gsummptcl cmnd omndmnd syl
+      mndidcl diffi eldifi sylan2 gsumle0 omndadd syl131anc wceq mndlid breqtrd
+      cv eqbrtrrd ) AGEBDUAZHUBUCSZGEDHUBUCSZGUMUDZSZGEBHUBUCSVRFABCDVSEGHJVSUE
+      ZNOPQUFAVTIVRVSSZVRFAGUGTZVQCTICTZVRCTZVQIFUHVTWBFUHMACEGVPHJNABUITZVPBUJ
+      ZVPUITZOWGABDUKULZBVPUNUOAWGHCTZEBUPZWJEVPUPWIAWJEBPUQZWJEVPBURUSUTAGVATZ
+      WDAWCWMMGVBVCZCGIJLVDVCACEGDHJNAWFDBUJZDUITOQBDUNUOAWOWKWJEDUPQWLWJEDBURU
+      SUTZAVPCEFGHIJKLMNAWFWHOBDVEVCEVNZVPTAWQBTWJWQBDVFPVGRVHCVSFGVQIVRJKWAVIV
+      JAWMWEWBVRVKWNWPCVSGVRIJWALVLUOVMVO $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k I $.
+    $d k M $.
+    $d k Y $.
+    $d k ph $.
+    $d k .<_ $.
+    $d k .0. $.
+    gsummptsnle.b $e |- B = ( Base ` M ) $.
+    gsummptsnle.l $e |- .<_ = ( le ` M ) $.
+    gsummptsnle.z $e |- .0. = ( 0g ` M ) $.
+    gsummptsnle.m $e |- ( ph -> M e. oMnd ) $.
+    gsummptsnle.n $e |- ( ph -> M e. CMnd ) $.
+    gsummptsnle.a $e |- ( ph -> A e. Fin ) $.
+    gsummptsnle.x $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptsnle.h $e |- ( ( ph /\ k e. A ) -> .0. .<_ X ) $.
+    gsummptsnle.i $e |- ( ph -> I e. A ) $.
+    gsummptsnle.y $e |- ( ph -> Y e. B ) $.
+    gsummptsnle.s $e |- ( ( ph /\ k = I ) -> X = Y ) $.
+    $( In an ordered commutative monoid, a term of a finite sum of
+       nonnegative terms is at most the sum.  Ported from theorem
+       "Finset.single__le__sum" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsummptsnle $p |- ( ph -> Y .<_ ( M gsum ( k e. A |-> X ) ) ) $=
+      ( csn cmpt cgsu comnd wcel cmnd omndmnd syl gsumsnd snssd cdif wbr eldifi
+      co cv sylan2 gsummptssle eqbrtrrd ) AGDEUBZHUCUDUOIGDBHUCUDUOFAHCIDGEBKAG
+      UEUFGUGUFNGUHUISTUAUJABCUTDFGHJKLMNOPQAEBSUKDUPZBUTULUFAVABUFJHFUMVABUTUN
+      RUQURUS $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k R $.
+    $d k U $.
+    $d k V $.
+    $d k Y $.
+    $d k ph $.
+    $d k ./ $.
+    $d k .0. $.
+    gsummptdivr.b $e |- B = ( Base ` R ) $.
+    gsummptdivr.z $e |- .0. = ( 0g ` R ) $.
+    gsummptdivr.u $e |- U = ( Unit ` R ) $.
+    gsummptdivr.d $e |- ./ = ( /r ` R ) $.
+    gsummptdivr.r $e |- ( ph -> R e. Ring ) $.
+    gsummptdivr.a $e |- ( ph -> A e. V ) $.
+    gsummptdivr.y $e |- ( ph -> Y e. U ) $.
+    gsummptdivr.x $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gsummptdivr.n $e |- ( ph -> ( k e. A |-> X ) finSupp .0. ) $.
+    $( Dividing a finite sum in a ring by a unit divides each term.  Compare
+       ~ gsummulc1 .  Ported from theorem "Finset.sum__div" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Field).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gsummptdivr $p |- ( ph -> ( ( R gsum ( k e. A |-> X ) ) ./ Y ) = ( R
+        gsum ( k e. A |-> ( X ./ Y ) ) ) ) $=
+      ( cmpt cgsu co cinvr cfv cmulr wcel wceq crg ccmn ringcmn syl eqid gsumcl
+      fmptd dvrval syl2anc cv adantr mpteq2dva oveq2d ringinvcl gsummulc1 eqtrd
+      wa eqtr4d ) AEGBIUAZUBUCZJDUCZVHJEUDUEZUEZEUFUEZUCZEGBIJDUCZUAZUBUCZAVHCU
+      GJFUGZVIVMUHABCVGEHKLMAEUIUGZEUJUGPEUKULQAGBICVGSVGUMUOTUNRCDEVLFVJVHJLVL
+      UMZNVJUMZOUPUQAVPEGBIVKVLUCZUAZUBUCVMAVOWBEUBAGBVNWAAGURBUGZVEICUGVQVNWAU
+      HSAVQWCRUSCDEVLFVJIJLVSNVTOUPUQUTVAABCEVLGHIVKKLMVSPQAVRVQVKCUGPRCEFVJJNV
+      TLVBUQSTVCVDVF $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k C $.
+    $d k G $.
+    $d k ph $.
+    $d k .+ $.
+    gsummptunin.b $e |- B = ( Base ` G ) $.
+    gsummptunin.p $e |- .+ = ( +g ` G ) $.
+    gsummptunin.g $e |- ( ph -> G e. CMnd ) $.
+    gsummptunin.a $e |- ( ph -> A e. Fin ) $.
+    gsummptunin.c $e |- ( ph -> C e. Fin ) $.
+    gsummptunin.e $e |- ( ( ph /\ k e. ( A u. C ) ) -> X e. B ) $.
+    $( The sum over a union plus the sum over the intersection of two finite
+       index sets is the sum of the sums over the two sets.  This is the
+       additive form of Mathlib's product lemma for a union and an intersection
+       in Finset.Basic.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gsummptunin $p |- ( ph -> ( ( G gsum ( k e. ( A u. C ) |-> X ) ) .+ ( G
+        gsum ( k e. ( A i^i C ) |-> X ) ) ) = ( ( G gsum ( k e. A |-> X ) ) .+
+        ( G gsum ( k e. C |-> X ) ) ) ) $=
+      ( cmpt cgsu co cfn wcel wceq cun cin cdif unfi syl2anc disjdif a1i undif2
+      c0 eqcomi gsummptfidmsplit incom mpteq1 ax-mp oveq2i oveq12d elun1 sylan2
+      ccmn cv ralrimiva gsummptcl difss ssfi wral elun2 ssralv sylc inss1 cmn32
+      wss syl13anc eqtrd cmnd cmnmnd syl mndass gsummptindif oveq2d ) AGFBDUAZH
+      OPQZGFBDUBZHOZPQZEQZGFBHOPQZGFDBUBZHOZPQZGFDBUCZHOPQZEQZEQZWFGFDHOPQZEQAW
+      EWFWIEQWKEQZWMAWEWFWKEQZWIEQZWOAWAWPWDWIEAVTCBWJEFGHIJKABRSDRSZVTRSLMBDUD
+      UENBWJUBUITABDUFUGVTBWJUAZTAWSVTBDUHUJUGUKWDWITAWCWHGPWBWGTWCWHTBDULFWBWG
+      HUMUNUOUGUPAGUSSZWFCSZWKCSZWICSZWQWOTKACFGBHIKLAHCSZFBFUTZBSAXEVTSZXDXEBD
+      UQNURVAVBZACFGWJHIKAWRWJDVKZWJRSMXHADBVCUGZDWJVDUEAXHXDFDVEZXDFWJVEXIAXDF
+      DXEDSAXFXDXEDBVFNURZVAZXDFWJDVGVHVBZACFGWGHIKAWRWGDVKZWGRSMXNADBVIUGZDWGV
+      DUEAXNXJXDFWGVEXOXLXDFWGDVGVHVBZCEGWFWKWIIJVJVLVMAGVNSZXAXCXBWOWMTAWTXQKG
+      VOVPXGXPXMCEGWFWIWKIJVQVLVMAWLWNWFEADCEBFGHIJKMXKVRVSVM $.
+  $}
+
+  ${
     $d x y z A $.  $d x y z .|| $.  $d x y E $.  $d x y z R $.  $d z S $.
     subrgdvds.1 $e |- S = ( R |`s A ) $.
     subrgdvds.2 $e |- .|| = ( ||r ` R ) $.

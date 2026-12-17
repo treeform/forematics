@@ -122182,6 +122182,58 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x R $.
+    $d x W $.
+    $( A quotient set is dominated by the set it is formed from.  Uses the
+       axiom of choice through ~ fnrndomg .  Ported from theorem
+       "Cardinal.mk__quot__le" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qsdomg $p |- ( ( A e. V /\ R e. W ) -> ( A /. R ) ~<_ A ) $=
+      ( vx wcel wa cqs cec cmpt crn cdom dfqs2 wfn wbr cvv wral ecexg ralrimivw
+      cv eqid fnmpt syl fnrndomg imp sylan2 eqbrtrid ) ACFZBDFZGABHEAETZBIZJZKZ
+      ALEABMUIUHULANZUMALOZUIUKPFZEAQUNUIUPEAUJDBRSEAUKULPULUAUBUCUHUNUOACULUDU
+      EUFUG $.
+  $}
+
+  ${
+    $( A subclass of the image of a set under a function is dominated by
+       that set.  Compare ~ imadomg .  Ported from theorem
+       "Cardinal.mk__subset__ge__of__subset__image" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ssimadom $p |- ( ( Fun F /\ A e. V /\ C C_ ( F " A ) ) -> C ~<_ A ) $=
+      ( wfun wcel cima wss w3a cdom wbr cvv funimaexg 3adant3 simp3 ssdomg sylc
+      imadomg impcom domtr syl2anc ) CEZADFZBCAGZHZIZBUDJKZUDAJKZBAJKUFUDLFZUEU
+      GUBUCUIUECADMNUBUCUEOBUDLPQUBUCUHUEUCUBUHADCRSNBUDATUA $.
+  $}
+
+  ${
+    $( A subclass of the range of a function is dominated by its preimage.
+       Compare ~ ssimadom .  Ported from theorem
+       "Cardinal.mk__preimage__of__subset__range" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rncnvimadom $p |- ( ( Fun F /\ F e. V /\ C C_ ran F ) -> C ~<_ ( `' F "
+        C ) ) $=
+      ( wfun wcel crn wss w3a ccnv cima cvv cdom simp1 simp2 cnvexg imaexg wceq
+      wbr syl cin funimacnv simp3 dfss2 sylib eqtrd eqimss2 ssimadom syl3anc )
+      BDZBCEZABFZGZHZUIBIZAJZKEZABUOJZGZAUOLRUIUJULMZUMUNKEZUPUMUJUTUIUJULNBCOS
+      UNAKPSUMUQAQURUMUQAUKTZAUMUIUQVAQUSABUASUMULVAAQUIUJULUBAUKUCUDUEAUQUFSUO
+      ABKUGUH $.
+  $}
+
+  ${
     $d f g x y z A $.  $d f g y z B $.  $d f g x y z C $.  $d f y z T $.
     $d f ph $.
     iunfo.1 $e |- T = U_ x e. A ( { x } X. B ) $.

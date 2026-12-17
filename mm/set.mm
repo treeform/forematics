@@ -212444,6 +212444,53 @@ $)
       VJCCLNVGCVGCCUOUPUQVGVICCLABCDURUSUTVAVCVD $.
   $}
 
+  ${
+    $d z N $.
+    $d z S $.
+    minprmfctlediv.hs $e |- S = { z e. Prime | z || N } $.
+    $( The least prime factor of an integer greater than 1 that is not prime
+       is at most the cofactor.  Ported from theorem "Nat.minFac__le__div" in
+       Lean's Mathlib (Mathlib.Data.Nat.Prime.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    minprmfctlediv $p |- ( ( N e. ( ZZ>= ` 2 ) /\ -. N e. Prime ) -> inf (
+        S , RR , < ) <_ ( N / inf ( S , RR , < ) ) ) $=
+      ( c2 cuz cfv wcel cprime wa cz clt co cdvds wbr syl c1 wb syl3anc mpbid
+      wn cr cinf cdiv cle simpl eluzelz minprmfctdvds cc0 cn minprmfctprm prmnn
+      wne nnzd nnne0d dvdsval2 simpr minprmfctlt cmul nnred mullidd breq1d 1red
+      recnd zred nnrpd ltmuldivd bitr3d jca eluz2b1 biimpri divconjdvds syl2anc
+      minprmfctle ) CEFGZHZCIHUAZJZCKHZCBUBLUCZUDMZVOHZWACNOZVTWAUEOVRVPVSVPVQU
+      FZECUGPZVRWAKHZQWALOZJZWBVRWFWGVRVTCNOZWFVRVPWIWDABCDUHPZVRVTKHVTUIUMZVSW
+      IWFRVRVTVRVTIHZVTUJHVRVPWLWDABCDUKPVTULPZUNVRVTWMUOZWEVTCUPSTVRVTCLOZWGVR
+      VQWOVPVQUQVRVPVQWORWDABCDURPTVRQVTUSMZCLOWOWGVRWPVTCLVRVTVRVTVRVTWMUTVDVA
+      VBVRQCVTVRVCVRCWEVEVRVTWMVFVGVHTVIWBWHWAVJVKPVRWIWKWCWJWNVTCVLVMABWACDVNS
+      $.
+  $}
+
+  ${
+    $d z N $.
+    $d z S $.
+    minprmfctsqle.hs $e |- S = { z e. Prime | z || N } $.
+    $( The square of the least prime factor of an integer greater than 1
+       that is not prime is at most the integer.  Ported from theorem
+       "Nat.minFac__sq__le__self" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minprmfctsqle $p |- ( ( N e. ( ZZ>= ` 2 ) /\ -. N e. Prime ) -> ( inf (
+        S , RR , < ) ^ 2 ) <_ N ) $=
+      ( c2 cuz cfv wcel cprime wn wa cr clt cinf cexp co cmul cle syl wbr simpl
+      cn minprmfctprm prmnn nnred recnd sqvald cdiv minprmfctlediv eluzelz zred
+      cz nnrpd lemuldivd mpbird eqbrtrd ) CEFGHZCIHJZKZBLMNZEOPUTUTQPZCRUSUTUSU
+      TUSUTUSUTIHZUTUBHUSUQVBUQURUAZABCDUCSUTUDSZUEZUFUGUSVACRTUTCUTUHPRTABCDUI
+      USUTCUTVEUSCUSUQCULHVCECUJSUKUSUTVDUMUNUOUP $.
+  $}
+
   $( Either ` A / ( A gcd B ) ` is odd or ` B / ( A gcd B ) ` is odd.
      (Contributed by Scott Fenton, 19-Apr-2014.) $)
   divgcdodd $p |- ( ( A e. NN /\ B e. NN ) ->

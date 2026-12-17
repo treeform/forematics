@@ -411776,6 +411776,283 @@ $)
   $}
 
   ${
+    unitnmgt0.n $e |- N = ( norm ` R ) $.
+    unitnmgt0.u $e |- U = ( Unit ` R ) $.
+    $( The norm of a unit of a nonzero normed ring is positive.  Compare ~
+       unitnmn0 .  Ported from theorem "Units.norm__pos" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitnmgt0 $p |- ( ( R e. NrmRing /\ R e. NzRing /\ A e. U ) -> 0 < ( N
+        ` A ) ) $=
+      ( cnrg wcel cnzr w3a c0g cfv wne cc0 clt wbr simp2 eqid syl2anc syl simp3
+      nzrunit cngp cbs wb simp1 nrgngp unitcl nmgt0 mpbid ) BGHZBIHZACHZJZABKLZ
+      MZNADLOPZUNULUMUPUKULUMQUKULUMUAZABCUOFUORZUBSUNBUCHZABUDLZHZUPUQUEUNUKUT
+      UKULUMUFBUGTUNUMVBURVABCAVARZFUHTABDVAUOVCEUSUISUJ $.
+  $}
+
+  ${
+    nmexpneg.x $e |- X = ( Base ` R ) $.
+    nmexpneg.n $e |- N = ( norm ` R ) $.
+    nmexpneg.i $e |- I = ( invg ` R ) $.
+    nmexpneg.e $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( The norm of a power of the negative of an element of a nonzero normed
+       ring equals the norm of the power of the element.  Mathlib does not need
+       the ring to be nonzero.  Compare ~ nmexp and ~ nminv .  Ported from
+       theorem "norm__neg__pow" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmexpneg $p |- ( ( ( R e. NrmRing /\ R e. NzRing ) /\ ( M e. NN0 /\ A
+        e. X ) ) -> ( N ` ( M .^ ( I ` A ) ) ) = ( N ` ( M .^ A ) ) ) $=
+      ( wcel wa cfv co cexp wceq syl syl2anc nmexp cnrg cn0 simpl simprl simpld
+      cnzr cgrp cngp nrgngp ngpgrp simprr grpinvcl syl12anc nminv oveq1d eqtr4d
+      eqtrd ) BUALZBUFLZMZEUBLZAGLZMZMZEADNZCOFNZAFNZEPOZEACOFNVDVFVEFNZEPOZVHV
+      DUTVAVEGLZVFVJQUTVCUCZUTVAVBUDVDBUGLZVBVKVDBUHLZVMVDURVNVDURUSVLUEBUIRZBU
+      JRUTVAVBUKZGBDAHJULSVEBCEFGHIKTUMVDVIVGEPVDVNVBVIVGQVOVPABDFGHIJUNSUOUQAB
+      CEFGHIKTUP $.
+  $}
+
+  ${
+    nmmulle.x $e |- X = ( Base ` R ) $.
+    nmmulle.n $e |- N = ( norm ` R ) $.
+    nmmulle.t $e |- .x. = ( .r ` R ) $.
+    nmmulle.r $e |- ( ph -> R e. NrmRing ) $.
+    nmmulle.a $e |- ( ph -> A e. X ) $.
+    nmmulle.b $e |- ( ph -> B e. X ) $.
+    nmmulle.s $e |- ( ph -> S e. RR ) $.
+    nmmulle.v $e |- ( ph -> T e. RR ) $.
+    nmmulle.1 $e |- ( ph -> ( N ` A ) <_ S ) $.
+    nmmulle.2 $e |- ( ph -> ( N ` B ) <_ T ) $.
+    $( The norm of a product in a normed ring, with bounds on the norms of
+       the factors.  Compare ~ nmmul and ~ nmtrile .  Ported from theorem
+       "norm__mul__le__of__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmmulle $p |- ( ph -> ( N ` ( A .x. B ) ) <_ ( S x. T ) ) $=
+      ( wcel co cfv cmul cle cnrg wceq nmmul syl3anc cngp cr nrgngp syl syl2anc
+      nmcl cc0 wbr nmge0 lemul12ad eqbrtrd ) ABCGUAHUBZBHUBZCHUBZUCUAZEFUCUAUDA
+      DUETZBITZCITZUTVCUFMNOBCDGHIJKLUGUHAVAEVBFADUITZVEVAUJTAVDVGMDUKULZNBDHIJ
+      KUNUMPAVGVFVBUJTVHOCDHIJKUNUMQAVGVEUOVAUDUPVHNBDHIJKUQUMAVGVFUOVBUDUPVHOC
+      DHIJKUQUMRSURUS $.
+  $}
+
+  ${
+    nmsubmulle.x $e |- X = ( Base ` R ) $.
+    nmsubmulle.n $e |- N = ( norm ` R ) $.
+    nmsubmulle.t $e |- .x. = ( .r ` R ) $.
+    nmsubmulle.m $e |- .- = ( -g ` R ) $.
+    nmsubmulle.o $e |- .1. = ( 1r ` R ) $.
+    $( A bound for the norm of ` ( C .- ( A .x. B ) ) ` in a normed ring
+       when the norm of ` A ` is at most one.  Compare ~ nmtri2 .  Ported from
+       theorem "norm__sub__mul__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmsubmulle $p |- ( ( R e. NrmRing /\ ( A e. X /\ B e. X /\ C e. X ) /\
+        ( N ` A ) <_ 1 ) -> ( N ` ( C .- ( A .x. B ) ) ) <_ ( ( N ` ( C .- A )
+        ) + ( N ` ( .1. .- B ) ) ) ) $=
+      ( wcel cfv cle co syl3anc syl2anc cnrg w3a c1 wbr caddc cngp simp1 nrgngp
+      cr syl cgrp crg nrgring ringgrp simp3d simp1d simp2d ringcl grpsubcl nmcl
+      simp2 ringidcl readdcld cplusg ringsubdi wceq ringridm oveq1d oveq2d eqid
+      eqtrd grpnpncan syl13anc fveq2d nmtri eqbrtrrd cmul nmmul cc0 nmge0 simp3
+      1red lemul1ad recnd mullidd breqtrd eqbrtrd leadd2d mpbid letrd ) DUAOZAI
+      OZBIOZCIOZUBZAHPZUCQUDZUBZCABERZGRZHPZCAGRZHPZAFBGRZERZHPZUERZXCXDHPZUERZ
+      WRDUFOZWTIOZXAUIOWRWKXJWKWOWQUGZDUHUJZWRDUKOZWNWSIOZXKWRDULOZXNWRWKXPXLDU
+      MUJZDUNUJZWRWLWMWNWKWOWQVAZUOZWRXPWLWMXOXQWRWLWMWNXSUPZWRWLWMWNXSUQZIDEAB
+      JLURSZIDGCWSJMUSSWTDHIJKUTTWRXCXFWRXJXBIOZXCUIOXMWRXNWNWLYDXRXTYAIDGCAJMU
+      SSZXBDHIJKUTTZWRXJXEIOZXFUIOXMWRXPWLXDIOZYGXQYAWRXNFIOZWMYHXRWRXPYIXQIDFJ
+      NVBUJZYBIDGFBJMUSSZIDEAXDJLURSZXEDHIJKUTTZVCWRXCXHYFWRXJYHXHUIOXMYKXDDHIJ
+      KUTTZVCWRXBXEDVDPZRZHPZXAXGQWRYPWTHWRYPXBAWSGRZYORZWTWRXEYRXBYOWRXEAFERZW
+      SGRYRWRIDEGAFBJLMXQYAYJYBVEWRYTAWSGWRXPWLYTAVFXQYAIDEFAJLNVGTVHVKVIWRXNWN
+      WLXOYSWTVFXRXTYAYCIYODGCAWSJYOVJZMVLVMVKVNWRXJYDYGYQXGQUDXMYEYLXBXEYODHIJ
+      KUUAVOSVPWRXFXHQUDXGXIQUDWRXFWPXHVQRZXHQWRWKWLYHXFUUBVFXLYAYKAXDDEHIJKLVR
+      SWRUUBUCXHVQRXHQWRWPUCXHWRXJWLWPUIOXMYAADHIJKUTTWRWBYNWRXJYHVSXHQUDXMYKXD
+      DHIJKVTTWKWOWQWAWCWRXHWRXHYNWDWEWFWGWRXFXHXCYMYNYFWHWIWJ $.
+  $}
+
+  ${
+    nmsubmulle2.x $e |- X = ( Base ` R ) $.
+    nmsubmulle2.n $e |- N = ( norm ` R ) $.
+    nmsubmulle2.t $e |- .x. = ( .r ` R ) $.
+    nmsubmulle2.m $e |- .- = ( -g ` R ) $.
+    nmsubmulle2.o $e |- .1. = ( 1r ` R ) $.
+    $( A bound for the norm of ` ( C .- ( A .x. B ) ) ` in a normed ring
+       when the norm of ` B ` is at most one.  Compare ~ nmsubmulle .  Ported
+       from theorem "norm__sub__mul__le'" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmsubmulle2 $p |- ( ( R e. NrmRing /\ ( A e. X /\ B e. X /\ C e. X ) /\
+        ( N ` B ) <_ 1 ) -> ( N ` ( C .- ( A .x. B ) ) ) <_ ( ( N ` ( .1. .- A
+        ) ) + ( N ` ( C .- B ) ) ) ) $=
+      ( wcel cfv cle co syl3anc syl2anc cnrg w3a c1 wbr caddc cngp simp1 nrgngp
+      cr syl cgrp crg nrgring ringgrp simp3d simp1d simp2d ringcl grpsubcl nmcl
+      simp2 ringidcl readdcld cplusg ringsubdir wceq ringlidm oveq1d eqtrd eqid
+      oveq2d grpnpncan syl13anc fveq2d nmtri eqbrtrrd cmul nmmul 1red cc0 nmge0
+      simp3 lemul2ad recnd mulridd breqtrd eqbrtrd leadd2d mpbid letrd addcomd
+      ) DUAOZAIOZBIOZCIOZUBZBHPZUCQUDZUBZCABERZGRZHPZCBGRZHPZFAGRZHPZUERZXFXDUE
+      RQWSXBXDXEBERZHPZUERZXGWSDUFOZXAIOZXBUIOWSWLXKWLWPWRUGZDUHUJZWSDUKOZWOWTI
+      OZXLWSDULOZXOWSWLXQXMDUMUJZDUNUJZWSWMWNWOWLWPWRVAZUOZWSXQWMWNXPXRWSWMWNWO
+      XTUPZWSWMWNWOXTUQZIDEABJLURSZIDGCWTJMUSSXADHIJKUTTWSXDXIWSXKXCIOZXDUIOXNW
+      SXOWOWNYEXSYAYCIDGCBJMUSSZXCDHIJKUTTZWSXKXHIOZXIUIOXNWSXQXEIOZWNYHXRWSXOF
+      IOZWMYIXSWSXQYJXRIDFJNVBUJZYBIDGFAJMUSSZYCIDEXEBJLURSZXHDHIJKUTTZVCWSXDXF
+      YGWSXKYIXFUIOXNYLXEDHIJKUTTZVCWSXCXHDVDPZRZHPZXBXJQWSYQXAHWSYQXCBWTGRZYPR
+      ZXAWSXHYSXCYPWSXHFBERZWTGRYSWSIDEGFABJLMXRYKYBYCVEWSUUABWTGWSXQWNUUABVFXR
+      YCIDEFBJLNVGTVHVIVKWSXOWOWNXPYTXAVFXSYAYCYDIYPDGCBWTJYPVJZMVLVMVIVNWSXKYE
+      YHYRXJQUDXNYFYMXCXHYPDHIJKUUBVOSVPWSXIXFQUDXJXGQUDWSXIXFWQVQRZXFQWSWLYIWN
+      XIUUCVFXMYLYCXEBDEHIJKLVRSWSUUCXFUCVQRXFQWSWQUCXFWSXKWNWQUIOXNYCBDHIJKUTT
+      WSVSYOWSXKYIVTXFQUDXNYLXEDHIJKWATWLWPWRWBWCWSXFWSXFYOWDZWEWFWGWSXIXFXDYNY
+      OYGWHWIWJWSXDXFWSXDYGWDUUDWKWF $.
+  $}
+
+  ${
+    nmascl.a $e |- A = ( algSc ` W ) $.
+    nmascl.f $e |- F = ( Scalar ` W ) $.
+    nmascl.k $e |- K = ( Base ` F ) $.
+    nmascl.s $e |- .x. = ( .s ` W ) $.
+    nmascl.o $e |- .1. = ( 1r ` W ) $.
+    nmascl.n $e |- N = ( norm ` W ) $.
+    nmascl.m $e |- M = ( norm ` F ) $.
+    $( The norm of the image of a scalar under the algebra scalar injection
+       of a normed module which is a ring.  Mathlib assumes a normed algebra
+       over a normed field.  Compare ~ nmvs and ~ asclval .  Ported from
+       theorem "norm__algebraMap" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Module.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmascl $p |- ( ( W e. NrmMod /\ W e. Ring /\ X e. K ) -> ( N ` ( A ` X
+        ) ) = ( ( M ` X ) x. ( N ` .1. ) ) ) $=
+      ( wcel cfv co wceq cnlm crg w3a cmul simp3 asclval syl fveq2d simp1 simp2
+      cbs eqid ringidcl nmvs syl3anc eqtrd ) HUAQZHUBQZIEQZUCZIARZGRICBSZGRZIFR
+      CGRUDSZUTVAVBGUTUSVAVBTUQURUSUEZABCDEHIJKLMNUFUGUHUTUQUSCHUKRZQZVCVDTUQUR
+      USUIVEUTURVGUQURUSUJVFHCVFULZNUMUGFBDEGVFHICVHOMKLPUNUOUP $.
+  $}
+
+  ${
+    dsascl.a $e |- A = ( algSc ` W ) $.
+    dsascl.f $e |- F = ( Scalar ` W ) $.
+    dsascl.k $e |- K = ( Base ` F ) $.
+    dsascl.s $e |- .x. = ( .s ` W ) $.
+    dsascl.o $e |- .1. = ( 1r ` W ) $.
+    dsascl.n $e |- N = ( norm ` W ) $.
+    dsascl.d $e |- D = ( dist ` W ) $.
+    dsascl.e $e |- E = ( dist ` F ) $.
+    $( The distance between the images of two scalars under the algebra
+       scalar injection of a normed module which is a ring.  Mathlib assumes a
+       normed algebra over a normed field.  Compare ~ nlmdsdir .  Ported from
+       theorem "dist__algebraMap" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Module.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dsascl $p |- ( ( ( W e. NrmMod /\ W e. Ring ) /\ ( X e. K /\ Y e. K ) )
+        -> ( ( A ` X ) D ( A ` Y ) ) = ( ( X E Y ) x. ( N ` .1. ) ) ) $=
+      ( co cnlm wcel crg wa cfv cmul wceq simprl asclval syl simprr oveq12d cbs
+      simpll simplr eqid ringidcl nlmdsdir syl13anc eqtr4d ) IUAUBZIUCUBZUDZJGU
+      BZKGUBZUDZUDZJAUEZKAUEZBTJDCTZKDCTZBTZJKETDHUEUFTZVGVHVJVIVKBVGVDVHVJUGVC
+      VDVEUHZACDFGIJLMNOPUIUJVGVEVIVKUGVCVDVEUKZACDFGIKLMNOPUIUJULVGVAVDVEDIUMU
+      EZUBZVMVLUGVAVBVFUNVNVOVGVBVQVAVBVFUOVPIDVPUPZPUQUJBCEFGHVPIJKDVROMNRQSUR
+      USUT $.
+  $}
+
+  ${
+    nmvs1.f $e |- F = ( Scalar ` W ) $.
+    nmvs1.k $e |- K = ( Base ` F ) $.
+    nmvs1.s $e |- .x. = ( .s ` W ) $.
+    nmvs1.o $e |- .1. = ( 1r ` W ) $.
+    nmvs1.n $e |- N = ( norm ` W ) $.
+    nmvs1.m $e |- M = ( norm ` F ) $.
+    $( The norm of a scalar multiple of the unity of a nonzero normed ring
+       which is a normed module is the norm of the scalar.  Mathlib assumes a
+       normed algebra over a normed field.  Compare ~ nmvs and ~ nm1 .  Ported
+       from theorem "Algebra.norm__smul__one__eq__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Module.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmvs1 $p |- ( ( ( W e. NrmMod /\ W e. NrmRing /\ W e. NzRing ) /\ X e.
+        K ) -> ( N ` ( X .x. .1. ) ) = ( M ` X ) ) $=
+      ( wcel co cfv cmul c1 syl cnlm cnrg cnzr w3a wa cbs wceq simpl simp1d crg
+      simpr simp2d nrgring eqid ringidcl nmvs syl3anc simp3d nm1 syl2anc oveq2d
+      cngp cr nlmngp2 nmcl recnd mulridd 3eqtrd ) GUAOZGUBOZGUCOZUDZHDOZUEZHBAP
+      FQZHEQZBFQZRPZVPSRPVPVNVIVMBGUFQZOZVOVRUGVNVIVJVKVLVMUHZUIZVLVMUKZVNGUJOZ
+      VTVNVJWDVNVIVJVKWAULZGUMTVSGBVSUNZLUOTEACDFVSGHBWFMKIJNUPUQVNVQSVPRVNVJVK
+      VQSUGWEVNVIVJVKWAURGBFMLUSUTVAVNVPVNVPVNCVBOZVMVPVCOVNVIWGWBCGIVDTWCHCEDJ
+      NVEUTVFVGVH $.
+  $}
+
+  ${
+    nmascl1.a $e |- A = ( algSc ` W ) $.
+    nmascl1.f $e |- F = ( Scalar ` W ) $.
+    nmascl1.k $e |- K = ( Base ` F ) $.
+    nmascl1.s $e |- .x. = ( .s ` W ) $.
+    nmascl1.o $e |- .1. = ( 1r ` W ) $.
+    nmascl1.n $e |- N = ( norm ` W ) $.
+    nmascl1.m $e |- M = ( norm ` F ) $.
+    $( The norm of the image of a scalar under the algebra scalar injection
+       of a nonzero normed ring which is a normed module is the norm of the
+       scalar.  Mathlib assumes a normed algebra over a normed field.  Compare
+       ~ nmascl .  Ported from theorem "norm__algebraMap'" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Module.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmascl1 $p |- ( ( ( W e. NrmMod /\ W e. NrmRing /\ W e. NzRing ) /\ X
+        e. K ) -> ( N ` ( A ` X ) ) = ( M ` X ) ) $=
+      ( cnlm wcel cnrg cfv cnzr w3a wa co wceq simpr asclval fveq2d nmvs1 eqtrd
+      syl ) HQRHSRHUARUBZIERZUCZIATZGTICBUDZGTIFTUNUOUPGUNUMUOUPUEULUMUFABCDEHI
+      JKLMNUGUKUHBCDEFGHIKLMNOPUIUJ $.
+  $}
+
+  ${
+    dsascl1.a $e |- A = ( algSc ` W ) $.
+    dsascl1.f $e |- F = ( Scalar ` W ) $.
+    dsascl1.k $e |- K = ( Base ` F ) $.
+    dsascl1.s $e |- .x. = ( .s ` W ) $.
+    dsascl1.o $e |- .1. = ( 1r ` W ) $.
+    dsascl1.n $e |- N = ( norm ` W ) $.
+    dsascl1.d $e |- D = ( dist ` W ) $.
+    dsascl1.e $e |- E = ( dist ` F ) $.
+    $( The algebra scalar injection of a nonzero normed ring which is a
+       normed module preserves distances.  Mathlib assumes a normed algebra
+       over a normed field.  Compare ~ dsascl .  Ported from theorem
+       "dist__algebraMap'" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Module.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dsascl1 $p |- ( ( ( W e. NrmMod /\ W e. NrmRing /\ W e. NzRing ) /\ ( X
+        e. K /\ Y e. K ) ) -> ( ( A ` X ) D ( A ` Y ) ) = ( X E Y ) ) $=
+      ( wcel cnlm cnrg cnzr w3a wa cfv co cmul c1 crg wceq simpl simp1d nrgring
+      simp2d syl jca simpr dsascl syl2anc simp3d nm1 oveq2d csg cr cngp nlmngp2
+      cnm simpld simprd eqid ngpds syl3anc cgrp ngpgrp grpsubcl eqeltrd mulridd
+      nmcl recnd 3eqtrd ) IUATZIUBTZIUCTZUDZJGTZKGTZUEZUEZJAUFKAUFBUGZJKEUGZDHU
+      FZUHUGZWKUIUHUGWKWIWBIUJTZUEWHWJWMUKWIWBWNWIWBWCWDWEWHULZUMZWIWCWNWIWBWCW
+      DWOUOZIUNUPUQWEWHURZABCDEFGHIJKLMNOPQRSUSUTWIWLUIWKUHWIWCWDWLUIUKWQWIWBWC
+      WDWOVAIDHQPVBUTVCWIWKWIWKWIWKJKFVDUFZUGZFVHUFZUFZVEWIFVFTZWFWGWKXBUKWIWBX
+      CWPFIMVGUPZWIWFWGWRVIZWIWFWGWRVJZJKEFWSXAGXAVKZNWSVKZSVLVMWIXCWTGTZXBVETX
+      DWIFVNTZWFWGXIWIXCXJXDFVOUPXEXFGFWSJKNXHVPVMWTFXAGNXGVSUTVQVTVRWA $.
+  $}
+
+  ${
     nlmmul0or.v $e |- V = ( Base ` W ) $.
     nlmmul0or.s $e |- .x. = ( .s ` W ) $.
     nlmmul0or.z $e |- .0. = ( 0g ` W ) $.

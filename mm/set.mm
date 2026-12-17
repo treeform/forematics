@@ -679879,6 +679879,501 @@ $)
   $}
 
   ${
+    $d x y N $.
+    $( A nonnegative integer is at most its numeral, since numerals are
+       strictly increasing, ~ numnlt .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecnumle $p |- ( N e. NN0 -> N <_ ( Numn ` N ) ) $=
+      ( vx vy cnumn cfv cle wbr cc0 c1 wceq id fveq2 breq12d cn0 numnnn0 wa clt
+      wcel nn0red syl cv caddc 0nn0 ax-mp nn0ge0 simpl 1nn0 a1i nn0addcld simpr
+      co ltp1d wb jca numnlt mpbid lelttrd nn0ltp1le ex nn0ind ) BUAZVADEZFGHHD
+      EZFGZCUAZVEDEZFGZVEIUBUKZVHDEZFGZAADEZFGBCAVAHJZVAHVBVCFVLKVAHDLMVAVEJZVA
+      VEVBVFFVMKVAVEDLMVAVHJZVAVHVBVIFVNKVAVHDLMVAAJZVAAVBVKFVOKVAADLMVCNRZVDHN
+      RVPUCHOUDVCUEUDVENRZVGVJVQVGPZVEVIQGZVJVRVEVFVIVRVEVQVGUFZSZVRVFVRVQVFNRV
+      TVEOTSVRVIVRVHNRZVINRZVRVEIVTINRVRUGUHUIZVHOTZSVQVGUJVRVEVHQGZVFVIQGZVRVE
+      WAULVRVQWBPWFWGUMVRVQWBVTWDUNVHVEUOTUPUQVRVQWCPVSVJUMVRVQWCVTWEUNVEVIURTU
+      PUSUT $.
+  $}
+
+  ${
+    $d j x y $.
+    $( The formulas ` BOrn ` form a sequence of codes.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rzndecbornf $p |- BOrn : NN0 --> NN0 $=
+      ( vx vy vj cn0 cborn wf wfn cv cfv wcel wral cc0 cuz cvv cbvar cnumn ceqn
+      co c1 mpbir corn cmpo wceq cbotn0 cmin cif cmpt cz 0z seqfn ax-mp df-born
+      cseq fneq1i nn0uz fneq2i csform sformss bornsform sselid ffnfv mpbir2an
+      rgen ) DDEFEDGZAHZEIZDJZADKVDELMIZGZVIABNNVELOIBHPIQRUARUBZCDCHZLUCUDVKSU
+      ERUFUGZLUMZVHGZLUHJVNUIVJVLLUJUKVHEVMABCULUNTDVHEUOUPTVGADVEDJSUQIDVFSURV
+      EUSUTVCADDEVAVB $.
+  $}
+
+  ${
+    $d k z $.
+    $( The formulas ` BOrn ` are given by a primitive recursive function, by
+       primitive recursion ~ primrecmptrec1 with ~ born0 and ~ bornp1 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecbornpr $p |- BOrn e. PrimRec $=
+      ( vz cborn cprimrec wcel wtru cbotn0 cn0 cfv cc0 cnumn ceqn corn cmpt a1i
+      co wa syl jca wceq fveq2d vk cv cnc2nd cbvar cnc1st fcbotnn0 primrecmptid
+      primrecmpt2nd 0nn0 primrecmptconst primrecmpt1st prsynfnumpr primrecmptco
+      tcbvarcl prsynfmpteq prsynfmptor wf rzndecbornf born0 caddc cncpair simpr
+      c1 bornp1 cvv eqid id oveq2d oveq12d ffvelcdmd ncpaircl fvmptd3 nc2ndpair
+      ovex nc1stpair eqtrd eqcomd primrecmptrec1 mptru ) BCDEFUAAGAUBZUCHZIUDHZ
+      VTUEHZJHZKOZLOZMZBFGDEUFNEAGWAMCDZAGWEMCDZPWGCDEWHWIEAGVTMCDZWHWJEAUGNZAV
+      TUHQEAGWBMCDZAGWDMCDZPWIEWLWMEWBGDZWLEIGDZWNWOEUINIUNQAWBUJQEAGWCMCDZJCDZ
+      PWMEWPWQEWJWPWKAVTUKQWQEULNRAWCJUMQRAWBWDUOQRAWAWEUPQGGBUQZEURNIBHFSEUSNE
+      UAUBZGDZPZWSVCUTOBHZWSBHZWBWSJHZKOZLOZWSXCVAOZWGHZXAWTXBXFSEWTVBZWSVDQXAX
+      HXFXAXHXGUCHZWBXGUEHZJHZKOZLOZXFXAAXGWFXNGWGVEWGVFVTXGSZWAXJWEXMLXOVTXGUC
+      XOVGZTXOWDXLWBKXOWCXKJXOVTXGUEXPTTVHVIXAWTXCGDZPZXGGDXAWTXQXIXAGGWSBWRXAU
+      RNXIVJRZWSXCVKQXNVEDXAXJXMLVNNVLXAXJXCXMXELXAXRXJXCSXSWSXCVMQXAXLXDWBKXAX
+      KWSJXAXRXKWSSXSWSXCVOQTVHVIVPVQVPVRVS $.
+  $}
+
+  ${
+    $( The formulas ` BOrn ` in mapping form are primitive recursive, ~
+       rzndecbornpr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecbornmpt $p |- ( n e. NN0 |-> ( BOrn ` n ) ) e. PrimRec $=
+      ( cn0 cborn cfv cmpt cprimrec wcel wtru primrecmptid a1i rzndecbornpr jca
+      cv wa primrecmptco syl mptru ) ABAMZCDEFGZHABREFGZCFGZNSHTUATHAIJUAHKJLAR
+      COPQ $.
+  $}
+
+  ${
+    $( The sum axiom of Cobham's theory ` R0n ` , as a function of the
+       Cantor pair of its two parameters, is primitive recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecaddmpt $p |- ( w e. NN0 |-> ( ( ( Numn ` ( NC1st ` w ) ) +n (
+        Numn ` ( NC2nd ` w ) ) ) =n ( Numn ` ( ( NC1st ` w ) + ( NC2nd ` w ) )
+        ) ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv cnumn cnc2nd cpln co caddc ceqn cmpt cprimrec wcel wa
+      wtru a1i syl jca primrecmptco primrecmpt1st prsynfnumpr prsynmptpln mptru
+      primrecmptid primrecmpt2nd primrecmptadd prsynfmpteq ) ABACZDEZFEZUIGEZFE
+      ZHIZUJULJIZFEZKILMNZPABUNLMNZABUPLMNZOUQPURUSPABUKLMNZABUMLMNZOURPUTVAPAB
+      UJLMNZFMNZOUTPVBVCPABUILMNZVBVDPAUEQZAUIUARZVCPUBQZSAUJFTRPABULLMNZVCOVAP
+      VHVCPVDVHVEAUIUFRZVGSAULFTRSAUKUMUCRPABUOLMNZVCOUSPVJVCPVBVHOVJPVBVHVFVIS
+      AUJULUGRVGSAUOFTRSAUNUPUHRUD $.
+  $}
+
+  ${
+    $( The product axiom of Cobham's theory ` R0n ` , as a function of the
+       Cantor pair of its two parameters, is primitive recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecmulmpt $p |- ( w e. NN0 |-> ( ( ( Numn ` ( NC1st ` w ) ) .n (
+        Numn ` ( NC2nd ` w ) ) ) =n ( Numn ` ( ( NC1st ` w ) x. ( NC2nd ` w ) )
+        ) ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cnumn cnc2nd cmun co cmul ceqn cmpt cprimrec wcel wtru wa
+      cfv a1i syl jca primrecmptco primrecmptid primrecmpt1st prsynfnumpr mptru
+      primrecmpt2nd prsynmptmun primrecmptmul prsynfmpteq ) ABACZDPZEPZUIFPZEPZ
+      GHZUJULIHZEPZJHKLMZNABUNKLMZABUPKLMZOUQNURUSNABUKKLMZABUMKLMZOURNUTVANABU
+      JKLMZELMZOUTNVBVCNABUIKLMZVBVDNAUAQZAUIUBRZVCNUCQZSAUJETRNABULKLMZVCOVANV
+      HVCNVDVHVEAUIUERZVGSAULETRSAUKUMUFRNABUOKLMZVCOUSNVJVCNVBVHOVJNVBVHVFVISA
+      UJULUGRVGSAUOETRSAUNUPUHRUD $.
+  $}
+
+  ${
+    $d c N $.
+    $( The ` BOrn ` axiom of Cobham's theory without the implications ` ->n
+       ` , with the negation of ` ( BOrn `` N ) ` given by the primitive
+       recursive guarded negation ~ prsynfnegval .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rzndecborval $p |- ( N e. NN0 -> ( A.n ` ( ( ( ( BVar ` 0 ) <n ( Numn `
+        N ) ) ->n ( BOrn ` N ) ) /\n ( ( BOrn ` N ) ->n ( ( BVar ` 0 ) <n (
+        Numn ` N ) ) ) ) ) = ( A.n ` ( ( ( ( BVar ` 0 ) -.<n ( Numn ` N ) ) \/n
+        ( BOrn ` N ) ) /\n ( ( ( c e. NN0 |-> if ( c e. ( SForm ` c ) , ( FNeg
+        ` c ) , 0 ) ) ` ( BOrn ` N ) ) \/n ( ( BVar ` 0 ) <n ( Numn ` N ) ) ) )
+        ) ) $=
+      ( cn0 wcel cc0 cfv co cimn cann corn csform cfneg wa syl jca c1 lkndimval
+      wceq oveq1d eqtrd cbvar cnumn cltn cborn cnltn cv cmpt caln 0nn0 tcbvarcl
+      cif a1i numnnn0 fcltnn0 sformss sselid fneglt prsynfnegval eqcomd oveq12d
+      bornsform fveq2d ) ACDZEUAFZAUBFZUCGZAUDFZHGZVGVFHGZIGVDVEUEGZVGJGZVGBCBU
+      FZVLKFDVLLFEUKUGFZVFJGZIGUHVCVHVKVIVNIVCVHVFLFZVGJGZVKVCVFCDZVGCDZMVHVPRV
+      CVQVRVCVDCDZVECDZMZVQVCVSVTVCECDZVSWBVCUIULEUJNAUMOZVDVEUNNZVCPKFZCVGPUOA
+      VAZUPZOVFVGQNVCVOVJVGJVCWAVOVJRWCVDVEUQNSTVCVIVGLFZVFJGZVNVCVRVQMVIWIRVCV
+      RVQWGWDOVGVFQNVCWHVMVFJVCVMWHVCVGWEDVMWHRWFVGPBURNUSSTUTVB $.
+  $}
+
+  ${
+    $d c n $.
+    $( The ` BOrn ` axiom of Cobham's theory ` R0n ` , as a function of its
+       parameter, is primitive recursive.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecbormpt $p |- ( n e. NN0 |-> ( A.n ` ( ( ( ( BVar ` 0 ) <n ( Numn
+        ` n ) ) ->n ( BOrn ` n ) ) /\n ( ( BOrn ` n ) ->n ( ( BVar ` 0 ) <n (
+        Numn ` n ) ) ) ) ) ) e. PrimRec $=
+      ( vc cn0 cc0 cfv cv cnumn cborn cimn caln cmpt wcel cprimrec wtru a1i syl
+      co wa jca primrecmptco cbvar cltn cann cnltn corn csform cif rzndecborval
+      cfneg mpteq2ia 0nn0 primrecmptconst primrecmptid prsynfnumpr prsynfmptnlt
+      tcbvarcl prsynfmptor prsynfnegpr prsynfmptlt prsynfmptan prsynfalpr mptru
+      rzndecbornpr eqeltri ) ACDUAEZAFZGEZUBQZVFHEZIQVIVHIQUCQJEZKACVEVGUDQZVIU
+      EQZVIBCBFZVMUFELVMUIEDUGKZEZVHUEQZUCQZJEZKZMACVJVRVFBUHUJVSMLZNACVQKMLZJM
+      LZRVTNWAWBNACVLKMLZACVPKMLZRWANWCWDNACVKKMLZACVIKMLZRWCNWEWFNACVEKMLZACVG
+      KMLZRZWENWGWHNVECLZWGNDCLZWJWKNUKODUPPAVEULPNACVFKMLZGMLZRWHNWLWMWLNAUMOZ
+      WMNUNOSAVFGTPSZAVEVGUOPNWLHMLZRWFNWLWPWNWPNVCOSAVFHTPZSAVKVIUQPNACVOKMLZA
+      CVHKMLZRWDNWRWSNWFVNMLZRWRNWFWTWQWTNBUROSAVIVNTPNWIWSWOAVEVGUSPSAVOVHUQPS
+      AVLVPUTPWBNVAOSAVQJTPVBVD $.
+  $}
+
+  ${
+    $( The Cantor pair of the parameters of a sum axiom of Cobham's theory
+       is below the pair of the axiom with itself, since a code is larger than
+       its parts and ~ rzndecnumle .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecaddlt $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( M NCPair N ) < ( ( (
+        ( Numn ` M ) +n ( Numn ` N ) ) =n ( Numn ` ( M + N ) ) ) NCPair ( ( (
+        Numn ` M ) +n ( Numn ` N ) ) =n ( Numn ` ( M + N ) ) ) ) ) $=
+      ( cn0 wa cncpair co cnumn cfv ncpaircl nn0red numnnn0 syl jca clt wbr cle
+      wcel rzndecnumle lelttrd lttrd cpln caddc simpl tcplncl nn0addcld fceqnn0
+      ceqn simpr tcplngt1 fceqlt1 w3a wi 3jca ncpairlt1 mpd tcplngt2 ncpairlt2
+      ) ACQZBCQZDZABEFZAGHZBGHZUAFZABUBFZGHZUGFZBEFZVGVGEFZUTVAABIJUTVHUTVGCQZU
+      SDVHCQUTVJUSUTVDCQZVFCQZDZVJUTVKVLUTVBCQZVCCQZDZVKUTVNVOUTURVNURUSUCZAKLZ
+      UTUSVOURUSUHZBKLZMZVBVCUDLZUTVECQVLUTABVQVSUEVEKLMZVDVFUFLZVSMVGBILJUTVIU
+      TVJVJDVICQUTVJVJWDWDMVGVGILJUTAVGNOZVAVHNOZUTAVDVGUTAVQJZUTVDWBJZUTVGWDJZ
+      UTAVBVDWGUTVBVRJWHUTURAVBPOVQARLUTVPVBVDNOWAVBVCUILSUTVMVDVGNOWCVDVFUJLZT
+      UTURUSVJUKWEWFULUTURUSVJVQVSWDUMABVGUNLUOUTBVGNOZVHVINOZUTBVDVGUTBVSJZWHW
+      IUTBVCVDWMUTVCVTJWHUTUSBVCPOVSBRLUTVPVCVDNOWAVBVCUPLSWJTUTVJUSVJUKWKWLULU
+      TVJUSVJWDVSWDUMVGBVGUQLUOT $.
+  $}
+
+  ${
+    $( The Cantor pair of the parameters of a product axiom of Cobham's
+       theory is below the pair of the axiom with itself, since a code is
+       larger than its parts and ~ rzndecnumle .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecmullt $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( M NCPair N ) < ( ( (
+        ( Numn ` M ) .n ( Numn ` N ) ) =n ( Numn ` ( M x. N ) ) ) NCPair ( ( (
+        Numn ` M ) .n ( Numn ` N ) ) =n ( Numn ` ( M x. N ) ) ) ) ) $=
+      ( cn0 wa cncpair co cnumn cfv ncpaircl nn0red numnnn0 syl jca clt wbr cle
+      wcel rzndecnumle lelttrd lttrd cmun cmul ceqn simpl simpr tcmuncl fceqnn0
+      nn0mulcld tcmungt1 fceqlt1 w3a wi 3jca ncpairlt1 mpd tcmungt2 ncpairlt2 )
+      ACQZBCQZDZABEFZAGHZBGHZUAFZABUBFZGHZUCFZBEFZVGVGEFZUTVAABIJUTVHUTVGCQZUSD
+      VHCQUTVJUSUTVDCQZVFCQZDZVJUTVKVLUTVBCQZVCCQZDZVKUTVNVOUTURVNURUSUDZAKLZUT
+      USVOURUSUEZBKLZMZVBVCUFLZUTVECQVLUTABVQVSUHVEKLMZVDVFUGLZVSMVGBILJUTVIUTV
+      JVJDVICQUTVJVJWDWDMVGVGILJUTAVGNOZVAVHNOZUTAVDVGUTAVQJZUTVDWBJZUTVGWDJZUT
+      AVBVDWGUTVBVRJWHUTURAVBPOVQARLUTVPVBVDNOWAVBVCUILSUTVMVDVGNOWCVDVFUJLZTUT
+      URUSVJUKWEWFULUTURUSVJVQVSWDUMABVGUNLUOUTBVGNOZVHVINOZUTBVDVGUTBVSJZWHWIU
+      TBVCVDWMUTVCVTJWHUTUSBVCPOVSBRLUTVPVCVDNOWAVBVCUPLSWJTUTVJUSVJUKWKWLULUTV
+      JUSVJWDVSWDUMVGBVGUQLUOT $.
+  $}
+
+  ${
+    $d c N $.
+    $( The parameter of a ` BOrn ` axiom of Cobham's theory is below the
+       axiom.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecborlt $p |- ( N e. NN0 -> N < ( A.n ` ( ( ( ( BVar ` 0 ) <n (
+        Numn ` N ) ) ->n ( BOrn ` N ) ) /\n ( ( BOrn ` N ) ->n ( ( BVar ` 0 )
+        <n ( Numn ` N ) ) ) ) ) ) $=
+      ( vc cn0 wcel cc0 cfv co corn csform cann caln cimn clt nn0red wa a1i syl
+      jca wbr lttrd cbvar cnumn cnltn cborn cv cfneg cmpt cltn id 0nn0 tcbvarcl
+      numnnn0 fcnltnn0 c1 sformss bornsform sselid fcornn0 cprimrec prsynfnegpr
+      cif primrecfvcl fcltnn0 fcannn0 fcalnn0 rzndecnumle rzndecborval breqtrrd
+      fcltlt2 lelttrd fcorlt2 fcanlt2 fcallt ) ACDZAEUAFZAUBFZUCGZAUDFZHGZVRBCB
+      UEZVTIFDVTUFFEVAUGZFZVOVPUHGZHGZJGZKFZWCVRLGVRWCLGJGKFMVNAWEWFVNAVNUINZVN
+      WEVNVSCDZWDCDZOZWECDZVNWHWIVNVQCDZVRCDZOWHVNWLWMVNVOCDZVPCDZOZWLVNWNWOVNE
+      CDZWNWQVNUJPEUKQAULZRZVOVPUMQVNUNIFCVRUNUOAUPUQZRVQVRURQVNWBCDZWCCDZOZWIV
+      NXAXBVNWAUSDZWMOXAVNXDWMXDVNBUTPWTRWAVRVBQVNWPXBWSVOVPVCQZRZWBWCURQZRZVSW
+      DVDQZNZVNWFVNWKWFCDXIWEVEQNVNAWDWEWGVNWDXGNZXJVNAWCWDWGVNWCXENZXKVNAVPWCW
+      GVNVPWRNXLAVFVNWPVPWCMSWSVOVPVIQVJVNXCWCWDMSXFWBWCVKQTVNWJWDWEMSXHVSWDVLQ
+      TVNWKWEWFMSXIWEVMQTABVGVH $.
+  $}
+
+  ${
+    $d m n w P $.
+    $d m n w $.
+    $( A sum axiom of Cobham's theory is given by a parameter pair below the
+       Cantor pair of the axiom with itself, ~ rzndecaddlt .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rzndecaddex $p |- ( E. m e. NN0 E. n e. NN0 P = ( ( ( Numn ` m ) +n (
+        Numn ` n ) ) =n ( Numn ` ( m + n ) ) ) -> E. w e. ( 0 ..^ ( P NCPair P
+        ) ) P = ( ( ( Numn ` ( NC1st ` w ) ) +n ( Numn ` ( NC2nd ` w ) ) ) =n (
+        Numn ` ( ( NC1st ` w ) + ( NC2nd ` w ) ) ) ) ) $=
+      ( cv cnumn cfv cpln co caddc ceqn wceq cncpair cn0 wcel wa jca syl fveq2d
+      oveq12d cnc1st cnc2nd cc0 cfzo cz clt wbr w3a simpl adantr simpr ncpaircl
+      numnnn0 tcplncl nn0addcld fceqnn0 nn0zd rzndecaddlt elfzo0z sylibr oveq2d
+      wrex 3jca eleqtrrd nc1stpair nc2ndpair eqtr4d id eqeq2d rspcev rexlimivv
+      ex ) BCEZFGZDEZFGZHIZVMVOJIZFGZKIZLZBAEZUAGZFGZWBUBGZFGZHIZWCWEJIZFGZKIZL
+      ZAUCBBMIZUDIZVBZCDNNVMNOZVONOZPZWAWNWQWAPZVMVOMIZWMOZBWSUAGZFGZWSUBGZFGZH
+      IZXAXCJIZFGZKIZLZPWNWRWTXIWRWSUCVTVTMIZUDIZWMWRWSNOZXJUEOZWSXJUFUGZUHWSXK
+      OWRXLXMXNWRWQXLWRWOWPWQWOWAWOWPUIUJZWQWPWAWOWPUKUJZQZVMVOULRWRXJWRVTNOZXR
+      PXJNOWRXRXRWRVQNOZVSNOZPXRWRXSXTWRVNNOZVPNOZPXSWRYAYBWRWOYAXOVMUMRWRWPYBX
+      PVOUMRQVNVPUNRWRVRNOXTWRVMVOXOXPUOVRUMRQVQVSUPRZYCQVTVTULRUQWRWQXNXQVMVOU
+      RRVCWSXJUSUTWRWLXJUCUDWRBVTBVTMWQWAUKZYDTVAVDWRBVTXHYDWRXEVQXGVSKWRXBVNXD
+      VPHWRXAVMFWRWQXAVMLXQVMVOVERZSWRXCVOFWRWQXCVOLXQVMVOVFRZSTWRXFVRFWRXAVMXC
+      VOJYEYFTSTVGQWKXIAWSWMWBWSLZWJXHBYGWGXEWIXGKYGWDXBWFXDHYGWCXAFYGWBWSUAYGV
+      HZSZSYGWEXCFYGWBWSUBYHSZSTYGWHXFFYGWCXAWEXCJYIYJTSTVIVJRVLVK $.
+  $}
+
+  ${
+    $d m n w P $.
+    $d m n w $.
+    $( A product axiom of Cobham's theory is given by a parameter pair below
+       the Cantor pair of the axiom with itself, ~ rzndecmullt .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rzndecmulex $p |- ( E. m e. NN0 E. n e. NN0 P = ( ( ( Numn ` m ) .n (
+        Numn ` n ) ) =n ( Numn ` ( m x. n ) ) ) -> E. w e. ( 0 ..^ ( P NCPair P
+        ) ) P = ( ( ( Numn ` ( NC1st ` w ) ) .n ( Numn ` ( NC2nd ` w ) ) ) =n (
+        Numn ` ( ( NC1st ` w ) x. ( NC2nd ` w ) ) ) ) ) $=
+      ( cv cnumn cfv cmun co cmul ceqn wceq cncpair cn0 wcel wa jca syl oveq12d
+      fveq2d cnc1st cnc2nd cc0 cfzo wrex cz clt wbr simpl adantr simpr ncpaircl
+      numnnn0 tcmuncl nn0mulcld fceqnn0 nn0zd rzndecmullt elfzo0z sylibr oveq2d
+      w3a 3jca eleqtrrd nc1stpair nc2ndpair eqtr4d id eqeq2d rspcev rexlimivv
+      ex ) BCEZFGZDEZFGZHIZVMVOJIZFGZKIZLZBAEZUAGZFGZWBUBGZFGZHIZWCWEJIZFGZKIZL
+      ZAUCBBMIZUDIZUEZCDNNVMNOZVONOZPZWAWNWQWAPZVMVOMIZWMOZBWSUAGZFGZWSUBGZFGZH
+      IZXAXCJIZFGZKIZLZPWNWRWTXIWRWSUCVTVTMIZUDIZWMWRWSNOZXJUFOZWSXJUGUHZVBWSXK
+      OWRXLXMXNWRWQXLWRWOWPWQWOWAWOWPUIUJZWQWPWAWOWPUKUJZQZVMVOULRWRXJWRVTNOZXR
+      PXJNOWRXRXRWRVQNOZVSNOZPXRWRXSXTWRVNNOZVPNOZPXSWRYAYBWRWOYAXOVMUMRWRWPYBX
+      PVOUMRQVNVPUNRWRVRNOXTWRVMVOXOXPUOVRUMRQVQVSUPRZYCQVTVTULRUQWRWQXNXQVMVOU
+      RRVCWSXJUSUTWRWLXJUCUDWRBVTBVTMWQWAUKZYDSVAVDWRBVTXHYDWRXEVQXGVSKWRXBVNXD
+      VPHWRXAVMFWRWQXAVMLXQVMVOVERZTWRXCVOFWRWQXCVOLXQVMVOVFRZTSWRXFVRFWRXAVMXC
+      VOJYEYFSTSVGQWKXIAWSWMWBWSLZWJXHBYGWGXEWIXGKYGWDXBWFXDHYGWCXAFYGWBWSUAYGV
+      HZTZTYGWEXCFYGWBWSUBYHTZTSYGWHXFFYGWCXAWEXCJYIYJSTSVIVJRVLVK $.
+  $}
+
+  ${
+    $d c k n P $.
+    $( A ` BOrn ` axiom of Cobham's theory is given by a parameter below the
+       axiom, ~ rzndecborlt .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecborex $p |- ( E. n e. NN0 P = ( A.n ` ( ( ( ( BVar ` 0 ) <n (
+        Numn ` n ) ) ->n ( BOrn ` n ) ) /\n ( ( BOrn ` n ) ->n ( ( BVar ` 0 )
+        <n ( Numn ` n ) ) ) ) ) -> E. k e. ( 0 ..^ P ) P = ( A.n ` ( ( ( ( BVar
+        ` 0 ) <n ( Numn ` k ) ) ->n ( BOrn ` k ) ) /\n ( ( BOrn ` k ) ->n ( (
+        BVar ` 0 ) <n ( Numn ` k ) ) ) ) ) ) $=
+      ( cc0 cfv cv cnumn cltn co cborn cimn cann caln wceq cfzo cn0 wcel fveq2d
+      wa oveq12d cbvar wrex cz clt wbr w3a id adantr csform rznss sformss sstri
+      crzn rznbor sselid nn0zd rzndecborlt syl 3jca elfzo0z sylibr simpr oveq2d
+      eleqtrrd jca eqeq2d rspcev ex rexlimiv ) ADUAEZCFZGEZHIZVKJEZKIZVNVMKIZLI
+      ZMEZNZAVJBFZGEZHIZVTJEZKIZWCWBKIZLIZMEZNZBDAOIZUBZCPVKPQZVSWJWKVSSZVKWIQZ
+      VSSWJWLWMVSWLVKDVROIZWIWLWKVRUCQZVKVRUDUEZUFVKWNQWLWKWOWPWKWKVSWKUGUHZWLV
+      RWKVRPQVSWKUMPVRUMDUIEPUJDUKULVKUNUOUHUPWLWKWPWQVKUQURUSVKVRUTVAWLAVRDOWK
+      VSVBZVCVDWRVEWHVSBVKWIVTVKNZWGVRAWSWFVQMWSWDVOWEVPLWSWBVMWCVNKWSWAVLVJHWS
+      VTVKGWSUGZRVCZWSVTVKJWTRZTWSWCVNWBVMKXBXATTRVFVGURVHVI $.
+  $}
+
+  ${
+    $d k m n w P $.
+    $( Membership in Cobham's theory ` R0n ` by bounded searches:  a code is
+       in ` R0n ` iff it is an equality axiom, or the sum or product axiom of
+       the components of a number below its Cantor pair with itself, or the `
+       BOrn ` axiom of a number below it.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecel $p |- ( P e. R0n <-> ( ( P e. EQn \/ E. w e. ( 0 ..^ ( P
+        NCPair P ) ) P = ( ( ( Numn ` ( NC1st ` w ) ) +n ( Numn ` ( NC2nd ` w )
+        ) ) =n ( Numn ` ( ( NC1st ` w ) + ( NC2nd ` w ) ) ) ) ) \/ ( E. w e. (
+        0 ..^ ( P NCPair P ) ) P = ( ( ( Numn ` ( NC1st ` w ) ) .n ( Numn ` (
+        NC2nd ` w ) ) ) =n ( Numn ` ( ( NC1st ` w ) x. ( NC2nd ` w ) ) ) ) \/
+        E. k e. ( 0 ..^ P ) P = ( A.n ` ( ( ( ( BVar ` 0 ) <n ( Numn ` k ) )
+        ->n ( BOrn ` k ) ) /\n ( ( BOrn ` k ) ->n ( ( BVar ` 0 ) <n ( Numn ` k
+        ) ) ) ) ) ) ) ) $=
+      ( vm vn crzn wcel cv cfv cnumn co ceqn wceq cc0 wrex cimn cn0 syl eleq1
+      wo ceqthn cnc1st cnc2nd cpln caddc cncpair cfzo cmun cmul cbvar cltn cann
+      cborn rznel rzndecaddex orim2i rzndecmulex rzndecborex orim12i eqthnssrzn
+      caln sseli elfzonn0 nc1stcl nc2ndcl jca rznadd syl5ibrcom rexlimiv rznmul
+      wa jaoi rznbor impbii ) BFGZBUAGZBAHZUBIZJIZVQUCIZJIZUDKVRVTUEKJILKZMZANB
+      BUFKZUGKZOZTZBVSWAUHKVRVTUIKJILKZMZAWEOZBNUJIZCHZJIUKKZWLUMIZPKWNWMPKULKV
+      AIZMZCNBUGKZOZTZTZVOVPBDHZJIZEHZJIZUDKXAXCUEKJILKMEQODQOZTZBXBXDUHKXAXCUI
+      KJILKMEQODQOZBWKXDUKKZXCUMIZPKXIXHPKULKVAIMEQOZTZTWTBDEUNXFWGXKWSXEWFVPAB
+      DEUOUPXGWJXJWRABDEUQBCEURUSUSRWGVOWSVPVOWFUAFBUTVBWCVOAWEVQWEGZVOWCWBFGZX
+      LVRQGZVTQGZVKZXMXLXNXOXLVQQGZXNVQWDVCZVQVDRXLXQXOXRVQVERVFZVRVTVGRBWBFSVH
+      VIVLWJVOWRWIVOAWEXLVOWIWHFGZXLXPXTXSVRVTVJRBWHFSVHVIWPVOCWQWLWQGZVOWPWOFG
+      ZYAWLQGYBWLBVCWLVMRBWOFSVHVIVLVLVN $.
+  $}
+
+  ${
+    $( The characteristic function of the set ` EQn ` of equality axioms is
+       primitive recursive:  it is a set of six constants, ~ lsetpelpair , ~
+       lsetpelsn and ~ lsetpelun .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndeceqpr $p |- ( p e. NN0 |-> if ( p e. EQn , 1 , 0 ) ) e. PrimRec $=
+      ( cn0 ceqthn wcel c1 cc0 cif cmpt cfv ceqn co caln cimn cprimrec a1i wtru
+      ax-mp fvex elun1 syl cv cbvar cpr c2 csn cun cpln cmun cltn wceq df-eqthn
+      c3 wb ctp df-tp uneq12i eqtri eleq2i ifbi mpteq2ia w3a primrecmptid prid1
+      wa eleqtrri csform eqthnss sformss sstri sseli primrecmptconst prid2 3jca
+      lsetpelpair snid elun2 jca lsetpelsn lsetpelun mptru eqeltri ) ABAUAZCDZE
+      FGZHABWBFUBIZWEJKZLIZEUBIZWEJKZWEWHJKMKLIZLIZUCZUDUBIZWHJKWIWMWEJKMKMKLIL
+      IZLIZUEZUFZULUBIZWMJKZWIWRWHUGKWMWEUGKJKMKMKLILILIZLIZWSWIWRWHUHKWMWEUHKJ
+      KMKMKLILILIZLIZUCZWSWIWRWHUIKWMWEUIKMKMKMKLILILIZLIZUEZUFZUFZDZEFGZHZNABW
+      DXKWDXKUJZWBBDWCXJUMXMCXIWBCWGWKWOUNZXAXCXFUNZUFXIUKXNWQXOXHWGWKWOUOXAXCX
+      FUOUPUQZURWCXJEFUSQOUTXLNDZPABWBWQDEFGHNDZABWBXHDEFGHNDZVDXQPXRXSPABWBWLD
+      EFGHNDZABWBWPDEFGHNDZVDXRPXTYAPABWBHNDZABWGHNDZABWKHNDZVAXTPYBYCYDYBPAVBO
+      ZPWGBDZYCYFPWGCDYFWGXICWGWQDZWGXIDWGWLDYGWGWKWFLRVCWGWLWPSQWGWQXHSQXPVECB
+      WGCFVFIBVGFVHVIZVJQOAWGVKTPWKBDZYDYIPWKCDYIWKXICWKWQDZWKXIDWKWLDYJWGWKWJL
+      RVLWKWLWPSQWKWQXHSQXPVECBWKYHVJQOAWKVKTVMAWBWGWKVNTPYBABWOHNDZVDYAPYBYKYE
+      PWOBDZYKYLPWOCDYLWOXICWOWQDZWOXIDWOWPDYMWOWNLRVOWOWPWLVPQWOWQXHSQXPVECBWO
+      YHVJQOAWOVKTVQAWBWOVRTVQAWBWLWPVSTPABWBXDDEFGHNDZABWBXGDEFGHNDZVDXSPYNYOP
+      YBABXAHNDZABXCHNDZVAYNPYBYPYQYEPXABDZYPYRPXACDYRXAXICXAXHDZXAXIDXAXDDYSXA
+      XCWTLRVCXAXDXGSQXAXHWQVPQXPVECBXAYHVJQOAXAVKTPXCBDZYQYTPXCCDYTXCXICXCXHDZ
+      XCXIDXCXDDUUAXAXCXBLRVLXCXDXGSQXCXHWQVPQXPVECBXCYHVJQOAXCVKTVMAWBXAXCVNTP
+      YBABXFHNDZVDYOPYBUUBYEPXFBDZUUBUUCPXFCDUUCXFXICXFXHDZXFXIDXFXGDUUDXFXELRV
+      OXFXGXDVPQXFXHWQVPQXPVECBXFYHVJQOAXFVKTVQAWBXFVRTVQAWBXDXGVSTVQAWBWQXHVST
+      VTWA $.
+  $}
+
+  ${
+    $d c k p w z $.
+    $( The characteristic function of the axioms of Cobham's theory ` R0n `
+       is primitive recursive:  membership is the bounded search ~ rzndecel ,
+       decided with ~ lsetpbex and ~ lsetpor .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecpr $p |- ( p e. NN0 |-> if ( p e. R0n , 1 , 0 ) ) e. PrimRec $=
+      ( vz cn0 wcel c1 cc0 cif cmpt cfv cnumn co wceq cprimrec a1i wtru syl jca
+      wa fveq2d oveq12d vw vk vc cv crzn ceqthn cnc1st cnc2nd cpln ceqn cncpair
+      caddc cfzo wrex wo cmun cmul cbvar cltn cborn cimn cann wb rzndecel ax-mp
+      caln ifbi rzndeceqpr primrecmptid primrecmpt1st primrecmpt2nd prsynfnumpr
+      mpteq2ia nftru prsynmptpln primrecmptadd prsynfmpteq 1nn0 primrecmptconst
+      primrecmptco 0nn0 primrecmptifeq primrecmptpair cvv eqid id eqeq12d ifbid
+      simprl simprr ncpaircl 1ex c0ex ifex fvmptd3 nc1stpair nc2ndpair lsetpbex
+      eqtrd lsetpor prsynmptmun primrecmptmul corn csform tcbvarcl prsynfmptnlt
+      cnltn rzndecbornpr prsynfmptor prsynfnegpr prsynfmptlt prsynfmptan oveq2d
+      cfneg prsynfalpr rzndecborval eqcomd eqeq2d mptru eqeltri ) ACAUDZUEDZEFG
+      ZHACYAUFDZYAUAUDZUGIZJIZYEUHIZJIZUIKZYFYHULKZJIZUJKZLZUAFYAYAUKKZUMKZUNZU
+      OZYAYGYIUPKZYFYHUQKZJIZUJKZLZUAYPUNZYAFURIZUBUDZJIZUSKZUUFUTIZVAKUUIUUHVA
+      KVBKVFIZLZUBFYAUMKUNZUOZUOZEFGZHZMACYCUUOYCUUOLZYACDZYBUUNVCUUQUAYAUBVDYB
+      UUNEFVGVENVMUUPMDZOACYREFGHMDZACUUMEFGHMDZRUUSOUUTUVAOACYDEFGHMDZACYQEFGH
+      MDZRUUTOUVBUVCUVBOAVHNOYNAYOUABCBUDZUGIZUVDUHIZUGIZJIZUVFUHIZJIZUIKZUVGUV
+      IULKZJIZUJKZLZEFGZHZAVNZOBCUVEHMDZBCUVNHMDZRZBCEHMDZBCFHMDZRZRUVQMDOUWAUW
+      DOUVSUVTOBCUVDHMDZUVSUWEOBVINZBUVDVJPZOBCUVKHMDZBCUVMHMDZRUVTOUWHUWIOBCUV
+      HHMDZBCUVJHMDZRZUWHOUWJUWKOBCUVGHMDZJMDZRUWJOUWMUWNOBCUVFHMDZUWMOUWEUWOUW
+      FBUVDVKPZBUVFVJPZUWNOVLNZQBUVGJVTPOBCUVIHMDZUWNRUWKOUWSUWNOUWOUWSUWPBUVFV
+      KPZUWRQBUVIJVTPQZBUVHUVJVOPOBCUVLHMDZUWNRUWIOUXBUWNOUWMUWSRZUXBOUWMUWSUWQ
+      UWTQZBUVGUVIVPPUWRQBUVLJVTPQBUVKUVMVQPQOUWBUWCOECDZUWBUXEOVRNBEVSPOFCDZUW
+      CUXFOWANZBFVSPQZQBUVEUVNEFWBPOACYAHMDZUXIRACYOHMDOUXIUXIUXIOAVINZUXJQAYAY
+      AWCPZOUURYECDZRZRZYAYEUKKZUVQIUXOUGIZUXOUHIZUGIZJIZUXQUHIZJIZUIKZUXRUXTUL
+      KZJIZUJKZLZEFGZYNEFGUXNBUXOUVPUYGCUVQWDUVQWEUVDUXOLZUVOUYFEFUYHUVEUXPUVNU
+      YEUYHUVDUXOUGUYHWFZSZUYHUVKUYBUVMUYDUJUYHUVHUXSUVJUYAUIUYHUVGUXRJUYHUVFUX
+      QUGUYHUVDUXOUHUYISZSZSZUYHUVIUXTJUYHUVFUXQUHUYKSZSZTUYHUVLUYCJUYHUVGUXRUV
+      IUXTULUYLUYNTSTWGWHUXNUXMUXOCDUXNUURUXLOUURUXLWIOUURUXLWJQZYAYEWKPZUYGWDD
+      UXNUYFEFWLWMWNNWOUXNUYFYNEFUXNUXPYAUYEYMUXNUXMUXPYALUYPYAYEWPPZUXNUYBYJUY
+      DYLUJUXNUXSYGUYAYIUIUXNUXRYFJUXNUXQYEUGUXNUXMUXQYELUYPYAYEWQPZSZSZUXNUXTY
+      HJUXNUXQYEUHUYSSZSZTUXNUYCYKJUXNUXRYFUXTYHULUYTVUBTSTWGWHWSWRQYDYQAWTPOAC
+      UUDEFGHMDZACUULEFGHMDZRUVAOVUDVUEOUUCAYOUABCUVEUVHUVJUPKZUVGUVIUQKZJIZUJK
+      ZLZEFGZHZUVROUVSBCVUIHMDZRZUWDRVULMDOVUNUWDOUVSVUMUWGOBCVUFHMDZBCVUHHMDZR
+      VUMOVUOVUPOUWLVUOUXABUVHUVJXAPOBCVUGHMDZUWNRVUPOVUQUWNOUXCVUQUXDBUVGUVIXB
+      PUWRQBVUGJVTPQBVUFVUHVQPQUXHQBUVEVUIEFWBPUXKUXNUXOVULIUXPUXSUYAUPKZUXRUXT
+      UQKZJIZUJKZLZEFGZUUCEFGUXNBUXOVUKVVCCVULWDVULWEUYHVUJVVBEFUYHUVEUXPVUIVVA
+      UYJUYHVUFVURVUHVUTUJUYHUVHUXSUVJUYAUPUYMUYOTUYHVUGVUSJUYHUVGUXRUVIUXTUQUY
+      LUYNTSTWGWHUYQVVCWDDUXNVVBEFWLWMWNNWOUXNVVBUUCEFUXNUXPYAVVAUUBUYRUXNVURYS
+      VUTUUAUJUXNUXSYGUYAYIUPVUAVUCTUXNVUSYTJUXNUXRYFUXTYHUQUYTVUBTSTWGWHWSWROU
+      UKAYAUBBCUVEUUEUVFJIZXGKZUVFUTIZXCKZVVFUCCUCUDZVVHXDIDVVHXNIFGHZIZUUEVVDU
+      SKZXCKZVBKZVFIZLZEFGZHZUVROUVSBCVVNHMDZRZUWDRVVQMDOVVSUWDOUVSVVRUWGOBCVVM
+      HMDZVFMDZRVVROVVTVWAOBCVVGHMDZBCVVLHMDZRVVTOVWBVWCOBCVVEHMDZBCVVFHMDZRVWB
+      OVWDVWEOBCUUEHMDZBCVVDHMDZRZVWDOVWFVWGOUUECDZVWFOUXFVWIUXGFXEPBUUEVSPOUWO
+      UWNRVWGOUWOUWNUWPUWRQBUVFJVTPQZBUUEVVDXFPOUWOUTMDZRVWEOUWOVWKUWPVWKOXHNQB
+      UVFUTVTPZQBVVEVVFXIPOBCVVJHMDZBCVVKHMDZRVWCOVWMVWNOVWEVVIMDZRVWMOVWEVWOVW
+      LVWOOUCXJNQBVVFVVIVTPOVWHVWNVWJBUUEVVDXKPQBVVJVVKXIPQBVVGVVLXLPVWAOXONQBV
+      VMVFVTPQUXHQBUVEVVNEFWBPUXJOUURUUFCDZRZRZYAUUFUKKZVVQIZYAUUEUUGXGKZUUIXCK
+      ZUUIVVIIZUUHXCKZVBKZVFIZLZEFGZUUKEFGVWRVWTVWSUGIZUUEVWSUHIZJIZXGKZVXJUTIZ
+      XCKZVXMVVIIZUUEVXKUSKZXCKZVBKZVFIZLZEFGZVXHVWRBVWSVVPVYACVVQWDVVQWEUVDVWS
+      LZVVOVXTEFVYBUVEVXIVVNVXSVYBUVDVWSUGVYBWFZSVYBVVMVXRVFVYBVVGVXNVVLVXQVBVY
+      BVVEVXLVVFVXMXCVYBVVDVXKUUEXGVYBUVFVXJJVYBUVDVWSUHVYCSZSZXMVYBUVFVXJUTVYD
+      SZTVYBVVJVXOVVKVXPXCVYBVVFVXMVVIVYFSVYBVVDVXKUUEUSVYEXMTTSWGWHVWRVWQVWSCD
+      VWRUURVWPOUURVWPWIOUURVWPWJZQZYAUUFWKPVYAWDDVWRVXTEFWLWMWNNWOVWRVXTVXGEFV
+      WRVXIYAVXSVXFVWRVWQVXIYALVYHYAUUFWPPVWRVXRVXEVFVWRVXNVXBVXQVXDVBVWRVXLVXA
+      VXMUUIXCVWRVXKUUGUUEXGVWRVXJUUFJVWRVWQVXJUUFLVYHYAUUFWQPZSZXMVWRVXJUUFUTV
+      YISZTVWRVXOVXCVXPUUHXCVWRVXMUUIVVIVYKSVWRVXKUUGUUEUSVYJXMTTSWGWHWSVWRVXGU
+      UKEFVWRVXFUUJYAVWRUUJVXFVWRVWPUUJVXFLVYGUUFUCXPPXQXRWHWSWRQUUDUULAWTPQYRU
+      UMAWTPXSXT $.
+  $}
+
+  ${
+    $d p t x $.
+    $( The set ` EQn ` of equality axioms is decidable:  some primitive
+       recursive function is ` 1 ` exactly at its members, namely ~ rzndeceqpr
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndeceqex $p |- E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. EQn
+        , 1 , 0 ) $=
+      ( vx cn0 cv ceqthn wcel c1 cc0 cif cmpt cprimrec wceq wral wrex id eleq1d
+      cfv ifbid cvv cbvmptv rzndeceqpr eqeltri eqid 1ex c0ex ifex fvmptd3 fveq1
+      a1i rgen eqeq1d ralbidv rspcev mp2an ) CDCEZFGZHIJZKZLGBEZUSRZUTFGZHIJZMZ
+      BDNZUTAEZRZVCMZBDNZALOUSBDVCKLCBDURVCUPUTMZUQVBHIVJUPUTFVJPQSZUABUBUCVDBD
+      UTDGZCUTURVCDUSTUSUDVKVLPVCTGVLVBHIUEUFUGUJUHUKVIVEAUSLVFUSMZVHVDBDVMVGVA
+      VCUTVFUSUIULUMUNUO $.
+  $}
+
+  ${
+    $d p t x $.
+    $( The set ` R0n ` of axioms of Cobham's theory is decidable:  some
+       primitive recursive function is ` 1 ` exactly at its members, namely ~
+       rzndecpr .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzndecex $p |- E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. R0n ,
+        1 , 0 ) $=
+      ( vx cn0 cv crzn wcel c1 cc0 cif cmpt cprimrec cfv wceq wral eleq1d ifbid
+      wrex id cvv cbvmptv rzndecpr eqeltri eqid 1ex c0ex ifex a1i fvmptd3 fveq1
+      rgen eqeq1d ralbidv rspcev mp2an ) CDCEZFGZHIJZKZLGBEZUSMZUTFGZHIJZNZBDOZ
+      UTAEZMZVCNZBDOZALRUSBDVCKLCBDURVCUPUTNZUQVBHIVJUPUTFVJSPQZUABUBUCVDBDUTDG
+      ZCUTURVCDUSTUSUDVKVLSVCTGVLVBHIUEUFUGUHUIUKVIVEAUSLVFUSNZVHVDBDVMVGVAVCUT
+      VFUSUJULUMUNUO $.
+  $}
+
+  ${
     $d d D $.
     $( The conclusion accessor ` DConcn ` of a positive integer.  AI
        generated: this statement, its proof and this description were written

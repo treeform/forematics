@@ -623212,6 +623212,25 @@ $)
       PQUDUBRQUBSABFCTUA $.
   $}
 
+  ${
+    $d a p w $.
+    $( PA minus ~ df-pamn proves every axiom of Cobham's theory ~ df-rzn :
+       the axioms are sentences true in every model of PA minus by ~ pamnrmrzn
+       , so they are provable by the completeness theorem ~ cmplpamn .  This is
+       the instance R0 of PA minus in the Foundation library for Lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrprzn $p |- A. p e. R0n PAmn |-n p $=
+      ( cpamn va cv cprvn wbr crzn wral wcel vw cmodn wi csrg wa simpr adantr
+      pamnrmrzn syl2anc id breq2 rspcv syl mpd ex ralrimiva csentn wb rznsent
+      sselid cmplpamn mpbird rgen cbvralvw mpbi ) BCDZEFZCGHBADZEFZAGHUPCGUOGIZ
+      UPJDZUQKFZABHZUTUOKFZLZJMHZUSVDJMUSUTMIZNZVBVCVGVBNZVAAGHZVCVHVFVBVIVGVFV
+      BUSVFOPVGVBOUTAQRVHUSVIVCLVGUSVBUSUSVFUSSZPPVAVCAUOGUQUOUTKTUAUBUCUDUEUSU
+      OUFIUPVEUGUSGUFUOUHVJUIJUOAUJUBUKULUPURCAGUOUQBETUMUN $.
+  $}
+
 
 
 $(

@@ -395910,6 +395910,298 @@ $)
   $}
 
   ${
+    $d t A $.
+    $d t F $.
+    $d t X $.
+    $( The intersection of a finite nonempty collection of subsets of the
+       base set belongs to a filter if and only if every member of the
+       collection does.  Compare ~ filfi .  Ported from theorem
+       "Filter.sInter__mem" in Lean's Mathlib (Mathlib.Order.Filter.Finite).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    filintb $p |- ( ( F e. ( Fil ` X ) /\ ( A C_ ~P X /\ A =/= (/) /\ A e.
+        Fin ) ) -> ( |^| A e. F <-> A C_ F ) ) $=
+      ( vt cfil cfv wcel cpw wss c0 wne cfn w3a wa cv adantr simpr syl syl13anc
+      cint simplll simplr simpr1 sseldd elpwid intss1 filss ex ssrdv cfi simpll
+      simplr2 simplr3 elfir wceq filfi eleqtrd impbida ) BCEFZGZACHZIZAJKZALGZM
+      ZNZATZBGZABIZVFVHNZDABVJDOZAGZVKBGZVJVLNZUTVHVKCIVGVKIZVMUTVEVHVLUAVFVHVL
+      UBVNVKCVNAVAVKVJVBVLVFVBVHUTVBVCVDUCPPVJVLQZUDUEVNVLVOVPVKAUFRVGVKBCUGSUH
+      UIVFVINZVGBUJFZBVQUTVIVCVDVGVRGUTVEVIUKZVFVIQVBVCVDUTVIULVBVCVDUTVIUMABUS
+      UNSVQUTVRBUOVSBCUPRUQUR $.
+  $}
+
+  ${
+    $d f F $.
+    $d f G $.
+    $d f X $.
+    $( A set of sets is contained in a filter if and only if it is contained
+       in every ultrafilter containing the filter.  Compare ~ filufint .
+       Ported from theorem "Filter.le__iff__ultrafilter" in Lean's Mathlib
+       (Mathlib.Order.Filter.Ultrafilter.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    filssufilb $p |- ( F e. ( Fil ` X ) -> ( G C_ F <-> A. f e. ( UFil ` X
+        ) ( F C_ f -> G C_ f ) ) ) $=
+      ( cfil cfv wcel wss cufil crab cint wral filufint sseq2d ssintrab bitr3di
+      cv wi ) BDEFGZCBAQZHZADIFZJKZHCBHUACTHRAUBLSUCBCABDMNUAACUBOP $.
+  $}
+
+  ${
+    $d f A $.
+    $d f F $.
+    $d f X $.
+    $( A subset belongs to a filter if and only if it belongs to every
+       ultrafilter containing the filter.  Ported from theorem
+       "Filter.mem__iff__ultrafilter" in Lean's Mathlib
+       (Mathlib.Order.Filter.Ultrafilter.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    elfilufil $p |- ( ( F e. ( Fil ` X ) /\ A C_ X ) -> ( A e. F <-> A. f
+        e. ( UFil ` X ) ( F C_ f -> A e. f ) ) ) $=
+      ( cfil cfv wcel wss wa cv cufil crab cint wi wral wceq simpl filufint syl
+      cvv eleq2d wb filtop simpr ssexd elintrabg bitr3d ) CDEFGZADHZIZACBJZHZBD
+      KFZLMZGZACGULAUKGNBUMOZUJUNCAUJUHUNCPUHUIQZBCDRSUAUJATGUOUPUBUJADCUJUHDCG
+      UQCDUCSUHUIUDUEULBAUMTUFSUG $.
+  $}
+
+  ${
+    $d x y z X $.
+    $d x y z F $.
+    $d x y z G $.
+    $( If every member of an ultrafilter meets every member of a filter,
+       then the filter is contained in the ultrafilter.  Ported from theorem
+       "Ultrafilter.le__of__inf__neBot" in Lean's Mathlib
+       (Mathlib.Order.Filter.Ultrafilter.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ufilfilss $p |- ( ( F e. ( UFil ` X ) /\ G e. ( Fil ` X ) /\ A. x e. F
+        A. y e. G ( x i^i y ) =/= (/) ) -> G C_ F ) $=
+      ( vz cfv wcel cv cin c0 wne wral wa wn simpr adantr wceq neeq1d syl2anc
+      cufil cfil w3a simpl3 ineq1 ineq2 rspc2va syl21anc disjdifr nne mpbir a1i
+      cdif pm2.65da wss wb simpl1 simpl2 filelss ufilb mtbird notnotrd ex ssrdv
+      ) CEUAGHZDEUBGHZAIZBIZJZKLZBDMACMZUCZFDCVLFIZDHZVMCHZVLVNNZVOVPVOOZEVMUMZ
+      CHZVPVSVRVMJZKLZVPVSNZVSVNVKWAVPVSPVPVNVSVLVNPZQVPVKVSVEVFVKVNUDQVJWAVRVH
+      JZKLABVRVMCDVGVRRVIWDKVGVRVHUESVHVMRWDVTKVHVMVRUFSUGUHWAOZWBWEVTKRVMEUIVT
+      KUJUKULUNVPVEVMEUOZVQVSUPVEVFVKVNUQVPVFVNWFVEVFVKVNURWCVMDEUSTVMCEUTTVAVB
+      VCVD $.
+  $}
+
+  ${
+    $( A limit of a function along a filter is also a limit along any finer
+       filter.  Compare ~ flimss2 .  Ported from theorem
+       "Filter.Tendsto.mono__left" in Lean's Mathlib
+       (Mathlib.Order.Filter.Tendsto).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flfss $p |- ( ( ( J e. ( TopOn ` X ) /\ L e. ( Fil ` Y ) /\ M e. ( Fil
+        ` Y ) ) /\ ( F : Y --> X /\ L C_ M ) ) -> ( ( J fLimf L ) ` F ) C_ ( (
+        J fLimf M ) ` F ) ) $=
+      ( ctopon cfv wcel cfil wss wa cflim cflf syl filfbas syl3anc wceq flfval
+      co w3a cfm simpl1 cfbas toponmax simpl3 simprl fmfil simpl2 fmss syl32anc
+      wf simprr flimss2 3sstr4d ) BEGHIZCFJHZIZDUQIZUAZFEAULZCDKZLZLZBCEAUBTZHZ
+      MTZBDVEHZMTZABCNTHZABDNTHZVDUPVHEJHIZVFVHKZVGVIKUPURUSVCUCZVDEBIZDFUDHZIZ
+      VAVLVDUPVOVNEBUEOZVDUSVQUPURUSVCUFZDFPOZUTVAVBUGZBDAEFUHQVDVOCVPIZVQVAVBV
+      MVRVDURWBUPURUSVCUIZCFPOVTWAUTVAVBUMBCDAEFUJUKVHVFBEUNQVDUPURVAVJVGRVNWCW
+      AABCEFSQVDUPUSVAVKVIRVNVSWAABDEFSQUO $.
+  $}
+
+  ${
+    $( A cluster point of a function along a filter is also a cluster point
+       along any coarser filter.  Compare ~ fclsss2 .  Ported from theorem
+       "MapClusterPt.mono" in Lean's Mathlib (Mathlib.Topology.ClusterPt).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcfss $p |- ( ( ( J e. ( TopOn ` X ) /\ L e. ( Fil ` Y ) /\ M e. ( Fil
+        ` Y ) ) /\ ( F : Y --> X /\ L C_ M ) ) -> ( ( J fClusf M ) ` F ) C_ ( (
+        J fClusf L ) ` F ) ) $=
+      ( ctopon cfv wcel cfil wss wa cfcls cfcf syl filfbas syl3anc wceq fcfval
+      co w3a cfm simpl1 cfbas toponmax simpl2 simprl fmfil simpl3 fmss syl32anc
+      wf simprr fclsss2 3sstr4d ) BEGHIZCFJHZIZDUQIZUAZFEAULZCDKZLZLZBDEAUBTZHZ
+      MTZBCVEHZMTZABDNTHZABCNTHZVDUPVHEJHIZVHVFKZVGVIKUPURUSVCUCZVDEBIZCFUDHZIZ
+      VAVLVDUPVOVNEBUEOZVDURVQUPURUSVCUFZCFPOZUTVAVBUGZBCAEFUHQVDVOVQDVPIZVAVBV
+      MVRVTVDUSWBUPURUSVCUIZDFPOWAUTVAVBUMBCDAEFUJUKVHVFBEUNQVDUPUSVAVJVGRVNWCW
+      AABDEFSQVDUPURVAVKVIRVNVSWAABCEFSQUO $.
+  $}
+
+  ${
+    $( The limits of a function along the image of a filter are the limits
+       of the composition along the filter.  Ported from theorem
+       "Filter.tendsto__map'__iff" in Lean's Mathlib
+       (Mathlib.Order.Filter.Tendsto).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    flfco $p |- ( ( ( J e. ( TopOn ` X ) /\ Y e. V /\ L e. ( Fil ` Z ) ) /\
+        ( F : Y --> X /\ G : Z --> Y ) ) -> ( ( J fLimf ( ( Y FilMap G ) ` L )
+        ) ` F ) = ( ( J fLimf L ) ` ( F o. G ) ) ) $=
+      ( cfv wcel cfil wf wa cfm co cflf cflim wceq syl syl3anc ctopon w3a cfbas
+      ccom simpl1 simpl2 simpl3 filfbas simprr fmfil simprl flfval fco toponmax
+      syl2anc fmco syl32anc oveq2d eqtrd eqtr4d ) CFUAIJZGEJZDHKIJZUBZGFALZHGBL
+      ZMZMZACDGBNOIZPOIZCVIFANOIZQOZABUDZCDPOIZVHVAVIGKIJZVEVJVLRVAVBVCVGUEZVHV
+      BDHUCIJZVFVOVAVBVCVGUFZVHVCVQVAVBVCVGUGZDHUHSZVDVEVFUIZEDBGHUJTVDVEVFUKZA
+      CVIFGULTVHVNCDFVMNOIZQOZVLVHVAVCHFVMLZVNWDRVPVSVHVEVFWEWBWAHGFABUMUOVMCDF
+      HULTVHWCVKCQVHFCJZVBVQVEVFWCVKRVHVAWFVPFCUNSVRVTWBWADABCEFGHUPUQURUSUT $.
+  $}
+
+  ${
+    $( The cluster points of a composition along a filter are the cluster
+       points of the outer function along the image filter.  Ported from
+       theorem "mapClusterPt__comp" in Lean's Mathlib
+       (Mathlib.Topology.ClusterPt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcfco $p |- ( ( ( J e. ( TopOn ` X ) /\ Y e. V /\ L e. ( Fil ` Z ) ) /\
+        ( F : Y --> X /\ G : Z --> Y ) ) -> ( ( J fClusf L ) ` ( F o. G ) ) = (
+        ( J fClusf ( ( Y FilMap G ) ` L ) ) ` F ) ) $=
+      ( cfv wcel cfil wf wa cfcf co cfm cfcls wceq fcfval syl3anc ctopon simpl1
+      w3a ccom simpl3 simprl simprr fco syl2anc cfbas toponmax syl filfbas fmco
+      simpl2 syl32anc oveq2d eqtrd fmfil eqtr4d ) CFUAIJZGEJZDHKIJZUCZGFALZHGBL
+      ZMZMZABUDZCDNOIZCDGBPOIZFAPOIZQOZACVKNOIZVHVJCDFVIPOIZQOZVMVHVAVCHFVILZVJ
+      VPRVAVBVCVGUBZVAVBVCVGUEZVHVEVFVQVDVEVFUFZVDVEVFUGZHGFABUHUIVICDFHSTVHVOV
+      LCQVHFCJZVBDHUJIJZVEVFVOVLRVHVAWBVRFCUKULVAVBVCVGUOZVHVCWCVSDHUMULZVTWADA
+      BCEFGHUNUPUQURVHVAVKGKIJZVEVNVMRVRVHVBWCVFWFWDWEWAEDBGHUSTVTACVKFGSTUT $.
+  $}
+
+  ${
+    $d t F $.
+    $d t J $.
+    $d t X $.
+    fclscld.x $e |- X = U. J $.
+    $( The set of cluster points of a filter is closed.  Ported from theorem
+       "isClosed__setOfPred__clusterPt" in Lean's Mathlib
+       (Mathlib.Topology.ClusterPt).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fclscld $p |- ( ( J e. Top /\ F e. ( Fil ` X ) ) -> ( J fClus F ) e. (
+        Clsd ` J ) ) $=
+      ( vt ctop wcel cfil cfv wa cfcls co wceq cv ccl ciin c0 cif syl syl2anc
+      ccld fclsval wne wral simpr filn0 simpll filelss adantll clscld ralrimiva
+      wss iincld simpl 0cld ifcld eqeltrd ) BFGZACHIGZJZBAKLCCMZEAENZBOIIZPZQRB
+      UAIZEABCCDUBUTVAVDQVEUTAQUCZVCVEGZEAUDVDVEGUTUSVFURUSUEACUFSUTVGEAUTVBAGZ
+      JURVBCULZVGURUSVHUGUSVHVIURVBACUHUIVBBCDUJTUKEAVCBUMTUTURQVEGURUSUNBUOSUP
+      UQ $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $d x y J $.
+    $d x y L $.
+    $d x y X $.
+    $d x y Y $.
+    hausflfeq.x $e |- X = U. J $.
+    $( In a Hausdorff space, a function has at most one limit along a
+       filter.  Compare ~ hausflf .  Ported from theorem
+       "tendsto__nhds__unique" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hausflfeq $p |- ( ( ( J e. Haus /\ L e. ( Fil ` Y ) /\ F : Y --> X ) /\
+        ( A e. ( ( J fLimf L ) ` F ) /\ B e. ( ( J fLimf L ) ` F ) ) ) -> A = B
+        ) $=
+      ( vx vy cha wcel cfil cfv wf w3a wa cv wceq wral cflf simpr simpl hausflf
+      co wmo syl moel sylib eqeq1 eqeq2 rspc2va syl2anc ) DKLEGMNLGFCOPZACDEUAU
+      ENZLBUOLQZQZUPIRZJRZSZJUOTIUOTZABSZUNUPUBUQURUOLIUFZVAUQUNVCUNUPUCICDEFGH
+      UDUGIJUOUHUIUTVBAUSSIJABUOUOURAUSUJUSBAUKULUM $.
+  $}
+
+  ${
+    $d s u A $.
+    $d s u J $.
+    $d s u S $.
+    $d s u X $.
+    clsfcls.x $e |- X = U. J $.
+    $( A point is in the closure of a nonempty set if and only if it is a
+       cluster point of the filter generated by the set, which is Mathlib's
+       principal filter.  Ported from theorem "mem__closure__iff__clusterPt" in
+       Lean's Mathlib (Mathlib.Topology.ClusterPt).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clsfcls $p |- ( ( J e. Top /\ S C_ X /\ S =/= (/) ) -> ( A e. ( ( cls `
+        J ) ` S ) <-> A e. ( J fClus ( X filGen { S } ) ) ) ) $=
+      ( vs vu ctop wcel wss cfv co wa cv wb syl syl3anc cvv adantr sseldd cfcls
+      c0 wne w3a ccl csn wral simpll simp1d wrex cfbas simp2 simp3 ctopon simp1
+      cfg toptopon sylib toponmax snfbas elfg biimpa adantlr simpld ssexd sseq1
+      simprd rexsng mpbid clsss simplr ralrimiva cfil isfcls2 syl2anc mpbird ex
+      fgcl ssfg snidg fclssscls sseld impbid ) CHIZBDJZBUBUCZUDZABCUEKZKZIZACDB
+      UFZUPLZUALZIZWGWJWNWGWJMZWNAFNZWHKZIZFWLUGZWOWRFWLWOWPWLIZMZWIWQAXAWDWPDJ
+      ZBWPJZWIWQJXAWDWEWFWGWJWTUHUIXAXBGNZWPJZGWKUJZWGWTXBXFMZWJWGWTXGWGWKDUKKI
+      ZWTXGOWGWEWFDCIZXHWDWEWFULZWDWEWFUMWGCDUNKIZXIWGWDXKWDWEWFUOCDEUQURZDCUSP
+      ZBDCUTQZGWPWKDVAPVBVCZVDXAXFXCXAXBXFXOVGXABRIZXFXCOWOXPWTWGXPWJWGBDCXMXJV
+      EZSSXEXCGBRXDBWPVFVHPVIWPBCDEVJQWGWJWTVKTVLWGWNWSOZWJWGXKWLDVMKIZXRXLWGXH
+      XSXNWKDVRPAWLCDFVNVOSVPVQWGWMWIAWGBWLIWMWIJWGWKWLBWGXHWKWLJXNWKDVSPWGXPBW
+      KIXQBRVTPTBWLCWAPWBWC $.
+  $}
+
+  ${
+    $d n A $.
+    $d n J $.
+    $d n X $.
+    flimfgsn.x $e |- X = U. J $.
+    $( A point is a limit of the filter of all sets containing it, which is
+       Mathlib's pure filter.  Compare ~ neiflim .  Ported from theorem
+       "pure__le__nhds" in Lean's Mathlib (Mathlib.Topology.Neighborhoods).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    flimfgsn $p |- ( ( J e. Top /\ A e. X ) -> A e. ( J fLim ( X filGen { {
+        A } } ) ) ) $=
+      ( vn ctop wcel wa csn cnei cfv cflim co cfg ctopon cfil wss simpr syl2anc
+      syl simpl toptopon sylib cfbas cv cpw crab wceq toponmax simpld fgcl wral
+      uffix neisspw simpll ssnei simplr snssg mpbird ralrimiva jca ssrab sylibr
+      wb simprd sseqtrd flimss2 syl3anc neiflim sseldd ) BFGZACGZHZBAIZBJKKZLMZ
+      BCVNIZNMZLMZAVMBCOKGZVRCPKGZVOVRQVPVSQVMVKVTVKVLUAZBCDUBUCZVMVQCUDKGZWAVM
+      WDAEUEZGZECUFZUGZVRUHZVMCBGZVLWDWIHVMVTWJWCCBUITVKVLRZEABCUMSZUJVQCUKTVMV
+      OWHVRVMVOWGQZWFEVOULZHVOWHQVMWMWNVMVKWMWBVNBCDUNTVMWFEVOVMWEVOGZHZWFVNWEQ
+      ZWPVKWOWQVKVLWOUOVMWORVNBWEUPSWPVLWFWQVDVKVLWOUQAWECURTUSUTVAWFEWGVOVBVCV
+      MWDWIWLVEVFVRVOBCVGVHVMVTVLAVPGWCWKABCVISVJ $.
+  $}
+
+  ${
+    $( A point is a cluster point of every filter contained in its
+       neighborhood filter.  Ported from theorem "ClusterPt.of__nhds__le" in
+       Lean's Mathlib (Mathlib.Topology.ClusterPt).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fclsneiss $p |- ( ( ( J e. ( TopOn ` X ) /\ A e. X /\ F e. ( Fil ` X )
+        ) /\ F C_ ( ( nei ` J ) ` { A } ) ) -> A e. ( J fClus F ) ) $=
+      ( ctopon cfv wcel cfil w3a csn cnei wss wa cfcls co simpl1 simpl3 fclsss2
+      simpr syl3anc cflim flimfcls simpl2 neiflim syl2anc sselid sseldd ) CDEFG
+      ZADGZBDHFGZIZBAJCKFFZLZMZCULNOZCBNOZAUNUHUJUMUOUPLUHUIUJUMPZUHUIUJUMQUKUM
+      SBULCDRTUNCULUAOZUOAULCUBUNUHUIAURGUQUHUIUJUMUCACDUDUEUFUG $.
+  $}
+
+  ${
     $d A a x $.  $d B a x $.  $d F a x $.  $d J a x $.  $d K a x $.
     $d X a x $.  $d ph a x $.
     flfcntr.c $e |- C = U. J $.

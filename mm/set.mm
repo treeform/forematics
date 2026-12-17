@@ -71027,6 +71027,332 @@ $)
   $}
 
   ${
+    $( Subclass theorem for indexed intersection.  Compare ~ ss2iun and ~
+       iinss1 .  Ported from theorem "iInter__mono" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Indexed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ss2iin $p |- ( A. x e. A B C_ C -> |^|_ x e. A B C_ |^|_ x e. A C ) $=
+      ( wss wral ciin cv wcel wi iinss2 sstr2 syl ralimia nfii1 ssiinf sylibr )
+      CDEZABFABCGZDEZABFSABDGERTABAHBISCERTJABCKSCDLMNABDSABCOPQ $.
+  $}
+
+  ${
+    $d x y z $.
+    $d y z A $.
+    $d x z B $.
+    $d z C $.
+    $( Commutation of indexed intersections.  Compare ~ iuncom .  Ported
+       from theorem "iInter__comm" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Indexed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iincom $p |- |^|_ x e. A |^|_ y e. B C = |^|_ y e. B |^|_ x e. A C $=
+      ( vz ciin cv wcel wral wb cvv eliin elv ralbii bitri ralcom bitr4i eqriv
+      ) FACBDEGZGZBDACEGZGZFHZUAIZUDEIZACJZBDJZUDUCIZUEUFBDJZACJZUHUEUDTIZACJZU
+      KUEUMKFAUDCTLMNULUJACULUJKFBUDDELMNOPUFABCDQPUIUDUBIZBDJZUHUIUOKFBUDDUBLM
+      NUNUGBDUNUGKFAUDCELMNOPRS $.
+  $}
+
+  ${
+    $d x y $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $( Separate a union in the index of an indexed intersection.  Compare ~
+       iunxun .  Ported from theorem "biInter__union" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Bounded).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iinxun $p |- |^|_ x e. ( A u. B ) C = ( |^|_ x e. A C i^i |^|_ x e. B C
+        ) $=
+      ( vy cun ciin cin cv wcel wral wa cvv eliin elv ralunb bitri elin anbi12i
+      wb bitr4i eqriv ) EABCFZDGZABDGZACDGZHZEIZUDJZUHDJZABKZUJACKZLZUHUGJZUIUJ
+      AUCKZUMUIUOTEAUHUCDMNOUJABCPQUNUHUEJZUHUFJZLUMUHUEUFRUPUKUQULUPUKTEAUHBDM
+      NOUQULTEAUHCDMNOSQUAUB $.
+  $}
+
+  ${
+    $d x C $.
+    $d x X $.
+    iinxunsn.1 $e |- ( x = X -> B = C ) $.
+    $( Append an element to the index of an indexed intersection.  Compare ~
+       iinxun and ~ iinxsng .  Ported from theorem "biInter__insert" in Lean's
+       Mathlib (Mathlib.Data.Set.Lattice.Bounded).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iinxunsn $p |- ( X e. V -> |^|_ x e. ( A u. { X } ) B = ( |^|_ x e. A B
+        i^i C ) ) $=
+      ( wcel csn cun ciin cin iinxun iinxsng ineq2d eqtrid ) FEHZABFIZJCKABCKZA
+      RCKZLSDLABRCMQTDSAFCDEGNOP $.
+  $}
+
+  ${
+    $d x B $.
+    $( Commutation of a union with an indexed intersection.  Compare ~
+       iinun2 and ~ iunin1 .  Ported from theorem "iInter__union" in Lean's
+       Mathlib (Mathlib.Data.Set.Lattice.Indexed).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iinun1 $p |- |^|_ x e. A ( C u. B ) = ( |^|_ x e. A C u. B ) $=
+      ( cun ciin wceq cv wcel uncom a1i iineq2i iinun2 eqtri ) ABDCEZFABCDEZFZA
+      BDFZCEZABOPOPGAHBIDCJKLQCRESABCDMCRJNN $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( Commutation of a union with an indexed union over a nonempty index
+       class.  Compare ~ iunun and ~ iinun2 .  Ported from theorem
+       "union__iUnion" in Lean's Mathlib (Mathlib.Data.Set.Lattice.Indexed).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iunun2 $p |- ( A =/= (/) -> U_ x e. A ( B u. C ) = ( B u. U_ x e. A C )
+        ) $=
+      ( c0 wne cun ciun iunun iunconst uneq1d eqtrid ) BEFZABCDGHABCHZABDHZGCOG
+      ABCDIMNCOABCJKL $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( Commutation of a union with an indexed union over a nonempty index
+       class.  Compare ~ iunun2 and ~ iunin1 .  Ported from theorem
+       "iUnion__union" in Lean's Mathlib (Mathlib.Data.Set.Lattice.Indexed).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iunun1 $p |- ( A =/= (/) -> U_ x e. A ( C u. B ) = ( U_ x e. A C u. B )
+        ) $=
+      ( c0 wne cun ciun iunun iunconst uneq2d eqtrid ) BEFZABDCGHABDHZABCHZGNCG
+      ABDCIMOCNABCJKL $.
+  $}
+
+  ${
+    uniunsn.1 $e |- B e. _V $.
+    $( The union of a class with an element added.  Compare ~ intunsn .
+       Ported from theorem "sUnion__insert" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Bounded).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uniunsn $p |- U. ( A u. { B } ) = ( U. A u. B ) $=
+      ( csn cun cuni uniun unisn uneq2i eqtri ) ABDZEFAFZKFZELBEAKGMBLBCHIJ $.
+  $}
+
+  ${
+    $d x A $.
+    $( The image of an indexed intersection is included in the intersection
+       of the images.  Compare ~ imaiun .  Ported from theorem
+       "image__iInter__subset" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Image).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imaiinss $p |- ( A " |^|_ x e. B C ) C_ |^|_ x e. B ( A " C ) $=
+      ( ciin cima wss wral wcel iinss2 imass2 syl rgen nfii1 nfima ssiinf mpbir
+      cv nfcv ) BACDEZFZACBDFZEGUAUBGZACHUCACARCITDGUCACDJTDBKLMACUBUAABTABSACD
+      NOPQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( The image of an intersection is included in the intersection of the
+       images.  Compare ~ imauni .  Ported from theorem "image__sInter__subset"
+       in Lean's Mathlib (Mathlib.Data.Set.Lattice.Image).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    imaintss $p |- ( A " |^| B ) C_ |^|_ x e. B ( A " x ) $=
+      ( cint cima cv ciin wss wral wcel intss1 imass2 syl rgen ssiin mpbir ) BC
+      DZEZACBAFZEZGHRTHZACIUAACSCJQSHUASCKQSBLMNACTROP $.
+  $}
+
+  ${
+    $d x C $.
+    $( An indexed union is disjoint from a class iff each member of the
+       family is.  Compare ~ iunin1 and ~ iunss .  Ported from theorem
+       "disjoint__iUnion__left" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Disjoint).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iunin1eq0 $p |- ( ( U_ x e. A B i^i C ) = (/) <-> A. x e. A ( B i^i C )
+        = (/) ) $=
+      ( ciun cin c0 wceq wral iunin1 eqeq1i wss ss0b iunss ralbii bitri bitr3i
+      ) ABCEDFZGHABCDFZEZGHZSGHZABIZTRGABDCJKUATGLZUCTMUDSGLZABIUCABSGNUEUBABSM
+      OPQQ $.
+  $}
+
+  ${
+    $d x C $.
+    $( A class is disjoint from an indexed union iff it is disjoint from
+       each member of the family.  Compare ~ iunin1eq0 .  Ported from theorem
+       "disjoint__iUnion__right" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Disjoint).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iunin2eq0 $p |- ( ( C i^i U_ x e. A B ) = (/) <-> A. x e. A ( C i^i B )
+        = (/) ) $=
+      ( ciun cin c0 wceq wral iunin2 eqeq1i wss ss0b iunss ralbii bitri bitr3i
+      ) DABCEFZGHABDCFZEZGHZSGHZABIZTRGABDCJKUATGLZUCTMUDSGLZABIUCABSGNUEUBABSM
+      OPQQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( The union of a class is disjoint from a class iff each of its
+       elements is.  Compare ~ iunin1eq0 and ~ uni0c .  Ported from theorem
+       "disjoint__sUnion__left" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Disjoint).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uniin1eq0 $p |- ( ( U. A i^i B ) = (/) <-> A. x e. A ( x i^i B ) = (/)
+        ) $=
+      ( cuni cin c0 wceq cv ciun wral uniiun ineq1i eqeq1i iunin1eq0 bitri ) BD
+      ZCEZFGABAHZIZCEZFGRCEFGABJQTFPSCABKLMABRCNO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( A class is disjoint from the union of a class iff it is disjoint from
+       each of its elements.  Compare ~ uniin1eq0 .  Ported from theorem
+       "disjoint__sUnion__right" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Disjoint).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    uniin2eq0 $p |- ( ( B i^i U. A ) = (/) <-> A. x e. A ( B i^i x ) = (/)
+        ) $=
+      ( cuni cin c0 wceq cv ciun wral uniiun ineq2i eqeq1i iunin2eq0 bitri ) CB
+      DZEZFGCABAHZIZEZFGCREFGABJQTFPSCABKLMABRCNO $.
+  $}
+
+  ${
+    $( An indexed intersection is the universal class iff each member of the
+       family is.  Compare ~ ssiin and ~ vss .  Ported from theorem
+       "iInter__eq__univ" in Lean's Mathlib (Mathlib.Data.Set.Lattice.Indexed).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iineqv $p |- ( |^|_ x e. A B = _V <-> A. x e. A B = _V ) $=
+      ( ciin cvv wceq wss wral vss ssiin ralbii bitri bitr3i ) ABCDZEFENGZCEFZA
+      BHZNIOECGZABHQABCEJRPABCIKLM $.
+  $}
+
+  ${
+    $( The indexed intersection of the universal class is the universal
+       class.  Compare ~ iineqv and ~ 0iin .  Ported from theorem
+       "iInter__univ" in Lean's Mathlib (Mathlib.Data.Set.Lattice.Indexed).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iinv $p |- |^|_ x e. A _V = _V $=
+      ( cvv ciin wceq wral cv wcel eqid a1i rgen iineqv mpbir ) ABCDCECCEZABFNA
+      BNAGBHCIJKABCLM $.
+  $}
+
+  ${
+    $( The indexed union of intersections is included in the intersection of
+       the indexed unions.  Compare ~ iuniin and ~ ss2iun .  Ported from
+       theorem "iUnion__inter__subset" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Indexed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iuninss $p |- U_ x e. A ( B i^i C ) C_ ( U_ x e. A B i^i U_ x e. A C )
+        $=
+      ( cin ciun wss ss2iun cv wcel inss1 a1i mprg inss2 ssini ) ABCDEZFZABCFZA
+      BDFZPCGZQRGABABPCHTAIBJZCDKLMPDGZQSGABABPDHUBUACDNLMO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $( Distributive law for Cartesian product over the union of a class.
+       Compare ~ xpiundi and ~ uniiun .  Ported from theorem "prod__sUnion" in
+       Lean's Mathlib (Mathlib.Data.Set.Lattice.Image).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpunidi $p |- ( C X. U. A ) = U_ x e. A ( C X. x ) $=
+      ( cuni cxp cv ciun uniiun xpeq2i xpiundi eqtri ) CBDZECABAFZGZEABCMEGLNCA
+      BHIABMCJK $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $( Distributive law for Cartesian product over the union of a class.
+       Compare ~ xpiundir and ~ xpunidi .  Ported from theorem
+       "sUnion__prod__const" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Image).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xpunidir $p |- ( U. A X. C ) = U_ x e. A ( x X. C ) $=
+      ( cuni cxp cv ciun uniiun xpeq1i xpiundir eqtri ) BDZCEABAFZGZCEABMCEGLNC
+      ABHIABMCJK $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( The difference of two indexed unions of the same family is included
+       in the indexed union over the difference of the index classes.  Compare
+       ~ iunxun and ~ iundif1 .  Ported from theorem
+       "biUnion__sdiff__biUnion__subset" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Bounded).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iundifiunss $p |- ( U_ x e. A C \ U_ x e. B C ) C_ U_ x e. ( A \ B ) C
+        $=
+      ( ciun cdif cun wss ssun1 undif1 sseqtrri iunss1 ax-mp iunxun uncom eqtri
+      sseqtri ssundif mpbi ) ABDEZACDEZABCFZDEZGZHTUAFUCHTAUBCGZDEZUDBUEHTUFHBB
+      CGUEBCIBCJKABUEDLMUFUCUAGUDAUBCDNUCUAOPQTUAUCRS $.
+  $}
+
+  ${
     $d x y A $.  $d x y F $.
     $( The indexed union of a function's values is the union of its range.
        Compare Definition 5.4 of [Monk1] p. 50.  (Contributed by NM,

@@ -523285,6 +523285,251 @@ $)
       FGUDVBUSRUSRUEZVBJTLMUFVCVATJLVCVARSKTUSRSUCUGUHUIUJUKUOURAEULUM $.
   $}
 
+  ${
+    usgredgvdgt0r.e $e |- E = ( Edg ` G ) $.
+    $( The second endpoint of an edge of a simple graph has positive degree.
+       Compare ~ usgredgvdgt0 .  Ported from theorem
+       "SimpleGraph.Adj.degree__pos__right" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgredgvdgt0r $p |- ( ( G e. USGraph /\ { W , U } e. E ) -> 0 < ( (
+        VtxDeg ` G ) ` U ) ) $=
+      ( cusgr wcel cpr wa cc0 cvtxdg cfv prcom eleq1i anbi2i usgredgvdgt0 sylbi
+      clt wbr ) CFGZDAHZBGZITADHZBGZIJACKLLRSUBUDTUAUCBDAMNOABCDEPQ $.
+  $}
+
+  ${
+    $d e A $.
+    $d e B $.
+    $d e C $.
+    $d e E $.
+    $( A pair belongs to the set of edges containing a vertex if and only if
+       it is an edge and the vertex is one of its two elements.  Ported from
+       theorem "SimpleGraph.mk'__mem__incidenceSet__iff" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    incsetpr $p |- ( A e. V -> ( { B , C } e. { e e. E | A e. e } <-> ( { B
+        , C } e. E /\ ( A = B \/ A = C ) ) ) ) $=
+      ( cpr cv wcel crab wa wceq wo eleq2 elrab elprg anbi2d bitrid ) BCGZADHZI
+      ZDEJISEIZASIZKAFIZUBABLACLMZKUAUCDSETSANOUDUCUEUBABCFPQR $.
+  $}
+
+  ${
+    $d e U $.
+    $d e W $.
+    $d e E $.
+    $( A pair belongs to the set of edges containing its first element if
+       and only if it is an edge.  Ported from theorem
+       "SimpleGraph.mem__incidenceSet" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    incsetpr1 $p |- ( U e. V -> ( { U , W } e. { e e. E | U e. e } <-> { U
+        , W } e. E ) ) $=
+      ( wcel cpr cv crab wa eleq2 elrab prid1g biantrud bitr4id ) ADFZAEGZABHZF
+      ZBCIFQCFZAQFZJTSUABQCRQAKLPUATAEDMNO $.
+  $}
+
+  ${
+    $d e U $.
+    $d e W $.
+    $d e E $.
+    $( A pair belongs to the set of edges containing its second element if
+       and only if it is an edge.  Ported from theorem
+       "SimpleGraph.mk'__mem__incidenceSet__right__iff" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    incsetpr2 $p |- ( W e. V -> ( { U , W } e. { e e. E | W e. e } <-> { U
+        , W } e. E ) ) $=
+      ( wcel cpr cv crab wa eleq2 elrab prid2g biantrud bitr4id ) EDFZAEGZEBHZF
+      ZBCIFQCFZEQFZJTSUABQCRQEKLPUATAEDMNO $.
+  $}
+
+  ${
+    $d e U $.
+    $d e W $.
+    $d e E $.
+    incsetnb.e $e |- E = ( Edg ` G ) $.
+    $( In a simple graph, the pair of two vertices belongs to the set of
+       edges containing the first one if and only if the second one is a
+       neighbor of the first one.  Ported from theorem
+       "SimpleGraph.mem__incidence__iff__neighbor" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    incsetnb $p |- ( ( G e. USGraph /\ U e. V ) -> ( { U , W } e. { e e. E
+        | U e. e } <-> W e. ( G NeighbVtx U ) ) ) $=
+      ( cusgr wcel wa cpr cv crab cnbgr co incsetpr1 adantl nbusgreledg prcom
+      wb eleq1i bitrdi adantr bitr4d ) DHIZAEIZJAFKZABLIBCMIZUGCIZFDANOIZUFUHUI
+      TUEABCEFPQUEUJUITUFUEUJFAKZCIUICDAFGRUKUGCFASUAUBUCUD $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x E $.
+    $d x G $.
+    $d e A $.
+    $d e B $.
+    $d e E $.
+    $d e x $.
+    usgrincsetin.e $e |- E = ( Edg ` G ) $.
+    $( In a simple graph, the only possible edge containing two different
+       vertices is their pair.  Ported from theorem
+       "SimpleGraph.incidenceSet__inter__incidenceSet__subset" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrincsetin $p |- ( ( G e. USGraph /\ A =/= B ) -> ( { e e. E | A e. e
+        } i^i { e e. E | B e. e } ) C_ { { A , B } } ) $=
+      ( vx cusgr wcel wa cv crab wceq cvv syl eleq2 elrab sylib simprd elex wne
+      cin cpr csn cupgr simpll usgrupgr simpr elin1d simpld elin2d prssd simplr
+      wss cvtx cfv eqid upgredgpr syl33anc eqcomd velsn sylibr ex ssrdv ) EHIZA
+      BUAZJZGACKZIZCDLZBVHIZCDLZUBZABUCZUDZVGGKZVMIZVPVOIZVGVQJZVPVNMVRVSVNVPVS
+      EUEIZVPDIZVNVPUNANIZBNIZVFVNVPMVSVEVTVEVFVQUFEUGOVSWAAVPIZVSVPVJIWAWDJVSV
+      JVLVPVGVQUHZUIVIWDCVPDVHVPAPQRZUJVSABVPVSWAWDWFSZVSWABVPIZVSVPVLIWAWHJVSV
+      JVLVPWEUKVKWHCVPDVHVPBPQRSZULVSWDWBWGAVPTOVSWHWCWIBVPTOVEVFVQUMABVPNDEEUO
+      UPZNWJUQFURUSUTGVNVAVBVCVD $.
+  $}
+
+  ${
+    $d e A $.
+    $d e B $.
+    $d e E $.
+    usgrincsetinedg.e $e |- E = ( Edg ` G ) $.
+    $( In a simple graph, the only edge containing both endpoints of an edge
+       is that edge.  Ported from theorem
+       "SimpleGraph.incidenceSet__inter__incidenceSet__of__adj" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrincsetinedg $p |- ( ( G e. USGraph /\ { A , B } e. E ) -> ( { e e.
+        E | A e. e } i^i { e e. E | B e. e } ) = { { A , B } } ) $=
+      ( cusgr wcel cpr wa cv crab cin csn wne wss simpl wb syl mpbird usgredgne
+      usgrincsetin syl2anc simpr cvtx cfv usgrpredgv simpld incsetpr1 incsetpr2
+      eqid simprd elind snssd eqssd ) EGHZABIZDHZJZACKZHCDLZBUTHCDLZMZUQNZUSUPA
+      BOVCVDPUPURQDEABFUAABCDEFUBUCUSUQVCUSVAVBUQUSUQVAHZURUPURUDZUSAEUEUFZHZVE
+      URRUSVHBVGHZDEABVGFVGUKUGZUHACDVGBUISTUSUQVBHZURVFUSVIVKURRUSVHVIVJULACDV
+      GBUJSTUMUNUO $.
+  $}
+
+  ${
+    $d e A $.
+    $d e B $.
+    $d e C $.
+    $d e E $.
+    usgrincsetadj.e $e |- E = ( Edg ` G ) $.
+    $( In a simple graph, two different vertices lying on a common edge are
+       adjacent.  Ported from theorem "SimpleGraph.adj__of__mem__incidenceSet"
+       in Lean's Mathlib (Mathlib.Combinatorics.SimpleGraph.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    usgrincsetadj $p |- ( ( ( G e. USGraph /\ A =/= B ) /\ ( C e. { e e. E
+        | A e. e } /\ C e. { e e. E | B e. e } ) ) -> { A , B } e. E ) $=
+      ( cusgr wcel wne wa cv crab cpr csn wceq cin wss simpl syl simpr eqeltrrd
+      usgrincsetin elin sylibr sseldd elsni ssrab2 simpld sselid ) FHIABJKZCADL
+      ZIZDEMZIZCBULIDEMZIZKZKZCABNZEUSCUTOZICUTPUSUNUPQZVACUSUKVBVARUKURSABDEFG
+      UCTUSURCVBIUKURUAZCUNUPUDUEUFCUTUGTUSUNECUMDEUHUSUOUQVCUIUJUB $.
+  $}
+
+  ${
+    $d e A $.
+    $d e B $.
+    $d e E $.
+    usgrincsetin0.e $e |- E = ( Edg ` G ) $.
+    $( In a simple graph, no edge contains two different nonadjacent
+       vertices.  Ported from theorem
+       "SimpleGraph.incidenceSet__inter__incidenceSet__of__not__adj" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrincsetin0 $p |- ( ( G e. USGraph /\ A =/= B /\ -. { A , B } e. E )
+        -> ( { e e. E | A e. e } i^i { e e. E | B e. e } ) = (/) ) $=
+      ( cusgr wcel wne cpr wn w3a cv crab cin c0 wss wceq csn ssrab2 a1i disjsn
+      ssinss1 ax-mp simp1 simp2 usgrincsetin syl2anc ssind simp3 sylibr sseqtrd
+      ss0 syl ) EGHZABIZABJZDHKZLZACMZHZCDNZBUTHCDNZOZPQVDPRUSVDDUQSZOZPUSVDDVE
+      VDDQZUSVBDQVGVACDTVBVCDUCUDUAUSUOUPVDVEQUOUPURUEUOUPURUFABCDEFUGUHUIUSURV
+      FPRUOUPURUJDUQUBUKULVDUMUN $.
+  $}
+
+  ${
+    $d a b A $.
+    $d a b B $.
+    $d a b V $.
+    usgredgvtxgt1.v $e |- V = ( Vtx ` G ) $.
+    usgredgvtxgt1.e $e |- E = ( Edg ` G ) $.
+    $( A simple graph with an edge has at least two vertices.  Ported from
+       theorem "SimpleGraph.Adj.nontrivial" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgredgvtxgt1 $p |- ( ( G e. USGraph /\ { A , B } e. E ) -> 1 < ( # ` V
+        ) ) $=
+      ( va vb cusgr wcel cpr wa cv wne wrex c1 cfv cvv cvtx chash simpld simprd
+      clt wbr usgrpredgv usgredgne neeq1 neeq2 rspc2ev syl3anc fvex hashgt12elb
+      wb eqeltri ax-mp sylibr ) DJKABLCKMZHNZINZOZIEPHEPZQEUARUDUEZURAEKZBEKZAB
+      OZVBURVDVECDABEGFUFZUBURVDVEVGUCCDABGUGVAVFAUTOHIABEEUSAUTUHUTBAUIUJUKESK
+      VCVBUNEDTRSFDTULUOESHIUMUPUQ $.
+  $}
+
+  ${
+    $d v E $.
+    $d v G $.
+    $d v U $.
+    $d v V $.
+    usgrvdn0vtxgt1.v $e |- V = ( Vtx ` G ) $.
+    usgrvdn0vtxgt1.e $e |- E = ( Edg ` G ) $.
+    $( A simple graph with a vertex of nonzero degree has at least two
+       vertices.  Ported from theorem
+       "SimpleGraph.nontrivial__of__degree__ne__zero" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrvdn0vtxgt1 $p |- ( ( G e. USGraph /\ U e. V /\ ( ( VtxDeg ` G ) ` U
+        ) =/= 0 ) -> 1 < ( # ` V ) ) $=
+      ( vv cusgr wcel cvtxdg cfv cc0 wne w3a cv cpr wrex c1 chash wn simp1 wceq
+      clt wbr simp3 neneqd wb usgrvd0nedgb syl2anc bicomd con1bid usgredgvtxgt1
+      simp2 mpbid ex rexlimdvw sylc ) CHIZADIZACJKKZLMZNZURAGOZPBIZGDQZRDSKUCUD
+      ZURUSVAUAZVBUTLUBZTVEVBUTLURUSVAUEUFVBVEVHVBVHVETZVBURUSVHVIUGVGURUSVAUMG
+      ABCDEFUHUIUJUKUNURVDVFGDURVDVFAVCBCDEFULUOUPUQ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

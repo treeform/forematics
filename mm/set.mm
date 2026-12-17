@@ -588148,6 +588148,469 @@ $)
       KUHKKSSUIVHCDKKUJUKADCULUMAKBHUNUOTVAVCAKUTBUPUQT $.
   $}
 
+  ${
+    $d x y $.
+    $d i j S $.
+    $d i j N $.
+    lnumbodycl.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp
+      x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( The body of a Church numeral is a term.  This is set.mm
+       infrastructure for Church numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbodycl $p |- ( N e. NN0 -> ( S ` N ) e. NN0 ) $=
+      ( vi vj cn0 wcel cfv id cv cc0 c1 co wceq fveq2d eleq1d a1i syl lnumbody0
+      caddc clvar 0nn0 lvarcl mpbird wa clapp simpr lappcl2 syl2anc lnumbodysuc
+      1nn0 simpl nn0indd ) DHIZUPUPDCJZHIZUPKZUSUPFLZCJZHIMCJZHIZGLZCJZHIZVDNUB
+      OZCJZHIZURFGDUTMPZVAVBHVJUTMCVJKQRUTVDPZVAVEHVKUTVDCVKKQRUTVGPZVAVHHVLUTV
+      GCVLKQRUTDPZVAUQHVMUTDCVMKQRUPVCMUCJZHIZUPMHIZVOVPUPUDSMUETUPVBVNHVBVNPUP
+      ABCEUASRUFUPVDHIZUGZVFUGZVINUCJZVEUHOZHIZVSVTHIZVFWBVSNHIZWCWDVSUMSNUETVR
+      VFUIVTVEUJUKVSVHWAHVSVQVHWAPVSVRVQVRVFUNUPVQUITABCVDEULTRUFUOUK $.
+  $}
+
+  ${
+    $d x y $.
+    $( A Church numeral is a term.  This is set.mm infrastructure for Church
+       numerals, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumcl $p |- ( N e. NN0 -> ( LNum ` N ) e. NN0 ) $=
+      ( vx vy cn0 wcel clnum cfv cvv c1 clvar cv clapp co cc0 csn cxp clabs syl
+      cmpo labscl cseq id eqid lnumbodycl wceq lnumval eleq1d mpbird ) ADEZAFGZ
+      DEABCHHIJGBKLMSDNJGOPNUAZGZQGZQGZDEZUIUMDEZUOUIULDEZUPUIUIUQUIUBZBCUKAUKU
+      CUDRULTRUMTRUIUJUNDUIUIUJUNUEURBCAUFRUGUH $.
+  $}
+
+  ${
+    $d n x y $.
+    $( The Church numerals map nonnegative integers to terms.  This is
+       set.mm infrastructure for Church numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumf $p |- LNum : NN0 --> NN0 $=
+      ( vn vx vy cn0 clnum wf wfn cv cfv wcel wral cvv clvar clapp cmpo cc0 csn
+      c1 co clabs cxp cseq fvex df-lnum fnmpti lnumcl rgen ffnfv mpbir2an ) DDE
+      FEDGAHZEIDJZADKADUJBCLLRMIBHNSODPMIQUAPUBITIZTIEULTUCBCAUDUEUKADUJUFUGADD
+      EUHUI $.
+  $}
+
+  ${
+    $d x y $.
+    $d i j S $.
+    $d i j N $.
+    $d i j C $.
+    lnumbodylift.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 )
+      LApp x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( The body of a Church numeral has no variable of index two or more, so
+       lifting it at a cutoff of at least two leaves it unchanged.  This is
+       set.mm infrastructure for Church numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbodylift $p |- ( ( N e. NN0 /\ C e. NN0 /\ 2 <_ C ) -> ( ( LLift `
+        ( S ` N ) ) ` C ) = ( S ` N ) ) $=
+      ( cn0 wcel c2 wbr cfv cllift wceq cc0 c1 fveq2d fveq1d a1i nn0red syl cle
+      vi vj w3a id simp1 cv caddc co eqeq12d clvar lnumbody0 clt 0nn0 2nn0 2pos
+      simp2 simp3 ltletrd lliftvarlt eqtrd eqtr4d clapp simpl simpr lnumbodysuc
+      syl3anc wa 1nn0 lvarcl lnumbodycl lliftapp 1lt2 oveq12d nn0indd syl2anc )
+      EGHZCGHZICUAJZUDZVTVQCEDKZLKZKZWAMZVTUEVQVRVSUFVTCUBUGZDKZLKZKZWFMCNDKZLK
+      ZKZWIMCUCUGZDKZLKZKZWMMZCWLOUHUIZDKZLKZKZWRMWDUBUCEWENMZWHWKWFWIXACWGWJXA
+      WFWILXAWENDXAUEPZPQXBUJWEWLMZWHWOWFWMXCCWGWNXCWFWMLXCWEWLDXCUEPZPQXDUJWEW
+      QMZWHWTWFWRXECWGWSXEWFWRLXEWEWQDXEUEPZPQXFUJWEEMZWHWCWFWAXGCWGWBXGWFWALXG
+      WEEDXGUEPZPQXHUJVTWKNUKKZWIVTWKCXILKZKZXIVTCWJXJVTWIXILWIXIMVTABDFULRZPQV
+      TNGHZVRNCUMJXKXIMXMVTUNRZVQVRVSUQZVTNICVTNXNSVTIIGHZVTUORSVTCXOSNIUMJVTUP
+      RVQVRVSURZUSCNUTVGVAXLVBVTWLGHZVHZWPVHZWTOUKKZWMVCUIZWRXTWTCYALKKZWOVCUIZ
+      YBXTWTCYBLKZKZYDXTCWSYEXTWRYBLXTXRWRYBMXTXSXRXSWPVDZVTXRVETZABDWLFVFTZPQX
+      TYAGHZWMGHZVRYFYDMXTOGHZYJYLXTVIRZOVJTXTXRYKYHABDWLFVKTXTVTVRXTXSVTYGVTXR
+      VDTZXOTZYAWMCVLVGVAXTYCYAWOWMVCXTYLVROCUMJYCYAMYMYOXTOICXTOYMSXTIXPXTUORS
+      XTCYOSOIUMJXTVMRXTVTVSYNXQTUSCOUTVGXSWPVEVNVAYIVBVOVP $.
+  $}
+
+  ${
+    $d x y $.
+    $d i j S $.
+    $d i j N $.
+    $d i j K $.
+    $d i j U $.
+    lnumbodysubge.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 )
+      LApp x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( Substituting for an index of at least two in the body of a Church
+       numeral leaves it unchanged.  This is set.mm infrastructure for Church
+       numerals, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbodysubge $p |- ( ( ( N e. NN0 /\ K e. NN0 /\ U e. NN0 ) /\ 2 <_ K
+        ) -> ( K ( LSub ` ( S ` N ) ) U ) = ( S ` N ) ) $=
+      ( cn0 wcel c2 wa cfv clsub co wceq syl cc0 c1 fveq2d a1i vi vj w3a cle id
+      wbr simpl simp1 caddc oveqd eqeq12d clvar lnumbody0 0nn0 simp2 simp3 3jca
+      clt nn0red 2nn0 2pos simpr ltletrd jca lsubvarlt eqtrd eqtr4d lnumbodysuc
+      cv clapp 1nn0 lvarcl lnumbodycl lsubapp 1lt2 oveq12d nn0indd syl2anc ) FH
+      IZEHIZDHIZUCZJEUDUFZKZWDVSEDFCLZMLZNZWEOZWDUEWDWBVSWBWCUGZVSVTWAUHPWDEDUA
+      VIZCLZMLZNZWKOEDQCLZMLZNZWNOEDUBVIZCLZMLZNZWROZEDWQRUINZCLZMLZNZXCOWHUAUB
+      FWJQOZWMWPWKWNXFWLWOEDXFWKWNMXFWJQCXFUESZSUJXGUKWJWQOZWMWTWKWRXHWLWSEDXHW
+      KWRMXHWJWQCXHUESZSUJXIUKWJXBOZWMXEWKXCXJWLXDEDXJWKXCMXJWJXBCXJUESZSUJXKUK
+      WJFOZWMWGWKWEXLWLWFEDXLWKWEMXLWJFCXLUESZSUJXMUKWDWPQULLZWNWDWPEDXNMLZNZXN
+      WDWOXOEDWDWNXNMWNXNOWDABCGUMTZSUJWDQHIZVTWAUCZQEURUFZKXPXNOWDXSXTWDXRVTWA
+      XRWDUNTZWDWBVTWIVSVTWAUOZPZWDWBWAWIVSVTWAUPZPUQWDQJEWDQYAUSWDJJHIZWDUTTUS
+      WDEYCUSQJURUFWDVATWBWCVBZVCVDDEQVEPVFXQVGWDWQHIZKZXAKZXERULLZWRVJNZXCYIXE
+      EDYJMLNZWTVJNZYKYIXEEDYKMLZNZYMYIXDYNEDYIXCYKMYIYGXCYKOYIYHYGYHXAUGZWDYGV
+      BPZABCWQGVHPZSUJYIYJHIZWRHIZKZVTWAKZKYOYMOYIUUAUUBYIYSYTYIRHIZYSUUCYIVKTZ
+      RVLPYIYGYTYQABCWQGVMPVDYIVTWAYIWBVTYIWDWBYIYHWDYPWDYGUGPZWIPZYBPZYIWBWAUU
+      FYDPZVDVDYJWRDEVNPVFYIYLYJWTWRVJYIUUCVTWAUCZREURUFZKYLYJOYIUUIUUJYIUUCVTW
+      AUUDUUGUUHUQYIRJEYIRUUDUSYIJYEYIUTTUSYIEUUGUSRJURUFYIVOTYIWDWCUUEYFPVCVDD
+      ERVEPYHXAVBVPVFYRVGVQVR $.
+  $}
+
+  ${
+    $d x y $.
+    $( A Church numeral is a closed term:  lifting it at any cutoff leaves
+       it unchanged.  This is set.mm infrastructure for Church numerals, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumlift $p |- ( ( N e. NN0 /\ C e. NN0 ) -> ( ( LLift ` ( LNum ` N ) )
+        ` C ) = ( LNum ` N ) ) $=
+      ( vx vy cn0 wcel cfv cllift cvv c1 co clabs caddc syl fveq2d eqtrd c2 cle
+      wceq wbr wa clnum clvar cv clapp cmpo cc0 csn cxp cseq simpl lnumval eqid
+      fveq1d lnumbodycl labscl simpr lliftabs syl2anc 1nn0 nn0addcld cn nn0p1nn
+      a1i nnge1 nn0red leadd1d mpbid 1p1e2 breq1d lnumbodylift syl3anc eqtr4d )
+      BEFZAEFZUAZABUBGZHGZGZBCDIIJUCGCUDUEKUFEUGUCGUHUIUGUJZGZLGZLGZVQVPVSAJMKZ
+      JMKZWAHGGZLGZLGZWCVPVSWDWBHGGZLGZWHVPVSAWCHGZGZWJVPAVRWKVPVQWCHVPVNVQWCSV
+      NVOUKZCDBULNZOUNVPWBEFZVOWLWJSVPWAEFZWOVPVNWPWMCDVTBVTUMZUONZWAUPNVNVOUQZ
+      WBAURUSPVPWIWGLVPWPWDEFWIWGSWRVPAJWSJEFVPUTVDZVAZWAWDURUSOPVPWGWBLVPWFWAL
+      VPVNWEEFQWERTZWFWASWMVPWDJXAWTVAVPJJMKZWERTZXBVPJWDRTZXDVPWDVBFZXEVPVOXFW
+      SAVCNWDVENVPJWDJVPJWTVFZVPWDXAVFXGVGVHVPXCQWERXCQSVPVIVDVJVHCDWEVTBWQVKVL
+      OOPWNVM $.
+  $}
+
+  ${
+    $d x y $.
+    $( A Church numeral is a closed term:  substituting for any index leaves
+       it unchanged.  This is set.mm infrastructure for Church numerals, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumsub $p |- ( ( N e. NN0 /\ K e. NN0 /\ U e. NN0 ) -> ( K ( LSub ` (
+        LNum ` N ) ) U ) = ( LNum ` N ) ) $=
+      ( vx vy cn0 wcel cfv clsub co c1 cc0 clabs caddc syl fveq2d eqtrd a1i cle
+      wceq w3a clnum cvv clvar cv clapp cmpo csn cxp cllift simp1 lnumval oveqd
+      cseq eqid lnumbodycl labscl simp2 simp3 lsubabs syl3anc nn0addcld lliftcl
+      1nn0 0nn0 syl2anc c2 wbr wa 3jca nn0p1nn nnge1 nn0red leadd1d mpbid 1p1e2
+      cn breq1d jca lnumbodysubge eqtr4d ) CFGZBFGZAFGZUAZBACUBHZIHZJZCDEUCUCKU
+      DHDUEUFJUGFLUDHUHUILUNZHZMHZMHZWFWEWHBKNJZKNJZLLAUJHHZUJHHZWJIHJZMHZMHZWL
+      WEWHWMWOWKIHJZMHZWSWEWHBAWLIHZJZXAWEWGXBBAWEWFWLIWEWBWFWLTWBWCWDUKZDECULO
+      ZPUMWEWKFGZWCWDXCXATWEWJFGZXFWEWBXGXDDEWICWIUOZUPOZWJUQOWBWCWDURZWBWCWDUS
+      ZWKABUTVAQWEWTWRMWEXGWMFGWOFGZWTWRTXIWEBKXJKFGWEVDRZVBZWEWDLFGZXLXKXOWEVE
+      RZLAVCVFZWJWOWMUTVAPQWEWRWKMWEWQWJMWEWBWNFGZWPFGZUAZVGWNSVHZVIWQWJTWEXTYA
+      WEWBXRXSXDWEWMKXNXMVBWEXLXOXSXQXPLWOVCVFVJWEKKNJZWNSVHZYAWEKWMSVHZYCWEWMV
+      QGZYDWEWCYEXJBVKOWMVLOWEKWMKWEKXMVMZWEWMXNVMYFVNVOWEYBVGWNSYBVGTWEVPRVRVO
+      VSDEWIWPWNCXHVTOPPQXEWA $.
+  $}
+
+  ${
+    $d x y $.
+    $d i j k l S $.
+    $d i j k l M $.
+    $d i j k l N $.
+    lnumbody11.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp
+      x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( The body of a Church numeral determines the number.  Proved by
+       induction with ~ lapp11 and ~ lvarneapp .  This is set.mm infrastructure
+       for Church numerals, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lnumbody11 $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( S ` M ) = ( S ` N )
+        <-> M = N ) ) $=
+      ( vk cn0 wcel wa cfv wceq wi id fveq2d cc0 c1 eqeq1d simpr syl vi imbi12d
+      vj vl cv eqeq2d wral simpl caddc co ralbidv eqcomd a1d wn wne clvar clapp
+      cmin 0nn0 a1i 1nn0 lvarcl cn neqned jca elnnne0 sylibr nnm1nn0 lnumbodycl
+      lvarneapp syl3anc lnumbody0 lnumbodysuc nn0cnd npcan1 mpbid mpbird neneqd
+      cc neeq12d pm2.21d pm2.61dan ralrimiva necomd eqtrd adantr eqeq12d lapp11
+      wb simprd rspcdva mpd oveq1d cbvralvw sylib nn0indd syl2anc fveq2 impbid
+      ex ) DHIZEHIZJZDCKZECKZLZDELZXCXDGUEZCKZLZDXHLZMZXFXGMGHEXHELZXJXFXKXGXMX
+      IXEXDXMXHECXMNZOUFXMXHEDXNUFUBXCXCXAXLGHUGZXCNXAXBUHXCUAUEZCKZXILZXPXHLZM
+      ZGHUGPCKZXILZPXHLZMZGHUGUCUEZCKZXILZYEXHLZMZGHUGZYEQUIUJZCKZXILZYKXHLZMZG
+      HUGZXOUAUCDXPPLZXTYDGHYQXRYBXSYCYQXQYAXIYQXPPCYQNZORYQXPPXHYRRUBUKXPYELZX
+      TYIGHYSXRYGXSYHYSXQYFXIYSXPYECYSNZORYSXPYEXHYTRUBUKXPYKLZXTYOGHUUAXRYMXSY
+      NUUAXQYLXIUUAXPYKCUUANZORUUAXPYKXHUUBRUBUKXPDLZXTXLGHUUCXRXJXSXKUUCXQXDXI
+      UUCXPDCUUCNZORUUCXPDXHUUDRUBUKXCYDGHXCXHHIZJZXHPLZYDUUFUUGJZYCYBUUHXHPUUF
+      UUGSULUMUUFUUGUNZJZYBYCUUJYAXIUUJYAXIUOPUPKZQUPKZXHQURUJZCKZUQUJZUOZUUJPH
+      IZUULHIZUUNHIZUUPUUQUUJUSUTUUJQHIZUURUUTUUJVAUTQVBZTUUJUUMHIZUUSUUJXHVCIZ
+      UVBUUJUUEXHPUOZJUVCUUJUUEUVDUUJUUFUUEUUFUUIUHXCUUESTZUUJXHPUUFUUISVDVEXHV
+      FVGXHVHTZABCUUMFVITUULUUNPVJVKUUJYAUUKXIUUOYAUUKLZUUJABCFVLZUTUUJUUMQUIUJ
+      ZCKZUUOLZXIUUOLUUJUVBUVKUVFABCUUMFVMTUUJUVJXIUUOUUJUVIXHCUUJXHVSIUVIXHLUU
+      JXHUVEVNXHVOTORVPVTVQVRWAWBWCXCYEHIZJZYJJZYLUDUEZCKZLZYKUVOLZMZUDHUGYPUVN
+      UVSUDHUVNUVOHIZJZUVOPLZUVSUWAUWBJZUVQUVRUWCYLUVPUWCYLUVPUOUULYFUQUJZUUKUO
+      UWCUUKUWDUWCUUQUURYFHIZUUKUWDUOUUQUWCUSUTUWCUUTUURUUTUWCVAUTUVATUWCUVLUWE
+      UWCUVMUVLUWCUVNUVMUWCUWAUVNUWAUWBUHUVNUVTUHZTUVMYJUHZTXCUVLSZTZABCYEFVIZT
+      UULYFPVJVKWDUWCYLUWDUVPUUKUWCUVLYLUWDLZUWIABCYEFVMZTUWCUVPYAUUKUWCUVOPCUW
+      AUWBSOUVGUWCUVHUTWEVTVQVRWAUWAUWBUNZJZUVQUVRUWNUVQJZYKUVOQURUJZQUIUJZUVOU
+      WOYEUWPQUIUWOYFUWPCKZLZYEUWPLZUWOUULUULLZUWSUWOUWDUULUWRUQUJZLZUXAUWSJZUW
+      OUVQUXCUWNUVQSUWOYLUWDUVPUXBUWOUVLUWKUWOUVMUVLUWOUVNUVMUWOUWAUVNUWOUWNUWA
+      UWNUVQUHUWAUWMUHZTZUWFTZUWGTUWHTZUWLTUWNUVPUXBLZUVQUWNUWQCKZUXBLZUXIUWNUW
+      PHIZUXKUWNUVOVCIZUXLUWNUVTUVOPUOZJUXMUWNUVTUXNUWNUWAUVTUXEUVNUVTSZTZUWNUV
+      OPUWAUWMSVDVEUVOVFVGUVOVHTZABCUWPFVMTUWNUXJUVPUXBUWNUWQUVOCUWNUVOVSIZUWQU
+      VOLZUWNUVOUXPVNUVOVOZTORVPWFWGVPUWOUURUWEJZUURUWRHIZJZJUXCUXDWIUWOUYAUYCU
+      WOUURUWEUWOUUTUURUUTUWOVAUTUVATZUWOUVLUWEUXHUWJTVEUWOUURUYBUYDUWOUXLUYBUW
+      NUXLUVQUXQWFZABCUWPFVITVEVEUULYFUULUWRWHTVPWJUWOYIUWSUWTMGHUWPXHUWPLZYGUW
+      SYHUWTUYFXIUWRYFUYFXHUWPCUYFNZOUFUYFXHUWPYEUYGUFUBUWOUVNYJUXGUVMYJSTUYEWK
+      WLWMUWOUXRUXSUWOUVOUWOUWAUVTUXFUXOTVNUXTTWEWTWBWCUVSYOUDGHUVOXHLZUVQYMUVR
+      YNUYHUVPXIYLUYHUVOXHCUYHNZOUFUYHUVOXHYKUYIUFUBWNWOWPWQXAXBSWKXGXFMXCDECWR
+      UTWS $.
+  $}
+
+  ${
+    $d x y $.
+    $( The Church numerals are one-to-one:  different numbers have different
+       numerals.  This is set.mm infrastructure for Church numerals, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnum11 $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( LNum ` M ) = ( LNum ` N
+        ) <-> M = N ) ) $=
+      ( vx vy cn0 wcel clnum cfv wceq cvv clvar cc0 clabs lnumval wb lnumbodycl
+      syl labscl syl2anc bitrd wa c1 cv clapp cmpo csn cseq simpl simpr eqeq12d
+      co cxp eqid labs11 lnumbody11 ) AEFZBEFZUAZAGHZBGHZIZACDJJUBKHCUCUDUKUEEL
+      KHUFULLUGZHZBVBHZIZABIZURVAVCMHZVDMHZIZVEURVAVGMHZVHMHZIZVIURUSVJUTVKURUP
+      USVJIUPUQUHZCDANQURUQUTVKIUPUQUIZCDBNQUJURVGEFZVHEFZVLVIOURVCEFZVOURUPVQV
+      MCDVBAVBUMZPQZVCRQURVDEFZVPURUQVTVNCDVBBVRPQZVDRQVGVHUNSTURVQVTVIVEOVSWAV
+      CVDUNSTURUPUQVEVFOVMVNCDVBABVRUOST $.
+  $}
+
+  ${
+    lappiter0.t $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { X } ) ) $.
+    $( The iterate of an application at zero is the starting term.  This is
+       set.mm infrastructure for Church numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lappiter0 $p |- ( X e. V -> ( T ` 0 ) = X ) $=
+      ( wcel cc0 cfv cn0 csn cxp cvv cv clapp co wceq a1i eqtrd cmpo cseq cz 0z
+      fveq1i seq1 syl id 0nn0 fvconst2g syl2anc ) FEHZICJZIKFLMZJZFULUMIABNNDAO
+      PQUAZUNIUBZJZUOUMURRULICUQGUESULIUCHZURUORUSULUDSUPUNIUFUGTULULIKHZUOFRUL
+      UHUTULUISKFIEUJUKT $.
+  $}
+
+  ${
+    $d a b x y $.
+    $d x y F $.
+    $d a b F $.
+    $d a b N $.
+    $d a b X $.
+    lappitersuc.t $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { X } ) ) $.
+    $( The iterate of an application at a successor applies the term once
+       more.  This is set.mm infrastructure for Church numerals, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lappitersuc $p |- ( N e. NN0 -> ( T ` ( N + 1 ) ) = ( F LApp ( T ` N )
+        ) ) $=
+      ( va vb cn0 wcel co cfv clapp wceq cvv cv cc0 fvex a1i caddc cmpo csn cxp
+      c1 cseq cuz id nn0uz eleqtrdi seqp1 syl oveq2 eqidd cbvmpov ovmpo syl2anc
+      ovex eqtrd fveq1i oveq2d eqeq12d mpbird ) EJKZEUEUALZCMZDECMZNLZOVEABPPDA
+      QZNLZUBZJFUCUDZRUFZMZDEVMMZNLZOVDVNVOVEVLMZVKLZVPVDERUGMZKVNVROVDEJVSVDUH
+      UIUJVKVLREUKULVDVOPKZVQPKZVRVPOVTVDEVMSTWAVDVEVLSTHIVOVQPPDHQZNLZVPVKVPWB
+      VODNUMIQZVQOVPUNABHIPPVJWCWCVIWBDNUMBQWDOWCUNUODVONURUPUQUSVDVFVNVHVPVFVN
+      OVDVECVMGUTTVDVGVODNVGVOOVDECVMGUTTVAVBVC $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y $.
+    $d i j T $.
+    $d i j N $.
+    $d i j F $.
+    $d i j X $.
+    lappitercl.t $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { X } ) ) $.
+    $( The iterates of an application of a term to a term are terms.  This
+       is set.mm infrastructure for Church numerals, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lappitercl $p |- ( ( N e. NN0 /\ F e. NN0 /\ X e. NN0 ) -> ( T ` N ) e.
+        NN0 ) $=
+      ( vi vj cn0 wcel cfv id cv cc0 co wceq fveq2d eleq1d syl w3a c1 lappiter0
+      simp1 caddc simp3 mpbird wa clapp simpl simp2 lappcl2 syl2anc lappitersuc
+      simpr nn0indd ) EJKZDJKZFJKZUAZUTUQECLZJKZUTMUQURUSUDUTHNZCLZJKOCLZJKZINZ
+      CLZJKZVGUBUEPZCLZJKZVBHIEVCOQZVDVEJVMVCOCVMMRSVCVGQZVDVHJVNVCVGCVNMRSVCVJ
+      QZVDVKJVOVCVJCVOMRSVCEQZVDVAJVPVCECVPMRSUTVFUSUQURUSUFZUTVEFJUTUSVEFQVQAB
+      CDJFGUCTSUGUTVGJKZUHZVIUHZVLDVHUIPZJKZVTURVIWBVTUTURVTVSUTVSVIUJZUTVRUJTU
+      QURUSUKTVSVIUODVHULUMVTVKWAJVTVRVKWAQVTVSVRWCUTVRUOTABCDVGFGUNTSUGUPUM $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y $.
+    $d i j S $.
+    $d i j T $.
+    $d i j N $.
+    $d i j F $.
+    $d i j X $.
+    lnumbodysub.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp
+      x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    lnumbodysub.t $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { X } ) ) $.
+    $( Substituting ` ( ( LLift `` F ) `` 0 ) ` for the index one and then `
+       X ` for the index zero in the body of the Church numeral of ` N ` gives
+       ` F ` applied ` N ` times to ` X ` .  These are the two substitutions
+       done by beta reduction of ` ( ( ( LNum `` N ) LApp F ) LApp X ) ` , see
+       ~ lnumbeta2 .  This is set.mm infrastructure for Church numerals, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbodysub $p |- ( ( N e. NN0 /\ F e. NN0 /\ X e. NN0 ) -> ( 0 ( LSub
+        ` ( 1 ( LSub ` ( S ` N ) ) ( ( LLift ` F ) ` 0 ) ) ) X ) = ( T ` N ) )
+        $=
+      ( cn0 wcel cc0 c1 cfv clsub co wceq fveq2d oveqd syl vi vj id simp1 caddc
+      w3a cllift cv eqeq12d clvar lnumbody0 a1i clt wbr 0nn0 1nn0 simp2 lliftcl
+      wa syl2anc 3jca 0lt1 jca lsubvarlt eqtrd simp3 lsubvareq lappiter0 eqtr4d
+      clapp simpl lnumbodysuc lvarcl lnumbodycl lsubapp oveq1d syl3anc lsublift
+      simpr lsubcl oveq12d lappitersuc nn0indd ) FJKZEJKZGJKZUFZWGWDLGMLEUGNNZF
+      CNZONZPZONZPZFDNZQZWGUCWDWEWFUDWGLGMWHUAUHZCNZONZPZONZPZWPDNZQLGMWHLCNZON
+      ZPZONZPZLDNZQLGMWHUBUHZCNZONZPZONZPZXIDNZQZLGMWHXIMUEPZCNZONZPZONZPZXQDNZ
+      QWOUAUBFWPLQZXAXGXBXHYDWTXFLGYDWSXEOYDWRXDMWHYDWQXCOYDWPLCYDUCZRRSRSYDWPL
+      DYERUIWPXIQZXAXNXBXOYFWTXMLGYFWSXLOYFWRXKMWHYFWQXJOYFWPXICYFUCZRRSRSYFWPX
+      IDYGRUIWPXQQZXAYBXBYCYHWTYALGYHWSXTOYHWRXSMWHYHWQXROYHWPXQCYHUCZRRSRSYHWP
+      XQDYIRUIWPFQZXAWMXBWNYJWTWLLGYJWSWKOYJWRWJMWHYJWQWIOYJWPFCYJUCZRRSRSYJWPF
+      DYKRUIWGXGGXHWGXGLGLUJNZONZPZGWGXGLGMWHYMPZONZPYNWGXFYPLGWGXEYOOWGXDYMMWH
+      WGXCYLOXCYLQWGABCHUKULRSRSWGYPYMLGWGYOYLOWGLJKZMJKZWHJKZUFZLMUMUNZUSYOYLQ
+      WGYTUUAWGYQYRYSYQWGUOULZYRWGUPULWGWEYQYSWDWEWFUQZUUBLEURZUTVAUUAWGVBULVCW
+      HMLVDTRSVEWGYQWFYNGQUUBWDWEWFVFZGLVGUTVEWGWFXHGQUUEABDEJGIVHTVIWGXIJKZUSZ
+      XPUSZYBEXOVJPZYCUUHYBLGWHONPZXNVJPZUUIUUHYBLGWHXLVJPZONZPZUUKUUHYBLGMWHMU
+      JNZONPZXLVJPZONZPZUUNUUHYBLGMWHUUOXJVJPZONZPZONZPUUSUUHYAUVCLGUUHXTUVBOUU
+      HXSUVAMWHUUHXRUUTOUUHUUFXRUUTQUUHUUGUUFUUGXPVKZWGUUFVSTZABCXIHVLTRSRSUUHU
+      VCUURLGUUHUVBUUQOUUHUUOJKZXJJKZUSZYRYSUSZUSUVBUUQQUUHUVHUVIUUHUVFUVGUUHYR
+      UVFYRUUHUPULZMVMTUUHUUFUVGUVEABCXIHVNTZVCUUHYRYSUVJUUHWEYQYSUUHWGWEUUHUUG
+      WGUVDWGUUFVKTZUUCTZYQUUHUOULZUUDUTZVCVCUUOXJWHMVOTRSVEUUHUURUUMLGUUHUUQUU
+      LOUUHUUPWHXLVJUUHYRYSUUPWHQUVJUVOWHMVGUTVPRSVEUUHYSXLJKZUSZYQWFUSZUSUUNUU
+      KQUUHUVQUVRUUHYSUVPUVOUUHUVGYRYSUVPUVKUVJUVOXJWHMVTVQVCUUHYQWFUVNUUHWGWFU
+      VLUUETZVCVCWHXLGLVOTVEUUHUUJEXNXOVJUUHWEYQWFUUJEQUVMUVNUVSEGLVRVQUUGXPVSW
+      AVEUUHUUFYCUUIQUVEABDEXIGIWBTVIWCUT $.
+  $}
+
+  ${
+    $d x y $.
+    lnumbeta1.h $e |- S = seq 0 ( ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp x
+      ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) $.
+    $( Applying a Church numeral to a term reduces in one beta step to an
+       abstraction whose body substitutes the lifted term for the index one in
+       the body of the numeral.  This is set.mm infrastructure for Church
+       numerals, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbeta1 $p |- ( ( N e. NN0 /\ F e. NN0 ) -> ( ( LNum ` N ) LApp F )
+        LBeta ( LAbs ` ( 1 ( LSub ` ( S ` N ) ) ( ( LLift ` F ) ` 0 ) ) ) ) $=
+      ( cn0 wcel cfv clapp co c1 cc0 clsub clabs clbeta syl wceq a1i fveq2d wbr
+      wa clnum cllift simpl lnumbodycl labscl simpr lbetabeta syl2anc cvv clvar
+      cmpo csn cxp cseq lnumval fveq1i eqtr4d oveq1d caddc 0nn0 lsubabs syl3anc
+      cv 0p1e1 eqeq2d mpbid eqcomd breq12d mpbird ) EGHZDGHZUBZEUCIZDJKZLMDUDII
+      ZECIZNIZKZOIZPUAVROIZOIZDJKZMDWBNIKZPUAZVNWBGHZVMWFVNVRGHZWGVNVLWHVLVMUEZ
+      ABCEFUFQZVRUGQVLVMUHZWBDUIUJVNVPWDWAWEPVNVOWCDJVNVOEABUKUKLULIAVEJKUMGMUL
+      IUNUOMUPZIZOIZOIZWCVNVLVOWORWIABEUQQVNWBWNOVNVRWMOVRWMRVNECWLFURSTTUSUTVN
+      WEWAVNWEMLVAKZVQVSKZOIZRZWEWARVNWHMGHZVMWSWJWTVNVBSWKVRDMVCVDVNWRWAWEVNWQ
+      VTOVNWPLVQVSWPLRVNVFSUTTVGVHVIVJVK $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y F $.
+    lnumbeta2.t $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { X } ) ) $.
+    $( The Church numeral of ` N ` applied to ` F ` and ` X ` reduces in two
+       beta steps to ` F ` applied ` N ` times to ` X ` .  This is set.mm
+       infrastructure for Church numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lnumbeta2 $p |- ( ( N e. NN0 /\ F e. NN0 /\ X e. NN0 ) -> ( ( ( LNum `
+        N ) LApp F ) LApp X ) ( t* ` LBeta ) ( T ` N ) ) $=
+      ( cn0 wcel clbeta cvv cfv clapp co c1 cc0 wbr a1i syl syl2anc w3a wrel wa
+      clnum cllift clvar cv cmpo csn cxp clsub clabs crtcl lbetaex lbetarel jca
+      cseq simp1 lnumcl simp2 lappcl2 eqid lnumbodycl 1nn0 0nn0 lliftcl syl3anc
+      lsubcl lnumbeta1 3jca simp3 lbetaapp1 rtrclbr1 lbetabeta wceq lnumbodysub
+      labscl breq2d mpbid rtrcltr ) EHIZDHIZFHIZUAZJKIZJUBZUCZEUDLZDMNZFMNZOPDU
+      ELLZEABKKOUFLAUGMNUHHPUFLUIUJPUQZLZUKLNZULLZFMNZJUMLZQZWPECLZWQQZWJWSWQQW
+      DWEWFWEWDUNRWFWDUORUPZWDWGWJWPJQZWRXAWDWIHIZWOHIZWIWOJQZUAZWCUCXBWDXFWCWD
+      XCXDXEWDWHHIZWBXCWDWAXGWAWBWCURZEUSSWAWBWCUTZWHDVATWDWNHIZXDWDWMHIZOHIZWK
+      HIZXJWDWAXKXHABWLEWLVBZVCSXLWDVDRWDWBPHIZXMXIXOWDVERPDVFTWMWKOVHVGZWNVQSW
+      DWAWBXEXHXIABWLDEXNVITVJWAWBWCVKZUPWIWOFVLSWJWPJKVMTWDWGWPWSJQZWTXAWDWPPF
+      WNUKLNZJQZXRWDXJWCXTXPXQWNFVNTWDXSWSWPJWDWAWBWCXSWSVOXHXIXQABWLCDEFXNGVPV
+      GVRVSWPWSJKVMTWJWPWSJKVTVG $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y $.
+    $d i j T $.
+    $d i j U $.
+    $d i j M $.
+    $d i j N $.
+    $d i j F $.
+    $d i j X $.
+    lappiteradd.t $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { X } ) ) $.
+    lappiteradd.u $e |- U = seq 0 ( ( x e. _V , y e. _V |-> ( F LApp x ) ) , (
+      NN0 X. { ( T ` N ) } ) ) $.
+    $( Iterating an application ` ( M + N ) ` times from ` X ` is iterating
+       it ` M ` times from the ` N ` -th iterate.  This is set.mm
+       infrastructure for Church numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lappiteradd $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( T ` ( M + N ) ) = ( U
+        ` M ) ) $=
+      ( cn0 wcel caddc co cfv wceq id c1 fveq2d syl vi vj wa cc0 oveq1d eqeq12d
+      simpl cv cc simpr nn0cnd addlid cvv fvex a1i lappiter0 eqtr4d clapp add32
+      1nn0 syl3anc nn0addcld lappitersuc eqtrd oveq2d nn0indd syl2anc ) FKLZGKL
+      ZUCZVJVHFGMNZCOZFDOZPZVJQVHVIUGVJUAUHZGMNZCOZVODOZPUDGMNZCOZUDDOZPUBUHZGM
+      NZCOZWBDOZPZWBRMNZGMNZCOZWGDOZPVNUAUBFVOUDPZVQVTVRWAWKVPVSCWKVOUDGMWKQZUE
+      SWKVOUDDWLSUFVOWBPZVQWDVRWEWMVPWCCWMVOWBGMWMQZUESWMVOWBDWNSUFVOWGPZVQWIVR
+      WJWOVPWHCWOVOWGGMWOQZUESWOVOWGDWPSUFVOFPZVQVLVRVMWQVPVKCWQVOFGMWQQZUESWQV
+      OFDWRSUFVJVTGCOZWAVJVSGCVJGUILZVSGPVJGVHVIUJZUKGULTSVJWSUMLZWAWSPXBVJGCUN
+      UOABDEUMWSJUPTUQVJWBKLZUCZWFUCZWIEWEURNZWJXEWIEWDURNZXFXEWIWCRMNZCOZXGXEW
+      HXHCXEWBUILRUILWTWHXHPXEWBXEXDXCXDWFUGZVJXCUJTZUKXERRKLXEUTUOUKXEGXEVJVIX
+      EXDVJXJVJXCUGTXATZUKWBRGUSVASXEWCKLXIXGPXEWBGXKXLVBABCEWCHIVCTVDXEWDWEEUR
+      XDWFUJVEVDXEXCWJXFPXKABDEWBWSJVCTUQVFVG $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

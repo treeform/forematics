@@ -2027,7 +2027,8 @@ files exists already; see the worksheet for the twenty gaps found.
 |---|---|---|
 | `iUnion_subset_iff`, `subset_iInter_iff`, `iUnion_mono`, `inter_iUnion`, `union_iInter`, `iUnion_comm`, `biUnion_union`, `biUnion_singleton`, `image_iUnion`, `preimage_iUnion`, `preimage_iInter`, `prod_iUnion`, `sUnion_union`, `sInter_union`, `sUnion_subset_iff`, `PairwiseDisjoint.subset` | exists | `iunss`, `ssiin`, `ss2iun`, `iunin2`, `iinun2`, `iuncom`, `iunxun`, `iunxsn`, `imaiun`, `iunpreima`, `iinpreima`, `xpiundi`, `uniun`, `intun`, `unissb`, `disjss1` |
 | `biUnion_insert`, `iUnion_eq_empty` | exists in a mathbox | `iunxunsn`, `iuneq0` |
-| `sUnion_inter_sUnion`, `biUnion_mono`, `iUnion_symmDiff_subset`, `iUnion_iUnion_eq_left` | open | Not attempted or would need `lean=None`. |
+| `Set.biUnion_mono`, `Set.biInter_mono` | ported | `iunss12`, `iinss12` (`agent_o25iun.py`). |
+| `sUnion_inter_sUnion`, `iUnion_symmDiff_subset`, `iUnion_iUnion_eq_left` | open | Not attempted or would need `lean=None`. |
 
 ## Filters, limits and cluster points, second pass (`Mathlib.Order.Filter.Ultrafilter.Defs`, `Topology.ClusterPt`)
 
@@ -2057,7 +2058,8 @@ Ported in `agent_parity.py` (anchor `n2dvdsexpbd`). Even is `2 || N`, odd is
 |---|---|---|
 | `Even.add`, `Odd.add_odd`, `Odd.sub_odd`, `Odd.mul`, `Odd.pow`, `Int.even_iff`, `Int.odd_iff`, `Int.natAbs_even`, `Int.eight_dvd_sq_sub_one_of_odd` | exists | `dvds2add`, `opoe`, `omoe`, `n2dvdsmulbd`, `n2dvdsexpbd`, `mod2eq0even`, `mod2eq1n2dvds`, `dvdsabsb`, `sqoddm1div8z` |
 | `Int.two_mul_ediv_two_add_one_of_odd` | exists in a mathbox | `oddfl` |
-| `Int.four_dvd_add_or_sub_of_odd`, `Int.even_sign_iff`, `Int.sq_emod_four`, `Nat.add_one_lt_of_even`, `neg_one_pow_eq_pow_mod_two` | open | 15 to 40 steps each. |
+| `Int.even_sign_iff`, `Int.sq_emod_four`, `Nat.add_one_lt_of_even`, `neg_one_pow_eq_pow_mod_two` | ported | `2dvdssgn`, `sqmod4`, `evenltp1d`, `m1expmod2` (`agent_o25par.py`). |
+| `Int.four_dvd_add_or_sub_of_odd` | hard | Case split modulo 4, over 40 steps. |
 
 ## Symmetric matrices and matrix times vector (`Mathlib.LinearAlgebra.Matrix.Symmetric`, `Data.Matrix.Mul`)
 
@@ -2094,7 +2096,7 @@ Ported in `agent_qnum.py` (anchor `posqsqznn`) and `agent_qirr.py` (anchor
 | `Rat.num_pos`, `num_div_den`, `mul_den_eq_num`, `den_eq_one_iff`, `mul_self_num`, `exists_rat_btwn`, `irrational_sqrt_two`, `Irrational.add_ratCast`, `mul_ratCast` | exists | `qnumgt0`, `qeqnumdivden`, `qmuldeneqnum`, `qden1elz`, `numsq`, `qbtwnre`, `sqrt2irr0`, `irradd`, `irrmul` |
 | `Rat.num_neg_eq_neg_num`, `Rat.num_intCast` | exists in a mathbox | `numdenneg`, `znumd`, `zdend` |
 | `Rat.num_eq_zero`, `num_nonneg`, `den_pos` | naming | Declared in Lean core, not Mathlib. |
-| `Rat.num_ne_zero`, `num_lt_denom_iff`, `sub_den_dvd`, `add_intCast_den`, `inv_intCast_num_of_pos`, `den_inv_of_ne_zero`, `div_int_inj`, `Irrational.ne_int`, `of_neg`, `of_inv`, `div_cases`, `ratCast_div`, `of_zpow` | open | Short variants of the ported theorems, up to about 30 steps. |
+| `Rat.num_ne_zero`, `num_lt_denom_iff`, `sub_den_dvd`, `add_intCast_den`, `inv_natCast_num_of_pos`, `den_inv_of_ne_zero`, `div_int_inj`, `Irrational.ne_int`, `irrational_neg_iff`, `irrational_inv_iff`, `div_cases`, `ratCast_div`, `of_zpow` | ported | `agent_o25q.py` (anchor `dendivcoprm`), `agent_o25ir.py` (anchor `irrbtwn`); inverse and division forms need a nonzero hypothesis. |
 
 ## Complex polynomials and more degree facts (`Mathlib.Algebra.Polynomial.Degree.*`, `Coeff`, `Monic`)
 
@@ -2116,9 +2118,69 @@ Ported in `agent_tx3.py` (anchor `neitxex`).
 |---|---|---|
 | `continuous_fst`, `continuous_snd`, `Continuous.prodMk`, `continuous_swap`, `Continuous.comp₂`, `isClosed_diagonal`, `isClosed_eq`, `isOpen_ne_fun`, `Homeomorph.prodCongr` | exists | `tx1cn`, `tx2cn`, `cnmpt1t`, `txswaphmeo`, `cnmpt12`, `hausdiag`, `hauseqlcld`, `hausneopn`, `txhmeo` |
 | `Continuous.ext_on`, `Continuous.isClosed_graph` | exists in a mathbox | `hauseqcn`, `hausgraph` |
-| `ContinuousAt.fst`, `ContinuousAt.snd`, `DenseRange.prodMap` | open | 25 to 30 steps. |
+| `ContinuousAt.fst`, `ContinuousAt.snd` | ported | `cnp1st`, `cnp2nd` (`agent_o25tx.py`). |
+| `DenseRange.prodMap` | open | Closure of a product, about 30 steps. |
 | `Homeomorph.prodAssoc`, T0 and regular products | hard | Converse of a nested mapping; over 40 steps. |
 | `isOpenMap_fst`, `isOpenMap_snd`, `frontier_prod_eq`, `nhds_prod_eq` | blocked | No open map notion, no frontier. |
+
+## Algebra spans and scalar injection (`Mathlib.Algebra.Algebra.Basic`, `Algebra.Subalgebra.Lattice`)
+
+Ported in `agent_assa2.py` (anchor `asclgsummgp`). A subalgebra is a set that
+is both a subring and a subspace. The injectivity facts are stated for a
+division ring of scalars and a nonzero algebra.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Algebra.adjoin_mono`, `subset_adjoin`, `adjoin_eq`, `adjoin_eq_ring_closure` | exists | `aspss`, `aspssid`, `aspid`, `aspval2` |
+| `Algebra.adjoin_union`, `adjoin_eq_span`, `adjoin_induction`, `AlgHom` lemmas | blocked | No sup of subalgebras, no induction principle, no algebra homomorphisms in the main part. |
+| `Algebra.adjoin_insert_adjoin`, `Algebra.algebraMap_self` | open | 30 to 40 steps. |
+
+## Zero objects and isomorphic objects under functors (`Mathlib.CategoryTheory.Limits.Shapes.ZeroObjects`, `Functor.FullyFaithful`)
+
+Ported in `agent_cat5.py` (anchor `initoiso`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `IsZero.isInitial`, `isTerminal`, `isIso_of_mono_of_isSplitEpi`, `Functor.comp_map`, `Functor.assoc`, `prod_id`, `prod_comp` | exists | `iszeroi`, `monsect`, `cofu2`, `cofuass`, `xpcid`, `xpcco` |
+| `IsZero.op` | exists in a mathbox | `oppczeroo` |
+| `IsZero.of_iso`, `Iso.isZero_iff` | hard | `termoeu2` is only in a mathbox. |
+| `IsZero.obj`, `Functor.isZero`, whiskering | blocked | Zero objects of functor categories; whiskering is mathbox only. |
+
+## Derivatives, third pass (`Mathlib.Analysis.Calculus.Deriv.*`, `ContDiff.Deriv`, `IteratedDeriv.Defs`)
+
+Ported in `agent_dv3.py` (anchor `dv11re`), `agent_dv3c.py` (anchor
+`dvmptlog`), `agent_dv3n.py` (anchor `cpnres`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Real.deriv_exp`, `Real.deriv_cos`, `iteratedDeriv_const` | exists in a mathbox | `dvsef`, `dvcosre`, `dvnmptconst` |
+| `iteratedDeriv_zero`, `iteratedDeriv_succ`, `ContDiff.of_le`, `deriv_div_const`, `deriv_zpow`, `Convex.norm_image_sub_le_of_norm_deriv_le` | exists | `dvn0`, `dvnp1`, `cpnord`, `dvmptdivc`, `dvexp3`, `dvlip` |
+| `Convex.image_sub_lt_mul_sub_of_deriv_lt` | open | Needs a strict form of `dvle`. |
+| `ContDiff.iterate_deriv` at order infinity | blocked | `C^n` is indexed by `NN0` only. |
+
+## Homotopies, paths and the unit interval (`Mathlib.Topology.Homotopy.Basic`, `Topology.Path`, `Topology.UnitInterval`)
+
+Ported in `agent_pht.py` (anchor `pcophtb`) and `agent_pht2.py` (anchor
+`iimulcn`). Joined is `E. f e. ( II Cn J ) ( ( f ` 0 ) = A /\ ( f ` 1 ) = B )`,
+homotopic is `( F ( J Htpy K ) G ) =/= (/)`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Path.Homotopic.refl`, `symm`, `trans`, `hcomp`, `map`, `reparam`, `Homotopy.refl`, `symm`, `trans`, `Path.trans_apply`, `Path.map_trans` | exists | `phtpcer`, `pcohtpy`, `phtpcco2`, `reparpht`, `htpyid`, `htpycom`, `htpycc`, `pcovalg`, `copco` |
+| path connected and simply connected spaces | exists in a mathbox | `pconnconn`, `cnpconn`, `txpconn`, `sconnpconn`, `cvxsconn`; `PConn` and `SConn` are mathbox only. |
+| `Path.trans_symm`, `Path.Homotopic.symm₂` | hard | Piecewise case splits at one half. |
+| `Path.trans_range`, `unitInterval.mul_pos_mem_iff` | open | About 50 steps, or not attempted. |
+
+## Sums of subgroups and subspaces (`Mathlib.Algebra.Group.Pointwise.Set.Basic`, `Subgroup.Lattice`, `Subgroup.Pointwise`, `Module.Submodule.Lattice`)
+
+Ported in `agent_lsm3.py` (anchor `lsmhash`) and `agent_lsm3b.py` (anchor
+`lsmcl`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| modular law, `Subgroup.card_dvd_of_le`, `sup_comm`, `sup_assoc`, `sup_le`, `Submodule.mem_sup`, `Subgroup.mul_injective_of_disjoint` | exists | `lsmmod`, `lagsubgss`, `lsmcom`, `lsmass`, `lsmlub`, `lsmelval`, `subgdisjb` |
+| `Submonoid.closure_mul_le`, `Submonoid.disjoint_def'`, `Submodule.sub_mem_sup`, `Subgroup.normalizer_le_normalizer_sup_normal`, `Set.inter_mul_union_subset_union` | open | Not attempted. |
+| `Subgroup.iSup_normal`, `IsComplement'` facts | blocked | Indexed suprema, no complement predicate. |
 
 ## Areas nobody has looked at yet
 

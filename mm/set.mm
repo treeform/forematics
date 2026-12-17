@@ -476133,6 +476133,68 @@ $)
   $}
 
   ${
+    $( If an odd prime ` P ` divides ` ( ( X ^ 2 ) - ( A x. ( Y ^ 2 ) ) ) `
+       but neither ` A ` nor ` Y ` , then the Legendre symbol of ` A ` over ` P
+       ` is ` 1 ` .  This is the integer form of the Mathlib statement in ` ZZ
+       / P ZZ ` .  Compare ~ lgsm1dvds .  Ported from theorem
+       "legendreSym.eq__one__of__sq__sub__mul__sq__eq__zero" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsdvdsq1 $p |- ( ( ( ( A e. ZZ /\ P e. ( Prime \ { 2 } ) /\ -. P || A
+        ) /\ ( X e. ZZ /\ Y e. ZZ /\ P || ( ( X ^ 2 ) - ( A x. ( Y ^ 2 ) ) ) )
+        ) /\ -. P || Y ) -> ( A /L P ) = 1 ) $=
+      ( cz wcel cprime c2 cdvds wbr wn cexp co cmul clgs c1 syl syl2anc syl3anc
+      wceq csn cdif w3a cmin wa cneg neg1rr a1i cc0 0red simpll1 simpll2 eldifi
+      wo cr prmz lgscl zred clt neg1lt0 cle simplr1 sqge0d cn prmnn nnnn0d 2nn0
+      cn0 lgsexpl cmo simplr3 zsqcl simplr2 zmulcld moddvds mpbird oddn2prm jca
+      wb wi lgsmodeq mpd eqtr3d lgsdirprm eqtrd oveq2d gcdcom simpr coprm mpbid
+      cgcd lgssq1 3eqtrd mulridd breqtrd ltletrd ltned necomd simpll3 lgsprmpm1
+      zcnd neneqd orel2 sylc ) AEFZBGHUAZUBFZBAIJKZUCZCEFZDEFZBCHLMZADHLMZNMZUD
+      MIJZUCZUEZBDIJKZUEZABOMZPUFZTZKXTPTZYBUNZYCXSXTYAXSYAXTXSYAXTYAUOFXSUGUHZ
+      XSYAUIXTYEXSUJXSXTXSXEBEFZXTEFXEXGXHXPXRUKZXSBGFZYFXSXGYHXEXGXHXPXRULZBGX
+      FUMQZBUPQZABUQRZURYAUIUSJXSUTUHXSUICBOMZHLMZXTVAXSYMXSYMXSXJYFYMEFXJXKXOX
+      IXRVBZYKCBUQRURVCXSYNXTPNMZXTXSYNXTXMBOMZNMZXTDBOMHLMZNMYPXSYNXNBOMZYRXSX
+      LBOMZYNYTXSXJBVHFZHVHFZUUAYNTYOXSBXSYHBVDFZYJBVEQZVFZUUCXSVGUHZCHBVISXSXL
+      BVJMXNBVJMTZUUAYTTZXSUUHXOXJXKXOXIXRVKXSUUDXLEFZXNEFZUUHXOVSUUEXSXJUUJYOC
+      VLQZXSAXMYGXSXKXMEFZXJXKXOXIXRVMZDVLQZVNZXLXNBVOSVPXSUUJUUKUUDHBIJKZUEUUH
+      UUIVTUULUUPXSUUDUUQUUEXSXGUUQYIBVQQVRXLXNBWASWBWCXSXEUUMYHYTYRTYGUUOYJAXM
+      BWDSWEXSYQYSXTNXSXKUUBUUCYQYSTUUNUUFUUGDHBVISWFXSYSPXTNXSXKYFDBWKMZPTYSPT
+      UUNYKXSBDWKMZUURPXSYFXKUUSUURTYKUUNBDWGRXSXRUUSPTZXQXRWHXSYHXKXRUUTVSYJUU
+      NBDWIRWJWCDBWLSWFWMXSXTXSXTYLXAWNWEWOWPWQWRXBXSXEYHXHYDYGYJXEXGXHXPXRWSAB
+      WTSYBYCXCXD $.
+  $}
+
+  ${
+    $( If an odd prime ` P ` divides ` ( ( X ^ 2 ) - ( A x. ( Y ^ 2 ) ) ) `
+       but neither ` A ` nor ` X ` , then the Legendre symbol of ` A ` over ` P
+       ` is ` 1 ` .  Integer form; compare ~ lgsdvdsq1 .  Ported from theorem
+       "legendreSym.eq__one__of__sq__sub__mul__sq__eq__zero'" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsdvdsq1b $p |- ( ( ( ( A e. ZZ /\ P e. ( Prime \ { 2 } ) /\ -. P || A
+        ) /\ ( X e. ZZ /\ Y e. ZZ /\ P || ( ( X ^ 2 ) - ( A x. ( Y ^ 2 ) ) ) )
+        ) /\ -. P || X ) -> ( A /L P ) = 1 ) $=
+      ( cz wcel cprime c2 cdvds wbr wn w3a cexp co wa wb syl prmdvdsexp syl3anc
+      syld csn cdif cmul cmin clgs c1 simpl simpr cn simpll2 eldifi simplr2 2nn
+      wceq a1i biimprd wi prmz simpll1 zsqcl dvdsmultr2 simplr1 zmulcld simplr3
+      dvdssub2 syl31anc biimpd con3d mpd jca lgsdvdsq1 ) AEFZBGHUAZUBFZBAIJKZLZ
+      CEFZDEFZBCHMNZADHMNZUCNZUDNIJZLZOZBCIJZKZOZWDBDIJZKZOABUENUFUNWGWDWIWDWFU
+      GWGWFWIWDWFUHWGWHWEWGWHBVSIJZWEWGWHBWAIJZWJWGWHBVTIJZWKWGWLWHWGBGFZVRHUIF
+      ZWLWHPWGVNWMVLVNVOWCWFUJBGVMUKQZVQVRWBVPWFULZWNWGUMUOZDBHRSUPWGBEFZVLVTEF
+      ZWLWKUQWGWMWRWOBURQZVLVNVOWCWFUSZWGVRWSWPDUTQZBAVTVASTWGWJWKWGWRVSEFZWAEF
+      WBWJWKPWTWGVQXCVQVRWBVPWFVBZCUTQWGAVTXAXBVCVQVRWBVPWFVDBVSWAVEVFUPTWGWJWE
+      WGWMVQWNWJWEPWOXDWQCBHRSVGTVHVIVJABCDVKQ $.
+  $}
+
+  ${
     $d a b x y B $.  $d a b h m y L $.  $d a b h m x y N $.  $d a b x y X $.
     $d h m y A $.  $d a b x y Z $.
     lgsdchr.g $e |- G = ( DChr ` N ) $.

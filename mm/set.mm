@@ -238928,6 +238928,64 @@ $)
       T $.
   $}
 
+  ${
+    $d b h B $.  $d b h C $.  $d b h D $.  $d b h S $.
+    $d b h X $.  $d b h ph $.  $d b h V $.
+    subcfullinito.d $e |- D = ( C |`s S ) $.
+    subcfullinito.b $e |- B = ( Base ` D ) $.
+    subcfullinito.c $e |- ( ph -> C e. Cat ) $.
+    subcfullinito.s $e |- ( ph -> S e. V ) $.
+    subcfullinito.x $e |- ( ph -> X e. B ) $.
+    subcfullinito.i $e |- ( ph -> X e. ( InitO ` C ) ) $.
+    $( An object of a full subcategory which is an initial object of the
+       category is an initial object of the full subcategory.  This is the dual
+       of CategoryTheory.Limits.IsTerminal.isTerminalOfObj for the inclusion
+       functor, which reflects limits since it is fully faithful by ~ ressffth
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    subcfullinito $p |- ( ph -> X e. ( InitO ` D ) ) $=
+      ( vh vb cfv wcel co wral eqid cinito cv chom weu cbs wss cin wceq ressbas
+      syl eqtr4di inss2 eqsstrrd ccat initoo isinito mpbid ssralv resshom oveqd
+      a1i sylc eleq2d eubidv ralbidv cress resscat syl2anc eqeltrid mpbird ) AG
+      DUAPQNUBZGOUBZDUCPZRZQZNUDZOBSZAVKGVLCUCPZRZQZNUDZOBSZVQABCUEPZUFWAOWCSZW
+      BABEWCUGZWCAWEDUEPZBAEFQZWEWFUHKEWCDFCHWCTZUIUJIUKWEWCUFAEWCULVAUMAGCUAPQ
+      ZWDMAWCCNVRGOWHVRTZJACUNQZWIGWCQJMCGUOVBUPUQWAOBWCURVBAWAVPOBAVTVONAVSVNV
+      KAVRVMGVLAWGVRVMUHKECDVRFHWJUSUJUTVCVDVEUQABDNVMGOIVMTADCEVFRZUNHAWKWGWLU
+      NQJKCEFVGVHVILUPVJ $.
+  $}
+
+  ${
+    $d b h B $.  $d b h C $.  $d b h D $.  $d b h S $.
+    $d b h X $.  $d b h ph $.  $d b h V $.
+    subcfulltermo.d $e |- D = ( C |`s S ) $.
+    subcfulltermo.b $e |- B = ( Base ` D ) $.
+    subcfulltermo.c $e |- ( ph -> C e. Cat ) $.
+    subcfulltermo.s $e |- ( ph -> S e. V ) $.
+    subcfulltermo.x $e |- ( ph -> X e. B ) $.
+    subcfulltermo.i $e |- ( ph -> X e. ( TermO ` C ) ) $.
+    $( An object of a full subcategory which is a terminal object of the
+       category is a terminal object of the full subcategory.  This is
+       CategoryTheory.Limits.IsTerminal.isTerminalOfObj for the inclusion
+       functor, which reflects limits since it is fully faithful by ~ ressffth
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    subcfulltermo $p |- ( ph -> X e. ( TermO ` D ) ) $=
+      ( vh vb cfv wcel co wral eqid ctermo cv chom weu cbs wss cin wceq ressbas
+      syl eqtr4di inss2 eqsstrrd ccat termoo istermo mpbid ssralv resshom oveqd
+      a1i sylc eleq2d eubidv ralbidv cress resscat syl2anc eqeltrid mpbird ) AG
+      DUAPQNUBZOUBZGDUCPZRZQZNUDZOBSZAVKVLGCUCPZRZQZNUDZOBSZVQABCUEPZUFWAOWCSZW
+      BABEWCUGZWCAWEDUEPZBAEFQZWEWFUHKEWCDFCHWCTZUIUJIUKWEWCUFAEWCULVAUMAGCUAPQ
+      ZWDMAWCCNVRGOWHVRTZJACUNQZWIGWCQJMCGUOVBUPUQWAOBWCURVBAWAVPOBAVTVONAVSVNV
+      KAVRVMVLGAWGVRVMUHKECDVRFHWJUSUJUTVCVDVEUQABDNVMGOIVMTADCEVFRZUNHAWKWGWLU
+      NQJKCEFVGVHVILUPVJ $.
+  $}
+
   $( Implication of a class being a zero object.  (Contributed by AV,
      18-Apr-2020.) $)
   iszeroi $p |- ( ( C e. Cat /\ O e. ( ZeroO ` C ) ) -> ( O e. ( Base ` C )

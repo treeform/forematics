@@ -157254,6 +157254,116 @@ $)
       UFUG $.
   $}
 
+  ${
+    $( Two half-open ranges of integers are disjoint exactly when the
+       smaller upper bound is at most the larger lower bound.  Compare ~ fzoin
+       and ~ fzodisj .  Ported from theorem "Set.Ico__disjoint__Ico" in Lean's
+       Mathlib (Mathlib.Order.Interval.Set.Disjoint).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzoin0bi $p |- ( ( ( K e. ZZ /\ L e. ZZ ) /\ ( M e. ZZ /\ N e. ZZ ) )
+        -> ( ( ( K ..^ L ) i^i ( M ..^ N ) ) = (/) <-> if ( L <_ N , L , N ) <_
+        if ( K <_ M , M , K ) ) ) $=
+      ( cz wcel wa cfzo co cin c0 wceq cle wbr cif fzoin eqeq1d wb ifcl syl2anc
+      simprl simpll simplr simprr fzon bitr4d ) AEFZBEFZGZCEFZDEFZGZGZABHICDHIJ
+      ZKLACMNZCAOZBDMNZBDOZHIZKLZURUPMNZUMUNUSKABCDPQUMUPEFZUREFZVAUTRUMUJUGVBU
+      IUJUKUAUGUHULUBUOCAESTUMUHUKVCUGUHULUCUIUJUKUDUQBDESTUPURUETUF $.
+  $}
+
+  ${
+    $d x K $.
+    $d x M $.
+    $d x N $.
+    $( The image of a finite set of sequential integers under a translation
+       written with the constant on the left.  Compare ~ fzimaadd .  Ported
+       from theorem "Finset.image__add__left__Icc" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Interval.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzimaaddl $p |- ( ( M e. ZZ /\ N e. ZZ /\ K e. ZZ ) -> ( ( x e. ZZ |->
+        ( K + x ) ) " ( M ... N ) ) = ( ( K + M ) ... ( K + N ) ) ) $=
+      ( cz wcel w3a cv caddc co cmpt cfz cima wa simpl3 simpr addcomd mpteq2dva
+      zcnd eqtrd imaeq1d fzimaadd simp1 simp3 simp2 oveq12d ) CEFZDEFZBEFZGZAEB
+      AHZIJZKZCDLJZMZCBIJZDBIJZLJZBCIJZBDIJZLJUJUOAEUKBIJZKZUNMURUJUMVBUNUJAEUL
+      VAUJUKEFZNZBUKVDBUGUHUIVCOSVDUKUJVCPSQRUAABCDUBTUJUPUSUQUTLUJCBUJCUGUHUIU
+      CSUJBUGUHUIUDSZQUJDBUJDUGUHUIUESVEQUFT $.
+  $}
+
+  ${
+    $d x K $.
+    $d x M $.
+    $d x N $.
+    $( The image of a half-open range of integers under subtraction of a
+       constant.  Over the integers no bound on the constant is needed.
+       Compare ~ fzoimaadd .  Ported from theorem "Nat.image__sub__const__Ico"
+       in Lean's Mathlib (Mathlib.Order.Interval.Finset.Nat).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzoimasub $p |- ( ( M e. ZZ /\ N e. ZZ /\ K e. ZZ ) -> ( ( x e. ZZ |->
+        ( x - K ) ) " ( M ..^ N ) ) = ( ( M - K ) ..^ ( N - K ) ) ) $=
+      ( cz wcel w3a cv cmin co cmpt cfzo cima cneg caddc wa simpr negsubd eqtrd
+      zcnd simpl3 eqcomd mpteq2dva imaeq1d wceq simp1 znegcld fzoimaadd syl3anc
+      simp2 simp3 oveq12d ) CEFZDEFZBEFZGZAEAHZBIJZKZCDLJZMZCBNZOJZDVBOJZLJZCBI
+      JZDBIJZLJUPVAAEUQVBOJZKZUTMZVEUPUSVIUTUPAEURVHUPUQEFZPZVHURVLUQBVLUQUPVKQ
+      TVLBUMUNUOVKUATRUBUCUDUPUMUNVBEFVJVEUEUMUNUOUFZUMUNUOUJZUPBUMUNUOUKZUGAVB
+      CDUHUISUPVCVFVDVGLUPCBUPCVMTUPBVOTZRUPDBUPDVNTVPRULS $.
+  $}
+
+  ${
+    $d x K $.
+    $d x M $.
+    $d x N $.
+    $( The integers of a half-open range below a bound form a half-open
+       range up to the smaller of the two upper bounds.  Compare ~ fzoin .
+       Ported from theorem "Finset.Ico__filter__lt" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzorablt $p |- ( ( M e. ZZ /\ N e. ZZ /\ K e. ZZ ) -> { x e. ( M ..^ N
+        ) | x < K } = ( M ..^ if ( N <_ K , N , K ) ) ) $=
+      ( cz wcel w3a cv clt wbr cfzo co crab cle cif cin wa simpr elfzole1 syl
+      biantrurd wb elfzoelz simpl1 simpl3 elfzo syl3anc bitr4d rabbidva eqtr4di
+      dfin5 wceq simp1 simp2 simp3 fzoin syl22anc eqtrd ifid oveq1i eqtrdi ) CE
+      FZDEFZBEFZGZAHZBIJZACDKLZMZCCNJZCCOZDBNJDBOZKLZCVLKLVEVIVHCBKLZPZVMVEVIVF
+      VNFZAVHMVOVEVGVPAVHVEVFVHFZQZVGCVFNJZVGQZVPVRVSVGVRVQVSVEVQRZVFCDSTUAVRVF
+      EFZVBVDVPVTUBVRVQWBWAVFCDUCTVBVCVDVQUDVBVCVDVQUEVFCBUFUGUHUIAVHVNUKUJVEVB
+      VCVBVDVOVMULVBVCVDUMZVBVCVDUNWCVBVCVDUOCDCBUPUQURVKCVLKVJCUSUTVA $.
+  $}
+
+  ${
+    $d x K $.
+    $d x M $.
+    $d x N $.
+    $( The integers of a half-open range at or above a bound form a
+       half-open range from the larger of the two lower bounds.  Compare ~
+       fzoin .  Ported from theorem "Finset.Ico__filter__le" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzorable $p |- ( ( M e. ZZ /\ N e. ZZ /\ K e. ZZ ) -> { x e. ( M ..^ N
+        ) | K <_ x } = ( if ( M <_ K , K , M ) ..^ N ) ) $=
+      ( cz wcel w3a cv cle wbr cfzo co crab cif cin wa clt simpr elfzolt2 syl
+      biantrud elfzoelz simpl3 simpl2 elfzo syl3anc rabbidva dfin5 eqtr4di wceq
+      wb bitr4d simp1 simp2 simp3 fzoin syl22anc eqtrd ifid oveq2i eqtrdi ) CEF
+      ZDEFZBEFZGZBAHZIJZACDKLZMZCBIJBCNZDDIJZDDNZKLZVJDKLVEVIVHBDKLZOZVMVEVIVFV
+      NFZAVHMVOVEVGVPAVHVEVFVHFZPZVGVGVFDQJZPZVPVRVSVGVRVQVSVEVQRZVFCDSTUAVRVFE
+      FZVDVCVPVTUKVRVQWBWAVFCDUBTVBVCVDVQUCVBVCVDVQUDVFBDUEUFULUGAVHVNUHUIVEVBV
+      CVDVCVOVMUJVBVCVDUMVBVCVDUNZVBVCVDUOWCCDBDUPUQURVLDVJKVKDUSUTVA $.
+  $}
+
   $( The difference between two elements in a half-open range of nonnegative
      integers is greater than the negation of the upper bound and less than the
      upper bound of the range.  (Contributed by AV, 20-Mar-2021.) $)

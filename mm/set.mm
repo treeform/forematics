@@ -269330,6 +269330,256 @@ $)
   $}
 
   ${
+    pmtrinvg.t $e |- T = ran ( pmTrsp ` D ) $.
+    pmtrinvg.g $e |- G = ( SymGrp ` D ) $.
+    pmtrinvg.i $e |- I = ( invg ` G ) $.
+    $( A transposition is its own inverse in the symmetric group.  Group
+       form of ~ pmtrfcnv .  Ported from theorem "Equiv.swap__inv" in Lean's
+       Mathlib (Mathlib.Algebra.Group.End).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtrinvg $p |- ( F e. T -> ( I ` F ) = F ) $=
+      ( wcel cfv ccnv cbs wceq eqid symgtrf sseli symginv syl cpmtr pmtrfcnv
+      eqtrd ) CBIZCEJZCKZCUBCDLJZIUCUDMBUECUEABDFGUENZOPAUECDEGUFHQRABASJZCUGNF
+      TUA $.
+  $}
+
+  ${
+    pmtrgid.t $e |- T = ran ( pmTrsp ` D ) $.
+    pmtrgid.g $e |- G = ( SymGrp ` D ) $.
+    pmtrgid.p $e |- .+ = ( +g ` G ) $.
+    $( A transposition composed with itself is the identity of the symmetric
+       group.  Group form of ~ pmtrfinv .  Ported from theorem
+       "Equiv.swap__mul__self" in Lean's Mathlib (Mathlib.Algebra.Group.End).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtrgid $p |- ( F e. T -> ( F .+ F ) = ( 0g ` G ) ) $=
+      ( wcel co ccom cid cres c0g cfv cbs wceq eqid symgtrf cvv symgov pmtrfinv
+      sseli syl2anc cpmtr wf1o cdm c2o cen wbr pmtrfb simp1bi symgid syl 3eqtrd
+      cdif ) DCIZDDBJZDDKZLAMZENOZUQDEPOZIZVCURUSQCVBDVBACEFGVBRZSUCZVEAVBBEDDG
+      VDHUAUDACAUEOZDVFRZFUBUQATIZUTVAQUQVHAADUFDLUPUGUHUIUJACVFDVGFUKULAETGUMU
+      NUO $.
+  $}
+
+  ${
+    pmtrcan1.t $e |- T = ran ( pmTrsp ` D ) $.
+    pmtrcan1.g $e |- G = ( SymGrp ` D ) $.
+    pmtrcan1.b $e |- B = ( Base ` G ) $.
+    pmtrcan1.p $e |- .+ = ( +g ` G ) $.
+    $( Composing with a transposition twice on the left gives back the
+       original permutation.  Ported from theorem "Equiv.swap__mul__self__mul"
+       in Lean's Mathlib (Mathlib.Algebra.Group.End).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pmtrcan1 $p |- ( ( F e. T /\ X e. B ) -> ( F .+ ( F .+ X ) ) = X ) $=
+      ( wcel wa cminusg cfv co wceq eqid syl cvv simpl pmtrinvg oveq1d cgrp cid
+      oveq2d wf1o cdm c2o cen cpmtr pmtrfb simp1bi symggrp symgtrf sselid simpr
+      cdif wbr grpasscan1 syl3anc eqtr3d ) EDLZGALZMZEEFNOZOZGCPZCPZEEGCPZCPGVE
+      VHVJECVEVGEGCVEVCVGEQVCVDUAZBDEFVFHIVFRZUBSUCUFVEFUDLZEALVDVIGQVEBTLZVMVE
+      VCVNVKVCVNBBEUGEUEURUHUIUJUSBDBUKOZEVORHULUMSBFTIUNSVEDAEABDFHIJUOVKUPVCV
+      DUQACFVFEGJKVLUTVAVB $.
+  $}
+
+  ${
+    pmtrcan2.t $e |- T = ran ( pmTrsp ` D ) $.
+    pmtrcan2.g $e |- G = ( SymGrp ` D ) $.
+    pmtrcan2.b $e |- B = ( Base ` G ) $.
+    pmtrcan2.p $e |- .+ = ( +g ` G ) $.
+    $( Composing with a transposition twice on the right gives back the
+       original permutation.  Ported from theorem "Equiv.mul__swap__mul__self"
+       in Lean's Mathlib (Mathlib.Algebra.Group.End).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pmtrcan2 $p |- ( ( F e. T /\ X e. B ) -> ( ( X .+ F ) .+ F ) = X ) $=
+      ( wcel wa cminusg cfv co wceq eqid syl cvv simpl pmtrinvg oveq2d cgrp cid
+      oveq1d wf1o cdm c2o cen cpmtr pmtrfb simp1bi symggrp simpr symgtrf sselid
+      cdif wbr grpasscan2 syl3anc eqtr3d ) EDLZGALZMZGEFNOZOZCPZECPZGECPZECPGVE
+      VHVJECVEVGEGCVEVCVGEQVCVDUAZBDEFVFHIVFRZUBSUCUFVEFUDLZVDEALVIGQVEBTLZVMVE
+      VCVNVKVCVNBBEUGEUEURUHUIUJUSBDBUKOZEVORHULUMSBFTIUNSVCVDUOVEDAEABDFHIJUPV
+      KUQACFVFGEJKVLUTVAVB $.
+  $}
+
+  ${
+    pmtrconj.t $e |- T = ( pmTrsp ` D ) $.
+    $( Conjugating the transposition of two points by a permutation gives
+       the transposition of their images.  Compare ~ pmtrfconj .  Ported from
+       theorem "Equiv.swap__apply__apply" in Lean's Mathlib
+       (Mathlib.Algebra.Group.End).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtrconj $p |- ( ( D e. V /\ G : D -1-1-onto-> D /\ ( X e. D /\ Y e. D
+        /\ X =/= Y ) ) -> ( ( G o. ( T ` { X , Y } ) ) o. `' G ) = ( T ` { ( G
+        ` X ) , ( G ` Y ) } ) ) $=
+      ( wcel wf1o cfv cid cdif cdm c2o cen wbr wceq syl3anc pmtrff1o syl simp31
+      wne w3a cpr ccom ccnv simp1 simp32 prssd simp33 neneqd enpr2d eqid pmtrrn
+      crn wss simp2 pmtrfconj syl2anc wf ffvelcdmd wf1 wb f1of1 f1fveq syl12anc
+      f1of necon3bid mpbird f1omvdconj pmtrmvd imaeq2d wfn f1ofn fnimapr 3eqtrd
+      cima eqbrtrd eqtr4d f1otrspeq syl22anc ) ADHZAACIZEAHZFAHZEFUBZUCZUCZAACE
+      FUDZBJZUECUFUEZIZAAECJZFCJZUDZBJZIZWKKLMZNOPWPKLMZWRQWKWPQWHWKBUOZHZWLWHW
+      JWTHZWCXAWHWBWIAUPZWINOPZXBWBWCWGUGZWHEFAWBWCWDWEWFUAZWBWCWDWEWFUHZUIZWHE
+      FAAXFXGWHEFWBWCWDWEWFUJZUKULZAWIWTBDGWTUMZUNRZWBWCWGUQZAWTBWJCGXKURUSAWTB
+      WKGXKSTWHWPWTHZWQWHWBWOAUPZWONOPZXNXEWHWMWNAWHAAECWHWCAACUTXMAACVGTZXFVAZ
+      WHAAFCXQXGVAZUIZWHWMWNAAXRXSWHWMWNWHWMWNUBWFXIWHWMWNEFWHAACVBZWDWEWMWNQEF
+      QVCWHWCYAXMAACVDTXFXGAAEFCVEVFVHVIUKULZAWOWTBDGXKUNRAWTBWPGXKSTWHWRWONOWH
+      WRCWJKLMZVQZCWIVQZWOWHAAWJUTZWCWRYDQWHAAWJIZYFWHXBYGXLAWTBWJGXKSTAAWJVGTX
+      MAWJCVJUSWHYCWICWHWBXCXDYCWIQXEXHXJAWIBDGVKRVLWHCAVMZWDWEYEWOQWHWCYHXMAAC
+      VNTXFXGAEFCVORVPZYBVRWHWSWOWRWHWBXOXPWSWOQXEXTYBAWOBDGVKRYIVSAWKWPVTWA $.
+  $}
+
+  ${
+    pmtrco1.t $e |- T = ( pmTrsp ` D ) $.
+    $( Moving a permutation past a transposition replaces the transposed
+       points by their images.  Ported from theorem
+       "Equiv.mul__swap__eq__swap__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.End).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtrco1 $p |- ( ( D e. V /\ G : D -1-1-onto-> D /\ ( X e. D /\ Y e. D
+        /\ X =/= Y ) ) -> ( G o. ( T ` { X , Y } ) ) = ( ( T ` { ( G ` X ) , (
+        G ` Y ) } ) o. G ) ) $=
+      ( wcel wf1o wne w3a cpr cfv ccom ccnv cid cres wceq syl wf coass a1i f1of
+      simp2 f1ococnv1 coeq2d wss c2o cen wbr simp31 simp32 simp33 neneqd enpr2d
+      simp1 prssd pmtrf syl3anc fco syl2anc fcoi1 3eqtrd pmtrconj coeq1d eqtr3d
+      ) ADHZAACIZEAHZFAHZEFJZKZKZCEFLZBMZNZCOZNZCNZVPECMFCMLBMZCNVMVSVPVQCNZNZV
+      PPAQZNZVPVSWBRVMVPVQCUAUBVMWAWCVPVMVHWAWCRVGVHVLUDZAACUESUFVMAAVPTZWDVPRV
+      MAACTZAAVOTZWFVMVHWGWEAACUCSVMVGVNAUGVNUHUIUJWHVGVHVLUPVMEFAVGVHVIVJVKUKZ
+      VGVHVIVJVKULZUQVMEFAAWIWJVMEFVGVHVIVJVKUMUNUOAVNBDGURUSAAACVOUTVAAAVPVBSV
+      CVMVRVTCABCDEFGVDVEVF $.
+  $}
+
+  ${
+    pmtrco2.t $e |- T = ( pmTrsp ` D ) $.
+    $( Moving a transposition past a permutation replaces the transposed
+       points by their preimages.  Ported from theorem
+       "Equiv.swap__mul__eq__mul__swap" in Lean's Mathlib
+       (Mathlib.Algebra.Group.End).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtrco2 $p |- ( ( D e. V /\ G : D -1-1-onto-> D /\ ( X e. D /\ Y e. D
+        /\ X =/= Y ) ) -> ( ( T ` { X , Y } ) o. G ) = ( G o. ( T ` { ( `' G `
+        X ) , ( `' G ` Y ) } ) ) ) $=
+      ( wcel wf1o wne w3a ccnv cfv cpr ccom wceq ffvelcdmd f1ocnvfv2 syl2anc
+      syl simp1 simp2 wf f1ocnv f1of simp31 simp32 simp33 wf1 wb f1of1 syl12anc
+      f1fveq necon3bid mpbird 3jca pmtrco1 syl3anc preq12d fveq2d coeq1d eqtr2d
+      ) ADHZAACIZEAHZFAHZEFJZKZKZCECLZMZFVJMZNBMOZVKCMZVLCMZNZBMZCOZEFNZBMZCOVI
+      VCVDVKAHZVLAHZVKVLJZKVMVRPVCVDVHUAVCVDVHUBZVIWAWBWCVIAAEVJVIAAVJIZAAVJUCV
+      IVDWEWDAACUDTZAAVJUETZVCVDVEVFVGUFZQVIAAFVJWGVCVDVEVFVGUGZQVIWCVGVCVDVEVF
+      VGUHVIVKVLEFVIAAVJUIZVEVFVKVLPEFPUJVIWEWJWFAAVJUKTWHWIAAEFVJUMULUNUOUPABC
+      DVKVLGUQURVIVQVTCVIVPVSBVIVNEVOFVIVDVEVNEPWDWHAAECRSVIVDVFVOFPWDWIAAFCRSU
+      SUTVAVB $.
+  $}
+
+  ${
+    pmtr3conj.t $e |- T = ( pmTrsp ` D ) $.
+    $( Conjugating one transposition by another one sharing a point with it.
+       Compare ~ pmtr3ncom .  Ported from theorem
+       "Equiv.swap__mul__swap__mul__swap" in Lean's Mathlib
+       (Mathlib.Algebra.Group.End).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtr3conj $p |- ( ( D e. V /\ ( X e. D /\ Y e. D /\ Z e. D ) /\ ( X =/=
+        Y /\ X =/= Z /\ Y =/= Z ) ) -> ( ( ( T ` { Y , Z } ) o. ( T ` { X , Y }
+        ) ) o. ( T ` { Y , Z } ) ) = ( T ` { X , Z } ) ) $=
+      ( wcel w3a wne cpr cfv ccom ccnv crn wceq syl3anc syl 3jca necomd wss c2o
+      cen wbr simp1 simp22 simp23 prssd simp33 neneqd enpr2d eqid pmtrrn coeq2d
+      pmtrfcnv pmtrff1o simp21 simp31 pmtrconj simp32 pmtrprfv3 syl2anc preq12d
+      wf1o pmtrprfv fveq2d eqtrd eqtr3d ) ACHZDAHZEAHZFAHZIZDEJZDFJZEFJZIZIZEFK
+      ZBLZDEKBLMZVTNZMZWAVTMDFKZBLZVRWBVTWAVRVTBOZHZWBVTPVRVIVSAUAVSUBUCUDWGVIV
+      MVQUEZVREFAVIVJVKVLVQUFZVIVJVKVLVQUGZUHVREFAAWIWJVREFVIVMVNVOVPUIZUJUKAVS
+      WFBCGWFULZUMQZAWFBVTGWLUORUNVRWCDVTLZEVTLZKZBLZWEVRVIAAVTVDZVJVKVNIWCWQPW
+      HVRWGWRWMAWFBVTGWLUPRVRVJVKVNVIVJVKVLVQUQZWIVIVMVNVOVPURZSABVTCDEGUSQVRWP
+      WDBVRWNDWOFVRVIVKVLVJIVPEDJZFDJZIWNDPWHVRVKVLVJWIWJWSSVRVPXAXBWKVRDEWTTVR
+      DFVIVMVNVOVPUTTSABCEFDGVAQVRVIVKVLVPIWOFPWHVRVKVLVPWIWJWKSABCEFGVEVBVCVFV
+      GVH $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $( A permutation never moves exactly one point.  Ported from theorem
+       "Equiv.Perm.card__supportFinset__ne__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Card).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    f1omvdnen1 $p |- ( F : A -1-1-onto-> A -> -. dom ( F \ _I ) ~~ 1o ) $=
+      ( vx wf1o cid cdif cdm cv csn wceq wex c1o cen wbr cfv c0 wcel noel a1i
+      wn wa simpl vsnid simpr eleqtrrid f1omvdmvd syl2anc difeq1d difid eleqtrd
+      eqtrdi mtand nexdv en1 sylnibr ) AABDZBEFGZCHZIZJZCKUQLMNUPUTCUPUTURBOZPQ
+      ZVBTUPVARSUPUTUAZVAUQUSFZPVCUPURUQQVAVDQUPUTUBVCURUSUQCUCUPUTUDZUEABURUFU
+      GVCVDUSUSFPVCUQUSUSVEUHUSUIUKUJULUMCUQUNUO $.
+  $}
+
+  ${
+    hashpmtrmvd.t $e |- T = ( pmTrsp ` D ) $.
+    $( The transposition of two different points moves exactly two points.
+       Ported from theorem "Equiv.Perm.card__supportFinset__swap" in Lean's
+       Mathlib (Mathlib.GroupTheory.Perm.Support.Finset.Card).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashpmtrmvd $p |- ( ( D e. V /\ ( X e. D /\ Y e. D /\ X =/= Y ) ) -> (
+        # ` dom ( ( T ` { X , Y } ) \ _I ) ) = 2 ) $=
+      ( wcel wne w3a wa cpr cfv cid cdif cdm chash c2 wss c2o wceq simpl simpr1
+      cen wbr simpr2 prssd simpr3 neneqd enpr2d pmtrmvd syl3anc hashprg syl2anc
+      fveq2d wb mpbid eqtrd ) ACGZDAGZEAGZDEHZIZJZDEKZBLMNOZPLVDPLZQVCVEVDPVCUR
+      VDARVDSUCUDVEVDTURVBUAVCDEAURUSUTVAUBZURUSUTVAUEZUFVCDEAAVGVHVCDEURUSUTVA
+      UGZUHUIAVDBCFUJUKUNVCVAVFQTZVIVCUSUTVAVJUOVGVHDEAAULUMUPUQ $.
+  $}
+
+  ${
+    $d a b x A $.
+    $d a b x F $.
+    $d a b x V $.
+    $d a b x $.
+    $( A permutation of a set which is not the identity moves at least two
+       points.  Ported from theorem
+       "Equiv.Perm.two__le__card__supportFinset__of__ne__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Card).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    f1omvd2le $p |- ( ( A e. V /\ F : A -1-1-onto-> A /\ F =/= ( _I |` A )
+        ) -> 2 <_ ( # ` dom ( F \ _I ) ) ) $=
+      ( va vb vx wcel cid wne cdif cdm cvv cv wrex cfv wss wceq syl c0 syl2anc
+      wf1o cres w3a chash cle simp1 difss dmss ax-mp simp2 f1odm sseqtrid ssexd
+      c2 wbr wex simp3 wfn wb f1ofn fnnfpeq0 necon3bid mpbird n0 sylib wa simpr
+      csn adantr f1omvdmvd eldifsn simpld simprd necomd neeq2 rspcev rexbidv ex
+      neeq1 exlimdv mpd hashge2el2difr ) ACGZAABUAZBHAUBZIZUCZBHJZKZLGDMZEMZIZE
+      WINZDWINZUNWIUDOUEUOWGWIACWCWDWFUFWGBKZWIAWHBPWIWOPBHUGWHBUHUIWGWDWOAQWCW
+      DWFUJZAABUKRULUMWGFMZWIGZFUPZWNWGWISIZWSWGWTWFWCWDWFUQWGWISBWEWGBAURZWISQ
+      BWEQUSWGWDXAWPAABUTRABVARVBVCFWIVDVEWGWRWNFWGWRWNWGWRVFZWRWQWKIZEWINZWNWG
+      WRVGZXBWQBOZWIGZWQXFIZXDXBXGXFWQIZXBXFWIWQVHJGZXGXIVFXBWDWRXJWGWDWRWPVIXE
+      ABWQVJTXFWIWQVKVEZVLXBXFWQXBXGXIXKVMVNXCXHEXFWIWKXFWQVOVPTWMXDDWQWIWJWQQW
+      LXCEWIWJWQWKVSVQVPTVRVTWADEWILWBT $.
+  $}
+
+  ${
     pmtrdifel.t $e |- T = ran ( pmTrsp ` ( N \ { K } ) ) $.
     pmtrdifel.r $e |- R = ran ( pmTrsp ` N ) $.
     ${

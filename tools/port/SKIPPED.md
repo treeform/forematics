@@ -1640,6 +1640,24 @@ these for R1 or Lindelof spaces; the ports use Hausdorff or compact.
 | `Set.Finite.t2_separation`, nested compact sets | hard | Finite or directed families. |
 | `Continuous.isClosedEmbedding`, `T25Space`, `regularSpace_tfae`, filter forms, `LindelofSpace` | blocked | No embedding, T2.5 or sequential-closure notion; Lindelof is mathbox-only. |
 
+## Integrals (`Mathlib.MeasureTheory.Integral.Bochner.*`, `IntervalIntegral.Basic`, `Analysis.SpecialFunctions.Integrals.Basic`)
+
+Ported in `agent_itg.py` (anchor `itgpowd`). The directed integral
+`S_ [ A -> B ] C _d x` had only a handful of theorems, so its algebra was the
+main gap; the ports use the hypothesis style of `ditgsplit`. Glauco
+Siliprandi's and Brendan Leahy's mathboxes have more `itg` lemmas.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `intervalIntegral.integral_symm`, `integral_same`, `integral_of_le`, `integral_of_ge`, `integral_add_adjacent_intervals` | exists | `ditgswap`, `ditg0`, `ditgpos`, `ditgneg`, `ditgsplit` |
+| fundamental theorem of calculus, integration by parts, substitution | exists | `ftc1`, `ftc2`, `ftc2ditg`, `itgparts`, `itgsubst` |
+| `MeasureTheory.integral_add`, `integral_sub`, `integral_neg`, `integral_const_mul`, `integral_mono`, `setIntegral_nonneg`, `norm_integral_le_integral_norm`, `setIntegral_union`, `setIntegral_const`, `integral_re`, `integral_finsetSum` | exists | `itgadd`, `itgsub`, `itgneg`, `itgmulc2`, `itgle`, `itgge0`, `itgabs`, `itgsplit`, `itgconst`, `itgre`, `itgfsum` |
+| `Integrable.add`, `.sub`, `.neg`, `.const_mul`, `.abs`, `IntegrableOn.mono_set` | exists | `ibladd`, `iblsub`, `iblneg`, `iblmulc2`, `iblabs`, `iblss` |
+| `intervalIntegral.integral_comp_add_right`, `IntegrableOn.union`, `integral_sin`, `integral_cos` | exists in a mathbox | `itgsbtaddcnst`, `iblsplit`, `itgsincmulx`, `itgcoscmulx` |
+| `intervalIntegral.integral_mul_const`, `intervalIntegral.integral_div`, `integral_interval_add_interval_comm`, `norm_integral_le_of_norm_le_const`, `intervalIntegral.integral_finsetSum` | open | Same pattern as the ported `ditgmulc2`, `ditgsubl`, `ditgabs`, `ditgadd`. |
+| `integral_comp_neg`, `integral_comp_mul_right`, `integral_exp`, `integral_inv` | open | Need `itgsubst` or `ftc2ditg` with continuity work; long. |
+| `integral_pos`, `integral_eq_zero_iff_of_nonneg_ae`, `integral_log`, `integral_sin_sq` | hard | Almost-everywhere reasoning or long computations. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

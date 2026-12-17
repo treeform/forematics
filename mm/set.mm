@@ -618527,6 +618527,1206 @@ $)
       ( vx cprimrec clamdef cv primreclamdef ssriv ) ABCADEF $.
   $}
 
+  ${
+    $d n x $.
+    $d n A $.
+    $( The remainder modulo 3 of a primitive recursive function given by a
+       mapping is primitive recursive, by ~ primrecmod .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    primrecmptmod3 $p |- ( ( x e. NN0 |-> A ) e. PrimRec -> ( x e. NN0 |->
+        ( A mod 3 ) ) e. PrimRec ) $=
+      ( vn cn0 cmpt cprimrec cnc1st cfv cnc2nd c1 caddc co cmo c2 wa c3 a1i syl
+      wcel wceq cv cncpair primrecmod 2nn0 primrecmptconst primrecmptpair simpr
+      id fveq2d simpl ncpairnn0b sylib nc1stpair eqtrd nc2ndpair oveq1d oveq12d
+      jca 2p1e3 primrecmptsb1 ) ADBEFSZCDCUAZGHZVBIHZJKLZMLZEFSZADBNUBLZEFSZOAD
+      BPMLZEFSVAVGVIVGVACUCQVAVAADNEFSZOVIVAVAVKVAUHVANDSZVKVLVAUDQANUERURABNUF
+      RURAVHVJCVFVHDSZVBVHTZOZVCBVEPMVOVCVHGHZBVOVBVHGVMVNUGZUIVOBDSVLOZVPBTVOV
+      MVRVMVNUJBNUKULZBNUMRUNVOVENJKLZPVOVDNJKVOVDVHIHZNVOVBVHIVQUIVOVRWANTVSBN
+      UORUNUPVTPTVOUSQUNUQUTR $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $( The integer third of a primitive recursive function given by a
+       mapping is primitive recursive, by ~ primrecdiv .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    primrecmptfl3 $p |- ( ( x e. NN0 |-> A ) e. PrimRec -> ( x e. NN0 |-> (
+        |_ ` ( A / 3 ) ) ) e. PrimRec ) $=
+      ( vn cn0 cmpt cprimrec wcel cnc1st cfv cnc2nd c1 caddc co cdiv cfl c2 syl
+      wa c3 wceq cncpair primrecdiv a1i 2nn0 primrecmptconst jca primrecmptpair
+      cv id simpr fveq2d simpl ncpairnn0b sylib nc1stpair eqtrd nc2ndpair 2p1e3
+      oveq1d oveq12d primrecmptsb1 ) ADBEFGZCDCUHZHIZVCJIZKLMZNMZOIZEFGZADBPUAM
+      ZEFGZRADBSNMZOIZEFGVBVIVKVIVBCUBUCVBVBADPEFGZRVKVBVBVNVBUIVBPDGZVNVOVBUDU
+      CAPUEQUFABPUGQUFAVJVMCVHVJDGZVCVJTZRZVGVLOVRVDBVFSNVRVDVJHIZBVRVCVJHVPVQU
+      JZUKVRBDGVORZVSBTVRVPWAVPVQULBPUMUNZBPUOQUPVRVFPKLMZSVRVEPKLVRVEVJJIZPVRV
+      CVJJVTUKVRWAWDPTWBBPUQQUPUSWCSTVRURUCUPUTUKVAQ $.
+  $}
+
+  ${
+    $( The coding ` LVar ` of variables of lambda terms is primitive
+       recursive.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primreclvar $p |- LVar e. PrimRec $=
+      ( vn clvar cn0 c3 cv cmul cmpt cprimrec df-lvar wcel wtru primrecmptconst
+      co wa 3nn0 a1i syl primrecmptid jca primrecmptmul mptru eqeltri ) BACDAEZ
+      FMGZHAIUDHJZKACDGHJZACUCGHJZNUEKUFUGKDCJZUFUHKOPADLQUGKARPSADUCTQUAUB $.
+  $}
+
+  ${
+    $( The coding ` LAbs ` of abstractions of lambda terms is primitive
+       recursive.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primreclabs $p |- LAbs e. PrimRec $=
+      ( vx clabs c3 cv cmul co c2 caddc cmpt cprimrec df-labs wcel wtru wa 3nn0
+      cn0 a1i primrecmptconst syl jca primrecmptmul primrecmptadd mptru eqeltri
+      primrecmptid 2nn0 ) BAPCADZEFZGHFIZJAKUIJLZMAPUHIJLZAPGIJLZNUJMUKULMAPCIJ
+      LZAPUGIJLZNUKMUMUNMCPLZUMUOMOQACRSUNMAUEQTACUGUASMGPLZULUPMUFQAGRSTAUHGUB
+      SUCUD $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The application ` LApp ` of two primitive recursive functions given
+       by mappings is primitive recursive.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecmptlapp $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0
+        |-> B ) e. PrimRec ) -> ( x e. NN0 |-> ( A LApp B ) ) e. PrimRec ) $=
+      ( vn cn0 cmpt cprimrec wcel wa cv cfv clapp co c3 cmul caddc jca syl a1i
+      c1 cnc1st cnc2nd cncpair wceq nc1stcl nc2ndcl lappval ncpair1st2nd oveq2d
+      w3a oveq1d eqtrd mpteq2ia 3nn0 primrecmptconst primrecmptid primrecmptmul
+      primrecmptsuc eqeltrid simpl simpr 3jca primrecmptop ) AEBFGHZAECFGHZIZDE
+      DJZUAKZVGUBKZLMZFZGHZVDVEUJAEBCLMFGHVFVLVDVEVFVKDENVGOMZTPMZFZGDEVJVNVGEH
+      ZVJNVHVIUCMZOMZTPMZVNVPVHEHZVIEHZIVJVSUDVPVTWAVGUEVGUFQVHVIUGRVPVRVMTPVPV
+      QVGNOVGUHUIUKULUMVFDEVMFGHZVOGHVFDENFGHZDEVGFGHZIWBVFWCWDVFNEHZWCWEVFUNSD
+      NUORWDVFDUPSQDNVGUQRDVMURRUSVDVEUTVDVEVAVBABCDLVCR $.
+  $}
+
+  ${
+    $( The integer third of a term that is not a variable, see ~ df-lvar ,
+       is smaller than the term.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcodefllt $p |- ( ( T e. NN0 /\ -. ( T mod 3 ) = 0 ) -> ( |_ ` ( T / 3
+        ) ) < T ) $=
+      ( cn0 wcel c3 cmo co cc0 wceq wa clt wbr c1 caddc c2 simpr adantr syl a1i
+      cn jca wn cdiv cfl cfv cmul oveq1d simpl nn0fl3cl nn0mod3a eqtrd pm2.21dd
+      1nn lliftlemlt breqtrrd 2nn w3o nn0mod3cases mpjao3dan ) ABCZADEFZGHZUAZI
+      ZADADUBFUCUDZUEFZHZVDAJKZAVELMFZHZAVENMFZHZVCVFIZVAVGVLUTVEDEFZGVLAVEDEVC
+      VFOUFVLVDBCZVMGHVLUSVNVCUSVFUSVBUGZPAUHZQVDUIQUJVCVBVFUSVBOPUKVCVIIZVDVHA
+      JVQVNLSCZIVDVHJKVQVNVRVQUSVNVCUSVIVOPVPQVRVQULRTVDLUMQVCVIOUNVCVKIZVDVJAJ
+      VSVNNSCZIVDVJJKVSVNVTVSUSVNVCUSVKVOPVPQVTVSUORTVDNUMQVCVKOUNVCUSVFVIVKUPV
+      OAUQQUR $.
+  $}
+
+  ${
+    $( A term that is neither a variable nor an application, see ~ df-lvar
+       and ~ df-lapp , has remainder 2 modulo 3.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcodemod2 $p |- ( ( T e. NN0 /\ -. ( T mod 3 ) = 0 /\ -. ( T mod 3 ) =
+        1 ) -> ( T mod 3 ) = 2 ) $=
+      ( cn0 wcel c3 cmo co cc0 wceq wn c1 c2 caddc wa simpr oveq1d adantr eqtrd
+      w3a syl pm2.21dd cdiv cfl cfv cmul simp1 nn0fl3cl nn0mod3a simp2 nn0mod3b
+      simp3 nn0mod3c w3o nn0mod3cases mpjao3dan ) ABCZADEFZGHZIZUPJHZIZRZADADUA
+      FUBUCZUDFZHZUPKHZAVCJLFZHZAVCKLFZHZVAVDMZUQVEVJUPVCDEFZGVJAVCDEVAVDNOVJVB
+      BCZVKGHVJUOVLVAUOVDUOURUTUEZPAUFZSVBUGSQVAURVDUOURUTUHPTVAVGMZUSVEVOUPVFD
+      EFZJVOAVFDEVAVGNOVOVLVPJHVOUOVLVAUOVGVMPVNSVBUISQVAUTVGUOURUTUJPTVAVIMZUP
+      VHDEFZKVQAVHDEVAVINOVQVLVRKHVQUOVLVAUOVIVMPVNSVBUKSQVAUOVDVGVIULVMAUMSUN
+      $.
+  $}
+
+  ${
+    $( For an abstraction, see ~ df-labs , the successor of the integer
+       third is smaller than the term.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcodefllt2 $p |- ( ( T e. NN0 /\ ( T mod 3 ) = 2 ) -> ( ( |_ ` ( T / 3
+        ) ) + 1 ) < T ) $=
+      ( cn0 wcel c3 cmo co c2 wceq wa cdiv cfv c1 clt wbr syl a1i nn0red nn0cnd
+      caddc eqtrd cfl cmul cn simpl nn0fl3cl 1nn lliftlemlt 3nn0 nn0mulcld 1nn0
+      jca nn0addcld ltadd1d mpbid addassd 1p1e2 oveq2d breqtrd labsmod3 labsval
+      clabs breqtrrd ) ABCZADEFGHZIZADJFUAKZLSFZDVFUBFZGSFZAMVEVGVHLSFZLSFZVIMV
+      EVFVJMNZVGVKMNVEVFBCZLUCCZIVLVEVMVNVEVCVMVCVDUDAUEOZVNVEUFPUKVFLUGOVEVFVJ
+      LVEVFVOQVEVJVEVHLVEDVFDBCVEUHPVOUIZLBCVEUJPZULQVELVQQUMUNVEVKVHLLSFZSFVIV
+      EVHLLVEVHVPRVELVQRZVSUOVEVRGVHSVRGHVEUPPUQTURVEAVFVAKZVIAUSVEVMVTVIHVOVFU
+      TOTVB $.
+  $}
+
+  ${
+    $( Raising the first component by one and lowering the second by more
+       than one gives a smaller pair, by ~ ncpairltsum .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    ncpairltsuc1 $p |- ( ( ( C e. NN0 /\ Q e. NN0 /\ T e. NN0 ) /\ ( Q + 1
+        ) < T ) -> ( ( C + 1 ) NCPair Q ) < ( C NCPair T ) ) $=
+      ( cn0 wcel w3a c1 caddc co clt wbr wa cncpair simpl1 a1i nn0addcld nn0cnd
+      1nn0 jca nn0red simpl2 simpl3 addassd addcomd eqtrd simpr ltadd2d eqbrtrd
+      oveq2d mpbid 3jca ncpairltsum syl ) ADEZBDEZCDEZFZBGHIZCJKZLZAGHIZDEZUOLZ
+      UNUPLZVABHIZACHIZJKZFVABMIACMIJKUTVCVDVGUTVBUOUTAGUNUOUPUSNZGDEUTROZPUNUO
+      UPUSUAZSUTUNUPVHUNUOUPUSUBZSUTVEAURHIZVFJUTVEAGBHIZHIVLUTAGBUTAVHQUTGVIQZ
+      UTBVJQZUCUTVMURAHUTGBVNVOUDUIUEUTUSVLVFJKUQUSUFUTURCAUTURUTBGVJVIPTUTCVKT
+      UTAVHTUGUJUHUKVABACULUM $.
+  $}
+
+  ${
+    $d u v F $.
+    $( Lookup of an earlier value in the history ~ covhist0 , in the form
+       used with ~ primreccov2 :  for ` J < N ` the guarded entry of ~ covlook
+       is ` ( F `` J ) ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    covlookf $p |- ( ( ( F : NN0 --> NN0 /\ N e. NN0 /\ J e. NN0 ) /\ J < N
+        ) -> if ( J < N , ( ( seq 0 ( ( u e. _V , v e. _V |-> ( ( F ` ( v - 1 )
+        ) NCPair u ) ) , ( _I |` NN0 ) ) ` N ) NCNth ( ( N - 1 ) - J ) ) , 0 )
+        = ( F ` J ) ) $=
+      ( cn0 wf wcel w3a clt wbr wa cvv cv c1 cmin co cfv cc0 cif cmpo cres cseq
+      cncpair cid cncnth wceq simpl covlook syl simpr iftrued eqtrd ) FFCGEFHDF
+      HIZDEJKZLZUOEBAMMANOPQCRBNUDQUAUEFUBSUCREOPQDPQUFQSTZUODCRZSTZURUPUNUQUSU
+      GUNUOUHABCDEUIUJUPUOURSUNUOUKULUM $.
+  $}
+
+  ${
+    llcovf.f $e |- F = ( q e. NN0 |-> ( ( LLift ` ( NC2nd ` q ) ) ` ( NC1st ` q
+      ) ) ) $.
+    $( Lemma for ~ primrecllift :  lifting as a function of the pair of the
+       cutoff and the term maps ` NN0 ` to ` NN0 ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    llcovf $p |- F : NN0 --> NN0 $=
+      ( cv cnc1st cfv cnc2nd cllift cn0 wcel wral wf wa nc2ndcl nc1stcl lliftcl
+      jca syl rgen fmpt mpbi ) BDZEFZUBGFZHFFZIJZBIKIIALUFBIUBIJZUDIJZUCIJZMUFU
+      GUHUIUBNUBOQUCUDPRSBIIUEACTUA $.
+  $}
+
+  ${
+    $d q A $.
+    $d q C $.
+    llcovval.f $e |- F = ( q e. NN0 |-> ( ( LLift ` ( NC2nd ` q ) ) ` ( NC1st `
+      q ) ) ) $.
+    $( Lemma for ~ primrecllift :  the value of lifting as a function of the
+       pair of the cutoff and the term.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    llcovval $p |- ( ( C e. NN0 /\ A e. NN0 ) -> ( F ` ( C NCPair A ) ) = (
+        ( LLift ` A ) ` C ) ) $=
+      ( cn0 wcel wa cncpair co cfv cnc1st cnc2nd cllift cvv wceq fveq2d fveq12d
+      cv id ncpaircl fvex a1i fvmptd3 nc2ndpair nc1stpair eqtrd ) BFGAFGHZBAIJZ
+      CKUILKZUIMKZNKZKZBANKZKUHDUIDSZLKZUOMKZNKZKUMFCOEUOUIPZUPUJURULUSUQUKNUSU
+      OUIMUSTZQQUSUOUILUTQRBAUAUMOGUHUJULUBUCUDUHUJBULUNUHUKANBAUEQBAUFRUG $.
+  $}
+
+  ${
+    $d n p u v F $.
+    $d n p q u v $.
+    llcov.f $e |- F = ( q e. NN0 |-> ( ( LLift ` ( NC2nd ` q ) ) ` ( NC1st ` q
+      ) ) ) $.
+    $( Lemma for ~ primrecllift :  lifting, as a function of the pair of the
+       cutoff and the term, is primitive recursive, by course-of-values
+       recursion ~ primreccov2 on the unfolded form ~ lliftlemval .  The
+       recursive calls are at smaller pairs, by ~ ncpairlt2 and ~ ncpairltsuc1
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    llcov $p |- F e. PrimRec $=
+      ( vp cn0 cprimrec wcel cfv co cc0 wceq clt wbr c1 cif cmpt syl jca adantr
+      wa vv vu vn wf llcovf cv cnc1st cnc2nd c3 cmo cdiv cfl caddc cncpair cmin
+      clvar cncnth clapp clabs cvv cmpo cres cseq id primrecmptid primrecmpt1st
+      primrecmpt2nd primrecmptmod3 primrecmptconst primrecmptfl3 primrecmptiflt
+      0nn0 primrecmptsuc primreclvar primrecmptco primrecmptpair primreccovlook
+      1nn0 primrecmptlapp primreclabs primrecmptifeq simpl fveq2d simprr simprl
+      cid a1i covhistcl nc1stpair eqtrd oveq1d eqeq1d breq12d ifbieq12d oveq12d
+      nc2ndpair eqidd cllift cfzo fveq12d simpr fvex fvmptd3 nc2ndcl nc1stcl wn
+      lliftlemval cz w3a nn0fl3cl nn0zd nn0red cle nc1stle lelttrd 3jca elfzo0z
+      lcodefllt sylibr fvres fveq1d llcovval ncpaircl wi ncpairlt2 ncpair1st2nd
+      eqtr4d mpd breqtrd nc2ndle nn0addcld c2 lcodemod2 lcodefllt2 ncpairltsuc1
+      covlookf ifeq12da ifeq2da primreccov2 ax-mp ) EEAUDZAFGABCUEUUAUAUBDUFZUG
+      HZUHHZUIUJIZJKZUUDUIUKIZULHZUUCUGHZLMZUUHUUHNUMIZOZUPHZUUENKZUUIUUHUGHZUN
+      IZUUCLMZUUBUHHZUUCNUOIZUUPUOIZUQIZJOZUUIUUHUHHZUNIZUUCLMZUURUUSUVDUOIZUQI
+      ZJOZURIZUUINUMIZUUHUNIZUUCLMZUURUUSUVKUOIZUQIZJOZUSHZOZOZUCUFZUHHZUIUJIZJ
+      KZUVTUIUKIZULHZUVSUGHZLMZUWDUWDNUMIZOZUPHZUWANKZUWEUWDUGHZUNIZUVSLMZUVSUB
+      UAUTUTUAUFNUOIAHUBUFUNIVAWFEVBJVCHZUVSNUOIZUWLUOIZUQIZJOZUWEUWDUHHZUNIZUV
+      SLMZUWNUWOUWTUOIZUQIZJOZURIZUWENUMIZUWDUNIZUVSLMZUWNUWOUXGUOIZUQIZJOZUSHZ
+      OZOZUCADUUAVDUUADEUUEPFGZDEJPFGZTZDEUUMPFGZDEUVQPFGZTZTDEUVRPFGUUAUXQUXTU
+      UAUXOUXPUUADEUUDPFGZUXOUUADEUUCPFGZUYAUUADEUUBPFGZUYBUYCUUADVEWGDUUBVFQZD
+      UUCVGQZDUUDVHQZUUAJEGZUXPUYGUUAVLWGDJVIQRUUAUXRUXSUUADEUULPFGZUPFGZTUXRUU
+      AUYHUYIUUADEUUHPFGZDEUUIPFGZTZUYJDEUUKPFGZTZTUYHUUAUYLUYNUUAUYJUYKUUAUYAU
+      YJUYEDUUDVJQZUUAUYBUYKUYDDUUCVFQZRUUAUYJUYMUYOUUAUYJUYMUYODUUHVMQRRDUUHUU
+      IUUHUUKVKQUYIUUAVNWGRDUULUPVOQUUAUXODENPFGZTZDEUVIPFGZDEUVPPFGZTZTUXSUUAU
+      YRVUAUUAUXOUYQUYFUUANEGZUYQVUBUUAVRWGDNVIQRUUAUYSUYTUUADEUVBPFGZDEUVHPFGZ
+      TUYSUUAVUCVUDUUADEUUPPFGZVUCUUAUYKDEUUOPFGZTVUEUUAUYKVUFUYPUUAUYJVUFUYODU
+      UHVFQRDUUIUUOVPQUUPDVQQUUADEUVDPFGZVUDUUAUYKDEUVCPFGZTVUGUUAUYKVUHUYPUUAU
+      YJVUHUYODUUHVGQRDUUIUVCVPQUVDDVQQRDUVBUVHVSQUUADEUVOPFGZUSFGZTUYTUUAVUIVU
+      JUUADEUVKPFGZVUIUUADEUVJPFGZUYJTVUKUUAVULUYJUUAUYKVULUYPDUUIVMQUYORDUVJUU
+      HVPQUVKDVQQVUJUUAVTWGRDUVOUSVOQRRDUUENUVIUVPWAQRRDUUEJUUMUVQWAQUUBUVSUWNU
+      NIZKZUUAUVSEGZTZTZUUFUWBUUMUVQUWIUXMVUQUUEUWAJVUQUUDUVTUIUJVUQUUCUVSUHVUQ
+      UUCVUMUGHZUVSVUQUUBVUMUGVUNVUPWBZWCVUQVUOUWNEGZTZVURUVSKVUQVUOVUTVUNUUAVU
+      OWDZVUQVUPVUTVUQUUAVUOVUNUUAVUOWEVVBRUAUBAUVSWHQRZUVSUWNWIQWJZWCZWKZWLVUQ
+      UULUWHUPVUQUUJUWFUUHUUKUWDUWGVUQUUHUWDUUIUWELVUQUUGUWCULVUQUUDUVTUIUKVVEW
+      KWCZVUQUUCUVSUGVVDWCZWMVVGVUQUUHUWDNUMVVGWKWNWCVUQUUNUWJUVIUVPUXEUXLVUQUU
+      EUWANVVFWLVUQUVBUWRUVHUXDURVUQUUQUWMUVAJUWQJVUQUUPUWLUUCUVSLVUQUUIUWEUUOU
+      WKUNVVHVUQUUHUWDUGVVGWCWOZVVDWMVUQUURUWNUUTUWPUQVUQUURVUMUHHZUWNVUQUUBVUM
+      UHVUSWCVUQVVAVVJUWNKVVCUVSUWNWPQWJZVUQUUSUWOUUPUWLUOVUQUUCUVSNUOVVDWKZVVI
+      WOWOVUQJWQZWNVUQUVEUXAUVGJUXCJVUQUVDUWTUUCUVSLVUQUUIUWEUVCUWSUNVVHVUQUUHU
+      WDUHVVGWCWOZVVDWMVUQUURUWNUVFUXBUQVVKVUQUUSUWOUVDUWTUOVVLVVNWOWOVVMWNWOVU
+      QUVOUXKUSVUQUVLUXHUVNJUXJJVUQUVKUXGUUCUVSLVUQUVJUXFUUHUWDUNVUQUUIUWENUMVV
+      HWKVVGWOZVVDWMVUQUURUWNUVMUXIUQVVKVUQUUSUWOUVKUXGUOVVLVVOWOWOVVMWNWCWNWNV
+      UPUVSAHZUWBUWIUWJUWEUWKWRJUVTWSIZVBZHZHZUWEUWSVVRHZHZURIZUXFUWDVVRHZHZUSH
+      ZOZOZUXNVUPVVPUWEUVTWRHZHZVWHVUPBUVSBUFZUGHZVWKUHHZWRHZHVWJEAUTCVWKUVSKZV
+      WLUWEVWNVWIVWOVWMUVTWRVWOVWKUVSUHVWOVDZWCWCVWOVWKUVSUGVWPWCWTUUAVUOXAZVWJ
+      UTGVUPUWEVWIXBWGXCVUPUVTEGZUWEEGZTVWJVWHKVUPVWRVWSVUPVUOVWRVWQUVSXDQZVUPV
+      UOVWSVWQUVSXEQZRUWEUVTXGQWJVUPUWBVWGUXMUWIVUPUWBXFZTZUWJVWCVWFUXEUXLVXCUW
+      JTZVVTUWRVWBUXDURVXDVVTUWLAHZUWRVXDVVTUWEUWKWRHZHZVXEVXDUWEVVSVXFVXDUWKVV
+      QGZVVSVXFKVXDUWKEGZUVTXHGZUWKUVTLMZXIVXHVXDVXIVXJVXKVXDUWDEGZVXIVXDVWRVXL
+      VXCVWRUWJVUPVWRVXBVWTSZSZUVTXJZQZUWDXEQZVXDUVTVXNXKZVXDUWKUWDUVTVXDUWKVXQ
+      XLVXDUWDVXPXLZVXDUVTVXNXLZVXDVXLUWKUWDXMMVXPUWDXNQVXCUWDUVTLMZUWJVXCVWRVX
+      BTVYAVXCVWRVXBVXMVUPVXBXAZRUVTXRQZSZXOZXPUWKUVTXQXSUWKVVQWRXTQYAVXDVWSVXI
+      TZVXEVXGKVXDVWSVXIVXCVWSUWJVUPVWSVXBVXASZSZVXQRZUWKUWEABCYBQYGVXDUUAVUOUW
+      LEGZXIZUWMTUWRVXEKVXDVYKUWMVXDUUAVUOVYJVXCUUAUWJVUPUUAVXBUUAVUOWBSZSZVXCV
+      UOUWJVUPVUOVXBVWQSZSZVXDVYFVYJVYIUWEUWKYCQXPVXDUWLUWEUVTUNIZUVSLVXDVXKUWL
+      VYPLMZVYEVXDVWSVXIVWRXIVXKVYQYDVXDVWSVXIVWRVYHVXQVXNXPUWEUWKUVTYEQYHVXCVY
+      PUVSKZUWJVUPVYRVXBVUPVUOVYRVWQUVSYFQSZSZYIRUAUBAUWLUVSYPQYGVXDVWBUWTAHZUX
+      DVXDVWBUWEUWSWRHZHZWUAVXDUWEVWAWUBVXDUWSVVQGZVWAWUBKVXDUWSEGZVXJUWSUVTLMZ
+      XIWUDVXDWUEVXJWUFVXDVXLWUEVXPUWDXDQZVXRVXDUWSUWDUVTVXDUWSWUGXLVXSVXTVXDVX
+      LUWSUWDXMMVXPUWDYJQVYDXOZXPUWSUVTXQXSUWSVVQWRXTQYAVXDVWSWUETZWUAWUCKVXDVW
+      SWUEVYHWUGRZUWSUWEABCYBQYGVXDUUAVUOUWTEGZXIZUXATUXDWUAKVXDWULUXAVXDUUAVUO
+      WUKVYMVYOVXDWUIWUKWUJUWEUWSYCQXPVXDUWTVYPUVSLVXDWUFUWTVYPLMZWUHVXDVWSWUEV
+      WRXIWUFWUMYDVXDVWSWUEVWRVYHWUGVXNXPUWEUWSUVTYEQYHVYTYIRUAUBAUWTUVSYPQYGWO
+      VXCUWJXFZTZVWEUXKUSWUOVWEUXGAHZUXKWUOVWEUXFUWDWRHZHZWUPWUOUXFVWDWUQWUOUWD
+      VVQGZVWDWUQKWUOVXLVXJVYAXIWUSWUOVXLVXJVYAWUOVWRVXLVXCVWRWUNVXMSZVXOQZWUOU
+      VTWUTXKVXCVYAWUNVYCSXPUWDUVTXQXSUWDVVQWRXTQYAWUOUXFEGZVXLTZWUPWURKWUOWVBV
+      XLWUOUWENVXCVWSWUNVYGSZVUBWUOVRWGYKWVARZUWDUXFABCYBQYGWUOUUAVUOUXGEGZXIZU
+      XHTUXKWUPKWUOWVGUXHWUOUUAVUOWVFVXCUUAWUNVYLSVXCVUOWUNVYNSWUOWVCWVFWVEUXFU
+      WDYCQXPWUOUXGVYPUVSLWUOVWSVXLVWRXIZUWGUVTLMZTUXGVYPLMWUOWVHWVIWUOVWSVXLVW
+      RWVDWVAWUTXPWUOVWRUWAYLKZTWVIWUOVWRWVJWUTWUOVWRVXBWUNXIWVJWUOVWRVXBWUNWUT
+      VXCVXBWUNVYBSVXCWUNXAXPUVTYMQRUVTYNQRUWEUWDUVTYOQVXCVYRWUNVYSSYIRUAUBAUXG
+      UVSYPQYGWCYQYRWJYSYT $.
+  $}
+
+  ${
+    $d p q $.
+    $( Lifting of lambda terms is primitive recursive, as a function of the
+       pair of the cutoff and the term.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecllift $p |- ( p e. NN0 |-> ( ( LLift ` ( NC2nd ` p ) ) ` ( NC1st
+        ` p ) ) ) e. PrimRec $=
+      ( vq cn0 cv cnc1st cfv cnc2nd cllift cmpt cprimrec wceq id fveq2d fveq12d
+      cbvmptv eqid llcov eqeltrri ) BCBDZEFZSGFZHFZFZIZACADZEFZUEGFZHFZFZIJBACU
+      CUISUEKZTUFUBUHUJUAUGHUJSUEGUJLZMMUJSUEEUKMNOUDBUDPQR $.
+  $}
+
+  ${
+    $d n p $.
+    $d n x $.
+    $d n A $.
+    $d n C $.
+    $( Substitution form of ~ primrecllift :  lifting a primitive recursive
+       term at a primitive recursive cutoff is primitive recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecmptllift $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0
+        |-> C ) e. PrimRec ) -> ( x e. NN0 |-> ( ( LLift ` A ) ` C ) ) e.
+        PrimRec ) $=
+      ( vn vp cn0 cmpt cprimrec wcel wa cv cnc1st cfv cnc2nd cllift wceq fveq2d
+      fveq12d simpr syl w3a id cbvmptv primrecllift eqeltrri simpl 3jca cncpair
+      a1i co nc2ndpair eqtrd nc1stpair primrecmptsb2 ) AFBGHIZAFCGHIZJZDFDKZLMZ
+      URNMZOMZMZGZHIZUPUOUAAFCBOMZMZGHIUQVDUPUOVDUQEFEKZLMZVGNMZOMZMZGVCHEDFVKV
+      BVGURPZVHUSVJVAVLVIUTOVLVGURNVLUBZQQVLVGURLVMQRUCEUDUEUIUOUPSUOUPUFUGACBV
+      FDVBCFIBFIJZURCBUHUJZPZJZUSCVAVEVQUTBOVQUTVONMZBVQURVONVNVPSZQVQVNVRBPVNV
+      PUFZCBUKTULQVQUSVOLMZCVQURVOLVSQVQVNWACPVTCBUMTULRUNT $.
+  $}
+
+  ${
+    $( Lifting at cutoff ` 0 ` is primitive recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    primrecllift0 $p |- ( m e. NN0 |-> ( ( LLift ` m ) ` 0 ) ) e. PrimRec
+        $=
+      ( cn0 cc0 cllift cfv cmpt cprimrec wcel wtru primrecmptid primrecmptconst
+      cv wa a1i 0nn0 syl jca primrecmptllift mptru ) ABCALZDEEFGHZIABTFGHZABCFG
+      HZMUAIUBUCUBIAJNICBHZUCUDIONACKPQATCRPS $.
+  $}
+
+  ${
+    $d u v w z $.
+    $d u v w z S $.
+    $( The iterates of ` S ` , see ~ priterval0 , written with other bound
+       variables.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    itercbvwz $p |- seq 0 ( ( w e. _V , z e. _V |-> ( S ` w ) ) , ( NN0 X.
+        { A } ) ) = seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A
+        } ) ) $=
+      ( cvv cv cfv cmpo wceq cn0 csn cxp cc0 cseq fveq2 eqidd cbvmpov seqeq2
+      ax-mp ) BAGGBHZFIZJZDCGGDHZFIZJZKUDLEMNZOPUGUHOPKBADCGGUCUFUFUBUEFQAHCHKU
+      FRSUDUGUHOTUA $.
+  $}
+
+  ${
+    $d u v w z $.
+    $d u v w z S $.
+    $d u v w x z $.
+    $d n u v w x z $.
+    $d n S $.
+    $d n A $.
+    $d n K $.
+    $d x S $.
+    $( Version of ~ primrecmptiter with other bound variables.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecmptiterwz $p |- ( ( S e. PrimRec /\ ( x e. NN0 |-> A ) e.
+        PrimRec /\ ( x e. NN0 |-> K ) e. PrimRec ) -> ( x e. NN0 |-> ( seq 0 (
+        ( w e. _V , z e. _V |-> ( S ` w ) ) , ( NN0 X. { A } ) ) ` K ) ) e.
+        PrimRec ) $=
+      ( vu vv cprimrec wcel cn0 cmpt w3a cvv cv cfv cmpo csn cc0 cseq itercbvwz
+      cxp fveq1i mpteq2i primrecmptiter eqeltrid ) EIJAKDLIJAKFLIJMAKFCBNNCOEPQ
+      KDRUBZSTZPZLAKFGHNNGOEPQUGSTZPZLIAKUIUKFUHUJBCHGDEUAUCUDAHGDEFUEUF $.
+  $}
+
+  ${
+    $d u v w z $.
+    $d u v w z S $.
+    $( Version of ~ priterval0 with other bound variables.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    priterwz0 $p |- ( A e. V -> ( seq 0 ( ( w e. _V , z e. _V |-> ( S ` w )
+        ) , ( NN0 X. { A } ) ) ` 0 ) = A ) $=
+      ( vu vv wcel cc0 cvv cv cfv cmpo cn0 csn cseq itercbvwz fveq1i priterval0
+      cxp eqtrid ) CEHIBAJJBKDLMNCOTZIPZLIFGJJFKDLMUBIPZLCIUCUDABGFCDQRGFCDESUA
+      $.
+  $}
+
+  ${
+    $d u v w z $.
+    $d u v w z S $.
+    $( Version of ~ pritervalsuc with other bound variables.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    priterwzsuc $p |- ( K e. NN0 -> ( seq 0 ( ( w e. _V , z e. _V |-> ( S `
+        w ) ) , ( NN0 X. { A } ) ) ` ( K + 1 ) ) = ( S ` ( seq 0 ( ( w e. _V ,
+        z e. _V |-> ( S ` w ) ) , ( NN0 X. { A } ) ) ` K ) ) ) $=
+      ( vu vv cn0 wcel c1 caddc co cvv cv cfv cmpo csn cc0 cseq fveq1i 3eqtr4g
+      cxp pritervalsuc itercbvwz fveq2i ) EHIEJKLZFGMMFNDOPHCQUBZRSZOEUHOZDOUFB
+      AMMBNDOPUGRSZOEUJOZDOGFCDEUCUFUJUHABGFCDUDZTUKUIDEUJUHULTUEUA $.
+  $}
+
+  ${
+    $d u v w z $.
+    $d u v w z S $.
+    $( Version of ~ pritercl with other bound variables.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    priterwzcl $p |- ( ( S : NN0 --> NN0 /\ A e. NN0 /\ K e. NN0 ) -> ( seq
+        0 ( ( w e. _V , z e. _V |-> ( S ` w ) ) , ( NN0 X. { A } ) ) ` K ) e.
+        NN0 ) $=
+      ( vu vv cn0 wf wcel w3a cvv cv cfv cmpo csn cxp cc0 cseq itercbvwz fveq1i
+      pritercl eqeltrid ) HHDICHJEHJKEBALLBMDNOHCPQZRSZNEFGLLFMDNOUDRSZNHEUEUFA
+      BGFCDTUAGFCDEUBUC $.
+  $}
+
+  ${
+    $d y A $.
+    $d m y $.
+    $( Value of lifting at cutoff ` 0 ` as a mapping, see ~ primrecllift0 .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ll0val $p |- ( A e. NN0 -> ( ( m e. NN0 |-> ( ( LLift ` m ) ` 0 ) ) ` A
+        ) = ( ( LLift ` A ) ` 0 ) ) $=
+      ( vy cc0 cv cllift cfv cn0 cmpt wceq id fveq2d fveq1d cbvmptv fvex fvmpt
+      ) CADCEZFGZGZDAFGZGHBHDBEZFGZGZIQAJZDRTUDQAFUDKLMBCHUCSUAQJZDUBRUEUAQFUEK
+      LMNDTOP $.
+  $}
+
+  ${
+    $d m q w z $.
+    lscovf.f1 $e |- F = ( q e. NN0 |-> ( ( ( NC2nd ` ( NC1st ` q ) ) + ( NC1st
+      ` ( NC2nd ` q ) ) ) ( LSub ` ( NC2nd ` ( NC2nd ` q ) ) ) ( seq 0 ( ( w e.
+      _V , z e. _V |-> ( ( m e. NN0 |-> ( ( LLift ` m ) ` 0 ) ) ` w ) ) , ( NN0
+      X. { ( NC1st ` ( NC1st ` q ) ) } ) ) ` ( NC1st ` ( NC2nd ` q ) ) ) ) ) $.
+    $( Lemma for ~ primrecmptlsub :  the auxiliary substitution function
+       maps ` NN0 ` to ` NN0 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lscovf $p |- F : NN0 --> NN0 $=
+      ( cv cnc1st cfv cnc2nd co cvv cn0 cc0 wcel wf w3a nc2ndcl syl nc1stcl csn
+      caddc cllift cmpt cmpo cxp cseq wral nn0addcld cprimrec primrecllift0 a1i
+      clsub primrecf 3jca priterwzcl lsubcl rgen fmpt mpbi ) EGZHIZJIZVAJIZHIZU
+      BKZVEBALLBGCMNCGUCIIUDZIUEMVBHIZUAUFNUGIZVDJIZUMIKZMOZEMUHMMDPVLEMVAMOZVJ
+      MOZVFMOZVIMOZQVLVMVNVOVPVMVDMOZVNVARZVDRSVMVCVEVMVBMOZVCMOVATZVBRSVMVQVEM
+      OZVRVDTSZUIVMMMVGPZVHMOZWAQVPVMWCWDWAVMVGUJOZWCWEVMCUKULVGUNSVMVSWDVTVBTS
+      WBUOABVHVGVEUPSUOVJVIVFUQSUREMMVKDFUSUT $.
+  $}
+
+  ${
+    $d q A $.
+    $d q J $.
+    $d q P $.
+    $d m q w z $.
+    lscovval.g $e |- F = ( q e. NN0 |-> ( ( ( NC2nd ` ( NC1st ` q ) ) + ( NC1st
+      ` ( NC2nd ` q ) ) ) ( LSub ` ( NC2nd ` ( NC2nd ` q ) ) ) ( seq 0 ( ( w e.
+      _V , z e. _V |-> ( ( m e. NN0 |-> ( ( LLift ` m ) ` 0 ) ) ` w ) ) , ( NN0
+      X. { ( NC1st ` ( NC1st ` q ) ) } ) ) ` ( NC1st ` ( NC2nd ` q ) ) ) ) ) $.
+    $( Lemma for ~ primrecmptlsub :  the value of the auxiliary substitution
+       function, which substitutes the ` J ` -fold lift of ` ( NC1st `` P ) `
+       for the index ` ( ( NC2nd `` P ) + J ) ` in ` A ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lscovval $p |- ( ( P e. NN0 /\ J e. NN0 /\ A e. NN0 ) -> ( F ` ( P
+        NCPair ( J NCPair A ) ) ) = ( ( ( NC2nd ` P ) + J ) ( LSub ` A ) ( seq
+        0 ( ( w e. _V , z e. _V |-> ( ( m e. NN0 |-> ( ( LLift ` m ) ` 0 ) ) `
+        w ) ) , ( NN0 X. { ( NC1st ` P ) } ) ) ` J ) ) ) $=
+      ( cn0 wcel co cfv cnc2nd cnc1st caddc cc0 clsub fveq2d syl w3a cncpair cv
+      cvv cllift cmpt cmpo csn cxp cseq id oveq12d sneqd xpeq2d seqeq3d fveq12d
+      wceq oveq123d simp1 simp2 simp3 jca ncpaircl ovex a1i nc2ndpair nc1stpair
+      wa fvmptd3 eqtrd oveq2d ) DJKZGJKZCJKZUAZDGCUBLZUBLZFMZDNMZVPOMZPLZVTBAUD
+      UDBUCEJQEUCUEMMUFMUGZJDOMZUHZUIZQUJZMZVPNMZRMZLZVSGPLZGWFMZCRMZLVOVRVQOMZ
+      NMZVQNMZOMZPLZWQWBJWNOMZUHZUIZQUJZMZWPNMZRMZLZWJVOHVQHUCZOMZNMZXGNMZOMZPL
+      ZXKWBJXHOMZUHZUIZQUJZMZXJNMZRMZLXFJFUDIXGVQUQZXLWRXQXCXSXEXTXRXDRXTXJWPNX
+      TXGVQNXTUKZSZSSXTXIWOXKWQPXTXHWNNXTXGVQOYASZSXTXJWPOYBSZULXTXKWQXPXBXTXOX
+      AWBQXTXNWTJXTXMWSXTXHWNOYCSUMUNUOYDUPURVOVLVPJKZVHZVQJKVOVLYEVLVMVNUSVOVM
+      VNVHZYEVOVMVNVLVMVNUTVLVMVNVAVBZGCVCTVBZDVPVCTXFUDKVOWRXCXEVDVEVIVOWRWAXC
+      WGXEWIVOXDWHRVOWPVPNVOYFWPVPUQYIDVPVFTZSSVOWOVSWQVTPVOWNDNVOYFWNDUQYIDVPV
+      GTZSVOWPVPOYJSZULVOWQVTXBWFVOXAWEWBQVOWTWDJVOWSWCVOWNDOYKSUMUNUOYLUPURVJV
+      OWAWKWGWLWIWMVOWHCRVOYGWHCUQYHGCVFTSVOVTGVSPVOYGVTGUQYHGCVGTZVKVOVTGWFYMS
+      URVJ $.
+  $}
+
+  ${
+    $d n p u v F $.
+    $d m n p q u v w z $.
+    lscov.gdf $e |- F = ( q e. NN0 |-> ( ( ( NC2nd ` ( NC1st ` q ) ) + ( NC1st
+      ` ( NC2nd ` q ) ) ) ( LSub ` ( NC2nd ` ( NC2nd ` q ) ) ) ( seq 0 ( ( w e.
+      _V , z e. _V |-> ( ( m e. NN0 |-> ( ( LLift ` m ) ` 0 ) ) ` w ) ) , ( NN0
+      X. { ( NC1st ` ( NC1st ` q ) ) } ) ) ` ( NC1st ` ( NC2nd ` q ) ) ) ) ) $.
+    $( Lemma for ~ primrecmptlsub :  the auxiliary substitution function of
+       ~ lscovval is primitive recursive, by course-of-values recursion ~
+       primreccov2 on the unfolded form ~ lsublemval .  Under an abstraction
+       the number of lifts grows by one, see ~ priterwzsuc .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lscov $p |- F e. PrimRec $=
+      ( vp cn0 cprimrec wcel cfv co cc0 wceq cmpt c1 wa syl jca adantr vv vu vn
+      wf lscovf cv cnc1st cnc2nd cmo cdiv cfl caddc clt wbr cvv cllift cmpo csn
+      c3 cxp cseq cle cmin cif clvar cncpair cncnth clapp cid cres primrecmptid
+      clabs a1i primrecmpt1st primrecmpt2nd primrecmptmod3 0nn0 primrecmptconst
+      id primrecmptfl3 primrecmptadd primrecllift0 primrecmptiterwz primreclvar
+      w3a 3jca 1nn0 primrecmptifeq primrecmptiflt primrecmptpair primreccovlook
+      primrecmptsub primrecmptco primrecmptlapp primrecmptsuc primreclabs simpl
+      fveq2d simprr simprl oveq1d eqeq1d oveq12d breq12d xpeq2d seqeq3d fveq12d
+      eqtrd sneqd eqidd ifbieq12d clsub oveq123d simpr nc2ndcl nn0addcld nn0red
+      nc1stcl wn cr wb biimprd mpd lelttrd sylibr eqcomd ifeq2da nn0zd lscovval
+      elfzo0z eqtr4d ncpaircl wi ncpairlt2 ncpair1st2nd breqtrd covlookf nn0cnd
+      fvres ifeq12da covhistcl nc1stpair eqeq12d breq1d nc2ndpair cfzo primrecf
+      ovex fvmptd3 priterwzcl lsublemval nn0fl3cl nn0ge0 wne lenlt neqned ltlen
+      cn elnnnn0b nnge1 covlemsub nc1stle lcodefllt nc2ndle addassd priterwzsuc
+      cz oveq2d ll0val c2 lcodemod2 lcodefllt2 ncpairltsuc1 primreccov2 ax-mp )
+      HHDUDZDIJABCDEFUEUVPUAUBGUFZUGKZUHKZUHKZUSUILZMNZUVTUSUJLZUKKZUVRUGKZUHKZ
+      UVSUGKZULLZUMUNZUVTUWDUWHNZUWGBAUOUOBUFCHMCUFUPKKOZKUQZHUWEUGKZURZUTZMVAZ
+      KZUWDPVBUNZMUWDPVCLZVDZVEKZVDZVDZUWAPNZUWEUWGUWDUGKZVFLZVFLZUVRUMUNZUVQUH
+      KZUVRPVCLZUXGVCLZVGLZMVDZUWEUWGUWDUHKZVFLZVFLZUVRUMUNZUXIUXJUXPVCLZVGLZMV
+      DZVHLZUWEUWGPULLZUWDVFLZVFLZUVRUMUNZUXIUXJUYDVCLZVGLZMVDZVLKZVDZVDZUCUFZU
+      HKZUHKZUSUILZMNZUYNUSUJLZUKKZUYLUGKZUHKZUYMUGKZULLZUMUNZUYNUYRVUBNZVUAUWL
+      HUYSUGKZURZUTZMVAZKZUYRPVBUNZMUYRPVCLZVDZVEKZVDZVDZUYOPNZUYSVUAUYRUGKZVFL
+      ZVFLZUYLUMUNZUYLUBUAUOUOUAUFPVCLDKUBUFVFLUQVIHVJMVAKZUYLPVCLZVUSVCLZVGLZM
+      VDZUYSVUAUYRUHKZVFLZVFLZUYLUMUNZVVAVVBVVHVCLZVGLZMVDZVHLZUYSVUAPULLZUYRVF
+      LZVFLZUYLUMUNZVVAVVBVVPVCLZVGLZMVDZVLKZVDZVDZUCDGUVPVSUVPGHUWAOIJZGHMOIJZ
+      QZGHUXCOIJZGHUYJOIJZQZQGHUYKOIJUVPVWFVWIUVPVWDVWEUVPGHUVTOIJZVWDUVPGHUVSO
+      IJZVWJUVPGHUVROIJZVWKUVPGHUVQOIJZVWLVWMUVPGVKVMGUVQVNRZGUVRVORZGUVSVORZGU
+      VTVPRZUVPMHJZVWEVWRUVPVQVMGMVRRSUVPVWGVWHUVPGHUWDOIJZGHUWHOIJZQZVWJGHUXBO
+      IJZQZQVWGUVPVXAVXCUVPVWSVWTUVPVWJVWSVWPGUVTVTRZUVPGHUWFOIJZGHUWGOIJZQVWTU
+      VPVXEVXFUVPGHUWEOIJZVXEUVPVWLVXGVWNGUVRVNRZGUWEVORUVPVWKVXFVWOGUVSVNRZSGU
+      WFUWGWARSZUVPVWJVXBVWPUVPVXAGHUWQOIJZGHUXAOIJZQZQVXBUVPVXAVXMVXJUVPVXKVXL
+      UVPUWKIJZGHUWMOIJZVXFWEVXKUVPVXNVXOVXFVXNUVPCWBZVMUVPVXGVXOVXHGUWEVNRVXIW
+      FGABUWMUWKUWGWCRUVPGHUWTOIJZVEIJZQVXLUVPVXQVXRUVPVWSGHPOIJZQVXQUVPVWSVXSV
+      XDUVPPHJZVXSVXTUVPWGVMGPVRRZSGUWDPWLRVXRUVPWDVMSGUWTVEWMRSSGUWDUWHUWQUXAW
+      HRSSGUWDUWHUVTUXBWIRUVPVWDVXSQZGHUYAOIJZGHUYIOIJZQZQVWHUVPVYBVYEUVPVWDVXS
+      VWQVYASUVPVYCVYDUVPGHUXMOIJZGHUXTOIJZQVYCUVPVYFVYGUVPGHUXGOIJZVYFUVPVXGGH
+      UXFOIJZQVYHUVPVXGVYIVXHUVPVXFGHUXEOIJZQVYIUVPVXFVYJVXIUVPVWSVYJVXDGUWDVNR
+      SGUWGUXEWJRSGUWEUXFWJRUXGGWKRUVPGHUXPOIJZVYGUVPVXGGHUXOOIJZQVYKUVPVXGVYLV
+      XHUVPVXFGHUXNOIJZQVYLUVPVXFVYMVXIUVPVWSVYMVXDGUWDVORSGUWGUXNWJRSGUWEUXOWJ
+      RUXPGWKRSGUXMUXTWNRUVPGHUYHOIJZVLIJZQVYDUVPVYNVYOUVPGHUYDOIJZVYNUVPVXGGHU
+      YCOIJZQVYPUVPVXGVYQVXHUVPGHUYBOIJZVWSQVYQUVPVYRVWSUVPVXFVYRVXIGUWGWORVXDS
+      GUYBUWDWJRSGUWEUYCWJRUYDGWKRVYOUVPWPVMSGUYHVLWMRSSGUWAPUYAUYIWHRSSGUWAMUX
+      CUYJWHRUVQUYLVVAVFLZNZUVPUYLHJZQZQZUWBUYPUXCUYJVUOVWBWUCUWAUYOMWUCUVTUYNU
+      SUIWUCUVSUYMUHWUCUVRUYLUHWUCUVRVYSUGKZUYLWUCUVQVYSUGVYTWUBWQZWRWUCWUAVVAH
+      JZQZWUDUYLNWUCWUAWUFVYTUVPWUAWSZWUCWUBWUFWUCUVPWUAVYTUVPWUAWTWUHSUAUBDUYL
+      UUARSZUYLVVAUUBRXHZWRZWRZXAZXBWUCUWIVUCUVTUXBUYNVUNWUCUWDUYRUWHVUBUMWUCUW
+      CUYQUKWUCUVTUYNUSUJWULXAWRZWUCUWFUYTUWGVUAULWUCUWEUYSUHWUCUVRUYLUGWUJWRZW
+      RWUCUVSUYMUGWUKWRZXCZXDWULWUCUWJVUDUWQUXAVUIVUMWUCUWDUYRUWHVUBWUNWUQUUCWU
+      CUWGVUAUWPVUHWUCUWOVUGUWLMWUCUWNVUFHWUCUWMVUEWUCUWEUYSUGWUOWRXIXEXFWUPXGW
+      UCUWTVULVEWUCUWRVUJMUWSMVUKWUCUWDUYRPVBWUNUUDWUCMXJZWUCUWDUYRPVCWUNXAXKWR
+      XKXKWUCUXDVUPUYAUYIVVMVWAWUCUWAUYOPWUMXBWUCUXMVVEUXTVVLVHWUCUXHVUTUXLMVVD
+      MWUCUXGVUSUVRUYLUMWUCUWEUYSUXFVURVFWUOWUCUWGVUAUXEVUQVFWUPWUCUWDUYRUGWUNW
+      RXCXCZWUJXDWUCUXIVVAUXKVVCVGWUCUXIVYSUHKZVVAWUCUVQVYSUHWUEWRWUCWUGWUTVVAN
+      WUIUYLVVAUUERXHZWUCUXJVVBUXGVUSVCWUCUVRUYLPVCWUJXAZWUSXCXCWURXKWUCUXQVVIU
+      XSMVVKMWUCUXPVVHUVRUYLUMWUCUWEUYSUXOVVGVFWUOWUCUWGVUAUXNVVFVFWUPWUCUWDUYR
+      UHWUNWRXCXCZWUJXDWUCUXIVVAUXRVVJVGWVAWUCUXJVVBUXPVVHVCWVBWVCXCXCWURXKXCWU
+      CUYHVVTVLWUCUYEVVQUYGMVVSMWUCUYDVVPUVRUYLUMWUCUWEUYSUYCVVOVFWUOWUCUYBVVNU
+      WDUYRVFWUCUWGVUAPULWUPXAWUNXCXCZWUJXDWUCUXIVVAUYFVVRVGWVAWUCUXJVVBUYDVVPV
+      CWVBWVDXCXCWURXKWRXKXKWUBUYLDKZUYPVUCUYNVUDVUIVUKVEKZVDZVDZVUPVUBVUIVUQXL
+      MUYNUUFLZVJZKZLZVUBVUIVVFWVJKZLZVHLZVUBPULLZMVUIUPKKZUYRWVJKZLZVLKZVDZVDZ
+      VWCWUBWVEVUBVUIUYNXLKZLZWWBWUBEUYLEUFZUGKZUHKZWWEUHKZUGKZULLZWWIUWLHWWFUG
+      KZURZUTZMVAZKZWWHUHKZXLKZLWWDHDUOFWWEUYLNZWWJVUBWWOVUIWWQWWCWWRWWPUYNXLWW
+      RWWHUYMUHWWRWWEUYLUHWWRVSZWRZWRWRWWRWWGUYTWWIVUAULWWRWWFUYSUHWWRWWEUYLUGW
+      WSWRZWRWWRWWHUYMUGWWTWRZXCWWRWWIVUAWWNVUHWWRWWMVUGUWLMWWRWWLVUFHWWRWWKVUE
+      WWRWWFUYSUGWXAWRXIXEXFWXBXGXMUVPWUAXNZWWDUOJWUBVUBVUIWWCUUHVMUUIWUBUYNHJZ
+      VUBHJZVUIHJZWEWWDWWBNWUBWXDWXEWXFWUBUYMHJZWXDWUBWUAWXGWXCUYLXORZUYMXORZWU
+      BUYTVUAWUBUYSHJZUYTHJZWUBWUAWXJWXCUYLXRRZUYSXORZWUBWXGVUAHJZWXHUYMXRRZXPZ
+      WUBHHUWKUDZVUEHJZWXNWEWXFWUBWXQWXRWXNWUBVXNWXQVXNWUBVXPVMUWKUUGRWUBWXJWXR
+      WXLUYSXRRWXOWFABVUEUWKVUAUUJRZWFUYNVUIVUBUUKRXHWUBUYPWVHWWAVUOVWBWUBUYPQZ
+      VUCWVGVUNUYNWXTVUCXSZQZVUDWVFVUMVUIWYBVUDXSZQZVUMWVFWYDVULVUKVEWYDUYRHJZV
+      XTPUYRVBUNZWEVULVUKNWYDWYEVXTWYFWYDWXDWYEWYBWXDWYCWXTWXDWYAWUBWXDUYPWXITT
+      TUYNUULZRZVXTWYDWGVMWYDUYRUURJZWYFWYDWYEMUYRUMUNZQWYIWYDWYEWYJWYHWYDMVUBU
+      YRWYDMVWRWYDVQVMXQWYDVUBWYBWXEWYCWXTWXEWYAWUBWXEUYPWXPTTTZXQZWYDUYRWYHXQZ
+      WYDWXEMVUBVBUNWYKVUBUUMRWYDVUBUYRVBUNZUYRVUBUUNZQZVUBUYRUMUNZWYDWYNWYOWYD
+      WYAWYNWYBWYAWYCWXTWYAXNTWYDWYNWYAWYDVUBXTJZUYRXTJZQZWYNWYAYAWYDWYRWYSWYLW
+      YMSZVUBUYRUUORYBYCWYDUYRVUBWYBWYCXNUUPSWYDWYQWYPWYDWYTWYQWYPYAXUAVUBUYRUU
+      QRYBYCYDSUYRUUSYEUYRUUTRWFUYRPUVARWRYFYGYGWUBUYPXSZQZVUPWVOWVTVVMVWAXUCVU
+      PQZWVLVVEWVNVVLVHXUDWVLVUSDKZVVEXUDWVLVUBVUIVUQXLKZLZXUEXUDVUBVUBVUIVUIWV
+      KXUFXUDVUQWVIJZWVKXUFNXUDVUQHJZUYNUVGJZVUQUYNUMUNZWEXUHXUDXUIXUJXUKXUDWYE
+      XUIXUDWXDWYEXUCWXDVUPWUBWXDXUBWXITZTZWYGRZUYRXRRZXUDUYNXUMYHZXUDVUQUYRUYN
+      XUDVUQXUOXQXUDUYRXUNXQZXUDUYNXUMXQZXUDWYEVUQUYRVBUNXUNUYRUVBRXUCUYRUYNUMU
+      NZVUPXUCWXDXUBQXUSXUCWXDXUBXULWUBXUBXNZSUYNUVCRZTZYDZWFVUQUYNYJYEVUQWVIXL
+      YSRXUDVUBXJZXUDVUIXJZXMXUDWXJWXNXUIWEXUEXUGNXUDWXJWXNXUIXUCWXJVUPWUBWXJXU
+      BWXLTZTZXUCWXNVUPWUBWXNXUBWXOTZTZXUOWFABVUQUYSCDVUAEFYIRYKXUDUVPWUAVUSHJZ
+      WEZVUTQVVEXUENXUDXVKVUTXUDUVPWUAXVJXUCUVPVUPWUBUVPXUBUVPWUAWQTZTZXUCWUAVU
+      PWUBWUAXUBWXCTZTZXUDWXJVURHJZQXVJXUDWXJXVPXVGXUDWXNXUIQXVPXUDWXNXUIXVIXUO
+      SVUAVUQYLRZSUYSVURYLRWFXUDVUSUYSVUAUYNVFLZVFLZUYLUMXUDVURXVRUMUNZVUSXVSUM
+      UNZXUDXUKXVTXVCXUDWXNXUIWXDWEXUKXVTYMXUDWXNXUIWXDXVIXUOXUMWFVUAVUQUYNYNRY
+      CXUDWXJXVPXVRHJZWEXVTXWAYMXUDWXJXVPXWBXVGXVQXUDWXNWXDQZXWBXUDWXNWXDXVIXUM
+      SVUAUYNYLZRZWFUYSVURXVRYNRYCXUCXVSUYLNZVUPWUBXWFXUBWUBXVSUYSUYMVFLZUYLWUB
+      XVRUYMUYSVFWUBWXGXVRUYMNWXHUYMYORUVHWUBWUAXWGUYLNWXCUYLYORXHTZTZYPSUAUBDV
+      USUYLYQRYKXUDWVNVVHDKZVVLXUDWVNVUBVUIVVFXLKZLZXWJXUDVUBVUBVUIVUIWVMXWKXUD
+      VVFWVIJZWVMXWKNXUDVVFHJZXUJVVFUYNUMUNZWEXWMXUDXWNXUJXWOXUDWYEXWNXUNUYRXOR
+      ZXUPXUDVVFUYRUYNXUDVVFXWPXQXUQXURXUDWYEVVFUYRVBUNXUNUYRUVDRXVBYDZWFVVFUYN
+      YJYEVVFWVIXLYSRXVDXVEXMXUDWXJWXNXWNWEXWJXWLNXUDWXJWXNXWNXVGXVIXWPWFABVVFU
+      YSCDVUAEFYIRYKXUDUVPWUAVVHHJZWEZVVIQVVLXWJNXUDXWSVVIXUDUVPWUAXWRXVMXVOXUD
+      WXJVVGHJZQXWRXUDWXJXWTXVGXUDWXNXWNQXWTXUDWXNXWNXVIXWPSVUAVVFYLRZSUYSVVGYL
+      RWFXUDVVHXVSUYLUMXUDVVGXVRUMUNZVVHXVSUMUNZXUDXWOXXBXWQXUDWXNXWNWXDWEXWOXX
+      BYMXUDWXNXWNWXDXVIXWPXUMWFVUAVVFUYNYNRYCXUDWXJXWTXWBWEXXBXXCYMXUDWXJXWTXW
+      BXVGXXAXWEWFUYSVVGXVRYNRYCXWIYPSUAUBDVVHUYLYQRYKXCXUCVUPXSZQZWVSVVTVLXXEW
+      VSVVPDKZVVTXXEWVSUYTVVNULLZVVNVUHKZUYRXLKZLZXXFXXEWVPXXGWVQXXHWVRXXIXXEUY
+      RWVIJZWVRXXINXXEWYEXUJXUSWEXXKXXEWYEXUJXUSXXEWXDWYEXUCWXDXXDXULTZWYGRZXXE
+      UYNXXLYHXUCXUSXXDXVATWFUYRUYNYJYEUYRWVIXLYSRXXEUYTVUAPXXEUYTXUCWXKXXDWUBW
+      XKXUBWXMTTYRXXEVUAXUCWXNXXDXVHTZYRXXEPVXTXXEWGVMZYRUVEXXEXXHWVQXXEXXHVUIU
+      WKKZWVQXXEWXNXXHXXPNXXNABVUEUWKVUAUVFRXXEWXFXXPWVQNXUCWXFXXDWUBWXFXUBWXST
+      TVUICUVIRXHYFXMXXEWXJVVNHJZWYEWEXXFXXJNXXEWXJXXQWYEXUCWXJXXDXVFTZXXEVUAPX
+      XNXXOXPZXXMWFABUYRUYSCDVVNEFYIRYKXXEUVPWUAVVPHJZWEZVVQQVVTXXFNXXEXYAVVQXX
+      EUVPWUAXXTXUCUVPXXDXVLTXUCWUAXXDXVNTXXEWXJVVOHJZQXXTXXEWXJXYBXXRXXEXXQWYE
+      QXYBXXEXXQWYEXXSXXMSVVNUYRYLRZSUYSVVOYLRWFXXEVVPXVSUYLUMXXEVVOXVRUMUNZVVP
+      XVSUMUNZXXEWXNWYEWXDWEZUYRPULLUYNUMUNZQXYDXXEXYFXYGXXEWXNWYEWXDXXNXXMXXLW
+      FXXEWXDUYOUVJNZQXYGXXEWXDXYHXXLXXEWXDXUBXXDWEXYHXXEWXDXUBXXDXXLXUCXUBXXDX
+      UTTXUCXXDXNWFUYNUVKRSUYNUVLRSVUAUYRUYNUVMRXXEWXJXYBXWBWEXYDXYEYMXXEWXJXYB
+      XWBXXRXYCXXEXWCXWBXXEWXNWXDXXNXXLSXWDRWFUYSVVOXVRYNRYCXUCXWFXXDXWHTYPSUAU
+      BDVVPUYLYQRYKWRYTYTXHUVNUVO $.
+  $}
+
+  ${
+    $d m q w x z $.
+    $d q A $.
+    $d q K $.
+    $d q U $.
+    $( Substitution of lambda terms is primitive recursive:  for primitive
+       recursive ` A ` , ` K ` and ` U ` given by mappings, substituting ` U `
+       for the index ` K ` in ` A ` is primitive recursive.  It is the
+       auxiliary function of ~ lscov at zero lifts.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    primrecmptlsub $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0
+        |-> K ) e. PrimRec /\ ( x e. NN0 |-> U ) e. PrimRec ) -> ( x e. NN0 |->
+        ( K ( LSub ` A ) U ) ) e. PrimRec ) $=
+      ( vq vw vz vm cn0 cmpt cprimrec wcel co cc0 cv cfv wa wceq syl jca cnc1st
+      w3a cncpair cnc2nd caddc cvv cllift cmpo csn cxp clsub nfmpt1 nfel1 nf3an
+      cseq wf wral simp3 primrecf eqid fmpt sylibr r19.21bi simp2 ncpaircl 0nn0
+      a1i adantr simp1 lscovval nc2ndpair oveq1d nc1stpair sneqd xpeq2d seqeq3d
+      3jca fveq1d oveq12d eqtrd nn0cnd addrid priterwz0 mpteq2da primrecmptpair
+      cc primrecmptconst lscov primrecmptco eqeltrrd ) AIBJZKLZAIDJZKLZAICJZKLZ
+      UBZAICDUCMZNBUCMZUCMZEIEOZUAPZUDPXAUDPZUAPZUEMXDFGUFUFFOHINHOUGPPJZPUHZIX
+      BUAPUIUJNUOPXCUDPUKPMJZPZJZAIDCBUKPZMZJKWQAIXHXKWLWNWPAAWKKAIBULUMAWMKAID
+      ULUMAWOKAICULUMUNWQAOILZQZXHDNUEMZNXFICUIZUJZNUOZPZXJMZXKXMXHWRUDPZNUEMZN
+      XFIWRUAPZUIZUJZNUOZPZXJMZXSXMWRILZNILZBILZUBXHYGRXMYHYIYJXMCILZDILZQZYHXM
+      YKYLWQYKAIWQIIWOUPZYKAIUQWQWPYNWLWNWPURZWOUSSAIICWOWOUTVAVBVCZWQYLAIWQIIW
+      MUPZYLAIUQWQWNYQWLWNWPVDZWMUSSAIIDWMWMUTVAVBVCZTZCDVESWQYIXLYIWQVFVGZVHWQ
+      YJAIWQIIWKUPZYJAIUQWQWLUUBWLWNWPVIZWKUSSAIIBWKWKUTVAVBVCVQGFBWRHXGNEXGUTZ
+      VJSXMYAXNYFXRXJXMXTDNUEXMYMXTDRYTCDVKSVLXMNYEXQXMYDXPXFNXMYCXOIXMYBCXMYMY
+      BCRYTCDVMSVNVOVPVRVSVTXMXNDXRCXJXMDWFLXNDRXMDYSWADWBSXMYKXRCRYPGFCXEIWCSV
+      SVTWDWQAIWTJKLZXGKLZQXIKLWQUUEUUFWQAIWRJKLZAIWSJKLZQUUEWQUUGUUHWQWPWNQUUG
+      WQWPWNYOYRTACDWESWQAINJKLZWLQUUHWQUUIWLWQYIUUIUUAANWGSUUCTANBWESTAWRWSWES
+      UUFWQGFHXGEUUDWHVGTAWTXGWISWJ $.
+  $}
+
+  ${
+    $( Substitution of lambda terms is primitive recursive as a function of
+       the code of the term, the index and the substituted term, see ~
+       primrecmptlsub .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primreclsub $p |- ( n e. NN0 |-> ( ( NC1st ` ( NC2nd ` n ) ) ( LSub ` (
+        NC1st ` n ) ) ( NC2nd ` ( NC2nd ` n ) ) ) ) e. PrimRec $=
+      ( cn0 cv cnc2nd cfv cnc1st clsub cmpt cprimrec wcel wtru w3a primrecmptid
+      co a1i primrecmpt1st syl primrecmpt2nd 3jca primrecmptlsub mptru ) ABACZD
+      EZFEZUCDEZUBFEZGENHIJZKABUFHIJZABUDHIJZABUEHIJZLUGKUHUIUJKABUBHIJZUHUKKAM
+      OZAUBPQKABUCHIJZUIKUKUMULAUBRQZAUCPQKUMUJUNAUCRQSAUFUEUDTQUA $.
+  $}
+
+  ${
+    $( The integer third of a nonnegative integer is at most the integer.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    fl3le $p |- ( A e. NN0 -> ( |_ ` ( A / 3 ) ) <_ A ) $=
+      ( cn0 wcel c3 cdiv co cfl cfv nn0fl3cl nn0red cr cn wa id 3nn a1i jca syl
+      cle wbr nndivre fldivnn0le nn0ledivnn letrd ) ABCZADEFZGHZUFAUEUGAIJUEAKC
+      ZDLCZMUFKCUEUHUIUEAUENZJZUIUEOPZQADUARUKUEUEUIMZUGUFSTUEUEUIUJULQZADUBRUE
+      UMUFASTUNADUCRUD $.
+  $}
+
+  ${
+    $d n p u v $.
+    $( The complete development ` LCd ` of lambda terms is primitive
+       recursive, by course-of-values recursion ~ primreccov2 on the unfolded
+       form ~ lcdeval , with substitution ~ primrecmptlsub in the case of a
+       redex.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primreclcd $p |- LCd e. PrimRec $=
+      ( vp cn0 clcdev cprimrec wcel cfv c3 co cc0 wceq clt wbr cmin cncnth cmpt
+      c2 cif wa syl jca vv vu vn wf lcdf cv cnc1st cmo cdiv cfl cnc2nd c1 clabs
+      clsub clapp cvv cncpair cmpo cid cres cseq primrecmptid a1i primrecmpt1st
+      id primrecmptmod3 primrecmptconst primreccovlook primreclabs primrecmptco
+      0nn0 2nn0 primrecmptfl3 3jca primrecmptlsub primrecmptlapp primrecmptifeq
+      primrecmpt2nd simpl fveq2d simprr simprl covhistcl nc1stpair eqtrd oveq1d
+      w3a breq12d nc2ndpair oveq12d eqidd ifbieq12d oveq123d cfzo simpr lcdeval
+      eqeq1d wn cz adantr nn0fl3cl nn0zd lcodefllt sylibr fvres covlookf eqtr4d
+      elfzo0z nc1stcl cle fl3le nc1stle lelttrd nc2ndcl nc2ndle ifeq12d ifeq2da
+      nn0red primreccov2 ax-mp ) BBCUDZCDEUEYAUAUBAUFZUGFZGUHHZIJZYCYDPJZYCGUIH
+      ZUJFZYCKLZYBUKFZYCULMHZYHMHZNHZIQZUMFZYHUGFZGUHHZPJZIYHUKFZYCKLZYJYKYSMHZ
+      NHZIQZYPGUIHZUJFZYCKLZYJYKUUEMHZNHZIQZUNFZHZYPYCKLZYJYKYPMHZNHZIQZUUCUOHZ
+      QZQZQZUCUFZGUHHZIJZUUTUVAPJZUUTGUIHZUJFZUUTKLZUUTUBUAUPUPUAUFULMHCFUBUFUQ
+      HURUSBUTIVAFZUUTULMHZUVEMHZNHZIQZUMFZUVEUGFZGUHHZPJZIUVEUKFZUUTKLZUVGUVHU
+      VPMHZNHZIQZUVMGUIHZUJFZUUTKLZUVGUVHUWBMHZNHZIQZUNFZHZUVMUUTKLZUVGUVHUVMMH
+      ZNHZIQZUVTUOHZQZQZQZUCCAYAVEYAABYDODEZABIODEZRZABYCODEZABUURODEZRZRABUUSO
+      DEYAUWSUXBYAUWQUWRYAUWTUWQYAABYBODEZUWTUXCYAAVBVCAYBVDSZAYCVFSZYAIBEZUWRU
+      XFYAVKVCAIVGSZTYAUWTUXAUXDYAUWQABPODEZRZABYOODEZABUUQODEZRZRUXAYAUXIUXLYA
+      UWQUXHUXEYAPBEZUXHUXMYAVLVCAPVGSZTYAUXJUXKYAABYNODEZUMDEZRUXJYAUXOUXPYAAB
+      YHODEZUXOYAUWTUXQUXDAYCVMSZYHAVHSUXPYAVIVCTAYNUMVJSYAABYQODEZUXHRZABUUKOD
+      EZABUUPODEZRZRUXKYAUXTUYCYAUXSUXHYAABYPODEZUXSYAUXQUYDUXRAYHVDSZAYPVFSUXN
+      TYAUYAUYBYAABUUIODEZUWRABUUCODEZWGUYAYAUYFUWRUYGYAABUUEODEZUYFYAUYDUYHUYE
+      AYPVMSUUEAVHSUXGYAABYSODEZUYGYAUXQUYIUXRAYHVRSYSAVHSZVNAUUIUUCIVOSYAABUUO
+      ODEZUYGRUYBYAUYKUYGYAUYDUYKUYEYPAVHSUYJTAUUOUUCVPSTTAYQPUUKUUPVQSTTAYDPYO
+      UUQVQSTTAYDIYCUURVQSYBUUTUVGUQHZJZYAUUTBEZRZRZYEUVBYCUURUUTUWOUYPYDUVAIUY
+      PYCUUTGUHUYPYCUYLUGFZUUTUYPYBUYLUGUYMUYOVSZVTUYPUYNUVGBEZRZUYQUUTJUYPUYNU
+      YSUYMYAUYNWAZUYPUYOUYSUYPYAUYNUYMYAUYNWBVUATUAUBCUUTWCSTZUUTUVGWDSWEZWFZW
+      QVUCUYPYFUVCYOUUQUVLUWNUYPYDUVAPVUDWQUYPYNUVKUMUYPYIUVFYMIUVJIUYPYHUVEYCU
+      UTKUYPYGUVDUJUYPYCUUTGUIVUCWFVTZVUCWHUYPYJUVGYLUVINUYPYJUYLUKFZUVGUYPYBUY
+      LUKUYRVTUYPUYTVUFUVGJVUBUUTUVGWISWEZUYPYKUVHYHUVEMUYPYCUUTULMVUCWFZVUEWJW
+      JUYPIWKZWLVTUYPYRUVOUUKUUPUWHUWMUYPYQUVNPUYPYPUVMGUHUYPYHUVEUGVUEVTZWFWQU
+      YPIIUUCUVTUUJUWGUYPUUIUWFUNUYPUUFUWCUUHIUWEIUYPUUEUWBYCUUTKUYPUUDUWAUJUYP
+      YPUVMGUIVUJWFVTZVUCWHUYPYJUVGUUGUWDNVUGUYPYKUVHUUEUWBMVUHVUKWJWJVUIWLVTVU
+      IUYPYTUVQUUBIUVSIUYPYSUVPYCUUTKUYPYHUVEUKVUEVTZVUCWHUYPYJUVGUUAUVRNVUGUYP
+      YKUVHYSUVPMVUHVULWJWJVUIWLZWMUYPUUOUWLUUCUVTUOUYPUULUWIUUNIUWKIUYPYPUVMYC
+      UUTKVUJVUCWHUYPYJUVGUUMUWJNVUGUYPYKUVHYPUVMMVUHVUJWJWJVUIWLVUMWJWLWLWLUYO
+      UUTCFZUVBUUTUVCUVECIUUTWNHZUTZFZUMFZUVOIUVPVUPFZUWBVUPFZUNFZHZUVMVUPFZVUS
+      UOHZQZQZQZUWPUYOUYNVUNVVGJYAUYNWOZUUTWPSUYOUVBVVFUWOUUTUYOUVBWRZRZUVCVURU
+      VLVVEUWNVVJVUQUVKUMVVJVUQUVECFZUVKVVJUVEVUOEZVUQVVKJVVJUVEBEZUUTWSEZUVFWG
+      VVLVVJVVMVVNUVFVVJUYNVVMUYOUYNVVIVVHWTZUUTXASZVVJUUTVVOXBZVVJUYNVVIRUVFVV
+      JUYNVVIVVOUYOVVIWOTUUTXCSZVNUVEUUTXHXDUVEVUOCXESVVJYAUYNVVMWGZUVFRUVKVVKJ
+      VVJVVSUVFVVJYAUYNVVMUYOYAVVIYAUYNVSWTZVVOVVPVNVVRTUAUBCUVEUUTXFSXGVTVVJUV
+      OVVBUWHVVDUWMVVJIIVUSUVTVVAUWGVVJVUTUWFUNVVJVUTUWBCFZUWFVVJUWBVUOEZVUTVWA
+      JVVJUWBBEZVVNUWCWGVWBVVJVWCVVNUWCVVJUVMBEZVWCVVJVVMVWDVVPUVEXISZUVMXASZVV
+      QVVJUWBUVMUUTVVJUWBVWFXRVVJUVMVWEXRZVVJUUTVVOXRZVVJVWDUWBUVMXJLVWEUVMXKSV
+      VJUVMUVEUUTVWGVVJUVEVVPXRZVWHVVJVVMUVMUVEXJLVVPUVEXLSVVRXMZXMZVNUWBUUTXHX
+      DUWBVUOCXESVVJYAUYNVWCWGZUWCRUWFVWAJVVJVWLUWCVVJYAUYNVWCVVTVVOVWFVNVWKTUA
+      UBCUWBUUTXFSXGVTVVJIWKVVJVUSUVPCFZUVTVVJUVPVUOEZVUSVWMJVVJUVPBEZVVNUVQWGV
+      WNVVJVWOVVNUVQVVJVVMVWOVVPUVEXNSZVVQVVJUVPUVEUUTVVJUVPVWPXRVWIVWHVVJVVMUV
+      PUVEXJLVVPUVEXOSVVRXMZVNUVPUUTXHXDUVPVUOCXESVVJYAUYNVWOWGZUVQRUVTVWMJVVJV
+      WRUVQVVJYAUYNVWOVVTVVOVWPVNVWQTUAUBCUVPUUTXFSXGZWMVVJVVCUWLVUSUVTUOVVJVVC
+      UVMCFZUWLVVJUVMVUOEZVVCVWTJVVJVWDVVNUWIWGVXAVVJVWDVVNUWIVWEVVQVWJVNUVMUUT
+      XHXDUVMVUOCXESVVJYAUYNVWDWGZUWIRUWLVWTJVVJVXBUWIVVJYAUYNVWDVVTVVOVWEVNVWJ
+      TUAUBCUVMUUTXFSXGVWSWJXPXPXQWEXSXT $.
+  $}
+
+  ${
+    $d a b m r $.
+    $d a b x y $.
+    $d a b u v $.
+    $d a b N $.
+    $d m r u v $.
+    $( The body of a Church numeral, see ~ df-lnum , is an iterate of a
+       function on ` NN0 ` in the form of ~ primrecmptiter .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lnumbodyit $p |- ( N e. NN0 -> ( seq 0 ( ( x e. _V , y e. _V |-> ( (
+        LVar ` 1 ) LApp x ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) ` N ) = ( seq 0 (
+        ( u e. _V , v e. _V |-> ( ( m e. NN0 |-> ( ( LVar ` 1 ) LApp m ) ) ` u
+        ) ) , ( NN0 X. { ( LVar ` 0 ) } ) ) ` N ) ) $=
+      ( wtru cn0 wcel cvv cfv cv clapp co cc0 wceq id fveq2d a1i syl va vb cmpo
+      vr c1 clvar csn cxp cseq cmpt tru caddc eqeq12d eqid lnumbody0 priterval0
+      fvex ax-mp eqtr4i wa simpr adantr lnumbodysuc oveq2d eqtrd cbvmptv wf w3a
+      cprimrec 1nn0 lvarcl primrecmptconst primrecmptid primrecmptlapp primrecf
+      jca 0nn0 3jca pritercl ovex fvmptd3 eqcomd pritervalsuc nn0indd mpan ) GF
+      HIFABJJUEUFKZALMNUCHOUFKZUGUHZOUIZKZFDCJJDLEHWFELZMNZUJZKUCWHOUIZKZPZUKGU
+      ALZWIKZWQWNKZPOWIKZOWNKZPZUBLZWIKZXCWNKZPZXCUEULNZWIKZXGWNKZPWPUAUBFWQOPZ
+      WRWTWSXAXJWQOWIXJQZRXJWQOWNXKRUMWQXCPZWRXDWSXEXLWQXCWIXLQZRXLWQXCWNXMRUMW
+      QXGPZWRXHWSXIXNWQXGWIXNQZRXNWQXGWNXORUMWQFPZWRWJWSWOXPWQFWIXPQZRXPWQFWNXQ
+      RUMXBGWTWGXAABWIWIUNZUOWGJIXAWGPOUFUQCDWGWMJUPURUSSGXCHIZUTZXFUTZXHXEWMKZ
+      XIYAXHWFXEMNZYBYAXHWFXDMNZYCYAXSXHYDPXTXSXFGXSVAVBZABWIXCXRVCTYAXDXEWFMXT
+      XFVAVDVEYAYBYCYAUDXEWFUDLZMNZYCHWMJEUDHWLYGWKYFPZWKYFWFMYHQVDVFYFXEPZYFXE
+      WFMYIQVDYAHHWMVGZWGHIZXSVHXEHIYAYJYKXSYAWMVIIZYJXTYLXFGYLXSGEHWFUJVIIZEHW
+      KUJVIIZUTYLGYMYNGWFHIZYMGUEHIZYOYPGVJSUEVKTEWFVLTYNGEVMSVPEWFWKVNTVBVBWMV
+      OTYAOHIZYKYQYAVQSOVKTYEVRCDWGWMXCVSTYCJIYAWFXEMVTSWAWBVEYAXIYBYAXSXIYBPYE
+      CDWGWMXCWCTWBVEWDWE $.
+  $}
+
+  ${
+    $d m n u v $.
+    $d x y $.
+    $( The Church numerals ` LNum ` are primitive recursive, as an iterate ~
+       lnumbodyit of a primitive recursive function.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    primreclnum $p |- LNum e. PrimRec $=
+      ( vn vu vv vm vx vy clnum cn0 cv cvv c1 cfv cmpt clabs cprimrec wcel wtru
+      cc0 a1i syl clvar clapp co cmpo csn cxp cseq wfn wf lnumf ffn ax-mp dffn5
+      wceq mpbi lnumval lnumbodyit fveq2d eqtrd mpteq2ia wa w3a primrecmptconst
+      eqtri 1nn0 lvarcl jca primrecmptlapp 0nn0 3jca primrecmptiter primreclabs
+      primrecmptid primrecmptco mptru eqeltri ) GAHAIZBCJJBIDHKUALZDIZUBUCMZLUD
+      HRUALZUEUFZRUGLZNLZNLZMZOGAHVQGLZMZWFGHUHZGWHUNHHGUIWIUJHHGUKULAHGUMUOAHW
+      GWEVQHPZWGVQEFJJVREIUBUCUDWBRUGLZNLZNLWEEFVQUPWJWLWDNWJWKWCNEFCBDVQUQURUR
+      USUTVDWFOPZQAHWDMOPZNOPZVAWMQWNWOQAHWCMOPZWOVAWNQWPWOQVTOPZAHWAMOPZAHVQMO
+      PZVBWPQWQWRWSQDHVRMOPZDHVSMOPZVAWQQWTXAQVRHPZWTQKHPZXBXCQVESKVFTDVRVCTXAQ
+      DVMSVGDVRVSVHTQWAHPZWRQRHPZXDXEQVISRVFTAWAVCTWSQAVMSVJACBWAVTVQVKTWOQVLSZ
+      VGAWCNVNTXFVGAWDNVNTVOVP $.
+  $}
+
+  ${
+    $d a b x y $.
+    $d a b M $.
+    $( A nonnegative integer is smaller than the code of its Church numeral.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lnumgt $p |- ( M e. NN0 -> M < ( LNum ` M ) ) $=
+      ( vx vy cn0 wcel c1 cfv cc0 clt nn0red lnumbodycl syl wtru cle wbr fveq2d
+      id wceq breq12d wa va vb cvv clvar cv clapp cmpo csn cxp cseq clabs clnum
+      co eqid labscl tru caddc 0nn0 a1i nn0ge0 adantr 1nn0 nn0addcld lvarcl jca
+      simpr lapplt2 lnumbodysuc breqtrrd lelttrd nn0ltp1le mpbid nn0indd labsgt
+      wb mpan lttrd lnumval ) ADEZAABCUCUCFUDGZBUEUFUMUGDHUDGUHUIHUJZGZUKGZUKGZ
+      AULGIVSAWCWDVSAVSQJZVSWCVSWBDEZWCDEZBCWAAWAUNZKZWBUOLZJZVSWDVSWGWDDEWJWCU
+      OLJVSAWBWCWEVSWBWIJWKMVSAWBNOZUPMUAUEZWMWAGZNOHHWAGZNOZUBUEZWQWAGZNOZWQFU
+      QUMZWTWAGZNOZWLUAUBAWMHRZWMHWNWONXCQZXCWMHWAXDPSWMWQRZWMWQWNWRNXEQZXEWMWQ
+      WAXFPSWMWTRZWMWTWNXANXGQZXGWMWTWAXHPSWMARZWMAWNWBNXIQZXIWMAWAXJPSMWODEZWP
+      MHDEZXKXLMURUSBCWAHWHKLWOUTLMWQDEZTZWSTZWQXAIOZXBXOWQWRXAXOWQXNXMWSMXMVFV
+      AZJXOWRXOXMWRDEZXQBCWAWQWHKLZJXOXAXOWTDEXADEZXOWQFXQFDEZXOVBUSZVCBCWAWTWH
+      KLZJXNWSVFXOWRVTWRUFUMZXAIXOVTDEZXRTWRYDIOXOYEXRXOYAYEYBFVDLXSVEVTWRVGLXO
+      XMXAYDRXQBCWAWQWHVHLVIVJXOXMXTTXPXBVOXOXMXTXQYCVEWQXAVKLVLVMVPVSWFWBWCIOW
+      IWBVNLVJVSWGWCWDIOWJWCVNLVQBCAVRVI $.
+  $}
+
+  ${
+    $d z A $.
+    $d z I $.
+    $( Lemma for ~ lnumdec :  the test whether the Church numeral of the
+       second component is the first component.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lnumdeclem1 $p |- ( ( A e. NN0 /\ I e. NN0 ) -> ( ( z e. NN0 |-> if ( (
+        LNum ` ( NC2nd ` z ) ) = ( NC1st ` z ) , 0 , 1 ) ) ` ( A NCPair I ) ) =
+        if ( ( LNum ` I ) = A , 0 , 1 ) ) $=
+      ( cn0 wcel wa cncpair co cnc2nd cfv clnum cnc1st wceq cc0 cif cvv eqeq12d
+      c1 fveq2d ifbid cv cmpt eqid ncpaircl c0ex 1ex ifex a1i fvmptd3 nc2ndpair
+      id nc1stpair eqtrd ) BDECDEFZBCGHZADAUAZIJZKJZUPLJZMZNROZUBZJUOIJZKJZUOLJ
+      ZMZNROZCKJZBMZNROUNAUOVAVGDVBPVBUCUPUOMZUTVFNRVJURVDUSVEVJUQVCKVJUPUOIVJU
+      KZSSVJUPUOLVKSQTBCUDVGPEUNVFNRUEUFUGUHUIUNVFVINRUNVDVHVEBUNVCCKBCUJSBCULQ
+      TUM $.
+  $}
+
+  ${
+    $d c i n $.
+    $d c n z $.
+    $( Lemma for ~ lnumdec :  the bounded minimization of ~ primrecbmin with
+       another bound variable.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lnumdeclem2 $p |- ( n e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( NC2nd ` n ) )
+        | ( ( z e. NN0 |-> if ( ( LNum ` ( NC2nd ` z ) ) = ( NC1st ` z ) , 0 ,
+        1 ) ) ` ( ( NC1st ` n ) NCPair i ) ) = 0 } u. { ( NC2nd ` n ) } ) , RR
+        , < ) ) = ( c e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( NC2nd ` c ) ) | ( ( z
+        e. NN0 |-> if ( ( LNum ` ( NC2nd ` z ) ) = ( NC1st ` z ) , 0 , 1 ) ) `
+        ( ( NC1st ` c ) NCPair i ) ) = 0 } u. { ( NC2nd ` c ) } ) , RR , < ) )
+        $=
+      ( cn0 cv cnc1st cfv cncpair co cnc2nd wceq cc0 cfzo crab csn cun clt cinf
+      cr clnum c1 cif fveq2 oveq2d oveq1d fveq2d eqeq1d rabeqbidv sneqd uneq12d
+      cmpt infeq1d cbvmptv ) CDECFZGHZBFZIJZAEAFZKHUAHUSGHLMUBUCULZHZMLZBMUOKHZ
+      NJZOZVCPZQZTRSDFZGHZUQIJZUTHZMLZBMVHKHZNJZOZVMPZQZTRSUOVHLZTVGVQRVRVEVOVF
+      VPVRVBVLBVDVNVRVCVMMNUOVHKUDZUEVRVAVKMVRURVJUTVRUPVIUQIUOVHGUDUFUGUHUIVRV
+      CVMVSUJUKUMUN $.
+  $}
+
+  ${
+    $d b c i n z $.
+    $( The decoding of Church numerals, the least ` i ` below ` x ` whose
+       numeral is ` x ` (or ` x ` if there is none), is primitive recursive, by
+       bounded minimization ~ primrecbmin .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecdec $p |- ( b e. NN0 |-> ( ( c e. NN0 |-> inf ( ( { i e. ( 0 ..^
+        ( NC2nd ` c ) ) | ( ( z e. NN0 |-> if ( ( LNum ` ( NC2nd ` z ) ) = (
+        NC1st ` z ) , 0 , 1 ) ) ` ( ( NC1st ` c ) NCPair i ) ) = 0 } u. { (
+        NC2nd ` c ) } ) , RR , < ) ) ` ( b NCPair b ) ) ) e. PrimRec $=
+      ( vn cn0 cv cncpair co cfv cc0 c1 cmpt cprimrec wcel wtru wa a1i jca syl
+      cnc1st cnc2nd clnum wceq cif cfzo crab csn cun cr clt cinf primrecmptpair
+      primrecmptid lnumdeclem2 primrecmpt2nd primrecmpt1st 0nn0 primrecmptconst
+      primreclnum primrecmptco primrecmptifeq mptru primrecbmin ax-mp eqeltrri
+      1nn0 ) CFCGZVHHIZDFDGZUAJBGZHIAFAGZUBJZUCJZVLUAJZUDKLUEMZJKUDBKVJUBJZUFIU
+      GVQUHUIUJUKULMZJMNOZPCFVIMNOZVRNOZQVSPVTWAPCFVHMNOZWBQVTPWBWBWBPCUNRZWCSC
+      VHVHUMTWAPEFEGZUAJVKHIVPJKUDBKWDUBJZUFIUGWEUHUIUJUKULMZVRNABEDUOVPNOZWFNO
+      WGPAFVNMNOZAFVOMNOZQZAFKMNOZAFLMNOZQZQWGPWJWMPWHWIPAFVMMNOZUCNOZQWHPWNWOP
+      AFVLMNOZWNWPPAUNRZAVLUPTWOPUTRSAVMUCVATPWPWIWQAVLUQTSPWKWLPKFOZWKWRPURRAK
+      USTPLFOZWLWSPVGRALUSTSSAVNVOKLVBTVCBEVPVDVEVFRSCVIVRVATVC $.
+  $}
+
+  ${
+    $d b c i j n z $.
+    $d b i j n z M $.
+    $( The decoding ~ primrecdec of the Church numeral of ` M ` is ` M ` ,
+       by ~ lnum11 and ~ lnumgt .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lnumdec $p |- ( M e. NN0 -> ( ( b e. NN0 |-> ( ( c e. NN0 |-> inf ( ( {
+        i e. ( 0 ..^ ( NC2nd ` c ) ) | ( ( z e. NN0 |-> if ( ( LNum ` ( NC2nd `
+        z ) ) = ( NC1st ` z ) , 0 , 1 ) ) ` ( ( NC1st ` c ) NCPair i ) ) = 0 }
+        u. { ( NC2nd ` c ) } ) , RR , < ) ) ` ( b NCPair b ) ) ) ` ( LNum ` M )
+        ) = M ) $=
+      ( vn cn0 wcel cfv cv cncpair co wceq cc0 c1 cmpt cfzo clt wa syl vj clnum
+      cnc1st cnc2nd cif crab csn cun cr cinf eqid id oveq12d fveq2d lnumcl fvex
+      cvv a1i fvmptd3 lnumdeclem2 fveq1i eqtr4d prlembminval eqtrd nn0red ltled
+      jca lnumgt lnumdeclem1 eqidd iftrued simpr elfzonn0 elfzolt2 ltned neneqd
+      wbr a1d adantr eqeq1d wb prlemifz01 bitrd lnum11 biimpd mtod prlembmineq
+      ) CGHZCUBIZDGDJZWJKLZEGEJZUCIBJZKLAGAJZUDIUBIWNUCIMNOUEPZINMBNWLUDIZQLUFW
+      PUGUHUIRUJPZIZPZIZWIWMKLWOINMBNWIQLUFWIUGUHUIRUJZCWHWTWIWIKLZFGFJZUCIWMKL
+      WOINMBNXCUDIZQLUFXDUGUHUIRUJPZIZXAWHWTXBWQIZXFWHDWIWRXGGWSUQWSUKWJWIMZWKX
+      BWQXHWJWIWJWIKXHULZXIUMUNCUOZXGUQHWHXBWQUPURUSXFXGMWHXBXEWQABFEUTVAURVBWH
+      WIGHZXKSXFXAMWHXKXKXJXJVGWIBFWOWIVCTVDWHWICBUAWOWIXJWHULZWHCWIWHCXLVEWHWI
+      XJVECVHVFWHWICKLWOIZNMCWIRVQWHXMWIWIMZNOUEZNWHXKWHSXMXOMWHXKWHXJXLVGAWICV
+      ITWHXNNOWHWIVJVKVDVRWHUAJZNCQLHZSZWIXPKLWOIZNMZXPCMZXRXPCXRXPCXRXPXRXQXPG
+      HZWHXQVLZXPCVMTZVEXRXQXPCRVQYCXPNCVNTVOVPXRXTYAXRXTXPUBIWIMZYAXRXTYENOUEZ
+      NMZYEXRXSYFNXRXKYBSXSYFMXRXKYBWHXKXQXJVSYDVGAWIXPVITVTYGYEWAXRYEWBURWCXRY
+      BWHSYEYAWAXRYBWHYDWHWHXQXLVSVGXPCWDTWCWEWFWGVD $.
+  $}
+
+  ${
+    $d a b c i n z $.
+    $( The test whether a nonnegative integer is the code of a Church
+       numeral, with value ` 0 ` for yes, is primitive recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecisn $p |- ( a e. NN0 |-> if ( ( LNum ` ( ( b e. NN0 |-> ( ( c e.
+        NN0 |-> inf ( ( { i e. ( 0 ..^ ( NC2nd ` c ) ) | ( ( z e. NN0 |-> if (
+        ( LNum ` ( NC2nd ` z ) ) = ( NC1st ` z ) , 0 , 1 ) ) ` ( ( NC1st ` c )
+        NCPair i ) ) = 0 } u. { ( NC2nd ` c ) } ) , RR , < ) ) ` ( b NCPair b )
+        ) ) ` a ) ) = a , 0 , 1 ) ) e. PrimRec $=
+      ( cn0 cv co cfv clnum cc0 c1 cmpt cprimrec wcel wtru wa a1i jca syl mptru
+      cncpair cnc1st cnc2nd wceq cif cfzo crab csn cun cr clt cinf primrecmptid
+      primrecdec primrecmptco primreclnum 0nn0 primrecmptconst primrecmptifeq
+      1nn0 ) CFCGZDFDGZVCUBHEFEGZUCIBGUBHAFAGZUDIJIVEUCIUEKLUFMIKUEBKVDUDIZUGHU
+      HVFUIUJUKULUMMIMZIZJIZVBUEKLUFMNOZPCFVIMNOZCFVBMNOZQZCFKMNOZCFLMNOZQZQVJP
+      VMVPPVKVLPCFVHMNOZJNOZQVKPVQVRPVLVGNOZQVQPVLVSVLPCUNRZVSPABDEUORSCVBVGUPT
+      VRPUQRSCVHJUPTVTSPVNVOPKFOZVNWAPURRCKUSTPLFOZVOWBPVARCLUSTSSCVIVBKLUTTUA
+      $.
+  $}
+
+  ${
+    $d a b c i y z $.
+    $d a y X $.
+    $( The test ~ primrecisn is zero exactly at the codes of Church
+       numerals.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lnumisn $p |- ( X e. NN0 -> ( ( ( a e. NN0 |-> if ( ( LNum ` ( ( b e.
+        NN0 |-> ( ( c e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( NC2nd ` c ) ) | ( ( z
+        e. NN0 |-> if ( ( LNum ` ( NC2nd ` z ) ) = ( NC1st ` z ) , 0 , 1 ) ) `
+        ( ( NC1st ` c ) NCPair i ) ) = 0 } u. { ( NC2nd ` c ) } ) , RR , < ) )
+        ` ( b NCPair b ) ) ) ` a ) ) = a , 0 , 1 ) ) ` X ) = 0 <-> E. y e. NN0
+        X = ( LNum ` y ) ) ) $=
+      ( cn0 wcel cv co cfv clnum wceq cc0 c1 cif cmpt fveq2d wa cnc1st cfzo csn
+      cncpair cnc2nd crab cun cr clt cinf wrex cvv eqid eqeq12d ifbid c0ex ifex
+      id 1ex fvmptd3 eqeq1d wb prlemifz01 bitrd wf cprimrec primrecdec primrecf
+      a1i ax-mp adantr jca ffvelcdm simpr eqcomd eqeq2d rspcev ex lnumdec eqtrd
+      syl eqtr4d rexlimdva impbid ) DHIZDEHEJZFHFJZWGUDKGHGJZUALCJUDKBHBJZUELML
+      WIUALNOPQRLONCOWHUELZUBKUFWJUCUGUHUIUJRLRZLZMLZWFNZOPQZRZLZONZDWKLZMLZDNZ
+      DAJZMLZNZAHUKZWEWRXAOPQZONZXAWEWQXFOWEEDWOXFHWPULWPUMWFDNZWNXAOPXHWMWTWFD
+      XHWLWSMXHWFDWKXHURZSSXIUNUOWEURZXFULIWEXAOPUPUSUQVIUTVAXGXAVBWEXAVCVIVDWE
+      XAXEWEXAXEWEXATZWSHIZDWTNZTXEXKXLXMXKHHWKVEZWETXLXKXNWEWEXNXAXNWEWKVFIXNB
+      CFGVGWKVHVJVIVKWEWEXAXJVKVLHHDWKVMWAXKWTDWEXAVNVOVLXDXMAWSHXBWSNZXCWTDXOX
+      BWSMXOURSVPVQWAVRWEXDXAAHWEXBHIZTZXDXAXQXDTZWTXCDXRWSXBMXRWSXCWKLZXBXRDXC
+      WKXQXDVNZSXRXPXSXBNXQXPXDWEXPVNVKBCXBFGVSWAVTSXTWBVRWCWDVD $.
+  $}
+
+  ${
+    $d j k l p q u v x y $.
+    $d j k l p q u v x y A $.
+    $d j k l p q u v x y H $.
+    $d j k l p q u v x y M $.
+    $d j k l p q u v x y O $.
+    lamrunlem.h1 $e |- ( x e. NN0 -> ( ( H ` x ) = 0 <-> E. y e. NN0 x = ( LNum
+      ` y ) ) ) $.
+    lamrunlem.h2 $e |- ( y e. NN0 -> ( O ` ( LNum ` y ) ) = y ) $.
+    $( A term ` A ` reduces to the Church numeral of ` M ` exactly when the
+       iterates of the complete development ~ df-lcd from ` A ` reach a term at
+       which ` H ` is zero, and ` O ` decodes ` M ` from the first such
+       iterate, provided that ` H ` is zero exactly at the numerals and ` O `
+       decodes them.  By ~ lbetanfcdb and ~ lcditernf .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lamrunlem $p |- ( ( A e. NN0 /\ M e. NN0 ) -> ( A ( t* ` LBeta ) ( LNum
+        ` M ) <-> E. k e. NN0 ( ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd `
+        u ) ) , ( NN0 X. { A } ) ) ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) ( H ` (
+        seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) ` j
+        ) ) =/= 0 /\ M = ( O ` ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) )
+        , ( NN0 X. { A } ) ) ` k ) ) ) ) ) $=
+      ( cn0 wcel wa cfv cc0 wceq syl adantr vl vp vq clnum clbeta crtcl wbr cvv
+      cv clcdev cmpo csn cxp cseq wne cfzo co wral w3a wrex simpr wb cdm lnumnf
+      wn simpl jca lbetanfcdb mpbid cle crab cuz wss c0 ssrab2 nn0uz sseqtri id
+      a1i fveq2d eqeq2d rspcev cprimrec primreclcd primrecf 3jca pritercl fveq2
+      wf rgen eqeq1d eqeq1 rexbidv bibi12d rspcv mpi mpbird mpbir2and ne0i uzwo
+      elrab sylib simpld simprd clt elfzolt2 elfzonn0 nn0red ltnled wi breq2 ex
+      mtod neqned ralrimiva cz nn0zd eluz2 sylibr lcditernf eqtr3d lnum11 eqtrd
+      mpd eqtr4d rexlimdva raleqdv 3anbi123d simp1d lbetascditer simp3d breqtrd
+      oveq2 impbid ) EMNZIMNZOZEIUDPZUEUFPZUGZGUIZDCUHUHDUIUJPUKMEULUMQUNZPZHPZ
+      QRZFUIZUUBPZHPZQUOZFQUUAUPUQZURZIUUCJPZRZUSZGMUTZYQYTUUOYQYTOZUAUIZUUBPZY
+      RRZUAMUTZUUOUUPYTUUTYQYTVAYQYTUUTVBZYTYQYOYRUEVCZNVEZOUVAYQYOUVCYOYPVFZYQ
+      YPUVCYOYPVAZIVDSVGCDEYRUAVHSTVIUUPUUSUUOUAMUUPUUQMNZOZUUSUUOUVGUUSOZUBUIZ
+      UCUIZVJUGZUCUUEGMVKZURZUBUVLUTZUUOUVHUVLQVLPZVMZUVLVNUOZOUVNUVHUVPUVQUVPU
+      VHUVLMUVOUUEGMVOVPVQVSUVHUUQUVLNZUVQUVHUVRUVFUURHPZQRZUVGUVFUUSUUPUVFVATZ
+      UVHUVTUURBUIZUDPZRZBMUTZUVHYPUUSOUWEUVHYPUUSUVGYPUUSUUPYPUVFYQYPYTUVETTTZ
+      UVGUUSVAZVGUWDUUSBIMUWBIRZUWCYRUURUWHUWBIUDUWHVRVTWAWBSUVHUURMNZUVTUWEVBZ
+      UVHMMUJWIZYOUVFUSUWIUVHUWKYOUVFUVHUJWCNZUWKUWLUVHWDVSUJWEZSZUVGYOUUSUUPYO
+      UVFYQYOYTUVDTTTZUWAWFCDEUJUUQWGSUWIAUIZHPZQRZUWPUWCRZBMUTZVBZAMURZUWJUXAA
+      MKWJZUXAUWJAUURMUWPUURRZUWRUVTUWTUWEUXDUWQUVSQUWPUURHWHWKUXDUWSUWDBMUWPUU
+      RUWCWLWMWNWOWPSWQUVRUVFUVTOVBUVHUUEUVTGUUQMUUAUUQRZUUDUVSQUXEUUCUURHUXEUU
+      AUUQUUBUXEVRVTVTWKXAVSWRZUVLUUQWSSVGUVLUBUCQWTSUVHUVMUUOUBUVLUVHUVIUVLNZO
+      ZUVMUUOUXHUVMOZUVIMNZUVIUUBPZHPZQRZUUIFQUVIUPUQZURZIUXKJPZRZUSZOUUOUXIUXJ
+      UXRUXIUXJUXMUXIUXGUXJUXMOUXHUXGUVMUVHUXGVATUUEUXMGUVIMUUAUVIRZUUDUXLQUXSU
+      UCUXKHUXSUUAUVIUUBUXSVRVTZVTWKZXAXBZXCZUXIUXMUXOUXQUXIUXJUXMUYBXDZUXIUUIF
+      UXNUXIUUFUXNNZOZUUHQUYFUUHQRZUVIUUFVJUGZUYFUUFUVIXEUGZUYHVEUYFUYEUYIUXIUY
+      EVAZUUFQUVIXFSUYFUUFUVIUYFUUFUYFUYEUUFMNZUYJUUFUVIXGSZXHUYFUVIUXIUXJUYEUY
+      CTXHXIVIUYFUYGUYHUYFUYGOZUVMUYHUYFUVMUYGUXIUVMUYEUXHUVMVAZTTUYMUUFUVLNZUV
+      MUYHXJUYMUYOUYKUYGUYFUYKUYGUYLTUYFUYGVAUYOUYKUYGOVBUYMUUEUYGGUUFMUUAUUFRZ
+      UUDUUHQUYPUUCUUGHUYPUUAUUFUUBUYPVRVTVTWKXAVSWRUVKUYHUCUUFUVLUVJUUFUVIVJXK
+      WOSYDXLXMXNXOUXIUXKUWCRZBMUTZUXQUXIUXMUYRUYDUXIUXKMNZUXMUYRVBZUXIUWKYOUXJ
+      USUYSUXIUWKYOUXJUXHUWKUVMUVHUWKUXGUWNTTUXHYOUVMUVHYOUXGUWOTTZUYCWFCDEUJUV
+      IWGSUYSUXBUYTUXCUXAUYTAUXKMUWPUXKRZUWRUXMUWTUYRVUBUWQUXLQUWPUXKHWHWKVUBUW
+      SUYQBMUWPUXKUWCWLWMWNWOWPSVIUXIUYQUXQBMUXIUWBMNZOZUYQUXQVUDUYQOZIUWBUXPVU
+      EYRUWCRZIUWBRZVUEUURYRUWCVUDUUSUYQUXIUUSVUCUXHUUSUVMUVHUUSUXGUWGTTTTVUEYO
+      UXJUUQUVIVLPNZUSZUYQUWCUVBNVEZOZOUWDVUEVUIVUKVUEYOUXJVUHVUDYOUYQUXIYOVUCV
+      UATTVUDUXJUYQUXIUXJVUCUYCTTZVUEUVIXPNZUUQXPNZUVIUUQVJUGZUSVUHVUEVUMVUNVUO
+      VUEUVIVULXQVUEUUQVUDUVFUYQUXIUVFVUCUXHUVFUVMUVHUVFUXGUWATTTTXQVUEUVMVUOVU
+      DUVMUYQUXIUVMVUCUYNTTVUEUVRUVMVUOXJVUDUVRUYQUXIUVRVUCUXHUVRUVMUVHUVRUXGUX
+      FTTTTUVKVUOUCUUQUVLUVJUUQUVIVJXKWOSYDWFUVIUUQXRXSWFVUEUYQVUJVUDUYQVAZVUEV
+      UCVUJVUDVUCUYQUXIVUCVATZUWBVDSVGVGCDEUWCUUQUVIXTSYAVUEYPVUCOVUFVUGVBVUEYP
+      VUCVUDYPUYQUXIYPVUCUXHYPUVMUVHYPUXGUWFTTTTVUQVGIUWBYBSVIVUEUXPUWCJPZUWBVU
+      EUXKUWCJVUPVTVUEVUCVURUWBRZVUQLSYCYEXLYFYDWFVGUUNUXRGUVIMUXSUUEUXMUUKUXOU
+      UMUXQUYAUXSUUIFUUJUXNUUAUVIQUPYMYGUXSUULUXPIUXSUUCUXKJUXTVTWAYHWBSXLYFYDX
+      LYFYDXLYQUUNYTGMYQUUAMNZOZUUNYTVVAUUNOZUUCUWCRZBMUTZYTVVBUUEVVDVVBUUEUUKU
+      UMVVAUUNVAZYIVVBUUCMNZUUEVVDVBZVVBUWKYOVUTUSVVFVVBUWKYOVUTVVBUWLUWKUWLVVB
+      WDVSUWMSVVAYOUUNYQYOVUTUVDTTZVVAVUTUUNYQVUTVATZWFCDEUJUUAWGSVVFUXBVVGUXCU
+      XAVVGAUUCMUWPUUCRZUWRUUEUWTVVDVVJUWQUUDQUWPUUCHWHWKVVJUWSVVCBMUWPUUCUWCWL
+      WMWNWOWPSVIVVBVVCYTBMVVBVUCOZVVCYTVVKVVCOZEUUCYRYSVVLYOVUTOEUUCYSUGVVLYOV
+      UTVVKYOVVCVVBYOVUCVVHTTVVKVUTVVCVVBVUTVUCVVITTVGCDEUUAYJSVVLUUCUWCYRVVKVV
+      CVAZVVLIUWBUDVVLIVURUWBVVLIUULVURVVKUUMVVCVVBUUMVUCVVBUUEUUKUUMVVEYKTTVVL
+      UUCUWCJVVMVTYCVVLVUCVUSVVKVUCVVCVVBVUCVATLSYCVTYEYLXLYFYDXLYFYN $.
+  $}
+
+  ${
+    $d a b c i j k l m n p q r u v x y z $.
+    $d j k l m n p q r u v x y T $.
+    $( The function defined by a lambda term ` T ` is the partial function
+       that runs the complete development ~ df-lcd on ` ( T LApp ( LNum `` n )
+       ) ` until a Church numeral appears, tested with ~ primrecisn , and
+       decodes it with ~ primrecdec .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lamfnrun $p |- ( T e. NN0 -> ( LamFn ` T ) = { <. n , m >. | ( ( n e.
+        NN0 /\ m e. NN0 ) /\ E. k e. NN0 ( ( ( a e. NN0 |-> if ( ( LNum ` ( ( b
+        e. NN0 |-> ( ( c e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( NC2nd ` c ) ) | (
+        ( z e. NN0 |-> if ( ( LNum ` ( NC2nd ` z ) ) = ( NC1st ` z ) , 0 , 1 )
+        ) ` ( ( NC1st ` c ) NCPair i ) ) = 0 } u. { ( NC2nd ` c ) } ) , RR , <
+        ) ) ` ( b NCPair b ) ) ) ` a ) ) = a , 0 , 1 ) ) ` ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { ( ( r e. NN0 |-> ( T LApp (
+        LNum ` r ) ) ) ` n ) } ) ) ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) ( ( a e.
+        NN0 |-> if ( ( LNum ` ( ( b e. NN0 |-> ( ( c e. NN0 |-> inf ( ( { i e.
+        ( 0 ..^ ( NC2nd ` c ) ) | ( ( z e. NN0 |-> if ( ( LNum ` ( NC2nd ` z )
+        ) = ( NC1st ` z ) , 0 , 1 ) ) ` ( ( NC1st ` c ) NCPair i ) ) = 0 } u. {
+        ( NC2nd ` c ) } ) , RR , < ) ) ` ( b NCPair b ) ) ) ` a ) ) = a , 0 , 1
+        ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { ( (
+        r e. NN0 |-> ( T LApp ( LNum ` r ) ) ) ` n ) } ) ) ` j ) ) =/= 0 /\ m =
+        ( ( b e. NN0 |-> ( ( c e. NN0 |-> inf ( ( { i e. ( 0 ..^ ( NC2nd ` c )
+        ) | ( ( z e. NN0 |-> if ( ( LNum ` ( NC2nd ` z ) ) = ( NC1st ` z ) , 0
+        , 1 ) ) ` ( ( NC1st ` c ) NCPair i ) ) = 0 } u. { ( NC2nd ` c ) } ) ,
+        RR , < ) ) ` ( b NCPair b ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> (
+        LCd ` u ) ) , ( NN0 X. { ( ( r e. NN0 |-> ( T LApp ( LNum ` r ) ) ) ` n
+        ) } ) ) ` k ) ) ) ) } ) $=
+      ( cn0 wcel cfv cv wa clnum cc0 vx vy clamfn clapp co clbeta crtcl wbr cvv
+      clcdev cmpo cmpt csn cxp cseq cncpair cnc1st cnc2nd wceq c1 cif cfzo crab
+      copab cun cr clt cinf wne wral wrex lamfnval eqid id fveq2d oveq2d simprl
+      w3a ovex a1i fvmptd3 breq1d adantr lnumcl syl jca lappcl2 eqeltrd lnumisn
+      wb simprr lnumdec lamrunlem bitr3d pm5.32da opabbidv eqtrd ) DNOZDUCPIQZN
+      OZHQZNOZRZDWSSPZUDUEZXASPZUFUGPZUHZRZIHVDXCGQZCBUIUICQUJPUKNWSJNDJQZSPZUD
+      UEZULZPZUMUNTUOZPZKNKQZLNLQZXSUPUEMNMQZUQPEQUPUEANAQZURPSPYAUQPUSTUTVAULP
+      TUSETXTURPZVBUEVCYBUMVEVFVGVHULPULZPSPXRUSTUTVAULZPTUSFQXPPYDPTVIFTXJVBUE
+      VJXAXQYCPUSVRGNVKZRZIHVDDHIVLWRXIYFIHWRXCXHYEWRXCRZXOXFXGUHZXHYEYGXOXEXFX
+      GYGJWSXMXENXNUIXNVMXKWSUSZXLXDDUDYIXKWSSYIVNVOVPWRWTXBVQZXEUIOYGDXDUDVSVT
+      WAZWBYGXONOZXBRYHYEWJYGYLXBYGXOXENYKYGWRXDNOZRXENOYGWRYMWRWRXCWRVNWCYGWTY
+      MYJWSWDWEWFDXDWGWEWHWRWTXBWKWFUAUBBCXOFGYDXAYCUBAEUAQKLMWIAEUBQLMWLWMWEWN
+      WOWPWQ $.
+  $}
+
+  ${
+    $d a b c i j k l m n p q r u v x y z $.
+    $d j k l m n p q r u v x y T $.
+    $( The function defined by a lambda term is partial recursive, by ~
+       lamfnrun and ~ primrecrun .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lamfnpartrec $p |- ( T e. NN0 -> ( LamFn ` T ) e. PartRec ) $=
+      ( vn vr vb vc vi vz cn0 wcel cfv cv wa clnum co cmpt cc0 cprimrec a1i jca
+      wceq vm vk vu vv va vj clamfn cvv clcdev cmpo csn cxp cseq cncpair cnc1st
+      clapp cnc2nd c1 cif cfzo crab cun cr clt cinf wne wral w3a copab cpartrec
+      wrex lamfnrun primreclcd primrecisn primrecmptid primreclnum primrecmptco
+      primrecmptconst syl primrecmptlapp primrecdec primrecrun eqeltrd ) AHIZAU
+      GJBKZHIUAKZHILUBKZUCUDUHUHUCKUIJUJHWECHACKZMJZUPNOZJUKULPUMZJZUEHUEKZDHDK
+      ZWNUNNEHEKZUOJFKUNNGHGKZUQJMJWPUOJTPURUSOJPTFPWOUQJZUTNVAWQUKVBVCVDVEOJOZ
+      JMJWMTPURUSOZJPTUFKWKJWSJPVFUFPWGUTNVGWFWLWRJTVHUBHVKLBUAVIZVJGUDUCAFUFUB
+      UABCUEDEVLWDUIQIZWSQIZLZWJQIZWRQIZLZLWTVJIWDXCXFWDXAXBXAWDVMRXBWDGFUEDEVN
+      RSWDXDXEWDCHAOQIZCHWIOQIZLXDWDXGXHCAVRWDCHWHOQIZMQIZLXHWDXIXJXIWDCVORXJWD
+      VPRSCWHMVQVSSCAWIVTVSXEWDGFDEWARSSUDUCUIUFUBUABWSWJWRWBVSWC $.
+  $}
+
+  ${
+    $d f t $.
+    $( Every lambda definable function is partial recursive.  This is one
+       half of the equivalence of lambda definability and partial
+       recursiveness; the other half is ~ primrecsslamdef for the primitive
+       recursive functions.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lamdefsspartrec $p |- LamDef C_ PartRec $=
+      ( vf clamdef cpartrec wcel clamfn cfv wceq cn0 wrex ellamdef lamfnpartrec
+      vt cv eleq1 syl5ibrcom rexlimiv sylbi ssriv ) ABCAMZBDSLMZEFZGZLHISCDZLSJ
+      UBUCLHTHDUCUBUACDTKSUACNOPQR $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

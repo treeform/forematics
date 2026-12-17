@@ -194962,6 +194962,78 @@ $)
       HFWRXNXOXAWFXPWGWHXQXSTWAXMIWIXRWSNVMWJUSXDWLWM $.
   $}
 
+  ${
+    $d k A $.
+    $d k F $.
+    $d k ph $.
+    cvggeo.1 $e |- ( ph -> A e. CC ) $.
+    cvggeo.2 $e |- ( ph -> ( abs ` A ) < 1 ) $.
+    cvggeo.3 $e |- ( ( ph /\ k e. NN0 ) -> ( F ` k ) = ( A ^ k ) ) $.
+    $( A geometric series with ratio of absolute value less than one
+       converges.  Compare ~ geolim .  Ported from theorem
+       "summable__geometric__of__norm__lt__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Normed).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cvggeo $p |- ( ph -> seq 0 ( + , F ) e. dom ~~> ) $=
+      ( caddc cc0 cseq c1 cmin co cdiv cli wbr cdm wcel geolim climrel releldmi
+      syl ) AHDIJZKKBLMNMZOPUCOQRABCDEFGSUCUDOTUAUB $.
+  $}
+
+  ${
+    $d k n $.
+    $d k A $.
+    $d k F $.
+    $d k V $.
+    $d k ph $.
+    $d n F $.
+    cvggeob.1 $e |- ( ph -> A e. CC ) $.
+    cvggeob.2 $e |- ( ph -> F e. V ) $.
+    cvggeob.3 $e |- ( ( ph /\ k e. NN0 ) -> ( F ` k ) = ( A ^ k ) ) $.
+    $( A geometric series converges exactly when its ratio has absolute
+       value less than one.  Compare ~ cvggeo .  Ported from theorem
+       "summable__geometric__iff__norm__lt__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Normed).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cvggeob $p |- ( ph -> ( seq 0 ( + , F ) e. dom ~~> <-> ( abs ` A ) < 1
+        ) ) $=
+      ( vn cc0 wcel cabs cfv c1 wbr wa cle cn0 adantr adantlr caddc cli cdm clt
+      cseq wn cv cmpt nn0uz cz 0z a1i 1red cvv simpr cc co expcld eqeltrd serf0
+      cexp nn0ex mptex eqid wceq fveq2d abscld fvmptd3 climabs ad3antrrr simplr
+      cr fveq2 expge1d absexpd breqtrrd climlec2 abs0 breqtrdi 0lt1 0red ltnled
+      eqtrd mpbid pm2.65da mpbird cvggeo impbida ) AUADJUEUBUCKZBLMZNUDOZAWIPZW
+      KNWJQOZUFWLWMNJQOZWLWMPZNJLMZJQWONWPCIRIUGZDMZLMZUHZJRUIWLJUJKZWMXAWLUKUL
+      ZSZWOUMZWOJCDWTJUNRUIWLDJUBOWMWLCDJERUIXBADEKWIGSAWIUOACUGZRKZXEDMZUPKZWI
+      AXFPZXGBXEVAUQZUPHXIBXEABUPKZXFFSAXFUOURUSTZUTSWTUNKWOIRWSVBVCULXCWLXFXHW
+      MXLTZWOXFPZIXEWSXGLMZRWTVLWTVDWQXEVEWRXGLWQXEDVMVFWOXFUOZXNXGXMVGZVHZVIXN
+      XEWTMZXOVLXRXQUSXNNWJXEVAUQZXSQXNWJXEXNBAXKWIWMXFFVJZVGXPWLWMXFVKVNXNXSXJ
+      LMZXTXNXSXOYBXRXNXGXJLWLXFXGXJVEZWMAXFYCWIHTTVFWCXNBXEYAXPVOWCVPVQVRVSWOJ
+      NUDOZWNUFYDWOVTULWOJNWOWAXDWBWDWEWLWJNWLBAXKWIFSVGWLUMWBWFAWKPBCDAXKWKFSA
+      WKUOAXFYCWKHTWGWH $.
+  $}
+
+  ${
+    $( The geometric series 1 + 1/2 + 1/4 + ... sums to 2.  Compare ~
+       geoihalfsum .  Ported from theorem "tsum__geometric__two" in Lean's
+       Mathlib (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumgeohalf $p |- sum_ k e. NN0 ( ( 1 / 2 ) ^ k ) = 2 $=
+      ( cn0 c1 c2 cdiv co cv cexp csu cmin cc wcel cabs cfv clt wbr wceq halfcn
+      cc0 mp2an cle halfge0 halfre absidi halflt1 eqbrtri geoisum 1mhlfehlf wne
+      ax-mp oveq2i 2cn 2ne0 recrec 3eqtri ) BCDEFZAGHFAIZCCUPJFZEFZCUPEFZDUPKLU
+      PMNZCOPUQUSQRVAUPCOSUPUAPVAUPQUBUPUCUDUJUEUFUPAUGTURUPCEUHUKDKLDSUIUTDQUL
+      UMDUNTUO $.
+  $}
+
   $( The recurring decimal 0.999..., which is defined as the infinite sum 0.9 +
      0.09 + 0.009 + ... i.e. ` 9 / 1 0 ^ 1 + 9 / 1 0 ^ 2 + 9 / 1 0 ^ 3 `
      ` + ... ` , is exactly equal to 1, according to ZF set theory.

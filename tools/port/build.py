@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 MMCHECK = os.environ.get("MMCHECK", "/tmp/mmcheck")
 sys.path.insert(0, HERE)
-from port import Db
+from port import Db, anchorEnd
 import importlib
 
 ANCHOR = sys.argv[1]
@@ -33,10 +33,10 @@ MARKS = {
 }
 
 MARK = MARKS[getattr(MODULE, "AUTHOR", "fable")]
+# A module may name another Lean library, such as "Lean's Foundation library".
+LIBRARY = getattr(MODULE, "LIBRARY", "Lean's Mathlib")
 lines = open(SOURCE, encoding="utf-8").read().split("\n")
-k = next(i for i, l in enumerate(lines) if l.strip().startswith(ANCHOR + " $p"))
-while lines[k] != "  $}":
-    k += 1
+k = anchorEnd(lines, ANCHOR)
 prefix = lines[:k + 1]
 blocks = []
 for theorem in ALL:
@@ -48,7 +48,7 @@ for theorem in ALL:
     if theorem["lean"]:
         text = (
             f"{theorem['text']}  Ported from theorem \"{theorem['lean']}\" "
-            f"in Lean's Mathlib ({module}).  {MARK}"
+            f"in {LIBRARY} ({module}).  {MARK}"
         )
     comment = textwrap.wrap(
         "$( " + text + " $)", 72, break_long_words=False,

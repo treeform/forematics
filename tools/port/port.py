@@ -5,6 +5,27 @@ import sys
 SYNTAX = ("wff", "class", "setvar")
 
 
+def anchorEnd(lines, anchor):
+    """Returns the index of the last line of the anchor's block or header.
+
+    The anchor is the label of a `$p` or `$a` statement, or `sec:Title` for
+    the header comment of a section with that exact title.
+    """
+    if anchor.startswith("sec:"):
+        title = "  " + anchor[4:]
+        k = next(i for i, l in enumerate(lines) if l == title)
+        while lines[k] != "$)":
+            k += 1
+        return k
+    k = next(
+        i for i, l in enumerate(lines)
+        if l.strip().startswith((anchor + " $p", anchor + " $a"))
+    )
+    while lines[k] != "  $}":
+        k += 1
+    return k
+
+
 class Db:
     def __init__(self, text):
         text = re.sub(r"\$\(.*?\$\)", " ", text, flags=re.S)

@@ -570841,6 +570841,74 @@ $)
 $( End $[ set-graphth.mm $] $)
 
 
+$(
+###############################################################################
+  FIRST-ORDER ARITHMETIC AND INCOMPLETENESS
+###############################################################################
+
+  This part works towards Goedel's incompleteness theorems for first-order
+  arithmetic.  It follows the route of the Foundation library for Lean
+  (FormalizedFormalLogic/Foundation):  terms and formulas of the language of
+  ordered rings are coded as nonnegative integers, provability is a set of
+  such codes, and the theorems are stated for theories given as sets of codes.
+
+  AI generated:  the definitions, statements, proofs and descriptions in this
+  part were written by Claude AI models, not by a human.  Every proof was
+  machine checked by Forematics, metamath.exe and mmverify.py.
+$)
+
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Coding of syntax by nonnegative integers
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Pairing of nonnegative integers
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c NPair $.
+
+  $( Extend class notation with the pairing function on the nonnegative
+     integers. $)
+  cnpair $a class NPair $.
+
+  ${
+    $d x y $.
+    $( Define a pairing function on the nonnegative integers.  It is the
+       polynomial of ~ nn0opth2 , which shows that it is one-to-one.  It is
+       not onto.  Codes of terms and formulas are built from it.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable 5.2
+       AI, 16-Dec-2026.) $)
+    df-npair $a |- NPair = ( x e. NN0 , y e. NN0
+                           |-> ( ( ( x + y ) x. ( x + y ) ) + y ) ) $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Recursion over smaller nonnegative integers
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Abstract provability
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  The incompleteness theorems and Loeb's theorem, derived for any set of
+  sentences with an implication, a falsity and a provability operator that
+  satisfy the Hilbert-Bernays-Loeb derivability conditions.  Compare
+  ~ bj-babygodel , which states the same argument with a connective on wffs.
+$)
+
+
 $( Begin $[ set-guidesetc.mm $] $)
 $(
 ###############################################################################
@@ -587169,6 +587237,9 @@ htmldef "IterComp" as 'IterComp';
 htmldef "Ack" as 'Ack';
  althtmldef "Ack" as 'Ack';
  latexdef "Ack" as "\mathrm{Ack}";
+htmldef "NPair" as 'NPair';
+ althtmldef "NPair" as 'NPair';
+ latexdef "NPair" as "\mathrm{NPair}";
 /* Elementary geometry (extension)  */
 htmldef "LineM" as 'LineM';
  althtmldef "LineM" as 'Line<sub>M</sub>';

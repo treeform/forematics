@@ -6,13 +6,12 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
-from port import Db
+from port import Db, anchorEnd
 src = open(os.environ.get("SRC", os.path.join(REPO, "mm", "set.mm")), encoding="utf-8").read()
 lines = src.split("\n")
 anchor = os.environ.get("ANCHOR")
 if anchor:
-    k = next(i for i, l in enumerate(lines) if l.strip().startswith(anchor + " $p"))
-    while lines[k] != "  $}": k += 1
+    k = anchorEnd(lines, anchor)
 else:
     k = next(i for i, l in enumerate(lines) if "Subset order structures" in l) - 2
 t = time.time()

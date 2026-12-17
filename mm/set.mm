@@ -456103,6 +456103,351 @@ $)
   $}
 
   ${
+    $d z A $.
+    $d z N $.
+    $( The coefficients of a constant polynomial.  Compare ~ coe1term and ~
+       coe1sclfv .  Ported from theorem "Polynomial.coeff__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coeconst $p |- ( ( A e. CC /\ N e. NN0 ) -> ( ( coeff ` ( CC X. { A } )
+        ) ` N ) = if ( N = 0 , A , 0 ) ) $=
+      ( vz cc wcel cn0 wa cv cc0 cexp co cmul cmpt ccoe cfv csn cxp wceq simpr
+      c1 cif exp0 oveq2d simpl adantr mulridd eqtrd mpteq2dva fconstmpt eqtr4di
+      syl fveq2d fveq1d 0nn0 a1i eqid coe1term syl3anc eqtr3d ) ADEZBFEZGZBCDAC
+      HZIJKZLKZMZNOZOZBDAPQZNOZOBIRAIUAZVBBVGVJVBVFVINVBVFCDAMVIVBCDVEAVBVCDEZG
+      ZVEATLKAVMVDTALVMVLVDTRVBVLSVCUBUKUCVMAVBUTVLUTVAUDZUEUFUGUHCDAUIUJULUMVB
+      UTIFEZVAVHVKRVNVOVBUNUOUTVASCAVFBIVFUPUQURUS $.
+  $}
+
+  ${
+    $( The constant coefficient of a constant polynomial is the constant.
+       Compare ~ coeconst .  Ported from theorem "Polynomial.coeff__C__zero" in
+       Lean's Mathlib (Mathlib.Algebra.Polynomial.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    coeconst0 $p |- ( A e. CC -> ( ( coeff ` ( CC X. { A } ) ) ` 0 ) = A )
+        $=
+      ( wcel cc0 csn cxp ccoe cfv wceq cif cn0 0nn0 coeconst mpan2 iftrue ax-mp
+      cc eqid eqtrdi ) APBZCPADEFGGZCCHZACIZASCJBTUBHKACLMUAUBAHCQUAACNOR $.
+  $}
+
+  ${
+    $( The coefficients of a constant polynomial at positive degrees are
+       zero.  Compare ~ coeconst .  Ported from theorem
+       "Polynomial.coeff__C__succ" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coeconstp1 $p |- ( ( A e. CC /\ N e. NN0 ) -> ( ( coeff ` ( CC X. { A }
+        ) ) ` ( N + 1 ) ) = 0 ) $=
+      ( cc wcel cn0 wa c1 caddc co csn cxp ccoe cfv cc0 wceq cif simpl cn simpr
+      syl nn0p1nn nnnn0 coeconst syl2anc wne nnne0 ifnefalse eqtrd ) ACDZBEDZFZ
+      BGHIZCAJKLMMZULNOANPZNUKUIULEDZUMUNOUIUJQUKULRDZUOUKUJUPUIUJSBUATZULUBTAU
+      LUCUDUKULNUEZUNNOUKUPURUQULUFTULNANUGTUH $.
+  $}
+
+  ${
+    $( The leading coefficient of a constant polynomial is the constant.
+       Compare ~ 0dgr and ~ coeconst0 .  Ported from theorem
+       "Polynomial.leadingCoeff__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coeconsthi $p |- ( A e. CC -> ( ( coeff ` ( CC X. { A } ) ) ` ( deg ` (
+        CC X. { A } ) ) ) = A ) $=
+      ( cc wcel csn cxp cdgr cfv ccoe cc0 0dgr fveq2d coeconst0 eqtrd ) ABCZBAD
+      EZFGZOHGZGIQGANPIQAJKALM $.
+  $}
+
+  ${
+    $d z N $.
+    $( The degree of a power of the variable is the exponent.  Compare ~
+       dgrid and ~ dgr1term .  Ported from theorem
+       "Polynomial.natDegree__X__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dgrxpw $p |- ( N e. NN0 -> ( deg ` ( z e. CC |-> ( z ^ N ) ) ) = N ) $=
+      ( cn0 wcel cc c1 cv cexp co cmul cmpt cdgr cfv simpr simpl expcld mullidd
+      wa mpteq2dva fveq2d cc0 wceq ax-1cn ax-1ne0 eqid dgr1term mp3an12 eqtr3d
+      wne ) BCDZAEFAGZBHIZJIZKZLMZAEULKZLMBUJUNUPLUJAEUMULUJUKEDZRZULURUKBUJUQN
+      UJUQOPQSTFEDFUAUIUJUOBUBUCUDAFUNBUNUEUFUGUH $.
+  $}
+
+  ${
+    $d z N $.
+    $d z M $.
+    $( The coefficients of a power of the variable.  Compare ~ coe1term and
+       ~ coeidp .  Ported from theorem "Polynomial.coeff__X__pow" in Lean's
+       Mathlib (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    coexpw $p |- ( ( N e. NN0 /\ M e. NN0 ) -> ( ( coeff ` ( z e. CC |-> (
+        z ^ N ) ) ) ` M ) = if ( M = N , 1 , 0 ) ) $=
+      ( cn0 wcel wa cc c1 cv cexp cmul cmpt ccoe cfv wceq cc0 cif simpr simpll
+      co expcld mullidd mpteq2dva fveq2d fveq1d ax-1cn coe1term mp3an1 eqtr3d
+      eqid ) CDEZBDEZFZBAGHAIZCJTZKTZLZMNZNZBAGUOLZMNZNBCOHPQZUMBURVAUMUQUTMUMA
+      GUPUOUMUNGEZFZUOVDUNCUMVCRUKULVCSUAUBUCUDUEHGEUKULUSVBOUFAHUQBCUQUJUGUHUI
+      $.
+  $}
+
+  ${
+    $( The coefficient of the variable at degree one is one.  Compare ~
+       coeidp .  Ported from theorem "Polynomial.coeff__X__one" in Lean's
+       Mathlib (Mathlib.Algebra.Polynomial.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    coeidp1 $p |- ( ( coeff ` Xp ) ` 1 ) = 1 $=
+      ( cidp ccoe cfv wceq cc0 cif cn0 wcel 1nn0 coeidp ax-mp eqid iftrue eqtri
+      c1 ) OABCCZOODZOEFZOOGHPRDIOJKQRODOLQOEMKN $.
+  $}
+
+  ${
+    $( The constant coefficient of the variable is zero.  Compare ~ coeidp .
+       Ported from theorem "Polynomial.coeff__X__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coeidp0 $p |- ( ( coeff ` Xp ) ` 0 ) = 0 $=
+      ( cc0 cidp ccoe cfv c1 wceq cif cn0 wcel 0nn0 coeidp ax-mp 0ne1 ifnefalse
+      wne eqtri ) ABCDDZAEFEAGZAAHIQRFJAKLAEORAFMAEEANLP $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y F $.
+    $d x y S $.
+    $( Multiplying a polynomial on the right by a nonzero constant does not
+       change its degree.  Compare ~ dgrmulc .  Ported from theorem
+       "Polynomial.natDegree__mul__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dgrmulc2 $p |- ( ( A e. CC /\ A =/= 0 /\ F e. ( Poly ` S ) ) -> ( deg `
+        ( F oF x. ( CC X. { A } ) ) ) = ( deg ` F ) ) $=
+      ( vx vy cc wcel cc0 wne cply cfv w3a csn cmul co cdgr cvv wf syl cv simp3
+      cxp cof cnex a1i plyf simp1 fconst6g wa wceq mulcom adantl caofcom fveq2d
+      dgrmulc eqtrd ) AFGZAHIZCBJKGZLZCFAMUBZNUCZOZPKVACVBOZPKCPKUTVCVDPUTDEFNF
+      CVAQFQGUTUDUEUTUSFFCRUQURUSUABCUFSUTUQFFVARUQURUSUGFAFUHSDTZFGETZFGUIVEVF
+      NOVFVENOUJUTVEVFUKULUMUNABCUOUP $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y G $.
+    $d x y M $.
+    $d x y N $.
+    $d x y S $.
+    dgraddl.1 $e |- M = ( deg ` F ) $.
+    dgraddl.2 $e |- N = ( deg ` G ) $.
+    $( The degree of a sum of polynomials is the degree of the first summand
+       when it is larger than the degree of the second.  Compare ~ dgradd2 .
+       Ported from theorem
+       "Polynomial.natDegree__add__eq__left__of__natDegree__lt" in Lean's
+       Mathlib (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dgraddl $p |- ( ( F e. ( Poly ` S ) /\ G e. ( Poly ` S ) /\ N < M ) ->
+        ( deg ` ( F oF + G ) ) = M ) $=
+      ( vx vy cfv wcel caddc co cdgr cc cvv wf plyf syl cv cply clt wbr w3a cof
+      cnex a1i simp1 simp2 wa wceq addcom adantl caofcom fveq2d dgradd2 syl3anc
+      simp3 eqtrd ) BAUAJZKZCUTKZEDUBUCZUDZBCLUEZMZNJCBVEMZNJZDVDVFVGNVDHIOLOBC
+      POPKVDUFUGVDVAOOBQVAVBVCUHZABRSVDVBOOCQVAVBVCUIZACRSHTZOKITZOKUJVKVLLMVLV
+      KLMUKVDVKVLULUMUNUOVDVBVAVCVHDUKVJVIVAVBVCURACBEDGFUPUQUS $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y F $.
+    $d x y S $.
+    $( Adding a constant to a polynomial does not change its degree.
+       Compare ~ dgradd2 and ~ 0dgrb .  Ported from theorem
+       "Polynomial.natDegree__add__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dgraddc $p |- ( ( F e. ( Poly ` S ) /\ A e. CC ) -> ( deg ` ( F oF + (
+        CC X. { A } ) ) ) = ( deg ` F ) ) $=
+      ( cfv wcel cc wa csn cxp caddc co cdgr cc0 simpr adantr syl cvv a1i eqtrd
+      wceq vx vy cply cof wb simpl 0dgrb mpbid oveq1d cnex plyf ffvelcdmd ofc12
+      wf 0cn fveq2d addcld eqtr4d wne fconst6g cv addcom adantl caofcom clt wbr
+      0dgr wss ssid plyconst mpan plyssc sseli cn dgrcl elnnne0 sylanbrc nngt0d
+      cn0 eqbrtrd eqid dgradd2 syl3anc pm2.61dane ) CBUCDZEZAFEZGZCFAHIZJUDZKZL
+      DZCLDZTWMMWHWMMTZGZWLMWMWOWLFMCDZAJKZHIZLDZMWOWKWRLWOWKFWPHIZWIWJKWRWOCWT
+      WIWJWOWNCWTTZWHWNNZWOWFWNXAUEWHWFWNWFWGUFZOZBCUGPUHUIWOFWPAJQFFFQEZWOUJRW
+      OFFMCWOWFFFCUNZXDBCUKZPMFEWOUORULZWHWGWNWFWGNZOZUMSUPWOWQFEWSMTWOWPAXHXJU
+      QWQVGPSXBURWHWMMUSZGZWLWICWJKZLDZWMXLWKXMLXLUAUBFJFCWIQXEXLUJRXLWFXFWHWFX
+      KXCOZXGPXLWGFFWIUNWHWGXKXIOZFAFUTPUAVAZFEUBVAZFEGXQXRJKXRXQJKTXLXQXRVBVCV
+      DUPXLWIFUCDZEZCXSEZWILDZWMVEVFXNWMTXLWGXTXPFFVHWGXTFVIAFVJVKPXLWFYAXOWEXS
+      CBVLVMPXLYBMWMVEXLWGYBMTXPAVGPXLWMXLWMVSEZXKWMVNEXLWFYCXOBCVOPWHXKNWMVPVQ
+      VRVTFWICYBWMYBWAWMWAWBWCSWD $.
+  $}
+
+  ${
+    $( Subtracting a constant from a polynomial does not change its degree.
+       Compare ~ dgraddc .  Ported from theorem "Polynomial.natDegree__sub__C"
+       in Lean's Mathlib (Mathlib.Algebra.Polynomial.Degree.Operations).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dgrsubc $p |- ( ( F e. ( Poly ` S ) /\ A e. CC ) -> ( deg ` ( F oF - (
+        CC X. { A } ) ) ) = ( deg ` F ) ) $=
+      ( cply cfv wcel cc wa csn cxp cmin cof co cdgr cmul cvv wf wceq a1i syl
+      c1 cneg caddc cnex simpl plyf simpr fconst6g ofnegsub neg1cn ofc12 oveq2d
+      syl3anc eqtr3d fveq2d mulcld dgraddc syl2anc eqtrd ) CBDEFZAGFZHZCGAIJZKL
+      MZNECGUAUBZAOMZIJZUCLZMZNEZCNEZVBVDVINVBCGVEIJVCOLMZVHMZVDVIVBGPFZGGCQZGG
+      VCQZVMVDRVNVBUDSZVBUTVOUTVAUEZBCUFTVBVAVPUTVAUGZGAGUHTGCVCPUIUMVBVLVGCVHV
+      BGVEAOPGGVQVEGFVBUJSZVSUKULUNUOVBUTVFGFVJVKRVRVBVEAVTVSUPVFBCUQURUS $.
+  $}
+
+  ${
+    $( The variable plus a constant has degree one.  Compare ~ plyremlem .
+       Ported from theorem "Polynomial.natDegree__X__add__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dgrxaddc $p |- ( A e. CC -> ( deg ` ( Xp oF + ( CC X. { A } ) ) ) = 1 )
+        $=
+      ( cc wcel cidp csn cxp caddc cof co cdgr cfv c1 cply wceq wss ssid ax-1cn
+      plyid mp2an dgraddc mpan dgrid eqtrdi ) ABCZDBAEFGHIJKZDJKZLDBMKCZUDUEUFN
+      BBOLBCUGBPQBRSABDTUAUBUC $.
+  $}
+
+  ${
+    $d z N $.
+    $d z A $.
+    $( Adding a constant to a power of the variable gives a polynomial whose
+       degree is the exponent.  Compare ~ dgrxpw and ~ dgraddc .  Ported from
+       theorem "Polynomial.natDegree__X__pow__add__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dgrxpwaddc $p |- ( ( N e. NN0 /\ A e. CC ) -> ( deg ` ( ( z e. CC |-> (
+        z ^ N ) ) oF + ( CC X. { A } ) ) ) = N ) $=
+      ( cn0 wcel cc wa cv cexp co cmpt csn cxp caddc cof cdgr cfv cply wceq syl
+      simpl wss ssid ax-1cn plypow mp3an12 simpr dgraddc syl2anc dgrxpw eqtrd
+      c1 ) CDEZBFEZGZAFAHCIJKZFBLMNOJPQZUPPQZCUOUPFRQEZUNUQURSUOUMUSUMUNUAZFFUB
+      ULFEUMUSFUCUDAFCUEUFTUMUNUGBFUPUHUIUOUMURCSUTACUJTUK $.
+  $}
+
+  ${
+    $( The variable minus a constant is not the zero polynomial.  Compare ~
+       plyremlem .  Ported from theorem "Polynomial.X__sub__C__ne__zero" in
+       Lean's Mathlib (Mathlib.Algebra.Polynomial.Degree.Operations).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsubcn0 $p |- ( A e. CC -> ( Xp oF - ( CC X. { A } ) ) =/= 0p ) $=
+      ( cc wcel cidp csn cxp cmin cof co cdgr cfv c0p wne cc0 c1 cply wceq ccnv
+      cima a1i eqid plyremlem simp2d ax-1ne0 eqnetrd dgr0 neeqtrrd wi fveq2 mpd
+      necon3d ) ABCZDBAEZFGHIZJKZLJKZMUNLMULUONUPULUOONULUNBPKCUOOQUNRNESUMQAUN
+      UNUAUBUCONMULUDTUEUPNQULUFTUGULUNLUOUPUNLQUOUPQUHULUNLJUITUKUJ $.
+  $}
+
+  ${
+    $( The variable plus a constant is not the zero polynomial.  Compare ~
+       dgrxaddc .  Ported from theorem "Polynomial.X__add__C__ne__zero" in
+       Lean's Mathlib (Mathlib.Algebra.Polynomial.Degree.Operations).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xpaddcn0 $p |- ( A e. CC -> ( Xp oF + ( CC X. { A } ) ) =/= 0p ) $=
+      ( cc wcel cidp csn cxp caddc cof co cdgr cfv c0p wne cc0 dgrxaddc ax-1ne0
+      c1 a1i eqnetrd wceq dgr0 neeqtrrd wi fveq2 necon3d mpd ) ABCZDBAEFGHIZJKZ
+      LJKZMUHLMUGUINUJUGUIQNAOQNMUGPRSUJNTUGUARUBUGUHLUIUJUHLTUIUJTUCUGUHLJUDRU
+      EUF $.
+  $}
+
+  ${
+    $( The leading coefficient of the variable minus a constant is one.
+       Compare ~ plyremlem .  Ported from theorem
+       "Polynomial.leadingCoeff__X__sub__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    coexsubchi $p |- ( A e. CC -> ( ( coeff ` ( Xp oF - ( CC X. { A } ) ) )
+        ` ( deg ` ( Xp oF - ( CC X. { A } ) ) ) ) = 1 ) $=
+      ( cc wcel cidp csn cmin co cfv ccoe c1 wceq cc0 eqid syl cn0 wfn wf ax-mp
+      mpan eqtrd cxp cof cdgr cply ccnv cima plyremlem simp2d wss ssid plyconst
+      fveq2d ax-1cn plyid mp2an coesub fveq1d coef3 ffn a1i ffnd jca nn0ex 1nn0
+      wa cvv fnfvof mpanr12 coeidp1 cif coeconst mpan2 ax-1ne0 ifnefalse eqtrdi
+      wne oveq12d 1m0e1 ) ABCZDBAEZUAZFUBZGZUCHZWCIHZHJWEHZJVSWDJWEVSWCBUDHZCWD
+      JKWCUELEUFVTKAWCWCMUGUHULVSWFJDIHZWAIHZWBGZHZJVSJWEWJVSWAWGCZWEWJKZBBUIZV
+      SWLBUJZABUKSZDWGCZWLWMWNJBCWQWOUMBUNUOZWHWIBDWAWHMZWIMZUPSNUQVSWKJWHHZJWI
+      HZFGZJVSWHOPZWIOPZVEZWKXCKZVSXDXEXDVSOBWHQZXDWQXHWRWHBDWSURROBWHUSRUTVSOB
+      WIVSWLOBWIQWPWIBWAWTURNVAVBXFOVFCJOCZXGVCVDOFWHWIVFJVGVHNVSXCJLFGJVSXAJXB
+      LFXAJKVSVIUTVSXBJLKALVJZLVSXIXBXJKVDAJVKVLJLVPXJLKVMJLALVNRVOVQVRVOTTT $.
+  $}
+
+  ${
+    $( The leading coefficient of the variable plus a constant is one.
+       Compare ~ dgrxaddc .  Ported from theorem
+       "Polynomial.leadingCoeff__X__add__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    coexaddchi $p |- ( A e. CC -> ( ( coeff ` ( Xp oF + ( CC X. { A } ) ) )
+        ` ( deg ` ( Xp oF + ( CC X. { A } ) ) ) ) = 1 ) $=
+      ( cc wcel cidp caddc co cfv ccoe c1 wceq mpan eqid syl cn0 wf coef3 ax-mp
+      wfn cc0 eqtrd csn cxp cof cdgr dgrxaddc fveq2d cply wss ssid ax-1cn plyid
+      plyconst mp2an coeadd fveq1d wa ffn a1i ffnd jca cvv nn0ex fnfvof mpanr12
+      1nn0 coeidp1 cif coeconst mpan2 ax-1ne0 ifnefalse eqtrdi oveq12d 1p0e1
+      wne ) ABCZDBAUAUBZEUCZFZUDGZVSHGZGIWAGZIVPVTIWAAUEUFVPWBIDHGZVQHGZVRFZGZI
+      VPIWAWEVPVQBUGGZCZWAWEJZBBUHZVPWHBUIZABULKZDWGCZWHWIWJIBCWMWKUJBUKUMZWCWD
+      BDVQWCLZWDLZUNKMUOVPWFIWCGZIWDGZEFZIVPWCNRZWDNRZUPZWFWSJZVPWTXAWTVPNBWCOZ
+      WTWMXDWNWCBDWOPQNBWCUQQURVPNBWDVPWHNBWDOWLWDBVQWPPMUSUTXBNVACINCZXCVBVENE
+      WCWDVAIVCVDMVPWSISEFIVPWQIWRSEWQIJVPVFURVPWRISJASVGZSVPXEWRXFJVEAIVHVIISV
+      OXFSJVJISASVKQVLVMVNVLTTT $.
+  $}
+
+  ${
     $d F x y $.  $d ph x y $.
     rnplynfin.f $e |- ( ph -> F e. ( Poly ` S ) ) $.
     rnplynfin.1 $e |- ( ph -> ( deg ` F ) =/= 0 ) $.

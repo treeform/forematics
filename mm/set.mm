@@ -873387,6 +873387,123 @@ $)
   $}
 
   ${
+    ioocls.1 $e |- J = ( topGen ` ran (,) ) $.
+    ioocls.2 $e |- ( ph -> A e. RR ) $.
+    ioocls.3 $e |- ( ph -> B e. RR ) $.
+    ioocls.4 $e |- ( ph -> A < B ) $.
+    $( The closure of a nonempty open interval of reals is the closed
+       interval with the same endpoints.  Compare ~ iccntr .  Ported from
+       theorem "closure__Ioo" in Lean's Mathlib
+       (Mathlib.Topology.Order.DenselyOrdered).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ioocls $p |- ( ph -> ( ( cls ` J ) ` ( A (,) B ) ) = ( A [,] B ) ) $=
+      ( cioo co cfv ccld wcel wss cr syl2anc a1i cuni cxr rexrd ccl cicc icccld
+      crn ctg fveq2i eleqtrrdi ioossicc uniretop unieqi eqtr4i cpr cun cle wceq
+      clsss2 wbr ltled prunioo syl3anc ctop retop eqeltri ioossre sscls lpsscls
+      clp lptioo1 sseldd lptioo2 prssd unssd eqsstrrd eqssd ) ABCIJZDUAKKZBCUBJ
+      ZAVQDLKZMVOVQNZVPVQNAVQIUDUEKZLKZVRABOMCOMVQWAMFGBCUCPDVTLEUFUGVSABCUHQVQ
+      VODOOVTRDRUIDVTEUJUKZUPPAVQVOBCULZUMZVPABSMCSMBCUNUQWDVQUOABFTZACGTZABCFG
+      HURBCUSUTAVOWCVPADVAMZVOONZVOVPNWGADVTVAEVBVCQZWHABCVDQZVODOWBVEPABCVPAVO
+      DVGKKZVPBAWGWHWKVPNWIWJVODOWBVFPZABCDEFWFHVHVIAWKVPCWLABCDEWEGHVJVIVKVLVM
+      VN $.
+  $}
+
+  ${
+    icocls.1 $e |- J = ( topGen ` ran (,) ) $.
+    icocls.2 $e |- ( ph -> A e. RR ) $.
+    icocls.3 $e |- ( ph -> B e. RR ) $.
+    icocls.4 $e |- ( ph -> A < B ) $.
+    $( The closure of a nonempty closed-below, open-above interval of reals
+       is the closed interval with the same endpoints.  Ported from theorem
+       "closure__Ico" in Lean's Mathlib
+       (Mathlib.Topology.Order.DenselyOrdered).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    icocls $p |- ( ph -> ( ( cls ` J ) ` ( A [,) B ) ) = ( A [,] B ) ) $=
+      ( cico co cfv ccld wcel wss cioo cr syl2anc a1i cuni ctop ccl cicc icccld
+      crn fveq2i eleqtrrdi icossicc uniretop unieqi eqtr4i clsss2 retop eqeltri
+      ctg ioocls iccssre sstrid ioossico clsss syl3anc eqsstrrd eqssd ) ABCIJZD
+      UAKZKZBCUBJZAVFDLKZMVCVFNZVEVFNAVFOUDUNKZLKZVGABPMZCPMZVFVJMFGBCUCQDVILEU
+      EUFVHABCUGZRVFVCDPPVISDSUHDVIEUIUJZUKQAVFBCOJZVDKZVEABCDEFGHUOADTMZVCPNVO
+      VCNZVPVENVQADVITEULUMRAVCVFPVMAVKVLVFPNFGBCUPQUQVRABCURRVCVODPVNUSUTVAVB
+      $.
+  $}
+
+  ${
+    ioccls.1 $e |- J = ( topGen ` ran (,) ) $.
+    ioccls.2 $e |- ( ph -> A e. RR ) $.
+    ioccls.3 $e |- ( ph -> B e. RR ) $.
+    ioccls.4 $e |- ( ph -> A < B ) $.
+    $( The closure of a nonempty open-below, closed-above interval of reals
+       is the closed interval with the same endpoints.  Ported from theorem
+       "closure__Ioc" in Lean's Mathlib
+       (Mathlib.Topology.Order.DenselyOrdered).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ioccls $p |- ( ph -> ( ( cls ` J ) ` ( A (,] B ) ) = ( A [,] B ) ) $=
+      ( cioc co cfv ccld wcel wss cioo cr syl2anc a1i cuni ctop ccl cicc icccld
+      crn fveq2i eleqtrrdi iocssicc uniretop unieqi eqtr4i clsss2 retop eqeltri
+      ctg ioocls iccssre sstrid ioossioc clsss syl3anc eqsstrrd eqssd ) ABCIJZD
+      UAKZKZBCUBJZAVFDLKZMVCVFNZVEVFNAVFOUDUNKZLKZVGABPMZCPMZVFVJMFGBCUCQDVILEU
+      EUFVHABCUGZRVFVCDPPVISDSUHDVIEUIUJZUKQAVFBCOJZVDKZVEABCDEFGHUOADTMZVCPNVO
+      VCNZVPVENVQADVITEULUMRAVCVFPVMAVKVLVFPNFGBCUPQUQVRABCURRVCVODPVNUSUTVAVB
+      $.
+  $}
+
+  ${
+    ioopnfcls.1 $e |- J = ( topGen ` ran (,) ) $.
+    ioopnfcls.2 $e |- ( ph -> A e. RR ) $.
+    $( The closure of an open upper ray of reals is the closed upper ray.
+       Compare ~ icopnfcld .  Ported from theorem "closure__Ioi" in Lean's
+       Mathlib (Mathlib.Topology.Order.DenselyOrdered).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ioopnfcls $p |- ( ph -> ( ( cls ` J ) ` ( A (,) +oo ) ) = ( A [,) +oo )
+        ) $=
+      ( cpnf cioo co ccl cfv cico ccld wcel wss cr a1i cuni syl2anc cxr ctop
+      crn ctg icopnfcld fveq2i eleqtrrdi ioossico uniretop unieqi eqtr4i clsss2
+      syl csn cun clt wbr wceq rexrd pnfxr ltpnfd snunioo syl3anc retop eqeltri
+      clp ioossre lpsscls lptioo1 sseldd snssd sscls unssd eqsstrrd eqssd ) ABF
+      GHZCIJJZBFKHZAVPCLJZMVNVPNZVOVPNAVPGUAUBJZLJZVQABOMVPVTMEBUCUKCVSLDUDUEVR
+      ABFUFPVPVNCOOVSQCQUGCVSDUHUIZUJRAVPBULZVNUMZVOABSMFSMZBFUNUOWCVPUPABEUQWD
+      AURPZABEUSZBFUTVAAWBVNVOABVOAVNCVDJJZVOBACTMZVNONZWGVONWHACVSTDVBVCPZWIAB
+      FVEPZVNCOWAVFRABFCDEWEWFVGVHVIAWHWIVNVONWJWKVNCOWAVJRVKVLVM $.
+  $}
+
+  ${
+    mnfioocls.1 $e |- J = ( topGen ` ran (,) ) $.
+    mnfioocls.2 $e |- ( ph -> A e. RR ) $.
+    $( The closure of an open lower ray of reals is the closed lower ray.
+       Compare ~ iocmnfcld .  Ported from theorem "closure__Iio" in Lean's
+       Mathlib (Mathlib.Topology.Order.DenselyOrdered).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mnfioocls $p |- ( ph -> ( ( cls ` J ) ` ( -oo (,) A ) ) = ( -oo (,] A )
+        ) $=
+      ( cmnf cioo co ccl cfv cioc ccld wcel wss cr a1i cuni syl2anc cxr ctop
+      crn ctg iocmnfcld fveq2i eleqtrrdi ioossioc uniretop unieqi eqtr4i clsss2
+      syl csn cun clt wbr wceq mnfxr rexrd mnfltd ioounsn syl3anc retop eqeltri
+      ioossre sscls clp lpsscls lptioo2 sseldd snssd unssd eqsstrrd eqssd ) AFB
+      GHZCIJJZFBKHZAVPCLJZMVNVPNZVOVPNAVPGUAUBJZLJZVQABOMVPVTMEBUCUKCVSLDUDUEVR
+      AFBUFPVPVNCOOVSQCQUGCVSDUHUIZUJRAVPVNBULZUMZVOAFSMZBSMFBUNUOWCVPUPWDAUQPZ
+      ABEURABEUSZFBUTVAAVNWBVOACTMZVNONZVNVONWGACVSTDVBVCPZWHAFBVDPZVNCOWAVERAB
+      VOAVNCVFJJZVOBAWGWHWKVONWIWJVNCOWAVGRAFBCDWEEWFVHVIVJVKVLVM $.
+  $}
+
+  ${
     $d A x $.  $d ph x $.
     limcmptdm.f $e |- F = ( x e. A |-> B ) $.
     limcmptdm.b $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.

@@ -79000,6 +79000,57 @@ $)
     $}
   $}
 
+  ${
+    $( An ordinal is less than or equal to another iff it is equal to it or
+       its successor is less than or equal to it.  Compare ~ onsseleq and ~
+       ordelsuc .  Ported from theorem "Order.le__iff__eq__or__succ__le" in
+       Lean's Mathlib (Mathlib.Order.SuccPred.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    onsseqsucss $p |- ( ( A e. On /\ B e. On ) -> ( A C_ B <-> ( A = B \/
+        suc A C_ B ) ) ) $=
+      ( con0 wcel wa wss csuc wceq wo onsseleq word wb simpl simpr syl ordelsuc
+      eloni syl2anc orbi1d bitrd orcom bitrdi ) ACDZBCDZEZABFZAGBFZABHZIZUHUGIU
+      EUFABDZUHIUIABJUEUJUGUHUEUCBKZUJUGLUCUDMUEUDUKUCUDNBQOABCPRSTUGUHUAUB $.
+  $}
+
+  ${
+    $( An ordinal lies between an ordinal and its successor iff it is one of
+       the two.  Compare ~ onnbtwn and ~ onsseqsucss .  Ported from theorem
+       "Order.le__and__le__succ__iff" in Lean's Mathlib
+       (Mathlib.Order.SuccPred.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    onsssucbtwn $p |- ( ( A e. On /\ B e. On ) -> ( ( A C_ B /\ B C_ suc A
+        ) <-> ( B = A \/ B = suc A ) ) ) $=
+      ( con0 wcel wa wss csuc wceq wo onsseqsucss anbi1d eqimss2 sssucid sstrdi
+      andir pm4.71i eqss orbi12i eqcom bitr3i bitri bitrdi ) ACDBCDEZABFZBAGZFZ
+      EABHZUEBFZIZUFEZBAHZBUEHZIZUCUDUIUFABJKUJUGUFEZUHUFEZIZUMUGUHUFOUPUGUEBHZ
+      IUMUGUNUQUOUGUFUGBAUEBALAMNPUEBQRUGUKUQULABSUEBSRTUAUB $.
+  $}
+
+  ${
+    $( The intersection (minimum) of two ordinals is less than or equal to a
+       class iff one of them is.  Compare ~ ordssun and ~ ordelinel .  Ported
+       from theorem "min__le__iff" in Lean's Mathlib
+       (Mathlib.Order.Defs.LinearOrder).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ordinss $p |- ( ( Ord A /\ Ord B ) -> ( ( A i^i B ) C_ C <-> ( A C_ C
+        \/ B C_ C ) ) ) $=
+      ( word wa cin wss wo wi ordtri2or2 dfss2 biimpi sseq1d biimpd orc sseqin2
+      wceq syl6 olc jaoi syl inss a1i impbid ) ADBDEZABFZCGZACGZBCGZHZUEABGZBAG
+      ZHUGUJIZABJUKUMULUKUGUHUJUKUGUHUKUFACUKUFAQABKLMNUHUIORULUGUIUJULUGUIULUF
+      BCULUFBQBAPLMNUIUHSRTUAUJUGIUEABCUBUCUD $.
+  $}
+
   $( A successor is not a limit ordinal.  (Contributed by NM, 25-Mar-1995.)
      (Proof shortened by Andrew Salmon, 27-Aug-2011.) $)
   nlimsucg $p |- ( A e. V -> -. Lim suc A ) $=

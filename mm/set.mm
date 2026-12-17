@@ -288964,6 +288964,30 @@ $)
   $}
 
   ${
+    $d x y G $.
+    $d x y X $.
+    $d x y .+ $.
+    $d x y S $.
+    ablnmz.x $e |- X = ( Base ` G ) $.
+    ablnmz.p $e |- .+ = ( +g ` G ) $.
+    ablnmz.n $e |- N = { x e. X | A. y e. X ( ( x .+ y ) e. S <-> ( y .+ x ) e.
+      S ) } $.
+    $( In an abelian group, the normalizer of every set is the whole group.
+       Compare ~ ablnsg .  Ported from theorem "CommGroup.normalizer__eq__top"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Subgroup.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ablnmz $p |- ( G e. Abel -> N = X ) $=
+      ( cabl wcel cv co wb wral crab wceq wa ablcom 3expb eleq1d rabid2 eqtr4di
+      ralrimivva sylibr eqcomd ) EKLZGFUHGAMZBMZCNZDLUJUICNZDLOZBGPZAGQZFUHUNAG
+      PGUORUHUMABGGUHUIGLZUJGLZSSUKULDUHUPUQUKULRGCEUIUJHITUAUBUEUNAGUCUFJUDUG
+      $.
+  $}
+
+  ${
     odadd1.1 $e |- O = ( od ` G ) $.
     odadd1.2 $e |- X = ( Base ` G ) $.
     odadd1.3 $e |- .+ = ( +g ` G ) $.

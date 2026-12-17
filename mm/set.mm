@@ -382529,6 +382529,156 @@ $)
   $}
 
   ${
+    $d x F $.
+    $d x G $.
+    $d x J $.
+    $d x X $.
+    $d x Y $.
+    $d x Z $.
+    $( A quotient of a quotient topology is the quotient topology of the
+       composite map.  Compare ~ qtopcn .  Ported from theorem
+       "coinduced__compose" in Lean's Mathlib (Mathlib.Topology.Order).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    qtopco $p |- ( ( J e. ( TopOn ` X ) /\ F : X -onto-> Y /\ G : Y -onto->
+        Z ) -> ( ( J qTop F ) qTop G ) = ( J qTop ( G o. F ) ) ) $=
+      ( vx ctopon cfv wcel wfo cqtop co ccom ccnv cima wa wb elqtop3 syl2anc cv
+      w3a wss simp1 simp2 cdm cnvimass wf wceq simp3 fof syl sseqtrid biantrurd
+      fdm bitr4d cnvco imaeq1i imaco eqtri eleq1i bitr4di anbi2d qtoptopon foco
+      3bitr4d eqrdv ) CDHIJZDEAKZEFBKZUBZGCALMZBLMZCBANZLMZVKGUAZFUCZBOZVPPZVLJ
+      ZQZVQVNOZVPPZCJZQZVPVMJZVPVOJZVKVTWDVQVKVTAOZVSPZCJZWDVKVTVSEUCZWJQZWJVKV
+      HVIVTWLRVHVIVJUDZVHVIVJUEZVSACDESTVKWKWJVKBUFZVSEBVPUGVKEFBUHZWOEUIVKVJWP
+      VHVIVJUJZEFBUKULEFBUOULUMUNUPWCWICWCWHVRNZVPPWIWBWRVPBAUQURWHVRVPUSUTVAVB
+      VCVKVLEHIJZVJWFWARVKVHVIWSWMWNACDEVDTWQVPBVLEFSTVKVHDFVNKZWGWERWMVKVJVIWT
+      WQWNDEFBAVETVPVNCDFSTVFVG $.
+  $}
+
+  ${
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $d x Y $.
+    $( A finer topology has a finer quotient topology.  Ported from theorem
+       "coinduced__mono" in Lean's Mathlib (Mathlib.Topology.Order).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    qtopss2 $p |- ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` X ) /\ F : X
+        -onto-> Y ) -> ( K C_ J -> ( K qTop F ) C_ ( J qTop F ) ) ) $=
+      ( vx ctopon cfv wcel wfo w3a wss cqtop co wa cv ccnv wb elqtop3 syl2anc
+      cima wi simpr ssel syl anim2d simpl2 simpl3 simpl1 3imtr4d ssrdv ex ) BDG
+      HZIZCUMIZDEAJZKZCBLZCAMNZBAMNZLUQUROZFUSUTVAFPZELZAQVBUAZCIZOZVCVDBIZOZVB
+      USIZVBUTIZVAVEVGVCVAURVEVGUBUQURUCCBVDUDUEUFVAUOUPVIVFRUNUOUPURUGUNUOUPUR
+      UHZVBACDESTVAUNUPVJVHRUNUOUPURUIVKVBABDESTUJUKUL $.
+  $}
+
+  ${
+    $d x F $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $( The quotient of a discrete topology is discrete.  Ported from theorem
+       "coinduced__bot" in Lean's Mathlib (Mathlib.Topology.Order).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    qtopdis $p |- ( ( X e. V /\ F : X -onto-> Y ) -> ( ~P X qTop F ) = ~P Y
+        ) $=
+      ( vx wcel wfo wa cpw cqtop co cv wss ccnv cima ctopon cfv wb simpl syl wf
+      distopon elqtop3 syl2anc cdm cnvimass wceq fof fdm sseqtrid elpw2g mpbird
+      simpr biantrud bitr4d velpw bitr4di eqrdv ) CBFZCDAGZHZECIZAJKZDIZVAELZVC
+      FZVEDMZVEVDFVAVFVGANVEOZVBFZHZVGVAVBCPQFZUTVFVJRVAUSVKUSUTSZCBUBTUSUTUMZV
+      EAVBCDUCUDVAVIVGVAVIVHCMZVAAUEZVHCAVEUFVACDAUAZVOCUGVAUTVPVMCDAUHTCDAUITU
+      JVAUSVIVNRVLVHCBUKTULUNUOEDUPUQUR $.
+  $}
+
+  ${
+    $( A surjection is continuous if and only if the quotient topology is
+       finer than the target topology.  Compare ~ qtopss .  Ported from theorem
+       "continuous__iff__coinduced__le" in Lean's Mathlib
+       (Mathlib.Topology.Order).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qtopssb $p |- ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) /\ F : X
+        -onto-> Y ) -> ( F e. ( J Cn K ) <-> K C_ ( J qTop F ) ) ) $=
+      ( ctopon cfv wcel wfo w3a ccn co wss wceq simpr simpl2 simpl3 syl syl2anc
+      wa cqtop crn forn qtopss syl3anc simpl1 qtoptopon toponuni fveq2d eleqtrd
+      cuni eqid cnss2 wfn fofn qtopid sseldd impbida ) BDFGHZCEFGZHZDEAIZJZABCK
+      LZHZCBAUALZMZVCVETZVEVAAUBENZVGVCVEOUSVAVBVEPVHVBVIUSVAVBVEQDEAUCRABCEUDU
+      EVCVGTZBVFKLZVDAVJCVFUKZFGZHVGVKVDMVJCUTVMUSVAVBVGPVJEVLFVJVFUTHZEVLNVJUS
+      VBVNUSVAVBVGUFZUSVAVBVGQZABDEUGSEVFUHRUIUJVCVGOBVFCVLVLULUMSVJUSADUNZAVKH
+      VOVJVBVQVPDEAUORABDUPSUQUR $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x X $.
+    $d x Y $.
+    $d x Z $.
+    $d x ph $.
+    qtopco2.1 $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    qtopco2.2 $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    qtopco2.3 $e |- ( ph -> F e. ( J Cn K ) ) $.
+    qtopco2.4 $e |- ( ph -> G e. ( K Cn L ) ) $.
+    qtopco2.5 $e |- ( ph -> ( G o. F ) : X -onto-> Z ) $.
+    qtopco2.6 $e |- ( ph -> L = ( J qTop ( G o. F ) ) ) $.
+    $( If the composite of two continuous maps is a quotient map, then the
+       second map is a quotient map.  Compare ~ qtopco .  Ported from theorem
+       "IsQuotientMap.of__comp" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qtopco2 $p |- ( ph -> L = ( K qTop G ) ) $=
+      ( co wcel ctopon wss cima vx cqtop ccn cfv crn wceq wfo qtoptopon syl2anc
+      ccom eqeltrd wf cnf2 syl3anc frn syl forn rncoss eqsstrrd eqssd qtopss cv
+      ccnv wa cnvco imaeq1i imaco eqtri cnima sylan eqeltrid ex anim2d wb dffo2
+      a1i sylanbrc elqtop3 eleq2d bitrd 3imtr4d ssrdv ) AFECUBPZACEFUCPQZFIRUDZ
+      QZCUEZIUFZFWCSMAFDCBUJZUBPZWEOADGRUDQZGIWIUGZWJWEQJNWIDGIUHUIUKZAWGIAHICU
+      LZWGISAEHRUDQZWFWDWNKWMMCEFHIUMUNZHICUOUPAIWIUEZWGAWLWQIUFNGIWIUQUPWQWGSA
+      CBURVPUSUTZCEFIVAUNAUAWCFAUAVBZISZCVCZWSTZEQZVDZWTWIVCZWSTZDQZVDZWSWCQZWS
+      FQZAXCXGWTAXCXGAXCVDXFBVCZXBTZDXFXKXAUJZWSTXLXEXMWSCBVEVFXKXAWSVGVHABDEUC
+      PQXCXLDQLXBBDEVIVJVKVLVMAWOHICUGZXIXDVNKAWNWHXNWPWRHICVOVQWSCEHIVRUIAXJWS
+      WJQZXHAFWJWSOVSAWKWLXOXHVNJNWSWIDGIVRUIVTWAWBUT $.
+  $}
+
+  ${
+    qtopinv.1 $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    qtopinv.2 $e |- ( ph -> K e. ( TopOn ` Y ) ) $.
+    qtopinv.3 $e |- ( ph -> F e. ( J Cn K ) ) $.
+    qtopinv.4 $e |- ( ph -> G e. ( K Cn J ) ) $.
+    qtopinv.5 $e |- ( ph -> ( G o. F ) = ( _I |` X ) ) $.
+    $( A continuous map with a continuous right inverse is a quotient map.
+       Compare ~ qtopco2 .  Ported from theorem "IsQuotientMap.of__inverse" in
+       Lean's Mathlib (Mathlib.Topology.Maps.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qtopinv $p |- ( ph -> J = ( K qTop G ) ) $=
+      ( ccom wfo cid cres wceq syl cqtop co wf1o f1oi f1ofo ax-mp a1i wb mpbird
+      foeq1 oveq2d ctopon cfv wcel idqtop eqtrd eqcomd qtopco2 ) ABCDEDFGFHIJKA
+      FFCBMZNZFFOFPZNZUTAFFUSUAUTFUBFFUSUCUDUEAUQUSQURUTUFLFFUQUSUHRUGADUQSTZDA
+      VADUSSTZDAUQUSDSLUIADFUJUKULVBDQHDFUMRUNUOUP $.
+  $}
+
+  ${
     $d x F $.  $d x J $.
     imastps.u $e |- ( ph -> U = ( F "s R ) ) $.
     imastps.v $e |- ( ph -> V = ( Base ` R ) ) $.

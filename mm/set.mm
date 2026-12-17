@@ -270772,6 +270772,352 @@ $)
       UQPABURUSVGVNWBVTSVRVHVJABUTPTVEVFVAAVJBCVIEVJQVBVCVD $.
   $}
 
+  ${
+    grpcmtreq0.x $e |- X = ( Base ` G ) $.
+    grpcmtreq0.p $e |- .+ = ( +g ` G ) $.
+    grpcmtreq0.m $e |- .- = ( -g ` G ) $.
+    grpcmtreq0.z $e |- .0. = ( 0g ` G ) $.
+    $( The commutator element of two elements is zero iff they commute.
+       Ported from theorem "commutatorElement__eq__one__iff__mul__comm" in
+       Lean's Mathlib (Mathlib.GroupTheory.Commutator.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    grpcmtreq0 $p |- ( ( G e. Grp /\ A e. X /\ B e. X ) -> ( ( ( ( A .+ B )
+        .- A ) .- B ) = .0. <-> ( A .+ B ) = ( B .+ A ) ) ) $=
+      ( cgrp wcel w3a co wceq wb simp1 grpcl syl3anc simp2 grpsubcl simp3 bitrd
+      grpsubeq0 grpsubadd syl13anc eqcom bitrdi ) DLMZAFMZBFMZNZABCOZAEOZBEOGPZ
+      BACOZUNPZUNUQPUMUPUOBPZURUMUJUOFMZULUPUSQUJUKULRZUMUJUNFMZUKUTVAFCDABHISZ
+      UJUKULUAZFDEUNAHJUBTUJUKULUCZFDEUOBGHKJUETUMUJVBUKULUSURQVAVCVDVEFCDEUNAB
+      HIJUFUGUDUQUNUHUI $.
+  $}
+
+  ${
+    grpcmtr0r.x $e |- X = ( Base ` G ) $.
+    grpcmtr0r.p $e |- .+ = ( +g ` G ) $.
+    grpcmtr0r.m $e |- .- = ( -g ` G ) $.
+    grpcmtr0r.z $e |- .0. = ( 0g ` G ) $.
+    $( The commutator element of an element and zero is zero.  Ported from
+       theorem "commutatorElement__one__right" in Lean's Mathlib
+       (Mathlib.GroupTheory.Commutator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcmtr0r $p |- ( ( G e. Grp /\ A e. X ) -> ( ( ( A .+ .0. ) .- A ) .-
+        .0. ) = .0. ) $=
+      ( cgrp wcel wa co grprid oveq1d grpsubid eqtrd wceq simpl grpidcl syl2anc
+      syl ) CKLZAELZMZAFBNZADNZFDNFFDNZFUFUHFFDUFUHAADNFUFUGAADEBCAFGHJOPECDAFG
+      JIQRPUFUDFELZUIFSUDUETZUFUDUJUKECFGJUAUCECDFFGJIQUBR $.
+  $}
+
+  ${
+    grpcmtr0l.x $e |- X = ( Base ` G ) $.
+    grpcmtr0l.p $e |- .+ = ( +g ` G ) $.
+    grpcmtr0l.m $e |- .- = ( -g ` G ) $.
+    grpcmtr0l.z $e |- .0. = ( 0g ` G ) $.
+    $( The commutator element of zero and an element is zero.  Ported from
+       theorem "commutatorElement__one__left" in Lean's Mathlib
+       (Mathlib.GroupTheory.Commutator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcmtr0l $p |- ( ( G e. Grp /\ A e. X ) -> ( ( ( .0. .+ A ) .- .0. )
+        .- A ) = .0. ) $=
+      ( cgrp wcel wa co grplid oveq1d grpsubid1 eqtrd grpsubid ) CKLAELMZFABNZF
+      DNZADNAADNFTUBAADTUBAFDNATUAAFDEBCAFGHJOPECDAFGJIQRPECDAFGJISR $.
+  $}
+
+  ${
+    grpcmtrid.x $e |- X = ( Base ` G ) $.
+    grpcmtrid.p $e |- .+ = ( +g ` G ) $.
+    grpcmtrid.m $e |- .- = ( -g ` G ) $.
+    grpcmtrid.z $e |- .0. = ( 0g ` G ) $.
+    $( The commutator element of an element with itself is zero.  Ported
+       from theorem "commutatorElement__self" in Lean's Mathlib
+       (Mathlib.GroupTheory.Commutator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcmtrid $p |- ( ( G e. Grp /\ A e. X ) -> ( ( ( A .+ A ) .- A ) .- A
+        ) = .0. ) $=
+      ( cgrp wcel wa co wceq simpl simpr grppncan syl3anc oveq1d grpsubid eqtrd
+      ) CKLZAELZMZAABNADNZADNAADNFUEUFAADUEUCUDUDUFAOUCUDPUCUDQZUGEBCDAAGHIRSTE
+      CDAFGJIUAUB $.
+  $}
+
+  ${
+    grpcmtrinv.x $e |- X = ( Base ` G ) $.
+    grpcmtrinv.p $e |- .+ = ( +g ` G ) $.
+    grpcmtrinv.m $e |- .- = ( -g ` G ) $.
+    grpcmtrinv.i $e |- I = ( invg ` G ) $.
+    $( The inverse of the commutator element of ` A ` and ` B ` is the
+       commutator element of ` B ` and ` A ` .  Ported from theorem
+       "commutatorElement__inv" in Lean's Mathlib
+       (Mathlib.GroupTheory.Commutator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcmtrinv $p |- ( ( G e. Grp /\ A e. X /\ B e. X ) -> ( I ` ( ( ( A .+
+        B ) .- A ) .- B ) ) = ( ( ( B .+ A ) .- B ) .- A ) ) $=
+      ( cgrp wcel w3a co wceq grpcl syl3anc syl13anc eqtr4d cfv simp1 grpinvsub
+      simp2 grpsubcl simp3 grpsubsub eqtrd grpaddsubass grpsubsub4 ) DLMZAGMZBG
+      MZNZABCOZAFOZBFOEUAZBACOZUOFOZURBFOAFOZUNUQBAUOFOCOZUSUNUQBUPFOZVAUNUKUPG
+      MZUMUQVBPUKULUMUBZUNUKUOGMZULVCVDGCDABHIQZUKULUMUDZGDFUOAHJUERUKULUMUFZGD
+      FEUPBHJKUCRUNUKUMVEULVBVAPVDVHVFVGGCDFBUOAHIJUGSUHUNUKUMULVEUSVAPVDVHVGVF
+      GCDFBAUOHIJUISTUNUKURGMZUMULUTUSPVDUNUKUMULVIVDVHVGGCDBAHIQRVHVGGCDFURBAH
+      IJUJST $.
+  $}
+
+  ${
+    grpcmtrinvr.x $e |- X = ( Base ` G ) $.
+    grpcmtrinvr.p $e |- .+ = ( +g ` G ) $.
+    grpcmtrinvr.m $e |- .- = ( -g ` G ) $.
+    grpcmtrinvr.i $e |- I = ( invg ` G ) $.
+    $( The commutator element of ` A ` and the inverse of ` B ` is a
+       conjugate of the commutator element of ` B ` and ` A ` .  Ported from
+       theorem "commutatorElement__inv__right" in Lean's Mathlib
+       (Mathlib.GroupTheory.Commutator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcmtrinvr $p |- ( ( G e. Grp /\ A e. X /\ B e. X ) -> ( ( ( A .+ ( I
+        ` B ) ) .- A ) .- ( I ` B ) ) = ( ( ( I ` B ) .+ ( ( ( B .+ A ) .- B )
+        .- A ) ) .+ B ) ) $=
+      ( wcel co syl2anc grpcl syl3anc wceq oveq1d grpsubsub4 syl13anc w3a simp1
+      cfv simp2 simp3 grpinvcl grpsubcl grpsubinv grpsubval eqtr3d grpaddsubass
+      cgrp oveq2d grpinvmulcanl eqtrd eqtr4d ) DULLZAGLZBGLZUAZABEUCZCMZAFMZVAF
+      MVCBCMVABACMZBFMAFMZCMZBCMUTGCDFEVCBHIJKUQURUSUBZUTUQVBGLZURVCGLVGUTUQURV
+      AGLZVHVGUQURUSUDZUTUQUSVIVGUQURUSUEZGDEBHKUFNZGCDAVAHIOPVJGDFVBAHJUGPVKUH
+      UTVCVFBCUTVCAABCMZFMZVFUTABFMZAFMZVCVNUTVOVBAFUTURUSVOVBQVJVKGCDEFABHIKJU
+      INRUTUQURUSURVPVNQVGVJVKVJGCDFABAHIJSTUJUTVFVAVDVMFMZCMZVNUTVEVQVACUTUQVD
+      GLZUSURVEVQQVGUTUQUSURVSVGVKVJGCDBAHIOPZVKVJGCDFVDBAHIJSTUMUTVAVDCMZVMFMZ
+      VRVNUTUQVIVSVMGLWBVRQVGVLVTGCDABHIOGCDFVAVDVMHIJUKTUTWAAVMFUTUQUSURWAAQVG
+      VKVJGCDEBAHIKUNPRUJUOUPRUO $.
+  $}
+
+  ${
+    grpcmtrinvl.x $e |- X = ( Base ` G ) $.
+    grpcmtrinvl.p $e |- .+ = ( +g ` G ) $.
+    grpcmtrinvl.m $e |- .- = ( -g ` G ) $.
+    grpcmtrinvl.i $e |- I = ( invg ` G ) $.
+    $( The commutator element of the inverse of ` A ` and ` B ` is a
+       conjugate of the commutator element of ` B ` and ` A ` .  Ported from
+       theorem "commutatorElement__inv__left" in Lean's Mathlib
+       (Mathlib.GroupTheory.Commutator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    grpcmtrinvl $p |- ( ( G e. Grp /\ A e. X /\ B e. X ) -> ( ( ( ( I ` A )
+        .+ B ) .- ( I ` A ) ) .- B ) = ( ( ( I ` A ) .+ ( ( ( B .+ A ) .- B )
+        .- A ) ) .+ A ) ) $=
+      ( wcel co grpcl syl3anc wceq grpass syl13anc eqtrd grpsubcl w3a cfv simp1
+      cgrp simp2 grpinvcl syl2anc grpsubinv oveq1d grpaddsubass grpnpcan oveq2d
+      simp3 eqtr4d ) DUDLZAGLZBGLZUAZAEUBZBCMZUSFMZBFMZUSBACMZBFMZCMZUSVDAFMZCM
+      ACMZURVBUSVCCMZBFMZVEURVAVHBFURVAUTACMZVHURGCDFEUTAHIJKUOUPUQUCZURUOUSGLZ
+      UQUTGLVKURUOUPVLVKUOUPUQUEZGDEAHKUFUGZUOUPUQUMZGCDUSBHINOVMUHURUOVLUQUPVJ
+      VHPVKVNVOVMGCDUSBAHIQRSUIURUOVLVCGLZUQVIVEPVKVNURUOUQUPVPVKVOVMGCDBAHINOZ
+      VOGCDFUSVCBHIJUJRSURVGUSVFACMZCMZVEURUOVLVFGLZUPVGVSPVKVNURUOVDGLZUPVTVKU
+      RUOVPUQWAVKVQVOGDFVCBHJTOZVMGDFVDAHJTOVMGCDUSVFAHIQRURVRVDUSCURUOWAUPVRVD
+      PVKWBVMGCDFVDAHIJUKOULSUN $.
+  $}
+
+  ${
+    ghmcmtr.x $e |- X = ( Base ` G ) $.
+    ghmcmtr.p $e |- .+ = ( +g ` G ) $.
+    ghmcmtr.m $e |- .- = ( -g ` G ) $.
+    ghmcmtr.q $e |- .+^ = ( +g ` H ) $.
+    ghmcmtr.n $e |- N = ( -g ` H ) $.
+    $( A group homomorphism maps a commutator element to the commutator
+       element of the images.  Ported from theorem "map__commutatorElement" in
+       Lean's Mathlib (Mathlib.GroupTheory.Commutator.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ghmcmtr $p |- ( ( F e. ( G GrpHom H ) /\ A e. X /\ B e. X ) -> ( F ` (
+        ( ( A .+ B ) .- A ) .- B ) ) = ( ( ( ( F ` A ) .+^ ( F ` B ) ) N ( F `
+        A ) ) N ( F ` B ) ) ) $=
+      ( co wcel cfv wceq syl3anc cghm w3a simp1 cgrp ghmgrp1 syl simp2 grpsubcl
+      simp3 grpcl ghmsub ghmlin oveq1d eqtrd ) EFGUAPQZAJQZBJQZUBZABCPZAHPZBHPE
+      RZUTERZBERZIPZAERZVCDPZVEIPZVCIPURUOUTJQZUQVAVDSUOUPUQUCZURFUDQZUSJQZUPVH
+      URUOVJVIFGEUEUFZURVJUPUQVKVLUOUPUQUGZUOUPUQUIZJCFABKLUJTZVMJFHUSAKMUHTVNJ
+      FGUTEHIBKMOUKTURVBVGVCIURVBUSERZVEIPZVGURUOVKUPVBVQSVIVOVMJFGUSEHIAKMOUKT
+      URVPVFVEICDFGAEBJKLNULUMUNUMUN $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x G $.
+    $d x X $.
+    $d x .+ $.
+    $d x .- $.
+    conjcmtr.x $e |- X = ( Base ` G ) $.
+    conjcmtr.p $e |- .+ = ( +g ` G ) $.
+    conjcmtr.m $e |- .- = ( -g ` G ) $.
+    $( A conjugate of a commutator element is the commutator element of the
+       conjugates.  Ported from theorem "conjugate__commutatorElement" in
+       Lean's Mathlib (Mathlib.GroupTheory.Commutator.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    conjcmtr $p |- ( ( G e. Grp /\ A e. X /\ ( B e. X /\ C e. X ) ) -> ( (
+        A .+ ( ( ( B .+ C ) .- B ) .- C ) ) .- A ) = ( ( ( ( ( A .+ B ) .- A )
+        .+ ( ( A .+ C ) .- A ) ) .- ( ( A .+ B ) .- A ) ) .- ( ( A .+ C ) .- A
+        ) ) ) $=
+      ( vx wcel co cfv wceq syl3anc oveq2 oveq1d ovex fvmpt cgrp wa w3a cv cmpt
+      cghm simp1 simp2 wf1o eqid conjghm simpld syl2anc simp3l ghmcmtr grpsubcl
+      simp3r grpcl syl oveq12d 3eqtr3d ) EUALZAGLZBGLZCGLZUBZUCZBCDMZBFMZCFMZKG
+      AKUDZDMZAFMZUEZNZBVNNZCVNNZDMZVPFMZVQFMZAVJDMZAFMZABDMZAFMZACDMZAFMZDMZWD
+      FMZWFFMVGVNEEUFMLZVDVEVOVTOVGVBVCWIVBVCVFUGZVBVCVFUHVBVCUBWIGGVNUIKADVNEF
+      GHIJVNUJZUKULUMVBVCVDVEUNZVBVCVDVEUQZBCDDVNEEFFGHIJIJUOPVGVJGLZVOWBOVGVBV
+      IGLZVEWNWJVGVBVHGLZVDWOWJVGVBVDVEWPWJWLWMGDEBCHIURPWLGEFVHBHJUPPWMGEFVICH
+      JUPPKVJVMWBGVNVKVJOVLWAAFVKVJADQRWKWAAFSTUSVGVSWHVQWFFVGVRWGVPWDFVGVPWDVQ
+      WFDVGVDVPWDOWLKBVMWDGVNVKBOVLWCAFVKBADQRWKWCAFSTUSZVGVEVQWFOWMKCVMWFGVNVK
+      COVLWEAFVKCADQRWKWEAFSTUSZUTWQUTWRUTVA $.
+  $}
+
+  ${
+    $( The intersection of two normal subgroups is a normal subgroup.
+       Ported from theorem "Subgroup.normal__inf__normal" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nsgin $p |- ( ( S e. ( NrmSGrp ` G ) /\ T e. ( NrmSGrp ` G ) ) -> ( S
+        i^i T ) e. ( NrmSGrp ` G ) ) $=
+      ( cnsg cfv wcel wa cbs cmre cin cacs cgrp csubg simpl nsgsubg syl subgrcl
+      eqid nsgacs acsmre simpr mreincl syl3anc ) ACDEZFZBUDFZGZUDCHEZIEFZUEUFAB
+      JUDFUGUDUHKEFZUIUGCLFZUJUGACMEFZUKUGUEULUEUFNZACOPACQPUHCUHRSPUDUHTPUMUEU
+      FUAABUDUHUBUC $.
+  $}
+
+  ${
+    $d x G $.
+    $( The intersection of a nonempty collection of normal subgroups is a
+       normal subgroup.  Mathlib states it for an indexed family.  Compare ~
+       subgint .  Ported from theorem "Subgroup.normal__iInf__normal" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Subgroup.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nsgint $p |- ( ( S C_ ( NrmSGrp ` G ) /\ S =/= (/) ) -> |^| S e. (
+        NrmSGrp ` G ) ) $=
+      ( vx cnsg cfv wss c0 wne wa cbs cmre wcel cint cacs cgrp ssn0 cv wex syl
+      n0 csubg nsgsubg subgrcl exlimiv sylbi nsgacs acsmre simpl simpr mreintcl
+      eqid syl3anc ) ABDEZFZAGHZIZUMBJEZKELZUNUOAMUMLUPUMUQNELZURUPBOLZUSUPUMGH
+      ZUTAUMPVACQZUMLZCRUTCUMTVCUTCVCVBBUAELUTVBBUBVBBUCSUDUESUQBUQUKUFSUMUQUGS
+      UNUOUHUNUOUIUMAUQUJUL $.
+  $}
+
+  ${
+    lagidxne0.x $e |- X = ( Base ` G ) $.
+    lagidxne0.r $e |- .~ = ( G ~QG Y ) $.
+    $( The index of a subgroup with finitely many cosets is not zero.
+       Ported from theorem "Subgroup.index__ne__zero__of__finite" in Lean's
+       Mathlib (Mathlib.GroupTheory.Index).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagidxne0 $p |- ( ( Y e. ( SubGrp ` G ) /\ ( X /. .~ ) e. Fin ) -> ( #
+        ` ( X /. .~ ) ) =/= 0 ) $=
+      ( csubg cfv wcel cqs cfn wa chash cn c0 wne c0g cec syl cqg simpl subgrcl
+      cgrp eqid grpidcl co cvv ovex eqeltri ecelqsi ne0d wb simpr mpbird nnne0d
+      hashnncl ) DBGHIZCAJZKIZLZURMHZUTVANIZUROPZUTURBQHZARZUTVDCIZVEURIUTBUCIZ
+      VFUTUQVGUQUSUADBUBSCBVDEVDUDUESCVDAABDTUFUGFBDTUHUIUJSUKUTUSVBVCULUQUSUMU
+      RUPSUNUO $.
+  $}
+
+  ${
+    lagidxgt1.x $e |- X = ( Base ` G ) $.
+    lagidxgt1.r $e |- .~ = ( G ~QG Y ) $.
+    $( The index of a proper subgroup with finitely many cosets is greater
+       than one.  Ported from theorem "Subgroup.one__lt__index__of__ne__top" in
+       Lean's Mathlib (Mathlib.GroupTheory.Index).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lagidxgt1 $p |- ( ( Y e. ( SubGrp ` G ) /\ ( X /. .~ ) e. Fin /\ Y =/=
+        X ) -> 1 < ( # ` ( X /. .~ ) ) ) $=
+      ( csubg cfv wcel cqs cfn wne w3a chash c2 cuz c1 syl sylanbrc wceq clt cn
+      wbr cn0 cc0 simp2 hashcl lagidxne0 syl2anc elnnne0 wb lagidxeq1 necon3bid
+      simp1 simp3 mpbird eluz2b3 eluz2gt1 ) DBGHIZCAJZKIZDCLZMZUTNHZOPHIZQVDUAU
+      CVCVDUBIZVDQLZVEVCVDUDIZVDUELZVFVCVAVHUSVAVBUFZUTUGRVCUSVAVIUSVAVBUNZVJAB
+      CDEFUHUIVDUJSVCVGVBUSVAVBUOVCVDQDCVCUSVDQTDCTUKVKABCDEFULRUMUPVDUQSVDURR
+      $.
+  $}
+
+  ${
+    lagidxss.x $e |- X = ( Base ` G ) $.
+    $( In a finite group, the index of a larger subgroup divides the index
+       of a smaller one.  Mathlib does not assume finiteness.  Ported from
+       theorem "Subgroup.index__dvd__of__le" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagidxss $p |- ( ( ( Y e. ( SubGrp ` G ) /\ Z e. ( SubGrp ` G ) ) /\ (
+        Y C_ Z /\ X e. Fin ) ) -> ( # ` ( X /. ( G ~QG Z ) ) ) || ( # ` ( X /.
+        ( G ~QG Y ) ) ) ) $=
+      ( cfv wcel wa cfn co chash cdiv cmul cdvds cz wbr eqid syl2anc syl wne wb
+      wss cqg cqs simplr simprr lagidxdvds dvdszrcl simpld simpll simprl subgss
+      csubg ssfi lagsubgss syl22anc cc0 cn c0 subg0cl ne0d hashnncl mpbird nnzd
+      c0g nnne0d dvdsval2 syl3anc mpbid dvdsmul1 lagidxdiv oveq1d hashcl nn0cnd
+      wceq cn0 nncnd dmdcan2d eqtrd eqtr4d breqtrd ) CAUMFZGZDWBGZHZCDUBZBIGZHZ
+      HZBADUCJZUDKFZWKDKFZCKFZLJZMJZBACUCJZUDKFZNWIWKOGZWNOGZWKWONPWIWRBKFZOGZW
+      IWKWTNPZWRXAHWIWDWGXBWCWDWHUEZWEWFWGUFZWJABDEWJQZUGRWKWTUHSUIWIWMWLNPZWSW
+      IWCWDWFDIGZXFWCWDWHUJZXCWEWFWGUKZWIWGDBUBZXGXDWIWDXJXCBDAEULSBDUNRZACDUOU
+      PWIWMOGWMUQTWLOGXFWSUAWIWMWIWMURGZCUSTZWICAVEFZWIWCXNCGXHCAXNXNQZUTSVAWIC
+      IGZXLXMUAWIXGWFXPXKXIDCUNRCVBSVCZVDWIWMXQVFZWIWLWIWLURGZDUSTZWIDXNWIWDXND
+      GXCDAXNXOUTSVAWIXGXSXTUAXKDVBSVCZVDWMWLVGVHVIWKWNVJRWIWOWTWMLJZWQWIWOWTWL
+      LJZWNMJYBWIWKYCWNMWIWDWGWKYCVOXCXDWJABDEXEVKRVLWIWTWLWMWIWTWIWGWTVPGXDBVM
+      SVNWIWLYAVQWIWMXQVQWIWLYAVFXRVRVSWIWCWGWQYBVOXHXDWPABCEWPQVKRVTWA $.
+  $}
+
+  ${
+    lagidxle.x $e |- X = ( Base ` G ) $.
+    $( In a finite group, the index of a larger subgroup is at most the
+       index of a smaller one.  Ported from theorem "Subgroup.index__antitone"
+       in Lean's Mathlib (Mathlib.GroupTheory.Index).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lagidxle $p |- ( ( ( Y e. ( SubGrp ` G ) /\ Z e. ( SubGrp ` G ) ) /\ (
+        Y C_ Z /\ X e. Fin ) ) -> ( # ` ( X /. ( G ~QG Z ) ) ) <_ ( # ` ( X /.
+        ( G ~QG Y ) ) ) ) $=
+      ( cfv wcel wa wss cfn cqg co cqs chash cdvds wbr cz cn syl syl2anc cle wi
+      csubg lagidxss dvdszrcl simpld cdiv wceq simpll eqid lagidxdiv lagsubg wb
+      simprr cgrp subgrcl hashfingrpnn c0 wne subg0cl ne0d simplr subgss simprl
+      c0g ssfi hashnncl mpbird nndivdvds mpbid eqeltrd dvdsle mpd ) CAUCFZGZDVN
+      GZHZCDIZBJGZHZHZBADKLMNFZBACKLZMNFZOPZWBWDUAPZABCDEUDZWAWBQGZWDRGWEWFUBWA
+      WHWDQGZWAWEWHWIHWGWBWDUESUFWAWDBNFZCNFZUGLZRWAVOVSWDWLUHVOVPVTUIZVQVRVSUN
+      ZWCABCEWCUJUKTWAWKWJOPZWLRGZWAVOVSWOWMWNABCEULTWAWJRGWKRGZWOWPUMWABAEWAVO
+      AUOGWMCAUPSWNUQWAWQCURUSZWACAVEFZWAVOWSCGWMCAWSWSUJUTSVAWACJGZWQWRUMWADJG
+      ZVRWTWAVSDBIZXAWNWAVPXBVOVPVTVBBDAEVCSBDVFTVQVRVSVDDCVFTCVGSVHWJWKVITVJVK
+      WBWDVLTVM $.
+  $}
+
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Group actions

@@ -453008,6 +453008,284 @@ $)
   $}
 
   ${
+    $d x y ph $.
+    $d x y S $.
+    $d x y V $.
+    $d x A $.
+    $d x B $.
+    $d y E $.
+    $d y F $.
+    dvmptnegco.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptnegco.a $e |- ( ( ph /\ y e. S ) -> A e. CC ) $.
+    dvmptnegco.b $e |- ( ( ph /\ y e. S ) -> B e. V ) $.
+    dvmptnegco.da $e |- ( ph ->
+      ( S _D ( y e. S |-> A ) ) = ( y e. S |-> B ) ) $.
+    dvmptnegco.e $e |- ( y = -u x -> A = E ) $.
+    dvmptnegco.f $e |- ( y = -u x -> B = F ) $.
+    $( Function-builder for derivative: the derivative of ` f ( -u x ) ` is
+       the negative of the derivative of ` f ` at ` -u x ` .  Here ` x e. S |->
+       E ` is ` f ` composed with the inner function, and ` f ` is given on all
+       of ` S ` .  Ported from theorem "deriv__comp__neg" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Shift).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmptnegco $p |- ( ph -> ( S _D ( x e. S |-> E ) ) = ( x e. S |-> -u F
+        ) ) $=
+      ( cc wcel cr wi eleq2 cmpt cdv co c1 cneg cmul cv wceq wo renegcl imbi12d
+      cpr elpri mpbiri negcl jaoi syl imp wa neg1cn a1i recnprss sselda dvmptid
+      wss 1cnd dvmptneg dvmptco wral dvmptcl ralrimiva adantr rspcv mpd mulcomd
+      eleq1d mulm1d eqtrd mpteq2dva ) AFBFGUAUBUCBFHUDUEZUFUCZUABFHUEZUAABCBUGZ
+      UEZVTDEFFGHPIFFJJAWCFQZWDFQZAFRPULQZWEWFSZJWGFRUHZFPUHZUIWHFRPUMWIWHWJWIW
+      HWCRQZWDRQZSWCUJWIWEWKWFWLFRWCTFRWDTUKUNWJWHWCPQZWDPQZSWCUOWJWEWMWFWNFPWC
+      TFPWDTUKUNUPUQUQURZVTPQAWEUSZUTVAZKLABWCUDFPFJAFPWCAWGFPVEJFVBUQVCWPVFABF
+      JVDVGMNOVHABFWAWBWPWAVTHUFUCWBWPHVTWPEPQZCFVIZHPQZAWSWEAWRCFACDEFIFJKLMVJ
+      VKVLWPWFWSWTSWOWRWTCWDFCUGWDUHEHPOVPVMUQVNZWQVOWPHXAVQVRVSVR $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d x y S $.
+    $d x y V $.
+    $d x A $.
+    $d x B $.
+    $d y E $.
+    $d y F $.
+    $d x y C $.
+    dvmptcaddco.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptcaddco.a $e |- ( ( ph /\ y e. S ) -> A e. CC ) $.
+    dvmptcaddco.b $e |- ( ( ph /\ y e. S ) -> B e. V ) $.
+    dvmptcaddco.da $e |- ( ph ->
+      ( S _D ( y e. S |-> A ) ) = ( y e. S |-> B ) ) $.
+    dvmptcaddco.c $e |- ( ph -> C e. S ) $.
+    dvmptcaddco.e $e |- ( y = ( C + x ) -> A = E ) $.
+    dvmptcaddco.f $e |- ( y = ( C + x ) -> B = F ) $.
+    $( Function-builder for derivative: translation in the domain does not
+       change the derivative, for ` f ( C + x ) ` .  Here ` x e. S |-> E ` is `
+       f ` composed with the inner function, and ` f ` is given on all of ` S `
+       .  Ported from theorem "deriv__comp__const__add" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Shift).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmptcaddco $p |- ( ph -> ( S _D ( x e. S |-> E ) ) = ( x e. S |-> F )
+        ) $=
+      ( cc wcel cr cmpt cdv co c1 cmul cv caddc wa adantr simpr jca wi cpr wceq
+      wo elpri readdcl eleq2 anbi12d imbi12d mpbiri addcl jaoi syl mpd 1cnd wss
+      recnprss sselda dvmptid sseldd dvmptcadd dvmptco dvmptcl ralrimiva eleq1d
+      wral rspcv mulridd mpteq2dva eqtrd ) AGBGHUAUBUCBGIUDUEUCZUABGIUAABCFBUFZ
+      UGUCZUDDEGGHIRJGGKKAWCGSZUHZFGSZWEUHZWDGSZWFWGWEAWGWEOUIAWEUJUKAWHWIULZWE
+      AGTRUMSZWJKWKGTUNZGRUNZUOWJGTRUPWLWJWMWLWJFTSZWCTSZUHZWDTSZULFWCUQWLWHWPW
+      IWQWLWGWNWEWOGTFURGTWCURUSGTWDURUTVAWMWJFRSZWCRSZUHZWDRSZULFWCVBWMWHWTWIX
+      AWMWGWRWEWSGRFURGRWCURUSGRWDURUTVAVCVDVDUIVEZWFVFZLMABWCUDFGRGKAGRWCAWKGR
+      VGKGVHVDZVIXCABGKVJAGRFXDOVKVLNPQVMABGWBIWFIWFERSZCGVQZIRSZAXFWEAXECGACDE
+      GJGKLMNVNVOUIWFWIXFXGULXBXEXGCWDGCUFWDUNEIRQVPVRVDVEVSVTWA $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d x y S $.
+    $d x y V $.
+    $d x A $.
+    $d x B $.
+    $d y E $.
+    $d y F $.
+    $d x y C $.
+    dvmptaddcco.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptaddcco.a $e |- ( ( ph /\ y e. S ) -> A e. CC ) $.
+    dvmptaddcco.b $e |- ( ( ph /\ y e. S ) -> B e. V ) $.
+    dvmptaddcco.da $e |- ( ph ->
+      ( S _D ( y e. S |-> A ) ) = ( y e. S |-> B ) ) $.
+    dvmptaddcco.c $e |- ( ph -> C e. S ) $.
+    dvmptaddcco.e $e |- ( y = ( x + C ) -> A = E ) $.
+    dvmptaddcco.f $e |- ( y = ( x + C ) -> B = F ) $.
+    $( Function-builder for derivative: translation in the domain does not
+       change the derivative, for ` f ( x + C ) ` .  Here ` x e. S |-> E ` is `
+       f ` composed with the inner function, and ` f ` is given on all of ` S `
+       .  Ported from theorem "deriv__comp__add__const" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Shift).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmptaddcco $p |- ( ph -> ( S _D ( x e. S |-> E ) ) = ( x e. S |-> F )
+        ) $=
+      ( cc wcel cr cmpt cdv co c1 cmul cv caddc wa simpr adantr jca wi cpr wceq
+      wo elpri readdcl eleq2 anbi12d imbi12d mpbiri addcl jaoi syl mpd 1cnd wss
+      recnprss sselda dvmptid sseldd dvmptaddc dvmptco dvmptcl ralrimiva eleq1d
+      wral rspcv mulridd mpteq2dva eqtrd ) AGBGHUAUBUCBGIUDUEUCZUABGIUAABCBUFZF
+      UGUCZUDDEGGHIRJGGKKAWCGSZUHZWEFGSZUHZWDGSZWFWEWGAWEUIAWGWEOUJUKAWHWIULZWE
+      AGTRUMSZWJKWKGTUNZGRUNZUOWJGTRUPWLWJWMWLWJWCTSZFTSZUHZWDTSZULWCFUQWLWHWPW
+      IWQWLWEWNWGWOGTWCURGTFURUSGTWDURUTVAWMWJWCRSZFRSZUHZWDRSZULWCFVBWMWHWTWIX
+      AWMWEWRWGWSGRWCURGRFURUSGRWDURUTVAVCVDVDUJVEZWFVFZLMABWCUDFGRGKAGRWCAWKGR
+      VGKGVHVDZVIXCABGKVJAGRFXDOVKVLNPQVMABGWBIWFIWFERSZCGVQZIRSZAXFWEAXECGACDE
+      GJGKLMNVNVOUJWFWIXFXGULXBXEXGCWDGCUFWDUNEIRQVPVRVDVEVSVTWA $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d x y S $.
+    $d x y V $.
+    $d x A $.
+    $d x B $.
+    $d y E $.
+    $d y F $.
+    $d x y C $.
+    dvmptcsubco.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptcsubco.a $e |- ( ( ph /\ y e. S ) -> A e. CC ) $.
+    dvmptcsubco.b $e |- ( ( ph /\ y e. S ) -> B e. V ) $.
+    dvmptcsubco.da $e |- ( ph ->
+      ( S _D ( y e. S |-> A ) ) = ( y e. S |-> B ) ) $.
+    dvmptcsubco.c $e |- ( ph -> C e. S ) $.
+    dvmptcsubco.e $e |- ( y = ( C - x ) -> A = E ) $.
+    dvmptcsubco.f $e |- ( y = ( C - x ) -> B = F ) $.
+    $( Function-builder for derivative: the derivative of ` f ( C - x ) ` is
+       the negative of the derivative of ` f ` at ` C - x ` .  Here ` x e. S
+       |-> E ` is ` f ` composed with the inner function, and ` f ` is given on
+       all of ` S ` .  Ported from theorem "deriv__comp__const__sub" in Lean's
+       Mathlib (Mathlib.Analysis.Calculus.Deriv.Shift).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptcsubco $p |- ( ph -> ( S _D ( x e. S |-> E ) ) = ( x e. S |-> -u F
+        ) ) $=
+      ( cc wcel cr cmpt cdv co c1 cneg cmul cv cmin wa adantr simpr jca wi wceq
+      cpr wo elpri resubcl eleq2 anbi12d imbi12d mpbiri jaoi syl mpd neg1cn a1i
+      subcl wss recnprss sselda 1cnd dvmptid sseldd dvmptcsub dvmptco ralrimiva
+      wral dvmptcl eleq1d rspcv mulcomd mulm1d eqtrd mpteq2dva ) AGBGHUAUBUCBGI
+      UDUEZUFUCZUABGIUEZUAABCFBUGZUHUCZWFDEGGHIRJGGKKAWIGSZUIZFGSZWKUIZWJGSZWLW
+      MWKAWMWKOUJAWKUKULAWNWOUMZWKAGTRUOSZWPKWQGTUNZGRUNZUPWPGTRUQWRWPWSWRWPFTS
+      ZWITSZUIZWJTSZUMFWIURWRWNXBWOXCWRWMWTWKXAGTFUSGTWIUSUTGTWJUSVAVBWSWPFRSZW
+      IRSZUIZWJRSZUMFWIVHWSWNXFWOXGWSWMXDWKXEGRFUSGRWIUSUTGRWJUSVAVBVCVDVDUJVEZ
+      WFRSWLVFVGZLMABWIUDFGRGKAGRWIAWQGRVIKGVJVDZVKWLVLABGKVMAGRFXJOVNVONPQVPAB
+      GWGWHWLWGWFIUFUCWHWLIWFWLERSZCGVRZIRSZAXLWKAXKCGACDEGJGKLMNVSVQUJWLWOXLXM
+      UMXHXKXMCWJGCUGWJUNEIRQVTWAVDVEZXIWBWLIXNWCWDWEWD $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d x y S $.
+    $d x y V $.
+    $d x A $.
+    $d x B $.
+    $d y E $.
+    $d y F $.
+    $d x y C $.
+    dvmptsubcco.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptsubcco.a $e |- ( ( ph /\ y e. S ) -> A e. CC ) $.
+    dvmptsubcco.b $e |- ( ( ph /\ y e. S ) -> B e. V ) $.
+    dvmptsubcco.da $e |- ( ph ->
+      ( S _D ( y e. S |-> A ) ) = ( y e. S |-> B ) ) $.
+    dvmptsubcco.c $e |- ( ph -> C e. S ) $.
+    dvmptsubcco.e $e |- ( y = ( x - C ) -> A = E ) $.
+    dvmptsubcco.f $e |- ( y = ( x - C ) -> B = F ) $.
+    $( Function-builder for derivative: translation in the domain does not
+       change the derivative, for ` f ( x - C ) ` .  Here ` x e. S |-> E ` is `
+       f ` composed with the inner function, and ` f ` is given on all of ` S `
+       .  Ported from theorem "deriv__comp__sub__const" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Shift).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmptsubcco $p |- ( ph -> ( S _D ( x e. S |-> E ) ) = ( x e. S |-> F )
+        ) $=
+      ( cc wcel cr cmpt cdv co c1 cmul cv cmin wa simpr adantr jca wi cpr elpri
+      wceq wo resubcl eleq2 anbi12d imbi12d mpbiri subcl jaoi syl 1cnd recnprss
+      mpd sselda dvmptid sseldd dvmptsubc dvmptco wral dvmptcl ralrimiva eleq1d
+      wss rspcv mulridd mpteq2dva eqtrd ) AGBGHUAUBUCBGIUDUEUCZUABGIUAABCBUFZFU
+      GUCZUDDEGGHIRJGGKKAWCGSZUHZWEFGSZUHZWDGSZWFWEWGAWEUIAWGWEOUJUKAWHWIULZWEA
+      GTRUMSZWJKWKGTUOZGRUOZUPWJGTRUNWLWJWMWLWJWCTSZFTSZUHZWDTSZULWCFUQWLWHWPWI
+      WQWLWEWNWGWOGTWCURGTFURUSGTWDURUTVAWMWJWCRSZFRSZUHZWDRSZULWCFVBWMWHWTWIXA
+      WMWEWRWGWSGRWCURGRFURUSGRWDURUTVAVCVDVDUJVGZWFVEZLMABWCUDFGRGKAGRWCAWKGRV
+      QKGVFVDZVHXCABGKVIAGRFXDOVJVKNPQVLABGWBIWFIWFERSZCGVMZIRSZAXFWEAXECGACDEG
+      JGKLMNVNVOUJWFWIXFXGULXBXEXGCWDGCUFWDUOEIRQVPVRVDVGVSVTWA $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d x y S $.
+    $d x y V $.
+    $d x A $.
+    $d x B $.
+    $d y E $.
+    $d y F $.
+    $d x y C $.
+    dvmptcmulco.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptcmulco.a $e |- ( ( ph /\ y e. S ) -> A e. CC ) $.
+    dvmptcmulco.b $e |- ( ( ph /\ y e. S ) -> B e. V ) $.
+    dvmptcmulco.da $e |- ( ph ->
+      ( S _D ( y e. S |-> A ) ) = ( y e. S |-> B ) ) $.
+    dvmptcmulco.c $e |- ( ph -> C e. S ) $.
+    dvmptcmulco.e $e |- ( y = ( C x. x ) -> A = E ) $.
+    dvmptcmulco.f $e |- ( y = ( C x. x ) -> B = F ) $.
+    $( Function-builder for derivative: the derivative of ` f ( C x. x ) `
+       is ` C ` times the derivative of ` f ` at ` C x. x ` .  Here ` x e. S
+       |-> E ` is ` f ` composed with the inner function, and ` f ` is given on
+       all of ` S ` .  Ported from theorem "deriv__comp__mul__left" in Lean's
+       Mathlib (Mathlib.Analysis.Calculus.Deriv.CompMul).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptcmulco $p |- ( ph -> ( S _D ( x e. S |-> E ) ) = ( x e. S |-> ( C
+        x. F ) ) ) $=
+      ( cc wcel cr cmpt cdv co c1 cmul cv wa adantr simpr jca wi cpr wceq elpri
+      wo remulcl eleq2 anbi12d imbi12d mpbiri mulcl syl mpd wss recnprss sseldd
+      jaoi 1cnd mulcld dvmptid dvmptcmul dvmptco mulridd wral dvmptcl ralrimiva
+      sselda oveq2d eleq1d rspcv mulcomd eqtrd mpteq2dva ) AGBGHUAUBUCBGIFUDUEU
+      CZUEUCZUABGFIUEUCZUAABCFBUFZUEUCZWDDEGGHIRJGGKKAWGGSZUGZFGSZWIUGZWHGSZWJW
+      KWIAWKWIOUHAWIUIUJAWLWMUKZWIAGTRULSZWNKWOGTUMZGRUMZUOWNGTRUNWPWNWQWPWNFTS
+      ZWGTSZUGZWHTSZUKFWGUPWPWLWTWMXAWPWKWRWIWSGTFUQGTWGUQURGTWHUQUSUTWQWNFRSZW
+      GRSZUGZWHRSZUKFWGVAWQWLXDWMXEWQWKXBWIXCGRFUQGRWGUQURGRWHUQUSUTVGVBVBUHVCZ
+      WJFUDAXBWIAGRFAWOGRVDKGVEVBZOVFZUHZWJVHZVILMABWGUDFGRGKAGRWGXGVQXJABGKVJX
+      HVKNPQVLABGWEWFWJWEIFUEUCWFWJWDFIUEWJFXIVMVRWJIFWJERSZCGVNZIRSZAXLWIAXKCG
+      ACDEGJGKLMNVOVPUHWJWMXLXMUKXFXKXMCWHGCUFWHUMEIRQVSVTVBVCXIWAWBWCWB $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x y D $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    dvmptlog.d $e |- D = ( CC \ ( -oo (,] 0 ) ) $.
+    dvmptlog.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptlog.a $e |- ( ( ph /\ x e. X ) -> A e. D ) $.
+    dvmptlog.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptlog.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    $( Function-builder for derivative, chain rule for the complex logarithm
+       of a function with values off the branch cut: the derivative of ` ( log
+       o. f ) ` is ` f `` / f ` .  Compare ~ dvmptrelog .  Ported from theorem
+       "HasDerivAt.clog" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptlog $p |- ( ph -> ( S _D ( x e. X |-> ( log ` A ) ) ) = ( x e. X
+        |-> ( B / A ) ) ) $=
+      ( vy clog cmpt cdv co cc wcel cfv c1 cdiv cmul cv cr cpr cnelprrecn simpr
+      a1i wa crp wi ellogdm simplbi syl cc0 wne logdmn0 logcld reccld cres cdif
+      csn crn wf1o wf logf1o f1of mp1i wss logdmss feqresmpt oveq2d wceq eqtr3d
+      dvlog fveq2 oveq2 dvmptco dvmptcl divrec2d eqcomd mpteq2dva eqtrd ) AFBHC
+      OUAZPQRBHUBCUCRZDUDRZPBHDCUCRZPABNCDNUEZOUAZUBWJUCRZFSWFWGGSHEJSUFSUGTAUH
+      UJKLAWJETZUKZWJWNWMWJSTZAWMUIZWMWOWJUFTWJULTUMWJEIUNUOUPZWNWMWJUQURWPWJEI
+      USUPZUTWNWJWQWRVAMASOEVBZQRZSNEWKPZQRNEWLPZAWSXASQANSUQVDVCZOVEZEOXCXDOVF
+      XCXDOVGAVHXCXDOVIVJEXCVKAEIVLUJVMVNWTXBVOANEIVQUJVPWJCOVRWJCUBUCVSVTABHWH
+      WIABUEHTUKZWIWHXEDCABCDFGHJXECETZCSTZKXFXGCUFTCULTUMCEIUNUOUPZLMWAXHXEXFC
+      UQURKCEIUSUPWBWCWDWE $.
+  $}
+
+  ${
     $d x y u v D $.  $d x y u v J $.  $d x y u K $.
     cxpcn.d $e |- D = ( CC \ ( -oo (,] 0 ) ) $.
     cxpcn.j $e |- J = ( TopOpen ` CCfld ) $.

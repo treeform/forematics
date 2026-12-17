@@ -417983,6 +417983,93 @@ $)
   $}
 
   ${
+    $d u v $.
+    $d u v E $.
+    $d u v F $.
+    $d u v G $.
+    $d u v Q $.
+    $d u v W $.
+    $d u v Y $.
+    $d u v D $.
+    $d u v ph $.
+    $d u v x $.
+    $d u v y $.
+    metlipco.c $e |- ( ph -> C e. ( Met ` X ) ) $.
+    metlipco.d $e |- ( ph -> D e. ( Met ` Y ) ) $.
+    metlipco.e $e |- ( ph -> E e. ( Met ` W ) ) $.
+    metlipco.f $e |- ( ph -> F : X --> Y ) $.
+    metlipco.g $e |- ( ph -> G : Y --> W ) $.
+    metlipco.r $e |- ( ph -> R e. RR+ ) $.
+    metlipco.q $e |- ( ph -> Q e. RR+ ) $.
+    metlipco.l $e |- ( ( ph /\ ( x e. X /\ y e. X ) ) ->
+      ( ( F ` x ) D ( F ` y ) ) <_ ( R x. ( x C y ) ) ) $.
+    metlipco.k $e |- ( ( ph /\ ( u e. Y /\ v e. Y ) ) ->
+      ( ( G ` u ) E ( G ` v ) ) <_ ( Q x. ( u D v ) ) ) $.
+    $( The composition of maps between metric spaces with Lipschitz bounds `
+       R ` and ` Q ` has Lipschitz bound ` ( Q x. R ) ` .  Compare ~ metlipucn
+       .  Ported from theorem "LipschitzWith.comp" in Lean's Mathlib
+       (Mathlib.Topology.EMetricSpace.Lipschitz).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    metlipco $p |- ( ( ph /\ ( x e. X /\ y e. X ) ) -> ( ( ( G o. F ) ` x )
+        E ( ( G o. F ) ` y ) ) <_ ( ( Q x. R ) x. ( x C y ) ) ) $=
+      ( cv wcel wa ccom cfv co cmul cle wf wceq simpl syl simprl syl2anc simprr
+      fvco3 oveq12d cmet cr ffvelcdmd metcl syl3anc rpred remulcld fveq2 oveq1d
+      crp wbr oveq1 oveq2d breq12d oveq2 wral ralrimivva adantr rpge0d lemul2ad
+      rspc2dv letrd recnd mulassd breqtrrd eqbrtrd ) ABUEZNUFZCUEZNUFZUGZUGZWHL
+      KUHZUIZWJWNUIZJUJWHKUIZLUIZWJKUIZLUIZJUJZHIUKUJWHWJFUJZUKUJZULWMWOWRWPWTJ
+      WMNOKUMZWIWOWRUNWMAXDAWLUOZSUPZAWIWKUQZNOWHLKUTURWMXDWKWPWTUNXFAWIWKUSZNO
+      WJLKUTURVAWMXAHIXBUKUJZUKUJZXCULWMXAHWQWSGUJZUKUJZXJWMJMVBUIUFZWRMUFWTMUF
+      XAVCUFWMAXMXERUPWMOMWQLWMAOMLUMXETUPZWMNOWHKXFXGVDZVDWMOMWSLXNWMNOWJKXFXH
+      VDZVDWRWTJMVEVFWMHXKWMHWMAHVKUFXEUBUPZVGZWMGOVBUIUFZWQOUFWSOUFXKVCUFWMAXS
+      XEQUPXOXPWQWSGOVEVFZVHWMHXIXRWMIXBWMIWMAIVKUFXEUAUPVGZWMFNVBUIUFZWIWKXBVC
+      UFWMAYBXEPUPXGXHWHWJFNVEVFZVHZVHWMEUEZLUIZDUEZLUIZJUJZHYEYGGUJZUKUJZULVLZ
+      XAXLULVLWRYHJUJZHWQYGGUJZUKUJZULVLEDWQWSOOYEWQUNZYIYMYKYOULYPYFWRYHJYEWQL
+      VIVJYPYJYNHUKYEWQYGGVMVNVOYGWSUNZYMXAYOXLULYQYHWTWRJYGWSLVIVNYQYNXKHUKYGW
+      SWQGVPVNVOAYLDOVQEOVQWLAYLEDOOUDVRVSXOXPWBWMXKXIHXTYDXRWMHXQVTUCWAWCWMHIX
+      BWMHXRWDWMIYAWDWMXBYCWDWEWFWG $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y C $.
+    $d x y D $.
+    $d x y G $.
+    $d x y R $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y ph $.
+    caulip.z $e |- Z = ( ZZ>= ` M ) $.
+    caulip.c $e |- ( ph -> C e. ( Met ` X ) ) $.
+    caulip.d $e |- ( ph -> D e. ( Met ` Y ) ) $.
+    caulip.m $e |- ( ph -> M e. ZZ ) $.
+    caulip.f $e |- ( ph -> F : Z --> X ) $.
+    caulip.h $e |- ( ph -> F e. ( Cau ` C ) ) $.
+    caulip.g $e |- ( ph -> G : X --> Y ) $.
+    caulip.r $e |- ( ph -> R e. RR+ ) $.
+    caulip.l $e |- ( ( ph /\ ( x e. X /\ y e. X ) ) ->
+      ( ( G ` x ) D ( G ` y ) ) <_ ( R x. ( x C y ) ) ) $.
+    $( A map between metric spaces with a Lipschitz bound ` R ` maps Cauchy
+       sequences to Cauchy sequences.  Compare ~ cauucn and ~ metlipucn .
+       Ported from theorem "LipschitzWith.cauchySeq__comp" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.MetricSpace.Lipschitz).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    caulip $p |- ( ph -> ( G o. F ) e. ( Cau ` D ) ) $=
+      ( cmetu cfv eqid cuz wcel uzid syl wceq a1i eleqtrrd ffvelcdmd ne0d cxmet
+      cz cmet metxmet metlipucn cauucn ) ADEDUBUCZGHIEUBUCZJKLMUTUDZVAUDZAKIGUC
+      ZHUCAJKVDHSALJIGQAIIUEUCZLAIUOUFIVEUFPIUGUHLVEUIAMUJUKULZULUMZADJUPUCUFDJ
+      UNUCUFNDJUQUHAEKUPUCUFEKUNUCUFOEKUQUHPQRABCDEFUTHVAJKVBVCAJVDVFUMVGNOSTUA
+      URUS $.
+  $}
+
+  ${
     $d f x D $.  $d f x J $.  $d f x X $.  $d f x Y $.
     metsscmetcld.j $e |- J = ( MetOpen ` D ) $.
     $( A complete subspace of a metric space is closed in the parent space.

@@ -181432,6 +181432,296 @@ $)
 
   ${
     $d n r R $.
+    $d n V $.
+    $( The reflexive-transitive closure of a relation is a relation.
+       Compare ~ reltrclfv .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    relrtrclfv $p |- ( ( R e. V /\ Rel R ) -> Rel ( t* ` R ) ) $=
+      ( vn vr wcel wrel wa crtcl cfv cn0 cv crelexp co ciun simpr adantr crtrcl
+      wral cvv wceq relexpreld ralrimiva reliun sylibr dfrtrcl2 simpl syl nn0ex
+      elex ovex iunex a1i oveq1 iuneq2d df-rtrclrec fvmptg syl2anc eqtrd releqd
+      mpbird ) ABEZAFZGZAHIZFCJACKZLMZNZFZVCVFFZCJRVHVCVICJVCVEJEZGAVEVCVBVJVAV
+      BOZPVCVJOUAUBCJVFUCUDVCVDVGVCVDAQIZVGVCAVKUEVCASEZVGSEZVLVGTVCVAVMVAVBUFA
+      BUIUGVNVCCJVFUHAVELUJUKULDACJDKZVELMZNVGSSQVOATCJVPVFVOAVELUMUNCDUOUPUQUR
+      USUT $.
+  $}
+
+  ${
+    $( A relation is included in its reflexive-transitive closure, stated
+       for one step.  Compare ~ rtrclreclem1 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclbr1 $p |- ( ( ( R e. V /\ Rel R ) /\ A R B ) -> A ( t* ` R ) B )
+        $=
+      ( wcel wa wbr crtcl cfv crtrcl simpl rtrclreclem1 simpr dfrtrcl2 sseqtrrd
+      wrel ssbrd imp ) CDEZCPZFZABCGABCHIZGUACUBABUACCJIUBUACDSTKLUACSTMNOQR $.
+  $}
+
+  ${
+    $( The reflexive-transitive closure of a relation is reflexive on the
+       field of the relation.  Compare ~ rtrclreclem2 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rtrclrefl $p |- ( ( ( R e. V /\ Rel R ) /\ A e. ( dom R u. ran R ) ) ->
+        A ( t* ` R ) A ) $=
+      ( wcel wrel wa cdm crn cun cid cres wbr crtcl cfv wceq eqidd simpr resieq
+      wb cuni syl2anc mpbird wss crtrcl syl reseq2d simpl rtrclreclem2 eqsstrrd
+      relfld dfrtrcl2 sseqtrrd adantr ssbrd mpd ) BCDZBEZFZABGBHIZDZFZAAJUSKZLZ
+      AABMNZLVAVCAAOZVAAPVAUTUTVCVESURUTQZVFUSAARUAUBVAVBVDAAURVBVDUCUTURVBBUDN
+      ZVDURVBJBTTZKVGURVHUSJURUQVHUSOUPUQQZBUJUEUFURBCVIUPUQUGUHUIURBVIUKULUMUN
+      UO $.
+  $}
+
+  ${
+    $( The reflexive-transitive closure of a relation is transitive.
+       Compare ~ rtrclreclem3 .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrcltr $p |- ( ( ( R e. V /\ Rel R ) /\ A ( t* ` R ) B /\ B ( t* ` R )
+        C ) -> A ( t* ` R ) C ) $=
+      ( wcel wrel wa crtcl cfv wbr w3a ccom cvv relrtrclfv syl syl2anc brrelex2
+      simp1 wss simp2 brrelex1 simp3 3jca jca brcogw crtrcl simp1r rtrclreclem3
+      dfrtrcl2 coeq12d sseq12d mpbird ssbrd mpd ) DEFZDGZHZABDIJZKZBCUSKZLZACUS
+      USMZKZACUSKVBANFZCNFZBNFZLUTVAHVDVBVEVFVGVBUSGZUTVEVBURVHURUTVASDEOPZURUT
+      VAUAZABUSUBQVBVHVAVFVIURUTVAUCZBCUSRQVBVHUTVGVIVJABUSRQUDVBUTVAVJVKUEACUS
+      USNNBNUFQVBVCUSACVBVCUSTDUGJZVLMZVLTVBDUPUQUTVAUHZUIVBVCVMUSVLVBUSVLUSVLV
+      BDVNUJZVOUKVOULUMUNUO $.
+  $}
+
+  ${
+    $( Appending a step of a relation to a path in its reflexive-transitive
+       closure.  Compare ~ rtrclfvcoss2 .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclstepr $p |- ( ( ( R e. V /\ Rel R ) /\ A ( t* ` R ) B /\ B R C )
+        -> A ( t* ` R ) C ) $=
+      ( wcel wrel wa crtcl cfv wbr w3a simp1 simp2 jca rtrclbr1 rtrcltr syl3anc
+      simp3 syl ) DEFDGHZABDIJZKZBCDKZLZUAUCBCUBKZACUBKUAUCUDMZUAUCUDNUEUAUDHUF
+      UEUAUDUGUAUCUDSOBCDEPTABCDEQR $.
+  $}
+
+  ${
+    $( Prepending a step of a relation to a path in its reflexive-transitive
+       closure.  Compare ~ rtrclfvcoss1 .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclstepl $p |- ( ( ( R e. V /\ Rel R ) /\ A R B /\ B ( t* ` R ) C )
+        -> A ( t* ` R ) C ) $=
+      ( wcel wrel wa wbr crtcl cfv w3a simp1 simp2 jca rtrclbr1 rtrcltr syl3anc
+      syl simp3 ) DEFDGHZABDIZBCDJKZIZLZUAABUCIZUDACUCIUAUBUDMZUEUAUBHUFUEUAUBU
+      GUAUBUDNOABDEPSUAUBUDTABCDEQR $.
+  $}
+
+  ${
+    $d i j k x A $.
+    $d i j k x B $.
+    $d i j k x R $.
+    $d i j k x V $.
+    $( Decomposition of a path in the reflexive-transitive closure at its
+       last step: either it is empty or it ends with a step of the relation.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclcaser $p |- ( ( ( R e. V /\ Rel R ) /\ A ( t* ` R ) B ) -> ( A = B
+        \/ E. x ( A ( t* ` R ) x /\ x R B ) ) ) $=
+      ( vj wcel wa wbr wceq cv wex wo syl2anc eqeq2 breq2 anbi2d exbidv orbi12d
+      cvv vi wrel crtcl cfv simpr simplr simpl relrtrclfv syl brrelex1 brrelex2
+      vk eqid a1i wi cdm crn cun simplll simprd eqbrtrd releldm elun1 rtrclrefl
+      orci breqtrd simprl simprr rtrclstepr syl3anc ex exlimdv imp jaodan breq1
+      jca vex anbi12d spcev olcd rtrclind mpd ) DEGZDUBZHZBCDUCUDZIZHZWGBCJZBAK
+      ZWFIZWJCDIZHZALZMZWEWGUEZBUAKZJZWKWJWQDIZHZALZMBULKZJZWKWJXBDIZHZALZMZBBJ
+      ZWKWJBDIZHZALZMZBFKZJZWKWJXMDIZHZALZMZWOWHULDBUAFTTCWCWDWGUFWHWFUBZWGBTGW
+      HWEXSWEWGUGDEUHUIZWPBCWFUJNWHXSWGCTGXTWPBCWFUKNWQBJZWRXHXAXKWQBBOYAWTXJAY
+      AWSXIWKWQBWJDPQRSWQXBJZWRXCXAXFWQXBBOYBWTXEAYBWSXDWKWQXBWJDPQRSWQXMJZWRXN
+      XAXQWQXMBOYCWTXPAYCWSXOWKWQXMWJDPQRSXBCJZXCWIXFWNXBCBOYDXEWMAYDXDWLWKXBCW
+      JDPQRSXLWHXHXKBUMVEUNWHXMXBDIZXRXGUOWHYEHZXRXGYFXRHZXFXCYGBXMWFIZYEHZXFYG
+      YHYEYFXNYHXQYFXNHZBBXMWFYJWEBDUPZDUQZURGZBBWFIWEWGYEXNUSZYJBYKGZYMYJWDBXB
+      DIYOYJWCWDYNUTYJBXMXBDYFXNUEZWHYEXNUFVABXBDVBNBYKYLVCUIBDEVDNYPVFYFXQYHYF
+      XPYHAYFXPYHYFXPHWEWKXOYHWEWGYEXPUSYFWKXOVGYFWKXOVHBWJXMDEVIVJVKVLVMVNWHYE
+      XRUFVPXEYIAXMFVQWJXMJWKYHXDYEWJXMBWFPWJXMXBDVOVRVSUIVTVKVKWAWB $.
+  $}
+
+  ${
+    $d i j k x A $.
+    $d i j k x B $.
+    $d i j k x R $.
+    $d i j k x V $.
+    $( Decomposition of a path in the reflexive-transitive closure at its
+       first step: either it is empty or it starts with a step of the relation.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclcasel $p |- ( ( ( R e. V /\ Rel R ) /\ A ( t* ` R ) B ) -> ( A = B
+        \/ E. x ( A R x /\ x ( t* ` R ) B ) ) ) $=
+      ( vk wcel wa wbr wceq cv wex wo syl2anc eqeq2 breq2 anbi2d exbidv orbi12d
+      cvv vi wrel crtcl cfv simpr simplr simpl relrtrclfv syl brrelex1 brrelex2
+      vj eqid a1i wi eqbrtrd cdm crn cun simplll simprd relelrn elun2 rtrclrefl
+      orci jca vex breq1 anbi12d simprl simprr rtrclstepr syl3anc ex eximdv imp
+      spcev jaodan olcd rtrclind mpd ) DEGZDUBZHZBCDUCUDZIZHZWFBCJZBAKZDIZWICWE
+      IZHZALZMZWDWFUEZBUAKZJZWJWIWPWEIZHZALZMBFKZJZWJWIXAWEIZHZALZMZBBJZWJWIBWE
+      IZHZALZMZBULKZJZWJWIXLWEIZHZALZMZWNWGFDBUAULTTCWBWCWFUFWGWEUBZWFBTGWGWDXR
+      WDWFUGDEUHUIZWOBCWEUJNWGXRWFCTGXSWOBCWEUKNWPBJZWQXGWTXJWPBBOXTWSXIAXTWRXH
+      WJWPBWIWEPQRSWPXAJZWQXBWTXEWPXABOYAWSXDAYAWRXCWJWPXAWIWEPQRSWPXLJZWQXMWTX
+      PWPXLBOYBWSXOAYBWRXNWJWPXLWIWEPQRSXACJZXBWHXEWMXACBOYCXDWLAYCXCWKWJXACWIW
+      EPQRSXKWGXGXJBUMVEUNWGXLXADIZXQXFUOWGYDHZXQXFYEXQHXEXBYEXMXEXPYEXMHZBXADI
+      ZXAXAWEIZHZXEYFYGYHYFBXLXADYEXMUEWGYDXMUFZUPYFWDXADUQZDURZUSGZYHWDWFYDXMU
+      TZYFXAYLGZYMYFWCYDYOYFWBWCYNVAYJXLXADVBNXAYLYKVCUIXADEVDNVFXDYIAXAFVGWIXA
+      JWJYGXCYHWIXABDPWIXAXAWEVHVIVQUIYEXPXEYEXOXDAYEXOXDYEXOHZWJXCYEWJXNVJYPWD
+      XNYDXCWDWFYDXOUTYEWJXNVKWGYDXOUFWIXLXADEVLVMVFVNVOVPVRVSVNVNVTWA $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x R $.
+    $d x V $.
+    $( A point outside the domain of a relation reaches only itself in the
+       reflexive-transitive closure.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclndm $p |- ( ( ( R e. V /\ Rel R ) /\ A ( t* ` R ) B /\ -. A e. dom
+        R ) -> A = B ) $=
+      ( vx wcel wrel wa crtcl cfv wbr cdm wn w3a cv wex wceq wo simp3 simpl1 ex
+      simprd simprl releldm syl2anc exlimdv mtod simp1 simp2 jca rtrclcasel syl
+      orel2 sylc ) CDFZCGZHZABCIJZKZACLFZMZNZAEOZCKZVCBURKZHZEPZMABQZVGRZVHVBVG
+      UTUQUSVASVBVFUTEVBVFUTVBVFHZUPVDUTVJUOUPUQUSVAVFTUBVBVDVEUCAVCCUDUEUAUFUG
+      VBUQUSHVIVBUQUSUQUSVAUHUQUSVAUIUJEABCDUKULVGVHUMUN $.
+  $}
+
+  ${
+    $d i j k x A $.
+    $d i j k x B $.
+    $d i j k x C $.
+    $d i j k x R $.
+    $d i j k x V $.
+    $( For a function, two points reached from the same point in the
+       reflexive-transitive closure are comparable: one reaches the other.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclfuncomp $p |- ( ( ( R e. V /\ Fun R ) /\ A ( t* ` R ) B /\ A ( t*
+        ` R ) C ) -> ( B ( t* ` R ) C \/ C ( t* ` R ) B ) ) $=
+      ( vx wcel wa wbr wo cvv syl syl2anc wceq breq1 breq2 orbi12d adantr simpr
+      cv vi vk vj wfun crtcl cfv w3a simp2 wrel simp1r funrel simp1l relrtrclfv
+      jca brrelex1 brrelex2 simp3 orcd wex simpll simplr eqbrtrrd rtrclbr1 olcd
+      wi simprl funbrfv sylc eqtr3d simprr ex exlimdv imp rtrclcasel rtrclstepr
+      mpjaodan syl3anc jaodan rtrclind mpd ) DEGZDUDZHZABDUEUFZIZACWDIZUGZWEBCW
+      DIZCBWDIZJZWCWEWFUHZUATZCWDIZCWLWDIZJUBTZCWDIZCWOWDIZJZWFCAWDIZJUCTZCWDIZ
+      CWTWDIZJZWJWGUBDAUAUCKKBWGWBDUIZWAWBWEWFUJZDUKLZWGWDUIZWEAKGWGWAXDHZXGWGW
+      AXDWAWBWEWFULXFUNZDEUMLZWKABWDUOMWGXGWEBKGXJWKABWDUPMWLANWMWFWNWSWLACWDOW
+      LACWDPQWLWONWMWPWNWQWLWOCWDOWLWOCWDPQWLWTNWMXAWNXBWLWTCWDOWLWTCWDPQWOBNWP
+      WHWQWIWOBCWDOWOBCWDPQWGWFWSWCWEWFUQURWGWTWODIZXCWRVEWGXKHZXCWRXLXAWRXBXLX
+      AHZWTCNZWRWTFTZDIZXOCWDIZHZFUSZXMXNHZWQWPXTXHCWODIWQXMXHXNXMWGXHWGXKXAUTZ
+      XILZRXTWTCWODXMXNSXMXKXNWGXKXAVAZRVBCWODEVCMVDXMXSWRXMXRWRFXMXRWRXMXRHZWP
+      WQYDXOWOCWDYDWTDUFZXOWOYDWBXPYEXONXMWBXRXMWGWBYAXELRZXMXPXQVFWTXODVGVHYDW
+      BXKYEWONYFXMXKXRYCRWTWODVGVHVIXMXPXQVJVBURVKVLVMXMXHXAHXNXSJXMXHXAYBXLXAS
+      UNFWTCDEVNLVPXLXBHZWQWPYGXHXBXKWQYGWGXHWGXKXBUTXILXLXBSWGXKXBVACWTWODEVOV
+      QVDVRVKVKVSVT $.
+  $}
+
+  ${
+    $( For a function, a point outside its domain reached from a point in
+       the reflexive-transitive closure is unique: a deterministic run halts in
+       at most one state.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclfunhalt $p |- ( ( ( R e. V /\ Fun R ) /\ ( A ( t* ` R ) B /\ -. B
+        e. dom R ) /\ ( A ( t* ` R ) C /\ -. C e. dom R ) ) -> B = C ) $=
+      ( wcel wfun wa crtcl cfv wbr cdm wn w3a wceq wrel adantr rtrclndm syl3anc
+      simpr simp1l simp1r funrel syl simp2r simp3r eqcomd wo simp1 rtrclfuncomp
+      jca simp2l simp3l mpjaodan ) DEFZDGZHZABDIJZKZBDLZFMZHZACURKZCUTFMZHZNZBC
+      URKZBCOZCBURKZVFVGHUODPZHZVGVAVHVFVKVGVFUOVJUOUPVBVEUAVFUPVJUOUPVBVEUBDUC
+      UDUKZQVFVGTVFVAVGUQUSVAVEUEQBCDERSVFVIHZCBVMVKVIVDCBOVFVKVIVLQVFVITVFVDVI
+      UQVBVCVDUFQCBDERSUGVFUQUSVCVGVIUHUQVBVEUIUQUSVAVEULUQVBVCVDUMABCDEUJSUN
+      $.
+  $}
+
+  ${
+    $d i j k x y A $.
+    $d i j k x y B $.
+    $d i j k x y P $.
+    $d i j k x y R $.
+    $d i j k x y V $.
+    $( A class closed under steps of a relation is closed under its
+       reflexive-transitive closure: an invariant is preserved along a path.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclinv $p |- ( ( ( R e. V /\ Rel R ) /\ A. x e. P A. y ( x R y -> y
+        e. P ) /\ ( A e. P /\ A ( t* ` R ) B ) ) -> B e. P ) $=
+      ( vi vk vj wcel wrel wa cv wbr wi wal cvv syl eleq1 wral crtcl cfv simp3r
+      simp1r simp1 relrtrclfv brrelex1 syl2anc brrelex2 simp3l simp2 wceq breq1
+      w3a imbi1d albidv rspcv com12 vex breq2 imbi12d spcv syl6 com23 rtrclind
+      mpd ) FGKZFLZMZANZBNZFOZVLEKZPZBQZAEUAZCEKZCDFUBUCZOZMZUOZVTDEKZVJVQVRVTU
+      DZHNZEKINZEKZVRJNZEKZWCWBIFCHJRRDVHVIVQWAUEWBVSLZVTCRKWBVJWJVJVQWAUFFGUGS
+      ZWDCDVSUHUIWBWJVTDRKWKWDCDVSUJUIWECETWEWFETWEWHETWFDETVJVQVRVTUKWBWIWHWFF
+      OZWGWBWIWHVLFOZVNPZBQZWLWGPZWBVQWIWOPVJVQWAULWIVQWOVPWOAWHEVKWHUMZVOWNBWQ
+      VMWMVNVKWHVLFUNUPUQURUSSWNWPBWFIUTVLWFUMWMWLVNWGVLWFWHFVAVLWFETVBVCVDVEVF
+      VG $.
+  $}
+
+  ${
+    $d i j k x y A $.
+    $d i j k x y B $.
+    $d i j k x y F $.
+    $d i j k x y R $.
+    $d i j k x y S $.
+    $d i j k x y V $.
+    $d i j k x y W $.
+    $( A map which sends steps of ` R ` to steps of ` S ` sends paths in the
+       reflexive-transitive closure of ` R ` to paths in that of ` S ` , if the
+       image of the start is in the field of ` S ` .  This lifts one-step
+       congruence rules to several steps.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclimg $p |- ( ( ( ( R e. V /\ Rel R ) /\ ( S e. W /\ Rel S ) /\ A. x
+        A. y ( x R y -> ( F ` x ) S ( F ` y ) ) ) /\ ( A ( t* ` R ) B /\ ( F `
+        A ) e. ( dom S u. ran S ) ) ) -> ( F ` A ) ( t* ` S ) ( F ` B ) ) $=
+      ( wcel wa cv wbr cfv wi cvv syl wceq fveq2 breq2d vi vk vj wrel wal crtcl
+      w3a cdm crn cun simprl simpl1 simprd relrtrclfv brrelex1 syl2anc brrelex2
+      simpl2 simprr rtrclrefl simpll simpr simplr simpl3 breq12 breq12d imbi12d
+      vex simpl fveq2d spc2gv mp2an mpd rtrclstepr syl3anc ex rtrclind ) EHJZEU
+      DZKZFIJFUDKZALZBLZEMZWBGNZWCGNZFMZOZBUEAUEZUGZCDEUFNZMZCGNZFUHFUIUJJZKZKZ
+      WLWMDGNZFUFNZMZWJWLWNUKZWMUALZGNZWRMWMUBLZGNZWRMZWMWMWRMZWMUCLZGNZWRMZWSW
+      PUBECUAUCPPDWPVRVSVTWAWIWOULZUMWPWKUDZWLCPJWPVTXKXJEHUNQZWTCDWKUOUPWPXKWL
+      DPJXLWTCDWKUQUPXACRXBWMWMWRXACGSTXAXCRXBXDWMWRXAXCGSTXAXGRXBXHWMWRXAXGGST
+      XCDRXDWQWMWRXCDGSTWPWAWNXFVTWAWIWOURZWJWLWNUSWMFIUTUPWPXGXCEMZXIXEOWPXNKZ
+      XIXEXOXIKZWAXIXHXDFMZXEXPWPWAWPXNXIVAZXMQXOXIVBXPXNXQWPXNXIVCXPWIXNXQOZXP
+      WPWIXRVTWAWIWOVDQXGPJXCPJWIXSOUCVHUBVHWHXSABXGXCPPWBXGRZWCXCRZKZWDXNWGXQW
+      BXGWCXCEVEYBWEXHWFXDFYBWBXGGXTYAVIVJYBWCXCGXTYAVBVJVFVGVKVLQVMWMXHXDFIVNV
+      OVPVPVQVM $.
+  $}
+
+  ${
+    $d n r R $.
     $( Value of the reflexive-transitive closure built as the union of all
        powers of a relation.  Compare ~ dfrtrclrec2 .  AI generated: this
        statement, its proof and this description were written by the Claude

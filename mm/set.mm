@@ -330685,6 +330685,141 @@ $)
   $}
 
   ${
+    ipneg1.v $e |- V = ( Base ` W ) $.
+    ipneg1.h $e |- ., = ( .i ` W ) $.
+    ipneg1.f $e |- F = ( Scalar ` W ) $.
+    ipneg1.m $e |- M = ( invg ` W ) $.
+    ipneg1.n $e |- N = ( invg ` F ) $.
+    ipneg1.z $e |- Z = ( 0g ` F ) $.
+    ipneg1.o $e |- .0. = ( 0g ` W ) $.
+    $( The inner product with a negated left argument is the negative of the
+       inner product.  Compare ~ ipsubdir .  Ported from theorem
+       "inner__neg__left" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ipneg1 $p |- ( ( W e. PreHil /\ A e. V /\ B e. V ) -> ( ( M ` A ) ., B
+        ) = ( N ` ( A ., B ) ) ) $=
+      ( wcel cfv co cphl w3a csg cgrp wceq clmod simp1 phllmod syl lmodgrp eqid
+      simp2 grpinvval2 syl2anc oveq1d lmod0vcl simp3 3jca ipsubdir ip0l cbs csr
+      3eqtrd crg phlsrng srngring ringgrp 3syl ipcl eqtr4d ) HUARZAGRZBGRZUBZAE
+      SZBDTZJABDTZCUCSZTZVQFSZVNVPIAHUCSZTZBDTZIBDTZVQVRTZVSVNVOWBBDVNHUDRZVLVO
+      WBUEVNHUFRZWFVNVKWGVKVLVMUGZHUHUIZHUJUIVKVLVMULZGHWAEAIKWAUKZNQUMUNUOVNVK
+      IGRZVLVMUBWCWEUEWHVNWLVLVMVNWGWLWIGHIKQUPUIWJVKVLVMUQZURIABVRCDWAGHMLKWKV
+      RUKZUSUNVNWDJVQVRVNVKVMWDJUEWHWMBCDGHIJMLKPQUTUNUOVCVNCUDRZVQCVASZRVTVSUE
+      VNVKWOWHVKCVBRCVDRWOCHMVECVFCVGVHUIABCDWPGHMLKWPUKZVIWPCVRFVQJWQWNOPUMUNV
+      J $.
+  $}
+
+  ${
+    ipneg2.v $e |- V = ( Base ` W ) $.
+    ipneg2.h $e |- ., = ( .i ` W ) $.
+    ipneg2.f $e |- F = ( Scalar ` W ) $.
+    ipneg2.m $e |- M = ( invg ` W ) $.
+    ipneg2.n $e |- N = ( invg ` F ) $.
+    ipneg2.z $e |- Z = ( 0g ` F ) $.
+    ipneg2.o $e |- .0. = ( 0g ` W ) $.
+    $( The inner product with a negated right argument is the negative of
+       the inner product.  Compare ~ ipsubdi .  Ported from theorem
+       "inner__neg__right" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ipneg2 $p |- ( ( W e. PreHil /\ A e. V /\ B e. V ) -> ( A ., ( M ` B )
+        ) = ( N ` ( A ., B ) ) ) $=
+      ( wcel cfv co cphl w3a csg cgrp wceq clmod simp1 phllmod syl lmodgrp eqid
+      simp3 grpinvval2 syl2anc oveq2d simp2 lmod0vcl 3jca ipsubdi oveq1d 3eqtrd
+      ip0r cbs csr crg phlsrng srngring ringgrp 3syl ipcl eqtr4d ) HUARZAGRZBGR
+      ZUBZABESZDTZJABDTZCUCSZTZVRFSZVOVQAIBHUCSZTZDTZAIDTZVRVSTZVTVOVPWCADVOHUD
+      RZVNVPWCUEVOHUFRZWGVOVLWHVLVMVNUGZHUHUIZHUJUIVLVMVNULZGHWBEBIKWBUKZNQUMUN
+      UOVOVLVMIGRZVNUBWDWFUEWIVOVMWMVNVLVMVNUPZVOWHWMWJGHIKQUQUIWKURAIBVSCDWBGH
+      MLKWLVSUKZUSUNVOWEJVRVSVOVLVMWEJUEWIWNACDGHIJMLKPQVBUNUTVAVOCUDRZVRCVCSZR
+      WAVTUEVOVLWPWIVLCVDRCVERWPCHMVFCVGCVHVIUIABCDWQGHMLKWQUKZVJWQCVSFVRJWRWOO
+      PUMUNVK $.
+  $}
+
+  ${
+    ip2neg.v $e |- V = ( Base ` W ) $.
+    ip2neg.h $e |- ., = ( .i ` W ) $.
+    ip2neg.f $e |- F = ( Scalar ` W ) $.
+    ip2neg.m $e |- M = ( invg ` W ) $.
+    ip2neg.n $e |- N = ( invg ` F ) $.
+    ip2neg.z $e |- Z = ( 0g ` F ) $.
+    ip2neg.o $e |- .0. = ( 0g ` W ) $.
+    $( Negating both arguments does not change the inner product.  Compare ~
+       ipneg1 and ~ ipneg2 .  Ported from theorem "inner__neg__neg" in Lean's
+       Mathlib (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ip2neg $p |- ( ( W e. PreHil /\ A e. V /\ B e. V ) -> ( ( M ` A ) ., (
+        M ` B ) ) = ( A ., B ) ) $=
+      ( wcel cfv co cphl w3a wceq simp1 simp2 cgrp phllmod syl lmodgrp grpinvcl
+      clmod simp3 syl2anc ipneg1 syl3anc ipneg2 fveq2d cbs csr phlsrng srngring
+      crg ringgrp 3syl eqid ipcl grpinvinv 3eqtrd ) HUARZAGRZBGRZUBZAESBESZDTZA
+      VMDTZFSZABDTZFSZFSZVQVLVIVJVMGRZVNVPUCVIVJVKUDZVIVJVKUEVLHUFRZVKVTVLHUKRZ
+      WBVLVIWCWAHUGUHHUIUHVIVJVKULGHEBKNUJUMAVMCDEFGHIJKLMNOPQUNUOVLVOVRFABCDEF
+      GHIJKLMNOPQUPUQVLCUFRZVQCURSZRVSVQUCVLVIWDWAVICUSRCVBRWDCHMUTCVACVCVDUHAB
+      CDWEGHMLKWEVEZVFWECFVQWFOVGUMVH $.
+  $}
+
+  ${
+    ipne0.v $e |- V = ( Base ` W ) $.
+    ipne0.h $e |- ., = ( .i ` W ) $.
+    ipne0.f $e |- F = ( Scalar ` W ) $.
+    ipne0.z $e |- Z = ( 0g ` F ) $.
+    ipne0.o $e |- .0. = ( 0g ` W ) $.
+    $( The inner product of a vector with itself is nonzero iff the vector
+       is nonzero.  Negated form of ~ ipeq0 .  Ported from theorem
+       "inner__self__ne__zero" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ipne0 $p |- ( ( W e. PreHil /\ A e. V ) -> ( ( A ., A ) =/= Z <-> A =/=
+        .0. ) ) $=
+      ( cphl wcel wa co ipeq0 necon3bid ) EMNADNOAACPGAFABCDEFGJIHKLQR $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x V $.
+    $d x W $.
+    $d x ., $.
+    ip2eqr.h $e |- ., = ( .i ` W ) $.
+    ip2eqr.v $e |- V = ( Base ` W ) $.
+    $( Two vectors are equal iff their inner products with every vector on
+       the right are equal.  Compare ~ ip2eq .  Ported from theorem
+       "ext__iff__inner__right" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ip2eqr $p |- ( ( W e. PreHil /\ A e. V /\ B e. V ) -> ( A = B <-> A. x
+        e. V ( A ., x ) = ( B ., x ) ) ) $=
+      ( cphl wcel w3a wceq cv co wral wi cfv eqid ipcj syl3anc ralrimivw a1i wa
+      oveq1 csca cstv fveq2 simpl1 simpl2 simpr eqeq12d imbitrid ralimdva ip2eq
+      simpl3 sylibrd impbid ) FIJZBEJZCEJZKZBCLZBAMZDNZCVCDNZLZAEOZVBVGPVAVBVFA
+      EBCVCDUDUAUBVAVGVCBDNZVCCDNZLZAEOVBVAVFVJAEVFVDFUEQZUFQZQZVEVLQZLVAVCEJZU
+      CZVJVDVEVLUGVPVMVHVNVIVPURUSVOVMVHLURUSUTVOUHZURUSUTVOUIVAVOUJZBVCVKDVLEF
+      VKRZGHVLRZSTVPURUTVOVNVILVQURUSUTVOUOVRCVCVKDVLEFVSGHVTSTUKULUMABCDEFGHUN
+      UPUQ $.
+  $}
+
+  ${
     $d q x y z ph $.  $d q w x y z W $.
     $( Set of vectors $)
     isphld.v $e |- ( ph -> V = ( Base ` W ) ) $.

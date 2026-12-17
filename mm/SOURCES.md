@@ -1,7 +1,8 @@
 # Proof sources and credits
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
-The table records additional contributions imported on 17 December 2026.
+The first table records contributions imported before the foundation split.
+[Subsequent imports](#additional-proofs-after-the-foundation-split) are listed separately.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -86,7 +87,7 @@ A separate verification run replayed the 1,498 proofs and their prerequisites in
 
 The starting point was [Forematics 3add726](https://github.com/treeform/forematics/blob/3add726a254dc9f1f3883745568c24032de877fe/mm/set.mm). All 62,458 original proofs are accounted for across the files below. Individual contribution comments, hypotheses and distinct-variable conditions are preserved. Where a scope was shared across files, the separate copy uses `alt.` prefixes for local hypothesis labels.
 
-* [set.mm](set.mm) contains 60,053 original proofs plus 72 derived statements. Its set-theory axioms are `ax-ext`, `ax-rep`, `ax-pow`, `ax-un`, `ax-reg`, `ax-inf` and `ax-ac`. It retains the first-order logic rules and axioms `ax-mp`, `ax-gen` and `ax-1` through `ax-13`, as well as syntax and definitions.
+* [set.mm](set.mm) retained 60,053 original proofs plus 72 derived statements at the split. Its set-theory axioms are `ax-ext`, `ax-rep`, `ax-pow`, `ax-un`, `ax-reg`, `ax-inf` and `ax-ac`. It retains the first-order logic rules and axioms `ax-mp`, `ax-gen` and `ax-1` through `ax-13`, as well as syntax and definitions.
 * [groth.mm](groth.mm) contains `ax-groth` and the 22 proofs that use it directly or indirectly. These include five results from Rohan Ridenour’s mathbox. Conditional results about inaccessible cardinals and universes remain in the core when they can be proved there.
 * [extra.mm](extra.mm) contains 30 other assumptions and 1,230 proofs that use them. They include 17 postulates for the old Hilbert space symbols, two extended-real structure assumptions, three provability rules, a finite-field existence assumption and seven number-theory assumptions. These are results relative to the stated assumptions. The split makes no claim that a different proof in ZFC is impossible.
 * [quarantine.mm.disabled](quarantine.mm.disabled) preserves the old `ax-riotaBAD` and 1,153 dependent proofs for repair. The original authors warn that this axiom conflicts with `df-riota`. The archive also holds the unused syntax and definition of `mGMdl`. In `df-gmdl` the variable `c` in the second conjunct is outside its quantifier. No theorem uses this definition.
@@ -97,3 +98,29 @@ The starting point was [Forematics 3add726](https://github.com/treeform/foremati
 The 72 historical labels now have explicit Metamath proofs. For 68 labels, existing statements supply the conclusion with compatible hypotheses and distinct-variable requirements. The choice and regularity sections were reordered to put the derivations first. For example, `ax-ac` now leads to `axac2`, `ax-ac2`, `axdc`, `ax-dc`, `axcc` and `ax-cc`. The proof of `ax-hilex` uses Norman Megill’s argument in `axhilex-zf` with only `df-hba` and `hlex`. OpenAI Codex supplied the proof steps for Benoît Jubin’s singleton, binary union and adjunction statements (`ax-bj-sn`, `ax-bj-bun`, `ax-bj-adj`) using his existing equivalences and the corresponding set-existence theorems.
 
 Historical comments about which axioms a construction needs describe the upstream presentation. The machine-readable usage restrictions were narrowed or removed where the expanded dependencies would violate them. Forematics and Metamath verified the core and the two optional extensions individually and together. The independent mmverify.py verifier also checked the core. Proof verification checks deductions from the declared premises. It does not establish consistency of the premises.
+
+## Additional proofs after the foundation split
+
+The first batch after [d7cb775](https://github.com/treeform/forematics/commit/d7cb775) adds 648 proved statements to the core. Of these, 647 are ports of public proofs and one is a new proof of an axiom used in the source. The core now has 60,773 proofs. It uses the same axioms, definitions, syntax and variables as before this batch.
+
+The links point to the exact CC0 snapshots used. Counts include supporting lemmas. The individual proofs retain the contributors’ names and revision credits. The two Metamath databases sometimes share results. For example, the graph edge identity appears here once as `edgaval`.
+
+| Source | Proofs | Selected results and contributors |
+| --- | ---: | --- |
+| [iset.mm 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) | 355 | Transfinite recursion (`tfri1d`, `tfri2d`), finite products (`fprodcom2fi`), groups, rings, modules, graph walks and the Königsberg graph. Jim Kingdon, Mario Carneiro, Alexander van der Vekens, Stefan O’Rear, Benoît Jubin, Norman Megill, Scott Fenton, Thierry Arnoux, Steven Nguyen and Frédéric Liné. |
+| [iset.mm dfdb8ad](https://github.com/metamath/set.mm/blob/dfdb8ad1a5f47f0325ea0c08c5d8f20ca2c927ff/iset.mm) | 7 | Supports, equinumerosity and algebraic structures. Stefan O’Rear, Norman Megill, Jim Kingdon and Mario Carneiro. |
+| [iset.mm 184808b](https://github.com/metamath/set.mm/blob/184808b68276601ef830d2ab4ceed426185c5845/iset.mm) | 7 | Restricted generalization, integer induction and divisibility. Jim Kingdon, Mario Carneiro, Norman Megill, Alexander van der Vekens and Stanislas Polu. |
+| [iset.mm cd587dc](https://github.com/metamath/set.mm/blob/cd587dcaf9211a787d4c3d4f78b5c7b2ee3488e6/iset.mm) | 16 | Substitution, subsets and Cartesian products. Jim Kingdon, Norman Megill, Mario Carneiro and Alexander van der Vekens. |
+| [iset.mm d3fcfe1](https://github.com/metamath/set.mm/blob/d3fcfe1a02d32e0de123bb442eb374460cfca36c/iset.mm) | 27 | Quantifier rules and transfinite recursion (`tfrlemi14`). Jim Kingdon and Norman Megill. |
+| [set.mm dfdb8ad](https://github.com/metamath/set.mm/blob/dfdb8ad1a5f47f0325ea0c08c5d8f20ca2c927ff/set.mm) | 62 | Permutations of finite intervals (`metakunt34`), factorials and finite birthdays of inverse powers of two (`pw2bday`). metakunt, Wolf Lammen, Alexander van der Vekens, Steven Nguyen, Ender Ting, Scott Fenton, Norman Megill and Mario Carneiro. |
+| [set.mm 184808b](https://github.com/metamath/set.mm/blob/184808b68276601ef830d2ab4ceed426185c5845/set.mm) | 36 | Founded induction, module dimension (`rgmoddim`) and graph isomorphisms. Scott Fenton, Alexander van der Vekens, Thierry Arnoux, Mario Carneiro, Wolf Lammen, Steven Nguyen, Rohan Ridenour, Norman Megill and Stefan O’Rear. |
+| [set.mm cd587dc](https://github.com/metamath/set.mm/blob/cd587dcaf9211a787d4c3d4f78b5c7b2ee3488e6/set.mm) | 56 | Subwords, closed walks and surreal numbers. Alexander van der Vekens, Benoît Jubin, Stefan O’Rear, Scott Fenton, Norman Megill, Mario Carneiro and Glauco Siliprandi. |
+| [set.mm d3fcfe1](https://github.com/metamath/set.mm/blob/d3fcfe1a02d32e0de123bb442eb374460cfca36c/set.mm) | 14 | Functions, order and units of the integers (`zrngunit`). Alexander van der Vekens, Scott Fenton, Benoît Jubin, Stefan O’Rear, Mario Carneiro and Jon Pennant. |
+| [set.mm 0436004](https://github.com/metamath/set.mm/blob/0436004a1baa2a35a443e50fb71bc5120c6d9c22/set.mm) | 6 | Suprema, dyadic squares and substitution. Norman Megill, Drahflow, Thierry Arnoux and Mario Carneiro. |
+| [set.mm 7d51d40](https://github.com/metamath/set.mm/blob/7d51d402fc0c77443559df6bd4e66ce17a4d06de/set.mm) | 55 | Quantification, arithmetic and normed spaces. Norman Megill, Mario Carneiro, Scott Fenton, Paul Chapman, Steve Rodriguez and Chen-Pang He. |
+| [mm-tactics file1.mm](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/file1.mm) and [solver output](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/output2.txt) · [CC0](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/LICENSE) | 4 | GinoGiotto’s `hypneg1` and three solver proofs (`gglong`, `walsh2`, `ggancom`). The port uses `biimtrid` for `syl5bi` and `notnotrdd` for `notnotrddd`. |
+| [w4.mm 676d195](https://github.com/GinoGiotto/w4.mm/blob/676d195759a15faa5cc028fa2cd82e0898d04f2b/w4.mm) · [CC0](https://github.com/GinoGiotto/w4.mm/blob/676d195759a15faa5cc028fa2cd82e0898d04f2b/LICENSE) | 3 | GinoGiotto’s `th0` and `th0i` are now `wal4s` and `wal4i`. OpenAI Codex derived the source axiom `w4` as the theorem `walsh4` using existing classical logic. |
+
+The 412 proofs from [the Intuitionistic Logic Explorer](https://us.metamath.org/ileuni/mmil.html) replay with the definitions of this classical database. The port preserves their conclusions, hypotheses and required distinct-variable conditions. It adjusts argument order, expands some helper proofs and renames local variables where necessary. The `iset-` prefix distinguishes 37 labels from existing ones.
+
+Forematics, Metamath and mmverify.py checked all 60,773 proofs. Metamath also checked markup and independence of contributor mathboxes. A separate comparison checked for repeated statements and hypotheses up to variable renaming in the core, both extensions and quarantine.

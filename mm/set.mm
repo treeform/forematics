@@ -221238,6 +221238,81 @@ $)
   $}
 
   ${
+    $( The square of an integer modulo four is the integer modulo two.
+       Compare ~ sqoddmod4 and ~ sqmod2 .  Ported from theorem
+       "Int.sq__emod__four" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqmod4 $p |- ( N e. ZZ -> ( ( N ^ 2 ) mod 4 ) = ( N mod 2 ) ) $=
+      ( cz wcel c2 cdvds wbr cexp co c4 cmo wceq wa cc0 simpr a1i simpl syl2anc
+      wb mpbid syl 2z dvdssq sq2 breq1i sylib cn 4nn zsqcl dvdsval3 mod2eq0even
+      mpbird eqtr4d wn c1 sqoddmod4 mod2eq1n2dvds pm2.61dan ) ABCZDAEFZADGHZIJH
+      ZADJHZKURUSLZVAMVBVCIUTEFZVAMKZVCDDGHZUTEFZVDVCUSVGURUSNZVCDBCZURUSVGRVIV
+      CUAOURUSPZDAUBQSVFIUTEUCUDUEVCIUFCZUTBCZVDVERVKVCUGOVCURVLVJAUHTIUTUIQSVC
+      VBMKZUSVHVCURVMUSRVJAUJTUKULURUSUMZLZVAUNVBAUOVOVBUNKZVNURVNNVOURVPVNRURV
+      NPAUPTUKULUQ $.
+  $}
+
+  ${
+    $( A power of minus one only depends on the exponent modulo two.
+       Compare ~ m1expe and ~ m1expo .  Ported from theorem
+       "neg__one__pow__eq__pow__mod__two" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Commute).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    m1expmod2 $p |- ( N e. ZZ -> ( -u 1 ^ N ) = ( -u 1 ^ ( N mod 2 ) ) ) $=
+      ( cz wcel c2 c1 cexp co wceq wa simpr syl cc0 wb mpbird oveq2d neg1cn a1i
+      simpl eqtrd eqtr4d cdvds wbr cneg cmo m1expe mod2eq0even cc mod2eq1n2dvds
+      exp0d wn m1expo exp1d pm2.61dan ) ABCZDAUAUBZEUCZAFGZUPADUDGZFGZHUNUOIZUQ
+      EUSUTUOUQEHUNUOJZAUEKUTUSUPLFGEUTURLUPFUTURLHZUOVAUTUNVBUOMUNUORAUFKNOUTU
+      PUPUGCZUTPQUISTUNUOUJZIZUQUPUSAUKVEUSUPEFGUPVEUREUPFVEUREHZVDUNVDJVEUNVFV
+      DMUNVDRAUHKNOVEUPVCVEPQULSTUM $.
+  $}
+
+  ${
+    evenltp1d.m $e |- ( ph -> M e. ZZ ) $.
+    evenltp1d.n $e |- ( ph -> N e. ZZ ) $.
+    evenltp1d.dm $e |- ( ph -> 2 || M ) $.
+    evenltp1d.dn $e |- ( ph -> 2 || N ) $.
+    evenltp1d.lt $e |- ( ph -> M < N ) $.
+    $( If an even integer is less than another even integer, then so is its
+       successor.  Compare ~ zltp1le and ~ n2dvdsp1 .  Ported from theorem
+       "Nat.add__one__lt__of__even" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Nat.Even).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    evenltp1d $p |- ( ph -> ( M + 1 ) < N ) $=
+      ( c1 caddc clt wbr cz wcel wb syl2anc c2 cdvds cr zred co cle wne zltp1le
+      mpbid wn n2dvdsp1 syl mpbird nbrne1 wa peano2zd ltlen mpbir2and ) ABIJUAZ
+      CKLZUOCUBLZCUOUCZABCKLZUQHABMNZCMNUSUQODEBCUDPUEAQCRLQUORLUFZURGAVAQBRLZF
+      AUTVAVBODBUGUHUIQCUORUJPAUOSNCSNUPUQURUKOAUOABDULTACETUOCUMPUN $.
+  $}
+
+  ${
+    $( The sign of an integer is even iff the integer is zero.  Compare ~
+       sgn0bi .  Ported from theorem "Int.even__sign__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Int.Parity).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2dvdssgn $p |- ( N e. ZZ -> ( 2 || ( sgn ` N ) <-> N = 0 ) ) $=
+      ( cz wcel c2 csgn cdvds wbr cc0 wceq wb c1 breq2 bibi1d wa a1i clt neneqd
+      simpr wn 2falsed cfv cneg rexrd dvds0 ax-mp 2thd n2dvds1 gt0ne0d n2dvdsm1
+      zre 2z lt0ne0d sgn3da ) ABCZDAEUAZFGZAHIZJDHFGZUQJDKFGZUQJDKUBZFGZUQJAUNA
+      AUJUCUOHIUPURUQUOHDFLMUOKIUPUSUQUOKDFLMUOUTIUPVAUQUOUTDFLMUNUQNZURUQURVBD
+      BCURUKDUDUEOUNUQRUFUNHAPGZNZUSUQUSSVDUGOVDAHVDAUNVCRUHQTUNAHPGZNZVAUQVASV
+      FUIOVFAHVFAUNVERULQTUM $.
+  $}
+
+  ${
     prmeqorrpd.p $e |- ( ph -> P e. Prime ) $.
     prmeqorrpd.n $e |- ( ph -> N e. NN ) $.
     prmeqorrpd.le $e |- ( ph -> N <_ P ) $.

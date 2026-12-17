@@ -341674,6 +341674,67 @@ $)
   $}
 
   ${
+    chrrhmf1.b $e |- B = ( Base ` R ) $.
+    chrrhmf1.c $e |- C = ( Base ` S ) $.
+    $( The codomain of an injective ring homomorphism has the same
+       characteristic as its domain.  Compare ~ chrrhm .  Ported from theorem
+       "charP__of__injective__ringHom" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Algebra).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrrhmf1 $p |- ( ( F e. ( R RingHom S ) /\ F : B -1-1-> C ) -> ( chr `
+        S ) = ( chr ` R ) ) $=
+      ( crh co wcel wf1 wa cur cfv cod cchr wceq eqid syl chrval rhm1 cmhm cghm
+      simpl fveq2d rhmghm ghmmhm simpr rhmrcl1 ringidcl odmhmf1 syl3anc 3eqtr3g
+      crg eqtr3d ) ECDHIJZABEKZLZDMNZDONZNZCMNZCONZNZDPNZCPNZURVBENZUTNZVAVDURV
+      GUSUTURUPVGUSQUPUQUDZCDVBEUSVBRZUSRZUASUEURECDUBIJZUQVBAJZVHVDQURECDUCIJZ
+      VLURUPVNVICDEUFSCDEUGSUPUQUHURCUNJZVMURUPVOVICDEUISACVBFVJUJSVBUTECDVCABF
+      VCRZUTRZUKULUOVEDUSUTVQVKVERTVFCVBVCVPVJVFRTUM $.
+  $}
+
+  ${
+    drnghmchr.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    drnghmchr.r $e |- ( ph -> R e. DivRing ) $.
+    drnghmchr.s $e |- ( ph -> S e. NzRing ) $.
+    $( A ring homomorphism from a division ring to a nonzero ring preserves
+       the characteristic.  Compare ~ fldextchr .  Ported from theorem
+       "RingHom.charP__iff__charP" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Algebra).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    drnghmchr $p |- ( ph -> ( chr ` S ) = ( chr ` R ) ) $=
+      ( crh co wcel cbs cfv wf1 cchr wceq c0g eqid drnghmf1 chrrhmf1 syl2anc )
+      ADBCHIJBKLZCKLZDMCNLBNLOEAUAUBBCDBPLZCPLZUAQZUBQZUCQUDQEFGRUAUBBCDUEUFST
+      $.
+  $}
+
+  ${
+    chrzrhmod.c $e |- C = ( chr ` R ) $.
+    chrzrhmod.l $e |- L = ( ZRHom ` R ) $.
+    $( In a ring of positive characteristic, the image of an integer equals
+       the image of its remainder modulo the characteristic.  In Mathlib the
+       characteristic may also be zero.  Compare ~ chrcong .  Ported from
+       theorem "CharP.intCast__eq__intCast__mod" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrzrhmod $p |- ( ( R e. Ring /\ C e. NN /\ N e. ZZ ) -> ( L ` N ) = (
+        L ` ( N mod C ) ) ) $=
+      ( crg wcel cn cz w3a cmo co cmin cfv wceq syl2anc wb syl3anc mpbid wbr cr
+      cdvds crp simp3 simp2 nnrpd modabs2 eqcomd cn0 zmodcl nn0zd moddvds simp1
+      zred c0g eqid chrcong ) BGHZAIHZDJHZKZADDALMZNMUCUAZDCOVCCOPZVBVCVCALMZPZ
+      VDVBVFVCVBDUBHAUDHVFVCPVBDUSUTVAUEZUOVBAUSUTVAUFZUGDAUHQUIVBUTVAVCJHZVGVD
+      RVIVHVBVCVBVAUTVCUJHVHVIDAUKQULZDVCAUMSTVBUSVAVJVDVERUSUTVAUNVHVKABCDVCBU
+      POZEFVLUQURST $.
+  $}
+
+  ${
     $d x C $.
     $d x L $.
     $d x N $.

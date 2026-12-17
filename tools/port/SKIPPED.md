@@ -704,7 +704,7 @@ with the relation hypothesis of `gaorb`.
 | `MulAction.orbitRel` is an equivalence relation | exists | `gaorber` |
 | `MulAction.mem_fixedPoints`, `mem_fixedBy` | exists in a mathbox | `isfxp`, `fxpgaval`; not usable in the main part. |
 | `mem_fixedPoints'`, `subsingleton_orbit_iff_mem_fixedPoints`, `mem_fixedPoints_iff_card_orbit_eq_one` | blocked | No fixed point set in the main part. |
-| `MulAction.smul_orbit`, `smul_orbit_subset` | open | Pointwise image of an orbit under a map. |
+| `MulAction.smul_orbit`, `smul_orbit_subset` | ported | `gaorbima` (`agent_gact3.py`). |
 | `mapsTo_smul_orbit`, `MulAction.orbit_smul_subset` | covered | By the ported `gaorbcl`, `gaorbga`. |
 | `orbit_subgroup_subset`, `mem_orbit_of_mem_orbit_subgroup` | ported | `gaorbsubgss`, `gaorbsubg` (`agent_gact2.py`). `orbitRel_subgroup_le` was not found in current Mathlib. |
 | `stabilizer_smul_eq_stabilizer_map_conj`, `stabilizerEquivStabilizer*` | hard | Conjugate subgroups or isomorphisms between stabilizers. |
@@ -1121,7 +1121,7 @@ existed, and in prime powers.
 | `Nat.dvd_prime_pow`, `Nat.eq_or_coprime_of_le_prime` | ported | `dvdsprmpwbd`, `prmeqorrpd` (`agent_ntprm2.py`). |
 | `Nat.Prime.mul_eq_prime_sq_iff` | hard | Case split and cancellation, over 60 steps. |
 | `Nat.minFac_prime`, `minFac_dvd`, `minFac_le_of_dvd`, `minFac_le`, `Prime.minFac_eq`, `minFac_eq_two_iff`, `not_prime_iff_minFac_lt` | ported | `agent_minfac.py` (anchor `maxprmfct`); the least prime factor is `inf ( { z e. Prime | z || N } , RR , < )`. |
-| `minFac_sq_le_self`, `minFac_le_div` | open | About 40 steps. |
+| `minFac_sq_le_self`, `minFac_le_div` | ported | `minprmfctsqle`, `minprmfctlediv` (`agent_minfac2.py`). |
 | `Int.even_mul`, `even_add_one`, `even_or_odd` | exists | `euclemma` with `2prm`, `oddp1even`, `zeo5` |
 | `Int.even_add`, `Int.even_sub`, `Int.odd_sub`, `Int.odd_pow` | ported | `2dvdsaddbd`, `2dvdssubbd`, `n2dvdssubbd`, `n2dvdsexpbd`. |
 
@@ -1264,7 +1264,7 @@ and `ixxdisj` lemmas make further interval-kind variants short.
 | `Icc_union_Icc_eq_Icc` | exists | `iccsplit` for reals; an extended real form is open. |
 | `Ioo_insert_left`, `Ioo_union_right`, `Ico_insert_right`, `Ioo_union_both`, `Icc_sdiff_both` | exists | `snunioo`, `ioounsn`, `snunico`, `prunioo`, `iccdifprioo` |
 | `Icc_union_Ico_eq_Ico`, `Ioc_union_Icc_eq_Ioc`, `Icc_union_Icc_eq_Icc`, `Ico_subset_Ico_iff`, `Ioc_subset_Ioc_iff`, `Ico_disjoint_Ico`, `Ioc_disjoint_Ioc`, `Icc_sdiff_left`, `Ico_sdiff_left`, `Ioc_sdiff_right`, `compl_Iic`, `compl_Iio`, `compl_Ioi` | ported | `agent_ivl2.py` (anchor `iocunioo`); ray complements are relative to `RR*`. `compl_Ici` is the mathbox `xrdifh`. |
-| images of intervals under translation and negation | open | Not looked at; `iccshftr`, `iccdil` give membership forms. |
+| `Set.image_add_const_Icc`, `image_add_const_Ioo`, `image_add_const_Ico`, `image_const_add_Icc` | ported | `agent_ivl3.py` (anchor `icccntri`). Negation images have generated names with no literal use. |
 | integer ranges `( M ... N )`, `( M ..^ N )` | open | Not looked at. |
 
 ## Complex numbers: real and imaginary parts, conjugate, absolute value (`Mathlib.Basic.Complex.Basic`, `Analysis.Complex.Norm`)
@@ -1356,12 +1356,13 @@ division form or only for `K e. ( 0 ... N )`.
 | `choose_zero_right`, `choose_succ_succ`, `choose_self`, `choose_one_right`, `choose_two_right`, `choose_symm`, `choose_pos`, `choose_eq_zero_of_lt` | exists | `bcn0`, `bcpasc`, `bcnn`, `bcn1`, `bcn2`, `bccmpl`, `bccl2`, `bcval4` |
 | `choose_le_centralBinom`, `choose_le_succ_of_lt_half_left`, `sum_range_choose`, `add_pow`, `four_pow_lt_mul_centralBinom` | exists | `bcmax`, `bcmono`, `binom11`, `binom`, `bclbnd` |
 | `choose_le_succ`, `choose_le_choose`, `sum_Icc_choose` | exists in a mathbox | `bcled`, `bcle2d`, `bccolsum` |
-| `choose_le_middle` | open | `bcmax` covers only even rows. |
+| `choose_le_middle` | ported | `bcmaxfl` (`agent_bcctr3.py`). |
 | `centralBinom_lt_four_pow`, `choose_lt_two_pow` | hard | Strict bounds need a second nonzero term split off `binom11`, about 60 steps. |
 | `centralBinom_strictMono`, `choose_mul_add`, `descFactorial_le_pow` | ported | `bcctrlt` (`agent_bcctr2.py`), `bcmuladd`, `fallfacleexp` (`agent_fallfac3.py`). |
 | `sum_range_choose_halfway` | open | Not done. |
 | `choose_eq_one_iff` | hard | Needs strict lower bounds inside the row. |
-| `choose_le_pow`, `choose_lt_pow`, `pow_le_choose` | open | Need the falling factorial bounds. |
+| `choose_le_pow`, `choose_le_pow_div` | ported | `bcleexp`, `bcleexpfac` (`agent_bcctr3.py`). |
+| `choose_lt_pow`, `pow_le_choose` | open | Need later lemmas or falling factorial bounds. |
 | `multichoose_*` | blocked | No multichoose in set.mm. |
 
 ## Finite, countable and infinite sets (`Mathlib.Data.Set.Finite.*`, `Basic.Finite.Prod`, `Data.Set.Countable`, `Data.Fintype.Pigeonhole`)
@@ -1398,7 +1399,7 @@ mathbox.
 | `pi_pos`, `pi_gt_three`, `sin_pi`, `cos_pi`, `sin_pi_div_two`, `sin_add_pi`, `cos_add_pi`, `sin_pi_div_two_sub`, `sin_add_int_mul_two_pi`, `sin_int_mul_pi`, `abs_cos_int_mul_pi` | exists | `pipos`, `pigt3`, `sinpi`, `cospi`, `sinhalfpi`, `sinppi`, `cosppi`, `sinhalfpim`, `sinper`, `sinkpi`, `coskpi` |
 | `sin_sub_int_mul_pi`, `cos_sub_int_mul_pi`, `tan_sub_pi`, `tan_pi_sub`, `tan_pi`, `tan_sub_int_mul_pi`, `cos_int_mul_two_pi_add_pi`, `tan_pi_div_six`, `exp_neg_pi_div_two_mul_I`, `exp_add_pi_mul_I`, `sin_nonpos_of_nonpos_of_neg_pi_le`, `cos_nonpos_of_pi_div_two_le_of_le` | ported | `agent_trigpi2.py`. |
 | `tan_pi_div_four`, `sin_pi_div_four`, `sin_pi_div_six`, `sin_pi_div_three` | exists | `tan4thpi`, `sincos4thpi`, `sincos6thpi`, `sincos3rdpi` |
-| `cos_pi_div_eight` | open | Not attempted. |
+| `cos_pi_div_eight`, `sin_pi_div_eight` and the sixteenth and thirty-second forms | ported | `agent_trig3.py` (anchor `tan6thpi`), through half-angle helpers. |
 | `tan_pi_div_two`, `tan_nonneg_of_nonneg_of_le_pi_div_two` | blocked | `tan` is undefined at half pi. |
 | `sin_pos_of_pos_of_lt_pi`, `cos_pos_of_mem_Ioo`, `tan_pos_of_pos_of_lt_pi_div_two`, `sin_eq_zero_iff`, `cos_eq_one_iff`, `sin_lt`, `injOn_cos` | exists | `sinq12gt0`, `cosq14gt0`, `tanrpcl`, `sineq0`, `coseq1`, `sinltx`, `cos11` |
 | `cos_one_le`, `sin_gt_sub_cube`, `mul_le_sin`, `abs_sin_sub_sin_le` | hard | Sharper series bounds, derivative or convexity arguments. |
@@ -1600,9 +1601,10 @@ quotient lemmas need no divisibility hypothesis.
 | `multiplicity_mul`, `multiplicity_pow`, `multiplicity_prime_pow`, `padicValRat.neg`, `padicValRat.div`, `min_le_padicValRat_add` | exists | `pcmul`, `pcexp`, `pcid`, `pcneg`, `pcqdiv`, `pcadd` |
 | `multiplicity_eq_zero_of_not_dvd`, `multiplicity_dvd_iff_le`, `pow_multiplicity_dvd`, `multiplicity_factorial`, `multiplicity_choose` | exists | `pceq0`, `pcdvdsb`, `pcdvds`, `pcfac`, `pcbc` |
 | `multiplicity_prime_prime_pow`, `multiplicity_mul_pow_left`, `multiplicity_mul_pow_right`, `multiplicity_base_mul` | ported | `agent_ntpc2.py` (anchor `pclcm`). |
-| `multiplicity_le_nat_log` | open | About 20 steps. |
+| `multiplicity_le_nat_log`, `Nat.le_log_iff_pow_le`, `Nat.log_lt_iff_lt_pow` | ported | `pclefllogb`, `lefllogb`, `fllogblt` (`agent_ntpc3.py`); `Nat.log` is the floor of `logb`. |
 | digit-sum formulas | blocked | No digit sums in set.mm. |
-| `Squarefree` lemmas | open | Not looked at; set.mm's notion is `( mmu ` N ) =/= 0`. |
+| `Nat.squarefree_mul`, `coprime_of_squarefree_mul`, `squarefree_mul_iff`, `squarefree_pow_iff` | ported | `agent_ntphi3.py` (anchor `mumul`). |
+| `squarefree_one`, `Prime.squarefree` | open | Not attempted. |
 
 ## Special ring elements: regular, nilpotent, idempotent, irreducible (`Mathlib.Algebra.Regular.Basic`, `GroupWithZero.NonZeroDivisors`, `RingTheory.Nilpotent.*`, `Ring.Idempotent`, `Group.Irreducible.*`, `Prime.Defs`)
 
@@ -1660,7 +1662,7 @@ Siliprandi's and Brendan Leahy's mathboxes have more `itg` lemmas.
 | `MeasureTheory.integral_add`, `integral_sub`, `integral_neg`, `integral_const_mul`, `integral_mono`, `setIntegral_nonneg`, `norm_integral_le_integral_norm`, `setIntegral_union`, `setIntegral_const`, `integral_re`, `integral_finsetSum` | exists | `itgadd`, `itgsub`, `itgneg`, `itgmulc2`, `itgle`, `itgge0`, `itgabs`, `itgsplit`, `itgconst`, `itgre`, `itgfsum` |
 | `Integrable.add`, `.sub`, `.neg`, `.const_mul`, `.abs`, `IntegrableOn.mono_set` | exists | `ibladd`, `iblsub`, `iblneg`, `iblmulc2`, `iblabs`, `iblss` |
 | `intervalIntegral.integral_comp_add_right`, `IntegrableOn.union`, `integral_sin`, `integral_cos` | exists in a mathbox | `itgsbtaddcnst`, `iblsplit`, `itgsincmulx`, `itgcoscmulx` |
-| `intervalIntegral.integral_mul_const`, `intervalIntegral.integral_div`, `integral_interval_add_interval_comm`, `norm_integral_le_of_norm_le_const`, `intervalIntegral.integral_finsetSum` | open | Same pattern as the ported `ditgmulc2`, `ditgsubl`, `ditgabs`, `ditgadd`. |
+| `intervalIntegral.integral_mul_const`, `integral_div`, `integral_interval_add_interval_comm`, `integral_interval_sub_interval_comm`, `norm_integral_le_abs_integral_norm`, `norm_integral_le_of_norm_le_const`, `integral_const_on_unit_interval`, `intervalIntegral.integral_finsetSum` | ported | `agent_itg2.py` (anchor `ditgge0`). |
 | `integral_comp_neg`, `integral_comp_mul_right`, `integral_exp`, `integral_inv` | open | Need `itgsubst` or `ftc2ditg` with continuity work; long. |
 | `integral_pos`, `integral_eq_zero_iff_of_nonneg_ae`, `integral_log`, `integral_sin_sq` | hard | Almost-everywhere reasoning or long computations. |
 
@@ -1678,8 +1680,8 @@ Ported in `agent_volleb.py` (anchor `mbfmulc2`). Outer measure is
 | `Real.volume_Icc`, `volume_Ioc`, `volume_Ico`, `volume_singleton`, `measure_union_le`, `measure_sdiff`, `MeasurableSet.iInter`, `Measurable.abs` | exists in a mathbox | `volicc`, `volioc`, `volico`, `volsn`, `meaunle`, `meadif`, `saliincl`, `ftc1anclem1` |
 | `MeasurableSet.compl`, `union`, `inter`, `diff`, `iUnion`, `IsOpen.measurableSet`, intervals | exists | `cmmbl`, `unmbl`, `inmbl`, `difmbl`, `iunmbl`, `opnmbl`, `ioombl`, `icombl`, `iccmbl` |
 | `Measurable.add`, `sub`, `mul`, `neg`, `const_mul`, `max`, composition with continuous maps, limits, preimages of intervals and open sets | exists | `mbfadd`, `mbfsub`, `mbfmul`, `mbfneg`, `mbfmulc2`, `mbfmax`, `cncombf`, `mbflim`, `mbfima`, `mbfimaopn` |
-| `IsCompact.measurableSet`, a `vol` form of translation invariance, preimage of a closed set | open | Short from the ported `cldmbl` and `shftmbl`, `ovolshft`. |
-| `Measurable.const_add`, `add_const` | open | Generated names; literal uses not checked. |
+| `IsCompact.measurableSet`, `measure_preimage_add_right`, `measure_preimage_add`, `measure_sdiff` | ported | `cmpmbl`, `volshft`, `volshft2`, `voldif` (`agent_volleb2.py`), with the helper `mbfimacld`. |
+| `Measurable.const_add`, `add_const` | naming | Generated names used only in dot form. |
 | `Monotone.measurable` | hard | Probably long. |
 
 ## Natural isomorphisms, functor categories, opposite categories (`Mathlib.CategoryTheory.NatIso`, `Functor.Category`, `Opposites`)
@@ -1693,7 +1695,7 @@ opposite-category and functor-composition material.
 | `NatTrans.ext`, initial and terminal objects in the opposite, `NatTrans.op`, horizontal composition | exists in a mathbox | `nateq`, `oppcinito`, `oppctermo`, `natoppf`, `fuco22` |
 | `op_comp`, `op_id`, `isIso_op`, `op_inv`, `Functor.op`, `op_epi_of_mono`, split monos in the opposite | exists | `oppcco`, `oppcid`, `oppciso`, `oppcinv`, `funcoppc`, `oppcmon`, `oppcsect` |
 | `NatIso.cancel_natIso_inv_left`, `inv_inv_app` | covered | The ported `fucisorcan`, `fucinvfv` applied to the inverse. |
-| `NatIso.cancel_natIso_hom_right_assoc`, `NatIso.isIso_map_iff` | open | Not attempted. |
+| `NatIso.cancel_natIso_hom_right_assoc`, `NatIso.isIso_map_iff` | ported | `fucisolcan2`, `fucisomap` (`agent_natiso2.py`). |
 | `isIso_prod_iff`, `Prod.fac`, `Prod.fac'` | ported | `xpciso`, `xpcfac`, `xpcfac2` (`agent_xpccat.py`, anchor `xpccat`), with helpers `xpcsect`, `xpcinv`. |
 | `ObjectProperty.isIso_hom_iff`, `hom_inv`, `FullSubcategory.id_hom` | ported | `subcfulliso`, `subcfullinv`, `subcfullid` (`agent_subcat.py`, anchor `inclfusubc`), with helpers `subciso`, `subcmon`, `subcepi`. |
 | `types_comp_apply`, `types_id_apply`, `Types.initial_iff_empty` | ported | `setccofv`, `setcidfv`, `setcinito` (`agent_setcat.py`, anchor `setciso`), with helpers `setctermo`, `setcfuncco`, `setcfuncid`; names made by the `elementwise` attribute are not counted as Mathlib names. |
@@ -1711,7 +1713,7 @@ Ported in `agent_mon1p.py` (anchor `idomrootle`) and `agent_dgrpow.py`
 |---|---|---|
 | `degree_X_sub_C`, `monic_X_sub_C`, `degree_add_eq_left_of_degree_lt`, `degree_C_mul`, `degree_le_zero_iff`, `dvd_iff_isRoot`, `modByMonic_X_sub_C_eq_C_eval`, `degree_modByMonic_lt`, `card_roots'` | exists | `ply1remlem`, `deg1add`, `deg1mul3`, `deg1le0`, `facth1`, `ply1rem`, `r1pdeglt`, `fta1g` |
 | `degree_pow`, `Monic.mul`, `Monic.pow`, `isUnit_iff_degree_eq_zero`, `modByMonic_eq_self_iff` | exists in a mathbox | `deg1pow`, `mon1psubm`, `ply1unit`, `r1pid2` |
-| `Polynomial.isUnit_iff` (domain), `divByMonic_eq_zero_iff` | open | From the ported `deg1unit`, `deg1eq0`. |
+| `Polynomial.isUnit_iff`, `divByMonic_eq_zero_iff`, `leadingCoeff_mul_monic`, `leadingCoeff_monic_mul`, `Monic.degree_mul_comm`, `C_mul`, `isUnit_C` | ported | `agent_mon1p2.py` (anchor `fta1geq0`). |
 | `eq_of_infinite_eval_eq`, `funext` for abstract polynomials | open | Need infinite rings. |
 | `leadingCoeff_mul`, `root_mul`, `card_roots'`, `eq_of_infinite_eval_eq` for complex `Poly` | exists | `coemulhi`, `ofmulrt`, `fta1`, `plyexmo` |
 | `leadingCoeff_pow` | hard | Induction. |
@@ -1775,6 +1777,24 @@ Ported in `agent_lmev.py` (anchor `lmres`), `agent_ucnco.py` (anchor
 | subsequences, `tendsto_nhds_of_cauchySeq_of_subseq` | hard | Need `k <_ ( G ` k )` for a strictly increasing index map, by induction. |
 | `LipschitzWith.comp`, Lipschitz image of a Cauchy sequence | open | Combine `metlipucn` and `cauucn`, which sit at different anchors. |
 | Lipschitz maps of bounded sets, `Isometry.*` | blocked | `Bnd` and `Ismty` are mathbox-only. |
+
+## Quadratic residues, sums of squares, divisor functions (`Mathlib.NumberTheory.LegendreSymbol.*`, `ArithmeticFunction.Misc`)
+
+Ported in `agent_lgs.py` (anchor `lgsqrmodndvds`), `agent_lgs2.py` (anchor
+`2lgs`) and `agent_sgm.py` (anchor `sgmmul`). set.mm's `/L` is the Kronecker
+symbol; it differs from Mathlib's symbols at 2 and 0, so Legendre facts are
+ported for odd primes. "Square mod P" is `E. x e. ZZ P || ( ( x ^ 2 ) - A )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `legendreSym.eq_pow`, `eq_zero_iff`, `at_one`, `mul`, `mod`, `eq_one_iff`, `quadratic_reciprocity`, the values at −1 and 2 in iff form | exists | `lgsvalmod`, `lgsprme0`, `1lgs`, `lgsdirprm`, `lgsmod`, `lgsqr`, `lgsquad`, `m1lgs`, `2lgs` |
+| `jacobiSym.one_right`, `trichotomy`, `mul_left`, `mul_right`, `quadratic_reciprocity` | exists | `lgs1`, `lgscl1`, `lgsdir`, `lgsdi`, `lgsquad2` |
+| `jacobiSym.zero_right`, `at_neg_one`, `at_two` as explicit values | blocked | The symbol at zero differs, and the characters `chi_4`, `chi_8` are not in set.mm. |
+| `jacobiSym.mod_right`, `quadratic_reciprocity_if`, `legendreSym.card_sqrts` | hard | Factorization or counting. |
+| `Nat.Prime.sq_add_sq`, `Nat.sum_four_squares`, products of sums of two squares | exists | `2sq`, `4sq`, `mul2sq` |
+| `Nat.euler_four_squares`, the two-square identity | open | No standalone identity; long by hand. |
+| `sigma_zero_apply`, `sigma_apply_prime_pow`, `isMultiplicative_sigma` | exists | `0sgm`, `sgmppw`, `sgmmul` |
+| `sigma_pos`, `sigma_eq_one_iff`, `sigma_mono` | open | Not attempted. |
 
 ## Areas nobody has looked at yet
 

@@ -639664,6 +639664,121 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Roots, pairing and primes in models
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c sqrtw $.
+
+  $( Extend class notation with the constant ` sqrtw ` . $)
+  csqrtw $a class sqrtw $.
+
+  ${
+    $d w x z $.
+    $( Define the square root rounded down in a structure for arithmetic:
+       the element whose square is at most ` X ` while the square of its
+       successor is above ` X ` .  Its existence needs induction.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 17-Dec-2026.) $)
+    df-sqrtw $a |- sqrtw = ( w e. _V |-> ( x e. ( Base ` w ) |-> ( iota_
+      z e. ( Base ` w ) ( ( z ( .r ` w ) z ) ( <_w ` w ) x /\ x ( lt ` w
+      ) ( ( z ( +g ` w ) ( 1r ` w ) ) ( .r ` w ) ( z ( +g ` w ) ( 1r ` w
+      ) ) ) ) ) ) ) $.
+  $}
+
+  $c pairw $.
+
+  $( Extend class notation with the constant ` pairw ` . $)
+  cpairw $a class pairw $.
+
+  ${
+    $d w x y $.
+    $( Define the pairing function in a structure for arithmetic, following
+       the Foundation library: ` ( X ( pairw `` W ) Y ) ` is ` Y ` squared
+       plus ` X ` when ` X ` is below ` Y ` , and ` X ` squared plus ` X `
+       plus ` Y ` otherwise.  In a model with enough induction it is a
+       bijection from pairs to elements.  AI generated:  this definition
+       and its description were written by the Claude Fable 5.2 AI model,
+       not by a human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-pairw $a |- pairw = ( w e. _V |-> ( x e. ( Base ` w ) , y e. (
+      Base ` w ) |-> if ( x ( lt ` w ) y , ( ( y ( .r ` w ) y ) ( +g ` w
+      ) x ) , ( ( ( x ( .r ` w ) x ) ( +g ` w ) x ) ( +g ` w ) y ) ) ) )
+      $.
+  $}
+
+  $c pi1w $.
+
+  $( Extend class notation with the constant ` pi1w ` . $)
+  cpi1w $a class pi1w $.
+
+  ${
+    $d w x y z $.
+    $( Define the first component of an element seen as a pair, see ~
+       df-pairw .  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-pi1w $a |- pi1w = ( w e. _V |-> ( x e. ( Base ` w ) |-> ( iota_ y
+      e. ( Base ` w ) E. z e. ( Base ` w ) ( y ( pairw ` w ) z ) = x ) )
+      ) $.
+  $}
+
+  $c pi2w $.
+
+  $( Extend class notation with the constant ` pi2w ` . $)
+  cpi2w $a class pi2w $.
+
+  ${
+    $d w x y z $.
+    $( Define the second component of an element seen as a pair, see ~
+       df-pairw .  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-pi2w $a |- pi2w = ( w e. _V |-> ( x e. ( Base ` w ) |-> ( iota_ z
+      e. ( Base ` w ) E. y e. ( Base ` w ) ( y ( pairw ` w ) z ) = x ) )
+      ) $.
+  $}
+
+  $c Primew $.
+
+  $( Extend class notation with the constant ` Primew ` . $)
+  cprimew $a class Primew $.
+
+  ${
+    $d w x y $.
+    $( Define the prime elements of a structure for arithmetic: the
+       elements above one whose only divisors are one and themselves.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 17-Dec-2026.) $)
+    df-primew $a |- Primew = ( w e. _V |-> { x e. ( Base ` w ) | ( ( 1r `
+      w ) ( lt ` w ) x /\ A. y e. ( Base ` w ) ( y ( ||w ` w ) x -> ( y =
+      ( 1r ` w ) \/ y = x ) ) ) } ) $.
+  $}
+
+  $c Pow2w $.
+
+  $( Extend class notation with the constant ` Pow2w ` . $)
+  cpow2w $a class Pow2w $.
+
+  ${
+    $d w x y $.
+    $( Define the powers of two in a structure for arithmetic without using
+       exponentiation, following the Foundation library: the positive
+       elements all of whose divisors above one are even.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-pow2w $a |- Pow2w = ( w e. _V |-> { x e. ( Base ` w ) | ( ( 0g ` w
+      ) ( lt ` w ) x /\ A. y e. ( Base ` w ) ( ( ( 1r ` w ) ( lt ` w ) y
+      /\ y ( ||w ` w ) x ) -> ( ( 1r ` w ) ( +g ` w ) ( 1r ` w ) ) ( ||w
+      ` w ) y ) ) } ) $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -779351,6 +779466,24 @@ htmldef "Delta0Setn" as 'Delta0Setn ';
 htmldef "Sigma1Setn" as 'Sigma1Setn ';
  althtmldef "Sigma1Setn" as '&Sigma;<sub>1</sub>Set<sub>n</sub> ';
  latexdef "Sigma1Setn" as "\Sigma_1\mathrm{Set}_n";
+htmldef "sqrtw" as 'sqrtw ';
+ althtmldef "sqrtw" as '&radic;<sub>w</sub> ';
+ latexdef "sqrtw" as "\sqrt{}_w";
+htmldef "pairw" as 'pairw ';
+ althtmldef "pairw" as 'pair<sub>w</sub> ';
+ latexdef "pairw" as "\mathrm{pair}_w";
+htmldef "pi1w" as 'pi1w ';
+ althtmldef "pi1w" as '&pi;1<sub>w</sub> ';
+ latexdef "pi1w" as "\pi_{1w}";
+htmldef "pi2w" as 'pi2w ';
+ althtmldef "pi2w" as '&pi;2<sub>w</sub> ';
+ latexdef "pi2w" as "\pi_{2w}";
+htmldef "Primew" as 'Primew ';
+ althtmldef "Primew" as 'Prime<sub>w</sub> ';
+ latexdef "Primew" as "\mathrm{Prime}_w";
+htmldef "Pow2w" as 'Pow2w ';
+ althtmldef "Pow2w" as 'Pow2<sub>w</sub> ';
+ latexdef "Pow2w" as "\mathrm{Pow2}_w";
 htmldef "<_w" as '<_w ';
  althtmldef "<_w" as '&le;<sub>w</sub> ';
  latexdef "<_w" as "\le_w";

@@ -427297,6 +427297,277 @@ $)
       UBXHUXAYCUVTLXIWMVGXGWSWRWSWEWSXJXK $.
   $}
 
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x y C $.
+    dvmptaddc.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptaddc.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptaddc.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptaddc.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    dvmptaddc.c $e |- ( ph -> C e. CC ) $.
+    $( Function-builder for derivative: adding a constant does not change
+       the derivative.  Ported from theorem "deriv__add__const" in Lean's
+       Mathlib (Mathlib.Analysis.Calculus.Deriv.Add).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptaddc $p |- ( ph -> ( S _D ( x e. X |-> ( A + C ) ) ) = ( x e. X
+        |-> B ) ) $=
+      ( vy caddc co cmpt c1 cc wcel cdv cc0 cmul cv cr cpr cnelprrecn a1i simpr
+      wa adantr addcld 1cnd 0cnd dvmptid dvmptc dvmptadd oveq1 wceq eqidd 1p0e1
+      dvmptco oveq1i dvmptcl mullidd eqtrid mpteq2dva eqtrd ) AFBHCEOPZQUAPBHRU
+      BOPZDUCPZQBHDQABNCDNUDZEOPVJFSVIVJGSHSISUESUFTAUGUHZJKAVLSTZUJZVLEAVNUIZA
+      ESTVNMUKZULVORUBVOUMZVOUNZULLANVLREUBSSSSVMVPVRANSVMUOVQVSANESVMMUPUQVLCE
+      OURVLCUSVJUTVBABHVKDABUDHTUJZVKRDUCPDVJRDUCVAVCVTDABCDFGHIJKLVDVEVFVGVH
+      $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x y C $.
+    dvmptcadd.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptcadd.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptcadd.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptcadd.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    dvmptcadd.c $e |- ( ph -> C e. CC ) $.
+    $( Function-builder for derivative: adding a function to a constant has
+       the derivative of the function.  Ported from theorem "deriv__const__add"
+       in Lean's Mathlib (Mathlib.Analysis.Calculus.Deriv.Add).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptcadd $p |- ( ph -> ( S _D ( x e. X |-> ( C + A ) ) ) = ( x e. X
+        |-> B ) ) $=
+      ( vy caddc co cmpt c1 cc wcel cdv cc0 cmul cv cr cpr cnelprrecn wa adantr
+      a1i simpr addcld 0cnd 1cnd dvmptc dvmptid dvmptadd oveq2 wceq eqidd 0p1e1
+      dvmptco oveq1i dvmptcl mullidd eqtrid mpteq2dva eqtrd ) AFBHECOPZQUAPBHUB
+      ROPZDUCPZQBHDQABNCDENUDZOPVJFSVIVJGSHSISUESUFTAUGUJZJKAVLSTZUHZEVLAESTVNM
+      UIZAVNUKZULVOUBRVOUMZVOUNZULLANEUBVLRSSSSVMVPVRANESVMMUOVQVSANSVMUPUQVLCE
+      OURVLCUSVJUTVBABHVKDABUDHTUHZVKRDUCPDVJRDUCVAVCVTDABCDFGHIJKLVDVEVFVGVH
+      $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x y C $.
+    dvmptsubc.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptsubc.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptsubc.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptsubc.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    dvmptsubc.c $e |- ( ph -> C e. CC ) $.
+    $( Function-builder for derivative: subtracting a constant does not
+       change the derivative.  Ported from theorem "deriv__sub__const" in
+       Lean's Mathlib (Mathlib.Analysis.Calculus.Deriv.Add).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptsubc $p |- ( ph -> ( S _D ( x e. X |-> ( A - C ) ) ) = ( x e. X
+        |-> B ) ) $=
+      ( vy cmin co cmpt c1 cc wcel cdv cc0 cmul cv cr cpr cnelprrecn a1i adantr
+      wa simpr subcld 1cnd 0cnd dvmptid dvmptsub oveq1 wceq eqidd dvmptco 1m0e1
+      dvmptc oveq1i dvmptcl mullidd eqtrid mpteq2dva eqtrd ) AFBHCEOPZQUAPBHRUB
+      OPZDUCPZQBHDQABNCDNUDZEOPVJFSVIVJGSHSISUESUFTAUGUHZJKAVLSTZUJZVLEAVNUKZAE
+      STVNMUIZULVORUBVOUMZVOUNZULLANVLREUBSSSSVMVPVRANSVMUOVQVSANESVMMVBUPVLCEO
+      UQVLCURVJUSUTABHVKDABUDHTUJZVKRDUCPDVJRDUCVAVCVTDABCDFGHIJKLVDVEVFVGVH $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x y C $.
+    dvmptcsub.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptcsub.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptcsub.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptcsub.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    dvmptcsub.c $e |- ( ph -> C e. CC ) $.
+    $( Function-builder for derivative: the derivative of a constant minus a
+       function is the negative of the derivative of the function.  Compare ~
+       dvmptneg .  Ported from theorem "deriv__const__sub" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Add).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmptcsub $p |- ( ph -> ( S _D ( x e. X |-> ( C - A ) ) ) = ( x e. X
+        |-> -u B ) ) $=
+      ( vy cmin co cmpt c1 cc wcel cdv cc0 cmul cv cr cpr cnelprrecn a1i adantr
+      cneg wa simpr subcld 0cnd 1cnd dvmptc dvmptid dvmptsub oveq2 wceq dvmptco
+      eqidd df-neg eqcomi oveq1i dvmptcl mulm1d eqtrid mpteq2dva eqtrd ) AFBHEC
+      OPZQUAPBHUBROPZDUCPZQBHDUJZQABNCDENUDZOPVLFSVKVLGSHSISUESUFTAUGUHZJKAVOST
+      ZUKZEVOAESTVQMUIZAVQULZUMVRUBRVRUNZVRUOZUMLANEUBVORSSSSVPVSWAANESVPMUPVTW
+      BANSVPUQURVOCEOUSVOCUTVLVBVAABHVMVNABUDHTUKZVMRUJZDUCPVNVLWDDUCWDVLRVCVDV
+      EWCDABCDFGHIJKLVFVGVHVIVJ $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x y C $.
+    dvmptmulc.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptmulc.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptmulc.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptmulc.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    dvmptmulc.c $e |- ( ph -> C e. CC ) $.
+    $( Function-builder for derivative: multiplication by a constant on the
+       right.  This is ~ dvmptcmul with the factors commuted.  Ported from
+       theorem "deriv__mul__const" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Mul).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmptmulc $p |- ( ph -> ( S _D ( x e. X |-> ( A x. C ) ) ) = ( x e. X
+        |-> ( B x. C ) ) ) $=
+      ( cmul co cmpt cdv wcel mulcomd mpteq2dva dvmptcmul adantr oveq2d dvmptcl
+      cv wa cc 3eqtr4d ) AFBHECNOZPZQOBHEDNOZPFBHCENOZPZQOBHDENOZPABCDEFGHIJKLM
+      UAAUMUJFQABHULUIABUEHRZUFZCEJAEUGRUOMUBZSTUCABHUNUKUPDEABCDFGHIJKLUDUQSTU
+      H $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    dvmptef.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptef.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptef.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptef.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    $( Function-builder for derivative, chain rule for the exponential
+       function.  Ported from theorem "deriv__cexp" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.ExpDeriv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptef $p |- ( ph -> ( S _D ( x e. X |-> ( exp ` A ) ) ) = ( x e. X
+        |-> ( ( exp ` A ) x. B ) ) ) $=
+      ( vy cv ce cfv cc wcel a1i cdv co cr cpr cnelprrecn wa simpr efcl cmpt wf
+      syl eff feqmptd oveq2d wceq dvef eqtrd eqtr3d fveq2 dvmptco ) ABLCDLMZNOZ
+      UTEPCNOZVAFPGPHPUAPUBQAUCRIJAUSPQZUDVBUTPQAVBUEUSUFUIZVCKAPNSTZPLPUTUGZST
+      VEANVEPSALPPNPPNUHAUJRUKZULAVDNVEVDNUMAUNRVFUOUPUSCNUQZVGUR $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    dvmptsin.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptsin.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptsin.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptsin.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    $( Function-builder for derivative, chain rule for the sine function.
+       Ported from theorem "deriv__csin" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptsin $p |- ( ph -> ( S _D ( x e. X |-> ( sin ` A ) ) ) = ( x e. X
+        |-> ( ( cos ` A ) x. B ) ) ) $=
+      ( vy csin cfv ccos cc wcel a1i cdv co cv cr cpr cnelprrecn wa simpr sincl
+      syl coscl cmpt sinf feqmptd oveq2d wceq cneg dvsincos simpli eqtrd eqtr3d
+      wf cosf fveq2 dvmptco ) ABLCDLUAZMNZVDONZEPCMNCONFPGPHPUBPUCQAUDRIJAVDPQZ
+      UEZVGVEPQAVGUFZVDUGUHVHVGVFPQVIVDUIUHKAPMSTZPLPVEUJZSTLPVFUJZAMVKPSALPPMP
+      PMUTAUKRULUMAVJOVLVJOUNZAVMPOSTLPVEUOUJUNLUPUQRALPPOPPOUTAVARULURUSVDCMVB
+      VDCOVBVC $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    dvmptcos.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptcos.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptcos.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptcos.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    $( Function-builder for derivative, chain rule for the cosine function.
+       Ported from theorem "deriv__ccos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptcos $p |- ( ph -> ( S _D ( x e. X |-> ( cos ` A ) ) ) = ( x e. X
+        |-> ( -u ( sin ` A ) x. B ) ) ) $=
+      ( vy ccos cfv csin cc wcel a1i cdv co cv cr cpr cnelprrecn wa simpr coscl
+      cneg sincl negcld cmpt wf cosf feqmptd oveq2d wceq dvsincos simpri eqtr3d
+      syl fveq2 negeqd dvmptco ) ABLCDLUAZMNZVDONZUHZEPCMNCONZUHFPGPHPUBPUCQAUD
+      RIJAVDPQZUEZVIVEPQAVIUFZVDUGUTVJVFVJVIVFPQVKVDUIUTUJKAPMSTZPLPVEUKZSTLPVG
+      UKZAMVMPSALPPMPPMULAUMRUNUOVLVNUPZAPOSTMUPVOLUQURRUSVDCMVAVDCUPVFVHVDCOVA
+      VBVC $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d y A $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    $d x y N $.
+    dvmptexp.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptexp.a $e |- ( ( ph /\ x e. X ) -> A e. CC ) $.
+    dvmptexp.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptexp.da $e |- ( ph ->
+      ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    dvmptexp.n $e |- ( ph -> N e. NN ) $.
+    $( Function-builder for derivative, chain rule for a positive integer
+       power.  Compare ~ dvexp .  Ported from theorem "deriv__fun__pow" in
+       Lean's Mathlib (Mathlib.Analysis.Calculus.Deriv.Pow).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptexp $p |- ( ph -> ( S _D ( x e. X |-> ( A ^ N ) ) ) = ( x e. X |->
+        ( ( N x. ( A ^ ( N - 1 ) ) ) x. B ) ) ) $=
+      ( vy cexp co cmul cc wcel expcld cv c1 cmin cr cpr cnelprrecn wa simpr cn
+      a1i adantr nnnn0d nncnd cn0 nnm1nn0 syl mulcld cmpt cdv wceq dvexp oveq2d
+      oveq1 dvmptco ) ABNCDNUAZFOPZFVEFUBUCPZOPZQPZERCFOPFCVGOPZQPGRHRIRUDRUESA
+      UFUJJKAVERSZUGZVEFAVKUHZVLFAFUISZVKMUKZULTVLFVHVLFVOUMVLVEVGVMVLVNVGUNSVO
+      FUOUPTUQLAVNRNRVFURUSPNRVIURUTMNFVAUPVECFOVCVECUTVHVJFQVECVGOVCVBVD $.
+  $}
+
   $( Derivative of the sine function.  (Contributed by Mario Carneiro,
      21-May-2016.) $)
   dvsin $p |- ( CC _D sin ) = cos $=

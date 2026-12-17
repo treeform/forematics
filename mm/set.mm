@@ -221705,6 +221705,387 @@ $)
   $}
 
   ${
+    $( A prime divides an integer iff its valuation there is at least ` 1 `
+       .  Unlike in Mathlib, ` N = 0 ` is allowed.  Compare ~ pcelnn .  Ported
+       from theorem "Nat.Prime.dvd__iff__one__le__factorization" in Lean's
+       Mathlib (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcge1b $p |- ( ( P e. Prime /\ N e. ZZ ) -> ( P || N <-> 1 <_ ( P pCnt
+        N ) ) ) $=
+      ( cprime wcel cz wa c1 cpc co cle wbr cexp cdvds cn0 wb 1nn0 mp3an3 simpl
+      pcdvdsb prmz syl zcnd exp1d breq1d bitr2d ) ACDZBEDZFZGABHIJKZAGLIZBMKZAB
+      MKUFUGGNDUIUKOPGABSQUHUJABMUHAUHAUHUFAEDUFUGRATUAUBUCUDUE $.
+  $}
+
+  ${
+    $( The valuation at a prime not dividing an integer is ` 0 ` .  This
+       extends ~ pceq0 to integers.  Ported from theorem
+       "padicValInt.eq__zero__of__not__dvd" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pczeq0 $p |- ( ( P e. Prime /\ N e. ZZ /\ -. P || N ) -> ( P pCnt N ) =
+        0 ) $=
+      ( cprime wcel cz cdvds wbr wn w3a cpc co c1 clt cc0 wceq simp3 wb syl2anc
+      cle syl simp1 simp2 pcge1b mtbid wne wa cn0 dvds0 breq2 biimprcd necon3bd
+      wi prmz mpd jca pczcl nn0red 1red ltnled mpbird nn0lt10b mpbid ) ACDZBEDZ
+      ABFGZHZIZABJKZLMGZVHNOZVGVILVHSGZHVGVEVKVCVDVFPZVGVCVDVEVKQVCVDVFUAZVCVDV
+      FUBZABUCRUDVGVHLVGVHVGVCVDBNUEZUFVHUGDZVMVGVDVOVNVGVFVOVLVGVEBNVGANFGZBNO
+      ZVEULVGAEDZVQVGVCVSVMAUMTAUHTVRVEVQBNAFUIUJTUKUNUOABUPRZUQVGURUSUTVGVPVIV
+      JQVTVHVATVB $.
+  $}
+
+  ${
+    $( The largest power of ` P ` dividing a positive integer is at most the
+       integer.  Ported from theorem "Nat.ordProj__le" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcexple $p |- ( ( P e. Prime /\ N e. NN ) -> ( P ^ ( P pCnt N ) ) <_ N
+        ) $=
+      ( cprime wcel cn wa cpc co cexp cdvds wbr cle pcdvds cz simpl prmnn simpr
+      wi syl pccld nnexpcld nnzd dvdsle syl2anc mpd ) ACDZBEDZFZAABGHZIHZBJKZUJ
+      BLKZABMUHUJNDUGUKULRUHUJUHAUIUHUFAEDUFUGOZAPSUHABUMUFUGQZTUAUBUNUJBUCUDUE
+      $.
+  $}
+
+  ${
+    $( If a positive integer is at most ` ( P ^ B ) ` , its valuation at ` P
+       ` is at most ` B ` .  Ported from theorem
+       "Nat.factorization__le__of__le__pow" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcleexp $p |- ( ( ( P e. Prime /\ N e. NN /\ B e. NN0 ) /\ N <_ ( P ^ B
+        ) ) -> ( P pCnt N ) <_ B ) $=
+      ( cprime wcel cn cn0 w3a cexp co cle wbr wa cpc simpl1 syl nnexpcld nnred
+      cz nn0zd prmnn simpl2 pccld simpl3 pcexple syl2anc simpr letrd clt prmgt1
+      cr c1 wb leexp2 syl31anc mpbird ) BDEZCFEZAGEZHZCBAIJZKLZMZBCNJZAKLZBVDIJ
+      ZVAKLZVCVFCVAVCVFVCBVDVCUQBFEUQURUSVBOZBUAPZVCBCVHUQURUSVBUBZUCZQRVCCVJRV
+      CVAVCBAVIUQURUSVBUDZQRVCUQURVFCKLVHVJBCUEUFUTVBUGUHVCBUKEVDSEASEULBUILZVE
+      VGUMVCBVIRVCVDVKTVCAVLTVCUQVMVHBUJPBVDAUNUOUP $.
+  $}
+
+  ${
+    $( The part of a positive integer prime to ` P ` is a positive integer.
+       Ported from theorem "Nat.ordCompl__pos" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcdivnn $p |- ( ( P e. Prime /\ N e. NN ) -> ( N / ( P ^ ( P pCnt N ) )
+        ) e. NN ) $=
+      ( cprime wcel cn wa cpc co cexp cdvds wbr pcdvds wb simpr simpl prmnn syl
+      cdiv pccld nnexpcld nndivdvds syl2anc mpbid ) ACDZBEDZFZAABGHZIHZBJKZBUHR
+      HEDZABLUFUEUHEDUIUJMUDUENZUFAUGUFUDAEDUDUEOZAPQUFABULUKSTBUHUAUBUC $.
+  $}
+
+  ${
+    $( A positive integer is the product of its largest power of ` P ` and
+       the remaining part.  Ported from theorem
+       "Nat.ordProj__mul__ordCompl__eq__self" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcmuldiv $p |- ( ( P e. Prime /\ N e. NN ) -> ( ( P ^ ( P pCnt N ) ) x.
+        ( N / ( P ^ ( P pCnt N ) ) ) ) = N ) $=
+      ( cprime wcel cn wa co cexp simpr nncnd simpl prmnn pccld nnexpcld nnne0d
+      cpc syl divcan2d ) ACDZBEDZFZBAABPGZHGZUABSTIZJUAUCUAAUBUASAEDSTKZALQUAAB
+      UEUDMNZJUAUCUFOR $.
+  $}
+
+  ${
+    $( The part of a positive integer prime to ` P ` divides the integer.
+       Ported from theorem "Nat.ordCompl__dvd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcdivdvds $p |- ( ( P e. Prime /\ N e. NN ) -> ( N / ( P ^ ( P pCnt N )
+        ) ) || N ) $=
+      ( cprime wcel cn wa cpc co cexp cdiv cmul cdvds wbr simpl prmnn syl simpr
+      cz pccld nnzd nnexpcld pcdivnn dvdsmul2 syl2anc pcmuldiv breq2d mpbid ) A
+      CDZBEDZFZBAABGHZIHZJHZULUMKHZLMZUMBLMUJULRDUMRDUOUJULUJAUKUJUHAEDUHUINZAO
+      PUJABUPUHUIQSUATUJUMABUBTULUMUCUDUJUNBUMLABUEUFUG $.
+  $}
+
+  ${
+    $( A prime is coprime to the part of a positive integer prime to it.
+       Compare ~ pcndvds2 .  Ported from theorem "Nat.coprime__ordCompl" in
+       Lean's Mathlib (Mathlib.Data.Nat.Factorization.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcdivrp $p |- ( ( P e. Prime /\ N e. NN ) -> ( P gcd ( N / ( P ^ ( P
+        pCnt N ) ) ) ) = 1 ) $=
+      ( cprime wcel cn wa cpc co cexp cdiv cdvds wn cgcd c1 wceq pcndvds2 cz wb
+      wbr simpl pcdivnn nnzd coprm syl2anc mpbid ) ACDZBEDZFZABAABGHIHJHZKSLZAU
+      IMHNOZABPUHUFUIQDUJUKRUFUGTUHUIABUAUBAUIUCUDUE $.
+  $}
+
+  ${
+    $( A positive integer equals its part prime to ` P ` iff ` P ` does not
+       divide it.  Ported from theorem
+       "Nat.ordCompl__eq__self__iff__zero__or__not__dvd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcdiveq $p |- ( ( P e. Prime /\ N e. NN ) -> ( ( N / ( P ^ ( P pCnt N )
+        ) ) = N <-> -. P || N ) ) $=
+      ( cprime wcel cn wa cpc co cexp cdiv cdvds wbr wn syl cc0 oveq2d c1 nncnd
+      wceq eqtrd wi pcndvds2 breq2 notbid biimpcd pceq0 oveq2 simpl prmnn exp0d
+      adantl simpr div1d adantr ex sylbird impbid ) ACDZBEDZFZBAABGHZIHZJHZBSZA
+      BKLZMZUTAVCKLZMZVDVFUAABUBVDVHVFVDVGVEVCBAKUCUDUENUTVFVAOSZVDABUFUTVIVDUT
+      VIFVCBAOIHZJHZBVIVCVKSUTVIVBVJBJVAOAIUGPUKUTVKBSVIUTVKBQJHBUTVJQBJUTAUTAU
+      TURAEDURUSUHAUINRUJPUTBUTBURUSULRUMTUNTUOUPUQ $.
+  $}
+
+  ${
+    $( The largest power of ` P ` dividing a product is the product of the
+       largest powers dividing the factors.  Ported from theorem
+       "Nat.ordProj__mul" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcexpmul $p |- ( ( P e. Prime /\ A e. NN /\ B e. NN ) -> ( P ^ ( P pCnt
+        ( A x. B ) ) ) = ( ( P ^ ( P pCnt A ) ) x. ( P ^ ( P pCnt B ) ) ) ) $=
+      ( cprime wcel cn w3a cmul co cpc cexp caddc cz cc0 wne wa nnzd nnne0d jca
+      pccld wceq simp1 simp2 simp3 pcmul syl3anc oveq2d prmnn syl nncnd expaddd
+      eqtrd ) CDEZAFEZBFEZGZCCABHIJIZKICCAJIZCBJIZLIZKICURKICUSKIHIUPUQUTCKUPUM
+      AMEZANOZPBMEZBNOZPUQUTUAUMUNUOUBZUPVAVBUPAUMUNUOUCZQUPAVFRSUPVCVDUPBUMUNU
+      OUDZQUPBVGRSABCUEUFUGUPCURUSUPCUPUMCFEVECUHUIUJUPCBVEVGTUPCAVEVFTUKUL $.
+  $}
+
+  ${
+    $( The part of a product prime to ` P ` is the product of the parts of
+       the factors prime to ` P ` .  Ported from theorem "Nat.ordCompl__mul" in
+       Lean's Mathlib (Mathlib.Data.Nat.Factorization.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcdivmul $p |- ( ( P e. Prime /\ A e. NN /\ B e. NN ) -> ( ( A x. B ) /
+        ( P ^ ( P pCnt ( A x. B ) ) ) ) = ( ( A / ( P ^ ( P pCnt A ) ) ) x. ( B
+        / ( P ^ ( P pCnt B ) ) ) ) ) $=
+      ( cprime wcel cn w3a cmul cpc cexp cdiv pcexpmul oveq2d simp2 nncnd simp1
+      co pccld nnexpcld nnne0d prmnn syl simp3 divmuldivd eqtr4d ) CDEZAFEZBFEZ
+      GZABHQZCCUJIQJQZKQUJCCAIQZJQZCCBIQZJQZHQZKQAUMKQBUOKQHQUIUKUPUJKABCLMUIAU
+      MBUOUIAUFUGUHNZOUIUMUICULUIUFCFEUFUGUHPZCUAUBZUICAURUQRSZOUIBUFUGUHUCZOUI
+      UOUICUNUSUICBURVARSZOUIUMUTTUIUOVBTUDUE $.
+  $}
+
+  ${
+    $( A prime dividing a positive integer divides the largest power of
+       itself dividing the integer.  Ported from theorem
+       "Nat.dvd__ordProj__of__dvd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcexpdvds $p |- ( ( P e. Prime /\ N e. NN /\ P || N ) -> P || ( P ^ ( P
+        pCnt N ) ) ) $=
+      ( cprime wcel cn cdvds wbr w3a cz cpc co cexp simp1 prmz syl simp3 pcelnn
+      wb simp2 syl2anc mpbird iddvdsexp ) ACDZBEDZABFGZHZAIDZABJKZEDZAAUHLKFGUF
+      UCUGUCUDUEMZANOUFUIUEUCUDUEPUFUCUDUIUERUJUCUDUESABQTUAAUHUBT $.
+  $}
+
+  ${
+    $( If ` A ` divides ` B ` , the largest power of ` P ` dividing ` A `
+       divides the one dividing ` B ` .  Ported from theorem
+       "Nat.ordProj__dvd__ordProj__of__dvd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcexpdvdsexp $p |- ( ( P e. Prime /\ ( A e. NN /\ B e. NN /\ A || B ) )
+        -> ( P ^ ( P pCnt A ) ) || ( P ^ ( P pCnt B ) ) ) $=
+      ( cprime wcel cn cdvds wbr w3a wa cz cpc co cn0 cuz cexp pccld nnzd nn0zd
+      syl2anc cfv simpl prmz syl simpr1 cle simpr2 simpr3 3jca pcdvdstr wb eluz
+      mpbird dvdsexp syl3anc ) CDEZAFEZBFEZABGHZIZJZCKEZCALMZNECBLMZVCOUAEZCVCP
+      MCVDPMGHVAUPVBUPUTUBZCUCUDVACAVFUPUQURUSUEZQZVAVEVCVDUFHZVAUPAKEZBKEZUSIV
+      IVFVAVJVKUSVAAVGRVABUPUQURUSUGZRUPUQURUSUHUIABCUJTVAVCKEVDKEVEVIUKVAVCVHS
+      VAVDVACBVFVLQSVCVDULTUMCVCVDUNUO $.
+  $}
+
+  ${
+    $( A power of ` P ` divides a positive integer iff it divides the
+       largest power of ` P ` dividing the integer.  Ported from theorem
+       "Nat.Prime.pow__dvd__iff__dvd__ordProj" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcdvdsexpb $p |- ( ( P e. Prime /\ N e. NN /\ K e. NN0 ) -> ( ( P ^ K )
+        || N <-> ( P ^ K ) || ( P ^ ( P pCnt N ) ) ) ) $=
+      ( cprime wcel cn cn0 w3a cexp co cpc cdvds wbr cz c1 clt syl nnzd syl3anc
+      wb cle cabs cfv wa simp1 prmnn prmgt1 nnnn0d nn0ge0d absidd breq2d mpbird
+      nnred simp3 simp2 pccld jca expdvdsb pcdvdsb bitr2d ) ADEZCFEZBGEZHZABIJZ
+      AACKJZIJLMZBVFUAMZVECLMZVDANEOAUBUCZPMZVCVFGEZUDVGVHTVDAVDVAAFEVAVBVCUEZA
+      UFQZRVDVKOAPMZVDVAVOVMAUGQVDVJAOPVDAVDAVNUMVDAVDAVNUHUIUJUKULVDVCVLVAVBVC
+      UNZVDACVMVAVBVCUOZUPUQABVFURSVDVACNEVCVHVITVMVDCVQRVPBACUSSUT $.
+  $}
+
+  ${
+    $( The valuation of a factor is at most that of the product.  This is
+       the Mathlib statement at one prime; ` B = 0 ` is allowed here.  Ported
+       from theorem "Nat.factorization__le__factorization__mul__left" in Lean's
+       Mathlib (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcmulle1 $p |- ( ( P e. Prime /\ A e. ZZ /\ B e. ZZ ) -> ( P pCnt A )
+        <_ ( P pCnt ( A x. B ) ) ) $=
+      ( cprime wcel cz w3a cmul co cdvds wbr cpc cle simp1 simp2 simp3 dvdsmul1
+      zmulcld syl2anc 3jca pcdvdstr ) CDEZAFEZBFEZGZUBUCABHIZFEZAUFJKZGCALICUFL
+      IMKUBUCUDNUEUCUGUHUBUCUDOZUEABUIUBUCUDPZRUEUCUDUHUIUJABQSTAUFCUAS $.
+  $}
+
+  ${
+    $( If a prime divides ` A ` and ` A ` is coprime to ` B ` , then the
+       valuations at that prime of ` ( A x. B ) ` and ` A ` agree.  Ported from
+       theorem "Nat.factorization__eq__of__coprime__left" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorization.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcmulrp1 $p |- ( ( ( P e. Prime /\ A e. NN /\ B e. NN ) /\ ( ( A gcd B
+        ) = 1 /\ P || A ) ) -> ( P pCnt ( A x. B ) ) = ( P pCnt A ) ) $=
+      ( wcel cn co c1 wceq cdvds wbr wa cpc cc0 caddc cz wne nnne0d jca syl3anc
+      nnzd cprime w3a cgcd cmul simpl1 simpl2 simpl3 pcmul nprmdvds1 syl simprr
+      wn wi prmz dvdsgcd mpand simprl breq2d sylibd mtod wb pceq0 mpbird oveq2d
+      syl2anc eqtrd pccld nn0cnd addridd ) CUADZAEDZBEDZUBZABUCFZGHZCAIJZKZKZCA
+      BUDFLFZCALFZMNFZVTVRVSVTCBLFZNFZWAVRVJAODZAMPZKBODZBMPZKVSWCHVJVKVLVQUEZV
+      RWDWEVRAVJVKVLVQUFZTZVRAWIQRVRWFWGVRBVJVKVLVQUGZTZVRBWKQRABCUHSVRWBMVTNVR
+      WBMHZCBIJZULZVRWNCGIJZVRVJWPULWHCUIUJVRWNCVNIJZWPVRVPWNWQVMVOVPUKVRCODZWD
+      WFVPWNKWQUMVRVJWRWHCUNUJWJWLCABUOSUPVRVNGCIVMVOVPUQURUSUTVRVJVLWMWOVAWHWK
+      CBVBVEVCVDVFVRVTVRVTVRCAWHWIVGVHVIVF $.
+  $}
+
+  ${
+    $( The valuation at ` P ` of the reciprocal of a power of ` P ` .  Here
+       the exponent may be any integer.  Compare ~ pcrec and ~ pcid .  Ported
+       from theorem "padicValRat.self__pow__inv" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcrecexp $p |- ( ( P e. Prime /\ R e. ZZ ) -> ( P pCnt ( 1 / ( P ^ R )
+        ) ) = -u R ) $=
+      ( cprime wcel cz wa c1 cexp co cdiv cpc cneg cq cc0 wne wceq simpl cn syl
+      syl3anc prmnn nnzd zq nnne0d simpr qexpclz cc nncnd expne0i pcrec syl2anc
+      jca pcid negeqd eqtrd ) ACDZBEDZFZAGABHIZJIKIZAUSKIZLZBLURUPUSMDZUSNOZFUT
+      VBPUPUQQZURVCVDURAMDZANOZUQVCURAEDVFURAURUPARDVEAUASZUBAUCSURAVHUDZUPUQUE
+      ZABUFTURAUGDVGUQVDURAVHUHVIVJABUITULUSAUJUKURVABBAUMUNUO $.
+  $}
+
+  ${
+    pcaddlt.1 $e |- ( ph -> P e. Prime ) $.
+    pcaddlt.2 $e |- ( ph -> A e. QQ ) $.
+    pcaddlt.3 $e |- ( ph -> B e. QQ ) $.
+    pcaddlt.4 $e |- ( ph -> C e. QQ ) $.
+    pcaddlt.5 $e |- ( ph -> ( P pCnt A ) < ( P pCnt B ) ) $.
+    pcaddlt.6 $e |- ( ph -> ( P pCnt A ) < ( P pCnt C ) ) $.
+    $( If the valuation of ` A ` is less than those of ` B ` and ` C ` , it
+       is less than that of ` ( B + C ) ` .  No hypothesis ` ( B + C ) =/= 0 `
+       is needed, since ` ( P pCnt 0 ) = +oo ` .  Compare ~ pcadd .  Ported
+       from theorem "padicValRat.lt__add__of__lt" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcaddlt $p |- ( ph -> ( P pCnt A ) < ( P pCnt ( B + C ) ) ) $=
+      ( cpc co wbr cxr wcel cq pcxcl syl2anc adantr cle wo caddc cprime xrletri
+      clt wa qaddcl simpr pcadd xrltletrd wceq cc qcn syl addcomd oveq2d jaodan
+      breqtrd mpdan ) AECLMZEDLMZUANZVBVAUANZUBZEBLMZECDUCMZLMZUFNZAVAOPZVBOPZV
+      EAEUDPZCQPZVJFHECRSZAVLDQPZVKFIEDRSZVAVBUESAVCVIVDAVCUGZVFVAVHAVFOPZVCAVL
+      BQPVRFGEBRSZTAVJVCVNTAVHOPZVCAVLVGQPZVTFAVMVOWAHICDUHSEVGRSZTAVFVAUFNVCJT
+      VQCDEAVLVCFTAVMVCHTAVOVCITAVCUIUJUKAVDUGZVFVBVHAVRVDVSTAVKVDVPTAVTVDWBTAV
+      FVBUFNVDKTWCVBEDCUCMZLMZVHUAWCDCEAVLVDFTAVOVDITAVMVDHTAVDUIUJAWEVHULVDAWD
+      VGELADCAVODUMPIDUNUOAVMCUMPHCUNUOUPUQTUSUKURUT $.
+  $}
+
+  ${
+    pcaddmin.1 $e |- ( ph -> P e. Prime ) $.
+    pcaddmin.2 $e |- ( ph -> A e. QQ ) $.
+    pcaddmin.3 $e |- ( ph -> B e. QQ ) $.
+    pcaddmin.4 $e |- ( ph -> ( P pCnt A ) =/= ( P pCnt B ) ) $.
+    $( If the valuations of ` A ` and ` B ` differ, the valuation of their
+       sum is the smaller one.  Compare ~ pcadd2 .  Ported from theorem
+       "padicValRat.add__eq__min" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcaddmin $p |- ( ph -> ( P pCnt ( A + B ) ) = if ( ( P pCnt A ) <_ ( P
+        pCnt B ) , ( P pCnt A ) , ( P pCnt B ) ) ) $=
+      ( cpc co wbr caddc wceq wa adantl wcel adantr cq clt syl2anc iftrue simpr
+      cle cif cprime wne necomd jca wb cxr xrltlen mpbird pcadd2 eqtr2d iffalse
+      pcxcl wn xrltnle biimpar cc qcn syl addcomd oveq2d eqtrd pm2.61dan ) ADBI
+      JZDCIJZUCKZDBCLJZIJZVIVGVHUDZMAVINZVLVGVKVIVLVGMAVIVGVHUAOVMBCDADUEPZVIEQ
+      ABRPZVIFQACRPZVIGQVMVGVHSKZVIVHVGUFZNZVMVIVRAVIUBAVRVIAVGVHHUGQUHAVQVSUIZ
+      VIAVGUJPZVHUJPZVTAVNVOWAEFDBUPTZAVNVPWBEGDCUPTZVGVHUKTQULUMUNAVIUQZNZVLVH
+      VKWEVLVHMAVIVGVHUOOWFVHDCBLJZIJZVKWFCBDAVNWEEQAVPWEGQAVOWEFQAVHVGSKZWEAWB
+      WAWIWEUIWDWCVHVGURTUSUMAWHVKMWEAWGVJDIACBAVPCUTPGCVAVBAVOBUTPFBVAVBVCVDQV
+      EUNVF $.
+  $}
+
+  ${
+    $( A positive integer strictly between two consecutive multiples of a
+       prime has valuation ` 0 ` there.  Ported from theorem
+       "multiplicity__eq__zero__of__mem__Ioo" in Lean's Mathlib
+       (Mathlib.NumberTheory.Padics.PadicVal.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcioo $p |- ( ( ( P e. Prime /\ K e. NN0 /\ M e. NN ) /\ ( ( P x. K ) <
+        M /\ M < ( P x. ( K + 1 ) ) ) ) -> ( P pCnt M ) = 0 ) $=
+      ( cprime wcel cn0 cn cmul co clt wbr wa wn cz zred mpbird syl3anc wb nnzd
+      cc0 w3a caddc cpc wceq cdvds cdiv simpl2 nn0zd simprl simpl3 nnred simpl1
+      c1 prmnn syl nnrpd ltmuldiv2d simprr peano2zd ltdivmuld btwnnz wne nnne0d
+      mpbid dvdsval2 mtbird pceq0 syl2anc ) ADEZBFEZCGEZUAZABHICJKZCABUMUBIZHIJ
+      KZLZLZACUCITUDZACUEKZMZVQVSCAUFIZNEZVQBNEBWAJKZWAVNJKZWBMVQBVIVJVKVPUGUHZ
+      VQVMWCVLVMVOUIVQBCAVQBWEOVQCVIVJVKVPUJZUKZVQAVQVIAGEVIVJVKVPULZAUNUOZUPZU
+      QVDVQWDVOVLVMVOURVQCVNAWGVQVNVQBWEUSOWJUTPBWAVAQVQANEATVBCNEVSWBRVQAWISVQ
+      AWIVCVQCWFSACVEQVFVQVIVKVRVTRWHWFACVGVHP $.
+  $}
+
+  ${
     $d p A $.  $d p N $.
     $( If a power of a rational number is an integer, then the number is an
        integer.  In other words, all n-th roots are irrational unless they are

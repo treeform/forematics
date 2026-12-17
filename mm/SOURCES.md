@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry), [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives), [twelfth batch](#public-proofs-of-partitions-relations-and-polynomial-decomposition), [thirteenth batch](#public-proofs-of-finite-sums-closure-and-incomparability) and [fourteenth batch](#public-proofs-of-disjoint-unions-countability-and-closed-walks) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry), [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives), [twelfth batch](#public-proofs-of-partitions-relations-and-polynomial-decomposition), [thirteenth batch](#public-proofs-of-finite-sums-closure-and-incomparability), [fourteenth batch](#public-proofs-of-disjoint-unions-countability-and-closed-walks) and [fifteenth batch](#public-proofs-of-enumeration-splitting-fields-and-arithmetic) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -862,3 +862,66 @@ The historical real-number embedding `hist-rpnnen1` uses the earlier approximati
 
 Nim Forematics verified all 66,512 proofs with `./forematics mm/set.mm`.
 A second Nim Forematics run verified all 142 additions together with their prerequisites in a 10,850-proof extract. The extract contained the seven ZFC axioms, first-order logic, syntax and definitions. It omitted all 12 additional assumptions.
+
+## Public proofs of enumeration, splitting fields and arithmetic
+
+These 131 proofs build on [Forematics a65a7e1](https://github.com/treeform/forematics/commit/a65a7e11616f1e117d9073f8bd4b398a4f5c040b). Counts include supporting lemmas and historical formulations of known results. OpenAI Codex adapted the proofs to the existing axioms, definitions and syntax. Each statement retains its source credit.
+
+### Finite and countably infinite sets
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Finiteness of classes of ordered pairs, enumeration by a finite ordinal and the two possible sizes of an unordered pair (`opabfi`, `fienum`, `pr1or2`) | Jim Kingdon | 3 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L71664-L71686) · [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L71922-L72040) · [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L76098-L76106) |
+| Order on an enumeration of integers and the size of a set equinumerous with a finite ordinal (`om2uzled`, `hashennn`) | Jim Kingdon | 2 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L113153-L113169) · [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L119181-L119204) |
+| Removing repeated entries from an enumeration to construct a bijection (`ennnfonelemj0` through `ennnfone`) | Jim Kingdon, with expanded steps by Jeff Madsen and Benoît Jubin | 24 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L155314-L156080) |
+| Countable infinity in terms of images of finite initial segments and injections from omega (`ctinfomlemom`, `ctinfom`, `ctinf`) | Jim Kingdon, with expanded steps by Jeff Madsen and Benoît Jubin | 3 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L156081-L156216) |
+
+The proof of `ennnfone` scans a surjection from the nonnegative integers. It appends a value to a finite list only the first time it occurs. If every finite initial segment misses some value, the lists grow without bound. Their union is a bijection from omega onto the target. The proof of `ctinf` uses `inffinp1` from the preceding batch to establish this condition when omega injects into the target.
+
+The ports use classical excluded middle for decidable equality. They omit unused hypotheses from 17 supporting lemmas. The integer enumeration uses Forematics’ recursion restricted to omega. The port of `frec2uzled` uses an integer starting point as a standing hypothesis, and the proof of `hashennn` uses `hashgval`. The proofs of `opabfi` and the reverse implication of `fienum` use `ssfi` and `fofi`.
+
+### Splitting fields, arithmetic and logic
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Permutations fixing fields generated by symmetric polynomials, extending embeddings to splitting fields and excluding transported roots from radical towers (`splyfracfldfix`, `rhmextminplyroots`, `rhmextsplpolynoroot`) | Beckett Kaplinski, with OpenAI Codex | 7 | [PR 5643](https://github.com/metamath/set.mm/pull/5643) · [a65b6ca](https://github.com/metamath/set.mm/blob/a65b6caf455a9f02bda6aa9d7609de26c3260848/set.mm) |
+| Implication under two nested quantified substitutions (`sbi1lem`) | Wolf Lammen, from a proof by Steven Nguyen | 1 | [PR 5319](https://github.com/metamath/set.mm/pull/5319) · [93d90b8](https://github.com/metamath/set.mm/blob/93d90b8e7ab1f581cc4248e9083cef45e517994f/set.mm) |
+| Negation and values at minus one for two extensions of Liouville’s function (`lioumodmulnegd`, `liouoddm1d`) | Zhi Wang | 3 | [PR 5560](https://github.com/metamath/set.mm/pull/5560) · [7524c22](https://github.com/metamath/set.mm/blob/7524c22caefc7333ea76c873daa2b3c3b69d8b56/set.mm) |
+| Bounds on floors of real quotients, reduction modulo a positive real and periodicity of the odd completion (`fldiv2bndd`, `modp1m1d`, `liouoddsubpd`) | Zhi Wang | 6 | [PR 5560](https://github.com/metamath/set.mm/pull/5560) · [615bb6d](https://github.com/metamath/set.mm/blob/615bb6dccd48f48283261fd8a851406ac912b45b/set.mm) |
+| Canonical residues, products of congruent integers and scaling pairs with equal Liouville values (`fzomodcand`, `lioumodmulcongd`, `lioupairmulrexd`) | Zhi Wang | 10 | [PR 5560](https://github.com/metamath/set.mm/pull/5560) · [43e59a0](https://github.com/metamath/set.mm/blob/43e59a024a04c33b017d1265fb463f34eab92d7b/set.mm) |
+| Substitution and specialization of a multiplication identity on an initial interval (`fmuleq2`, `fmulinspecd`) | Zhi Wang | 2 | [PR 5560](https://github.com/metamath/set.mm/pull/5560) · [59f4fb0](https://github.com/metamath/set.mm/blob/59f4fb0f433d91c72b861d0091984a79a890b30f/set.mm) |
+| Exercises on implication chains, subclass inclusion and translation of a real inequality (`3syladantri`, `sstrun2i`, `leadd12i`) | Owen Orger, with OpenAI Codex | 7 | [PR 5609](https://github.com/metamath/set.mm/pull/5609) · [f3808cf](https://github.com/metamath/set.mm/blob/f3808cfe4a7f94525e9fe8c04a95231e8bfb0fc6/set.mm) |
+
+The seven proofs from PR 5643 supplement the earlier Abel–Ruffini import. In particular, `rhmextsplpolynoroot` excludes a transported root from a radical tower under explicit splitting and permutation hypotheses on at least five indexed roots.
+
+### Relative complements and singleton families
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Relative complements in the product of the domain and range, including when the symmetric part is recovered (`irrefimrefrel2`, `cnvssdmrndif`, `dmrndifsscnv`, `dmrndifvvdifincnv`) | Peter Mazsa, adapted by OpenAI Codex | 7 | [mazsa/set.mm · ef2cb59](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L556804-L556810) · [Irreflexivity](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L557340-L557459) · [Relative complements](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L558129-L558334) · [CC0](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/LICENSE) |
+| Membership tests for three classes of relations and transitivity of the symmetric part of a singleton restriction (`elirrefrels2`, `elasymrels4`, `elnegtrrels2`, `trrelressnincnv`) | Peter Mazsa, adapted by OpenAI Codex | 6 | [mazsa/set.mm · ef2cb59](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L557473-L557506) · [Asymmetry](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L558182-L558211) · [Transitivity](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L558590-L558644) · [CC0](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/LICENSE) |
+| Definite description by double union and singleton filtering (`nf-dfiota4`) | Scott Fenton, adapted with OpenAI Codex using the class of singletons | 1 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Relational images of singleton families and of iterated singleton subsets (`nf-elimapw1`, `nf-elimapw12`, `nf-elimapw13`, `nf-elima1c`, `nf-elimapw11c`) | set.mm contributors, adapted with OpenAI Codex using set variables for candidate elements | 5 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Full columns indexed by singletons, their sethood, and formulas for singleton unions and relational images (`nf-p6eq`, `nf-elp6`, `nf-p6exg`, `nf-dfuni12`, `nf-dfimak2`) | Scott Fenton, adapted with OpenAI Codex using explicit class abstractions and a new sethood proof from the range | 5 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+Mazsa’s `ALT` predicates use complements relative to the Cartesian product of the domain and range. These statements spell out that product, which can be smaller than the class of all ordered pairs. For example, `cnvssdmrndif` requires the reverse of each related pair to stay in this product as well as to fall outside the relation. The proofs of `elirrefrels4`, `elasymrels4` and `elnegtrrels2` work for arbitrary classes and include sethood in the membership test.
+
+The ports from `nf.mm` use the existing class of singletons. In `nf-p6exg` a bound obtained from the range of a set relation establishes sethood without adding an axiom of New Foundations.
+
+### Earlier editions of set.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Euclidean algorithm on ordered pairs, scaled complex exponentials and total orders under converse (`hist-eucalginv`, `hist-eucalglt`, `hist-efgh`, `dutos2`) | Paul Chapman and Frédéric Liné, with expanded steps by the set.mm contributors | 6 | [set.mm 29-Sep-2013 · c530531](https://github.com/metamath/set.mm/blob/c5305316470be421e8a1b53027e0cda9eeb0aada/set.mm) |
+| Comparison, successors, addition, multiplication and carrying in base four (`hist-decltc`, `hist-decsucc`, `hist-decaddc`, `hist-decmac`) | Mario Carneiro | 12 | [set.mm 29-Mar-2014 · af42998](https://github.com/metamath/set.mm/blob/af429986f9b00e3236c4a95b3a7310e1ae140aba/set.mm) |
+| Real parts, imaginary parts and complex conjugates of finite partial sums (`serre`, `serim`, `sercj`) | Paul Chapman, with revisions by Mario Carneiro | 3 | [set.mm 26-Jun-2014 · 68ff133](https://github.com/metamath/set.mm/blob/68ff133c9b3df18080626f3c581b44431498420f/set.mm) |
+| The base-four digit operation and closure of linear subspaces under addition (`decfv`, `decfcl`, `lss0cld`, `lssvacld`) | Mario Carneiro and Stefan O'Rear | 4 | [set.mm 28-Jan-2015 · 6c199f5](https://github.com/metamath/set.mm/blob/6c199f5e7c05c7c978fd4cd06adeea42e5b15fbf/set.mm) |
+| Locating both inputs of an operation from a nonempty value (`elovdm2`) | Frédéric Liné | 1 | [set.mm 25-Jun-2015 · a20c903](https://github.com/metamath/set.mm/blob/a20c903ef81ee5cdbf3e99719970a2375e5cf1d5/set.mm) |
+| Totient multiplicativity, Euler’s congruence, divisor pairs, countable additivity, disjoint translates and one-sided derivative bounds (`hist-phimullem`, `hist-eulerthlem2`, `hist-voliunlem3`, `hist-vitalilem3`, `hist-dvferm1lem`) | Mario Carneiro, with expanded steps by Norman Megill and Jim Kingdon | 13 | [set.mm 10-Feb-2016 · db50cf7](https://github.com/metamath/set.mm/blob/db50cf718f92728cfaa157be320121d981a210c9/set.mm) |
+
+The historical labels beginning with `hist-dec` use base four. The expression `( ( 4 x. A ) + B )` combines a higher part with a units value. For example, `hist-decsucc` handles the carry when that value is three. The formulas do not require new numeral syntax.
+
+The proof of `hist-eulerthlem2` uses an enumeration of reduced residues from zero through the predecessor of the modulus. In `hist-voliunlem3` and `hist-vitalilem3`, each set is compared explicitly with every earlier set. These are historical formulations of results also treated in the modern database.
+
+Nim Forematics verified all 66,670 proofs with `./forematics mm/set.mm`.
+A second run verified all 131 additions with their prerequisites in a 12,808-proof extract containing only first-order logic, syntax, definitions and the seven ZFC axioms. It omitted the 12 additional assumptions. A third run verified the 32 proofs adapted from `iset.mm` and their prerequisites in a 4,475-proof extract that also omitted the axiom of choice.

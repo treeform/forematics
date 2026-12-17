@@ -426100,6 +426100,116 @@ $)
   $}
 
   ${
+    $( A compact subset of the real numbers is Lebesgue measurable.  It is
+       closed by ~ hauscmp , so ~ cldmbl applies.  Ported from theorem
+       "IsCompact.measurableSet" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Constructions.BorelSpace.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cmpmbl $p |- ( ( A C_ RR /\ ( ( topGen ` ran (,) ) |`t A ) e. Comp ) ->
+        A e. dom vol ) $=
+      ( cr wss cioo crn ctg cfv crest co ccmp wcel wa ccld cvol rehaus uniretop
+      cdm cha hauscmp mp3an1 cldmbl syl ) ABCZDEFGZAHIJKZLAUDMGKZANQKUDRKUCUEUF
+      OAUDBPSTAUAUB $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $( Lebesgue measure is invariant under translation: the preimage of a
+       measurable set under ` x |-> ( x + C ) ` has the same measure.  The
+       outer measure version is ~ ovolshft .  Ported from theorem
+       "MeasureTheory.measure__preimage__add__right" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Group.Measure).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    volshft $p |- ( ( A e. dom vol /\ C e. RR ) -> ( vol ` { x e. RR | ( x
+        + C ) e. A } ) = ( vol ` A ) ) $=
+      ( cvol cdm wcel cr wa covol cfv cv caddc crab cneg syl simpr recnd mblvol
+      co wceq simpl mblss renegcld cmin adantr subnegd eleq1d rabbidva ovolshft
+      wss eqcomd shftmbl syl2anc eqeltrrd 3eqtr4rd ) BDEZFZCGFZHZBIJZAKZCLSZBFZ
+      AGMZIJZBDJZVDDJZUSABVDCNZUSUQBGUJUQURUAZBUBOUSCUQURPZUCZUSVAVHUDSZBFZAGMZ
+      VDUSVMVCAGUSVAGFZHZVLVBBVPVACVPVAUSVOPQVPCUSURVOVJUEQUFUGUHZUKUIUSUQVFUTT
+      VIBROUSVDUPFVGVETUSVNVDUPVQUSUQVHGFVNUPFVIVKABVHULUMUNVDROUO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $( Lebesgue measure is invariant under translation: the preimage of a
+       measurable set under ` x |-> ( C + x ) ` has the same measure.  Compare
+       ~ volshft .  Ported from theorem "MeasureTheory.measure__preimage__add"
+       in Lean's Mathlib (Mathlib.MeasureTheory.Group.Measure).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    volshft2 $p |- ( ( A e. dom vol /\ C e. RR ) -> ( vol ` { x e. RR | ( C
+        + x ) e. A } ) = ( vol ` A ) ) $=
+      ( cvol cdm wcel cr wa cv caddc crab cfv simplr recnd simpr addcomd eleq1d
+      co rabbidva fveq2d volshft eqtrd ) BDEFZCGFZHZCAIZJRZBFZAGKZDLUFCJRZBFZAG
+      KZDLBDLUEUIULDUEUHUKAGUEUFGFZHZUGUJBUNCUFUNCUCUDUMMNUNUFUEUMONPQSTABCUAUB
+      $.
+  $}
+
+  ${
+    voldif.a $e |- ( ph -> A e. dom vol ) $.
+    voldif.b $e |- ( ph -> B e. dom vol ) $.
+    voldif.s $e |- ( ph -> B C_ A ) $.
+    voldif.f $e |- ( ph -> ( vol ` A ) e. RR ) $.
+    $( The Lebesgue measure of the difference of a measurable set of finite
+       measure and a measurable subset.  Mathlib only needs the subset to have
+       finite measure, since it uses truncated subtraction.  Ported from
+       theorem "MeasureTheory.measure__sdiff" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Measure.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    voldif $p |- ( ph -> ( vol ` ( A \ B ) ) = ( ( vol ` A ) - ( vol ` B )
+        ) ) $=
+      ( cvol cfv co wceq wss wcel cr a1i covol mblvol syl ovolsscl recnd fveq2d
+      cmin cdif caddc cun undif sylib cdm cin c0 syl2anc disjdif mblss eqeltrrd
+      difmbl syl3anc eqeltrd difss volun syl32anc eqtr3d eqcomd subaddd mpbird
+      ) ABHIZCHIZUBJZBCUCZHIZAVGVIKVFVIUDJZVEKAVEVJACVHUEZHIZVEVJAVKBHACBLZVKBK
+      FCBUFUGUAACHUHZMZVHVNMZCVHUIUJKZVFNMVINMVLVJKEABVNMZVOVPDEBCUOUKZVQACBULO
+      AVFCPIZNAVOVFVTKECQRAVMBNLZBPIZNMZVTNMFAVRWADBUMRZAVEWBNAVRVEWBKDBQRGUNZC
+      BSUPUQZAVIVHPIZNAVPVIWGKVSVHQRAVHBLZWAWCWGNMWHABCUROWDWEVHBSUPUQZCVHUSUTV
+      AVBAVEVFVIAVEGTAVFWFTAVIWITVCVDVB $.
+  $}
+
+  ${
+    $( The preimage of a closed set under a measurable real function is
+       measurable.  This combines "IsClosed.measurableSet" and
+       "measurableSet__preimage" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Constructions.BorelSpace.Basic,
+       Mathlib.MeasureTheory.MeasurableSpace.Basic).  Compare ~ mbfimasn .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mbfimacld $p |- ( ( F e. MblFn /\ F : A --> RR /\ B e. ( Clsd ` (
+        topGen ` ran (,) ) ) ) -> ( `' F " B ) e. dom vol ) $=
+      ( cmbf wcel cr cioo crn ctg cfv ccld cima cdif cdm wss wceq uniretop eqid
+      wf syl w3a ccnv cvol simp3 cldss dfss4 sylib imaeq2d wfun simp2 difpreima
+      ffun eqtr3d fimacnv difeq1d eqtrd fdm simp1 mbfdm eqeltrrd cc ctopn crest
+      ccnfld co ax-resscn a1i cldopn tgioo4 eleqtrdi mbfimaopn2 syl31anc difmbl
+      syl2anc eqeltrd ) CDEZAFCSZBGHIJZKJEZUAZCUBZBLZAWAFBMZLZMZUCNZVTWBWAFLZWD
+      MZWEVTWAFWCMZLZWBWHVTWIBWAVTBFOZWIBPVTVSWKVPVQVSUDZBVRFQUETBFUFUGUHVTCUIZ
+      WJWHPVTVQWMVPVQVSUJZAFCULTFWCCUKTUMVTWGAWDVTVQWGAPWNAFCUNTUOUPVTAWFEWDWFE
+      ZWEWFEVTCNZAWFVTVQWPAPWNAFCUQTVTVPWPWFEVPVQVSURZCUSTUTVTVPVQFVAOZWCVDVBJZ
+      FVCVEZEWOWQWNWRVTVFVGVTWCVRWTVTVSWCVREWLBVRFQVHTVIVJAFWCCWSWTWSRWTRVKVLAW
+      DVMVNVO $.
+  $}
+
+  ${
     $d m n x y z A $.  $d m y z B $.  $d n t x y z ph $.  $d m n x y z Z $.
     $d m t z G $.
     mbfsup.1 $e |- Z = ( ZZ>= ` M ) $.

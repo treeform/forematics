@@ -661006,6 +661006,32 @@ $)
 
 
 $(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  The universal partial recursive function
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c PRUniv $.
+
+  $( Extend class notation with the universal partial recursive function. $)
+  cpruniv $a class PRUniv $.
+
+  ${
+    $d m p $.
+    $( Define the universal function for the codes of ~ df-preval .  Its
+       argument is the Cantor pair of a code and an input, and its value is
+       the value of the coded partial recursive function at that input.  It
+       is undefined where the coded function is undefined.  This is the
+       function eval of Nat.Partrec.Code in Lean's Mathlib, taken as a
+       function of the code and the input together.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2 AI
+       model, not by a human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-pruniv $a |- PRUniv = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 )
+        /\ ( NC2nd ` p ) ( PREval ` ( NC1st ` p ) ) m ) } $.
+  $}
+
+
+$(
 ###############################################################################
   INCOMPLETENESS OF ARITHMETIC
 ###############################################################################
@@ -692470,6 +692496,9 @@ htmldef "TMComp" as 'TMComp';
 htmldef "PREval" as 'PREval';
  althtmldef "PREval" as 'PREval';
  latexdef "PREval" as "\mathrm{PREval}";
+htmldef "PRUniv" as 'PRUniv';
+ althtmldef "PRUniv" as 'PRUniv';
+ latexdef "PRUniv" as "\mathrm{PRUniv}";
 htmldef "PRAck" as 'PRAck';
  althtmldef "PRAck" as 'PRAck';
  latexdef "PRAck" as "\mathrm{PRAck}";

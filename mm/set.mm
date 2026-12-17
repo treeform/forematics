@@ -575013,6 +575013,584 @@ $)
         ) ) $.
   $}
 
+  ${
+    $( The remainder of ` ( ( 3 x. Q ) + R ) ` modulo 3 is ` R ` when ` R `
+       is 0, 1 or 2.  Lemma for ~ nn0mod3a , ~ nn0mod3b and ~ nn0mod3c .  This
+       is set.mm infrastructure for codes of lambda terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0mod3lem $p |- ( ( Q e. NN0 /\ R e. NN0 /\ R < 3 ) -> ( ( ( 3 x. Q )
+        + R ) mod 3 ) = R ) $=
+      ( cn0 wcel c3 clt wbr w3a cmul co caddc cmo cc a1i nn0cnd oveq1d eqtrd wa
+      wceq jca 3cn simp1 mulcomd mulcld simp2 addcomd cr cz nn0red nn0zd modcyc
+      crp 3rp syl3anc cc0 cle nn0ge0d simp3 modid syl2anc ) ACDZBCDZBEFGZHZEAIJ
+      ZBKJZELJZBELJZBVDVGBAEIJZKJZELJZVHVDVFVJELVDVFVIBKJVJVDVEVIBKVDEAEMDVDUAN
+      ZVDAVAVBVCUBZOZUCPVDVIBVDAEVNVLUDVDBVAVBVCUEZOUFQPVDBUGDZEULDZAUHDVKVHSVD
+      BVOUIZVQVDUMNZVDAVMUJBEAUKUNQVDVPVQRUOBUPGZVCRVHBSVDVPVQVRVSTVDVTVCVDBVOU
+      QVAVBVCURTBEUSUTQ $.
+  $}
+
+  ${
+    $( The integer third of ` ( ( 3 x. Q ) + R ) ` is ` Q ` when ` R ` is 0,
+       1 or 2.  Lemma for ~ nn0fl3a , ~ nn0fl3b and ~ nn0fl3c .  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0fl3lem $p |- ( ( Q e. NN0 /\ R e. NN0 /\ R < 3 ) -> ( |_ ` ( ( ( 3
+        x. Q ) + R ) / 3 ) ) = Q ) $=
+      ( cn0 wcel c3 clt cmul co caddc cdiv cfl cfv cc0 nn0cnd oveq1d eqtrd wceq
+      a1i cr syl2anc wbr w3a cc 3cn simp1 mulcomd simp2 wne muldivdid fveq2d cz
+      3ne0 nn0zd nn0red 3re redivcld flzadd simp3 cn wb 3nn divfl0 mpbid oveq2d
+      addridd ) ACDZBCDZBEFUAZUBZEAGHZBIHZEJHZKLZAMIHZAVIVMABEJHZKLZIHZVNVIVMAV
+      OIHZKLZVQVIVLVRKVIVLAEGHZBIHZEJHVRVIVKWAEJVIVJVTBIVIEAEUCDVIUDRZVIAVFVGVH
+      UEZNZUFOOVIAEBWDWBVIBVFVGVHUGZNEMUHVIULRZUIPUJVIAUKDVOSDVSVQQVIAWCUMVIBEV
+      IBWEUNESDVIUORWFUPVOAUQTPVIVPMAIVIVHVPMQZVFVGVHURVIVGEUSDZVHWGUTWEWHVIVAR
+      BEVBTVCVDPVIAWDVEP $.
+  $}
+
+  ${
+    $( The remainder modulo 3 of a multiple of 3.  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0mod3a $p |- ( Q e. NN0 -> ( ( 3 x. Q ) mod 3 ) = 0 ) $=
+      ( cn0 wcel c3 co cc0 caddc cmo cc 3cn a1i id nn0cnd mulcld addridd oveq1d
+      cmul clt wbr w3a wceq 0nn0 3pos 3jca nn0mod3lem syl eqtr3d ) ABCZDAQEZFGE
+      ZDHEZUIDHEFUHUJUIDHUHUIUHDADICUHJKUHAUHLZMNOPUHUHFBCZFDRSZTUKFUAUHUHUMUNU
+      LUMUHUBKUNUHUCKUDAFUEUFUG $.
+  $}
+
+  ${
+    $( The remainder modulo 3 of one more than a multiple of 3.  This is
+       set.mm infrastructure for codes of lambda terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0mod3b $p |- ( Q e. NN0 -> ( ( ( 3 x. Q ) + 1 ) mod 3 ) = 1 ) $=
+      ( cn0 wcel c1 c3 clt wbr w3a cmul co caddc cmo wceq id 1nn0 a1i 1lt3 3jca
+      nn0mod3lem syl ) ABCZUADBCZDEFGZHEAIJDKJELJDMUAUAUBUCUANUBUAOPUCUAQPRADST
+      $.
+  $}
+
+  ${
+    $( The remainder modulo 3 of two more than a multiple of 3.  This is
+       set.mm infrastructure for codes of lambda terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0mod3c $p |- ( Q e. NN0 -> ( ( ( 3 x. Q ) + 2 ) mod 3 ) = 2 ) $=
+      ( cn0 wcel c2 c3 clt wbr w3a cmul co caddc cmo wceq id 2nn0 a1i 2lt3 3jca
+      nn0mod3lem syl ) ABCZUADBCZDEFGZHEAIJDKJELJDMUAUAUBUCUANUBUAOPUCUAQPRADST
+      $.
+  $}
+
+  ${
+    $( The integer third of a multiple of 3.  This is set.mm infrastructure
+       for codes of lambda terms, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nn0fl3a $p |- ( Q e. NN0 -> ( |_ ` ( ( 3 x. Q ) / 3 ) ) = Q ) $=
+      ( cn0 wcel c3 cmul co cc0 caddc cdiv cfl cfv cc 3cn a1i id nn0cnd addridd
+      mulcld oveq1d fveq2d clt wbr w3a wceq 0nn0 3pos 3jca nn0fl3lem syl eqtr3d
+      ) ABCZDAEFZGHFZDIFZJKZULDIFZJKAUKUNUPJUKUMULDIUKULUKDADLCUKMNUKAUKOZPRQST
+      UKUKGBCZGDUAUBZUCUOAUDUKUKURUSUQURUKUENUSUKUFNUGAGUHUIUJ $.
+  $}
+
+  ${
+    $( The integer third of one more than a multiple of 3.  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0fl3b $p |- ( Q e. NN0 -> ( |_ ` ( ( ( 3 x. Q ) + 1 ) / 3 ) ) = Q )
+        $=
+      ( cn0 wcel c1 c3 clt wbr w3a cmul co caddc cdiv cfl cfv wceq id 1nn0 1lt3
+      a1i 3jca nn0fl3lem syl ) ABCZUCDBCZDEFGZHEAIJDKJELJMNAOUCUCUDUEUCPUDUCQSU
+      EUCRSTADUAUB $.
+  $}
+
+  ${
+    $( The integer third of two more than a multiple of 3.  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0fl3c $p |- ( Q e. NN0 -> ( |_ ` ( ( ( 3 x. Q ) + 2 ) / 3 ) ) = Q )
+        $=
+      ( cn0 wcel c2 c3 clt wbr w3a cmul co caddc cdiv cfl cfv wceq id 2nn0 2lt3
+      a1i 3jca nn0fl3lem syl ) ABCZUCDBCZDEFGZHEAIJDKJELJMNAOUCUCUDUEUCPUDUCQSU
+      EUCRSTADUAUB $.
+  $}
+
+  ${
+    $( Every nonnegative integer is a multiple of 3, one more or two more
+       than one, where the multiplier is its integer third.  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0mod3cases $p |- ( N e. NN0 -> ( N = ( 3 x. ( |_ ` ( N / 3 ) ) ) \/ N
+        = ( ( 3 x. ( |_ ` ( N / 3 ) ) ) + 1 ) \/ N = ( ( 3 x. ( |_ ` ( N / 3 )
+        ) ) + 2 ) ) ) $=
+      ( cn0 wcel c3 co cc0 wceq c1 c2 w3o caddc a1i syl2anc adantr simpr oveq2d
+      cmul wa eqtrd ex cmo cdiv cfl cfv ctp cfzo cz cn id 3nn zmodfzo fzo0to3tp
+      nn0zd eleqtrdi syl cr crp nn0red 3rp flpmodeq fldivnn0 nn0cnd 3cn mulcomd
+      eltpi cc oveq1d eqtr3d mulcld addridd 3orim123d mpd ) ABCZADUAEZFGZVNHGZV
+      NIGZJZADADUBEUCUDZQEZGZAVTHKEZGZAVTIKEZGZJVMVNFHIUEZCVRVMVNFDUFEZWFVMAUGC
+      DUHCZVNWGCVMAVMUIZUMWHVMUJLZADUKMULUNVNFHIVEUOVMVOWAVPWCVQWEVMVOWAVMVORZA
+      VTFKEZVTWKAVTVNKEZWLVMAWMGZVOVMVSDQEZVNKEZAWMVMAUPCDUQCZWPAGVMAWIURWQVMUS
+      LADUTMVMWOVTVNKVMVSDVMVSVMVMWHVSBCWIWJADVAMVBZDVFCVMVCLZVDVGVHZNWKVNFVTKV
+      MVOOPSVMWLVTGVOVMVTVMDVSWSWRVIVJNSTVMVPWCVMVPRZAWMWBVMWNVPWTNXAVNHVTKVMVP
+      OPSTVMVQWEVMVQRZAWMWDVMWNVQWTNXBVNIVTKVMVQOPSTVKVL $.
+  $}
+
+  ${
+    $( The integer third of a nonnegative integer is a nonnegative integer.
+       Special case of ~ fldivnn0 .  This is set.mm infrastructure for codes of
+       lambda terms, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nn0fl3cl $p |- ( N e. NN0 -> ( |_ ` ( N / 3 ) ) e. NN0 ) $=
+      ( cn0 wcel c3 cn cdiv co cfl cfv 3nn fldivnn0 mpan2 ) ABCDECADFGHIBCJADKL
+      $.
+  $}
+
+  ${
+    $( A nonnegative integer is less than the code of a compound lambda term
+       built from it.  This is set.mm infrastructure for codes of lambda terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lliftlemlt $p |- ( ( Q e. NN0 /\ R e. NN ) -> Q < ( ( 3 x. Q ) + R ) )
+        $=
+      ( cn0 wcel cn wa c3 co caddc simpl nn0red cr 3re a1i remulcld simpr nnred
+      cmul wbr clt readdcld nn0ge0d c1 cle 1le3 lemulge12d cc0 nngt0d ltaddposd
+      mpbid lelttrd ) ACDZBEDZFZAGARHZUOBIHZUNAULUMJZKZUNGAGLDUNMNZUROZUNUOBUTU
+      NBULUMPZQZUAUNAGURUSUNAUQUBUCGUDSUNUENUFUNUGBTSUOUPTSUNBVAUHUNBUOVBUTUIUJ
+      UK $.
+  $}
+
+  ${
+    $d n N $.
+    $( The value of a variable.  Lemma for the recursion equations of ~
+       df-llift and ~ df-lsub .  This is set.mm infrastructure for codes of
+       lambda terms, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lliftlemvar $p |- ( N e. NN0 -> ( LVar ` N ) = ( 3 x. N ) ) $=
+      ( vn c3 cv cmul co cn0 clvar oveq2 df-lvar ovex fvmpt ) BACBDZEFCAEFGHMAC
+      EIBJCAEKL $.
+  $}
+
+  ${
+    $d x A $.
+    $( The value of an abstraction.  Lemma for the recursion equations of ~
+       df-llift and ~ df-lsub .  This is set.mm infrastructure for codes of
+       lambda terms, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lliftlemabs $p |- ( A e. NN0 -> ( LAbs ` A ) = ( ( 3 x. A ) + 2 ) ) $=
+      ( vx c3 cv cmul co caddc cn0 clabs wceq oveq2 oveq1d df-labs ovex fvmpt
+      c2 ) BACBDZEFZPGFCAEFZPGFHIQAJRSPGQACEKLBMSPGNO $.
+  $}
+
+  ${
+    $d c h q t $.
+    $( The function ` LLift ` of ~ df-llift is defined on all codes of
+       terms.  This is set.mm infrastructure for codes of lambda terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lliftfn $p |- LLift Fn NN0 $=
+      ( vt vh vq vc cllift cvv cv c3 cdiv co cfl cfv cn0 cmo cc0 wceq clt caddc
+      c1 cif wbr clvar cnc1st cnc2nd clapp clabs cmpt cmpo df-llift nn0frecs1
+      csb ) EABFFCAGZHIJKLDMULHNJZOPCGZDGZQUAUNUNSRJTUBLUMSPUOUNUCLBGZLLUOUNUDL
+      UPLLUEJUOSRJUNUPLLUFLTTUGUKUHABCDUIUJ $.
+  $}
+
+  ${
+    $d c h q t T $.
+    $( The value of the lifting ` LLift ` at a term ` T ` , unfolded from
+       its definition ~ df-llift with ~ nn0frecsval .  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lliftval $p |- ( T e. NN0 -> ( LLift ` T ) = ( c e. NN0 |-> if ( ( T
+        mod 3 ) = 0 , ( LVar ` if ( ( |_ ` ( T / 3 ) ) < c , ( |_ ` ( T / 3 ) )
+        , ( ( |_ ` ( T / 3 ) ) + 1 ) ) ) , if ( ( T mod 3 ) = 1 , ( ( ( ( LLift
+        |` ( 0 ..^ T ) ) ` ( NC1st ` ( |_ ` ( T / 3 ) ) ) ) ` c ) LApp ( ( (
+        LLift |` ( 0 ..^ T ) ) ` ( NC2nd ` ( |_ ` ( T / 3 ) ) ) ) ` c ) ) , (
+        LAbs ` ( ( ( LLift |` ( 0 ..^ T ) ) ` ( |_ ` ( T / 3 ) ) ) ` ( c + 1 )
+        ) ) ) ) ) ) $=
+      ( vt vq vh cn0 c3 cmo co cc0 cfl cfv cv c1 caddc cif eqidd fveq2d fveq12d
+      wceq wcel cdiv clt wbr clvar cnc1st cllift cfzo cres clapp clabs cmpt cvv
+      cnc2nd nn0ex mptex csb df-llift fvexd simpll oveq12d eqeq12d simpr oveq1d
+      wa eqtrd breq12d ifbieq12d simplr mpteq2dv csbied nn0frecsval mpan2 ) AFU
+      ABFAGHIZJTZAGUBIZKLZBMZUCUDZVQVQNOIZPZUELZVNNTZVRVQUFLZUGJAUHIUIZLZLZVRVQ
+      UNLZWELZLZUJIZVRNOIZVQWELZLZUKLZPZPZULZUMUAAUGLWRTBFWQUOUPCDCMZGUBIZKLZBF
+      WSGHIZJTZDMZVRUCUDZXDXDNOIZPZUELZXBNTZVRXDUFLZEMZLZLZVRXDUNLZXKLZLZUJIZWL
+      XDXKLZLZUKLZPZPZULZUQWREUGAUMCEDBURWSATZXKWETZVEZDXAYCWRUMYFWTKUSYFXDXATZ
+      VEZBFYBWQYHXCVOXHYAWBWPYHXBVNJJYHWSAGGHYDYEYGUTZYHGQVAZYHJQVBYHXGWAUEYHXE
+      VSXDXFVQVTYHXDVQVRVRUCYHXDXAVQYFYGVCYHWTVPKYHWSAGUBYIVDRVFZYHVRQZVGYKYHXD
+      VQNNOYKYHNQZVAVHRYHXIWCXQXTWKWOYHXBVNNNYJYMVBYHXMWGXPWJUJYHVRVRXLWFYHXJWD
+      XKWEYDYEYGVIZYHXDVQUFYKRSYLSYHVRVRXOWIYHXNWHXKWEYNYHXDVQUNYKRSYLSVAYHXSWN
+      UKYHWLWLXRWMYHXDVQXKWEYNYKSYHWLQSRVHVHVJVKVLVM $.
+  $}
+
+  ${
+    $d c C $.
+    $d c T $.
+    $( The value of ~ df-llift at a term and a cutoff.  Lemma for ~ lliftvar
+       , ~ lliftabs and ~ lliftapplem .  This is set.mm infrastructure for
+       codes of lambda terms, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lliftlemval $p |- ( ( T e. NN0 /\ C e. NN0 ) -> ( ( LLift ` T ) ` C ) =
+        if ( ( T mod 3 ) = 0 , ( LVar ` if ( ( |_ ` ( T / 3 ) ) < C , ( |_ ` (
+        T / 3 ) ) , ( ( |_ ` ( T / 3 ) ) + 1 ) ) ) , if ( ( T mod 3 ) = 1 , ( (
+        ( ( LLift |` ( 0 ..^ T ) ) ` ( NC1st ` ( |_ ` ( T / 3 ) ) ) ) ` C )
+        LApp ( ( ( LLift |` ( 0 ..^ T ) ) ` ( NC2nd ` ( |_ ` ( T / 3 ) ) ) ) `
+        C ) ) , ( LAbs ` ( ( ( LLift |` ( 0 ..^ T ) ) ` ( |_ ` ( T / 3 ) ) ) `
+        ( C + 1 ) ) ) ) ) ) $=
+      ( vc cn0 wcel wa co wceq cfv clt c1 caddc cif clvar clapp clabs cvv eqidd
+      ifbieq12d fveq2d cmo cc0 cdiv cfl wbr cnc1st cllift cfzo cres cnc2nd cmpt
+      c3 cv simpl lliftval biidd simpr breq12d oveq12d fvexd ovexd ifexd fvmptd
+      syl ) BDEZADEZFZCABULUAGZUBHZBULUCGUDIZCUMZJUEZVJVJKLGZMZNIZVHKHZVKVJUFIU
+      GUBBUHGUIZIZIZVKVJUJIVQIZIZOGZVKKLGZVJVQIZIZPIZMZMZVIVJAJUEZVJVMMZNIZVPAV
+      RIZAVTIZOGZAKLGZWDIZPIZMZMDBUGIZQVGVEWSCDWHUKHVEVFUNBCUOVDVGVKAHZFZVIVIVO
+      WGWKWRXAVIUPXAVNWJNXAVLWIVJVMVJVMXAVJVJVKAJXAVJRZVGWTUQZURXBXAVMRSTXAVPVP
+      WBWFWNWQXAVPUPXAVSWLWAWMOXAVKAVRXCTXAVKAVTXCTUSXAWEWPPXAWCWOWDXAVKAKKLXCX
+      AKRUSTTSSVEVFUQVGVIWKWRQQVGWJNUTVGVPWNWQQQVGWLWMOVAVGWPPUTVBVBVC $.
+  $}
+
+  ${
+    $( Lifting a variable:  the index ` N ` is raised by one if it is at
+       least the cutoff ` C ` .  This is set.mm infrastructure for codes of
+       lambda terms, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lliftvar $p |- ( ( N e. NN0 /\ C e. NN0 ) -> ( ( LLift ` ( LVar ` N ) )
+        ` C ) = ( LVar ` if ( N < C , N , ( N + 1 ) ) ) ) $=
+      ( cn0 wcel clvar cfv cllift c3 co clt wbr c1 caddc cif cc0 wceq syl eqidd
+      fveq2d eqtrd cmul cdiv cfl cmo cnc1st cfzo cnc2nd clapp clabs lliftlemvar
+      wa cres simpl fveq12d 3nn0 nn0mulcld lliftlemval syl2anc nn0mod3a iftrued
+      a1i simpr nn0fl3a breq12d oveq12d ifbieq12d ) BCDZACDZUKZABEFZGFZFZHBUAIZ
+      HUBIUCFZAJKZVNVNLMIZNZEFZBAJKZBBLMIZNZEFVIVLVMHUDIZOPZVRWBLPAVNUEFGOVMUFI
+      ULZFFAVNUGFWDFFUHIALMIVNWDFFUIFNZNZVRVIVLAVMGFZFZWFVIAAVKWGVIVJVMGVIVGVJV
+      MPVGVHUMZBUJQSVIARZUNVIVMCDVHWHWFPVIHBHCDVIUOVAWIUPVGVHVBAVMUQURTVIWCVRWE
+      VIVGWCWIBUSQUTTVIVQWAEVIVOVSVNVPBVTVIVNBAAJVIVGVNBPWIBVCQZWJVDWKVIVNBLLMW
+      KVILRVEVFST $.
+  $}
+
+  ${
+    $( Lifting an abstraction lifts its body with the cutoff raised by one.
+       This is set.mm infrastructure for codes of lambda terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lliftabs $p |- ( ( A e. NN0 /\ C e. NN0 ) -> ( ( LLift ` ( LAbs ` A ) )
+        ` C ) = ( LAbs ` ( ( LLift ` A ) ` ( C + 1 ) ) ) ) $=
+      ( cn0 wcel clabs cfv cllift c1 caddc co c3 c2 cc0 wceq clt cif syl fveq2d
+      a1i eqtrd cmul cdiv cfl cfzo cres cmo wbr clvar cnc1st cnc2nd clapp simpl
+      lliftlemabs eqidd fveq12d 3nn0 nn0mulcld 2nn0 nn0addcld simpr lliftlemval
+      syl2anc nn0mod3c wne 2ne0 eqnetrd neneqd iffalsed 1ne2 necomd nn0fl3c 2nn
+      wa cn lliftlemlt nn0frecsres syl3anc ) ACDZBCDZVMZBAEFZGFZFZBHIJZKAUAJZLI
+      JZKUBJUCFZGMWFUDJUEZFZFZEFZWDAGFZFZEFVTWCWFKUFJZMNZWGBOUGWGWGHIJPUHFZWNHN
+      ZBWGUIFWHFFBWGUJFWHFFUKJZWKPZPZWKVTWCBWFGFZFZWTVTBBWBXAVTWAWFGVTVRWAWFNVR
+      VSULZAUMQRVTBUNUOVTWFCDZVSXBWTNVTWELVTKAKCDVTUPSXCUQLCDVTURSUSZVRVSUTBWFV
+      AVBTVTWTWSWKVTWOWPWSVTWNMVTWNLMVTVRWNLNXCAVCQZLMVDVTVESVFVGVHVTWQWRWKVTWN
+      HVTWNLHXFVTHLHLVDVTVISVJVFVGVHTTVTWJWMEVTWDWDWIWLVTWIAWHFZWLVTWGAWHVTVRWG
+      ANXCAVKQRVTXDVRAWFOUGZXGWLNXEXCVTVRLVNDZXHXCXIVTVLSALVOVBGAWFVPVQTVTWDUNU
+      ORT $.
+  $}
+
+  ${
+    $( Lifting an application lifts both parts, stated with the bounds on `
+       NC1st ` and ` NC2nd ` as antecedents.  This is set.mm infrastructure for
+       codes of lambda terms, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lliftapplem $p |- ( ( ( Q e. NN0 /\ C e. NN0 ) /\ ( ( NC1st ` Q ) e.
+        NN0 /\ ( NC2nd ` Q ) e. NN0 ) /\ ( ( NC1st ` Q ) <_ Q /\ ( NC2nd ` Q )
+        <_ Q ) ) -> ( ( LLift ` ( ( 3 x. Q ) + 1 ) ) ` C ) = ( ( ( LLift ` (
+        NC1st ` Q ) ) ` C ) LApp ( ( LLift ` ( NC2nd ` Q ) ) ` C ) ) ) $=
+      ( cn0 wcel wa cnc1st cfv cnc2nd wbr c3 co c1 cllift cc0 wceq eqtrd fveq2d
+      clt a1i nn0red cle w3a cmul caddc cdiv cfl cfzo clapp cmo cif clvar clabs
+      cres 3nn0 simp1l nn0mulcld 1nn0 nn0addcld simp1r lliftlemval nn0mod3b syl
+      syl2anc wne ax-1ne0 eqnetrd neneqd iffalsed iftrued nn0fl3b simp2l simp3l
+      cn 1nn lliftlemlt lelttrd nn0frecsres syl3anc eqidd fveq12d simp2r simp3r
+      oveq12d ) BCDZACDZEZBFGZCDZBHGZCDZEZWGBUAIZWIBUAIZEZUBZAJBUCKZLUDKZMGGZAW
+      QJUEKUFGZFGZMNWQUGKUMZGZGZAWSHGZXAGZGZUHKZAWGMGZGZAWIMGZGZUHKWOWRWQJUIKZN
+      OZWSARIWSWSLUDKUJUKGZXLLOZXGALUDKWSXAGGULGZUJZUJZXGWOWQCDZWEWRXROWOWPLWOJ
+      BJCDWOUNSWDWEWKWNUOZUPLCDWOUQSURZWDWEWKWNUSAWQUTVCWOXRXQXGWOXMXNXQWOXLNWO
+      XLLNWOWDXOXTBVAVBZLNVDWOVESVFVGVHWOXOXGXPYBVIPPWOXCXIXFXKUHWOAAXBXHWOXBWG
+      XAGZXHWOWTWGXAWOWSBFWOWDWSBOXTBVJVBZQQWOXSWHWGWQRIYCXHOYAWFWHWJWNVKZWOWGB
+      WQWOWGYETWOBXTTZWOWQYATZWFWKWLWMVLWOWDLVMDZBWQRIXTYHWOVNSBLVOVCZVPMWGWQVQ
+      VRPWOAVSZVTWOAAXEXJWOXEWIXAGZXJWOXDWIXAWOWSBHYDQQWOXSWJWIWQRIYKXJOYAWFWHW
+      JWNWAZWOWIBWQWOWIYLTYFYGWFWKWLWMWBYIVPMWIWQVQVRPYJVTWCP $.
+  $}
+
+  ${
+    $d h k q t u $.
+    $( The function ` LSub ` of ~ df-lsub is defined on all codes of terms.
+       This is set.mm infrastructure for codes of lambda terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsubfn $p |- LSub Fn NN0 $=
+      ( vt vh vq vk vu clsub cvv cv c3 cdiv co cfl cfv cn0 cmo cc0 wceq c1 cmpo
+      cif clt wbr cmin clvar cnc1st cnc2nd clapp caddc cllift clabs csb df-lsub
+      nn0frecs1 ) FABGGCAHZIJKLMDENNUNIOKZPQCHZDHZUAUBUNUPUQQEHZUPRUCKUDMTTUORQ
+      UQURUPUEMBHZMKUQURUPUFMUSMKUGKUQRUHKPURUIMMUPUSMKUJMTTSUKSEABDCULUM $.
+  $}
+
+  ${
+    $d h k q t u T $.
+    $( The value of the substitution ` LSub ` at a term ` T ` , unfolded
+       from its definition ~ df-lsub with ~ nn0frecsval .  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lsubval $p |- ( T e. NN0 -> ( LSub ` T ) = ( k e. NN0 , u e. NN0 |-> if
+        ( ( T mod 3 ) = 0 , if ( ( |_ ` ( T / 3 ) ) < k , T , if ( ( |_ ` ( T /
+        3 ) ) = k , u , ( LVar ` ( ( |_ ` ( T / 3 ) ) - 1 ) ) ) ) , if ( ( T
+        mod 3 ) = 1 , ( ( k ( ( LSub |` ( 0 ..^ T ) ) ` ( NC1st ` ( |_ ` ( T /
+        3 ) ) ) ) u ) LApp ( k ( ( LSub |` ( 0 ..^ T ) ) ` ( NC2nd ` ( |_ ` ( T
+        / 3 ) ) ) ) u ) ) , ( LAbs ` ( ( k + 1 ) ( ( LSub |` ( 0 ..^ T ) ) ` (
+        |_ ` ( T / 3 ) ) ) ( ( LLift ` u ) ` 0 ) ) ) ) ) ) ) $=
+      ( vt vq vh cn0 c3 cmo co cc0 wceq cfl cfv cv cif eqidd fveq2d ifbieq12d
+      c1 wcel cdiv clt wbr cmin clvar cnc1st clsub cfzo cres cnc2nd clapp caddc
+      cllift clabs cmpo cvv nn0ex mpoex df-lsub wa fvexd simpll oveq12d eqeq12d
+      csb simpr oveq1d eqtrd breq12d simplr fveq12d oveq123d csbied nn0frecsval
+      mpoeq3dv mpan2 ) BGUACAGGBHIJZKLZBHUBJZMNZCOZUCUDZBWAWBLZAOZWATUEJZUFNZPZ
+      PZVRTLZWBWEWAUGNZUHKBUIJUJZNZJZWBWEWAUKNZWLNZJZULJZWBTUMJZKWEUNNNZWAWLNZJ
+      ZUONZPZPZUPZUQUABUHNXFLCAGGXEURURUSDEDOZHUBJZMNZCAGGXGHIJZKLZEOZWBUCUDZXG
+      XLWBLZWEXLTUEJZUFNZPZPZXJTLZWBWEXLUGNZFOZNZJZWBWEXLUKNZYANZJZULJZWSWTXLYA
+      NZJZUONZPZPZUPZVFXFFUHBUQADFCEUTXGBLZYAWLLZVAZEXIYMXFUQYPXHMVBYPXLXILZVAZ
+      CAGGYLXEYRXKVSXRYKWIXDYRXJVRKKYRXGBHHIYNYOYQVCZYRHQVDZYRKQVEYRXMWCXGXQBWH
+      YRXLWAWBWBUCYRXLXIWAYPYQVGYRXHVTMYRXGBHUBYSVHRVIZYRWBQZVJYSYRXNWDWEXPWEWG
+      YRXLWAWBWBUUAUUBVEYRWEQZYRXOWFUFYRXLWATTUEUUAYRTQZVDRSSYRXSWJYGYJWRXCYRXJ
+      VRTTYTUUDVEYRYCWNYFWQULYRWBWBWEWEYBWMYRXTWKYAWLYNYOYQVKZYRXLWAUGUUARVLUUB
+      UUCVMYRWBWBWEWEYEWPYRYDWOYAWLUUEYRXLWAUKUUARVLUUBUUCVMVDYRYIXBUOYRWSWSWTW
+      TYHXAYRXLWAYAWLUUEUUAVLYRWSQYRWTQVMRSSVPVNVOVQ $.
+  $}
+
+  ${
+    $d k u $.
+    $d k T $.
+    $d k K $.
+    $d k U $.
+    $d u T $.
+    $d u K $.
+    $d u U $.
+    $( The value of ~ df-lsub at a term, an index and a term to substitute.
+       Lemma for ~ lsubvar , ~ lsubabs and ~ lsubapplem .  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lsublemval $p |- ( ( T e. NN0 /\ K e. NN0 /\ U e. NN0 ) -> ( K ( LSub `
+        T ) U ) = if ( ( T mod 3 ) = 0 , if ( ( |_ ` ( T / 3 ) ) < K , T , if (
+        ( |_ ` ( T / 3 ) ) = K , U , ( LVar ` ( ( |_ ` ( T / 3 ) ) - 1 ) ) ) )
+        , if ( ( T mod 3 ) = 1 , ( ( K ( ( LSub |` ( 0 ..^ T ) ) ` ( NC1st ` (
+        |_ ` ( T / 3 ) ) ) ) U ) LApp ( K ( ( LSub |` ( 0 ..^ T ) ) ` ( NC2nd `
+        ( |_ ` ( T / 3 ) ) ) ) U ) ) , ( LAbs ` ( ( K + 1 ) ( ( LSub |` ( 0 ..^
+        T ) ) ` ( |_ ` ( T / 3 ) ) ) ( ( LLift ` U ) ` 0 ) ) ) ) ) ) $=
+      ( vk vu cn0 wcel co cc0 wceq cfv c1 cif clapp clabs cvv ifbieq12d oveq12d
+      eqidd ifexd w3a c3 cmo cdiv cfl clt wbr cmin clvar cnc1st clsub cfzo cres
+      cv cnc2nd caddc cllift cmpo simp1 lsubval wa biidd simprl breq12d eqeq12d
+      syl simprr fveq2d fveq12d simp2 simp3 fvexd ovexd ovmpod ) AFGZCFGZBFGZUA
+      ZDECBFFAUBUCHZIJZAUBUDHUEKZDUNZUFUGZAWAWBJZEUNZWALUHHZUIKZMZMZVSLJZWBWEWA
+      UJKUKIAULHUMZKZHZWBWEWAUOKWKKZHZNHZWBLUPHZIWEUQKZKZWAWKKZHZOKZMZMZVTWACUF
+      UGZAWACJZBWGMZMZWJCBWLHZCBWNHZNHZCLUPHZIBUQKZKZWTHZOKZMZMAUKKZPVRVOXRDEFF
+      XDURJVOVPVQUSZEADUTVFVRWBCJZWEBJZVAVAZVTVTWIXCXHXQYBVTVBYBWCXEAWHAXGYBWAW
+      AWBCUFYBWASZVRXTYAVCZVDYBASYBWDXFWEWGBWGYBWAWAWBCYCYDVEVRXTYAVGZYBWGSQQYB
+      WJWJWPXBXKXPYBWJVBYBWMXIWOXJNYBWBCWEBWLYDYERYBWBCWEBWNYDYERRYBXAXOOYBWQXL
+      WSXNWTYBWBCLLUPYDYBLSRYBIIWRXMYBWEBUQYEVHYBISVIRVHQQVOVPVQVJVOVPVQVKZVRVT
+      XHXQPPVRXEAXGFPXSVRXFBWGFPYFVRWFUIVLTTVRWJXKXPPPVRXIXJNVMVRXOOVLTTVN $.
+  $}
+
+  ${
+    $( Substitution in a variable:  ` U ` for the index ` K ` , smaller
+       indices stay and larger ones are lowered by one.  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lsubvar $p |- ( ( N e. NN0 /\ K e. NN0 /\ U e. NN0 ) -> ( K ( LSub ` (
+        LVar ` N ) ) U ) = if ( N < K , ( LVar ` N ) , if ( N = K , U , ( LVar
+        ` ( N - 1 ) ) ) ) ) $=
+      ( cn0 wcel clvar cfv clsub co c3 clt wbr wceq c1 cmin cif cc0 eqidd eqtrd
+      syl w3a cmul cdiv cfl cmo cnc1st cfzo cres cnc2nd clapp caddc clabs simp1
+      cllift lliftlemvar fveq2d oveq123d 3nn0 a1i nn0mulcld simp2 simp3 syl3anc
+      lsublemval nn0mod3a iftrued nn0fl3a breq12d eqeq12d oveq12d ifbieq12d
+      eqcomd ) CDEZBDEZADEZUAZBACFGZHGZIZJCUBIZJUCIUDGZBKLZVTWABMZAWANOIZFGZPZP
+      ZCBKLZVQCBMZACNOIZFGZPZPVPVSVTJUEIZQMZWGWMNMBAWAUFGHQVTUGIUHZGIBAWAUIGWOG
+      IUJIBNUKIQAUNGGWAWOGIULGPZPZWGVPVSBAVTHGZIZWQVPBBAAVRWRVPVQVTHVPVMVQVTMVM
+      VNVOUMZCUOTZUPVPBRZVPARZUQVPVTDEVNVOWSWQMVPJCJDEVPURUSWTUTVMVNVOVAVMVNVOV
+      BVTABVDVCSVPWNWGWPVPVMWNWTCVETVFSVPWBWHVTWFVQWLVPWACBBKVPVMWACMWTCVGTZXBV
+      HVPVQVTXAVLVPWCWIAWEAWKVPWACBBXDXBVIXCVPWDWJFVPWACNNOXDVPNRVJUPVKVKS $.
+  $}
+
+  ${
+    $( Substitution in an abstraction substitutes in the body for the next
+       index the term ` U ` lifted at cutoff 0.  This is set.mm infrastructure
+       for codes of lambda terms, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsubabs $p |- ( ( A e. NN0 /\ K e. NN0 /\ U e. NN0 ) -> ( K ( LSub ` (
+        LAbs ` A ) ) U ) = ( LAbs ` ( ( K + 1 ) ( LSub ` A ) ( ( LLift ` U ) `
+        0 ) ) ) ) $=
+      ( cn0 wcel clabs cfv clsub co c1 cc0 c3 c2 cif syl fveq2d eqidd a1i eqtrd
+      wceq w3a caddc cllift cmul cdiv cfl cfzo cres cmo clt clvar cnc1st cnc2nd
+      cmin clapp simp1 lliftlemabs oveq123d 3nn0 nn0mulcld 2nn0 nn0addcld simp2
+      wbr simp3 lsublemval syl3anc nn0mod3c 2ne0 eqnetrd neneqd iffalsed necomd
+      wne 1ne2 nn0fl3c cn 2nn lliftlemlt syl2anc nn0frecsres ) ADEZCDEZBDEZUAZC
+      BAFGZHGZIZCJUBIZKBUCGGZLAUDIZMUBIZLUEIUFGZHKWLUGIUHZGZIZFGZWIWJAHGZIZFGWE
+      WHWLLUIIZKTZWMCUJVDWLWMCTBWMJUNIUKGNNZWTJTZCBWMULGWNGICBWMUMGWNGIUOIZWQNZ
+      NZWQWEWHCBWLHGZIZXFWECCBBWGXGWEWFWLHWEWBWFWLTWBWCWDUPZAUQOPWECQWEBQURWEWL
+      DEZWCWDXHXFTWEWKMWELALDEWEUSRXIUTMDEWEVARVBZWBWCWDVCWBWCWDVEWLBCVFVGSWEXF
+      XEWQWEXAXBXEWEWTKWEWTMKWEWBWTMTXIAVHOZMKVNWEVIRVJVKVLWEXCXDWQWEWTJWEWTMJX
+      LWEJMJMVNWEVORVMVJVKVLSSWEWPWSFWEWIWIWJWJWOWRWEWOAWNGZWRWEWMAWNWEWBWMATXI
+      AVPOPWEXJWBAWLUJVDZXMWRTXKXIWEWBMVQEZXNXIXOWEVRRAMVSVTHAWLWAVGSWEWIQWEWJQ
+      URPS $.
+  $}
+
+  ${
+    $( Substitution in an application substitutes in both parts, stated with
+       the bounds on ` NC1st ` and ` NC2nd ` as antecedents.  This is set.mm
+       infrastructure for codes of lambda terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lsubapplem $p |- ( ( ( Q e. NN0 /\ K e. NN0 /\ U e. NN0 ) /\ ( ( NC1st
+        ` Q ) e. NN0 /\ ( NC2nd ` Q ) e. NN0 ) /\ ( ( NC1st ` Q ) <_ Q /\ (
+        NC2nd ` Q ) <_ Q ) ) -> ( K ( LSub ` ( ( 3 x. Q ) + 1 ) ) U ) = ( ( K (
+        LSub ` ( NC1st ` Q ) ) U ) LApp ( K ( LSub ` ( NC2nd ` Q ) ) U ) ) ) $=
+      ( cn0 wcel cnc1st cfv wbr c3 co c1 clsub cc0 wceq clt eqtrd fveq2d nn0red
+      cif a1i w3a cnc2nd cle cmul caddc cdiv cfl cfzo cres clapp cmo cmin clvar
+      wa cllift clabs 3nn0 simp11 nn0mulcld nn0addcld simp12 lsublemval syl3anc
+      1nn0 simp13 nn0mod3b syl wne ax-1ne0 eqnetrd neneqd iftrued simp2l simp3l
+      iffalsed nn0fl3b cn lliftlemlt syl2anc lelttrd nn0frecsres eqidd oveq123d
+      1nn simp2r simp3r oveq12d ) ADEZCDEZBDEZUAZAFGZDEZAUBGZDEZUNZWLAUCHZWNAUC
+      HZUNZUAZCBIAUDJZKUEJZLGJZCBXBIUFJUGGZFGZLMXBUHJUIZGZJZCBXDUBGZXFGZJZUJJZC
+      BWLLGZJZCBWNLGZJZUJJWTXCXBIUKJZMNZXDCOHXBXDCNBXDKULJUMGSSZXQKNZXLCKUEJMBU
+      OGGXDXFGJUPGZSZSZXLWTXBDEZWIWJXCYCNWTXAKWTIAIDEWTUQTWHWIWJWPWSURZUSKDEWTV
+      DTUTZWHWIWJWPWSVAWHWIWJWPWSVEXBBCVBVCWTYCYBXLWTXRXSYBWTXQMWTXQKMWTWHXTYEA
+      VFVGZKMVHWTVITVJVKVOWTXTXLYAYGVLPPWTXHXNXKXPUJWTCCBBXGXMWTXGWLXFGZXMWTXEW
+      LXFWTXDAFWTWHXDANYEAVPVGZQQWTYDWMWLXBOHYHXMNYFWKWMWOWSVMZWTWLAXBWTWLYJRWT
+      AYERZWTXBYFRZWKWPWQWRVNWTWHKVQEZAXBOHYEYMWTWDTAKVRVSZVTLWLXBWAVCPWTCWBZWT
+      BWBZWCWTCCBBXJXOWTXJWNXFGZXOWTXIWNXFWTXDAUBYIQQWTYDWOWNXBOHYQXONYFWKWMWOW
+      SWEZWTWNAXBWTWNYRRYKYLWKWPWQWRWFYNVTLWNXBWAVCPYOYPWCWGP $.
+  $}
+
+  ${
+    $( Substituting for the variable with index ` K ` gives the substituted
+       term.  This is set.mm infrastructure for codes of lambda terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsubvareq $p |- ( ( K e. NN0 /\ U e. NN0 ) -> ( K ( LSub ` ( LVar ` K )
+        ) U ) = U ) $=
+      ( cn0 wcel wa clvar cfv clsub co wceq c1 cmin cif clt simpl simpr lsubvar
+      wbr syl3anc eqtrd nn0red ltnrd iffalsed eqidd iftrued ) BCDZACDZEZBABFGZH
+      GIZBBJZABKLIFGZMZAUHUJBBNRZUIUMMZUMUHUFUFUGUJUOJUFUGOZUPUFUGPABBQSUHUNUIU
+      MUHBUHBUPUAUBUCTUHUKAULUHBUDUET $.
+  $}
+
+  ${
+    $( Substitution leaves a variable with a smaller index unchanged.  This
+       is set.mm infrastructure for codes of lambda terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsubvarlt $p |- ( ( ( N e. NN0 /\ K e. NN0 /\ U e. NN0 ) /\ N < K ) ->
+        ( K ( LSub ` ( LVar ` N ) ) U ) = ( LVar ` N ) ) $=
+      ( cn0 wcel w3a clt wbr wa clvar cfv clsub co wceq c1 cmin cif lsubvar syl
+      simpl simpr iftrued eqtrd ) CDEBDEADEFZCBGHZIZBACJKZLKMZUEUGCBNACOPMJKQZQ
+      ZUGUFUDUHUJNUDUETABCRSUFUEUGUIUDUEUAUBUC $.
+  $}
+
+  ${
+    $( Substitution lowers the index of a variable above the substituted
+       index.  This is set.mm infrastructure for codes of lambda terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lsubvargt $p |- ( ( ( N e. NN0 /\ K e. NN0 /\ U e. NN0 ) /\ K < N ) ->
+        ( K ( LSub ` ( LVar ` N ) ) U ) = ( LVar ` ( N - 1 ) ) ) $=
+      ( cn0 wcel w3a clt wbr wa clvar cfv clsub co wceq c1 cmin nn0red iffalsed
+      cif eqtrd simpl lsubvar syl simpl2 simpl1 simpr ltnsymd gtned neneqd ) CD
+      EZBDEZADEZFZBCGHZIZBACJKZLKMZCBNZACOPMJKZSZUSUOUQCBGHZUPUTSZUTUOUMUQVBNUM
+      UNUAABCUBUCUOVAUPUTUOBCUOBUJUKULUNUDQZUOCUJUKULUNUEQUMUNUFZUGRTUOURAUSUOC
+      BUOBCVCVDUHUIRT $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

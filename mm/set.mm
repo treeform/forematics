@@ -577413,6 +577413,361 @@ $)
       e. _V , y e. _V |-> ( x +n 1n ) ) , ( NN X. { 1n } ) ) ` n ) ) ) $.
   $}
 
+  ${
+    $d n x y $.
+    $d n N $.
+    $( The value of the numeral function ~ df-numn at a nonnegative integer.
+       This is set.mm infrastructure for numerals, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    numnval $p |- ( N e. NN0 -> ( Numn ` N ) = if ( N = 0 , 0n , ( seq 1 (
+        ( x e. _V , y e. _V |-> ( x +n 1n ) ) , ( NN X. { 1n } ) ) ` N ) ) ) $=
+      ( vn cv cc0 wceq czeron cvv conen cpln co cmpo cn csn cxp c1 cfv cif cn0
+      cseq cnumn id eqeq1d eqidd fveq2d ifbieq12d df-numn tczeronn0 elexi fvmpt
+      fvex ifex ) DCDEZFGZHUNABIIAEJKLMNJOPQUAZRZSCFGZHCUPRZSTUBUNCGZUOURHUQHUS
+      UTUNCFUTUCZUDUTHUEUTUNCUPVAUFUGABDUHURHUSHTUIUJCUPULUMUK $.
+  $}
+
+  ${
+    $d x y $.
+    $( The numeral of zero is the constant ` 0n ` .  This is set.mm
+       infrastructure for numerals, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    numn0 $p |- ( Numn ` 0 ) = 0n $=
+      ( vx vy cc0 cnumn cfv wceq czeron cvv cv conen cpln co cmpo cn csn cxp c1
+      cseq cif ax-mp cn0 wcel 0nn0 numnval eqid iftrue eqtri ) CDEZCCFZGCABHHAI
+      JKLMNJOPQREZSZGCUAUBUHUKFUCABCUDTUIUKGFCUEUIGUJUFTUG $.
+  $}
+
+  ${
+    $d x y $.
+    $( The numeral of a positive integer is the value of the sequence in its
+       definition ~ df-numn .  This is set.mm infrastructure for numerals, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numnnn $p |- ( N e. NN -> ( Numn ` N ) = ( seq 1 ( ( x e. _V , y e. _V
+        |-> ( x +n 1n ) ) , ( NN X. { 1n } ) ) ` N ) ) $=
+      ( cn wcel cnumn cfv cc0 wceq czeron cvv cv conen cpln co cmpo csn c1 cseq
+      cxp cif cn0 nnnn0 numnval syl nnne0 neneqd iffalsed eqtrd ) CDEZCFGZCHIZJ
+      CABKKALMNOPDMQTRSGZUAZUMUJCUBEUKUNICUCABCUDUEUJULJUMUJCHCUFUGUHUI $.
+  $}
+
+  ${
+    $d x y $.
+    $( The numeral of one is the constant ` 1n ` .  This is set.mm
+       infrastructure for numerals, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    numn1 $p |- ( Numn ` 1 ) = 1n $=
+      ( vx vy c1 cnumn cfv cn conen csn cxp cvv cv cpln cmpo cseq wcel wceq 1nn
+      co ax-mp eqtri numnnn cz 1z seq1 cn0 tconenn0 elexi fvconst2 ) CDEZCFGHIZ
+      EZGUICABJJAKGLRMZUJCNEZUKCFOZUIUMPQABCUASCUBOUMUKPUCULUJCUDSTUNUKGPQFGCGU
+      EUFUGUHST $.
+  $}
+
+  ${
+    $d x y $.
+    $d a b x y $.
+    $d a b N $.
+    $( The numeral of a successor of a positive integer adds the constant `
+       1n ` on the right.  This is set.mm infrastructure for numerals, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numnp1 $p |- ( N e. NN -> ( Numn ` ( N + 1 ) ) = ( ( Numn ` N ) +n 1n )
+        ) $=
+      ( vx vy va vb cn wcel c1 co cnumn cfv cvv cv conen cpln wceq numnnn eqtrd
+      syl fvex caddc cmpo csn cxp cseq peano2nn cuz elnnuz biimpi seqp1 ovex wa
+      simpl oveq1d oveq1 eqidd cbvmpov ovmpoga mp3an a1i eqtr4d ) AFGZAHUAIZJKZ
+      ABCLLBMZNOIZUBZFNUCUDZHUEZKZNOIZAJKZNOIVBVDVJVCVHKZVGIZVKVBVDVCVIKZVNVBVC
+      FGVDVOPAUFBCVCQSVBAHUGKGZVOVNPVBVPAUHUIVGVHHAUJSRVNVKPZVBVJLGVMLGVKLGVQAV
+      ITVCVHTVJNOUKDEVJVMLLDMZNOIZVKVGLVRVJPZEMZVMPZULVRVJNOVTWBUMUNBCDELLVFVSV
+      SVEVRNOUOCMWAPVSUPUQURUSUTRVBVLVJNOBCAQUNVA $.
+  $}
+
+  ${
+    $d x y $.
+    $( The numeral of two is ` ( 1n +n 1n ) ` .  This is set.mm
+       infrastructure for numerals, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    numn2 $p |- ( Numn ` 2 ) = ( 1n +n 1n ) $=
+      ( c1 caddc co cnumn cfv conen cpln c2 cn wcel wceq 1nn numnp1 ax-mp 1p1e2
+      fveq2i numn1 oveq1i 3eqtr3i ) AABCZDEZADEZFGCZHDEFFGCAIJUAUCKLAMNTHDOPUBF
+      FGQRS $.
+  $}
+
+  ${
+    $d x y $.
+    $( The numeral of a successor, for any nonnegative integer.  Compare ~
+       numnp1 .  This is set.mm infrastructure for numerals, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numnsuc $p |- ( N e. NN0 -> ( Numn ` ( N + 1 ) ) = if ( N = 0 , 1n , (
+        ( Numn ` N ) +n 1n ) ) ) $=
+      ( cn0 wcel cn c1 caddc co cnumn cfv cc0 wceq conen cpln cif wa numnp1 syl
+      simpr eqtr4d eqtrdi wne nnne0 neneqd iffalsed oveq1d 0p1e1 fveq2d iftrued
+      numn1 wo elnn0 biimpi mpjaodan ) ABCZADCZAEFGZHIZAJKZLAHILMGZNZKURUNUOOZU
+      QUSUTVAUOUQUSKUNUORZAPQVAURLUSVAAJVAUOAJUAVBAUBQUCUDSUNUROZUQLUTVCUQEHILV
+      CUPEHVCUPJEFGEVCAJEFUNURRZUEUFTUGUITVCURLUSVDUHSUNUOURUJAUKULUM $.
+  $}
+
+  ${
+    $d x y M $.
+    $d x y N $.
+    $( A numeral is a term without unbound variables, at every level ` M ` .
+       This is set.mm infrastructure for numerals, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    numnsterm $p |- ( ( N e. NN0 /\ M e. NN0 ) -> ( Numn ` N ) e. ( STerm `
+        M ) ) $=
+      ( vx vy cn0 wcel cnumn cfv csterm cv c1 co wceq id fveq2d eleq1d wa conen
+      cc0 syl caddc czeron numn0 stermzero eqeltrid cif simplr numnsuc stermone
+      cpln simpll simpr stermplncl syl2anc ifcld eqeltrd nn0indd ancoms ) AEFZB
+      EFBGHZAIHZFZUSCJZGHZVAFSGHZVAFDJZGHZVAFZVFKUALZGHZVAFVBCDBVCSMZVDVEVAVKVC
+      SGVKNOPVCVFMZVDVGVAVLVCVFGVLNOPVCVIMZVDVJVAVMVCVIGVMNOPVCBMZVDUTVAVNVCBGV
+      NNOPUSVEUBVAUCAUDUEUSVFEFZQZVHQZVJVFSMZRVGRUJLZUFZVAVQVOVJVTMUSVOVHUGVFUH
+      TVQVRRVSVAVQUSRVAFZUSVOVHUKAUITZVQVHWAVSVAFVPVHULWBVGRAUMUNUOUPUQUR $.
+  $}
+
+  ${
+    $( A numeral is a code in ` NN0 ` .  This is set.mm infrastructure for
+       numerals, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numnnn0 $p |- ( N e. NN0 -> ( Numn ` N ) e. NN0 ) $=
+      ( cn0 wcel cnumn cfv cc0 csterm 0nn0 numnsterm mpan2 stermelnn0 syl ) ABC
+      ZADEZFGECZNBCMFBCOHFAIJNFKL $.
+  $}
+
+  ${
+    $d n x y $.
+    $( The numeral function maps ` NN0 ` to ` NN0 ` .  This is set.mm
+       infrastructure for numerals, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    numnf $p |- Numn : NN0 --> NN0 $=
+      ( vm vn vx vy cn0 cnumn wf wfn cv cfv wcel wral cc0 wceq czeron cvv conen
+      cpln co cmpo cn csn cxp cseq cif tczeronn0 elexi fvex ifex df-numn fnmpti
+      c1 numnnn0 rgen ffnfv mpbir2an ) EEFGFEHAIZFJEKZAELBEBIZMNZOUSCDPPCIQRSTU
+      AQUBUCULUDZJZUEFUTOVBOEUFUGUSVAUHUICDBUJUKURAEUQUMUNAEEFUOUP $.
+  $}
+
+  ${
+    $d x y N $.
+    $( A numeral is fixed by the shift ~ df-tsh of free variables.  This is
+       set.mm infrastructure for numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    numntsh $p |- ( N e. NN0 -> ( TSh ` ( Numn ` N ) ) = ( Numn ` N ) ) $=
+      ( vx wtru cn0 wcel cnumn cfv ctsh wceq cc0 co fveq2d eqeq12d czeron eqtrd
+      id a1i conen cpln syl vy tru cv c1 caddc numn0 fveq2i tshzero eqtr4di cif
+      wa simplr numnsuc fvif eqtrdi simpll tshone numnnn0 tconenn0 tshpln simpr
+      syl2anc oveq12d ifeq12d eqtr4d nn0indd mpan ) CADEAFGZHGZVHIZUBCBUCZFGZHG
+      ZVLIJFGZHGZVNIUAUCZFGZHGZVQIZVPUDUEKZFGZHGZWAIVJBUAAVKJIZVMVOVLVNWCVLVNHW
+      CVKJFWCPLZLWDMVKVPIZVMVRVLVQWEVLVQHWEVKVPFWEPLZLWFMVKVTIZVMWBVLWAWGVLWAHW
+      GVKVTFWGPLZLWHMVKAIZVMVIVLVHWIVLVHHWIVKAFWIPLZLWJMCVONVNCVONHGZNVOWKICVNN
+      HUFUGQWKNICUHQOUFUICVPDEZUKZVSUKZWBVPJIZRVQRSKZUJZWAWNWBWORHGZWPHGZUJZWQW
+      NWBWQHGWTWNWAWQHWNWLWAWQICWLVSULZVPUMTZLWORWPHUNUOWNWOWRRWSWPWNCWRRIZCWLV
+      SUPXCCUQQTZWNWSVRWRSKZWPWNVQDEZRDEZWSXEIWNWLXFXAVPURTXGWNUSQVQRUTVBWNVRVQ
+      WRRSWMVSVAXDVCOVDOXBVEVFVG $.
+  $}
+
+  ${
+    $d x y N $.
+    $( A numeral is fixed by the shift ~ df-tbsh of bound variables.  This
+       is set.mm infrastructure for numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    numntbsh $p |- ( N e. NN0 -> ( TBSh ` ( Numn ` N ) ) = ( Numn ` N ) )
+        $=
+      ( vx wtru cn0 wcel cnumn cfv ctbsh wceq co id fveq2d eqeq12d czeron eqtrd
+      cc0 a1i conen cpln syl vy tru cv c1 caddc numn0 fveq2i tbshzero wa simplr
+      eqtr4di numnsuc fvif eqtrdi simpll tbshone numnnn0 tconenn0 tbshpln simpr
+      cif syl2anc oveq12d ifeq12d eqtr4d nn0indd mpan ) CADEAFGZHGZVHIZUBCBUCZF
+      GZHGZVLIPFGZHGZVNIUAUCZFGZHGZVQIZVPUDUEJZFGZHGZWAIVJBUAAVKPIZVMVOVLVNWCVL
+      VNHWCVKPFWCKLZLWDMVKVPIZVMVRVLVQWEVLVQHWEVKVPFWEKLZLWFMVKVTIZVMWBVLWAWGVL
+      WAHWGVKVTFWGKLZLWHMVKAIZVMVIVLVHWIVLVHHWIVKAFWIKLZLWJMCVONVNCVONHGZNVOWKI
+      CVNNHUFUGQWKNICUHQOUFUKCVPDEZUIZVSUIZWBVPPIZRVQRSJZVAZWAWNWBWORHGZWPHGZVA
+      ZWQWNWBWQHGWTWNWAWQHWNWLWAWQICWLVSUJZVPULTZLWORWPHUMUNWNWOWRRWSWPWNCWRRIZ
+      CWLVSUOXCCUPQTZWNWSVRWRSJZWPWNVQDEZRDEZWSXEIWNWLXFXAVPUQTXGWNURQVQRUSVBWN
+      VRVQWRRSWMVSUTXDVCOVDOXBVEVFVG $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y K $.
+    $d x y U $.
+    $( Substituting a term for a bound variable in a numeral leaves it
+       unchanged.  This is set.mm infrastructure for numerals, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numntsubst $p |- ( ( K e. NN0 /\ U e. NN0 /\ N e. NN0 ) -> ( ( K TSubst
+        U ) ` ( Numn ` N ) ) = ( Numn ` N ) ) $=
+      ( vx cn0 wcel cnumn cfv co wceq wa cc0 id fveq2d eqeq12d eqtrd conen cpln
+      czeron syl vy ctsubst cv c1 caddc numn0 fveq2i a1i tsubstzero eqtr4di cif
+      simplr numnsuc eqtrdi tsubstone numnnn0 tconenn0 tsubstpln syl12anc simpr
+      fvif simpll oveq12d ifeq12d eqtr4d nn0indd 3impa ) BEFZAEFZCEFCGHZBAUBIZH
+      ZVJJZVHVIKZDUCZGHZVKHZVPJLGHZVKHZVRJUAUCZGHZVKHZWAJZVTUDUEIZGHZVKHZWEJVMD
+      UACVOLJZVQVSVPVRWGVPVRVKWGVOLGWGMNZNWHOVOVTJZVQWBVPWAWIVPWAVKWIVOVTGWIMNZ
+      NWJOVOWDJZVQWFVPWEWKVPWEVKWKVOWDGWKMNZNWLOVOCJZVQVLVPVJWMVPVJVKWMVOCGWMMN
+      ZNWNOVNVSSVRVNVSSVKHZSVSWOJVNVRSVKUFUGUHABUIPUFUJVNVTEFZKZWCKZWFVTLJZQWAQ
+      RIZUKZWEWRWFWSQVKHZWTVKHZUKZXAWRWFXAVKHXDWRWEXAVKWRWPWEXAJVNWPWCULZVTUMTZ
+      NWSQWTVKVAUNWRWSXBQXCWTWRVNXBQJVNWPWCVBZABUOTZWRXCWBXBRIZWTWRVNWAEFZQEFZX
+      CXIJXGWRWPXJXEVTUPTXKWRUQUHWAQABURUSWRWBWAXBQRWQWCUTXHVCPVDPXFVEVFVG $.
+  $}
+
+  ${
+    $( The code of the constant zero is less than the code of the constant
+       one, that is the numeral of zero is less than the numeral of one.  This
+       is set.mm infrastructure for numerals, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    numn0lt1 $p |- 0n < 1n $=
+      ( czeron conen clt wbr cle wa c2 cc0 cnpair co c1 caddc c3 wcel 2nn0 0nn0
+      cn0 cr mp2an nn0rei wne w3a 3nn0 3pm3.2i 2lt3 ltlei ax-mp pm3.2i npairle1
+      2re 3re wb npaircl 1re leadd1 mp3an mpbi df-zeron df-onen mpbir tczerone1
+      breq12i necomi tczeronn0 tconenn0 ltlen ) ABCDZABEDZBAUAZFZVHVIVHGHIJZKLJ
+      ZMHIJZKLJZEDZVKVMEDZVOGQNZHQNZMQNZUBZGMEDZFVPVTWAVQVRVSOPUCUDGMCDWAUEGMUJ
+      UKUFUGUHGHMUIUGVKRNVMRNKRNVPVOULVKVQVRVKQNOPGHUMSTVMVSVRVMQNUCPMHUMSTUNVK
+      VMKUOUPUQAVLBVNEURUSVBUTABVAVCUHARNBRNVGVJULAVDTBVETABVFSUT $.
+  $}
+
+  ${
+    $( The code of a numeral is less than the code of the next numeral.
+       This is set.mm infrastructure for numerals, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    numnltp1 $p |- ( N e. NN0 -> ( Numn ` N ) < ( Numn ` ( N + 1 ) ) ) $=
+      ( cn0 wcel cnumn cfv c1 caddc co clt wbr cc0 wceq wa conen syl a1i czeron
+      simpr fveq2d eqtrdi cpln simpl numnnn0 tconenn0 tcplngt1 syl2anc breqtrrd
+      cn numnp1 numn0lt1 numn0 oveq1d 0p1e1 numn1 3brtr4d elnn0 biimpi mpjaodan
+      wo ) ABCZAUHCZADEZAFGHZDEZIJAKLZUTVAMZVBVBNUAHZVDIVFVBBCZNBCZVBVGIJVFUTVH
+      UTVAUBAUCOVIVFUDPVBNUEUFVFVAVDVGLUTVARAUIOUGUTVEMZQNVBVDIQNIJVJUJPVJVBKDE
+      QVJAKDUTVERZSUKTVJVDFDENVJVCFDVJVCKFGHFVJAKFGVKULUMTSUNTUOUTVAVEUSAUPUQUR
+      $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y K $.
+    $( The code of a numeral is less than the code of the numeral of any
+       larger number.  This is set.mm infrastructure for numerals, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numnltadd $p |- ( ( N e. NN0 /\ K e. NN ) -> ( Numn ` N ) < ( Numn ` (
+        N + K ) ) ) $=
+      ( vx cn0 wcel cnumn cfv caddc co clt wbr c1 wceq id oveq2d fveq2d numnnn0
+      breq2d syl nn0red vy cv numnltp1 simpll simplr nnnn0d nn0addcld peano2nn0
+      cn wa simpr lttrd nn0cnd nncnd 1cnd addassd breqtrd nnindd ) BDEZBFGZBCUB
+      ZHIZFGZJKUTBLHIZFGZJKUTBUAUBZHIZFGZJKZUTBVFLHIZHIZFGZJKUTBAHIZFGZJKCUAAVA
+      LMZVCVEUTJVOVBVDFVOVALBHVONOPRVAVFMZVCVHUTJVPVBVGFVPVAVFBHVPNOPRVAVJMZVCV
+      LUTJVQVBVKFVQVAVJBHVQNOPRVAAMZVCVNUTJVRVBVMFVRVAABHVRNOPRBUCUSVFUIEZUJZVI
+      UJZUTVGLHIZFGZVLJWAUTVHWCWAUTWAUSUTDEUSVSVIUDZBQSTWAVHWAVGDEZVHDEWABVFWDW
+      AVFUSVSVIUEZUFUGZVGQSTWAWCWAWBDEZWCDEWAWEWHWGVGUHSWBQSTVTVIUKWAWEVHWCJKWG
+      VGUCSULWAWBVKFWABVFLWABWDUMWAVFWFUNWAUOUPPUQUR $.
+  $}
+
+  ${
+    $( The numeral function is strictly increasing with respect to the order
+       of codes.  This is set.mm infrastructure for numerals, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numnltimp $p |- ( ( N e. NN0 /\ M e. NN0 ) -> ( N < M -> ( Numn ` N ) <
+        ( Numn ` M ) ) ) $=
+      ( cn0 wcel wa clt wbr cnumn cfv co caddc cn simpll simpr cz nn0zd syl2anc
+      cmin cc nn0cnd wb simplr znnsub mpbid numnltadd pncan3 fveq2d breqtrd ex
+      wceq ) BCDZACDZEZBAFGZBHIZAHIZFGUMUNEZUOBABRJZKJZHIZUPFUQUKURLDZUOUTFGUKU
+      LUNMZUQUNVAUMUNNUQBODAODUNVAUAUQBVBPUQAUKULUNUBZPBAUCQUDURBUEQUQUSAHUQBSD
+      ASDUSAUJUQBVBTUQAVCTBAUFQUGUHUI $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y M $.
+    $( The numeral function preserves and reflects the order, comparing
+       codes.  This is set.mm infrastructure for numerals, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numnlt $p |- ( ( N e. NN0 /\ M e. NN0 ) -> ( N < M <-> ( Numn ` N ) < (
+        Numn ` M ) ) ) $=
+      ( vx vy wtru cn0 wcel wa clt wbr cnumn cfv wb cv fveq2 nn0ssre cr numnnn0
+      tru adantl nn0red wi numnltimp ltord1 mpan ) EBFGAFGHBAIJBKLZAKLZIJMSECDC
+      NZKLZDNZKLZBAFUFUGUHUJKOUHBKOUHAKOPUHFGZUIQGEULUIUHRUATULUJFGHUHUJIJUIUKI
+      JUBEUJUHUCTUDUE $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y M $.
+    $( Two numerals are equal exactly when the numbers are equal: the
+       numeral function is one-to-one.  This is set.mm infrastructure for
+       numerals, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numn11 $p |- ( ( N e. NN0 /\ M e. NN0 ) -> ( ( Numn ` N ) = ( Numn ` M
+        ) <-> N = M ) ) $=
+      ( vx vy cn0 wcel wa wceq cnumn cfv wtru wb tru cv fveq2 nn0ssre cr adantl
+      clt wbr numnnn0 nn0red wi numnltimp eqord1 mpan bicomd ) BEFAEFGZBAHZBIJZ
+      AIJZHZKUHUIULLMKCDCNZIJZDNZIJZBAEUJUKUMUOIOUMBIOUMAIOPUMEFZUNQFKUQUNUMUAU
+      BRUQUOEFGUMUOSTUNUPSTUCKUOUMUDRUEUFUG $.
+  $}
+
   $c Sentn $.
 
   $( Extend class notation with the constant ` Sentn ` . $)

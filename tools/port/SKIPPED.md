@@ -1578,6 +1578,26 @@ for `log`, `sqrt` and real powers need a positive inner function.
 | `deriv_sinh`, `deriv_cosh` | open | Hyperbolic functions are defined only in a mathbox. |
 | mean value theorems on unbounded intervals | hard | Need limits at infinity. |
 
+## Euler's totient, multiplicative order, p-adic valuation (`Mathlib.Data.Nat.Totient`, `GroupTheory.OrderOfElement`, `NumberTheory.Padics.PadicVal.*`)
+
+Ported in `agent_ntphi.py` (anchor `odzphi`) and `agent_ntpc.py` (anchor
+`pcprmpw`). Mathlib has renamed the `padicValNat` lemmas to `multiplicity`.
+set.mm's `phi` is defined only on `NN`, and `pCnt` works on rationals, so the
+quotient lemmas need no divisibility hypothesis.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Nat.totient_one`, `totient_prime`, `totient_prime_pow`, `totient_mul`, `sum_totient`, `ZMod.pow_totient`, `totient_pos` | exists | `phi1`, `phiprm`, `phiprmpw`, `phimul`, `phisum`, `eulerth`, `phicl` |
+| `Nat.totient_zero`, `totient_eq_zero` | blocked | `phi` is not defined at zero. |
+| `orderOf_dvd_iff_pow_eq_one`, `pow_orderOf_eq_one`, `orderOf_pos` | exists | `odzdvds`, `odzid`, `odzcl`, `odzphi` |
+| `Nat.totient_two_mul_of_odd`, `totient_two_mul_of_even` | open | Short corollaries of `phimulprm`, `phimulprmdvds`. |
+| `Nat.totient_mul_of_dvd`, `totient_dvd_of_dvd`, `totient_super_multiplicative`, `totient_gcd_mul_totient_mul` | hard | Need factorization or a counting bijection; the prime case of the first is the helper `phimulprmdvds`. |
+| `multiplicity_mul`, `multiplicity_pow`, `multiplicity_prime_pow`, `padicValRat.neg`, `padicValRat.div`, `min_le_padicValRat_add` | exists | `pcmul`, `pcexp`, `pcid`, `pcneg`, `pcqdiv`, `pcadd` |
+| `multiplicity_eq_zero_of_not_dvd`, `multiplicity_dvd_iff_le`, `pow_multiplicity_dvd`, `multiplicity_factorial`, `multiplicity_choose` | exists | `pceq0`, `pcdvdsb`, `pcdvds`, `pcfac`, `pcbc` |
+| `multiplicity_prime_prime_pow`, `multiplicity_mul_pow_left`, `multiplicity_base_mul`, `multiplicity_le_self`, `multiplicity_le_nat_log` | open | Short corollaries, except the last (about 20 steps). |
+| digit-sum formulas | blocked | No digit sums in set.mm. |
+| `Squarefree` lemmas | open | Not looked at; set.mm's notion is `( mmu ` N ) =/= 0`. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

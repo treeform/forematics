@@ -272210,6 +272210,105 @@ $)
       WBWDVLTVM $.
   $}
 
+  ${
+    $d x y X $.
+    nmz0.n $e |- N = { x e. X | A. y e. X ( ( x .+ y ) e. (/) <-> ( y .+ x ) e.
+      (/) ) } $.
+    $( The normalizer of the empty set is the whole base set.  Ported from
+       theorem "Subgroup.normalizer__empty" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmz0 $p |- N = X $=
+      ( cv co c0 wcel wb wral crab wceq noel 2false rgenw rabid2 mpbir eqtr4i )
+      DAGZBGZCHZIJZUBUACHZIJZKZBELZAEMZEFEUINUHAELUHAEUGBEUDUFUCOUEOPQQUHAERST
+      $.
+  $}
+
+  ${
+    $d x y z w X $.
+    $d x y z w .+ $.
+    $d x y z w S $.
+    $d x y z w T $.
+    $d x y z w N $.
+    $d x y z w M $.
+    $d x y z w K $.
+    $d x y z w $.
+    nmzin.n $e |- N = { x e. X | A. y e. X ( ( x .+ y ) e. S <-> ( y .+ x ) e.
+      S ) } $.
+    nmzin.m $e |- M = { x e. X | A. y e. X ( ( x .+ y ) e. T <-> ( y .+ x ) e.
+      T ) } $.
+    nmzin.k $e |- K = { x e. X | A. y e. X ( ( x .+ y ) e. ( S i^i T ) <-> ( y
+      .+ x ) e. ( S i^i T ) ) } $.
+    $( The intersection of the normalizers of two sets is contained in the
+       normalizer of their intersection.  Mathlib states it for subgroups.
+       Ported from theorem "Subgroup.inf__normalizer__le__normalizer__inf" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Subgroup.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmzin $p |- ( N i^i M ) C_ K $=
+      ( vz vw cin wcel wb wral wa elnmz cv co elinel1 simpld simprd elinel2 jca
+      sylib r19.26 sylibr pm4.38 elin 3bitr4g ralimi syl ssriv ) MHGOZFMUAZUQPZ
+      URIPZURNUAZCUBZDEOZPZVAURCUBZVCPZQZNIRZSURFPUSUTVHUSUTVBDPZVEDPZQZNIRZUSU
+      RHPUTVLSURHGUCABNURCDHIJTUHZUDUSVKVBEPZVEEPZQZSZNIRZVHUSVLVPNIRZSVRUSVLVS
+      USUTVLVMUEUSUTVSUSURGPUTVSSURHGUFABNURCEGIKTUHUEUGVKVPNIUIUJVQVGNIVQVIVNS
+      VJVOSVDVFVIVNVJVOUKVBDEULVEDEULUMUNUOUGABNURCVCFILTUJUP $.
+  $}
+
+  ${
+    lagidxlt.x $e |- X = ( Base ` G ) $.
+    $( In a finite group, the index of a larger subgroup is less than the
+       index of a properly smaller one.  Compare ~ lagidxle .  Ported from
+       theorem "Subgroup.index__strictAnti" in Lean's Mathlib
+       (Mathlib.GroupTheory.Index).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lagidxlt $p |- ( ( ( Y e. ( SubGrp ` G ) /\ Z e. ( SubGrp ` G ) ) /\ (
+        Y C. Z /\ X e. Fin ) ) -> ( # ` ( X /. ( G ~QG Z ) ) ) < ( # ` ( X /. (
+        G ~QG Y ) ) ) ) $=
+      ( cfv wcel wa cfn chash cdiv co cqg cqs clt wbr syl syl2anc eqid nnrpd cn
+      csubg wpss wss simprr simplr subgss ssfi simprl hashpss c0 wne c0g simpll
+      subg0cl ne0d pssss hashnncl mpbird cgrp subgrcl hashfingrpnn ltdiv2d wceq
+      wb mpbid lagidxdiv 3brtr4d ) CAUBFZGZDVIGZHZCDUCZBIGZHZHZBJFZDJFZKLZVQCJF
+      ZKLZBADMLZNJFZBACMLZNJFZOVPVTVROPZVSWAOPVPDIGZVMWFVPVNDBUDZWGVLVMVNUEZVPV
+      KWHVJVKVOUFZBDAEUGQBDUHRZVLVMVNUIZDCUJRVPVTVRVQVPVTVPVTUAGZCUKULZVPCAUMFZ
+      VPVJWOCGVJVKVOUNZCAWOWOSZUOQUPVPCIGZWMWNVEVPWGCDUDZWRWKVPVMWSWLCDUQQDCUHR
+      CURQUSTVPVRVPVRUAGZDUKULZVPDWOVPVKWODGWJDAWOWQUOQUPVPWGWTXAVEWKDURQUSTVPV
+      QVPBAEVPVJAUTGWPCAVAQWIVBTVCVFVPVKVNWCVSVDWJWIWBABDEWBSVGRVPVJVNWEWAVDWPW
+      IWDABCEWDSVGRVH $.
+  $}
+
+  ${
+    lagidxker.b $e |- B = ( Base ` G ) $.
+    $( The index of the kernel of a group homomorphism is the size of its
+       range.  Compare ~ lagghmker .  Ported from theorem "Subgroup.index__ker"
+       in Lean's Mathlib (Mathlib.GroupTheory.Index).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lagidxker $p |- ( F e. ( G GrpHom H ) -> ( # ` ( B /. ( G ~QG ( `' F "
+        { ( 0g ` H ) } ) ) ) ) = ( # ` ran F ) ) $=
+      ( cghm co wcel c0g cfv csn cima cqg cqs chash wceq eqid syl fveq2d cbs wb
+      ccnv crn cress csubg ghmrn subg0 sneqd imaeq2d oveq2d cqus cvv cgrp eqidd
+      qseq2d a1i ovex ghmgrp1 qusbas cen wbr cgic wss ssid resghm2b ibi subgbas
+      mpan2 gicqusker gicen hasheni eqtrd eqtr4d ) BCDFGHZACBUBZDIJZKZLZMGZNZOJ
+      ACVODBUCZUDGZIJZKZLZMGZNZOJZWAOJZVNVTWGOVNVSWFAVNVRWECMVNVQWDVOVNVPWCVNWA
+      DUEJHZVPWCPCDBUFZWADWBVPWBQZVPQUGRUHUIUJUOSVNWHWBTJZOJZWIVNWHCWFUKGZTJZOJ
+      ZWNVNWGWPOVNWFCWOAULUMVNWOUNACTJPVNEUPWFULHVNCWEMUQUPCDBURUSSVNWPWMUTVAZW
+      QWNPVNWOWBVBVAWRVNWOBCWBWEWCWCQVNBCWBFGHZVNWJVNWSUAZWKWJWAWAVCWTWAVDCDWBB
+      WAWLVEVHRVFWEQWOQVNWJWAWMPWKWADWBWLVGRZVIWPWMWOWBWPQWMQVJRWPWMVKRVLVNWAWM
+      OXASVMVL $.
+  $}
+
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Group actions

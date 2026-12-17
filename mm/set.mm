@@ -284655,6 +284655,372 @@ $)
       WE $.
   $}
 
+  ${
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x G $.
+    $d x T $.
+    $d x U $.
+    $d x V $.
+    $d x W $.
+    $d x .+ $.
+    $d x .(+) $.
+    $d y z $.
+    $d y B $.
+    $d y G $.
+    $d y T $.
+    $d y U $.
+    $d y V $.
+    $d y W $.
+    $d y .+ $.
+    $d y .(+) $.
+    $d z B $.
+    $d z G $.
+    $d z T $.
+    $d z U $.
+    $d z V $.
+    $d z W $.
+    $d z .+ $.
+    $d z .(+) $.
+    lsmssral.b $e |- B = ( Base ` G ) $.
+    lsmssral.p $e |- .+ = ( +g ` G ) $.
+    lsmssral.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The subgroup sum of two subsets is contained in a class exactly when
+       every sum of an element of each lies in it.  Ported from theorem
+       "Set.mul__subset__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Pointwise.Set.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmssral $p |- ( ( G e. V /\ T C_ B /\ U C_ B ) -> ( ( T .(+) U ) C_ W
+        <-> A. x e. T A. y e. U ( x .+ y ) e. W ) ) $=
+      ( vz wcel wss co cv wral cvv w3a cmpo crn lsmvalx sseq1d dfss3 wb wa ovex
+      a1i rgen2 eqid eleq1 ralrnmpo ax-mp bitri bitrdi ) HIOFCPGCPUAZFGEQZJPABF
+      GARZBRZDQZUBZUCZJPZVBJOZBGSAFSZURUSVDJABCDEFGHIKLMUDUEVENRZJOZNVDSZVGNVDJ
+      UFVBTOZBGSAFSVJVGUGVKABFGVKUTFOVAGOUHUTVADUIUJUKVIVFABNFGVBVCTVCULVHVBJUM
+      UNUOUPUQ $.
+  $}
+
+  ${
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x G $.
+    $d x S $.
+    $d x T $.
+    $d x U $.
+    $d x V $.
+    $d x .(+) $.
+    $d y z $.
+    $d y B $.
+    $d y G $.
+    $d y S $.
+    $d y T $.
+    $d y U $.
+    $d y V $.
+    $d y .(+) $.
+    $d z B $.
+    $d z G $.
+    $d z S $.
+    $d z T $.
+    $d z U $.
+    $d z V $.
+    $d z .(+) $.
+    lsmundir.b $e |- B = ( Base ` G ) $.
+    lsmundir.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The subgroup sum distributes over union on the left.  Compare ~
+       xpundir .  Ported from theorem "Set.union__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Pointwise.Set.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmundir $p |- ( ( G e. V /\ ( S C_ B /\ T C_ B ) /\ U C_ B ) -> ( ( S
+        u. T ) .(+) U ) = ( ( S .(+) U ) u. ( T .(+) U ) ) ) $=
+      ( vx vy vz wcel wss co cv wrex wb lsmelvalx syl3anc wa w3a cun cplusg cfv
+      wo wceq simp1 simp2l simp2r unssd simp3 eqid rexun bitrdi orbi12d bitr4di
+      bitr4d elun eqrdv ) FGMZCANZDANZUAZEANZUBZJCDUCZEBOZCEBOZDEBOZUCZVFJPZVHM
+      ZVLVIMZVLVJMZUFZVLVKMVFVMVLKPLPFUDUEZOUGLEQZKCQZVRKDQZUFZVPVFVMVRKVGQZWAV
+      FVAVGANVEVMWBRVAVDVEUHZVFCDAVAVBVCVEUIZVAVBVCVEUJZUKVAVDVEULZKLAVQBVGEFGV
+      LHVQUMZISTVRKCDUNUOVFVNVSVOVTVFVAVBVEVNVSRWCWDWFKLAVQBCEFGVLHWGISTVFVAVCV
+      EVOVTRWCWEWFKLAVQBDEFGVLHWGISTUPURVLVIVJUSUQUT $.
+  $}
+
+  ${
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x G $.
+    $d x S $.
+    $d x T $.
+    $d x U $.
+    $d x V $.
+    $d x .(+) $.
+    $d y z $.
+    $d y B $.
+    $d y G $.
+    $d y S $.
+    $d y T $.
+    $d y U $.
+    $d y V $.
+    $d y .(+) $.
+    $d z B $.
+    $d z G $.
+    $d z S $.
+    $d z T $.
+    $d z U $.
+    $d z V $.
+    $d z .(+) $.
+    lsmundi.b $e |- B = ( Base ` G ) $.
+    lsmundi.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The subgroup sum distributes over union on the right.  Compare ~
+       xpundi .  Ported from theorem "Set.mul__union" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Pointwise.Set.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmundi $p |- ( ( G e. V /\ ( S C_ B /\ T C_ B ) /\ U C_ B ) -> ( U
+        .(+) ( S u. T ) ) = ( ( U .(+) S ) u. ( U .(+) T ) ) ) $=
+      ( vy vz wcel wss co cv wo wrex wb lsmelvalx syl3anc vx w3a cun cplusg cfv
+      wa wceq simp1 simp3 simp2l simp2r unssd rexun rexbii r19.43 bitri orbi12d
+      eqid bitrdi bitr4d elun bitr4di eqrdv ) FGLZCAMZDAMZUFZEAMZUBZUAECDUCZBNZ
+      ECBNZEDBNZUCZVIUAOZVKLZVOVLLZVOVMLZPZVOVNLVIVPVOJOKOFUDUEZNUGZKCQZJEQZWAK
+      DQZJEQZPZVSVIVPWAKVJQZJEQZWFVIVDVHVJAMVPWHRVDVGVHUHZVDVGVHUIZVICDAVDVEVFV
+      HUJZVDVEVFVHUKZULJKAVTBEVJFGVOHVTURZISTWHWBWDPZJEQWFWGWNJEWAKCDUMUNWBWDJE
+      UOUPUSVIVQWCVRWEVIVDVHVEVQWCRWIWJWKJKAVTBECFGVOHWMISTVIVDVHVFVRWERWIWJWLJ
+      KAVTBEDFGVOHWMISTUQUTVOVLVMVAVBVC $.
+  $}
+
+  ${
+    lsmindirss.b $e |- B = ( Base ` G ) $.
+    lsmindirss.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The subgroup sum with an intersection on the left is contained in the
+       intersection of the sums.  Ported from theorem "Set.inter__mul__subset"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Pointwise.Set.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lsmindirss $p |- ( ( G e. V /\ ( S C_ B /\ T C_ B ) /\ U C_ B ) -> ( (
+        S i^i T ) .(+) U ) C_ ( ( S .(+) U ) i^i ( T .(+) U ) ) ) $=
+      ( wcel wss wa w3a cin co simp1 3jca a1i lsmless1x syl2anc simp2l simp2r
+      simp3 inss1 inss2 ssind ) FGJZCAKZDAKZLZEAKZMZCDNZEBOZCEBOZDEBOZULUGUHUKM
+      UMCKZUNUOKULUGUHUKUGUJUKPZUGUHUIUKUAUGUJUKUCZQUQULCDUDRABUMCEFGHISTULUGUI
+      UKMUMDKZUNUPKULUGUIUKURUGUHUIUKUBUSQUTULCDUERABUMDEFGHISTUF $.
+  $}
+
+  ${
+    lsmindiss.b $e |- B = ( Base ` G ) $.
+    lsmindiss.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The subgroup sum with an intersection on the right is contained in
+       the intersection of the sums.  Ported from theorem
+       "Set.mul__inter__subset" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Pointwise.Set.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmindiss $p |- ( ( G e. V /\ ( S C_ B /\ T C_ B ) /\ U C_ B ) -> ( U
+        .(+) ( S i^i T ) ) C_ ( ( U .(+) S ) i^i ( U .(+) T ) ) ) $=
+      ( wcel wss wa w3a cin co simp1 3jca a1i lsmless2x syl2anc simp2l simp2r
+      simp3 inss1 inss2 ssind ) FGJZCAKZDAKZLZEAKZMZECDNZBOZECBOZEDBOZULUGUKUHM
+      UMCKZUNUOKULUGUKUHUGUJUKPZUGUJUKUCZUGUHUIUKUAQUQULCDUDRABEUMCFGHISTULUGUK
+      UIMUMDKZUNUPKULUGUKUIURUSUGUHUIUKUBQUTULCDUERABEUMDFGHISTUF $.
+  $}
+
+  ${
+    $d x G $.
+    $d x S $.
+    $d x T $.
+    $d x .0. $.
+    submdisjral.z $e |- .0. = ( 0g ` G ) $.
+    $( Two submonoids meet only in the identity exactly when every element
+       of both is the identity.  Ported from theorem "Submonoid.disjoint__def"
+       in Lean's Mathlib (Mathlib.Algebra.Group.Submonoid.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    submdisjral $p |- ( ( S e. ( SubMnd ` G ) /\ T e. ( SubMnd ` G ) ) -> (
+        ( S i^i T ) = { .0. } <-> A. x e. S ( x e. T -> x = .0. ) ) ) $=
+      ( csubmnd cfv wcel wa cin csn wceq cv wral wi c0 wne subm0cl syl wb simpl
+      simpr elind ne0d eqsn ralin bitrdi ) BDGHZIZCUIIZJZBCKZELMZANZEMZAUMOZUOC
+      IUPPABOULUMQRUNUQUAULUMEULBCEULUJEBIUJUKUBBDEFSTULUKECIUJUKUCCDEFSTUDUEAU
+      MEUFTUPABCUGUH $.
+  $}
+
+  ${
+    $d x G $.
+    $d x S $.
+    $d x T $.
+    $d x .0. $.
+    subgdisjral.z $e |- .0. = ( 0g ` G ) $.
+    $( Two subgroups meet only in the identity exactly when every element of
+       both is the identity.  Ported from theorem "Subgroup.disjoint__def" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Subgroup.Lattice).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    subgdisjral $p |- ( ( S e. ( SubGrp ` G ) /\ T e. ( SubGrp ` G ) ) -> (
+        ( S i^i T ) = { .0. } <-> A. x e. S ( x e. T -> x = .0. ) ) ) $=
+      ( csubg cfv wcel wa csubmnd cin csn wceq cv wi wral wb subgsubm syl simpl
+      simpr submdisjral syl2anc ) BDGHZIZCUEIZJZBDKHZIZCUIIZBCLEMNAOZCIULENPABQ
+      RUHUFUJUFUGUABDSTUHUGUKUFUGUBCDSTABCDEFUCUD $.
+  $}
+
+  ${
+    $d x y $.
+    $d x G $.
+    $d x S $.
+    $d x T $.
+    $d x .0. $.
+    $d y G $.
+    $d y S $.
+    $d y T $.
+    $d y .0. $.
+    subgdisjral2.z $e |- .0. = ( 0g ` G ) $.
+    $( Two subgroups meet only in the identity exactly when any two equal
+       elements of them are the identity.  Ported from theorem
+       "Subgroup.disjoint__def'" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Lattice).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subgdisjral2 $p |- ( ( S e. ( SubGrp ` G ) /\ T e. ( SubGrp ` G ) ) ->
+        ( ( S i^i T ) = { .0. } <-> A. x e. S A. y e. T ( x = y -> x = .0. ) )
+        ) $=
+      ( csubg cfv wcel wa cin csn wceq cv wi wral subgdisjral eqcom ralbii
+      imbi1i biidd ceqsralbv bitri bitr4di ) CEHIZJDUFJKCDLFMNAOZDJUGFNZPZACQUG
+      BOZNZUHPZBDQZACQACDEFGRUMUIACUMUJUGNZUHPZBDQUIULUOBDUKUNUHUGUJSUATUHUHBUG
+      DUNUHUBUCUDTUE $.
+  $}
+
+  ${
+    $d x y $.
+    $d x G $.
+    $d x S $.
+    $d x T $.
+    $d x .0. $.
+    $d x .+ $.
+    $d y G $.
+    $d y S $.
+    $d y T $.
+    $d y .0. $.
+    $d y .+ $.
+    subgdisjadd0.p $e |- .+ = ( +g ` G ) $.
+    subgdisjadd0.z $e |- .0. = ( 0g ` G ) $.
+    $( Two subgroups meet only in the identity exactly when a sum of an
+       element of each is the identity only if both are.  Ported from theorem
+       "Subgroup.disjoint__iff__mul__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Lattice).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subgdisjadd0 $p |- ( ( S e. ( SubGrp ` G ) /\ T e. ( SubGrp ` G ) ) ->
+        ( ( S i^i T ) = { .0. } <-> A. x e. S A. y e. T ( ( x .+ y ) = .0. -> (
+        x = .0. /\ y = .0. ) ) ) ) $=
+      ( cfv wcel wa wceq cv wi wral wb syl adantr wss csubg cin csn subgdisjral
+      cminusg cgrp cbs simpll subgrcl eqid subgss simpr sseldd simplr grpinvid1
+      co syl3anc eqcom imbi1d ralbidva eqeq1 anbi2d ceqsralbv bitrdi subginvclb
+      bitr3di syl2anc grpinveq0 anidm imbi12d bitrd bitr4d ) DFUAJZKZEVMKZLZDEU
+      BGUCMANZEKZVQGMZOZADPVQBNZCUPGMZVSWAGMZLZOZBEPZADPADEFGIUDVPWFVTADVPVQDKZ
+      LZWFVQFUEJZJZEKZVSWJGMZLZOZVTWHWFWAWJMZWDOZBEPWNWHWEWPBEWHWAEKZLZWBWOWDWR
+      WJWAMZWBWOWRFUFKZVQFUGJZKZWAXAKWSWBQWHWTWQWHVNWTVNVOWGUHZDFUIRZSWHXBWQWHD
+      XAVQWHVNDXATXCXADFXAUJZUKRVPWGULUMZSWREXAWAWHEXATZWQWHVOXGVNVOWGUNZXAEFXE
+      UKRSWHWQULUMXACFWIVQWAGXEHIWIUJZUOUQWJWAURVFUSUTWDWMBWJEWOWCWLVSWAWJGVAVB
+      VCVDWHWKVRWMVSWHVOXBWKVRQXHXFXAEFWIVQXEXIVEVGWHWMVSVSLVSWHWLVSVSWHWTXBWLV
+      SQXDXFXAFWIVQGXEIXIVHVGVBVSVIVDVJVKUTVL $.
+  $}
+
+  ${
+    mrcunlsm.s $e |- .(+) = ( LSSum ` G ) $.
+    mrcunlsm.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The subgroup generated by two subgroups is the subgroup generated by
+       their subgroup sum.  Compare ~ lsmssmrc .  Ported from theorem
+       "Subgroup.sup__eq__closure__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Subgroup.Pointwise).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mrcunlsm $p |- ( ( T e. ( SubGrp ` G ) /\ U e. ( SubGrp ` G ) ) -> ( K
+        ` ( T u. U ) ) = ( K ` ( T .(+) U ) ) ) $=
+      ( csubg cfv wcel wa cun co cbs cmre wss syl syl2anc subgss syl3anc acsmre
+      cacs cgrp simpl subgrcl eqid subgacs simpr lsmunss grpmnd lsmssv lsmssmrc
+      cmnd mrcss unssd mrccl mrcsscl eqssd ) BDHIZJZCUSJZKZBCLZEIZBCAMZEIZVBUSD
+      NIZOIJZVCVEPZVEVGPZVDVFPVBUSVGUBIJZVHVBDUCJZVKVBUTVLUTVAUDZBDUEQZVGDVGUFZ
+      UGQUSVGUAQZVBUTVAVIVMUTVAUHZABCDFUIRVBDUMJZBVGPZCVGPZVJVBVLVRVNDUJQVBUTVS
+      VMVGBDVOSQZVBVAVTVQVGCDVOSQZVGABCDVOFUKTUSVCEVEVGGUNTVBVHVEVDPZVDUSJZVFVD
+      PVPVBUTVAWCVMVQABCDEFGULRVBVHVCVGPWDVPVBBCVGWAWBUOUSVCEVGGUPRUSVEEVDVGGUQ
+      TUR $.
+  $}
+
+  ${
+    mrclsmss.b $e |- B = ( Base ` G ) $.
+    mrclsmss.s $e |- .(+) = ( LSSum ` G ) $.
+    mrclsmss.k $e |- K = ( mrCls ` ( SubGrp ` G ) ) $.
+    $( The subgroup generated by the subgroup sum of two subsets is
+       contained in the subgroup generated by the union of the subgroups they
+       generate.  Ported from theorem "Subgroup.closure__mul__le" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Subgroup.Pointwise).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mrclsmss $p |- ( ( G e. Grp /\ S C_ B /\ T C_ B ) -> ( K ` ( S .(+) T )
+        ) C_ ( K ` ( ( K ` S ) u. ( K ` T ) ) ) ) $=
+      ( wcel wss cfv co syl wa mrccl syl2anc jca mrcssid subgss cgrp csubg cmre
+      w3a cun simp1 subgacs acsmre simp2 simp3 lsmless12 lsmssmrc sstrd mrcsscl
+      cacs unssd syl3anc ) EUAJZCAKZDAKZUDZEUBLZAUCLJZCDBMZCFLZDFLZUEZFLZKVHVBJ
+      ZVDFLVHKVAVBAUOLJZVCVAURVJURUSUTUFAEGUGNVBAUHNZVAVDVEVFBMZVHVAVEVBJZVFVBJ
+      ZOCVEKZDVFKZOVDVLKVAVMVNVAVCUSVMVKURUSUTUIZVBCFAIPQZVAVCUTVNVKURUSUTUJZVB
+      DFAIPQZRVAVOVPVAVCUSVOVKVQVBCFAISQVAVCUTVPVKVSVBDFAISQRBCVEDVFEHUKQVAVMVN
+      VLVHKVRVTBVEVFEFHIULQUMVAVCVGAKVIVKVAVEVFAVAVMVEAKVRAVEEGTNVAVNVFAKVTAVFE
+      GTNUPVBVGFAIPQVBVDFVHAIUNUQ $.
+  $}
+
+  ${
+    $d x G $.
+    $d x S $.
+    $d x T $.
+    $d x .(+) $.
+    lsmnsg.s $e |- .(+) = ( LSSum ` G ) $.
+    $( The subgroup sum of two normal subgroups is a normal subgroup.  It is
+       the preimage of a normal subgroup of a quotient group, see ~
+       qusimapreima .  Ported from theorem "Subgroup.sup__normal" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Subgroup.Pointwise).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lsmnsg $p |- ( ( S e. ( NrmSGrp ` G ) /\ T e. ( NrmSGrp ` G ) ) -> ( S
+        .(+) T ) e. ( NrmSGrp ` G ) ) $=
+      ( vx cnsg cfv wcel cbs cqg co cima wceq nsgsubg syl eqid syl2anc cvv cgrp
+      wa cv cec cmpt ccnv wss simpl csubg simpr subgss cqus qusimapreima qusghm
+      cghm crn cqs dfqs2 ovex a1i subgrcl qusbas eqtr3id ghmnsgima ghmnsgpreima
+      eqidd syl3anc eqeltrrd ) BDGHZIZCVHIZUAZFDJHZFUBDBKLZUCUDZUEVNCMZMZBCALZV
+      HVKVICVLUFZVPVQNVIVJUGZVKCDUHHZIZVRVKVJWAVIVJUIZCDOPVLCDVLQZUJPFVLACVNDDV
+      MUKLZBWCWDQZVNQZEULRVKVNDWDUNLIZVOWDGHIZVPVHIVKVIWGVSFVNDWDVLBWCWEWFUMPZV
+      KWGVJVNUOZWDJHZNWHWIWBVKWJVLVMUPWKFVLVMUQVKVMDWDVLSTVKWDVEVKVLVEVMSIVKDBK
+      URUSVKBVTIZDTIVKVIWLVSBDOPBDUTPVAVBDWDCVNWKWKQVCVFDWDVNVOVDRVG $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

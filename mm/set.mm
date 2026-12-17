@@ -71597,6 +71597,24 @@ $)
   $}
 
   ${
+    $( If ` F ` maps ` A ` bijectively onto ` B ` and ` G ` maps ` B `
+       bijectively onto ` C ` , then ` ( G o. F ) ` maps ` A ` bijectively onto
+       ` C ` .  Compare ~ f1oco and ~ funcnvresco .  Ported from theorem
+       "Set.BijOn.comp" in Lean's Mathlib (Mathlib.Data.Set.Function).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    f1oresco $p |- ( ( ( G |` B ) : B -1-1-onto-> C /\ ( F |` A ) : A
+        -1-1-onto-> B ) -> ( ( G o. F ) |` A ) : A -1-1-onto-> C ) $=
+      ( cres wf1o wa ccom f1oco resco crn wss wceq wfo simpr f1ofo forn eqimssd
+      syl cores eqtr4id f1oeq1d mpbird ) BCEBFZGZABDAFZGZHZACEDIAFZGACUEUGIZGAB
+      CUEUGJUIACUJUKUIUJEUGIZUKEDAKUIUGLZBMUKULNUIUMBUIABUGOZUMBNUIUHUNUFUHPABU
+      GQTABUGRTSEUGBUATUBUCUD $.
+  $}
+
+  ${
     $d F x y $.  $d X x y $.  $d Y x y $.
     fpropnf1.f $e |- F = { <. X , Z >. , <. Y , Z >. } $.
     $( A function, given by an unordered pair of ordered pairs, which is not

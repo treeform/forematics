@@ -591168,6 +591168,1210 @@ $)
       WTUSXAXA $.
   $}
 
+  ${
+    $( The identity function on ` NN0 ` , written as a mapping, is primitive
+       recursive.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptid $p |- ( x e. NN0 |-> x ) e. PrimRec $=
+      ( cid cn0 cres cv cmpt cprimrec mptresid primrecid eqeltrri ) BCDACAEFGAC
+      HIJ $.
+  $}
+
+  ${
+    $d x K $.
+    $( A constant function on ` NN0 ` , written as a mapping, is primitive
+       recursive.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptconst $p |- ( K e. NN0 -> ( x e. NN0 |-> K ) e. PrimRec ) $=
+      ( cn0 wcel csn cxp cprimrec cmpt primrecconst fconstmpt eleq1i sylib ) BC
+      DCBEFZGDACBHZGDBIMNGACBJKL $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n C $.
+    $d x E $.
+    primrecmptsb1.h $e |- ( ( A e. NN0 /\ n = A ) -> E = C ) $.
+    $( Substitution of a primitive recursive function given by a mapping
+       into a primitive recursive function given by a mapping.  This is the
+       workhorse for showing that mappings are primitive recursive.  The
+       hypothesis may use that ` A ` is a nonnegative integer.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrecmptsb1 $p |- ( ( ( n e. NN0 |-> E ) e. PrimRec /\ ( x e. NN0 |->
+        A ) e. PrimRec ) -> ( x e. NN0 |-> C ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel wa cv cvv wceq wf wral simpr primrecf syl eqid
+      cfv nfv nfmpt1 nfel1 nfan fmpt sylibr r19.21bi simpl adantr eleq1d rspcdv
+      wi id mpd elex eqidd adantlr fvmptd mpteq2da primrecmptco ancoms eqeltrrd
+      jca ) DGEHZIJZAGBHZIJZKZAGBVEUAZHZAGCHIVIAGVJCVFVHAVFAUBAVGIAGBUCUDUEVIAL
+      GJZKZBGJZCMJZKZVJCNVMVNVOVIVNAGVIGGVGOZVNAGPVIVHVQVFVHQVGRSAGGBVGVGTUFUGU
+      HZVMCGJZVOVMEGJZDGPZVSVIWAVLVIGGVEOZWAVIVFWBVFVHUIVERSDGGEVEVETUFUGUJVMVN
+      WAVSUMVRVNVTVSDBGVNUNVNDLBNZKECGFUKULSUOCGUPSVDVPDBECGVEMVPVEUQVNWCECNVOF
+      URVNVOUIVNVOQUSSUTVHVFVKIJABVEVAVBVC $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $d n C $.
+    $d x E $.
+    primrecmptsb2.h $e |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ n = ( A NCPair B ) )
+      -> E = C ) $.
+    $( Substitution of two primitive recursive functions given by mappings
+       into a primitive recursive function of a pair, see ~ primrecmptsb1 .
+       The hypothesis may use that ` A ` and ` B ` are nonnegative integers.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptsb2 $p |- ( ( ( n e. NN0 |-> E ) e. PrimRec /\ ( x e. NN0 |->
+        A ) e. PrimRec /\ ( x e. NN0 |-> B ) e. PrimRec ) -> ( x e. NN0 |-> C )
+        e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel wa cncpair primrecmptpair wceq ncpairnn0b sylanb
+      co cv primrecmptsb1 sylan2 3impb ) EHFIJKZAHBIJKZAHCIJKZAHDIJKZUDUELUCAHB
+      CMRZIJKUFABCNAUGDEFUGHKBHKCHKLESUGOFDOBCPGQTUAUB $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $d n F $.
+    $d x F $.
+    $( Substitution of two primitive recursive functions given by mappings
+       into a primitive recursive binary operation, read as a function of the
+       Cantor pair of its arguments.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptop $p |- ( ( ( n e. NN0 |-> ( ( NC1st ` n ) F ( NC2nd ` n ) )
+        ) e. PrimRec /\ ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |-> B ) e.
+        PrimRec ) -> ( x e. NN0 |-> ( A F B ) ) e. PrimRec ) $=
+      ( co cv cnc1st cfv cnc2nd cn0 wcel wa cncpair wceq simpr fveq2d simpl syl
+      eqtrd nc1stpair nc2ndpair oveq12d primrecmptsb2 ) ABCBCEFDDGZHIZUEJIZEFBK
+      LCKLMZUEBCNFZOZMZUFBUGCEUKUFUIHIZBUKUEUIHUHUJPZQUKUHULBOUHUJRZBCUASTUKUGU
+      IJIZCUKUEUIJUMQUKUHUOCOUNBCUBSTUCUD $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The sum of two primitive recursive functions given by mappings is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptadd $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> ( A + B ) ) e. PrimRec ) $=
+      ( vn cn0 cv cnc1st cfv cnc2nd caddc cmpt cprimrec primrecadd primrecmptop
+      co wcel mp3an1 ) DEDFZGHRIHJOKLPAEBKLPAECKLPAEBCJOKLPDMABCDJNQ $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The product of two primitive recursive functions given by mappings is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptmul $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> ( A x. B ) ) e. PrimRec ) $=
+      ( vn cn0 cv cnc1st cnc2nd cmul cmpt cprimrec wcel primrecmul primrecmptop
+      cfv co mp3an1 ) DEDFZGORHOIPJKLAEBJKLAECJKLAEBCIPJKLDMABCDINQ $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The truncated difference of two primitive recursive functions given
+       by mappings is primitive recursive.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptsub $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> if ( A <_ B , 0 , ( A - B ) ) ) e.
+        PrimRec ) $=
+      ( vn cn0 cnc1st cfv cnc2nd cle wbr cc0 cmin co cmpt cprimrec wcel wa wceq
+      cif fveq2d primrecsub cncpair simpr simpl nc1stpair syl nc2ndpair breq12d
+      cv eqtrd oveq12d ifbieq2d primrecmptsb2 mp3an1 ) DEDUIZFGZUOHGZIJZKUPUQLM
+      ZSZNOPAEBNOPAECNOPAEBCIJZKBCLMZSZNOPDUAABCVCDUTBEPCEPQZUOBCUBMZRZQZURVAUS
+      VBKVGUPBUQCIVGUPVEFGZBVGUOVEFVDVFUCZTVGVDVHBRVDVFUDZBCUEUFUJZVGUQVEHGZCVG
+      UOVEHVITVGVDVLCRVJBCUGUFUJZUHVGUPBUQCLVKVMUKULUMUN $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $( The successor of a primitive recursive function given by a mapping is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptsuc $p |- ( ( x e. NN0 |-> A ) e. PrimRec -> ( x e. NN0 |-> (
+        A + 1 ) ) e. PrimRec ) $=
+      ( vn cn0 cv c1 caddc co cmpt cprimrec wcel primrecsuc oveq1 primrecmptsb1
+      wceq adantl mpan ) CDCEZFGHZIJKADBIJKADBFGHZIJKCLABTCSRBOSTOBDKRBFGMPNQ
+      $.
+  $}
+
+  ${
+    $( The first component of the unpairing of a primitive recursive
+       function given by a mapping is primitive recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrecmpt1st $p |- ( ( x e. NN0 |-> A ) e. PrimRec -> ( x e. NN0 |-> (
+        NC1st ` A ) ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel cnc1st cfv primrec1st primrecmptco mpan2 ) ACBDE
+      FGEFACBGHDEFIABGJK $.
+  $}
+
+  ${
+    $( The second component of the unpairing of a primitive recursive
+       function given by a mapping is primitive recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrecmpt2nd $p |- ( ( x e. NN0 |-> A ) e. PrimRec -> ( x e. NN0 |-> (
+        NC2nd ` A ) ) e. PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel cnc2nd cfv primrec2nd primrecmptco mpan2 ) ACBDE
+      FGEFACBGHDEFIABGJK $.
+  $}
+
+  ${
+    $d a k $.
+    $d a k ph $.
+    $d a k F $.
+    $d a k G $.
+    $d a k H $.
+    primrecmptrec.r1 $e |- ( ph -> F e. PrimRec ) $.
+    primrecmptrec.r2 $e |- ( ph -> G e. PrimRec ) $.
+    primrecmptrec.r3 $e |- ( ph -> H : NN0 --> NN0 ) $.
+    primrecmptrec.r4 $e |- ( ( ph /\ a e. NN0 ) -> ( H ` ( a NCPair 0 ) ) = ( F
+      ` a ) ) $.
+    primrecmptrec.successorrecursion $e |- ( ( ph /\ a e. NN0 /\ k e. NN0 ) ->
+      ( H ` ( a NCPair ( k + 1 ) ) ) = ( G ` ( a NCPair ( k NCPair ( H ` ( a
+      NCPair k ) ) ) ) ) ) $.
+    $( Primitive recursion in a convenient form:  a function from ` NN0 ` to
+       ` NN0 ` that satisfies the recursion equations of ~ df-prrec for two
+       primitive recursive functions ` F ` and ` G ` is primitive recursive, by
+       ~ prrecuniq and ~ primrecrec .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptrec $p |- ( ph -> H e. PrimRec ) $=
+      ( cprrec co cprimrec wcel cn0 wf primrecf syl prrecuniq syl2anc eqeltrrd
+      primrecrec ) ACDLMZENABCDEFACNOZPPCQGCRSADNOZPPDQHDRSIJKTAUEUFUDNOGHCDUCU
+      AUB $.
+  $}
+
+  ${
+    $d a k $.
+    $d a k ph $.
+    $d a k C $.
+    $d a k G $.
+    $d a k H $.
+    $d x ph $.
+    $d x H $.
+    primrecmptrec1.s1 $e |- ( ph -> C e. NN0 ) $.
+    primrecmptrec1.s2 $e |- ( ph -> G e. PrimRec ) $.
+    primrecmptrec1.s3 $e |- ( ph -> H : NN0 --> NN0 ) $.
+    primrecmptrec1.s4 $e |- ( ph -> ( H ` 0 ) = C ) $.
+    primrecmptrec1.s5 $e |- ( ( ph /\ k e. NN0 ) -> ( H ` ( k + 1 ) ) = ( G ` (
+      k NCPair ( H ` k ) ) ) ) $.
+    $( Primitive recursion of one argument:  a function ` H ` from ` NN0 `
+       to ` NN0 ` with ` ( H `` 0 ) = C ` and ` ( H `` ( k + 1 ) ) ` equal to `
+       G ` at the pair of ` k ` and ` ( H `` k ) ` , for a primitive recursive
+       ` G ` , is primitive recursive.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptrec1 $p |- ( ph -> H e. PrimRec ) $=
+      ( vx cn0 cc0 cncpair cnc2nd cfv cprimrec wceq wcel syl2anc va cv ccom wfn
+      co cmpt wf ffn syl dffn5 sylib nc2ndf 0nn0 simpr ncpaircl fvco3 nc2ndpair
+      wa a1i fveq2d eqtrd eqcomd mpteq2dva csn cxp primrecconst primrecco mpan2
+      primrec2nd fco adantr 3eqtrd fvconst2g eqtr4d caddc simp2 simp3 peano2nn0
+      w3a c1 ffvelcdm eqeltrd oveq2d primrecmptrec primrecmptconst primrecmptid
+      simp1 ax-mp primrecmptpair mp2an primrecmptco mpan ) AEKLMKUBZNUEZEOUCZPZ
+      UFZQAEKLWMEPZUFZWQAELUDZEWSRALLEUGZWTHLLEUHUIKLEUJUKAKLWRWPAWMLSZURZWPWRX
+      CWPWNOPZEPZWRXCLLOUGZWNLSZWPXERXFXCULUSXCMLSZXBXGXHXCUMUSZAXBUNZMWMUOTLLW
+      NEOUPTXCXDWMEXCXHXBXDWMRXIXJMWMUQTUTVAVBVCVAAWOQSZWQQSZACLBVDVEZDOUCZWOUA
+      ABLSZXMQSFBVFUIADQSZXNQSZGXPOQSXQVIDOVGVHUIAXALLWOUGZHXAXFXRULLLLEOVJVHUI
+      AUAUBZLSZURZXSMNUEZWOPZBXSXMPZYAYCYBOPZEPZMEPZBYAXFYBLSZYCYFRXFYAULUSYAXT
+      XHYHAXTUNZXHYAUMUSZXSMUOTLLYBEOUPTYAYEMEYAXTXHYEMRYIYJXSMUQTUTAYGBRXTIVKV
+      LYAXOXTYDBRAXOXTFVKYILBXSLVMTVNAXTCUBZLSZVSZXSYKVTVOUEZNUEZWOPZYKYKEPZNUE
+      ZDPZXSYKXSYKNUEZWOPZNUEZNUEZXNPZYMYPYOOPZEPZYNEPZYSYMXFYOLSZYPUUFRXFYMULU
+      SZYMXTYNLSZUUHAXTYLVPZYMYLUUJAXTYLVQZYKVRUIZXSYNUOTLLYOEOUPTYMUUEYNEYMXTU
+      UJUUEYNRUUKUUMXSYNUQTUTYMAYLUUGYSRAXTYLWGZUULJTVLYMUUDUUCOPZDPZYSYMXFUUCL
+      SZUUDUUPRUUIYMXTUUBLSZUUQUUKYMYLUUALSUURUULYMUUAYQLYMUUAYTOPZEPZYQYMXFYTL
+      SZUUAUUTRUUIYMXTYLUVAUUKUULXSYKUOTLLYTEOUPTYMUUSYKEYMXTYLUUSYKRUUKUULXSYK
+      UQTUTVAZYMXAYLYQLSYMAXAUUNHUIUULLLYKEWATWBYKUUAUOTZXSUUBUOTLLUUCDOUPTYMUU
+      OYRDYMUUOUUBYRYMXTUURUUOUUBRUUKUVCXSUUBUQTYMUUAYQYKNUVBWCVAUTVAVNWDKLWNUF
+      QSZXKXLKLMUFQSZKLWMUFQSUVDXHUVEUMKMWEWHKWFKMWMWIWJKWNWOWKWLUIWB $.
+  $}
+
+  ${
+    $d k n $.
+    $( The function that is ` 1 ` at zero and ` 0 ` elsewhere is primitive
+       recursive, by ~ primrecmptrec1 .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primreclemsgbar $p |- ( n e. NN0 |-> if ( n = 0 , 1 , 0 ) ) e. PrimRec
+        $=
+      ( vk cn0 cv cc0 wceq c1 cif cprimrec wcel wtru 1nn0 0nn0 ax-mp eqid eqeq1
+      a1i cfv c0ex syl cmpt csn cxp primrecconst wf ifcl mp2an fmpti ifbid ifex
+      1ex fvmpt iftrue eqtri wa caddc co cncpair simpr peano2nn0 wn wne nn0p1nn
+      cn nnne0 neneqd iffalse ffvelcdm syl2anc ncpaircl fvconst2 primrecmptrec1
+      eqtrd eqtr4d mptru ) ACADZEFZGEHZUAZIJKGBCEUBUCZVSGCJZKLQVTIJZKECJZWBMEUD
+      NQCCVSUEZKACCVRVSVSOZVRCJZVPCJWAWCWFLMVQGECUFUGQUHZQEVSRZGFKWHEEFZGEHZGWC
+      WHWJFMAEVRWJCVSVQVQWIGEVPEEPUIWEWIGEUKSUJULNWIWJGFEOWIGEUMNUNQKBDZCJZUOZW
+      KGUPUQZVSRZEWKWKVSRZURUQZVTRZWMWOWNEFZGEHZEWMWNCJZWOWTFWMWLXAKWLUSZWKUTTA
+      WNVRWTCVSVPWNFVQWSGEVPWNEPUIWEWSGEUKSUJULTWMWSVAWTEFWMWNEWMWNVDJZWNEVBWMW
+      LXCXBWKVCTWNVETVFWSGEVGTVMWMWQCJZWREFWMWLWPCJZXDXBWMWDWLXEWDWMWGQXBCCWKVS
+      VHVIWKWPVJVICEWQSVKTVNVLVO $.
+  $}
+
+  ${
+    $d k n $.
+    $( The function that is ` 0 ` at zero and ` 1 ` elsewhere is primitive
+       recursive, by ~ primrecmptrec1 .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primreclemsg $p |- ( n e. NN0 |-> if ( n = 0 , 0 , 1 ) ) e. PrimRec $=
+      ( vk cn0 cv cc0 wceq c1 cif cprimrec wcel wtru 0nn0 1nn0 ax-mp eqid eqeq1
+      a1i cfv 1ex syl cmpt csn primrecconst wf ifcl mp2an fmpti ifbid c0ex ifex
+      cxp fvmpt iftrue eqtri wa caddc co cncpair simpr peano2nn0 wn wne nn0p1nn
+      cn nnne0 neneqd iffalse ffvelcdm syl2anc ncpaircl fvconst2 primrecmptrec1
+      eqtrd eqtr4d mptru ) ACADZEFZEGHZUAZIJKEBCGUBUKZVSECJZKLQVTIJZKGCJZWBMGUC
+      NQCCVSUDZKACCVRVSVSOZVRCJZVPCJWAWCWFLMVQEGCUEUFQUGZQEVSRZEFKWHEEFZEGHZEWA
+      WHWJFLAEVRWJCVSVQVQWIEGVPEEPUHWEWIEGUISUJULNWIWJEFEOWIEGUMNUNQKBDZCJZUOZW
+      KGUPUQZVSRZGWKWKVSRZURUQZVTRZWMWOWNEFZEGHZGWMWNCJZWOWTFWMWLXAKWLUSZWKUTTA
+      WNVRWTCVSVPWNFVQWSEGVPWNEPUHWEWSEGUISUJULTWMWSVAWTGFWMWNEWMWNVDJZWNEVBWMW
+      LXCXBWKVCTWNVETVFWSEGVGTVMWMWQCJZWRGFWMWLWPCJZXDXBWMWDWLXEWDWMWGQXBCCWKVS
+      VHVIWKWPVJVICGWQSVKTVNVLVO $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $d n C $.
+    $( Definition by cases is primitive recursive:  if ` C ` , ` A ` and ` B
+       ` are given by primitive recursive mappings, then so is the function
+       that is ` A ` where ` C ` is zero and ` B ` elsewhere.  It is the sum of
+       the products of ` A ` and ` B ` with the two functions of ~
+       primreclemsgbar and ~ primreclemsg .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptif0 $p |- ( ( ( x e. NN0 |-> C ) e. PrimRec /\ ( x e. NN0 |->
+        A ) e. PrimRec /\ ( x e. NN0 |-> B ) e. PrimRec ) -> ( x e. NN0 |-> if
+        ( C = 0 , A , B ) ) e. PrimRec ) $=
+      ( vn cn0 cmpt cprimrec wcel cc0 wceq c1 cif co caddc nfmpt1 nfel1 syl2anc
+      cmul syl w3a nf3an cv wa ovif2 oveq12i ovif12 eqtri wf wral primrecf eqid
+      simp2 sylibr r19.21bi nn0cnd mulridd simp3 mul01d oveq12d addridd addlidd
+      fmpt eqtrd ifeq12d eqtrid simp1 primreclemsgbar eqeq1 ifbid primrecmptsb1
+      mpteq2da adantl mpan primrecmptmul primreclemsg primrecmptadd eqeltrrd )
+      AFDGZHIZAFBGZHIZAFCGZHIZUAZAFBDJKZLJMZSNZCWFJLMZSNZONZGZAFWFBCMZGHWEAFWKW
+      MVTWBWDAAVSHAFDPQAWAHAFBPQAWCHAFCPQUBWEAUCFIUDZWKWFBLSNZCJSNZONZBJSNZCLSN
+      ZONZMZWMWKWFWOWRMZWFWPWSMZONXAWHXBWJXCOWFBLJSUEWFCJLSUEUFWFWOWRWPWSOUGUHW
+      NWFWQBWTCWNWQBJONBWNWOBWPJOWNBWNBWEBFIZAFWEFFWAUIZXDAFUJWEWBXEVTWBWDUMZWA
+      UKTAFFBWAWAULVCUNUOUPZUQWNCWNCWECFIZAFWEFFWCUIZXHAFUJWEWDXIVTWBWDURZWCUKT
+      AFFCWCWCULVCUNUOUPZUSUTWNBXGVAVDWNWTJCONCWNWRJWSCOWNBXGUSWNCXKUQUTWNCXKVB
+      VDVEVFVLWEAFWHGHIZAFWJGHIZWLHIWEWBAFWGGHIZXLXFWEVTXNVTWBWDVGZEFEUCZJKZLJM
+      ZGHIVTXNEVHADWGEXRXPDKZXRWGKDFIZXSXQWFLJXPDJVIZVJVMVKVNTABWGVORWEWDAFWIGH
+      IZXMXJWEVTYBXOEFXQJLMZGHIVTYBEVPADWIEYCXSYCWIKXTXSXQWFJLYAVJVMVKVNTACWIVO
+      RAWHWJVQRVR $.
+  $}
+
+  ${
+    $( The truncated difference of two nonnegative integers is zero exactly
+       when the first is at most the second.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemsubeq0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( if ( A <_ B , 0 , ( A
+        - B ) ) = 0 <-> A <_ B ) ) $=
+      ( cn0 wcel wa cle wbr cc0 cmin co cif wceq simpr iftrue syl nn0red nn0cnd
+      wb 2thd mtbird wn simplr clt simpll ltnled mpbird neneqd subeq0ad iffalse
+      gtned eqeq1d 2falsed pm2.61dan ) ACDZBCDZEZABFGZUQHABIJZKZHLZUQRUPUQEZUTU
+      QVAUQUTUPUQMZUQHURNOVBSUPUQUAZEZUTUQVDUTURHLZVDVEABLVDABVDBAVDBUNUOVCUBZP
+      ZVDBAUCGVCUPVCMZVDBAVGVDAUNUOVCUDZPUEUFUJUGVDABVDAVIQVDBVFQUHTVDUSURHVDVC
+      USURLVHUQHURUIOUKTVHULUM $.
+  $}
+
+  ${
+    $( A conditional with values ` 0 ` for true and ` 1 ` for false is zero
+       exactly when the condition holds.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemifz01 $p |- ( if ( ph , 0 , 1 ) = 0 <-> ph ) $=
+      ( cc0 c1 cif wceq wb iftrue id 2thd wn ax-1ne0 neii iffalse eqeq1d mtbiri
+      2falsed pm2.61i ) AABCDZBEZAFASAABCGAHIAJZSATSCBECBKLTRCBABCMNOTHPQ $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The comparison ` A <_ B ` of two primitive recursive functions given
+       by mappings is primitive recursive, as a characteristic function with
+       value ` 0 ` for true and ` 1 ` for false.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptle $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> if ( A <_ B , 0 , 1 ) ) e. PrimRec )
+        $=
+      ( vn cn0 cmpt cprimrec wcel wa cc0 cif wceq c1 nfmpt1 nfel1 wral primrecf
+      cv wf syl cle cmin co nfan wb simpl eqid fmpt sylibr r19.21bi prlemsubeq0
+      wbr simpr syl2anc ifbid mpteq2da primrecmptsub primreclemsg primrecmptsb1
+      eqeq1 adantl mpan eqeltrrd ) AEBFZGHZAECFZGHZIZAEBCUAULZJBCUBUCKZJLZJMKZF
+      ZAEVIJMKZFGVHAEVLVNVEVGAAVDGAEBNOAVFGAECNOUDVHAREHIZVKVIJMVOBEHZCEHZVKVIU
+      EVHVPAEVHEEVDSZVPAEPVHVEVRVEVGUFVDQTAEEBVDVDUGUHUIUJVHVQAEVHEEVFSZVQAEPVH
+      VGVSVEVGUMVFQTAEECVFVFUGUHUIUJBCUKUNUOUPVHAEVJFGHZVMGHZABCUQDEDRZJLZJMKZF
+      GHVTWADURAVJVLDWDWBVJLZWDVLLVJEHWEWCVKJMWBVJJUTUOVAUSVBTVC $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $d n C $.
+    $d n D $.
+    $( Definition by the cases ` A <_ B ` and ` B < A ` is primitive
+       recursive for primitive recursive functions given by mappings.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptifle $p |- ( ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0
+        |-> B ) e. PrimRec ) /\ ( ( x e. NN0 |-> C ) e. PrimRec /\ ( x e. NN0
+        |-> D ) e. PrimRec ) ) -> ( x e. NN0 |-> if ( A <_ B , C , D ) ) e.
+        PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel wa cle wbr cc0 c1 wceq simpl primrecmptle simprl
+      cif syl simprr primrecmptif0 syl3anc prlemifz01 ifbi ax-mp mpteq2i eleq1i
+      wb sylib ) AFBGHIAFCGHIJZAFDGHIZAFEGHIZJZJZAFBCKLZMNSZMOZDESZGZHIZAFUPDES
+      ZGZHIUOAFUQGHIZULUMVAUOUKVDUKUNPABCQTUKULUMRUKULUMUAADEUQUBUCUTVCHAFUSVBU
+      RUPUIUSVBOUPUDURUPDEUEUFUGUHUJ $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The comparison ` A < B ` of two primitive recursive functions given
+       by mappings is primitive recursive, as a characteristic function with
+       value ` 0 ` for true and ` 1 ` for false.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptlt $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> if ( A < B , 0 , 1 ) ) e. PrimRec )
+        $=
+      ( cn0 cmpt cprimrec wcel wa c1 wbr cc0 cif nfmpt1 nfel1 wral primrecf syl
+      wf eqid fmpt caddc co cle clt cv wb simpl sylibr r19.21bi simpr nn0ltp1le
+      nfan syl2anc bicomd ifbid mpteq2da primrecmptsuc primrecmptle eqeltrrd )
+      ADBEZFGZADCEZFGZHZADBIUAUBZCUCJZKILZEZADBCUDJZKILZEFVDADVGVJVAVCAAUTFADBM
+      NAVBFADCMNULVDAUEDGHZVFVIKIVKVIVFVKBDGZCDGZVIVFUFVDVLADVDDDUTRZVLADOVDVAV
+      NVAVCUGZUTPQADDBUTUTSTUHUIVDVMADVDDDVBRZVMADOVDVCVPVAVCUJZVBPQADDCVBVBSTU
+      HUIBCUKUMUNUOUPVDADVEEFGZVCVHFGVDVAVRVOABUQQVQAVECURUMUS $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $d n C $.
+    $d n D $.
+    $( Definition by the cases ` A < B ` and ` B <_ A ` is primitive
+       recursive for primitive recursive functions given by mappings.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptiflt $p |- ( ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0
+        |-> B ) e. PrimRec ) /\ ( ( x e. NN0 |-> C ) e. PrimRec /\ ( x e. NN0
+        |-> D ) e. PrimRec ) ) -> ( x e. NN0 |-> if ( A < B , C , D ) ) e.
+        PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel wa clt wbr cc0 c1 wceq simpl primrecmptlt simprl
+      cif syl simprr primrecmptif0 syl3anc prlemifz01 ifbi ax-mp mpteq2i eleq1i
+      wb sylib ) AFBGHIAFCGHIJZAFDGHIZAFEGHIZJZJZAFBCKLZMNSZMOZDESZGZHIZAFUPDES
+      ZGZHIUOAFUQGHIZULUMVAUOUKVDUKUNPABCQTUKULUMRUKULUMUAADEUQUBUCUTVCHAFUSVBU
+      RUPUIUSVBOUPUDURUPDEUEUFUGUHUJ $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The equality ` A = B ` of two primitive recursive functions given by
+       mappings is primitive recursive, as a characteristic function with value
+       ` 0 ` for true and ` 1 ` for false.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmpteq $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> if ( A = B , 0 , 1 ) ) e. PrimRec )
+        $=
+      ( cn0 cmpt cprimrec wcel wa cle wbr cc0 c1 cif nfmpt1 nfel1 wral primrecf
+      cr wf syl wceq nfan cv wb simpl eqid sylibr r19.21bi nn0red simpr syl2anc
+      fmpt letri3 ifan eqtrdi eqcomd mpteq2da primrecmptle 1nn0 primrecmptconst
+      ifbid id ax-mp a1i jca primrecmptifle eqeltrrd ) ADBEZFGZADCEZFGZHZADBCIJ
+      ZCBIJZKLMZLMZEZADBCUAZKLMZEFVLADVPVSVIVKAAVHFADBNOAVJFADCNOUBVLAUCDGHZVSV
+      PVTVSVMVNHZKLMVPVTVRWAKLVTBRGCRGVRWAUDVTBVLBDGZADVLDDVHSZWBADPVLVIWCVIVKU
+      EZVHQTADDBVHVHUFULUGUHUIVTCVLCDGZADVLDDVJSZWEADPVLVKWFVIVKUJZVJQTADDCVJVJ
+      UFULUGUHUIBCUMUKVAVMVNKLUNUOUPUQVLVLADVOEFGZADLEFGZHZHVQFGVLVLWJVLVBVLWHW
+      IVLVKVIWHWGWDACBURUKWIVLLDGWIUSALUTVCVDVEVEABCVOLVFTVG $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $d n C $.
+    $d n D $.
+    $( Definition by the cases ` A = B ` and ` A =/= B ` is primitive
+       recursive for primitive recursive functions given by mappings.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptifeq $p |- ( ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0
+        |-> B ) e. PrimRec ) /\ ( ( x e. NN0 |-> C ) e. PrimRec /\ ( x e. NN0
+        |-> D ) e. PrimRec ) ) -> ( x e. NN0 |-> if ( A = B , C , D ) ) e.
+        PrimRec ) $=
+      ( cn0 cmpt cprimrec wcel wa wceq cc0 c1 cif simpl primrecmpteq syl simprl
+      simprr primrecmptif0 syl3anc prlemifz01 ifbi ax-mp mpteq2i eleq1i sylib
+      wb ) AFBGHIAFCGHIJZAFDGHIZAFEGHIZJZJZAFBCKZLMNZLKZDENZGZHIZAFUNDENZGZHIUM
+      AFUOGHIZUJUKUSUMUIVBUIULOABCPQUIUJUKRUIUJUKSADEUOTUAURVAHAFUQUTUPUNUHUQUT
+      KUNUBUPUNDEUCUDUEUFUG $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The maximum of two primitive recursive functions given by mappings is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptmax $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> if ( A <_ B , B , A ) ) e. PrimRec )
+        $=
+      ( cn0 cmpt cprimrec wcel wa cle wbr cif id pm3.22 jca primrecmptifle syl
+      ) ADBEFGZADCEFGZHZSRQHZHADBCIJCBKEFGSSTSLQRMNABCCBOP $.
+  $}
+
+  ${
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $( The minimum of two primitive recursive functions given by mappings is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmptmin $p |- ( ( ( x e. NN0 |-> A ) e. PrimRec /\ ( x e. NN0 |->
+        B ) e. PrimRec ) -> ( x e. NN0 |-> if ( A <_ B , A , B ) ) e. PrimRec )
+        $=
+      ( cn0 cmpt cprimrec wcel wa cle wbr cif id jca primrecmptifle syl ) ADBEF
+      GADCEFGHZPPHADBCIJBCKEFGPPPPLZQMABCBCNO $.
+  $}
+
+  ${
+    $d i n $.
+    $d i n A $.
+    $d i n K $.
+    $d i n F $.
+    $( Value of the bounded sum of ~ primrecbsum at a pair.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prlembsumval $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( ( n e. NN0 |-> sum_
+        i e. ( 0 ..^ ( NC2nd ` n ) ) ( F ` ( ( NC1st ` n ) NCPair i ) ) ) ` ( A
+        NCPair K ) ) = sum_ i e. ( 0 ..^ K ) ( F ` ( A NCPair i ) ) ) $=
+      ( cn0 wcel cncpair co cc0 cv cnc2nd cfv cfzo cnc1st csu wceq fveq2 oveq2d
+      cvv wa cmpt eqid oveq1d fveq2d adantr sumeq12dv id ncpaircl syl sumex a1i
+      fvmptd3 nc2ndpair nc1stpair eqtrd ) AFGEFGUAZAEHIZCFJCKZLMZNIZUSOMZBKZHIZ
+      DMZBPZUBZMJURLMZNIZUROMZVCHIZDMZBPZJENIZAVCHIZDMZBPUQCURVFVMFVGTVGUCUSURQ
+      ZVAVIVEVLBVQUTVHJNUSURLRSVQVEVLQVCVAGVQVDVKDVQVBVJVCHUSURORUDUEUFUGUQUQUR
+      FGUQUHAEUIUJVMTGUQVIVLBUKULUMUQVIVNVLVPBUQVHEJNAEUNSUQVLVPQVCVIGUQVKVODUQ
+      VJAVCHAEUOUDUEUFUGUP $.
+  $}
+
+  ${
+    $d a i k n x F $.
+    $( Bounded sums of primitive recursive functions are primitive
+       recursive:  for ` F ` read as a function of the pair of ` a ` and ` i `
+       , the sum of its values for ` i ` below a bound, as a function of the
+       pair of ` a ` and the bound.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecbsum $p |- ( F e. PrimRec -> ( n e. NN0 |-> sum_ i e. ( 0 ..^ (
+        NC2nd ` n ) ) ( F ` ( ( NC1st ` n ) NCPair i ) ) ) e. PrimRec ) $=
+      ( vx cprimrec wcel cn0 cc0 cnc1st cfv cnc2nd cncpair co caddc syl syl2anc
+      cmpt wceq fveq2d eqtrd vk va csn cfzo primrec0 primrecmptid primrecmpt1st
+      cxp cv csu a1i ax-mp primrecmpt2nd primrecmptpair mp2an primrecmptco mpan
+      primrecmptadd mpan2 wa cfn fzofi simpll simplr simpr elfzonn0 primrecfvcl
+      nc1stcl ncpaircl fsumnn0cl eqid fmptd 0nn0 prlembsumval fzo0 sumeq1i sum0
+      c0 eqtri eqtrdi c0ex fvconst2 eqtr4d w3a c1 simp2 simp3 peano2nn0 elnn0uz
+      cuz sylib cfz simp1 adantr elfznn0 nn0cnd oveq2 fzosump1 fveq2 oveq12d wf
+      cvv ffvelcdm ovex fvmptd3 nc1stpair oveq2d eqeltrrd addcomd primrecmptrec
+      nc2ndpair ) CEFZUAGHUCUHZDGDUIZIJZXNKJZIJZLMZCJZXPKJZNMZQZBGHBUIZKJZUDMZY
+      CIJZAUIZLMZCJZAUJZQZUBXMEFXLUEUKXLDGXSQEFZYBEFZDGXRQEFZXLYLDGXOQEFZDGXQQE
+      FZYNDGXNQEFZYODUFZDXNUGULDGXPQEFZYPYQYSYRDXNUMULZDXPUGULDXOXQUNUODXRCUPUQ
+      YLDGXTQEFZYMYSUUAYTDXPUMULDXSXTURUSOXLBGYJGYKXLYCGFZUTZYEYIAYEVAFUUCHYDVB
+      UKUUCYGYEFZUTZXLYHGFZYIGFXLUUBUUDVCUUEYFGFZYGGFZUUFUUEUUBUUGXLUUBUUDVDYCV
+      HOUUEUUDUUHUUCUUDVEYGYDVFOYFYGVIPCYHVGPVJYKVKVLZXLUBUIZGFZUTZUUJHLMYKJZHU
+      UJXMJZUULUUMHHUDMZUUJYGLMZCJZAUJZHUULUUKHGFZUUMUURRXLUUKVEZUUSUULVMUKUUJA
+      BCHVNPUURVRUUQAUJHUUOVRUUQAHVOVPUUQAVQVSVTUULUUKUUNHRUUTGHUUJWAWBOWCXLUUK
+      UAUIZGFZWDZUUJUVAWENMZLMYKJZHUVAUDMUUQAUJZUUJUVALMZCJZNMZUUJUVAUVGYKJZLMZ
+      LMZYBJZUVCUVEHUVDUDMUUQAUJZUVIUVCUUKUVDGFZUVEUVNRXLUUKUVBWFZUVCUVBUVOXLUU
+      KUVBWGZUVAWHOUUJABCUVDVNPUVCUUQUVHAHUVAUVCUVBUVAHWJJFUVQUVAWIWKUVCYGHUVAW
+      LMFZUTZUUQUVSXLUUPGFZUUQGFUVCXLUVRXLUUKUVBWMZWNUVSUUKUUHUVTUVCUUKUVRUVPWN
+      UVSUVRUUHUVCUVRVEYGUVAWOOUUJYGVIPCUUPVGPWPYGUVARUUPUVGCYGUVAUUJLWQSWRTUVC
+      UVMUVHUVFNMZUVIUVCUVMUVHUVJNMZUWBUVCUVMUVLIJZUVLKJZIJZLMZCJZUWEKJZNMZUWCU
+      VCDUVLYAUWJGYBXBYBVKXNUVLRZXSUWHXTUWINUWKXRUWGCUWKXOUWDXQUWFLXNUVLIWSUWKX
+      PUWEIXNUVLKWSZSWTSUWKXPUWEKUWLSWTUVCUUKUVKGFZUVLGFUVPUVCUVBUVJGFZUWMUVQUV
+      CGGYKXAZUVGGFZUWNUVCXLUWOUWAUUIOUVCUUKUVBUWPUVPUVQUUJUVAVIPZGGUVGYKXCPZUV
+      AUVJVIPZUUJUVKVIPUWJXBFUVCUWHUWINXDUKXEUVCUWHUVHUWIUVJNUVCUWGUVGCUVCUWDUU
+      JUWFUVALUVCUUKUWMUWDUUJRUVPUWSUUJUVKXFPUVCUWFUVKIJZUVAUVCUWEUVKIUVCUUKUWM
+      UWEUVKRUVPUWSUUJUVKXKPZSUVCUVBUWNUWTUVARUVQUWRUVAUVJXFPTWTSUVCUWIUVKKJZUV
+      JUVCUWEUVKKUXASUVCUVBUWNUXBUVJRUVQUWRUVAUVJXKPTWTTUVCUVJUVFUVHNUVCUUKUVBU
+      VJUVFRUVPUVQUUJABCUVAVNPZXGTUVCUVHUVFUVCUVHUVCXLUWPUVHGFUWAUWQCUVGVGPWPUV
+      CUVFUVCUVJUVFGUXCUWRXHWPXITWCXJ $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $d i j $.
+    $d j A $.
+    $d j F $.
+    $d j K $.
+    $d j J $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  An element of the
+       set of zeros is a zero.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembminpi $p |- ( J e. { i e. ( 0 ..^ K ) | ( F ` ( A NCPair i ) ) =
+        0 } -> ( F ` ( A NCPair J ) ) = 0 ) $=
+      ( vj cv cncpair co cfv wceq cfzo crab wcel wral oveq2 fveq2d eqeq1d elrab
+      cc0 simprbi rgen rspcv mpi ) DABGZHIZCJZTKZBTELIZMZNAFGZHIZCJZTKZFUJOADHI
+      ZCJZTKZUNFUJUKUJNUKUINUNUHUNBUKUIUEUKKZUGUMTURUFULCUEUKAHPQRSUAUBUNUQFDUJ
+      UKDKZUMUPTUSULUOCUKDAHPQRUCUD $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $d i j $.
+    $d j A $.
+    $d j F $.
+    $d j K $.
+    $d j J $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  A zero below ` K `
+       is in the set of zeros.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembminel $p |- ( ( J e. ( 0 ..^ K ) /\ ( F ` ( A NCPair J ) ) = 0 )
+        -> J e. { i e. ( 0 ..^ K ) | ( F ` ( A NCPair i ) ) = 0 } ) $=
+      ( vj cc0 cfzo co wcel cncpair cfv wceq cv crab wral oveq2 fveq2d eqeq1d
+      wi wa elrab biimpri ex rgen eleq1 imbi12d rspcv mpi imp ) DGEHIZJZADKIZCL
+      ZGMZDABNZKIZCLZGMZBUKOZJZULAFNZKIZCLZGMZVBUTJZTZFUKPUOVATZVGFUKVBUKJZVEVF
+      VFVIVEUAUSVEBVBUKUPVBMZURVDGVJUQVCCUPVBAKQRSUBUCUDUEVGVHFDUKVBDMZVEUOVFVA
+      VKVDUNGVKVCUMCVBDAKQRSVBDUTUFUGUHUIUJ $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  The set of
+       candidates consists of nonnegative integers.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prlembminss $p |- ( K e. NN0 -> ( { i e. ( 0 ..^ K ) | ( F ` ( A NCPair
+        i ) ) = 0 } u. { K } ) C_ NN0 ) $=
+      ( cn0 wcel cv cncpair cfv cc0 wceq cfzo crab csn wss ssrab2 0nn0 fzossnn0
+      co ax-mp sstri a1i snssi unssd ) DEFZABGHSCIJKZBJDLSZMZDNEUHEOUEUHUGEUFBU
+      GPJEFUGEOQJDRTUAUBDEUCUD $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  The least candidate
+       is a candidate.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembmincl $p |- ( K e. NN0 -> inf ( ( { i e. ( 0 ..^ K ) | ( F ` ( A
+        NCPair i ) ) = 0 } u. { K } ) , RR , < ) e. ( { i e. ( 0 ..^ K ) | ( F
+        ` ( A NCPair i ) ) = 0 } u. { K } ) ) $=
+      ( cn0 wcel cv cncpair co cfv cc0 wceq cfzo crab csn cun cuz wss c0 syl cr
+      wne cinf id prlembminss nn0uz sseqtrdi snidg elun2 ne0i infssuzcl syl2anc
+      clt ) DEFZABGHICJKLBKDMINZDOZPZKQJZRUQSUBZUQUAUMUCUQFUNUQEURUNUNUQERUNUDZ
+      ABCDUETUFUGUNDUQFZUSUNDUPFZVAUNUNVBUTDEUHTDUPUOUITUQDUJTUQKUKUL $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  It is a nonnegative
+       integer.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembminnn0 $p |- ( K e. NN0 -> inf ( ( { i e. ( 0 ..^ K ) | ( F ` ( A
+        NCPair i ) ) = 0 } u. { K } ) , RR , < ) e. NN0 ) $=
+      ( cn0 wcel cv cncpair cfv cc0 wceq cfzo crab csn cun clt cinf prlembminss
+      co cr prlembmincl sseldd ) DEFABGHSCIJKBJDLSMDNOZEUCTPQABCDRABCDUAUB $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  It is at most ` K `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembminle $p |- ( K e. NN0 -> inf ( ( { i e. ( 0 ..^ K ) | ( F ` ( A
+        NCPair i ) ) = 0 } u. { K } ) , RR , < ) <_ K ) $=
+      ( cn0 wcel cv cncpair co cfv cc0 wceq cfzo crab csn cun cuz wss cr syl id
+      clt cinf cle wbr prlembminss nn0uz sseqtrdi snidg elun2 infssuzle syl2anc
+      ) DEFZABGHICJKLBKDMINZDOZPZKQJZRDUPFZUPSUBUCDUDUEUMUPEUQUMUMUPERUMUAZABCD
+      UFTUGUHUMDUOFZURUMUMUTUSDEUITDUOUNUJTDUPKUKUL $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  If it is below ` K
+       ` , it is a zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembminz $p |- ( ( K e. NN0 /\ inf ( ( { i e. ( 0 ..^ K ) | ( F ` ( A
+        NCPair i ) ) = 0 } u. { K } ) , RR , < ) < K ) -> ( F ` ( A NCPair inf
+        ( ( { i e. ( 0 ..^ K ) | ( F ` ( A NCPair i ) ) = 0 } u. { K } ) , RR ,
+        < ) ) ) = 0 ) $=
+      ( cn0 wcel cv cncpair co cfv cc0 wceq cfzo crab csn cun cr clt cinf syl
+      wbr wa wo simpl prlembmincl elun sylib wn wi wne prlembminnn0 simpr ltned
+      nn0red nelsn orel2 mpd prlembminpi ) DEFZABGHICJKLBKDMINZDOZPZQRSZDRUAZUB
+      ZVCUTFZAVCHICJKLVEVFVCVAFZUCZVFVEVCVBFZVHVEUSVIUSVDUDZABCDUETVCUTVAUFUGVE
+      VGUHZVHVFUIVEVCDUJVKVEVCDVEVCVEUSVCEFVJABCDUKTUNUSVDULUMVCDUOTVGVFUPTUQAB
+      CVCDURT $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  Below it there is
+       no zero.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembminnz $p |- ( ( K e. NN0 /\ I e. ( 0 ..^ inf ( ( { i e. ( 0 ..^ K
+        ) | ( F ` ( A NCPair i ) ) = 0 } u. { K } ) , RR , < ) ) ) -> -. ( F `
+        ( A NCPair I ) ) = 0 ) $=
+      ( cn0 wcel cc0 cncpair co cfv wceq cfzo clt wa cle wbr wss syl nn0red csn
+      cv crab cun cr cinf cuz simpl prlembminss nn0uz sseqtrdi adantr w3a simpr
+      cz elfzonn0 prlembminnn0 elfzolt2 prlembminle ltletrd 3jca elfzo0z sylibr
+      nn0zd prlembminel sylan elun1 infssuzle syl2anc wn ltnled mpbid pm2.65da
+      ) EFGZDHABUBIJCKHLBHEMJZUCZEUAZUDZUENUFZMJGZOZADIJCKHLZVSDPQZWAWBOZVRHUGK
+      ZRZDVRGZWCWAWFWBWAVRFWEWAVNVRFRVNVTUHZABCEUISUJUKULWDDVPGZWGWADVOGZWBWIWA
+      DFGZEUOGZDENQZUMWJWAWKWLWMWAVTWKVNVTUNZDVSUPSZWAEWHVDWADVSEWADWOTZWAVSWAV
+      NVSFGWHABCEUQSTZWAEWHTWAVTDVSNQZWNDHVSURSZWAVNVSEPQWHABCEUSSUTVADEVBVCABC
+      DEVEVFDVPVQVGSDVRHVHVIWAWCVJZWBWAWRWTWSWADVSWPWQVKVLULVM $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $d i j $.
+    $d j A $.
+    $d j F $.
+    $d j K $.
+    $d j C $.
+    $d j ph $.
+    prlembmineq.q1 $e |- ( ph -> K e. NN0 ) $.
+    prlembmineq.q2 $e |- ( ph -> C e. NN0 ) $.
+    prlembmineq.q3 $e |- ( ph -> C <_ K ) $.
+    prlembmineq.q4 $e |- ( ph -> ( C < K -> ( F ` ( A NCPair C ) ) = 0 ) ) $.
+    prlembmineq.q5 $e |- ( ( ph /\ j e. ( 0 ..^ C ) ) -> -. ( F ` ( A NCPair j
+      ) ) = 0 ) $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  It is characterized
+       as a number ` C ` at most ` K ` that is a zero if it is below ` K ` and
+       has no zero below it.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembmineq $p |- ( ph -> inf ( ( { i e. ( 0 ..^ K ) | ( F ` ( A NCPair
+        i ) ) = 0 } u. { K } ) , RR , < ) = C ) $=
+      ( cncpair co cc0 wceq wbr wcel cn0 adantr cv cfv cfzo crab csn cun cr clt
+      cinf cle cuz wss prlembminss syl nn0uz sseqtrdi wa cz nn0zd simpr elfzo0z
+      w3a 3jca sylibr wi mpd prlembminel syl2anc elun1 wn nn0red lenltd letri3d
+      mpbir2and snidg elun2 eqeltrd pm2.61dan infssuzle prlembminnn0 prlembminz
+      mpbird ltletrd oveq2 fveq2d eqeq1d notbid wral ralrimiva rspcdva pm2.65da
+      nltled ) ABDUAMNFUBOPDOGUCNZUDZGUEZUFZUGUHUIZCPWQCUJQZCWQUJQAWPOUKUBZULCW
+      PRZWRAWPSWSAGSRZWPSULHBDFGUMUNUOUPACGUHQZWTAXBUQZCWNRZWTXCCWMRZBCMNFUBOPZ
+      XDXCCSRZGURRZXBVBXEXCXGXHXBAXGXBITAXHXBAGHUSTAXBUTZVCCGVAVDXCXBXFXIAXBXFV
+      EXBKTVFBDFCGVGVHCWNWOVIUNAXBVJZUQZCGWPXKCGPCGUJQZGCUJQZAXLXJJTXKXMXJAXJUT
+      XKGCAGUGRZXJAGHVKZTZACUGRZXJACIVKZTZVLWBXKCGXSXPVMVNAGWPRZXJAGWORZXTAXAYA
+      HGSVOUNGWOWNVPUNTVQVRCWPOVSVHACWQXRAWQAXAWQSRZHBDFGVTUNZVKZAWQCUHQZBWQMNZ
+      FUBZOPZAYEUQZXAWQGUHQYHAXAYEHTYIWQCGAWQUGRYEYDTAXQYEXRTAXNYEXOTAYEUTZAXLY
+      EJTWCBDFGWAVHYIBEUAZMNZFUBZOPZVJZYHVJEOCUCNZWQYKWQPZYNYHYQYMYGOYQYLYFFYKW
+      QBMWDWEWFWGAYOEYPWHYEAYOEYPLWITYIYBCURRZYEVBWQYPRYIYBYRYEAYBYEYCTAYRYEACI
+      USTYJVCWQCVAVDWJWKWLAWQCYDXRVMVN $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i j $.
+    $d j A $.
+    $d j F $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  For ` K = 0 ` it is
+       ` 0 ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembmin0 $p |- inf ( ( { i e. ( 0 ..^ 0 ) | ( F ` ( A NCPair i ) ) =
+        0 } u. { 0 } ) , RR , < ) = 0 $=
+      ( vj cv cncpair co cfv cc0 wceq cfzo cr clt wtru wcel a1i wbr wn pm2.21i
+      c0 crab csn cun cinf cn0 0nn0 cle 0le0 wi 0re ltnr ax-mp noel fzo0 eleq2i
+      mtbir adantl prlembmineq mptru ) ABEFGCHIJBIIKGZUAIUBUCLMUDIJNAIBDCIIUEON
+      UFPZVAIIUGQNUHPIIMQZAIFGCHIJZUINVBVCILOVBRUJIUKULSPDEZUTOZAVDFGCHIJRZNVEV
+      FVEVDTOVDUMUTTVDIUNUOUPSUQURUS $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i K $.
+    $d i j $.
+    $d j A $.
+    $d j F $.
+    $d j K $.
+    $( Lemma for ~ primrecbmin :  the least ` i ` below ` K ` with ` ( F ``
+       ( A NCPair i ) ) = 0 ` , or ` K ` if there is none.  Its recursion
+       equation:  for ` ( K + 1 ) ` it stays the same if it is below ` K ` ,
+       and otherwise it is ` K ` or ` ( K + 1 ) ` depending on whether ` K ` is
+       a zero.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembminsuc $p |- ( K e. NN0 -> inf ( ( { i e. ( 0 ..^ ( K + 1 ) ) | (
+        F ` ( A NCPair i ) ) = 0 } u. { ( K + 1 ) } ) , RR , < ) = if ( inf ( (
+        { i e. ( 0 ..^ K ) | ( F ` ( A NCPair i ) ) = 0 } u. { K } ) , RR , < )
+        < K , inf ( ( { i e. ( 0 ..^ K ) | ( F ` ( A NCPair i ) ) = 0 } u. { K
+        } ) , RR , < ) , if ( ( F ` ( A NCPair K ) ) = 0 , K , ( K + 1 ) ) ) )
+        $=
+      ( vj cn0 wcel cncpair co cfv cc0 wceq cfzo clt wbr wa nn0red simpr adantr
+      syl cv crab csn cun cr cinf c1 caddc cif simpl peano2nn0 prlembminnn0 cle
+      prlembminle lep1d letrd prlembminz a1d wn prlembminnz adantlr prlembmineq
+      iftrue eqtr4d simpll lenltd mpbird letri3d mpbir2and oveq2d syl2anc eqtrd
+      eleqtrrd iffalse leidd ltnrd pm2.21d cuz elnn0uz fzosplitsn sylbi eleqtrd
+      wo elun sylib eleq2d wi ex sylbird elsni oveq2 fveq2d eqeq1d notbid com12
+      biimprd syl5 jaod mpd pm2.61dan ) DFGZABUAHICJKLZBKDMIZUBDUCZUDUENUFZDNOZ
+      XBBKDUGUHIZMIZUBXGUCUDUENUFZXFXEADHIZCJZKLZDXGUIZUIZLZXAXFPZXIXEXNXPAXEBE
+      CXGXPXAXGFGZXAXFUJZDUKZTZXPXAXEFGZXRABCDULZTZXPXEDXGXPXEYCQXPDXRQZXPXGXTQ
+      XPXAXEDUMOZXRABCDUNZTXPDYDUOUPXPAXEHICJKLXEXGNOABCDUQURXAEUAZKXEMIZGZAYGH
+      IZCJZKLZUSZXFABCYGDUTZVAVBXPXFXNXELXAXFRXFXEXMVCTVDXAXFUSZPZXLXOYPXLPZXID
+      XNYQADBECXGYQXAXQXAYOXLVEZXSTYRYQDYQDYRQUOYQXLDXGNOYPXLRZURYQYGXCGZPZXAYI
+      YMYQXAYTYRSUUAYGXCYHYQYTRUUAXEDKMYQXEDLZYTYPUUBXLYPUUBYEDXEUMOZYPXAYEXAYO
+      UJZYFTYPUUCYOXAYORZYPDXEYPDUUDQZYPXEYPXAYAUUDYBTQZVFVGYPXEDUUGUUFVHVIZSSV
+      JVMYNVKVBYQXNXMDYPXNXMLZXLYPYOUUIUUEXFXEXMVNTZSYQXLXMDLYSXLDXGVCTVLVDYPXL
+      USZPZXIXGXNUULAXGBECXGUULXAXQXAYOUUKVEZXSTZUUNUULXGUULXGUUNQZVOUULXGXGNOA
+      XGHICJKLUULXGUUOVPVQUULYGXHGZPZYTYGXDGZWCZYMUUQYGXCXDUDZGUUSUUQYGXHUUTUUL
+      UUPRUULXHUUTLZUUPUULXAUVAUUMXADKVRJGUVADVSKDVTWATSWBYGXCXDWDWEUUQYTYMUURU
+      UQYTYIYMUUQYHXCYGUUQXEDKMUULUUBUUPYPUUBUUKUUHSSVJWFUUQXAYIYMWGUULXAUUPUUM
+      SXAYIYMYNWHTWIUURYGDLZUUQYMYGDWJUUQUUKUVBYMWGUULUUKUUPYPUUKRZSUVBUUKYMUVB
+      YMUUKUVBYLXLUVBYKXKKUVBYJXJCYGDAHWKWLWMWNWPWOTWQWRWSVBUULXNXMXGYPUUIUUKUU
+      JSUULUUKXMXGLUVCXLDXGVNTVLVDWTWT $.
+  $}
+
+  ${
+    $d i n $.
+    $d i n A $.
+    $d i n K $.
+    $d i n F $.
+    $( Value of the bounded minimization of ~ primrecbmin at a pair.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembminval $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( ( n e. NN0 |-> inf (
+        ( { i e. ( 0 ..^ ( NC2nd ` n ) ) | ( F ` ( ( NC1st ` n ) NCPair i ) ) =
+        0 } u. { ( NC2nd ` n ) } ) , RR , < ) ) ` ( A NCPair K ) ) = inf ( ( {
+        i e. ( 0 ..^ K ) | ( F ` ( A NCPair i ) ) = 0 } u. { K } ) , RR , < ) )
+        $=
+      ( cn0 wcel cncpair co cnc1st cfv cc0 wceq cnc2nd cfzo crab csn cun cr clt
+      wa cinf cmpt cvv eqid fveq2 oveq2d oveq1d fveq2d eqeq1d rabeqbidv uneq12d
+      cv sneqd infeq1d id ncpaircl syl ltso infex a1i nc2ndpair nc1stpair eqtrd
+      fvmptd3 ) AFGEFGUAZAEHIZCFCUMZJKZBUMZHIZDKZLMZBLVHNKZOIZPZVNQZRZSTUBZUCZK
+      VGJKZVJHIZDKZLMZBLVGNKZOIZPZWEQZRZSTUBZAVJHIZDKZLMZBLEOIZPZEQZRZSTUBVFCVG
+      VSWJFVTUDVTUEVHVGMZSVRWITWRVPWGVQWHWRVMWDBVOWFWRVNWELOVHVGNUFZUGWRVLWCLWR
+      VKWBDWRVIWAVJHVHVGJUFUHUIUJUKWRVNWEWSUNULUOVFVFVGFGVFUPAEUQURWJUDGVFSWITU
+      SUTVAVEVFSWIWQTVFWGWOWHWPVFWDWMBWFWNVFWEELOAEVBZUGVFWCWLLVFWBWKDVFWAAVJHA
+      EVCUHUIUJUKVFWEEWTUNULUOVD $.
+  $}
+
+  ${
+    $d a i k n x F $.
+    $( Bounded minimization of a primitive recursive function is primitive
+       recursive:  for ` F ` read as a function of the pair of ` a ` and ` i `
+       , the least ` i ` below a bound ` K ` with value zero, or ` K ` if there
+       is none, as a function of the pair of ` a ` and ` K ` .  The recursion
+       equations are ~ prlembmin0 and ~ prlembminsuc .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrecbmin $p |- ( F e. PrimRec -> ( n e. NN0 |-> inf ( ( { i e. ( 0
+        ..^ ( NC2nd ` n ) ) | ( F ` ( ( NC1st ` n ) NCPair i ) ) = 0 } u. { (
+        NC2nd ` n ) } ) , RR , < ) ) e. PrimRec ) $=
+      ( vx cprimrec wcel cn0 cc0 cnc2nd cfv cnc1st clt cncpair co wceq cif cmpt
+      syl syl2anc fveq2d vk va csn cxp cv wbr caddc cfzo crab cun cinf primrec0
+      c1 cr primrecmptid primrecmpt2nd ax-mp primrecmpt1st primrecmptpair mp2an
+      wa pm3.2i primrecmptco primrecmptsuc primrecmptif0 mp3an23 primrecmptiflt
+      a1i mpan jca nc2ndcl prlembminnn0 adantl eqid fmptd simpr 0nn0 prlembmin0
+      prlembminval eqtrdi c0ex fvconst2 eqtr4d w3a simp2 peano2nn0 prlembminsuc
+      simp3 eqtrd cvv fveq2 breq12d oveq12d eqeq1d oveq1d ifbieq12d wf ncpaircl
+      simp1 ffvelcdm nc2ndpair nc1stpair eqeltrrd eqeltrd fvmptd3 primrecmptrec
+      eqidd elex ) CEFZUAGHUCZUDZDGDUEZIJZIJZXMKJZLUFZXNXLKJZXOMNZCJZHOZXOXOUMU
+      GNZPZPZQZBGBUEZKJZAUEZMNCJHOAHYEIJZUHNUIYHUCUJUNLUKZQZUBXKEFXIULVHXIDGXNQ
+      EFZDGXOQEFZVAZYKDGYBQEFZVAZVAYDEFXIYMYOYMXIYKYLDGXMQEFZYKDGXLQEFZYPDUOZDX
+      LUPUQZDXMUPUQZYPYLYSDXMURUQZVBVHXIYKYNYKXIYTVHXIDGXSQEFZYNDGXRQEFZXIUUBDG
+      XQQEFZYLUUCYQUUDYRDXLURUQUUADXQXOUSUTDXRCVCVIUUBYLDGYAQEFZYNUUAYLUUEUUADX
+      OVDUQDXOYAXSVEVFRVJVJDXNXOXNYBVGRXIBGYIGYJYEGFZYIGFZXIUUFYHGFUUGYEVKYFACY
+      HVLRVMYJVNVOZXIUBUEZGFZVAZUUIHMNYJJZHUUIXKJZUUKUULUUIYGMNCJHOZAHHUHNUIXJU
+      JUNLUKZHUUKUUJHGFZUULUUOOXIUUJVPZUUPUUKVQVHUUIABCHVSSUUIACVRVTUUKUUJUUMHO
+      UUQGHUUIWAWBRWCXIUUJUAUEZGFZWDZUUIUURUMUGNZMNYJJZUUNAHUURUHNUIUURUCUJUNLU
+      KZUURLUFZUVCUUIUURMNZCJZHOZUURUVAPZPZUUIUURUVEYJJZMNZMNZYDJZUUTUVBUUNAHUV
+      AUHNUIUVAUCUJUNLUKZUVIUUTUUJUVAGFZUVBUVNOXIUUJUUSWEZUUTUUSUVOXIUUJUUSWHZU
+      URWFRZUUIABCUVAVSSUUTUUSUVNUVIOUVQUUIACUURWGRZWIUUTUVMUVLIJZIJZUVTKJZLUFZ
+      UWAUVLKJZUWBMNZCJZHOZUWBUWBUMUGNZPZPZUVIUUTDUVLYCUWJGYDWJYDVNXLUVLOZXPUWC
+      XNYBUWAUWIUWKXNUWAXOUWBLUWKXMUVTIXLUVLIWKZTZUWKXMUVTKUWLTZWLUWMUWKXTUWGXO
+      YAUWBUWHUWKXSUWFHUWKXRUWECUWKXQUWDXOUWBMXLUVLKWKUWNWMTWNUWNUWKXOUWBUMUGUW
+      NWOWPWPUUTUUJUVKGFZUVLGFUVPUUTUUSUVJGFZUWOUVQUUTGGYJWQZUVEGFZUWPUUTXIUWQX
+      IUUJUUSWSUUHRUUTUUJUUSUWRUVPUVQUUIUURWRSGGUVEYJWTSZUURUVJWRSZUUIUVKWRSUUT
+      UWJGFUWJWJFUUTUWJUVIGUUTUWJUVJUURLUFZUVJUVHPUVIUUTUWCUXAUWAUWIUVJUVHUUTUW
+      AUVJUWBUURLUUTUWAUVKIJZUVJUUTUVTUVKIUUTUUJUWOUVTUVKOUVPUWTUUIUVKXASZTUUTU
+      USUWPUXBUVJOUVQUWSUURUVJXASWIZUUTUWBUVKKJZUURUUTUVTUVKKUXCTUUTUUSUWPUXEUU
+      ROUVQUWSUURUVJXBSWIZWLUXDUUTUWGUVGUWBUWHUURUVAUUTUWFUVFHUUTUWEUVECUUTUWDU
+      UIUWBUURMUUTUUJUWOUWDUUIOUVPUWTUUIUVKXBSUXFWMTWNUXFUUTUWBUURUMUGUXFWOWPWP
+      UUTUXAUVDUVJUVHUVCUVHUUTUVJUVCUURUURLUUTUUJUUSUVJUVCOUVPUVQUUIABCUURVSSZU
+      UTUURXGZWLUXGUUTUVGUVGUURUVAUURUVAUUTUVFUVFHUUTUVEUVECUUTUUIUUIUURUURMUUT
+      UUIXGUXHWMTWNUXHUUTUURUURUMUGUXHWOWPWPWIZUUTUVNUVIGUVSUUTUVOUVNGFUVRUUIAC
+      UVAVLRXCXDUWJGXHRXEUXIWIWCXF $.
+  $}
+
+  ${
+    $( Recursion for the remainder modulo ` ( D + 1 ) ` :  the remainder of
+       ` ( K + 1 ) ` is zero after the remainder ` D ` , and the successor of
+       the remainder of ` K ` otherwise.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemmodsuc $p |- ( ( D e. NN0 /\ K e. NN0 ) -> ( ( K + 1 ) mod ( D + 1
+        ) ) = if ( ( K mod ( D + 1 ) ) = D , 0 , ( ( K mod ( D + 1 ) ) + 1 ) )
+        ) $=
+      ( cn0 wcel wa c1 caddc co cmo wceq cc0 simpr adantr eqtr4d nn0red syl2anc
+      cr syl clt wbr cif cmin simpl nn0cnd pncand wi crp cn nn0p1nn modm1p1mod0
+      nnrpd mpd iftrue wn cle wne modlt wb nn0zd zmodcl nn0leltp1 mpbird neqned
+      cz necomd ltlen mpbir2and breqtrrd modltm1p1mod syl3anc iffalse pm2.61dan
+      1cnd ) ACDZBCDZEZBAFGHZIHZAJZBFGHVQIHZVSKVRFGHZUAZJVPVSEZVTKWBWCVRVQFUBHZ
+      JZVTKJZWCVRAWDVPVSLZVPWDAJZVSVPAFVPAVNVOUCZUDVPVMUEZMNVPWEWFUFZVSVPBQDZVQ
+      UGDZWKVPBVNVOLZOZVPVQVPVNVQUHDZWIAUIRZUKZBVQUJPMULWCVSWBKJWGVSKWAUMRNVPVS
+      UNZEZVTWAWBWTWLWMVRWDSTVTWAJVPWLWSWOMVPWMWSWRMWTVRAWDSWTVRASTZVRAUOTZAVRU
+      PZWTXBVRVQSTZVPXDWSVPWLWMXDWOWRBVQUQPMVPXBXDURZWSVPVRCDZVNXEVPBVDDWPXFVPB
+      WNUSWQBVQUTPZWIVRAVAPMVBWTVRAWTVRAVPWSLZVCVEVPXAXBXCEURZWSVPVRQDAQDXIVPVR
+      XGOVPAWIOVRAVFPMVGVPWHWSWJMVHBVQVIVJWTWSWBWAJXHVSKWAVKRNVL $.
+  $}
+
+  ${
+    $( Recursion for the integer quotient by ` ( D + 1 ) ` :  it grows by
+       one exactly when the remainder of ` ( K + 1 ) ` is zero, by ~ fldivp1 .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemdivsuc $p |- ( ( D e. NN0 /\ K e. NN0 ) -> ( |_ ` ( ( K + 1 ) / (
+        D + 1 ) ) ) = ( if ( ( ( K + 1 ) mod ( D + 1 ) ) = 0 , 1 , 0 ) + ( |_ `
+        ( K / ( D + 1 ) ) ) ) ) $=
+      ( cn0 wcel wa c1 caddc co cdiv cfl cfv cmin cc0 wceq cif fldivnn0 syl2anc
+      syl nn0cnd cz cmo cn simpr peano2nn0 simpl nn0p1nn npcand cdvds wbr nn0zd
+      fldivp1 wb peano2zd dvdsval3 ifbid eqtrd oveq1d eqtr3d ) ACDZBCDZEZBFGHZA
+      FGHZIHJKZBVCIHJKZLHZVEGHVDVBVCUAHMNZFMOZVEGHVAVDVEVAVDVAVBCDZVCUBDZVDCDVA
+      UTVIUSUTUCZBUDRVAUSVJUSUTUEAUFRZVBVCPQSVAVEVAUTVJVECDVKVLBVCPQSUGVAVFVHVE
+      GVAVFVCVBUHUIZFMOZVHVABTDVJVFVNNVABVKUJZVLBVCUKQVAVMVGFMVAVJVBTDVMVGULVLV
+      ABVOUMVCVBUNQUOUPUQUR $.
+  $}
+
+  ${
+    $d m A $.
+    $d m K $.
+    $( Lemma for ~ primrecmod :  value of the remainder with swapped
+       arguments at a pair.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemmodval $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( ( m e. NN0 |-> ( (
+        NC2nd ` m ) mod ( ( NC1st ` m ) + 1 ) ) ) ` ( A NCPair K ) ) = ( K mod
+        ( A + 1 ) ) ) $=
+      ( cn0 wcel wa cncpair co cv cnc2nd cfv cnc1st c1 caddc cmo cmpt cvv fveq2
+      oveq1d oveq12d eqid wceq id ncpaircl syl ovex fvmptd3 nc2ndpair nc1stpair
+      a1i eqtrd ) ADECDEFZACGHZBDBIZJKZUNLKZMNHZOHZPZKUMJKZUMLKZMNHZOHZCAMNHZOH
+      ULBUMURVCDUSQUSUAUNUMUBZUOUTUQVBOUNUMJRVEUPVAMNUNUMLRSTULULUMDEULUCACUDUE
+      VCQEULUTVBOUFUJUGULUTCVBVDOACUHULVAAMNACUISTUK $.
+  $}
+
+  ${
+    $d m A $.
+    $d m K $.
+    $( Lemma for ~ primrecdiv :  value of the integer quotient with swapped
+       arguments at a pair.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemdivval $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( ( m e. NN0 |-> ( |_ `
+        ( ( NC2nd ` m ) / ( ( NC1st ` m ) + 1 ) ) ) ) ` ( A NCPair K ) ) = ( |_
+        ` ( K / ( A + 1 ) ) ) ) $=
+      ( cn0 wcel wa cncpair co cnc2nd cfv cnc1st c1 caddc cdiv cfl fveq2 oveq1d
+      cvv oveq12d fveq2d cmpt eqid wceq ncpaircl syl fvex a1i fvmptd3 nc2ndpair
+      cv id nc1stpair eqtrd ) ADECDEFZACGHZBDBUJZIJZUPKJZLMHZNHZOJZUAZJUOIJZUOK
+      JZLMHZNHZOJZCALMHZNHZOJUNBUOVAVGDVBRVBUBUPUOUCZUTVFOVJUQVCUSVENUPUOIPVJUR
+      VDLMUPUOKPQSTUNUNUODEUNUKACUDUEVGREUNVFOUFUGUHUNVFVIOUNVCCVEVHNACUIUNVDAL
+      MACULQSTUM $.
+  $}
+
+  ${
+    $d a k m x $.
+    $( Lemma for ~ primrecmod :  the remainder with swapped arguments is
+       primitive recursive, by primitive recursion ~ primrecmptrec with ~
+       prlemmodsuc .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemmodrec $p |- ( m e. NN0 |-> ( ( NC2nd ` m ) mod ( ( NC1st ` m ) +
+        1 ) ) ) e. PrimRec $=
+      ( vx cn0 cv cnc2nd cfv c1 caddc co cmpt cprimrec wcel wtru cc0 wceq ax-mp
+      a1i syl syl2anc cncpair vk va cnc1st cmo csn cxp primrec0 wa primrecmptid
+      cif primrecmpt2nd primrecmpt1st pm3.2i 0nn0 primrecmptconst primrecmptsuc
+      primrecmptifeq wf eqid cz nc2ndcl nn0zd nc1stcl nn0p1nn fmpti prlemmodval
+      cn zmodcl simpr crp nnrpd 0mod eqtrd c0ex fvconst2 eqtr4d w3a simp2 simp3
+      peano2nn0 prlemmodsuc cvv fveq2 fveq2d eqeq12d ifbieq2d ncpaircl ffvelcdm
+      oveq1d ovex fvmptd3 nc2ndpair nc1stpair eqidd 3eqtrd primrecmptrec mptru
+      ifex ) ACADZEFZWSUCFZGHIZUDIZJZKLMUACNUEUFZBCBDZEFZEFZXFUCFZOZNXHGHIZUJZJ
+      ZXDUBXEKLMUGQXMKLZMBCXHJKLZBCXIJKLZUHZBCNJKLZBCXKJKLZUHZUHXNXQXTXOXPBCXGJ
+      KLZXOBCXFJKLZYABUIZBXFUKPBXGUKPZYBXPYCBXFULPUMXRXSNCLZXRUNBNUOPXOXSYDBXHU
+      PPUMUMBXHXINXKUQPQCCXDURZMACCXCXDXDUSWSCLZWTUTLXBVGLZXCCLYGWTWSVAVBYGXACL
+      YHWSVCXAVDRWTXBVHSVEZQMUBDZCLZUHZYJNTIXDFZNYJXEFZYLYMNYJGHIZUDIZNYLYKYEYM
+      YPOMYKVIZYEYLUNQYJANVFSYLYOVJLYPNOYLYOYLYKYOVGLYQYJVDRVKYOVLRVMYLYKYNNOYQ
+      CNYJVNVORVPMYKUADZCLZVQZYJYRGHIZTIXDFZYRYOUDIZYJOZNUUCGHIZUJZYJYRYJYRTIZX
+      DFZTIZTIZXMFZYTUUBUUAYOUDIZUUFYTYKUUACLZUUBUULOMYKYSVRZYTYSUUMMYKYSVSZYRV
+      TRYJAUUAVFSYTYKYSUULUUFOUUNUUOYJYRWASVMYTUUKUUJEFZEFZUUJUCFZOZNUUQGHIZUJZ
+      UUHYJOZNUUHGHIZUJUUFYTBUUJXLUVACXMWBXMUSXFUUJOZXJUUSXKUUTNUVDXHUUQXIUURUV
+      DXGUUPEXFUUJEWCWDZXFUUJUCWCWEUVDXHUUQGHUVEWIWFYTYKUUICLZUUJCLUUNYTYSUUHCL
+      ZUVFUUOYTYFUUGCLZUVGYFYTYIQYTYKYSUVHUUNUUOYJYRWGSCCUUGXDWHSZYRUUHWGSZYJUU
+      IWGSUVAWBLYTUUSNUUTVNUUQGHWJWRQWKYTUUSUVBUUTUVCNYTUUQUUHUURYJYTUUQUUIEFZU
+      UHYTUUPUUIEYTYKUVFUUPUUIOUUNUVJYJUUIWLSWDYTYSUVGUVKUUHOUUOUVIYRUUHWLSVMZY
+      TYKUVFUURYJOUUNUVJYJUUIWMSWEYTUUQUUHGHUVLWIWFYTUVBUUDUVCUUENYTUUHUUCYJYJY
+      TYKYSUUHUUCOUUNUUOYJAYRVFSZYTYJWNWEYTUUHUUCGHUVMWIWFWOVPWPWQ $.
+  $}
+
+  ${
+    $d m n $.
+    $( The remainder ` ( a mod ( b + 1 ) ) ` is primitive recursive as a
+       function of the pair of ` a ` and ` b ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmod $p |- ( n e. NN0 |-> ( ( NC1st ` n ) mod ( ( NC2nd ` n ) + 1
+        ) ) ) e. PrimRec $=
+      ( vm cn0 cv cnc2nd cfv cnc1st cncpair co caddc cmpt cprimrec primrecmptid
+      c1 cmo wcel primrecmpt2nd ax-mp primrecmpt1st mp2an primrecmptco mpteq2ia
+      primrecmptpair prlemmodrec wceq nc2ndcl nc1stcl prlemmodval syl2anc mpbi
+      eleq1i ) ACADZEFZULGFZHIZBCBDZEFUPGFNJIOIKZFZKZLPZACUNUMNJIOIZKZLPACUOKLP
+      ZUQLPUTACUMKLPZACUNKLPZVCACULKLPZVDAMZAULQRVFVEVGAULSRAUMUNUCTBUDAUOUQUAT
+      USVBLACURVAULCPUMCPUNCPURVAUEULUFULUGUMBUNUHUIUBUKUJ $.
+  $}
+
+  ${
+    $d a k m x $.
+    $( Lemma for ~ primrecdiv :  the integer quotient with swapped arguments
+       is primitive recursive, by primitive recursion ~ primrecmptrec with ~
+       prlemdivsuc and ~ prlemmodrec .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemdivrec $p |- ( m e. NN0 |-> ( |_ ` ( ( NC2nd ` m ) / ( ( NC1st ` m
+        ) + 1 ) ) ) ) e. PrimRec $=
+      ( vx cn0 cnc2nd cfv cnc1st c1 caddc co cfl cmpt cprimrec wcel cc0 cncpair
+      wtru wceq ax-mp syl2anc fveq2d vk va cv cdiv csn cxp cmo cif primrec0 a1i
+      primrecmptid primrecmpt1st primrecmpt2nd primrecmptpair mp2an prlemmodrec
+      primrecmptsuc 1nn0 primrecmptconst 0nn0 primrecmptif0 mp3an primrecmptadd
+      primrecmptco wf cn nc2ndcl nc1stcl nn0p1nn syl fldivnn0 fmpti prlemdivval
+      eqid wa simpr nncnd nnne0d div0d cz flid eqtrdi eqtrd fvconst2 eqtr4d w3a
+      0z c0ex simp2 simp3 peano2nn0 prlemdivsuc cvv fveq2 oveq1d oveq12d eqeq1d
+      ifbid ncpaircl ovex fvmptd3 nc1stpair nc2ndpair prlemmodval primrecmptrec
+      ffvelcdm 3eqtrd mptru ) ACAUCZDEZXIFEZGHIZUDIJEZKZLMPUACNUEUFZBCBUCZFEZXP
+      DEZFEZGHIZOIZACXJXLUGIKZEZNQZGNUHZXRDEZHIZKZXNUBXOLMPUIUJYHLMZPBCYEKLMZBC
+      YFKLMZYIBCYCKLMZBCGKLMZBCNKLMZYJBCYAKLMZYBLMYLBCXQKLMZBCXTKLMZYOBCXPKLMZY
+      PBUKZBXPULRBCXSKLMZYQBCXRKLMZYTYRUUAYSBXPUMRZBXRULRBXSUQRBXQXTUNUOAUPBYAY
+      BVDUOGCMYMURBGUSRNCMZYNUTBNUSRBGNYCVAVBUUAYKUUBBXRUMRBYEYFVCUOUJCCXNVEZPA
+      CCXMXNXNVNXICMZXJCMXLVFMZXMCMXIVGUUEXKCMUUFXIVHXKVIVJXJXLVKSVLZUJPUBUCZCM
+      ZVOZUUHNOIXNEZNUUHXOEZUUJUUKNUUHGHIZUDIZJEZNUUJUUIUUCUUKUUOQPUUIVPZUUCUUJ
+      UTUJUUHANVMSUUJUUONJEZNUUJUUNNJUUJUUMUUJUUMUUJUUIUUMVFMUUPUUHVIVJZVQUUJUU
+      MUURVRVSTNVTMUUQNQWGNWARWBWCUUJUUIUULNQUUPCNUUHWHWDVJWEPUUIUAUCZCMZWFZUUH
+      UUSGHIZOIZXNEZUVBUUMUGIZNQZGNUHZUUSUUMUDIJEZHIZUUHUUSUUHUUSOIZXNEZOIZOIZY
+      HEZUVAUVDUVBUUMUDIJEZUVIUVAUUIUVBCMZUVDUVOQPUUIUUTWIZUVAUUTUVPPUUIUUTWJZU
+      USWKVJZUUHAUVBVMSUVAUUIUUTUVOUVIQUVQUVRUUHUUSWLSWCUVAUVNUVMFEZUVMDEZFEZGH
+      IZOIZYBEZNQZGNUHZUWADEZHIZUVCYBEZNQZGNUHZUVKHIUVIUVABUVMYGUWICYHWMYHVNXPU
+      VMQZYEUWGYFUWHHUWMYDUWFGNUWMYCUWENUWMYAUWDYBUWMXQUVTXTUWCOXPUVMFWNUWMXSUW
+      BGHUWMXRUWAFXPUVMDWNZTWOWPTWQWRUWMXRUWADUWNTWPUVAUUIUVLCMZUVMCMUVQUVAUUTU
+      VKCMZUWOUVRUVAUUDUVJCMZUWPUUDUVAUUGUJUVAUUIUUTUWQUVQUVRUUHUUSWSSCCUVJXNXF
+      SZUUSUVKWSSZUUHUVLWSSUWIWMMUVAUWGUWHHWTUJXAUVAUWGUWLUWHUVKHUVAUWFUWKGNUVA
+      UWEUWJNUVAUWDUVCYBUVAUVTUUHUWCUVBOUVAUUIUWOUVTUUHQUVQUWSUUHUVLXBSUVAUWBUU
+      SGHUVAUWBUVLFEZUUSUVAUWAUVLFUVAUUIUWOUWAUVLQUVQUWSUUHUVLXCSZTUVAUUTUWPUWT
+      UUSQUVRUWRUUSUVKXBSWCWOWPTWQWRUVAUWHUVLDEZUVKUVAUWAUVLDUXATUVAUUTUWPUXBUV
+      KQUVRUWRUUSUVKXCSWCWPUVAUWLUVGUVKUVHHUVAUWKUVFGNUVAUWJUVENUVAUUIUVPUWJUVE
+      QUVQUVSUUHAUVBXDSWQWRUVAUUIUUTUVKUVHQUVQUVRUUHAUUSVMSWPXGWEXEXH $.
+  $}
+
+  ${
+    $d m n $.
+    $( The integer quotient ` ( |_ `` ( a / ( b + 1 ) ) ) ` is primitive
+       recursive as a function of the pair of ` a ` and ` b ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrecdiv $p |- ( n e. NN0 |-> ( |_ ` ( ( NC1st ` n ) / ( ( NC2nd ` n
+        ) + 1 ) ) ) ) e. PrimRec $=
+      ( vm cn0 cv cnc2nd cfv cnc1st cncpair co c1 caddc cdiv cmpt cprimrec wcel
+      cfl primrecmptid primrecmpt2nd ax-mp mp2an primrecmpt1st prlemdivrec wceq
+      primrecmptpair primrecmptco nc2ndcl nc1stcl prlemdivval syl2anc mpteq2ia
+      eleq1i mpbi ) ACADZEFZUMGFZHIZBCBDZEFUQGFJKILIPFMZFZMZNOZACUOUNJKILIPFZMZ
+      NOACUPMNOZURNOVAACUNMNOZACUOMNOZVDACUMMNOZVEAQZAUMRSVGVFVHAUMUASAUNUOUDTB
+      UBAUPURUETUTVCNACUSVBUMCOUNCOUOCOUSVBUCUMUFUMUGUNBUOUHUIUJUKUL $.
+  $}
+
+  ${
+    $( Divisibility of ` a ` by ` ( b + 1 ) ` is primitive recursive as a
+       function of the pair of ` a ` and ` b ` , as a characteristic function
+       with value ` 0 ` for true and ` 1 ` for false.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrecdvds $p |- ( n e. NN0 |-> if ( ( ( NC2nd ` n ) + 1 ) || ( NC1st
+        ` n ) , 0 , 1 ) ) e. PrimRec $=
+      ( cn0 cv cnc1st cfv cnc2nd c1 caddc cmo cc0 wceq cmpt cprimrec wcel cdvds
+      co cif wbr primrecmptconst ax-mp primrecmod 0nn0 1nn0 primrecmptif0 mp3an
+      cn cz wb nc2ndcl nn0p1nn syl nc1stcl nn0zd dvdsval3 bicomd ifbid mpteq2ia
+      syl2anc eleq1i mpbi ) ABACZDEZVAFEZGHPZIPZJKZJGQZLZMNZABVDVBORZJGQZLZMNAB
+      VELMNABJLMNZABGLMNZVIAUAJBNVMUBAJSTGBNVNUCAGSTAJGVEUDUEVHVLMABVGVKVABNZVF
+      VJJGVOVJVFVOVDUFNZVBUGNVJVFUHVOVCBNVPVAUIVCUJUKVOVBVAULUMVDVBUNURUOUPUQUS
+      UT $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

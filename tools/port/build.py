@@ -65,7 +65,12 @@ for theorem in ALL:
     for line in theorem.get("dvlines", []):
         block.append(f"    {line}")
     for name, stmt in theorem["hyps"]:
-        block.append(f"    {label}.{name} $e {stmt} $.")
+        hyp = textwrap.wrap(
+            f"{label}.{name} $e {stmt} $.", 75, break_long_words=False,
+            break_on_hyphens=False
+        )
+        block.append("    " + hyp[0])
+        block.extend("      " + h for h in hyp[1:])
     block.append("    " + comment[0])
     block.extend("       " + c for c in comment[1:])
     stmt = textwrap.wrap(

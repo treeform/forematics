@@ -1925,6 +1925,83 @@ Ported in `agent_ulm.py` (anchor `ulmdm`).
 | `TendstoUniformlyOn.add` and differences | hard | Epsilon over two argument, about 60 steps. |
 | `tendstoUniformlyOn_singleton_iff_tendsto` | open | The forward direction is `ulmclm`. |
 
+## Subring spans and two-sided ideals (`Mathlib.Algebra.Ring.Subring.Basic`, `RingTheory.Ideal.Lattice`)
+
+Ported in `agent_subrg4.py` (anchor `rhmimasubrgint`). The smallest subring
+is `|^| ( SubRing ` R )`; the sup of two subrings is the span of the union.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Subring.closure_eq` | exists in a mathbox | `rgspnid` |
+| `Subring.closure_iUnion`, `closure_sUnion`, `closure_induction`, `map_sup`, `map_iSup` | hard | Indexed suprema, induction over the closure, image of a span. |
+| `Subring.map_le_iff_le_comap`, `map_map`, `comap_comap`, `map_inf`, `comap_inf` | exists | Generic image and preimage facts (`funimass3`, `imaco`, `imain`). |
+| intersection and sum of two two-sided ideals | ported as helpers | `2idlin`, `2idllsm` |
+| `Ideal.mul_le_inf`, `mul_sup`, `sup_mul` | blocked | The ideal product exists only in the `idlsrg` mathbox. |
+| `Subfield.closure_*` | blocked | No subfield span in the main part (`fldgensdrg` is in a mathbox). |
+
+## Functions restricted to sets (`Mathlib.Data.Set.Function`)
+
+Ported in `agent_injon.py` (anchor `fcofo`). InjOn is `Fun `' ( F |` A )`,
+MapsTo `( F " A ) C_ B`, SurjOn `B C_ ( F " A )`, BijOn
+`( F |` A ) : A -1-1-onto-> B`, EqOn `( F |` A ) = ( G |` A )`, LeftInvOn
+`( ( G o. F ) |` A ) = ( _I |` A )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `injOn_of_injective`, `InjOn.image_eq_image_iff`, `LeftInverse.injective`, `RightInverse.surjective`, `mapsTo_preimage` | exists | `funres11`, `f1imaeq`, `fcof1`, `fcofo`, `funimacnvss` |
+| `EqOn.symm`, `trans`, `*.congr`, `MapsTo.mono`, `union`, `inter`, `SurjOn.mono`, `union`, `RightInvOn.*` | covered | One or two steps of equality or subset lemmas, or the left-inverse forms with letters swapped. |
+| `eqOn_singleton`, `injOn_pair`, `InjOn.preimage_image_inter`, `InjOn.mem_image_iff`, `BijOn.union`, `BijOn.inter`, `BijOn.insert`, `LeftInvOn.comp` | open | 10 to 40 steps each. |
+| `invFunOn` lemmas, `SurjOn.exists_bijOn_subset` | blocked | No inverse-on-a-set construction in the main part. |
+
+## Words, third pass (`Mathlib.Data.List.Basic`, `Algebra.BigOperators.Group.List.Basic`)
+
+Ported in `agent_wrd3.py` (anchor `gsumpfxeqwrd`). Lean's `set`, `insertIdx`
+and `eraseIdx` are written as splices.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `getLast_append_singleton`, `getLast_replicate_succ`, `replicate_add`, `singleton_injective`, `append_right_injective`, `append_left_injective`, `mem_rotate`, `prod_inv`, `prod_zpow` | exists | `lswccats1`, `repswlsw`, `repswccat`, `s111`, `ccatlcan`, `ccatrcan`, `cshwrnid`, `gsuminv`, `gsummulgz` |
+| `List.prod_reverse` | naming | Declared in Lean core, not Mathlib. |
+| `prod_set'`, `replicate_right_inj'` | open | About 40 steps, or a case split on `N = 0`. |
+| `length_eq_four` | hard | Four-symbol word machinery. |
+| `prod_erase`, `alternatingProd_*`, `takeI_*`, `idxOf_*` | blocked | No such notions for words. |
+
+## Commutator elements, normal subgroups, index (`Mathlib.GroupTheory.Commutator.Basic`, `Algebra.Group.Subgroup.Basic`, `GroupTheory.Index`)
+
+Ported in `agent_conj2.py` (anchor `lagghmrn`). The commutator element is
+`( ( ( A .+ B ) .- A ) .- B )`; index theorems assume a finite quotient.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `normalizer_eq_top_iff`, `le_normalizer`, `center_le_normalizer`, `Normal.map`, `Normal.comap`, `normal_of_comm`, `Normal.conj_mem` | exists | `isnsg4`, `ssnmz`, `cntrnmz`, `ghmnsgima`, `ghmnsgpreima`, `ablnsg`, `nsgconj` |
+| `Subgroup.normalizer_empty`, `inf_normalizer_le_normalizer_inf`, `CommGroup.normalizer_eq_top` | open | Were blocked by long normalizer hypotheses; `build.py` now wraps `$e` lines. |
+| `isConj_*`, `Subgroup.commutator` lemmas, `relIndex*` | blocked | No `IsConj`, commutator subgroup or relative index in set.mm. |
+| `commutatorElement_mul_left_eq_conj_mul`, Hall-Witt identities, `index_eq_two_iff`, `index_inf_le`, `index_map*` | hard | Long rewriting or maps of quotients. |
+| `Subgroup.index_strictAnti`, `Subgroup.index_ker` | open | About 25 to 40 steps. |
+
+## Geometric sums and sums over half-open ranges (`Mathlib.Algebra.Ring.GeomSum`, `Algebra.BigOperators.Intervals`)
+
+Ported in `agent_geosum.py` (anchor `pwm1geoser`) and `agent_geosum2.py`
+(anchor `oexpneg`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `sum_range_succ_comm`, `sum_Ico_succ_top`, `sum_range_reflect`, `eq_sum_range_sub`, `sum_range_id_mul_two`, `sum_Ico_eq_sum_range`, `geom_sum_eq`, `geom_sum_mul`, `Commute.geom_sum₂_mul` | exists | `fsump1`, `fzosump1`, `fsumrev`, `telfsumo`, `arisum2`, `fsumshft`, `geoser`, `pwm1geoser`, `pwdif` |
+| `zero_geom_sum`, `neg_one_geom_sum`, two-variable `geom_sum₂` lemmas, `pow_sub_pow_dvd_pow_sub_pow`, `dvd_pow_sub_one_of_dvd`, `geom_sum_pos`, `geom_sum_lt`, `prod_Ico_consecutive` | open | Case splits, reindexing or sign analysis; 30 steps and more. |
+| `prod_Ico_eq_div`, `prod_range_succ_div_prod` | blocked | Division of products needs a commutative group. |
+
+## Compactness, third pass (`Mathlib.Topology.Compactness.Compact`, `LocallyCompact`, `Topology.Order.Compact`)
+
+Ported in `agent_cmp3.py` (anchor `txcmpb`) and `agent_cmp3r.py` (anchor
+`evth2`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `local_compact_nhds`, `IsOpen.locallyCompactSpace`, `IsClosed.locallyCompactSpace`, `isCompact_iUnion`, `IsCompact.exists_isMinOn`, `exists_isMaxOn`, `isCompact_Icc` | exists | `nllyi`, `nllyrest`, `cldllycmp`, `fiuncmp`, `evth2`, `evth`, `icccmp` |
+| `exists_compact_between`, `exists_compact_superset`, `Pi.locallyCompactSpace` | hard | Finite subcovers of neighborhoods, products of families. |
+| `IsCompact.isBounded` in ball form, `Homeomorph` preserving local compactness | open | Over 40 steps, or not checked. |
+| `IsCompact.exists_isGLB`, `exists_isLUB` | blocked | No `IsLUB` predicate; content is in `recmpsup`, `recmpinf`. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

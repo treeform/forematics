@@ -1338699,4 +1338699,5455 @@ $)
 $( (End of Boris Shminke's mathbox.) $)
 $( End $[ set-mbox-bsh.mm $] $)
 
+$( Begin $[ set-mbox-jj.mm $] $)
+$( Skip $[ set-main.mm $] $)
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Mathbox for Jerry James
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  Selected results from the geometry and Tarski branches of Jerry
+  James's set.mm.  These proofs use the notation and foundations of the
+  main library.  A label quoted from the source refers to an application
+  in the original branch.
+
+$)
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Auxiliary logic
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    3imtr1i.1 $e |- ( ph -> ps ) $.
+    3imtr1i.2 $e |- ( ph <-> ch ) $.
+    3imtr1i.3 $e |- ( th <-> ps ) $.
+    $( A mixed syllogism inference, useful for removing a definition from both
+       sides of an implication.  (Contributed by JJ, 19-Oct-2016.) $)
+    3imtr1i $p |- ( ch -> th ) $=
+      ( sylbir sylibr ) CBDCABFEHGI $.
+  $}
+
+  ${
+    3imtr2i.1 $e |- ( ph -> ps ) $.
+    3imtr2i.2 $e |- ( ch <-> ph ) $.
+    3imtr2i.3 $e |- ( ps <-> th ) $.
+    $( A mixed syllogism inference, useful for removing a definition from both
+       sides of an implication.  (Contributed by JJ, 19-Oct-2016.) $)
+    3imtr2i $p |- ( ch -> th ) $=
+      ( sylbi sylib ) CBDCABFEHGI $.
+  $}
+
+  ${
+    3imtr1d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    3imtr1d.2 $e |- ( ph -> ( ps <-> th ) ) $.
+    3imtr1d.3 $e |- ( ph -> ( ta <-> ch ) ) $.
+    $( A mixed syllogism inference, useful for removing a definition from both
+       sides of an implication.  (Contributed by JJ, 19-Oct-2016.) $)
+    3imtr1d $p |- ( ph -> ( th -> ta ) ) $=
+      ( sylibrd sylbird ) ADBEGABCEFHIJ $.
+  $}
+
+  ${
+    3imtr2d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    3imtr2d.2 $e |- ( ph -> ( th <-> ps ) ) $.
+    3imtr2d.3 $e |- ( ph -> ( ch <-> ta ) ) $.
+    $( A mixed syllogism inference, useful for removing a definition from both
+       sides of an implication.  (Contributed by JJ, 19-Oct-2016.) $)
+    3imtr2d $p |- ( ph -> ( th -> ta ) ) $=
+      ( sylibd sylbid ) ADBEGABCEFHIJ $.
+  $}
+
+  ${
+    3imtr1g.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    3imtr1g.2 $e |- ( ps <-> th ) $.
+    3imtr1g.3 $e |- ( ta <-> ch ) $.
+    $( A mixed syllogism inference, useful for removing a definition from both
+       sides of an implication.  (Contributed by JJ, 19-Oct-2016.) $)
+    3imtr1g $p |- ( ph -> ( th -> ta ) ) $=
+      ( biimtrrid imbitrrdi ) ADCEDBACGFIHJ $.
+  $}
+
+  ${
+    3imtr2g.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    3imtr2g.2 $e |- ( th <-> ps ) $.
+    3imtr2g.3 $e |- ( ch <-> ta ) $.
+    $( A mixed syllogism inference, useful for removing a definition from both
+       sides of an implication.  (Contributed by JJ, 19-Oct-2016.) $)
+    3imtr2g $p |- ( ph -> ( th -> ta ) ) $=
+      ( biimtrid imbitrdi ) ADCEDBACGFIHJ $.
+  $}
+
+  ${
+    3adant1d.1 $e |- ( ph -> ( ( ps /\ ch ) -> th ) ) $.
+    $( Deduction adding a conjunct to an antecedent.  (Contributed by JJ,
+       24-Apr-2017.) $)
+    3adant1d $p |- ( ph -> ( ( ta /\ ps /\ ch ) -> th ) ) $=
+      ( w3a wa 3simpc syl5 ) EBCGBCHADEBCIFJ $.
+  $}
+
+  ${
+    3adant2d.1 $e |- ( ph -> ( ( ps /\ ch ) -> th ) ) $.
+    $( Deduction adding a conjunct to an antecedent.  (Contributed by JJ,
+       24-Apr-2017.) $)
+    3adant2d $p |- ( ph -> ( ( ps /\ ta /\ ch ) -> th ) ) $=
+      ( w3a wa 3simpb syl5 ) BECGBCHADBECIFJ $.
+  $}
+
+  ${
+    3adant3d.1 $e |- ( ph -> ( ( ps /\ ch ) -> th ) ) $.
+    $( Deduction adding a conjunct to an antecedent.  (Contributed by JJ,
+       24-Apr-2017.) $)
+    3adant3d $p |- ( ph -> ( ( ps /\ ch /\ ta ) -> th ) ) $=
+      ( w3a wa 3simpa syl5 ) BCEGBCHADBCEIFJ $.
+  $}
+
+  ${
+    3ad2ant1d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction adding conjuncts to an antecedent.  (Contributed by JJ,
+       24-Apr-2017.) $)
+    3ad2ant1d $p |- ( ph -> ( ( ps /\ th /\ ta ) -> ch ) ) $=
+      ( w3a simp1 syl5 ) BDEGBACBDEHFI $.
+  $}
+
+  ${
+    3ad2ant2d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction adding conjuncts to an antecedent.  (Contributed by JJ,
+       24-Apr-2017.) $)
+    3ad2ant2d $p |- ( ph -> ( ( th /\ ps /\ ta ) -> ch ) ) $=
+      ( w3a simp2 syl5 ) DBEGBACDBEHFI $.
+  $}
+
+  ${
+    3ad2ant3d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction adding conjuncts to an antecedent.  (Contributed by JJ,
+       24-Apr-2017.) $)
+    3ad2ant3d $p |- ( ph -> ( ( th /\ ta /\ ps ) -> ch ) ) $=
+      ( w3a simp3 syl5 ) DEBGBACDEBHFI $.
+  $}
+
+  ${
+    3orim123i.1 $e |- ( ph -> ps ) $.
+    3orim123i.2 $e |- ( ch -> th ) $.
+    3orim123i.3 $e |- ( ta -> et ) $.
+    $( Join antecedents and consequents with disjunction.  (Contributed by JJ,
+       27-Apr-2017.) $)
+    3orim123i $p |- ( ( ph \/ ch \/ ta ) -> ( ps \/ th \/ et ) ) $=
+      ( wo w3o orim12i df-3or 3imtr4i ) ACJZEJBDJZFJACEKBDFKOPEFABCDGHLILACEMBD
+      FMN $.
+  $}
+
+  ${
+    3anim12i.1 $e |- ( ph -> ps ) $.
+    3anim12i.2 $e |- ( ch -> th ) $.
+    $( Add a conjunct to antecedent and consequent.  (Contributed by JJ,
+       14-Mar-2017.) $)
+    3anim12i $p |- ( ( ph /\ ch /\ ta ) -> ( ps /\ th /\ ta ) ) $=
+      ( id 3anim123i ) ABCDEEFGEHI $.
+  $}
+
+  ${
+    3anim13i.1 $e |- ( ph -> ps ) $.
+    3anim13i.2 $e |- ( ch -> th ) $.
+    $( Add a conjunct to antecedent and consequent.  (Contributed by JJ,
+       14-Mar-2017.) $)
+    3anim13i $p |- ( ( ph /\ ta /\ ch ) -> ( ps /\ ta /\ th ) ) $=
+      ( id 3anim123i ) ABEECDFEHGI $.
+  $}
+
+  ${
+    3anim23i.1 $e |- ( ph -> ps ) $.
+    3anim23i.2 $e |- ( ch -> th ) $.
+    $( Add a conjunct to antecedent and consequent.  (Contributed by JJ,
+       14-Mar-2017.) $)
+    3anim23i $p |- ( ( ta /\ ph /\ ch ) -> ( ta /\ ps /\ th ) ) $=
+      ( id 3anim123i ) EEABCDEHFGI $.
+  $}
+
+  ${
+    3orim12i.1 $e |- ( ph -> ps ) $.
+    3orim12i.2 $e |- ( ch -> th ) $.
+    $( Add a disjunct to antecedent and consequent.  (Contributed by JJ,
+       27-Apr-2017.) $)
+    3orim12i $p |- ( ( ph \/ ch \/ ta ) -> ( ps \/ th \/ ta ) ) $=
+      ( id 3orim123i ) ABCDEEFGEHI $.
+  $}
+
+  ${
+    3orim13i.1 $e |- ( ph -> ps ) $.
+    3orim13i.2 $e |- ( ch -> th ) $.
+    $( Add a disjunct to antecedent and consequent.  (Contributed by JJ,
+       27-Apr-2017.) $)
+    3orim13i $p |- ( ( ph \/ ta \/ ch ) -> ( ps \/ ta \/ th ) ) $=
+      ( id 3orim123i ) ABEECDFEHGI $.
+  $}
+
+  ${
+    3orim23i.1 $e |- ( ph -> ps ) $.
+    3orim23i.2 $e |- ( ch -> th ) $.
+    $( Add a disjunct to antecedent and consequent.  (Contributed by JJ,
+       27-Apr-2017.) $)
+    3orim23i $p |- ( ( ta \/ ph \/ ch ) -> ( ta \/ ps \/ th ) ) $=
+      ( id 3orim123i ) EEABCDEHFGI $.
+  $}
+
+  ${
+    3orim1i.1 $e |- ( ph -> ps ) $.
+    $( Add two disjuncts to antecedent and consequent.  (Contributed by JJ,
+       27-Apr-2017.) $)
+    3orim1i $p |- ( ( ph \/ ch \/ th ) -> ( ps \/ ch \/ th ) ) $=
+      ( id 3orim12i ) ABCCDECFG $.
+  $}
+
+  ${
+    3orim2i.1 $e |- ( ph -> ps ) $.
+    $( Add two disjuncts to antecedent and consequent.  (Contributed by JJ,
+       27-Apr-2017.) $)
+    3orim2i $p |- ( ( ch \/ ph \/ th ) -> ( ch \/ ps \/ th ) ) $=
+      ( id 3orim23i ) ABDDCEDFG $.
+  $}
+
+  ${
+    3orim3i.1 $e |- ( ph -> ps ) $.
+    $( Add two disjuncts to antecedent and consequent.  (Contributed by JJ,
+       27-Apr-2017.) $)
+    3orim3i $p |- ( ( ch \/ th \/ ph ) -> ( ch \/ th \/ ps ) ) $=
+      ( id 3orim13i ) CCABDCFEG $.
+  $}
+
+  ${
+    3anim12an.1 $e |- ( ( ph /\ ch ) -> ( ps /\ th ) ) $.
+    $( Add a conjunct to antecedent and consequent.  (Contributed by JJ,
+       14-Mar-2017.) $)
+    3anim12an $p |- ( ( ph /\ ch /\ ta ) -> ( ps /\ th /\ ta ) ) $=
+      ( wa w3a anim1i df-3an 3imtr4i ) ACGZEGBDGZEGACEHBDEHLMEFIACEJBDEJK $.
+  $}
+
+  ${
+    3anim13an.1 $e |- ( ( ph /\ ch ) -> ( ps /\ th ) ) $.
+    $( Add a conjunct to antecedent and consequent.  (Contributed by JJ,
+       14-Mar-2017.) $)
+    3anim13an $p |- ( ( ph /\ ta /\ ch ) -> ( ps /\ ta /\ th ) ) $=
+      ( wa w3a anim1i 3anan32 3imtr4i ) ACGZEGBDGZEGAECHBEDHLMEFIAECJBEDJK $.
+  $}
+
+  ${
+    3anim23an.1 $e |- ( ( ph /\ ch ) -> ( ps /\ th ) ) $.
+    $( Add a conjunct to antecedent and consequent.  (Contributed by JJ,
+       14-Mar-2017.) $)
+    3anim23an $p |- ( ( ta /\ ph /\ ch ) -> ( ta /\ ps /\ th ) ) $=
+      ( wa w3a anim2i 3anass 3imtr4i ) EACGZGEBDGZGEACHEBDHLMEFIEACJEBDJK $.
+  $}
+
+  ${
+    3anim123dan.1 $e |- ( ( ph /\ ps ) -> ch ) $.
+    3anim123dan.2 $e |- ( ( ph /\ th ) -> ta ) $.
+    3anim123dan.3 $e |- ( ( ph /\ et ) -> ze ) $.
+    $( Conjoin antecedents and consequents in a deduction.  (Contributed by JJ,
+       14-Mar-2017.) $)
+    3anim123dan $p |- ( ( ph /\ ( ps /\ th /\ et ) ) -> ( ch /\ ta /\ ze ) ) $=
+      ( w3a wa 3ad2antr1 3ad2antr2 3ad2antr3 3jca ) ABDFKLCEGADBCFHMABDEFINABFG
+      DJOP $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Sets and classes
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    3orbi12d.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    3orbi12d.2 $e |- ( ph -> ( th <-> ta ) ) $.
+    $( Deduction conjoining and adding a disjunct to equivalences.
+       (Contributed by JJ, 14-Sep-2016.) $)
+    3orbi12d $p |- ( ph -> ( ( ps \/ th \/ et ) <-> ( ch \/ ta \/ et ) ) ) $=
+      ( biidd 3orbi123d ) ABCDEFFGHAFIJ $.
+  $}
+
+  ${
+    3orbi13d.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    3orbi13d.2 $e |- ( ph -> ( th <-> ta ) ) $.
+    $( Deduction conjoining and adding a disjunct to equivalences.
+       (Contributed by JJ, 14-Sep-2016.) $)
+    3orbi13d $p |- ( ph -> ( ( ps \/ et \/ th ) <-> ( ch \/ et \/ ta ) ) ) $=
+      ( biidd 3orbi123d ) ABCFFDEGAFIHJ $.
+  $}
+
+  ${
+    3orbi23d.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    3orbi23d.2 $e |- ( ph -> ( th <-> ta ) ) $.
+    $( Deduction conjoining and adding a disjunct to equivalences.
+       (Contributed by JJ, 14-Sep-2016.) $)
+    3orbi23d $p |- ( ph -> ( ( et \/ ps \/ th ) <-> ( et \/ ch \/ ta ) ) ) $=
+      ( biidd 3orbi123d ) AFFBCDEAFIGHJ $.
+  $}
+
+  ${
+    3orbi1d.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Deduction adding disjuncts to an equivalence.  (Contributed by JJ,
+       14-Sep-2016.) $)
+    3orbi1d $p |- ( ph -> ( ( ps \/ th \/ ta ) <-> ( ch \/ th \/ ta ) ) ) $=
+      ( biidd 3orbi12d ) ABCDDEFADGH $.
+  $}
+
+  ${
+    3orbi2d.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Deduction adding disjuncts to an equivalence.  (Contributed by JJ,
+       14-Sep-2016.) $)
+    3orbi2d $p |- ( ph -> ( ( th \/ ps \/ ta ) <-> ( th \/ ch \/ ta ) ) ) $=
+      ( biidd 3orbi12d ) ADDBCEADGFH $.
+  $}
+
+  ${
+    3orbi3d.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Deduction adding disjuncts to an equivalence.  (Contributed by JJ,
+       14-Sep-2016.) $)
+    3orbi3d $p |- ( ph -> ( ( th \/ ta \/ ps ) <-> ( th \/ ta \/ ch ) ) ) $=
+      ( biidd 3orbi13d ) ADDBCEADGFH $.
+  $}
+
+  ${
+    3anim12d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    3anim12d.2 $e |- ( ph -> ( th -> ta ) ) $.
+    $( Deduction conjoining and adding a conjunct to form implication of
+       conjunctions.  (Contributed by JJ, 14-Sep-2016.) $)
+    3anim12d $p |- ( ph -> ( ( ps /\ th /\ et ) -> ( ch /\ ta /\ et ) ) ) $=
+      ( idd 3anim123d ) ABCDEFFGHAFIJ $.
+  $}
+
+  ${
+    3anim13d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    3anim13d.2 $e |- ( ph -> ( th -> ta ) ) $.
+    $( Deduction conjoining and adding a conjunct to form implication of
+       conjunctions.  (Contributed by JJ, 14-Sep-2016.) $)
+    3anim13d $p |- ( ph -> ( ( ps /\ et /\ th ) -> ( ch /\ et /\ ta ) ) ) $=
+      ( idd 3anim123d ) ABCFFDEGAFIHJ $.
+  $}
+
+  ${
+    3anim23d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    3anim23d.2 $e |- ( ph -> ( th -> ta ) ) $.
+    $( Deduction conjoining and adding a conjunct to form implication of
+       conjunctions.  (Contributed by JJ, 14-Sep-2016.) $)
+    3anim23d $p |- ( ph -> ( ( et /\ ps /\ th ) -> ( et /\ ch /\ ta ) ) ) $=
+      ( idd 3anim123d ) AFFBCDEAFIGHJ $.
+  $}
+
+  ${
+    3anim1d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction adding conjuncts to form implication of conjunctions.
+       (Contributed by JJ, 14-Sep-2016.) $)
+    3anim1d $p |- ( ph -> ( ( ps /\ th /\ ta ) -> ( ch /\ th /\ ta ) ) ) $=
+      ( idd 3anim12d ) ABCDDEFADGH $.
+  $}
+
+  ${
+    3anim2d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction adding conjuncts to form implication of conjunctions.
+       (Contributed by JJ, 14-Sep-2016.) $)
+    3anim2d $p |- ( ph -> ( ( th /\ ps /\ ta ) -> ( th /\ ch /\ ta ) ) ) $=
+      ( idd 3anim12d ) ADDBCEADGFH $.
+  $}
+
+  ${
+    3anim3d.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction adding conjuncts to form implication of conjunctions.
+       (Contributed by JJ, 14-Sep-2016.) $)
+    3anim3d $p |- ( ph -> ( ( th /\ ta /\ ps ) -> ( th /\ ta /\ ch ) ) ) $=
+      ( idd 3anim13d ) ADDBCEADGFH $.
+  $}
+
+  ${
+    3andisjd.1 $e |- ( ph -> ( ps -> ( ( ch /\ th ) \/ ( ta /\ et ) ) ) ) $.
+    $( Add a third conjunct to each of two disjuncts.  (Contributed by JJ,
+       15-Feb-2017.) $)
+    3andisjd $p |- ( ph -> ( ps -> ( ( ps /\ ch /\ th ) \/ ( ps /\ ta /\ et ) )
+        ) ) $=
+      ( w3a wo wa ancld imp andi sylib 3anass orbi12i sylibr ex ) ABBCDHZBEFHZI
+      ZABJZBCDJZJZBEFJZJZIZUAUBBUCUEIZJZUGABUIABUHGKLBUCUEMNSUDTUFBCDOBEFOPQR
+      $.
+  $}
+
+  $( Split ph with ps.  Contrast ~ pm4.42 .  (Contributed by JJ, 16-Jun-2016.)
+     $)
+  anxor $p |- ( ph <-> ( ( ph /\ ps ) \/_ ( ph /\ -. ps ) ) ) $=
+    ( wn wb wa wxo xordi pm5.19 biantru df-xor 3bitr4i ) ABBCZDCZEABEZALEZDCANO
+    FABLGMABHINOJK $.
+
+  $( Construct exclusive or from two implications.  (Contributed by JJ,
+     22-Mar-2017.) $)
+  xorim $p |- ( ( ( ph -> -. ps ) /\ ( -. ph -> ps ) ) -> ( ph \/_ ps ) ) $=
+    ( wn wi wa wxo con1 anim2i wb df-xor xor3 dfbi2 3bitri sylibr ) ABCZDZACBDZ
+    EPOADZEZABFZQRPABGHTABICAOISABJABKAOLMN $.
+
+  ${
+    xorimd.1 $e |- ( ph -> ( ps -> -. ch ) ) $.
+    xorimd.2 $e |- ( ph -> ( -. ps -> ch ) ) $.
+    $( Deduce exclusive or from two implications.  (Contributed by JJ,
+       22-Mar-2017.) $)
+    xorimd $p |- ( ph -> ( ps \/_ ch ) ) $=
+      ( wn wi wxo xorim syl2anc ) ABCFGBFCGBCHDEBCIJ $.
+  $}
+
+  ${
+    xorim2.1 $e |- ( ph -> ( ( th -> ta ) -> ( ps -> ch ) ) ) $.
+    xorim2.2 $e |- ( ph -> ( ( ta -> th ) -> ( ch -> ps ) ) ) $.
+    $( Infer one exclusive or from another.  Note the reversed order of the
+       implications.  (Contributed by JJ, 26-Jul-2018.) $)
+    xorim2 $p |- ( ph -> ( ( ps \/_ ch ) -> ( th \/_ ta ) ) ) $=
+      ( wb wn wxo wi impbi biimp imim1i biimpr imim3i syl2im sylc con3d df-xor
+      3imtr4g ) ABCHZIDEHZIBCJDEJAUCUBADEKBCKKEDKCBKKUCUBKFGDEKZBCKZKDEHZUEKEDK
+      ZCBKZKUFUHKUFBCHZKUFUDUEDEMNUFUGUHDEONUEUHUIUFBCLPQRSBCTDETUA $.
+  $}
+
+  ${
+    xorbi2i.1 $e |- ( ph <-> ps ) $.
+    $( Inference adding a left exclusive disjunct to both sides of a logical
+       equivalence.  (Contributed by JJ, 17-Jun-2016.) $)
+    xorbi2i $p |- ( ( ch \/_ ph ) <-> ( ch \/_ ps ) ) $=
+      ( wb wn wxo bibi2i notbii df-xor 3bitr4i ) CAEZFCBEZFCAGCBGLMABCDHICAJCBJ
+      K $.
+  $}
+
+  ${
+    xorbi1i.1 $e |- ( ph <-> ps ) $.
+    $( Inference adding a right exclusive disjunct to both sides of a logical
+       equivalence.  (Contributed by JJ, 17-Jun-2016.) $)
+    xorbi1i $p |- ( ( ph \/_ ch ) <-> ( ps \/_ ch ) ) $=
+      ( wb wn wxo bibi1i notbii df-xor 3bitr4i ) ACEZFBCEZFACGBCGLMABCDHIACJBCJ
+      K $.
+  $}
+
+  ${
+    gen3.1 $e |- ph $.
+    $( Generalization applied thrice.  (Contributed by JJ, 23-Feb-2018.) $)
+    gen3 $p |- A. x A. y A. z ph $=
+      ( wal ax-gen gen2 ) ADFBCADEGH $.
+  $}
+
+  ${
+    $d ph x $.  $d ph y $.  $d ph z $.
+    3albidv.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building rule for 3 universal quantifiers (deduction rule).
+       (Contributed by JJ, 10-Oct-2017.) $)
+    3albidv $p |- ( ph -> ( A. x A. y A. z ps <-> A. x A. y A. z ch ) ) $=
+      ( wal albidv 2albidv ) ABFHCFHDEABCFGIJ $.
+  $}
+
+  ${
+    $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    4albidv.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building rule for 4 universal quantifiers (deduction rule).
+       (Contributed by JJ, 10-Oct-2017.) $)
+    4albidv $p |- ( ph -> ( A. x A. y A. z A. w ps <-> A. x A. y A. z A. w ch )
+        ) $=
+      ( wal 2albidv ) ABGIFICGIFIDEABCFGHJJ $.
+  $}
+
+  ${
+    $d ch x $.  $d ch y $.  $d ch z $.  $d ph x $.  $d ph y $.  $d ph z $.
+    exlimdvvv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.23 of [Margaris] p. 90.  (Contributed by JJ,
+       29-Sep-2017.) $)
+    exlimdvvv $p |- ( ph -> ( E. x E. y E. z ps -> ch ) ) $=
+      ( wex exlimdv exlimdvv ) ABFHCDEABCFGIJ $.
+  $}
+
+  ${
+    2alrimi.1 $e |- F/ x ph $.
+    2alrimi.2 $e |- F/ y ph $.
+    2alrimi.3 $e |- ( ph -> ps ) $.
+    $( Inference from Theorem 19.21 of [Margaris] p. 90.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    2alrimi $p |- ( ph -> A. x A. y ps ) $=
+      ( wal alrimi ) ABDHCEABDFGII $.
+  $}
+
+  ${
+    2alimd.1 $e |- F/ x ph $.
+    2alimd.2 $e |- F/ y ph $.
+    2alimd.3 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    2alimd $p |- ( ph -> ( A. x A. y ps -> A. x A. y ch ) ) $=
+      ( wal alimd ) ABEICEIDFABCEGHJJ $.
+  $}
+
+  ${
+    2eximd.1 $e |- F/ x ph $.
+    2eximd.2 $e |- F/ y ph $.
+    2eximd.3 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    2eximd $p |- ( ph -> ( E. x E. y ps -> E. x E. y ch ) ) $=
+      ( wex eximd ) ABEICEIDFABCEGHJJ $.
+  $}
+
+  ${
+    2exlimi.1 $e |- F/ x ps $.
+    2exlimi.2 $e |- ( ph -> ps ) $.
+    2exlimi.3 $e |- F/ y ps $.
+    $( Inference from Theorem 19.23 of [Margaris] p. 90.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    2exlimi $p |- ( E. x E. y ph -> ps ) $=
+      ( wex exlimi ) ADHBCEABDGFII $.
+  $}
+
+  ${
+    2exlimd.1 $e |- F/ x ph $.
+    2exlimd.2 $e |- F/ x ch $.
+    2exlimd.3 $e |- ( ph -> ( ps -> ch ) ) $.
+    2exlimd.4 $e |- F/ y ph $.
+    2exlimd.5 $e |- F/ y ch $.
+    $( Deduction from Theorem 19.23 of [Margaris] p. 90.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    2exlimd $p |- ( ph -> ( E. x E. y ps -> ch ) ) $=
+      ( wex exlimd ) ABEKCDFGABCEIJHLL $.
+  $}
+
+  ${
+    3exlimd.1 $e |- F/ x ph $.
+    3exlimd.2 $e |- F/ x ch $.
+    3exlimd.3 $e |- ( ph -> ( ps -> ch ) ) $.
+    3exlimd.4 $e |- F/ y ph $.
+    3exlimd.5 $e |- F/ y ch $.
+    3exlimd.6 $e |- F/ z ph $.
+    3exlimd.7 $e |- F/ z ch $.
+    $( Deduction from Theorem 19.23 of [Margaris] p. 90.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    3exlimd $p |- ( ph -> ( E. x E. y E. z ps -> ch ) ) $=
+      ( wex exlimd 2exlimd ) ABFNCDEGHABCFLMIOJKP $.
+  $}
+
+  ${
+    $d ps x $.
+    nfanl.1 $e |- F/ x ph $.
+    $( If ` x ` is not free in ` ph ` and ` ps ` , it is not free in ` ( ph /\
+       ps ) ` .  (Contributed by JJ, 10-Aug-2018.) $)
+    nfanl $p |- F/ x ( ph /\ ps ) $=
+      ( nfv nfan ) ABCDBCEF $.
+  $}
+
+  ${
+    $d ps x $.
+    nfanr.1 $e |- F/ x ph $.
+    $( If ` x ` is not free in ` ph ` and ` ps ` , it is not free in ` ( ph /\
+       ps ) ` .  (Contributed by JJ, 10-Aug-2018.) $)
+    nfanr $p |- F/ x ( ps /\ ph ) $=
+      ( nfv nfan ) BACBCEDF $.
+  $}
+
+  ${
+    ala2d.1 $e |- F/ x ps $.
+    ala2d.2 $e |- ( ph -> ( ps -> ( A. x ch -> A. x th ) ) ) $.
+    $( Quantified counterpart of ~ a2d .  (Contributed by JJ, 3-Nov-2016.) $)
+    ala2d $p |- ( ph -> ( A. x ( ps -> ch ) -> A. x ( ps -> th ) ) ) $=
+      ( wal wi a2d 19.21 3imtr4g ) ABCEHZIBDEHZIBCIEHBDIEHABMNGJBCEFKBDEFKL $.
+  $}
+
+  ${
+    $d ps x $.
+    ala2dv.1 $e |- ( ph -> ( ps -> ( A. x ch -> A. x th ) ) ) $.
+    $( Quantified counterpart of ~ a2d .  (Contributed by JJ, 3-Nov-2016.) $)
+    ala2dv $p |- ( ph -> ( A. x ( ps -> ch ) -> A. x ( ps -> th ) ) ) $=
+      ( nfv ala2d ) ABCDEBEGFH $.
+  $}
+
+  $( Equality theorem for inequality.  (Contributed by JJ, 15-Feb-2017.) $)
+  neeq12 $p |- ( ( A = B /\ C = D ) -> ( A =/= C <-> B =/= D ) ) $=
+    ( wceq wne neeq1 neeq2 sylan9bb ) ABEACFBCFCDEBDFABCGCDBHI $.
+
+  $( A De Morgan's law for inequality.  (Contributed by JJ, 10-Aug-2018.) $)
+  ne3orian $p |- ( ( A =/= B \/ C =/= D \/ E =/= F ) <-> -. ( A = B /\ C = D /\
+      E = F ) ) $=
+    ( wne w3o wn w3a wceq 3oran nne 3anbi123i xchbinx ) ABGZCDGZEFGZHPIZQIZRIZJ
+    ABKZCDKZEFKZJPQRLSUBTUCUAUDABMCDMEFMNO $.
+
+  ${
+    neld.1 $e |- ( ph -> A e/ B ) $.
+    $( Deduction eliminating negated membership definition.  (Contributed by
+       JJ, 26-Jan-2018.) $)
+    neld $p |- ( ph -> -. A e. B ) $=
+      ( wnel wcel wn df-nel sylib ) ABCEBCFGDBCHI $.
+  $}
+
+  ${
+    neldr.1 $e |- ( ph -> -. A e. B ) $.
+    $( If one class is not an element of another, then the first is a nonmember
+       of the second.  Converse of ~ neld .  One-way deduction form of ~ df-nel
+       .  (Contributed by JJ, 29-Jan-2018.) $)
+    neldr $p |- ( ph -> A e/ B ) $=
+      ( wcel wn wnel df-nel sylibr ) ABCEFBCGDBCHI $.
+  $}
+
+  $( Equality theorem for negated membership.  (Contributed by JJ,
+     28-Mar-2017.) $)
+  neleq12 $p |- ( ( A = B /\ C = D ) -> ( A e/ C <-> B e/ D ) ) $=
+    ( wceq wnel neleq1 neleq2 sylan9bb ) ABEACFBCFCDEBDFABCGCDBHI $.
+
+  ${
+    neleq1i.1 $e |- A = B $.
+    $( Equality inference for negated membership.  (Contributed by JJ,
+       25-Jul-2017.) $)
+    neleq1i $p |- ( A e/ C <-> B e/ C ) $=
+      ( wceq wnel wb neleq1 ax-mp ) ABEACFBCFGDABCHI $.
+  $}
+
+  ${
+    neleq2i.1 $e |- A = B $.
+    $( Equality inference for negated membership.  (Contributed by JJ,
+       25-Jul-2017.) $)
+    neleq2i $p |- ( C e/ A <-> C e/ B ) $=
+      ( wceq wnel wb neleq2 ax-mp ) ABECAFCBFGDABCHI $.
+  $}
+
+  ${
+    neleq12i.1 $e |- A = B $.
+    neleq12i.2 $e |- C = D $.
+    $( Equality inference for negated membership.  (Contributed by JJ,
+       25-Jul-2017.) $)
+    neleq12i $p |- ( A e/ C <-> B e/ D ) $=
+      ( wnel neleq2i neleq1i bitri ) ACGADGBDGCDAFHABDEIJ $.
+  $}
+
+  ${
+    neleq1d.1 $e |- ( ph -> A = B ) $.
+    $( Equality deduction for negated membership.  (Contributed by JJ,
+       25-Jul-2017.) $)
+    neleq1d $p |- ( ph -> ( A e/ C <-> B e/ C ) ) $=
+      ( wceq wnel wb neleq1 syl ) ABCFBDGCDGHEBCDIJ $.
+  $}
+
+  ${
+    neleq2d.1 $e |- ( ph -> A = B ) $.
+    $( Equality deduction for negated membership.  (Contributed by JJ,
+       25-Jul-2017.) $)
+    neleq2d $p |- ( ph -> ( C e/ A <-> C e/ B ) ) $=
+      ( wceq wnel wb neleq2 syl ) ABCFDBGDCGHEBCDIJ $.
+  $}
+
+  ${
+    $d x A $.
+    nfnel2.1 $e |- F/_ x B $.
+    $( Bound-variable hypothesis builder for negated membership.  (Contributed
+       by JJ, 16-Apr-2018.) $)
+    nfnel2 $p |- F/ x A e/ B $=
+      ( nfcv nfnel ) ABCABEDF $.
+  $}
+
+  ${
+    jj-eqneltri.1 $e |- A = B $.
+    jj-eqneltri.2 $e |- B e/ C $.
+    $( Substitution of equal classes into a negated membership.  (Contributed
+       by JJ, 26-Jan-2018.) $)
+    jj-eqneltri $p |- A e/ C $=
+      ( wnel neleq1i mpbir ) ACFBCFEABCDGH $.
+  $}
+
+  ${
+    eqneltrd2.1 $e |- ( ph -> A = B ) $.
+    eqneltrd2.2 $e |- ( ph -> B e/ C ) $.
+    $( Substitution of equal classes into a negated membership.  (Contributed
+       by JJ, 26-Jan-2018.) $)
+    eqneltrd2 $p |- ( ph -> A e/ C ) $=
+      ( wnel neleq1d mpbird ) ABDGCDGFABCDEHI $.
+  $}
+
+  ${
+    eqneltrri.1 $e |- A = B $.
+    eqneltrri.2 $e |- A e/ C $.
+    $( Substitution of equal classes into a negated membership.  (Contributed
+       by JJ, 26-Jan-2018.) $)
+    eqneltrri $p |- B e/ C $=
+      ( eqcomi jj-eqneltri ) BACABDFEG $.
+  $}
+
+  ${
+    eqneltrrd2.1 $e |- ( ph -> A = B ) $.
+    eqneltrrd2.2 $e |- ( ph -> A e/ C ) $.
+    $( Substitution of equal classes into a negated membership.  (Contributed
+       by JJ, 26-Jan-2018.) $)
+    eqneltrrd2 $p |- ( ph -> B e/ C ) $=
+      ( eqcomd eqneltrd2 ) ACBDABCEGFH $.
+  $}
+
+  ${
+    neleqtri.1 $e |- A e/ B $.
+    neleqtri.2 $e |- B = C $.
+    $( Substitution of equal classes into a negated membership.  (Contributed
+       by JJ, 26-Jan-2018.) $)
+    neleqtri $p |- A e/ C $=
+      ( wnel neleq2i mpbi ) ABFACFDBCAEGH $.
+  $}
+
+  ${
+    neleqtrd2.1 $e |- ( ph -> A e/ B ) $.
+    neleqtrd2.2 $e |- ( ph -> B = C ) $.
+    $( Substitution of equal classes into a negated membership.  (Contributed
+       by JJ, 26-Jan-2018.) $)
+    neleqtrd2 $p |- ( ph -> A e/ C ) $=
+      ( wnel neleq2d mpbid ) ABCGBDGEACDBFHI $.
+  $}
+
+  ${
+    neleqtrri.1 $e |- A e/ B $.
+    neleqtrri.2 $e |- C = B $.
+    $( Substitution of equal classes into a negated membership.  (Contributed
+       by JJ, 26-Jan-2018.) $)
+    neleqtrri $p |- A e/ C $=
+      ( eqcomi neleqtri ) ABCDCBEFG $.
+  $}
+
+  ${
+    neleqtrrd2.1 $e |- ( ph -> A e/ B ) $.
+    neleqtrrd2.2 $e |- ( ph -> C = B ) $.
+    $( Substitution of equal classes into a negated membership.  (Contributed
+       by JJ, 26-Jan-2018.) $)
+    neleqtrrd2 $p |- ( ph -> A e/ C ) $=
+      ( eqcomd neleqtrd2 ) ABCDEADCFGH $.
+  $}
+
+  ${
+    syl5eqnelr.1 $e |- B = A $.
+    syl5eqnelr.2 $e |- ( ph -> B e/ C ) $.
+    $( A chained equality inference for negated membership.  (Contributed by
+       JJ, 26-Jan-2018.) $)
+    syl5eqnelr $p |- ( ph -> A e/ C ) $=
+      ( wnel neleq1i sylib ) ACDGBDGFCBDEHI $.
+  $}
+
+  ${
+    3neltr3d.1 $e |- ( ph -> A e/ B ) $.
+    3neltr3d.2 $e |- ( ph -> A = C ) $.
+    3neltr3d.3 $e |- ( ph -> B = D ) $.
+    $( Substitution of equality into both sides of a negated membership.
+       (Contributed by JJ, 26-Jan-2018.) $)
+    3neltr3d $p |- ( ph -> C e/ D ) $=
+      ( wnel neleq12d mpbid ) ABCIDEIFABDCEGHJK $.
+  $}
+
+  ${
+    3neltr4d.1 $e |- ( ph -> A e/ B ) $.
+    3neltr4d.2 $e |- ( ph -> C = A ) $.
+    3neltr4d.3 $e |- ( ph -> D = B ) $.
+    $( Substitution of equality into both sides of a negated membership.
+       (Contributed by JJ, 26-Jan-2018.) $)
+    3neltr4d $p |- ( ph -> C e/ D ) $=
+      ( wnel neleq12d mpbird ) ADEIBCIFADBECGHJK $.
+  $}
+
+  ${
+    3neltr3g.1 $e |- ( ph -> A e/ B ) $.
+    3neltr3g.2 $e |- A = C $.
+    3neltr3g.3 $e |- B = D $.
+    $( Substitution of equality into both sides of a negated membership.
+       (Contributed by JJ, 26-Jan-2018.) $)
+    3neltr3g $p |- ( ph -> C e/ D ) $=
+      ( wnel neleq12i sylib ) ABCIDEIFBDCEGHJK $.
+  $}
+
+  ${
+    3neltr4g.1 $e |- ( ph -> A e/ B ) $.
+    3neltr4g.2 $e |- C = A $.
+    3neltr4g.3 $e |- D = B $.
+    $( Substitution of equality into both sides of a negated membership.
+       (Contributed by JJ, 26-Jan-2018.) $)
+    3neltr4g $p |- ( ph -> C e/ D ) $=
+      ( wnel neleq12i sylibr ) ABCIDEIFDBECGHJK $.
+  $}
+
+  ${
+    nelcon3abii.1 $e |- ( A e. B <-> ph ) $.
+    $( Deduction from membership to negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon3abii $p |- ( A e/ B <-> -. ph ) $=
+      ( wnel wcel df-nel xchbinx ) BCEBCFABCGDH $.
+  $}
+
+  ${
+    nelcon3bbii.1 $e |- ( ph <-> A e. B ) $.
+    $( Deduction from membership to negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon3bbii $p |- ( -. ph <-> A e/ B ) $=
+      ( wnel wn wcel bicomi nelcon3abii ) BCEAFABCABCGDHIH $.
+  $}
+
+  ${
+    nelcon3bii.1 $e |- ( A e. B <-> C e. D ) $.
+    $( Inference from membership to negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon3bii $p |- ( A e/ B <-> C e/ D ) $=
+      ( wnel wcel wn nelcon3abii df-nel bitr4i ) ABFCDGZHCDFLABEICDJK $.
+  $}
+
+  ${
+    nelcon3abid.1 $e |- ( ph -> ( A e. B <-> ps ) ) $.
+    $( Deduction from membership to negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon3abid $p |- ( ph -> ( A e/ B <-> -. ps ) ) $=
+      ( wnel wcel wn df-nel notbid bitrid ) CDFCDGZHABHCDIALBEJK $.
+  $}
+
+  ${
+    nelcon3bbid.1 $e |- ( ph -> ( ps <-> A e. B ) ) $.
+    $( Deduction from membership to negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon3bbid $p |- ( ph -> ( -. ps <-> A e/ B ) ) $=
+      ( wnel wn wcel bicomd nelcon3abid ) ACDFBGABCDABCDHEIJI $.
+  $}
+
+  ${
+    nelcon3bid.1 $e |- ( ph -> ( A e. B <-> C e. D ) ) $.
+    $( Deduction from membership to nonmembership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon3bid $p |- ( ph -> ( A e/ B <-> C e/ D ) ) $=
+      ( wnel wcel wn df-nel nelcon3bbid bitrid ) BCGBCHZIADEGBCJAMDEFKL $.
+  $}
+
+  ${
+    nelcon3ad.1 $e |- ( ph -> ( ps -> A e. B ) ) $.
+    $( Contrapositive law deduction for negated membership.  (Contributed by
+       JJ, 26-Jan-2018.) $)
+    nelcon3ad $p |- ( ph -> ( A e/ B -> -. ps ) ) $=
+      ( wnel wcel wn nnel imbitrrdi con2d ) ABCDFZABCDGLHECDIJK $.
+  $}
+
+  ${
+    nelcon3bd.1 $e |- ( ph -> ( A e. B -> ps ) ) $.
+    $( Contrapositive law deduction for negated membership.  (Contributed by
+       JJ, 26-Jan-2018.) $)
+    nelcon3bd $p |- ( ph -> ( -. ps -> A e/ B ) ) $=
+      ( wnel wn wcel nnel biimtrid con1d ) ACDFZBLGCDHABCDIEJK $.
+  $}
+
+  ${
+    nelcon3ai.1 $e |- ( ph -> A e. B ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon3ai $p |- ( A e/ B -> -. ph ) $=
+      ( wnel wcel wn nnel sylibr con2i ) ABCEZABCFKGDBCHIJ $.
+  $}
+
+  ${
+    nelcon3bi.1 $e |- ( A e. B -> ph ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon3bi $p |- ( -. ph -> A e/ B ) $=
+      ( wnel wn wcel nnel sylbi con1i ) BCEZAKFBCGABCHDIJ $.
+  $}
+
+  ${
+    nelcon1ai.1 $e |- ( -. ph -> A e. B ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1ai $p |- ( A e/ B -> ph ) $=
+      ( wnel wcel wn df-nel con1i sylbi ) BCEBCFZGABCHAKDIJ $.
+  $}
+
+  ${
+    nelcon1bi.1 $e |- ( A e/ B -> ph ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1bi $p |- ( -. ph -> A e. B ) $=
+      ( wn wnel wcel con3i nnel sylib ) AEBCFZEBCGKADHBCIJ $.
+  $}
+
+  ${
+    nelcon1i.1 $e |- ( A e/ B -> C e. D ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1i $p |- ( C e/ D -> A e. B ) $=
+      ( wcel wn wnel df-nel sylbir nelcon1ai ) ABFZCDLGABHCDFABIEJK $.
+  $}
+
+  ${
+    nelcon2ai.1 $e |- ( A e. B -> -. ph ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2ai $p |- ( ph -> A e/ B ) $=
+      ( wnel wn wcel nnel sylbi con4i ) BCEZAKFBCGAFBCHDIJ $.
+  $}
+
+  ${
+    nelcon2bi.1 $e |- ( ph -> A e/ B ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2bi $p |- ( A e. B -> -. ph ) $=
+      ( wcel neld con2i ) ABCEABCDFG $.
+  $}
+
+  ${
+    nelcon2i.1 $e |- ( A e. B -> C e/ D ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2i $p |- ( C e. D -> A e/ B ) $=
+      ( wcel neld nelcon2ai ) CDFABABFCDEGH $.
+  $}
+
+  ${
+    nelcon2ad.1 $e |- ( ph -> ( A e. B -> -. ps ) ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2ad $p |- ( ph -> ( ps -> A e/ B ) ) $=
+      ( wnel wn wcel nnel biimtrid con4d ) ACDFZBLGCDHABGCDIEJK $.
+  $}
+
+  ${
+    nelcon2bd.1 $e |- ( ph -> ( ps -> A e/ B ) ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2bd $p |- ( ph -> ( A e. B -> -. ps ) ) $=
+      ( wcel wnel wn df-nel imbitrdi con2d ) ABCDFZABCDGLHECDIJK $.
+  $}
+
+  ${
+    nelcon2d.1 $e |- ( ph -> ( A e. B -> C e/ D ) ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2d $p |- ( ph -> ( C e. D -> A e/ B ) ) $=
+      ( wcel wnel wn df-nel imbitrdi nelcon2ad ) ADEGZBCABCGDEHMIFDEJKL $.
+  $}
+
+  ${
+    nelcon1abii.1 $e |- ( -. ph <-> A e. B ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1abii $p |- ( A e/ B <-> ph ) $=
+      ( wnel wcel wn df-nel con1bii bitri ) BCEBCFZGABCHAKDIJ $.
+  $}
+
+  ${
+    nelcon1bbii.1 $e |- ( A e/ B <-> ph ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1bbii $p |- ( -. ph <-> A e. B ) $=
+      ( wcel wn wnel df-nel bitr3i con1bii ) BCEZAKFBCGABCHDIJ $.
+  $}
+
+  ${
+    nelcon1abid.1 $e |- ( ph -> ( -. ps <-> A e. B ) ) $.
+    $( Contrapositive deduction for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1abid $p |- ( ph -> ( A e/ B <-> ps ) ) $=
+      ( wnel wcel wn df-nel con1bid bitrid ) CDFCDGZHABCDIABLEJK $.
+  $}
+
+  ${
+    nelcon1bbid.1 $e |- ( ph -> ( A e/ B <-> ps ) ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1bbid $p |- ( ph -> ( -. ps <-> A e. B ) ) $=
+      ( wcel wn wnel df-nel bitr3id con1bid ) ACDFZBLGCDHABCDIEJK $.
+  $}
+
+  ${
+    nelcon2abii.1 $e |- ( A e. B <-> -. ph ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2abii $p |- ( ph <-> A e/ B ) $=
+      ( wnel wcel wn bicomi nelcon1abii ) BCEAABCBCFAGDHIH $.
+  $}
+
+  ${
+    nelcon2bbii.1 $e |- ( ph <-> A e/ B ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2bbii $p |- ( A e. B <-> -. ph ) $=
+      ( wn wcel wnel bicomi nelcon1bbii ) AEBCFABCABCGDHIH $.
+  $}
+
+  ${
+    nelcon2abid.1 $e |- ( ph -> ( A e. B <-> -. ps ) ) $.
+    $( Contrapositive deduction for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2abid $p |- ( ph -> ( ps <-> A e/ B ) ) $=
+      ( wcel wn wnel con2bid df-nel bitr4di ) ABCDFZGCDHALBEICDJK $.
+  $}
+
+  ${
+    nelcon2bbid.1 $e |- ( ph -> ( ps <-> A e/ B ) ) $.
+    $( Contrapositive deduction for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon2bbid $p |- ( ph -> ( A e. B <-> -. ps ) ) $=
+      ( wcel wnel wn df-nel bitrdi con2bid ) ABCDFZABCDGLHECDIJK $.
+  $}
+
+  ${
+    nelcon4ai.1 $e |- ( A e/ B -> -. ph ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon4ai $p |- ( ph -> A e. B ) $=
+      ( wnel wn wcel con2i nnel sylib ) ABCEZFBCGKADHBCIJ $.
+  $}
+
+  ${
+    nelcon4i.1 $e |- ( A e/ B -> C e/ D ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon4i $p |- ( C e. D -> A e. B ) $=
+      ( wcel wnel wn nelcon2bi nnel sylib ) CDFABGZHABFLCDEIABJK $.
+  $}
+
+  ${
+    nelcon4ad.1 $e |- ( ph -> ( A e/ B -> -. ps ) ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon4ad $p |- ( ph -> ( ps -> A e. B ) ) $=
+      ( wnel wn wcel con2d nnel imbitrdi ) ABCDFZGCDHALBEICDJK $.
+  $}
+
+  ${
+    nelcon4bd.1 $e |- ( ph -> ( -. ps -> A e/ B ) ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon4bd $p |- ( ph -> ( A e. B -> ps ) ) $=
+      ( wcel wnel wn nnel con1d biimtrrid ) CDFCDGZHABCDIABLEJK $.
+  $}
+
+  ${
+    nelcon4d.1 $e |- ( ph -> ( A e/ B -> C e/ D ) ) $.
+    $( Contrapositive inference for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon4d $p |- ( ph -> ( C e. D -> A e. B ) ) $=
+      ( wcel wnel wn nelcon2bd nnel imbitrdi ) ADEGBCHZIBCGAMDEFJBCKL $.
+  $}
+
+  ${
+    nelcon4abid.1 $e |- ( ph -> ( A e/ B <-> -. ps ) ) $.
+    $( Contrapositive law deduction for negated membership.  (Contributed by
+       JJ, 26-Jan-2018.) $)
+    nelcon4abid $p |- ( ph -> ( A e. B <-> ps ) ) $=
+      ( wcel wn wnel df-nel bitr3id con4bid ) ACDFZBLGCDHABGCDIEJK $.
+  $}
+
+  ${
+    nelcon4bbid.1 $e |- ( ph -> ( -. ps <-> A e/ B ) ) $.
+    $( Contrapositive law deduction for negated membership.  (Contributed by
+       JJ, 26-Jan-2018.) $)
+    nelcon4bbid $p |- ( ph -> ( ps <-> A e. B ) ) $=
+      ( wcel wn wnel bicomd nelcon4abid ) ACDFBABCDABGCDHEIJI $.
+  $}
+
+  ${
+    nelcon4bid.1 $e |- ( ph -> ( A e/ B <-> C e/ D ) ) $.
+    $( Contrapositive law deduction for negated membership.  (Contributed by
+       JJ, 26-Jan-2018.) $)
+    nelcon4bid $p |- ( ph -> ( A e. B <-> C e. D ) ) $=
+      ( wcel wnel wn nelcon2bbid nnel bitr2di ) ADEGBCHZIBCGAMDEFJBCKL $.
+  $}
+
+  ${
+    nelcon1ad.1 $e |- ( ph -> ( -. ps -> A e. B ) ) $.
+    $( Contrapositive deduction for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1ad $p |- ( ph -> ( A e/ B -> ps ) ) $=
+      ( wnel wcel wn df-nel con1d biimtrid ) CDFCDGZHABCDIABLEJK $.
+  $}
+
+  ${
+    nelcon1bd.1 $e |- ( ph -> ( A e/ B -> ps ) ) $.
+    $( Contrapositive deduction for negated membership.  (Contributed by JJ,
+       26-Jan-2018.) $)
+    nelcon1bd $p |- ( ph -> ( -. ps -> A e. B ) ) $=
+      ( wn wnel wcel con3d nnel imbitrdi ) ABFCDGZFCDHALBEICDJK $.
+  $}
+
+  ${
+    nelcon1d.1 $e |- ( ph -> ( A e/ B -> C e. D ) ) $.
+    $( Contrapositive law deduction for negated membership.  (Contributed by
+       JJ, 26-Jan-2018.) $)
+    nelcon1d $p |- ( ph -> ( C e/ D -> A e. B ) ) $=
+      ( wnel wcel wn nnel imbitrrdi nelcon4ad ) ADEGZBCABCGDEHMIFDEJKL $.
+  $}
+
+  ${
+    nenelcon3ii.1 $e |- ( A = B <-> C e. D ) $.
+    $( Deduction from equality and membership to inequality and negated
+       membership.  (Contributed by JJ, 29-Jan-2018.) $)
+    nenelcon3ii $p |- ( A =/= B <-> C e/ D ) $=
+      ( wne wcel wn wnel necon3abii df-nel bitr4i ) ABFCDGZHCDIMABEJCDKL $.
+  $}
+
+  ${
+    nelnecon3ii.1 $e |- ( A e. B <-> C = D ) $.
+    $( Deduction from membership and equality to negated membership and
+       inequality.  (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon3ii $p |- ( A e/ B <-> C =/= D ) $=
+      ( wnel wcel wn wne df-nel necon3bbii bitri ) ABFABGZHCDIABJMCDEKL $.
+  $}
+
+  ${
+    nenelcon3id.1 $e |- ( ph -> ( A = B <-> C e. D ) ) $.
+    $( Deduction from equality and membership to inequality and negated
+       membership.  (Contributed by JJ, 29-Jan-2018.) $)
+    nenelcon3id $p |- ( ph -> ( A =/= B <-> C e/ D ) ) $=
+      ( wne wcel wn wnel necon3abid df-nel bitr4di ) ABCGDEHZIDEJANBCFKDELM $.
+  $}
+
+  ${
+    nelnecon3id.1 $e |- ( ph -> ( A e. B <-> C = D ) ) $.
+    $( Deduction from membership and equality to negated membership and
+       inequality.  (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon3id $p |- ( ph -> ( A e/ B <-> C =/= D ) ) $=
+      ( wnel wcel wn wne df-nel necon3bbid bitrid ) BCGBCHZIADEJBCKANDEFLM $.
+  $}
+
+  ${
+    nenelcon3d.1 $e |- ( ph -> ( A e. B -> C = D ) ) $.
+    $( Contrapositive law deduction for membership and equality.  (Contributed
+       by JJ, 29-Jan-2018.) $)
+    nenelcon3d $p |- ( ph -> ( C =/= D -> A e/ B ) ) $=
+      ( wne wcel wn wnel necon3ad df-nel imbitrrdi ) ADEGBCHZIBCJANDEFKBCLM $.
+  $}
+
+  ${
+    nelnecon3d.1 $e |- ( ph -> ( A = B -> C e. D ) ) $.
+    $( Contrapositive law deduction for equality and membership.  (Contributed
+       by JJ, 29-Jan-2018.) $)
+    nelnecon3d $p |- ( ph -> ( C e/ D -> A =/= B ) ) $=
+      ( wnel wcel wn wne df-nel necon3bd biimtrid ) DEGDEHZIABCJDEKANBCFLM $.
+  $}
+
+  ${
+    nenelcon3i.1 $e |- ( A e. B -> C = D ) $.
+    $( Contrapositive inference for membership and equality.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nenelcon3i $p |- ( C =/= D -> A e/ B ) $=
+      ( wne wcel necon3ai neldr ) CDFABABGCDEHI $.
+  $}
+
+  ${
+    nelnecon3i.1 $e |- ( A = B -> C e. D ) $.
+    $( Contrapositive inference for equality and membership.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nelnecon3i $p |- ( C e/ D -> A =/= B ) $=
+      ( wnel wcel wn wne df-nel necon3bi sylbi ) CDFCDGZHABICDJMABEKL $.
+  $}
+
+  ${
+    nenelcon1i.1 $e |- ( A e/ B -> C = D ) $.
+    $( Contrapositive inference for negated membership and equality.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nenelcon1i $p |- ( C =/= D -> A e. B ) $=
+      ( wcel wn wnel wceq df-nel sylbir necon1ai ) ABFZCDMGABHCDIABJEKL $.
+  $}
+
+  ${
+    nelnecon1i.1 $e |- ( A =/= B -> C e. D ) $.
+    $( Contrapositive inference for inequality and membership.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nelnecon1i $p |- ( C e/ D -> A = B ) $=
+      ( wnel wcel wn wceq df-nel necon1bi sylbi ) CDFCDGZHABICDJMABEKL $.
+  $}
+
+  ${
+    nelnecon2i.1 $e |- ( A = B -> C e/ D ) $.
+    $( Contrapositive inference for equality and negated membership.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon2i $p |- ( C e. D -> A =/= B ) $=
+      ( wcel wceq neld necon2ai ) CDFABABGCDEHI $.
+  $}
+
+  ${
+    nenelcon2i.1 $e |- ( A e. B -> C =/= D ) $.
+    $( Contrapositive inference for membership and inequality.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nenelcon2i $p |- ( C = D -> A e/ B ) $=
+      ( wceq wcel necon2bi neldr ) CDFABABGCDEHI $.
+  $}
+
+  ${
+    nelnecon2d.1 $e |- ( ph -> ( A = B -> C e/ D ) ) $.
+    $( Contrapositive inference for equality and negated membership.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon2d $p |- ( ph -> ( C e. D -> A =/= B ) ) $=
+      ( wcel wceq wnel wn df-nel imbitrdi necon2ad ) ADEGZBCABCHDEINJFDEKLM $.
+  $}
+
+  ${
+    nenelcon2d.1 $e |- ( ph -> ( A e. B -> C =/= D ) ) $.
+    $( Contrapositive inference for membership and inequality.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nenelcon2d $p |- ( ph -> ( C = D -> A e/ B ) ) $=
+      ( wceq wcel wn wnel necon2bd df-nel imbitrrdi ) ADEGBCHZIBCJANDEFKBCLM $.
+  $}
+
+  ${
+    nenelcon1ii.1 $e |- ( A e/ B <-> C = D ) $.
+    $( Contrapositive inference for negated membership and equality.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nenelcon1ii $p |- ( C =/= D <-> A e. B ) $=
+      ( wcel wn wnel wceq df-nel bitr3i necon1abii ) ABFZCDMGABHCDIABJEKL $.
+  $}
+
+  ${
+    nelnecon1ii.1 $e |- ( A =/= B <-> C e. D ) $.
+    $( Contrapositive inference for inequality and membership.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nelnecon1ii $p |- ( C e/ D <-> A = B ) $=
+      ( wnel wcel wn wceq df-nel necon1bbii bitri ) CDFCDGZHABICDJMABEKL $.
+  $}
+
+  ${
+    nenelcon1id.1 $e |- ( ph -> ( A e/ B <-> C = D ) ) $.
+    $( Contrapositive deduction for negated membership and equality.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nenelcon1id $p |- ( ph -> ( C =/= D <-> A e. B ) ) $=
+      ( wcel wn wnel wceq df-nel bitr3id necon1abid ) ABCGZDENHBCIADEJBCKFLM $.
+  $}
+
+  ${
+    nelnecon1id.1 $e |- ( ph -> ( A =/= B <-> C e. D ) ) $.
+    $( Contrapositive inference for inequality and negated membership.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon1id $p |- ( ph -> ( C e/ D <-> A = B ) ) $=
+      ( wnel wcel wn wceq df-nel necon1bbid bitrid ) DEGDEHZIABCJDEKANBCFLM $.
+  $}
+
+  ${
+    nelnecon2ii.1 $e |- ( A = B <-> C e/ D ) $.
+    $( Contrapositive inference for equality and negated membership.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon2ii $p |- ( C e. D <-> A =/= B ) $=
+      ( wcel wceq wnel wn df-nel bitri necon2abii ) CDFZABABGCDHMIECDJKL $.
+  $}
+
+  ${
+    nenelcon2ii.1 $e |- ( A e. B <-> C =/= D ) $.
+    $( Contrapositive inference for membership and inequality.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nenelcon2ii $p |- ( C = D <-> A e/ B ) $=
+      ( wceq wcel wn wnel necon2bbii df-nel bitr4i ) CDFABGZHABIMCDEJABKL $.
+  $}
+
+  ${
+    nelnecon2id.1 $e |- ( ph -> ( A = B <-> C e/ D ) ) $.
+    $( Contrapositive deduction for equality and negated membership.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon2id $p |- ( ph -> ( C e. D <-> A =/= B ) ) $=
+      ( wcel wceq wnel wn df-nel bitrdi necon2abid ) ADEGZBCABCHDEINJFDEKLM $.
+  $}
+
+  ${
+    nenelcon2id.1 $e |- ( ph -> ( A e. B <-> C =/= D ) ) $.
+    $( Contrapositive deduction for membership and inequality.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nenelcon2id $p |- ( ph -> ( C = D <-> A e/ B ) ) $=
+      ( wceq wcel wn wnel necon2bbid df-nel bitr4di ) ADEGBCHZIBCJANDEFKBCLM $.
+  $}
+
+  ${
+    nelnecon4i.1 $e |- ( A =/= B -> C e/ D ) $.
+    $( Contrapositive inference for inequality and negated membership.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon4i $p |- ( C e. D -> A = B ) $=
+      ( wcel wne neld necon4ai ) CDFABABGCDEHI $.
+  $}
+
+  ${
+    nelnecon4d.1 $e |- ( ph -> ( A =/= B -> C e/ D ) ) $.
+    $( Contrapositive inference for inequality and negated membership.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon4d $p |- ( ph -> ( C e. D -> A = B ) ) $=
+      ( wcel wne wnel wn df-nel imbitrdi necon4ad ) ADEGZBCABCHDEINJFDEKLM $.
+  $}
+
+  ${
+    nenelcon4d.1 $e |- ( ph -> ( A e/ B -> C =/= D ) ) $.
+    $( Contrapositive inference for negated membership and inequality.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nenelcon4d $p |- ( ph -> ( C = D -> A e. B ) ) $=
+      ( wcel wn wnel wne df-nel biimtrrid necon4bd ) ABCGZDENHBCIADEJBCKFLM $.
+  $}
+
+  ${
+    nenelcon4id.1 $e |- ( ph -> ( A =/= B <-> C e/ D ) ) $.
+    $( Contrapositive law deduction for inequality and negated membership.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nenelcon4id $p |- ( ph -> ( A = B <-> C e. D ) ) $=
+      ( wcel wne wnel wn df-nel bitrdi necon4abid ) ADEGZBCABCHDEINJFDEKLM $.
+  $}
+
+  ${
+    nelnecon4id.1 $e |- ( ph -> ( A e/ B <-> C =/= D ) ) $.
+    $( Contrapositive law deduction for negated membership and inequality.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nelnecon4id $p |- ( ph -> ( A e. B <-> C = D ) ) $=
+      ( wcel wn wnel wne df-nel bitr3id necon4bbid ) ABCGZDENHBCIADEJBCKFLM $.
+  $}
+
+  ${
+    nenelcon1d.1 $e |- ( ph -> ( A e/ B -> C = D ) ) $.
+    $( Contrapositive deduction for negated membership and equality.
+       (Contributed by JJ, 29-Jan-2018.) $)
+    nenelcon1d $p |- ( ph -> ( C =/= D -> A e. B ) ) $=
+      ( wcel wn wnel wceq df-nel biimtrrid necon1ad ) ABCGZDENHBCIADEJBCKFLM $.
+  $}
+
+  ${
+    nelnecon1d.1 $e |- ( ph -> ( A =/= B -> C e. D ) ) $.
+    $( Contrapositive deduction for inequality and membership.  (Contributed by
+       JJ, 29-Jan-2018.) $)
+    nelnecon1d $p |- ( ph -> ( C e/ D -> A = B ) ) $=
+      ( wnel wcel wn wceq df-nel necon1bd biimtrid ) DEGDEHZIABCJDEKANBCFLM $.
+  $}
+
+  $( Logical OR with membership.  (Contributed by JJ, 17-Aug-2018.) $)
+  nelor $p |- ( ( A e. B \/ ps ) <-> ( A e/ B -> ps ) ) $=
+    ( wcel wo wn wi wnel df-or df-nel imbi1i bitr4i ) BCDZAEMFZAGBCHZAGMAIONABC
+    JKL $.
+
+  $( A De Morgan's law for nonmembership.  (Contributed by JJ, 17-Aug-2018.) $)
+  nelanior $p |- ( ( A e/ B /\ C e/ D ) <-> -. ( A e. B \/ C e. D ) ) $=
+    ( wnel wa wcel wn wo df-nel anbi12i pm4.56 bitri ) ABEZCDEZFABGZHZCDGZHZFPR
+    IHNQOSABJCDJKPRLM $.
+
+  $( A De Morgan's law for nonmembership.  (Contributed by JJ, 17-Aug-2018.) $)
+  nel3anior $p |- ( ( A e/ B /\ C e/ D /\ E e/ F ) <-> -. ( A e. B \/ C e. D \/
+      E e. F ) ) $=
+    ( wnel w3a wn w3o wcel 3anor nnel 3orbi123i xchbinx ) ABGZCDGZEFGZHPIZQIZRI
+    ZJABKZCDKZEFKZJPQRLSUBTUCUAUDABMCDMEFMNO $.
+
+  $( A De Morgan's law for nonmembership.  (Contributed by JJ, 17-Aug-2018.) $)
+  nelorian $p |- ( ( A e/ B \/ C e/ D ) <-> -. ( A e. B /\ C e. D ) ) $=
+    ( wnel wo wcel wn wa df-nel orbi12i ianor bitr4i ) ABEZCDEZFABGZHZCDGZHZFPR
+    IHNQOSABJCDJKPRLM $.
+
+  $( A De Morgan's law for nonmembership.  (Contributed by JJ, 17-Aug-2018.) $)
+  nel3orian $p |- ( ( A e/ B \/ C e/ D \/ E e/ F ) <-> -. ( A e. B /\ C e. D /\
+      E e. F ) ) $=
+    ( wnel w3o wn w3a wcel 3oran nnel 3anbi123i xchbinx ) ABGZCDGZEFGZHPIZQIZRI
+    ZJABKZCDKZEFKZJPQRLSUBTUCUAUDABMCDMEFMNO $.
+
+  ${
+    $d x y $.
+    2ralrimi.1 $e |- F/ x ph $.
+    2ralrimi.2 $e |- F/ y ph $.
+    2ralrimi.3 $e |- F/_ y A $.
+    2ralrimi.4 $e |- ( ph -> ( ( x e. A /\ y e. B ) -> ps ) ) $.
+    $( Inference from Theorem 19.21 of [Margaris] p. 90.  (Restricted
+       quantifier version with double quantification).  (Contributed by JJ,
+       16-Apr-2018.) $)
+    2ralrimi $p |- ( ph -> A. x e. A A. y e. B ps ) $=
+      ( wral cv wcel nfcri expd ralrimd ralrimi ) ABDFKCEGACLEMZBDFHDCEINARDLFM
+      BJOPQ $.
+  $}
+
+  ${
+    rspec4.1 $e |- A. w e. A A. x e. B A. y e. C A. z e. D ph $.
+    $( Specialization rule for restricted quantification.  (Contributed by JJ,
+       22-Mar-2017.) $)
+    rspec4 $p |- ( ( ( w e. A /\ x e. B ) /\ ( y e. C /\ z e. D ) ) -> ph ) $=
+      ( cv wcel wa wral rspec3 3expa r19.21bi anasss ) EKFLZBKGLZMZCKHLZDKILAUA
+      UBMADISTUBADINZUCEBCFGHJOPQR $.
+  $}
+
+  ${
+    $d y A $.  $d y C $.  $d x y $.
+    2reximi2.1 $e |- ( ( x e. A /\ y e. B /\ ph ) -> ( x e. C /\ y e. D /\ ps )
+        ) $.
+    $( Inference quantifying both antecedent and consequent with two variables.
+       (Contributed by JJ, 23-Feb-2018.) $)
+    2reximi2 $p |- ( E. x e. A E. y e. B ph -> E. x e. C E. y e. D ps ) $=
+      ( cv wcel wa wex wrex w3a df-3an 3imtr3i 2eximi r2ex 3imtr4i ) CJZEKZDJZF
+      KZLALZDMCMUAGKZUCHKZLBLZDMCMADFNCENBDHNCGNUEUHCDUBUDAOUFUGBOUEUHIUBUDAPUF
+      UGBPQRACDEFSBCDGHST $.
+  $}
+
+  ${
+    $d y z A $.  $d z B $.  $d y D $.  $d z D $.  $d z E $.  $d x y $.
+    $d x z $.
+    3reximi2.1 $e |- ( ( ( x e. A /\ y e. B /\ z e. C ) /\ ph ) -> ( ( x e. D
+        /\ y e. E /\ z e. F ) /\ ps ) ) $.
+    $( Inference quantifying both antecedent and consequent with two variables.
+       (Contributed by JJ, 23-Feb-2018.) $)
+    3reximi2 $p |- ( E. x e. A E. y e. B E. z e. C ph -> E. x e. D E. y e. E E.
+        z e. F ps ) $=
+      ( cv wcel w3a wa wex wrex eximi r3ex 2eximi 3imtr4i ) CMZFNDMZGNEMZHNOAPZ
+      EQZDQCQUCINUDJNUEKNOBPZEQZDQCQAEHRDGRCFRBEKRDJRCIRUGUICDUFUHELSUAACDEFGHT
+      BCDEIJKTUB $.
+  $}
+
+  ${
+    reximdi.1 $e |- F/ x ph $.
+    reximdi.2 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Restricted
+       quantifier version.) (Contributed by JJ, 12-Apr-2018.) $)
+    reximdi $p |- ( ph -> ( E. x e. A ps -> E. x e. A ch ) ) $=
+      ( wi cv wcel a1d reximdai ) ABCDEFABCHDIEJGKL $.
+  $}
+
+  ${
+    reximd2.1 $e |- F/ x ph $.
+    reximd2.2 $e |- ( ph -> ( ( x e. A /\ ps ) -> ( x e. B /\ ch ) ) ) $.
+    $( Deduction quantifying both antecedent and consequent, based on Theorem
+       19.22 of [Margaris] p. 90.  (Contributed by JJ, 12-Apr-2018.) $)
+    reximd2 $p |- ( ph -> ( E. x e. A ps -> E. x e. B ch ) ) $=
+      ( cv wcel wa wex wrex eximd df-rex 3imtr4g ) ADIZEJBKZDLQFJCKZDLBDEMCDFMA
+      RSDGHNBDEOCDFOP $.
+  $}
+
+  ${
+    $d x y $.
+    2rexlimi.1 $e |- F/ x ps $.
+    2rexlimi.2 $e |- F/ y ps $.
+    2rexlimi.3 $e |- F/_ y A $.
+    2rexlimi.4 $e |- ( ( x e. A /\ y e. B ) -> ( ph -> ps ) ) $.
+    $( Inference from Theorem 19.21 of [Margaris] p. 90.  (Restricted
+       quantifier version.) (Contributed by JJ, 12-Apr-2018.) $)
+    2rexlimi $p |- ( E. x e. A E. y e. B ph -> ps ) $=
+      ( wrex cv wcel nfcri wi ex rexlimd rexlimi ) ADFKBCEGCLEMZABDFDCEINHSDLFM
+      ABOJPQR $.
+  $}
+
+  ${
+    $d x y z $.
+    3rexlimi.1 $e |- F/ x ps $.
+    3rexlimi.2 $e |- F/ y ps $.
+    3rexlimi.3 $e |- F/ z ps $.
+    3rexlimi.4 $e |- F/_ y A $.
+    3rexlimi.5 $e |- F/_ z A $.
+    3rexlimi.6 $e |- F/_ z B $.
+    3rexlimi.7 $e |- ( ( x e. A /\ y e. B /\ z e. C ) -> ( ph -> ps ) ) $.
+    $( Inference from Theorem 19.21 of [Margaris] p. 90.  (Restricted
+       quantifier version.) (Contributed by JJ, 12-Apr-2018.) $)
+    3rexlimi $p |- ( E. x e. A E. y e. B E. z e. C ph -> ps ) $=
+      ( wrex cv wcel wa nfcri nfan wi 3expia rexlimd 2rexlimi ) AEHPBCDFGIJLCQF
+      RZDQGRZSABEHUFUGEECFMTEDGNTUAKUFUGEQHRABUBOUCUDUE $.
+  $}
+
+  ${
+    $d x y z w $.
+    4rexlimi.1 $e |- F/ w ps $.
+    4rexlimi.2 $e |- F/ x ps $.
+    4rexlimi.3 $e |- F/ y ps $.
+    4rexlimi.4 $e |- F/ z ps $.
+    4rexlimi.5 $e |- F/_ x A $.
+    4rexlimi.6 $e |- F/_ y A $.
+    4rexlimi.7 $e |- F/_ y B $.
+    4rexlimi.8 $e |- F/_ z A $.
+    4rexlimi.9 $e |- F/_ z B $.
+    4rexlimi.10 $e |- F/_ z C $.
+    4rexlimi.11 $e |- ( ( ( w e. A /\ x e. B ) /\ ( y e. C /\ z e. D ) ) -> (
+        ph -> ps ) ) $.
+    $( Inference from Theorem 19.21 of [Margaris] p. 90.  (Restricted
+       quantifier version.) (Contributed by JJ, 12-Apr-2018.) $)
+    4rexlimi $p |- ( E. w e. A E. x e. B E. y e. C E. z e. D ph -> ps ) $=
+      ( wrex cv wcel w3a nfcri nf3an wi wa exp32 3impia rexlimd 3rexlimi ) AEJU
+      BBFCDGHIKLMOPQFUCGUDZCUCHUDZDUCIUDZUEABEJUNUOUPEEFGRUFECHSUFEDITUFUGNUNUO
+      UPEUCJUDZABUHZUHUNUOUIUPUQURUAUJUKULUM $.
+  $}
+
+  ${
+    $d x y $.
+    2rexlimd.1 $e |- F/ x ph $.
+    2rexlimd.2 $e |- F/ y ph $.
+    2rexlimd.3 $e |- F/ x ch $.
+    2rexlimd.4 $e |- F/ y ch $.
+    2rexlimd.5 $e |- F/_ y A $.
+    2rexlimd.6 $e |- ( ph -> ( ( x e. A /\ y e. B ) -> ( ps -> ch ) ) ) $.
+    $( Inference from Theorem 19.23 of [Margaris] p. 90.  (Restricted
+       quantifier version.) (Contributed by JJ, 12-Apr-2018.) $)
+    2rexlimd $p |- ( ph -> ( E. x e. A E. y e. B ps -> ch ) ) $=
+      ( wrex cv wcel wi wa nfcri rexlimd nfan expdimp ex ) ABEGNZCDFHJADOFPZUDC
+      QAUERBCEGAUEEIEDFLSUAKAUEEOGPBCQMUBTUCT $.
+  $}
+
+  ${
+    $d x y z $.
+    3rexlimd.1 $e |- F/ x ph $.
+    3rexlimd.2 $e |- F/ y ph $.
+    3rexlimd.3 $e |- F/ z ph $.
+    3rexlimd.4 $e |- F/ x ch $.
+    3rexlimd.5 $e |- F/ y ch $.
+    3rexlimd.6 $e |- F/ z ch $.
+    3rexlimd.7 $e |- F/_ y A $.
+    3rexlimd.8 $e |- F/_ z A $.
+    3rexlimd.9 $e |- F/_ z B $.
+    3rexlimd.10 $e |- ( ph -> ( ( x e. A /\ y e. B /\ z e. C ) -> ( ps -> ch )
+        ) ) $.
+    $( Inference from Theorem 19.23 of [Margaris] p. 90.  (Restricted
+       quantifier version.) (Contributed by JJ, 12-Apr-2018.) $)
+    3rexlimd $p |- ( ph -> ( E. x e. A E. y e. B E. z e. C ps -> ch ) ) $=
+      ( cv wrex wcel wa wi nfcri nfan 3expd imp32 rexlimd ex 2rexlimd ) ABFIUAZ
+      CDEGHJKMNPADTGUBZETHUBZUCZULCUDAUOUCBCFIAUOFLUMUNFFDGQUEFEHRUEUFUFOAUMUNF
+      TIUBZBCUDZUDAUMUNUPUQSUGUHUIUJUK $.
+  $}
+
+  ${
+    $d y z A $.  $d z B $.  $d ps x y $.  $d ps z $.  $d x z $.
+    rexlimivvv.1 $e |- ( ( x e. A /\ y e. B /\ z e. C ) -> ( ph -> ps ) ) $.
+    $( Inference from Theorem 19.23 of [Margaris] p. 90 (restricted quantifier
+       version).  (Contributed by JJ, 9-Mar-2017.) $)
+    rexlimivvv $p |- ( E. x e. A E. y e. B E. z e. C ph -> ps ) $=
+      ( wrex cv wcel wa wi 3expa rexlimdva rexlimivv ) AEHJBCDFGCKFLZDKGLZMABEH
+      RSEKHLABNIOPQ $.
+  $}
+
+  ${
+    reubii2.1 $e |- ( ( x e. A /\ ph ) <-> ( x e. B /\ ps ) ) $.
+    $( Inference adding different restricted existential quantifiers to each
+       side of an equivalence.  (Contributed by JJ, 9-Feb-2018.) $)
+    reubii2 $p |- ( E! x e. A ph <-> E! x e. B ps ) $=
+      ( cv wcel wa weu wreu eubii df-reu 3bitr4i ) CGZDHAIZCJOEHBIZCJACDKBCEKPQ
+      CFLACDMBCEMN $.
+  $}
+
+  ${
+    $d ph x $.
+    rmobidv2.1 $e |- ( ph -> ( ( x e. A /\ ps ) <-> ( x e. B /\ ch ) ) ) $.
+    $( Formula-building rule for restricted existential quantifier (deduction
+       rule).  (Contributed by JJ, 21-Jun-2017.) $)
+    rmobidv2 $p |- ( ph -> ( E* x e. A ps <-> E* x e. B ch ) ) $=
+      ( cv wcel wa wmo wrmo mobidv df-rmo 3bitr4g ) ADHZEIBJZDKPFICJZDKBDELCDFL
+      AQRDGMBDENCDFNO $.
+  $}
+
+  ${
+    rmobii2.1 $e |- ( ( x e. A /\ ph ) <-> ( x e. B /\ ps ) ) $.
+    $( Inference adding different restricted existential quantifiers to each
+       side of an equivalence.  (Contributed by JJ, 9-Feb-2018.) $)
+    rmobii2 $p |- ( E* x e. A ph <-> E* x e. B ps ) $=
+      ( cv wcel wa wmo wrmo mobii df-rmo 3bitr4i ) CGZDHAIZCJOEHBIZCJACDKBCEKPQ
+      CFLACDMBCEMN $.
+  $}
+
+  ${
+    jj-rabeqbii.1 $e |- A = B $.
+    jj-rabeqbii.2 $e |- ( x e. A -> ( ph <-> ps ) ) $.
+    $( Equality of restricted class abstractions.  (Contributed by JJ,
+       19-Mar-2018.) $)
+    jj-rabeqbii $p |- { x e. A | ph } = { x e. B | ps } $=
+      ( cv wcel wa cab pm5.32i eqcomi eleq2i anbi1i bitr4i abbii df-rab 3eqtr4i
+      crab ) CHZDIZAJZCKUAEIZBJZCKACDTBCETUCUECUCUBBJUEUBABGLUDUBBEDUADEFMNOPQA
+      CDRBCERS $.
+  $}
+
+  ${
+    $d x y A $.  $d y B $.  $d x C $.  $d y C $.  $d x D $.  $d y D $.
+    $d ch y $.  $d ps x $.
+    vtocl2ri.1 $e |- ( x = A -> ( ph <-> ps ) ) $.
+    vtocl2ri.2 $e |- ( y = B -> ( ps <-> ch ) ) $.
+    vtocl2ri.3 $e |- A. x e. C A. y e. D ph $.
+    $( Implicit substitution of 2 classes for 2 set variables.  (Contributed by
+       JJ, 7-Feb-2017.) $)
+    vtocl2ri $p |- ( ( A e. C /\ B e. D ) -> ch ) $=
+      ( rspec2 vtocl2ga ) ABCDEFGHIJKADEHILMN $.
+  $}
+
+  ${
+    $d x y $.
+    spc2egf.1 $e |- F/_ x A $.
+    spc2egf.2 $e |- F/_ y A $.
+    spc2egf.3 $e |- F/_ x B $.
+    spc2egf.4 $e |- F/_ y B $.
+    spc2egf.5 $e |- F/ x ps $.
+    spc2egf.6 $e |- F/ y ps $.
+    spc2egf.7 $e |- ( ( x = A /\ y = B ) -> ( ph <-> ps ) ) $.
+    $( Existential specialization, using implicit substitution.  (Contributed
+       by JJ, 28-Feb-2018.) $)
+    spc2egf $p |- ( ( A e. V /\ B e. W ) -> ( ps -> E. x E. y ph ) ) $=
+      ( wcel wa cv wceq wex cvv elex issetf sylib anim12i nfeq2 sylibr biimprcd
+      eean eximd syl5com ) EGPZFHPZQZCRZESZDRZFSZQZDTZCTZBADTZCTUNUPCTZURDTZQVA
+      ULVCUMVDULEUAPVCEGUBCEIUCUDUMFUAPVDFHUBDFLUCUDUEUPURCDDUOEJUFCUQFKUFUIUGB
+      UTVBCMBUSADNUSABOUHUJUJUK $.
+  $}
+
+  ${
+    $d x y $.
+    spc2gf.1 $e |- F/_ x A $.
+    spc2gf.2 $e |- F/_ y A $.
+    spc2gf.3 $e |- F/_ x B $.
+    spc2gf.4 $e |- F/_ y B $.
+    spc2gf.5 $e |- F/ x ps $.
+    spc2gf.6 $e |- F/ y ps $.
+    spc2gf.7 $e |- ( ( x = A /\ y = B ) -> ( ph <-> ps ) ) $.
+    $( Rule of specialization, using implicit substitution.  (Contributed by
+       JJ, 28-Feb-2018.) $)
+    spc2gf $p |- ( ( A e. V /\ B e. W ) -> ( A. x A. y ph -> ps ) ) $=
+      ( wcel wa wal wn wex nfn cv wceq notbid spc2egf 2nalexn imbitrrdi con4d )
+      EGPFHPQZBADRCRZUIBSZASZDTCTUJSULUKCDEFGHIJKLBCMUABDNUACUBEUCDUBFUCQABOUDU
+      EACDUFUGUH $.
+  $}
+
+  ${
+    $d x y z w A $.  $d w B $.  $d x B $.  $d y B $.  $d z B $.  $d w C $.
+    $d x C $.  $d y C $.  $d z C $.  $d w D $.  $d x D $.  $d y D $.  $d z D $.
+    $d ps w $.  $d ps x $.  $d ps y $.  $d ps z $.
+    spc4egv.1 $e |- ( ( ( w = A /\ x = B ) /\ ( y = C /\ z = D ) ) -> ( ph <->
+        ps ) ) $.
+    $( Existential specialization with 4 quantifiers, using implicit
+       substitution.  (Contributed by JJ, 11-Oct-2017.) $)
+    spc4egv $p |- ( ( ( A e. V /\ B e. W ) /\ ( C e. X /\ D e. Y ) ) -> ( ps ->
+        E. w E. x E. y E. z ph ) ) $=
+      ( wcel wa cv wceq wex elisset anim12i ee4anv eeanv anbi12i bitri biimprcd
+      sylibr 2eximdv syl5com ) GKPZHLPZQZIMPZJNPZQZQZFRGSZCRHSZQZDRISZERJSZQZQZ
+      ETDTZCTFTZBAETDTZCTFTUQURFTZUSCTZQZVADTZVBETZQZQZVFUMVJUPVMUKVHULVIFGKUAC
+      HLUAUBUNVKUOVLDIMUAEJNUAUBUBVFUTCTFTZVCETDTZQVNUTVCFCDEUCVOVJVPVMURUSFCUD
+      VAVBDEUDUEUFUHBVEVGFCBVDADEVDABOUGUIUIUJ $.
+  $}
+
+  ${
+    $d x y z w A $.  $d w B $.  $d x B $.  $d y B $.  $d z B $.  $d w C $.
+    $d x C $.  $d y C $.  $d z C $.  $d w D $.  $d x D $.  $d y D $.  $d z D $.
+    $d ps w $.  $d ps x $.  $d ps y $.  $d ps z $.
+    spc4gv.1 $e |- ( ( ( w = A /\ x = B ) /\ ( y = C /\ z = D ) ) -> ( ph <->
+        ps ) ) $.
+    $( Specialization with 4 quantifiers, using implicit substitution.
+       (Contributed by JJ, 11-Oct-2017.) $)
+    spc4gv $p |- ( ( ( A e. V /\ B e. W ) /\ ( C e. X /\ D e. Y ) ) -> ( A. w
+        A. x A. y A. z ph -> ps ) ) $=
+      ( wcel wa wal wn wex cv notbid spc4egv 2nalexn 2exbii bitri imbitrrdi
+      con4d wceq ) GKPHLPQIMPJNPQQZBAERDRZCRFRZUJBSZASZETDTZCTFTZULSZUNUMCDEFGH
+      IJKLMNFUAGUICUAHUIQDUAIUIEUAJUIQQABOUBUCUQUKSZCTFTUPUKFCUDURUOFCADEUDUEUF
+      UGUH $.
+  $}
+
+  ${
+    rspcf.1 $e |- F/_ x A $.
+    rspcf.2 $e |- F/_ x B $.
+    rspcf.3 $e |- F/ x ps $.
+    rspcf.4 $e |- ( x = A -> ( ph <-> ps ) ) $.
+    $( Restricted specialization, using implicit substitution.  (Contributed by
+       JJ, 12-Apr-2018.) $)
+    rspcf $p |- ( A e. B -> ( A. x e. B ph -> ps ) ) $=
+      ( wral cv wcel wi wal df-ral nfel nfim wceq eleq1 imbi12d pm2.43a
+      biimtrid spcgf ) ACEJCKZELZAMZCNZDELZBACEOUGUHBUFUHBMCDEFUHBCCDEFGPHQUDDR
+      UEUHABUDDESITUCUAUB $.
+  $}
+
+  ${
+    jj-rspcef.1 $e |- F/_ x A $.
+    jj-rspcef.2 $e |- F/_ x B $.
+    jj-rspcef.3 $e |- F/ x ps $.
+    jj-rspcef.4 $e |- ( x = A -> ( ph <-> ps ) ) $.
+    $( Restricted existential specialization, using implicit substitution.
+       (Contributed by JJ, 12-Apr-2018.) $)
+    jj-rspcef $p |- ( ( A e. B /\ ps ) -> E. x e. B ph ) $=
+      ( wcel wa cv wex wrex nfel nfan wceq eleq1 anbi12d spcegf anabsi5 df-rex
+      sylibr ) DEJZBKZCLZEJZAKZCMZACENUDBUIUHUECDEFUDBCCDEFGOHPUFDQUGUDABUFDERI
+      STUAACEUBUC $.
+  $}
+
+  ${
+    $d x A $.  $d x B $.
+    rspcc.1 $e |- F/ x ps $.
+    rspcc.2 $e |- ( x = A -> ( ph <-> ps ) ) $.
+    $( Restricted specialization, using implicit substitution.  (Contributed by
+       JJ, 12-Apr-2018.) $)
+    rspcc $p |- ( A. x e. B ph -> ( A e. B -> ps ) ) $=
+      ( wcel wral rspc com12 ) DEHACEIBABCDEFGJK $.
+  $}
+
+  ${
+    $d x y A $.  $d y B $.  $d x C $.  $d x D $.  $d y D $.
+    rspc2e.1 $e |- F/ x ch $.
+    rspc2e.2 $e |- F/ y ps $.
+    rspc2e.3 $e |- ( x = A -> ( ph <-> ch ) ) $.
+    rspc2e.4 $e |- ( y = B -> ( ch <-> ps ) ) $.
+    $( 2-variable restricted existential specialization, using implicit
+       substitution.  (Contributed by JJ, 12-Apr-2018.) $)
+    rspc2e $p |- ( ( A e. C /\ B e. D /\ ps ) -> E. x e. C E. y e. D ph ) $=
+      ( wcel w3a wrex wa rspce anim2i 3impb nfcv nfrex cv wceq rexbidv syl ) FH
+      NZGINZBOUGCEIPZQZAEIPZDHPUGUHBUJUHBQUIUGCBEGIKMRSTUKUIDFHCDEIDIUAJUBDUCFU
+      DACEILUERUF $.
+  $}
+
+  ${
+    $d x y z A $.  $d y B $.  $d z B $.  $d z C $.  $d x R $.  $d x S $.
+    $d y S $.  $d x T $.  $d y T $.  $d z T $.
+    rspc3.1 $e |- F/ x ch $.
+    rspc3.2 $e |- F/ y th $.
+    rspc3.3 $e |- F/ z ps $.
+    rspc3.4 $e |- ( x = A -> ( ph <-> ch ) ) $.
+    rspc3.5 $e |- ( y = B -> ( ch <-> th ) ) $.
+    rspc3.6 $e |- ( z = C -> ( th <-> ps ) ) $.
+    $( 3-variable restricted specialization, using implicit substitution.
+       (Contributed by JJ, 12-Apr-2018.) $)
+    rspc3 $p |- ( ( A e. R /\ B e. S /\ C e. T ) -> ( A. x e. R A. y e. S A. z
+        e. T ph -> ps ) ) $=
+      ( wral wcel wi wa nfcv nfral cv wceq ralbidv rspc2 rspc sylan9 3impa ) HK
+      UAZILUAZJMUAZAGMTZFLTEKTZBUBUMUNUCUQDGMTZUOBUPURCGMTEFHIKLCEGMEMUDNUEDFGM
+      FMUDOUEEUFHUGACGMQUHFUFIUGCDGMRUHUIDBGJMPSUJUKUL $.
+  $}
+
+  ${
+    $d x y z A $.  $d y B $.  $d z B $.  $d z C $.  $d x R $.  $d x S $.
+    $d y S $.  $d x T $.  $d y T $.  $d z T $.
+    rspc3e.1 $e |- F/ x ch $.
+    rspc3e.2 $e |- F/ y th $.
+    rspc3e.3 $e |- F/ z ps $.
+    rspc3e.4 $e |- ( x = A -> ( ph <-> ch ) ) $.
+    rspc3e.5 $e |- ( y = B -> ( ch <-> th ) ) $.
+    rspc3e.6 $e |- ( z = C -> ( th <-> ps ) ) $.
+    $( 3-variable restricted existential specialization, using implicit
+       substitution.  (Contributed by JJ, 12-Apr-2018.) $)
+    rspc3e $p |- ( ( ( A e. R /\ B e. S /\ C e. T ) /\ ps ) -> E. x e. R E. y
+        e. S E. z e. T ph ) $=
+      ( wrex wcel wa simpl1 simpl2 rspce 3ad2antl3 nfcv nfrex cv rexbidv rspc2e
+      w3a wceq syl3anc ) HKUAZILUAZJMUAZULBUBUOUPDGMTZAGMTZFLTEKTUOUPUQBUCUOUPU
+      QBUDUQUOBURUPDBGJMPSUEUFUSURCGMTEFHIKLCEGMEMUGNUHDFGMFMUGOUHEUIHUMACGMQUJ
+      FUIIUMCDGMRUJUKUN $.
+  $}
+
+  $( Expansion of membership in a class difference.  (Contributed by JJ,
+     30-Jan-2018.) $)
+  eldif2 $p |- ( A e. ( B \ C ) <-> ( A e. B /\ A e/ C ) ) $=
+    ( cdif wcel wn wa wnel eldif df-nel anbi2i bitr4i ) ABCDEABEZACEFZGMACHZGAB
+    CIONMACJKL $.
+
+  ${
+    eldifd2.1 $e |- ( ph -> A e. B ) $.
+    eldifd2.2 $e |- ( ph -> A e/ C ) $.
+    $( If a class is in one class and not another, it is also in their
+       difference.  One-way deduction form of ~ eldif2 .  (Contributed by JJ,
+       30-Jan-2018.) $)
+    eldifd2 $p |- ( ph -> A e. ( B \ C ) ) $=
+      ( wcel wnel cdif eldif2 sylanbrc ) ABCGBDHBCDIGEFBCDJK $.
+  $}
+
+  ${
+    eldifbd2.1 $e |- ( ph -> A e. ( B \ C ) ) $.
+    $( If a class is in the difference of two classes, it is not in the
+       subtrahend.  One-way deduction form of ~ eldif2 .  (Contributed by JJ,
+       30-Jan-2018.) $)
+    eldifbd2 $p |- ( ph -> A e/ C ) $=
+      ( eldifbd neldr ) ABDABCDEFG $.
+  $}
+
+  ${
+    ssri.1 $e |- F/_ x A $.
+    ssri.2 $e |- F/_ x B $.
+    ssri.3 $e |- ( x e. A -> x e. B ) $.
+    $( Inference rule based on subclass definition.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    ssri $p |- A C_ B $=
+      ( wss cv wcel wi dfssf mpgbir ) BCGAHZBIMCIJAABCDEKFL $.
+  $}
+
+  ${
+    abssif.1 $e |- F/_ x A $.
+    abssif.2 $e |- ( ph -> x e. A ) $.
+    $( Inference of abstraction subclass from implication.  (Contributed by NM,
+       20-Jan-2006.) $)
+    abssif $p |- { x | ph } C_ A $=
+      ( cab cv wcel ss2abi abid2f sseqtri ) ABFBGCHZBFCALBEIBCDJK $.
+  $}
+
+  ${
+    $d x B $.
+    rabssiv.1 $e |- ( ( x e. A /\ ps ) -> x e. B ) $.
+    $( Subclass of a restricted class abstraction (inference rule).
+       (Contributed by JJ, 26-Sep-2017.) $)
+    rabssiv $p |- { x e. A | ps } C_ B $=
+      ( crab wss cv wcel wi rabss ex mprgbir ) ABCFDGABHZDIZJBCABCDKNCIAOELM $.
+  $}
+
+  ${
+    ssab2f.1 $e |- F/_ x A $.
+    $( Subclass relation for the restriction of a class abstraction.
+       (Contributed by JJ, 12-Apr-2018.) $)
+    ssab2f $p |- { x | ( x e. A /\ ph ) } C_ A $=
+      ( cv wcel wa simpl abssif ) BECFZAGBCDJAHI $.
+  $}
+
+  ${
+    nfpss.1 $e |- F/_ x A $.
+    nfpss.2 $e |- F/_ x B $.
+    $( If ` x ` is not free in ` A ` and ` B ` , it is not free in ` A C.  B `
+       .  (Contributed by JJ, 19-Apr-2018.) $)
+    nfpss $p |- F/ x A C. B $=
+      ( wpss wss wne wa df-pss nfss nfne nfan nfxfr ) BCFBCGZBCHZIABCJOPAABCDEK
+      ABCDELMN $.
+  $}
+
+  $( Implication of membership in a class difference.  (Contributed by JJ,
+     11-Jun-2018.) $)
+  eldifn2 $p |- ( A e. ( B \ C ) -> A e/ C ) $=
+    ( cdif wcel wnel eldif2 simprbi ) ABCDEABEACFABCGH $.
+
+  $( Equality theorem when subsets are removed.  (Contributed by JJ,
+     4-May-2018.) $)
+  ssdifeq $p |- ( ( A C_ C /\ B C_ C ) -> ( ( C \ A ) = ( C \ B ) <-> A = B ) )
+      $=
+    ( wss wa cdif wceq difeq2 adantl dfss biimpi incom eqtrdi ad2antrr ad2antlr
+    cin dfin4 3eqtr4d ex impbid1 ) ACDZBCDZEZCAFZCBFZGZABGZUCUFUGUCUFECUDFZCUEF
+    ZABUFUHUIGUCUDUECHIUAAUHGUBUFUAACAPZUHUAAACPZUJUAAUKGACJKACLMCAQMNUBBUIGUAU
+    FUBBCBPZUIUBBBCPZULUBBUMGBCJKBCLMCBQMORSABCHT $.
+
+  $( If two classes are in a subclass relation but have no members in common,
+     then one class is empty.  (Contributed by JJ, 14-Apr-2017.) $)
+  inss0 $p |- ( ( A C_ B /\ ( A i^i B ) = (/) ) -> A = (/) ) $=
+    ( wss cin c0 wceq wi dfss eqeq1 biimprd sylbi imp ) ABCZABDZEFZAEFZMANFZOPG
+    ABHQPOANEIJKL $.
+
+  ${
+    ifnecl.1 $e |- B =/= C $.
+    $( Infer inequality of a conditional with a class.  (Contributed by JJ,
+       5-Mar-2017.) $)
+    ifnecl $p |- A =/= if ( A = B , C , B ) $=
+      ( wceq cif wn wa wo wi df-ne mpbi eqeq1 mtbiri imnan pm3.24 ancom pm3.2ni
+      wne mtbi eqif mtbir mpbir ) AABEZCBFZSAUEEZGUFUDACEZHZUDGZUDHZIUHUJUDUGGJ
+      UHGUDUGBCEZBCSUKGDBCKLABCMNUDUGOLUDUIHUJUDPUDUIQTRUDACBUAUBAUEKUC $.
+  $}
+
+  $( Construct an if expression from two implications, closed form.  Compare ~
+     eqif .  (Contributed by JJ, 14-Jun-2016.) $)
+  ifcase $p |- ( ( ( ph -> A = C ) /\ ( -. ph -> B = C ) ) -> if ( ph , A , B )
+      = C ) $=
+    ( wceq wi cif iftrue eqcomd eqeq1d biimpd a2i adantr iffalse adantl pm2.61d
+    wn wa ) ABDEZFZAQZCDEZFZRAABCGZDEZTAUEFUCASUEASUEABUDDAUDBABCHIJKLMUCUAUEFT
+    UAUBUEUAUBUEUACUDDUAUDCABCNIJKLOP $.
+
+  ${
+    ifcasei.1 $e |- ( ph -> A = C ) $.
+    ifcasei.2 $e |- ( -. ph -> B = C ) $.
+    $( Construct an if expression from two implications, inference form.
+       (Contributed by JJ, 14-Jun-2016.) $)
+    ifcasei $p |- if ( ph , A , B ) = C $=
+      ( cif wceq iftrue eqtrd wn iffalse pm2.61i ) AABCGZDHANBDABCIEJAKNCDABCLF
+      JM $.
+  $}
+
+  ${
+    ifcased.1 $e |- ( ph -> ( ps -> A = C ) ) $.
+    ifcased.2 $e |- ( ph -> ( -. ps -> B = C ) ) $.
+    $( Construct an if expression from two implications, deduction form.
+       (Contributed by JJ, 14-Jun-2016.) $)
+    ifcased $p |- ( ph -> if ( ps , A , B ) = C ) $=
+      ( cif wceq wa iftrue adantl imp eqtrd wn iffalse pm2.61dan ) ABBCDHZEIABJ
+      RCEBRCIABCDKLABCEIFMNABOZJRDESRDIABCDPLASDEIGMNQ $.
+  $}
+
+  ${
+    jj-iftrued.1 $e |- ( ph -> ps ) $.
+    jj-iftrued.2 $e |- ( ph -> A = C ) $.
+    $( Deduce an if expression from a true proposition and an equivalence.
+       (Contributed by JJ, 16-Jun-2016.) $)
+    jj-iftrued $p |- ( ph -> if ( ps , A , B ) = C ) $=
+      ( cif wceq iftrue syl eqtrd ) ABCDHZCEABMCIFBCDJKGL $.
+  $}
+
+  ${
+    jj-iffalsed.1 $e |- ( ph -> -. ps ) $.
+    jj-iffalsed.2 $e |- ( ph -> B = C ) $.
+    $( Deduce an if expression from a false proposition and an equivalence.
+       (Contributed by JJ, 16-Jun-2016.) $)
+    jj-iffalsed $p |- ( ph -> if ( ps , A , B ) = C ) $=
+      ( cif wn wceq iffalse syl eqtrd ) ABCDHZDEABINDJFBCDKLGM $.
+  $}
+
+  $( A member of an unordered pair of classes is one or the other of them.
+     Exercise 1 of [TakeutiZaring] p. 15.  (Contributed by JJ, 10-May-2017.) $)
+  jj-elpr2g $p |- ( ( B e. _V /\ C e. _V ) -> ( A e. { B , C } <-> ( A = B \/ A
+      = C ) ) ) $=
+    ( cvv wcel wa cpr wceq wo elprg ibi eleq1a jaao biimprd syli impbid2 ) BDEZ
+    CDEZFZABCGZEZABHZACHZIZUAUDABCTJKUDSADEZUAQUBUERUCBDALCDALMUEUAUDABCDJNOP
+    $.
+
+  $( If the intersection of two classes is a singleton set, then its element is
+     a member of both classes.  (Contributed by JJ, 6-Sep-2018.) $)
+  insnel $p |- ( ( A i^i B ) = { x } -> ( x e. A /\ x e. B ) ) $=
+    ( cin cv csn wceq wcel wa vex snid eleq2 mpbiri elin sylib ) BCDZAEZFZGZQPH
+    ZQBHQCHISTQRHQAJKPRQLMQBCNO $.
+
+  $( If the intersection of two classes is a singleton set, then its element is
+     a member of the left class.  (Contributed by JJ, 6-Sep-2018.) $)
+  insnell $p |- ( ( A i^i B ) = { x } -> x e. A ) $=
+    ( cin cv csn wceq wcel insnel simpld ) BCDAEZFGKBHKCHABCIJ $.
+
+  $( If the intersection of two classes is a singleton set, then its element is
+     a member of the right class.  (Contributed by JJ, 6-Sep-2018.) $)
+  insnelr $p |- ( ( A i^i B ) = { x } -> x e. B ) $=
+    ( cin cv csn wceq wcel insnel simprd ) BCDAEZFGKBHKCHABCIJ $.
+
+  $( If the intersection of two classes is a singleton set and its element is a
+     set, then its element is a member of the left class.  (Contributed by JJ,
+     6-Sep-2018.) $)
+  insnelcl $p |- ( ( C e. V /\ ( A i^i B ) = { C } ) -> C e. A ) $=
+    ( wcel cin csn wceq wa elinsn simpld ) CDEABFCGHICAECBECABDJK $.
+
+  $( If the intersection of two classes is a singleton set and its element is a
+     set, then its element is a member of the right class.  (Contributed by JJ,
+     6-Sep-2018.) $)
+  insnelcr $p |- ( ( C e. V /\ ( A i^i B ) = { C } ) -> C e. B ) $=
+    ( wcel cin csn wceq wa elinsn simprd ) CDEABFCGHICAECBECABDJK $.
+
+  $( Equality theorem for unordered triples.  (Contributed by JJ, 15-Feb-2017.)
+     $)
+  tpeq123 $p |- ( ( A = D /\ B = E /\ C = F ) -> { A , B , C } = { D , E , F }
+      ) $=
+    ( wceq w3a ctp tpeq1 3ad2ant1 tpeq2 3ad2ant2 tpeq3 3ad2ant3 3eqtrd ) ADGZBE
+    GZCFGZHABCIZDBCIZDECIZDEFIZQRTUAGSADBCJKRQUAUBGSBEDCLMSQUBUCGRCFDENOP $.
+
+  $( Swap 1st and 3rd members of an unordered triple.  (Contributed by JJ,
+     15-Feb-2017.) $)
+  tpcomc $p |- { A , B , C } = { C , B , A } $=
+    ( ctp tpcomb tprot eqtri ) ABCDACBDCBADABCEACBFG $.
+
+  $( Two distinct elements of a class.  (Contributed by JJ, 15-Feb-2018.) $)
+  2eldifsn $p |- ( ( A e. C /\ B e. ( D \ { A } ) ) <-> ( A e. C /\ B e. D /\ A
+      =/= B ) ) $=
+    ( wcel csn cdif wa wne w3a eldifsn necom anbi2i bitri 3anass bitr4i ) ACEZB
+    DAFGEZHQBDEZABIZHZHQSTJRUAQRSBAIZHUABDAKUBTSBALMNMQSTOP $.
+
+  $( Symmetry of two distinct elements of a class.  (Contributed by JJ,
+     1-Mar-2018.) $)
+  2eldifbi $p |- ( ( A e. C /\ B e. ( C \ { A } ) ) <-> ( B e. C /\ A e. ( C \
+      { B } ) ) ) $=
+    ( wcel wne csn cdif necom anbi2i anass bitr4i anbi1i 3bitri eldifsn 3bitr4i
+    wa ancom ) ACDZBCDZBAEZPZPZSRABEZPZPZRBCAFGDZPSACBFGDZPUBRSPZUCPZSRPZUCPUEU
+    BRSUCPZPUIUAUKRTUCSBAHIIRSUCJKUHUJUCRSQLSRUCJMUFUARBCANIUGUDSACBNIO $.
+
+  $( Subset of a class with an element removed.  (Contributed by JJ,
+     7-Mar-2017.) $)
+  elsssn $p |- ( A C_ ( B \ { C } ) <-> ( A C_ B /\ C e/ A ) ) $=
+    ( csn cdif wss cin wceq wnel difss2 ssdifin0 jca reldisj biimpa impbii wcel
+    c0 wa wn disjsn df-nel bitr4i anbi2i bitri ) ABCDZEFZABFZAUEGQHZRZUGCAIZRUF
+    UIUFUGUHABUEJABUEKLUGUHUFAUEBMNOUHUJUGUHCAPSUJACTCAUAUBUCUD $.
+
+  $( An intersection is unchanged if a single element not belonging to one side
+     is removed from the other.  (Contributed by JJ, 3-May-2017.) $)
+  difinsn1 $p |- ( -. C e. A -> ( A i^i B ) = ( A i^i ( B \ { C } ) ) ) $=
+    ( wcel wn csn cdif cin indif2 wceq elin simplbi con3i difsn syl eqtr2id )
+    CADZEZABCFZGHABHZSGZTABSIRCTDZEUATJUBQUBQCBDCABKLMCTNOP $.
+
+  $( An intersection is unchanged if a single element not belonging to one side
+     is removed from the other.  (Contributed by JJ, 3-May-2017.) $)
+  difinsn2 $p |- ( -. C e. B -> ( A i^i B ) = ( ( A \ { C } ) i^i B ) ) $=
+    ( wcel wn csn cdif cin indif1 wceq elin simprbi con3i difsn syl eqtr2id )
+    CBDZEZACFZGBHABHZSGZTABSIRCTDZEUATJUBQUBCADQCABKLMCTNOP $.
+
+  $( An intersection is unchanged if a single element not belonging to one side
+     is removed from the other.  (Contributed by JJ, 3-May-2017.) $)
+  difinsn12 $p |- ( ( -. C e. A /\ -. D e. B ) -> ( A i^i B ) = ( ( A \ { D } )
+      i^i ( B \ { C } ) ) ) $=
+    ( wcel wn cin csn cdif difinsn1 wceq eldifi con3i difinsn2 syl sylan9eq )
+    CAEFDBEZFZABGABCHZIZGZADHITGZABCJRDTEZFUAUBKUCQDBSLMATDNOP $.
+
+  $( If removal of a single element makes a class empty, then the class is the
+     singleton of that element.  (Contributed by JJ, 26-Jun-2018.) $)
+  dif0sn $p |- ( ( A e. B /\ ( B \ { A } ) = (/) ) -> B = { A } ) $=
+    ( wcel csn cdif c0 cun uneq1 difsnid uncom un0 eqtri a1i eqeq12d imbitrid
+    imp wceq ) ABCZBADZEZFQZBSQZUATSGZFSGZQRUBTFSHRUCBUDSBAIUDSQRUDSFGSFSJSKLMN
+    OP $.
+
+  ${
+    $d A a b c $.  $d B b $.  $d B c $.  $d C c $.  $d D a $.  $d D b $.
+    $d D c $.  $d E a $.  $d E b $.  $d E c $.  $d F a $.  $d F b $.  $d F c $.
+    $d G a $.  $d G b $.  $d G c $.
+    jj-tpssg.1 $e |- ( ph -> A e. E ) $.
+    jj-tpssg.2 $e |- ( ph -> B e. F ) $.
+    jj-tpssg.3 $e |- ( ph -> C e. G ) $.
+    $( A triplet of elements of a class is a subset of the class.  (Contributed
+       by NM, 9-Apr-1994.) (Proof shortened by Andrew Salmon, 29-Jun-2011.)
+       (Revised by FL, 17-May-2016.) $)
+    jj-tpssg $p |- ( ph -> ( ( A e. D /\ B e. D /\ C e. D ) <-> { A , B , C }
+        C_ D ) ) $=
+      ( va vb vc wcel w3a ctp wss wb cv wceq eleq1 3anbi1d tpeq1 sseq1d bibi12d
+      3anbi2d tpeq2 3anbi3d tpeq3 vex tpss a1i vtocl3ga syl3anc ) ABFOCGODHOBEO
+      ZCEOZDEOZPZBCDQZERZSZIJKLTZEOZMTZEOZNTZEOZPZVCVEVGQZERZSZUPVFVHPZBVEVGQZE
+      RZSUPUQVHPZBCVGQZERZSVBLMNBCDFGHVCBUAZVIVMVKVOVSVDUPVFVHVCBEUBUCVSVJVNEVC
+      BVEVGUDUEUFVECUAZVMVPVOVRVTVFUQUPVHVECEUBUGVTVNVQEVECBVGUHUEUFVGDUAZVPUSV
+      RVAWAVHURUPUQVGDEUBUIWAVQUTEVGDBCUJUEUFVLVCFOVEGOVGHOPVCVEVGELUKMUKNUKULU
+      MUNUO $.
+  $}
+
+  $( A triple is a subset of an unordered quadruple containing its members.
+     (Contributed by JJ, 1-Feb-2017.) $)
+  tpssqd1 $p |- { A , B , C } C_ ( { A , B } u. { C , D } ) $=
+    ( ctp cpr csn cun df-tp wss snsspr1 unss2 ax-mp eqsstri ) ABCEABFZCGZHZOCDF
+    ZHZABCIPRJQSJCDKPROLMN $.
+
+  $( A triple is a subset of an unordered quadruple containing its members.
+     (Contributed by JJ, 1-Feb-2017.) $)
+  tpssqd2 $p |- { A , B , D } C_ ( { A , B } u. { C , D } ) $=
+    ( ctp cpr csn cun df-tp wss snsspr2 unss2 ax-mp eqsstri ) ABDEABFZDGZHZOCDF
+    ZHZABDIPRJQSJCDKPROLMN $.
+
+  $( A triple is a subset of an unordered quadruple containing its members.
+     (Contributed by JJ, 1-Feb-2017.) $)
+  tpssqd3 $p |- { A , C , D } C_ ( { A , B } u. { C , D } ) $=
+    ( ctp csn cpr cun tpass wss snsspr1 unss1 ax-mp eqsstri ) ACDEAFZCDGZHZABGZ
+    PHZACDIORJQSJABKORPLMN $.
+
+  $( A triple is a subset of an unordered quadruple containing its members.
+     (Contributed by JJ, 1-Feb-2017.) $)
+  tpssqd4 $p |- { B , C , D } C_ ( { A , B } u. { C , D } ) $=
+    ( ctp csn cpr cun tpass wss snsspr2 unss1 ax-mp eqsstri ) BCDEBFZCDGZHZABGZ
+    PHZBCDIORJQSJABKORPLMN $.
+
+  $( Members of an unordered quadruple of classes.  (Contributed by JJ,
+     10-Feb-2017.) $)
+  elqdg $p |- ( A e. V -> ( A e. ( { B , C } u. { D , E } ) <-> ( ( A = B \/ A
+      = C ) \/ ( A = D \/ A = E ) ) ) ) $=
+    ( cpr cun wcel wo wceq elun elprg orbi12d bitrid ) ABCGZDEGZHIAPIZAQIZJAFIZ
+    ABKACKJZADKAEKJZJAPQLTRUASUBABCFMADEFMNO $.
+
+  $( A member of an unordered quadruple of classes is one of them.
+     (Contributed by JJ, 10-Feb-2017.) $)
+  elqdi $p |- ( A e. ( { B , C } u. { D , E } ) -> ( ( A = B \/ A = C ) \/ ( A
+      = D \/ A = E ) ) ) $=
+    ( cpr cun wcel wceq wo elqdg ibi ) ABCFDEFGZHABIACIJADIAEIJJABCDEMKL $.
+
+  ${
+    elqd.1 $e |- A e. _V $.
+    $( A member of an unordered quadruple of classes is one of them.
+       (Contributed by JJ, 10-Feb-2017.) $)
+    elqd $p |- ( A e. ( { B , C } u. { D , E } ) <-> ( ( A = B \/ A = C ) \/ (
+        A = D \/ A = E ) ) ) $=
+      ( cvv wcel cpr cun wceq wo wb elqdg ax-mp ) AGHABCIDEIJHABKACKLADKAEKLLMF
+      ABCDEGNO $.
+  $}
+
+  $( One of the four elements of an unordered quadruple.  (Contributed by JJ,
+     6-Mar-2017.) $)
+  qdid1g $p |- ( A e. _V -> A e. ( { A , B } u. { C , D } ) ) $=
+    ( cvv wcel cpr cun wceq wo eqid orci elqdg mpbiri ) AEFAABGCDGHFAAIZABIZJZA
+    CIADIJZJQROPAKLLAABCDEMN $.
+
+  $( One of the four elements of an unordered quadruple.  (Contributed by JJ,
+     6-Mar-2017.) $)
+  qdid2g $p |- ( B e. _V -> B e. ( { A , B } u. { C , D } ) ) $=
+    ( cvv wcel cpr cun wceq wo eqid olci orci elqdg mpbiri ) BEFBABGCDGHFBAIZBB
+    IZJZBCIBDIJZJRSQPBKLMBABCDENO $.
+
+  $( One of the four elements of an unordered quadruple.  (Contributed by JJ,
+     6-Mar-2017.) $)
+  qdid3g $p |- ( C e. _V -> C e. ( { A , B } u. { C , D } ) ) $=
+    ( cvv wcel cpr cun wceq wo eqid orci olci elqdg mpbiri ) CEFCABGCDGHFCAICBI
+    JZCCIZCDIZJZJSPQRCKLMCABCDENO $.
+
+  $( One of the four elements of an unordered quadruple.  (Contributed by JJ,
+     6-Mar-2017.) $)
+  qdid4g $p |- ( D e. _V -> D e. ( { A , B } u. { C , D } ) ) $=
+    ( cvv wcel cpr cun wceq wo eqid olci elqdg mpbiri ) DEFDABGCDGHFDAIDBIJZDCI
+    ZDDIZJZJROQPDKLLDABCDEMN $.
+
+  ${
+    qdid1.1 $e |- A e. _V $.
+    $( One of the four elements of an unordered quadruple.  (Contributed by JJ,
+       6-Mar-2017.) $)
+    qdid1 $p |- A e. ( { A , B } u. { C , D } ) $=
+      ( cvv wcel cpr cun qdid1g ax-mp ) AFGAABHCDHIGEABCDJK $.
+  $}
+
+  ${
+    qdid2.1 $e |- A e. _V $.
+    $( One of the four elements of an unordered quadruple.  (Contributed by JJ,
+       6-Mar-2017.) $)
+    qdid2 $p |- A e. ( { B , A } u. { C , D } ) $=
+      ( cvv wcel cpr cun qdid2g ax-mp ) AFGABAHCDHIGEBACDJK $.
+  $}
+
+  ${
+    qdid3.1 $e |- A e. _V $.
+    $( One of the four elements of an unordered quadruple.  (Contributed by JJ,
+       6-Mar-2017.) $)
+    qdid3 $p |- A e. ( { B , C } u. { A , D } ) $=
+      ( cvv wcel cpr cun qdid3g ax-mp ) AFGABCHADHIGEBCADJK $.
+  $}
+
+  ${
+    qdid4.1 $e |- A e. _V $.
+    $( One of the four elements of an unordered quadruple.  (Contributed by JJ,
+       6-Mar-2017.) $)
+    qdid4 $p |- A e. ( { B , C } u. { D , A } ) $=
+      ( cvv wcel cpr cun qdid4g ax-mp ) AFGABCHDAHIGEBCDAJK $.
+  $}
+
+  $( Reverse equality lemma for unordered triples.  If two unordered triples
+     have the same second and third elements, the first elements are equal.
+     (Contributed by JJ, 16-Feb-2017.) $)
+  tpeqr1 $p |- ( ( A e. _V /\ A =/= C /\ A =/= D ) -> ( { A , C , D } = { B , C
+      , D } -> A = B ) ) $=
+    ( cvv wcel wne w3a ctp wceq w3o wi tpid1g eleq2 syl5ibcom eltpg sylibd
+    3ad2ant1 idd simp2 neneqd pm2.21d simp3 3jaod syld ) AEFZACGZADGZHZACDIZBCD
+    IZJZABJZACJZADJZKZUMUFUGULUPLUHUFULAUKFZUPUFAUJFULUQAECDMUJUKANOABCDEPQRUIU
+    MUMUNUOUIUMSUIUNUMUIACUFUGUHTUAUBUIUOUMUIADUFUGUHUCUAUBUDUE $.
+
+  $( Reverse equality lemma for unordered triples.  If two unordered triples
+     have the same first and third elements, the second elements are equal.
+     (Contributed by JJ, 16-Feb-2017.) $)
+  tpeqr2 $p |- ( ( A e. _V /\ A =/= C /\ A =/= D ) -> ( { C , A , D } = { C , B
+      , D } -> A = B ) ) $=
+    ( cvv wcel wne w3a ctp wceq w3o wi tpid2g eleq2 syl5ibcom eltpg sylibd
+    3ad2ant1 simp2 neneqd pm2.21d idd simp3 3jaod syld ) AEFZACGZADGZHZCADIZCBD
+    IZJZACJZABJZADJZKZUNUFUGULUPLUHUFULAUKFZUPUFAUJFULUQAECDMUJUKANOACBDEPQRUIU
+    MUNUNUOUIUMUNUIACUFUGUHSTUAUIUNUBUIUOUNUIADUFUGUHUCTUAUDUE $.
+
+  $( Reverse equality lemma for unordered triples.  If two unordered triples
+     have the same first and second elements, the third elements are equal.
+     (Contributed by JJ, 16-Feb-2017.) $)
+  tpeqr3 $p |- ( ( A e. _V /\ A =/= C /\ A =/= D ) -> ( { C , D , A } = { C , D
+      , B } -> A = B ) ) $=
+    ( cvv wcel wne w3a ctp wceq w3o wi tpid3g eleq2 syl5ibcom eltpg sylibd
+    3ad2ant1 simp2 neneqd pm2.21d simp3 idd 3jaod syld ) AEFZACGZADGZHZCDAIZCDB
+    IZJZACJZADJZABJZKZUOUFUGULUPLUHUFULAUKFZUPUFAUJFULUQAECDMUJUKANOACDBEPQRUIU
+    MUOUNUOUIUMUOUIACUFUGUHSTUAUIUNUOUIADUFUGUHUBTUAUIUOUCUDUE $.
+
+  $( Equality relationship for two unordered triples with distinct members.
+     (Contributed by JJ, 16-Feb-2017.) $)
+  tpeq123bg $p |- ( ( ( A e. V /\ B e. W /\ C e. X ) /\ ( A =/= B /\ A =/= C /\
+      B =/= C ) ) -> ( { A , B , C } = { D , E , F } <-> ( ( ( A = D /\ B = E
+      /\ C = F ) \/ ( A = D /\ B = F /\ C = E ) ) \/ ( ( A = E /\ B = D /\ C =
+      F ) \/ ( A = E /\ B = F /\ C = D ) ) \/ ( ( A = F /\ B = D /\ C = E ) \/
+      ( A = F /\ B = E /\ C = D ) ) ) ) ) $=
+    ( wcel w3a wne wa ctp wceq wo w3o wi simpl1 simpl2 simpr1 simpl3 id necomd
+    adantl 3anim123dan tpid1g eleq2 syl5ibcom eltpi syl6 3ad2ant1 adantr tpeq1
+    eqeq2d biimparc tpid2g ad2antrr imp neneqd pm2.21d simprr cvv elex 3anim1i
+    tpeq2 tpeqr3 syl2im jca orcd expr adantll tpeq3 tpcomb eqtrdi olcd 3jaod
+    adantlll mpd sylan2 3andisjd tpcoma eqtrid tprot 3orim123d ex 3adantl1 mpdd
+    syl31anc tpeq123 jaoi eqtr4di tpcomc 3jaoi impbid1 ) AGJZBHJZCIJZKZABLZACLZ
+    BCLZKZMZABCNZDEFNZOZADOZBEOZCFOZKZXHBFOZCEOZKZPZAEOZBDOZXJKZXPXLCDOZKZPZAFO
+    ZXQXMKZYBXIXSKZPZQZXDWPWQWTWRCALZCBLZKZXGYFRWPWQWRXCSWPWQWRXCTWSWTXAXBUAWSW
+    TWRXAYGXBYHWPWQWRWTUBXAYGWSXAACXAUCUDUEXBYHWSXBBCXBUCUDUEUFWPWQWTKZYIMXGXHX
+    PYBQZYFYJXGYKRZYIWPWQYLWTWPXGAXFJZYKWPAXEJXGYMAGBCUGXEXFAUHUIADEFUJUKULUMWQ
+    WTYIXGYKYFRZRWPWQWTMYIMZXGYNYOXGMZXHXOXPYAYBYEYPXHXIXJXLXMYOXGXHXIXJMZXLXMM
+    ZPZXGXHMYOXEAEFNZOZYSXHUUAXGXHYTXFXEADEFUNUOUPYOUUAMBAOZXIXLQZYSYOUUAUUCWQU
+    UAUUCRWTYIWQUUABYTJZUUCWQBXEJZUUAUUDBHACUQZXEYTBUHUIBAEFUJUKURUSWTYIUUAUUCY
+    SRWQWTYIMZUUAMUUBYSXIXLWTUUBYSRYIUUAWTUUBYSWTBAWTABWTUCUDUTZVAURYIUUAXIYSRW
+    TYIUUAXIYSYIUUAXIMZMZYQYRUUJXIXJYIUUAXIVBYIUUIXJYICVCJZYGYHKZUUIXEABFNZOZXJ
+    WRUUKYGYHCIVDVEZXIUUNUUAXIUUMYTXEBEAFVFUOUPCFABVGZVHUSVIVJVKVLYIUUAXLYSRWTY
+    IUUAXLYSYIUUAXLMZMZYRYQUURXLXMYIUUAXLVBYIUUQXMYIUULUUQXEABENZOZXMUUOUUQXEAE
+    BNZUUSXLXEUVAOUUAXLUVAYTXEBFAEVMUOUPAEBVNVOCEABVGZVHUSVIVPVKVLVQVRVSVTVKWAY
+    PXPXQXJXLXSYOXGXPXQXJMZXLXSMZPZXGXPMYOXEADFNZOZUVEXPUVGXGXPUVFXFXEXPUVFDAFN
+    XFADFWBAEDFVFWCUOUPYOUVGMUUBXQXLQZUVEYOUVGUVHWQUVGUVHRWTYIWQUVGBUVFJZUVHWQU
+    UEUVGUVIUUFXEUVFBUHUIBADFUJUKURUSWTYIUVGUVHUVERWQUUGUVGMUUBUVEXQXLWTUUBUVER
+    YIUVGWTUUBUVEUUHVAURYIUVGXQUVERWTYIUVGXQUVEYIUVGXQMZMZUVCUVDUVKXQXJYIUVGXQV
+    BYIUVJXJYIUULUVJUUNXJUUOXQUUNUVGXQUUMUVFXEBDAFVFUOUPUUPVHUSVIVJVKVLYIUVGXLU
+    VERWTYIUVGXLUVEYIUVGXLMZMZUVDUVCUVMXLXSYIUVGXLVBYIUVLXSYIUULUVLXEABDNZOZXSU
+    UOUVLXEADBNZUVNXLXEUVPOZUVGXLUVPUVFXEBFADVMUOUPADBVNZVOCDABVGZVHUSVIVPVKVLV
+    QVRVSVTVKWAYPYBXQXMXIXSYOXGYBXQXMMZXIXSMZPZXGYBMYOXEADENZOZUWBYBUWDXGYBUWCX
+    FXEYBUWCDEANXFADEWDAFDEVMWCUOUPYOUWDMUUBXQXIQZUWBYOUWDUWEWQUWDUWERWTYIWQUWD
+    BUWCJZUWEWQUUEUWDUWFUUFXEUWCBUHUIBADEUJUKURUSWTYIUWDUWEUWBRWQUUGUWDMUUBUWBX
+    QXIWTUUBUWBRYIUWDWTUUBUWBUUHVAURYIUWDXQUWBRWTYIUWDXQUWBYIUWDXQMZMZUVTUWAUWH
+    XQXMYIUWDXQVBYIUWGXMYIUULUWGUUTXMUUOXQUUTUWDXQUUSUWCXEBDAEVFUOUPUVBVHUSVIVJ
+    VKVLYIUWDXIUWBRWTYIUWDXIUWBYIUWDXIMZMZUWAUVTUWJXIXSYIUWDXIVBYIUWIXSYIUULUWI
+    UVOXSUUOUWIXEUVPUVNXIUVQUWDXIUVPUWCXEBEADVMUOUPUVRVOUVSVHUSVIVPVKVLVQVRVSVT
+    VKWAWEWFWGWHWIXOXGYAYEXKXGXNABCDEFWJXNXEDFENXFABCDFEWJDFEVNVOWKXRXGXTXRXEED
+    FNXFABCEDFWJEDFWBVOXTXEEFDNXFABCEFDWJDEFWDWLWKYCXGYDYCXEFDENXFABCFDEWJFDEWD
+    VOYDXEFEDNXFABCFEDWJFEDWMVOWKWNWO $.
+
+  $( Unordered single and pair equivalence under member equivalence.
+     (Contributed by JJ, 28-Jan-2017.) $)
+  snpreq $p |- ( A = B -> { A } = { A , B } ) $=
+    ( wceq csn cpr dfsn2 preq2 eqtrid ) ABCADAAEABEAFABAGH $.
+
+  $( Unordered pair and triple equivalence under member equivalence.
+     (Contributed by JJ, 27-Jan-2017.) $)
+  prtpeq12 $p |- ( A = B -> { A , C } = { A , B , C } ) $=
+    ( wceq cpr ctp tpidm12 tpeq2 eqtr3id ) ABDACEAACFABCFACGABACHI $.
+
+  $( Unordered pair and triple equivalence under member equivalence.
+     (Contributed by JJ, 27-Jan-2017.) $)
+  prtpeq13 $p |- ( A = C -> { A , B } = { A , B , C } ) $=
+    ( wceq cpr ctp tpidm13 tpeq3 eqtr3id ) ACDABEABAFABCFABGACABHI $.
+
+  $( Unordered pair and triple equivalence under member equivalence.
+     (Contributed by JJ, 27-Jan-2017.) $)
+  prtpeq23 $p |- ( B = C -> { A , B } = { A , B , C } ) $=
+    ( wceq cpr ctp tpidm23 tpeq3 eqtr3id ) BCDABEABBFABCFABGBCABHI $.
+
+  $( Unordered triple and quadruple equivalence under member equivalence.
+     (Contributed by JJ, 28-Jan-2017.) $)
+  tpqdeq12 $p |- ( A = B -> { A , C , D } = ( { A , B } u. { C , D } ) ) $=
+    ( wceq ctp csn cpr cun tpass snpreq uneq1d eqtrid ) ABEZACDFAGZCDHZIABHZPIA
+    CDJNOQPABKLM $.
+
+  $( Unordered triple and quadruple equivalence under member equivalence.
+     (Contributed by JJ, 28-Jan-2017.) $)
+  tpqdeq13 $p |- ( A = C -> { A , B , D } = ( { A , B } u. { C , D } ) ) $=
+    ( ctp csn cpr tpass snpreq uneq1d tpcomb uneq1i qdass 3eqtr4i eqtrdi eqtrid
+    wceq cun ) ACQZABDEAFZBDGZRZABGCDGRZABDHSUBACGZUARZUCSTUDUAACIJACBEZDFZRABC
+    EZUGRUEUCUFUHUGACBKLACBDMABCDMNOP $.
+
+  $( Unordered triple and quadruple equivalence under member equivalence.
+     (Contributed by JJ, 28-Jan-2017.) $)
+  tpqdeq14 $p |- ( A = D -> { A , B , C } = ( { A , B } u. { C , D } ) ) $=
+    ( ctp csn cpr tpass snpreq uneq1d tprot uneq2i qdassr 3eqtr4i eqtrdi eqtrid
+    wceq cun ) ADQZABCEAFZBCGZRZABGCDGRZABCHSUBADGZUARZUCSTUDUAADIJTDBCEZRTBCDE
+    ZRUEUCUFUGTDBCKLADBCMABCDMNOP $.
+
+  $( Unordered triple and quadruple equivalence under member equivalence.
+     (Contributed by JJ, 28-Jan-2017.) $)
+  tpqdeq23 $p |- ( B = C -> { A , B , D } = ( { A , B } u. { C , D } ) ) $=
+    ( wceq cpr csn cun ctp prtpeq23 uneq1d df-tp qdass 3eqtr4g ) BCEZABFZDGZHAB
+    CIZQHABDIPCDFHOPRQABCJKABDLABCDMN $.
+
+  $( Unordered triple and quadruple equivalence under member equivalence.
+     (Contributed by JJ, 28-Jan-2017.) $)
+  tpqdeq24 $p |- ( B = D -> { A , B , C } = ( { A , B } u. { C , D } ) ) $=
+    ( wceq ctp cpr csn cun df-tp a1i prtpeq23 uneq1d qdass uneq2i eqtr3i 3eqtrd
+    prcom ) BDEZABCFZABGZCHZIZABDFZUBIZUACDGZIZTUCESABCJKSUAUDUBABDLMUEUGESUADC
+    GZIUEUGABDCNUHUFUADCROPKQ $.
+
+  $( Unordered triple and quadruple equivalence under member equivalence.
+     (Contributed by JJ, 28-Jan-2017.) $)
+  tpqdeq34 $p |- ( C = D -> { A , B , C } = ( { A , B } u. { C , D } ) ) $=
+    ( wceq ctp cpr csn cun df-tp snpreq uneq2d eqtrid ) CDEZABCFABGZCHZIOCDGZIA
+    BCJNPQOCDKLM $.
+
+  $( When two triples that differ by 1 element are both subclasses of a given
+     class, then the quadruple resulting from their union is also a subclass of
+     that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  tpqdss1 $p |- ( ( { A , B , C } C_ E /\ { A , B , D } C_ E ) -> ( { A , B }
+      u. { C , D } ) C_ E ) $=
+    ( ctp wss wa cpr cun csn qdass simpl wi snsstp3 sstr2 ax-mp adantl eqsstrid
+    unssd ) ABCFZEGZABDFZEGZHZABICDIJUADKZJEABCDLUEUAUFEUBUDMUDUFEGZUBUFUCGUDUG
+    NABDOUFUCEPQRTS $.
+
+  $( When two triples that differ by 1 element are both subclasses of a given
+     class, then the quadruple resulting from their union is also a subclass of
+     that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  tpqdss2 $p |- ( ( { A , B , C } C_ E /\ { A , C , D } C_ E ) -> ( { A , B }
+      u. { C , D } ) C_ E ) $=
+    ( ctp wss wa cpr wi csn cun ssun1 df-tp sseqtrri sstr2 ax-mp adantr ssun2
+    tpass adantl unssd ) ABCFZEGZACDFZEGZHABIZCDIZEUDUGEGZUFUGUCGUDUIJABIZUJCKZ
+    LABCFUJUKMABCNOUGUCEPQRUFUHEGZUDUHUEGUFULJCDIZAKZUMLACDFUMUNSACDTOUHUEEPQUA
+    UB $.
+
+  $( When two triples that differ by 1 element are both subclasses of a given
+     class, then the quadruple resulting from their union is also a subclass of
+     that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  tpqdss3 $p |- ( ( { A , B , C } C_ E /\ { B , C , D } C_ E ) -> ( { A , B }
+      u. { C , D } ) C_ E ) $=
+    ( ctp wss wa cpr wi csn cun ssun1 df-tp sseqtrri sstr2 ax-mp adantr ssun2
+    tpass adantl unssd ) ABCFZEGZBCDFZEGZHABIZCDIZEUDUGEGZUFUGUCGUDUIJABIZUJCKZ
+    LABCFUJUKMABCNOUGUCEPQRUFUHEGZUDUHUEGUFULJCDIZBKZUMLBCDFUMUNSBCDTOUHUEEPQUA
+    UB $.
+
+  $( When two triples that differ by 1 element are both subclasses of a given
+     class, then the quadruple resulting from their union is also a subclass of
+     that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  tpqdss4 $p |- ( ( { A , B , D } C_ E /\ { A , C , D } C_ E ) -> ( { A , B }
+      u. { C , D } ) C_ E ) $=
+    ( ctp wss wa cpr wi csn cun ssun1 df-tp sseqtrri sstr2 ax-mp adantr ssun2
+    tpass adantl unssd ) ABDFZEGZACDFZEGZHABIZCDIZEUDUGEGZUFUGUCGUDUIJABIZUJDKZ
+    LABDFUJUKMABDNOUGUCEPQRUFUHEGZUDUHUEGUFULJCDIZAKZUMLACDFUMUNSACDTOUHUEEPQUA
+    UB $.
+
+  $( When two triples that differ by 1 element are both subclasses of a given
+     class, then the quadruple resulting from their union is also a subclass of
+     that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  tpqdss5 $p |- ( ( { A , B , D } C_ E /\ { B , C , D } C_ E ) -> ( { A , B }
+      u. { C , D } ) C_ E ) $=
+    ( ctp wss wa cpr wi csn cun ssun1 df-tp sseqtrri sstr2 ax-mp adantr ssun2
+    tpass adantl unssd ) ABDFZEGZBCDFZEGZHABIZCDIZEUDUGEGZUFUGUCGUDUIJABIZUJDKZ
+    LABDFUJUKMABDNOUGUCEPQRUFUHEGZUDUHUEGUFULJCDIZBKZUMLBCDFUMUNSBCDTOUHUEEPQUA
+    UB $.
+
+  $( When two triples that differ by 1 element are both subclasses of a given
+     class, then the quadruple resulting from their union is also a subclass of
+     that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  tpqdss6 $p |- ( ( { A , C , D } C_ E /\ { B , C , D } C_ E ) -> ( { A , B }
+      u. { C , D } ) C_ E ) $=
+    ( ctp wss wa cpr cun csn qdassr wi snsstp1 sstr2 ax-mp simpr unssd eqsstrid
+    adantr ) ACDFZEGZBCDFZEGZHZABICDIJAKZUCJEABCDLUEUFUCEUBUFEGZUDUFUAGUBUGMACD
+    NUFUAEOPTUBUDQRS $.
+
+  $( If a pair of distinct elements is a subset of another pair, the pairs are
+     equal.  (Contributed by JJ, 16-Feb-2017.) $)
+  prsspr $p |- ( ( ( A e. V /\ B e. W ) /\ A =/= B ) -> ( { A , B } C_ { C , D
+      } -> { A , B } = { C , D } ) ) $=
+    ( wcel wa wne cpr wceq wb wo wi elprg ad2antrr adantl ex jaod sylbid adantr
+    prssg neeq1 biimpac necomd neneqd pm2.21d preq12 adantll prcom eqtrdi impd
+    wss sylbird ) AEGZBFGZHZABIZHZABJZCDJZUMZAVAGZBVAGZHZUTVAKZUQVEVBLURABVAEFU
+    BUAUSVCVDVFUSVCACKZADKZMZVDVFNZUOVCVILUPURACDEOPUSVGVJVHUSVGVJUSVGHVDBCKZBD
+    KZMZVFUQVDVMLZURVGUPVNUOBCDFOQZPURVGVMVFNZUQURVGHZVKVFVLVQVKVFVQBCVQCBVGURC
+    BIACBUCUDUEUFUGVGVLVFNURVGVLVFABCDUHRQSUITRUSVHVJUSVHHVDVMVFUQVNURVHVOPURVH
+    VPUQURVHHZVKVFVLVHVKVFNURVHVKVFVHVKHUTDCJVAABDCUHDCUJUKRQVRVLVFVRBDVRDBVHUR
+    DBIADBUCUDUEUFUGSUITRSTULUN $.
+
+  $( If a triple of distinct elements is a subset of another triple, the
+     triples are equal.  (Contributed by JJ, 16-Feb-2017.) $)
+  tpsstp $p |- ( ( ( A e. V /\ B e. W /\ C e. X ) /\ ( A =/= B /\ A =/= C /\ B
+      =/= C ) ) -> ( { A , B , C } C_ { D , E , F } -> { A , B , C } = { D , E
+      , F } ) ) $=
+    ( wne wa wceq ad2antrr neeq1 biimpac necomd neneqd pm2.21d 3jaod sylbid w3a
+    ctp wss wb simp1 simp2 simp3 jj-tpssg adantr w3o wi eltpg 3ad2ant1 3ad2ant2
+    wn wcel 3ad2antl1 adantll 3ad2ant3 adantrr 3ad2antl2 adantrl 3ad2antl3
+    tpeq123 3expia adantl expr tpcomb eqtrdi tpcoma tprot eqtr4di tpcomc 3impd
+    sylbird ex ) AGUPZBHUPZCIUPZUAZABJZACJZBCJZUAZKZABCUBZDEFUBZUCZAWGUPZBWGUPZ
+    CWGUPZUAZWFWGLZVTWLWHUDWDVTABCWGGHIVQVRVSUEVQVRVSUFVQVRVSUGUHUIWEWIWJWKWMWE
+    WIADLZAELZAFLZUJZWJWKWMUKZUKZVTWIWQUDZWDVQVRWTVSADEFGULUMUIWEWNWSWOWPWEWNWS
+    WEWNKZWJBDLZBELZBFLZUJZWRVTWJXEUDZWDWNVRVQXFVSBDEFHULUNZMXAXBWRXCXDXAXBWRWD
+    WNXBUOZVTWAWBWNXHWCWAWNKZBDXIDBWNWADBJADBNOPQUQURRWEWNXCWRWEWNXCKZKWKCDLZCE
+    LZCFLZUJZWMVTWKXNUDZWDXJVSVQXOVRCDEFIULUSZMWDXJXNWMUKZVTWDXJKZXKWMXLXMXRXKW
+    MWBWAXJXKUOZWCWBWNXSXCWBWNKZCDXTDCWNWBDCJZADCNOPQZUTVARXRXLWMWCWAXJXLUOZWBW
+    CXCYCWNWCXCKZCEYDECXCWCECJZBECNOPQZVBVCRXJXMWMUKZWDWNXCXMWMABCDEFVDVEVFSURT
+    VGWEWNXDWRWEWNXDKZKWKXNWMVTXOWDYHXPMWDYHXQVTWDYHKZXKWMXLXMYIXKWMWBWAYHXSWCW
+    BWNXSXDYBUTVARYHXLWMUKZWDWNXDXLWMWNXDXLUAWFDFEUBWGABCDFEVDDFEVHVIVEVFYIXMWM
+    WCWAYHXMUOZWBWCXDYKWNWCXDKZCFYLFCXDWCFCJZBFCNOPQZVBVCRSURTVGSTVPWEWOWSWEWOK
+    ZWJXEWRVTXFWDWOXGMYOXBWRXCXDWEWOXBWRWEWOXBKZKWKXNWMVTXOWDYPXPMWDYPXQVTWDYPK
+    ZXKWMXLXMYQXKWMWCWAYPXSWBWCXBXSWOWCXBKZCDYRDCXBWCYABDCNOPQZVBVCRYQXLWMWBWAY
+    PYCWCWBWOYCXBWBWOKZCEYTECWOWBYEAECNOPQZUTVARYPYGWDWOXBXMWMWOXBXMUAWFEDFUBWG
+    ABCEDFVDEDFVJVIVEVFSURTVGYOXCWRWDWOXCUOZVTWAWBWOUUBWCWAWOKZBEUUCEBWOWAEBJAE
+    BNOPQUQURRWEWOXDWRWEWOXDKZKWKXNWMVTXOWDUUDXPMWDUUDXQVTWDUUDKZXKWMXLXMUUDXKW
+    MUKZWDWOXDXKWMWOXDXKUAWFEFDUBWGABCEFDVDDEFVKVLVEVFUUEXLWMWBWAUUDYCWCWBWOYCX
+    DUUAUTVARUUEXMWMWCWAUUDYKWBWCXDYKWOYNVBVCRSURTVGSTVPWEWPWSWEWPKZWJXEWRVTXFW
+    DWPXGMUUGXBWRXCXDWEWPXBWRWEWPXBKZKWKXNWMVTXOWDUUHXPMWDUUHXQVTWDUUHKZXKWMXLX
+    MUUIXKWMWCWAUUHXSWBWCXBXSWPYSVBVCRUUHYJWDWPXBXLWMWPXBXLUAWFFDEUBWGABCFDEVDF
+    DEVKVIVEVFUUIXMWMWBWAUUHYKWCWBWPYKXBWBWPKZCFUUJFCWPWBYMAFCNOPQZUTVARSURTVGW
+    EWPXCWRWEWPXCKZKWKXNWMVTXOWDUULXPMWDUULXQVTWDUULKZXKWMXLXMUULUUFWDWPXCXKWMW
+    PXCXKUAWFFEDUBWGABCFEDVDFEDVMVIVEVFUUMXLWMWCWAUULYCWBWCXCYCWPYFVBVCRUUMXMWM
+    WBWAUULYKWCWBWPYKXCUUKUTVARSURTVGUUGXDWRWDWPXDUOZVTWAWBWPUUNWCWAWPKZBFUUOFB
+    WPWAFBJAFBNOPQUQURRSTVPSTVNVO $.
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Relations and functions
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $( If a pair is a subclass of a given class, then each of its elements is a
+     member of that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  prssel $p |- ( ( A e. V /\ B e. W ) -> ( { A , B } C_ C -> ( A e. C /\ B e. C
+      ) ) ) $=
+    ( wcel wa cpr wss prssg biimprd ) ADFBEFGACFBCFGABHCIABCDEJK $.
+
+  $( If a triple is a subclass of a given class, then each of its elements is a
+     member of that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  tpssel $p |- ( ( A e. V /\ B e. W /\ C e. X ) -> ( { A , B , C } C_ D -> ( A
+      e. D /\ B e. D /\ C e. D ) ) ) $=
+    ( wcel w3a ctp wss simp1 simp2 simp3 jj-tpssg biimprd ) AEHZBFHZCGHZIZADHBD
+    HCDHIABCJDKTABCDEFGQRSLQRSMQRSNOP $.
+
+  $( If a quadruple is a subclass of a given class, then each of its elements
+     is a member of that class.  (Contributed by JJ, 30-Jan-2017.) $)
+  qdssel $p |- ( ( ( A e. V /\ B e. W ) /\ ( C e. X /\ D e. Y ) ) -> ( ( { A ,
+      B } u. { C , D } ) C_ E -> ( ( A e. E /\ B e. E ) /\ ( C e. E /\ D e. E )
+      ) ) ) $=
+    ( cpr cun wss wa wcel unss prssel im2anan9 biimtrrid ) ABJZCDJZKELSELZTELZM
+    AFNBGNMZCHNDINMZMAENBENMZCENDENMZMSTEOUCUAUEUDUBUFABEFGPCDEHIPQR $.
+
+  $( A quadruple of elements of a class is a subset of the class.  (Contributed
+     by JJ, 1-Feb-2017.) $)
+  qdssi $p |- ( ( ( A e. E /\ B e. E ) /\ ( C e. E /\ D e. E ) ) -> ( { A , B }
+      u. { C , D } ) C_ E ) $=
+    ( wcel wa cpr wss cun prssi anim12i unss sylib ) AEFBEFGZCEFDEFGZGABHZEIZCD
+    HZEIZGQSJEIORPTABEKCDEKLQSEMN $.
+
+  $( Condition for an unordered triple to be a proper subset of an unordered
+     quadruple.  (Contributed by JJ, 6-Mar-2017.) $)
+  tppssqd1 $p |- ( ( ( D e. _V /\ D =/= A ) /\ ( D =/= B /\ D =/= C ) ) -> { A
+      , B , C } C. ( { A , B } u. { C , D } ) ) $=
+    ( ctp cpr cun wss cvv wcel wne wa wn wpss tpssqd1 ad2antrr w3a df-ne biimpi
+    wceq qdid4g w3o 3anim123i 3ioran sylibr 3expb adantll eltpg mtbird ssnelpss
+    wb jca mpsyl ) ABCEZABFCDFGZHDIJZDAKZLDBKZDCKZLZLZDUOJZDUNJZMZLUNUONABCDOVA
+    VBVDUPVBUQUTABCDUAPVAVCDATZDBTZDCTZUBZUQUTVHMZUPUQURUSVIUQURUSQVEMZVFMZVGMZ
+    QVIUQVJURVKUSVLUQVJDARSURVKDBRSUSVLDCRSUCVEVFVGUDUEUFUGUPVCVHUKUQUTDABCIUHP
+    UIULUNUODUJUM $.
+
+  $( Condition for an unordered triple to be a proper subset of an unordered
+     quadruple.  (Contributed by JJ, 6-Mar-2017.) $)
+  tppssqd2 $p |- ( ( ( C e. _V /\ C =/= A ) /\ ( C =/= B /\ C =/= D ) ) -> { A
+      , B , D } C. ( { A , B } u. { C , D } ) ) $=
+    ( ctp cpr cun wss cvv wcel wne wa wn wpss tpssqd2 ad2antrr w3a df-ne biimpi
+    wceq qdid3g w3o 3anim123i 3ioran sylibr 3expb adantll eltpg mtbird ssnelpss
+    wb jca mpsyl ) ABDEZABFCDFGZHCIJZCAKZLCBKZCDKZLZLZCUOJZCUNJZMZLUNUONABCDOVA
+    VBVDUPVBUQUTABCDUAPVAVCCATZCBTZCDTZUBZUQUTVHMZUPUQURUSVIUQURUSQVEMZVFMZVGMZ
+    QVIUQVJURVKUSVLUQVJCARSURVKCBRSUSVLCDRSUCVEVFVGUDUEUFUGUPVCVHUKUQUTCABDIUHP
+    UIULUNUOCUJUM $.
+
+  $( Condition for an unordered triple to be a proper subset of an unordered
+     quadruple.  (Contributed by JJ, 6-Mar-2017.) $)
+  tppssqd3 $p |- ( ( ( B e. _V /\ B =/= A ) /\ ( B =/= C /\ B =/= D ) ) -> { A
+      , C , D } C. ( { A , B } u. { C , D } ) ) $=
+    ( ctp cpr cun wss cvv wcel wne wa wn wpss tpssqd3 ad2antrr w3a df-ne biimpi
+    wceq qdid2g w3o 3anim123i 3ioran sylibr 3expb adantll eltpg mtbird ssnelpss
+    wb jca mpsyl ) ACDEZABFCDFGZHBIJZBAKZLBCKZBDKZLZLZBUOJZBUNJZMZLUNUONABCDOVA
+    VBVDUPVBUQUTABCDUAPVAVCBATZBCTZBDTZUBZUQUTVHMZUPUQURUSVIUQURUSQVEMZVFMZVGMZ
+    QVIUQVJURVKUSVLUQVJBARSURVKBCRSUSVLBDRSUCVEVFVGUDUEUFUGUPVCVHUKUQUTBACDIUHP
+    UIULUNUOBUJUM $.
+
+  $( Condition for an unordered triple to be a proper subset of an unordered
+     quadruple.  (Contributed by JJ, 6-Mar-2017.) $)
+  tppssqd4 $p |- ( ( ( A e. _V /\ A =/= B ) /\ ( A =/= C /\ A =/= D ) ) -> { B
+      , C , D } C. ( { A , B } u. { C , D } ) ) $=
+    ( ctp cpr cun wss cvv wcel wne wa wn wpss tpssqd4 ad2antrr w3a df-ne biimpi
+    wceq qdid1g w3o 3anim123i 3ioran sylibr 3expb adantll eltpg mtbird ssnelpss
+    wb jca mpsyl ) BCDEZABFCDFGZHAIJZABKZLACKZADKZLZLZAUOJZAUNJZMZLUNUONABCDOVA
+    VBVDUPVBUQUTABCDUAPVAVCABTZACTZADTZUBZUQUTVHMZUPUQURUSVIUQURUSQVEMZVFMZVGMZ
+    QVIUQVJURVKUSVLUQVJABRSURVKACRSUSVLADRSUCVEVFVGUDUEUFUGUPVCVHUKUQUTABCDIUHP
+    UIULUNUOAUJUM $.
+
+  $( Equality theorem for ordered triples.  (Contributed by JJ, 21-Dec-2017.)
+     $)
+  oteq123 $p |- ( ( A = B /\ C = D /\ E = F ) -> <. A , C , E >. = <. B , D , F
+      >. ) $=
+    ( wceq w3a cotp oteq1 3ad2ant1 oteq2 3ad2ant2 oteq3 3ad2ant3 3eqtrd ) ABGZC
+    DGZEFGZHACEIZBCEIZBDEIZBDFIZQRTUAGSABCEJKRQUAUBGSCDBELMSQUBUCGREFBDNOP $.
+
+  ${
+    nfot.1 $e |- F/_ x A $.
+    nfot.2 $e |- F/_ x B $.
+    nfot.3 $e |- F/_ x C $.
+    $( Bound-variable hypothesis builder for ordered triples.  (Contributed by
+       JJ, 26-Sep-2018.) $)
+    nfot $p |- F/_ x <. A , B , C >. $=
+      ( cotp cop df-ot nfop nfcxfr ) ABCDHBCIZDIBCDJAMDABCEFKGKL $.
+  $}
+
+  ${
+    $d x A $.  $d x B $.  $d x C $.
+    $( Condition turning an elementhood relationship into a subclass
+       relationship.  (Contributed by JJ, 9-Feb-2018.) $)
+    jj-unielss $p |- ( U. A C_ B -> ( C e. A -> C C_ B ) ) $=
+      ( vx cuni wss cv wral wcel wi unissb sseq1 rspccv sylbi ) AEBFDGZBFZDAHCA
+      ICBFZJDABKPQDCAOCBLMN $.
+  $}
+
+  ${
+    $d y A $.  $d y B $.  $d y C $.  $d x y $.
+    iunss1f.1 $e |- F/_ x A $.
+    iunss1f.2 $e |- F/_ x B $.
+    $( Subclass theorem for indexed union.  (Contributed by NM, 10-Dec-2004.)
+       (Proof shortened by Andrew Salmon, 25-Jul-2011.) $)
+    iunss1f $p |- ( A C_ B -> U_ x e. A C C_ U_ x e. B C ) $=
+      ( vy wss ciun cv wcel wrex nfss ssel anim1d reximd2 eliun 3imtr4g ssrdv )
+      BCHZGABDIZACDIZTGJZDKZABLUDACLUCUAKUCUBKTUDUDABCABCEFMTAJZBKUECKUDBCUENOP
+      AUCBDQAUCCDQRS $.
+  $}
+
+  ${
+    $d y A $.  $d y B $.  $d y C $.  $d x y $.
+    iinss1f.1 $e |- F/_ x A $.
+    iinss1f.2 $e |- F/_ x B $.
+    $( Subclass theorem for indexed union.  (Contributed by NM, 24-Jan-2012.)
+       $)
+    iinss1f $p |- ( A C_ B -> |^|_ x e. B C C_ |^|_ x e. A C ) $=
+      ( vy wss ciin cv wcel wral wi wal df-ral 3imtr4g cvv wb eliin ax-mp alimd
+      nfss ssel imim1d vex ssrdv ) BCHZGACDIZABDIZUGGJZDKZACLZUKABLZUJUHKZUJUIK
+      ZUGAJZCKZUKMZANUPBKZUKMZANULUMUGURUTAABCEFUBUGUSUQUKBCUPUCUDUAUKACOUKABOP
+      UJQKZUNULRGUEZAUJCDQSTVAUOUMRVBAUJBDQSTPUF $.
+  $}
+
+  ${
+    $d y A $.  $d y B $.  $d y C $.  $d x y $.
+    iineq1f.1 $e |- F/_ x A $.
+    iineq1f.2 $e |- F/_ x B $.
+    $( Equality theorem for restricted existential quantifier.  (Contributed by
+       NM, 27-Jun-1998.) $)
+    iineq1f $p |- ( A = B -> |^|_ x e. A C = |^|_ x e. B C ) $=
+      ( vy wceq cv wcel wral cab ciin raleqf abbidv df-iin 3eqtr4g ) BCHZGIDJZA
+      BKZGLSACKZGLABDMACDMRTUAGSABCEFNOAGBDPAGCDPQ $.
+  $}
+
+  ${
+    $d x A $.  $d x B $.
+    nfbri.1 $e |- F/_ x R $.
+    $( Bound-variable hypothesis builder for binary relation.  (Contributed by
+       JJ, 19-Apr-2018.) $)
+    nfbri $p |- F/ x A R B $=
+      ( nfcv nfbr ) ABCDABFEACFG $.
+  $}
+
+  $( Distribute an if over a relation.  (Contributed by JJ, 19-Jul-2016.) $)
+  ifbrl $p |- ( if ( ph , A , B ) R C <-> ( ( ph -> A R C ) /\ ( -. ph -> B R C
+      ) ) ) $=
+    ( cif wbr wi wn wa iba iftrue breq1d pm5.5 ibib mpbi bicomd anbi12d 3bitr4d
+    wb pm2.24 ibar iffalse pm2.21 pm2.61i ) AABCFZDEGZABDEGZHZAIZCDEGZHZJZTAUHU
+    HAJUGUMAUHKAUFBDEABCLMAUIUHULAAUHNAAULAULHAAULTHAUKUAAULOPQRSUJUKUJUKJUGUMU
+    JUKUBUJUFCDEABCUCMUJUIUJULUKUJUJUIUJUIHUJUJUITHAUHUDUJUIOPQUJUKNRSUE $.
+
+  $( Distribute an if over a relation.  (Contributed by JJ, 19-Jul-2016.) $)
+  ifbrr $p |- ( C R if ( ph , A , B ) <-> ( ( ph -> C R A ) /\ ( -. ph -> C R B
+      ) ) ) $=
+    ( cif wbr wi wn wa iba iftrue breq2d pm5.5 ibib mpbi bicomd anbi12d 3bitr4d
+    wb pm2.24 ibar iffalse pm2.21 pm2.61i ) ADABCFZEGZADBEGZHZAIZDCEGZHZJZTAUHU
+    HAJUGUMAUHKAUFBDEABCLMAUIUHULAAUHNAAULAULHAAULTHAUKUAAULOPQRSUJUKUJUKJUGUMU
+    JUKUBUJUFCDEABCUCMUJUIUJULUKUJUJUIUJUIHUJUJUITHAUHUDUJUIOPQUJUKNRSUE $.
+
+  ${
+    ifbrli.1 $e |- ( ph -> A R C ) $.
+    ifbrli.2 $e |- ( -. ph -> B R C ) $.
+    $( Infer an ` if ` relation.  (Contributed by JJ, 2-Aug-2016.) $)
+    ifbrli $p |- if ( ph , A , B ) R C $=
+      ( cif wbr wi wn ifbrl mpbir2an ) ABCHDEIABDEIJAKCDEIJFGABCDELM $.
+  $}
+
+  ${
+    ifbrri.1 $e |- ( ph -> A R B ) $.
+    ifbrri.2 $e |- ( -. ph -> A R C ) $.
+    $( Infer an ` if ` relation.  (Contributed by JJ, 2-Aug-2016.) $)
+    ifbrri $p |- A R if ( ph , B , C ) $=
+      ( cif wbr wi wn ifbrr mpbir2an ) BACDHEIABCEIJAKBDEIJFGACDBELM $.
+  $}
+
+  ${
+    ifbrld.1 $e |- ( ph -> ( ps -> A R C ) ) $.
+    ifbrld.2 $e |- ( ph -> ( -. ps -> B R C ) ) $.
+    $( Deduce an ` if ` relation.  (Contributed by JJ, 2-Aug-2016.) $)
+    ifbrld $p |- ( ph -> if ( ps , A , B ) R C ) $=
+      ( wbr wi wn cif ifbrl sylanbrc ) ABCEFIJBKDEFIJBCDLEFIGHBCDEFMN $.
+  $}
+
+  ${
+    ifbrrd.1 $e |- ( ph -> ( ps -> A R B ) ) $.
+    ifbrrd.2 $e |- ( ph -> ( -. ps -> A R C ) ) $.
+    $( Deduce an ` if ` relation.  (Contributed by JJ, 2-Aug-2016.) $)
+    ifbrrd $p |- ( ph -> A R if ( ps , B , C ) ) $=
+      ( wbr wi wn cif ifbrr sylanbrc ) ABCDFIJBKCEFIJCBDELFIGHBDECFMN $.
+  $}
+
+  ${
+    jj-difexi.1 $e |- A e. V $.
+    $( Existence of a difference.  (Contributed by JJ, 14-May-2018.) $)
+    jj-difexi $p |- ( A \ B ) e. _V $=
+      ( wcel cdif cvv difexg ax-mp ) ACEABFGEDABCHI $.
+  $}
+
+  ${
+    $d x A $.
+    zfausab.1 $e |- A e. _V $.
+    $( Separation Scheme (Aussonderung) in terms of a class abstraction.
+       (Contributed by NM, 8-Jun-1994.) $)
+    zfausab $p |- { x | ( x e. A /\ ph ) } e. _V $=
+      ( cv wcel wa cab ssab2 ssexi ) BECFAGBHCDABCIJ $.
+  $}
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.
+    copsex2gf.1 $e |- F/ x ps $.
+    copsex2gf.2 $e |- F/ y ps $.
+    copsex2gf.3 $e |- ( ( x = A /\ y = B ) -> ( ph <-> ps ) ) $.
+    $( Implicit substitution inference for ordered pairs.  (Contributed by JJ,
+       18-Apr-2018.) $)
+    copsex2gf $p |- ( ( A e. V /\ B e. W ) -> ( E. x E. y ( <. A , B >. = <. x
+        , y >. /\ ph ) <-> ps ) ) $=
+      ( wcel cv wceq wex cop wa wb elisset nfe1 eeanv opeq12 copsexg eqcoms syl
+      nfbi bitr3d nfex 2exlimi sylbir syl2an ) EGLCMZENZCOZDMZFNZDOZEFPZULUOPZN
+      AQZDOZCOZBRZFHLCEGSDFHSUNUQQUMUPQZDOCOVCUMUPCDUAVDVCCDVBBCVACTIUFVDAVBBVD
+      USURNAVBRZULUOEFUBVEURUSACDURUCUDUEKUGVBBDVADCUTDTUHJUFUIUJUK $.
+  $}
+
+  $( Existence implied by membership in a class of ordered pairs.  (Contributed
+     by JJ, 21-Jul-2017.) $)
+  opelex $p |- ( <. A , B >. e. { <. x , y >. | ph } -> ( A e. _V /\ B e. _V )
+      ) $=
+    ( cop copab wcel c0 wne cvv wa wceq cv wex wn vex opnzi simpl nex necon3ai
+    eqcomd ax-mp elopab mtbir eleq1 mtbiri necon2ai opnz sylib ) DEFZABCGZHZUKI
+    JDKHEKHLUMUKIUKIMUMIULHZUNIBNZCNZFZMZALZCOZBOUTBUSCUQIJUSPUOUPBQCQRUSUQIUSI
+    UQURASUBUAUCTTABCIUDUEUKIULUFUGUHDEUIUJ $.
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.
+    opelopabgaf.1 $e |- F/ x ps $.
+    opelopabgaf.2 $e |- F/ y ps $.
+    opelopabgaf.3 $e |- ( ( x = A /\ y = B ) -> ( ph <-> ps ) ) $.
+    $( The law of concretion.  Theorem 9.5 of [Quine] p. 61.  (Contributed by
+       JJ, 18-Apr-2018.) $)
+    opelopabgaf $p |- ( ( A e. V /\ B e. W ) -> ( <. A , B >. e. { <. x , y >.
+        | ph } <-> ps ) ) $=
+      ( cop copab wcel cv wceq wa wex elopab copsex2gf bitrid ) EFLZACDMNUBCODO
+      LPAQDRCREGNFHNQBACDUBSABCDEFGHIJKTUA $.
+  $}
+
+  $( A quadruple of classes exists.  (Contributed by JJ, 11-Mar-2017.) $)
+  qdex $p |- ( { A , B } u. { C , D } ) e. _V $=
+    ( cpr prex unex ) ABECDEABFCDFG $.
+
+  ${
+    $d x A $.  $d x y B $.  $d x C $.  $d ch x $.  $d ph x $.  $d ph y $.
+    $d ps y $.
+    ralxfr3d.1 $e |- ( ( ph /\ y e. C ) -> A e. B ) $.
+    ralxfr3d.2 $e |- ( ( ph /\ x e. B ) -> E. y e. C x = A ) $.
+    ralxfr3d.3 $e |- ( ( ( ph /\ x = A ) /\ ( x e. B /\ y e. C ) ) -> ( ps <->
+        ch ) ) $.
+    $( Transfer universal quantification from a variable ` x ` to another
+       variable ` y ` contained in expression ` A ` .  (Contributed by JJ,
+       28-Nov-2016.) $)
+    ralxfr3d $p |- ( ph -> ( A. x e. B ps <-> A. y e. C ch ) ) $=
+      ( wral cv wcel wi ex wa adantlr mpdd nfv simpr wceq wb eleq1a imp adantll
+      id simpllr syl12anc rspcdv exp31 com23 ralrimdv wrex adantr nfra1 adantld
+      nfan rsp ancld exbiri impd sylan9r expdimp rexlimd impbid ) ABDGLZCEHLZAV
+      GCEHAEMHNZVGCAVIFGNZVGCOZAVIVJIPAVIVJVKAVIQZVJQZBCDFGVLVJUAVMDMZFUBZQAVOQ
+      ZVNGNZVIBCUCVLVOVPVJAVOVPVIVPUGRRVJVOVQVLVJVOVQFGVNUDUEUFAVIVJVOUHKUIUJUK
+      SULUMAVHBDGAVHVQBOAVHQZVQVOEHUNZBAVQVSOVHAVQVSJPUOVRVQVSBOVRVQQVOBEHVRVQE
+      AVHEAETCEHUPURVQETURBETVRVQVIVOBOZVHVQVIQZWACQZAVTVHWACVHVICVQCEHUSUQUTAV
+      OWBBAVOWBBOVPWACBVPWABCKVAVBPULVCVDVEPSPUMVF $.
+  $}
+
+  ${
+    $d x A $.  $d x y B $.  $d x C $.  $d ch x $.  $d ph x $.  $d ph y $.
+    $d ps y $.
+    jj-rexxfr3d.1 $e |- ( ( ph /\ y e. C ) -> A e. B ) $.
+    jj-rexxfr3d.2 $e |- ( ( ph /\ x e. B ) -> E. y e. C x = A ) $.
+    jj-rexxfr3d.3 $e |- ( ( ( ph /\ x = A ) /\ ( x e. B /\ y e. C ) ) -> ( ps
+        <-> ch ) ) $.
+    $( Transfer existential quantification from a variable ` x ` to another
+       variable ` y ` contained in expression ` A ` .  (Contributed by JJ,
+       28-Nov-2016.) $)
+    jj-rexxfr3d $p |- ( ph -> ( E. x e. B ps <-> E. y e. C ch ) ) $=
+      ( wn wral wrex cv wceq wa wcel notbid dfrex2 ralxfr3d 3bitr4g ) ABLZDGMZL
+      CLZEHMZLBDGNCEHNAUDUFAUCUEDEFGHIJADOZFPQUGGREOHRQQBCKSUASBDGTCEHTUB $.
+  $}
+
+  $( Ordered pair membership in an irreflexive cross product.  (Contributed by
+     JJ, 28-Feb-2018.) $)
+  iropelxp $p |- ( <. A , B >. e. ( ( C X. C ) \ _I ) <-> ( A e. C /\ B e. C /\
+      A =/= B ) ) $=
+    ( cop cxp cid cdif wcel cvv wne w3a df-br wrel relxp reldif ax-mp brrelex2i
+    wbr sylbir wa elex 3ad2ant2 wn opelxp wceq ideqg bitr3id necon3bbid anbi12d
+    wb a1i eldif df-3an 3bitr4g pm5.21nii ) ABDZCCEZFGZHZBIHZACHZBCHZABJZKZUSAB
+    URRUTABURLABURUQMURMCCNUQFOPQSVBVAUTVCBCUAUBUTUPUQHZUPFHZUCZTVAVBTZVCTUSVDU
+    TVEVHVGVCVEVHUJUTABCCUDUKUTVFABVFABFRUTABUEABFLABIUFUGUHUIUPUQFULVAVBVCUMUN
+    UO $.
+
+  ${
+    $d z A $.  $d z B $.  $d x y z $.
+    rnmptf.1 $e |- F/_ y A $.
+    rnmptf.2 $e |- F/_ y B $.
+    rnmptf.3 $e |- F = ( x e. A |-> B ) $.
+    $( The range of a function in maps-to notation.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    rnmptf $p |- ran F = { y | E. x e. A y = B } $=
+      ( vz crn cv wceq wrex cab rnmpt nfeq2 nfrex nfcv nfv weq eqeq1 rexbidv
+      cbvab eqtri ) EJIKZDLZACMZINBKZDLZACMZBNAICDEHOUGUJIBUFBACFBUEDGPQUIIACIC
+      RUIISQIBTUFUIACUEUHDUAUBUCUD $.
+  $}
+
+  ${
+    imaeq12i.1 $e |- A = B $.
+    imaeq12i.2 $e |- C = D $.
+    $( Equality theorem for image.  (Contributed by NM, 21-Dec-2008.) $)
+    imaeq12i $p |- ( A " C ) = ( B " D ) $=
+      ( cima imaeq1i imaeq2i eqtri ) ACGBCGBDGABCEHCDBFIJ $.
+  $}
+
+  ${
+    $d x y A $.
+    $( Alternate definition of range.  (Contributed by JJ, 22-Nov-2016.) $)
+    jj-dfrn6 $p |- ran A = { y | E. x e. dom A <. x , y >. e. A } $=
+      ( crn cv cop wcel wex cab wrex dfrn3 wa 19.8a eldm2 sylibr pm4.71ri exbii
+      cdm vex df-rex bitr4i abbii eqtri ) CDAEZBEFCGZAHZBIUEACRZJZBIABCKUFUHBUF
+      UDUGGZUELZAHUHUEUJAUEUIUEUEBHUIUEBMBUDCASNOPQUEAUGTUAUBUC $.
+  $}
+
+  $( If the domain of a class contains the range of a relation, then their
+     composition is empty iff the relation is empty.  (Contributed by JJ,
+     8-Sep-2016.) $)
+  co0ss $p |- ( ( Rel B /\ ran B C_ dom A ) -> ( ( A o. B ) = (/) <-> B = (/) )
+      ) $=
+    ( wrel crn cdm wss wa ccom c0 wceq dmcosseq adantl eqeq1d relco reldm0 mp1i
+    wb adantr 3bitr4d ) BCZBDAEFZGZABHZEZIJZBEZIJZUCIJZBIJZUBUDUFIUAUDUFJTABKLM
+    UCCUHUEQUBABNUCOPTUIUGQUABORS $.
+
+  ${
+    iotabid.1 $e |- F/ x ph $.
+    iotabid.2 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building deduction rule for iota.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    iotabid $p |- ( ph -> ( iota x ps ) = ( iota x ch ) ) $=
+      ( wb wal cio wceq alrimi iotabi syl ) ABCGZDHBDICDIJANDEFKBCDLM $.
+  $}
+
+  $( Composition with a class that acts as the identity on the first member's
+     domain.  (Contributed by JJ, 10-Nov-2016.) $)
+  coir1 $p |- ( ( Rel A /\ ( `' B |` dom A ) = ( _I |` dom A ) ) -> ( A o. B )
+      = A ) $=
+    ( wrel ccnv cdm cres cid wceq wa ccom wss ssid cores2 cnveq cnvresid eqtrdi
+    mp1i coeq2d coires1 resdm eqtrid sylan9eqr eqtr3d ) ACZBDAEZFZGUEFZHZIZAUFD
+    ZJZABJZAUEUEKUKULHUIUELABUEMQUHUDUKAUGJZAUHUJUGAUHUJUGDUGUFUGNUEOPRUDUMAUEF
+    AAUESATUAUBUC $.
+
+  $( Composition with a class that acts as the identity on the second member's
+     domain.  (Contributed by JJ, 10-Nov-2016.) $)
+  coir2 $p |- ( ( Rel B /\ ( A |` ran B ) = ( _I |` ran B ) ) -> ( A o. B ) = B
+      ) $=
+    ( wrel crn cres cid wceq wa ccom wss ssid cores mp1i coeq1 coi2 sylan9eqr
+    eqtrd eqtr3d ) BCZABDZEZFTEZGZHZUABIZABIZBTTJZUEUFGUDTKZABTLMUCSUEUBBIZBUAU
+    BBNSUIFBIZBUGUIUJGSUHFBTLMBOQPR $.
+
+  $( Equality theorem for function value.  (Contributed by JJ, 26-Aug-2016.) $)
+  fveq12 $p |- ( ( F = G /\ A = B ) -> ( F ` A ) = ( G ` B ) ) $=
+    ( wceq cfv fveq1 fveq2 sylan9eq ) CDEABEACFADFBDFACDGABDHI $.
+
+  ${
+    $d x A $.
+    nffv1.1 $e |- F/_ x F $.
+    $( Bound-variable hypothesis builder for function value.  (Contributed by
+       JJ, 23-Jul-2018.) $)
+    nffv1 $p |- F/_ x ( F ` A ) $=
+      ( nfcv nffv ) ABCDABEF $.
+  $}
+
+  ${
+    $d x F $.
+    nffv2.1 $e |- F/_ x A $.
+    $( Bound-variable hypothesis builder for function value.  (Contributed by
+       JJ, 23-Jul-2018.) $)
+    nffv2 $p |- F/_ x ( F ` A ) $=
+      ( nfcv nffv ) ABCACEDF $.
+  $}
+
+  ${
+    $d x y A $.  $d x F $.  $d y F $.
+    $( A function is a set of pairs.  (Contributed by JJ, 25-Jul-2016.) $)
+    fnst $p |- ( F Fn A -> F = { <. x , y >. | ( x e. A /\ y = ( F ` x ) ) } )
+        $=
+      ( wfn cv cfv cmpt wcel wceq wa copab dffn5 biimpi df-mpt eqtrdi ) DCEZDAC
+      AFZDGZHZRCIBFSJKABLQDTJACDMNABCSOP $.
+  $}
+
+  ${
+    $d x y $.
+    abrexexgf.1 $e |- F/_ x A $.
+    abrexexgf.2 $e |- F/_ y A $.
+    abrexexgf.3 $e |- F/_ y B $.
+    $( Existence of a class abstraction of existentially restricted sets. ` x `
+       is normally a free-variable parameter in ` B ` .  The antecedent assures
+       us that ` A ` is a set.  (Contributed by JJ, 12-Apr-2018.) $)
+    abrexexgf $p |- ( A e. V -> { y | E. x e. A y = B } e. _V ) $=
+      ( wcel cv wceq wrex cab cmpt crn cvv eqid rnmptf mptexgf rnexg eqeltrrid
+      syl ) CEIZBJDKACLBMACDNZOZPABCDUDGHUDQRUCUDPIUEPIACDEFSUDPTUBUA $.
+  $}
+
+  ${
+    $d y A $.  $d y B $.  $d x y $.
+    iunexgf.1 $e |- F/_ x A $.
+    $( The existence of an indexed union. ` x ` is normally a free-variable
+       parameter in ` B ` .  (Contributed by NM, 23-Mar-2006.) $)
+    iunexgf $p |- ( ( A e. V /\ A. x e. A B e. W ) -> U_ x e. A B e. _V ) $=
+      ( vy wcel wral wa ciun cv wceq wrex cab cuni cvv dfiun2g adantl nfcv syl
+      abrexexgf uniexg adantr eqeltrd ) BDHZCEHABIZJABCKZGLCMABNGOZPZQUGUHUJMUF
+      AGBCERSUFUJQHZUGUFUIQHUKAGBCDFGBTGCTUBUIQUCUAUDUE $.
+  $}
+
+  ${
+    iunexf.1 $e |- F/_ x A $.
+    iunexf.2 $e |- A e. _V $.
+    iunexf.3 $e |- B e. _V $.
+    $( The existence of an indexed union. ` x ` is normally a free-variable
+       parameter in the class expression substituted for ` B ` , which can be
+       read informally as ` B ( x ) ` .  (Contributed by JJ, 12-Apr-2018.) $)
+    iunexf $p |- U_ x e. A B e. _V $=
+      ( cvv wcel wral ciun rgenw iunexgf mp2an ) BGHCGHZABIABCJGHENABFKABCGGDLM
+      $.
+  $}
+
+  ${
+    $d z A $.  $d ph z $.  $d x y z $.
+    abrexex2f.1 $e |- F/_ x A $.
+    abrexex2f.2 $e |- F/_ y A $.
+    abrexex2f.3 $e |- A e. _V $.
+    abrexex2f.4 $e |- { y | ph } e. _V $.
+    $( Existence of an existentially restricted class abstraction. ` ph ` is
+       normally has free-variable parameters ` x ` and ` y ` .  See also ~
+       abrexex .  (Contributed by JJ, 12-Apr-2018.) $)
+    abrexex2f $p |- { y | E. x e. A ph } e. _V $=
+      ( vz wrex cab cv wcel cvv wsb nfcv nfv nfrex nfs1v weq cbvab rexbii abbii
+      sbequ12 rexbidv df-clab eqtr4i ciun df-iun iunexf eqeltrri eqeltri ) ABDJ
+      ZCKZILACKZMZBDJZIKZNUNACIOZBDJZIKURUMUTCIAIBDIDPAIQRUSCBDFACISRCITAUSBDAC
+      IUDUEUAUQUTIUPUSBDAICUFUBUCUGBDUOUHURNBIDUOUIBDUOEGHUJUKUL $.
+  $}
+
+  ${
+    $d x y $.
+    abexssexf.1 $e |- F/_ x A $.
+    abexssexf.2 $e |- F/_ y A $.
+    abexssexf.3 $e |- A e. _V $.
+    abexssexf.4 $e |- { y | ph } e. _V $.
+    $( Existence of a class abstraction with an existentially quantified
+       expression.  Both ` x ` and ` y ` can be free in ` ph ` .  (Contributed
+       by JJ, 12-Apr-2018.) $)
+    abexssexf $p |- { y | E. x ( x C_ A /\ ph ) } e. _V $=
+      ( cpw wrex cab cv wss wa wex cvv wcel df-rex elpw2 nfpw exbii bitri abbii
+      anbi1i pwex abrexex2f eqeltrri ) ABDIZJZCKBLZDMZANZBOZCKPUIUMCUIUJUHQZANZ
+      BOUMABUHRUOULBUNUKAUJDGSUDUAUBUCABCUHBDETCDFTDGUEHUFUG $.
+  $}
+
+  ${
+    $d x A $.  $d x B $.
+    nfovi.1 $e |- F/_ x F $.
+    $( Bound-variable hypothesis builder for operation value.  (Contributed by
+       JJ, 16-Apr-2018.) $)
+    nfovi $p |- F/_ x ( A F B ) $=
+      ( nfcv nfov ) ABCDABFEACFG $.
+  $}
+
+  ${
+    $d x w A $.  $d y A $.  $d z A $.  $d ph w $.  $d y w $.  $d z w $.
+    $( Membership in a class abstraction of triples.  (Contributed by JJ,
+       17-Aug-2016.) $)
+    eloprab $p |- ( A e. { <. <. x , y >. , z >. | ph } <-> E. x E. y E. z ( A
+        = <. <. x , y >. , z >. /\ ph ) ) $=
+      ( coprab wcel cvv cv cop wceq wa wex elex opex eleq1 mpbiri adantr
+      exlimiv exlimivv vw eqeq1 anbi1d 3exbidv df-oprab elab2g pm5.21nii ) EABC
+      DFZGEHGZEBICIJZDIZJZKZALZDMCMBMZEUHNUNDMUIBCUNUIDUMUIAUMUIULHGUJUKOEULHPQ
+      RSTUAIZULKZALZDMCMBMUOUAEUHHUPEKZURUNBCDUSUQUMAUPEULUBUCUDABCDUAUEUFUG $.
+  $}
+
+  ${
+    $d x y z w A $.  $d w B $.  $d z B $.  $d w C $.  $d z C $.  $d w V $.
+    $d x V $.  $d y V $.  $d z V $.
+    jj-ab2rexexg.1 $e |- ( ( A e. V /\ x e. A /\ y e. B ) -> C C_ A ) $.
+    $( Existence of an existentially restricted class abstraction.  Variables `
+       x ` and ` y ` are normally free-variable parameters in the class
+       expression substituted for ` C ` , which can be thought of as ` C ( x ,
+       y ) ` .  (Contributed by JJ, 8-Mar-2018.) $)
+    jj-ab2rexexg $p |- ( A e. V -> { z | E. x e. A E. y e. B z = C } e. _V ) $=
+      ( vw wcel cv wceq wrex cab cpw cvv pwexg vex wa ssexd eqeq1 2rexbidv elab
+      weq w3a wss wb simp1 elpwg mpbird 3expb eleq1 syl5ibrcom rexlimdvva ssrdv
+      syl biimtrid ) DGJZCKZFLZBEMADMZCNZDOZPDGQURIVBVCIKZVBJVDFLZBEMADMZURVDVC
+      JZVAVFCVDIRCIUDUTVEABDEUSVDFUAUBUCURVEVGABDEURAKDJZBKEJZSSVGVEFVCJZURVHVI
+      VJURVHVIUEZVJFDUFZHVKFPJVJVLUGVKFDGURVHVIUHHTFDPUIUPUJUKVDFVCULUMUNUQUOT
+      $.
+  $}
+
+  ${
+    $d x A $.  $d x B $.  $d x R $.  $d x T $.
+    ndmovg2.1 $e |- ( x = A -> S = T ) $.
+    $( The value of an operation outside its domain, when ` R ` and ` S ` are
+       dependent.  (Contributed by JJ, 15-Sep-2017.) $)
+    ndmovg2 $p |- ( ( dom F C_ U_ x e. R ( { x } X. S ) /\ -. ( A e. R /\ B e.
+        T ) ) -> ( A F B ) = (/) ) $=
+      ( cdm cv csn cxp ciun wss wcel wa wn co cop c0 df-ov wceq ssel opeliunxp2
+      cfv imbitrdi con3dimp ndmfv syl eqtrid ) GIZADAJKELMZNZBDOCFOPZQPZBCGRBCS
+      ZGUEZTBCGUAUOUPUKOZQUQTUBUMURUNUMURUPULOUNUKULUPUCADEBCFHUDUFUGUPGUHUIUJ
+      $.
+  $}
+
+  $( The value of an operation outside its domain, when the domain is
+     irreflexive.  (Contributed by JJ, 28-Feb-2018.) $)
+  ndmovsng $p |- ( ( dom F = ( ( R X. R ) \ _I ) /\ -. ( A e. R /\ B e. ( R \ {
+      A } ) ) ) -> ( A F B ) = (/) ) $=
+    ( cdm cxp cid cdif wceq wcel csn wa wn co cop cfv c0 df-ov eleq2 wne bitr4i
+    w3a iropelxp 2eldifsn bitrdi notbid ndmfv biimtrrdi imp eqtrid ) DEZCCFGHZI
+    ZACJZBCAKHJLZMZLABDNABOZDPZQABDRUMUPURQIZUMUPUQUKJZMUSUMUTUOUMUTUQULJZUOUKU
+    LUQSVAUNBCJABTUBUOABCUCABCCUDUAUEUFUQDUGUHUIUJ $.
+
+  ${
+    $d x A $.  $d x C $.  $d x S $.  $d x T $.
+    el2mpt2cl.1 $e |- ( x = S -> B = C ) $.
+    el2mpt2cl.2 $e |- dom F C_ U_ x e. A ( { x } X. B ) $.
+    $( If a two-parameter class is not empty, constrain the implicit pair, when
+       ` A ` and ` B ` are dependent.  (Contributed by JJ, 15-Sep-2017.) $)
+    el2mpt2cl $p |- ( X e. ( S F T ) -> ( S e. A /\ T e. C ) ) $=
+      ( wcel wa co cdm cv csn cxp ciun wn c0 wss wceq ndmovg2 noel id neleqtrrd
+      a1i syl mpan con4i ) EBKFDKLZHEFGMZKZGNABAOPCQRUAZUKSZUMSZJUNUOLULTUBZUPA
+      EFBCDGIUCUQULTHHTKSUQHUDUGUQUEUFUHUIUJ $.
+  $}
+
+  ${
+    $d x A $.  $d x C $.  $d x S $.  $d x T $.
+    el2mpt2cl1.1 $e |- ( x = S -> B = C ) $.
+    el2mpt2cl1.2 $e |- dom F C_ U_ x e. A ( { x } X. B ) $.
+    $( If a two-parameter class is not empty, the first argument is in its
+       nominal domain, when ` A ` and ` B ` are dependent.  (Contributed by JJ,
+       15-Sep-2017.) $)
+    el2mpt2cl1 $p |- ( X e. ( S F T ) -> S e. A ) $=
+      ( co wcel el2mpt2cl simpld ) HEFGKLEBLFDLABCDEFGHIJMN $.
+  $}
+
+  ${
+    $d x A $.  $d x C $.  $d x S $.  $d x T $.
+    el2mpt2cl2.1 $e |- ( x = S -> B = C ) $.
+    el2mpt2cl2.2 $e |- dom F C_ U_ x e. A ( { x } X. B ) $.
+    $( If a two-parameter class is not empty, the second argument is in its
+       nominal domain, when ` A ` and ` B ` are dependent.  (Contributed by JJ,
+       15-Sep-2017.) $)
+    el2mpt2cl2 $p |- ( X e. ( S F T ) -> T e. C ) $=
+      ( co wcel el2mpt2cl simprd ) HEFGKLEBLFDLABCDEFGHIJMN $.
+  $}
+
+  $( The first ordered pair component of a member of a relation belongs to the
+     domain of the relation.  (Contributed by JJ, 25-Jul-2016.) $)
+  1stdm2 $p |- ( ( ( A e. V /\ B e. W ) /\ ( Rel R /\ <. A , B >. e. R ) ) -> A
+      e. dom R ) $=
+    ( wcel wa wrel cop c1st cfv cdm wceq op1stg adantr 1stdm adantl eqeltrrd )
+    ADFBEFGZCHABIZCFGZGTJKZACLZSUBAMUAABDENOUAUBUCFSTCPQR $.
+
+  $( The second ordered pair component of a member of a relation belongs to the
+     range of the relation.  (Contributed by JJ, 25-Jul-2016.) $)
+  2ndrn2 $p |- ( ( ( A e. V /\ B e. W ) /\ ( Rel R /\ <. A , B >. e. R ) ) -> B
+      e. ran R ) $=
+    ( wcel wa wrel cop c2nd cfv crn wceq op2ndg adantr 2ndrn adantl eqeltrrd )
+    ADFBEFGZCHABIZCFGZGTJKZBCLZSUBBMUAABDENOUAUBUCFSTCPQR $.
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.  $d x C $.  $d y C $.
+    $( Membership in the restriction of a class.  (Contributed by JJ,
+       15-Aug-2016.) $)
+    elres2 $p |- ( A e. ( B |` C ) -> ( A e. B /\ ( 1st ` A ) e. C ) ) $=
+      ( vx vy cres wcel cv cop wceq wa wex wrex c1st cfv elres wi op1std eleq1d
+      vex biimprd adantr eleq1a impcom jctild exlimiv com12 rexlimiv sylbi ) AB
+      CFGADHZEHZIZJZULBGZKZELZDCMABGZANOZCGZKZDEABCPUPUTDCUPUJCGZUTUOVAUTQEUOVA
+      USUQUMVAUSQUNUMUSVAUMURUJCUJUKADTETRSUAUBUNUMUQULBAUCUDUEUFUGUHUI $.
+  $}
+
+  $( Membership in the restriction of a class.  (Contributed by JJ,
+     15-Aug-2016.) $)
+  elres3 $p |- ( ( A e. ( _V X. _V ) /\ ( A e. B /\ ( 1st ` A ) e. C ) ) -> A
+      e. ( B |` C ) ) $=
+    ( cvv cxp wcel c1st cfv cin cres simprl c2nd simpl simpr xp2nd adantr elxp7
+    wa jca sylanbrc adantrl elin df-res eleqtrrdi ) ADDEFZABFZAGHCFZRRZABCDEZIZ
+    BCJUHUFAUIFZAUJFUEUFUGKUEUGUKUFUEUGRZUEUGALHDFZRUKUEUGMULUGUMUEUGNUEUMUGADD
+    OPSACDQTUAABUIUBTBCUCUD $.
+
+  ${
+    resgs.1 $e |- ( A e. B -> ph ) $.
+    $( Any property that follows from membership in a class also follows from
+       membership in a restriction of the class.  (Contributed by JJ,
+       22-Aug-2016.) $)
+    resgs $p |- ( A e. ( B |` C ) -> ph ) $=
+      ( cres wcel c1st cfv elres2 simpld syl ) BCDFGZBCGZAMNBHIDGBCDJKEL $.
+  $}
+
+  ${
+    $d x y z w A $.  $d w B $.  $d x B $.  $d y B $.  $d z B $.  $d w C $.
+    $d x C $.  $d y C $.  $d z C $.
+    $( A triple cross product as a set of ordered triples.  (Contributed by JJ,
+       17-Aug-2016.) $)
+    xt $p |- ( ( A X. B ) X. C ) = { <. <. x , y >. , z >. | ( ( x e. A /\ y e.
+        B ) /\ z e. C ) } $=
+      ( vw cxp cv wcel wa copab coprab df-xp cop wceq biidd dfoprab4 eqtri ) DE
+      HZFHGIZTJCIFJZKGCLAIZDJBIZEJKUBKABCMGCTFNUBUBABCGDEUAUCUDOPUBQRS $.
+  $}
+
+  ${
+    $d x y z A $.  $d x B $.  $d y B $.  $d z B $.  $d x C $.  $d y C $.
+    $d z C $.  $d x D $.  $d y D $.  $d z D $.
+    $( Membership in a triple cross product.  (Contributed by JJ, 17-Aug-2016.)
+       $)
+    elxt $p |- ( A e. ( ( B X. C ) X. D ) <-> E. x E. y E. z ( A = <. <. x , y
+        >. , z >. /\ ( ( x e. B /\ y e. C ) /\ z e. D ) ) ) $=
+      ( cxp wcel cv wa coprab cop wceq wex xt eleq2i eloprab bitri ) DEFHGHZIDA
+      JZEIBJZFIKCJZGIKZABCLZIDUAUBMUCMNUDKCOBOAOTUEDABCEFGPQUDABCDRS $.
+  $}
+
+  ${
+    $d z w A $.  $d w C $.  $d z C $.  $d x y w $.  $d x z $.  $d y z $.
+    dmmpt2snf.1 $e |- F/_ x A $.
+    dmmpt2snf.2 $e |- F/_ y A $.
+    dmmpt2snf.3 $e |- F = ( x e. A , y e. ( A \ { x } ) |-> C ) $.
+    dmmpt2snf.4 $e |- C e. _V $.
+    $( Special case of the domain of a class given by the "maps to" notation
+       with dependent parameters.  (Contributed by JJ, 27-Feb-2018.) $)
+    dmmpt2snf $p |- dom F = ( ( A X. A ) \ _I ) $=
+      ( vz cv wcel wa wceq wex cid cvv adantr nfcv nfel2 vw csn cdif coprab cdm
+      copab cxp dmoprab cmpo df-mpo eqtri dmeqi wn cop c1st cfv c2nd csb fvex
+      pm3.2i 1st2nd2 xp1st wne xp2nd wbr ideq biimpri eqcoms df-br sylib adantl
+      eqeltrd ex necon3bd imp jca eldifsn sylibr csbex iba bicomd spcev syl2anc
+      nfdif nfan nfcsb1v nfeq2 nfanr nfcsb opeq12 eqeq2d wb eleq1 simpr difeq2d
+      nfex eleq12d anbi12d csbeq1a sylan9eqr exbidv spc2egf mpsyl eldifi anim2i
+      sneq nfxp opelxp weq eldifsni necomd neneqd sylnibr sylnib exlimiv notbid
+      nfanl vex syl5ibrcom impcom 2exlimi impbii elopab bitr4i difeqri 3eqtr4i
+      ) AKZCLZBKZCYGUBZUCZLZMZJKZDNZMZABJUDZUEYPJOZABUFZEUECCUGZPUCYPABJUHEYQEA
+      BCYKDUIYQHABJCYKDUJUKULUAYTPYSUAKZYTLZUUAPLZUMZMZUUAYGYIUNZNZYRMZBOAOZUUA
+      YSLUUEUUIUUAUOUPZQLZUUAUQUPZQLZMUUEUUAUUJUULUNZNZUUJCLZUULCUUJUBZUCZLZMZY
+      NAUUJBUULDURZURZNZMZJOZMZUUIUUKUUMUUAUOUSUUAUQUSZUTUUEUUOUVEUUBUUOUUDUUAC
+      CVAZRUUEUUPUUSUVEUUBUUPUUDUUACCVBRUUEUULCLZUULUUJVCZMUUSUUEUVIUVJUUBUVIUU
+      DUUACCVDRUUBUUDUVJUUBUUCUULUUJUUBUULUUJNZUUCUUBUVKMUUAUUNPUUBUUOUVKUVHRUV
+      KUUNPLZUUBUVKUUJUULPVEZUVLUVMUUJUULUVMUUJUULNUUJUULUVGVFVGVHUUJUULPVIVJVK
+      VLVMVNVOVPUULCUUJVQVRUVDUUTJUVBAUUJUVABUULDIVSVSUVCUUTUVDUVCUUTVTWAWBWCVP
+      UUHUVFABUUJUULQQAUUJSBUUJSZAUULSBUULSUVEUUOAUVDAJUUTUVCAUUPUUSAAUUJCFTAUU
+      LUURACUUQFAUUQSWDTWEAYNUVBAUUJUVAWFWGWEWPWHUVEUUOBUVDBJUUTUVCBUUPUUSBBUUJ
+      CGTBUULUURBCUUQGBUUQSWDTWEBYNUVBBAUUJUVAUVNBUULDWFWIWGWEWPWHYGUUJNZYIUULN
+      ZMZUUGUUOYRUVEUVQUUFUUNUUAYGYIUUJUULWJWKUVQYPUVDJUVQYMUUTYOUVCUVQYHUUPYLU
+      USUVOYHUUPWLUVPYGUUJCWMRUVQYIUULYKUURUVOUVPWNUVOYKUURNUVPUVOYJUUQCYGUUJXF
+      WORWQWRUVQDUVBYNUVPUVODUVAUVBBUULDWSAUUJUVAWSWTWKWRXAWRXBXCUUHUUEABUUBUUD
+      AAUUAYTACCFFXGTXQYRUUGUUEYRUUEUUGUUFYTLZUUFPLZUMZMZYPUWAJYMUWAYOYMUVRUVTY
+      MYHYICLZMUVRYLUWBYHYICYJXDXEYGYICCXHVRYMYGYIPVEZUVSYMABXIZUWCYLUWDUMYHYLY
+      GYIYLYIYGYICYGXJXKXLVKYGYIBXRVFXMYGYIPVIXNVPRXOUUGUUBUVRUUDUVTUUAUUFYTWMU
+      UGUUCUVSUUAUUFPWMXPWRXSXTUUBUUDBBUUAYTBCCGGXGTXQYAYBYRABUUAYCYDYEYF $.
+  $}
+
+  ${
+    $d x y A $.
+    dmmpt2sn.1 $e |- F = ( x e. A , y e. ( A \ { x } ) |-> C ) $.
+    dmmpt2sn.2 $e |- C e. _V $.
+    $( Special case of the domain of a class given by the "maps to" notation
+       with dependent parameters.  (Contributed by JJ, 27-Feb-2018.) $)
+    dmmpt2sn $p |- dom F = ( ( A X. A ) \ _I ) $=
+      ( nfcv dmmpt2snf ) ABCDEACHBCHFGI $.
+  $}
+
+  ${
+    riotaeqd.1 $e |- F/ x ph $.
+    riotaeqd.2 $e |- ( ph -> A = B ) $.
+    $( Formula-building deduction rule for iota.  (Contributed by JJ,
+       12-Apr-2018.) $)
+    riotaeqd $p |- ( ph -> ( iota_ x e. A ps ) = ( iota_ x e. B ps ) ) $=
+      ( cv wcel wa cio crio eleq2d anbi1d iotabid df-riota 3eqtr4g ) ACHZDIZBJZ
+      CKREIZBJZCKBCDLBCELATUBCFASUABADERGMNOBCDPBCEPQ $.
+  $}
+
+  ${
+    riotabid.1 $e |- F/ x ph $.
+    riotabid.2 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building deduction rule for restricted iota.  (Contributed by
+       JJ, 12-Apr-2018.) $)
+    riotabid $p |- ( ph -> ( iota_ x e. A ps ) = ( iota_ x e. A ch ) ) $=
+      ( cv wcel wa cio crio anbi2d iotabid df-riota 3eqtr4g ) ADHEIZBJZDKQCJZDK
+      BDELCDELARSDFABCQGMNBDEOCDEOP $.
+  $}
+
+  ${
+    riotaeqbid.1 $e |- F/ x ph $.
+    riotaeqbid.2 $e |- ( ph -> A = B ) $.
+    riotaeqbid.3 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Equality deduction for restricted universal quantifier.  (Contributed by
+       JJ, 12-Apr-2018.) $)
+    riotaeqbid $p |- ( ph -> ( iota_ x e. A ps ) = ( iota_ x e. B ch ) ) $=
+      ( crio riotabid riotaeqd eqtrd ) ABDEJCDEJCDFJABCDEGIKACDEFGHLM $.
+  $}
+
+  ${
+    riotaclf.1 $e |- F/_ x A $.
+    $( Closure of restricted iota.  (Contributed by JJ, 13-Apr-2018.) $)
+    riotaclf $p |- ( E! x e. A ph -> ( iota_ x e. A ph ) e. A ) $=
+      ( wreu crab crio ssrab2f riotacl2 sselid ) ABCEABCFCABCGABCDHABCIJ $.
+  $}
+
+  ${
+    nfec.1 $e |- F/_ x A $.
+    nfec.2 $e |- F/_ x B $.
+    $( Bound-variable hypothesis builder for equivalence class.  (Contributed
+       by JJ, 18-Apr-2018.) $)
+    nfec $p |- F/_ x [ A ] B $=
+      ( cec csn cima df-ec nfsn nfima nfcxfr ) ABCFCBGZHBCIACMEABDJKL $.
+  $}
+
+  $( Equality theorem for equivalence class.  (Contributed by JJ, 27-Mar-2018.)
+     $)
+  eceq12 $p |- ( ( A = C /\ B = D ) -> [ A ] B = [ C ] D ) $=
+    ( wceq cec eceq1 eceq2 sylan9eq ) ACEBDEABFCBFCDFACBGBDCHI $.
+
+  ${
+    eceq12i.1 $e |- A = B $.
+    eceq12i.2 $e |- C = D $.
+    $( Equality inference for equivalence class.  (Contributed by JJ,
+       27-Apr-2018.) $)
+    eceq12i $p |- [ A ] C = [ B ] D $=
+      ( wceq cec eceq12 mp2an ) ABGCDGACHBDHGEFACBDIJ $.
+  $}
+
+  ${
+    eceq12d.1 $e |- ( ph -> A = B ) $.
+    eceq12d.2 $e |- ( ph -> C = D ) $.
+    $( Equality deduction for equivalence class.  (Contributed by JJ,
+       27-Apr-2018.) $)
+    eceq12d $p |- ( ph -> [ A ] C = [ B ] D ) $=
+      ( wceq cec eceq12 syl2anc ) ABCHDEHBDICEIHFGBDCEJK $.
+  $}
+
+  ${
+    $d y z A $.  $d y B $.  $d z B $.  $d x y $.  $d x z $.
+    nfqs.1 $e |- F/_ x A $.
+    nfqs.2 $e |- F/_ x B $.
+    $( Bound-variable hypothesis builder for the quotient set.  (Contributed by
+       JJ, 18-Apr-2018.) $)
+    nfqs $p |- F/_ x ( A /. B ) $=
+      ( vy vz cqs cv cec wceq wrex cab df-qs nfcv csn cima df-ec nfima nfcxfr
+      nfeq nfrex nfabg ) ABCHFIZGIZCJZKZGBLZFMGFBCNUHAFUGAGBDAUDUFAUDOAUFCUEPZQ
+      UECRACUIEAUIOSTUAUBUCT $.
+  $}
+
+  ${
+    qseq12i.1 $e |- A = B $.
+    qseq12i.2 $e |- C = D $.
+    $( Equality inference for quotient set.  (Contributed by JJ, 27-Apr-2018.)
+       $)
+    qseq12i $p |- ( A /. C ) = ( B /. D ) $=
+      ( wceq cqs qseq12 mp2an ) ABGCDGACHBDHGEFABCDIJ $.
+  $}
+
+  ${
+    $d x y z A $.
+    $( The quotient of any nonempty class with the empty set is the singleton
+       containing the empty set.  (Contributed by JJ, 30-May-2018.) $)
+    qs0r $p |- ( A =/= (/) -> ( A /. (/) ) = { (/) } ) $=
+      ( c0 wne cqs vy cv vx cec wceq wrex cab csn df-qs vz wcel cima df-ec 0ima
+      eqtri eqeq1 mpbiri rexlimivw wex wa eqcomi jctr eximi n0 df-rex 3imtr4i
+      rexbidv syl5ibrcom impbid2 vex weq elab velsn 3bitr4g eqrdv eqtrid ) ABCZ
+      ABDEFZGFZBHZIZGAJZEKZBLZGEABMVANVGVHVANFZVDIZGAJZVIBIZVIVGOVIVHOVAVKVLVJV
+      LGAVJVLVDBIVCBHBVCLZPBVCBQVMRSZVIVDBTUAUBVAVKVLBVDIZGAJZVCAOZGUCVQVOUDZGU
+      CVAVPVQVRGVQVOVDBVNUEUFUGGAUHVOGAUIUJVLVJVOGAVIBVDTUKULUMVFVKEVINUNENUOVE
+      VJGAVBVIVDTUKUPNBUQURUSUT $.
+  $}
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.  $d x R $.  $d y R $.
+    $( Distribute union over quotient.  (Contributed by JJ, 28-Mar-2018.) $)
+    unqs $p |- ( ( A u. B ) /. R ) = ( ( A /. R ) u. ( B /. R ) ) $=
+      ( vy vx cv cec wceq cun wrex cab cqs wcel wo rexun vex elqs orbi12i abbii
+      bitr4i df-qs df-un 3eqtr4i ) DFZEFCGHZEABIZJZDKUDACLZMZUDBCLZMZNZDKUFCLUH
+      UJIUGULDUGUEEAJZUEEBJZNULUEEABOUIUMUKUNEAUDCDPZQEBUDCUOQRTSEDUFCUADUHUJUB
+      UC $.
+  $}
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.  $d x R $.  $d y R $.
+    $( The quotient set of an equivalence class of an equivalence relation.
+       (Contributed by JJ, 28-Mar-2018.) $)
+    qsec1 $p |- ( ( R Er A /\ B e. A ) -> ( [ B ] R /. R ) = { [ B ] R } ) $=
+      ( vy vx wer wcel wa cv cec wceq cab simpl wb relelec biimpd eqeq2d adantr
+      wbr syl wrex cqs csn wi wrel errel id ersymb sylbid erthi rexlimdva simpr
+      imp erref mpbird eceq1 rspcev sylan ex impbid abbidv df-qs df-sn 3eqtr4g
+      ) ACFZBAGZHZDIZEIZCJZKZEBCJZUAZDLVHVLKZDLVLCUBVLUCVGVMVNDVGVMVNVEVMVNUDVF
+      VEVKVNEVLVEVIVLGZHZVKVNVPVJVLVHVPVIBCAVEVOMVEVOVIBCSZVEVOBVICSZVQVECUEZVO
+      VRNACUFZVIBCOTVEVRVQVEBVICAVEUGUHPUIUMUJQPUKRVGVNVMVGBVLGZVNVMVGWABBCSZVG
+      BCAVEVFMVEVFULUNVEWAWBNZVFVEVSWCVTBBCOTRUOVKVNEBVLVIBKVJVLVHVIBCUPQUQURUS
+      UTVAEDVLCVBDVLVCVD $.
+  $}
+
+  $( The quotient set of two equivalence classes of an equivalence relation.
+     (Contributed by JJ, 28-Mar-2018.) $)
+  qsec2 $p |- ( ( R Er A /\ ( B e. A /\ C e. A ) ) -> ( ( [ B ] R u. [ C ] R )
+      /. R ) = { [ B ] R , [ C ] R } ) $=
+    ( wer wcel wa cec cqs cun csn wceq qsec1 adantrr adantrl uneq12d unqs df-pr
+    cpr 3eqtr4g ) ADEZBAFZCAFZGGZBDHZDIZCDHZDIZJUEKZUGKZJUEUGJDIUEUGSUDUFUIUHUJ
+    UAUBUFUILUCABDMNUAUCUHUJLUBACDMOPUEUGDQUEUGRT $.
+
+  $( The composition of two composable functions is finite if the second is
+     finite.  (Contributed by JJ, 7-Sep-2016.) $)
+  fico $p |- ( ( ( Fun A /\ Fun B /\ ran B C_ dom A ) /\ B e. Fin ) -> ( A o. B
+      ) e. Fin ) $=
+    ( wfun crn cdm wss w3a ccom wfn cfn wcel funfn biimpi fnco syl3an dmfi fnfi
+    id syl2an ) ACZBCZBDAEZFZGABHZBEZIZUEJKUDJKBJKTAUBIZUABUEIZUCUCUFTUGALMUAUH
+    BLMUCRUBUEABNOBPUEUDQS $.
+
+  ${
+    $d y B $.  $d y C $.
+    $( Equality theorem for the supremum predicate.  (Contributed by JJ,
+       9-Sep-2016.) $)
+    issupeq2 $p |- ( B = C -> ( ( A. y e. A -. D R y /\ A. y e. B ( y R D -> E.
+        z e. A y R z ) ) <-> ( A. y e. A -. D R y /\ A. y e. C ( y R D -> E. z
+        e. A y R z ) ) ) ) $=
+      ( wceq cv wbr wrex wi wral wn raleq anbi2d ) DEHAIZFGJQBIGJBCKLZADMRAEMFQ
+      GJNACMRADEOP $.
+  $}
+
+  ${
+    $d y B $.  $d z B $.  $d y C $.  $d z C $.
+    $( Equality theorem for the supremum predicate.  (Contributed by JJ,
+       9-Sep-2016.) $)
+    issupeq1 $p |- ( B = C -> ( ( A. y e. B -. D R y /\ A. y e. A ( y R D -> E.
+        z e. B y R z ) ) <-> ( A. y e. C -. D R y /\ A. y e. A ( y R D -> E. z
+        e. C y R z ) ) ) ) $=
+      ( wceq cv wbr wn wral wrex wi raleq rexeq imbi2d ralbidv anbi12d ) DEHZFA
+      IZGJKZADLUBAELUAFGJZUABIGJZBDMZNZACLUCUDBEMZNZACLUBADEOTUFUHACTUEUGUCUDBD
+      EPQRS $.
+  $}
+
+  ${
+    $d y C $.  $d y D $.
+    $( Equality theorem for the supremum predicate.  (Contributed by JJ,
+       9-Sep-2016.) $)
+    issupeq3 $p |- ( C = D -> ( ( A. y e. A -. C R y /\ A. y e. B ( y R C -> E.
+        z e. A y R z ) ) <-> ( A. y e. A -. D R y /\ A. y e. B ( y R D -> E. z
+        e. A y R z ) ) ) ) $=
+      ( wceq cv wbr wn wral wrex wi breq1 notbid ralbidv breq2 imbi1d anbi12d )
+      EFHZEAIZGJZKZACLFUBGJZKZACLUBEGJZUBBIGJBCMZNZADLUBFGJZUHNZADLUAUDUFACUAUC
+      UEEFUBGOPQUAUIUKADUAUGUJUHEFUBGRSQT $.
+  $}
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.  $d x C $.  $d y C $.  $d x R $.
+    $d y R $.
+    $( If a class contains its own supremum, then that element is the supremum
+       with respect to any containing class.  (Contributed by JJ, 21-Sep-2016.)
+       $)
+    supself $p |- ( C e. B -> ( ( A. x e. B -. C R x /\ A. x e. B ( x R C -> E.
+        y e. B x R y ) ) -> ( A. x e. B -. C R x /\ A. x e. A ( x R C -> E. y
+        e. B x R y ) ) ) ) $=
+      ( wcel cv wbr wrex wi wral wn breq2 rspcev ex ralrimivw a1d anim2d ) EDGZ
+      AHZEFIZUABHZFIZBDJZKZADLZUFACLZEUAFIMADLTUHUGTUFACTUBUEUDUBBEDUCEUAFNOPQR
+      S $.
+  $}
+
+  $( The supremum of the union of an empty set with a class.  (Contributed by
+     JJ, 2-Aug-2016.) $)
+  supun0r $p |- ( A = (/) -> sup ( ( B u. A ) , C , R ) = sup ( B , C , R ) )
+      $=
+    ( c0 wceq cun uneq2 un0 eqtrdi supeq1d ) AEFZCBAGZBDLMBEGBAEBHBIJK $.
+
+  $( The supremum of the union of an empty set with a class.  (Contributed by
+     JJ, 2-Aug-2016.) $)
+  supun0l $p |- ( A = (/) -> sup ( ( A u. B ) , C , R ) = sup ( B , C , R ) )
+      $=
+    ( c0 wceq cun uneq1 uncom un0 eqtri eqtrdi supeq1d ) AEFZCABGZBDNOEBGZBAEBH
+    PBEGBEBIBJKLM $.
+
+  ${
+    supnfa.1 $e |- R Or A $.
+    $( The supremum of a nonempty finite class is in the containing class.
+       (Contributed by JJ, 9-Aug-2016.) $)
+    supnfa $p |- ( ( B e. Fin /\ B =/= (/) /\ B C_ A ) -> sup ( B , A , R ) e.
+        A ) $=
+      ( cfn wcel c0 wne wss w3a csup wor fisupcl mpan wi ssel 3ad2ant3 mpd ) BE
+      FZBGHZBAIZJZBACKZBFZUCAFZACLUBUDDABCMNUASUDUEOTBAUCPQR $.
+  $}
+
+  ${
+    supnfuna.1 $e |- R Or A $.
+    $( The supremum of a nonempty finite class is in its union with some other
+       class.  (Contributed by JJ, 9-Aug-2016.) $)
+    supnfuna $p |- ( ( B e. Fin /\ B =/= (/) /\ B C_ A ) -> sup ( B , A , R )
+        e. ( C u. B ) ) $=
+      ( cfn wcel c0 wne wss w3a csup cun wor fisupcl mpan elun2 syl ) BFGBHIBAJ
+      KZBADLZBGZTCBMGADNSUAEABDOPTBCQR $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Numbers and words
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    $d x y z A $.  $d x B $.  $d y B $.  $d z B $.  $d x R $.  $d y R $.
+    $d z R $.
+    supnf.1 $e |- R Or A $.
+    $( The supremum of a nonempty finite class is not less than a member of the
+       class.  (Contributed by JJ, 9-Aug-2016.) $)
+    supnf $p |- ( ( B e. Fin /\ B =/= (/) /\ B C_ A ) -> ( C e. B -> -. sup ( B
+        , A , R ) R C ) ) $=
+      ( vx vy vz cfn wcel c0 wne wss w3a cv wbr wn wral wrex wi wa csup fisup2g
+      simp3 wor mpan ssrexv sylc a1i id supub syl ) BIJZBKLZBAMZNZFOZGOZDPQGBRU
+      RUQDPURHODPHBSTGARUAZFASZCBJBADUBCDPQTUPUOUSFBSZUTUMUNUOUDADUEZUPVAEFGHAB
+      DUCUFUSFBAUGUHUTFGHABCDVBUTEUIUTUJUKUL $.
+  $}
+
+  ${
+    supnfd.1 $e |- R Or A $.
+    $( Lemma on the ordering of suprema of two nonempty finite classes.
+       (Contributed by JJ, 9-Aug-2016.) $)
+    supnfd $p |- ( ( ( B e. Fin /\ B =/= (/) /\ B C_ A ) /\ ( C e. Fin /\ C =/=
+        (/) /\ C C_ A ) /\ sup ( C , A , R ) R sup ( B , A , R ) ) -> ( D e. C
+        -> -. sup ( B , A , R ) R D ) ) $=
+      ( cfn wcel c0 wne wss w3a csup wbr wn wa wi imp supnfa ex supnf sopo mp1i
+      3ad2ant2 wpo wor ad2antlr ad2antrr ssel 3ad2ant3 adantll potr exp4b com23
+      syl13anc 3imp1 mtod ) BGHBIJBAKLZCGHZCIJZCAKZLZCAEMZBAEMZENZLZDCHZVDDENZO
+      VFVGPVHVCDENZVFVGVIOZVBURVGVJQVEACDEFUAUDRURVBVEVGVHVIQZURVBVEVGVKQQURVBP
+      ZVGVEVKVLVGVEVHVIVLVGPZAEUEZVCAHZVDAHZDAHZVEVHPVIQAEUFVNVMFAEUBUCVBVOURVG
+      ACEFSUGURVPVBVGABEFSUHVBVGVQURVBVGVQVAUSVGVQQUTCADUIUJRUKAVCVDDEULUOUMUNT
+      UPUQT $.
+  $}
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.  $d x C $.  $d y C $.  $d x R $.
+    $d y R $.
+    supunnfr.1 $e |- R Or A $.
+    $( The supremum of the union of two nonempty finite sets with a known
+       relation between the suprema of the individual sets.  (Contributed by
+       JJ, 9-Aug-2016.) $)
+    supunnfr $p |- ( ( ( B e. Fin /\ B =/= (/) /\ B C_ A ) /\ ( C e. Fin /\ C
+        =/= (/) /\ C C_ A ) ) -> ( sup ( C , A , R ) R sup ( B , A , R ) -> sup
+        ( ( C u. B ) , A , R ) = sup ( B , A , R ) ) ) $=
+      ( vx vy cfn wcel c0 wne wss w3a wa csup wbr cv wn ad2antrr wi wceq supnfa
+      cun wral supnfuna wo elun supnfd 3expa supnf jaod biimtrid ralrimiv wor
+      a1i simp1 simp2 weq breq2 notbid rspccv 3ad2ant3 imp supmax syl3anc ex )
+      BHIBJKBALMZCHICJKCALMZNZCADOBADOZDPZCBUCZADOVJUAZVIVKNZVJAIZVJVLIZVJFQZDP
+      ZRZFVLUDZVMVGVOVHVKABDEUBSVGVPVHVKABCDEUESVNVSFVLVQVLIVQCIZVQBIZUFVNVSVQC
+      BUGVNWAVSWBVGVHVKWAVSTABCVQDEUHUIVGWBVSTVHVKABVQDEUJSUKULUMVOVPVTMZGAVLVJ
+      DADUNWCEUOVOVPVTUPVOVPVTUQWCGQZVLIZVJWDDPZRZVTVOWEWGTVPVSWGFWDVLFGURVRWFV
+      QWDVJDUSUTVAVBVCVDVEVF $.
+  $}
+
+  ${
+    supunnfl.1 $e |- R Or A $.
+    $( The supremum of the union of two nonempty finite sets with a known
+       relation between the suprema of the individual sets.  (Contributed by
+       JJ, 9-Aug-2016.) $)
+    supunnfl $p |- ( ( ( B e. Fin /\ B =/= (/) /\ B C_ A ) /\ ( C e. Fin /\ C
+        =/= (/) /\ C C_ A ) ) -> ( sup ( C , A , R ) R sup ( B , A , R ) -> sup
+        ( ( B u. C ) , A , R ) = sup ( B , A , R ) ) ) $=
+      ( cfn wcel c0 wne wss w3a csup wbr cun wceq supunnfr uncom supeq1i eqeq1i
+      wa imbitrdi ) BFGBHIBAJKCFGCHICAJKTCADLBADLZDMCBNZADLZUBOBCNZADLZUBOABCDE
+      PUDUFUBAUCUEDCBQRSUA $.
+  $}
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.  $d x C $.  $d y C $.  $d x R $.
+    $d y R $.
+    supunfr.1 $e |- R Or A $.
+    $( The supremum of the union of two finite sets.  (Contributed by JJ,
+       9-Aug-2016.) $)
+    supunfr $p |- ( ( ( B e. Fin /\ B C_ A ) /\ ( C e. Fin /\ C C_ A ) ) -> sup
+        ( ( C u. B ) , A , R ) = if ( ( B = (/) \/ ( C =/= (/) /\ sup ( B , A ,
+        R ) R sup ( C , A , R ) ) ) , sup ( C , A , R ) , sup ( B , A , R ) ) )
+        $=
+      ( vx vy wcel wa c0 wceq csup wbr wo wi jaod imp ex wn bitri cfn wss simpr
+      wne cif cun supun0r a1i a1d simplrl adantr simplrr simp-4l simplr simp-4r
+      supunnfl syl33anc expcom pm2.61ine eqcomd ioran df-ne bicomi ianor orbi1i
+      expimpd nne pm5.63 anbi1i orbi2i 3bitri anbi12i supun0l an32 anass anbi2i
+      w3a ancom 3anass bitr4i an12 wor supnfa anim12ci jctil solin df-3or orel2
+      w3o com12 sylbi 3syl supunnfr cv wral ad2antrr supnfuna elun supnf breq1d
+      ad2antlr mtbid biimtrid ralrimiv simp1 simp2 weq breq2 notbid rspccv
+      supmax 3ad2ant3 syl3anc syld ifcased ) BUAHZBAUBZIZCUAHZCAUBZIZIZBJKZCJUD
+      ZBADLZCADLZDMZIZNZYFYEUECBUFZADLZYBYIYFYEYKYBYIYFYKKYBYIIYKYFYBYIYKYFKZYB
+      YCYLYHYCYLOYBBCADUGZUHYBYHYLOZOBJYCYNYBYCYLYHYMUIUIYBBJUDZYNYBYOIZYDYGYLY
+      PYDIZXSYDXTXPYOXQYGYLOYPXSYDXRXSXTYOUJUKYPYDUCYPXTYDXRXSXTYOULUKXPXQYAYOY
+      DUMYBYOYDUNXPXQYAYOYDUOACBDEUPUQVFURUSPQUTRYBYISZYEYKKYBYRIYKYEYBYRYKYEKZ
+      YRYOCJKZYDYGSZIZNZIZYBYSYRYCSZYHSZIUUDYCYHVAUUEYOUUFUUCYOUUEBJVBVCUUFYDSZ
+      UUANZYTYTSZUUAIZNZUUCYDYGVDUUHYTUUANUUKUUGYTUUACJVGVEYTUUAVHTUUJUUBYTUUIY
+      DUUAYDUUICJVBVCVIVJVKVLTYBYOUUCYSYPYTYSUUBYTYSOYPCBADVMUHYPYDUUAYSYQXPYOX
+      QVQZXSYDXTVQZIZUUAYSOYQXRYOIZYAIZYDIUUOYDIYAIZUUNYPUUPYDXRYAYOVNVIUUOYAYD
+      VNUUQUUOYDYAIZIUUNUUOYDYAVOUUOUULUURUUMUUOXPYOXQIZIZUULUUOXPXQYOIZIUUTXPX
+      QYOVOUVAUUSXPXQYOVRVPTXPYOXQVSVTUURXSYDXTIIUUMYDXSXTWAXSYDXTVSVTVLTVKUUNU
+      UAYFYEDMZYFYEKZNZYSUUNADWBZYFAHZYEAHZIZIUVBUVCYGWIZUUAUVDOZUUNUVHUVEUULUV
+      GUUMUVFABDEWCZACDEWCWDEWEAYFYEDWFUVIUVDYGNZUVJUVBUVCYGWGUUAUVLUVDYGUVDWHW
+      JWKWLUUNUVBYSUVCABCDEWMUUNUVCYSUUNUVCIZUVGYEYJHZYEFWNZDMZSZFYJWOZYSUULUVG
+      UUMUVCUVKWPUULUVNUUMUVCABCDEWQWPUVMUVQFYJUVOYJHUVOCHZUVOBHZNUVMUVQUVOCBWR
+      UVMUVSUVQUVTUVMUVSUVQUVMUVSIZYFUVODMZUVPUVMUVSUWBSZUUMUVSUWCOUULUVCACUVOD
+      EWSXAQUWAYFYEUVODUUNUVCUVSUNWTXBRUULUVTUVQOUUMUVCABUVODEWSWPPXCXDUVGUVNUV
+      RVQZGAYJYEDUVEUWDEUHUVGUVNUVRXEUVGUVNUVRXFUWDGWNZYJHZYEUWEDMZSZUVRUVGUWFU
+      WHOUVNUVQUWHFUWEYJFGXGUVPUWGUVOUWEYEDXHXIXJXLQXKXMRPXNWKVFPVFXCQUTRXOUT
+      $.
+  $}
+
+  ${
+    supunfl.1 $e |- R Or A $.
+    $( The supremum of the union of two finite sets.  (Contributed by JJ,
+       9-Aug-2016.) $)
+    supunfl $p |- ( ( ( B e. Fin /\ B C_ A ) /\ ( C e. Fin /\ C C_ A ) ) -> sup
+        ( ( B u. C ) , A , R ) = if ( ( B = (/) \/ ( C =/= (/) /\ sup ( B , A ,
+        R ) R sup ( C , A , R ) ) ) , sup ( C , A , R ) , sup ( B , A , R ) ) )
+        $=
+      ( cfn wcel wss wa cun csup c0 wceq wne wbr wo cif uncom supeq1i supunfr
+      eqtrid ) BFGBAHICFGCAHIIBCJZADKCBJZADKBLMCLNBADKZCADKZDOIPUEUDQAUBUCDBCRS
+      ABCDETUA $.
+  $}
+
+  ${
+    supunsnr.1 $e |- R Or A $.
+    $( The supremum of the union of a finite set with a singleton.
+       (Contributed by JJ, 9-Aug-2016.) $)
+    supunsnr $p |- ( ( B e. Fin /\ B C_ A /\ C e. A ) -> sup ( ( { C } u. B ) ,
+        A , R ) = if ( ( B = (/) \/ sup ( B , A , R ) R C ) , C , sup ( B , A ,
+        R ) ) ) $=
+      ( cfn wcel wss w3a wa csn cun csup c0 wceq wbr wo cif 3simpa 3ad2ant3 a1i
+      snfi snssi simp3 supunfr 3adant3 snnzg biantrurd supsn mpan breq2d bitr3d
+      wne wor orbi2d ifbid ifeq1d 3eqtrd syl121anc ) BFGZBAHZCAGZIZUTVAJZCKZFGZ
+      VEAHZVBVEBLADMZBNOZBADMZCDPZQZCVJRZOUTVAVBSVFVCCUBUAVBUTVGVACAUCTUTVAVBUD
+      VDVFVGJZVBIZVHVIVENUMZVJVEADMZDPZJZQZVQVJRZVLVQVJRVMVDVNVHWAOVBABVEDEUEUF
+      VOVTVLVQVJVOVSVKVIVOVRVSVKVOVPVRVBVDVPVNCAUGTUHVOVQCVJDVBVDVQCOZVNADUNVBW
+      BEACDUIUJTZUKULUOUPVOVLVQCVJWCUQURUS $.
+  $}
+
+  ${
+    supunsnl.1 $e |- R Or A $.
+    $( The supremum of the union of a finite set with a singleton.
+       (Contributed by JJ, 9-Aug-2016.) $)
+    supunsnl $p |- ( ( B e. Fin /\ B C_ A /\ C e. A ) -> sup ( ( B u. { C } ) ,
+        A , R ) = if ( ( B = (/) \/ sup ( B , A , R ) R C ) , C , sup ( B , A ,
+        R ) ) ) $=
+      ( cfn wcel wss w3a csn cun csup c0 wceq wbr wo cif uncom supeq1i supunsnr
+      eqtrid ) BFGBAHCAGIBCJZKZADLUBBKZADLBMNBADLZCDOPCUEQAUCUDDBUBRSABCDETUA
+      $.
+  $}
+
+  $( 'Less than or equal to' expressed in terms of the converse of 'less than'.
+     (Contributed by JJ, 15-Dec-2016.) $)
+  leclt $p |- ( ( A e. RR /\ B e. RR ) -> ( A <_ B <-> -. A `' < B ) ) $=
+    ( cr wcel wa cle wbr clt wn ccnv lenlt brcnvg notbid bitr4d ) ACDBCDEZABFGB
+    AHGZIABHJGZIABKOQPABCCHLMN $.
+
+  $( 'Less than' expressed in terms of the converse of 'less than or equal to'.
+     (Contributed by JJ, 15-Dec-2016.) $)
+  ltcle $p |- ( ( A e. RR /\ B e. RR ) -> ( A < B <-> -. A `' <_ B ) ) $=
+    ( cr wcel wa clt wbr cle wn ccnv ltnle brcnvg notbid bitr4d ) ACDBCDEZABFGB
+    AHGZIABHJGZIABKOQPABCCHLMN $.
+
+  ${
+    lecltd.1 $e |- ( ph -> A e. RR ) $.
+    lecltd.2 $e |- ( ph -> B e. RR ) $.
+    $( 'Less than or equal to' in terms of the converse of 'less than'.
+       (Contributed by JJ, 15-Dec-2016.) $)
+    lecltd $p |- ( ph -> ( A <_ B <-> -. A `' < B ) ) $=
+      ( cle wbr clt wn ccnv lenltd cr wcel wb brcnvg syl2anc notbid bitr4d ) AB
+      CFGCBHGZIBCHJGZIABCDEKATSABLMCLMTSNDEBCLLHOPQR $.
+  $}
+
+  ${
+    ltcled.1 $e |- ( ph -> A e. RR ) $.
+    ltcled.2 $e |- ( ph -> B e. RR ) $.
+    $( 'Less than' in terms of the converse of 'less than or equal to'.
+       (Contributed by JJ, 15-Dec-2016.) $)
+    ltcled $p |- ( ph -> ( A < B <-> -. A `' <_ B ) ) $=
+      ( clt wbr cle wn ccnv ltnled cr wcel wb brcnvg syl2anc notbid bitr4d ) AB
+      CFGCBHGZIBCHJGZIABCDEKATSABLMCLMTSNDEBCLLHOPQR $.
+  $}
+
+  $( 'Less than' is a strict ordering on the natural numbers.  (Contributed by
+     JJ, 22-Jul-2016.) $)
+  ltsonn $p |- < Or NN $=
+    ( cn cr wss clt wor nnssre ltso soss mp2 ) ABCBDEADEFGABDHI $.
+
+  $( 'Greater than' is a strict ordering on the natural numbers.  (Contributed
+     by JJ, 15-Dec-2016.) $)
+  gtsonn $p |- `' < Or NN $=
+    ( cn clt wor ccnv ltsonn cnvso mpbi ) ABCABDCEABFG $.
+
+  $( 4 is a set.  Common special case.  (Contributed by JJ, 13-Feb-2017.) $)
+  4ex $p |- 4 e. _V $=
+    ( c4 cr 4re elexi ) ABCD $.
+
+  $( 'Less than' is a strict ordering on the nonnegative integers.
+     (Contributed by JJ, 22-Jul-2016.) $)
+  ltsonn0 $p |- < Or NN0 $=
+    ( cn0 cr wss clt wor nn0ssre ltso soss mp2 ) ABCBDEADEFGABDHI $.
+
+  $( 'Greater than' is a strict ordering on the nonnegative integers.
+     (Contributed by JJ, 15-Dec-2016.) $)
+  gtsonn0 $p |- `' < Or NN0 $=
+    ( cn0 clt wor ccnv ltsonn0 cnvso mpbi ) ABCABDCEABFG $.
+
+  ${
+    $d x y A $.
+    $( Well-ordering principle: any non-empty set of nonnegative integers has a
+       least element.  (Contributed by JJ, 14-Dec-2016.) $)
+    nn0wo $p |- ( ( A C_ NN0 /\ A =/= (/) ) -> E. x e. A A. y e. A x <_ y ) $=
+      ( cn0 wss cc0 cuz cfv c0 wne cle wbr wral wrex nn0uz sseq2i uzwo sylanb
+      cv ) CDECFGHZECIJASBSKLBCMACNDTCOPCABFQR $.
+  $}
+
+  ${
+    $d w v A $.  $d x y v $.  $d x w $.  $d y w $.
+    nn0wof.1 $e |- F/_ x A $.
+    nn0wof.2 $e |- F/_ y A $.
+    $( Well-ordering principle: any non-empty set of nonnegative integers has a
+       least element.  This version allows ` x ` and ` y ` to be present in ` A
+       ` as long as they are effectively not free.  (Contributed by JJ,
+       14-Dec-2016.) $)
+    nn0wof $p |- ( ( A C_ NN0 /\ A =/= (/) ) -> E. x e. A A. y e. A x <_ y ) $=
+      ( vw vv cn0 wss c0 wne wa cv cle wbr wral wrex nn0wo nfcv nfv nfral breq1
+      weq ralbidv breq2 cbvralf bitrdi cbvrexf sylib ) CHICJKLFMZGMZNOZGCPZFCQA
+      MZBMZNOZBCPZACQFGCRUMUQFACFCSDULAGCDULATUAUQFTFAUCZUMUNUKNOZGCPUQURULUSGC
+      UJUNUKNUBUDUSUPGBCGCSEUSBTUPGTUKUOUNNUEUFUGUHUI $.
+  $}
+
+  ${
+    $d ph y $.  $d ps x $.  $d x y $.
+    nn0wos.1 $e |- ( x = y -> ( ph <-> ps ) ) $.
+    $( Well-ordering principle: any non-empty set of nonnegative integers has a
+       least element (schema form).  (Contributed by JJ, 14-Dec-2016.) $)
+    nn0wos $p |- ( E. x e. NN0 ph -> E. x e. NN0 ( ph /\ A. y e. NN0 ( ps -> x
+        <_ y ) ) ) $=
+      ( cn0 crab wa cv wral wrex bitr3i wcel wex wal df-rex df-ral bitri exbii
+      wi wss wne cle wbr nfrab1 nn0wof ssrab2 biantrur rabn0 rabid elrab imbi1i
+      c0 nfcv impexp albii anbi12i anbi2i anass bitr4i 3bitri 3imtr3i ) ACFGZFU
+      AZVCUMUBZHZCIZDIZUCUDZDVCJZCVCKZACFKZABVITZDFJZHZCFKZCDVCACFUEDVCUNUFVFVE
+      VLVDVEACFUGUHACFUILVKVGVCMZVJHZCNVGFMZAHZVHFMZVMTZDOZHZCNZVPVJCVCPVRWDCVQ
+      VTVJWCACFUJVJVHVCMZVITZDOWCVIDVCQWGWBDWGWABHZVITWBWFWHVIABCVHFEUKULWABVIU
+      ORUPRUQSWEVSVOHZCNVPWDWICWDVTVNHWIVNWCVTVMDFQURVSAVNUSLSVOCFPUTVAVB $.
+  $}
+
+  ${
+    $d x y z S $.
+    $( If a set of nonnegative integers contains a lower bound, the lower bound
+       is its infimum.  (Contributed by JJ, 20-Dec-2016.) $)
+    lbinfmnn0 $p |- ( ( S C_ NN0 /\ E. x e. S A. y e. S x <_ y ) -> sup ( S ,
+        NN0 , `' < ) = ( iota_ x e. S A. y e. S x <_ y ) ) $=
+      ( vz cn0 wss cv cle wbr wral wa clt wcel cr wi adantr mpd wn wb cvv sylan
+      wrex crio ccnv wor gtsonn0 id nn0ssre sstrdi lbcl ssel lble syl3an1 3expa
+      a1i sseld ssel2 nn0red adantlr lenltd mpbid syl vex brcnvg sylancl notbid
+      elex mpbird supmax ) CEFZAGBGHIBCJZACUBZKZDECVKACUCZLUDZEVOUEVMUFUOVMVNCM
+      ZVNEMZVJCNFZVLVPVJCENVJUGUHUIZABCUJUAZVJVPVQOVLCEVNUKPQVTVMDGZCMZKZVNWAVO
+      IZRZWAVNLIZRZWCVNWAHIZWGVJVLWBWHVJVRVLWBWHVSABWACULUMUNWCVNWAVMVNNMZWBVMV
+      PWIVTVJVPWIOVLVJCNVNVSUPPQPVJWBWANMVLVJWBKWACEWAUQURUSUTVAVMWEWGSWBVMWDWF
+      VMVNTMZWATMWDWFSVMVPWJVTVNCVGVBDVCVNWATTLVDVEVFPVHVI $.
+  $}
+
+  ${
+    $d x y S $.
+    $( If a set of nonnegative integers contains a lower bound, it contains its
+       infimum.  (Contributed by JJ, 20-Dec-2016.) $)
+    lbinfmclnn0 $p |- ( ( S C_ NN0 /\ E. x e. S A. y e. S x <_ y ) -> sup ( S ,
+        NN0 , `' < ) e. S ) $=
+      ( cn0 wss cv cle wbr wral wrex wa clt ccnv csup crio lbinfmnn0 cr wcel id
+      nn0ssre sstrdi lbcl sylan eqeltrd ) CDEZAFBFGHBCIZACJZKCDLMNUFACOZCABCPUE
+      CQEUGUHCRUECDQUESTUAABCUBUCUD $.
+  $}
+
+  ${
+    $d y A $.  $d x y S $.
+    $( If a set of nonnegative integers contains a lower bound, its infmimum is
+       less than or equal to all members of the set.  (Contributed by JJ,
+       20-Dec-2016.) $)
+    lbinfmlenn0 $p |- ( ( S C_ NN0 /\ E. x e. S A. y e. S x <_ y /\ A e. S ) ->
+        sup ( S , NN0 , `' < ) <_ A ) $=
+      ( cn0 wss cv cle wbr wral wrex wcel w3a clt ccnv csup crio wceq lbinfmnn0
+      cr 3adant3 id nn0ssre sstrdi lble syl3an1 eqbrtrd ) DEFZAGBGHIBDJZADKZCDL
+      ZMDENOPZUIADQZCHUHUJULUMRUKABDSUAUHDTFUJUKUMCHIUHDETUHUBUCUDABCDUEUFUG $.
+  $}
+
+  ${
+    $d A k $.  $d S j k $.
+    $( The infimum of a subset of a set of nonnegative integers is less than or
+       equal to all members of the subset.  (Contributed by JJ, 20-Dec-2016.)
+       $)
+    infmssnn0le $p |- ( ( S C_ NN0 /\ A e. S ) -> sup ( S , NN0 , `' < ) <_ A )
+        $=
+      ( vj vk cn0 wss wcel cv cle wbr wral wrex clt ccnv csup c0 wne ne0i nn0wo
+      sylan2 lbinfmlenn0 3com23 mpd3an3 ) BEFZABGZCHDHIJDBKCBLZBEMNOAIJZUEUDBPQ
+      UFBARCDBSTUDUFUEUGCDABUAUBUC $.
+  $}
+
+  ${
+    $d S j k $.
+    $( The infimum of a subset of a set of nonnegative integers belongs to the
+       subset.  (Contributed by JJ, 20-Dec-2016.) $)
+    infmssnn0cl $p |- ( ( S C_ NN0 /\ S =/= (/) ) -> sup ( S , NN0 , `' < ) e.
+        S ) $=
+      ( vj vk cn0 wss c0 wne cle wbr wral wrex ccnv csup wcel nn0wo lbinfmclnn0
+      cv clt syldan ) ADEAFGBQCQHICAJBAKADRLMANBCAOBCAPS $.
+  $}
+
+  $( If a 1-to-1 function exists from the natural numbers to a class, then the
+     class is infinite.  (Contributed by JJ, 23-Mar-2017.) $)
+  isinfnn $p |- ( F : NN -1-1-> B -> B e/ Fin ) $=
+    ( cn wf1 cfn wcel wn wnel cvv wa com csdm wbr cdom cen nnenom ensymi f1domg
+    imp endomtr sylancr domnsym syl isfinite sylnibr expcom elex con3i pm2.61d1
+    df-nel sylibr ) CABDZAEFZGZAEHULAIFZUNUOULUNUOULJZAKLMZUMUPKANMZUQGUPKCOMCA
+    NMZURCKPQUOULUSCAIBRSKCATUAKAUBUCAUDUEUFUMUOAEUGUHUIAEUJUK $.
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Additional lemmas on sets and relations
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $( If a 1-to-1 function exists from the nonnegative numbers to a class, then
+     the class is infinite.  (Contributed by JJ, 23-Mar-2017.) $)
+  isinfnn0 $p |- ( F : NN0 -1-1-> B -> B e/ Fin ) $=
+    ( cn0 wf1 cfn wcel wn wnel cvv wa com csdm wbr cen cn nn0ennn nnenom entr2i
+    cdom f1domg imp endomtr sylancr domnsym syl isfinite sylnibr con3i pm2.61d1
+    expcom elex df-nel sylibr ) CABDZAEFZGZAEHUNAIFZUPUQUNUPUQUNJZAKLMZUOURKASM
+    ZUSGURKCNMCASMZUTCOKPQRUQUNVACAIBTUAKCAUBUCKAUDUEAUFUGUJUOUQAEUKUHUIAEULUM
+    $.
+
+  $( A word is a function.  (Contributed by JJ, 17-Aug-2017.) $)
+  wrdfun $p |- ( W e. Word S -> Fun W ) $=
+    ( cword wcel cc0 chash cfv cfzo co wfn wfun wrdfn fnfun syl ) BACDBEBFGHIZJ
+    BKABLOBMN $.
+
+  $( The range of a word over a set is contained in that set.  (Contributed by
+     JJ, 17-Aug-2017.) $)
+  wrdrn $p |- ( W e. Word S -> ran W C_ S ) $=
+    ( cword wcel cc0 chash cfv cfzo co wf crn wss wrdf frn syl ) BACDEBFGHIZABJ
+    BKALABMPABNO $.
+
+  $( Closure property of a word.  (Contributed by JJ, 17-Aug-2017.) $)
+  wrdcl $p |- ( ( W e. Word S /\ ( N e. NN0 /\ N < ( # ` W ) ) ) -> ( W ` N )
+      e. S ) $=
+    ( cword wcel cn0 chash cfv clt wbr wa cc0 cfzo co wf adantr wi a1i adantl
+    cr wrdf cn w3a elfzo0 3simpb simpl cle nn0ge0 0re nn0re lencl nn0red lelttr
+    syl3anc mpand expimpd jctild elnnnn0b imbitrrdi simpr impbid2 bitrid
+    ffvelcdmd 3jcad biimpar ) CADEZBFEZBCGHZIJZKZKLVHMNZABCVFVKACOVJACUAPVFBVKE
+    ZVJVLVGVHUBEZVIUCZVFVJBVHUDVFVNVJVGVMVIUEVFVJVGVMVIVJVGQVFVGVIUFRVFVJVHFEZL
+    VHIJZKVMVFVJVPVOVFVGVIVPVFVGKZLBUGJZVIVPVGVRVFBUHSVQLTEZBTEZVHTEZVRVIKVPQVS
+    VQUIRVGVTVFBUJSVFWAVGVFVHACUKZULPLBVHUMUNUOUPWBUQVHURUSVJVIQVFVGVIUTRVDVAVB
+    VEVC $.
+
+  ${
+    $d x N $.  $d x S $.  $d x W $.
+    $( A function representing a word is a Cartesian product.  (Contributed by
+       JJ, 10-Oct-2016.) $)
+    wrdfxp $p |- ( S e. V -> ( W : ( 0 ..^ N ) --> S <-> W e. X_ x e. ( 0 ..^ N
+        ) S ) ) $=
+      ( wcel cc0 cfzo co wf cvv wfn cv cfv wral w3a cixp wa cfn adantl a1i fex2
+      simpr fzofi simpl syl3anc ffn simprbi 3jca biimpri 3adant1 impbida elixp2
+      ffnfv bitr4di ) BDFZGCHIZBEJZEKFZEUQLZAMENBFAUQOZPZEAUQBQFUPURVBUPURRZUSU
+      TVAVCURUQSFZUPUSUPURUCVDVCGCUDUAUPURUEUQBESDUBUFURUTUPUQBEUGTURVAUPURUTVA
+      AUQBEUNZUHTUIVBURUPUTVAURUSURUTVARVEUJUKTULAUQBEUMUO $.
+  $}
+
+  ${
+    $d x S $.  $d x W $.
+    wrdxp1.1 $e |- S e. V $.
+    $( A word is a Cartesian product.  (Contributed by JJ, 10-Oct-2016.) $)
+    wrdxp1 $p |- ( W e. Word S -> W e. X_ x e. ( 0 ..^ ( # ` W ) ) S ) $=
+      ( cword wcel cc0 chash cfv cfzo co wf cixp wrdf wb wrdfxp mp1i mpbid ) DB
+      FGZHDIJZKLZBDMZDAUBBNGZBDOBCGUCUDPTEABUACDQRS $.
+  $}
+
+  ${
+    $d x N $.  $d x S $.  $d x W $.
+    wrdxp2.1 $e |- S e. V $.
+    $( A Cartesian product on an appropriate domain is a word.  (Contributed by
+       JJ, 10-Oct-2016.) $)
+    wrdxp2 $p |- ( W e. X_ x e. ( 0 ..^ N ) S -> W e. Word S ) $=
+      ( cc0 cfzo co cixp wcel wf cword wb wrdfxp ax-mp iswrdi sylbir ) EAGCHIZB
+      JKZSBELZEBMKBDKUATNFABCDEOPBCEQR $.
+  $}
+
+  ${
+    $d x y W $.
+    $( A word is a set of pairs.  (Contributed by JJ, 30-Aug-2017.) $)
+    wrdst $p |- ( W e. Word S -> W = { <. x , y >. | ( x e. ( 0 ..^ ( # ` W ) )
+        /\ y = ( W ` x ) ) } ) $=
+      ( cword wcel cc0 chash cfv cfzo co wfn cv wceq wa copab wrdfn fnst syl )
+      DCEFDGDHIJKZLDAMZTFBMUADINOABPNCDQABTDRS $.
+  $}
+
+  ${
+    $d x B $.  $d x y S $.  $d x T $.  $d y T $.
+    $( A concatenation is a set of pairs.  (Contributed by JJ, 30-Aug-2017.) $)
+    ccatst $p |- ( ( S e. Word B /\ T e. Word B ) -> ( S ++ T ) = { <. x , y >.
+        | ( x e. ( 0 ..^ ( ( # ` S ) + ( # ` T ) ) ) /\ y = if ( x < ( # ` S )
+        , ( S ` x ) , ( T ` ( x - ( # ` S ) ) ) ) ) } ) $=
+      ( wcel wa co cc0 chash cfv cfzo cv clt wbr cif cmpt adantl wi cr ccatfval
+      cword cconcat caddc cmin wceq copab cn0 cn w3a elfzo0 simp3 simp1bi lencl
+      a1d ad2antrr simplr cle nn0ge0 adantr 0re a1i nn0re lelttr mpand elnnnn0b
+      syl3anc imp sylanbrc exp31 3ad2ant1 sylbi mpd idd 3jcad impbid2 mpteq2dva
+      bitrid ifbid eqtrd df-mpt eqtrdi ) DCUBZFZEWCFZGZDEUCHZAIDJKZEJKUDHZLHZAM
+      ZWHNOZWKDKZWKWHUEHEKZPZQZWKWJFZBMWOUFGABUGWFWGAWJWKIWHLHFZWMWNPZQWPADEWCW
+      CUAWFAWJWSWOWFWQGZWRWLWMWNWRWKUHFZWHUIFZWLUJZWTWLWKWHUKWTXCWLXAXBWLULWTWL
+      XAXBWLWTXAWLWQXAWFWQXAWIUIFZWKWINOZWKWIUKZUMRUOWTWHUHFZWLXBSZWDXGWEWQCDUN
+      UPWQXGXHSZWFWQXAXDXEUJXIXFXAXDXIXEXAXGWLXBXAXGGZWLGXGIWHNOZXBXAXGWLUQXJWL
+      XKXJIWKUROZWLXKXAXLXGWKUSUTXJITFZWKTFZWHTFZXLWLGXKSXMXJVAVBXAXNXGWKVCUTXG
+      XOXAWHVCRIWKWHVDVGVEVHWHVFVIVJVKVLRVMWTWLVNVOVPVRVSVQVTABWJWOWAWB $.
+  $}
+
+  ${
+    $d x y B $.  $d x S $.  $d y S $.  $d x T $.  $d y T $.
+    $( A concatenation is the union of two sets of pairs.  (Contributed by JJ,
+       30-Aug-2017.) $)
+    ccatstun $p |- ( ( S e. Word B /\ T e. Word B ) -> ( S ++ T ) = ( S u. { <.
+        x , y >. | ( x e. ( ( # ` S ) ..^ ( ( # ` S ) + ( # ` T ) ) ) /\ <. ( x
+        - ( # ` S ) ) , y >. e. T ) } ) ) $=
+      ( wcel wa co cc0 cfv cfzo wbr wceq copab cun wo a1i adantr cn0 wi cconcat
+      cword chash caddc clt cmin cif cop ccatst unopab wrdst uneq1d cab cfz cle
+      cv lencl nn0addcl syl2an nn0red nn0addge1 elfz2nn0 syl3anbrc fzosplit syl
+      cr df-un eqtrdi eleq2d anbi1d abid anbi1i andir wb elfzolt2 eqidd
+      jj-iftrued eqeq2d pm5.32i simpl elfzole1 adantl elfzoelz zred mpbid
+      adantlr jj-iffalsed wn lenltd biimpa expl simprr opeq2d wfn wrdfn
+      ad2antlr cz nn0zd fzosubel3 jcad mpd fnopfv syl2anc adantrr eqeltrd syld
+      ad2ant2r wfun wrdfun funopfv imp ad2ant2l eqcomd impbid orbi12d bitrid
+      bitrd opabbidv 3eqtr4rd eqtrd ex ) DCUBZFZEYBFZGZDEUAHAUPZIDUCJZEUCJZUDHZ
+      KHZFZBUPZYFYGUELZYFDJZYFYGUFHZEJZUGZMZGZABNZDYFYGYIKHZFZYOYLUHZEFZGZABNZO
+      ZABCDEUIYEYFIYGKHZFZYLYNMZGZABNZUUFOZUUKUUEPZABNZUUGYTUUMUUOMYEUUKUUEABUJ
+      QYCUUGUUMMYDYCDUULUUFABCDUKULRYEYSUUNABYEYSYFUUIUUBPZAUMZFZYRGZUUNYEYKUUR
+      YRYEYJUUQYFYEYJUUHUUAOZUUQYEYGIYIUNHFZYJUUTMYEYGSFZYISFZYGYIUOLZUVAYCUVBY
+      DCDUQZRYCUVBYHSFZUVCYDUVECEUQZYGYHURUSYCYGVFFZUVFUVDYDYCYGUVEUTZUVGYGYHVA
+      USYGYIVBVCIYIYGVDVEAUUHUUAVGVHVIVJUUSUUPYRGZYEUUNUURUUPYRUUPAVKVLUVJUUIYR
+      GZUUBYRGZPYEUUNUUIUUBYRVMYEUVKUUKUVLUUEUVKUUKVNYEUUIYRUUJUUIYQYNYLUUIYMYN
+      YPYNYFIYGVOUUIYNVPVQVRVSQYEUVLUUEYEUVLUUBUUDUVLUUBTYEUUBYRVTQZYEUVLUUBYLY
+      PMZGZUUDYEUVLUUBUVNUVMYEUUBYRUVNYEUUBGZYRUVNUVPYQYPYLUVPYMYNYPYPYCUUBYMWH
+      ZYDYCUUBGZYGYFUOLZUVQUUBUVSYCYFYGYIWAWBUVRYGYFYCUVHUUBUVIRUUBYFVFFYCUUBYF
+      YFYGYIWCWDWBWIWEZWFUVPYPVPWGVRWJWKWTYEUVOUUDYEUVOGZUUCYOYPUHZEUWAYLYPYOYE
+      UUBUVNWLWMYEUUBUWBEFZUVNUVPEIYHKHZWNZYOUWDFZUWCYDUWEYCUUBCEWOWPUVPYHWQFZU
+      WFYDUWGYCUUBYDYHUVGWRWPUUBUWGUWFTYEUUBUWGUWFYFYGYHWSYAWBXAUWDYOEXBXCXDXEY
+      AXFWTYEUUEUUBYRUUEUUBTYEUUBUUDVTQYEUUEYRYEUUEGZYQYLUWHYMYNYPYLYCUUBUVQYDU
+      UDUVTXGYDUUDYPYLMZYCUUBYDUUDUWIYDEXHUUDUWITCEXIYOYLEXJVEXKXLWGXMYAWTXNXOX
+      PXPXQXRXSXT $.
+  $}
+
+  ${
+    $d x y z A $.  $d x F $.  $d y F $.  $d z F $.  $d x G $.  $d y G $.
+    $d z G $.
+    $( Lemma for "infchn0" in the source.  (Contributed by JJ, 31-Mar-2017.) $)
+    infchn0lem1 $p |- ( A. x e. A ( ( F ` x ) e. x /\ A. y e. x ( ( x G y ) C_
+        x /\ y e/ ( x G y ) /\ ( x G y ) e. A ) ) -> ( z e. A |-> ( z G ( F ` z
+        ) ) ) : A --> A ) $=
+      ( cv cfv wcel co wss wnel w3a wral wa id wi eleq1d adantl rspcimdv biimpd
+      cmpt weq wceq oveq2 3ad2ant3d imp fveq2 oveq12d imbitrid impcom eqid
+      fmptd ) AGZEHZUNIZUNBGZFJZUNKZUQURLZURDIZMZBUNNZOZADNZCDCGZVFEHZFJZDCDVHU
+      BZVFDIZVEVHDIZVJVDVKAVFDVJPACUCZVDVKQVJVDUNUOFJZDIZVLVKUPVCVNUPVBVNBUOUNU
+      PPUQUOUDZVBVNQUPVOVAVNUSUTVOVAVNVOURVMDUQUOUNFUERUAUFSTUGVLVMVHDVLUNVFUOV
+      GFVLPUNVFEUHUIRUJSTUKVIULUM $.
+  $}
+
+  ${
+    $d x y A $.  $d x B $.  $d y B $.  $d x E $.  $d y E $.  $d x F $.
+    $d y F $.
+    igmini8lem.1 $e |- E =/= F $.
+    igmini8lem.2 $e |- E e. _V $.
+    igmini8lem.3 $e |- F e. _V $.
+    $( Two triples with two distinct common members have at least two distinct
+       points of intersection.  (Contributed by JJ, 4-Mar-2017.) $)
+    igmini8lem $p |- ( A = { C , E , F } -> ( B = { D , E , F } -> E. x E. y (
+        ( x e. A /\ x e. B ) /\ ( y e. A /\ y e. B ) /\ x =/= y ) ) ) $=
+      ( ctp wceq cv wcel wa wne w3a eleqtrrid eleq1 tpid2 id anim12i tpid3 wb
+      wex a1i anbi12d adantr adantl neeq12 3anbi123d spc2ev syl3anc ex ) CEGHLZ
+      MZDFGHLZMZANZCOZUTDOZPZBNZCOZVDDOZPZUTVDQZRZBUFAUFZUQUSPZGCOZGDOZPZHCOZHD
+      OZPZGHQZVJUQVLUSVMUQGUPCEGHJUAUQUBZSUSGURDFGHJUAUSUBZSUCUQVOUSVPUQHUPCEGH
+      KUDVSSUSHURDFGHKUDVTSUCVRVKIUGVIVNVQVRRABGHJKUTGMZVDHMZPVCVNVGVQVHVRWAVCV
+      NUEWBWAVAVLVBVMUTGCTUTGDTUHUIWBVGVQUEWAWBVEVOVFVPVDHCTVDHDTUHUJUTGVDHUKUL
+      UMUNUO $.
+  $}
+
+  ${
+    $d A a b $.  $d B b $.  $d L a $.  $d L b $.  $d W a $.  $d W b $.
+    $d X a $.  $d X b $.  $d Y a $.  $d Y b $.  $d Z a $.  $d Z b $.
+    gm1.27lem1.1 $e |- F/_ a F $.
+    gm1.27lem1.2 $e |- F/_ b F $.
+    $( A special case of ~ rspce for distinct operation values.  (Contributed
+       by JJ, 5-Jul-2017.) $)
+    gm1.27lem1 $p |- ( ( ( ( A e. L /\ B e. L ) /\ A =/= B ) /\ ( ( W F X ) i^i
+        ( Y F Z ) ) = ( A F B ) ) -> E. a e. L E. b e. ( L \ { a } ) ( ( W F X
+        ) i^i ( Y F Z ) ) = ( a F b ) ) $=
+      ( wcel wa wne co wceq cv wrex nfovi cin cdif simplll eldifsn necom anbi2i
+      csn bitri biimpri adantll nfin nfeq oveq2 eqeq2d rspce sylan nfcv difeq2d
+      nfrex sneq oveq1 rexeqbidv syl2anc ) ADMZBDMZNABOZNZEFCPZGHCPZUAZABCPZQZN
+      VDVJAJRZCPZQZJDAUGZUBZSZVJIRZVMCPZQZJDVSUGZUBZSZIDSVDVEVFVLUCVGBVQMZVLVRV
+      EVFWEVDWEVEVFNZWEVEBAOZNWFBDAUDWGVFVEBAUEUFUHUIUJVOVLJBVQJVJVKJVHVIJEFCLT
+      JGHCLTUKJABCLTULVMBQVNVKVJVMBACUMUNUOUPWDVRIADVOIJVQIVQUQIVJVNIVHVIIEFCKT
+      IGHCKTUKIAVMCKTULUSVSAQZWAVOJWCVQWHWBVPDVSAUTURWHVTVNVJVSAVMCVAUNVBUOVC
+      $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Logic, sets and words from the Tarski branch
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    jca4.1 $e |- ( ph -> ps ) $.
+    jca4.2 $e |- ( ph -> ch ) $.
+    jca4.3 $e |- ( ph -> th ) $.
+    jca4.4 $e |- ( ph -> ta ) $.
+    $( Join four consequents.  (Contributed by JJ, 11-Dec-2018.) $)
+    jca4 $p |- ( ph -> ( ( ps /\ ch ) /\ ( th /\ ta ) ) ) $=
+      ( wa jca ) ABCJDEJABCFGKADEHIKK $.
+  $}
+
+  ${
+    $d ph x $.  $d ph y $.  $d ph z $.
+    3alimdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    3alimdv $p |- ( ph -> ( A. x A. y A. z ps -> A. x A. y A. z ch ) ) $=
+      ( wal alimdv 2alimdv ) ABFHCFHDEABCFGIJ $.
+  $}
+
+  ${
+    $d ph x $.  $d ph y $.  $d ph z $.
+    3eximdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    3eximdv $p |- ( ph -> ( E. x E. y E. z ps -> E. x E. y E. z ch ) ) $=
+      ( wex eximdv 2eximdv ) ABFHCFHDEABCFGIJ $.
+  $}
+
+  ${
+    $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    4alimdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    4alimdv $p |- ( ph -> ( A. w A. x A. y A. z ps -> A. w A. x A. y A. z ch )
+        ) $=
+      ( wal alimdv 3alimdv ) ABFICFIGDEABCFHJK $.
+  $}
+
+  ${
+    $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    4eximdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    4eximdv $p |- ( ph -> ( E. w E. x E. y E. z ps -> E. w E. x E. y E. z ch )
+        ) $=
+      ( wex eximdv 3eximdv ) ABFICFIGDEABCFHJK $.
+  $}
+
+  ${
+    $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    5alimdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    5alimdv $p |- ( ph -> ( A. v A. w A. x A. y A. z ps -> A. v A. w A. x A. y
+        A. z ch ) ) $=
+      ( wal alimdv 4alimdv ) ABFJCFJGDEHABCFIKL $.
+  $}
+
+  ${
+    $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    5eximdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    5eximdv $p |- ( ph -> ( E. v E. w E. x E. y E. z ps -> E. v E. w E. x E. y
+        E. z ch ) ) $=
+      ( wex eximdv 4eximdv ) ABFJCFJGDEHABCFIKL $.
+  $}
+
+  ${
+    $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    6alimdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    6alimdv $p |- ( ph -> ( A. u A. v A. w A. x A. y A. z ps -> A. u A. v A. w
+        A. x A. y A. z ch ) ) $=
+      ( wal alimdv 5alimdv ) ABFKCFKGDEHIABCFJLM $.
+  $}
+
+  ${
+    $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    6eximdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    6eximdv $p |- ( ph -> ( E. u E. v E. w E. x E. y E. z ps -> E. u E. v E. w
+        E. x E. y E. z ch ) ) $=
+      ( wex eximdv 5eximdv ) ABFKCFKGDEHIABCFJLM $.
+  $}
+
+  ${
+    $d ph t $.  $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.
+    $d ph z $.
+    7alimdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    7alimdv $p |- ( ph -> ( A. t A. u A. v A. w A. x A. y A. z ps -> A. t A. u
+        A. v A. w A. x A. y A. z ch ) ) $=
+      ( wal alimdv 6alimdv ) ABFLCFLGDEHIJABCFKMN $.
+  $}
+
+  ${
+    $d ph t $.  $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.
+    $d ph z $.
+    7eximdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    7eximdv $p |- ( ph -> ( E. t E. u E. v E. w E. x E. y E. z ps -> E. t E. u
+        E. v E. w E. x E. y E. z ch ) ) $=
+      ( wex eximdv 6eximdv ) ABFLCFLGDEHIJABCFKMN $.
+  $}
+
+  ${
+    $d ph s $.  $d ph t $.  $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.
+    $d ph y $.  $d ph z $.
+    8alimdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    8alimdv $p |- ( ph -> ( A. s A. t A. u A. v A. w A. x A. y A. z ps -> A. s
+        A. t A. u A. v A. w A. x A. y A. z ch ) ) $=
+      ( wal alimdv 7alimdv ) ABFMCFMGDEHIJKABCFLNO $.
+  $}
+
+  ${
+    $d ph s $.  $d ph t $.  $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.
+    $d ph y $.  $d ph z $.
+    8eximdv.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by JJ,
+       23-Oct-2018.) $)
+    8eximdv $p |- ( ph -> ( E. s E. t E. u E. v E. w E. x E. y E. z ps -> E. s
+        E. t E. u E. v E. w E. x E. y E. z ch ) ) $=
+      ( wex eximdv 7eximdv ) ABFMCFMGDEHIJKABCFLNO $.
+  $}
+
+  ${
+    $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    5albidv.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building rule for 5 universal quantifiers (deduction rule).
+       (Contributed by JJ, 23-Oct-2018.) $)
+    5albidv $p |- ( ph -> ( A. v A. w A. x A. y A. z ps <-> A. v A. w A. x A. y
+        A. z ch ) ) $=
+      ( wal albidv 4albidv ) ABFJCFJHGDEABCFIKL $.
+  $}
+
+  ${
+    $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.  $d ph z $.
+    6albidv.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building rule for 6 universal quantifiers (deduction rule).
+       (Contributed by JJ, 23-Oct-2018.) $)
+    6albidv $p |- ( ph -> ( A. u A. v A. w A. x A. y A. z ps <-> A. u A. v A. w
+        A. x A. y A. z ch ) ) $=
+      ( wal albidv 5albidv ) ABFKCFKGDEHIABCFJLM $.
+  $}
+
+  ${
+    $d ph t $.  $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.  $d ph y $.
+    $d ph z $.
+    7albidv.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building rule for 7 universal quantifiers (deduction rule).
+       (Contributed by JJ, 23-Oct-2018.) $)
+    7albidv $p |- ( ph -> ( A. t A. u A. v A. w A. x A. y A. z ps <-> A. t A. u
+        A. v A. w A. x A. y A. z ch ) ) $=
+      ( wal albidv 6albidv ) ABFLCFLGDEHIJABCFKMN $.
+  $}
+
+  ${
+    $d ph s $.  $d ph t $.  $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.
+    $d ph y $.  $d ph z $.
+    8albidv.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building rule for 8 universal quantifiers (deduction rule).
+       (Contributed by JJ, 23-Oct-2018.) $)
+    8albidv $p |- ( ph -> ( A. s A. t A. u A. v A. w A. x A. y A. z ps <-> A. s
+        A. t A. u A. v A. w A. x A. y A. z ch ) ) $=
+      ( wal albidv 7albidv ) ABFMCFMGDEHIJKABCFLNO $.
+  $}
+
+  ${
+    $d ps w $.  $d ps x $.  $d ps y $.  $d ps z $.
+    exlimi4v.1 $e |- ( ph -> ps ) $.
+    $( Inference from Theorem 19.23 of [Margaris] p. 90.  (Contributed by JJ,
+       30-Oct-2018.) $)
+    exlimi4v $p |- ( E. w E. x E. y E. z ph -> ps ) $=
+      ( wex exlimiv exlimivv ) AEHZDHBFCKBDABEGIIJ $.
+  $}
+
+  ${
+    $d ch w $.  $d ch x $.  $d ch y $.  $d ch z $.  $d ph w $.  $d ph x $.
+    $d ph y $.  $d ph z $.
+    exlimd4v.1 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( Deduction from Theorem 19.23 of [Margaris] p. 90.  (Contributed by JJ,
+       30-Oct-2018.) $)
+    exlimd4v $p |- ( ph -> ( E. w E. x E. y E. z ps -> ch ) ) $=
+      ( wex exlimdv exlimdvvv ) ABFICGDEABCFHJK $.
+  $}
+
+  ${
+    $d ph x $.  $d ph y $.  $d ph z $.
+    3rexbidv.1 $e |- ( ph -> ( ps <-> ch ) ) $.
+    $( Formula-building rule for restricted existential quantifiers (deduction
+       rule).  (Contributed by JJ, 23-Nov-2018.) $)
+    3rexbidv $p |- ( ph -> ( E. x e. A E. y e. B E. z e. C ps <-> E. x e. A E.
+        y e. B E. z e. C ch ) ) $=
+      ( wrex rexbidv 2rexbidv ) ABFIKCFIKDEGHABCFIJLM $.
+  $}
+
+  ${
+    $d x y z w v A $.  $d v B $.  $d w B $.  $d x B $.  $d y B $.  $d z B $.
+    $d v C $.  $d w C $.  $d x C $.  $d y C $.  $d z C $.  $d v D $.  $d w D $.
+    $d x D $.  $d y D $.  $d z D $.  $d v E $.  $d w E $.  $d x E $.  $d y E $.
+    $d z E $.  $d ps v $.  $d ps w $.  $d ps x $.  $d ps y $.  $d ps z $.
+    spc5egv.1 $e |- ( ( ( v = A /\ w = B /\ x = C ) /\ ( y = D /\ z = E ) ) ->
+        ( ph <-> ps ) ) $.
+    $( Existential specialization with 5 quantifiers, using implicit
+       substitution.  (Contributed by JJ, 23-Oct-2018.) $)
+    spc5egv $p |- ( ( ( A e. V /\ B e. W /\ C e. X ) /\ ( D e. Y /\ E e. Z ) )
+        -> ( ps -> E. v E. w E. x E. y E. z ph ) ) $=
+      ( wa wex wcel cv wceq elisset 3anim123i anim12i exrot3 excom 19.41v exbii
+      bitri eeanv bitr3i eeeanv anbi12i 3bitri sylibr biimprcd 5eximdv syl5com
+      w3a ) HMUAZINUAZJOUAZVAZKPUAZLQUAZSZSZGUBHUCZFUBIUCZCUBJUCZVAZDUBKUCZEUBL
+      UCZSZSZETZDTCTFTZGTZBAETDTCTFTGTVIVJGTZVKFTZVLCTZVAZVNDTZVOETZSZSZVTVEWDV
+      HWGVBWAVCWBVDWCGHMUDFINUDCJOUDUEVFWEVGWFDKPUDELQUDUFUFVTVMCTZFTZVPETZSZDT
+      ZGTWJGTZWKDTZSWHVSWMGVSVRCTZFTZDTWMVRDFCUGWQWLDWQWIVPSZETZFTWLWPWSFWPVQCT
+      ZETWSVQCEUHWTWREVMVPCUIUJUKUJWIVPFEULUKUJUMUJWJWKGDULWNWDWOWGVJVKVLGFCUNV
+      NVODEULUOUPUQBVQACDEFGVQABRURUSUT $.
+  $}
+
+  ${
+    $d x y z w v A $.  $d v B $.  $d w B $.  $d x B $.  $d y B $.  $d z B $.
+    $d v C $.  $d w C $.  $d x C $.  $d y C $.  $d z C $.  $d v D $.  $d w D $.
+    $d x D $.  $d y D $.  $d z D $.  $d v E $.  $d w E $.  $d x E $.  $d y E $.
+    $d z E $.  $d ps v $.  $d ps w $.  $d ps x $.  $d ps y $.  $d ps z $.
+    spc5gv.1 $e |- ( ( ( v = A /\ w = B /\ x = C ) /\ ( y = D /\ z = E ) ) -> (
+        ph <-> ps ) ) $.
+    $( Specialization with 5 quantifiers, using implicit substitution.
+       (Contributed by JJ, 23-Oct-2018.) $)
+    spc5gv $p |- ( ( ( A e. V /\ B e. W /\ C e. X ) /\ ( D e. Y /\ E e. Z ) )
+        -> ( A. v A. w A. x A. y A. z ph -> ps ) ) $=
+      ( wcel wex w3a wa wal wn cv wceq notbid spc5egv exnal 2exbii bitr4i bitri
+      2nalexn imbitrrdi con4d ) HMSINSJOSUAKPSLQSUBUBZBAEUCZDUCCUCZFUCGUCZUPBUD
+      ZAUDZETZDTCTZFTGTZUSUDZVAUTCDEFGHIJKLMNOPQGUEHUFFUEIUFCUEJUFUADUEKUFEUELU
+      FUBUBABRUGUHVEURUDZFTGTVDURGFUMVFVCGFVFUQUDZDTCTVCUQCDUMVBVGCDAEUIUJUKUJU
+      LUNUO $.
+  $}
+
+  ${
+    $d x y z w v u t A s $.  $d B s $.  $d t B $.  $d u B $.  $d v B $.
+    $d w B $.  $d x B $.  $d y B $.  $d z B $.  $d C s $.  $d t C $.  $d u C $.
+    $d v C $.  $d w C $.  $d x C $.  $d y C $.  $d z C $.  $d D s $.  $d t D $.
+    $d u D $.  $d v D $.  $d w D $.  $d x D $.  $d y D $.  $d z D $.  $d E s $.
+    $d t E $.  $d u E $.  $d v E $.  $d w E $.  $d x E $.  $d y E $.  $d z E $.
+    $d F s $.  $d t F $.  $d u F $.  $d v F $.  $d w F $.  $d x F $.  $d y F $.
+    $d z F $.  $d G s $.  $d t G $.  $d u G $.  $d v G $.  $d w G $.  $d x G $.
+    $d y G $.  $d z G $.  $d H s $.  $d t H $.  $d u H $.  $d v H $.  $d w H $.
+    $d x H $.  $d y H $.  $d z H $.  $d ps s $.  $d ps t $.  $d ps u $.
+    $d ps v $.  $d ps w $.  $d ps x $.  $d ps y $.  $d ps z $.
+    spc8egv.1 $e |- ( ( ( ( s = A /\ t = B ) /\ ( u = C /\ v = D ) ) /\ ( ( w =
+        E /\ x = F ) /\ ( y = G /\ z = H ) ) ) -> ( ph <-> ps ) ) $.
+    $( Existential specialization with 8 quantifiers, using implicit
+       substitution.  (Contributed by JJ, 23-Oct-2018.) $)
+    spc8egv $p |- ( ( ( ( A e. S /\ B e. T ) /\ ( C e. U /\ D e. V ) ) /\ ( ( E
+        e. W /\ F e. X ) /\ ( G e. Y /\ H e. Z ) ) ) -> ( ps -> E. s E. t E. u
+        E. v E. w E. x E. y E. z ph ) ) $=
+      ( wcel wa cv wex elisset anim12i exrot4 ee4anv 2exbii bitri anbi12i eeanv
+      wceq 3bitri sylibr biimprcd 8eximdv syl5com ) JNUHZKOUHZUIZLPUHZMUAUHZUIZ
+      UIZQUBUHZRUCUHZUIZSUDUHZTUEUHZUIZUIZUIZUFUJJUTZIUJKUTZUIZHUJLUTZGUJMUTZUI
+      ZUIZFUJQUTZCUJRUTZUIZDUJSUTZEUJTUTZUIZUIZUIZEUKDUKZCUKFUKGUKHUKZIUKUFUKZB
+      AEUKDUKCUKFUKGUKHUKIUKUFUKVTWAUFUKZWBIUKZUIZWDHUKZWEGUKZUIZUIZWHFUKZWICUK
+      ZUIZWKDUKZWLEUKZUIZUIZUIZWRVLXEVSXLVHXAVKXDVFWSVGWTUFJNULIKOULUMVIXBVJXCH
+      LPULGMUAULUMUMVOXHVRXKVMXFVNXGFQUBULCRUCULUMVPXIVQXJDSUDULETUEULUMUMUMWRW
+      GGUKHUKZIUKUFUKZWNEUKDUKZCUKFUKZUIZWCIUKUFUKZWFGUKHUKZUIZWJCUKFUKZWMEUKDU
+      KZUIZUIXMWRXNXPUIZCUKFUKZIUKUFUKXRWQYFUFIWQWPGUKHUKZCUKFUKYFWPHGFCUNYGYEF
+      CWGWNHGDEUOUPUQUPXNXPUFIFCUOUQXOYAXQYDWCWFUFIHGUOWJWMFCDEUOURYAXEYDXLXSXA
+      XTXDWAWBUFIUSWDWEHGUSURYBXHYCXKWHWIFCUSWKWLDEUSURURVAVBBWOACDEFGHIUFWOABU
+      GVCVDVE $.
+  $}
+
+  ${
+    $d x y z w v u t A s $.  $d B s $.  $d t B $.  $d u B $.  $d v B $.
+    $d w B $.  $d x B $.  $d y B $.  $d z B $.  $d C s $.  $d t C $.  $d u C $.
+    $d v C $.  $d w C $.  $d x C $.  $d y C $.  $d z C $.  $d D s $.  $d t D $.
+    $d u D $.  $d v D $.  $d w D $.  $d x D $.  $d y D $.  $d z D $.  $d E s $.
+    $d t E $.  $d u E $.  $d v E $.  $d w E $.  $d x E $.  $d y E $.  $d z E $.
+    $d F s $.  $d t F $.  $d u F $.  $d v F $.  $d w F $.  $d x F $.  $d y F $.
+    $d z F $.  $d G s $.  $d t G $.  $d u G $.  $d v G $.  $d w G $.  $d x G $.
+    $d y G $.  $d z G $.  $d H s $.  $d t H $.  $d u H $.  $d v H $.  $d w H $.
+    $d x H $.  $d y H $.  $d z H $.  $d ps s $.  $d ps t $.  $d ps u $.
+    $d ps v $.  $d ps w $.  $d ps x $.  $d ps y $.  $d ps z $.
+    spc8gv.1 $e |- ( ( ( ( s = A /\ t = B ) /\ ( u = C /\ v = D ) ) /\ ( ( w =
+        E /\ x = F ) /\ ( y = G /\ z = H ) ) ) -> ( ph <-> ps ) ) $.
+    $( Specialization with 8 quantifiers, using implicit substitution.
+       (Contributed by JJ, 23-Oct-2018.) $)
+    spc8gv $p |- ( ( ( ( A e. S /\ B e. T ) /\ ( C e. U /\ D e. V ) ) /\ ( ( E
+        e. W /\ F e. X ) /\ ( G e. Y /\ H e. Z ) ) ) -> ( A. s A. t A. u A. v
+        A. w A. x A. y A. z ph -> ps ) ) $=
+      ( wcel wa wal wn wex cv notbid spc8egv 2nalexn 2exbii bitri imbitrrdi
+      con4d wceq ) JNUHKOUHUILPUHMUAUHUIUIQUBUHRUCUHUISUDUHTUEUHUIUIUIZBAEUJDUJ
+      ZCUJFUJZGUJHUJZIUJUFUJZVBBUKZAUKZEULDULZCULFULZGULHULZIULUFULZVFUKZVHVGCD
+      EFGHIJKLMNOPQRSTUAUBUCUDUEUFUFUMJVAIUMKVAUIHUMLVAGUMMVAUIUIFUMQVACUMRVAUI
+      DUMSVAEUMTVAUIUIUIABUGUNUOVMVEUKZIULUFULVLVEUFIUPVNVKUFIVNVDUKZGULHULVKVD
+      HGUPVOVJHGVOVCUKZCULFULVJVCFCUPVPVIFCADEUPUQURUQURUQURUSUT $.
+  $}
+
+  ${
+    $d x y z w A $.  $d x B $.  $d y B $.  $d z B $.  $d y C $.  $d z C $.
+    $d z D $.  $d w R $.  $d w S $.  $d x S $.  $d w T $.  $d x T $.  $d y T $.
+    $d w U $.  $d x U $.  $d y U $.  $d z U $.  $d ch w $.  $d ps z $.
+    $d ta y $.  $d th x $.
+    rspc4ev.1 $e |- ( w = A -> ( ph <-> ch ) ) $.
+    rspc4ev.2 $e |- ( x = B -> ( ch <-> th ) ) $.
+    rspc4ev.3 $e |- ( y = C -> ( th <-> ta ) ) $.
+    rspc4ev.4 $e |- ( z = D -> ( ta <-> ps ) ) $.
+    $( 4-variable restricted existential specialization, using implicit
+       substitution.  (Contributed by JJ, 23-Oct-2018.) $)
+    rspc4ev $p |- ( ( ( ( A e. R /\ B e. S ) /\ ( C e. T /\ D e. U ) ) /\ ps )
+        -> E. w e. R E. x e. S E. y e. T E. z e. U ph ) $=
+      ( wcel wa wrex simpll rspc2ev 3expa adantll df-3an sylanbrc wceq 2rexbidv
+      w3a cv syl ) JNUBZKOUBZUCZLPUBZMQUBZUCZUCBUCZUPUQDHQUDGPUDZUMZAHQUDGPUDZF
+      OUDINUDVBURVCVDURVABUEVABVCURUSUTBVCDBEGHLMPQTUAUFUGUHUPUQVCUIUJVEVCCHQUD
+      GPUDIFJKNOIUNJUKACGHPQRULFUNKUKCDGHPQSULUFUO $.
+  $}
+
+  ${
+    elrini.1 $e |- ( A e. C -> ph ) $.
+    $( Add right intersection to an element-of relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    elrini $p |- ( A e. ( C i^i B ) -> ph ) $=
+      ( cin wcel wa elin adantr sylbi ) BDCFGBDGZBCGZHABDCILAMEJK $.
+  $}
+
+  ${
+    ellini.1 $e |- ( A e. C -> ph ) $.
+    $( Add left intersection to an element-of relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    ellini $p |- ( A e. ( B i^i C ) -> ph ) $=
+      ( cin wcel elin simplbiim ) BCDFGBCGBDGABCDHEI $.
+  $}
+
+  ${
+    el2rini.1 $e |- ( A e. B -> A e. C ) $.
+    $( Add right intersection to an element-of relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    el2rini $p |- ( A e. ( D i^i B ) -> A e. ( D i^i C ) ) $=
+      ( wcel wa cin anim2i elin 3imtr4i ) ADFZABFZGLACFZGADBHFADCHFMNLEIADBJADC
+      JK $.
+  $}
+
+  ${
+    el2lini.1 $e |- ( A e. B -> A e. C ) $.
+    $( Add left intersection to an element-of relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    el2lini $p |- ( A e. ( B i^i D ) -> A e. ( C i^i D ) ) $=
+      ( wcel wa cin anim1i elin 3imtr4i ) ABFZADFZGACFZMGABDHFACDHFLNMEIABDJACD
+      JK $.
+  $}
+
+  ${
+    elrind.1 $e |- ( ph -> ( A e. C -> ps ) ) $.
+    $( Add right intersection to an element-of relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    elrind $p |- ( ph -> ( A e. ( C i^i B ) -> ps ) ) $=
+      ( cin wcel wa elin adantrd biimtrid ) CEDGHCEHZCDHZIABCEDJAMBNFKL $.
+  $}
+
+  ${
+    ellind.1 $e |- ( ph -> ( A e. C -> ps ) ) $.
+    $( Add left intersection to an element-of relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    ellind $p |- ( ph -> ( A e. ( B i^i C ) -> ps ) ) $=
+      ( cin wcel wa elin adantld biimtrid ) CDEGHCDHZCEHZIABCDEJANBMFKL $.
+  $}
+
+  ${
+    el2rind.1 $e |- ( ph -> ( A e. B -> A e. C ) ) $.
+    $( Add right intersection to an element-of relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    el2rind $p |- ( ph -> ( A e. ( D i^i B ) -> A e. ( D i^i C ) ) ) $=
+      ( wcel wa cin anim2d elin 3imtr4g ) ABEGZBCGZHMBDGZHBECIGBEDIGANOMFJBECKB
+      EDKL $.
+  $}
+
+  ${
+    el2lind.1 $e |- ( ph -> ( A e. B -> A e. C ) ) $.
+    $( Add left intersection to an element-of relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    el2lind $p |- ( ph -> ( A e. ( B i^i D ) -> A e. ( C i^i D ) ) ) $=
+      ( wcel wa cin anim1d elin 3imtr4g ) ABCGZBEGZHBDGZNHBCEIGBDEIGAMONFJBCEKB
+      DEKL $.
+  $}
+
+  ${
+    ssrini.1 $e |- A C_ B $.
+    $( Add right intersection to subclass relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    ssrini $p |- ( A i^i C ) C_ B $=
+      ( cin inss1 sstri ) ACEABACFDG $.
+  $}
+
+  ${
+    sslini.1 $e |- A C_ B $.
+    $( Add left intersection to subclass relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    sslini $p |- ( C i^i A ) C_ B $=
+      ( cin inss2 sstri ) CAEABCAFDG $.
+  $}
+
+  ${
+    ss2rini.1 $e |- A C_ B $.
+    $( Add right intersection to subclass relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    ss2rini $p |- ( A i^i C ) C_ ( B i^i C ) $=
+      ( wss cin ssrin ax-mp ) ABEACFBCFEDABCGH $.
+  $}
+
+  ${
+    ss2lini.1 $e |- A C_ B $.
+    $( Add left intersection to subclass relation.  (Contributed by JJ,
+       19-Nov-2018.) $)
+    ss2lini $p |- ( C i^i A ) C_ ( C i^i B ) $=
+      ( wss cin sslin ax-mp ) ABECAFCBFEDABCGH $.
+  $}
+
+  $( Equivalence theorem for between relations.  (Contributed by JJ,
+     1-Dec-2018.) $)
+  btwbi2 $p |- ( A = B -> ( C R <. A , D >. <-> C R <. B , D >. ) ) $=
+    ( wceq cop opeq1 breq2d ) ABFADGBDGCEABDHI $.
+
+  $( Equivalence theorem for between relations.  (Contributed by JJ,
+     1-Dec-2018.) $)
+  btwbi3 $p |- ( A = B -> ( C R <. D , A >. <-> C R <. D , B >. ) ) $=
+    ( wceq cop opeq2 breq2d ) ABFDAGDBGCEABDHI $.
+
+  $( Equivalence theorem for two between relations.  (Contributed by JJ,
+     1-Dec-2018.) $)
+  btwbi12 $p |- ( ( A = B /\ C = D ) -> ( A R <. C , E >. <-> B R <. D , E >. )
+      ) $=
+    ( wceq cop id opeq1 breqan12d ) ABGZCDGABCFHDFHELICDFJK $.
+
+  $( Equivalence theorem for between relations.  (Contributed by JJ,
+     1-Dec-2018.) $)
+  btwbi13 $p |- ( ( A = B /\ C = D ) -> ( A R <. E , C >. <-> B R <. E , D >. )
+      ) $=
+    ( wceq cop id opeq2 breqan12d ) ABGZCDGABFCHFDHELICDFJK $.
+
+  $( Equivalence theorem for between relations.  (Contributed by JJ,
+     1-Dec-2018.) $)
+  btwbi23 $p |- ( ( A = B /\ C = D ) -> ( E R <. A , C >. <-> E R <. B , D >. )
+      ) $=
+    ( wceq wa cop opeq12 breq2d ) ABGCDGHACIBDIFEACBDJK $.
+
+  $( Equivalence theorem for between relations.  (Contributed by JJ,
+     1-Dec-2018.) $)
+  btwbi123 $p |- ( ( A = B /\ C = D /\ E = F ) -> ( A R <. C , E >. <-> B R <.
+      D , F >. ) ) $=
+    ( wceq w3a cop simp1 simp2 simp3 opeq12d breq12d ) ABHZCDHZFGHZIZABCFJDGJEP
+    QRKSCDFGPQRLPQRMNO $.
+
+  ${
+    btwbi2d.1 $e |- ( ph -> A = B ) $.
+    $( Equivalence deduction for between relations.  (Contributed by JJ,
+       1-Dec-2018.) $)
+    btwbi2d $p |- ( ph -> ( C R <. A , D >. <-> C R <. B , D >. ) ) $=
+      ( wceq cop wbr wb btwbi2 syl ) ABCHDBEIFJDCEIFJKGBCDEFLM $.
+  $}
+
+  ${
+    btwbi3d.1 $e |- ( ph -> A = B ) $.
+    $( Equivalence deduction for between relations.  (Contributed by JJ,
+       1-Dec-2018.) $)
+    btwbi3d $p |- ( ph -> ( C R <. D , A >. <-> C R <. D , B >. ) ) $=
+      ( wceq cop wbr wb btwbi3 syl ) ABCHDEBIFJDECIFJKGBCDEFLM $.
+  $}
+
+  ${
+    btwbi12d.1 $e |- ( ph -> A = B ) $.
+    btwbi12d.2 $e |- ( ph -> C = D ) $.
+    $( Equivalence deduction for between relations.  (Contributed by JJ,
+       1-Dec-2018.) $)
+    btwbi12d $p |- ( ph -> ( A R <. C , E >. <-> B R <. D , E >. ) ) $=
+      ( wceq cop wbr wb btwbi12 syl2anc ) ABCJDEJBDGKFLCEGKFLMHIBCDEFGNO $.
+  $}
+
+  ${
+    btwbi13d.1 $e |- ( ph -> A = B ) $.
+    btwbi13d.2 $e |- ( ph -> C = D ) $.
+    $( Equivalence deduction for between relations.  (Contributed by JJ,
+       1-Dec-2018.) $)
+    btwbi13d $p |- ( ph -> ( A R <. E , C >. <-> B R <. E , D >. ) ) $=
+      ( wceq cop wbr wb btwbi13 syl2anc ) ABCJDEJBGDKFLCGEKFLMHIBCDEFGNO $.
+  $}
+
+  ${
+    btwbi23d.1 $e |- ( ph -> A = B ) $.
+    btwbi23d.2 $e |- ( ph -> C = D ) $.
+    $( Equivalence deduction for between relations.  (Contributed by JJ,
+       1-Dec-2018.) $)
+    btwbi23d $p |- ( ph -> ( E R <. A , C >. <-> E R <. B , D >. ) ) $=
+      ( wceq cop wbr wb btwbi23 syl2anc ) ABCJDEJGBDKFLGCEKFLMHIBCDEFGNO $.
+  $}
+
+  ${
+    btwbi123d.1 $e |- ( ph -> A = B ) $.
+    btwbi123d.2 $e |- ( ph -> C = D ) $.
+    btwbi123d.3 $e |- ( ph -> E = F ) $.
+    $( Equivalence deduction for between relations.  (Contributed by JJ,
+       1-Dec-2018.) $)
+    btwbi123d $p |- ( ph -> ( A R <. C , E >. <-> B R <. D , F >. ) ) $=
+      ( wceq cop wbr wb btwbi123 syl3anc ) ABCLDELGHLBDGMFNCEHMFNOIJKBCDEFGHPQ
+      $.
+  $}
+
+  ${
+    btwbi123di.1 $e |- ( ps -> A = B ) $.
+    btwbi123di.2 $e |- ( ph -> C = D ) $.
+    btwbi123di.3 $e |- ( ch -> E = F ) $.
+    $( Equivalence deduction for between relations.  (Contributed by JJ,
+       1-Dec-2018.) $)
+    btwbi123di $p |- ( ( ph /\ ps /\ ch ) -> ( A R <. C , E >. <-> B R <. D , F
+        >. ) ) $=
+      ( w3a wceq 3ad2ant2 3ad2ant1 3ad2ant3 btwbi123d ) ABCNDEFGHIJBADEOCKPABFG
+      OCLQCAIJOBMRS $.
+  $}
+
+  ${
+    btwbi123dd.1 $e |- ( ( ph /\ ch ) -> A = B ) $.
+    btwbi123dd.2 $e |- ( ( ph /\ ps ) -> C = D ) $.
+    btwbi123dd.3 $e |- ( ( ph /\ th ) -> E = F ) $.
+    $( Equivalence deduction for between relations.  (Contributed by JJ,
+       1-Dec-2018.) $)
+    btwbi123dd $p |- ( ( ph /\ ( ps /\ ch /\ th ) ) -> ( A R <. C , E >. <-> B
+        R <. D , F >. ) ) $=
+      ( w3a wa wceq 3ad2antr2 3ad2antr1 3ad2antr3 btwbi123d ) ABCDOPEFGHIJKABCE
+      FQDLRACBGHQDMSABDJKQCNTUA $.
+  $}
+
+  $( Construct an if expression from two implications, closed form.  Compare ~
+     eqif .  (Contributed by JJ, 4-Dec-2018.) $)
+  jj-ifcase $p |- ( ( ( ph -> A = B ) /\ ( -. ph -> A = C ) ) -> A = if ( ph ,
+      B , C ) ) $=
+    ( wceq wi cif iftrue eqcomd eqeq2d biimpd a2i adantr iffalse adantl pm2.61d
+    wn wa ) ABCEZFZAQZBDEZFZRABACDGZEZTAUEFUCASUEASUEACUDBAUDCACDHIJKLMUCUAUEFT
+    UAUBUEUAUBUEUADUDBUAUDDACDNIJKLOP $.
+
+  $( Theorem to distribute an if expression over a relation.  (Contributed by
+     JJ, 4-Dec-2018.) $)
+  ifbr12 $p |- ( if ( ph , A , B ) R if ( ps , C , D ) <-> ( ( ( ( ph /\ ps )
+      -> A R C ) /\ ( ( ph /\ -. ps ) -> A R D ) ) /\ ( ( ( -. ph /\ ps ) -> B
+      R C ) /\ ( ( -. ph /\ -. ps ) -> B R D ) ) ) ) $=
+    ( cif wbr wi wn wa ifbrl jcab ifbrr imbi2i impexp anbi12i 3bitr4i bitri )
+    ACDHBEFHZGIACUAGIZJZAKZDUAGIZJZLABLCEGIZJZABKZLCFGIZJZLZUDBLDEGIZJZUDUILDFG
+    IZJZLZLACDUAGMUCULUFUQABUGJZUIUJJZLZJAURJZAUSJZLUCULAURUSNUBUTABEFCGOPUHVAU
+    KVBABUGQAUIUJQRSUDBUMJZUIUOJZLZJUDVCJZUDVDJZLUFUQUDVCVDNUEVEUDBEFDGOPUNVFUP
+    VGUDBUMQUDUIUOQRSRT $.
+
+  $( A function's value belongs to its range.  (Contributed by JJ,
+     14-Dec-2018.) $)
+  ffvdmrn $p |- ( ( F : A --> B /\ C e. dom F ) -> ( F ` C ) e. B ) $=
+    ( wf cdm wcel wa cfv crn wfun ffun fvelrn sylan wi frn sseld adantr mpd )
+    ABDEZCDFGZHCDIZDJZGZUBBGZTDKUAUDABDLCDMNTUDUEOUATUCBUBABDPQRS $.
+
+  ${
+    zlenn0.1 $e |- N e. NN0 $.
+    $( An integer that is greater than or equal to a nonnegative integer is
+       itself a nonnegative integer.  (Contributed by JJ, 14-Dec-2018.) $)
+    zlenn0 $p |- ( ( M e. ZZ /\ N <_ M ) -> M e. NN0 ) $=
+      ( cz wcel cle wbr wa cc0 cn0 simpl nn0ge0i cr wi 0red nn0rei a1i zre letr
+      syl3anc mpani imp elnn0z sylanbrc ) ADEZBAFGZHUEIAFGZAJEUEUFKUEUFUGUEIBFG
+      ZUFUGBCLUEIMEBMEZAMEUHUFHUGNUEOUIUEBCPQARIBASTUAUBAUCUD $.
+  $}
+
+  $( 0 is less than or equal to 3.  (Contributed by JJ, 29-Nov-2018.) $)
+  0le3 $p |- 0 <_ 3 $=
+    ( cc0 c3 0re 3re 3pos ltleii ) ABCDEF $.
+
+  $( 0 is less than or equal to 4.  (Contributed by JJ, 29-Nov-2018.) $)
+  0le4 $p |- 0 <_ 4 $=
+    ( cc0 c4 0re 4re 4pos ltleii ) ABCDEF $.
+
+  $( 0 is less than or equal to 5.  (Contributed by JJ, 29-Nov-2018.) $)
+  0le5 $p |- 0 <_ 5 $=
+    ( cc0 c5 0re 5re 5pos ltleii ) ABCDEF $.
+
+  $( 1 is less than or equal to 4.  (Contributed by JJ, 29-Nov-2018.) $)
+  1le4 $p |- 1 <_ 4 $=
+    ( c1 c4 1re 4re 1lt4 ltleii ) ABCDEF $.
+
+  $( 1 is less than or equal to 5.  (Contributed by JJ, 29-Nov-2018.) $)
+  1le5 $p |- 1 <_ 5 $=
+    ( c1 c5 1re 5re 1lt5 ltleii ) ABCDEF $.
+
+  $( 2 is less than or equal to 4.  (Contributed by JJ, 29-Nov-2018.) $)
+  2le4 $p |- 2 <_ 4 $=
+    ( c2 c4 2re 4re 2lt4 ltleii ) ABCDEF $.
+
+  $( 2 is less than or equal to 5.  (Contributed by JJ, 29-Nov-2018.) $)
+  2le5 $p |- 2 <_ 5 $=
+    ( c2 c5 2re 5re 2lt5 ltleii ) ABCDEF $.
+
+  $( 3 is less than or equal to 4.  (Contributed by JJ, 29-Nov-2018.) $)
+  3le4 $p |- 3 <_ 4 $=
+    ( c3 c4 3re 4re 3lt4 ltleii ) ABCDEF $.
+
+  $( 3 is less than or equal to 5.  (Contributed by JJ, 29-Nov-2018.) $)
+  3le5 $p |- 3 <_ 5 $=
+    ( c3 c5 3re 5re 3lt5 ltleii ) ABCDEF $.
+
+  $( 4 is less than or equal to 5.  (Contributed by JJ, 29-Nov-2018.) $)
+  4le5 $p |- 4 <_ 5 $=
+    ( c4 c5 4re 5re 4lt5 ltleii ) ABCDEF $.
+
+  $( 1 is not less than zero.  (Contributed by JJ, 30-Nov-2018.) $)
+  1nlt0 $p |- -. 1 < 0 $=
+    ( c1 cn0 wcel cc0 clt wbr wn 1nn0 nn0nlt0 ax-mp ) ABCADEFGHAIJ $.
+
+  $( 2 is not less than zero.  (Contributed by JJ, 30-Nov-2018.) $)
+  2nlt0 $p |- -. 2 < 0 $=
+    ( c2 cn0 wcel cc0 clt wbr wn 2nn0 nn0nlt0 ax-mp ) ABCADEFGHAIJ $.
+
+  $( 3 is not less than zero.  (Contributed by JJ, 30-Nov-2018.) $)
+  3nlt0 $p |- -. 3 < 0 $=
+    ( c3 cn0 wcel cc0 clt wbr wn 3nn0 nn0nlt0 ax-mp ) ABCADEFGHAIJ $.
+
+  $( 4 is not less than zero.  (Contributed by JJ, 30-Nov-2018.) $)
+  4nlt0 $p |- -. 4 < 0 $=
+    ( c4 cn0 wcel cc0 clt wbr wn 4nn0 nn0nlt0 ax-mp ) ABCADEFGHAIJ $.
+
+  $( 5 is not less than zero.  (Contributed by JJ, 30-Nov-2018.) $)
+  5nlt0 $p |- -. 5 < 0 $=
+    ( c5 cn0 wcel cc0 clt wbr wn 5nn0 nn0nlt0 ax-mp ) ABCADEFGHAIJ $.
+
+  $( 2 is not less than one.  (Contributed by JJ, 30-Nov-2018.) $)
+  2nlt1 $p |- -. 2 < 1 $=
+    ( c1 c2 cle wbr clt wn 1le2 1re 2re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 3 is not less than one.  (Contributed by JJ, 30-Nov-2018.) $)
+  3nlt1 $p |- -. 3 < 1 $=
+    ( c1 c3 cle wbr clt wn 1le3 1re 3re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 4 is not less than one.  (Contributed by JJ, 30-Nov-2018.) $)
+  4nlt1 $p |- -. 4 < 1 $=
+    ( c1 c4 cle wbr clt wn 1le4 1re 4re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 5 is not less than one.  (Contributed by JJ, 30-Nov-2018.) $)
+  5nlt1 $p |- -. 5 < 1 $=
+    ( c1 c5 cle wbr clt wn 1le5 1re 5re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 3 is not less than two.  (Contributed by JJ, 30-Nov-2018.) $)
+  3nlt2 $p |- -. 3 < 2 $=
+    ( c2 c3 cle wbr clt wn 2le3 2re 3re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 4 is not less than two.  (Contributed by JJ, 30-Nov-2018.) $)
+  4nlt2 $p |- -. 4 < 2 $=
+    ( c2 c4 cle wbr clt wn 2le4 2re 4re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 5 is not less than two.  (Contributed by JJ, 30-Nov-2018.) $)
+  5nlt2 $p |- -. 5 < 2 $=
+    ( c2 c5 cle wbr clt wn 2le5 2re 5re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 4 is not less than three.  (Contributed by JJ, 30-Nov-2018.) $)
+  4nlt3 $p |- -. 4 < 3 $=
+    ( c3 c4 cle wbr clt wn 3le4 3re 4re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 5 is not less than three.  (Contributed by JJ, 30-Nov-2018.) $)
+  5nlt3 $p |- -. 5 < 3 $=
+    ( c3 c5 cle wbr clt wn 3le5 3re 5re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( 5 is not less than four.  (Contributed by JJ, 30-Nov-2018.) $)
+  5nlt4 $p |- -. 5 < 4 $=
+    ( c4 c5 cle wbr clt wn 4le5 4re 5re lenlti mpbi ) ABCDBAEDFGABHIJK $.
+
+  $( Every nonnegative integer is in the range of nonnegative integers bounded
+     above by itself.  (Contributed by JJ, 13-Dec-2018.) $)
+  elfz0 $p |- ( K e. NN0 -> K e. ( 0 ... K ) ) $=
+    ( cn0 wcel cc0 cuz cfv cfz co elnn0uz eluzfz2 sylbi ) ABCADEFCADAGHCAIDAJK
+    $.
+
+  $( Every nonnegative integer is in the range of nonnegative integers bounded
+     above by its successor.  (Contributed by JJ, 13-Dec-2018.) $)
+  elfz0p1 $p |- ( K e. NN0 -> K e. ( 0 ... ( K + 1 ) ) ) $=
+    ( cn0 wcel cc0 cfz co c1 caddc fzssp1 elfz0 sselid ) ABCDAEFDAGHFEFADAIAJK
+    $.
+
+  $( Subset relationship for half-open sequences of integers.  (Contributed by
+     JJ, 21-Dec-2018.) $)
+  fzoss12 $p |- ( ( K e. ( ZZ>= ` M ) /\ N e. ( ZZ>= ` L ) ) -> ( K ..^ L ) C_
+      ( M ..^ N ) ) $=
+    ( cuz cfv wcel cfzo co fzoss1 fzoss2 sylan9ss ) ACEFGDBEFGABHICBHICDHIACBJB
+    CDKL $.
+
+  $( A member of a half-open range starting at one is a member of the closed
+     range starting at zero.  (Contributed by JJ, 3-Jan-2019.) $)
+  fzofz10 $p |- ( K e. ( 1 ..^ N ) -> K e. ( 0 ... N ) ) $=
+    ( c1 cfzo co wcel cfz cc0 cuz cfv wss 1eluzge0 fzss1 ax-mp elfzofz sselid )
+    ACBDEFCBGEZHBGEZACHIJFQRKLCHBMNACBOP $.
+
+  $( 0 is in the half-open range from 0 to 3.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  0fzo0to3 $p |- 0 e. ( 0 ..^ 3 ) $=
+    ( cc0 c3 cfzo co wcel cn 3nn lbfzo0 mpbir ) AABCDEBFEGBHI $.
+
+  $( 1 is in the half-open range from 0 to 3.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  1fzo0to3 $p |- 1 e. ( 0 ..^ 3 ) $=
+    ( c1 cc0 c3 cfzo co wcel cn0 cn clt wbr 1nn0 3nn 1lt3 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( 2 is in the half-open range from 0 to 3.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  2fzo0to3 $p |- 2 e. ( 0 ..^ 3 ) $=
+    ( c2 cc0 c3 cfzo co wcel cn0 cn clt wbr 2nn0 3nn 2lt3 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( 0 is in the half-open range from 0 to 4.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  0fzo0to4 $p |- 0 e. ( 0 ..^ 4 ) $=
+    ( cc0 c4 cfzo co wcel cn 4nn lbfzo0 mpbir ) AABCDEBFEGBHI $.
+
+  $( 1 is in the half-open range from 0 to 4.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  1fzo0to4 $p |- 1 e. ( 0 ..^ 4 ) $=
+    ( c1 cc0 c4 cfzo co wcel cn0 cn clt wbr 1nn0 4nn 1lt4 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( 2 is in the half-open range from 0 to 4.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  2fzo0to4 $p |- 2 e. ( 0 ..^ 4 ) $=
+    ( c2 cc0 c4 cfzo co wcel cn0 cn clt wbr 2nn0 4nn 2lt4 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( 3 is in the half-open range from 0 to 4.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  3fzo0to4 $p |- 3 e. ( 0 ..^ 4 ) $=
+    ( c3 cc0 c4 cfzo co wcel cn0 cn clt wbr 3nn0 4nn 3lt4 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( 0 is in the half-open range from 0 to 5.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  0fzo0to5 $p |- 0 e. ( 0 ..^ 5 ) $=
+    ( cc0 c5 cfzo co wcel cn 5nn lbfzo0 mpbir ) AABCDEBFEGBHI $.
+
+  $( 1 is in the half-open range from 0 to 5.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  1fzo0to5 $p |- 1 e. ( 0 ..^ 5 ) $=
+    ( c1 cc0 c5 cfzo co wcel cn0 cn clt wbr 1nn0 5nn 1lt5 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( 2 is in the half-open range from 0 to 5.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  2fzo0to5 $p |- 2 e. ( 0 ..^ 5 ) $=
+    ( c2 cc0 c5 cfzo co wcel cn0 cn clt wbr 2nn0 5nn 2lt5 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( 3 is in the half-open range from 0 to 5.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  3fzo0to5 $p |- 3 e. ( 0 ..^ 5 ) $=
+    ( c3 cc0 c5 cfzo co wcel cn0 cn clt wbr 3nn0 5nn 3lt5 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( 4 is in the half-open range from 0 to 5.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  4fzo0to5 $p |- 4 e. ( 0 ..^ 5 ) $=
+    ( c4 cc0 c5 cfzo co wcel cn0 cn clt wbr 4nn0 5nn 4lt5 elfzo0 mpbir3an ) ABC
+    DEFAGFCHFACIJKLMACNO $.
+
+  $( A half-open integer range from 0 to 5 is a union of an unordered triple
+     and an unordered pair.  (Contributed by JJ, 28-Nov-2018.) $)
+  fzo0to5tppr $p |- ( 0 ..^ 5 ) = ( { 0 , 1 , 2 } u. { 3 , 4 } ) $=
+    ( cc0 c5 cfzo co c3 cun c1 c4 cpr cfz wcel wceq cn0 5nn0 ax-mp caddc ax-1cn
+    cz 4cn eqtri c2 ctp cle 3nn0 3le5 elfz2nn0 mpbir3an fzosplit fzo0to3tp cmin
+    wbr nn0zi fzoval df-5 addcomi eqcomi subaddrii df-4 oveq2i 3z preq2i 3eqtri
+    5cn fzpr uneq12i ) ABCDZAECDZEBCDZFZAGUAUBZEHIZFEABJDKZVFVILVLEMKBMKEBUCUKU
+    DNUEEBUFUGABEUHOVGVJVHVKUIVHEBGUJDZJDZEEGPDZIZVKBRKVHVNLBNULEBUMOVNEVOJDZVP
+    VMVOEJVMHVOBGHVCQSBGHPDZBHGPDVRUNHGSQUOTUPUQURTUSERKVQVPLUTEVDOTVOHEHVOURUP
+    VAVBVET $.
+
+  $( Three elements of the range 0 (inclusive) to 3 (exclusive) in a less than
+     relationship must be 0, 1, and 2.  (Contributed by JJ, 23-Nov-2018.) $)
+  fzo03 $p |- ( ( ( A e. ( 0 ..^ 3 ) /\ B e. ( 0 ..^ 3 ) /\ C e. ( 0 ..^ 3 ) )
+      /\ ( A < B /\ B < C ) ) -> ( A = 0 /\ B = 1 /\ C = 2 ) ) $=
+    ( cc0 wcel clt wbr wa wceq c1 c2 wi fzo0to3tp eleq2i breq12 pm2.21d adantrd
+    mtbiri ex a1dd c3 cfzo w3a ctp w3o eltpi 0re ltnri 1nlt0 adantld adantl 1re
+    co ax-1 3expia 3jaod wn 2nlt0 2nlt1 2re 3jaodan a1i 3imp syl3an syl3anb imp
+    3jaoi ) ADUAUBUMZEZBVHEZCVHEZUCABFGZBCFGZHZADIZBJIZCKIZUCZVIADJKUDZEZVJBVSE
+    ZVKCVSEZVNVRLZVHVSAMNVHVSBMNVHVSCMNVTVOAJIZAKIZUEZWABDIZVPBKIZUEZWBCDIZCJIZ
+    VQUEZWCADJKUFBDJKUFCDJKUFWFWIWLWCVOWIWLWCLZLWDWEVOWGWMVPWHVOWGWCWLVOWGWCVOW
+    GHZVLVRVMWNVLVRWNVLDDFGDUGUHADBDFORPQSTVOVPWMVOVPHWJWCWKVQVPWJWCLVOVPWJWCVP
+    WJHZVMVRVLWOVMVRWOVMJDFGZUIBJCDFORPUJSUKVPWKWCLVOVPWKWCVPWKHZVMVRVLWQVMVRWQ
+    VMJJFGZJULUHZBJCJFORPUJSUKVOVPVQWCVRVNUNUOUPSWHWMLZVOWHWLWCWHWLHZVMVRVLXAVM
+    VRWHWJVMUQWKVQWHWJHVMKDFGZURBKCDFORWHWKHVMKJFGZUSBKCJFORWHVQHVMKKFGZKUTUHZB
+    KCKFORVAPUJSZVBUPWDWGWMVPWHWDWGWCWLWDWGWCWDWGHZVLVRVMXGVLVRXGVLWPUIAJBDFORP
+    QSTWDVPWCWLWDVPWCWDVPHZVLVRVMXHVLVRXHVLWRWSAJBJFORPQSTWTWDXFVBUPWEWIWCWLWEW
+    IWCWEWIHZVLVRVMXIVLVRWEWGVLUQVPWHWEWGHVLXBURAKBDFORWEVPHVLXCUSAKBJFORWEWHHV
+    LXDXEAKBKFORVAPQSTVGVCVDVEVF $.
+
+  $( Three elements of the range 0 (inclusive) to 4 (exclusive) in a less than
+     relationship must be one of 4 possibilities.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  fzo04 $p |- ( ( ( A e. ( 0 ..^ 4 ) /\ B e. ( 0 ..^ 4 ) /\ C e. ( 0 ..^ 4 ) )
+      /\ ( A < B /\ B < C ) ) -> ( ( ( A = 0 /\ B = 1 /\ C = 2 ) \/ ( A = 0 /\
+      B = 1 /\ C = 3 ) ) \/ ( ( A = 0 /\ B = 2 /\ C = 3 ) \/ ( A = 1 /\ B = 2
+      /\ C = 3 ) ) ) ) $=
+    ( cc0 wcel w3a clt wbr wa wceq c1 c2 c3 wo breq12 mtbiri pm2.21d a1dd jaod
+    ex c4 cfzo co cpr cun wi fzo0to42pr eleq2i elun elpri orim12i sylbi adantrd
+    0re ltnri wn 1nlt0 1re jaodan adantld adantl orc 3expia olc 2nlt0 2nlt1 2re
+    orcd olcd 3nlt0 3nlt1 3nlt2 3re imp jaoi 3adant3 3exp 3imp syl3an syl3anb
+    a1i ) ADUAUBUCZEZBWBEZCWBEZFABGHZBCGHZIZADJZBKJZCLJZFZWIWJCMJZFZNZWIBLJZWMF
+    ZAKJZWPWMFZNZNZWCADKUDZLMUDZUEZEZWDBXDEZWECXDEZWHXAUFZWBXDAUGUHWBXDBUGUHWBX
+    DCUGUHXEWIWRNZALJZAMJZNZNZXFBDJZWJNZWPBMJZNZNZXGCDJZCKJZNZWKWMNZNZXHXEAXBEZ
+    AXCEZNXMAXBXCUIYDXIYEXLADKUJALMUJUKULXFBXBEZBXCEZNXRBXBXCUIYFXOYGXQBDKUJBLM
+    UJUKULXGCXBEZCXCEZNYCCXBXCUIYHYAYIYBCDKUJCLMUJUKULXMXRYCXHXIXRYCXHUFZUFZXLW
+    IYKWRWIXOYJXQWIXNYJWJWIXNXHYCWIXNXHWIXNIZWFXAWGYLWFXAYLWFDDGHDUNUOADBDGOPQU
+    MTRWIWJYJWIWJIZYAXHYBWJYAXHUFZWIWJYAXHWJYAIZWGXAWFYOWGXAWJXSWGUPZXTWJXSIWGK
+    DGHZUQBKCDGOPWJXTIWGKKGHZKURUOZBKCKGOPUSQUTTVAYMWKXHWMYMWKXAWHWIWJWKXAWLWOW
+    TWLWNVBVHVCRYMWMXAWHWIWJWMXAWNWOWTWNWLVDVHVCRSSTSWIWPYJXPWIWPYJWIWPIZYAXHYB
+    WPYNWIWPYAXHWPYAIZWGXAWFUUAWGXAWPXSYPXTWPXSIWGLDGHZVEBLCDGOPWPXTIWGLKGHZVFB
+    LCKGOPUSQUTTZVAYTWKXHWMWPWKXHUFZWIWPWKXHWPWKIZWGXAWFUUFWGXAUUFWGLLGHZLVGUOZ
+    BLCLGOPQUTTZVAYTWMXAWHWIWPWMXAWQWTWOWQWSVBVIVCRSSTXPYJUFZWIXPYCXHXPYCIZWGXA
+    WFUUKWGXAXPYCYPXPYAYPYBXPXSYPXTXPXSYPXPXSIWGMDGHZVJBMCDGOPTXPXTYPXPXTIWGMKG
+    HZVKBMCKGOPTSXPWKYPWMXPWKYPXPWKIWGMLGHZVLBMCLGOPTXPWMYPXPWMIWGMMGHZMVMUOZBM
+    CMGOPTSSVNQUTTZWASSWRXOYJXQWRXOXHYCWRXOXHWRXOIZWFXAWGUURWFXAWRXNWFUPZWJWRXN
+    IWFYQUQAKBDGOPWRWJIWFYRYSAKBKGOPUSQUMTRWRWPYJXPWRWPYJWRWPIZYAXHYBWPYNWRUUDV
+    AUUTWKXHWMWPUUEWRUUIVAUUTWMXAWHWRWPWMXAWSWTWOWSWQVDVIVCRSSTUUJWRUUQWASSVOXJ
+    YKXKXJXOYJXQXJXOXHYCXJXOXHXJXOIZWFXAWGUVAWFXAXJXNUUSWJXJXNIWFUUBVEALBDGOPXJ
+    WJIWFUUCVFALBKGOPUSQUMTRXJWPYJXPXJWPXHYCXJWPXHXJWPIZWFXAWGUVBWFXAUVBWFUUGUU
+    HALBLGOPQUMTRUUJXJUUQWASSXKXRYCXHXKXRYCFZWFXAWGUVCWFXAXKXRUUSYCXKXRUUSXKXOU
+    USXQXKXNUUSWJXKXNUUSXKXNIWFUULVJAMBDGOPTXKWJUUSXKWJIWFUUMVKAMBKGOPTSXKWPUUS
+    XPXKWPUUSXKWPIWFUUNVLAMBLGOPTXKXPUUSXKXPIWFUUOUUPAMBMGOPTSSVNVPQUMVQVOVOVRV
+    SVTVN $.
+
+  $( Three elements of the range 0 (inclusive) to 5 (exclusive) in a less than
+     relationship must be one of 10 possibilities.  (Contributed by JJ,
+     28-Nov-2018.) $)
+  fzo05 $p |- ( ( ( A e. ( 0 ..^ 5 ) /\ B e. ( 0 ..^ 5 ) /\ C e. ( 0 ..^ 5 ) )
+      /\ ( A < B /\ B < C ) ) -> ( ( ( ( ( A = 0 /\ B = 1 /\ C = 2 ) \/ ( A = 0
+      /\ B = 1 /\ C = 3 ) ) \/ ( ( A = 0 /\ B = 1 /\ C = 4 ) \/ ( A = 0 /\ B =
+      2 /\ C = 3 ) ) ) \/ ( ( ( A = 0 /\ B = 2 /\ C = 4 ) \/ ( A = 0 /\ B = 3
+      /\ C = 4 ) ) \/ ( ( A = 1 /\ B = 2 /\ C = 3 ) \/ ( A = 1 /\ B = 2 /\ C =
+      4 ) ) ) ) \/ ( ( A = 1 /\ B = 3 /\ C = 4 ) \/ ( A = 2 /\ B = 3 /\ C = 4 )
+      ) ) ) $=
+    ( cc0 clt wbr wa wceq c1 c2 c3 wo c4 breq12 mtbiri pm2.21d a1dd orcd jaod
+    ex c5 cfzo co wcel w3a ctp cpr cun wi fzo0to5tppr eleq2i elun eltpi orim12i
+    w3o elpri sylbi 0re ltnri adantrd 1nlt0 adantld adantl 1re orc 3expia 3jaod
+    olc olcd wn 2nlt0 2nlt1 2re 3jaodan 3nlt0 3nlt1 3nlt2 3re 4nlt0 4nlt1 4nlt2
+    4nlt3 4re imp a1i 3jaoi jaoi 3imp syl3an syl3anb ) ADUAUBUCZUDZBWKUDZCWKUDZ
+    UEABEFZBCEFZGZADHZBIHZCJHZUEZWRWSCKHZUEZLZWRWSCMHZUEZWRBJHZXBUEZLZLZWRXGXEU
+    EZWRBKHZXEUEZLZAIHZXGXBUEZXOXGXEUEZLZLZLZXOXLXEUEZAJHZXLXEUEZLZLZWLADIJUFZK
+    MUGZUHZUDZWMBYHUDZWNCYHUDZWQYEUIZWKYHAUJUKWKYHBUJUKWKYHCUJUKYIWRXOYBUOZAKHZ
+    AMHZLZLZYJBDHZWSXGUOZXLBMHZLZLZYKCDHZCIHZWTUOZXBXELZLZYLYIAYFUDZAYGUDZLYQAY
+    FYGULUUHYMUUIYPADIJUMAKMUPUNUQYJBYFUDZBYGUDZLUUBBYFYGULUUJYSUUKUUABDIJUMBKM
+    UPUNUQYKCYFUDZCYGUDZLUUGCYFYGULUULUUEUUMUUFCDIJUMCKMUPUNUQYQUUBUUGYLYMUUBUU
+    GYLUIZUIZYPWRUUOXOYBWRYSUUNUUAWRYRUUNWSXGWRYRYLUUGWRYRYLWRYRGZWOYEWPUUPWOYE
+    UUPWODDEFDURUSADBDENOPUTTQWRWSUUNWRWSGZUUEYLUUFUUQUUCYLUUDWTWSUUCYLUIWRWSUU
+    CYLWSUUCGZWPYEWOUURWPYEUURWPIDEFZVABICDENOPVBTVCWSUUDYLUIWRWSUUDYLWSUUDGZWP
+    YEWOUUTWPYEUUTWPIIEFZIVDUSZBICIENOPVBTVCUUQWTYEWQWRWSWTYEXAXTYDXAXJXSXAXDXI
+    XAXCVERRRVFQVGUUQXBYLXEUUQXBYEWQWRWSXBYEXCXTYDXCXJXSXCXDXIXCXAVHRRRVFQUUQXE
+    YEWQWRWSXEYEXFXTYDXFXJXSXFXIXDXFXHVEVIRRVFQSSTWRXGUUNWRXGGZUUEYLUUFXGUUEYLU
+    IZWRXGUUEYLXGUUEGZWPYEWOUVEWPYEXGUUCWPVJZUUDWTXGUUCGWPJDEFZVKBJCDENOXGUUDGW
+    PJIEFZVLBJCIENOXGWTGWPJJEFZJVMUSZBJCJENOVNPVBTZVCUVCXBYLXEUVCXBYEWQWRXGXBYE
+    XHXTYDXHXJXSXHXIXDXHXFVHVIRRVFQUVCXEYEWQWRXGXEYEXKXTYDXKXSXJXKXNXRXKXMVERVI
+    RVFQSSTVGWRXLUUNYTWRXLUUNWRXLGZUUEYLUUFXLUVDWRXLUUEYLXLUUEGZWPYEWOUVMWPYEXL
+    UUCUVFUUDWTXLUUCGWPKDEFZVOBKCDENOXLUUDGWPKIEFZVPBKCIENOXLWTGWPKJEFZVQBKCJEN
+    OVNPVBTZVCUVLXBYLXEXLXBYLUIZWRXLXBYLXLXBGZWPYEWOUVSWPYEUVSWPKKEFZKVRUSZBKCK
+    ENOPVBTZVCUVLXEYEWQWRXLXEYEXMXTYDXMXSXJXMXNXRXMXKVHRVIRVFQSSTYTUUNUIZWRYTUU
+    GYLYTUUGGZWPYEWOUWDWPYEYTUUGUVFYTUUEUVFUUFYTUUCUVFUUDWTYTUUCUVFYTUUCGWPMDEF
+    ZVSBMCDENOTYTUUDUVFYTUUDGWPMIEFZVTBMCIENOTYTWTUVFYTWTGWPMJEFZWABMCJENOTVGYT
+    XBUVFXEYTXBUVFYTXBGWPMKEFZWBBMCKENOTYTXEUVFYTXEGWPMMEFZMWCUSZBMCMENOTSSWDPV
+    BTZWESSXOYSUUNUUAXOYRUUNWSXGXOYRYLUUGXOYRYLXOYRGZWOYEWPUWLWOYEUWLWOUUSVAAIB
+    DENOPUTTQXOWSYLUUGXOWSYLXOWSGZWOYEWPUWMWOYEUWMWOUVAUVBAIBIENOPUTTQXOXGUUNXO
+    XGGZUUEYLUUFXGUVDXOUVKVCUWNXBYLXEUWNXBYEWQXOXGXBYEXPXTYDXPXSXJXPXRXNXPXQVEV
+    IVIRVFQUWNXEYEWQXOXGXEYEXQXTYDXQXSXJXQXRXNXQXPVHVIVIRVFQSSTVGXOXLUUNYTXOXLU
+    UNXOXLGZUUEYLUUFXLUVDXOUVQVCUWOXBYLXEXLUVRXOUWBVCUWOXEYEWQXOXLXEYEYAYDXTYAY
+    CVEVIVFQSSTUWCXOUWKWESSYBYSUUNUUAYBYSYLUUGYBYSYLYBYSGZWOYEWPUWPWOYEYBYRWOVJ
+    ZWSXGYBYRGWOUVGVKAJBDENOYBWSGWOUVHVLAJBIENOYBXGGWOUVIUVJAJBJENOVNPUTTQYBXLU
+    UNYTYBXLUUNYBXLGZUUEYLUUFXLUVDYBUVQVCUWRXBYLXEXLUVRYBUWBVCUWRXEYEWQYBXLXEYE
+    YCYDXTYCYAVHVIVFQSSTUWCYBUWKWESSWFYNUUOYOYNYSUUNUUAYNYSYLUUGYNYSYLYNYSGZWOY
+    EWPUWSWOYEYNYRUWQWSXGYNYRGWOUVNVOAKBDENOYNWSGWOUVOVPAKBIENOYNXGGWOUVPVQAKBJ
+    ENOVNPUTTQYNXLUUNYTYNXLYLUUGYNXLYLYNXLGZWOYEWPUWTWOYEUWTWOUVTUWAAKBKENOPUTT
+    QUWCYNUWKWESSYOUUBYLUUGYOUUBYLYOUUBGZWOYEWPUXAWOYEYOUUBUWQYOYSUWQUUAYOYRUWQ
+    WSXGYOYRUWQYOYRGWOUWEVSAMBDENOTYOWSUWQYOWSGWOUWFVTAMBIENOTYOXGUWQYOXGGWOUWG
+    WAAMBJENOTVGYOXLUWQYTYOXLUWQYOXLGWOUWHWBAMBKENOTYOYTUWQYOYTGWOUWIUWJAMBMENO
+    TSSWDPUTTQWGWGWHWIWJWD $.
+
+  $( If an integer is in a half-open range of nonnegative integers with a
+     difference as upper bound, the sum of the integer with the subtrahend of
+     the difference is in the a half-open range of nonnegative integers
+     containing the minuend of the difference.  (Contributed by JJ,
+     7-Dec-2018.) $)
+  elfzodifsumelfzo2 $p |- ( ( M e. NN0 /\ N e. ( 0 ... P ) ) -> ( I e. ( 0 ..^
+      ( N - M ) ) -> ( I + M ) e. ( 0 ..^ P ) ) ) $=
+    ( cc0 co cfzo wcel cn0 clt wbr w3a wa wi cz nn0z cr nn0re adantr adantl cfz
+    cmin cn caddc elfzo0 cle elfz2nn0 wb znnsub nn0addcl adantrr ad3antrrr 0red
+    syl2an simpr 3jca nn0ge0 anim1i lelttr sylc ex simpl syl3anc elnnz simplbi2
+    ltletr syl syld expcomd expimpd com23 adantll adantrl nn0readdcl simplrr
+    imp impl ad2antrr id ltaddsub syl3an 3expb biimpar adantlr anasss syl3anbrc
+    adantllr exp41 com4l sylan2 sylbird com25 expcom com24 sylbi impcom
+    biimtrid 3imp 3impd ) BEDCUBFZGFHBIHZWTUCHZBWTJKZLCIHZDEAUAFHZMZBCUDFZEAGFH
+    ZBWTUEXFXAXBXCXHXEXDXAXBXCXHNZNNZXEDIHZAIHZDAUFKZLXDXJNZDAUGXKXLXMXNXKXDXMX
+    LXJXDXKXMXLXJNNXDXKMZXBXLXAXMXIXOXBCDJKZXLXAXMXINZNNZXDCOHDOHXPXBUHXKCPDPCD
+    UIUNXKXDDQHZXPXRNDRXAXDXSMZXPXLXQXAXTXPXLXQXAXTMZXPMZXLMZXCXMXHYCXCXMMZXHYC
+    YDMXGIHZAUCHZXGAJKZXHYAYEXPXLYDXAXDYEXSBCUJUKULYCXMYFXCYBXLXMYFXTXPXLXMMZYF
+    NZXAXTXPYIXTXPEDJKZYIXTXPYJXTXPMEQHZCQHZXSLZECUFKZXPMYJXTYMXPXTYKYLXSXTUMXD
+    YLXSCRZSXDXSUOUPSXTYNXPXDYNXSCUQSURECDUSUTVAXSYJYINXDXSYHYJYFXSXLXMYJYFNXSX
+    LMZYJXMYFYPYJXMMZEAJKZYFYPYKXSAQHZYQYRNYPUMXSXLVBXLYSXSARZTEDAVFVCXLYRYFNZX
+    SXLAOHZUUAAPYFUUBYRAVDVEVGTVHVIVJVKTVHVPVLVQVMYAXLYDYGXPYAXLMZXCXMYGUUCXCMZ
+    XMMXGQHZXSYSLZXGDJKZXMMYGUUCUUFXCXMUUCUUEXSYSYAUUEXLXAXDUUEXSBCVNUKSXAXDXSX
+    LVOXLYSYAYTTUPVRUUDUUGXMYAXCUUGXLYAUUGXCXAXDXSUUGXCUHZXABQHXDYLXSXSUUHBRYOX
+    SVSBCDVTWAWBWCWDURXGDAVFUTWEWGXGAUEWFVAVIWHWIWJWKWLWMWNWRWOWPWSWQ $.
+
+  $( If two nonnegative integers are in a less than relation, then the larger
+     is in a half-open integer range.  (Contributed by JJ, 2-Jan-2019.) $)
+  elfzolem2 $p |- ( ( I e. ( M ..^ N ) /\ J e. ( 0 ..^ N ) /\ I < J ) -> J e. (
+      M ..^ N ) ) $=
+    ( cfzo co wcel cc0 clt wbr w3a cz elfzoelz 3ad2ant2 wa cr wi zred syl3anbrc
+    cle cuz cfv elfzoel1 3ad2ant1 elfzole1 adantr lelttr syl2an3an mpand 3impia
+    ltle syl2an 3adant3 mpd eluz2 elfzoel2 elfzolt2 elfzo2 ) ACDEFZGZBHDEFGZABI
+    JZKZBCUAUBGZDLGZBDIJZBUSGVCCLGZBLGZCBTJZVDUTVAVGVBACDUCZUDVAUTVHVBBHDMZNVCC
+    BIJZVIUTVAVBVLUTVAOCATJZVBVLUTVMVAACDUEUFUTCPGZAPGVABPGZVMVBOVLQUTCVJRZUTAA
+    CDMRVABVKRZCABUGUHUIUJUTVAVLVIQZVBUTVNVOVRVAVPVQCBUKULUMUNCBUOSVAUTVEVBBHDU
+    PNVAUTVFVBBHDUQNBCDURS $.
+
+  $( An element of an upper range is not in a lower range, nor is it the
+     endpoint of the lower range.  (Contributed by JJ, 3-Jan-2019.) $)
+  elfzolem3 $p |- ( ( M e. NN0 /\ I e. ( ( M + 1 ) ..^ N ) ) -> ( I e/ ( 0 ..^
+      M ) /\ I =/= M ) ) $=
+    ( cn0 wcel c1 caddc co cfzo wa cc0 wnel wne clt wbr cr adantr adantl cle cz
+    wn nn0re elfzoelz zred peano2nn0 lep1d elfzole1 letrd lensymd elfzolt2 nsyl
+    nn0red df-nel sylibr wb nn0z zltp1le syl2an mpbird gtned jca ) BDEZABFGHZCI
+    HEZJZAKBIHZLZABMVEAVFEZUAVGVEABNOVHVEBAVBBPEVDBUBZQZVDAPEVBVDAAVCCUCZUDRZVE
+    BVCAVJVBVCPEVDVBVCBUEULQVLVBBVCSOVDVBBVIUFQVDVCASOZVBAVCCUGRZUHUIAKBUJUKAVF
+    UMUNVEBAVJVEBANOZVMVNVBBTEATEVOVMUOVDBUPVKBAUQURUSUTVA $.
+
+  $( An element of a range that is in the upper part of the range iff it is not
+     in the lower part of the range.  (Contributed by JJ, 3-Jan-2019.) $)
+  elfzolem4 $p |- ( ( M e. NN0 /\ I e. ( 0 ..^ N ) ) -> ( I e. ( ( M + 1 ) ..^
+      N ) <-> ( I e/ ( 0 ..^ M ) /\ I =/= M ) ) ) $=
+    ( cn0 wcel cc0 cfzo co wa ex adantr cuz cfv cz clt wbr ad2antrr ad2antlr wn
+    syl3anbrc c1 caddc wnel wne wi elfzolem3 cle nn0z peano2zd elfzoelz wceq wo
+    df-nel df-ne anbi12i ioran bitr4i cn elfzonn0 nn0p1nn simpr cr wb peano2nn0
+    elfzo0 zred nn0red ltnle syl2anr elnn0uz fzosplitsni sylbi con1d biimtrid
+    imp 3imtr3d eluz2 elfzoel2 elfzolt2 elfzo2 impbid ) BDEZAFCGHEZIZABUAUBHZCG
+    HEZAFBGHZUCZABUDZIZWBWFWJUEWCWBWFWJABCUFJKWDWJWFWDWJIZAWELMEZCNEZACOPZWFWKW
+    ENEZANEZWEAUGPZWLWBWOWCWJWBBBUHUIQWCWPWBWJAFCUJZRWDWJWQWJAWGEZABUKZULZSZWDW
+    QWJWSSZWTSZIXBWHXCWIXDAWGUMABUNUOWSWTUPUQWDWQXAWDAWEOPZAFWEGHEZWQSZXAWDXEXF
+    WDXEIADEZWEUREZXEXFWCXHWBXEACUSRWBXIWCXEBUTQWDXEVAAWEVETJWCAVBEWEVBEXEXGVCW
+    BWCAWRVFWBWEBVDVGAWEVHVIWBXFXAVCZWCWBBFLMEXJBVJFBAVKVLKVPVMVNVOWEAVQTWCWMWB
+    WJAFCVRRWCWNWBWJAFCVSRAWECVTTJWA $.
+
+  $( A less than relation is preserved across conditional addition.
+     (Contributed by JJ, 14-Dec-2018.) $)
+  ltifadd $p |- ( ( ( M e. NN0 /\ N e. NN0 /\ J e. NN0 ) /\ M < N ) -> if ( M
+      e. ( 0 ..^ K ) , M , ( M + J ) ) < if ( N e. ( 0 ..^ K ) , N , ( N + J )
+      ) ) $=
+    ( cn0 wcel w3a clt wbr wa cc0 cfzo co wi wn caddc cif ax-1 adantl cle cr
+    nn0re nn0addge1 sylan 3adant1 adantr 3ad2ant1 3ad2ant2 nn0readdcl ltletr
+    syl3anc expdimp mpd a1d cn simplll elfzo0 simp2bi nnre lttr syl3an expd
+    3expia com23 imp4b 3adant1d biimtrid imp syl3anbrc pm2.24d ex impd 3adantl3
+    wb ltadd1 biimpa jca4 ifbr12 sylibr ) CEFZDEFZAEFZGZCDHIZJZCKBLMZFZDWFFZJZW
+    DNZWGWHOZJZCDAPMZHIZNZJWGOZWHJCAPMZDHIZNZWPWKJZWQWMHIZNZJJWGCWQQWHDWMQHIWEW
+    JWOWSXBWDWJWCWDWIRSWEWNWLWEDWMTIZWNWCXCWDWAWBXCVTWADUAFZWBXCDUBZDAUCUDUEUFW
+    CWDXCWNWCCUAFZXDWMUAFZWDXCJWNNVTWAXFWBCUBZUGWAVTXDWBXEUHWAWBXGVTDAUIUECDWMU
+    JUKULUMUNVTWAWDWSWBVTWAJZWDJZWPWHWRXJWHWPWRXJWHWPWRNXJWHJZWGWRXKVTBUOFZCBHI
+    ZWGVTWAWDWHUPWHXLXJWHWAXLDBHIZDBUQZURSXJWHXMWHWAXLXNGXJXMXOXJXLXNXMWAXIWDXL
+    XNXMXIXLWDXNXMNZVTWAXLWDXPNVTWAXLGWDXNXMVTXFWAXDXLBUAFWDXNJXMNXHXEBUSCDBUTV
+    AVBVCVDVEVFVGVHCBUQVIVJVKVDVLVMWEXAWTWCWDXAVTXFWAXDWBAUAFWDXAVNXHXEAUBCDAVO
+    VAVPUNVQWGWHCWQDWMHVRVS $.
+
+  ${
+    wrdeqd.1 $e |- ( ph -> S = T ) $.
+    $( Equality deduction for the set of words.  (Contributed by JJ,
+       23-Nov-2018.) $)
+    wrdeqd $p |- ( ph -> Word S = Word T ) $=
+      ( wceq cword wrdeq syl ) ABCEBFCFEDBCGH $.
+  $}
+
+  $( An element of the domain of a word is a nonnegative integer.  (Contributed
+     by JJ, 13-Dec-2018.) $)
+  wrddmnn0 $p |- ( ( W e. Word S /\ N e. dom W ) -> N e. NN0 ) $=
+    ( cword wcel cdm cn0 cc0 chash cfv cfzo co wrddm eleq2d elfzonn0 biimtrdi
+    imp ) CADEZBCFZEZBGEZRTBHCIJZKLZEUARSUCBACMNBUBOPQ $.
+
+  ${
+    $d x W $.
+    $( The domain of the reverse of a word.  (Contributed by JJ, 23-Nov-2018.)
+       $)
+    revdm $p |- ( W e. Word S -> dom ( reverse ` W ) = dom W ) $=
+      ( vx cword wcel cc0 chash cfv cfzo co c1 cmin cmpt cdm creverse wral wceq
+      cv cvv fvex rgenw dmmptg ax-mp revval dmeqd wrddm 3eqtr4a ) BADZEZCFBGHZI
+      JZUJKLJCRLJZBHZMZNZUKBOHZNBNUMSEZCUKPUOUKQUQCUKULBTUACUKUMSUBUCUIUPUNCUHB
+      UDUEABUFUG $.
+  $}
+
+  $( If a number lies in the domain of a word, then its inverse with respect to
+     the word length also lies in that domain.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  wrdinv $p |- ( ( W e. Word S /\ N e. ( 0 ..^ ( # ` W ) ) ) -> ( ( ( # ` W ) -
+      1 ) - N ) e. ( 0 ..^ ( # ` W ) ) ) $=
+    ( cword wcel cc0 chash cfv cfzo co cc c1 cmin wa lencl nn0cnd adantr adantl
+    w3a 1cnd elfzonn0 3jca ubmelm1fzo wb sub32 eleq1d mpbird sylancom ) CADEZBF
+    CGHZIJZEZUJKEZLKEZBKEZSZUJLMJBMJZUKEZUIULNZUMUNUOUIUMULUIUJACOPQUSTULUOUIUL
+    BBUJUAPRUBUPULNURUJBMJLMJZUKEZULVAUPBUJUCRUPURVAUDULUPUQUTUKUJLBUEUFQUGUH
+    $.
+
+  $( If a number lies in the domain of a word, then its inverse with respect to
+     the word length also lies in that domain.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  wrddminv $p |- ( ( W e. Word S /\ N e. dom W ) -> ( ( ( # ` W ) - 1 ) - N )
+      e. dom W ) $=
+    ( cword wcel cdm chash cfv c1 cmin co cc0 cfzo wceq wi wrddm wrdinv imbi12d
+    ex eleq2 syl5ibrcom mpd imp ) CADEZBCFZEZCGHZIJKBJKZUEEZUDUELUGMKZNZUFUIOZA
+    CPUDULUKBUJEZUHUJEZOUDUMUNABCQSUKUFUMUIUNUEUJBTUEUJUHTRUAUBUC $.
+
+  $( The index of an element of the reverse of a word.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  wrdrevind $p |- ( ( W e. Word S /\ N e. dom W ) -> ( ( reverse ` W ) ` N ) =
+      ( W ` ( ( ( # ` W ) - 1 ) - N ) ) ) $=
+    ( cword wcel cdm cc0 chash cfv cfzo co creverse c1 cmin wrddm eleq2d biimpa
+    wceq revfv syldan ) CADEZBCFZEZBGCHIZJKZEZBCLIIUDMNKBNKCIRUAUCUFUAUBUEBACOP
+    QACBST $.
+
+  $( The inverses of two distinct numbers in the domain of a word lie in the
+     opposite order.  (Contributed by JJ, 26-Nov-2018.) $)
+  wrdltopp $p |- ( ( W e. Word S /\ ( M e. dom W /\ N e. dom W ) ) -> ( M < N
+      <-> ( ( ( # ` W ) - 1 ) - N ) < ( ( ( # ` W ) - 1 ) - M ) ) ) $=
+    ( cword wcel cdm wa cr chash cfv c1 cmin co w3a clt wbr wb ssel syl wss cc0
+    wi cfzo wrddm cn0 fzo0ssnn0 nn0ssre sstri eqsstrdi anim12d imp lencl nn0red
+    peano2rem adantr df-3an sylanbrc ltsub2 ) DAEFZBDGZFZCVAFZHZHZBIFZCIFZDJKZL
+    MNZIFZOZBCPQVICMNVIBMNPQRVEVFVGHZVJVKUTVDVLUTVAIUAZVDVLUCUTVAUBVHUDNZIADUEV
+    NUFIVHUGUHUIUJVMVBVFVCVGVAIBSVAICSUKTULUTVJVDUTVHIFVJUTVHADUMUNVHUOTUPVFVGV
+    JUQURBCVIUST $.
+
+  $( A sufficiently small word index can be increased and still be a valid
+     index.  (Contributed by JJ, 13-Dec-2018.) $)
+  wrdadd $p |- ( ( ( W e. Word S /\ N e. NN0 ) /\ K e. ( 0 ..^ ( ( # ` W ) - N
+      ) ) ) -> if ( ph , K , ( K + N ) ) e. dom W ) $=
+    ( cword wcel cn0 wa cc0 chash cfv cmin co cfzo cz cle wbr adantl cr cif cdm
+    caddc cuz wss lencl nn0zd adantr nn0z zsubcld nn0ge0 wb nn0red nn0re syl2an
+    subge02 mpbid eluz2 syl3anbrc fzoss2 syl sselda cfz wi id elfzodifsumelfzo2
+    nn0fz0 sylib syl2anr imp ifcld wceq wrddm ad2antrr eleqtrrd ) EBFGZDHGZIZCJ
+    EKLZDMNZONZGZIZACCDUCNZUAJVSONZEUBZWCACWDWEVRWAWECVRVSVTUDLGZWAWEUEVRVTPGVS
+    PGZVTVSQRZWGVRVSDVPWHVQVPVSBEUFZUGUHZVQDPGVPDUISUJWKVRJDQRZWIVQWLVPDUKSVPVS
+    TGDTGWLWIULVQVPVSWJUMDUNVSDUPUOUQVTVSURUSVTJVSUTVAVBVRWBWDWEGZVQVQVSJVSVCNG
+    ZWBWMVDVPVQVEVPVSHGWNWJVSVGVHVSCDVSVFVIVJVKVPWFWEVLVQWBBEVMVNVO $.
+
+  ${
+    spldm.1 $e |- ( ph -> S e. Word A ) $.
+    spldm.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    spldm.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    spldm.4 $e |- ( ph -> R e. Word A ) $.
+    $( The domain of a spliced word.  (Contributed by JJ, 21-Dec-2018.) $)
+    spldm $p |- ( ph -> dom ( S splice <. F , T , R >. ) = ( 0 ..^ ( ( # ` S )
+        + ( ( # ` R ) - ( T - F ) ) ) ) ) $=
+      ( cotp csplice co cdm cc0 chash cfv cfzo cmin wcel caddc wceq syl2anc
+      cword splcl wrddm syl spllen oveq2d eqtrd ) ADFECKLMZNZOUKPQZRMZODPQCPQEF
+      SMSMUAMZRMAUKBUDZTZULUNUBADUPTCUPTUQGJBCDEFUEUCBUKUFUGAUMUOORABCDEFGHIJUH
+      UIUJ $.
+  $}
+
+  ${
+    elspldm.1 $e |- ( ph -> S e. Word A ) $.
+    elspldm.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    elspldm.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    elspldm.4 $e |- ( ph -> R e. Word A ) $.
+    $( The elements of the domain of a splice are the indices before the
+       replaced section, the indices in the replaced section, and the indices
+       after the replaced section.  (Contributed by JJ, 21-Dec-2018.) $)
+    elspldm $p |- ( ph -> ( X e. dom ( S splice <. F , T , R >. ) <-> ( X e. (
+        0 ..^ F ) \/ X e. ( F ..^ ( F + ( # ` R ) ) ) \/ X e. ( ( F + ( # ` R )
+        ) ..^ ( ( # ` S ) + ( ( # ` R ) - ( T - F ) ) ) ) ) ) ) $=
+      ( co wcel cc0 cmin caddc cn0 cle wbr syl cotp csplice cdm chash spldm cfv
+      cfzo w3o eleq2d cun cfz wceq elfznn0 cword lencl nn0addcld nn0cnd wo
+      fznn0sub addsubassd elfzelz zred readdcld elfzle2 elfzle1 addge01d nn0red
+      mpbid letrd lesubaddd mpbird nn0ge0d syl2anc eqeltrrd resubcld cz wb
+      nn0sub subge0d addge02d zcnd subsubd breqtrrd subadd23d breqtrd leadd1dd
+      elfz2nn0 syl3anbrc fzosplit elun bitrdi orbi1d bitrd bitr4di df-3or ) AGD
+      FECUAUBLUCZMGNDUDUFZCUDUFZEFOLZOLPLZUGLZMZGNFUGLZMZGFFWRPLZUGLZMZGXEWTUGL
+      ZMZUHZAWPXAGABCDEFHIJKUEUIAXBXDXGURZXIURZXJAXBGNXEUGLZMZXIURZXLAXBGXMXHUJ
+      ZMXOAXAXPGAXENWTUKLMZXAXPULAXEQMZWTQMXEWTRSXQAFWRAFNEUKLMZFQMZIFEUMTZACBU
+      NZMWRQMKBCUOTZUPZAWQWRPLZWSOLZWTQAWQWRWSAWQADYBMWQQMHBDUOTZUQZAWRYCUQZAWS
+      AXSWSQMZIFNEUSTZUQZUTAWSYERSZYFQMZAWSWQYEAWSYKVGZAWQYGVGZAYEAWQWRYGYCUPZV
+      GAWSWQRSEWQFPLZRSAEWQYRAEAENWQUKLMZEVPMJENWQVATZVBZYPAWQFYPAFAXSFVPMIFNEV
+      ATZVBZVCAYSEWQRSZJENWQVDTZANFRSZWQYRRSAXSUUFIFNEVETAWQFYPUUCVFVHVIAEFWQUU
+      AUUCYPVJVKANWRRSZWQYERSAWRYCVLZAWQWRYPAWRYCVGZVFVHVIAYJYEQMYMYNVQYKYQWSYE
+      VRVMVHVNAXEWQWSOLZWRPLWTRAFUUJWRUUCAWQWSYPYOVOUUIAFWQEOLZFPLZUUJRANUUKRSZ
+      FUULRSAUUMUUDUUEAWQEYPUUAVSVKAFUUKUUCAWQEYPUUAVOVTVHAWQEFYHAEYTWAAFUUBWAW
+      BWCWFAWQWSWRYHYLYIWDWEXEWTWGWHNWTXEWITUIGXMXHWJWKAXNXKXIAXNGXCXFUJZMZXKAF
+      NXEUKLMZXNUUOVQAXTXRFXERSZUUPYAYDAUUGUUQUUHAFWRUUCUUIVFVHFXEWGWHUUPXMUUNG
+      NXEFWIUITGXCXFWJWKWLWMXDXGXIWOWNWM $.
+  $}
+
+  ${
+    splfv2b.1 $e |- ( ph -> S e. Word A ) $.
+    splfv2b.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    splfv2b.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    splfv2b.4 $e |- ( ph -> R e. Word A ) $.
+    splfv2b.5 $e |- ( ph -> X e. ( F ..^ ( F + ( # ` R ) ) ) ) $.
+    $( Symbols within the replacement region of a splice.  (Contributed by JJ,
+       6-Dec-2018.) $)
+    splfv2b $p |- ( ph -> ( ( S splice <. F , T , R >. ) ` X ) = ( R ` ( X - F
+        ) ) ) $=
+      ( cmin co cfv cc0 wcel zcnd syl cfzo caddc cotp csplice elfzelz chash cfz
+      cc cz elfzoelz pncan3d fveq2d fzosubel syl2anc subidd cword lencl cn0
+      nn0cnd pncan2d oveq12d eleqtrd splfv2a eqtr3d ) AFGFMNZUANZDFECUBUCNZOGVF
+      OVDCOAVEGVFAFGAFPEUFNQZFUGQIVGFFPEUDZRSZAGAGFFCUEOZUANZTNQZGUHQLGFVKUISRU
+      JUKABCDEFVDHIJKAVDFFMNZVKFMNZTNZPVJTNAVLFUHQZVDVOQLAVGVPIVHSZGFVKFULUMAVM
+      PVNVJTAFAFVQRUNAFVJVIAVJACBUOQVJUQQKBCUPSURUSUTVAVBVC $.
+  $}
+
+  ${
+    splfv3a.1 $e |- ( ph -> S e. Word A ) $.
+    splfv3a.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    splfv3a.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    splfv3a.4 $e |- ( ph -> R e. Word A ) $.
+    splfv3a.5 $e |- ( ph -> X e. ( T ..^ ( # ` S ) ) ) $.
+    $( Symbols to the right of a splice.  (Contributed by JJ, 6-Dec-2018.) $)
+    splfv3a $p |- ( ph -> ( ( S splice <. F , T , R >. ) ` ( X + ( ( # ` R ) -
+        ( T - F ) ) ) ) = ( S ` X ) ) $=
+      ( cfv cmin co caddc wcel cc0 wceq syl chash cotp csplice csubstr cpfx cop
+      cconcat cword cfz splval syl13anc cn0 lencl elfzelz zcnd subsub3d nn0cnd
+      pfxcl ccatlen syl2anc cuz wss elfzuz3 fzss2 3syl sseldd pfxlen oveq1d
+      addcomd 3eqtrd eqtr4d oveq2d fveq12d elfzoelz ccatcl subadd23d cz cfzo
+      fveq2d swrdcl clt wbr cle elfzole1 znn0sub mpbid nn0zd nn0red zred
+      elfzolt2 ltsub1dd nn0fz0 sylib swrdlen syl3anc elfzo0z syl3anbrc breqtrrd
+      ccatval3 3eqtr2d pncan3d eleqtrrd zsubcld fzosubel3 syl31anc wb swrdfv
+      npcand ) AGCUAMZEFNONOZPOZDFECUBUCOZMZGENOZDEDUAMZUFUDOZMZXNEPOZDMZGDMAXM
+      GDFUEOZCUGOZUAMZENOZPOZYAXPUGOZMXNYBPOZYEMZXQAXKYDXLYEADBUHZQZFREUIOZQZER
+      XOUIOZQZCYHQZXLYESHIJKCDEFYHYJYLYHUJUKAXJYCGPAXJXIFPOZENOYCAXIEFAXIAYNXIU
+      LQKBCUMTUQZAEAYMEVQQZJERXOUNTZUOZAFAYKFVQQIFREUNTUOZUPAYBYOENAYBXTUAMZXIP
+      OZFXIPOYOAXTYHQZYNYBUUBSAYIUUCHBDFURTZKBBXTCUSUTAUUAFXIPAYIFYLQUUAFSHAYJY
+      LFAYMXOEVAMQYJYLVBJERXOVCERXOVDVEIVFBDFVGUTVHAFXIYTYPVIVJVHVKVLVMAYFYDYEA
+      GEYBAGAGEXOVROZQZGVQQZLGEXOVNTZUOZYSAYBAYAYHQZYBULQAUUCYNUUJUUDKBXTCVOUTZ
+      BYAUMTUQVPVSAUUJXPYHQZXNRXPUAMZVROQZYGXQSUUKAYIUULHBDEXOVTZTAXNULQZUUMVQQ
+      XNUUMWAWBUUNAEGWCWBZUUPAUUFUUQLGEXOWDTAYQUUGUUQUUPXFYRUUHEGWEUTWFAUUMAYIU
+      ULUUMULQHUUOBXPUMVEWGAXNXOENOZUUMWAAGXOEAGUUHWIAXOAYIXOULQZHBDUMTZWHAEYRW
+      IAUUFGXOWAWBLGEXOWJTWKAYIYMXOYLQZUUMUURSHJAUUSUVAUUTXOWLWMZBDEXOWNWOWRXNU
+      UMWPWQBYAXPXNWSWOWTAYIYMUVAXNRUURVROQZXQXSSHJUVBAGEEUURPOZVROZQUURVQQUVCA
+      GUUEUVELAUVDXOEVRAEXOYSAXOUUTUQXAVLXBAXOEAXOUUTWGYRXCGEUURXDUTBDEXOXNXGXE
+      AXRGDAGEUUIYSXHVSVJ $.
+  $}
+
+  ${
+    splfv3b.1 $e |- ( ph -> S e. Word A ) $.
+    splfv3b.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    splfv3b.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    splfv3b.4 $e |- ( ph -> R e. Word A ) $.
+    splfv3b.5 $e |- ( ph -> X e. ( ( F + ( # ` R ) ) ..^ ( ( # ` S ) + ( ( # `
+        R ) - ( T - F ) ) ) ) ) $.
+    $( Symbols to the right of a splice.  (Contributed by JJ, 6-Dec-2018.) $)
+    splfv3b $p |- ( ph -> ( ( S splice <. F , T , R >. ) ` X ) = ( S ` ( X - (
+        ( # ` R ) - ( T - F ) ) ) ) ) $=
+      ( cfv cmin co caddc wcel cz syl cc0 chash cotp csplice elfzoelz cword
+      cfzo zcnd cn0 nn0cnd cfz fznn0sub subcld npcand fveq2d elfzelz nncand
+      lencl oveq2d subadd23d addcomd 3eqtr4rd oveq12d eleqtrd nn0zd zsubcld
+      fzosubel2 syl13anc splfv3a eqtr3d ) AGCUAMZEFNOZNOZNOZVLPOZDFECUBUCOZMGVO
+      MVMDMAVNGVOAGVLAGAGFVJPOZDUAMZVLPOZUFOZQGRQLGVPVRUDSUGAVJVKAVJACBUEZQVJUH
+      QKBCUQSZUIZAVKAFTEUJOQZVKUHQIFTEUKSZUIZULZUMUNABCDEFVMHIJKAGVLEPOZVLVQPOZ
+      UFOZQVLRQERQZVQRQVMEVQUFOQAGVSWILAVPWGVRWHUFAVJEVKNOZPOVJFPOWGVPAWKFVJPAE
+      FAEAETVQUJOQWJJETVQUOSZUGZAFAWCFRQIFTEUOSUGZUPURAVJVKEWBWEWMUSAFVJWNWBUTV
+      AAVQVLAVQADVTQVQUHQHBDUQSZUIWFUTVBVCAVJVKAVJWAVDAVKWDVDVEWLAVQWOVDGVLEVQV
+      FVGVHVI $.
+  $}
+
+  ${
+    splfv.1 $e |- ( ph -> S e. Word A ) $.
+    splfv.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    splfv.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    splfv.4 $e |- ( ph -> R e. Word A ) $.
+    splfv.5 $e |- ( ph -> X e. dom ( S splice <. F , T , R >. ) ) $.
+    $( Symbols in a splice.  (Contributed by JJ, 6-Dec-2018.) $)
+    splfv $p |- ( ph -> ( ( S splice <. F , T , R >. ) ` X ) = if ( X e. ( 0
+        ..^ F ) , ( S ` X ) , if ( X e. ( F ..^ ( F + ( # ` R ) ) ) , ( R ` ( X
+        - F ) ) , ( S ` ( X - ( ( # ` R ) - ( T - F ) ) ) ) ) ) ) $=
+      ( co wcel cfv wceq wi cmin wa adantr cfzo cotp csplice wn chash caddc cc0
+      cif cword cfz simpr splfv1 ex splfv2b wo w3o cdm elspldm orc olcd mpbid
+      a1i splfv3b 3jaod mpd orcanai ord jj-ifcase syl2anc ) AGUGFUAMNZGDFECUBUC
+      MZOZGDOZPZQVJUDZVLGFFCUEOZUFMZUAMNZGFRMCOZGVPEFRMRMZRMDOZUHZPZQVLVJVMWBUH
+      PAVJVNAVJSBCDEFGADBUIZNZVJHTAFUGEUJMNZVJITAEUGDUEOZUJMNZVJJTACWDNZVJKTAVJ
+      UKULUMAVOWCAVOSZVRVLVSPZQZVRUDVLWAPZQWCAWLVOAVRWKAVRSBCDEFGAWEVRHTAWFVRIT
+      AWHVRJTAWIVRKTAVRUKUNUMTWJVRWMAVJVRWMUOZAVJVRGVQWGVTUFMUAMNZUPZVJWNUOZAGV
+      KUQNWPLABCDEFGHIJKURVAAVJWQVRWOVJWQQAVJWNUSVBVRWQQAVRWNVJVRWMUSUTVBAWOWQA
+      WOSZWNVJWRWMVRWRBCDEFGAWEWOHTAWFWOITAWHWOJTAWIWOKTAWOUKVCUTUTUMVDVEVFVGVR
+      VLVSWAVHVIUMVJVLVMWBVHVI $.
+  $}
+
+  ${
+    rmvlen.1 $e |- ( ph -> S e. Word A ) $.
+    rmvlen.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    rmvlen.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    $( Length of a word with a section removed.  (Contributed by JJ,
+       13-Dec-2018.) $)
+    rmvlen $p |- ( ph -> ( # ` ( S splice <. F , T , (/) >. ) ) = ( ( # ` S ) -
+        ( T - F ) ) ) $=
+      ( c0 co chash cfv cmin caddc wcel cn0 syl nn0cnd cc0 hash0 cotp cword a1i
+      csplice wrd0 spllen lencl cc 0cnd eqeltrid cfz fznn0sub addsubassd oveq2i
+      addridd eqtrid oveq1d 3eqtr2d ) ACEDIUAUDJKLCKLZIKLZDEMJZMJNJUSUTNJZVAMJU
+      SVAMJABICDEFGHIBUBZOABUEUCUFAUSUTVAAUSACVCOUSPOFBCUGQRZAUTSUHTAUIUJAVAAES
+      DUKJOVAPOGESDULQRUMAVBUSVAMAVBUSSNJUSUTSUSNTUNAUSVDUOUPUQUR $.
+  $}
+
+  ${
+    rmvdm.1 $e |- ( ph -> S e. Word A ) $.
+    rmvdm.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    rmvdm.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    $( Domain of a word with a section removed.  (Contributed by JJ,
+       13-Dec-2018.) $)
+    rmvdm $p |- ( ph -> dom ( S splice <. F , T , (/) >. ) = ( 0 ..^ ( ( # ` S
+        ) - ( T - F ) ) ) ) $=
+      ( c0 cotp csplice co cdm cc0 chash cfv cfzo cmin cword wcel splcl sylancl
+      wceq wrd0 wrddm syl rmvlen oveq2d eqtrd ) ACEDIJKLZMZNUJOPZQLZNCOPDERLRLZ
+      QLAUJBSZTZUKUMUCACUOTIUOTUPFBUDBICDEUAUBBUJUEUFAULUNNQABCDEFGHUGUHUI $.
+  $}
+
+  ${
+    elrmv.1 $e |- ( ph -> S e. Word A ) $.
+    elrmv.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    elrmv.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    $( A valid index of a word with a section removed is an index before the
+       removed section, or an index after the removed section.  (Contributed by
+       JJ, 21-Dec-2018.) $)
+    elrmv $p |- ( ph -> ( X e. dom ( S splice <. F , T , (/) >. ) <-> ( X e. (
+        0 ..^ F ) \/ X e. ( F ..^ ( ( # ` S ) - ( T - F ) ) ) ) ) ) $=
+      ( c0 co wcel cc0 cfzo caddc cmin wo a1i hash0 syl csplice cdm chash cword
+      cotp cfv w3o wrd0 elspldm wb 3orass wn noel oveq2i cfz cz elfzelz addridd
+      zcnd eqtrid oveq2d fzo0 eqtrdi neleqtrrd pm2.21d pm2.24 impbid cn0 nn0cnd
+      lencl cc eqeltri fznn0sub addsubassd oveq1d eqtr3d oveq12d eleq2d orbi12d
+      0cn biortn bitr4d orbi2d 3bitrd ) AFCEDJUEUAKUBLFMENKLZFEEJUCUFZOKZNKZLZF
+      WGCUCUFZWFDEPKZPKOKZNKZLZUGZWEWIWNQZQZWEFEWJWKPKZNKZLZQABJCDEFGHIJBUDZLAB
+      UHRUIWOWQUJAWEWIWNUKRAWPWTWEAWPAULZWTQWTAWIXBWNWTAWIXBAWIXBAWHJFFJLULAFUM
+      RAWHEENKJAWGEENAWGEMOKEWFMEOSUNAEAEAEMDUOKLZEUPLHEMDUQTUSURUTZVAEVBVCVDVE
+      AWIVFVGAWMWSFAWGEWLWRNXDAWJWFOKZWKPKWLWRAWJWFWKAWJACXALWJVHLGBCVJTVIZWFVK
+      LAWFMVKSVTVLRAWKAXCWKVHLHEMDVMTVIVNAXEWJWKPAXEWJMOKWJWFMWJOSUNAWJXFURUTVO
+      VPVQVRVSAWTWAWBWCWD $.
+  $}
+
+  ${
+    rmvfv3a.1 $e |- ( ph -> S e. Word A ) $.
+    rmvfv3a.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    rmvfv3a.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    rmvfv3a.4 $e |- ( ph -> X e. ( T ..^ ( # ` S ) ) ) $.
+    $( Symbols in a word to the right of a removed section.  (Contributed by
+       JJ, 6-Dec-2018.) $)
+    rmvfv3a $p |- ( ph -> ( ( S splice <. F , T , (/) >. ) ` ( X - ( T - F ) )
+        ) = ( S ` X ) ) $=
+      ( cmin co c0 cfv chash caddc cc0 hash0 wcel syl csplice oveq2i elfzoelz
+      cotp cfzo cz zcnd addridd eqtrid oveq1d cc 0cn eqeltri a1i cfz fznn0sub
+      cn0 nn0cnd addsubassd eqtr3d fveq2d cword wrd0 splfv3a eqtrd ) AFDEKLZKLZ
+      CEDMUDUALZNFMONZVFKLPLZVHNFCNAVGVJVHAFVIPLZVFKLVGVJAVKFVFKAVKFQPLFVIQFPRU
+      BAFAFAFDCONZUELSFUFSJFDVLUCTUGZUHUIUJAFVIVFVMVIUKSAVIQUKRULUMUNAVFAEQDUOL
+      SVFUQSHEQDUPTURUSUTVAABMCDEFGHIMBVBSABVCUNJVDVE $.
+  $}
+
+  ${
+    rmvfv3b.1 $e |- ( ph -> S e. Word A ) $.
+    rmvfv3b.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    rmvfv3b.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    rmvfv3b.4 $e |- ( ph -> X e. ( F ..^ ( ( # ` S ) - ( T - F ) ) ) ) $.
+    $( Symbols in a word to the right of a removed section.  (Contributed by
+       JJ, 6-Dec-2018.) $)
+    rmvfv3b $p |- ( ph -> ( ( S splice <. F , T , (/) >. ) ` X ) = ( S ` ( X +
+        ( T - F ) ) ) ) $=
+      ( c0 co cfv cmin caddc wcel cfzo cc0 hash0 syl cotp csplice chash cword
+      wrd0 a1i oveq2i cfz cz elfzelz addridd eqtrid cn0 lencl nn0cnd fznn0sub
+      zcnd cc 0cn eqeltri subadd23d 3eqtr3a oveq12d eleqtrrd splfv3b elfzoelz
+      subcld subsubd subid1d oveq1d eqtrd fveq2d ) AFCEDKUAUBLMFKUCMZDENLZNLZNL
+      ZCMFVNOLZCMABKCDEFGHIKBUDZPABUEUFAFECUCMZVNNLZQLZEVMOLZVSVOOLZQLJAWBEWCVT
+      QAWBEROLEVMREOSUGAEAEAERDUHLPZEUIPHERDUJTUQUKULAVTVMOLVTROLWCVTVMRVTOSUGA
+      VSVNVMAVSACVRPVSUMPGBCUNTUOZAVNAWDVNUMPHERDUPTUOZVMURPAVMRURSUSUTUFZVAAVT
+      AVSVNWEWFVGUKVBVCVDVEAVPVQCAVPFVMNLZVNOLVQAFVMVNAFAFWAPFUIPJFEVTVFTUQZWGW
+      FVHAWHFVNOAWHFRNLFVMRFNSUGAFWIVIULVJVKVLVK $.
+  $}
+
+  ${
+    rmvfv.1 $e |- ( ph -> S e. Word A ) $.
+    rmvfv.2 $e |- ( ph -> F e. ( 0 ... T ) ) $.
+    rmvfv.3 $e |- ( ph -> T e. ( 0 ... ( # ` S ) ) ) $.
+    rmvfv.4 $e |- ( ph -> X e. dom ( S splice <. F , T , (/) >. ) ) $.
+    $( Symbols in a word with a section removed.  (Contributed by JJ,
+       6-Dec-2018.) $)
+    rmvfv $p |- ( ph -> ( ( S splice <. F , T , (/) >. ) ` X ) = ( S ` if ( X
+        e. ( 0 ..^ F ) , X , ( X + ( T - F ) ) ) ) ) $=
+      ( c0 co cfv cc0 cfzo wcel caddc cmin cif eqtrid cotp csplice chash wrd0
+      cword a1i splfv wceq wi wn fvif iftrue wa iffalse noel hash0 oveq2i cfz
+      cz elfzelz syl zcnd addridd oveq2d eqtrdi neleqtrrd iffalsed oveq1i cdm
+      fzo0 rmvdm eleqtrd elfzoelz 0cnd fznn0sub nn0cnd subsubd subid1d oveq1d
+      cn0 eqtrd fveq2d eqtr2d sylan9eqr ex jj-ifcase sylancr eqtr4d ) AFCEDKUAU
+      BLZMFNEOLPZFCMZFEEKUCMZQLZOLZPZFERLKMZFWLDERLZRLZRLZCMZSZSZWJFFWQQLZSCMZA
+      BKCDEFGHIKBUEPABUDUFJUGAWJXDWKUHUIWJUJZXDXAUHZUIXDXBUHWJXDWJWKXCCMZSZWKWJ
+      FXCCUKZWJWKXGULTAXEXFAXEUMXDXHXAXIXEAXHXGXAWJWKXGUNAXAWTXGAWOWPWTAWNKFFKP
+      UJAFUOUFAWNEEOLKAWMEEOAWMENQLEWLNEQUPUQAEAEAENDURLPZEUSPHENDUTVAVBVCTVDEV
+      JVEVFVGAWSXCCAWSFNWQRLZRLZXCWRXKFRWLNWQRUPVHUQAXLFNRLZWQQLXCAFNWQAFAFNCUC
+      MWQRLZOLZPFUSPAFWIVIXOJABCDEGHIVKVLFNXNVMVAVBZAVNAWQAXJWQVTPHENDVOVAVPVQA
+      XMFWQQAFXPVRVSWATWBWCWDTWEWJXDWKXAWFWGWH $.
+  $}
+
+  ${
+    inslen.1 $e |- ( ph -> S e. Word A ) $.
+    inslen.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    inslen.3 $e |- ( ph -> R e. Word A ) $.
+    $( The length of a word with an inserted section.  (Contributed by JJ,
+       15-Dec-2018.) $)
+    inslen $p |- ( ph -> ( # ` ( S splice <. F , F , R >. ) ) = ( ( # ` S ) + (
+        # ` R ) ) ) $=
+      ( co chash cfv cmin caddc cn0 wcel cc0 cfz syl nn0cnd oveq2d cotp csplice
+      elfznn0 elfz0 spllen subidd cword lencl subid1d eqtrd ) ADEECUAUBIJKDJKZC
+      JKZEELIZLIZMIUKULMIABCDEEFAENOZEPEQIOAEPUKQIOUOGEUKUCRZEUDRGHUEAUNULUKMAU
+      NULPLIULAUMPULLAEAEUPSUFTAULAULACBUGOULNOHBCUHRSUIUJTUJ $.
+  $}
+
+  ${
+    insdm.1 $e |- ( ph -> S e. Word A ) $.
+    insdm.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    insdm.3 $e |- ( ph -> R e. Word A ) $.
+    $( Domain of a word with an inserted section.  (Contributed by JJ,
+       15-Dec-2018.) $)
+    insdm $p |- ( ph -> dom ( S splice <. F , F , R >. ) = ( 0 ..^ ( ( # ` S )
+        + ( # ` R ) ) ) ) $=
+      ( cotp csplice co cdm cc0 chash cfv cfzo caddc cword wcel wceq syl inslen
+      splcl syl2anc wrddm oveq2d eqtrd ) ADEECIJKZLZMUHNOZPKZMDNOCNOQKZPKAUHBRZ
+      SZUIUKTADUMSCUMSUNFHBCDEEUCUDBUHUEUAAUJULMPABCDEFGHUBUFUG $.
+  $}
+
+  ${
+    elins.1 $e |- ( ph -> S e. Word A ) $.
+    elins.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    elins.3 $e |- ( ph -> R e. Word A ) $.
+    $( A valid index of a word with an inserted section is an index before the
+       inserted section, an index in the inserted section, or an index after
+       the inserted section.  (Contributed by JJ, 21-Dec-2018.) $)
+    elins $p |- ( ph -> ( X e. dom ( S splice <. F , F , R >. ) <-> ( X e. ( 0
+        ..^ F ) \/ X e. ( F ..^ ( F + ( # ` R ) ) ) \/ X e. ( ( F + ( # ` R ) )
+        ..^ ( ( # ` S ) + ( # ` R ) ) ) ) ) ) $=
+      ( co wcel cc0 cfzo chash cfv caddc cmin w3o syl oveq2d cotp csplice elfz0
+      cdm cn0 cfz elfznn0 elspldm biidd nn0cnd subidd cword lencl subid1d eqtrd
+      eleq2d 3orbi123d bitrd ) AFDEECUAUBJUDKFLEMJKZFEECNOZPJZMJKZFVADNOZUTEEQJ
+      ZQJZPJZMJZKZRUSVBFVAVCUTPJZMJZKZRABCDEEFGAEUEKZELEUFJKAELVCUFJKVLHEVCUGSZ
+      EUCSHIUHAUSUSVBVBVHVKAUSUIAVBUIAVGVJFAVFVIVAMAVEUTVCPAVEUTLQJUTAVDLUTQAEA
+      EVMUJUKTAUTAUTACBULKUTUEKIBCUMSUJUNUOTTUPUQUR $.
+  $}
+
+  ${
+    insfv3a.1 $e |- ( ph -> S e. Word A ) $.
+    insfv3a.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    insfv3a.3 $e |- ( ph -> R e. Word A ) $.
+    insfv3a.4 $e |- ( ph -> X e. ( F ..^ ( # ` S ) ) ) $.
+    $( Symbols to the right of an insertion into a word.  (Contributed by JJ,
+       15-Dec-2018.) $)
+    insfv3a $p |- ( ph -> ( ( S splice <. F , F , R >. ) ` ( X + ( # ` R ) ) )
+        = ( S ` X ) ) $=
+      ( chash cfv cmin co caddc cc0 cfz wcel cn0 syl cotp nn0cnd subidd cword
+      csplice elfznn0 oveq2d lencl subid1d eqtrd fveq2d elfz0 splfv3a eqtr3d )
+      AFCKLZEEMNZMNZONZDEECUAUENZLFUOONZUSLFDLAURUTUSAUQUOFOAUQUOPMNUOAUPPUOMAE
+      AEAEPDKLZQNRESRZHEVAUFTZUBUCUGAUOAUOACBUDRUOSRIBCUHTUBUIUJUGUKABCDEEFGAVB
+      EPEQNRVCEULTHIJUMUN $.
+  $}
+
+  ${
+    insfv3b.1 $e |- ( ph -> S e. Word A ) $.
+    insfv3b.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    insfv3b.3 $e |- ( ph -> R e. Word A ) $.
+    insfv3b.4 $e |- ( ph -> X e. ( ( F + ( # ` R ) ) ..^ ( ( # ` S ) + ( # ` R
+        ) ) ) ) $.
+    $( Symbols to the right of an insertion into a word.  (Contributed by JJ,
+       15-Dec-2018.) $)
+    insfv3b $p |- ( ph -> ( ( S splice <. F , F , R >. ) ` X ) = ( S ` ( X - (
+        # ` R ) ) ) ) $=
+      ( co cfv chash cmin wcel cc0 syl caddc cfzo oveq2d cotp csplice cn0 cfz
+      elfznn0 elfz0 nn0cnd subidd cword lencl subid1d eleqtrrd splfv3b fveq2d
+      eqtrd ) AFDEECUAUBKLFCMLZEENKZNKZNKZDLFUPNKZDLABCDEEFGAEUCOZEPEUDKOAEPDML
+      ZUDKOVAHEVBUEQZEUFQHIAFEUPRKZVBUPRKZSKVDVBURRKZSKJAVFVEVDSAURUPVBRAURUPPN
+      KUPAUQPUPNAEAEVCUGUHTAUPAUPACBUIOUPUCOIBCUJQUGUKUOZTTULUMAUSUTDAURUPFNVGT
+      UNUO $.
+  $}
+
+  ${
+    insfv.1 $e |- ( ph -> S e. Word A ) $.
+    insfv.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    insfv.3 $e |- ( ph -> R e. Word A ) $.
+    insfv.4 $e |- ( ph -> X e. dom ( S splice <. F , F , R >. ) ) $.
+    $( Symbols in a word with an insertion.  (Contributed by JJ, 15-Dec-2018.)
+       $)
+    insfv $p |- ( ph -> ( ( S splice <. F , F , R >. ) ` X ) = if ( X e. ( 0
+        ..^ F ) , ( S ` X ) , if ( X e. ( F ..^ ( F + ( # ` R ) ) ) , ( R ` ( X
+        - F ) ) , ( S ` ( X - ( # ` R ) ) ) ) ) ) $=
+      ( co cfv cc0 cfzo wcel chash cmin cif cn0 syl csplice caddc cfz elfznn0
+      cotp elfz0 splfv nn0cnd subidd oveq2d cword lencl subid1d fveq2d ifeq2d
+      eqtrd ) AFDEECUEUAKLFMENKOZFDLZFEECPLZUBKNKOZFEQKCLZFUSEEQKZQKZQKZDLZRZRU
+      QURUTVAFUSQKZDLZRZRABCDEEFGAESOZEMEUCKOAEMDPLZUCKOVJHEVKUDTZEUFTHIJUGAUQV
+      FVIURAUTVEVHVAAVDVGDAVCUSFQAVCUSMQKUSAVBMUSQAEAEVLUHUIUJAUSAUSACBUKOUSSOI
+      BCULTUHUMUPUJUNUOUOUP $.
+  $}
+
+  ${
+    ins1len.1 $e |- ( ph -> S e. Word A ) $.
+    ins1len.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    ins1len.3 $e |- ( ph -> B e. A ) $.
+    $( The length of a word with 1 inserted element.  (Contributed by JJ,
+       24-Dec-2018.) $)
+    ins1len $p |- ( ph -> ( # ` ( S splice <. F , F , <" B "> >. ) ) = ( ( # `
+        S ) + 1 ) ) $=
+      ( cs1 cotp csplice co chash cfv caddc c1 s1cld inslen s1len oveq2i eqtrdi
+      ) ADEECIZJKLMNDMNZUBMNZOLUCPOLABUBDEFGACBHQRUDPUCOCSTUA $.
+  $}
+
+  ${
+    ins1dm.1 $e |- ( ph -> S e. Word A ) $.
+    ins1dm.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    ins1dm.3 $e |- ( ph -> B e. A ) $.
+    $( Domain of a word with 1 inserted element.  (Contributed by JJ,
+       24-Dec-2018.) $)
+    ins1dm $p |- ( ph -> dom ( S splice <. F , F , <" B "> >. ) = ( 0 ..^ ( ( #
+        ` S ) + 1 ) ) ) $=
+      ( cs1 cotp csplice co cdm cc0 chash cfv caddc cfzo c1 oveq2i s1cld eqtrdi
+      insdm s1len ) ADEECIZJKLMNDOPZUEOPZQLZRLNUFSQLZRLABUEDEFGACBHUAUCUHUINRUG
+      SUFQCUDTTUB $.
+  $}
+
+  ${
+    elins1.1 $e |- ( ph -> S e. Word A ) $.
+    elins1.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    elins1.3 $e |- ( ph -> B e. A ) $.
+    $( A valid index of a word with 1 inserted element is an index before the
+       inserted element, the index of the inserted element, or an index after
+       the inserted element.  (Contributed by JJ, 24-Dec-2018.) $)
+    elins1 $p |- ( ph -> ( X e. dom ( S splice <. F , F , <" B "> >. ) <-> ( X
+        e. ( 0 ..^ F ) \/ X = F \/ X e. ( ( F + 1 ) ..^ ( ( # ` S ) + 1 ) ) ) )
+        ) $=
+      ( co wcel cc0 cfzo chash cfv caddc w3o c1 cvv oveq2i cs1 cotp csplice cdm
+      wceq s1cld elins biidd wi elex a1i cfz elexd eleq1 syl5ibrcom wb s1len cz
+      csn elfzelz fzosn 3syl eqtrid eleq2d sylan9bb ex pm5.21ndd oveq12i eleq2i
+      elsng 3orbi123d bitrd ) AFDEECUAZUBUCJUDKFLEMJKZFEEVMNOZPJZMJZKZFVPDNOZVO
+      PJZMJZKZQVNFEUEZFERPJZVSRPJZMJZKZQABVMDEFGHACBIUFUGAVNVNVRWCWBWGAVNUHAFSK
+      ZVRWCVRWHUIAFVQUJUKAWHWCESKAELVSULJZHUMFESUNUOAWHVRWCUPAVRFEUSZKWHWCAVQWJ
+      FAVQEWDMJZWJVPWDEMVOREPCUQZTZTAEWIKEURKWKWJUEHELVSUTEVAVBVCVDFESVJVEVFVGW
+      BWGUPAWAWFFVPWDVTWEMWMVORVSPWLTVHVIUKVKVL $.
+  $}
+
+  ${
+    ins1fv2.1 $e |- ( ph -> S e. Word A ) $.
+    ins1fv2.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    ins1fv2.3 $e |- ( ph -> B e. A ) $.
+    $( The inserted symbol in a word with 1 inserted element.  (Contributed by
+       JJ, 24-Dec-2018.) $)
+    ins1fv2 $p |- ( ph -> ( ( S splice <. F , F , <" B "> >. ) ` F ) = B ) $=
+      ( co cfv cc0 wcel cfz chash syl caddc cfzo c1 oveq2i wceq cs1 csplice cn0
+      cotp elfznn0 elfz0 s1cld csn snidg s1len cz elfzelz fzosn eqtrid eleqtrrd
+      cmin splfv2b nn0cnd subidd fveq2d s1fv 3eqtrd ) AEDEECUAZUDUBIJEEUPIZVCJK
+      VCJZCABVCDEEEFAEUCLZEKEMILAEKDNJZMIZLZVFGEVGUEOZEUFOGACBHUGAEEUHZEEVCNJZP
+      IZQIZAVIEVKLGEVHUIOAVNEERPIZQIZVKVMVOEQVLREPCUJSSAEUKLZVPVKTAVIVQGEKVGULO
+      EUMOUNUOUQAVDKVCAEAEVJURUSUTACBLVECTHCBVAOVB $.
+  $}
+
+  ${
+    ins1fv3a.1 $e |- ( ph -> S e. Word A ) $.
+    ins1fv3a.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    ins1fv3a.3 $e |- ( ph -> B e. A ) $.
+    ins1fv3a.4 $e |- ( ph -> X e. ( F ..^ ( # ` S ) ) ) $.
+    $( Symbols in a word to the right of 1 inserted element.  (Contributed by
+       JJ, 24-Dec-2018.) $)
+    ins1fv3a $p |- ( ph -> ( ( S splice <. F , F , <" B "> >. ) ` ( X + 1 ) ) =
+        ( S ` X ) ) $=
+      ( c1 caddc co cs1 cotp csplice cfv chash s1len oveq2i insfv3a eqtr3id
+      fveq2i s1cld ) AFKLMZDEECNZOPMZQFUFRQZLMZUGQFDQUIUEUGUHKFLCSTUCABUFDEFGHA
+      CBIUDJUAUB $.
+  $}
+
+  ${
+    ins1fv3b.1 $e |- ( ph -> S e. Word A ) $.
+    ins1fv3b.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    ins1fv3b.3 $e |- ( ph -> B e. A ) $.
+    ins1fv3b.4 $e |- ( ph -> X e. ( ( F + 1 ) ..^ ( ( # ` S ) + 1 ) ) ) $.
+    $( Symbols in a word to the right of 1 inserted element.  (Contributed by
+       JJ, 24-Dec-2018.) $)
+    ins1fv3b $p |- ( ph -> ( ( S splice <. F , F , <" B "> >. ) ` X ) = ( S ` (
+        X - 1 ) ) ) $=
+      ( cs1 cotp co cfv chash cmin c1 caddc cfzo oveq2i csplice s1cld oveq12i
+      s1len eleqtrrdi insfv3b fveq2i eqtrdi ) AFDEECKZLUAMNFUIONZPMZDNFQPMZDNAB
+      UIDEFGHACBIUBAFEQRMZDONZQRMZSMEUJRMZUNUJRMZSMJUPUMUQUOSUJQERCUDZTUJQUNRUR
+      TUCUEUFUKULDUJQFPURTUGUH $.
+  $}
+
+  ${
+    ins1fv.1 $e |- ( ph -> S e. Word A ) $.
+    ins1fv.2 $e |- ( ph -> F e. ( 0 ... ( # ` S ) ) ) $.
+    ins1fv.3 $e |- ( ph -> B e. A ) $.
+    ins1fv.4 $e |- ( ph -> X e. dom ( S splice <. F , F , <" B "> >. ) ) $.
+    $( Symbols in a word with 1 inserted element.  (Contributed by JJ,
+       24-Dec-2018.) $)
+    ins1fv $p |- ( ph -> ( ( S splice <. F , F , <" B "> >. ) ` X ) = if ( X e.
+        ( 0 ..^ F ) , ( S ` X ) , if ( X = F , B , ( S ` ( X - 1 ) ) ) ) ) $=
+      ( co cfv cc0 cfzo wcel caddc cmin cif wceq c1 csplice chash s1cld insfv
+      cs1 cotp csn s1len oveq2i cfz cz elfzelz fzosn 3syl eqtrid eleq2d elsng
+      cdm wb syl bitrd ifbid ins1dm eleqtrd elfzoelz zcnd subidd fveq2d eqtrd
+      s1fv oveq2 eqeq1d syl5ibcom imp ifeq1da wn wa fveq2i a1i ifeq2da 3eqtrd
+      ifeq2d ) AFDEECUEZUFUAKZLFMENKOZFDLZFEEWCUBLZPKZNKZOZFEQKZWCLZFWGQKZDLZRZ
+      RWEWFFESZCFTQKZDLZRZRABWCDEFGHACBIUCJUDAWEWOWSWFAWOWPWLWNRWPCWNRWSAWJWPWL
+      WNAWJFEUGZOZWPAWIWTFAWIEETPKZNKZWTWHXBENWGTEPCUHZUIUIAEMDUBLZUJKOEUKOXCWT
+      SHEMXEULEUMUNUOUPAFWDURZOXAWPUSJFEXFUQUTVAVBAWPWLCWNAWPWLCSZAFFQKZWCLZCSW
+      PXGAXIMWCLZCAXHMWCAFAFAFMXETPKZNKZOFUKOAFXFXLJABCDEGHIVCVDFMXKVEUTVFVGVHA
+      CBOXJCSICBVJUTVIWPXIWLCWPXHWKWCFEFQVKVHVLVMVNVOAWPWNWRCWNWRSAWPVPVQWMWQDW
+      GTFQXDUIVRVSVTWAWBVI $.
+  $}
+
+  $( A length 4 string is a word.  (Contributed by JJ, 30-Nov-2018.) $)
+  s4cl $p |- ( ( ( A e. X /\ B e. X ) /\ ( C e. X /\ D e. X ) ) -> <" A B C D
+      "> e. Word X ) $=
+    ( wcel wa simpll simplr simprl simprr s4cld ) AEFZBEFZGZCEFZDEFZGZGABCDEMNR
+    HMNRIOPQJOPQKL $.
+
+  $( A length 5 string is a word.  (Contributed by JJ, 30-Nov-2018.) $)
+  s5cl $p |- ( ( ( A e. X /\ B e. X /\ C e. X ) /\ ( D e. X /\ E e. X ) ) -> <"
+      A B C D E "> e. Word X ) $=
+    ( wcel w3a wa simpl1 simpl2 simpl3 simprl simprr s5cld ) AFGZBFGZCFGZHZDFGZ
+    EFGZIZIABCDEFPQRUBJPQRUBKPQRUBLSTUAMSTUANO $.
+
+  $( 0 is a valid index for a word of length 3.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  0wrd3 $p |- 0 e. ( 0 ..^ ( # ` <" A B C "> ) ) $=
+    ( cc0 c3 cfzo co cs3 chash cfv 0fzo0to3 s3len oveq2i eleqtrri ) DDEFGDABCHI
+    JZFGKOEDFABCLMN $.
+
+  $( 1 is a valid index for a word of length 3.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  1wrd3 $p |- 1 e. ( 0 ..^ ( # ` <" A B C "> ) ) $=
+    ( c1 cc0 c3 cfzo co cs3 chash cfv 1fzo0to3 s3len oveq2i eleqtrri ) DEFGHEAB
+    CIJKZGHLPFEGABCMNO $.
+
+  $( 2 is a valid index for a word of length 3.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  2wrd3 $p |- 2 e. ( 0 ..^ ( # ` <" A B C "> ) ) $=
+    ( c2 cc0 c3 cfzo co cs3 chash cfv 2fzo0to3 s3len oveq2i eleqtrri ) DEFGHEAB
+    CIJKZGHLPFEGABCMNO $.
+
+  $( 0 is a valid index for a word of length 4.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  0wrd4 $p |- 0 e. ( 0 ..^ ( # ` <" A B C D "> ) ) $=
+    ( cc0 c4 cfzo co cs4 chash cfv 0fzo0to4 s4len oveq2i eleqtrri ) EEFGHEABCDI
+    JKZGHLPFEGABCDMNO $.
+
+  $( 1 is a valid index for a word of length 4.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  1wrd4 $p |- 1 e. ( 0 ..^ ( # ` <" A B C D "> ) ) $=
+    ( c1 cc0 c4 cfzo co cs4 chash cfv 1fzo0to4 s4len oveq2i eleqtrri ) EFGHIFAB
+    CDJKLZHIMQGFHABCDNOP $.
+
+  $( 2 is a valid index for a word of length 4.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  2wrd4 $p |- 2 e. ( 0 ..^ ( # ` <" A B C D "> ) ) $=
+    ( c2 cc0 c4 cfzo co cs4 chash cfv 2fzo0to4 s4len oveq2i eleqtrri ) EFGHIFAB
+    CDJKLZHIMQGFHABCDNOP $.
+
+  $( 3 is a valid index for a word of length 4.  (Contributed by JJ,
+     26-Nov-2018.) $)
+  3wrd4 $p |- 3 e. ( 0 ..^ ( # ` <" A B C D "> ) ) $=
+    ( c3 cc0 c4 cfzo co cs4 chash cfv 3fzo0to4 s4len oveq2i eleqtrri ) EFGHIFAB
+    CDJKLZHIMQGFHABCDNOP $.
+
+  $( 0 is a valid index for a word of length 5.  (Contributed by JJ,
+     28-Nov-2018.) $)
+  0wrd5 $p |- 0 e. ( 0 ..^ ( # ` <" A B C D E "> ) ) $=
+    ( cc0 c5 cfzo co cs5 chash cfv 0fzo0to5 s5len oveq2i eleqtrri ) FFGHIFABCDE
+    JKLZHIMQGFHABCDENOP $.
+
+  $( 1 is a valid index for a word of length 5.  (Contributed by JJ,
+     28-Nov-2018.) $)
+  1wrd5 $p |- 1 e. ( 0 ..^ ( # ` <" A B C D E "> ) ) $=
+    ( c1 cc0 c5 cfzo co cs5 chash cfv 1fzo0to5 s5len oveq2i eleqtrri ) FGHIJGAB
+    CDEKLMZIJNRHGIABCDEOPQ $.
+
+  $( 2 is a valid index for a word of length 5.  (Contributed by JJ,
+     28-Nov-2018.) $)
+  2wrd5 $p |- 2 e. ( 0 ..^ ( # ` <" A B C D E "> ) ) $=
+    ( c2 cc0 c5 cfzo co cs5 chash cfv 2fzo0to5 s5len oveq2i eleqtrri ) FGHIJGAB
+    CDEKLMZIJNRHGIABCDEOPQ $.
+
+  $( 3 is a valid index for a word of length 5.  (Contributed by JJ,
+     28-Nov-2018.) $)
+  3wrd5 $p |- 3 e. ( 0 ..^ ( # ` <" A B C D E "> ) ) $=
+    ( c3 cc0 c5 cfzo co cs5 chash cfv 3fzo0to5 s5len oveq2i eleqtrri ) FGHIJGAB
+    CDEKLMZIJNRHGIABCDEOPQ $.
+
+  $( 4 is a valid index for a word of length 5.  (Contributed by JJ,
+     28-Nov-2018.) $)
+  4wrd5 $p |- 4 e. ( 0 ..^ ( # ` <" A B C D E "> ) ) $=
+    ( c4 cc0 c5 cfzo co cs5 chash cfv 4fzo0to5 s5len oveq2i eleqtrri ) FGHIJGAB
+    CDEKLMZIJNRHGIABCDEOPQ $.
+
+  $( The domain of a word of length 3.  (Contributed by JJ, 26-Nov-2018.) $)
+  wrd3dm $p |- dom <" A B C "> = ( 0 ..^ 3 ) $=
+    ( cs3 cdm cc0 chash cfv cfzo co cvv cword wcel wceq s3cli wrddm ax-mp s3len
+    c3 oveq2i eqtri ) ABCDZEZFUBGHZIJZFSIJUBKLMUCUENABCOKUBPQUDSFIABCRTUA $.
+
+  $( The domain of a word of length 4.  (Contributed by JJ, 26-Nov-2018.) $)
+  wrd4dm $p |- dom <" A B C D "> = ( 0 ..^ 4 ) $=
+    ( cs4 cdm cc0 chash cfv cfzo co cvv cword wcel wceq s4cli wrddm ax-mp s4len
+    c4 oveq2i eqtri ) ABCDEZFZGUCHIZJKZGTJKUCLMNUDUFOABCDPLUCQRUETGJABCDSUAUB
+    $.
+
+  $( The domain of a word of length 4.  (Contributed by JJ, 28-Nov-2018.) $)
+  wrd5dm $p |- dom <" A B C D E "> = ( 0 ..^ 5 ) $=
+    ( cs5 cdm cc0 chash cfv cfzo co c5 cvv cword wcel wceq s5cli wrddm ax-mp
+    s5len oveq2i eqtri ) ABCDEFZGZHUDIJZKLZHMKLUDNOPUEUGQABCDERNUDSTUFMHKABCDEU
+    AUBUC $.
+
+  $( Extract the first symbol from a length 5 string.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  s5fv0 $p |- ( A e. V -> ( <" A B C D E "> ` 0 ) = A ) $=
+    ( cs4 cs5 c4 cc0 df-s5 s4cli s4len s4fv0 0nn0 4pos cats1fv ) ABCDGABCDEHIJF
+    EAABCDEKABCDLABCDMABCDFNOPQ $.
+
+  $( Extract the second symbol from a length 5 string.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  s5fv1 $p |- ( B e. V -> ( <" A B C D E "> ` 1 ) = B ) $=
+    ( cs4 cs5 c4 c1 df-s5 s4cli s4len s4fv1 1nn0 1lt4 cats1fv ) ABCDGABCDEHIJFE
+    BABCDEKABCDLABCDMABCDFNOPQ $.
+
+  $( Extract the third symbol from a length 5 string.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  s5fv2 $p |- ( C e. V -> ( <" A B C D E "> ` 2 ) = C ) $=
+    ( cs4 cs5 c4 c2 df-s5 s4cli s4len s4fv2 2nn0 2lt4 cats1fv ) ABCDGABCDEHIJFE
+    CABCDEKABCDLABCDMABCDFNOPQ $.
+
+  $( Extract the fourth symbol from a length 5 string.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  s5fv3 $p |- ( D e. V -> ( <" A B C D E "> ` 3 ) = D ) $=
+    ( cs4 cs5 c4 c3 df-s5 s4cli s4len s4fv3 3nn0 3lt4 cats1fv ) ABCDGABCDEHIJFE
+    DABCDEKABCDLABCDMABCDFNOPQ $.
+
+  $( Extract the fifth symbol from a length 5 string.  (Contributed by JJ,
+     29-Nov-2018.) $)
+  s5fv4 $p |- ( E e. V -> ( <" A B C D E "> ` 4 ) = E ) $=
+    ( cs4 cs5 c4 df-s5 s4cli s4len cats1fvn ) ABCDGABCDEHIFEABCDEJABCDKABCDLM
+    $.
+
+  $( Element equivalence of a word of length 3 in a relation.  (Contributed by
+     JJ, 26-Nov-2018.) $)
+  wrd3rel $p |- ( ( A e. V /\ B e. W /\ C e. X ) -> ( ( <" A B C "> ` 1 ) R <.
+      ( <" A B C "> ` 0 ) , ( <" A B C "> ` 2 ) >. <-> B R <. A , C >. ) ) $=
+    ( wcel c1 cs3 cfv cc0 c2 s3fv1 s3fv0 s3fv2 btwbi123di ) AEHBFHCGHIABCJZKBLR
+    KADMRKCABCFNABCEOABCGPQ $.
+
+  $( Element equivalence of a word of length 4 in a relation.  (Contributed by
+     JJ, 27-Nov-2018.) $)
+  wrd4rel1 $p |- ( ( A e. V /\ B e. W /\ C e. X ) -> ( ( <" A B C D "> ` 1 ) R
+      <. ( <" A B C D "> ` 0 ) , ( <" A B C D "> ` 2 ) >. <-> B R <. A , C >. )
+      ) $=
+    ( wcel c1 cs4 cfv cc0 c2 s4fv1 s4fv0 s4fv2 btwbi123di ) AFIBGICHIJABCDKZLBM
+    SLAENSLCABCDGOABCDFPABCDHQR $.
+
+  $( Element equivalence of a word of length 4 in a relation.  (Contributed by
+     JJ, 27-Nov-2018.) $)
+  wrd4rel2 $p |- ( ( A e. V /\ B e. W /\ D e. X ) -> ( ( <" A B C D "> ` 1 ) R
+      <. ( <" A B C D "> ` 0 ) , ( <" A B C D "> ` 3 ) >. <-> B R <. A , D >. )
+      ) $=
+    ( wcel c1 cs4 cfv cc0 c3 s4fv1 s4fv0 s4fv3 btwbi123di ) AFIBGIDHIJABCDKZLBM
+    SLAENSLDABCDGOABCDFPABCDHQR $.
+
+  $( Element equivalence of a word of length 4 in a relation.  (Contributed by
+     JJ, 27-Nov-2018.) $)
+  wrd4rel3 $p |- ( ( A e. V /\ C e. W /\ D e. X ) -> ( ( <" A B C D "> ` 2 ) R
+      <. ( <" A B C D "> ` 0 ) , ( <" A B C D "> ` 3 ) >. <-> C R <. A , D >. )
+      ) $=
+    ( wcel c2 cs4 cfv cc0 c3 s4fv2 s4fv0 s4fv3 btwbi123di ) AFICGIDHIJABCDKZLCM
+    SLAENSLDABCDGOABCDFPABCDHQR $.
+
+  $( Element equivalence of a word of length 4 in a relation.  (Contributed by
+     JJ, 27-Nov-2018.) $)
+  wrd4rel4 $p |- ( ( B e. V /\ C e. W /\ D e. X ) -> ( ( <" A B C D "> ` 2 ) R
+      <. ( <" A B C D "> ` 1 ) , ( <" A B C D "> ` 3 ) >. <-> C R <. B , D >. )
+      ) $=
+    ( wcel c2 cs4 cfv c1 c3 s4fv2 s4fv1 s4fv3 btwbi123di ) BFICGIDHIJABCDKZLCMS
+    LBENSLDABCDGOABCDFPABCDHQR $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel1 $p |- ( ( A e. V /\ B e. W /\ C e. X ) -> ( ( <" A B C D E "> ` 1 )
+      R <. ( <" A B C D E "> ` 0 ) , ( <" A B C D E "> ` 2 ) >. <-> B R <. A ,
+      C >. ) ) $=
+    ( wcel c1 cs5 cfv cc0 c2 s5fv1 s5fv0 s5fv2 btwbi123di ) AGJBHJCIJKABCDFLZMB
+    NTMAEOTMCABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel2 $p |- ( ( A e. V /\ B e. W /\ D e. X ) -> ( ( <" A B C D E "> ` 1 )
+      R <. ( <" A B C D E "> ` 0 ) , ( <" A B C D E "> ` 3 ) >. <-> B R <. A ,
+      D >. ) ) $=
+    ( wcel c1 cs5 cfv cc0 c3 s5fv1 s5fv0 s5fv3 btwbi123di ) AGJBHJDIJKABCDFLZMB
+    NTMAEOTMDABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel3 $p |- ( ( A e. V /\ B e. W /\ E e. X ) -> ( ( <" A B C D E "> ` 1 )
+      R <. ( <" A B C D E "> ` 0 ) , ( <" A B C D E "> ` 4 ) >. <-> B R <. A ,
+      E >. ) ) $=
+    ( wcel c1 cs5 cfv cc0 c4 s5fv1 s5fv0 s5fv4 btwbi123di ) AGJBHJFIJKABCDFLZMB
+    NTMAEOTMFABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel4 $p |- ( ( A e. V /\ C e. W /\ D e. X ) -> ( ( <" A B C D E "> ` 2 )
+      R <. ( <" A B C D E "> ` 0 ) , ( <" A B C D E "> ` 3 ) >. <-> C R <. A ,
+      D >. ) ) $=
+    ( wcel c2 cs5 cfv cc0 c3 s5fv2 s5fv0 s5fv3 btwbi123di ) AGJCHJDIJKABCDFLZMC
+    NTMAEOTMDABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel5 $p |- ( ( A e. V /\ C e. W /\ E e. X ) -> ( ( <" A B C D E "> ` 2 )
+      R <. ( <" A B C D E "> ` 0 ) , ( <" A B C D E "> ` 4 ) >. <-> C R <. A ,
+      E >. ) ) $=
+    ( wcel c2 cs5 cfv cc0 c4 s5fv2 s5fv0 s5fv4 btwbi123di ) AGJCHJFIJKABCDFLZMC
+    NTMAEOTMFABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel6 $p |- ( ( A e. V /\ D e. W /\ E e. X ) -> ( ( <" A B C D E "> ` 3 )
+      R <. ( <" A B C D E "> ` 0 ) , ( <" A B C D E "> ` 4 ) >. <-> D R <. A ,
+      E >. ) ) $=
+    ( wcel c3 cs5 cfv cc0 c4 s5fv3 s5fv0 s5fv4 btwbi123di ) AGJDHJFIJKABCDFLZMD
+    NTMAEOTMFABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel7 $p |- ( ( B e. V /\ C e. W /\ D e. X ) -> ( ( <" A B C D E "> ` 2 )
+      R <. ( <" A B C D E "> ` 1 ) , ( <" A B C D E "> ` 3 ) >. <-> C R <. B ,
+      D >. ) ) $=
+    ( wcel c2 cs5 cfv c1 c3 s5fv2 s5fv1 s5fv3 btwbi123di ) BGJCHJDIJKABCDFLZMCN
+    TMBEOTMDABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel8 $p |- ( ( B e. V /\ C e. W /\ E e. X ) -> ( ( <" A B C D E "> ` 2 )
+      R <. ( <" A B C D E "> ` 1 ) , ( <" A B C D E "> ` 4 ) >. <-> C R <. B ,
+      E >. ) ) $=
+    ( wcel c2 cs5 cfv c1 c4 s5fv2 s5fv1 s5fv4 btwbi123di ) BGJCHJFIJKABCDFLZMCN
+    TMBEOTMFABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel9 $p |- ( ( B e. V /\ D e. W /\ E e. X ) -> ( ( <" A B C D E "> ` 3 )
+      R <. ( <" A B C D E "> ` 1 ) , ( <" A B C D E "> ` 4 ) >. <-> D R <. B ,
+      E >. ) ) $=
+    ( wcel c3 cs5 cfv c1 c4 s5fv3 s5fv1 s5fv4 btwbi123di ) BGJDHJFIJKABCDFLZMDN
+    TMBEOTMFABCDFHPABCDFGQABCDFIRS $.
+
+  $( Element equivalence of a word of length 5 in a relation.  (Contributed by
+     JJ, 29-Nov-2018.) $)
+  wrd5rel10 $p |- ( ( C e. V /\ D e. W /\ E e. X ) -> ( ( <" A B C D E "> ` 3 )
+      R <. ( <" A B C D E "> ` 2 ) , ( <" A B C D E "> ` 4 ) >. <-> D R <. C ,
+      E >. ) ) $=
+    ( wcel c3 cs5 cfv c2 c4 s5fv3 s5fv2 s5fv4 btwbi123di ) CGJDHJFIJKABCDFLZMDN
+    TMCEOTMFABCDFHPABCDFGQABCDFIRS $.
+
+$( (End of Jerry James's mathbox.) $)
+$( End $[ set-mbox-jj.mm $] $)
+
 $( End $[ set-mbox.mm $] $)

@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The table records additional contributions imported on 17 December 2026.
-Each revision links to the source used for the port. The counts cover 6,869
+Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
 
@@ -53,6 +53,8 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 | Lemmas on the integers in the rational number construction (`zqalglem1`–`zqalglem3`) | Scott Fenton | 3 | [SiddharthSivasubramaniyam/set.mm · 16f2d21](https://github.com/SiddharthSivasubramaniyam/set.mm/blob/16f2d21db211659d2829bfe5dd2780840a256924/set.mm) · [CC0](https://github.com/SiddharthSivasubramaniyam/set.mm/blob/16f2d21db211659d2829bfe5dd2780840a256924/LICENSE) |
 | Surreal birthdays (`suibdayon`, `nobdbndexlem1`) | Scott Fenton | 2 | [jorge-agra/set.mm · 6f062e1](https://github.com/jorge-agra/set.mm/blob/6f062e144ef020163e3f1f5bfcb89e706ba832c7/set.mm) · [CC0](https://github.com/jorge-agra/set.mm/blob/6f062e144ef020163e3f1f5bfcb89e706ba832c7/LICENSE) |
 | Sethood of real intervals (`icc0pnfex`, `icc01ex`) | Umit Teoman Dogan | 2 | [teoumit/set.mm · 4ad5cd4](https://github.com/teoumit/set.mm/blob/4ad5cd4939aaa1a9cfe7ec8004354c18c38b0b9f/set.mm) · [CC0](https://github.com/teoumit/set.mm/blob/4ad5cd4939aaa1a9cfe7ec8004354c18c38b0b9f/LICENSE) |
+| Auxiliary results from the geometry branch, including well-ordering of nonnegative integers (`nn0wo`) | Jerry James and Norman Megill | 377 | [jamesjer/set.mm · cd33684](https://github.com/jamesjer/set.mm/blob/cd336844dc416ed16a3ea91cba272bfeaa9df7fb/set.mm) · [CC0](https://github.com/jamesjer/set.mm/blob/cd336844dc416ed16a3ea91cba272bfeaa9df7fb/set.mm#L21-L23) |
+| Logic, sets and finite words from the Tarski branch (`s5fv0`, `wrd5rel1`) | Jerry James | 175 | [jamesjer/set.mm · d73dddd](https://github.com/jamesjer/set.mm/blob/d73dddd3af70a8e382329e6953cef22803440d36/set.mm) · [CC0](https://github.com/jamesjer/set.mm/blob/d73dddd3af70a8e382329e6953cef22803440d36/set.mm#L22-L24) |
 
 ## Adaptations
 
@@ -72,3 +74,10 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 * The historical selection keeps Liné’s `domrngref` and `domfldref` once. These statements also appeared in Mazsa’s branch. Six of Mazsa’s other labels take the prefix `pm-`. His section credits the contributors whose proofs were expanded in place.
 * The `nf-` proofs use the existing set.mm interpretations. The `bspr` proofs express conjunction and disjunction using implication and negation. Neither selection imports the source language or its axioms.
 * The inaccessible-ordinal results assume the relevant ordinal is inaccessible. They do not assert that one exists. Three additional historical results (`pwtsm`, `subtsm`, `subtareqbe`) were omitted because they depend on the [Tarski–Grothendieck axiom](https://us.metamath.org/mpeuni/ax-groth.html).
+* James’s two branches share one mathbox. The port updates proof references, reorders arguments for renamed results and expands repeated helper proofs, including Wolf Lammen’s `bisym`. Only statements expressible in the existing language were imported.
+
+## Foundation check for the 1,498 proofs added after 6af3bbf
+
+This batch added only proved statements (`$p`). All existing statements, proofs and definitions were preserved. No constants or `$a` declarations were added.
+
+A separate verification run replayed the 1,498 proofs and their prerequisites in a reduced database. It replaced 28 redundant axiom references with proofs of the same statements, such as `axsep` for `ax-sep` and `ax1cn` for `ax-1cn`. All 9,451 proofs in that extract verified using the existing syntax, definitions and first-order logic, with only the [seven ZFC axioms](https://us.metamath.org/mpeuni/mmset.html#zfcaxioms) for set theory (`ax-ext`, `ax-rep`, `ax-pow`, `ax-un`, `ax-reg`, `ax-inf`, `ax-ac`). This check covers the new batch. The full inherited library also contains developments using other axioms.

@@ -609413,6 +609413,3594 @@ $)
       ( BVar ` 1 ) ) ) ) ) ) } ) ) $.
   $}
 
+  ${
+    $( The axiom addZero of PA minus, saying that zero is a right identity
+       for addition, is a member of the theory ~ df-pamn .  It is the
+       constructor addZero of IsPeanoMinusAxiom in the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnadd0 $p |- ( A.n ` ( ( ( BVar ` 0 ) +n 0n ) =n ( BVar ` 0 ) ) ) e.
+        PAmn $=
+      ( cc0 cbvar cfv czeron cpln co ceqn caln ceqthn c2 c1 ctp cltn corn cann
+      cexn cimn conen cun cmun cnltn cpr cpamn wcel fvex tpid1 elun1 ax-mp
+      elun2 df-pamn eleqtrri ) ABCZDEFULGFZHCZIUNJBCZKBCZEFULEFUOUPULEFZEFGFHCH
+      CHCZUQULUPEFGFHCHCZLZUPULMFZULUPMFZULUPGFNFUOULEFZUPGFOFPCQFHCHCDULMFZDUL
+      GFNFHCDRMFLZSZVDRULMFRULGFNFQFHCUOUPMFZVCUQMFQFHCHCHCULDTFDGFHCLZSZULRTFU
+      LGFHCUOUPTFZULTFUOUPULTFZTFGFHCHCHCVKULUPTFGFHCHCLZSZVGVDOFUOULTFZVKMFQFH
+      CHCHCUOUQTFVJVNEFGFHCHCHCULULUAFHCLZSZVGVAOFUOULMFQFHCHCHCVAUPULGFVBNFNFH
+      CHCUBZSZSZUCUNVRUDZUNVSUDUNVPUDZVTUNVMUDZWAUNVIUDZWBUNVFUDZWCUNUTUDWDUNUR
+      USUMHUEUFUNUTVEUGUHUNVFVHUGUHUNVIVLUGUHUNVMVOUGUHUNVPVQUGUHUNVRIUIUHUJUK
+      $.
+  $}
+
+  ${
+    $( The axiom addAssoc of PA minus, saying that addition is associative,
+       is a member of the theory ~ df-pamn .  It is the constructor addAssoc of
+       IsPeanoMinusAxiom in the Foundation library for Lean.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddass $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) +n ( BVar `
+        1 ) ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) +n ( ( BVar ` 1 ) +n ( BVar `
+        0 ) ) ) ) ) ) ) e. PAmn $=
+      ( c2 cbvar cfv c1 cpln co cc0 ceqn caln ceqthn czeron ctp cltn corn cann
+      cexn cimn conen cun cmun cnltn cpr cpamn wcel fvex tpid2 elun1 ax-mp
+      elun2 df-pamn eleqtrri ) ABCZDBCZEFGBCZEFULUMUNEFZEFHFICICZICZJUNKEFUNHFI
+      CZUQUOUNUMEFHFICICZLZUMUNMFZUNUMMFZUNUMHFNFULUNEFZUMHFOFPCQFICICKUNMFZKUN
+      HFNFICKRMFLZSZVDRUNMFRUNHFNFQFICULUMMFZVCUOMFQFICICICUNKTFKHFICLZSZUNRTFU
+      NHFICULUMTFZUNTFULUMUNTFZTFHFICICICVKUNUMTFHFICICLZSZVGVDOFULUNTFZVKMFQFI
+      CICICULUOTFVJVNEFHFICICICUNUNUAFICLZSZVGVAOFULUNMFQFICICICVAUMUNHFVBNFNFI
+      CICUBZSZSZUCUQVRUDZUQVSUDUQVPUDZVTUQVMUDZWAUQVIUDZWBUQVFUDZWCUQUTUDWDURUQ
+      USUPIUEUFUQUTVEUGUHUQVFVHUGUHUQVIVLUGUHUQVMVOUGUHUQVPVQUGUHUQVRJUIUHUJUK
+      $.
+  $}
+
+  ${
+    $( The axiom addComm of PA minus, saying that addition is commutative,
+       is a member of the theory ~ df-pamn .  It is the constructor addComm of
+       IsPeanoMinusAxiom in the Foundation library for Lean.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddcom $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) =n
+        ( ( BVar ` 0 ) +n ( BVar ` 1 ) ) ) ) ) e. PAmn $=
+      ( c1 cbvar cfv cc0 cpln co ceqn caln ceqthn czeron c2 ctp cltn corn cann
+      cexn cimn conen cun cmun cnltn cpr cpamn wcel fvex tpid3 elun1 ax-mp
+      elun2 df-pamn eleqtrri ) ABCZDBCZEFZUMULEFGFHCZHCZIUMJEFUMGFHCZKBCZULEFUM
+      EFURUNEFGFHCHCHCZUPLZULUMMFZUMULMFZUMULGFNFURUMEFZULGFOFPCQFHCHCJUMMFZJUM
+      GFNFHCJRMFLZSZVDRUMMFRUMGFNFQFHCURULMFZVCUNMFQFHCHCHCUMJTFJGFHCLZSZUMRTFU
+      MGFHCURULTFZUMTFURULUMTFZTFGFHCHCHCVKUMULTFGFHCHCLZSZVGVDOFURUMTFZVKMFQFH
+      CHCHCURUNTFVJVNEFGFHCHCHCUMUMUAFHCLZSZVGVAOFURUMMFQFHCHCHCVAULUMGFVBNFNFH
+      CHCUBZSZSZUCUPVRUDZUPVSUDUPVPUDZVTUPVMUDZWAUPVIUDZWBUPVFUDZWCUPUTUDWDUQUS
+      UPUOHUEUFUPUTVEUGUHUPVFVHUGUHUPVIVLUGUHUPVMVOUGUHUPVPVQUGUHUPVRIUIUHUJUK
+      $.
+  $}
+
+  ${
+    $( The axiom addEqOfLt of PA minus, saying that a smaller number is
+       completed to a larger one by adding a number not above the larger one,
+       is a member of the theory ~ df-pamn .  It is the constructor addEqOfLt
+       of IsPeanoMinusAxiom in the Foundation library for Lean.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddeq $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ->n
+        ( E.n ` ( ( ( ( BVar ` 0 ) <n ( BVar ` 1 ) ) \/n ( ( BVar ` 0 ) =n (
+        BVar ` 1 ) ) ) /\n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) =n ( BVar ` 1 ) )
+        ) ) ) ) ) e. PAmn $=
+      ( c1 cbvar cfv cc0 cltn co ceqn corn c2 cpln cann cexn cimn caln ceqthn
+      czeron ctp conen cun cmun cnltn cpr cpamn wcel fvex tpid1 elun2 ax-mp
+      elun1 df-pamn eleqtrri ) ABCZDBCZEFZUMULEFZUMULGFHFIBCZUMJFZULGFKFLCMFNCZ
+      NCZOUMPJFUMGFNCUPULJFUMJFUPULUMJFZJFGFNCNCNCUTUMULJFGFNCNCQZUSPUMEFZPUMGF
+      HFNCZPREFZQZSZVBRUMEFRUMGFHFMFNCUPULEFZUQUTEFMFNCNCNCUMPTFPGFNCQZSZUMRTFU
+      MGFNCUPULTFZUMTFUPULUMTFZTFGFNCNCNCVKUMULTFGFNCNCQZSZVGVBKFUPUMTFZVKEFMFN
+      CNCNCUPUTTFVJVNJFGFNCNCNCUMUMUAFNCQZSZVGUNKFUPUMEFMFNCNCNCUNULUMGFUOHFHFN
+      CNCUBZSZSZUCUSVRUDZUSVSUDUSVPUDZVTUSVMUDZWAUSVIUDZWBUSVFUDZWCUSVEUDWDUSVC
+      VDURNUEUFUSVEVAUGUHUSVFVHUIUHUSVIVLUIUHUSVMVOUIUHUSVPVQUIUHUSVROUGUHUJUK
+      $.
+  $}
+
+  ${
+    $( The axiom zeroLe of PA minus, saying that zero is below or equal to
+       every number, is a member of the theory ~ df-pamn .  It is the
+       constructor zeroLe of IsPeanoMinusAxiom in the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamn0le $p |- ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) \/n ( 0n =n ( BVar ` 0 )
+        ) ) ) e. PAmn $=
+      ( czeron cc0 cbvar cfv cltn co ceqn corn caln ceqthn cpln c2 c1 ctp cann
+      cexn cimn conen cun cmun cnltn cpr cpamn wcel fvex tpid2 elun2 ax-mp
+      elun1 df-pamn eleqtrri ) ABCDZEFZAULGFHFZIDZJULAKFULGFIDLCDZMCDZKFULKFUPU
+      QULKFZKFGFIDIDIDURULUQKFGFIDIDNZUQULEFZULUQEFZULUQGFHFUPULKFZUQGFOFPDQFID
+      IDZUOAREFZNZSZUMRULEFRULGFHFQFIDUPUQEFZVBUREFQFIDIDIDULATFAGFIDNZSZULRTFU
+      LGFIDUPUQTFZULTFUPUQULTFZTFGFIDIDIDVKULUQTFGFIDIDNZSZVGUMOFUPULTFZVKEFQFI
+      DIDIDUPURTFVJVNKFGFIDIDIDULULUAFIDNZSZVGUTOFUPULEFQFIDIDIDUTUQULGFVAHFHFI
+      DIDUBZSZSZUCUOVRUDZUOVSUDUOVPUDZVTUOVMUDZWAUOVIUDZWBUOVFUDZWCUOVEUDWDVCUO
+      VDUNIUEUFUOVEUSUGUHUOVFVHUIUHUOVIVLUIUHUOVMVOUIUHUOVPVQUIUHUOVRJUGUHUJUK
+      $.
+  $}
+
+  ${
+    $( The axiom zeroLtOne of PA minus, saying that zero is below one, is a
+       member of the theory ~ df-pamn .  It is the constructor zeroLtOne of
+       IsPeanoMinusAxiom in the Foundation library for Lean.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamn0lt1 $p |- ( 0n <n 1n ) e. PAmn $=
+      ( czeron conen cltn co ceqthn cc0 cbvar cfv cpln ceqn caln c2 c1 ctp corn
+      cann cexn cimn cun cmun cnltn cpr cpamn wcel ovex tpid3 elun2 ax-mp elun1
+      df-pamn eleqtrri ) ABCDZEFGHZAIDUMJDKHLGHZMGHZIDUMIDUNUOUMIDZIDJDKHKHKHUP
+      UMUOIDJDKHKHNZUOUMCDZUMUOCDZUMUOJDODUNUMIDZUOJDPDQHRDKHKHZAUMCDZAUMJDODKH
+      ZULNZSZVBBUMCDBUMJDODRDKHUNUOCDZUTUPCDRDKHKHKHUMATDAJDKHNZSZUMBTDUMJDKHUN
+      UOTDZUMTDUNUOUMTDZTDJDKHKHKHVJUMUOTDJDKHKHNZSZVFVBPDUNUMTDZVJCDRDKHKHKHUN
+      UPTDVIVMIDJDKHKHKHUMUMUADKHNZSZVFURPDUNUMCDRDKHKHKHURUOUMJDUSODODKHKHUBZS
+      ZSZUCULVQUDZULVRUDULVOUDZVSULVLUDZVTULVHUDZWAULVEUDZWBULVDUDWCVAVCULABCUE
+      UFULVDUQUGUHULVEVGUIUHULVHVKUIUHULVLVNUIUHULVOVPUIUHULVQEUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom oneLeOfZeroLt of PA minus, saying that every number above
+       zero is at least one, is a member of the theory ~ df-pamn .  It is the
+       constructor oneLeOfZeroLt of IsPeanoMinusAxiom in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamn1le $p |- ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) ->n ( ( 1n <n ( BVar ` 0
+        ) ) \/n ( 1n =n ( BVar ` 0 ) ) ) ) ) e. PAmn $=
+      ( czeron cc0 cbvar cfv cltn co conen ceqn corn cimn caln ceqthn cpln c2
+      c1 ctp cann cexn cun cmun cnltn cpr cpamn wcel fvex tpid1 elun2 ax-mp
+      elun1 df-pamn eleqtrri ) ABCDZEFZGULEFGULHFIFJFZKDZLULAMFULHFKDNCDZOCDZMF
+      ULMFUPUQULMFZMFHFKDKDKDURULUQMFHFKDKDPUQULEFZULUQEFZULUQHFIFUPULMFZUQHFQF
+      RDJFKDKDUMAULHFIFKDAGEFPSZUOUPUQEFZVAUREFJFKDKDKDZULATFAHFKDZPZSZULGTFULH
+      FKDUPUQTFZULTFUPUQULTFZTFHFKDKDKDVIULUQTFHFKDKDPZSZVCUMQFUPULTFZVIEFJFKDK
+      DKDUPURTFVHVLMFHFKDKDKDULULUAFKDPZSZVCUSQFUPULEFJFKDKDKDUSUQULHFUTIFIFKDK
+      DUBZSZSZUCUOVPUDZUOVQUDUOVNUDZVRUOVKUDZVSUOVGUDZVTUOVFUDWAUOVDVEUNKUEUFUO
+      VFVBUGUHUOVGVJUIUHUOVKVMUIUHUOVNVOUIUHUOVPLUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom addLtAdd of PA minus, saying that adding a number on the
+       right preserves the strict order, is a member of the theory ~ df-pamn .
+       It is the constructor addLtAdd of IsPeanoMinusAxiom in the Foundation
+       library for Lean.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnaddlt $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) <n ( BVar ` 1
+        ) ) ->n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) <n ( ( BVar ` 1 ) +n ( BVar
+        ` 0 ) ) ) ) ) ) ) e. PAmn $=
+      ( c2 cbvar cfv c1 cltn co cc0 cpln cimn caln ceqthn czeron ceqn ctp corn
+      cann cexn conen cun cmun cnltn cpr cpamn wcel fvex tpid2 elun2 ax-mp
+      elun1 df-pamn eleqtrri ) ABCZDBCZEFZULGBCZHFZUMUOHFZEFIFJCJCZJCZKUOLHFUOM
+      FJCULUMHFUOHFULUQHFMFJCJCJCUQUOUMHFMFJCJCNUMUOEFZUOUMEFZUOUMMFOFUPUMMFPFQ
+      CIFJCJCLUOEFZLUOMFOFJCLREFNSZVBRUOEFRUOMFOFIFJCZUSUOLTFLMFJCZNZSZUORTFUOM
+      FJCULUMTFZUOTFULUMUOTFZTFMFJCJCJCVIUOUMTFMFJCJCNZSZUNVBPFULUOTFZVIEFIFJCJ
+      CJCULUQTFVHVLHFMFJCJCJCUOUOUAFJCNZSZUNUTPFULUOEFIFJCJCJCUTUMUOMFVAOFOFJCJ
+      CUBZSZSZUCUSVPUDZUSVQUDUSVNUDZVRUSVKUDZVSUSVGUDZVTUSVFUDWAVDUSVEURJUEUFUS
+      VFVCUGUHUSVGVJUIUHUSVKVMUIUHUSVNVOUIUHUSVPKUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom mulZero of PA minus, saying that multiplication by zero
+       gives zero, is a member of the theory ~ df-pamn .  It is the constructor
+       mulZero of IsPeanoMinusAxiom in the Foundation library for Lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmul0 $p |- ( A.n ` ( ( ( BVar ` 0 ) .n 0n ) =n 0n ) ) e. PAmn $=
+      ( cc0 cbvar cfv czeron cmun co ceqn caln ceqthn cpln c2 c1 ctp cltn corn
+      cann cexn cimn conen cun cnltn cpr cpamn wcel fvex tpid3 elun2 ax-mp
+      elun1 df-pamn eleqtrri ) ABCZDEFDGFZHCZIULDJFULGFHCKBCZLBCZJFULJFUOUPULJF
+      ZJFGFHCHCHCUQULUPJFGFHCHCMUPULNFZULUPNFZULUPGFOFUOULJFZUPGFPFQCRFHCHCDULN
+      FZDULGFOFHCDSNFMTZVASULNFSULGFOFRFHCZUOUPNFZUTUQNFRFHCHCHCZUNMZTZULSEFULG
+      FHCUOUPEFZULEFUOUPULEFZEFGFHCHCHCVIULUPEFGFHCHCMZTZVDVAPFUOULEFZVINFRFHCH
+      CHCUOUQEFVHVLJFGFHCHCHCULULUAFHCMZTZVDURPFUOULNFRFHCHCHCURUPULGFUSOFOFHCH
+      CUBZTZTZUCUNVPUDZUNVQUDUNVNUDZVRUNVKUDZVSUNVGUDZVTUNVFUDWAVCVEUNUMHUEUFUN
+      VFVBUGUHUNVGVJUIUHUNVKVMUIUHUNVNVOUIUHUNVPIUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom mulOne of PA minus, saying that one is a right identity for
+       multiplication, is a member of the theory ~ df-pamn .  It is the
+       constructor mulOne of IsPeanoMinusAxiom in the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmul1 $p |- ( A.n ` ( ( ( BVar ` 0 ) .n 1n ) =n ( BVar ` 0 ) ) ) e.
+        PAmn $=
+      ( cc0 cbvar cfv conen cmun co ceqn caln ceqthn czeron cpln c2 c1 ctp cltn
+      corn cann cexn cimn cun cnltn cpr cpamn wcel fvex tpid1 elun2 ax-mp elun1
+      df-pamn eleqtrri ) ABCZDEFULGFZHCZIULJKFULGFHCLBCZMBCZKFULKFUOUPULKFZKFGF
+      HCHCHCUQULUPKFGFHCHCNUPULOFZULUPOFZULUPGFPFUOULKFZUPGFQFRCSFHCHCJULOFZJUL
+      GFPFHCJDOFNTVADULOFDULGFPFSFHCUOUPOFZUTUQOFSFHCHCHCULJEFJGFHCNTZUNUOUPEFZ
+      ULEFUOUPULEFZEFGFHCHCHCZVEULUPEFGFHCHCZNZTZVBVAQFUOULEFZVEOFSFHCHCHCUOUQE
+      FVDVJKFGFHCHCHCULULUAFHCNZTZVBURQFUOULOFSFHCHCHCURUPULGFUSPFPFHCHCUBZTZTZ
+      UCUNVNUDZUNVOUDUNVLUDZVPUNVIUDZVQUNVHUDVRUNVFVGUMHUEUFUNVHVCUGUHUNVIVKUIU
+      HUNVLVMUIUHUNVNIUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom mulAssoc of PA minus, saying that multiplication is
+       associative, is a member of the theory ~ df-pamn .  It is the
+       constructor mulAssoc of IsPeanoMinusAxiom in the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmulass $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) .n ( BVar `
+        1 ) ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) .n ( ( BVar ` 1 ) .n ( BVar `
+        0 ) ) ) ) ) ) ) e. PAmn $=
+      ( c2 cbvar cfv c1 cmun co cc0 ceqn caln ceqthn czeron cpln ctp cltn corn
+      cann cexn cimn conen cun cnltn cpr cpamn wcel fvex tpid2 elun2 ax-mp
+      elun1 df-pamn eleqtrri ) ABCZDBCZEFZGBCZEFULUMUOEFZEFHFICICZICZJUOKLFUOHF
+      ICULUMLFUOLFULUMUOLFZLFHFICICICUSUOUMLFHFICICMUMUONFZUOUMNFZUOUMHFOFULUOL
+      FZUMHFPFQCRFICICKUONFZKUOHFOFICKSNFMTVCSUONFSUOHFOFRFICULUMNFZVBUSNFRFICI
+      CICUOKEFKHFICMTZUOSEFUOHFICZURUPUOUMEFHFICICZMZTZVDVCPFULUOEFZUPNFRFICICI
+      CULUSEFUNVJLFHFICICICUOUOUAFICMZTZVDUTPFULUONFRFICICICUTUMUOHFVAOFOFICICU
+      BZTZTZUCURVNUDZURVOUDURVLUDZVPURVIUDZVQURVHUDVRVFURVGUQIUEUFURVHVEUGUHURV
+      IVKUIUHURVLVMUIUHURVNJUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom mulComm of PA minus, saying that multiplication is
+       commutative, is a member of the theory ~ df-pamn .  It is the
+       constructor mulComm of IsPeanoMinusAxiom in the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmulcom $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) =n
+        ( ( BVar ` 0 ) .n ( BVar ` 1 ) ) ) ) ) e. PAmn $=
+      ( c1 cbvar cfv cc0 cmun co ceqn caln ceqthn czeron cpln c2 ctp cltn corn
+      cann cexn cimn conen cun cnltn cpr cpamn wcel fvex tpid3 elun2 ax-mp
+      elun1 df-pamn eleqtrri ) ABCZDBCZEFZUMULEFGFHCZHCZIUMJKFUMGFHCLBCZULKFUMK
+      FUQULUMKFZKFGFHCHCHCURUMULKFGFHCHCMULUMNFZUMULNFZUMULGFOFUQUMKFZULGFPFQCR
+      FHCHCJUMNFZJUMGFOFHCJSNFMTVBSUMNFSUMGFOFRFHCUQULNFZVAURNFRFHCHCHCUMJEFJGF
+      HCMTZUMSEFUMGFHCZUQULEFZUMEFUQUNEFGFHCHCHCZUPMZTZVCVBPFUQUMEFZUNNFRFHCHCH
+      CUQUREFVFVJKFGFHCHCHCUMUMUAFHCMZTZVCUSPFUQUMNFRFHCHCHCUSULUMGFUTOFOFHCHCU
+      BZTZTZUCUPVNUDZUPVOUDUPVLUDZVPUPVIUDZVQUPVHUDVRVEVGUPUOHUEUFUPVHVDUGUHUPV
+      IVKUIUHUPVLVMUIUHUPVNIUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom mulLtMul of PA minus, saying that multiplying on the right
+       by a number above zero preserves the strict order, is a member of the
+       theory ~ df-pamn .  It is the constructor mulLtMul of IsPeanoMinusAxiom
+       in the Foundation library for Lean.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmullt $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n ( BVar `
+        1 ) ) /\n ( 0n <n ( BVar ` 0 ) ) ) ->n ( ( ( BVar ` 2 ) .n ( BVar ` 0 )
+        ) <n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) e. PAmn $=
+      ( c2 cbvar cfv c1 cltn co czeron cc0 cann cmun cimn caln ceqthn cpln ceqn
+      ctp corn cexn conen cun cnltn cpr cpamn wcel fvex tpid1 elun2 ax-mp elun1
+      df-pamn eleqtrri ) ABCZDBCZEFZGHBCZEFZIFULUOJFZUMUOJFZEFKFLCLCZLCZMUOGNFU
+      OOFLCULUMNFUONFULUMUONFZNFOFLCLCLCVAUOUMNFOFLCLCPUMUOEFZUOUMEFZUOUMOFQFUL
+      UONFZUMOFIFRCKFLCLCUPGUOOFQFLCGSEFPTUPSUOEFSUOOFQFKFLCUNVDVAEFKFLCLCLCUOG
+      JFGOFLCPTUOSJFUOOFLCULUMJFZUOJFULURJFOFLCLCLCURUOUMJFOFLCLCPTZUTULVAJFVEU
+      QNFOFLCLCLCZUOUOUAFLCZPZTZUNVBIFULUOEFKFLCLCLCVBUMUOOFVCQFQFLCLCUBZTZTZUC
+      UTVLUDZUTVMUDUTVJUDZVNUTVIUDVOUTVGVHUSLUEUFUTVIVFUGUHUTVJVKUIUHUTVLMUGUHU
+      JUK $.
+  $}
+
+  ${
+    $( The axiom distr of PA minus, saying that multiplication distributes
+       over addition from the left, is a member of the theory ~ df-pamn .  It
+       is the constructor distr of IsPeanoMinusAxiom in the Foundation library
+       for Lean.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamndistr $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) .n ( ( BVar `
+        1 ) +n ( BVar ` 0 ) ) ) =n ( ( ( BVar ` 2 ) .n ( BVar ` 1 ) ) +n ( (
+        BVar ` 2 ) .n ( BVar ` 0 ) ) ) ) ) ) ) e. PAmn $=
+      ( c2 cbvar cfv c1 cc0 cpln co cmun ceqn caln ceqthn czeron ctp cltn corn
+      cann cexn cimn conen cun cnltn cpr cpamn wcel fvex tpid2 elun2 ax-mp
+      elun1 df-pamn eleqtrri ) ABCZDBCZEBCZFGZHGULUMHGZULUNHGZFGIGJCJCZJCZKUNLF
+      GUNIGJCULUMFGUNFGULUOFGIGJCJCJCUOUNUMFGIGJCJCMUMUNNGZUNUMNGZUNUMIGOGULUNF
+      GZUMIGPGQCRGJCJCLUNNGZLUNIGOGJCLSNGMTVCSUNNGSUNIGOGRGJCULUMNGZVBUONGRGJCJ
+      CJCUNLHGLIGJCMTUNSHGUNIGJCUPUNHGULUMUNHGZHGIGJCJCJCVEUNUMHGIGJCJCMTZVDVCP
+      GUQVENGRGJCJCJCZUSUNUNUAGJCZMZTZVDUTPGULUNNGRGJCJCJCUTUMUNIGVAOGOGJCJCUBZ
+      TZTZUCUSVLUDZUSVMUDUSVJUDZVNUSVIUDVOVGUSVHURJUEUFUSVIVFUGUHUSVJVKUIUHUSVL
+      KUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom ltIrrefl of PA minus, saying that the strict order is
+       irreflexive, is a member of the theory ~ df-pamn .  It is the
+       constructor ltIrrefl of IsPeanoMinusAxiom in the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnltirr $p |- ( A.n ` ( ( BVar ` 0 ) -.<n ( BVar ` 0 ) ) ) e. PAmn $=
+      ( cc0 cbvar cfv cnltn co caln ceqthn czeron cpln ceqn c2 c1 ctp cltn corn
+      cann cexn cimn conen cun cmun cpr cpamn wcel fvex tpid3 elun2 ax-mp elun1
+      df-pamn eleqtrri ) ABCZULDEZFCZGULHIEULJEFCKBCZLBCZIEULIEUOUPULIEZIEJEFCF
+      CFCUQULUPIEJEFCFCMUPULNEZULUPNEZULUPJEOEUOULIEZUPJEPEQCREFCFCHULNEZHULJEO
+      EFCHSNEMTVASULNESULJEOEREFCUOUPNEZUTUQNEREFCFCFCULHUAEHJEFCMTULSUAEULJEFC
+      UOUPUAEZULUAEUOUPULUAEZUAEJEFCFCFCVDULUPUAEJEFCFCMTZVBVAPEUOULUAEZVDNEREF
+      CFCFCZUOUQUAEVCVFIEJEFCFCFCZUNMZTZVBURPEUOULNEREFCFCFCURUPULJEUSOEOEFCFCU
+      BZTZTZUCUNVLUDZUNVMUDUNVJUDZVNUNVIUDVOVGVHUNUMFUEUFUNVIVEUGUHUNVJVKUIUHUN
+      VLGUGUHUJUK $.
+  $}
+
+  ${
+    $( The axiom ltTrans of PA minus, saying that the strict order is
+       transitive, is a member of the theory ~ df-pamn .  It is the constructor
+       ltTrans of IsPeanoMinusAxiom in the Foundation library for Lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnlttr $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n ( BVar ` 1
+        ) ) /\n ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ) ->n ( ( BVar ` 2 ) <n ( BVar
+        ` 0 ) ) ) ) ) ) e. PAmn $=
+      ( c2 cbvar cfv c1 cltn co cc0 cann cimn caln ceqthn czeron cpln ceqn ctp
+      corn cexn conen cun cmun cnltn cpr cpamn wcel fvex prid1 elun2 ax-mp
+      df-pamn eleqtrri ) ABCZDBCZEFZULGBCZEFZHFUKUNEFIFJCJCZJCZKUNLMFUNNFJCUKUL
+      MFUNMFUKULUNMFZMFNFJCJCJCURUNULMFNFJCJCOUOUNULEFZUNULNFPFUKUNMFZULNFHFQCI
+      FJCJCLUNEFZLUNNFPFJCLREFOSVARUNEFRUNNFPFIFJCUMUTUREFIFJCJCJCUNLTFLNFJCOSU
+      NRTFUNNFJCUKULTFZUNTFUKULUNTFZTFNFJCJCJCVCUNULTFNFJCJCOSUMVAHFUKUNTFZVCEF
+      IFJCJCJCUKURTFVBVDMFNFJCJCJCUNUNUAFJCOSZUQUOULUNNFUSPFPFJCJCZUBZSZSZUCUQV
+      HUDZUQVIUDUQVGUDVJUQVFUPJUEUFUQVGVEUGUHUQVHKUGUHUIUJ $.
+  $}
+
+  ${
+    $( The axiom ltTri of PA minus, saying that the strict order is total,
+       is a member of the theory ~ df-pamn .  It is the constructor ltTri of
+       IsPeanoMinusAxiom in the Foundation library for Lean.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnlttri $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) \/n
+        ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) \/n ( ( BVar ` 0 ) <n ( BVar ` 1 ) )
+        ) ) ) ) e. PAmn $=
+      ( c1 cbvar cfv cc0 cltn co ceqn corn caln ceqthn czeron cpln c2 ctp cann
+      cexn cimn conen cun cmun cnltn cpr cpamn wcel fvex prid2 elun2 ax-mp
+      df-pamn eleqtrri ) ABCZDBCZEFZUKULGFULUKEFZHFHFICZICZJULKLFULGFICMBCZUKLF
+      ULLFUQUKULLFZLFGFICICICURULUKLFGFICICNUMUNULUKGFHFUQULLFZUKGFOFPCQFICICKU
+      LEFZKULGFHFICKREFNSUTRULEFRULGFHFQFICUQUKEFZUSUREFQFICICICULKTFKGFICNSULR
+      TFULGFICUQUKTFZULTFUQUKULTFZTFGFICICICVCULUKTFGFICICNSVAUTOFUQULTFZVCEFQF
+      ICICICUQURTFVBVDLFGFICICICULULUAFICNSZVAUMOFUQULEFQFICICICZUPUBZSZSZUCUPV
+      HUDZUPVIUDUPVGUDVJVFUPUOIUEUFUPVGVEUGUHUPVHJUGUHUIUJ $.
+  $}
+
+  ${
+    $( The equality axioms ~ df-eqthn are axioms of PA minus ~ df-pamn .
+       This is the constructor equal of IsPeanoMinusAxiom in the Foundation
+       library for Lean.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamneqss $p |- EQn C_ PAmn $=
+      ( ceqthn cc0 cbvar cfv czeron cpln co ceqn caln c2 c1 ctp cltn corn cann
+      cexn cimn conen cun cmun cnltn cpr cpamn ssun1 df-pamn sseqtrri ) AABCDZE
+      FGUGHGIDJCDZKCDZFGUGFGUHUIUGFGZFGHGIDIDIDUJUGUIFGHGIDIDLUIUGMGZUGUIMGZUGU
+      IHGNGUHUGFGZUIHGOGPDQGIDIDEUGMGZEUGHGNGIDERMGLSUNRUGMGRUGHGNGQGIDUHUIMGZU
+      MUJMGQGIDIDIDUGETGEHGIDLSUGRTGUGHGIDUHUITGZUGTGUHUIUGTGZTGHGIDIDIDUQUGUIT
+      GHGIDIDLSUOUNOGUHUGTGZUQMGQGIDIDIDUHUJTGUPURFGHGIDIDIDUGUGUAGIDLSUOUKOGUH
+      UGMGQGIDIDIDUKUIUGHGULNGNGIDIDUBSZSUCAUSUDUEUF $.
+  $}
+
+  ${
+    $( A member of PA minus ~ df-pamn is an equality axiom or one of the
+       seventeen axioms ~ pamnadd0 to ~ pamnlttri .  These are the constructors
+       of IsPeanoMinusAxiom in the Foundation library for Lean.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnel $p |- ( A e. PAmn -> ( A e. EQn \/ ( ( ( ( ( ( A = ( A.n ` ( ( (
+        BVar ` 0 ) +n 0n ) =n ( BVar ` 0 ) ) ) \/ A = ( A.n ` ( A.n ` ( A.n ` (
+        ( ( ( BVar ` 2 ) +n ( BVar ` 1 ) ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 2 )
+        +n ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) ) ) ) ) ) \/ A = ( A.n ` ( A.n ` (
+        ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 0 ) +n ( BVar ` 1 ) ) )
+        ) ) ) \/ ( A = ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ->n (
+        E.n ` ( ( ( ( BVar ` 0 ) <n ( BVar ` 1 ) ) \/n ( ( BVar ` 0 ) =n ( BVar
+        ` 1 ) ) ) /\n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) =n ( BVar ` 1 ) ) ) )
+        ) ) ) \/ A = ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) \/n ( 0n =n ( BVar ` 0 )
+        ) ) ) \/ A = ( 0n <n 1n ) ) ) \/ ( A = ( A.n ` ( ( 0n <n ( BVar ` 0 ) )
+        ->n ( ( 1n <n ( BVar ` 0 ) ) \/n ( 1n =n ( BVar ` 0 ) ) ) ) ) \/ A = (
+        A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) <n ( BVar ` 1 ) ) ->n ( ( ( BVar
+        ` 2 ) +n ( BVar ` 0 ) ) <n ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) ) ) ) ) )
+        \/ A = ( A.n ` ( ( ( BVar ` 0 ) .n 0n ) =n 0n ) ) ) ) \/ ( A = ( A.n `
+        ( ( ( BVar ` 0 ) .n 1n ) =n ( BVar ` 0 ) ) ) \/ A = ( A.n ` ( A.n ` (
+        A.n ` ( ( ( ( BVar ` 2 ) .n ( BVar ` 1 ) ) .n ( BVar ` 0 ) ) =n ( (
+        BVar ` 2 ) .n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) \/ A = ( A.n `
+        ( A.n ` ( ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 0 ) .n ( BVar
+        ` 1 ) ) ) ) ) ) ) \/ ( A = ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 )
+        <n ( BVar ` 1 ) ) /\n ( 0n <n ( BVar ` 0 ) ) ) ->n ( ( ( BVar ` 2 ) .n
+        ( BVar ` 0 ) ) <n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) \/ A = (
+        A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) .n ( ( BVar ` 1 ) +n ( BVar ` 0
+        ) ) ) =n ( ( ( BVar ` 2 ) .n ( BVar ` 1 ) ) +n ( ( BVar ` 2 ) .n ( BVar
+        ` 0 ) ) ) ) ) ) ) \/ A = ( A.n ` ( ( BVar ` 0 ) -.<n ( BVar ` 0 ) ) ) )
+        ) \/ ( A = ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n ( BVar ` 1 ) )
+        /\n ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ) ->n ( ( BVar ` 2 ) <n ( BVar ` 0
+        ) ) ) ) ) ) \/ A = ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) )
+        \/n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) \/n ( ( BVar ` 0 ) <n ( BVar ` 1
+        ) ) ) ) ) ) ) ) ) ) $=
+      ( cpamn wcel ceqthn cc0 cbvar cfv czeron cpln co ceqn caln c2 c1 ctp cltn
+      corn cann cexn cimn conen cun cmun cnltn cpr wo wceq w3o df-pamn eleq2i
+      elun bitri biimpi wb a1i cvv elex eltpg syl orbi12d bitrd elprg orbi2d
+      mpbid ) ABCZADCZAEFGZHIJVGKJLGZMFGZNFGZIJVGIJVIVJVGIJZIJKJLGLGLGZVKVGVJIJ
+      KJLGLGZOZVJVGPJZVGVJPJZVGVJKJQJVIVGIJZVJKJRJSGTJLGLGZHVGPJZHVGKJQJLGZHUAP
+      JZOZUBZVSUAVGPJUAVGKJQJTJLGZVIVJPJZVQVKPJTJLGLGLGZVGHUCJHKJLGZOZUBZVGUAUC
+      JVGKJLGZVIVJUCJZVGUCJVIVJVGUCJZUCJKJLGLGLGZWLVGVJUCJKJLGLGZOZUBZWEVSRJVIV
+      GUCJZWLPJTJLGLGLGZVIVKUCJWKWQIJKJLGLGLGZVGVGUDJLGZOZUBZWEVORJVIVGPJTJLGLG
+      LGZVOVJVGKJVPQJQJLGLGZUEZUBZCZUFZVFAVHUGAVLUGAVMUGUHZAVRUGAVTUGAWAUGUHZUF
+      ZAWDUGAWFUGAWGUGUHZUFZAWJUGAWMUGAWNUGUHZUFZAWRUGAWSUGAWTUGUHZUFZAXCUGAXDU
+      GUFZUFZUFVEXHVEADXFUBZCXHBXTAUIUJADXFUKULUMVEXGXSVFVEXGAXBCZAXECZUFZXSXGY
+      CUNVEAXBXEUKUOVEYAXQYBXRVEYAAWPCZAXACZUFZXQYAYFUNVEAWPXAUKUOVEYDXOYEXPVEY
+      DAWICZAWOCZUFZXOYDYIUNVEAWIWOUKUOVEYGXMYHXNVEYGAWCCZAWHCZUFZXMYGYLUNVEAWC
+      WHUKUOVEYJXKYKXLVEYJAVNCZAWBCZUFZXKYJYOUNVEAVNWBUKUOVEYMXIYNXJVEAUPCZYMXI
+      UNABUQZAVHVLVMUPURUSVEYPYNXJUNYQAVRVTWAUPURUSUTVAVEYPYKXLUNYQAWDWFWGUPURU
+      SUTVAVEYPYHXNUNYQAWJWMWNUPURUSUTVAVEYPYEXPUNYQAWRWSWTUPURUSUTVAVEYPYBXRUN
+      YQAXCXDUPVBUSUTVAVCVD $.
+  $}
+
+  ${
+    $( PA minus ~ df-pamn is a finite set of sentences.  This is the lemma
+       PeanoMinus.finite in the Foundation library for Lean.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnfi $p |- PAmn e. Fin $=
+      ( cpamn ceqthn cc0 cbvar cfv czeron cpln co ceqn caln c2 c1 ctp cltn corn
+      cann cexn cimn conen cun cmun cnltn cpr cfn df-pamn wcel eqthnfi tpfi
+      unfi mp2an prfi eqeltri ) ABCDEZFGHUMIHJEZKDEZLDEZGHUMGHUOUPUMGHZGHIHJEJE
+      JEZUQUMUPGHIHJEJEZMZUPUMNHZUMUPNHZUMUPIHOHUOUMGHZUPIHPHQERHJEJEZFUMNHZFUM
+      IHOHJEZFSNHZMZTZVESUMNHSUMIHOHRHJEZUOUPNHZVCUQNHRHJEJEJEZUMFUAHFIHJEZMZTZ
+      UMSUAHUMIHJEZUOUPUAHZUMUAHUOUPUMUAHZUAHIHJEJEJEZVRUMUPUAHIHJEJEZMZTZVKVEP
+      HUOUMUAHZVRNHRHJEJEJEZUOUQUAHVQWCGHIHJEJEJEZUMUMUBHJEZMZTZVKVAPHUOUMNHRHJ
+      EJEJEZVAUPUMIHVBOHOHJEJEZUCZTZTZUDUEBUDUFWLUDUFZWMUDUFUGWHUDUFZWKUDUFWNWB
+      UDUFZWGUDUFWOVOUDUFZWAUDUFWPVIUDUFZVNUDUFWQUTUDUFVHUDUFWRUNURUSUHVDVFVGUH
+      UTVHUIUJVJVLVMUHVIVNUIUJVPVSVTUHVOWAUIUJWDWEWFUHWBWGUIUJWIWJUKWHWKUIUJBWL
+      UIUJUL $.
+  $}
+
+  ${
+    $( The axiom ~ pamnadd0 of PA minus is a semiformula of level zero, that
+       is a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnadd0sf $p |- ( A.n ` ( ( ( BVar ` 0 ) +n 0n ) =n ( BVar ` 0 ) ) )
+        e. ( SForm ` 0 ) $=
+      ( cc0 cbvar cfv czeron cpln co ceqn caln csform wcel c1 caddc csterm wa
+      clt wbr 0lt1 cn0 wb 1nn0 0nn0 stermbvar mp2an mpbir stermzero ax-mp
+      stermplncl pm3.2i stermelnn0 sformeq mp3an 0p1e1 fveq2i eleqtrri sformss
+      sselii sformaln ) ABCZDEFZURGFZHCAICJZUTAKLFZICZJZUTKICZVCUTVEJZUSKMCZJZU
+      RVGJZNZVHVIVIDVGJZVHVIAKOPZQKRJZARJZVIVLSTUAAKUBUCUDZVMVKTKUEUFURDKUGUCZV
+      OUHVMUSRJZURRJZVFVJSTVHVQVPUSKUIUFVIVRVOURKUIUFUSURKUJUKUDZVBKIULUMUNVNUT
+      RJVAVDSUAVERUTKUOVSUPUTAUQUCUD $.
+  $}
+
+  ${
+    $( The axiom ~ pamnaddass of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddasssf $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) +n ( BVar
+        ` 1 ) ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) +n ( ( BVar ` 1 ) +n ( BVar
+        ` 0 ) ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c2 cbvar cfv c1 cpln co cc0 ceqn caln csform wcel caddc c3 csterm wa
+      clt wbr 2lt3 cn0 wb 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 stermplncl
+      3pos 0nn0 pm3.2i stermelnn0 ax-mp sformeq mp3an 2p1e3 fveq2i eleqtrri
+      sformss sselii sformaln 1p1e2 0p1e1 ) ABCZDBCZEFZGBCZEFZVDVEVGEFZEFZHFZIC
+      ZICZICGJCKZVMGDLFZJCZKZVMDJCZVPVMVRKZVLDDLFZJCZKZVLAJCZWAVLWCKZVKADLFZJCZ
+      KZVKMJCZWFVKWHKZVHMNCZKZVJWJKZOZWKWLVFWJKZVGWJKZWKVDWJKZVEWJKZWNWPAMPQZRM
+      SKZASKZWPWRTUAUBAMUCUDUEZWQDMPQZUFWSDSKZWQXBTUAUGDMUCUDUEZVDVEMUHUDWOGMPQ
+      ZUIWSGSKZWOXETUAUJGMUCUDUEZVFVGMUHUDZWPVIWJKZWLXAWQWOXIXDXGVEVGMUHUDVDVIM
+      UHUDZUKWSVHSKZVJSKZWIWMTUAWKXKXHVHMULUMWLXLXJVJMULUMVHVJMUNUOUEZWEMJUPUQU
+      RWTVKSKWDWGTUBWHSVKMUSXMUTVKAVAUDUEZVTAJVBUQURXCVLSKVSWBTUGWCSVLAUSXNUTVL
+      DVAUDUEZVODJVCUQURXFVMSKVNVQTUJVRSVMDUSXOUTVMGVAUDUE $.
+  $}
+
+  ${
+    $( The axiom ~ pamnaddcom of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddcomsf $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) +n ( BVar ` 0 ) )
+        =n ( ( BVar ` 0 ) +n ( BVar ` 1 ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c1 cbvar cfv cc0 cpln co ceqn caln csform wcel caddc c2 csterm wa clt
+      wbr 1lt2 cn0 wb 2nn0 1nn0 stermbvar mp2an mpbir 2pos 0nn0 stermplncl
+      pm3.2i stermelnn0 ax-mp sformeq mp3an 1p1e2 fveq2i eleqtrri sformss
+      sselii sformaln 0p1e1 ) ABCZDBCZEFZVAUTEFZGFZHCZHCDICJZVEDAKFZICZJZVEAICZ
+      VHVEVJJZVDAAKFZICZJZVDLICZVMVDVOJZVBLMCZJZVCVQJZNZVRVSUTVQJZVAVQJZVRWAALO
+      PZQLRJZARJZWAWCSTUAALUBUCUDZWBDLOPZUEWDDRJZWBWGSTUFDLUBUCUDZUTVALUGUCZWBW
+      AVSWIWFVAUTLUGUCZUHWDVBRJZVCRJZVPVTSTVRWLWJVBLUIUJVSWMWKVCLUIUJVBVCLUKULU
+      DZVLLIUMUNUOWEVDRJVKVNSUAVORVDLUPWNUQVDAURUCUDZVGAIUSUNUOWHVERJVFVISUFVJR
+      VEAUPWOUQVEDURUCUD $.
+  $}
+
+  ${
+    $( The axiom ~ pamnaddeq of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddeqsf $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) )
+        ->n ( E.n ` ( ( ( ( BVar ` 0 ) <n ( BVar ` 1 ) ) \/n ( ( BVar ` 0 ) =n
+        ( BVar ` 1 ) ) ) /\n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) =n ( BVar ` 1 )
+        ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c1 cbvar cfv cc0 cltn co ceqn corn c2 cpln cann cexn cimn caln csform
+      wcel caddc csterm wa clt wbr 1lt2 cn0 wb 2nn0 1nn0 stermbvar mp2an mpbir
+      2pos 0nn0 pm3.2i stermelnn0 ax-mp sformlt mp3an c3 3pos 3nn0 1lt3 sformeq
+      sformss sselii sformor 2lt3 stermplncl sforman 2p1e3 fveq2i eleqtrri
+      sformexn lkndimcln 1p1e2 sformaln 0p1e1 ) ABCZDBCZEFZVQVPEFZVQVPGFZHFZIBC
+      ZVQJFZVPGFZKFZLCZMFZNCZNCDOCPZWHDAQFZOCZPZWHAOCZWKWHWMPZWGAAQFZOCZPZWGIOC
+      ZWPVRWRPZWFWRPZWGWRPWSVPIRCZPZVQXAPZSZXBXCXBAITUAZUBIUCPZAUCPZXBXEUDUEUFA
+      IUGUHUIZXCDITUAZUJXFDUCPZXCXIUDUEUKDIUGUHUIZULXFVPUCPZVQUCPZWSXDUDUEXBXLX
+      HVPIUMUNXCXMXKVQIUMUNVPVQIUOUPUIWTWEIAQFZOCZPZWEUQOCZXOWEXQPZWAXQPZWDXQPZ
+      SZXSXTXSVSXQPZVTXQPZSZYBYCYBVQUQRCZPZVPYEPZSZYFYGYFDUQTUAZURUQUCPZXJYFYIU
+      DUSUKDUQUGUHUIZYGAUQTUAZUTYJXGYGYLUDUSUFAUQUGUHUIZULZYJXMXLYBYHUDUSYFXMYK
+      VQUQUMUNZYGXLYMVPUQUMUNZVQVPUQUOUPUIZYCYHYNYJXMXLYCYHUDUSYOYPVQVPUQVAUPUI
+      ZULYJVSUCPVTUCPXSYDUDUSXQUCVSUQVBZYQVCXQUCVTYSYRVCVSVTUQVDUPUIZXTWCYEPZYG
+      SZUUAYGWBYEPZYFUUAUUCIUQTUAZVEYJXFUUCUUDUDUSUEIUQUGUHUIYKWBVQUQVFUHZYMULY
+      JWCUCPZXLXTUUBUDUSUUAUUFUUEWCUQUMUNYPWCVPUQVAUPUIZULYJWAUCPWDUCPXRYAUDUSX
+      QUCWAYSYTVCXQUCWDYSUUGVCWAWDUQVGUPUIZXNUQOVHVIVJXFWEUCPWTXPUDUEXQUCWEYSUU
+      HVCWEIVKUHUIVRWFIVLUHZWOIOVMVIVJXGWGUCPWNWQUDUFWRUCWGIVBUUIVCWGAVNUHUIZWJ
+      AOVOVIVJXJWHUCPWIWLUDUKWMUCWHAVBUUJVCWHDVNUHUI $.
+  $}
+
+  ${
+    $( The axiom ~ pamn0le of PA minus is a semiformula of level zero, that
+       is a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamn0lesf $p |- ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) \/n ( 0n =n ( BVar ` 0
+        ) ) ) ) e. ( SForm ` 0 ) $=
+      ( czeron cc0 cbvar cfv cltn co ceqn corn caln csform wcel c1 caddc wa
+      csterm cn0 1nn0 stermzero ax-mp clt wbr 0lt1 wb 0nn0 stermbvar mp2an
+      mpbir pm3.2i stermelnn0 sformlt mp3an sformeq sformss sselii sformor
+      0p1e1 fveq2i eleqtrri sformaln ) ABCDZEFZAUTGFZHFZIDBJDKZVCBLMFZJDZKZVCLJ
+      DZVFVCVHKZVAVHKZVBVHKZNZVJVKVJALODZKZUTVMKZNZVNVOLPKZVNQLRSZVOBLTUAZUBVQB
+      PKZVOVSUCQUDBLUEUFUGZUHZVQAPKZUTPKZVJVPUCQVNWCVRALUISZVOWDWAUTLUISZAUTLUJ
+      UKUGZVKVPWBVQWCWDVKVPUCQWEWFAUTLULUKUGZUHVQVAPKVBPKVIVLUCQVHPVALUMZWGUNVH
+      PVBWIWHUNVAVBLUOUKUGZVELJUPUQURVTVCPKVDVGUCUDVHPVCWIWJUNVCBUSUFUG $.
+  $}
+
+  ${
+    $( The axiom ~ pamn0lt1 of PA minus is a semiformula of level zero, that
+       is a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamn0lt1sf $p |- ( 0n <n 1n ) e. ( SForm ` 0 ) $=
+      ( czeron conen cltn co cc0 csform cfv wcel csterm wa cn0 0nn0 stermzero
+      ax-mp stermone pm3.2i wb stermelnn0 sformlt mp3an mpbir ) ABCDEFGHZAEIGZH
+      ZBUCHZJZUDUEEKHZUDLEMNZUGUELEONZPUGAKHZBKHZUBUFQLUDUJUHAERNUEUKUIBERNABES
+      TUA $.
+  $}
+
+  ${
+    $( The axiom ~ pamn1le of PA minus is a semiformula of level zero, that
+       is a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamn1lesf $p |- ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) ->n ( ( 1n <n ( BVar `
+        0 ) ) \/n ( 1n =n ( BVar ` 0 ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( czeron cc0 cbvar cfv cltn co conen ceqn corn cimn caln csform wcel c1
+      caddc csterm wa cn0 1nn0 stermzero ax-mp clt wbr 0lt1 wb 0nn0 stermbvar
+      mp2an mpbir pm3.2i stermelnn0 sformlt mp3an stermone sformeq sformss
+      sselii sformor lkndimcln 0p1e1 fveq2i eleqtrri sformaln ) ABCDZEFZGVDEFZG
+      VDHFZIFZJFZKDBLDMZVIBNOFZLDZMZVINLDZVLVEVNMZVHVNMZVIVNMVOANPDZMZVDVQMZQZV
+      RVSNRMZVRSNTUAZVSBNUBUCZUDWABRMZVSWCUESUFBNUGUHUIZUJWAARMZVDRMZVOVTUESVRW
+      FWBANUKUAVSWGWEVDNUKUAZAVDNULUMUIVPVFVNMZVGVNMZQZWIWJWIGVQMZVSQZWLVSWAWLS
+      NUNUAZWEUJZWAGRMZWGWIWMUESWLWPWNGNUKUAZWHGVDNULUMUIZWJWMWOWAWPWGWJWMUESWQ
+      WHGVDNUOUMUIZUJWAVFRMVGRMVPWKUESVNRVFNUPZWRUQVNRVGWTWSUQVFVGNURUMUIVEVHNU
+      SUHZVKNLUTVAVBWDVIRMVJVMUEUFVNRVIWTXAUQVIBVCUHUI $.
+  $}
+
+  ${
+    $( The axiom ~ pamnaddlt of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddltsf $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) <n ( BVar `
+        1 ) ) ->n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) <n ( ( BVar ` 1 ) +n (
+        BVar ` 0 ) ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c2 cbvar cfv c1 cltn co cc0 cpln cimn caln csform wcel caddc c3 csterm
+      wa clt wbr 2lt3 cn0 wb 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 pm3.2i
+      stermelnn0 ax-mp sformlt mp3an 3pos 0nn0 stermplncl lkndimcln 2p1e3
+      fveq2i eleqtrri sformss sselii sformaln 1p1e2 0p1e1 ) ABCZDBCZEFZVFGBCZHF
+      ZVGVIHFZEFZIFZJCZJCZJCGKCLZVOGDMFZKCZLZVODKCZVRVOVTLZVNDDMFZKCZLZVNAKCZWC
+      VNWELZVMADMFZKCZLZVMNKCZWHVHWJLZVLWJLZVMWJLWKVFNOCZLZVGWMLZPZWNWOWNANQRZS
+      NTLZATLZWNWQUAUBUCANUDUEUFZWODNQRZUGWRDTLZWOXAUAUBUHDNUDUEUFZUIWRVFTLZVGT
+      LZWKWPUAUBWNXDWTVFNUJUKWOXEXCVGNUJUKVFVGNULUMUFWLVJWMLZVKWMLZPZXFXGWNVIWM
+      LZXFWTXIGNQRZUNWRGTLZXIXJUAUBUOGNUDUEUFZVFVINUPUEZWOXIXGXCXLVGVINUPUEZUIW
+      RVJTLZVKTLZWLXHUAUBXFXOXMVJNUJUKXGXPXNVKNUJUKVJVKNULUMUFVHVLNUQUEZWGNKURU
+      SUTWSVMTLWFWIUAUCWJTVMNVAXQVBVMAVCUEUFZWBAKVDUSUTXBVNTLWAWDUAUHWETVNAVAXR
+      VBVNDVCUEUFZVQDKVEUSUTXKVOTLVPVSUAUOVTTVODVAXSVBVOGVCUEUF $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmul0 of PA minus is a semiformula of level zero, that
+       is a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmul0sf $p |- ( A.n ` ( ( ( BVar ` 0 ) .n 0n ) =n 0n ) ) e. ( SForm
+        ` 0 ) $=
+      ( cc0 cbvar cfv czeron cmun co ceqn caln csform wcel c1 caddc csterm wa
+      clt wbr 0lt1 cn0 wb 1nn0 0nn0 stermbvar mp2an mpbir stermzero ax-mp
+      stermmuncl pm3.2i stermelnn0 sformeq mp3an 0p1e1 fveq2i eleqtrri sformss
+      sselii sformaln ) ABCZDEFZDGFZHCAICJZUTAKLFZICZJZUTKICZVCUTVEJZUSKMCZJZDV
+      GJZNZVHVIURVGJZVIVHVKAKOPZQKRJZARJZVKVLSTUAAKUBUCUDVMVITKUEUFZURDKUGUCZVO
+      UHVMUSRJZDRJZVFVJSTVHVQVPUSKUIUFVIVRVODKUIUFUSDKUJUKUDZVBKIULUMUNVNUTRJVA
+      VDSUAVERUTKUOVSUPUTAUQUCUD $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmul1 of PA minus is a semiformula of level zero, that
+       is a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmul1sf $p |- ( A.n ` ( ( ( BVar ` 0 ) .n 1n ) =n ( BVar ` 0 ) ) )
+        e. ( SForm ` 0 ) $=
+      ( cc0 cbvar cfv conen cmun co ceqn caln csform wcel c1 caddc csterm wa
+      clt wbr 0lt1 cn0 wb 1nn0 0nn0 stermbvar mp2an mpbir stermone ax-mp
+      stermmuncl pm3.2i stermelnn0 sformeq mp3an 0p1e1 fveq2i eleqtrri sformss
+      sselii sformaln ) ABCZDEFZURGFZHCAICJZUTAKLFZICZJZUTKICZVCUTVEJZUSKMCZJZU
+      RVGJZNZVHVIVIDVGJZVHVIAKOPZQKRJZARJZVIVLSTUAAKUBUCUDZVMVKTKUEUFURDKUGUCZV
+      OUHVMUSRJZURRJZVFVJSTVHVQVPUSKUIUFVIVRVOURKUIUFUSURKUJUKUDZVBKIULUMUNVNUT
+      RJVAVDSUAVERUTKUOVSUPUTAUQUCUD $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmulass of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmulasssf $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) .n ( BVar
+        ` 1 ) ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) .n ( ( BVar ` 1 ) .n ( BVar
+        ` 0 ) ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c2 cbvar cfv c1 cmun co cc0 ceqn caln csform wcel caddc c3 csterm wa
+      clt wbr 2lt3 cn0 wb 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 stermmuncl
+      3pos 0nn0 pm3.2i stermelnn0 ax-mp sformeq mp3an 2p1e3 fveq2i eleqtrri
+      sformss sselii sformaln 1p1e2 0p1e1 ) ABCZDBCZEFZGBCZEFZVDVEVGEFZEFZHFZIC
+      ZICZICGJCKZVMGDLFZJCZKZVMDJCZVPVMVRKZVLDDLFZJCZKZVLAJCZWAVLWCKZVKADLFZJCZ
+      KZVKMJCZWFVKWHKZVHMNCZKZVJWJKZOZWKWLVFWJKZVGWJKZWKVDWJKZVEWJKZWNWPAMPQZRM
+      SKZASKZWPWRTUAUBAMUCUDUEZWQDMPQZUFWSDSKZWQXBTUAUGDMUCUDUEZVDVEMUHUDWOGMPQ
+      ZUIWSGSKZWOXETUAUJGMUCUDUEZVFVGMUHUDZWPVIWJKZWLXAWQWOXIXDXGVEVGMUHUDVDVIM
+      UHUDZUKWSVHSKZVJSKZWIWMTUAWKXKXHVHMULUMWLXLXJVJMULUMVHVJMUNUOUEZWEMJUPUQU
+      RWTVKSKWDWGTUBWHSVKMUSXMUTVKAVAUDUEZVTAJVBUQURXCVLSKVSWBTUGWCSVLAUSXNUTVL
+      DVAUDUEZVODJVCUQURXFVMSKVNVQTUJVRSVMDUSXOUTVMGVAUDUE $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmulcom of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmulcomsf $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) .n ( BVar ` 0 ) )
+        =n ( ( BVar ` 0 ) .n ( BVar ` 1 ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c1 cbvar cfv cc0 cmun co ceqn caln csform wcel caddc c2 csterm wa clt
+      wbr 1lt2 cn0 wb 2nn0 1nn0 stermbvar mp2an mpbir 2pos 0nn0 stermmuncl
+      pm3.2i stermelnn0 ax-mp sformeq mp3an 1p1e2 fveq2i eleqtrri sformss
+      sselii sformaln 0p1e1 ) ABCZDBCZEFZVAUTEFZGFZHCZHCDICJZVEDAKFZICZJZVEAICZ
+      VHVEVJJZVDAAKFZICZJZVDLICZVMVDVOJZVBLMCZJZVCVQJZNZVRVSUTVQJZVAVQJZVRWAALO
+      PZQLRJZARJZWAWCSTUAALUBUCUDZWBDLOPZUEWDDRJZWBWGSTUFDLUBUCUDZUTVALUGUCZWBW
+      AVSWIWFVAUTLUGUCZUHWDVBRJZVCRJZVPVTSTVRWLWJVBLUIUJVSWMWKVCLUIUJVBVCLUKULU
+      DZVLLIUMUNUOWEVDRJVKVNSUAVORVDLUPWNUQVDAURUCUDZVGAIUSUNUOWHVERJVFVISUFVJR
+      VEAUPWOUQVEDURUCUD $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmullt of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmulltsf $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n ( BVar
+        ` 1 ) ) /\n ( 0n <n ( BVar ` 0 ) ) ) ->n ( ( ( BVar ` 2 ) .n ( BVar ` 0
+        ) ) <n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c2 cbvar cfv c1 cltn co czeron cc0 cann cmun cimn caln csform wcel
+      caddc c3 wa csterm clt wbr 2lt3 cn0 wb 3nn0 2nn0 stermbvar mp2an mpbir
+      1lt3 1nn0 pm3.2i stermelnn0 ax-mp sformlt mp3an stermzero 3pos 0nn0
+      sformss sselii sforman stermmuncl lkndimcln 2p1e3 fveq2i eleqtrri
+      sformaln 1p1e2 0p1e1 ) ABCZDBCZEFZGHBCZEFZIFZVJVMJFZVKVMJFZEFZKFZLCZLCZLC
+      HMCNZWAHDOFZMCZNZWADMCZWDWAWFNZVTDDOFZMCZNZVTAMCZWIVTWKNZVSADOFZMCZNZVSPM
+      CZWNVOWPNZVRWPNZVSWPNWQVLWPNZVNWPNZQZWSWTWSVJPRCZNZVKXBNZQZXCXDXCAPSTZUAP
+      UBNZAUBNZXCXFUCUDUEAPUFUGUHZXDDPSTZUIXGDUBNZXDXJUCUDUJDPUFUGUHZUKXGVJUBNZ
+      VKUBNZWSXEUCUDXCXMXIVJPULUMXDXNXLVKPULUMVJVKPUNUOUHZWTGXBNZVMXBNZQZXPXQXG
+      XPUDPUPUMZXQHPSTZUQXGHUBNZXQXTUCUDURHPUFUGUHZUKXGGUBNZVMUBNZWTXRUCUDXPYCX
+      SGPULUMXQYDYBVMPULUMGVMPUNUOUHZUKXGVLUBNVNUBNWQXAUCUDWPUBVLPUSZXOUTWPUBVN
+      YFYEUTVLVNPVAUOUHWRVPXBNZVQXBNZQZYGYHXCXQYGXIYBVJVMPVBUGZXDXQYHXLYBVKVMPV
+      BUGZUKXGVPUBNZVQUBNZWRYIUCUDYGYLYJVPPULUMYHYMYKVQPULUMVPVQPUNUOUHVOVRPVCU
+      GZWMPMVDVEVFXHVSUBNWLWOUCUEWPUBVSYFYNUTVSAVGUGUHZWHAMVHVEVFXKVTUBNWGWJUCU
+      JWKUBVTAUSYOUTVTDVGUGUHZWCDMVIVEVFYAWAUBNWBWEUCURWFUBWADUSYPUTWAHVGUGUH
+      $.
+  $}
+
+  ${
+    $( The axiom ~ pamndistr of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamndistrsf $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) .n ( ( BVar
+        ` 1 ) +n ( BVar ` 0 ) ) ) =n ( ( ( BVar ` 2 ) .n ( BVar ` 1 ) ) +n ( (
+        BVar ` 2 ) .n ( BVar ` 0 ) ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c2 cbvar cfv c1 cc0 cpln co cmun ceqn caln csform wcel caddc c3 csterm
+      wa clt wbr 2lt3 cn0 wb 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 3pos
+      0nn0 stermplncl stermmuncl pm3.2i stermelnn0 ax-mp sformeq mp3an 2p1e3
+      fveq2i eleqtrri sformss sselii sformaln 1p1e2 0p1e1 ) ABCZDBCZEBCZFGZHGZV
+      FVGHGZVFVHHGZFGZIGZJCZJCZJCEKCLZVPEDMGZKCZLZVPDKCZVSVPWALZVODDMGZKCZLZVOA
+      KCZWDVOWFLZVNADMGZKCZLZVNNKCZWIVNWKLZVJNOCZLZVMWMLZPZWNWOVFWMLZVIWMLZWNWQ
+      ANQRZSNTLZATLZWQWSUAUBUCANUDUEUFZVGWMLZVHWMLZWRXCDNQRZUGWTDTLZXCXEUAUBUHD
+      NUDUEUFZXDENQRZUIWTETLZXDXHUAUBUJENUDUEUFZVGVHNUKUEVFVINULUEZVKWMLZVLWMLZ
+      WOWQXCXLXBXGVFVGNULUEWQXDXMXBXJVFVHNULUEVKVLNUKUEZUMWTVJTLZVMTLZWLWPUAUBW
+      NXOXKVJNUNUOWOXPXNVMNUNUOVJVMNUPUQUFZWHNKURUSUTXAVNTLWGWJUAUCWKTVNNVAXQVB
+      VNAVCUEUFZWCAKVDUSUTXFVOTLWBWEUAUHWFTVOAVAXRVBVODVCUEUFZVRDKVEUSUTXIVPTLV
+      QVTUAUJWATVPDVAXSVBVPEVCUEUF $.
+  $}
+
+  ${
+    $( The axiom ~ pamnltirr of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnltirrsf $p |- ( A.n ` ( ( BVar ` 0 ) -.<n ( BVar ` 0 ) ) ) e. (
+        SForm ` 0 ) $=
+      ( cc0 cbvar cfv cnltn co caln csform wcel c1 caddc csterm wa clt wbr 0lt1
+      cn0 wb 1nn0 0nn0 stermbvar mp2an mpbir pm3.2i stermelnn0 ax-mp sformnlt
+      mp3an 0p1e1 fveq2i eleqtrri sformss sselii sformaln ) ABCZUNDEZFCAGCHZUOA
+      IJEZGCZHZUOIGCZURUOUTHZUNIKCHZVBLZVBVBVBAIMNZOIPHZAPHZVBVDQRSAITUAUBZVGUC
+      VEUNPHZVHVAVCQRVBVHVGUNIUDUEZVIUNUNIUFUGUBZUQIGUHUIUJVFUOPHUPUSQSUTPUOIUK
+      VJULUOAUMUAUB $.
+  $}
+
+  ${
+    $( The axiom ~ pamnlttr of PA minus is a semiformula of level zero, that
+       is a formula with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnlttrsf $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n ( BVar `
+        1 ) ) /\n ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ) ->n ( ( BVar ` 2 ) <n (
+        BVar ` 0 ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c2 cbvar cfv c1 cltn co cc0 cann cimn caln csform wcel caddc c3 wa
+      csterm clt wbr 2lt3 cn0 wb 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0
+      pm3.2i stermelnn0 ax-mp sformlt mp3an 3pos 0nn0 sformss sselii sforman
+      lkndimcln 2p1e3 fveq2i eleqtrri sformaln 1p1e2 0p1e1 ) ABCZDBCZEFZVGGBCZE
+      FZHFZVFVIEFZIFZJCZJCZJCGKCLZVOGDMFZKCZLZVODKCZVRVOVTLZVNDDMFZKCZLZVNAKCZW
+      CVNWELZVMADMFZKCZLZVMNKCZWHVKWJLZVLWJLZVMWJLWKVHWJLZVJWJLZOZWMWNWMVFNPCZL
+      ZVGWPLZOZWQWRWQANQRZSNTLZATLZWQWTUAUBUCANUDUEUFZWRDNQRZUGXADTLZWRXDUAUBUH
+      DNUDUEUFZUIXAVFTLZVGTLZWMWSUAUBWQXGXCVFNUJUKZWRXHXFVGNUJUKZVFVGNULUMUFZWN
+      WRVIWPLZOZWRXLXFXLGNQRZUNXAGTLZXLXNUAUBUOGNUDUEUFZUIXAXHVITLZWNXMUAUBXJXL
+      XQXPVINUJUKZVGVINULUMUFZUIXAVHTLVJTLWKWOUAUBWJTVHNUPZXKUQWJTVJXTXSUQVHVJN
+      URUMUFWLWQXLOZWQXLXCXPUIXAXGXQWLYAUAUBXIXRVFVINULUMUFVKVLNUSUEZWGNKUTVAVB
+      XBVMTLWFWIUAUCWJTVMXTYBUQVMAVCUEUFZWBAKVDVAVBXEVNTLWAWDUAUHWETVNAUPYCUQVN
+      DVCUEUFZVQDKVEVAVBXOVOTLVPVSUAUOVTTVODUPYDUQVOGVCUEUF $.
+  $}
+
+  ${
+    $( The axiom ~ pamnlttri of PA minus is a semiformula of level zero,
+       that is a formula with no free bound variable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnlttrisf $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) )
+        \/n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) \/n ( ( BVar ` 0 ) <n ( BVar ` 1
+        ) ) ) ) ) ) e. ( SForm ` 0 ) $=
+      ( c1 cbvar cfv cc0 cltn co ceqn corn caln csform wcel caddc c2 wa csterm
+      clt wbr 1lt2 cn0 wb 2nn0 1nn0 stermbvar mp2an mpbir 2pos 0nn0 pm3.2i
+      stermelnn0 ax-mp sformlt mp3an sformeq sformss sselii sformor 1p1e2
+      fveq2i eleqtrri sformaln 0p1e1 ) ABCZDBCZEFZVBVCGFZVCVBEFZHFZHFZICZICDJCK
+      ZVIDALFZJCZKZVIAJCZVLVIVNKZVHAALFZJCZKZVHMJCZVQVHVSKZVDVSKZVGVSKZNZWAWBWA
+      VBMOCZKZVCWDKZNZWEWFWEAMPQZRMSKZASKZWEWHTUAUBAMUCUDUEZWFDMPQZUFWIDSKZWFWL
+      TUAUGDMUCUDUEZUHZWIVBSKZVCSKZWAWGTUAWEWPWKVBMUIUJZWFWQWNVCMUIUJZVBVCMUKUL
+      UEZWBVEVSKZVFVSKZNZXAXBXAWGWOWIWPWQXAWGTUAWRWSVBVCMUMULUEZXBWFWENZWFWEWNW
+      KUHWIWQWPXBXETUAWSWRVCVBMUKULUEZUHWIVESKVFSKWBXCTUAVSSVEMUNZXDUOVSSVFXGXF
+      UOVEVFMUPULUEZUHWIVDSKVGSKVTWCTUAVSSVDXGWTUOVSSVGXGXHUOVDVGMUPULUEZVPMJUQ
+      URUSWJVHSKVOVRTUBVSSVHXGXIUOVHAUTUDUEZVKAJVAURUSWMVISKVJVMTUGVNSVIAUNXJUO
+      VIDUTUDUE $.
+  $}
+
+  ${
+    $( The axioms of PA minus ~ df-pamn are semiformulas of level zero, that
+       is formulas with no free bound variable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnss $p |- PAmn C_ ( SForm ` 0 ) $=
+      ( cpamn ceqthn cc0 cbvar cfv czeron cpln co ceqn caln c2 c1 ctp cltn corn
+      cann cexn cimn conen cun cmun cnltn cpr csform df-pamn eqthnss wcel wss
+      pamnadd0sf pamnaddasssf pamnaddcomsf tpssi mp3an pamnaddeqsf pamn0lesf
+      pamn0lt1sf unssi pamn1lesf pamnaddltsf pamnmul0sf pamnmul1sf pamnmulasssf
+      pamnmulcomsf pamnmulltsf pamndistrsf pamnltirrsf pamnlttrsf pamnlttrisf
+      prssi mp2an eqsstri ) ABCDEZFGHVLIHJEZKDEZLDEZGHVLGHVNVOVLGHZGHIHJEJEJEZV
+      PVLVOGHIHJEJEZMZVOVLNHZVLVONHZVLVOIHOHVNVLGHZVOIHPHQERHJEJEZFVLNHZFVLIHOH
+      JEZFSNHZMZTZWDSVLNHSVLIHOHRHJEZVNVONHZWBVPNHRHJEJEJEZVLFUAHFIHJEZMZTZVLSU
+      AHVLIHJEZVNVOUAHZVLUAHVNVOVLUAHZUAHIHJEJEJEZWQVLVOUAHIHJEJEZMZTZWJWDPHVNV
+      LUAHZWQNHRHJEJEJEZVNVPUAHWPXBGHIHJEJEJEZVLVLUBHJEZMZTZWJVTPHVNVLNHRHJEJEJ
+      EZVTVOVLIHWAOHOHJEJEZUCZTZTCUDEZUEBXKXLUFXGXJXLXAXFXLWNWTXLWHWMXLVSWGXLVM
+      XLUGVQXLUGVRXLUGVSXLUHUIUJUKVMVQVRXLULUMWCXLUGWEXLUGWFXLUGWGXLUHUNUOUPWCW
+      EWFXLULUMUQWIXLUGWKXLUGWLXLUGWMXLUHURUSUTWIWKWLXLULUMUQWOXLUGWRXLUGWSXLUG
+      WTXLUHVAVBVCWOWRWSXLULUMUQXCXLUGXDXLUGXEXLUGXFXLUHVDVEVFXCXDXEXLULUMUQXHX
+      LUGXIXLUGXJXLUHVGVHXHXIXLVIVJUQUQVK $.
+  $}
+
+  ${
+    $( The axiom ~ pamnadd0 of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnadd0st $p |- ( A.n ` ( ( ( BVar ` 0 ) +n 0n ) =n ( BVar ` 0 ) ) )
+        e. Sentn $=
+      ( cc0 cbvar cfv czeron cpln co ceqn caln csentn wcel csform cfsh wceq wa
+      pamnadd0sf wtru cn0 0nn0 a1i tcbvarcl syl tczeronn0 tcplncl syl2anc
+      fceqnn0 ctsh jca tshpln tshbvar tshzero oveq12d eqtrd eqeltrd fsheq fshal
+      fveq2d mptru pm3.2i rznsentel mpbir ) ABCZDEFZVAGFZHCZIJVDAKCJZVDLCZVDMZN
+      VEVGOVGPVFVCLCZHCZVDPVCQJZVHQJVFVIMPVBQJZVAQJZVJPVLDQJZVKPAQJZVLVNPRSZATU
+      AZVMPUBSZVADUCUDZVPVBVAUEUDZPVHVCQPVHVBUFCZVAUFCZGFZVCPVKVLNZVTQJZWAQJZNZ
+      NVHWBMPWCWFPVKVLVRVPUGPWDWEPVTVBQPVTWADUFCZEFZVBPVLVMVTWHMVPVQVADUHUDPWAV
+      AWGDEPVNWAVAMVOAUIUAZWGDMPUJSUKULZVRUMPWAVAQWIVPUMUGUGVBVAUNUAPVTVBWAVAGW
+      JWIUKULZVSUMVCUOUDPVHVCHWKUPULUQURVDUSUT $.
+  $}
+
+  ${
+    $( The axiom ~ pamnaddass of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddassst $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) +n ( BVar
+        ` 1 ) ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) +n ( ( BVar ` 1 ) +n ( BVar
+        ` 0 ) ) ) ) ) ) ) e. Sentn $=
+      ( c2 cbvar cfv c1 cpln co cc0 ceqn caln csentn wcel csform cfsh wceq wa
+      pamnaddasssf wtru cn0 2nn0 a1i tcbvarcl syl 1nn0 tcplncl syl2anc 0nn0
+      fceqnn0 fcalnn0 ctsh jca tshpln tshbvar oveq12d eqtrd eqeltrd fsheq fshal
+      fveq2d mptru pm3.2i rznsentel mpbir ) ABCZDBCZEFZGBCZEFZVCVDVFEFZEFZHFZIC
+      ZICZICZJKVMGLCKZVMMCZVMNZOVNVPPVPQVOVLMCZICZVMQVLRKZVQRKVOVRNQVKRKZVSQVJR
+      KZVTQVGRKZVIRKZWAQVERKZVFRKZWBQVCRKZVDRKZWDQARKZWFWHQSTZAUAUBZQDRKZWGWKQU
+      CTZDUAUBZVCVDUDUEZQGRKZWEWOQUFTZGUAUBZVEVFUDUEZQWFVHRKZWCWJQWGWEWSWMWQVDV
+      FUDUEZVCVHUDUEZVGVIUGUEZVJUHUBZVKUHUBZQVQVLRQVQVKMCZICZVLQVTXERKVQXFNXCQX
+      EVKRQXEVJMCZICZVKQWAXGRKXEXHNXBQXGVJRQXGVGUICZVIUICZHFZVJQWBWCOZXIRKZXJRK
+      ZOZOXGXKNQXLXOQWBWCWRXAUJQXMXNQXIVGRQXIVEUICZVFUICZEFZVGQWDWEXIXRNWNWQVEV
+      FUKUEQXPVEXQVFEQXPVCUICZVDUICZEFZVEQWFWGXPYANWJWMVCVDUKUEQXSVCXTVDEQWHXSV
+      CNWIAULUBZQWKXTVDNWLDULUBZUMUNQWOXQVFNWPGULUBZUMUNZWRUOQXJVIRQXJXSVHUICZE
+      FZVIQWFWSXJYGNWJWTVCVHUKUEQXSVCYFVHEYBQYFXTXQEFZVHQWGWEYFYHNWMWQVDVFUKUEQ
+      XTVDXQVFEYCYDUMUNUMUNZXAUOUJUJVGVIUPUBQXIVGXJVIHYEYIUMUNZXBUOVJUQUEQXGVJI
+      YJURUNZXCUOVKUQUEQXEVKIYKURUNZXDUOVLUQUEQVQVLIYLURUNUSUTVMVAVB $.
+  $}
+
+  ${
+    $( The axiom ~ pamnaddcom of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddcomst $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) +n ( BVar ` 0 ) )
+        =n ( ( BVar ` 0 ) +n ( BVar ` 1 ) ) ) ) ) e. Sentn $=
+      ( c1 cbvar cfv cc0 cpln co ceqn caln csentn wcel csform cfsh wceq wa
+      pamnaddcomsf wtru cn0 1nn0 a1i tcbvarcl syl 0nn0 tcplncl syl2anc fceqnn0
+      fcalnn0 ctsh jca tshpln tshbvar oveq12d eqtrd eqeltrd fsheq fshal fveq2d
+      mptru pm3.2i rznsentel mpbir ) ABCZDBCZEFZVBVAEFZGFZHCZHCZIJVGDKCJZVGLCZV
+      GMZNVHVJOVJPVIVFLCZHCZVGPVFQJZVKQJVIVLMPVEQJZVMPVCQJZVDQJZVNPVAQJZVBQJZVO
+      PAQJZVQVSPRSZATUAZPDQJZVRWBPUBSZDTUAZVAVBUCUDZPVRVQVPWDWAVBVAUCUDZVCVDUEU
+      DZVEUFUAZPVKVFQPVKVELCZHCZVFPVNWIQJVKWJMWGPWIVEQPWIVCUGCZVDUGCZGFZVEPVOVP
+      NZWKQJZWLQJZNZNWIWMMPWNWQPVOVPWEWFUHPWOWPPWKVCQPWKVAUGCZVBUGCZEFZVCPVQVRW
+      KWTMWAWDVAVBUIUDPWRVAWSVBEPVSWRVAMVTAUJUAZPWBWSVBMWCDUJUAZUKULZWEUMPWLVDQ
+      PWLWSWREFZVDPVRVQWLXDMWDWAVBVAUIUDPWSVBWRVAEXBXAUKULZWFUMUHUHVCVDUNUAPWKV
+      CWLVDGXCXEUKULZWGUMVEUOUDPWIVEHXFUPULZWHUMVFUOUDPVKVFHXGUPULUQURVGUSUT $.
+  $}
+
+  ${
+    $( The axiom ~ pamnaddeq of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddeqst $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) )
+        ->n ( E.n ` ( ( ( ( BVar ` 0 ) <n ( BVar ` 1 ) ) \/n ( ( BVar ` 0 ) =n
+        ( BVar ` 1 ) ) ) /\n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) =n ( BVar ` 1 )
+        ) ) ) ) ) ) e. Sentn $=
+      ( c1 cbvar cfv cc0 cltn co ceqn corn c2 cpln cann cexn cimn caln csentn
+      wcel csform cfsh wceq wa pamnaddeqsf wtru cn0 cfneg 1nn0 a1i tcbvarcl syl
+      0nn0 fcltnn0 syl2anc fceqnn0 fcornn0 2nn0 tcplncl fcannn0 fcexnn0 cnltn
+      fneglt fcnltnn0 eqeltrd rznimnn0 syl3anc fcalnn0 w3a 3jca fveq2d ctsh jca
+      tshbvar fshnlt oveq12d eqtrd eqtr4d fshlt fsheq fshor tshpln fshan fshex
+      rznfshim fshal mptru pm3.2i rznsentel mpbir ) ABCZDBCZEFZWHWGEFZWHWGGFZHF
+      ZIBCZWHJFZWGGFZKFZLCZMFZNCZNCZOPWTDQCPZWTRCZWTSZTXAXCUAXCUBXBWSRCZNCZWTUB
+      WSUCPZXDUCPXBXESUBWRUCPZXFUBWIUCPZWQUCPZWIUDCZUCPZXGUBWGUCPZWHUCPZXHUBAUC
+      PZXLXNUBUEUFZAUGUHZUBDUCPZXMXQUBUIUFZDUGUHZWGWHUJUKZUBWPUCPZXIUBWLUCPZWOU
+      CPZYAUBWJUCPZWKUCPZYBUBXMXLYDXSXPWHWGUJUKZUBXMXLYEXSXPWHWGULUKZWJWKUMUKZU
+      BWNUCPZXLYCUBWMUCPZXMYIUBIUCPZYJYKUBUNUFZIUGUHZXSWMWHUOUKZXPWNWGULUKZWLWO
+      UPUKZWPUQUHZUBXJWGWHURFZUCUBXLXMXJYRSXPXSWGWHUSUKZUBXLXMYRUCPXPXSWGWHUTUK
+      VAZWIWQVBVCZWRVDUHZUBXDWSUCUBXDWRRCZNCZWSUBXGUUCUCPXDUUDSUUAUBUUCWRUCUBXH
+      XIXKVEZXJRCZXJSZWQRCZWQSZTZTUUCWRSUBUUEUUJUBXHXIXKXTYQYTVFUBUUGUUIUBUUFYR
+      XJUBUUFYRRCZYRUBXJYRRYSVGUBUUKWGVHCZWHVHCZURFZYRUBXLXMTZUULUCPZUUMUCPZTZT
+      UUKUUNSUBUUOUURUBXLXMXPXSVIUBUUPUUQUBUULWGUCUBXNUULWGSXOAVJUHZXPVAZUBUUMW
+      HUCUBXQUUMWHSXRDVJUHZXSVAZVIVIWGWHVKUHUBUULWGUUMWHURUUSUVAVLVMVMYSVNUBUUH
+      WPRCZLCZWQUBYAUVCUCPUUHUVDSYPUBUVCWPUCUBUVCWLRCZWORCZKFZWPUBYBYCTZUVEUCPZ
+      UVFUCPZTZTUVCUVGSUBUVHUVKUBYBYCYHYOVIUBUVIUVJUBUVEWLUCUBUVEWJRCZWKRCZHFZW
+      LUBYDYETZUVLUCPZUVMUCPZTZTUVEUVNSUBUVOUVRUBYDYEYFYGVIUBUVPUVQUBUVLWJUCUBU
+      VLUUMUULEFZWJUBXMXLTZUUQUUPTZTZUVLUVSSUBUVTUWAUBXMXLXSXPVIUBUUQUUPUVBUUTV
+      IVIZWHWGVOUHUBUUMWHUULWGEUVAUUSVLVMZYFVAUBUVMWKUCUBUVMUUMUULGFZWKUBUWBUVM
+      UWESUWCWHWGVPUHUBUUMWHUULWGGUVAUUSVLVMZYGVAVIVIWJWKVQUHUBUVLWJUVMWKHUWDUW
+      FVLVMZYHVAUBUVFWOUCUBUVFWNVHCZUULGFZWOUBYIXLTZUWHUCPZUUPTZTUVFUWISUBUWJUW
+      LUBYIXLYNXPVIUBUWKUUPUBUWHWNUCUBUWHWMVHCZUUMJFZWNUBYJXMUWHUWNSYMXSWMWHVRU
+      KUBUWMWMUUMWHJUBYKUWMWMSYLIVJUHUVAVLVMZYNVAUUTVIVIWNWGVPUHUBUWHWNUULWGGUW
+      OUUSVLVMZYOVAVIVIWLWOVSUHUBUVEWLUVFWOKUWGUWPVLVMZYPVAWPVTUKUBUVCWPLUWQVGV
+      MVIVIWIWQWAUHZUUAVAWRWBUKUBUUCWRNUWRVGVMZUUBVAWSWBUKUBXDWSNUWSVGVMWCWDWTW
+      EWF $.
+  $}
+
+  ${
+    $( The axiom ~ pamn0le of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamn0lest $p |- ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) \/n ( 0n =n ( BVar ` 0
+        ) ) ) ) e. Sentn $=
+      ( czeron cc0 cbvar cfv cltn co ceqn corn caln csentn wcel csform cfsh
+      wceq wa pamn0lesf wtru cn0 tczeronn0 a1i 0nn0 tcbvarcl syl fcltnn0
+      syl2anc fceqnn0 fcornn0 jca ctsh tshzero eqeltrd tshbvar fshlt oveq12d
+      eqtrd fsheq fshor fshal fveq2d mptru pm3.2i rznsentel mpbir ) ABCDZEFZAVD
+      GFZHFZIDZJKVHBLDKZVHMDZVHNZOVIVKPVKQVJVGMDZIDZVHQVGRKZVLRKVJVMNQVERKZVFRK
+      ZVNQARKZVDRKZVOVQQSTZQBRKZVRVTQUATZBUBUCZAVDUDUEZQVQVRVPVSWBAVDUFUEZVEVFU
+      GUEZQVLVGRQVLVEMDZVFMDZHFZVGQVOVPOZWFRKZWGRKZOZOVLWHNQWIWLQVOVPWCWDUHQWJW
+      KQWFVERQWFAUIDZVDUIDZEFZVEQVQVROZWMRKZWNRKZOZOZWFWONQWPWSQVQVRVSWBUHQWQWR
+      QWMARWMANQUJTZVSUKQWNVDRQVTWNVDNWABULUCZWBUKUHUHZAVDUMUCQWMAWNVDEXAXBUNUO
+      ZWCUKQWGVFRQWGWMWNGFZVFQWTWGXENXCAVDUPUCQWMAWNVDGXAXBUNUOZWDUKUHUHVEVFUQU
+      CQWFVEWGVFHXDXFUNUOZWEUKVGURUEQVLVGIXGUSUOUTVAVHVBVC $.
+  $}
+
+  ${
+    $( The axiom ~ pamn0lt1 of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamn0lt1st $p |- ( 0n <n 1n ) e. Sentn $=
+      ( czeron conen cltn co csentn wcel cc0 csform cfv cfsh wceq wa pamn0lt1sf
+      wtru ctsh cn0 tczeronn0 a1i tconenn0 jca tshzero eqeltrd tshone fshlt syl
+      oveq12d eqtrd mptru pm3.2i rznsentel mpbir ) ABCDZEFULGHIFZULJIZULKZLUMUO
+      MUONUNAOIZBOIZCDZULNAPFZBPFZLZUPPFZUQPFZLZLUNURKNVAVDNUSUTUSNQRZUTNSRZTNV
+      BVCNUPAPUPAKNUARZVEUBNUQBPUQBKNUCRZVFUBTTABUDUENUPAUQBCVGVHUFUGUHUIULUJUK
+      $.
+  $}
+
+  ${
+    $( The axiom ~ pamn1le of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamn1lest $p |- ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) ->n ( ( 1n <n ( BVar `
+        0 ) ) \/n ( 1n =n ( BVar ` 0 ) ) ) ) ) e. Sentn $=
+      ( czeron cc0 cbvar cfv cltn co conen ceqn corn cimn caln csentn wcel
+      csform cfsh wceq wa pamn1lesf wtru cn0 cfneg tczeronn0 a1i 0nn0 tcbvarcl
+      syl fcltnn0 syl2anc tconenn0 fceqnn0 fcornn0 cnltn fneglt fcnltnn0
+      eqeltrd rznimnn0 syl3anc w3a 3jca fveq2d ctsh jca tshzero tshbvar fshnlt
+      oveq12d eqtrd eqtr4d tshone fshlt fsheq fshor rznfshim fshal mptru pm3.2i
+      rznsentel mpbir ) ABCDZEFZGVSEFZGVSHFZIFZJFZKDZLMWEBNDMZWEODZWEPZQWFWHRWH
+      SWGWDODZKDZWESWDTMZWITMWGWJPSVTTMZWCTMZVTUADZTMZWKSATMZVSTMZWLWPSUBUCZSBT
+      MZWQWSSUDUCZBUEUFZAVSUGUHZSWATMZWBTMZWMSGTMZWQXCXESUIUCZXAGVSUGUHZSXEWQXD
+      XFXAGVSUJUHZWAWBUKUHZSWNAVSULFZTSWPWQWNXJPWRXAAVSUMUHZSWPWQXJTMWRXAAVSUNU
+      HUOZVTWCUPUQZSWIWDTSWLWMWOURZWNODZWNPZWCODZWCPZQZQWIWDPSXNXSSWLWMWOXBXIXL
+      USSXPXRSXOXJWNSXOXJODZXJSWNXJOXKUTSXTAVADZVSVADZULFZXJSWPWQQZYATMZYBTMZQZ
+      QXTYCPSYDYGSWPWQWRXAVBSYEYFSYAATYAAPSVCUCZWRUOSYBVSTSWSYBVSPWTBVDUFZXAUOZ
+      VBVBAVSVEUFSYAAYBVSULYHYIVFVGVGXKVHSXQWAODZWBODZIFZWCSXCXDQZYKTMZYLTMZQZQ
+      XQYMPSYNYQSXCXDXGXHVBSYOYPSYKWATSYKGVADZYBEFZWASXEWQQZYRTMZYFQZQZYKYSPSYT
+      UUBSXEWQXFXAVBSUUAYFSYRGTYRGPSVIUCZXFUOYJVBVBZGVSVJUFSYRGYBVSEUUDYIVFVGZX
+      GUOSYLWBTSYLYRYBHFZWBSUUCYLUUGPUUEGVSVKUFSYRGYBVSHUUDYIVFVGZXHUOVBVBWAWBV
+      LUFSYKWAYLWBIUUFUUHVFVGVBVBVTWCVMUFZXMUOWDVNUHSWIWDKUUIUTVGVOVPWEVQVR $.
+  $}
+
+  ${
+    $( The axiom ~ pamnaddlt of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnaddltst $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) <n ( BVar `
+        1 ) ) ->n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) <n ( ( BVar ` 1 ) +n (
+        BVar ` 0 ) ) ) ) ) ) ) e. Sentn $=
+      ( c2 cbvar cfv c1 cltn co cc0 cpln cimn caln csentn wcel csform cfsh wceq
+      wa pamnaddltsf wtru cn0 cfneg 2nn0 a1i tcbvarcl syl 1nn0 fcltnn0 syl2anc
+      0nn0 tcplncl cnltn fneglt fcnltnn0 eqeltrd rznimnn0 syl3anc fcalnn0 w3a
+      3jca fveq2d ctsh jca tshbvar fshnlt oveq12d eqtrd eqtr4d tshpln fshlt
+      rznfshim fshal mptru pm3.2i rznsentel mpbir ) ABCZDBCZEFZVOGBCZHFZVPVRHFZ
+      EFZIFZJCZJCZJCZKLWEGMCLZWENCZWEOZPWFWHQWHRWGWDNCZJCZWERWDSLZWISLWGWJORWCS
+      LZWKRWBSLZWLRVQSLZWASLZVQTCZSLZWMRVOSLZVPSLZWNRASLZWRWTRUAUBZAUCUDZRDSLZW
+      SXCRUEUBZDUCUDZVOVPUFUGZRVSSLZVTSLZWORWRVRSLZXGXBRGSLZXIXJRUHUBZGUCUDZVOV
+      RUIUGZRWSXIXHXEXLVPVRUIUGZVSVTUFUGZRWPVOVPUJFZSRWRWSWPXPOXBXEVOVPUKUGZRWR
+      WSXPSLXBXEVOVPULUGUMZVQWAUNUOZWBUPUDZWCUPUDZRWIWDSRWIWCNCZJCZWDRWLYBSLWIY
+      COXTRYBWCSRYBWBNCZJCZWCRWMYDSLYBYEOXSRYDWBSRWNWOWQUQZWPNCZWPOZWANCZWAOZPZ
+      PYDWBORYFYKRWNWOWQXFXOXRURRYHYJRYGXPWPRYGXPNCZXPRWPXPNXQUSRYLVOUTCZVPUTCZ
+      UJFZXPRWRWSPZYMSLZYNSLZPZPYLYOORYPYSRWRWSXBXEVARYQYRRYMVOSRWTYMVOOXAAVBUD
+      ZXBUMRYNVPSRXCYNVPOXDDVBUDZXEUMVAVAVOVPVCUDRYMVOYNVPUJYTUUAVDVEVEXQVFRYIV
+      SUTCZVTUTCZEFZWARXGXHPZUUBSLZUUCSLZPZPYIUUDORUUEUUHRXGXHXMXNVARUUFUUGRUUB
+      VSSRUUBYMVRUTCZHFZVSRWRXIUUBUUJOXBXLVOVRVGUGRYMVOUUIVRHYTRXJUUIVROXKGVBUD
+      ZVDVEZXMUMRUUCVTSRUUCYNUUIHFZVTRWSXIUUCUUMOXEXLVPVRVGUGRYNVPUUIVRHUUAUUKV
+      DVEZXNUMVAVAVSVTVHUDRUUBVSUUCVTEUULUUNVDVEVAVAVQWAVIUDZXSUMWBVJUGRYDWBJUU
+      OUSVEZXTUMWCVJUGRYBWCJUUPUSVEZYAUMWDVJUGRWIWDJUUQUSVEVKVLWEVMVN $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmul0 of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmul0st $p |- ( A.n ` ( ( ( BVar ` 0 ) .n 0n ) =n 0n ) ) e. Sentn $=
+      ( cc0 cbvar cfv czeron cmun co ceqn caln csentn wcel csform cfsh wceq wa
+      pamnmul0sf wtru cn0 0nn0 a1i tcbvarcl syl tczeronn0 tcmuncl syl2anc
+      fceqnn0 ctsh jca tshmun tshbvar tshzero oveq12d eqtrd eqeltrd fsheq fshal
+      fveq2d mptru pm3.2i rznsentel mpbir ) ABCZDEFZDGFZHCZIJVDAKCJZVDLCZVDMZNV
+      EVGOVGPVFVCLCZHCZVDPVCQJZVHQJVFVIMPVBQJZDQJZVJPVAQJZVLVKPAQJZVMVNPRSZATUA
+      ZVLPUBSZVADUCUDZVQVBDUEUDZPVHVCQPVHVBUFCZDUFCZGFZVCPVKVLNZVTQJZWAQJZNZNVH
+      WBMPWCWFPVKVLVRVQUGPWDWEPVTVBQPVTVAUFCZWAEFZVBPVMVLVTWHMVPVQVADUHUDPWGVAW
+      ADEPVNWGVAMVOAUIUAWADMPUJSZUKULZVRUMPWADQWIVQUMUGUGVBDUNUAPVTVBWADGWJWIUK
+      ULZVSUMVCUOUDPVHVCHWKUPULUQURVDUSUT $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmul1 of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmul1st $p |- ( A.n ` ( ( ( BVar ` 0 ) .n 1n ) =n ( BVar ` 0 ) ) )
+        e. Sentn $=
+      ( cc0 cbvar cfv conen cmun co ceqn caln csentn wcel csform cfsh wceq wa
+      pamnmul1sf wtru cn0 0nn0 a1i tcbvarcl syl tconenn0 tcmuncl syl2anc
+      fceqnn0 ctsh jca tshmun tshbvar tshone oveq12d eqtrd eqeltrd fsheq fshal
+      fveq2d mptru pm3.2i rznsentel mpbir ) ABCZDEFZVAGFZHCZIJVDAKCJZVDLCZVDMZN
+      VEVGOVGPVFVCLCZHCZVDPVCQJZVHQJVFVIMPVBQJZVAQJZVJPVLDQJZVKPAQJZVLVNPRSZATU
+      AZVMPUBSZVADUCUDZVPVBVAUEUDZPVHVCQPVHVBUFCZVAUFCZGFZVCPVKVLNZVTQJZWAQJZNZ
+      NVHWBMPWCWFPVKVLVRVPUGPWDWEPVTVBQPVTWADUFCZEFZVBPVLVMVTWHMVPVQVADUHUDPWAV
+      AWGDEPVNWAVAMVOAUIUAZWGDMPUJSUKULZVRUMPWAVAQWIVPUMUGUGVBVAUNUAPVTVBWAVAGW
+      JWIUKULZVSUMVCUOUDPVHVCHWKUPULUQURVDUSUT $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmulass of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmulassst $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) .n ( BVar
+        ` 1 ) ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) .n ( ( BVar ` 1 ) .n ( BVar
+        ` 0 ) ) ) ) ) ) ) e. Sentn $=
+      ( c2 cbvar cfv c1 cmun co cc0 ceqn caln csentn wcel csform cfsh wceq wa
+      pamnmulasssf wtru cn0 2nn0 a1i tcbvarcl syl 1nn0 tcmuncl syl2anc 0nn0
+      fceqnn0 fcalnn0 ctsh jca tshmun tshbvar oveq12d eqtrd eqeltrd fsheq fshal
+      fveq2d mptru pm3.2i rznsentel mpbir ) ABCZDBCZEFZGBCZEFZVCVDVFEFZEFZHFZIC
+      ZICZICZJKVMGLCKZVMMCZVMNZOVNVPPVPQVOVLMCZICZVMQVLRKZVQRKVOVRNQVKRKZVSQVJR
+      KZVTQVGRKZVIRKZWAQVERKZVFRKZWBQVCRKZVDRKZWDQARKZWFWHQSTZAUAUBZQDRKZWGWKQU
+      CTZDUAUBZVCVDUDUEZQGRKZWEWOQUFTZGUAUBZVEVFUDUEZQWFVHRKZWCWJQWGWEWSWMWQVDV
+      FUDUEZVCVHUDUEZVGVIUGUEZVJUHUBZVKUHUBZQVQVLRQVQVKMCZICZVLQVTXERKVQXFNXCQX
+      EVKRQXEVJMCZICZVKQWAXGRKXEXHNXBQXGVJRQXGVGUICZVIUICZHFZVJQWBWCOZXIRKZXJRK
+      ZOZOXGXKNQXLXOQWBWCWRXAUJQXMXNQXIVGRQXIVEUICZVFUICZEFZVGQWDWEXIXRNWNWQVEV
+      FUKUEQXPVEXQVFEQXPVCUICZVDUICZEFZVEQWFWGXPYANWJWMVCVDUKUEQXSVCXTVDEQWHXSV
+      CNWIAULUBZQWKXTVDNWLDULUBZUMUNQWOXQVFNWPGULUBZUMUNZWRUOQXJVIRQXJXSVHUICZE
+      FZVIQWFWSXJYGNWJWTVCVHUKUEQXSVCYFVHEYBQYFXTXQEFZVHQWGWEYFYHNWMWQVDVFUKUEQ
+      XTVDXQVFEYCYDUMUNUMUNZXAUOUJUJVGVIUPUBQXIVGXJVIHYEYIUMUNZXBUOVJUQUEQXGVJI
+      YJURUNZXCUOVKUQUEQXEVKIYKURUNZXDUOVLUQUEQVQVLIYLURUNUSUTVMVAVB $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmulcom of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmulcomst $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) .n ( BVar ` 0 ) )
+        =n ( ( BVar ` 0 ) .n ( BVar ` 1 ) ) ) ) ) e. Sentn $=
+      ( c1 cbvar cfv cc0 cmun co ceqn caln csentn wcel csform cfsh wceq wa
+      pamnmulcomsf wtru cn0 1nn0 a1i tcbvarcl syl 0nn0 tcmuncl syl2anc fceqnn0
+      fcalnn0 ctsh jca tshmun tshbvar oveq12d eqtrd eqeltrd fsheq fshal fveq2d
+      mptru pm3.2i rznsentel mpbir ) ABCZDBCZEFZVBVAEFZGFZHCZHCZIJVGDKCJZVGLCZV
+      GMZNVHVJOVJPVIVFLCZHCZVGPVFQJZVKQJVIVLMPVEQJZVMPVCQJZVDQJZVNPVAQJZVBQJZVO
+      PAQJZVQVSPRSZATUAZPDQJZVRWBPUBSZDTUAZVAVBUCUDZPVRVQVPWDWAVBVAUCUDZVCVDUEU
+      DZVEUFUAZPVKVFQPVKVELCZHCZVFPVNWIQJVKWJMWGPWIVEQPWIVCUGCZVDUGCZGFZVEPVOVP
+      NZWKQJZWLQJZNZNWIWMMPWNWQPVOVPWEWFUHPWOWPPWKVCQPWKVAUGCZVBUGCZEFZVCPVQVRW
+      KWTMWAWDVAVBUIUDPWRVAWSVBEPVSWRVAMVTAUJUAZPWBWSVBMWCDUJUAZUKULZWEUMPWLVDQ
+      PWLWSWREFZVDPVRVQWLXDMWDWAVBVAUIUDPWSVBWRVAEXBXAUKULZWFUMUHUHVCVDUNUAPWKV
+      CWLVDGXCXEUKULZWGUMVEUOUDPWIVEHXFUPULZWHUMVFUOUDPVKVFHXGUPULUQURVGUSUT $.
+  $}
+
+  ${
+    $( The axiom ~ pamnmullt of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmulltst $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n ( BVar
+        ` 1 ) ) /\n ( 0n <n ( BVar ` 0 ) ) ) ->n ( ( ( BVar ` 2 ) .n ( BVar ` 0
+        ) ) <n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) e. Sentn $=
+      ( c2 cbvar cfv c1 cltn co czeron cc0 cann cmun cimn caln csentn wcel
+      csform cfsh wceq wa pamnmulltsf wtru cn0 cfneg 2nn0 a1i tcbvarcl syl 1nn0
+      fcltnn0 syl2anc tczeronn0 0nn0 fcannn0 tcmuncl cnltn corn fnegan fneglt
+      oveq12d eqtrd fcnltnn0 fcornn0 eqeltrd rznimnn0 syl3anc fcalnn0 w3a 3jca
+      fveq2d jca ctsh tshbvar fshnlt tshzero fshor eqtr4d tshmun fshlt rznfshim
+      fshal mptru pm3.2i rznsentel mpbir ) ABCZDBCZEFZGHBCZEFZIFZWDWGJFZWEWGJFZ
+      EFZKFZLCZLCZLCZMNWPHOCNZWPPCZWPQZRWQWSSWSTWRWOPCZLCZWPTWOUANZWTUANWRXAQTW
+      NUANZXBTWMUANZXCTWIUANZWLUANZWIUBCZUANZXDTWFUANZWHUANZXETWDUANZWEUANZXITA
+      UANZXKXMTUCUDZAUEUFZTDUANZXLXPTUGUDZDUEUFZWDWEUHUIZTGUANZWGUANZXJXTTUJUDZ
+      THUANZYAYCTUKUDZHUEUFZGWGUHUIZWFWHULUIZTWJUANZWKUANZXFTXKYAYHXOYEWDWGUMUI
+      ZTXLYAYIXRYEWEWGUMUIZWJWKUHUIZTXGWDWEUNFZGWGUNFZUOFZUATXGWFUBCZWHUBCZUOFZ
+      YOTXIXJXGYRQXSYFWFWHUPUITYPYMYQYNUOTXKXLYPYMQXOXRWDWEUQUITXTYAYQYNQYBYEGW
+      GUQUIURUSZTYMUANZYNUANZYOUANTXKXLYTXOXRWDWEUTUIZTXTYAUUAYBYEGWGUTUIZYMYNV
+      AUIVBZWIWLVCVDZWMVEUFZWNVEUFZTWTWOUATWTWNPCZLCZWOTXCUUHUANWTUUIQUUFTUUHWN
+      UATUUHWMPCZLCZWNTXDUUJUANUUHUUKQUUETUUJWMUATXEXFXHVFZXGPCZXGQZWLPCZWLQZRZ
+      RUUJWMQTUULUUQTXEXFXHYGYLUUDVGTUUNUUPTUUMYOXGTUUMYOPCZYOTXGYOPYSVHTUURYMP
+      CZYNPCZUOFZYOTYTUUARZUUSUANZUUTUANZRZRUURUVAQTUVBUVETYTUUAUUBUUCVITUVCUVD
+      TUUSYMUATUUSWDVJCZWEVJCZUNFZYMTXKXLRZUVFUANZUVGUANZRZRUUSUVHQTUVIUVLTXKXL
+      XOXRVITUVJUVKTUVFWDUATXMUVFWDQXNAVKUFZXOVBTUVGWEUATXPUVGWEQXQDVKUFZXRVBVI
+      VIWDWEVLUFTUVFWDUVGWEUNUVMUVNURUSZUUBVBTUUTYNUATUUTGVJCZWGVJCZUNFZYNTXTYA
+      RZUVPUANZUVQUANZRZRUUTUVRQTUVSUWBTXTYAYBYEVITUVTUWATUVPGUAUVPGQTVMUDZYBVB
+      TUVQWGUATYCUVQWGQYDHVKUFZYEVBVIVIGWGVLUFTUVPGUVQWGUNUWCUWDURUSZUUCVBVIVIY
+      MYNVNUFTUUSYMUUTYNUOUVOUWEURUSUSYSVOTUUOWJVJCZWKVJCZEFZWLTYHYIRZUWFUANZUW
+      GUANZRZRUUOUWHQTUWIUWLTYHYIYJYKVITUWJUWKTUWFWJUATUWFUVFUVQJFZWJTXKYAUWFUW
+      MQXOYEWDWGVPUITUVFWDUVQWGJUVMUWDURUSZYJVBTUWGWKUATUWGUVGUVQJFZWKTXLYAUWGU
+      WOQXRYEWEWGVPUITUVGWEUVQWGJUVNUWDURUSZYKVBVIVIWJWKVQUFTUWFWJUWGWKEUWNUWPU
+      RUSVIVIWIWLVRUFZUUEVBWMVSUITUUJWMLUWQVHUSZUUFVBWNVSUITUUHWNLUWRVHUSZUUGVB
+      WOVSUITWTWOLUWSVHUSVTWAWPWBWC $.
+  $}
+
+  ${
+    $( The axiom ~ pamndistr of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamndistrst $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) .n ( ( BVar
+        ` 1 ) +n ( BVar ` 0 ) ) ) =n ( ( ( BVar ` 2 ) .n ( BVar ` 1 ) ) +n ( (
+        BVar ` 2 ) .n ( BVar ` 0 ) ) ) ) ) ) ) e. Sentn $=
+      ( c2 cbvar cfv c1 cc0 cpln co cmun ceqn caln csentn wcel csform cfsh wceq
+      wa pamndistrsf wtru cn0 2nn0 a1i tcbvarcl syl 1nn0 0nn0 tcplncl syl2anc
+      tcmuncl fceqnn0 fcalnn0 ctsh jca tshmun tshbvar tshpln oveq12d eqtrd
+      eqeltrd fsheq fshal fveq2d mptru pm3.2i rznsentel mpbir ) ABCZDBCZEBCZFGZ
+      HGZVFVGHGZVFVHHGZFGZIGZJCZJCZJCZKLVQEMCLZVQNCZVQOZPVRVTQVTRVSVPNCZJCZVQRV
+      PSLZWASLVSWBORVOSLZWCRVNSLZWDRVJSLZVMSLZWERVFSLZVISLZWFRASLZWHWJRTUAZAUBU
+      CZRVGSLZVHSLZWIRDSLZWMWORUDUAZDUBUCZRESLZWNWRRUEUAZEUBUCZVGVHUFUGZVFVIUHU
+      GZRVKSLZVLSLZWGRWHWMXCWLWQVFVGUHUGZRWHWNXDWLWTVFVHUHUGZVKVLUFUGZVJVMUIUGZ
+      VNUJUCZVOUJUCZRWAVPSRWAVONCZJCZVPRWDXKSLWAXLOXIRXKVOSRXKVNNCZJCZVORWEXMSL
+      XKXNOXHRXMVNSRXMVJUKCZVMUKCZIGZVNRWFWGPZXOSLZXPSLZPZPXMXQORXRYARWFWGXBXGU
+      LRXSXTRXOVJSRXOVFUKCZVIUKCZHGZVJRWHWIXOYDOWLXAVFVIUMUGRYBVFYCVIHRWJYBVFOW
+      KAUNUCZRYCVGUKCZVHUKCZFGZVIRWMWNYCYHOWQWTVGVHUOUGRYFVGYGVHFRWOYFVGOWPDUNU
+      CZRWRYGVHOWSEUNUCZUPUQUPUQZXBURRXPVMSRXPVKUKCZVLUKCZFGZVMRXCXDXPYNOXEXFVK
+      VLUOUGRYLVKYMVLFRYLYBYFHGZVKRWHWMYLYOOWLWQVFVGUMUGRYBVFYFVGHYEYIUPUQRYMYB
+      YGHGZVLRWHWNYMYPOWLWTVFVHUMUGRYBVFYGVHHYEYJUPUQUPUQZXGURULULVJVMUSUCRXOVJ
+      XPVMIYKYQUPUQZXHURVNUTUGRXMVNJYRVAUQZXIURVOUTUGRXKVOJYSVAUQZXJURVPUTUGRWA
+      VPJYTVAUQVBVCVQVDVE $.
+  $}
+
+  ${
+    $( The axiom ~ pamnltirr of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnltirrst $p |- ( A.n ` ( ( BVar ` 0 ) -.<n ( BVar ` 0 ) ) ) e. Sentn
+        $=
+      ( cc0 cbvar cfv cnltn co caln csentn wcel csform cfsh wceq wa pamnltirrsf
+      wtru cn0 0nn0 a1i tcbvarcl syl fcnltnn0 syl2anc ctsh jca tshbvar eqeltrd
+      fshnlt oveq12d eqtrd fshal fveq2d mptru pm3.2i rznsentel mpbir ) ABCZUODE
+      ZFCZGHUQAICHZUQJCZUQKZLURUTMUTNUSUPJCZFCZUQNUPOHZVAOHUSVBKNUOOHZVDVCNAOHZ
+      VDVENPQZARSZVGUOUOTUAZNVAUPONVAUOUBCZVIDEZUPNVDVDLZVIOHZVLLZLVAVJKNVKVMNV
+      DVDVGVGUCNVLVLNVIUOONVEVIUOKVFAUDSZVGUEZVOUCUCUOUOUFSNVIUOVIUODVNVNUGUHZV
+      HUEUPUIUANVAUPFVPUJUHUKULUQUMUN $.
+  $}
+
+  ${
+    $( The axiom ~ pamnlttr of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnlttrst $p |- ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n ( BVar `
+        1 ) ) /\n ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ) ->n ( ( BVar ` 2 ) <n (
+        BVar ` 0 ) ) ) ) ) ) e. Sentn $=
+      ( c2 cbvar cfv c1 cltn co cc0 cann cimn caln csentn wcel csform cfsh wceq
+      wa pamnlttrsf wtru cn0 cfneg 2nn0 a1i tcbvarcl syl 1nn0 fcltnn0 syl2anc
+      0nn0 fcannn0 cnltn corn fnegan fneglt oveq12d eqtrd fcnltnn0 fcornn0
+      eqeltrd rznimnn0 syl3anc fcalnn0 w3a 3jca fveq2d jca ctsh tshbvar fshnlt
+      fshor eqtr4d fshlt rznfshim fshal mptru pm3.2i rznsentel mpbir ) ABCZDBCZ
+      EFZVSGBCZEFZHFZVRWAEFZIFZJCZJCZJCZKLWHGMCLZWHNCZWHOZPWIWKQWKRWJWGNCZJCZWH
+      RWGSLZWLSLWJWMORWFSLZWNRWESLZWORWCSLZWDSLZWCTCZSLZWPRVTSLZWBSLZWQRVRSLZVS
+      SLZXARASLZXCXERUAUBZAUCUDZRDSLZXDXHRUEUBZDUCUDZVRVSUFUGZRXDWASLZXBXJRGSLZ
+      XLXMRUHUBZGUCUDZVSWAUFUGZVTWBUIUGZRXCXLWRXGXOVRWAUFUGZRWSVRVSUJFZVSWAUJFZ
+      UKFZSRWSVTTCZWBTCZUKFZYARXAXBWSYDOXKXPVTWBULUGRYBXSYCXTUKRXCXDYBXSOXGXJVR
+      VSUMUGRXDXLYCXTOXJXOVSWAUMUGUNUOZRXSSLZXTSLZYASLRXCXDYFXGXJVRVSUPUGZRXDXL
+      YGXJXOVSWAUPUGZXSXTUQUGURZWCWDUSUTZWEVAUDZWFVAUDZRWLWGSRWLWFNCZJCZWGRWOYN
+      SLWLYOOYLRYNWFSRYNWENCZJCZWFRWPYPSLYNYQOYKRYPWESRWQWRWTVBZWSNCZWSOZWDNCZW
+      DOZPZPYPWEORYRUUCRWQWRWTXQXRYJVCRYTUUBRYSYAWSRYSYANCZYARWSYANYEVDRUUDXSNC
+      ZXTNCZUKFZYARYFYGPZUUESLZUUFSLZPZPUUDUUGORUUHUUKRYFYGYHYIVERUUIUUJRUUEXSS
+      RUUEVRVFCZVSVFCZUJFZXSRXCXDPZUULSLZUUMSLZPZPUUEUUNORUUOUURRXCXDXGXJVERUUP
+      UUQRUULVRSRXEUULVROXFAVGUDZXGURZRUUMVSSRXHUUMVSOXIDVGUDZXJURZVEVEVRVSVHUD
+      RUULVRUUMVSUJUUSUVAUNUOZYHURRUUFXTSRUUFUUMWAVFCZUJFZXTRXDXLPZUUQUVDSLZPZP
+      UUFUVEORUVFUVHRXDXLXJXOVERUUQUVGUVBRUVDWASRXMUVDWAOXNGVGUDZXOURZVEVEVSWAV
+      HUDRUUMVSUVDWAUJUVAUVIUNUOZYIURVEVEXSXTVIUDRUUEXSUUFXTUKUVCUVKUNUOUOYEVJR
+      UUAUULUVDEFZWDRXCXLPZUUPUVGPZPUUAUVLORUVMUVNRXCXLXGXOVERUUPUVGUUTUVJVEVEV
+      RWAVKUDRUULVRUVDWAEUUSUVIUNUOVEVEWCWDVLUDZYKURWEVMUGRYPWEJUVOVDUOZYLURWFV
+      MUGRYNWFJUVPVDUOZYMURWGVMUGRWLWGJUVQVDUOVNVOWHVPVQ $.
+  $}
+
+  ${
+    $( The axiom ~ pamnlttri of PA minus is a sentence in the sense of ~
+       df-sentn :  the shift of free variables fixes it.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnlttrist $p |- ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) )
+        \/n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) \/n ( ( BVar ` 0 ) <n ( BVar ` 1
+        ) ) ) ) ) ) e. Sentn $=
+      ( c1 cbvar cfv cc0 cltn co ceqn corn caln csentn wcel csform cfsh wceq wa
+      pamnlttrisf wtru cn0 1nn0 a1i tcbvarcl syl 0nn0 fcltnn0 syl2anc fceqnn0
+      fcornn0 fcalnn0 jca ctsh tshbvar eqeltrd fshlt oveq12d eqtrd fsheq fshor
+      fshal fveq2d mptru pm3.2i rznsentel mpbir ) ABCZDBCZEFZVDVEGFZVEVDEFZHFZH
+      FZICZICZJKVLDLCKZVLMCZVLNZOVMVOPVOQVNVKMCZICZVLQVKRKZVPRKVNVQNQVJRKZVRQVF
+      RKZVIRKZVSQVDRKZVERKZVTQARKZWBWDQSTZAUAUBZQDRKZWCWGQUCTZDUAUBZVDVEUDUEZQV
+      GRKZVHRKZWAQWBWCWKWFWIVDVEUFUEZQWCWBWLWIWFVEVDUDUEZVGVHUGUEZVFVIUGUEZVJUH
+      UBZQVPVKRQVPVJMCZICZVKQVSWRRKVPWSNWPQWRVJRQWRVFMCZVIMCZHFZVJQVTWAOZWTRKZX
+      ARKZOZOWRXBNQXCXFQVTWAWJWOUIQXDXEQWTVFRQWTVDUJCZVEUJCZEFZVFQWBWCOZXGRKZXH
+      RKZOZOZWTXINQXJXMQWBWCWFWIUIQXKXLQXGVDRQWDXGVDNWEAUKUBZWFULZQXHVERQWGXHVE
+      NWHDUKUBZWIULZUIUIZVDVEUMUBQXGVDXHVEEXOXQUNUOZWJULQXAVIRQXAVGMCZVHMCZHFZV
+      IQWKWLOZYARKZYBRKZOZOXAYCNQYDYGQWKWLWMWNUIQYEYFQYAVGRQYAXGXHGFZVGQXNYAYHN
+      XSVDVEUPUBQXGVDXHVEGXOXQUNUOZWMULQYBVHRQYBXHXGEFZVHQWCWBOZXLXKOZOYBYJNQYK
+      YLQWCWBWIWFUIQXLXKXRXPUIUIVEVDUMUBQXHVEXGVDEXQXOUNUOZWNULUIUIVGVHUQUBQYAV
+      GYBVHHYIYMUNUOZWOULUIUIVFVIUQUBQWTVFXAVIHXTYNUNUOZWPULVJURUEQWRVJIYOUSUOZ
+      WQULVKURUEQVPVKIYPUSUOUTVAVLVBVC $.
+  $}
+
+  ${
+    $( The axioms of PA minus ~ df-pamn are sentences in the sense of ~
+       df-sentn .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnsent $p |- PAmn C_ Sentn $=
+      ( cpamn ceqthn cc0 cbvar cfv czeron cpln co ceqn caln c2 c1 ctp cltn corn
+      cann cexn cimn conen cun cmun cnltn cpr csentn df-pamn eqthnsent wcel wss
+      pamnadd0st pamnaddassst pamnaddcomst tpssi mp3an pamnaddeqst pamn0lest
+      pamn0lt1st unssi pamn1lest pamnaddltst pamnmul0st pamnmul1st pamnmulassst
+      pamnmulcomst pamnmulltst pamndistrst pamnltirrst pamnlttrst pamnlttrist
+      prssi mp2an eqsstri ) ABCDEZFGHVLIHJEZKDEZLDEZGHVLGHVNVOVLGHZGHIHJEJEJEZV
+      PVLVOGHIHJEJEZMZVOVLNHZVLVONHZVLVOIHOHVNVLGHZVOIHPHQERHJEJEZFVLNHZFVLIHOH
+      JEZFSNHZMZTZWDSVLNHSVLIHOHRHJEZVNVONHZWBVPNHRHJEJEJEZVLFUAHFIHJEZMZTZVLSU
+      AHVLIHJEZVNVOUAHZVLUAHVNVOVLUAHZUAHIHJEJEJEZWQVLVOUAHIHJEJEZMZTZWJWDPHVNV
+      LUAHZWQNHRHJEJEJEZVNVPUAHWPXBGHIHJEJEJEZVLVLUBHJEZMZTZWJVTPHVNVLNHRHJEJEJ
+      EZVTVOVLIHWAOHOHJEJEZUCZTZTUDUEBXKUDUFXGXJUDXAXFUDWNWTUDWHWMUDVSWGUDVMUDU
+      GVQUDUGVRUDUGVSUDUHUIUJUKVMVQVRUDULUMWCUDUGWEUDUGWFUDUGWGUDUHUNUOUPWCWEWF
+      UDULUMUQWIUDUGWKUDUGWLUDUGWMUDUHURUSUTWIWKWLUDULUMUQWOUDUGWRUDUGWSUDUGWTU
+      DUHVAVBVCWOWRWSUDULUMUQXCUDUGXDUDUGXEUDUGXFUDUHVDVEVFXCXDXEUDULUMUQXHUDUG
+      XIUDUGXJUDUHVGVHXHXIUDVIVJUQUQVK $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .+ $.
+    $d b f x y z .0. $.
+    pamnbadd0.b $e |- B = ( Base ` W ) $.
+    pamnbadd0.p $e |- .+ = ( +g ` W ) $.
+    pamnbadd0.z $e |- .0. = ( 0g ` W ) $.
+    $( The meaning of the axiom addZero of PA minus ~ df-pamn (zero is a
+       right identity for addition) in a structure ` W ` whose base is not
+       empty:  ` W ` satisfies the axiom ~ pamnadd0 exactly when the statement
+       on the right holds, where ` B ` is the base and the symbols of
+       arithmetic are read as the components of ` W ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnbadd0 $p |- ( .0. e. B -> ( W |=n ( A.n ` ( ( ( BVar ` 0 ) +n 0n )
+        =n ( BVar ` 0 ) ) ) <-> A. x e. B ( x .+ .0. ) = x ) ) $=
+      ( wcel cc0 cbvar cfv czeron cpln co ceqn caln cmodn wbr cv wceq wral vf
+      cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnadd0sf a1i modnsform syl2anc wa cconsn adantr c1 sformss csterm clt
+      0lt1 1nn0 0nn0 stermbvar mp2an mpbir stermzero ax-mp stermplncl pm3.2i
+      stermelnn0 sformeq mp3an sselii satnalb simpr biantrurd bitr4d eqcomi
+      ctvaln satneqb syl3anc simpld consncl simprd jca cplusg tvalnpln
+      tvalnbvar consn0 eqtrd tvalnzero eqtr4di oveq12d oveqi eqeq12d bitrd
+      raleqbidva 2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex elmapg sylibr
+      ne0i r19.3rzv ) EBIZDJKLZMNOZYAPOZQLZRSZATZECOZYFUAZABUBZUCDUDLZUEUFOZUBZ
+      UGYKUBZYIXTYEUGTZUCTZYDDUHLZLSZUCYKUBUGYKUBZYMXTDUIIZYDJUJLIZYEYRUKXTDULL
+      ZYJIZYSXTXTUUBXTUMEUUABYJHFUNUOZUUADUDUPUQZYTXTURUSYDUCJUIDUGUTVAXTYQYIUG
+      UCYKYKXTYNYKIZYOYKIZVBZVBZYQYFYNVCOZYOYCYPLSZAYJUBZYIUUHYQUUGUUKVBZUUKUUH
+      YSYCUEIZYQUULUKXTYSUUGUUDVDZUUMUUHVEUJLZUEYCVEVFYCUUOIZYBVEVGLZIZYAUUQIZV
+      BZUURUUSUUSMUUQIZUURUUSJVEVHSZVIVEUEIZJUEIZUUSUVBUKVJVKJVEVLVMVNZUVCUVAVJ
+      VEVOVPZYAMVEVQVMZUVEVRUVCYBUEIZYAUEIZUUPUUTUKVJUURUVHUVGYBVEVSVPZUUSUVIUV
+      EYAVEVSVPZYBYAVEVTWAVNWBUSYCYNYOUIDAWCVAUUHUUGUUKXTUUGWDZWEWFUUHUUJYHAYJB
+      XTYJBUAZUUGUVMXTBYJFWGUSVDUUHYFYJIZVBZUUJUUIYOYBDWHLZLOZUUIYOYAUVPLOZUAZY
+      HUVOUUJUUIYKIZUUFVBZUVSVBZUVSUVOYSUVHUVIUUJUWBUKUUHYSUVNUUNVDZUVHUVOUVJUS
+      UVIUVOUVKUSZYBUUIYAYOUIDWIWJUVOUWAUVSUVOUVTUUFUVOUVNUUEUVTUUHUVNWDZUUHUUE
+      UVNUUHUUEUUFUVLWKVDZYFYNYJWLVAUUHUUFUVNUUHUUEUUFUVLWMVDWNZWEWFUVOUVQYGUVR
+      YFUVOUVQYFEDWOLZOZYGUVOUVQUVRUUIYOMUVPLOZUWHOZUWIUVOYSUWAUVIMUEIZVBUVQUWK
+      UAUWCUWGUVOUVIUWLUWDUWLUVOUVAUWLUVFMVEVSVPUSWNYAUUIMYOUIDWPWJUVOUVRYFUWJE
+      UWHUVOUVRJUUILZYFUVOYSUWAUVDUVRUWMUAUWCUWGUVDUVOVKUSJUUIYOUIDWQWJUVOUVNUU
+      EUWMYFUAUWEUWFYFYNYJYKWRVAWSZUVOUWJUUAEUVOYSUWAUWJUUAUAUWCUWGUUIYOUIDWTVA
+      HXAXBWSCUWHYFEGXCXAUWNXDXEXFXEXGXEXTYIYLYMXTYKXHXIZYIYLUKXTUEUUAXJXKZYKIZ
+      UWOXTUEYJUWPXLZUWQXTUUBUWRUUCUEUUAYJXMUQYJUIIUEUIIUWQUWRUKDUDXNXOYJUEUWPU
+      IUIXPVMXQYKUWPXRUQZYIUCYKXSUQXTUWOYLYMUKUWSYLUGYKXSUQXEWF $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .+ $.
+    $d b f x y z .0. $.
+    pamnbaddass.b $e |- B = ( Base ` W ) $.
+    pamnbaddass.p $e |- .+ = ( +g ` W ) $.
+    pamnbaddass.z $e |- .0. = ( 0g ` W ) $.
+    $( The meaning of the axiom addAssoc of PA minus ~ df-pamn (addition is
+       associative) in a structure ` W ` whose base is not empty:  ` W `
+       satisfies the axiom ~ pamnaddass exactly when the statement on the right
+       holds, where ` B ` is the base and the symbols of arithmetic are read as
+       the components of ` W ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnbaddass $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( A.n ` ( ( ( (
+        BVar ` 2 ) +n ( BVar ` 1 ) ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) +n ( (
+        BVar ` 1 ) +n ( BVar ` 0 ) ) ) ) ) ) ) <-> A. x e. B A. y e. B A. z e.
+        B ( ( x .+ y ) .+ z ) = ( x .+ ( y .+ z ) ) ) ) $=
+      ( wcel c2 cbvar cfv c1 cpln co cc0 ceqn caln cmodn wbr cv wceq wral vf
+      cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnaddasssf a1i modnsform syl2anc wa cconsn adantr sformss caddc c3
+      csterm clt 2lt3 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 stermplncl 3pos
+      0nn0 pm3.2i stermelnn0 ax-mp sformeq mp3an 2p1e3 fveq2i eleqtrri sselii
+      sformaln 1p1e2 satnalb simpr biantrurd bitr4d eqcomi simpld consncl
+      simprd jca ctvaln satneqb syl3anc cplusg tvalnpln tvalnbvar consnp1
+      eqtr3id 0p1e1 consn0 eqtrd oveq12d oveqi eqtr4di eqeq12d bitrd raleqbidva
+      2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex elmapg sylibr ne0i
+      r19.3rzv ) GDKZFLMNZOMNZPQZRMNZPQZYOYPYRPQZPQZSQZTNZTNZTNZUAUBZAUCZBUCZEQ
+      ZCUCZEQZUUGUUHUUJEQZEQZUDZCDUEZBDUEZADUEZUFFUGNZUHUIQZUEZUJUUSUEZUUQYNUUF
+      UJUCZUFUCZUUEFUKNZNUBZUFUUSUEUJUUSUEZUVAYNFULKZUUERUMNKZUUFUVFUNYNFUONZUU
+      RKZUVGYNYNUVJYNUPGUVIDUURJHUQURZUVIFUGUSUTZUVHYNVAVBUUEUFRULFUJVCVDYNUVEU
+      UQUJUFUUSUUSYNUVBUUSKZUVCUUSKZVEZVEZUVEUUGUVBVFQZUVCUUDUVDNUBZAUURUEZUUQU
+      VPUVEUVOUVSVEZUVSUVPUVGUUDUHKZUVEUVTUNYNUVGUVOUVLVGZUWAUVPOUMNZUHUUDOVHUU
+      DUWCKZUUCOOVIQZUMNZKZUUCLUMNZUWFUUCUWHKZUUBLOVIQZUMNZKZUUBVJUMNZUWKUUBUWM
+      KZYSVJVKNZKZUUAUWOKZVEZUWPUWQYQUWOKZYRUWOKZUWPYOUWOKZYPUWOKZUWSUXALVJVLUB
+      ZVMVJUHKZLUHKZUXAUXCUNVNVOLVJVPVQVRZUXBOVJVLUBZVSUXDOUHKZUXBUXGUNVNVTOVJV
+      PVQVRZYOYPVJWAVQZUWTRVJVLUBZWBUXDRUHKZUWTUXKUNVNWCRVJVPVQVRZYQYRVJWAVQZUX
+      AYTUWOKZUWQUXFUXBUWTUXOUXIUXMYPYRVJWAVQZYOYTVJWAVQZWDUXDYSUHKZUUAUHKZUWNU
+      WRUNVNUWPUXRUXNYSVJWEWFZUWQUXSUXQUUAVJWEWFZYSUUAVJWGWHVRZUWJVJUMWIWJWKUXE
+      UUBUHKZUWIUWLUNVOUWMUHUUBVJVHUYBWLZUUBLWMVQVRZUWELUMWNWJWKUXHUUCUHKZUWDUW
+      GUNVTUWHUHUUCLVHUYEWLZUUCOWMVQVRWLVBUUDUVBUVCULFAWOVDUVPUVOUVSYNUVOWPZWQW
+      RUVPUVRUUPAUURDYNUURDUDZUVOUYIYNDUURHWSVBVGZUVPUUGUURKZVEZUVRUUHUVQVFQZUV
+      CUUCUVDNUBZBUURUEZUUPUYLUVRUVQUUSKZUVNVEZUYOVEZUYOUYLUVGUYFUVRUYRUNUVPUVG
+      UYKUWBVGZUYFUYLUYGVBUUCUVQUVCULFBWOVDUYLUYQUYOUYLUYPUVNUYLUYKUVMUYPUVPUYK
+      WPZUVPUVMUYKUVPUVMUVNUYHWTVGZUUGUVBUURXAVDZUVPUVNUYKUVPUVMUVNUYHXBVGZXCWQ
+      WRUYLUYNUUOBUURDUVPUYIUYKUYJVGZUYLUUHUURKZVEZUYNUUJUYMVFQZUVCUUBUVDNUBZCU
+      URUEZUUOVUFUYNUYMUUSKZUVNVEZVUIVEZVUIVUFUVGUYCUYNVULUNUYLUVGVUEUYSVGZUYCV
+      UFUYDVBUUBUYMUVCULFCWOVDVUFVUKVUIVUFVUJUVNVUFVUEUYPVUJUYLVUEWPZUYLUYPVUEV
+      UBVGZUUHUVQUURXAVDZUYLUVNVUEVUCVGZXCWQWRVUFVUHUUNCUURDUYLUYIVUEVUDVGVUFUU
+      JUURKZVEZVUHVUGUVCYSFXDNZNQZVUGUVCUUAVUTNQZUDZUUNVUSVUHVUGUUSKZUVNVEZVVCV
+      EZVVCVUSUVGUXRUXSVUHVVFUNVUFUVGVURVUMVGZUXRVUSUXTVBUXSVUSUYAVBYSVUGUUAUVC
+      ULFXEXFVUSVVEVVCVUSVVDUVNVUSVURVUJVVDVUFVURWPZVUFVUJVURVUPVGZUUJUYMUURXAV
+      DVUFUVNVURVUQVGXCZWQWRVUSVVAUUKVVBUUMVUSVVAUUIUUJFXGNZQZUUKVUSVVAVUGUVCYQ
+      VUTNQZVUGUVCYRVUTNQZVVKQZVVLVUSUVGVVEYQUHKZYRUHKZVEVVAVVOUDVVGVVJVUSVVPVV
+      QVVPVUSUWSVVPUXJYQVJWEWFVBVVQVUSUWTVVQUXMYRVJWEWFVBZXCYQVUGYRUVCULFXHXFVU
+      SVVMUUIVVNUUJVVKVUSVVMUUGUUHVVKQZUUIVUSVVMVUGUVCYOVUTNQZVUGUVCYPVUTNQZVVK
+      QZVVSVUSUVGVVEYOUHKZYPUHKZVEVVMVWBUDVVGVVJVUSVWCVWDVWCVUSUXAVWCUXFYOVJWEW
+      FVBZVWDVUSUXBVWDUXIYPVJWEWFVBZXCYOVUGYPUVCULFXHXFVUSVVTUUGVWAUUHVVKVUSVVT
+      LVUGNZUUGVUSUVGVVEUXEVVTVWGUDVVGVVJUXEVUSVOVBLVUGUVCULFXIXFVUSVWGOUYMNZUU
+      GVUSVWGUWEVUGNZVWHUWELVUGWNWJVUSVURVUJUXHVWIVWHUDVVHVVIUXHVUSVTVBZUUJUYMO
+      UURUUSXJXFXKVUSVWHRUVQNZUUGVUSVWHROVIQZUYMNZVWKVWLOUYMXLWJVUSVUEUYPUXLVWM
+      VWKUDVUFVUEVURVUNVGZVUFUYPVURVUOVGZUXLVUSWCVBZUUHUVQRUURUUSXJXFXKVUSUYKUV
+      MVWKUUGUDVUFUYKVURUYLUYKVUEUYTVGVGVUFUVMVURUYLUVMVUEVUAVGVGUUGUVBUURUUSXM
+      VDXNXNXNZVUSVWAOVUGNZUUHVUSUVGVVEUXHVWAVWRUDVVGVVJVWJOVUGUVCULFXIXFVUSVWR
+      RUYMNZUUHVUSVWRVWLVUGNZVWSVWLOVUGXLWJVUSVURVUJUXLVWTVWSUDVVHVVIVWPUUJUYMR
+      UURUUSXJXFXKVUSVUEUYPVWSUUHUDVWNVWOUUHUVQUURUUSXMVDXNXNZXOXNEVVKUUGUUHIXP
+      XQVUSVVNRVUGNZUUJVUSUVGVVEUXLVVNVXBUDVVGVVJVWPRVUGUVCULFXIXFVUSVURVUJVXBU
+      UJUDVVHVVIUUJUYMUURUUSXMVDXNZXOXNEVVKUUIUUJIXPXQVUSVVBUUGUULVVKQZUUMVUSVV
+      BVVTVUGUVCYTVUTNQZVVKQZVXDVUSUVGVVEVWCYTUHKZVEVVBVXFUDVVGVVJVUSVWCVXGVWEV
+      XGVUSUXOVXGUXPYTVJWEWFVBXCYOVUGYTUVCULFXHXFVUSVVTUUGVXEUULVVKVWQVUSVXEUUH
+      UUJVVKQZUULVUSVXEVWAVVNVVKQZVXHVUSUVGVVEVWDVVQVEVXEVXIUDVVGVVJVUSVWDVVQVW
+      FVVRXCYPVUGYRUVCULFXHXFVUSVWAUUHVVNUUJVVKVXAVXCXOXNEVVKUUHUUJIXPXQXOXNEVV
+      KUUGUULIXPXQXRXSXTXSXTXSXTXSYAXSYNUUQUUTUVAYNUUSYBYCZUUQUUTUNYNUHUVIYDYEZ
+      UUSKZVXJYNUHUURVXKYFZVXLYNUVJVXMUVKUHUVIUURYGUTUURULKUHULKVXLVXMUNFUGYHYI
+      UURUHVXKULULYJVQYKUUSVXKYLUTZUUQUFUUSYMUTYNVXJUUTUVAUNVXNUUTUJUUSYMUTXSWR
+      $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .+ $.
+    $d b f x y z .0. $.
+    pamnbaddcom.b $e |- B = ( Base ` W ) $.
+    pamnbaddcom.p $e |- .+ = ( +g ` W ) $.
+    pamnbaddcom.z $e |- .0. = ( 0g ` W ) $.
+    $( The meaning of the axiom addComm of PA minus ~ df-pamn (addition is
+       commutative) in a structure ` W ` whose base is not empty:  ` W `
+       satisfies the axiom ~ pamnaddcom exactly when the statement on the right
+       holds, where ` B ` is the base and the symbols of arithmetic are read as
+       the components of ` W ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnbaddcom $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( ( ( BVar ` 1
+        ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 0 ) +n ( BVar ` 1 ) ) ) ) ) <-> A. x
+        e. B A. y e. B ( x .+ y ) = ( y .+ x ) ) ) $=
+      ( wcel c1 cbvar cfv cc0 cpln co ceqn caln cmodn wbr cv wceq wral vf cbs
+      cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnaddcomsf a1i modnsform syl2anc wa cconsn adantr sformss caddc c2
+      csterm clt 1lt2 2nn0 1nn0 stermbvar mp2an mpbir 2pos 0nn0 stermplncl
+      pm3.2i stermelnn0 ax-mp sformeq mp3an 1p1e2 fveq2i eleqtrri sselii
+      sformaln satnalb simpr biantrurd bitr4d eqcomi simpld consncl simprd jca
+      ctvaln satneqb syl3anc cplusg tvalnpln tvalnbvar 0p1e1 consnp1 eqtr3id
+      consn0 eqtrd oveq12d oveqi eqtr4di eqeq12d bitrd raleqbidva 2ralbidva c0
+      wne csn cxp wf fconst6g fvex nn0ex elmapg sylibr ne0i r19.3rzv ) FCJZEKLM
+      ZNLMZOPZYKYJOPZQPZRMZRMZSTZAUAZBUAZDPZYSYRDPZUBZBCUCZACUCZUDEUEMZUFUGPZUC
+      ZUHUUFUCZUUDYIYQUHUAZUDUAZYPEUIMZMTZUDUUFUCUHUUFUCZUUHYIEUJJZYPNUKMJZYQUU
+      MULYIEUMMZUUEJZUUNYIYIUUQYIUNFUUPCUUEIGUOUPZUUPEUEUQURZUUOYIUSUTYPUDNUJEU
+      HVAVBYIUULUUDUHUDUUFUUFYIUUIUUFJZUUJUUFJZVCZVCZUULYRUUIVDPZUUJYOUUKMTZAUU
+      EUCZUUDUVCUULUVBUVFVCZUVFUVCUUNYOUFJZUULUVGULYIUUNUVBUUSVEZUVHUVCKUKMZUFY
+      OKVFYOUVJJZYNKKVGPZUKMZJZYNVHUKMZUVMYNUVOJZYLVHVIMZJZYMUVQJZVCZUVRUVSYJUV
+      QJZYKUVQJZUVRUWAKVHVJTZVKVHUFJZKUFJZUWAUWCULVLVMKVHVNVOVPZUWBNVHVJTZVQUWD
+      NUFJZUWBUWGULVLVRNVHVNVOVPZYJYKVHVSVOZUWBUWAUVSUWIUWFYKYJVHVSVOZVTUWDYLUF
+      JZYMUFJZUVPUVTULVLUVRUWLUWJYLVHWAWBZUVSUWMUWKYMVHWAWBZYLYMVHWCWDVPZUVLVHU
+      KWEWFWGUWEYNUFJZUVKUVNULVMUVOUFYNVHVFUWPWHZYNKWIVOVPWHUTYOUUIUUJUJEAWJVBU
+      VCUVBUVFYIUVBWKZWLWMUVCUVEUUCAUUECYIUUECUBZUVBUWTYICUUEGWNUTVEZUVCYRUUEJZ
+      VCZUVEYSUVDVDPZUUJYNUUKMTZBUUEUCZUUCUXCUVEUVDUUFJZUVAVCZUXFVCZUXFUXCUUNUW
+      QUVEUXIULUVCUUNUXBUVIVEZUWQUXCUWRUTYNUVDUUJUJEBWJVBUXCUXHUXFUXCUXGUVAUXCU
+      XBUUTUXGUVCUXBWKZUVCUUTUXBUVCUUTUVAUWSWOVEZYRUUIUUEWPVBZUVCUVAUXBUVCUUTUV
+      AUWSWQVEZWRWLWMUXCUXEUUBBUUECUVCUWTUXBUXAVEUXCYSUUEJZVCZUXEUXDUUJYLEWSMZM
+      PZUXDUUJYMUXQMPZUBZUUBUXPUXEUXDUUFJZUVAVCZUXTVCZUXTUXPUUNUWLUWMUXEUYCULUX
+      CUUNUXOUXJVEZUWLUXPUWNUTUWMUXPUWOUTYLUXDYMUUJUJEWTXAUXPUYBUXTUXPUYAUVAUXP
+      UXOUXGUYAUXCUXOWKZUXCUXGUXOUXMVEZYSUVDUUEWPVBUXCUVAUXOUXNVEWRZWLWMUXPUXRY
+      TUXSUUAUXPUXRYRYSEXBMZPZYTUXPUXRUXDUUJYJUXQMPZUXDUUJYKUXQMPZUYHPZUYIUXPUU
+      NUYBYJUFJZYKUFJZVCUXRUYLUBUYDUYGUXPUYMUYNUYMUXPUWAUYMUWFYJVHWAWBUTZUYNUXP
+      UWBUYNUWIYKVHWAWBUTZWRYJUXDYKUUJUJEXCXAUXPUYJYRUYKYSUYHUXPUYJKUXDMZYRUXPU
+      UNUYBUWEUYJUYQUBUYDUYGUWEUXPVMUTKUXDUUJUJEXDXAUXPUYQNUVDMZYRUXPUYQNKVGPZU
+      XDMZUYRUYSKUXDXEWFUXPUXOUXGUWHUYTUYRUBUYEUYFUWHUXPVRUTZYSUVDNUUEUUFXFXAXG
+      UXPUXBUUTUYRYRUBUXCUXBUXOUXKVEUXCUUTUXOUXLVEYRUUIUUEUUFXHVBXIXIZUXPUYKNUX
+      DMZYSUXPUUNUYBUWHUYKVUCUBUYDUYGVUANUXDUUJUJEXDXAUXPUXOUXGVUCYSUBUYEUYFYSU
+      VDUUEUUFXHVBXIZXJXIDUYHYRYSHXKXLUXPUXSYSYRUYHPZUUAUXPUXSUYKUYJUYHPZVUEUXP
+      UUNUYBUYNUYMVCUXSVUFUBUYDUYGUXPUYNUYMUYPUYOWRYKUXDYJUUJUJEXCXAUXPUYKYSUYJ
+      YRUYHVUDVUBXJXIDUYHYSYRHXKXLXMXNXOXNXOXNXPXNYIUUDUUGUUHYIUUFXQXRZUUDUUGUL
+      YIUFUUPXSXTZUUFJZVUGYIUFUUEVUHYAZVUIYIUUQVUJUURUFUUPUUEYBURUUEUJJUFUJJVUI
+      VUJULEUEYCYDUUEUFVUHUJUJYEVOYFUUFVUHYGURZUUDUDUUFYHURYIVUGUUGUUHULVUKUUGU
+      HUUFYHURXNWM $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .+ $.
+    $d b f x y z .0. $.
+    $d b f x y z .< $.
+    pamnbaddeq.b $e |- B = ( Base ` W ) $.
+    pamnbaddeq.p $e |- .+ = ( +g ` W ) $.
+    pamnbaddeq.z $e |- .0. = ( 0g ` W ) $.
+    pamnbaddeq.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom addEqOfLt of PA minus ~ df-pamn (a smaller
+       number is completed to a larger one by adding a number not above the
+       larger one) in a structure ` W ` whose base is not empty:  ` W `
+       satisfies the axiom ~ pamnaddeq exactly when the statement on the right
+       holds, where ` B ` is the base and the symbols of arithmetic are read as
+       the components of ` W ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnbaddeq $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( ( ( BVar ` 1 )
+        <n ( BVar ` 0 ) ) ->n ( E.n ` ( ( ( ( BVar ` 0 ) <n ( BVar ` 1 ) ) \/n
+        ( ( BVar ` 0 ) =n ( BVar ` 1 ) ) ) /\n ( ( ( BVar ` 2 ) +n ( BVar ` 0 )
+        ) =n ( BVar ` 1 ) ) ) ) ) ) ) <-> A. x e. B A. y e. B ( x .< y -> E. z
+        e. B ( ( z .< y \/ z = y ) /\ ( x .+ z ) = y ) ) ) ) $=
+      ( wcel c1 cbvar cfv cc0 cltn co ceqn corn c2 cpln cann cexn cimn caln
+      cmodn wbr cv wceq wo wa wrex wi wral vf cbs cn0 cmap vb csatn cvv csform
+      wb c0g id eleq12i sylib elfvex syl pamnaddeqsf a1i modnsform syl2anc
+      cconsn adantr sformss caddc csterm clt 1lt2 2nn0 1nn0 stermbvar mp2an
+      mpbir 2pos 0nn0 pm3.2i stermelnn0 ax-mp sformlt mp3an c3 3pos 3nn0 1lt3
+      sformeq sselii sformor 2lt3 stermplncl sforman 2p1e3 fveq2i eleqtrri
+      sformexn lkndimcln 1p1e2 sformaln satnalb simpr biantrurd bitr4d eqcomi
+      simpld consncl simprd jca eqthnmim ctvaln cplt satnltb syl3anc tvalnbvar
+      0p1e1 consnp1 eqtr3id consn0 eqtrd breq12d breqi bitr4di bitrd satnexb
+      satnanb satnorb satneqb eqeq12d orbi12d cplusg tvalnpln oveq12d oveqi
+      eqtr4di anbi12d rexeqbidva imbi12d raleqbidva 2ralbidva c0 wne csn cxp wf
+      fconst6g fvex nn0ex elmapg sylibr ne0i r19.3rzv ) HDMZGNOPZQOPZRSZUVFUVER
+      SZUVFUVETSZUASZUBOPZUVFUCSZUVETSZUDSZUEPZUFSZUGPZUGPZUHUIZAUJZBUJZFUIZCUJ
+      ZUWAFUIZUWCUWAUKZULZUVTUWCESZUWAUKZUMZCDUNZUOZBDUPZADUPZUQGURPZUSUTSZUPZV
+      AUWOUPZUWMUVDUVSVAUJZUQUJZUVRGVBPZPUIZUQUWOUPVAUWOUPZUWQUVDGVCMZUVRQVDPMZ
+      UVSUXBVEUVDGVFPZUWNMZUXCUVDUVDUXFUVDVGHUXEDUWNKIVHVIZUXEGURVJVKZUXDUVDVLV
+      MUVRUQQVCGVAVNVOUVDUXAUWMVAUQUWOUWOUVDUWRUWOMZUWSUWOMZUMZUMZUXAUVTUWRVPSZ
+      UWSUVQUWTPUIZAUWNUPZUWMUXLUXAUXKUXOUMZUXOUXLUXCUVQUSMZUXAUXPVEUVDUXCUXKUX
+      HVQZUXQUXLNVDPZUSUVQNVRUVQUXSMZUVPNNVSSZVDPZMZUVPUBVDPZUYBUVGUYDMZUVOUYDM
+      ZUVPUYDMUYEUVEUBVTPZMZUVFUYGMZUMZUYHUYIUYHNUBWAUIZWBUBUSMZNUSMZUYHUYKVEWC
+      WDNUBWEWFWGZUYIQUBWAUIZWHUYLQUSMZUYIUYOVEWCWIQUBWEWFWGZWJUYLUVEUSMZUVFUSM
+      ZUYEUYJVEWCUYHUYRUYNUVEUBWKWLZUYIUYSUYQUVFUBWKWLZUVEUVFUBWMWNWGZUYFUVNUBN
+      VSSZVDPZMZUVNWOVDPZVUDUVNVUFMZUVJVUFMZUVMVUFMZUMZVUHVUIVUHUVHVUFMZUVIVUFM
+      ZUMZVUKVULVUKUVFWOVTPZMZUVEVUNMZUMZVUOVUPVUOQWOWAUIZWPWOUSMZUYPVUOVURVEWQ
+      WIQWOWEWFWGZVUPNWOWAUIZWRVUSUYMVUPVVAVEWQWDNWOWEWFWGZWJZVUSUYSUYRVUKVUQVE
+      WQVUOUYSVUTUVFWOWKWLZVUPUYRVVBUVEWOWKWLZUVFUVEWOWMWNWGZVULVUQVVCVUSUYSUYR
+      VULVUQVEWQVVDVVEUVFUVEWOWSWNWGZWJVUSUVHUSMZUVIUSMZVUHVUMVEWQVUFUSUVHWOVRZ
+      VVFWTZVUFUSUVIVVJVVGWTZUVHUVIWOXAWNWGZVUIUVLVUNMZVUPUMZVVNVUPUVKVUNMZVUOV
+      VNVVPUBWOWAUIZXBVUSUYLVVPVVQVEWQWCUBWOWEWFWGZVUTUVKUVFWOXCWFZVVBWJVUSUVLU
+      SMZUYRVUIVVOVEWQVVNVVTVVSUVLWOWKWLZVVEUVLUVEWOWSWNWGZWJVUSUVJUSMZUVMUSMZV
+      UGVUJVEWQVUFUSUVJVVJVVMWTZVUFUSUVMVVJVWBWTZUVJUVMWOXDWNWGZVUCWOVDXEXFXGUY
+      LUVNUSMZUYFVUEVEWCVUFUSUVNVVJVWGWTZUVNUBXHWFWGZUVGUVOUBXIWFZUYAUBVDXJXFXG
+      UYMUVPUSMZUXTUYCVEWDUYDUSUVPUBVRVWKWTZUVPNXKWFWGWTVMUVQUWRUWSVCGAXLVOUXLU
+      XKUXOUVDUXKXMZXNXOUXLUXNUWLAUWNDUVDUWNDUKZUXKVWOUVDDUWNIXPVMVQZUXLUVTUWNM
+      ZUMZUXNUWAUXMVPSZUWSUVPUWTPUIZBUWNUPZUWLVWRUXNUXMUWOMZUXJUMZVXAUMZVXAVWRU
+      XCVWLUXNVXDVEUXLUXCVWQUXRVQZVWLVWRVWMVMUVPUXMUWSVCGBXLVOVWRVXCVXAVWRVXBUX
+      JVWRVWQUXIVXBUXLVWQXMZUXLUXIVWQUXLUXIUXJVWNXQVQZUVTUWRUWNXRVOZUXLUXJVWQUX
+      LUXIUXJVWNXSVQZXTXNXOVWRVWTUWKBUWNDUXLVWOVWQVWPVQZVWRUWAUWNMZUMZVWTVWSUWS
+      UVGUWTPUIZVWSUWSUVOUWTPUIZUOZUWKVXLUXCUYEUYFUMZUMZVWSUWOMZUXJUMZUMVWTVXOV
+      EVXLVXQVXSVXLUXCVXPVWRUXCVXKVXEVQZVXLUYEUYFUYEVXLVUBVMUYFVXLVWJVMXTXTVXLV
+      XRUXJVXLVXKVXBVXRVWRVXKXMZVWRVXBVXKVXHVQZUWAUXMUWNXRVOZVWRUXJVXKVXIVQZXTZ
+      XTUVGVWSUVOUWSUBVCGYAVKVXLVXMUWBVXNUWJVXLVXMVWSUWSUVEGYBPZPZSZVWSUWSUVFVY
+      FPZSZGYCPZUIZUWBVXLVXMVXSVYLUMZVYLVXLUXCUYRUYSVXMVYMVEVXTUYRVXLUYTVMZUYSV
+      XLVUAVMZUVEVWSUVFUWSVCGYDYEVXLVXSVYLVYEXNXOVXLVYLUVTUWAVYKUIUWBVXLVYHUVTV
+      YJUWAVYKVXLVYHNVWSPZUVTVXLUXCVXSUYMVYHVYPUKVXTVYEUYMVXLWDVMZNVWSUWSVCGYFY
+      EVXLVYPQUXMPZUVTVXLVYPQNVSSZVWSPZVYRVYSNVWSYGXFVXLVXKVXBUYPVYTVYRUKVYAVYB
+      UYPVXLWIVMZUWAUXMQUWNUWOYHYEYIVXLVWQUXIVYRUVTUKVWRVWQVXKVXFVQVWRUXIVXKVXG
+      VQUVTUWRUWNUWOYJVOYKZYKVXLVYJQVWSPZUWAVXLUXCVXSUYPVYJWUCUKVXTVYEWUAQVWSUW
+      SVCGYFYEVXLVXKVXBWUCUWAUKZVYAVYBUWAUXMUWNUWOYJVOZYKYLUVTUWAFVYKLYMYNYOVXL
+      VXNUWCVWSVPSZUWSUVNUWTPUIZCUWNUNZUWJVXLVXNVXSWUHUMZWUHVXLUXCVWHVXNWUIVEVX
+      TVWHVXLVWIVMUVNVWSUWSVCGCYPVOVXLVXSWUHVYEXNXOVXLWUGUWICUWNDVWRVWOVXKVXJVQ
+      VXLUWCUWNMZUMZWUGWUFUWSUVJUWTPUIZWUFUWSUVMUWTPUIZUMZUWIWUKUXCVWCVWDWUGWUN
+      VEVXLUXCWUJVXTVQZVWCWUKVWEVMVWDWUKVWFVMUVJWUFUVMUWSVCGYQYEWUKWULUWFWUMUWH
+      WUKWULWUFUWSUVHUWTPUIZWUFUWSUVIUWTPUIZULZUWFWUKUXCVVHVVIWULWURVEWUOVVHWUK
+      VVKVMVVIWUKVVLVMUVHWUFUVIUWSVCGYRYEWUKWUPUWDWUQUWEWUKWUPWUFUWSVYISZWUFUWS
+      VYGSZVYKUIZUWDWUKWUPWUFUWOMZUXJUMZWVAUMZWVAWUKUXCUYSUYRWUPWVDVEWUOVXLUYSW
+      UJVYOVQZVXLUYRWUJVYNVQZUVFWUFUVEUWSVCGYDYEWUKWVCWVAWUKWVBUXJWUKWUJVXRWVBV
+      XLWUJXMZVXLVXRWUJVYCVQZUWCVWSUWNXRVOVXLUXJWUJVYDVQXTZXNXOWUKWVAUWCUWAVYKU
+      IUWDWUKWUSUWCWUTUWAVYKWUKWUSQWUFPZUWCWUKUXCWVCUYPWUSWVJUKWUOWVIVXLUYPWUJW
+      UAVQZQWUFUWSVCGYFYEWUKWUJVXRWVJUWCUKWVGWVHUWCVWSUWNUWOYJVOYKZWUKWUTNWUFPZ
+      UWAWUKUXCWVCUYMWUTWVMUKWUOWVIVXLUYMWUJVYQVQZNWUFUWSVCGYFYEWUKWVMWUCUWAWUK
+      WVMVYSWUFPZWUCVYSNWUFYGXFWUKWUJVXRUYPWVOWUCUKWVGWVHWVKUWCVWSQUWNUWOYHYEYI
+      VXLWUDWUJWUEVQYKYKZYLUWCUWAFVYKLYMYNYOWUKWUQWUSWUTUKZUWEWUKWUQWVCWVQUMZWV
+      QWUKUXCUYSUYRWUQWVRVEWUOWVEWVFUVFWUFUVEUWSVCGYSYEWUKWVCWVQWVIXNXOWUKWUSUW
+      CWUTUWAWVLWVPYTYOUUAYOWUKWUMWUFUWSUVLVYFPSZWUTUKZUWHWUKWUMWVCWVTUMZWVTWUK
+      UXCVVTUYRWUMWWAVEWUOVVTWUKVWAVMWVFUVLWUFUVEUWSVCGYSYEWUKWVCWVTWVIXNXOWUKW
+      VSUWGWUTUWAWUKWVSUVTUWCGUUBPZSZUWGWUKWVSWUFUWSUVKVYFPSZWUSWWBSZWWCWUKUXCW
+      VCUVKUSMZUYSUMWVSWWEUKWUOWVIWUKWWFUYSWWFWUKVVPWWFVVRUVKWOWKWLVMWVEXTUVKWU
+      FUVFUWSVCGUUCYEWUKWWDUVTWUSUWCWWBWUKWWDUBWUFPZUVTWUKUXCWVCUYLWWDWWGUKWUOW
+      VIUYLWUKWCVMUBWUFUWSVCGYFYEWUKWWGVYPUVTWUKWWGUYAWUFPZVYPUYAUBWUFXJXFWUKWU
+      JVXRUYMWWHVYPUKWVGWVHWVNUWCVWSNUWNUWOYHYEYIVXLVYPUVTUKWUJWUBVQYKYKWVLUUDY
+      KEWWBUVTUWCJUUEUUFWVPYTYOUUGYOUUHYOUUIYOUUJYOUUJYOUUKYOUVDUWMUWPUWQUVDUWO
+      UULUUMZUWMUWPVEUVDUSUXEUUNUUOZUWOMZWWIUVDUSUWNWWJUUPZWWKUVDUXFWWLUXGUSUXE
+      UWNUUQVKUWNVCMUSVCMWWKWWLVEGURUURUUSUWNUSWWJVCVCUUTWFUVAUWOWWJUVBVKZUWMUQ
+      UWOUVCVKUVDWWIUWPUWQVEWWMUWPVAUWOUVCVKYOXO $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .0. $.
+    $d b f x y z .< $.
+    pamnb0le.b $e |- B = ( Base ` W ) $.
+    pamnb0le.z $e |- .0. = ( 0g ` W ) $.
+    pamnb0le.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom zeroLe of PA minus ~ df-pamn (zero is below
+       or equal to every number) in a structure ` W ` whose base is not empty:
+       ` W ` satisfies the axiom ~ pamn0le exactly when the statement on the
+       right holds, where ` B ` is the base and the symbols of arithmetic are
+       read as the components of ` W ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnb0le $p |- ( .0. e. B -> ( W |=n ( A.n ` ( ( 0n <n ( BVar ` 0 ) )
+        \/n ( 0n =n ( BVar ` 0 ) ) ) ) <-> A. x e. B ( .0. .< x \/ .0. = x ) )
+        ) $=
+      ( wcel czeron cc0 cbvar cfv cltn co ceqn corn caln cmodn wbr cv wceq wo
+      wral vf cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex
+      syl pamn0lesf a1i modnsform syl2anc wa cconsn adantr c1 sformss csterm
+      1nn0 stermzero ax-mp clt 0lt1 0nn0 stermbvar mp2an mpbir pm3.2i
+      stermelnn0 sformlt mp3an sformeq sselii sformor satnalb simpr biantrurd
+      bitr4d eqcomi satnorb syl3anc ctvaln cplt satnltb simpld consncl simprd
+      jca tvalnzero eqtr4di tvalnbvar consn0 eqtrd breq12d breqi bitr4di bitrd
+      satneqb eqeq12d orbi12d raleqbidva 2ralbidva c0 wne csn cxp wf fconst6g
+      fvex nn0ex elmapg sylibr ne0i r19.3rzv ) EBIZDJKLMZNOZJYGPOZQOZRMZSTZEAUA
+      ZCTZEYMUBZUCZABUDZUEDUFMZUGUHOZUDZUIYSUDZYQYFYLUIUAZUEUAZYKDUJMZMTZUEYSUD
+      UIYSUDZUUAYFDUKIZYKKULMIZYLUUFUMYFDUNMZYRIZUUGYFYFUUJYFUOEUUIBYRGFUPUQZUU
+      IDUFURUSZUUHYFUTVAYKUEKUKDUIVBVCYFUUEYQUIUEYSYSYFUUBYSIZUUCYSIZVDZVDZUUEY
+      MUUBVEOZUUCYJUUDMTZAYRUDZYQUUPUUEUUOUUSVDZUUSUUPUUGYJUGIZUUEUUTUMYFUUGUUO
+      UULVFZUVAUUPVGULMZUGYJVGVHZYJUVCIZYHUVCIZYIUVCIZVDZUVFUVGUVFJVGVIMZIZYGUV
+      IIZVDZUVJUVKVGUGIZUVJVJVGVKVLZUVKKVGVMTZVNUVMKUGIZUVKUVOUMVJVOKVGVPVQVRZV
+      SZUVMJUGIZYGUGIZUVFUVLUMVJUVJUVSUVNJVGVTVLZUVKUVTUVQYGVGVTVLZJYGVGWAWBVRZ
+      UVGUVLUVRUVMUVSUVTUVGUVLUMVJUWAUWBJYGVGWCWBVRZVSUVMYHUGIZYIUGIZUVEUVHUMVJ
+      UVCUGYHUVDUWCWDZUVCUGYIUVDUWDWDZYHYIVGWEWBVRWDVAYJUUBUUCUKDAWFVCUUPUUOUUS
+      YFUUOWGZWHWIUUPUURYPAYRBYFYRBUBZUUOUWJYFBYRFWJVAVFUUPYMYRIZVDZUURUUQUUCYH
+      UUDMTZUUQUUCYIUUDMTZUCZYPUWLUUGUWEUWFUURUWOUMUUPUUGUWKUVBVFZUWEUWLUWGVAUW
+      FUWLUWHVAYHUUQYIUUCUKDWKWLUWLUWMYNUWNYOUWLUWMUUQUUCJDWMMZMOZUUQUUCYGUWQMO
+      ZDWNMZTZYNUWLUWMUUQYSIZUUNVDZUXAVDZUXAUWLUUGUVSUVTUWMUXDUMUWPUVSUWLUWAVAZ
+      UVTUWLUWBVAZJUUQYGUUCUKDWOWLUWLUXCUXAUWLUXBUUNUWLUWKUUMUXBUUPUWKWGZUUPUUM
+      UWKUUPUUMUUNUWIWPVFZYMUUBYRWQVCUUPUUNUWKUUPUUMUUNUWIWRVFWSZWHWIUWLUXAEYMU
+      WTTYNUWLUWREUWSYMUWTUWLUWRUUIEUWLUUGUXCUWRUUIUBUWPUXIUUQUUCUKDWTVCGXAZUWL
+      UWSKUUQMZYMUWLUUGUXCUVPUWSUXKUBUWPUXIUVPUWLVOVAKUUQUUCUKDXBWLUWLUWKUUMUXK
+      YMUBUXGUXHYMUUBYRYSXCVCXDZXEEYMCUWTHXFXGXHUWLUWNUWRUWSUBZYOUWLUWNUXCUXMVD
+      ZUXMUWLUUGUVSUVTUWNUXNUMUWPUXEUXFJUUQYGUUCUKDXIWLUWLUXCUXMUXIWHWIUWLUWREU
+      WSYMUXJUXLXJXHXKXHXLXHXMXHYFYQYTUUAYFYSXNXOZYQYTUMYFUGUUIXPXQZYSIZUXOYFUG
+      YRUXPXRZUXQYFUUJUXRUUKUGUUIYRXSUSYRUKIUGUKIUXQUXRUMDUFXTYAYRUGUXPUKUKYBVQ
+      YCYSUXPYDUSZYQUEYSYEUSYFUXOYTUUAUMUXSYTUIYSYEUSXHWI $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .0. $.
+    $d b f x y z .1. $.
+    $d b f x y z .< $.
+    pamnb0lt1.b $e |- B = ( Base ` W ) $.
+    pamnb0lt1.z $e |- .0. = ( 0g ` W ) $.
+    pamnb0lt1.o $e |- .1. = ( 1r ` W ) $.
+    pamnb0lt1.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom zeroLtOne of PA minus ~ df-pamn (zero is
+       below one) in a structure ` W ` whose base is not empty:  ` W `
+       satisfies the axiom ~ pamn0lt1 exactly when the statement on the right
+       holds, where ` B ` is the base and the symbols of arithmetic are read as
+       the components of ` W ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnb0lt1 $p |- ( .0. e. B -> ( W |=n ( 0n <n 1n ) <-> .0. .< .1. ) )
+        $=
+      ( wcel czeron conen cltn co cmodn wbr vf cbs cfv cn0 cmap wral vb cv
+      csatn cvv cc0 csform wb c0g id eleq12i sylib elfvex syl pamn0lt1sf a1i
+      modnsform syl2anc wa ctvaln cplt adantr csterm 0nn0 stermzero ax-mp
+      stermelnn0 stermone satnltb syl3anc simpr biantrurd bitr4d wceq tvalnzero
+      eqtr4di cur tvalnone breq12d breqi bitr4di bitrd 2ralbidva c0 wne csn cxp
+      wf fconst6g fvex nn0ex elmapg mp2an sylibr ne0i r19.3rzv ) EAJZDKLMNZOPZE
+      CBPZQDRSZTUANZUBZUCXCUBZXAWRWTUCUDZQUDZWSDUESSPZQXCUBUCXCUBZXEWRDUFJZWSUG
+      UHSJZWTXIUIWRDUJSZXBJZXJWRWRXMWRUKEXLAXBGFULUMZXLDRUNUOZXKWRUPUQWSQUGUFDU
+      CURUSWRXHXAUCQXCXCWRXFXCJXGXCJUTZUTZXHXFXGKDVASZSNZXFXGLXRSNZDVBSZPZXAXQX
+      HXPYBUTZYBXQXJKTJZLTJZXHYCUIWRXJXPXOVCZYDXQKUGVDSZJZYDUGTJZYHVEUGVFVGKUGV
+      HVGUQYEXQLYGJZYEYIYJVEUGVIVGLUGVHVGUQKXFLXGUFDVJVKXQXPYBWRXPVLZVMVNXQYBEC
+      YAPXAXQXSEXTCYAXQXSXLEXQXJXPXSXLVOYFYKXFXGUFDVPUSGVQXQXTDVRSZCXQXJXPXTYLV
+      OYFYKXFXGUFDVSUSHVQVTECBYAIWAWBWCWDWCWRXAXDXEWRXCWEWFZXAXDUIWRTXLWGWHZXCJ
+      ZYMWRTXBYNWIZYOWRXMYPXNTXLXBWJUOXBUFJTUFJYOYPUIDRWKWLXBTYNUFUFWMWNWOXCYNW
+      PUOZXAQXCWQUOWRYMXDXEUIYQXDUCXCWQUOWCVN $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .0. $.
+    $d b f x y z .1. $.
+    $d b f x y z .< $.
+    pamnb1le.b $e |- B = ( Base ` W ) $.
+    pamnb1le.z $e |- .0. = ( 0g ` W ) $.
+    pamnb1le.o $e |- .1. = ( 1r ` W ) $.
+    pamnb1le.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom oneLeOfZeroLt of PA minus ~ df-pamn (every
+       number above zero is at least one) in a structure ` W ` whose base is
+       not empty:  ` W ` satisfies the axiom ~ pamn1le exactly when the
+       statement on the right holds, where ` B ` is the base and the symbols of
+       arithmetic are read as the components of ` W ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnb1le $p |- ( .0. e. B -> ( W |=n ( A.n ` ( ( 0n <n ( BVar ` 0 ) )
+        ->n ( ( 1n <n ( BVar ` 0 ) ) \/n ( 1n =n ( BVar ` 0 ) ) ) ) ) <-> A. x
+        e. B ( .0. .< x -> ( .1. .< x \/ .1. = x ) ) ) ) $=
+      ( wcel czeron cc0 cbvar cfv cltn co conen ceqn corn cimn caln cmodn wbr
+      cv wceq wo wi wral vf cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i
+      sylib elfvex syl pamn1lesf a1i modnsform syl2anc wa cconsn adantr c1
+      sformss csterm 1nn0 stermzero ax-mp clt 0lt1 0nn0 stermbvar mp2an mpbir
+      pm3.2i stermelnn0 sformlt mp3an stermone sformeq sselii sformor lkndimcln
+      satnalb simpr biantrurd bitr4d eqcomi jca simpld consncl simprd eqthnmim
+      ctvaln cplt satnltb syl3anc tvalnzero eqtr4di tvalnbvar consn0 eqtrd
+      breq12d breqi bitr4di bitrd satnorb cur tvalnone satneqb eqeq12d orbi12d
+      imbi12d raleqbidva 2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex elmapg
+      sylibr ne0i r19.3rzv ) FBKZELMNOZPQZRYRPQZRYRSQZTQZUAQZUBOZUCUDZFAUEZCUDZ
+      DUUFCUDZDUUFUFZUGZUHZABUIZUJEUKOZULUMQZUIZUNUUNUIZUULYQUUEUNUEZUJUEZUUDEU
+      OOZOUDZUJUUNUIUNUUNUIZUUPYQEUPKZUUDMUQOKZUUEUVAURYQEUSOZUUMKZUVBYQYQUVEYQ
+      UTFUVDBUUMHGVAVBZUVDEUKVCVDZUVCYQVEVFUUDUJMUPEUNVGVHYQUUTUULUNUJUUNUUNYQU
+      UQUUNKZUURUUNKZVIZVIZUUTUUFUUQVJQZUURUUCUUSOUDZAUUMUIZUULUVKUUTUVJUVNVIZU
+      VNUVKUVBUUCULKZUUTUVOURYQUVBUVJUVGVKZUVPUVKVLUQOZULUUCVLVMZYSUVRKZUUBUVRK
+      ZUUCUVRKUVTLVLVNOZKZYRUWBKZVIZUWCUWDVLULKZUWCVOVLVPVQZUWDMVLVRUDZVSUWFMUL
+      KZUWDUWHURVOVTMVLWAWBWCZWDUWFLULKZYRULKZUVTUWEURVOUWCUWKUWGLVLWEVQZUWDUWL
+      UWJYRVLWEVQZLYRVLWFWGWCZUWAYTUVRKZUUAUVRKZVIZUWPUWQUWPRUWBKZUWDVIZUWSUWDU
+      WFUWSVOVLWHVQZUWJWDZUWFRULKZUWLUWPUWTURVOUWSUXCUXARVLWEVQZUWNRYRVLWFWGWCZ
+      UWQUWTUXBUWFUXCUWLUWQUWTURVOUXDUWNRYRVLWIWGWCZWDUWFYTULKZUUAULKZUWAUWRURV
+      OUVRULYTUVSUXEWJZUVRULUUAUVSUXFWJZYTUUAVLWKWGWCZYSUUBVLWLWBWJVFUUCUUQUURU
+      PEAWMVHUVKUVJUVNYQUVJWNZWOWPUVKUVMUUKAUUMBYQUUMBUFZUVJUXMYQBUUMGWQVFVKUVK
+      UUFUUMKZVIZUVMUVLUURYSUUSOUDZUVLUURUUBUUSOUDZUHZUUKUXOUVBUVTUWAVIZVIZUVLU
+      UNKZUVIVIZVIUVMUXRURUXOUXTUYBUXOUVBUXSUVKUVBUXNUVQVKZUXOUVTUWAUVTUXOUWOVF
+      UWAUXOUXKVFWRWRUXOUYAUVIUXOUXNUVHUYAUVKUXNWNZUVKUVHUXNUVKUVHUVIUXLWSVKZUU
+      FUUQUUMWTVHUVKUVIUXNUVKUVHUVIUXLXAVKWRZWRYSUVLUUBUURVLUPEXBVDUXOUXPUUGUXQ
+      UUJUXOUXPUVLUURLEXCOZOQZUVLUURYRUYGOQZEXDOZUDZUUGUXOUXPUYBUYKVIZUYKUXOUVB
+      UWKUWLUXPUYLURUYCUWKUXOUWMVFUWLUXOUWNVFZLUVLYRUURUPEXEXFUXOUYBUYKUYFWOWPU
+      XOUYKFUUFUYJUDUUGUXOUYHFUYIUUFUYJUXOUYHUVDFUXOUVBUYBUYHUVDUFUYCUYFUVLUURU
+      PEXGVHHXHUXOUYIMUVLOZUUFUXOUVBUYBUWIUYIUYNUFUYCUYFUWIUXOVTVFMUVLUURUPEXIX
+      FUXOUXNUVHUYNUUFUFUYDUYEUUFUUQUUMUUNXJVHXKZXLFUUFCUYJJXMXNXOUXOUXQUVLUURY
+      TUUSOUDZUVLUURUUAUUSOUDZUGZUUJUXOUVBUXGUXHUXQUYRURUYCUXGUXOUXIVFUXHUXOUXJ
+      VFYTUVLUUAUURUPEXPXFUXOUYPUUHUYQUUIUXOUYPUVLUURRUYGOQZUYIUYJUDZUUHUXOUYPU
+      YBUYTVIZUYTUXOUVBUXCUWLUYPVUAURUYCUXCUXOUXDVFZUYMRUVLYRUURUPEXEXFUXOUYBUY
+      TUYFWOWPUXOUYTDUUFUYJUDUUHUXOUYSDUYIUUFUYJUXOUYSEXQOZDUXOUVBUYBUYSVUCUFUY
+      CUYFUVLUURUPEXRVHIXHZUYOXLDUUFCUYJJXMXNXOUXOUYQUYSUYIUFZUUIUXOUYQUYBVUEVI
+      ZVUEUXOUVBUXCUWLUYQVUFURUYCVUBUYMRUVLYRUURUPEXSXFUXOUYBVUEUYFWOWPUXOUYSDU
+      YIUUFVUDUYOXTXOYAXOYBXOYCXOYDXOYQUULUUOUUPYQUUNYEYFZUULUUOURYQULUVDYGYHZU
+      UNKZVUGYQULUUMVUHYIZVUIYQUVEVUJUVFULUVDUUMYJVDUUMUPKULUPKVUIVUJUREUKYKYLU
+      UMULVUHUPUPYMWBYNUUNVUHYOVDZUULUJUUNYPVDYQVUGUUOUUPURVUKUUOUNUUNYPVDXOWP
+      $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .+ $.
+    $d b f x y z .0. $.
+    $d b f x y z .< $.
+    pamnbaddlt.b $e |- B = ( Base ` W ) $.
+    pamnbaddlt.p $e |- .+ = ( +g ` W ) $.
+    pamnbaddlt.z $e |- .0. = ( 0g ` W ) $.
+    pamnbaddlt.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom addLtAdd of PA minus ~ df-pamn (adding a
+       number on the right preserves the strict order) in a structure ` W `
+       whose base is not empty:  ` W ` satisfies the axiom ~ pamnaddlt exactly
+       when the statement on the right holds, where ` B ` is the base and the
+       symbols of arithmetic are read as the components of ` W ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnbaddlt $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( A.n ` ( ( (
+        BVar ` 2 ) <n ( BVar ` 1 ) ) ->n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) <n
+        ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) ) ) ) ) ) <-> A. x e. B A. y e. B A. z
+        e. B ( x .< y -> ( x .+ z ) .< ( y .+ z ) ) ) ) $=
+      ( wcel c2 cbvar cfv c1 cltn co cc0 cpln cimn caln cmodn wbr cv wi wral vf
+      cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnaddltsf a1i modnsform syl2anc wa cconsn adantr sformss caddc c3
+      csterm clt 2lt3 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 pm3.2i
+      stermelnn0 ax-mp sformlt mp3an 3pos 0nn0 stermplncl lkndimcln 2p1e3
+      fveq2i eleqtrri sselii sformaln 1p1e2 satnalb simpr biantrurd bitr4d wceq
+      eqcomi simpld consncl simprd jca eqthnmim ctvaln cplt satnltb syl3anc
+      tvalnbvar consnp1 eqtr3id 0p1e1 consn0 eqtrd breq12d breqi bitr4di bitrd
+      cplusg tvalnpln oveq12d oveqi eqtr4di imbi12d raleqbidva 2ralbidva c0 wne
+      csn cxp wf fconst6g fvex nn0ex elmapg sylibr ne0i r19.3rzv ) HDMZGNOPZQOP
+      ZRSZUUETOPZUASZUUFUUHUASZRSZUBSZUCPZUCPZUCPZUDUEZAUFZBUFZFUEZUUQCUFZESZUU
+      RUUTESZFUEZUGZCDUHZBDUHZADUHZUIGUJPZUKULSZUHZUMUVIUHZUVGUUDUUPUMUFZUIUFZU
+      UOGUNPZPUEZUIUVIUHUMUVIUHZUVKUUDGUOMZUUOTUPPMZUUPUVPUQUUDGURPZUVHMZUVQUUD
+      UUDUVTUUDUSHUVSDUVHKIUTVAZUVSGUJVBVCZUVRUUDVDVEUUOUITUOGUMVFVGUUDUVOUVGUM
+      UIUVIUVIUUDUVLUVIMZUVMUVIMZVHZVHZUVOUUQUVLVISZUVMUUNUVNPUEZAUVHUHZUVGUWFU
+      VOUWEUWIVHZUWIUWFUVQUUNUKMZUVOUWJUQUUDUVQUWEUWBVJZUWKUWFQUPPZUKUUNQVKUUNU
+      WMMZUUMQQVLSZUPPZMZUUMNUPPZUWPUUMUWRMZUULNQVLSZUPPZMZUULVMUPPZUXAUUGUXCMZ
+      UUKUXCMZUULUXCMUXDUUEVMVNPZMZUUFUXFMZVHZUXGUXHUXGNVMVOUEZVPVMUKMZNUKMZUXG
+      UXJUQVQVRNVMVSVTWAZUXHQVMVOUEZWBUXKQUKMZUXHUXNUQVQWCQVMVSVTWAZWDUXKUUEUKM
+      ZUUFUKMZUXDUXIUQVQUXGUXQUXMUUEVMWEWFZUXHUXRUXPUUFVMWEWFZUUEUUFVMWGWHWAZUX
+      EUUIUXFMZUUJUXFMZVHZUYBUYCUXGUUHUXFMZUYBUXMUYETVMVOUEZWIUXKTUKMZUYEUYFUQV
+      QWJTVMVSVTWAZUUEUUHVMWKVTZUXHUYEUYCUXPUYHUUFUUHVMWKVTZWDUXKUUIUKMZUUJUKMZ
+      UXEUYDUQVQUYBUYKUYIUUIVMWEWFZUYCUYLUYJUUJVMWEWFZUUIUUJVMWGWHWAZUUGUUKVMWL
+      VTZUWTVMUPWMWNWOUXLUULUKMZUWSUXBUQVRUXCUKUULVMVKUYPWPZUULNWQVTWAZUWONUPWR
+      WNWOUXOUUMUKMZUWNUWQUQWCUWRUKUUMNVKUYSWPZUUMQWQVTWAWPVEUUNUVLUVMUOGAWSVGU
+      WFUWEUWIUUDUWEWTZXAXBUWFUWHUVFAUVHDUUDUVHDXCZUWEVUCUUDDUVHIXDVEVJZUWFUUQU
+      VHMZVHZUWHUURUWGVISZUVMUUMUVNPUEZBUVHUHZUVFVUFUWHUWGUVIMZUWDVHZVUIVHZVUIV
+      UFUVQUYTUWHVULUQUWFUVQVUEUWLVJZUYTVUFVUAVEUUMUWGUVMUOGBWSVGVUFVUKVUIVUFVU
+      JUWDVUFVUEUWCVUJUWFVUEWTZUWFUWCVUEUWFUWCUWDVUBXEVJZUUQUVLUVHXFVGZUWFUWDVU
+      EUWFUWCUWDVUBXGVJZXHXAXBVUFVUHUVEBUVHDUWFVUCVUEVUDVJZVUFUURUVHMZVHZVUHUUT
+      VUGVISZUVMUULUVNPUEZCUVHUHZUVEVUTVUHVUGUVIMZUWDVHZVVCVHZVVCVUTUVQUYQVUHVV
+      FUQVUFUVQVUSVUMVJZUYQVUTUYRVEUULVUGUVMUOGCWSVGVUTVVEVVCVUTVVDUWDVUTVUSVUJ
+      VVDVUFVUSWTZVUFVUJVUSVUPVJZUURUWGUVHXFVGZVUFUWDVUSVUQVJZXHXAXBVUTVVBUVDCU
+      VHDVUFVUCVUSVURVJVUTUUTUVHMZVHZVVBVVAUVMUUGUVNPUEZVVAUVMUUKUVNPUEZUGZUVDV
+      VMUVQUXDUXEVHZVHZVVAUVIMZUWDVHZVHVVBVVPUQVVMVVRVVTVVMUVQVVQVUTUVQVVLVVGVJ
+      ZVVMUXDUXEUXDVVMUYAVEUXEVVMUYOVEXHXHVVMVVSUWDVVMVVLVVDVVSVUTVVLWTZVUTVVDV
+      VLVVJVJZUUTVUGUVHXFVGVUTUWDVVLVVKVJXHZXHUUGVVAUUKUVMVMUOGXIVCVVMVVNUUSVVO
+      UVCVVMVVNVVAUVMUUEGXJPZPSZVVAUVMUUFVWEPSZGXKPZUEZUUSVVMVVNVVTVWIVHZVWIVVM
+      UVQUXQUXRVVNVWJUQVWAUXQVVMUXSVEZUXRVVMUXTVEZUUEVVAUUFUVMUOGXLXMVVMVVTVWIV
+      WDXAXBVVMVWIUUQUURVWHUEUUSVVMVWFUUQVWGUURVWHVVMVWFNVVAPZUUQVVMUVQVVTUXLVW
+      FVWMXCVWAVWDUXLVVMVRVENVVAUVMUOGXNXMVVMVWMQVUGPZUUQVVMVWMUWOVVAPZVWNUWONV
+      VAWRWNVVMVVLVVDUXOVWOVWNXCVWBVWCUXOVVMWCVEZUUTVUGQUVHUVIXOXMXPVVMVWNTUWGP
+      ZUUQVVMVWNTQVLSZVUGPZVWQVWRQVUGXQWNVVMVUSVUJUYGVWSVWQXCVUTVUSVVLVVHVJZVUT
+      VUJVVLVVIVJZUYGVVMWJVEZUURUWGTUVHUVIXOXMXPVVMVUEUWCVWQUUQXCVUTVUEVVLVUFVU
+      EVUSVUNVJVJVUTUWCVVLVUFUWCVUSVUOVJVJUUQUVLUVHUVIXRVGXSXSXSZVVMVWGQVVAPZUU
+      RVVMUVQVVTUXOVWGVXDXCVWAVWDVWPQVVAUVMUOGXNXMVVMVXDTVUGPZUURVVMVXDVWRVVAPZ
+      VXEVWRQVVAXQWNVVMVVLVVDUYGVXFVXEXCVWBVWCVXBUUTVUGTUVHUVIXOXMXPVVMVUSVUJVX
+      EUURXCVWTVXAUURUWGUVHUVIXRVGXSXSZXTUUQUURFVWHLYAYBYCVVMVVOVVAUVMUUIVWEPSZ
+      VVAUVMUUJVWEPSZVWHUEZUVCVVMVVOVVTVXJVHZVXJVVMUVQUYKUYLVVOVXKUQVWAUYKVVMUY
+      MVEUYLVVMUYNVEUUIVVAUUJUVMUOGXLXMVVMVVTVXJVWDXAXBVVMVXJUVAUVBVWHUEUVCVVMV
+      XHUVAVXIUVBVWHVVMVXHUUQUUTGYDPZSZUVAVVMVXHVWFVVAUVMUUHVWEPSZVXLSZVXMVVMUV
+      QVVTUXQUUHUKMZVHVXHVXOXCVWAVWDVVMUXQVXPVWKVXPVVMUYEVXPUYHUUHVMWEWFVEZXHUU
+      EVVAUUHUVMUOGYEXMVVMVWFUUQVXNUUTVXLVXCVVMVXNTVVAPZUUTVVMUVQVVTUYGVXNVXRXC
+      VWAVWDVXBTVVAUVMUOGXNXMVVMVVLVVDVXRUUTXCVWBVWCUUTVUGUVHUVIXRVGXSZYFXSEVXL
+      UUQUUTJYGYHVVMVXIUURUUTVXLSZUVBVVMVXIVWGVXNVXLSZVXTVVMUVQVVTUXRVXPVHVXIVY
+      AXCVWAVWDVVMUXRVXPVWLVXQXHUUFVVAUUHUVMUOGYEXMVVMVWGUURVXNUUTVXLVXGVXSYFXS
+      EVXLUURUUTJYGYHXTUVAUVBFVWHLYAYBYCYIYCYJYCYJYCYJYCYKYCUUDUVGUVJUVKUUDUVIY
+      LYMZUVGUVJUQUUDUKUVSYNYOZUVIMZVYBUUDUKUVHVYCYPZVYDUUDUVTVYEUWAUKUVSUVHYQV
+      CUVHUOMUKUOMVYDVYEUQGUJYRYSUVHUKVYCUOUOYTVTUUAUVIVYCUUBVCZUVGUIUVIUUCVCUU
+      DVYBUVJUVKUQVYFUVJUMUVIUUCVCYCXB $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .x. $.
+    $d b f x y z .0. $.
+    pamnbmul0.b $e |- B = ( Base ` W ) $.
+    pamnbmul0.t $e |- .x. = ( .r ` W ) $.
+    pamnbmul0.z $e |- .0. = ( 0g ` W ) $.
+    $( The meaning of the axiom mulZero of PA minus ~ df-pamn
+       (multiplication by zero gives zero) in a structure ` W ` whose base is
+       not empty:  ` W ` satisfies the axiom ~ pamnmul0 exactly when the
+       statement on the right holds, where ` B ` is the base and the symbols of
+       arithmetic are read as the components of ` W ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnbmul0 $p |- ( .0. e. B -> ( W |=n ( A.n ` ( ( ( BVar ` 0 ) .n 0n )
+        =n 0n ) ) <-> A. x e. B ( x .x. .0. ) = .0. ) ) $=
+      ( wcel cc0 cbvar cfv czeron cmun co ceqn caln cmodn wbr cv wceq wral vf
+      cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnmul0sf a1i modnsform syl2anc wa cconsn adantr c1 sformss csterm clt
+      0lt1 1nn0 0nn0 stermbvar mp2an mpbir stermzero ax-mp stermmuncl pm3.2i
+      stermelnn0 sformeq mp3an sselii satnalb simpr biantrurd bitr4d eqcomi
+      ctvaln satneqb syl3anc simpld consncl simprd jca cmulr tvalnmun tvalnbvar
+      consn0 eqtrd tvalnzero eqtr4di oveq12d oveqi eqeq12d bitrd raleqbidva
+      2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex elmapg sylibr ne0i
+      r19.3rzv ) EBIZDJKLZMNOZMPOZQLZRSZATZECOZEUAZABUBZUCDUDLZUEUFOZUBZUGYKUBZ
+      YIXTYEUGTZUCTZYDDUHLZLSZUCYKUBUGYKUBZYMXTDUIIZYDJUJLIZYEYRUKXTDULLZYJIZYS
+      XTXTUUBXTUMEUUABYJHFUNUOZUUADUDUPUQZYTXTURUSYDUCJUIDUGUTVAXTYQYIUGUCYKYKX
+      TYNYKIZYOYKIZVBZVBZYQYFYNVCOZYOYCYPLSZAYJUBZYIUUHYQUUGUUKVBZUUKUUHYSYCUEI
+      ZYQUULUKXTYSUUGUUDVDZUUMUUHVEUJLZUEYCVEVFYCUUOIZYBVEVGLZIZMUUQIZVBZUURUUS
+      YAUUQIZUUSUURUVAJVEVHSZVIVEUEIZJUEIZUVAUVBUKVJVKJVEVLVMVNZUVCUUSVJVEVOVPZ
+      YAMVEVQVMZUVFVRUVCYBUEIZMUEIZUUPUUTUKVJUURUVHUVGYBVEVSVPZUUSUVIUVFMVEVSVP
+      ZYBMVEVTWAVNWBUSYCYNYOUIDAWCVAUUHUUGUUKXTUUGWDZWEWFUUHUUJYHAYJBXTYJBUAZUU
+      GUVMXTBYJFWGUSVDUUHYFYJIZVBZUUJUUIYOYBDWHLZLOZUUIYOMUVPLOZUAZYHUVOUUJUUIY
+      KIZUUFVBZUVSVBZUVSUVOYSUVHUVIUUJUWBUKUUHYSUVNUUNVDZUVHUVOUVJUSUVIUVOUVKUS
+      ZYBUUIMYOUIDWIWJUVOUWAUVSUVOUVTUUFUVOUVNUUEUVTUUHUVNWDZUUHUUEUVNUUHUUEUUF
+      UVLWKVDZYFYNYJWLVAUUHUUFUVNUUHUUEUUFUVLWMVDWNZWEWFUVOUVQYGUVREUVOUVQYFEDW
+      OLZOZYGUVOUVQUUIYOYAUVPLOZUVRUWHOZUWIUVOYSUWAYAUEIZUVIVBUVQUWKUAUWCUWGUVO
+      UWLUVIUWLUVOUVAUWLUVEYAVEVSVPUSUWDWNYAUUIMYOUIDWPWJUVOUWJYFUVREUWHUVOUWJJ
+      UUILZYFUVOYSUWAUVDUWJUWMUAUWCUWGUVDUVOVKUSJUUIYOUIDWQWJUVOUVNUUEUWMYFUAUW
+      EUWFYFYNYJYKWRVAWSUVOUVRUUAEUVOYSUWAUVRUUAUAUWCUWGUUIYOUIDWTVAHXAZXBWSCUW
+      HYFEGXCXAUWNXDXEXFXEXGXEXTYIYLYMXTYKXHXIZYIYLUKXTUEUUAXJXKZYKIZUWOXTUEYJU
+      WPXLZUWQXTUUBUWRUUCUEUUAYJXMUQYJUIIUEUIIUWQUWRUKDUDXNXOYJUEUWPUIUIXPVMXQY
+      KUWPXRUQZYIUCYKXSUQXTUWOYLYMUKUWSYLUGYKXSUQXEWF $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .x. $.
+    $d b f x y z .0. $.
+    $d b f x y z .1. $.
+    pamnbmul1.b $e |- B = ( Base ` W ) $.
+    pamnbmul1.t $e |- .x. = ( .r ` W ) $.
+    pamnbmul1.z $e |- .0. = ( 0g ` W ) $.
+    pamnbmul1.o $e |- .1. = ( 1r ` W ) $.
+    $( The meaning of the axiom mulOne of PA minus ~ df-pamn (one is a right
+       identity for multiplication) in a structure ` W ` whose base is not
+       empty:  ` W ` satisfies the axiom ~ pamnmul1 exactly when the statement
+       on the right holds, where ` B ` is the base and the symbols of
+       arithmetic are read as the components of ` W ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnbmul1 $p |- ( .0. e. B -> ( W |=n ( A.n ` ( ( ( BVar ` 0 ) .n 1n )
+        =n ( BVar ` 0 ) ) ) <-> A. x e. B ( x .x. .1. ) = x ) ) $=
+      ( wcel cc0 cbvar cfv conen cmun co ceqn caln cmodn wbr cv wceq wral vf
+      cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnmul1sf a1i modnsform syl2anc wa cconsn adantr c1 sformss csterm clt
+      0lt1 1nn0 0nn0 stermbvar mp2an mpbir stermone ax-mp stermmuncl pm3.2i
+      stermelnn0 sformeq mp3an sselii satnalb simpr biantrurd bitr4d eqcomi
+      ctvaln satneqb syl3anc simpld consncl simprd jca cmulr tvalnmun tvalnbvar
+      consn0 eqtrd cur tvalnone eqtr4di oveq12d oveqi eqeq12d bitrd raleqbidva
+      2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex elmapg sylibr ne0i
+      r19.3rzv ) FBKZELMNZOPQZYDRQZSNZTUAZAUBZDCQZYIUCZABUDZUEEUFNZUGUHQZUDZUIY
+      NUDZYLYCYHUIUBZUEUBZYGEUJNZNUAZUEYNUDUIYNUDZYPYCEUKKZYGLULNKZYHUUAUMYCEUN
+      NZYMKZUUBYCYCUUEYCUOFUUDBYMIGUPUQZUUDEUFURUSZUUCYCUTVAYGUELUKEUIVBVCYCYTY
+      LUIUEYNYNYCYQYNKZYRYNKZVDZVDZYTYIYQVEQZYRYFYSNUAZAYMUDZYLUUKYTUUJUUNVDZUU
+      NUUKUUBYFUGKZYTUUOUMYCUUBUUJUUGVFZUUPUUKVGULNZUGYFVGVHYFUURKZYEVGVINZKZYD
+      UUTKZVDZUVAUVBUVBOUUTKZUVAUVBLVGVJUAZVKVGUGKZLUGKZUVBUVEUMVLVMLVGVNVOVPZU
+      VFUVDVLVGVQVRZYDOVGVSVOZUVHVTUVFYEUGKZYDUGKZUUSUVCUMVLUVAUVKUVJYEVGWAVRZU
+      VBUVLUVHYDVGWAVRZYEYDVGWBWCVPWDVAYFYQYRUKEAWEVCUUKUUJUUNYCUUJWFZWGWHUUKUU
+      MYKAYMBYCYMBUCZUUJUVPYCBYMGWIVAVFUUKYIYMKZVDZUUMUULYRYEEWJNZNQZUULYRYDUVS
+      NQZUCZYKUVRUUMUULYNKZUUIVDZUWBVDZUWBUVRUUBUVKUVLUUMUWEUMUUKUUBUVQUUQVFZUV
+      KUVRUVMVAUVLUVRUVNVAZYEUULYDYRUKEWKWLUVRUWDUWBUVRUWCUUIUVRUVQUUHUWCUUKUVQ
+      WFZUUKUUHUVQUUKUUHUUIUVOWMVFZYIYQYMWNVCUUKUUIUVQUUKUUHUUIUVOWOVFWPZWGWHUV
+      RUVTYJUWAYIUVRUVTYIDEWQNZQZYJUVRUVTUWAUULYROUVSNQZUWKQZUWLUVRUUBUWDUVLOUG
+      KZVDUVTUWNUCUWFUWJUVRUVLUWOUWGUWOUVRUVDUWOUVIOVGWAVRVAWPYDUULOYRUKEWRWLUV
+      RUWAYIUWMDUWKUVRUWALUULNZYIUVRUUBUWDUVGUWAUWPUCUWFUWJUVGUVRVMVALUULYRUKEW
+      SWLUVRUVQUUHUWPYIUCUWHUWIYIYQYMYNWTVCXAZUVRUWMEXBNZDUVRUUBUWDUWMUWRUCUWFU
+      WJUULYRUKEXCVCJXDXEXACUWKYIDHXFXDUWQXGXHXIXHXJXHYCYLYOYPYCYNXKXLZYLYOUMYC
+      UGUUDXMXNZYNKZUWSYCUGYMUWTXOZUXAYCUUEUXBUUFUGUUDYMXPUSYMUKKUGUKKUXAUXBUME
+      UFXQXRYMUGUWTUKUKXSVOXTYNUWTYAUSZYLUEYNYBUSYCUWSYOYPUMUXCYOUIYNYBUSXHWH
+      $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .x. $.
+    $d b f x y z .0. $.
+    pamnbmulass.b $e |- B = ( Base ` W ) $.
+    pamnbmulass.t $e |- .x. = ( .r ` W ) $.
+    pamnbmulass.z $e |- .0. = ( 0g ` W ) $.
+    $( The meaning of the axiom mulAssoc of PA minus ~ df-pamn
+       (multiplication is associative) in a structure ` W ` whose base is not
+       empty:  ` W ` satisfies the axiom ~ pamnmulass exactly when the
+       statement on the right holds, where ` B ` is the base and the symbols of
+       arithmetic are read as the components of ` W ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnbmulass $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( A.n ` ( ( ( (
+        BVar ` 2 ) .n ( BVar ` 1 ) ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) .n ( (
+        BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) <-> A. x e. B A. y e. B A. z e.
+        B ( ( x .x. y ) .x. z ) = ( x .x. ( y .x. z ) ) ) ) $=
+      ( wcel c2 cbvar cfv c1 cmun co cc0 ceqn caln cmodn wbr cv wceq wral vf
+      cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnmulasssf a1i modnsform syl2anc wa cconsn adantr sformss caddc c3
+      csterm clt 2lt3 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 stermmuncl 3pos
+      0nn0 pm3.2i stermelnn0 ax-mp sformeq mp3an 2p1e3 fveq2i eleqtrri sselii
+      sformaln 1p1e2 satnalb simpr biantrurd bitr4d eqcomi simpld consncl
+      simprd jca ctvaln satneqb syl3anc cmulr tvalnmun tvalnbvar consnp1
+      eqtr3id 0p1e1 consn0 eqtrd oveq12d oveqi eqtr4di eqeq12d bitrd raleqbidva
+      2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex elmapg sylibr ne0i
+      r19.3rzv ) GDKZFLMNZOMNZPQZRMNZPQZYOYPYRPQZPQZSQZTNZTNZTNZUAUBZAUCZBUCZEQ
+      ZCUCZEQZUUGUUHUUJEQZEQZUDZCDUEZBDUEZADUEZUFFUGNZUHUIQZUEZUJUUSUEZUUQYNUUF
+      UJUCZUFUCZUUEFUKNZNUBZUFUUSUEUJUUSUEZUVAYNFULKZUUERUMNKZUUFUVFUNYNFUONZUU
+      RKZUVGYNYNUVJYNUPGUVIDUURJHUQURZUVIFUGUSUTZUVHYNVAVBUUEUFRULFUJVCVDYNUVEU
+      UQUJUFUUSUUSYNUVBUUSKZUVCUUSKZVEZVEZUVEUUGUVBVFQZUVCUUDUVDNUBZAUURUEZUUQU
+      VPUVEUVOUVSVEZUVSUVPUVGUUDUHKZUVEUVTUNYNUVGUVOUVLVGZUWAUVPOUMNZUHUUDOVHUU
+      DUWCKZUUCOOVIQZUMNZKZUUCLUMNZUWFUUCUWHKZUUBLOVIQZUMNZKZUUBVJUMNZUWKUUBUWM
+      KZYSVJVKNZKZUUAUWOKZVEZUWPUWQYQUWOKZYRUWOKZUWPYOUWOKZYPUWOKZUWSUXALVJVLUB
+      ZVMVJUHKZLUHKZUXAUXCUNVNVOLVJVPVQVRZUXBOVJVLUBZVSUXDOUHKZUXBUXGUNVNVTOVJV
+      PVQVRZYOYPVJWAVQZUWTRVJVLUBZWBUXDRUHKZUWTUXKUNVNWCRVJVPVQVRZYQYRVJWAVQZUX
+      AYTUWOKZUWQUXFUXBUWTUXOUXIUXMYPYRVJWAVQZYOYTVJWAVQZWDUXDYSUHKZUUAUHKZUWNU
+      WRUNVNUWPUXRUXNYSVJWEWFZUWQUXSUXQUUAVJWEWFZYSUUAVJWGWHVRZUWJVJUMWIWJWKUXE
+      UUBUHKZUWIUWLUNVOUWMUHUUBVJVHUYBWLZUUBLWMVQVRZUWELUMWNWJWKUXHUUCUHKZUWDUW
+      GUNVTUWHUHUUCLVHUYEWLZUUCOWMVQVRWLVBUUDUVBUVCULFAWOVDUVPUVOUVSYNUVOWPZWQW
+      RUVPUVRUUPAUURDYNUURDUDZUVOUYIYNDUURHWSVBVGZUVPUUGUURKZVEZUVRUUHUVQVFQZUV
+      CUUCUVDNUBZBUURUEZUUPUYLUVRUVQUUSKZUVNVEZUYOVEZUYOUYLUVGUYFUVRUYRUNUVPUVG
+      UYKUWBVGZUYFUYLUYGVBUUCUVQUVCULFBWOVDUYLUYQUYOUYLUYPUVNUYLUYKUVMUYPUVPUYK
+      WPZUVPUVMUYKUVPUVMUVNUYHWTVGZUUGUVBUURXAVDZUVPUVNUYKUVPUVMUVNUYHXBVGZXCWQ
+      WRUYLUYNUUOBUURDUVPUYIUYKUYJVGZUYLUUHUURKZVEZUYNUUJUYMVFQZUVCUUBUVDNUBZCU
+      URUEZUUOVUFUYNUYMUUSKZUVNVEZVUIVEZVUIVUFUVGUYCUYNVULUNUYLUVGVUEUYSVGZUYCV
+      UFUYDVBUUBUYMUVCULFCWOVDVUFVUKVUIVUFVUJUVNVUFVUEUYPVUJUYLVUEWPZUYLUYPVUEV
+      UBVGZUUHUVQUURXAVDZUYLUVNVUEVUCVGZXCWQWRVUFVUHUUNCUURDUYLUYIVUEVUDVGVUFUU
+      JUURKZVEZVUHVUGUVCYSFXDNZNQZVUGUVCUUAVUTNQZUDZUUNVUSVUHVUGUUSKZUVNVEZVVCV
+      EZVVCVUSUVGUXRUXSVUHVVFUNVUFUVGVURVUMVGZUXRVUSUXTVBUXSVUSUYAVBYSVUGUUAUVC
+      ULFXEXFVUSVVEVVCVUSVVDUVNVUSVURVUJVVDVUFVURWPZVUFVUJVURVUPVGZUUJUYMUURXAV
+      DVUFUVNVURVUQVGXCZWQWRVUSVVAUUKVVBUUMVUSVVAUUIUUJFXGNZQZUUKVUSVVAVUGUVCYQ
+      VUTNQZVUGUVCYRVUTNQZVVKQZVVLVUSUVGVVEYQUHKZYRUHKZVEVVAVVOUDVVGVVJVUSVVPVV
+      QVVPVUSUWSVVPUXJYQVJWEWFVBVVQVUSUWTVVQUXMYRVJWEWFVBZXCYQVUGYRUVCULFXHXFVU
+      SVVMUUIVVNUUJVVKVUSVVMUUGUUHVVKQZUUIVUSVVMVUGUVCYOVUTNQZVUGUVCYPVUTNQZVVK
+      QZVVSVUSUVGVVEYOUHKZYPUHKZVEVVMVWBUDVVGVVJVUSVWCVWDVWCVUSUXAVWCUXFYOVJWEW
+      FVBZVWDVUSUXBVWDUXIYPVJWEWFVBZXCYOVUGYPUVCULFXHXFVUSVVTUUGVWAUUHVVKVUSVVT
+      LVUGNZUUGVUSUVGVVEUXEVVTVWGUDVVGVVJUXEVUSVOVBLVUGUVCULFXIXFVUSVWGOUYMNZUU
+      GVUSVWGUWEVUGNZVWHUWELVUGWNWJVUSVURVUJUXHVWIVWHUDVVHVVIUXHVUSVTVBZUUJUYMO
+      UURUUSXJXFXKVUSVWHRUVQNZUUGVUSVWHROVIQZUYMNZVWKVWLOUYMXLWJVUSVUEUYPUXLVWM
+      VWKUDVUFVUEVURVUNVGZVUFUYPVURVUOVGZUXLVUSWCVBZUUHUVQRUURUUSXJXFXKVUSUYKUV
+      MVWKUUGUDVUFUYKVURUYLUYKVUEUYTVGVGVUFUVMVURUYLUVMVUEVUAVGVGUUGUVBUURUUSXM
+      VDXNXNXNZVUSVWAOVUGNZUUHVUSUVGVVEUXHVWAVWRUDVVGVVJVWJOVUGUVCULFXIXFVUSVWR
+      RUYMNZUUHVUSVWRVWLVUGNZVWSVWLOVUGXLWJVUSVURVUJUXLVWTVWSUDVVHVVIVWPUUJUYMR
+      UURUUSXJXFXKVUSVUEUYPVWSUUHUDVWNVWOUUHUVQUURUUSXMVDXNXNZXOXNEVVKUUGUUHIXP
+      XQVUSVVNRVUGNZUUJVUSUVGVVEUXLVVNVXBUDVVGVVJVWPRVUGUVCULFXIXFVUSVURVUJVXBU
+      UJUDVVHVVIUUJUYMUURUUSXMVDXNZXOXNEVVKUUIUUJIXPXQVUSVVBUUGUULVVKQZUUMVUSVV
+      BVVTVUGUVCYTVUTNQZVVKQZVXDVUSUVGVVEVWCYTUHKZVEVVBVXFUDVVGVVJVUSVWCVXGVWEV
+      XGVUSUXOVXGUXPYTVJWEWFVBXCYOVUGYTUVCULFXHXFVUSVVTUUGVXEUULVVKVWQVUSVXEUUH
+      UUJVVKQZUULVUSVXEVWAVVNVVKQZVXHVUSUVGVVEVWDVVQVEVXEVXIUDVVGVVJVUSVWDVVQVW
+      FVVRXCYPVUGYRUVCULFXHXFVUSVWAUUHVVNUUJVVKVXAVXCXOXNEVVKUUHUUJIXPXQXOXNEVV
+      KUUGUULIXPXQXRXSXTXSXTXSXTXSYAXSYNUUQUUTUVAYNUUSYBYCZUUQUUTUNYNUHUVIYDYEZ
+      UUSKZVXJYNUHUURVXKYFZVXLYNUVJVXMUVKUHUVIUURYGUTUURULKUHULKVXLVXMUNFUGYHYI
+      UURUHVXKULULYJVQYKUUSVXKYLUTZUUQUFUUSYMUTYNVXJUUTUVAUNVXNUUTUJUUSYMUTXSWR
+      $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .x. $.
+    $d b f x y z .0. $.
+    pamnbmulcom.b $e |- B = ( Base ` W ) $.
+    pamnbmulcom.t $e |- .x. = ( .r ` W ) $.
+    pamnbmulcom.z $e |- .0. = ( 0g ` W ) $.
+    $( The meaning of the axiom mulComm of PA minus ~ df-pamn
+       (multiplication is commutative) in a structure ` W ` whose base is not
+       empty:  ` W ` satisfies the axiom ~ pamnmulcom exactly when the
+       statement on the right holds, where ` B ` is the base and the symbols of
+       arithmetic are read as the components of ` W ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnbmulcom $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( ( ( BVar ` 1
+        ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 0 ) .n ( BVar ` 1 ) ) ) ) ) <-> A. x
+        e. B A. y e. B ( x .x. y ) = ( y .x. x ) ) ) $=
+      ( wcel c1 cbvar cfv cc0 cmun co ceqn caln cmodn wbr cv wceq wral vf cbs
+      cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnmulcomsf a1i modnsform syl2anc wa cconsn adantr sformss caddc c2
+      csterm clt 1lt2 2nn0 1nn0 stermbvar mp2an mpbir 2pos 0nn0 stermmuncl
+      pm3.2i stermelnn0 ax-mp sformeq mp3an 1p1e2 fveq2i eleqtrri sselii
+      sformaln satnalb simpr biantrurd bitr4d eqcomi simpld consncl simprd jca
+      ctvaln satneqb syl3anc cmulr tvalnmun tvalnbvar 0p1e1 consnp1 eqtr3id
+      consn0 eqtrd oveq12d oveqi eqtr4di eqeq12d bitrd raleqbidva 2ralbidva c0
+      wne csn cxp wf fconst6g fvex nn0ex elmapg sylibr ne0i r19.3rzv ) FCJZEKLM
+      ZNLMZOPZYKYJOPZQPZRMZRMZSTZAUAZBUAZDPZYSYRDPZUBZBCUCZACUCZUDEUEMZUFUGPZUC
+      ZUHUUFUCZUUDYIYQUHUAZUDUAZYPEUIMZMTZUDUUFUCUHUUFUCZUUHYIEUJJZYPNUKMJZYQUU
+      MULYIEUMMZUUEJZUUNYIYIUUQYIUNFUUPCUUEIGUOUPZUUPEUEUQURZUUOYIUSUTYPUDNUJEU
+      HVAVBYIUULUUDUHUDUUFUUFYIUUIUUFJZUUJUUFJZVCZVCZUULYRUUIVDPZUUJYOUUKMTZAUU
+      EUCZUUDUVCUULUVBUVFVCZUVFUVCUUNYOUFJZUULUVGULYIUUNUVBUUSVEZUVHUVCKUKMZUFY
+      OKVFYOUVJJZYNKKVGPZUKMZJZYNVHUKMZUVMYNUVOJZYLVHVIMZJZYMUVQJZVCZUVRUVSYJUV
+      QJZYKUVQJZUVRUWAKVHVJTZVKVHUFJZKUFJZUWAUWCULVLVMKVHVNVOVPZUWBNVHVJTZVQUWD
+      NUFJZUWBUWGULVLVRNVHVNVOVPZYJYKVHVSVOZUWBUWAUVSUWIUWFYKYJVHVSVOZVTUWDYLUF
+      JZYMUFJZUVPUVTULVLUVRUWLUWJYLVHWAWBZUVSUWMUWKYMVHWAWBZYLYMVHWCWDVPZUVLVHU
+      KWEWFWGUWEYNUFJZUVKUVNULVMUVOUFYNVHVFUWPWHZYNKWIVOVPWHUTYOUUIUUJUJEAWJVBU
+      VCUVBUVFYIUVBWKZWLWMUVCUVEUUCAUUECYIUUECUBZUVBUWTYICUUEGWNUTVEZUVCYRUUEJZ
+      VCZUVEYSUVDVDPZUUJYNUUKMTZBUUEUCZUUCUXCUVEUVDUUFJZUVAVCZUXFVCZUXFUXCUUNUW
+      QUVEUXIULUVCUUNUXBUVIVEZUWQUXCUWRUTYNUVDUUJUJEBWJVBUXCUXHUXFUXCUXGUVAUXCU
+      XBUUTUXGUVCUXBWKZUVCUUTUXBUVCUUTUVAUWSWOVEZYRUUIUUEWPVBZUVCUVAUXBUVCUUTUV
+      AUWSWQVEZWRWLWMUXCUXEUUBBUUECUVCUWTUXBUXAVEUXCYSUUEJZVCZUXEUXDUUJYLEWSMZM
+      PZUXDUUJYMUXQMPZUBZUUBUXPUXEUXDUUFJZUVAVCZUXTVCZUXTUXPUUNUWLUWMUXEUYCULUX
+      CUUNUXOUXJVEZUWLUXPUWNUTUWMUXPUWOUTYLUXDYMUUJUJEWTXAUXPUYBUXTUXPUYAUVAUXP
+      UXOUXGUYAUXCUXOWKZUXCUXGUXOUXMVEZYSUVDUUEWPVBUXCUVAUXOUXNVEWRZWLWMUXPUXRY
+      TUXSUUAUXPUXRYRYSEXBMZPZYTUXPUXRUXDUUJYJUXQMPZUXDUUJYKUXQMPZUYHPZUYIUXPUU
+      NUYBYJUFJZYKUFJZVCUXRUYLUBUYDUYGUXPUYMUYNUYMUXPUWAUYMUWFYJVHWAWBUTZUYNUXP
+      UWBUYNUWIYKVHWAWBUTZWRYJUXDYKUUJUJEXCXAUXPUYJYRUYKYSUYHUXPUYJKUXDMZYRUXPU
+      UNUYBUWEUYJUYQUBUYDUYGUWEUXPVMUTKUXDUUJUJEXDXAUXPUYQNUVDMZYRUXPUYQNKVGPZU
+      XDMZUYRUYSKUXDXEWFUXPUXOUXGUWHUYTUYRUBUYEUYFUWHUXPVRUTZYSUVDNUUEUUFXFXAXG
+      UXPUXBUUTUYRYRUBUXCUXBUXOUXKVEUXCUUTUXOUXLVEYRUUIUUEUUFXHVBXIXIZUXPUYKNUX
+      DMZYSUXPUUNUYBUWHUYKVUCUBUYDUYGVUANUXDUUJUJEXDXAUXPUXOUXGVUCYSUBUYEUYFYSU
+      VDUUEUUFXHVBXIZXJXIDUYHYRYSHXKXLUXPUXSYSYRUYHPZUUAUXPUXSUYKUYJUYHPZVUEUXP
+      UUNUYBUYNUYMVCUXSVUFUBUYDUYGUXPUYNUYMUYPUYOWRYKUXDYJUUJUJEXCXAUXPUYKYSUYJ
+      YRUYHVUDVUBXJXIDUYHYSYRHXKXLXMXNXOXNXOXNXPXNYIUUDUUGUUHYIUUFXQXRZUUDUUGUL
+      YIUFUUPXSXTZUUFJZVUGYIUFUUEVUHYAZVUIYIUUQVUJUURUFUUPUUEYBURUUEUJJUFUJJVUI
+      VUJULEUEYCYDUUEUFVUHUJUJYEVOYFUUFVUHYGURZUUDUDUUFYHURYIVUGUUGUUHULVUKUUGU
+      HUUFYHURXNWM $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .x. $.
+    $d b f x y z .0. $.
+    $d b f x y z .< $.
+    pamnbmullt.b $e |- B = ( Base ` W ) $.
+    pamnbmullt.t $e |- .x. = ( .r ` W ) $.
+    pamnbmullt.z $e |- .0. = ( 0g ` W ) $.
+    pamnbmullt.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom mulLtMul of PA minus ~ df-pamn (multiplying
+       on the right by a number above zero preserves the strict order) in a
+       structure ` W ` whose base is not empty:  ` W ` satisfies the axiom ~
+       pamnmullt exactly when the statement on the right holds, where ` B ` is
+       the base and the symbols of arithmetic are read as the components of ` W
+       ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnbmullt $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( A.n ` ( ( ( (
+        BVar ` 2 ) <n ( BVar ` 1 ) ) /\n ( 0n <n ( BVar ` 0 ) ) ) ->n ( ( (
+        BVar ` 2 ) .n ( BVar ` 0 ) ) <n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) )
+        ) ) <-> A. x e. B A. y e. B A. z e. B ( ( x .< y /\ .0. .< z ) -> ( x
+        .x. z ) .< ( y .x. z ) ) ) ) $=
+      ( wcel c2 cbvar cfv c1 cltn co czeron cc0 cann cmun cimn caln cmodn wbr
+      cv wa wi wral vf cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib
+      elfvex syl pamnmulltsf a1i modnsform syl2anc cconsn adantr sformss caddc
+      c3 csterm clt 2lt3 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 pm3.2i
+      stermelnn0 ax-mp sformlt mp3an stermzero 3pos 0nn0 sselii sforman
+      stermmuncl lkndimcln 2p1e3 fveq2i eleqtrri sformaln 1p1e2 satnalb simpr
+      biantrurd bitr4d wceq eqcomi simpld consncl simprd jca eqthnmim satnanb
+      syl3anc ctvaln cplt satnltb tvalnbvar consnp1 eqtr3id 0p1e1 consn0 eqtrd
+      breq12d breqi bitr4di bitrd tvalnzero eqtr4di anbi12d cmulr tvalnmun
+      oveq12d oveqi imbi12d raleqbidva 2ralbidva c0 wne csn cxp wf fconst6g
+      fvex nn0ex elmapg sylibr ne0i r19.3rzv ) HDMZGNOPZQOPZRSZTUAOPZRSZUBSZUUL
+      UUOUCSZUUMUUOUCSZRSZUDSZUEPZUEPZUEPZUFUGZAUHZBUHZEUGZHCUHZEUGZUIZUVFUVIFS
+      ZUVGUVIFSZEUGZUJZCDUKZBDUKZADUKZULGUMPZUNUOSZUKZUPUVTUKZUVRUUKUVEUPUHZULU
+      HZUVDGUQPZPUGZULUVTUKUPUVTUKZUWBUUKGURMZUVDUAUSPMZUVEUWGUTUUKGVAPZUVSMZUW
+      HUUKUUKUWKUUKVBHUWJDUVSKIVCVDZUWJGUMVEVFZUWIUUKVGVHUVDULUAURGUPVIVJUUKUWF
+      UVRUPULUVTUVTUUKUWCUVTMZUWDUVTMZUIZUIZUWFUVFUWCVKSZUWDUVCUWEPUGZAUVSUKZUV
+      RUWQUWFUWPUWTUIZUWTUWQUWHUVCUNMZUWFUXAUTUUKUWHUWPUWMVLZUXBUWQQUSPZUNUVCQV
+      MUVCUXDMZUVBQQVNSZUSPZMZUVBNUSPZUXGUVBUXIMZUVANQVNSZUSPZMZUVAVOUSPZUXLUUQ
+      UXNMZUUTUXNMZUVAUXNMUXOUUNUXNMZUUPUXNMZUIZUXQUXRUXQUULVOVPPZMZUUMUXTMZUIZ
+      UYAUYBUYANVOVQUGZVRVOUNMZNUNMZUYAUYDUTVSVTNVOWAWBWCZUYBQVOVQUGZWDUYEQUNMZ
+      UYBUYHUTVSWEQVOWAWBWCZWFUYEUULUNMZUUMUNMZUXQUYCUTVSUYAUYKUYGUULVOWGWHZUYB
+      UYLUYJUUMVOWGWHZUULUUMVOWIWJWCZUXRTUXTMZUUOUXTMZUIZUYPUYQUYEUYPVSVOWKWHZU
+      YQUAVOVQUGZWLUYEUAUNMZUYQUYTUTVSWMUAVOWAWBWCZWFUYETUNMZUUOUNMZUXRUYRUTVSU
+      YPVUCUYSTVOWGWHZUYQVUDVUBUUOVOWGWHZTUUOVOWIWJWCZWFUYEUUNUNMZUUPUNMZUXOUXS
+      UTVSUXNUNUUNVOVMZUYOWNZUXNUNUUPVUJVUGWNZUUNUUPVOWOWJWCZUXPUURUXTMZUUSUXTM
+      ZUIZVUNVUOUYAUYQVUNUYGVUBUULUUOVOWPWBZUYBUYQVUOUYJVUBUUMUUOVOWPWBZWFUYEUU
+      RUNMZUUSUNMZUXPVUPUTVSVUNVUSVUQUURVOWGWHZVUOVUTVURUUSVOWGWHZUURUUSVOWIWJW
+      CZUUQUUTVOWQWBZUXKVOUSWRWSWTUYFUVAUNMZUXJUXMUTVTUXNUNUVAVUJVVDWNZUVANXAWB
+      WCZUXFNUSXBWSWTUYIUVBUNMZUXEUXHUTWEUXIUNUVBNVMVVGWNZUVBQXAWBWCWNVHUVCUWCU
+      WDURGAXCVJUWQUWPUWTUUKUWPXDZXEXFUWQUWSUVQAUVSDUUKUVSDXGZUWPVVKUUKDUVSIXHV
+      HVLZUWQUVFUVSMZUIZUWSUVGUWRVKSZUWDUVBUWEPUGZBUVSUKZUVQVVNUWSUWRUVTMZUWOUI
+      ZVVQUIZVVQVVNUWHVVHUWSVVTUTUWQUWHVVMUXCVLZVVHVVNVVIVHUVBUWRUWDURGBXCVJVVN
+      VVSVVQVVNVVRUWOVVNVVMUWNVVRUWQVVMXDZUWQUWNVVMUWQUWNUWOVVJXIVLZUVFUWCUVSXJ
+      VJZUWQUWOVVMUWQUWNUWOVVJXKVLZXLXEXFVVNVVPUVPBUVSDUWQVVKVVMVVLVLZVVNUVGUVS
+      MZUIZVVPUVIVVOVKSZUWDUVAUWEPUGZCUVSUKZUVPVWHVVPVVOUVTMZUWOUIZVWKUIZVWKVWH
+      UWHVVEVVPVWNUTVVNUWHVWGVWAVLZVVEVWHVVFVHUVAVVOUWDURGCXCVJVWHVWMVWKVWHVWLU
+      WOVWHVWGVVRVWLVVNVWGXDZVVNVVRVWGVWDVLZUVGUWRUVSXJVJZVVNUWOVWGVWEVLZXLXEXF
+      VWHVWJUVOCUVSDVVNVVKVWGVWFVLVWHUVIUVSMZUIZVWJVWIUWDUUQUWEPUGZVWIUWDUUTUWE
+      PUGZUJZUVOVXAUWHUXOUXPUIZUIZVWIUVTMZUWOUIZUIVWJVXDUTVXAVXFVXHVXAUWHVXEVWH
+      UWHVWTVWOVLZVXAUXOUXPUXOVXAVUMVHUXPVXAVVCVHXLXLVXAVXGUWOVXAVWTVWLVXGVWHVW
+      TXDZVWHVWLVWTVWRVLZUVIVVOUVSXJVJVWHUWOVWTVWSVLXLZXLUUQVWIUUTUWDVOURGXMVFV
+      XAVXBUVKVXCUVNVXAVXBVWIUWDUUNUWEPUGZVWIUWDUUPUWEPUGZUIZUVKVXAUWHVUHVUIVXB
+      VXOUTVXIVUHVXAVUKVHVUIVXAVULVHUUNVWIUUPUWDURGXNXOVXAVXMUVHVXNUVJVXAVXMVWI
+      UWDUULGXPPZPSZVWIUWDUUMVXPPSZGXQPZUGZUVHVXAVXMVXHVXTUIZVXTVXAUWHUYKUYLVXM
+      VYAUTVXIUYKVXAUYMVHZUYLVXAUYNVHZUULVWIUUMUWDURGXRXOVXAVXHVXTVXLXEXFVXAVXT
+      UVFUVGVXSUGUVHVXAVXQUVFVXRUVGVXSVXAVXQNVWIPZUVFVXAUWHVXHUYFVXQVYDXGVXIVXL
+      UYFVXAVTVHNVWIUWDURGXSXOVXAVYDQVVOPZUVFVXAVYDUXFVWIPZVYEUXFNVWIXBWSVXAVWT
+      VWLUYIVYFVYEXGVXJVXKUYIVXAWEVHZUVIVVOQUVSUVTXTXOYAVXAVYEUAUWRPZUVFVXAVYEU
+      AQVNSZVVOPZVYHVYIQVVOYBWSVXAVWGVVRVUAVYJVYHXGVWHVWGVWTVWPVLZVWHVVRVWTVWQV
+      LZVUAVXAWMVHZUVGUWRUAUVSUVTXTXOYAVXAVVMUWNVYHUVFXGVWHVVMVWTVVNVVMVWGVWBVL
+      VLVWHUWNVWTVVNUWNVWGVWCVLVLUVFUWCUVSUVTYCVJYDYDYDZVXAVXRQVWIPZUVGVXAUWHVX
+      HUYIVXRVYOXGVXIVXLVYGQVWIUWDURGXSXOVXAVYOUAVVOPZUVGVXAVYOVYIVWIPZVYPVYIQV
+      WIYBWSVXAVWTVWLVUAVYQVYPXGVXJVXKVYMUVIVVOUAUVSUVTXTXOYAVXAVWGVVRVYPUVGXGV
+      YKVYLUVGUWRUVSUVTYCVJYDYDZYEUVFUVGEVXSLYFYGYHVXAVXNVWIUWDTVXPPSZVWIUWDUUO
+      VXPPSZVXSUGZUVJVXAVXNVXHWUAUIZWUAVXAUWHVUCVUDVXNWUBUTVXIVUCVXAVUEVHVUDVXA
+      VUFVHZTVWIUUOUWDURGXRXOVXAVXHWUAVXLXEXFVXAWUAHUVIVXSUGUVJVXAVYSHVYTUVIVXS
+      VXAVYSUWJHVXAUWHVXHVYSUWJXGVXIVXLVWIUWDURGYIVJKYJVXAVYTUAVWIPZUVIVXAUWHVX
+      HVUAVYTWUDXGVXIVXLVYMUAVWIUWDURGXSXOVXAVWTVWLWUDUVIXGVXJVXKUVIVVOUVSUVTYC
+      VJYDZYEHUVIEVXSLYFYGYHYKYHVXAVXCVWIUWDUURVXPPSZVWIUWDUUSVXPPSZVXSUGZUVNVX
+      AVXCVXHWUHUIZWUHVXAUWHVUSVUTVXCWUIUTVXIVUSVXAVVAVHVUTVXAVVBVHUURVWIUUSUWD
+      URGXRXOVXAVXHWUHVXLXEXFVXAWUHUVLUVMVXSUGUVNVXAWUFUVLWUGUVMVXSVXAWUFUVFUVI
+      GYLPZSZUVLVXAWUFVXQVYTWUJSZWUKVXAUWHVXHUYKVUDUIWUFWULXGVXIVXLVXAUYKVUDVYB
+      WUCXLUULVWIUUOUWDURGYMXOVXAVXQUVFVYTUVIWUJVYNWUEYNYDFWUJUVFUVIJYOYJVXAWUG
+      UVGUVIWUJSZUVMVXAWUGVXRVYTWUJSZWUMVXAUWHVXHUYLVUDUIWUGWUNXGVXIVXLVXAUYLVU
+      DVYCWUCXLUUMVWIUUOUWDURGYMXOVXAVXRUVGVYTUVIWUJVYRWUEYNYDFWUJUVGUVIJYOYJYE
+      UVLUVMEVXSLYFYGYHYPYHYQYHYQYHYQYHYRYHUUKUVRUWAUWBUUKUVTYSYTZUVRUWAUTUUKUN
+      UWJUUAUUBZUVTMZWUOUUKUNUVSWUPUUCZWUQUUKUWKWURUWLUNUWJUVSUUDVFUVSURMUNURMW
+      UQWURUTGUMUUEUUFUVSUNWUPURURUUGWBUUHUVTWUPUUIVFZUVRULUVTUUJVFUUKWUOUWAUWB
+      UTWUSUWAUPUVTUUJVFYHXF $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .+ $.
+    $d b f x y z .x. $.
+    $d b f x y z .0. $.
+    pamnbdistr.b $e |- B = ( Base ` W ) $.
+    pamnbdistr.p $e |- .+ = ( +g ` W ) $.
+    pamnbdistr.t $e |- .x. = ( .r ` W ) $.
+    pamnbdistr.z $e |- .0. = ( 0g ` W ) $.
+    $( The meaning of the axiom distr of PA minus ~ df-pamn (multiplication
+       distributes over addition from the left) in a structure ` W ` whose base
+       is not empty:  ` W ` satisfies the axiom ~ pamndistr exactly when the
+       statement on the right holds, where ` B ` is the base and the symbols of
+       arithmetic are read as the components of ` W ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnbdistr $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( A.n ` ( ( (
+        BVar ` 2 ) .n ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) ) =n ( ( ( BVar ` 2 ) .n
+        ( BVar ` 1 ) ) +n ( ( BVar ` 2 ) .n ( BVar ` 0 ) ) ) ) ) ) ) <-> A. x
+        e. B A. y e. B A. z e. B ( x .x. ( y .+ z ) ) = ( ( x .x. y ) .+ ( x
+        .x. z ) ) ) ) $=
+      ( wcel c2 cbvar cfv c1 cc0 cpln co cmun ceqn caln cmodn wbr cv wceq wral
+      vf cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamndistrsf a1i modnsform syl2anc wa cconsn adantr sformss caddc c3
+      csterm clt 2lt3 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 3pos 0nn0
+      stermplncl stermmuncl pm3.2i stermelnn0 ax-mp sformeq mp3an 2p1e3 fveq2i
+      eleqtrri sselii sformaln 1p1e2 satnalb simpr biantrurd bitr4d eqcomi
+      simpld consncl simprd jca ctvaln satneqb syl3anc cmulr tvalnmun tvalnbvar
+      consnp1 eqtr3id 0p1e1 consn0 eqtrd cplusg tvalnpln oveq12d oveqi eqtr4di
+      eqeq12d bitrd raleqbidva 2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex
+      elmapg sylibr ne0i r19.3rzv ) HDMZGNOPZQOPZROPZSTZUATZUUAUUBUATZUUAUUCUAT
+      ZSTZUBTZUCPZUCPZUCPZUDUEZAUFZBUFZCUFZETZFTZUUNUUOFTZUUNUUPFTZETZUGZCDUHZB
+      DUHZADUHZUIGUJPZUKULTZUHZUMUVGUHZUVEYTUUMUMUFZUIUFZUULGUNPZPUEZUIUVGUHUMU
+      VGUHZUVIYTGUOMZUULRUPPMZUUMUVNUQYTGURPZUVFMZUVOYTYTUVRYTUSHUVQDUVFLIUTVAZ
+      UVQGUJVBVCZUVPYTVDVEUULUIRUOGUMVFVGYTUVMUVEUMUIUVGUVGYTUVJUVGMZUVKUVGMZVH
+      ZVHZUVMUUNUVJVITZUVKUUKUVLPUEZAUVFUHZUVEUWDUVMUWCUWGVHZUWGUWDUVOUUKUKMZUV
+      MUWHUQYTUVOUWCUVTVJZUWIUWDQUPPZUKUUKQVKUUKUWKMZUUJQQVLTZUPPZMZUUJNUPPZUWN
+      UUJUWPMZUUINQVLTZUPPZMZUUIVMUPPZUWSUUIUXAMZUUEVMVNPZMZUUHUXCMZVHZUXDUXEUU
+      AUXCMZUUDUXCMZUXDUXGNVMVOUEZVPVMUKMZNUKMZUXGUXIUQVQVRNVMVSVTWAZUUBUXCMZUU
+      CUXCMZUXHUXMQVMVOUEZWBUXJQUKMZUXMUXOUQVQWCQVMVSVTWAZUXNRVMVOUEZWDUXJRUKMZ
+      UXNUXRUQVQWERVMVSVTWAZUUBUUCVMWFVTZUUAUUDVMWGVTZUUFUXCMZUUGUXCMZUXEUXGUXM
+      UYCUXLUXQUUAUUBVMWGVTZUXGUXNUYDUXLUXTUUAUUCVMWGVTZUUFUUGVMWFVTZWHUXJUUEUK
+      MZUUHUKMZUXBUXFUQVQUXDUYHUYBUUEVMWIWJZUXEUYIUYGUUHVMWIWJZUUEUUHVMWKWLWAZU
+      WRVMUPWMWNWOUXKUUIUKMZUWQUWTUQVRUXAUKUUIVMVKUYLWPZUUINWQVTWAZUWMNUPWRWNWO
+      UXPUUJUKMZUWLUWOUQWCUWPUKUUJNVKUYOWPZUUJQWQVTWAWPVEUUKUVJUVKUOGAWSVGUWDUW
+      CUWGYTUWCWTZXAXBUWDUWFUVDAUVFDYTUVFDUGZUWCUYSYTDUVFIXCVEVJZUWDUUNUVFMZVHZ
+      UWFUUOUWEVITZUVKUUJUVLPUEZBUVFUHZUVDVUBUWFUWEUVGMZUWBVHZVUEVHZVUEVUBUVOUY
+      PUWFVUHUQUWDUVOVUAUWJVJZUYPVUBUYQVEUUJUWEUVKUOGBWSVGVUBVUGVUEVUBVUFUWBVUB
+      VUAUWAVUFUWDVUAWTZUWDUWAVUAUWDUWAUWBUYRXDVJZUUNUVJUVFXEVGZUWDUWBVUAUWDUWA
+      UWBUYRXFVJZXGXAXBVUBVUDUVCBUVFDUWDUYSVUAUYTVJZVUBUUOUVFMZVHZVUDUUPVUCVITZ
+      UVKUUIUVLPUEZCUVFUHZUVCVUPVUDVUCUVGMZUWBVHZVUSVHZVUSVUPUVOUYMVUDVVBUQVUBU
+      VOVUOVUIVJZUYMVUPUYNVEUUIVUCUVKUOGCWSVGVUPVVAVUSVUPVUTUWBVUPVUOVUFVUTVUBV
+      UOWTZVUBVUFVUOVULVJZUUOUWEUVFXEVGZVUBUWBVUOVUMVJZXGXAXBVUPVURUVBCUVFDVUBU
+      YSVUOVUNVJVUPUUPUVFMZVHZVURVUQUVKUUEGXHPZPTZVUQUVKUUHVVJPTZUGZUVBVVIVURVU
+      QUVGMZUWBVHZVVMVHZVVMVVIUVOUYHUYIVURVVPUQVUPUVOVVHVVCVJZUYHVVIUYJVEUYIVVI
+      UYKVEUUEVUQUUHUVKUOGXIXJVVIVVOVVMVVIVVNUWBVVIVVHVUTVVNVUPVVHWTZVUPVUTVVHV
+      VFVJZUUPVUCUVFXEVGVUPUWBVVHVVGVJXGZXAXBVVIVVKUURVVLUVAVVIVVKUUNUUQGXKPZTZ
+      UURVVIVVKVUQUVKUUAVVJPTZVUQUVKUUDVVJPTZVWATZVWBVVIUVOVVOUUAUKMZUUDUKMZVHV
+      VKVWEUGVVQVVTVVIVWFVWGVWFVVIUXGVWFUXLUUAVMWIWJVEZVWGVVIUXHVWGUYAUUDVMWIWJ
+      VEXGUUAVUQUUDUVKUOGXLXJVVIVWCUUNVWDUUQVWAVVIVWCNVUQPZUUNVVIUVOVVOUXKVWCVW
+      IUGVVQVVTUXKVVIVRVENVUQUVKUOGXMXJVVIVWIQVUCPZUUNVVIVWIUWMVUQPZVWJUWMNVUQW
+      RWNVVIVVHVUTUXPVWKVWJUGVVRVVSUXPVVIWCVEZUUPVUCQUVFUVGXNXJXOVVIVWJRUWEPZUU
+      NVVIVWJRQVLTZVUCPZVWMVWNQVUCXPWNVVIVUOVUFUXSVWOVWMUGVUPVUOVVHVVDVJZVUPVUF
+      VVHVVEVJZUXSVVIWEVEZUUOUWERUVFUVGXNXJXOVVIVUAUWAVWMUUNUGVUPVUAVVHVUBVUAVU
+      OVUJVJVJVUPUWAVVHVUBUWAVUOVUKVJVJUUNUVJUVFUVGXQVGXRXRXRZVVIVWDUUOUUPGXSPZ
+      TZUUQVVIVWDVUQUVKUUBVVJPTZVUQUVKUUCVVJPTZVWTTZVXAVVIUVOVVOUUBUKMZUUCUKMZV
+      HVWDVXDUGVVQVVTVVIVXEVXFVXEVVIUXMVXEUXQUUBVMWIWJVEZVXFVVIUXNVXFUXTUUCVMWI
+      WJVEZXGUUBVUQUUCUVKUOGXTXJVVIVXBUUOVXCUUPVWTVVIVXBQVUQPZUUOVVIUVOVVOUXPVX
+      BVXIUGVVQVVTVWLQVUQUVKUOGXMXJVVIVXIRVUCPZUUOVVIVXIVWNVUQPZVXJVWNQVUQXPWNV
+      VIVVHVUTUXSVXKVXJUGVVRVVSVWRUUPVUCRUVFUVGXNXJXOVVIVUOVUFVXJUUOUGVWPVWQUUO
+      UWEUVFUVGXQVGXRXRZVVIVXCRVUQPZUUPVVIUVOVVOUXSVXCVXMUGVVQVVTVWRRVUQUVKUOGX
+      MXJVVIVVHVUTVXMUUPUGVVRVVSUUPVUCUVFUVGXQVGXRZYAXREVWTUUOUUPJYBYCYAXRFVWAU
+      UNUUQKYBYCVVIVVLUUSUUTVWTTZUVAVVIVVLVUQUVKUUFVVJPTZVUQUVKUUGVVJPTZVWTTZVX
+      OVVIUVOVVOUUFUKMZUUGUKMZVHVVLVXRUGVVQVVTVVIVXSVXTVXSVVIUYCVXSUYEUUFVMWIWJ
+      VEVXTVVIUYDVXTUYFUUGVMWIWJVEXGUUFVUQUUGUVKUOGXTXJVVIVXPUUSVXQUUTVWTVVIVXP
+      UUNUUOVWATZUUSVVIVXPVWCVXBVWATZVYAVVIUVOVVOVWFVXEVHVXPVYBUGVVQVVTVVIVWFVX
+      EVWHVXGXGUUAVUQUUBUVKUOGXLXJVVIVWCUUNVXBUUOVWAVWSVXLYAXRFVWAUUNUUOKYBYCVV
+      IVXQUUNUUPVWATZUUTVVIVXQVWCVXCVWATZVYCVVIUVOVVOVWFVXFVHVXQVYDUGVVQVVTVVIV
+      WFVXFVWHVXHXGUUAVUQUUCUVKUOGXLXJVVIVWCUUNVXCUUPVWAVWSVXNYAXRFVWAUUNUUPKYB
+      YCYAXREVWTUUSUUTJYBYCYDYEYFYEYFYEYFYEYGYEYTUVEUVHUVIYTUVGYHYIZUVEUVHUQYTU
+      KUVQYJYKZUVGMZVYEYTUKUVFVYFYLZVYGYTUVRVYHUVSUKUVQUVFYMVCUVFUOMUKUOMVYGVYH
+      UQGUJYNYOUVFUKVYFUOUOYPVTYQUVGVYFYRVCZUVEUIUVGYSVCYTVYEUVHUVIUQVYIUVHUMUV
+      GYSVCYEXB $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .0. $.
+    $d b f x y z .< $.
+    pamnbltirr.b $e |- B = ( Base ` W ) $.
+    pamnbltirr.z $e |- .0. = ( 0g ` W ) $.
+    pamnbltirr.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom ltIrrefl of PA minus ~ df-pamn (the strict
+       order is irreflexive) in a structure ` W ` whose base is not empty:  ` W
+       ` satisfies the axiom ~ pamnltirr exactly when the statement on the
+       right holds, where ` B ` is the base and the symbols of arithmetic are
+       read as the components of ` W ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnbltirr $p |- ( .0. e. B -> ( W |=n ( A.n ` ( ( BVar ` 0 ) -.<n (
+        BVar ` 0 ) ) ) <-> A. x e. B -. x .< x ) ) $=
+      ( wcel cc0 cbvar cfv cnltn co caln cmodn wbr cv wn wral vf cbs cn0 cmap
+      vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl pamnltirrsf a1i
+      modnsform syl2anc wa cconsn adantr c1 sformss csterm clt 0lt1 1nn0 0nn0
+      stermbvar mp2an mpbir pm3.2i stermelnn0 ax-mp sformnlt mp3an sselii
+      satnalb simpr biantrurd bitr4d wceq eqcomi ctvaln cplt satnnltb syl3anc
+      simpld consncl simprd jca tvalnbvar consn0 eqtrd breq12d breqi bitr4di
+      notbid bitrd raleqbidva 2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex
+      elmapg sylibr ne0i r19.3rzv ) EBIZDJKLZXPMNZOLZPQZARZXTCQZSZABTZUADUBLZUC
+      UDNZTZUEYETZYCXOXSUERZUARZXRDUFLZLQZUAYETUEYETZYGXODUGIZXRJUHLIZXSYLUIXOD
+      UJLZYDIZYMXOXOYPXOUKEYOBYDGFULUMZYODUBUNUOZYNXOUPUQXRUAJUGDUEURUSXOYKYCUE
+      UAYEYEXOYHYEIZYIYEIZUTZUTZYKXTYHVANZYIXQYJLQZAYDTZYCUUBYKUUAUUEUTZUUEUUBY
+      MXQUCIZYKUUFUIXOYMUUAYRVBZUUGUUBVCUHLZUCXQVCVDXQUUIIZXPVCVELIZUUKUTZUUKUU
+      KUUKJVCVFQZVGVCUCIZJUCIZUUKUUMUIVHVIJVCVJVKVLZUUPVMUUNXPUCIZUUQUUJUULUIVH
+      UUKUUQUUPXPVCVNVOZUURXPXPVCVPVQVLVRUQXQYHYIUGDAVSUSUUBUUAUUEXOUUAVTZWAWBU
+      UBUUDYBAYDBXOYDBWCZUUAUUTXOBYDFWDUQVBUUBXTYDIZUTZUUDUUCYIXPDWELLNZUVCDWFL
+      ZQZSZYBUVBUUDUUCYEIZYTUTZUVFUTZUVFUVBYMUUQUUQUUDUVIUIUUBYMUVAUUHVBZUUQUVB
+      UURUQZUVKXPUUCXPYIUGDWGWHUVBUVHUVFUVBUVGYTUVBUVAYSUVGUUBUVAVTZUUBYSUVAUUB
+      YSYTUUSWIVBZXTYHYDWJUSUUBYTUVAUUBYSYTUUSWKVBWLZWAWBUVBUVEYAUVBUVEXTXTUVDQ
+      YAUVBUVCXTUVCXTUVDUVBUVCJUUCLZXTUVBYMUVHUUOUVCUVOWCUVJUVNUUOUVBVIUQJUUCYI
+      UGDWMWHUVBUVAYSUVOXTWCUVLUVMXTYHYDYEWNUSWOZUVPWPXTXTCUVDHWQWRWSWTXAWTXBWT
+      XOYCYFYGXOYEXCXDZYCYFUIXOUCYOXEXFZYEIZUVQXOUCYDUVRXGZUVSXOYPUVTYQUCYOYDXH
+      UOYDUGIUCUGIUVSUVTUIDUBXIXJYDUCUVRUGUGXKVKXLYEUVRXMUOZYCUAYEXNUOXOUVQYFYG
+      UIUWAYFUEYEXNUOWTWB $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .0. $.
+    $d b f x y z .< $.
+    pamnblttr.b $e |- B = ( Base ` W ) $.
+    pamnblttr.z $e |- .0. = ( 0g ` W ) $.
+    pamnblttr.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom ltTrans of PA minus ~ df-pamn (the strict
+       order is transitive) in a structure ` W ` whose base is not empty:  ` W
+       ` satisfies the axiom ~ pamnlttr exactly when the statement on the right
+       holds, where ` B ` is the base and the symbols of arithmetic are read as
+       the components of ` W ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnblttr $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( A.n ` ( ( ( (
+        BVar ` 2 ) <n ( BVar ` 1 ) ) /\n ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ) ->n
+        ( ( BVar ` 2 ) <n ( BVar ` 0 ) ) ) ) ) ) <-> A. x e. B A. y e. B A. z
+        e. B ( ( x .< y /\ y .< z ) -> x .< z ) ) ) $=
+      ( wcel c2 cbvar cfv c1 cltn co cc0 cann cimn caln cmodn wbr cv wa wi wral
+      vf cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnlttrsf a1i modnsform syl2anc cconsn adantr sformss caddc c3 csterm
+      clt 2lt3 3nn0 2nn0 stermbvar mp2an mpbir 1lt3 1nn0 pm3.2i stermelnn0
+      ax-mp sformlt mp3an 3pos 0nn0 sselii sforman lkndimcln 2p1e3 fveq2i
+      eleqtrri sformaln 1p1e2 satnalb simpr biantrurd bitr4d wceq eqcomi simpld
+      consncl simprd jca eqthnmim satnanb syl3anc ctvaln cplt satnltb tvalnbvar
+      consnp1 eqtr3id 0p1e1 consn0 eqtrd breq12d breqi bitr4di bitrd anbi12d
+      imbi12d raleqbidva 2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex elmapg
+      sylibr ne0i r19.3rzv ) GDKZFLMNZOMNZPQZUUARMNZPQZSQZYTUUCPQZTQZUANZUANZUA
+      NZUBUCZAUDZBUDZEUCZUUMCUDZEUCZUEZUULUUOEUCZUFZCDUGZBDUGZADUGZUHFUINZUJUKQ
+      ZUGZULUVDUGZUVBYSUUKULUDZUHUDZUUJFUMNZNUCZUHUVDUGULUVDUGZUVFYSFUNKZUUJRUO
+      NKZUUKUVKUPYSFUQNZUVCKZUVLYSYSUVOYSURGUVNDUVCIHUSUTZUVNFUIVAVBZUVMYSVCVDU
+      UJUHRUNFULVEVFYSUVJUVBULUHUVDUVDYSUVGUVDKZUVHUVDKZUEZUEZUVJUULUVGVGQZUVHU
+      UIUVINUCZAUVCUGZUVBUWAUVJUVTUWDUEZUWDUWAUVLUUIUJKZUVJUWEUPYSUVLUVTUVQVHZU
+      WFUWAOUONZUJUUIOVIUUIUWHKZUUHOOVJQZUONZKZUUHLUONZUWKUUHUWMKZUUGLOVJQZUONZ
+      KZUUGVKUONZUWPUUEUWRKZUUFUWRKZUUGUWRKUWSUUBUWRKZUUDUWRKZUEZUXAUXBUXAYTVKV
+      LNZKZUUAUXDKZUEZUXEUXFUXELVKVMUCZVNVKUJKZLUJKZUXEUXHUPVOVPLVKVQVRVSZUXFOV
+      KVMUCZVTUXIOUJKZUXFUXLUPVOWAOVKVQVRVSZWBUXIYTUJKZUUAUJKZUXAUXGUPVOUXEUXOU
+      XKYTVKWCWDZUXFUXPUXNUUAVKWCWDZYTUUAVKWEWFVSZUXBUXFUUCUXDKZUEZUXFUXTUXNUXT
+      RVKVMUCZWGUXIRUJKZUXTUYBUPVOWHRVKVQVRVSZWBUXIUXPUUCUJKZUXBUYAUPVOUXRUXTUY
+      EUYDUUCVKWCWDZUUAUUCVKWEWFVSZWBUXIUUBUJKZUUDUJKZUWSUXCUPVOUWRUJUUBVKVIZUX
+      SWIZUWRUJUUDUYJUYGWIZUUBUUDVKWJWFVSZUWTUXEUXTUEZUXEUXTUXKUYDWBUXIUXOUYEUW
+      TUYNUPVOUXQUYFYTUUCVKWEWFVSZUUEUUFVKWKVRZUWOVKUOWLWMWNUXJUUGUJKZUWNUWQUPV
+      PUWRUJUUGUYJUYPWIZUUGLWOVRVSZUWJLUOWPWMWNUXMUUHUJKZUWIUWLUPWAUWMUJUUHLVIU
+      YSWIZUUHOWOVRVSWIVDUUIUVGUVHUNFAWQVFUWAUVTUWDYSUVTWRZWSWTUWAUWCUVAAUVCDYS
+      UVCDXAZUVTVUCYSDUVCHXBVDVHZUWAUULUVCKZUEZUWCUUMUWBVGQZUVHUUHUVINUCZBUVCUG
+      ZUVAVUFUWCUWBUVDKZUVSUEZVUIUEZVUIVUFUVLUYTUWCVULUPUWAUVLVUEUWGVHZUYTVUFVU
+      AVDUUHUWBUVHUNFBWQVFVUFVUKVUIVUFVUJUVSVUFVUEUVRVUJUWAVUEWRZUWAUVRVUEUWAUV
+      RUVSVUBXCVHZUULUVGUVCXDVFZUWAUVSVUEUWAUVRUVSVUBXEVHZXFWSWTVUFVUHUUTBUVCDU
+      WAVUCVUEVUDVHZVUFUUMUVCKZUEZVUHUUOVUGVGQZUVHUUGUVINUCZCUVCUGZUUTVUTVUHVUG
+      UVDKZUVSUEZVVCUEZVVCVUTUVLUYQVUHVVFUPVUFUVLVUSVUMVHZUYQVUTUYRVDUUGVUGUVHU
+      NFCWQVFVUTVVEVVCVUTVVDUVSVUTVUSVUJVVDVUFVUSWRZVUFVUJVUSVUPVHZUUMUWBUVCXDV
+      FZVUFUVSVUSVUQVHZXFWSWTVUTVVBUUSCUVCDVUFVUCVUSVURVHVUTUUOUVCKZUEZVVBVVAUV
+      HUUEUVINUCZVVAUVHUUFUVINUCZUFZUUSVVMUVLUWSUWTUEZUEZVVAUVDKZUVSUEZUEVVBVVP
+      UPVVMVVRVVTVVMUVLVVQVUTUVLVVLVVGVHZVVMUWSUWTUWSVVMUYMVDUWTVVMUYOVDXFXFVVM
+      VVSUVSVVMVVLVVDVVSVUTVVLWRZVUTVVDVVLVVJVHZUUOVUGUVCXDVFVUTUVSVVLVVKVHXFZX
+      FUUEVVAUUFUVHVKUNFXGVBVVMVVNUUQVVOUURVVMVVNVVAUVHUUBUVINUCZVVAUVHUUDUVINU
+      CZUEZUUQVVMUVLUYHUYIVVNVWGUPVWAUYHVVMUYKVDUYIVVMUYLVDUUBVVAUUDUVHUNFXHXIV
+      VMVWEUUNVWFUUPVVMVWEVVAUVHYTFXJNZNQZVVAUVHUUAVWHNQZFXKNZUCZUUNVVMVWEVVTVW
+      LUEZVWLVVMUVLUXOUXPVWEVWMUPVWAUXOVVMUXQVDZUXPVVMUXRVDZYTVVAUUAUVHUNFXLXIV
+      VMVVTVWLVWDWSWTVVMVWLUULUUMVWKUCUUNVVMVWIUULVWJUUMVWKVVMVWILVVANZUULVVMUV
+      LVVTUXJVWIVWPXAVWAVWDUXJVVMVPVDLVVAUVHUNFXMXIVVMVWPOVUGNZUULVVMVWPUWJVVAN
+      ZVWQUWJLVVAWPWMVVMVVLVVDUXMVWRVWQXAVWBVWCUXMVVMWAVDZUUOVUGOUVCUVDXNXIXOVV
+      MVWQRUWBNZUULVVMVWQROVJQZVUGNZVWTVXAOVUGXPWMVVMVUSVUJUYCVXBVWTXAVUTVUSVVL
+      VVHVHZVUTVUJVVLVVIVHZUYCVVMWHVDZUUMUWBRUVCUVDXNXIXOVVMVUEUVRVWTUULXAVUTVU
+      EVVLVUFVUEVUSVUNVHVHVUTUVRVVLVUFUVRVUSVUOVHVHUULUVGUVCUVDXQVFXRXRXRZVVMVW
+      JOVVANZUUMVVMUVLVVTUXMVWJVXGXAVWAVWDVWSOVVAUVHUNFXMXIVVMVXGRVUGNZUUMVVMVX
+      GVXAVVANZVXHVXAOVVAXPWMVVMVVLVVDUYCVXIVXHXAVWBVWCVXEUUOVUGRUVCUVDXNXIXOVV
+      MVUSVUJVXHUUMXAVXCVXDUUMUWBUVCUVDXQVFXRXRZXSUULUUMEVWKJXTYAYBVVMVWFVWJVVA
+      UVHUUCVWHNQZVWKUCZUUPVVMVWFVVTVXLUEZVXLVVMUVLUXPUYEVWFVXMUPVWAVWOUYEVVMUY
+      FVDZUUAVVAUUCUVHUNFXLXIVVMVVTVXLVWDWSWTVVMVXLUUMUUOVWKUCUUPVVMVWJUUMVXKUU
+      OVWKVXJVVMVXKRVVANZUUOVVMUVLVVTUYCVXKVXOXAVWAVWDVXERVVAUVHUNFXMXIVVMVVLVV
+      DVXOUUOXAVWBVWCUUOVUGUVCUVDXQVFXRZXSUUMUUOEVWKJXTYAYBYCYBVVMVVOVWIVXKVWKU
+      CZUURVVMVVOVVTVXQUEZVXQVVMUVLUXOUYEVVOVXRUPVWAVWNVXNYTVVAUUCUVHUNFXLXIVVM
+      VVTVXQVWDWSWTVVMVXQUULUUOVWKUCUURVVMVWIUULVXKUUOVWKVXFVXPXSUULUUOEVWKJXTY
+      AYBYDYBYEYBYEYBYEYBYFYBYSUVBUVEUVFYSUVDYGYHZUVBUVEUPYSUJUVNYIYJZUVDKZVXSY
+      SUJUVCVXTYKZVYAYSUVOVYBUVPUJUVNUVCYLVBUVCUNKUJUNKVYAVYBUPFUIYMYNUVCUJVXTU
+      NUNYOVRYPUVDVXTYQVBZUVBUHUVDYRVBYSVXSUVEUVFUPVYCUVEULUVDYRVBYBWT $.
+  $}
+
+  ${
+    $d b f x y z W $.
+    $d b f x y z B $.
+    $d b f x y z .0. $.
+    $d b f x y z .< $.
+    pamnblttri.b $e |- B = ( Base ` W ) $.
+    pamnblttri.z $e |- .0. = ( 0g ` W ) $.
+    pamnblttri.l $e |- .< = ( lt ` W ) $.
+    $( The meaning of the axiom ltTri of PA minus ~ df-pamn (the strict
+       order is total) in a structure ` W ` whose base is not empty:  ` W `
+       satisfies the axiom ~ pamnlttri exactly when the statement on the right
+       holds, where ` B ` is the base and the symbols of arithmetic are read as
+       the components of ` W ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnblttri $p |- ( .0. e. B -> ( W |=n ( A.n ` ( A.n ` ( ( ( BVar ` 1 )
+        <n ( BVar ` 0 ) ) \/n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) \/n ( ( BVar `
+        0 ) <n ( BVar ` 1 ) ) ) ) ) ) <-> A. x e. B A. y e. B ( x .< y \/ ( x =
+        y \/ y .< x ) ) ) ) $=
+      ( wcel c1 cbvar cfv cc0 cltn co ceqn corn caln cmodn wbr cv wceq wo wral
+      vf cbs cn0 cmap vb csatn cvv csform wb c0g id eleq12i sylib elfvex syl
+      pamnlttrisf a1i modnsform syl2anc wa cconsn adantr sformss caddc c2
+      csterm clt 1lt2 2nn0 1nn0 stermbvar mp2an mpbir 2pos 0nn0 pm3.2i
+      stermelnn0 ax-mp sformlt mp3an sformeq sselii sformor 1p1e2 fveq2i
+      eleqtrri sformaln satnalb simpr biantrurd bitr4d eqcomi simpld consncl
+      simprd jca satnorb syl3anc ctvaln cplt satnltb tvalnbvar 0p1e1 consnp1
+      eqtr3id consn0 eqtrd breq12d breqi bitr4di bitrd satneqb eqeq12d orbi12d
+      raleqbidva 2ralbidva c0 wne csn cxp wf fconst6g fvex nn0ex elmapg sylibr
+      ne0i r19.3rzv ) FCJZEKLMZNLMZOPZYOYPQPZYPYOOPZRPZRPZSMZSMZTUAZAUBZBUBZDUA
+      ZUUEUUFUCZUUFUUEDUAZUDZUDZBCUEZACUEZUFEUGMZUHUIPZUEZUJUUOUEZUUMYNUUDUJUBZ
+      UFUBZUUCEUKMZMUAZUFUUOUEUJUUOUEZUUQYNEULJZUUCNUMMJZUUDUVBUNYNEUOMZUUNJZUV
+      CYNYNUVFYNUPFUVECUUNHGUQURZUVEEUGUSUTZUVDYNVAVBUUCUFNULEUJVCVDYNUVAUUMUJU
+      FUUOUUOYNUURUUOJZUUSUUOJZVEZVEZUVAUUEUURVFPZUUSUUBUUTMUAZAUUNUEZUUMUVLUVA
+      UVKUVOVEZUVOUVLUVCUUBUHJZUVAUVPUNYNUVCUVKUVHVGZUVQUVLKUMMZUHUUBKVHUUBUVSJ
+      ZUUAKKVIPZUMMZJZUUAVJUMMZUWBUUAUWDJZYQUWDJZYTUWDJZVEZUWFUWGUWFYOVJVKMZJZY
+      PUWIJZVEZUWJUWKUWJKVJVLUAZVMVJUHJZKUHJZUWJUWMUNVNVOKVJVPVQVRZUWKNVJVLUAZV
+      SUWNNUHJZUWKUWQUNVNVTNVJVPVQVRZWAZUWNYOUHJZYPUHJZUWFUWLUNVNUWJUXAUWPYOVJW
+      BWCZUWKUXBUWSYPVJWBWCZYOYPVJWDWEVRZUWGYRUWDJZYSUWDJZVEZUXFUXGUXFUWLUWTUWN
+      UXAUXBUXFUWLUNVNUXCUXDYOYPVJWFWEVRZUXGUWKUWJVEZUWKUWJUWSUWPWAUWNUXBUXAUXG
+      UXJUNVNUXDUXCYPYOVJWDWEVRZWAUWNYRUHJZYSUHJZUWGUXHUNVNUWDUHYRVJVHZUXIWGZUW
+      DUHYSUXNUXKWGZYRYSVJWHWEVRZWAUWNYQUHJZYTUHJZUWEUWHUNVNUWDUHYQUXNUXEWGZUWD
+      UHYTUXNUXQWGZYQYTVJWHWEVRZUWAVJUMWIWJWKUWOUUAUHJZUVTUWCUNVOUWDUHUUAUXNUYB
+      WGZUUAKWLVQVRWGVBUUBUURUUSULEAWMVDUVLUVKUVOYNUVKWNZWOWPUVLUVNUULAUUNCYNUU
+      NCUCZUVKUYFYNCUUNGWQVBVGZUVLUUEUUNJZVEZUVNUUFUVMVFPZUUSUUAUUTMUAZBUUNUEZU
+      ULUYIUVNUVMUUOJZUVJVEZUYLVEZUYLUYIUVCUYCUVNUYOUNUVLUVCUYHUVRVGZUYCUYIUYDV
+      BUUAUVMUUSULEBWMVDUYIUYNUYLUYIUYMUVJUYIUYHUVIUYMUVLUYHWNZUVLUVIUYHUVLUVIU
+      VJUYEWRVGZUUEUURUUNWSVDZUVLUVJUYHUVLUVIUVJUYEWTVGZXAWOWPUYIUYKUUKBUUNCUVL
+      UYFUYHUYGVGUYIUUFUUNJZVEZUYKUYJUUSYQUUTMUAZUYJUUSYTUUTMUAZUDZUUKVUBUVCUXR
+      UXSUYKVUEUNUYIUVCVUAUYPVGZUXRVUBUXTVBUXSVUBUYAVBYQUYJYTUUSULEXBXCVUBVUCUU
+      GVUDUUJVUBVUCUYJUUSYOEXDMZMPZUYJUUSYPVUGMPZEXEMZUAZUUGVUBVUCUYJUUOJZUVJVE
+      ZVUKVEZVUKVUBUVCUXAUXBVUCVUNUNVUFUXAVUBUXCVBZUXBVUBUXDVBZYOUYJYPUUSULEXFX
+      CVUBVUMVUKVUBVULUVJVUBVUAUYMVULUYIVUAWNZUYIUYMVUAUYSVGZUUFUVMUUNWSVDUYIUV
+      JVUAUYTVGXAZWOWPVUBVUKUUEUUFVUJUAUUGVUBVUHUUEVUIUUFVUJVUBVUHKUYJMZUUEVUBU
+      VCVUMUWOVUHVUTUCVUFVUSUWOVUBVOVBKUYJUUSULEXGXCVUBVUTNUVMMZUUEVUBVUTNKVIPZ
+      UYJMZVVAVVBKUYJXHWJVUBVUAUYMUWRVVCVVAUCVUQVURUWRVUBVTVBZUUFUVMNUUNUUOXIXC
+      XJVUBUYHUVIVVAUUEUCUYIUYHVUAUYQVGUYIUVIVUAUYRVGUUEUURUUNUUOXKVDXLXLZVUBVU
+      INUYJMZUUFVUBUVCVUMUWRVUIVVFUCVUFVUSVVDNUYJUUSULEXGXCVUBVUAUYMVVFUUFUCVUQ
+      VURUUFUVMUUNUUOXKVDXLZXMUUEUUFDVUJIXNXOXPVUBVUDUYJUUSYRUUTMUAZUYJUUSYSUUT
+      MUAZUDZUUJVUBUVCUXLUXMVUDVVJUNVUFUXLVUBUXOVBUXMVUBUXPVBYRUYJYSUUSULEXBXCV
+      UBVVHUUHVVIUUIVUBVVHVUHVUIUCZUUHVUBVVHVUMVVKVEZVVKVUBUVCUXAUXBVVHVVLUNVUF
+      VUOVUPYOUYJYPUUSULEXQXCVUBVUMVVKVUSWOWPVUBVUHUUEVUIUUFVVEVVGXRXPVUBVVIVUI
+      VUHVUJUAZUUIVUBVVIVUMVVMVEZVVMVUBUVCUXBUXAVVIVVNUNVUFVUPVUOYPUYJYOUUSULEX
+      FXCVUBVUMVVMVUSWOWPVUBVVMUUFUUEVUJUAUUIVUBVUIUUFVUHUUEVUJVVGVVEXMUUFUUEDV
+      UJIXNXOXPXSXPXSXPXTXPXTXPYAXPYNUUMUUPUUQYNUUOYBYCZUUMUUPUNYNUHUVEYDYEZUUO
+      JZVVOYNUHUUNVVPYFZVVQYNUVFVVRUVGUHUVEUUNYGUTUUNULJUHULJVVQVVRUNEUGYHYIUUN
+      UHVVPULULYJVQYKUUOVVPYLUTZUUMUFUUOYMUTYNVVOUUPUUQUNVVSUUPUJUUOYMUTXPWP $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom addZero of PA
+       minus ~ df-pamn (zero is a right identity for addition).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdadd0 $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( ( ( BVar ` 0 ) +n 0n
+        ) =n ( BVar ` 0 ) ) ) $=
+      ( ccnfld cn0 cress co cc0 cbvar cfv czeron cpln ceqn caln cmodn wbr vx cv
+      caddc wceq wral wcel cc id nn0cn syl addrid rgen wb 0nn0 stdnbas stdnadd
+      stdn0 pamnbadd0 ax-mp mpbir ) ABCDZEFGZHIDUOJDKGLMZNOZEPDUQQZNBRZURNBUQBS
+      ZUQTSZURUTUTVAUTUAUQUBUCUQUDUCUEEBSUPUSUFUGNBPUNEUHUIUJUKULUM $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom addAssoc of PA
+       minus ~ df-pamn (addition is associative).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdaddass $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( A.n ` ( ( (
+        ( BVar ` 2 ) +n ( BVar ` 1 ) ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) +n (
+        ( BVar ` 1 ) +n ( BVar ` 0 ) ) ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c2 cbvar cfv c1 cpln cc0 ceqn caln cmodn wbr vx cv
+      vy caddc vz wceq wral wcel w3a cc simp1 nn0cn syl simp2 simp3 addass
+      syl3anc rgen3 wb 0nn0 stdnbas stdnadd stdn0 pamnbaddass ax-mp mpbir ) ABC
+      DZEFGZHFGZIDJFGZIDVBVCVDIDIDKDLGLGLGMNZOPZQPZRDSPZRDVFVGVHRDRDTZSBUAQBUAO
+      BUAZVIOQSBBBVFBUBZVGBUBZVHBUBZUCZVFUDUBZVGUDUBZVHUDUBZVIVNVKVOVKVLVMUEVFU
+      FUGVNVLVPVKVLVMUHVGUFUGVNVMVQVKVLVMUIVHUFUGVFVGVHUJUKULJBUBVEVJUMUNOQSBRV
+      AJUOUPUQURUSUT $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom addComm of PA
+       minus ~ df-pamn (addition is commutative).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdaddcom $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( ( ( BVar `
+        1 ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 0 ) +n ( BVar ` 1 ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c1 cbvar cfv cc0 cpln ceqn caln cmodn wbr vx cv vy
+      caddc wceq wral wcel wa cc simpl nn0cn syl simpr addcom syl2anc rgen2 wb
+      0nn0 stdnbas stdnadd stdn0 pamnbaddcom ax-mp mpbir ) ABCDZEFGZHFGZIDUTUSI
+      DJDKGKGLMZNOZPOZQDVCVBQDRZPBSNBSZVDNPBBVBBTZVCBTZUAZVBUBTZVCUBTZVDVHVFVIV
+      FVGUCVBUDUEVHVGVJVFVGUFVCUDUEVBVCUGUHUIHBTVAVEUJUKNPBQURHULUMUNUOUPUQ $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom addEqOfLt of PA
+       minus ~ df-pamn (a smaller number is completed to a larger one by adding
+       a number not above the larger one).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnstdaddeq $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( ( ( BVar ` 1
+        ) <n ( BVar ` 0 ) ) ->n ( E.n ` ( ( ( ( BVar ` 0 ) <n ( BVar ` 1 ) )
+        \/n ( ( BVar ` 0 ) =n ( BVar ` 1 ) ) ) /\n ( ( ( BVar ` 2 ) +n ( BVar `
+        0 ) ) =n ( BVar ` 1 ) ) ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c1 cbvar cfv cc0 cltn ceqn corn c2 cpln cann cexn
+      cimn caln cmodn wbr vx cv vy cplt vz wceq wo caddc wa wrex wi wral wcel
+      cmin cle clt simpr wb simpl adantr stdnlt syl2anc mpbid cr nn0re syl ltle
+      mpd nn0sub nn0ge0 subge02 leloe orbi1d mpbird cc nn0cn pncan3 jca id
+      breq1d eqeq1d orbi12d oveq2d anbi12d rspcev ex rgen2 0nn0 stdnbas stdnadd
+      stdn0 eqid pamnbaddeq ax-mp mpbir ) ABCDZEFGZHFGZIDWQWPIDWQWPJDKDLFGWQMDW
+      PJDNDOGPDQGQGRSZTUAZUBUAZWOUCGZSZUDUAZWTXASZXCWTUEZUFZWSXCUGDZWTUEZUHZUDB
+      UIZUJZUBBUKTBUKZXKTUBBBWSBULZWTBULZUHZXBXJXOXBUHZWTWSUMDZBULZXQWTXASZXQWT
+      UEZUFZWSXQUGDZWTUEZUHZXJXPWSWTUNSZXRXPWSWTUOSZYEXPXBYFXOXBUPXPXMXNXBYFUQX
+      OXMXBXMXNURUSZXOXNXBXMXNUPUSZWSWTUTVAVBXPWSVCULZWTVCULZYFYEUJXPXMYIYGWSVD
+      VEZXPXNYJYHWTVDVEZWSWTVFVAVGXPXMXNYEXRUQYGYHWSWTVHVAVBZXPYAYCXPYAXQWTUOSZ
+      XTUFZXPXQWTUNSZYOXPHWSUNSZYPXPXMYQYGWSVIVEXPYJYIYQYPUQYLYKWTWSVJVAVBXPXQV
+      CULZYJYPYOUQXPXRYRYMXQVDVEYLXQWTVKVAVBXPXSYNXTXPXRXNXSYNUQYMYHXQWTUTVAVLV
+      MXPWSVNULZWTVNULZYCXPXMYSYGWSVOVEXPXNYTYHWTVOVEWSWTVPVAVQXIYDUDXQBXCXQUEZ
+      XFYAXHYCUUAXDXSXEXTUUAXCXQWTXAUUAVRZVSUUAXCXQWTUUBVTWAUUAXGYBWTUUAXCXQWSU
+      GUUBWBVTWCWDVAWEWFHBULWRXLUQWGTUBUDBUGXAWOHWHWIWJXAWKWLWMWN $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom zeroLe of PA
+       minus ~ df-pamn (zero is below or equal to every number).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstd0le $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( ( 0n <n ( BVar ` 0 ) )
+        \/n ( 0n =n ( BVar ` 0 ) ) ) ) $=
+      ( ccnfld cn0 cress co czeron cc0 cbvar cfv cltn ceqn corn caln cmodn wbr
+      vx cv cplt wceq wo wral wcel clt cle id nn0ge0 syl cr wb 0re a1i nn0re
+      leloe syl2anc mpbid 0nn0 stdnlt orbi1d mpbird rgen stdnbas stdn0 eqid
+      pamnb0le ax-mp mpbir ) ABCDZEFGHZIDEVGJDKDLHMNZFOPZVFQHZNZFVIRZSZOBTZVMOB
+      VIBUAZVMFVIUBNZVLSZVOFVIUCNZVQVOVOVRVOUDZVIUEUFVOFUGUAZVIUGUAZVRVQUHVTVOU
+      IUJVOVOWAVSVIUKUFFVIULUMUNVOVKVPVLVOFBUAZVOVKVPUHWBVOUOUJVSFVIUPUMUQURUSW
+      BVHVNUHUOOBVJVFFUTVAVJVBVCVDVE $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom zeroLtOne of PA
+       minus ~ df-pamn (zero is below one).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnstd0lt1 $p |- ( CCfld |`s NN0 ) |=n ( 0n <n 1n ) $=
+      ( ccnfld cn0 cress co czeron conen cltn cmodn wbr cc0 c1 cplt cfv clt
+      0lt1 wcel wb 0nn0 1nn0 stdnlt mp2an mpbir stdnbas stdn0 stdn1 eqid
+      pamnb0lt1 ax-mp ) ABCDZEFGDHIZJKUILMZIZULJKNIZOJBPZKBPULUMQRSJKTUAUBUNUJU
+      LQRBUKKUIJUCUDUEUKUFUGUHUB $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom oneLeOfZeroLt of
+       PA minus ~ df-pamn (every number above zero is at least one).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnstd1le $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( ( 0n <n ( BVar ` 0 ) )
+        ->n ( ( 1n <n ( BVar ` 0 ) ) \/n ( 1n =n ( BVar ` 0 ) ) ) ) ) $=
+      ( ccnfld cn0 cress co czeron cc0 cbvar cfv cltn conen ceqn corn cimn caln
+      cmodn wbr vx cv cplt c1 wceq wo wi wral wcel wa clt cle cn id adantr
+      simpr wb 0nn0 a1i stdnlt syl2anc mpbid jca elnnnn0b sylibr nnge1 syl cr
+      1re nn0re leloe 1nn0 orbi1d mpbird ex rgen stdnbas stdn0 stdn1 eqid
+      pamnb1le ax-mp mpbir ) ABCDZEFGHZIDJWAIDJWAKDLDMDNHOPZFQRZVTSHZPZTWCWDPZT
+      WCUAZUBZUCZQBUDZWIQBWCBUEZWEWHWKWEUFZWHTWCUGPZWGUBZWLTWCUHPZWNWLWCUIUEZWO
+      WLWKFWCUGPZUFWPWLWKWQWKWKWEWKUJUKZWLWEWQWKWEULWLFBUEZWKWEWQUMWSWLUNUOWRFW
+      CUPUQURUSWCUTVAWCVBVCWLTVDUEZWCVDUEZWOWNUMWTWLVEUOWLWKXAWRWCVFVCTWCVGUQUR
+      WLWFWMWGWLTBUEZWKWFWMUMXBWLVHUOWRTWCUPUQVIVJVKVLWSWBWJUMUNQBWDTVTFVMVNVOW
+      DVPVQVRVS $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom addLtAdd of PA
+       minus ~ df-pamn (adding a number on the right preserves the strict
+       order).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnstdaddlt $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( A.n ` ( ( (
+        BVar ` 2 ) <n ( BVar ` 1 ) ) ->n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) <n
+        ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c2 cbvar cfv c1 cltn cc0 cpln cimn caln cmodn wbr
+      vx cv vy cplt vz caddc wi wral wcel w3a wa clt simpr wb simp1 adantr
+      simp2 stdnlt syl2anc mpbid cr nn0re syl simp3 ltadd1 syl3anc nn0addcl
+      mpbird ex rgen3 0nn0 stdnbas stdnadd stdn0 eqid pamnbaddlt ax-mp mpbir )
+      ABCDZEFGZHFGZIDVOJFGZKDVPVQKDIDLDMGMGMGNOZPQZRQZVNSGZOZVSTQZUADZVTWCUADZW
+      AOZUBZTBUCRBUCPBUCZWGPRTBBBVSBUDZVTBUDZWCBUDZUEZWBWFWLWBUFZWFWDWEUGOZWMVS
+      VTUGOZWNWMWBWOWLWBUHWMWIWJWBWOUIWLWIWBWIWJWKUJUKZWLWJWBWIWJWKULUKZVSVTUMU
+      NUOWMVSUPUDZVTUPUDZWCUPUDZWOWNUIWMWIWRWPVSUQURWMWJWSWQVTUQURWMWKWTWLWKWBW
+      IWJWKUSUKZWCUQURVSVTWCUTVAUOWMWDBUDZWEBUDZWFWNUIWMWIWKXBWPXAVSWCVBUNWMWJW
+      KXCWQXAVTWCVBUNWDWEUMUNVCVDVEJBUDVRWHUIVFPRTBUAWAVNJVGVHVIWAVJVKVLVM $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom mulZero of PA
+       minus ~ df-pamn (multiplication by zero gives zero).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdmul0 $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( ( ( BVar ` 0 ) .n 0n
+        ) =n 0n ) ) $=
+      ( ccnfld cn0 cress co cc0 cbvar cfv czeron cmun ceqn caln cmodn wbr vx cv
+      cmul wceq wral wcel cc id nn0cn syl mul01 rgen wb 0nn0 stdnbas stdnmul
+      stdn0 pamnbmul0 ax-mp mpbir ) ABCDZEFGHIDHJDKGLMZNOZEPDEQZNBRZUQNBUPBSZUP
+      TSZUQUSUSUTUSUAUPUBUCUPUDUCUEEBSUOURUFUGNBPUNEUHUIUJUKULUM $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom mulOne of PA
+       minus ~ df-pamn (one is a right identity for multiplication).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnstdmul1 $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( ( ( BVar ` 0 ) .n 1n
+        ) =n ( BVar ` 0 ) ) ) $=
+      ( ccnfld cn0 cress co cc0 cbvar cfv conen cmun ceqn caln cmodn wbr vx cv
+      c1 cmul wceq wral wcel cc id nn0cn syl mulrid rgen wb 0nn0 stdnbas
+      stdnmul stdn0 stdn1 pamnbmul1 ax-mp mpbir ) ABCDZEFGZHIDUQJDKGLMZNOZPQDUS
+      RZNBSZUTNBUSBTZUSUATZUTVBVBVCVBUBUSUCUDUSUEUDUFEBTURVAUGUHNBQPUPEUIUJUKUL
+      UMUNUO $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom mulAssoc of PA
+       minus ~ df-pamn (multiplication is associative).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdmulass $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( A.n ` ( ( (
+        ( BVar ` 2 ) .n ( BVar ` 1 ) ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) .n (
+        ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c2 cbvar cfv c1 cmun cc0 ceqn caln cmodn wbr vx cv
+      vy cmul vz wceq wral wcel w3a cc simp1 nn0cn syl simp2 simp3 mulass
+      syl3anc rgen3 wb 0nn0 stdnbas stdnmul stdn0 pamnbmulass ax-mp mpbir ) ABC
+      DZEFGZHFGZIDJFGZIDVBVCVDIDIDKDLGLGLGMNZOPZQPZRDSPZRDVFVGVHRDRDTZSBUAQBUAO
+      BUAZVIOQSBBBVFBUBZVGBUBZVHBUBZUCZVFUDUBZVGUDUBZVHUDUBZVIVNVKVOVKVLVMUEVFU
+      FUGVNVLVPVKVLVMUHVGUFUGVNVMVQVKVLVMUIVHUFUGVFVGVHUJUKULJBUBVEVJUMUNOQSBRV
+      AJUOUPUQURUSUT $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom mulComm of PA
+       minus ~ df-pamn (multiplication is commutative).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdmulcom $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( ( ( BVar `
+        1 ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 0 ) .n ( BVar ` 1 ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c1 cbvar cfv cc0 cmun ceqn caln cmodn wbr vx cv vy
+      cmul wceq wral wcel wa cc simpl nn0cn syl simpr mulcom syl2anc rgen2 wb
+      0nn0 stdnbas stdnmul stdn0 pamnbmulcom ax-mp mpbir ) ABCDZEFGZHFGZIDUTUSI
+      DJDKGKGLMZNOZPOZQDVCVBQDRZPBSNBSZVDNPBBVBBTZVCBTZUAZVBUBTZVCUBTZVDVHVFVIV
+      FVGUCVBUDUEVHVGVJVFVGUFVCUDUEVBVCUGUHUIHBTVAVEUJUKNPBQURHULUMUNUOUPUQ $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom mulLtMul of PA
+       minus ~ df-pamn (multiplying on the right by a number above zero
+       preserves the strict order).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnstdmullt $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( A.n ` ( ( (
+        ( BVar ` 2 ) <n ( BVar ` 1 ) ) /\n ( 0n <n ( BVar ` 0 ) ) ) ->n ( ( (
+        BVar ` 2 ) .n ( BVar ` 0 ) ) <n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) )
+        ) ) $=
+      ( ccnfld cn0 cress co c2 cbvar cfv c1 cltn czeron cc0 cann cmun cimn caln
+      cmodn wbr vx cv vy cplt vz wa cmul wi wral wcel w3a clt cr simp1 adantr
+      nn0re syl simp2 simp3 simpr simprd wb 0nn0 a1i stdnlt syl2anc mpbid jca
+      3jca simpld ltmul1a nn0mulcl mpbird ex rgen3 stdnbas stdnmul stdn0 eqid
+      pamnbmullt ax-mp mpbir ) ABCDZEFGZHFGZIDJKFGZIDLDWAWCMDWBWCMDIDNDOGOGOGPQ
+      ZRSZTSZVTUAGZQZKUBSZWGQZUCZWEWIUDDZWFWIUDDZWGQZUEZUBBUFTBUFRBUFZWORTUBBBB
+      WEBUGZWFBUGZWIBUGZUHZWKWNWTWKUCZWNWLWMUIQZXAWEUJUGZWFUJUGZWIUJUGZKWIUIQZU
+      CZUHZWEWFUIQZUCXBXAXHXIXAXCXDXGXAWQXCWTWQWKWQWRWSUKULZWEUMUNXAWRXDWTWRWKW
+      QWRWSUOULZWFUMUNXAXEXFXAWSXEWTWSWKWQWRWSUPULZWIUMUNXAWJXFXAWHWJWTWKUQZURX
+      AKBUGZWSWJXFUSXNXAUTVAXLKWIVBVCVDVEVFXAWHXIXAWHWJXMVGXAWQWRWHXIUSXJXKWEWF
+      VBVCVDVEWEWFWIVHUNXAWLBUGZWMBUGZWNXBUSXAWQWSXOXJXLWEWIVIVCXAWRWSXPXKXLWFW
+      IVIVCWLWMVBVCVJVKVLXNWDWPUSUTRTUBBWGUDVTKVMVNVOWGVPVQVRVS $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom distr of PA
+       minus ~ df-pamn (multiplication distributes over addition from the
+       left).  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnstddistr $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( A.n ` ( ( (
+        BVar ` 2 ) .n ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) ) =n ( ( ( BVar ` 2 ) .n
+        ( BVar ` 1 ) ) +n ( ( BVar ` 2 ) .n ( BVar ` 0 ) ) ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c2 cbvar cfv c1 cc0 cpln cmun ceqn caln cmodn wbr
+      vx cv vy vz caddc cmul wceq wral wcel w3a cc simp1 nn0cn syl simp2 simp3
+      adddi syl3anc rgen3 wb 0nn0 stdnbas stdnadd stdnmul stdn0 pamnbdistr
+      ax-mp mpbir ) ABCDZEFGZHFGZIFGZJDKDVEVFKDVEVGKDJDLDMGMGMGNOZPQZRQZSQZTDUA
+      DVIVJUADVIVKUADTDUBZSBUCRBUCPBUCZVLPRSBBBVIBUDZVJBUDZVKBUDZUEZVIUFUDZVJUF
+      UDZVKUFUDZVLVQVNVRVNVOVPUGVIUHUIVQVOVSVNVOVPUJVJUHUIVQVPVTVNVOVPUKVKUHUIV
+      IVJVKULUMUNIBUDVHVMUOUPPRSBTUAVDIUQURUSUTVAVBVC $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom ltIrrefl of PA
+       minus ~ df-pamn (the strict order is irreflexive).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdltirr $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( ( BVar ` 0 ) -.<n (
+        BVar ` 0 ) ) ) $=
+      ( ccnfld cn0 cress co cc0 cbvar cfv cnltn caln cmodn wbr vx cv cplt wn
+      wral wcel clt cr id nn0re syl ltnr wb stdnlt syl2anc mtbird rgen 0nn0
+      stdnbas stdn0 eqid pamnbltirr ax-mp mpbir ) ABCDZEFGZUQHDIGJKZLMZUSUPNGZK
+      ZOZLBPZVBLBUSBQZVAUSUSRKZVDUSSQZVEOVDVDVFVDTZUSUAUBUSUCUBVDVDVDVAVEUDVGVG
+      USUSUEUFUGUHEBQURVCUDUILBUTUPEUJUKUTULUMUNUO $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom ltTrans of PA
+       minus ~ df-pamn (the strict order is transitive).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdlttr $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( A.n ` ( ( ( (
+        BVar ` 2 ) <n ( BVar ` 1 ) ) /\n ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ) ->n
+        ( ( BVar ` 2 ) <n ( BVar ` 0 ) ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c2 cbvar cfv c1 cltn cc0 cann cimn caln cmodn wbr
+      vx cv vy cplt vz wa wi wral wcel w3a clt simpr simpld wb simp1 adantr
+      simp2 stdnlt syl2anc mpbid simprd simp3 jca cr nn0re syl lttr syl3anc mpd
+      mpbird ex rgen3 0nn0 stdnbas stdn0 eqid pamnblttr ax-mp mpbir ) ABCDZEFGZ
+      HFGZIDVQJFGZIDKDVPVRIDLDMGMGMGNOZPQZRQZVOSGZOZWATQZWBOZUAZVTWDWBOZUBZTBUC
+      RBUCPBUCZWHPRTBBBVTBUDZWABUDZWDBUDZUEZWFWGWMWFUAZWGVTWDUFOZWNVTWAUFOZWAWD
+      UFOZUAZWOWNWPWQWNWCWPWNWCWEWMWFUGZUHWNWJWKWCWPUIWMWJWFWJWKWLUJUKZWMWKWFWJ
+      WKWLULUKZVTWAUMUNUOWNWEWQWNWCWEWSUPWNWKWLWEWQUIXAWMWLWFWJWKWLUQUKZWAWDUMU
+      NUOURWNVTUSUDZWAUSUDZWDUSUDZWRWOUBWNWJXCWTVTUTVAWNWKXDXAWAUTVAWNWLXEXBWDU
+      TVAVTWAWDVBVCVDWNWJWLWGWOUIWTXBVTWDUMUNVEVFVGJBUDVSWIUIVHPRTBWBVOJVIVJWBV
+      KVLVMVN $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The standard model of arithmetic satisfies the axiom ltTri of PA
+       minus ~ df-pamn (the strict order is total).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnstdlttri $p |- ( CCfld |`s NN0 ) |=n ( A.n ` ( A.n ` ( ( ( BVar ` 1
+        ) <n ( BVar ` 0 ) ) \/n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) \/n ( ( BVar
+        ` 0 ) <n ( BVar ` 1 ) ) ) ) ) ) $=
+      ( ccnfld cn0 cress co c1 cbvar cfv cc0 cltn ceqn corn caln cmodn wbr vx
+      cv vy cplt wceq wo wral wcel wa clt w3o cr simpl nn0re syl simpr lttri4
+      syl2anc 3orass sylib wb stdnlt orbi2d orbi12d mpbird rgen2 0nn0 stdnbas
+      stdn0 eqid pamnblttri ax-mp mpbir ) ABCDZEFGZHFGZIDVIVJJDVJVIIDKDKDLGLGMN
+      ZOPZQPZVHRGZNZVLVMSZVMVLVNNZTZTZQBUAOBUAZVSOQBBVLBUBZVMBUBZUCZVSVLVMUDNZV
+      PVMVLUDNZTZTZWCWDVPWEUEZWGWCVLUFUBZVMUFUBZWHWCWAWIWAWBUGZVLUHUIWCWBWJWAWB
+      UJZVMUHUIVLVMUKULWDVPWEUMUNWCVOWDVRWFWCWAWBVOWDUOWKWLVLVMUPULWCVQWEVPWCWB
+      WAVQWEUOWLWKVMVLUPULUQURUSUTHBUBVKVTUOVAOQBVNVHHVBVCVNVDVEVFVG $.
+  $}
+
+  ${
+    $( The standard model of arithmetic is a model of PA minus ~ df-pamn .
+       This is the instance models_PeanoMinus in the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmstd $p |- A. p e. PAmn ( CCfld |`s NN0 ) |=n p $=
+      ( ccnfld cn0 cress co cv cmodn wbr cpamn wcel ceqthn cc0 cbvar cfv czeron
+      cpln ceqn caln wceq c2 c1 w3o cltn corn cann cexn cimn conen wo cmun
+      cnltn pamnel csrg wral nn0srg eqthnmall ax-mp rspec pamnstdadd0 breq2
+      mpbiri pamnstdaddass pamnstdaddcom 3jaoi pamnstdaddeq pamnstd0le
+      pamnstd0lt1 jaoi pamnstd1le pamnstdaddlt pamnstdmul0 pamnstdmul1
+      pamnstdmulass pamnstdmulcom pamnstdmullt pamnstddistr pamnstdltirr
+      pamnstdlttr pamnstdlttri syl rgen ) BCDEZAFZGHZAIWCIJWCKJZWCLMNZOPEWFQERN
+      ZSZWCTMNZUAMNZPEWFPEWIWJWFPEZPEQERNRNRNZSZWCWKWFWJPEQERNRNZSZUBZWCWJWFUCE
+      ZWFWJUCEZWFWJQEUDEWIWFPEZWJQEUEEUFNUGERNRNZSZWCOWFUCEZOWFQEUDERNZSZWCOUHU
+      CEZSZUBZUIZWCXBUHWFUCEUHWFQEUDEUGERNZSZWCWIWJUCEZWSWKUCEUGERNRNRNZSZWCWFO
+      UJEOQERNZSZUBZUIZWCWFUHUJEWFQERNZSZWCWIWJUJEZWFUJEWIWJWFUJEZUJEQERNRNRNZS
+      ZWCYAWFWJUJEQERNRNZSZUBZUIZWCXKXBUEEWIWFUJEZYAUCEUGERNRNRNZSZWCWIWKUJEXTY
+      HPEQERNRNRNZSZWCWFWFUKERNZSZUBZUIZWCXKWQUEEWIWFUCEUGERNRNRNZSZWCWQWJWFQEW
+      RUDEUDERNRNZSZUIZUIZUIWDWCULWEWDUUBWDAKWBUMJWDAKUNUOWBAUPUQURYPWDUUAYGWDY
+      OXQWDYFXHWDXPWPWDXGWHWDWMWOWHWDWBWGGHUSWCWGWBGUTVAWMWDWBWLGHVBWCWLWBGUTVA
+      WOWDWBWNGHVCWCWNWBGUTVAVDXAWDXDXFXAWDWBWTGHVEWCWTWBGUTVAXDWDWBXCGHVFWCXCW
+      BGUTVAXFWDWBXEGHVGWCXEWBGUTVAVDVHXJWDXMXOXJWDWBXIGHVIWCXIWBGUTVAXMWDWBXLG
+      HVJWCXLWBGUTVAXOWDWBXNGHVKWCXNWBGUTVAVDVHXSWDYCYEXSWDWBXRGHVLWCXRWBGUTVAY
+      CWDWBYBGHVMWCYBWBGUTVAYEWDWBYDGHVNWCYDWBGUTVAVDVHYJWDYLYNYJWDWBYIGHVOWCYI
+      WBGUTVAYLWDWBYKGHVPWCYKWBGUTVAYNWDWBYMGHVQWCYMWBGUTVAVDVHYRWDYTYRWDWBYQGH
+      VRWCYQWBGUTVAYTWDWBYSGHVSWCYSWBGUTVAVHVHVHVTWA $.
+  $}
+
+  ${
+    $d p A $.
+    $( Soundness of PA minus ~ df-pamn for the standard model:  every
+       formula provable from it is true in the standard model of arithmetic.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmsnd $p |- ( PAmn |-n A -> ( CCfld |`s NN0 ) |=n A ) $=
+      ( ccnfld cn0 cress co csrg wcel cpamn cc0 csform cfv wss vp cv cmodn wbr
+      wral cprvn wi nn0srg pamnss pamnmstd prvnsnd mp3an ) BCDEZFGHIJKLUEMNOPMH
+      QHARPUEAOPSTUAMUBAHUEMUCUD $.
+  $}
+
+  ${
+    $( PA minus ~ df-pamn is consistent:  it does not prove the false
+       formula, because the standard model of arithmetic is a model of it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmcon $p |- -. PAmn |-n F.n $=
+      ( ccnfld cn0 cress co csrg wcel cpamn cc0 csform cfv wss vp cv cmodn wbr
+      wral cbotn0 cprvn wn nn0srg pamnss pamnmstd prvnsndcon mp3an ) ABCDZEFGHI
+      JKUELMNOLGPGQROSTUALUBGUELUCUD $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z B $.
+    $d x y z .+ $.
+    $d x y z .0. $.
+    $d x y z W $.
+    pamnmadd0.b $e |- B = ( Base ` W ) $.
+    pamnmadd0.p $e |- .+ = ( +g ` W ) $.
+    pamnmadd0.z $e |- .0. = ( 0g ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, zero is a right identity for addition:  this is the axiom addZero
+       of PA minus ~ df-pamn (zero is a right identity for addition) read in `
+       W ` by ~ pamnbadd0 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmadd0 $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ X e. B ) ->
+        ( X .+ .0. ) = X ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx co wceq simpl cc0 cbvar cfv czeron
+      cpln ceqn caln simpr wi pamnadd0 breq2 rspcv ax-mp syl wb pamnbadd0 mpbid
+      id oveq1d eqeq12d mpd ) EAJZCFKZLMZFNOZPZDAJZPZQKZEBRZVISZQAOZDEBRZDSZVHV
+      FVLVFVGTVFCUAUBUCZUDUERVOUFRUGUCZLMZVLVFVEVQVBVEUHVPNJVEVQUIUJVDVQFVPNVCV
+      PCLUKULUMUNVFVBVQVLUOVBVETQABCEGHIUPUNUQUNVHVGVLVNUIVFVGUHVKVNQDAVIDSZVJV
+      MVIDVRVIDEBVRURZUSVSUTULUNVA $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z Z $.
+    $d x y z B $.
+    $d x y z .+ $.
+    $d x y z .0. $.
+    $d x y z W $.
+    pamnmaddass.b $e |- B = ( Base ` W ) $.
+    pamnmaddass.p $e |- .+ = ( +g ` W ) $.
+    pamnmaddass.z $e |- .0. = ( 0g ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, addition is associative:  this is the axiom addAssoc of PA minus ~
+       df-pamn (addition is associative) read in ` W ` by ~ pamnbaddass .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmaddass $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B /\ Z e. B ) ) -> ( ( X .+ Y ) .+ Z ) = ( X .+ ( Y .+ Z ) ) )
+        $=
+      ( wcel cv cmodn wbr cpamn wral wa w3a vx vy co vz wceq simpl c2 cbvar cfv
+      c1 cpln cc0 ceqn caln simpr wi pamnaddass breq2 rspcv ax-mp syl wb
+      pamnbaddass mpbid id oveq1d eqeq12d oveq2d rspc3v mpd ) FALZCHMZNOZHPQZRZ
+      DALEALGALSZRZTMZUAMZBUBZUCMZBUBZVQVRVTBUBZBUBZUDZUCAQUAAQTAQZDEBUBZGBUBZD
+      EGBUBZBUBZUDZVPVNWEVNVOUEVNCUFUGUHZUIUGUHZUJUBUKUGUHZUJUBWKWLWMUJUBUJUBUL
+      UBUMUHUMUHUMUHZNOZWEVNVMWOVJVMUNWNPLVMWOUOUPVLWOHWNPVKWNCNUQURUSUTVNVJWOW
+      EVAVJVMUETUAUCABCFIJKVBUTVCUTVPVOWEWJUOVNVOUNWDWJDVRBUBZVTBUBZDWBBUBZUDWF
+      VTBUBZDEVTBUBZBUBZUDTUAUCDEGAAAVQDUDZWAWQWCWRXBVSWPVTBXBVQDVRBXBVDZVEVEXB
+      VQDWBBXCVEVFVREUDZWQWSWRXAXDWPWFVTBXDVREDBXDVDZVGVEXDWBWTDBXDVREVTBXEVEVG
+      VFVTGUDZWSWGXAWIXFVTGWFBXFVDZVGXFWTWHDBXFVTGEBXGVGVGVFVHUTVI $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z B $.
+    $d x y z .+ $.
+    $d x y z .0. $.
+    $d x y z W $.
+    pamnmaddcom.b $e |- B = ( Base ` W ) $.
+    pamnmaddcom.p $e |- .+ = ( +g ` W ) $.
+    pamnmaddcom.z $e |- .0. = ( 0g ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, addition is commutative:  this is the axiom addComm of PA minus ~
+       df-pamn (addition is commutative) read in ` W ` by ~ pamnbaddcom .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmaddcom $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B ) ) -> ( X .+ Y ) = ( Y .+ X ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx vy co wceq simpl c1 cbvar cfv cc0
+      cpln ceqn caln simpr wi pamnaddcom breq2 rspcv ax-mp syl wb pamnbaddcom
+      mpbid id oveq1d oveq2d eqeq12d rspc2v mpd ) FAKZCGLZMNZGOPZQZDAKEAKQZQZRL
+      ZSLZBTZVNVMBTZUAZSAPRAPZDEBTZEDBTZUAZVLVJVRVJVKUBVJCUCUDUEZUFUDUEZUGTWCWB
+      UGTUHTUIUEUIUEZMNZVRVJVIWEVFVIUJWDOKVIWEUKULVHWEGWDOVGWDCMUMUNUOUPVJVFWEV
+      RUQVFVIUBRSABCFHIJURUPUSUPVLVKVRWAUKVJVKUJVQWADVNBTZVNDBTZUARSDEAAVMDUAZV
+      OWFVPWGWHVMDVNBWHUTZVAWHVMDVNBWIVBVCVNEUAZWFVSWGVTWJVNEDBWJUTZVBWJVNEDBWK
+      VAVCVDUPVE $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z B $.
+    $d x y z .+ $.
+    $d x y z .0. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnmaddeq.b $e |- B = ( Base ` W ) $.
+    pamnmaddeq.p $e |- .+ = ( +g ` W ) $.
+    pamnmaddeq.z $e |- .0. = ( 0g ` W ) $.
+    pamnmaddeq.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, a smaller number is completed to a larger one by adding a number
+       not above the larger one:  this is the axiom addEqOfLt of PA minus ~
+       df-pamn (a smaller number is completed to a larger one by adding a
+       number not above the larger one) read in ` W ` by ~ pamnbaddeq .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmaddeq $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B ) ) -> ( X .< Y -> E. z e. B ( ( z .< Y \/ z = Y ) /\ ( X .+
+        z ) = Y ) ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx vy wceq wo co wrex wi simpl c1 cbvar
+      cfv cc0 cltn ceqn corn c2 cpln cann cexn cimn caln simpr pamnaddeq breq2
+      rspcv ax-mp syl wb pamnbaddeq mpbid id breq1d oveq1d eqeq1d anbi2d
+      rexbidv imbi12d breq2d eqeq2d orbi12d anbi12d rspc2v mpd ) HBNZEIOZPQZIRS
+      ZTZFBNGBNTZTZUAOZUBOZDQZAOZWLDQZWNWLUCZUDZWKWNCUEZWLUCZTZABUFZUGZUBBSUABS
+      ZFGDQZWNGDQZWNGUCZUDZFWNCUEZGUCZTZABUFZUGZWJWHXCWHWIUHWHEUIUJUKZULUJUKZUM
+      UEXNXMUMUEXNXMUNUEUOUEUPUJUKXNUQUEXMUNUEURUEUSUKUTUEVAUKVAUKZPQZXCWHWGXPW
+      DWGVBXORNWGXPUGVCWFXPIXORWEXOEPVDVEVFVGWHWDXPXCVHWDWGUHUAUBABCDEHJKLMVIVG
+      VJVGWJWIXCXLUGWHWIVBXBXLFWLDQZWQXHWLUCZTZABUFZUGUAUBFGBBWKFUCZWMXQXAXTYAW
+      KFWLDYAVKZVLYAWTXSABYAWSXRWQYAWRXHWLYAWKFWNCYBVMVNVOVPVQWLGUCZXQXDXTXKYCW
+      LGFDYCVKZVRYCXSXJABYCWQXGXRXIYCWOXEWPXFYCWLGWNDYDVRYCWLGWNYDVSVTYCWLGXHYD
+      VSWAVPVQWBVGWC $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z B $.
+    $d x y z .0. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnm0le.b $e |- B = ( Base ` W ) $.
+    pamnm0le.z $e |- .0. = ( 0g ` W ) $.
+    pamnm0le.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, zero is below or equal to every number:  this is the axiom zeroLe
+       of PA minus ~ df-pamn (zero is below or equal to every number) read in `
+       W ` by ~ pamnb0le .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnm0le $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ X e. B ) ->
+        ( .0. .< X \/ .0. = X ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx wceq wo simpl czeron cc0 cbvar cfv
+      cltn co ceqn corn caln simpr wi pamn0le breq2 rspcv ax-mp syl wb pamnb0le
+      mpbid id breq2d eqeq2d orbi12d mpd ) EAJZCFKZLMZFNOZPZDAJZPZEQKZBMZEVLRZS
+      ZQAOZEDBMZEDRZSZVKVIVPVIVJTVICUAUBUCUDZUEUFUAVTUGUFUHUFUIUDZLMZVPVIVHWBVE
+      VHUJWANJVHWBUKULVGWBFWANVFWACLUMUNUOUPVIVEWBVPUQVEVHTQABCEGHIURUPUSUPVKVJ
+      VPVSUKVIVJUJVOVSQDAVLDRZVMVQVNVRWCVLDEBWCUTZVAWCVLDEWDVBVCUNUPVD $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z B $.
+    $d x y z .0. $.
+    $d x y z .1. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnm0lt1.b $e |- B = ( Base ` W ) $.
+    pamnm0lt1.z $e |- .0. = ( 0g ` W ) $.
+    pamnm0lt1.o $e |- .1. = ( 1r ` W ) $.
+    pamnm0lt1.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, zero is below one:  this is the axiom zeroLtOne of PA minus ~
+       df-pamn (zero is below one) read in ` W ` by ~ pamnb0lt1 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnm0lt1 $p |- ( ( .0. e. B /\ A. p e. PAmn W |=n p ) -> .0. .< .1. )
+        $=
+      ( wcel cv cmodn wbr cpamn wral wa czeron conen cltn co simpr wi pamn0lt1
+      breq2 rspcv ax-mp syl wb simpl pamnb0lt1 mpbid ) EAKZDFLZMNZFOPZQZDRSTUAZ
+      MNZECBNZUQUPUSUMUPUBUROKUPUSUCUDUOUSFUROUNURDMUEUFUGUHUQUMUSUTUIUMUPUJABC
+      DEGHIJUKUHUL $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z B $.
+    $d x y z .0. $.
+    $d x y z .1. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnm1le.b $e |- B = ( Base ` W ) $.
+    pamnm1le.z $e |- .0. = ( 0g ` W ) $.
+    pamnm1le.o $e |- .1. = ( 1r ` W ) $.
+    pamnm1le.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, every number above zero is at least one:  this is the axiom
+       oneLeOfZeroLt of PA minus ~ df-pamn (every number above zero is at least
+       one) read in ` W ` by ~ pamnb1le .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnm1le $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ X e. B ) ->
+        ( .0. .< X -> ( .1. .< X \/ .1. = X ) ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx wceq wo wi simpl czeron cc0 cbvar
+      cfv cltn co conen ceqn corn cimn caln simpr pamn1le breq2 rspcv ax-mp syl
+      wb pamnb1le mpbid id breq2d eqeq2d orbi12d imbi12d mpd ) FALZDGMZNOZGPQZR
+      ZEALZRZFSMZBOZCVQBOZCVQTZUAZUBZSAQZFEBOZCEBOZCETZUAZUBZVPVNWCVNVOUCVNDUDU
+      EUFUGZUHUIUJWIUHUIUJWIUKUIULUIUMUIUNUGZNOZWCVNVMWKVJVMUOWJPLVMWKUBUPVLWKG
+      WJPVKWJDNUQURUSUTVNVJWKWCVAVJVMUCSABCDFHIJKVBUTVCUTVPVOWCWHUBVNVOUOWBWHSE
+      AVQETZVRWDWAWGWLVQEFBWLVDZVEWLVSWEVTWFWLVQECBWMVEWLVQECWMVFVGVHURUTVI $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z Z $.
+    $d x y z B $.
+    $d x y z .+ $.
+    $d x y z .0. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnmaddlt.b $e |- B = ( Base ` W ) $.
+    pamnmaddlt.p $e |- .+ = ( +g ` W ) $.
+    pamnmaddlt.z $e |- .0. = ( 0g ` W ) $.
+    pamnmaddlt.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, adding a number on the right preserves the strict order:  this is
+       the axiom addLtAdd of PA minus ~ df-pamn (adding a number on the right
+       preserves the strict order) read in ` W ` by ~ pamnbaddlt .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmaddlt $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B /\ Z e. B ) ) -> ( X .< Y -> ( X .+ Z ) .< ( Y .+ Z ) ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa w3a vx vy vz co wi simpl c2 cbvar cfv
+      c1 cltn cc0 cpln cimn caln simpr pamnaddlt breq2 rspcv ax-mp syl wb
+      pamnbaddlt mpbid wceq id breq1d oveq1d imbi12d breq2d oveq2d breq12d
+      imbi2d rspc3v mpd ) GANZDIOZPQZIRSZTZEANFANHANUAZTZUBOZUCOZCQZWDUDOZBUEZW
+      EWGBUEZCQZUFZUDASUCASUBASZEFCQZEHBUEZFHBUEZCQZUFZWCWAWLWAWBUGWADUHUIUJZUK
+      UIUJZULUEWRUMUIUJZUNUEWSWTUNUEULUEUOUEUPUJUPUJUPUJZPQZWLWAVTXBVQVTUQXARNV
+      TXBUFURVSXBIXARVRXADPUSUTVAVBWAVQXBWLVCVQVTUGUBUCUDABCDGJKLMVDVBVEVBWCWBW
+      LWQUFWAWBUQWKWQEWECQZEWGBUEZWICQZUFWMXDFWGBUEZCQZUFUBUCUDEFHAAAWDEVFZWFXC
+      WJXEXHWDEWECXHVGZVHXHWHXDWICXHWDEWGBXIVIVHVJWEFVFZXCWMXEXGXJWEFECXJVGZVKX
+      JWIXFXDCXJWEFWGBXKVIVKVJWGHVFZXGWPWMXLXDWNXFWOCXLWGHEBXLVGZVLXLWGHFBXMVLV
+      MVNVOVBVP $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z B $.
+    $d x y z .x. $.
+    $d x y z .0. $.
+    $d x y z W $.
+    pamnmmul0.b $e |- B = ( Base ` W ) $.
+    pamnmmul0.t $e |- .x. = ( .r ` W ) $.
+    pamnmmul0.z $e |- .0. = ( 0g ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, multiplication by zero gives zero:  this is the axiom mulZero of
+       PA minus ~ df-pamn (multiplication by zero gives zero) read in ` W ` by
+       ~ pamnbmul0 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmmul0 $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ X e. B ) ->
+        ( X .x. .0. ) = .0. ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx co wceq simpl cc0 cbvar cfv czeron
+      cmun ceqn caln simpr wi pamnmul0 breq2 rspcv ax-mp syl wb pamnbmul0 mpbid
+      id oveq1d eqeq1d mpd ) EAJZCFKZLMZFNOZPZDAJZPZQKZEBRZESZQAOZDEBRZESZVHVFV
+      LVFVGTVFCUAUBUCUDUERUDUFRUGUCZLMZVLVFVEVPVBVEUHVONJVEVPUIUJVDVPFVONVCVOCL
+      UKULUMUNVFVBVPVLUOVBVETQABCEGHIUPUNUQUNVHVGVLVNUIVFVGUHVKVNQDAVIDSZVJVMEV
+      QVIDEBVQURUSUTULUNVA $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z B $.
+    $d x y z .x. $.
+    $d x y z .0. $.
+    $d x y z .1. $.
+    $d x y z W $.
+    pamnmmul1.b $e |- B = ( Base ` W ) $.
+    pamnmmul1.t $e |- .x. = ( .r ` W ) $.
+    pamnmmul1.z $e |- .0. = ( 0g ` W ) $.
+    pamnmmul1.o $e |- .1. = ( 1r ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, one is a right identity for multiplication:  this is the axiom
+       mulOne of PA minus ~ df-pamn (one is a right identity for
+       multiplication) read in ` W ` by ~ pamnbmul1 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmmul1 $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ X e. B ) ->
+        ( X .x. .1. ) = X ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx co wceq simpl cc0 cbvar cfv conen
+      cmun ceqn caln simpr wi pamnmul1 breq2 rspcv ax-mp syl wb pamnbmul1 mpbid
+      id oveq1d eqeq12d mpd ) FALZDGMZNOZGPQZRZEALZRZSMZCBTZVKUAZSAQZECBTZEUAZV
+      JVHVNVHVIUBVHDUCUDUEZUFUGTVQUHTUIUEZNOZVNVHVGVSVDVGUJVRPLVGVSUKULVFVSGVRP
+      VEVRDNUMUNUOUPVHVDVSVNUQVDVGUBSABCDFHIJKURUPUSUPVJVIVNVPUKVHVIUJVMVPSEAVK
+      EUAZVLVOVKEVTVKECBVTUTZVAWAVBUNUPVC $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z Z $.
+    $d x y z B $.
+    $d x y z .x. $.
+    $d x y z .0. $.
+    $d x y z W $.
+    pamnmmulass.b $e |- B = ( Base ` W ) $.
+    pamnmmulass.t $e |- .x. = ( .r ` W ) $.
+    pamnmmulass.z $e |- .0. = ( 0g ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, multiplication is associative:  this is the axiom mulAssoc of PA
+       minus ~ df-pamn (multiplication is associative) read in ` W ` by ~
+       pamnbmulass .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmmulass $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B /\ Z e. B ) ) -> ( ( X .x. Y ) .x. Z ) = ( X .x. ( Y .x. Z )
+        ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa w3a vx vy co vz wceq simpl c2 cbvar cfv
+      c1 cmun cc0 ceqn caln simpr wi pamnmulass breq2 rspcv ax-mp syl wb
+      pamnbmulass mpbid id oveq1d eqeq12d oveq2d rspc3v mpd ) FALZCHMZNOZHPQZRZ
+      DALEALGALSZRZTMZUAMZBUBZUCMZBUBZVQVRVTBUBZBUBZUDZUCAQUAAQTAQZDEBUBZGBUBZD
+      EGBUBZBUBZUDZVPVNWEVNVOUEVNCUFUGUHZUIUGUHZUJUBUKUGUHZUJUBWKWLWMUJUBUJUBUL
+      UBUMUHUMUHUMUHZNOZWEVNVMWOVJVMUNWNPLVMWOUOUPVLWOHWNPVKWNCNUQURUSUTVNVJWOW
+      EVAVJVMUETUAUCABCFIJKVBUTVCUTVPVOWEWJUOVNVOUNWDWJDVRBUBZVTBUBZDWBBUBZUDWF
+      VTBUBZDEVTBUBZBUBZUDTUAUCDEGAAAVQDUDZWAWQWCWRXBVSWPVTBXBVQDVRBXBVDZVEVEXB
+      VQDWBBXCVEVFVREUDZWQWSWRXAXDWPWFVTBXDVREDBXDVDZVGVEXDWBWTDBXDVREVTBXEVEVG
+      VFVTGUDZWSWGXAWIXFVTGWFBXFVDZVGXFWTWHDBXFVTGEBXGVGVGVFVHUTVI $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z B $.
+    $d x y z .x. $.
+    $d x y z .0. $.
+    $d x y z W $.
+    pamnmmulcom.b $e |- B = ( Base ` W ) $.
+    pamnmmulcom.t $e |- .x. = ( .r ` W ) $.
+    pamnmmulcom.z $e |- .0. = ( 0g ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, multiplication is commutative:  this is the axiom mulComm of PA
+       minus ~ df-pamn (multiplication is commutative) read in ` W ` by ~
+       pamnbmulcom .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmmulcom $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B ) ) -> ( X .x. Y ) = ( Y .x. X ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx vy co wceq simpl c1 cbvar cfv cc0
+      cmun ceqn caln simpr wi pamnmulcom breq2 rspcv ax-mp syl wb pamnbmulcom
+      mpbid id oveq1d oveq2d eqeq12d rspc2v mpd ) FAKZCGLZMNZGOPZQZDAKEAKQZQZRL
+      ZSLZBTZVNVMBTZUAZSAPRAPZDEBTZEDBTZUAZVLVJVRVJVKUBVJCUCUDUEZUFUDUEZUGTWCWB
+      UGTUHTUIUEUIUEZMNZVRVJVIWEVFVIUJWDOKVIWEUKULVHWEGWDOVGWDCMUMUNUOUPVJVFWEV
+      RUQVFVIUBRSABCFHIJURUPUSUPVLVKVRWAUKVJVKUJVQWADVNBTZVNDBTZUARSDEAAVMDUAZV
+      OWFVPWGWHVMDVNBWHUTZVAWHVMDVNBWIVBVCVNEUAZWFVSWGVTWJVNEDBWJUTZVBWJVNEDBWK
+      VAVCVDUPVE $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z Z $.
+    $d x y z B $.
+    $d x y z .x. $.
+    $d x y z .0. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnmmullt.b $e |- B = ( Base ` W ) $.
+    pamnmmullt.t $e |- .x. = ( .r ` W ) $.
+    pamnmmullt.z $e |- .0. = ( 0g ` W ) $.
+    pamnmmullt.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, multiplying on the right by a number above zero preserves the
+       strict order:  this is the axiom mulLtMul of PA minus ~ df-pamn
+       (multiplying on the right by a number above zero preserves the strict
+       order) read in ` W ` by ~ pamnbmullt .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmmullt $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B /\ Z e. B ) ) -> ( ( X .< Y /\ .0. .< Z ) -> ( X .x. Z ) .< (
+        Y .x. Z ) ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa w3a vx vy vz co wi simpl c2 cbvar cfv
+      c1 cltn czeron cc0 cann cmun cimn caln simpr pamnmullt breq2 rspcv ax-mp
+      syl wb pamnbmullt mpbid wceq id breq1d anbi1d oveq1d imbi12d breq2d
+      anbi2d oveq2d breq12d rspc3v mpd ) GANZDIOZPQZIRSZTZEANFANHANUAZTZUBOZUCO
+      ZBQZGUDOZBQZTZWGWJCUEZWHWJCUEZBQZUFZUDASUCASUBASZEFBQZGHBQZTZEHCUEZFHCUEZ
+      BQZUFZWFWDWQWDWEUGWDDUHUIUJZUKUIUJZULUEUMUNUIUJZULUEUOUEXEXGUPUEXFXGUPUEU
+      LUEUQUEURUJURUJURUJZPQZWQWDWCXIVTWCUSXHRNWCXIUFUTWBXIIXHRWAXHDPVAVBVCVDWD
+      VTXIWQVEVTWCUGUBUCUDABCDGJKLMVFVDVGVDWFWEWQXDUFWDWEUSWPXDEWHBQZWKTZEWJCUE
+      ZWNBQZUFWRWKTZXLFWJCUEZBQZUFUBUCUDEFHAAAWGEVHZWLXKWOXMXQWIXJWKXQWGEWHBXQV
+      IZVJVKXQWMXLWNBXQWGEWJCXRVLVJVMWHFVHZXKXNXMXPXSXJWRWKXSWHFEBXSVIZVNVKXSWN
+      XOXLBXSWHFWJCXTVLVNVMWJHVHZXNWTXPXCYAWKWSWRYAWJHGBYAVIZVNVOYAXLXAXOXBBYAW
+      JHECYBVPYAWJHFCYBVPVQVMVRVDVS $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z Z $.
+    $d x y z B $.
+    $d x y z .+ $.
+    $d x y z .x. $.
+    $d x y z .0. $.
+    $d x y z W $.
+    pamnmdistr.b $e |- B = ( Base ` W ) $.
+    pamnmdistr.p $e |- .+ = ( +g ` W ) $.
+    pamnmdistr.t $e |- .x. = ( .r ` W ) $.
+    pamnmdistr.z $e |- .0. = ( 0g ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, multiplication distributes over addition from the left:  this is
+       the axiom distr of PA minus ~ df-pamn (multiplication distributes over
+       addition from the left) read in ` W ` by ~ pamnbdistr .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnmdistr $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B /\ Z e. B ) ) -> ( X .x. ( Y .+ Z ) ) = ( ( X .x. Y ) .+ ( X
+        .x. Z ) ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa w3a vx vy vz co wceq simpl c2 cbvar cfv
+      c1 cc0 cpln cmun ceqn caln simpr wi pamndistr breq2 rspcv ax-mp syl wb
+      pamnbdistr mpbid id oveq1d oveq12d eqeq12d oveq2d rspc3v mpd ) GANZDIOZPQ
+      ZIRSZTZEANFANHANUAZTZUBOZUCOZUDOZBUEZCUEZWAWBCUEZWAWCCUEZBUEZUFZUDASUCASU
+      BASZEFHBUEZCUEZEFCUEZEHCUEZBUEZUFZVTVRWJVRVSUGVRDUHUIUJZUKUIUJZULUIUJZUMU
+      EUNUEWQWRUNUEWQWSUNUEUMUEUOUEUPUJUPUJUPUJZPQZWJVRVQXAVNVQUQWTRNVQXAURUSVP
+      XAIWTRVOWTDPUTVAVBVCVRVNXAWJVDVNVQUGUBUCUDABCDGJKLMVEVCVFVCVTVSWJWPURVRVS
+      UQWIWPEWDCUEZEWBCUEZEWCCUEZBUEZUFEFWCBUEZCUEZWMXDBUEZUFUBUCUDEFHAAAWAEUFZ
+      WEXBWHXEXIWAEWDCXIVGZVHXIWFXCWGXDBXIWAEWBCXJVHXIWAEWCCXJVHVIVJWBFUFZXBXGX
+      EXHXKWDXFECXKWBFWCBXKVGZVHVKXKXCWMXDBXKWBFECXLVKVHVJWCHUFZXGWLXHWOXMXFWKE
+      CXMWCHFBXMVGZVKVKXMXDWNWMBXMWCHECXNVKVKVJVLVCVM $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z B $.
+    $d x y z .0. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnmltirr.b $e |- B = ( Base ` W ) $.
+    pamnmltirr.z $e |- .0. = ( 0g ` W ) $.
+    pamnmltirr.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, the strict order is irreflexive:  this is the axiom ltIrrefl of PA
+       minus ~ df-pamn (the strict order is irreflexive) read in ` W ` by ~
+       pamnbltirr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmltirr $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ X e. B )
+        -> -. X .< X ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx wn simpl cc0 cbvar cfv cnltn co caln
+      simpr wi pamnltirr breq2 rspcv ax-mp syl wb pamnbltirr mpbid wceq id
+      breq12d notbid mpd ) EAJZCFKZLMZFNOZPZDAJZPZQKZVHBMZRZQAOZDDBMZRZVGVEVKVE
+      VFSVECTUAUBZVNUCUDUEUBZLMZVKVEVDVPVAVDUFVONJVDVPUGUHVCVPFVONVBVOCLUIUJUKU
+      LVEVAVPVKUMVAVDSQABCEGHIUNULUOULVGVFVKVMUGVEVFUFVJVMQDAVHDUPZVIVLVQVHDVHD
+      BVQUQZVRURUSUJULUT $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z Z $.
+    $d x y z B $.
+    $d x y z .0. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnmlttr.b $e |- B = ( Base ` W ) $.
+    pamnmlttr.z $e |- .0. = ( 0g ` W ) $.
+    pamnmlttr.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, the strict order is transitive:  this is the axiom ltTrans of PA
+       minus ~ df-pamn (the strict order is transitive) read in ` W ` by ~
+       pamnblttr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmlttr $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B /\
+        Y e. B /\ Z e. B ) ) -> ( ( X .< Y /\ Y .< Z ) -> X .< Z ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa w3a vx vy vz wi simpl c2 cbvar cfv c1
+      cltn co cc0 cann cimn caln simpr pamnlttr breq2 rspcv ax-mp syl wb
+      pamnblttr mpbid wceq id breq1d anbi1d imbi12d breq2d anbi12d imbi1d
+      anbi2d rspc3v mpd ) FALZCHMZNOZHPQZRZDALEALGALSZRZTMZUAMZBOZWCUBMZBOZRZWB
+      WEBOZUCZUBAQUAAQTAQZDEBOZEGBOZRZDGBOZUCZWAVSWJVSVTUDVSCUEUFUGZUHUFUGZUIUJ
+      WQUKUFUGZUIUJULUJWPWRUIUJUMUJUNUGUNUGUNUGZNOZWJVSVRWTVOVRUOWSPLVRWTUCUPVQ
+      WTHWSPVPWSCNUQURUSUTVSVOWTWJVAVOVRUDTUAUBABCFIJKVBUTVCUTWAVTWJWOUCVSVTUOW
+      IWODWCBOZWFRZDWEBOZUCWKEWEBOZRZXCUCTUAUBDEGAAAWBDVDZWGXBWHXCXFWDXAWFXFWBD
+      WCBXFVEZVFVGXFWBDWEBXGVFVHWCEVDZXBXEXCXHXAWKWFXDXHWCEDBXHVEZVIXHWCEWEBXIV
+      FVJVKWEGVDZXEWMXCWNXJXDWLWKXJWEGEBXJVEZVIVLXJWEGDBXKVIVHVMUTVN $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z B $.
+    $d x y z .0. $.
+    $d x y z .< $.
+    $d x y z W $.
+    pamnmlttri.b $e |- B = ( Base ` W ) $.
+    pamnmlttri.z $e |- .0. = ( 0g ` W ) $.
+    pamnmlttri.l $e |- .< = ( lt ` W ) $.
+    $( In a model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero, the strict order is total:  this is the axiom ltTri of PA minus ~
+       df-pamn (the strict order is total) read in ` W ` by ~ pamnblttri .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnmlttri $p |- ( ( ( .0. e. B /\ A. p e. PAmn W |=n p ) /\ ( X e. B
+        /\ Y e. B ) ) -> ( X .< Y \/ ( X = Y \/ Y .< X ) ) ) $=
+      ( wcel cv cmodn wbr cpamn wral wa vx vy wceq wo simpl c1 cbvar cfv cc0
+      cltn co ceqn corn caln simpr wi pamnlttri breq2 rspcv ax-mp syl wb
+      pamnblttri mpbid id breq1d eqeq1d breq2d orbi12d eqeq2d rspc2v mpd ) FAKZ
+      CGLZMNZGOPZQZDAKEAKQZQZRLZSLZBNZVQVRTZVRVQBNZUAZUAZSAPRAPZDEBNZDETZEDBNZU
+      AZUAZVPVNWDVNVOUBVNCUCUDUEZUFUDUEZUGUHWJWKUIUHWKWJUGUHUJUHUJUHUKUEUKUEZMN
+      ZWDVNVMWMVJVMULWLOKVMWMUMUNVLWMGWLOVKWLCMUOUPUQURVNVJWMWDUSVJVMUBRSABCFHI
+      JUTURVAURVPVOWDWIUMVNVOULWCWIDVRBNZDVRTZVRDBNZUAZUARSDEAAVQDTZVSWNWBWQWRV
+      QDVRBWRVBZVCWRVTWOWAWPWRVQDVRWSVDWRVQDVRBWSVEVFVFVRETZWNWEWQWHWTVREDBWTVB
+      ZVEWTWOWFWPWGWTVREDXAVGWTVREDBXAVCVFVFVHURVI $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z ph $.
+    $d x y z W $.
+    $d x y z B $.
+    $d x y z .+ $.
+    $d x y z .0. $.
+    pamncmn.b $e |- B = ( Base ` W ) $.
+    pamncmn.p $e |- .+ = ( +g ` W ) $.
+    pamncmn.z $e |- .0. = ( 0g ` W ) $.
+    pamncmn.c $e |- ( ( ph /\ x e. B /\ y e. B ) -> ( x .+ y ) e. B ) $.
+    pamncmn.h0 $e |- ( ph -> .0. e. B ) $.
+    pamncmn.hm $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( A model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero and is closed under addition is a commutative monoid for addition,
+       with the zero as identity.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamncmn $p |- ( ph -> W e. CMnd ) $=
+      ( ccmn wcel cmnd cv co wceq wral vz cbs cfv a1i cplusg w3a wa cmodn wbr
+      cpamn jca adantr simpr pamnmaddass syl2anc pamnmaddcom pamnmadd0 eqtrd
+      ismndd ralrimivva wb iscmn mpbir2and ) AFOPZFQPZBRZCRZESZVHVGESTZCDUABDUA
+      ZABCUBDEFGDFUCUDTAIUEEFUFUDTAJUELAVGDPZVHDPZUBRZDPUGZUHGDPZFHRUIUJHUKUAZU
+      HZVOVIVNESVGVHVNESESTAVRVOAVPVQMNULZUMAVOUNDEFVGVHGVNHIJKUOUPMAVLUHZGVGES
+      ZVGGESZVGVTVRVPVLUHWAWBTAVRVLVSUMZVTVPVLAVPVLMUMAVLUNZULDEFGVGGHIJKUQUPVT
+      VRVLWBVGTWCWDDEFVGGHIJKURUPZUSWEUTAVJBCDDAVLVMUHZUHVRWFVJAVRWFVSUMAWFUNDE
+      FVGVHGHIJKUQUPVAVEVFVKUHVBABCDEFIJVCUEVD $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y z ph $.
+    $d x y z W $.
+    $d x y z B $.
+    $d x y z .+ $.
+    $d x y z .x. $.
+    $d x y z .0. $.
+    $d x y z .1. $.
+    pamnsrg.b $e |- B = ( Base ` W ) $.
+    pamnsrg.p $e |- .+ = ( +g ` W ) $.
+    pamnsrg.t $e |- .x. = ( .r ` W ) $.
+    pamnsrg.z $e |- .0. = ( 0g ` W ) $.
+    pamnsrg.o $e |- .1. = ( 1r ` W ) $.
+    pamnsrg.c $e |- ( ( ph /\ x e. B /\ y e. B ) -> ( x .+ y ) e. B ) $.
+    pamnsrg.d $e |- ( ( ph /\ x e. B /\ y e. B ) -> ( x .x. y ) e. B ) $.
+    pamnsrg.h0 $e |- ( ph -> .0. e. B ) $.
+    pamnsrg.h1 $e |- ( ph -> .1. e. B ) $.
+    pamnsrg.hm $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( A model ` W ` of PA minus ~ df-pamn whose base ` B ` contains the
+       zero and the one and is closed under addition and multiplication is a
+       semiring ~ df-srg , with the zero and the one of the model as
+       identities.  Multiplication is moreover commutative by ~ pamnmmulcom .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnsrg $p |- ( ph -> W e. SRing ) $=
+      ( ccmn wcel cmgp cfv cmnd cv vz co wceq wa wral w3a csrg pamncmn cbs eqid
+      mgpbas a1i cplusg mgpplusg cmodn wbr cpamn jca adantr simpr pamnmmulass
+      syl2anc pamnmmulcom pamnmmul1 eqtrd ismndd simpld simprd 3jca pamnmdistr
+      id syl3anc oveq12d 3eqtrd ralrimivva pamnmmul0 ralrimiva issrg sylibr ) A
+      HUAUBZHUCUDZUEUBZBUFZCUFZUGUFZEUHFUHWIWJFUHZWIWKFUHZEUHUIZWIWJEUHZWKFUHZW
+      MWJWKFUHZEUHZUIZUJZUGDUKCDUKZIWIFUHZIUIZWIIFUHZIUIZUJZUJZBDUKZULHUMUBAWFW
+      HXHABCDEHIJKLNPRTUNABCUGDFWGGDWGUOUDUIADHWGWGUPZKUQURFWGUSUDUIAHFWGXIMUTU
+      RQAWIDUBZWJDUBZWKDUBZULZUJIDUBZHJUFVAVBJVCUKZUJZXMWLWKFUHWIWQFUHUIAXPXMAX
+      NXORTVDZVEAXMVFDFHWIWJIWKJKMNVGVHSAXJUJZGWIFUHZWIGFUHZWIXRXPGDUBZXJUJXSXT
+      UIAXPXJXQVEZXRYAXJAYAXJSVEAXJVFZVDDFHGWIIJKMNVIVHXRXPXJXTWIUIYBYCDFGHWIIJ
+      KMNOVJVHZVKYDVLAXGBDXRXAXFXRWTCUGDDXRXKXLUJZUJZWNWSYFXPXMWNXRXPYEYBVEZYFX
+      JXKXLXRXJYEYCVEZYFXKXLXRYEVFZVMZYFXKXLYIVNZVODEFHWIWJIWKJKLMNVPVHYFWPWKWO
+      FUHZWKWIFUHZWKWJFUHZEUHZWRYFXPWODUBZXLUJWPYLUIYGYFYPXLYFAXJXKYPXRAYEAAXJA
+      VQVEVEYHYJPVRYKVDDFHWOWKIJKMNVIVHYFXPXLXJXKULYLYOUIYGYFXLXJXKYKYHYJVODEFH
+      WKWIIWJJKLMNVPVHYFYMWMYNWQEYFXPXLXJUJYMWMUIYGYFXLXJYKYHVDDFHWKWIIJKMNVIVH
+      YFXPXLXKUJYNWQUIYGYFXLXKYKYJVDDFHWKWJIJKMNVIVHVSVTVDWAXRXCXEXRXBXDIXRXPXN
+      XJUJXBXDUIYBXRXNXJAXNXJRVEYCVDDFHIWIIJKMNVIVHXRXPXJXEYBYCDFHWIIJKMNWBVHZV
+      KYQVDVDWCVOBCUGDEHFWGIKXILMNWDWE $.
+  $}
+
   $c TFRewn $.
 
   $( Extend class notation with the constant ` TFRewn ` . $)

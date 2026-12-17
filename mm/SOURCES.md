@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases) and [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic) and [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -241,3 +241,56 @@ The proofs run in the classical core. The port uses existing results such as `lt
 The 35 New Foundations proofs use the core’s definitions of symmetric difference, ordered pairs, Cartesian products and composition. The ports expand helper proofs by Norman Megill (`nf-syl5rbbr`, `nf-syl6reqr` and `nf-syl6rbbr`) and Giovanni Mascellani (`contrd`) to keep contributor mathboxes independent.
 
 Forematics, Metamath and mmverify.py verified all 61,951 proofs in this revision. Metamath checked the markup and mathbox independence. The comparison against the prior core, optional editions and quarantine found no duplicate statements up to variable renaming. The batch adds no axioms, definitions or symbols.
+
+## Public proofs of graph theory, analysis and number theory
+
+This batch adds 222 proofs, including supporting lemmas and alternate formulations, to [the core at 394f533](https://github.com/treeform/forematics/commit/394f533b8fefc50299a3233a81afd1b99909f39e). Each table links to the exact public revision used. Individual statements retain their contributor credits.
+
+### Graphs, real order and transfinite recursion
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Endpoint sets, vertex degrees and Eulerian paths in multigraphs (`isupgren`, `isumgren`, `eulerpathum`) | Mario Carneiro, Alexander van der Vekens and Jim Kingdon | 42 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Zero is less than one in the strict real order (`iset-0lt1rr`, originally `ax-0lt1`) | Jim Kingdon | 1 | [iset.mm · 8c3cb4e](https://github.com/metamath/set.mm/blob/8c3cb4eec7bcceeaf8586c6471551703d74240d4/iset.mm) |
+| Agreement of functions arising from transfinite recursion (`iset-tfrlem1`, `tfrlem2`, `iset-tfrlem5`) | Norman Megill, with revisions by David Abernethy | 5 | [iset.mm · 9137582](https://github.com/metamath/set.mm/blob/9137582ec8a65e13683b66e7838b8885fbdcd6d6/iset.mm) |
+
+The 48 ports from the [Intuitionistic Logic Explorer](https://us.metamath.org/ileuni/mmil.html) preserve the source conclusions, hypotheses and mandatory distinct-variable conditions. They run in the classical core. OpenAI Codex supplied new proofs of `isupgren` and `isumgren` using `isupgr`, `isumgrs` and `hash2en` to express endpoint counts as bijections. Later steps reuse stronger lemmas from the core. In particular, `eulerpathum` shows that a multigraph with finitely many vertices and an Eulerian path has zero or two odd-degree vertices. The result `iset-0lt1rr` is a theorem proved from `0lt1sr` and `ltresr`.
+
+### Earlier editions of set.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| First-order inferences, transitive closures and minimal elements (`bnj1453`, `bnj1528`) | Jonathan Ben-Naim, with proof shortenings by Andrew Salmon and a proof after Don Monk | 25 | [set.mm 14-Jun-2015 · b1e9e47](https://github.com/metamath/set.mm/blob/b1e9e47b8040b97727b72e4fec43777c19ea28cf/set.mm) |
+| Comparability under isomorphism and derivative lemmas (`isowelem`, `dvlmlem1`) | Mario Carneiro | 3 | [set.mm 14-Jun-2016 · 7fb2de9](https://github.com/metamath/set.mm/blob/7fb2de9f836dedd14f7a8b1ebceec6b5f6fc3620/set.mm) |
+| Limits of factorial products (`faclimlem5`) | Scott Fenton | 4 | [set.mm 9-Dec-2017 · 39b2d52](https://github.com/metamath/set.mm/blob/39b2d52f55884e3421df472b2972bf2d3fbf27c8/set.mm) |
+| Rising factorials and the gamma product (`gammacvglem1`, `gammacvglem3`) | Scott Fenton | 5 | [set.mm 21-Jan-2018 · 2871803](https://github.com/metamath/set.mm/blob/2871803bceb09ad16e5ff6791e2315d1c7315226/set.mm) |
+| Symmetry of non-freeness for variables (`bj-nfcsymlem`) | Benoit Jubin | 1 | [set.mm 7-Oct-2018 · 6c81a88](https://github.com/metamath/set.mm/blob/6c81a88f4dd4fa1e8651967b417834435d69d95e/set.mm) |
+| Index bounds for subwords of a concatenation (`swrdccatin2lem1`) | Alexander van der Vekens | 1 | [set.mm 17-Oct-2018 · 01afaa2](https://github.com/metamath/set.mm/blob/01afaa2a82a2b995aebbf6613480724554e5bc74/set.mm) |
+| Cyclic shifts of prime-length words (`cshwshashlem1a`) | Alexander van der Vekens | 1 | [set.mm 4-Nov-2018 · 67a1605](https://github.com/metamath/set.mm/blob/67a16050d205962811c6cedd15c81fb89815fef2/set.mm) |
+| Explicit support of functions and linear combinations (`cantnfreslem`, `lcomfsup`) | Mario Carneiro and Stefan O'Rear | 5 | [set.mm 13-Jun-2019 · 9d09649](https://github.com/metamath/set.mm/blob/9d09649c17d7e2596319b296d63716c441af824c/set.mm) |
+| Scalar and diagonal matrices, monomials, and polynomial matrix transformations (`scmatscmidbi`, `m2pminv2`) | Alexander van der Vekens | 21 | [set.mm 1-Dec-2019 · 7fab032](https://github.com/metamath/set.mm/blob/7fab032c021c386a5f7b7bdcadfde556b6d20a60/set.mm) |
+| Supremum criterion using a greatest element (`supmaxlem`) | Jeff Hoffman | 1 | [set.mm 9-Mar-2020 · 777b116](https://github.com/metamath/set.mm/blob/777b11632826ca83613cc246d5e3a18c0a8db6d3/set.mm) |
+| Primorial products, divisibility and bounds (`prmdvdsprmorp`, `prmorlelcmf`) | Alexander van der Vekens | 7 | [set.mm 27-Aug-2020 · 1561344](https://github.com/metamath/set.mm/blob/156134434a4162befd5d7372b7ddbd0c20660a24/set.mm) |
+| Word rotations, walk extensions, conditional relation powers and founded induction (`hist-relexpaddd`, `hist-frins3`) | Alexander van der Vekens, Drahflow and Scott Fenton, with revisions by Richard Penner and Mario Carneiro | 13 | [set.mm · ae61401](https://github.com/metamath/set.mm/blob/ae614014815625a988ff277f18c71c13002b7060/set.mm) |
+| Fundamental theorem of calculus for continuously differentiable functions on the real line and a bound on surreal birthdays (`hist-ftc2re`, `hist-nosupbday`) | Thierry Arnoux and Scott Fenton | 2 | [set.mm · 5fc8b5b](https://github.com/metamath/set.mm/blob/5fc8b5b553006f84d6882e89f61050ba711f663e/set.mm) |
+| Value at zero of a closed walk operator defined for positive lengths (`numclwwlkovf0`) | Alexander van der Vekens | 1 | [set.mm · 431cf5b](https://github.com/metamath/set.mm/blob/431cf5bfcb431a4ad597ca929457e0d7749d5e9d/set.mm) |
+| Possible y-coordinates of line–circle intersections (`itsclc0lem4`) | Alexander van der Vekens | 1 | [set.mm · f06e87a](https://github.com/metamath/set.mm/blob/f06e87a008fe4d228919b1dcdf80921793988ae6/set.mm) |
+| Substitution expressed with universal quantifiers (`sb6lem`) | Steven Nguyen | 1 | [set.mm · 2c02680](https://github.com/metamath/set.mm/blob/2c02680327cccba7f2fd6409f0fad07d73736e94/set.mm) |
+| Interchangeable variables and their freeness conditions (`wl-ich-lem1d`, `dfich2ai`, `dfich2bi`) | Wolf Lammen and Alexander van der Vekens | 3 | [set.mm · de4db4d](https://github.com/metamath/set.mm/blob/de4db4d1773eacb77af274ecdbb013a4d11d7be5/set.mm) |
+| Lexicographic order and line equations in the plane with coordinates indexed by 1 and 2 (`hist-rrx2plordso`, `hist-line2`) | Alexander van der Vekens | 23 | [set.mm · 3b3019d](https://github.com/metamath/set.mm/blob/3b3019d492b105b63e989fbf13981c10eac3dfbb/set.mm) |
+| Lemmas for Fermat’s theorem at exponent four with the coprimality hypothesis on A and C (`hist-flt4lem1` through `hist-flt4lem5f`) | Steven Nguyen | 9 | [set.mm · 011d4ec](https://github.com/metamath/set.mm/blob/011d4eca0c5ed5ea302583427bb38ddbb6b48e5a/set.mm) |
+
+The 127 archived proofs include intermediate steps such as `bnj1410` for `bnj1411`. The `hist-` prefix distinguishes historical formulations. For instance, the nine exponent-four lemmas use coprimality of `A` and `C` where the current development uses `A` and `B`. The general case of Fermat’s last theorem remains open in this edition.
+
+### Proofs from a contributor fork and free-for-metamath
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Order types of subsets, ordinal injections and positive-slope affine isomorphisms (`ordtypess`, `f1onint`, `reliniso`) | Stefan O'Rear | 6 | [Dante-Broggi/set.mm · 8546abb](https://github.com/Dante-Broggi/set.mm/blob/8546abb23bb1facffa2e7c0689e2023e2c203d78/set.mm) · [CC0](https://github.com/Dante-Broggi/set.mm/blob/8546abb23bb1facffa2e7c0689e2023e2c203d78/LICENSE) |
+| Signs of products, integer intervals, iterated derivatives and sign changes in coefficient words (`mulppd`, `hashnnmin`, `dvnm1r`, `signsvval`) | Thierry Arnoux | 28 | [Dante-Broggi/set.mm · b51b214](https://github.com/Dante-Broggi/set.mm/blob/b51b2148ba9ead8951d8ad55db1cf0e938cd72f7/set.mm) · [CC0](https://github.com/Dante-Broggi/set.mm/blob/b51b2148ba9ead8951d8ad55db1cf0e938cd72f7/LICENSE) |
+| Quantifiers, specialization and asymmetry (`bspr37`, `bspr40`–`bspr49`) | Boris Shminke, adapted with OpenAI Codex | 11 | [free-for-metamath · 510e4e9](https://github.com/inpefess/free-for-metamath/blob/510e4e995680a88630e37b542773f730e07e87ab/classical/predicate-calculus-theorems.mm) |
+| Existence and uniqueness of a set equal to a given set (`bspr57`, `bspr58`) | Boris Shminke, adapted with OpenAI Codex | 2 | [free-for-metamath · 510e4e9](https://github.com/inpefess/free-for-metamath/blob/510e4e995680a88630e37b542773f730e07e87ab/classical/equality-theorems.mm) |
+
+The 34 proofs from Dante-Broggi’s fork use current notation and dependency names. The 13 Mendelson exercises from Boris Shminke’s collection use local generalization and substitution rules. A class relation represents the binary predicate in `bspr46` and `bspr49`.
+
+Forematics, Metamath and mmverify.py verified all 62,275 proofs. Metamath also checked markup and mathbox independence. The new entries introduce no axioms, definitions or symbols. The comparison against the core, optional editions and quarantine found no duplicate statements up to variable renaming.

@@ -609351,6 +609351,114 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Completeness of the sequent calculus
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  Towards the completeness theorem for theories that contain PA minus:
+  a consistent theory of sentences has a model.  It is needed to pass
+  from truth in all models to provability, as the Foundation library for
+  Lean does for the derivability conditions.
+$)
+
+  $c PAmn $.
+
+  $( Extend class notation with the constant ` PAmn ` . $)
+  cpamn $a class PAmn $.
+
+  ${
+    $( Define the theory PA minus of arithmetic, as a set of sentences: the
+       equality axioms together with the seventeen axioms of the
+       nonnegative part of a discretely ordered commutative ring.  In
+       order: zero is neutral for addition, addition is associative and
+       commutative, a smaller number is completed to a larger one by adding
+       something, zero is least, zero is below one, nothing lies strictly
+       between zero and one, addition is monotone, multiplication by zero
+       and by one, multiplication is associative and commutative and
+       monotone, distributivity, and the order is irreflexive, transitive
+       and total.  It follows the theory of the same name in the Foundation
+       library for Lean.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-pamn $a |- PAmn = ( EQn u. ( ( ( ( ( { ( A.n ` ( ( ( BVar ` 0 ) +n
+      0n ) =n ( BVar ` 0 ) ) ) , ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2
+      ) +n ( BVar ` 1 ) ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 2 ) +n ( ( BVar
+      ` 1 ) +n ( BVar ` 0 ) ) ) ) ) ) ) , ( A.n ` ( A.n ` ( ( ( BVar ` 1
+      ) +n ( BVar ` 0 ) ) =n ( ( BVar ` 0 ) +n ( BVar ` 1 ) ) ) ) ) } u.
+      { ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ->n ( E.n ` (
+      ( ( ( BVar ` 0 ) <n ( BVar ` 1 ) ) \/n ( ( BVar ` 0 ) =n ( BVar ` 1
+      ) ) ) /\n ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) =n ( BVar ` 1 ) ) ) )
+      ) ) ) , ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) \/n ( 0n =n ( BVar ` 0 ) )
+      ) ) , ( 0n <n 1n ) } ) u. { ( A.n ` ( ( 0n <n ( BVar ` 0 ) ) ->n (
+      ( 1n <n ( BVar ` 0 ) ) \/n ( 1n =n ( BVar ` 0 ) ) ) ) ) , ( A.n ` (
+      A.n ` ( A.n ` ( ( ( BVar ` 2 ) <n ( BVar ` 1 ) ) ->n ( ( ( BVar ` 2
+      ) +n ( BVar ` 0 ) ) <n ( ( BVar ` 1 ) +n ( BVar ` 0 ) ) ) ) ) ) ) ,
+      ( A.n ` ( ( ( BVar ` 0 ) .n 0n ) =n 0n ) ) } ) u. { ( A.n ` ( ( (
+      BVar ` 0 ) .n 1n ) =n ( BVar ` 0 ) ) ) , ( A.n ` ( A.n ` ( A.n ` (
+      ( ( ( BVar ` 2 ) .n ( BVar ` 1 ) ) .n ( BVar ` 0 ) ) =n ( ( BVar `
+      2 ) .n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) , ( A.n ` ( A.n `
+      ( ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) =n ( ( BVar ` 0 ) .n ( BVar ` 1
+      ) ) ) ) ) } ) u. { ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n (
+      BVar ` 1 ) ) /\n ( 0n <n ( BVar ` 0 ) ) ) ->n ( ( ( BVar ` 2 ) .n (
+      BVar ` 0 ) ) <n ( ( BVar ` 1 ) .n ( BVar ` 0 ) ) ) ) ) ) ) , ( A.n
+      ` ( A.n ` ( A.n ` ( ( ( BVar ` 2 ) .n ( ( BVar ` 1 ) +n ( BVar ` 0
+      ) ) ) =n ( ( ( BVar ` 2 ) .n ( BVar ` 1 ) ) +n ( ( BVar ` 2 ) .n (
+      BVar ` 0 ) ) ) ) ) ) ) , ( A.n ` ( ( BVar ` 0 ) -.<n ( BVar ` 0 ) )
+      ) } ) u. { ( A.n ` ( A.n ` ( A.n ` ( ( ( ( BVar ` 2 ) <n ( BVar ` 1
+      ) ) /\n ( ( BVar ` 1 ) <n ( BVar ` 0 ) ) ) ->n ( ( BVar ` 2 ) <n (
+      BVar ` 0 ) ) ) ) ) ) , ( A.n ` ( A.n ` ( ( ( BVar ` 1 ) <n ( BVar `
+      0 ) ) \/n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) \/n ( ( BVar ` 0 ) <n
+      ( BVar ` 1 ) ) ) ) ) ) } ) ) $.
+  $}
+
+  $c TFRewn $.
+
+  $( Extend class notation with the constant ` TFRewn ` . $)
+  ctfrewn $a class TFRewn $.
+
+  ${
+    $d g s x $.
+    $( Define substitution for free variables in a term: ` ( ( TFRewn `` S
+       ) `` A ) ` is the term ` A ` with every free variable of number ` i
+       ` replaced by the term ` ( S `` i ) ` .  Compare ~ df-trewn , which
+       does the same for bound variables.  AI generated:  this definition
+       and its description were written by the Claude Fable 5.2 AI model,
+       not by a human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-tfrewn $a |- TFRewn = ( s e. _V |-> frecs ( < , NN0 , ( x e. _V ,
+      g e. _V |-> if ( ( CTag ` x ) = 1 , ( s ` ( CArg ` x ) ) , if ( (
+      CTag ` x ) = 4 , ( ( g ` ( CFst ` x ) ) +n ( g ` ( CSnd ` x ) ) ) ,
+      if ( ( CTag ` x ) = 5 , ( ( g ` ( CFst ` x ) ) .n ( g ` ( CSnd ` x
+      ) ) ) , x ) ) ) ) ) ) $.
+  $}
+
+  $c FFRewn $.
+
+  $( Extend class notation with the constant ` FFRewn ` . $)
+  cffrewn $a class FFRewn $.
+
+  ${
+    $d g s x $.
+    $( Define substitution for free variables in a formula: ` ( ( FFRewn ``
+       A ) `` S ) ` is the formula ` A ` with every free variable of number
+       ` i ` replaced by the term ` ( S `` i ) ` .  Under a quantifier the
+       bound variables of the terms of ` S ` are shifted.  It corresponds
+       to rewriting of free variables in the Foundation library for Lean.
+       AI generated:  this definition and its description were written by
+       the Claude Fable 5.2 AI model, not by a human.  (Contributed by
+       Fable 5.2 AI, 17-Dec-2026.) $)
+    df-ffrewn $a |- FFRewn = frecs ( < , NN0 , ( x e. _V , g e. _V |-> (
+      s e. ( NN0 ^m NN0 ) |-> if ( ( CTag ` x ) < 4 , ( ( ( CTag ` x )
+      NPair ( ( ( TFRewn ` s ) ` ( CFst ` x ) ) NPair ( ( TFRewn ` s ) `
+      ( CSnd ` x ) ) ) ) + 1 ) , if ( ( CTag ` x ) < 6 , x , if ( ( CTag
+      ` x ) < 8 , ( ( ( CTag ` x ) NPair ( ( ( g ` ( CFst ` x ) ) ` s )
+      NPair ( ( g ` ( CSnd ` x ) ) ` s ) ) ) + 1 ) , if ( ( CTag ` x ) <
+      ; 1 0 , ( ( ( CTag ` x ) NPair ( ( g ` ( CArg ` x ) ) ` ( TBSh o. s
+      ) ) ) + 1 ) , x ) ) ) ) ) ) ) $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -718553,6 +718661,15 @@ htmldef "DConcn" as 'DConcn ';
 htmldef "Drvn" as 'Drvn ';
  althtmldef "Drvn" as 'Drv<sub>n</sub> ';
  latexdef "Drvn" as "\mathrm{Drv}_n";
+htmldef "PAmn" as 'PAmn ';
+ althtmldef "PAmn" as 'PA<sup>-</sup><sub>n</sub> ';
+ latexdef "PAmn" as "\mathsf{PA^-}";
+htmldef "TFRewn" as 'TFRewn ';
+ althtmldef "TFRewn" as 'TFRew<sub>n</sub> ';
+ latexdef "TFRewn" as "\mathrm{TFRew}_n";
+htmldef "FFRewn" as 'FFRewn ';
+ althtmldef "FFRewn" as 'FFRew<sub>n</sub> ';
+ latexdef "FFRewn" as "\mathrm{FFRew}_n";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

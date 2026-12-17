@@ -206,7 +206,8 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `Subring.mem_bot` | covered | The ported `subrgintzrh` (the least subring is the image of the integers) with `fvelrnb`. |
 | `Subring.mem_inf`, `mem_sInf` | exists | `subrgin`, `subrgint` |
 | `Subring.list_sum_mem` | covered | `gsumwsubmcl` with `subrgsubg` and `subgsubm`. |
-| `Subring.map_bot`, `map_sup`, `map_inf`, closure and centralizer lemmas | open | Lattice of subrings, not attempted. |
+| `Subring.map_bot` | ported | `rhmimasubrgint` (`agent_subrg3.py`). |
+| `Subring.map_sup`, `map_inf`, closure and centralizer lemmas | open | Lattice of subrings, not attempted. |
 
 ## Monoids and group multiples (`Mathlib.Algebra.Group.Basic`, `Mathlib.Algebra.Group.Monoid`)
 
@@ -237,7 +238,7 @@ set.mm writes groups additively: `.+`, `N` for the inverse, `.0.`, `.-`.
 | `mul_zero`, `zero_mul` | exists | `ringrz`, `ringlz` |
 | `neg_mul_eq_neg_mul`, `neg_mul_eq_mul_neg`, `neg_eq_neg_one_mul` | reverse | Of the three rows above. |
 | `two_mul` | reverse | Of `ringo2times`. |
-| `Even.neg_zpow` | open | Integer powers of units. |
+| `Even.neg_zpow` | ported | `eexpnegzd`; `Odd.neg_zpow` is `oexpnegnz` in a mathbox. |
 
 ## Domains and nonzero rings (`Mathlib.Algebra.GroupWithZero.Defs`, `GroupWithZero.Basic`, `Ring.Basic`, `Ring.Commute`)
 
@@ -336,7 +337,7 @@ set.mm writes `.x.` for `( .s ` W )`, `F` for the scalar ring, `K` for its base,
 | `inv_smul_eq_iff₀`, `eq_inv_smul_iff₀` | reverse | Of `lvecinv`. |
 | `Module.eq_zero_of_zero_eq_one` | exists | `lmod0rng` (mathbox), stated with `NzRing`. |
 | `smul_eq_zero_of_left`, `smul_eq_zero_of_right` | open | Only `lmod0vs`, `lmodvs0` after substituting an equality; too trivial. |
-| `Convex.combo_self`, `Convex.combo_eq_smul_sub_add` | open | Left out on purpose; the ported `lmodvsadd1sub` covers the case `b = 1 - a`. |
+| `Convex.combo_self`, `Convex.combo_eq_smul_sub_add` | ported | `lmodcombo`, `lmodcombosub` (`agent_o21lmod.py`). |
 | `smul_eq_zero_iff_eq` | covered | Group-action form of the ported `lmodvs0u`. |
 | `ofNat_smul_eq_nsmul`, `Nat.smul_one_eq_cast`, `Int.smul_one_eq_cast` | open | Numeral casts; the last two are ring facts. |
 | `smul_mul_smul_comm`, `smul_mul_assoc`, `mul_smul_comm` | exists for algebras | See the associative algebras section. |
@@ -519,7 +520,7 @@ set.mm has no `Commute` predicate. Ported lemmas carry an explicit hypothesis
 | `span_singleton_le_iff_mem`, `mem_span_singleton_self`, `mem_span_singleton` | exists | `ellspsn5b`, `lspsnid`, `ellspsn` |
 | `span_insert_zero`, `span_empty`, `span_zero_singleton`, `span_singleton_eq_bot` | exists | `lspun0`, `lsp0`, `lspsn0`, `lspsneq0` |
 | `span_union`, `span_insert` | exists | `lsmsp2` (the span of a union is the subspace sum). |
-| `span_univ`, `span_inter` | open | Only `lspid` with `lss1` or `lssincl`; too trivial. |
+| `span_univ`, `span_inter` | ported | `lspbas`, `lspin` (`agent_o21lsp.py`). |
 | `span_le`, one direction | exists | `lspssp`; the equivalence was ported as `lspssb`. |
 | `span_smul_le`, `span_eq_closure`, `span_induction`, `span_nat_eq`, `span_int_eq` | blocked | Pointwise scalar multiples of sets, submonoid closure or induction principles. |
 | `mem_span_pair` | exists | `lspprel`. |
@@ -558,7 +559,7 @@ iff-characterizations, the closure and interior idempotence identities and the
 | `subset_closure_inter_union_closure_compl_left/right` | blocked | Need `closure_union`, which exists only in a mathbox. |
 | `Set.Finite.interior_biInter`, `Set.Finite.closure_biUnion` | hard | Need induction over finite sets. |
 | `Disjoint` lemmas for closures and interiors | ported with an empty intersection | `ntrundisj`, `clsinntrun`, `clsinopn0`, `opnincls0`. The last two are contrapositives of one direction of the ported `clsinopnn0`. |
-| `isOpen_iff_of_cover`, `TopologicalSpace.ext_iff_isClosed`, `isClosed_imp` | open | Possible with an indexed union or `TopOn`. |
+| `isOpen_iff_of_cover`, `TopologicalSpace.ext_iff_isClosed`, `isClosed_imp` | ported | `iunopnb`, `toponcldeq`, `cldrabim` (`agent_r17top.py`). |
 | `interior_iInter_of_finite`, `Finset.interior_iInter`, `closure_iUnion_of_finite` | hard | Finite or indexed families. |
 | neighborhood lemmas that are not filter statements (`mem_interior_iff_mem_nhds`, `interior_mem_nhds`, `IsOpen.mem_nhds_iff`, `subset_interior_iff_nhds`, `interior_eq_nhds'`) | ported | `ntrelnei`, `ntrnei`, `opnneipb`, `neipssntr`, `ntrrabnei`, with `( ( nei ` J ) ` { P } )`. |
 | `mem_nhds_iff`, `mem_of_mem_nhds`, `IsOpen.mem_nhds`, `isOpen_iff_mem_nhds` | exists | `isneip`, `ssnei`, `opnneip`, `opnnei` |
@@ -609,7 +610,7 @@ theorems are stated the same way.
 | `dist_triangle4_left`, `dist_triangle4_right` for extended metrics | ported as helpers | `xmettri4l`, `xmettri4r`; Mathlib has only `edist_triangle4` (ported as `xmettri4`). |
 | `mem_of_closed'`, `isOpen_singleton_iff`, `closedBall_zero'` | ported | `metelcld`, `xmetsnopn`, `cbl0cls`. |
 | `dist_le_Ico_sum_dist`, `dist_le_range_sum_dist` | hard | Need finite sums and induction. |
-| `dist_congr_*` | open | Only meaningful for pseudometrics (`PsMet`). |
+| `dist_congr_right`, `dist_congr_left` | ported | `psmetcongr1`, `psmetcongr2` (`agent_o21psm.py`); the general `dist_congr` is `metideq` in a mathbox. |
 | sphere lemmas (`mem_sphere`, `sphere_subset_closedBall`, `sphere_disjoint_ball`, `ball_union_sphere`, `closedBall_sdiff_sphere`, `closedBall_sdiff_ball`, `isClosed_sphere`, `closure_sphere` and relatives) | ported | `agent_sph.py` (anchor `cbl0cls`), through a hypothesis `T = { z e. X | ( P D z ) = R }`. |
 | `Metric.mem_closure_range_iff`, `denseRange_iff`, `dense_iff`, `cauchySeq_iff`, `continuousAt_iff'`, `continuous_iff'` | ported | `metelclsrn`, `metdensrn`, `metdens` (`agent_sph.py`); `cauf2`, `metcnpnei`, `metcnnei` (`agent_cau.py`, anchor `iscauf`). |
 | `Isometry.*`, `IsometryEquiv` | blocked | `Ismty` exists only in a mathbox. |
@@ -655,9 +656,9 @@ Compactness and connectedness of a subset are stated for the subspace topology
 | `IsCompact.image_of_continuousOn` | blocked | No `ContinuousOn`. |
 | cluster-point and filter lemmas about compactness | blocked | Filter statements. |
 | `IsPreconnected.image`, `union`, `closure`, `subset_isClopen`, `IsClopen.eq_univ`, `isPreconnected_iUnion` | exists | `connima`, `unconn`, `clsconn`, `connsubclo`, `connclo`, `iunconn` |
-| connected component lemmas | open | `conncomp*` was not compared. |
+| connected component lemmas | ported | Compared in `agent_ccmp.py` (`conncompdisj`, `conncompeq`, `conncompeqb`). |
 | `isClosed_singleton`, `Set.Finite.isClosed`, `t2_separation`, `IsCompact.isClosed`, `T2Space.t1Space`, `T1Space.t0Space` | exists | `t1sncld`, `t1ficld`, `hausnei`, `hauscmp`, `haust1`, `t1t0` |
-| `isClosed_singleton_inter` | open | Needs a case split. |
+| `isClosed_singleton_inter` | ported | `t1sninc` (`agent_t1b.py`). |
 | specialization, R0 and R1 lemmas | blocked | No such notions. |
 | T0 characterizations | check | `t0sep`, `t0dist` were not compared in detail. |
 | note | borderline | The ported `t1sepb` is `ist1-2` after contraposition. |
@@ -686,7 +687,8 @@ reverse inclusion, so its `f ⊔ g` is set.mm's `( F i^i G )`.
 | `Ultrafilter.unique`, `Ultrafilter.eq_of_le`, `Ultrafilter.exists_le`, `Ultrafilter.of_le` | exists | `ufilmax`, `isufil2`, `filssufil`, `ufli` |
 | `Ultrafilter.em`, `eventually_*`, `frequently_*` | blocked | No `Eventually` or `Frequently` in set.mm. |
 | `Filter.image_mem_map`, `mem_map_iff_exists_image`, `map_mono`, `map_id`, `map_map` | exists | `imaelfm`, `elfm`, `fmss`, `fmid`, `fmco` |
-| `Filter.map_principal`, `map_pure`, `map_const` | open | Would need the image filter of a principal filter. |
+| `Filter.map_principal`, `map_pure` | ported | `fmfgsn`, `fmfgsnsn` (`agent_o21fm.py`); set.mm filters are proper, so the set must be nonempty. |
+| `Filter.map_const` | open | Needs the `elfm` characterisation, about 30 steps. |
 | `comap` lemmas, `map_le_iff_le_comap` | blocked | No `comap` in set.mm. |
 | note | borderline | The ported `ufilb2` is `ufilb` with the negation on the other side. |
 
@@ -1353,7 +1355,8 @@ division form or only for `K e. ( 0 ... N )`.
 | `add_factorial_succ_lt_factorial_add_succ`, `add_factorial_lt_factorial_add`, `factorial_two_mul_le` | open | Strict forms or need rising factorial bounds. |
 | `ascFactorial_zero`, `ascFactorial_succ`, `descFactorial_zero`, `descFactorial_succ`, `descFactorial_self` | exists | `risefac0`, `risefacp1`, `fallfac0`, `fallfacp1`, `fallfacfac` |
 | `descFactorial_pos`, `add_descFactorial_eq_ascFactorial`, `ascFactorial_eq_factorial_mul_choose`, `factorial_dvd_ascFactorial`, `choose_mul_succ_eq`, `choose_mul` | ported | `agent_fallfac2.py` (anchor `facdvdsfallfac`); `choose_mul` carries an extra `S <_ N`. |
-| `descFactorial_le_pow`, `pow_sub_le_descFactorial`, `ascFactorial_le_pow_add` and siblings | open | Product bounds or induction on inequalities, which the induction helper does not support yet. |
+| `descFactorial_le_pow`, `ascFactorial_le_pow_add`, `factorial_two_mul_le` | ported | `fallfacleexp`, `risefacleexp`, `fac2mulle` (`agent_o21fac.py`). |
+| `pow_sub_le_descFactorial`, `pow_succ_le_ascFactorial`, `choose_lt_pow`, `pow_le_choose`, `add_factorial_lt_factorial_add` | hard | Induction or product bounds, truncated subtraction, strict case splits. |
 | `choose_zero_right`, `choose_succ_succ`, `choose_self`, `choose_one_right`, `choose_two_right`, `choose_symm`, `choose_pos`, `choose_eq_zero_of_lt` | exists | `bcn0`, `bcpasc`, `bcnn`, `bcn1`, `bcn2`, `bccmpl`, `bccl2`, `bcval4` |
 | `choose_le_centralBinom`, `choose_le_succ_of_lt_half_left`, `sum_range_choose`, `add_pow`, `four_pow_lt_mul_centralBinom` | exists | `bcmax`, `bcmono`, `binom11`, `binom`, `bclbnd` |
 | `choose_le_succ`, `choose_le_choose`, `sum_Icc_choose` | exists in a mathbox | `bcled`, `bcle2d`, `bccolsum` |
@@ -1776,7 +1779,8 @@ Ported in `agent_lmev.py` (anchor `lmres`), `agent_ucnco.py` (anchor
 | `tendsto_const_nhds`, `tendsto_nhds_unique`, `Filter.Tendsto.prodMk_nhds`, `IsClosed.mem_of_tendsto`, `Metric.tendsto_atTop`, `Filter.Tendsto.cauchySeq`, `cauchySeq_tendsto_of_complete`, `isComplete_iff_isClosed` | exists | `lmconst`, `lmmo`, `txlm`, `lmcld`, `lmmbr2`, `lmcau`, `cmetcau`, `cmetss` |
 | `uniformContinuous_id`, `uniformContinuous_const`, `Metric.uniformContinuous_iff` | exists | `iducn`, `cstucnd`, `metucn` |
 | `tendsto_iff_dist_tendsto_zero`, `cauchySeq_shift`, Banach fixed point, Heine-Cantor | exists in a mathbox | `lmclim2`, `caushft`, `bfp`, `heicant` |
-| subsequences, `tendsto_nhds_of_cauchySeq_of_subseq` | open | The index lemma `N <_ ( F ` N )` for strictly increasing integer sequences now exists as `monoidle` (`agent_ordmono.py`). |
+| subsequences of `~~>t` and Cauchy sequences, forward shift | ported as helpers | `monoiuz`, `lmsubseq`, `causubseq`, `lmshft` (`agent_ulm2.py`, anchor `caulip`). |
+| `tendsto_nhds_of_cauchySeq_of_subseq`, reverse shift for `~~>t`, `StrictMono.comp` for index maps | open | Re-indexing by `k - K`; `smonoord` is mathbox only. |
 | `LipschitzWith.comp`, `LipschitzWith.cauchySeq_comp` | ported | `metlipco`, `caulip` (`agent_caulm2.py`). |
 | Lipschitz maps of bounded sets, `Isometry.*` | blocked | `Bnd` and `Ismty` are mathbox-only. |
 
@@ -1794,7 +1798,8 @@ ported for odd primes. "Square mod P" is `E. x e. ZZ P || ( ( x ^ 2 ) - A )`.
 | `jacobiSym.zero_right`, `at_neg_one`, `at_two` as explicit values | blocked | The symbol at zero differs, and the characters `chi_4`, `chi_8` are not in set.mm. |
 | `jacobiSym.mod_right`, `quadratic_reciprocity_if`, `legendreSym.card_sqrts` | hard | Factorization or counting. |
 | `Nat.Prime.sq_add_sq`, `Nat.sum_four_squares`, products of sums of two squares | exists | `2sq`, `4sq`, `mul2sq` |
-| `Nat.euler_four_squares`, the two-square identity | open | No standalone identity; long by hand. |
+| the two-square identity | exists | `bhmafibid1cn` |
+| `Nat.euler_four_squares` | hard | `mul4sq` only gives closure. |
 | `sigma_zero_apply`, `sigma_apply_prime_pow`, `isMultiplicative_sigma` | exists | `0sgm`, `sgmppw`, `sgmmul` |
 | `sigma_pos`, `sigma_eq_one_iff`, `sigma_mono`, `legendreSym.eq_one_of_sq_sub_mul_sq_eq_zero` | ported | `sgmpos`, `sgmeq1`, `sgmmono` (`agent_sgm2.py`), `lgsdvdsq1`, `lgsdvdsq1b` (`agent_lgs3.py`). |
 
@@ -1808,7 +1813,9 @@ Ported in `agent_abltor.py` (anchor `oddvdssubg`). Finite order is written
 | `isOfFinOrder_inv_iff`, `IsOfFinOrder.one`, `Subgroup.commute_of_normal_of_disjoint`, `Subgroup.mul_injective_of_disjoint` | exists | `odinv`, `od1`, `nsgcom`, `subgdisjb` |
 | the torsion subgroup and the kernel of multiplication by `N` | exists | `torsubg`, `oddvdssubg` |
 | `Commute.orderOf_mul_eq_mul_orderOf_of_coprime` | hard | Only the abelian `odadd` exists. |
-| `IsOfFinOrder.of_pow`, `MonoidHom.inv_comp`, `div_comp`, torsion-group closure facts | open | Not attempted. |
+| `IsOfFinOrder.of_pow` | ported | `odnnmulgr` (`agent_o21od.py`). |
+| `MonoidHom.inv_comp`, `div_comp` | exists | `coass`, `ofco` (generic composition facts). |
+| torsion-group closure facts | open | Not attempted. |
 | torsion-free predicates | blocked | Not defined. |
 
 ## Order isomorphisms and strictly monotone maps (`Mathlib.Order.Hom.Basic`, `Order.Interval.Set.OrderIso`, `Order.Monotone.Basic`)
@@ -1824,7 +1831,7 @@ Structure-based monotone maps (`Monot`) are mathbox-only.
 | closed and half-open interval images | blocked | Need the reflexive closure of a strict relation. |
 | `strictMono_nat_of_lt_succ`, `monotone_nat_of_le_succ`, `antitone_nat_of_succ_le`, `StrictMono.lt_iff_lt` for real functions | exists | `smonoord` (mathbox), `monoord`, `monoord2`, `ltord1` |
 | uniqueness of isomorphisms between well-orders | exists | `weisoeq`, `wemoiso` |
-| `Monotone.strictMono_of_injective` | open | No reflexive monotone predicate in the main part. |
+| `Monotone.strictMono_of_injective` | blocked | No reflexive monotone predicate in the main part. |
 
 ## Ring isomorphisms, kernels, products of rings (`Mathlib.Algebra.Ring.Equiv`, `RingTheory.Ideal.Maps`, `Algebra.Ring.Prod`)
 
@@ -1836,7 +1843,8 @@ and pairing of a product of rings are helpers naming the Lean constructions.
 |---|---|---|
 | `RingHom.mem_ker`, `injective_iff_ker_eq_bot`, `Ideal.comap` is an ideal, `Ideal.comap_isPrime`, `RingEquiv.symm`, `trans`, `map_dvd`, `RingHom.isUnit_map` | exists | `fniniseg`, `rhmkerinj`, `rhmpreimaidl`, `rhmpreimaprmidl`, `rimcnv`, `rimco`, `rhmdvdsr`, `elrhmunit` |
 | `Ideal.map` under a surjection, transfer of domain, field and commutativity along isomorphisms, `RingHom.injective` for fields | exists in a mathbox | `rhmimaidl`, `ricdomn`, `ricfld`, `riccrng`, `fldhmf1` |
-| `RingHom.ker_isMaximal_of_surjective`, intersections and sums of two-sided ideals | open | Not attempted. |
+| `RingHom.ker_isMaximal_of_surjective` | blocked | `MaxIdeal` exists only in a mathbox. |
+| intersections and sums of two-sided ideals | open | No Mathlib name pinned. |
 | Chinese remainder theorem for two ideals | hard | Building the isomorphism. |
 | `Prod.mk_mul_mk`, `one_eq_mk`, product is a ring | exists | `xpsmul`, `xpsring1d`, `xpsringd` |
 
@@ -1849,8 +1857,73 @@ stated for all extended reals when the hypotheses allow it.
 |---|---|---|
 | `ENNReal.add_lt_add_iff_left`, `mul_lt_mul_left`, `mul_le_mul_iff_left`, `add_lt_add`, `le_of_forall_pos_le_add` | exists | `xltadd2`, `xltmul2`, `xlemul2`, `xlt2add`, `xralrple` |
 | `ENNReal.mul_right_inj` | exists in a mathbox | `xmulcand` |
-| `ENNReal.top_mul_top`, `mul_lt_top_iff`, `add_le_add_iff_left`, `exists_pos_mul_lt`, `le_of_forall_lt_one_mul_le` | open | Short or about 20 steps. |
+| `ENNReal.top_mul_top`, `add_le_add_iff_left` | ported | `xmulpnfpnf`, `xleadd2` (`agent_o21xr.py`). |
+| `ENNReal.mul_lt_top_iff`, `exists_pos_mul_lt`, `le_of_forall_lt_one_mul_le` | hard | About 45 steps of case logic over `xrge0muleqpnf`. |
 | halving, truncated subtraction, inverses at zero and infinity, extended powers, coercions | blocked | Not defined in set.mm. |
+
+## Graph walks and reachability (`Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected`, `Paths`, `Subgraph`)
+
+Ported in `agent_walks.py` (anchor `vdn0conngrumgrv2`). Reachable is written
+`E. f E. p f ( A ( WalksOn ` G ) B ) p`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Walk.length_reverse`, `reverse_reverse`, `length_support`, `Subgraph.neighborSet_subset_verts`, `edgeSet_subset`, `connected_top_iff`, `Connected.of_subsingleton`, `IsRegularOfDegree.degree_eq`, `bot_degree`, `neighborSet_bot`, `top_adj` | exists | `revlen`, `revrev`, `wlklenvp1`, `nbgrssvtx`, `subgrprop3`, `cusconngr`, `1conngr`, `rusgrprop0`, `vtxdg0e`, `nbgr0edg`, `iscusgredg` |
+| `Reachable.trans` | blocked | set.mm has no concatenation of two walks. |
+| `Walk.IsTrail.reverse`, `Walk.IsPath.reverse`, `Subgraph.degree_le` | hard | Injectivity of `reverse`, or degree comparison through `VtxDeg`. |
+| `Preconnected.exists_isPath`, `Reachable.nonempty_neighborSet_left`, `degree_pos_left`, `not_reachable_of_left_degree_zero` | open | About 35 steps; needs positive length of a walk between different endpoints. |
+| `compl_adj`, complement regularity | blocked | set.mm has no complement graph. |
+
+## Linear maps and spans, second pass (`Mathlib.LinearAlgebra.Span.Basic`, `Span.Defs`, `Basis.Defs`, `Algebra.Module.Torsion.Free`)
+
+Ported in `agent_lvec2.py` (anchor `lvecinvvs2`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `LinearMap.eqOn_span`, `ext_on_range`, `Submodule.notMem_span_of_apply_notMem_span_image` | covered | Forms of the ported `lmhmeqlsp`, `lmhmeqlsp2`, `lmhmlspel`. |
+| `smul_right_inj`, `smul_left_inj`, `span_singleton_eq_span_singleton`, `disjoint_span_singleton` | exists | `lvecvscan`, `lvecvscan2`, `lspsneq`, `lspdisj`, `lspdisjb` |
+| `linearIndepOn_insert` (one direction) | exists in a mathbox | `lindsadd` |
+| `LinearMap.ext_on_codisjoint`, `Submodule.span_neg` | open | From `lmhmeqlsm`, or about 30 steps. |
+| `Submodule.linearMap_eq_zero_iff_of_span_eq_top` | blocked | No natural notation for the zero homomorphism. |
+
+## Distance to a set and complete subsets (`Mathlib.Topology.MetricSpace.HausdorffDistance`, `Topology.UniformSpace.Cauchy`, `MetricSpace.Bounded`)
+
+Ported in `agent_cmet.py` (anchor `metreg`) and `agent_cmet2.py` (anchor
+`cmpcmet`). set.mm's `metds` function is the extended distance (`+oo` for the
+empty set), so real `infDist` lemmas are stated for it.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `infEDist_zero_of_mem`, `infEDist_le_edist_of_mem`, `infEDist_le_edist_add_infEDist`, `mem_closure_iff_infEDist_zero`, `continuous_infEDist`, `le_infEDist` | exists | `metds0`, `metdsle`, `metdstri`, `metdseq0`, `metdscn`, `metdsge` |
+| `infEDist_union`, `infEDist_closure`, `lipschitz_infDist_pt` | open | Over 40 steps. |
+| `IsComplete.isClosed`, `IsClosed.isComplete`, `cauchySeq_tendsto_of_complete`, `complete_of_cauchySeq_tendsto` | exists | `metsscmetcld`, `cmetss`, `cmetcau`, `iscmet3` |
+| `IsComplete.union` without a complete ambient space | open | `cmetun` covers the complete ambient case. |
+| `cauchySeq_tendsto_of_isComplete`, `isComplete_iUnion_separated` | hard | Moving Cauchy sequences between a metric and its restriction. |
+| `Metric.isBounded_*`, `TotallyBounded.*` | blocked | `Bnd` and `TotBnd` are mathbox only (`ssbnd`, `blbnd`, `bndss` are there). |
+
+## Cardinality by injections and well-founded relations (`Mathlib.SetTheory.Cardinal.Basic`, `Cardinal.Order`, `Order.WellFounded`)
+
+Ported in `agent_card.py` (anchor `djuinf`), `agent_card2.py` (anchor
+`mptct`, uses choice) and `agent_card3.py` (anchor `sess2`). Sums of
+cardinals are written with the disjoint union.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `mk_le_of_injective`, `mk_le_of_surjective`, `mk_congr`, `mk_image_le`, `mk_range_le`, `mk_union_le`, `mk_prod`, `mk_sum`, `cantor`, `mk_set`, `power_*`, `mk_iUnion_le`, `mk_lt_aleph0_iff` | exists | `f1dom`, `fodomg`, `f1oen`, `imadomg`, `fnrndomg`, `undjudom`, `xpen`, `djuen`, `canth2g`, `pw2en`, `mapdom1`, `mapdom2`, `mapxpen`, `iundom`, `isfinite` |
+| `mk_eq_two_iff` | exists in a mathbox | `en2pr` |
+| `WellFounded.has_min`, `min_mem`, `not_lt_min`, well-order on a subset | exists | `fri`, `frminex`, `wess`, `frss`, `weinxp` |
+| `two_le_iff'`, `mk_eq_two_iff'`, `WellFounded.not_rel_apply_succ`, `mk_image_eq_of_injOn` | open | 25 to 40 steps each. |
+| `StrictMono.id_le` for well-orders, `Function.Injective.isWellOrder`, `mk_le_mk_mul_of_mk_preimage_le` | hard | Transfinite argument or sums over fibres. |
+
+## Uniform convergence (`Mathlib.Topology.UniformSpace.UniformConvergence`)
+
+Ported in `agent_ulm.py` (anchor `ulmdm`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `TendstoUniformlyOn.tendsto_at`, `mono`, uniqueness, `tendstoUniformlyOn_empty`, `uniformCauchySeqOn`, shifts and tails | exists | `ulmclm`, `ulmss`, `ulmuni`, `ulm0`, `ulmcau`, `ulmshft`, `ulmres` |
+| `TendstoUniformlyOn.add` and differences | hard | Epsilon over two argument, about 60 steps. |
+| `tendstoUniformlyOn_singleton_iff_tendsto` | open | The forward direction is `ulmclm`. |
 
 ## Areas nobody has looked at yet
 

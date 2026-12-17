@@ -378111,6 +378111,72 @@ $)
   $}
 
   ${
+    $d x z F $.
+    $d x z G $.
+    $d x z J $.
+    $d x z K $.
+    $d x z S $.
+    $d x z X $.
+    $d x z Y $.
+    $d x z $.
+    hausneopn.1 $e |- X = U. J $.
+    hausneopn.2 $e |- Y = U. K $.
+    $( The set of points where two continuous functions into a Hausdorff
+       space differ is open.  Compare ~ hauseqlcld .  Ported from theorem
+       "isOpen__ne__fun" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hausneopn $p |- ( ( K e. Haus /\ F e. ( J Cn K ) /\ G e. ( J Cn K ) )
+        -> { x e. X | ( F ` x ) =/= ( G ` x ) } e. J ) $=
+      ( cha wcel ccn cfv crab wceq wfn wf cnf syl ffnd co w3a cv cdif wn notrab
+      wne df-ne rabbii eqtr4i ccld cin cdm simp2 simp3 syl2anc simp1 hauseqlcld
+      fndmin eqeltrrd cldopn eqeltrrid ) EJKZBDELUAZKZCVDKZUBZAUCZBMZVHCMZUGZAF
+      NZFVIVJOZAFNZUDZDVOVMUEZAFNVLVMAFUFVKVPAFVIVJUHUIUJVGVNDUKMZKVODKVGBCULUM
+      ZVNVQVGBFPCFPVRVNOVGFGBVGVEFGBQVCVEVFUNZBDEFGHIRSTVGFGCVGVFFGCQVCVEVFUOZC
+      DEFGHIRSTAFBCUSUPVGBCDEVCVEVFUQVSVTURUTVNDFHVASVB $.
+  $}
+
+  ${
+    $d x z F $.
+    $d x z G $.
+    $d x z J $.
+    $d x z K $.
+    $d x z S $.
+    $d x z X $.
+    $d x z Y $.
+    $d x z $.
+    hauseqcls.1 $e |- X = U. J $.
+    hauseqcls.2 $e |- Y = U. K $.
+    $( Two continuous functions into a Hausdorff space that agree on a set
+       agree on its closure.  Compare ~ hauseqlcld .  Ported from theorem
+       "Set.EqOn.closure" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hauseqcls $p |- ( ( ( K e. Haus /\ F e. ( J Cn K ) /\ G e. ( J Cn K ) )
+        /\ ( S C_ X /\ ( F |` S ) = ( G |` S ) ) ) -> ( F |` ( ( cls ` J ) ` S
+        ) ) = ( G |` ( ( cls ` J ) ` S ) ) ) $=
+      ( vx vz wcel wss cres wceq wa cfv wfn fvresd syl2anc cha ccn co wf simpl2
+      w3a ccl cnf syl ffnd cv crab cin cdm ccld simpl1 simpl3 hauseqlcld simprl
+      sselda simprr fveq1d adantr simpr 3eqtr3d fveq2 eqeq12d elrab sylanbrc ex
+      ssrdv fndmin clsss2 sseqtrd ssrab2 sstrdi fnssres simprbi 3eqtr4d eqfnfvd
+      sseqtrrd ) EUALZBDEUBUCZLZCWCLZUFZAFMZBANZCANZOZPZPZJADUGQQZBWMNZCWMNZWLB
+      FRZWMFMZWNWMRWLFGBWLWDFGBUDWBWDWEWKUEZBDEFGHIUHUIUJZWLWMKUKZBQZWTCQZOZKFU
+      LZFWLWMBCUMUNZXDWLXEDUOQLAXEMWMXEMWLBCDEWBWDWEWKUPWRWBWDWEWKUQZURWLAXDXEW
+      LJAXDWLJUKZALZXGXDLZWLXHPZXGFLZXGBQZXGCQZOZXIWLAFXGWFWGWJUSUTXJXGWHQZXGWI
+      QZXLXMWLXOXPOXHWLXGWHWIWFWGWJVAVBVCXJXGABWLXHVDZSXJXGACXQSVEXCXNKXGFWTXGO
+      XAXLXBXMWTXGBVFWTXGCVFVGVHZVIVJVKWLWPCFRZXEXDOWSWLFGCWLWEFGCUDXFCDEFGHIUH
+      UIUJZKFBCVLTZWAXEADFHVMTYAVNZXCKFVOVPZFWMBVQTWLXSWQWOWMRXTYCFWMCVQTWLXGWM
+      LZPZXLXMXGWNQXGWOQYEXIXNWLWMXDXGYBUTXIXKXNXRVRUIYEXGWMBWLYDVDZSYEXGWMCYFS
+      VSVT $.
+  $}
+
+  ${
     $d u v w x y z R $.  $d u v w x y z S $.
     $( The topological product of two Hausdorff spaces is Hausdorff.
        (Contributed by Mario Carneiro, 23-Mar-2015.) $)

@@ -1621,6 +1621,22 @@ label (`id` broke a build).
 | `Irreducible.isUnit_of_mul_self_dvd`, `not_irreducible_pow`, `Irreducible.map` | open | Not attempted. |
 | `Irreducible.associated_of_dvd`, `Prime` element lemmas | blocked | Associated elements and `RPrime` theorems are only in mathboxes. |
 
+## Separation and countability axioms, compactness second pass (`Mathlib.Topology.Separation.Hausdorff`, `Separation.Regular`, `Topology.Bases`, `Topology.Sequences`)
+
+Ported in `agent_sep.py` (anchor `cnrestcmp`), `agent_ctb.py` (anchor
+`1stccn`) and `agent_heq.py` (anchor `hauseqlcld`). Mathlib states several of
+these for R1 or Lindelof spaces; the ports use Hausdorff or compact.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `t2_separation`, `IsCompact.isClosed`, `T2Space.of_injective_continuous`, `t2_iff_isClosed_diagonal`, `isClosed_eq`, `tendsto_nhds_unique`, `normal_separation`, `normal_exists_closure_subset` | exists | `hausnei`, `hauscmp`, `cnhaus`, `hausdiag`, `hauseqlcld`, `lmmo`, `nrmsep`, `nrmsep3` |
+| `Continuous.ext_on`, `Continuous.isClosed_graph` | exists in a mathbox | `hauseqcn`, `hausgraph` |
+| `SecondCountableTopology.to_firstCountableTopology`, `exists_countable_dense`, subspace and product inheritance, `mem_closure_iff_seq_limit`, `continuous_iff_seqContinuous` | exists | `2ndc1stc`, `2ndcsep`, `2ndcrest`, `tx2ndc`, `1stcelcls`, `1stccn` |
+| `IsCompact.elim_finite_subcover`, Tychonoff for two spaces, compact-to-Hausdorff bijection | exists | `cmpcov`, `txcmp`, `cmphaushmeo` |
+| `isOpen_iUnion_countable`, `SeparatedNhds.of_finite`, `image_closure_of_isCompact` with `ContinuousOn` | open | Follow from the ported `2ndcunictb`, `hauscmpsep`, `hausclsima`. |
+| `Set.Finite.t2_separation`, nested compact sets | hard | Finite or directed families. |
+| `Continuous.isClosedEmbedding`, `T25Space`, `regularSpace_tfae`, filter forms, `LindelofSpace` | blocked | No embedding, T2.5 or sequential-closure notion; Lindelof is mathbox-only. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

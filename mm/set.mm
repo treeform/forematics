@@ -573383,6 +573383,1545 @@ $)
     df-exn $a |- E.n = ( x e. NN0 |-> ( ( 9 NPair x ) + 1 ) ) $.
   $}
 
+  ${
+    $( The code ` T.n ` of the true formula is a positive integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fctopnn $p |- T.n e. NN $=
+      ( ctopn0 c4 cc0 cnpair co c1 caddc cn df-topn0 wcel 4nn0 0nn0 npaircodenn
+      cn0 mp2an eqeltri ) ABCDEFGEZHIBNJCNJQHJKLCBMOP $.
+  $}
+
+  ${
+    $( The code ` T.n ` of the true formula is a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fctopnn0 $p |- T.n e. NN0 $=
+      ( ctopn0 fctopnn nnnn0i ) ABC $.
+  $}
+
+  ${
+    $( The tag is 4 for the code ` T.n ` of the true formula.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fctoptag $p |- ( CTag ` T.n ) = 4 $=
+      ( ctopn0 cctag cfv c4 cc0 cnpair co c1 df-topn0 fveq2i cn0 wcel wceq 4nn0
+      caddc 0nn0 ctagcode mp2an eqtri ) ABCDEFGHOGZBCZDATBIJDKLEKLUADMNPEDQRS
+      $.
+  $}
+
+  ${
+    $( The argument is 0 for the code ` T.n ` of the true formula.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fctoparg $p |- ( CArg ` T.n ) = 0 $=
+      ( ctopn0 ccarg cfv c4 cc0 cnpair co c1 df-topn0 fveq2i cn0 wcel wceq 4nn0
+      caddc 0nn0 cargcode mp2an eqtri ) ABCDEFGHOGZBCZEATBIJDKLEKLUAEMNPEDQRS
+      $.
+  $}
+
+  ${
+    $( The tag of the code ` T.n ` of the true formula is not less than 4.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fctoptagnlt $p |- -. ( CTag ` T.n ) < 4 $=
+      ( ctopn0 cctag cfv c4 clt wbr 4re ltnri fctoptag breq1i mtbir ) ABCZDEFDD
+      EFDGHLDDEIJK $.
+  $}
+
+  ${
+    $( The tag of the code ` T.n ` of the true formula is less than 6.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fctoptaglt $p |- ( CTag ` T.n ) < 6 $=
+      ( ctopn0 cctag cfv c4 c6 clt fctoptag 4lt6 eqbrtri ) ABCDEFGHI $.
+  $}
+
+  ${
+    $( The code ` F.n ` of the false formula is a positive integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcbotnn $p |- F.n e. NN $=
+      ( cbotn0 c5 cc0 cnpair co c1 caddc cn df-botn0 wcel 5nn0 0nn0 npaircodenn
+      cn0 mp2an eqeltri ) ABCDEFGEZHIBNJCNJQHJKLCBMOP $.
+  $}
+
+  ${
+    $( The code ` F.n ` of the false formula is a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcbotnn0 $p |- F.n e. NN0 $=
+      ( cbotn0 fcbotnn nnnn0i ) ABC $.
+  $}
+
+  ${
+    $( The tag is 5 for the code ` F.n ` of the false formula.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcbottag $p |- ( CTag ` F.n ) = 5 $=
+      ( cbotn0 cctag cfv c5 cc0 cnpair co c1 df-botn0 fveq2i cn0 wcel wceq 5nn0
+      caddc 0nn0 ctagcode mp2an eqtri ) ABCDEFGHOGZBCZDATBIJDKLEKLUADMNPEDQRS
+      $.
+  $}
+
+  ${
+    $( The argument is 0 for the code ` F.n ` of the false formula.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcbotarg $p |- ( CArg ` F.n ) = 0 $=
+      ( cbotn0 ccarg cfv c5 cc0 cnpair co c1 df-botn0 fveq2i cn0 wcel wceq 5nn0
+      caddc 0nn0 cargcode mp2an eqtri ) ABCDEFGHOGZBCZEATBIJDKLEKLUAEMNPEDQRS
+      $.
+  $}
+
+  ${
+    $( The tag of the code ` F.n ` of the false formula is not less than 4.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcbottagnlt $p |- -. ( CTag ` F.n ) < 4 $=
+      ( cbotn0 cctag cfv c4 clt wbr c5 wn 4re 5re ltnsymi ax-mp fcbottag breq1i
+      4lt5 mtbir ) ABCZDEFGDEFZDGEFRHODGIJKLQGDEMNP $.
+  $}
+
+  ${
+    $( The tag of the code ` F.n ` of the false formula is less than 6.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcbottaglt $p |- ( CTag ` F.n ) < 6 $=
+      ( cbotn0 cctag cfv c5 c6 clt fcbottag 5lt6 eqbrtri ) ABCDEFGHI $.
+  $}
+
+  ${
+    $( The codes ` T.n ` and ` F.n ` of the true and the false formula are
+       different.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fctopnebot $p |- T.n =/= F.n $=
+      ( ctopn0 cctag cfv cbotn0 wne c5 c4 fctoptag 4lt5 ltneii eqnetri fcbottag
+      4re neeqtrri fveq2 necon3i ax-mp ) ABCZDBCZEADERFSRGFHGFMIJKLNADRSADBOPQ
+      $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the code ` ( A =n B ) ` of an equation between two terms,
+       see ~ df-eqn .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =n B ) = ( ( 0 NPair (
+        A NPair B ) ) + 1 ) ) $=
+      ( vx vy cn0 cc0 cv cnpair co c1 caddc ceqn wa oveq12 oveq2d oveq1d df-eqn
+      wceq ovex ovmpoa ) CDABEEFCGZDGZHIZHIZJKIFABHIZHIZJKILUAARUBBRMZUDUFJKUGU
+      CUEFHUAAUBBHNOPCDQUFJKST $.
+  $}
+
+  ${
+    $( The code ` ( A =n B ) ` of an equation between two terms is a
+       positive integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqnn $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =n B ) e. NN ) $=
+      ( cn0 wcel wa ceqn co cc0 cnpair c1 caddc cn fceqval 0nn0 a1i npaircodenn
+      npaircl syl2anc eqeltrd ) ACDBCDEZABFGHABIGZIGJKGZLABMTHCDZUACDUBLDUCTNOA
+      BQUAHPRS $.
+  $}
+
+  ${
+    $( The code ` ( A =n B ) ` of an equation between two terms is a
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqnn0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =n B ) e. NN0 ) $=
+      ( cn0 wcel wa ceqn co fceqnn nnnn0d ) ACDBCDEABFGABHI $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A =n B ) ` of an equation between two terms
+       is 0 .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqtag $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A =n B ) ) = 0 )
+        $=
+      ( cn0 wcel wa ceqn co cctag cfv cc0 cnpair caddc fceqval fveq2d wceq 0nn0
+      c1 a1i npaircl ctagcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGQLGZHIZJUC
+      UDUFHABMNUCJCDZUECDUGJOUHUCPRABSUEJTUAUB $.
+  $}
+
+  ${
+    $( The part ` ( CFst `` ( A =n B ) ) ` of the code of an equation
+       between two terms is ` A ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqfst $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( A =n B ) ) = A )
+        $=
+      ( cn0 wcel wa ceqn co ccfst cfv cc0 cnpair caddc fceqval fveq2d wceq 0nn0
+      c1 a1i simpl simpr cfstcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGQLGZH
+      IZAUFUGUHHABMNUFJCDZUDUEUIAOUJUFPRUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The part ` ( CSnd `` ( A =n B ) ) ` of the code of an equation
+       between two terms is ` B ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqsnd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( A =n B ) ) = B )
+        $=
+      ( cn0 wcel wa ceqn co ccsnd cfv cc0 cnpair caddc fceqval fveq2d wceq 0nn0
+      c1 a1i simpl simpr csndcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGQLGZH
+      IZBUFUGUHHABMNUFJCDZUDUEUIBOUJUFPRUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The argument of the code ` ( A =n B ) ` of an equation between two
+       terms is the pair ` ( A NPair B ) ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqarg $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CArg ` ( A =n B ) ) = ( A
+        NPair B ) ) $=
+      ( cn0 wcel wa ceqn co ccarg cfv cc0 cnpair caddc fceqval fveq2d wceq 0nn0
+      c1 a1i npaircl cargcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGQLGZHIZUEU
+      CUDUFHABMNUCJCDZUECDUGUEOUHUCPRABSUEJTUAUB $.
+  $}
+
+  ${
+    $( Two codes ` ( A =n B ) ` and ` ( C =n D ) ` of an equation between
+       two terms are equal if and only if their components are equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqeq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0 ) )
+        -> ( ( A =n B ) = ( C =n D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( cn0 wcel wa ceqn co wceq cc0 cnpair caddc fceqval adantr adantl eqeq12d
+      c1 wb 0nn0 simpl simpr npairnesteq syl22anc bitrd eqid biantrur bitr4di
+      a1i ) AEFBEFGZCEFDEFGZGZABHIZCDHIZJZKKJZACJBDJGZGZUQULUOKABLILIRMIZKCDLIL
+      IRMIZJZURULUMUSUNUTUJUMUSJUKABNOUKUNUTJUJCDNPQULKEFZUJVBUKVAURSVBULTUIZUJ
+      UKUAVCUJUKUBABCDKKUCUDUEUPUQKUFUGUH $.
+  $}
+
+  ${
+    $( The component ` A ` is less than the code ` ( A =n B ) ` of an
+       equation between two terms.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqlt1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A < ( A =n B ) ) $=
+      ( cn0 wcel wa cc0 cnpair co c1 ceqn clt wbr 0nn0 a1i npairnestgt1 syl2anc
+      caddc id fceqval breqtrrd ) ACDBCDEZAFABGHGHIQHZABJHKUAFCDZUAAUBKLUCUAMNU
+      ARABFOPABST $.
+  $}
+
+  ${
+    $( The component ` B ` is less than the code ` ( A =n B ) ` of an
+       equation between two terms.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqlt2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B < ( A =n B ) ) $=
+      ( cn0 wcel wa cc0 cnpair co c1 ceqn clt wbr 0nn0 a1i npairnestgt2 syl2anc
+      caddc id fceqval breqtrrd ) ACDBCDEZBFABGHGHIQHZABJHKUAFCDZUABUBKLUCUAMNU
+      ARABFOPABST $.
+  $}
+
+  ${
+    $( The code ` ( A =n B ) ` of an equation between two terms is not the
+       code ` T.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqnetop $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =n B ) =/= T.n ) $=
+      ( cn0 wcel wa ceqn co cctag cfv ctopn0 wne cc0 c4 0re 4pos ltneii fceqtag
+      a1i wceq fctoptag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZKUFJKUE
+      LMUGUHLMKUELMNOPRABQUHMSUETRUAUFJUGUHUFJHUBUCUD $.
+  $}
+
+  ${
+    $( The code ` ( A =n B ) ` of an equation between two terms is not the
+       code ` F.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqnebot $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =n B ) =/= F.n ) $=
+      ( cn0 wcel wa ceqn co cctag cfv cbotn0 wne cc0 c5 0re 5pos ltneii fceqtag
+      a1i wceq fcbottag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZKUFJKUE
+      LMUGUHLMKUELMNOPRABQUHMSUETRUAUFJUGUHUFJHUBUCUD $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A =n B ) ` of an equation between two terms
+       is less than ` 4 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fceqtaglt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A =n B ) ) < 4
+        ) $=
+      ( cn0 wcel wa ceqn co cctag cfv cc0 c4 clt fceqtag 4pos eqbrtrdi ) ACDBCD
+      EABFGHIJKLABMNO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the code ` ( A =/=n B ) ` of a negated equation between two
+       terms, see ~ df-nen .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcneval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =/=n B ) = ( ( 1 NPair
+        ( A NPair B ) ) + 1 ) ) $=
+      ( vx vy cn0 c1 cv cnpair caddc cnen wceq oveq12 oveq2d oveq1d df-nen ovex
+      co wa ovmpoa ) CDABEEFCGZDGZHQZHQZFIQFABHQZHQZFIQJTAKUABKRZUCUEFIUFUBUDFH
+      TAUABHLMNCDOUEFIPS $.
+  $}
+
+  ${
+    $( The code ` ( A =/=n B ) ` of a negated equation between two terms is
+       a positive integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnenn $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =/=n B ) e. NN ) $=
+      ( cn0 wcel wa cnen co c1 cnpair caddc cn fcneval 1nn0 npaircl npaircodenn
+      a1i syl2anc eqeltrd ) ACDBCDEZABFGHABIGZIGHJGZKABLSHCDZTCDUAKDUBSMPABNTHO
+      QR $.
+  $}
+
+  ${
+    $( The code ` ( A =/=n B ) ` of a negated equation between two terms is
+       a nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnenn0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =/=n B ) e. NN0 ) $=
+      ( cn0 wcel wa cnen co fcnenn nnnn0d ) ACDBCDEABFGABHI $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A =/=n B ) ` of a negated equation between
+       two terms is 1 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnetag $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A =/=n B ) ) = 1
+        ) $=
+      ( cn0 wcel wa cnen co cctag cfv cnpair caddc fcneval fveq2d wceq 1nn0 a1i
+      c1 npaircl ctagcode syl2anc eqtrd ) ACDBCDEZABFGZHIQABJGZJGQKGZHIZQUBUCUE
+      HABLMUBQCDZUDCDUFQNUGUBOPABRUDQSTUA $.
+  $}
+
+  ${
+    $( The part ` ( CFst `` ( A =/=n B ) ) ` of the code of a negated
+       equation between two terms is ` A ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnefst $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( A =/=n B ) ) = A
+        ) $=
+      ( cn0 wcel wa cnen co ccfst cfv cnpair caddc fcneval fveq2d wceq 1nn0 a1i
+      c1 simpl simpr cfstcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIQABJGJGQKGZHIZAU
+      EUFUGHABLMUEQCDZUCUDUHANUIUEOPUCUDRUCUDSABQTUAUB $.
+  $}
+
+  ${
+    $( The part ` ( CSnd `` ( A =/=n B ) ) ` of the code of a negated
+       equation between two terms is ` B ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnesnd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( A =/=n B ) ) = B
+        ) $=
+      ( cn0 wcel wa cnen co ccsnd cfv cnpair caddc fcneval fveq2d wceq 1nn0 a1i
+      c1 simpl simpr csndcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIQABJGJGQKGZHIZBU
+      EUFUGHABLMUEQCDZUCUDUHBNUIUEOPUCUDRUCUDSABQTUAUB $.
+  $}
+
+  ${
+    $( The argument of the code ` ( A =/=n B ) ` of a negated equation
+       between two terms is the pair ` ( A NPair B ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fcnearg $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CArg ` ( A =/=n B ) ) = (
+        A NPair B ) ) $=
+      ( cn0 wcel wa cnen co ccarg cfv cnpair caddc fcneval fveq2d wceq 1nn0 a1i
+      c1 npaircl cargcode syl2anc eqtrd ) ACDBCDEZABFGZHIQABJGZJGQKGZHIZUDUBUCU
+      EHABLMUBQCDZUDCDUFUDNUGUBOPABRUDQSTUA $.
+  $}
+
+  ${
+    $( Two codes ` ( A =/=n B ) ` and ` ( C =/=n D ) ` of a negated equation
+       between two terms are equal if and only if their components are equal.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcneeq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0 ) )
+        -> ( ( A =/=n B ) = ( C =/=n D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( wcel wa cnen co wceq c1 cnpair caddc fcneval adantr adantl eqeq12d 1nn0
+      cn0 wb a1i simpl simpr npairnesteq syl22anc bitrd eqid biantrur bitr4di )
+      AREBREFZCREDREFZFZABGHZCDGHZIZJJIZACIBDIFZFZUPUKUNJABKHKHJLHZJCDKHKHJLHZI
+      ZUQUKULURUMUSUIULURIUJABMNUJUMUSIUICDMOPUKJREZUIVAUJUTUQSVAUKQTZUIUJUAVBU
+      IUJUBABCDJJUCUDUEUOUPJUFUGUH $.
+  $}
+
+  ${
+    $( The component ` A ` is less than the code ` ( A =/=n B ) ` of a
+       negated equation between two terms.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnelt1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A < ( A =/=n B ) ) $=
+      ( cn0 wcel wa c1 cnpair co caddc cnen clt wbr a1i id npairnestgt1 syl2anc
+      1nn0 fcneval breqtrrd ) ACDBCDEZAFABGHGHFIHZABJHKTFCDZTAUAKLUBTQMTNABFOPA
+      BRS $.
+  $}
+
+  ${
+    $( The component ` B ` is less than the code ` ( A =/=n B ) ` of a
+       negated equation between two terms.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnelt2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B < ( A =/=n B ) ) $=
+      ( cn0 wcel wa c1 cnpair co caddc cnen clt wbr a1i id npairnestgt2 syl2anc
+      1nn0 fcneval breqtrrd ) ACDBCDEZBFABGHGHFIHZABJHKTFCDZTBUAKLUBTQMTNABFOPA
+      BRS $.
+  $}
+
+  ${
+    $( The code ` ( A =/=n B ) ` of a negated equation between two terms is
+       not the code ` T.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnenetop $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =/=n B ) =/= T.n ) $=
+      ( cn0 wcel wa cnen co cctag cfv ctopn0 wne c1 1re 1lt4 ltneii a1i fcnetag
+      c4 wceq fctoptag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZKUFJKUEL
+      RUGUHLRKUELRMNOPABQUHRSUETPUAUFJUGUHUFJHUBUCUD $.
+  $}
+
+  ${
+    $( The code ` ( A =/=n B ) ` of a negated equation between two terms is
+       not the code ` F.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnenebot $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A =/=n B ) =/= F.n ) $=
+      ( cn0 wcel wa cnen co cctag cfv cbotn0 wne c1 1re 1lt5 ltneii a1i fcnetag
+      c5 wceq fcbottag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZKUFJKUEL
+      RUGUHLRKUELRMNOPABQUHRSUETPUAUFJUGUHUFJHUBUCUD $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A =/=n B ) ` of a negated equation between
+       two terms is less than ` 4 ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnetaglt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A =/=n B ) ) <
+        4 ) $=
+      ( cn0 wcel wa cnen co cctag cfv c1 c4 clt fcnetag 1lt4 eqbrtrdi ) ACDBCDE
+      ABFGHIJKLABMNO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the code ` ( A <n B ) ` of an order comparison of two terms,
+       see ~ df-ltn .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A <n B ) = ( ( 2 NPair (
+        A NPair B ) ) + 1 ) ) $=
+      ( vx vy c2 cv cnpair co c1 caddc cltn wceq wa oveq12 oveq2d oveq1d df-ltn
+      cn0 ovex ovmpoa ) CDABRRECFZDFZGHZGHZIJHEABGHZGHZIJHKUAALUBBLMZUDUFIJUGUC
+      UEEGUAAUBBGNOPCDQUFIJST $.
+  $}
+
+  ${
+    $( The code ` ( A <n B ) ` of an order comparison of two terms is a
+       positive integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltnn $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A <n B ) e. NN ) $=
+      ( cn0 wcel wa cltn co c2 cnpair c1 caddc fcltval 2nn0 npaircl npaircodenn
+      cn a1i syl2anc eqeltrd ) ACDBCDEZABFGHABIGZIGJKGZPABLTHCDZUACDUBPDUCTMQAB
+      NUAHORS $.
+  $}
+
+  ${
+    $( The code ` ( A <n B ) ` of an order comparison of two terms is a
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltnn0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A <n B ) e. NN0 ) $=
+      ( cn0 wcel wa cltn co fcltnn nnnn0d ) ACDBCDEABFGABHI $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A <n B ) ` of an order comparison of two
+       terms is 2 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fclttag $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A <n B ) ) = 2 )
+        $=
+      ( cn0 wcel wa cltn co cctag cfv c2 cnpair c1 fcltval fveq2d wceq 2nn0 a1i
+      caddc npaircl ctagcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGLRGZHIZJUCU
+      DUFHABMNUCJCDZUECDUGJOUHUCPQABSUEJTUAUB $.
+  $}
+
+  ${
+    $( The part ` ( CFst `` ( A <n B ) ) ` of the code of an order
+       comparison of two terms is ` A ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltfst $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( A <n B ) ) = A )
+        $=
+      ( cn0 wcel wa cltn co ccfst cfv c2 cnpair c1 fcltval fveq2d wceq 2nn0 a1i
+      caddc simpl simpr cfstcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGLRGZHI
+      ZAUFUGUHHABMNUFJCDZUDUEUIAOUJUFPQUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The part ` ( CSnd `` ( A <n B ) ) ` of the code of an order
+       comparison of two terms is ` B ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltsnd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( A <n B ) ) = B )
+        $=
+      ( cn0 wcel wa cltn co ccsnd cfv c2 cnpair c1 fcltval fveq2d wceq 2nn0 a1i
+      caddc simpl simpr csndcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGLRGZHI
+      ZBUFUGUHHABMNUFJCDZUDUEUIBOUJUFPQUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The argument of the code ` ( A <n B ) ` of an order comparison of two
+       terms is the pair ` ( A NPair B ) ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltarg $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CArg ` ( A <n B ) ) = ( A
+        NPair B ) ) $=
+      ( cn0 wcel wa cltn co ccarg cfv c2 cnpair c1 fcltval fveq2d wceq 2nn0 a1i
+      caddc npaircl cargcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGLRGZHIZUEUC
+      UDUFHABMNUCJCDZUECDUGUEOUHUCPQABSUEJTUAUB $.
+  $}
+
+  ${
+    $( Two codes ` ( A <n B ) ` and ` ( C <n D ) ` of an order comparison of
+       two terms are equal if and only if their components are equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fclteq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0 ) )
+        -> ( ( A <n B ) = ( C <n D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( cn0 wcel wa cltn co c2 cnpair c1 caddc fcltval adantr adantl eqeq12d wb
+      wceq 2nn0 simpl simpr npairnesteq syl22anc bitrd eqid biantrur bitr4di
+      a1i ) AEFBEFGZCEFDEFGZGZABHIZCDHIZSZJJSZACSBDSGZGZUQULUOJABKIKILMIZJCDKIK
+      ILMIZSZURULUMUSUNUTUJUMUSSUKABNOUKUNUTSUJCDNPQULJEFZUJVBUKVAURRVBULTUIZUJ
+      UKUAVCUJUKUBABCDJJUCUDUEUPUQJUFUGUH $.
+  $}
+
+  ${
+    $( The component ` A ` is less than the code ` ( A <n B ) ` of an order
+       comparison of two terms.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltlt1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A < ( A <n B ) ) $=
+      ( cn0 wcel wa c2 cnpair co c1 caddc cltn clt wbr 2nn0 a1i id npairnestgt1
+      syl2anc fcltval breqtrrd ) ACDBCDEZAFABGHGHIJHZABKHLUAFCDZUAAUBLMUCUANOUA
+      PABFQRABST $.
+  $}
+
+  ${
+    $( The component ` B ` is less than the code ` ( A <n B ) ` of an order
+       comparison of two terms.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltlt2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B < ( A <n B ) ) $=
+      ( cn0 wcel wa c2 cnpair co c1 caddc cltn clt wbr 2nn0 a1i id npairnestgt2
+      syl2anc fcltval breqtrrd ) ACDBCDEZBFABGHGHIJHZABKHLUAFCDZUABUBLMUCUANOUA
+      PABFQRABST $.
+  $}
+
+  ${
+    $( The code ` ( A <n B ) ` of an order comparison of two terms is not
+       the code ` T.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltnetop $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A <n B ) =/= T.n ) $=
+      ( cn0 wcel wa cltn co cctag cfv ctopn0 wne c2 2re 2lt4 ltneii a1i fclttag
+      c4 wceq fctoptag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZKUFJKUEL
+      RUGUHLRKUELRMNOPABQUHRSUETPUAUFJUGUHUFJHUBUCUD $.
+  $}
+
+  ${
+    $( The code ` ( A <n B ) ` of an order comparison of two terms is not
+       the code ` F.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcltnebot $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A <n B ) =/= F.n ) $=
+      ( cn0 wcel wa cltn co cctag cfv cbotn0 wne c2 2re 2lt5 ltneii a1i fclttag
+      c5 wceq fcbottag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZKUFJKUEL
+      RUGUHLRKUELRMNOPABQUHRSUETPUAUFJUGUHUFJHUBUCUD $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A <n B ) ` of an order comparison of two
+       terms is less than ` 4 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fclttaglt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A <n B ) ) < 4
+        ) $=
+      ( cn0 wcel wa cltn co cctag cfv c2 c4 clt fclttag 2lt4 eqbrtrdi ) ACDBCDE
+      ABFGHIJKLABMNO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the code ` ( A -.<n B ) ` of a negated order comparison of
+       two terms, see ~ df-nltn .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A -.<n B ) = ( ( 3 NPair
+        ( A NPair B ) ) + 1 ) ) $=
+      ( vx vy cn0 c3 cv cnpair co caddc cnltn wceq oveq12 oveq2d oveq1d df-nltn
+      c1 wa ovex ovmpoa ) CDABEEFCGZDGZHIZHIZQJIFABHIZHIZQJIKUAALUBBLRZUDUFQJUG
+      UCUEFHUAAUBBHMNOCDPUFQJST $.
+  $}
+
+  ${
+    $( The code ` ( A -.<n B ) ` of a negated order comparison of two terms
+       is a positive integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltnn $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A -.<n B ) e. NN ) $=
+      ( cn0 wcel wa cnltn co c3 cnpair c1 caddc cn fcnltval npaircl npaircodenn
+      3nn0 a1i syl2anc eqeltrd ) ACDBCDEZABFGHABIGZIGJKGZLABMTHCDZUACDUBLDUCTPQ
+      ABNUAHORS $.
+  $}
+
+  ${
+    $( The code ` ( A -.<n B ) ` of a negated order comparison of two terms
+       is a nonnegative integer.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltnn0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A -.<n B ) e. NN0 ) $=
+      ( cn0 wcel wa cnltn co fcnltnn nnnn0d ) ACDBCDEABFGABHI $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A -.<n B ) ` of a negated order comparison of
+       two terms is 3 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnlttag $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A -.<n B ) ) =
+        3 ) $=
+      ( cn0 wcel wa cnltn co cctag c3 cnpair c1 caddc fcnltval fveq2d wceq 3nn0
+      cfv a1i npaircl ctagcode syl2anc eqtrd ) ACDBCDEZABFGZHQIABJGZJGKLGZHQZIU
+      CUDUFHABMNUCICDZUECDUGIOUHUCPRABSUEITUAUB $.
+  $}
+
+  ${
+    $( The part ` ( CFst `` ( A -.<n B ) ) ` of the code of a negated order
+       comparison of two terms is ` A ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltfst $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( A -.<n B ) ) =
+        A ) $=
+      ( cn0 wcel wa cnltn co ccfst c3 cnpair c1 caddc fcnltval fveq2d wceq 3nn0
+      cfv a1i simpl simpr cfstcode syl3anc eqtrd ) ACDZBCDZEZABFGZHQIABJGJGKLGZ
+      HQZAUFUGUHHABMNUFICDZUDUEUIAOUJUFPRUDUESUDUETABIUAUBUC $.
+  $}
+
+  ${
+    $( The part ` ( CSnd `` ( A -.<n B ) ) ` of the code of a negated order
+       comparison of two terms is ` B ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltsnd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( A -.<n B ) ) =
+        B ) $=
+      ( cn0 wcel wa cnltn co ccsnd c3 cnpair c1 caddc fcnltval fveq2d wceq 3nn0
+      cfv a1i simpl simpr csndcode syl3anc eqtrd ) ACDZBCDZEZABFGZHQIABJGJGKLGZ
+      HQZBUFUGUHHABMNUFICDZUDUEUIBOUJUFPRUDUESUDUETABIUAUBUC $.
+  $}
+
+  ${
+    $( The argument of the code ` ( A -.<n B ) ` of a negated order
+       comparison of two terms is the pair ` ( A NPair B ) ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fcnltarg $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CArg ` ( A -.<n B ) ) =
+        ( A NPair B ) ) $=
+      ( cn0 wcel wa cnltn co ccarg c3 cnpair c1 caddc fcnltval fveq2d wceq 3nn0
+      cfv a1i npaircl cargcode syl2anc eqtrd ) ACDBCDEZABFGZHQIABJGZJGKLGZHQZUE
+      UCUDUFHABMNUCICDZUECDUGUEOUHUCPRABSUEITUAUB $.
+  $}
+
+  ${
+    $( Two codes ` ( A -.<n B ) ` and ` ( C -.<n D ) ` of a negated order
+       comparison of two terms are equal if and only if their components are
+       equal.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnlteq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0 )
+        ) -> ( ( A -.<n B ) = ( C -.<n D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( wcel wa cnltn co wceq c3 cnpair c1 caddc fcnltval adantr adantl eqeq12d
+      cn0 wb 3nn0 simpl simpr npairnesteq syl22anc bitrd eqid biantrur bitr4di
+      a1i ) AREBREFZCREDREFZFZABGHZCDGHZIZJJIZACIBDIFZFZUQULUOJABKHKHLMHZJCDKHK
+      HLMHZIZURULUMUSUNUTUJUMUSIUKABNOUKUNUTIUJCDNPQULJREZUJVBUKVAURSVBULTUIZUJ
+      UKUAVCUJUKUBABCDJJUCUDUEUPUQJUFUGUH $.
+  $}
+
+  ${
+    $( The component ` A ` is less than the code ` ( A -.<n B ) ` of a
+       negated order comparison of two terms.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltlt1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A < ( A -.<n B ) ) $=
+      ( cn0 wcel wa c3 cnpair co c1 caddc clt wbr 3nn0 a1i npairnestgt1 syl2anc
+      cnltn id fcnltval breqtrrd ) ACDBCDEZAFABGHGHIJHZABQHKUAFCDZUAAUBKLUCUAMN
+      UARABFOPABST $.
+  $}
+
+  ${
+    $( The component ` B ` is less than the code ` ( A -.<n B ) ` of a
+       negated order comparison of two terms.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltlt2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B < ( A -.<n B ) ) $=
+      ( cn0 wcel wa c3 cnpair co c1 caddc clt wbr 3nn0 a1i npairnestgt2 syl2anc
+      cnltn id fcnltval breqtrrd ) ACDBCDEZBFABGHGHIJHZABQHKUAFCDZUABUBKLUCUAMN
+      UARABFOPABST $.
+  $}
+
+  ${
+    $( The code ` ( A -.<n B ) ` of a negated order comparison of two terms
+       is not the code ` T.n ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltnetop $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A -.<n B ) =/= T.n )
+        $=
+      ( cn0 wcel wa cnltn co cctag cfv ctopn0 wne c3 c4 3re ltneii a1i fcnlttag
+      3lt4 wceq fctoptag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZKUFJKU
+      ELMUGUHLMKUELMNROPABQUHMSUETPUAUFJUGUHUFJHUBUCUD $.
+  $}
+
+  ${
+    $( The code ` ( A -.<n B ) ` of a negated order comparison of two terms
+       is not the code ` F.n ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnltnebot $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A -.<n B ) =/= F.n )
+        $=
+      ( cn0 wcel wa cnltn co cctag cfv cbotn0 wne c3 c5 3re ltneii a1i fcnlttag
+      3lt5 wceq fcbottag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZKUFJKU
+      ELMUGUHLMKUELMNROPABQUHMSUETPUAUFJUGUHUFJHUBUCUD $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A -.<n B ) ` of a negated order comparison of
+       two terms is less than ` 4 ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcnlttaglt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A -.<n B ) )
+        < 4 ) $=
+      ( cn0 wcel wa cnltn co cctag cfv c3 c4 clt fcnlttag 3lt4 eqbrtrdi ) ACDBC
+      DEABFGHIJKLABMNO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the code ` ( A /\n B ) ` of a conjunction of two formulas,
+       see ~ df-ann .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcanval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A /\n B ) = ( ( 6 NPair (
+        A NPair B ) ) + 1 ) ) $=
+      ( vx vy c6 cv cnpair co c1 caddc cann wceq wa oveq12 oveq2d oveq1d df-ann
+      cn0 ovex ovmpoa ) CDABRRECFZDFZGHZGHZIJHEABGHZGHZIJHKUAALUBBLMZUDUFIJUGUC
+      UEEGUAAUBBGNOPCDQUFIJST $.
+  $}
+
+  ${
+    $( The code ` ( A /\n B ) ` of a conjunction of two formulas is a
+       positive integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcannn $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A /\n B ) e. NN ) $=
+      ( cn0 wcel wa cann co c6 cnpair c1 caddc fcanval 6nn0 npaircl npaircodenn
+      cn a1i syl2anc eqeltrd ) ACDBCDEZABFGHABIGZIGJKGZPABLTHCDZUACDUBPDUCTMQAB
+      NUAHORS $.
+  $}
+
+  ${
+    $( The code ` ( A /\n B ) ` of a conjunction of two formulas is a
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcannn0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A /\n B ) e. NN0 ) $=
+      ( cn0 wcel wa cann co fcannn nnnn0d ) ACDBCDEABFGABHI $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A /\n B ) ` of a conjunction of two formulas
+       is 6 .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcantag $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A /\n B ) ) = 6
+        ) $=
+      ( cn0 wcel wa cann co cctag cfv c6 cnpair c1 fcanval fveq2d wceq 6nn0 a1i
+      caddc npaircl ctagcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGLRGZHIZJUCU
+      DUFHABMNUCJCDZUECDUGJOUHUCPQABSUEJTUAUB $.
+  $}
+
+  ${
+    $( The part ` ( CFst `` ( A /\n B ) ) ` of the code of a conjunction of
+       two formulas is ` A ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcanfst $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( A /\n B ) ) = A
+        ) $=
+      ( cn0 wcel wa cann co ccfst cfv c6 cnpair c1 fcanval fveq2d wceq 6nn0 a1i
+      caddc simpl simpr cfstcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGLRGZHI
+      ZAUFUGUHHABMNUFJCDZUDUEUIAOUJUFPQUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The part ` ( CSnd `` ( A /\n B ) ) ` of the code of a conjunction of
+       two formulas is ` B ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcansnd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( A /\n B ) ) = B
+        ) $=
+      ( cn0 wcel wa cann co ccsnd cfv c6 cnpair c1 fcanval fveq2d wceq 6nn0 a1i
+      caddc simpl simpr csndcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGLRGZHI
+      ZBUFUGUHHABMNUFJCDZUDUEUIBOUJUFPQUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The argument of the code ` ( A /\n B ) ` of a conjunction of two
+       formulas is the pair ` ( A NPair B ) ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcanarg $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CArg ` ( A /\n B ) ) = (
+        A NPair B ) ) $=
+      ( cn0 wcel wa cann co ccarg cfv c6 cnpair c1 fcanval fveq2d wceq 6nn0 a1i
+      caddc npaircl cargcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGLRGZHIZUEUC
+      UDUFHABMNUCJCDZUECDUGUEOUHUCPQABSUEJTUAUB $.
+  $}
+
+  ${
+    $( Two codes ` ( A /\n B ) ` and ` ( C /\n D ) ` of a conjunction of two
+       formulas are equal if and only if their components are equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcaneq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0 ) )
+        -> ( ( A /\n B ) = ( C /\n D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( cn0 wcel wa cann co c6 cnpair c1 caddc fcanval adantr adantl eqeq12d wb
+      wceq 6nn0 simpl simpr npairnesteq syl22anc bitrd eqid biantrur bitr4di
+      a1i ) AEFBEFGZCEFDEFGZGZABHIZCDHIZSZJJSZACSBDSGZGZUQULUOJABKIKILMIZJCDKIK
+      ILMIZSZURULUMUSUNUTUJUMUSSUKABNOUKUNUTSUJCDNPQULJEFZUJVBUKVAURRVBULTUIZUJ
+      UKUAVCUJUKUBABCDJJUCUDUEUPUQJUFUGUH $.
+  $}
+
+  ${
+    $( The component ` A ` is less than the code ` ( A /\n B ) ` of a
+       conjunction of two formulas.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcanlt1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A < ( A /\n B ) ) $=
+      ( cn0 wcel wa c6 cnpair co c1 caddc cann clt wbr 6nn0 a1i id npairnestgt1
+      syl2anc fcanval breqtrrd ) ACDBCDEZAFABGHGHIJHZABKHLUAFCDZUAAUBLMUCUANOUA
+      PABFQRABST $.
+  $}
+
+  ${
+    $( The component ` B ` is less than the code ` ( A /\n B ) ` of a
+       conjunction of two formulas.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcanlt2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B < ( A /\n B ) ) $=
+      ( cn0 wcel wa c6 cnpair co c1 caddc cann clt wbr 6nn0 a1i id npairnestgt2
+      syl2anc fcanval breqtrrd ) ACDBCDEZBFABGHGHIJHZABKHLUAFCDZUABUBLMUCUANOUA
+      PABFQRABST $.
+  $}
+
+  ${
+    $( The code ` ( A /\n B ) ` of a conjunction of two formulas is not the
+       code ` T.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcannetop $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A /\n B ) =/= T.n ) $=
+      ( cn0 wcel wa cann co cctag cfv ctopn0 wne 4re 4lt6 ltneii necomi fcantag
+      c6 c4 a1i wceq fctoptag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZK
+      UGJKUFQRUHUIQRKUFRQRQLMNOSABPUIRTUFUASUBUGJUHUIUGJHUCUDUE $.
+  $}
+
+  ${
+    $( The code ` ( A /\n B ) ` of a conjunction of two formulas is not the
+       code ` F.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcannebot $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A /\n B ) =/= F.n ) $=
+      ( cn0 wcel wa cann co cctag cfv cbotn0 wne 5re 5lt6 ltneii necomi fcantag
+      c6 c5 a1i wceq fcbottag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZK
+      UGJKUFQRUHUIQRKUFRQRQLMNOSABPUIRTUFUASUBUGJUHUIUGJHUCUDUE $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A /\n B ) ` of a conjunction of two formulas
+       is not less than ` 6 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcantagnlt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> -. ( CTag ` ( A /\n B )
+        ) < 6 ) $=
+      ( cn0 wcel wa cann co cctag cfv c6 clt wbr wn 6re ltnri a1i breq1d mtbird
+      fcantag ) ACDBCDEZABFGHIZJKLJJKLZUBMTJNOPTUAJJKABSQR $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A /\n B ) ` of a conjunction of two formulas
+       is less than ` 8 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcantaglt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A /\n B ) ) <
+        8 ) $=
+      ( cn0 wcel wa cann co cctag cfv c6 c8 clt fcantag 6lt8 eqbrtrdi ) ACDBCDE
+      ABFGHIJKLABMNO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the code ` ( A \/n B ) ` of a disjunction of two formulas,
+       see ~ df-orn .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcorval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A \/n B ) = ( ( 7 NPair (
+        A NPair B ) ) + 1 ) ) $=
+      ( vx vy c7 cv cnpair co c1 caddc corn wceq wa oveq12 oveq2d oveq1d df-orn
+      cn0 ovex ovmpoa ) CDABRRECFZDFZGHZGHZIJHEABGHZGHZIJHKUAALUBBLMZUDUFIJUGUC
+      UEEGUAAUBBGNOPCDQUFIJST $.
+  $}
+
+  ${
+    $( The code ` ( A \/n B ) ` of a disjunction of two formulas is a
+       positive integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcornn $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A \/n B ) e. NN ) $=
+      ( cn0 wcel wa corn co c7 cnpair c1 caddc fcorval 7nn0 npaircl npaircodenn
+      cn a1i syl2anc eqeltrd ) ACDBCDEZABFGHABIGZIGJKGZPABLTHCDZUACDUBPDUCTMQAB
+      NUAHORS $.
+  $}
+
+  ${
+    $( The code ` ( A \/n B ) ` of a disjunction of two formulas is a
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcornn0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A \/n B ) e. NN0 ) $=
+      ( cn0 wcel wa corn co fcornn nnnn0d ) ACDBCDEABFGABHI $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A \/n B ) ` of a disjunction of two formulas
+       is 7 .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcortag $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A \/n B ) ) = 7
+        ) $=
+      ( cn0 wcel wa corn co cctag cfv c7 cnpair c1 fcorval fveq2d wceq 7nn0 a1i
+      caddc npaircl ctagcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGLRGZHIZJUCU
+      DUFHABMNUCJCDZUECDUGJOUHUCPQABSUEJTUAUB $.
+  $}
+
+  ${
+    $( The part ` ( CFst `` ( A \/n B ) ) ` of the code of a disjunction of
+       two formulas is ` A ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcorfst $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( A \/n B ) ) = A
+        ) $=
+      ( cn0 wcel wa corn co ccfst cfv c7 cnpair c1 fcorval fveq2d wceq 7nn0 a1i
+      caddc simpl simpr cfstcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGLRGZHI
+      ZAUFUGUHHABMNUFJCDZUDUEUIAOUJUFPQUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The part ` ( CSnd `` ( A \/n B ) ) ` of the code of a disjunction of
+       two formulas is ` B ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcorsnd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( A \/n B ) ) = B
+        ) $=
+      ( cn0 wcel wa corn co ccsnd cfv c7 cnpair c1 fcorval fveq2d wceq 7nn0 a1i
+      caddc simpl simpr csndcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGLRGZHI
+      ZBUFUGUHHABMNUFJCDZUDUEUIBOUJUFPQUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The argument of the code ` ( A \/n B ) ` of a disjunction of two
+       formulas is the pair ` ( A NPair B ) ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcorarg $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CArg ` ( A \/n B ) ) = (
+        A NPair B ) ) $=
+      ( cn0 wcel wa corn co ccarg cfv c7 cnpair c1 fcorval fveq2d wceq 7nn0 a1i
+      caddc npaircl cargcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGLRGZHIZUEUC
+      UDUFHABMNUCJCDZUECDUGUEOUHUCPQABSUEJTUAUB $.
+  $}
+
+  ${
+    $( Two codes ` ( A \/n B ) ` and ` ( C \/n D ) ` of a disjunction of two
+       formulas are equal if and only if their components are equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcoreq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0 ) )
+        -> ( ( A \/n B ) = ( C \/n D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( cn0 wcel wa corn co c7 cnpair c1 caddc fcorval adantr adantl eqeq12d wb
+      wceq 7nn0 simpl simpr npairnesteq syl22anc bitrd eqid biantrur bitr4di
+      a1i ) AEFBEFGZCEFDEFGZGZABHIZCDHIZSZJJSZACSBDSGZGZUQULUOJABKIKILMIZJCDKIK
+      ILMIZSZURULUMUSUNUTUJUMUSSUKABNOUKUNUTSUJCDNPQULJEFZUJVBUKVAURRVBULTUIZUJ
+      UKUAVCUJUKUBABCDJJUCUDUEUPUQJUFUGUH $.
+  $}
+
+  ${
+    $( The component ` A ` is less than the code ` ( A \/n B ) ` of a
+       disjunction of two formulas.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcorlt1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A < ( A \/n B ) ) $=
+      ( cn0 wcel wa c7 cnpair co c1 caddc corn clt wbr 7nn0 a1i id npairnestgt1
+      syl2anc fcorval breqtrrd ) ACDBCDEZAFABGHGHIJHZABKHLUAFCDZUAAUBLMUCUANOUA
+      PABFQRABST $.
+  $}
+
+  ${
+    $( The component ` B ` is less than the code ` ( A \/n B ) ` of a
+       disjunction of two formulas.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcorlt2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B < ( A \/n B ) ) $=
+      ( cn0 wcel wa c7 cnpair co c1 caddc corn clt wbr 7nn0 a1i id npairnestgt2
+      syl2anc fcorval breqtrrd ) ACDBCDEZBFABGHGHIJHZABKHLUAFCDZUABUBLMUCUANOUA
+      PABFQRABST $.
+  $}
+
+  ${
+    $( The code ` ( A \/n B ) ` of a disjunction of two formulas is not the
+       code ` T.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcornetop $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A \/n B ) =/= T.n ) $=
+      ( cn0 wcel wa corn co cctag cfv ctopn0 wne 4re 4lt7 ltneii necomi fcortag
+      c7 c4 a1i wceq fctoptag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZK
+      UGJKUFQRUHUIQRKUFRQRQLMNOSABPUIRTUFUASUBUGJUHUIUGJHUCUDUE $.
+  $}
+
+  ${
+    $( The code ` ( A \/n B ) ` of a disjunction of two formulas is not the
+       code ` F.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcornebot $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A \/n B ) =/= F.n ) $=
+      ( cn0 wcel wa corn co cctag cfv cbotn0 wne 5re 5lt7 ltneii necomi fcortag
+      c7 c5 a1i wceq fcbottag 3netr4d fveq2 necon3i syl ) ACDBCDEZABFGZHIZJHIZK
+      UGJKUFQRUHUIQRKUFRQRQLMNOSABPUIRTUFUASUBUGJUHUIUGJHUCUDUE $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A \/n B ) ` of a disjunction of two formulas
+       is not less than ` 6 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcortagnlt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> -. ( CTag ` ( A \/n B )
+        ) < 6 ) $=
+      ( cn0 wcel wa corn co cctag cfv c6 clt wbr c7 wn 6lt7 6re 7re ltnsymi a1i
+      ax-mp fcortag breq1d mtbird ) ACDBCDEZABFGHIZJKLMJKLZUFNZUDJMKLUGOJMPQRTS
+      UDUEMJKABUAUBUC $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A \/n B ) ` of a disjunction of two formulas
+       is less than ` 8 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcortaglt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A \/n B ) ) <
+        8 ) $=
+      ( cn0 wcel wa corn co cctag cfv c7 c8 clt fcortag 7lt8 eqbrtrdi ) ACDBCDE
+      ABFGHIJKLABMNO $.
+  $}
+
+  ${
+    $d x A $.
+    $( Value of the code ` ( A.n `` A ) ` of a universal quantification, see
+       ~ df-aln .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcalval $p |- ( A e. NN0 -> ( A.n ` A ) = ( ( 8 NPair A ) + 1 ) ) $=
+      ( vx c8 cv cnpair co caddc cn0 caln wceq oveq2 oveq1d df-aln ovex fvmpt
+      c1 ) BACBDZEFZPGFCAEFZPGFHIQAJRSPGQACEKLBMSPGNO $.
+  $}
+
+  ${
+    $( The code ` ( A.n `` A ) ` of a universal quantification is a positive
+       integer.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcalnn $p |- ( A e. NN0 -> ( A.n ` A ) e. NN ) $=
+      ( cn0 wcel caln cfv c8 cnpair co c1 caddc cn fcalval 8nn0 a1i npaircodenn
+      id syl2anc eqeltrd ) ABCZADEFAGHIJHZKALSFBCZSTKCUASMNSPAFOQR $.
+  $}
+
+  ${
+    $( The code ` ( A.n `` A ) ` of a universal quantification is a
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcalnn0 $p |- ( A e. NN0 -> ( A.n ` A ) e. NN0 ) $=
+      ( cn0 wcel caln cfv fcalnn nnnn0d ) ABCADEAFG $.
+  $}
+
+  ${
+    $( The tag is 8 for the code ` ( A.n `` A ) ` of a universal
+       quantification.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcaltag $p |- ( A e. NN0 -> ( CTag ` ( A.n ` A ) ) = 8 ) $=
+      ( cn0 wcel caln cfv cctag c8 cnpair co caddc fcalval fveq2d wceq 8nn0 a1i
+      c1 id ctagcode syl2anc eqtrd ) ABCZADEZFEGAHIPJIZFEZGUAUBUCFAKLUAGBCZUAUD
+      GMUEUANOUAQAGRST $.
+  $}
+
+  ${
+    $( The argument is ` A ` for the code ` ( A.n `` A ) ` of a universal
+       quantification.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcalarg $p |- ( A e. NN0 -> ( CArg ` ( A.n ` A ) ) = A ) $=
+      ( cn0 wcel caln cfv ccarg c8 cnpair co caddc fcalval fveq2d wceq 8nn0 a1i
+      c1 id cargcode syl2anc eqtrd ) ABCZADEZFEGAHIPJIZFEZAUAUBUCFAKLUAGBCZUAUD
+      AMUEUANOUAQAGRST $.
+  $}
+
+  ${
+    $( Two codes ` ( A.n `` A ) ` and ` ( A.n `` B ) ` of a universal
+       quantification are equal if and only if their arguments are equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcaleq $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( ( A.n ` A ) = ( A.n ` B )
+        <-> A = B ) ) $=
+      ( cn0 wcel wa caln cfv wceq c8 cnpair co c1 caddc simpl fcalval syl simpr
+      eqeq12d wb 8nn0 a1i npaircodeeq syl22anc bitrd eqid biantrur bitr4di ) AC
+      DZBCDZEZAFGZBFGZHZIIHZABHZEZUOUJUMIAJKLMKZIBJKLMKZHZUPUJUKUQULURUJUHUKUQH
+      UHUINZAOPUJUIULURHUHUIQZBOPRUJICDZUHVBUIUSUPSVBUJTUAZUTVCVAABIIUBUCUDUNUO
+      IUEUFUG $.
+  $}
+
+  ${
+    $( The argument ` A ` is less than the code ` ( A.n `` A ) ` of a
+       universal quantification.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcallt $p |- ( A e. NN0 -> A < ( A.n ` A ) ) $=
+      ( cn0 wcel c8 cnpair co c1 caddc caln cfv clt wbr 8nn0 a1i id npaircodegt
+      syl2anc fcalval breqtrrd ) ABCZADAEFGHFZAIJKTDBCZTAUAKLUBTMNTOADPQARS $.
+  $}
+
+  ${
+    $( The code ` ( A.n `` A ) ` of a universal quantification is not the
+       code ` T.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcalnetop $p |- ( A e. NN0 -> ( A.n ` A ) =/= T.n ) $=
+      ( cn0 wcel caln cfv cctag ctopn0 wne c8 c4 4re 4lt8 ltneii necomi fcaltag
+      a1i wceq fctoptag 3netr4d fveq2 necon3i syl ) ABCZADEZFEZGFEZHUDGHUCIJUEU
+      FIJHUCJIJIKLMNPAOUFJQUCRPSUDGUEUFUDGFTUAUB $.
+  $}
+
+  ${
+    $( The code ` ( A.n `` A ) ` of a universal quantification is not the
+       code ` F.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcalnebot $p |- ( A e. NN0 -> ( A.n ` A ) =/= F.n ) $=
+      ( cn0 wcel caln cfv cctag cbotn0 wne c8 c5 5re 5lt8 ltneii necomi fcaltag
+      a1i wceq fcbottag 3netr4d fveq2 necon3i syl ) ABCZADEZFEZGFEZHUDGHUCIJUEU
+      FIJHUCJIJIKLMNPAOUFJQUCRPSUDGUEUFUDGFTUAUB $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A.n `` A ) ` of a universal quantification is
+       not less than ` 8 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcaltagnlt $p |- ( A e. NN0 -> -. ( CTag ` ( A.n ` A ) ) < 8 ) $=
+      ( cn0 wcel caln cfv cctag c8 clt wbr 8re ltnri a1i fcaltag breq1d mtbird
+      wn ) ABCZADEFEZGHIGGHIZSPQGJKLQRGGHAMNO $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A.n `` A ) ` of a universal quantification is
+       less than ` ; 1 0 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcaltaglt $p |- ( A e. NN0 -> ( CTag ` ( A.n ` A ) ) < ; 1 0 ) $=
+      ( cn0 wcel caln cfv cctag c8 c1 cc0 cdc clt fcaltag 8lt10 eqbrtrdi ) ABCA
+      DEFEGHIJKALMN $.
+  $}
+
+  ${
+    $d x A $.
+    $( Value of the code ` ( E.n `` A ) ` of an existential quantification,
+       see ~ df-exn .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcexval $p |- ( A e. NN0 -> ( E.n ` A ) = ( ( 9 NPair A ) + 1 ) ) $=
+      ( vx c9 cv cnpair co caddc cn0 cexn wceq oveq2 oveq1d df-exn ovex fvmpt
+      c1 ) BACBDZEFZPGFCAEFZPGFHIQAJRSPGQACEKLBMSPGNO $.
+  $}
+
+  ${
+    $( The code ` ( E.n `` A ) ` of an existential quantification is a
+       positive integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcexnn $p |- ( A e. NN0 -> ( E.n ` A ) e. NN ) $=
+      ( cn0 wcel cexn cfv c9 cnpair co c1 caddc cn fcexval 9nn0 a1i npaircodenn
+      id syl2anc eqeltrd ) ABCZADEFAGHIJHZKALSFBCZSTKCUASMNSPAFOQR $.
+  $}
+
+  ${
+    $( The code ` ( E.n `` A ) ` of an existential quantification is a
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcexnn0 $p |- ( A e. NN0 -> ( E.n ` A ) e. NN0 ) $=
+      ( cn0 wcel cexn cfv fcexnn nnnn0d ) ABCADEAFG $.
+  $}
+
+  ${
+    $( The tag is 9 for the code ` ( E.n `` A ) ` of an existential
+       quantification.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcextag $p |- ( A e. NN0 -> ( CTag ` ( E.n ` A ) ) = 9 ) $=
+      ( cn0 wcel cexn cfv cctag c9 cnpair co caddc fcexval fveq2d wceq 9nn0 a1i
+      c1 id ctagcode syl2anc eqtrd ) ABCZADEZFEGAHIPJIZFEZGUAUBUCFAKLUAGBCZUAUD
+      GMUEUANOUAQAGRST $.
+  $}
+
+  ${
+    $( The argument is ` A ` for the code ` ( E.n `` A ) ` of an existential
+       quantification.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcexarg $p |- ( A e. NN0 -> ( CArg ` ( E.n ` A ) ) = A ) $=
+      ( cn0 wcel cexn cfv ccarg c9 cnpair co caddc fcexval fveq2d wceq 9nn0 a1i
+      c1 id cargcode syl2anc eqtrd ) ABCZADEZFEGAHIPJIZFEZAUAUBUCFAKLUAGBCZUAUD
+      AMUEUANOUAQAGRST $.
+  $}
+
+  ${
+    $( Two codes ` ( E.n `` A ) ` and ` ( E.n `` B ) ` of an existential
+       quantification are equal if and only if their arguments are equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fcexeq $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( ( E.n ` A ) = ( E.n ` B )
+        <-> A = B ) ) $=
+      ( cn0 wcel wa cexn cfv wceq c9 cnpair co c1 caddc simpl fcexval syl simpr
+      eqeq12d wb 9nn0 a1i npaircodeeq syl22anc bitrd eqid biantrur bitr4di ) AC
+      DZBCDZEZAFGZBFGZHZIIHZABHZEZUOUJUMIAJKLMKZIBJKLMKZHZUPUJUKUQULURUJUHUKUQH
+      UHUINZAOPUJUIULURHUHUIQZBOPRUJICDZUHVBUIUSUPSVBUJTUAZUTVCVAABIIUBUCUDUNUO
+      IUEUFUG $.
+  $}
+
+  ${
+    $( The argument ` A ` is less than the code ` ( E.n `` A ) ` of an
+       existential quantification.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcexlt $p |- ( A e. NN0 -> A < ( E.n ` A ) ) $=
+      ( cn0 wcel c9 cnpair co c1 caddc cexn cfv clt wbr 9nn0 a1i id npaircodegt
+      syl2anc fcexval breqtrrd ) ABCZADAEFGHFZAIJKTDBCZTAUAKLUBTMNTOADPQARS $.
+  $}
+
+  ${
+    $( The code ` ( E.n `` A ) ` of an existential quantification is not the
+       code ` T.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcexnetop $p |- ( A e. NN0 -> ( E.n ` A ) =/= T.n ) $=
+      ( cn0 wcel cexn cfv cctag ctopn0 wne c9 c4 4re 4lt9 ltneii necomi fcextag
+      a1i wceq fctoptag 3netr4d fveq2 necon3i syl ) ABCZADEZFEZGFEZHUDGHUCIJUEU
+      FIJHUCJIJIKLMNPAOUFJQUCRPSUDGUEUFUDGFTUAUB $.
+  $}
+
+  ${
+    $( The code ` ( E.n `` A ) ` of an existential quantification is not the
+       code ` F.n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcexnebot $p |- ( A e. NN0 -> ( E.n ` A ) =/= F.n ) $=
+      ( cn0 wcel cexn cfv cctag cbotn0 wne c9 c5 5re 5lt9 ltneii necomi fcextag
+      a1i wceq fcbottag 3netr4d fveq2 necon3i syl ) ABCZADEZFEZGFEZHUDGHUCIJUEU
+      FIJHUCJIJIKLMNPAOUFJQUCRPSUDGUEUFUDGFTUAUB $.
+  $}
+
+  ${
+    $( The tag of the code ` ( E.n `` A ) ` of an existential quantification
+       is not less than ` 8 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcextagnlt $p |- ( A e. NN0 -> -. ( CTag ` ( E.n ` A ) ) < 8 ) $=
+      ( cn0 wcel cexn cfv cctag c8 clt wbr c9 wn 8lt9 8re 9re ltnsymi ax-mp a1i
+      fcextag breq1d mtbird ) ABCZADEFEZGHIJGHIZUCKZUAGJHIUDLGJMNOPQUAUBJGHARST
+      $.
+  $}
+
+  ${
+    $( The tag of the code ` ( E.n `` A ) ` of an existential quantification
+       is less than ` ; 1 0 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fcextaglt $p |- ( A e. NN0 -> ( CTag ` ( E.n ` A ) ) < ; 1 0 ) $=
+      ( cn0 wcel cexn cfv cctag c9 c1 cc0 cdc clt fcextag 9lt10 eqbrtrdi ) ABCA
+      DEFEGHIJKALMN $.
+  $}
+
   $c FLv $.
 
   $( Extend class notation with the constant ` FLv ` . $)

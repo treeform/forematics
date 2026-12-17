@@ -150752,6 +150752,38 @@ $)
       WJXBAXAWIVRBVTWHDRUAURIUSUTWNVCVFVNVO $.
   $}
 
+  ${
+    $( Plus infinity times plus infinity is plus infinity.  Compare ~
+       xmulpnf1 .  Ported from theorem "ENNReal.top__mul__top" in Lean's
+       Mathlib (Mathlib.Basic.ENNReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xmulpnfpnf $p |- ( +oo *e +oo ) = +oo $=
+      ( cpnf cxr wcel cc0 clt wbr cxmu co wceq pnfxr 0ltpnf xmulpnf1 mp2an ) AB
+      CDAEFAAGHAIJKALM $.
+  $}
+
+  ${
+    $( Adding a real number on the left preserves the order of extended
+       reals.  Mathlib states it for nonnegative extended reals, where a
+       summand other than plus infinity is real.  Compare ~ xleadd1 .  Ported
+       from theorem "ENNReal.add__le__add__iff__left" in Lean's Mathlib
+       (Mathlib.Basic.ENNReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xleadd2 $p |- ( ( A e. RR* /\ B e. RR* /\ C e. RR ) -> ( A <_ B <-> ( C
+        +e A ) <_ ( C +e B ) ) ) $=
+      ( cxr wcel cr w3a cle cxad xleadd1 wceq simp1 simp3 rexrd xaddcom syl2anc
+      wbr co simp2 breq12d bitrd ) ADEZBDEZCFEZGZABHQACIRZBCIRZHQCAIRZCBIRZHQAB
+      CJUEUFUHUGUIHUEUBCDEZUFUHKUBUCUDLUECUBUCUDMNZACOPUEUCUJUGUIKUBUCUDSUKBCOP
+      TUA $.
+  $}
+
   $( Lemma for ~ xmulass .  (Contributed by Mario Carneiro, 20-Aug-2015.) $)
   xmulasslem3 $p |- ( ( ( A e. RR* /\ 0 < A ) /\ ( B e. RR* /\ 0 < B ) /\
     ( C e. RR* /\ 0 < C ) ) -> ( ( A *e B ) *e C ) = ( A *e ( B *e C ) ) ) $=

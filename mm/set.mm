@@ -588820,6 +588820,314 @@ $)
       RVCVQULUMVBDTUNSUOVBDFUPUQVBFUSUTVA $.
   $}
 
+  ${
+    $( Lemma for ~ primrecsgbar :  truncated subtraction of a nonnegative
+       integer from 1 is 1 at zero and 0 elsewhere.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prlemsgbar $p |- ( x e. NN0 -> if ( 1 <_ x , 0 , ( 1 - x ) ) = if ( x =
+        0 , 1 , 0 ) ) $=
+      ( cv cn0 wcel cn cc0 wceq wo c1 cle wbr cmin co elnn0 nnge1 iftrue eqtr4d
+      cif syl wn wne nnne0 ifnefalse clt 0lt1 0re 1re ltnlei mpbi breq2 iffalse
+      mtbiri oveq2 1m0e1 eqtrdi eqtrd jaoi sylbi ) ABZCDUSEDZUSFGZHIUSJKZFIUSLM
+      ZRZVAIFRZGZUSNUTVFVAUTVDFVEUTVBVDFGUSOVBFVCPSUTUSFUAVEFGUSUBUSFIFUCSQVAVD
+      IVEVAVDVCIVAVBTVDVCGVAVBIFJKZFIUDKVGTUEFIUFUGUHUIUSFIJUJULVBFVCUKSVAVCIFL
+      MIUSFILUMUNUOUPVAIFPQUQUR $.
+  $}
+
+  ${
+    $d n x $.
+    $( The zero test, which is 1 at zero and 0 elsewhere, is primitive
+       recursive:  it is the truncated subtraction ~ primrecsub of the argument
+       from 1.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecsgbar $p |- ( n e. NN0 |-> if ( n = 0 , 1 , 0 ) ) e. PrimRec $=
+      ( vx cn0 cc0 wceq c1 cif cmpt cprimrec co cnc1st cfv cnc2nd cle cmin wcel
+      wbr 1nn0 mpan eqeltrri eqeq1 ifbid cbvmptv cncpair ncpaircl fveq2 breq12d
+      oveq12d ifbieq2d eqid c0ex ovex ifex fvmpt nc1stpair nc2ndpair prlemsgbar
+      syl eqtrd mpteq2ia csn cxp fconstmpt primrecconst ax-mp cid cres mptresid
+      cv primrecid primrecmptpair mp2an primrecsub primrecmptco ) BCBVIZDEZFDGZ
+      HZACAVIZDEZFDGZHIBACVQWAVOVSEVPVTFDVOVSDUAUBUCBCFVOUDJZACVSKLZVSMLZNQZDWC
+      WDOJZGZHZLZHZVRIBCWIVQVOCPZWIFVONQZDFVOOJZGZVQWKWIWBKLZWBMLZNQZDWOWPOJZGZ
+      WNWKWBCPZWIWSEFCPZWKWTRFVOUESAWBWGWSCWHVSWBEZWEWQWFWRDXBWCWOWDWPNVSWBKUFZ
+      VSWBMUFZUGXBWCWOWDWPOXCXDUHUIWHUJWQDWRUKWOWPOULUMUNURWKWQWLWRWMDWKWOFWPVO
+      NXAWKWOFERFVOUOSZXAWKWPVOERFVOUPSZUGWKWOFWPVOOXEXFUHUIUSBUQUSUTBCWBHIPZWH
+      IPWJIPBCFHZIPBCVOHZIPXGCFVAVBZXHIBCFVCXAXJIPRFVDVETVFCVGXIIBCVHVJTBFVOVKV
+      LAVMBWBWHVNVLTT $.
+  $}
+
+  ${
+    $( Lemma for ~ primrecsg :  the zero test applied twice to a value 1 or
+       0 of a condition gives the value 0 or 1.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemsg $p |- if ( if ( ph , 1 , 0 ) = 0 , 1 , 0 ) = if ( ph , 0 , 1 )
+        $=
+      ( c1 cc0 cif wceq iftrue eqeq1d ifbid wne ax-1ne0 ifnefalse eqtrdi eqtr4d
+      ax-mp wn iffalse eqid pm2.61i ) AABCDZCEZBCDZACBDZEAUACUBAUABCEZBCDZCATUC
+      BCASBCABCFGHBCIUDCEJBCBCKNLACBFMAOZUABUBUEUACCEZBCDZBUETUFBCUESCCABCPGHUF
+      UGBECQUFBCFNLACBPMR $.
+  $}
+
+  ${
+    $d n x $.
+    $( The sign function, which is 0 at zero and 1 elsewhere, is primitive
+       recursive:  it is the zero test ~ primrecsgbar applied twice.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecsg $p |- ( n e. NN0 |-> if ( n = 0 , 0 , 1 ) ) e. PrimRec $=
+      ( vx cn0 cv cc0 wceq cif cmpt cprimrec eqeq1 ifbid cbvmptv wcel 1nn0 0nn0
+      c1 cfv ifcl mp2an eqeltrri eqid 1ex c0ex fvmpt ax-mp prlemsg a1i mpteq2ia
+      ifex eqtri primrecsgbar primrecmptco ) BCBDZEFZEPGZHZACADZEFZEPGZHIBACUOU
+      SUMUQFUNUREPUMUQEJKLBCUNPEGZACURPEGZHZQZHZUPIBCVCUOVCUOFUMCMVCUTEFZPEGZUO
+      UTCMZVCVFFPCMECMVGNOUNPECRSAUTVAVFCVBUQUTFURVEPEUQUTEJKVBUAVEPEUBUCUIUDUE
+      UNUFUJUGUHBCUTHZIMVBIMVDIMVBVHIABCVAUTUQUMFURUNPEUQUMEJKLAUKZTVIBUTVBULST
+      T $.
+  $}
+
+  ${
+    $d m n F $.
+    $d m n $.
+    $( The zero test ~ primrecsgbar of a total partial recursive function,
+       applied to the first component of a pair, is partial recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecsgbarco $p |- ( ( F e. PartRec /\ F : NN0 --> NN0 ) -> ( n e.
+        NN0 |-> if ( ( F ` ( NC1st ` n ) ) = 0 , 1 , 0 ) ) e. PartRec ) $=
+      ( vm cpartrec wcel cn0 wf wa cv cc0 wceq c1 cif cmpt cnc1st ccom cfv mpan
+      nc1stf syl mpan2 cprimrec eqeq1 ifbid cbvmptv primrecsgbar eqeltrri ax-mp
+      fco primrecf fcompt fvco3 adantl fveq2d nc1stcl ffvelcdm sylan2 eqid c0ex
+      1ex ifex fvmpt eqtrd mpteq2dva partrec1st partrecco primrecpartrec adantr
+      eqeltrrd ) BDEZFFBGZHCFCIZJKZLJMZNZBOPZPZAFAIZOQZBQZJKZLJMZNZDVKVQWCKVJVK
+      VQAFVRVPQZVOQZNZWCVKFFVPGZVQWFKZVKFFOGZWGSFFFBOUIUAFFVOGZWGWHVOUBEZWJAFVR
+      JKZLJMZNVOUBACFWMVNVRVLKWLVMLJVRVLJUCUDUEAUFUGZVOUJUHAVOVPFFFUKRTVKAFWEWB
+      VKVRFEZHZWEVTVOQZWBWPWDVTVOWOWDVTKZVKWIWOWRSFFVRBOULRUMUNWPVTFEZWQWBKWOVK
+      VSFEWSVRUOFFVSBUPUQCVTVNWBFVOVLVTKVMWALJVLVTJUCUDVOURWALJUTUSVAVBTVCVDVCU
+      MVJVQDEZVKVJVPDEZWTVJODEXAVEBOVFUAVODEZXAWTWKXBWNVOVGUHVOVPVFRTVHVI $.
+  $}
+
+  ${
+    $d m n x H $.
+    $( The domain of a minimization ~ df-prmin :  ` x ` is in it exactly
+       when the function has a zero at a pair ` ( x NCPair n ) ` and is defined
+       and nonzero at the pairs ` ( x NCPair m ) ` with ` m ` below ` n ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prmindm $p |- ( H e. V -> ( x e. dom ( prMin ` H ) <-> ( x e. NN0 /\ E.
+        n e. NN0 ( ( H ` ( x NCPair n ) ) = 0 /\ A. m e. ( 0 ..^ n ) ( H ` ( x
+        NCPair m ) ) e. NN ) ) ) ) $=
+      ( wcel cv cprmin cfv cdm cn0 wa cncpair co cc0 wceq cn cfzo wex bitri cab
+      wral wrex copab dmeqd dmopab eqtrdi eleq2d abid anass exbii 19.42v df-rex
+      prminval anbi2i bitr4i bitrdi ) DEFZAGZDHIZJZFUSUSKFZCGZKFZLUSVCMNDIOPUSB
+      GMNDIQFBOVCRNUBLZLZCSZAUAZFZVBVECKUCZLZURVAVHUSURVAVFACUDZJVHURUTVLABCDEU
+      NUEVFACUFUGUHVIVBVDVELZCSZLZVKVIVBVMLZCSZVOVIVGVQVGAUIVFVPCVBVDVEUJUKTVBV
+      MCULTVJVNVBVECKUMUOUPUQ $.
+  $}
+
+  ${
+    $d m n x H $.
+    $( A minimization ~ df-prmin is defined at ` x ` when the function is
+       zero at ` ( x NCPair 0 ) ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmindm0 $p |- ( ( H e. V /\ x e. NN0 /\ ( H ` ( x NCPair 0 ) ) = 0 )
+        -> x e. dom ( prMin ` H ) ) $=
+      ( vn vm wcel cv cn0 cc0 cncpair co cfv wceq w3a cfzo wral wa c0 oveq2 syl
+      cprmin cn wrex simp2 simp3 ral0 fzo0 raleqi mpbir jctr 0nn0 fveq2d eqeq1d
+      cdm raleqdv anbi12d rspcev mpan jca wb simp1 prmindm mpbird ) BCFZAGZHFZV
+      EIJKZBLZIMZNZVEBUALUNFZVFVEDGZJKZBLZIMZVEEGJKBLUBFZEIVLOKZPZQZDHUCZQZVJVF
+      VTVDVFVIUDVJVIVTVDVFVIUEVIVIVPEIIOKZPZQZVTVIWCWCVPERPVPEUFVPEWBRIUGUHUIUJ
+      IHFWDVTUKVSWDDIHVLIMZVOVIVRWCWEVNVHIWEVMVGBVLIVEJSULUMWEVPEVQWBVLIIOSUOUP
+      UQURTTUSVJVDVKWAUTVDVFVIVAAEDBCVBTVC $.
+  $}
+
+  ${
+    $d m n x H $.
+    $( A minimization ~ df-prmin is not defined at ` x ` when the function
+       is nonzero at every pair ` ( x NCPair n ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prminndm $p |- ( ( H e. V /\ A. n e. NN0 ( H ` ( x NCPair n ) ) =/= 0 )
+        -> -. x e. dom ( prMin ` H ) ) $=
+      ( vm wcel cv cncpair co cfv cc0 wne cn0 wral cprmin cdm wn wceq cn wa imp
+      cfzo wrex df-ne simpl con3i sylbi ralimi ralnex sylib prmindm biimpd syl6
+      simpr con3d syl5 ) CDFZAGZBGZHICJZKLZBMNZURCOJPFZQZVBUTKRZUREGHICJSFEKUSU
+      BINZTZBMUCZQZUQVDVBVGQZBMNVIVAVJBMVAVEQVJUTKUDVGVEVEVFUEUFUGUHVGBMUIUJUQV
+      CVHUQVCURMFZVHTZVHUQVCVLAEBCDUKULVKVHUNUMUOUPUA $.
+  $}
+
+  ${
+    $d n x $.
+    $d n K $.
+    $d n F $.
+    $( Lemma for ~ halting :  the zero test of a function at the first
+       component, evaluated at a pair.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemhalt $p |- ( ( x e. NN0 /\ K e. NN0 ) -> ( ( n e. NN0 |-> if ( ( F
+        ` ( NC1st ` n ) ) = 0 , 1 , 0 ) ) ` ( x NCPair K ) ) = if ( ( F ` x ) =
+        0 , 1 , 0 ) ) $=
+      ( cv cn0 wcel wa cncpair co cnc1st cfv cc0 wceq c1 cif cmpt fveq2d eqeq1d
+      ifbid ncpaircl fveq2 eqid 1ex c0ex ifex fvmpt syl nc1stpair eqtrd ) AEZFG
+      DFGHZUKDIJZBFBEZKLZCLZMNZOMPZQZLZUMKLZCLZMNZOMPZUKCLZMNZOMPULUMFGUTVDNUKD
+      UABUMURVDFUSUNUMNZUQVCOMVGUPVBMVGUOVACUNUMKUBRSTUSUCVCOMUDUEUFUGUHULVCVFO
+      MULVBVEMULVAUKCUKDUIRSTUJ $.
+  $}
+
+  ${
+    $d j k n x $.
+    $d j k n x F $.
+    $( Lemma for ~ halting :  the minimization of the zero test of ` F ` at
+       the first component is defined at ` x ` exactly when ` ( F `` x ) ` is
+       not zero.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemhalt2 $p |- ( x e. NN0 -> ( x e. dom ( prMin ` ( n e. NN0 |-> if (
+        ( F ` ( NC1st ` n ) ) = 0 , 1 , 0 ) ) ) <-> ( F ` x ) =/= 0 ) ) $=
+      ( vk cv cn0 wcel cfv cc0 wceq c1 cif wne wn wa cncpair co prlemhalt cvv
+      ex cnc1st cmpt cprmin cdm wral adantlr ad2antlr eqtrd ax-1ne0 a1i eqnetrd
+      iftrue ralrimiva nn0ex mptex prminndm mpan syl con2d df-ne imbitrrdi 0nn0
+      simpl mpan2 ifnefalse sylan9eq prmindm0 mp3an1 syl2anc impbid ) AEZFGZVKB
+      FBEUAHCHIJKILZUBZUCHUDGZVKCHZIMZVLVOVPIJZNVQVLVRVOVLVRVONZVLVROZVKDEZPQVN
+      HZIMZDFUEZVSVTWCDFVTWAFGZOZWBKIWFWBVRKILZKVLWEWBWGJVRABCWARUFVRWGKJVLWEVR
+      KIULUGUHKIMWFUIUJUKUMVNSGZWDVSBFVMUNUOZADVNSUPUQURTUSVPIUTVAVLVQVOVLVQOVL
+      VKIPQVNHZIJZVOVLVQVCVLVQWJWGIVLIFGWJWGJVBABCIRVDVPIKIVEVFWHVLWKVOWIAVNSVG
+      VHVITVJ $.
+  $}
+
+  ${
+    $d c f n $.
+    $( The halting problem is undecidable, in diagonal form:  no total
+       partial recursive function ` f ` decides whether the function with code
+       ` n ` is defined at ` n ` .  Otherwise the minimization of the zero test
+       of ` f ` would be a partial recursive function defined exactly where the
+       diagonal is not, and its own code would give a contradiction.  Lean's
+       Mathlib states the undecidability for a fixed argument as
+       ComputablePred.halting__problem (Mathlib.Computability.Halting), proved
+       with Rice's theorem.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    halting $p |- -. E. f e. PartRec ( f : NN0 --> NN0 /\ A. n e. NN0 ( ( f
+        ` n ) = 0 <-> n e. dom ( PREval ` n ) ) ) $=
+      ( vc cn0 cv cfv cc0 wceq cpreval cdm wcel wb wa cpartrec wn wi syl adantl
+      wral adantr wf cnc1st c1 cif cmpt wrex partrecsgbarco adantrr partrecmin1
+      cprmin partreccode pm5.19 dmeq eleq2d prlemhalt2 df-ne simprr simpr fveq2
+      wne eqeq1d id dmeqd eleq12d bibi12d rspcv notbid bitrid bitrd bitr3d mtoi
+      mpd ex ralrimiva ralnex sylib pm2.65i imnan mpbir nrex ) DDAEZUAZBEZWAFZG
+      HZWCWCIFZJZKZLZBDSZMZANWANKZWKOPWLWKMZOWMBDWCUBFWAFGHUCGUDUEZUJFZCEZIFZHZ
+      CDUFZWMWONKZWSWMWNNKZWTWLWBXAWJBWAUGUHWNUIQWOCUKQWMWROZCDSWSOWMXBCDWMWPDK
+      ZMZWRWPWQJZKZXFOZLZXFULXDWRXHXDWRMWPWOJZKZXFXGWRXJXFLXDWRXIXEWPWOWQUMUNRX
+      DXJXGLWRXDXJWPWAFZGUTZXGXCXJXLLWMCBWAUORXLXKGHZOXDXGXKGUPXDXMXFXDWJXMXFLZ
+      WMWJXCWLWBWJUQTXDXCWJXNPWMXCURWIXNBWPDWCWPHZWEXMWHXFXOWDXKGWCWPWAUSVAXOWC
+      WPWGXEXOVBXOWFWQWCWPIUSVCVDVEVFQVLVGVHVITVJVMVKVNWRCDVOVPVQWLWKVRVSVT $.
+  $}
+
+  ${
+    $( Lemma for ~ haltingchr :  a conditional with values 0 and 1 is 0
+       exactly when the condition holds.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemif01 $p |- ( if ( ph , 0 , 1 ) = 0 <-> ph ) $=
+      ( cc0 c1 cif wceq wn iffalse wne ax-1ne0 a1i eqnetrd neneqd iftrue impbii
+      con4i ) ABCDZBEZAAQAFZPBRPCBABCGCBHRIJKLOABCMN $.
+  $}
+
+  ${
+    $d m n x $.
+    $( The empty function, which is defined nowhere, is partial recursive:
+       it is the minimization of the constant function 1.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    partrecempty $p |- (/) e. PartRec $=
+      ( vx vn cn0 c1 cxp cfv c0 cpartrec wceq cv wcel cc0 wne 1nn0 mpan syl cvv
+      cprimrec ax-mp wss csn cprmin cdm wn wal cncpair co wa ncpaircl fvconst2g
+      wral ax-1ne0 eqnetrd ralrimiva primrecconst elex prminndm prmindmss con3i
+      a1i wi ssel pm2.61i ax-gen eq0 mpbir wrel wb prminss relxp primrecpartrec
+      relss mp2 reldm0 partrecmin1 eqeltrri ) CDUAEZUBFZGHVRGIZVRUCZGIZWAAJZVTK
+      ZUDZAUEWDAWBCKZWDWEWBBJZUFUGZVQFZLMZBCUKZWDWEWIBCWEWFCKUHZWHDLWKWGCKZWHDI
+      ZWBWFUIDCKZWLWMNCDWGCUJOPDLMWKULUTUMUNVQQKZWJWDVQRKZWOWNWPNDUOSZVQRUPSABV
+      QQUQOPWCWEVTCTWCWEVAVQURVTCWBVBSUSVCVDAVTVEVFVRVGZVSWAVHVRCCEZTWSVGWRVQVI
+      CCVJVRWSVLVMVRVNSVFVQHKZVRHKWPWTWQVQVKSVQVOSVP $.
+  $}
+
+  ${
+    $( Not every partial recursive function is primitive recursive:  the
+       empty function ~ partrecempty is partial recursive but not total.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecnprimrec $p |- -. PartRec C_ PrimRec $=
+      ( cpartrec cprimrec wss cn0 wceq cc0 wcel wne 0nn0 ne0i ax-mp necomi neii
+      c0 cdm dm0 partrecempty ssel mpi syl wf primrecf fdm eqtr3id mto ) ABCZND
+      ENDDNFDGDNHIDFJKLMUFNNOZDPUFNBGZUGDEZUFNAGUHQABNRSUHDDNUAUINUBDDNUCTTUDUE
+      $.
+  $}
+
+  ${
+    $d f k m n $.
+    $( The halting set is not recursive:  its characteristic function, which
+       is 1 at the codes ` n ` of functions defined at ` n ` and 0 elsewhere,
+       is not partial recursive.  Otherwise its zero test would decide the
+       halting problem, against ~ halting .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    haltingchr $p |- -. ( n e. NN0 |-> if ( n e. dom ( PREval ` n ) , 1 , 0
+        ) ) e. PartRec $=
+      ( vk vf vm cn0 cv cpreval cfv cdm wcel c1 cc0 cmpt cpartrec wf wceq ifbid
+      cif ax-mp mp2an wb wral wrex halting ccom cprimrec eqeq1 cbvmptv eqeltrri
+      wa primrecsgbar primrecpartrec partrecco mpan primrecf eqid 1nn0 0nn0 a1i
+      ifcl fmpti fco fvco3 fveq2 dmeqd eleq12d 1ex c0ex ifex fvmpt fveq2d eqtrd
+      id prlemsg eqtri eqtrdi eqeq1d prlemif01 bitrdi rgen pm3.2i fveq1 ralbidv
+      feq1 bibi1d anbi12d rspcev mpan2 syl mto eleq1i mtbir ) AEAFZWMGHZIZJZKLR
+      ZMZNJBEBFZWSGHZIZJZKLRZMZNJZXEEECFZOZWMXFHZLPZWPUAZAEUBZUJZCNUCZCAUDXEDED
+      FZLPZKLRZMZXDUEZNJZXMXQNJZXEXSXQUFJZXTAEWMLPZKLRZMXQUFADEYCXPWMXNPYBXOKLW
+      MXNLUGQUHAUKUIZXQULSXQXDUMUNXSEEXROZWMXRHZLPZWPUAZAEUBZUJZXMYEYIEEXQOZEEX
+      DOZYEYAYKYDXQUOSBEEXCXDXDUPZXCEJZWSEJKEJZLEJZYNUQURXBKLEUTTUSVAZEEEXQXDVB
+      TYHAEWMEJZYGWPLKRZLPWPYRYFYSLYRYFWQXQHZYSYRYFWMXDHZXQHZYTYLYRYFUUBPYQEEWM
+      XQXDVCUNYRUUAWQXQBWMXCWQEXDWSWMPZXBWPKLUUCWSWMXAWOUUCVMUUCWTWNWSWMGVDVEVF
+      QYMWPKLVGVHVIVJVKVLYTWQLPZKLRZYSWQEJZYTUUEPYOYPUUFUQURWPKLEUTTDWQXPUUEEXQ
+      XNWQPXOUUDKLXNWQLUGQXQUPUUDKLVGVHVIVJSWPVNVOVPVQWPVRVSVTWAXLYJCXRNXFXRPZX
+      GYEXKYIEEXFXRWDUUGXJYHAEUUGXIYGWPUUGXHYFLWMXFXRWBVQWEWCWFWGWHWIWJWRXDNABE
+      WQXCWMWSPZWPXBKLUUHWMWSWOXAUUHVMUUHWNWTWMWSGVDVEVFQUHWKWL $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

@@ -275,7 +275,7 @@ multiplier on the right.
 | `Units.coe_dvd`, `Units.dvd_mul_left`, `Units.mul_left_dvd` | covered | The `IsUnit` forms were ported as `unitdvdsr`, `dvdsrmulunit`, `unitmuldvdsr`. |
 | `GroupWithZero.dvd_iff` | ported | `drngdvdsr`, anchored after `dvrrsub`. |
 | `dvd_pow_self_iff`, `pow_dvd_pow_of_dvd_of_le` | ported | `dvdsrexpselfb`, `dvdsrexple2` (`CRing`). |
-| `pow_dvd_pow_iff` | open | Needs a non-unit hypothesis and a contradiction argument. |
+| `pow_dvd_pow_iff` | ported for integers | `expdvdsb` (`agent_dvdsexp.py`); the general domain form is open. |
 | `dvd_antisymm`, `eq_of_forall_dvd` | blocked | Need a ring whose only unit is 1. |
 | `IsRelPrime`, `IsPrimal`, `DvdNotUnit` lemmas | blocked | No such definitions in set.mm. |
 | associated elements, `Irreducible` and `Prime` lemmas | open | Associates and ring primes exist only in mathboxes. Irreducibles (`isirred`, `irred…`) were not compared with Mathlib. |
@@ -451,7 +451,7 @@ nothing to map to.
 |---|---|---|
 | `Category.id_comp`, `comp_id`, `assoc`, `cancel_epi`, `cancel_mono` | exists | `catlid`, `catrid`, `catass`, `epii`, `moni` |
 | `epi_of_epi_fac`, `mono_of_mono_fac` | covered | The ported `epicoepi`, `moncomon`. |
-| `eq_of_comp_left_eq`, `id_of_comp_left_id` | open | Need a hypothesis quantified over all objects and morphisms. |
+| `eq_of_comp_left_eq`, `id_of_comp_left_id`, `eq_of_comp_right_eq`, `id_of_comp_right_id` | ported | `agent_catext.py` (anchor `moncob`). |
 | `Iso.hom_inv_id`, `inv_hom_id` | exists | `invcoisoid`, `isocoinvid` |
 | `IsIso.inv_inv`, `IsIso.id`, `inv_id`, `comp_isIso` | exists | `invinv`, `idiso`, `idinv`, `isoco` |
 | bundled `Iso.*` move lemmas | covered | The ported `IsIso` forms `isoinvcoeq`, `isocoinveq`, `invfveq`. |
@@ -615,7 +615,8 @@ theorems are stated the same way.
 | `Isometry.*`, `IsometryEquiv` | blocked | `Ismty` exists only in a mathbox. |
 | `Metric.isBounded_iff`, `isBounded_ball`, `IsCompact.isBounded` | blocked | `Bnd` and `TotBnd` exist only in a mathbox. |
 | `Metric.continuous_iff`, `continuousAt_iff`, `uniformContinuous_iff`, `isClosed_closedBall`, `continuous_dist`, `Metric.tendsto_atTop`, `cauchySeq_iff'` | exists | `metcn`, `metcnp2`, `metucn`, `blcld`, `metdcn`, `lmmbr2`, `iscauf` |
-| `Metric.dense_iff_iUnion_ball`, `mem_closure_range_iff_nat`, `continuousOn_iff'` | open | Not attempted. |
+| `Metric.dense_iff_iUnion_ball` | ported | `metdensiun` (`agent_metdens.py`). |
+| `mem_closure_range_iff_nat`, `continuousOn_iff'` | open | About 45 steps, or a `nhdsWithin` statement. |
 | `cauchySeq_bdd` | hard | Needs a maximum over a finite initial segment. |
 | frontier lemmas | blocked | No frontier notion. |
 | `nndist`/`edist` lemmas, uniformity lemmas | blocked | No such distances or uniformities in this form. |
@@ -750,7 +751,7 @@ Ported in `agent_full.py` (anchor `ffthiso`), `agent_termo.py` (anchor
 | `Functor.mono_of_mono_map`, `epi_of_epi_map` | exists | `fthmon`, `fthepi` |
 | `Functor.map_mono`, `PreservesMonomorphisms` | not applicable | Not a set.mm notion. |
 | `Faithful.of_iso`, `Full.of_iso`, `Faithful.of_comp_iso`, `Faithful.div` | open | Need natural isomorphisms of functors. |
-| `Functor.isSplitEpi_iff` | open | Not attempted; `fthsect` covers the section part. |
+| `Functor.isSplitEpi_iff` | ported | `ffthsplitepi` (`agent_full2.py`). |
 | `IsTerminal.from_self`, `IsInitial.to_self` | exists | `termoid`, `initoid` |
 | `IsTerminal.comp_from`, `IsInitial.to_comp` | covered | Instances of the ported `termohomeq`, `initohomeq`. |
 | `IsTerminal.uniqueUpToIso`, `IsInitial.uniqueUpToIso` | exists | `termoeu1`, `initoeu1` |
@@ -862,7 +863,7 @@ Ported in `agent_nmgrp.py` (anchor `nmgt0`) and `agent_nrgexp.py` (anchor
 | `abs_norm_sub_norm_le`, `norm_sub_norm_le`, `dist_norm_norm_le` | exists | `nmrtri`, `nm2dif` |
 | `dist_add_left`, `dist_add_right`, `dist_neg_neg`, `dist_sub_right` | exists | `ngplcan`, `ngprcan`, `ngpinvds`, `ngpsubcan` |
 | `dist_sub_left`, `dist_sub_sub_le` | naming | Generated names never used literally in Mathlib. |
-| `mem_closedBall_iff_norm`, `mem_closedBall_zero_iff`, `norm_le_of_mem_closedBall` | open | Closed balls only through a hypothesis. |
+| `mem_closedBall_iff_norm`, `mem_closedBall_zero_iff`, `norm_le_of_mem_closedBall`, `mem_sphere_iff_norm`, `norm_le_norm_add_const_of_dist_le` | ported | `agent_nmcbl.py` (anchor `nmsuble0`). |
 | `norm_add₄_le`, `dist_le_norm_add_norm`, `eq_of_norm_sub_le_zero` | ported | `nmtri4`, `ngpdsle`, `nmsuble0` (`agent_nmgrp2.py`). |
 | `norm_mul`, `norm_one`, `norm_inv`, `norm_div`, `norm_smul` | exists | `nmmul`, `nm1`, `nminvr`, `nmdvr`, `nmvs` |
 | `norm_pow` | ported | `nmexp` needs `NzRing`; mathbox `abvexp` has the absolute value form. |
@@ -1509,7 +1510,7 @@ intersection of two `NeighbVtx` sets.
 | `adj_comm`, `ne_of_adj`, `mem_neighborSet`, `notMem_neighborSet_self`, `neighborSet_top`, `eq_top_iff_forall_ne_adj` | exists | `prcom`, `usgredgne`, `nbusgreledg`, `nbgrnself`, `nbcplgr`, `iscusgredg` |
 | `card_neighborSet_eq_degree`, `degree_eq_card_sub_one`, `complete_graph_degree`, `sum_degrees_eq_twice_card_edges`, `even_card_odd_degree_vertices`, `card_edgeFinset_le_card_choose_two` | exists | `hashnbusgrvd`, `usgruvtxvdb`, `cusgrrusgr`, `finsumvtxdg2size`, `fusgrvtxdgonume`, `fusgrmaxsize` |
 | `Adj.degree_pos_right`, `mem_incidenceSet`, `mk'_mem_incidenceSet_iff`, `incidenceSet_inter_incidenceSet_of_adj`, `adj_of_mem_incidenceSet`, `Adj.nontrivial`, `nontrivial_of_degree_ne_zero` | ported | `agent_sgraph2.py` (anchor `fusgrvtxdgoddex`); the incidence set is `{ e e. E | A e. e }`. |
-| `incidence_other_prop`, `iUnion_incidenceSet`, `encard_commonNeighbors_top` | open | Not attempted. |
+| `iUnion_incidenceSet` | ported | `usgriunincset` (`agent_sgraph3.py`). |
 | complement graph, `minDegree`, `maxDegree`, graph support | blocked | Not defined in set.mm. |
 
 ## Ordinals (`Mathlib.SetTheory.Ordinal.Arithmetic`, `Ordinal.Exponential`, `Order.SuccPred.Basic`)
@@ -1604,7 +1605,7 @@ quotient lemmas need no divisibility hypothesis.
 | `multiplicity_le_nat_log`, `Nat.le_log_iff_pow_le`, `Nat.log_lt_iff_lt_pow` | ported | `pclefllogb`, `lefllogb`, `fllogblt` (`agent_ntpc3.py`); `Nat.log` is the floor of `logb`. |
 | digit-sum formulas | blocked | No digit sums in set.mm. |
 | `Nat.squarefree_mul`, `coprime_of_squarefree_mul`, `squarefree_mul_iff`, `squarefree_pow_iff` | ported | `agent_ntphi3.py` (anchor `mumul`). |
-| `squarefree_one`, `Prime.squarefree` | open | Not attempted. |
+| `squarefree_one`, `Prime.squarefree` | ported | `sqf1`, `sqfprm` (`agent_ntphi4.py`). |
 
 ## Special ring elements: regular, nilpotent, idempotent, irreducible (`Mathlib.Algebra.Regular.Basic`, `GroupWithZero.NonZeroDivisors`, `RingTheory.Nilpotent.*`, `Ring.Idempotent`, `Group.Irreducible.*`, `Prime.Defs`)
 
@@ -1699,7 +1700,7 @@ opposite-category and functor-composition material.
 | `isIso_prod_iff`, `Prod.fac`, `Prod.fac'` | ported | `xpciso`, `xpcfac`, `xpcfac2` (`agent_xpccat.py`, anchor `xpccat`), with helpers `xpcsect`, `xpcinv`. |
 | `ObjectProperty.isIso_hom_iff`, `hom_inv`, `FullSubcategory.id_hom` | ported | `subcfulliso`, `subcfullinv`, `subcfullid` (`agent_subcat.py`, anchor `inclfusubc`), with helpers `subciso`, `subcmon`, `subcepi`. |
 | `types_comp_apply`, `types_id_apply`, `Types.initial_iff_empty` | ported | `setccofv`, `setcidfv`, `setcinito` (`agent_setcat.py`, anchor `setciso`), with helpers `setctermo`, `setcfuncco`, `setcfuncid`; names made by the `elementwise` attribute are not counted as Mathlib names. |
-| monos and epis componentwise in a product category, initial and terminal objects in a full subcategory | open | No Mathlib theorem name; would be helpers. |
+| monos and epis componentwise in a product category, initial and terminal objects in a full subcategory | ported as helpers | `xpcmon`, `xpcepi` (`agent_xpccat2.py`), `subcfullinito`, `subcfulltermo` (`agent_subcat2.py`). |
 | `isSplitEpi_iff_surjective`, `isSplitMono_iff_injective` in the category of sets | hard | Need choice or a constructed left inverse. |
 | `Prod.swap` facts, thin categories from preorders | exists in a mathbox | `swapffunc`, `swapfiso`, `prstcthin` |
 
@@ -1745,7 +1746,8 @@ separate.
 |---|---|---|
 | `le_opNorm`, `opNorm_nonneg`, `opNorm_le_bound`, `ratio_le_opNorm`, `opNorm_zero`, `opNorm_zero_iff`, `opNorm_add_le`, `opNorm_comp_le`, `norm_id`, `dist_le_opNorm` | exists | `nmoi`, `nmoge0`, `nmolb`, `nmoi2`, `nmo0`, `nmoeq0`, `nmotri`, `nmoco`, `nmoid`, `nmods` |
 | `opNorm_le_of_ball`, `opNorm_le_of_shell`, continuity of bounded maps | exists | `nmoleub2b`, `nmoleub2a`, `nghmcn`, `nmhmcn` |
-| `homothety_norm`, `opNorm_subsingleton`, norm of a restriction to a subgroup | open | Not attempted. |
+| `homothety_norm`, `opNorm_subsingleton` | ported | `nmoeqmul`, `nmosn` (`agent_nmo2.py`). |
+| norm of a restriction to a subgroup | open | No Mathlib theorem; would be a helper. |
 | `antilipschitz` forms | blocked | Need completeness. |
 | `norm_smul`, `dist_smul₀` | exists | `nmvs`, `nlmdsdi` |
 
@@ -1760,7 +1762,7 @@ has many `limCC` lemmas, which count as existing.
 | `Filter.Tendsto.add`, `sub`, `mul`, `div`, `neg`, `norm`, `re`, `im`, composition, uniqueness, order of limits (for `~~>r`) | exists | `rlimadd`, `rlimsub`, `rlimmul`, `rlimdiv`, `rlimneg`, `rlimabs`, `rlimre`, `rlimim`, `rlimcn1`, `rlimuni`, `rlimle` |
 | `Filter.Tendsto.add`, `sub`, `mul`, `div`, `neg`, constants, identity (for `limCC`) | exists in a mathbox | `addlimc`, `sublimc`, `mullimc`, `divlimc`, `neglimc`, `constlimc`, `idlimc` |
 | `tendsto_nhds_unique`, composition, `ContinuousAt.tendsto`, restriction, epsilon-delta form (for `limCC`) | exists | `limcmo`, `limcco`, `cnplimc`, `limcres`, `ellimc3` |
-| `Filter.Tendsto.sub_const`, `mul_const`, `const_add`, `eventually_ne`, `eventually_lt` (for `~~>r`), conjugate (for `limCC`) | open | Easy corollaries. |
+| `Filter.Tendsto.sub_const`, `mul_const`, `const_add`, `eventually_ne`, `eventually_lt` (for `~~>r`), conjugate (for `limCC`) | ported | `agent_rlimfn2.py`, `limccj` (`agent_limcfn2.py`). |
 | squeeze and order of limits for `limCC` | hard | Need a limit-point hypothesis and an epsilon-delta proof. |
 
 ## Sequences, Cauchy sequences, uniform and Lipschitz maps (`Mathlib.Topology.UniformSpace.*`, `Topology.MetricSpace.Cauchy`, `EMetricSpace.Lipschitz`)
@@ -1775,7 +1777,7 @@ Ported in `agent_lmev.py` (anchor `lmres`), `agent_ucnco.py` (anchor
 | `uniformContinuous_id`, `uniformContinuous_const`, `Metric.uniformContinuous_iff` | exists | `iducn`, `cstucnd`, `metucn` |
 | `tendsto_iff_dist_tendsto_zero`, `cauchySeq_shift`, Banach fixed point, Heine-Cantor | exists in a mathbox | `lmclim2`, `caushft`, `bfp`, `heicant` |
 | subsequences, `tendsto_nhds_of_cauchySeq_of_subseq` | open | The index lemma `N <_ ( F ` N )` for strictly increasing integer sequences now exists as `monoidle` (`agent_ordmono.py`). |
-| `LipschitzWith.comp`, Lipschitz image of a Cauchy sequence | open | Combine `metlipucn` and `cauucn`, which sit at different anchors. |
+| `LipschitzWith.comp`, `LipschitzWith.cauchySeq_comp` | ported | `metlipco`, `caulip` (`agent_caulm2.py`). |
 | Lipschitz maps of bounded sets, `Isometry.*` | blocked | `Bnd` and `Ismty` are mathbox-only. |
 
 ## Quadratic residues, sums of squares, divisor functions (`Mathlib.NumberTheory.LegendreSymbol.*`, `ArithmeticFunction.Misc`)
@@ -1794,7 +1796,7 @@ ported for odd primes. "Square mod P" is `E. x e. ZZ P || ( ( x ^ 2 ) - A )`.
 | `Nat.Prime.sq_add_sq`, `Nat.sum_four_squares`, products of sums of two squares | exists | `2sq`, `4sq`, `mul2sq` |
 | `Nat.euler_four_squares`, the two-square identity | open | No standalone identity; long by hand. |
 | `sigma_zero_apply`, `sigma_apply_prime_pow`, `isMultiplicative_sigma` | exists | `0sgm`, `sgmppw`, `sgmmul` |
-| `sigma_pos`, `sigma_eq_one_iff`, `sigma_mono` | open | Not attempted. |
+| `sigma_pos`, `sigma_eq_one_iff`, `sigma_mono`, `legendreSym.eq_one_of_sq_sub_mul_sq_eq_zero` | ported | `sgmpos`, `sgmeq1`, `sgmmono` (`agent_sgm2.py`), `lgsdvdsq1`, `lgsdvdsq1b` (`agent_lgs3.py`). |
 
 ## Finite order in monoids and abelian groups (`Mathlib.GroupTheory.OrderOfElement`, `Algebra.Group.Hom.Basic`)
 
@@ -1823,6 +1825,32 @@ Structure-based monotone maps (`Monot`) are mathbox-only.
 | `strictMono_nat_of_lt_succ`, `monotone_nat_of_le_succ`, `antitone_nat_of_succ_le`, `StrictMono.lt_iff_lt` for real functions | exists | `smonoord` (mathbox), `monoord`, `monoord2`, `ltord1` |
 | uniqueness of isomorphisms between well-orders | exists | `weisoeq`, `wemoiso` |
 | `Monotone.strictMono_of_injective` | open | No reflexive monotone predicate in the main part. |
+
+## Ring isomorphisms, kernels, products of rings (`Mathlib.Algebra.Ring.Equiv`, `RingTheory.Ideal.Maps`, `Algebra.Ring.Prod`)
+
+Ported in `agent_rim.py` (anchor `drnghmeq0`), `agent_rhmker.py` (anchor
+`rhmpreimaprmidl`) and `agent_xpsrhm.py` (anchor `domnmuln0`). Projections
+and pairing of a product of rings are helpers naming the Lean constructions.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `RingHom.mem_ker`, `injective_iff_ker_eq_bot`, `Ideal.comap` is an ideal, `Ideal.comap_isPrime`, `RingEquiv.symm`, `trans`, `map_dvd`, `RingHom.isUnit_map` | exists | `fniniseg`, `rhmkerinj`, `rhmpreimaidl`, `rhmpreimaprmidl`, `rimcnv`, `rimco`, `rhmdvdsr`, `elrhmunit` |
+| `Ideal.map` under a surjection, transfer of domain, field and commutativity along isomorphisms, `RingHom.injective` for fields | exists in a mathbox | `rhmimaidl`, `ricdomn`, `ricfld`, `riccrng`, `fldhmf1` |
+| `RingHom.ker_isMaximal_of_surjective`, intersections and sums of two-sided ideals | open | Not attempted. |
+| Chinese remainder theorem for two ideals | hard | Building the isomorphism. |
+| `Prod.mk_mul_mk`, `one_eq_mk`, product is a ring | exists | `xpsmul`, `xpsring1d`, `xpsringd` |
+
+## Nonnegative extended reals and dense order (`Mathlib.Basic.ENNReal.*`, `Order.Basic`, `Algebra.Order.Monoid.Unbundled.*`)
+
+Ported in `agent_ennr.py` (anchor `icoshftf1o`). The extended forms are
+stated for all extended reals when the hypotheses allow it.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `ENNReal.add_lt_add_iff_left`, `mul_lt_mul_left`, `mul_le_mul_iff_left`, `add_lt_add`, `le_of_forall_pos_le_add` | exists | `xltadd2`, `xltmul2`, `xlemul2`, `xlt2add`, `xralrple` |
+| `ENNReal.mul_right_inj` | exists in a mathbox | `xmulcand` |
+| `ENNReal.top_mul_top`, `mul_lt_top_iff`, `add_le_add_iff_left`, `exists_pos_mul_lt`, `le_of_forall_lt_one_mul_le` | open | Short or about 20 steps. |
+| halving, truncated subtraction, inverses at zero and infinity, extended powers, coercions | blocked | Not defined in set.mm. |
 
 ## Areas nobody has looked at yet
 

@@ -572128,6 +572128,836 @@ $)
       ) + 1 ) ) $.
   $}
 
+  ${
+    $d x A $.
+    $( Value of the code ` BVar ` of a bound variable of ~ df-bvar .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvarval $p |- ( A e. NN0 -> ( BVar ` A ) = ( ( 0 NPair A ) + 1 ) ) $=
+      ( vx cc0 cv cnpair co c1 caddc cbvar wceq oveq2 oveq1d df-bvar ovex fvmpt
+      cn0 ) BACBDZEFZGHFCAEFZGHFPIQAJRSGHQACEKLBMSGHNO $.
+  $}
+
+  ${
+    $( The code ` ( BVar `` A ) ` of a bound variable is a positive integer.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvarnn $p |- ( A e. NN0 -> ( BVar ` A ) e. NN ) $=
+      ( cn0 wcel cbvar cfv cc0 cnpair co c1 caddc cn tcbvarval 0nn0 npaircodenn
+      a1i id syl2anc eqeltrd ) ABCZADEFAGHIJHZKALSFBCZSTKCUASMOSPAFNQR $.
+  $}
+
+  ${
+    $( The code ` ( BVar `` A ) ` of a bound variable is a nonnegative
+       integer.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvarcl $p |- ( A e. NN0 -> ( BVar ` A ) e. NN0 ) $=
+      ( cn0 wcel cbvar cfv cn tcbvarnn nnnn0 syl ) ABCADEZFCJBCAGJHI $.
+  $}
+
+  ${
+    $( The tag of the code ` ( BVar `` A ) ` of a bound variable.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvartag $p |- ( A e. NN0 -> ( CTag ` ( BVar ` A ) ) = 0 ) $=
+      ( cn0 wcel cbvar cfv cctag cc0 cnpair co caddc tcbvarval fveq2d wceq 0nn0
+      c1 a1i id ctagcode syl2anc eqtrd ) ABCZADEZFEGAHIOJIZFEZGUAUBUCFAKLUAGBCZ
+      UAUDGMUEUANPUAQAGRST $.
+  $}
+
+  ${
+    $( The argument of the code ` ( BVar `` A ) ` of a bound variable.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvararg $p |- ( A e. NN0 -> ( CArg ` ( BVar ` A ) ) = A ) $=
+      ( cn0 wcel cbvar cfv ccarg cc0 cnpair co caddc tcbvarval fveq2d wceq 0nn0
+      c1 a1i id cargcode syl2anc eqtrd ) ABCZADEZFEGAHIOJIZFEZAUAUBUCFAKLUAGBCZ
+      UAUDAMUEUANPUAQAGRST $.
+  $}
+
+  ${
+    $( Equality of codes of bound variables: ` BVar ` is one-to-one.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvareq $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( ( BVar ` A ) = ( BVar `
+        B ) <-> A = B ) ) $=
+      ( cn0 wcel wa cbvar cfv wceq cc0 cnpair co c1 caddc simpl tcbvarval simpr
+      syl eqeq12d wb jca 0nn0 a1i npaircodeeq eqid biantrur bitr4di bitrd ) ACD
+      ZBCDZEZAFGZBFGZHIAJKLMKZIBJKLMKZHZABHZUJUKUMULUNUJUHUKUMHUHUINZAOQUJUIULU
+      NHUHUIPZBOQRUJUOIIHZUPEZUPUJICDZUHEZVAUIEZEUOUTSUJVBVCUJVAUHVAUJUAUBZUQTU
+      JVAUIVDURTTABIIUCQUSUPIUDUEUFUG $.
+  $}
+
+  ${
+    $( A nonnegative integer is less than the code ` ( BVar `` A ) ` of the
+       bound variable it numbers.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvargt $p |- ( A e. NN0 -> A < ( BVar ` A ) ) $=
+      ( cn0 wcel cc0 cnpair co caddc cbvar cfv clt wbr 0nn0 npaircodegt syl2anc
+      c1 a1i id tcbvarval breqtrrd ) ABCZADAEFOGFZAHIJTDBCZTAUAJKUBTLPTQADMNARS
+      $.
+  $}
+
+  ${
+    $( The code ` BVar ` of a bound variable maps nonnegative integers to
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvarf $p |- BVar : NN0 --> NN0 $=
+      ( vx cn0 cc0 cv cnpair co c1 caddc cbvar df-bvar wcel 0nn0 a1i id npaircl
+      syl2anc peano2nn0 syl fmpti ) ABBCADZEFZGHFZIAJTBKZUABKZUBBKUCCBKZUCUDUEU
+      CLMUCNCTOPUAQRS $.
+  $}
+
+  ${
+    $d x y $.
+    $( The code ` BVar ` of a bound variable is a one-to-one function from
+       the nonnegative integers to the nonnegative integers.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tcbvarf1 $p |- BVar : NN0 -1-1-> NN0 $=
+      ( vx vy cn0 cbvar wf1 wf cv cfv wceq wi wral tcbvarf wcel tcbvareq biimpd
+      wa rgen2 dff13 mpbir2an ) CCDECCDFAGZDHBGZDHIZTUAIZJZBCKACKLUDABCCTCMUACM
+      PUBUCTUANOQABCCDRS $.
+  $}
+
+  ${
+    $d x A $.
+    $( Value of the code ` FVar ` of a free variable of ~ df-fvar .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvarval $p |- ( A e. NN0 -> ( FVar ` A ) = ( ( 1 NPair A ) + 1 ) ) $=
+      ( vx c1 cv cnpair co caddc cn0 cfvar wceq oveq2 oveq1d df-fvar ovex fvmpt
+      ) BACBDZEFZCGFCAEFZCGFHIPAJQRCGPACEKLBMRCGNO $.
+  $}
+
+  ${
+    $( The code ` ( FVar `` A ) ` of a free variable is a positive integer.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvarnn $p |- ( A e. NN0 -> ( FVar ` A ) e. NN ) $=
+      ( cn0 wcel cfvar cfv c1 cnpair co caddc cn tcfvarval 1nn0 a1i npaircodenn
+      id syl2anc eqeltrd ) ABCZADEFAGHFIHZJAKRFBCZRSJCTRLMROAFNPQ $.
+  $}
+
+  ${
+    $( The code ` ( FVar `` A ) ` of a free variable is a nonnegative
+       integer.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvarcl $p |- ( A e. NN0 -> ( FVar ` A ) e. NN0 ) $=
+      ( cn0 wcel cfvar cfv cn tcfvarnn nnnn0 syl ) ABCADEZFCJBCAGJHI $.
+  $}
+
+  ${
+    $( The tag of the code ` ( FVar `` A ) ` of a free variable.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvartag $p |- ( A e. NN0 -> ( CTag ` ( FVar ` A ) ) = 1 ) $=
+      ( cn0 wcel cfvar cfv cctag c1 cnpair caddc tcfvarval fveq2d wceq 1nn0 a1i
+      co id ctagcode syl2anc eqtrd ) ABCZADEZFEGAHOGIOZFEZGTUAUBFAJKTGBCZTUCGLU
+      DTMNTPAGQRS $.
+  $}
+
+  ${
+    $( The argument of the code ` ( FVar `` A ) ` of a free variable.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvararg $p |- ( A e. NN0 -> ( CArg ` ( FVar ` A ) ) = A ) $=
+      ( cn0 wcel cfvar cfv ccarg c1 cnpair caddc tcfvarval fveq2d wceq 1nn0 a1i
+      co id cargcode syl2anc eqtrd ) ABCZADEZFEGAHOGIOZFEZATUAUBFAJKTGBCZTUCALU
+      DTMNTPAGQRS $.
+  $}
+
+  ${
+    $( Equality of codes of free variables: ` FVar ` is one-to-one.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvareq $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( ( FVar ` A ) = ( FVar `
+        B ) <-> A = B ) ) $=
+      ( cn0 wcel wa cfvar cfv wceq c1 cnpair co caddc simpl tcfvarval syl simpr
+      eqeq12d wb 1nn0 jca a1i npaircodeeq eqid biantrur bitr4di bitrd ) ACDZBCD
+      ZEZAFGZBFGZHIAJKILKZIBJKILKZHZABHZUIUJULUKUMUIUGUJULHUGUHMZANOUIUHUKUMHUG
+      UHPZBNOQUIUNIIHZUOEZUOUIICDZUGEZUTUHEZEUNUSRUIVAVBUIUTUGUTUISUAZUPTUIUTUH
+      VCUQTTABIIUBOURUOIUCUDUEUF $.
+  $}
+
+  ${
+    $( A nonnegative integer is less than the code ` ( FVar `` A ) ` of the
+       free variable it numbers.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvargt $p |- ( A e. NN0 -> A < ( FVar ` A ) ) $=
+      ( cn0 wcel c1 cnpair caddc cfvar cfv clt wbr 1nn0 a1i npaircodegt syl2anc
+      co id tcfvarval breqtrrd ) ABCZADAEODFOZAGHISDBCZSATIJUASKLSPADMNAQR $.
+  $}
+
+  ${
+    $( The code ` FVar ` of a free variable maps nonnegative integers to
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvarf $p |- FVar : NN0 --> NN0 $=
+      ( vx cn0 c1 cv cnpair co caddc cfvar df-fvar wcel 1nn0 id npaircl syl2anc
+      a1i peano2nn0 syl fmpti ) ABBCADZEFZCGFZHAISBJZTBJZUABJUBCBJZUBUCUDUBKOUB
+      LCSMNTPQR $.
+  $}
+
+  ${
+    $d x y $.
+    $( The code ` FVar ` of a free variable is a one-to-one function from
+       the nonnegative integers to the nonnegative integers.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tcfvarf1 $p |- FVar : NN0 -1-1-> NN0 $=
+      ( vx vy cn0 cfvar wf1 wf cv cfv wceq wi wral tcfvarf wcel tcfvareq biimpd
+      wa rgen2 dff13 mpbir2an ) CCDECCDFAGZDHBGZDHIZTUAIZJZBCKACKLUDABCCTCMUACM
+      PUBUCTUANOQABCCDRS $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the code ` +n ` of a sum of ~ df-pln .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tcplnval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A +n B ) = ( ( 4 NPair (
+        A NPair B ) ) + 1 ) ) $=
+      ( vx vy cn0 c4 cv cnpair co c1 caddc cpln wceq simpl simpr oveq12d oveq2d
+      wa oveq1d df-pln ovex ovmpoa ) CDABEEFCGZDGZHIZHIZJKIFABHIZHIZJKILUCAMZUD
+      BMZRZUFUHJKUKUEUGFHUKUCAUDBHUIUJNUIUJOPQSCDTUHJKUAUB $.
+  $}
+
+  ${
+    $( The code ` ( A +n B ) ` of a sum is a positive integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcplnnn $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A +n B ) e. NN ) $=
+      ( cn0 wcel wa cpln co c4 cnpair c1 caddc cn tcplnval 4nn0 a1i npaircodenn
+      npaircl syl2anc eqeltrd ) ACDBCDEZABFGHABIGZIGJKGZLABMTHCDZUACDUBLDUCTNOA
+      BQUAHPRS $.
+  $}
+
+  ${
+    $( The code ` ( A +n B ) ` of a sum is a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcplncl $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A +n B ) e. NN0 ) $=
+      ( cn0 wcel wa cpln co cn tcplnnn nnnn0 syl ) ACDBCDEABFGZHDLCDABILJK $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A +n B ) ` of a sum.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tcplntag $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A +n B ) ) = 4
+        ) $=
+      ( cn0 wcel wa cpln co cctag cfv c4 cnpair caddc tcplnval fveq2d wceq 4nn0
+      c1 a1i npaircl ctagcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGQLGZHIZJUC
+      UDUFHABMNUCJCDZUECDUGJOUHUCPRABSUEJTUAUB $.
+  $}
+
+  ${
+    $( The first part of the code ` ( A +n B ) ` of a sum.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tcplnfst $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( A +n B ) ) = A
+        ) $=
+      ( cn0 wcel wa cpln co ccfst cfv c4 cnpair caddc tcplnval fveq2d wceq 4nn0
+      c1 a1i simpl simpr cfstcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGQLGZH
+      IZAUFUGUHHABMNUFJCDZUDUEUIAOUJUFPRUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The second part of the code ` ( A +n B ) ` of a sum.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tcplnsnd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( A +n B ) ) = B
+        ) $=
+      ( cn0 wcel wa cpln co ccsnd cfv c4 cnpair caddc tcplnval fveq2d wceq 4nn0
+      c1 a1i simpl simpr csndcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGQLGZH
+      IZBUFUGUHHABMNUFJCDZUDUEUIBOUJUFPRUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( Equality of codes of sums: ` +n ` is one-to-one in both arguments
+       together.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcplneq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0 )
+        ) -> ( ( A +n B ) = ( C +n D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( cn0 wcel wa cpln co c4 cnpair c1 caddc simpl tcplnval syl simpr eqeq12d
+      wceq jca wb 4nn0 a1i npairnesteq eqid biantrur bitr4di bitrd ) AEFBEFGZCE
+      FDEFGZGZABHIZCDHIZSJABKIKILMIZJCDKIKILMIZSZACSBDSGZUKULUNUMUOUKUIULUNSUIU
+      JNZABOPUKUJUMUOSUIUJQZCDOPRUKUPJJSZUQGZUQUKJEFZUIGZVBUJGZGUPVAUAUKVCVDUKV
+      BUIVBUKUBUCZURTUKVBUJVEUSTTABCDJJUDPUTUQJUEUFUGUH $.
+  $}
+
+  ${
+    $( The first argument of the code ` ( A +n B ) ` of a sum is less than
+       the code.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcplngt1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A < ( A +n B ) ) $=
+      ( cn0 wcel wa c4 cnpair co c1 caddc cpln clt wbr 4nn0 a1i id npairnestgt1
+      jca syl tcplnval breqtrrd ) ACDBCDEZAFABGHGHIJHZABKHLUBFCDZUBEAUCLMUBUDUB
+      UDUBNOUBPRABFQSABTUA $.
+  $}
+
+  ${
+    $( The second argument of the code ` ( A +n B ) ` of a sum is less than
+       the code.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcplngt2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B < ( A +n B ) ) $=
+      ( cn0 wcel wa c4 cnpair co c1 caddc cpln clt wbr 4nn0 a1i id npairnestgt2
+      jca syl tcplnval breqtrrd ) ACDBCDEZBFABGHGHIJHZABKHLUBFCDZUBEBUCLMUBUDUB
+      UDUBNOUBPRABFQSABTUA $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the code ` .n ` of a product of ~ df-mun .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tcmunval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A .n B ) = ( ( 5 NPair (
+        A NPair B ) ) + 1 ) ) $=
+      ( vx vy cn0 c5 cv cnpair co c1 caddc cmun wceq simpl simpr oveq12d oveq2d
+      wa oveq1d df-mun ovex ovmpoa ) CDABEEFCGZDGZHIZHIZJKIFABHIZHIZJKILUCAMZUD
+      BMZRZUFUHJKUKUEUGFHUKUCAUDBHUIUJNUIUJOPQSCDTUHJKUAUB $.
+  $}
+
+  ${
+    $( The code ` ( A .n B ) ` of a product is a positive integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmunnn $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A .n B ) e. NN ) $=
+      ( cn0 wcel wa cmun co c5 cnpair c1 caddc cn tcmunval 5nn0 a1i npaircodenn
+      npaircl syl2anc eqeltrd ) ACDBCDEZABFGHABIGZIGJKGZLABMTHCDZUACDUBLDUCTNOA
+      BQUAHPRS $.
+  $}
+
+  ${
+    $( The code ` ( A .n B ) ` of a product is a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmuncl $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A .n B ) e. NN0 ) $=
+      ( cn0 wcel wa cmun co cn tcmunnn nnnn0 syl ) ACDBCDEABFGZHDLCDABILJK $.
+  $}
+
+  ${
+    $( The tag of the code ` ( A .n B ) ` of a product.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tcmuntag $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CTag ` ( A .n B ) ) = 5
+        ) $=
+      ( cn0 wcel wa cmun co cctag cfv c5 cnpair caddc tcmunval fveq2d wceq 5nn0
+      c1 a1i npaircl ctagcode syl2anc eqtrd ) ACDBCDEZABFGZHIJABKGZKGQLGZHIZJUC
+      UDUFHABMNUCJCDZUECDUGJOUHUCPRABSUEJTUAUB $.
+  $}
+
+  ${
+    $( The first part of the code ` ( A .n B ) ` of a product.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmunfst $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CFst ` ( A .n B ) ) = A
+        ) $=
+      ( cn0 wcel wa cmun co ccfst cfv c5 cnpair caddc tcmunval fveq2d wceq 5nn0
+      c1 a1i simpl simpr cfstcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGQLGZH
+      IZAUFUGUHHABMNUFJCDZUDUEUIAOUJUFPRUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( The second part of the code ` ( A .n B ) ` of a product.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmunsnd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( CSnd ` ( A .n B ) ) = B
+        ) $=
+      ( cn0 wcel wa cmun co ccsnd cfv c5 cnpair caddc tcmunval fveq2d wceq 5nn0
+      c1 a1i simpl simpr csndcode syl3anc eqtrd ) ACDZBCDZEZABFGZHIJABKGKGQLGZH
+      IZBUFUGUHHABMNUFJCDZUDUEUIBOUJUFPRUDUESUDUETABJUAUBUC $.
+  $}
+
+  ${
+    $( Equality of codes of products: ` .n ` is one-to-one in both arguments
+       together.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmuneq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0 )
+        ) -> ( ( A .n B ) = ( C .n D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( cn0 wcel wa cmun co c5 cnpair c1 caddc simpl tcmunval syl simpr eqeq12d
+      wceq jca wb 5nn0 a1i npairnesteq eqid biantrur bitr4di bitrd ) AEFBEFGZCE
+      FDEFGZGZABHIZCDHIZSJABKIKILMIZJCDKIKILMIZSZACSBDSGZUKULUNUMUOUKUIULUNSUIU
+      JNZABOPUKUJUMUOSUIUJQZCDOPRUKUPJJSZUQGZUQUKJEFZUIGZVBUJGZGUPVAUAUKVCVDUKV
+      BUIVBUKUBUCZURTUKVBUJVEUSTTABCDJJUDPUTUQJUEUFUGUH $.
+  $}
+
+  ${
+    $( The first argument of the code ` ( A .n B ) ` of a product is less
+       than the code.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmungt1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A < ( A .n B ) ) $=
+      ( cn0 wcel wa c5 cnpair co c1 caddc cmun clt wbr 5nn0 a1i id npairnestgt1
+      jca syl tcmunval breqtrrd ) ACDBCDEZAFABGHGHIJHZABKHLUBFCDZUBEAUCLMUBUDUB
+      UDUBNOUBPRABFQSABTUA $.
+  $}
+
+  ${
+    $( The second argument of the code ` ( A .n B ) ` of a product is less
+       than the code.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmungt2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B < ( A .n B ) ) $=
+      ( cn0 wcel wa c5 cnpair co c1 caddc cmun clt wbr 5nn0 a1i id npairnestgt2
+      jca syl tcmunval breqtrrd ) ACDBCDEZBFABGHGHIJHZABKHLUBFCDZUBEBUCLMUBUDUB
+      UDUBNOUBPRABFQSABTUA $.
+  $}
+
+  ${
+    $( The code ` 0n ` of the constant zero is a positive integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tczeronn $p |- 0n e. NN $=
+      ( czeron c2 cc0 cnpair co c1 caddc cn df-zeron wcel 2nn0 0nn0 npaircodenn
+      cn0 mp2an eqeltri ) ABCDEFGEZHIBNJCNJQHJKLCBMOP $.
+  $}
+
+  ${
+    $( The code ` 0n ` of the constant zero is a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tczeronn0 $p |- 0n e. NN0 $=
+      ( czeron cn wcel cn0 tczeronn nnnn0 ax-mp ) ABCADCEAFG $.
+  $}
+
+  ${
+    $( The tag of the code ` 0n ` of the constant zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tczerotag $p |- ( CTag ` 0n ) = 2 $=
+      ( czeron cctag cfv c2 cc0 cnpair co c1 df-zeron fveq2i cn0 wcel wceq 2nn0
+      caddc 0nn0 ctagcode mp2an eqtri ) ABCDEFGHOGZBCZDATBIJDKLEKLUADMNPEDQRS
+      $.
+  $}
+
+  ${
+    $( The argument of the code ` 0n ` of the constant zero.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tczeroarg $p |- ( CArg ` 0n ) = 0 $=
+      ( czeron ccarg cfv c2 cc0 cnpair co c1 df-zeron fveq2i cn0 wcel wceq 2nn0
+      caddc 0nn0 cargcode mp2an eqtri ) ABCDEFGHOGZBCZEATBIJDKLEKLUAEMNPEDQRS
+      $.
+  $}
+
+  ${
+    $( The code ` 1n ` of the constant one is a positive integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tconenn $p |- 1n e. NN $=
+      ( conen c3 cc0 cnpair co c1 caddc df-onen cn0 wcel 3nn0 npaircodenn mp2an
+      cn 0nn0 eqeltri ) ABCDEFGEZNHBIJCIJQNJKOCBLMP $.
+  $}
+
+  ${
+    $( The code ` 1n ` of the constant one is a nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tconenn0 $p |- 1n e. NN0 $=
+      ( conen cn wcel cn0 tconenn nnnn0 ax-mp ) ABCADCEAFG $.
+  $}
+
+  ${
+    $( The tag of the code ` 1n ` of the constant one.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tconetag $p |- ( CTag ` 1n ) = 3 $=
+      ( conen cctag cfv c3 cc0 cnpair co c1 caddc df-onen fveq2i wcel wceq 3nn0
+      cn0 0nn0 ctagcode mp2an eqtri ) ABCDEFGHIGZBCZDATBJKDOLEOLUADMNPEDQRS $.
+  $}
+
+  ${
+    $( The argument of the code ` 1n ` of the constant one.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tconearg $p |- ( CArg ` 1n ) = 0 $=
+      ( conen ccarg cfv c3 cc0 cnpair co c1 caddc df-onen fveq2i wcel wceq 3nn0
+      cn0 0nn0 cargcode mp2an eqtri ) ABCDEFGHIGZBCZEATBJKDOLEOLUAEMNPEDQRS $.
+  $}
+
+  ${
+    $( Codes with different tags are different.  Lemma for the distinctness
+       of the constructors of codes of terms.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tccodene $p |- ( ( ( T e. NN0 /\ A e. NN0 ) /\ ( U e. NN0 /\ C e. NN0 )
+        ) -> ( T =/= U -> ( ( T NPair A ) + 1 ) =/= ( ( U NPair C ) + 1 ) ) )
+        $=
+      ( cn0 wcel wa cnpair co caddc wceq npaircodeeq biimpd simpl syl6 necon3d
+      c1 ) CEFAEFGDEFBEFGGZCAHIQJIZDBHIQJIZCDRSTKZCDKZABKZGZUBRUAUDABCDLMUBUCNO
+      P $.
+  $}
+
+  ${
+    $( The code ` ( BVar `` A ) ` of a bound variable differs from the code
+       ` 0n ` of zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvarne0 $p |- ( A e. NN0 -> ( BVar ` A ) =/= 0n ) $=
+      ( cn0 wcel cbvar cfv czeron wne cc0 cnpair co c1 caddc c2 0re 2pos a1i wa
+      jca syl wceq ltneii wi 0nn0 id 2nn0 tccodene mpd tcbvarval neeq12d mpbird
+      df-zeron ) ABCZADEZFGHAIJKLJZMHIJKLJZGZULHMGZUPUQULHMNOUAPULHBCZULQZMBCZU
+      RQZQUQUPUBULUSVAULURULURULUCPZULUDZRULUTURUTULUEPVBRRAHHMUFSUGULUMUNFUOUL
+      ULUMUNTVCAUHSFUOTULUKPUIUJ $.
+  $}
+
+  ${
+    $( The code ` ( BVar `` A ) ` of a bound variable differs from the code
+       ` 1n ` of one.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvarne1 $p |- ( A e. NN0 -> ( BVar ` A ) =/= 1n ) $=
+      ( cn0 wcel cbvar cfv conen wne cc0 cnpair co c1 caddc c3 0re 3pos a1i jca
+      wa syl wceq ltneii wi 0nn0 id 3nn0 tccodene mpd tcbvarval df-onen neeq12d
+      mpbird ) ABCZADEZFGHAIJKLJZMHIJKLJZGZULHMGZUPUQULHMNOUAPULHBCZULRZMBCZURR
+      ZRUQUPUBULUSVAULURULURULUCPZULUDZQULUTURUTULUEPVBQQAHHMUFSUGULUMUNFUOULUL
+      UMUNTVCAUHSFUOTULUIPUJUK $.
+  $}
+
+  ${
+    $( The code ` ( FVar `` A ) ` of a free variable differs from the code `
+       0n ` of zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvarne0 $p |- ( A e. NN0 -> ( FVar ` A ) =/= 0n ) $=
+      ( cn0 wcel cfvar cfv czeron wne c1 cnpair co caddc c2 cc0 1re 1lt2 a1i wa
+      jca syl wceq ltneii wi 1nn0 2nn0 0nn0 tccodene tcfvarval df-zeron neeq12d
+      id mpd mpbird ) ABCZADEZFGHAIJHKJZLMIJHKJZGZUMHLGZUQURUMHLNOUAPUMHBCZUMQZ
+      LBCZMBCZQZQURUQUBUMUTVCUMUSUMUSUMUCPUMUJZRUMVAVBVAUMUDPVBUMUEPRRAMHLUFSUK
+      UMUNUOFUPUMUMUNUOTVDAUGSFUPTUMUHPUIUL $.
+  $}
+
+  ${
+    $( The code ` ( FVar `` A ) ` of a free variable differs from the code `
+       1n ` of one.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvarne1 $p |- ( A e. NN0 -> ( FVar ` A ) =/= 1n ) $=
+      ( cn0 wcel cfvar cfv conen wne c1 cnpair co caddc c3 cc0 1re 1lt3 a1i jca
+      wa syl wceq ltneii wi 1nn0 id 3nn0 tccodene mpd tcfvarval df-onen neeq12d
+      0nn0 mpbird ) ABCZADEZFGHAIJHKJZLMIJHKJZGZUMHLGZUQURUMHLNOUAPUMHBCZUMRZLB
+      CZMBCZRZRURUQUBUMUTVCUMUSUMUSUMUCPUMUDZQUMVAVBVAUMUEPVBUMUKPQQAMHLUFSUGUM
+      UNUOFUPUMUMUNUOTVDAUHSFUPTUMUIPUJUL $.
+  $}
+
+  ${
+    $( The code ` ( A +n B ) ` of a sum differs from the code ` 0n ` of
+       zero.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcplnne0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A +n B ) =/= 0n ) $=
+      ( cn0 wcel wa co czeron wne c4 cnpair c1 caddc c2 cc0 2re a1i syl2anc jca
+      cpln wceq 2lt4 ltneii necomi wi 4nn0 simpl npaircl 2nn0 0nn0 tccodene syl
+      simpr mpd tcplnval df-zeron neeq12d mpbird ) ACDZBCDZEZABSFZGHIABJFZJFKLF
+      ZMNJFKLFZHZUTIMHZVEVFUTMIMIOUAUBUCPUTICDZVBCDZEZMCDZNCDZEZEVFVEUDUTVIVLUT
+      VGVHVGUTUEPUTURUSVHURUSUFZURUSULZABUGQRUTVJVKVJUTUHPVKUTUIPRRVBNIMUJUKUMU
+      TVAVCGVDUTURUSVAVCTVMVNABUNQGVDTUTUOPUPUQ $.
+  $}
+
+  ${
+    $( The code ` ( A +n B ) ` of a sum differs from the code ` 1n ` of one.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcplnne1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A +n B ) =/= 1n ) $=
+      ( cn0 wcel wa cpln co conen wne c4 cnpair c1 caddc c3 cc0 3re a1i syl2anc
+      jca wceq 3lt4 ltneii necomi wi 4nn0 simpl simpr npaircl 3nn0 tccodene syl
+      0nn0 mpd tcplnval df-onen neeq12d mpbird ) ACDZBCDZEZABFGZHIJABKGZKGLMGZN
+      OKGLMGZIZUTJNIZVEVFUTNJNJPUAUBUCQUTJCDZVBCDZEZNCDZOCDZEZEVFVEUDUTVIVLUTVG
+      VHVGUTUEQUTURUSVHURUSUFZURUSUGZABUHRSUTVJVKVJUTUIQVKUTULQSSVBOJNUJUKUMUTV
+      AVCHVDUTURUSVAVCTVMVNABUNRHVDTUTUOQUPUQ $.
+  $}
+
+  ${
+    $( The code ` ( A .n B ) ` of a product differs from the code ` 0n ` of
+       zero.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmunne0 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A .n B ) =/= 0n ) $=
+      ( cn0 wcel wa co czeron wne c5 cnpair c1 caddc c2 cc0 2re a1i syl2anc jca
+      cmun wceq 2lt5 ltneii necomi wi 5nn0 simpl npaircl 2nn0 0nn0 tccodene syl
+      simpr mpd tcmunval df-zeron neeq12d mpbird ) ACDZBCDZEZABSFZGHIABJFZJFKLF
+      ZMNJFKLFZHZUTIMHZVEVFUTMIMIOUAUBUCPUTICDZVBCDZEZMCDZNCDZEZEVFVEUDUTVIVLUT
+      VGVHVGUTUEPUTURUSVHURUSUFZURUSULZABUGQRUTVJVKVJUTUHPVKUTUIPRRVBNIMUJUKUMU
+      TVAVCGVDUTURUSVAVCTVMVNABUNQGVDTUTUOPUPUQ $.
+  $}
+
+  ${
+    $( The code ` ( A .n B ) ` of a product differs from the code ` 1n ` of
+       one.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmunne1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A .n B ) =/= 1n ) $=
+      ( cn0 wcel wa cmun co conen wne c5 cnpair c1 caddc c3 cc0 3re a1i syl2anc
+      jca wceq 3lt5 ltneii necomi wi 5nn0 simpl simpr npaircl 3nn0 tccodene syl
+      0nn0 mpd tcmunval df-onen neeq12d mpbird ) ACDZBCDZEZABFGZHIJABKGZKGLMGZN
+      OKGLMGZIZUTJNIZVEVFUTNJNJPUAUBUCQUTJCDZVBCDZEZNCDZOCDZEZEVFVEUDUTVIVLUTVG
+      VHVGUTUEQUTURUSVHURUSUFZURUSUGZABUHRSUTVJVKVJUTUIQVKUTULQSSVBOJNUJUKUMUTV
+      AVCHVDUTURUSVAVCTVMVNABUNRHVDTUTUOQUPUQ $.
+  $}
+
+  ${
+    $( The codes ` 0n ` and ` 1n ` of the constants zero and one are
+       different.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tczerone1 $p |- 0n =/= 1n $=
+      ( czeron conen wne c2 cc0 cnpair co c1 caddc c3 2re 2lt3 ltneii cn0 wa wi
+      wcel 0nn0 pm3.2i ax-mp 2nn0 3nn0 tccodene df-zeron df-onen neeq12i mpbir
+      ) ABCDEFGHIGZJEFGHIGZCZDJCZUJDJKLMDNQZENQZOZJNQZUMOZOUKUJPUNUPULUMUARSUOU
+      MUBRSSEEDJUCTTAUHBUIUDUEUFUG $.
+  $}
+
+  ${
+    $( The code ` ( BVar `` A ) ` of a bound variable differs from the code
+       ` ( FVar `` B ) ` of a free variable.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcbvarnefvar $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( BVar ` A ) =/= (
+        FVar ` B ) ) $=
+      ( cn0 wcel wa cbvar cfv cfvar wne cc0 cnpair co c1 caddc 0re 0lt1 a1i jca
+      syl wceq ltneii wi 0nn0 simpl 1nn0 simpr tccodene mpd tcbvarval tcfvarval
+      neeq12d mpbird ) ACDZBCDZEZAFGZBHGZIJAKLMNLZMBKLMNLZIZUOJMIZUTVAUOJMOPUAQ
+      UOJCDZUMEZMCDZUNEZEVAUTUBUOVCVEUOVBUMVBUOUCQUMUNUDZRUOVDUNVDUOUEQUMUNUFZR
+      RABJMUGSUHUOUPURUQUSUOUMUPURTVFAUISUOUNUQUSTVGBUJSUKUL $.
+  $}
+
+  ${
+    $( The code ` ( A +n B ) ` of a sum is not the code ` ( BVar `` K ) ` of
+       a bound variable.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcplnnebvar $p |- ( ( A e. NN0 /\ B e. NN0 /\ K e. NN0 ) -> ( A +n B )
+        =/= ( BVar ` K ) ) $=
+      ( cn0 wcel w3a cpln co wne c4 cnpair c1 caddc cc0 a1i wa syl2anc jca wceq
+      syl cbvar cfv 0re 4pos ltneii necomi wi 4nn0 simp1 simp2 npaircl tccodene
+      0nn0 simp3 mpd tcplnval tcbvarval neeq12d mpbird ) ADEZBDEZCDEZFZABGHZCUA
+      UBZIJABKHZKHLMHZNCKHLMHZIZVCJNIZVIVJVCNJNJUCUDUEUFOVCJDEZVFDEZPZNDEZVBPZP
+      VJVIUGVCVMVOVCVKVLVKVCUHOVCUTVAVLUTVAVBUIZUTVAVBUJZABUKQRVCVNVBVNVCUMOUTV
+      AVBUNZRRVFCJNULTUOVCVDVGVEVHVCUTVAVDVGSVPVQABUPQVCVBVEVHSVRCUQTURUS $.
+  $}
+
+  ${
+    $( The code ` ( A .n B ) ` of a product is not the code ` ( BVar `` K )
+       ` of a bound variable.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcmunnebvar $p |- ( ( A e. NN0 /\ B e. NN0 /\ K e. NN0 ) -> ( A .n B )
+        =/= ( BVar ` K ) ) $=
+      ( cn0 wcel w3a cmun co wne c5 cnpair c1 caddc cc0 a1i wa syl2anc jca wceq
+      syl cbvar cfv 0re 5pos ltneii necomi wi 5nn0 simp1 simp2 npaircl tccodene
+      0nn0 simp3 mpd tcmunval tcbvarval neeq12d mpbird ) ADEZBDEZCDEZFZABGHZCUA
+      UBZIJABKHZKHLMHZNCKHLMHZIZVCJNIZVIVJVCNJNJUCUDUEUFOVCJDEZVFDEZPZNDEZVBPZP
+      VJVIUGVCVMVOVCVKVLVKVCUHOVCUTVAVLUTVAVBUIZUTVAVBUJZABUKQRVCVNVBVNVCUMOUTV
+      AVBUNZRRVFCJNULTUOVCVDVGVEVHVCUTVAVDVGSVPVQABUPQVCVBVEVHSVRCUQTURUS $.
+  $}
+
+  ${
+    $( The code ` ( FVar `` A ) ` of a free variable is not the code ` (
+       BVar `` K ) ` of a bound variable.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tcfvarnebvar $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( FVar ` A ) =/= (
+        BVar ` K ) ) $=
+      ( cn0 wcel wa cfvar cfv cbvar wne c1 cnpair co caddc cc0 0re 0lt1 a1i jca
+      syl wceq ltneii necomi 1nn0 simpl 0nn0 simpr tccodene tcfvarval tcbvarval
+      wi mpd neeq12d mpbird ) ACDZBCDZEZAFGZBHGZIJAKLJMLZNBKLJMLZIZUPJNIZVAVBUP
+      NJNJOPUAUBQUPJCDZUNEZNCDZUOEZEVBVAUJUPVDVFUPVCUNVCUPUCQUNUOUDZRUPVEUOVEUP
+      UEQUNUOUFZRRABJNUGSUKUPUQUSURUTUPUNUQUSTVGAUHSUPUOURUTTVHBUISULUM $.
+  $}
+
+  ${
+    $( The code ` 0n ` of zero is not the code ` ( BVar `` K ) ` of a bound
+       variable.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tczeronebvar $p |- ( K e. NN0 -> 0n =/= ( BVar ` K ) ) $=
+      ( cn0 wcel czeron cbvar cfv wne c2 cc0 cnpair co c1 caddc 0re 2pos a1i wa
+      jca syl wceq ltneii necomi wi 2nn0 0nn0 id tccodene mpd tcbvarval neeq12d
+      df-zeron mpbird ) ABCZDAEFZGHIJKLMKZIAJKLMKZGZUMHIGZUQURUMIHIHNOUAUBPUMHB
+      CZIBCZQZUTUMQZQURUQUCUMVAVBUMUSUTUSUMUDPUTUMUEPZRUMUTUMVCUMUFZRRIAHIUGSUH
+      UMDUOUNUPDUOTUMUKPUMUMUNUPTVDAUISUJUL $.
+  $}
+
+  ${
+    $( The code ` 1n ` of one is not the code ` ( BVar `` K ) ` of a bound
+       variable.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tconenebvar $p |- ( K e. NN0 -> 1n =/= ( BVar ` K ) ) $=
+      ( cn0 wcel conen cbvar cfv wne c3 cc0 cnpair co c1 caddc 0re 3pos a1i jca
+      wa syl wceq ltneii necomi wi 3nn0 0nn0 tccodene df-onen tcbvarval neeq12d
+      id mpd mpbird ) ABCZDAEFZGHIJKLMKZIAJKLMKZGZUMHIGZUQURUMIHIHNOUAUBPUMHBCZ
+      IBCZRZUTUMRZRURUQUCUMVAVBUMUSUTUSUMUDPUTUMUEPZQUMUTUMVCUMUJZQQIAHIUFSUKUM
+      DUOUNUPDUOTUMUGPUMUMUNUPTVDAUHSUIUL $.
+  $}
+
   $c TLv $.
 
   $( Extend class notation with the constant ` TLv ` . $)

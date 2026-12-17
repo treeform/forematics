@@ -236341,6 +236341,697 @@ $)
       UAUUSUULCEUVIUVFUUTNOUBUUNUDUCUVITUULTUUNTUUSTUWLKMAUVFXLXMXN $.
   $}
 
+  ${
+    $d x B $.
+    $d x C $.
+    $d x D $.
+    $d x F $.
+    $d x G $.
+    $d x I $.
+    $d x J $.
+    $d x N $.
+    $d x Q $.
+    $d x U $.
+    $d x V $.
+    $d x X $.
+    $d x ph $.
+    fucinvi.q $e |- Q = ( C FuncCat D ) $.
+    fucinvi.b $e |- B = ( Base ` C ) $.
+    fucinvi.n $e |- N = ( C Nat D ) $.
+    fucinvi.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucinvi.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucinvi.i $e |- I = ( Inv ` Q ) $.
+    fucinvi.j $e |- J = ( Inv ` D ) $.
+    fucinvi.u $e |- ( ph -> U ( F I G ) V ) $.
+    fucinvi.x $e |- ( ph -> X e. B ) $.
+    $( The components of an isomorphism of functors are isomorphisms, with
+       the components of the inverse as inverses.  This is
+       CategoryTheory.Iso.app in Mathlib.CategoryTheory.NatIso, a construction.
+       One direction of ~ fucinv .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucinvi $p |- ( ph -> ( U ` X ) ( ( ( 1st ` F ) ` X ) J ( ( 1st ` G ) `
+        X ) ) ( V ` X ) ) $=
+      ( vx cv cfv c1st co wbr wceq fveq2 oveq12d breq123d wcel w3a fucinv mpbid
+      wral simp3d rspcdva ) AUCUDZFUEZUTLUEZUTGUFUEZUEZUTHUFUEZUEZJUGZUHZMFUEZM
+      LUEZMVCUEZMVEUEZJUGZUHUCBMUTMUIZVAVIVBVJVGVMUTMFUJVNVDVKVFVLJUTMVCUJUTMVE
+      UJUKUTMLUJULAFGHKUGUMZLHGKUGUMZVHUCBUQZAFLGHIUGUHVOVPVQUNUAAUCBCDEFGHIJKL
+      NOPQRSTUOUPURUBUS $.
+  $}
+
+  ${
+    fucinvcoid1.q $e |- Q = ( C FuncCat D ) $.
+    fucinvcoid1.b $e |- B = ( Base ` C ) $.
+    fucinvcoid1.n $e |- N = ( C Nat D ) $.
+    fucinvcoid1.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucinvcoid1.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucinvcoid1.i $e |- I = ( Inv ` Q ) $.
+    fucinvcoid1.j $e |- J = ( Inv ` D ) $.
+    fucinvcoid1.o $e |- .x. = ( comp ` D ) $.
+    fucinvcoid1.1 $e |- .1. = ( Id ` D ) $.
+    fucinvcoid1.u $e |- ( ph -> U ( F I G ) V ) $.
+    fucinvcoid1.x $e |- ( ph -> X e. B ) $.
+    $( A component of an isomorphism of functors followed by the
+       corresponding component of its inverse is an identity morphism.  Ported
+       from theorem "CategoryTheory.Iso.hom__inv__id__app" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucinvcoid1 $p |- ( ph -> ( ( V ` X ) ( <. ( ( 1st ` F ) ` X ) , ( (
+        1st ` G ) ` X ) >. .x. ( ( 1st ` F ) ` X ) ) ( U ` X ) ) = ( .1. ` ( (
+        1st ` F ) ` X ) ) ) $=
+      ( cfv c1st chom co wcel cop wceq csect wbr w3a wa fucinvi eqid ccat cfunc
+      cbs funcrcl syl simprd c2nd wrel relfunc 1st2ndbr sylancr ffvelcdmd isinv
+      funcf1 mpbid simpld issect simp3d ) AOGUGZOIUHUGZUGZOJUHUGZUGZDUIUGZUJUKZ
+      ONUGZWBVTWCUJUKZWEVRVTWBULVTFUJUJVTHUGUMZAVRWEVTWBDUNUGZUJUOZWDWFWGUPAWIW
+      EVRWBVTWHUJUOZAVRWEVTWBLUJUOWIWJUQABCDEGIJKLMNOPQRSTUAUBUEUFURADVBUGZDWHV
+      RWELVTWBWKUSZUBACUTUKZDUTUKZAICDVAUJZUKZWMWNUQSCDIVCVDVEZABWKOVSABWKCDVSI
+      VFUGZQWLAWOVGZWPVSWRWOUOCDVHZSIWOVIVJVMUFVKZABWKOWAABWKCDWAJVFUGZQWLAWSJW
+      OUKWAXBWOUOWTTJWOVIVJVMUFVKZWHUSZVLVNVOAWKDWHFHVRWEWCVTWBWLWCUSUCUDXDWQXA
+      XCVPVNVQ $.
+  $}
+
+  ${
+    fucinvcoid2.q $e |- Q = ( C FuncCat D ) $.
+    fucinvcoid2.b $e |- B = ( Base ` C ) $.
+    fucinvcoid2.n $e |- N = ( C Nat D ) $.
+    fucinvcoid2.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucinvcoid2.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucinvcoid2.i $e |- I = ( Inv ` Q ) $.
+    fucinvcoid2.j $e |- J = ( Inv ` D ) $.
+    fucinvcoid2.o $e |- .x. = ( comp ` D ) $.
+    fucinvcoid2.1 $e |- .1. = ( Id ` D ) $.
+    fucinvcoid2.u $e |- ( ph -> U ( F I G ) V ) $.
+    fucinvcoid2.x $e |- ( ph -> X e. B ) $.
+    $( A component of the inverse of an isomorphism of functors followed by
+       the corresponding component of the isomorphism is an identity morphism.
+       Ported from theorem "CategoryTheory.Iso.inv__hom__id__app" in Lean's
+       Mathlib (Mathlib.CategoryTheory.NatIso).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucinvcoid2 $p |- ( ph -> ( ( U ` X ) ( <. ( ( 1st ` G ) ` X ) , ( (
+        1st ` F ) ` X ) >. .x. ( ( 1st ` G ) ` X ) ) ( V ` X ) ) = ( .1. ` ( (
+        1st ` G ) ` X ) ) ) $=
+      ( cfv c1st chom co wcel cop wceq csect wbr w3a wa fucinvi eqid ccat cfunc
+      cbs funcrcl syl simprd c2nd wrel relfunc 1st2ndbr sylancr ffvelcdmd isinv
+      funcf1 mpbid issect simp3d ) AONUGZOJUHUGZUGZOIUHUGZUGZDUIUGZUJUKZOGUGZWA
+      VSWBUJUKZWDVQVSWAULVSFUJUJVSHUGUMZAVQWDVSWADUNUGZUJUOZWCWEWFUPAWDVQWAVSWG
+      UJUOZWHAWDVQWAVSLUJUOWIWHUQABCDEGIJKLMNOPQRSTUAUBUEUFURADVBUGZDWGWDVQLWAV
+      SWJUSZUBACUTUKZDUTUKZAICDVAUJZUKZWLWMUQSCDIVCVDVEZABWJOVTABWJCDVTIVFUGZQW
+      KAWNVGZWOVTWQWNUOCDVHZSIWNVIVJVMUFVKZABWJOVRABWJCDVRJVFUGZQWKAWRJWNUKVRXA
+      WNUOWSTJWNVIVJVMUFVKZWGUSZVLVNVEAWJDWGFHVQWDWBVSWAWKWBUSUCUDXCWPXBWTVOVNV
+      P $.
+  $}
+
+  ${
+    $d x B $.
+    $d x C $.
+    $d x D $.
+    $d x F $.
+    $d x G $.
+    $d x H $.
+    $d x I $.
+    $d x J $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d x U $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x .x. $.
+    $d x ph $.
+    fucinvnati1.q $e |- Q = ( C FuncCat D ) $.
+    fucinvnati1.b $e |- B = ( Base ` C ) $.
+    fucinvnati1.n $e |- N = ( C Nat D ) $.
+    fucinvnati1.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucinvnati1.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucinvnati1.i $e |- I = ( Inv ` Q ) $.
+    fucinvnati1.j $e |- J = ( Inv ` D ) $.
+    fucinvnati1.h $e |- H = ( Hom ` C ) $.
+    fucinvnati1.o $e |- .x. = ( comp ` D ) $.
+    fucinvnati1.u $e |- ( ph -> U ( F I G ) V ) $.
+    fucinvnati1.x $e |- ( ph -> X e. B ) $.
+    fucinvnati1.y $e |- ( ph -> Y e. B ) $.
+    fucinvnati1.r $e |- ( ph -> R e. ( X H Y ) ) $.
+    $( Naturality property of an isomorphism of functors, with the inverse
+       component on the right.  Compare ~ nati .  Ported from theorem
+       "CategoryTheory.NatIso.naturality__1" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucinvnati1 $p |- ( ph -> ( ( ( U ` Y ) ( <. ( ( 1st ` F ) ` X ) , ( (
+        1st ` F ) ` Y ) >. .x. ( ( 1st ` G ) ` Y ) ) ( ( X ( 2nd ` F ) Y ) ` R
+        ) ) ( <. ( ( 1st ` G ) ` X ) , ( ( 1st ` F ) ` X ) >. .x. ( ( 1st ` G )
+        ` Y ) ) ( V ` X ) ) = ( ( X ( 2nd ` G ) Y ) ` R ) ) $=
+      ( vx cfv c2nd co c1st cop ccid wcel cv wral fucinv mpbid simp1d nat1st2nd
+      wbr w3a nati oveq1d cbs chom eqid ccat wa funcrcl syl simprd wrel relfunc
+      cfunc 1st2ndbr sylancr funcf1 ffvelcdmd simp2d natcl funcf2 catass oveq2d
+      eqtrd fucinvcoid2 catrid ) AQHULFPQIUMULZUNULPIUOULZULZQWMULUPQJUOULZULZG
+      UNUNZPOULZPWOULZWNUPZWPGUNZUNZFPQJUMULZUNZULZWSDUQULZULZWSWSUPWPGUNZUNZXE
+      AXBXEPHULZWRWTWSGUNUNZXHUNZXIAXBXEXJWNWSUPWPGUNUNZWRXAUNXLAWQXMWRXAAHBCDF
+      GWMWLKWOXCNPQTAHCDIJNTAHIJNUNURZOJINUNURZUKUSZHULXPOULXPWMULXPWOULMUNVEUK
+      BUTZAHOIJLUNVEXNXOXQVFUGAUKBCDEHIJLMNORSTUAUBUCUDVAVBZVCVDZSUEUFUHUIUJVGV
+      HADVIULZDGWRXJDVJULZXEWPWSWNWSXTVKZYAVKZUFACVLURZDVLURZAICDVSUNZURZYDYEVM
+      UACDIVNVOVPZABXTPWOABXTCDWOXCSYBAYFVQZJYFURWOXCYFVECDVRZUBJYFVTWAZWBZUHWC
+      ZABXTPWMABXTCDWMWLSYBAYIYGWMWLYFVEYJUAIYFVTWAWBUHWCYMAOBCDWOXCYAWMWLNPTAO
+      CDJINTAXNXOXQXRWDVDSYCUHWEAHBCDWMWLYAWOXCNPTXSSYCUHWEABXTQWOYLUIWCZAPQKUN
+      WSWPYAUNFXDABCDWOXCKYAPQSUEYCYKUHUIWFUJWCZWGWIAXKXGXEXHABCDEGHXFIJLMNOPRS
+      TUAUBUCUDUFXFVKZUGUHWJWHWIAXTDGXFXEYAWSWPYBYCYPYHYMUFYNYOWKWI $.
+  $}
+
+  ${
+    fucinvnati2.q $e |- Q = ( C FuncCat D ) $.
+    fucinvnati2.b $e |- B = ( Base ` C ) $.
+    fucinvnati2.n $e |- N = ( C Nat D ) $.
+    fucinvnati2.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucinvnati2.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucinvnati2.i $e |- I = ( Inv ` Q ) $.
+    fucinvnati2.j $e |- J = ( Inv ` D ) $.
+    fucinvnati2.h $e |- H = ( Hom ` C ) $.
+    fucinvnati2.o $e |- .x. = ( comp ` D ) $.
+    fucinvnati2.u $e |- ( ph -> U ( F I G ) V ) $.
+    fucinvnati2.x $e |- ( ph -> X e. B ) $.
+    fucinvnati2.y $e |- ( ph -> Y e. B ) $.
+    fucinvnati2.r $e |- ( ph -> R e. ( X H Y ) ) $.
+    $( Naturality property of an isomorphism of functors, with the inverse
+       component on the left.  Compare ~ nati .  Ported from theorem
+       "CategoryTheory.NatIso.naturality__2" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucinvnati2 $p |- ( ph -> ( ( ( V ` Y ) ( <. ( ( 1st ` G ) ` X ) , ( (
+        1st ` G ) ` Y ) >. .x. ( ( 1st ` F ) ` Y ) ) ( ( X ( 2nd ` G ) Y ) ` R
+        ) ) ( <. ( ( 1st ` F ) ` X ) , ( ( 1st ` G ) ` X ) >. .x. ( ( 1st ` F )
+        ` Y ) ) ( U ` X ) ) = ( ( X ( 2nd ` F ) Y ) ` R ) ) $=
+      ( co wbr cbs cfv eqid ccat wcel cfunc wa funcrcl syl simpld simprd fuccat
+      fucbas eleqtrdi invsym mpbid fucinvnati1 ) ABCDEFGOJIKLMNHPQRSTUBUAUCUDUE
+      UFAHOIJLUKULOHJILUKULUGAEUMUNZEHOLIJVJUOUCACDERACUPUQZDUPUQZAICDURUKZUQVK
+      VLUSUACDIUTVAZVBAVKVLVNVCVDAIVMVJUACDERVEZVFAJVMVJUBVOVFVGVHUHUIUJVI $.
+  $}
+
+  ${
+    natisonati1.n $e |- N = ( C Nat D ) $.
+    natisonati1.a $e |- ( ph -> A e. ( <. F , G >. N <. K , L >. ) ) $.
+    natisonati1.b $e |- B = ( Base ` C ) $.
+    natisonati1.h $e |- H = ( Hom ` C ) $.
+    natisonati1.j $e |- J = ( Hom ` D ) $.
+    natisonati1.o $e |- .x. = ( comp ` D ) $.
+    natisonati1.i $e |- I = ( Iso ` D ) $.
+    natisonati1.m $e |- M = ( Inv ` D ) $.
+    natisonati1.x $e |- ( ph -> X e. B ) $.
+    natisonati1.y $e |- ( ph -> Y e. B ) $.
+    natisonati1.r $e |- ( ph -> R e. ( X H Y ) ) $.
+    natisonati1.s $e |- ( ph -> ( A ` X ) e. ( ( F ` X ) I ( K ` X ) ) ) $.
+    $( Naturality property of a natural transformation whose component at `
+       X ` is an isomorphism, with the inverse of that component on the right.
+       Compare ~ nati .  Ported from theorem
+       "CategoryTheory.NatIso.naturality__1'" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    natisonati1 $p |- ( ph -> ( ( ( A ` Y ) ( <. ( F ` X ) , ( F ` Y ) >.
+        .x. ( K ` Y ) ) ( ( X G Y ) ` R ) ) ( <. ( K ` X ) , ( F ` X ) >. .x. (
+        K ` Y ) ) ( ( ( F ` X ) M ( K ` X ) ) ` ( A ` X ) ) ) = ( ( X L Y ) ` R
+        ) ) $=
+      ( cfv co cop ccid nati oveq1d cbs eqid ccat wcel cfunc natrcl syl funcrcl
+      simpld simprd wbr df-br sylibr funcf1 ffvelcdmd isohom invisoinvr inviso2
+      wa sseldd natcl funcf2 catass eqtrd cco oveqi isocoinvid oveq2d catrid )
+      ARBUKFQRIULUKQHUKZRHUKUMRMUKZGULULZQBUKZWFQMUKZOULUKZWJWFUMZWGGULZULZFQRN
+      ULZUKZWJEUNUKZUKZWJWJUMWGGULZULZWPAWNWPWIWKWLWJGULZULZWSULZWTAWNWPWIWFWJU
+      MWGGULULZWKWMULXCAWHXDWKWMABCDEFGHIJMNPQRSTUAUBUDUGUHUIUOUPAEUQUKZEGWKWIL
+      WPWGWJWFWJXEURZUCUDADUSUTZEUSUTZAHIUMZDEVAULZUTZXGXHVOAXKMNUMZXJUTZABXIXL
+      PULUTXKXMVOTBDEXIXLPSVBVCZVEZDEXIVDVCVFZACXEQMACXEDEMNUAXFAXMMNXJVGAXKXMX
+      NVFMNXJVHVIZVJZUGVKZACXEQHACXEDEHIUAXFAXKHIXJVGXOHIXJVHVIVJUGVKZXSAWJWFKU
+      LWJWFLULWKAXEELKWJWFXFUCUEXPXSXTVLAXEEWIWKKOWFWJXFUFXPXTXSUEAXEEWIKOWFWJX
+      FUEUFXPXTXSUJVMVNVPABCDEHILMNPQSTUAUCUGVQACXERMXRUHVKZAQRJULWJWGLULFWOACD
+      EMNJLQRUAUBUCXQUGUHVRUIVKZVSVTAXBWRWPWSAXEEWQWIKOWFWJXAXFUEUFXPXTXSUJWQUR
+      ZGEWAUKWLWJUDWBWCWDVTAXEEGWQWPLWJWGXFUCYCXPXSUDYAYBWEVT $.
+  $}
+
+  ${
+    natisonati2.n $e |- N = ( C Nat D ) $.
+    natisonati2.a $e |- ( ph -> A e. ( <. F , G >. N <. K , L >. ) ) $.
+    natisonati2.b $e |- B = ( Base ` C ) $.
+    natisonati2.h $e |- H = ( Hom ` C ) $.
+    natisonati2.j $e |- J = ( Hom ` D ) $.
+    natisonati2.o $e |- .x. = ( comp ` D ) $.
+    natisonati2.i $e |- I = ( Iso ` D ) $.
+    natisonati2.m $e |- M = ( Inv ` D ) $.
+    natisonati2.x $e |- ( ph -> X e. B ) $.
+    natisonati2.y $e |- ( ph -> Y e. B ) $.
+    natisonati2.r $e |- ( ph -> R e. ( X H Y ) ) $.
+    natisonati2.t $e |- ( ph -> ( A ` Y ) e. ( ( F ` Y ) I ( K ` Y ) ) ) $.
+    $( Naturality property of a natural transformation whose component at `
+       Y ` is an isomorphism, with the inverse of that component on the left.
+       Compare ~ nati .  Ported from theorem
+       "CategoryTheory.NatIso.naturality__2'" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    natisonati2 $p |- ( ph -> ( ( ( ( ( F ` Y ) M ( K ` Y ) ) ` ( A ` Y ) )
+        ( <. ( K ` X ) , ( K ` Y ) >. .x. ( F ` Y ) ) ( ( X L Y ) ` R ) ) ( <.
+        ( F ` X ) , ( K ` X ) >. .x. ( F ` Y ) ) ( A ` X ) ) = ( ( X G Y ) ` R
+        ) ) $=
+      ( cfv co cop ccid cbs eqid ccat cfunc wa natrcl syl simpld funcrcl simprd
+      wcel df-br sylibr funcf1 ffvelcdmd natcl funcf2 isohom invisoinvr inviso2
+      wbr sseldd catass nati eqcomd oveq2d eqtrd eqtr4d oveqi invcoisoid oveq1d
+      cco catlid ) ARBUKZRHUKZRMUKZOULUKZFQRNULZUKZQMUKZWJUMWIGULULQBUKZQHUKZWN
+      UMZWIGULULZWIEUNUKZUKZFQRIULZUKZWPWIUMZWIGULZULZXBAWRWKWHWIWJUMZWIGULZULZ
+      XBXDULZXEAWRWKWHXBXCWJGULULZWPWJUMWIGULZULZXIAWRWKWMWOWQWJGULULZXKULXLAEU
+      OUKZEGWOWMLWKWIWPWNWJXNUPZUCUDADUQVEZEUQVEZAHIUMZDEURULZVEZXPXQUSAXTMNUMZ
+      XSVEZABXRYAPULVEXTYBUSTBDEXRYAPSUTVAZVBZDEXRVCVAVDZACXNQHACXNDEHIUAXOAXTH
+      IXSVOYDHIXSVFVGZVHZUGVIZACXNQMACXNDEMNUAXOAYBMNXSVOAXTYBYCVDMNXSVFVGZVHZU
+      GVIACXNRMYJUHVIZABCDEHILMNPQSTUAUCUGVJAQRJULZWNWJLULFWLACDEMNJLQRUAUBUCYI
+      UGUHVKUIVIACXNRHYGUHVIZAWJWIKULWJWILULWKAXNELKWJWIXOUCUEYEYKYMVLAXNEWHWKK
+      OWIWJXOUFYEYMYKUEAXNEWHKOWIWJXOUEUFYEYMYKUJVMVNVPZVQAXMXJWKXKAXJXMABCDEFG
+      HIJMNPQRSTUAUBUDUGUHUIVRVSVTWAAXNEGXBWHLWKWIWPWIWJXOUCUDYEYHYMYKAYLWPWILU
+      LFXAACDEHIJLQRUAUBUCYFUGUHVKUIVIZABCDEHILMNPRSTUAUCUHVJYMYNVQWBAXHWTXBXDA
+      XNEWSWHKOWIWJXGXOUEUFYEYMYKUJWSUPZGEWFUKXFWIUDWCWDWEWAAXNEGWSXBLWPWIXOUCY
+      PYEYHUDYMYOWGWA $.
+  $}
+
+  ${
+    natinv.n $e |- N = ( C Nat D ) $.
+    natinv.a $e |- ( ph -> A e. ( <. F , G >. N <. K , L >. ) ) $.
+    natinv.b $e |- B = ( Base ` C ) $.
+    natinv.h $e |- H = ( Hom ` C ) $.
+    natinv.j $e |- J = ( Hom ` D ) $.
+    natinv.o $e |- .x. = ( comp ` D ) $.
+    natinv.i $e |- I = ( Iso ` D ) $.
+    natinv.m $e |- M = ( Inv ` D ) $.
+    natinv.x $e |- ( ph -> X e. B ) $.
+    natinv.y $e |- ( ph -> Y e. B ) $.
+    natinv.r $e |- ( ph -> R e. ( X H Y ) ) $.
+    natinv.s $e |- ( ph -> ( A ` X ) e. ( ( F ` X ) I ( K ` X ) ) ) $.
+    natinv.t $e |- ( ph -> ( A ` Y ) e. ( ( F ` Y ) I ( K ` Y ) ) ) $.
+    $( Naturality property of a natural transformation whose components at `
+       X ` and ` Y ` are isomorphisms, written with the inverses of those
+       components.  Compare ~ nati .  Ported from theorem
+       "CategoryTheory.NatTrans.naturality__inv" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.Category).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    natinv $p |- ( ph -> ( ( ( X G Y ) ` R ) ( <. ( K ` X ) , ( F ` X ) >.
+        .x. ( F ` Y ) ) ( ( ( F ` X ) M ( K ` X ) ) ` ( A ` X ) ) ) = ( ( ( ( F
+        ` Y ) M ( K ` Y ) ) ` ( A ` Y ) ) ( <. ( K ` X ) , ( K ` Y ) >. .x. ( F
+        ` Y ) ) ( ( X L Y ) ` R ) ) ) $=
+      ( cfv co cop wceq natisonati1 cbs eqid ccat wcel cfunc natrcl syl funcrcl
+      simpld simprd wbr df-br sylibr funcf1 ffvelcdmd isohom invisoinvr inviso2
+      wa sseldd funcf2 natcl catass eqtr3d catcocl isocoinveq mpbird eqcomd ) A
+      RBULZRHULZRMULZOUMULFQRNUMZULZQMULZWGUNWFGUMUMZFQRIUMZULZQBULZQHULZWJOUMU
+      LZWJWOUNZWFGUMUMZAWKWRUOWIWEWRWJWFUNWGGUMUMZUOAWEWMWOWFUNWGGUMUMWPWQWGGUM
+      UMWIWSABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIUJUPAEUQULZEGWPWMLWEWGWJWOWFW
+      TURZUCUDADUSUTZEUSUTZAHIUNZDEVAUMZUTZXBXCVOAXFMNUNZXEUTZABXDXGPUMUTXFXHVO
+      TBDEXDXGPSVBVCZVEZDEXDVDVCVFZACWTQMACWTDEMNUAXAAXHMNXEVGAXFXHXIVFMNXEVHVI
+      ZVJZUGVKZACWTQHACWTDEHIUAXAAXFHIXEVGXJHIXEVHVIZVJZUGVKZACWTRHXPUHVKZAWJWO
+      KUMWJWOLUMWPAWTELKWJWOXAUCUEXKXNXQVLAWTEWNWPKOWOWJXAUFXKXQXNUEAWTEWNKOWOW
+      JXAUEUFXKXQXNUJVMVNVPZAQRJUMZWOWFLUMFWLACDEHIJLQRUAUBUCXOUGUHVQUIVKZACWTR
+      MXMUHVKZABCDEHILMNPRSTUAUCUHVRVSVTAWTEGWEWILKWROWFWGWJXAUCUDUEUFXKXRYBXNU
+      KAXTWJWGLUMFWHACDEMNJLQRUAUBUCXLUGUHVQUIVKAWTEGWPWMLWJWOWFXAUCUDXKXNXQXRX
+      SYAWAWBWCWD $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x D $.
+    $d x F $.
+    $d x G $.
+    $d x H $.
+    $d x I $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x N $.
+    $d x Q $.
+    $d x X $.
+    $d x Z $.
+    $d x .x. $.
+    $d x ph $.
+    fucisorcan.q $e |- Q = ( C FuncCat D ) $.
+    fucisorcan.b $e |- B = ( Base ` C ) $.
+    fucisorcan.n $e |- N = ( C Nat D ) $.
+    fucisorcan.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucisorcan.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucisorcan.i $e |- I = ( Iso ` Q ) $.
+    fucisorcan.j $e |- J = ( Iso ` D ) $.
+    fucisorcan.h $e |- H = ( Hom ` D ) $.
+    fucisorcan.o $e |- .x. = ( comp ` D ) $.
+    fucisorcan.a $e |- ( ph -> A e. ( F I G ) ) $.
+    fucisorcan.x $e |- ( ph -> X e. B ) $.
+    fucisorcan.z $e |- ( ph -> Z e. ( Base ` D ) ) $.
+    fucisorcan.k $e |- ( ph -> K e. ( ( ( 1st ` G ) ` X ) H Z ) ) $.
+    fucisorcan.l $e |- ( ph -> L e. ( ( ( 1st ` G ) ` X ) H Z ) ) $.
+    $( A component of an isomorphism of functors can be cancelled on the
+       right.  Compare ~ isorcan .  Ported from theorem
+       "CategoryTheory.NatIso.cancel__natIso__hom__left" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucisorcan $p |- ( ph -> ( ( K ( <. ( ( 1st ` F ) ` X ) , ( ( 1st ` G )
+        ` X ) >. .x. Z ) ( A ` X ) ) = ( L ( <. ( ( 1st ` F ) ` X ) , ( ( 1st `
+        G ) ` X ) >. .x. Z ) ( A ` X ) ) <-> K = L ) ) $=
+      ( vx cbs cfv c1st eqid ccat wcel cfunc co wa funcrcl syl simprd c2nd wrel
+      relfunc 1st2ndbr sylancr funcf1 ffvelcdmd wceq fveq2 oveq12d eleq12d wral
+      wbr cv fuciso mpbid rspcdva isorcan ) AEUMUNZEGPBUNZMJLNPHUOUNZUNZPIUOUNZ
+      UNZQWCUPZUEUFUDADUQURZEUQURZAHDEUSUTZURZWJWKVAUADEHVBVCVDACWCPWEACWCDEWEH
+      VEUNZSWIAWLVFZWMWEWNWLVQDEVGZUAHWLVHVIVJUHVKACWCPWGACWCDEWGIVEUNZSWIAWOIW
+      LURWGWQWLVQWPUBIWLVHVIVJUHVKUIAULVRZBUNZWRWEUNZWRWGUNZLUTZURZWDWFWHLUTZUR
+      ULCPWRPVLZWSWDXBXDWRPBVMXEWTWFXAWHLWRPWEVMWRPWGVMVNVOABHIOUTURZXCULCVPZAB
+      HIKUTURXFXGVAUGAULBCDEFHIKLORSTUAUBUCUDVSVTVDUHWAUJUKWB $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x D $.
+    $d x F $.
+    $d x G $.
+    $d x H $.
+    $d x I $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x N $.
+    $d x Q $.
+    $d x X $.
+    $d x Z $.
+    $d x .x. $.
+    $d x ph $.
+    fucisolcan.q $e |- Q = ( C FuncCat D ) $.
+    fucisolcan.b $e |- B = ( Base ` C ) $.
+    fucisolcan.n $e |- N = ( C Nat D ) $.
+    fucisolcan.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucisolcan.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucisolcan.i $e |- I = ( Iso ` Q ) $.
+    fucisolcan.j $e |- J = ( Iso ` D ) $.
+    fucisolcan.h $e |- H = ( Hom ` D ) $.
+    fucisolcan.o $e |- .x. = ( comp ` D ) $.
+    fucisolcan.a $e |- ( ph -> A e. ( F I G ) ) $.
+    fucisolcan.x $e |- ( ph -> X e. B ) $.
+    fucisolcan.z $e |- ( ph -> Z e. ( Base ` D ) ) $.
+    fucisolcan.k $e |- ( ph -> K e. ( Z H ( ( 1st ` F ) ` X ) ) ) $.
+    fucisolcan.l $e |- ( ph -> L e. ( Z H ( ( 1st ` F ) ` X ) ) ) $.
+    $( A component of an isomorphism of functors can be cancelled on the
+       left.  Compare ~ isolcan .  Ported from theorem
+       "CategoryTheory.NatIso.cancel__natIso__hom__right" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucisolcan $p |- ( ph -> ( ( ( A ` X ) ( <. Z , ( ( 1st ` F ) ` X ) >.
+        .x. ( ( 1st ` G ) ` X ) ) K ) = ( ( A ` X ) ( <. Z , ( ( 1st ` F ) ` X
+        ) >. .x. ( ( 1st ` G ) ` X ) ) L ) <-> K = L ) ) $=
+      ( vx cbs cfv c1st eqid ccat wcel cfunc co wa funcrcl syl simprd c2nd wrel
+      relfunc 1st2ndbr sylancr funcf1 ffvelcdmd wceq fveq2 oveq12d eleq12d wral
+      wbr cv fuciso mpbid rspcdva isolcan ) AEUMUNZEGMPBUNZJLNQPHUOUNZUNZPIUOUN
+      ZUNZWCUPZUEUFUDADUQURZEUQURZAHDEUSUTZURZWJWKVAUADEHVBVCVDUIACWCPWEACWCDEW
+      EHVEUNZSWIAWLVFZWMWEWNWLVQDEVGZUAHWLVHVIVJUHVKACWCPWGACWCDEWGIVEUNZSWIAWO
+      IWLURWGWQWLVQWPUBIWLVHVIVJUHVKUJUKAULVRZBUNZWRWEUNZWRWGUNZLUTZURZWDWFWHLU
+      TZURULCPWRPVLZWSWDXBXDWRPBVMXEWTWFXAWHLWRPWEVMWRPWGVMVNVOABHIOUTURZXCULCV
+      PZABHIKUTURXFXGVAUGAULBCDEFHIKLORSTUAUBUCUDVSVTVDUHWAWB $.
+  $}
+
+  ${
+    fucinvfv.q $e |- Q = ( C FuncCat D ) $.
+    fucinvfv.b $e |- B = ( Base ` C ) $.
+    fucinvfv.n $e |- N = ( C Nat D ) $.
+    fucinvfv.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucinvfv.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucinvfv.i $e |- I = ( Iso ` Q ) $.
+    fucinvfv.j $e |- J = ( Inv ` D ) $.
+    fucinvfv.k $e |- K = ( Inv ` Q ) $.
+    fucinvfv.a $e |- ( ph -> A e. ( F I G ) ) $.
+    fucinvfv.x $e |- ( ph -> X e. B ) $.
+    $( A component of the inverse of an isomorphism of functors is the
+       inverse of the corresponding component.  Compare ~ fucinv .  Ported from
+       theorem "CategoryTheory.NatIso.isIso__inv__app" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucinvfv $p |- ( ph -> ( ( ( F K G ) ` A ) ` X ) = ( ( ( ( 1st ` F ) `
+        X ) J ( ( 1st ` G ) ` X ) ) ` ( A ` X ) ) ) $=
+      ( cfv c1st wfun wbr wceq cbs eqid ccat wcel cfunc funcrcl syl simprd c2nd
+      co wa wrel relfunc 1st2ndbr sylancr funcf1 ffvelcdmd invfun simpld fuccat
+      fucbas eleqtrdi invisoinvr fucinvi funbrfv sylc eqcomd ) AMBUDZMGUEUDZUDZ
+      MHUEUDZUDZJURZUDZMBGHKURUDZUDZAWAUFVPWDWAUGWBWDUHAEUIUDZEJVRVTWEUJZTADUKU
+      LZEUKULZAGDEUMURZULZWGWHUSQDEGUNUOZUPZACWEMVQACWEDEVQGUQUDZOWFAWIUTZWJVQW
+      MWIUGDEVAZQGWIVBVCVDUCVEACWEMVSACWEDEVSHUQUDZOWFAWNHWIULVSWPWIUGWORHWIVBV
+      CVDUCVEVFACDEFBGHKJLWCMNOPQRUATAFUIUDZFBIKGHWQUJSUAADEFNAWGWHWKVGWLVHAGWI
+      WQQDEFNVIZVJAHWIWQRWRVJUBVKUCVLVPWDWAVMVNVO $.
+  $}
+
+  ${
+    natiiso1.n $e |- N = ( C Nat D ) $.
+    natiiso1.a $e |- ( ph -> A e. ( <. F , G >. N <. K , L >. ) ) $.
+    natiiso1.b $e |- B = ( Base ` C ) $.
+    natiiso1.h $e |- H = ( Hom ` C ) $.
+    natiiso1.j $e |- J = ( Hom ` D ) $.
+    natiiso1.o $e |- .x. = ( comp ` D ) $.
+    natiiso1.i $e |- I = ( Iso ` C ) $.
+    natiiso1.m $e |- M = ( Inv ` C ) $.
+    natiiso1.x $e |- ( ph -> X e. B ) $.
+    natiiso1.y $e |- ( ph -> Y e. B ) $.
+    natiiso1.r $e |- ( ph -> R e. ( X I Y ) ) $.
+    $( Naturality property of a natural transformation with respect to an
+       isomorphism ` R ` and its inverse.  Compare ~ nati .  Ported from
+       theorem "CategoryTheory.NatTrans.naturality__1" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    natiiso1 $p |- ( ph -> ( ( ( ( X L Y ) ` R ) ( <. ( F ` X ) , ( K ` X )
+        >. .x. ( K ` Y ) ) ( A ` X ) ) ( <. ( F ` Y ) , ( F ` X ) >. .x. ( K `
+        Y ) ) ( ( Y G X ) ` ( ( X M Y ) ` R ) ) ) = ( A ` Y ) ) $=
+      ( co cfv cop ccid ccat wcel cfunc natrcl syl simpld funcrcl isohom sseldd
+      wa nati eqcomd oveq1d cbs simprd wbr df-br sylibr funcf1 ffvelcdmd funcf2
+      invisoinvr inviso2 natcl catass eqtrd cco funcco isocoinvid fveq2d eqtr3d
+      eqid funcid oveq2d catrid ) AFQRNUJUKQBUKQHUKZQMUKULRMUKZGUJUJZFQROUJUKZR
+      QIUJZUKZRHUKZWIULZWJGUJZUJZRBUKZWOEUMUKZUKZWOWOULWJGUJZUJZWSAWRWSFQRIUJZU
+      KZWNWPWOGUJUJZXBUJZXCAWRWSXEWIWOULWJGUJUJZWNWQUJXGAWKXHWNWQAXHWKABCDEFGHI
+      JMNPQRSTUAUBUDUGUHAQRKUJQRJUJZFACDJKQRUAUBUEADUNUOZEUNUOZAHIULZDEUPUJZUOZ
+      XJXKVCAXNMNULZXMUOZABXLXOPUJUOXNXPVCTBDEXLXOPSUQURZUSZDEXLUTURZUSZUGUHVAU
+      IVBZVDVEVFAEVGUKZEGWNXELWSWJWOWIWOYBWEZUCUDAXJXKXSVHZACYBRHACYBDEHIUAYCAX
+      NHIXMVIXRHIXMVJVKZVLZUHVMZACYBQHYFUGVMYGARQJUJZWOWILUJWLWMACDEHIJLRQUAUBU
+      CYEUHUGVNARQKUJYHWLACDJKRQUAUBUEXTUHUGVAACDFWLKOQRUAUFXTUGUHUEACDFKOQRUAU
+      EUFXTUGUHUIVOVPVBZVMAXIWIWOLUJFXDACDEHIJLQRUAUBUCYEUGUHVNYAVMACYBRMACYBDE
+      MNUAYCAXPMNXMVIAXNXPXQVHMNXMVJVKVLUHVMZABCDEHILMNPRSTUAUCUHVQZVRVSAXFXAWS
+      XBAXFRDUMUKZUKZRRIUJZUKZXAAFWLRQULRDVTUKZUJZUJZYNUKXFYOACDYPEHIJWLFGRQRUA
+      UBYPWEUDYEUHUGUHYIYAWAAYRYMYNACDYLFKOQRYQUAUEUFXTUGUHUIYLWEZYQWEWBWCWDACD
+      YLEHIWTRUAYSWTWEZYEUHWFVSWGVSAYBEGWTWSLWOWJYCUCYTYDYGUDYJYKWHVS $.
+  $}
+
+  ${
+    natiiso2.n $e |- N = ( C Nat D ) $.
+    natiiso2.a $e |- ( ph -> A e. ( <. F , G >. N <. K , L >. ) ) $.
+    natiiso2.b $e |- B = ( Base ` C ) $.
+    natiiso2.h $e |- H = ( Hom ` C ) $.
+    natiiso2.j $e |- J = ( Hom ` D ) $.
+    natiiso2.o $e |- .x. = ( comp ` D ) $.
+    natiiso2.i $e |- I = ( Iso ` C ) $.
+    natiiso2.m $e |- M = ( Inv ` C ) $.
+    natiiso2.x $e |- ( ph -> X e. B ) $.
+    natiiso2.y $e |- ( ph -> Y e. B ) $.
+    natiiso2.r $e |- ( ph -> R e. ( X I Y ) ) $.
+    $( Naturality property of a natural transformation with respect to an
+       isomorphism ` R ` and its inverse.  Compare ~ nati .  Ported from
+       theorem "CategoryTheory.NatTrans.naturality__2" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    natiiso2 $p |- ( ph -> ( ( ( ( Y L X ) ` ( ( X M Y ) ` R ) ) ( <. ( F `
+        Y ) , ( K ` Y ) >. .x. ( K ` X ) ) ( A ` Y ) ) ( <. ( F ` X ) , ( F ` Y
+        ) >. .x. ( K ` X ) ) ( ( X G Y ) ` R ) ) = ( A ` X ) ) $=
+      ( co cfv cop ccat cfunc wa natrcl syl simpld funcrcl invinv fveq2d oveq2d
+      wcel invisoinvr inviso2 natiiso1 eqtr3d ) AFQROUJUKZRQNUJUKRBUKRHUKZRMUKU
+      LQMUKZGUJUJZVHRQOUJUKZQRIUJZUKZQHUKVIULVJGUJZUJVKFVMUKZVOUJQBUKAVNVPVKVOA
+      VLFVMACDFKOQRUAUFADUMVCZEUMVCZAHIULZDEUNUJZVCZVQVRUOAWAMNULZVTVCZABVSWBPU
+      JVCWAWCUOTBDEVSWBPSUPUQURDEVSUSUQURZUGUHUEUIUTVAVBABCDEVHGHIJKLMNOPRQSTUA
+      UBUCUDUEUFUHUGACDFVHKOQRUAUFWDUGUHUEACDFKOQRUAUEUFWDUGUHUIVDVEVFVG $.
+  $}
+
+  ${
+    $d g h x z $.
+    $d g h x z A $.
+    $d g h x z B $.
+    $d g h x z C $.
+    $d g h x z D $.
+    $d g h x z F $.
+    $d g h x z G $.
+    $d g h x z M $.
+    $d g h x z N $.
+    $d g h x z P $.
+    $d g h x z Q $.
+    $d g h x z ph $.
+    fucmon.q $e |- Q = ( C FuncCat D ) $.
+    fucmon.b $e |- B = ( Base ` C ) $.
+    fucmon.n $e |- N = ( C Nat D ) $.
+    fucmon.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucmon.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucmon.m $e |- M = ( Mono ` D ) $.
+    fucmon.p $e |- P = ( Mono ` Q ) $.
+    fucmon.a $e |- ( ph -> A e. ( F N G ) ) $.
+    fucmon.c $e |- ( ( ph /\ x e. B ) ->
+      ( A ` x ) e. ( ( ( 1st ` F ) ` x ) M ( ( 1st ` G ) ` x ) ) ) $.
+    $( A natural transformation whose components are all monomorphisms is a
+       monomorphism in the functor category.  Ported from theorem
+       "CategoryTheory.NatTrans.mono__of__mono__app" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.Category).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fucmon $p |- ( ph -> A e. ( F P G ) ) $=
+      ( vg vz vh co wcel cv cop cco cfv wceq wral cfunc c1st eqid simprl adantr
+      wi wa simpr fuccoval fveq1d eqtr3d simprr eqtrd cbs chom ccat funcrcl syl
+      simprd c2nd wrel relfunc 1st2ndbr sylancr funcf1 ffvelcdmd natrcl syl2anc
+      wbr simpld id nat1st2nd natcl moni mpbid ralrimiva wb natfn eqfnfv mpbird
+      wfn ex ralrimivva fucbas fuchom fuccat ismon2 mpbir2and ) ACIJGUEUFCIJLUE
+      UFZCUBUGZUCUGZIUHJHUIUJZUEZUEZCUDUGZXEUEZUKZXBXGUKZURZUDXCILUEZULUBXLULZU
+      CEFUMUEZULTAXMUCXNAXCXNUFZUSZXKUBUDXLXLXPXBXLUFZXGXLUFZUSZUSZXIXJXTXIUSZX
+      JBUGZXBUJZYBXGUJZUKZBDULZYAYEBDYAYBDUFZUSZYBCUJZYCYBXCUNUJZUJZYBIUNUJZUJZ
+      UHYBJUNUJZUJZFUIUJZUEZUEZYIYDYQUEZUKYEYHYRYBXHUJZYSYHYBXFUJYRYTYHDEFHXBCX
+      DYPXCIJLYBMONYPUOZXDUOZYAXQYGXTXQXIXPXQXRUPUQZUQZYAXAYGXTXAXIXPXAXSAXAXOT
+      UQUQUQUQZYAYGUTZVAYHYBXFXHYAXIYGXTXIUTUQVBVCYHDEFHXGCXDYPXCIJLYBMONUUAUUB
+      YAXRYGXTXRXIXPXQXRVDUQZUQZUUEUUFVAVEYHFVFUJZFYPYIYCFVGUJZYDKYMYOYKUUIUOZU
+      UJUOZUUARYAFVHUFZYGXTUUMXIXPUUMXSAUUMXOAEVHUFZUUMAIXNUFZUUNUUMUSPEFIVIVJZ
+      VKZUQUQUQUQYHDUUIYBYLYHDUUIEFYLIVLUJZNUUKYHXNVMZUUOYLUURXNWAEFVNZYAUUOYGX
+      TUUOXIXPUUOXSAUUOXOPUQUQUQUQIXNVOVPVQUUFVRYHDUUIYBYNYHDUUIEFYNJVLUJZNUUKY
+      HUUSJXNUFZYNUVAXNWAUUTYAUVBYGXTUVBXIXPUVBXSAUVBXOQUQUQUQUQJXNVOVPVQUUFVRY
+      HDUUIYBYJYHDUUIEFYJXCVLUJZNUUKYHUUSXOYJUVCXNWAUUTYHXOUUOYHXQXOUUOUSUUDXBE
+      FXCILOVSVJWBXCXNVOVPVQUUFVRYHAYGYIYMYOKUEUFYAAYGXTAXIXPAXSAAXOAWCUQUQUQUQ
+      UUFUAVTYHXBDEFYJUVCUUJYLUURLYBOYHXBEFXCILOUUDWDNUULUUFWEYHXGDEFYJUVCUUJYL
+      UURLYBOYHXGEFXCILOUUHWDNUULUUFWEWFWGWHYAXBDWMXGDWMXJYFWIYAXBDEFYJUVCYLUUR
+      LOYAXBEFXCILOUUCWDNWJYAXGDEFYJUVCYLUURLOYAXGEFXCILOUUGWDNWJBDXBXGWKVTWLWN
+      WOWHAUCXNHXDUBUDCLGIJEFHMWPEFHLMOWQUUBSAEFHMAUUNUUMUUPWBUUQWRPQWSWT $.
+  $}
+
+  ${
+    $d g h x z $.
+    $d g h x z A $.
+    $d g h x z B $.
+    $d g h x z C $.
+    $d g h x z D $.
+    $d g h x z F $.
+    $d g h x z G $.
+    $d g h x z N $.
+    $d g h x z P $.
+    $d g h x z Q $.
+    $d g h x z ph $.
+    fucepi.q $e |- Q = ( C FuncCat D ) $.
+    fucepi.b $e |- B = ( Base ` C ) $.
+    fucepi.n $e |- N = ( C Nat D ) $.
+    fucepi.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucepi.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucepi.m $e |- E = ( Epi ` D ) $.
+    fucepi.p $e |- P = ( Epi ` Q ) $.
+    fucepi.a $e |- ( ph -> A e. ( F N G ) ) $.
+    fucepi.c $e |- ( ( ph /\ x e. B ) ->
+      ( A ` x ) e. ( ( ( 1st ` F ) ` x ) E ( ( 1st ` G ) ` x ) ) ) $.
+    $( A natural transformation whose components are all epimorphisms is an
+       epimorphism in the functor category.  Ported from theorem
+       "CategoryTheory.NatTrans.epi__of__epi__app" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.Category).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fucepi $p |- ( ph -> A e. ( F P G ) ) $=
+      ( vg vz vh co wcel cv cop cco cfv wceq wral cfunc c1st eqid adantr simprl
+      wi wa simpr fuccoval fveq1d eqtr3d simprr eqtrd cbs chom ccat funcrcl syl
+      simprd c2nd wrel relfunc 1st2ndbr sylancr funcf1 ffvelcdmd natrcl syl2anc
+      wbr id nat1st2nd natcl epii mpbid ralrimiva wfn wb natfn eqfnfv mpbird ex
+      ralrimivva fucbas fuchom simpld fuccat isepi2 mpbir2and ) ACJKGUEUFCJKLUE
+      UFZUBUGZCJKUHUCUGZHUIUJZUEZUEZUDUGZCXEUEZUKZXBXGUKZURZUDKXCLUEZULUBXLULZU
+      CEFUMUEZULTAXMUCXNAXCXNUFZUSZXKUBUDXLXLXPXBXLUFZXGXLUFZUSZUSZXIXJXTXIUSZX
+      JBUGZXBUJZYBXGUJZUKZBDULZYAYEBDYAYBDUFZUSZYCYBCUJZYBJUNUJZUJZYBKUNUJZUJZU
+      HYBXCUNUJZUJZFUIUJZUEZUEZYDYIYQUEZUKYEYHYRYBXHUJZYSYHYBXFUJYRYTYHDEFHCXBX
+      DYPJKXCLYBMONYPUOZXDUOZYAXAYGXTXAXIXPXAXSAXAXOTUPUPUPUPZYAXQYGXTXQXIXPXQX
+      RUQUPZUPZYAYGUTZVAYHYBXFXHYAXIYGXTXIUTUPVBVCYHDEFHCXGXDYPJKXCLYBMONUUAUUB
+      UUCYAXRYGXTXRXIXPXQXRVDUPZUPZUUFVAVEYHFVFUJZFYPIYIYCFVGUJZYDYKYMYOUUIUOZU
+      UJUOZUUARYAFVHUFZYGXTUUMXIXPUUMXSAUUMXOAEVHUFZUUMAJXNUFZUUNUUMUSPEFJVIVJZ
+      VKZUPUPUPUPYHDUUIYBYJYHDUUIEFYJJVLUJZNUUKYHXNVMZUUOYJUURXNWAEFVNZYAUUOYGX
+      TUUOXIXPUUOXSAUUOXOPUPUPUPUPJXNVOVPVQUUFVRYHDUUIYBYLYHDUUIEFYLKVLUJZNUUKY
+      HUUSKXNUFZYLUVAXNWAUUTYAUVBYGXTUVBXIXPUVBXSAUVBXOQUPUPUPUPKXNVOVPVQUUFVRY
+      HDUUIYBYNYHDUUIEFYNXCVLUJZNUUKYHUUSXOYNUVCXNWAUUTYHUVBXOYHXQUVBXOUSUUEXBE
+      FKXCLOVSVJVKXCXNVOVPVQUUFVRYHAYGYIYKYMIUEUFYAAYGXTAXIXPAXSAAXOAWBUPUPUPUP
+      UUFUAVTYHXBDEFYLUVAUUJYNUVCLYBOYHXBEFKXCLOUUEWCNUULUUFWDYHXGDEFYLUVAUUJYN
+      UVCLYBOYHXGEFKXCLOUUHWCNUULUUFWDWEWFWGYAXBDWHXGDWHXJYFWIYAXBDEFYLUVAYNUVC
+      LOYAXBEFKXCLOUUDWCNWJYAXGDEFYLUVAYNUVCLOYAXGEFKXCLOUUGWCNWJBDXBXGWKVTWLWM
+      WNWGAUCXNHXDUBUDGCLJKEFHMWOEFHLMOWPUUBSAEFHMAUUNUUMUUPWQUUQWRPQWSWT $.
+  $}
+
+  ${
+    $d x C $.
+    $d x I $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d x S $.
+    $d x .xb $.
+    $d x ph $.
+    natidcom.q $e |- Q = ( C FuncCat C ) $.
+    natidcom.n $e |- N = ( C Nat C ) $.
+    natidcom.i $e |- I = ( idFunc ` C ) $.
+    natidcom.o $e |- .xb = ( comp ` Q ) $.
+    natidcom.r $e |- ( ph -> R e. ( I N I ) ) $.
+    natidcom.s $e |- ( ph -> S e. ( I N I ) ) $.
+    $( Two natural transformations from the identity functor to itself
+       commute.  Compare ~ nati .  Ported from theorem
+       "CategoryTheory.NatTrans.id__comm" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Functor.Category).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    natidcom $p |- ( ph -> ( S ( <. I , I >. .xb I ) R ) = ( R ( <. I , I
+        >. .xb I ) S ) ) $=
+      ( vx co cfv wcel adantr nat1st2nd cop wceq cv cbs wral wa c1st eqid simpr
+      cco fuccoval c2nd chom ccat cfunc natrcl syl simpld funcrcl natcl oveq12d
+      idfu1 eleqtrd idfu2 oveq2d nati eqtr3d oveq1d eqtrd ralrimiva wfn fuccocl
+      eqtr4d wb natfn eqfnfv syl2anc mpbird ) AEDGGUAGFPZPZDEVSPZUBZOUCZVTQZWCW
+      AQZUBZOBUDQZUEZAWFOWGAWCWGRZUFZWDWCDQZWCEQZWCGUGQZQZWNUAWNBUJQZPZPZWEWJWD
+      WLWKWPPZWQWJWGBBCDEFWOGGGHWCIJWGUHZWOUHZLADGGHPZRZWIMSZAEXARWINSZAWIUIZUK
+      WJWRWKWCWCGULQZPQZWLWPPZWQWJWLXGWPPWRXHWJXGWKWLWPWJWGBWKBUMQZGWCWCKWSABUN
+      RZWIAXJXJAGBBUOPRZXJXJUFAXKXKAXBXKXKUFMDBBGGHJUPUQURBBGUSUQURSZXIUHZXEXEW
+      JWKWNWNXIPWCWCXIPWJDWGBBWMXFXIWMXFHWCJADWMXFUAZXNHPZRWIADBBGGHJMTSWSXMXEU
+      TWJWNWCWNWCXIWJWGBGWCKWSXLXEVBZXPVAVCZVDZVEWJEWGBBWKWOWMXFXIWMXFHWCWCJAEX
+      ORWIAEBBGGHJNTSWSXMWTXEXEXQVFVGWJXGWKWLWPXRVHVIVIWJWGBBCEDFWOGGGHWCIJWSWT
+      LXDXCXEUKVMVJAVTWGVKWAWGVKWBWHVNAVTWGBBWMXFWMXFHJAVTBBGGHJABBCDEFGGGHIJLM
+      NVLTWSVOAWAWGBBWMXFWMXFHJAWABBGGHJABBCEDFGGGHIJLNMVLTWSVOOWGVTWAVPVQVR $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

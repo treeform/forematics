@@ -590409,6 +590409,68 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Bounded and Sigma-1 formulas
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c Delta0n $.
+
+  $( Extend class notation with the constant ` Delta0n ` . $)
+  cdelta0n $a class Delta0n $.
+
+  ${
+    $d n p q r t x y $.
+    $( Define the bounded formulas of arithmetic, as a relation: ` N
+       Delta0n A ` means that ` A ` is a formula with unbound indices below
+       ` N ` in which every quantifier is bounded.  It is the smallest
+       relation that holds for atoms and the constants, is closed under
+       conjunction and disjunction, and is closed under the bounded
+       quantifiers "for all x less than t" and "there is x less than t",
+       where the term ` t ` is moved under the quantifier by ` TBSh ` .  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-delta0n $a |- Delta0n = |^| { r | A. n e. NN0 ( ( A. x e. ( STerm
+      ` n ) A. y e. ( STerm ` n ) ( ( <. n , ( x =n y ) >. e. r /\ <. n ,
+      ( x =/=n y ) >. e. r ) /\ ( <. n , ( x <n y ) >. e. r /\ <. n , ( x
+      -.<n y ) >. e. r ) ) /\ ( <. n , T.n >. e. r /\ <. n , F.n >. e. r
+      ) ) /\ A. p A. q ( ( <. n , p >. e. r /\ <. n , q >. e. r ) -> ( <.
+      n , ( p /\n q ) >. e. r /\ <. n , ( p \/n q ) >. e. r ) ) /\ A. t
+      e. ( STerm ` n ) A. p ( <. ( n + 1 ) , p >. e. r -> ( <. n , ( A.n
+      ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p ) ) >. e. r /\ <. n ,
+      ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. r ) ) )
+      } $.
+  $}
+
+  $c Sigma1n $.
+
+  $( Extend class notation with the constant ` Sigma1n ` . $)
+  csigma1n $a class Sigma1n $.
+
+  ${
+    $d n p q r t $.
+    $( Define the Sigma-1 formulas of arithmetic, as a relation: ` N
+       Sigma1n A ` means that ` A ` is a formula with unbound indices below
+       ` N ` built from bounded formulas by conjunction, disjunction,
+       bounded quantifiers and existential quantifiers.  It follows the
+       hierarchy of the Foundation library for Lean at level one.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-sigma1n $a |- Sigma1n = |^| { r | A. n e. NN0 ( ( A. p ( n Delta0n
+      p -> <. n , p >. e. r ) /\ A. p ( <. ( n + 1 ) , p >. e. r -> <. n
+      , ( E.n ` p ) >. e. r ) ) /\ A. p A. q ( ( <. n , p >. e. r /\ <. n
+      , q >. e. r ) -> ( <. n , ( p /\n q ) >. e. r /\ <. n , ( p \/n q )
+      >. e. r ) ) /\ A. t e. ( STerm ` n ) A. p ( <. ( n + 1 ) , p >. e.
+      r -> ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p )
+      ) >. e. r /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n
+      p ) ) >. e. r ) ) ) } $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -620593,6 +620655,12 @@ htmldef "BOrn" as 'BOrn ';
 htmldef "R0n" as 'R0n ';
  althtmldef "R0n" as 'R0<sub>n</sub> ';
  latexdef "R0n" as "\mathsf{R_0}";
+htmldef "Delta0n" as 'Delta0n ';
+ althtmldef "Delta0n" as '&Delta;<sub>0n</sub> ';
+ latexdef "Delta0n" as "\Delta_{0n}";
+htmldef "Sigma1n" as 'Sigma1n ';
+ althtmldef "Sigma1n" as '&Sigma;<sub>1n</sub> ';
+ latexdef "Sigma1n" as "\Sigma_{1n}";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

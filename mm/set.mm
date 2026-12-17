@@ -591843,6 +591843,477 @@ $)
       WNWODEZWPDEZNWRWSUSWNUUHUUIWNXKUUHXRWOLWHQWNXLUUIXTWPLWHQPWOWPWIQWJ $.
   $}
 
+  ${
+    $d a b x y z $.
+    $d a A $.
+    $d a S $.
+    $d b A $.
+    $d b S $.
+    $d x A $.
+    $d x S $.
+    $d y A $.
+    $d y S $.
+    $d z A $.
+    $d z S $.
+    $( Induction over ground terms, the terms with no bound and no free
+       variables:  a class that contains ` 0n ` and ` 1n ` and is closed under
+       sums and products of ground terms contains every ground term.  A term at
+       level 0 is ground exactly when the shift ` TSh ` of free variables fixes
+       it.  This follows from ~ stermind , because the shift moves every free
+       variable by ~ tshfvar .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntgnd $p |- ( ( ( 0n e. S /\ 1n e. S /\ A. x e. S A. y e. S ( ( ( x
+        e. ( STerm ` 0 ) /\ ( TSh ` x ) = x ) /\ ( y e. ( STerm ` 0 ) /\ ( TSh
+        ` y ) = y ) ) -> ( ( x +n y ) e. S /\ ( x .n y ) e. S ) ) ) /\ ( A e. (
+        STerm ` 0 ) /\ ( TSh ` A ) = A ) ) -> A e. S ) $=
+      ( vz wcel cfv ctsh wceq wa cpln cmun wi cn0 syl eqidd eleq12d jca adantr
+      id va vb czeron conen cv cc0 csterm co w3a simpr simprd cab clt wbr cbvar
+      wral cfvar cin wss 0nn0 a1i nn0nlt0 pm2.21d rgen c1 caddc nn0re ltp1 ltne
+      cr wne syl2anc neneqd wb peano2nn0 tcfvareq mtbird tshfvar eqeq1d fveq12d
+      tcfvarcl eqeq12d imbi12d elabg mpbird simpl simp1d tczeronn0 ax-mp sylibr
+      simp2d tconenn0 simpld elin stermelnn0 tshpln eqtr3d stermoptshcl tcplneq
+      a1d sylib mpbid simp3d vex elab mpd anbi12d biidd oveq123d rspc2v ex ovex
+      tshmun tcmuneq ralrimivva 3jca stermind sseldd ) UCDFZUDDFZAUEZUFUGGZFZYA
+      HGZYAIZJZBUEZYBFZYGHGZYGIZJZJZYAYGKUHZDFZYAYGLUHZDFZJZMZBDUPADUPZUIZCYBFZ
+      CHGZCIZJZJZUUCCDFZUUEUUAUUCYTUUDUJZUKUUECEUEZHGZUUHIZUUHDFZMZEULZFZUUCUUF
+      MZUUEYBUUMCUUEUFNFZUAUEZUFUMUNZUUQUOGUUMFZMZUANUPZUUQUQGZUUMFZUANUPZJZUCU
+      UMFZUDUUMFZJZUUQUBUEZKUHZUUMFZUUQUVILUHZUUMFZJZUBUUMYBURZUPUAUVOUPZUIYBUU
+      MUSUUPUUEUTVAUUEUVEUVHUVPUUEUVAUVDUVAUUEUUTUANUUQNFZUURUUSUUQVBVCVDVAUVDU
+      UEUVCUANUVQUVCUVBHGZUVBIZUVBDFZMZUVQUVSUVTUVQUVSUUQVEVFUHZUQGZUVBIZUVQUWD
+      UWBUUQIZUVQUWBUUQUVQUUQVJFZUUQUWBUMUNZUWBUUQVKUVQUVQUWFUVQTZUUQVGOZUVQUWF
+      UWGUWIUUQVHOUUQUWBVIVLVMUVQUWBNFZUVQUWDUWEVNUVQUVQUWJUWHUUQVOOUWHUWBUUQVP
+      VLVQUVQUVRUWCUVBUVQUVQUVRUWCIUWHUUQVROVSVQVCUVQUVBNFZUVCUWAVNUVQUVQUWKUWH
+      UUQWAOUULUWAEUVBNUUHUVBIZUUJUVSUUKUVTUWLUUIUVRUUHUVBUWLUUHUVBHHUWLHPUWLTZ
+      VTUWMWBUWLUUHUVBDDUWMUWLDPQWCWDOWEVDVARUUEUVFUVGUUEUCHGZUCIZXSMZUVFUUEXSU
+      WOUUEXSXTYSYTUUDWFZWGWTUCNFUVFUWPVNWHUULUWPEUCNUUHUCIZUUJUWOUUKXSUWRUUIUW
+      NUUHUCUWRUUHUCHHUWRHPUWRTZVTUWSWBUWRUUHUCDDUWSUWRDPQWCWDWIWJUUEUDHGZUDIZX
+      TMZUVGUUEXTUXAUUEXSXTYSUWQWKWTUDNFUVGUXBVNWLUULUXBEUDNUUHUDIZUUJUXAUUKXTU
+      XCUUIUWTUUHUDUXCUUHUDHHUXCHPUXCTZVTUXDWBUXCUUHUDDDUXDUXCDPQWCWDWIWJRUUEUV
+      NUAUBUVOUVOUUEUUQUVOFZUVIUVOFZJZJZUVKUVMUXHUVJHGZUVJIZUVJDFZMZUVKUXHUXJUX
+      KUXHUXJJZUXKUVLDFZUXMUUQYBFZUUQHGZUUQIZJZUVIYBFZUVIHGZUVIIZJZJZUXKUXNJZUX
+      MUXRUYBUXMUXOUXQUXHUXOUXJUXHUUQUUMFZUXOUXHUXEUYEUXOJUXHUXEUXFUUEUXGUJZWMU
+      UQUUMYBWNXAZUKZSUXMUXQUYAUXMUXPUXTKUHZUVJIZUXQUYAJZUXMUXIUYIUVJUXMUVQUVIN
+      FZJZUXIUYIIUXHUYMUXJUXHUVQUYLUXHUXOUVQUYHUUQUFWOOUXHUXSUYLUXHUVIUUMFZUXSU
+      XHUXFUYNUXSJUXHUXEUXFUYFUKUVIUUMYBWNXAZUKZUVIUFWOORZSUUQUVIWPOUXHUXJUJWQU
+      XMUXPNFZUXTNFZJZUYMJZUYJUYKVNUXHVUAUXJUXHUYTUYMUXHUYRUYSUXHUXPYBFZUYRUXHU
+      XOVUBUYHUUQUFWROUXPUFWOOUXHUXTYBFZUYSUXHUXSVUCUYPUVIUFWROUXTUFWOORUYQRZSU
+      XPUXTUUQUVIWSOXBZWMZRUXMUXSUYAUXHUXSUXJUYPSUXMUXQUYAVUEUKZRRUXMYSUYCUYDMZ
+      UXHYSUXJUUEYSUXGUUEXSXTYSUWQXCSZSUXMUUQDFZUVIDFZJZYSVUHMZUXMVUJVUKUXMUXQV
+      UJVUFUXHUXQVUJMZUXJUXHUYEVUNUXHUYEUXOUYGWMUULVUNEUUQUAXDUUHUUQIZUUJUXQUUK
+      VUJVUOUUIUXPUUHUUQVUOUUHUUQHHVUOHPVUOTZVTVUPWBVUOUUHUUQDDVUPVUODPQWCXEXAZ
+      SXFUXMUYAVUKVUGUXHUYAVUKMZUXJUXHUYNVURUXHUYNUXSUYOWMUULVUREUVIUBXDUUHUVII
+      ZUUJUYAUUKVUKVUSUUIUXTUUHUVIVUSUUHUVIHHVUSHPVUSTZVTVUTWBVUSUUHUVIDDVUTVUS
+      DPQWCXEXAZSXFRYRVUHUXRYKJZUUQYGKUHZDFZUUQYGLUHZDFZJZMABUUQUVIDDYAUUQIZYLV
+      VBYQVVGVVHYFUXRYKYKVVHYCUXOYEUXQVVHYAUUQYBYBVVHTZVVHYBPQVVHYDUXPYAUUQVVHY
+      AUUQHHVVHHPVVIVTVVIWBXGVVHYKXHXGVVHYNVVDYPVVFVVHYMVVCDDVVHYAUUQYGYGKKVVHK
+      PVVIVVHYGPZXIVVHDPZQVVHYOVVEDDVVHYAUUQYGYGLLVVHLPVVIVVJXIVVKQXGWCYGUVIIZV
+      VBUYCVVGUYDVVLUXRUXRYKUYBVVLUXRXHVVLYHUXSYJUYAVVLYGUVIYBYBVVLTZVVLYBPQVVL
+      YIUXTYGUVIVVLYGUVIHHVVLHPVVMVTVVMWBXGXGVVLVVDUXKVVFUXNVVLVVCUVJDDVVLUUQUU
+      QYGUVIKKVVLKPVVLUUQPZVVMXIVVLDPZQVVLVVEUVLDDVVLUUQUUQYGUVILLVVLLPVVNVVMXI
+      VVOQXGWCXJZOXFXFWMXKUULUXLEUVJUUQUVIKXLUUHUVJIZUUJUXJUUKUXKVVQUUIUXIUUHUV
+      JVVQUUHUVJHHVVQHPVVQTZVTVVRWBVVQUUHUVJDDVVRVVQDPQWCXEWJUXHUVLHGZUVLIZUXNM
+      ZUVMUXHVVTUXNUXHVVTJZUXKUXNVWBUYCUYDVWBUXRUYBVWBUXOUXQUXHUXOVVTUYHSVWBUXQ
+      UYAVWBUXPUXTLUHZUVLIZUYKVWBVVSVWCUVLVWBUYMVVSVWCIUXHUYMVVTUYQSUUQUVIXMOUX
+      HVVTUJWQVWBVUAVWDUYKVNUXHVUAVVTVUDSUXPUXTUUQUVIXNOXBZWMZRVWBUXSUYAUXHUXSV
+      VTUYPSVWBUXQUYAVWEUKZRRVWBYSVUHUXHYSVVTVUISVWBVULVUMVWBVUJVUKVWBUXQVUJVWF
+      UXHVUNVVTVUQSXFVWBUYAVUKVWGUXHVURVVTVVASXFRVVPOXFXFUKXKUULVWAEUVLUUQUVILX
+      LUUHUVLIZUUJVVTUUKUXNVWHUUIVVSUUHUVLVWHUUHUVLHHVWHHPVWHTZVTVWIWBVWHUUHUVL
+      DDVWIVWHDPQWCXEWJRXOXPUUMUFUAUBXQVLUUEUUAUUCUUGWMZXRUUEUUAUUNUUOVNVWJUULU
+      UOECYBUUHCIZUUJUUCUUKUUFVWKUUIUUBUUHCVWKUUHCHHVWKHPVWKTZVTVWLWBVWKUUHCDDV
+      WLVWKDPQWCWDOXBXF $.
+  $}
+
+  ${
+    $( The value of a term of level 0 in the standard model ` ( CCfld |``s
+       NN0 ) ` is a natural number.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntvalcl $p |- ( ( ( B e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) /\ A
+        e. ( STerm ` 0 ) ) -> ( B ( ( TValn ` ( CCfld |`s NN0 ) ) ` A ) F ) e.
+        NN0 ) $=
+      ( cn0 cmap co wcel cc0 csterm cfv ccnfld cress ctvaln cbs csrg nn0srg a1i
+      wa stdnmap eleqtrdi simpl simpld simprd jca simpr tvalncl syl3anc stdnbas
+      eleqtrrdi ) BDDEFZGZCUJGZRZAHIJGZRZBCAKDLFZMJJFZUPNJZDUOUPOGZBURDEFZGZCUT
+      GZRUNUQURGUSUOPQUOVAVBUOBUJUTUOUKULUMUNUAZUBSTUOCUJUTUOUKULVCUCSTUDUMUNUE
+      ABCHUPUFUGUHUI $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x F $.
+    $d x G $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y F $.
+    $d y G $.
+    $d z A $.
+    $d z B $.
+    $d z C $.
+    $d z F $.
+    $d z G $.
+    $( The value of a ground term in the standard model ` ( CCfld |``s NN0 )
+       ` does not depend on the assignments of the bound and of the free
+       variables.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntval $p |- ( ( ( ( B e. ( NN0 ^m NN0 ) /\ C e. ( NN0 ^m NN0 ) ) /\ (
+        F e. ( NN0 ^m NN0 ) /\ G e. ( NN0 ^m NN0 ) ) ) /\ ( A e. ( STerm ` 0 )
+        /\ ( TSh ` A ) = A ) ) -> ( B ( ( TValn ` ( CCfld |`s NN0 ) ) ` A ) F )
+        = ( C ( ( TValn ` ( CCfld |`s NN0 ) ) ` A ) G ) ) $=
+      ( vz cn0 co wcel wa cfv wceq cvv simpld eqidd id fveq12d oveq123d eqeq12d
+      adantr vx vy cmap cc0 csterm ctsh cv ccnfld cress ctvaln cab czeron conen
+      cpln cmun wi wral w3a c0g cbs a1i simpl stdnmap eleqtrdi simprd tvalnzero
+      ovex jca syl2anc eqtr4d wb tczeronn0 elabg ax-mp sylibr tvalnone tconenn0
+      cur cplusg simpr vex elab oveq12d stermelnn0 syl tvalnpln syl3anc 3eqtr4d
+      sylib cmulr tvalnmun ex ralrimivva 3jca rzntgnd mpbid ) BGGUCHZIZCWQIZJZD
+      WQIZEWQIZJZJZAUDUEKZIZAUFKALZJZJZABDFUGZUHGUIHZUJKZKZHZCEXMHZLZFUKZIZBDAX
+      LKZHZCEXSHZLZXIULXQIZUMXQIZUAUGZXEIZYEUFKYELZJZUBUGZXEIZYIUFKYILZJZJZYEYI
+      UNHZXQIZYEYIUOHZXQIZJZUPZUBXQUQUAXQUQZURZXHJXRXIUUAXHXIYCYDYTXIBDULXLKZHZ
+      CEUUBHZLZYCXIUUCXKUSKZUUDXIXKMIZBXKUTKGUCHZIZDUUHIZJZUUCUUFLUUGXIUHGUIVGV
+      AZXIUUIUUJXIBWQUUHXIWRWSXIWTXCXDXHVBZNZNVCVDXIDWQUUHXIXAXBXIWTXCUUMVEZNVC
+      VDVHZBDMXKVFVIXIUUGCUUHIZEUUHIZJZUUDUUFLUULXIUUQUURXICWQUUHXIWRWSUUNVEVCV
+      DXIEWQUUHXIXAXBUUOVEVCVDVHZCEMXKVFVIVJULGIYCUUEVKVLXPUUEFULGXJULLZXNUUCXO
+      UUDUVABBDDXMUUBUVAXJULXLXLUVAXLOUVAPQZUVABOUVADORUVACCEEXMUUBUVBUVACOUVAE
+      ORSVMVNVOXIBDUMXLKZHZCEUVCHZLZYDXIUVDXKVRKZUVEXIUUGUUKUVDUVGLUULUUPBDMXKV
+      PVIXIUUGUUSUVEUVGLUULUUTCEMXKVPVIVJUMGIYDUVFVKVQXPUVFFUMGXJUMLZXNUVDXOUVE
+      UVHBBDDXMUVCUVHXJUMXLXLUVHXLOUVHPQZUVHBOUVHDORUVHCCEEXMUVCUVIUVHCOUVHEORS
+      VMVNVOXIYSUAUBXQXQXIYEXQIZYIXQIZJZJZYMYRUVMYMJZYOYQUVNBDYNXLKZHZCEUVOHZLZ
+      YOUVNBDYEXLKZHZBDYIXLKZHZXKVSKZHZCEUVSHZCEUWAHZUWCHZUVPUVQUVNUVTUWEUWBUWF
+      UWCUVMUVTUWELZYMUVMUVJUWHUVMUVJUVKXIUVLVTZNXPUWHFYEUAWAXJYELZXNUVTXOUWEUW
+      JBBDDXMUVSUWJXJYEXLXLUWJXLOUWJPQZUWJBOUWJDORUWJCCEEXMUVSUWKUWJCOUWJEORSWB
+      WITZUVMUWBUWFLZYMUVMUVKUWMUVMUVJUVKUWIVEXPUWMFYIUBWAXJYILZXNUWBXOUWFUWNBB
+      DDXMUWAUWNXJYIXLXLUWNXLOUWNPQZUWNBOUWNDORUWNCCEEXMUWAUWOUWNCOUWNEORSWBWIT
+      ZWCUVNUUGUUKYEGIZYIGIZJZUVPUWDLUVMUUGYMXIUUGUVLUULTTZUVMUUKYMXIUUKUVLUUPT
+      TZUVNUWQUWRUVNYFUWQUVNYFYGUVNYHYLUVMYMVTZNNYEUDWDWEUVNYJUWRUVNYJYKUVNYHYL
+      UXBVENYIUDWDWEVHZYEBYIDMXKWFWGUVNUUGUUSUWSUVQUWGLUWTUVMUUSYMXIUUSUVLUUTTT
+      ZUXCYECYIEMXKWFWGWHXPUVRFYNYEYIUNVGXJYNLZXNUVPXOUVQUXEBBDDXMUVOUXEXJYNXLX
+      LUXEXLOUXEPQZUXEBOUXEDORUXECCEEXMUVOUXFUXECOUXEEORSWBVOUVNBDYPXLKZHZCEUXG
+      HZLZYQUVNUVTUWBXKWJKZHZUWEUWFUXKHZUXHUXIUVNUVTUWEUWBUWFUXKUWLUWPWCUVNUUGU
+      UKUWSUXHUXLLUWTUXAUXCYEBYIDMXKWKWGUVNUUGUUSUWSUXIUXMLUWTUXDUXCYECYIEMXKWK
+      WGWHXPUXJFYPYEYIUOVGXJYPLZXNUXHXOUXIUXNBBDDXMUXGUXNXJYPXLXLUXNXLOUXNPQZUX
+      NBOUXNDORUXNCCEEXMUXGUXOUXNCOUXNEORSWBVOVHWLWMWNXDXHVTZVHUAUBAXQWOWEXIXFX
+      RYBVKXIXFXGUXPNXPYBFAXEXJALZXNXTXOYAUXQBBDDXMXSUXQXJAXLXLUXQXLOUXQPQZUXQB
+      OUXQDORUXQCCEEXMXSUXRUXQCOUXQEORSVMWEWP $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x A $.
+    $d x B $.
+    $d x F $.
+    $d y A $.
+    $d y B $.
+    $d y F $.
+    $d z A $.
+    $d z B $.
+    $d z F $.
+    $( Cobham's theory ` R0n ` proves that a ground term is equal to the
+       numeral of its value in the standard model:  by induction over ground
+       terms with ~ rzntgnd , using ~ rznpadd and ~ rznpmul for sums and
+       products.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntnum $p |- ( ( ( B e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) /\ ( A
+        e. ( STerm ` 0 ) /\ ( TSh ` A ) = A ) ) -> R0n |-n ( A =n ( Numn ` ( B
+        ( ( TValn ` ( CCfld |`s NN0 ) ) ` A ) F ) ) ) ) $=
+      ( cn0 co wcel cc0 cfv wceq crzn cnumn ceqn cprvn wbr czeron conen syl2anc
+      wa eqidd fveq12d vz vx vy cmap csterm ctsh cv ccnfld ctvaln cab cpln cmun
+      cress wi wral w3a ceqthn wss csform eqthnssrzn a1i jca 0nn0 stermzero syl
+      rznss eqthnprefl c0g cvv cbs ovex simpl simpld stdnmap eleqtrdi tvalnzero
+      simprd stdn0 fveq2d numn0 eqtrdi oveq2d breqtrrd wb tczeronn0 id oveq123d
+      eqtr4di breq12d elabg ax-mp sylibr stermone tvalnone stdn1 numn1 tconenn0
+      c1 cur caddc simpr vex sylib adantr rzntvalcl numnsterm eqthnpadd rznpadd
+      elab stermplncl nn0addcl 3jca eqthnptr cplusg stermelnn0 tvalnpln syl3anc
+      stdnadd oveqi cmul eqthnpmul rznpmul stermmuncl nn0mulcl tvalnmun stdnmul
+      mpd cmulr ex ralrimivva rzntgnd mpbid ) BDDUDEZFZCYMFZRZAGUEHZFZAUFHAIZRZ
+      RZAJUAUGZBCUUBUHDUMEZUIHZHZEZKHZLEZMNZUAUJZFZJABCAUUDHZEZKHZLEZMNZUUAOUUJ
+      FZPUUJFZUBUGZYQFZUUSUFHUUSIZRZUCUGZYQFZUVCUFHUVCIZRZRZUUSUVCUKEZUUJFZUUSU
+      VCULEZUUJFZRZUNZUCUUJUOUBUUJUOZUPZYTRUUKUUAUVOYTUUAUUQUURUVNUUAJOBCOUUDHZ
+      EZKHZLEZMNZUUQUUAJOOLEZUVSMUUAUQJURZJGUSHURZRZOYQFZJUWAMNUUAUWBUWCUWBUUAU
+      TVAUWCUUAVFVAVBZUUAGDFZUWEUWGUUAVCVAZGVDVEOJVGQUUAUVROOLUUAUVRGKHOUUAUVQG
+      KUUAUVQUUCVHHZGUUAUUCVIFZBUUCVJHDUDEZFZCUWKFZRZUVQUWIIUWJUUAUHDUMVKVAZUUA
+      UWLUWMUUABYMUWKUUAYNYOYPYTVLZVMVNVOUUACYMUWKUUAYNYOUWPVQVNVOVBZBCVIUUCVPQ
+      VRWHVSVTWAWBWCODFUUQUVTWDWEUUIUVTUAODUUBOIZJJUUHUVSMUWRJSUWRUUBOUUGUVRLLU
+      WRLSUWRWFZUWRUUFUVQKKUWRKSUWRBBCCUUEUVPUWRUUBOUUDUUDUWRUUDSUWSTUWRBSUWRCS
+      WGTWGWIWJWKWLUUAJPBCPUUDHZEZKHZLEZMNZUURUUAJPPLEZUXCMUUAUWDPYQFZJUXEMNUWF
+      UUAUWGUXFUWHGWMVEPJVGQUUAUXBPPLUUAUXBWRKHPUUAUXAWRKUUAUXAUUCWSHZWRUUAUWJU
+      WNUXAUXGIUWOUWQBCVIUUCWNQWOWHVSWPWAWBWCPDFUURUXDWDWQUUIUXDUAPDUUBPIZJJUUH
+      UXCMUXHJSUXHUUBPUUGUXBLLUXHLSUXHWFZUXHUUFUXAKKUXHKSUXHBBCCUUEUWTUXHUUBPUU
+      DUUDUXHUUDSUXITUXHBSUXHCSWGTWGWIWJWKWLUUAUVMUBUCUUJUUJUUAUUSUUJFZUVCUUJFZ
+      RZRZUVGUVLUXMUVGRZUVIUVKUXNJUVHBCUVHUUDHZEZKHZLEZMNZUVIUXNJUVHBCUUSUUDHZE
+      ZBCUVCUUDHZEZWTEZKHZLEZUXRMUXNJUVHUYAKHZUYCKHZUKEZLEMNZJUYIUYELEMNZRZJUYF
+      MNZUXNUYJUYKUXNJUUSUYGLEZMNZJUVCUYHLEZMNZRZUYJUXNUYOUYQUXMUYOUVGUXMUXJUYO
+      UXMUXJUXKUUAUXLXAZVMUUIUYOUAUUSUBXBUUBUUSIZJJUUHUYNMUYTJSUYTUUBUUSUUGUYGL
+      LUYTLSUYTWFZUYTUUFUYAKKUYTKSUYTBBCCUUEUXTUYTUUBUUSUUDUUDUYTUUDSVUATUYTBSU
+      YTCSWGTWGWIXIXCXDUXMUYQUVGUXMUXKUYQUXMUXJUXKUYSVQUUIUYQUAUVCUCXBUUBUVCIZJ
+      JUUHUYPMVUBJSVUBUUBUVCUUGUYHLLVUBLSVUBWFZVUBUUFUYCKKVUBKSVUBBBCCUUEUYBVUB
+      UUBUVCUUDUUDVUBUUDSVUCTVUBBSVUBCSWGTWGWIXIXCXDVBZUXNUWDUUTUYGYQFZRZUVDUYH
+      YQFZRZRZUYRUYJUNUXMUWDUVGUUAUWDUXLUWFXDXDZUXNVUFVUHUXNUUTVUEUXNUUTUVAUXNU
+      VBUVFUXMUVGXAZVMVMZUXNUYADFZUWGVUEUXNYPUUTVUMUXMYPUVGUUAYPUXLUWPXDXDZVULU
+      USBCXEQZUXMUWGUVGUUAUWGUXLUWHXDXDZGUYAXFQZVBUXNUVDVUGUXNUVDUVEUXNUVBUVFVU
+      KVQVMZUXNUYCDFZUWGVUGUXNYPUVDVUSVUNVURUVCBCXEQZVUPGUYCXFQZVBVBZUUSUYGUVCU
+      YHJXGQYGUXNVUMVUSUYKVUOVUTUYAUYCXHQVBUXNUWDUVHYQFZUYIYQFZUYEYQFZUPUYLUYMU
+      NVUJUXNVVCVVDVVEUXNUUTUVDVVCVULVURUUSUVCGXJQUXNVUEVUGVVDVUQVVAUYGUYHGXJQU
+      XNUYDDFZUWGVVEUXNVUMVUSVVFVUOVUTUYAUYCXKQVUPGUYDXFQXLUVHUYIUYEJXMQYGUXNUX
+      QUYEUVHLUXNUXPUYDKUXNUXPUYAUYCUUCXNHZEZUYDUXNUWJUWNUUSDFZUVCDFZRZUXPVVHIU
+      XMUWJUVGUUAUWJUXLUWOXDXDZUXMUWNUVGUUAUWNUXLUWQXDXDZUXNVVIVVJUXNUUTVVIVULU
+      USGXOVEUXNUVDVVJVURUVCGXOVEVBZUUSBUVCCVIUUCXPXQWTVVGUYAUYCXRXSWHVSWBWCUUI
+      UXSUAUVHUUSUVCUKVKUUBUVHIZJJUUHUXRMVVOJSVVOUUBUVHUUGUXQLLVVOLSVVOWFZVVOUU
+      FUXPKKVVOKSVVOBBCCUUEUXOVVOUUBUVHUUDUUDVVOUUDSVVPTVVOBSVVOCSWGTWGWIXIWLUX
+      NJUVJBCUVJUUDHZEZKHZLEZMNZUVKUXNJUVJUYAUYCXTEZKHZLEZVVTMUXNJUVJUYGUYHULEZ
+      LEMNZJVWEVWCLEMNZRZJVWDMNZUXNVWFVWGUXNUYRVWFVUDUXNUWDVUIUYRVWFUNVUJVVBUUS
+      UYGUVCUYHJYAQYGUXNVUMVUSVWGVUOVUTUYAUYCYBQVBUXNUWDUVJYQFZVWEYQFZVWCYQFZUP
+      VWHVWIUNVUJUXNVWJVWKVWLUXNUUTUVDVWJVULVURUUSUVCGYCQUXNVUEVUGVWKVUQVVAUYGU
+      YHGYCQUXNVWBDFZUWGVWLUXNVUMVUSVWMVUOVUTUYAUYCYDQVUPGVWBXFQXLUVJVWEVWCJXMQ
+      YGUXNVVSVWCUVJLUXNVVRVWBKUXNVVRUYAUYCUUCYHHZEZVWBUXNUWJUWNVVKVVRVWOIVVLVV
+      MVVNUUSBUVCCVIUUCYEXQXTVWNUYAUYCYFXSWHVSWBWCUUIVWAUAUVJUUSUVCULVKUUBUVJIZ
+      JJUUHVVTMVWPJSVWPUUBUVJUUGVVSLLVWPLSVWPWFZVWPUUFVVRKKVWPKSVWPBBCCUUEVVQVW
+      PUUBUVJUUDUUDVWPUUDSVWQTVWPBSVWPCSWGTWGWIXIWLVBYIYJXLYPYTXAZVBUBUCAUUJYKV
+      EUUAYRUUKUUPWDUUAYRYSVWRVMUUIUUPUAAYQUUBAIZJJUUHUUOMVWSJSVWSUUBAUUGUUNLLV
+      WSLSVWSWFZVWSUUFUUMKKVWSKSVWSBBCCUUEUULVWSUUBAUUDUUDVWSUUDSVWTTVWSBSVWSCS
+      WGTWGWIWJVEYL $.
+  $}
+
+  ${
+    $( The constant sequence zero is an assignment of the standard model.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntasg $p |- ( NN0 X. { 0 } ) e. ( NN0 ^m NN0 ) $=
+      ( cn0 cc0 csn cxp cmap co wcel wf fconst6 cvv wb nn0ex elmapg mp2an mpbir
+      0nn0 ) ABCDZAAEFGZAAQHZABAPIAJGZTRSKLLAAQJJMNO $.
+  $}
+
+  ${
+    $d f A $.
+    $d f B $.
+    $d f C $.
+    $d f F $.
+    $( The standard model satisfies an equation between ground terms exactly
+       when it holds between their values at any one pair of assignments, by ~
+       rzntval .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntsateq $p |- ( ( ( B e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) /\ (
+        ( A e. ( STerm ` 0 ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` 0 ) /\ (
+        TSh ` C ) = C ) ) ) -> ( ( CCfld |`s NN0 ) |=n ( A =n C ) <-> ( B ( (
+        TValn ` ( CCfld |`s NN0 ) ) ` A ) F ) = ( B ( ( TValn ` ( CCfld |`s NN0
+        ) ) ` C ) F ) ) ) $=
+      ( vf cn0 co wcel wa cc0 cfv wceq cvv wb simpld jca syl3anc stdnmap adantr
+      syl cmap csterm ctsh ccnfld cress ceqn cmodn wbr ctvaln cbs wral cv csatn
+      csform ovex a1i simprd 0nn0 stermelnn0 sformeq mpbird eleqtrdi satnimodn0
+      simpr satneqb biantrurd bitr4d eleqtrrdi rzntval syl2anc eqeq12d ralbidva
+      simpl bitrd c0 wne ne0i r19.3rzv ) BFFUAGZHZDVSHZIZAJUBKZHZAUCKALZIZCWCHZ
+      CUCKCLZIZIZIZUDFUEGZACUFGZUGUHZBDAWLUIKZKZGZBDCWOKZGZLZEWLUJKFUAGZUKZWTWK
+      WNBEULZWMWLUMKKUHZEXAUKZXBWKWLMHZWMJUNKHZBXAHZWNXENXFWKUDFUEUOUPZWKXGWDWG
+      IZWKWDWGWKWDWEWKWFWIWBWJVDZOZOZWKWGWHWKWFWIXKUQZOZPWKJFHZAFHZCFHZXGXJNXPW
+      KURUPWKWDXQXMAJUSTZWKWGXRXOCJUSTZACJUTQVAWKBVSXAWKVTWAWBWJVMZOZRVBZWMBEMW
+      LVCQWKXDWTEXAWKXCXAHZIZXDBXCWPGZBXCWRGZLZWTYEXDXHYDIZYHIZYHYEXFXQXRXDYJNW
+      KXFYDXISWKXQYDXSSWKXRYDXTSABCXCMWLVEQYEYIYHYEXHYDWKXHYDYCSWKYDVDZPVFVGYEY
+      FWQYGWSYEVTVTIZXCVSHZWAIZIZWFYFWQLYEYLYNYEVTVTWKVTYDYBSZYPPYEYMWAYEXCXAVS
+      YKRVHWKWAYDWKVTWAYAUQZSPPZWKWFYDXLSABBXCDVIVJYEYOWIYGWSLYRWKWIYDXNSCBBXCD
+      VIVJVKVNVLVNWKXAVOVPZWTXBNWKDXAHYSWKDVSXAYQRVBXADVQTWTEXAVRTVG $.
+  $}
+
+  ${
+    $d f A $.
+    $d f B $.
+    $d f C $.
+    $d f F $.
+    $( The standard model satisfies an inequality ` A <n C ` between ground
+       terms exactly when it holds between their values at any one pair of
+       assignments, by ~ rzntval .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntsatlt $p |- ( ( ( B e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) /\ (
+        ( A e. ( STerm ` 0 ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` 0 ) /\ (
+        TSh ` C ) = C ) ) ) -> ( ( CCfld |`s NN0 ) |=n ( A <n C ) <-> ( B ( (
+        TValn ` ( CCfld |`s NN0 ) ) ` A ) F ) < ( B ( ( TValn ` ( CCfld |`s NN0
+        ) ) ` C ) F ) ) ) $=
+      ( vf cn0 co wcel wa cc0 cfv wceq wbr cvv wb simpld jca syl adantr syl2anc
+      cmap csterm ctsh ccnfld cress cltn cmodn ctvaln cplt clt cbs csatn csform
+      wral ovex a1i simpr simprd 0nn0 stermelnn0 sformlt syl3anc mpbird stdnmap
+      cv eleqtrdi satnimodn0 satnltb biantrurd bitr4d eleqtrrdi rzntval breq12d
+      simpl bitrd ralbidva c0 wne ne0i r19.3rzv rzntvalcl stdnlt ) BFFUAGZHZDWC
+      HZIZAJUBKZHZAUCKALZIZCWGHZCUCKCLZIZIZIZUDFUEGZACUFGZUGMZBDAWPUHKZKZGZBDCW
+      SKZGZWPUIKZMZXAXCUJMZWOWRXEEWPUKKFUAGZUNZXEWOWRBEVEZWQWPULKKMZEXGUNZXHWOW
+      PNHZWQJUMKHZBXGHZWRXKOXLWOUDFUEUOUPZWOXMWHWKIZWOWHWKWOWHWIWOWJWMWFWNUQZPZ
+      PZWOWKWLWOWJWMXQURZPZQWOJFHZAFHZCFHZXMXPOYBWOUSUPWOWHYCXSAJUTRZWOWKYDYACJ
+      UTRZACJVAVBVCWOBWCXGWOWDWEWFWNVNZPZVDVFZWQBENWPVGVBWOXJXEEXGWOXIXGHZIZXJB
+      XIWTGZBXIXBGZXDMZXEYKXJXNYJIZYNIZYNYKXLYCYDXJYPOWOXLYJXOSWOYCYJYESWOYDYJY
+      FSABCXINWPVHVBYKYOYNYKXNYJWOXNYJYISWOYJUQZQVIVJYKYLXAYMXCXDYKWDWDIZXIWCHZ
+      WEIZIZWJYLXALYKYRYTYKWDWDWOWDYJYHSZUUBQYKYSWEYKXIXGWCYQVDVKWOWEYJWOWDWEYG
+      URZSQQZWOWJYJXRSABBXIDVLTYKUUAWMYMXCLUUDWOWMYJXTSCBBXIDVLTVMVOVPVOWOXGVQV
+      RZXEXHOWODXGHUUEWODWCXGUUCVDVFXGDVSRXEEXGVTRVJWOXAFHZXCFHZXEXFOWOWFWHUUFY
+      GXSABDWATWOWFWKUUGYGYACBDWATXAXCWBTVO $.
+  $}
+
+  ${
+    $( Adding a sentence to ` R0n ` gives a theory that contains the
+       equality axioms and proves that sentence.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntexth $p |- ( A e. ( SForm ` 0 ) -> ( ( EQn C_ ( R0n u. { A } ) /\ (
+        R0n u. { A } ) C_ ( SForm ` 0 ) ) /\ ( R0n u. { A } ) |-n A ) ) $=
+      ( cc0 csform cfv wcel ceqthn crzn csn cun wa cprvn eqthnssrzn ssun1 sstri
+      wss wbr a1i jca cvv syl rznss id snssd unssd rznex snex unexg mp2an snidg
+      elun2 prvnax syl3anc ) ABCDZEZFGAHZIZOZUPUMOZJUPAKPZUNUQURUQUNFGUPLGUOMNQ
+      UNGUOUMGUMOUNUAQUNAUMUNUBZUCUDZRUNURUPSEZAUPEZUSVAVBUNGSEUOSEVBUEAUFGUOSS
+      UGUHQUNAUOEZVCUNUNVDUTAUMUITAUOGUJTAUPSUKULR $.
+  $}
+
+  ${
+    $( A theorem of ` R0n ` is a theorem of every extension of ` R0n ` by
+       one sentence.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntextp $p |- ( R0n |-n B -> ( R0n u. { A } ) |-n B ) $=
+      ( crzn cprvn wbr csn cun wss cvv wcel ssun1 a1i rznex snex unexg mp2an id
+      prvnss syl3anc ) CBDEZCCAFZGZHZUBIJZTUBBDEUCTCUAKLUDTCIJUAIJUDMANCUAIIOPL
+      TQBCUBIRS $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for ground atomic sentences:  if an equation
+       between ground terms holds in the standard model, then ` R0n ` proves
+       it.  Both terms are provably equal to the numerals of their values by ~
+       rzntnum .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntcpeq $p |- ( ( ( A e. ( STerm ` 0 ) /\ ( TSh ` A ) = A ) /\ ( C e.
+        ( STerm ` 0 ) /\ ( TSh ` C ) = C ) ) -> ( ( CCfld |`s NN0 ) |=n ( A =n
+        C ) -> R0n |-n ( A =n C ) ) ) $=
+      ( cc0 cfv wcel ctsh wceq wa cn0 ceqn wbr crzn cprvn cnumn a1i jca rzntnum
+      co simpld syl2anc csterm ccnfld cress cmodn csn ctvaln cmap rzntasg simpl
+      cxp simprd simpr rzntsateq mpbid fveq2d oveq2d breqtrrd ceqthn wss csform
+      wb wi eqthnssrzn rzntvalcl 0nn0 numnsterm eqthnpsym mpd w3a 3jca eqthnptr
+      rznss ex ) ACUADZEZAFDAGZHZBVNEZBFDBGZHZHZUBIUCRZABJRZUDKZLWCMKZWAWDHZLAI
+      CUEUJZWGAWBUFDZDRZNDZJRMKZLWJBJRMKZHZWEWFWKWLWFWGIIUGREZWNHZVQWKWFWNWNWNW
+      FUHOZWPPZWFVQVTWAWDUIZSZAWGWGQTWFLBWJJRZMKZWLWFLBWGWGBWHDRZNDZJRZWTMWFWOV
+      TLXDMKWQWFVQVTWRUKZBWGWGQTWFWJXCBJWFWIXBNWFWDWIXBGZWAWDULWFWOWAWDXFVAWQWR
+      AWGBWGUMTUNUOUPUQWFURLUSZLCUTDUSZHZVRWJVNEZHXAWLVBWFXGXHXGWFVCOXHWFVLOPZW
+      FVRXJWFVRVSXESZWFWIIEZCIEZXJWFWOVOXMWQWFVOVPWSSZAWGWGVDTXNWFVEOCWIVFTZPBW
+      JLVGTVHPWFXIVOXJVRVIWMWEVBXKWFVOXJVRXOXPXLVJAWJBLVKTVHVM $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for ground atomic sentences:  if an equation
+       between ground terms fails in the standard model, then ` R0n ` proves
+       the inequation.  Both terms are provably equal to the numerals of their
+       values by ~ rzntnum .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntcpne $p |- ( ( ( A e. ( STerm ` 0 ) /\ ( TSh ` A ) = A ) /\ ( C e.
+        ( STerm ` 0 ) /\ ( TSh ` C ) = C ) ) -> ( -. ( CCfld |`s NN0 ) |=n ( A
+        =n C ) -> R0n |-n ( A =/=n C ) ) ) $=
+      ( cc0 cfv wcel wceq wa cn0 co ceqn wbr cprvn cbotn0 simpld jca stermelnn0
+      crzn syl syl3anc syl2anc csterm ctsh ccnfld cress cmodn cnen cfneg csform
+      wn csn cun simpl simprd 0nn0 a1i sformeq mpbird cxp ctvaln cnumn sformbot
+      wb cmap rzntasg rzntnum rzntextp ceqthn wss rzntvalcl numnsterm eqthnpsym
+      wi rzntexth mpd w3a 3jca eqthnptr wne simpr rzntsateq mtbid neqned rznpne
+      fnegeq breqtrrd prvndcon eqthnpraa breqtrd ex ) ACUADZEZAUBDAFZGZBWJEZBUB
+      DBFZGZGZUCHUDIZABJIZUEKZUIZQABUFIZLKWQXAGZQWSUGDZXBLXCWSCUHDZEZQWSUJUKZML
+      KZQXDLKXCXFWKWNGZXCWKWNXCWKWLXCWMWPWQXAULZNZNZXCWNWOXCWMWPXJUMZNZOXCCHEZA
+      HEZBHEZXFXIVBXOXCUNUOZXCWKXPXLACPRZXCWNXQXNBCPRZABCUPSUQZXCMXEEZXGHCUJURZ
+      YCAWRUSDZDIZUTDZYCYCBYDDIZUTDZJIZLKZXGYIUGDZLKXHXCXOYBXRCVARXCXGYFBJILKZX
+      GBYHJIZLKZGZYJXCYLYNXCXGYFAJILKZXGWSLKZGZYLXCYPYQXCXGAYFJIZLKZYPXCQYSLKZY
+      TXCYCHHVCIEZUUBGZWMUUAXCUUBUUBUUBXCVDUOZUUDOZXKAYCYCVETWSYSVFRXCVGXGVHXGX
+      EVHGZWKYFWJEZGYTYPVLXCUUFYQXCXFUUFYQGYAWSVMRZNZXCWKUUGXLXCYEHEZXOUUGXCUUC
+      WKUUJUUEXLAYCYCVITZXRCYEVJTZOAYFXGVKTVNXCUUFYQUUHUMOXCUUFUUGWKWNVOYRYLVLU
+      UIXCUUGWKWNUULXLXNVPYFABXGVQTVNXCQYMLKZYNXCUUCWPUUMUUEXMBYCYCVETWSYMVFROX
+      CUUFUUGWNYHWJEZVOYOYJVLUUIXCUUGWNUUNUULXNXCYGHEZXOUUNXCUUCWNUUOUUEXNBYCYC
+      VITZXRCYGVJTZVPYFBYHXGVQTVNXCXGYFYHUFIZYKLXCQUURLKZXGUURLKXCUUJUUOYEYGVRU
+      USUUKUUPXCYEYGXCWTYEYGFZWQXAVSXCUUCWQWTUUTVBUUEXJAYCBYCVTTWAWBYEYGWCSWSUU
+      RVFRXCYFHEZYHHEZYKUURFXCUUGUVAUULYFCPRXCUUNUVBUUQYHCPRYFYHWDTWEYIMXGWFSWS
+      QWGTXCXPXQXDXBFXSXTABWDTWHWI $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for ground atomic sentences:  if the standard
+       model satisfies ` A <n C ` for ground terms, then ` R0n ` proves it.
+       Both terms are provably equal to the numerals of their values by ~
+       rzntnum .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntcplt $p |- ( ( ( A e. ( STerm ` 0 ) /\ ( TSh ` A ) = A ) /\ ( C e.
+        ( STerm ` 0 ) /\ ( TSh ` C ) = C ) ) -> ( ( CCfld |`s NN0 ) |=n ( A <n
+        C ) -> R0n |-n ( A <n C ) ) ) $=
+      ( cc0 cfv wcel ctsh wceq wa cn0 co wbr crzn cprvn ceqn a1i simpld syl2anc
+      jca wi mpd csterm ccnfld cress cltn cmodn csn cxp ctvaln w3a cmap rzntasg
+      cnumn simpl rzntnum ceqthn wss csform eqthnssrzn rzntvalcl 0nn0 numnsterm
+      rznss eqthnpsym simprd clt simpr wb rzntsatlt mpbid syl3anc 3jca eqthnplt
+      rznplt ex ) ACUADZEZAFDAGZHZBVOEZBFDBGZHZHZUBIUCJZABUDJZUEKZLWDMKZWBWEHZL
+      ICUFUGZWHAWCUHDZDJZULDZANJMKZLWHWHBWIDJZULDZBNJMKZLWKWNUDJMKZUIZWFWGWLWOW
+      PWGLAWKNJMKZWLWGWHIIUJJEZWSHZVRWRWGWSWSWSWGUKOZXARZWGVRWAWBWEUMZPZAWHWHUN
+      QWGUOLUPZLCUQDUPZHZVPWKVOEZHWRWLSWGXEXFXEWGUROXFWGVBORZWGVPXHWGVPVQXDPZWG
+      WJIEZCIEZXHWGWTVPXKXBXJAWHWHUSQZXLWGUTOZCWJVAQZRAWKLVCQTWGLBWNNJMKZWOWGWT
+      WAXPXBWGVRWAXCVDZBWHWHUNQWGXGVSWNVOEZHXPWOSXIWGVSXRWGVSVTXQPZWGWMIEZXLXRW
+      GWTVSXTXBXSBWHWHUSQZXNCWMVAQZRBWNLVCQTWGXKXTWJWMVEKZWPXMYAWGWEYCWBWEVFWGW
+      TWBWEYCVGXBXCAWHBWHVHQVIWJWMVMVJVKWGXGXHVPHZXRVSHZHWQWFSXIWGYDYEWGXHVPXOX
+      JRWGXRVSYBXSRRWKAWNBLVLQTVN $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for ground atomic sentences:  if the standard
+       model does not satisfy ` A <n C ` for ground terms, then ` R0n ` proves
+       ` A -.<n C ` .  Both terms are provably equal to the numerals of their
+       values by ~ rzntnum .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rzntcpnlt $p |- ( ( ( A e. ( STerm ` 0 ) /\ ( TSh ` A ) = A ) /\ ( C e.
+        ( STerm ` 0 ) /\ ( TSh ` C ) = C ) ) -> ( -. ( CCfld |`s NN0 ) |=n ( A
+        <n C ) -> R0n |-n ( A -.<n C ) ) ) $=
+      ( cc0 cfv wcel wceq wa cn0 co wbr crzn cprvn cbotn0 simpld jca stermelnn0
+      syl syl3anc syl2anc rzntextp csterm ctsh ccnfld cress cltn cmodn wn cnltn
+      cfneg csform csn cun simpl simprd wb 0nn0 a1i sformlt mpbird ctvaln cnumn
+      cxp sformbot ceqn w3a cmap rzntasg rzntnum ceqthn rzntexth 3jca rzntvalcl
+      wss wi numnsterm eqthnplt mpd clt simpr rzntsatlt rznpnlt fneglt breqtrrd
+      mtbid prvndcon eqthnpraa breqtrd ex ) ACUADZEZAUBDAFZGZBWIEZBUBDBFZGZGZUC
+      HUDIZABUEIZUFJZUGZKABUHIZLJWPWTGZKWRUIDZXALXBWRCUJDZEZKWRUKULZMLJZKXCLJXB
+      XEWJWMGZXBWJWMXBWJWKXBWLWOWPWTUMZNZNZXBWMWNXBWLWOXIUNZNZOXBCHEZAHEZBHEZXE
+      XHUOXNXBUPUQZXBWJXOXKACPQZXBWMXPXMBCPQZABCURRUSZXBMXDEZXFHCUKVBZYBAWQUTDZ
+      DIZVADZYBYBBYCDIZVADZUEIZLJZXFYHUIDZLJXGXBXNYAXQCVCQXBXFAYEVDIZLJZXFBYGVD
+      IZLJZXFWRLJZVEZYIXBYLYNYOXBKYKLJZYLXBYBHHVFIEZYRGZWLYQXBYRYRYRXBVGUQZYTOZ
+      XJAYBYBVHSWRYKTQXBKYMLJZYNXBYSWOUUBUUAXLBYBYBVHSWRYMTQXBVIXFVMXFXDVMGZYOX
+      BXEUUCYOGXTWRVJQZUNVKXBUUCWJYEWIEZGZWMYGWIEZGZGYPYIVNXBUUCYOUUDNXBUUFUUHX
+      BWJUUEXKXBYDHEZXNUUEXBYSWJUUIUUAXKAYBYBVLSZXQCYDVOSZOXBWMUUGXMXBYFHEZXNUU
+      GXBYSWMUULUUAXMBYBYBVLSZXQCYFVOSZOOAYEBYGXFVPSVQXBXFYEYGUHIZYJLXBKUUOLJZX
+      FUUOLJXBUUIUULYDYFVRJZUGUUPUUJUUMXBWSUUQWPWTVSXBYSWPWSUUQUOUUAXIAYBBYBVTS
+      WDYDYFWARWRUUOTQXBYEHEZYGHEZYJUUOFXBUUEUURUUKYECPQXBUUGUUSUUNYGCPQYEYGWBS
+      WCYHMXFWERWRKWFSXBXOXPXCXAFXRXSABWBSWGWH $.
+  $}
+
 
 
 $(

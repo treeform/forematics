@@ -652162,6 +652162,35 @@ $)
 
 
 $(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  The Ackermann function
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c PRAck $.
+
+  $( Extend class notation with the Ackermann function. $)
+  cprack $a class PRAck $.
+
+  ${
+    $d f j n u v $.
+    $( Define the Ackermann function as a sequence of functions on the
+       nonnegative integers:  ` ( PRAck `` 0 ) ` is the successor function,
+       and ` ( ( PRAck `` ( m + 1 ) ) `` n ) ` applies ` ( PRAck `` m ) `
+       to 1 repeatedly, ` ( n + 1 ) ` times.  This is the two argument
+       function of Ackermann and Peter.  It is computable but grows faster
+       than every primitive recursive function.  Compare ` Ack ` in a
+       mathbox, which is not available in this part.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2 AI
+       model, not by a human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-prack $a |- PRAck = seq 0 ( ( f e. _V , j e. _V |-> ( n e. NN0 |->
+          ( seq 0 ( ( u e. _V , v e. _V |-> ( f ` u ) ) , ( NN0 X. { 1 } ) )
+            ` ( n + 1 ) ) ) ) ,
+        ( NN0 X. { ( n e. NN0 |-> ( n + 1 ) ) } ) ) $.
+  $}
+
+
+$(
 ###############################################################################
   INCOMPLETENESS OF ARITHMETIC
 ###############################################################################
@@ -683602,6 +683631,9 @@ htmldef "TMComp" as 'TMComp';
 htmldef "PREval" as 'PREval';
  althtmldef "PREval" as 'PREval';
  latexdef "PREval" as "\mathrm{PREval}";
+htmldef "PRAck" as 'PRAck';
+ althtmldef "PRAck" as 'PRAck';
+ latexdef "PRAck" as "\mathrm{PRAck}";
 htmldef "TMBlk" as 'TMBlk';
  althtmldef "TMBlk" as 'TMBlk';
  latexdef "TMBlk" as "\mathrm{TMBlk}";

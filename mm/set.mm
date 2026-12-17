@@ -573170,6 +573170,591 @@ $)
       ) $.
   $}
 
+  ${
+    $d g x N $.
+    $( Unfolding lemma for the levels ` TLv ` of a code: the value at a
+       nonnegative integer is computed from the values below it, from ~ df-tlv
+       with ~ nn0frecsval .  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvval $p |- ( N e. NN0 -> ( TLv ` N ) = if ( ( CTag ` N ) = 0 , ( ZZ>=
+        ` ( ( CArg ` N ) + 1 ) ) , if ( ( CTag ` N ) = 1 , NN0 , if ( ( N = 0n
+        \/ N = 1n ) , NN0 , if ( ( ( CTag ` N ) = 4 \/ ( CTag ` N ) = 5 ) , ( (
+        ( TLv |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) i^i ( ( TLv |` ( 0 ..^ N ) ) `
+        ( CSnd ` N ) ) ) , (/) ) ) ) ) ) $=
+      ( vx cn0 cfv cc0 wceq c1 cuz czeron conen wo c4 c5 c0 ifex fveq2d eqeq12d
+      cif eqidd ifbieq12d vg wcel cctag ccarg caddc co ccfst ctlv cfzo cres cin
+      ccsnd cvv fvex nn0ex inex1 0ex cv df-tlv wa simpl oveq12d orbi12d fveq12d
+      simpr ineq12d nn0frecsval mpan2 ) ACUBAUCDZEFZAUDDZGUEUFZHDZVIGFZCAIFZAJF
+      ZKZCVILFZVIMFZKZAUGDZUHEAUIUFUJZDZAULDZWBDZUKZNRZRZRZRZUMUBAUHDWJFVJVMWIV
+      LHUNVNCWHUOVQCWGUOVTWFNWCWEWAWBUNUPUQOOOOBBURZUCDZEFZWKUDDZGUEUFZHDZWLGFZ
+      CWKIFZWKJFZKZCWLLFZWLMFZKZWKUGDZUAURZDZWKULDZXEDZUKZNRZRZRZRWJUAUHAUMBUAU
+      SWKAFZXEWBFZUTZWMVJWPXLVMWIXOWLVIEEXOWKAUCXMXNVAZPZXOESQXOWOVLHXOWNVKGGUE
+      XOWKAUDXPPXOGSZVBPXOWQVNCXKCWHXOWLVIGGXQXRQXOCSZXOWTVQCXJCWGXOWRVOWSVPXOW
+      KAIIXPXOISQXOWKAJJXPXOJSQVCXSXOXCVTXINWFNXOXAVRXBVSXOWLVILLXQXOLSQXOWLVIM
+      MXQXOMSQVCXOXFWCXHWEXOXDWAXEWBXMXNVEZXOWKAUGXPPVDXOXGWDXEWBXTXOWKAULXPPVD
+      VFXONSTTTTVGVH $.
+  $}
+
+  ${
+    $( If ` N ` is in both values of the restriction of ` TLv ` below ` X `
+       at ` A ` and ` B ` , then ` A ` and ` B ` are below ` X ` and ` N ` is
+       in ` ( TLv `` A ) ` and ` ( TLv `` B ) ` .  Lemma for ~ tlvss and ~
+       sterminv .  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvbinlem $p |- ( N e. ( ( ( TLv |` ( 0 ..^ X ) ) ` A ) i^i ( ( TLv |`
+        ( 0 ..^ X ) ) ` B ) ) -> ( ( A e. ( 0 ..^ X ) /\ B e. ( 0 ..^ X ) ) /\
+        ( N e. ( TLv ` A ) /\ N e. ( TLv ` B ) ) ) ) $=
+      ( ctlv cc0 cfzo cfv cin wcel wa cdm elinel1 elfvdm syl eleqtrdi jca fvres
+      wceq eleqtrd co cres dmres elinel2 ) CAEFDGUAZUBZHZBUFHZIJZAUEJZBUEJZKCAE
+      HZJZCBEHZJZKUIUJUKUIAUEELZIZJUJUIAUFLZUQUICUGJAURJCUGUHMZCAUFNOEUEUCZPAUE
+      UPMOZUIBUQJUKUIBURUQUICUHJBURJCUGUHUDZCBUFNOUTPBUEUPMOZQUIUMUOUICUGULUSUI
+      UJUGULSVAAUEEROTUICUHUNVBUIUKUHUNSVCBUEEROTQQ $.
+  $}
+
+  ${
+    $( The levels of the code of a bound variable of index ` A ` are the
+       numbers greater than ` A ` .  This is set.mm infrastructure for codes of
+       terms, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvbvar $p |- ( A e. NN0 -> ( TLv ` ( BVar ` A ) ) = ( ZZ>= ` ( A + 1 )
+        ) ) $=
+      ( cn0 wcel cbvar cfv ctlv ccarg c1 caddc co cuz cctag cc0 czeron conen wo
+      wceq c4 cif eqtrd ccfst cfzo cres ccsnd cin tcbvarcl tlvval syl tcbvartag
+      c5 c0 iftrued tcbvararg oveq1d fveq2d ) ABCZADEZFEZUQGEZHIJZKEZAHIJZKEUPU
+      RUQLEZMQZVAVCHQBUQNQUQOQPBVCRQVCUJQPUQUAEFMUQUBJUCZEUQUDEVEEUEUKSSSZSZVAU
+      PUQBCURVGQAUFUQUGUHUPVDVAVFAUIULTUPUTVBKUPUSAHIAUMUNUOT $.
+  $}
+
+  ${
+    $( Every nonnegative integer is a level of the code of a free variable.
+       This is set.mm infrastructure for codes of terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvfvar $p |- ( A e. NN0 -> ( TLv ` ( FVar ` A ) ) = NN0 ) $=
+      ( cn0 wcel cfvar cfv ctlv cctag cc0 ccarg c1 caddc co cuz czeron conen wo
+      wceq c4 cif eqtrd ccfst cfzo cres ccsnd cin tcfvarcl tlvval syl tcfvartag
+      c5 c0 wne 0re 0lt1 ltneii necomi a1i eqnetrd neneqd iffalsed iftrued ) AB
+      CZADEZFEZVCGEZHQZVCIEJKLMEZVEJQZBVCNQVCOQPBVERQVEUJQPVCUAEFHVCUBLUCZEVCUD
+      EVIEUEUKSSZSZSZBVBVCBCVDVLQAUFVCUGUHVBVLVKBVBVFVGVKVBVEHVBVEJHAUIZJHULVBH
+      JHJUMUNUOUPUQURUSUTVBVHBVJVMVATT $.
+  $}
+
+  ${
+    $( Every nonnegative integer is a level of the code ` 0n ` of zero.
+       This is set.mm infrastructure for codes of terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvzero $p |- ( TLv ` 0n ) = NN0 $=
+      ( czeron ctlv cfv wceq conen wo cn0 cctag cc0 cif tczerotag ltneii necomi
+      co c1 c2 eqnetri neii iffalsei eqtri c4 c5 ccfst cfzo cres ccsnd c0 ccarg
+      cin caddc cuz wcel tczeronn0 tlvval ax-mp 0re 2pos 1lt2 eqid orci iftruei
+      1re ) ABCZAADZAEDZFZGAHCZUADVGUBDFAUCCBIAUDNUEZCAUFCVHCUIUGJZJZGVCVGODZGV
+      JJZVJVCVGIDZAUHCOUJNUKCZVLJZVLAGULVCVODUMAUNUOVMVNVLVGIVGPIKIPIPUPUQLMQRS
+      TVKGVJVGOVGPOKOPOPVBURLMQRSTVFGVIVDVEAUSUTVAT $.
+  $}
+
+  ${
+    $( Every nonnegative integer is a level of the code ` 1n ` of one.  This
+       is set.mm infrastructure for codes of terms, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvone $p |- ( TLv ` 1n ) = NN0 $=
+      ( conen ctlv cfv czeron wo cn0 cctag cc0 co cif c1 tconetag ltneii necomi
+      wceq c3 eqnetri neii iffalsei eqtri c4 c5 ccfst cfzo cres ccsnd cin ccarg
+      caddc cuz wcel tconenn0 tlvval ax-mp 0re 3pos 1re 1lt3 eqid olci iftruei
+      c0 ) ABCZADOZAAOZEZFAGCZUAOVGUBOEAUCCBHAUDIUEZCAUFCVHCUGVBJZJZFVCVGKOZFVJ
+      JZVJVCVGHOZAUHCKUIIUJCZVLJZVLAFUKVCVOOULAUMUNVMVNVLVGHVGPHLHPHPUOUPMNQRST
+      VKFVJVGKVGPKLKPKPUQURMNQRSTVFFVIVEVDAUSUTVAT $.
+  $}
+
+  ${
+    $( The levels of the code ` ( A +n B ) ` of a sum are the common levels
+       of its two arguments.  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvpln $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( TLv ` ( A +n B ) ) = ( (
+        TLv ` A ) i^i ( TLv ` B ) ) ) $=
+      ( cn0 wcel wa co ctlv cfv cc0 cin wceq c1 czeron conen wo c4 cif iffalsed
+      wne eqtrd cpln ccfst cfzo cres ccsnd cctag ccarg caddc cuz tcplncl tlvval
+      c5 c0 syl tcplntag 0re 4pos ltneii necomi a1i eqnetrd neneqd 1re tcplnne0
+      1lt4 wn tcplnne1 jca neanior sylib orcd iftrued tcplnfst fveq2d clt simpl
+      wbr tcplngt1 nn0frecsres syl3anc tcplnsnd simpr tcplngt2 ineq12d ) ACDZBC
+      DZEZABUAFZGHZWHUBHZGIWHUCFUDZHZWHUEHZWKHZJZAGHZBGHZJWGWIWHUFHZIKZWHUGHLUH
+      FUIHZWRLKZCWHMKWHNKOZCWRPKZWRULKZOZWOUMQZQZQZQZWOWGWHCDZWIXIKABUJZWHUKUNW
+      GXIXFWOWGXIXGXFWGXIXHXGWGWSWTXHWGWRIWGWRPIABUOZPISWGIPIPUPUQURUSUTVAVBRWG
+      XACXGWGWRLWGWRPLXLPLSWGLPLPVCVEURUSUTVAVBRTWGXBCXFWGWHMSZWHNSZEXBVFWGXMXN
+      ABVDABVGVHWHMWHNVIVJRTWGXEWOUMWGXCXDXLVKVLTTWGWLWPWNWQWGWLAWKHZWPWGWJAWKA
+      BVMVNWGXJWEAWHVOVQXOWPKXKWEWFVPABVRGAWHVSVTTWGWNBWKHZWQWGWMBWKABWAVNWGXJW
+      FBWHVOVQXPWQKXKWEWFWBABWCGBWHVSVTTWDT $.
+  $}
+
+  ${
+    $( The levels of the code ` ( A .n B ) ` of a product are the common
+       levels of its two arguments.  This is set.mm infrastructure for codes of
+       terms, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvmun $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( TLv ` ( A .n B ) ) = ( (
+        TLv ` A ) i^i ( TLv ` B ) ) ) $=
+      ( cn0 wcel wa co ctlv cfv cc0 cin wceq c1 czeron conen wo c5 cif iffalsed
+      wne eqtrd cmun ccfst cfzo cres ccsnd cctag ccarg caddc cuz tcmuncl tlvval
+      c4 c0 syl tcmuntag 0re 5pos ltneii necomi a1i eqnetrd neneqd 1re tcmunne0
+      1lt5 wn tcmunne1 jca neanior sylib olcd iftrued tcmunfst fveq2d clt simpl
+      wbr tcmungt1 nn0frecsres syl3anc tcmunsnd simpr tcmungt2 ineq12d ) ACDZBC
+      DZEZABUAFZGHZWHUBHZGIWHUCFUDZHZWHUEHZWKHZJZAGHZBGHZJWGWIWHUFHZIKZWHUGHLUH
+      FUIHZWRLKZCWHMKWHNKOZCWRULKZWRPKZOZWOUMQZQZQZQZWOWGWHCDZWIXIKABUJZWHUKUNW
+      GXIXFWOWGXIXGXFWGXIXHXGWGWSWTXHWGWRIWGWRPIABUOZPISWGIPIPUPUQURUSUTVAVBRWG
+      XACXGWGWRLWGWRPLXLPLSWGLPLPVCVEURUSUTVAVBRTWGXBCXFWGWHMSZWHNSZEXBVFWGXMXN
+      ABVDABVGVHWHMWHNVIVJRTWGXEWOUMWGXDXCXLVKVLTTWGWLWPWNWQWGWLAWKHZWPWGWJAWKA
+      BVMVNWGXJWEAWHVOVQXOWPKXKWEWFVPABVRGAWHVSVTTWGWNBWKHZWQWGWMBWKABWAVNWGXJW
+      FBWHVOVQXPWQKXKWEWFWBABWCGBWHVSVTTWDT $.
+  $}
+
+  ${
+    $d m n x X $.
+    $( The levels of a number are nonnegative integers.  Proved by strong
+       induction with ~ nn0frecsind .  This is set.mm infrastructure for codes
+       of terms, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tlvss $p |- ( X e. NN0 -> ( TLv ` X ) C_ NN0 ) $=
+      ( vx vn cn0 wcel ctlv cfv wss wa cc0 co adantr simpr c0 cif iftrued eqtrd
+      wceq eleqtrd wn vm cv crab id cfzo wi wral ssrab2 simpl cctag ccarg caddc
+      c1 cuz cnpair cc w3a 0cn ccodetageq syl3anc simp2d peano2nn0 czeron conen
+      a1i syl wo c4 c5 ccfst cres cin tlvval eluznn0 syl2anc iffalsed tlvbinlem
+      ccsnd simpld sseldd fveq2 sseq1d elrab sylib simprd pm2.21d mpd pm2.61dan
+      noel ex ssrdv jca sylibr rgen nn0frecsind mp2an eleqtrrdi ) ADEZWRAFGZDHZ
+      WRABUBZFGZDHZBDUCZEWRWTIWRADXDWRUDXDDHJCUBZUEKZXDHZXEXDEZUFZCDUGXDDRXCBDU
+      HXICDXEDEZXGXHXJXGIZXJXEFGZDHZIXHXKXJXMXJXGUIZXKUAXLDXKUAUBZXLEZXODEZXKXP
+      IZXEUJGZJRZXQXRXTIZXEUKGZUMULKZDEZXOYCUNGZEXQYAYBDEZYDYAXSDEZYFXEXSYBUOKU
+      MULKRZYAXJXTJUPEZYGYFYHUQXRXJXTXKXJXPXNLZLXRXTMZYIYAURVEJXEUSUTVAYBVBVFYA
+      XOXLYEXRXPXTXKXPMZLYAXLXTYEXSUMRZDXEVCRXEVDRVGZDXSVHRXSVIRVGZXEVJGZFXFVKZ
+      GXEVRGZYQGVLZNOZOZOZOZYEXRXLUUCRZXTXRXJUUDYJXEVMVFZLYAXTYEUUBYKPQSXOYCVNV
+      OXRXTTZIZYMXQUUGYMIZXOXLDUUGXPYMXRXPUUFYLLZLUUHXLUUBDUUGXLUUBRZYMUUGXLUUC
+      UUBXRUUDUUFUUELUUGXTYEUUBXRUUFMVPQZLUUHYMDUUAUUGYMMPQSUUGYMTZIZYNXQUUMYNI
+      ZXOXLDUUMXPYNUUGXPUULUUILZLUUNXLUUADUUMXLUUARZYNUUMXLUUBUUAUUGUUJUULUUKLU
+      UMYMDUUAUUGUULMVPQZLUUNYNDYTUUMYNMPQSUUMYNTZIZYOXQUUSYOIZYPFGZDXOUUTYPDEZ
+      UVADHZUUTYPXDEUVBUVCIUUTXFXDYPUUSXGYOUUMXGUURUUGXGUULXRXGUUFXKXGXPXJXGMLL
+      LLLUUTYPXFEZYRXFEZUUTUVDUVEIZXOUVAEZXOYRFGEZIZUUTXOYSEUVFUVIIUUTXOXLYSUUS
+      XPYOUUMXPUURUUOLZLUUTXLYTYSUUSXLYTRZYOUUSXLUUAYTUUMUUPUURUUQLUUSYNDYTUUMU
+      URMVPQZLUUTYOYSNUUSYOMPQSYPYRXOXEVQVFZVSVSVTXCUVCBYPDXAYPRXBUVADXAYPFWAWB
+      WCWDWEUUTUVGUVHUUTUVFUVIUVMWEVSVTUUSYOTZIZXONEZXQUVOXOXLNUUSXPUVNUVJLUVOX
+      LYTNUUSUVKUVNUVLLUVOYOYSNUUSUVNMVPQSUVOUVPXQUVPTUVOXOWIVEWFWGWHWHWHWHWJWK
+      WLXCXMBXEDXAXERXBXLDXAXEFWAWBWCWMWJWNXDCWOWPWQXCWTBADXAARXBWSDXAAFWAWBWCW
+      DWE $.
+  $}
+
+  ${
+    $d n t N $.
+    $( The value of ` STerm ` of ~ df-sterm : the codes having ` N ` as a
+       level.  This is set.mm infrastructure for codes of terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stermval $p |- ( N e. NN0 -> ( STerm ` N ) = { t e. NN0 | N e. ( TLv `
+        t ) } ) $=
+      ( vn cv ctlv cfv wcel crab csterm wceq eleq1 rabbidv df-sterm nn0ex rabex
+      cn0 fvmpt ) CBCDZADEFZGZAPHBSGZAPHPIRBJTUAAPRBSKLACMUAAPNOQ $.
+  $}
+
+  ${
+    $d n t $.
+    $( The function ` STerm ` is defined on the nonnegative integers.  This
+       is set.mm infrastructure for codes of terms, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermfn $p |- STerm Fn NN0 $=
+      ( vn vt cn0 cv ctlv cfv wcel crab csterm nn0ex rabex df-sterm fnmpti ) AC
+      ADBDEFGZBCHINBCJKBALM $.
+  $}
+
+  ${
+    $d t A $.
+    $d t N $.
+    $( Membership in ` ( STerm `` N ) ` : a nonnegative integer that has ` N
+       ` as a level.  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stermel $p |- ( N e. NN0 -> ( A e. ( STerm ` N ) <-> ( A e. NN0 /\ N e.
+        ( TLv ` A ) ) ) ) $=
+      ( vt cn0 wcel csterm cfv cv ctlv crab wa stermval eleq2d wceq fveq2 elrab
+      bitrdi ) BDEZABFGZEABCHZIGZEZCDJZEADEBAIGZEZKRSUCACBLMUBUECADTANUAUDBTAIO
+      MPQ $.
+  $}
+
+  ${
+    $( Membership of a nonnegative integer in ` ( STerm `` N ) ` .  This is
+       set.mm infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermel2 $p |- ( ( N e. NN0 /\ A e. NN0 ) -> ( A e. ( STerm ` N ) <-> N
+        e. ( TLv ` A ) ) ) $=
+      ( cn0 wcel wa csterm cfv ctlv wb simpl stermel syl simpr biantrurd bitr4d
+      ) BCDZACDZEZABFGDZQBAHGDZEZTRPSUAIPQJABKLRQTPQMNO $.
+  $}
+
+  ${
+    $d n t N $.
+    $( The codes of semiterms are nonnegative integers.  This is set.mm
+       infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermss $p |- ( STerm ` N ) C_ NN0 $=
+      ( vn vt cv ctlv cfv wcel cn0 crab wss wral csterm ssrab2 a1i rgen fvmptss
+      df-sterm ax-mp ) BDZCDEFGZCHIZHJZBHKALFHJUBBHUBSHGTCHMNOBHUAHALCBQPR $.
+  $}
+
+  ${
+    $( If ` ( STerm `` N ) ` has an element then ` N ` is a nonnegative
+       integer.  This is set.mm infrastructure for codes of terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stermdm $p |- ( A e. ( STerm ` N ) -> N e. NN0 ) $=
+      ( csterm cfv wcel cdm cn0 elfvdm wfn wceq stermfn fndm ax-mp eleqtrdi ) A
+      BCDEBCFZGABCHCGIOGJKGCLMN $.
+  $}
+
+  ${
+    $( An element of ` ( STerm `` N ) ` is a nonnegative integer.  This is
+       set.mm infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermelnn0 $p |- ( A e. ( STerm ` N ) -> A e. NN0 ) $=
+      ( csterm cfv cn0 stermss sseli ) BCDEABFG $.
+  $}
+
+  ${
+    $( The code of a bound variable of index ` A ` is a semiterm with ` N `
+       bound variables if and only if ` A < N ` .  This is set.mm
+       infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermbvar $p |- ( ( N e. NN0 /\ A e. NN0 ) -> ( ( BVar ` A ) e. ( STerm
+        ` N ) <-> A < N ) ) $=
+      ( cn0 wa cbvar cfv csterm c1 caddc co cle wbr clt wb syl syl2anc bitrd cz
+      wcel nn0zd cuz ctlv simpl tcbvarcl stermel2 wceq tlvbvar eleq2d peano2nn0
+      simpr eluz nn0ltp1le bitr4d ) BCSZACSZDZAEFZBGFSZAHIJZBKLZABMLZUPURBUSUAF
+      ZSZUTUPURBUQUBFZSZVCUPUNUQCSZURVENUNUOUCZUPUOVFUNUOUJZAUDOUQBUEPUPVDVBBUP
+      UOVDVBUFVHAUGOUHQUPUSRSBRSVCUTNUPUSUPUOUSCSVHAUIOTUPBVGTUSBUKPQUPUOUNVAUT
+      NVHVGABULPUM $.
+  $}
+
+  ${
+    $( The code of a free variable is a semiterm with any number of bound
+       variables.  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stermfvar $p |- ( ( N e. NN0 /\ A e. NN0 ) -> ( FVar ` A ) e. ( STerm `
+        N ) ) $=
+      ( cn0 wcel wa cfvar cfv csterm ctlv simpl wceq simpr tlvfvar syl eleqtrrd
+      wb tcfvarcl stermel2 syl2anc mpbird ) BCDZACDZEZAFGZBHGDZBUDIGZDZUCBCUFUA
+      UBJZUCUBUFCKUAUBLZAMNOUCUAUDCDZUEUGPUHUCUBUJUIAQNUDBRST $.
+  $}
+
+  ${
+    $( The code ` 0n ` of zero is a semiterm with any number of bound
+       variables.  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stermzero $p |- ( N e. NN0 -> 0n e. ( STerm ` N ) ) $=
+      ( cn0 wcel czeron csterm ctlv id wceq tlvzero eleqtrrd tczeronn0 stermel2
+      cfv a1i wb syl2anc mpbird ) ABCZDAEMCZADFMZCZRABTRGZTBHRINJRRDBCZSUAOUBUC
+      RKNDALPQ $.
+  $}
+
+  ${
+    $( The code ` 1n ` of one is a semiterm with any number of bound
+       variables.  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stermone $p |- ( N e. NN0 -> 1n e. ( STerm ` N ) ) $=
+      ( cn0 wcel conen csterm cfv ctlv id tlvone a1i eleqtrrd tconenn0 stermel2
+      wceq wb syl2anc mpbird ) ABCZDAEFCZADGFZCZRABTRHZTBNRIJKRRDBCZSUAOUBUCRLJ
+      DAMPQ $.
+  $}
+
+  ${
+    $( The code ` ( A +n B ) ` of a sum is a semiterm with ` N ` bound
+       variables if and only if both arguments are.  This is set.mm
+       infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermpln $p |- ( ( N e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( ( A +n B )
+        e. ( STerm ` N ) <-> ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) ) )
+        $=
+      ( cn0 wcel w3a cpln co csterm cfv ctlv wa cin simp1 simp2 tcplncl syl2anc
+      wb simp3 stermel2 wceq tlvpln eleq2d bitrd elin bitrdi anbi12d bitr4d ) C
+      DEZADEZBDEZFZABGHZCIJZEZCAKJZEZCBKJZEZLZAUNEZBUNEZLULUOCUPURMZEZUTULUOCUM
+      KJZEZVDULUIUMDEZUOVFRUIUJUKNZULUJUKVGUIUJUKOZUIUJUKSZABPQUMCTQULVEVCCULUJ
+      UKVEVCUAVIVJABUBQUCUDCUPURUEUFULVAUQVBUSULUIUJVAUQRVHVIACTQULUIUKVBUSRVHV
+      JBCTQUGUH $.
+  $}
+
+  ${
+    $( The code ` ( A .n B ) ` of a product is a semiterm with ` N ` bound
+       variables if and only if both arguments are.  This is set.mm
+       infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermmun $p |- ( ( N e. NN0 /\ A e. NN0 /\ B e. NN0 ) -> ( ( A .n B )
+        e. ( STerm ` N ) <-> ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) ) )
+        $=
+      ( cn0 wcel w3a cmun co csterm cfv ctlv wa cin simp1 simp2 tcmuncl syl2anc
+      wb simp3 stermel2 wceq tlvmun eleq2d bitrd elin bitrdi anbi12d bitr4d ) C
+      DEZADEZBDEZFZABGHZCIJZEZCAKJZEZCBKJZEZLZAUNEZBUNEZLULUOCUPURMZEZUTULUOCUM
+      KJZEZVDULUIUMDEZUOVFRUIUJUKNZULUJUKVGUIUJUKOZUIUJUKSZABPQUMCTQULVEVCCULUJ
+      UKVEVCUAVIVJABUBQUCUDCUPURUEUFULVAUQVBUSULUIUJVAUQRVHVIACTQULUIUKVBUSRVHV
+      JBCTQUGUH $.
+  $}
+
+  ${
+    $( The semiterms with ` N ` bound variables are closed under the code `
+       +n ` of a sum.  This is set.mm infrastructure for codes of terms, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stermplncl $p |- ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) -> ( A
+        +n B ) e. ( STerm ` N ) ) $=
+      ( csterm cfv wcel wa cpln co id cn0 wb simpl stermdm syl stermelnn0 simpr
+      stermpln syl3anc mpbird ) ACDEZFZBUAFZGZABHIUAFZUDUDJUDCKFZAKFZBKFZUEUDLU
+      DUBUFUBUCMZACNOUDUBUGUIACPOUDUCUHUBUCQBCPOABCRST $.
+  $}
+
+  ${
+    $( The semiterms with ` N ` bound variables are closed under the code `
+       .n ` of a product.  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stermmuncl $p |- ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) -> ( A
+        .n B ) e. ( STerm ` N ) ) $=
+      ( csterm cfv wcel wa cmun co id cn0 wb simpl stermdm syl stermelnn0 simpr
+      stermmun syl3anc mpbird ) ACDEZFZBUAFZGZABHIUAFZUDUDJUDCKFZAKFZBKFZUEUDLU
+      DUBUFUBUCMZACNOUDUBUGUIACPOUDUCUHUBUCQBCPOABCRST $.
+  $}
+
+  ${
+    $d a b N $.
+    $d a b X $.
+    $( Inversion for semiterms: a semiterm with ` N ` bound variables is the
+       code of a bound variable of index below ` N ` , of a free variable, of
+       zero or one, or a sum or product of two such semiterms.  This is set.mm
+       infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sterminv $p |- ( ( N e. NN0 /\ X e. ( STerm ` N ) ) -> ( ( E. a e. NN0
+        ( a < N /\ X = ( BVar ` a ) ) \/ E. a e. NN0 X = ( FVar ` a ) ) \/ ( X
+        = 0n \/ X = 1n ) \/ E. a e. ( STerm ` N ) E. b e. ( STerm ` N ) ( X = (
+        a +n b ) \/ X = ( a .n b ) ) ) ) $=
+      ( cn0 wcel cfv wa wceq co cnpair c1 caddc simpr syl adantr syl2anc oveq1d
+      cc eqtrd csterm cctag cc0 cv clt wbr cbvar wrex cfvar wo czeron cpln cmun
+      conen w3o ccarg w3a stermelnn0 0cn a1i ccodetageq syl3anc simp2d cle ctlv
+      cuz wb simpl stermel2 mpbid c4 c5 ccfst cfzo cres ccsnd cin c0 cif tlvval
+      iftrued eleqtrd eluzle nn0ltp1le mpbird simp3d tcbvarval eqtr4d jca breq1
+      fveq2 eqeq2d anbi12d rspcev orcd 3mix1d wn ax-1cn tcfvarval olcd iffalsed
+      3mix2d tlvbinlem simprd simpld elfzonn0 eqeltrd nn0cnd ccodepair tcplnval
+      4cn oveq1 orbi12d oveq2 rspc2ev 5cn tcmunval mpjaodan 3mix3d noel pm2.21d
+      mpd pm2.61dan ) AEFZBAUAGZFZHZBUBGZUCIZCUDZAUEUFZBYJUGGZIZHZCEUHZBYJUIGZI
+      ZCEUHZUJZBUKIBUNIUJZBYJDUDZULJZIZBYJUUAUMJZIZUJZDYEUHCYEUHZUOZYGYIHZYSYTU
+      UGUUIYOYRUUIBUPGZEFZUUJAUEUFZBUUJUGGZIZHZYOUUIYHEFZUUKBYHUUJKJZLMJZIZUUIB
+      EFZYIUCSFZUUPUUKUUSUQZYGUUTYIYGYFUUTYDYFNZBAUROZPYGYINZUVAUUIUSUTUCBVAVBZ
+      VCZUUIUULUUNUUIUULUUJLMJZAVDUFZUUIAUVHVFGZFUVIUUIABVEGZUVJYGAUVKFZYIYGYFU
+      VLUVCYGYDUUTYFUVLVGYDYFVHZUVDBAVIQVJZPUUIUVKYIUVJYHLIZEYTEYHVKIZYHVLIZUJZ
+      BVMGZVEUCBVNJZVOZGBVPGZUWAGVQZVRVSZVSZVSZVSZUVJYGUVKUWGIZYIYGUUTUWHUVDBVT
+      OZPUUIYIUVJUWFUVEWATWBUVHAWCOUUIUUKYDUULUVIVGUVGYGYDYIUVMPUUJAWDQWEUUIBUC
+      UUJKJZLMJZUUMUUIBUURUWKUUIUUPUUKUUSUVFWFUUIUUQUWJLMUUIYHUCUUJKUVERRTUUIUU
+      KUUMUWKIUVGUUJWGOWHWIYNUUOCUUJEYJUUJIZYKUULYMUUNYJUUJAUEWJUWLYLUUMBYJUUJU
+      GWKWLWMWNQWOWPYGYIWQZHZUVOUUHUWNUVOHZYSYTUUGUWOYRYOUWOUUKBUUJUIGZIZYRUWOU
+      UPUUKUUSUWOUUTUVOLSFZUVBUWNUUTUVOYGUUTUWMUVDPZPUWNUVONZUWRUWOWRUTLBVAVBZV
+      CZUWOBLUUJKJZLMJZUWPUWOBUURUXDUWOUUPUUKUUSUXAWFUWOUUQUXCLMUWOYHLUUJKUWTRR
+      TUWOUUKUWPUXDIUXBUUJWSOWHYQUWQCUUJEUWLYPUWPBYJUUJUIWKWLWNQWTWPUWNUVOWQZHZ
+      YTUUHUXFYTHYTYSUUGUXFYTNXBUXFYTWQZHZUVRUUHUXHUVRHZUUGYSYTUXIUVPUUGUVQUXIU
+      VPHZUVSYEFZUWBYEFZBUVSUWBULJZIZBUVSUWBUMJZIZUJZUUGUXIUXKUVPUXIUXKAUVSVEGF
+      ZUXIUXRAUWBVEGFZUXIUVSUVTFZUWBUVTFZHZUXRUXSHZUXIAUWCFUYBUYCHUXIAUVKUWCUXH
+      UVLUVRUXFUVLUXGUWNUVLUXEYGUVLUWMUVNPPPZPUXIUVKUWDUWCUXHUVKUWDIZUVRUXHUVKU
+      WEUWDUXFUVKUWEIUXGUXFUVKUWFUWEUWNUVKUWFIUXEUWNUVKUWGUWFYGUWHUWMUWIPUWNYIU
+      VJUWFYGUWMNXATPUXFUVOEUWEUWNUXENXATPUXHYTEUWDUXFUXGNXATZPUXIUVRUWCVRUXHUV
+      RNZWATWBUVSUWBABXCOZXDZXEUXIYDUVSEFZUXKUXRVGUXHYDUVRUXFYDUXGUWNYDUXEYGYDU
+      WMUVMPPPPZUXIUXTUYJUXIUXTUYAUXIUYBUYCUYHXEZXEUVSBXFOZUVSAVIQWEZPUXIUXLUVP
+      UXIUXLUXSUXIUXRUXSUYIXDUXIYDUWBEFZUXLUXSVGUYKUXIUYAUYOUXIUXTUYAUYLXDUWBBX
+      FOZUWBAVIQWEZPUXJUXNUXPUXJBVKUVSUWBKJZKJZLMJZUXMUXJBYHUYRKJZLMJZUYTUXJUYJ
+      UYOBVUBIZUXJUUTYHSFZUVSSFZUYJUYOVUCUQZUXIUUTUVPUXHUUTUVRUXFUUTUXGUWNUUTUX
+      EUWSPPPZPUXJYHVKSUXIUVPNZVKSFUXJXKUTXGUXJUVSUXIUYJUVPUYMPZXHBXIZVBWFUXJVU
+      AUYSLMUXJYHVKUYRKVUHRRTUXJUYJUYOUXMUYTIVUIUXIUYOUVPUYPPUVSUWBXJQWHWOUUFUX
+      QBUVSUUAULJZIZBUVSUUAUMJZIZUJCDUVSUWBYEYEYJUVSIZUUCVULUUEVUNVUOUUBVUKBYJU
+      VSUUAULXLWLVUOUUDVUMBYJUVSUUAUMXLWLXMUUAUWBIZVULUXNVUNUXPVUPVUKUXMBUUAUWB
+      UVSULXNWLVUPVUMUXOBUUAUWBUVSUMXNWLXMXOZVBUXIUVQHZUXKUXLUXQUUGUXIUXKUVQUYN
+      PUXIUXLUVQUYQPVURUXPUXNVURBVLUYRKJZLMJZUXOVURBVUBVUTVURUYJUYOVUCVURUUTVUD
+      VUEVUFUXIUUTUVQVUGPVURYHVLSUXIUVQNZVLSFVURXPUTXGVURUVSUXIUYJUVQUYMPZXHVUJ
+      VBWFVURVUAVUSLMVURYHVLUYRKVVARRTVURUYJUYOUXOVUTIVVBUXIUYOUVQUYPPUVSUWBXQQ
+      WHWTVUQVBUYGXRXSUXHUVRWQZHZAVRFZUUHVVDAUVKVRUXHUVLVVCUYDPVVDUVKUWDVRUXHUY
+      EVVCUYFPVVDUVRUWCVRUXHVVCNXATWBVVDVVEUUHVVEWQVVDAXTUTYAYBYCYCYCYC $.
+  $}
+
+  ${
+    $d a b n x y z N $.
+    $d a b n x y z S $.
+    $( Structural induction for semiterms with ` N ` bound variables, in set
+       form: a set ` S ` that contains the codes of the bound variables of
+       index below ` N ` , of all free variables, of zero and one, and that is
+       closed under sums and products of its semiterms, contains all semiterms.
+       Proved by strong induction with ~ nn0frecsind and ~ sterminv .  This is
+       set.mm infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermind $p |- ( ( N e. NN0 /\ ( ( A. a e. NN0 ( a < N -> ( BVar ` a )
+        e. S ) /\ A. a e. NN0 ( FVar ` a ) e. S ) /\ ( 0n e. S /\ 1n e. S ) /\
+        A. a e. ( S i^i ( STerm ` N ) ) A. b e. ( S i^i ( STerm ` N ) ) ( ( a
+        +n b ) e. S /\ ( a .n b ) e. S ) ) ) -> ( STerm ` N ) C_ S ) $=
+      ( vx vy cn0 wcel clt wbr wi wa co simpr syl wceq adantr simprd mpd ex cfv
+      vn vz cv cbvar wral cfvar czeron cpln cmun csterm cin w3a crab stermelnn0
+      conen wss cc0 cfzo ssrab2 a1i wo w3o simpl sterminv syl2anc simpld simp1d
+      wrex breq1 fveq2 eleq1d imbi12d rspcv eqeltrd rexlimdva jaod simp2d nn0zd
+      simp3d cz tcplngt1 breqtrrd elfzo0z sylibr sseldd eleq1 elrab sylib elind
+      3jca tcplngt2 jca oveq1 anbi12d oveq2 rspc2v tcmungt1 tcmungt2 rexlimdvva
+      3jaod ralrimiva nn0frecsind eleqtrrd rabid ssrdv ) BGHZCUDZBIJZXHUEUAZAHZ
+      KZCGUFZXHUGUAZAHZCGUFZLZUHAHZUPAHZLZXHDUDZUIMZAHZXHYAUJMZAHZLZDABUKUAZULZ
+      UFCYHUFZUMZLZEYGAYKEUDZYGHZYLAHZYKYMLZYMYNYKYMNZYOYLGHZYMYNKZYOYLYREGUNZH
+      YQYRLYOYLGYSYOYMYQYPYLBUOOYKYSGPZYMYKYSGUQZURUBUDZUSMZYSUQZUUBYSHZKZUBGUF
+      YTUUAYKYREGUTVAYKUUFUBGYKUUBGHZLZUUDUUEUUHUUDLZUUGUUBYGHZUUBAHZKZLUUEUUIU
+      UGUULUUHUUGUUDYKUUGNQZUUIUUJUUKUUIUUJLZFUDZBIJZUUBUUOUEUAZPZLZFGVIZUUBUUO
+      UGUAZPZFGVIZVBZUUBUHPZUUBUPPZVBZUUBUUOUCUDZUIMZPZUUBUUOUVHUJMZPZVBZUCYGVI
+      FYGVIZVCZUUKUUNXGUUJUVOUUIXGUUJUUHXGUUDYKXGUUGXGYJVDQQQUUIUUJNBUUBFUCVEVF
+      UUNUVDUUKUVGUVNUUNUUTUUKUVCUUNUUSUUKFGUUNUUOGHZLZUUSUUKUVQUUSLZUUBUUQAUVR
+      UUPUURUVQUUSNZRUVRUUPUUQAHZUVRUUPUURUVSVGUVQUUPUVTKZUUSUVQXMUWAUUNXMUVPUU
+      IXMUUJUUHXMUUDYKXMUUGYKXMXPYKXQXTYIXGYJNZVHZVGQQQQUVQUVPXMUWAKUUNUVPNZXLU
+      WACUUOGXHUUOPZXIUUPXKUVTXHUUOBIVJUWEXJUUQAXHUUOUEVKVLVMVNOSQSVOTVPUUNUVBU
+      UKFGUVQUVBUUKUVQUVBLUUBUVAAUVQUVBNUVQUVAAHZUVBUVQXPUWFUUNXPUVPUUIXPUUJUUH
+      XPUUDYKXPUUGYKXMXPUWCRQQQQUVQUVPXPUWFKUWDXOUWFCUUOGUWEXNUVAAXHUUOUGVKVLVN
+      OSQVOTVPVQUUNUVEUUKUVFUUNUVEUUKUUNUVELUUBUHAUUNUVENUUNXRUVEUUIXRUUJUUHXRU
+      UDYKXRUUGYKXRXSYKXQXTYIUWBVRZVGQQQQVOTUUNUVFUUKUUNUVFLUUBUPAUUNUVFNUUNXSU
+      VFUUIXSUUJUUHXSUUDYKXSUUGYKXRXSUWGRQQQQVOTVQUUNUVMUUKFUCYGYGUUNUUOYGHZUVH
+      YGHZLZLZUVJUUKUVLUWKUVJUUKUWKUVJLZUUBUVIAUWKUVJNZUWLUVIAHZUVKAHZUWLYIUWNU
+      WOLZUWKYIUVJUUNYIUWJUUIYIUUJUUHYIUUDYKYIUUGYKXQXTYIUWBVTQQQQZQUWLUUOYHHZU
+      VHYHHZLZYIUWPKZUWLUWRUWSUWLAYGUUOUWLUWHUUOAHZUWKUWHUVJUWKUWHUWIUUNUWJNZVG
+      ZQZUWLUVPUWHUXBKZUWLUUOYSHZUVPUXFLZUWLUUCYSUUOUWKUUDUVJUUNUUDUWJUUIUUDUUJ
+      UUHUUDNQQZQZUWLUVPUUBWAHZUUOUUBIJZUMZUUOUUCHZUWLUVPUXKUXLUWKUVPUVJUWKUWHU
+      VPUXDUUOBUOOZQZUWLUUBUWKUUGUVJUUNUUGUWJUUIUUGUUJUUMQQZQVSZUWLUUOUVIUUBIUW
+      LUVPUVHGHZUUOUVIIJUXPUWKUXSUVJUWKUWIUXSUWKUWHUWIUXCRZUVHBUOOZQZUUOUVHWBVF
+      UWMWCWKUUOUUBWDZWEWFYRUXFEUUOGYLUUOPYMUWHYNUXBYLUUOYGWGYLUUOAWGVMWHZWIRSU
+      XEWJUWLAYGUVHUWLUWIUVHAHZUWKUWIUVJUXTQZUWLUXSUWIUYEKZUWLUVHYSHZUXSUYGLZUW
+      LUUCYSUVHUXJUWLUXSUXKUVHUUBIJZUMZUVHUUCHZUWLUXSUXKUYJUYBUXRUWLUVHUVIUUBIU
+      WLUVPUXSUVHUVIIJUXPUYBUUOUVHWLVFUWMWCWKUVHUUBWDZWEWFYRUYGEUVHGYLUVHPYMUWI
+      YNUYEYLUVHYGWGYLUVHAWGVMWHZWIRSUYFWJWMYFUWPUUOYAUIMZAHZUUOYAUJMZAHZLCDUUO
+      UVHYHYHUWEYCUYPYEUYRUWEYBUYOAXHUUOYAUIWNVLUWEYDUYQAXHUUOYAUJWNVLWOYAUVHPZ
+      UYPUWNUYRUWOUYSUYOUVIAYAUVHUUOUIWPVLUYSUYQUVKAYAUVHUUOUJWPVLWOWQZOSVGVOTU
+      WKUVLUUKUWKUVLLZUUBUVKAUWKUVLNZVUAUWNUWOVUAYIUWPUWKYIUVLUWQQVUAUWTUXAVUAU
+      WRUWSVUAAYGUUOVUAUWHUXBUWKUWHUVLUXDQZVUAUVPUXFVUAUXGUXHVUAUUCYSUUOUWKUUDU
+      VLUXIQZVUAUXMUXNVUAUVPUXKUXLUWKUVPUVLUXOQZVUAUUBUWKUUGUVLUXQQVSZVUAUUOUVK
+      UUBIVUAUVPUXSUUOUVKIJVUEUWKUXSUVLUYAQZUUOUVHWRVFVUBWCWKUYCWEWFUYDWIRSVUCW
+      JVUAAYGUVHVUAUWIUYEUWKUWIUVLUXTQZVUAUXSUYGVUAUYHUYIVUAUUCYSUVHVUDVUAUYKUY
+      LVUAUXSUXKUYJVUGVUFVUAUVHUVKUUBIVUAUVPUXSUVHUVKIJVUEVUGUUOUVHWSVFVUBWCWKU
+      YMWEWFUYNWIRSVUHWJWMUYTOSRVOTVQWTXASTWMYRUULEUUBGYLUUBPYMUUJYNUUKYLUUBYGW
+      GYLUUBAWGVMWHWETXBYSUBXCVFQXDYREGXEWIRSTXF $.
+  $}
+
+  ${
+    $d a b M $.
+    $d a b N $.
+    $( A semiterm with ` N ` bound variables is a semiterm with any larger
+       number ` M ` of bound variables.  Proved with ~ stermind .  This is
+       set.mm infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    stermmono $p |- ( ( N e. NN0 /\ M e. ( ZZ>= ` N ) ) -> ( STerm ` N ) C_
+        ( STerm ` M ) ) $=
+      ( va vb cn0 wcel cfv wa cv clt csterm wral co simpr nn0red adantr syl2anc
+      wbr syl jca cuz cbvar wi cfvar czeron conen cpln cmun cin w3a wss eluznn0
+      simpl cr eluzle ltletrd wb stermbvar mpbird ralrimiva stermfvar stermzero
+      cle ex stermone simpld elinel1 simprd stermplncl stermmuncl 3jca stermind
+      ralrimivva ) BEFZABUAGFZHZVNCIZBJRZVQUBGAKGZFZUCZCELZVQUDGVSFZCELZHZUEVSF
+      ZUFVSFZHZVQDIZUGMVSFZVQWIUHMVSFZHZDVSBKGZUIZLCWNLZUJZHWMVSUKVPVNWPVNVOUMZ
+      VPWEWHWOVPWBWDVPWACEVPVQEFZHZVRVTWSVRHZVTVQAJRZWTVQBAWSVQUNFVRWSVQVPWRNZO
+      PWTBWSVNVRVPVNWRWQPPOWTAWSAEFZVRVPXCWRVPVNVOXCWQVNVONZABULQZPZPZOWSVRNWTV
+      OBAVCRWSVOVRVPVOWRXDPPBAUOSUPWTXCWRVTXAUQXGWSWRVRXBPVQAURQUSVDUTVPWCCEWSX
+      CWRWCXFXBVQAVAQUTTVPWFWGVPXCWFXEAVBSVPXCWGXEAVESTVPWLCDWNWNVPVQWNFZWIWNFZ
+      HZHZWJWKXKVQVSFZWIVSFZWJXKXHXLXKXHXIVPXJNZVFVQVSWMVGSZXKXIXMXKXHXIXNVHWIV
+      SWMVGSZVQWIAVIQXKXLXMWKXOXPVQWIAVJQTVMVKTVSBCDVLS $.
+  $}
+
   $c TBSh $.
 
   $( Extend class notation with the constant ` TBSh ` . $)

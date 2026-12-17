@@ -207477,6 +207477,102 @@ $)
       WRXCAWMXHXMWCXCWNBASXJWDRWERWF $.
   $}
 
+  ${
+    $d k A $.
+    $d k B $.
+    $d k N $.
+    $d k ph $.
+    dvdspwsub.a $e |- ( ph -> A e. ZZ ) $.
+    dvdspwsub.b $e |- ( ph -> B e. ZZ ) $.
+    dvdspwsub.n $e |- ( ph -> N e. NN0 ) $.
+    $( The difference of two integers divides the difference of their ` N `
+       -th powers.  Compare ~ pwdif .  Ported from theorem
+       "sub__dvd__pow__sub__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdspwsub $p |- ( ph -> ( A - B ) || ( ( A ^ N ) - ( B ^ N ) ) ) $=
+      ( vk cmin co cc0 cexp cmul cdvds cz wcel adantr cn0 elfzonn0 adantl cv c1
+      cfzo csu wbr zsubcld cfn fzofi a1i zexpcld ubmelm1fzo syl zmulcld fsumzcl
+      wa dvdsmul1 syl2anc cc wceq zcnd pwdif syl3anc breqtrrd ) ABCIJZVDKDUCJZB
+      HUAZLJZCDVFIJUBIJZLJZMJZHUDZMJZBDLJCDLJIJZNAVDOPVKOPVDVLNUEABCEFUFAVEVJHV
+      EUGPAKDUHUIAVFVEPZUOZVGVIVOBVFABOPVNEQVNVFRPAVFDSTUJVOCVHACOPVNFQVNVHRPZA
+      VNVHVEPVPVFDUKVHDSULTUJUMUNVDVKUPUQADRPBURPCURPVMVLUSGABEUTACFUTBCHDVAVBV
+      C $.
+  $}
+
+  ${
+    dvdspwm1.a $e |- ( ph -> A e. ZZ ) $.
+    dvdspwm1.n $e |- ( ph -> N e. NN0 ) $.
+    $( ` ( A - 1 ) ` divides ` ( ( A ^ N ) - 1 ) ` for an integer ` A ` .
+       Compare ~ pwm1geoser .  Ported from theorem
+       "sub__one__dvd__pow__sub__one" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdspwm1 $p |- ( ph -> ( A - 1 ) || ( ( A ^ N ) - 1 ) ) $=
+      ( c1 cmin co cexp cdvds 1zzd dvdspwsub cz wcel wceq nn0zd 1exp syl oveq2d
+      breqtrd ) ABFGHBCIHZFCIHZGHUAFGHJABFCDAKELAUBFUAGACMNUBFOACEPCQRST $.
+  $}
+
+  ${
+    dvds1mpw.a $e |- ( ph -> A e. ZZ ) $.
+    dvds1mpw.n $e |- ( ph -> N e. NN0 ) $.
+    $( ` ( 1 - A ) ` divides ` ( 1 - ( A ^ N ) ) ` for an integer ` A ` .
+       Ported from theorem "one__sub__dvd__one__sub__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvds1mpw $p |- ( ph -> ( 1 - A ) || ( 1 - ( A ^ N ) ) ) $=
+      ( c1 cmin co cexp cdvds 1zzd dvdspwsub cz wcel wceq nn0zd 1exp syl oveq1d
+      breqtrd ) AFBGHFCIHZBCIHZGHFUBGHJAFBCAKDELAUAFUBGACMNUAFOACEPCQRST $.
+  $}
+
+  ${
+    dvdspwadd.a $e |- ( ph -> A e. ZZ ) $.
+    dvdspwadd.b $e |- ( ph -> B e. ZZ ) $.
+    dvdspwadd.n $e |- ( ph -> N e. NN ) $.
+    dvdspwadd.o $e |- ( ph -> -. 2 || N ) $.
+    $( The sum of two integers divides the sum of their ` N ` -th powers for
+       odd ` N ` .  Compare ~ oddpwp1fsum .  Ported from theorem
+       "Odd.add__dvd__pow__add__pow" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdspwadd $p |- ( ph -> ( A + B ) || ( ( A ^ N ) + ( B ^ N ) ) ) $=
+      ( cneg cmin co cexp cdvds wbr caddc znegcld zcnd subnegd wcel expcld wceq
+      nnnn0d dvdspwsub cc cn c2 wn oexpneg syl3anc oveq2d eqtrd breq12d mpbid )
+      ABCIZJKZBDLKZUNDLKZJKZMNBCOKZUPCDLKZOKZMNABUNDEACFPADGUBZUCAUOUSURVAMABCA
+      BEQZACFQZRAURUPUTIZJKVAAUQVEUPJACUDSDUESUFDMNUGUQVEUAVDGHCDUHUIUJAUPUTABD
+      VCVBTACDVDVBTRUKULUM $.
+  $}
+
+  ${
+    dvdspwmulm1.a $e |- ( ph -> A e. ZZ ) $.
+    dvdspwmulm1.m $e |- ( ph -> M e. NN0 ) $.
+    dvdspwmulm1.n $e |- ( ph -> N e. NN0 ) $.
+    $( ` ( ( A ^ M ) - 1 ) ` divides ` ( ( A ^ ( M x. N ) ) - 1 ) ` for an
+       integer ` A ` .  Compare ~ dvdspwm1 .  Ported from theorem
+       "pow__one__sub__dvd__pow__mul__sub__one" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvdspwmulm1 $p |- ( ph -> ( ( A ^ M ) - 1 ) || ( ( A ^ ( M x. N ) ) - 1
+        ) ) $=
+      ( cexp co cmin cmul cdvds zexpcld dvdspwm1 zcnd expmuld oveq1d breqtrrd
+      c1 ) ABCHIZSJITDHIZSJIBCDKIHIZSJILATDABCEFMGNAUBUASJABCDABEOGFPQR $.
+  $}
+
   $( An integer is 0 modulo 2 iff it is even (i.e. divisible by 2), see example
      2 in [ApostolNT] p. 107.  (Contributed by AV, 21-Jul-2021.) $)
   mod2eq0even $p |- ( N e. ZZ -> ( ( N mod 2 ) = 0 <-> 2 || N ) ) $=

@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The table records additional contributions imported on 17 December 2026.
-Each revision links to the source used for the port. The counts cover 1,051
+Each revision links to the source used for the port. The counts cover 1,350
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
 
@@ -23,9 +23,22 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 | Trees and spanning trees (`istree`, `issptr`) | Mingli Yuan, with OpenAI Codex | 15 | [PR 5651](https://github.com/metamath/set.mm/pull/5651) · [742b6f1](https://github.com/metamath/set.mm/blob/742b6f1ac8fb59922af5d5e9bcc81a127184e9a3/set.mm) |
 | Longest simple paths in finite graphs (`wspthmaxw`) | Mingli Yuan, with OpenAI Codex | 18 | [PR 5658](https://github.com/metamath/set.mm/pull/5658) · [d4ff897](https://github.com/metamath/set.mm/blob/d4ff8978cca22e60282efdc8c95512c17d2f076f/set.mm) |
 | Grounded and founded sets (`groundfoundeq`) | Adrian Ducourtial | 1 | [PR 5652](https://github.com/metamath/set.mm/pull/5652) · [11afd59](https://github.com/metamath/set.mm/blob/11afd5994782ba71e6e0d08051d34beac1055345/set.mm) |
+| Fatou’s lemma and monotone and dominated convergence for arbitrary measures (`itg2mfatou`, `itg2mmct`, `itgrmdct`, `itgcmdct`) | Owen Orger, with OpenAI Codex | 223 | [PR 5605](https://github.com/metamath/set.mm/pull/5605) · [fca378a](https://github.com/metamath/set.mm/blob/fca378a14d8e4c9a6801464f589c1e7c4f850564/set.mm) |
+| Eisenstein integer division (`ezdivalgo`) and lemmas for descent in the exponent-three case of Fermat’s last theorem | Alexander van der Vekens and Beckett Kaplinski, with OpenAI Codex | 16 | [PR 5657](https://github.com/metamath/set.mm/pull/5657) · [fd3e126](https://github.com/metamath/set.mm/blob/fd3e126607d1ac64695c7649c2edf81721bdb0c2/set.mm) |
+| Surreal sign expansions and birthdays (`df1s2`, `neg1sgn`, `bday1b`) | Scott Fenton | 14 | [PR 5655](https://github.com/metamath/set.mm/pull/5655) · [9261a06](https://github.com/metamath/set.mm/blob/9261a06fbec82de6270c0f1ce5eaf5fba47a8943/set.mm) |
+| Binary relations with proper class arguments (`brprcbi`) | Peter Mazsa | 11 | [PR 5644](https://github.com/metamath/set.mm/pull/5644) · [dcb0133](https://github.com/metamath/set.mm/blob/dcb013324d2f8f4342feca4f3e2d70f0d60404fd/set.mm) |
+| Sethood of relations, images and cosets (`uqcos`, `cnvepimag`) | Peter Mazsa | 20 | [PR 5536](https://github.com/metamath/set.mm/pull/5536) · [f1090ca](https://github.com/metamath/set.mm/blob/f1090ca02a0b4ec3f38e01fc889e9957c551e925/set.mm) |
+| Substitution without `ax-7` (`sbvlem`, `sbvno7`) | Wolf Lammen, revising Benoit Jubin’s proof | 2 | [PR 5579](https://github.com/metamath/set.mm/pull/5579) · [e739731](https://github.com/metamath/set.mm/blob/e7397317a99617b9166ea5afb09a53dfcd46dd69/set.mm) |
+| A subclass inference and binomial expansion under `mod` (`ssdifuni`, `binommodi`, `binommod`) | POPeeeDev, with ChatGPT | 3 | [PR 5565](https://github.com/metamath/set.mm/pull/5565) · [b964d13](https://github.com/metamath/set.mm/blob/b964d138c316ca78fdf7fbf0214d6ade4097539e/set.mm) |
+| Decimal numeral construction (`decbld1` through `decbld9`) | metakunt | 9 | [PR 3955](https://github.com/metamath/set.mm/pull/3955) · [23ee0db](https://github.com/metamath/set.mm/blob/23ee0db0e1ec1b68654e93b590575a79fcc1419d/set.mm) |
+| Multiplication of 3 by 4 (`3t4e12`) | Isaac Song | 1 | [PR 5415](https://github.com/metamath/set.mm/pull/5415) · [991b0c2](https://github.com/metamath/set.mm/blob/991b0c2ccb1e37e519b53d26488f011fdfcb5f7d/set.mm) |
 
 ## Adaptations
 
 * Mackay’s development follows Glauco Siliprandi’s measure theory in the same mathbox, with its own chapter. The bundled database supplies the original file’s `set.mm` include.
 * The Descartes proof uses the current `relopab` in place of the former `relopabv`. The Liouville development calls its numerator lemma `qnumnz` because this fork already has a different `qnumne0`.
-* Nine new symbols each have a syntax declaration and a definition. The ports add no new logical axioms.
+* The measure theory proofs come from the original submission in PR 5605, before its branch changed. They use the existing `minleord` for the source’s `minlebi`. The new nonnegative, real and complex integrals (`itg2m`, `itgRm`, `itgCm`) leave the existing Bochner integral unchanged.
+* Some source labels already name different statements here. The ports use `volshftd` for `volshft`, `gcdmulabs` for `gcdmultiplez`, `ssdifuni` for `ssdifun`, `uqcos` for `uniqs`, `cnvepimag` for `cnvepima` and `rnresuniqs` for `rnresequniqs`.
+* The surreal number proofs use Zhi Wang’s `coxp`, `cosn` and `cosni`, moved to the main library. The port of PR 5657 expands Stefan O’Rear’s `2sbcrex` and Steven Nguyen’s `rsubrotld` and `lsubrotld` in place.
+* `sbvno7` keeps Wolf Lammen’s proof of `sbv` alongside the original. Its dependencies omit `ax-7`.
+* Twelve new symbols each have a syntax declaration and a definition. The ports add no new logical axioms.

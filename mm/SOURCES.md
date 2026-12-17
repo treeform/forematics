@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The table records additional contributions imported on 17 December 2026.
-Each revision links to the source used for the port. The counts cover 1,350
+Each revision links to the source used for the port. The counts cover 4,728
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
 
@@ -32,6 +32,7 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 | A subclass inference and binomial expansion under `mod` (`ssdifuni`, `binommodi`, `binommod`) | POPeeeDev, with ChatGPT | 3 | [PR 5565](https://github.com/metamath/set.mm/pull/5565) · [b964d13](https://github.com/metamath/set.mm/blob/b964d138c316ca78fdf7fbf0214d6ade4097539e/set.mm) |
 | Decimal numeral construction (`decbld1` through `decbld9`) | metakunt | 9 | [PR 3955](https://github.com/metamath/set.mm/pull/3955) · [23ee0db](https://github.com/metamath/set.mm/blob/23ee0db0e1ec1b68654e93b590575a79fcc1419d/set.mm) |
 | Multiplication of 3 by 4 (`3t4e12`) | Isaac Song | 1 | [PR 5415](https://github.com/metamath/set.mm/pull/5415) · [991b0c2](https://github.com/metamath/set.mm/blob/991b0c2ccb1e37e519b53d26488f011fdfcb5f7d/set.mm) |
+| Complex analysis, Cauchy–Goursat on rectangles (`rectgoursat`), Dirichlet L-functions (`dirlhol`) and conditional results on their zeros | Zhi Wang | 3,378 | [riemann-hypothesis at c996fc9](https://github.com/zwang123/set.mm/blob/c996fc99f35d9783e5d6c1c8a68bb6413854bb20/set.mm) · [CC0](https://github.com/zwang123/set.mm/blob/c996fc99f35d9783e5d6c1c8a68bb6413854bb20/LICENSE) |
 
 ## Adaptations
 
@@ -41,4 +42,7 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 * Some source labels already name different statements here. The ports use `volshftd` for `volshft`, `gcdmulabs` for `gcdmultiplez`, `ssdifuni` for `ssdifun`, `uqcos` for `uniqs`, `cnvepimag` for `cnvepima` and `rnresuniqs` for `rnresequniqs`.
 * The surreal number proofs use Zhi Wang’s `coxp`, `cosn` and `cosni`, moved to the main library. The port of PR 5657 expands Stefan O’Rear’s `2sbcrex` and Steven Nguyen’s `rsubrotld` and `lsubrotld` in place.
 * `sbvno7` keeps Wolf Lammen’s proof of `sbv` alongside the original. Its dependencies omit `ax-7`.
-* Twelve new symbols each have a syntax declaration and a definition. The ports add no new logical axioms.
+* Wang’s `grhdint` depends on an integral estimate (`grhdint.int`). It does not establish the generalized Riemann hypothesis unconditionally. The four definitions introduce `PDChr`, `HurZ`, `DirL` and `ZetaL`.
+* Wang’s proofs reuse `itgico`, `mbfabs` and `qnumnz`. Fifteen conflicting labels take a final `w`. The port expands Scott Fenton and Mario Carneiro’s `rpmulgcdOLD` in `crtconglift` and moves Glauco Siliprandi’s `eluzd`, `climrec`, `climsuselem1` and `climsuse` to the main library.
+* Two of Wang’s proofs, `fprodabsf` and `domnpweq0`, give alternative derivations of `fprodabs2` and `domnexpeq0b` with different variable orderings. Later proofs use these variants.
+* Sixteen new symbols each have a syntax declaration and a definition. The ports add no new logical axioms.

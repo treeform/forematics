@@ -470070,6 +470070,66 @@ $)
   $}
 
   ${
+    $d k A $.
+    $( The divisor function at ` 1 ` is ` 1 ` .  Compare ~ sgmppw .  Ported
+       from theorem "ArithmeticFunction.sigma__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Misc).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sgm1 $p |- ( A e. CC -> ( A sigma 1 ) = 1 ) $=
+      ( vk cc wcel c1 csgm co cc0 cfz c2 ccxp cv cexp csu wceq 2cn exp0 syl2anc
+      ax-mp a1i oveq2i cprime cn0 id 2prm 0nn0 sgmppw syl3anc eqtr3d cz 0z 2cnd
+      cxpcl expcl oveq2 fsum1 syl 3eqtrd ) ACDZAEFGZHHIGJAKGZBLZMGZBNZVAHMGZEUS
+      AJHMGZFGZUTVDVGUTOUSVFEAFJCDZVFEOPJQSUATUSUSJUBDZHUCDZVGVDOUSUDZVIUSUETVJ
+      USUFTZAJBHUGUHUIUSHUJDZVECDZVDVEOVMUSUKTUSVACDZVJVNUSVHUSVOUSULVKJAUMRZVL
+      VAHUNRVCVEBHVBHVAMUOUPRUSVOVEEOVPVAQUQUR $.
+  $}
+
+  ${
+    $d k p N $.
+    $( The divisor function ` ( 1 sigma N ) ` is the sum of the positive
+       divisors of ` N ` .  Compare ~ sgmval2 and ~ 0sgm .  Ported from theorem
+       "ArithmeticFunction.sigma__one__apply" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Misc).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    1sgm $p |- ( N e. NN -> ( 1 sigma N ) = sum_ k e. { p e. NN | p || N }
+        k ) $=
+      ( cn wcel c1 csgm co cv cdvds wbr crab cexp csu cz wceq 1z a1i id sgmval2
+      syl2anc wa simpr elrabi syl nncnd exp1d sumeq2dv eqtrd ) BDEZFBGHZCIBJKZC
+      DLZAIZFMHZANZUMUNANUJFOEZUJUKUPPUQUJQRUJSFBACTUAUJUMUOUNAUJUNUMEZUBZUNUSU
+      NUSURUNDEUJURUCULCUNDUDUEUFUGUHUI $.
+  $}
+
+  ${
+    $d k P $.
+    $d k N $.
+    $( The sum of the divisors of a prime power ` ( P ^ N ) ` is the sum of
+       the powers ` ( P ^ k ) ` for ` k ` from ` 0 ` to ` N ` .  Compare ~
+       sgmppw and ~ 1sgmprm .  Ported from theorem
+       "ArithmeticFunction.sigma__one__apply__prime__pow" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Misc).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    1sgmppw $p |- ( ( P e. Prime /\ N e. NN0 ) -> ( 1 sigma ( P ^ N ) ) =
+        sum_ k e. ( 0 ... N ) ( P ^ k ) ) $=
+      ( cprime wcel cn0 wa c1 cexp co csgm cc0 cfz ccxp cv csu wceq ax-1cn syl
+      cc a1i simpl simpr sgmppw syl3anc prmnn nncnd cxp1 oveq1d sumeq2sdv eqtrd
+      cn ) ADEZCFEZGZHACIJKJZLCMJZAHNJZBOZIJZBPZUQAUSIJZBPUOHTEZUMUNUPVAQVCUORU
+      AUMUNUBZUMUNUCHABCUDUEUOUQUTVBBUOURAUSIUOATEURAQUOAUOUMAULEVDAUFSUGAUHSUI
+      UJUK $.
+  $}
+
+  ${
     ppiublem1.1 $e |- ( N <_ 6 /\ ( ( P e. Prime /\ 4 <_ P ) ->
       ( ( P mod 6 ) e. ( N ... 5 ) -> ( P mod 6 ) e. { 1 , 5 } ) ) ) $.
     ppiublem1.2 $e |- M e. NN0 $.

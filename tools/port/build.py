@@ -2,6 +2,7 @@
 import os
 import sys
 import textwrap
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -16,19 +17,21 @@ ALL = MODULE.ALL
 
 SOURCE = os.environ.get("SRC", os.path.join(REPO, "mm", "set.mm"))
 TARGET = os.environ.get("WORK", os.path.join(MMCHECK, "work")) + "/set.mm"
+# Contribution date in set.mm style, such as 17-Dec-2026.
+TODAY = time.strftime("%-d-%b-%Y")
 MARKS = {
     "fable": (
         "AI generated: this statement, its proof and this description "
         "were written by the Claude Fable 5.2 AI model, not by a human, "
         "and the proof was machine checked by Forematics, metamath.exe "
-        "and mmverify.py.  (Contributed by Fable 5.2 AI, 16-Dec-2026.)"
+        "and mmverify.py.  (Contributed by Fable 5.2 AI, " + TODAY + ".)"
     ),
     "opus": (
         "AI generated: this statement, its proof and this description "
         "were written by the Claude Opus 5.5 AI model, not by a human, "
         "coordinated and reviewed by the Claude Fable 5.2 AI model, and "
         "the proof was machine checked by Forematics, metamath.exe and "
-        "mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.)"
+        "mmverify.py.  (Contributed by Opus 5.5 AI, " + TODAY + ".)"
     ),
 }
 

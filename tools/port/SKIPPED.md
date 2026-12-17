@@ -1729,6 +1729,20 @@ is written as in `conncompid`; it is empty when `A` is not a point.
 | `connectedComponent_pi` | hard | Products of families. |
 | path connectedness, `TotallyDisconnectedSpace` | blocked | Mathbox only or not defined. |
 
+## Operator norm (`Mathlib.Analysis.Normed.Operator.Basic`)
+
+Ported in `agent_nmo1.py` (anchor `nmhmplusg`), for `( S normOp T )`,
+`NGHom` and `NMHom`. The old `normOpOLD` Hilbert-space development is
+separate.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `le_opNorm`, `opNorm_nonneg`, `opNorm_le_bound`, `ratio_le_opNorm`, `opNorm_zero`, `opNorm_zero_iff`, `opNorm_add_le`, `opNorm_comp_le`, `norm_id`, `dist_le_opNorm` | exists | `nmoi`, `nmoge0`, `nmolb`, `nmoi2`, `nmo0`, `nmoeq0`, `nmotri`, `nmoco`, `nmoid`, `nmods` |
+| `opNorm_le_of_ball`, `opNorm_le_of_shell`, continuity of bounded maps | exists | `nmoleub2b`, `nmoleub2a`, `nghmcn`, `nmhmcn` |
+| `homothety_norm`, `opNorm_subsingleton`, norm of a restriction to a subgroup | open | Not attempted. |
+| `antilipschitz` forms | blocked | Need completeness. |
+| `norm_smul`, `dist_smul₀` | exists | `nmvs`, `nlmdsdi` |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

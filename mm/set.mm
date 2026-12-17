@@ -482837,6 +482837,362 @@ $)
   $}
 
   ${
+    $( The arcsine is monotone between -1 and 1, as an equivalence.  This is
+       Mathlib's Real.arcsin__le__arcsin with its converse.  Compare ~ asinord
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asinle $p |- ( ( A e. ( -u 1 [,] 1 ) /\ B e. ( -u 1 [,] 1 ) ) -> ( A <_
+        B <-> ( arcsin ` A ) <_ ( arcsin ` B ) ) ) $=
+      ( c1 cneg cicc co wcel wa clt wbr wn casin cfv cle wb cr sseli syl lenltd
+      asinrecl asinord ancoms notbid simpl wss neg1rr 1re iccssre mp2an 3bitr4d
+      simpr ) ACDZCEFZGZBUMGZHZBAIJZKBLMZALMZIJZKABNJUSURNJUPUQUTUOUNUQUTOBAUAU
+      BUCUPABUPUNAPGUNUOUDZUMPAULPGCPGUMPUEUFUGULCUHUIZQRUPUOBPGUNUOUKZUMPBVBQR
+      SUPUSURUPUNUSPGVAATRUPUOURPGVCBTRSUJ $.
+  $}
+
+  ${
+    $( The arccosine is strictly decreasing between -1 and 1.  This is
+       Mathlib's Real.strictAntiOn__arccos , stated as an equivalence like ~
+       asinord ; compare also Real.arccos__lt__arccos .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    acosord $p |- ( ( A e. ( -u 1 [,] 1 ) /\ B e. ( -u 1 [,] 1 ) ) -> ( A <
+        B <-> ( arccos ` B ) < ( arccos ` A ) ) ) $=
+      ( c1 cneg co wcel clt wbr casin cfv cmin cacos cr asinrecl syl wceq sseli
+      cc recnd acosval cicc wa cpi c2 cdiv asinord simpl simpr halfpire ltsub2d
+      a1i bitrd wss neg1rr 1re iccssre mp2an breq12d bitr4d ) ACDZCUAEZFZBVAFZU
+      BZABGHZUCUDUEEZBIJZKEZVFAIJZKEZGHZBLJZALJZGHVDVEVIVGGHVKABUFVDVIVGVFVDVBV
+      IMFVBVCUGZANOVDVCVGMFVBVCUHZBNOVFMFVDUIUKUJULVDVLVHVMVJGVDBRFVLVHPVDBVDVC
+      BMFVOVAMBUTMFCMFVAMUMUNUOUTCUPUQZQOSBTOVDARFVMVJPVDAVDVBAMFVNVAMAVPQOSATO
+      URUS $.
+  $}
+
+  ${
+    $( The arccosine is antitone between -1 and 1, as an equivalence.  This
+       is Mathlib's Real.arccos__le__arccos with its converse.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    acosle $p |- ( ( A e. ( -u 1 [,] 1 ) /\ B e. ( -u 1 [,] 1 ) ) -> ( A <_
+        B <-> ( arccos ` B ) <_ ( arccos ` A ) ) ) $=
+      ( c1 cneg co wcel cle wbr casin cfv cmin cacos cr asinrecl syl wceq sseli
+      cc recnd acosval cicc wa cpi cdiv asinle simpl simpr halfpire a1i lesub2d
+      c2 bitrd wss neg1rr 1re iccssre mp2an breq12d bitr4d ) ACDZCUAEZFZBVAFZUB
+      ZABGHZUCUKUDEZBIJZKEZVFAIJZKEZGHZBLJZALJZGHVDVEVIVGGHVKABUEVDVIVGVFVDVBVI
+      MFVBVCUFZANOVDVCVGMFVBVCUGZBNOVFMFVDUHUIUJULVDVLVHVMVJGVDBRFVLVHPVDBVDVCB
+      MFVOVAMBUTMFCMFVAMUMUNUOUTCUPUQZQOSBTOVDARFVMVJPVDAVDVBAMFVNVAMAVPQOSATOU
+      RUS $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arcsine is nonnegative exactly at nonnegative
+       arguments.  Ported from theorem "Real.arcsin__nonneg" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asinge0 $p |- ( A e. ( -u 1 [,] 1 ) -> ( 0 <_ ( arcsin ` A ) <-> 0 <_ A
+        ) ) $=
+      ( c1 cneg cicc co wcel cc0 cle wbr casin cfv wb 0re neg1rr neg1lt0 ltleii
+      cr 0le1 1re elicc2i mpbir3an asinle mpan asin0 breq1i bitrdi bicomd ) ABC
+      ZBDEZFZGAHIZGAJKZHIZUJUKGJKZULHIZUMGUIFZUJUKUOLUPGQFUHGHIGBHIMUHGNMOPRUHB
+      GNSTUAGAUBUCUNGULHUDUEUFUG $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arcsine is nonpositive exactly at nonpositive
+       arguments.  Ported from theorem "Real.arcsin__nonpos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asinle0 $p |- ( A e. ( -u 1 [,] 1 ) -> ( ( arcsin ` A ) <_ 0 <-> A <_ 0
+        ) ) $=
+      ( c1 cneg cicc co wcel cc0 cle wbr casin cfv wb 0re neg1rr neg1lt0 ltleii
+      cr 0le1 1re elicc2i mpbir3an asinle mpan2 asin0 breq2i bitrdi bicomd ) AB
+      CZBDEZFZAGHIZAJKZGHIZUJUKULGJKZHIZUMUJGUIFZUKUOLUPGQFUHGHIGBHIMUHGNMOPRUH
+      BGNSTUAAGUBUCUNGULHUDUEUFUG $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arcsine is positive exactly at positive
+       arguments.  Ported from theorem "Real.arcsin__pos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asingt0 $p |- ( A e. ( -u 1 [,] 1 ) -> ( 0 < ( arcsin ` A ) <-> 0 < A )
+        ) $=
+      ( c1 cneg cicc co wcel cc0 clt wbr casin cfv wb cr cle 0re neg1rr neg1lt0
+      ltleii 0le1 1re elicc2i mpbir3an asinord mpan asin0 breq1i bitrdi bicomd
+      ) ABCZBDEZFZGAHIZGAJKZHIZUKULGJKZUMHIZUNGUJFZUKULUPLUQGMFUIGNIGBNIOUIGPOQ
+      RSUIBGPTUAUBGAUCUDUOGUMHUEUFUGUH $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arcsine is negative exactly at negative
+       arguments.  Ported from theorem "Real.arcsin__lt__zero" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asinlt0 $p |- ( A e. ( -u 1 [,] 1 ) -> ( ( arcsin ` A ) < 0 <-> A < 0 )
+        ) $=
+      ( c1 cneg cicc co wcel cc0 clt wbr casin cfv wb cr cle 0re neg1rr neg1lt0
+      ltleii 0le1 1re elicc2i mpbir3an asinord mpan2 asin0 breq2i bitrdi bicomd
+      ) ABCZBDEZFZAGHIZAJKZGHIZUKULUMGJKZHIZUNUKGUJFZULUPLUQGMFUIGNIGBNIOUIGPOQ
+      RSUIBGPTUAUBAGUCUDUOGUMHUEUFUGUH $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arcsine is less than pi/2 exactly below 1.
+       Ported from theorem "Real.arcsin__lt__pi__div__two" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asinlthpi $p |- ( A e. ( -u 1 [,] 1 ) -> ( ( arcsin ` A ) < ( _pi / 2 )
+        <-> A < 1 ) ) $=
+      ( c1 cneg cicc co wcel clt wbr casin cfv cpi c2 cdiv wb cr cle 1re neg1rr
+      cc0 neg1lt0 0lt1 0re lttri mp2an ltleii leidi elicc2i asinord mpan2 asin1
+      mpbir3an breq2i bitrdi bicomd ) ABCZBDEZFZABGHZAIJZKLMEZGHZUQURUSBIJZGHZV
+      AUQBUPFZURVCNVDBOFUOBPHBBPHQUOBRQUOSGHSBGHUOBGHTUAUOSBRUBQUCUDUEBQUFUOBBR
+      QUGUKABUHUIVBUTUSGUJULUMUN $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arcsine is greater than -pi/2 exactly above -1.
+       Ported from theorem "Real.neg__pi__div__two__lt__arcsin" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    asingtnhpi $p |- ( A e. ( -u 1 [,] 1 ) -> ( -u ( _pi / 2 ) < ( arcsin `
+        A ) <-> -u 1 < A ) ) $=
+      ( c1 cneg cicc co wcel clt wbr cpi c2 cdiv casin cfv wb cr cle neg1rr 1re
+      leidi cc0 neg1lt0 0lt1 0re lttri ltleii elicc2i mpbir3an asinord asinneg1
+      mp2an mpan breq1i bitrdi bicomd ) ABCZBDEZFZUOAGHZIJKECZALMZGHZUQURUOLMZU
+      TGHZVAUOUPFZUQURVCNVDUOOFUOUOPHUOBPHQUOQSUOBQRUOTGHTBGHUOBGHUAUBUOTBQUCRU
+      DUJUEUOBUOQRUFUGUOAUHUKVBUSUTGUIULUMUN $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arccosine is positive exactly below 1.  Ported
+       from theorem "Real.arccos__pos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acosgt0 $p |- ( A e. ( -u 1 [,] 1 ) -> ( 0 < ( arccos ` A ) <-> A < 1 )
+        ) $=
+      ( c1 cneg cicc co wcel clt wbr cc0 cacos cfv wb cr cle 1re neg1rr neg1lt0
+      0lt1 0re lttri mp2an ltleii elicc2i mpbir3an acosord breq1i bitrdi bicomd
+      leidi mpan2 acos1 ) ABCZBDEZFZABGHZIAJKZGHZUNUOBJKZUPGHZUQUNBUMFZUOUSLUTB
+      MFULBNHBBNHOULBPOULIGHIBGHULBGHQRULIBPSOTUAUBBOUIULBBPOUCUDABUEUJURIUPGUK
+      UFUGUH $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arccosine is at most pi/2 exactly at nonnegative
+       arguments.  Ported from theorem "Real.arccos__le__pi__div__two" in
+       Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acoslehpi $p |- ( A e. ( -u 1 [,] 1 ) -> ( ( arccos ` A ) <_ ( _pi / 2
+        ) <-> 0 <_ A ) ) $=
+      ( c1 cneg cicc co wcel cc0 cle wbr cacos cfv cpi c2 cdiv wb cr 0re neg1rr
+      neg1lt0 ltleii 0le1 1re elicc2i mpbir3an acosle mpan breq2i bitrdi bicomd
+      acos0 ) ABCZBDEZFZGAHIZAJKZLMNEZHIZUMUNUOGJKZHIZUQGULFZUMUNUSOUTGPFUKGHIG
+      BHIQUKGRQSTUAUKBGRUBUCUDGAUEUFURUPUOHUJUGUHUI $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arccosine is less than pi/2 exactly at positive
+       arguments.  Ported from theorem "Real.arccos__lt__pi__div__two" in
+       Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acoslthpi $p |- ( A e. ( -u 1 [,] 1 ) -> ( ( arccos ` A ) < ( _pi / 2 )
+        <-> 0 < A ) ) $=
+      ( c1 cneg cicc co wcel cc0 clt wbr cacos cfv cpi c2 cdiv wb cr cle neg1rr
+      0re neg1lt0 ltleii 0le1 elicc2i mpbir3an acosord mpan acos0 breq2i bitrdi
+      1re bicomd ) ABCZBDEZFZGAHIZAJKZLMNEZHIZUNUOUPGJKZHIZURGUMFZUNUOUTOVAGPFU
+      LGQIGBQISULGRSTUAUBULBGRUJUCUDGAUEUFUSUQUPHUGUHUIUK $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arccosine is at least pi/2 exactly at
+       nonpositive arguments.  Ported from theorem
+       "Real.pi__div__two__le__arccos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acosgehpi $p |- ( A e. ( -u 1 [,] 1 ) -> ( ( _pi / 2 ) <_ ( arccos ` A
+        ) <-> A <_ 0 ) ) $=
+      ( c1 cneg cicc co wcel cc0 cle wbr cpi c2 cdiv cacos cfv wb cr 0re neg1rr
+      neg1lt0 ltleii 0le1 1re elicc2i mpbir3an acosle mpan2 acos0 breq1i bitrdi
+      bicomd ) ABCZBDEZFZAGHIZJKLEZAMNZHIZUMUNGMNZUPHIZUQUMGULFZUNUSOUTGPFUKGHI
+      GBHIQUKGRQSTUAUKBGRUBUCUDAGUEUFURUOUPHUGUHUIUJ $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arccosine is greater than pi/2 exactly at
+       negative arguments.  Ported from theorem "Real.pi__div__two__lt__arccos"
+       in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acosgthpi $p |- ( A e. ( -u 1 [,] 1 ) -> ( ( _pi / 2 ) < ( arccos ` A )
+        <-> A < 0 ) ) $=
+      ( c1 cneg cicc co wcel cc0 clt wbr cpi c2 cdiv cacos cfv wb cr cle neg1rr
+      0re neg1lt0 ltleii 1re elicc2i mpbir3an acosord mpan2 acos0 breq1i bitrdi
+      0le1 bicomd ) ABCZBDEZFZAGHIZJKLEZAMNZHIZUNUOGMNZUQHIZURUNGUMFZUOUTOVAGPF
+      ULGQIGBQISULGRSTUAUJULBGRUBUCUDAGUEUFUSUPUQHUGUHUIUK $.
+  $}
+
+  ${
+    $( Between -1 and 1 the arccosine is less than pi exactly above -1.
+       Ported from theorem "Real.arccos__lt__pi" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    acosltpi $p |- ( A e. ( -u 1 [,] 1 ) -> ( ( arccos ` A ) < _pi <-> -u 1
+        < A ) ) $=
+      ( c1 cneg cicc co wcel clt wbr cacos cfv cpi wb cr cle neg1rr 1re neg1lt0
+      leidi cc0 0lt1 lttri ltleii elicc2i mpbir3an acosord mpan acosneg1 breq2i
+      0re mp2an bitrdi bicomd ) ABCZBDEZFZUMAGHZAIJZKGHZUOUPUQUMIJZGHZURUMUNFZU
+      OUPUTLVAUMMFUMUMNHUMBNHOUMORUMBOPUMSGHSBGHUMBGHQTUMSBOUIPUAUJUBUMBUMOPUCU
+      DUMAUEUFUSKUQGUGUHUKUL $.
+  $}
+
+  ${
+    $( The sine of the arctangent has the sign of its argument.  Compare ~
+       sinatan .  Ported from theorem "Real.sin__arctan__pos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sinatangt0 $p |- ( A e. RR -> ( 0 < ( sin ` ( arctan ` A ) ) <-> 0 < A
+        ) ) $=
+      ( cr wcel cc0 catan cfv csin clt wbr c1 c2 cexp caddc csqrt cdiv cdm wceq
+      co atanre sinatan syl breq2d wb id 1red resqcld readdcld sqge0d addgtge0d
+      0lt1 a1i elrpd rpsqrtcld rpred rpgt0d gt0div syl3anc bitr4d ) ABCZDAEFGFZ
+      HIDAJAKLRZMRZNFZORZHIZDAHIZUSUTVDDHUSAEPCUTVDQASATUAUBUSUSVCBCDVCHIVFVEUC
+      USUDZUSVCUSVBUSVBUSJVAUSUEZUSAVGUFZUGUSJVAVHVIDJHIUSUJUKUSAVGUHUIULUMZUNU
+      SVCVJUOAVCUPUQUR $.
+  $}
+
+  ${
+    $( The sine of the arctangent has the sign of its argument.  Compare ~
+       sinatan .  Ported from theorem "Real.sin__arctan__nonneg" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sinatange0 $p |- ( A e. RR -> ( 0 <_ ( sin ` ( arctan ` A ) ) <-> 0 <_
+        A ) ) $=
+      ( cr wcel cc0 catan cfv csin cle wbr c1 c2 cexp caddc csqrt cdiv cdm wceq
+      co atanre clt sinatan syl breq2d wb 1red resqcld readdcld 0lt1 a1i sqge0d
+      id addgtge0d elrpd rpsqrtcld rpred rpgt0d ge0div syl3anc bitr4d ) ABCZDAE
+      FGFZHIDAJAKLRZMRZNFZORZHIZDAHIZUTVAVEDHUTAEPCVAVEQASAUAUBUCUTUTVDBCDVDTIV
+      GVFUDUTUKZUTVDUTVCUTVCUTJVBUTUEZUTAVHUFZUGUTJVBVIVJDJTIUTUHUIUTAVHUJULUMU
+      NZUOUTVDVKUPAVDUQURUS $.
+  $}
+
+  ${
+    $( The sine of the arctangent has the sign of its argument.  Compare ~
+       sinatange0 .  Ported from theorem "Real.sin__arctan__lt__zero" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sinatanlt0 $p |- ( A e. RR -> ( ( sin ` ( arctan ` A ) ) < 0 <-> A < 0
+        ) ) $=
+      ( wcel cc0 catan cfv csin cle wbr clt sinatange0 notbid atanrecl resincld
+      cr wn 0red ltnled id 3bitr4d ) ANBZCADEZFEZGHZOCAGHZOUBCIHACIHTUCUDAJKTUB
+      CTUAALMTPZQTACTRUEQS $.
+  $}
+
+  ${
+    $( The sine of the arctangent has the sign of its argument.  Compare ~
+       sinatangt0 .  Ported from theorem "Real.sin__arctan__le__zero" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sinatanle0 $p |- ( A e. RR -> ( ( sin ` ( arctan ` A ) ) <_ 0 <-> A <_
+        0 ) ) $=
+      ( wcel cc0 catan cfv csin clt wbr cle sinatangt0 notbid atanrecl resincld
+      cr wn 0red lenltd id 3bitr4d ) ANBZCADEZFEZGHZOCAGHZOUBCIHACIHTUCUDAJKTUB
+      CTUAALMTPZQTACTRUEQS $.
+  $}
+
+  ${
+    $( The sine of the arctangent of a real is zero exactly at zero.
+       Compare ~ ataneq0 .  Ported from theorem "Real.sin__arctan__eq__zero" in
+       Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sinatan0 $p |- ( A e. RR -> ( ( sin ` ( arctan ` A ) ) = 0 <-> A = 0 )
+        ) $=
+      ( cr wcel catan cfv csin cc0 wceq c1 c2 cexp caddc csqrt cdiv cdm sinatan
+      co atanre syl eqeq1d id recnd 1red resqcld readdcld clt wbr a1i addgtge0d
+      0lt1 sqge0d elrpd rpsqrtcld rpcnd rpne0d diveq0ad bitrd ) ABCZADEFEZGHAIA
+      JKQZLQZMEZNQZGHAGHURUSVCGURADOCUSVCHARAPSTURAVBURAURUAZUBURVBURVAURVAURIU
+      TURUCZURAVDUDZUEURIUTVEVFGIUFUGURUJUHURAVDUKUIULUMZUNURVBVGUOUPUQ $.
+  $}
+
+  ${
     $d k m n A $.  $d m F $.
     atantayl.1 $e |- F = ( n e. NN |-> ( ( ( _i x.
       ( ( -u _i ^ n ) - ( _i ^ n ) ) ) / 2 ) x. ( ( A ^ n ) / n ) ) ) $.

@@ -153329,6 +153329,526 @@ $)
   $}
 
   ${
+    $( The sum of two extended reals that are not minus infinity is plus
+       infinity iff one of them is.  Mathlib states it for nonnegative extended
+       reals.  Compare ~ xaddnepnf and ~ xaddpnf1b .  Ported from theorem
+       "ENNReal.add__eq__top" in Lean's Mathlib
+       (Mathlib.Basic.ENNReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xaddeqpnf $p |- ( ( ( A e. RR* /\ A =/= -oo ) /\ ( B e. RR* /\ B =/=
+        -oo ) ) -> ( ( A +e B ) = +oo <-> ( A = +oo \/ B = +oo ) ) ) $=
+      ( cxr wcel cmnf wne wa cxad co cpnf wceq wo wn adantr simprl jca ex simpr
+      syl eqtrd wb neanior a1i simpll simprr xaddnepnf syl2anc sylbird necon4bd
+      oveq1d xaddpnf2 oveq2d simpl xaddpnf1 jaod impbid ) ACDZAEFZGZBCDZBEFZGZG
+      ZABHIZJKZAJKZBJKZLZVCVHVDJVCVHMZAJFZBJFZGZVDJFZVLVIUAVCAJBJUBUCVCVLVMVCVL
+      GZUQVJGUTVKGVMVNUQVJVCUQVLUQURVBUDNVCVJVKOPVNUTVKVCUTVLUSUTVAONVCVJVKUEPA
+      BUFUGQUHUIVCVFVEVGVCVFVEVCVFGZVDJBHIZJVOAJBHVCVFRUJVCVPJKZVFVCVBVQUSVBRBU
+      KSNTQVCVGVEVCVGGZVDAJHIZJVRBJAHVCVGRULVCVSJKZVGVCUSVTUSVBUMAUNSNTQUOUP $.
+  $}
+
+  ${
+    $( The sum of two extended reals that are not minus infinity is less
+       than plus infinity iff both are.  Mathlib states it for nonnegative
+       extended reals.  Compare ~ xaddeqpnf .  Ported from theorem
+       "ENNReal.add__lt__top" in Lean's Mathlib
+       (Mathlib.Basic.ENNReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xaddltpnf $p |- ( ( ( A e. RR* /\ A =/= -oo ) /\ ( B e. RR* /\ B =/=
+        -oo ) ) -> ( ( A +e B ) < +oo <-> ( A < +oo /\ B < +oo ) ) ) $=
+      ( cxr wcel cmnf wne wa cxad co cpnf clt wbr wceq wn wo simpll nltpnft syl
+      wb con2bid simprl xaddcld xaddeqpnf notbid bitrd bitrdi anbi12d bitr4d
+      ioran ) ACDZAEFZGZBCDZBEFZGZGZABHIZJKLZAJMZNZBJMZNZGZAJKLZBJKLZGUPURUSVAO
+      ZNZVCUPURUQJMZNVGUPVHURUPUQCDVHURNSUPABUJUKUOPZULUMUNUAZUBUQQRTUPVHVFABUC
+      UDUEUSVAUIUFUPVDUTVEVBUPUSVDUPUJUSVDNSVIAQRTUPVAVEUPUMVAVENSVJBQRTUGUH $.
+  $}
+
+  ${
+    $( A sum of two nonnegative extended reals is zero iff both terms are
+       zero.  Mathlib states it for monoids without nontrivial additive units,
+       such as the nonnegative extended reals.  Compare ~ xnn0xadd0 .  Ported
+       from theorem "add__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Units.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrge0addeq0 $p |- ( ( A e. ( 0 [,] +oo ) /\ B e. ( 0 [,] +oo ) ) -> ( (
+        A +e B ) = 0 <-> ( A = 0 /\ B = 0 ) ) ) $=
+      ( cc0 co wcel cxad wceq cxr cle wbr elxrge0 sylib simpld adantr 0xr simpr
+      wa a1i simprd syl31anc cpnf cicc simpl xleadd2a xaddrid xrletrid xleadd1a
+      syl 3brtr3d xaddlid jca ex simprl simprr oveq12d ax-mp eqtrd impbid ) ACU
+      AUBDZEZBUSEZQZABFDZCGZACGZBCGZQZVBVDVGVBVDQZVEVFVHACVBAHEZVDVBVICAIJZVBUT
+      VIVJQUTVAUCAKLZMNZVBCHEZVDVMVBORNZVHACFDZVCACIVHVMBHEZVICBIJZVOVCIJVNVBVP
+      VDVBVPVQVBVAVPVQQUTVAPBKLZMNZVLVBVQVDVBVPVQVRSNZCBAUDTVHVIVOAGVLAUEUHVBVD
+      PZUIVBVJVDVBVIVJVKSNZUFVHBCVSVNVHCBFDZVCBCIVHVMVIVPVJWCVCIJVNVLVSWBCABUGT
+      VHVPWCBGVSBUJUHWAUIVTUFUKULVBVGVDVBVGQZVCCCFDZCWDACBCFVBVEVFUMVBVEVFUNUOW
+      ECGZWDVMWFOCUEUPRUQULUR $.
+  $}
+
+  ${
+    $( A product of two nonnegative extended reals is positive iff both
+       factors are.  Compare ~ xmulgt0 .  Ported from theorem
+       "ENNReal.mul__pos__iff" in Lean's Mathlib
+       (Mathlib.Basic.ENNReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrge0mulgt0b $p |- ( ( A e. ( 0 [,] +oo ) /\ B e. ( 0 [,] +oo ) ) -> (
+        0 < ( A *e B ) <-> ( 0 < A /\ 0 < B ) ) ) $=
+      ( cc0 co wcel wa cxmu clt wbr wne cxr adantr cle elxrge0 sylib simpr wceq
+      simpld ex jca cpnf cicc 0xr a1i simpl xmulcld xrgtned oveq1d xmul02 eqtrd
+      syl necon3d simprd xrleltne syl3anc biimprd syld mpd oveq2d xmul01 simprl
+      wi wb simprr xmulgt0 syl2anc impbid ) ACUAUBDZEZBVHEZFZCABGDZHIZCAHIZCBHI
+      ZFZVKVMVPVKVMFZVNVOVQVLCJZVNVQCVLVKCKEZVMVSVKUCUDZLVQABVKAKEZVMVKWACAMIZV
+      KVIWAWBFVIVJUEANOZRZLVKBKEZVMVKWECBMIZVKVJWEWFFVIVJPBNOZRZLUFVKVMPUGZVKVR
+      VNVBVMVKVRACJZVNVKACVLCVKACQZVLCQZVKWKFZVLCBGDZCWMACBGVKWKPUHVKWNCQZWKVKW
+      EWOWHBUIUKLUJSULVKVNWJVKVSWAWBVNWJVCVTWDVKWAWBWCUMCAUNUOUPUQLURVQVRVOWIVK
+      VRVOVBVMVKVRBCJZVOVKBCVLCVKBCQZWLVKWQFZVLACGDZCWRBCAGVKWQPUSVKWSCQZWQVKWA
+      WTWDAUTUKLUJSULVKVOWPVKVSWEWFVOWPVCVTWHVKWEWFWGUMCBUNUOUPUQLURTSVKVPVMVKV
+      PFZWAVNFWEVOFVMXAWAVNVKWAVPWDLVKVNVOVATXAWEVOVKWEVPWHLVKVNVOVDTABVEVFSVG
+      $.
+  $}
+
+  ${
+    $( A product of two nonnegative extended reals is plus infinity iff one
+       factor is plus infinity and the other is nonzero.  Compare ~ xmulpnf1
+       and ~ xaddeqpnf .  Ported from theorem "ENNReal.mul__eq__top" in Lean's
+       Mathlib (Mathlib.Basic.ENNReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xrge0muleqpnf $p |- ( ( A e. ( 0 [,] +oo ) /\ B e. ( 0 [,] +oo ) ) -> (
+        ( A *e B ) = +oo <-> ( ( A =/= 0 /\ B = +oo ) \/ ( A = +oo /\ B =/= 0 )
+        ) ) ) $=
+      ( cc0 cpnf co wcel wa cxmu wceq wne simpr cxr a1i adantr wbr wi syl eqtrd
+      ex mpd cicc 0xr pnfxr clt 0ltpnf xrgtned eqnetrd oveq2d cle simpl elxrge0
+      wo sylib simpld xmul01 necon3d olcd oveq1d xmul02 orcd wn wb neanior cmul
+      jca cr simprl xrge0nre necon1ad syl2anc remulcld eqeltrd renepnfd sylbird
+      simprr rexmul necon4bd mpjaodan simprd xrleltne syl3anc xmulpnf1 xmulpnf2
+      biimprd jaod impbid ) ACDUAEZFZBWGFZGZABHEZDIZACJZBDIZGZADIZBCJZGZULZWJWL
+      WSWJWLGZWPWSWNWTWPGZWRWOXAWPWQWTWPKWTWQWPWTWKCJZWQWTWKDCWJWLKZWTCDWJCLFZW
+      LXDWJUBMZNDLFWTUCMCDUDOWTUEMUFUGZWJXBWQPWLWJBCWKCWJBCIZWKCIZWJXGGZWKACHEZ
+      CXIBCAHWJXGKUHWJXJCIZXGWJALFZXKWJXLCAUIOZWJWHXLXMGWHWIUJZAUKUMZUNZAUOQNRS
+      UPNTNVEUQWTWNGZWOWRXQWMWNWTWMWNWTXBWMXFWJXBWMPWLWJACWKCWJACIZXHWJXRGZWKCB
+      HEZCXSACBHWJXRKURWJXTCIZXRWJBLFZYAWJYBCBUIOZWJWIYBYCGWHWIKZBUKUMZUNZBUSQN
+      RSUPNTNWTWNKVEUTWTWLWPWNULZXCWJWLYGPWLWJYGWKDWJYGVAZADJZBDJZGZWKDJZYKYHVB
+      WJADBDVCMWJYKYLWJYKGZWKYMWKABVDEZVFYMAVFFZBVFFZWKYNIYMYIYOWJYIYJVGWJYIYOP
+      ZYKWJWHYQXNWHYOADWHYOVAWPAVHSVIQNTZYMYJYPWJYIYJVOWJYJYPPZYKWJWIYSYDWIYPBD
+      WIYPVAWNBVHSVIQNTZABVPVJYMABYRYTVKVLVMSVNVQNTVRSWJWOWLWRWJWOWLWJWOGZWKADH
+      EZDUUABDAHWJWMWNVOUHUUAXLCAUDOZUUBDIWJXLWOXPNUUAWMUUCWJWMWNVGWJWMUUCPWOWJ
+      UUCWMWJXDXLXMUUCWMVBXEXPWJXLXMXOVSCAVTWAWDNTAWBVJRSWJWRWLWJWRGZWKDBHEZDUU
+      DADBHWJWPWQVGURUUDYBCBUDOZUUEDIWJYBWRYFNUUDWQUUFWJWPWQVOWJWQUUFPWRWJUUFWQ
+      WJXDYBYCUUFWQVBXEYFWJYBYCYEVSCBVTWAWDNTBWCVJRSWEWF $.
+  $}
+
+  ${
+    $( A product of extended reals is zero iff one of the factors is zero.
+       Mathlib states it for monoids with zero without zero divisors, which
+       include the extended reals and the nonnegative extended reals.  Compare
+       ~ mul0or .  Ported from theorem "mul__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xmul0or $p |- ( ( A e. RR* /\ B e. RR* ) -> ( ( A *e B ) = 0 <-> ( A =
+        0 \/ B = 0 ) ) ) $=
+      ( cxr wcel wa cxmu co cc0 wne wb clt wbr adantr simpr syl2anc xnegcld syl
+      wceq mpbid jca wo wn neanior a1i cxne simpl xmulneg1 0xr xmulcld xlt0neg1
+      xmulgt0 xmulneg2 breqtrd xrgtned xnegeq0 necon3bid simprr xrlttri2 simprl
+      mpjaodan eqnetrrd sylbird necon4bd oveq1d xmul02 eqtrd oveq2d xmul01 jaod
+      ex impbid ) ACDZBCDZEZABFGZHRZAHRZBHRZUAZVNVSVOHVNVSUBZAHIZBHIZEZVOHIZWCV
+      TJVNAHBHUCUDVNWCWDVNWCEZAHKLZWDHAKLZWEWFEZVOUEZHIZWDWHAUEZBFGZWIHWHVLVMWL
+      WIRWEVLWFVNVLWCVLVMUFZMZMZWEVMWFVNVMWCVLVMNZMZMZABUGOWHBHKLZWLHIZHBKLZWHW
+      SEZWLUEZHIWTXBHXCWHHCDZWSXDWHUHUDZMXBWLXBWKBWHWKCDZWSWHAWOPZMZWHVMWSWRMZU
+      IZPXBHWKBUEZFGZXCKXBXFHWKKLZEZXKCDZHXKKLZEZHXLKLXBXFXMXHWHXMWSWHWFXMWEWFN
+      WHVLWFXMJWOAUJQSZMTXBXOXPXBBXIPXBWSXPWHWSNXBVMWSXPJZXIBUJZQSTWKXKUKOXBXFV
+      MXLXCRXHXIWKBULOUMUNXBXCHWLHXBWLCDXCHRWLHRJXJWLUOQUPSWHXAEZHWLWHXDXAXEMYA
+      WKBWHXFXAXGMZWHVMXAWRMZUIYAXNVMXAEZHWLKLYAXFXMYBWHXMXAXRMTYAVMXAYCWHXANTW
+      KBUKOUNWHWBWSXAUAZWEWBWFVNWAWBUQZMWHVMXDWBYEJZWRXEBHURZOSUTVAWHWIHVOHWHVO
+      CDZWIHRVPJZWHABWOWRUIVOUOZQUPSWEWGEZWSWDXAYLWSEZWJWDYMHWIYLXDWSXDYLUHUDZM
+      YMVOYMABYLVLWSWEVLWGWNMZMZYLVMWSWEVMWGWQMZMZUIZPYMHAXKFGZWIKYMVLWGEZXQHYT
+      KLYMVLWGYPYLWGWSWEWGNZMTYMXOXPYMBYRPYMWSXPYLWSNYMVMXSYRXTQSTAXKUKOYMVLVMY
+      TWIRYPYRABULOUMUNYMWIHVOHYMYIYJYSYKQUPSYLXAEZHVOYLXDXAYNMUUCABYLVLXAYOMZY
+      LVMXAYQMZUIUUCUUAYDHVOKLUUCVLWGUUDYLWGXAUUBMTUUCVMXAUUEYLXANTABUKOUNYLWBY
+      EWEWBWGYFMYLVMXDYGYQYNYHOSUTWEWAWFWGUAZVNWAWBUSWEVLXDWAUUFJWNXDWEUHUDAHUR
+      OSUTVJVBVCVNVQVPVRVNVQVPVNVQEZVOHBFGZHUUGAHBFVNVQNVDVNUUHHRZVQVNVMUUIWPBV
+      EQMVFVJVNVRVPVNVREZVOAHFGZHUUJBHAFVNVRNVGVNUUKHRZVRVNVLUULWMAVHQMVFVJVIVK
+      $.
+  $}
+
+  ${
+    $( Multiplication of a nonnegative extended real by plus infinity on the
+       right.  Compare ~ xmulpnf1 and ~ xrge0pnfmul .  Ported from theorem
+       "ENNReal.mul__top'" in Lean's Mathlib
+       (Mathlib.Basic.ENNReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrge0mulpnf $p |- ( A e. ( 0 [,] +oo ) -> ( A *e +oo ) = if ( A = 0 , 0
+        , +oo ) ) $=
+      ( cc0 cpnf cicc co wcel wceq cif cxmu simpr oveq1d cxr pnfxr xmul02 ax-mp
+      wa a1i eqcomd wbr adantr eqtrd wn clt cle elxrge0 biimpi simpld neqned wb
+      wne 0xr simprd xrleltne syl3anc mpbird xmulpnf1 syl2anc ifeqda ) ABCDEFZA
+      BGZBCHACIEZUSUTBCVAUSUTPZVABVBVABCIEZBVBABCIUSUTJKVCBGZVBCLFVDMCNOQUARUSU
+      TUBZPZVACVFALFZBAUCSZVACGUSVGVEUSVGBAUDSZUSVGVIPAUEUFZUGZTVFVHABUJZVFABUS
+      VEJUHUSVHVLUIZVEUSBLFZVGVIVMVNUSUKQVKUSVGVIVJULBAUMUNTUOAUPUQRURR $.
+  $}
+
+  ${
+    $( Multiplication of a nonnegative extended real by plus infinity on the
+       left.  Compare ~ xmulpnf2 and ~ xrge0mulpnf .  Ported from theorem
+       "ENNReal.top__mul'" in Lean's Mathlib
+       (Mathlib.Basic.ENNReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrge0pnfmul $p |- ( A e. ( 0 [,] +oo ) -> ( +oo *e A ) = if ( A = 0 , 0
+        , +oo ) ) $=
+      ( cc0 cpnf cicc co wcel wceq cif cxmu simpr oveq2d cxr pnfxr xmul01 ax-mp
+      wa a1i eqcomd wbr adantr eqtrd wn clt cle elxrge0 biimpi simpld neqned wb
+      wne 0xr simprd xrleltne syl3anc mpbird xmulpnf2 syl2anc ifeqda ) ABCDEFZA
+      BGZBCHCAIEZUSUTBCVAUSUTPZVABVBVACBIEZBVBABCIUSUTJKVCBGZVBCLFVDMCNOQUARUSU
+      TUBZPZVACVFALFZBAUCSZVACGUSVGVEUSVGBAUDSZUSVGVIPAUEUFZUGZTVFVHABUJZVFABUS
+      VEJUHUSVHVLUIZVEUSBLFZVGVIVMVNUSUKQVKUSVGVIVJULBAUMUNTUOAUPUQRURR $.
+  $}
+
+  ${
+    $( Cancellation of a real term in a sum of extended reals.  Mathlib
+       states it for nonnegative extended reals with a finite term.  Compare ~
+       addcan and ~ xaddcan2 .  Ported from theorem "ENNReal.add__right__inj"
+       in Lean's Mathlib (Mathlib.Basic.ENNReal.Operations).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xaddcan $p |- ( ( A e. RR /\ B e. RR* /\ C e. RR* ) -> ( ( A +e B ) = (
+        A +e C ) <-> B = C ) ) $=
+      ( cr wcel cxr w3a cxad co wceq wa cxne simp2 simp1 xpncan2 syl2anc adantr
+      simpr oveq1d eqtr3d simp3 eqtrd ex wi oveq2 a1i impbid ) ADEZBFEZCFEZGZAB
+      HIZACHIZJZBCJZUKUNUOUKUNKZBUMALZHIZCUPULUQHIZBURUKUSBJZUNUKUIUHUTUHUIUJMU
+      HUIUJNZBAOPQUPULUMUQHUKUNRSTUKURCJZUNUKUJUHVBUHUIUJUAVACAOPQUBUCUOUNUDUKB
+      CAHUEUFUG $.
+  $}
+
+  ${
+    $( Cancellation of a real term in a sum of extended reals.  Mathlib
+       states it for nonnegative extended reals with a finite term.  Compare ~
+       addcan2 and ~ xaddcan .  Ported from theorem "ENNReal.add__left__inj" in
+       Lean's Mathlib (Mathlib.Basic.ENNReal.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xaddcan2 $p |- ( ( A e. RR* /\ B e. RR* /\ C e. RR ) -> ( ( A +e C ) =
+        ( B +e C ) <-> A = B ) ) $=
+      ( cxr wcel cr w3a cxad co wceq wa simp1 simp3 xpncan syl2anc adantr simpr
+      cxne oveq1d eqtr3d simp2 eqtrd ex wi oveq1 a1i impbid ) ADEZBDEZCFEZGZACH
+      IZBCHIZJZABJZUKUNUOUKUNKZAUMCRZHIZBUPULUQHIZAURUKUSAJZUNUKUHUJUTUHUIUJLUH
+      UIUJMZACNOPUPULUMUQHUKUNQSTUKURBJZUNUKUIUJVBUHUIUJUAVABCNOPUBUCUOUNUDUKAB
+      CHUEUFUG $.
+  $}
+
+  ${
+    $( Adding a positive extended real to a real makes it larger, and
+       conversely.  Mathlib states one direction for nonnegative extended
+       reals.  Compare ~ ltaddpos .  Ported from theorem
+       "ENNReal.lt__add__right" in Lean's Mathlib
+       (Mathlib.Basic.ENNReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xltaddpos $p |- ( ( A e. RR* /\ B e. RR ) -> ( 0 < A <-> B < ( B +e A )
+        ) ) $=
+      ( cxr wcel cr wa cc0 clt wbr cxad co 0xr simpl simpr xltadd2 syl3anc wceq
+      wb a1i rexrd xaddrid syl breq1d bitrd ) ACDZBEDZFZGAHIZBGJKZBAJKZHIZBUJHI
+      UGGCDZUEUFUHUKRULUGLSUEUFMUEUFNZGABOPUGUIBUJHUGBCDUIBQUGBUMTBUAUBUCUD $.
+  $}
+
+  ${
+    $( Comparison of products of extended reals with nonnegative factors.
+       Mathlib states it for ordered monoids such as the nonnegative extended
+       reals.  Compare ~ lemul12a and ~ xle2add .  Ported from theorem
+       "mul__le__mul'" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xlemul12a $p |- ( ( ( ( A e. RR* /\ 0 <_ A ) /\ B e. RR* ) /\ ( ( C e.
+        RR* /\ 0 <_ C ) /\ D e. RR* ) ) -> ( ( A <_ B /\ C <_ D ) -> ( A *e C )
+        <_ ( B *e D ) ) ) $=
+      ( cxr wcel cc0 cle wbr wa cxmu simpll simpld adantr simprl xmulcld simprr
+      co syl31anc xrletrd simplr xlemul1a 0xr a1i simprd jca xlemul2a ex ) AEFZ
+      GAHIZJZBEFZJZCEFZGCHIZJZDEFZJZJZABHIZCDHIZJZACKRZBDKRZHIUSVBJZVCBCKRZVDVE
+      ACUSUIVBUSUIUJUKULURLZMNZUSUNVBUSUNUOUMUPUQOZMNZPVEBCUSULVBUKULURUANZVJPV
+      EBDVKUSUQVBUMUPUQQNZPVEUIULUPUTVCVFHIVHVKUSUPVBVINUSUTVAOZABCUBSVEUNUQULG
+      BHIZJVAVFVDHIVJVLVEULVNVKVEGABGEFVEUCUDVHVKUSUJVBUSUIUJVGUENVMTUFUSUTVAQC
+      DBUGSTUH $.
+  $}
+
+  ${
+    $( Comparison of products of extended reals with nonnegative factors and
+       strict inequalities.  Mathlib states it for nonnegative extended reals.
+       Compare ~ ltmul12a and ~ xlemul12a .  Ported from theorem
+       "ENNReal.mul__lt__mul" in Lean's Mathlib
+       (Mathlib.Basic.ENNReal.Operations).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xltmul12a $p |- ( ( ( ( A e. RR* /\ B e. RR* ) /\ ( 0 <_ A /\ A < B ) )
+        /\ ( ( C e. RR* /\ D e. RR* ) /\ ( 0 <_ C /\ C < D ) ) ) -> ( A *e C )
+        < ( B *e D ) ) $=
+      ( cxr wcel wa cc0 cle wbr clt cxmu co simpld adantr xmulcld simprd wb jca
+      wceq simpll simprl simprr crp 0xr a1i simpr simplr xrre2 syl31anc xltmul2
+      cr elrpd syl3anc mpbid xrlelttrd xrltled xlemul1a xrltletrd oveq1d xmul02
+      syl eqtr3d xmulgt0 syl2anc eqbrtrd wo xrleloe mpjaodan ) AEFZBEFZGZHAIJZA
+      BKJZGZGZCEFZDEFZGZHCIJZCDKJZGZGZGZHAKJZACLMZBDLMZKJHATZWDWEGZWFADLMZWGWIA
+      CWDVJWEWDVJVKVLVOWCUAZNZOZWDVQWEWDVQVRVPVSWBUBZNZOZPWIADWMWDVRWEWDVQVRWNQ
+      ZOZPWIBDWDVKWEWDVJVKWKQZOZWRPWIWAWFWJKJZWDWAWEWDVTWAVPVSWBUCZQZOWIVQVRAUD
+      FWAXARWPWRWIAWIHEFZVJVKWEVNGAULFWDXDWEXDWDUEUFZOWMWTWIWEVNWDWEUGZWDVNWEWD
+      VMVNVLVOWCUHZQZOSHABUIUJXFUMCDAUKUNUOWIVJVKVRHDIJZGZABIJZWJWGIJWMWTWDXJWE
+      WDVRXIWQWDHDXEWQWDHCDXEWOWQWDVTWAXBNXCUPZUQSOWDXKWEWDABWLWSXHUQOABDURUJUS
+      WDWHGZWFHWGKXMHCLMZWFHXMHACLWDWHUGUTWDXNHTZWHWDVQXOWOCVAVBOVCWDHWGKJZWHWD
+      VKHBKJZGVRHDKJZGXPWDVKXQWSWDHABXEWLWSWDVMVNXGNZXHUPSWDVRXRWQXLSBDVDVEOVFW
+      DVMWEWHVGZXSWDXDVJVMXTRXEWLHAVHVEUOVI $.
+  $}
+
+  ${
+    xmaxmul1d.a $e |- ( ph -> A e. RR* ) $.
+    xmaxmul1d.b $e |- ( ph -> B e. RR* ) $.
+    xmaxmul1d.c $e |- ( ph -> C e. RR* ) $.
+    xmaxmul1d.p $e |- ( ph -> 0 <_ C ) $.
+    $( Multiplying the maximum of two extended reals on the right by a
+       nonnegative extended real gives the maximum of the products.  Mathlib
+       states it for ordered monoids such as the nonnegative extended reals.
+       Compare ~ maxmul1d and ~ xminmul1d .  Ported from theorem "max__mul" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xmaxmul1d $p |- ( ph -> ( if ( A <_ B , B , A ) *e C ) = if ( ( A *e C
+        ) <_ ( B *e C ) , ( B *e C ) , ( A *e C ) ) ) $=
+      ( cle wbr cif cxmu co wceq wa cxr wcel adantr simpr xlemul1a ovif a1i cc0
+      jca syl31anc iftrued eqcomd wn xmulcld clt mpbird xrltled xrmaxeq syl3anc
+      xrltnled ifeqda eqtrd ) ABCIJZCBKDLMZURCDLMZBDLMZKZVAUTIJZUTVAKZUSVBNAURC
+      BDLUAUBAURUTVAVDAUROZVDUTVEVCUTVAVEBPQZCPQZDPQZUCDIJZOZURVCAVFURERAVGURFR
+      AVJURAVHVIGHUDZRAURSBCDTUEUFUGAURUHZOZVDVAVMVAPQUTPQUTVAIJZVDVANVMBDAVFVL
+      ERZAVHVLGRZUIVMCDAVGVLFRZVPUIVMVGVFVJCBIJVNVQVOAVJVLVKRVMCBVQVOVMCBUJJVLA
+      VLSVMCBVQVOUOUKULCBDTUEVAUTUMUNUGUPUQ $.
+  $}
+
+  ${
+    xminmul1d.a $e |- ( ph -> A e. RR* ) $.
+    xminmul1d.b $e |- ( ph -> B e. RR* ) $.
+    xminmul1d.c $e |- ( ph -> C e. RR* ) $.
+    xminmul1d.p $e |- ( ph -> 0 <_ C ) $.
+    $( Multiplying the minimum of two extended reals on the right by a
+       nonnegative extended real gives the minimum of the products.  Mathlib
+       states it for ordered monoids such as the nonnegative extended reals.
+       Compare ~ minmul1d and ~ xmaxmul1d .  Ported from theorem "min__mul" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xminmul1d $p |- ( ph -> ( if ( A <_ B , A , B ) *e C ) = if ( ( A *e C
+        ) <_ ( B *e C ) , ( A *e C ) , ( B *e C ) ) ) $=
+      ( cle wbr cif cxmu co wceq wa cxr wcel adantr simpr xlemul1a ovif a1i cc0
+      jca syl31anc iftrued eqcomd wn xmulcld clt mpbird xrltled xrmineq syl3anc
+      xrltnled ifeqda eqtrd ) ABCIJZBCKDLMZURBDLMZCDLMZKZUTVAIJZUTVAKZUSVBNAURB
+      CDLUAUBAURUTVAVDAUROZVDUTVEVCUTVAVEBPQZCPQZDPQZUCDIJZOZURVCAVFURERAVGURFR
+      AVJURAVHVIGHUDZRAURSBCDTUEUFUGAURUHZOZVDVAVMUTPQVAPQVAUTIJZVDVANVMBDAVFVL
+      ERZAVHVLGRZUIVMCDAVGVLFRZVPUIVMVGVFVJCBIJVNVQVOAVJVLVKRVMCBVQVOVMCBUJJVLA
+      VLSVMCBVQVOUOUKULCBDTUEUTVAUMUNUGUPUQ $.
+  $}
+
+  ${
+    xmaxmul2d.a $e |- ( ph -> A e. RR* ) $.
+    xmaxmul2d.b $e |- ( ph -> B e. RR* ) $.
+    xmaxmul2d.c $e |- ( ph -> C e. RR* ) $.
+    xmaxmul2d.p $e |- ( ph -> 0 <_ C ) $.
+    $( Multiplying the maximum of two extended reals on the left by a
+       nonnegative extended real gives the maximum of the products.  Mathlib
+       states it for ordered monoids such as the nonnegative extended reals.
+       Compare ~ maxmul1d and ~ xminmul2d .  Ported from theorem "mul__max" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xmaxmul2d $p |- ( ph -> ( C *e if ( A <_ B , B , A ) ) = if ( ( C *e A
+        ) <_ ( C *e B ) , ( C *e B ) , ( C *e A ) ) ) $=
+      ( cle wbr cif cxmu co wceq wa cxr wcel adantr simpr xlemul2a a1i syl31anc
+      ovif2 cc0 jca iftrued eqcomd xmulcld clt xrltnled xrltled xrmaxeq syl3anc
+      wn mpbird ifeqda eqtrd ) ADBCIJZCBKLMZURDCLMZDBLMZKZVAUTIJZUTVAKZUSVBNAUR
+      DCBLUCUAAURUTVAVDAUROZVDUTVEVCUTVAVEBPQZCPQZDPQZUDDIJZOZURVCAVFURERAVGURF
+      RAVJURAVHVIGHUEZRAURSBCDTUBUFUGAURUNZOZVDVAVMVAPQUTPQUTVAIJZVDVANVMDBAVHV
+      LGRZAVFVLERZUHVMDCVOAVGVLFRZUHVMVGVFVJCBIJVNVQVPAVJVLVKRVMCBVQVPVMCBUIJVL
+      AVLSVMCBVQVPUJUOUKCBDTUBVAUTULUMUGUPUQ $.
+  $}
+
+  ${
+    xminmul2d.a $e |- ( ph -> A e. RR* ) $.
+    xminmul2d.b $e |- ( ph -> B e. RR* ) $.
+    xminmul2d.c $e |- ( ph -> C e. RR* ) $.
+    xminmul2d.p $e |- ( ph -> 0 <_ C ) $.
+    $( Multiplying the minimum of two extended reals on the left by a
+       nonnegative extended real gives the minimum of the products.  Mathlib
+       states it for ordered monoids such as the nonnegative extended reals.
+       Compare ~ minmul1d and ~ xmaxmul2d .  Ported from theorem "mul__min" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Monoid.Unbundled.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xminmul2d $p |- ( ph -> ( C *e if ( A <_ B , A , B ) ) = if ( ( C *e A
+        ) <_ ( C *e B ) , ( C *e A ) , ( C *e B ) ) ) $=
+      ( cle wbr cif cxmu co wceq wa cxr wcel adantr simpr xlemul2a a1i syl31anc
+      ovif2 cc0 jca iftrued eqcomd xmulcld clt xrltnled xrltled xrmineq syl3anc
+      wn mpbird ifeqda eqtrd ) ADBCIJZBCKLMZURDBLMZDCLMZKZUTVAIJZUTVAKZUSVBNAUR
+      DBCLUCUAAURUTVAVDAUROZVDUTVEVCUTVAVEBPQZCPQZDPQZUDDIJZOZURVCAVFURERAVGURF
+      RAVJURAVHVIGHUEZRAURSBCDTUBUFUGAURUNZOZVDVAVMUTPQVAPQVAUTIJZVDVANVMDBAVHV
+      LGRZAVFVLERZUHVMDCVOAVGVLFRZUHVMVGVFVJCBIJVNVQVPAVJVLVKRVMCBVQVPVMCBUIJVL
+      AVLSVMCBVQVPUJUOUKCBDTUBUTVAULUMUGUPUQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( An extended real is at most another iff it is at most every real
+       above the other.  Compare ~ xralrple and ~ xrlealllt .  Ported from
+       theorem "forall__gt__imp__ge__iff__le__of__dense" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrleallgt $p |- ( ( A e. RR* /\ B e. RR* ) -> ( A <_ B <-> A. x e. RR (
+        B < x -> A <_ x ) ) ) $=
+      ( cxr wcel wa cle wbr cv clt wi cr wral simpl adantr rexrd simpr xrlenltd
+      ex wn simplr xrlelttrd ralrimiva wrex imbi2d imnan bitrdi biimpd ralimdva
+      xrltled ralnex imbitrdi wb xrltrebtwn syl2anc notbid bitrd sylibrd impbid
+      ) BDEZCDEZFZBCGHZCAIZJHZBVDGHZKZALMZVBVCVHVBVCFZVGALVIVDLEZFZVEVFVKVEFZBV
+      DVKUTVEVIUTVJVBUTVCUTVANZOOOZVLVDVIVJVEUAPZVLBCVDVNVKVAVEVIVAVJVBVAVCUTVA
+      QZOOOVOVKVCVEVIVCVJVBVCQOOVKVEQUBUJSUCSVBVHVEVDBJHZFZALUDZTZVCVBVHVRTZALM
+      VTVBVGWAALVBVJFZVGWAWBVGVEVQTZKWAWBVFWCVEWBBVDVBUTVJVMOWBVDVBVJQPRUEVEVQU
+      FUGUHUIVRALUKULVBVCCBJHZTVTVBBCVMVPRVBWDVSVBVAUTWDVSUMVPVMACBUNUOUPUQURUS
+      $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( An extended real is at most another iff every real below it is at
+       most the other.  Compare ~ xralrple and ~ xrleallgt .  Ported from
+       theorem "forall__lt__imp__le__iff__le__of__dense" in Lean's Mathlib
+       (Mathlib.Order.Basic).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrlealllt $p |- ( ( A e. RR* /\ B e. RR* ) -> ( A <_ B <-> A. x e. RR (
+        x < A -> x <_ B ) ) ) $=
+      ( cxr wcel wa cle wbr cv wi cr wral simplr rexrd simpr adantr ex xrlenltd
+      clt wn simpl xrltletrd xrltled ralrimiva imbi2d imnan bitrdi ancom notbii
+      wrex bitr4di biimpd ralimdva ralnex imbitrdi wb xrltrebtwn syl2anc notbid
+      bitrd sylibrd impbid ) BDEZCDEZFZBCGHZAIZBSHZVGCGHZJZAKLZVEVFVKVEVFFZVJAK
+      VLVGKEZFZVHVIVNVHFZVGCVOVGVLVMVHMNZVNVDVHVLVDVMVEVDVFVCVDOZPPPZVOVGBCVPVN
+      VCVHVLVCVMVEVCVFVCVDUAZPPPVRVNVHOVNVFVHVLVFVMVEVFOPPUBUCQUDQVEVKCVGSHZVHF
+      ZAKUJZTZVFVEVKWATZAKLWCVEVJWDAKVEVMFZVJWDWEVJVHVTFZTZWDWEVJVHVTTZJWGWEVIW
+      HVHWEVGCWEVGVEVMONVEVDVMVQPRUEVHVTUFUGWAWFVTVHUHUIUKULUMWAAKUNUOVEVFCBSHZ
+      TWCVEBCVSVQRVEWIWBVEVDVCWIWBUPVQVSACBUQURUSUTVAVB $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( An extended real is at most a real iff it is less than the real plus
+       any positive real.  Compare ~ xralrple .  Ported from theorem
+       "le__iff__forall__pos__lt__add" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Group.Unbundled.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xralrplt $p |- ( ( A e. RR* /\ B e. RR ) -> ( A <_ B <-> A. x e. RR+ A
+        < ( B + x ) ) ) $=
+      ( cxr wcel cr wa cle wbr cv caddc clt crp wral simpr rexrd rpred readdcld
+      adantr syl2anc co simpl ltaddrp xrlelttrd ralrimiva ex wi xrltle ralimdva
+      xralrple sylibrd impbid ) BDEZCFEZGZBCHIZBCAJZKUAZLIZAMNZUOUPUTUOUPGZUSAM
+      VAUQMEZGZBCURVAUMVBUOUMUPUMUNUBZSSVCCVAUNVBUOUNUPUMUNOZSSZPVCURVCCUQVFVCU
+      QVAVBOZQRPVAUPVBUOUPOSVCUNVBCURLIVFVGCUQUCTUDUEUFUOUTBURHIZAMNUPUOUSVHAMU
+      OVBGZUMURDEUSVHUGUOUMVBVDSVIURVICUQUOUNVBVESVIUQUOVBOQRPBURUHTUIABCUJUKUL
+      $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( A real is less than another iff the other is the first plus a
+       positive real.  Compare ~ difrp and ~ ltaddrp .  Ported from theorem
+       "lt__iff__exists__pos__add" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Monoid.Unbundled.ExistsOfLE).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ltaddrpeq $p |- ( ( A e. RR /\ B e. RR ) -> ( A < B <-> E. x e. RR+ ( A
+        + x ) = B ) ) $=
+      ( cr wcel wa clt wbr cv caddc co wceq crp wrex cmin simpr wb adantr recnd
+      ex difrp oveq2d eqeq1d pncan3d rspcedvd ltaddrp syl2anc breqtrd rexlimdva
+      mpbid simpl impbid ) BDEZCDEZFZBCGHZBAIZJKZCLZAMNZUOUPUTUOUPFZUSBCBOKZJKZ
+      CLAVBMVAUPVBMEZUOUPPUOUPVDQUPBCUARUJVAUQVBLZFZURVCCVFUQVBBJVAVEPUBUCVABCV
+      ABUOUMUPUMUNUKZRSVACUOUNUPUMUNPRSUDUETUOUSUPAMUOUQMEZFZUSUPVIUSFBURCGVIBU
+      RGHZUSVIUMVHVJUOUMVHVGRUOVHPBUQUFUGRVIUSPUHTUIUL $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( If a real is less than another, a positive real can be added to the
+       first and keep it less than the other.  Compare ~ ltaddrpeq .  Ported
+       from theorem "exists__add__lt__and__pos__of__lt" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Field.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ltaddrplt $p |- ( ( A e. RR /\ B e. RR /\ A < B ) -> E. x e. RR+ ( A +
+        x ) < B ) $=
+      ( cr wcel clt wbr w3a cv caddc co cmin c2 crp simp3 mpbid syl rpred recnd
+      cdiv wb simp1 simp2 difrp syl2anc rphalfcl wceq wa oveq2d breq1d rphalflt
+      simpr ltadd2d pncan3d breqtrd rspcedvd ) BDEZCDEZBCFGZHZBAIZJKZCFGBCBLKZM
+      TKZJKZCFGAVDNUTVCNEZVDNEUTUSVFUQURUSOUTUQURUSVFUAUQURUSUBZUQURUSUCZBCUDUE
+      PZVCUFQZUTVAVDUGZUHZVBVECFVLVAVDBJUTVKULUIUJUTVEBVCJKZCFUTVDVCFGZVEVMFGUT
+      VFVNVIVCUKQUTVDVCBUTVDVJRUTVCVIRVGUMPUTBCUTBVGSUTCVHSUNUOUP $.
+  $}
+
+  ${
     $d w x y z A $.  $d w x y z B $.  $d w x y z C $.  $d w x y z D $.
     $( The union of two adjacent left-closed right-open real intervals is a
        left-closed right-open real interval.  (Contributed by Paul Chapman,

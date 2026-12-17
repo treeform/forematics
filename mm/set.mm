@@ -465901,6 +465901,78 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x ph $.
+    $d x y $.
+    $d y A $.
+    $d y B $.
+    $d y ph $.
+    mbfexp.b $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    mbfexp.m $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    $( The exponential of a measurable function is measurable.  Compare ~
+       cncombf .  Ported from theorem "Measurable.cexp" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Function.SpecialFunctions.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbfexp $p |- ( ph -> ( x e. A |-> ( exp ` B ) ) e. MblFn ) $=
+      ( vy ce cmpt ccom cfv cmbf cc cv eqidd wf eff a1i feqmptd wcel fveq2 efcn
+      fmptco ccncf co fmpttd cncombf syl3anc eqeltrrd ) AHBCDIZJZBCDHKZILABGCMD
+      GNZHKULUJHEAUJOAGMMHMMHPAQRSUMDHUAUCAUJLTCMUJPHMMUDUETZUKLTFABCDMEUFUNAUB
+      RCMUJHUGUHUI $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    $d x y $.
+    $d y A $.
+    $d y B $.
+    $d y ph $.
+    mbfsin.b $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    mbfsin.m $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    $( The sine of a measurable function is measurable.  Compare ~ cncombf .
+       Ported from theorem "Measurable.csin" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Function.SpecialFunctions.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbfsin $p |- ( ph -> ( x e. A |-> ( sin ` B ) ) e. MblFn ) $=
+      ( vy csin cmpt ccom cfv cmbf cc cv eqidd wf sinf a1i feqmptd wcel cncombf
+      fveq2 fmptco ccncf co fmpttd sincn syl3anc eqeltrrd ) AHBCDIZJZBCDHKZILAB
+      GCMDGNZHKULUJHEAUJOAGMMHMMHPAQRSUMDHUBUCAUJLTCMUJPHMMUDUETZUKLTFABCDMEUFU
+      NAUGRCMUJHUAUHUI $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    $d x y $.
+    $d y A $.
+    $d y B $.
+    $d y ph $.
+    mbfcos.b $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    mbfcos.m $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    $( The cosine of a measurable function is measurable.  Compare ~ cncombf
+       .  Ported from theorem "Measurable.ccos" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Function.SpecialFunctions.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbfcos $p |- ( ph -> ( x e. A |-> ( cos ` B ) ) e. MblFn ) $=
+      ( vy ccos cmpt ccom cfv cmbf cc cv eqidd wf cosf a1i feqmptd wcel cncombf
+      fveq2 fmptco ccncf co fmpttd coscn syl3anc eqeltrrd ) AHBCDIZJZBCDHKZILAB
+      GCMDGNZHKULUJHEAUJOAGMMHMMHPAQRSUMDHUBUCAUJLTCMUJPHMMUDUETZUKLTFABCDMEUFU
+      NAUGRCMUJHUAUHUI $.
+  $}
+
+  ${
     $d U x y $.
     $( Lemma for ~ reeff1o .  (Contributed by Paul Chapman, 18-Oct-2007.)
        (Revised by Mario Carneiro, 30-Apr-2014.) $)

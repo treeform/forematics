@@ -16,5 +16,8 @@ jobs:
     - run: python tests/test_verifier.py
       env:
         FOREMATICS_BINARY: ./src/forematics${{ runner.os == 'Windows' && '.exe' || '' }}
+    - run: python tests/test_foundations.py
+      env:
+        FOREMATICS_BINARY: ./src/forematics${{ runner.os == 'Windows' && '.exe' || '' }}
     - run: nim c -r tests/test_proof_digits.nim
     - run: nim c -d:danger -r tests/test_proof_digits.nim

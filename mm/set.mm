@@ -187718,6 +187718,402 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    rlimaddc1.1 $e |- ( ( ph /\ x e. A ) -> B e. V ) $.
+    rlimaddc1.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimaddc1.3 $e |- ( ph -> C e. CC ) $.
+    $( Limit of a function plus a constant ` C ` .  Compare ~ rlimadd .
+       Ported from theorem "Filter.Tendsto.add__const" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Monoid.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rlimaddc1 $p |- ( ph -> ( x e. A |-> ( B + C ) ) ~~>r ( D + C ) ) $=
+      ( cc rlimmptrcl wcel cv adantr cr wss cmpt crli wbr cdm dmmptd rlimss syl
+      eqid eqsstrrd rlimconst syl2anc rlimadd ) ABCDEFEKACDFBGHILZAEKMZBNCMJOIA
+      CPQUKBCERESTACBCDRZUAZPABULCDKULUEUJUBAULFSTUMPQIFULUCUDUFJBCEUGUHUI $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    rlimmulc2.1 $e |- ( ( ph /\ x e. A ) -> B e. V ) $.
+    rlimmulc2.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimmulc2.3 $e |- ( ph -> C e. CC ) $.
+    $( Limit of a function multiplied on the left by a constant ` C ` .
+       Compare ~ rlimmul .  Ported from theorem "Filter.Tendsto.const__mul" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.Monoid.Defs).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rlimmulc2 $p |- ( ph -> ( x e. A |-> ( C x. B ) ) ~~>r ( C x. D ) ) $=
+      ( cc wcel cv adantr rlimmptrcl cr wss cmpt crli wbr cdm dmmptd rlimss syl
+      eqid eqsstrrd rlimconst syl2anc rlimmul ) ABCEDEFKAEKLZBMCLJNACDFBGHIOZAC
+      PQUJBCERESTACBCDRZUAZPABULCDKULUEUKUBAULFSTUMPQIFULUCUDUFJBCEUGUHIUI $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    rlimdivc.1 $e |- ( ( ph /\ x e. A ) -> B e. V ) $.
+    rlimdivc.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimdivc.3 $e |- ( ph -> C e. CC ) $.
+    rlimdivc.4 $e |- ( ph -> C =/= 0 ) $.
+    $( Limit of a function divided by a nonzero constant ` C ` .  Compare ~
+       rlimdiv .  Ported from theorem "Filter.Tendsto.div__const" in Lean's
+       Mathlib (Mathlib.Topology.Algebra.GroupWithZero).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rlimdivc $p |- ( ph -> ( x e. A |-> ( B / C ) ) ~~>r ( D / C ) ) $=
+      ( cc rlimmptrcl wcel adantr cr wss cmpt crli wbr cv cdm dmmptd rlimss syl
+      eqid eqsstrrd rlimconst syl2anc cc0 wne rlimdiv ) ABCDEFELACDFBGHIMZAELNZ
+      BUACNZJOIACPQUNBCERESTACBCDRZUBZPABUPCDLUPUFUMUCAUPFSTUQPQIFUPUDUEUGJBCEU
+      HUIKAEUJUKUOKOUL $.
+  $}
+
+  ${
+    $d x A $.
+    $d x D $.
+    $d x N $.
+    $d x ph $.
+    $d u z $.
+    $d u n $.
+    $d u m $.
+    $d u x $.
+    $d u A $.
+    $d u B $.
+    $d u D $.
+    $d u N $.
+    $d u ph $.
+    $d u V $.
+    $d z n $.
+    $d z m $.
+    $d z x $.
+    $d z A $.
+    $d z B $.
+    $d z D $.
+    $d z N $.
+    $d z ph $.
+    $d z V $.
+    $d n m $.
+    $d n x $.
+    $d n A $.
+    $d n B $.
+    $d n D $.
+    $d n N $.
+    $d n ph $.
+    $d n V $.
+    $d m x $.
+    $d m A $.
+    $d m B $.
+    $d m D $.
+    $d m N $.
+    $d m ph $.
+    $d m V $.
+    rlimexp.1 $e |- ( ( ph /\ x e. A ) -> B e. V ) $.
+    rlimexp.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimexp.3 $e |- ( ph -> N e. NN0 ) $.
+    $( Limit of a power of a function, for a fixed nonnegative integer
+       exponent ` N ` .  The proof is an induction using ~ rlimmul .  Ported
+       from theorem "Filter.Tendsto.pow" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Monoid).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rlimexp $p |- ( ph -> ( x e. A |-> ( B ^ N ) ) ~~>r ( D ^ N ) ) $=
+      ( vu vz cmpt cexp co crli wceq wcel cc wbr vn vm cv nfmpt1 nfcv nffv nfov
+      cfv fveq2 oveq1d cbvmpt wa simpr rlimmptrcl eqid fvmpt2 syl2anc mpteq2dva
+      eqtrid cn0 cc0 c1 caddc oveq2 mpteq2dv breq12d cr wss cdm dmmptd eqsstrrd
+      rlimss syl rlimconst fmptd ffvelcdmda exp0d rlimcl mpbird simplll simpllr
+      1cnd cmul expcld cbvmptv eqbrtrrid wfn wf dffn5 eqbrtrrd ad2antrr rlimmul
+      ffn sylib wb simpll simplr expp1d adantr nn0indd mpdan ) AKCKUCZBCDMZUHZF
+      NOZMZBCDFNOZMZEFNOZPAXFBCBUCZXCUHZFNOZMXHKBCXEXLBXDFNBXBXCBCDUDBXBUEUFBNU
+      EBFUEUGKXLUEXBXJQXDXKFNXBXJXCUIUJUKABCXLXGAXJCRZULZXKDFNXNXMDSRXKDQAXMUMA
+      CDEBGHIUNZBCDSXCXCUOZUPUQUJURUSAFUTRXFXIPTZJAKCXDUAUCZNOZMZEXRNOZPTKCXDVA
+      NOZMZEVANOZPTZKCXDUBUCZNOZMZEYFNOZPTZKCXDYFVBVCOZNOZMZEYKNOZPTZXQUAUBFXRV
+      AQZXTYCYAYDPYPKCXSYBXRVAXDNVDVEXRVAENVDVFXRYFQZXTYHYAYIPYQKCXSYGXRYFXDNVD
+      VEXRYFENVDVFXRYKQZXTYMYAYNPYRKCXSYLXRYKXDNVDVEXRYKENVDVFXRFQZXTXFYAXIPYSK
+      CXSXEXRFXDNVDVEXRFENVDVFAYEKCVBMZVBPTZACVGVHVBSRUUAACXCVIZVGABXCCDSXPXOVJ
+      AXCEPTZUUBVGVHIEXCVLVMVKAWBKCVBVNUQAYCYTYDVBPAKCYBVBAXBCRULXDACSXBXCABCDS
+      XCXOXPVOZVPVQURAEAUUCESRZIEXCVRVMZVQVFVSAYFUTRZULZYJULZYOLCLUCZXCUHZYFNOZ
+      UUKWCOZMZYIEWCOZPTZUUILCUULUUKYIESUUIUUJCRZULZUUKYFUURAUUQUUKSRZAUUGYJUUQ
+      VTUUIUUQUMACSUUJXCUUDVPZUQZAUUGYJUUQWAWDUVAUUILCUULMYHYIPKLCYGUULXBUUJQZX
+      DUUKYFNXBUUJXCUIZUJWEUUHYJUMWFALCUUKMZEPTUUGYJAXCUVDEPAXCCWGZXCUVDQACSXCW
+      HUVEUUDCSXCWMVMLCXCWIWNIWJWKWLUUHYOUUPWOYJUUHYMUUNYNUUOPUUHYMLCUUKYKNOZMU
+      UNKLCYLUVFUVBXDUUKYKNUVCUJWEUUHLCUVFUUMUUHUUQULZUUKYFUVGAUUQUUSAUUGUUQWPU
+      UHUUQUMUUTUQAUUGUUQWQWRURUSUUHEYFAUUEUUGUUFWSAUUGUMWRVFWSVSWTXAWJ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x ph $.
+    $d w y $.
+    $d w x $.
+    $d w A $.
+    $d w B $.
+    $d w C $.
+    $d w ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y ph $.
+    rlimsub0b.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    rlimsub0b.2 $e |- ( ph -> A C_ RR ) $.
+    rlimsub0b.3 $e |- ( ph -> C e. CC ) $.
+    $( A function converges to ` C ` iff the function of the differences of
+       its values and ` C ` converges to zero.  Compare ~ climsub0b .  Ported
+       from theorem "tendsto__sub__nhds__zero__iff" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.Group.ContinuousDiv).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rlimsub0b $p |- ( ph -> ( ( x e. A |-> ( B - C ) ) ~~>r 0 <-> ( x e. A
+        |-> B ) ~~>r C ) ) $=
+      ( vy vw cmin co cmpt crli wbr cv wral cc wcel ralrimiva cc0 cle cfv wi cr
+      cabs clt wrex crp wa adantr subcld rlim0 rlim2 bitr4d ) ABCDEKLZMUANOIPBP
+      ZUBOUPUFUCJPUGOUDBCQIUEUHJUIQBCDMENOAJIBCUPAUPRSBCAUQCSZUJDEFAERSURHUKULT
+      GUMAJIBCDEADRSBCFTGHUNUO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    $d w y $.
+    $d w x $.
+    $d w A $.
+    $d w B $.
+    $d w ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y ph $.
+    rlimabs0.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    rlimabs0.2 $e |- ( ph -> A C_ RR ) $.
+    $( A function converges to zero iff its absolute value converges to
+       zero.  Compare ~ climabs0 .  Ported from theorem
+       "tendsto__zero__iff__norm__tendsto__zero" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Continuity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rlimabs0 $p |- ( ph -> ( ( x e. A |-> B ) ~~>r 0 <-> ( x e. A |-> ( abs
+        ` B ) ) ~~>r 0 ) ) $=
+      ( vy vw cmpt cc0 crli wbr cv cabs cfv clt wral cr crp wcel cle wi wrex cc
+      ralrimiva rlim0 wa abscld recnd absidm syl breq1d imbi2d ralbidva rexbidv
+      wceq ralbidv bitrd bitr4d ) ABCDIJKLGMBMZUALZDNOZHMZPLZUBZBCQZGRUCZHSQZBC
+      VBIJKLZAHGBCDADUDTZBCEUEFUFAVIVAVBNOZVCPLZUBZBCQZGRUCZHSQVHAHGBCVBAVBUDTB
+      CAUTCTUGZVBVPDEUHUIUEFUFAVOVGHSAVNVFGRAVMVEBCVPVLVDVAVPVKVBVCPVPVJVKVBUPE
+      DUJUKULUMUNUOUQURUS $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x ph $.
+    rlimabssub0.1 $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    rlimabssub0.2 $e |- ( ph -> A C_ RR ) $.
+    rlimabssub0.3 $e |- ( ph -> C e. CC ) $.
+    $( A function converges to ` C ` iff the distances of its values to ` C
+       ` converge to zero.  Compare ~ climabssub0 .  Ported from theorem
+       "tendsto__iff__norm__sub__tendsto__zero" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Continuity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rlimabssub0 $p |- ( ph -> ( ( x e. A |-> B ) ~~>r C <->       ( x e. A
+        |-> ( abs ` ( B - C ) ) ) ~~>r 0 ) ) $=
+      ( cmin co cmpt cc0 crli wbr cabs cfv rlimsub0b cv wcel wa adantr rlimabs0
+      cc subcld bitr3d ) ABCDEIJZKLMNBCDKEMNBCUFOPKLMNABCDEFGHQABCUFABRCSZTDEFA
+      EUCSUGHUAUDGUBUE $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y D $.
+    $d y ph $.
+    rlimgtev.1 $e |- ( ( ph /\ x e. A ) -> B e. RR ) $.
+    rlimgtev.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimgtev.3 $e |- ( ph -> D e. RR ) $.
+    rlimgtev.4 $e |- ( ph -> C e. RR ) $.
+    rlimgtev.5 $e |- ( ph -> C < D ) $.
+    $( If a real function converges to a limit greater than ` C ` , then its
+       values are eventually greater than ` C ` .  Compare ~ climgtev .  Ported
+       from theorem "Filter.Tendsto.eventually__const__lt" in Lean's Mathlib
+       (Mathlib.Topology.Order.OrderClosed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rlimgtev $p |- ( ph -> E. y e. RR A. x e. A ( y <_ x -> C < B ) ) $=
+      ( cv wbr cmin co clt cr wcel adantr cle cabs cfv wi wral ralrimiva crp wb
+      wrex difrp syl2anc mpbid rlimi wa caddc rpred absdifltd biimpd simpl syl6
+      recnd nncand breq1d sylibd imim2d ralimdva reximdv mpd ) ACMBMZUANZEGOPUB
+      UCGFOPZQNZUDZBDUEZCRUIVJFEQNZUDZBDUEZCRUIACBDEGVKRAERSBDHUFAFGQNZVKUGSZLA
+      FRSZGRSZVRVSUHKJFGUJUKULZIUMAVNVQCRAVMVPBDAVIDSZUNZVLVOVJWDVLGVKOPZEQNZVO
+      WDVLWFEGVKUOPQNZUNZWFWDVLWHWDEGVKHAWAWCJTZAVKRSWCAVKWBUPTUQURWFWGUSUTWDWE
+      FEQWDGFWDGWIVAWDFAVTWCKTVAVBVCVDVEVFVGVH $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x D $.
+    $d x ph $.
+    $d y x $.
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y D $.
+    $d y ph $.
+    rlimltev.1 $e |- ( ( ph /\ x e. A ) -> B e. RR ) $.
+    rlimltev.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimltev.3 $e |- ( ph -> D e. RR ) $.
+    rlimltev.4 $e |- ( ph -> C e. RR ) $.
+    rlimltev.5 $e |- ( ph -> D < C ) $.
+    $( If a real function converges to a limit less than ` C ` , then its
+       values are eventually less than ` C ` .  Compare ~ climltev .  Ported
+       from theorem "Filter.Tendsto.eventually__lt__const" in Lean's Mathlib
+       (Mathlib.Topology.Order.OrderClosed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rlimltev $p |- ( ph -> E. y e. RR A. x e. A ( y <_ x -> B < C ) ) $=
+      ( cv wbr cmin co clt cr wcel adantr cle cabs cfv wi wral ralrimiva crp wb
+      wrex difrp syl2anc mpbid rlimi wa caddc rpred absdifltd biimpd simpr syl6
+      recnd pncan3d breq2d sylibd imim2d ralimdva reximdv mpd ) ACMBMZUANZEGOPU
+      BUCFGOPZQNZUDZBDUEZCRUIVJEFQNZUDZBDUEZCRUIACBDEGVKRAERSBDHUFAGFQNZVKUGSZL
+      AGRSZFRSZVRVSUHJKGFUJUKULZIUMAVNVQCRAVMVPBDAVIDSZUNZVLVOVJWDVLEGVKUOPZQNZ
+      VOWDVLGVKOPEQNZWFUNZWFWDVLWHWDEGVKHAVTWCJTZAVKRSWCAVKWBUPTUQURWGWFUSUTWDW
+      EFEQWDGFWDGWIVAWDFAWAWCKTVAVBVCVDVEVFVGVH $.
+  $}
+
+  ${
+    $d x A $.
+    $d x D $.
+    $d x E $.
+    $d x ph $.
+    rlimmax.1 $e |- ( ph -> sup ( A , RR* , < ) = +oo ) $.
+    rlimmax.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimmax.3 $e |- ( ph -> ( x e. A |-> C ) ~~>r E ) $.
+    rlimmax.4 $e |- ( ( ph /\ x e. A ) -> B e. RR ) $.
+    rlimmax.5 $e |- ( ( ph /\ x e. A ) -> C e. RR ) $.
+    $( The pointwise maximum of two converging real functions on an
+       unbounded set converges to the maximum of their limits.  The proof uses
+       ~ absmax .  Compare ~ climmax .  Ported from theorem
+       "Filter.Tendsto.max" in Lean's Mathlib
+       (Mathlib.Topology.Order.OrderClosed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rlimmax $p |- ( ph -> ( x e. A |-> if ( B <_ C , C , B ) ) ~~>r if ( D
+        <_ E , E , D ) ) $=
+      ( wbr crli caddc co c2 wcel recnd cr cle cif cmpt cmin cabs cdiv cc cv wa
+      cfv readdcld subcld abscld rlimadd rlimsub rlimabs 2cnd cc0 2ne0 rlimdivc
+      wne a1i wceq absmax syl2anc mpteq2dva rlimrecl breq12d mpbird ) ABCDEUAME
+      DUBZUCZFGUAMGFUBZNMBCDEOPZDEUDPZUEUJZOPZQUFPZUCZFGOPZFGUDPZUEUJZOPZQUFPZN
+      MABCVPQWBUGABUHCRUIZVPWDVMVOWDDEKLUKZWDVNWDDEWDDKSWDELSULZUMZUKSABCVMVOVS
+      WATWEWGABCDEFGTKLIJUNACVNVTBUGWFABCDEFGTKLIJUOUPUNAUQQURVAAUSVBUTAVKVRVLW
+      CNABCVJVQWDDTRETRVJVQVCKLDEVDVEVFAFTRGTRVLWCVCABCDFHIKVGABCEGHJLVGFGVDVEV
+      HVI $.
+  $}
+
+  ${
+    $d x A $.
+    $d x D $.
+    $d x E $.
+    $d x ph $.
+    rlimmin.1 $e |- ( ph -> sup ( A , RR* , < ) = +oo ) $.
+    rlimmin.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimmin.3 $e |- ( ph -> ( x e. A |-> C ) ~~>r E ) $.
+    rlimmin.4 $e |- ( ( ph /\ x e. A ) -> B e. RR ) $.
+    rlimmin.5 $e |- ( ( ph /\ x e. A ) -> C e. RR ) $.
+    $( The pointwise minimum of two converging real functions on an
+       unbounded set converges to the minimum of their limits.  Compare ~
+       climmin .  Ported from theorem "Filter.Tendsto.min" in Lean's Mathlib
+       (Mathlib.Topology.Order.OrderClosed).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rlimmin $p |- ( ph -> ( x e. A |-> if ( B <_ C , B , C ) ) ~~>r if ( D
+        <_ E , D , E ) ) $=
+      ( caddc co wbr cif cr ifcld wceq recnd cmin cmpt crli cv wcel wa readdcld
+      cle rlimadd rlimmax rlimsub minaddmaxd addcld subadd2d mpteq2dva rlimrecl
+      mpbird breq12d mpbid ) ABCDEMNZDEUHOZEDPZUANZUBZFGMNZFGUHOZGFPZUANZUCOBCV
+      ADEPZUBZVFFGPZUCOABCUTVBVEVGQABUDCUEUFZDEKLUGVLVAEDQLKRZABCDEFGQKLIJUIABC
+      DEFGHIJKLUJUKAVDVJVHVKUCABCVCVIVLVCVISVIVBMNUTSVLDEKLULVLUTVBVIVLDEVLDKTV
+      LELTUMVLVBVMTVLVIVLVADEQKLRTUNUQUOAVHVKSVKVGMNVESAFGABCDFHIKUPZABCEGHJLUP
+      ZULAVEVGVKAFGAFVNTAGVOTUMAVGAVFGFQVOVNRTAVKAVFFGQVNVORTUNUQURUS $.
+  $}
+
+  ${
+    $d x A $.
+    $d x D $.
+    $d x M $.
+    $d x ph $.
+    rlimsqz3.1 $e |- ( ph -> M e. RR ) $.
+    rlimsqz3.2 $e |- ( ph -> ( x e. A |-> B ) ~~>r D ) $.
+    rlimsqz3.3 $e |- ( ph -> ( x e. A |-> E ) ~~>r D ) $.
+    rlimsqz3.4 $e |- ( ( ph /\ x e. A ) -> B e. RR ) $.
+    rlimsqz3.5 $e |- ( ( ph /\ x e. A ) -> C e. RR ) $.
+    rlimsqz3.6 $e |- ( ( ph /\ x e. A ) -> E e. RR ) $.
+    rlimsqz3.7 $e |- ( ( ph /\ ( x e. A /\ M <_ x ) ) -> B <_ C ) $.
+    rlimsqz3.8 $e |- ( ( ph /\ ( x e. A /\ M <_ x ) ) -> C <_ E ) $.
+    $( Squeeze theorem for limits of real functions: a function which is
+       eventually between two functions converging to the same limit converges
+       to it.  Compare ~ rlimsqz and ~ rlimsqz2 .  Ported from theorem
+       "tendsto__of__tendsto__of__tendsto__of__le__of__le'" in Lean's Mathlib
+       (Mathlib.Topology.Order.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rlimsqz3 $p |- ( ph -> ( x e. A |-> C ) ~~>r D ) $=
+      ( co cc0 wbr cle cmin caddc cmpt crli cc cv wcel wa recnd 0cnd cr rlimsub
+      subcld rlimcl syl subidd breq2d cabs cfv adantrr lesub1d resubcld subid1d
+      mpbid fveq2d subge0d mpbird absidd eqtrd letrd 3brtr4d rlimsqzlem rlimadd
+      npcand mpteq2dva addlidd breq12d ) ABCEDUAQZDUBQZUCZRFUBQZUDSBCEUCZFUDSAB
+      CVRDRFUEABUFZCUGZUHZEDWEEMUIZWEDLUIZUMZWGABCGDUAQZVRRRHIAUJABCWIUCZFFUAQZ
+      UDSWJRUDSABCGDFFUKNLKJULAWKRWJUDAFABCDUCZFUDSFUEUGJFWLUNUOZUPUQVDWEGDWEGN
+      UIWGUMWHAWDHWCTSZUHUHZVRWIVRRUAQZURUSZWIRUAQZURUSZTWOEGTSVRWITSPWOEGDAWDE
+      UKUGWNMUTZAWDGUKUGWNNUTZAWDDUKUGWNLUTZVAVDWOWQVRURUSVRWOWPVRURWOVRWOVRWOE
+      DWTXBVBZUIVCVEWOVRXCWORVRTSDETSOWOEDWTXBVFVGVHVIWOWSWIURUSWIWOWRWIURWOWIW
+      OWIWOGDXAXBVBZUIVCVEWOWIXDWORWITSDGTSWODEGXBWTXAOPVJWOGDXAXBVFVGVHVIVKVLJ
+      VMAVTWBWAFUDABCVSEWEEDWFWGVNVOAFWMVPVQVD $.
+  $}
+
+  ${
     $d j k A $.  $d j k B $.  $d j k x y F $.  $d j k x y M $.  $d j k x y N $.
     $d j k x C $.  $d j k G $.  $d j k x y ph $.  $d j k x Z $.
     clim2ser.1 $e |- Z = ( ZZ>= ` M ) $.

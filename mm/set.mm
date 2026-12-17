@@ -440992,6 +440992,40 @@ $)
       AWBUUHWIWJWEWK $.
   $}
 
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x C $.
+    $d x D $.
+    ditgsubcom2.x $e |- ( ph -> X e. RR ) $.
+    ditgsubcom2.y $e |- ( ph -> Y e. RR ) $.
+    ditgsubcom2.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgsubcom2.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgsubcom2.c $e |- ( ph -> C e. ( X [,] Y ) ) $.
+    ditgsubcom2.d $e |- ( ph -> D e. ( X [,] Y ) ) $.
+    ditgsubcom2.e $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> E e. V ) $.
+    ditgsubcom2.i $e |- ( ph -> ( x e. ( X (,) Y ) |-> E ) e. L^1 ) $.
+    $( Exchange limits in a difference of two directed integrals, reversing
+       both.  Compare ~ ditgsubcom .  Ported from theorem
+       "intervalIntegral.integral__interval__sub__interval__comm'" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ditgsubcom2 $p |- ( ph -> ( S_ [ A -> B ] E _d x - S_ [ C -> D ] E _d x
+        ) = ( S_ [ D -> B ] E _d x - S_ [ C -> A ] E _d x ) ) $=
+      ( cdit cmin co cneg ditgsubcom ditgswap oveq12d ditgcl neg2subd 3eqtrd )
+      ABCDGSBEFGSTUABCEGSZBDFGSZTUABECGSZUBZBFDGSZUBZTUAUMUKTUAABCDEFGHIJKLMNOP
+      QRUCAUIULUJUNTABECGHIJKLOMQRUDABFDGHIJKLPNQRUDUEAUKUMABECGHIJKLOMQRUFABFD
+      GHIJKLPNQRUFUGUH $.
+  $}
+
 $( End $[ set-numanal.mm $] $)
 
 

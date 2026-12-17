@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry), [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives) and [twelfth batch](#public-proofs-of-partitions-relations-and-polynomial-decomposition) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry), [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives), [twelfth batch](#public-proofs-of-partitions-relations-and-polynomial-decomposition) and [thirteenth batch](#public-proofs-of-finite-sums-closure-and-incomparability) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -741,3 +741,52 @@ The historical partition lemmas use explicit finite support in Euler’s bijecti
 
 Nim Forematics verified all 66,261 proofs with `./forematics mm/set.mm`.
 A second Nim Forematics run verified all 128 additions together with their prerequisites in a 10,757-proof extract. The extract contained the seven ZFC axioms, first-order logic, syntax and definitions. It omitted all 12 additional assumptions.
+
+## Public proofs of finite sums, closure and incomparability
+
+These 109 proofs build on [Forematics 8eb4ec1](https://github.com/treeform/forematics/commit/8eb4ec10fe40868be8f3043b5cdfbe17621bacdb). OpenAI Codex adapted 108 public proofs and supplied one new proof connecting two descriptions of a sum. Counts include supporting lemmas and historical formulations of known results. The additions use existing axioms, definitions and syntax. Individual statements retain the contributors’ credits.
+
+### Group sums and finite support
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Sums over integer intervals, including empty intervals, submonoid closure, homomorphisms, removing the last term and shifting indices (`gsumfzval`, `gsumfzcl`, `gsumfzsubmcl`, `gsumfzmhm`, `gsumfzmhm2`, `gsumsplit0`, `gsumfzshift`) | Jim Kingdon, Mario Carneiro and Alexander van der Vekens | 7 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L160909-L168404) |
+| Enumerating a finite set, splitting off a summand for induction and closure in a submonoid (`gsumvalfi`, `gsump1`, `gsumsubmclfi`) | Jim Kingdon, Mario Carneiro and Alexander van der Vekens | 3 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L168432-L169380) |
+| Existence and uniqueness of the sum over a finite subset containing the support (`gsumfsuppmolem`, `gsumfsuppmo`, `gsumfsuppeu`) | Jim Kingdon | 3 | [PR 5648](https://github.com/metamath/set.mm/pull/5648) · [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L168877-L168960) |
+| Agreement with the finite-support characterization in `df-gsumfsupp` (`gsumfsuppval`) | Jim Kingdon’s definition, with a new proof by OpenAI Codex | 1 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L168854-L168857) |
+
+The ports use Forematics’ `gsum` on the respective domains of the interval sum `gzsum` and the finite sum `gfsum` in `iset.mm`. For example, `gsumsplit0` allows the remaining interval to be empty. In the uniqueness proof, `unfid` gives finiteness of a union without a separate decidability hypothesis.
+
+For a finitely supported function into a commutative monoid, `gsumfsuppval` proves that the existing sum equals the unique value obtained by restricting the function to a finite subset of its domain containing the support. It combines `gsumfsuppeu` with the previous batch’s `gsumresfsupp`.
+
+### Relations and closure
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Irreflexivity, negative transitivity and the conditions under which incomparability is an equivalence relation (`refrelincomparel`, `dfnegtrrel4`, `eqvincomparel`, `eqvincomparelb2`, `dfcomplrel5`) | Peter Mazsa, adapted by OpenAI Codex with expanded steps by Rodolfo Medina, Andrew Salmon and Scott Fenton | 22 | [mazsa/set.mm · ef2cb59](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L557333-L559179) · [Completeness](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L560750-L560770) · [CC0](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/LICENSE) |
+| Closure of a set under a relation, including induction and the fixed-point equation (`nf-clos1induct`, `nf-clos1is`, `nf-clos1baseima`) | Scott Fenton, adapted with OpenAI Codex using an explicit intersection of closed supersets and set variables for successors | 11 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Complements of intersections and the NAND test for membership (`nf-elning`, `nf-nincom`, `nf-nincompl`) | Scott Fenton, adapted with OpenAI Codex using difference from the universal class | 6 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+Peter Mazsa’s draft introduces separate notation for several properties of relations. These proofs express each property using existing operations such as intersection, complement and converse. In `eqvincomparel`, two elements are incomparable if neither precedes the other. When the original relation is a set, is irreflexive and has a transitive complement, incomparability is an equivalence relation. No asymmetry assumption is needed.
+
+Scott Fenton’s closure construction here takes the intersection of all closed supersets of the starting set. The proofs of `nf-clos1conn` and `nf-clos1basesuc` use set variables for the successors. The ports require no axioms of New Foundations.
+
+### Earlier editions and pull requests
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Well-ordering and choice, finite subsets of unions of chains and a supremum for real connectedness (`aceq8`, `hist-finsschain`, `reconnlem3`) | Mario Carneiro, Jeff Hankins and Frédéric Liné, with expanded steps by Paul Chapman and the set.mm contributors | 6 | [set.mm 7-May-2015 · 83b32d3](https://github.com/metamath/set.mm/blob/83b32d3d61db449c2369acdf105d835ac3008d34/set.mm) |
+| Closure and the induction step for a factorial limit (`faclimlem7`, `faclimlem9`) | Scott Fenton | 2 | [set.mm 7-Dec-2017 · 768abed](https://github.com/metamath/set.mm/blob/768abedf9a5d5cee7dbc8229d47ed0bcbbba572d/set.mm) |
+| Permutation signs and finite support in the two-by-two Leibniz formula (`hist-m2detleiblem2`, `hist-m2detleiblem6`) | Alexander van der Vekens | 2 | [set.mm 23-Dec-2018 · 87dfedc](https://github.com/metamath/set.mm/blob/87dfedc24bf0df895dafdd5e27b7d5c67a0ebf28/set.mm) |
+| Extending a coefficient function to obtain a zero linear combination (`lindslinindimp1lem3`) | Alexander van der Vekens | 1 | [set.mm 3-May-2019 · ad1f204](https://github.com/metamath/set.mm/blob/ad1f2040a37deff6fa699867a288e803a366ba9b/set.mm) |
+| Double sums and products of sums with explicit finite support, extracting a summand and a left-module counterexample (`hist-gsumxp`, `hist-gsumdixp`, `hist-ldepsnlinc`) | Mario Carneiro, Alexander van der Vekens and Thierry Arnoux, with expanded steps by Norman Megill | 7 | [set.mm 5-Jul-2019 · 916efac](https://github.com/metamath/set.mm/blob/916efacadbc09f172e541055f4d5cf9cdd9bdf49/set.mm) |
+| Existence and uniqueness of the nearest vector via reversed suprema, uniform eventual bounds and translated partitions (`hist-minveclem7`, `hist-fourierdlem31`, `hist-fourierdlem42`) | Mario Carneiro and Glauco Siliprandi, with expanded steps by Benoît Jubin, Norman Megill and Jeff Hankins | 12 | [set.mm 9-Mar-2020 · 4e19749](https://github.com/metamath/set.mm/blob/4e197497ab41446a4e4398e6a7124f91c02aa4f9/set.mm) |
+| Surreal multiplication by induction on natural sums of eight birthdays (`hist-mulsproplem1`–`hist-mulsproplem5`) | Scott Fenton | 5 | [PR 4694](https://github.com/metamath/set.mm/pull/4694) · [b3c65d0](https://github.com/metamath/set.mm/blob/b3c65d0548fbff5e026b265be2cc4349b5549831/set.mm) |
+| Possible values of the greatest common divisor of an integer and three (`gcd3`) | Alexander van der Vekens | 1 | [PR 5597](https://github.com/metamath/set.mm/pull/5597) · [34ca3c3](https://github.com/metamath/set.mm/blob/34ca3c3ca247802cf7d2839caf8daa3220a8fce2/set.mm) |
+| Sumsets as images of Cartesian products, principal left ideals and sums of ideals (`elgrpsumset`, `sumsetsnpridl`, `sumsetidllsp`) | Thierry Arnoux | 9 | [PR 3787](https://github.com/metamath/set.mm/pull/3787) · [f8dc027](https://github.com/metamath/set.mm/blob/f8dc027b8ffc9ec99183dc41524c626dec8f06ad/set.mm) |
+| Exercises on equivalence, inclusions of unions and intersections, and real inequalities (`3binotan1i`, `inssinun1i`, `le2subge0i`) | Owen Orger, with OpenAI Codex | 11 | [PR 5609](https://github.com/metamath/set.mm/pull/5609) · [c616fa0](https://github.com/metamath/set.mm/blob/c616fa0a11ba9e163ef56b8e3f800553ce507abf/set.mm) |
+
+The historical proof `hist-minveclem7` gives an alternative derivation of the nearest-vector result `minvec`. It expresses the infimum of the distances as a supremum in the reverse order and makes the hypotheses about the topology, metric and range explicit.
+
+Nim Forematics verified all 66,370 proofs with `./forematics mm/set.mm`.
+A second Nim Forematics run verified all 109 additions together with their prerequisites in a 9,549-proof extract. The extract contained the seven ZFC axioms, first-order logic, syntax and definitions. It omitted all 12 additional assumptions.

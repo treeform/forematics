@@ -215698,6 +215698,39 @@ $)
   $}
 
   ${
+    $( The Euler ` phi ` function does not change when an odd number is
+       doubled.  Compare ~ phimulprm .  Ported from theorem
+       "Nat.totient__two__mul__of__odd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Totient).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    phimul2odd $p |- ( ( N e. NN /\ -. 2 || N ) -> ( phi ` ( 2 x. N ) ) = (
+        phi ` N ) ) $=
+      ( cn wcel c2 cdvds wbr wn wa cmul co cphi cfv cmin cprime wceq 2prm simpl
+      c1 a1i simpr phimulprm syl3anc 2m1e1 oveq1i phicl syl nncnd mullidd eqtrd
+      eqtrdi ) ABCZDAEFGZHZDAIJKLZRAKLZIJZUOUMUNDRMJZUOIJZUPUMDNCZUKULUNUROUSUM
+      PSUKULQZUKULTDAUAUBUQRUOIUCUDUJUMUOUMUOUMUKUOBCUTAUEUFUGUHUI $.
+  $}
+
+  ${
+    $( The Euler ` phi ` function doubles when an even number is doubled.
+       Compare ~ phimulprmdvds .  Ported from theorem
+       "Nat.totient__two__mul__of__even" in Lean's Mathlib
+       (Mathlib.Data.Nat.Totient).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    phimul2even $p |- ( ( N e. NN /\ 2 || N ) -> ( phi ` ( 2 x. N ) ) = ( 2
+        x. ( phi ` N ) ) ) $=
+      ( cn wcel c2 cdvds wbr wa cprime cmul co cphi cfv wceq 2prm phimulprmdvds
+      a1i simpl simpr syl3anc ) ABCZDAEFZGZDHCZTUADAIJKLDAKLIJMUCUBNPTUAQTUARDA
+      OS $.
+  $}
+
+  ${
     $d A n $.  $d N n $.  $d P n $.
     $( If a positive integer divides a prime power, it is a prime power.
        (Contributed by AV, 25-Jul-2021.) $)

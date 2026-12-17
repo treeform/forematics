@@ -54955,6 +54955,26 @@ $)
   $}
 
   ${
+    $d x y z A $.
+    $d x y z R $.
+    $d x y z S $.
+    $d x y z $.
+    $( A relation contained in a well-founded relation is well-founded.
+       Compare ~ frss , which shrinks the domain instead.  Ported from theorem
+       "WellFounded.mono" in Lean's Mathlib (Mathlib.Order.WellFounded).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    frssr $p |- ( R C_ S -> ( S Fr A -> R Fr A ) ) $=
+      ( vx vz vy wss cv c0 wne wa wbr wn wral wrex wi wal wfr ssbr df-fr imim2d
+      con3d ralimdv reximdv alimdv 3imtr4g ) BCGZDHZAGUHIJKZEHZFHZCLZMZEUHNZFUH
+      OZPZDQUIUJUKBLZMZEUHNZFUHOZPZDQACRABRUGUPVADUGUOUTUIUGUNUSFUHUGUMUREUHUGU
+      QULBCUJUKSUBUCUDUAUEDFEACTDFEABTUF $.
+  $}
+
+  ${
     $d x y z R $.  $d x y z S $.  $d x y z A $.
     $( Equality theorem for the well-founded predicate.  (Contributed by NM,
        9-Mar-1997.) $)

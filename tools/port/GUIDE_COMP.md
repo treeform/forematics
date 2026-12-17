@@ -38,7 +38,7 @@ In the text above one backtick is written doubled; in set.mm it is single.
 
 - Anchors. Besides a `$p` label, the anchor may be a `$a` label such as
   `df-nc2nd`, when that definition is in a `${ ... $}` block. Your theorems
-  are inserted right after the anchor block. `ANCHOR=... show.py` accepts the
+  are inserted right after the anchor block. `ANCHOR=... tools/port/show` accepts the
   same forms. The coordinator gives you the anchor.
 - Most theorems here have no Lean counterpart with the same statement. Use
   `lean=None` and say in `text` what the theorem is. Use a Mathlib name only
@@ -55,9 +55,10 @@ In the text above one backtick is written doubled; in set.mm it is single.
   whole file.
 - Statements should be closed theorems in the form
   `( antecedents -> conclusion )` unless a hypothesis form is clearly better.
-- Proofs are longer than in Mathlib porting. Build helper functions in your
-  module for repeated step patterns, and prove small lemmas first. Build
-  often: put finished theorems first in `ALL` and add one at a time.
+- Proofs are longer than in Mathlib porting. Write a generator script (any language) that
+  produces the JSON worksheet, with helper functions for repeated step
+  patterns, and prove small lemmas first. Build
+  often: put finished theorems first and add one at a time.
 - Bound variables need `dvlines`. The verifiers report a missing `$d`.
 - Check your work with the Nim tool, from the repository root:
   `WORK=<dir> SRC=<dir>/base.mm tools/port/finish label1 label2 ...`
@@ -66,11 +67,18 @@ In the text above one backtick is written doubled; in set.mm it is single.
   "ALL CHECKS PASSED for N theorems". There are no `STOP` and `MARKUP`
   settings any more, and metamath.exe and mmverify.py are not used. If the
   binary is missing, build it once with `nimble porttools`.
-- Do not add to `SKIPPED.md`. Do not edit any file except your own module.
+- Do not add to `SKIPPED.md`. Keep your worksheet and generator in your work
+  directory or in `tmp/port/`; they are not committed. Do not edit any
+  tracked file.
+- Earlier batches of this part are Python generator modules in
+  `tmp/port/agent_c*.py` (with proof builders worth reusing: `agent_cterm`,
+  `agent_ctmseq`, `agent_clampr`, `agent_cstk`). They import the old
+  `port.py` from the same folder; put `tmp/port` on `sys.path`, and dump the
+  result as JSON for `tools/port/build`.
 
 ## Report back
 
-Give: the module path, the anchor, the exact `tools/port/finish`
+Give: the worksheet path, the work directory, the anchor, the exact `tools/port/finish`
 output of your last run, a table of label and statement for every theorem in
 order, which targets were not reached and why, and any definition that looks
 wrong or awkward to you.

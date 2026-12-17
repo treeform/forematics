@@ -483318,6 +483318,213 @@ $)
       $.
   $}
 
+  ${
+    $( The argument of a nonzero complex number with nonnegative real part
+       is the arcsine of its imaginary part over its absolute value.  Ported
+       from theorem "Complex.arg__of__re__nonneg" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argasin $p |- ( ( A e. CC /\ A =/= 0 /\ 0 <_ ( Re ` A ) ) -> ( Im ` (
+        log ` A ) ) = ( arcsin ` ( ( Im ` A ) / ( abs ` A ) ) ) ) $=
+      ( cc wcel cc0 wne cre cfv cle wbr w3a clog cim csin casin cabs cdiv co c2
+      cpi cneg cicc wceq argrege0 reasinsin simp1 simp2 sinargd fveq2d eqtr3d
+      syl ) ABCZADEZDAFGHIZJZAKGLGZMGZNGZUOALGAOGPQZNGUNUOSRPQZTUSUAQCUQUOUBAUC
+      UOUDUJUNUPURNUNAUKULUMUEUKULUMUFUGUHUI $.
+  $}
+
+  ${
+    $( The argument of a nonzero complex number with nonnegative imaginary
+       part is the arccosine of its real part over its absolute value.  Ported
+       from theorem "Complex.arg__of__im__nonneg__of__ne__zero" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argacos $p |- ( ( A e. CC /\ A =/= 0 /\ 0 <_ ( Im ` A ) ) -> ( Im ` (
+        log ` A ) ) = ( arccos ` ( ( Re ` A ) / ( abs ` A ) ) ) ) $=
+      ( cc wcel cc0 wne cim cfv cle wbr w3a clog ccos cacos cre cabs cdiv co wb
+      cpi syl2anc cicc wceq cr simp1 simp2 logcld imcld argge0b mpbird cneg clt
+      simp3 logimcl simprd 0re pire elicc2i a1i mpbir3and reacoscos syl cosargd
+      wa fveq2d eqtr3d ) ABCZADEZDAFGHIZJZAKGZFGZLGZMGZVKANGAOGPQZMGVIVKDSUAQCZ
+      VMVKUBVIVOVKUCCZDVKHIZVKSHIZVIVJVIAVFVGVHUDZVFVGVHUEZUFUGVIVQVHVFVGVHULVI
+      VFVGVQVHRVSVTAUHTUIVISUJVKUKIZVRVIVFVGWAVRVCVSVTAUMTUNVOVPVQVRJRVIDSVKUOU
+      PUQURUSVKUTVAVIVLVNMVIAVSVTVBVDVE $.
+  $}
+
+  ${
+    $( The argument of a complex number with negative imaginary part is
+       minus the arccosine of its real part over its absolute value.  Ported
+       from theorem "Complex.arg__of__im__neg" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argacosn $p |- ( ( A e. CC /\ ( Im ` A ) < 0 ) -> ( Im ` ( log ` A ) )
+        = -u ( arccos ` ( ( Re ` A ) / ( abs ` A ) ) ) ) $=
+      ( cc wcel cim cfv cc0 clt wbr wa cneg co cacos wne imcld wceq syl ccos cr
+      cpi cle clog cre cabs simpl simpr ltned fveq2 eqtrdi necon3i logcld recnd
+      cdiv im0 negnegd cicc renegcld 0red cioo argimlt0 eliooord ltled le0neg1d
+      simprd mpbid a1i simpld ltnegcon1d w3a wb 0re elicc2i mpbir3and reacoscos
+      pire cosneg cosargd eqtrd fveq2d eqtr3d negeqd ) ABCZADEZFGHZIZAUAEZDEZJZ
+      JWFAUBEAUCEULKZLEZJWDWFWDWFWDWEWDAWAWCUDZWDWBFMAFMWDWBFWDAWJNWAWCUEUFAFWB
+      FAFOWBFDEFAFDUGUMUHUIPZUJNZUKZUNWDWGWIWDWGQEZLEZWGWIWDWGFSUOKCZWOWGOWDWPW
+      GRCZFWGTHZWGSTHZWDWFWLUPZWDWFFTHWRWDWFFWLWDUQWDSJZWFGHZWFFGHZWDWFXAFURKCX
+      BXCIAUSWFXAFUTPZVCVAWDWFWLVBVDWDWGSWTSRCWDVNVEZWDSWFXEWLWDXBXCXDVFVGVAWPW
+      QWRWSVHVIWDFSWGVJVNVKVEVLWGVMPWDWNWHLWDWNWFQEZWHWDWFBCWNXFOWMWFVOPWDAWJWK
+      VPVQVRVSVTVS $.
+  $}
+
+  ${
+    $( A nonzero complex number has argument pi/2 iff its real part is zero
+       and its imaginary part is positive.  Ported from theorem
+       "Complex.arg__eq__pi__div__two__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argeqhpi $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( Im ` ( log ` A ) ) = (
+        _pi / 2 ) <-> ( ( Re ` A ) = 0 /\ 0 < ( Im ` A ) ) ) ) $=
+      ( wcel cc0 wa cfv cim cdiv co wceq clt wbr ccos fveq2d eqtrdi adantr cmul
+      c1 csin eqtrd cacos cc wne clog cpi c2 cre simpr coshalfpi simpl cosarg0d
+      cabs crp absrpcl syl2anc rpgt0d abssinargd sinhalfpi oveq2d eqtr3d abscld
+      mpbid recnd mulridd breqtrrd jca ex cle 0red imcld simprr argacos syl3anc
+      ltled simprl oveq1d absne0d div0d acos0 impbid ) AUABZACUBZDZAUCEFEZUDUEG
+      HZIZAUFEZCIZCAFEZJKZDZWBWEWJWBWEDZWGWIWKWCLEZCIWGWKWLWDLECWKWCWDLWBWEUGZM
+      UHNWKAWBVTWEVTWAUIZOZWBWAWEVTWAUGZOZUJVAWKCAUKEZWHJWKWRWKVTWAWRULBWOWQAUM
+      UNUOWKWHWRQPHZWRWKWRWCREZPHWHWSWKAWOWQUPWKWTQWRPWKWTWDREQWKWCWDRWMMUQNURU
+      SWKWRWKWRWKAWOUTVBVCSVDVEVFWBWJWEWBWJDZWCWFWRGHZTEZWDXAVTWACWHVGKWCXCIWBV
+      TWJWNOZWBWAWJWPOZXACWHXAVHXAAXDVIWBWGWIVJVMAVKVLXAXCCTEWDXAXBCTXAXBCWRGHC
+      XAWFCWRGWBWGWIVNVOXAWRXAWRXAAXDUTVBXAAXDXEVPVQSMVRNSVFVS $.
+  $}
+
+  ${
+    $( A nonzero complex number has argument -pi/2 iff its real part is zero
+       and its imaginary part is negative.  Ported from theorem
+       "Complex.arg__eq__neg__pi__div__two__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argeqnhpi $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( Im ` ( log ` A ) ) = -u
+        ( _pi / 2 ) <-> ( ( Re ` A ) = 0 /\ ( Im ` A ) < 0 ) ) ) $=
+      ( wcel cc0 wa cfv cdiv co cneg wceq clt wbr fveq2d eqtrd eqtrdi adantr c1
+      ccos cmul csin cacos cc wne clog cim cpi c2 cre simpr halfpire a1i cosneg
+      recni syl coshalfpi simpl cosarg0d mpbid cabs abssinargd sinneg sinhalfpi
+      negeqi oveq2d eqtr3d abscld recnd 1cnd mulneg2d mulridd negeqd 3eqtrd crp
+      absrpcl syl2anc rpgt0d lt0neg2d eqbrtrd jca simprr argacosn simprl oveq1d
+      ex absne0d div0d acos0 impbid ) AUABZACUBZDZAUCEUDEZUEUFFGZHZIZAUGEZCIZAU
+      DEZCJKZDZWJWNWSWJWNDZWPWRWTWKQEZCIWPWTXAWLQEZCWTXAWMQEZXBWTWKWMQWJWNUHZLW
+      TWLUABZXCXBIXEWTWLUIULUJZWLUKUMMUNNWTAWJWHWNWHWIUOZOZWJWIWNWHWIUHZOZUPUQW
+      TWQAUREZHZCJWTWQXKPHZRGZXKPRGZHXLWTXKWKSEZRGWQXNWTAXHXJUSWTXPXMXKRWTXPWLS
+      EZHZXMWTXPWMSEZXRWTWKWMSXDLWTXEXSXRIXFWLUTUMMXQPVAVBNVCVDWTXKPWTXKWTAXHVE
+      ZVFZWTVGVHWTXOXKWTXKYAVIVJVKWTCXKJKXLCJKWTXKWTWHWIXKVLBXHXJAVMVNVOWTXKXTV
+      PUQVQVRWCWJWSWNWJWSDZWKWOXKFGZTEZHZWMYBWHWRWKYEIWJWHWSXGOZWJWPWRVSAVTVNYB
+      YDWLYBYDCTEWLYBYCCTYBYCCXKFGCYBWOCXKFWJWPWRWAWBYBXKYBXKYBAYFVEVFYBAYFWJWI
+      WSXIOWDWEMLWFNVJMWCWG $.
+  $}
+
+  ${
+    $( A nonzero complex number has argument pi iff its real part is
+       negative and its imaginary part is zero.  Compare ~ lognegb .  Ported
+       from theorem "Complex.arg__eq__pi__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argeqpi $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( Im ` ( log ` A ) ) = _pi
+        <-> ( ( Re ` A ) < 0 /\ ( Im ` A ) = 0 ) ) ) $=
+      ( cc wcel cc0 wne wa clog cfv cim cpi wceq clt wbr cr adantr mpbird mpbid
+      wb syl ex cre cneg simpr lognegb rpred simpl negreb rere lt0neg1d eqbrtrd
+      crp rpgt0d reim0b jca simprr simprl eqbrtrrd argrelt0 syl2anc impbid ) AB
+      CZADEZFZAGHIHJKZAUAHZDLMZAIHDKZFZVCVDVHVCVDFZVFVGVIVEADLVIANCZVEAKZVIAUBZ
+      NCZVJVIVLVIVLUKCZVDVCVDUCVCVNVDRVDAUDOPZUEVIVAVMVJRVCVAVDVAVBUFZOZAUGSQZA
+      UHZSVIADLMZDVLLMVIVLVOULVIAVRUIPUJVIVJVGVRVIVAVJVGRZVQAUMZSQUNTVCVHVDVCVH
+      FZVJVTVDWCVJVGVCVFVGUOWCVAWAVCVAVHVPOWBSPZWCVEADLWCVJVKWDVSSVCVFVGUPUQAUR
+      USTUT $.
+  $}
+
+  ${
+    $( The argument of a nonzero complex number is less than pi iff its real
+       part is nonnegative or its imaginary part is not zero.  Ported from
+       theorem "Complex.arg__lt__pi__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argltpi $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( Im ` ( log ` A ) ) < _pi
+        <-> ( 0 <_ ( Re ` A ) \/ ( Im ` A ) =/= 0 ) ) ) $=
+      ( wcel cc0 wne wa cfv cim cpi clt wbr wn wceq wo cle cr a1i bitr4d bitrdi
+      wb df-ne cc clog simpl simpr logcld imcld pire ltlen syl2anc cneg logimcl
+      simprd biantrurd necom bitri argeqpi notbid bitrd ianor 0red recld lenltd
+      cre orbi12d ) AUABZACDZEZAUBFZGFZHIJZAVCFZCIJZKZAGFZCLZKZMZCVKNJZVNCDZMVG
+      VJVLVOEZKZVQVGVJVIHLZKZWAVGVJHVIDZWCVGVJVIHNJZWDEZWDVGVIOBHOBZVJWFSVGVHVG
+      AVEVFUCZVEVFUDUEUFWGVGUGPVIHUHUIVGWEWDVGHUJVIIJWEAUKULUMQWDVIHDWCHVIUNVIH
+      TUORVGWBVTAUPUQURVLVOUSRVGVRVMVSVPVGCVKVGUTVGAWHVAVBVSVPSVGVNCTPVDQ $.
+  $}
+
+  ${
+    $( The argument of a nonzero complex number is at most pi/2 in absolute
+       value iff its real part is nonnegative.  Ported from theorem
+       "Complex.abs__arg__le__pi__div__two__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    absargle $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( abs ` ( Im ` ( log ` A )
+        ) ) <_ ( _pi / 2 ) <-> 0 <_ ( Re ` A ) ) ) $=
+      ( cc wcel cc0 wne wa clog cfv cabs co cle wbr simpr logcld imcld halfpire
+      cr bitrd adantr ex cim cpi c2 cdiv cneg cicc cre wb simpl absle biantrurd
+      a1i syl2anc w3a renegcli elicc2i 3anass bitr4di ccos cmul abscld recoscld
+      bitri absge0d cosq14ge0 mulge0d abscosargd breqtrd argrege0 3expa impbid
+      syl ) ABCZADEZFZAGHZUAHZIHUBUCUDJZKLZVQVRUEZVRUFJCZDAUGHZKLZVOVSVQQCZVTVQ
+      KLZVQVRKLZFZFZWAVOVSWGWHVOWDVRQCZVSWGUHVOVPVOAVMVNUIZVMVNMZNOZWIVOPULVQVR
+      UJUMVOWDWGWLUKRWAWDWEWFUNWHVTVRVQVRPUOPUPWDWEWFUQVCURVOWAWCVOWAWCVOWAFZDA
+      IHZVQUSHZUTJWBKWMWNWOWMAVOVMWAWJSZVAWMVQWMVPWMAWPVOVNWAWKSZNOVBWMAWPVDWMW
+      ADWOKLVOWAMVQVEVLVFWMAWPWQVGVHTVOWCWAVMVNWCWAAVIVJTVKR $.
+  $}
+
+  ${
+    $( The argument of a nonzero complex number is less than pi/2 in
+       absolute value iff its real part is positive.  Ported from theorem
+       "Complex.abs__arg__lt__pi__div__two__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    absarglt $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( abs ` ( Im ` ( log ` A )
+        ) ) < ( _pi / 2 ) <-> 0 < ( Re ` A ) ) ) $=
+      ( wcel cc0 wa cfv cabs co clt wbr cr wb simpr logcld imcld halfpire bitrd
+      syl2anc cxr rexri adantr cc wne clog cim cpi cdiv cneg cioo cre simpl a1i
+      c2 abslt biantrurd renegcli elioo2 mp2an 3anass bitri bitr4di ccos abscld
+      w3a cmul recoscld crp absrpcl rpgt0d cosq14gt0 mulgt0d abscosargd breqtrd
+      syl ex simpll argregt0 impbid ) AUABZACUBZDZAUCEZUDEZFEUEULUFGZHIZWBWCUGZ
+      WCUHGBZCAUIEZHIZVTWDWBJBZWEWBHIZWBWCHIZDZDZWFVTWDWLWMVTWIWCJBZWDWLKVTWAVT
+      AVRVSUJZVRVSLZMNZWNVTOUKWBWCUMQVTWIWLWQUNPWFWIWJWKVCZWMWERBWCRBWFWRKWEWCO
+      UOSWCOSWEWCWBUPUQWIWJWKURUSUTVTWFWHVTWFWHVTWFDZCAFEZWBVAEZVDGWGHWSWTXAWSA
+      VTVRWFWOTZVBWSWBWSWAWSAXBVTVSWFWPTZMNVEWSWTWSVRVSWTVFBXBXCAVGQVHWSWFCXAHI
+      VTWFLWBVIVMVJWSAXBXCVKVLVNVTWHWFVTWHDVRWHWFVRVSWHVOVTWHLAVPQVNVQP $.
+  $}
+
   $( Lemma for ~ leibpi .  (Contributed by Mario Carneiro, 7-Apr-2015.)  (Proof
      shortened by Steven Nguyen, 23-Mar-2023.) $)
   leibpilem1 $p |- ( ( N e. NN0 /\ ( -. N = 0 /\ -. 2 || N ) ) ->

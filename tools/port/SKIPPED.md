@@ -1307,9 +1307,8 @@ no `1 + x <_ exp x`. The log of 0 is undefined in set.mm, so ports use `RR+`.
 | `Real.rpow_zero`, `rpow_one`, `one_rpow`, `rpow_add`, `rpow_sub`, `rpow_neg`, `rpow_mul`, `rpow_natCast`, `mul_rpow`, `div_rpow`, `sqrt_eq_rpow` | exists | `cxp0`, `cxp1`, `1cxp`, `cxpadd`, `cxpsub`, `cxpneg`, `cxpmul`, `cxpexp`, `mulcxp`, `divcxp`, `cxpsqrt` |
 | `Real.rpow_le_rpow`, `rpow_lt_rpow_iff`, `rpow_le_rpow_left_iff`, `rpow_lt_rpow_left_iff`, base below one forms | exists | `cxple2a`, `cxplt2`, `cxple`, `cxplt`, `cxplt3`, `cxple3` |
 | `Real.rpow_lt_one_of_one_lt_of_neg`, `rpow_le_one_of_one_le_of_nonpos`, `one_lt_rpow_of_pos_of_lt_one_of_neg`, `self_lt_rpow_of_one_lt`, `rpow_lt_self_of_one_lt`, `self_le_rpow_of_one_le`, `rpow_le_self_of_one_le`, `self_lt_rpow_of_lt_one`, `rpow_lt_self_of_lt_one` | ported | `agent_cxple2.py` (anchor `cxple1`). |
-| `Real.one_le_rpow_of_pos_of_le_one_of_nonpos`, `self_le_rpow_of_le_one`, `rpow_le_self_of_le_one` | open | A base equal to one or zero needs a case split. |
+| `Real.one_le_rpow_of_pos_of_le_one_of_nonpos`, `self_le_rpow_of_le_one`, `rpow_le_self_of_le_one`, `rpow_lt_one_iff_of_pos`, `one_lt_rpow_iff_of_pos`, `rpow_le_rpow_of_exponent_ge` | ported | `agent_cxple3.py` (anchor `cxpltlog`). |
 | `Real.le_rpow_iff_log_le`, `lt_rpow_iff_log_lt`, `rpow_le_iff_le_log`, `rpow_lt_iff_lt_log` | ported | `lecxplog`, `ltcxplog`, `cxplelog`, `cxpltlog`. |
-| `Real.rpow_lt_one_iff_of_pos`, `one_lt_rpow_iff_of_pos` | open | Case splits; not done. |
 
 ## Extended reals and suprema (`Mathlib.Data.EReal.Operations`, `Order.CompleteLattice.*`, `Order.ConditionallyComplete*`)
 
@@ -1334,7 +1333,8 @@ where Lean has bottom, so several Lean lemmas change or fail.
 | `EReal.add_eq_top_iff`, `mul_eq_top`, `mul_eq_bot`, `mul_pos_iff`, `mul_nonneg_iff` | hard | Case analysis on infinities. |
 | `sSup_lt_iff`, `lt_sInf_iff`, `sInf_le_iff_forall_lt` for `RR*`, `sSup_insert`, `sInf_insert`, `csInf_le_csSup`, `csSup_union`, `csSup_Ico`, `csInf_Ico` | ported | `agent_xrsup2.py` (anchor `infrltrp`), `agent_xrivl2.py` (anchor `infxrioo`). |
 | `csInf_union`, `csInf_insert`, `csSup_Ioc`, `csInf_Ioc` | naming | Generated names never used literally in Mathlib. |
-| `csSup_insert`, `Real.le_sSup_iff`, `Real.sInf_le_iff` | open | `csSup_insert` is about 60 steps. |
+| `Real.le_sSup_iff`, `Real.sInf_le_iff` | ported | `lesupreps`, `infrleeps` (`agent_xrsup3.py`). |
+| `csSup_insert` | open | About 60 steps. |
 | `EReal.exists_rat_btwn_of_lt`, `lt_iff_exists_real_btwn` | open | Not searched carefully; `qbtwnxr` may cover the first. |
 
 ## Factorials and binomial coefficients (`Mathlib.Data.Nat.Factorial.Basic`, `Choose.Basic`, `Choose.Central`, `Choose.Bounds`)
@@ -1358,8 +1358,8 @@ division form or only for `K e. ( 0 ... N )`.
 | `choose_le_succ`, `choose_le_choose`, `sum_Icc_choose` | exists in a mathbox | `bcled`, `bcle2d`, `bccolsum` |
 | `choose_le_middle` | open | `bcmax` covers only even rows. |
 | `centralBinom_lt_four_pow`, `choose_lt_two_pow` | hard | Strict bounds need a second nonzero term split off `binom11`, about 60 steps. |
-| `centralBinom_strictMono`, `sum_range_choose_halfway` | open | Not done. |
-| `choose_mul_add` | open | Not attempted. |
+| `centralBinom_strictMono`, `choose_mul_add`, `descFactorial_le_pow` | ported | `bcctrlt` (`agent_bcctr2.py`), `bcmuladd`, `fallfacleexp` (`agent_fallfac3.py`). |
+| `sum_range_choose_halfway` | open | Not done. |
 | `choose_eq_one_iff` | hard | Needs strict lower bounds inside the row. |
 | `choose_le_pow`, `choose_lt_pow`, `pow_le_choose` | open | Need the falling factorial bounds. |
 | `multichoose_*` | blocked | No multichoose in set.mm. |
@@ -1379,7 +1379,7 @@ Ported in `agent_finct.py` (anchor `unifi3`) and `agent_finct2.py` (anchor
 | `Countable.mono`, `Countable.union`, `Countable.prod`, `Countable.biUnion`, `Countable.sUnion`, `Finite.countable`, `Countable.image` | exists | `ssct`, `unctb`, `xpct`, `iunctb`, `unictb`, `fict`, `fimact` |
 | `countable_iff_exists_injective`, `countable_iff_exists_surjective` | exists | `brdomg`, `fodomb` |
 | `Function.Embedding.antisymm`, `cantor_surjective`, `Finite.injective_iff_surjective`, `Finite.of_injective`, `Finite.of_surjective` | exists | `sbth`, `canth`, `f1finf1o`, `f1fi`, `fofi` |
-| `Countable.of_preimage_singleton` | open | Countable analogue of the ported `cnvimafi`. |
+| `Countable.of_preimage_singleton` | ported | `fibctb` (`agent_finct3.py`). |
 
 ## Trigonometric functions (`Mathlib.Analysis.Complex.Trigonometric`, `SpecialFunctions.Trigonometric.Basic`, `Trigonometric.Bounds`)
 
@@ -1394,16 +1394,14 @@ mathbox.
 | `sin_add_sin`, `sin_sub_sin`, `cos_add_cos`, `cos_sub_cos` | exists | `addsin`, `subsin`, `addcos`, `subcos` |
 | `sin_three_mul`, `cos_three_mul`, `abs_sin_le_one`, `abs_cos_le_one`, `sin_pi_sub`, `cos_pi_sub`, `cos_eq_zero_iff`, hyperbolic identities | exists in a mathbox | `sin3t`, `cos3t`, `abssinbd`, `abscosbd`, `sinpim`, `cospim`, `coseq0`, `sinhpcosh`, `coshsinhsq` |
 | `sin_le_one`, `neg_one_le_sin`, `cos_le_one` | exists | `sinbnd`, `cosbnd` |
-| `sin_sq_le_one`, `cos_sq_le_one`, `sin_sq_eq_half_sub`, `sin_eq_sqrt_one_sub_cos_sq`, `cos_eq_zero_iff_sin_eq` | open | Short from the ported `sinsqcos`, `abssinsqrt`, `sineq0cos`. |
+| `sin_sq_le_one`, `cos_sq_le_one`, `sin_sq_eq_half_sub`, `sin_eq_sqrt_one_sub_cos_sq`, `cos_eq_sqrt_one_sub_sin_sq`, `cos_eq_zero_iff_sin_eq`, `sin_le`, `le_sin` | ported | `agent_trig2.py` (anchor `cosabs`), `agent_trigpi2.py` (anchor `coseq1b`). |
 | `pi_pos`, `pi_gt_three`, `sin_pi`, `cos_pi`, `sin_pi_div_two`, `sin_add_pi`, `cos_add_pi`, `sin_pi_div_two_sub`, `sin_add_int_mul_two_pi`, `sin_int_mul_pi`, `abs_cos_int_mul_pi` | exists | `pipos`, `pigt3`, `sinpi`, `cospi`, `sinhalfpi`, `sinppi`, `cosppi`, `sinhalfpim`, `sinper`, `sinkpi`, `coskpi` |
-| `sin_sub_int_mul_pi`, `cos_sub_int_mul_pi`, `tan_sub_pi`, `tan_pi_sub`, `tan_pi`, `tan_sub_int_mul_pi`, `cos_int_mul_two_pi_add_pi` | open | Short from the ported `sinaddkpi`, `cosaddkpi`, `tanppi`, `tanaddkpi`. |
+| `sin_sub_int_mul_pi`, `cos_sub_int_mul_pi`, `tan_sub_pi`, `tan_pi_sub`, `tan_pi`, `tan_sub_int_mul_pi`, `cos_int_mul_two_pi_add_pi`, `tan_pi_div_six`, `exp_neg_pi_div_two_mul_I`, `exp_add_pi_mul_I`, `sin_nonpos_of_nonpos_of_neg_pi_le`, `cos_nonpos_of_pi_div_two_le_of_le` | ported | `agent_trigpi2.py`. |
 | `tan_pi_div_four`, `sin_pi_div_four`, `sin_pi_div_six`, `sin_pi_div_three` | exists | `tan4thpi`, `sincos4thpi`, `sincos6thpi`, `sincos3rdpi` |
-| `tan_pi_div_six`, `cos_pi_div_eight` | open | Not attempted. |
+| `cos_pi_div_eight` | open | Not attempted. |
 | `tan_pi_div_two`, `tan_nonneg_of_nonneg_of_le_pi_div_two` | blocked | `tan` is undefined at half pi. |
 | `sin_pos_of_pos_of_lt_pi`, `cos_pos_of_mem_Ioo`, `tan_pos_of_pos_of_lt_pi_div_two`, `sin_eq_zero_iff`, `cos_eq_one_iff`, `sin_lt`, `injOn_cos` | exists | `sinq12gt0`, `cosq14gt0`, `tanrpcl`, `sineq0`, `coseq1`, `sinltx`, `cos11` |
-| `sin_nonpos_of_nonpos_of_neg_pi_le`, `cos_nonpos_of_pi_div_two_le_of_le`, `sin_le`, `le_sin` | open | Closed-interval or case-split versions of ported ones. |
 | `cos_one_le`, `sin_gt_sub_cube`, `mul_le_sin`, `abs_sin_sub_sin_le` | hard | Sharper series bounds, derivative or convexity arguments. |
-| `exp_neg_pi_div_two_mul_I`, `exp_add_pi_mul_I` | open | Short from `efhalfpi`, `efipi`. |
 
 ## Limits of sequences (`Mathlib.Topology.Algebra.Monoid`, `Group.ContinuousDiv`, `Topology.Order.OrderClosed`, `MonotoneConvergence`, `Analysis.SpecificLimits.Basic`)
 
@@ -1419,9 +1417,9 @@ existing. Division by a constant needs `C =/= 0` here.
 | `Monotone.ge_of_tendsto`, `tendsto_atTop_ciSup`, `tendsto_atTop_ciInf`, `tendsto_zero_iff_norm_tendsto_zero` | exists | `climub`, `climsup`, `climinf`, `climabs0` |
 | `tendsto_inverse_atTop_nhds_zero_nat`, `tendsto_pow_atTop_nhds_zero_of_lt_one` | exists | `divcnv`, `expcnv` |
 | `Filter.Tendsto.eventually_const_le`, `eventually_le_const` | reverse | Weaker forms of the ported `climgtev`, `climltev`. |
-| `Filter.Tendsto.min`, `bddAbove_range`, `bddBelow_range`, `tendsto_pow_atTop_nhds_zero_iff` | open | Not done. |
+| `Filter.Tendsto.min`, `bddAbove_range`, `bddBelow_range`, `tendsto_pow_atTop_nhds_zero_iff` | ported | `climmin`, `climbddub`, `climbddlb` (`agent_climseq2.py`), `expcnvb` (`agent_climseq3.py`, stated for complex numbers). |
 | `Filter.tendsto_add_const_iff` | naming | Generated name with no literal use found. |
-| `HasSum.add`, `HasSum.sub`, `HasSum.mul_right` in `seq M ( + , F ) ~~>` form | open | Only `isermulc2` exists. |
+| `HasSum.add`, `HasSum.sub`, `HasSum.mul_right` in `seq M ( + , F ) ~~>` form | ported | See the infinite series section. |
 
 ## Words (`Mathlib.Data.List.Rotate`, `TakeDrop`, `Algebra.BigOperators.Group.List.*`)
 
@@ -1435,12 +1433,12 @@ ports; most also exist in set.mm (`ccatlen`, `ccatass`, `revrev`, `gsumccat`).
 |---|---|---|
 | `rotate_zero`, `rotate_nil`, `rotate_mod`, `length_rotate`, `rotate_length`, `rotate_rotate`, `rotate_replicate`, `map_rotate` | exists | `cshw0`, `0csh0`, `cshwmodn`, `cshwlen`, `cshwn`, `2cshw`, `repswcshw`, `cshco` |
 | `rotate_singleton` | exists in a mathbox | `1cshid` |
-| `reverse_rotate`, `rotate_reverse` | open | Needs mod case analysis with `revccat`. |
+| `reverse_rotate`, `rotate_reverse`, `drop_take_append_drop` | ported | `revcshw`, `cshwrev`, `swrdpfxcct` (`agent_cshw2.py`). |
 | `IsRotated.*`, `cyclicPermutations_*`, `Palindrome.*`, `dropLast_*`, `inits_*`, `tails_*` | blocked | No such notion for words in the main part. |
 | `take_eq_self_iff` and relatives | blocked | A prefix past the length is empty in set.mm, so the statements differ. |
-| `drop_take_append_drop` | open | From `pfxswrd` and `ccatswrd` with index arithmetic. |
 | `prod_hom`, `prod_induction`, `prod_map_mul`, `FreeMonoid.lift` | exists | `gsumwmhm`, `gsumwsubmcl`, `gsumadd`, `frmdup1` |
-| `prod_reverse_noncomm`, `prod_drop_succ`, `prod_set`, `prod_erase`, `eq_of_prod_take_eq` | open | Not attempted. |
+| `prod_reverse_noncomm`, `prod_drop_succ`, `eq_of_prod_take_eq` | ported | `gsumrevinv`, `gsumswrdp1`, `gsumpfxeqwrd` (`agent_gsumw2.py`). |
+| `prod_set`, `prod_erase` | open | Not attempted. |
 
 ## Finite integer ranges (`Mathlib.Order.Interval.Finset.Basic`, `Data.Int.Interval`, `Data.Finset.Range`, `Order.Interval.Set.*`)
 
@@ -1457,11 +1455,92 @@ Ported in `agent_fzr.py` (anchor `f1resfz0f1d`) and `agent_fzrh.py` (anchor
 | `Nat.Ico_succ_right`, `Nat.Ico_succ_singleton`, `range_zero`, `range_one`, `mem_range`, `range_mono` | exists | `fzval3`, `fzosn`, `fzo0`, `fzo01`, `elfzo0`, `fzoss2` |
 | `Nat.card_Icc`, `Nat.card_Ico`, `Int.card_Icc_of_le`, `card_range` | exists | `hashfz`, `hashfzo`, `hashfzo0` |
 | membership forms of translation and reflection | exists | `fzaddel`, `fzoaddel`, `fzsubel`, `fzrev`, `fzshftral`, `mptfzshft` |
-| `Int.card_Ioc`, `Int.card_Ioo` in `if` form, `card_Ioo_eq_card_Ico_sub_one`, `card_Ioo_eq_card_Icc_sub_two` | open | Same proof as the ported `hashfzif`. |
-| `Ico_union_Ico'`, `Ico_union_Ico`, `Set.Ico_disjoint_Ico` | open | Disjointness is short from the ported `fzoin`. |
-| `image_add_left_*`, `Nat.image_sub_const_Ico`, `range_image_pred_top_sub` | open | Copy the `fzimaadd` proof with `fzsubel` or `fzrev2`. |
-| `Ico_filter_lt`, `Ico_filter_le` | open | No restricted-abstraction forms of ranges exist. |
+| `Int.card_Ioc`, `Int.card_Ioo`, `card_Ioo_eq_card_Ico_sub_one`, `card_Ioo_eq_card_Icc_sub_two` | ported | `agent_fzrh2.py`; the last two need `M < N`. |
+| `Set.Ico_disjoint_Ico`, `image_add_left_Icc`, `Nat.image_sub_const_Ico`, `Ico_filter_lt`, `Ico_filter_le` | ported | `fzoin0bi`, `fzimaaddl`, `fzoimasub`, `fzorablt`, `fzorable` (`agent_fzr2.py`). |
+| `Ico_union_Ico'`, `Ico_union_Ico`, `image_add_left_Ico`, `range_image_pred_top_sub` | open | Not attempted. |
 | `strictMono_range`, `range_nontrivial` | blocked | Need monotonicity or nontriviality notions. |
+
+## Infinite series (`Mathlib.Topology.Algebra.InfiniteSum.*`, `Analysis.SpecificLimits.*`)
+
+Ported in `agent_isum.py` (anchor `isumltss`) and `agent_isum2.py` (anchor
+`geoisum1c`). `Summable` over the naturals is `seq M ( + , F ) e. dom ~~>`,
+`HasSum` is `seq M ( + , F ) ~~> A`, `tsum` is `sum_ k e. Z A`. Mathlib's
+`Summable` is unconditional and set.mm's is conditional, so some iff
+statements change meaning.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `HasSum.tsum_eq`, `Summable.hasSum`, `HasSum.unique`, `tsum_add`, `tsum_mul_left`, `tsum_mul_right`, `tsum_div_const`, `tsum_nonneg`, `tsum_le_tsum`, `sum_le_tsum` | exists | `isumclim`, `isumclim2`, `climuni`, `isumadd`, `isummulc2`, `isummulc1`, `isumdivc`, `isumge0`, `isumle`, `isumless` |
+| `summable_nat_add_iff`, `Summable.sum_add_tsum_nat_add`, `tsum_eq_zero_add`, `Summable.tendsto_atTop_zero` | exists | `iserex`, `isumsplit`, `isum1p`, `serf0` |
+| `Summable.of_nonneg_of_le`, `Summable.of_norm`, ratio test, Cauchy product, alternating series test, `tsum_geometric_of_lt_one` | exists | `cvgcmp`, `abscvgcvg`, `cvgrat`, `mertens`, `iseralt`, `geoisum` |
+| `tsum_neg`, `summable_congr` | exists in a mathbox | `isumneg`, `climeldmeq` |
+| `summable_mul_right_iff`, `summable_div_const_iff`, `tsum_geometric_two'`, `Summable.tsum_le_tsum_of_inj` | open | Short from the ported ones. |
+| `Summable.le_tsum` | naming | Generated name with no literal use; ported in `HasSum` form as `iserfvle`. |
+| `summable_abs_iff` | blocked | False for conditional convergence. |
+| `Summable.comp_injective`, `tsum_comm`, `tsum_prod` | hard | Reordering and double series. |
+
+## Continuous functions on the reals and complex numbers (`Mathlib.Topology.ContinuousOn`, `Topology.Order.IntermediateValue`, `Topology.Order.Compact`)
+
+Ported in `agent_cncf.py` (anchor `cniccbdd`). `ContinuousOn f s` on subsets
+of the complex numbers is `F e. ( A -cn-> B )`. Glauco Siliprandi's mathbox
+has many `cncf` lemmas. `mincncf` is a helper: `Continuous.min` is a generated
+name that appears in Mathlib only in a docstring.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Metric.continuousOn_iff`, `ContinuousOn.mono`, `ContinuousOn.comp`, `continuousOn_const`, `continuousOn_id`, `ContinuousOn.add`, `sub`, `mul`, `div` | exists | `elcncf`, `rescncf`, `cncfco`, `cncfmptc`, `cncfmptid`, `addcncf`, `subcncf`, `mulcncf`, `divcncf` |
+| `ContinuousOn.neg`, `pow`, sums and products, `continuousOn_singleton` | exists in a mathbox | `negcncfg`, `expcnfg`, `fsumcncf`, `fprodcncf`, `cncfdmsn` |
+| `intermediate_value_Icc`, `intermediate_value_Ioo`, `intermediate_value_uIcc`, `IsCompact.exists_isMaxOn`, `IsCompact.bddAbove_image`, `ContinuousOn.image_Icc` | exists | `ivthle`, `ivth`, `ivthicc`, `evth`, `cniccbdd`, `evthicc2` |
+| `ContinuousOn.sInf_image_Icc_le`, `le_sSup_image_Icc`, `exists_mem_uIcc_isFixedPt` | open | About 15 steps each. |
+| Heine-Cantor in epsilon-delta form | hard | `heicant` is in a mathbox, in uniform-structure form. |
+| `intermediate_value_Ici`, `Continuous.surjective` | blocked | Need limits at infinity. |
+
+## Simple graphs (`Mathlib.Combinatorics.SimpleGraph.Basic`, `Finite`, `DegreeSum`)
+
+Ported in `agent_sgraph.py` (anchor `fusgrvtxdgonume`), for `G e. USGraph` or
+`FinUSGraph`. Adjacency is `{ A , B } e. E`; common neighbors are the
+intersection of two `NeighbVtx` sets.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `adj_comm`, `ne_of_adj`, `mem_neighborSet`, `notMem_neighborSet_self`, `neighborSet_top`, `eq_top_iff_forall_ne_adj` | exists | `prcom`, `usgredgne`, `nbusgreledg`, `nbgrnself`, `nbcplgr`, `iscusgredg` |
+| `card_neighborSet_eq_degree`, `degree_eq_card_sub_one`, `complete_graph_degree`, `sum_degrees_eq_twice_card_edges`, `even_card_odd_degree_vertices`, `card_edgeFinset_le_card_choose_two` | exists | `hashnbusgrvd`, `usgruvtxvdb`, `cusgrrusgr`, `finsumvtxdg2size`, `fusgrvtxdgonume`, `fusgrmaxsize` |
+| `Adj.degree_pos_right`, `mem_incidenceSet`, `degree_le_of_le`, `Adj.nontrivial` | open | Not ported. |
+| complement graph, `minDegree`, `maxDegree`, graph support | blocked | Not defined in set.mm. |
+
+## Ordinals (`Mathlib.SetTheory.Ordinal.Arithmetic`, `Ordinal.Exponential`, `Order.SuccPred.Basic`)
+
+Ported in `agent_onsuc.py` (anchor `onsucssi`) and `agent_onar.py` (anchor
+`oelimcl`). Mathlib's `a < b` is `A e. B`, `a <= b` is `A C_ B`, the successor
+is `suc A`. Very dense area; Richard Penner's mathbox has more.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `add_le_add_iff_left`, `add_lt_add_iff_left`, `add_left_cancel_iff`, `le_add_right`, `add_eq_zero_iff`, `add_succ`, `one_add_omega0` | exists | `oaword`, `oaord`, `oacan`, `oaword1`, `oa00`, `oasuc`, `1oaomeqom` |
+| `mul_le_mul_iff_left`, `mul_lt_mul_iff_left`, `mul_right_inj`, `mul_eq_zero_iff`, `mul_add`, `mul_assoc`, `div_add_mod` | exists | `omword`, `omord`, `omcan`, `om00`, `odi`, `omass`, `omeu` |
+| `opow_zero`, `opow_succ`, `one_opow`, `opow_pos`, `opow_lt_opow_iff_right`, `opow_le_opow_iff_right`, `opow_add`, `opow_mul` | exists | `oe0`, `oesuc`, `oe1m`, `oen0`, `oeord`, `oeword`, `oeoa`, `oeoe` |
+| `left_le_opow`, `right_le_opow`, `Order.le_succ_iff_eq_or_le` | exists in a mathbox | `oege1`, `oege2`, `ordsssucb` |
+| `Order.lt_succ_iff`, `Order.succ_le_iff`, `Order.succ_lt_succ_iff`, `Order.succ_injective`, `le_max_iff`, `max_lt_iff` | exists | `onsssuc`, `ordelsuc`, `ordsucelsuc`, `suc11`, `ordssun`, `onunel` |
+| `isSuccLimit_add_iff`, `add_mul_succ`, `lt_add_iff`, `lt_mul_iff` | open | Case analysis on limits or bounded quantifiers. |
+| ordinal subtraction, division, logarithm, casts | not applicable | Not defined in set.mm. |
+
+## Permutations and symmetric groups (`Mathlib.Algebra.Group.End`, `GroupTheory.Perm.Support`, `Perm.Sign`, `SpecificGroups.Alternating`)
+
+Ported in `agent_perm.py` (anchor `pmtr3ncom`) and `agent_psgn.py` (anchor
+`copsgndif`). `pmTrsp` is defined only on two-element sets, so Mathlib lemmas
+about `swap x x` have no counterpart. Thierry Arnoux's mathbox has cycles and
+more sign facts.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Equiv.swap_apply_left`, `swap_swap`, `swap_comm`, `isSwap_iff_exists_ne_eq_swap` | exists | `pmtrprfv`, `pmtrfinv`, `prcom`, `pmtrrn2` |
+| `Equiv.swap_self`, `swap_eq_refl_iff`, `sign_swap'` | blocked | No transposition of a point with itself. |
+| `supportFinset_inv`, `supportFinset_mul_subset`, `supportFinset_conj`, `supportFinset_swap`, `supportFinset_eq_empty_iff` | exists | `f1omvdcnv`, `mvdco`, `f1omvdconj`, `pmtrmvd`, `fnnfpeq0` |
+| `Disjoint.commute`, `sign_one`, alternating group is normal, three-cycles are even | exists in a mathbox | `symgcom2`, `psgnid`, `altgnsg`, `cyc3evpm` |
+| `sign_mul`, `sign_inv`, `sign_swap`, `sign_prod_list_swap`, `mem_alternatingGroup` | exists | `psgnco`, `psgninv`, `psgnpmtr`, `psgnvalii`, `psgnevpmb` |
+| `supportFinset_pow_subset`, `isConj_swap` | hard | Induction over group powers, or building a permutation. |
+| `card_supportFinset_conj`, `supportFinset_swap_mul_swap`, `center_eq_bot` | open | Not attempted. |
+| `eq_sign_of_surjective_hom`, `sign_sumCongr`, `sign_subtypePerm` | blocked | Need other index types or sum types. |
 
 ## Areas nobody has looked at yet
 

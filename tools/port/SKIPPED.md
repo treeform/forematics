@@ -1694,8 +1694,12 @@ opposite-category and functor-composition material.
 | `op_comp`, `op_id`, `isIso_op`, `op_inv`, `Functor.op`, `op_epi_of_mono`, split monos in the opposite | exists | `oppcco`, `oppcid`, `oppciso`, `oppcinv`, `funcoppc`, `oppcmon`, `oppcsect` |
 | `NatIso.cancel_natIso_inv_left`, `inv_inv_app` | covered | The ported `fucisorcan`, `fucinvfv` applied to the inverse. |
 | `NatIso.cancel_natIso_hom_right_assoc`, `NatIso.isIso_map_iff` | open | Not attempted. |
-| `Prod.isIso_prod_iff` and other product category facts | open | No isomorphism lemma for `Xc.`; needs a two-way inverse argument. |
-| subcategory inclusion facts | open | Not attempted; `rescfth`, `fullsubc`, `subcid` exist. |
+| `isIso_prod_iff`, `Prod.fac`, `Prod.fac'` | ported | `xpciso`, `xpcfac`, `xpcfac2` (`agent_xpccat.py`, anchor `xpccat`), with helpers `xpcsect`, `xpcinv`. |
+| `ObjectProperty.isIso_hom_iff`, `hom_inv`, `FullSubcategory.id_hom` | ported | `subcfulliso`, `subcfullinv`, `subcfullid` (`agent_subcat.py`, anchor `inclfusubc`), with helpers `subciso`, `subcmon`, `subcepi`. |
+| `types_comp_apply`, `types_id_apply`, `Types.initial_iff_empty` | ported | `setccofv`, `setcidfv`, `setcinito` (`agent_setcat.py`, anchor `setciso`), with helpers `setctermo`, `setcfuncco`, `setcfuncid`; names made by the `elementwise` attribute are not counted as Mathlib names. |
+| monos and epis componentwise in a product category, initial and terminal objects in a full subcategory | open | No Mathlib theorem name; would be helpers. |
+| `isSplitEpi_iff_surjective`, `isSplitMono_iff_injective` in the category of sets | hard | Need choice or a constructed left inverse. |
+| `Prod.swap` facts, thin categories from preorders | exists in a mathbox | `swapffunc`, `swapfiso`, `prstcthin` |
 
 ## Polynomials, second pass (`Mathlib.Algebra.Polynomial.Degree.*`, `Monic`, `Eval.Defs`, `Roots`)
 

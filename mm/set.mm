@@ -479522,6 +479522,187 @@ $)
       ULUM $.
   $}
 
+  ${
+    quadsqd.a $e |- ( ph -> A e. CC ) $.
+    quadsqd.b $e |- ( ph -> B e. CC ) $.
+    quadsqd.c $e |- ( ph -> C e. CC ) $.
+    quadsqd.x $e |- ( ph -> X e. CC ) $.
+    $( Completing the square: the square of ` ( ( 2 x. A ) x. X ) + B ` is `
+       4 x. A ` times the quadratic plus its discriminant.  Compare ~ quad2 .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    quadsqd $p |- ( ph -> ( ( ( ( 2 x. A ) x. X ) + B ) ^ 2 ) = ( ( ( 4 x.
+        A ) x. ( ( A x. ( X ^ 2 ) ) + ( ( B x. X ) + C ) ) ) + ( ( B ^ 2 ) - (
+        4 x. ( A x. C ) ) ) ) ) $=
+      ( c2 cmul co caddc cexp c4 mulcld eqtrd oveq1d mulassd oveq2d cmin sqmuld
+      2cnd binom2d wceq sq2 oveq1i a1i cc wcel 4cn sqvald eqtr4d eqtr3d mulcomd
+      sqcld 2t2e4 oveq12d addcld adddid addassd ppncand ) AJBKLZEKLZCMLJNLZOBKL
+      ZBEJNLZKLZKLZVFCEKLZKLZMLZCJNLZMLZVFVHVJDMLZMLKLZVMOBDKLZKLZUALZMLZAVEVDJ
+      NLZJVDCKLZKLZMLZVMMLVNAVDCAVCEAJBAUCZFPZIPGUDAWDVLVMMAWAVIWCVKMAWAOBJNLZK
+      LZVGKLZVIAWAVCJNLZVGKLWIAVCEWFIUBAWJWHVGKAWJJJNLZWGKLZWHAJBWEFUBWLWHUEAWK
+      OWGKUFUGUHQRQAVFBKLZVGKLVIWIAVFBVGAOBOUIUJAUKUHZFPZFAEIUPZSAWMWHVGKAWMOBB
+      KLZKLWHAOBBWNFFSAWGWQOKABFULTUMRUNUMAWCJVCVJKLZKLZVKAWBWRJKAWBVCECKLZKLWR
+      AVCECWFIGSAWTVJVCKAECIGUOTQTAJVCKLZVJKLWSVKAJVCVJWEWFACEGIPZSAXAVFVJKAJJK
+      LZBKLZXAVFAJJBWEWEFSXDVFUEAXCOBKUQUGUHUNRUNQURRQAVTVLVRMLZVSMLVNAVPXEVSMA
+      VPVIVKVRMLZMLZXEAVPVIVFVOKLZMLXGAVFVHVOWOABVGFWPPZAVJDXBHUSUTAXHXFVIMAXHV
+      KVFDKLZMLXFAVFVJDWOXBHUTAXJVRVKMAOBDWNFHSTQTQAVIVKVRAVFVHWOXIPZAVFVJWOXBP
+      ZAOVQWNABDFHPPZVAUMRAVLVRVMAVIVKXKXLUSXMACGUPVBQUM $.
+  $}
+
+  ${
+    discrsqd.a $e |- ( ph -> A e. CC ) $.
+    discrsqd.b $e |- ( ph -> B e. CC ) $.
+    discrsqd.c $e |- ( ph -> C e. CC ) $.
+    discrsqd.x $e |- ( ph -> X e. CC ) $.
+    discrsqd.h $e |- ( ph -> ( ( A x. ( X ^ 2 ) ) + ( ( B x. X ) + C ) ) = 0 )
+      $.
+    $( If ` X ` is a root of a quadratic, the discriminant is the square of
+       ` ( ( 2 x. A ) x. X ) + B ` .  Compare ~ quadsqd .  Ported from theorem
+       "discrim__eq__sq__of__quadratic__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.QuadraticDiscriminant).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    discrsqd $p |- ( ph -> ( ( B ^ 2 ) - ( 4 x. ( A x. C ) ) ) = ( ( ( ( 2
+        x. A ) x. X ) + B ) ^ 2 ) ) $=
+      ( c2 cmul co caddc cexp c4 cmin cc0 mulcld eqtrd quadsqd oveq2d cc mul01d
+      wcel 4cn a1i oveq1d sqcld subcld addlidd eqcomd ) AKBLMELMCNMKOMZCKOMZPBD
+      LMZLMZQMZAUMRUQNMZUQAUMPBLMZBEKOMLMCELMDNMNMZLMZUQNMURABCDEFGHIUAAVARUQNA
+      VAUSRLMRAUTRUSLJUBAUSAPBPUCUEAUFUGZFSUDTUHTAUQAUNUPACGUIAPUOVBABDFHSSUJUK
+      TUL $.
+  $}
+
+  ${
+    quaddiscrsqd.a $e |- ( ph -> A e. CC ) $.
+    quaddiscrsqd.z $e |- ( ph -> A =/= 0 ) $.
+    quaddiscrsqd.b $e |- ( ph -> B e. CC ) $.
+    quaddiscrsqd.c $e |- ( ph -> C e. CC ) $.
+    quaddiscrsqd.x $e |- ( ph -> X e. CC ) $.
+    $( A complex number is a root of a quadratic exactly when the
+       discriminant is the square of ` ( ( 2 x. A ) x. X ) + B ` .  Ported from
+       theorem "quadratic__eq__zero__iff__discrim__eq__sq" in Lean's Mathlib
+       (Mathlib.Algebra.QuadraticDiscriminant).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    quaddiscrsqd $p |- ( ph -> ( ( ( A x. ( X ^ 2 ) ) + ( ( B x. X ) + C )
+        ) = 0 <-> ( ( B ^ 2 ) - ( 4 x. ( A x. C ) ) ) = ( ( ( ( 2 x. A ) x. X )
+        + B ) ^ 2 ) ) ) $=
+      ( c2 cexp co cmul caddc cc0 wceq c4 mulcld a1i cmin sqcld addcld 0cnd 4cn
+      cc wcel 4ne0 mulne0d mulcand mul01d eqeq2d bitr3d subcld addcan2d addlidd
+      wne bitrd wb eqcom bitr4d quadsqd ) ABEKLMZNMZCENMZDOMZOMZPQZCKLMZRBDNMZN
+      MZUAMZRBNMZVGNMZVLOMZQZVLKBNMENMCOMKLMZQAVHVOVLQZVPAVHVNPQZVRAVNVMPNMZQVH
+      VSAVGPVMAVDVFABVCFAEJUBSAVEDACEHJSIUCUCZAUDZARBRUFUGAUETZFSZARBWCFRPUQAUH
+      TGUIUJAVTPVNAVMWDUKULUMAVOPVLOMZQVSVRAVNPVLAVMVGWDWASWBAVIVKACHUBARVJWCAB
+      DFISSUNZUOAWEVLVOAVLWFUPULUMURVPVRUSAVLVOUTTVAAVQVOVLABCDEFHIJVBULVA $.
+  $}
+
+  ${
+    $d y A $.
+    $d y B $.
+    $d y C $.
+    $d y X $.
+    $d y ph $.
+    quadneq0d.a $e |- ( ph -> A e. CC ) $.
+    quadneq0d.b $e |- ( ph -> B e. CC ) $.
+    quadneq0d.c $e |- ( ph -> C e. CC ) $.
+    quadneq0d.x $e |- ( ph -> X e. CC ) $.
+    quadneq0d.h $e |- ( ( ph /\ y e. CC ) -> ( ( B ^ 2 ) - ( 4 x. ( A x. C ) )
+      ) =/= ( y ^ 2 ) ) $.
+    $( If the discriminant of a quadratic is not the square of any complex
+       number, the quadratic has no root.  Ported from theorem
+       "quadratic__ne__zero__of__discrim__ne__sq" in Lean's Mathlib
+       (Mathlib.Algebra.QuadraticDiscriminant).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    quadneq0d $p |- ( ph -> ( ( A x. ( X ^ 2 ) ) + ( ( B x. X ) + C ) ) =/=
+        0 ) $=
+      ( c2 cexp co cmul caddc wne cc wcel adantr c4 cmin cc0 cv oveq1 ralrimiva
+      wceq neeq2d 2cnd mulcld addcld rspcdva wa simpr discrsqd ex necon3d mpd )
+      ADLMNUACEONONUBNZLCONZFONZDPNZLMNZQZCFLMNONDFONEPNPNZUCQAUSBUDZLMNZQZVDBR
+      VBVFVBUGVGVCUSVFVBLMUEUHAVHBRKUFAVADAUTFALCAUIGUJJUJHUKULAVEUCUSVCAVEUCUG
+      ZUSVCUGAVIUMCDEFACRSVIGTADRSVIHTAERSVIITAFRSVIJTAVIUNUOUPUQUR $.
+  $}
+
+  ${
+    quaddiscr0d.a $e |- ( ph -> A e. CC ) $.
+    quaddiscr0d.z $e |- ( ph -> A =/= 0 ) $.
+    quaddiscr0d.b $e |- ( ph -> B e. CC ) $.
+    quaddiscr0d.c $e |- ( ph -> C e. CC ) $.
+    quaddiscr0d.x $e |- ( ph -> X e. CC ) $.
+    quaddiscr0d.h $e |- ( ph -> ( ( B ^ 2 ) - ( 4 x. ( A x. C ) ) ) = 0 ) $.
+    $( A quadratic with zero discriminant has the single root ` -u B / ( 2
+       x. A ) ` .  Compare ~ quad2 .  Ported from theorem
+       "quadratic__eq__zero__iff__of__discrim__eq__zero" in Lean's Mathlib
+       (Mathlib.Algebra.QuadraticDiscriminant).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    quaddiscr0d $p |- ( ph -> ( ( ( A x. ( X ^ 2 ) ) + ( ( B x. X ) + C ) )
+        = 0 <-> X = ( -u B / ( 2 x. A ) ) ) ) $=
+      ( c2 cexp co cmul caddc cc0 wceq cdiv wo cneg cmin 0cnd c4 sq0 a1i eqtr4d
+      quad2 negcld addridd oveq1d eqeq2d subid1d orbi12d bitrd wb oridm ) ABELM
+      NONCEONDPNPNQRZECUAZLBONZSNZRZVBTZVBAUREUSQPNZUTSNZRZEUSQUBNZUTSNZRZTVCAB
+      CDQEFGHIJAUCAQLMNZQCLMNUDBDONONUBNVJQRAUEUFKUGUHAVFVBVIVBAVEVAEAVDUSUTSAU
+      SACHUIZUJUKULAVHVAEAVGUSUTSAUSVKUMUKULUNUOVCVBUPAVBUQUFUO $.
+  $}
+
+  ${
+    discrnegd.a $e |- ( ph -> A e. CC ) $.
+    discrnegd.b $e |- ( ph -> B e. CC ) $.
+    discrnegd.c $e |- ( ph -> C e. CC ) $.
+    $( Negating all coefficients of a quadratic does not change its
+       discriminant.  Ported from theorem "discrim__neg" in Lean's Mathlib
+       (Mathlib.Algebra.QuadraticDiscriminant).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    discrnegd $p |- ( ph -> ( ( -u B ^ 2 ) - ( 4 x. ( -u A x. -u C ) ) ) =
+        ( ( B ^ 2 ) - ( 4 x. ( A x. C ) ) ) ) $=
+      ( cneg c2 cexp co c4 cmul cmin sqnegd mul2negd oveq2d oveq12d ) ACHIJKCIJ
+      KLBHDHMKZMKLBDMKZMKNACFOASTLMABDEGPQR $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x ph $.
+    discrle0negd.a $e |- ( ph -> A e. RR ) $.
+    discrle0negd.b $e |- ( ph -> B e. RR ) $.
+    discrle0negd.c $e |- ( ph -> C e. RR ) $.
+    discrle0negd.h $e |- ( ( ph /\ x e. RR ) -> ( ( ( A x. ( x ^ 2 ) ) + ( B x.
+      x ) ) + C ) <_ 0 ) $.
+    $( If a real quadratic is nowhere positive, its discriminant is
+       nonpositive.  Compare ~ discr .  Ported from theorem
+       "discrim__le__zero__of__nonpos" in Lean's Mathlib
+       (Mathlib.Algebra.QuadraticDiscriminant).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    discrle0negd $p |- ( ph -> ( ( B ^ 2 ) - ( 4 x. ( A x. C ) ) ) <_ 0 )
+        $=
+      ( cneg c2 cexp co cmul cc0 cle recnd cr wcel caddc c4 cmin renegcld cv wa
+      discrnegd adantr simpr resqcld remulcld readdcld le0neg1d negdid mulneg1d
+      wbr mpbid oveq12d eqtr4d oveq1d eqtrd breqtrd discr eqbrtrrd ) ADJZKLMUAC
+      JZEJZNMNMUBMDKLMUACENMNMUBMOPACDEACFQADGQAEHQUFABVEVDVFACFUCADGUCAEHUCABU
+      DZRSZUEZOCVGKLMZNMZDVGNMZTMZETMZJZVEVJNMZVDVGNMZTMZVFTMZPVIVNOPUOOVOPUOIV
+      IVNVIVMEVIVKVLVICVJACRSVHFUGZVIVGAVHUHZUIZUJZVIDVGADRSVHGUGZWAUJZUKZAERSV
+      HHUGZUKULUPVIVOVMJZVFTMVSVIVMEVIVMWFQVIEWGQUMVIWHVRVFTVIWHVKJZVLJZTMVRVIV
+      KVLVIVKWCQVIVLWEQUMVIVPWIVQWJTVICVJVICVTQVIVJWBQUNVIDVGVIDWDQVIVGWAQUNUQU
+      RUSUTVAVBVC $.
+  $}
+
   $( The cube roots of unity.  (Contributed by Mario Carneiro, 23-Apr-2015.) $)
   1cubrlem $p |- ( ( -u 1 ^c ( 2 / 3 ) )
         = ( ( -u 1 + ( _i x. ( sqrt ` 3 ) ) ) / 2 )

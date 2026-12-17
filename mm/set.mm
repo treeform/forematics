@@ -148601,6 +148601,35 @@ $)
   $}
 
   ${
+    $d M i k $.  $d S i j k $.  $d i k ph $.  $d i ps $.
+    uzwo4.1 $e |- F/ j ps $.
+    uzwo4.2 $e |- ( j = k -> ( ph <-> ps ) ) $.
+    $( Well-ordering principle: any nonempty subset of an upper set of integers
+       has the least element.  (Contributed by Glauco Siliprandi,
+       17-Aug-2020.) $)
+    uzwo4 $p |- ( ( S C_ ( ZZ>= ` M ) /\ E. j e. S ph ) -> E. j e. S ( ph /\ A.
+       k e. S ( k < j -> -. ps ) ) ) $=
+      ( vi wss wrex wa cv wbr wral clt wi adantr syl2anc wcel cuz cfv cle wn c0
+      crab wne ssrab2 a1i id sstrd rabn0 bilanri uzwo wsbc sseli 3adant1 nfsbc1
+      w3a nfcv sbceq1a elrabf biimpi simprd nfv nfra1 nf3an simpl2 simpr simpll
+      simpl13 sylibr adantll syl21anc cr cz sselda eluzelz syl 3adant3 3ad2ant1
+      rspa zred ssel2 3ad2antl1 simp3 simp2 simp1 ltnled mpbid syl3anc pm2.65da
+      3exp ralrimi jca nfim nfralw nfan wceq breq2 imbi1d ralbidv anbi12d rspce
+      nfn rexlimdv mpd ) CFUAUBZJZADCKZLZIMZEMZUCNZEADCUFZOZIXOKZAXMDMZPNZBUDZQ
+      ZECOZLZDCKZXKXOXHJZXOUEUGZXQXIYEXJXIXOCXHXOCJXIADCUHZUIXIUJUKZRYFXJXIADCU
+      LUMXOIEFUNSXIXQYDQXJXIXPYDIXOXIXLXOTZXPYDXIYIXPUSZXLCTZADXLUOZXMXLPNZXTQZ
+      ECOZLZYDYIXPYKXIYIYKXPXOCXLYGUPRUQYJYLYOYIXPYLXIYIYLXPYIYKYLYIYKYLLAYLDXL
+      CDXLUTZDCUTZADXLYQURZADXLVAZVBVCVDRUQYJYNECXIYIXPEXIEVEYIEVEXNEXOVFVGYJXM
+      CTZYMXTYJUUAYMUSZBXNUUBBLXPUUABXNXIYIXPUUAYMBVKYJUUAYMBVHUUBBVIXPUUALBLXP
+      XMXOTZXNXPUUABVJUUABUUCXPUUABLZUUDUUCUUDUJABDXMCDXMUTYRGHVBVLVMXNEXOWBSVN
+      UUBXNUDZBUUBXLVOTZXMVOTZYMUUEYJUUAUUFYMXIYIUUFXPXIYILZXLUUHXLXHTXLVPTXIXO
+      XHXLYHVQFXLVRVSWCVTWAYJUUAUUGYMXIYIUUAUUGXPXIUUALZXMUUIXMXHTXMVPTCXHXMWDF
+      XMVRVSWCWEVTYJUUAYMWFUUFUUGYMUSZYMUUEUUFUUGYMWFUUJXMXLUUFUUGYMWGUUFUUGYMW
+      HWIWJWKRWLWMWNWOYCYPDXLCYLYODYSYNDECYRYMXTDYMDVEBDGXEWPWQWRXRXLWSZAYLYBYO
+      YTUUKYAYNECUUKXSYMXTXRXLXMPWTXAXBXCXDSWMXFRXG $.
+  $}
+
+  ${
     $d x y A $.
     $( Well-ordering principle: any nonempty set of positive integers has a
        least element.  Theorem I.37 (well-ordering principle) of [Apostol]
@@ -690202,6 +690231,10 @@ htmldef "_/_\^n" as
     " ALT=' _/_\^n' TITLE='_/_\^n'><SUP>n</SUP> ";
   althtmldef "_/_\^n" as " &#x25b3;<SUP>n</SUP> ";
   latexdef "_/_\^n" as "\triangle^\mathrm{n}";
+
+htmldef "TrPred" as "TrPred";
+  althtmldef "TrPred" as "TrPred";
+  latexdef "TrPred" as "\mathrm{TrPred}";
 /* End of Scott Fenton's mathbox */
 
 /* Mathbox of Jeff Hankins */
@@ -690772,6 +690805,14 @@ htmldef "((" as ' ((';
 htmldef "))" as ')) ';
  althtmldef "))" as ')) ';
  latexdef "))" as ")\!) ";
+htmldef "_U" as "<IMG SRC='rmcv.gif' WIDTH=10 HEIGHT=19 ALT=' _U' TITLE='_U'>"
+                 + "<sub><i>1</i></sub>";
+ althtmldef "_U" as "V<sub><i>1</i></sub>";
+ latexdef "_U" as "{\rm V_1}";
+htmldef "FunU" as "<IMG SRC='_fun.gif' WIDTH=25 HEIGHT=19 ALT=' Fun'"
+                   + "TITLE='Fun'><sub><i>1</i></sub> ";
+ althtmldef "FunU" as "Fun<sub><i>1</i></sub> ";
+ latexdef "FunU" as "{\rm Fun_1 }";
 htmldef "e//" as
     " _<IMG SRC='notin.gif' WIDTH=10 HEIGHT=19 ALT=' e//' TITLE='e//'> ";
   althtmldef "e//" as ' _&notin; ';
@@ -714499,6 +714540,175 @@ $)
       PUTVAVBJSUCAEHVCSVAVDSAVTCQLMQAVSQCLKUJACIVESVAVA $.
   $}
 
+  $( Additional cube root and rotation lemmas from Jorge Agra's standalone
+     Morley proof, prepared with assistance from Claude and Codex. $)
+
+  ${
+    $d A x y $.  $d B x y $.  $d C x y $.
+    morjexp.f $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    morjexp.x $e |- X = ( ( ( B - A ) F ( C - A ) ) / 3 ) $.
+    morjexp.y $e |- Y = ( ( ( C - B ) F ( A - B ) ) / 3 ) $.
+    morjexp.z $e |- Z = ( ( ( A - C ) F ( B - C ) ) / 3 ) $.
+    morjexp.a $e |- ( ph -> A e. CC ) $.
+    morjexp.b $e |- ( ph -> B e. CC ) $.
+    morjexp.c $e |- ( ph -> C e. CC ) $.
+    morjexp.ab $e |- ( ph -> A =/= B ) $.
+    morjexp.bc $e |- ( ph -> B =/= C ) $.
+    morjexp.ca $e |- ( ph -> C =/= A ) $.
+    morjexp.o $e |- ( ph -> ( ( B - A ) F ( C - A ) ) e. ( 0 (,) _pi ) ) $.
+    morjexp.j $e |- J
+        = ( ( ( exp ` ( _i x. ( 2 x. X ) ) )
+        x. ( exp ` ( _i x. ( 2 x. Y ) ) ) )
+        x. ( exp ` ( _i x. ( 2 x. Z ) ) ) ) $.
+    $( Let ` X ` , ` Y ` , ` Z ` be one third of the angles of a positively
+       oriented triangle with vertices ` A ` , ` B ` , ` C ` .  The product
+       ` J ` of the rotation coefficients for twice these angles is the
+       rotation by ` ( 2 x. ( _pi / 3 ) ) ` , so it is a cube root of unity
+       other than ` 1 ` .  (Contributed by JAG, 13-Oct-2026.) $)
+    morjexp $p |- ( ph
+        -> ( J = ( exp ` ( _i x. ( 2 x. ( _pi / 3 ) ) ) ) /\ ( J ^ 3 ) = 1 /\ J
+        =/= 1 ) ) $=
+      ( ci c2 cpi c3 cdiv co cmul ce cfv wceq cexp c1 wne a1i caddc oveq12d cc0
+      cmin cioo wcel cr elioore syl recnd ang180pos simp1d addcld simp2d cc 3cn
+      3ne0 divdird oveq1d eqtrd eqcomd addassd addcomd simp3d 3eqtrd oveq2d 2cn
+      divcld eqeltrd adddid ax-icn mulcld fveq2d efadd syl2anc cz pire 3z efexp
+      mul12d divcan2d ef2pi cre cneg ccos csin efival 2re 3re redivcld remulcld
+      recoscld resincld crre cos2t csqrt sincos3rdpi simpri halfre mulassd 1cnd
+      sqvald 2ne0 mullidd negsubdi2d 2halves pncan2d renegcld 0red 1red clt wbr
+      negeqd halfgt0 lt0neg2d mpbid 0lt1 lttrd ltned eqnetrd re1 eqcomi neeqtrd
+      neneqd wi fveq2 mtod neqned 3jca ) AHUDUEUFUGUHUIZUJUIZUJUIZUKULZUMHUGUNU
+      IZUOUMHUOUPAHUDUEIUJUIZUJUIZUKULUDUEJUJUIZUJUIZUKULUJUIZUDUEKUJUIZUJUIZUK
+      ULZUJUIZUUJHUUTUMAUCUQAUUJUUTAUUJUUMUUOURUIZUURURUIZUKULZUUTAUUIUVBUKAUUI
+      UDUULUUNURUIZUUQURUIZUJUIZUVBAUUHUVEUDUJAUUHUEIJURUIZKURUIZUJUIZUVEAUVIUU
+      HAUVHUUGUEUJAUVHEDVAUIFDVAUIGUIZUGUHUIZFEVAUIDEVAUIGUIZUGUHUIZURUIZDFVAUI
+      EFVAUIGUIZUGUHUIZURUIZUVJUVLURUIZUVOURUIZUGUHUIZUUGAUVGUVNKUVPURAIUVKJUVM
+      URIUVKUMAMUQZJUVMUMANUQZUSKUVPUMAOUQZUSAUVTUVQAUVTUVRUGUHUIZUVPURUIUVQAUV
+      RUVOUGAUVJUVLAUVJAUVJUTUFVBUIZVCUVJVDVCUBUVJUTUFVEVFVGZAUVLAUVLUWEVCZUVLV
+      DVCAUWGUVOUWEVCZUVLUVOURUIZUVJURUIZUFUMZABCDEFGLPQRSTUAUBVHZVIUVLUTUFVEVF
+      VGZVJAUVOAUWHUVOVDVCAUWGUWHUWKUWLVKUVOUTUFVEVFVGZUGVLVCAVMUQZUGUTUPAVNUQZ
+      VOAUWDUVNUVPURAUVJUVLUGUWFUWMUWOUWPVOVPVQVRAUVSUFUGUHAUVSUVJUWIURUIUWJUFA
+      UVJUVLUVOUWFUWMUWNVSAUVJUWIUWFAUVLUVOUWMUWNVJVTAUWGUWHUWKUWLWAWBVPWBWCVRA
+      UVIUEUVGUJUIZUUQURUIUVEAUEUVGKUEVLVCAWDUQZAIJAIUVKVLUWAAUVJUGUWFUWOUWPWEW
+      FZAJUVMVLUWBAUVLUGUWMUWOUWPWEWFZVJAKUVPVLUWCAUVOUGUWNUWOUWPWEWFZWGAUWQUVD
+      UUQURAUEIJUWRUWSUWTWGVPVQVQWCAUVFUDUVDUJUIZUURURUIUVBAUDUVDUUQUDVLVCAWHUQ
+      ZAUULUUNAUEIUWRUWSWIZAUEJUWRUWTWIZVJAUEKUWRUXAWIZWGAUXBUVAUURURAUDUULUUNU
+      XCUXDUXEWGVPVQVQWJAUVCUVAUKULZUUSUJUIZUUTAUVAVLVCUURVLVCUVCUXHUMAUUMUUOAU
+      DUULUXCUXDWIZAUDUUNUXCUXEWIZVJAUDUUQUXCUXFWIUVAUURWKWLAUXGUUPUUSUJAUUMVLV
+      CUUOVLVCUXGUUPUMUXIUXJUUMUUOWKWLVPVQVQVRVQZAUUKUUJUGUNUIZUOAHUUJUGUNUXKVP
+      AUXLUGUUIUJUIZUKULZUDUEUFUJUIZUJUIZUKULZUOAUXNUXLAUUIVLVCUGWMVCZUXNUXLUMA
+      UDUUHUXCAUEUUGUWRAUFUGAUFUFVDVCAWNUQZVGZUWOUWPWEZWIZWIUXRAWOUQUUIUGWPWLVR
+      AUXMUXPUKAUXMUDUGUUHUJUIZUJUIUXPAUGUDUUHUWOUXCUYBWQAUYCUXOUDUJAUYCUEUGUUG
+      UJUIZUJUIUXOAUGUEUUGUWOUWRUYAWQAUYDUFUEUJAUFUGUXTUWOUWPWRWCVQWCVQWJUXQUOU
+      MAWSUQWBVQAHUOAHUOUMZHWTULZUOWTULZUMZAUYFUYGAUYFUOUYGAUYFUOUEUHUIZXAZUOAU
+      YFUEUYIUEUNUIZUJUIZUOVAUIZUYJAUYFUUHXBULZUYMAUYFUYNUDUUHXCULZUJUIURUIZWTU
+      LZUYNAHUYPWTAHUUJUYPUXKAUUHVLVCUUJUYPUMUYBUUHXDVFVQWJAUYNVDVCUYOVDVCUYQUY
+      NUMAUUHAUEUUGUEVDVCAXEUQAUFUGUXSUGVDVCAXFUQUWPXGXHZXIAUUHUYRXJUYNUYOXKWLV
+      QAUYNUEUUGXBULZUEUNUIZUJUIZUOVAUIZUYMAUUGVLVCUYNVUBUMUYAUUGXLVFAVUAUYLUOV
+      AAUYTUYKUEUJAUYSUYIUEUNUYSUYIUMZAUUGXCULUGXMULUEUHUIUMVUCXNXOUQVPWCVPVQVQ
+      AUYMUYIUOVAUIZUYJAUYLUYIUOVAAUYLUOUYIUJUIZUYIAUYLUEUYIUYIUJUIZUJUIZUEUYIU
+      JUIZUYIUJUIZVUEAUYKVUFUEUJAUYIAUYIUYIVDVCAXPUQZVGZXSWCAVUIVUGAUEUYIUYIUWR
+      VUKVUKXQVRAVUHUOUYIUJAUOUEAXRZUWRUEUTUPAXTUQWRVPWBAUYIVUKYAVQVPAVUDUOUYIV
+      AUIZXAZUYJAVUNVUDAUOUYIVULVUKYBVRAVUMUYIAVUMUYIUYIURUIZUYIVAUIZUYIAVUPVUM
+      AVUOUOUYIVAAUOVLVCVUOUOUMVULUOYCVFVPVRAUYIUYIVUKVUKYDVQYJVQVQVQAUYJUOAUYI
+      VUJYEZAUYJUTUOVUQAYFAYGAUTUYIYHYIZUYJUTYHYIVURAYKUQAUYIVUJYLYMUTUOYHYIAYN
+      UQYOYPYQUOUYGUMAUYGUOYRYSUQYTUUAUYEUYHUUBAHUOWTUUCUQUUDUUEUUF $.
+  $}
+
+  ${
+    cubeq1facd.s $e |- ( ph -> S e. CC ) $.
+    cubeq1facd.1 $e |- ( ph -> ( S ^ 3 ) = 1 ) $.
+    $( If ` ( S ^ 3 ) = 1 ` , then ` ( S - 1 ) ` times
+       ` ( ( ( S ^ 2 ) + S ) + 1 ) ` is zero.  (Deduction form.)  (Contributed
+       by JAG, 13-Oct-2026.) $)
+    cubeq1facd $p |- ( ph -> ( ( S - 1 ) x. ( ( ( S ^ 2 ) + S ) + 1 ) )
+        = 0 ) $=
+      ( c1 cmin co c2 cexp caddc cmul cc0 cubm1d oveq1d wceq 1m1e0 a1i 3eqtrd
+      c3 ) ABEFGBHIGBJGEJGKGBSIGZEFGEEFGZLABCMATEEFDNUALOAPQR $.
+  $}
+
+  ${
+    cubeq1absd.j $e |- ( ph -> J e. CC ) $.
+    cubeq1absd.1 $e |- ( ph -> ( J ^ 3 ) = 1 ) $.
+    $( A complex cube root of unity has absolute value ` 1 ` .  (Deduction
+       form.)  (Contributed by JAG, 13-Oct-2026.) $)
+    cubeq1absd $p |- ( ph -> ( abs ` J ) = 1 ) $=
+      ( cabs cfv c1 cmin co cc0 wceq cexp caddc recnd readdcld a1i eqtrd eqtr3d
+      cdiv c3 c2 cmul abscld 1cnd subcld resqcld sqge0d absge0d addge0d clt wbr
+      1red 0lt1 addgegt0d gt0ne0d divcan4d cn0 wcel 3nn0 fveq2d abs1 cubeq1facd
+      absexpd oveq1d div0d subeq0ad mpbid ) ABEFZGHIZJKVHGKAVIVHUALIZVHMIZGMIZU
+      BIZVLSIZVIJAVIVLAVHGAVHABCUCZNZAUDZUEAVLAVKGAVJVHAVHVOUFZVOOZAULZONZAVLAV
+      KGVSVTAVJVHVRVOAVHVOUGABCUHUIJGUJUKAUMPUNUOZUPAVNJVLSIJAVMJVLSAVHVPABTLIZ
+      EFZVHTLIGABTCTUQURAUSPVCAWDGEFZGAWCGEDUTWEGKAVAPQRVBVDAVLWAWBVEQRAVHGVPVQ
+      VFVG $.
+  $}
+
+  ${
+    cubeq1sumd.j $e |- ( ph -> J e. CC ) $.
+    cubeq1sumd.1 $e |- ( ph -> ( J ^ 3 ) = 1 ) $.
+    cubeq1sumd.2 $e |- ( ph -> J =/= 1 ) $.
+    $( A cube root of unity ` J ` other than ` 1 ` satisfies
+       ` ( ( ( J ^ 2 ) + J ) + 1 ) = 0 ` .  (Deduction form.)  (Contributed by
+       JAG, 13-Oct-2026.) $)
+    cubeq1sumd $p |- ( ph -> ( ( ( J ^ 2 ) + J ) + 1 ) = 0 ) $=
+      ( c1 cmin co c2 cexp caddc cmul cdiv cc0 sqcld addcld 1cnd subcld subne0d
+      divcan3d cubeq1facd oveq1d div0d eqtrd eqtr3d ) ABFGHZBIJHZBKHZFKHZLHZUFM
+      HZUINAUIUFAUHFAUGBABCOCPAQZPABFCULRZABFCULESZTAUKNUFMHNAUJNUFMABCDUAUBAUF
+      UMUNUCUDUE $.
+  $}
+
+  ${
+    moreqgd.u $e |- ( ph -> U e. CC ) $.
+    moreqgd.v $e |- ( ph -> V e. CC ) $.
+    moreqgd.w $e |- ( ph -> W e. CC ) $.
+    moreqgd.j $e |- ( ph -> J e. CC ) $.
+    moreqgd.1 $e |- ( ph -> ( J ^ 3 ) = 1 ) $.
+    moreqgd.2 $e |- ( ph -> ( ( ( J ^ 2 ) + J ) + 1 ) = 0 ) $.
+    moreqgd.3 $e |- ( ph -> ( ( U + ( J x. V ) ) + ( ( J ^ 2 ) x. W ) )
+        = 0 ) $.
+    $( If ` ( ( U + ( J x. V ) ) + ( ( J ^ 2 ) x. W ) ) = 0 ` , where ` J ` is
+       a cube root of unity and a root of ` ( ( ( J ^ 2 ) + J ) + 1 ) ` , then
+       the side ` ( V - W ) ` of the triangle with vertices ` U ` , ` V ` ,
+       ` W ` is ` J ` times its side ` ( U - V ) ` .  (Contributed by JAG,
+       13-Oct-2026.) $)
+    moreqgd $p |- ( ph -> ( V - W ) = ( J x. ( U - V ) ) ) $=
+      ( cmin co cmul wceq caddc mulcld cc0 eqtrd subdid oveq2d addsubassd sqcld
+      c2 cexp addcld addcomd morlemeqrot eqtr3d c1 1cnd adddird mullidd oveq12d
+      addassd oveq1d mul02d eqtr4d addcand mpbid pncan2d subcld subaddd mpbird
+      ) ADEMNCBDMNZONZPEVGQNZDPAVHECBONZCDONZMNZQNZDAVGVKEQACBDIFGUAUBAEVIQNZVJ
+      MNZVLDAEVIVJHACBIFRZACDIGRZUCAVNVJDQNZVJMNDAVMVQVJMACUEUFNZDONZVMQNZVSVQQ
+      NZPVMVQPAVTSWAAVMVSQNVTSAVMVSAEVIHVOUGZAVRDACIUDZGRZUHABCDEFGHIJLUIUJAVRC
+      QNZUKQNZDONZWASAWGVSVJQNZDQNZWAAWGWEDONZUKDONZQNWIAWEUKDAVRCWCIUGAULGUMAW
+      JWHWKDQAVRCDWCIGUMADGUNUOTAVSVJDWDVPGUPTAWGSDONSAWFSDOKUQADGURTUJUSAVSVMV
+      QWDWBAVJDVPGUGUTVAUQAVJDVPGVBTUJTADEVGGHACVFIABDFGVCRVDVE $.
+  $}
+
+  ${
+    moreqgi.u $e |- ( ph -> U e. CC ) $.
+    moreqgi.v $e |- ( ph -> V e. CC ) $.
+    moreqgi.w $e |- ( ph -> W e. CC ) $.
+    moreqgi.j $e |- ( ph -> J e. CC ) $.
+    moreqgi.1 $e |- ( ph -> ( J ^ 3 ) = 1 ) $.
+    moreqgi.2 $e |- ( ph -> J =/= 1 ) $.
+    moreqgi.3 $e |- ( ph -> ( ( U + ( J x. V ) ) + ( ( J ^ 2 ) x. W ) )
+        = 0 ) $.
+    $( Three complex numbers ` U ` , ` V ` , ` W ` with
+       ` ( ( U + ( J x. V ) ) + ( ( J ^ 2 ) x. W ) ) = 0 ` , for a cube root of
+       unity ` J ` other than ` 1 ` , form an equilateral triangle: all three
+       sides have the length of ` ( U - V ) ` .  (Contributed by JAG,
+       13-Oct-2026.) $)
+    moreqgi $p |- ( ph
+        -> ( ( abs ` ( W - U ) ) = ( abs ` ( U - V ) ) /\ ( abs ` ( V - W ) )
+        = ( abs ` ( U - V ) ) ) ) $=
+      ( cmin co cabs cfv wceq c1 cmul moreqgd cubeq1sumd fveq2d subcld oveq1d
+      morlemeqrot absmuld cubeq1absd 3eqtrd abscld recnd mullidd eqtrd eqcomd
+      jca ) AEBMNZOPZBDMNZOPZQDEMNZOPZURQAURUPAURRUPSNZUPAURCUOSNZOPCOPZUPSNVAA
+      UQVBOAECBDHFGIJACIJKUAZABCDEFGHIJLUETUBACUOIAEBHFUCZUFAVCRUPSACIJUGZUDUHA
+      UPAUPAUOVEUIUJUKULUMAUTRURSNZURAUTCUQSNZOPVCURSNVGAUSVHOABCDEFGHIJVDLTUBA
+      CUQIABDFGUCZUFAVCRURSVFUDUHAURAURAUQVIUIUJUKULUN $.
+  $}
+
   ${
     morlemeqd.u $e |- ( ph -> U e. CC ) $.
     morlemeqd.v $e |- ( ph -> V e. CC ) $.
@@ -715417,6 +715627,89 @@ $)
 
 $( (End of Stefan Allan's mathbox.) $)
 $( End $[ set-mbox-sa.mm $] $)
+
+
+$( Begin $[ set-mbox-ggt.mm $] $)
+$( Skip $[ set-main.mm $] $)
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Mathbox for GinoGiotto
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  Auxiliary inferences for the propositional tactics in mm-tactics.
+$)
+
+${
+  split.1 $e |- ph $.
+  split.2 $e |- -. ps $.
+  $( Negate an implication from a true antecedent and false consequent.
+     (Contributed by GinoGiotto, 5-Jan-2025.) $)
+  split $p |- -. ( ph -> ps ) $=
+    ( wn wi jcn mp2 ) ABEABFECDABGH $.
+$}
+
+${
+  notnotdd.1 $e |- ( ph -> ( ( ps /\ ch ) -> th ) ) $.
+  $( Insert a double negation in a conjunction.
+     (Contributed by GinoGiotto, 5-Jan-2025.) $)
+  notnotdd $p |- ( ph -> ( ( ps /\ -. -. ch ) -> th ) ) $=
+    ( wn notnotr sylan2i ) CFFABCDCGEH $.
+$}
+
+${
+  hsplit.1 $e |- ( ph -> ( ( ps /\ -. ch ) -> ta ) ) $.
+  hsplit.2 $e |- ( ph -> ( ( ps /\ th ) -> ta ) ) $.
+  $( Split a conditional antecedent into two cases.
+     (Contributed by GinoGiotto, 5-Jan-2025.) $)
+  hsplit $p |- ( ph -> ( ( ps /\ ( ch -> th ) ) -> ta ) ) $=
+    ( wi wn ancomsd expdcom ja com13 impd ) ABCDHZEOBAECDBAEHHACIZBEABPEFJKADBE
+    ABDEGJKLMN $.
+$}
+
+${
+  hypneg.1 $e |- ( ph -> ( ( ( ps /\ ch ) /\ -. th ) -> ta ) ) $.
+  $( Use the negation of an implication in a conjunction.
+     (Contributed by GinoGiotto, 5-Jan-2025.) $)
+  hypneg $p |- ( ph -> ( ( ps /\ -. ( ch -> th ) ) -> ta ) ) $=
+    ( wi wn simplim conax1 wa expdcom ex com3l sylc com13 impd ) ABCDGHZERBAERC
+    DHZBAEGZGCDICDJBCSTBCSTGABCKSEFLMNOPQ $.
+$}
+
+${
+  notnotrdd.1 $e |- ( ph -> ( ps -> ch ) ) $.
+  $( Insert a double negation in the inner antecedent.
+     (Contributed by GinoGiotto, 5-Jan-2025.) $)
+  notnotrdd $p |- ( ph -> ( -. -. ps -> ch ) ) $=
+    ( wn notnotr syl5 ) BEEBACBFDG $.
+$}
+
+${
+  impneg.1 $e |- ( ph -> ( -. ps -> ch ) ) $.
+  $( Infer a consequence of a negated implication.
+     (Contributed by GinoGiotto, 5-Jan-2025.) $)
+  impneg $p |- ( -. ( ph -> ps ) -> ch ) $=
+    ( wi wn simplim conax1 sylc ) ABEFABFCABGABHDI $.
+$}
+
+${
+  impnegd.1 $e |- ( ph -> ( ps -> ( -. ch -> th ) ) ) $.
+  $( Deduction form of ~ impneg .
+     (Contributed by GinoGiotto, 5-Jan-2025.) $)
+  impnegd $p |- ( ph -> ( -. ( ps -> ch ) -> th ) ) $=
+    ( wn wi pm2.21 pm2.24d conax1 imim1i ja syl ) ABCFZDGZGBCGZFZDGZEBORBFPDBCH
+    IQNDBCJKLM $.
+$}
+
+${
+  expd1.1 $e |- ( ph -> ( -. ( ps -> -. ch ) -> th ) ) $.
+  $( Export a negated implication as two antecedents.
+     (Contributed by GinoGiotto, 5-Jan-2025.) $)
+  expd1 $p |- ( ph -> ( ps -> ( ch -> th ) ) ) $=
+    ( wn wi pm3.2im syl9r ) BCBCFGFADBCHEI $.
+$}
+
+$( (End of GinoGiotto's mathbox.) $)
+$( End $[ set-mbox-ggt.mm $] $)
 
 
 $( Begin $[ set-mbox-pp.mm $] $)
@@ -788473,6 +788766,43 @@ $)
   $}
 
 
+  ${
+    $d ph y $.  $d ps x $.  $d M x y $.
+    uzindstr.1 $e |- ( x = y -> ( ph <-> ps ) ) $.
+    uzindstr.2 $e |- ( x e. ( ZZ>= ` M ) ->
+      ( A. y e. ( ZZ>= ` M ) ( y < x -> ps ) -> ph ) ) $.
+    $( Strong Mathematical Induction for an upper set of integers (inference
+       schema).  (Contributed by BTernaryTau, 21-Nov-2023.) $)
+    uzindstr $p |- ( x e. ( ZZ>= ` M ) -> ph ) $=
+      ( cuz cfv wral wn wrex cv clt wbr wi wa wcel pm3.24 wb notnotb imbi2i a1i
+      ralbidva sylbird anim2d ancom imbitrdi mtoi nrex wss ssid notbid uzwo4
+      mpan
+      nfv weq mto dfral2 mpbir rspec ) ACEHIZACVBJAKZCVBLZKVDVCDMZCMZNOZBKZKZPZ
+      DVBJZQZCVBLZVLCVBVFVBRZVLAVCQZASVNVLVCAQVOVNVKAVCVNVKVGBPZDVBJAVNVPVJDVBV
+      PVJTVNVEVBRQBVIVGBUAUBUCUDGUEUFVCAUGUHUIUJVBVBUKVDVMVBULVCVHVBCDEVHCUPCDU
+      QABFUMUNUOURACVBUSUTVA $.
+  $}
+
+  ${
+    $d ph y $.  $d ps x $.  $d th x $.  $d N x $.  $d M x y $.
+    uzindstr2.1 $e |- ( x = M -> ( ph <-> ch ) ) $.
+    uzindstr2.2 $e |- ( x = y -> ( ph <-> ps ) ) $.
+    uzindstr2.3 $e |- ( x = N -> ( ph <-> th ) ) $.
+    uzindstr2.4 $e |- ( M e. ZZ -> ch ) $.
+    uzindstr2.5 $e |- ( x e. ( ZZ>= ` ( M + 1 ) ) ->
+          ( A. y e. ( ZZ>= ` M ) ( y < x -> ps ) -> ph ) ) $.
+    $( Strong Mathematical Induction for an upper set of integers (inference
+       schema).  The first three hypotheses give us the substitution instances
+       we need; the last two are the basis and the induction step.
+       (Contributed by BTernaryTau, 21-Nov-2023.) $)
+    uzindstr2 $p |- ( N e. ( ZZ>= ` M ) -> th ) $=
+      ( cuz cfv cv wcel wceq c1 wi caddc co wo cz clt wral uzp1 eluzel2
+      imbitrrid
+      wbr a1dd a1d jaoi sylc uzindstr vtoclga ) ADEHGNOZKABEFGJEPZUQQURGRZURGSU
+      AUBNOQZUCGUDQZFPURUEUJBTFUQUFZATZGURUGGURUHUSVAVCTUTUSVAAVBVAAUSCLIUIUKUT
+      VCVAMULUMUNUOUP $.
+  $}
+
 $( (End of BTernaryTau's mathbox.) $)
 $( End $[ set-mbox-bt.mm $] $)
 
@@ -808148,6 +808478,397 @@ $)
     ( ( A +no B ) .no C ) = ( ( A .no C ) +no ( B .no C ) ) ) $=
       ( cnadd co cnmul nadddid naddcld nmulcomd oveq12d 3eqtr4d ) ADBCHIZJIDBJI
       ZDCJIZHIPDJIBDJIZCDJIZHIADBCGEFKAPDABCEFLGMASQTRHABDEGMACDFGMNO $.
+  $}
+
+  $( Ordered triple membership in a triple cross product.  (Contributed by
+     Scott Fenton, 21-Aug-2024.) $)
+  ot2elxp $p |- ( <. <. A , B >. , C >. e. ( ( D X. E ) X. F ) <->
+  ( A e. D /\ B e. E /\ C e. F ) ) $=
+    ( cop cxp wcel wa w3a opelxp anbi1i df-3an 3bitr4i ) ABGZDEHZIZCFIZJADIZBEI
+    ZJZSJPCGQFHITUASKRUBSABDELMPCQFLTUASNO $.
+
+  ${
+    ot21st.1 $e |- A e. _V $.
+    ot21st.2 $e |- B e. _V $.
+    ot21st.3 $e |- C e. _V $.
+    $( Extract the first member of an ordered triple.  Deduction version.
+       (Contributed by Scott Fenton, 21-Aug-2024.) $)
+    ot21std $p |- ( X = <. <. A , B >. , C >. -> ( 1st ` ( 1st ` X ) ) = A ) $=
+      ( cop wceq c1st cfv opex op1std fveq2d op1st eqtrdi ) DABHZCHIZDJKZJKQJKA
+      RSQJQCDABLGMNABEFOP $.
+
+    $( Extract the second member of an ordered triple.  Deduction version.
+       (Contributed by Scott Fenton, 21-Aug-2024.) $)
+    ot22ndd $p |- ( X = <. <. A , B >. , C >. -> ( 2nd ` ( 1st ` X ) ) = B ) $=
+      ( cop wceq c1st cfv c2nd opex op1std fveq2d op2nd eqtrdi ) DABHZCHIZDJKZL
+      KRLKBSTRLRCDABMGNOABEFPQ $.
+  $}
+
+  ${
+    $d A x y z p $.  $d B x y z p $.  $d C x y z p $.  $d D x y z p $.
+    $( Membership in a triple cross product.  (Contributed by Scott Fenton,
+       21-Aug-2024.) $)
+    elxpxp $p |- ( A e. ( ( B X. C ) X. D ) <->
+     E. x e. B E. y e. C E. z e. D A = <. <. x , y >. , z >. ) $=
+      ( vp cxp wcel cv cop wceq wrex elxp2 opeq1 eqeq2d rexbidv rexxp bitri ) D
+      EFIZGIJDHKZCKZLZMZCGNZHUANDAKBKLZUCLZMZCGNZBFNAENHCDUAGOUFUJHABEFUBUGMZUE
+      UICGUKUDUHDUBUGUCPQRST $.
+  $}
+
+  ${
+    $d A x y z $.  $d B x y z $.  $d C x y z $.  $d D x y z $.
+    $( Version of ~ elrel for triple cross products.  (Contributed by Scott
+       Fenton, 21-Aug-2024.) $)
+    elxpxpss $p |- ( ( R C_ ( ( B X. C ) X. D ) /\ A e. R ) ->
+     E. x E. y E. z A = <. <. x , y >. , z >. ) $=
+      ( cxp wss wcel wa cv cop wceq wex wrex rexex reximi syl ssel2 elxpxp
+      sylbi ) HEFIGIZJDHKLDUDKZDAMBMNCMNOZCPZBPZAPZHUDDUAUEUFCGQZBFQZAEQZUIABCD
+      EFGUBULUHAEQUIUKUHAEUKUGBFQUHUJUGBFUFCGRSUGBFRTSUHAERTUCT $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Transitive closure under a relationship
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c TrPred $.
+  $( Define the transitive predecessor class as a class. $)
+  ctrpred $a class TrPred ( R , A , X ) $.
+
+  ${
+    $d R a y $.  $d A a y $.  $d X a y $.
+    $( Define the transitive predecessors of a class ` X ` under a relationship
+       ` R ` and a class ` A ` .  This class can be thought of as the
+       "smallest" class containing all elements of ` A ` that are linked to
+       ` X ` by a chain of ` R ` relationships (see ~ trpredtr and
+       ~ trpredmintr ).  Definition based off of Lemma 4.2 of Don Monk's notes
+       for Advanced Set Theory, which can be found at
+       ~ http://euclid.colorado.edu/~~monkd/settheory (check The Internet
+       Archive for it now as Prof.  Monk appears to have rewritten his
+       website).  (Contributed by Scott Fenton, 2-Feb-2011.) $)
+    df-trpred $a |- TrPred ( R , A , X ) =
+                        U. ran ( rec ( ( a e. _V |->
+                                         U_ y e. a Pred ( R , A , y ) ) ,
+                                       Pred ( R , A , X ) ) |` _om ) $.
+  $}
+
+  ${
+    $d R a i y $.  $d A a i y $.  $d X a i y $.
+    $( A definition of the transitive predecessors of a class in terms of
+       indexed union.  (Contributed by Scott Fenton, 28-Apr-2012.) $)
+    dftrpred2 $p |- TrPred ( R , A , X ) =
+        U_ i e. _om ( ( rec ( ( a e. _V |-> U_ y e. a Pred ( R , A , y ) ) ,
+                             Pred ( R , A , X ) ) |` _om ) ` i ) $=
+      ( ctrpred cvv cv cpred ciun cmpt crdg com cres crn cuni cfv df-trpred wfn
+      wceq frfnom fniunfv ax-mp eqtr4i ) BCEGFHAFIBCAIJKLZBCEJZMNOZPQZDNDIUHRKZ
+      ABCEFSUHNTUJUIUAUGUFUBDNUHUCUDUE $.
+  $}
+
+  ${
+    $d R a y $.  $d S a y $.  $d A a y $.  $d B a y $.  $d X a y $.
+    $d Y a y $.
+
+    $( Equality theorem for transitive predecessors.  (Contributed by Scott
+       Fenton, 2-Feb-2011.) $)
+    trpredeq1 $p |- ( R = S -> TrPred ( R , A , X ) = TrPred ( S , A , X ) ) $=
+      ( va vy wceq cvv cpred ciun cmpt crdg com cres crn cuni ctrpred df-trpred
+      cv predeq1 iuneq2d mpteq2dv rdgeq12 syl2anc reseq1d rneqd unieqd 3eqtr4g
+      ) BCGZEHFESZABFSZIZJZKZABDIZLZMNZOZPEHFUJACUKIZJZKZACDIZLZMNZOZPABDQACDQU
+      IURVEUIUQVDUIUPVCMUIUNVAGUOVBGUPVCGUIEHUMUTUIFUJULUSABCUKTUAUBABCDTUOVBUN
+      VAUCUDUEUFUGFABDERFACDERUH $.
+
+    $( Equality theorem for transitive predecessors.  (Contributed by Scott
+       Fenton, 2-Feb-2011.) $)
+    trpredeq2 $p |- ( A = B -> TrPred ( R , A , X ) = TrPred ( R , B , X ) ) $=
+      ( va vy wceq cvv cpred ciun cmpt crdg com cres crn cuni ctrpred df-trpred
+      cv predeq2 iuneq2d mpteq2dv rdgeq12 reseq1d syl2anc rneqd unieqd 3eqtr4g
+      wa ) ABGZEHFESZACFSZIZJZKZACDIZLZMNZOZPEHFUKBCULIZJZKZBCDIZLZMNZOZPACDQBC
+      DQUJUSVFUJURVEUJUOVBGZUPVCGZURVEGUJEHUNVAUJFUKUMUTABCULTUAUBABCDTVGVHUIUQ
+      VDMUPVCUOVBUCUDUEUFUGFACDERFBCDERUH $.
+
+    $( Equality theorem for transitive predecessors.  (Contributed by Scott
+       Fenton, 2-Feb-2011.) $)
+    trpredeq3 $p |- ( X = Y -> TrPred ( R , A , X ) = TrPred ( R , A , Y ) ) $=
+      ( va vy wceq cvv cpred ciun cmpt crdg com cres crn cuni ctrpred df-trpred
+      cv predeq3 rdgeq2 syl reseq1d rneqd unieqd 3eqtr4g ) CDGZEHFESABFSIJKZABC
+      IZLZMNZOZPUHABDIZLZMNZOZPABCQABDQUGULUPUGUKUOUGUJUNMUGUIUMGUJUNGABCDTUIUM
+      UHUAUBUCUDUEFABCERFABDERUF $.
+  $}
+
+  ${
+    trpredeq1d.1 $e |- ( ph -> R = S ) $.
+    $( Equality deduction for transitive predecessors.  (Contributed by Scott
+       Fenton, 2-Feb-2011.) $)
+    trpredeq1d $p |- ( ph -> TrPred ( R , A , X ) = TrPred ( S , A , X ) ) $=
+      ( wceq ctrpred trpredeq1 syl ) ACDGBCEHBDEHGFBCDEIJ $.
+  $}
+
+  ${
+    trpredeq2d.1 $e |- ( ph -> A = B ) $.
+    $( Equality deduction for transitive predecessors.  (Contributed by Scott
+       Fenton, 2-Feb-2011.) $)
+    trpredeq2d $p |- ( ph -> TrPred ( R , A , X ) = TrPred ( R , B , X ) ) $=
+      ( wceq ctrpred trpredeq2 syl ) ABCGBDEHCDEHGFBCDEIJ $.
+  $}
+
+  ${
+    trpredeq3d.1 $e |- ( ph -> X = Y ) $.
+    $( Equality deduction for transitive predecessors.  (Contributed by Scott
+       Fenton, 2-Feb-2011.) $)
+    trpredeq3d $p |- ( ph -> TrPred ( R , A , X ) = TrPred ( R , A , Y ) ) $=
+      ( wceq ctrpred trpredeq3 syl ) ADEGBCDHBCEHGFBCDEIJ $.
+  $}
+
+  ${
+    $d R a y i $.  $d A a y i $.  $d X a y i $.  $d Y a y i $.
+    $( A class is a transitive predecessor iff it is in some value of the
+       underlying function.  This theorem is not really meant to be used
+       directly: instead refer to ~ trpredpred and ~ trpredmintr .
+       (Contributed by Scott Fenton, 28-Apr-2012.) $)
+    eltrpred $p |- ( Y e. TrPred ( R , A , X ) <->
+                    E. i e. _om Y e. ( ( rec ( ( a e. _V |->
+     U_ y e. a Pred ( R , A , y ) ) , Pred ( R , A , X ) ) |` _om ) ` i ) ) $=
+      ( ctrpred wcel com cv cvv cpred ciun cmpt crdg cres cfv wrex dftrpred2
+      eleq2i eliun bitri ) FBCEHZIFDJDKGLAGKBCAKMNOBCEMPJQRZNZIFUEIDJSUDUFFABCD
+      EGTUADFJUEUBUC $.
+  $}
+
+  ${
+    $d A a e j $.  $d A a e y $.  $d B j $.  $d i j $.  $d j y $.
+    $d R a e j $.  $d R y $.  $d X a e j $.
+    $( Technical lemma for transitive predecessors properties.  All values of
+       the transitive predecessors' underlying function are subsets of the base
+       set.  (Contributed by Scott Fenton, 28-Apr-2012.) $)
+    trpredlem1 $p |- ( Pred ( R , A , X ) e. B ->
+                      ( ( rec ( ( a e. _V |-> U_ y e. a Pred ( R , A , y ) ) ,
+                                Pred ( R , A , X ) ) |` _om ) ` i ) C_ A ) $=
+      ( vj ve cv com wcel cpred cvv cfv wss c0 wceq eqsstrdi nfcv nn0suc predss
+      ciun cmpt crdg cres wi csuc wrex wo fr0g fveq2 sseq1d imbitrrid nfrdg
+      nfres wa nfmpt1 nffv predeq3 cbviunv mpteq2i rdgeq1 reseq1 mp2b iuneq1
+      frsucmpt nfiun iunss a1i mprgbir wn frsucmptn adantl pm2.61dan adantr wb
+      rexlimiva 0ss mpbird a1d jaoi syl nfvres pm2.61i )
+      EJZKLZBDFMZCLZWFGNAGJZBDAJZMZUCZ
+      UDZWHUEZKUFZOZBPZUGZWGWFQRZWFHJZUHZRZHKUIZUJWSHWFUAWTWSXDWIWRWTQWPOZBPWIX
+      EWHBWHCWNUKBDFUBSWTWQXEBWFQWPULUMUNXDWRWIXCWRHKXAKLZXCUQWRXBWPOZBPZXFXHXC
+      XFIXAWPOZBDIJZMZUCZNLZXHXFXMUQXGXLBGWHXAIWJXKUCZXLWPNGWHTZGXATZIGXIXKGXAW
+      PGWOKGWHWNGNWMURXOUOGKTUPXPUSGXKTVHZWNGNXNUDZRWOXRWHUEZRWPXSKUFRGNWMXNAIW
+      JWLXKBDWKXJUTVAVBWHWNXRVCWOXSKVDVEZIWJXIXKVFZVGXLBPXKBPZIXIIXIXKBVIYBXJXI
+      LBDXJUBVJVKSXFXMVLZUQXGQBYCXGQRXFGWHXAXNXLWPXOXPXQXTYAVMVNBVSZSVOVPXCWRXH
+      VQXFXCWQXGBWFXBWPULUMVNVTVRWAWBWCWGVLZWRWIYEWQQBWFKWOWDYDSWAWE $.
+  $}
+
+  ${
+    $d R a y z $.  $d A a y z $.  $d X a y z $.
+    $( Assuming it exists, the predecessor class is a subset of the transitive
+       predecessors.  (Contributed by Scott Fenton, 18-Feb-2011.) $)
+    trpredpred $p |- ( Pred ( R , A , X ) e. B
+         -> Pred ( R , A , X ) C_ TrPred ( R , A , X ) ) $=
+      ( va vy vz cpred wcel cvv cv ciun cmpt crdg com cres crn wbr c0 syl mp2an
+      cuni ctrpred wss wex cfv wceq fr0g wfn wb frfnom peano1 fnbrfvb sylib 0ex
+      breq1 spcev elrng mpbird elssuni df-trpred sseqtrrdi ) ACDHZBIZVCEJFEKACF
+      KHLMZVCNOPZQZUBZACDUCVDVCVGIZVCVHUDVDVIGKZVCVFRZGUEZVDSVCVFRZVLVDSVFUFVCU
+      GZVMVCBVEUHVFOUISOIVNVMUJVCVEUKULOSVCVFUMUAUNVKVMGSUOVJSVCVFUPUQTGVCVFBUR
+      USVCVGUTTFACDEVAVB $.
+  $}
+
+  ${
+    $d R a i y $.  $d A a i y $.  $d B i $.  $d X a i y $.
+    $( The transitive predecessors form a subset of the base class.
+       (Contributed by Scott Fenton, 20-Feb-2011.) $)
+    trpredss $p |- ( Pred ( R , A , X ) e. B -> TrPred ( R , A , X ) C_ A ) $=
+      ( vi va vy cpred wcel ctrpred com cv cvv ciun cmpt crdg cfv dftrpred2 wss
+      cres wral trpredlem1 ralrimivw iunss sylibr eqsstrid ) ACDHZBIZACDJEKELFM
+      GFLACGLHNOUGPKTQZNZAGACEDFRUHUIASZEKUAUJASUHUKEKGABCEDFUBUCEKUIAUDUEUF $.
+  $}
+
+  ${
+    $d A a f i j t y $.  $d R a f i j t y $.  $d X a f i j t y $.
+    $d Y a f i j t y $.
+    $( The transitive predecessors are transitive in ` R ` and ` A `
+       (Contributed by Scott Fenton, 20-Feb-2011.)  (Revised by Mario Carneiro,
+       26-Jun-2015.) $)
+    trpredtr $p |- ( ( X e. A /\ R Se A ) -> ( Y e. TrPred ( R , A , X )
+        -> Pred ( R , A , Y ) C_ TrPred ( R , A , X ) ) ) $=
+      ( vi va vy vt vf vj wcel cv cvv cpred ciun com wa wss syl wceq cfv simplr
+      ctrpred cmpt crdg cres wrex wse eltrpred csuc peano2 simpr predeq3 sseq2d
+      ssid rspcev ssiun sylancl wral setlikespec trpredlem1 sseld expcom adantl
+      fvex wi syld ralrimiv ad2antrr iunexg sylancr nfcv cbviunv iuneq1 cbvmptv
+      eqtrid rdgeq1 reseq1 frsucmpt syl2anc sseqtrrd fveq2 dftrpred2 rexlimdva2
+      mp2b sseqtrrdi biimtrid )
+      DABCUCZKDELZFMGFLZABGLZNZOZUDZABCNZUEZPUFZUAZKZEP
+      UGCAKZABUHZQZABDNZWHRZGABECDFUIXBWSXDEPXBWIPKZQZWSQZWIUJZPKZXCXHWQUAZRZXD
+      XGXEXIXBXEWSUBZWIUKSXGXCHWRABHLZNZOZXJXGWSXCXCRZXCXORZXFWSULXCUOWSXPQXCXN
+      RZHWRUGXQXRXPHDWRXMDTXNXCXCABXMDUMUNUPHWRXNXCUQSURXGXEXOMKZXJXOTXLXGWRMKX
+      NMKZHWRUSZXSWIWQVEXBYAXEWSXBXTHWRXBXMWRKXMAKZXTXBWRAXMXBWOMKWRARABCUTGAMB
+      ECFVASVBXAYBXTVFWTYBXAXTABXMUTVCVDVGVHVIHWRXNMMVJVKIWOWIHILZXNOZXOWQMIWOV
+      LIWIVLIXOVLWNIMYDUDZTWPYEWOUEZTWQYFPUFTFIMWMYDWJYCTWMHWJXNOYDGHWJWLXNABWK
+      XMUMVMHWJYCXNVNVPVOWOWNYEVQWPYFPVRWEHYCWRXNVNVSVTWAXIXKQZXCJPJLZWQUAZOZWH
+      YGXCYIRZJPUGXCYJRYKXKJXHPYHXHTYIXJXCYHXHWQWBUNUPJPYIXCUQSGABJCFWCWFVTWDWG
+      $.
+  $}
+
+  ${
+    $d A y a c d i j k $.  $d B y i j k $.  $d R y a c d i j k $.
+    $d X y a c i j k $.
+    $( The transitive predecessors form the smallest class transitive in ` R `
+       and ` A ` .  That is, if ` B ` is another ` R ` , ` A ` transitive class
+       containing ` Pred ( R , A , X ) ` , then ` TrPred ( R , A , X ) C_ B `
+       (Contributed by Scott Fenton, 25-Apr-2012.)  (Revised by Mario Carneiro,
+       26-Jun-2015.) $)
+    trpredmintr $p |- ( ( ( X e. A /\ R Se A ) /\
+                         ( A. y e. B Pred ( R , A , y ) C_ B /\
+                           Pred ( R , A , X ) C_ B ) ) ->
+                       TrPred ( R , A , X ) C_ B ) $=
+      ( vi va vc vd wcel wa cv wss wral com cvv ciun cfv wi wceq vj wse ctrpred
+      vk cpred cmpt crdg cres dftrpred2 c0 csuc fveq2 sseq1d imbi2d setlikespec
+      fr0g syl adantr simprr eqsstrd fvex trpredlem1 sseld expcom syld ralrimiv
+      adantl ad2antrr iunexg sylancr nfcv predeq3 cbviunv iuneq1 eqtrid cbvmptv
+      eqid rdgeq1 reseq1 mp2b fveq1i eqeq2i sylbi frsucmpt sylan2 sseq1i anbi2i
+      nfv nfra1 nfan ssel rsp ad2antrl sylan9r ralrimi sylan2b iunss sylibr a2d
+      exp32 finds com12 eqsstrid ) EBJZBDUBZKZBDALZUEZCMZACNZBDEUEZCMZKZKZBDEUC
+      FOFLZGPAGLZXHQZUFZXKUGZOUHZRZQZCABDFEGUIXNYACMZFONYBCMXNYCFOXOOJXNYCXNUAL
+      ZXTRZCMZSXNUJXTRZCMZSXNUDLZXTRZCMZSXNYIUKZXTRZCMZSXNYCSUAUDXOYDUJTZYFYHXN
+      YOYEYGCYDUJXTULUMUNYDYITZYFYKXNYPYEYJCYDYIXTULUMUNYDYLTZYFYNXNYQYEYMCYDYL
+      XTULUMUNYDXOTZYFYCXNYRYEYACYDXOXTULUMUNXNYGXKCXFYGXKTZXMXFXKPJZYSBDEUOZXK
+      PXRUPUQURXFXJXLUSUTYIOJZXNYKYNUUBXNYKYNUUBXNYKKZKZYMAYIHPIHLZBDILZUEZQZUF
+      ZXKUGZOUHZRZXHQZCUUCUUBUUMPJZYMUUMTUUCUULPJXHPJZAUULNZUUNYIUUKVAXFUUPXMYK
+      XFUUOAUULXFXGUULJZXGBJZUUOXFUULBXGXFYTUULBMUUAIBPDUDEHVBUQVCXEUURUUOSXDUU
+      RXEUUOBDXGUOVDVGVEVFVHAUULXHPPVIVJGXKYIXQUUMXTPGXKVKGYIVKGUUMVKXTVQXPYJTX
+      PUULTXQUUMTYJUULXPYIXTUUKXRUUITXSUUJTXTUUKTGHPXQUUHXPUUETXQIXPUUGQUUHAIXP
+      XHUUGBDXGUUFVLVMIXPUUEUUGVNVOVPXKXRUUIVRXSUUJOVSVTWAZWBAXPUULXHVNWCWDWEUU
+      DXIAUULNZUUMCMUUCUUBXNUULCMZKZUUTYKUVAXNYJUULCUUSWFWGUVBUUTUUBUVBXIAUULXN
+      UVAAXFXMAXFAWHXJXLAXIACWIXLAWHWJWJUVAAWHWJUVAUUQXGCJZXNXIUULCXGWKXJUVCXIS
+      XFXLXIACWLWMWNWOVGWPAUULXHCWQWRUTWTWSXAXBVFFOYACWQWRXC $.
+  $}
+
+  ${
+    $d A y $.  $d R y $.  $d X y $.  $d Y y $.
+    $( Given a transitive predecessor ` Y ` of ` X ` , the transitive
+       predecessors of ` Y ` are a subset of the transitive predecessors of
+       ` X ` .  (Contributed by Scott Fenton, 25-Apr-2012.)  (Revised by Mario
+       Carneiro, 26-Jun-2015.) $)
+    trpredelss $p |- ( ( X e. A /\ R Se A ) ->
+                      ( Y e. TrPred ( R , A , X ) ->
+                        TrPred ( R , A , Y ) C_ TrPred ( R , A , X ) ) ) $=
+      ( vy wcel wse wa ctrpred wss cv cpred cvv setlikespec trpredss syl sselda
+      wral simplr trpredtr ralrimiv adantr imp trpredmintr syl22anc ex ) CAFZAB
+      GZHZDABCIZFZABDIUJJZUIUKHDAFUHABEKZLUJJZEUJRZABDLUJJZULUIUJADUIABCLMFUJAJ
+      ABCNAMBCOPQUGUHUKSUIUOUKUIUNEUJABCUMTUAUBUIUKUPABCDTUCEAUJBDUDUEUF $.
+  $}
+
+  ${
+    $d A y z $.  $d R y z $.  $d X y z $.
+    $( The transitive predecessors of ` X ` are equal to the predecessors of
+       ` X ` together with their transitive predecessors.  (Contributed by
+       Scott Fenton, 26-Apr-2012.)  (Revised by Mario Carneiro,
+       26-Jun-2015.) $)
+    dftrpred3g $p |- ( ( X e. A /\ R Se A ) ->
+                    TrPred ( R , A , X ) =
+                    ( Pred ( R , A , X ) u.
+                      U_ y e. Pred ( R , A , X ) TrPred ( R , A , y ) ) ) $=
+      ( vz wcel wa ctrpred cpred wss wral predel cvv setlikespec trpredpred syl
+      cv wi expcom syl6 wse ciun cun wo elun adantl syl5 ancld trpredeq3 sseq2d
+      wrex rspcev ssiun eliun ancoms adantll trpredss sseld ad2antlr syld simpr
+      weq imp simplr trpredelss syl2anc sstrd exp31 reximdvai biimtrid jaod
+      ssun4 ralrimiv ssun1 jctir trpredmintr mpdan iunss sylibr unssd eqssd )
+      DBFZBCU
+      AZGZBCDHZBCDIZAWFBCAQZHZUBZUCZWDBCEQZIZWJJZEWJKZWFWJJZGWEWJJWDWNWOWDWMEWJ
+      WKWJFWKWFFZWKWIFZUDZWDWMWKWFWIUEWDWRWLWIJZWMWDWPWSWQWDWPWPWLBCWKHZJZGZWSW
+      DWPXAWPWKBFZWDXABCDWKLWCXCXARWBXCWCXAXCWCGWLMFZXABCWKNZBMCWKOZPSUFUGUHXBW
+      LWHJZAWFUKZWSXGXAAWKWFAEVBWHWTWLBCWGWKUIUJULAWFWHWLUMZPTWQWKWHFZAWFUKZWDW
+      SAWKWFWHUNWDXKXHWSWDXJXGAWFWGWFFZWGBFZWDXJXGRBCDWGLWDXMXJXGWDXMGZXJGZWLWT
+      WHXOXDXAXNXJXDXNXJXCXDXNWHBWKXNBCWGIMFZWHBJWCXMXPWBXMWCXPBCWGNUOUPBMCWGUQ
+      PURWCXCXDRWBXMXCWCXDXESUSUTVCXFPXNXJWTWHJZXNXMWCXJXQRWDXMVAWBWCXMVDBCWGWK
+      VEVFVCVGVHUGVIXITVJVKWLWIWFVLTVJVMWFWIVNVOEBWJCDVPVQWDWFWIWEWDWFMFWFWEJBC
+      DNBMCDOPZWDWHWEJZAWFKWIWEJWDXSAWFWDXLWGWEFXSWDWFWEWGXRURBCDWGVEUTVMAWFWHW
+      EVRVSVTWA $.
+  $}
+
+  ${
+    $d A y $.  $d R y $.  $d X y $.
+    $( Another recursive expression for the transitive predecessors.
+       (Contributed by Scott Fenton, 27-Apr-2012.)  (Revised by Mario Carneiro,
+       26-Jun-2015.) $)
+    dftrpred4g $p |- ( ( X e. A /\ R Se A ) ->
+        TrPred ( R , A , X ) =
+        U_ y e. Pred ( R , A , X ) ( { y } u. TrPred ( R , A , y ) ) ) $=
+      ( wcel wse wa ctrpred cpred cv ciun cun csn dftrpred3g iunun iunid uneq1i
+      eqtri eqtr4di ) DBEBCFGBCDHBCDIZATBCAJZHZKZLZATUAMZUBLKZABCDNUFATUEKZUCLU
+      DATUEUBOUGTUCATPQRS $.
+  $}
+
+  ${
+    $d A y $.  $d R y $.  $d X y $.
+    $( If ` R ` partially orders ` A ` , then the transitive predecessors are
+       the same as the immediate predecessors .  (Contributed by Scott Fenton,
+       28-Apr-2012.)  (Revised by Mario Carneiro, 26-Jun-2015.) $)
+    trpredpo $p |- ( ( R Po A /\ X e. A /\ R Se A ) ->
+                      TrPred ( R , A , X ) = Pred ( R , A , X ) ) $=
+      ( vy wpo wcel wse w3a ctrpred cpred cv wss simp2 simp3 wa predpo ralrimiv
+      wral 3adant3 cvv ssidd trpredmintr syl22anc setlikespec syl 3adant1 eqssd
+      trpredpred ) ABEZCAFZABGZHZABCIZABCJZULUJUKABDKZJUNLZDUNRZUNUNLUMUNLUIUJU
+      KMUIUJUKNUIUJUQUKUIUJOUPDUNABCUOPQSULUNUADAUNBCUBUCUJUKUNUMLZUIUJUKOUNTFU
+      RABCUDATBCUHUEUFUG $.
+  $}
+
+  ${
+    $d R a i j y $.  $d X a i j y $.
+    $( The class of transitive predecessors is empty when ` A ` is empty.
+       (Contributed by Scott Fenton, 30-Apr-2012.) $)
+    trpred0 $p |- TrPred ( R , (/) , X ) = (/) $=
+      ( vi va vy vj c0 com cv cvv cpred ciun cmpt crdg cres cfv wcel wceq pred0
+      iuneq2i ctrpred dftrpred2 iun0 eqtri mpteq2i rdgeq12 mp2an reseq1i fveq1i
+      a1i csuc wrex nn0suc fveq2 0ex fr0g ax-mp eqtrdi nfcv eqid eqidd frsucmpt
+      wo mpan2 fveqeq2 syl5ibrcom rexlimiv jaoi syl eqtrid 3eqtri ) GABUACHCIZD
+      JEDIZGAEIZKZLZMZGABKZNZHOZPZLCHGLGEGACBDUBCHWAGVLHQZWAVLDJGMZGNZHOZPZGVLV
+      TWEVSWDHVQWCRVRGRVSWDRDJVPGVPEVMGLGEVMVOGVOGRVNVMQAVNSUJTEVMUCUDUEABSVRGV
+      QWCUFUGUHUIWBVLGRZVLFIZUKZRZFHULZVCWFGRZFVLUMWGWLWKWGWFGWEPZGVLGWEUNGJQZW
+      MGRUOGJWCUPUQURWJWLFHWHHQZWLWJWIWEPGRZWOWNWPUODGWHGGWEJDGUSZDWHUSWQWEUTVM
+      WHWEPRGVAVBVDVLWIGWEVEVFVGVHVIVJTCHUCVK $.
+  $}
+
+  ${
+    $d R a y $.  $d A a y $.  $d X a y $.
+    $( The transitive predecessors of a relation form a set (NOTE: this is the
+       first theorem in the transitive predecessor series that requires
+       infinity).  (Contributed by Scott Fenton, 18-Feb-2011.) $)
+    trpredex $p |- TrPred ( R , A , X ) e. _V $=
+      ( va vy ctrpred cvv cpred ciun cmpt crdg com cres crn cuni df-trpred wcel
+      cv wfn frfnom omex fnex mp2an rnex uniex eqeltri ) ABCFDGEDRABERHIJZABCHZ
+      KLMZNZOGEABCDPUJUIUILSLGQUIGQUHUGTUALGUIUBUCUDUEUF $.
+  $}
+
+  ${
+    $d A z $.  $d R z $.  $d X z $.  $d Y z $.  $d A a i j y z $.
+    $d R a i j y $.  $d X a i j y $.  $d Y a i j y $.
+    $( If ` Y ` is an ` R ` , ` A ` transitive predecessor, then it is either
+       an immediate predecessor or there is a transitive predecessor between
+       ` Y ` and ` X ` .  (Contributed by Scott Fenton, 9-May-2012.)  (Revised
+       by Mario Carneiro, 26-Jun-2015.) $)
+    trpredrec $p |- ( ( X e. A /\ R Se A ) ->
+       ( Y e. TrPred ( R , A , X ) -> ( Y e. Pred ( R , A , X ) \/
+         E. z e. TrPred ( R , A , X ) Y R z ) ) ) $=
+      ( vi va vy vj wcel cv cvv ciun com cfv wrex wa wceq wi eleq2d ctrpred wse
+      cpred cmpt crdg cres wbr wo eltrpred csuc nn0suc fveq2 anbi2d setlikespec
+      c0 biimpd fr0g syl biimpa syl6com wral wss trpredlem1 sseld expcom adantl
+      fvex syld ralrimiv iunexg sylancr nfcv nfmpt1 nfrdg nfres nffv nfiun eqid
+      predeq3 cbviunv iuneq1 eqtrid frsucmpt sylan2 expimpd dftrpred2 sseqtrrdi
+      eliun ssiun2 vex elpredim a1i anim12d reximdv2 com12 sylbi com23 rexlimdv
+      pm2.43d orim12d ex syl5 biimtrid )
+      EBCDUAZJEFKZGLHGKZBCHKZUCZMZUDZBCDUCZUEZ
+      NUFZOZJZFNPDBJZBCUBZQZEXKJZEAKZCUGZAXDPZUHZHBCFDEGUIXRXOYCFNXENJXEUORZXEI
+      KZUJZRZINPZUHZXRXOYCSIXEUKXRXOYIYCXRXOYIYCSXRXOQZYDXSYHYBYDYJXREUOXMOZJZQ
+      ZXSYDYJYMYDXOYLXRYDXNYKEXEUOXMULTUMUPXRYLXSXRYKXKEXRXKLJZYKXKRBCDUNZXKLXJ
+      UQURTUSUTYJYGYBINYJYGYENJZYBYGYJXREYFXMOZJZQZYPYBSZYGYJYSYGXOYRXRYGXNYQEX
+      EYFXMULTUMUPYSYPYBYPYSEAYEXMOZBCXTUCZMZJZYTYPXRYRUUDYPXRQZYRUUDUUEYQUUCEX
+      RYPUUCLJZYQUUCRXRUUALJUUBLJZAUUAVAUUFYEXMVGXRUUGAUUAXRXTUUAJZXTBJZUUGXRUU
+      ABXTXRYNUUABVBYOHBLCIDGVCURVDXQUUIUUGSXPUUIXQUUGBCXTUNVEVFVHVIAUUAUUBLLVJ
+      VKGXKYEXIUUCXMLGXKVLZGYEVLZAGUUAUUBGYEXMGXLNGXKXJGLXIVMUUJVNGNVLVOUUKVPGU
+      UBVLVQXMVRXFUUARXIAXFUUBMUUCHAXFXHUUBBCXGXTVSVTAXFUUAUUBWAWBWCWDTUPWEUUDE
+      UUBJZAUUAPZYTAEUUAUUBWHYPUUMYBYPUULYAAUUAXDYPUUHXTXDJUULYAYPUUAXDXTYPUUAI
+      NUUAMXDINUUAWIHBCIDGWFWGVDUULYASYPBCXTEAWJWKWLWMWNWOWPUTWSUTWQWRWTXAWQXBW
+      RXC $.
   $}
 
 $( (End of Scott Fenton's mathbox.) $)
@@ -857456,6 +858177,26 @@ $)
   rnresuniqs $p |- ( ( R " A ) e. V -> ran ( R |` A ) = U. ( A /. R ) ) $=
     ( cima wcel cqs cuni cres crn uniqsimaex df-ima eqtr2di ) BADZCEABFGMBAHIAB
     CJBAKL $.
+
+  ${
+    $d x A $.  $d x B $.  $d x C $.  $d x D $.
+    $( A more general form of ~ unineq .  (Contributed by Peter Mazsa,
+       4-Oct-2023.) $)
+    unineqg $p |- ( C = D ->
+        ( ( ( A u. C ) = ( B u. D ) /\ ( A i^i C ) = ( B i^i D ) ) <->
+          A = B ) ) $=
+      ( vx wceq cun cin wa wcel wb wo eleq2 elin 3bitr3g iba adantl imp
+      imbitrrid wn cv wi biimtrdi bibi12d adantld biimtrrdi jaodan pm4.56 uncom
+      eqeq12i sylbi ex elun biorf bi2bian9 adantrd sylbir pm2.61d1 eqrdv uneq12
+      ineq12 expcom jca impbid )
+      CDFZACGZBDGZFZACHZBDHZFZIZABFZVEVLVMVEVLIEABVEVLEUAZAJZVNBJZ
+      KZVEVNCJZVNDJZLZVLVQUBZVEVTWAVEVRWAVSVEVRIZVKVQVHVKVQWBVOVRIZVPVSIZKZVKVN
+      VIJVNVJJWCWDVIVJVNMVNACNVNBDNOZWBVOWCVPWDVRVOWCKZVEVRVOPZQVEVRVPWDKZVEVRV
+      SWICDVNMZVSVPPZUCRUDSUEVEVSIZVKVQVHVKVQWLWEWFWLVOWCVPWDVEVSWGVEVSVRWGWJWH
+      UFRVSWIVEWKQUDSUEUGULVTTVRTZVSTZIZWAVRVSUHWOVHVQVKVHVQWOVRVOLZVSVPLZKVHVN
+      CAGZJZVNDBGZJZWPWQVHWRWTFWSXAKVFWRVGWTACUIBDUIUJWRWTVNMUKVNCAUMVNDBUMOWMV
+      OWPWNVPWQVRVOUNVSVPUNUOSUPUQURRUSULVMVEVLVMVEIVHVKABCDUTABCDVAVCVBVD $.
+  $}
 
 $( (End of Peter Mazsa's mathbox.) $)
 $( End $[ set-mbox-pm.mm $] $)
@@ -936134,6 +936875,36 @@ $)
   $}
 
 
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Russell's paradox
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    $d x y z A $.
+
+    $( Russell's Paradox, generalized to elementhood in all classes.  See ~ ru
+       for the non-generalized version.
+
+       Based on a subproof in ~ pwnss by Stefan O'Rear; revised to remove usage
+       of ax-13.  (Contributed by Steven Nguyen, 20-Nov-2022.) $)
+    rru $p |- -. { x e. A | x e/ x } e. A $=
+      ( vy vz cv crab wcel wn wa wb wel cab wsb weq wi wal eleq1 cdeqcv anbi12d
+      notbid df-nel cdeqel cdeqri bitrid equsalvw bitr4di 3bitr4i df-clab eqriv
+      wnel sb6 df-rab 3eqtr4i eleq2i cvv elex adantr nfab1 nfel2 nfcv nfan nfbi
+      nfv wceq eleq12 anidms bibi12d abid vtoclg1f pm5.21nii bitri pclem6 ax-mp
+      ) AEZVNUJZABFZVPGZVPBGZVQHZIZJVRHVQVPCCKZHZCBFZGZVTVPWCVPVNBGZVOIZALZCEZB
+      GZWBIZCLZVPWCDWGWKWFADMZWJCDMZDEZWGGWNWKGADNZWFOAPCDNZWJOCPZWLWMWFWQADWOW
+      FWNBGZDDKZHZIZWQWOWEWRVOWTVNWNBQVOAAKZHWOWTVNVNUAWOXBWSXBWSJADADVNWNVNWNA
+      DRZXCUBUCTUDSWJXACDWPWIWRWBWTWHWNBQWPWAWSWAWSJCDCDWHWNWHWNCDRZXDUBUCTSUEU
+      FUEWFADUKWJCDUKUGWFDAUHWJDCUHUGUIVOABULWBCBULZUMUNWDVPUOGZVTVPWCUPVRXFVSV
+      PBUPUQWDVPWKGZXFVTWCWKVPXEUNWHWKGZWJJXGVTJCVPUOXGVTCCVPWKWJCURUSVRVSCCVPB
+      CBUTUSVSCVCVAVBWHVPVDZXHXGWJVTWHVPWKQXIWIVRWBVSWHVPBQXIWAVQXIWAVQJWHVPWHV
+      PVEVFTSVGWJCVHVIUDVJVKVQVRVLVM $.
+  $}
+
+
 $( (End of Steven Nguyen's mathbox.) $)
 $( End $[ set-mbox-sn.mm $] $)
 
@@ -936490,6 +937261,49 @@ $)
       FZUUFUUEUUBWBEFZWDEFZUUGUUCUUBYFUUITWAHQRUUCYFUUJTWCHQRWBWDSVMUUEYFUUHTWF
       HQRWEWGSVMWHEAVNVQVOVRVS $.
   $}
+
+  ${
+    abc3i.1 $e |- A e. CC $.
+    abc3i.2 $e |- B e. CC $.
+    abc3i.3 $e |- C e. CC $.
+    $( Cube of sum of three numbers.  (Contributed by Igor Ieskov,
+       14-Dec-2023.) $)
+    abc3i $p |- ( ( ( A + B ) + C ) ^ 3 ) =
+                ( ( ( ( ( A ^ 3 ) + ( 3 x. ( ( A ^ 2 ) x. B ) ) )
+                + ( ( 3 x. ( A x. ( B ^ 2 ) ) ) + ( B ^ 3 ) ) )
+                + ( ( ( 3 x. ( ( A ^ 2 ) x. C ) )
+                + ( ( ( 3 x. 2 ) x. ( A x. B ) ) x. C ) )
+                + ( 3 x. ( ( B ^ 2 ) x. C ) ) ) )
+                + ( ( ( 3 x. ( A x. ( C ^ 2 ) ) )
+                + ( 3 x. ( B x. ( C ^ 2 ) ) ) ) + ( C ^ 3 ) ) ) $=
+      ( caddc wcel wceq addcli binom3 oveq1i eqtri oveq2i mulcli adddiri adddii
+      co sqcli mulassi c3 cexp c2 cmul cc wa pm3.2i ax-mp mp2an binom2i 2cn 3cn
+      eqcomi ) ABGZRZCUNRUAZUBZRZAUPUQRUPAUCZUQRZBUDZRVARUNRUPABUSUQRZVARVARBUP
+      UQRUNRUNRZUPUTCVARZVARZUPUSVARABVARZVARZCVARZUNRZUPVBCVARZVARZUNRZUNRZUPA
+      CUSUQRZVARZBVNVARZUNRZVARZCUPUQRZUNRZUNRZVMUPVOVARUPVPVARUNRZVSUNRZUNRURV
+      MUPUOVNVARZVARZVSUNRZUNRZWAURVCVEUPUSVFVARZCVARZVARZUNRZVKUNRZUNRZWFUNRZW
+      GURVCUPVDWIUNRZVARZVKUNRZUNRZWFUNRZWNURVCUPWOVJUNRZVARZUNRZWFUNRZWSURVCUP
+      UTWHUNRZCVARZVJUNRZVARZUNRZWFUNRZXCURVCUPXDVBUNRZCVARZVARZUNRZWFUNRZXIURV
+      CUPUOUSUQRZCVARZVARZUNRZWFUNRZXNURUOUPUQRZXQUNRZWFUNRZXSUOUEZHZCYCHZUFURY
+      BIYDYEABDEJFUGUOCKUHYAXRWFUNXTVCXQUNAYCHBYCHXTVCIDEABKUILLMXRXMWFUNXQXLVC
+      UNXPXKUPVAXOXJCVAABDEUJLNNLMXMXHWFUNXLXGVCUNXKXFUPVAXDVBCUTWHADSZUSVFUKZA
+      BDEOZOZJBESZFPNNLMXHXBWFUNXGXAVCUNXFWTUPVAXEWOVJUNUTWHCYFYIFPLNNLMXBWRWFU
+      NXAWQVCUNUPWOVJULZVDWIUTCYFFOZWHCYIFOZJVBCYJFOQNLMWRWMWFUNWQWLVCUNWPWKVKU
+      NUPVDWIYKYLYMQLNLMWMVMWFUNVMWMVLWLVCUNVIWKVKUNVHWJVEUNVHUPWHVARZCVARWJVGY
+      NCVAUPUSVFYKYGYHTLUPWHCYKYIFTMNLNUMLMWFVTVMUNWEVRVSUNWDVQUPVAABVNDECFSZPN
+      LNMVTWCVMUNVRWBVSUNUPVOVPYKAVNDYOOBVNEYOOQLNM $.
+  $}
+
+  $( Cube of sum of three numbers.  (Contributed by Igor Ieskov,
+     14-Dec-2023.) $)
+  abc3 $p |- ( ( A e. CC /\ B e. CC /\ C e. CC ) -> ( ( ( A + B ) + C ) ^ 3 ) =
+        ( ( ( ( ( A ^ 3 ) + ( 3 x. ( ( A ^ 2 ) x. B ) ) )
+        + ( ( 3 x. ( A x. ( B ^ 2 ) ) ) + ( B ^ 3 ) ) )
+        + ( ( ( 3 x. ( ( A ^ 2 ) x. C ) )
+        + ( ( ( 3 x. 2 ) x. ( A x. B ) ) x. C ) )
+        + ( 3 x. ( ( B ^ 2 ) x. C ) ) ) ) + ( ( ( 3 x. ( A x. ( C ^ 2 ) ) )
+        + ( 3 x. ( B x. ( C ^ 2 ) ) ) ) + ( C ^ 3 ) ) ) ) $=
+    ( cc wcel w3a simp1 simp2 simp3 cu3addd ) ADZEZBKEZCKEZFABCLMNGLMNHLMNIJ $.
 
 $( (End of Igor Ieskov's mathbox.) $)
 $( End $[ set-mbox-ii.mm $] $)
@@ -990368,35 +991182,6 @@ $)
      ordinal numbers).  (Contributed by Glauco Siliprandi, 17-Aug-2020.) $)
   zenom $p |- ZZ ~~ _om $=
     ( cz cn com znnen nnenom entri ) ABCDEF $.
-
-  ${
-    $d M i k $.  $d S i j k $.  $d i k ph $.  $d i ps $.
-    uzwo4.1 $e |- F/ j ps $.
-    uzwo4.2 $e |- ( j = k -> ( ph <-> ps ) ) $.
-    $( Well-ordering principle: any nonempty subset of an upper set of integers
-       has the least element.  (Contributed by Glauco Siliprandi,
-       17-Aug-2020.) $)
-    uzwo4 $p |- ( ( S C_ ( ZZ>= ` M ) /\ E. j e. S ph ) -> E. j e. S ( ph /\ A.
-       k e. S ( k < j -> -. ps ) ) ) $=
-      ( vi wss wrex wa cv wbr wral clt wi adantr syl2anc wcel cuz cfv cle wn c0
-      crab wne ssrab2 a1i id sstrd rabn0 bilanri uzwo wsbc sseli 3adant1 nfsbc1
-      w3a nfcv sbceq1a elrabf biimpi simprd nfv nfra1 nf3an simpl2 simpr simpll
-      simpl13 sylibr adantll syl21anc cr cz sselda eluzelz syl 3adant3 3ad2ant1
-      rspa zred ssel2 3ad2antl1 simp3 simp2 simp1 ltnled mpbid syl3anc pm2.65da
-      3exp ralrimi jca nfim nfralw nfan wceq breq2 imbi1d ralbidv anbi12d rspce
-      nfn rexlimdv mpd ) CFUAUBZJZADCKZLZIMZEMZUCNZEADCUFZOZIXOKZAXMDMZPNZBUDZQ
-      ZECOZLZDCKZXKXOXHJZXOUEUGZXQXIYEXJXIXOCXHXOCJXIADCUHZUIXIUJUKZRYFXJXIADCU
-      LUMXOIEFUNSXIXQYDQXJXIXPYDIXOXIXLXOTZXPYDXIYIXPUSZXLCTZADXLUOZXMXLPNZXTQZ
-      ECOZLZYDYIXPYKXIYIYKXPXOCXLYGUPRUQYJYLYOYIXPYLXIYIYLXPYIYKYLYIYKYLLAYLDXL
-      CDXLUTZDCUTZADXLYQURZADXLVAZVBVCVDRUQYJYNECXIYIXPEXIEVEYIEVEXNEXOVFVGYJXM
-      CTZYMXTYJUUAYMUSZBXNUUBBLXPUUABXNXIYIXPUUAYMBVKYJUUAYMBVHUUBBVIXPUUALBLXP
-      XMXOTZXNXPUUABVJUUABUUCXPUUABLZUUDUUCUUDUJABDXMCDXMUTYRGHVBVLVMXNEXOWBSVN
-      UUBXNUDZBUUBXLVOTZXMVOTZYMUUEYJUUAUUFYMXIYIUUFXPXIYILZXLUUHXLXHTXLVPTXIXO
-      XHXLYHVQFXLVRVSWCVTWAYJUUAUUGYMXIYIUUAUUGXPXIUUALZXMUUIXMXHTXMVPTCXHXMWDF
-      XMVRVSWCWEVTYJUUAYMWFUUFUUGYMUSZYMUUEUUFUUGYMWFUUJXMXLUUFUUGYMWGUUFUUGYMW
-      HWIWJWKRWLWMWNWOYCYPDXLCYLYODYSYNDECYRYMXTDYMDVEBDGXEWPWQWRXRXLWSZAYLYBYO
-      YTUUKYAYNECUUKXSYMXTXRXLXMPWTXAXBXCXDSWMXFRXG $.
-  $}
 
   $( The union of the singleton of the empty set is the empty set.
      (Contributed by Glauco Siliprandi, 17-Aug-2020.) $)
@@ -1055037,6 +1055822,1361 @@ $( *** Relationship between the original and the alternate definition ***
     ABFZDEZOBGZHZIDQJPRKABLADBMN $.
 
 $( End $[ set-mbox-av-afv_aov.mm $] $)
+
+
+$( Begin $[ set-mbox-av-n0set.mm $] $)
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  The restricted universal class - class of inhabited sets
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  General auxiliary theorems
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    nelcon3i.1 $e |- ( A e. B -> C e. D ) $.
+    $( Contrapositive law deduction for negated membership, inference form.
+       (Contributed by AV, 1-Apr-2022.) $)
+    nelcon3i $p |- ( C e/ D -> A e/ B ) $=
+      ( wcel wn wnel con3i df-nel 3imtr4i ) CDFZGABFZGCDHABHMLEICDJABJK $.
+  $}
+
+  ${
+    $d A x $.  $d B x $.  $d C x $.
+    $( Two superclasses are equal if and only if they are equal without a
+       common subset.  (Contributed by AV, 30-Mar-2022.) $)
+    rcompleq1 $p |- ( ( C C_ A /\ C C_ B )
+                      -> ( A = B <-> ( A \ C ) = ( B \ C ) ) ) $=
+      ( vx wss wa wceq cdif wcel wi ssel com12 eldif eldifi sylbir expcom com23
+      adantld impd pm2.61i difeq1 cv ad3antlr wn eleq2 biimtrdi ad3antrrr
+      biimtrrdi impbida eqrdv ex impbid2 ) CAEZCBEZFZABGZACHZBCHZGZABCUAUOUSUPU
+      OUSFZDABUTDUBZAIZVABIZVACIZUTVBFZVCJVEVDVCUNVDVCJUMUSVBCBVAKUCLVDUDZUTVBV
+      CVFVBUTVCVBVFUTVCJZVBVFFVAUQIZVGVAACMVHUSVCUOUSVHVCUSVHVAURIZVCUQURVAUEZV
+      ABCNUFLROPQSTVDUTVCFZVBJVKVDVBUMVDVBJUNUSVCCAVAKUGLVFUTVCVBVFVCUTVBVCVFUT
+      VBJZVCVFFVIVLVABCMVIUSVBUOUSVIVBUSVIVHVBVJVAACNUHLROPQSTUIUJUKUL $.
+  $}
+
+  $( The difference between a class and the universe is empty.  (Contributed by
+     AV, 30-Mar-2022.) $)
+  difv0 $p |- ( A \ _V ) = (/) $=
+    ( cvv wss cdif c0 wceq ssv ssdif0 mpbi ) ABCABDEFAGABHI $.
+
+  ${
+    $d A y $.  $d F x y $.
+    $( The range of a class is a subset of another class iff every set
+       related to some set belongs to the other class.  (Contributed
+       by AV, 3-Apr-2022.) $)
+    rnssb $p |- ( ran F C_ A <-> A. y ( E. x x F y -> y e. A ) ) $=
+      ( crn wss cv wbr wex cab wcel wi wal dfrn2 sseq1i abss bitri ) DEZCFAGBGZ
+      DHAIZBJZCFTSCKLBMRUACABDNOTBCPQ $.
+
+    $d A x $.
+    $( The range of a class is a subset of another class iff every set
+       related to some set belongs to the other class.  (Contributed
+       by AV, 7-Apr-2022.) $)
+    rnssb2 $p |- ( ran F C_ A <-> A. x A. y ( x F y -> y e. A ) ) $=
+      ( crn wss cv wbr wex wcel wi wal rnssb 19.23v bicomi albii alcom 3bitri )
+      DECFAGBGZDHZAISCJZKZBLTUAKZALZBLUCBLALABCDMUBUDBUDUBTUAANOPUCBAQR $.
+  $}
+
+  ${
+    $d x y $.
+    $( Besides the empty set (see ~ 0nelxp ), there is at least one (nonempty)
+       set which is not an ordered pair.  The statements " ` X ` is an ordered
+       pair" and " ` X ` is a member of a Cartesian product" are equivalent,
+       see ~ elxp2 .  (Contributed by AV, 6-Apr-2022.) $)
+    exnopn0 $p |- E. x ( x =/= (/) /\ x e/ ( _V X. _V ) ) $=
+      ( vy cv csn c0 cop wne cvv cxp wnel wa wex opex snnz wcel wn vex snex 0ex
+      eqid funsndifnop ax-mp nelir wceq neeq1 neleq1 anbi12d spcev mp2an ) BCZD
+      ZEFZDZEGZUMHHIZJZACZEGZUQUOJZKZALULUKEMNUMUOUKEGUMUOOPUJBQNUKEUMUJRSUMTUA
+      UBUCUTUNUPKAUMULRUQUMUDURUNUSUPUQUMEUEUQUMUOUFUGUHUI $.
+  $}
+
+  $( The value of a function with a range not containing the empty set is
+     "defined" (i.e., not the empty set) iff the argument is in its domain.
+     (Contributed by AV, 10-Apr-2022.) $)
+  ndmfvb $p |- ( ( Fun F /\ (/) e/ ran F )
+                 -> ( ( F ` X ) =/= (/) <-> X e. dom F ) ) $=
+    ( wfun c0 crn wnel wa cfv wne cdm wcel ndmfv necon1ai wi fvelrn df-nel wceq
+    wn eleq1 biimpcd necon3bd biimtrid syl impancom impbid2 ) ACZDAEZFZGBAHZDIZ
+    BAJKZUKUIDBALMUFUKUHUJUFUKGUIUGKZUHUJNBAOUHDUGKZRULUJDUGPULUMUIDUIDQULUMUID
+    UGSTUAUBUCUDUE $.
+
+  ${
+    $d x y z A $.  $d y z B $.  $d y z C $.  $d z D $.  $d x y z X $.
+    $d x z Y $.
+    disjiff.c $e |- F/_ x C $.
+    disjiff.d $e |- F/_ x D $.
+    disjiff.1 $e |- ( x = X -> B = C ) $.
+    disjiff.2 $e |- ( x = Y -> B = D ) $.
+    $( Property of a disjoint collection: if ` B ( X ) = C ` and
+       ` B ( Y ) = D ` , and ` X =/= Y ` , then ` C ` and ` D ` are disjoint.
+       Generalisation of ~ disji2 using two non free variable conditions
+       instead of corresponding disjoint variables.  (Contributed by Mario
+       Carneiro, 14-Nov-2016.)  (Revised by AV, 10-Apr-2022.) $)
+    disji2ff $p |- ( ( Disj_ x e. A B /\ ( X e. A /\ Y e. A ) /\
+      X =/= Y ) -> ( C i^i D ) = (/) ) $=
+      ( vy vz wcel wa cin c0 wceq wo cv wdisj wne wn df-ne weq csb wral disjors
+      eqeq1 csbhypf ineq1d eqeq1d orbi12d eqeq2 ineq2d rspc2v biimtrid impcom
+      ord nfcv 3impia ) ABCUAZFBNGBNOZFGUBZDEPZQRZVDFGRZUCVBVCOZVFFGUDVHVGVFVCV
+      BVGVFSZVBLMUEZALTZCUFZAMTZCUFZPZQRZSZMBUGLBUGVCVIABCLMUHVQVIFVMRZDVNPZQRZ
+      SLMFGBBVKFRZVJVRVPVTVKFVMUIWAVOVSQWAVLDVNALFCDAFUTHJUJUKULUMVMGRZVRVGVTVF
+      VMGFUNWBVSVEQWBVNEDAMGCEAGUTIKUJUOULUMUPUQURUSUQVA $.
+
+    $( Property of a disjoint collection: if ` B ( X ) = C ` and
+       ` B ( Y ) = D ` have a common element ` Z ` , then ` X = Y ` .
+       Generalisation of ~ disji using two non free variable conditions instead
+       of corresponding disjoint variables.  (Contributed by Mario Carneiro,
+       14-Nov-2016.)  (Revised by AV, 10-Apr-2022.) $)
+    disjiff $p |- ( ( Disj_ x e. A B /\ ( X e. A /\ Y e. A ) /\
+      ( Z e. C /\ Z e. D ) ) -> X = Y ) $=
+      ( wcel wa wdisj cin c0 wne wceq inelcm disji2ff 3expia necon1d syl3an3
+      3impia ) HDMHEMNABCOZFBMGBMNZDEPZQRZFGSZHDETUFUGUIUJUFUGNFGUHQUFUGFGRUHQS
+      ABCDEFGIJKLUAUBUCUEUD $.
+  $}
+
+  ${
+    $d F a b c v w y $.  $d N a b c v w x y $.
+    $( The indexed union of functions with disjoint domains is a function.
+       Generalisation of ~ funun .  (Contributed by AV, 9-Apr-2022.) $)
+    disjdmfuniun $p |- ( ( A. x e. N Fun F /\ Disj_ x e. N dom F )
+                         -> Fun U_ x e. N F ) $=
+      ( va vb vc vy vv vw wfun cdm wa wrel cv wcel wceq wi wal wrex eleq2d wral
+      wdisj ciun cop funrel ralimi reliun sylibr adantr csb anbi12i nfv nfcsb1v
+      eliun nfel2 csbeq1a cbvrex csbeq1 eqcomd anbi12d rspcev expcom com23 impd
+      a1d biimtrdi adantrd wn wne df-ne w3a c0 simpl anim1i nfdm disji2ff
+      syl3an2 cin dmeqd vex opeldm elin ne0i eqneqall com12 sylbir ex ad2antlr
+      3ad2ant2 syl impel 3exp com13 expd pm2.61i rexlimdva rexlimiva biimtrid
+      nffun funeqd mpd rspc impcom dffun4 simprbi 19.21bi 19.21bbi sylan9r
+      alrimivv sylanbrc imp alrimiv ) BJZACUAZACBKZUBZLZACBUCZMZDNZENZUDZXROZXT
+      FNZUDZXROZLZYAYDPZQZFRZERDRXRJXNXSXPXNBMZACUAXSXMYKACBUEUFACBUGUHUIXQYJDE
+      XQYIFXPYGYBAGNZBUJZOZYEYMOZLZGCSZXNYHYGYBBOZACSZYEBOZACSZLZXPYQYCYSYFUUAA
+      YBCBUNAYECBUNUKUUBYBAHNZBUJZOZHCSZYEAINZBUJZOZICSZLZXPYQYSUUFUUAUUJYRUUEA
+      HCYRHULAYBUUDAUUCBUMZUOANZUUCPZBUUDYBAUUCBUPZTUQYTUUIAICYTIULAYEUUHAUUGBU
+      MZUOUUMUUGPZBUUHYEAUUGBUPZTUQUKUUKXPYQUUFUUJXPYQQZUUEUUJUUSQHCUUCCOZUUELZ
+      UUIUUSICUUCUUGPZUVAUUGCOZLZUUIUUSQZQUVBUVAUVEUVCUVBUUIUVAUUSUVBUUIYEUUDOZ
+      UVAUUSQUVBUUHUUDYEUVBUUDUUHAUUCUUGBURUSTUVFUUTUUEUUSUVFUUEUUTUUSUUEUVFUUT
+      UUSQUUTUUEUVFLZUUSUUTUVGLYQXPYPUVGGUUCCYLUUCPZYNUUEYOUVFUVHYMUUDYBAYLUUCB
+      URZTUVHYMUUDYEUVITUTVAVEVBVBVCVDVFVCVGUVBVHZUVDUUIUUSUVJUUCUUGVIZUVDUUILZ
+      UUSQUUCUUGVJXPUVLUVKYQXPUVLUVKYQXPUVLUVKVKUUDKZUUHKZVRZVLPZYQUVLXPUUTUVCL
+      ZUVKUVPUVDUVQUUIUVAUUTUVCUUTUUEVMVNUIACXOUVMUVNUUCUUGAUUDUULVOAUUHUUPVOUU
+      NBUUDUUOVSUUQBUUHUURVSVPVQUVLXPUVPYQQZUVKUVDXTUVNOZUVRUUIUUEUVSUVRQZUUTUV
+      CUUEXTUVMOZUVTXTYAUUDDVTZEVTWAUWAUVSUVRUWAUVSLXTUVOOZUVRXTUVMUVNWBUWCUVOV
+      LVIZUVRUVOXTWCUVPUWDYQYQUVOVLWDWEWJWFWGWJWHXTYDUUHUWBFVTWAWKWIXAWLWMWFWNW
+      OWPWQXKWEWRWRXNYPYHGCXNYLCOZLZYPYHQZEFUWFUWGFRERZDUWFYMJZUWHDRZUWEXNUWIXM
+      UWIAYLCAYMAYLBUMWSUUMYLPBYMAYLBUPWTXBXCUWIYMMUWJDEFYMXDXEWJXFXGWPXHXLXIDE
+      FXRXDXJ $.
+  $}
+
+  ${
+    $d F x $.  $d N x $.
+    $( If a class restricted by disjoint classes are functions, the class
+       restricted by the indexed union of the restricting classes is a
+       function.  (Contributed by AV, 9-Apr-2022.) $)
+    funresfuniun $p |- ( ( A. x e. N Fun ( F |` A ) /\ Disj_ x e. N A )
+                         -> Fun ( F |` U_ x e. N A ) ) $=
+      ( wdisj cres wfun wral cdm ciun wss cin dmres inss1 eqsstri rgenw disjss2
+      wi ax-mp wa disjdmfuniun resiun2 funeqi sylibr sylan2 ) ADBEZCBFZGADHZADU
+      GIZEZCADBJFZGZUIBKZADHUFUJRUMADUIBCIZLBCBMBUNNOPADUIBQSUHUJTADUGJZGULAUGD
+      UAUKUOADBCUBUCUDUE $.
+  $}
+
+  ${
+    $d F x $.
+    $( A relation is a function iff all restrictions of the relation to the
+       singletons of its domain are functions.  (Contributed by AV,
+       10-Apr-2022.) $)
+    funressnfun $p |- ( Rel F -> ( A. x e. dom F Fun ( F |` { x } )
+                                   <-> Fun F ) ) $=
+      ( wrel cv csn cres wfun cdm wral wa ciun wdisj simpr funresfuniun sylancl
+      sndisj wb iunid reseq2i resdm eqtrid funeqd adantr mpbid funres ralrimivw
+      ex impbid1 ) BCZBADEZFGZABHZIZBGZUIUMUNUIUMJZBAULUJKZFZGZUNUOUMAULUJLURUI
+      UMMAULPAUJBULNOUIURUNQUMUIUQBUIUQBULFBUPULBAULRSBTUAUBUCUDUGUNUKAULUJBUEU
+      FUH $.
+  $}
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Definition and basic theorems
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  $( Declare the symbol for the restricted universal class, i.e., the class of
+     all sets except the empty set. $)
+  $c _U $. $( Letter U (for the restricted universal class) $)
+
+  $( Extend class notation to include the symbol for the restricted universal
+     class, i.e., the class of all sets except the empty set. $)
+  cuu $a class _U $.
+
+  $( Define the restricted universal class (the "restricted universe" in
+     short), i.e., the class of all sets except the empty set.  The class
+     ` _U ` can also be called the "class of all _inhabited_ sets", i.e., the
+     class of all sets having at least one element, see ~ uinhab .  In
+     classical logic, a set is inhabited iff it is not empty, see ~ n0 or
+     ~ uelb .  Therefore, the notions "inhabited" and "nonempty" can be used
+     synonymously.
+
+     In intuitionistic logic, however, it can be proven that every inhabited
+     set is a nonempty set, see ~ n0r or ~ uel0 , but a nonempty set is not
+     automatically guaranteed to be inhabited.
+
+     We will frequently use the expression ` A e. _U ` as a short way to
+     say " ` A ` is a nonempty set" resp.  " ` A ` is an inhabited set".
+     (Contributed by AV, 29-Mar-2022.) $)
+  df-u $a |- _U = ( _V \ { (/) } ) $.
+
+  $( The union of the restricted universe with the singleton containing the
+     empty set is the universe.  (Contributed by AV, 7-Apr-2022.) $)
+  uun0v $p |- ( _U u. { (/) } ) = _V $=
+    ( cuu c0 csn cun cvv cdif df-u uneq1i uncom unvdif 3eqtri ) ABCZDELFZLDLMDE
+    AMLGHMLILJK $.
+
+  $( A class is an inhabited set iff it is a nonempty set.  (Contributed by AV,
+     29-Mar-2022.) $)
+  uelb $p |- ( A e. _U <-> ( A e. _V /\ A =/= (/) ) ) $=
+    ( cuu wcel cvv c0 csn cdif wne wa df-u eleq2i eldifsn bitri ) ABCADEFGZCADC
+    AEHIBNAJKADELM $.
+
+  ${
+    $d x A $.
+    $( An inhabited class is nonempty.  This theorem is also valid in
+       intuitionistic logic.  (Contributed by AV, 1-Apr-2022.) $)
+    n0r $p |- ( E. x x e. A -> A =/= (/) ) $=
+      ( c0 wne cv wcel wex n0 biimpri ) BCDAEBFAGABHI $.
+  $}
+
+  $( An inhabited set is a nonempty class.  (Contributed by AV,
+     31-Mar-2022.) $)
+  uel0 $p |- ( A e. _U -> A =/= (/) ) $=
+    ( cuu wcel cvv c0 wne uelb simprbi ) ABCADCAEFAGH $.
+
+  $( The restricted universe without the empty set is the restricted universe
+     itself.  (Contributed by AV, 30-Mar-2022.) $)
+  udif0id $p |- ( _U \ { (/) } ) = _U $=
+    ( cvv c0 csn cdif cuu difabs df-u difeq1i 3eqtr4i ) ABCZDZJDKEJDEAJFE
+    KJGHGI $.
+
+  $( A set is inhabited iff it is not empty.  (Contributed by AV,
+     29-Mar-2022.) $)
+  velub $p |- ( x e. _U <-> x =/= (/) ) $=
+    ( cv cuu wcel cvv c0 wne vex uelb mpbiran ) ABZCDKEDKFGAHKIJ $.
+
+  $( All setvar variables which are not the empty set are inhabited sets.
+     (Contributed by AV, 29-Mar-2022.) $)
+  uex $p |- ( x =/= (/) -> x e. _U ) $=
+    ( cv cuu wcel c0 wne velub biimpri ) ABZCDIEFAGH $.
+
+  ${
+    equf.1 $e |- F/_ x A $.
+    $( The restricted universe contains every nonempty set.  (Contributed by
+       AV, 29-Mar-2022.) $)
+    equf $p |- ( A = _U <-> A. x ( x =/= (/) <-> x e. A ) ) $=
+      ( cuu wceq cv wcel wb wal wne cleqf bicom velub bicomi bibi2i bitri albii
+      c0 nfcv bitr4i ) BDEAFZBGZUADGZHZAIUARJZUBHZAIABDCADSKUFUDAUFUBUEHUDUEUBL
+      UEUCUBUCUEAMNOPQT $.
+  $}
+
+  ${
+    $d x A $.
+    $( The restricted universe contains every nonempty set.  (Contributed by
+       AV, 29-Mar-2022.) $)
+    equ $p |- ( A = _U <-> A. x ( x =/= (/) <-> x e. A ) ) $=
+      ( nfcv equf ) ABABCD $.
+  $}
+
+  $( A class ` A ` without the empty set is the restricted universe iff the
+     class ` A ` is either the universal class ` _V ` or the restricted
+     universe ` _U ` itself.  (Contributed by AV, 30-Mar-2022.) $)
+  dif0equv $p |- ( ( A \ { (/) } ) = _U <-> ( A = _U \/ A = _V ) ) $=
+    ( c0 csn cdif cuu wceq cvv wo wcel wi wss wb snssi rcompleq1 sylancl eqeq2i
+    ssv df-u biimtrdi difeq1 bicomi bitr2di olc wn cin disjsn sylbir eqeq1d orc
+    disjdif2 pm2.61i udif0id eqtrdi eqtr4di jaoi impbii ) ABCZDZEFZAEFZAGFZHZBA
+    IZUSVBJVCUSVAVBVCVAURGUQDZFZUSVCUQAKUQGKVAVELBAMUQQAGUQNOUSVEEVDURRPUAUBVAU
+    TUCSVCUDZUSUTVBVFURAEVFAUQUEBFURAFABUFAUQUJUGUHUTVAUISUKUTUSVAUTUREUQDEAEUQ
+    TULUMVAURVDEAGUQTRUNUOUP $.
+
+  $( The difference of the restricted universe with a class ` A ` is empty iff
+     the class ` A ` is either the universal class ` _V ` or the restricted
+     universe ` _U ` itself.  (Contributed by AV, 30-Mar-2022.) $)
+  udif0 $p |- ( ( A = _U \/ A = _V ) <-> ( _U \ A ) = (/) ) $=
+    ( cuu wceq cvv wo cdif c0 difeq2 difid eqtrdi difv0 jaoi csn difeq1i difun1
+    cun df-u wss biimtrdi cin eqtr4i eqeq1i vdif0 bitr4i wcel snssi ssequn1
+    sylib wi eqeq1d olc wn wb ssv incom disjsn biimpri uneqdifeq sylancr
+    eqtr2id orcd eqtrid id pm2.61i sylbi impbii ) ABCZADCZEZBAFZGCZVGVKVHVGVJBB
+    FGABBHBIJVHVJBDFGADBHBKJLVKGMZAPZDCZVIVKDVMFZGCVNVJVOGVJDVLFZAFVOBVPAQNDVLA
+    OUAUBVMUCUDGAUEZVNVIUIVQVNVHVIVQVMADVQVLARVMACGAUFVLAUGUHUJVHVGUKSVQULZVNVP
+    ACZVIVRVLDRVLATZGCVNVSUMVLUNVRVTAVLTZGVLAUOWAGCVRAGUPUQVBVLADURUSVSVGVHVSBV
+    PAQVSVCUTVASVDVEVF $.
+
+  ${
+    $d y x $.  $d y ph $.
+    $( The class of sets verifying a property is the restricted universal class
+       if and only if for each set that property holds is true if and only if
+       the set is not empty.  (Contributed by AV, 30-Mar-2022.) $)
+    abu $p |- ( { x | ph } = _U <-> A. x ( x =/= (/) <-> ph ) ) $=
+      ( vy cv c0 wne cab wcel wal wsb cuu wceq df-clab albii wsbc equ sbsbc csb
+      wb 3bitri bitri bibi2i sbbi sbcne12 csbvargi csb0 neeq12i bibi12i 3bitrri
+      vex nfv sb8 3bitr4i ) CDZBDZEFZASZBGHZCIZUQBCJZCIABGZKLZUQBIURUTCUQCBMZNV
+      BUNEFZUNVAHZSZCIVDABUNOZSZCIUSCVAPVFVHCVEVGVDVEABCJZVGACBMABCQZUAUBNVHURC
+      URUTUPBCJZVISVHVCUPABCUCVKVDVIVGVKUPBUNOBUNUORZBUNERZFVDUPBCQBUNUOEUDVLUN
+      VMEBUNCUJUEBUNUFUGTVJUHUINTUQBCUQCUKULUM $.
+  $}
+
+  ${
+    $d x A $.
+    $( Two ways to say " ` A ` is an inhabited set":  A class ` A ` is a member
+       of the restricted universal class ` _U ` (see ~ df-u ) if and only if
+       the class ` A ` exists (i.e., there exists some nonempty set ` x ` equal
+       to class ` A ` ).  (Contributed by AV, 30-Mar-2022.) $)
+    isinhset $p |- ( A e. _U <-> E. x ( x =/= (/) /\ x = A ) ) $=
+      ( cuu wcel cv wceq wa wex wne dfclel velub bicomi anbi2ci exbii bitr4i
+      c0 ) BCDAEZBFZQCDZGZAHQPIZRGZAHABCJUBTAUASRSUAAKLMNO $.
+  $}
+
+  ${
+    $d A y $.  $d x y $.
+    isinhsetf.1 $e |- F/_ x A $.
+    $( A version of ~ isinhset that does not require ` x ` and ` A ` to be
+       distinct.  (Contributed by AV, 30-Mar-2022.) $)
+    isinhsetf $p |- ( A e. _U <-> E. x ( x =/= (/) /\ x = A ) ) $=
+      ( vy cuu wcel cv c0 wne wceq wa wex isinhset nfv nfeq2 nfan neeq1 anbi12d
+      weq eqeq1 cbvex bitri ) BEFDGZHIZUCBJZKZDLAGZHIZUGBJZKZALDBMUFUJDAUDUEAUD
+      ANAUCBCOPUJDNDASUDUHUEUIUCUGHQUCUGBTRUAUB $.
+  $}
+
+  ${
+    $d x A $.
+    isinhseti.1 $e |- A e. _U $.
+    $( A way to say " ` A ` is an inhabited set" (inference rule).
+       (Contributed by AV, 30-Mar-2022.) $)
+    isinhseti $p |- E. x ( x =/= (/) /\ x = A ) $=
+      ( cuu wcel cv c0 wne wceq wa wex isinhset mpbi ) BDEAFZGHNBIJAKCABLM $.
+  $}
+
+  ${
+    $d x A $.
+    isinhsetri.1 $e |- E. x ( x =/= (/) /\ x = A ) $.
+    $( A way to say " ` A ` is an inhabited set" (inference rule).
+       (Contributed by AV, 30-Mar-2022.) $)
+    isinhsetri $p |- A e. _U $=
+      ( cuu wcel cv c0 wne wceq wa wex isinhset mpbir ) BDEAFZGHNBIJAKCABLM $.
+  $}
+
+  $( A class equal to a nonempty set is an inhabited set.  Note the absence of
+     dv condition, contrary to ~ isinhset and ~ isinhsetri .  (Contributed by
+     AV, 30-Mar-2022.) $)
+  eqvisinhset $p |- ( ( x =/= (/) /\ x = A ) -> A e. _U ) $=
+    ( cv c0 wne cuu wcel wceq uex eleq1 biimpd mpan9 ) ACZDEMFGZMBHZBFGZAIONPMB
+    FJKL $.
+
+  $( If a nonempty class is a member of another class, it is an inhabited set.
+     (Contributed by AV, 30-Mar-2022.) $)
+  elu $p |- ( ( A =/= (/) /\ A e. B ) -> A e. _U ) $=
+    ( c0 wne wcel wa cvv cuu elex anim2i ancomd uelb sylibr ) ACDZABEZFZAGEZNFA
+    HEPNQOQNABIJKALM $.
+
+  ${
+    elui.1 $e |- A =/= (/) $.
+    elui.2 $e |- A e. B $.
+    $( If a nonempty class is a member of another class, it is an inhabited
+       set.  (Contributed by AV, 30-Mar-2022.) $)
+    elui $p |- A e. _U $=
+      ( c0 wne wcel cuu elu mp2an ) AEFABGAHGCDABIJ $.
+  $}
+
+  ${
+    elud.1 $e |- ( ph -> A =/= (/) ) $.
+    elud.2 $e |- ( ph -> A e. V ) $.
+    $( If a nonempty class is a member of another class, it is an inhabited
+       set.  (Contributed by AV, 30-Mar-2022.) $)
+    elud $p |- ( ph -> A e. _U ) $=
+      ( c0 wne wcel cuu elu syl2anc ) ABFGBCHBIHDEBCJK $.
+  $}
+
+  $( A class is not an inhabited set iff it is empty or is not a set.
+     (Contributed by AV, 30-Mar-2022.) $)
+  nelub $p |- ( A e/ _U <-> ( A e/ _V \/ A = (/) ) ) $=
+    ( cuu wnel wcel wn cvv c0 wne wo wceq df-nel ianor uelb xchnxbir bicomi nne
+    wa orbi12i 3bitri ) ABCABDZEAFDZEZAGHZEZIZAFCZAGJZIABKUAUCQUETUAUCLAMNUBUFU
+    DUGUFUBAFKOAGPRS $.
+
+  $( A class which is not an inhabited set is empty or doesn't belong to any
+     class.  (Contributed by AV, 30-Mar-2022.) $)
+  nelu $p |- ( A e/ _U -> ( A e/ V \/ A = (/) ) ) $=
+    ( cuu wnel cvv c0 wceq wo nelub wcel wn prcnel df-nel 3imtr4i orim1i sylbi
+    ) ACDAEDZAFGZHABDZRHAIQSRAEJKABJKQSABLAEMABMNOP $.
+
+  $( A universal quantifier restricted to the restricted universe is
+     unrestricted except for the empty set.  (Contributed by AV,
+     30-Mar-2022.) $)
+  ralu $p |- ( A. x e. _U ph <-> A. x ( x =/= (/) -> ph ) ) $=
+    ( cuu wral cv wcel wi wal c0 wne df-ral velub bicomi imbi1i albii bitr4i )
+    ABCDBEZCFZAGZBHQIJZAGZBHABCKUASBTRARTBLMNOP $.
+
+  $( An existential quantifier restricted to the restricted universe is
+     unrestricted except for the empty set.  (Contributed by AV,
+     30-Mar-2022.) $)
+  rexuex $p |- ( E. x e. _U ph <-> E. x ( x =/= (/) /\ ph ) ) $=
+    ( cuu wrex cv wcel wa wex c0 wne df-rex velub bicomi anbi1i exbii bitr4i )
+    ABCDBEZCFZAGZBHQIJZAGZBHABCKUASBTRARTBLMNOP $.
+
+  $( A uniqueness quantifier restricted to the restricted universe is
+     unrestricted except for the empty set.  (Contributed by AV,
+     30-Mar-2022.) $)
+  reuu $p |- ( E! x e. _U ph <-> E! x ( x =/= (/) /\ ph ) ) $=
+    ( cuu wreu cv wcel wa weu c0 wne df-reu velub bicomi anbi1i eubii bitr4i )
+    ABCDBEZCFZAGZBHQIJZAGZBHABCKUASBTRARTBLMNOP $.
+
+  $( A uniqueness quantifier restricted to the restricted universe is
+     unrestricted except for the empty set.  (Contributed by AV,
+     30-Mar-2022.) $)
+  rmou $p |- ( E* x e. _U ph <-> E* x ( x =/= (/) /\ ph ) ) $=
+    ( cuu wrmo cv wcel wa wmo c0 wne df-rmo velub bicomi anbi1i mobii bitr4i )
+    ABCDBEZCFZAGZBHQIJZAGZBHABCKUASBTRARTBLMNOP $.
+
+  $( A class abstraction restricted to the restricted universe is unrestricted
+     except for the empty set.  (Contributed by AV, 30-Mar-2022.) $)
+  rabuab $p |- { x e. _U | ph } = { x | ( x =/= (/) /\ ph ) } $=
+    ( cuu crab cv wcel wa cab c0 wne df-rab velub bicomi anbi1i abbii eqtr4i )
+    ABCDBEZCFZAGZBHQIJZAGZBHABCKUASBTRARTBLMNOP $.
+
+  ${
+    $d x y A $.
+    $( Equality of nonempty sets has existential uniqueness.  (Contributed by
+       AV, 30-Mar-2022.) $)
+    euueq $p |- ( A e. _U <-> E! x ( x = A /\ x =/= (/) ) ) $=
+      ( vy cv c0 wne wceq wa wex weq wi wal cuu wcel weu exancom eqtr3 ad2ant2r
+      gen2 biantru bitri isinhset eqeq1 neeq1 anbi12d eu4 3bitr4i ) ADZEFZUHBGZ
+      HAIZUJUIHZAIZULCDZBGZUNEFZHZHACJZKZCLALZHZBMNULAOUKUMVAUIUJAPUTUMUSACUJUO
+      URUIUPUHUNBQRSTUAABUBULUQACURUJUOUIUPUHUNBUCUHUNEUDUEUFUG $.
+  $}
+
+  ${
+    $d x A $.
+    euueqi.1 $e |- A e. _U $.
+    $( Equality of nonempty sets has existential uniqueness.  (Contributed by
+       AV, 30-Mar-2022.) $)
+    euueqi $p |- E! x ( x = A /\ x =/= (/) ) $=
+      ( cuu wcel cv wceq c0 wne wa weu euueq mpbi ) BDEAFZBGNHIJAKCABLM $.
+  $}
+
+  $( The restricted universe is not a relation.  (Contributed by AV,
+     6-Apr-2022.) $)
+  nrelu $p |- -. Rel _U $=
+    ( vx cuu wrel cvv cxp wss cv c0 wne wnel wa wn wcel df-nel uex ssel syl5com
+    con3d biimtrid imp exnopn0 exlimiiv df-rel mtbir ) BCBDDEZFZAGZHIZUGUEJZKUF
+    LZAUHUIUJUIUGUEMZLUHUJUGUENUHUFUKUHUGBMUFUKAOBUEUGPQRSTAUAUBBUCUD $.
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Theorems about the empty set - expressed by the restricted universe
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  $( The empty set is not an inhabited set.  (Contributed by AV,
+     31-Mar-2022.) $)
+  0ninh $p |- (/) e/ _U $=
+    ( c0 cuu wnel cvv wceq wo eqid olci nelub mpbir ) ABCADCZAAEZFLKAGHAIJ $.
+
+  $( If a set has elements, then it is not empty.  (Contributed by AV,
+     30-Mar-2022.) $)
+  elelu $p |- ( ( B e. A /\ A e. V ) -> A e. _U ) $=
+    ( wcel wa cvv c0 wne cuu ne0i elex anim12ci uelb sylibr ) BADZACDZEAFDZAGHZ
+    EAIDORPQABJACKLAMN $.
+
+  $( If the empty set is not an element of a class, the class is a subset of
+     the restricted universe.  (Contributed by AV, 5-Apr-2022.) $)
+  0nelssu $p |- ( (/) e/ A -> A C_ _U ) $=
+    ( c0 wnel cvv csn cdif cuu cin wceq wss wn df-nel disjsn sylbb2 disj2 sylib
+    wcel df-u sseqtrrdi ) BACZADBEZFZGTAUAHBIZAUBJTBAQKUCBALABMNAUAOPRS $.
+
+  ${
+    elelui.1 $e |- B e. A $.
+    elelui.2 $e |- A e. _V $.
+    $( If a set has elements, then it is not empty.  Inference form of
+       ~ elelu .  (Contributed by AV, 30-Mar-2022.) $)
+    elelui $p |- A e. _U $=
+      ( wcel cvv cuu elelu mp2an ) BAEAFEAGECDABFHI $.
+  $}
+
+  $( The universal class is not an inhabited set.  (Contributed by AV,
+     30-Mar-2022.) $)
+  vnelu $p |- _V e/ _U $=
+    ( cvv cuu nvel nelir ) ABBCD $.
+
+  ${
+    eluexf.1 $e |- F/_ x A $.
+    $( An inhabited set has at least one element.  Proposition 5.17(1) of
+       [TakeutiZaring] p. 20.  This version of ~ eluex requires only that ` x `
+       not be free in, rather than not occur in, ` A ` .  (Contributed by AV,
+       30-Mar-2022.) $)
+    eluexf $p |- ( A e. _U <-> ( A e. _V /\ E. x x e. A ) ) $=
+      ( cuu wcel cvv c0 wne wa cv wex uelb n0f anbi2i bitri ) BDEBFEZBGHZIPAJBE
+      AKZIBLQRPABCMNO $.
+  $}
+
+  ${
+    $d x A $.
+    $( A nonempty class has at least one element.  Proposition 5.17(1) of
+       [TakeutiZaring] p. 20.  (Contributed by AV, 30-Mar-2022.) $)
+    eluex $p |- ( A e. _U <-> ( A e. _V /\ E. x x e. A ) ) $=
+      ( nfcv eluexf ) ABABCD $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The restricted universal class is the class of all _inhabited_ sets,
+       i.e., the sets which have at least one element.  (Contributed by AV,
+       30-Mar-2022.) $)
+    uinhab $p |- _U = { x | E. z z e. x } $=
+      ( vy cuu wel wex cab cv cvv wcel wa vex biantrur elequ2 exbidv elab eluex
+      weq 3bitr4ri eqriv ) CDBAEZBFZAGZBCEZBFZCHZIJZUEKUFUCJUFDJUGUECLZMUBUEAUF
+      UHACRUAUDBACBNOPBUFQST $.
+  $}
+
+  ${
+    $d x y $.
+    $( The restricted universal class is the class of all nonempty sets.
+       (Contributed by AV, 2-Apr-2022.) $)
+    ueqn0 $p |- _U = { x | x =/= (/) } $=
+      ( vy cuu wel wex cab cv c0 wne uinhab n0 bicomi abbii eqtri ) CBADBEZAFAG
+      ZHIZAFABJOQAQOBPKLMN $.
+  $}
+
+  ${
+    $d x A $.  $d x ph $.
+    reximdua0.1 $e |- ( ( ph /\ x e. A ) -> ps ) $.
+    $( Restricted existence deduced from nonempty set.  (Contributed by AV,
+       30-Mar-2022.) $)
+    reximdua0 $p |- ( ( ph /\ A e. _U ) -> E. x e. A ps ) $=
+      ( cuu wcel wa cv wex wrex ex ancld eximdv cvv eluex simprbi df-rex sylibr
+      impel ) ADFGZHCIDGZBHZCJZBCDKAUBCJZUDUAAUBUCCAUBBAUBBELMNUADOGUECDPQTBCDR
+      S $.
+  $}
+
+  ${
+    $d A x $.
+    $( There is an element in a nonempty set which is an element of the set.
+       (Contributed by AV, 30-Mar-2022.) $)
+    urex $p |- ( A e. _U -> E. x e. A x e. A ) $=
+      ( cvv wcel cv wex wa cuu wrex id ancli eximi adantl eluex df-rex 3imtr4i
+      ) BCDZAEBDZAFZGRRGZAFZBHDRABISUAQRTARRRJKLMABNRABOP $.
+
+    $d B x $.
+    $( There is an element in a class with a nonempty subset which is an
+       element of the subset.  (Contributed by AV, 30-Mar-2022.) $)
+    ssrexu $p |- ( ( A C_ B /\ A e. _U ) -> E. x e. B x e. A ) $=
+      ( wss cv wcel wrex cuu ssrexv urex impel ) BCDAEBFZABGLACGBHFLABCIABJK $.
+  $}
+
+  ${
+    $d A x $.
+    $( A case of equivalence of "at most one" and "only one" for nonempty sets.
+       (Contributed by AV, 30-Mar-2022.) $)
+    moeuu $p |- ( A e. _U -> ( E* x x e. A <-> E! x x e. A ) ) $=
+      ( cuu wcel cv wmo wex wa weu cvv eluex simprbi biantrurd dfeu bitr4di ) B
+      CDZAEBDZAFZQAGZRHQAIPSRPBJDSABKLMQANO $.
+  $}
+
+  ${
+    $d x A $.  $d x u $.
+    $( Each inhabited set contains another set, i.e., is not empty.
+       (Contributed by AV, 31-Mar-2022.) $)
+    eluralex $p |- A. x e. _U E. u u e. x $=
+      ( c0 cuu wcel wn wel wex wral 0ninh neli n0el mpbi ) CDEFBAGBHADICDJKABDL
+      M $.
+  $}
+
+  ${
+    $d x y A $.
+    $( A condition which implies the existence of a unique element of an
+       inhabited set.  (Contributed by AV, 31-Mar-2022.) $)
+    eqeuelu $p |- ( ( A e. _U /\ A. x A. y ( ( x e. A /\ y e. A ) -> x = y ) )
+                   -> E! x x e. A ) $=
+      ( cuu wcel c0 wne cv wa weq wi wal weu uel0 eqeuel sylan ) CDECFGAHCEZBHC
+      EIABJKBLALQAMCNABCOP $.
+  $}
+
+  $( If the difference of two sets is not empty, then the sets are not equal.
+     (Contributed by AV, 31-Mar-2022.) $)
+  difn0u $p |- ( ( A \ B ) e. _U -> A =/= B ) $=
+    ( cdif cuu wcel c0 wne uel0 difn0 syl ) ABCZDEKFGABGKHABIJ $.
+
+  $( A proper subclass of a set has a nonempty difference.  (Contributed by AV,
+     31-Mar-2022.) $)
+  pssdifn0u $p |- ( ( A C_ B /\ A =/= B /\ B e. C ) -> ( B \ A ) e. _U ) $=
+    ( wss wne wcel w3a cdif cvv c0 pssdifn0 3adant3 difexg 3ad2ant3 elud ) ABDZ
+    ABEZBCFZGBAHZIPQSJERABKLRPSIFQBACMNO $.
+
+  $( A proper subclass of a set has a nonempty difference.  (Contributed by AV,
+     31-Mar-2022.) $)
+  pssdifu $p |- ( ( A C. B /\ B e. C ) -> ( B \ A ) e. _U ) $=
+    ( wpss wcel wa wss wne w3a cuu df-pss biimpi anim1i df-3an sylibr pssdifn0u
+    cdif syl ) ABDZBCEZFZABGZABHZTIZBAQJEUAUBUCFZTFUDSUETSUEABKLMUBUCTN
+    OABCPR $.
+
+  $( The difference between a class and itself is not an inhabited set.
+     (Contributed by AV, 31-Mar-2022.) $)
+  difidu $p |- ( A \ A ) e/ _U $=
+    ( cdif cuu wnel c0 0ninh wceq wb difid neleq1 ax-mp mpbir ) AABZCDZECDZFMEG
+    NOHAIMECJKL $.
+
+  ${
+    $d x A $.
+    $( Nonempty restricted class abstraction.  (Contributed by AV,
+       31-Mar-2022.) $)
+    rabu $p |- ( A e. V -> ( { x e. A | ph } e. _U <-> E. x e. A ph ) ) $=
+      ( wcel crab cuu c0 wne wrex cvv wa uelb a1i rabexg biantrurd bicomd bitrd
+      wb rabn0 ) CDEZABCFZGEZUBHIZABCJZUAUCUBKEZUDLZUDUCUGSUAUBMNUAUDUGUAUFUDAB
+      CDOPQRUDUESUAABCTNR $.
+  $}
+
+  $( The intersection of a class with the class of inhabited sets is itself
+     without the empty set.  (Contributed by AV, 1-Apr-2022.) $)
+  inu $p |- ( A i^i _U ) = ( A \ { (/) } ) $=
+    ( cuu cin cvv c0 csn cdif df-u ineq2i invdif eqtri ) ABCADEFZGZCALGBMAHIALJ
+    K $.
+
+  $( The intersection of a class not containing the empty set with the class of
+     inhabited sets is itself.  (Contributed by AV, 1-Apr-2022.) $)
+  inun0 $p |- ( (/) e/ A -> ( A i^i _U ) = A ) $=
+    ( c0 wnel cuu cin csn cdif inu wceq wn df-nel disjsn sylbb2 disjdif2 eqtrid
+    wcel syl ) BACZADEABFZGZAAHRASEBIZTAIRBAPJUABAKABLMASNQO $.
+
+  $( The union of a class not containing the empty set with the class of
+     inhabited sets is the class of inhabited sets.  (Contributed by AV,
+     1-Apr-2022.) $)
+  0nelunu $p |- ( (/) e/ A -> ( A u. _U ) = _U ) $=
+    ( c0 wnel cvv csn cdif cun cuu undif3 wceq unv a1i cin incom wcel wn df-nel
+    disjsn eqtrid df-u sylbb2 disjdif2 syl difeq12d uneq2i 3eqtr4g ) BACZADBEZF
+    ZGZUIAHGHUGUJADGZUHAFZFUIADUHIUGUKDULUHUKDJUGAKLUGUHAMZBJULUHJUGUMAUHMZBUHA
+    NUGBAOPUNBJBAQABRUASUHAUBUCUDSHUIATUETUF $.
+
+  $( Any subset of the empty set is empty.  (Contributed by AV, 1-Apr-2022.) $)
+  ss0nub $p |- ( A C_ (/) <-> ( A e. _V /\ A e/ _U ) ) $=
+    ( c0 wss wceq cvv wcel cuu wnel ss0b 0ex 0ninh pm3.2i neleq1 anbi12d mpbiri
+    wa eleq1 wo wi nelub pm2.24nel com12 ax-1 jaoi sylbi impcom impbii bitri )
+    ABCABDZAEFZAGHZPZAIUIULUIULBEFZBGHZPUMUNJKLUIUJUMUKUNABEQABGMNOUKUJUIUKAEHZ
+    UIRUJUISZATUOUPUIUJUOUIUIAEUAUBUIUJUCUDUEUFUGUH $.
+
+  $( The union of two inhabited sets is an inhabited set.  (Contributed by AV,
+     1-Apr-2022.) $)
+  unu $p |- ( ( A e. _U /\ B e. _U ) -> ( A u. B ) e. _U ) $=
+    ( cvv wcel c0 wne wa cun cuu unexg wceq wn wo neneq adantr orcd df-ne ianor
+    un00 uelb xchnxbi bitri sylibr anim12i an4s anbi12i 3imtr4i ) ACDZAEFZGZBCD
+    ZBEFZGZGABHZCDZUNEFZGZAIDZBIDZGUNIDUHUKUIULUQUHUKGUOUIULGZUPABCCJUTAEKZLZBE
+    KZLZMZUPUTVBVDUIVBULAENOPUPUNEKZLVEUNEQVAVCGVEVFVAVCRABSUAUBUCUDUEURUJUSUMA
+    TBTUFUNTUG $.
+
+  $( Two sets are not inhabited sets iff their union is not an inhabited set.
+     (Contributed by AV, 1-Apr-2022.) $)
+  nuunnu $p |- ( ( A e. _V /\ B e. _V ) -> ( ( A e/ _U /\ B e/ _U )
+                                            <-> ( A u. B ) e/ _U ) ) $=
+    ( cvv wcel wa wnel c0 wceq wo cuu pm2.24nel com12 a1d olcd jaoi sylbi
+    sylbir wi impcom nelub cun impd adantl un00 biimpi expcom imp unexb simpl
+    simpr ex jca impbid anbi12i 3bitr4g ) ACDZBCDZEZACFZAGHZIZBCFZBGHZIZEZABUAZ
+    CFZVFGHZIZAJFZBJFZEVFJFURVEVIVEURVIVAVDURVIRZUSVDVLRUTUSVLVDUSUPUQVIUPUSUQV
+    IRZVMACKLUBMVDUTVLVBUTVLRVCVBVLUTURVBVIUQVBVIRUPVIBCKUCLMUTVCVLUTVCEZVIURVN
+    VHVGVNVHABUDZUENMUFOLOUGLURVIVEURVIEZVAVDVPUTUSVIURUTVGURUTRVHURVGUTURVFCDZ
+    VGUTRABUHZUTVFCKPLVHUTURVHVNUTVOUTVCUIQMOSNVPVCVBVIURVCVGURVCRVHURVGVCURVQV
+    GVCRVRVCVFCKPLVHVCURVHVNVCVOUTVCUJQMOSNULUKUMVJVAVKVDATBTUNVFTUO $.
+
+  $( Only the universal class or the class of all inhabited sets have the class
+     of all inhabited sets as a subclass.  (Contributed by AV, 1-Apr-2022.) $)
+  uss $p |- ( _U C_ A <-> ( A = _V \/ A = _U ) ) $=
+    ( cuu wss cvv wceq wo c0 csn cdif df-u sseq1i cun ssundif vss wcel wi snssi
+    ssequn1 sylib sylbi eqeq1d orc biimtrdi wn wa uncom difun2 eqtri difsn
+    eqtrid difeq1i difeq1 sylan9req eqtr4di ex pm2.61i sylbir ssv sseq2 mpbiri
+    eqimss2 olcd jaoi impbii ) BACZADEZABEZFZVEDGHZIZACZVHBVJAJKVKDVIALZCZVHDVI
+    AMVMVLDEZVHVLNGAOZVNVHPVOVNVFVHVOVLADVOVIACVLAEGAQVIARSUAVFVGUBUCVOUDZVNVHV
+    PVNUEZVGVFVQAVJBVPVNAVLVIIZVJVPVRAVIIZAVRAVILZVIIVSVLVTVIVIAUFUKAVIUGUHGAUI
+    UJVLDVIULUMJUNVBUOUPTUQTVFVEVGVFVEBDCBURADBUSUTBAVAVCVD $.
+
+  $( A class is a proper subset of its union with a disjoint inhabited set.
+     (Contributed by AV, 1-Apr-2022.) $)
+  disjpssu $p |- ( ( ( A i^i B ) = (/) /\ B e. _U ) -> A C. ( A u. B ) ) $=
+    ( cuu wcel cin c0 wceq cun wpss cvv wi uelb disjpss expcom simplbiim impcom
+    wne ) BCDZABEFGZAABHIZRBJDBFQZSTKBLSUATABMNOP $.
+
+  $( The intersection of a set and a class with a common member is nonempty.
+     (Contributed by AV, 1-Apr-2022.) $)
+  inelcmu $p |- ( ( B e. V /\ A e. B /\ A e. C ) -> ( B i^i C ) e. _U ) $=
+    ( wcel w3a cin cvv c0 wne inelcm 3adant1 inex1g 3ad2ant1 elud ) BDEZABEZACE
+    ZFBCGZHQRSIJPABCKLPQSHERBCDMNO $.
+
+  ${
+    $d x A $.
+    $( Theorem 19.2 of [Margaris] p. 89 with restricted quantifiers (compare
+       ~ 19.2 ).  The restricted version is valid only when the domain of
+       quantification is an inhabited set.  This theorem is an example for
+       dealing with inhabited sets, border cases need not be considered.
+       (Contributed by AV, 1-Apr-2022.) $)
+    r19.2zu $p |- ( ( A e. _U /\ A. x e. A ph ) -> E. x e. A ph ) $=
+      ( cuu wcel c0 wne wral wrex uel0 r19.2z sylan ) CDECFGABCHABCICJABCKL $.
+  $}
+
+  ${
+    $d x A $.
+    r19.3rzuf.1 $e |- F/ x ph $.
+    $( Restricted quantification of wff not containing quantified variable.
+       (Contributed by AV, 1-Apr-2022.) $)
+    r19.3rzuf $p |- ( A e. _U -> ( ph <-> A. x e. A ph ) ) $=
+      ( cuu wcel c0 wne wral wb uel0 r19.3rz syl ) CEFCGHAABCIJCKABCDLM $.
+
+    $( Restricted quantifier version of Theorem 19.28 of [Margaris] p. 90.  It
+       is valid only when the domain of quantification is inhabited.
+       (Contributed by AV, 1-Apr-2022.) $)
+    r19.28zuf $p |- ( A e. _U ->
+                   ( A. x e. A ( ph /\ ps ) <-> ( ph /\ A. x e. A ps ) ) ) $=
+      ( cuu wcel c0 wne wa wral wb uel0 r19.28z syl ) DFGDHIABJCDKABCDKJLDMABCD
+      ENO $.
+  $}
+
+  ${
+    $d x A $.  $d x ph $.
+    $( Restricted quantification of wff not containing quantified variable.
+       (Contributed by AV, 2-Apr-2022.) $)
+    r19.3rzu $p |- ( A e. _U -> ( ph <-> A. x e. A ph ) ) $=
+      ( nfv r19.3rzuf ) ABCABDE $.
+
+    $( Restricted quantification of wff not containing quantified variable.
+       (Contributed by AV, 2-Apr-2022.) $)
+    r19.9rzu $p |- ( A e. _U -> ( ph <-> E. x e. A ph ) ) $=
+      ( cuu wcel c0 wne wrex wb uel0 r19.9rzv syl ) CDECFGAABCHICJABCKL $.
+
+    $( Restricted quantifier version of Theorem 19.28 of [Margaris] p. 90.  It
+       is valid only when the domain of quantification is inhabited.
+       (Contributed by AV, 2-Apr-2022.) $)
+    r19.28zu $p |- ( A e. _U ->
+                   ( A. x e. A ( ph /\ ps ) <-> ( ph /\ A. x e. A ps ) ) ) $=
+      ( nfv r19.28zuf ) ABCDACEF $.
+
+    $( Restricted quantifier version of Theorem 19.37 of [Margaris] p. 90.  It
+       is valid only when the domain of quantification is inhabited.
+       (Contributed by AV, 2-Apr-2022.) $)
+    r19.37zu $p |- ( A e. _U ->
+                   ( E. x e. A ( ph -> ps ) <-> ( ph -> E. x e. A ps ) ) ) $=
+      ( cuu wcel wrex wi wral r19.3rzu imbi1d r19.35 bicomi bitr2di ) DEFZABCDG
+      ZHACDIZPHZABHCDGZOAQPACDJKSRABCDLMN $.
+
+    $( Restricted version of Theorem 19.45 of [Margaris] p. 90.  (Contributed
+       by AV, 2-Apr-2022.) $)
+    r19.45zu $p |- ( A e. _U ->
+                   ( E. x e. A ( ph \/ ps ) <-> ( ph \/ E. x e. A ps ) ) ) $=
+      ( cuu wcel wrex wo r19.9rzu orbi1d r19.43 bicomi bitr2di ) DEFZABCDGZHACD
+      GZOHZABHCDGZNAPOACDIJRQABCDKLM $.
+  $}
+
+  ${
+    $d x A $.  $d x ps $.
+    $( Restricted version of Theorem 19.44 of [Margaris] p. 90.  (Contributed
+       by AV, 2-Apr-2022.) $)
+    r19.44zu $p |- ( A e. _U ->
+                   ( E. x e. A ( ph \/ ps ) <-> ( E. x e. A ph \/ ps ) ) ) $=
+      ( cuu wcel wrex wo r19.9rzu orbi2d r19.43 bicomi bitr2di ) DEFZACDGZBHOBC
+      DGZHZABHCDGZNBPOBCDIJRQABCDKLM $.
+  $}
+
+  ${
+    $d x A $.
+    r19.27zuf.1 $e |- F/ x ps $.
+    $( Restricted quantifier version of Theorem 19.27 of [Margaris] p. 90.  It
+       is valid only when the domain of quantification is inhabited.
+       (Contributed by AV, 2-Apr-2022.) $)
+    r19.27zuf $p |- ( A e. _U ->
+                   ( A. x e. A ( ph /\ ps ) <-> ( A. x e. A ph /\ ps ) ) ) $=
+      ( cuu wcel wral wa r19.3rzuf anbi2d r19.26 bicomi bitr2di ) DFGZACDHZBIPB
+      CDHZIZABICDHZOBQPBCDEJKSRABCDLMN $.
+  $}
+
+  ${
+    $d x A $.  $d x ps $.
+    $( Restricted quantifier version of Theorem 19.27 of [Margaris] p. 90.  It
+       is valid only when the domain of quantification is inhabited.
+       (Contributed by AV, 2-Apr-2022.) $)
+    r19.27zu $p |- ( A e. _U ->
+                   ( A. x e. A ( ph /\ ps ) <-> ( A. x e. A ph /\ ps ) ) ) $=
+      ( nfv r19.27zuf ) ABCDBCEF $.
+
+    $( Restricted quantifier version of Theorem 19.36 of [Margaris] p. 90.  It
+       is valid only when the domain of quantification is inhabited.
+       (Contributed by AV, 2-Apr-2022.) $)
+    r19.36zu $p |- ( A e. _U ->
+                   ( E. x e. A ( ph -> ps ) <-> ( A. x e. A ph -> ps ) ) ) $=
+      ( cuu wcel wral wi wrex r19.9rzu imbi2d r19.35 bicomi bitr2di ) DEFZACDGZ
+      BHPBCDIZHZABHCDIZOBQPBCDJKSRABCDLMN $.
+  $}
+
+  ${
+    $d x A $.
+    $( Vacuous quantification is always true.  (Contributed by AV,
+       2-Apr-2022.) $)
+    nural $p |- ( ( A e. V /\ A e/ _U ) -> A. x e. A ph ) $=
+      ( cuu wnel wcel wral cvv c0 wceq wo wi nelub pm2.24nel elex syl11 rzal
+      a1d jaoi sylbi impcom ) CEFZCDGZABCHZUCCIFZCJKZLUDUEMZCNUFUHUGCIGUFUEUDUE
+      CIOCDPQUGUEUDABCRSTUAUB $.
+
+    $( Restricted existential quantification implies its restriction is
+       inhabited.  (Contributed by AV, 2-Apr-2022.) $)
+    rexu $p |- ( ( A e. V /\ E. x e. A ph ) -> A e. _U ) $=
+      ( wcel wrex wa cvv c0 wne cuu elex rexn0 anim12i uelb sylibr ) CDEZABCFZG
+      CHEZCIJZGCKEQSRTCDLABCMNCOP $.
+  $}
+
+  ${
+    $d A x $.
+    $( A contradiction concerning restricted generalization for an inhabited
+       set implies anything.  (Contributed by AV, 2-Apr-2022.) $)
+    ralnralallu $p |- ( A e. _U
+                       -> ( ( A. x e. A ph /\ A. x e. A -. ph ) -> ps ) ) $=
+      ( cuu wcel c0 wne wral wn wa wi uel0 ralnralall syl ) DEFDGHACDIAJCDIKBLD
+      MABCDNO $.
+  $}
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Theorems about unordered/ordered pairs - expressed by the restricted universe
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  $( A class is an inhabited set iff it is not empty and a member of its
+     singleton.  (Contributed by AV, 2-Apr-2022.) $)
+  snidub $p |- ( A e. _U <-> ( A e. { A } /\ A =/= (/) ) ) $=
+    ( cuu wcel cvv c0 wne wa csn uelb snidb anbi1i bitri ) ABCADCZAEFZGAAHCZNGA
+    IMONAJKL $.
+
+  ${
+    snidu.1 $e |- A e. _U $.
+    $( An inhabited set is a member of its singleton.  (Contributed by AV,
+       2-Apr-2022.) $)
+    snidu $p |- A e. { A } $=
+      ( cuu wcel csn snidg ax-mp ) ACDAAEDBACFG $.
+  $}
+
+  $( A (proper) singleton is an inhabited set.  (Contributed by AV,
+     2-Apr-2022.) $)
+  snu $p |- ( A e. V -> { A } e. _U ) $=
+    ( wcel csn cvv snnzg snex a1i elud ) ABCZADZEABFKECJAGHI $.
+
+  ${
+    snui.1 $e |- A e. _V $.
+    $( A (proper) singleton is an inhabited set, infernce form of ~ snui .
+       (Contributed by AV, 2-Apr-2022.) $)
+    snui $p |- { A } e. _U $=
+      ( cvv wcel csn cuu snu ax-mp ) ACDAEFDBACGH $.
+  $}
+
+  $( A singleton of a nonempty class is inhabited iff the class is an inhabited
+     set.  (Contributed by AV, 3-Apr-2022.) $)
+  susnu $p |- ( A e. _U <-> ( { A } e. _U /\ A =/= (/) ) ) $=
+    ( cuu wcel csn c0 wne snu uel0 jca cvv uelb biimpri simplbiim anim1i sylibr
+    wa snnzb impbii ) ABCZADZBCZAEFZPZSUAUBABGAHIUCAJCZUBPSUAUDUBUATJCTEFZUDTKU
+    DUEAQLMNAKOR $.
+
+  $( A class is not an inhabited set iff it is empty or its singleton set is
+     not inhabited.  (Contributed by AV, 3-Apr-2022.) $)
+  nusnnu $p |- ( A e/ _U <-> ( { A } e/ _U \/ A = (/) ) ) $=
+    ( cuu wnel csn c0 wceq wo wn wcel nnel wne susnu bicomi df-ne anbi12i bitri
+    wa pm4.56 con4bii ) ABCZADZBCZAEFZGZTHABIZUDHZABJUEUBHZUCHZQZUFUEUABIZAEKZQ
+    UIALUJUGUKUHUGUJUABJMAENOPUBUCRPPS $.
+
+  $( A pair containing a set is an inhabited set.  (Contributed by AV,
+     3-Apr-2022.) $)
+  prug $p |- ( A e. V -> { A , B } e. _U ) $=
+    ( wcel cpr cvv prnzg prex a1i elud ) ACDZABEZFABCGLFDKABHIJ $.
+
+  ${
+    tpud.1 $e |- ( ph -> A e. _V ) $.
+    $( A triplet containing a set is an inhabited set.  Deduction form.
+       (Contributed by AV, 3-Apr-2022.) $)
+    tpud $p |- ( ph -> { A , B , C } e. _U ) $=
+      ( ctp cvv tpnzd wcel tpex a1i elud ) ABCDFZGABCDGEHMGIABCDJKL $.
+  $}
+
+  ${
+    $d A x $.  $d B x $.
+    $( Two ways to express that an inhabited set equals a singleton.
+       (Contributed by AV, 3-Apr-2022.) $)
+    ueqsn $p |- ( A e. _U -> ( A = { B } <-> A. x e. A x = B ) ) $=
+      ( cuu wcel c0 wne csn wceq cv wral wb uel0 eqsn syl ) BDEBFGBCHIAJCIABKLB
+      MABCNO $.
+  $}
+
+  ${
+    $d A x y z $.
+    $( An inhabited set is either a singleton or contains at least two
+       different elements.  (Contributed by AV, 3-Apr-2022.) $)
+    usnor2el $p |- ( A e. _U
+                     -> ( E. x e. A E. y e. A x =/= y \/ E. z A = { z } ) ) $=
+      ( cuu wcel c0 wne cv wrex csn wceq wex wo uel0 n0snor2el syl ) DEFDGHAIBI
+      HBDJADJDCIKLCMNDOABCDPQ $.
+  $}
+
+  $( Expansion of an ordered pair when the first member is not an inhabited
+     set.  (Contributed by AV, 3-Apr-2022.) $)
+  nuop0 $p |- ( A e/ _U -> ( <. A , B >. = (/) \/ A = (/) ) ) $=
+    ( cuu wnel cvv c0 wceq wo cop nelub wcel wn df-nel opprc1 sylbi orim1i ) AC
+    DAEDZAFGZHABIFGZRHAJQSRQAEKLSAEMABNOPO $.
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Theorems about power classes - expressed by the restricted universe
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  $( The power set of the empty set is an inhabited set.  (Contributed by AV,
+     2-Apr-2022.) $)
+  pw0u $p |- ~P (/) e. _U $=
+    ( c0 cpw csn cuu pw0 cvv wcel 0ex snu ax-mp eqeltri ) ABACZDEAFGLDG
+    HAFIJK $.
+
+  $( The power class of the restricted universe is the class of all sets not
+     containing the empty set.  (Contributed by AV, 2-Apr-2022.) $)
+  pwu $p |- ~P _U = { x | (/) e/ x } $=
+    ( cuu cpw cv cvv c0 csn cdif wss cab wnel df-u pweqi df-pw eqtri wceq disj2
+    cin bicomi bitri wcel wn disjsn df-nel abbii ) BCZADZEFGZHZIZAJZFUGKZAJUFUI
+    CUKBUILMAUINOUJULAUJUGUHRFPZULUMUJUGUHQSUMFUGUAUBZULUGFUCULUNFUGUDSTTUEO $.
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Well-defined functions
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+  According to the comment for ~ df-fv , "This particular definition is quite
+  convenient: it can be applied to any class and evaluates to the empty set
+  when it is not meaningful (as shown by ~ ndmfv and ~ fvprc )".  "To be not
+  meaningful" can be regarded as "not defined": For example, the division of a
+  complex number by 0 is not defined, see ~ 1div0 : ` ( 1 / 0 ) = (/) `.
+
+  On the other hand, the reverse is not always true, because ` ( F `` X ) ` can
+  be defined even if ` ( F `` X ) = (/) ` (this is the case when
+  ` (/) e. ran F `).  Therefore, it cannot be derived from ` ( F `` X ) = (/) `
+  that ` ( F `` X ) ` is "not defined", i.e., if ` X e/ dom F ` (which would be
+  the reverse of ~ ndmfv : ` ( -. A e. dom F -> ( F `` A ) = (/) ) `).  This
+  holds only if ` (/) e/ ran F `, see ~ ndmfvb .
+
+  This ambiguity of a function value being the empty set is often annoying and
+  requires additional assumptions (as in ~ ndmfvb ) or distinction of cases.
+
+  Therefore, an approach is suggested in the following to exclude the empty set
+  from the range of a function by definition.  We will call such functions
+  (as defined by ~ df-funu ) "well-defined functions", because it is indicated
+  by their function values if they are defined or not for a given argument.
+  The analogue of ~ ndmfvb is ~ dmfvub : ` ( FunU F -> ( X e. dom F `
+  ` <-> ( F `` X ) e. _U ) ) `.  The restricted universe ` _U ` (i.e., the
+  class of all inhabited sets), can be used to define well-defined functions
+  (` ran F C_ _U `) as well as to indicate that a function is defined for an
+  argument ` X ` (` ( F `` X ) e. _U `).  Therefore, ~ dmfvub can be described
+  as "the value of a well-defined function is an inhabited set iff the argument
+  is in its domain".
+
+$)
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Definition and basic theorems
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  $( Introduce new constant symbols. $)
+  $c FunU $. $( Well-defined function predicate $)
+
+  $( Extend the definition of a wff to include the well-defined function
+     predicate.  (Read: ` F ` is a well-defined function.) $)
+  wfunu $a wff FunU F $.
+
+  $( Define predicate that determines if some class ` F ` is a function with a
+     range not containing the empty set.  By this property, we are able to
+     distinguish if a function value is defined ( ` ( F `` X ) =/= (/) ` ) or
+     if it is not defined ( ` ( F `` X ) = (/) ` ).  With the ordinary
+     definition of a function ` Fun F ` , ` ( F `` X ) ` can be defined even if
+     ` ( F `` X ) = (/) ` (this is the case when ` (/) e. ran F ` ).  Because
+     of this property, we call such a function _well-defined function_.
+     (Contributed by AV, 3-Apr-2022.) $)
+  df-funu $a |- ( FunU F
+                   <-> ( Rel F /\ ( F o. `' F ) C_ _I /\ ran F C_ _U ) ) $.
+  ${
+    $( Alternate definition of a well-defined function.  (Contributed by AV,
+       3-Apr-2022.) $)
+    dffunu1 $p |- ( FunU F <-> ( Fun F /\ ran F C_ _U ) ) $=
+      ( wrel ccnv ccom cid wss crn cuu w3a wa wfun df-3an df-funu df-fun anbi1i
+      wfunu 3bitr4i ) ABZAACDEFZAGHFZIRSJZTJAPAKZTJRSTLAMUBUATANOQ $.
+
+    $d x y z F $.
+    $( Alternate definition of a well-defined function.  (Contributed by NM,
+       29-Dec-1996.)  (Revised by AV, 3-Apr-2022.) $)
+    dffunu2 $p |- ( FunU F <-> ( Rel F /\ A. x A. y ( x F y -> ( y e. _U
+                                          /\ A. z ( x F z -> y = z ) ) ) ) ) $=
+      ( cid wss cuu wa cv wbr wi wal wex copab 3bitri bicomi anbi1i bitri albii
+      anbi12i wfunu wrel ccnv ccom crn w3a wcel weq df-funu 3anass df-id sseq2i
+      df-co sseq1i ssopab2b rnssb 19.26 bitr4i 19.27v brcnv exbii imbi1i 19.23v
+      vex jcab impexp alcom 19.21v biancomi imbi2i anbi2i ) DUADUBZDDUCZUDZEFZD
+      UEGFZUFVLVOVPHZHVLAIZBIZDJZVSGUGZVRCIDJZBCUHZKZCLZHZKZBLALZHDUIVLVOVPUJVQ
+      WHVLVQVSVRVMJZWBHZAMZWCKZCLZVTAMWAKZHZBLZWGALZBLWHVQWMBLZWNBLZHWPVOWRVPWS
+      VOVNWCBCNZFWKBCNZWTFWREWTVNBCUKULVNXAWTBCADVMUMUNWKWCBCUOOABGDUPTWMWNBUQU
+      RWOWQBWOWLWNHZCLZVTWDWAHZKZALZCLZWQXCWOWLWNCUSPXBXFCXBVTWBHZAMZWCKZWNHZXH
+      WCKZVTWAKZHZALZXFWLXJWNWKXIWCWJXHAWIVTWBVSVRDBVDAVDUTQVAVBQXKXLALZXMALZHX
+      OXJXPWNXQXPXJXHWCAVCPXQWNVTWAAVCPTXLXMAUQURXNXEAXEXNXEVTWDKZXMHXNVTWDWAVE
+      XRXLXMXLXRVTWBWCVFPQRPSOSXGXECLZALWQXECAVGXSWGAXSVTXDCLZKWGVTXDCVHXTWFVTX
+      TWAWEWDWACUSVIVJRSROSWGBAVGOVKO $.
+
+    $d u v x y z F $.
+    $( Alternate definition of a well-defined function.  (Contributed by NM,
+       29-Dec-1996.)  (Revised by AV, 4-Apr-2022.)  Expanded BJ's
+       ~ bj-19.23bit and Peter Mazsa's ~ eqeltr in this proof. $)
+    dffunu3 $p |- ( FunU F <-> ( Rel F /\ A. x E. z A. y
+                                       ( x F y -> ( y = z /\ z e. _U ) ) ) ) $=
+      ( vu vv cuu wa cv wbr wceq wcel wi wal wex eleq1w bitri impcom jca alimi
+      wfunu wfun crn wss wrel dffunu1 dffun3 rnssb anbi12i anass cbvexvw imbi1i
+      breq1 albii breq2 exbidv imbi12d cbvalvw pm2.27 simpr 19.8a imim1i sylbir
+      sps adantr adantl mpbid exp31 com23 syld com13 alimdv eximdv sylbi imim2i
+      wb simpl eximi 19.12 19.29 eleq1 biimpar exlimiv imp syl ex alcoms impbii
+      anbi2i ) DUADUBZDUCGUDZHZDUEZAIZBIZDJZWOCIZKZWQGLZHZMZBNZCOZANZHZDUFWLWMW
+      PWRMZBNZCOZANZHZWPAOZWOGLZMZBNZHZXEWJXJWKXNABCDUGABGDUHUIXOWMXIXNHZHXEWMX
+      IXNUJXPXDWMXPXDXNXIXDXNEIZFIZDJZEOZXRGLZMZFNZXIXDMXNXQWODJZEOZXLMZBNYCXMY
+      FBXKYEXLWPYDAEWNXQWODUMUKULUNYFYBBFWOXRKZYEXTXLYAYGYDXSEWOXRXQDUOUPBFGPUQ
+      URQZYCXHXCAYCXGXBCYCXFXABWPXFYCWTWPXFWRYCWTMWPWRUSWPYCWRWTWPYCWRWTWPYCHZW
+      RHZWRWSYIWRUTYJXLWSYIXLWRYCWPXLYCXNWPXLMZYHXMYKBWPXKXLWPAVAVBVDVCRVEWRXLW
+      SVPYIBCGPVFVGSVHVIVJVKVLVMVLVNRXDXIXNXCXHAXBXGCXAXFBWTWRWPWRWSVQVOTVRTXDX
+      ACOZBNZANXNXCYMAXACBVSTYLXNBAYLANZXMBYNXKXLYNXKHYLWPHZAOXLYLWPAVTYOXLAYLW
+      PXLXAYKCWTXLWPWRXLWSWOWQGWAWBVOWCWDWCWEWFTWGWESWHWIQQQ $.
+
+    $( Alternate definition of a well-defined function.  (Contributed by NM,
+       29-Dec-1996.)  (Revised by AV, 3-Apr-2022.) $)
+    dffunu4 $p |- ( FunU F
+                    <-> ( Rel F /\ A. x A. y ( <. x , y >. e. F -> ( y e. _U
+                               /\ A. z ( <. x , z >. e. F -> y = z ) ) ) ) ) $=
+      ( wfunu wrel cv wbr cuu wcel weq wi wal wa cop dffunu2 df-br imbi1i albii
+      anbi2i imbi12i 2albii bitri ) DEDFZAGZBGZDHZUFIJZUECGZDHZBCKZLZCMZNZLZBMA
+      MZNUDUEUFODJZUHUEUIODJZUKLZCMZNZLZBMAMZNABCDPUPVCUDUOVBABUGUQUNVAUEUFDQUM
+      UTUHULUSCUJURUKUEUIDQRSTUAUBTUC $.
+
+    $( Alternate definition of a well-defined function.  (Contributed by NM,
+       29-Dec-1996.)  (Revised by AV, 4-Apr-2022.) $)
+    dffunu5 $p |- ( FunU F <-> ( Rel F /\ A. x E. z A. y
+                            ( <. x , y >. e. F -> ( y = z /\ z e. _U ) ) ) ) $=
+      ( wfunu wrel cv wbr weq cuu wcel wa wi wal wex dffunu3 df-br imbi1i albii
+      cop exbii anbi2i bitri ) DEDFZAGZBGZDHZBCICGJKLZMZBNZCOZANZLUDUEUFTDKZUHM
+      ZBNZCOZANZLABCDPULUQUDUKUPAUJUOCUIUNBUGUMUHUEUFDQRSUASUBUC $.
+  $}
+
+  $( A well-defined function is a relation.  (Contributed by NM, 1-Aug-1994.)
+     (Revised by AV, 5-Apr-2022.) $)
+  funurel $p |- ( FunU F -> Rel F ) $=
+    ( wfunu wrel ccnv ccom cid wss crn cuu df-funu simp1bi ) ABACAADEFGA
+    HIGAJK $.
+
+  $( A well-defined function is a function.  (Contributed by AV,
+     5-Apr-2022.) $)
+  funufun $p |- ( FunU F -> Fun F ) $=
+    ( wfunu wfun crn cuu wss dffunu1 simplbi ) ABACADEFAGH $.
+
+  $( The range of a well-defined function is a subset of the restricted
+     universe.  (Contributed by AV, 5-Apr-2022.) $)
+  funurnssu $p |- ( FunU F -> ran F C_ _U ) $=
+    ( wfunu wrel ccnv ccom cid wss crn cuu df-funu simp3bi ) ABACAADEFGA
+    HIGAJK $.
+
+  $( The range of a well-defined function does not contain the empty set.
+     (Contributed by AV, 5-Apr-2022.) $)
+  funu0nelrn $p |- ( FunU F -> (/) e/ ran F ) $=
+    ( wfunu crn cuu wss c0 wcel wn wnel funurnssu 0ninh neli ssel con3d
+    imbitrrdi df-nel mpisyl ) ABACZDEZFDGZHZFRIZAJFDKLSUAFRGZHUBSUCTRDFM
+    NFRPOQ $.
+
+  ${
+    $d y A $.  $d y F $.
+    $( A well-defined function has at most one value for each argument.
+       (Contributed by NM, 24-May-1998.)  (Revised by AV, 5-Apr-2022.) $)
+    funumo $p |- ( FunU F -> E* y A F y ) $=
+      ( wfunu wfun cv wbr wmo funufun funmo syl ) CDCEBAFCGAHCIABCJK $.
+
+    $( A well-defined function has at most one value for each argument.
+       (Contributed by AV, 5-Apr-2022.) $)
+    funurmo $p |- ( FunU F -> E* y e. _U A F y ) $=
+      ( wfunu cv wbr wmo cuu wrmo funumo mormo syl ) CDBAECFZAGMAHIABCJMAHKL $.
+  $}
+
+  $( A well-defined function does not contain the empty set.  (Contributed by
+     BJ, 26-Nov-2021.)  (Revised by AV, 5-Apr-2022.) $)
+  0nelfunu $p |- ( FunU F -> F C_ _U ) $=
+    ( wfunu wfun c0 wnel cuu wss funufun 0nelfun 0nelssu 3syl ) ABACDAEAFGAHAIA
+    JK $.
+
+  $( Subclass theorem for well-defined function predicate.  (Contributed by NM,
+     16-Aug-1994.)  (Revised by AV, 5-Apr-2022.) $)
+  funuss $p |- ( A C_ B -> ( FunU B -> FunU A ) ) $=
+    ( wss wrel ccnv ccom cid crn cuu w3a wfunu relss wi coss1 cnvss coss2 sstrd
+    syl sstr2 df-funu rnss 3anim123d 3imtr4g ) ABCZBDZBBEZFZGCZBHZICZJADZAAEZFZ
+    GCZAHZICZJBKAKUDUEUKUHUNUJUPABLUDUMUGCUHUNMUDUMBULFZUGABULNUDULUFCUQUGCABOU
+    LUFBPRQUMUGGSRUDUOUICUJUPMABUAUOUIISRUBBTATUC $.
+
+  $( Equality theorem for well-defined function predicate.
+     (Contributed by NM, 16-Aug-1994.)  (Revised by AV, 5-Apr-2022.) $)
+  funueq $p |- ( A = B -> ( FunU A <-> FunU B ) ) $=
+    ( wceq wfunu wss wi eqimss2 funuss syl eqimss impbid ) ABCZADZBDZLBAEMNFBAG
+    BAHILABENMFABJABHIK $.
+
+  ${
+    funueqi.1 $e |- A = B $.
+    $( Equality inference for the well-defined function predicate.
+       (Contributed by Jonathan Ben-Naim, 3-Jun-2011.)  (Revised by AV,
+       5-Apr-2022.) $)
+    funueqi $p |- ( FunU A <-> FunU B ) $=
+      ( wceq wfunu wb funueq ax-mp ) ABDAEBEFCABGH $.
+  $}
+
+  ${
+    funueqd.1 $e |- ( ph -> A = B ) $.
+    $( Equality deduction for the well-defined function function predicate.
+       (Contributed by NM, 23-Feb-2013.)  (Revised by AV, 5-Apr-2022.) $)
+    funueqd $p |- ( ph -> ( FunU A <-> FunU B ) ) $=
+      ( wceq wfunu wb funueq syl ) ABCEBFCFGDBCHI $.
+  $}
+
+  ${
+    nffunu.1 $e |- F/_ x F $.
+    $( Bound-variable hypothesis builder for a well-defined function.
+       (Contributed by NM, 30-Jan-2004.)  (Revised by AV, 5-Apr-2022.) $)
+    nffunu $p |- F/ x FunU F $=
+      ( wfunu wrel ccnv ccom cid wss crn cuu df-funu nfrel nfcnv nfco nfcv nfss
+      w3a nfrn nf3an nfxfr ) BDBEZBBFZGZHIZBJZKIZRABLUBUEUGAABCMAUDHABUCCABCNOA
+      HPQAUFKABCSAKPQTUA $.
+  $}
+
+  ${
+    $d A w y z $.  $d F w y z $.  $d V w y z $.  $d x w y z $.
+    $( Distribute proper substitution through the well-defined function
+       predicate.  (Contributed by Alexander van der Vekens, 23-Jul-2017.)
+       (Revised by AV, 5-Apr-2022.) $)
+    sbcfunug $p |- ( A e. V -> ( [. A / x ]. FunU F
+                                 <-> FunU [_ A / x ]_ F ) ) $=
+      ( vw vz vy wcel wrel cv wbr wa wi wal wex wsbc csb wfunu sbcal bitrid weq
+      sbcan sbcrel sbcex2 sbcimg sbcbr123 csbconstg breq12d sbcg imbi12d albidv
+      cuu bitrd exbidv anbi12d dffunu3 sbcbii 3bitr4g ) BDHZCIZEJZFJZCKZFGUAGJU
+      LHLZMZFNZGOZENZLZABPZABCQZIZVAVBVKKZVDMZFNZGOZENZLZCRZABPVKRVJUTABPZVHABP
+      ZLUSVRUTVHABUBUSVTVLWAVQABCDUCWAVGABPZENUSVQVGEABSUSWBVPEWBVFABPZGOUSVPVF
+      GABUDUSWCVOGWCVEABPZFNUSVOVEFABSUSWDVNFUSWDVCABPZVDABPZMVNVCVDABDUEUSWEVM
+      WFVDWEABVAQZABVBQZVKKUSVMABVAVBCUFUSWGVAWHVBVKABVADUGABVBDUGUHTVDABDUIUJU
+      MUKTUNTUKTUOTVSVIABEFGCUPUQEFGVKUPUR $.
+  $}
+
+  ${
+    $d y A $.  $d y F $.
+    $( There is exactly one value of a well-defined function.  (Contributed by
+       NM, 22-Apr-2004.)  (Revised by AV, 5-Apr-2022.) $)
+    funueu $p |- ( ( FunU F /\ A F B ) -> E! y A F y ) $=
+      ( wfunu wbr wa cv wex weu cdm wcel wrel funurel releldm sylan ibi syl wmo
+      eldmg wi funumo adantr moeu sylib mpd ) DEZBCDFZGZBAHDFZAIZUJAJZUIBDKZLZ
+      UKUGDMUHUNDNBCDOPUNUKABDUMTQRUIUJASZUKULUAUGUOUHABDUBUCUJAUDUEUF $.
+
+    $( There is exactly one value of a well-defined function.  (Contributed by
+       NM, 3-Aug-1994.)  (Revised by AV, 5-Apr-2022.) $)
+    funueu2 $p |- ( ( FunU F /\ <. A , B >. e. F )
+                    -> E! y <. A , y >. e. F ) $=
+      ( cop wcel wfunu wbr cv weu df-br wa funueu eubii sylib sylan2br ) BCEDFD
+      GZBCDHZBAIZEDFZAJZBCDKQRLBSDHZAJUAABCDMUBTABSDKNOP $.
+
+    $d y B $.
+    $( There is exactly one value of a well-defined function.  (Contributed by
+       AV, 5-Apr-2022.) $)
+    funureu $p |- ( ( FunU F /\ A F B ) -> E! y e. _U A F y ) $=
+      ( wfunu wbr wa cv cuu wreu weu funueu wcel wi crn wrel funurel relelrn ex
+      syl funurnssu sseld syld adantr imp reueubd mpbird ) DEZBCDFZGZBAHZDFZAIJ
+      ULAKABCDLUJULAIUJULUKIMZUHULUMNUIUHULUKDOZMZUMUHDPZULUONDQUPULUOBUKDRSTUH
+      UNIUKDUAUBUCUDUEUFUG $.
+
+    $( There is exactly one value of a well-defined function.  (Contributed by
+       AV, 5-Apr-2022.) $)
+    funureu2 $p |- ( ( FunU F /\ <. A , B >. e. F )
+                    -> E! y e. _U <. A , y >. e. F ) $=
+      ( cop wcel wfunu wbr cv cuu wreu df-br wa funureu reubii sylib sylan2br )
+      BCEDFDGZBCDHZBAIZEDFZAJKZBCDLRSMBTDHZAJKUBABCDNUCUAAJBTDLOPQ $.
+  $}
+
+  ${
+    $d x y F $.
+    $( Alternate definition of a well-defined function.  (Contributed by NM,
+       4-Nov-2002.)  (Revised by AV, 7-Apr-2022.) $)
+    dffunu8 $p |- ( FunU F <-> ( Rel F /\ A. x e. dom F
+                                      ( E! y e. _U x F y /\ -. x F (/) ) ) ) $=
+      ( cuu wa cv wreu c0 wn wcel wex wi wal adantr jca ex cvv wb sylib sylbi
+      wfunu wfun crn wss wrel wbr weu cdm wral dffunu1 dffun8 anbi1i anass ssel
+      vex brelrn impel simpr eximdv euex ax-gen euim com12 adantl mp2and df-reu
+      a1i sylibr 0ninh neli mtoi 0ex nsyl3 con2d impcom ralimdva csn wrex breq2
+      cun rexsn reuun2 sylnbir biimparc a1d expimpd sylbir imp wceq uun0v ax-mp
+      reueq1 reuv expdimp ralimia df-ral breldm con3i pm2.21d alrimiv eximi syl
+      pm3.22 eupickbi mpbid ja alimi rnssb2 impbii anbi2i bitri 3bitri ) CUACUB
+      ZCUCZDUDZECUEZAFZBFZCUFZBUGZACUHZUIZEZXOEZXPXSBDGZXQHCUFZIZEZAYAUIZEZCUJX
+      MYCXOABCUKULYDXPYBXOEZEYJXPYBXOUMYKYIXPYKYIXOYBYIXOXTYHAYAXOXQYAJZEZXTYHY
+      MXTEZYEYGYNXRDJZXSEZBUGZYEYNYPBKZYPXSLZBMZYQYMXSBKYRXTYMXSYPBYMXSYPYMXSEY
+      OXSYMXRXNJZYOXSXOUUAYOLYLXNDXRUNNXQXRCAUOZBUOZUPUQYMXSUROPUSXSBUTUQYTYNYS
+      BYOXSURVAVGXTYRYTEZYQLYMUUDXTYQYPXSBVBVCVDVEXSBDVFZVHYMYGXTYLXOYGYLYFXOYF
+      XOILYLXOHXNJZYFXOUUFHDJHDVIVJXNDHUNVKXQHCUUBVLUPVMVGVNVONOPVPVOYIYBXOYHXT
+      AYAYHYLXTYEYGYLXTYEYQYGYLEZXTLUUEYQUUGXTYQUUGEZXSBQGZXTUUHXSBDHVQZVTZGZUU
+      IYQUUGUULYQYEUUGUULLUUEYEYGYLUULYHUULYLYGUULYEYFXSBUUJVRUULYERXSYFBHVLXRH
+      XQCVSWAXSBDUUJWBWCWDZWEWFWGWHUUKQWIUULUUIRWJXSBUUKQWLWKZSXSBWMZSPTWNVCWOY
+      IXSYOLZBMZAMZXOYIYLYHLZAMUURYHAYAWPUUSUUQAYLYHUUQYLIZUUPBUUTXSYOXSYLXQXRC
+      UUBUUCWQWRWSWTYHXSYOEZBKZUUQYEUVBYGYEYQUVBUUEYQYRUVBYPBUTYPUVABYOXSXCXAXB
+      TNYHXTUVBUUQRYHUUIXTYHUULUUIUUMUUNSUUOSXSYOBXDXBXEXFXGTABDCXHVHOXI
+      XJXKXL $.
+
+    $( Alternate definition of a well-defined function.  (Contributed by NM,
+       28-Mar-2007.)  (Revised by AV, 7-Apr-2022.) $)
+    dffunu9 $p |- ( FunU F <-> ( Rel F /\ A. x e. dom F E* y e. ran F x F y
+                                 /\ ran F C_ _U ) ) $=
+      ( wfun crn cuu wss wa wrel cv wbr wrmo cdm wral w3a dffun9 anbi1i dffunu1
+      wfunu df-3an 3bitr4i ) CDZCEZFGZHCIZAJBJCKBUCLACMNZHZUDHCSUEUFUDOUBUGUDAB
+      CPQCRUEUFUDTUA $.
+  $}
+
+  $( The identity relation restricted to the restricted universe is a
+     well-defined function.  (Contributed by NM, 30-Apr-1998.)  (Revised by AV,
+     5-Apr-2022.) $)
+  funui $p |- FunU ( _I |` _U ) $=
+    ( cid cuu cres wrel ccnv ccom wss crn relres cnvresid coeq2i coires1 residm
+    wfunu 3eqtri resss eqsstri rnresi eqimssi df-funu mpbir3an ) ABCZNUBDUBUBEZ
+    FZAGUBHZBGABIUDUBAUDUBUBFUBBCUBUCUBUBBJKUBBLABMOABPQUEBBRSUBTUA $.
+
+  $( The universe is not a well-defined function.  (Contributed by Raph Levien,
+     27-Jan-2004.)  (Revised by AV, 5-Apr-2022.) $)
+  nfunuv $p |- -. FunU _V $=
+    ( cvv wfunu wfun crn cuu wss wa nfunv intnanr dffunu1 mtbir ) ABACZADEFZGLM
+    HIAJK $.
+
+  $( The restricted universe is not a well-defined function.  (Contributed by
+     AV, 6-Apr-2022.) $)
+  nfunuu $p |- -. FunU _U $=
+    ( cuu wfunu wrel nrelu funurel mto ) ABACDAEF $.
+
+  ${
+    $d x y $.  $d y A $.
+    $( A class of ordered pairs of values is a well-defined function.
+       (Contributed by NM, 14-Nov-1995.)  (Revised by AV, 8-Apr-2022.) $)
+    funuopabeq $p |- FunU { <. x , y >. | ( y = A /\ y =/= (/) ) } $=
+      ( cv wceq c0 wne wa copab wfunu crn cuu wss funopab4 ancom opabbii funeqi
+      wfun mpbir wex cab rnopab wcel uex exlimiv abssi eqsstri dffunu1 mpbir2an
+      adantl ) BDZCEZUKFGZHZABIZJUORZUOKZLMUPUMULHZABIZRUMABCNUOUSUNURABULUMOPQ
+      SUQUNATZBUALUNABUBUTBLUNUKLUCZAUMVAULBUDUJUEUFUGUOUHUI $.
+
+    $( A class of ordered pairs of values in the form used by ~ df-mpt is a
+       well-defined function.  (Contributed by NM, 17-Feb-2013.)  (Revised by
+       AV, 8-Apr-2022.) $)
+    funuopab4 $p |- FunU { <. x , y >. | ( ph /\ y = A /\ y =/= (/) ) } $=
+      ( cv wceq c0 wne w3a copab wa wss wfunu 3simpc ssopab2i funuopabeq funuss
+      mp2 ) ACEZDFZSGHZIZBCJZTUAKZBCJZLUEMUCMUBUDBCATUANOBCDPUCUEQR $.
+  $}
+
+  ${
+    $d A y $.  $d B y $.  $d x y $.
+    $( Condition for a function in maps-to notation to be a well-defined
+       function.  (Contributed by Mario Carneiro, 13-Jan-2013.)  (Revised by
+       AV, 8-Apr-2022.) $)
+    funumpt $p |- ( A. x e. A B e. _U -> FunU ( x e. A |-> B ) ) $=
+      ( vy cuu wcel wral cv wceq wa copab wfunu cmpt c0 wne w3a funuopab4 nfra1
+      nfv wi rsp uel0 wb neeq1 eqcoms syl5ibcom syl6 impd pm4.71d df-3an bicomi
+      bitr2di opabbid funueqd mpbii df-mpt funueqi sylibr ) CEFZABGZAHBFZDHZCIZ
+      JZADKZLZABCMZLUTVAVCVBNOZPZADKZLVFVAADCQUTVJVEUTVIVDADUSABRUTDSUTVDVDVHJZ
+      VIUTVDVHUTVAVCVHUTVAUSVCVHTUSABUAUSCNOZVCVHCUBVLVHUCCVBCVBNUDUEUFUGUHUIVI
+      VKVAVCVHUJUKULUMUNUOVGVEADBCUPUQUR $.
+  $}
+
+  ${
+    funumpt2.1 $e |- F = ( x e. A |-> B ) $.
+    $( Well-defined functionality of a class given by a "maps to" notation.
+       (Contributed by FL, 17-Feb-2008.)  (Revised by AV, 8-Apr-2022.) $)
+    funumpt2 $p |- ( A. x e. A B e. _U -> FunU F ) $=
+      ( cuu wcel wral cmpt wfunu funumpt funueqi sylibr ) CFGABHABCIZJDJABCKDNE
+      LM $.
+  $}
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Mappings as well-defined functions
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  $( A mapping into a class of inhabited sets is a well-defined function.
+     (Contributed by NM, 3-Aug-1994.)  (Revised by AV, 8-Apr-2022.) $)
+  ffunu $p |- ( ( F : A --> B /\ B C_ _U ) -> FunU F ) $=
+    ( wf cuu wss wa wfun crn wfunu adantr wi frn sstr2 syl imp dffunu1 sylanbrc
+    ffun ) ABCDZBEFZGCHZCIZEFZCJTUBUAABCSKTUAUDTUCBFUAUDLABCMUCBENOPCQR $.
+
+  ${
+    ffunud.1 $e |- ( ph -> F : A --> B ) $.
+    ffunud.2 $e |- ( ph -> B C_ _U ) $.
+    $( Deduction form of ~ ffunu .  (Contributed by Glauco Siliprandi,
+       3-Mar-2021.)  (Revised by AV, 8-Apr-2022.) $)
+    ffunud $p |- ( ph -> FunU F ) $=
+      ( wf cuu wss wfunu ffunu syl2anc ) ABCDGCHIDJEFBCDKL $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Values of well-defined functions
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+
+  A function is well-defined iff its values are not the empty set for all
+  arguments of its domain. ( ~ funudmfub ).  In other words, a well-defined
+  function is not defined for an argument iff its value for this argument is
+  the empty set (  ~ dmfvub ).
+
+$)
+
+  $( A function's value at a proper class is the empty set.  (Contributed by
+     NM, 20-May-1998.)  (Revised by AV, 8-Apr-2022.) $)
+  fvprcnu $p |- ( -. X e. _V -> ( F ` X ) e/ _U ) $=
+    ( cvv wcel wn cfv c0 wceq cuu wnel fvprc 0ninh neleq1 mpbiri syl ) BCDEBAFZ
+    GHZPIJZBAKQRGIJLPGIMNO $.
+
+  $( The value of a class outside its domain is the empty set.  (Contributed by
+     NM, 24-Aug-1995.)  (Revised by AV, 8-Apr-2022.) $)
+  ndmfvnu $p |- ( -. X e. dom F -> ( F ` X ) e/ _U ) $=
+    ( cdm wcel wn cfv c0 wceq cuu wnel ndmfv 0ninh neleq1 mpbiri syl ) BACDEBAF
+    ZGHZPIJZBAKQRGIJLPGIMNO $.
+
+  $( The value of a well-defined function in its domain is not the empty set.
+     This does not hold for ordinary functions in general (if
+     ` (/) e. ran F ` ).  (Contributed by AV, 8-Apr-2022.) $)
+  dmfvu $p |- ( ( FunU F /\ X e. dom F ) -> ( F ` X ) e. _U ) $=
+    ( wfunu cdm wcel cfv cuu wfun crn wss wa wi dffunu1 fvelrn syl5com impancom
+    ssel sylbi imp ) ACZBADEZBAFZGEZTAHZAIZGJZKUAUCLAMUDUAUFUCUDUAKUBUEEUFUCBAN
+    UEGUBQOPRS $.
+
+  $( The value of a well-defined function is not the empty set iff the argument
+     is in its domain.  In other words, the value of a well-defined function is
+     an inhabited set iff the argument is in its domain.  (Contributed by AV,
+     8-Apr-2022.) $)
+  dmfvub $p |- ( FunU F -> ( X e. dom F <-> ( F ` X ) e. _U ) ) $=
+    ( wfunu cdm wcel cfv cuu dmfvu ex wne uel0 csn cres wfun fvfundmfvn0 simpld
+    c0 syl impbid1 ) ACZBADEZBAFZGEZTUAUCABHIUCUBQJZUAUBKUDUAABLMNBAOPRS $.
+
+  ${
+    $d F x $.
+    $( A relation is a well-defined function iff its function values are not
+       the empty set for all arguments of its domain.  (Contributed by AV,
+       10-Apr-2022.) $)
+    funudmfub $p |- ( Rel F
+                      -> ( FunU F <-> A. x e. dom F ( F ` x ) e. _U ) ) $=
+      ( wrel wfunu cv cfv cuu wcel cdm wral dmfvu ralrimiva wfun crn wss wa csn
+      cres c0 simpr wne uel0 fvfundmfvn0 3syl ralimi funressnfun imbitrid imp
+      wfn funfn biimpi fnfvrnss syl2anr jca mpdan ex dffunu1 imbitrrdi impbid2
+      ) BCZBDZAEZBFZGHZABIZJZVAVDAVEBVBKLUTVFBMZBNGOZPZVAUTVFVIUTVFPZVGVIUTVFVG
+      VFBVBQRMZAVEJUTVGVDVKAVEVDVCSUAVBVEHZVKPVKVCUBVBBUCVLVKTUDUEABUFUGUHVJVGP
+      VGVHVJVGTVGBVEUIZVFVHVJVGVMBUJUKUTVFTAVEGBULUMUNUOUPBUQURUS $.
+  $}
+$( End $[ set-mbox-av-n0set.mm $] $)
 
 
 $( Begin $[ set-mbox-av-aux.mm $] $)

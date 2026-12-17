@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The table records additional contributions imported on 17 December 2026.
-Each revision links to the source used for the port. The counts cover 4,728
+Each revision links to the source used for the port. The counts cover 4,910
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
 
@@ -33,6 +33,14 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 | Decimal numeral construction (`decbld1` through `decbld9`) | metakunt | 9 | [PR 3955](https://github.com/metamath/set.mm/pull/3955) · [23ee0db](https://github.com/metamath/set.mm/blob/23ee0db0e1ec1b68654e93b590575a79fcc1419d/set.mm) |
 | Multiplication of 3 by 4 (`3t4e12`) | Isaac Song | 1 | [PR 5415](https://github.com/metamath/set.mm/pull/5415) · [991b0c2](https://github.com/metamath/set.mm/blob/991b0c2ccb1e37e519b53d26488f011fdfcb5f7d/set.mm) |
 | Complex analysis, Cauchy–Goursat on rectangles (`rectgoursat`), Dirichlet L-functions (`dirlhol`) and conditional results on their zeros | Zhi Wang | 3,378 | [riemann-hypothesis at c996fc9](https://github.com/zwang123/set.mm/blob/c996fc99f35d9783e5d6c1c8a68bb6413854bb20/set.mm) · [CC0](https://github.com/zwang123/set.mm/blob/c996fc99f35d9783e5d6c1c8a68bb6413854bb20/LICENSE) |
+| Nonempty sets and functions with nonempty values (`uinhab`, `dmfvub`, `funudmfub`) | Alexander van der Vekens, adapting earlier contributions credited in the proofs | 137 | [PR 2576](https://github.com/metamath/set.mm/pull/2576) · [13fd809](https://github.com/metamath/set.mm/blob/13fd809b99f11a854d339dcbfddf60d7a45208ba/set.mm) |
+| Transitive predecessors and nested Cartesian products (`trpredpo`, `elxpxp`) | Scott Fenton, with revisions by Mario Carneiro | 25 | [PR 4286](https://github.com/metamath/set.mm/pull/4286) · [6675822](https://github.com/metamath/set.mm/blob/6675822dfd502d65e13e6e65c4beed067f6a8bd6/set.mm) |
+| Generalized Russell paradox (`rru`) without `ax-13` | Steven Nguyen, based on Stefan O’Rear’s `pwnss` | 1 | [PR 2931](https://github.com/metamath/set.mm/pull/2931) · [af9d600](https://github.com/metamath/set.mm/blob/af9d600fc768bf6210d8a6f8144c129c7b65b5c8/set.mm) |
+| Cube of a sum of three complex numbers (`abc3i`, `abc3`) | Igor Ieskov | 2 | [PR 3694](https://github.com/metamath/set.mm/pull/3694) · [1463e80](https://github.com/metamath/set.mm/blob/1463e8050b46376ce03fbb21217d5dd7e8a63526/set.mm) |
+| Cancellation using equal unions and intersections (`unineqg`) | Peter Mazsa | 1 | [PR 3620](https://github.com/metamath/set.mm/pull/3620) · [5158802](https://github.com/metamath/set.mm/blob/5158802c2dc4eee54b2af1aa87b6eacc91bf095b/set.mm) |
+| Strong induction on upper sets of integers (`uzindstr`, `uzindstr2`) | BTernaryTau | 2 | [set.mm at e2a07a2](https://github.com/BTernaryTau/set.mm/blob/e2a07a269050ad33c30bcee6b8f932dcabcac07e/set.mm) · [CC0](https://github.com/BTernaryTau/set.mm/blob/e2a07a269050ad33c30bcee6b8f932dcabcac07e/LICENSE) |
+| Cube roots of unity and equilateral triangles (`morjexp`, `moreqgd`, `moreqgi`) | Jorge Agra, with Claude and Codex | 6 | [morley.mm at 7bb5a1d](https://github.com/jorge-agra/morley-metamath/blob/7bb5a1d2c8679e95099df7bf72b84f88e96f929c/morley.mm) · [CC0](https://github.com/jorge-agra/morley-metamath/blob/7bb5a1d2c8679e95099df7bf72b84f88e96f929c/README.md#license-and-sources) |
+| Propositional inferences for tactics (`hsplit`, `impnegd`) | GinoGiotto | 8 | [file1.mm](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/file1.mm) · [file2.mm at 631843b](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/file2.mm) · [CC0](https://github.com/GinoGiotto/mm-tactics/blob/631843b2be93d3ed2beee603d775c14cf198a045/LICENSE) |
 
 ## Adaptations
 
@@ -45,4 +53,6 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 * Wang’s `grhdint` depends on an integral estimate (`grhdint.int`). It does not establish the generalized Riemann hypothesis unconditionally. The four definitions introduce `PDChr`, `HurZ`, `DirL` and `ZetaL`.
 * Wang’s proofs reuse `itgico`, `mbfabs` and `qnumnz`. Fifteen conflicting labels take a final `w`. The port expands Scott Fenton and Mario Carneiro’s `rpmulgcdOLD` in `crtconglift` and moves Glauco Siliprandi’s `eluzd`, `climrec`, `climsuselem1` and `climsuse` to the main library.
 * Two of Wang’s proofs, `fprodabsf` and `domnpweq0`, give alternative derivations of `fprodabs2` and `domnexpeq0b` with different variable orderings. Later proofs use these variants.
-* Sixteen new symbols each have a syntax declaration and a definition. The ports add no new logical axioms.
+* The two set theory developments introduce `_U`, `FunU` and `TrPred`. The port of PR 2576 expands Norman Megill’s `syl6rbbr`, Benoit Jubin’s `bj-19.23bit` and Peter Mazsa’s `eqeltr`. The induction proofs use Glauco Siliprandi’s `uzwo4`, moved to the main library.
+* The older submissions use current dependency labels. In particular, `abc3` uses the existing `cu3addd` in place of `abc3d`. Agra’s `morlemj`, `morlemeqd` and `morlemeqi` become `morjexp`, `moreqgd` and `moreqgi`. The main Morley result was already present.
+* Nineteen new symbols each have a syntax declaration and a definition. The ports add no new logical axioms.

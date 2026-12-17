@@ -421648,6 +421648,37 @@ $)
   $}
 
   ${
+    ncvs1r.x $e |- X = ( Base ` G ) $.
+    ncvs1r.n $e |- N = ( norm ` G ) $.
+    ncvs1r.z $e |- .0. = ( 0g ` G ) $.
+    ncvs1r.s $e |- .x. = ( .s ` G ) $.
+    ncvs1r.f $e |- F = ( Scalar ` G ) $.
+    ncvs1r.k $e |- K = ( Base ` F ) $.
+    $( From any nonzero vector of a normed subcomplex vector space,
+       construct a collinear vector whose norm is a given nonnegative real
+       number.  Mathlib writes the scalar as the product of ` R ` and the
+       inverse of the norm.  Compare ~ ncvs1 .  Ported from theorem
+       "norm__smul__inv__norm'" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Module.RCLike.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ncvs1r $p |- ( ( G e. ( NrmVec i^i CVec ) /\ ( A e. X /\ A =/= .0. ) /\
+        ( ( R e. RR /\ 0 <_ R ) /\ ( R / ( N ` A ) ) e. K ) ) -> ( N ` ( ( R /
+        ( N ` A ) ) .x. A ) ) = R ) $=
+      ( cnvc wcel wa cr co ccvs cin wne cc0 cle wbr cdiv cmul wceq simp1 simprd
+      cfv w3a simp3 simpld cngp crp cnlm elinel1 syl nvcnlm nlmngp simp2 nmrpcl
+      syl3anc rpred rpne0d redivcld elind divge0d ncvsge0 recnd divcan1d eqtrd
+      jca ) EPUAUBQZAHQZAIUCZRZBSQZUDBUEUFZRZBAGULZUGTZFQZRZUMZWDACTGULZWDWCUHT
+      ZBWGVPWDFSUBQZUDWDUEUFZRVQWHWIUIVPVSWFUJZWGWJWKWGFSWDWGWBWEVPVSWFUNZUKWGB
+      WCWGVTWAWGWBWEWMUOZUOZWGWCWGEUPQZVQVRWCUQQWGEURQZWPWGEPQZWQWGVPWRWLEPUAUS
+      UTEVAUTEVBUTWGVQVRVPVSWFVCZUOZWGVQVRWSUKAEGHIJKLVDVEZVFZWGWCXAVGZVHVIWGBW
+      CWOXAWGVTWAWNUKVJVOWTWDACDFGHEJKMNOVKVEWGBWCWGBWOVLWGWCXBVLXCVMVN $.
+  $}
+
+  ${
     cnrnvc.c $e |- C = ( ringLMod ` CCfld ) $.
     $( The module of complex numbers (as a module over itself) is a normed
        vector space over itself.  The vector operation is ` + ` , and the

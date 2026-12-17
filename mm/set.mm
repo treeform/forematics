@@ -411624,6 +411624,154 @@ $)
   $}
 
   ${
+    imipcom.h $e |- ., = ( .i ` W ) $.
+    imipcom.v $e |- V = ( Base ` W ) $.
+    $( Swapping the arguments of an inner product negates its imaginary
+       part.  Compare ~ reipcom .  Ported from theorem "inner__im__symm" in
+       Lean's Mathlib (Mathlib.Analysis.InnerProductSpace.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    imipcom $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( Im ` ( A ., B
+        ) ) = -u ( Im ` ( B ., A ) ) ) $=
+      ( ccph wcel w3a co ccj cfv cim cneg wceq simp1 simp3 simp2 syl3anc fveq2d
+      cphipcj cc cphipcl imcj syl eqtr3d ) EHIZADIZBDIZJZBACKZLMZNMZABCKZNMULNM
+      OZUKUMUONUKUHUJUIUMUOPUHUIUJQZUHUIUJRZUHUIUJSZBACDEFGUBTUAUKULUCIZUNUPPUK
+      UHUJUIUTUQURUSBACDEGFUDTULUEUFUG $.
+  $}
+
+  ${
+    absipcom.h $e |- ., = ( .i ` W ) $.
+    absipcom.v $e |- V = ( Base ` W ) $.
+    $( The absolute value of an inner product does not depend on the order
+       of the arguments.  Compare ~ reipcom .  Ported from theorem
+       "norm__inner__symm" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    absipcom $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( abs ` ( A .,
+        B ) ) = ( abs ` ( B ., A ) ) ) $=
+      ( ccph wcel w3a co ccj cfv cabs wceq simp1 simp3 simp2 cphipcj syl3anc cc
+      fveq2d cphipcl abscj syl eqtr3d ) EHIZADIZBDIZJZBACKZLMZNMZABCKZNMUKNMZUJ
+      ULUNNUJUGUIUHULUNOUGUHUIPZUGUHUIQZUGUHUIRZBACDEFGSTUBUJUKUAIZUMUOOUJUGUIU
+      HUSUPUQURBACDEGFUCTUKUDUEUF $.
+  $}
+
+  ${
+    iple0.v $e |- V = ( Base ` W ) $.
+    iple0.h $e |- ., = ( .i ` W ) $.
+    iple0.z $e |- .0. = ( 0g ` W ) $.
+    $( The inner product of a vector with itself is at most zero iff the
+       vector is zero.  Mathlib takes the real part, which is not needed here
+       by ~ reipcl .  Ported from theorem "re__inner__self__nonpos" in Lean's
+       Mathlib (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iple0 $p |- ( ( W e. CPreHil /\ A e. V ) -> ( ( A ., A ) <_ 0 <-> A =
+        .0. ) ) $=
+      ( ccph wcel wa co cc0 cle wbr wceq ipge0 biantrud reipcl 0red cphipeq0
+      letri3d bitr4d bitrd ) DIJACJKZAABLZMNOZUFMPZAEPUEUGUGMUFNOZKUHUEUIUGABCD
+      FGQRUEUFMABCDFGSUETUBUCABCDEGFHUAUD $.
+  $}
+
+  ${
+    cphreipval.v $e |- V = ( Base ` W ) $.
+    cphreipval.h $e |- ., = ( .i ` W ) $.
+    cphreipval.p $e |- .+ = ( +g ` W ) $.
+    cphreipval.m $e |- .- = ( -g ` W ) $.
+    cphreipval.n $e |- N = ( norm ` W ) $.
+    $( Polarization identity for the real part of an inner product.  This is
+       the Mathlib lemma in Mathlib.Analysis.InnerProductSpace.Basic whose name
+       begins with re__inner__eq__norm__add__mul__self .  Mathlib writes the
+       squares as products.  Compare ~ cphipval2 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cphreipval $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( Re ` ( A
+        ., B ) ) = ( ( ( ( N ` ( A .+ B ) ) ^ 2 ) - ( ( N ` ( A .- B ) ) ^ 2 )
+        ) / 4 ) ) $=
+      ( wcel co cfv c2 cmin c4 cmul ccph w3a cexp caddc nmaddsq nmsubsq oveq12d
+      cdiv cre wceq simp1 simp2 nmsq syl2anc cphipcl syl3anc eqeltrd 2cnd recld
+      cc recnd mulcld addcld subcld simp3 pnpcan2d pnncand 3eqtrd 2t2e4 mulassd
+      oveq1i eqtr3id 2timesd eqtr4d oveq1d 4cn a1i cc0 wne 4ne0 divcan3d eqcomd
+      eqtrd ) HUANZAGNZBGNZUBZABCOFPQUCOZABEOFPQUCOZROZSUHOZABDOZUIPZWGWKSWMTOZ
+      SUHOWMWGWJWNSUHWGWJQWMTOZWOUDOZWNWGWJAFPQUCOZWOUDOZBFPQUCOZUDOZWQWOROZWSU
+      DOZROWRXAROWPWGWHWTWIXBRABCDFGHIJKMUEABDEFGHIJLMUFUGWGWRXAWSWGWQWOWGWQAAD
+      OZUTWGWDWEWQXCUJWDWEWFUKZWDWEWFULZADFGHIJMUMUNWGWDWEWEXCUTNXDXEXEAADGHIJU
+      OUPUQZWGQWMWGURZWGWMWGWLABDGHIJUOUSVAZVBZVCWGWQWOXFXIVDWGWSBBDOZUTWGWDWFW
+      SXJUJXDWDWEWFVEZBDFGHIJMUMUNWGWDWFWFXJUTNXDXKXKBBDGHIJUOUPUQVFWGWQWOWOXFX
+      IXIVGVHWGWNQWOTOZWPWGWNQQTOZWMTOXLXMSWMTVIVKWGQQWMXGXGXHVJVLWGWOXIVMWCVNV
+      OWGWMSXHSUTNWGVPVQSVRVSWGVTVQWAWCWB $.
+  $}
+
+  ${
+    cphpythre.v $e |- V = ( Base ` W ) $.
+    cphpythre.h $e |- ., = ( .i ` W ) $.
+    cphpythre.p $e |- .+ = ( +g ` W ) $.
+    cphpythre.n $e |- N = ( norm ` W ) $.
+    $( The Pythagorean theorem as an equivalence: the squared norms add iff
+       the real part of the inner product is zero.  Mathlib has it for real
+       inner product spaces as
+       norm__add__sq__eq__norm__sq__add__norm__sq__iff__real__inner__eq__zero .
+       Compare ~ cphpyth and ~ nmaddsq .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cphpythre $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( ( ( N ` ( A
+        .+ B ) ) ^ 2 ) = ( ( ( N ` A ) ^ 2 ) + ( ( N ` B ) ^ 2 ) ) <-> ( Re ` (
+        A ., B ) ) = 0 ) ) $=
+      ( wcel co cfv c2 cexp caddc wceq cc0 cc ccph w3a cre nmaddsq eqeq1d simp1
+      cmul simp2 nmsq syl2anc cphipcl syl3anc eqeltrd recld recnd mulcld addcld
+      2cnd simp3 addcan2d wb addid0 3bitrd eqeq2i 0cnd wne 2ne0 mulcand bitr3id
+      2t0e0 a1i bitrd ) GUALZAFLZBFLZUBZABCMENOPMZAENOPMZBENOPMZQMZRZOABDMZUCNZ
+      UGMZSRZWCSRZVPWAVRWDQMZVSQMZVTRWGVRRZWEVPVQWHVTABCDEFGHIJKUDUEVPWGVRVSVPV
+      RWDVPVRAADMZTVPVMVNVRWJRVMVNVOUFZVMVNVOUHZADEFGHIKUIUJVPVMVNVNWJTLWKWLWLA
+      ADFGHIUKULUMZVPOWCVPURZVPWCVPWBABDFGHIUKUNUOZUPZUQWMVPVSBBDMZTVPVMVOVSWQR
+      WKVMVNVOUSZBDEFGHIKUIUJVPVMVOVOWQTLWKWRWRBBDFGHIUKULUMUTVPVRTLWDTLWIWEVAW
+      MWPVRWDVBUJVCWEWDOSUGMZRVPWFWSSWDVJVDVPWCSOWOVPVEWNOSVFVPVGVKVHVIVL $.
+  $}
+
+  ${
+    cphpyth2re.v $e |- V = ( Base ` W ) $.
+    cphpyth2re.h $e |- ., = ( .i ` W ) $.
+    cphpyth2re.m $e |- .- = ( -g ` W ) $.
+    cphpyth2re.n $e |- N = ( norm ` W ) $.
+    $( The Pythagorean theorem for a difference as an equivalence: the
+       squared norms add iff the real part of the inner product is zero.
+       Mathlib has it for real inner product spaces as
+       norm__sub__sq__eq__norm__sq__add__norm__sq__iff__real__inner__eq__zero .
+       Compare ~ cphpyth2 and ~ nmsubsq .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cphpyth2re $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( ( ( N ` (
+        A .- B ) ) ^ 2 ) = ( ( ( N ` A ) ^ 2 ) + ( ( N ` B ) ^ 2 ) ) <-> ( Re `
+        ( A ., B ) ) = 0 ) ) $=
+      ( wcel co cfv c2 cexp wceq cc0 cc cphipcl ccph w3a caddc cre cmul nmsubsq
+      cmin eqeq1d simp1 simp2 syl2anc syl3anc eqeltrd recld recnd mulcld subcld
+      nmsq 2cnd simp3 addcan2d subid1d eqeq2d subcan bitr3d 3bitrd 2t0e0 eqeq2i
+      wb 0cnd wne 2ne0 a1i mulcand bitr3id bitrd ) GUALZAFLZBFLZUBZABDMENOPMZAE
+      NOPMZBENOPMZUCMZQZOABCMZUDNZUEMZRQZWGRQZVTWEWBWHUGMZWCUCMZWDQWKWBQZWIVTWA
+      WLWDABCDEFGHIJKUFUHVTWKWBWCVTWBWHVTWBAACMZSVTVQVRWBWNQVQVRVSUIZVQVRVSUJZA
+      CEFGHIKURUKVTVQVRVRWNSLWOWPWPAACFGHITULUMZVTOWGVTUSZVTWGVTWFABCFGHITUNUOZ
+      UPZUQWQVTWCBBCMZSVTVQVSWCXAQWOVQVRVSUTZBCEFGHIKURUKVTVQVSVSXASLWOXBXBBBCF
+      GHITULUMVAVTWKWBRUGMZQZWMWIVTXCWBWKVTWBWQVBVCVTWBSLWHSLRSLXDWIVIWQWTVTVJZ
+      WBWHRVDULVEVFWIWHORUEMZQVTWJXFRWHVGVHVTWGROWSXEWRORVKVTVLVMVNVOVP $.
+  $}
+
+  ${
     $d k N $.  $d k A $.  $d k B $.  $d k X $.
     cphipfval.x $e |- X = ( Base ` W ) $.
     cphipfval.p $e |- .+ = ( +g ` W ) $.

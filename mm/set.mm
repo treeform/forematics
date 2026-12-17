@@ -622519,6 +622519,204 @@ $)
       $.
   $}
 
+  ${
+    $d p q u w xO yO $.
+    $d p ph $.
+    $d p H $.
+    $d q ph $.
+    $d q H $.
+    $d u ph $.
+    $d u H $.
+    $d w ph $.
+    $d w H $.
+    $d xO ph $.
+    $d xO H $.
+    $d yO ph $.
+    $d yO H $.
+    tmdlmodel.h1 $e |- ( ph -> H C_ ( SForm ` 0 ) ) $.
+    tmdlmodel.h2 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( H |-n p -> p e. H ) )
+      $.
+    tmdlmodel.h3 $e |- ( ph -> -. F.n e. H ) $.
+    tmdlmodel.h4 $e |- ( ph -> A. p e. ( SForm ` 0 ) ( p e. H \/ ( FNeg ` p )
+      e. H ) ) $.
+    tmdlmodel.h5 $e |- ( ph -> A. p e. ( SForm ` 1 ) ( ( E.n ` p ) e. H -> E.
+      u e. ( STerm ` 0 ) ( 0 ( FSubst ` p ) u ) e. H ) ) $.
+    tmdlmodel.h6 $e |- ( ph -> PAmn C_ H ) $.
+    $( Model existence from a Henkin set:  a deductively closed, consistent
+       and complete set ` H ` of sentences with witnesses that contains PA
+       minus has a model in ` SRing ` , the Henkin term model of closed terms
+       modulo provable equality, by ~ tmdlsrg and ~ tmdlsent .  This is part of
+       the completeness theorem, proved here by the Henkin construction; the
+       Foundation library for Lean proves it by proof search instead
+       (Foundation/FirstOrder/LK/Completeness), so there is no corresponding
+       Lean theorem.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    tmdlmodel $p |- ( ph -> E. w e. SRing A. p e. ( H i^i Sentn ) w |=n p )
+        $=
+      ( cnx cbs cfv cc0 csterm cop cplusg cpln cmulr cmun ctp cple vxo.sur cv
+      wcel vyo.sur wa cltn co ceqn wo copab csn cun cqus csrg cmodn wbr csentn
+      cin wral wrex eqid tmdlsrg vq elinel1 adantl wb elinel2 tmdlsent sylan2
+      mpbird ralrimiva breq2 cbvralvw sylib wceq breq1 ralbidv rspcev syl2anc )
+      ALMNOPNZQLRNSQLTNUAQUBLUCNUDUEZWCUFUGUEZWCUFUHZWDWEUIUJDUFWDWEUKUJDUFZULU
+      HUDUGUMZQUNUOZWFWGUHUDUGUMZUPUJZUQUFWKEUEZURUSZEDUTVAZVBZBUEZWLURUSZEWNVB
+      ZBUQVCACWIWJDWHWKEUDUGFGHIJKWJVDZWHVDZWIVDZWKVDZVEAWKVFUEZURUSZVFWNVBWOAX
+      DVFWNAXCWNUFZUHXDXCDUFZXEXFAXCDUTVGVHXEAXCUTUFXDXFVIXCDUTVJACXCWIWJDWHWKE
+      UDUGFGHIJKWSWTXAXBVKVLVMVNXDWMVFEWNXCWLWKURVOVPVQWRWOBWKUQWPWKVRWQWMEWNWP
+      WKWLURVSVTWAWB $.
+  $}
+
+  ${
+    $( The negation of a sentence is a sentence, by ~ sfnegcl and ~
+       sfnegopsh .  This is a helper for the completeness theorem ~ cmplthm .
+       This is part of the completeness theorem, proved here by the Henkin
+       construction; the Foundation library for Lean proves it by proof search
+       instead (Foundation/FirstOrder/LK/Completeness), so there is no
+       corresponding Lean theorem.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    cmplsneg $p |- ( A e. Sentn -> ( FNeg ` A ) e. Sentn ) $=
+      ( csentn wcel cfneg cfv cc0 csform cfsh wceq rznsentel simplbi sfnegcl
+      syl sfnegopsh simprbi fveq2d eqtrd sylanbrc ) ABCZADEZFGEZCZTHEZTITBCSAUA
+      CZUBSUDAHEZAIZAJZKZAFLMSUCUEDEZTSUDUCUIIUHAFNMSUEADSUDUFUGOPQTJR $.
+  $}
+
+  ${
+    $d h p r u v w $.
+    $d h T $.
+    $d p T $.
+    $d r T $.
+    $d u T $.
+    $d v T $.
+    $d w T $.
+    $( Model existence:  a consistent theory ` T ` of sentences containing
+       PA minus has a model in ` SRing ` , namely the Henkin term model ~
+       tmdlmodel of a Henkin set extending ` T ` given by ~ henkin .  This is
+       part of the completeness theorem, proved here by the Henkin
+       construction; the Foundation library for Lean proves it by proof search
+       instead (Foundation/FirstOrder/LK/Completeness), so there is no
+       corresponding Lean theorem.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    cmplmodex $p |- ( ( PAmn C_ T /\ T C_ Sentn /\ -. T |-n F.n ) -> E. w
+        e. SRing A. p e. T w |=n p ) $=
+      ( cpamn wss csentn cbotn0 cprvn wbr wn w3a vh cv cc0 csform cfv vr wcel
+      wi wral cfneg wo cexn vv cfsubst co csterm wrex c1 wa wex cmodn csrg
+      3simpc henkin syl cin vu simpr simprd simpld simp1d simp2d wceq breq2
+      eleq1 imbi12d cbvralvw sylib simp3d fveq2 eleq1d orbi12d oveq2 cbvrexvw
+      imbi2i ralbii oveqd rexbidv bitri simpl sstrd tmdlmodel ssind ssralv
+      reximdv mpd ex exlimdv ) DBEZBFEZBGHIJZKZBLMZEZWNNOPZEZWNQMZHIZWRWNRZSZQW
+      PTZGWNRJZKZWTWRUAPZWNRZUBZQWPTZWRUCPZWNRZNUDMZWRUEPZUFZWNRZUDNUGPZUHZSZQU
+      IOPZTZUJZUJZUJZLUKZAMCMZULIZCBTZAUMUHZWMWKWLUJYCWJWKWLUNUDBLQUOUPWMYBYGLW
+      MYBYGWMYBUJZYECWNFUQZTZAUMUHYGYHAURWNCYHWQXBXCYHXDXTYHWOYAWMYBUSZUTZVAZVB
+      YHXBWNYDHIZYDWNRZSZCWPTYHWQXBXCYMVCXAYPQCWPWRYDVDZWSYNWTYOWRYDWNHVEWRYDWN
+      VFZVGVHVIYHWQXBXCYMVJYHXHYOYDUAPZWNRZUBZCWPTYHXHXSYHXDXTYLUTZVAXGUUAQCWPY
+      QWTYOXFYTYRYQXEYSWNWRYDUAVKVLVMVHVIYHXSYDUCPZWNRZNURMZYDUEPZUFZWNRZURXOUH
+      ZSZCXRTZYHXHXSUUBUTXSXJNUUEXLUFZWNRZURXOUHZSZQXRTUUKXQUUOQXRXPUUNXJXNUUMU
+      DURXOXKUUEVDXMUULWNXKUUENXLVNVLVOVPVQUUOUUJQCXRYQXJUUDUUNUUIYQXIUUCWNWRYD
+      UCVKVLYQUUMUUHURXOYQUULUUGWNYQXLUUFNUUEWRYDUEVKVRVLVSVGVHVTVIYHDBWNYHWJWK
+      WLWMYBWAZVBYHWOYAYKVAZWBWCYHYJYFAUMYHBYIEYJYFSYHBWNFUUQYHWJWKWLUUPVCWDYEC
+      BYIWEUPWFWGWHWIWG $.
+  $}
+
+  ${
+    $d p w z $.
+    $d p T $.
+    $d p A $.
+    $d w T $.
+    $d w A $.
+    $d z T $.
+    $d z A $.
+    $( The completeness theorem for theories of sentences containing PA
+       minus:  a sentence ` A ` true in every model of ` T ` in ` SRing ` is
+       provable from ` T ` .  If not, ` ( T u. { ( FNeg `` A ) } ) ` is
+       consistent by ~ eqthnpraa , so it has a model by ~ cmplmodex , which
+       satisfies ` T ` and the negation of ` A ` , contradicting ~ satnimodncon
+       .  This is part of the completeness theorem, proved here by the Henkin
+       construction; the Foundation library for Lean proves it by proof search
+       instead (Foundation/FirstOrder/LK/Completeness), so there is no
+       corresponding Lean theorem.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    cmplthm $p |- ( ( PAmn C_ T /\ T C_ Sentn /\ A e. Sentn ) -> ( A. w e.
+        SRing ( A. p e. T w |=n p -> w |=n A ) -> T |-n A ) ) $=
+      ( cpamn wss csentn wcel w3a cv cmodn wbr wral wi csrg cprvn wa wn vz
+      cfneg cfv csn cun wrex cbotn0 simpll simp1d ssun1 a1i sstrd simp2d simp3d
+      cmplsneg syl snssd unssd simpr cc0 csform cfsh wceq rznsentel simplbi
+      sfnegcl eqthnpraa sylan ex sfnegneg breq2d sylibd mtod cmplmodex syl3anc
+      ssralv ax-mp simplr ad2antrr breq1 ralbidv imbi12d rspcv sylc mpd fvex
+      snid elun2 breq2 jca cbs c0 wne cmnd srgmnd eqid mndbn0 satnimodncon
+      pm2.21dd rexlimdva pm2.18da ) ECFZCGFZBGHZIZAJZDJZKLZDCMZXDBKLZNZAOMZCBPL
+      ZXCXJQZXKXLXKRZQZSJZXEKLZDCBTUAZUBZUCZMZSOUDZXKXNEXSFXSGFXSUEPLZRYAXNECXS
+      XNWTXAXBXCXJXMUFZUGCXSFZXNCXRUHZUIUJXNCXRGXNWTXAXBYCUKXNXQGXNXBXQGHXNWTXA
+      XBYCULZBUMUNUOUPXNYBXKXLXMUQXNYBCXQTUAZPLZXKXNYBYHXNXQURUSUAZHZYBYHXNBYIH
+      ZYJXNXBYKYFXBYKBUTUABVABVBVCUNZBURVDUNXQCVEVFVGXNYGBCPXNYKYGBVAYLBURVHUNV
+      IVJVKSXSDVLVMXNXTXKSOXNXOOHZQZXTXKYNXTQZXOBKLZXOXQKLZQZXKYOYPYQYOXPDCMZYP
+      YOXTYSYNXTUQZYDXTYSNYEXPDCXSVNVOUNYOYMXJYSYPNZXNYMXTVPZXNXJYMXTXCXJXMVPVQ
+      XIUUAAXOOXDXOVAZXGYSXHYPUUCXFXPDCXDXOXEKVRVSXDXOBKVRVTWAWBWCYOXQXSHZXTYQU
+      UDYOXQXRHUUDXQBTWDWEXQXRCWFVOUIYTXPYQDXQXSXEXQXOKWGWAWBWHYOYMXOWIUAZWJWKZ
+      YKYRRUUBYOXOWLHZUUFYOYMUUGUUBXOWMUNUUEXOUUEWNWOUNXNYKYMXTYLVQBUROXOWPVMWQ
+      VGWRWCWSVG $.
+  $}
+
+  ${
+    $d p w x $.
+    $d p T $.
+    $d p A $.
+    $d w T $.
+    $d w A $.
+    $d x T $.
+    $d x A $.
+    $( Soundness and completeness for theories of sentences containing PA
+       minus:  a sentence is provable from ` T ` exactly when it is true in
+       every model of ` T ` in ` SRing ` , by ~ prvnsnd and ~ cmplthm .  This
+       is part of the completeness theorem, proved here by the Henkin
+       construction; the Foundation library for Lean proves it by proof search
+       instead (Foundation/FirstOrder/LK/Completeness), so there is no
+       corresponding Lean theorem.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    cmplsnd $p |- ( ( PAmn C_ T /\ T C_ Sentn /\ A e. Sentn ) -> ( T |-n A
+        <-> A. w e. SRing ( A. p e. T w |=n p -> w |=n A ) ) ) $=
+      ( cpamn wss csentn wcel w3a cprvn wbr cv cmodn wral wi csrg wa simplr cc0
+      csform cfv simpr simpll simp2d vx cfsh wceq rznsentel simplbi ssriv a1i
+      sstrd prvnsnd 3expia syl2anc com23 mpd ralrimiva ex cmplthm impbid ) ECFZ
+      CGFZBGHZIZCBJKZALZDLMKDCNZVGBMKZOZAPNZVEVFVKVEVFQZVJAPVLVGPHZQZVFVJVEVFVM
+      RVNVHVFVIVNVMCSTUAZFZVHVFVIOZOVLVMUBVNCGVOVNVBVCVDVEVFVMUCUDGVOFVNUEGVOUE
+      LZGHVRVOHVRUFUAVRUGVRUHUIUJUKULVMVPVHVQBCVGDUMUNUOUPUQURUSABCDUTVA $.
+  $}
+
+  ${
+    $d p w $.
+    $d p A $.
+    $d w A $.
+    $( Soundness and completeness for PA minus:  a sentence is provable from
+       PA minus exactly when it is true in every model of PA minus in ` SRing `
+       , by ~ cmplsnd .  This is part of the completeness theorem, proved here
+       by the Henkin construction; the Foundation library for Lean proves it by
+       proof search instead (Foundation/FirstOrder/LK/Completeness), so there
+       is no corresponding Lean theorem.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    cmplpamn $p |- ( A e. Sentn -> ( PAmn |-n A <-> A. w e. SRing ( A. p e.
+        PAmn w |=n p -> w |=n A ) ) ) $=
+      ( csentn wcel cpamn wss cprvn wbr cv cmodn wral wi csrg wb ssid a1i
+      pamnsent id cmplsnd syl3anc ) BDEZFFGZFDGZUBFBHIAJZCJKICFLUEBKIMANLOUCUBF
+      PQUDUBRQUBSABFCTUA $.
+  $}
+
 
 
 $(

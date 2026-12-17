@@ -331489,6 +331489,25 @@ $)
   $}
 
   ${
+    $( A ring homomorphism maps the smallest subring onto the smallest
+       subring.  Compare ~ subrgintzrh .  Ported from theorem
+       "Subring.map__bot" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Subring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rhmimasubrgint $p |- ( F e. ( R RingHom S ) -> ( F " |^| ( SubRing ` R
+        ) ) = |^| ( SubRing ` S ) ) $=
+      ( crh co wcel csubrg cfv cint cima czrh crn wceq rhmrcl1 eqid subrgintzrh
+      crg syl imaeq2d czring ccom rnco2 id zrhrhm rhmco syl2anc rhmrcl2 zrhrhmb
+      wb mpbid rneqd eqtr4d eqtr3id eqtrd ) CABDEFZCAGHIZJCAKHZLZJZBGHIZUOUPURC
+      UOAQFZUPURMABCNZAUQUQOZPRSUOUSCUQUAZLZUTCUQUBUOVEBKHZLZUTUOVDVFUOVDTBDEFZ
+      VDVFMZUOUOUQTADEFZVHUOUCUOVAVJVBAUQVCUDRTABCUQUEUFUOBQFZVHVIUIABCUGZBVDVF
+      VFOZUHRUJUKUOVKUTVGMVLBVFVMPRULUMUN $.
+  $}
+
+  ${
     $d x y B $.  $d x y K $.  $d x y L $.  $d x y ph $.
     zrhpropd.1 $e |- ( ph -> B = ( Base ` K ) ) $.
     zrhpropd.2 $e |- ( ph -> B = ( Base ` L ) ) $.

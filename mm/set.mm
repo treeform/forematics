@@ -476910,6 +476910,285 @@ $)
       UVENTXGYFXHYFNTXIXJVSXKYFTNXLXNUGXOXOXPVTXQ $.
   $}
 
+  ${
+    $( Quadratic reciprocity when one argument is ` 1 ` modulo ` 4 ` : the
+       Jacobi symbols ` ( M /L N ) ` and ` ( N /L M ) ` agree.  This covers
+       legendreSym.quadratic__reciprocity__one__mod__four .  Compare ~ lgsquad3
+       .  Ported from theorem
+       "jacobiSym.quadratic__reciprocity__one__mod__four" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsquad1mod4 $p |- ( ( ( M e. NN /\ ( M mod 4 ) = 1 ) /\ ( N e. NN /\
+        -. 2 || N ) ) -> ( M /L N ) = ( N /L M ) ) $=
+      ( cn wcel c4 co c1 wceq wa c2 cdvds wbr wn cmul a1i cz syl3anc mpbid syl
+      wb cmo clgs cneg cmin cdiv cexp simpll n2dvds1 2z 1z z4even simplr cr clt
+      nnzd 4re 1lt4 1mod mp2an eqeq2i 4nn moddvds bitr3id zsubcld dvdstr mp2and
+      dvdssub2 syl31anc mtbird simprl simprr lgsquad3 syl22anc cc0 oddm1d2 2ne0
+      wi 4z wne pm3.2i dvdscmulr 2t2e4 peano2zm zcnd 2cnd breq12d bitr3d mpbird
+      divcan2d dvdsmultr1 zmulcld m1exp1 oveq1d lgscl syl2anc mullidd 3eqtrd
+      mpd ) ACDZAEUAFZGHZIZBCDZJBKLMZIZIZABUBFZGUCAGUDFZJUEFZBGUDFJUEFZNFZUFFZB
+      AUBFZNFZGXMNFXMXFWSJAKLZMZXCXDXGXNHWSXAXEUGZXFXOJGKLZXRMXFUHOXFJPDZAPDZGP
+      DZJXHKLZXOXRTXSXFUIOZXFAXQUOZYAXFUJOZXFJEKLZEXHKLZYBYFXFUKOXFXAYGWSXAXEUL
+      XAWTGEUAFZHZXFYGYHGWTEUMDGEUNLYHGHUPUQEURUSUTXFECDZXTYAYIYGTYJXFVAOYDYEAG
+      EVBQVCRZXFXSEPDZXHPDZYFYGIYBVQYCYLXFVROXFAGYDYEVDJEXHVEQVFJAGVGVHVIZXBXCX
+      DVJZXBXCXDVKZABVLVMXFXLGXMNXFXLGHZJXKKLZXFJXIKLZYRXFYSYGYKXFJJNFZJXINFZKL
+      ZYSYGXFXSXIPDZXSJVNVSZIZUUBYSTYCXFXPUUCYNXFXTXPUUCTYDAVOSRZUUEXFXSUUDUIVP
+      VTOJJXIWAQXFYTEUUAXHKYTEHXFWBOXFXHJXFXHXFXTYMYDAWCSWDXFWEUUDXFVPOWIWFWGWH
+      XFXSUUCXJPDZYSYRVQYCUUFXFXDUUGYPXFBPDZXDUUGTXFBYOUOZBVOSRZJXIXJWJQWRXFXKP
+      DYQYRTXFXIXJUUFUUJWKXKWLSWHWMXFXMXFXMXFUUHXTXMPDUUIYDBAWNWOWDWPWQ $.
+  $}
+
+  ${
+    $( Quadratic reciprocity when both arguments are ` 3 ` modulo ` 4 ` :
+       the Jacobi symbols ` ( M /L N ) ` and ` ( N /L M ) ` are opposite.  This
+       covers legendreSym.quadratic__reciprocity__three__mod__four .  Compare ~
+       lgsquad3 .  Ported from theorem
+       "jacobiSym.quadratic__reciprocity__three__mod__four" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsquad3mod4 $p |- ( ( ( M e. NN /\ ( M mod 4 ) = 3 ) /\ ( N e. NN /\ (
+        N mod 4 ) = 3 ) ) -> ( M /L N ) = -u ( N /L M ) ) $=
+      ( wcel c4 co c3 wceq wa c1 cmin c2 cmul cdvds wbr wn a1i cz wb syl zcnd
+      cn cmo clgs cneg cdiv cexp simpll n2dvds3 2z nnzd 3z z4even simplr cr crp
+      cc0 cle clt 3re 4re 4pos elrpii 0re 3pos ltleii 3lt4 modid eqeq2i moddvds
+      mp4an syl3anc bitr3id mpbid wi 4z zsubcld dvdstr mp2and dvdssub2 syl31anc
+      mtbird simprl simprr lgsquad3 syl22anc oddm1d2 zmulcld oddm1even peano2zm
+      4nn wne 2ne0 pm3.2i dvdscmulr 2t2e4 caddc 2cnd 1cnd subdid divcan2d 2t1e2
+      oveq12d subsub4d 3eqtrd 1p2e3 oveq2i eqtrdi breq12d bitrd jca n2dvdsmulbd
+      bitr3d mpbird m1expo syl2anc oveq1d lgscl mulm1d ) AUACZADUBEZFGZHZBUACZB
+      DUBEZFGZHZHZABUCEZIUDZAIJEZKUEEZBIJEZKUEEZLEZUFEZBAUCEZLEZYIYPLEYPUDYGXSK
+      AMNZOZYCKBMNZOZYHYQGXSYAYFUGZYGYRKFMNZUUCOYGUHPZYGKQCZAQCZFQCZKAFJEZMNZYR
+      UUCRUUEYGUIPZYGAUUBUJZUUGYGUKPZYGKDMNZDUUHMNZUUIUUMYGULPZYGYAUUNXSYAYFUMY
+      AXTFDUBEZGZYGUUNUUPFXTFUNCDUOCUPFUQNFDURNUUPFGUSDUTVAVBUPFVCUSVDVEVFFDVGV
+      JZVHYGDUACZUUFUUGUUQUUNRUUSYGWJPZUUKUULAFDVIVKVLVMZYGUUEDQCZUUHQCUUMUUNHU
+      UIVNUUJUVBYGVOPZYGAFUUKUULVPKDUUHVQVKVRKAFVSVTWAZYBYCYEWBZYGYTUUCUUDYGUUE
+      BQCZUUGKBFJEZMNZYTUUCRUUJYGBUVEUJZUULYGUUMDUVGMNZUVHUUOYGYEUVJYBYCYEWCYEY
+      DUUPGZYGUVJUUPFYDUURVHYGUUSUVFUUGUVKUVJRUUTUVIUULBFDVIVKVLVMZYGUUEUVBUVGQ
+      CUUMUVJHUVHVNUUJUVCYGBFUVIUULVPKDUVGVQVKVRKBFVSVTWAZABWDWEYGYOYIYPLYGYNQC
+      KYNMNOZYOYIGYGYKYMYGYSYKQCZUVDYGUUFYSUVORUUKAWFSVMZYGUUAYMQCZUVMYGUVFUUAU
+      VQRUVIBWFSVMZWGYGUVNKYKMNOZKYMMNOZHYGUVSUVTYGUVSUUNUVAYGUVSKYKIJEZMNZUUNY
+      GUVOUVSUWBRUVPYKWHSYGKKLEZKUWALEZMNZUWBUUNYGUUEUWAQCZUUEKUPWKZHZUWEUWBRUU
+      JYGUVOUWFUVPYKWISUWHYGUUEUWGUIWLWMPZKKUWAWNVKYGUWCDUWDUUHMUWCDGYGWOPZYGUW
+      DAIKWPEZJEZUUHYGUWDKYKLEZKILEZJEYJKJEUWLYGKYKIYGWQZYGYKUVPTYGWRZWSYGUWMYJ
+      UWNKJYGYJKYGYJYGUUFYJQCUUKAWISTUWOUWGYGWLPZWTUWNKGYGXAPZXBYGAIKYGAUUKTUWP
+      UWOXCXDUWKFAJXEXFXGXHXLXIXMYGUVTUVJUVLYGUVTKYMIJEZMNZUVJYGUVQUVTUWTRUVRYM
+      WHSYGUWCKUWSLEZMNZUWTUVJYGUUEUWSQCZUWHUXBUWTRUUJYGUVQUXCUVRYMWISUWIKKUWSW
+      NVKYGUWCDUXAUVGMUWJYGUXABUWKJEZUVGYGUXAKYMLEZUWNJEYLKJEUXDYGKYMIUWOYGYMUV
+      RTUWPWSYGUXEYLUWNKJYGYLKYGYLYGUVFYLQCUVIBWISTUWOUWQWTUWRXBYGBIKYGBUVITUWP
+      UWOXCXDUWKFBJXEXFXGXHXLXIXMXJYGYKYMUVPUVRXKXMYNXNXOXPYGYPYGYPYGUVFUUFYPQC
+      UVIUUKBAXQXOTXRXD $.
+  $}
+
+  ${
+    $d x A $.
+    $d x P $.
+    $( The Legendre symbol of an integer over an odd prime is ` -u 1 ` if
+       and only if the integer is not a square modulo the prime.  Mathlib also
+       allows ` P = 2 ` , where the Kronecker symbol differs.  Compare ~ lgsqr
+       .  Ported from theorem "legendreSym.eq__neg__one__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgsm1nsq $p |- ( ( A e. ZZ /\ P e. ( Prime \ { 2 } ) ) -> ( ( A /L P )
+        = -u 1 <-> -. E. x e. ZZ P || ( ( x ^ 2 ) - A ) ) ) $=
+      ( cz wcel c2 wa co c1 wceq cmin cdvds wbr wn cc0 wne syl syl2anc adantr
+      wb cprime csn cdif clgs cneg cv cexp wrex simpr neg1ne0 mpbiri neneqd cmo
+      neeq1 simpl eldifi lgsprme0 cn prmnn dvdsval3 bitr4d mtbid neg1rr neg1lt0
+      clt 0lt1 0re 1re lttri mp2an ltneii lgsqr imnan sylibr mpd intnand mtbird
+      wi wo w3o prmz dvdsnegb sq0 oveq1i df-neg eqtr4i breq2i bitr4di biimpd 0z
+      oveq1 oveq1d breq2d rspcev mpan syl6 mtod ctp lgscl1 eltpi 3orel2 impbida
+      sylc orel2 ) BDEZCUAFUBZUCEZGZBCUDHZIUEZJZCAUFZFUGHZBKHZLMZADUHZNZXHXKGZC
+      BLMZNZXQXRXIOJZXSXRXIOXRXKXIOPZXHXKUIZXKYBXJOPUJXIXJOUNUKQULXHYAXSTZXKXHY
+      ABCUMHOJZXSXHXECUAEZYAYETXEXGUOZXHXGYFXEXGUICUAXFUPQZBCUQRXHCUREZXEXSYETX
+      HYFYIYHCUSQYGCBUTRVAZSVBXRXTXPGZNXTXQVRXRXIIJZYKXRXIIXRXKXIIPZYCXKYMXJIPX
+      JIVCXJOVEMOIVEMXJIVEMVDVFXJOIVCVGVHVIVJVKXIXJIUNUKQULXHYLYKTZXKABCVLZSVBX
+      TXPVMVNVOXHXQGZYLNXKYLVSZXKYPYLYKYPXPXTXHXQUIZVPXHYNXQYOSVQYPYANXKYAYLVTZ
+      YQYPYAXSYPXSXPYRXHXSXPVRXQXHXSCOFUGHZBKHZLMZXPXHXSUUBXHXSCBUEZLMZUUBXHCDE
+      ZXEXSUUDTXHYFUUEYHCWAQZYGCBWBRUUAUUCCLUUAOBKHUUCYTOBKWCWDBWEWFWGWHWIODEUU
+      BXPWJXOUUBAODXLOJZXNUUACLUUGXMYTBKXLOFUGWKWLWMWNWOWPSWQXHYDXQYJSVQXHYSXQX
+      HXIXJOIWREZYSXHXEUUEUUHYGUUFBCWSRXIXJOIWTQSXKYAYLXAXCYLXKXDXCXB $.
+  $}
+
+  ${
+    $d x P $.
+    $( The number ` -u 1 ` is a square modulo a prime ` P ` if and only if `
+       P ` is not ` 3 ` modulo ` 4 ` .  Compare ~ m1lgs and ~ 2sqb .  Ported
+       from theorem "ZMod.exists__sq__eq__neg__one__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgssqm1b $p |- ( P e. Prime -> ( E. x e. ZZ P || ( ( x ^ 2 ) + 1 ) <->
+        ( P mod 4 ) =/= 3 ) ) $=
+      ( wcel c2 co c1 caddc cdvds wbr cz c4 cmo c3 wne wb wceq cmin wn a1i syl
+      cprime cv cexp wrex breq1 rexbidv oveq1 neeq1d bibi12d cdiv cneg clgs csn
+      wa cdif neg1z id eldifsn sylibr lgsqr syl2anc cc zsqcl zcnd ax-1cn subneg
+      breq2d rexbiia anbi2i bitrdi simpl nprmdvds1 1z dvdsnegb biantrurd bitr4d
+      prmz mtbid m1lgs bitr3d cr clt 4re 1lt4 1mod mp2an eqeq2i moddvds syl3anc
+      cn 4nn bitr3id cmul 2z oddn2prm oddm1d2 mpbid 2ne0 pm3.2i dvdscmulr 2t2e4
+      cc0 peano2zm 2cnd divcan2d breq12d notnotb oddm1even subdid 2t1e2 oveq12d
+      1cnd subsub4d 3eqtrd 1p2e3 oveq2i eqtrdi crp cle 3re 4pos elrpii 0re 3pos
+      bitrd ltleii modid mp4an necon3bbid bitrid 3bitrd iddvds ax-mp sq1 oveq1i
+      3lt4 3z 1p1e2 eqtri 2re breqtrri oveq1d rspcev 2lt3 ltneii 2pos mpbir 2th
+      2lt4 neeq1i pm2.61ne ) BUACZBAUBZDUCEZFGEZHIZAJUDZBKLEZMNZODUUOHIZAJUDZDK
+      LEZMNZOZBDBDPZUUQUVAUUSUVCUVEUUPUUTAJBDUUOHUEUFUVEUURUVBMBDKLUGUHUIUULBDN
+      ZUNZUUQUURFPZDBFQEZDUJEZHIZUUSUVGFUKZBULEFPZUUQUVHUVGUVMBUVLHIZRZUUQUNZUU
+      QUVGUVMUVOBUUNUVLQEZHIZAJUDZUNZUVPUVGUVLJCZBUADUMUOCZUVMUVTOUWAUVGUPSUVGU
+      VGUWBUVGUQBUADURUSZAUVLBUTVAUVSUUQUVOUVRUUPAJUUMJCZUVQUUOBHUWDUUNVBCFVBCZ
+      UVQUUOPUWDUUNUUMVCVDUWEUWDVESUUNFVFVAVGVHVIVJUVGUVOUUQUVGBFHIZUVNUVGUULUW
+      FRUULUVFVKZBVLTUVGBJCZFJCZUWFUVNOUVGUULUWHUWGBVQTZUWIUVGVMSZBFVNVAVRVOVPU
+      VGUWBUVMUVHOUWCBVSTVTUVGUVHKUVIHIZUVKUVHUURFKLEZPZUVGUWLUWMFUURKWACFKWBIU
+      WMFPWCWDKWEWFWGUVGKWJCZUWHUWIUWNUWLOUWOUVGWKSZUWJUWKBFKWHWIWLUVGDDWMEZDUV
+      JWMEZHIZUVKUWLUVGDJCZUVJJCZUWTDXBNZUNZUWSUVKOUWTUVGWNSZUVGDBHIRZUXAUVGUWB
+      UXEUWCBWOTUVGUWHUXEUXAOUWJBWPTWQZUXCUVGUWTUXBWNWRWSSZDDUVJWTWIUVGUWQKUWRU
+      VIHUWQKPUVGXASZUVGUVIDUVGUVIUVGUWHUVIJCUWJBXCTVDUVGXDZUXBUVGWRSXEZXFVTVPU
+      VKUVKRZRUVGUUSUVKXGUVGUXKUURMUVGUXKKBMQEZHIZUURMPZUVGUXKDUVJFQEZHIZUXMUVG
+      UXAUXKUXPOUXFUVJXHTUVGUWQDUXOWMEZHIZUXPUXMUVGUWTUXOJCZUXCUXRUXPOUXDUVGUXA
+      UXSUXFUVJXCTUXGDDUXOWTWIUVGUWQKUXQUXLHUXHUVGUXQBFDGEZQEZUXLUVGUXQUWRDFWME
+      ZQEUVIDQEUYAUVGDUVJFUXIUVGUVJUXFVDUVGXLZXIUVGUWRUVIUYBDQUXJUYBDPUVGXJSXKU
+      VGBFDUVGBUWJVDUYCUXIXMXNUXTMBQXOXPXQXFVTYEUXNUURMKLEZPZUVGUXMUYDMUURMWACK
+      XRCZXBMXSIMKWBIUYDMPXTKWCYAYBZXBMYCXTYDYFYPMKYGYHWGUVGUWOUWHMJCZUYEUXMOUW
+      PUWJUYHUVGYQSBMKWHWIWLVPYIYJYKUVDUULUVAUVCUWIDFDUCEZFGEZHIZUVAVMDDUYJHUWT
+      DDHIWNDYLYMUYJFFGEDUYIFFGYNYOYRYSUUAUUTUYKAFJUUMFPZUUOUYJDHUYLUUNUYIFGUUM
+      FDUCUGUUBVGUUCWFUVCDMNDMYTUUDUUEUVBDMDWACUYFXBDXSIDKWBIUVBDPYTUYGXBDYCYTU
+      UFYFUUIDKYGYHUUJUUGUUHSUUK $.
+  $}
+
+  ${
+    $d x P $.
+    $d x X $.
+    $( A prime dividing ` ( ( X ^ 2 ) + 1 ) ` is not ` 3 ` modulo ` 4 ` .
+       Compare ~ lgssqm1b .  Ported from theorem
+       "ZMod.mod__four__ne__three__of__sq__eq__neg__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lgssqm1 $p |- ( ( P e. Prime /\ X e. ZZ /\ P || ( ( X ^ 2 ) + 1 ) ) ->
+        ( P mod 4 ) =/= 3 ) $=
+      ( vx cprime wcel cz c2 cexp co c1 caddc cdvds wbr w3a cv wrex c4 cmo wne
+      c3 simp2 simp3 wceq oveq1 oveq1d breq2d rspcev syl2anc simp1 lgssqm1b syl
+      wb mpbid ) ADEZBFEZABGHIZJKIZLMZNZACOZGHIZJKIZLMZCFPZAQRITSZUSUOURVDUNUOU
+      RUAUNUOURUBVCURCBFUTBUCZVBUQALVFVAUPJKUTBGHUDUEUFUGUHUSUNVDVEULUNUOURUICA
+      UJUKUM $.
+  $}
+
+  ${
+    $d x P $.
+    $( The number ` 2 ` is a square modulo an odd prime ` P ` if and only if
+       ` P ` is ` 1 ` or ` 7 ` modulo ` 8 ` .  Compare ~ 2lgs .  Ported from
+       theorem "ZMod.exists__sq__eq__two__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lgssq2b $p |- ( P e. ( Prime \ { 2 } ) -> ( E. x e. ZZ P || ( ( x ^ 2 )
+        - 2 ) <-> ( P mod 8 ) e. { 1 , 7 } ) ) $=
+      ( cprime c2 csn cdif wcel clgs co c1 wceq cv cexp cdvds wbr cz wb syl2anc
+      a1i syl cmin wrex c8 cmo c7 cpr wn wa 2z id lgsqr eldifsni neneqd cuz cfv
+      eldifi prmuz2 2prm dvdsprm mtbird biantrurd bitr4d 2lgs bitr3d ) BCDEZFGZ
+      DBHIJKZBALDMIDUAINOAPUBZBUCUDIJUEUFGZVFVGBDNOZUGZVHUHZVHVFDPGZVFVGVLQVMVF
+      UISVFUJADBUKRVFVKVHVFVJBDKZVFBDBCDULUMVFBDUNUOGZDCGZVJVNQVFBCGZVOBCVEUPZB
+      UQTVPVFURSDBUSRUTVAVBVFVQVGVIQVRBVCTVD $.
+  $}
+
+  ${
+    $d x P $.
+    $d x Q $.
+    $( If ` P ` is a prime that is ` 1 ` modulo ` 4 ` and ` Q ` is an odd
+       prime, then ` Q ` is a square modulo ` P ` if and only if ` P ` is a
+       square modulo ` Q ` .  Compare ~ lgsquad1mod4 .  Ported from theorem
+       "ZMod.exists__sq__eq__prime__iff__of__mod__four__eq__one" in Lean's
+       Mathlib (Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lgssqprm1 $p |- ( ( ( P e. Prime /\ ( P mod 4 ) = 1 ) /\ Q e. ( Prime \
+        { 2 } ) ) -> ( E. x e. ZZ P || ( ( x ^ 2 ) - Q ) <-> E. x e. ZZ Q || (
+        ( x ^ 2 ) - P ) ) ) $=
+      ( cprime wcel c4 co c1 wceq wa c2 cmin cdvds wbr cz wb a1i wn syl syl2anc
+      cmo csn cdif cv cexp wrex wi id eqcomd oveq2d breq12d rexbidv wne clgs cn
+      simplll prmnn simpllr simplr eldifi oddn2prm lgsquad1mod4 syl22anc eqeq1d
+      prmz lgsqr simpr necomd neneqd cuz prmuz2 dvdsprm mtbird biantrurd bitr4d
+      cfv n2dvds1 2z 1z z4even cr clt 4re 1lt4 mp2an eqeq2i 4nn moddvds syl3anc
+      1mod bitr3id mpbid 4z zsubcld dvdstr mp2and dvdssub2 syl31anc ax-mp breq2
+      iddvds mpbiri mtod neqned jca eldifsn sylibr 3bitr3rd ex pm2.61dne ) BDEZ
+      BFUAGZHIZJZCDKUBZUCZEZJZBAUDKUEGZCLGZMNZAOUFZCXSBLGZMNZAOUFZPZBCBCIZYFUGX
+      RYGYAYDAOYGBCXTYCMYGUHZYGCBXSLYGBCYHUIUJUKULQXRBCUMZYFXRYIJZBCUNGZHIZCBUN
+      GZHIZYEYBYJYKYMHYJBUOEZXMCUOEZKCMNRZYKYMIYJXKYOXKXMXQYIUPZBUQSXKXMXQYIURZ
+      YJCDEZYPYJXQYTXNXQYIUSZCDXOUTSZCUQSYJXQYQUUACVASBCVBVCVDYJYLCBMNZRZYEJZYE
+      YJBOEZXQYLUUEPYJXKUUFYRBVESZUUAABCVFTYJUUDYEYJUUCCBIZYJCBYJBCXRYIVGZVHVIY
+      JCKVJVPZEZXKUUCUUHPYJYTUUKUUBCVKSYRBCVLTVMVNVOYJYNBCMNZRZYBJZYBYJCOEZBXPE
+      ZYNUUNPYJYTUUOUUBCVESYJXKBKUMZJUUPYJXKUUQYRYJBKYJBKIZKBMNZYJUUSKHMNZUUTRY
+      JVQQYJKOEZUUFHOEZKBHLGZMNZUUSUUTPUVAYJVRQZUUGUVBYJVSQZYJKFMNZFUVCMNZUVDUV
+      GYJVTQYJXMUVHYSXMXLHFUAGZIZYJUVHUVIHXLFWAEHFWBNUVIHIWCWDFWJWEWFYJFUOEZUUF
+      UVBUVJUVHPUVKYJWGQUUGUVFBHFWHWIWKWLYJUVAFOEZUVCOEUVGUVHJUVDUGUVEUVLYJWMQY
+      JBHUUGUVFWNKFUVCWOWIWPKBHWQWRVMUURUUSUGYJUURUUSKKMNZUVAUVMVRKXAWSBKKMWTXB
+      QXCXDXEBDKXFXGACBVFTYJUUMYBYJUULYGYJBCUUIVIYJBUUJEZYTUULYGPYJXKUVNYRBVKSU
+      UBCBVLTVMVNVOXHXIXJ $.
+  $}
+
+  ${
+    $d x P $.
+    $d x Q $.
+    $( If ` P ` and ` Q ` are distinct primes that are both ` 3 ` modulo ` 4
+       ` , then ` Q ` is a square modulo ` P ` if and only if ` P ` is not a
+       square modulo ` Q ` .  Compare ~ lgsquad3mod4 .  Ported from theorem
+       "ZMod.exists__sq__eq__prime__iff__of__mod__four__eq__three" in Lean's
+       Mathlib (Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lgssqprm3 $p |- ( ( ( P e. Prime /\ ( P mod 4 ) = 3 ) /\ ( Q e. Prime
+        /\ ( Q mod 4 ) = 3 ) /\ P =/= Q ) -> ( E. x e. ZZ P || ( ( x ^ 2 ) - Q
+        ) <-> -. E. x e. ZZ Q || ( ( x ^ 2 ) - P ) ) ) $=
+      ( cprime wcel c4 co c3 wceq wa c1 c2 cmin cdvds wbr cz wb syl a1i syl2anc
+      cmo wne w3a clgs cv cexp wrex wn csn cdif simp2l simp1l n2dvds3 2z z4even
+      prmz 3z simp1r cr crp cc0 cle clt 3re 4re 4pos elrpii 0re 3pos 3lt4 modid
+      ltleii mp4an eqeq2i cn moddvds syl3anc bitr3id mpbid wi 4z zsubcld dvdstr
+      4nn mp2and dvdssub2 syl31anc mtbird iddvds ax-mp breq2 mpbiri mtod neqned
+      jca eldifsn sylibr lgsqr simp3 neneqd cuz prmuz2 dvdsprm biantrurd bitr4d
+      cneg prmnn simp2r lgsquad3mod4 syl22anc eqeq1d cc lgscl zcnd 1cnd negcon1
+      cfv bitrd eqcom bitrdi lgsm1nsq bitr3d ) BDEZBFUAGZHIZJZCDEZCFUAGZHIZJZBC
+      UBZUCZCBUDGZKIZBAUELUFGZCMGNOAPUGZCYOBMGNOAPUGUHZYLYNBCNOZUHZYPJZYPYLCPEZ
+      BDLUIUJZEZYNYTQYLYGUUAYFYGYIYKUKZCUPRZYLYCBLUBZJUUCYLYCUUFYCYEYJYKULZYLBL
+      YLBLIZLBNOZYLUUILHNOZUUJUHYLUMSZYLLPEZBPEZHPEZLBHMGZNOZUUIUUJQUULYLUNSZYL
+      YCUUMUUGBUPRZUUNYLUQSZYLLFNOZFUUONOZUUPUUTYLUOSZYLYEUVAYCYEYJYKURZYEYDHFU
+      AGZIZYLUVAUVDHYDHUSEFUTEVAHVBOHFVCOUVDHIVDFVEVFVGVAHVHVDVIVLVJHFVKVMZVNYL
+      FVOEZUUMUUNUVEUVAQUVGYLWDSZUURUUSBHFVPVQVRVSYLUULFPEZUUOPEUUTUVAJUUPVTUUQ
+      UVIYLWASZYLBHUURUUSWBLFUUOWCVQWELBHWFWGWHUUHUUIVTYLUUHUUILLNOZUULUVKUNLWI
+      WJZBLLNWKWLSWMWNWOBDLWPWQACBWRTYLYSYPYLYRBCIZYLBCYFYJYKWSWTYLBLXAXQEZYGYR
+      UVMQYLYCUVNUUGBXBRUUDCBXCTWHXDXEYLYNBCUDGZKXFZIZYQYLYNUVPUVOIZUVQYLYNUVOX
+      FZKIZUVRYLYMUVSKYLCVOEZYIBVOEZYEYMUVSIYLYGUWAUUDCXGRYFYGYIYKXHZYLYCUWBUUG
+      BXGRUVCCBXIXJXKYLUVOXLEKXLEUVTUVRQYLUVOYLUUMUUAUVOPEUURUUEBCXMTXNYLXOUVOK
+      XPTXRUVPUVOXSXTYLUUMCUUBEZUVQYQQUURYLYGCLUBZJUWDYLYGUWEUUDYLCLYLCLIZLCNOZ
+      YLUWGUUJUUKYLUULUUAUUNLCHMGZNOZUWGUUJQUUQUUEUUSYLUUTFUWHNOZUWIUVBYLYIUWJU
+      WCYIYHUVDIZYLUWJUVDHYHUVFVNYLUVGUUAUUNUWKUWJQUVHUUEUUSCHFVPVQVRVSYLUULUVI
+      UWHPEUUTUWJJUWIVTUUQUVJYLCHUUEUUSWBLFUWHWCVQWELCHWFWGWHUWFUWGVTYLUWFUWGUV
+      KUVLCLLNWKWLSWMWNWOCDLWPWQABCYATXRYB $.
+  $}
+
   $( Lemma 1 for ~ 2lgsoddprm .  (Contributed by AV, 19-Jul-2021.) $)
   2lgsoddprmlem1 $p |- ( ( A e. ZZ /\ B e. ZZ /\ N = ( ( 8 x. A ) + B ) )
             -> ( ( ( N ^ 2 ) - 1 ) / 8 ) = ( ( ( 8 x. ( A ^ 2 ) )

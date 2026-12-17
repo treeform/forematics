@@ -151819,6 +151819,45 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x B $.
+    $( One extended real is less than another iff a rational number lies
+       strictly between them.  Compare ~ qbtwnxr .  Ported from theorem
+       "EReal.lt__iff__exists__rat__btwn" in Lean's Mathlib
+       (Mathlib.Data.EReal.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrltqbtwn $p |- ( ( A e. RR* /\ B e. RR* ) -> ( A < B <-> E. x e. QQ (
+        A < x /\ x < B ) ) ) $=
+      ( cxr wcel wa clt wbr cv cq wrex qbtwnxr 3expa ex wi simpll simpr qre syl
+      cr rexrd simplr xrlttr syl3anc rexlimdva impbid ) BDEZCDEZFZBCGHZBAIZGHUK
+      CGHFZAJKZUIUJUMUGUHUJUMABCLMNUIULUJAJUIUKJEZFZUGUKDEUHULUJOUGUHUNPUOUKUOU
+      NUKTEUIUNQUKRSUAUGUHUNUBBUKCUCUDUEUF $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( One extended real is less than another iff a real number lies
+       strictly between them.  Compare ~ xrltqbtwn .  Ported from theorem
+       "EReal.lt__iff__exists__real__btwn" in Lean's Mathlib
+       (Mathlib.Data.EReal.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    xrltrebtwn $p |- ( ( A e. RR* /\ B e. RR* ) -> ( A < B <-> E. x e. RR (
+        A < x /\ x < B ) ) ) $=
+      ( cxr wcel wa clt wbr cv cr wrex cq qbtwnxr 3expa wss wi qssre ssrexv syl
+      ax-mp ex simpll simpr rexrd simplr xrlttr syl3anc rexlimdva impbid ) BDEZ
+      CDEZFZBCGHZBAIZGHUNCGHFZAJKZULUMUPULUMFUOALKZUPUJUKUMUQABCMNLJOUQUPPQUOAL
+      JRTSUAULUOUMAJULUNJEZFZUJUNDEUKUOUMPUJUKURUBUSUNULURUCUDUJUKURUEBUNCUFUGU
+      HUI $.
+  $}
+
+  ${
     $d x y $.
     $( For all real numbers there is a smaller real number.  (Contributed by
        AV, 5-Sep-2020.) $)

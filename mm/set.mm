@@ -582466,6 +582466,767 @@ $)
       RGWIWPVSWEWFWGVTWHABXCWAABCVRSWBQWC $.
   $}
 
+  ${
+    $d p q $.
+    $d p A $.
+    $d p B $.
+    $d q A $.
+    $d q B $.
+    $( The value of implication on codes:  ` ( A ->n B ) ` is the
+       disjunction of the negation of ` A ` with ` B ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lkndimval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A ->n B ) = ( ( FNeg `
+        A ) \/n B ) ) $=
+      ( vp vq cn0 cv cfneg cfv corn co cimn wceq fveq2 oveq1d oveq2 df-imn ovex
+      ovmpo ) CDABEECFZGHZDFZIJAGHZBIJKUBUAIJSALTUBUAISAGMNUABUBIODCPUBBIQR $.
+  $}
+
+  ${
+    $( The implication of two formulas of a level is a formula of that
+       level.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndimcln $p |- ( ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) -> ( A
+        ->n B ) e. ( SForm ` N ) ) $=
+      ( csform cfv wcel wa cimn co cfneg corn cn0 wceq wss sformss simpl sseldd
+      a1i simpr syl lkndimval syl2anc sfnegcl wb sfnegdm sformor syl3anc mpbird
+      jca sfnegnn0 eqeltrd ) ACDEZFZBULFZGZABHIZAJEZBKIZULUOALFBLFZUPURMUOULLAU
+      LLNUOCORZUMUNPZQUOULLBUTUMUNSZQZABUAUBUOURULFZUQULFZUNGZUOVEUNUOUMVEVAACU
+      CTVBUIUOCLFZUQLFZUSVDVFUDUOUMVGVAACUETUOUMVHVAACUJTVCUQBCUFUGUHUK $.
+  $}
+
+  ${
+    $( The implication of two formulas is a formula.  Level zero case of ~
+       lkndimcln .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndimcl $p |- ( ( A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 ) ) -> ( A
+        ->n B ) e. ( SForm ` 0 ) ) $=
+      ( cc0 lkndimcln ) ABCD $.
+  $}
+
+  ${
+    $( The negation of an implication is the conjunction of its antecedent
+       with the negation of its consequent.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndimneg $p |- ( ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) -> (
+        FNeg ` ( A ->n B ) ) = ( A /\n ( FNeg ` B ) ) ) $=
+      ( csform cfv wcel wa cimn co cfneg cann corn cn0 wceq wss sformss syl2anc
+      sseldd syl eqtrd a1i simpl simpr lkndimval fveq2d sfnegnn0 fnegor oveq1d
+      sfnegneg ) ACDEZFZBUJFZGZABHIZJEZAJEZJEZBJEZKIZAURKIUMUOUPBLIZJEZUSUMUNUT
+      JUMAMFBMFZUNUTNUMUJMAUJMOUMCPUAZUKULUBZRUMUJMBVCUKULUCRZABUDQUEUMUPMFZVBV
+      AUSNUMUKVFVDACUFSVEUPBUGQTUMUQAURKUMUKUQANVDACUISUHT $.
+  $}
+
+  ${
+    $( A sequent that contains a formula and its negation is derivable:  the
+       identity rule ~ lknid with weakening.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndid $p |- ( ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ A e. S /\ ( FNeg
+        ` A ) e. S ) -> S e. LKn ) $=
+      ( cc0 csform cfv cpw cfn cin wcel cfneg w3a cpr clkn wa simp1 elfpw sylib
+      wss simpld simp2 sseldd lknid syl simp3 prssd lknwk syl3anc ) BCDEZFGHIZA
+      BIZAJEZBIZKZAUKLZMIZUIUNBRBMIUMAUHIUOUMBUHAUMBUHRZBGIZUMUIUPUQNUIUJULOZBU
+      HPQSUIUJULTZUAAUBUCURUMAUKBUSUIUJULUDUEUNBUFUG $.
+  $}
+
+  ${
+    $( A sequent that contains the true formula is derivable:  ~ lkntop with
+       weakening.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndtop $p |- ( ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ T.n e. S ) -> S
+        e. LKn ) $=
+      ( cc0 csform cfv cpw cfn cin wcel ctopn0 wa csn clkn wss lkntop a1i simpl
+      simpr snssd lknwk syl3anc ) ABCDEFGHZIAHZJZIKZLHZUAUDAMALHUEUCNOUAUBPUCIA
+      UAUBQRUDAST $.
+  $}
+
+  ${
+    $( Weakening by one formula:  adding a formula to a derivable sequent
+       gives a derivable sequent.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndwk $p |- ( ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ A e. ( SForm ` 0
+        ) ) -> ( S e. LKn -> ( S u. { A } ) e. LKn ) ) $=
+      ( cc0 csform cfv cpw cfn cin wcel wa csn cun wss simpr simpl simpld elfpw
+      clkn simprd a1i sylib snssd unssd snfi unfi syl2anc jca sylibr ssid ssun1
+      sstrd lknwk syl3anc ex ) BCDEZFGHZIZAUOIZJZBRIZBAKZLZRIZUSUTJZUTVBUPIZBVB
+      MZVCUSUTNVDVBUOMZVBGIZJVEVDVGVHVDBVAUOVDBUOMZBGIZVDUQVIVJJVDUQURUSUTOZPBU
+      OQUAZPVDAUOVDUQURVKSUBUCVDVJVAGIZVHVDVIVJVLSVMVDAUDTBVAUEUFUGVBUOQUHVDBBV
+      BBBMVDBUITVFVDBVAUJTUKBVBULUMUN $.
+  $}
+
+  ${
+    $( Inversion of the disjunction rule:  if a sequent with a disjunction
+       is derivable, so is the sequent with both disjuncts.  Cut with the
+       derivable sequent of both disjuncts and the negation of the disjunction,
+       by ~ fnegor .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndorinv $p |- ( ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ A e. ( SForm `
+        0 ) /\ B e. ( SForm ` 0 ) ) -> ( ( S u. { ( A \/n B ) } ) e. LKn -> ( S
+        u. { A , B } ) e. LKn ) ) $=
+      ( cc0 cfv cfn wcel csn cun clkn cpr cfneg cn0 wss a1i syl2anc syl syl3anc
+      wa jca csform cpw cin corn co simpr cann wceq sformss simpl simp2d sseldd
+      simp3d fnegor sneqd uneq2d lknid prssd sfnegcl snssd unssd prfi snfi unfi
+      w3a elfpw sylibr prid1g elun1 snidg elun2 lknwk prid2g mpd eqeltrd simp1d
+      wi lknan wb 0nn0 sformor mpbird lkncut ex ) CDUAEZUBFUCZGZAWEGZBWEGZVEZCA
+      BUDUEZHIJGZCABKZIJGZWJWLSZWLWMWKLEZHZIZJGZSZWNWOWLWSWJWLUFWOWRWMALEZBLEZU
+      GUEZHZIZJWOWQXDWMWOWPXCWOAMGZBMGZWPXCUHWOWEMAWEMNWODUIOZWOWGWHWIWJWLUJZUK
+      ZULZWOWEMBXHWOWGWHWIXIUMZULZABUNPUOUPWOWMXAHZIZJGZWMXBHZIZJGZSZXEJGZWOXPX
+      SWOAXAKZJGZXOWFGZYBXONXPWOWHYCXJAUQQWOXOWENZXOFGZSYDWOYEYFWOWMXNWEWOABWEX
+      JXLURZWOXAWEWOWHXAWEGZXJADUSQZUTVAWOWMFGZXNFGZYFYJWOABVBOZYKWOXAVCOWMXNVD
+      PTXOWEVFVGWOAXAXOWOAWMGZAXOGWOWHYMXJABWEVHQAWMXNVIQWOXAXNGZXAXOGWOYHYNYIX
+      AWEVJQXAXNWMVKQURYBXOVLRWOBXBKZJGZXRWFGZYOXRNXSWOWIYPXLBUQQWOXRWENZXRFGZS
+      YQWOYRYSWOWMXQWEYGWOXBWEWOWIXBWEGZXLBDUSQZUTVAWOYJXQFGZYSYLUUBWOXBVCOWMXQ
+      VDPTXRWEVFVGWOBXBXRWOBWMGZBXRGWOWIUUCXLABWEVMQBWMXQVIQWOXBXQGZXBXRGWOYTUU
+      DUUAXBWEVJQXBXQWMVKQURYOXRVLRTWOWMWFGZYHYTXTYAVQWOWMWENZYJSUUEWOUUFYJYGYL
+      TWMWEVFVGZYIUUAXAXBWMVRRVNVOTWOWGUUEWKWEGZWTWNVQWOWGWHWIXIVPUUGWOUUHWHWIS
+      ZWOWHWIXJXLTWODMGZXFXGUUHUUIVSUUJWOVTOXKXMABDWARWBWKCWMWCRVNWD $.
+  $}
+
+  ${
+    $( Inversion of the conjunction rule, first conjunct:  cut with the
+       derivable sequent of ` A ` and the negation of the conjunction, by ~
+       fnegan .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndaninv1 $p |- ( ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ A e. ( SForm
+        ` 0 ) /\ B e. ( SForm ` 0 ) ) -> ( ( S u. { ( A /\n B ) } ) e. LKn -> (
+        S u. { A } ) e. LKn ) ) $=
+      ( cc0 cfv cfn wcel csn cun wa cfneg cn0 wss a1i syl2anc syl prssd syl3anc
+      clkn jca csform cpw cin w3a cann co simpr corn wceq sformss simp2d sseldd
+      simpl simp3d fnegan sneqd uneq2d lknid sfnegcl snssd unssd prfi snfi unfi
+      cpr elfpw sylibr prid1g elun1 prid2g lknwk snidg elun2 mpd eqeltrd simp1d
+      wi lknor wb 0nn0 sforman mpbird lkncut ex ) CDUAEZUBFUCZGZAWEGZBWEGZUDZCA
+      BUEUFZHISGZCAHZISGZWJWLJZWLWMWKKEZHZIZSGZJZWNWOWLWSWJWLUGWOWRWMAKEZBKEZUH
+      UFZHZIZSWOWQXDWMWOWPXCWOALGZBLGZWPXCUIWOWELAWELMWODUJNZWOWGWHWIWJWLUMZUKZ
+      ULZWOWELBXHWOWGWHWIXIUNZULZABUOOUPUQWOWMXAXBVEZIZSGZXESGZWOAXAVEZXBHZIZSG
+      ZXOWFGZXTXOMXPWOXRSGZXTWFGZXRXTMYAWOWHYCXJAURPWOXTWEMZXTFGZJYDWOYEYFWOXRX
+      SWEWOAXAWEXJWOWHXAWEGZXJADUSPZQWOXBWEWOWIXBWEGZXLBDUSPZUTVAWOXRFGZXSFGZYF
+      YKWOAXAVBNYLWOXBVCNXRXSVDOTXTWEVFVGWOAXAXTWOAXRGZAXTGWOWHYMXJAXAWEVHPAXRX
+      SVIPWOXAXRGZXAXTGWOYGYNYHAXAWEVJPXAXRXSVIPQXRXTVKRWOXOWEMZXOFGZJYBWOYOYPW
+      OWMXNWEWOAWEXJUTZWOXAXBWEYHYJQVAWOWMFGZXNFGZYPYRWOAVCNZYSWOXAXBVBNWMXNVDO
+      TXOWEVFVGWOXRXSXOWOAXAXOWOAWMGZAXOGWOWHUUAXJAWEVLPAWMXNVIPWOXAXNGZXAXOGWO
+      YGUUBYHXAXBWEVHPXAXNWMVMPQWOXBXOWOXBXNGZXBXOGWOYIUUCYJXAXBWEVJPXBXNWMVMPU
+      TVAXTXOVKRWOWMWFGZYGYIXPXQVQWOWMWEMZYRJUUDWOUUEYRYQYTTWMWEVFVGZYHYJXAXBWM
+      VRRVNVOTWOWGUUDWKWEGZWTWNVQWOWGWHWIXIVPUUFWOUUGWHWIJZWOWHWIXJXLTWODLGZXFX
+      GUUGUUHVSUUIWOVTNXKXMABDWARWBWKCWMWCRVNWD $.
+  $}
+
+  ${
+    $( Inversion of the conjunction rule, second conjunct:  cut with the
+       derivable sequent of ` B ` and the negation of the conjunction, by ~
+       fnegan .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndaninv2 $p |- ( ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ A e. ( SForm
+        ` 0 ) /\ B e. ( SForm ` 0 ) ) -> ( ( S u. { ( A /\n B ) } ) e. LKn -> (
+        S u. { B } ) e. LKn ) ) $=
+      ( cc0 cfv cfn wcel csn cun wa cfneg cn0 wss a1i syl2anc syl prssd syl3anc
+      clkn jca csform cpw cin w3a cann co simpr corn wceq sformss simp2d sseldd
+      simpl simp3d fnegan sneqd uneq2d lknid sfnegcl snssd unssd prfi snfi unfi
+      cpr elfpw sylibr prid1g elun1 snidg elun2 lknwk prid2g mpd eqeltrd simp1d
+      wi lknor wb 0nn0 sforman mpbird lkncut ex ) CDUAEZUBFUCZGZAWEGZBWEGZUDZCA
+      BUEUFZHISGZCBHZISGZWJWLJZWLWMWKKEZHZIZSGZJZWNWOWLWSWJWLUGWOWRWMAKEZBKEZUH
+      UFZHZIZSWOWQXDWMWOWPXCWOALGZBLGZWPXCUIWOWELAWELMWODUJNZWOWGWHWIWJWLUMZUKZ
+      ULZWOWELBXHWOWGWHWIXIUNZULZABUOOUPUQWOWMXAXBVEZIZSGZXESGZWOBXAVEZXBHZIZSG
+      ZXOWFGZXTXOMXPWOBXBVEZSGZXTWFGZYCXTMYAWOWIYDXLBURPWOXTWEMZXTFGZJYEWOYFYGW
+      OXRXSWEWOBXAWEXLWOWHXAWEGZXJADUSPZQWOXBWEWOWIXBWEGZXLBDUSPZUTVAWOXRFGZXSF
+      GZYGYLWOBXAVBNYMWOXBVCNXRXSVDOTXTWEVFVGWOBXBXTWOBXRGZBXTGWOWIYNXLBXAWEVHP
+      BXRXSVIPWOXBXSGZXBXTGWOYJYOYKXBWEVJPXBXSXRVKPQYCXTVLRWOXOWEMZXOFGZJYBWOYP
+      YQWOWMXNWEWOBWEXLUTZWOXAXBWEYIYKQVAWOWMFGZXNFGZYQYSWOBVCNZYTWOXAXBVBNWMXN
+      VDOTXOWEVFVGWOXRXSXOWOBXAXOWOBWMGZBXOGWOWIUUBXLBWEVJPBWMXNVIPWOXAXNGZXAXO
+      GWOYHUUCYIXAXBWEVHPXAXNWMVKPQWOXBXOWOXBXNGZXBXOGWOYJUUDYKXAXBWEVMPXBXNWMV
+      KPUTVAXTXOVLRWOWMWFGZYHYJXPXQVQWOWMWEMZYSJUUEWOUUFYSYRUUATWMWEVFVGZYIYKXA
+      XBWMVRRVNVOTWOWGUUEWKWEGZWTWNVQWOWGWHWIXIVPUUGWOUUHWHWIJZWOWHWIXJXLTWODLG
+      ZXFXGUUHUUIVSUUJWOVTNXKXMABDWARWBWKCWMWCRVNWD $.
+  $}
+
+  ${
+    $( The false formula can be removed from a derivable sequent:  cut with
+       the derivable sequent ` { T.n } ` , by ~ fnegbot .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lkndbot $p |- ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) -> ( ( S u. { F.n } )
+        e. LKn -> S e. LKn ) ) $=
+      ( cc0 cfv cfn wcel cbotn0 csn cun clkn wa wceq a1i ctopn0 wss ax-mp snssd
+      c0 0nn0 jca elfpw csform cpw cin un0 cfneg simpr fnegbot sneqd uneq2d 0ss
+      lkntop cn0 sformtop unssd 0fi snfi syl2anc sylibr snidg syl elun2 syl3anc
+      unfi lknwk eqeltrd wi simpl sformbot lkncut mpd eqeltrrd ex ) ABUACZUBDUC
+      ZEZAFGHIEZAIEVOVPJZAQHZAIVRAKVQAUDLVQVPQFUECZGZHZIEZJZVRIEZVQVPWBVOVPUFVQ
+      WAQMGZHZIVQVTWEQVQVSMVSMKVQUGLUHUIVQWEIEZWFVNEZWEWFNWFIEWGVQUKLVQWFVMNZWF
+      DEZJWHVQWIWJVQQWEVMQVMNZVQVMUJLZVQMVMMVMEZVQBULEZWMRBUMOLZPUNVQQDEZWEDEZW
+      JWPVQUOLZWQVQMUPLQWEVCUQSWFVMTURVQMWFVQMWEEZMWFEVQWMWSWOMVMUSUTMWEQVAUTPW
+      EWFVDVBVESVQVOQVNEZFVMEZWCWDVFVOVPVGVQWKWPJWTVQWKWPWLWRSQVMTURXAVQWNXARBV
+      HOLFAQVIVBVJVKVL $.
+  $}
+
+  ${
+    $( Modus ponens for sequents:  from derivable sequents with ` A ` and
+       with ` ( A ->n B ) ` , the union of their contexts with ` B ` is
+       derivable, by inversion ~ lkndorinv and cut.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lkndmp $p |- ( ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ T e. ( ~P ( SForm
+        ` 0 ) i^i Fin ) /\ ( A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 ) ) ) -> (
+        ( ( S u. { A } ) e. LKn /\ ( T u. { ( A ->n B ) } ) e. LKn ) -> ( ( S
+        u. T ) u. { B } ) e. LKn ) ) $=
+      ( cfn wcel csn cun clkn wss simpld cn0 a1i simprd syl2anc syl elfpw unssd
+      wa sstrd cc0 csform cfv cpw cin w3a cimn co cfneg simpr corn wceq sformss
+      cpr simpl simp3d sseldd lkndimval sneqd uneq2d eqeltrrd wi simp2d sfnegcl
+      lkndorinv syl3anc mpd sylib snssd snfi unfi sylibr ssid ssun1 snidg elun2
+      jca elun1 prssd lknwk simp1d lkncut ssun2 ex ) CUAUBUCZUDEUEZFZDWFFZAWEFZ
+      BWEFZSZUFZCAGHIFZDABUGUHZGZHZIFZSZCDHZBGZHZIFZWLWRSZCDWTHZHZIFZXAWFFZXEXA
+      JXBXCWMXDAUIUCZGZHZIFZSZXFXCWMXKXCWMWQWLWRUJZKXCDXHBUNZHZIFZXJWFFZXOXJJXK
+      XCDXHBUKUHZGZHZIFZXPXCWPXTIXCWOXSDXCWNXRXCALFBLFWNXRULXCWELAWELJXCUAUMMZX
+      CWIWJXCWGWHWKWLWRUOZUPZKZUQXCWELBYBXCWIWJYDNZUQABUROUSUTXCWMWQXMNVAXCWHXH
+      WEFZWJYAXPVBXCWGWHWKYCVCZXCWIYGYEAUAVDPZYFXHBDVEVFVGXCXJWEJZXJEFZSXQXCYJY
+      KXCXDXIWEXCDWTWEXCDWEJZDEFZXCWHYLYMSYHDWEQVHZKZXCBWEYFVIZRZXCXHWEYIVIRXCX
+      DEFZXIEFZYKXCYMWTEFZYRXCYLYMYNNZYTXCBVJMZDWTVKOZYSXCXHVJMXDXIVKOVQXJWEQVL
+      XCDXNXJXCDXDXJXCDDXDDDJXCDVMMZDXDJXCDWTVNMTXDXJJXCXDXIVNMTXCXHBXJXCXHXIFZ
+      XHXJFXCYGUUEYIXHWEVOPXHXIXDVPPXCBXDFZBXJFXCBWTFZUUFXCWJUUGYFBWEVOPZBWTDVP
+      PBXDXIVRPVSRXOXJVTVFVQXCWGXDWFFZWIXLXFVBXCWGWHWKYCWAZXCXDWEJZYRSUUIXCUUKY
+      RYQUUCVQXDWEQVLYEACXDWBVFVGXCXAWEJZXAEFZSXGXCUULUUMXCWSWTWEXCCDWEXCCWEJZC
+      EFZXCWGUUNUUOSUUJCWEQVHZKYORYPRXCWSEFZYTUUMXCUUOYMUUQXCUUNUUOUUPNUUACDVKO
+      UUBWSWTVKOVQXAWEQVLXCCXDXAXCCWSXAXCCCWSCCJXCCVMMCWSJXCCDVNMTWSXAJXCWSWTVN
+      MZTXCDWTXAXCDWSXAXCDDWSUUDDWSJXCDCWCMTUURTXCBXAXCUUGBXAFUUHBWTWSVPPVIRRXE
+      XAVTVFWD $.
+  $}
+
+  ${
+    $( A contradiction for sequents:  from derivable sequents with ` A ` and
+       with its negation, the union of their contexts with any formula ` B ` is
+       derivable, by cut and weakening.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndcon $p |- ( ( S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ T e. ( ~P (
+        SForm ` 0 ) i^i Fin ) /\ ( A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 ) ) )
+        -> ( ( ( S u. { A } ) e. LKn /\ ( T u. { ( FNeg ` A ) } ) e. LKn ) -> (
+        ( S u. T ) u. { B } ) e. LKn ) ) $=
+      ( cfv cfn wcel wa csn cun wss simpld simprd jca syl3anc elfpw sylib unssd
+      clkn a1i cc0 csform cpw cin w3a cfneg simpr wi simpl simp1d simp2d simp3d
+      lkncut mpd snssd unfi syl2anc snfi sylibr ssid ssun1 sstrd lknwk ex ) CUA
+      UBEZUCFUDZGZDVFGZAVEGZBVEGZHZUEZCAIJSGZDAUFEIJSGZHZCDJZBIZJZSGZVLVOHZVPSG
+      ZVRVFGZVPVRKZVSVTVOWAVTVMVNVTVMVNVLVOUGZLVTVMVNWDMNVTVGVHVIVOWAUHVTVGVHVK
+      VLVOUIZUJZVTVGVHVKWEUKZVTVIVJVTVGVHVKWEULZLACDUMOUNVTVRVEKZVRFGZHWBVTWIWJ
+      VTVPVQVEVTCDVEVTCVEKZCFGZVTVGWKWLHWFCVEPQZLVTDVEKZDFGZVTVHWNWOHWGDVEPQZLR
+      VTBVEVTVIVJWHMUORVTVPFGZVQFGZWJVTWLWOWQVTWKWLWMMVTWNWOWPMCDUPUQWRVTBURTVP
+      VQUPUQNVRVEPUSVTVPVPVRVPVPKVTVPUTTWCVTVPVQVATVBVPVRVCOVD $.
+  $}
+
+  ${
+    $d q s u $.
+    $d q A $.
+    $d q B $.
+    $d q T $.
+    $d s A $.
+    $d s B $.
+    $d s T $.
+    $d u A $.
+    $d u B $.
+    $d u T $.
+    $( Modus ponens for provability:  if ` A ` and ` ( A ->n B ) ` are
+       provable from ` T ` , so is ` B ` .  The finite set of hypotheses used
+       is the union of the two, by ~ lkndmp .  This is modus ponens for
+       theories as in the file LK/Basic.lean of the Foundation library for
+       Lean.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prvndmp $p |- ( ( B e. ( SForm ` 0 ) /\ T |-n A /\ T |-n ( A ->n B ) )
+        -> T |-n B ) $=
+      ( vs wcel cprvn cfneg cun clkn cfn wa wrex wss adantr elfpw syl2anc eqidd
+      jca syl cvv vq vu cc0 csform cfv wbr cimn co w3a cima csn cpw simpr sylib
+      cv cin simpld unssd simprd unfi sylibr wceq imaundi uneq1d wi ssun1 lknsf
+      a1i sstrd wfun cn0 wfn fnegfn fnfun imafi simp2 prvnsf lkndmp syl3anc mpd
+      simp1 eqeltrd id imaeq12d uneq12d eleq12d rspcev simp3 prvnrel brrelex12i
+      wb elexd prvnbr mpbird mpbid cbvrexvw r19.29a ) BUCUDUEZEZCAFUFZCABUGUHZF
+      UFZUIZGUAUOZUJZAUKZHZIEZCBFUFZUACULJUPZXCXDXJEZKZXHKZGUBUOZUJZXAUKZHZIEZX
+      IUBXJXMXNXJEZKZXRKZXIGDUOZUJZBUKZHZIEZDXJLZYAXDXNHZXJEZGYHUJZYDHZIEZYGYAY
+      HCMZYHJEZKYIYAYMYNYAXDXNCYAXDCMZXDJEZYAXKYOYPKXTXKXRXMXKXSXLXKXHXCXKUMNNN
+      XDCOUNZUQYAXNCMZXNJEZYAXSYRYSKXTXSXRXMXSUMNXNCOUNZUQURYAYPYSYNYAYOYPYQUSZ
+      YAYRYSYTUSZXDXNUTPRYHCOVAYAYKXEXOHZYDHZIYAYJUUCYDYJUUCVBYAGXDXNVCVHVDYAXH
+      XRKZUUDIEZYAXHXRXTXHXRXMXHXSXLXHUMNNZXTXRUMZRYAXEWRULJUPZEZXOUUIEZAWREZWS
+      KUUEUUFVEYAXEWRMZXEJEZKUUJYAUUMUUNYAXEXGWRXEXGMYAXEXFVFVHYAXHXGWRMUUGXGVG
+      SVIYAGVJZYPUUNYAGVKVLZUUOUUPYAVMVHVKGVNSZUUAGXDVOPRXEWROVAYAXOWRMZXOJEZKU
+      UKYAUURUUSYAXOXQWRXOXQMYAXOXPVFVHYAXRXQWRMUUHXQVGSVIYAUUOYSUUSUUQUUBGXNVO
+      PRXOWROVAYAUULWSXTUULXRXMUULXSXLUULXHXCUULXKXCWTUULWSWTXBVPZACVQSNNNNXTWS
+      XRXMWSXSXLWSXHXCWSXKWSWTXBWANNNNZRABXEXOVRVSVTWBYFYLDYHXJYBYHVBZYEYKIIUVB
+      YCYJYDYDUVBGGYBYHUVBGQUVBWCWDUVBYDQWEUVBIQWFWGPYACTEZBTEXIYGWKXTUVCXRXMUV
+      CXSXLUVCXHXCUVCXKXCUVCXATEZXCXBUVCUVDKWSWTXBWHZCXAFWIWJSZUQZNNNNYABWRUVAW
+      LBCTTDWMPWNXLXRUBXJLZXHXCUVHXKXCYCXPHZIEZDXJLZUVHXCXBUVKUVEXCUVCUVDXBUVKW
+      KUVGXCUVCUVDUVFUSXACTTDWMPWOUVJXRDUBXJYBXNVBZUVIXQIIUVLYCXOXPXPUVLGGYBXNU
+      VLGQUVLWCWDUVLXPQWEUVLIQWFWPUNNNWQXCYCXFHZIEZDXJLZXHUAXJLXCWTUVOUUTXCUVCA
+      TEZWTUVOWKUVGXCUVCUVPXCWTUVCUVPKUUTCAFWIWJSUSACTTDWMPWOUVNXHDUAXJYBXDVBZU
+      VMXGIIUVQYCXEXFXFUVQGGYBXDUVQGQUVQWCWDUVQXFQWEUVQIQWFWPUNWQ $.
+  $}
+
+  ${
+    $d q s u $.
+    $d q A $.
+    $d q B $.
+    $d q T $.
+    $d s A $.
+    $d s B $.
+    $d s T $.
+    $d u A $.
+    $d u B $.
+    $d u T $.
+    $( A set of formulas that proves a formula and its negation proves every
+       formula, by ~ lkndcon .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvndcon $p |- ( ( B e. ( SForm ` 0 ) /\ T |-n A /\ T |-n ( FNeg ` A )
+        ) -> T |-n B ) $=
+      ( vs wcel cprvn cfneg cun clkn cfn wa wrex wss adantr elfpw syl2anc eqidd
+      jca syl cvv vq vu cc0 csform cfv wbr w3a cv cima csn cpw cin simpr simpld
+      sylib unssd simprd unfi sylibr wceq imaundi uneq1d ssun1 lknsf sstrd wfun
+      a1i cn0 wfn fnegfn fnfun imafi simp2 prvnsf simp1 lkndcon syl3anc eqeltrd
+      wi mpd id imaeq12d uneq12d eleq12d rspcev simp3 prvnrel brrelex12i prvnbr
+      wb elexd mpbird mpbid cbvrexvw r19.29a ) BUCUDUEZEZCAFUFZCAGUEZFUFZUGZGUA
+      UHZUIZAUJZHZIEZCBFUFZUACUKJULZXAXBXHEZKZXFKZGUBUHZUIZWSUJZHZIEZXGUBXHXKXL
+      XHEZKZXPKZXGGDUHZUIZBUJZHZIEZDXHLZXSXBXLHZXHEZGYFUIZYBHZIEZYEXSYFCMZYFJEZ
+      KYGXSYKYLXSXBXLCXSXBCMZXBJEZXSXIYMYNKXRXIXPXKXIXQXJXIXFXAXIUMNNNXBCOUOZUN
+      XSXLCMZXLJEZXSXQYPYQKXRXQXPXKXQUMNXLCOUOZUNUPXSYNYQYLXSYMYNYOUQZXSYPYQYRU
+      QZXBXLURPRYFCOUSXSYIXCXMHZYBHZIXSYHUUAYBYHUUAUTXSGXBXLVAVGVBXSXFXPKZUUBIE
+      ZXSXFXPXRXFXPXKXFXQXJXFUMNNZXRXPUMZRXSXCWPUKJULZEZXMUUGEZAWPEZWQKUUCUUDVS
+      XSXCWPMZXCJEZKUUHXSUUKUULXSXCXEWPXCXEMXSXCXDVCVGXSXFXEWPMUUEXEVDSVEXSGVFZ
+      YNUULXSGVHVIZUUMUUNXSVJVGVHGVKSZYSGXBVLPRXCWPOUSXSXMWPMZXMJEZKUUIXSUUPUUQ
+      XSXMXOWPXMXOMXSXMXNVCVGXSXPXOWPMUUFXOVDSVEXSUUMYQUUQUUOYTGXLVLPRXMWPOUSXS
+      UUJWQXRUUJXPXKUUJXQXJUUJXFXAUUJXIXAWRUUJWQWRWTVMZACVNSNNNNXRWQXPXKWQXQXJW
+      QXFXAWQXIWQWRWTVONNNNZRABXCXMVPVQVTVRYDYJDYFXHXTYFUTZYCYIIIUUTYAYHYBYBUUT
+      GGXTYFUUTGQUUTWAWBUUTYBQWCUUTIQWDWEPXSCTEZBTEXGYEWJXRUVAXPXKUVAXQXJUVAXFX
+      AUVAXIXAUVAWSTEZXAWTUVAUVBKWQWRWTWFZCWSFWGWHSZUNZNNNNXSBWPUUSWKBCTTDWIPWL
+      XJXPUBXHLZXFXAUVFXIXAYAXNHZIEZDXHLZUVFXAWTUVIUVCXAUVAUVBWTUVIWJUVEXAUVAUV
+      BUVDUQWSCTTDWIPWMUVHXPDUBXHXTXLUTZUVGXOIIUVJYAXMXNXNUVJGGXTXLUVJGQUVJWAWB
+      UVJXNQWCUVJIQWDWNUONNWOXAYAXDHZIEZDXHLZXFUAXHLXAWRUVMUURXAUVAATEZWRUVMWJU
+      VEXAUVAUVNXAWRUVAUVNKUURCAFWGWHSUQACTTDWIPWMUVLXFDUAXHXTXBUTZUVKXEIIUVOYA
+      XCXDXDUVOGGXTXBUVOGQUVOWAWBUVOXDQWCUVOIQWDWNUOWO $.
+  $}
+
+  ${
+    $( The singleton sequent of the axiom of weakening (K) is derivable:
+       unfold implication by ~ lkndimval , push negations inward and derive the
+       result by the rules for disjunction and conjunction from identity
+       sequents.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndax1 $p |- ( ( A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 ) ) -> { ( A
+        ->n ( B ->n A ) ) } e. LKn ) $=
+      ( cc0 wcel wa co clkn cn0 wss a1i syl jca syl3anc prssd snssd unssd elfpw
+      c0 cfn sylibr csform cfv cimn cfneg corn eqidd sformss simpr sseldd simpl
+      wceq lkndimval syl2anc eqtrd oveq12d sfnegcl wb 0nn0 sformor mpbird sneqd
+      csn cun cpw cin cpr lknid prfi snfi snidg elun2 prid1g elun1 lknwk prid2g
+      unfi wi lknor mpd 0ss 0fi ssid eqeltrd ) ACUAUBZDZBWDDZEZABAUCFZUCFZVBAUD
+      UBZBUDUBZAUEFZUEFZVBZGWGWIWMWGWIAWLUCFZWMWGAAWHWLUCWGAUFWGWHWHWLWGWHUFWGB
+      HDAHDZWHWLUKWGWDHBWDHIWGCUGJZWEWFUHZUIWGWDHAWQWEWFUJZUIZBAULUMUNUOWGWPWLH
+      DZWOWMUKWTWGWDHWLWQWGWLWDDZWKWDDZWEEZWGXCWEWGWFXCWRBCUPKZWSLWGCHDZWKHDWPX
+      BXDUQXFWGURJZWGWDHWKWQXEUIWTWKACUSMUTZUIZAWLULUMUNVAWGRWNVCZGDZWNWDVDSVEZ
+      DZXJWNIWNGDWGRWJWLVFZVCZGDZXKWGXNGDZXOXLDZXNXOIXPWGWJVBZWLVBZVCZGDZXNXLDZ
+      YAXNIXQWGXSWKAVFZVCZGDZYBWGWJWKVFZAVBZVCZGDZYEXLDZYIYEIYFWGAWJVFZGDZYIXLD
+      ZYLYIIYJWGWEYMWSAVGKWGYIWDIZYISDZEYNWGYOYPWGYGYHWDWGWJWKWDWGWEWJWDDZWSACU
+      PKZXENWGAWDWSOPWGYGSDZYHSDZYPYSWGWJWKVHJYTWGAVIJYGYHVPUMLYIWDQTWGAWJYIWGA
+      YHDZAYIDWGWEUUAWSAWDVJKAYHYGVKKWGWJYGDZWJYIDWGYQUUBYRWJWKWDVLKWJYGYHVMKNY
+      LYIVNMWGYEWDIZYESDZEYKWGUUCUUDWGXSYDWDWGWJWDYROZWGWKAWDXEWSNPWGXSSDZYDSDZ
+      UUDUUFWGWJVIJZUUGWGWKAVHJXSYDVPUMLYEWDQTWGYGYHYEWGWJWKYEWGWJXSDZWJYEDWGYQ
+      UUIYRWJWDVJKWJXSYDVMKWGWKYDDZWKYEDWGXCUUJXEWKAWDVLKWKYDXSVKKNWGAYEWGAYDDZ
+      AYEDWGWEUUKWSWKAWDVOKAYDXSVKKOPYIYEVNMWGXSXLDZXCWEYFYBVQWGXSWDIZUUFEUULWG
+      UUMUUFUUEUUHLXSWDQTXEWSWKAXSVRMVSWGXNWDIZXNSDZEYCWGUUNUUOWGWJWLWDYRXHNZUU
+      OWGWJWLVHJZLXNWDQTWGXSXTXNWGWJXNWGYQWJXNDZYRWJWLWDVLKZOWGWLXNWGXBWLXNDZXH
+      WJWLWDVOKZOPYAXNVNMWGXOWDIZXOSDZEXRWGUVBUVCWGRXNWDRWDIZWGWDVTJZUUPPWGRSDZ
+      UUOUVCUVFWGWAJZUUQRXNVPUMLXOWDQTWGWJWLXOWGUURWJXODUUSWJXNRVKKWGUUTWLXODUV
+      AWLXNRVKKNXNXOVNMWGRXLDZYQXBXPXKVQWGUVDUVFEUVHWGUVDUVFUVEUVGLRWDQTYRXHWJW
+      LRVRMVSWGWNWDIZWNSDZEXMWGUVIUVJWGWMWDWGWMWDDZYQXBEZWGYQXBYRXHLWGXFWJHDXAU
+      VKUVLUQXGWGWDHWJWQYRUIXIWJWLCUSMUTOUVJWGWMVIJLWNWDQTWGRWNWNRWNIWGWNVTJWNW
+      NIWGWNWBJPXJWNVNMWC $.
+  $}
+
+  ${
+    $( Logical axiom of a Hilbert system:  the axiom of weakening (K) is
+       provable from any set of formulas, by ~ lkndax1 and ~ prvnsn .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prvndax1 $p |- ( ( T e. V /\ A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 ) )
+        -> T |-n ( A ->n ( B ->n A ) ) ) $=
+      ( wcel cc0 csform cfv w3a cimn co cvv csn clkn cprvn wbr simp1 ovex simp2
+      a1i simp3 lkndax1 syl2anc prvnsn syl3anc ) CDEZAFGHZEZBUGEZIZUFABAJKZJKZL
+      EZULMNEZCULOPUFUHUIQUMUJAUKJRTUJUHUIUNUFUHUISUFUHUIUAABUBUCULCDLUDUE $.
+  $}
+
+  ${
+    $( The singleton sequent of the distribution axiom (S) is derivable:
+       unfold implication by ~ lkndimval , push negations inward and derive the
+       result by the rules for disjunction and conjunction from identity
+       sequents.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndax2 $p |- ( ( A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 ) /\ C e. (
+        SForm ` 0 ) ) -> { ( ( A ->n ( B ->n C ) ) ->n ( ( A ->n B ) ->n ( A
+        ->n C ) ) ) } e. LKn ) $=
+      ( wcel co clkn cn0 wss a1i syl2anc wa syl jca syl3anc cun cfn snssd unssd
+      elfpw elun1 cc0 cfv w3a cimn csn cfneg cann corn eqidd wceq sformss simp2
+      csform sseldd simp3 lkndimval eqtrd oveq12d simp1 sfnegcl wb 0nn0 sformor
+      mpbird fnegor sfnegneg oveq1d sforman sneqd cpw cin lknid prssd prfi snfi
+      c0 cpr unfi sylibr snidg elun2 prid2g lknwk prid1g wi lknan mpd lknor 0ss
+      0fi ssid eqeltrd ) AUAUMUBZDZBWMDZCWMDZUCZABCUDEZUDEZABUDEZACUDEZUDEZUDEZ
+      UEABCUFUBZUGEZUGEZABUFUBZUGEZAUFUBZCUHEZUHEZUHEZUEZFWQXCXLWQXCXIXGCUHEZUH
+      EZUFUBZXKUHEZXLWQXCXOXKUDEZXQWQWSXOXBXKUDWQWSAXNUDEZXOWQAAWRXNUDWQAUIWQWR
+      WRXNWQWRUIWQBGDZCGDZWRXNUJWQWMGBWMGHWQUAUKIZWNWOWPULZUNZWQWMGCYBWNWOWPUOZ
+      UNZBCUPJUQURWQAGDZXNGDZXSXOUJWQWMGAYBWNWOWPUSZUNZWQWMGXNYBWQXNWMDZXGWMDZW
+      PKZWQYLWPWQWOYLYCBUAUTLZYEMWQUAGDZXGGDZYAYKYMVAYOWQVBIZWQWMGXGYBYNUNZYFXG
+      CUAVCNVDZUNZAXNUPJUQWQXBXIBUHEZUFUBZXJUHEZXKWQXBUUAXJUDEZUUCWQWTUUAXAXJUD
+      WQWTWTUUAWQWTUIWQYGXTWTUUAUJYJYDABUPJUQWQXAXAXJWQXAUIWQYGYAXAXJUJYJYFACUP
+      JUQURWQUUAGDXJGDZUUDUUCUJWQWMGUUAYBWQUUAWMDZXIWMDZWOKZWQUUGWOWQWNUUGYIAUA
+      UTLZYCMWQYOXIGDZXTUUFUUHVAYQWQWMGXIYBUUIUNZYDXIBUAVCNVDUNWQWMGXJYBWQXJWMD
+      ZUUGWPKZWQUUGWPUUIYEMWQYOUUJYAUULUUMVAYQUUKYFXICUAVCNVDZUNZUUAXJUPJUQWQUU
+      BXHXJUHWQUUBXIUFUBZXGUGEZXHWQUUJXTUUBUUQUJUUKYDXIBVEJWQUUPAXGXGUGWQWNUUPA
+      UJYIAUAVFLZWQXGUIURUQVGUQURWQXOGDXKGDZXRXQUJWQWMGXOYBWQXOWMDZUUGYKKZWQUUG
+      YKUUIYSMWQYOUUJYHUUTUVAVAYQUUKYTXIXNUAVCNVDUNWQWMGXKYBWQXKWMDZXHWMDZUULKZ
+      WQUVCUULWQUVCWNYLKZWQWNYLYIYNMWQYOYGYPUVCUVEVAYQYJYRAXGUAVHNVDZUUNMWQYOXH
+      GDUUEUVBUVDVAYQWQWMGXHYBUVFUNUUOXHXJUAVCNVDZUNZXOXKUPJUQWQXPXFXKUHWQXPUUP
+      XNUFUBZUGEZXFWQUUJYHXPUVJUJUUKYTXIXNVEJWQUUPAUVIXEUGUURWQUVIXGUFUBZXDUGEZ
+      XEWQYPYAUVIUVLUJYRYFXGCVEJWQUVKBXDXDUGWQWOUVKBUJYCBUAVFLWQXDUIURUQURUQVGU
+      QVIWQVPXMOZFDZXMWMVJPVKZDZUVMXMHXMFDWQVPXFXKVQZOZFDZUVNWQUVQFDZUVRUVODZUV
+      QUVRHUVSWQXFUEZXKUEZOZFDZUVQUVODZUWDUVQHUVTWQUWBXHXJVQZOZFDZUWEWQXFXHVQZX
+      JUEZOZFDZUWHUVODZUWLUWHHUWIWQUWJXICVQZOZFDZUWMWQUWJXIUEZOZCUEZOZFDZUWPUVO
+      DZUXAUWPHUWQWQXHXIVQZUWTOZUWBOZFDZUXAUVODZUXFUXAHUXBWQUXEAUEZOZFDZUXEXEUE
+      ZOZFDZKZUXGWQUXKUXNWQAXIVQZFDZUXJUVODZUXPUXJHUXKWQWNUXQYIAVLLZWQUXJWMHZUX
+      JPDZKUXRWQUXTUYAWQUXEUXIWMWQUXDUWTWMWQXHXIWMUVFUUIVMWQCWMYEQZRZWQAWMYIQZR
+      WQUXEPDZUXIPDZUYAWQUXDPDZUWTPDZUYEUYGWQXHXIVNIUYHWQCVOIZUXDUWTVRJZUYFWQAV
+      OIZUXEUXIVRJMUXJWMSVSWQAXIUXJWQAUXIDZAUXJDWQWNUYLYIAWMVTLZAUXIUXEWALWQXIU
+      XEDZXIUXJDWQXIUXDDZUYNWQUUGUYOUUIXHXIWMWBLXIUXDUWTTLZXIUXEUXITLVMUXPUXJWC
+      NWQUWOUXLOZXHUEZOZFDZUXMUVODZUYSUXMHUXNWQUYQUXIOZFDZUYQXGUEZOZFDZKZUYTWQV
+      UCVUFWQUXQVUBUVODZUXPVUBHVUCUXSWQVUBWMHZVUBPDZKVUHWQVUIVUJWQUYQUXIWMWQUWO
+      UXLWMWQXICWMUUIYEVMZWQXEWMWQXEWMDZWOXDWMDZKZWQWOVUMYCWQWPVUMYECUAUTLZMWQY
+      OXTXDGDVULVUNVAYQYDWQWMGXDYBVUOUNBXDUAVHNVDZQZRZUYDRWQUYQPDZUYFVUJWQUWOPD
+      ZUXLPDZVUSVUTWQXICVNIZVVAWQXEVOIZUWOUXLVRJZUYKUYQUXIVRJMVUBWMSVSWQAXIVUBW
+      QUYLAVUBDUYMAUXIUYQWALWQXIUYQDZXIVUBDWQXIUWODZVVEWQUUGVVFUUIXICWMWDLZXIUW
+      OUXLTLZXIUYQUXITLVMUXPVUBWCNWQUWOVUDOZUXLOZFDZVUEUVODZVVJVUEHVUFWQVVIBUEZ
+      OZFDZVVIXDUEZOZFDZKZVVKWQVVOVVRWQBXGVQZFDZVVNUVODZVVTVVNHVVOWQWOVWAYCBVLL
+      WQVVNWMHZVVNPDZKVWBWQVWCVWDWQVVIVVMWMWQUWOVUDWMVUKWQXGWMYNQZRZWQBWMYCQRWQ
+      VVIPDZVVMPDZVWDWQVUTVUDPDZVWGVVBVWIWQXGVOIZUWOVUDVRJZVWHWQBVOIVVIVVMVRJMV
+      VNWMSVSWQBXGVVNWQBVVMDZBVVNDWQWOVWLYCBWMVTLBVVMVVIWALWQXGVVIDZXGVVNDWQXGV
+      UDDZVWMWQYLVWNYNXGWMVTLZXGVUDUWOWALXGVVIVVMTLVMVVTVVNWCNWQCXDVQZFDZVVQUVO
+      DZVWPVVQHVVRWQWPVWQYECVLLWQVVQWMHZVVQPDZKVWRWQVWSVWTWQVVIVVPWMVWFWQXDWMVU
+      OQRWQVWGVVPPDZVWTVWKVXAWQXDVOIVVIVVPVRJMVVQWMSVSWQCXDVVQWQCVVIDZCVVQDWQCU
+      WODZVXBWQWPVXCYEXICWMWBLZCUWOVUDTLCVVIVVPTLWQXDVVPDZXDVVQDWQVUMVXEVUOXDWM
+      VTLXDVVPVVIWALVMVWPVVQWCNMWQVVIUVODZWOVUMVVSVVKWEWQVVIWMHZVWGKVXFWQVXGVWG
+      VWFVWKMVVIWMSVSYCVUOBXDVVIWFNWGWQVUEWMHZVUEPDZKVVLWQVXHVXIWQUYQVUDWMVURVW
+      ERWQVUSVWIVXIVVDVWJUYQVUDVRJMVUEWMSVSWQVVIUXLVUEWQUWOVUDVUEWQXICVUEWQVVEX
+      IVUEDVVHXIUYQVUDTLWQCUYQDZCVUEDWQVXCVXJVXDCUWOUXLTLCUYQVUDTLVMWQXGVUEWQVW
+      NXGVUEDVWOXGVUDUYQWALQRWQXEVUEWQXEUYQDZXEVUEDWQXEUXLDZVXKWQVULVXLVUPXEWMV
+      TLZXEUXLUWOWALXEUYQVUDTLQRVVJVUEWCNMWQUYQUVODZWNYLVUGUYTWEWQUYQWMHZVUSKVX
+      NWQVXOVUSVURVVDMUYQWMSVSYIYNAXGUYQWFNWGWQUXMWMHZUXMPDZKVUAWQVXPVXQWQUXEUX
+      LWMUYCVUQRWQUYEVVAVXQUYJVVCUXEUXLVRJMUXMWMSVSWQUYQUYRUXMWQUWOUXLUXMWQXICU
+      XMWQUYNXIUXMDUYPXIUXEUXLTLWQCUXEDZCUXMDWQCUWTDZVXRWQWPVXSYECWMVTLZCUWTUXD
+      WALCUXEUXLTLVMWQXEUXMWQVXLXEUXMDVXMXEUXLUXEWALQRWQXHUXMWQXHUXEDZXHUXMDWQX
+      HUXDDZVYAWQUVCVYBUVFXHXIWMWDLXHUXDUWTTLXHUXEUXLTLQRUYSUXMWCNMWQUXEUVODZWN
+      VULUXOUXGWEWQUXEWMHZUYEKVYCWQVYDUYEUYCUYJMUXEWMSVSYIVUPAXEUXEWFNWGWQUXAWM
+      HZUXAPDZKUXHWQVYEVYFWQUWSUWTWMWQUWJUWRWMWQXFXHWMWQXFWMDZWNVULKZWQWNVULYIV
+      UPMWQYOYGXEGDVYGVYHVAYQYJWQWMGXEYBVUPUNAXEUAVHNVDZUVFVMZWQXIWMUUIQRUYBRWQ
+      UWSPDZUYHVYFWQUWJPDZUWRPDZVYKVYLWQXFXHVNIZVYMWQXIVOIUWJUWRVRJUYIUWSUWTVRJ
+      MUXAWMSVSWQUXEUWBUXAWQUXDUWTUXAWQXHXIUXAWQXHUWSDZXHUXADWQXHUWJDZVYOWQUVCV
+      YPUVFXFXHWMWBLZXHUWJUWRTLXHUWSUWTTLWQXIUWSDZXIUXADWQXIUWRDZVYRWQUUGVYSUUI
+      XIWMVTLXIUWRUWJWALXIUWSUWTTLVMWQCUXAWQVXSCUXADVXTCUWTUWSWALQRWQXFUXAWQXFU
+      WSDZXFUXADWQXFUWJDZVYTWQVYGWUAVYIXFXHWMWDLZXFUWJUWRTLXFUWSUWTTLQRUXFUXAWC
+      NWQUWPWMHZUWPPDZKUXCWQWUCWUDWQUWJUWOWMVYJVUKRWQVYLVUTWUDVYNVVBUWJUWOVRJMU
+      WPWMSVSWQUWSUWTUWPWQUWJUWRUWPWQXFXHUWPWQWUAXFUWPDWUBXFUWJUWOTLWQVYPXHUWPD
+      VYQXHUWJUWOTLVMWQXIUWPWQVVFXIUWPDVVGXIUWOUWJWALQRWQCUWPWQVXCCUWPDVXDCUWOU
+      WJWALQRUXAUWPWCNWQUWJUVODZUUGWPUWQUWMWEWQUWJWMHZVYLKWUEWQWUFVYLVYJVYNMUWJ
+      WMSVSUUIYEXICUWJWHNWGWQUWHWMHZUWHPDZKUWNWQWUGWUHWQUWBUWGWMWQXFWMVYIQZWQXH
+      XJWMUVFUUNVMRWQUWBPDZUWGPDZWUHWUJWQXFVOIZWUKWQXHXJVNIUWBUWGVRJMUWHWMSVSWQ
+      UWJUWKUWHWQXFXHUWHWQXFUWBDZXFUWHDWQVYGWUMVYIXFWMVTLXFUWBUWGTLWQXHUWGDZXHU
+      WHDWQUVCWUNUVFXHXJWMWDLXHUWGUWBWALVMWQXJUWHWQXJUWGDZXJUWHDWQUULWUOUUNXHXJ
+      WMWBLXJUWGUWBWALQRUWLUWHWCNWQUWBUVODZUVCUULUWIUWEWEWQUWBWMHZWUJKWUPWQWUQW
+      UJWUIWULMUWBWMSVSUVFUUNXHXJUWBWHNWGWQUVQWMHZUVQPDZKUWFWQWURWUSWQXFXKWMVYI
+      UVGVMZWUSWQXFXKVNIZMUVQWMSVSWQUWBUWCUVQWQXFUVQWQVYGXFUVQDZVYIXFXKWMWDLZQW
+      QXKUVQWQUVBXKUVQDZUVGXFXKWMWBLZQRUWDUVQWCNWQUVRWMHZUVRPDZKUWAWQWVFWVGWQVP
+      UVQWMVPWMHZWQWMWIIZWUTRWQVPPDZWUSWVGWVJWQWJIZWVAVPUVQVRJMUVRWMSVSWQXFXKUV
+      RWQWVBXFUVRDWVCXFUVQVPWALWQWVDXKUVRDWVEXKUVQVPWALVMUVQUVRWCNWQVPUVODZVYGU
+      VBUVSUVNWEWQWVHWVJKWVLWQWVHWVJWVIWVKMVPWMSVSVYIUVGXFXKVPWHNWGWQXMWMHZXMPD
+      ZKUVPWQWVMWVNWQXLWMWQXLWMDZVYGUVBKZWQVYGUVBVYIUVGMWQYOXFGDUUSWVOWVPVAYQWQ
+      WMGXFYBVYIUNUVHXFXKUAVCNVDQWVNWQXLVOIMXMWMSVSWQVPXMXMVPXMHWQXMWIIXMXMHWQX
+      MWKIRUVMXMWCNWL $.
+  $}
+
+  ${
+    $( Logical axiom of a Hilbert system:  the distribution axiom (S) is
+       provable from any set of formulas, by ~ lkndax2 and ~ prvnsn .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prvndax2 $p |- ( ( T e. V /\ ( A e. ( SForm ` 0 ) /\ B e. ( SForm ` 0 )
+        /\ C e. ( SForm ` 0 ) ) ) -> T |-n ( ( A ->n ( B ->n C ) ) ->n ( ( A
+        ->n B ) ->n ( A ->n C ) ) ) ) $=
+      ( wcel cc0 csform cfv w3a wa cimn co cvv csn clkn cprvn wbr simpl ovex
+      a1i simpr lkndax2 syl prvnsn syl3anc ) DEFZAGHIZFBUHFCUHFJZKZUGABCLMLMZAB
+      LMACLMLMZLMZNFZUMOPFZDUMQRUGUISUNUJUKULLTUAUJUIUOUGUIUBABCUCUDUMDENUEUF
+      $.
+  $}
+
+  ${
+    $( The singleton sequent of double negation elimination is derivable:
+       unfold implication by ~ lkndimval , push negations inward and derive the
+       result by the rules for disjunction and conjunction from identity
+       sequents.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndax3 $p |- ( A e. ( SForm ` 0 ) -> { ( ( ( A ->n F.n ) ->n F.n ) ->n
+        A ) } e. LKn ) $=
+      ( cc0 wcel cbotn0 co corn ctopn0 clkn cn0 wceq wss a1i syl2anc wa syl jca
+      syl3anc c0 cfn elfpw csform cfv cimn csn cfneg cann eqidd sformss id 0nn0
+      sseldd sformbot ax-mp lkndimval eqtrd oveq12d sfnegcl wb sformor sfnegneg
+      mpbird fnegor fnegbot oveq1d sforman fnegan fnegtop sneqd cun cpw cin cpr
+      sformtop lknid prssd snssd unssd prfi snfi unfi sylibr prid1g elun1 lknwk
+      prid2g snidg elun2 wi lknor mpd lkntop lknan 0ss 0fi ssid eqeltrd ) ABUAU
+      BZCZADUCEZDUCEZAUCEZUDAUEUBZDFEZGUFEZAFEZUDZHWRXAXEWRXAAGUFEZDFEZUEUBZAFE
+      ZXEWRXAXHAUCEZXJWRWTXHAAUCWRWTXCUEUBZDFEZXHWRWTXCDUCEZXMWRWSXCDDUCWRWSWSX
+      CWRWSUGWRAICZDICZWSXCJWRWQIAWQIKWRBUHLZWRUIZUKZWRWQIDXQDWQCZWRBICZXTUJBUL
+      UMLZUKZADUNMUOWRDUGUPWRXCICZXPXNXMJWRWQIXCXQWRXCWQCZXBWQCZXTNZWRYFXTWRWRY
+      FXRABUQOZYBPWRYAXBICZXPYEYGURYAWRUJLZWRWQIXBXQYHUKZYCXBDBUSQVAZUKZYCXCDUN
+      MUOWRXLXGDFWRXLXBUEUBZDUEUBZUFEZXGWRYIXPXLYPJYKYCXBDVBMWRYNAYOGUFWRWRYNAJ
+      XRABUTOYOGJWRVCLZUPUOVDUOWRAUGUPWRXHICXOXKXJJWRWQIXHXQWRXHWQCZXGWQCZXTNZW
+      RYSXTWRYSWRGWQCZNZWRWRUUAXRUUAWRYAUUAUJBVMUMLZPWRYAXOGICZYSUUBURYJXSWRWQI
+      GXQUUCUKZAGBVEQVAZYBPWRYAXGICZXPYRYTURYJWRWQIXGXQUUFUKZYCXGDBUSQVAUKXSXHA
+      UNMUOWRXIXDAFWRXIXGUEUBZYOUFEZXDWRUUGXPXIUUJJUUHYCXGDVBMWRUUIXCYOGUFWRUUI
+      XBGUEUBZFEZXCWRXOUUDUUIUULJXSUUEAGVFMWRXBXBUUKDFWRXBUGUUKDJWRVGLUPUOYQUPU
+      OVDUOVHWRRXFVIZHCZXFWQVJSVKZCZUUMXFKXFHCWRRXDAVLZVIZHCZUUNWRUUQHCZUURUUOC
+      ZUUQUURKUUSWRAUDZXDUDZVIZHCZUUQUUOCZUVDUUQKUUTWRUVBXCUDVIHCZUVBGUDZVIZHCZ
+      NZUVEWRUVGUVJWRUVBXBDVLZVIZHCZUVGWRAXBVLZDUDZVIZHCZUVMUUOCZUVQUVMKUVNWRUV
+      OHCZUVQUUOCZUVOUVQKUVRWRWRUVTXRAVNOWRUVQWQKZUVQSCZNUWAWRUWBUWCWRUVOUVPWQW
+      RAXBWQXRYHVOWRDWQYBVPVQWRUVOSCZUVPSCZUWCUWDWRAXBVRLUWEWRDVSLUVOUVPVTMPUVQ
+      WQTWAWRAXBUVQWRAUVOCZAUVQCWRWRUWFXRAXBWQWBOAUVOUVPWCOWRXBUVOCZXBUVQCWRYFU
+      WGYHAXBWQWEOXBUVOUVPWCOVOUVOUVQWDQWRUVMWQKZUVMSCZNUVSWRUWHUWIWRUVBUVLWQWR
+      AWQXRVPZWRXBDWQYHYBVOVQWRUVBSCZUVLSCZUWIUWKWRAVSLZUWLWRXBDVRLUVBUVLVTMPUV
+      MWQTWAWRUVOUVPUVMWRAXBUVMWRAUVBCZAUVMCWRWRUWNXRAWQWFOZAUVBUVLWCOWRXBUVLCZ
+      XBUVMCWRYFUWPYHXBDWQWBOXBUVLUVBWGOVOWRDUVMWRDUVLCZDUVMCWRXTUWQYBXBDWQWEOD
+      UVLUVBWGOVPVQUVQUVMWDQWRUVBUUOCZYFXTUVNUVGWHWRUVBWQKZUWKNUWRWRUWSUWKUWJUW
+      MPUVBWQTWAZYHYBXBDUVBWIQWJWRAGVLZHCZUVIUUOCZUXAUVIKUVJWRUVHHCZUXAUUOCZUVH
+      UXAKUXBUXDWRWKLWRUXAWQKZUXASCZNUXEWRUXFUXGWRAGWQXRUUCVOUXGWRAGVRLPUXAWQTW
+      AWRGUXAWRUUAGUXACUUCAGWQWEOVPUVHUXAWDQWRUVIWQKZUVISCZNUXCWRUXHUXIWRUVBUVH
+      WQUWJWRGWQUUCVPVQWRUWKUVHSCZUXIUWMUXJWRGVSLUVBUVHVTMPUVIWQTWAWRAGUVIWRUWN
+      AUVICUWOAUVBUVHWCOWRGUVHCZGUVICWRUUAUXKUUCGWQWFOGUVHUVBWGOVOUXAUVIWDQPWRU
+      WRYEUUAUVKUVEWHUWTYLUUCXCGUVBWLQWJWRUUQWQKZUUQSCZNUVFWRUXLUXMWRXDAWQWRXDW
+      QCZYEUUANZWRYEUUAYLUUCPWRYAYDUUDUXNUXOURYJYMUUEXCGBVEQVAZXRVOZUXMWRXDAVRL
+      ZPUUQWQTWAWRUVBUVCUUQWRAUUQWRWRAUUQCZXRXDAWQWEOZVPWRXDUUQWRUXNXDUUQCZUXPX
+      DAWQWBOZVPVQUVDUUQWDQWRUURWQKZUURSCZNUVAWRUYCUYDWRRUUQWQRWQKZWRWQWMLZUXQV
+      QWRRSCZUXMUYDUYGWRWNLZUXRRUUQVTMPUURWQTWAWRXDAUURWRUYAXDUURCUYBXDUUQRWGOW
+      RUXSAUURCUXTAUUQRWGOVOUUQUURWDQWRRUUOCZUXNWRUUSUUNWHWRUYEUYGNUYIWRUYEUYGU
+      YFUYHPRWQTWAUXPXRXDARWIQWJWRXFWQKZXFSCZNUUPWRUYJUYKWRXEWQWRXEWQCZUXNWRNZW
+      RUXNWRUXPXRPWRYAXDICXOUYLUYMURYJWRWQIXDXQUXPUKXSXDABUSQVAVPUYKWRXEVSLPXFW
+      QTWAWRRXFXFRXFKWRXFWMLXFXFKWRXFWOLVQUUMXFWDQWP $.
+  $}
+
+  ${
+    $( Logical axiom of a Hilbert system:  double negation elimination is
+       provable from any set of formulas, by ~ lkndax3 and ~ prvnsn .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prvndax3 $p |- ( ( T e. V /\ A e. ( SForm ` 0 ) ) -> T |-n ( ( ( A ->n
+        F.n ) ->n F.n ) ->n A ) ) $=
+      ( wcel cc0 csform cfv wa cbotn0 cimn co cvv csn clkn cprvn wbr simpl ovex
+      a1i simpr lkndax3 syl prvnsn syl3anc ) BCDZAEFGDZHZUEAIJKIJKZAJKZLDZUIMND
+      ZBUIOPUEUFQUJUGUHAJRSUGUFUKUEUFTAUAUBUIBCLUCUD $.
+  $}
+
+  ${
+    $( The singleton sequent of ex falso quodlibet is derivable:  unfold
+       implication by ~ lkndimval , push negations inward and derive the result
+       by the rules for disjunction and conjunction from identity sequents.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lkndax4 $p |- ( A e. ( SForm ` 0 ) -> { ( F.n ->n A ) } e. LKn ) $=
+      ( cc0 wcel cbotn0 co csn ctopn0 corn clkn cn0 wss a1i c0 cfn wa jca elfpw
+      sylibr syl syl3anc csform cfv cimn cfneg eqidd wceq sformss 0nn0 sformbot
+      ax-mp sseldd lkndimval syl2anc eqtrd fnegbot oveq1d sneqd cun cpw cin cpr
+      id lkntop sformtop prssd prfi prid1g snssd lknwk 0ss unssd 0fi unfi elun2
+      prid2g wi lknor mpd wb sformor mpbird snfi ssid eqeltrd ) ABUAUBZCZDAUCEZ
+      FGAHEZFZIWFWGWHWFWGDUDUBZAHEZWHWFWGWGWKWFWGUEWFDJCAJCZWGWKUFWFWEJDWEJKWFB
+      UGLZDWECZWFBJCZWNUHBUIUJLUKWFWEJAWMWFVBZUKZDAULUMUNWFWJGAHWJGUFWFUOLUPUNU
+      QWFMWIURZICZWIWEUSNUTZCZWRWIKWIICWFMGAVAZURZICZWSWFXBICZXCWTCZXBXCKXDWFGF
+      ZICZXBWTCZXGXBKXEXHWFVCLWFXBWEKZXBNCZOXIWFXJXKWFGAWEGWECZWFWOXLUHBVDUJLZW
+      PVEZXKWFGAVFLZPXBWEQRWFGXBWFXLGXBCZXMGAWEVGSZVHXGXBVITWFXCWEKZXCNCZOXFWFX
+      RXSWFMXBWEMWEKZWFWEVJLZXNVKWFMNCZXKXSYBWFVLLZXOMXBVMUMPXCWEQRWFGAXCWFXPGX
+      CCXQGXBMVNSWFAXBCZAXCCWFWFYDWPGAWEVOSAXBMVNSVEXBXCVITWFMWTCZXLWFXDWSVPWFX
+      TYBOYEWFXTYBYAYCPMWEQRXMWPGAMVQTVRWFWIWEKZWINCZOXAWFYFYGWFWHWEWFWHWECZXLW
+      FOZWFXLWFXMWPPWFWOGJCWLYHYIVSWOWFUHLWFWEJGWMXMUKWQGABVTTWAVHYGWFWHWBLPWIW
+      EQRWFMWIWIMWIKWFWIVJLWIWIKWFWIWCLVKWRWIVITWD $.
+  $}
+
+  ${
+    $( Logical axiom of a Hilbert system:  ex falso quodlibet is provable
+       from any set of formulas, by ~ lkndax4 and ~ prvnsn .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prvndax4 $p |- ( ( T e. V /\ A e. ( SForm ` 0 ) ) -> T |-n ( F.n ->n A
+        ) ) $=
+      ( wcel cc0 csform cfv wa cbotn0 cimn co cvv csn clkn cprvn wbr simpl ovex
+      a1i simpr lkndax4 syl prvnsn syl3anc ) BCDZAEFGDZHZUEIAJKZLDZUHMNDZBUHOPU
+      EUFQUIUGIAJRSUGUFUJUEUFTAUAUBUHBCLUCUD $.
+  $}
+
+  ${
+    $d p T $.
+    $( A set of formulas proves the false formula exactly when it proves
+       some formula and its negation.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvndinc $p |- ( T |-n F.n <-> E. p e. ( SForm ` 0 ) ( T |-n p /\ T |-n
+        ( FNeg ` p ) ) ) $=
+      ( cbotn0 cprvn wbr cfneg cfv cc0 csform wrex wcel cn0 0nn0 a1i ctopn0 cvv
+      cv wa syl simpld sformbot ax-mp prvnrel brrelex12i prvntop fnegbot breq2i
+      id sylibr jca wceq breq2 fveq2 breq2d anbi12d rspcev syl2anc simpr simprd
+      prvndcon syl3anc rexlimiva impbii ) ACDEZABQZDEZAVEFGZDEZRZBHIGZJZVDCVJKZ
+      VDACFGZDEZRZVKVLVDHLKVLMHUAUBZNVDVDVNVDUHZVDAODEZVNVDAPKZVRVDVSCPKZVDVDVS
+      VTRVQACDUCUDSTAPUESVMOADUFUGUIUJVIVOBCVJVECUKZVFVDVHVNVECADULWAVGVMADVECF
+      UMUNUOUPUQVIVDBVJVEVJKZVIRZVLVFVHVDVLWCVPNWCVFVHWBVIURZTWCVFVHWDUSVECAUTV
+      AVBVC $.
+  $}
+
+  ${
+    $( Converse of the deduction theorem:  if an implication is provable
+       from ` T ` , then its consequent is provable from ` T ` with the
+       antecedent added, by ~ prvndmp .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnddedl $p |- ( ( T C_ ( SForm ` 0 ) /\ A e. ( SForm ` 0 ) /\ B e. (
+        SForm ` 0 ) ) -> ( T |-n ( A ->n B ) -> ( T u. { A } ) |-n B ) ) $=
+      ( cc0 csform cfv wss wcel w3a co cprvn wbr csn cun wa cvv syl a1i syl3anc
+      cimn simpl simp3d simp1d simp2d snssd unssd simpr prvnrel brrelex12i snex
+      simpld unexg syl2anc snidg elun2 prvnax ssun1 prvnss prvndmp ex ) CDEFZGZ
+      AVAHZBVAHZIZCABTJZKLZCAMZNZBKLZVEVGOZVDVIAKLZVIVFKLZVJVKVBVCVDVEVGUAZUBVK
+      VIVAGVIPHZAVIHZVLVKCVHVAVKVBVCVDVNUCVKAVAVKVBVCVDVNUDZUEUFVKCPHZVHPHZVOVK
+      VRVFPHZVKVGVRVTOVEVGUGZCVFKUHUIQUKVSVKAUJRCVHPPULUMZVKAVHHZVPVKVCWCVQAVAU
+      NQAVHCUOQAVIPUPSVKCVIGZVOVGVMWDVKCVHUQRWBWAVFCVIPURSABVIUSSUT $.
+  $}
+
+  ${
+    $d q s $.
+    $d q A $.
+    $d q B $.
+    $d q T $.
+    $d s A $.
+    $d s B $.
+    $d s T $.
+    $( The deduction theorem:  if ` B ` is provable from ` T ` with the
+       formula ` A ` added, then ` ( A ->n B ) ` is provable from ` T ` .  The
+       hypothesis ` A ` is removed from the finite set used, and the
+       disjunction rule ~ lknor is applied.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnddedr $p |- ( A e. ( SForm ` 0 ) -> ( ( T u. { A } ) |-n B -> T |-n
+        ( A ->n B ) ) ) $=
+      ( vs wcel csn cun wa cfneg clkn cfn wss adantr wceq a1i syl syl2anc eqidd
+      cn0 cvv vq cc0 csform cfv cprvn wbr cimn co cima cpw cin wrex simpr elfpw
+      cv cdif sylib simpld uncom sseqtrd ssundif simprd jca sylibr corn sformss
+      diffi simpl sseldd prvnsf lkndimval sneqd uneq2d difss imass2 ssun1 lknsf
+      cpr sstrd sfnegcl prssd unssd wfun wfn fnegfn fnfun imafi undif1 sseqtrrd
+      prfi unfi imaundi fnsnfv prid1g elun2 snssd prid2g lknwk syl3anc wi lknor
+      ssid mpd eqeltrd id imaeq12d uneq12d eleq12d rspcev wb prvnrel brrelex12i
+      ssexg ovex prvnbr mpbird mpbid cbvrexvw r19.29a ex ) AUBUCUDZEZCAFZGZBUEU
+      FZCABUGUHZUEUFZYBYEHZIUAUOZUIZBFZGZJEZYGUAYDUJKUKZYHYIYNEZHZYMHZYGIDUOZUI
+      ZYFFZGZJEZDCUJKUKZULZYQYIYCUPZUUCEZIUUEUIZYTGZJEZUUDYQUUECLZUUEKEZHUUFYQU
+      UJUUKYQYIYCCGZLUUJYQYIYDUULYQYIYDLZYIKEZYQYOUUMUUNHYPYOYMYHYOUMMYIYDUNUQZ
+      URYDUULNYQCYCUSOUTYIYCCVAUQYQUUNUUKYQUUMUUNUUOVBYIYCVGPZVCUUECUNVDYQUUHUU
+      GAIUDZBVEUHZFZGZJYQYTUUSUUGYQYFUURYQASEZBSEYFUURNYQYASAYASLYQUBVFOZYPYBYM
+      YHYBYOYBYEVHMMZVIZYQYASBUVBYPBYAEZYMYHUVEYOYHYEUVEYBYEUMZBYDVJPMMZVIABVKQ
+      VLVMYQUUGUUQBVRZGZJEZUUTJEZYQYMUVIYAUJKUKZEZYLUVILUVJYPYMUMZYQUVIYALZUVIK
+      EZHUVMYQUVOUVPYQUUGUVHYAYQUUGYJYAYQUUEYILZUUGYJLUVQYQYIYCVNOUUEYIIVOPYQYJ
+      YLYAYJYLLYQYJYKVPOYQYMYLYALUVNYLVQPVSVSZYQUUQBYAYQYBUUQYAEZUVCAUBVTPZUVGW
+      AWBYQUUGKEZUVHKEZUVPYQIWCZUUKUWAYQISWDZUWCUWDYQWEOZSIWFPUUPIUUEWGQZUWBYQU
+      UQBWJOUUGUVHWKQVCUVIYAUNVDYQYJYKUVIYQYJUUGUUQFZGZUVIYQYJUUGIYCUIZGZUWHYQY
+      JIUUEYCGZUIZUWJYQYIUWKLYJUWLLYQYIYIYCGZUWKYIUWMLYQYIYCVPOUWKUWMNYQYIYCWHO
+      WIYIUWKIVOPUWLUWJNYQIUUEYCWLOUTYQUWGUWIUUGYQUWDUVAUWGUWINUWEUVDSAIWMQVMWI
+      YQUUGUWGUVIYQUUGUUGUVIUUGUUGLYQUUGXBOUUGUVILYQUUGUVHVPOVSYQUUQUVIYQUUQUVH
+      EZUUQUVIEYQUVSUWNUVTUUQBYAWNPUUQUVHUUGWOPWPWBVSYQBUVIYQBUVHEZBUVIEYQUVEUW
+      OUVGUUQBYAWQPBUVHUUGWOPWPWBYLUVIWRWSYQUUGUVLEZUVSUVEUVJUVKWTYQUUGYALZUWAH
+      UWPYQUWQUWAUVRUWFVCUUGYAUNVDUVTUVGUUQBUUGXAWSXCXDUUBUUIDUUEUUCYRUUENZUUAU
+      UHJJUWRYSUUGYTYTUWRIIYRUUEUWRIRUWRXEXFUWRYTRXGUWRJRXHXIQYQCTEZYFTEZYGUUDX
+      JYPUWSYMYHUWSYOYHCYDLZYDTEZUWSUXAYHCYCVPOYHUXBBTEZYHYEUXBUXCHUVFYDBUEXKXL
+      PZURZCYDTXMQMMUWTYQABUGXNOYFCTTDXOQXPYHYSYKGZJEZDYNULZYMUAYNULYHYEUXHUVFY
+      HUXBUXCYEUXHXJUXEYHUXBUXCUXDVBBYDTTDXOQXQUXGYMDUAYNYRYINZUXFYLJJUXIYSYJYK
+      YKUXIIIYRYIUXIIRUXIXEXFUXIYKRXGUXIJRXHXRUQXSXT $.
+  $}
+
+  ${
+    $( The deduction theorem for provability, both directions:  ` ( A ->n B
+       ) ` is provable from ` T ` exactly when ` B ` is provable from ` T `
+       with ` A ` added, by ~ prvnddedl and ~ prvnddedr .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prvnddedt $p |- ( ( T C_ ( SForm ` 0 ) /\ A e. ( SForm ` 0 ) /\ B e. (
+        SForm ` 0 ) ) -> ( T |-n ( A ->n B ) <-> ( T u. { A } ) |-n B ) ) $=
+      ( cc0 csform cfv wss wcel w3a cimn co cprvn wbr csn cun simp1 simp2 simp3
+      wi prvnddedl syl3anc prvnddedr syl impbid ) CDEFZGZAUEHZBUEHZIZCABJKLMZCA
+      NOBLMZUIUFUGUHUJUKSUFUGUHPUFUGUHQZUFUGUHRABCTUAUIUGUKUJSULABCUBUCUD $.
+  $}
+
 
 
 $(

@@ -205654,6 +205654,31 @@ $)
   $}
 
   ${
+    $( A power of an integer of absolute value greater than one divides
+       another power exactly when its exponent is not greater.  Mathlib states
+       it for a nonzero nonunit; this is the integer case.  Compare ~ dvdsexp .
+       Ported from theorem "pow__dvd__pow__iff" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.Divisibility).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    expdvdsb $p |- ( ( A e. ZZ /\ 1 < ( abs ` A ) /\ ( M e. NN0 /\ N e. NN0
+        ) ) -> ( ( A ^ M ) || ( A ^ N ) <-> M <_ N ) ) $=
+      ( cz wcel c1 cabs cfv clt wbr cn0 cexp co cle cc0 wne wi zexpcld wb nn0zd
+      wa cdvds simp1 simp3 simpld simprd zcnd 0red 1red abscld 0lt1 simp2 lttrd
+      w3a a1i cc absgt0 mpbird expne0d dvdsleabs2 syl3anc absexpd bitr4d sylibd
+      syl breq12d leexp2d cuz eluz syl2anc dvdsexp 3expia sylbird impbid ) ADEZ
+      FAGHZIJZBKEZCKEZUAZUNZABLMZACLMZUBJZBCNJZWAWDWBGHZWCGHZNJZWEWAWBDEWCDEWCO
+      PWDWHQWAABVOVQVTUCZWAVRVSVOVQVTUDZUEZRWAACWIWAVRVSWJUFZRWAACWAAWIUGZWAAOP
+      ZOVPIJZWAOFVPWAUHWAUIWAAWMUJZOFIJWAUKUOVOVQVTULZUMWAAUPEWNWOSWMAUQVEURWAC
+      WLTZUSWBWCUTVAWAWHVPBLMZVPCLMZNJWEWAWFWSWGWTNWAABWMWKVBWAACWMWLVBVFWAVPBC
+      WPWABWKTZWRWQVGVCVDWAWECBVHHEZWDWABDECDEXBWESXAWRBCVIVJWAVOVRXBWDQWIWKVOV
+      RXBWDABCVKVLVJVMVN $.
+  $}
+
+  ${
     3dvdsdec.a $e |- A e. NN0 $.
     3dvdsdec.b $e |- B e. NN0 $.
     $( A decimal number is divisible by three iff the sum of its two "digits"

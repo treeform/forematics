@@ -399433,6 +399433,44 @@ $)
       EUHUIUKUBUJCUCUD $.
   $}
 
+  ${
+    $( Two points at distance zero in a pseudometric space have the same
+       distance to a third point.  Compare ~ psmettri .  Ported from theorem
+       "dist__congr__right" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    psmetcongr1 $p |- ( ( D e. ( PsMet ` X ) /\ ( A e. X /\ B e. X /\ C e.
+        X ) /\ ( A D B ) = 0 ) -> ( A D C ) = ( B D C ) ) $=
+      ( wcel w3a cc0 wceq cle wbr cxad syl13anc cxr psmetcl syl3anc xaddlid syl
+      co oveq1d cpsmet cfv simp1 simp21 simp23 psmettri simp3 breqtrd psmettri2
+      simp22 eqtrd wa wb xrletri3 syl2anc mpbir2and ) DEUAUBFZAEFZBEFZCEFZGZABD
+      SZHIZGZACDSZBCDSZIZVEVFJKZVFVEJKZVDVEVBVFLSZVFJVDUQURUTUSVEVJJKUQVAVCUCZU
+      QURUSUTVCUDZUQURUSUTVCUEZUQURUSUTVCUJZACBDEUFMVDVJHVFLSZVFVDVBHVFLUQVAVCU
+      GZTVDVFNFZVOVFIVDUQUSUTVQVKVNVMBCDEOPZVFQRUKUHVDVFVBVELSZVEJVDUQURUSUTVFV
+      SJKVKVLVNVMBCADEUIMVDVSHVELSZVEVDVBHVELVPTVDVENFZVTVEIVDUQURUTWAVKVLVMACD
+      EOPZVEQRUKUHVDWAVQVGVHVIULUMWBVRVEVFUNUOUP $.
+  $}
+
+  ${
+    $( A third point has the same distance to two points at distance zero in
+       a pseudometric space.  Compare ~ psmetcongr1 .  Ported from theorem
+       "dist__congr__left" in Lean's Mathlib
+       (Mathlib.Topology.MetricSpace.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    psmetcongr2 $p |- ( ( D e. ( PsMet ` X ) /\ ( A e. X /\ B e. X /\ C e.
+        X ) /\ ( A D B ) = 0 ) -> ( C D A ) = ( C D B ) ) $=
+      ( cpsmet cfv wcel w3a co cc0 wceq simp1 simp23 simp21 syl3anc psmetcongr1
+      psmetsym simp22 3eqtrd ) DEFGHZAEHZBEHZCEHZIZABDJKLZIZCADJZACDJZBCDJZCBDJ
+      ZUGUAUDUBUHUILUAUEUFMZUAUBUCUDUFNZUAUBUCUDUFOCADERPABCDEQUGUAUCUDUJUKLULU
+      AUBUCUDUFSUMBCDERPT $.
+  $}
+
   $( A set ` X ` together with a (distance) function ` D ` which is a
      pseudometric is a _distance space_ (according to E. Deza, M.M. Deza:
      "Dictionary of Distances", Elsevier, 2006), i.e. a (base) set ` X `

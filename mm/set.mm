@@ -546444,6 +546444,308 @@ $)
       WQVLNZWTWJWPTGZWQTGXHXIVQXJWJWMALVMVNVOWOEWPTVPWQTVRRWOEWPVSVTWAWBWC $.
   $}
 
+  ${
+    $d f p G $.
+    $d f p N $.
+    $d f p $.
+    0wlkonv.v $e |- V = ( Vtx ` G ) $.
+    $( Every vertex can be reached from itself by a walk.  Walk version of ~
+       0pthonv .  Ported from theorem "SimpleGraph.Reachable.refl" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    0wlkonv $p |- ( N e. V -> E. f E. p f ( N ( WalksOn ` G ) N ) p ) $=
+      ( wcel cpthson cfv wbr wex cwlkson 0pthonv ctrlson pthontrlon trlsonwlkon
+      cv co syl 2eximi ) CDGAQZEQZCCBHIRJZEKAKUAUBCCBLIRJZEKAKABCDEFMUCUDAEUCUA
+      UBCCBNIRJUDCCUBUABOCCUBUABPSTS $.
+  $}
+
+  ${
+    $( The reverse of a walk from ` A ` to ` B ` is a walk from ` B ` to ` A
+       ` .  This is the endpoint form of ~ revwlk , the typing of the
+       construction SimpleGraph.Walk.reverse in Mathlib.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    revwlkon $p |- ( F ( A ( WalksOn ` G ) B ) P -> ( reverse ` F ) ( B (
+        WalksOn ` G ) A ) ( reverse ` P ) ) $=
+      ( cfv co wbr cc0 chash wceq cvv wcel syl c1 cmin cfzo cn oveq1d eqtrd w3a
+      cwlkson creverse cwlks cvtx wlkonprop simp3d simp1d revwlk wlkonwlk cword
+      wa eqid wlkpwrd caddc wlklenvp1 wlkcl nn0p1nn eqeltrd lbfzo0 sylibr revfv
+      cn0 syl2anc cc nn0cnd pncan1 subid1 fveq2d ciedg cdm wlkf revlen fzonn0p1
+      oveq2d eleqtrrd subidd simp2d oveq12d breqd mpbid ) DCABEUBFZGHZDUCFZCUCF
+      ZIWEFZWDJFZWEFZWBGZHZWDWEBAWBGZHWCWDWEEUDFZHZWJWCDCWLHZWMWCWNICFZAKZDJFZC
+      FZBKZWCELMAEUEFZMBWTMUADLMCLMULWNWPWSUAABCDEWTWTUMZUFUGZUHZCDEUINWEWDEUJN
+      WCWIWKWDWEWCWFBWHAWBWCWFWRBWCWFCJFZOPGZIPGZCFZWRWCCWTUKMZIIXDQGZMZWFXGKWC
+      WNXHXCCDEWTXAUNNZWCXDRMXJWCXDWQOUOGZRWCWNXDXLKXCCDEUPNZWCWQVCMZXLRMWCWNXN
+      XCCDEUQNZWQURNUSXDUTVAWTCIVBVDWCXFWQCWCXFWQIPGZWQWCXEWQIPWCXEXLOPGZWQWCXD
+      XLOPXMSWCWQVEMZXQWQKWCWQXOVFZWQVGNTZSWCXRXPWQKXSWQVHNTVITWCWNWPWSXBUGTWCW
+      HWQWEFZAWCWGWQWEWCDEVJFZVKZUKMZWGWQKWCWNYDXCCDEYBYBUMVLNYCDVMNVIWCYAWOAWC
+      YAXEWQPGZCFZWOWCXHWQXIMYAYFKXKWCWQIXLQGZXIWCXNWQYGMXOWQVNNWCXDXLIQXMVOVPW
+      TCWQVBVDWCYEICWCYEWQWQPGIWCXEWQWQPXTSWCWQXSVQTVITWCWNWPWSXBVRTTVSVTWA $.
+  $}
+
+  ${
+    $d f p g q A $.
+    $d f p g q B $.
+    $d f p g q G $.
+    $d f p g q $.
+    $( If there is a walk from ` A ` to ` B ` , then there is a walk from `
+       B ` to ` A ` .  See ~ revwlkon .  Ported from theorem
+       "SimpleGraph.Reachable.symm" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    wlkonexsym $p |- ( E. f E. p f ( A ( WalksOn ` G ) B ) p -> E. f E. p f
+        ( B ( WalksOn ` G ) A ) p ) $=
+      ( vg vq cwlkson cfv wbr wex creverse revwlkon fvex breq12 spc2ev exlimivv
+      cv co syl cbvex2vw sylib ) CRZERZABDHIZSJZEKCKFRZGRZBAUESZJZGKFKZUCUDUIJZ
+      EKCKUFUKCEUFUCLIZUDLIZUIJZUKABUDUCDMUJUOFGUMUNUCLNUDLNUGUMUHUNUIOPTQUJULF
+      GCEUGUCUHUDUIOUAUB $.
+  $}
+
+  ${
+    $d f p A $.
+    $d f p B $.
+    $d f p G $.
+    $d f p $.
+    $( There is a walk from ` A ` to ` B ` if and only if there is a walk
+       from ` B ` to ` A ` .  Ported from theorem "SimpleGraph.reachable__comm"
+       in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    wlkonexcom $p |- ( E. f E. p f ( A ( WalksOn ` G ) B ) p <-> E. f E. p
+        f ( B ( WalksOn ` G ) A ) p ) $=
+      ( cv cwlkson cfv co wbr wex wlkonexsym impbii ) CFZEFZABDGHZIJEKCKNOBAPIJ
+      EKCKABCDELBACDELM $.
+  $}
+
+  ${
+    $d f p k n G $.
+    $d f p k n V $.
+    $d f p k n $.
+    conngrwlkon.v $e |- V = ( Vtx ` G ) $.
+    $( In a connected graph, any two vertices are joined by a walk.  Ported
+       from theorem "SimpleGraph.Connected.preconnected" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    conngrwlkon $p |- ( G e. ConnGraph -> A. k e. V A. n e. V E. f E. p f (
+        k ( WalksOn ` G ) n ) p ) $=
+      ( cconngr wcel cv cpthson cfv co wbr wex wral cwlkson isconngr ibi syl
+      ctrlson pthontrlon trlsonwlkon 2eximi 2ralimi ) DHIZAJZFJZBJZCJZDKLMNZFOA
+      OZCEPBEPZUGUHUIUJDQLMNZFOAOZCEPBEPUFUMABCDEHFGRSULUOBCEEUKUNAFUKUGUHUIUJD
+      UALMNUNUIUJUHUGDUBUIUJUHUGDUCTUDUET $.
+  $}
+
+  ${
+    $d f p G $.
+    $d f p N $.
+    $d f p X $.
+    $d f p V $.
+    $d f p $.
+    $d e G $.
+    $d e N $.
+    $d e X $.
+    $d e V $.
+    $d e f $.
+    $d e p $.
+    uvtxwlkon.v $e |- V = ( Vtx ` G ) $.
+    $( Every vertex of a hypergraph can be reached by a walk from a
+       universal vertex.  Ported from theorem
+       "SimpleGraph.Reachable.of__isUniversal" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    uvtxwlkon $p |- ( ( G e. UHGraph /\ N e. ( UnivVtx ` G ) /\ X e. V ) ->
+        E. f E. p f ( N ( WalksOn ` G ) X ) p ) $=
+      ( ve cuhgr wcel cuvtx cfv w3a cv co wbr wex wceq wa syl cwlkson oveq2 wne
+      breqd 2exbidv cpthson cpr wss cedg wrex simpl1 simpl2 uvtxisvtx jca cnbgr
+      simpl3 csn cdif simpr sylanbrc uvtxnbgr eleqtrrd eqid nbgrel sylib simp3d
+      eldifsn 1pthon2v syl3anc ctrlson pthontrlon 2eximi simp2 0wlkonv pm2.61ne
+      trlsonwlkon ) BIJZCBKLJZEDJZMZANZFNZCEBUALZOZPZFQAQZWAWBCCWCOZPZFQAQZECEC
+      RZWEWHAFWJWDWGWAWBECCWCUBUDUEVTECUCZSZWAWBCEBUFLOPZFQAQZWFWLVQCDJZVSSCEUG
+      HNUHHBUILZUJZWNVQVRVSWKUKWLWOVSWLVRWOVQVRVSWKULZBCDGUMZTVQVRVSWKUPZUNWLVS
+      WOSZWKWQWLEBCUOOZJXAWKWQMWLEDCUQURZXBWLVSWKEXCJWTVTWKUSEDCVGUTWLVRXBXCRWR
+      BCDGVATVBHWPBEDCGWPVCZVDVEVFCEHAWPBDFGXDVHVIWMWEAFWMWAWBCEBVJLOPWECEWBWAB
+      VKCEWBWABVPTVLTVTWOWIVTVRWOVQVRVSVMWSTABCDFGVNTVO $.
+  $}
+
+  ${
+    $d f p A $.
+    $d f p B $.
+    $d f p G $.
+    $d f p $.
+    $d e A $.
+    $d e B $.
+    $d e E $.
+    $d e G $.
+    $d e f $.
+    $d e p $.
+    usgredgwlkon.e $e |- E = ( Edg ` G ) $.
+    $( The endpoints of an edge of a simple graph are joined by a walk.
+       Ported from theorem "SimpleGraph.Adj.reachable" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    usgredgwlkon $p |- ( ( G e. USGraph /\ { A , B } e. E ) -> E. f E. p f
+        ( A ( WalksOn ` G ) B ) p ) $=
+      ( ve cusgr wcel cpr wa cv cpthson cfv co wbr wex wss syl cuhgr cvtx simpl
+      cwlkson wrex usgruhgr eqid usgrpredgv simpr sseq2 rspcev sylancl 1pthon2v
+      ssid syl3anc ctrlson pthontrlon trlsonwlkon 2eximi ) EIJZABKZDJZLZCMZFMZA
+      BENOPQZFRCRZVDVEABEUDOPQZFRCRVCEUAJZAEUBOZJBVJJLVAHMZSZHDUEZVGVCUTVIUTVBU
+      CEUFTDEABVJGVJUGZUHVCVBVAVASZVMUTVBUIVAUNVLVOHVADVKVAVAUJUKULABHCDEVJFVNG
+      UMUOVFVHCFVFVDVEABEUPOPQVHABVEVDEUQABVEVDEURTUST $.
+  $}
+
+  ${
+    $( A walk from ` A ` to ` B ` in a subgraph is also a walk from ` A ` to
+       ` B ` in the graph.  Endpoint form of ~ subgrwlk , the typing of the
+       construction SimpleGraph.Walk.mapLe in Mathlib.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    subgrwlkon $p |- ( S SubGraph G -> ( F ( A ( WalksOn ` S ) B ) P -> F (
+        A ( WalksOn ` G ) B ) P ) ) $=
+      ( csubgr wbr cwlkson cfv co wa cc0 cwlks wceq cvv wcel w3a syl simp3d ex
+      chash simpl cvtx simpr eqid wlkonprop simp1d subgrwlk sylc simp2d oveq12d
+      wlkonwlk breqd mpbid ) DFGHZECABDIJKHZECABFIJZKZHZUPUQLZECMCJZEUBJCJZURKZ
+      HZUTVAECFNJHZVEVAUPECDNJHZVFUPUQUCVAVGVBAOZVCBOZVADPQADUDJZQBVJQRZEPQCPQL
+      ZVGVHVIRZVAUQVKVLVMRUPUQUEABCEDVJVJUFUGSTZUHCDEFUIUJCEFUMSVAVDUSECVAVBAVC
+      BURVAVGVHVIVNUKVAVGVHVIVNTULUNUOUA $.
+  $}
+
+  ${
+    $d f p A $.
+    $d f p B $.
+    $d f p G $.
+    $d f p S $.
+    $d f p $.
+    $( If a vertex can be reached from another one by a walk in a subgraph,
+       it can also be reached in the graph.  Ported from theorem
+       "SimpleGraph.Reachable.mono" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    subgrwlkonex $p |- ( S SubGraph G -> ( E. f E. p f ( A ( WalksOn ` S )
+        B ) p -> E. f E. p f ( A ( WalksOn ` G ) B ) p ) ) $=
+      ( csubgr wbr cv cwlkson cfv co subgrwlkon 2eximdv ) CEGHDIZFIZABCJKLHOPAB
+      EJKLHDFABPCOEMN $.
+  $}
+
+  ${
+    spthhashvtx.v $e |- V = ( Vtx ` G ) $.
+    $( The length of a simple path in a graph with finitely many vertices is
+       less than the number of vertices.  Compare ~ pthhashvtx .  Ported from
+       theorem "SimpleGraph.Walk.IsPath.length__lt" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Paths).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    spthhashvtx $p |- ( ( V e. Fin /\ F ( SPaths ` G ) P ) -> ( # ` F ) < (
+        # ` V ) ) $=
+      ( cfn wcel cfv wbr wa chash co cle cc0 cn0 syl wb mpbird cz nn0zd clt cfz
+      cspths caddc wceq cwlks ctrls ccnv wfun simpr isspth sylib trliswlk wlkcl
+      c1 simpld hashfz0 cdom wf1 simpl wf wlkp simprd sylanbrc f1domg sylc fzfi
+      df-f1 hashdom sylancr eqbrtrrd hashcl zltp1le syl2anc ) DFGZBACUCHIZJZBKH
+      ZDKHZUAIZVRUOUDLZVSMIZVQNVRUBLZKHZWAVSMVQVROGZWDWAUEVQBACUFHIZWEVQBACUGHI
+      ZWFVQWGAUHUIZVQVPWGWHJVOVPUJABCUKULZUPABCUMPZABCUNPZVRUQPVQWDVSMIZWCDURIZ
+      VQVOWCDAUSZWMVOVPUTZVQWCDAVAZWHWNVQWFWPWJABCDEVBPVQWGWHWIVCWCDAVHVDWCDFAV
+      EVFVQWCFGVOWLWMQNVRVGWOWCDFVIVJRVKVQVRSGVSSGVTWBQVQVRWKTVQVSVQVOVSOGWODVL
+      PTVRVSVMVNR $.
+  $}
+
+  ${
+    trlhashle.i $e |- I = ( iEdg ` G ) $.
+    $( The length of a trail is at most the number of edges of the graph,
+       counted by their indices.  Ported from theorem
+       "SimpleGraph.Walk.IsTrail.length__le__encard__edgeSet" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Paths).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    trlhashle $p |- ( F ( Trails ` G ) P -> ( # ` F ) <_ ( # ` dom I ) ) $=
+      ( ctrls cfv wbr cc0 chash cfzo co cdm cle cn0 wcel wceq cwlks syl cvv wf1
+      trliswlk wlkcl hashfzo0 cdom trlf1 wi ciedg fvexi dmex f1domg ax-mp fzofi
+      cfn wb hashdom mp2an sylibr eqbrtrrd ) BACFGHZIBJGZKLZJGZVADMZJGZNUTVAOPZ
+      VCVAQUTBACRGHVFABCUBABCUCSVAUDSUTVBVDUEHZVCVENHZUTVBVDBUAZVGABCDEUFVDTPZV
+      IVGUGDDCUHEUIUJZVBVDTBUKULSVBUNPVJVHVGUOIVAUMVKVBVDTUPUQURUS $.
+  $}
+
+  ${
+    usgrtrlhashedg.e $e |- E = ( Edg ` G ) $.
+    $( The length of a trail in a simple graph is at most the number of
+       edges.  Compare ~ trlhashle .  Ported from theorem
+       "SimpleGraph.Walk.IsTrail.length__le__card__edgeFinset" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.Paths).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrtrlhashedg $p |- ( ( G e. USGraph /\ F ( Trails ` G ) P ) -> ( # `
+        F ) <_ ( # ` E ) ) $=
+      ( cusgr wcel ctrls cfv wbr chash ciedg cdm cle eqid trlhashle adantl wceq
+      wa cvv cen wf1o fvex usgrf1oedg f1oeng sylancr hasheni syl adantr breqtrd
+      dmex ) DFGZCADHIJZSCKIZDLIZMZKIZBKIZNUMUNUQNJULACDUOUOOZPQULUQURRZUMULUPB
+      UAJZUTULUPTGUPBUOUBVAUODLUCUKBDUOUSEUDUPBTUOUEUFUPBUGUHUIUJ $.
+  $}
+
+  ${
+    $d x e G $.
+    $d x e N $.
+    $d x e S $.
+    $d e x $.
+    $( The neighbors of a vertex in a subgraph are neighbors of the vertex
+       in the graph.  Ported from theorem
+       "SimpleGraph.Subgraph.neighborSet__subset" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Subgraph).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    subgrnbgrss $p |- ( S SubGraph G -> ( S NeighbVtx N ) C_ ( G NeighbVtx
+        N ) ) $=
+      ( vx ve cnbgr co cv cvtx cfv wcel wa wss cedg wrex w3a wi eqid ssel syl
+      csubgr wbr wne cpr subgrprop3 simpld anim12d idd simprd 3anim123d 3imtr4g
+      ssrexv nbgrel ssrdv ) ABUAUBZDACFGZBCFGZUODHZAIJZKZCUSKZLZURCUCZCURUDEHMZ
+      EANJZOZPURBIJZKZCVGKZLZVCVDEBNJZOZPURUPKURUQKUOVBVJVCVCVFVLUOUTVHVAVIUOUS
+      VGMZUTVHQUOVMVEVKMZVGVKAVEBUSUSRZVGRZVERZVKRZUEZUFZUSVGURSTUOVMVAVIQVTUSV
+      GCSTUGUOVCUHUOVNVFVLQUOVMVNVSUIVDEVEVKULTUJEVEAURUSCVOVQUMEVKBURVGCVPVRUM
+      UKUN $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

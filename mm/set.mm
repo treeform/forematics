@@ -72934,6 +72934,58 @@ $)
   $}
 
   ${
+    $( If a function is bijective from ` A ` onto ` B ` and its value at ` X
+       ` is not in ` B ` , then it is bijective from ` A ` with ` X ` added
+       onto ` B ` with that value added.  Compare ~ f1ounsn .  Ported from
+       theorem "Set.BijOn.insert" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1oresunsn $p |- ( ( ( F Fn C /\ X e. C ) /\ ( ( F |` A ) : A
+        -1-1-onto-> B /\ -. ( F ` X ) e. B ) ) -> ( F |` ( A u. { X } ) ) : ( A
+        u. { X } ) -1-1-onto-> ( B u. { ( F ` X ) } ) ) $=
+      ( wcel wa cres wf1o cfv wn csn cun cvv wnel jca wceq syl adantr syl2anc
+      wfn cop simprl simplr fvexd simpr fvres ffvelcdm eqeltrrd simprr pm2.65da
+      wf f1of df-nel sylibr eqid f1ounsn syl3anc resundi simpll fnressn f1oeq1d
+      uneq2d eqtrid mpbird ) DCUAZECFZGZABDAHZIZEDJZBFZKZGZGZAELZMZBVKLMZDVQHZI
+      VQVRVIEVKUBLZMZIZVOVJVGVKNFZGEAOZVKBOZGWBVHVJVMUCZVOVGWCVFVGVNUDZVOEDUEPV
+      OWDWEVOEAFZKWDVOWHVLVOWHGZEVIJZVKBWIWHWJVKQVOWHUFZEADUGRWIABVIULZWHWJBFVO
+      WLWHVOVJWLWFABVIUMRSWKABEVIUHTUIVOVMWHVHVJVMUJZSUKEAUNUOVOVMWEWMVKBUNUOPA
+      BWAVICNEVKWAUPUQURVOVQVRVSWAVOVSVIDVPHZMWADAVPUSVOWNVTVIVOVFVGWNVTQVFVGVN
+      UTWGCEDVATVCVDVBVE $.
+  $}
+
+  ${
+    $( A function is one-to-one on a pair if and only if equal values at its
+       two elements force the elements to be equal.  Compare ~ funcnvpr .
+       Ported from theorem "Set.injOn__pair" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funcnvrespr $p |- ( ( F Fn C /\ A e. C /\ B e. C ) -> ( Fun `' ( F |` {
+        A , B } ) <-> ( ( F ` A ) = ( F ` B ) -> A = B ) ) ) $=
+      ( wcel cpr cres ccnv wfun cfv wceq wi wa syl fvres wb syl2anc ex csn cun
+      wfn w3a simpl2 prid1g simpl3 prid2g eqeq12d cima wf1 wf1o wss prssd simpr
+      simpl1 fncnvresf1o syl3anc f1of1 jca f1fveq bitr3d biimpd funcnvsn simplr
+      cop mpd eqcomd opeq12 preq2d dfsn2 eqtr4di cnveqd funeqd wne funcnvpr a1i
+      mpbiri pm2.61dne df-pr reseq2i resundi simp1 simp2 fnressn uneq12d eqtrid
+      simp3 adantr mpbird impbid ) DCUAZACEZBCEZUBZDABFZGZHZIZADJZBDJZKZABKZLZW
+      MWQXBWMWQMZWTXAXCAWOJZBWOJZKZWTXAXCXDWRXEWSXCAWNEZXDWRKXCWKXGWJWKWLWQUCZA
+      BCUDNZAWNDONXCBWNEZXEWSKXCWLXJWJWKWLWQUEZABCUFNZBWNDONUGXCWNDWNUHZWOUIZXG
+      XJMXFXAPXCWNXMWOUJZXNXCWJWNCUKWQXOWJWKWLWQUNXCABCXHXKULWMWQUMCWNDUOUPWNXM
+      WOUQNXCXGXJXIXLURWNXMABWOUSQUTVARWMXBWQWMXBMZWQAWRVDZBWSVDZFZHZIZXPYAWRWS
+      XPWTYAXPWTMZYAXQSZHZIAWRVBYBXTYDYBXSYCYBXSXQXQFYCYBXRXQXQYBBAKWSWRKXRXQKY
+      BABYBWTXAXPWTUMZWMXBWTVCVEVFYBWRWSYEVFBWSAWRVGQVHXQVIVJVKVLVPRWRWSVMYALXP
+      AWRBWSVNVOVQWMWQYAPXBWMWPXTWMWOXSWMWODASZBSZTZGZXSWNYHDABVRVSWMYIDYFGZDYG
+      GZTZXSDYFYGVTWMYLYCXRSZTXSWMYJYCYKYMWMWJWKYJYCKWJWKWLWAZWJWKWLWBCADWCQWMW
+      JWLYKYMKYNWJWKWLWFCBDWCQWDXQXRVRVJWEWEVKVLWGWHRWI $.
+  $}
+
+  ${
     $d x y A $.  $d y B $.  $d x y F $.  $d y ph $.  $d x ps $.
     cbvfo.1 $e |- ( ( F ` x ) = y -> ( ph <-> ps ) ) $.
     $( Change bound variable between domain and range of function.

@@ -328645,6 +328645,61 @@ $)
   $}
 
   ${
+    rhmkerprmidl.z $e |- Z = ( 0g ` S ) $.
+    rhmkerprmidl.p $e |- P = ( PrmIdeal ` R ) $.
+    $( The kernel of a ring homomorphism into an integral domain is a prime
+       ideal.  Mathlib only needs a codomain without zero divisors; here it is
+       commutative because prime ideals are defined ideal-wise.  Compare ~
+       rhmpreimaprmidl and ~ prmidl0 .  Ported from theorem
+       "RingHom.ker__isPrime" in Lean's Mathlib
+       (Mathlib.RingTheory.Ideal.Maps).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rhmkerprmidl $p |- ( ( F e. ( R RingHom S ) /\ S e. IDomn ) -> ( `' F "
+        { Z } ) e. P ) $=
+      ( crh co wcel cidom wa ccrg csn cprmidl cfv ccnv cima simpr prmidl0 simpl
+      biimpri syl simpld jca simprd rhmpreimaprmidl syl2anc ) DBCHIJZCKJZLZCMJZ
+      UILENZCOPJZDQUMRAJUKULUIUKULUNUKUJULUNLZUIUJSUOUJCEFTUBUCZUDUIUJUAUEUKULU
+      NUPUFABCDUMGUGUH $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y I $.
+    $d x y J $.
+    $d x y R $.
+    $d x y .+ $.
+    $d x y .(+) $.
+    $d x y .1. $.
+    $d x y ph $.
+    lidllsm1.b $e |- B = ( Base ` R ) $.
+    lidllsm1.p $e |- .+ = ( +g ` R ) $.
+    lidllsm1.o $e |- .(+) = ( LSSum ` R ) $.
+    lidllsm1.1 $e |- .1. = ( 1r ` R ) $.
+    lidllsm1.r $e |- ( ph -> R e. Ring ) $.
+    lidllsm1.i $e |- ( ph -> I e. ( LIdeal ` R ) ) $.
+    lidllsm1.j $e |- ( ph -> J e. ( LIdeal ` R ) ) $.
+    $( Two ideals are comaximal, that is their sum is the whole ring,
+       exactly when the unity is the sum of an element of each.  Compare ~
+       lsmidl and ~ lidl1el .  Ported from theorem "Ideal.add__eq__one__iff" in
+       Lean's Mathlib (Mathlib.RingTheory.Ideal.Operations).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lidllsm1 $p |- ( ph -> ( ( I .(+) J ) = B <-> E. x e. I E. y e. J ( x
+        .+ y ) = .1. ) ) $=
+      ( wrex wcel syl2anc co wceq cv crg clidl cfv wb crsp lsmidl lidl1el csubg
+      eqid lidlsubg lsmelval bitr3d eqcom 2rexbii bitrdi ) AIJFUAZDUBZHBUCCUCEU
+      AZUBZCJRBIRZVAHUBZCJRBIRAHUSSZUTVCAGUDSZUSGUEUFZSVEUTUGOADFGIJGUHUFZKMVHU
+      LOPQUIDGVGHUSVGULZKNUJTAIGUKUFZSZJVJSZVEVCUGAVFIVGSVKOPGVGIVIUMTAVFJVGSVL
+      OQGVGJVIUMTBCEFIJGHLMUNTUOVBVDBCIJHVAUPUQUR $.
+  $}
+
+  ${
     $d I a y $.  $d I b $.  $d I e f x $.  $d I g h $.  $d Q a y $.  $d Q b $.
     $d Q e f x $.  $d Q g h $.  $d R a b $.  $d R a y $.  $d R e f x y $.
     $d R g h $.  $d e f g h $.

@@ -453692,6 +453692,221 @@ $)
   $}
 
   ${
+    $d j k x z $.
+    $d j k x z G $.
+    $d j k x z M $.
+    $d j k x z S $.
+    $d j k x z V $.
+    $d j k x z Z $.
+    $d j k x z ph $.
+    ulmconst.z $e |- Z = ( ZZ>= ` M ) $.
+    ulmconst.m $e |- ( ph -> M e. ZZ ) $.
+    ulmconst.g $e |- ( ph -> G : S --> CC ) $.
+    ulmconst.s $e |- ( ph -> S e. V ) $.
+    $( A constant sequence of functions converges uniformly to its value.
+       Compare ~ ulm2 .  Ported from theorem "TendstoUniformlyOn.const__left"
+       in Lean's Mathlib (Mathlib.Topology.UniformSpace.UniformConvergence).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ulmconst $p |- ( ph -> ( Z X. { G } ) ( ~~>u ` S ) G ) $=
+      ( vz vx vk vj cfv cv wral wcel cc0 cc csn cxp culm wbr cmin cabs clt wrex
+      co cuz crp wa c0 wne cz uzid syl eleqtrrdi ne0d adantr wceq wf ffvelcdmda
+      subid fveq2d abs0 eqtrdi simplr rpgt0 eqbrtrd ralrimiva ralrimivw syl2anc
+      r19.2z cmap cvv a1i elmapd mpbird fconst6g fvconst2g sylan fveq1d adantrr
+      cnex eqidd ulm2 ) AFCUAUBZCBUCOUDKPZCOZWJUEUIZUFOZLPZUGUDZKBQZMNPUJOZQZNF
+      UHZLUKQAWRLUKAWMUKRZULZFUMUNZWQNFQWRAXAWSAFDADDUJOZFADUORDXBRHDUPUQGURUSU
+      TWTWQNFWTWOMWPWTWNKBWTWIBRZULZWLSWMUGXDWLSUFOSXDWKSUFXDWJTRWKSVAWTBTWICAB
+      TCVBZWSIUTVCWJVDUQVEVFVGXDWSSWMUGUDAWSXCVHWMVIUQVJVKVLVLWQNFVNVMVKALKWJWJ
+      BNMWHCDEFGHACTBVOUIZRZFXFWHVBAXGXEIATBCVPETVPRAWEVQJVRVSZFCXFVTUQAMPZFRZW
+      IXIWHOZOWJVAXCAXJULWIXKCAXGXJXKCVAXHFCXIXFWAWBWCWDAXCULWJWFIJWGVS $.
+  $}
+
+  ${
+    $d j k m x z $.
+    $d j k m x z A $.
+    $d j k m x z H $.
+    $d j k m x z M $.
+    $d j k m x z S $.
+    $d j k m x z V $.
+    $d j k m x z Z $.
+    $d j k m x z ph $.
+    climulm.z $e |- Z = ( ZZ>= ` M ) $.
+    climulm.m $e |- ( ph -> M e. ZZ ) $.
+    climulm.s $e |- ( ph -> S e. V ) $.
+    climulm.h $e |- ( ph -> H : Z --> CC ) $.
+    climulm.c $e |- ( ph -> H ~~> A ) $.
+    $( If a sequence ` H ` converges to ` A ` , then the sequence of
+       constant functions with values ` ( H `` k ) ` converges uniformly to the
+       constant function with value ` A ` .  Compare ~ ulmconst .  Ported from
+       theorem "Filter.Tendsto.tendstoUniformlyOn__const" in Lean's Mathlib
+       (Mathlib.Topology.UniformSpace.UniformConvergence).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    climulm $p |- ( ph -> ( k e. Z |-> ( S X. { ( H ` k ) } ) ) ( ~~>u ` S
+        ) ( S X. { A } ) ) $=
+      ( vm vx vj cfv cvv wcel cc vz cv csn cxp cmpt culm wbr cmin cabs clt wral
+      co cuz crp cli climrel brrelex1i syl eqidd climcl ffvelcdmda clim2c mpbid
+      wrex wa id ralrimivw ralimi reximi cmap fconst6g a1i adantr elmapd mpbird
+      cnex fmpttd wceq eqid fveq2 sneqd xpeq2d simpr snex xpexd fvmptd3 adantrr
+      wf fveq1d simprr fvconst2g syl2anc eqtrd sylan ulm2 ) ADHCDUBZEQZUCZUDZUE
+      ZCBUCUDZCUFQUGNUBZEQZBUHULUIQOUBUJUGZUACUKZNPUBUMQZUKZPHVDZOUNUKZAXDNXFUK
+      ZPHVDZOUNUKZXIAEBUOUGZXLMAOBXCPNEFRHIJAXMERSMEBUOUPUQURAXBHSZVEZXCUSAXMBT
+      SZMBEUTURZAHTXBELVAZVBVCXKXHOUNXJXGPHXDXENXFXDXDUACXDVFVGVHVIVHURAOUABXCC
+      PNWTXAFGHIJADHWSTCVJULZAWPHSZVEZWSXSSCTWSWHZYAWQTSYBAHTWPELVACWQTVKURYATC
+      WSRGTRSYAVPVLACGSZXTKVMVNVOVQAXNUAUBZCSZVEVEZYDXBWTQZQZYDCXCUCZUDZQZXCAXN
+      YHYKVRYEXOYDYGYJXODXBWSYJHWTRWTVSWPXBVRZWRYICYLWQXCWPXBEVTWAWBAXNWCXOCYIG
+      RAYCXNKVMYIRSXOXCWDVLWEWFWIWGYFXCTSZYEYKXCVRAXNYMYEXRWGAXNYEWJCXCYDTWKWLW
+      MAXPYEYDXAQBVRXQCBYDTWKWNAXPCTXAWHXQCBTVKURKWOVO $.
+  $}
+
+  ${
+    $d j k m w x z $.
+    $d j k m w x z F $.
+    $d j k m w x z G $.
+    $d j k m w x z H $.
+    $d j k m w x z M $.
+    $d j k m w x z S $.
+    $d j k m w x z T $.
+    $d j k m w x z W $.
+    $d j k m w x z Z $.
+    $d j k m w x z ph $.
+    ulmco.z $e |- Z = ( ZZ>= ` M ) $.
+    ulmco.m $e |- ( ph -> M e. ZZ ) $.
+    ulmco.f $e |- ( ph -> F : Z --> ( CC ^m S ) ) $.
+    ulmco.u $e |- ( ph -> F ( ~~>u ` S ) G ) $.
+    ulmco.h $e |- ( ph -> H : T --> S ) $.
+    ulmco.t $e |- ( ph -> T e. W ) $.
+    $( Composing on the right with a fixed map ` H ` from ` T ` to ` S `
+       preserves uniform convergence.  Compare ~ ulmss .  Ported from theorem
+       "TendstoUniformlyOn.comp" in Lean's Mathlib
+       (Mathlib.Topology.UniformSpace.UniformConvergence).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ulmco $p |- ( ph -> ( k e. Z |-> ( ( F ` k ) o. H ) ) ( ~~>u ` T ) ( G
+        o. H ) ) $=
+      ( cfv cvv wcel cc vz vm vx vj vw cv ccom cmpt culm wbr cmin cabs clt wral
+      co cuz wrex crp wa eqidd wf ulmcl syl ulmscl ulm2 mpbid wceq fveq2 fveq2d
+      oveq12d breq1d simplr ffvelcdmda adantlr rspcdva ralrimiva ex ralimdv mpd
+      reximdv cmap elmapi adantr fco syl2anc cnex a1i elmapd mpbird fmpttd eqid
+      coeq1d simpr fvex coexd fvmptd3 fveq1d adantrr simprr fvco3 eqtrd sylan
+      fex ) ADJDUFZEQZGUGZUHZFGUGZCUIQUJUAUFZGQZUBUFZEQZQZXJFQZUKUOZULQZUCUFZUM
+      UJZUACUNZUBUDUFUPQZUNZUDJUQZUCURUNZAUEUFZXLQZYDFQZUKUOZULQZXQUMUJZUEBUNZU
+      BXTUNZUDJUQZUCURUNZYCAEFBUIQUJZYMNAUCUEYFYEBUDUBEFHRJKLMAXKJSZYDBSZUSUSYE
+      UTAYPUSYFUTAYNBTFVAZNBEFVBVCZAYNBRSNBEFVDVCVEVFAYLYBUCURAYKYAUDJAYJXSUBXT
+      AYJXSAYJUSZXRUACYSXICSZUSYIXRUEBXJYDXJVGZYHXPXQUMUUAYGXOULUUAYEXMYFXNUKYD
+      XJXLVHYDXJFVHVJVIVKAYJYTVLAYTXJBSYJACBXIGOVMVNVOVPVQVRVTVRVSAUCUAXNXMCUDU
+      BXGXHHIJKLADJXFTCWAUOZAXDJSZUSZXFUUBSCTXFVAZUUDBTXEVAZCBGVAZUUEUUDXETBWAU
+      OZSUUFAJUUHXDEMVMXETBWBVCAUUGUUCOWCCBTXEGWDWEUUDTCXFRITRSUUDWFWGACISZUUCP
+      WCWHWIWJAYOYTUSZUSZXIXKXGQZQZXIXLGUGZQZXMAYOUUMUUOVGYTAYOUSZXIUULUUNUUPDX
+      KXFUUNJXGRXGWKXDXKVGXEXLGXDXKEVHWLAYOWMUUPXLGRRXLRSUUPXKEWNWGAGRSZYOAUUGU
+      UIUUQOPCBIGXCWEWCWOWPWQWRUUKUUGYTUUOXMVGAUUGUUJOWCAYOYTWSCBXIXLGWTWEXAAUU
+      GYTXIXHQXNVGOCBXIFGWTXBAYQUUGCTXHVAYROCBTFGWDWEPVEWI $.
+  $}
+
+  ${
+    $d j k m n x z $.
+    $d j k m n x z F $.
+    $d j k m n x z G $.
+    $d j k m n x z I $.
+    $d j k m n x z M $.
+    $d j k m n x z S $.
+    $d j k m n x z Z $.
+    $d j k m n x z ph $.
+    ulmsubseq.z $e |- Z = ( ZZ>= ` M ) $.
+    ulmsubseq.m $e |- ( ph -> M e. ZZ ) $.
+    ulmsubseq.f $e |- ( ph -> F : Z --> ( CC ^m S ) ) $.
+    ulmsubseq.i $e |- ( ph -> I : Z --> Z ) $.
+    ulmsubseq.s $e |- ( ( ph /\ n e. Z ) -> ( I ` n ) < ( I ` ( n + 1 ) ) ) $.
+    ulmsubseq.u $e |- ( ph -> F ( ~~>u ` S ) G ) $.
+    $( A subsequence of a uniformly convergent sequence of functions
+       converges uniformly to the same limit.  The index map ` I ` is strictly
+       increasing.  This combines Mathlib's
+       TendstoUniformlyOn.seq__tendstoUniformlyOn and
+       StrictMono.tendsto__atTop.  Compare ~ ulmres and ~ monoidle .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ulmsubseq $p |- ( ph -> ( F o. I ) ( ~~>u ` S ) G ) $=
+      ( vz vx vj cfv wbr wcel vk vm ccom culm cv cmin co cabs clt wral cuz wrex
+      crp cvv wa eqidd cc wf ulmcl syl ulmscl ulm2 mpbid wi cz eluzelz ad2antrr
+      cle simpr simplr uztrn2 syl2anc ffvelcdmd eleqtrdi caddc adantlr monoidle
+      c1 eluz2 syl3anbrc uztrn wceq fveq2 fveq1d oveq1d fveq2d breq1d ralrimdva
+      ralbidv rspcv reximdva ralimdv mpd cmap fco fvco3 sylan adantrr mpbird )
+      ADFUCZEBUDRZSOUEZUAUEZFRZDRZRZXBERZUFUGZUHRZPUEZUISZOBUJZUAQUEZUKRZUJZQHU
+      LZPUMUJZAXBUBUEZDRZRZXGUFUGZUHRZXJUISZOBUJZUBXNUJZQHULZPUMUJZXQADEXASZYGN
+      APOXGXTBQUBDEGUNHIJKAXRHTXBBTZUOUOXTUPAYIUOXGUPZAYHBUQEURNBDEUSUTZAYHBUNT
+      NBDEVAUTZVBVCAYFXPPUMAYEXOQHAXMHTZUOZYEXLUAXNYNXCXNTZUOZXDXNTZYEXLVDYPXDX
+      CUKRTZYOYQYPXCVETZXDVETZXCXDVHSYRYPYOYSYNYOVIZXMXCVFUTYPXDGUKRZTYTYPXDHUU
+      BYPHHXCFAHHFURZYMYOLVGZYPYMYOXCHTZAYMYOVJUUAGXCXMHIVKVLZVMIVNGXDVFUTYPCFG
+      XCHIUUDYNCUEZHTZUUGFRUUGVRVOUGFRUISZYOAUUHUUIYMMVPVPUUFVQXCXDVSVTUUAXCXDX
+      MWAVLYDXLUBXDXNXRXDWBZYCXKOBUUJYBXIXJUIUUJYAXHUHUUJXTXFXGUFUUJXBXSXEXRXDD
+      WCWDWEWFWGWIWJUTWHWKWLWMAPOXGXFBQUAWTEGUNHIJAHUQBWNUGZDURUUCHUUKWTURKLHHU
+      UKDFWOVLAUUEXBXCWTRZRXFWBYIAUUEUOXBUULXEAUUCUUEUULXEWBLHHXCDFWPWQWDWRYJYK
+      YLVBWS $.
+  $}
+
+  ${
+    $d k F $.
+    $d k H $.
+    $d k N $.
+    $d k ph $.
+    ulmeq.z $e |- Z = ( ZZ>= ` M ) $.
+    ulmeq.f $e |- ( ph -> F : Z --> ( CC ^m S ) ) $.
+    ulmeq.h $e |- ( ph -> H : Z --> ( CC ^m S ) ) $.
+    ulmeq.n $e |- ( ph -> N e. Z ) $.
+    ulmeq.e $e |- ( ( ph /\ k e. ( ZZ>= ` N ) ) -> ( F ` k ) = ( H ` k ) ) $.
+    $( Two sequences of functions that agree from some index ` N ` on have
+       the same uniform limits.  Compare ~ ulmres and ~ lmeq .  Ported from
+       theorem "TendstoUniformlyOn.congr" in Lean's Mathlib
+       (Mathlib.Topology.UniformSpace.UniformConvergence).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ulmeq $p |- ( ph -> ( F ( ~~>u ` S ) G <-> H ( ~~>u ` S ) G ) ) $=
+      ( cfv wbr cuz cres ulmres wceq culm eqid cv wral ralrimiva wfn wb cc cmap
+      wss co ffnd wcel eleqtrdi uzss syl sseqtrrdi syl21anc mpbird breq1d bitrd
+      fvreseq bitr4d ) ADEBUAOZPZFHQOZRZEVDPZFEVDPAVEDVFRZEVDPVHABDEGHVFIJVFUBZ
+      MKSAVIVGEVDAVIVGTZCUCZDOVLFOTZCVFUDZAVMCVFNUEADIUFFIUFVFIUJVKVNUGAIUHBUIU
+      KZDKULAIVOFLULAVFGQOZIAHVPUMVFVPUJAHIVPMJUNGHUOUPJUQCIVFDFVBURUSUTVAABFEG
+      HVFIJVJMLSVC $.
+  $}
+
+  ${
+    $d z G $.
+    $d z H $.
+    $d z S $.
+    $d z ph $.
+    ulmeq2.u $e |- ( ph -> F ( ~~>u ` S ) G ) $.
+    ulmeq2.h $e |- ( ph -> H : S --> CC ) $.
+    ulmeq2.e $e |- ( ( ph /\ z e. S ) -> ( G ` z ) = ( H ` z ) ) $.
+    $( A uniform limit may be replaced by a function that agrees with it on
+       ` S ` .  Compare ~ ulmeq and ~ ulmuni .  Ported from theorem
+       "TendstoUniformlyOn.congr__right" in Lean's Mathlib
+       (Mathlib.Topology.UniformSpace.UniformConvergence).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ulmeq2 $p |- ( ph -> F ( ~~>u ` S ) H ) $=
+      ( culm cfv wbr cc wf ulmcl syl ffnd eqfnfvd breq2d mpbid ) ADECJKZLZDFUAL
+      GAEFDUAABCEFACMEAUBCMENGCDEOPQACMFHQIRST $.
+  $}
+
+  ${
     $d g j k m n p q r v w x y z F $.  $d g j k m n p q r v w x y z ph $.
     $d g j k m n p q r v w x y z S $.  $d g j k m n p q r v w x y z Z $.
     $d j k p q r w z M $.

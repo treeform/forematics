@@ -11,6 +11,26 @@ nimble build -d:release
 ./forematics mm/set.mm
 ```
 
+### Proof foundations
+
+The default [set.mm](mm/set.mm) contains completed proofs using the seven ZFC axioms, first-order logic, syntax and definitions. A historical label such as `ax-sep` can now name a proved theorem (`$p`). The [source notes](mm/SOURCES.md) explain the conversion and checks.
+
+| File | Contents |
+| --- | --- |
+| [unfinished.mm](mm/unfinished.mm) | Open goals from the 100-theorem guide and unfinished sketches, all in comments. Completed special cases remain in the core. |
+| [groth.mm](mm/groth.mm) | The Tarski–Grothendieck axiom and its consequences. |
+| [extra.mm](mm/extra.mm) | Other assumptions and their dependent proofs, including the historical Hilbert space postulates. |
+| [quarantine.mm.disabled](mm/quarantine.mm.disabled) | Archival material with a known conflict or a suspect definition. Excluded from all builds. |
+
+The optional files depend on the core. To verify an extension, build a separate copy from the project root.
+
+```sh
+python3 tools/with_extensions.py groth
+./forematics tmp/set-with-groth.mm
+```
+
+Use `extra` for the other assumptions or `extra groth` for both. The script prints the output path and keeps each contributor’s proofs in their original section. Normal verification and `nimble tree` use only the core.
+
 ### Generate the proof explorer and tree
 
 ```sh

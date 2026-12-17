@@ -576144,6 +576144,649 @@ $)
       TBSh ` u ) ) ) + 1 ) , x ) ) ) ) ) ) ) $.
   $}
 
+  ${
+    $d g x $.
+    $( The function ` FSh ` of ~ df-fsh is defined on all codes.  This is
+       set.mm infrastructure for codes of formulas of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fshfn $p |- FSh Fn NN0 $=
+      ( vx vg cfsh cvv cv cctag cfv c4 clt wbr ccfst ctsh ccsnd cnpair co caddc
+      c1 c6 c8 cif cc0 cdc ccarg cmpo df-fsh nn0frecs1 ) CABDDAEZFGZHIJUHUGKGZL
+      GUGMGZLGNONOQPOUHRIJUGUHSIJUHUIBEZGUJUKGNONOQPOUHQUAUBIJUHUGUCGUKGNOQPOUG
+      TTTTUDABUEUF $.
+  $}
+
+  ${
+    $d g x $.
+    $d g N $.
+    $d x N $.
+    $( The value of the shift of free variables ` FSh ` at a code ` N ` ,
+       unfolded from its definition ~ df-fsh with ~ nn0frecsval .  This is
+       set.mm infrastructure for codes of formulas of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fshval $p |- ( N e. NN0 -> ( FSh ` N ) = if ( ( CTag ` N ) < 4 , ( ( (
+        CTag ` N ) NPair ( ( TSh ` ( CFst ` N ) ) NPair ( TSh ` ( CSnd ` N ) )
+        ) ) + 1 ) , if ( ( CTag ` N ) < 6 , N , if ( ( CTag ` N ) < 8 , ( ( (
+        CTag ` N ) NPair ( ( ( FSh |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) NPair ( (
+        FSh |` ( 0 ..^ N ) ) ` ( CSnd ` N ) ) ) ) + 1 ) , if ( ( CTag ` N ) < ;
+        1 0 , ( ( ( CTag ` N ) NPair ( ( FSh |` ( 0 ..^ N ) ) ` ( CArg ` N ) )
+        ) + 1 ) , N ) ) ) ) ) $=
+      ( cfv c4 clt wbr ctsh cnpair co c1 caddc c6 c8 cif cvv ifexd fveq2d eqidd
+      breq12d oveq12d ifbieq12d vx vg cn0 wcel cctag ccfst ccsnd cfsh cfzo cres
+      cc0 cdc ccarg ovexd id elexd cv df-fsh wa simpl simpr fveq12d nn0frecsval
+      wceq mpdan ) AUCUDZAUEBZCDEZVGAUFBZFBZAUGBZFBZGHZGHZIJHZVGKDEZAVGLDEZVGVI
+      UHUKAUIHUJZBZVKVRBZGHZGHZIJHZVGIUKULZDEZVGAUMBZVRBZGHZIJHZAMZMZMZMZNUDAUH
+      BWMVDVFVHVOWLNNVFVNIJUNVFVPAWKNNVFAUCVFUOUPZVFVQWCWJNNVFWBIJUNVFWEWIANNVF
+      WHIJUNWNOOOOUAUAUQZUEBZCDEZWPWOUFBZFBZWOUGBZFBZGHZGHZIJHZWPKDEZWOWPLDEZWP
+      WRUBUQZBZWTXGBZGHZGHZIJHZWPWDDEZWPWOUMBZXGBZGHZIJHZWOMZMZMZMWMUBUHANUAUBU
+      RWOAVDZXGVRVDZUSZWQVHXDXTVOWLYCWPVGCCDYCWOAUEYAYBUTZPZYCCQRYCXCVNIIJYCWPV
+      GXBVMGYEYCWSVJXAVLGYCWRVIFYCWOAUFYDPZPYCWTVKFYCWOAUGYDPZPSSYCIQZSYCXEVPWO
+      XSAWKYCWPVGKKDYEYCKQRYDYCXFVQXLXRWCWJYCWPVGLLDYEYCLQRYCXKWBIIJYCWPVGXJWAG
+      YEYCXHVSXIVTGYCWRVIXGVRYAYBVAZYFVBYCWTVKXGVRYIYGVBSSYHSYCXMWEXQWOWIAYCWPV
+      GWDWDDYEYCWDQRYCXPWHIIJYCWPVGXOWGGYEYCXNWFXGVRYIYCWOAUMYDPVBSYHSYDTTTTVCV
+      E $.
+  $}
+
+  ${
+    $( The shift of an equation shifts both terms with ~ df-tsh . Equation
+       of the shift of free variables ~ df-fsh .  This is set.mm infrastructure
+       for codes of formulas of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fsheq $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( ( TSh ` A ) e. NN0 /\ (
+        TSh ` B ) e. NN0 ) ) -> ( FSh ` ( A =n B ) ) = ( ( TSh ` A ) =n ( TSh `
+        B ) ) ) $=
+      ( cn0 wcel wa ctsh cfv ceqn co cfsh cc0 cnpair caddc clt wbr cif wceq syl
+      c1 oveq12d cctag ccfst ccsnd c4 c6 c8 cfzo cdc ccarg simpl fceqnn0 fshval
+      cres fceqtaglt iftrued eqtrd fceqtag fceqfst fveq2d fceqsnd eqidd fceqval
+      simpr eqtr4d ) ACDBCDEZAFGZCDBFGZCDEZEZABHIZJGZKVFVGLIZLIZSMIZVFVGHIZVIVK
+      VJUAGZVJUBGZFGZVJUCGZFGZLIZLIZSMIZVNVIVKVPUDNOZWCVPUENOVJVPUFNOVPVQJKVJUG
+      IUMZGVSWEGLILISMIVPSKUHNOVPVJUIGWEGLISMIVJPPPZPZWCVIVJCDZVKWGQVIVEWHVEVHU
+      JZABUKRVJULRVIWDWCWFVIVEWDWIABUNRUOUPVIWBVMSSMVIVPKWAVLLVIVEVPKQWIABUQRVI
+      VRVFVTVGLVIVQAFVIVEVQAQWIABURRUSVIVSBFVIVEVSBQWIABUTRUSTTVISVATUPVIVHVOVN
+      QVEVHVCVFVGVBRVD $.
+  $}
+
+  ${
+    $( The shift of a negated equation shifts both terms. Equation of the
+       shift of free variables ~ df-fsh .  This is set.mm infrastructure for
+       codes of formulas of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fshne $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( ( TSh ` A ) e. NN0 /\ (
+        TSh ` B ) e. NN0 ) ) -> ( FSh ` ( A =/=n B ) ) = ( ( TSh ` A ) =/=n (
+        TSh ` B ) ) ) $=
+      ( cn0 wcel wa ctsh cfv cnen co cfsh cnpair caddc clt wbr cc0 cif wceq syl
+      c1 oveq12d cctag ccfst ccsnd c4 c6 c8 cfzo cdc ccarg simpl fcnenn0 fshval
+      cres fcnetaglt iftrued eqtrd fcnetag fcnefst fveq2d fcnesnd eqidd fcneval
+      simpr eqtr4d ) ACDBCDEZAFGZCDBFGZCDEZEZABHIZJGZSVFVGKIZKIZSLIZVFVGHIZVIVK
+      VJUAGZVJUBGZFGZVJUCGZFGZKIZKIZSLIZVNVIVKVPUDMNZWCVPUEMNVJVPUFMNVPVQJOVJUG
+      IUMZGVSWEGKIKISLIVPSOUHMNVPVJUIGWEGKISLIVJPPPZPZWCVIVJCDZVKWGQVIVEWHVEVHU
+      JZABUKRVJULRVIWDWCWFVIVEWDWIABUNRUOUPVIWBVMSSLVIVPSWAVLKVIVEVPSQWIABUQRVI
+      VRVFVTVGKVIVQAFVIVEVQAQWIABURRUSVIVSBFVIVEVSBQWIABUTRUSTTVISVATUPVIVHVOVN
+      QVEVHVCVFVGVBRVD $.
+  $}
+
+  ${
+    $( The shift of an order comparison shifts both terms. Equation of the
+       shift of free variables ~ df-fsh .  This is set.mm infrastructure for
+       codes of formulas of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fshlt $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( ( TSh ` A ) e. NN0 /\ (
+        TSh ` B ) e. NN0 ) ) -> ( FSh ` ( A <n B ) ) = ( ( TSh ` A ) <n ( TSh `
+        B ) ) ) $=
+      ( cn0 wcel wa ctsh cfv cltn co cfsh c2 cnpair c1 clt wbr cif wceq oveq12d
+      caddc syl cctag ccfst ccsnd c4 c6 c8 cc0 cfzo cres cdc ccarg simpl fshval
+      fcltnn0 fclttaglt iftrued eqtrd fclttag fcltfst fveq2d eqidd simpr eqtr4d
+      fcltsnd fcltval ) ACDBCDEZAFGZCDBFGZCDEZEZABHIZJGZKVGVHLIZLIZMSIZVGVHHIZV
+      JVLVKUAGZVKUBGZFGZVKUCGZFGZLIZLIZMSIZVOVJVLVQUDNOZWDVQUENOVKVQUFNOVQVRJUG
+      VKUHIUIZGVTWFGLILIMSIVQMUGUJNOVQVKUKGWFGLIMSIVKPPPZPZWDVJVKCDZVLWHQVJVFWI
+      VFVIULZABUNTVKUMTVJWEWDWGVJVFWEWJABUOTUPUQVJWCVNMMSVJVQKWBVMLVJVFVQKQWJAB
+      URTVJVSVGWAVHLVJVRAFVJVFVRAQWJABUSTUTVJVTBFVJVFVTBQWJABVDTUTRRVJMVARUQVJV
+      IVPVOQVFVIVBVGVHVETVC $.
+  $}
+
+  ${
+    $( The shift of a negated order comparison shifts both terms. Equation
+       of the shift of free variables ~ df-fsh .  This is set.mm infrastructure
+       for codes of formulas of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fshnlt $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( ( TSh ` A ) e. NN0 /\ (
+        TSh ` B ) e. NN0 ) ) -> ( FSh ` ( A -.<n B ) ) = ( ( TSh ` A ) -.<n (
+        TSh ` B ) ) ) $=
+      ( cn0 wcel wa ctsh cfv cnltn co cfsh c3 cnpair caddc clt wbr cif wceq syl
+      c1 oveq12d cctag ccfst ccsnd c4 c6 cc0 cfzo cres cdc ccarg simpl fcnltnn0
+      c8 fshval fcnlttaglt iftrued eqtrd fcnlttag fcnltfst fcnltsnd eqidd simpr
+      fveq2d fcnltval eqtr4d ) ACDBCDEZAFGZCDBFGZCDEZEZABHIZJGZKVGVHLIZLIZSMIZV
+      GVHHIZVJVLVKUAGZVKUBGZFGZVKUCGZFGZLIZLIZSMIZVOVJVLVQUDNOZWDVQUENOVKVQUMNO
+      VQVRJUFVKUGIUHZGVTWFGLILISMIVQSUFUINOVQVKUJGWFGLISMIVKPPPZPZWDVJVKCDZVLWH
+      QVJVFWIVFVIUKZABULRVKUNRVJWEWDWGVJVFWEWJABUORUPUQVJWCVNSSMVJVQKWBVMLVJVFV
+      QKQWJABURRVJVSVGWAVHLVJVRAFVJVFVRAQWJABUSRVCVJVTBFVJVFVTBQWJABUTRVCTTVJSV
+      ATUQVJVIVPVOQVFVIVBVGVHVDRVE $.
+  $}
+
+  ${
+    $( The shift leaves the true formula unchanged. Equation of the shift of
+       free variables ~ df-fsh .  This is set.mm infrastructure for codes of
+       formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fshtop $p |- ( FSh ` T.n ) = T.n $=
+      ( ctopn0 cn0 wcel cfsh cfv wceq fctopnn0 cctag c6 clt wbr co cnpair caddc
+      cc0 c1 cif ctsh a1i eqtrd c8 ccfst cfzo cres ccsnd cdc ccarg c4 id fshval
+      syl wn fctoptagnlt iffalsed fctoptaglt iftrued ax-mp ) ABCZADEZAFGURUSAHE
+      ZIJKZAUTUAJKUTAUBEZDOAUCLUDZEAUEEZVCEMLMLPNLUTPOUFJKUTAUGEVCEMLPNLAQQZQZA
+      URUSUTUHJKZUTVBREVDREMLMLPNLZVFQZVFURURUSVIFURUIAUJUKURVGVHVFVGULURUMSUNT
+      URVAAVEVAURUOSUPTUQ $.
+  $}
+
+  ${
+    $( The shift leaves the false formula unchanged. Equation of the shift
+       of free variables ~ df-fsh .  This is set.mm infrastructure for codes of
+       formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fshbot $p |- ( FSh ` F.n ) = F.n $=
+      ( cbotn0 cn0 wcel cfsh cfv wceq fcbotnn0 cctag c6 clt wbr co cnpair caddc
+      cc0 c1 cif ctsh a1i eqtrd c8 ccfst cfzo cres ccsnd cdc ccarg c4 id fshval
+      syl wn fcbottagnlt iffalsed fcbottaglt iftrued ax-mp ) ABCZADEZAFGURUSAHE
+      ZIJKZAUTUAJKUTAUBEZDOAUCLUDZEAUEEZVCEMLMLPNLUTPOUFJKUTAUGEVCEMLPNLAQQZQZA
+      URUSUTUHJKZUTVBREVDREMLMLPNLZVFQZVFURURUSVIFURUIAUJUKURVGVHVFVGULURUMSUNT
+      URVAAVEVAURUOSUPTUQ $.
+  $}
+
+  ${
+    $( The shift of a conjunction shifts both parts. Equation of the shift
+       of free variables ~ df-fsh .  This is set.mm infrastructure for codes of
+       formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fshan $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( ( FSh ` A ) e. NN0 /\ (
+        FSh ` B ) e. NN0 ) ) -> ( FSh ` ( A /\n B ) ) = ( ( FSh ` A ) /\n ( FSh
+        ` B ) ) ) $=
+      ( cn0 wcel wa cfsh cfv co c6 cnpair c1 caddc clt wbr cif wceq syl oveq12d
+      c4 eqtrd cann cctag ccfst cc0 cfzo cres ccsnd c8 ccarg ctsh simpl fcannn0
+      cdc fshval wn 4lt6 4re 6re ltnsymi ax-mp fcantag breq1d mtbird fcantagnlt
+      a1i iffalsed fcantaglt iftrued fcanfst fveq2d fcanlt1 nn0frecsres syl3anc
+      simpld fcansnd simprd fcanlt2 eqidd simpr fcanval eqtr4d ) ACDZBCDZEZAFGZ
+      CDBFGZCDEZEZABUAHZFGZIWEWFJHZJHZKLHZWEWFUAHZWHWJWIUBGZWIUCGZFUDWIUEHUFZGZ
+      WIUGGZWQGZJHZJHZKLHZWMWHWJWOUHMNZXCWOKUDUMMNWOWIUIGWQGJHKLHWIOZOZXCWHWJWO
+      IMNZWIXFOZXFWHWJWOSMNZWOWPUJGWSUJGJHJHKLHZXHOZXHWHWICDZWJXKPWHWDXLWDWGUKZ
+      ABULQZWIUNQWHXIXJXHWHXIISMNZXOUOZWHSIMNXPUPSIUQURUSUTVEWHWOISMWHWDWOIPXMA
+      BVAQZVBVCVFTWHXGWIXFWHWDXGUOXMABVDQVFTWHXDXCXEWHWDXDXMABVGQVHTWHXBWLKKLWH
+      WOIXAWKJXQWHWRWEWTWFJWHWRAWQGZWEWHWPAWQWHWDWPAPXMABVIQVJWHXLWBAWIMNZXRWEP
+      XNWHWBWCXMVNWHWDXSXMABVKQFAWIVLVMTWHWTBWQGZWFWHWSBWQWHWDWSBPXMABVOQVJWHXL
+      WCBWIMNZXTWFPXNWHWBWCXMVPWHWDYAXMABVQQFBWIVLVMTRRWHKVRRTWHWGWNWMPWDWGVSWE
+      WFVTQWA $.
+  $}
+
+  ${
+    $( The shift of a disjunction shifts both parts. Equation of the shift
+       of free variables ~ df-fsh .  This is set.mm infrastructure for codes of
+       formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fshor $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( ( FSh ` A ) e. NN0 /\ (
+        FSh ` B ) e. NN0 ) ) -> ( FSh ` ( A \/n B ) ) = ( ( FSh ` A ) \/n ( FSh
+        ` B ) ) ) $=
+      ( cn0 wcel wa cfsh cfv co c7 cnpair c1 caddc clt wbr cif wceq syl oveq12d
+      c4 eqtrd corn cctag ccfst cc0 cfzo cres ccsnd c8 ccarg ctsh simpl fcornn0
+      cdc c6 fshval wn 4re 7re ltnsymi ax-mp a1i fcortag breq1d mtbird iffalsed
+      4lt7 fcortagnlt iftrued fcorfst fveq2d simpld fcorlt1 nn0frecsres syl3anc
+      fcortaglt fcorsnd simprd fcorlt2 eqidd simpr fcorval eqtr4d ) ACDZBCDZEZA
+      FGZCDBFGZCDEZEZABUAHZFGZIWFWGJHZJHZKLHZWFWGUAHZWIWKWJUBGZWJUCGZFUDWJUEHUF
+      ZGZWJUGGZWRGZJHZJHZKLHZWNWIWKWPUHMNZXDWPKUDUMMNWPWJUIGWRGJHKLHWJOZOZXDWIW
+      KWPUNMNZWJXGOZXGWIWKWPSMNZWPWQUJGWTUJGJHJHKLHZXIOZXIWIWJCDZWKXLPWIWEXMWEW
+      HUKZABULQZWJUOQWIXJXKXIWIXJISMNZXPUPZWISIMNXQVFSIUQURUSUTVAWIWPISMWIWEWPI
+      PXNABVBQZVCVDVETWIXHWJXGWIWEXHUPXNABVGQVETWIXEXDXFWIWEXEXNABVOQVHTWIXCWMK
+      KLWIWPIXBWLJXRWIWSWFXAWGJWIWSAWRGZWFWIWQAWRWIWEWQAPXNABVIQVJWIXMWCAWJMNZX
+      SWFPXOWIWCWDXNVKWIWEXTXNABVLQFAWJVMVNTWIXABWRGZWGWIWTBWRWIWEWTBPXNABVPQVJ
+      WIXMWDBWJMNZYAWGPXOWIWCWDXNVQWIWEYBXNABVRQFBWJVMVNTRRWIKVSRTWIWHWOWNPWEWH
+      VTWFWGWAQWB $.
+  $}
+
+  ${
+    $( The shift of a universal quantification shifts its body. Equation of
+       the shift of free variables ~ df-fsh .  This is set.mm infrastructure
+       for codes of formulas of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fshal $p |- ( ( A e. NN0 /\ ( FSh ` A ) e. NN0 ) -> ( FSh ` ( A.n ` A )
+        ) = ( A.n ` ( FSh ` A ) ) ) $=
+      ( cn0 wcel cfsh cfv c8 cnpair co c1 caddc clt wbr cif c6 c4 wceq iffalsed
+      syl wn eqtrd wa caln cctag ccarg cc0 cfzo cres cdc ccfst ccsnd ctsh simpl
+      fcalnn0 fshval 4re 8re ltnsymi ax-mp a1i fcaltag breq1d mtbird fcaltagnlt
+      4lt8 6lt8 6re fcaltaglt iftrued fcalarg fveq2d fcallt nn0frecsres syl3anc
+      oveq12d eqidd simpr fcalval eqtr4d ) ABCZADEZBCZUAZAUBEZDEZFVTGHZIJHZVTUB
+      EZWBWDWCUCEZWCUDEZDUEWCUFHUGZEZGHZIJHZWFWBWDWHIUEUHKLZWMWCMZWMWBWDWHFKLZW
+      HWCUIEZWJEWCUJEZWJEGHGHIJHZWOMZWOWBWDWHNKLZWCWTMZWTWBWDWHOKLZWHWQUKEWRUKE
+      GHGHIJHZXBMZXBWBWCBCZWDXEPWBVSXFVSWAULZAUMRZWCUNRWBXCXDXBWBXCFOKLZXISZWBO
+      FKLXJVDOFUOUPUQURUSWBWHFOKWBVSWHFPXGAUTRZVAVBQTWBXAWCWTWBXAFNKLZXLSZWBNFK
+      LXMVENFVFUPUQURUSWBWHFNKXKVAVBQTWBWPWSWOWBVSWPSXGAVCRQTWBWNWMWCWBVSWNXGAV
+      GRVHTWBWLWEIIJWBWHFWKVTGXKWBWKAWJEZVTWBWIAWJWBVSWIAPXGAVIRVJWBXFVSAWCKLZX
+      NVTPXHXGWBVSXOXGAVKRDAWCVLVMTVNWBIVOVNTWBWAWGWFPVSWAVPVTVQRVR $.
+  $}
+
+  ${
+    $( The shift of an existential quantification shifts its body. Equation
+       of the shift of free variables ~ df-fsh .  This is set.mm infrastructure
+       for codes of formulas of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fshex $p |- ( ( A e. NN0 /\ ( FSh ` A ) e. NN0 ) -> ( FSh ` ( E.n ` A )
+        ) = ( E.n ` ( FSh ` A ) ) ) $=
+      ( cn0 wcel cfsh cfv c9 cnpair co c1 caddc clt wbr cif c6 c4 wceq iffalsed
+      syl wn eqtrd wa cexn cctag ccarg cc0 cfzo cres cdc ccfst ccsnd ctsh simpl
+      c8 fcexnn0 fshval 4lt9 4re 9re ltnsymi a1i fcextag breq1d mtbird 6lt9 6re
+      ax-mp fcextaglt iftrued fcexarg fveq2d fcexlt nn0frecsres syl3anc oveq12d
+      fcextagnlt eqidd simpr fcexval eqtr4d ) ABCZADEZBCZUAZAUBEZDEZFWAGHZIJHZW
+      AUBEZWCWEWDUCEZWDUDEZDUEWDUFHUGZEZGHZIJHZWGWCWEWIIUEUHKLZWNWDMZWNWCWEWIUM
+      KLZWIWDUIEZWKEWDUJEZWKEGHGHIJHZWPMZWPWCWEWINKLZWDXAMZXAWCWEWIOKLZWIWRUKEW
+      SUKEGHGHIJHZXCMZXCWCWDBCZWEXFPWCVTXGVTWBULZAUNRZWDUORWCXDXEXCWCXDFOKLZXJS
+      ZWCOFKLXKUPOFUQURUSVFUTWCWIFOKWCVTWIFPXHAVARZVBVCQTWCXBWDXAWCXBFNKLZXMSZW
+      CNFKLXNVDNFVEURUSVFUTWCWIFNKXLVBVCQTWCWQWTWPWCVTWQSXHAVORQTWCWOWNWDWCVTWO
+      XHAVGRVHTWCWMWFIIJWCWIFWLWAGXLWCWLAWKEZWAWCWJAWKWCVTWJAPXHAVIRVJWCXGVTAWD
+      KLZXOWAPXIXHWCVTXPXHAVKRDAWDVLVMTVNWCIVPVNTWCWBWHWGPVTWBVQWAVRRVS $.
+  $}
+
+  ${
+    $d g k u x $.
+    $( The function ` FSubst ` of ~ df-fsubst is defined on all codes.  This
+       is set.mm infrastructure for codes of formulas of arithmetic, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fsubstfn $p |- FSubst Fn NN0 $=
+      ( vx vg vk vu cfsubst cvv cn0 cv cctag cfv c4 clt wbr ccfst co cnpair cif
+      c1 caddc cmpo ctsubst ccsnd c6 c8 cc0 cdc ctbsh ccarg df-fsubst nn0frecs1
+      ) EABFFCDGGAHZIJZKLMULUKNJZCHZDHZUAOZJUKUBJZUPJPOPORSOULUCLMUKULUDLMULUNU
+      OUMBHZJOUNUOUQURJOPOPORSOULRUEUFLMULUNRSOUOUGJUKUHJURJOPORSOUKQQQQTTADBCU
+      IUJ $.
+  $}
+
+  ${
+    $d g k u x $.
+    $d g N $.
+    $d k N $.
+    $d u N $.
+    $d x N $.
+    $( The value of the substitution ` FSubst ` at a code ` N ` , unfolded
+       from its definition ~ df-fsubst with ~ nn0frecsval .  This is set.mm
+       infrastructure for codes of formulas of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fsubstval $p |- ( N e. NN0 -> ( FSubst ` N ) = ( k e. NN0 , u e. NN0
+        |-> if ( ( CTag ` N ) < 4 , ( ( ( CTag ` N ) NPair ( ( ( k TSubst u ) `
+        ( CFst ` N ) ) NPair ( ( k TSubst u ) ` ( CSnd ` N ) ) ) ) + 1 ) , if (
+        ( CTag ` N ) < 6 , N , if ( ( CTag ` N ) < 8 , ( ( ( CTag ` N ) NPair (
+        ( k ( ( FSubst |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) u ) NPair ( k ( (
+        FSubst |` ( 0 ..^ N ) ) ` ( CSnd ` N ) ) u ) ) ) + 1 ) , if ( ( CTag `
+        N ) < ; 1 0 , ( ( ( CTag ` N ) NPair ( ( k + 1 ) ( ( FSubst |` ( 0 ..^
+        N ) ) ` ( CArg ` N ) ) ( TBSh ` u ) ) ) + 1 ) , N ) ) ) ) ) ) $=
+      ( cn0 cfv c4 clt wbr cv co cnpair c1 caddc c6 c8 cif fveq2d eqidd breq12d
+      oveq12d vx wcel cctag ccfst ctsubst ccsnd cfsubst cc0 cfzo cres cdc ctbsh
+      vg ccarg cmpo cvv wceq nn0ex mpoex df-fsubst simpl simpr fveq12d oveq123d
+      wa ifbieq12d mpoeq3dv nn0frecsval mpan2 ) CDUBBADDCUCEZFGHZVJCUDEZBIZAIZU
+      EJZEZCUFEZVOEZKJZKJZLMJZVJNGHZCVJOGHZVJVMVNVLUGUHCUIJUJZEZJZVMVNVQWDEZJZK
+      JZKJZLMJZVJLUHUKZGHZVJVMLMJZVNULEZCUNEZWDEZJZKJZLMJZCPZPZPZPZUOZUPUBCUGEX
+      EUQBADDXDURURUSUABADDUAIZUCEZFGHZXGXFUDEZVOEZXFUFEZVOEZKJZKJZLMJZXGNGHZXF
+      XGOGHZXGVMVNXIUMIZEZJZVMVNXKXREZJZKJZKJZLMJZXGWLGHZXGWNWOXFUNEZXREZJZKJZL
+      MJZXFPZPZPZPZUOXEUMUGCUPUAAUMBUTXFCUQZXRWDUQZVEZBADDYOXDYRXHVKXOYNWAXCYRX
+      GVJFFGYRXFCUCYPYQVAZQZYRFRSYRXNVTLLMYRXGVJXMVSKYTYRXJVPXLVRKYRXIVLVOYRXFC
+      UDYSQZQYRXKVQVOYRXFCUFYSQZQTTYRLRZTYRXPWBXFYMCXBYRXGVJNNGYTYRNRSYSYRXQWCY
+      EYLWKXAYRXGVJOOGYTYRORSYRYDWJLLMYRXGVJYCWIKYTYRXTWFYBWHKYRVMVMVNVNXSWEYRX
+      IVLXRWDYPYQVBZUUAVCYRVMRZYRVNRZVDYRVMVMVNVNYAWGYRXKVQXRWDUUDUUBVCUUEUUFVD
+      TTUUCTYRYFWMYKXFWTCYRXGVJWLWLGYTYRWLRSYRYJWSLLMYRXGVJYIWRKYTYRWNWNWOWOYHW
+      QYRYGWPXRWDUUDYRXFCUNYSQVCYRWNRYRWORVDTUUCTYSVFVFVFVFVGVHVI $.
+  $}
+
+  ${
+    $d k u $.
+    $d k K $.
+    $d k N $.
+    $d k U $.
+    $d u K $.
+    $d u N $.
+    $d u U $.
+    $( The value of ~ df-fsubst at a code ` N ` , an index ` K ` and a term
+       ` U ` .  Lemma for the equations of substitution at each formula
+       constructor.  This is set.mm infrastructure for codes of formulas of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fsubstlemval $p |- ( ( N e. NN0 /\ K e. NN0 /\ U e. NN0 ) -> ( K (
+        FSubst ` N ) U ) = if ( ( CTag ` N ) < 4 , ( ( ( CTag ` N ) NPair ( ( (
+        K TSubst U ) ` ( CFst ` N ) ) NPair ( ( K TSubst U ) ` ( CSnd ` N ) ) )
+        ) + 1 ) , if ( ( CTag ` N ) < 6 , N , if ( ( CTag ` N ) < 8 , ( ( (
+        CTag ` N ) NPair ( ( K ( ( FSubst |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) U )
+        NPair ( K ( ( FSubst |` ( 0 ..^ N ) ) ` ( CSnd ` N ) ) U ) ) ) + 1 ) ,
+        if ( ( CTag ` N ) < ; 1 0 , ( ( ( CTag ` N ) NPair ( ( K + 1 ) ( (
+        FSubst |` ( 0 ..^ N ) ) ` ( CArg ` N ) ) ( TBSh ` U ) ) ) + 1 ) , N ) )
+        ) ) ) $=
+      ( vk vu cn0 cfv clt wbr co cnpair caddc cif biidd eqidd oveq12d ifbieq12d
+      c1 cvv ifexd wcel w3a cctag c4 ccfst cv ctsubst ccsnd c6 cfsubst cc0 cfzo
+      c8 cres cdc ctbsh ccarg cmpo simp1 fsubstval syl wa simprl simprr fveq12d
+      wceq fveq2d simp2 simp3 ovexd elexd ovmpod ) CFUAZBFUAZAFUAZUBZDEBAFFCUCG
+      ZUDHIZVQCUEGZDUFZEUFZUGJZGZCUHGZWBGZKJZKJZRLJZVQUIHIZCVQUMHIZVQVTWAVSUJUK
+      CULJUNZGZJZVTWAWDWKGZJZKJZKJZRLJZVQRUKUOHIZVQVTRLJZWAUPGZCUQGWKGZJZKJZRLJ
+      ZCMZMZMZMZVRVQVSBAUGJZGZWDXJGZKJZKJZRLJZWICWJVQBAWLJZBAWNJZKJZKJZRLJZWSVQ
+      BRLJZAUPGZXBJZKJZRLJZCMZMZMZMCUJGZSVPVMYIDEFFXIURVFVMVNVOUSZEDCUTVAVPVTBV
+      FZWAAVFZVBVBZVRVRWHXHXOYHYMVRNYMWGXNRRLYMVQVQWFXMKYMVQOZYMWCXKWEXLKYMVSVS
+      WBXJYMVTBWAAUGVPYKYLVCZVPYKYLVDZPZYMVSOVEYMWDWDWBXJYQYMWDOVEPPYMROZPYMWIW
+      ICXGCYGYMWINYMCOZYMWJWJWRXFXTYFYMWJNYMWQXSRRLYMVQVQWPXRKYNYMWMXPWOXQKYMVT
+      BWAAWLYOYPPYMVTBWAAWNYOYPPPPYRPYMWSWSXECYECYMWSNYMXDYDRRLYMVQVQXCYCKYNYMW
+      TYAXAYBXBYMVTBRRLYOYRPYMWAAUPYPVGPPYRPYSQQQQVMVNVOVHVMVNVOVIVPVRXOYHSSVPX
+      NRLVJVPWICYGSSVPCFYJVKZVPWJXTYFSSVPXSRLVJVPWSYECSSVPYDRLVJYTTTTTVL $.
+  $}
+
+  ${
+    $( Substitution in an equation substitutes in both terms with ~
+       df-tsubst . Equation of the substitution ~ df-fsubst .  This is set.mm
+       infrastructure for codes of formulas of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fsubsteq $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ ( A e. NN0 /\ B e. NN0 )
+        /\ ( ( ( K TSubst U ) ` A ) e. NN0 /\ ( ( K TSubst U ) ` B ) e. NN0 ) )
+        -> ( K ( FSubst ` ( A =n B ) ) U ) = ( ( ( K TSubst U ) ` A ) =n ( ( K
+        TSubst U ) ` B ) ) ) $=
+      ( cn0 wcel wa co cfv ceqn cc0 cnpair caddc clt wbr cif wceq syl oveq12d
+      c1 ctsubst cfsubst cctag ccfst ccsnd c4 c6 c8 cfzo cres ctbsh ccarg simp2
+      w3a fceqnn0 simp1l fsubstlemval syl3anc fceqtaglt iftrued fceqtag fceqfst
+      cdc simp1r eqtrd fveq2d fceqsnd eqidd simp3 fceqval eqtr4d ) DEFZCEFZGZAE
+      FBEFGZADCUAHZIZEFBVPIZEFGZUNZDCABJHZUBIHZKVQVRLHZLHZTMHZVQVRJHZVTWBWAUCIZ
+      WAUDIZVPIZWAUEIZVPIZLHZLHZTMHZWEVTWBWGUFNOZWNWGUGNOWAWGUHNOWGDCWHUBKWAUIH
+      UJZIHDCWJWPIHLHLHTMHWGTKVCNOWGDTMHCUKIWAULIWPIHLHTMHWAPPPZPZWNVTWAEFZVLVM
+      WBWRQVTVOWSVNVOVSUMZABUORVLVMVOVSUPVLVMVOVSVDCDWAUQURVTWOWNWQVTVOWOWTABUS
+      RUTVEVTWMWDTTMVTWGKWLWCLVTVOWGKQWTABVARVTWIVQWKVRLVTWHAVPVTVOWHAQWTABVBRV
+      FVTWJBVPVTVOWJBQWTABVGRVFSSVTTVHSVEVTVSWFWEQVNVOVSVIVQVRVJRVK $.
+  $}
+
+  ${
+    $( Substitution in a negated equation substitutes in both terms.
+       Equation of the substitution ~ df-fsubst .  This is set.mm
+       infrastructure for codes of formulas of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fsubstne $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ ( A e. NN0 /\ B e. NN0 )
+        /\ ( ( ( K TSubst U ) ` A ) e. NN0 /\ ( ( K TSubst U ) ` B ) e. NN0 ) )
+        -> ( K ( FSubst ` ( A =/=n B ) ) U ) = ( ( ( K TSubst U ) ` A ) =/=n (
+        ( K TSubst U ) ` B ) ) ) $=
+      ( cn0 wcel wa co cfv cnen cfsubst c1 cnpair caddc clt wbr cif syl oveq12d
+      wceq ctsubst w3a cctag ccfst ccsnd c4 c6 c8 cc0 cfzo cres cdc ctbsh ccarg
+      simp2 fcnenn0 simp1l fsubstlemval syl3anc fcnetaglt iftrued eqtrd fcnetag
+      simp1r fcnefst fveq2d fcnesnd eqidd simp3 fcneval eqtr4d ) DEFZCEFZGZAEFB
+      EFGZADCUAHZIZEFBVPIZEFGZUBZDCABJHZKIHZLVQVRMHZMHZLNHZVQVRJHZVTWBWAUCIZWAU
+      DIZVPIZWAUEIZVPIZMHZMHZLNHZWEVTWBWGUFOPZWNWGUGOPWAWGUHOPWGDCWHKUIWAUJHUKZ
+      IHDCWJWPIHMHMHLNHWGLUIULOPWGDLNHCUMIWAUNIWPIHMHLNHWAQQQZQZWNVTWAEFZVLVMWB
+      WRTVTVOWSVNVOVSUOZABUPRVLVMVOVSUQVLVMVOVSVDCDWAURUSVTWOWNWQVTVOWOWTABUTRV
+      AVBVTWMWDLLNVTWGLWLWCMVTVOWGLTWTABVCRVTWIVQWKVRMVTWHAVPVTVOWHATWTABVERVFV
+      TWJBVPVTVOWJBTWTABVGRVFSSVTLVHSVBVTVSWFWETVNVOVSVIVQVRVJRVK $.
+  $}
+
+  ${
+    $( Substitution in an order comparison substitutes in both terms.
+       Equation of the substitution ~ df-fsubst .  This is set.mm
+       infrastructure for codes of formulas of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fsubstlt $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ ( A e. NN0 /\ B e. NN0 )
+        /\ ( ( ( K TSubst U ) ` A ) e. NN0 /\ ( ( K TSubst U ) ` B ) e. NN0 ) )
+        -> ( K ( FSubst ` ( A <n B ) ) U ) = ( ( ( K TSubst U ) ` A ) <n ( ( K
+        TSubst U ) ` B ) ) ) $=
+      ( cn0 wcel wa co cfv cltn c2 cnpair c1 caddc clt wbr cif wceq syl oveq12d
+      ctsubst w3a cfsubst cctag ccfst ccsnd c4 c6 cc0 cfzo cres cdc ctbsh ccarg
+      c8 simp2 fcltnn0 simp1l simp1r fsubstlemval syl3anc iftrued eqtrd fclttag
+      fclttaglt fcltfst fveq2d fcltsnd eqidd simp3 fcltval eqtr4d ) DEFZCEFZGZA
+      EFBEFGZADCUAHZIZEFBVQIZEFGZUBZDCABJHZUCIHZKVRVSLHZLHZMNHZVRVSJHZWAWCWBUDI
+      ZWBUEIZVQIZWBUFIZVQIZLHZLHZMNHZWFWAWCWHUGOPZWOWHUHOPWBWHUOOPWHDCWIUCUIWBU
+      JHUKZIHDCWKWQIHLHLHMNHWHMUIULOPWHDMNHCUMIWBUNIWQIHLHMNHWBQQQZQZWOWAWBEFZV
+      MVNWCWSRWAVPWTVOVPVTUPZABUQSVMVNVPVTURVMVNVPVTUSCDWBUTVAWAWPWOWRWAVPWPXAA
+      BVESVBVCWAWNWEMMNWAWHKWMWDLWAVPWHKRXAABVDSWAWJVRWLVSLWAWIAVQWAVPWIARXAABV
+      FSVGWAWKBVQWAVPWKBRXAABVHSVGTTWAMVITVCWAVTWGWFRVOVPVTVJVRVSVKSVL $.
+  $}
+
+  ${
+    $( Substitution in a negated order comparison substitutes in both terms.
+       Equation of the substitution ~ df-fsubst .  This is set.mm
+       infrastructure for codes of formulas of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fsubstnlt $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ ( A e. NN0 /\ B e. NN0
+        ) /\ ( ( ( K TSubst U ) ` A ) e. NN0 /\ ( ( K TSubst U ) ` B ) e. NN0 )
+        ) -> ( K ( FSubst ` ( A -.<n B ) ) U ) = ( ( ( K TSubst U ) ` A ) -.<n
+        ( ( K TSubst U ) ` B ) ) ) $=
+      ( cn0 wcel wa co cfv cnltn c3 cnpair caddc clt wbr cif wceq syl oveq12d
+      c1 ctsubst w3a cfsubst cctag ccfst ccsnd c4 c6 c8 cc0 cfzo cres cdc ctbsh
+      ccarg simp2 fcnltnn0 simp1l fsubstlemval syl3anc fcnlttaglt iftrued eqtrd
+      simp1r fcnlttag fcnltfst fveq2d fcnltsnd eqidd simp3 fcnltval eqtr4d ) DE
+      FZCEFZGZAEFBEFGZADCUAHZIZEFBVQIZEFGZUBZDCABJHZUCIHZKVRVSLHZLHZTMHZVRVSJHZ
+      WAWCWBUDIZWBUEIZVQIZWBUFIZVQIZLHZLHZTMHZWFWAWCWHUGNOZWOWHUHNOWBWHUINOWHDC
+      WIUCUJWBUKHULZIHDCWKWQIHLHLHTMHWHTUJUMNOWHDTMHCUNIWBUOIWQIHLHTMHWBPPPZPZW
+      OWAWBEFZVMVNWCWSQWAVPWTVOVPVTUPZABUQRVMVNVPVTURVMVNVPVTVDCDWBUSUTWAWPWOWR
+      WAVPWPXAABVARVBVCWAWNWETTMWAWHKWMWDLWAVPWHKQXAABVERWAWJVRWLVSLWAWIAVQWAVP
+      WIAQXAABVFRVGWAWKBVQWAVPWKBQXAABVHRVGSSWATVISVCWAVTWGWFQVOVPVTVJVRVSVKRVL
+      $.
+  $}
+
+  ${
+    $( Substitution leaves the true formula unchanged. Equation of the
+       substitution ~ df-fsubst .  This is set.mm infrastructure for codes of
+       formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsubsttop $p |- ( ( K e. NN0 /\ U e. NN0 ) -> ( K ( FSubst ` T.n ) U )
+        = T.n ) $=
+      ( cn0 wcel wa ctopn0 cfsubst cfv co cctag c6 clt wbr cc0 cnpair caddc cif
+      c1 a1i eqtrd c8 ccfst cfzo cres ccsnd cdc ctbsh ccarg c4 ctsubst fctopnn0
+      wceq simpl simpr fsubstlemval syl3anc wn fctoptagnlt iffalsed fctoptaglt
+      iftrued ) BCDZACDZEZBAFGHIZFJHZKLMZFVFUALMVFBAFUBHZGNFUCIUDZHIBAFUEHZVIHI
+      OIOIRPIVFRNUFLMVFBRPIAUGHFUHHVIHIOIRPIFQQZQZFVDVEVFUILMZVFVHBAUJIZHVJVNHO
+      IOIRPIZVLQZVLVDFCDZVBVCVEVPULVQVDUKSVBVCUMVBVCUNABFUOUPVDVMVOVLVMUQVDURSU
+      STVDVGFVKVGVDUTSVAT $.
+  $}
+
+  ${
+    $( Substitution leaves the false formula unchanged. Equation of the
+       substitution ~ df-fsubst .  This is set.mm infrastructure for codes of
+       formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsubstbot $p |- ( ( K e. NN0 /\ U e. NN0 ) -> ( K ( FSubst ` F.n ) U )
+        = F.n ) $=
+      ( cn0 wcel wa cbotn0 cfsubst cfv co cctag c6 clt wbr cc0 cnpair caddc cif
+      c1 a1i eqtrd c8 ccfst cfzo cres ccsnd cdc ctbsh ccarg c4 ctsubst fcbotnn0
+      wceq simpl simpr fsubstlemval syl3anc wn fcbottagnlt iffalsed fcbottaglt
+      iftrued ) BCDZACDZEZBAFGHIZFJHZKLMZFVFUALMVFBAFUBHZGNFUCIUDZHIBAFUEHZVIHI
+      OIOIRPIVFRNUFLMVFBRPIAUGHFUHHVIHIOIRPIFQQZQZFVDVEVFUILMZVFVHBAUJIZHVJVNHO
+      IOIRPIZVLQZVLVDFCDZVBVCVEVPULVQVDUKSVBVCUMVBVCUNABFUOUPVDVMVOVLVMUQVDURSU
+      STVDVGFVKVGVDUTSVAT $.
+  $}
+
+  ${
+    $( Substitution in a conjunction substitutes in both parts. Equation of
+       the substitution ~ df-fsubst .  This is set.mm infrastructure for codes
+       of formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsubstan $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ ( A e. NN0 /\ B e. NN0 )
+        /\ ( ( K ( FSubst ` A ) U ) e. NN0 /\ ( K ( FSubst ` B ) U ) e. NN0 ) )
+        -> ( K ( FSubst ` ( A /\n B ) ) U ) = ( ( K ( FSubst ` A ) U ) /\n ( K
+        ( FSubst ` B ) U ) ) ) $=
+      ( cn0 wcel cfsubst cfv co c6 cnpair c1 caddc clt wbr cif wceq syl eqtrd
+      c4 wa w3a cann cctag ccfst cc0 cfzo cres ccsnd c8 cdc ctbsh ccarg ctsubst
+      simp2 fcannn0 simp1l simp1r fsubstlemval syl3anc wn 4re 6re ltnsymi ax-mp
+      4lt6 a1i fcantag breq1d mtbird iffalsed fcantagnlt iftrued fcanfst fveq2d
+      fcantaglt simpld fcanlt1 nn0frecsres eqidd fcansnd simprd fcanlt2 oveq12d
+      oveq123d simp3 fcanval eqtr4d ) DEFZCEFZUAZAEFZBEFZUAZDCAGHZIZEFDCBGHZIZE
+      FUAZUBZDCABUCIZGHIZJWPWRKIZKIZLMIZWPWRUCIZWTXBXAUDHZDCXAUEHZGUFXAUGIUHZHZ
+      IZDCXAUIHZXIHZIZKIZKIZLMIZXEWTXBXGUJNOZXQXGLUFUKNOXGDLMICULHXAUMHXIHIKILM
+      IXAPZPZXQWTXBXGJNOZXAXTPZXTWTXBXGTNOZXGXHDCUNIZHXLYDHKIKILMIZYBPZYBWTXAEF
+      ZWIWJXBYFQWTWNYGWKWNWSUOZABUPRZWIWJWNWSUQWIWJWNWSURCDXAUSUTWTYCYEYBWTYCJT
+      NOZYJVAZWTTJNOYKVFTJVBVCVDVEVGWTXGJTNWTWNXGJQYHABVHRZVIVJVKSWTYAXAXTWTWNY
+      AVAYHABVLRVKSWTXRXQXSWTWNXRYHABVPRVMSWTXPXDLLMWTXGJXOXCKYLWTXKWPXNWRKWTDD
+      CCXJWOWTXJAXIHZWOWTXHAXIWTWNXHAQYHABVNRVOWTYGWLAXANOZYMWOQYIWTWLWMYHVQWTW
+      NYNYHABVRRGAXAVSUTSWTDVTZWTCVTZWEWTDDCCXMWQWTXMBXIHZWQWTXLBXIWTWNXLBQYHAB
+      WARVOWTYGWMBXANOZYQWQQYIWTWLWMYHWBWTWNYRYHABWCRGBXAVSUTSYOYPWEWDWDWTLVTWD
+      SWTWSXFXEQWKWNWSWFWPWRWGRWH $.
+  $}
+
+  ${
+    $( Substitution in a disjunction substitutes in both parts. Equation of
+       the substitution ~ df-fsubst .  This is set.mm infrastructure for codes
+       of formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsubstor $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ ( A e. NN0 /\ B e. NN0 )
+        /\ ( ( K ( FSubst ` A ) U ) e. NN0 /\ ( K ( FSubst ` B ) U ) e. NN0 ) )
+        -> ( K ( FSubst ` ( A \/n B ) ) U ) = ( ( K ( FSubst ` A ) U ) \/n ( K
+        ( FSubst ` B ) U ) ) ) $=
+      ( cn0 wcel cfsubst cfv co c7 cnpair c1 caddc clt wbr cif wceq syl eqtrd
+      c4 wa w3a corn cctag ccfst cc0 cfzo cres ccsnd c8 cdc ctbsh ccarg ctsubst
+      c6 simp2 fcornn0 simp1l simp1r fsubstlemval syl3anc wn 4lt7 4re 7re ax-mp
+      ltnsymi fcortag breq1d mtbird fcortagnlt fcortaglt iftrued fcorfst fveq2d
+      iffalsed simpld fcorlt1 nn0frecsres eqidd oveq123d fcorsnd simprd fcorlt2
+      a1i oveq12d simp3 fcorval eqtr4d ) DEFZCEFZUAZAEFZBEFZUAZDCAGHZIZEFDCBGHZ
+      IZEFUAZUBZDCABUCIZGHIZJWQWSKIZKIZLMIZWQWSUCIZXAXCXBUDHZDCXBUEHZGUFXBUGIUH
+      ZHZIZDCXBUIHZXJHZIZKIZKIZLMIZXFXAXCXHUJNOZXRXHLUFUKNOXHDLMICULHXBUMHXJHIK
+      ILMIXBPZPZXRXAXCXHUONOZXBYAPZYAXAXCXHTNOZXHXIDCUNIZHXMYEHKIKILMIZYCPZYCXA
+      XBEFZWJWKXCYGQXAWOYHWLWOWTUPZABUQRZWJWKWOWTURWJWKWOWTUSCDXBUTVAXAYDYFYCXA
+      YDJTNOZYKVBZXATJNOYLVCTJVDVEVGVFWEXAXHJTNXAWOXHJQYIABVHRZVIVJVPSXAYBXBYAX
+      AWOYBVBYIABVKRVPSXAXSXRXTXAWOXSYIABVLRVMSXAXQXELLMXAXHJXPXDKYMXAXLWQXOWSK
+      XADDCCXKWPXAXKAXJHZWPXAXIAXJXAWOXIAQYIABVNRVOXAYHWMAXBNOZYNWPQYJXAWMWNYIV
+      QXAWOYOYIABVRRGAXBVSVASXADVTZXACVTZWAXADDCCXNWRXAXNBXJHZWRXAXMBXJXAWOXMBQ
+      YIABWBRVOXAYHWNBXBNOZYRWRQYJXAWMWNYIWCXAWOYSYIABWDRGBXBVSVASYPYQWAWFWFXAL
+      VTWFSXAWTXGXFQWLWOWTWGWQWSWHRWI $.
+  $}
+
+  ${
+    $( Substitution in a universal quantification substitutes in the body
+       for the next index the term shifted with ~ df-tbsh . Equation of the
+       substitution ~ df-fsubst .  This is set.mm infrastructure for codes of
+       formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsubstal $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ A e. NN0 /\ ( ( K + 1 )
+        ( FSubst ` A ) ( TBSh ` U ) ) e. NN0 ) -> ( K ( FSubst ` ( A.n ` A ) )
+        U ) = ( A.n ` ( ( K + 1 ) ( FSubst ` A ) ( TBSh ` U ) ) ) ) $=
+      ( cn0 wcel c1 caddc co cfv cfsubst c8 cnpair clt wbr cif c6 c4 wceq eqtrd
+      syl wa ctbsh w3a caln cctag ccarg cc0 cfzo cres ccfst ccsnd ctsubst simp2
+      cdc fcalnn0 simp1l simp1r fsubstlemval syl3anc 4lt8 4re 8re ltnsymi ax-mp
+      wn a1i fcaltag breq1d mtbird iffalsed 6lt8 6re fcaltagnlt iftrued fcalarg
+      fcaltaglt fveq2d fcallt nn0frecsres eqidd oveq123d oveq12d fcalval eqtr4d
+      simp3 ) CDEZBDEZUAZADEZCFGHZBUBIZAJIZHZDEZUCZCBAUDIZJIHZKWMLHZFGHZWMUDIZW
+      OWQWPUEIZWJWKWPUFIZJUGWPUHHUIZIZHZLHZFGHZWSWOWQXAFUGUNMNZXGWPOZXGWOWQXAKM
+      NZXACBWPUJIZXCIHCBWPUKIZXCIHLHLHFGHZXIOZXIWOWQXAPMNZWPXNOZXNWOWQXAQMNZXAX
+      KCBULHZIXLXRILHLHFGHZXPOZXPWOWPDEZWFWGWQXTRWOWIYAWHWIWNUMZAUOTZWFWGWIWNUP
+      WFWGWIWNUQBCWPURUSWOXQXSXPWOXQKQMNZYDVEZWOQKMNYEUTQKVAVBVCVDVFWOXAKQMWOWI
+      XAKRYBAVGTZVHVIVJSWOXOWPXNWOXOKPMNZYGVEZWOPKMNYHVKPKVLVBVCVDVFWOXAKPMYFVH
+      VIVJSWOXJXMXIWOWIXJVEYBAVMTVJSWOXHXGWPWOWIXHYBAVPTVNSWOXFWRFFGWOXAKXEWMLY
+      FWOWJWJWKWKXDWLWOXDAXCIZWLWOXBAXCWOWIXBARYBAVOTVQWOYAWIAWPMNZYIWLRYCYBWOW
+      IYJYBAVRTJAWPVSUSSWOWJVTWOWKVTWAWBWOFVTWBSWOWNWTWSRWHWIWNWEWMWCTWD $.
+  $}
+
+  ${
+    $( Substitution in an existential quantification substitutes in the body
+       for the next index the term shifted with ~ df-tbsh . Equation of the
+       substitution ~ df-fsubst .  This is set.mm infrastructure for codes of
+       formulas of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fsubstex $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ A e. NN0 /\ ( ( K + 1 )
+        ( FSubst ` A ) ( TBSh ` U ) ) e. NN0 ) -> ( K ( FSubst ` ( E.n ` A ) )
+        U ) = ( E.n ` ( ( K + 1 ) ( FSubst ` A ) ( TBSh ` U ) ) ) ) $=
+      ( cn0 wcel c1 caddc co cfv cfsubst c9 cnpair clt wbr cif c6 c4 wceq eqtrd
+      syl wa ctbsh w3a cexn cctag ccarg cc0 cfzo cres ccfst ccsnd ctsubst simp2
+      cdc c8 fcexnn0 simp1l simp1r fsubstlemval syl3anc wn 4lt9 4re 9re ltnsymi
+      ax-mp a1i fcextag breq1d mtbird iffalsed 6re fcextagnlt fcextaglt iftrued
+      6lt9 fcexarg fveq2d fcexlt nn0frecsres eqidd oveq12d simp3 fcexval eqtr4d
+      oveq123d ) CDEZBDEZUAZADEZCFGHZBUBIZAJIZHZDEZUCZCBAUDIZJIHZKWNLHZFGHZWNUD
+      IZWPWRWQUEIZWKWLWQUFIZJUGWQUHHUIZIZHZLHZFGHZWTWPWRXBFUGUNMNZXHWQOZXHWPWRX
+      BUOMNZXBCBWQUJIZXDIHCBWQUKIZXDIHLHLHFGHZXJOZXJWPWRXBPMNZWQXOOZXOWPWRXBQMN
+      ZXBXLCBULHZIXMXSILHLHFGHZXQOZXQWPWQDEZWGWHWRYARWPWJYBWIWJWOUMZAUPTZWGWHWJ
+      WOUQWGWHWJWOURBCWQUSUTWPXRXTXQWPXRKQMNZYEVAZWPQKMNYFVBQKVCVDVEVFVGWPXBKQM
+      WPWJXBKRYCAVHTZVIVJVKSWPXPWQXOWPXPKPMNZYHVAZWPPKMNYIVPPKVLVDVEVFVGWPXBKPM
+      YGVIVJVKSWPXKXNXJWPWJXKVAYCAVMTVKSWPXIXHWQWPWJXIYCAVNTVOSWPXGWSFFGWPXBKXF
+      WNLYGWPWKWKWLWLXEWMWPXEAXDIZWMWPXCAXDWPWJXCARYCAVQTVRWPYBWJAWQMNZYJWMRYDY
+      CWPWJYKYCAVSTJAWQVTUTSWPWKWAWPWLWAWFWBWPFWAWBSWPWOXAWTRWIWJWOWCWNWDTWE $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

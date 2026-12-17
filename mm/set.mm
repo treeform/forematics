@@ -181721,6 +181721,237 @@ $)
   $}
 
   ${
+    $d s R $.
+    $d s S $.
+    $d s V $.
+    $( The reflexive-transitive closure of a relation is included in every
+       relation which contains it, contains the identity on its field and is
+       transitive: it is the least such relation.  The class ` S ` need not be
+       a set.  Compare ~ rtrclreclem4 .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclsscl $p |- ( ( ( R e. V /\ Rel R ) /\ ( R C_ S /\ ( _I |` ( dom R
+        u. ran R ) ) C_ S /\ ( S o. S ) C_ S ) ) -> ( t* ` R ) C_ S ) $=
+      ( vs wa wss cid cres ccom w3a cfv crtrcl cuni syl ssind a1i coss12d sstrd
+      wceq sseq2 wcel wrel cdm crn cun crtcl simplr dfrtrcl2 cin simpr2 reseq2d
+      relfld simpll rtrclreclem2 eqsstrrd rtrclreclem1 inss1 inss2 rtrclreclem3
+      simpr1 simpr3 3jca cv wi wal rtrclreclem4 fvex inex2 id coeq12d 3anbi123d
+      sseq12d imbi12d spcv mpd eqsstrd ) ACUAZAUBZEZABFZGAUCAUDUEZHZBFZBBIZBFZJ
+      ZEZAUFKALKZBWGAVQVRWFUGZUHWGWHBWHUIZBWGWBWJFZAWJFZWJWJIZWJFZJZWHWJFZWGWKW
+      LWNWGWBBWHVSVTWCWEUJWGWBGAMMZHWHWGWQWAGWGVRWQWASWIAULNUKWGACWIVQVRWFUMZUN
+      UOOWGABWHVSVTWCWEUTWGACWRUPOWGWMBWHWGWMWDBWGWJBWJBWJBFWGBWHUQPZWSQVSVTWCW
+      EVARWGWMWHWHIWHWGWJWHWJWHWJWHFWGBWHURPZWTQWGAWIUSROVBWGWBDVCZFZAXAFZXAXAI
+      ZXAFZJZWHXAFZVDZDVEWOWPVDZWGADWIVFXHXIDWJWHBALVGVHXAWJSZXFWOXGWPXJXBWKXCW
+      LXEWNXAWJWBTXAWJATXJXDWMXAWJXJXAWJXAWJXJVIZXKVJXKVLVKXAWJWHTVMVNNVOWSRVP
+      $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x R $.
+    $d x V $.
+    $( Both ends of a path in the reflexive-transitive closure are related
+       to themselves, even if they are outside the field of the relation.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclbrrefl $p |- ( ( ( R e. V /\ Rel R ) /\ A ( t* ` R ) B ) -> ( A (
+        t* ` R ) A /\ B ( t* ` R ) B ) ) $=
+      ( vx wcel wrel wa crtcl wbr wex simpr adantr syl2anc ex exlimdv rtrclrefl
+      imp syl mpjaodan cfv wceq cv breqtrrd cdm crn simpl simprd simprl releldm
+      cun elun1 rtrclcasel eqbrtrrd simprr relelrn elun2 rtrclcaser jca ) CDFZC
+      GZHZABCIUAZJZHZAAVCJZBBVCJZVEABUBZVFAEUCZCJZVIBVCJZHZEKZVEVHHZABAVCVEVDVH
+      VBVDLMZVEVHLZUDVEVMHZVBACUEZCUFZUKZFZVFVEVBVMVBVDUGZMVQAVRFZWAVEVMWCVEVLW
+      CEVEVLWCVEVLHVAVJWCVEVAVLVEUTVAWBUHZMVEVJVKUIAVICUJNOPRAVRVSULSACDQNEABCD
+      UMTVEVHVGAVIVCJZVIBCJZHZEKZVNABBVCVPVOUNVEWHHZVBBVTFZVGVEVBWHWBMWIBVSFZWJ
+      VEWHWKVEWGWKEVEWGWKVEWGHVAWFWKVEVAWGWDMVEWEWFUOVIBCUPNOPRBVSVRUQSBCDQNEAB
+      CDURTUS $.
+  $}
+
+  ${
+    $d x y $.
+    $d x y R $.
+    $d x y V $.
+    $( The reflexive-transitive closure of a relation contains the identity
+       on its own field.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclresi $p |- ( ( R e. V /\ Rel R ) -> ( _I |` ( dom ( t* ` R ) u.
+        ran ( t* ` R ) ) ) C_ ( t* ` R ) ) $=
+      ( vx vy wcel wrel wa cv crtcl cfv wbr cdm crn cun wral wex rtrclbrrefl ex
+      exlimdv biimtrid cid cres wss wo elun vex eldm simpld elrn jaod ralrimiva
+      simprd imp idref sylibr ) ABEAFGZCHZUQAIJZKZCURLZURMZNZOUAVBUBURUCUPUSCVB
+      UPUQVBEZUSVCUQUTEZUQVAEZUDUPUSUQUTVAUEUPVDUSVEVDUQDHZURKZDPUPUSDUQURCUFZU
+      GUPVGUSDUPVGUSUPVGGUSVFVFURKZUQVFABQUHRSTVEVFUQURKZDPUPUSDUQURVHUIUPVJUSD
+      UPVJUSUPVJGVIUSVFUQABQULRSTUJTUMUKCVBURUNUO $.
+  $}
+
+  ${
+    $( The reflexive-transitive closure is idempotent.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rtrclidm $p |- ( ( R e. V /\ Rel R ) -> ( t* ` ( t* ` R ) ) = ( t* ` R
+        ) ) $=
+      ( wcel wrel wa crtcl cfv cvv wss cid cdm crn cun cres ccom w3a jca crtrcl
+      fvex dfrtrcl2 a1i relrtrclfv ssidd rtrclresi rtrclreclem3 coeq12d sseq12d
+      simpr mpbird 3jca rtrclsscl syl rtrclreclem1 sseqtrrd eqssd ) ABCZADZEZAF
+      GZFGZUSURUSHCZUSDZEZUSUSIZJUSKUSLMNUSIZUSUSOZUSIZPZEUTUSIURVCVHURVAVBVAUR
+      AFSUAZABUBZQURVDVEVGURUSUCABUDURVGARGZVKOZVKIURAUPUQUHZUEURVFVLUSVKURUSVK
+      USVKURAVMTZVNUFVNUGUIUJQUSUSHUKULURUSUSRGUTURUSHVIUMURUSVJTUNUO $.
+  $}
+
+  ${
+    $( A relation between a relation and its reflexive-transitive closure
+       has the same reflexive-transitive closure.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rtrclsub $p |- ( ( ( R e. V /\ Rel R ) /\ ( S e. W /\ Rel S ) /\ ( R C_
+        S /\ S C_ ( t* ` R ) ) ) -> ( t* ` S ) = ( t* ` R ) ) $=
+      ( wcel wrel wa wss crtcl cfv w3a cid cdm crn cun cres ccom dmss syl sstrd
+      simp2 simp3r unss12 syl2anc ssres2 simp1 rtrclresi crtrcl simp1r dfrtrcl2
+      rnss rtrclreclem3 coeq12d sseq12d mpbird 3jca jca rtrclsscl simp3l simp2l
+      rtrclreclem1 simp2r sseqtrrd cuni wceq relfld rtrclreclem2 eqsstrrd eqssd
+      reseq2d ) ACEZAFZGZBDEZBFZGZABHZBAIJZHZGZKZBIJZVRWAVPVSLBMZBNZOZPZVRHZVRV
+      RQZVRHZKZGWBVRHWAVPWJVMVPVTUAWAVSWGWIVMVPVQVSUBZWAWFLVRMZVRNZOZPZVRWAWEWN
+      HZWFWOHWAWCWLHZWDWMHZWPWAVSWQWKBVRRSWAVSWRWKBVRUKSWCWLWDWMUCUDWEWNLUESWAV
+      MWOVRHVMVPVTUFZACUGSTWAWIAUHJZWTQZWTHWAAVKVLVPVTUIZULWAWHXAVRWTWAVRWTVRWT
+      WAAXBUJZXCUMXCUNUOUPUQBVRDURSWAVMAWBHZLAMZANZOZPZWBHZWBWBQZWBHZKZGVRWBHWA
+      VMXLWSWAXDXIXKWAABWBVMVPVQVSUSZWABBUHJZWBWABDVMVNVOVTUTZVAWABVMVNVOVTVBZU
+      JZVCTWAXHWFWBWAXGWEHZXHWFHWAXEWCHZXFWDHZXRWAVQXSXMABRSWAVQXTXMABUKSXEWCXF
+      WDUCUDXGWELUESWAWFXNWBWAWFLBVDVDZPXNWAYAWELWAVOYAWEVEXPBVFSVJWABDXPXOVGVH
+      XQVCTWAXKXNXNQZXNHWABXPULWAXJYBWBXNWAWBXNWBXNXQXQUMXQUNUOUPUQAWBCURSVI $.
+  $}
+
+  ${
+    $d d i j k u v w x y z $.
+    $d d i j k u v w x y z A $.
+    $d d i j k u v w x y z B $.
+    $d d i j k u v w x y z C $.
+    $d d i j k u v w x y z R $.
+    $d d i j k u v w x y z V $.
+    $( Strip lemma: if a relation has the diamond property, then a step and
+       a path in its reflexive-transitive closure from the same point can be
+       joined by a path and a step.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclstrip $p |- ( ( ( R e. V /\ Rel R ) /\ A. x A. y A. z ( ( x R y /\
+        x R z ) -> E. w ( y R w /\ z R w ) ) ) -> ( ( A R B /\ A ( t* ` R ) C )
+        -> E. d ( B ( t* ` R ) d /\ C R d ) ) ) $=
+      ( wcel wa cv wbr wex cvv syl wceq breq2 anbi12d vi vk vj vv vu wrel crtcl
+      wi wal cfv simprr simpll simprd relrtrclfv brrelex1 brrelex2 breq1 anbi2d
+      syl2anc exbidv simprl cdm crn cun relelrn elun2 rtrclrefl jca spcegv sylc
+      cbvexvw simplr vex w3a simp1 simp2 breq12d simp3 breq1d imbi12d mp3an mpd
+      spc3gv sylib simpl rtrclstepr syl3anc spcev ex exlimdv biimtrid rtrclind
+      ) HIKZHUFZLZAMZBMZHNZWPCMZHNZLZWQDMZHNZWSXBHNZLZDOZUHZCUIBUIAUIZLZEFHNZEG
+      HUGUJZNZLZFJMZXKNZGXNHNZLZJOZXIXMLZXLXRXIXJXLUKZXOUAMZXNHNZLZJOXOUBMZXNHN
+      ZLZJOZXOEXNHNZLZJOZXOUCMZXNHNZLZJOZXRXSUBHEUAUCPPGXSWMWNWOXHXMULZUMZXSXKU
+      FZXLEPKXSWOYQYOHIUNQZXTEGXKUOUSXSYQXLGPKYRXTEGXKUPUSYAERZYCYIJYSYBYHXOYAE
+      XNHUQURUTYAYDRZYCYFJYTYBYEXOYAYDXNHUQURUTYAYKRZYCYMJUUAYBYLXOYAYKXNHUQURU
+      TYDGRZYFXQJUUBYEXPXOYDGXNHUQURUTXSFPKZFFXKNZXJLZYJXSWNXJUUCYPXIXJXLVAZEFH
+      UPUSXSUUDXJXSWOFHVBZHVCZVDKZUUDYOXSFUUHKZUUIXSWNXJUUJYPUUFEFHVEUSFUUHUUGV
+      FQFHIVGUSUUFVHYIUUEJFPXNFRXOUUDYHXJXNFFXKSXNFEHSTVIVJXSYKYDHNZYNYGUHYNFUD
+      MZXKNZYKUULHNZLZUDOXSUUKLZYGYMUUOJUDXNUULRXOUUMYLUUNXNUULFXKSXNUULYKHSTVK
+      UUPUUOYGUDUUPUUOYGUUPUUOLZYDUEMZHNZUULUURHNZLZUEOZYGUUQYDXBHNZUULXBHNZLZD
+      OZUVBUUQUUKUUNLZUVFUUQUUKUUNXSUUKUUOVLUUPUUMUUNUKVHUUQXHUVGUVFUHZUUQXSXHX
+      SUUKUUOULZWOXHXMVLQYKPKYDPKUULPKXHUVHUHUCVMUBVMUDVMXGUVHABCYKYDUULPPPWPYK
+      RZWQYDRZWSUULRZVNZXAUVGXFUVFUVMWRUUKWTUUNUVMWPYKWQYDHUVJUVKUVLVOZUVJUVKUV
+      LVPZVQUVMWPYKWSUULHUVNUVJUVKUVLVRZVQTUVMXEUVEDUVMXCUVCXDUVDUVMWQYDXBHUVOV
+      SUVMWSUULXBHUVPVSTUTVTWCWAQWBUVEUVADUEXBUURRUVCUUSUVDUUTXBUURYDHSXBUURUUL
+      HSTVKWDUUQUVAYGUEUUQUVAYGUUQUVALZFUURXKNZUUSLZYGUVQUVRUUSUVQWOUUMUUTUVRUV
+      QXSWOUVQUUQXSUUQUVAWEZUVIQYOQUVQUUQUUMUVTUUPUUMUUNVAQUUQUUSUUTUKFUULUURHI
+      WFWGUUQUUSUUTVAVHYFUVSJUURUEVMXNUURRXOUVRYEUUSXNUURFXKSXNUURYDHSTWHQWIWJW
+      BWIWJWKWIWLWBWI $.
+  $}
+
+  ${
+    $d d e i j k v w x y z $.
+    $d d e i j k v w x y z A $.
+    $d d e i j k v w x y z B $.
+    $d d e i j k v w x y z C $.
+    $d d e i j k v w x y z R $.
+    $d d e i j k v w x y z V $.
+    $( If a relation has the diamond property, then so has its
+       reflexive-transitive closure: two paths from the same point can be
+       joined.  The proof uses the strip lemma ~ rtrclstrip .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rtrcldiamond $p |- ( ( ( R e. V /\ Rel R ) /\ A. x A. y A. z ( ( x R y
+        /\ x R z ) -> E. w ( y R w /\ z R w ) ) ) -> ( ( A ( t* ` R ) B /\ A (
+        t* ` R ) C ) -> E. d ( B ( t* ` R ) d /\ C ( t* ` R ) d ) ) ) $=
+      ( ve vv wa cv wbr wex cvv syl wceq breq2 vi vk vj wcel wrel wal crtcl cfv
+      wi simprl simpll simprd relrtrclfv brrelex1 syl2anc brrelex2 breq1 anbi1d
+      exbidv simprr rtrclbrrefl jca anbi12d spcegv sylc simplr simpl rtrclstrip
+      cbvexvw mpd rtrclstepr syl3anc vex spcev exlimdv biimtrid rtrclind sylib
+      ex ) HIUDZHUEZMZANZBNZHOWCCNZHOMWDDNZHOWEWFHOMDPUICUFBUFAUFZMZEFHUGUHZOZE
+      GWIOZMZFJNZWIOZGWMWIOZMZJPZWHWLMZFKNZWIOZGWSWIOZMZKPZWQWRWJXCWHWJWKUJZUAN
+      ZWSWIOZXAMZKPUBNZWSWIOZXAMZKPZEWSWIOZXAMZKPZUCNZWSWIOZXAMZKPZXCWRUBHEUAUC
+      QQFWRVTWAWBWGWLUKZULWRWIUEZWJEQUDWRWBXTXSHIUMRZXDEFWIUNUOWRXTWJFQUDYAXDEF
+      WIUPUOXEESZXGXMKYBXFXLXAXEEWSWIUQURUSXEXHSZXGXJKYCXFXIXAXEXHWSWIUQURUSXEX
+      OSZXGXQKYDXFXPXAXEXOWSWIUQURUSXHFSZXJXBKYEXIWTXAXHFWSWIUQURUSWRGQUDZWKGGW
+      IOZMZXNWRXTWKYFYAWHWJWKUTZEGWIUPUOWRWKYGYIWREEWIOZYGWRWBWKYJYGMXSYIEGHIVA
+      UOULVBXMYHKGQWSGSXLWKXAYGWSGEWITWSGGWITVCVDVEWRXOXHHOZXRXKUIXRXOLNZWIOZGY
+      LWIOZMZLPWRYKMZXKXQYOKLWSYLSXPYMXAYNWSYLXOWITWSYLGWITVCVIYPYOXKLYPYOXKYPY
+      OMZXHWMWIOZYLWMHOZMZJPZXKYQYKYMMZUUAYQYKYMWRYKYOVFYPYMYNUJVBYQWHUUBUUAUIY
+      QWRWHWRYKYOUKZWHWLVGRABCDXOXHYLHIJVHRVJYQYTXKJYQYTXKYQYTMZYRWOMZXKUUDYRWO
+      YQYRYSUJUUDWBYNYSWOUUDYQWBYQYTVGZYQWRWBUUCXSRRUUDYQYNUUFYPYMYNUTRYQYRYSUT
+      GYLWMHIVKVLVBXJUUEKWMJVMWSWMSZXIYRXAWOWSWMXHWITWSWMGWITZVCVNRVSVOVJVSVOVP
+      VSVQVJXBWPKJUUGWTWNXAWOWSWMFWITUUHVCVIVRVS $.
+  $}
+
+  ${
+    $d u w x y z $.
+    $d u w x y z A $.
+    $d u w x y z B $.
+    $d u w x y z C $.
+    $d u w x y z R $.
+    $d u w x y z V $.
+    $( Uniqueness of normal forms: if the reflexive-transitive closure of a
+       relation has the diamond property (the relation is confluent), then two
+       points outside the domain of the relation reached from the same point
+       are equal.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclnf $p |- ( ( ( ( R e. V /\ Rel R ) /\ A. x A. y A. z ( ( x ( t* `
+        R ) y /\ x ( t* ` R ) z ) -> E. w ( y ( t* ` R ) w /\ z ( t* ` R ) w )
+        ) ) /\ ( ( A ( t* ` R ) B /\ -. B e. dom R ) /\ ( A ( t* ` R ) C /\ -.
+        C e. dom R ) ) ) -> B = C ) $=
+      ( vu wcel wa cv wbr wex wi wal wceq cvv syl2anc wrel crtcl cfv wn simprll
+      cdm simprrl jca simplr w3a simpll relrtrclfv brrelex1 brrelex2 3jca simp1
+      syl simp2 breq12d simp3 anbi12d breq1d exbidv imbi12d breq2 cbvexvw sylib
+      spc3gv mpd adantr simprl simprlr syl3anc simprr simprrr eqtr4d ex exlimdv
+      rtrclndm ) HIKHUALZAMZBMZHUBUCZNZWACMZWCNZLZWBDMZWCNZWEWHWCNZLZDOZPZCQBQA
+      QZLZEFWCNZFHUFZKUDZLZEGWCNZGWQKUDZLZLZLZFJMZWCNZGXEWCNZLZJOZFGRZXDFWHWCNZ
+      GWHWCNZLZDOZXIXDWPWTLZXNXDWPWTWOWPWRXBUEZWOWSWTXAUGZUHXDWNXOXNPZVTWNXCUIX
+      DESKZFSKZGSKZUJWNXRPXDXSXTYAXDWCUAZWPXSXDVTYBVTWNXCUKZHIULUQZXPEFWCUMTXDY
+      BWPXTYDXPEFWCUNTXDYBWTYAYDXQEGWCUNTUOWMXRABCEFGSSSWAERZWBFRZWEGRZUJZWGXOW
+      LXNYHWDWPWFWTYHWAEWBFWCYEYFYGUPZYEYFYGURZUSYHWAEWEGWCYIYEYFYGUTZUSVAYHWKX
+      MDYHWIXKWJXLYHWBFWHWCYJVBYHWEGWHWCYKVBVAVCVDVHUQVIVIXMXHDJWHXERXKXFXLXGWH
+      XEFWCVEWHXEGWCVEVAVFVGXDXHXJJXDXHXJXDXHLZFXEGYLVTXFWRFXERXDVTXHYCVJZXDXFX
+      GVKXDWRXHWOWPWRXBVLVJFXEHIVSVMYLVTXGXAGXERYMXDXFXGVNXDXAXHWOWSWTXAVOVJGXE
+      HIVSVMVPVQVRVI $.
+  $}
+
+  ${
     $d n r R $.
     $( Value of the reflexive-transitive closure built as the union of all
        powers of a relation.  Compare ~ dfrtrclrec2 .  AI generated: this

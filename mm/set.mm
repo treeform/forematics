@@ -360248,6 +360248,208 @@ $)
   $}
 
   ${
+    matsymtposb.a $e |- A = ( N Mat R ) $.
+    matsymtposb.b $e |- B = ( Base ` A ) $.
+    matsymtposb.m $e |- ( ph -> M e. B ) $.
+    $( The transpose of a square matrix is symmetric iff the matrix is
+       symmetric.  Ported from theorem "Matrix.isSymm__transpose__iff" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    matsymtposb $p |- ( ph -> ( tpos tpos M = tpos M <-> tpos M = M ) ) $=
+      ( ctpos wceq wcel mattpostpos syl eqeq1d eqcom bitrdi ) AEJZJZRKERKREKASE
+      RAECLSEKIBCDEFGHMNOERPQ $.
+  $}
+
+  ${
+    matsymadd.a $e |- A = ( N Mat R ) $.
+    matsymadd.b $e |- B = ( Base ` A ) $.
+    matsymadd.p $e |- .+ = ( +g ` A ) $.
+    matsymadd.x $e |- ( ph -> X e. B ) $.
+    matsymadd.y $e |- ( ph -> Y e. B ) $.
+    matsymadd.sx $e |- ( ph -> tpos X = X ) $.
+    matsymadd.sy $e |- ( ph -> tpos Y = Y ) $.
+    $( The sum of two symmetric square matrices is symmetric.  Ported from
+       theorem "Matrix.IsSymm.add" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    matsymadd $p |- ( ph -> tpos ( X .+ Y ) = ( X .+ Y ) ) $=
+      ( co ctpos wcel wceq mattposadd syl2anc oveq12d eqtrd ) AGHDPZQZGQZHQZDPZ
+      UDAGCRHCRUEUHSLMBCDEFGHIJKTUAAUFGUGHDNOUBUC $.
+  $}
+
+  ${
+    matsymsub.a $e |- A = ( N Mat R ) $.
+    matsymsub.b $e |- B = ( Base ` A ) $.
+    matsymsub.s $e |- .- = ( -g ` A ) $.
+    matsymsub.r $e |- ( ph -> R e. Ring ) $.
+    matsymsub.x $e |- ( ph -> X e. B ) $.
+    matsymsub.y $e |- ( ph -> Y e. B ) $.
+    matsymsub.sx $e |- ( ph -> tpos X = X ) $.
+    matsymsub.sy $e |- ( ph -> tpos Y = Y ) $.
+    $( The difference of two symmetric square matrices is symmetric.  Ported
+       from theorem "Matrix.IsSymm.sub" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    matsymsub $p |- ( ph -> tpos ( X .- Y ) = ( X .- Y ) ) $=
+      ( co ctpos crg wcel wceq mattpossub syl3anc oveq12d eqtrd ) AGHEQZRZGRZHR
+      ZEQZUFADSTGCTHCTUGUJUALMNBCDEFGHIJKUBUCAUHGUIHEOPUDUE $.
+  $}
+
+  ${
+    matsyminvg.a $e |- A = ( N Mat R ) $.
+    matsyminvg.b $e |- B = ( Base ` A ) $.
+    matsyminvg.w $e |- W = ( invg ` A ) $.
+    matsyminvg.r $e |- ( ph -> R e. Ring ) $.
+    matsyminvg.x $e |- ( ph -> X e. B ) $.
+    matsyminvg.sx $e |- ( ph -> tpos X = X ) $.
+    $( The negative of a symmetric square matrix is symmetric.  Ported from
+       theorem "Matrix.IsSymm.neg" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    matsyminvg $p |- ( ph -> tpos ( W ` X ) = ( W ` X ) ) $=
+      ( cfv ctpos crg wcel wceq mattposinvg syl2anc fveq2d eqtrd ) AGFNZOZGOZFN
+      ZUCADPQGCQUDUFRKLBCDEFGHIJSTAUEGFMUAUB $.
+  $}
+
+  ${
+    matsyminvgb.a $e |- A = ( N Mat R ) $.
+    matsyminvgb.b $e |- B = ( Base ` A ) $.
+    matsyminvgb.w $e |- W = ( invg ` A ) $.
+    matsyminvgb.r $e |- ( ph -> R e. Ring ) $.
+    matsyminvgb.x $e |- ( ph -> X e. B ) $.
+    $( The negative of a square matrix is symmetric iff the matrix is
+       symmetric.  Ported from theorem "Matrix.isSymm__neg__iff" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    matsyminvgb $p |- ( ph -> ( tpos ( W ` X ) = ( W ` X ) <-> tpos X = X )
+        ) $=
+      ( cfv ctpos wceq crg wcel mattposinvg syl2anc syl eqeq1d wa matrcl simpld
+      cfn cgrp cvv matgrp mattposcl grpinv11 bitrd ) AGFMZNZULOGNZFMZULOUNGOAUM
+      UOULADPQZGCQZUMUOOKLBCDEFGHIJRSUAACBFUNGIJAEUEQZUPBUFQAURDUGQZAUQURUSUBLB
+      CDEGHIUCTUDKBDEHUHSAUQUNCQLBCDGEHIUITLUJUK $.
+  $}
+
+  ${
+    matsymvs.a $e |- A = ( N Mat R ) $.
+    matsymvs.b $e |- B = ( Base ` A ) $.
+    matsymvs.k $e |- K = ( Base ` R ) $.
+    matsymvs.v $e |- .x. = ( .s ` A ) $.
+    matsymvs.c $e |- ( ph -> C e. K ) $.
+    matsymvs.x $e |- ( ph -> X e. B ) $.
+    matsymvs.sx $e |- ( ph -> tpos X = X ) $.
+    $( A scalar multiple of a symmetric square matrix is symmetric.  Ported
+       from theorem "Matrix.IsSymm.smul" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    matsymvs $p |- ( ph -> tpos ( C .x. X ) = ( C .x. X ) ) $=
+      ( co ctpos wcel wceq mattposvs syl2anc oveq2d eqtrd ) ADIFQZRZDIRZFQZUEAD
+      GSICSUFUHTNOBCEFGHDIJKLMUAUBAUGIDFPUCUD $.
+  $}
+
+  ${
+    matsymmtpos.a $e |- A = ( N Mat R ) $.
+    matsymmtpos.b $e |- B = ( Base ` A ) $.
+    matsymmtpos.t $e |- .x. = ( .r ` A ) $.
+    matsymmtpos.r $e |- ( ph -> R e. CRing ) $.
+    matsymmtpos.m $e |- ( ph -> M e. B ) $.
+    $( The product of a square matrix with its transpose is symmetric.
+       Ported from theorem "Matrix.isSymm__mul__transpose__self" in Lean's
+       Mathlib (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    matsymmtpos $p |- ( ph -> tpos ( M .x. tpos M ) = ( M .x. tpos M ) ) $=
+      ( ctpos co ccrg wcel wceq mattposcl syl mattposm mattpostpos oveq1d eqtrd
+      syl3anc ) AFFMZENZMZUEMZUEENZUFADOPFCPZUECPZUGUIQKLAUJUKLBCDFGHIRSBCDEGFU
+      EHIJTUDAUHFUEEAUJUHFQLBCDFGHIUASUBUC $.
+  $}
+
+  ${
+    matsymtposm.a $e |- A = ( N Mat R ) $.
+    matsymtposm.b $e |- B = ( Base ` A ) $.
+    matsymtposm.t $e |- .x. = ( .r ` A ) $.
+    matsymtposm.r $e |- ( ph -> R e. CRing ) $.
+    matsymtposm.m $e |- ( ph -> M e. B ) $.
+    $( The product of the transpose of a square matrix with the matrix is
+       symmetric.  Ported from theorem "Matrix.isSymm__transpose__mul__self" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    matsymtposm $p |- ( ph -> tpos ( tpos M .x. M ) = ( tpos M .x. M ) ) $=
+      ( ctpos co ccrg wcel wceq mattposcl syl mattposm mattpostpos oveq2d eqtrd
+      syl3anc ) AFMZFENZMZUEUEMZENZUFADOPUECPZFCPZUGUIQKAUKUJLBCDFGHIRSLBCDEGUE
+      FHIJTUDAUHFUEEAUKUHFQLBCDFGHIUASUBUC $.
+  $}
+
+  ${
+    matsymaddtpos.a $e |- A = ( N Mat R ) $.
+    matsymaddtpos.b $e |- B = ( Base ` A ) $.
+    matsymaddtpos.p $e |- .+ = ( +g ` A ) $.
+    matsymaddtpos.r $e |- ( ph -> R e. Ring ) $.
+    matsymaddtpos.m $e |- ( ph -> M e. B ) $.
+    $( The sum of a square matrix and its transpose is symmetric.  Ported
+       from theorem "Matrix.isSymm__add__transpose__self" in Lean's Mathlib
+       (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    matsymaddtpos $p |- ( ph -> tpos ( M .+ tpos M ) = ( M .+ tpos M ) ) $=
+      ( ctpos co wcel wceq mattposcl syl syl2anc crg mattposadd mattpostpos cfn
+      oveq2d cabl cvv wa matrcl simpld matring ringabl ablcom syl3anc 3eqtrd )
+      AFFMZDNZMZUOUOMZDNZUOFDNZUPAFCOZUOCOZUQUSPLAVAVBLBCEFGHIQRZBCDEGFUOHIJUAS
+      AURFUODAVAURFPLBCEFGHIUBRUDABUEOZVBVAUTUPPABTOZVDAGUCOZETOVEAVFEUFOZAVAVF
+      VGUGLBCEGFHIUHRUIKBEGHUJSBUKRVCLCDBUOFIJULUMUN $.
+  $}
+
+  ${
+    matsymtposadd.a $e |- A = ( N Mat R ) $.
+    matsymtposadd.b $e |- B = ( Base ` A ) $.
+    matsymtposadd.p $e |- .+ = ( +g ` A ) $.
+    matsymtposadd.r $e |- ( ph -> R e. Ring ) $.
+    matsymtposadd.m $e |- ( ph -> M e. B ) $.
+    $( The sum of the transpose of a square matrix and the matrix is
+       symmetric.  Ported from theorem "Matrix.isSymm__transpose__add__self" in
+       Lean's Mathlib (Mathlib.LinearAlgebra.Matrix.Symmetric).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    matsymtposadd $p |- ( ph -> tpos ( tpos M .+ M ) = ( tpos M .+ M ) ) $=
+      ( ctpos co wcel wceq mattposcl syl syl2anc crg mattposadd mattpostpos cfn
+      oveq1d cabl cvv wa matrcl simpld matring ringabl ablcom syl3anc 3eqtrd )
+      AFMZFDNZMZUOMZUODNZFUODNZUPAUOCOZFCOZUQUSPAVBVALBCEFGHIQRZLBCDEGUOFHIJUAS
+      AURFUODAVBURFPLBCEFGHIUBRUDABUEOZVBVAUTUPPABTOZVDAGUCOZETOVEAVFEUFOZAVBVF
+      VGUGLBCEGFHIUHRUIKBEGHUJSBUKRLVCCDBFUOIJULUMUN $.
+  $}
+
+  ${
     $d B r $.  $d M r $.  $d N r $.  $d R r $.
     madetsumid.a $e |- A = ( N Mat R ) $.
     madetsumid.b $e |- B = ( Base ` A ) $.

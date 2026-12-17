@@ -362231,6 +362231,188 @@ $)
   $}
 
   ${
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    mavmul0v.a $e |- A = ( N Mat R ) $.
+    mavmul0v.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmul0v.b $e |- B = ( Base ` R ) $.
+    mavmul0v.z $e |- .0. = ( 0g ` R ) $.
+    mavmul0v.r $e |- ( ph -> R e. Ring ) $.
+    mavmul0v.n $e |- ( ph -> N e. Fin ) $.
+    mavmul0v.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    $( The product of a square matrix with the zero vector is the zero
+       vector.  Ported from theorem "Matrix.mulVec__zero" in Lean's Mathlib
+       (Mathlib.Data.Matrix.Mul).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmul0v $p |- ( ph -> ( X .X. ( N X. { .0. } ) ) = ( N X. { .0. } ) )
+        $=
+      ( vi vj co wcel adantr csn cxp cmpt cfv cmulr cgsu crg eqid cvv cfn fvexi
+      cv cbs a1i wf ring0cl syl fconst6g elmapdd mavmulval wceq simpr fvconst2g
+      wa syl2anc oveq2d simplr matecl syl3anc ringrz eqtrd mpteq2dva cmnd gsumz
+      ringmnd fconstmpt eqtr4di ) AGFHUAUBZERZPFHUCZVRAVSPFDQFPULZQULZGRZWBVRUD
+      ZDUEUDZRZUCZUFRZUCVTABCDWEEPQFUGGVRIJKWEUHZMNOACFVRUIUJCUISACDUMKUKUNNAHC
+      SZFCVRUOADUGSZWJMCDHKLUPUQZFHCURUQUSUTAPFWHHAWAFSZVDZWHDQFHUCZUFRZHWNWGWO
+      DUFWNQFWFHWNWBFSZVDZWFWCHWERZHWRWDHWCWEWRWJWQWDHVAWNWJWQAWJWMWLTTWNWQVBZF
+      HWBCVCVEVFWRWKWCCSZWSHVAWNWKWQAWKWMMTTWRWMWQGBUMUDSZXAAWMWQVGWTWNXBWQAXBW
+      MOTTBDWAWBCGFIKVHVICDWEWCHKWILVJVEVKVLVFWNDVMSZFUJSZWPHVAAXCWMAWKXCMDVOUQ
+      TAXDWMNTFQDUJHLVNVEVKVLVKPFHVPVQ $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j Y $.
+    0mavmul.a $e |- A = ( N Mat R ) $.
+    0mavmul.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    0mavmul.b $e |- B = ( Base ` R ) $.
+    0mavmul.z $e |- .0. = ( 0g ` R ) $.
+    0mavmul.r $e |- ( ph -> R e. Ring ) $.
+    0mavmul.n $e |- ( ph -> N e. Fin ) $.
+    0mavmul.y $e |- ( ph -> Y e. ( B ^m N ) ) $.
+    $( The product of the zero square matrix with a vector is the zero
+       vector.  Ported from theorem "Matrix.zero__mulVec" in Lean's Mathlib
+       (Mathlib.Data.Matrix.Mul).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    0mavmul $p |- ( ph -> ( ( 0g ` A ) .X. Y ) = ( N X. { .0. } ) ) $=
+      ( vi vj co wcel adantr c0g cfv cmpt csn cxp cv cmulr cgsu crg eqid cbs wa
+      cfn jca matring ring0cl mavmulval wceq simplr simpr mat0ov syl2anc oveq1d
+      wf cmap elmapi ffvelcdmd ringlz eqtrd mpteq2dva oveq2d cmnd ringmnd gsumz
+      syl fconstmpt eqtr4di ) ABUAUBZGERZPFHUCZFHUDUEAVSPFDQFPUFZQUFZVRRZWBGUBZ
+      DUGUBZRZUCZUHRZUCVTABCDWEEPQFUIVRGIJKWEUJZMNABUISZVRBUKUBZSAFUMSZDUISZULZ
+      WJAWLWMNMUNZBDFIUOVOWKBVRWKUJVRUJUPVOOUQAPFWHHAWAFSZULZWHDQFHUCZUHRZHWQWG
+      WRDUHWQQFWFHWQWBFSZULZWFHWDWERZHXAWCHWDWEXAWNWPWTULWCHURWQWNWTAWNWPWOTTXA
+      WPWTAWPWTUSWQWTUTZUNBDWAWBFHILVAVBVCXAWMWDCSXBHURWQWMWTAWMWPMTTXAFCWBGWQF
+      CGVDZWTAXDWPAGCFVERSXDOGCFVFVOTTXCVGCDWEWDHKWILVHVBVIVJVKWQDVLSZWLWSHURAX
+      EWPAWMXEMDVMVOTAWLWPNTFQDUMHLVNVBVIVJVIPFHVPVQ $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y N $.
+    $d x y R $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y Z $.
+    $d x y .+ $.
+    $d x y ph $.
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    $d i j Y $.
+    $d i j Z $.
+    $d i j .+ $.
+    mavmuldi.a $e |- A = ( N Mat R ) $.
+    mavmuldi.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmuldi.b $e |- B = ( Base ` R ) $.
+    mavmuldi.p $e |- .+ = ( +g ` R ) $.
+    mavmuldi.r $e |- ( ph -> R e. Ring ) $.
+    mavmuldi.n $e |- ( ph -> N e. Fin ) $.
+    mavmuldi.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmuldi.y $e |- ( ph -> Y e. ( B ^m N ) ) $.
+    mavmuldi.z $e |- ( ph -> Z e. ( B ^m N ) ) $.
+    $( The product of a square matrix with a sum of vectors is the sum of
+       the products.  Ported from theorem "Matrix.mulVec__add" in Lean's
+       Mathlib (Mathlib.Data.Matrix.Mul).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmuldi $p |- ( ph -> ( X .X. ( Y oF .+ Z ) ) = ( ( X .X. Y ) oF .+ (
+        X .X. Z ) ) ) $=
+      ( co vi vj vx vy cof cv cfv cmulr cmpt cgsu crg eqid cvv cfn wcel cbs a1i
+      fvexi wa ringacl 3expb sylan cmap wf elmapi syl off elmapdd mavmulval wfn
+      inidm wceq adantr ffnd jca simpr fnfvof syl2anc oveq2d w3a simplr syl3anc
+      matecl ffvelcdmd 3jca ringdi mpteq2dva ccmn ringcmn ringcl gsummptfidmadd
+      eqtrd ovexd offval2 eqtr4d ) AHIJDUEZTZFTZUAGEUBGUAUFZUBUFZHTZWTIUGZEUHUG
+      ZTZUIZUJTZEUBGXAWTJUGZXCTZUIZUJTZDTZUIZHIFTZHJFTZWPTAWRUAGEUBGXAWTWQUGZXC
+      TZUIZUJTZUIXLABCEXCFUAUBGUKHWQKLMXCULZOPQACGWQUMUNCUMUOACEUPMURUQPAUCUDGG
+      GDCCCIJUNUNAEUKUOZUCUFZCUOZUDUFZCUOZUSYAYCDTCUOZOXTYBYDYECDEYAYCMNUTVAVBA
+      ICGVCTZUOGCIVDZRICGVEVFZAJYFUOGCJVDZSJCGVEVFZPPGVKVGVHVIAUAGXRXKAWSGUOZUS
+      ZXREUBGXDXHDTZUIZUJTXKYLXQYNEUJYLUBGXPYMYLWTGUOZUSZXPXAXBXGDTZXCTZYMYPXOY
+      QXAXCYPIGVJZJGVJZUSGUNUOZYOUSXOYQVLYPYSYTYPGCIYLYGYOAYGYKYHVMVMZVNYPGCJYL
+      YIYOAYIYKYJVMVMZVNVOYPUUAYOYLUUAYOAUUAYKPVMZVMYLYOVPZVOGDIJUNWTVQVRVSYPXT
+      XACUOZXBCUOZXGCUOZVTYRYMVLYLXTYOAXTYKOVMVMZYPUUFUUGUUHYPYKYOHBUPUGUOZUUFA
+      YKYOWAUUEYLUUJYOAUUJYKQVMVMBEWSWTCHGKMWCWBZYPGCWTIUUBUUEWDZYPGCWTJUUCUUEW
+      DZWECDEXCXAXBXGMNXSWFVRWLWGVSYLUBGCXDXHDXEEXIMNAEWHUOZYKAXTUUNOEWIVFVMUUD
+      YPXTUUFUUGXDCUOUUIUUKUULCEXCXAXBMXSWJWBYPXTUUFUUHXHCUOUUIUUKUUMCEXCXAXGMX
+      SWJWBXEULXIULWKWLWGWLAUAGXFXJDXMXNUNUMUMPYLEXEUJWMYLEXIUJWMABCEXCFUAUBGUK
+      HIKLMXSOPQRVIABCEXCFUAUBGUKHJKLMXSOPQSVIWNWO $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j B $.
+    $d i j N $.
+    $d i j R $.
+    $d i j .0. $.
+    $d i j .X. $.
+    $d i j ph $.
+    $d i j X $.
+    $d i j Y $.
+    $d i j Z $.
+    $d i j .+ $.
+    $d i j .+b $.
+    mavmuldir.a $e |- A = ( N Mat R ) $.
+    mavmuldir.m $e |- .X. = ( R maVecMul <. N , N >. ) $.
+    mavmuldir.b $e |- B = ( Base ` R ) $.
+    mavmuldir.p $e |- .+ = ( +g ` R ) $.
+    mavmuldir.q $e |- .+b = ( +g ` A ) $.
+    mavmuldir.r $e |- ( ph -> R e. Ring ) $.
+    mavmuldir.n $e |- ( ph -> N e. Fin ) $.
+    mavmuldir.x $e |- ( ph -> X e. ( Base ` A ) ) $.
+    mavmuldir.y $e |- ( ph -> Y e. ( Base ` A ) ) $.
+    mavmuldir.z $e |- ( ph -> Z e. ( B ^m N ) ) $.
+    $( The product of a sum of square matrices with a vector is the sum of
+       the products.  Ported from theorem "Matrix.add__mulVec" in Lean's
+       Mathlib (Mathlib.Data.Matrix.Mul).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mavmuldir $p |- ( ph -> ( ( X .+b Y ) .X. Z ) = ( ( X .X. Z ) oF .+ ( Y
+        .X. Z ) ) ) $=
+      ( vi vj co cv cfv cmpt cgsu cof crg eqid cgrp wcel cbs cfn matgrp syl2anc
+      cmulr grpcl syl3anc mavmulval adantr jca simplr simpr matplusgcell oveq1d
+      wa wceq w3a matecl cmap elmapi syl ffvelcdmd 3jca ringdir eqtrd mpteq2dva
+      wf oveq2d ccmn ringcmn ringcl gsummptfidmadd cvv ovexd offval2 eqtr4d ) A
+      IJEUDZKGUDZUBHFUCHUBUEZUCUEZIUDZWMKUFZFURUFZUDZUGZUHUDZFUCHWLWMJUDZWOWPUD
+      ZUGZUHUDZDUDZUGZIKGUDZJKGUDZDUIUDAWKUBHFUCHWLWMWJUDZWOWPUDZUGZUHUDZUGXEAB
+      CFWPGUBUCHUJWJKLMNWPUKZQRABULUMZIBUNUFZUMZJXNUMZWJXNUMAHUOUMZFUJUMZXMRQBF
+      HLUPUQSTXNEBIJXNUKZPUSUTUAVAAUBHXKXDAWLHUMZVHZXKFUCHWQXADUDZUGZUHUDXDYAXJ
+      YCFUHYAUCHXIYBYAWMHUMZVHZXIWNWTDUDZWOWPUDZYBYEXHYFWOWPYEXOXPVHXTYDVHXHYFV
+      IYEXOXPYAXOYDAXOXTSVBVBZYAXPYDAXPXTTVBVBZVCYEXTYDAXTYDVDZYAYDVEZVCBXNDEFW
+      LWMHIJLXSPOVFUQVGYEXRWNCUMZWTCUMZWOCUMZVJYGYBVIYAXRYDAXRXTQVBVBZYEYLYMYNY
+      EXTYDXOYLYJYKYHBFWLWMCIHLNVKUTZYEXTYDXPYMYJYKYIBFWLWMCJHLNVKUTZYEHCWMKYAH
+      CKVTZYDAYRXTAKCHVLUDUMYRUAKCHVMVNVBVBYKVOZVPCDFWPWNWTWONOXLVQUQVRVSWAYAUC
+      HCWQXADWRFXBNOAFWBUMZXTAXRYTQFWCVNVBAXQXTRVBYEXRYLYNWQCUMYOYPYSCFWPWNWONX
+      LWDUTYEXRYMYNXACUMYOYQYSCFWPWTWONXLWDUTWRUKXBUKWEVRVSVRAUBHWSXCDXFXGUOWFW
+      FRYAFWRUHWGYAFXBUHWGABCFWPGUBUCHUJIKLMNXLQRSUAVAABCFWPGUBUCHUJJKLMNXLQRTU
+      AVAWHWI $.
+  $}
+
+  ${
     $d k A $.  $d k M $.  $d i j k N $.  $d k R $.  $d i j k Y $.
     $d i j k Z $.  $d i j k ph $.
     mvmumamul1.x $e |- .X. = ( R maMul <. M , N , { (/) } >. ) $.

@@ -395417,6 +395417,55 @@ $)
       VFWS $.
   $}
 
+  ${
+    $d a b c d r s t x y $.
+    $d a b c d r s t x y F $.
+    $d a b c d r s t x y G $.
+    $d a b c d r s t x y U $.
+    $d a b c d r s t x y V $.
+    $d a b c d r s t x y W $.
+    $d a b c d r s t x y X $.
+    $d a b c d r s t x y Y $.
+    $d a b c d r s t x y Z $.
+    $d a b c d r s t x y ph $.
+    ucnco.u $e |- ( ph -> U e. ( UnifOn ` X ) ) $.
+    ucnco.v $e |- ( ph -> V e. ( UnifOn ` Y ) ) $.
+    ucnco.w $e |- ( ph -> W e. ( UnifOn ` Z ) ) $.
+    ucnco.f $e |- ( ph -> F e. ( U uCn V ) ) $.
+    ucnco.g $e |- ( ph -> G e. ( V uCn W ) ) $.
+    $( The composition of two uniformly continuous maps is uniformly
+       continuous.  Compare ~ cnco and ~ isucn .  Ported from theorem
+       "UniformContinuous.comp" in Lean's Mathlib
+       (Mathlib.Topology.UniformSpace.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ucnco $p |- ( ph -> ( G o. F ) e. ( U uCn W ) ) $=
+      ( wcel cv wbr cfv wi wa vx vy vr vt va vb vs vc vd ccom cucn co wral wrex
+      wf cust wb isucn syl2anc mpbid simpld fco simpr simprd adantr rsp syl mpd
+      simplr ad3antrrr wceq breq1 fveq2 breq1d imbi12d breq2 breq2d rspc2v sylc
+      simp-4r simp-6l simprl ffvelcdmd syld fvco3 breq12d sylibrd ralrimivva ex
+      simprr reximdva rexlimdva ralrimiva jca mpbird ) ADCUJZBFUKULOZGIWPUOZUAP
+      ZUBPZUCPZQZWSWPRZWTWPRZUDPZQZSZUBGUMUAGUMZUCBUNZUDFUMZTZAWRXJAHIDUOZGHCUO
+      ZWRAXLUEPZUFPZUGPZQZXNDRZXODRZXEQZSZUFHUMUEHUMZUGEUNZUDFUMZADEFUKULOZXLYD
+      TZNAEHUPROZFIUPROZYEYFUQKLUEUFEDFHIUDUGURUSUTZVAAXMUHPZUIPZXAQZYJCRZYKCRZ
+      XPQZSZUIGUMUHGUMZUCBUNZUGEUMZACBEUKULOZXMYSTZMABGUPROZYGYTUUAUQJKUHUIBCEG
+      HUGUCURUSUTZVAZGHIDCVBUSAXIUDFAXEFOZTZYCXIUUFUUEYCAUUEVCUUFYDUUEYCSAYDUUE
+      AXLYDYIVDVEYCUDFVFVGVHUUFYBXIUGEUUFXPEOZTZYBXIUUHYBTZYRXIUUIUUGYRUUFUUGYB
+      VIUUIYSUUGYRSAYSUUEUUGYBAXMYSUUCVDVJYRUGEVFVGVHUUIYQXHUCBUUIXABOZTZYQXHUU
+      KYQTZXGUAUBGGUULWSGOZWTGOZTZTZXBWSCRZDRZWTCRZDRZXEQZXFUUPXBUUQUUSXPQZUVAU
+      UPUUOYQXBUVBSZUULUUOVCUUKYQUUOVIYPUVCWSYKXAQZUUQYNXPQZSUHUIWSWTGGYJWSVKZY
+      LUVDYOUVEYJWSYKXAVLUVFYMUUQYNXPYJWSCVMVNVOYKWTVKZUVDXBUVEUVBYKWTWSXAVPUVG
+      YNUUSUUQXPYKWTCVMVQVOVRVSUUPYBUVBUVASZUUHYBUUJYQUUOVTUUPUUQHOUUSHOYBUVHSU
+      UPGHWSCUUPAXMAUUEUUGYBUUJYQUUOWAUUDVGZUULUUMUUNWBZWCUUPGHWTCUVIUULUUMUUNW
+      JZWCYAUVHUUQXOXPQZUURXSXEQZSUEUFUUQUUSHHXNUUQVKZXQUVLXTUVMXNUUQXOXPVLUVNX
+      RUURXSXEXNUUQDVMVNVOXOUUSVKZUVLUVBUVMUVAXOUUSUUQXPVPUVOXSUUTUURXEXOUUSDVM
+      VQVOVRUSVHWDUUPXCUURXDUUTXEUUPXMUUMXCUURVKUVIUVJGHWSDCWEUSUUPXMUUNXDUUTVK
+      UVIUVKGHWTDCWEUSWFWGWHWIWKVHWIWLVHWMWNAUUBYHWQXKUQJLUAUBBWPFGIUDUCURUSWO
+      $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

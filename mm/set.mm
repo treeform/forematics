@@ -206504,6 +206504,193 @@ $)
       GVJVKWPXIAXFWQWMXFVLWNXGWOXHWMXFBGVMWMXFCGVNSVOVPVQVRVSVT $.
   $}
 
+  ${
+    $( An irrational number is different from every rational number.
+       Compare ~ irrne0 .  Ported from theorem "Irrational.ne__rat" in Lean's
+       Mathlib (Mathlib.NumberTheory.Real.Irrational).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    irrneq $p |- ( ( A e. ( RR \ QQ ) /\ B e. QQ ) -> A =/= B ) $=
+      ( cr cq cdif wcel wa wn wne simpr simpl eldifn syl nelne2 syl2anc necomd
+      ) ACDEFZBDFZGZBASRADFHZBAIQRJSQTQRKACDLMBADNOP $.
+  $}
+
+  ${
+    $( An irrational number is different from every integer.  Ported from
+       theorem "Irrational.ne__int" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irrnez $p |- ( ( A e. ( RR \ QQ ) /\ N e. ZZ ) -> A =/= N ) $=
+      ( cr cq cdif wcel cz wa wne simpl simpr zq syl irrneq syl2anc ) ACDEFZBGF
+      ZHZPBDFZABIPQJRQSPQKBLMABNO $.
+  $}
+
+  ${
+    $( An irrational number is different from every nonnegative integer.
+       Ported from theorem "Irrational.ne__nat" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irrnenn0 $p |- ( ( A e. ( RR \ QQ ) /\ N e. NN0 ) -> A =/= N ) $=
+      ( cr cq cdif wcel cn0 wa cz wne simpl simpr nn0zd irrnez syl2anc ) ACDEFZ
+      BGFZHZPBIFABJPQKRBPQLMABNO $.
+  $}
+
+  ${
+    $( An irrational number is not one.  Compare ~ irrne0 .  Ported from
+       theorem "Irrational.ne__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irrne1 $p |- ( A e. ( RR \ QQ ) -> A =/= 1 ) $=
+      ( cr cq cdif wcel c1 cz wne id 1zzd irrnez syl2anc ) ABCDEZMFGEAFHMIMJAFK
+      L $.
+  $}
+
+  ${
+    $( A real number is irrational if and only if its negative is.  Compare
+       ~ irrneg .  Ported from theorem "irrational__neg__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irrnegb $p |- ( A e. RR -> ( -u A e. ( RR \ QQ ) <-> A e. ( RR \ QQ ) )
+        ) $=
+      ( cr wcel cneg cq cdif wi irrneg a1i recn negnegd eleq1d sylibd impbid )
+      ABCZADZBEFZCZAQCZORPDZQCZSRUAGOPHIOTAQOAAJKLMSRGOAHIN $.
+  $}
+
+  ${
+    $( A nonzero real number is irrational if and only if its reciprocal is.
+       Compare ~ irrrec .  Ported from theorem "irrational__inv__iff" in Lean's
+       Mathlib (Mathlib.NumberTheory.Real.Irrational).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    irrrecb $p |- ( ( A e. RR /\ A =/= 0 ) -> ( ( 1 / A ) e. ( RR \ QQ )
+        <-> A e. ( RR \ QQ ) ) ) $=
+      ( cr wcel cc0 wne wa c1 cdiv co cq cdif wi irrrec a1i simpl recnd recrecd
+      simpr eleq1d sylibd impbid ) ABCZADEZFZGAHIZBJKZCZAUFCZUDUGGUEHIZUFCZUHUG
+      UJLUDUEMNUDUIAUFUDAUDAUBUCOPUBUCRQSTUHUGLUDAMNUA $.
+  $}
+
+  ${
+    $( A real number plus a rational number is irrational if and only if the
+       real number is.  Compare ~ irradd .  Ported from theorem
+       "irrational__add__ratCast__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irraddqb $p |- ( ( A e. RR /\ B e. QQ ) -> ( ( A + B ) e. ( RR \ QQ )
+        <-> A e. ( RR \ QQ ) ) ) $=
+      ( cr wcel cq wa caddc co cdif cmin cc simpl recnd adantr simpr qcn simplr
+      syl syl2anc ex pncand irrsub eqeltrrd irradd impbid ) ACDZBEDZFZABGHZCEIZ
+      DZAUJDZUHUKULUHUKFZUIBJHZAUJUMABUHAKDUKUHAUFUGLMNUHBKDZUKUHUGUOUFUGOBPRNU
+      AUMUKUGUNUJDUHUKOUFUGUKQUIBUBSUCTUHULUKUHULFULUGUKUHULOUFUGULQABUDSTUE $.
+  $}
+
+  ${
+    $( A real number minus a rational number is irrational if and only if
+       the real number is.  Compare ~ irrsub .  Ported from theorem
+       "irrational__sub__ratCast__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irrsubqb $p |- ( ( A e. RR /\ B e. QQ ) -> ( ( A - B ) e. ( RR \ QQ )
+        <-> A e. ( RR \ QQ ) ) ) $=
+      ( cr wcel cq wa cmin co cdif caddc cc simpl recnd adantr simpr qcn simplr
+      syl syl2anc ex npcand irradd eqeltrrd irrsub impbid ) ACDZBEDZFZABGHZCEIZ
+      DZAUJDZUHUKULUHUKFZUIBJHZAUJUMABUHAKDUKUHAUFUGLMNUHBKDZUKUHUGUOUFUGOBPRNU
+      AUMUKUGUNUJDUHUKOUFUGUKQUIBUBSUCTUHULUKUHULFULUGUKUHULOUFUGULQABUDSTUE $.
+  $}
+
+  ${
+    $( If a quotient of real numbers is irrational, then the dividend or the
+       divisor is irrational.  Compare ~ irrmulcases .  Ported from theorem
+       "Irrational.div__cases" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irrdivcases $p |- ( ( ( A e. RR /\ B e. RR /\ B =/= 0 ) /\ ( A / B ) e.
+        ( RR \ QQ ) ) -> ( A e. ( RR \ QQ ) \/ B e. ( RR \ QQ ) ) ) $=
+      ( cr wcel cc0 wne w3a cdiv co cq cdif wa c1 simpl1 simpl2 simpl3 rereccld
+      wo cmul recnd divrecd eqeltrrd irrmulcases syl3anc irrrecb syl2anc orbi2d
+      simpr wb mpbid ) ACDZBCDZBEFZGZABHIZCJKZDZLZAUPDZMBHIZUPDZRZUSBUPDZRURUKU
+      TCDAUTSIZUPDVBUKULUMUQNZURBUKULUMUQOZUKULUMUQPZQURUOVDUPURABURAVETURBVFTV
+      GUAUNUQUHUBAUTUCUDURVAVCUSURULUMVAVCUIVFVGBUEUFUGUJ $.
+  $}
+
+  ${
+    $( A nonzero rational number divided by an irrational number is
+       irrational.  Compare ~ irrdiv .  Ported from theorem
+       "Irrational.ratCast__div" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qdivirr $p |- ( ( A e. ( RR \ QQ ) /\ B e. QQ /\ B =/= 0 ) -> ( B / A )
+        e. ( RR \ QQ ) ) $=
+      ( cr cq cdif wcel cc0 wne w3a cdiv co c1 cmul cc simp2 simp1 eldifi recnd
+      qcn syl irrne0 divrecd reccld mulcomd eqtrd irrrec irrmul syl3anc eqeltrd
+      simp3 ) ACDEZFZBDFZBGHZIZBAJKZLAJKZBMKZUKUOUPBUQMKURUOBAUOUMBNFULUMUNOZBS
+      TZUOAUOULACFULUMUNPZACDQTRZUOULAGHVAAUATZUBUOBUQUTUOAVBVCUCUDUEUOUQUKFZUM
+      UNURUKFUOULVDVAAUFTUSULUMUNUJUQBUGUHUI $.
+  $}
+
+  ${
+    $( If a rational number divided by a nonzero real number is irrational,
+       then the real number is irrational.  Compare ~ irrdivcases .  Ported
+       from theorem "Irrational.of__ratCast__div" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irrofqdiv $p |- ( ( ( B e. QQ /\ A e. RR /\ A =/= 0 ) /\ ( B / A ) e. (
+        RR \ QQ ) ) -> A e. ( RR \ QQ ) ) $=
+      ( cq wcel cr cc0 wne w3a cdiv co wa wn simpl1 elndif syl wo simpl2 simpl3
+      cdif qre 3jca simpr irrdivcases syl2anc ord mpd ) BCDZAEDZAFGZHZBAIJECSZD
+      ZKZBUKDZLZAUKDZUMUGUOUGUHUIULMZBCENOUMUNUPUMBEDZUHUIHULUNUPPUMURUHUIUMUGU
+      RUQBTOUGUHUIULQUGUHUIULRUAUJULUBBAUCUDUEUF $.
+  $}
+
+  ${
+    $( If an integer power of a nonzero real number is irrational, then the
+       number is irrational.  Compare ~ irrofexp .  Ported from theorem
+       "Irrational.of__zpow" in Lean's Mathlib
+       (Mathlib.NumberTheory.Real.Irrational).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irrofexpz $p |- ( ( ( A e. RR /\ A =/= 0 /\ N e. ZZ ) /\ ( A ^ N ) e. (
+        RR \ QQ ) ) -> A e. ( RR \ QQ ) ) $=
+      ( cr wcel cc0 wne cz w3a cexp co cq cdif wa simpl1 wn simpr eldifn simpl2
+      syl adantr simpl3 qexpclz syl3anc ex mtod eldifd ) ACDZAEFZBGDZHZABIJZCKL
+      DZMZACKUGUHUIULNUMAKDZUKKDZUMULUOOUJULPUKCKQSUMUNUOUMUNMUNUHUIUOUMUNPUMUH
+      UNUGUHUIULRTUMUIUNUGUHUIULUATABUBUCUDUEUF $.
+  $}
+
   $( The square root of 2 exists and is a real number.  (Contributed by NM,
      3-Dec-2004.) $)
   sqrt2re $p |- ( sqrt ` 2 ) e. RR $=

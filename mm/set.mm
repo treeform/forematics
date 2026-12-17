@@ -90503,6 +90503,247 @@ $)
   $}
 
   ${
+    $( A class is a subclass of ordinal one iff it is zero or one.  Compare
+       ~ sssn and ~ el1o .  Ported from theorem "Order.le__succ__bot__iff" in
+       Lean's Mathlib (Mathlib.Order.SuccPred.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ss1o $p |- ( A C_ 1o <-> ( A = (/) \/ A = 1o ) ) $=
+      ( c1o wss c0 wceq csn wo df1o2 sseq2i sssn bitri eqeq2i orbi2i bitr4i ) A
+      BCZADEZADFZEZGZPABEZGOAQCSBQAHIADJKTRPBQAHLMN $.
+  $}
+
+  ${
+    $( Ordinal exponentiation with zero base is at most one.  Compare ~ oe0m
+       .  Ported from theorem "Ordinal.zero__opow__le" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oe0mss $p |- ( A e. On -> ( (/) ^o A ) C_ 1o ) $=
+      ( con0 wcel c0 coe co c1o cdif oe0m difss eqsstrdi ) ABCDAEFGAHGAIGAJK $.
+  $}
+
+  ${
+    $( An ordinal power with base at most one is at most one.  Compare ~
+       oe0mss and ~ oe1m .  Ported from theorem "Ordinal.opow__le__one" in
+       Lean's Mathlib (Mathlib.SetTheory.Ordinal.Exponential).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    oess1o $p |- ( B e. On -> ( A C_ 1o -> ( A ^o B ) C_ 1o ) ) $=
+      ( c1o wss c0 wceq wo con0 wcel coe co biimpi oe0mss oveq1 sseq1d biimprcd
+      ss1o wi syl oe1m eqimssd jaod syl5 ) ACDZAEFZACFZGZBHIZABJKZCDZUDUGAQLUHU
+      EUJUFUHEBJKZCDZUEUJRBMUEUJULUEUIUKCAEBJNOPSUHCBJKZCDZUFUJRUHUMCBTUAUFUJUN
+      UFUIUMCACBJNOPSUBUC $.
+  $}
+
+  ${
+    $( An ordinal power is greater than one iff the base is greater than one
+       and the exponent is nonzero.  Compare ~ oeordi and ~ oess1o .  Ported
+       from theorem "Ordinal.one__lt__opow" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oe1elb $p |- ( ( A e. On /\ B e. On ) -> ( 1o e. ( A ^o B ) <-> ( 1o e.
+        A /\ B =/= (/) ) ) ) $=
+      ( con0 wcel wa c1o coe co c0 wn wss wb 1on ontri1 mpan2 adantr wi wceq ex
+      syl oess1o adantl oecl sylibd sylbird con4d onirri oveq2 sylan9eqr eleq2d
+      wne oe0 mtbiri necon2ad jcad simpll simprr simplr on0eln0 mpbird c2o cdif
+      simprl ondif2 sylanbrc oeordi syl2anc mpd eqeltrrd impbid ) ACDZBCDZEZFAB
+      GHZDZFADZBIUKZEZVMVOVPVQVMVPVOVMVPJZAFKZVOJZVKVTVSLZVLVKFCDZWBMAFNOPVMVTV
+      NFKZWAVLVTWDQVKABUAUBVMVNCDZWDWALZABUCWEWCWFMVNFNOTUDUEUFVKVOVQQVLVKVOBIV
+      KBIRZWAVKWGEZVOFFDFMUGWHVNFFWGVKVNAIGHZFBIAGUHAULZUIUJUMSUNPUOVMVRVOVMVRE
+      ZWIFVNWKVKWIFRVKVLVRUPZWJTWKIBDZWIVNDZWKWMVQVMVPVQUQWKVLWMVQLVKVLVRURZBUS
+      TUTWKVLACVAVBDZWMWNQWOWKVKVPWPWLVMVPVQVCAVDVEIBAVFVGVHVISVJ $.
+  $}
+
+  ${
+    $( An ordinal power is zero iff the base is zero and the exponent is
+       nonzero.  Compare ~ oa00 , ~ om00 and ~ oe0m1 .  Ported from theorem
+       "Ordinal.opow__eq__zero" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oe00 $p |- ( ( A e. On /\ B e. On ) -> ( ( A ^o B ) = (/) <-> ( A = (/)
+        /\ B =/= (/) ) ) ) $=
+      ( con0 wcel wa coe co c0 wceq wb simpr oveq1d eqeq1d simplr oe0m1 on0eln0
+      wne syl bitrd neneqd bitr3d biantrurd simpll mpbird oen0 syl2anc intnanrd
+      simpl ne0i 2falsed pm2.61dane ) ACDZBCDZEZABFGZHIZAHIZBHQZEZJAHUNUQEZUPUR
+      USUTUPHBFGZHIZURUTUOVAHUTAHBFUNUQKZLMUTUMVBURJULUMUQNUMHBDVBURBOBPUARSUTU
+      QURVCUBSUNAHQZEZUPUSVEUOHVEHUODZUOHQVEUNHADZVFUNVDUHVEVGVDUNVDKZVEULVGVDJ
+      ULUMVDUCAPRUDABUEUFUOHUIRTVEUQURVEAHVHTUGUJUK $.
+  $}
+
+  ${
+    $( An ordinal power is one iff the base is one or the exponent is zero.
+       Compare ~ oe1m , ~ oe0 and ~ oe1elb .  Ported from theorem
+       "Ordinal.opow__eq__one__iff" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oeeq1b $p |- ( ( A e. On /\ B e. On ) -> ( ( A ^o B ) = 1o <-> ( A = 1o
+        \/ B = (/) ) ) ) $=
+      ( con0 wcel wa coe co c1o wceq c0 wo simpr wne wn adantr mtbid idd jctird
+      wb ex olcd 1n0 neeq1d mpbiri neneqd oe00 mtod onirri eleq2d mtbiri oe1elb
+      wss 1on simplll ontri1 mpan2 syl mpbird ss1o sylib ord orcd pm2.61dane wi
+      mpd oveq1 oe1m sylan9eqr adantl oveq2 oe0 jaod impbid ) ACDZBCDZEZABFGZHI
+      ZAHIZBJIZKZVPVRWAVPVREZWABJWBVTEVTVSWBVTLUAWBBJMZEZVSVTWDAJIZNVSWDWEWEWCE
+      ZWBWFNWCWBVQJIZWFWBVQJWBVQJMHJMUBWBVQHJVPVRLZUCUDUEVPWGWFSVRABUFOPOWDWEWE
+      WCWDWEQWBWCLZRUGWDWEVSWDAHULZWEVSKWDWJHADZNZWDWKWKWCEZWBWMNWCWBHVQDZWMWBW
+      NHHDHUMUHWBVQHHWHUIUJVPWNWMSVRABUKOPOWDWKWKWCWDWKQWIRUGWDVNWJWLSZVNVOVRWC
+      UNVNHCDWOUMAHUOUPUQURAUSUTVAVEVBVCTVPVSVRVTVOVSVRVDVNVOVSVRVSVOVQHBFGHAHB
+      FVFBVGVHTVIVNVTVRVDVOVNVTVRVTVNVQAJFGHBJAFVJAVKVHTOVLVM $.
+  $}
+
+  ${
+    $( Weak ordering property of ordinal exponentiation in the base.
+       Compare ~ oewordri , which has a strict hypothesis.  Ported from theorem
+       "Ordinal.opow__le__opow__left" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oewordri2 $p |- ( ( A e. On /\ B e. On /\ C e. On ) -> ( A C_ B -> ( A
+        ^o C ) C_ ( B ^o C ) ) ) $=
+      ( con0 wcel w3a wss wceq wo co wb onsseleq 3adant3 oewordri 3adant1 oveq1
+      coe wi eqimssd a1i jaod sylbid ) ADEZBDEZCDEZFZABGZABEZABHZIZACQJZBCQJZGZ
+      UCUDUGUJKUEABLMUFUHUMUIUDUEUHUMRUCABCNOUIUMRUFUIUKULABCQPSTUAUB $.
+  $}
+
+  ${
+    $( Weak ordering property of ordinal exponentiation in both arguments.
+       Compare ~ oewordi and ~ oewordri2 .  Ported from theorem
+       "Ordinal.opow__le__opow" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oeword12 $p |- ( ( ( A e. On /\ B e. On ) /\ ( C e. On /\ D e. On ) /\
+        (/) e. C ) -> ( ( A C_ C /\ B C_ D ) -> ( A ^o B ) C_ ( C ^o D ) ) ) $=
+      ( con0 wcel wa c0 w3a wss coe co wi simp1l simp2l simp1r oewordri2 simp2r
+      syl3anc simp3 oewordi syl31anc anim12d sstr syl6 ) AEFZBEFZGZCEFZDEFZGZHC
+      FZIZACJZBDJZGABKLZCBKLZJZUQCDKLZJZGUPUSJUMUNURUOUTUMUFUIUGUNURMUFUGUKULNU
+      HUIUJULOZUFUGUKULPZACBQSUMUGUJUIULUOUTMVBUHUIUJULRVAUHUKULTBDCUAUBUCUPUQU
+      SUDUE $.
+  $}
+
+  ${
+    $( An ordinal greater than one is less than its power with an exponent
+       greater than one.  Compare ~ oe1 and ~ oeordi .  Ported from theorem
+       "Ordinal.left__lt__opow" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oeord1 $p |- ( ( A e. On /\ B e. On ) -> ( ( 1o e. A /\ 1o e. B ) -> A
+        e. ( A ^o B ) ) ) $=
+      ( con0 wcel wa c1o coe co wceq simpll oe1 syl simprr c2o wi simplr simprl
+      cdif ondif2 sylanbrc oeordi syl2anc mpd eqeltrrd ex ) ACDZBCDZEZFADZFBDZE
+      ZAABGHZDUHUKEZAFGHZAULUMUFUNAIUFUGUKJZAKLUMUJUNULDZUHUIUJMUMUGACNRDZUJUPO
+      UFUGUKPUMUFUIUQUOUHUIUJQASTFBAUAUBUCUDUE $.
+  $}
+
+  ${
+    $( Ordinal exponentiation to one plus an ordinal.  Compare ~ oeoa and ~
+       oesuc .  Ported from theorem "Ordinal.opow__one__add" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oe1oa $p |- ( ( A e. On /\ B e. On ) -> ( A ^o ( 1o +o B ) ) = ( A .o (
+        A ^o B ) ) ) $=
+      ( con0 wcel wa c1o coa co coe comu wceq 1on oeoa mp3an2 oe1 adantr oveq1d
+      eqtrd ) ACDZBCDZEZAFBGHIHZAFIHZABIHZJHZAUDJHSFCDTUBUEKLAFBMNUAUCAUDJSUCAK
+      TAOPQR $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( An ordinal power with a limit base and a nonzero exponent is a limit
+       ordinal.  Compare ~ oelimcl and ~ omlimcl .  Ported from theorem
+       "Ordinal.isSuccLimit__opow__left" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Exponential).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oelimcl2 $p |- ( ( ( A e. On /\ Lim A ) /\ ( B e. On /\ B =/= (/) ) )
+        -> Lim ( A ^o B ) ) $=
+      ( vx con0 wcel wlim wa c0 wne wceq cvv coe co syl2anc simpll syl syl21anc
+      wi wb limeq cv csuc wrex simprl onzsl sylib simprr neneqd pm2.21d simplll
+      w3o comu simpr oecl simpllr 0ellim oen0 omlimcl mpbird biimprcd rexlimdva
+      oesuc oveq2 c2o cdif c1o simplr 1ellim ondif2 sylanbrc oelimcl 3jaod mpd
+      ex ) ADEZAFZGZBDEZBHIZGZGZBHJZBCUAZUBZJZCDUCZBKEBFGZUKZABLMZFZWAVRWHVQVRV
+      SUDCBUEUFWAWBWJWFWGWAWBWJWABHVQVRVSUGUHUIWAWEWJCDWAWCDEZGZAWDLMZFZWEWJRWL
+      WNAWCLMZAULMZFZWLWODEZVQHWOEZWQWLVOWKWRVOVPVTWKUJZWAWKUMZAWCUNNVQVTWKOWLV
+      OWKHAEZWSWTXAWLVPXBVOVPVTWKUOAUPPAWCUQQWOADURQWLWMWPJZWNWQSWLVOWKXCWTXAAW
+      CVBNWMWPTPUSWEWJWNWEWIWMJWJWNSBWDALVCWIWMTPUTPVAWAADVDVEEZWGWJRWAVOVFAEZX
+      DVOVPVTOWAVPXEVOVPVTVGAVHPAVIVJXDWGWJABKVKVNPVLVM $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $( Adding a natural number on the right preserves and reflects the
+       ordering of ordinals.  Compare ~ oawordri and ~ oaword .  Ported from
+       theorem "Ordinal.add__le__add__iff__right" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Arithmetic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oawordrnn $p |- ( ( A e. On /\ B e. On /\ C e. _om ) -> ( A C_ B <-> (
+        A +o C ) C_ ( B +o C ) ) ) $=
+      ( vx con0 wcel wss coa co wb wi csuc wceq oveq2 sseq12d bibi2d imbi2d syl
+      c0 syl2anc vy com wa oa0 adantr adantl bicomd word simprl simpl nnon oacl
+      eloni simprr ordsucsssuc oasuc bitr4d pm5.74da biimpd finds impcom 3impa
+      cv ) AEFZBEFZCUBFZABGZACHIZBCHIZGZJZVFVDVEUCZVKVLVGADVCZHIZBVMHIZGZJZKVLV
+      GASHIZBSHIZGZJZKVLVGAUAVCZHIZBWBHIZGZJZKZVLVGAWBLZHIZBWHHIZGZJZKZVLVKKDUA
+      CVMSMZVQWAVLWNVPVTVGWNVNVRVOVSVMSAHNVMSBHNOPQVMWBMZVQWFVLWOVPWEVGWOVNWCVO
+      WDVMWBAHNVMWBBHNOPQVMWHMZVQWLVLWPVPWKVGWPVNWIVOWJVMWHAHNVMWHBHNOPQVMCMZVQ
+      VKVLWQVPVJVGWQVNVHVOVIVMCAHNVMCBHNOPQVLVTVGVLVRAVSBVDVRAMVEAUDUEVEVSBMVDB
+      UDUFOUGWBUBFZWGWMWRVLWFWLWRVLUCZWEWKVGWSWEWCLZWDLZGZWKWSWCUHZWDUHZWEXBJWS
+      WCEFZXCWSVDWBEFZXEWRVDVEUIZWSWRXFWRVLUJWBUKRZAWBULTWCUMRWSWDEFZXDWSVEXFXI
+      WRVDVEUNZXHBWBULTWDUMRWCWDUOTWSWIWTWJXAWSVDXFWIWTMXGXHAWBUPTWSVEXFWJXAMXJ
+      XHBWBUPTOUQPURUSUTVAVB $.
+  $}
+
+  ${
+    $( Right cancellation of a natural number in ordinal addition.  Compare
+       ~ oacan and ~ oawordrnn .  Ported from theorem
+       "Ordinal.add__right__cancel" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Arithmetic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oacanrnn $p |- ( ( A e. On /\ B e. On /\ C e. _om ) -> ( ( A +o C ) = (
+        B +o C ) <-> A = B ) ) $=
+      ( con0 wcel com w3a wceq coa co wss oawordrnn 3com12 anbi12d eqss 3bitr4g
+      wa wb bicomd ) ADEZBDEZCFEZGZABHZACIJZBCIJZHZUCABKZBAKZQUEUFKZUFUEKZQUDUG
+      UCUHUJUIUKABCLUATUBUIUKRBACLMNABOUEUFOPS $.
+  $}
+
+  ${
     $d a d e w x y z A $.  $d a d e w x y z B $.  $d a d e D $.  $d a d e E $.
     $d a d e w y z X $.
     oeeu.1 $e |- X = U. |^| { x e. On | B e. ( A ^o x ) } $.

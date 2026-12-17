@@ -172548,6 +172548,221 @@ $)
       USUTVA $.
   $}
 
+  ${
+    $( Two classes in one-to-one correspondence have the same size, even
+       proper classes.  Compare ~ hasheqf1oi , which needs a set domain.
+       Ported from theorem "Fintype.card__of__bijective" in Lean's Mathlib
+       (Mathlib.Data.Fintype.Card).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1ohasheq $p |- ( F : A -1-1-onto-> B -> ( # ` A ) = ( # ` B ) ) $=
+      ( wf1o cvv wcel chash cfv wa cen wbr f1oeng hasheni syl ex com12 wn fvprc
+      wceq c0 simpr ccnv f1ocnv sylan2 relen brrelex2i expcom con3d imp pm2.61d
+      eqtr4d ) ABCDZAEFZAGHZBGHZSZUMULUPUMULUPUMULIABJKUPABECLABMNOPULUMQZUPULU
+      QIZUNTUOURUQUNTSULUQUAAGRNURBEFZQZUOTSULUQUTULUSUMUSULUMUSULIBAJKZUMULUSB
+      ACUBZDVAABCUCBAEVBLUDBAJUEUFNUGUHUIBGRNUKOUJ $.
+  $}
+
+  ${
+    $( A function into a finite set is a bijection iff it is one-to-one and
+       its domain has the size of the codomain.  Compare ~ f1finf1o .  Ported
+       from theorem "Fintype.bijective__iff__injective__and__card" in Lean's
+       Mathlib (Mathlib.Data.Fintype.EquivFin).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1ohashf1b $p |- ( B e. Fin -> ( F : A -1-1-onto-> B <-> ( F : A -1-1->
+        B /\ ( # ` A ) = ( # ` B ) ) ) ) $=
+      ( cfn wcel wf1o wf1 chash cfv wceq wa wi f1ohasheq jca a1i simprl syl2anc
+      f1of1 wb mpbid cen wbr simprr simpl f1fi hashen f1finf1o ex impbid ) BDEZ
+      ABCFZABCGZAHIBHIJZKZUKUNLUJUKULUMABCRABCMNOUJUNUKUJUNKZULUKUJULUMPZUOABUA
+      UBZUJULUKSUOUMUQUJULUMUCUOADEZUJUMUQSUOUJULURUJUNUDZUPABCUEQUSABUFQTUSABC
+      UGQTUHUI $.
+  $}
+
+  ${
+    $( A function on a finite set is a bijection iff it is onto and its
+       domain has the size of the codomain.  Compare ~ fofinf1o .  Ported from
+       theorem "Fintype.bijective__iff__surjective__and__card" in Lean's
+       Mathlib (Mathlib.Data.Fintype.EquivFin).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1ohashfob $p |- ( A e. Fin -> ( F : A -1-1-onto-> B <-> ( F : A
+        -onto-> B /\ ( # ` A ) = ( # ` B ) ) ) ) $=
+      ( cfn wcel wf1o wfo chash cfv wceq wa wi f1ohasheq jca a1i cen wbr simprl
+      f1ofo syl2anc simprr wb simpl fofi hashen mpbid fofinf1o syl3anc impbid
+      ex ) ADEZABCFZABCGZAHIBHIJZKZULUOLUKULUMUNABCSABCMNOUKUOULUKUOKZUMABPQZBD
+      EZULUKUMUNRZUPUNUQUKUMUNUAUPUKURUNUQUBUKUOUCZUPUKUMURUTUSABCUDTZABUETUFVA
+      ABCUGUHUJUI $.
+  $}
+
+  ${
+    $( A one-to-one function into a finite set that is no larger than its
+       domain is a bijection.  Compare ~ f1finf1o .  Ported from theorem
+       "Finset.surjOn__of__injOn__of__card__le" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1hashlef1o $p |- ( ( B e. Fin /\ F : A -1-1-> B /\ ( # ` B ) <_ ( # `
+        A ) ) -> F : A -1-1-onto-> B ) $=
+      ( cfn wcel wf1 chash cfv cle wbr w3a wf1o simp2 wb syl2anc cn0 hashcl syl
+      nn0red mpbid cen wceq cdom simp1 f1domg sylc hashdom mpbird simp3 letri3d
+      f1fi mpbir2and hashen f1finf1o ) BDEZABCFZBGHZAGHZIJZKZUPABCLZUOUPUSMZUTA
+      BUAJZUOUPVANUTURUQUBZVCUTVDURUQIJZUSUTVEABUCJZUTUOUPVFUOUPUSUDZVBABDCUEUF
+      UTADEZUOVEVFNUTUOUPVHVGVBABCUKOZVGABDUGOUHUOUPUSUIUTURUQUTURUTVHURPEVIAQR
+      SUTUQUTUOUQPEVGBQRSUJULUTVHUOVDVCNVIVGABUMOTVGABCUNOT $.
+  $}
+
+  ${
+    $( A function from a finite set onto a set that is no smaller than its
+       domain is a bijection.  Compare ~ fofinf1o .  Ported from theorem
+       "Finset.injOn__of__surjOn__of__card__le" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fohashlef1o $p |- ( ( A e. Fin /\ F : A -onto-> B /\ ( # ` A ) <_ ( # `
+        B ) ) -> F : A -1-1-onto-> B ) $=
+      ( cfn wcel wfo chash cfv cle wbr w3a cen wf1o simp2 syl2anc wb cn0 hashcl
+      syl nn0red wceq simp3 cdom simp1 fodomfi hashdom mpbird letri3d mpbir2and
+      fofi hashen mpbid fofinf1o syl3anc ) ADEZABCFZAGHZBGHZIJZKZUPABLJZBDEZABC
+      MUOUPUSNZUTUQURUAZVAUTVDUSURUQIJZUOUPUSUBUTVEBAUCJZUTUOUPVFUOUPUSUDZVCABC
+      UEOUTVBUOVEVFPUTUOUPVBVGVCABCUJOZVGBADUFOUGUTUQURUTUQUTUOUQQEVGARSTUTURUT
+      VBURQEVHBRSTUHUIUTUOVBVDVAPVGVHABUKOULVHABCUMUN $.
+  $}
+
+  ${
+    $( The size of the union of two finite sets is the sum of their sizes
+       iff they are disjoint.  Compare ~ hashun and ~ hashuninadd .  Ported
+       from theorem "Finset.card__union__eq__card__add__card" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashuneqb $p |- ( ( A e. Fin /\ B e. Fin ) -> ( ( # ` ( A u. B ) ) = (
+        ( # ` A ) + ( # ` B ) ) <-> ( A i^i B ) = (/) ) ) $=
+      ( cfn wcel wa cun chash cfv caddc co wceq cin cc0 cc wb cn0 hashcl nn0cnd
+      syl bitrd hashuninadd eqcomd eqeq2d eqcom unfi infi addid0 syl2anc bitrid
+      c0 simpl hasheq0 ) ACDZBCDZEZABFZGHZAGHBGHIJZKZABLZGHZMKZUTUJKZUOUSUQUQVA
+      IJZKZVBUOURVDUQUOVDURABUAUBUCVEVDUQKZUOVBUQVDUDUOUQNDVANDVFVBOUOUQUOUPCDU
+      QPDABUEUPQSRUOVAUOUTCDZVAPDUOUMVGUMUNUKABUFSZUTQSRUQVAUGUHUITUOVGVBVCOVHU
+      TCULST $.
+  $}
+
+  ${
+    $( The union of two finite sets that meet is smaller than the sum of
+       their sizes.  Compare ~ hashun2 and ~ hashuneqb .  Ported from theorem
+       "Set.ncard__union__lt" in Lean's Mathlib (Mathlib.Data.Set.Card).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    hashunlt $p |- ( ( A e. Fin /\ B e. Fin /\ ( A i^i B ) =/= (/) ) -> ( #
+        ` ( A u. B ) ) < ( ( # ` A ) + ( # ` B ) ) ) $=
+      ( cfn wcel cin c0 wne w3a cun chash cfv caddc wbr syl2anc wceq cn0 hashcl
+      co syl nn0red clt simp1 simp2 hashun2 simp3 wb hashuneqb necon3bid mpbird
+      cle necomd unfi readdcld ltlend mpbir2and ) ACDZBCDZABEZFGZHZABIZJKZAJKZB
+      JKZLRZUAMVBVEUJMZVEVBGUTUPUQVFUPUQUSUBZUPUQUSUCZABUDNUTVBVEUTVBVEGUSUPUQU
+      SUEUTVBVEURFUTUPUQVBVEOURFOUFVGVHABUGNUHUIUKUTVBVEUTVBUTVACDZVBPDUTUPUQVI
+      VGVHABULNVAQSTUTVCVDUTVCUTUPVCPDVGAQSTUTVDUTUQVDPDVHBQSTUMUNUO $.
+  $}
+
+  ${
+    $( The diagonal ` ( _I |`` A ) ` of a set has the size of the set.
+       Ported from theorem "Finset.diag__card" in Lean's Mathlib
+       (Mathlib.Data.Finset.Prod).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashresi $p |- ( A e. V -> ( # ` ( _I |` A ) ) = ( # ` A ) ) $=
+      ( wcel cid cres chash cfv cdm cvv wfun wceq resiexg funi funres ax-mp a1i
+      hashfundm syl2anc dmresi fveq2i eqtrdi ) ABCZDAEZFGZUCHZFGZAFGUBUCICUCJZU
+      DUFKABLUGUBDJUGMADNOPUCIQRUEAFASTUA $.
+  $}
+
+  ${
+    $( The off-diagonal part of the square of a finite set has size the
+       square of its size minus its size.  Compare ~ hashresi .  Ported from
+       theorem "Finset.offDiag__card" in Lean's Mathlib
+       (Mathlib.Data.Finset.Prod).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashxpdifi $p |- ( A e. Fin -> ( # ` ( ( A X. A ) \ _I ) ) = ( ( ( # `
+        A ) x. ( # ` A ) ) - ( # ` A ) ) ) $=
+      ( cfn wcel cxp cid cdif cfv cin cmin co cmul wceq xpfi anidms hashdif syl
+      chash hashxp cres eqtri incom idinxpres inidm reseq2i fveq2i eqtrid eqtrd
+      hashresi oveq12d ) ABCZAADZEFQGZUKQGZUKEHZQGZIJZAQGZUQKJZUQIJUJUKBCZULUPL
+      UJUSAAMNUKEOPUJUMURUOUQIUJUMURLAARNUJUOEASZQGUQUNUTQUNEAAHZSZUTUNEUKHVBUK
+      EUAAAUBTVAAEAUCUDTUEABUHUFUIUG $.
+  $}
+
+  ${
+    $( Exchanging an element of a finite set for an element outside it keeps
+       the size.  Compare ~ hashunsng and ~ hashdifsn .  Ported from theorem
+       "Set.ncard__exchange" in Lean's Mathlib (Mathlib.Data.Set.Card).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    hashdifsnun $p |- ( ( A e. Fin /\ X e. ( V \ A ) /\ Y e. A ) -> ( # ` (
+        ( A \ { Y } ) u. { X } ) ) = ( # ` A ) ) $=
+      ( cfn wcel cdif w3a csn cun chash cfv c1 co caddc wceq syl eldifi eqtrd
+      wn wa simp1 diffi simp2 eldifn con3i jca wi hashunsng mpd simp3 hashdifsn
+      cmin syl2anc oveq1d cn0 hashcl nn0cnd 1cnd npcand ) AEFZCBAGFZDAFZHZADIZG
+      ZCIJKLZAKLZMUMNZMONZVHVDVGVFKLZMONZVJVDVFEFZCVFFZTZUAZVGVLPZVDVMVOVDVAVMV
+      AVBVCUBZAVEUCQVDCAFZTZVOVDVBVTVAVBVCUDZCBAUEQVNVSCAVERUFQUGVDCBFZVPVQUHVD
+      VBWBWACBARQVFCBUIQUJVDVKVIMOVDVAVCVKVIPVRVAVBVCUKADULUNUOSVDVHMVDVHVDVAVH
+      UPFVRAUQQURVDUSUTS $.
+  $}
+
+  ${
+    $( The intersection of a singleton with a class has at most one element.
+       Compare ~ hashsnle1 .  Ported from theorem
+       "Finset.card__singleton__inter" in Lean's Mathlib
+       (Mathlib.Data.Finset.Card).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashsninle1 $p |- ( # ` ( { X } i^i A ) ) <_ 1 $=
+      ( csn cin chash cfv cle wbr c1 cvv wcel wss snex inss1 mp2an ax-mp hashcl
+      cfn cn0 nn0rei hashss hashsnlei simpri simpli infi 1re letri ) BCZADZEFZU
+      HEFZGHZUKIGHZUJIGHUHJKUIUHLULBMUHANUHUIJUAOUHRKZUMBUBZUCUJUKIUJUIRKZUJSKU
+      NUPUNUMUOUDZUHAUEPUIQPTUKUNUKSKUQUHQPTUFUGO $.
+  $}
+
+  ${
+    $( The difference of a finite set and a subclass is smaller than the set
+       iff the subclass is nonempty.  Compare ~ hashssdif .  Ported from
+       theorem "Finset.card__compl__lt__iff__nonempty" in Lean's Mathlib
+       (Mathlib.Data.Fintype.Card).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashssdiflt $p |- ( ( A e. Fin /\ B C_ A ) -> ( ( # ` ( A \ B ) ) < ( #
+        ` A ) <-> B =/= (/) ) ) $=
+      ( cfn wcel wss wa cdif chash cfv clt wbr cmin co cr wb cn0 syl2anc hashcl
+      syl nn0red c0 wne hashssdif breq1d cc0 simpl simpr ssfi ltsubpos hashneq0
+      bitr3d bitrd ) ACDZBAEZFZABGHIZAHIZJKUQBHIZLMZUQJKZBUAUBZUOUPUSUQJABUCUDU
+      OUEURJKZUTVAUOURNDUQNDVBUTOUOURUOBCDZURPDUOUMUNVCUMUNUFZUMUNUGABUHQZBRSTU
+      OUQUOUMUQPDVDARSTURUQUIQUOVCVBVAOVEBCUJSUKUL $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

@@ -195649,6 +195649,196 @@ $)
   $}
 
   ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $d x y ph $.
+    hashfiber.hf $e |- ( ph -> F : A --> B ) $.
+    hashfiber.ha $e |- ( ph -> A e. Fin ) $.
+    hashfiber.hb $e |- ( ph -> B e. Fin ) $.
+    $( The size of a finite set is the sum of the sizes of the fibers of a
+       function from it to a finite set.  Compare ~ hashrabrex .  Ported from
+       theorem "Finset.card__eq__sum__card__fiberwise" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashfiber $p |- ( ph -> ( # ` A ) = sum_ y e. B ( # ` { x e. A | ( F `
+        x ) = y } ) ) $=
+      ( chash cfv cv wceq wrex crab csu wral wcel wa cfn ffvelcdmda clel5 sylib
+      ralrimiva rabid2 sylibr fveq2d rabfi syl adantr invdisjrab a1i hashrabrex
+      wdisj eqtrd ) ADJKBLZFKZCLZMZCENZBDOZJKEUSBDOZJKCPADVAJAUTBDQDVAMAUTBDAUP
+      DRSUQERUTADEUPFGUACEUQUBUCUDUTBDUEUFUGAUSBCDEIAVBTRZURERADTRVCHUSBDUHUIUJ
+      CEVBUNABCEDUQUKULUMUO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $d x y ph $.
+    $d x y N $.
+    hashfiberle.hf $e |- ( ph -> F : A --> B ) $.
+    hashfiberle.ha $e |- ( ph -> A e. Fin ) $.
+    hashfiberle.hb $e |- ( ph -> B e. Fin ) $.
+    hashfiberle.hn $e |- ( ph -> N e. RR ) $.
+    hashfiberle.hl $e |- ( ( ph /\ y e. B ) -> ( # ` { x e. A | ( F ` x ) = y }
+      ) <_ N ) $.
+    $( If every fiber of a function from a finite set to a finite set has at
+       most ` N ` elements, the domain has at most ` N ` times as many elements
+       as the codomain.  Compare ~ hashfiber .  Ported from theorem
+       "Finset.card__le__mul__card__image__of__maps__to" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashfiberle $p |- ( ph -> ( # ` A ) <_ ( ( # ` B ) x. N ) ) $=
+      ( chash cfv cv wceq crab wcel cfn syl csu cmul co cle hashfiber cn0 rabfi
+      wa adantr hashcl nn0red fsumleconst eqbrtrd ) ADMNEBOFNCOZPZBDQZMNZCUAEMN
+      GUBUCUDABCDEFHIJUEAEUQGCJAUNERZUHZUQUSUPSRZUQUFRAUTURADSRUTIUOBDUGTUIUPUJ
+      TUKKLULUM $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $d x y ph $.
+    $d x y N $.
+    hashfiberge.hf $e |- ( ph -> F : A --> B ) $.
+    hashfiberge.ha $e |- ( ph -> A e. Fin ) $.
+    hashfiberge.hb $e |- ( ph -> B e. Fin ) $.
+    hashfiberge.hn $e |- ( ph -> N e. RR ) $.
+    hashfiberge.hl $e |- ( ( ph /\ y e. B ) -> N <_ ( # ` { x e. A | ( F ` x )
+      = y } ) ) $.
+    $( If every fiber of a function from a finite set to a finite set has at
+       least ` N ` elements, the domain has at least ` N ` times as many
+       elements as the codomain.  Compare ~ hashfiberle .  Ported from theorem
+       "Finset.mul__card__image__le__card__of__maps__to" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.Finset).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashfiberge $p |- ( ph -> ( ( # ` B ) x. N ) <_ ( # ` A ) ) $=
+      ( chash cfv cmul co cv wcel cfn syl wceq crab csu cle wa cn0 rabfi adantr
+      hashcl nn0red fsumgeconst hashfiber breqtrrd ) AEMNGOPEBQFNCQZUAZBDUBZMNZ
+      CUCDMNUDAEUQGCJAUNERZUEZUQUSUPSRZUQUFRAUTURADSRUTIUOBDUGTUHUPUITUJKLUKABC
+      DEFHIJULUM $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $d w x y z R $.
+    $d w x y z ph $.
+    hashbipart.ha $e |- ( ph -> A e. Fin ) $.
+    hashbipart.hb $e |- ( ph -> B e. Fin ) $.
+    $( Double counting: summing over ` A ` the number of elements of ` B `
+       related to each element equals summing over ` B ` the number of elements
+       of ` A ` related to each element.  Compare ~ fsumcom2 .  Ported from
+       theorem
+       "Finset.sum__card__bipartiteAbove__eq__sum__card__bipartiteBelow" in
+       Lean's Mathlib (Mathlib.Combinatorics.Enumerative.DoubleCounting).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    hashbipart $p |- ( ph -> sum_ x e. A ( # ` { y e. B | x R y } ) = sum_
+        y e. B ( # ` { x e. A | x R y } ) ) $=
+      ( vw vz cv crab chash cfv csu c1 wcel wa cfn syl wbr breq2 cbvrabv fveq2i
+      cmul co cc wceq rabfi adantr 1cnd fsumconst syl2anc hashcl nn0cnd mulridd
+      cn0 eqtrd eqtr4id sumeq2dv wb elrab anbi2i an12 bitri bitr4i a1i fsumcom2
+      breq1 eqtr4d ) ADBKZCKZFUAZCELZMNZBOZEIKZVLFUAZIDLZPBOZCOZEVMBDLZMNZCOAVP
+      DVKJKZFUAZJELZPCOZBOWAADVOWGBAVKDQZRZVOWFMNZWGVNWFMVMWECJEVLWDVKFUBUCUDWI
+      WGWJPUEUFZWJWIWFSQZPUGQZWGWKUHAWLWHAESQWLHWEJEUITUJZWIUKWFPCULUMWIWJWIWJW
+      IWLWJUQQWNWFUNTUOUPURUSUTADWFEVSBCPGHWNWHVLWFQZRZVLEQZVKVSQZRZVAAWPWQWHVM
+      RZRZWSWPWHWQVMRZRXAWOXBWHWEVMJVLEWDVLVKFUBVBVCWHWQVMVDVEWRWTWQVRVMIVKDVQV
+      KVLFVIVBVCVFVGAWPRUKVHURAEWCVTCAWQRZWCVSMNZVTWBVSMVMVRBIDVKVQVLFVIUCUDXCV
+      TXDPUEUFZXDXCVSSQZWMVTXEUHAXFWQADSQXFGVRIDUITUJZXCUKVSPBULUMXCXDXCXDXCXFX
+      DUQQXGVSUNTUOUPURUSUTVJ $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $d w x y z R $.
+    $d w x y z ph $.
+    $d w x y z M $.
+    $d w x y z N $.
+    hashbipartle.ha $e |- ( ph -> A e. Fin ) $.
+    hashbipartle.hb $e |- ( ph -> B e. Fin ) $.
+    hashbipartle.hm $e |- ( ph -> M e. RR ) $.
+    hashbipartle.hn $e |- ( ph -> N e. RR ) $.
+    hashbipartle.hl $e |- ( ( ph /\ x e. A ) -> M <_ ( # ` { y e. B | x R y } )
+      ) $.
+    hashbipartle.hr $e |- ( ( ph /\ y e. B ) -> ( # ` { x e. A | x R y } ) <_ N
+      ) $.
+    $( Double counting bound: if each element of ` A ` is related to at
+       least ` M ` elements of ` B ` and each element of ` B ` to at most ` N `
+       elements of ` A ` , then ` A ` times ` M ` is at most ` B ` times ` N `
+       in size.  Compare ~ hashbipart .  Ported from theorem
+       "Finset.card__nsmul__le__card__nsmul" in Lean's Mathlib
+       (Mathlib.Combinatorics.Enumerative.DoubleCounting).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashbipartle $p |- ( ph -> ( ( # ` A ) x. M ) <_ ( ( # ` B ) x. N ) )
+        $=
+      ( chash cfv cfn wcel cn0 syl cmul co cv wbr csu hashcl nn0red remulcld wa
+      crab rabfi adantr fsumrecl cle fsumgeconst hashbipart breqtrd fsumleconst
+      letrd ) ADOPZGUAUBZEBUCZCUCZFUDZBDUJZOPZCUEZEOPZHUAUBAUTGAUTADQRZUTSRIDUF
+      TUGKUHAEVFCJAVCERZUIZVFVKVEQRZVFSRAVLVJAVIVLIVDBDUKTULVEUFTUGZUMAVHHAVHAE
+      QRZVHSRJEUFTUGLUHAVADVDCEUJZOPZBUEVGUNADVPGBIAVBDRZUIZVPVRVOQRZVPSRAVSVQA
+      VNVSJVDCEUKTULVOUFTUGKMUOABCDEFIJUPUQAEVFHCJVMLNURUS $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z B $.
+    $d w x y z F $.
+    $d w x y z N $.
+    $d w x y z ph $.
+    hashfibexgt.hf $e |- ( ph -> F : A --> B ) $.
+    hashfibexgt.ha $e |- ( ph -> A e. Fin ) $.
+    hashfibexgt.hb $e |- ( ph -> B e. Fin ) $.
+    hashfibexgt.hn $e |- ( ph -> N e. RR ) $.
+    hashfibexgt.hl $e |- ( ph -> ( ( # ` B ) x. N ) < ( # ` A ) ) $.
+    $( Pigeonhole principle counted by fibers: if a finite set has more than
+       ` N ` times as many elements as the finite codomain of a function on it,
+       some fiber has more than ` N ` elements.  Compare ~ hashfiberle .
+       Ported from theorem
+       "Finset.exists__lt__card__fiber__of__mul__lt__card__of__maps__to" in
+       Lean's Mathlib (Mathlib.Combinatorics.Pigeonhole).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashfibexgt $p |- ( ph -> E. y e. B N < ( # ` { x e. A | ( F ` x ) = y
+        } ) ) $=
+      ( vz cv cfv wceq chash wbr wcel adantr vw crab clt wrex cle wral cmul cfn
+      wn co cn0 hashcl syl nn0red remulcld ltnled mpbid wa wf cr eqeq1d cbvrabv
+      fveq2 eqeq2 rabbidv eqtrid fveq2d breq1d rspccva adantll hashfiberle mtod
+      ex rexnal sylibr notbid cbvrexv sylib rabfi rexbidva mpbird ) AGBNZFOZCNZ
+      PZBDUBZQOZUCRZCEUDWGGUERZUIZCEUDZAUANZFOZMNZPZUADUBZQOZGUERZUIZMEUDZWKAWR
+      MEUFZUIWTAXADQOZEQOZGUGUJZUERZAXDXBUCRXEUILAXDXBAXCGAXCAEUHSZXCUKSJEULUMU
+      NKUOAXBADUHSZXBUKSIDULUMUNUPUQAXAXEAXAURBCDEFGADEFUSXAHTAXGXAITAXFXAJTAGU
+      TSZXAKTXAWDESZWIAWRWIMWDEWNWDPZWQWGGUEXJWPWFQXJWPWCWNPZBDUBWFWOXKUABDWLWB
+      PWMWCWNWLWBFVCVAVBXJXKWEBDWNWDWCVDVEVFVGVHZVIVJVKVMVLWRMEVNVOWSWJMCEXJWRW
+      IXLVPVQVRAWHWJCEAXIURZGWGAXHXIKTXMWGXMWFUHSZWGUKSAXNXIAXGXNIWEBDVSUMTWFUL
+      UMUNUPVTWA $.
+  $}
+
+  ${
     $d x A $.  $d x ph $.
     hashuni.1 $e |- ( ph -> A e. Fin ) $.
     hashuni.2 $e |- ( ph -> A C_ Fin ) $.

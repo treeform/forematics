@@ -209367,6 +209367,58 @@ $)
       NVKWBVFVLVORQULUMUNVPVQWOWAUOVRVS $.
   $}
 
+  ${
+    $d k N $.
+    $d k ph $.
+    geosum0.n $e |- ( ph -> N e. NN0 ) $.
+    $( A geometric sum of zero is zero for zero terms and one otherwise.
+       Compare ~ geoserg .  Ported from theorem "zero__geom__sum" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geosum0 $p |- ( ph -> sum_ k e. ( 0 ..^ N ) ( 0 ^ k ) = if ( N = 0 , 0
+        , 1 ) ) $=
+      ( cc0 co cexp c1 cmin wceq cdiv wne a1i cn0 wcel 1m0e1 simpr oveq2d syl
+      wa cfzo cv csu cif 0cnd 0ne1 0nn0 cuz nn0uz eleqtrdi geoserg exp0d oveq1d
+      oveq12d 1cnd expcld subcld div1d 3eqtrd adantr eqtrd eqtrdi iftrue eqtr4d
+      cfv 1m1e0 ex cn jca elnnne0 sylibr 0exp ifnefalse pm2.61dne ) AECUAFEBUBG
+      FBUCZHECGFZIFZCEJZEHUDZAVOEEGFZVPIFZHEIFZKFVQHKFVQAEBECAUEZEHLAUFMENOAUGM
+      ACNEUHVEDUIUJUKAWAVQWBHKAVTHVPIAEWCULZUMWBHJAPMUNAVQAHVPAUOAECWCDUPUQURUS
+      AVQVSJZCEAVRWEAVRTZVQEVSWFVQHHIFEWFVPHHIWFVPVTHWFCEEGAVRQZRAVTHJVRWDUTVAR
+      VFVBWFVRVSEJWGVREHVCSVDVGACELZWEAWHTZVQHVSWIVQWBHWIVPEHIWICVHOZVPEJWICNOZ
+      WHTWJWIWKWHAWKWHDUTAWHQZVICVJVKCVLSRPVBWIWHVSHJWLCEEHVMSVDVGVNVA $.
+  $}
+
+  ${
+    $d k N $.
+    $d k ph $.
+    geosumm1.n $e |- ( ph -> N e. NN0 ) $.
+    $( A geometric sum of minus one is zero for an even number of terms and
+       one for an odd number.  Compare ~ geoserg .  Ported from theorem
+       "neg__one__geom__sum" in Lean's Mathlib (Mathlib.Algebra.Ring.GeomSum).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    geosumm1 $p |- ( ph -> sum_ k e. ( 0 ..^ N ) ( -u 1 ^ k ) = if ( 2 || N
+        , 0 , 1 ) ) $=
+      ( cc0 co c1 cexp cmin c2 cdiv wbr cc wcel a1i clt cr wa wceq eqtrdi cdvds
+      cfzo cneg cv csu cif neg1cn wne neg1rr neg1lt0 0lt1 wi 0re 1re lttr mp3an
+      mp2an ltneii cn0 cuz cfv nn0uz eleqtrdi geoserg exp0d oveq1d caddc ax-1cn
+      0nn0 subneg 1p1e2 eqtri oveq12d eqtrd simpr m1expe oveq2d 1m1e0 2ne0 div0
+      syl 2cn iftrue eqtr4d ex wn adantr m1expo syl2anc 2div2e1 iffalse pm2.61d
+      cz nn0zd ) AECUBFGUCZBUDHFBUEZGWOCHFZIFZJKFZJCUALZEGUFZAWPWOEHFZWQIFZGWOI
+      FZKFWSAWOBECWOMNAUGOZWOGUHAWOGUIWOEPLZEGPLZWOGPLZUJUKWOQNEQNGQNXFXGRXHULU
+      IUMUNWOEGUOUPUQUROEUSNAVIOACUSEUTVADVBVCVDAXCWRXDJKAXBGWQIAWOXEVEVFXDJSAX
+      DGGVGFZJGMNZXJXDXISVHVHGGVJUQVKVLZOVMVNAWTWSXASZAWTXLAWTRZWSEXAXMWSEJKFZE
+      XMWREJKXMWRGGIFEXMWQGGIXMWTWQGSAWTVOZCVPWAVQVRTVFJMNJEUHXNESWBVSJVTUQTXMW
+      TXAESXOWTEGWCWAWDWEAWTWFZXLAXPRZWSGXAXQWSJJKFGXQWRJJKXQWRXDJXQWQWOGIXQCWM
+      NZXPWQWOSAXRXPACDWNWGAXPVOZCWHWIVQXKTVFWJTXQXPXAGSXSWTEGWKWAWDWEWLVN $.
+  $}
+
   $( A positive integer is an even nonnegative integer iff it is an even
      positive integer.  (Contributed by AV, 30-May-2020.) $)
   nn0enne $p |- ( N e. NN -> ( ( N / 2 ) e. NN0 <-> ( N / 2 ) e. NN ) ) $=

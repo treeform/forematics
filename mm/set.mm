@@ -688472,6 +688472,523 @@ $)
       CVHVIABUFPZVKWNTVLVMVNPABDUGZBHWNWRVOVBVPVQAWTWHWGQXABGVRVBVS $.
   $}
 
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Prime valuations for congruential generators
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    modgcdcongd.a $e |- ( ph -> A e. ZZ ) $.
+    modgcdcongd.b $e |- ( ph -> B e. ZZ ) $.
+    modgcdcongd.m $e |- ( ph -> M e. NN ) $.
+    modgcdcongd.eq $e |- ( ph -> ( A mod M ) = ( B mod M ) ) $.
+    $( Congruent integers have the same greatest common divisor with their
+       positive modulus.  Apply ~ modgcd to both representatives.  (Contributed
+       by Zhi Wang, 30-Nov-2026.) $)
+    modgcdcongd $p |- ( ph -> ( A gcd M ) = ( B gcd M ) ) $=
+      ( cgcd co cmo cz wcel cn wceq modgcd syl2anc oveq1d eqtr3d eqtrd ) ABDIJZ
+      CDKJZDIJZCDIJZABDKJZDIJZUAUCABLMDNMZUFUAOEGBDPQAUEUBDIHRSACLMUGUCUDOFGCDP
+      QT $.
+  $}
+
+  ${
+    pcaddne0.p $e |- ( ph -> K e. Prime ) $.
+    pcaddne0.a $e |- ( ph -> A e. QQ ) $.
+    pcaddne0.b $e |- ( ph -> B e. QQ ) $.
+    pcaddne0.v $e |- ( ph -> ( K pCnt A ) =/= ( K pCnt B ) ) $.
+    $( Two rational numbers with different valuations at the same prime have
+       nonzero sum.  A zero sum would give opposite summands, whose valuations
+       agree by ~ pcneg .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    pcaddne0 $p |- ( ph -> ( A + B ) =/= 0 ) $=
+      ( cpc co wne caddc cc0 wceq cc wcel cq qcn syl syl2anc cneg addeq0 biimpd
+      wa wb imp oveq2d cprime pcneg adantr eqtrd ex necon3d mpd ) ADBIJZDCIJZKB
+      CLJZMKHAUQMUOUPAUQMNZUOUPNAURUDZUODCUAZIJZUPUSBUTDIAURBUTNZAURVBABOPZCOPZ
+      URVBUEABQPVCFBRSACQPZVDGCRSBCUBTUCUFUGAVAUPNZURADUHPVEVFEGCDUITUJUKULUMUN
+      $.
+  $}
+
+  ${
+    pcsqpert.p $e |- ( ph -> K e. Prime ) $.
+    pcsqpert.a $e |- ( ph -> A e. QQ ) $.
+    pcsqpert.b $e |- ( ph -> B e. QQ ) $.
+    pcsqpert.n $e |- ( ph -> B =/= 0 ) $.
+    pcsqpert.v $e |- ( ph -> ( K pCnt ( 2 x. A ) ) < ( K pCnt B ) ) $.
+    $( The prime valuation of the change in a square under a nonzero rational
+       increment B. If B has greater valuation than twice the initial rational
+       number A, the change has valuation equal to the sum of those two
+       valuations.  Factor the difference of squares and apply ~ pcadd2 .
+       (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    pcsqpert $p |- ( ph -> ( K pCnt ( ( ( A + B ) ^ 2 ) - ( A ^ 2 ) ) ) = ( ( K
+      pCnt ( 2 x. A ) ) + ( K pCnt B ) ) ) $=
+      ( caddc co c2 cexp cpc cmul cc wcel cq syl2anc wne cmin wceq addcld subsq
+      qcn syl add32d 2timesd oveq1d eqtr4d pncan2d oveq12d oveq2d cprime cc0 wa
+      eqtrd cz 2z zq ax-mp a1i qmulcl qaddcl cxr clt wbr pcxcl syl3anc pcaddne0
+      xrltne necomd jca pcqmul pcadd2 ) ADBCJKZLMKBLMKUAKZNKZDLBOKZCJKZNKZDCNKZ
+      JKZDVSNKZWBJKAVRDVTCOKZNKZWCAVQWEDNAVQVPBJKZVPBUAKZOKZWEAVPPQBPQZVQWIUBAB
+      CABRQZWJFBUEUFZACRQZCPQGCUEUFZUCWLVPBUDSAWGVTWHCOAWGBBJKZCJKVTABCBWLWNWLU
+      GAVSWOCJABWLUHUIUJABCWLWNUKULUQUMADUNQZVTRQZVTUOTZUPWMCUOTZUPWFWCUBEAWQWR
+      AVSRQZWMWQALRQZWKWTXAALURQXAUSLUTVAVBFLBVCSZGVSCVDSAVSCDEXBGAWBWDAWDVEQZW
+      BVEQZWDWBVFVGWBWDTAWPWTXCEXBDVSVHSAWPWMXDEGDCVHSIWDWBVKVIVLVJVMAWMWSGHVMV
+      TCDVNVIUQAWDWAWBJAVSCDEXBGIVOUIUJ $.
+  $}
+
+  ${
+    pcsqm1.p $e |- ( ph -> K e. Prime ) $.
+    pcsqm1.a $e |- ( ph -> A e. QQ ) $.
+    pcsqm1.n $e |- ( ph -> A =/= 1 ) $.
+    pcsqm1.v $e |- ( ph -> ( K pCnt 2 ) < ( K pCnt ( A - 1 ) ) ) $.
+    $( One step in lifting the order of a rational number A modulo powers of a
+       prime K. When the valuation of A minus one exceeds that of two, squaring
+       A increases this valuation by the valuation of two.  Apply ~ pcsqpert at
+       one with increment A minus one.  (Contributed by Zhi Wang,
+       30-Nov-2026.) $)
+    pcsqm1 $p |- ( ph -> ( K pCnt ( ( A ^ 2 ) - 1 ) ) = ( ( K pCnt 2 ) + ( K
+      pCnt ( A - 1 ) ) ) ) $=
+      ( c2 cexp co c1 cmin cpc caddc cq wcel cc oveq1d a1i oveq2d cmul 1cnd qcn
+      syl pncan3d sq1 oveq12d 1q qsubcl syl2anc subne0d clt 2cn mulridd eqbrtrd
+      wceq pcsqpert eqtr3d eqtrd ) ACBHIJZKLJZMJZCHKUAJZMJZCBKLJZMJZNJZCHMJZVFN
+      JACKVENJZHIJZKHIJZLJZMJVBVGAVLVACMAVJUTVKKLAVIBHIAKBAUBZABOPZBQPEBUCUDZUE
+      RVKKUPAUFSUGTAKVECDKOPZAUHSZAVNVPVEOPEVQBKUIUJABKVOVMFUKAVDVHVFULAVCHCMAH
+      HQPAUMSUNTZGUOUQURAVDVHVFNVRRUS $.
+  $}
+
+  ${
+    $d D k $.  $d K k $.  $d N k $.  $d k ph $.
+    dvdsprmpwmin.p $e |- ( ph -> K e. Prime ) $.
+    dvdsprmpwmin.d $e |- ( ph -> D e. NN ) $.
+    dvdsprmpwmin.n $e |- ( ph -> N e. NN0 ) $.
+    dvdsprmpwmin.dv $e |- ( ph -> D || ( K ^ N ) ) $.
+    dvdsprmpwmin.min $e |- ( ( ph /\ k e. NN0 ) -> ( D || ( K ^ k ) -> N <_ k )
+      ) $.
+    $( A positive divisor D of a power of a prime K equals that power if the
+       exponent N is the least nonnegative exponent for which D divides the
+       power.  Apply ~ dvdsprmpweqle to express D as a power and compare
+       exponents.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    dvdsprmpwmin $p |- ( ph -> D = ( K ^ N ) ) $=
+      ( cle wbr cexp co wa cn0 cdvds wcel mpd adantr cv wceq wrex dvdsprmpweqle
+      cprime cn wi syl3anc simprr cxr simpr nn0red rexrd simprl nnzd iddvds syl
+      cz breqtrd xrletrid oveq2d eqtrd ex rexlimdva ) ACUAZEKLZBDVEMNZUBZOZCPUC
+      ZBDEMNZUBZABVKQLZVJIADUERBUFREPRVMVJUGFGHBDCEUDUHSAVIVLCPAVEPRZOZVIVLVOVI
+      OZBVGVKVOVFVHUIZVPVEEDMVPVEEVOVEUJRVIVOVEVOVEAVNUKULUMTVOEUJRZVIAVRVNAEAE
+      HULUMTTVOVFVHUNVPBVGQLZEVEKLZVPBBVGQVOBBQLZVIAWAVNABURRWAABGUOBUPUQTTVQUS
+      VOVSVTUGVIJTSUTVAVBVCVDS $.
+  $}
+
+  ${
+    pwm1rp.m $e |- ( ph -> M e. NN ) $.
+    pwm1rp.a $e |- ( ph -> A e. ZZ ) $.
+    pwm1rp.n $e |- ( ph -> N e. NN ) $.
+    pwm1rp.dv $e |- ( ph -> M || ( ( A ^ N ) - 1 ) ) $.
+    $( An integer with some positive power congruent to one modulo M is coprime
+       to M. Congruent representatives have the same greatest common divisor by
+       ~ modgcdcongd ; remove the exponent with ~ rpexp .  (Contributed by Zhi
+       Wang, 30-Nov-2026.) $)
+    pwm1rp $p |- ( ph -> ( A gcd M ) = 1 ) $=
+      ( cexp co cgcd c1 wceq nnnn0d cz wcel cmo cn wb syl3anc zexpcld a1i cdvds
+      1z cmin wbr moddvds mpbird modgcdcongd nnzd 1gcd syl eqtrd rpexp mpbid )
+      ABDIJZCKJZLMZBCKJLMZAUQLCKJZLAUPLCABDFADGNUAZLOPZAUDUBZEAUPCQJLCQJMZCUPLU
+      EJUCUFZHACRPUPOPVBVDVESEVAVCUPLCUGTUHUIACOPZUTLMACEUJZCUKULUMABOPVFDRPURU
+      SSFVGGBCDUNTUO $.
+  $}
+
+  ${
+    $d A k $.  $d K k $.  $d M k $.  $d N k $.  $d k ph $.
+    odzprmpwmin.a $e |- ( ph -> A e. ZZ ) $.
+    odzprmpwmin.m $e |- ( ph -> M e. NN ) $.
+    odzprmpwmin.p $e |- ( ph -> K e. Prime ) $.
+    odzprmpwmin.n $e |- ( ph -> N e. NN0 ) $.
+    odzprmpwmin.dv $e |- ( ph -> M || ( ( A ^ ( K ^ N ) ) - 1 ) ) $.
+    odzprmpwmin.lo $e |- ( ( ph /\ k e. NN0 ) -> ( M || ( ( A ^ ( K ^ k ) ) - 1
+      ) -> N <_ k ) ) $.
+    $( Determine the multiplicative order modulo M from powers of a prime K. If
+       N is the least nonnegative exponent for which raising A to K to that
+       power gives one modulo M, then A has order K to the N. The congruence
+       itself gives coprimality by ~ pwm1rp .  (Contributed by Zhi Wang,
+       30-Nov-2026.) $)
+    odzprmpwmin $p |- ( ph -> ( ( odZ ` M ) ` A ) = ( K ^ N ) ) $=
+      ( cn wcel co c1 cexp cdvds wbr cn0 codz cfv cz cgcd wceq w3a cprime prmnn
+      syl nnexpcld pwm1rp 3jca odzcl cmin wb nnnn0d odzdvds syl2anc mpbid cv wa
+      cle adantr simpr biimprd syld dvdsprmpwmin ) ABEUAUBUBZCDFIAEMNZBUCNZBEUD
+      OPUEZUFZVHMNAVIVJVKHGABEDFQOZHGADFADUGNDMNZIDUHUIZJUJZKUKULZBEUMUIJAEBVMQ
+      OPUNORSZVHVMRSZKAVLVMTNVRVSUOVQAVMVPUPBVMEUQURUSACUTZTNZVAZVHDVTQOZRSZEBW
+      CQOPUNORSZFVTVBSWBWEWDWBVLWCTNWEWDUOAVLWAVQVCWBWCWBDVTAVNWAVOVCAWAVDUJUPB
+      WCEUQURVELVFVG $.
+  $}
+
+  ${
+    subcnfldexp.s $e |- ( ph -> S e. ( SubMnd ` ( mulGrp ` CCfld ) ) ) $.
+    subcnfldexp.n $e |- ( ph -> N e. NN0 ) $.
+    subcnfldexp.a $e |- ( ph -> A e. S ) $.
+    $( Ordinary complex powers agree with powers in the multiplicative
+       structure restricted to S whenever S is a multiplicative submonoid of
+       the complex numbers.  Combine ~ submmulg with ~ cnfldexp using
+       ~ mgpress .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    subcnfldexp $p |- ( ph -> ( N ( .g ` ( mulGrp ` ( CCfld |`s S ) ) ) A ) = (
+      A ^ N ) ) $=
+      ( ccnfld cmgp cfv cmg co cress cexp wcel wceq eqid cvv syl2anc cc csubmnd
+      cn0 submmulg syl3anc cnfldex a1i mgpress fveq2d oveqd wss cnfldbas mgpbas
+      eqtrd submss syl sseldd cnfldexp eqtr3d ) ADBHIJZKJZLZDBHCMLZIJZKJZLZBDNL
+      ZAVADBUSCMLZKJZLZVEACUSUAJZOZDUBOZBCOVAVIPEFGCUTVHUSVGDBUTQVGQVHQUCUDAVHV
+      DDBAVGVCKAHROZVKVGVCPVMAUEUFECHVBUSRVJVBQUSQZUGSUHUIUMABTOVLVAVFPACTBAVKC
+      TUJETCUSTHUSVNUKULUNUOGUPFBDUQSUR $.
+  $}
+
+  ${
+    zringhomexp.f $e |- ( ph -> F e. ( ZZring RingHom R ) ) $.
+    zringhomexp.a $e |- ( ph -> A e. ZZ ) $.
+    zringhomexp.n $e |- ( ph -> N e. NN0 ) $.
+    $( A ring homomorphism from the integers takes an ordinary nonnegative
+       power to the corresponding power in the multiplicative monoid of its
+       target.  Use ~ subcnfldexp for the integer ring and ~ mhmmulg for its
+       multiplicative homomorphism.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    zringhomexp $p |- ( ph -> ( F ` ( A ^ N ) ) = ( N ( .g ` ( mulGrp ` R ) ) (
+      F ` A ) ) ) $=
+      ( czring cmgp cfv cmg co cexp ccnfld cz cress fveq2i wcel eqid csubrg a1i
+      df-zring oveqi csubmnd zsubrg subrgsubm ax-mp subcnfldexp eqtrid cmhm cn0
+      fveq2d wceq crh rhmmhm syl zringbas mgpbas mhmmulg syl3anc eqtr3d ) AEBIJ
+      KZLKZMZDKZBENMZDKEBDKCJKZLKZMZAVEVGDAVEEBOPQMZJKZLKZMVGVDVMEBVCVLLIVKJUCR
+      RUDABPEPOJKZUEKSZAPOUAKSVOUFPOVNVNTUGUHUBHGUIUJUMADVCVHUKMSZEULSBPSVFVJUN
+      ADICUOMSVPFICDVCVHVCTZVHTUPUQHGPVDVIDVCVHEBPIVCVQURUSVDTVITUTVAVB $.
+  $}
+
+  ${
+    pcprmval.k $e |- ( ph -> K e. Prime ) $.
+    pcprmval.q $e |- ( ph -> Q e. Prime ) $.
+    $( The valuation of a prime at another prime is one when the primes agree
+       and zero otherwise.  Apply ~ pcidlem on the diagonal and ~ dvdsprm off
+       it.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    pcprmval $p |- ( ph -> ( K pCnt Q ) = if ( K = Q , 1 , 0 ) ) $=
+      ( cpc co wceq c1 cc0 wa simpr cprime wcel syl syl2anc adantr eqtr4d wn wb
+      cif oveq1d cexp cn prmnn nncnd exp1d oveq2d cn0 1nn0 pcidlem eqtr3d eqtrd
+      a1i iftrue wne cdvds wbr neneqd c2 cuz prmuz2 dvdsprm mtbird pceq0 mpbird
+      cfv iffalse pm2.61dane ) ACBFGZCBHZIJUAZHCBAVKKZVJIVLVMVJBBFGZIVMCBBFAVKL
+      ZUBAVNIHVKABBIUCGZFGZVNIAVPBBFABABABMNZBUDNZEBUEOZUFUGUHAVRIUINZVQIHEWAAU
+      JUNIBUKPULQUMVMVKVLIHVOVKIJUOORACBUPZKZVJJVLWCVJJHZCBUQURZSZWCWEVKWCCBAWB
+      LUSZAWEVKTZWBACUTVAVGNZVRWHACMNZWIDCVBOEBCVCPQVDAWDWFTZWBAWJVSWKDVTCBVEPQ
+      VFWCVKSVLJHWGVKIJVHORVI $.
+  $}
+
+  ${
+    $d A k $.  $d K k $.  $d N k $.  $d V k $.  $d k ph $.
+    odzprmlift.a $e |- ( ph -> A e. ZZ ) $.
+    odzprmlift.p $e |- ( ph -> K e. Prime ) $.
+    odzprmlift.v $e |- ( ph -> V e. NN0 ) $.
+    odzprmlift.n $e |- ( ph -> N e. NN0 ) $.
+    odzprmlift.val $e |- ( ( ph /\ k e. NN0 ) -> ( K pCnt ( ( A ^ ( K ^ k ) ) -
+      1 ) ) = ( V + k ) ) $.
+    $( Determine the order of an integer A modulo a power of any prime K from
+       the valuations of its iterated powers.  If the valuation of A raised to
+       K to the k minus one is V plus k for every nonnegative k, the order of A
+       modulo K to the power V plus N is K to the N. Use ~ pcdvdsb to turn the
+       growth law into the least-exponent criterion ~ odzprmpwmin .
+       (Contributed by Zhi Wang, 30-Nov-2026.) $)
+    odzprmlift $p |- ( ph -> ( ( odZ ` ( K ^ ( V + N ) ) ) ` A ) = ( K ^ N ) )
+      $=
+      ( co cexp wcel cle wbr c1 cmin cn0 adantr caddc cprime cn prmnn nn0addcld
+      syl nnexpcld cdvds nn0red leidd cv wb wral wa cpc cr simpr leadd2d breq2d
+      bitr4d nnnn0d zexpcld 1zzd zsubcld pcdvdsb syl3anc bitrd ralrimiva oveq2d
+      cz wceq id oveq1d bibi12d rspccva syl2anc mpbid biimprd odzprmpwmin ) ABC
+      DDFEUALZMLZEGADVTADUBNZDUCNZHDUDUFZAFEIJUEZUGHJAEEOPZWABDEMLZMLZQRLZUHPZA
+      EAEJUIZUJAECUKZOPZWABDWLMLZMLZQRLZUHPZULZCSUMESNWFWJULZAWRCSAWLSNZUNZWMVT
+      DWPUOLZOPZWQXAWMVTFWLUALZOPXCXAEWLFAEUPNWTWKTXAWLAWTUQZUIAFUPNWTAFIUITURX
+      AXBXDVTOKUSUTXAWBWPVJNVTSNZXCWQULAWBWTHTXAWOQXABWNABVJNWTGTXAWNXADWLAWCWT
+      WDTXEUGVAVBAQVJNWTAVCTVDAXFWTWETVTDWPVEVFVGZVHJWRWSCESWLEVKZWMWFWQWJXHWLE
+      EOXHVLZUSXHWPWIWAUHXHWOWHQRXHWNWGBMXHWLEDMXIVIVIVMUSVNVOVPVQXAWMWQXGVRVS
+      $.
+  $}
+
+  ${
+    pczexact.p $e |- ( ph -> P e. Prime ) $.
+    pczexact.a $e |- ( ph -> A e. ZZ ) $.
+    pczexact.n $e |- ( ph -> N e. NN0 ) $.
+    $( A prime has exact multiplicity N in an integer if and only if its Nth
+       power divides the integer and its next power does not.  The criterion
+       includes negative integers and zero.  Use ~ pcdvdsb at the two adjacent
+       thresholds.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    pczexact $p |- ( ph -> ( ( P pCnt A ) = N <-> ( ( P ^ N ) || A /\ -. ( P ^
+      ( N + 1 ) ) || A ) ) ) $=
+      ( co cdvds wbr wn wa cle simpl syl simpr wb wcel cc0 mpbird cpc wceq cexp
+      c1 caddc nn0red leidd breqtrrd cprime cn0 pcdvdsb syl3anc mpbid clt ltp1d
+      cz cn nn0p1nn nnred ltnled breq2d mtbird nnnn0d mtbid jca nn0zd wne prmnn
+      nnexpcld nnzd dvds0 breq2 ex mtod neqned pczcl syl2anc zltp1led cr lenltd
+      letri3d impbida ) ACBUAHZDUBZCDUCHBIJZCDUDUEHZUCHZBIJZKZLZAWDLZWEWIWKDWCM
+      JZWEWKDDWCMWKADDMJAWDNZADADGUFZUGOAWDPZUHWKAWLWEQZWMACUIRZBUPRZDUJRZWPEFG
+      DCBUKULZOUMWKWFWCMJZWHWKXAWFDMJZWKAXBKZWMADWFUNJXCADWNUOADWFWNAWFAWSWFUQR
+      GDUROZUSUTUMOWKWCDWFMWOVAVBWKAXAWHQZWMAWQWRWFUJRXEEFAWFXDVCZWFCBUKULZOVDV
+      EAWJLZWDWCDMJZWLLXHXIWLXHXIDWCUNJZKXHXJXAXHXAWHXHWJWIAWJPZWEWIPOZXHAXEAWJ
+      NZXGOVBXHDWCXHADUPRXMADGVFOXHWCXHWQWRBSVGZLWCUJRXHAWQXMEOXHWRXNXHAWRXMFOX
+      HBSXHBSUBZWHXLXHXOWHXHXOLZWHWGSIJZXPXHXQXHXONXHWGUPRZXQXHAXRXMAWGACWFAWQC
+      UQRECVHOXFVIVJOWGVKOOXPXOWHXQQXHXOPBSWGIVLOTVMVNVOVECBVPVQZVFVRVBXHWCDXHW
+      CXSUFZXHADVSRXMWNOZVTTXHWLWEXHWJWEXKWEWINOXHAWPXMWTOTVEXHWCDXTYAWATWB $.
+  $}
+
+  ${
+    $d A k m $.  $d J m $.  $d P k m $.  $d V k m $.  $d k m ph $.
+    pcpwm1lift.p $e |- ( ph -> P e. Prime ) $.
+    pcpwm1lift.a $e |- ( ph -> A e. ZZ ) $.
+    pcpwm1lift.v $e |- ( ph -> V e. NN0 ) $.
+    pcpwm1lift.j $e |- ( ph -> J e. NN ) $.
+    pcpwm1lift.val $e |- ( ( ph /\ k e. NN0 ) -> ( P pCnt ( ( A ^ ( P ^ k ) ) -
+      1 ) ) = ( V + k ) ) $.
+    $( Linear growth of a prime valuation on prime-power exponents determines
+       its value at every positive exponent J. At the valuation of J and its
+       successor, use ~ odzprmlift and ~ odzdvds to decide the two divisibility
+       tests in ~ pczexact .  This argument is independent of the prime and of
+       the initial multiplicity.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    pcpwm1lift $p |- ( ph -> ( P pCnt ( ( A ^ J ) - 1 ) ) = ( V + ( P pCnt J )
+      ) ) $=
+      ( cexp co c1 cpc wceq cdvds wbr wcel cn0 vm caddc wn wa cprime cn syl2anc
+      cmin pcdvds codz cfv cz cgcd w3a wb prmnn pccld nn0addcld nnexpcld nn0red
+      syl cle leidd oveq2 oveq2d oveq1d eqeq12d wral ralrimiva cbvralvw rspcdva
+      cv sylib breqtrrd nnnn0d zexpcld 1zzd zsubcld pcdvdsb syl3anc pwm1rp 3jca
+      mpbid odzdvds simpr simpl rsp mpd odzprmlift breq1d bitrd pcndvds nn0p1nn
+      wi mpbird mtbird nn0cnd 1cnd addassd jca pczexact ) ACBELMZNUHMZOMFCEOMZU
+      BMZPCXELMZXCQRZCXENUBMZLMZXCQRZUCZUDAXGXKAXGCXDLMZEQRZACUESZEUFSZXMGJCEUI
+      UGAXGBXFUJUKUKZEQRZXMAXFUFSZBULSZBXFUMMNPZUNETSZXGXQUOAXRXSXTACXEAXNCUFSG
+      CUPVAZAFXDIACEGJUQZURZUSZHABXFXLYEHACXDYBYCUSZAXECBXLLMZNUHMZOMZVBRZXFYHQ
+      RZAXEXEYIVBAXEAXEYDUTVCACBCUAVLZLMZLMZNUHMZOMZFYLUBMZPZYIXEPUATXDYLXDPZYP
+      YIYQXEYSYOYHCOYSYNYGNUHYSYMXLBLYLXDCLVDVEVFVEYLXDFUBVDVGACBCDVLZLMZLMZNUH
+      MZOMZFYTUBMZPZDTVHYRUATVHZAUUFDTKVIUUFYRDUATYTYLPZUUDYPUUEYQUUHUUCYOCOUUH
+      UUBYNNUHUUHUUAYMBLYTYLCLVDVEVFVEYTYLFUBVDVGVJVMZYCVKVNAXNYHULSXETSYJYKUOG
+      AYGNABXLHAXLYFVOVPAVQZVRYDXECYHVSVTWCWAWBAEJVOZBEXFWDUGAXPXLEQABUACXDFHGI
+      YCAYLTSZUDZUULYRAUULWEUUMUUGUULYRWNUUMAUUGAUULWFUUIVAYRUATWGVAWHZWIWJWKWO
+      AXJCFXDNUBMZUBMZLMZXCQRZAUURCUUOLMZEQRZAXNXOUUTUCGJCEWLUGAUURBUUQUJUKUKZE
+      QRZUUTAUUQUFSZXSBUUQUMMNPZUNYAUURUVBUOAUVCXSUVDACUUPYBAFUUOIAUUOAXDTSUUOU
+      FSYCXDWMVAVOZURZUSZHABUUQUUSUVGHACUUOYBUVEUSZAUUPCBUUSLMZNUHMZOMZVBRZUUQU
+      VJQRZAUUPUUPUVKVBAUUPAUUPUVFUTVCAYRUVKUUPPUATUUOYLUUOPZYPUVKYQUUPUVNYOUVJ
+      COUVNYNUVINUHUVNYMUUSBLYLUUOCLVDVEVFVEYLUUOFUBVDVGUUIUVEVKVNAXNUVJULSUUPT
+      SUVLUVMUOGAUVINABUUSHAUUSUVHVOVPUUJVRUVFUUPCUVJVSVTWCWAWBUUKBEUUQWDUGAUVA
+      UUSEQABUACUUOFHGIUVEUUNWIWJWKWPAXIUUQXCQAXHUUPCLAFXDNAFIWQAXDYCWQAWRWSVEW
+      JWPWTAXCCXEGAXBNABEHUUKVPUUJVRYDXAWO $.
+  $}
+
+  ${
+    $d .+ x y $.  $d .X. x y $.  $d .^ x y $.  $d .x. x y $.  $d A x y $.
+    $d N y $.  $d X x y $.  $d Y x y $.  $d ph x y $.
+    srgpwar.b $e |- B = ( Base ` R ) $.
+    srgpwar.m $e |- .X. = ( .r ` R ) $.
+    srgpwar.v $e |- .x. = ( .g ` R ) $.
+    srgpwar.s $e |- .+ = ( +g ` R ) $.
+    srgpwar.g $e |- G = ( mulGrp ` R ) $.
+    srgpwar.p $e |- .^ = ( .g ` G ) $.
+    srgpwar.r $e |- ( ph -> R e. SRing ) $.
+    srgpwar.a $e |- ( ph -> A e. B ) $.
+    srgpwar.y $e |- ( ph -> Y e. B ) $.
+    srgpwar.x $e |- ( ph -> X e. B ) $.
+    srgpwar.n $e |- ( ph -> N e. NN0 ) $.
+    srgpwar.t $e |- ( ph -> ( Y .X. A ) = ( Y .+ X ) ) $.
+    srgpwar.f $e |- ( ph -> ( X .X. A ) = X ) $.
+    $( An arithmetic progression in a semiring.  If right multiplication by
+       ` A ` adds ` X ` to ` Y ` and fixes ` X ` , then each further
+       multiplication adds the same increment.  Use ~ srgmulgass in the
+       induction step.  For example, take ` Y ` to be the identity and ` A ` to
+       be the identity plus an element ` X ` of square zero.  (Contributed by
+       Zhi Wang, 16-Dec-2026.) $)
+    srgpwar $p |- ( ph -> ( Y .X. ( N .^ A ) ) = ( Y .+ ( N .x. X ) ) ) $=
+      ( vy vx cn0 wcel co wceq cv cc0 c1 caddc id oveq1d oveq2d eqeq12d cur cfv
+      mgpbas eqid ringidval mulg0 csrg srgridm syl2anc eqtrd cmnd srgmnd mndrid
+      syl c0g eqtr4d wa srgmgp adantr simpr mgpplusg mulgnn0p1 syl3anc w3a 3jca
+      mulgnn0cl srgass eqcomd 3eqtrd srgdir oveq12d mndass srgcom nn0indd mpdan
+      srgmulgass ) AJUHUILJBHUJZGUJZLJKFUJZDUJZUKZUCALUFULZBHUJZGUJZLXAKFUJZDUJ
+      ZUKLUMBHUJZGUJZLUMKFUJZDUJZUKLUGULZBHUJZGUJZLXJKFUJZDUJZUKZLXJUNUOUJZBHUJ
+      ZGUJZLXPKFUJZDUJZUKWTUFUGJXAUMUKZXCXGXEXIYAXBXFLGYAXAUMBHYAUPZUQURYAXDXHL
+      DYAXAUMKFYBUQURUSXAXJUKZXCXLXEXNYCXBXKLGYCXAXJBHYCUPZUQURYCXDXMLDYCXAXJKF
+      YDUQURUSXAXPUKZXCXRXEXTYEXBXQLGYEXAXPBHYEUPZUQURYEXDXSLDYEXAXPKFYFUQURUSX
+      AJUKZXCWQXEWSYGXBWPLGYGXAJBHYGUPZUQURYGXDWRLDYGXAJKFYHUQURUSAXGLXIAXGLEUT
+      VAZGUJZLAXFYILGABCUIZXFYIUKTCHIBYICEIQMVBZEYIIQYIVCZVDRVEVMURAEVFUIZLCUIZ
+      YJLUKSUACEGYILMNYMVGVHVIAXILEVNVAZDUJZLAXHYPLDAKCUIZXHYPUKUBCFEKYPMYPVCZO
+      VEVMURAEVJUIZYOYQLUKAYNYTSEVKVMZUACDELYPMPYSVLVHVIVOAXJUHUIZVPZXOVPZXRXNB
+      GUJZLKXMDUJZDUJZXTUUDXRLXKBGUJZGUJZXLBGUJZUUEUUCXRUUIUKXOUUCXQUUHLGUUCIVJ
+      UIZUUBYKXQUUHUKAUUKUUBAYNUUKSEIQVQVMVRZAUUBVSZAYKUUBTVRZCGHIXJBYLREGIQNVT
+      WAWBURVRUUCUUIUUJUKXOUUCUUJUUIUUCYNYOXKCUIZYKWCUUJUUIUKAYNUUBSVRZUUCYOUUO
+      YKAYOUUBUAVRZUUCUUKUUBYKUUOUULUUMUUNCHIXJBYLRWEWBUUNWDCEGLXKBMNWFVHWGVRUU
+      DXLXNBGUUCXOVSUQWHUUCUUEUUGUKXOUUCUUELBGUJZXMBGUJZDUJZLKDUJZXMDUJZUUGUUCY
+      NYOXMCUIZYKWCUUEUUTUKUUPUUCYOUVCYKUUQUUCYTUUBYRUVCAYTUUBUUAVRZUUMAYRUUBUB
+      VRZCFEXJKMOWEWBZUUNWDCDEGLXMBMPNWIVHUUCUURUVAUUSXMDAUURUVAUKUUBUDVRUUCUUS
+      XJKBGUJZFUJZXMUUCYNUUBYRYKWCUUSUVHUKUUPUUCUUBYRYKUUMUVEUUNWDCEFGXJKBMONWO
+      VHUUCUVGKXJFAUVGKUKUUBUEVRURVIWJUUCYTYOYRUVCWCUVBUUGUKUVDUUCYOYRUVCUUQUVE
+      UVFWDCDELKXMMPWKVHWHVRUUCUUGXTUKXOUUCUUFXSLDUUCUUFXMKDUJZXSUUCYNYRUVCUUFU
+      VIUKUUPUVEUVFCDEKXMMPWLWBUUCYTUUBYRXSUVIUKUVDUUMUVECDFEXJKMOPWAWBVOURVRWH
+      WMWN $.
+  $}
+
+  ${
+    pwm1sq.a $e |- ( ph -> A e. ZZ ) $.
+    pwm1sq.n $e |- ( ph -> N e. NN0 ) $.
+    $( Linearize an integer power at one modulo the square of the displacement.
+       In the residue ring the image of ` ( A - 1 ) ` has square zero.  Apply
+       ~ srgpwar starting at the identity.  (Contributed by Zhi Wang,
+       16-Dec-2026.) $)
+    pwm1sq $p |- ( ph -> ( ( A - 1 ) ^ 2 ) || ( ( ( A ^ N ) - 1 ) - ( N x. ( A
+      - 1 ) ) ) ) $=
+      ( c1 cmin co cfv wceq wcel czring syl eqid zringbas syl3anc syl2anc eqtrd
+      cz zcnd c2 cexp cmul caddc cdvds czn czrh wbr cur cmg cplusg cmgp crg crh
+      cn0 ccrg 1zzd zsubcld zsqcl2 zncrng crngringd zrhrhm zringhomexp csrg cbs
+      cmulr ringsrg cmnd srgmgp cghm wf rhmghm ghmf ffvelcdmd mulgnn0cl srglidm
+      mgpbas eqcomd ringidcld npcand fveq2d zringplusg ghmlin srgcom oveq1d c0g
+      zrh1 3eqtrd oveq2d w3a srgdi srgridm sqvald zringmulr rhmmul nn0zd iddvds
+      wb zndvds0 mpbird eqtr3d oveq12d srgmnd srgpwar zmulcld zringmulg ghmmulg
+      3jca mndrid eqtr4d zexpcld zaddcld zndvds mpbid subsub4d breqtrrd ) ABFGH
+      ZUAUBHZBCUBHZFCXQUCHZUDHZGHZXSFGHXTGHUEAXSXRUFIZUGIZIZYAYDIZJZXRYBUEUHZAY
+      EYCUIIZCXQYDIZYCUJIZHZYCUKIZHZYFAYECBYDIZYCULIZUJIZHZYIYRYCVFIZHZYNABYCYD
+      CAYCUMKZYDLYCUNHKZAYCAXRUOKZYCUPKAXQSKZUUCABFDAUQZURZXQUSMZXRYCYCNZUTMVAZ
+      YCYDYDNZVBMZDEVCAYTYRAYCVDKZYRYCVEIZKZYTYRJAUUAUULUUIYCVGMZAYPVHKZCUOKYOU
+      UMKZUUNAUULUUPUUOYCYPYPNZVIMEASUUMBYDAYDLYCVJHKZSUUMYDVKAUUBUUSUUKLYCYDVL
+      MZLYCYDSUUMOUUMNZVMMZDVNZUUMYQYPCYOUUMYCYPUURUVAVQYQNZVOPUUMYCYSYIYRUVAYS
+      NZYINZVPQVRAYOUUMYMYCYKYSYQYPCYJYIUVAUVEYKNZYMNZUURUVDUUOUVCAUUMYCYIUVAUV
+      FUUIVSZASUUMXQYDUVBUUFVNZEAYIYOYSHZYOYIYJYMHZAUULUUQUVKYOJUUOUVCUUMYCYSYI
+      YOUVAUVEUVFVPQAYOYJFYDIZYMHZUVMYJYMHZUVLAYOXQFUDHZYDIZUVNABUVPYDAUVPBABFA
+      BDTAFUUETZVTVRWAAUUSUUDFSKZUVQUVNJUUTUUFUUEUDYMLYCXQYDFSOWBUVHWCPRAUULYJU
+      UMKZUVMUUMKUVNUVOJUUOUVJASUUMFYDUVBUUEVNUUMYMYCYJUVMUVAUVHWDPAUVMYIYJYMAU
+      UAUVMYIJUUIYCYIYDUUJUVFWGMZWEWHZRAYJYOYSHZYJYIYSHZYJYJYSHZYMHZYJYCWFIZYMH
+      ZYJAUWCYJUVLYSHZUWFAYOUVLYJYSUWBWIAUULUVTYIUUMKZUVTWJUWIUWFJUUOAUVTUWJUVT
+      UVJUVIUVJXHUUMYMYCYSYJYIYJUVAUVHUVEWKQRAUWDYJUWEUWGYMAUULUVTUWDYJJUUOUVJU
+      UMYCYSYIYJUVAUVEUVFWLQAXRYDIZUWEUWGAUWKXQXQUCHZYDIZUWEAXRUWLYDAXQAXQUUFTW
+      MWAAUUBUUDUUDUWMUWEJUUKUUFUUFXQXQLYCUCYSYDSOWNUVEWOPRAUWKUWGJZXRXRUEUHZAX
+      RSKZUWOAXRUUGWPZXRWQMAUUCUWPUWNUWOWRUUGUWQXRYDXRYCUWGUUHUUJUWGNZWSQWTXAXB
+      AYCVHKZUVTUWHYJJAUULUWSUUOYCXCMUVJUUMYMYCYJUWGUVAUVHUWRXIQWHXDWHAYFUVMXTY
+      DIZYMHZYNAUUSUVSXTSKYFUXAJUUTUUEACXQACEWPZUUFXEZUDYMLYCFYDXTSOWBUVHWCPAUV
+      MYIUWTYLYMUWAAUWTCXQLUJIZHZYDIZYLAXTUXEYDAUXEXTACSKZUUDUXEXTJUXBUUFCXQXFQ
+      VRWAAUUSUXGUUDUXFYLJUUTUXBUUFSUXDYKYDLYCCXQOUXDNUVGXGPRXBRXJAUUCXSSKYASKY
+      GYHWRUUGABCDEXKZAFXTUUEUXCXLXSYAYDXRYCUUHUUJXMPXNAXSFXTAXSUXHTUVRAXTUXCTX
+      OXP $.
+  $}
+
+  ${
+    $d A x y $.  $d N y $.  $d ph x y $.
+    pwm1cub.a $e |- ( ph -> A e. ZZ ) $.
+    pwm1cub.n $e |- ( ph -> N e. NN0 ) $.
+    $( The quadratic approximation to an integer power at one is exact modulo
+       the cube of the displacement.  By ~ bcn2p1 the change in the remainder
+       is the linear remainder of ~ pwm1sq multiplied by the displacement.
+       (Contributed by Zhi Wang, 16-Dec-2026.) $)
+    pwm1cub $p |- ( ph -> ( ( A - 1 ) ^ 3 ) || ( ( ( ( A ^ N ) - 1 ) - ( N x. (
+      A - 1 ) ) ) - ( ( N _C 2 ) x. ( ( A - 1 ) ^ 2 ) ) ) ) $=
+      ( wcel c1 cmin co cexp cmul c2 cdvds cc0 caddc oveq1d oveq12d zcnd adantr
+      eqtrd vy vx cn0 c3 cbc wbr cv wceq id oveq2d breq2d 1zzd zsubcld 3nn0 a1i
+      cz zexpcld dvds0 syl exp0d subidd mul02d 0cnd 2nn bc0k mp1i zsqcl breqtrd
+      cn eqtr2d wa ad2antrr simpr nn0zd zmulcld bccl syl2anc eqcomd 2nn0 expp1d
+      2p1e3 pwm1sq dvdsmulc syl3anc mpd eqbrtrd dvds2addd pncan3d adddid 3eqtrd
+      2z wi mulridd mulcld addsubd adddirp1d addsub4d mulsubfacd bcn2p1 addcomd
+      cc eqtr3d adddird subdird mulassd sqvald nn0indd mpdan ) ACUCFBGHIZUDJIZB
+      CJIZGHIZCXIKIZHIZCLUEIZXILJIZKIZHIZMUFZEAXJBUAUGZJIZGHIZXTXIKIZHIZXTLUEIZ
+      XPKIZHIZMUFXJBNJIZGHIZNXIKIZHIZNLUEIZXPKIZHIZMUFXJBUBUGZJIZGHIZYOXIKIZHIZ
+      YOLUEIZXPKIZHIZMUFZXJBYOGOIZJIZGHIZUUDXIKIZHIZUUDLUEIZXPKIZHIZMUFXSUAUBCX
+      TNUHZYGYNXJMUULYDYKYFYMHUULYBYIYCYJHUULYAYHGHUULXTNBJUULUIZUJPUULXTNXIKUU
+      MPQUULYEYLXPKUULXTNLUEUUMPPQUKXTYOUHZYGUUBXJMUUNYDYSYFUUAHUUNYBYQYCYRHUUN
+      YAYPGHUUNXTYOBJUUNUIZUJPUUNXTYOXIKUUOPQUUNYEYTXPKUUNXTYOLUEUUOPPQUKXTUUDU
+      HZYGUUKXJMUUPYDUUHYFUUJHUUPYBUUFYCUUGHUUPYAUUEGHUUPXTUUDBJUUPUIZUJPUUPXTU
+      UDXIKUUQPQUUPYEUUIXPKUUPXTUUDLUEUUQPPQUKXTCUHZYGXRXJMUURYDXNYFXQHUURYBXLY
+      CXMHUURYAXKGHUURXTCBJUURUIZUJPUURXTCXIKUUSPQUURYEXOXPKUURXTCLUEUUSPPQUKAX
+      JNYNMAXJUPFZXJNMUFAXIUDABGDAULZUMZUDUCFAUNUOUQZXJURUSAYNNNHIZNAYKNYMNHAYK
+      UVDNAYINYJNHAYIGGHINAYHGGHABABDRZUTPAGAGUVARZVATAXIAXIUVBRZVBQANAVCVAZTAY
+      MNXPKINAYLNXPKLVIFYLNUHAVDLVEVFPAXPAXPAXIUPFZXPUPFZUVBXIVGUSZRZVBTQUVHVJV
+      HAYOUCFZVKZUUCVKZXJUUBYSXIKIZOIZUUKMUVOXJUUBUVPAUUTUVMUUCUVCVLUVNUUBUPFUU
+      CUVNYSUUAUVNYQYRUVNYPGUVNBYOABUPFUVMDSZAUVMVMZUQZAGUPFUVMUVASUMZUVNYOXIUV
+      NYOUVSVNZAUVIUVMUVBSZVOZUMZUVNYTXPUVNYTUVNUVMLUPFZYTUCFUVSUWFUVNWKUOLYOVP
+      VQVNZAUVJUVMUVKSZVOZUMSUVNUVPUPFUUCUVNYSXIUWEUWCVOSUVNUUCVMUVNXJUVPMUFUUC
+      UVNXJXPXIKIZUVPMAXJUWJUHUVMAXJXILGOIZJIUWJAUDUWKXIJAUWKUDUWKUDUHAWAUOVRUJ
+      AXILUVGLUCFAVSUOVTTSUVNXPYSMUFZUWJUVPMUFZUVNBYOUVRUVSWBUVNUVJYSUPFUVIUWLU
+      WMWLUWHUWEUWCXIXPYSWCWDWEWFSWGUVNUVQUUKUHUUCUVNUUKUUBYQXIKIZYOXPKIZHIZOIZ
+      UVQUVNUUKYSUWNOIZUUAUWOOIZHIUWQUVNUUHUWRUUJUWSHUVNUUHYSYPXIKIZXIHIZOIZUWR
+      UVNUUHYQUWTOIZYRXIOIZHIUXBUVNUUFUXCUUGUXDHUVNUUFYPUWTOIZGHIUXCUVNUUEUXEGH
+      UVNUUEYPGKIZUWTOIZUXEUVNUUEYPBKIYPGXIOIZKIUXGUVNBYOABXAFUVMUVESZUVSVTUVNB
+      UXHYPKUVNUXHBUVNGBAGXAFUVMUVFSZUXIWHVRUJUVNYPGXIUVNYPUVTRZUXJAXIXAFUVMUVG
+      SZWIWJUVNUXFYPUWTOUVNYPUXKWMPTPUVNYPUWTGUXKUVNYPXIUXKUXLWNZUXJWOTUVNYOXIU
+      VNYOUWBRZUXLWPQUVNYQUWTYRXIUVNYQUWARZUXMUVNYRUWDRZUXLWQTUVNUXAUWNYSOUVNYP
+      XIUXKUXLWRUJTUVNUUJYTYOOIZXPKIUWSUVNUUIUXQXPKUVNYOYTOIZUUIUXQUVNUVMUXRUUI
+      UHUVSYOWSUSUVNYOYTUXNUVNYTUWGRZWTXBPUVNYTYOXPUXSUXNAXPXAFUVMUVLSZXCTQUVNY
+      SUWNUUAUWOUVNYSUWERUVNYQXIUXOUXLWNUVNUUAUWIRUVNYOXPUXNUXTWNWQTUVNUWPUVPUU
+      BOUVNUVPUWNYRXIKIZHIUWPUVNYQYRXIUXOUXPUXLXDUVNUYAUWOUWNHUVNUYAYOXIXIKIZKI
+      UWOUVNYOXIXIUXNUXLUXLXEUVNUYBXPYOKAUYBXPUHUVMAXPUYBAXIUVGXFVRSUJTUJVJUJVJ
+      SVHXGXH $.
+  $}
+
+  ${
+    $d A x y $.  $d K y $.  $d P x y $.  $d ph x y $.
+    pcpowpm1.p $e |- ( ph -> P e. Prime ) $.
+    pcpowpm1.a $e |- ( ph -> A e. ZZ ) $.
+    pcpowpm1.e $e |- ( ph -> A =/= 1 ) $.
+    pcpowpm1.g $e |- ( ph -> ( P pCnt 2 ) < ( P pCnt ( A - 1 ) ) ) $.
+    pcpowpm1.k $e |- ( ph -> K e. NN0 ) $.
+    $( Lifting the exponent along powers of an arbitrary prime.  Each step
+       raises the valuation by one.  Use ~ pcsqm1 at two.  At an odd prime,
+       ~ prmdvdsbc and ~ pwm1cub put the nonlinear terms strictly above the
+       valuation of the linear term.  (Contributed by Zhi Wang,
+       16-Dec-2026.) $)
+    pcpowpm1 $p |- ( ph -> ( P pCnt ( ( A ^ ( P ^ K ) ) - 1 ) ) = ( ( P pCnt (
+      A - 1 ) ) + K ) ) $=
+      ( wcel cexp co c1 cpc caddc wceq cc0 oveq2d c2 adantr vy vx cn0 cv oveq1d
+      cmin id eqeq12d cprime cn prmnn syl nncnd exp0d zcnd exp1d eqtrd cz wa 1z
+      wne a1i zsubcld subne0d pczcl syl2anc nn0red recnd addridd eqtr4d cmul cc
+      ad2antrr simplr expp1d nnnn0d nnexpcld expmuld simpr cq zexpcld nn0addcld
+      jca cpnf eqeltrd nn0nepnfd neneqd ad3antrrr pc0 mtand neqned subne0ad 2nn
+      zq cr clt wbr cle 0red nn0ge0d leadd2dd eqcomd 3brtr3d ltletrd pcsqm1 cif
+      pccld pcprmval eqidd iftrued eqtr3d 3eqtrd addcomd zmulcld nnne0d mulne0d
+      nnzd rexrd cxnn0 pcxnn0cl xnn0xr 2z pcge0 lelttrd ltaddposd mpbid syl3anc
+      cxr pcmul breqtrrd cdvds w3a cbc bccl nn0zd zsqcl c3 wb wi mpd 3nn0 0p1e1
+      0zd zltp1led eqbrtrrid 1nn0 pcdvdsb breq1dd dvdscmul mulassd sqvald 2p1e3
+      mulcomd expp1zd 3brtr4d pwm1cub cfz cdif eldifsnd oddprmgt2 zltlem1d 1le2
+      dvdstrd csn jctil elfz mpbird prmdvdsbc dvdsmulc eqbrtrd dvds2addd npcand
+      breqtrd 3jca pcdvdstr xrltletrd pcadd2 pncan3d pm2.61dane addassd nn0indd
+      mpdan ) ADUCJCBCDKLZKLZMUFLZNLZCBMUFLZNLZDOLZPZIACBCUAUDZKLZKLZMUFLZNLZUW
+      HUWKOLZPCBCQKLZKLZMUFLZNLZUWHQOLZPCBCUBUDZKLZKLZMUFLZNLZUWHUXBOLZPZCBCUXB
+      MOLZKLZKLZMUFLZNLZUWHUXIOLZPUWJUAUBDUWKQPZUWOUWTUWPUXAUXOUWNUWSCNUXOUWMUW
+      RMUFUXOUWLUWQBKUXOUWKQCKUXOUGZRRUERUXOUWKQUWHOUXPRUHUWKUXBPZUWOUXFUWPUXGU
+      XQUWNUXECNUXQUWMUXDMUFUXQUWLUXCBKUXQUWKUXBCKUXQUGZRRUERUXQUWKUXBUWHOUXRRU
+      HUWKUXIPZUWOUXMUWPUXNUXSUWNUXLCNUXSUWMUXKMUFUXSUWLUXJBKUXSUWKUXICKUXSUGZR
+      RUERUXSUWKUXIUWHOUXTRUHUWKDPZUWOUWFUWPUWIUYAUWNUWECNUYAUWMUWDMUFUYAUWLUWC
+      BKUYAUWKDCKUYAUGZRRUERUYAUWKDUWHOUYBRUHAUWTUWHUXAAUWSUWGCNAUWRBMUFAUWRBMK
+      LBAUWQMBKACACACUIJZCUJJZECUKULZUMZUNRABABFUOZUPUQUERAUWHAUWHAUWHAUYCUWGUR
+      JZUWGQVAZUSUWHUCJZEAUYHUYIABMFMURJZAUTVBZVCABMUYGAMUYLUOZGVDWCCUWGVEVFZVG
+      ZVHZVIZVJAUXBUCJZUSZUXHUSZUXMUXGMOLZUXNUYTUXMCUXDCKLZMUFLZNLZUXFMOLZVUAUY
+      TUXLVUCCNUYTUXKVUBMUFUYTUXKBUXCCVKLZKLVUBUYTUXJVUFBKUYTCUXBACVLJUYRUXHUYF
+      VMZAUYRUXHVNZVORUYTBUXCCABVLJUYRUXHUYGVMUYTCAUYDUYRUXHUYEVMZVPZUYTUXCUYTC
+      UXBVUIVUHVQVPZVRUQUERUYTVUDVUEPCSUYTCSPZUSZVUDMUXFOLZVUEVUMVUDCUXDSKLZMUF
+      LZNLZCSNLZUXFOLZVUNVUMVUCVUPCNVUMVUBVUOMUFVUMCSUXDKUYTVULVSZRUERUYTVUQVUS
+      PVULUYTUXDCAUYCUYRUXHEVMZUYTUXDURJUXDVTJUYTBUXCABURJUYRUXHFVMVUKWAZUXDWNU
+      LUYTUXDMUYTUXDVVBUOAMVLJUYRUXHUYMVMZUYTUXEQUYTUXEQPZUXFWDPUYTUXFWDUYTUXFU
+      YTUXFUXGUCUYSUXHVSZUYTUWHUXBAUYJUYRUXHUYNVMVUHWBWEZWFWGUYTVVDUSZUXFCQNLZW
+      DVVGUXEQCNUYTVVDVSRVVGUYCVVHWDPAUYCUYRUXHVVDEWHCWIULUQWJWKZWLUYTVURUWHUXF
+      AVURWOJUYRUXHAVURACSESUJJAWMVBXGVGVMZAUWHWOJUYRUXHUYOVMZUYTUXFVVFVGZAVURU
+      WHWPWQUYRUXHHVMUYTUXAUXGUWHUXFWRUYTQUXBUWHUYTWSZUYTUXBVUHVGZVVKUYTUXBVUHW
+      TXAAUXAUWHPUYRUXHUYQVMUYTUXFUXGVVEXBXCXDZXETVUMVURMUXFOVUMCCNLZVURMVUMCSC
+      NVUTRUYTVVPMPVULUYTVVPCCPZMQXFMUYTCCVVAVVAXHUYTVVQMQUYTCXIXJUQZTXKUEXLUYT
+      VUNVUEPVULUYTMUXFVVCUYTUXFVVLVHXMZTUQUYTCSVAZUSZCCUXEVKLZNLZVUDVUEVWAVWCC
+      VWBVUCVWBUFLZOLZNLZVUDVWAVWBVWDCUYTUYCVVTVVATZUYTVWBVTJZVVTUYTVWBURJZVWHU
+      YTCUXEUYTCVUIXQZUYTUXDMVVBUYKUYTUTVBZVCZXNZVWBWNULTUYTVWDVTJZVVTUYTVWDURJ
+      ZVWNUYTVUCVWBUYTVUBMUYTUXDCVVBVUJWAVWKVCZVWMVCZVWDWNULTVWAVWCCVWBUXEVKLZN
+      LZCVWDNLZUYTVWCYHJVVTUYTVWCUYTVWCUYTUYCVWIVWBQVAZUSZVWCUCJVVAUYTVWIVXAVWM
+      UYTCUXEVUGUYTUXEVWLUOZUYTCVUIXOZVVIXPZWCZCVWBVEVFVGZXRTUYTVWSYHJVVTUYTVWS
+      UYTVWSUYTUYCVWRURJZVWRQVAZUSVWSUCJVVAUYTVXHVXIUYTVWBUXEVWMVWLXNZUYTVWBUXE
+      UYTVWBVWMUOZVXCVXEVVIXPWCCVWRVEVFVGXRTUYTVWTYHJZVVTUYTVWTXSJZVXLUYTUYCVWO
+      VXMVVAVWQCVWDXTVFVWTYAULTUYTVWCVWSWPWQVVTUYTVWCVWCUXFOLZVWSWPUYTQUXFWPWQZ
+      VWCVXNWPWQUYTQVURUXFVVMVVJVVLUYTUYCSURJZQVURWRWQVVAVXPUYTYBVBZCSYCVFVVOYD
+      ZUYTUXFVWCVVLVXGYEYFUYTUYCVXBUXEURJZUXEQVAZUSZVWSVXNPVVAVXFUYTVXSVXTVWLVV
+      IWCZVWBUXECYIYGYJTVWAUYCVXHVWOVWRVWDYKWQZYLVWSVWTWRWQVWGVWAVXHVWOVYCUYTVX
+      HVVTVXJTZUYTVWOVVTVWQTVWAVWRVWDCSYMLZUXESKLZVKLZUFLZVYGOLZVWDYKVWAVWRVYHV
+      YGVYDUYTVYHURJVVTUYTVWDVYGVWQUYTVYEVYFUYTVYEUYTCUCJVXPVYEUCJVUJVXQSCYNVFY
+      OZUYTVXSVYFURJZVWLUXEYPULZXNZVCZTUYTVYGURJVVTVYMTUYTVWRVYHYKWQVVTUYTVWRUX
+      EYQKLZVYHVXJUYTUXEYQVWLYQUCJUYTUUAVBWAVYNUYTVYFCVKLZVYFUXEVKLZVWRVYOYKUYT
+      CUXEYKWQZVYPVYQYKWQZUYTCMKLZCUXEYKUYTCVUGUPUYTMUXFWRWQZVYTUXEYKWQZUYTMQMO
+      LZUXFWRUUBUYTVXOWUCUXFWRWQVXRUYTQUXFUYTUUCUYTUXFVVFYOUUDYFUUEUYTUYCVXSMUC
+      JZWUAWUBYRVVAVWLWUDUYTUUFVBMCUXEUUGYGYFUUHUYTCURJZVXSVYKVYRVYSYSVWJVWLVYL
+      VYFCUXEUUIYGYTUYTVWRCVYFVKLZVYPUYTVWRCUXEUXEVKLZVKLWUFUYTCUXEUXEVUGVXCVXC
+      UUJUYTWUGVYFCVKUYTVYFWUGUYTUXEVXCUUKXBRUQZUYTCVYFVUGUYTVYFVYLUOUUMUQUYTVY
+      OUXESMOLZKLVYQUYTYQWUIUXEKUYTWUIYQWUIYQPUYTUULVBXBRUYTUXESVXCVVIVXQUUNUQU
+      UOUYTUXDCVVBVUJUUPUVCTVWAVWRWUFVYGYKUYTVWRWUFPVVTWUHTVWACVYEYKWQZWUFVYGYK
+      WQZVWAUYCSMCMUFLZUUQLJZWUJVWGVWAWUMMSWRWQZSWULWRWQZUSZVWAWUOWUNVWASCWPWQZ
+      WUOVWACUISUVDUURJWUQVWACUISVWGUYTVVTVSUUSCUUTULVWASCUYTVXPVVTVXQTZUYTWUEV
+      VTVWJTZUVAYFUVBUVEVWAVXPUYKWULURJWUMWUPYRWURUYTUYKVVTVWKTZVWACMWUSWUTVCSM
+      WULUVFYGUVGCSUVHVFVWAWUEVYEURJZVYKWUJWUKYSWUSUYTWVAVVTVYJTUYTVYKVVTVYLTVY
+      FCVYEUVIYGYTUVJUVKUYTVYIVWDPVVTUYTVWDVYGUYTVWDVWQUOUYTVYGVYMUOUVLTUVMUVNV
+      WRVWDCUVOVFUVPUVQUYTVWFVUDPVVTUYTVWEVUCCNUYTVWBVUCVXKUYTVUCVWPUOUVRRTUQUY
+      TVWCVUEPVVTUYTVWCVVPUXFOLZVUNVUEUYTUYCWUECQVAZUSVYAVWCWVBPVVAUYTWUEWVCVWJ
+      VXDWCVYBCUXECYIYGUYTVVPMUXFOVVRUEVVSXLTXKUVSUYTUXFUXGMOVVEUEXLUYTUWHUXBMA
+      UWHVLJUYRUXHUYPVMUYTUXBVVNVHVVCUVTUQUWAUWB $.
+  $}
+
 $( End $[ set-algorithm-tools.mm $] $)
 
 
@@ -691366,6 +691883,1180 @@ $)
       DXIWHUUEXRTUUDXIWIUUEXSTUUDXIWKUUEXTTUUDXIWMUUEYATUUDXIYMUUEUUATXIUUBXKVS
       UUCXKVTWAWBWCXIXOXPXIXOSZADEFGUAKHIUUFXIWGXIXOWDZXQTUUFXIWHUUGXRTUUFXIWIU
       UGXSTUUFXIWKUUGXTTUUFXIWMUUGYATUUFXIYMUUGUUATXIXOVTWEWBWF $.
+  $}
+
+  ${
+    $d i ph $.
+    $d i A $.
+    $d i K $.
+    knfpevengeo.a $e |- ( ph -> A e. ZZ ) $.
+    knfpevengeo.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpevengeo.k $e |- ( ph -> K e. NN ) $.
+    $( The geometric quotient in Knuth's full-period criterion, Vol. 2, section
+       3.2.1.2, equals a finite sum. This remains true for negative integer
+       multipliers other than one. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knfpevengeo $p |- ( ph -> ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) = sum_ i e. ( 0
+        ..^ K ) ( A ^ i ) ) $=
+      ( cexp co c1 cmin cdiv cc0 cfzo wceq zcnd cn0 wcel a1i subcld cv csu cmul
+      0nn0 cuz nnnn0d nn0uz eleqtrdi geofzomul exp0d oveq2d eqtrd eqcomd expcld
+      cfv 1cnd cfn fzofi wa cz adantr elfzonn0 zexpcld fsumzcl subne0d divmul3d
+      simpr syl mpbird ) ABDHIZJKIZBJKIZLIMDNIZBCUAZHIZCUBZOVKVPVLUCIZOAVQVKAVQ
+      VJBMHIZKIVKABCMDABEPZMQRAUDSADQMUEUOADGUFZUGUHUIAVRJVJKABVSUJUKULUMAVKVPV
+      LAVJJABDVSVTUNAUPZTAVPAVMVOCVMUQRAMDURSAVNVMRZUSZBVNABUTRWBEVAWCWBVNQRAWB
+      VGVNDVBVHVCVDPABJVSWATABJVSWAFVEVFVI $.
+  $}
+
+  ${
+    $d i ph $.
+    $d i A $.
+    $d i K $.
+    knfpsumz.a $e |- ( ph -> A e. ZZ ) $.
+    knfpsumz.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpsumz.k $e |- ( ph -> K e. NN ) $.
+    $( The geometric quotient for an integer multiplier distinct from one is an
+       integer, even when its numerator vanishes. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpsumz $p |- ( ph -> ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) e. ZZ ) $=
+      ( vi cexp co c1 cmin cdiv cc0 cfzo cv csu cz knfpevengeo cfn wcel a1i cn0
+      fzofi wa adantr simpr elfzonn0 syl zexpcld fsumzcl eqeltrd ) ABCHIJKIBJKI
+      LIMCNIZBGOZHIZGPQABGCDEFRAULUNGULSTAMCUCUAAUMULTZUDZBUMABQTUODUEUPUOUMUBT
+      AUOUFUMCUGUHUIUJUK $.
+  $}
+
+  ${
+    $d i ph $.
+    $d i A $.
+    $d i K $.
+    $d i D $.
+    knfpevencong.a $e |- ( ph -> A e. ZZ ) $.
+    knfpevencong.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpevencong.k $e |- ( ph -> K e. NN ) $.
+    knfpevencong.z $e |- ( ph -> D e. ZZ ) $.
+    knfpevencong.d $e |- ( ph -> D || ( A - 1 ) ) $.
+    $( Every integer divisor of the multiplier minus one divides the geometric
+       quotient minus the exponent. Compare the powers of the multiplier
+       termwise with powers of one, then sum the differences. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpevencong $p |- ( ph -> D || ( ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) - K ) )
+        $=
+      ( vi cc0 co cexp c1 cmin csu cdvds wcel cz adantr cfzo cdiv cfn fzofi a1i
+      cv wa cn0 simpr elfzonn0 syl zexpcld 1z zsubcld wbr dvdstrd fsumdvds zcnd
+      dvdspwsub fsumsub knfpevengeo eqcomd nnnn0d geo1sum oveq12d eqtrd breqtrd
+      wceq ) ACKDUALZBJUFZMLZNVJMLZOLZJPZBDMLNOLBNOLZUBLZDOLZQAVIVMJCVIUCRAKDUD
+      UEZHAVJVIRZUGZVKVLVTBVJABSRVSETZVTVSVJUHRAVSUIVJDUJUKZULZVTNVJNSRVTUMUEZW
+      BULZUNZVTCVOVMACSRVSHTVTBNWAWDUNWFACVOQUOVSITVTBNVJWAWDWBUSUPUQAVNVIVKJPZ
+      VIVLJPZOLVQAVIVKVLJVRVTVKWCURVTVLWEURUTAWGVPWHDOAVPWGABJDEFGVAVBADUHRWHDV
+      HADGVCJDVDUKVEVFVG $.
+  $}
+
+  ${
+    knfpevendiv.a $e |- ( ph -> A e. ZZ ) $.
+    knfpevendiv.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpevendiv.k $e |- ( ph -> K e. NN ) $.
+    knfpevendiv.z $e |- ( ph -> D e. ZZ ) $.
+    knfpevendiv.d $e |- ( ph -> D || ( A - 1 ) ) $.
+    $( For a divisor of the multiplier minus one, divisibility of the geometric
+       quotient is equivalent to divisibility of the exponent. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpevendiv $p |- ( ph -> ( D || ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) <-> D ||
+        K ) ) $=
+      ( cz wcel cexp co c1 cmin cdiv w3a cdvds wbr wb nnzd knfpevencong syl2anc
+      knfpsumz 3jca dvdssub2 ) ACJKZBDLMNOMBNOMPMZJKZDJKZQCUHDOMRSCUHRSCDRSTAUG
+      UIUJHABDEFGUDADGUAUEABCDEFGHIUBCUHDUFUC $.
+  $}
+
+  ${
+    knfpeven.a $e |- ( ph -> A e. ZZ ) $.
+    knfpeven.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpeven.k $e |- ( ph -> K e. NN ) $.
+    knfpeven.d $e |- ( ph -> 2 || ( A - 1 ) ) $.
+    $( For an odd multiplier distinct from one, the geometric quotient has the
+       same parity as the exponent. This includes a multiplier of minus one. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpeven $p |- ( ph -> ( 2 || ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) <-> 2 || K
+        ) ) $=
+      ( c2 cz wcel 2z a1i knfpevendiv ) ABHCDEFHIJAKLGM $.
+  $}
+
+  ${
+    knfpexactone.p $e |- ( ph -> P e. Prime ) $.
+    knfpexactone.m $e |- ( ph -> M e. NN ) $.
+    knfpexactone.dv $e |- ( ph -> P || M ) $.
+    knfpexactone.nd $e |- ( ph -> -. ( P ^ 2 ) || M ) $.
+    $( A prime dividing the modulus whose square does not divide it has
+       valuation exactly one in the modulus. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpexactone $p |- ( ph -> ( P pCnt M ) = 1 ) $=
+      ( cpc co c1 wne wn wceq c2 wbr cdvds wcel cn0 wb cn cexp cprime nnzd 2nn0
+      cle cz a1i pcdvdsb syl3anc mtbird cc0 pcelnn syl2anc mpbird nnnn0d nnne0d
+      wa jca nn0n0n1ge2 3expa sylan mtand nne sylib ) ABCHIZJKZLVEJMAVFNVEUEOZA
+      VGBNUAICPOZGABUBQZCUFQNRQZVGVHSDACEUCVJAUDUGNBCUHUIUJAVERQZVEUKKZUQVFVGAV
+      KVLAVEAVETQZBCPOZFAVICTQVMVNSDEBCULUMUNZUOAVEVOUPURVKVLVFVGVEUSUTVAVBVEJV
+      CVD $.
+  $}
+
+  ${
+    knfplow2.a $e |- ( ph -> A e. ZZ ) $.
+    knfplow2.ne $e |- ( ph -> A =/= 1 ) $.
+    knfplow2.k $e |- ( ph -> K e. NN ) $.
+    knfplow2.d $e |- ( ph -> 2 || ( A - 1 ) ) $.
+    knfplow2.m $e |- ( ph -> M e. NN ) $.
+    knfplow2.e $e |- ( ph -> 2 || M ) $.
+    knfplow2.f $e |- ( ph -> -. 4 || M ) $.
+    $( The factor two in the full-period criterion of Knuth, Vol. 2, section
+       3.2.1.2. If the modulus is even but not a multiple of four, the required
+       valuation comparison reduces to parity by ~ knfpeven . No extra
+       congruence modulo four is needed for the multiplier. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfplow2 $p |- ( ph -> ( ( 2 pCnt M ) <_ ( 2 pCnt ( ( ( A ^ K ) - 1 ) / ( A
+        - 1 ) ) ) <-> ( 2 pCnt M ) <_ ( 2 pCnt K ) ) ) $=
+      ( c1 c2 co cpc cle wbr cdvds wcel wb cexp cmin cdiv knfpeven a1i knfpsumz
+      cprime cz 2prm pcge1b syl2anc nnzd 3bitr3d sq2 breq1i mtbird knfpexactone
+      c4 breq1d 3bitr4d ) ALMBCUANLUBNBLUBNUCNZONZPQZLMCONZPQZMDONZVBPQVFVDPQAM
+      VARQZMCRQZVCVEABCEFGHUDAMUGSZVAUHSVGVCTVIAUIUEZABCEFGUFMVAUJUKAVICUHSVHVE
+      TVJACGULMCUJUKUMAVFLVBPAMDVJIJAMMUANZDRQZURDRQZKVLVMTAVKURDRUNUOUEUPUQZUS
+      AVFLVDPVNUSUT $.
+  $}
+
+  ${
+    knfpvalbase.p $e |- ( ph -> P e. Prime ) $.
+    knfpvalbase.a $e |- ( ph -> A e. ZZ ) $.
+    knfpvalbase.nz $e |- ( ph -> A =/= 0 ) $.
+    knfpvalbase.d $e |- ( ph -> P || A ) $.
+    knfpvalbase.four $e |- ( ph -> ( P = 2 -> 4 || A ) ) $.
+    $( Prime valuation threshold for full-period mixed congruential generators.
+       Every odd prime divisor contributes at least one. At two the extra
+       divisibility by four gives at least two. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpvalbase $p |- ( ph -> ( P pCnt 2 ) < ( P pCnt A ) ) $=
+      ( c2 wceq cpc co clt wbr c1 wcel syl a1i cc0 cdvds wa simpr oveq2d cprime
+      simpl pcprm eqtr3d cr 1red cn0 2nn0 nn0red wne jca pczcl syl2anc 1lt2 cle
+      cz cexp c4 oveq1d sq2 eqtrd imp eqbrtrd wb pcdvdsb syl3anc mpbird ltletrd
+      wn 2prm neqned pcprmne 0red 0lt1 pcge1b mpbid pm2.61dan ) ACIJZCIKLZCBKLZ
+      MNAWAUAZWBOWCMWDCCKLZWBOWDCICKAWAUBZUCWDCUDPZWEOJWDAWGAWAUEZDQZCUFQUGWDOI
+      WCWDAOUHPZWHAUIZQWDIIUJPZWDUKRZULWDAWCUHPZWHAWCAWGBUSPZBSUMZUAWCUJPDAWOWP
+      EFUNCBUOUPULZQOIMNWDUQRWDIWCURNZCIUTLZBTNZWDWSVABTWDWSIIUTLZVAWDCIIUTWFVB
+      XAVAJWDVCRVDAWAVABTNHVEVFWDWGWOWLWRWTVGWIWDAWOWHEQWMICBVHVIVJVKVFAWAVLZUA
+      ZWBSWCMXCWGIUDPZCIUMWBSJXCAWGAXBUEZDQXDXCVMRXCCIAXBUBVNCIVOVIXCSOWCXCVPXC
+      AWJXEWKQXCAWNXEWQQSOMNXCVQRXCAOWCURNZXEACBTNZXFGAWGWOXGXFVGDECBVRUPVSQVKV
+      FVT $.
+  $}
+
+  ${
+    $d k ph $.
+    $d k P $.
+    $d k A $.
+    $d k K $.
+    knfpvallift.p $e |- ( ph -> P e. Prime ) $.
+    knfpvallift.a $e |- ( ph -> A e. ZZ ) $.
+    knfpvallift.neq $e |- ( ph -> A =/= 1 ) $.
+    knfpvallift.k $e |- ( ph -> K e. NN ) $.
+    knfpvallift.d $e |- ( ph -> P || ( A - 1 ) ) $.
+    knfpvallift.four $e |- ( ph -> ( P = 2 -> 4 || ( A - 1 ) ) ) $.
+    $( Lift the valuation from prime-power exponents to an arbitrary positive
+       iteration count. For the multiplier A, the valuation of A raised to K
+       minus one gains precisely the valuation of K. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpvallift $p |- ( ph -> ( P pCnt ( ( A ^ K ) - 1 ) ) = ( ( P pCnt ( A - 1
+        ) ) + ( P pCnt K ) ) ) $=
+      ( vk c1 co cpc wcel cz wne wa cn0 syl cmin cprime cc0 zsubcld subne0d jca
+      1zzd zcnd pczcl syl2anc cv simpl c2 knfpvalbase simpr pcpowpm1 pcpwm1lift
+      clt wbr ) ABCKDCBLUAMZNMZEFACUBOZUTPOZUTUCQZRVASOEAVCVDABLFAUGZUDZABLABFU
+      HALVEUHGUEZUFCUTUIUJHAKUKZSOZRZBCVHVJAVBAVIULZETVJABPOVKFTVJABLQVKGTVJACU
+      MNMVAURUSVKAUTCEVFVGIJUNTAVIUOUPUQ $.
+  $}
+
+  ${
+    knfpval.p $e |- ( ph -> P e. Prime ) $.
+    knfpval.a $e |- ( ph -> A e. ZZ ) $.
+    knfpval.neq $e |- ( ph -> A =/= 1 ) $.
+    knfpval.k $e |- ( ph -> K e. NN ) $.
+    knfpval.d $e |- ( ph -> P || ( A - 1 ) ) $.
+    knfpval.four $e |- ( ph -> ( P = 2 -> 4 || ( A - 1 ) ) ) $.
+    $( Valuation of the geometric multiplier in the full-period theorem for
+       mixed congruential generators, Knuth, Vol. 2, section 3.2.1.2. The
+       quotient is taken in the rationals, so negative multipliers are allowed.
+       AI generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.)
+       $)
+    knfpval $p |- ( ph -> ( P pCnt ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) ) = ( P
+        pCnt K ) ) $=
+      ( co c1 cmin cpc wcel cc0 wne wa wceq syl cexp caddc cprime cq cz zexpcld
+      cdiv nnnn0d 1zzd zsubcld zq cpnf cn0 knfpvallift zcnd subne0d jca syl2anc
+      pczcl pccld nn0addcld eqeltrd nn0nepnfd pc0 eqcomd neeqtrd wi a1i necon3d
+      oveq2 mpd pcqdiv syl3anc oveq1d nn0cnd pncan2d 3eqtrd ) ACBDUAKZLMKZBLMKZ
+      UGKNKZCVSNKZCVTNKZMKZWCCDNKZUBKZWCMKWEACUCOZVSUDOZVSPQZRVTUDOZVTPQZRWAWDS
+      EAWHWIAVSUEOWHAVRLABDFADHUHUFAUIZUJVSUKTAWBCPNKZQWIAWBULWMAWBAWBWFUMABCDE
+      FGHIJUNZAWCWEAWGVTUEOZWKRWCUMOEAWOWKABLFWLUJZABLABFUOALWLUOGUPZUQCVTUSURZ
+      ACDEHUTZVAVBVCAWMULAWGWMULSECVDTVEVFAVSPWBWMVSPSWBWMSVGAVSPCNVJVHVIVKUQAW
+      JWKAWOWJWPVTUKTWQUQVSVTCVLVMAWBWFWCMWNVNAWCWEAWCWRVOAWEWSVOVPVQ $.
+  $}
+
+  ${
+    knfpabsent.p $e |- ( ph -> P e. Prime ) $.
+    knfpabsent.m $e |- ( ph -> M e. ZZ ) $.
+    knfpabsent.abs $e |- ( ph -> -. P || M ) $.
+    knfpabsent.x $e |- ( ph -> X e. ZZ ) $.
+    $( A prime missing from the modulus imposes no condition on an integer in
+       the divisibility test by prime exponents. This also handles zero as the
+       integer being tested. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knfpabsent $p |- ( ph -> ( P pCnt M ) <_ ( P pCnt X ) ) $=
+      ( cpc co cc0 cle cprime wcel cz cdvds wbr wn wceq pczeq0 syl3anc syl2anc
+      pcge0 eqbrtrd ) ABCIJZKBDIJZLABMNZCONBCPQRUEKSEFGBCTUAAUGDONKUFLQEHBDUCUB
+      UD $.
+  $}
+
+  ${
+    knfplocal.a $e |- ( ph -> A e. ZZ ) $.
+    knfplocal.ne $e |- ( ph -> A =/= 1 ) $.
+    knfplocal.k $e |- ( ph -> K e. NN ) $.
+    knfplocal.m $e |- ( ph -> M e. NN ) $.
+    knfplocal.p $e |- ( ph -> P e. Prime ) $.
+    knfplocal.d $e |- ( ph -> P || M ) $.
+    knfplocal.pm $e |- ( ph -> P || ( A - 1 ) ) $.
+    knfplocal.four $e |- ( ph -> ( 4 || M -> 4 || ( A - 1 ) ) ) $.
+    $( The prime-power test for the geometric sum. At an odd prime dividing the
+       modulus or when four divides the modulus, use ~ knfpval . For a single
+       factor of two in the modulus only the parity test ~ knfplow2 is needed.
+       AI generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.)
+       $)
+    knfplocal $p |- ( ph -> ( ( P pCnt M ) <_ ( P pCnt ( ( ( A ^ K ) - 1 ) / (
+        A - 1 ) ) ) <-> ( P pCnt M ) <_ ( P pCnt K ) ) ) $=
+      ( c2 cdvds wbr cpc co cle syl wceq c4 wi cexp c1 cmin cdiv wb cprime wcel
+      wa simpl cz wne simpr syld knfpval breq2d simplim oveq1d breq12d eqbrtrrd
+      cn wn conax1 knfplow2 bitrd bitr4d pm2.61dan ) ACNUAZUBEOPZUCZCEQRZCBDUDR
+      UEUFRBUEUFRZUGRZQRZSPZVMCDQRZSPZUHAVLUKZVPVRVMSVTBCDVTACUIUJAVLULZJTVTABU
+      MUJZWAFTVTABUEUNZWAGTVTADVCUJZWAHTVTACVNOPZWALTVTVJVKUBVNOPZAVLUOVTAVKWFU
+      CWAMTUPUQURAVLVDZUKZVQNEQRZNDQRZSPZVSWHVQWINVOQRZSPWKWHVMWIVPWLSWHCNEQWHW
+      GVJAWGUOZVJVKUSTZUTZWHCNVOQWNUTVAWHBDEWHAWBAWGULZFTWHAWCWPGTWHAWDWPHTWHCN
+      VNOWNWHAWEWPLTVBWHAEVCUJWPITWHCNEOWNWHACEOPWPKTVBWHWGVKVDWMVJVKVETVFVGWHV
+      MWIVRWJSWOWHCNDQWNUTVAVHVI $.
+  $}
+
+  ${
+    knfpprimecmp.a $e |- ( ph -> A e. ZZ ) $.
+    knfpprimecmp.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpprimecmp.k $e |- ( ph -> K e. NN ) $.
+    knfpprimecmp.m $e |- ( ph -> M e. NN ) $.
+    knfpprimecmp.p $e |- ( ph -> P e. Prime ) $.
+    knfpprimecmp.cp $e |- ( ph -> ( P || M -> P || ( A - 1 ) ) ) $.
+    knfpprimecmp.four $e |- ( ph -> ( 4 || M -> 4 || ( A - 1 ) ) ) $.
+    knfpprimecmp.int $e |- ( ph -> ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) e. ZZ ) $.
+    $( The prime exponent in the modulus is covered by the geometric sum
+       exactly when it is covered by the number of steps. Include primes
+       outside the modulus to apply the general divisibility criterion. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpprimecmp $p |- ( ph -> ( ( P pCnt M ) <_ ( P pCnt ( ( ( A ^ K ) - 1 ) /
+        ( A - 1 ) ) ) <-> ( P pCnt M ) <_ ( P pCnt K ) ) ) $=
+      ( cdvds wbr cpc co c1 wcel syl cexp cmin cle wb wa cz simpl wne cn cprime
+      cdiv simpr wi mpd c4 knfplocal wn nnzd knfpabsent 2thd pm2.61dan ) ACENOZ
+      CEPQZCBDUAQRUBQBRUBQZUKQZPQUCOZVCCDPQUCOZUDAVBUEZBCDEVHABUFSAVBUGZFTVHABR
+      UHVIGTVHADUISZVIHTVHAEUISZVIITVHACUJSZVIJTAVBULZVHVBCVDNOZVMVHAVBVNUMVIKT
+      UNVHAUOENOUOVDNOUMVILTUPAVBUQZUEZVFVGVPCEVEVPAVLAVOUGZJTZVPEVPAVKVQITURZA
+      VOULZVPAVEUFSVQMTUSVPCEDVRVSVTVPDVPAVJVQHTURUSUTVA $.
+  $}
+
+  ${
+    $d p ph $.
+    $d p M $.
+    $d p K $.
+    $d p A $.
+    knfpdiv.a $e |- ( ph -> A e. ZZ ) $.
+    knfpdiv.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpdiv.k $e |- ( ph -> K e. NN ) $.
+    knfpdiv.m $e |- ( ph -> M e. NN ) $.
+    knfpdiv.prime $e |- ( ph -> A. p e. Prime ( p || M -> p || ( A - 1 ) ) ) $.
+    knfpdiv.four $e |- ( ph -> ( 4 || M -> 4 || ( A - 1 ) ) ) $.
+    knfpdiv.int $e |- ( ph -> ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) e. ZZ ) $.
+    $( Divisibility of the geometric sum by the entire modulus, Knuth, Vol. 2,
+       Sec. 3.2.1.2, Theorem A. Under the multiplier conditions, the modulus
+       divides this sum if and only if it divides the number of iterations.
+       Combine the prime-power tests using ~ pc2dvds . AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpdiv $p |- ( ph -> ( M || ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) <-> M || K )
+        ) $=
+      ( co c1 cdvds wbr cprime cz wcel syl cexp cmin cdiv cv cpc cle wb pc2dvds
+      wral nnzd syl2anc wa simpl wne cn simpr wi c4 knfpprimecmp ralbidva bitrd
+      rspa bitr4d ) ADBCUAMNUBMBNUBMZUCMZOPZEUDZDUEMZVGCUEMUFPZEQUIZDCOPZAVFVHV
+      GVEUEMUFPZEQUIZVJADRSZVERSZVFVMUGADIUJZLDVEEUHUKAVLVIEQAVGQSZULZBVGCDVRAB
+      RSAVQUMZFTVRABNUNVSGTVRACUOSVSHTVRADUOSVSITAVQUPZVRVGDOPVGVDOPUQZEQUIZVQW
+      AVRAWBVSJTVTWAEQVBUKVRAURDOPURVDOPUQVSKTVRAVOVSLTUSUTVAAVNCRSVKVJUGVPACHU
+      JDCEUHUKVC $.
+  $}
+
+  ${
+    knfpfactor.ac $e |- ( ph -> A e. CC ) $.
+    knfpfactor.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpfactor.cc $e |- ( ph -> C e. CC ) $.
+    knfpfactor.sc $e |- ( ph -> S e. CC ) $.
+    knfpfactor.kc $e |- ( ph -> K e. NN0 ) $.
+    $( Factor the difference between the unreduced affine jump and the starting
+       value. The two factors are the initial increment and the geometric
+       quotient, as in the reduction to the unit-increment sequence in Section
+       3.2.1, equations (6)-(8). AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knfpfactor $p |- ( ph -> ( ( ( ( A ^ K ) x. ( S + ( C / ( A - 1 ) ) ) ) - (
+        C / ( A - 1 ) ) ) - S ) = ( ( ( ( A - 1 ) x. S ) + C ) x. ( ( ( A ^ K )
+        - 1 ) / ( A - 1 ) ) ) ) $=
+      ( co c1 cmin cdiv caddc cmul subcld divcld oveq2d eqtrd cexp 1cnd subne0d
+      expcld addcld mulcld subsub4d 3eqtrd mul32d divcan2d oveq1d adddid eqtr3d
+      addcomd mulsubfacd ) ABEUAKZDCBLMKZNKZOKZPKZURMKDMKZUPLMKZUSPKZUQDPKZCOKZ
+      VBUQNKZPKZAVAUTURDOKZMKUTUSMKVCAUTURDAUPUSABEFJUDZADURIACUQHABLFAUBZQZABL
+      FVJGUCZRZUEZUFVMIUGAVHUSUTMAURDVMIUNSAUPUSVIVNUOUHAUQUSPKZVFPKZVCVGAVPUQV
+      FPKZUSPKVCAUQUSVFVKVNAVBUQAUPLVIVJQZVKVLRUIAVQVBUSPAVBUQVRVKVLUJUKTAVOVEV
+      FPAVOVDUQURPKZOKVEAUQDURVKIVMULAVSCVDOACUQHVKVLUJSTUKUMT $.
+  $}
+
+  ${
+    $d i A $.
+    $d i C $.
+    $d i M $.
+    $d i N $.
+    $d i K $.
+    $d i X $.
+    knfpreturn.a $e |- ( ph -> A e. ZZ ) $.
+    knfpreturn.ne $e |- ( ph -> A =/= 1 ) $.
+    knfpreturn.c $e |- ( ph -> C e. ZZ ) $.
+    knfpreturn.m $e |- ( ph -> M e. NN ) $.
+    knfpreturn.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. ( X
+      ` i ) ) + C ) mod M ) ) $.
+    knfpreturn.n $e |- ( ph -> N e. NN0 ) $.
+    knfpreturn.s $e |- ( ph -> ( X ` N ) e. ( 0 ..^ M ) ) $.
+    knfpreturn.k $e |- ( ph -> K e. NN ) $.
+    knfpreturn.gcd $e |- ( ph -> ( ( ( ( A - 1 ) x. ( X ` N ) ) + C ) gcd M ) =
+      1 ) $.
+    knfpreturn.q $e |- ( ph -> ( ( ( A ^ K ) - 1 ) / ( A - 1 ) ) e. ZZ ) $.
+    $( Return criterion for the affine generator, used in the proof of Knuth,
+       The Art of Computer Programming, Vol. 2, 3rd ed., Section 3.2.1.2,
+       Theorem A. Apply ~ knlcgjump at any valid starting state. By ~
+       knfpfactor the unreduced change is the initial increment times the
+       geometric quotient. When the increment is coprime to the modulus, a
+       return is equivalent to divisibility of the quotient by the modulus. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpreturn $p |- ( ph -> ( ( X ` ( N + K ) ) = ( X ` N ) <-> M || ( ( ( A ^
+        K ) - 1 ) / ( A - 1 ) ) ) ) $=
+      ( co c1 caddc cfv wceq cmin cmul cexp cdiv cdvds wbr cmo nnnn0d knlcgjump
+      cc0 cfzo wcel cz cn fzossz sselid zmodidfzo syl2anc mpbird eqcomd eqeq12d
+      wb zcnd expcld a1i zsubcld subne0d divcld addcld mulcld subcld knfpfactor
+      1z npcand oveq1d eqtr3d zmulcld zaddcld eqeltrd moddvds syl3anc cgcd nnzd
+      breq2d 3bitrd gcdcomd eqtrd wa coprmdvds mpan2d dvdsmultr2 impbid bitrd
+      wi ) AGEUASHUBZGHUBZUCZFBTUDSZWSUESZCUASZBEUFSZTUDSXAUGSZUESZUHUIZFXEUHUI
+      ZAWTXDWSCXAUGSZUASZUESZXIUDSZFUJSZWSFUJSZUCZFXLWSUDSZUHUIZXGAWRXMWSXNABCD
+      EFGHIJKLMNOAEPUKZULAXNWSAXNWSUCZWSUMFUNSZUOZOAWSUPUOZFUQUOZXSYAVEAXTUPWSU
+      MFUROUSZLWSFUTVAVBVCVDAYCXLUPUOYBXOXQVELAXLXFWSUASZUPAXPWSUASXLYEAXLWSAXK
+      XIAXDXJABEABIVFZXRVGAWSXIAWSYDVFZACXAACKVFZAXAABTITUPUOAVPVHZVIZVFABTYFAT
+      YIVFJVJVKZVLVMYKVNYGVQAXPXFWSUAABCWSEYFJYHYGXRVOZVRVSAXFWSAXCXEAXBCAXAWSY
+      JYDVTKWAZRVTYDWAWBYDXLWSFWCWDAXPXFFUHYLWGWHAXGXHAXGFXCWESZTUCZXHAYNXCFWES
+      TAFXCAFLWFZYMWIQWJAFUPUOZXCUPUOZXEUPUOZXGYOWKXHWQYPYMRFXCXEWLWDWMAYQYRYSX
+      HXGWQYPYMRFXCXEWNWDWOWP $.
+  $}
+
+  ${
+    $d p ph $.
+    $d p D $.
+    $d p M $.
+    knfpnogcd.h1 $e |- ( ph -> D e. ZZ ) $.
+    knfpnogcd.h2 $e |- ( ph -> M e. NN ) $.
+    knfpnogcd.h3 $e |- ( ph -> A. p e. Prime ( p || M -> -. p || D ) ) $.
+    $( Coprimality test for an integer and a positive modulus. A nontrivial gcd
+       would supply a common prime divisor. Passing to the gcd first permits
+       signed or zero integers. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knfpnogcd $p |- ( ph -> ( D gcd M ) = 1 ) $=
+      ( cgcd co c1 cz wcel wne nnzd cdvds wbr wa wn cprime syl gcd2n0cl syl3anc
+      cc0 cn nnne0d gcddvds syl2anc simprd dvdsgcdidd wceq cv wrex simplr prmnn
+      wral simpll simprl simpld dvdstrd simprr wi rsp pm2.65da ralrimiva ralnex
+      mpd sylib prmdvdsncoprmbd mtbid nne eqtr3d ) ABCHIZCHIZVLJAVLCABKLZCKLZCU
+      CMVLUDLEACFNZACFUEBCUAUBZVPAVLBOPZVLCOPZAVNVOVRVSQEVPBCUFUGZUHUIAVMJMZRVM
+      JUJADUKZVLOPZWBCOPZQZDSULZWAAWERZDSUOWFRAWGDSAWBSLZQZWEWBBOPZWIWEQZWBVLBW
+      KWBWKWHWBUDLAWHWEUMZWBUNTNWKAVLKLAWHWEUPZAVLVQNTWKAVNWMETWIWCWDUQWKAVRWMA
+      VRVSVTURTUSWKWDWJRZWIWCWDUTWKWHWDWNVAZWLWKWODSUOZWHWOVAWKAWPWMGTWODSVBTVF
+      VFVCVDWEDSVEVGAVLCDVQFVHVIVMJVJVGVK $.
+  $}
+
+  ${
+    knfpskip.h1 $e |- ( ph -> D e. ZZ ) $.
+    knfpskip.h2 $e |- ( ph -> C e. ZZ ) $.
+    knfpskip.h3 $e |- ( ph -> M e. NN ) $.
+    knfpskip.h4 $e |- ( ph -> ( C gcd M ) = 1 ) $.
+    knfpskip.h5 $e |- ( ph -> P e. Prime ) $.
+    knfpskip.h6 $e |- ( ph -> P || M ) $.
+    knfpskip.h7 $e |- ( ph -> P || D ) $.
+    $( A prime divisor of the modulus which divides D cannot divide D plus the
+       coprime increment C. Otherwise it divides both C and the modulus, and
+       hence one. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knfpskip $p |- ( ph -> -. P || ( D + C ) ) $=
+      ( co cdvds wbr c1 wcel syl wa cz caddc wn nprmdvds1 cgcd cmin simpl prmnn
+      cprime nnzd zaddcld simpr dvds2subd wceq zcnd pncan2d breqtrd jca dvdsgcd
+      cn wi syl3anc mpd mtand ) ADCBUAMZNOZDPNOZADUHQZVFUBJDUCRAVESZDBEUDMZPNVH
+      DBNOZDENOZSZDVINOZVHVJVKVHDVDCUEMZBNVHDVDCVHADTQZAVEUFZADAVGDUSQJDUGRUIZR
+      VHAVDTQVPACBFGUJRVHACTQVPFRAVEUKVHADCNOVPLRULVHAVNBUMVPACBACFUNABGUNUORUP
+      VHAVKVPKRUQVHAVLVMUTZVPAVOBTQETQVRVQGAEHUIDBEURVARVBVHAVIPUMVPIRUPVC $.
+  $}
+
+  ${
+    $d p ph $.
+    $d p A $.
+    $d p B $.
+    $d p C $.
+    $d p M $.
+    knfpgcd.h1 $e |- ( ph -> A e. ZZ ) $.
+    knfpgcd.h2 $e |- ( ph -> B e. ZZ ) $.
+    knfpgcd.h3 $e |- ( ph -> C e. ZZ ) $.
+    knfpgcd.h4 $e |- ( ph -> M e. NN ) $.
+    knfpgcd.h5 $e |- ( ph -> ( C gcd M ) = 1 ) $.
+    knfpgcd.h6 $e |- ( ph -> A. p e. Prime ( p || M -> p || ( A - 1 ) ) ) $.
+    $( Knuth, The Art of Computer Programming, Vol. 2, Sec. 3.2.1.2, Theorem A.
+       The first two Hull-Dobell conditions force the increment at every
+       integer state B to be coprime to the modulus. This gives the factor that
+       can be cancelled when testing returns. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpgcd $p |- ( ph -> ( ( ( ( A - 1 ) x. B ) + C ) gcd M ) = 1 ) $=
+      ( c1 co cz wcel cdvds wbr cprime syl cmin cmul 1z zsubcld zmulcld zaddcld
+      caddc a1i cv wn wi wa simpll cn cgcd wceq simplr simpr prmnn nnzd rsp mpd
+      wral dvdsmultr1d knfpskip ex ralrimiva knfpnogcd ) ABMUANZCUBNZDUGNZEFAVJ
+      DAVICABMGMOPAUCUHUDZHUEZIUFJAFUIZEQRZVNVKQRUJZUKFSAVNSPZULZVOVPVRVOULZDVJ
+      VNEVSAVJOPAVQVOUMZVMTVSADOPVTITVSAEUNPVTJTVSADEUONMUPVTKTAVQVOUQZVRVOURZV
+      SVNVICVSVNVSVQVNUNPWAVNUSTUTVSAVIOPVTVLTVSACOPVTHTVSVOVNVIQRZWBVSVQVOWCUK
+      ZWAVSWDFSVCZVQWDUKVSAWEVTLTWDFSVATVBVBVDVEVFVGVH $.
+  $}
+
+  ${
+    $d x y i ph $.
+    $d x y i A $.
+    $d x y i C $.
+    $d x y i M $.
+    $d x y i N $.
+    $d x y i K $.
+    $d x y i X $.
+    knfponejump.h1 $e |- ( ph -> A e. ZZ ) $.
+    knfponejump.h2 $e |- ( ph -> C e. ZZ ) $.
+    knfponejump.h3 $e |- ( ph -> M e. NN ) $.
+    knfponejump.h4 $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. ( X
+      ` i ) ) + C ) mod M ) ) $.
+    knfponejump.h5 $e |- ( ph -> N e. NN0 ) $.
+    knfponejump.h6 $e |- ( ph -> ( X ` N ) e. ( 0 ..^ M ) ) $.
+    knfponejump.h7 $e |- ( ph -> K e. NN0 ) $.
+    knfponejump.h8 $e |- ( ph -> A = 1 ) $.
+    $( The multiplier-one case of a linear congruential generator, starting at
+       any index N with a reduced state. Induction on the gap shows that the
+       increment is added K times, with one final reduction. No assumption on
+       the initial value at index zero is needed. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfponejump $p |- ( ph -> ( X ` ( N + K ) ) = ( ( ( X ` N ) + ( C x. K ) )
+        mod M ) ) $=
+      ( caddc co cmul cmo vx vy cn0 wcel cfv wceq cv c1 id oveq2d fveq2d oveq1d
+      cc0 eqeq12d nn0cnd addridd zcnd mul01d cz elfzoelz syl eqtrd cn zmodidfzo
+      cfzo wb syl2anc mpbird eqtr4d simpll simplr 1cnd addassd eqcomd nn0addcld
+      wa cc wral knlcgaffstep simpr nn0red remulcld readdcld nnrpd modcld recnd
+      cr zred mullidd crp modaddmod syl3anc adddid mulridd nn0indd mpdan ) AEUC
+      UDGEQRZHUEZGHUEZCESRZQRZFTRZUFZOAGUAUGZQRZHUEZWSCXDSRZQRZFTRZUFGUMQRZHUEZ
+      WSCUMSRZQRZFTRZUFGUBUGZQRZHUEZWSCXOSRZQRZFTRZUFZGXOUHQRZQRZHUEZWSCYBSRZQR
+      ZFTRZUFXCUAUBEXDUMUFZXFXKXIXNYHXEXJHYHXDUMGQYHUIZUJUKYHXHXMFTYHXGXLWSQYHX
+      DUMCSYIUJUJULUNXDXOUFZXFXQXIXTYJXEXPHYJXDXOGQYJUIZUJUKYJXHXSFTYJXGXRWSQYJ
+      XDXOCSYKUJUJULUNXDYBUFZXFYDXIYGYLXEYCHYLXDYBGQYLUIZUJUKYLXHYFFTYLXGYEWSQY
+      LXDYBCSYMUJUJULUNXDEUFZXFWRXIXBYNXEWQHYNXDEGQYNUIZUJUKYNXHXAFTYNXGWTWSQYN
+      XDECSYOUJUJULUNAXKWSXNAXJGHAGAGMUOZUPUKAXNWSFTRZWSAXMWSFTAXMWSUMQRWSAXLUM
+      WSQACACJUQURUJAWSAWSAWSUMFVERUDZWSUSUDZNWSUMFUTVAZUQZUPVBULAYQWSUFZYRNAYS
+      FVCUDZUUBYRVFYTKWSFVDVGVHVBVIAXOUCUDZVPZYAVPZYDXSCQRZFTRZYGUUFYDXTCQRZFTR
+      ZUUHUUFYDBXQSRZCQRZFTRZUUJUUFYDXPUHQRZHUEZUUMUUFUUOYDUUFUUNYCHUUFGXOUHUUF
+      AGVQUDAUUDYAVJZYPVAUUFXOAUUDYAVKZUOZUUFVLZVMUKVNUUFBCDXPFHUUFADUGZUHQRHUE
+      BUUTHUESRCQRFTRUFDUCVRUUPLVAUUFGXOUUFAGUCUDUUPMVAUUQVOVSVBUUFUULUUIFTUUFU
+      UKXTCQUUFUUKUHXTSRZXTUUFUUKUHXQSRUVAUUFBUHXQSUUFABUHUFUUPPVAULUUFXQXTUHSU
+      UEYAVTUJVBUUFXTUUFXTUUFXSFUUFWSXRUUFAWSWGUDUUPAWSYTWHVAUUFCXOUUFCUUFACUSU
+      DUUPJVAZWHZUUFXOUUQWAWBZWCZUUFFUUFAUUCUUPKVAWDZWEWFWIVBULULVBUUFXSWGUDCWG
+      UDFWJUDUUJUUHUFUVEUVCUVFXSCFWKWLVBUUFYFUUGFTUUFYFWSXRCQRZQRZUUGUUFYEUVGWS
+      QUUFYEXRCUHSRZQRUVGUUFCXOUHUUFCUVBUQZUURUUSWMUUFUVICXRQUUFCUVJWNUJVBUJUUF
+      UUGUVHUUFWSXRCUUFAWSVQUDUUPUUAVAUUFXRUVDWFUVJVMVNVBULVIWOWP $.
+  $}
+
+  ${
+    knfpunit.h1 $e |- ( ph -> C e. ZZ ) $.
+    knfpunit.h2 $e |- ( ph -> M e. NN ) $.
+    knfpunit.h3 $e |- ( ph -> K e. ZZ ) $.
+    knfpunit.h4 $e |- ( ph -> ( C gcd M ) = 1 ) $.
+    $( Cancel an increment coprime to the modulus in a divisibility test. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpunit $p |- ( ph -> ( M || ( C x. K ) <-> M || K ) ) $=
+      ( cmul co cdvds wbr wa cgcd c1 simpr adantr cz wcel syl wceq nnzd gcdcomd
+      eqtrd jca wi coprmdvds syl3anc mpd simpl dvdsmultr2d impbida ) ADBCIJKLZD
+      CKLZAUMMZUMDBNJZOUAZMZUNUOUMUQAUMPAUQUMAUPBDNJOADBADFUBZEUCHUDQUEAURUNUFZ
+      UMADRSZBRSZCRSZUTUSEGDBCUGUHQUIAUNMZDBCVDAVAAUNUJZUSTVDAVBVEETVDAVCVEGTAU
+      NPUKUL $.
+  $}
+
+  ${
+    $d i ph $.
+    $d i A $.
+    $d i C $.
+    $d i M $.
+    $d i N $.
+    $d i K $.
+    $d i X $.
+    knfponereturn.h1 $e |- ( ph -> A e. ZZ ) $.
+    knfponereturn.h2 $e |- ( ph -> C e. ZZ ) $.
+    knfponereturn.h3 $e |- ( ph -> M e. NN ) $.
+    knfponereturn.h4 $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. (
+      X ` i ) ) + C ) mod M ) ) $.
+    knfponereturn.h5 $e |- ( ph -> N e. NN0 ) $.
+    knfponereturn.h6 $e |- ( ph -> ( X ` N ) e. ( 0 ..^ M ) ) $.
+    knfponereturn.h7 $e |- ( ph -> K e. NN ) $.
+    knfponereturn.h8 $e |- ( ph -> ( C gcd M ) = 1 ) $.
+    knfponereturn.h9 $e |- ( ph -> A = 1 ) $.
+    $( In the additive case, returning after K steps is equivalent to
+       divisibility of K by M when the increment is a unit modulo M. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfponereturn $p |- ( ph -> ( ( X ` ( N + K ) ) = ( X ` N ) <-> M || K ) )
+        $=
+      ( co cdvds wcel cfv wceq cmul wbr cmo cmin nnnn0d knfponejump cc0 cfzo cz
+      caddc cn wb elfzoelz zmodidfzo syl2anc mpbird eqcomd eqeq12d nnzd zmulcld
+      syl zaddcld moddvds syl3anc zcnd pncan2d breq2d 3bitrd knfpunit bitrd ) A
+      GEULRHUAZGHUAZUBZFCEUCRZSUDZFESUDAVOVNVPULRZFUERZVNFUERZUBZFVRVNUFRZSUDZV
+      QAVMVSVNVTABCDEFGHIJKLMNAEOUGQUHAVTVNAVTVNUBZVNUIFUJRTZNAVNUKTZFUMTZWDWEU
+      NAWEWFNVNUIFUOVCZKVNFUPUQURUSUTAWGVRUKTWFWAWCUNKAVNVPWHACEJAEOVAZVBZVDWHV
+      RVNFVEVFAWBVPFSAVNVPAVNWHVGAVPWJVGVHVIVJACEFJKWIPVKVL $.
+  $}
+
+  ${
+    $d i p ph $.
+    $d i p A $.
+    $d i p C $.
+    $d i p M $.
+    $d i p N $.
+    $d i p K $.
+    $d i p X $.
+    knfpnontriv.h1 $e |- ( ph -> A e. ZZ ) $.
+    knfpnontriv.h2 $e |- ( ph -> C e. ZZ ) $.
+    knfpnontriv.h3 $e |- ( ph -> M e. NN ) $.
+    knfpnontriv.h4 $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. ( X
+      ` i ) ) + C ) mod M ) ) $.
+    knfpnontriv.h5 $e |- ( ph -> N e. NN0 ) $.
+    knfpnontriv.h6 $e |- ( ph -> ( X ` N ) e. ( 0 ..^ M ) ) $.
+    knfpnontriv.h7 $e |- ( ph -> K e. NN ) $.
+    knfpnontriv.h8 $e |- ( ph -> ( C gcd M ) = 1 ) $.
+    knfpnontriv.h9 $e |- ( ph -> A. p e. Prime ( p || M -> p || ( A - 1 ) ) )
+      $.
+    knfpnontriv.h10 $e |- ( ph -> ( 4 || M -> 4 || ( A - 1 ) ) ) $.
+    knfpnontriv.h11 $e |- ( ph -> A =/= 1 ) $.
+    $( Full-period return law for a multiplier distinct from one. The
+       state-dependent increment is coprime by ~ knfpgcd . Reduce the return to
+       a geometric sum by ~ knfpreturn and compare its divisibility to that of
+       the gap by ~ knfpdiv . AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knfpnontriv $p |- ( ph -> ( ( X ` ( N + K ) ) = ( X ` N ) <-> M || K ) ) $=
+      ( caddc co cfv wceq cexp c1 cmin cdiv cdvds wbr cc0 cfzo wcel cz elfzoelz
+      syl knfpgcd knfpsumz knfpreturn knfpdiv bitrd ) AGEUAUBHUCGHUCZUDFBEUEUBU
+      FUGUBBUFUGUBUHUBUIUJFEUIUJABCDEFGHJTKLMNOPABVBCFIJAVBUKFULUBUMVBUNUMOVBUK
+      FUOUPKLQRUQABEJTPURZUSABEFIJTPLRSVCUTVA $.
+  $}
+
+  ${
+    $d i p ph $.
+    $d i p A $.
+    $d i p C $.
+    $d i p M $.
+    $d i p N $.
+    $d i p K $.
+    $d i p X $.
+    knfpsuff.h1 $e |- ( ph -> A e. ZZ ) $.
+    knfpsuff.h2 $e |- ( ph -> C e. ZZ ) $.
+    knfpsuff.h3 $e |- ( ph -> M e. NN ) $.
+    knfpsuff.h4 $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. ( X `
+      i ) ) + C ) mod M ) ) $.
+    knfpsuff.h5 $e |- ( ph -> N e. NN0 ) $.
+    knfpsuff.h6 $e |- ( ph -> ( X ` N ) e. ( 0 ..^ M ) ) $.
+    knfpsuff.h7 $e |- ( ph -> K e. NN ) $.
+    knfpsuff.h8 $e |- ( ph -> ( C gcd M ) = 1 ) $.
+    knfpsuff.h9 $e |- ( ph -> A. p e. Prime ( p || M -> p || ( A - 1 ) ) ) $.
+    knfpsuff.h10 $e |- ( ph -> ( 4 || M -> 4 || ( A - 1 ) ) ) $.
+    $( Sufficiency in the Hull-Dobell theorem, Knuth, The Art of Computer
+       Programming, Vol. 2, Sec. 3.2.1.2, Theorem A. Under the three arithmetic
+       conditions, at every index with a reduced state, a positive gap gives a
+       return exactly when the modulus divides the gap. Separate the additive
+       case because the geometric quotient would then divide by zero. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpsuff $p |- ( ph -> ( ( X ` ( N + K ) ) = ( X ` N ) <-> M || K ) ) $=
+      ( syl caddc co cfv wceq cdvds wbr wb c1 wa cz wcel simpl cn cmul cmo wral
+      cv cn0 cc0 cfzo cgcd simpr knfponereturn wne cmin wi cprime c4 pm2.61dane
+      knfpnontriv ) AGEUAUBHUCGHUCZUDFEUEUFUGBUHABUHUDZUIZBCDEFGHVMABUJUKZAVLUL
+      ZJTVMACUJUKZVOKTVMAFUMUKZVOLTVMADUQZUHUAUBHUCBVRHUCUNUBCUAUBFUOUBUDDURUPZ
+      VOMTVMAGURUKZVONTVMAVKUSFUTUBUKZVOOTVMAEUMUKZVOPTVMACFVAUBUHUDZVOQTAVLVBV
+      CABUHVDZUIZBCDEFGHIWEAVNAWDULZJTWEAVPWFKTWEAVQWFLTWEAVSWFMTWEAVTWFNTWEAWA
+      WFOTWEAWBWFPTWEAWCWFQTWEAIUQZFUEUFWGBUHVEUBZUEUFVFIVGUPWFRTWEAVHFUEUFVHWH
+      UEUFVFWFSTAWDVBVJVI $.
+  $}
+
+  ${
+    $d n k X $.
+    $d n k M $.
+    $d n k A $.
+    $d n k K $.
+    $d n k ph $.
+    knfpat.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X ` n
+      ) <-> M || k ) ) $.
+    knfpat.a $e |- ( ph -> A e. NN0 ) $.
+    knfpat.b $e |- ( ph -> K e. NN ) $.
+    $( Specialize the full return law of a sequence to a starting time and a
+       positive gap. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knfpat $p |- ( ph -> ( ( X ` ( A + K ) ) = ( X ` A ) <-> M || K ) ) $=
+      ( cv caddc co cfv wceq cdvds wbr wb cn0 fveq2d oveq1 fveq2 eqeq12d bibi1d
+      cn oveq2 eqeq1d breq2 bibi12d rspc2dv ) ADKZCKZLMZGNZUKGNZOZFULPQZRBELMZG
+      NZBGNZOZFEPQZRBULLMZGNZUTOZUQRDCBESUEUKBOZUPVEUQVFUNVDUOUTVFUMVCGUKBULLUA
+      TUKBGUBUCUDULEOZVEVAUQVBVGVDUSUTVGVCURGULEBLUFTUGULEFPUHUIHIJUJ $.
+  $}
+
+  ${
+    $d n k X $.
+    $d n k M $.
+    $d n k A $.
+    $d n k I $.
+    $d n k J $.
+    $d n k ph $.
+    knfpgap.m $e |- ( ph -> M e. NN ) $.
+    knfpgap.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X `
+      n ) <-> M || k ) ) $.
+    knfpgap.a $e |- ( ph -> A e. NN0 ) $.
+    knfpgap.i $e |- ( ph -> I e. ( 0 ..^ M ) ) $.
+    knfpgap.j $e |- ( ph -> J e. ( 0 ..^ M ) ) $.
+    knfpgap.lt $e |- ( ph -> I < J ) $.
+    $( Two increasing offsets in the same block of M consecutive terms cannot
+       give a repeated value. Their difference is positive and less than M,
+       hence is not divisible by M. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knfpgap $p |- ( ph -> -. ( X ` ( A + J ) ) = ( X ` ( A + I ) ) ) $=
+      ( caddc co cfv wbr cle wcel cmin wceq cdvds clt wn cn cz wb cfzo elfzonn0
+      cc0 cn0 nn0zd znnsub syl2anc mpbid nnred nn0red nn0ge0d subge02d elfzolt2
+      lelttrd ltnled wi nnzd dvdsle mtod nn0addcld knfpat mtbird nn0cnd addassd
+      syl nncnd pncan3d oveq2d eqtrd fveq2d eqeq1d mtbid ) ABEOPZFEUAPZOPZHQZWA
+      HQZUBZBFOPZHQZWEUBAWFGWBUCRZAWIGWBSRZAWBGUDRWJUEAWBFGAWBAEFUDRZWBUFTZNAEU
+      GTFUGTWKWLUHAEAEUKGUIPZTEULTLEGUJVMZUMAFAFWMTZFULTMFGUJVMZUMEFUNUOUPZUQZA
+      FWPURZAGIUQZAUKESRWBFSRAEWNUSAFEWSAEWNURUTUPAWOFGUDRMFUKGVAVMVBAWBGWRWTVC
+      UPAGUGTWLWIWJVDAGIVEWQGWBVFUOVGAWACDWBGHJABEKWNVHWQVIVJAWDWHWEAWCWGHAWCBE
+      WBOPZOPWGABEWBABKVKAEWNVKZAWBWQVNVLAXAFBOAEFXBAFWPVKVOVPVQVRVSVT $.
+  $}
+
+  ${
+    $d n k X $.
+    $d n k M $.
+    $d n k A $.
+    $d n k I $.
+    $d n k J $.
+    $d n k ph $.
+    knfpinj.m $e |- ( ph -> M e. NN ) $.
+    knfpinj.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X `
+      n ) <-> M || k ) ) $.
+    knfpinj.a $e |- ( ph -> A e. NN0 ) $.
+    knfpinj.i $e |- ( ph -> I e. ( 0 ..^ M ) ) $.
+    knfpinj.j $e |- ( ph -> J e. ( 0 ..^ M ) ) $.
+    $( On each block of M consecutive terms equality of values forces equality
+       of offsets. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knfpinj $p |- ( ph -> ( ( X ` ( A + I ) ) = ( X ` ( A + J ) ) -> I = J ) )
+        $=
+      ( co cfv wceq wa wn wcel adantr caddc clt wbr eqcom biimpi cn cv cdvds wb
+      wral cn0 cc0 cfzo simpr knfpgap ex con2d syl5 imp jca cr cz elfzoelz zred
+      syl lttri3d mpbird ) ABEUANHOZBFUANHOZPZEFPZAVJQZVKEFUBUCZRZFEUBUCZRZQVLV
+      NVPAVJVNVJVIVHPZAVNVJVQVHVIUDUEAVMVQAVMVQRAVMQBCDEFGHAGUFSZVMITADUGZCUGZU
+      ANHOVSHOPGVTUHUCUICUFUJDUKUJZVMJTABUKSZVMKTAEULGUMNZSZVMLTAFWCSZVMMTAVMUN
+      UOUPUQURUSAVJVPAVOVJAVOVJRAVOQBCDFEGHAVRVOITAWAVOJTAWBVOKTAWEVOMTAWDVOLTA
+      VOUNUOUPUQUSUTVLEFAEVASVJAEAWDEVBSLEULGVCVEVDTAFVASVJAFAWEFVBSMFULGVCVEVD
+      TVFVGUP $.
+  $}
+
+  ${
+    $d n k i j X $.
+    $d n k i j M $.
+    $d n k i j A $.
+    $d n k i j ph $.
+    knfpblock.m $e |- ( ph -> M e. NN ) $.
+    knfpblock.f $e |- ( ph -> X : NN0 --> ( 0 ..^ M ) ) $.
+    knfpblock.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X
+      ` n ) <-> M || k ) ) $.
+    knfpblock.a $e |- ( ph -> A e. NN0 ) $.
+    $( Every block of M consecutive terms of a sequence with the full return
+       law permutes the M possible values. The offset map is injective, and
+       finiteness makes it surjective. AI generated: OpenAI Codex. (Contributed
+       by OpenAI Codex, 17-Dec-2026.) $)
+    knfpblock $p |- ( ph -> ( i e. ( 0 ..^ M ) |-> ( X ` ( A + i ) ) ) : ( 0
+        ..^ M ) -1-1-onto-> ( 0 ..^ M ) ) $=
+      ( vj co cv caddc cfv wcel wral cn0 adantr cc0 cfzo cmpt wf1 wf1o wi wa wf
+      wceq elfzonn0 adantl nn0addcld ffvelcdmd ralrimiva cn cdvds wbr wb simprl
+      simprr knfpinj ralrimivva jca eqid oveq2 fveq2d f1mpt cen cfn fzofi elexi
+      sylibr enref f1finf1o mp2an sylib ) AUAFUBMZVQCVQBCNZOMZGPZUCZUDZVQVQWAUE
+      ZAVTVQQZCVQRZVTBLNZOMZGPZUIVRWFUIZUFZLVQRCVQRZUGWBAWEWKAWDCVQAVRVQQZUGZSV
+      QVSGASVQGUHWLITWMBVRABSQZWLKTWLVRSQAVRFUJUKULUMUNAWJCLVQVQAWLWFVQQZUGZUGB
+      DEVRWFFGAFUOQWPHTAENZDNZOMGPWQGPUIFWRUPUQURDUORESRWPJTAWNWPKTAWLWOUSAWLWO
+      UTVAVBVCCLVQVQVTWHWAWAVDWIVSWGGVRWFBOVEVFVGVLVQVQVHUQVQVIQWBWCURVQVQVIUAF
+      VJZVKVMWSVQVQWAVNVOVP $.
+  $}
+
+  ${
+    $d n k i u X $.
+    $d n k i u M $.
+    $d n k i u A $.
+    $d n k i u B $.
+    $d n k i u ph $.
+    knfphit.m $e |- ( ph -> M e. NN ) $.
+    knfphit.f $e |- ( ph -> X : NN0 --> ( 0 ..^ M ) ) $.
+    knfphit.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X `
+      n ) <-> M || k ) ) $.
+    knfphit.a $e |- ( ph -> A e. NN0 ) $.
+    knfphit.b $e |- ( ph -> B e. ( 0 ..^ M ) ) $.
+    $( Every allowed value occurs at a delay strictly less than M from any
+       nonnegative starting time. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knfphit $p |- ( ph -> E. u e. ( 0 ..^ M ) ( X ` ( A + u ) ) = B ) $=
+      ( vi cv co caddc cfv wceq wcel cfzo cmpt wa simprl oveq2 fveq2d eqid fvex
+      cc0 fvmpt syl simprr eqtr3d wrex wf1o knfpblock foelcdmi syl2anc reximddv
+      wfo f1ofo ) ABOZNUIGUAPZCNOZQPZHRZUBZRZDSZCVBQPZHRZDSBVCAVBVCTZVIUCUCZVHV
+      KDVMVLVHVKSAVLVIUDNVBVFVKVCVGVDVBSVEVJHVDVBCQUEUFVGUGVJHUHUJUKAVLVIULUMAV
+      CVCVGUTZDVCTVIBVCUNAVCVCVGUOVNACNEFGHIJKLUPVCVCVGVAUKMBVCVCVGDUQURUS $.
+  $}
+
+  ${
+    $d n k u X $.
+    $d n k u M $.
+    $d n k u B $.
+    $d n k u ph $.
+    knfpfirst.m $e |- ( ph -> M e. NN ) $.
+    knfpfirst.f $e |- ( ph -> X : NN0 --> ( 0 ..^ M ) ) $.
+    knfpfirst.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X
+      ` n ) <-> M || k ) ) $.
+    knfpfirst.b $e |- ( ph -> B e. ( 0 ..^ M ) ) $.
+    $( In particular, every allowed value occurs at one of the first M indices.
+       AI generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.)
+       $)
+    knfpfirst $p |- ( ph -> E. u e. ( 0 ..^ M ) ( X ` u ) = B ) $=
+      ( cc0 cv caddc co cfv wceq wcel wa cn0 simprl elfzonn0 syl nn0cnd addlidd
+      cfzo fveq2d simprr eqtr3d 0nn0 a1i knfphit reximddv ) ALBMZNOZGPZCQZUNGPZ
+      CQBLFUFOZAUNUSRZUQSSZUPURCVAUOUNGVAUNVAUNVAUTUNTRAUTUQUAUNFUBUCUDUEUGAUTU
+      QUHUIABLCDEFGHIJLTRAUJUKKULUM $.
+  $}
+
+  ${
+    $d n k u v X $.
+    $d n k u v M $.
+    $d n k u v A $.
+    $d n k u v B $.
+    $d n k u v ph $.
+    knfpwindow.m $e |- ( ph -> M e. NN ) $.
+    knfpwindow.f $e |- ( ph -> X : NN0 --> ( 0 ..^ M ) ) $.
+    knfpwindow.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X
+      ` n ) <-> M || k ) ) $.
+    knfpwindow.a $e |- ( ph -> A e. ( 0 ..^ M ) ) $.
+    knfpwindow.b $e |- ( ph -> B e. ( 0 ..^ M ) ) $.
+    $( Ordered pair coverage with bounded witnesses. Any first value can be
+       followed by any second value when both the starting index and the lag
+       are allowed to vary from zero to M minus one. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfpwindow $p |- ( ph -> E. u e. ( 0 ..^ M ) E. v e. ( 0 ..^ M ) ( ( X ` u
+        ) = A /\ ( X ` ( u + v ) ) = B ) ) $=
+      ( cv cfv wceq wa wcel adantr caddc co cc0 cfzo simprr cn cn0 wf cdvds wbr
+      wrex wb simprl elfzonn0 syl knfphit jca r19.42v sylibr knfpfirst reximddv
+      wral ) ACOZIPDQZVDVCBOUAUBIPEQZRBUCHUDUBZUKZCVFAVCVFSZVDRZRZVDVEBVFUKZRVG
+      VJVDVKAVHVDUEVJBVCEFGHIAHUFSVIJTAUGVFIUHVIKTAGOZFOZUAUBIPVLIPQHVMUIUJULFU
+      FVBGUGVBVILTVJVHVCUGSAVHVDUMVCHUNUOAEVFSVINTUPUQVDVEBVFURUSACDFGHIJKLMUTV
+      A $.
+  $}
+
+  ${
+    $d n k u v X $.
+    $d n k u v M $.
+    $d n k u v A $.
+    $d n k u v B $.
+    $d n k u v ph $.
+    knfpreach.m $e |- ( ph -> M e. NN ) $.
+    knfpreach.f $e |- ( ph -> X : NN0 --> ( 0 ..^ M ) ) $.
+    knfpreach.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X
+      ` n ) <-> M || k ) ) $.
+    knfpreach.a $e |- ( ph -> A e. ( 0 ..^ M ) ) $.
+    knfpreach.b $e |- ( ph -> B e. ( 0 ..^ M ) ) $.
+    $( Allowing arbitrary nonnegative starting indices and lags preserves
+       ordered pair coverage. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knfpreach $p |- ( ph -> E. u e. NN0 E. v e. NN0 ( ( X ` u ) = A /\ ( X ` (
+        u + v ) ) = B ) ) $=
+      ( cv cfv wceq wrex cn0 wcel caddc co cc0 cfzo knfpwindow elfzonn0 reximi2
+      wa anim1i anim12i syl ) ACOZIPDQULBOZUAUBIPEQUHZBUCHUDUBZRZCUORUNBSRZCSRA
+      BCDEFGHIJKLMNUEUPUQCUOSULUOTULSTUPUQULHUFUNUNBUOSUMUOTUMSTUNUMHUFUIUGUJUG
+      UK $.
+  $}
+
+  ${
+    $d n k z t u v X $.
+    $d n k z t u v M $.
+    $d n k z t u v ph $.
+    knfporbit.m $e |- ( ph -> M e. NN ) $.
+    knfporbit.f $e |- ( ph -> X : NN0 --> ( 0 ..^ M ) ) $.
+    knfporbit.r $e |- ( ph -> A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X
+      ` n ) <-> M || k ) ) $.
+    $( For a sequence of M residues whose positive returns occur exactly at
+       multiples of M, every ordered pair of integer residues occurs for some
+       starting index and some nonnegative lag. This is a statement about
+       varying lags, without any fixed-lag independence assumption. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knfporbit $p |- ( ph -> A. z e. ZZ A. t e. ZZ E. u e. NN0 E. v e. NN0 ( ( X
+        ` u ) = ( z mod M ) /\ ( X ` ( u + v ) ) = ( t mod M ) ) ) $=
+      ( cv cfv co wceq wa cn0 cz wcel cmo caddc wrex cn adantr cc0 wf cdvds wbr
+      cfzo wb wral simprl zmodfzo syl2anc simprr knfpreach ralrimivva ) ADMZINB
+      MZHUAOZPUSCMUBOINEMZHUAOZPQCRUCDRUCBESSAUTSTZVBSTZQZQZCDVAVCFGHIAHUDTZVFJ
+      UEZARUFHUJOZIUGVFKUEAGMZFMZUBOINVKINPHVLUHUIUKFUDULGRULVFLUEVGVDVHVAVJTAV
+      DVEUMVIUTHUNUOVGVEVHVCVJTAVDVEUPVIVBHUNUOUQUR $.
+  $}
+
+  ${
+    $d i j p q n k r s z t u v A $.
+    $d i j p q n k r s z t u v C $.
+    $d i j p q n k r s z t u v M $.
+    $d i j p q n k r s z t u v X $.
+    $( Full return times force visits to every ordered pair of residues.
+       Transfer the orbit conclusion to the variable names used in the
+       necessity argument. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knhdorbit $p |- ( ( ( M e. NN /\ X : NN0 --> ( 0 ..^ M ) ) /\ A. n e. NN0
+        A. k e. NN ( ( X ` ( n + k ) ) = ( X ` n ) <-> M || k ) ) -> A. z e. ZZ
+        A. t e. ZZ E. u e. NN0 E. v e. NN0 ( ( X ` u ) = ( z mod M ) /\ ( X ` (
+        u + v ) ) = ( t mod M ) ) ) $=
+      ( vs vr cn cn0 co cv caddc cfv wceq cdvds wb wral wcel cc0 cfzo wf wa wbr
+      simpll simplr simpr oveq1 fveq2d fveq2 eqeq12d bibi1d ralbidv sylib oveq2
+      cbvralv eqeq1d breq2 bibi12d ralbii knfporbit ) GKUAZLUBGUCMHUDZUEZFNZENZ
+      OMZHPZVGHPZQZGVHRUFZSZEKTZFLTZUEZABCDIJGHVDVEVPUGVDVEVPUHVQJNZVHOMZHPZVRH
+      PZQZVMSZEKTZJLTZVRINZOMZHPZWAQZGWFRUFZSZIKTZJLTVQVPWEVFVPUIVOWDFJLVGVRQZV
+      NWCEKWMVLWBVMWMVJVTVKWAWMVIVSHVGVRVHOUJUKVGVRHULUMUNUOURUPWDWLJLWCWKEIKVH
+      WFQZWBWIVMWJWNVTWHWAWNVSWGHVHWFVROUQUKUSVHWFGRUTVAURVBUPVC $.
+  $}
+
+  ${
+    $d i j p q n k r s z t u v A $.
+    $d i j p q n k r s z t u v C $.
+    $d i j p q n k r s z t u v M $.
+    $d i j p q n k r s z t u v X $.
+    $( Necessity for the return-time formulation of Knuth, Volume 2, section
+       3.2.1.2, Theorem A. Integer-valuedness and the orbit hypothesis of ~
+       knfpnecessary follow from the specified range and return law. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhdneed $p |- ( ( ( ( A e. ZZ /\ C e. ZZ /\ M e. NN ) /\ ( X : NN0 --> ( 0
+        ..^ M ) /\ A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. ( X ` i ) ) + C )
+        mod M ) ) ) /\ A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X ` n )
+        <-> M || k ) ) -> ( ( C gcd M ) = 1 /\ A. p e. Prime ( p || M -> p || (
+        A - 1 ) ) /\ ( 4 || M -> 4 || ( A - 1 ) ) ) ) $=
+      ( vu vz cz cn0 co cv cfv wceq wral wa cdvds wbr vv vt wcel cn w3a cfzo wf
+      cc0 c1 caddc cmul cmo wb wrex cgcd wi cprime c4 simpll wss simplrl fzossz
+      cmin fss sylancl simplrr simp3d jca simpr knhdorbit syl2anc knfpnecessary
+      3jca ) AKUCZBKUCZFUDUCZUEZLUHFUFMZGUGZCNZUIUJMGOAVTGOUKMBUJMFULMPCLQZRZRZ
+      ENZDNZUJMGOWDGOPFWESTUMDUDQELQZRZVQLKGUGZWAINZGOJNFULMPWIUANUJMGOUBNFULMP
+      RUALUNILUNUBKQJKQZUEBFUOMUIPHNZFSTWKAUIVCMZSTUPHUQQURFSTURWLSTUPUEVQWBWFU
+      SZWGWHWAWJWGVSVRKUTWHVQVSWAWFVAZUHFVBLVRKGVDVEVQVSWAWFVFWGVPVSRWFWJWGVPVS
+      WGVNVOVPWMVGWNVHWCWFVIJUAIUBDEFGVJVKVMJUAIUBABCFGHVLVK $.
+  $}
+
+  ${
+    $d i j p q n k r s z t u v A $.
+    $d i j p q n k r s z t u v C $.
+    $d i j p q n k r s z t u v M $.
+    $d i j p q n k r s z t u v X $.
+    $( The three arithmetic conditions give the exact return law at every time,
+       independently of the starting residue. Specialize ~ knfpsuff to each
+       position of the recurrence. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knhdsuff $p |- ( ( ( ( A e. ZZ /\ C e. ZZ /\ M e. NN ) /\ ( X : NN0 --> ( 0
+        ..^ M ) /\ A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. ( X ` i ) ) + C )
+        mod M ) ) ) /\ ( ( C gcd M ) = 1 /\ A. p e. Prime ( p || M -> p || ( A
+        - 1 ) ) /\ ( 4 || M -> 4 || ( A - 1 ) ) ) ) -> A. n e. NN0 A. k e. NN (
+        ( X ` ( n + k ) ) = ( X ` n ) <-> M || k ) ) $=
+      ( wcel cn0 co cv c1 caddc cfv wceq wral cdvds wbr adantr vj vq cz w3a cc0
+      cn cfzo wf cmul cmo wa cgcd cmin wi cprime c4 simpll simp1d simp2d simp3d
+      wb simplrr oveq1 fveq2d fveq2 oveq2d oveq1d eqeq12d cbvralv sylib simplrl
+      simplr ffvelcdmd simpr simpr1 simpr2 imbi12d simpr3 knfpsuff ralrimiva
+      breq1 ) AUCIZBUCIZFUFIZUDZJUEFUGKZGUHZCLZMNKZGOZAWHGOZUIKZBNKZFUJKZPZCJQZ
+      UKZUKZBFULKMPZHLZFRSZWTAMUMKZRSZUNZHUOQZUPFRSUPXBRSUNZUDZUKZELZDLZNKGOXIG
+      OPFXJRSVAZDUFQEJXHXIJIZUKZXKDUFXMXJUFIZUKZABUAXJFXIGUBXMWBXNXHWBXLXHWBWCW
+      DWEWQXGUQZURTTXMWCXNXHWCXLXHWBWCWDXPUSTTXMWDXNXHWDXLXHWBWCWDXPUTTTXMUALZM
+      NKZGOZAXQGOZUIKZBNKZFUJKZPZUAJQZXNXHYEXLXHWPYEWEWGWPXGVBWOYDCUAJWHXQPZWJX
+      SWNYCYFWIXRGWHXQMNVCVDYFWMYBFUJYFWLYABNYFWKXTAUIWHXQGVEVFVGVGVHVIVJTTXHXL
+      XNVLZXOJWFXIGXMWGXNXHWGXLWEWGWPXGVKTTYGVMXMXNVNXMWSXNXHWSXLWRWSXEXFVOTTXM
+      UBLZFRSZYHXBRSZUNZUBUOQZXNXHYLXLXHXEYLWRWSXEXFVPXDYKHUBUOWTYHPXAYIXCYJWTY
+      HFRWAWTYHXBRWAVQVIVJTTXMXFXNXHXFXLWRWSXEXFVRTTVSVTVT $.
+  $}
+
+  ${
+    $d i j p q n k r s z t u v A $.
+    $d i j p q n k r s z t u v C $.
+    $d i j p q n k r s z t u v M $.
+    $d i j p q n k r s z t u v X $.
+    $( Hull-Dobell theorem, Knuth, The Art of Computer Programming, Volume 2,
+       third edition, section 3.2.1.2, Theorem A, pages 17-19. A linear
+       congruential sequence in the canonical residue range returns after
+       precisely the positive multiples of M, from every time n, if and only if
+       the three arithmetic conditions hold. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhdfull $p |- ( ( ( A e. ZZ /\ C e. ZZ /\ M e. NN ) /\ ( X : NN0 --> ( 0
+        ..^ M ) /\ A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. ( X ` i ) ) + C )
+        mod M ) ) ) -> ( A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) = ( X ` n )
+        <-> M || k ) <-> ( ( C gcd M ) = 1 /\ A. p e. Prime ( p || M -> p || (
+        A - 1 ) ) /\ ( 4 || M -> 4 || ( A - 1 ) ) ) ) ) $=
+      ( cz wcel cn0 co cv c1 caddc cfv wceq wral cdvds wbr cn w3a cc0 cfzo cmul
+      wf cmo wa wb cgcd cmin wi cprime c4 knhdneed knhdsuff impbida ) AIJBIJFUA
+      JUBKUCFUDLGUFCMZNOLGPAURGPUELBOLFUGLQCKRUHUHEMZDMZOLGPUSGPQFUTSTUIDUAREKR
+      BFUJLNQHMZFSTVAANUKLZSTULHUMRUNFSTUNVBSTULUBABCDEFGHUOABCDEFGHUPUQ $.
+  $}
+
+  ${
+    $d r s n k M $.
+    $d r s n k X $.
+    $( The exact return law gives the least positive return M at every
+       position. The proof uses divisibility to bound any other positive return
+       from below. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knhdleast $p |- ( ( M e. NN /\ A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) ) =
+        ( X ` n ) <-> M || k ) ) -> A. r e. NN0 A. s e. NN ( M e. NN /\ ( X ` (
+        r + M ) ) = ( X ` r ) /\ ( ( X ` ( r + s ) ) = ( X ` r ) -> M <_ s ) )
+        ) $=
+      ( cn wcel cv caddc co cfv wceq cdvds wbr wb wral cn0 wa syl2anc wi simpll
+      cle w3a adantr cz nnzd iddvds syl simplr simpr oveq1 fveq2d fveq2 eqeq12d
+      bibi1d ralbidv rspccva oveq2 eqeq1d breq2 bibi12d mpbird biimpd syld 3jca
+      dvdsle ralrimiva ) CGHZBIZAIZJKZDLZVJDLZMZCVKNOZPZAGQZBRQZSZVIFIZCJKZDLZW
+      ADLZMZWAEIZJKZDLZWDMZCWFUCOZUAZUDZEGQFRVTWARHZSZWLEGWNWFGHZSZVIWEWKWNVIWO
+      VIVSWMUBZUEZWNWEWOWNWECCNOZWNCUFHZWSWNCWQUGCUHUIWNWAVKJKZDLZWDMZVPPZAGQZV
+      IWEWSPZWNVSWMXEVIVSWMUJVTWMUKVRXEBWARVJWAMZVQXDAGXGVOXCVPXGVMXBVNWDXGVLXA
+      DVJWAVKJULUMVJWADUNUOUPUQURTZWQXDXFACGVKCMZXCWEVPWSXIXBWCWDXIXAWBDVKCWAJU
+      SUMUTVKCCNVAVBURTVCUEWPWICWFNOZWJWPWIXJWPXEWOWIXJPZWNXEWOXHUEWNWOUKZXDXKA
+      WFGVKWFMZXCWIVPXJXMXBWHWDXMXAWGDVKWFWAJUSUMUTVKWFCNVAVBURTVDWPWTWOXJWJUAW
+      PCWRUGXLCWFVGTVEVFVHVH $.
+  $}
+
+  ${
+    $d r s N $.
+    $d r s M $.
+    $d r s X $.
+    $d r s K $.
+    knhdat.min $e |- ( ph -> A. r e. NN0 A. s e. NN ( M e. NN /\ ( X ` ( r + M
+      ) ) = ( X ` r ) /\ ( ( X ` ( r + s ) ) = ( X ` r ) -> M <_ s ) ) ) $.
+    knhdat.n $e |- ( ph -> N e. NN0 ) $.
+    knhdat.k $e |- ( ph -> K e. NN ) $.
+    $( Specialize a least positive return law at a given position N and
+       positive gap K. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knhdat $p |- ( ph -> ( M e. NN /\ ( X ` ( N + M ) ) = ( X ` N ) /\ ( ( X `
+        ( N + K ) ) = ( X ` N ) -> M <_ K ) ) ) $=
+      ( cn wcel caddc co cfv wceq cle wi w3a wral cv wbr cn0 oveq1 fveq2d fveq2
+      eqeq12d imbi1d ralbidv rspccva syl2anc oveq2 eqeq1d breq2 imbi12d 3anbi3d
+      3anbi23d ) ACKLZDCMNZEOZDEOZPZDFUAZMNZEOZVAPZCVCQUBZRZSZFKTZBKLURVBDBMNZE
+      OZVAPZCBQUBZRZSZAURGUAZCMNZEOZVQEOZPZVQVCMNZEOZVTPZVGRZSZFKTZGUCTDUCLVJHI
+      WGVJGDUCVQDPZWFVIFKWHWAVBWEVHURWHVSUTVTVAWHVRUSEVQDCMUDUEVQDEUFZUGWHWDVFV
+      GWHWCVEVTVAWHWBVDEVQDVCMUDUEWIUGUHUQUIUJUKJVIVPFBKVCBPZVHVOURVBWJVFVMVGVN
+      WJVEVLVAWJVDVKEVCBDMULUEUMVCBCQUNUOUPUJUK $.
+  $}
+
+  ${
+    $d x y r s N $.
+    $d x y r s M $.
+    $d x y r s X $.
+    $d x y r s Q $.
+    $d x y ph $.
+    knhdmult.m $e |- ( ph -> M e. NN ) $.
+    knhdmult.min $e |- ( ph -> A. r e. NN0 A. s e. NN ( M e. NN /\ ( X ` ( r +
+      M ) ) = ( X ` r ) /\ ( ( X ` ( r + s ) ) = ( X ` r ) -> M <_ s ) ) ) $.
+    knhdmult.n $e |- ( ph -> N e. NN0 ) $.
+    knhdmult.q $e |- ( ph -> Q e. NN0 ) $.
+    $( Any nonnegative multiple of the period preserves the sequence value.
+       Iterate the given return at M, starting at an arbitrary position N. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhdmult $p |- ( ph -> ( X ` ( N + ( Q x. M ) ) ) = ( X ` N ) ) $=
+      ( wcel cmul co caddc cfv wceq c1 oveq2d fveq2d vx vy cn0 cc0 oveq1 eqeq1d
+      cv nncnd mul02d nn0cnd addridd eqtrd wa simplr 1cnd cc simpll syl adddird
+      mullidd cn nnnn0d nn0mulcld addassd eqtr4d cle wbr w3a wral nn0addcld 1nn
+      wi a1i knhdat simp2d simpr nn0indd mpdan ) ABUCLDBCMNZONZEPZDEPZQZKADUAUG
+      ZCMNZONZEPZWBQDUDCMNZONZEPZWBQDUBUGZCMNZONZEPZWBQZDWKRONZCMNZONZEPZWBQWCU
+      AUBBWDUDQZWGWJWBWTWFWIEWTWEWHDOWDUDCMUESTUFWDWKQZWGWNWBXAWFWMEXAWEWLDOWDW
+      KCMUESTUFWDWPQZWGWSWBXBWFWREXBWEWQDOWDWPCMUESTUFWDBQZWGWAWBXCWFVTEXCWEVSD
+      OWDBCMUESTUFAWIDEAWIDUDONDAWHUDDOACACHUHZUISADADJUJZUKULTAWKUCLZUMZWOUMZW
+      SWMCONZEPZWBXHWRXIEXHWRDWLCONZONXIXHWQXKDOXHWQWLRCMNZONXKXHWKRCXHWKAXFWOU
+      NZUJXHUOXHACUPLAXFWOUQZXDURZUSXHXLCWLOXHCXOUTSULSXHDWLCXHADUPLXNXEURXHWLX
+      HWKCXMXHCXHACVALZXNHURVBVCZUJXOVDVETXHXJWNWBXHXPXJWNQWMRONEPWNQCRVFVGVLXH
+      RCWMEFGXHAXPGUGZCONEPXREPZQXRFUGZONEPXSQCXTVFVGVLVHFVAVIGUCVIXNIURXHDWLXH
+      ADUCLXNJURXQVJRVALXHVKVMVNVOXGWOVPULULVQVR $.
+  $}
+
+  ${
+    $d x y r s N $.
+    $d x y r s M $.
+    $d x y r s X $.
+    $d x y r s K $.
+    $d x y ph $.
+    knhdrem.m $e |- ( ph -> M e. NN ) $.
+    knhdrem.min $e |- ( ph -> A. r e. NN0 A. s e. NN ( M e. NN /\ ( X ` ( r + M
+      ) ) = ( X ` r ) /\ ( ( X ` ( r + s ) ) = ( X ` r ) -> M <_ s ) ) ) $.
+    knhdrem.n $e |- ( ph -> N e. NN0 ) $.
+    knhdrem.k $e |- ( ph -> K e. NN ) $.
+    $( Reduction of a time gap modulo the period. Start at the remainder offset
+       and remove the nonnegative multiple of M given by Euclidean division. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhdrem $p |- ( ph -> ( X ` ( N + K ) ) = ( X ` ( N + ( K mod M ) ) ) ) $=
+      ( co caddc cfv nn0cnd cn0 wcel nnnn0d syl2anc eqtrd cmo cdiv cmul zmodcld
+      cfl nnzd cn fldivnn0 nn0mulcld addassd addcomd cr crp wceq nnred flpmodeq
+      nnrpd oveq2d fveq2d nn0addcld knhdmult eqtr3d ) ADBCUALZMLZBCUBLUENZCUCLZ
+      MLZENDBMLZENVDENAVGVHEAVGDVCVFMLZMLVHADVCVFADJOAVCABCABKUFHUDZOZAVFAVECAB
+      PQCUGQVEPQABKRHBCUHSZACHRUIOZUJAVIBDMAVIVFVCMLZBAVCVFVKVMUKABULQCUMQVNBUN
+      ABKUOACHUQBCUPSTURTUSAVECVDEFGHIADVCJVJUTVLVAVB $.
+  $}
+
+  ${
+    $d x y r s N $.
+    $d x y r s M $.
+    $d x y r s X $.
+    $d x y r s K $.
+    $d x y ph $.
+    knhddivide.m $e |- ( ph -> M e. NN ) $.
+    knhddivide.min $e |- ( ph -> A. r e. NN0 A. s e. NN ( M e. NN /\ ( X ` ( r
+      + M ) ) = ( X ` r ) /\ ( ( X ` ( r + s ) ) = ( X ` r ) -> M <_ s ) ) ) $.
+    knhddivide.n $e |- ( ph -> N e. NN0 ) $.
+    knhddivide.k $e |- ( ph -> K e. NN ) $.
+    $( An arbitrary sequence whose least positive return is M at every position
+       returns exactly at multiples of M. A nonzero remainder would be a
+       smaller positive return. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knhddivide $p |- ( ph -> ( ( X ` ( N + K ) ) = ( X ` N ) <-> M || K ) ) $=
+      ( caddc co cfv wceq wbr cc0 wn wcel adantr cmo cdvds knhdrem eqeq1d wa cr
+      cle clt crp nnred nnrpd modlt syl2anc nnzd zmodcld nn0red ltnled mpbid cn
+      wi cv w3a wral cn0 wo elnn0 sylib orcomd ord imp knhdat simp3d mtod con4d
+      ex simpr oveq2d nn0cnd addridd eqtrd fveq2d impbid cz wb dvdsval3 bitr4d
+      bitrd ) ADBLMENZDENZODBCUAMZLMZENZWIOZCBUBPZAWHWLWIABCDEFGHIJKUCUDAWMWJQO
+      ZWNAWMWOAWOWMAWORZWMRAWPUEZWMCWJUGPZAWRRZWPAWJCUHPZWSABUFSCUISWTABKUJACHU
+      KBCULUMAWJCAWJABCABKUNZHUOZUPACHUJUQURTWQCUSSZDCLMENWIOWMWRUTWQWJCDEFGAXC
+      GVAZCLMENXDENZOXDFVAZLMENXEOCXFUGPUTVBFUSVCGVDVCWPITADVDSZWPJTAWPWJUSSZAW
+      OXHAXHWOAWJVDSXHWOVEXBWJVFVGVHVIVJVKVLVMVOVNAWOWMAWOUEZWKDEXIWKDQLMDXIWJQ
+      DLAWOVPVQXIDXIDAXGWOJTVRVSVTWAVOWBAXCBWCSWNWOWDHXACBWEUMWFWG $.
+  $}
+
+  ${
+    $d x y n k r s X $.
+    $d x y n k r s M $.
+    $( For sequences indexed by nonnegative integers, the least positive return
+       condition and the divisibility characterization of all returns are
+       equivalent. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knhdperiod $p |- ( M e. NN -> ( A. n e. NN0 A. k e. NN ( ( X ` ( n + k ) )
+        = ( X ` n ) <-> M || k ) <-> A. r e. NN0 A. s e. NN ( M e. NN /\ ( X `
+        ( r + M ) ) = ( X ` r ) /\ ( ( X ` ( r + s ) ) = ( X ` r ) -> M <_ s )
+        ) ) ) $=
+      ( cn wcel cv caddc co cfv wceq cdvds wbr wb wral cn0 wa ralrimiva cle w3a
+      wi knhdleast simplll simpllr simplr simpr knhddivide impbida ) CGHZBIZAIZ
+      JKDLULDLMCUMNOPZAGQZBRQUKFIZCJKDLUPDLZMUPEIZJKDLUQMCURUAOUCUBEGQFRQZABCDE
+      FUDUKUSSZUOBRUTULRHZSZUNAGVBUMGHZSUMCULDEFUKUSVAVCUEUKUSVAVCUFUTVAVCUGVBV
+      CUHUITTUJ $.
+  $}
+
+  ${
+    $d i j p q n k r s z t u v A $.
+    $d i j p q n k r s z t u v C $.
+    $d i j p q n k r s z t u v M $.
+    $d i j p q n k r s z t u v X $.
+    $( Least positive return form of the Hull-Dobell theorem. For a linear
+       congruential sequence with positive modulus M, the three conditions of
+       Knuth, Volume 2, section 3.2.1.2, Theorem A are equivalent to M being
+       the least positive return time from every position. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhdmin $p |- ( ( ( A e. ZZ /\ C e. ZZ /\ M e. NN ) /\ ( X : NN0 --> ( 0
+        ..^ M ) /\ A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A x. ( X ` i ) ) + C )
+        mod M ) ) ) -> ( A. r e. NN0 A. s e. NN ( M e. NN /\ ( X ` ( r + M ) )
+        = ( X ` r ) /\ ( ( X ` ( r + s ) ) = ( X ` r ) -> M <_ s ) ) <-> ( ( C
+        gcd M ) = 1 /\ A. p e. Prime ( p || M -> p || ( A - 1 ) ) /\ ( 4 || M
+        -> 4 || ( A - 1 ) ) ) ) ) $=
+      ( vn vk wcel cn0 co cv caddc cfv wceq wral cdvds wbr cz cn w3a cfzo wf c1
+      cc0 cmul cmo wa wb cle wi cgcd cmin cprime c4 simpl simp3d knhdperiod syl
+      knhdfull bitr3d ) AUAKZBUAKZDUBKZUCZLUGDUDMEUECNZUFOMEPAVHEPUHMBOMDUIMQCL
+      RUJZUJZINZJNZOMEPVKEPQDVLSTUKJUBRILRZVFGNZDOMEPVNEPZQVNFNZOMEPVOQDVPULTUM
+      UCFUBRGLRZBDUNMUFQHNZDSTVRAUFUOMZSTUMHUPRUQDSTUQVSSTUMUCVJVFVMVQUKVJVDVEV
+      FVGVIURUSJIDEFGUTVAABCJIDEHVBVC $.
+  $}
+
+  ${
+    $( Coprimality of the increment with a positive power of a prime is
+       equivalent to indivisibility by that prime. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhdprimegcd $p |- ( ( P e. Prime /\ N e. NN /\ C e. ZZ ) -> ( ( C gcd ( P
+        ^ N ) ) = 1 <-> -. P || C ) ) $=
+      ( cprime wcel cn cz w3a cexp co cgcd c1 wceq cdvds wn simp3 simp1 nnzd wb
+      wbr prmnn simp2 nnnn0d nnexpcld gcdcomd rpexp syl3anc bitrd coprm syl2anc
+      syl eqeq1d bitr4d ) BDEZCFEZAGEZHZABCIJZKJZLMZBAKJLMZBANTOZUQUTURAKJZLMZV
+      AUQUSVCLUQAURUNUOUPPZUQURUQBCUQUNBFEUNUOUPQZBUAUKZUQCUNUOUPUBZUCUDRUEULUQ
+      BGEUPUOVDVASUQBVGRVEVHBACUFUGUHUQUNUPVBVASVFVEBAUIUJUM $.
+  $}
+
+  ${
+    $d p P $.
+    $d p N $.
+    $d p A $.
+    $( For a prime-power modulus the multiplier condition quantified over all
+       prime divisors reduces to a single divisibility test. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhdonlyprime $p |- ( ( P e. Prime /\ N e. NN ) -> ( A. p e. Prime ( p || (
+        P ^ N ) -> p || ( A - 1 ) ) <-> P || ( A - 1 ) ) ) $=
+      ( cprime wcel cn wa cv cexp co cdvds wbr c1 cmin wi simplr breq1 simpr ex
+      wral cz simpll prmz syl iddvdsexp syl2anc wceq imbi12d rspcdva wb simplll
+      mpd simpllr prmdvdsexpb syl3anc bicomd syl5ibcom sylbid ralrimiva impbid
+      ) BEFZCGFZHZDIZBCJKZLMZVEANOKZLMZPZDEUAZBVHLMZVDVKVLVDVKHZBVFLMZVLVMBUBFZ
+      VCVNVMVBVOVBVCVKUCZBUDUEVBVCVKQBCUFUGVMVJVNVLPDEBVEBUHZVGVNVIVLVEBVFLRVEB
+      VHLRZUIVDVKSVPUJUMTVDVLVKVDVLHZVJDEVSVEEFZHZVGVQVIWAVTVBVCVGVQUKVSVTSVBVC
+      VLVTULVBVCVLVTUNVEBCUOUPWAVLVQVIVDVLVTQVQVIVLVRUQURUSUTTVA $.
+  $}
+
+  ${
+    $d i n k p P $.
+    $d i n k p A $.
+    $d i n k p C $.
+    $d i n k p N $.
+    $d i n k p X $.
+    $( The full-period criterion of Knuth, Vol. 2, Sec. 3.2.1.2, Theorem A,
+       specialized to a positive power of a prime. All statements about returns
+       hold for every starting index. AI generated: OpenAI Codex. (Contributed
+       by OpenAI Codex, 17-Dec-2026.) $)
+    knhdprimepower $p |- ( ( ( P e. Prime /\ N e. NN ) /\ ( A e. ZZ /\ C e. ZZ
+        ) /\ ( X : NN0 --> ( 0 ..^ ( P ^ N ) ) /\ A. i e. NN0 ( X ` ( i + 1 ) )
+        = ( ( ( A x. ( X ` i ) ) + C ) mod ( P ^ N ) ) ) ) -> ( A. n e. NN0 A.
+        k e. NN ( ( X ` ( n + k ) ) = ( X ` n ) <-> ( P ^ N ) || k ) <-> ( -. P
+        || C /\ P || ( A - 1 ) /\ ( 4 || ( P ^ N ) -> 4 || ( A - 1 ) ) ) ) ) $=
+      ( vp wcel cn wa co cv cfv wral w3a cdvds wbr wb cprime cz cn0 cc0 cexp wf
+      cfzo c1 caddc cmul cmo wceq cgcd cmin wi c4 wn simp2l simp2r simp1l prmnn
+      syl simp1r nnnn0d nnexpcld 3jca simp3 knhdfull syl2anc knhdprimegcd simp1
+      syl3anc knhdonlyprime 3anbi12d bitrd ) CUAJZGKJZLZAUBJZBUBJZLZUCUDCGUEMZU
+      GMHUFDNZUHUIMHOAWCHOUJMBUIMWBUKMULDUCPLZQZFNZENZUIMHOWFHOULWBWGRSTEKPFUCP
+      ZBWBUMMUHULZINZWBRSWJAUHUNMZRSUOIUAPZUPWBRSUPWKRSUOZQZCBRSUQZCWKRSZWMQWEV
+      SVTWBKJZQWDWHWNTWEVSVTWQVRVSVTWDURVRVSVTWDUSZWECGWEVPCKJVPVQWAWDUTZCVAVBW
+      EGVPVQWAWDVCZVDVEVFVRWAWDVGABDEFWBHIVHVIWEWIWOWLWPWMWEVPVQVTWIWOTWSWTWRBC
+      GVJVLWEVRWLWPTVRWAWDVKACGIVMVBVNVO $.
+  $}
+
+  ${
+    $d i n k A $.
+    $d i n k C $.
+    $d i n k N $.
+    $d i n k X $.
+    $( A full period for an N-bit mixed congruential generator with at least
+       two bits is equivalent to an odd increment and a multiplier congruent to
+       one modulo four. The criterion holds at every index of every sequence
+       satisfying the recurrence. Specialization of Knuth, Vol. 2, Sec.
+       3.2.1.2, Theorem A. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knhdbinary $p |- ( ( N e. ( ZZ>= ` 2 ) /\ ( A e. ZZ /\ C e. ZZ ) /\ ( X :
+        NN0 --> ( 0 ..^ ( 2 ^ N ) ) /\ A. i e. NN0 ( X ` ( i + 1 ) ) = ( ( ( A
+        x. ( X ` i ) ) + C ) mod ( 2 ^ N ) ) ) ) -> ( A. n e. NN0 A. k e. NN (
+        ( X ` ( n + k ) ) = ( X ` n ) <-> ( 2 ^ N ) || k ) <-> ( -. 2 || C /\ 4
+        || ( A - 1 ) ) ) ) $=
+      ( c2 cfv wcel cz wa cn0 co cv caddc wral w3a cdvds wbr cuz cc0 cexp wf c1
+      cfzo cmul cmo wceq wb cn wn cmin c4 cprime 2prm a1i simp1 eluz2nn syl jca
+      wi simp2 simp3 knhdprimepower syl3anc sq2 2z 2nn0 dvdsexp eqbrtrrid pm5.5
+      3anbi3d bitrd 3anass 4dvdseven pm4.71ri anbi2i bitr4i bitrdi ) FHUAIJZAKJ
+      BKJLZMUBHFUCNZUFNGUDCOZUEPNGIAWDGIUGNBPNWCUHNUICMQLZRZEOZDOZPNGIWGGIUIWCW
+      HSTUJDUKQEMQZHBSTULZHAUEUMNZSTZUNWKSTZRZWJWMLZWFWIWJWLUNWCSTZWMVBZRZWNWFH
+      UOJZFUKJZLWBWEWIWRUJWFWSWTWSWFUPUQWFWAWTWAWBWEURZFUSUTVAWAWBWEVCWAWBWEVDA
+      BHCDEFGVEVFWFWQWMWJWLWFWPWQWMUJWFUNHHUCNZWCSVGWFHKJZHMJZWAXBWCSTXCWFVHUQX
+      DWFVIUQXAHHFVJVFVKWPWMVLUTVMVNWNWJWLWMLZLWOWJWLWMVOWMXEWJWMWLWKVPVQVRVSVT
+      $.
   $}
 
 $(
@@ -698322,6 +700013,179 @@ $)
       HOKINAUGOKAUGNJIOAUFNJHPQRPSRTADADEUAUBUCABCDEFGUDUE $.
   $}
 
+  ${
+    $( Interpret the bitwise OR of a positive integer and its predecessor as an
+       integer by inverting the bits function on finite words. This supplies
+       the intermediate value in Gladwin's algorithm (Knuth, Vol. 4A, Section
+       7.1.3, formula (43)). AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knbitrunor $p |- ( N e. NN -> ( ( `' ( bits |` NN0 ) ` ( ( bits ` N ) u. (
+        bits ` ( N - 1 ) ) ) ) e. NN0 /\ ( bits ` ( `' ( bits |` NN0 ) ` ( (
+        bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) ) = ( ( bits ` N ) u. ( bits ` (
+        N - 1 ) ) ) ) ) $=
+      ( cn wcel cbits cfv c1 cmin cun cn0 cres ccnv wceq cfn bitsss bitsfi wf1o
+      co syl bitsf1o ax-mp cpw cin wss unssi nn0ex elpw2 mpbir nnnn0 nnm1nn0 wf
+      a1i unfid elind f1ocnv f1of ffvelcdmi fvresd f1ocnvfv2 mpan eqtr3d jca )
+      ABCZADEZAFGQZDEZHZDIJZKZEZICZVIDEZVFLVBVFIUAZMUBZCZVJVBVLMVFVFVLCZVBVOVFI
+      UCVCVEIANVDNUDVFIUEUFUGUKVBVCVEVBAICVCMCAUHAORVBVDICVEMCAUIVDORULUMZVMIVF
+      VHVMIVHPZVMIVHUJIVMVGPZVQSIVMVGUNTVMIVHUOTUPRZVBVIVGEZVKVFVBVIIDVSUQVBVNV
+      TVFLZVPVRVNWASIVMVFVGURUSRUTVA $.
+  $}
+
+  ${
+    $( The position of the rightmost one of a positive integer is clear in its
+       predecessor. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knbitrunoff $p |- ( N e. NN -> -. ( 2 pCnt N ) e. ( bits ` ( N - 1 ) ) ) $=
+      ( cn wcel c2 cpc co cn0 cneg cbits cfv cdif c1 cmin cin wa cz cc0 wne syl
+      id nnz nnne0 jca knbitcommon elin sylib simprd wn eldif simprbi mt2d wceq
+      wi a1i knbitcompl eleq2d mtbid ) ABCZDAEFZGAHIJZKZCZUSALMFIJZCURVBUSUTCZU
+      RUSAIJZCZVDURUSVEUTNCZVFVDOURAPCZAQRZOVGURVHVIURURVHURTZAUASZURURVIVJAUBS
+      UCAUDSUSVEUTUEUFUGVBVDUHZUMURVBUSGCVLUSGUTUIUJUNUKURVAVCUSURVHVAVCULVKAUO
+      SUPUQ $.
+  $}
+
+  ${
+    $( Locate the upper end of the rightmost run. Filling the trailing zeros
+       and adding one reaches a bit clear in the filled word. It is strictly
+       above the original least one bit. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbitrunend $p |- ( N e. NN -> ( ( 2 pCnt N ) < ( 2 pCnt ( ( `' ( bits |`
+        NN0 ) ` ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) + 1 ) ) /\ -. ( 2
+        pCnt ( ( `' ( bits |` NN0 ) ` ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) )
+        ) + 1 ) ) e. ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) ) $=
+      ( cn wcel c2 cpc co cbits cfv c1 cmin cun cn0 wbr cc0 wceq simpld syl wss
+      wn wa cres caddc clt cle cfz knbitrunor nn0p1nn knbitrunoff nn0cnd pncand
+      ccnv 1cnd fveq2d simprd eqtrd eleq2d mtbid cfzo csn cuz cprime 2prm pccld
+      a1i id nn0uz eleq2i sylib fzisfzounsn cz wne nnne0 knbitleast snssd unss2
+      nnz jca knbitfill uncom eqtrdi sseqtrrd eqsstrd sseld mtod fznn0 mpbirand
+      wb nn0red ltnled mpbird ) ABCZDAEFZDAGHZAIJFGHKZGLUAUKHZIUBFZEFZUCMZWQWNC
+      ZSWKWRWQWLUDMZSWKWQNWLUEFZCZWTWKXBWSWKWQWPIJFZGHZCZWSWKWPBCZXESWKWOLCZXFW
+      KXGWOGHZWNOZAUFZPZWOUGQZWPUHQWKXDWNWQWKXDXHWNWKXCWOGWKWOIWKWOXKUIWKULUJUM
+      WKXGXIXJUNUOUPUQZWKXAWNWQWKXANWLURFZWLUSZKZWNWKWLNUTHZCZXAXPOWKWLLCZXRWKD
+      ADVACWKVBVDZWKVEZVCZLXQWLVFVGVHNWLVIQWKXPXNWMKZWNWKXOWMRXPYCRWKWLWMWKWLWM
+      CZWMWLUTHRZWKAVJCZANVKZTZYDYETWKYFYGWKWKYFYAAVPQWKWKYGYAAVLQVQZAVMQPVNXOW
+      MXNVOQWKWNWMXNKZYCWKYHWNYJOYIAVRQWMXNVSVTWAWBWCWDWKXBWQLCZWTWKDWPXTXLVCZW
+      KXSXBYKWTTWGYBWQWLWEQWFUQWKWLWQWKWLYBWHWKWQYLWHWIWJXMVQ $.
+  $}
+
+  ${
+    $( Remove the positions filled below the least one of the input to recover
+       the original word. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knbitrunundo $p |- ( N e. NN -> ( ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) )
+        \ ( 0 ..^ ( 2 pCnt N ) ) ) = ( bits ` N ) ) $=
+      ( cn wcel cbits cfv c1 cmin co cun cc0 c2 cpc cfzo cdif cz wne syl cin c0
+      wceq wa id nnz jca knbitfill difeq1d knbittrailing ineq2d disjdif eqtr3di
+      nnne0 undif5 eqtrd ) ABCZADEZAFGHDEZIZJKALHMHZNUOURIZURNZUOUNUQUSURUNAOCZ
+      AJPZUAZUQUSTUNVAVBUNUNVAUNUBZAUCQUNUNVBVDAUKQUDZAUEQUFUNUOURRZSTUTUOTUNUO
+      UPUONZRVFSUNVGURUOUNVCVGURTVEAUGQUHUOUPUIUJUOURULQUM $.
+  $}
+
+  ${
+    $( The carry of the filled word erases all positions below its new least
+       one. Discounting the trailing zeros originally filled leaves precisely
+       the half-open interval from the old least one to the new least one. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbitrunlost $p |- ( N e. NN -> ( ( bits ` N ) \ ( bits ` ( ( `' ( bits |`
+        NN0 ) ` ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) + 1 ) ) ) = ( ( 2
+        pCnt N ) ..^ ( 2 pCnt ( ( `' ( bits |` NN0 ) ` ( ( bits ` N ) u. ( bits
+        ` ( N - 1 ) ) ) ) + 1 ) ) ) ) $=
+      ( cn wcel cbits cfv c1 cmin co cn0 cdif cc0 c2 cfzo difeq1d eqtrid simpld
+      cpc wceq syl eqtr3d cres ccnv caddc knbitrunundo knbitrunor nn0cnd pncand
+      cun dif32 1cnd fveq2d simprd eqtrd cz wne nn0p1nn nnz nnne0 knbittrailing
+      wa jca cin dfin4 cfz cle wbr cprime 2prm a1i pccld nn0red clt knbitrunend
+      id wn ltled wb fznn0 mpbird fzodif3 difeq2d wss nn0uz eleq2i sylib fzoss1
+      cuz sseqin2 ) ABCZADEZAFGHDEUHZWKDIUAUBEZFUCHZDEZJZKLAQHZMHZJZWJWNJZWPLWM
+      QHZMHZWIWRWKWQJZWNJWSWKWNWQUIWIXBWJWNAUDNOWIWRKWTMHZWQJZXAWIWOXCWQWIWMFGH
+      ZDEZWNJZWOXCWIXFWKWNWIXFWLDEZWKWIXEWLDWIWLFWIWLWIWLICZXHWKRZAUEZPZUFWIUJU
+      GUKWIXIXJXKULUMNWIWMUNCZWMKUOZUTXGXCRWIXMXNWIWMBCZXMWIXIXOXLWLUPSZWMUQSWI
+      XOXNXPWMURSVAWMUSSTNWIXCXAVBZXDXAWIXQXCXCXAJZJXDXCXAVCWIXRWQXCWIWPKWTVDHC
+      ZXRWQRWIXSWPICZWPWTVEVFZUTZWIXTYAWILALVGCWIVHVIZWIVNVJZWIWPWTWIWPYDVKWIWT
+      WILWMYCXPVJZVKWIWPWTVLVFWTWKCVOAVMPVPVAWIWTICXSYBVQYEWPWTVRSVSWPKWTVTSWAO
+      WIXAXCWBZXQXARWIWPKWGEZCZYFWIXTYHYDIYGWPWCWDWEWPKWTWFSXAXCWHWETUMT $.
+  $}
+
+  ${
+    $( Gladwin's four-operation deletion of the rightmost run of ones. OR the
+       input with its predecessor, add one, then AND with the original input.
+       For positive integers this preserves exactly the input bits outside the
+       run. See ~ knbitrunend for the strict endpoint bound and ~ knbitrunlost
+       for the erased positions. Knuth, The Art of Computer Programming, Vol.
+       4A, Section 7.1.3, p. 140, equation (43). AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbitrunclear $p |- ( N e. NN -> ( ( bits ` N ) i^i ( bits ` ( ( `' ( bits
+        |` NN0 ) ` ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) + 1 ) ) ) = ( (
+        bits ` N ) \ ( ( 2 pCnt N ) ..^ ( 2 pCnt ( ( `' ( bits |` NN0 ) ` ( (
+        bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) + 1 ) ) ) ) ) $=
+      ( cn wcel cbits cfv c1 cmin co cun cn0 cres ccnv caddc cin cdif cpc dfin4
+      c2 cfzo knbitrunlost difeq2d eqtrid ) ABCZADEZUDAFGHDEIDJKLEFMHZDEZNUDUDU
+      FOZOUDRAPHRUEPHSHZOUDUFQUCUGUHUDATUAUB $.
+  $}
+
+  ${
+    $( The removed interval really is the entire rightmost run. It starts at
+       the least one position from ~ knbitleast , has positive length, consists
+       wholly of ones, and ends just before a zero. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbitrunextent $p |- ( N e. NN -> ( ( 2 pCnt N ) < ( 2 pCnt ( ( `' ( bits
+        |` NN0 ) ` ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) + 1 ) ) /\ ( ( 2
+        pCnt N ) ..^ ( 2 pCnt ( ( `' ( bits |` NN0 ) ` ( ( bits ` N ) u. ( bits
+        ` ( N - 1 ) ) ) ) + 1 ) ) ) C_ ( bits ` N ) /\ -. ( 2 pCnt ( ( `' (
+        bits |` NN0 ) ` ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) + 1 ) ) e. (
+        bits ` N ) ) ) $=
+      ( cn wcel c2 cpc co cbits cfv c1 cmin cun cn0 cres ccnv caddc clt wbr wss
+      cfzo wn knbitrunend simpld cdif knbitrunlost difss eqsstrrdi simprd elun1
+      wi a1i mtod 3jca ) ABCZDAEFZDAGHZAIJFGHZKZGLMNHIOFZEFZPQZUNUSSFZUORUSUOCZ
+      TUMUTUSUQCZTZAUAZUBUMVAUOURGHZUCUOAUDUOVFUEUFUMVBVCUMUTVDVEUGVBVCUIUMUSUO
+      UPUHUJUKUL $.
+  $}
+
+  ${
+    $( Exact decrease of the population count under Gladwin's operation. The
+       number of bits cleared is the difference between the two endpoint
+       valuations. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knbitruncount $p |- ( N e. NN -> ( # ` ( ( bits ` N ) i^i ( bits ` ( ( `' (
+        bits |` NN0 ) ` ( ( bits ` N ) u. ( bits ` ( N - 1 ) ) ) ) + 1 ) ) ) )
+        = ( ( # ` ( bits ` N ) ) - ( ( 2 pCnt ( ( `' ( bits |` NN0 ) ` ( ( bits
+        ` N ) u. ( bits ` ( N - 1 ) ) ) ) + 1 ) ) - ( 2 pCnt N ) ) ) ) $=
+      ( cn wcel cbits cfv c1 cmin co cun cn0 chash c2 cpc wceq syl wbr cz pccld
+      nn0zd nn0red cres ccnv caddc cin cfzo cdif knbitrunclear fveq2d cfn nnnn0
+      wss bitsfi clt wn knbitrunextent simp2d hashssdif syl2anc cuz cprime 2prm
+      cle a1i id knbitrunor simpld nn0p1nn simp1d ltled eluz2 syl3anbrc hashfzo
+      oveq2d 3eqtrd ) ABCZADEZVPAFGHDEIZDJUAUBEZFUCHZDEUDZKEVPLAMHZLVSMHZUEHZUF
+      ZKEZVPKEZWCKEZGHZWFWBWAGHZGHVOVTWDKAUGUHVOVPUICZWCVPUKZWEWHNVOAJCWJAUJAUL
+      OVOWAWBUMPZWKWBVPCUNZAUOZUPVPWCUQURVOWGWIWFGVOWBWAUSECZWGWINVOWAQCWBQCWAW
+      BVBPWOVOWAVOLALUTCVOVAVCZVOVDRZSVOWBVOLVSWPVOVRJCZVSBCVOWRVRDEVQNAVEVFVRV
+      GORZSVOWAWBVOWAWQTVOWBWSTVOWLWKWMWNVHVIWAWBVJVKWAWBVLOVMVN $.
+  $}
+
+  ${
+    $( Odd case of the ruler function recurrence. An odd integer has no
+       trailing zeros. Knuth, Vol. 4A, Section 7.1.3, p. 140, equation (44). AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbitrunodd $p |- ( N e. ZZ -> ( 2 pCnt ( ( 2 x. N ) + 1 ) ) = 0 ) $=
+      ( cz wcel c2 cprime cmul co c1 caddc cdvds wbr wn cpc cc0 wceq 2prm 2z id
+      a1i zmulcld 1z zaddcld cbits cfv bits0o wb bits0 syl mpbid pczeq0 syl3anc
+      ) ABCZDECZDAFGZHIGZBCZDUOJKLZDUOMGNOUMULPSULUNHULDADBCULQSULRTHBCULUASUBZ
+      ULNUOUCUDCZUQAUEULUPUSUQUFURUOUGUHUIDUOUJUK $.
+  $}
+
+  ${
+    $( Even case of the ruler function recurrence for nonzero integers.
+       Doubling shifts in exactly one trailing zero. Knuth, Vol. 4A, Section
+       7.1.3, p. 140, equation (44). AI generated: OpenAI Codex. (Contributed
+       by OpenAI Codex, 17-Dec-2026.) $)
+    knbitruneven $p |- ( ( N e. ZZ /\ N =/= 0 ) -> ( 2 pCnt ( 2 x. N ) ) = ( (
+        2 pCnt N ) + 1 ) ) $=
+      ( cz wcel cc0 wne wa c2 cmul co cpc caddc c1 cprime wceq 2prm a1i 2z 2ne0
+      jca id pcmul syl3anc pcprm syl oveq1d pczcl syl2anc nn0cnd addcomd 3eqtrd
+      1cnd cn0 ) ABCADEFZGGAHIJIZGGJIZGAJIZKIZLUPKIUPLKIUMGMCZGBCZGDEZFUMUNUQNU
+      RUMOPZUMUSUTUSUMQPUTUMRPSUMTZGAGUAUBUMUOLUPKUMURUOLNVAGUCUDUEUMLUPUMUKUMU
+      PUMURUMUPULCVAVBGAUFUGUHUIUJ $.
+  $}
+
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
   Binary decision diagrams
@@ -699733,6 +701597,172 @@ $)
       PVOWTXBCWSADVNUQUSUTZWRXFXGWRWGWOXEVOWPWQVAACDWNWJSTZWMSTZWNSTWHSTWISTXKV
       RVIVSVIWHWISSVBVCWKSTWLSTXLWCVIWEVIWKWLSSVBVCWJWMSSVBVCVDVEWRXDXGXJXAXCVF
       UTVJWRWQXIVOWPWQVGABCDWNADVKVHUTVLUT $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Langford pairs
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $d x t S $.
+    $d t A $.
+    $( A family indexed by rows uses each covered column exactly once if and
+       only if the rows are pairwise disjoint. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knldisj $p |- ( Disj_ x e. S A <-> A. t e. U_ x e. S A E! x e. S t e. A )
+        $=
+      ( wdisj cv wcel wrmo wal wreu ciun wral df-disj wi wrex rmo5 eliun imbi1i
+      bitr4i albii df-ral bitri ) ADCEBFZCGZADHZBIZUDADJZBADCKZLZABDCMUFUCUHGZU
+      GNZBIUIUEUKBUEUDADOZUGNUKUDADPUJULUGAUCDCQRSTUGBUHUASUB $.
+  $}
+
+  ${
+    $d x t S $.
+    $d x t U $.
+    $d t A $.
+    $( Exact cover in terms of unique incidence. Every option must stay within
+       the universe and every item must occur in exactly one selected option.
+       AI generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.)
+       $)
+    knlexact $p |- ( ( U_ x e. S A = U /\ Disj_ x e. S A ) <-> ( A. x e. S A C_
+        U /\ A. t e. U E! x e. S t e. A ) ) $=
+      ( ciun wceq wdisj wa cv wcel wreu wral knldisj anbi2i raleq pm5.32i bitri
+      wss sylibr eqss anbi1i anass iunss bicomi wrex reurex eliun dfss3 anbi12i
+      ralimi pm4.71ri bitr4i ) ADCFZEGZADCHZIZUNESZEUNSZBJZCKZADLZBEMZIZIZCESAD
+      MZVCIUQURUSIZVCIZVEUQUOVCIZVHUQUOVBBUNMZIVIUPVJUOABCDNOUOVJVCVBBUNEPQRUOV
+      GVCUNEUAUBRURUSVCUCRVFURVCVDURVFADCEUDUEVCUSVCUTUNKZBEMUSVBVKBEVBVAADUFVK
+      VAADUGAUTDCUHTUKBEUNUITULUJUM $.
+  $}
+
+  ${
+    $( Equality of the two tagged blocks of columns is componentwise. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knltageq $p |- ( ( A |_| B ) = ( C |_| D ) <-> ( A = C /\ B = D ) ) $=
+      ( cdju wceq wss wa eqss knqss anbi12i bitri an4 bitr4i ) ABEZCDEZFZACGZCA
+      GZHZBDGZDBGZHZHZACFZBDFZHQRUAHZSUBHZHZUDQOPGZPOGZHUIOPIUJUGUKUHABCDJCDABJ
+      KLRUASUBMLUETUFUCACIBDIKN $.
+  $}
+
+  ${
+    $d x y S $.
+    $( Each placement is indexed by a pair of a number and its first slot. Two
+       placements conflict if they use the same number or have a slot in
+       common. The tags distinguish slot indices from numbers. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knldual $p |- ( Disj_ x e. S ( { ( 1st ` x ) } |_| { ( 2nd ` x ) , ( ( (
+        1st ` x ) + ( 2nd ` x ) ) + 1 ) } ) <-> ( Disj_ x e. S { ( 1st ` x ) }
+        /\ Disj_ x e. S { ( 2nd ` x ) , ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) }
+        ) ) $=
+      ( vy cv c1st cfv csn c2nd caddc co c1 wdisj wceq cin c0 wo wral wa disjor
+      bitri cpr cdju fveq2 oveq12d oveq1d preq12d djueq12 syl2anc knqsep orbi2i
+      sneqd ordi ralbii r19.26 anbi12i bitr4i ) ABADZEFZGZUQHFZURUTIJZKIJZUAZUB
+      ZLZUQCDZMZUSVFEFZGZNOMZPZCBQZABQZVGVCVFHFZVHVNIJZKIJZUAZNOMZPZCBQZABQZRZA
+      BUSLZABVCLZRVEVLVTRZABQZWBVEVGVDVIVQUBZNOMZPZCBQZABQWFBVDWGACVGUSVIMVCVQM
+      VDWGMVGURVHUQVFEUCZUKZVGUTVNVBVPUQVFHUCZVGVAVOKIVGURVHUTVNIWKWMUDUEUFZUSV
+      IVCVQUGUHSWJWEABWJVKVSRZCBQWEWIWOCBWIVGVJVRRZPWOWHWPVGUSVCVIVQUIUJVGVJVRU
+      LTUMVKVSCBUNTUMTVLVTABUNTWCVMWDWABUSVIACWLSBVCVQACWNSUOUP $.
+  $}
+
+  ${
+    $d x S $.
+    $d x N $.
+    $( The exact cover with three items in each option splits into simultaneous
+       exact covers of the number items and the slot items by the same
+       placements. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knlsplit $p |- ( ( U_ x e. S ( { ( 1st ` x ) } |_| { ( 2nd ` x ) , ( ( (
+        1st ` x ) + ( 2nd ` x ) ) + 1 ) } ) = ( ( 1 ... N ) |_| ( 1 ... ( 2 x.
+        N ) ) ) /\ Disj_ x e. S ( { ( 1st ` x ) } |_| { ( 2nd ` x ) , ( ( ( 1st
+        ` x ) + ( 2nd ` x ) ) + 1 ) } ) ) <-> ( ( U_ x e. S { ( 1st ` x ) } = (
+        1 ... N ) /\ Disj_ x e. S { ( 1st ` x ) } ) /\ ( U_ x e. S { ( 2nd ` x
+        ) , ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) } = ( 1 ... ( 2 x. N ) ) /\
+        Disj_ x e. S { ( 2nd ` x ) , ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) } )
+        ) ) $=
+      ( cv c1st cfv csn c2nd caddc co c1 cpr cdju ciun cfz c2 wceq wdisj bitri
+      wa cmul knqiun eqeq1i knltageq knldual anbi12i an4 ) ABADZEFZGZUHHFZUIUKI
+      JKIJLZMZNZKCOJZKPCUAJOJZMZQZABUMRZTABUJNZUOQZABULNZUPQZTZABUJRZABULRZTZTV
+      AVETVCVFTTURVDUSVGURUTVBMZUQQVDUNVHUQAUJULBUBUCUTVBUOUPUDSABUEUFVAVCVEVFU
+      GS $.
+  $}
+
+  ${
+    $( The Langford placement formula orders its two slots strictly. A legal
+       option therefore represents two distinct occurrences of its number. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knlorder $p |- ( ( ( 1st ` x ) e. ( 1 ... N ) /\ ( ( 2nd ` x ) e. ( 1 ... (
+        2 x. N ) ) /\ ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) e. ( 1 ... ( 2 x. N
+        ) ) ) ) <-> ( ( ( 1st ` x ) e. ( 1 ... N ) /\ ( ( 2nd ` x ) e. ( 1 ...
+        ( 2 x. N ) ) /\ ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) e. ( 1 ... ( 2 x.
+        N ) ) ) ) /\ ( 2nd ` x ) < ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) ) ) $=
+      ( cv c1st cfv c1 cfz co wcel c2nd c2 caddc wa clt wbr cn elfznn syl nnred
+      readdcld cmul simprl simpl cc0 nngt0 ltaddpos2d mpbid ltp1d lttrd pm4.71i
+      1red ) ACZDEZFBGHIZULJEZFKBUAHZGHZIZUMUOLHZFLHZUQIZMZMZUOUTNOVCUOUSUTVCUO
+      VCURUOPIUNURVAUBUOUPQRSZVCUMUOVCUMVCUNUMPIZUNVBUCUMBQRZSZVDTZVCUSFVHVCUKT
+      VCUDUMNOZUOUSNOVCVEVIVFUMUERVCUMUOVGVDUFUGVCUSVHUHUIUJ $.
+  $}
+
+  ${
+    $d x t S $.
+    $d x t N $.
+    $( The number block of a Langford exact cover places each of the numbers
+       from 1 to N once. Each placement specifies both copies of the number. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knlnums $p |- ( ( U_ x e. S { ( 1st ` x ) } = ( 1 ... N ) /\ Disj_ x e. S {
+        ( 1st ` x ) } ) <-> ( A. x e. S ( 1st ` x ) e. ( 1 ... N ) /\ A. t e. (
+        1 ... N ) E! x e. S t = ( 1st ` x ) ) ) $=
+      ( cv c1st cfv csn ciun c1 cfz co wceq wdisj wa wss wral wcel wreu ralbii
+      knlexact fvex snss bicomi vex elsn reubii anbi12i bitri ) ACAEZFGZHZIJDKL
+      ZMACULNOULUMPZACQZBEZULRZACSZBUMQZOUKUMRZACQZUPUKMZACSZBUMQZOABULCUMUAUOV
+      AUSVDVAUOUTUNACUKUMUJFUBUCTUDURVCBUMUQVBACUPUKBUEUFUGTUHUI $.
+  $}
+
+  ${
+    $d x t S $.
+    $d x t N $.
+    $( The slot block says that every position from 1 to twice N is occupied by
+       exactly one chosen placement, at its first or its second occurrence. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knlslots $p |- ( ( U_ x e. S { ( 2nd ` x ) , ( ( ( 1st ` x ) + ( 2nd ` x )
+        ) + 1 ) } = ( 1 ... ( 2 x. N ) ) /\ Disj_ x e. S { ( 2nd ` x ) , ( ( (
+        1st ` x ) + ( 2nd ` x ) ) + 1 ) } ) <-> ( A. x e. S ( ( 2nd ` x ) e. (
+        1 ... ( 2 x. N ) ) /\ ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) e. ( 1 ...
+        ( 2 x. N ) ) ) /\ A. t e. ( 1 ... ( 2 x. N ) ) E! x e. S ( t = ( 2nd `
+        x ) \/ t = ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) ) ) ) $=
+      ( cv c2nd cfv c1st caddc co c1 cpr ciun c2 wceq wa wral wcel wreu ralbii
+      cmul cfz wdisj wss knlexact fvex ovex prss bicomi vex elpr reubii anbi12i
+      wo bitri ) ACAEZFGZUPHGUQIJZKIJZLZMKNDUAJUBJZOACUTUCPUTVAUDZACQZBEZUTRZAC
+      SZBVAQZPUQVARUSVARPZACQZVDUQOVDUSOUNZACSZBVAQZPABUTCVAUEVCVIVGVLVIVCVHVBA
+      CUQUSVAUPFUFURKIUGUHTUIVFVKBVAVEVJACVDUQUSBUJUKULTUMUO $.
+  $}
+
+  ${
+    $d x t S $.
+    $d x t N $.
+    $( Langford pairs as exact cover. See Knuth, TAOCP Vol. 4B, Section
+       7.2.2.1, Pre-Fascicle 5C, p. 6, equation (16). For a selection S of
+       options indexed by the number i and the first slot j, the second slot is
+       k = i + j + 1. The three-item rows cover the tagged universe exactly if
+       and only if all placements are legal, each number has a unique placement
+       and each slot belongs to a unique placement. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knlangford $p |- ( ( U_ x e. S ( { ( 1st ` x ) } |_| { ( 2nd ` x ) , ( ( (
+        1st ` x ) + ( 2nd ` x ) ) + 1 ) } ) = ( ( 1 ... N ) |_| ( 1 ... ( 2 x.
+        N ) ) ) /\ Disj_ x e. S ( { ( 1st ` x ) } |_| { ( 2nd ` x ) , ( ( ( 1st
+        ` x ) + ( 2nd ` x ) ) + 1 ) } ) ) <-> ( A. x e. S ( ( ( 1st ` x ) e. (
+        1 ... N ) /\ ( ( 2nd ` x ) e. ( 1 ... ( 2 x. N ) ) /\ ( ( ( 1st ` x ) +
+        ( 2nd ` x ) ) + 1 ) e. ( 1 ... ( 2 x. N ) ) ) ) /\ ( 2nd ` x ) < ( ( (
+        1st ` x ) + ( 2nd ` x ) ) + 1 ) ) /\ A. t e. ( 1 ... N ) E! x e. S t =
+        ( 1st ` x ) /\ A. t e. ( 1 ... ( 2 x. N ) ) E! x e. S ( t = ( 2nd ` x )
+        \/ t = ( ( ( 1st ` x ) + ( 2nd ` x ) ) + 1 ) ) ) ) $=
+      ( cv c1st cfv caddc co c1 cdju ciun cfz wceq wdisj wcel wral wreu bitri
+      wa csn c2nd cpr c2 cmul clt wbr w3a knlsplit knlnums knlslots anbi12i an4
+      wo r19.26 knlorder ralbii bitr3i anbi1i 3anass bitr4i ) ACAEZFGZUAZVBUBGZ
+      VCVEHIJHIZUCZKZLJDMIZJUDDUEIMIZKNACVHOTZVCVIPZVEVJPVFVJPTZTZVEVFUFUGTZACQ
+      ZBEZVCNACRBVIQZVQVENVQVFNUNACRBVJQZTZTZVPVRVSUHVKVLACQZVMACQZTZVTTZWAVKWB
+      VRTZWCVSTZTZWEVKACVDLVINACVDOTZACVGLVJNACVGOTZTWHACDUIWIWFWJWGABCDUJABCDU
+      KULSWBVRWCVSUMSWDVPVTWDVNACQVPVLVMACUOVNVOACADUPUQURUSSVPVRVSUTVA $.
   $}
 
 $(
@@ -1170543,20 +1172573,6 @@ $)
   $}
 
   ${
-    modgcdcongd.a $e |- ( ph -> A e. ZZ ) $.
-    modgcdcongd.b $e |- ( ph -> B e. ZZ ) $.
-    modgcdcongd.m $e |- ( ph -> M e. NN ) $.
-    modgcdcongd.eq $e |- ( ph -> ( A mod M ) = ( B mod M ) ) $.
-    $( Congruent integers have the same greatest common divisor with their
-       positive modulus.  Apply ~ modgcd to both representatives.  (Contributed
-       by Zhi Wang, 30-Nov-2026.) $)
-    modgcdcongd $p |- ( ph -> ( A gcd M ) = ( B gcd M ) ) $=
-      ( cgcd co cmo cz wcel cn wceq modgcd syl2anc oveq1d eqtr3d eqtrd ) ABDIJZ
-      CDKJZDIJZCDIJZABDKJZDIJZUAUCABLMDNMZUFUAOEGBDPQAUEUBDIHRSACLMUGUCUDOFGCDP
-      QT $.
-  $}
-
-  ${
     gcdmulp1dvds.k $e |- ( ph -> K e. ZZ ) $.
     gcdmulp1dvds.m $e |- ( ph -> M e. NN ) $.
     gcdmulp1dvds.dv $e |- ( ph -> M || ( K + 1 ) ) $.
@@ -1172697,67 +1174713,6 @@ $)
   $}
 
   ${
-    pcaddne0.p $e |- ( ph -> K e. Prime ) $.
-    pcaddne0.a $e |- ( ph -> A e. QQ ) $.
-    pcaddne0.b $e |- ( ph -> B e. QQ ) $.
-    pcaddne0.v $e |- ( ph -> ( K pCnt A ) =/= ( K pCnt B ) ) $.
-    $( Two rational numbers with different valuations at the same prime have
-       nonzero sum.  A zero sum would give opposite summands, whose valuations
-       agree by ~ pcneg .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    pcaddne0 $p |- ( ph -> ( A + B ) =/= 0 ) $=
-      ( cpc co wne caddc cc0 wceq cc wcel cq qcn syl syl2anc cneg addeq0 biimpd
-      wa wb imp oveq2d cprime pcneg adantr eqtrd ex necon3d mpd ) ADBIJZDCIJZKB
-      CLJZMKHAUQMUOUPAUQMNZUOUPNAURUDZUODCUAZIJZUPUSBUTDIAURBUTNZAURVBABOPZCOPZ
-      URVBUEABQPVCFBRSACQPZVDGCRSBCUBTUCUFUGAVAUPNZURADUHPVEVFEGCDUITUJUKULUMUN
-      $.
-  $}
-
-  ${
-    pcsqpert.p $e |- ( ph -> K e. Prime ) $.
-    pcsqpert.a $e |- ( ph -> A e. QQ ) $.
-    pcsqpert.b $e |- ( ph -> B e. QQ ) $.
-    pcsqpert.n $e |- ( ph -> B =/= 0 ) $.
-    pcsqpert.v $e |- ( ph -> ( K pCnt ( 2 x. A ) ) < ( K pCnt B ) ) $.
-    $( The prime valuation of the change in a square under a nonzero rational
-       increment B. If B has greater valuation than twice the initial rational
-       number A, the change has valuation equal to the sum of those two
-       valuations.  Factor the difference of squares and apply ~ pcadd2 .
-       (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    pcsqpert $p |- ( ph -> ( K pCnt ( ( ( A + B ) ^ 2 ) - ( A ^ 2 ) ) ) = ( ( K
-      pCnt ( 2 x. A ) ) + ( K pCnt B ) ) ) $=
-      ( caddc co c2 cexp cpc cmul cc wcel cq syl2anc wne cmin wceq addcld subsq
-      qcn syl add32d 2timesd oveq1d eqtr4d pncan2d oveq12d oveq2d cprime cc0 wa
-      eqtrd cz 2z zq ax-mp a1i qmulcl qaddcl cxr clt wbr pcxcl syl3anc pcaddne0
-      xrltne necomd jca pcqmul pcadd2 ) ADBCJKZLMKBLMKUAKZNKZDLBOKZCJKZNKZDCNKZ
-      JKZDVSNKZWBJKAVRDVTCOKZNKZWCAVQWEDNAVQVPBJKZVPBUAKZOKZWEAVPPQBPQZVQWIUBAB
-      CABRQZWJFBUEUFZACRQZCPQGCUEUFZUCWLVPBUDSAWGVTWHCOAWGBBJKZCJKVTABCBWLWNWLU
-      GAVSWOCJABWLUHUIUJABCWLWNUKULUQUMADUNQZVTRQZVTUOTZUPWMCUOTZUPWFWCUBEAWQWR
-      AVSRQZWMWQALRQZWKWTXAALURQXAUSLUTVAVBFLBVCSZGVSCVDSAVSCDEXBGAWBWDAWDVEQZW
-      BVEQZWDWBVFVGWBWDTAWPWTXCEXBDVSVHSAWPWMXDEGDCVHSIWDWBVKVIVLVJVMAWMWSGHVMV
-      TCDVNVIUQAWDWAWBJAVSCDEXBGIVOUIUJ $.
-  $}
-
-  ${
-    pcsqm1.p $e |- ( ph -> K e. Prime ) $.
-    pcsqm1.a $e |- ( ph -> A e. QQ ) $.
-    pcsqm1.n $e |- ( ph -> A =/= 1 ) $.
-    pcsqm1.v $e |- ( ph -> ( K pCnt 2 ) < ( K pCnt ( A - 1 ) ) ) $.
-    $( One step in lifting the order of a rational number A modulo powers of a
-       prime K. When the valuation of A minus one exceeds that of two, squaring
-       A increases this valuation by the valuation of two.  Apply ~ pcsqpert at
-       one with increment A minus one.  (Contributed by Zhi Wang,
-       30-Nov-2026.) $)
-    pcsqm1 $p |- ( ph -> ( K pCnt ( ( A ^ 2 ) - 1 ) ) = ( ( K pCnt 2 ) + ( K
-      pCnt ( A - 1 ) ) ) ) $=
-      ( c2 cexp co c1 cmin cpc caddc cq wcel cc oveq1d a1i oveq2d cmul 1cnd qcn
-      syl pncan3d sq1 oveq12d 1q qsubcl syl2anc subne0d clt 2cn mulridd eqbrtrd
-      wceq pcsqpert eqtr3d eqtrd ) ACBHIJZKLJZMJZCHKUAJZMJZCBKLJZMJZNJZCHMJZVFN
-      JACKVENJZHIJZKHIJZLJZMJVBVGAVLVACMAVJUTVKKLAVIBHIAKBAUBZABOPZBQPEBUCUDZUE
-      RVKKUPAUFSUGTAKVECDKOPZAUHSZAVNVPVEOPEVQBKUIUJABKVOVMFUKAVDVHVFULAVCHCMAH
-      HQPAUMSUNTZGUOUQURAVDVHVFNVRRUS $.
-  $}
-
-  ${
     pcreval.p $e |- ( ph -> K e. Prime ) $.
     pcreval.a $e |- ( ph -> A e. QQ ) $.
     $( The valuation of a rational number at a prime is real exactly when the
@@ -1172815,69 +1174770,6 @@ $)
       YNAUWOUVDUVCTTUVFYLUWEUTZWRUVFUWLUWJXIRUVFXJYLUWNUWPWSSUSUVFYTUWJXIRUVFYT
       YLNXJQMZRMUWJUVFYGNXJUVFYGUVMUTUWAUWNWTUVFUWQXJYLRUVFXJUWNXASUSSVOUSXBXC
       $.
-  $}
-
-  ${
-    $d D k $.  $d K k $.  $d N k $.  $d k ph $.
-    dvdsprmpwmin.p $e |- ( ph -> K e. Prime ) $.
-    dvdsprmpwmin.d $e |- ( ph -> D e. NN ) $.
-    dvdsprmpwmin.n $e |- ( ph -> N e. NN0 ) $.
-    dvdsprmpwmin.dv $e |- ( ph -> D || ( K ^ N ) ) $.
-    dvdsprmpwmin.min $e |- ( ( ph /\ k e. NN0 ) -> ( D || ( K ^ k ) -> N <_ k )
-      ) $.
-    $( A positive divisor D of a power of a prime K equals that power if the
-       exponent N is the least nonnegative exponent for which D divides the
-       power.  Apply ~ dvdsprmpweqle to express D as a power and compare
-       exponents.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    dvdsprmpwmin $p |- ( ph -> D = ( K ^ N ) ) $=
-      ( cle wbr cexp co wa cn0 cdvds wcel mpd adantr cv wceq wrex dvdsprmpweqle
-      cprime cn wi syl3anc simprr cxr simpr nn0red rexrd simprl nnzd iddvds syl
-      cz breqtrd xrletrid oveq2d eqtrd ex rexlimdva ) ACUAZEKLZBDVEMNZUBZOZCPUC
-      ZBDEMNZUBZABVKQLZVJIADUERBUFREPRVMVJUGFGHBDCEUDUHSAVIVLCPAVEPRZOZVIVLVOVI
-      OZBVGVKVOVFVHUIZVPVEEDMVPVEEVOVEUJRVIVOVEVOVEAVNUKULUMTVOEUJRZVIAVRVNAEAE
-      HULUMTTVOVFVHUNVPBVGQLZEVEKLZVPBBVGQVOBBQLZVIAWAVNABURRWAABGUOBUPUQTTVQUS
-      VOVSVTUGVIJTSUTVAVBVCVDS $.
-  $}
-
-  ${
-    pwm1rp.m $e |- ( ph -> M e. NN ) $.
-    pwm1rp.a $e |- ( ph -> A e. ZZ ) $.
-    pwm1rp.n $e |- ( ph -> N e. NN ) $.
-    pwm1rp.dv $e |- ( ph -> M || ( ( A ^ N ) - 1 ) ) $.
-    $( An integer with some positive power congruent to one modulo M is coprime
-       to M. Congruent representatives have the same greatest common divisor by
-       ~ modgcdcongd ; remove the exponent with ~ rpexp .  (Contributed by Zhi
-       Wang, 30-Nov-2026.) $)
-    pwm1rp $p |- ( ph -> ( A gcd M ) = 1 ) $=
-      ( cexp co cgcd c1 wceq nnnn0d cz wcel cmo cn wb syl3anc zexpcld a1i cdvds
-      1z cmin wbr moddvds mpbird modgcdcongd nnzd 1gcd syl eqtrd rpexp mpbid )
-      ABDIJZCKJZLMZBCKJLMZAUQLCKJZLAUPLCABDFADGNUAZLOPZAUDUBZEAUPCQJLCQJMZCUPLU
-      EJUCUFZHACRPUPOPVBVDVESEVAVCUPLCUGTUHUIACOPZUTLMACEUJZCUKULUMABOPVFDRPURU
-      SSFVGGBCDUNTUO $.
-  $}
-
-  ${
-    $d A k $.  $d K k $.  $d M k $.  $d N k $.  $d k ph $.
-    odzprmpwmin.a $e |- ( ph -> A e. ZZ ) $.
-    odzprmpwmin.m $e |- ( ph -> M e. NN ) $.
-    odzprmpwmin.p $e |- ( ph -> K e. Prime ) $.
-    odzprmpwmin.n $e |- ( ph -> N e. NN0 ) $.
-    odzprmpwmin.dv $e |- ( ph -> M || ( ( A ^ ( K ^ N ) ) - 1 ) ) $.
-    odzprmpwmin.lo $e |- ( ( ph /\ k e. NN0 ) -> ( M || ( ( A ^ ( K ^ k ) ) - 1
-      ) -> N <_ k ) ) $.
-    $( Determine the multiplicative order modulo M from powers of a prime K. If
-       N is the least nonnegative exponent for which raising A to K to that
-       power gives one modulo M, then A has order K to the N. The congruence
-       itself gives coprimality by ~ pwm1rp .  (Contributed by Zhi Wang,
-       30-Nov-2026.) $)
-    odzprmpwmin $p |- ( ph -> ( ( odZ ` M ) ` A ) = ( K ^ N ) ) $=
-      ( cn wcel co c1 cexp cdvds wbr cn0 codz cfv cz cgcd wceq w3a cprime prmnn
-      syl nnexpcld pwm1rp 3jca odzcl cmin wb nnnn0d odzdvds syl2anc mpbid cv wa
-      cle adantr simpr biimprd syld dvdsprmpwmin ) ABEUAUBUBZCDFIAEMNZBUCNZBEUD
-      OPUEZUFZVHMNAVIVJVKHGABEDFQOZHGADFADUGNDMNZIDUHUIZJUJZKUKULZBEUMUIJAEBVMQ
-      OPUNORSZVHVMRSZKAVLVMTNVRVSUOVQAVMVPUPBVMEUQURUSACUTZTNZVAZVHDVTQOZRSZEBW
-      CQOPUNORSZFVTVBSWBWEWDWBVLWCTNWEWDUOAVLWAVQVCWBWCWBDVTAVNWAVOVCAWAVDUJUPB
-      WCEUQURVELVFVG $.
   $}
 
   ${
@@ -1172956,42 +1174848,6 @@ $)
       UCAWFTGVEAXTYAIKLUUAUUCWGYDEAIYIWHIICWIVDWJWKYSWLHWPWMULXSXKBWTKXLWTUCZXO
       XFXRXJUUDXNXCXEOUUDXMXBINUUDXLWTDMUUDWNVJVIZWOUUDXQXIXDUUDXGXPXHUUDXNXCRU
       UEVMVNWQWRWSUN $.
-  $}
-
-  ${
-    subcnfldexp.s $e |- ( ph -> S e. ( SubMnd ` ( mulGrp ` CCfld ) ) ) $.
-    subcnfldexp.n $e |- ( ph -> N e. NN0 ) $.
-    subcnfldexp.a $e |- ( ph -> A e. S ) $.
-    $( Ordinary complex powers agree with powers in the multiplicative
-       structure restricted to S whenever S is a multiplicative submonoid of
-       the complex numbers.  Combine ~ submmulg with ~ cnfldexp using
-       ~ mgpress .  (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    subcnfldexp $p |- ( ph -> ( N ( .g ` ( mulGrp ` ( CCfld |`s S ) ) ) A ) = (
-      A ^ N ) ) $=
-      ( ccnfld cmgp cfv cmg co cress cexp wcel wceq eqid cvv syl2anc cc csubmnd
-      cn0 submmulg syl3anc cnfldex a1i mgpress fveq2d oveqd wss cnfldbas mgpbas
-      eqtrd submss syl sseldd cnfldexp eqtr3d ) ADBHIJZKJZLZDBHCMLZIJZKJZLZBDNL
-      ZAVADBUSCMLZKJZLZVEACUSUAJZOZDUBOZBCOVAVIPEFGCUTVHUSVGDBUTQVGQVHQUCUDAVHV
-      DDBAVGVCKAHROZVKVGVCPVMAUEUFECHVBUSRVJVBQUSQZUGSUHUIUMABTOVLVAVFPACTBAVKC
-      TUJETCUSTHUSVNUKULUNUOGUPFBDUQSUR $.
-  $}
-
-  ${
-    zringhomexp.f $e |- ( ph -> F e. ( ZZring RingHom R ) ) $.
-    zringhomexp.a $e |- ( ph -> A e. ZZ ) $.
-    zringhomexp.n $e |- ( ph -> N e. NN0 ) $.
-    $( A ring homomorphism from the integers takes an ordinary nonnegative
-       power to the corresponding power in the multiplicative monoid of its
-       target.  Use ~ subcnfldexp for the integer ring and ~ mhmmulg for its
-       multiplicative homomorphism.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    zringhomexp $p |- ( ph -> ( F ` ( A ^ N ) ) = ( N ( .g ` ( mulGrp ` R ) ) (
-      F ` A ) ) ) $=
-      ( czring cmgp cfv cmg co cexp ccnfld cz cress fveq2i wcel eqid csubrg a1i
-      df-zring oveqi csubmnd zsubrg subrgsubm ax-mp subcnfldexp eqtrid cmhm cn0
-      fveq2d wceq crh rhmmhm syl zringbas mgpbas mhmmulg syl3anc eqtr3d ) AEBIJ
-      KZLKZMZDKZBENMZDKEBDKCJKZLKZMZAVEVGDAVEEBOPQMZJKZLKZMVGVDVMEBVCVLLIVKJUCR
-      RUDABPEPOJKZUEKSZAPOUAKSVOUFPOVNVNTUGUHUBHGUIUJUMADVCVHUKMSZEULSBPSVFVJUN
-      ADICUOMSVPFICDVCVHVCTZVHTUPUQHGPVDVIDVCVHEBPIVCVQURUSVDTVITUTVAVB $.
   $}
 
   ${
@@ -1173498,23 +1175354,6 @@ $)
   $}
 
   ${
-    pcprmval.k $e |- ( ph -> K e. Prime ) $.
-    pcprmval.q $e |- ( ph -> Q e. Prime ) $.
-    $( The valuation of a prime at another prime is one when the primes agree
-       and zero otherwise.  Apply ~ pcidlem on the diagonal and ~ dvdsprm off
-       it.  (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    pcprmval $p |- ( ph -> ( K pCnt Q ) = if ( K = Q , 1 , 0 ) ) $=
-      ( cpc co wceq c1 cc0 wa simpr cprime wcel syl syl2anc adantr eqtr4d wn wb
-      cif oveq1d cexp cn prmnn nncnd exp1d oveq2d cn0 1nn0 pcidlem eqtr3d eqtrd
-      a1i iftrue wne cdvds wbr neneqd c2 cuz prmuz2 dvdsprm mtbird pceq0 mpbird
-      cfv iffalse pm2.61dane ) ACBFGZCBHZIJUAZHCBAVKKZVJIVLVMVJBBFGZIVMCBBFAVKL
-      ZUBAVNIHVKABBIUCGZFGZVNIAVPBBFABABABMNZBUDNZEBUEOZUFUGUHAVRIUINZVQIHEWAAU
-      JUNIBUKPULQUMVMVKVLIHVOVKIJUOORACBUPZKZVJJVLWCVJJHZCBUQURZSZWCWEVKWCCBAWB
-      LUSZAWEVKTZWBACUTVAVGNZVRWHACMNZWIDCVBOEBCVCPQVDAWDWFTZWBAWJVSWKDVTCBVEPQ
-      VFWCVKSVLJHWGVKIJVHORVI $.
-  $}
-
-  ${
     pccubpert.k $e |- ( ph -> K e. Prime ) $.
     pccubpert.a $e |- ( ph -> A e. QQ ) $.
     pccubpert.b $e |- ( ph -> B e. QQ ) $.
@@ -1173621,35 +1175460,6 @@ $)
       ZYOAUWPUVEUVDTTUVGYMUWFUTZWRUVGUWMUWKXJQUVGXKYMUWOUWQWSSUSUVGUUAUWKXJQUVG
       UUAYMNXKUDMZQMUWKUVGYHNXKUVGYHUVNUTUWBUWOWTUVGUWRXKYMQUVGXKUWOXASUSSVOUSX
       BXC $.
-  $}
-
-  ${
-    $d A k $.  $d K k $.  $d N k $.  $d V k $.  $d k ph $.
-    odzprmlift.a $e |- ( ph -> A e. ZZ ) $.
-    odzprmlift.p $e |- ( ph -> K e. Prime ) $.
-    odzprmlift.v $e |- ( ph -> V e. NN0 ) $.
-    odzprmlift.n $e |- ( ph -> N e. NN0 ) $.
-    odzprmlift.val $e |- ( ( ph /\ k e. NN0 ) -> ( K pCnt ( ( A ^ ( K ^ k ) ) -
-      1 ) ) = ( V + k ) ) $.
-    $( Determine the order of an integer A modulo a power of any prime K from
-       the valuations of its iterated powers.  If the valuation of A raised to
-       K to the k minus one is V plus k for every nonnegative k, the order of A
-       modulo K to the power V plus N is K to the N. Use ~ pcdvdsb to turn the
-       growth law into the least-exponent criterion ~ odzprmpwmin .
-       (Contributed by Zhi Wang, 30-Nov-2026.) $)
-    odzprmlift $p |- ( ph -> ( ( odZ ` ( K ^ ( V + N ) ) ) ` A ) = ( K ^ N ) )
-      $=
-      ( co cexp wcel cle wbr c1 cmin cn0 adantr caddc cprime cn prmnn nn0addcld
-      syl nnexpcld cdvds nn0red leidd cv wb wral wa cpc cr simpr leadd2d breq2d
-      bitr4d nnnn0d zexpcld 1zzd zsubcld pcdvdsb syl3anc bitrd ralrimiva oveq2d
-      cz wceq id oveq1d bibi12d rspccva syl2anc mpbid biimprd odzprmpwmin ) ABC
-      DDFEUALZMLZEGADVTADUBNZDUCNZHDUDUFZAFEIJUEZUGHJAEEOPZWABDEMLZMLZQRLZUHPZA
-      EAEJUIZUJAECUKZOPZWABDWLMLZMLZQRLZUHPZULZCSUMESNWFWJULZAWRCSAWLSNZUNZWMVT
-      DWPUOLZOPZWQXAWMVTFWLUALZOPXCXAEWLFAEUPNWTWKTXAWLAWTUQZUIAFUPNWTAFIUITURX
-      AXBXDVTOKUSUTXAWBWPVJNVTSNZXCWQULAWBWTHTXAWOQXABWNABVJNWTGTXAWNXADWLAWCWT
-      WDTXEUGVAVBAQVJNWTAVCTVDAXFWTWETVTDWPVEVFVGZVHJWRWSCESWLEVKZWMWFWQWJXHWLE
-      EOXHVLZUSXHWPWIWAUHXHWOWHQRXHWNWGBMXHWLEDMXIVIVIVMUSVNVOVPVQXAWMWQXGVRVS
-      $.
   $}
 
   ${
@@ -1176823,71 +1178633,6 @@ $)
       VHWUHVYHWWAWVGWUGMWVBVVMWUFYPZYNYOWWAWVRWUPJWWAWVMWUKWVQWUOLWWAWVJWUJWVLV
       YLDWWAWVGWUGCWWBWIWWAWVKVYKCWVBVVMVYJYPWIWFWWAWVNVWFWVPWUNDWVBVVMCUSWWAWV
       OWUMCWVBVVMWULYPWIWFWFUTYKYKUAYQYQYQVIXHYRYSYTYRYSYTYRYR $.
-  $}
-
-  ${
-    pczexact.p $e |- ( ph -> P e. Prime ) $.
-    pczexact.a $e |- ( ph -> A e. ZZ ) $.
-    pczexact.n $e |- ( ph -> N e. NN0 ) $.
-    $( A prime has exact multiplicity N in an integer if and only if its Nth
-       power divides the integer and its next power does not.  The criterion
-       includes negative integers and zero.  Use ~ pcdvdsb at the two adjacent
-       thresholds.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
-    pczexact $p |- ( ph -> ( ( P pCnt A ) = N <-> ( ( P ^ N ) || A /\ -. ( P ^
-      ( N + 1 ) ) || A ) ) ) $=
-      ( co cdvds wbr wn wa cle simpl syl simpr wb wcel cc0 mpbird cpc wceq cexp
-      c1 caddc nn0red leidd breqtrrd cprime cn0 pcdvdsb syl3anc mpbid clt ltp1d
-      cz cn nn0p1nn nnred ltnled breq2d mtbird nnnn0d mtbid jca nn0zd wne prmnn
-      nnexpcld nnzd dvds0 breq2 ex mtod neqned pczcl syl2anc zltp1led cr lenltd
-      letri3d impbida ) ACBUAHZDUBZCDUCHBIJZCDUDUEHZUCHZBIJZKZLZAWDLZWEWIWKDWCM
-      JZWEWKDDWCMWKADDMJAWDNZADADGUFZUGOAWDPZUHWKAWLWEQZWMACUIRZBUPRZDUJRZWPEFG
-      DCBUKULZOUMWKWFWCMJZWHWKXAWFDMJZWKAXBKZWMADWFUNJXCADWNUOADWFWNAWFAWSWFUQR
-      GDUROZUSUTUMOWKWCDWFMWOVAVBWKAXAWHQZWMAWQWRWFUJRXEEFAWFXDVCZWFCBUKULZOVDV
-      EAWJLZWDWCDMJZWLLXHXIWLXHXIDWCUNJZKXHXJXAXHXAWHXHWJWIAWJPZWEWIPOZXHAXEAWJ
-      NZXGOVBXHDWCXHADUPRXMADGVFOXHWCXHWQWRBSVGZLWCUJRXHAWQXMEOXHWRXNXHAWRXMFOX
-      HBSXHBSUBZWHXLXHXOWHXHXOLZWHWGSIJZXPXHXQXHXONXHWGUPRZXQXHAXRXMAWGACWFAWQC
-      UQRECVHOXFVIVJOWGVKOOXPXOWHXQQXHXOPBSWGIVLOTVMVNVOVECBVPVQZVFVRVBXHWCDXHW
-      CXSUFZXHADVSRXMWNOZVTTXHWLWEXHWJWEXKWEWINOXHAWPXMWTOTVEXHWCDXTYAWATWB $.
-  $}
-
-  ${
-    $d A k m $.  $d J m $.  $d P k m $.  $d V k m $.  $d k m ph $.
-    pcpwm1lift.p $e |- ( ph -> P e. Prime ) $.
-    pcpwm1lift.a $e |- ( ph -> A e. ZZ ) $.
-    pcpwm1lift.v $e |- ( ph -> V e. NN0 ) $.
-    pcpwm1lift.j $e |- ( ph -> J e. NN ) $.
-    pcpwm1lift.val $e |- ( ( ph /\ k e. NN0 ) -> ( P pCnt ( ( A ^ ( P ^ k ) ) -
-      1 ) ) = ( V + k ) ) $.
-    $( Linear growth of a prime valuation on prime-power exponents determines
-       its value at every positive exponent J. At the valuation of J and its
-       successor, use ~ odzprmlift and ~ odzdvds to decide the two divisibility
-       tests in ~ pczexact .  This argument is independent of the prime and of
-       the initial multiplicity.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
-    pcpwm1lift $p |- ( ph -> ( P pCnt ( ( A ^ J ) - 1 ) ) = ( V + ( P pCnt J )
-      ) ) $=
-      ( cexp co c1 cpc wceq cdvds wbr wcel cn0 vm caddc wn wa cprime cn syl2anc
-      cmin pcdvds codz cfv cz cgcd w3a wb prmnn pccld nn0addcld nnexpcld nn0red
-      syl cle leidd oveq2 oveq2d oveq1d eqeq12d wral ralrimiva cbvralvw rspcdva
-      cv sylib breqtrrd nnnn0d zexpcld 1zzd zsubcld pcdvdsb syl3anc pwm1rp 3jca
-      mpbid odzdvds simpr simpl rsp mpd odzprmlift breq1d bitrd pcndvds nn0p1nn
-      wi mpbird mtbird nn0cnd 1cnd addassd jca pczexact ) ACBELMZNUHMZOMFCEOMZU
-      BMZPCXELMZXCQRZCXENUBMZLMZXCQRZUCZUDAXGXKAXGCXDLMZEQRZACUESZEUFSZXMGJCEUI
-      UGAXGBXFUJUKUKZEQRZXMAXFUFSZBULSZBXFUMMNPZUNETSZXGXQUOAXRXSXTACXEAXNCUFSG
-      CUPVAZAFXDIACEGJUQZURZUSZHABXFXLYEHACXDYBYCUSZAXECBXLLMZNUHMZOMZVBRZXFYHQ
-      RZAXEXEYIVBAXEAXEYDUTVCACBCUAVLZLMZLMZNUHMZOMZFYLUBMZPZYIXEPUATXDYLXDPZYP
-      YIYQXEYSYOYHCOYSYNYGNUHYSYMXLBLYLXDCLVDVEVFVEYLXDFUBVDVGACBCDVLZLMZLMZNUH
-      MZOMZFYTUBMZPZDTVHYRUATVHZAUUFDTKVIUUFYRDUATYTYLPZUUDYPUUEYQUUHUUCYOCOUUH
-      UUBYNNUHUUHUUAYMBLYTYLCLVDVEVFVEYTYLFUBVDVGVJVMZYCVKVNAXNYHULSXETSYJYKUOG
-      AYGNABXLHAXLYFVOVPAVQZVRYDXECYHVSVTWCWAWBAEJVOZBEXFWDUGAXPXLEQABUACXDFHGI
-      YCAYLTSZUDZUULYRAUULWEUUMUUGUULYRWNUUMAUUGAUULWFUUIVAYRUATWGVAWHZWIWJWKWO
-      AXJCFXDNUBMZUBMZLMZXCQRZAUURCUUOLMZEQRZAXNXOUUTUCGJCEWLUGAUURBUUQUJUKUKZE
-      QRZUUTAUUQUFSZXSBUUQUMMNPZUNYAUURUVBUOAUVCXSUVDACUUPYBAFUUOIAUUOAXDTSUUOU
-      FSYCXDWMVAVOZURZUSZHABUUQUUSUVGHACUUOYBUVEUSZAUUPCBUUSLMZNUHMZOMZVBRZUUQU
-      VJQRZAUUPUUPUVKVBAUUPAUUPUVFUTVCAYRUVKUUPPUATUUOYLUUOPZYPUVKYQUUPUVNYOUVJ
-      COUVNYNUVINUHUVNYMUUSBLYLUUOCLVDVEVFVEYLUUOFUBVDVGUUIUVEVKVNAXNUVJULSUUPT
-      SUVLUVMUOGAUVINABUUSHAUUSUVHVOVPUUJVRUVFUUPCUVJVSVTWCWAWBUUKBEUUQWDUGAUVA
-      UUSEQABUACUUOFHGIUVEUUNWIWJWKWPAXIUUQXCQAXHUUPCLAFXDNAFIWQAXDYCWQAWRWSVEW
-      JWPWTAXCCXEGAXBNABEHUUKVPUUJVRYDXAWO $.
   $}
 
   ${
@@ -1270608,232 +1272353,6 @@ $)
       SDXAWSXBXCAYQYJTUNUUDMRVOXDAXLXKOUBXNXOXKBOUANZOXOCOBUAXPXGAUUSOUBZXLAUUP
       UUTUUBBXEULZRXHXSXKBXMUANZOXSCXMBUAXTXGAUVBOUBXNAUVBUUSOABWOQXQUVBUUSUBAB
       GXIXRBOXJVCUVAXHRXHYAUMXH $.
-  $}
-
-  ${
-    $d .+ x y $.  $d .X. x y $.  $d .^ x y $.  $d .x. x y $.  $d A x y $.
-    $d N y $.  $d X x y $.  $d Y x y $.  $d ph x y $.
-    srgpwar.b $e |- B = ( Base ` R ) $.
-    srgpwar.m $e |- .X. = ( .r ` R ) $.
-    srgpwar.v $e |- .x. = ( .g ` R ) $.
-    srgpwar.s $e |- .+ = ( +g ` R ) $.
-    srgpwar.g $e |- G = ( mulGrp ` R ) $.
-    srgpwar.p $e |- .^ = ( .g ` G ) $.
-    srgpwar.r $e |- ( ph -> R e. SRing ) $.
-    srgpwar.a $e |- ( ph -> A e. B ) $.
-    srgpwar.y $e |- ( ph -> Y e. B ) $.
-    srgpwar.x $e |- ( ph -> X e. B ) $.
-    srgpwar.n $e |- ( ph -> N e. NN0 ) $.
-    srgpwar.t $e |- ( ph -> ( Y .X. A ) = ( Y .+ X ) ) $.
-    srgpwar.f $e |- ( ph -> ( X .X. A ) = X ) $.
-    $( An arithmetic progression in a semiring.  If right multiplication by
-       ` A ` adds ` X ` to ` Y ` and fixes ` X ` , then each further
-       multiplication adds the same increment.  Use ~ srgmulgass in the
-       induction step.  For example, take ` Y ` to be the identity and ` A ` to
-       be the identity plus an element ` X ` of square zero.  (Contributed by
-       Zhi Wang, 16-Dec-2026.) $)
-    srgpwar $p |- ( ph -> ( Y .X. ( N .^ A ) ) = ( Y .+ ( N .x. X ) ) ) $=
-      ( vy vx cn0 wcel co wceq cv cc0 c1 caddc id oveq1d oveq2d eqeq12d cur cfv
-      mgpbas eqid ringidval mulg0 csrg srgridm syl2anc eqtrd cmnd srgmnd mndrid
-      syl c0g eqtr4d wa srgmgp adantr simpr mgpplusg mulgnn0p1 syl3anc w3a 3jca
-      mulgnn0cl srgass eqcomd 3eqtrd srgdir oveq12d mndass srgcom nn0indd mpdan
-      srgmulgass ) AJUHUILJBHUJZGUJZLJKFUJZDUJZUKZUCALUFULZBHUJZGUJZLXAKFUJZDUJ
-      ZUKLUMBHUJZGUJZLUMKFUJZDUJZUKLUGULZBHUJZGUJZLXJKFUJZDUJZUKZLXJUNUOUJZBHUJ
-      ZGUJZLXPKFUJZDUJZUKWTUFUGJXAUMUKZXCXGXEXIYAXBXFLGYAXAUMBHYAUPZUQURYAXDXHL
-      DYAXAUMKFYBUQURUSXAXJUKZXCXLXEXNYCXBXKLGYCXAXJBHYCUPZUQURYCXDXMLDYCXAXJKF
-      YDUQURUSXAXPUKZXCXRXEXTYEXBXQLGYEXAXPBHYEUPZUQURYEXDXSLDYEXAXPKFYFUQURUSX
-      AJUKZXCWQXEWSYGXBWPLGYGXAJBHYGUPZUQURYGXDWRLDYGXAJKFYHUQURUSAXGLXIAXGLEUT
-      VAZGUJZLAXFYILGABCUIZXFYIUKTCHIBYICEIQMVBZEYIIQYIVCZVDRVEVMURAEVFUIZLCUIZ
-      YJLUKSUACEGYILMNYMVGVHVIAXILEVNVAZDUJZLAXHYPLDAKCUIZXHYPUKUBCFEKYPMYPVCZO
-      VEVMURAEVJUIZYOYQLUKAYNYTSEVKVMZUACDELYPMPYSVLVHVIVOAXJUHUIZVPZXOVPZXRXNB
-      GUJZLKXMDUJZDUJZXTUUDXRLXKBGUJZGUJZXLBGUJZUUEUUCXRUUIUKXOUUCXQUUHLGUUCIVJ
-      UIZUUBYKXQUUHUKAUUKUUBAYNUUKSEIQVQVMVRZAUUBVSZAYKUUBTVRZCGHIXJBYLREGIQNVT
-      WAWBURVRUUCUUIUUJUKXOUUCUUJUUIUUCYNYOXKCUIZYKWCUUJUUIUKAYNUUBSVRZUUCYOUUO
-      YKAYOUUBUAVRZUUCUUKUUBYKUUOUULUUMUUNCHIXJBYLRWEWBUUNWDCEGLXKBMNWFVHWGVRUU
-      DXLXNBGUUCXOVSUQWHUUCUUEUUGUKXOUUCUUELBGUJZXMBGUJZDUJZLKDUJZXMDUJZUUGUUCY
-      NYOXMCUIZYKWCUUEUUTUKUUPUUCYOUVCYKUUQUUCYTUUBYRUVCAYTUUBUUAVRZUUMAYRUUBUB
-      VRZCFEXJKMOWEWBZUUNWDCDEGLXMBMPNWIVHUUCUURUVAUUSXMDAUURUVAUKUUBUDVRUUCUUS
-      XJKBGUJZFUJZXMUUCYNUUBYRYKWCUUSUVHUKUUPUUCUUBYRYKUUMUVEUUNWDCEFGXJKBMONWO
-      VHUUCUVGKXJFAUVGKUKUUBUEVRURVIWJUUCYTYOYRUVCWCUVBUUGUKUVDUUCYOYRUVCUUQUVE
-      UVFWDCDELKXMMPWKVHWHVRUUCUUGXTUKXOUUCUUFXSLDUUCUUFXMKDUJZXSUUCYNYRUVCUUFU
-      VIUKUUPUVEUVFCDEKXMMPWLWBUUCYTUUBYRXSUVIUKUVDUUMUVECDFEXJKMOPWAWBVOURVRWH
-      WMWN $.
-  $}
-
-  ${
-    pwm1sq.a $e |- ( ph -> A e. ZZ ) $.
-    pwm1sq.n $e |- ( ph -> N e. NN0 ) $.
-    $( Linearize an integer power at one modulo the square of the displacement.
-       In the residue ring the image of ` ( A - 1 ) ` has square zero.  Apply
-       ~ srgpwar starting at the identity.  (Contributed by Zhi Wang,
-       16-Dec-2026.) $)
-    pwm1sq $p |- ( ph -> ( ( A - 1 ) ^ 2 ) || ( ( ( A ^ N ) - 1 ) - ( N x. ( A
-      - 1 ) ) ) ) $=
-      ( c1 cmin co cfv wceq wcel czring syl eqid zringbas syl3anc syl2anc eqtrd
-      cz zcnd c2 cexp cmul caddc cdvds czn czrh wbr cur cmg cplusg cmgp crg crh
-      cn0 ccrg 1zzd zsubcld zsqcl2 zncrng crngringd zrhrhm zringhomexp csrg cbs
-      cmulr ringsrg cmnd srgmgp cghm wf rhmghm ghmf ffvelcdmd mulgnn0cl srglidm
-      mgpbas eqcomd ringidcld npcand fveq2d zringplusg ghmlin srgcom oveq1d c0g
-      zrh1 3eqtrd oveq2d w3a srgdi srgridm sqvald zringmulr rhmmul nn0zd iddvds
-      wb zndvds0 mpbird eqtr3d oveq12d srgmnd srgpwar zmulcld zringmulg ghmmulg
-      3jca mndrid eqtr4d zexpcld zaddcld zndvds mpbid subsub4d breqtrrd ) ABFGH
-      ZUAUBHZBCUBHZFCXQUCHZUDHZGHZXSFGHXTGHUEAXSXRUFIZUGIZIZYAYDIZJZXRYBUEUHZAY
-      EYCUIIZCXQYDIZYCUJIZHZYCUKIZHZYFAYECBYDIZYCULIZUJIZHZYIYRYCVFIZHZYNABYCYD
-      CAYCUMKZYDLYCUNHKZAYCAXRUOKZYCUPKAXQSKZUUCABFDAUQZURZXQUSMZXRYCYCNZUTMVAZ
-      YCYDYDNZVBMZDEVCAYTYRAYCVDKZYRYCVEIZKZYTYRJAUUAUULUUIYCVGMZAYPVHKZCUOKYOU
-      UMKZUUNAUULUUPUUOYCYPYPNZVIMEASUUMBYDAYDLYCVJHKZSUUMYDVKAUUBUUSUUKLYCYDVL
-      MZLYCYDSUUMOUUMNZVMMZDVNZUUMYQYPCYOUUMYCYPUURUVAVQYQNZVOPUUMYCYSYIYRUVAYS
-      NZYINZVPQVRAYOUUMYMYCYKYSYQYPCYJYIUVAUVEYKNZYMNZUURUVDUUOUVCAUUMYCYIUVAUV
-      FUUIVSZASUUMXQYDUVBUUFVNZEAYIYOYSHZYOYIYJYMHZAUULUUQUVKYOJUUOUVCUUMYCYSYI
-      YOUVAUVEUVFVPQAYOYJFYDIZYMHZUVMYJYMHZUVLAYOXQFUDHZYDIZUVNABUVPYDAUVPBABFA
-      BDTAFUUETZVTVRWAAUUSUUDFSKZUVQUVNJUUTUUFUUEUDYMLYCXQYDFSOWBUVHWCPRAUULYJU
-      UMKZUVMUUMKUVNUVOJUUOUVJASUUMFYDUVBUUEVNUUMYMYCYJUVMUVAUVHWDPAUVMYIYJYMAU
-      UAUVMYIJUUIYCYIYDUUJUVFWGMZWEWHZRAYJYOYSHZYJYIYSHZYJYJYSHZYMHZYJYCWFIZYMH
-      ZYJAUWCYJUVLYSHZUWFAYOUVLYJYSUWBWIAUULUVTYIUUMKZUVTWJUWIUWFJUUOAUVTUWJUVT
-      UVJUVIUVJXHUUMYMYCYSYJYIYJUVAUVHUVEWKQRAUWDYJUWEUWGYMAUULUVTUWDYJJUUOUVJU
-      UMYCYSYIYJUVAUVEUVFWLQAXRYDIZUWEUWGAUWKXQXQUCHZYDIZUWEAXRUWLYDAXQAXQUUFTW
-      MWAAUUBUUDUUDUWMUWEJUUKUUFUUFXQXQLYCUCYSYDSOWNUVEWOPRAUWKUWGJZXRXRUEUHZAX
-      RSKZUWOAXRUUGWPZXRWQMAUUCUWPUWNUWOWRUUGUWQXRYDXRYCUWGUUHUUJUWGNZWSQWTXAXB
-      AYCVHKZUVTUWHYJJAUULUWSUUOYCXCMUVJUUMYMYCYJUWGUVAUVHUWRXIQWHXDWHAYFUVMXTY
-      DIZYMHZYNAUUSUVSXTSKYFUXAJUUTUUEACXQACEWPZUUFXEZUDYMLYCFYDXTSOWBUVHWCPAUV
-      MYIUWTYLYMUWAAUWTCXQLUJIZHZYDIZYLAXTUXEYDAUXEXTACSKZUUDUXEXTJUXBUUFCXQXFQ
-      VRWAAUUSUXGUUDUXFYLJUUTUXBUUFSUXDYKYDLYCCXQOUXDNUVGXGPRXBRXJAUUCXSSKYASKY
-      GYHWRUUGABCDEXKZAFXTUUEUXCXLXSYAYDXRYCUUHUUJXMPXNAXSFXTAXSUXHTUVRAXTUXCTX
-      OXP $.
-  $}
-
-  ${
-    $d A x y $.  $d N y $.  $d ph x y $.
-    pwm1cub.a $e |- ( ph -> A e. ZZ ) $.
-    pwm1cub.n $e |- ( ph -> N e. NN0 ) $.
-    $( The quadratic approximation to an integer power at one is exact modulo
-       the cube of the displacement.  By ~ bcn2p1 the change in the remainder
-       is the linear remainder of ~ pwm1sq multiplied by the displacement.
-       (Contributed by Zhi Wang, 16-Dec-2026.) $)
-    pwm1cub $p |- ( ph -> ( ( A - 1 ) ^ 3 ) || ( ( ( ( A ^ N ) - 1 ) - ( N x. (
-      A - 1 ) ) ) - ( ( N _C 2 ) x. ( ( A - 1 ) ^ 2 ) ) ) ) $=
-      ( wcel c1 cmin co cexp cmul c2 cdvds cc0 caddc oveq1d oveq12d zcnd adantr
-      eqtrd vy vx cn0 c3 cbc wbr cv wceq id oveq2d breq2d 1zzd zsubcld 3nn0 a1i
-      cz zexpcld dvds0 syl exp0d subidd mul02d 0cnd 2nn bc0k mp1i zsqcl breqtrd
-      cn eqtr2d wa ad2antrr simpr nn0zd zmulcld bccl syl2anc eqcomd 2nn0 expp1d
-      2p1e3 pwm1sq dvdsmulc syl3anc mpd eqbrtrd dvds2addd pncan3d adddid 3eqtrd
-      2z wi mulridd mulcld addsubd adddirp1d addsub4d mulsubfacd bcn2p1 addcomd
-      cc eqtr3d adddird subdird mulassd sqvald nn0indd mpdan ) ACUCFBGHIZUDJIZB
-      CJIZGHIZCXIKIZHIZCLUEIZXILJIZKIZHIZMUFZEAXJBUAUGZJIZGHIZXTXIKIZHIZXTLUEIZ
-      XPKIZHIZMUFXJBNJIZGHIZNXIKIZHIZNLUEIZXPKIZHIZMUFXJBUBUGZJIZGHIZYOXIKIZHIZ
-      YOLUEIZXPKIZHIZMUFZXJBYOGOIZJIZGHIZUUDXIKIZHIZUUDLUEIZXPKIZHIZMUFXSUAUBCX
-      TNUHZYGYNXJMUULYDYKYFYMHUULYBYIYCYJHUULYAYHGHUULXTNBJUULUIZUJPUULXTNXIKUU
-      MPQUULYEYLXPKUULXTNLUEUUMPPQUKXTYOUHZYGUUBXJMUUNYDYSYFUUAHUUNYBYQYCYRHUUN
-      YAYPGHUUNXTYOBJUUNUIZUJPUUNXTYOXIKUUOPQUUNYEYTXPKUUNXTYOLUEUUOPPQUKXTUUDU
-      HZYGUUKXJMUUPYDUUHYFUUJHUUPYBUUFYCUUGHUUPYAUUEGHUUPXTUUDBJUUPUIZUJPUUPXTU
-      UDXIKUUQPQUUPYEUUIXPKUUPXTUUDLUEUUQPPQUKXTCUHZYGXRXJMUURYDXNYFXQHUURYBXLY
-      CXMHUURYAXKGHUURXTCBJUURUIZUJPUURXTCXIKUUSPQUURYEXOXPKUURXTCLUEUUSPPQUKAX
-      JNYNMAXJUPFZXJNMUFAXIUDABGDAULZUMZUDUCFAUNUOUQZXJURUSAYNNNHIZNAYKNYMNHAYK
-      UVDNAYINYJNHAYIGGHINAYHGGHABABDRZUTPAGAGUVARZVATAXIAXIUVBRZVBQANAVCVAZTAY
-      MNXPKINAYLNXPKLVIFYLNUHAVDLVEVFPAXPAXPAXIUPFZXPUPFZUVBXIVGUSZRZVBTQUVHVJV
-      HAYOUCFZVKZUUCVKZXJUUBYSXIKIZOIZUUKMUVOXJUUBUVPAUUTUVMUUCUVCVLUVNUUBUPFUU
-      CUVNYSUUAUVNYQYRUVNYPGUVNBYOABUPFUVMDSZAUVMVMZUQZAGUPFUVMUVASUMZUVNYOXIUV
-      NYOUVSVNZAUVIUVMUVBSZVOZUMZUVNYTXPUVNYTUVNUVMLUPFZYTUCFUVSUWFUVNWKUOLYOVP
-      VQVNZAUVJUVMUVKSZVOZUMSUVNUVPUPFUUCUVNYSXIUWEUWCVOSUVNUUCVMUVNXJUVPMUFUUC
-      UVNXJXPXIKIZUVPMAXJUWJUHUVMAXJXILGOIZJIUWJAUDUWKXIJAUWKUDUWKUDUHAWAUOVRUJ
-      AXILUVGLUCFAVSUOVTTSUVNXPYSMUFZUWJUVPMUFZUVNBYOUVRUVSWBUVNUVJYSUPFUVIUWLU
-      WMWLUWHUWEUWCXIXPYSWCWDWEWFSWGUVNUVQUUKUHUUCUVNUUKUUBYQXIKIZYOXPKIZHIZOIZ
-      UVQUVNUUKYSUWNOIZUUAUWOOIZHIUWQUVNUUHUWRUUJUWSHUVNUUHYSYPXIKIZXIHIZOIZUWR
-      UVNUUHYQUWTOIZYRXIOIZHIUXBUVNUUFUXCUUGUXDHUVNUUFYPUWTOIZGHIUXCUVNUUEUXEGH
-      UVNUUEYPGKIZUWTOIZUXEUVNUUEYPBKIYPGXIOIZKIUXGUVNBYOABXAFUVMUVESZUVSVTUVNB
-      UXHYPKUVNUXHBUVNGBAGXAFUVMUVFSZUXIWHVRUJUVNYPGXIUVNYPUVTRZUXJAXIXAFUVMUVG
-      SZWIWJUVNUXFYPUWTOUVNYPUXKWMPTPUVNYPUWTGUXKUVNYPXIUXKUXLWNZUXJWOTUVNYOXIU
-      VNYOUWBRZUXLWPQUVNYQUWTYRXIUVNYQUWARZUXMUVNYRUWDRZUXLWQTUVNUXAUWNYSOUVNYP
-      XIUXKUXLWRUJTUVNUUJYTYOOIZXPKIUWSUVNUUIUXQXPKUVNYOYTOIZUUIUXQUVNUVMUXRUUI
-      UHUVSYOWSUSUVNYOYTUXNUVNYTUWGRZWTXBPUVNYTYOXPUXSUXNAXPXAFUVMUVLSZXCTQUVNY
-      SUWNUUAUWOUVNYSUWERUVNYQXIUXOUXLWNUVNUUAUWIRUVNYOXPUXNUXTWNWQTUVNUWPUVPUU
-      BOUVNUVPUWNYRXIKIZHIUWPUVNYQYRXIUXOUXPUXLXDUVNUYAUWOUWNHUVNUYAYOXIXIKIZKI
-      UWOUVNYOXIXIUXNUXLUXLXEUVNUYBXPYOKAUYBXPUHUVMAXPUYBAXIUVGXFVRSUJTUJVJUJVJ
-      SVHXGXH $.
-  $}
-
-  ${
-    $d A x y $.  $d K y $.  $d P x y $.  $d ph x y $.
-    pcpowpm1.p $e |- ( ph -> P e. Prime ) $.
-    pcpowpm1.a $e |- ( ph -> A e. ZZ ) $.
-    pcpowpm1.e $e |- ( ph -> A =/= 1 ) $.
-    pcpowpm1.g $e |- ( ph -> ( P pCnt 2 ) < ( P pCnt ( A - 1 ) ) ) $.
-    pcpowpm1.k $e |- ( ph -> K e. NN0 ) $.
-    $( Lifting the exponent along powers of an arbitrary prime.  Each step
-       raises the valuation by one.  Use ~ pcsqm1 at two.  At an odd prime,
-       ~ prmdvdsbc and ~ pwm1cub put the nonlinear terms strictly above the
-       valuation of the linear term.  (Contributed by Zhi Wang,
-       16-Dec-2026.) $)
-    pcpowpm1 $p |- ( ph -> ( P pCnt ( ( A ^ ( P ^ K ) ) - 1 ) ) = ( ( P pCnt (
-      A - 1 ) ) + K ) ) $=
-      ( wcel cexp co c1 cpc caddc wceq cc0 oveq2d c2 adantr vy vx cn0 cv oveq1d
-      cmin id eqeq12d cprime cn prmnn syl nncnd exp0d zcnd exp1d eqtrd cz wa 1z
-      wne a1i zsubcld subne0d pczcl syl2anc nn0red recnd addridd eqtr4d cmul cc
-      ad2antrr simplr expp1d nnnn0d nnexpcld expmuld simpr cq zexpcld nn0addcld
-      jca cpnf eqeltrd nn0nepnfd neneqd ad3antrrr pc0 mtand neqned subne0ad 2nn
-      zq cr clt wbr cle 0red nn0ge0d leadd2dd eqcomd 3brtr3d ltletrd pcsqm1 cif
-      pccld pcprmval eqidd iftrued eqtr3d 3eqtrd addcomd zmulcld nnne0d mulne0d
-      nnzd rexrd cxnn0 pcxnn0cl xnn0xr 2z pcge0 lelttrd ltaddposd mpbid syl3anc
-      cxr pcmul breqtrrd cdvds w3a cbc bccl nn0zd zsqcl c3 wb wi mpd 3nn0 0p1e1
-      0zd zltp1led eqbrtrrid 1nn0 pcdvdsb breq1dd dvdscmul mulassd sqvald 2p1e3
-      mulcomd expp1zd 3brtr4d pwm1cub cfz cdif eldifsnd oddprmgt2 zltlem1d 1le2
-      dvdstrd csn jctil elfz mpbird prmdvdsbc dvdsmulc eqbrtrd dvds2addd npcand
-      breqtrd 3jca pcdvdstr xrltletrd pcadd2 pncan3d pm2.61dane addassd nn0indd
-      mpdan ) ADUCJCBCDKLZKLZMUFLZNLZCBMUFLZNLZDOLZPZIACBCUAUDZKLZKLZMUFLZNLZUW
-      HUWKOLZPCBCQKLZKLZMUFLZNLZUWHQOLZPCBCUBUDZKLZKLZMUFLZNLZUWHUXBOLZPZCBCUXB
-      MOLZKLZKLZMUFLZNLZUWHUXIOLZPUWJUAUBDUWKQPZUWOUWTUWPUXAUXOUWNUWSCNUXOUWMUW
-      RMUFUXOUWLUWQBKUXOUWKQCKUXOUGZRRUERUXOUWKQUWHOUXPRUHUWKUXBPZUWOUXFUWPUXGU
-      XQUWNUXECNUXQUWMUXDMUFUXQUWLUXCBKUXQUWKUXBCKUXQUGZRRUERUXQUWKUXBUWHOUXRRU
-      HUWKUXIPZUWOUXMUWPUXNUXSUWNUXLCNUXSUWMUXKMUFUXSUWLUXJBKUXSUWKUXICKUXSUGZR
-      RUERUXSUWKUXIUWHOUXTRUHUWKDPZUWOUWFUWPUWIUYAUWNUWECNUYAUWMUWDMUFUYAUWLUWC
-      BKUYAUWKDCKUYAUGZRRUERUYAUWKDUWHOUYBRUHAUWTUWHUXAAUWSUWGCNAUWRBMUFAUWRBMK
-      LBAUWQMBKACACACUIJZCUJJZECUKULZUMZUNRABABFUOZUPUQUERAUWHAUWHAUWHAUYCUWGUR
-      JZUWGQVAZUSUWHUCJZEAUYHUYIABMFMURJZAUTVBZVCABMUYGAMUYLUOZGVDWCCUWGVEVFZVG
-      ZVHZVIZVJAUXBUCJZUSZUXHUSZUXMUXGMOLZUXNUYTUXMCUXDCKLZMUFLZNLZUXFMOLZVUAUY
-      TUXLVUCCNUYTUXKVUBMUFUYTUXKBUXCCVKLZKLVUBUYTUXJVUFBKUYTCUXBACVLJUYRUXHUYF
-      VMZAUYRUXHVNZVORUYTBUXCCABVLJUYRUXHUYGVMUYTCAUYDUYRUXHUYEVMZVPZUYTUXCUYTC
-      UXBVUIVUHVQVPZVRUQUERUYTVUDVUEPCSUYTCSPZUSZVUDMUXFOLZVUEVUMVUDCUXDSKLZMUF
-      LZNLZCSNLZUXFOLZVUNVUMVUCVUPCNVUMVUBVUOMUFVUMCSUXDKUYTVULVSZRUERUYTVUQVUS
-      PVULUYTUXDCAUYCUYRUXHEVMZUYTUXDURJUXDVTJUYTBUXCABURJUYRUXHFVMVUKWAZUXDWNU
-      LUYTUXDMUYTUXDVVBUOAMVLJUYRUXHUYMVMZUYTUXEQUYTUXEQPZUXFWDPUYTUXFWDUYTUXFU
-      YTUXFUXGUCUYSUXHVSZUYTUWHUXBAUYJUYRUXHUYNVMVUHWBWEZWFWGUYTVVDUSZUXFCQNLZW
-      DVVGUXEQCNUYTVVDVSRVVGUYCVVHWDPAUYCUYRUXHVVDEWHCWIULUQWJWKZWLUYTVURUWHUXF
-      AVURWOJUYRUXHAVURACSESUJJAWMVBXGVGVMZAUWHWOJUYRUXHUYOVMZUYTUXFVVFVGZAVURU
-      WHWPWQUYRUXHHVMUYTUXAUXGUWHUXFWRUYTQUXBUWHUYTWSZUYTUXBVUHVGZVVKUYTUXBVUHW
-      TXAAUXAUWHPUYRUXHUYQVMUYTUXFUXGVVEXBXCXDZXETVUMVURMUXFOVUMCCNLZVURMVUMCSC
-      NVUTRUYTVVPMPVULUYTVVPCCPZMQXFMUYTCCVVAVVAXHUYTVVQMQUYTCXIXJUQZTXKUEXLUYT
-      VUNVUEPVULUYTMUXFVVCUYTUXFVVLVHXMZTUQUYTCSVAZUSZCCUXEVKLZNLZVUDVUEVWAVWCC
-      VWBVUCVWBUFLZOLZNLZVUDVWAVWBVWDCUYTUYCVVTVVATZUYTVWBVTJZVVTUYTVWBURJZVWHU
-      YTCUXEUYTCVUIXQZUYTUXDMVVBUYKUYTUTVBZVCZXNZVWBWNULTUYTVWDVTJZVVTUYTVWDURJ
-      ZVWNUYTVUCVWBUYTVUBMUYTUXDCVVBVUJWAVWKVCZVWMVCZVWDWNULTVWAVWCCVWBUXEVKLZN
-      LZCVWDNLZUYTVWCYHJVVTUYTVWCUYTVWCUYTUYCVWIVWBQVAZUSZVWCUCJVVAUYTVWIVXAVWM
-      UYTCUXEVUGUYTUXEVWLUOZUYTCVUIXOZVVIXPZWCZCVWBVEVFVGZXRTUYTVWSYHJVVTUYTVWS
-      UYTVWSUYTUYCVWRURJZVWRQVAZUSVWSUCJVVAUYTVXHVXIUYTVWBUXEVWMVWLXNZUYTVWBUXE
-      UYTVWBVWMUOZVXCVXEVVIXPWCCVWRVEVFVGXRTUYTVWTYHJZVVTUYTVWTXSJZVXLUYTUYCVWO
-      VXMVVAVWQCVWDXTVFVWTYAULTUYTVWCVWSWPWQVVTUYTVWCVWCUXFOLZVWSWPUYTQUXFWPWQZ
-      VWCVXNWPWQUYTQVURUXFVVMVVJVVLUYTUYCSURJZQVURWRWQVVAVXPUYTYBVBZCSYCVFVVOYD
-      ZUYTUXFVWCVVLVXGYEYFUYTUYCVXBUXEURJZUXEQVAZUSZVWSVXNPVVAVXFUYTVXSVXTVWLVV
-      IWCZVWBUXECYIYGYJTVWAUYCVXHVWOVWRVWDYKWQZYLVWSVWTWRWQVWGVWAVXHVWOVYCUYTVX
-      HVVTVXJTZUYTVWOVVTVWQTVWAVWRVWDCSYMLZUXESKLZVKLZUFLZVYGOLZVWDYKVWAVWRVYHV
-      YGVYDUYTVYHURJVVTUYTVWDVYGVWQUYTVYEVYFUYTVYEUYTCUCJVXPVYEUCJVUJVXQSCYNVFY
-      OZUYTVXSVYFURJZVWLUXEYPULZXNZVCZTUYTVYGURJVVTVYMTUYTVWRVYHYKWQVVTUYTVWRUX
-      EYQKLZVYHVXJUYTUXEYQVWLYQUCJUYTUUAVBWAVYNUYTVYFCVKLZVYFUXEVKLZVWRVYOYKUYT
-      CUXEYKWQZVYPVYQYKWQZUYTCMKLZCUXEYKUYTCVUGUPUYTMUXFWRWQZVYTUXEYKWQZUYTMQMO
-      LZUXFWRUUBUYTVXOWUCUXFWRWQVXRUYTQUXFUYTUUCUYTUXFVVFYOUUDYFUUEUYTUYCVXSMUC
-      JZWUAWUBYRVVAVWLWUDUYTUUFVBMCUXEUUGYGYFUUHUYTCURJZVXSVYKVYRVYSYSVWJVWLVYL
-      VYFCUXEUUIYGYTUYTVWRCVYFVKLZVYPUYTVWRCUXEUXEVKLZVKLWUFUYTCUXEUXEVUGVXCVXC
-      UUJUYTWUGVYFCVKUYTVYFWUGUYTUXEVXCUUKXBRUQZUYTCVYFVUGUYTVYFVYLUOUUMUQUYTVY
-      OUXESMOLZKLVYQUYTYQWUIUXEKUYTWUIYQWUIYQPUYTUULVBXBRUYTUXESVXCVVIVXQUUNUQU
-      UOUYTUXDCVVBVUJUUPUVCTVWAVWRWUFVYGYKUYTVWRWUFPVVTWUHTVWACVYEYKWQZWUFVYGYK
-      WQZVWAUYCSMCMUFLZUUQLJZWUJVWGVWAWUMMSWRWQZSWULWRWQZUSZVWAWUOWUNVWASCWPWQZ
-      WUOVWACUISUVDUURJWUQVWACUISVWGUYTVVTVSUUSCUUTULVWASCUYTVXPVVTVXQTZUYTWUEV
-      VTVWJTZUVAYFUVBUVEVWAVXPUYKWULURJWUMWUPYRWURUYTUYKVVTVWKTZVWACMWUSWUTVCSM
-      WULUVFYGUVGCSUVHVFVWAWUEVYEURJZVYKWUJWUKYSWUSUYTWVAVVTVYJTUYTVYKVVTVYLTVY
-      FCVYEUVIYGYTUVJUVKUYTVYIVWDPVVTUYTVWDVYGUYTVWDVWQUOUYTVYGVYMUOUVLTUVMUVNV
-      WRVWDCUVOVFUVPUVQUYTVWFVUDPVVTUYTVWEVUCCNUYTVWBVUCVXKUYTVUCVWPUOUVRRTUQUY
-      TVWCVUEPVVTUYTVWCVVPUXFOLZVUNVUEUYTUYCWUECQVAZUSVYAVWCWVBPVVAUYTWUEWVCVWJ
-      VXDWCVYBCUXECYIYGUYTVVPMUXFOVVRUEVVSXLTXKUVSUYTUXFUXGMOVVEUEXLUYTUWHUXBMA
-      UWHVLJUYRUXHUYPVMUYTUXBVVNVHVVCUVTUQUWAUWB $.
   $}
 
   ${

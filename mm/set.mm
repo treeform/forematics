@@ -382071,6 +382071,93 @@ $)
   $}
 
   ${
+    conntx.1 $e |- X = U. R $.
+    conntx.2 $e |- Y = U. S $.
+    $( The product of two connected subspaces is connected.  Compare ~
+       txconn .  Ported from theorem "IsPreconnected.prod" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conntx $p |- ( ( ( R e. Top /\ S e. Top ) /\ ( A C_ X /\ B C_ Y ) /\ (
+        ( R |`t A ) e. Conn /\ ( S |`t B ) e. Conn ) ) -> ( ( R tX S ) |`t ( A
+        X. B ) ) e. Conn ) $=
+      ( ctop wcel wa wss crest co cconn ctx cvv jca cuni syl wceq simp1l simp1r
+      w3a cxp uniexg eqeltrid simp2l ssexd simp2r txrest syl2anc txconn eqeltrd
+      simp3 ) CIJZDIJZKZAELZBFLZKZCAMNZOJDBMNZOJKZUDZCDPNABUEMNZVBVCPNZOVEURAQJ
+      ZBQJZKVFVGUAVEUPUQUPUQVAVDUBZUPUQVAVDUCZRVEVHVIVEAEQVEECSZQGVEUPVLQJVJCIU
+      FTUGURUSUTVDUHUIVEBFQVEFDSZQHVEUQVMQJVKDIUFTUGURUSUTVDUJUIRABCDIIQQUKULVE
+      VDVGOJURVAVDUOVBVCUMTUN $.
+  $}
+
+  ${
+    $d p A $.
+    $d p B $.
+    $d p J $.
+    $d p K $.
+    $d p X $.
+    $d p Y $.
+    $d x A $.
+    $d x B $.
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $d x Y $.
+    $d p S $.
+    $d p T $.
+    $d p W $.
+    $d p x $.
+    conncomptx.1 $e |- S =
+          U. { x e. ~P X | ( A e. x /\ ( J |`t x ) e. Conn ) } $.
+    conncomptx.2 $e |- T =
+          U. { x e. ~P Y | ( B e. x /\ ( K |`t x ) e. Conn ) } $.
+    conncomptx.3 $e |- W = U. { x e. ~P ( X X. Y ) |
+          ( <. A , B >. e. x /\ ( ( J tX K ) |`t x ) e. Conn ) } $.
+    $( The connected component of a point of a product space is the product
+       of the connected components of its coordinates.  Ported from theorem
+       "connectedComponent__prod" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conncomptx $p |- ( ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) ) /\ (
+        A e. X /\ B e. Y ) ) -> W = ( S X. T ) ) $=
+      ( cfv wcel wa co wss syl syl2anc vp ctopon cxp cvv c1st c2nd xpss cop ctx
+      cv crest cconn cpw crab cuni ssrab2 sspwuni mpbi eqsstri sselid cres wceq
+      simpr fvres cima crn imassrn ccn simpll simplr txtopon tx1cn cnf2 syl3anc
+      wf frn sstrid simprl simprr opelxpi op1stg wfn ffn a1i conncompid fnfvima
+      eqtrd eqeltrrd eqid sseqtrd conncompconn connima conncompss adantr sseldd
+      toponuni tx2cn op2ndg elxp7 sylanbrc ex ssrdv pm3.2i xpss12 ctop topontop
+      jca ax-mp conntx eqssd ) FIUBNOZGJUBNOZPZBIOZCJOZPZPZHDEUCZXQUAHXRXQUAUJZ
+      HOZXSXROZXQXTPZXSUDUDUCZOXSUENZDOZXSUFNZEOZPYAYBIJUCZYCXSIJUGYBHYHXSHBCUH
+      ZAUJZOFGUIQZYJUKQULOPZAYHUMZUNZUOZYHMYNYMRYOYHRYLAYMUPYNYHUQURUSZXQXTVCZU
+      TZUTYBYEYGYBXSUEYHVAZNZYDDYBXSYHOZYTYDVBYRXSYHUEVDSYBYSHVEZDYTXQUUBDRZXTX
+      QUUBIRBUUBOFUUBUKQULOUUCXQUUBYSVFZIYSHVGXQYHIYSVOZUUDIRXQYKYHUBNOZXKYSYKF
+      VHQOZUUEXQXKXLUUFXKXLXPVIZXKXLXPVJZFGIJVKTZUUHXQXKXLUUGUUHUUIFGIJVLTZYSYK
+      FYHIVMVNZYHIYSVPSVQXQYIYSNZBUUBXQUUMYIUENZBXQYIYHOZUUMUUNVBXQXNXOUUOXMXNX
+      OVRZXMXNXOVSZBCIJVTTZYIYHUEVDSXQXNXOUUNBVBUUPUUQBCIJWATWGXQYSYHWBZHYHRZYI
+      HOZUUMUUBOXQUUEUUSUULYHIYSWCSZUUTXQYPWDZXQUUFUUOUVAUUJUURAYIHYKYHMWETZYHH
+      YSYIWFVNWHXQHYSYKFYKUOZUVEWIZUUKXQHYHUVEUVCXQUUFYHUVEVBUUJYHYKWPSWJZXQUUF
+      UUOYKHUKQULOUUJUURAYIHYKYHMWKTZWLABDUUBFIKWMVNWNYBUUSUUTXTYTUUBOXQUUSXTUV
+      BWNUUTYBYPWDZYQYHHYSXSWFVNWOWHYBXSUFYHVAZNZYFEYBUUAUVKYFVBYRXSYHUFVDSYBUV
+      JHVEZEUVKXQUVLERZXTXQUVLJRCUVLOGUVLUKQULOUVMXQUVLUVJVFZJUVJHVGXQYHJUVJVOZ
+      UVNJRXQUUFXLUVJYKGVHQOZUVOUUJUUIXQXKXLUVPUUHUUIFGIJWQTZUVJYKGYHJVMVNZYHJU
+      VJVPSVQXQYIUVJNZCUVLXQUVSYIUFNZCXQUUOUVSUVTVBUURYIYHUFVDSXQXNXOUVTCVBUUPU
+      UQBCIJWRTWGXQUVJYHWBZUUTUVAUVSUVLOXQUVOUWAUVRYHJUVJWCSZUVCUVDYHHUVJYIWFVN
+      WHXQHUVJYKGUVEUVFUVQUVGUVHWLACEUVLGJLWMVNWNYBUWAUUTXTUVKUVLOXQUWAXTUWBWNU
+      VIYQYHHUVJXSWFVNWOWHXGXSDEWSWTXAXBXQXRYHRZYIXROZYKXRUKQULOZXRHRUWCXQDIRZE
+      JRZPUWCUWFUWGDBYJOFYJUKQULOPZAIUMZUNZUOZIKUWJUWIRUWKIRUWHAUWIUPUWJIUQURUS
+      ZECYJOGYJUKQULOPZAJUMZUNZUOZJLUWOUWNRUWPJRUWMAUWNUPUWOJUQURUSZXCDIEJXDXHW
+      DXQBDOZCEOZUWDXQXKXNUWRUUHUUPABDFIKWETXQXLXOUWSUUIUUQACEGJLWETBCDEVTTXQFX
+      EOZGXEOZPDFUOZRZEGUOZRZPFDUKQULOZGEUKQULOZPUWEXQUWTUXAXQXKUWTUUHIFXFSXQXL
+      UXAUUIJGXFSXGXQUXCUXEXQDIUXBUWFXQUWLWDXQXKIUXBVBUUHIFWPSWJXQEJUXDUWGXQUWQ
+      WDXQXLJUXDVBUUIJGWPSWJXGXQUXFUXGXQXKXNUXFUUHUUPABDFIKWKTXQXLXOUXGUUIUUQAC
+      EGJLWKTXGDEFGUXBUXDUXBWIUXDWIXIVNAYIHXRYKYHMWMVNXJ $.
+  $}
+
+  ${
     txntr.1 $e |- X = U. R $.
     txntr.2 $e |- Y = U. S $.
     $( The interior of a product of sets is the product of their interiors.

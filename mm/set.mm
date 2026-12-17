@@ -151363,6 +151363,73 @@ $)
   $}
 
   ${
+    $d e x y z $.
+    $d e x y z A $.
+    $d e x y z B $.
+    $( A real is at most the supremum of a nonempty bounded set of reals iff
+       the set has an element greater than the real plus any negative real.
+       Compare ~ suprlub .  Ported from theorem "Real.le__sSup__iff" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Archimedean.Real.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lesupreps $p |- ( ( ( A C_ RR /\ A =/= (/) /\ E. x e. RR A. y e. A y <_
+        x ) /\ B e. RR ) -> ( B <_ sup ( A , RR , < ) <-> A. e e. RR ( e < 0 ->
+        E. z e. A ( B + e ) < z ) ) ) $=
+      ( cr cv wbr wral wcel wa clt cc0 caddc co wi adantr simpr syl wss wne cle
+      c0 wrex w3a csup simpllr readdcld simpll simpl suprcl wb ltaddneg syl2anc
+      mpbid simplr ltletrd ex ralrimiva wn ltnrd cmin resubcld wceq breq1 oveq2
+      breq1d imbi12d rspcv sylc sublt0d recnd pncan3 mtod lenltd mpbird suprlub
+      cc impbid imbi2d ralbidva bitrd ) DGUADUDUBBHAHUCIBDJAGUEUFZEGKZLZEDGMUGZ
+      UCIZFHZNMIZEWIOPZWGMIZQZFGJZWJWKCHMICDUEZQZFGJWFWHWNWFWHWNWFWHLZWMFGWQWIG
+      KZLZWJWLWSWJLZWKEWGWTEWIWSWEWJWDWEWHWRUHZRZWSWRWJWQWRSZRUIXBWSWGGKZWJWSWF
+      XDWFWHWRUJWFWDXDWDWEUKABDULTZTRWTWJWKEMIZWSWJSWSWJXFUMZWJWSWRWEXGXCXAWIEU
+      NUORUPWSWHWJWFWHWRUQRURUSUTUSWFWNWHWFWNLZWHWGEMIZVAXHXIWGWGMIZXHWGXHWFXDW
+      FWNUKZXETZVBXHWGEVCPZNMIZEXMOPZWGMIZQZXIXJQXHXMGKWNXQXHWGEXLXHWFWEXKWDWES
+      TZVDWFWNSWMXQFXMGWIXMVEZWJXNWLXPWIXMNMVFXSWKXOWGMWIXMEOVGVHVIVJVKXHXNXIXP
+      XJXHWGEXLXRVLXHXOWGWGMXHEVSKWGVSKXOWGVEXHEXRVMXHWGXLVMEWGVNUOVHVIUPVOXHEW
+      GXRXLVPVQUSVTWFWMWPFGWFWRLZWLWOWJXTWDWKGKWLWOUMWDWEWRUJXTEWIWDWEWRUQWFWRS
+      UIABCDWKVRUOWAWBWC $.
+  $}
+
+  ${
+    $d e x y z $.
+    $d e x y z A $.
+    $d e x y z B $.
+    $( The infimum of a nonempty set of reals bounded below is at most a
+       real iff the set has an element less than the real plus any positive
+       real.  Compare ~ infregelb .  Ported from theorem "Real.sInf__le__iff"
+       in Lean's Mathlib (Mathlib.Algebra.Order.Archimedean.Real.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    infrleeps $p |- ( ( ( A C_ RR /\ A =/= (/) /\ E. x e. RR A. y e. A x <_
+        y ) /\ B e. RR ) -> ( inf ( A , RR , < ) <_ B <-> A. e e. RR ( 0 < e ->
+        E. z e. A z < ( B + e ) ) ) ) $=
+      ( cr cv cle wbr wral wrex wcel wa clt wi syl adantr simpr wn wss wne cinf
+      c0 w3a cc0 caddc co simpll simpl infrecl simpllr readdcld simplr ltaddpos
+      wb syl2anc mpbid lelttrd ralrimiva ltnrd cmin resubcld breq2 oveq2 breq2d
+      ex wceq imbi12d rspcv sylc posdifd bicomd recnd pncan3 mtod lenltd mpbird
+      impbid ltnled infregelb notbid bitrd rexnal bitr4di simp1 sselda rexbidva
+      cc bitr4d imbi2d ralbidva ) DGUAZDUDUBZAHBHIJBDKAGLZUEZEGMZNZDGOUCZEIJZUF
+      FHZOJZWSEXAUGUHZOJZPZFGKZXBCHZXCOJZCDLZPZFGKWRWTXFWRWTXFWRWTNZXEFGXKXAGMZ
+      NZXBXDXMXBNZWSEXCXMWSGMZXBXMWRXOWRWTXLUIWRWPXOWPWQUJABDUKQZQRXMWQXBWPWQWT
+      XLULZRZXNEXAXRXMXLXBXKXLSZRUMXMWTXBWRWTXLUNRXNXBEXCOJZXMXBSXMXBXTUPZXBXMX
+      LWQYAXSXQXAEUOUQRURUSVGUTVGWRXFWTWRXFNZWTEWSOJZTYBYCWSWSOJZYBWSYBWRXOWRXF
+      UJZXPQZVAYBUFWSEVBUHZOJZWSEYGUGUHZOJZPZYCYDPYBYGGMXFYKYBWSEYFYBWRWQYEWPWQ
+      SQZVCWRXFSXEYKFYGGXAYGVHZXBYHXDYJXAYGUFOVDYMXCYIWSOXAYGEUGVEVFVIVJVKYBYHY
+      CYJYDYBYCYHYBEWSYLYFVLVMYBYIWSWSOYBEWIMWSWIMYIWSVHYBEYLVNYBWSYFVNEWSVOUQV
+      FVIURVPYBWSEYFYLVQVRVGVSWRXEXJFGWRXLNZXDXIXBYNXDXCXGIJZTZCDLZXIYNXDYOCDKZ
+      TZYQYNXDXCWSIJZTYSYNWSXCWRXOXLXPRYNEXAWPWQXLUNWRXLSUMZVTYNYTYRYNWPXCGMZYT
+      YRUPWPWQXLUIZUUAABCDXCWAUQWBWCYOCDWDWEYNXHYPCDYNXGDMZNXGXCYNDGXGYNWPWMUUC
+      WMWNWOWFQWGYNUUBUUDUUARVTWHWJWKWLWC $.
+  $}
+
+  ${
     $d x y $.
     $( For all real numbers there is a smaller real number.  (Contributed by
        AV, 5-Sep-2020.) $)

@@ -299562,6 +299562,197 @@ $)
     $}
   $}
 
+  ${
+    irred1.i $e |- I = ( Irred ` R ) $.
+    irred1.u $e |- .1. = ( 1r ` R ) $.
+    $( The unity of a ring is not irreducible.  Compare ~ irredn1 .  Ported
+       from theorem "not__irreducible__one" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Irreducible.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irred1 $p |- ( R e. Ring -> -. .1. e. I ) $=
+      ( crg wcel cui cfv wn eqid 1unit irrednu con2i syl ) AFGBAHIZGZBCGZJAPBPK
+      ZELRQAPCBDSMNO $.
+  $}
+
+  ${
+    irred0.i $e |- I = ( Irred ` R ) $.
+    irred0.0 $e |- .0. = ( 0g ` R ) $.
+    $( The zero of a ring is not irreducible.  Compare ~ irredn0 .  Ported
+       from theorem "not__irreducible__zero" in Lean's Mathlib
+       (Mathlib.Algebra.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irred0 $p |- ( R e. Ring -> -. .0. e. I ) $=
+      ( crg wcel wne neirr irredn0 ex mtoi ) AFGZCBGZCCHZCIMNOABCCDEJKL $.
+  $}
+
+  ${
+    irredlmulb.i $e |- I = ( Irred ` R ) $.
+    irredlmulb.b $e |- B = ( Base ` R ) $.
+    irredlmulb.un $e |- U = ( Unit ` R ) $.
+    irredlmulb.t $e |- .x. = ( .r ` R ) $.
+    $( Multiplying on the left by a unit does not change irreducibility.
+       Compare ~ irredlmul .  Ported from theorem "irreducible__isUnit__mul" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Irreducible.Lemmas).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    irredlmulb $p |- ( ( R e. Ring /\ X e. U /\ Y e. B ) -> ( ( X .x. Y )
+        e. I <-> Y e. I ) ) $=
+      ( wcel co wa cfv simpl1 simpl2 simpr irredlmul syl3anc crg w3a cinvr eqid
+      simpl3 unitasscan3 unitinvcl syl2anc eqeltrrd impbida ) BUALZFDLZGALZUBZF
+      GCMZELZGELZUNUPNZFBUCOZOZUOCMZGEURABCDUSFGIKJUSUDZUKULUMUPPZUKULUMUPQZUKU
+      LUMUPUEUFURUKUTDLZUPVAELVCURUKULVEVCVDBDUSFJVBUGUHUNUPRBCDEUTUOHJKSTUIUNU
+      QNUKULUQUPUKULUMUQPUKULUMUQQUNUQRBCDEFGHJKSTUJ $.
+  $}
+
+  ${
+    irredrmulb.i $e |- I = ( Irred ` R ) $.
+    irredrmulb.b $e |- B = ( Base ` R ) $.
+    irredrmulb.un $e |- U = ( Unit ` R ) $.
+    irredrmulb.t $e |- .x. = ( .r ` R ) $.
+    $( Multiplying on the right by a unit does not change irreducibility.
+       Compare ~ irredrmul .  Ported from theorem "irreducible__mul__isUnit" in
+       Lean's Mathlib (Mathlib.Algebra.Group.Irreducible.Lemmas).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    irredrmulb $p |- ( ( R e. Ring /\ X e. U /\ Y e. B ) -> ( ( Y .x. X )
+        e. I <-> Y e. I ) ) $=
+      ( wcel co wa cfv simpl1 simpl2 simpr irredrmul syl3anc crg w3a cinvr eqid
+      simpl3 unitasscan4 unitinvcl syl2anc eqeltrrd impbida ) BUALZFDLZGALZUBZG
+      FCMZELZGELZUNUPNZUOFBUCOZOZCMZGEURABCDUSFGIKJUSUDZUKULUMUPPZUKULUMUPQZUKU
+      LUMUPUEUFURUKUPUTDLZVAELVCUNUPRURUKULVEVCVDBDUSFJVBUGUHBCDEUOUTHJKSTUIUNU
+      QNUKUQULUPUKULUMUQPUNUQRUKULUMUQQBCDEGFHJKSTUJ $.
+  $}
+
+  ${
+    irredmulb.i $e |- I = ( Irred ` R ) $.
+    irredmulb.b $e |- B = ( Base ` R ) $.
+    irredmulb.un $e |- U = ( Unit ` R ) $.
+    irredmulb.t $e |- .x. = ( .r ` R ) $.
+    $( A product is irreducible iff one factor is irreducible and the other
+       is a unit.  Compare ~ irredmul .  Ported from theorem
+       "irreducible__mul__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Irreducible.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    irredmulb $p |- ( ( R e. Ring /\ X e. B /\ Y e. B ) -> ( ( X .x. Y ) e.
+        I <-> ( ( X e. I /\ Y e. U ) \/ ( Y e. I /\ X e. U ) ) ) ) $=
+      ( wcel wa wo simpr adantr wb simpl1 syl3anc mpbid crg w3a irredlmulb olcd
+      co simpl3 jca simpl2 irredrmulb irredmul mpjaodan simprl simprr irredrmul
+      orcd irredlmul jaodan impbida ) BUALZFALZGALZUBZFGCUEELZFELZGDLZMZGELZFDL
+      ZMZNZVBVCMZVHVJVEVKVHMZVIVFVLVGVHVLVCVGVKVCVHVBVCOZPVLUSVHVAVCVGQVKUSVHUS
+      UTVAVCRZPVKVHOZVKVAVHUSUTVAVCUFZPABCDEFGHIJKUCSTVOUGUDVKVEMZVFVIVQVDVEVQV
+      CVDVKVCVEVMPVQUSVEUTVCVDQVKUSVEVNPVKVEOZVKUTVEUSUTVAVCUHZPABCDEGFHIJKUIST
+      VRUGUOVKUTVAVCVHVENVSVPVMABCDEFGHIJKUJSUKVBVFVCVIVBVFMUSVDVEVCUSUTVAVFRVB
+      VDVEULVBVDVEUMBCDEFGHJKUNSVBVIMUSVHVGVCUSUTVAVIRVBVGVHUMVBVGVHULBCDEFGHJK
+      UPSUQUR $.
+  $}
+
+  ${
+    irrednsq.i $e |- I = ( Irred ` R ) $.
+    irrednsq.b $e |- B = ( Base ` R ) $.
+    irrednsq.t $e |- .x. = ( .r ` R ) $.
+    $( A square is not irreducible.  The contrapositive is Mathlib's
+       Irreducible.not__isSquare .  Ported from theorem
+       "IsSquare.not__irreducible" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Irreducible.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    irrednsq $p |- ( ( R e. Ring /\ X e. B ) -> -. ( X .x. X ) e. I ) $=
+      ( crg wcel wa co cui cfv simpll wo simplr simpr eqid syl3anc unitmulcl wn
+      irredmul oridm sylib irrednu syl pm2.65da ) BIJZEAJZKZEECLZDJZULBMNZJZUKU
+      MKZUIEUNJZUQUOUIUJUMOUPUQUQPZUQUPUJUJUMURUIUJUMQZUSUKUMRZABCUNDEEFGUNSZHU
+      CTUQUDUEZVBBCUNEEVAHUATUPUMUOUBUTBUNDULFVAUFUGUH $.
+  $}
+
+  ${
+    $d z B $.
+    $d z I $.
+    $d z R $.
+    $d z X $.
+    $d z Y $.
+    $d z .x. $.
+    $d z .|| $.
+    irreddvdsr.i $e |- I = ( Irred ` R ) $.
+    irreddvdsr.b $e |- B = ( Base ` R ) $.
+    irreddvdsr.d $e |- .|| = ( ||r ` R ) $.
+    irreddvdsr.t $e |- .x. = ( .r ` R ) $.
+    $( If an irreducible element divides another, the second divides the
+       first.  With left multiples this holds in every ring.  Ported from
+       theorem "Irreducible.dvd__symm" in Lean's Mathlib
+       (Mathlib.Algebra.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irreddvdsr $p |- ( ( R e. Ring /\ X e. I /\ Y e. I ) -> ( X .|| Y -> Y
+        .|| X ) ) $=
+      ( vz wcel wbr co irredcl syl wa cfv ad2antrr crg w3a cv wceq simp2 dvdsr2
+      wrex wb cinvr simp3 cui simp1 wn irrednu wo simplr simpr eqeltrd irredmul
+      eqid syl3anc orcomd ord mpd ringinvcl syl2anc dvdsrmul oveq2d unitasscan3
+      eqtr3d breqtrd ex rexlimdva sylbid ) CUAMZFEMZGEMZUBZFGBNZLUCZFDOZGUDZLAU
+      GZGFBNZVRFAMZVSWCUHVRVPWEVOVPVQUEZACEFHIPQZLABCDFGIJKUFQVRWBWDLAVRVTAMZRZ
+      WBWDWIWBRZGVTCUISZSZGDOZFBWJGAMZWLAMZGWMBNVRWNWHWBVRVQWNVOVPVQUJZACEGHIPQ
+      TWJVOVTCUKSZMZWOVRVOWHWBVOVPVQULTZWJFWQMZUMZWRVRXAWHWBVRVPXAWFCWQEFHWQUTZ
+      UNQTWJWTWRWJWRWTWJWHWEWAEMWRWTUOVRWHWBUPVRWEWHWBWGTZWJWAGEWIWBUQZVRVQWHWB
+      WPTURACDWQEVTFHIXBKUSVAVBVCVDZACWQWKVTXBWKUTZIVEVFABCDGWLIJKVGVFWJWLWADOW
+      MFWJWAGWLDXDVHWJACDWQWKVTFIKXBXFWSXEXCVIVJVKVLVMVN $.
+  $}
+
+  ${
+    irreddvdsrb.i $e |- I = ( Irred ` R ) $.
+    irreddvdsrb.b $e |- B = ( Base ` R ) $.
+    irreddvdsrb.d $e |- .|| = ( ||r ` R ) $.
+    irreddvdsrb.t $e |- .x. = ( .r ` R ) $.
+    $( An irreducible element divides another iff the second divides the
+       first.  Ported from theorem "Irreducible.dvd__comm" in Lean's Mathlib
+       (Mathlib.Algebra.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irreddvdsrb $p |- ( ( R e. Ring /\ X e. I /\ Y e. I ) -> ( X .|| Y <->
+        Y .|| X ) ) $=
+      ( crg wcel w3a wbr irreddvdsr wi 3com23 impbid ) CLMZFEMZGEMZNFGBOZGFBOZA
+      BCDEFGHIJKPTUBUAUDUCQABCDEGFHIJKPRS $.
+  $}
+
+  ${
+    irredndvdsunit.i $e |- I = ( Irred ` R ) $.
+    irredndvdsunit.un $e |- U = ( Unit ` R ) $.
+    irredndvdsunit.d $e |- .|| = ( ||r ` R ) $.
+    $( In a commutative ring, an irreducible element does not divide a unit.
+       Compare ~ dvdsunit .  Ported from theorem "Irreducible.not__dvd__isUnit"
+       in Lean's Mathlib (Mathlib.Algebra.Prime.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    irredndvdsunit $p |- ( ( R e. CRing /\ X e. I /\ Y e. U ) -> -. X .|| Y
+        ) $=
+      ( ccrg wcel w3a wbr wa simpl1 simpr simpl3 dvdsunit syl3anc wn simpl2 syl
+      irrednu pm2.65da ) BJKZEDKZFCKZLZEFAMZECKZUHUINZUEUIUGUJUEUFUGUIOUHUIPUEU
+      FUGUIQABCFEHIRSUKUFUJTUEUFUGUIUABCDEGHUCUBUD $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -334018,6 +334018,51 @@ $)
   $}
 
   ${
+    $d x ph $.
+    $d x A $.
+    $d x B $.
+    $d x S $.
+    $d x V $.
+    $d x W $.
+    $d x ., $.
+    $d x .0. $.
+    $d x ._|_ $.
+    $d x F $.
+    $d x .- $.
+    ocvsub.v $e |- V = ( Base ` W ) $.
+    ocvsub.h $e |- ., = ( .i ` W ) $.
+    ocvsub.f $e |- F = ( Scalar ` W ) $.
+    ocvsub.z $e |- .0. = ( 0g ` F ) $.
+    ocvsub.o $e |- ._|_ = ( ocv ` W ) $.
+    ocvsub.m $e |- .- = ( -g ` W ) $.
+    ocvsub.w $e |- ( ph -> W e. PreHil ) $.
+    ocvsub.s $e |- ( ph -> S C_ V ) $.
+    ocvsub.a $e |- ( ph -> A e. V ) $.
+    ocvsub.b $e |- ( ph -> B e. V ) $.
+    ocvsub.e $e |- ( ph -> A. x e. S ( A ., x ) = ( B ., x ) ) $.
+    $( If two vectors have the same inner product with every element of a
+       set, their difference is in the orthocomplement of the set.  Compare ~
+       elocv .  Ported from theorem
+       "Submodule.sub__mem__orthogonal__of__inner__left" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Orthogonal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ocvsub $p |- ( ph -> ( A .- B ) e. ( ._|_ ` S ) ) $=
+      ( wss co wcel wceq wral w3a cfv clmod cphl phllmod syl lmodvsubcl syl3anc
+      cv wa adantr simpr sseldd 3jca eqid ipsubdir syl2anc r19.21bi oveq1d cgrp
+      csg cbs crg lmodring ringgrp ipcl grpsubid 3eqtrd ralrimiva elocv sylibr
+      ) AEJUDZCDHUEZJUFZWABUQZGUEZLUGZBEUHZUIWAEIUJUFAVTWBWFTAKUKUFZCJUFZDJUFZW
+      BAKULUFZWGSKUMZUNUAUBHJKCDMRUOUPAWEBEAWCEUFZURZWDCWCGUEZDWCGUEZFVIUJZUEZW
+      OWOWPUEZLWMWJWHWIWCJUFZUIWDWQUGAWJWLSUSZWMWHWIWSAWHWLUAUSAWIWLUBUSZWMEJWC
+      AVTWLTUSAWLUTVAZVBCDWCWPFGHJKONMRWPVCZVDVEWMWNWOWOWPAWNWOUGBEUCVFVGWMFVHU
+      FZWOFVJUJZUFZWRLUGWMFVKUFZXDWMWGXGWMWJWGWTWKUNFKOVLUNFVMUNWMWJWIWSXFWTXAX
+      BDWCFGXEJKONMXEVCZVNUPXEFWPWOLXHPXCVOVEVPVQVBBWAEFGIJKLMNOPQVRVS $.
+  $}
+
+  ${
     css0.c $e |- C = ( ClSubSp ` W ) $.
     $( The zero subspace is a closed subspace.  (Contributed by Mario Carneiro,
        13-Oct-2015.) $)

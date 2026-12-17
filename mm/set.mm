@@ -651270,6 +651270,501 @@ $)
       ( clamdef cpartrec wceq ctmcomp lamdefeq tmcompeq pm3.2i ) ABCDBCEFG $.
   $}
 
+  ${
+    $d m p E $.
+    $d m p N $.
+    $d m p M $.
+    univbr.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd `
+      p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The universal function relates the pair of a term ` E ` and an
+       input ` N ` to the value of ` E ` at ` N ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    univbr $p |- ( ( E e. NN0 /\ N e. NN0 ) -> ( ( E NCPair N ) U M <-> N (
+        LamFn ` E ) M ) ) $=
+      ( co wbr cn0 wcel wa cnc2nd cfv cnc1st clamfn cv wceq fveq2d simpr brab2a
+      cncpair simpl breq123d nc2ndpair nc1stpair anbi2d adantr jca ncpaircl syl
+      eqidd clnum clapp clbeta crtcl wb lamfnbr mpbid ex pm4.71rd bitr4d bitrid
+      simplrd ) CEUBHZDAIVEJKZDJKZLZVEMNZDVEONZPNZIZLZCJKZEJKZLZEDCPNZIZFQZMNZB
+      QZVSONZPNZIVLFBVEDJJAVSVERZWADRZLZVTVIWADWCVKWFVSVEMWDWEUCZSWFWBVJPWFVSVE
+      OWGSSWDWETUDGUAVPVMVHVRLVRVPVLVRVHVPVIEDDVKVQCEUEVPVJCPCEUFSVPDULUDUGVPVR
+      VHVPVRVHVPVRLZVFVGWHVPVFWHVNVOVPVNVRVNVOUCUHZVPVOVRVNVOTUHUICEUJUKWHVOVGC
+      EUMNUNHDUMNUOUPNIZWHVRVOVGLWJLZVPVRTWHVNVRWKUQWICDEURUKUSVDUIUTVAVBVC $.
+  $}
+
+  ${
+    $d m p $.
+    univfun.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd `
+      p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The universal function is a function.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    univfun $p |- Fun U $=
+      ( wfun cv cn0 wcel wa cnc2nd cfv cnc1st clamfn wbr copab wmo wal wi mpbir
+      syl nc1stcl lamfnfun funmo moanimv simpl anim1i moimi ax-mp ax-gen funeqi
+      funopab ) AECFZGHZBFZGHZIZULJKZUNULLKZMKZNZIZCBOZEZVCVABPZCQVDCUMUTIZBPZV
+      DVFUMUTBPZRUMUSEZVGUMURGHVHULUAURUBTBUQUSUCTUMUTBUDSVAVEBUPUMUTUMUOUEUFUG
+      UHUIVACBUKSAVBDUJS $.
+  $}
+
+  ${
+    $d m p x E $.
+    $d m p x N $.
+    $d x U $.
+    univfv.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd `
+      p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The value of the universal function at the pair of a term ` E `
+       and an input ` N ` is the value of ` E ` at ` N ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    univfv $p |- ( ( E e. NN0 /\ N e. NN0 ) -> ( U ` ( E NCPair N ) ) = ( (
+        LamFn ` E ) ` N ) ) $=
+      ( vx cn0 wcel wa cncpair co cv wbr cio clamfn cfv univbr iotabidv df-fv
+      3eqtr4g ) CHIDHIJZCDKLZGMZANZGODUDCPQZNZGOUCAQDUFQUBUEUGGABCUDDEFRSGUCATG
+      DUFTUA $.
+  $}
+
+  ${
+    $d a b c i j k m p r u v x y z $.
+    univpartrec.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ (
+      NC2nd ` p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The universal function is partial recursive:  it runs the
+       complete development ~ df-lcd on the term ` ( ( NC1st `` p ) LApp ( LNum
+       `` ( NC2nd `` p ) ) ) ` until a Church numeral appears, as in ~ lamfnrun
+       , by ~ lamrunlem and ~ primrecrun .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    univpartrec $p |- U e. PartRec $=
+      ( vr vb vc vi cv cn0 wcel wa cfv clnum cmpt cc0 syl jca wtru cprimrec cvv
+      vk vu vv va vz vj vx clcdev cmpo cnc1st cnc2nd clapp csn cxp cseq cncpair
+      vy co wceq c1 cif cfzo crab cun clt cinf wne wral w3a wrex copab cpartrec
+      cr clamfn wbr clbeta crtcl simpl nc1stcl lamfnbr nc2ndcl biantrurd bitr4d
+      wb simpr eqid id fveq2d oveq12d a1i fvmptd3 breq1d lnumcl lappcl2 eqeltrd
+      ovex lnumisn lnumdec lamrunlem bitr3d bitrd pm5.32i primreclcd primrecisn
+      opabbii primrecmptid primrecmpt1st primrecmpt2nd primreclnum primrecmptco
+      eqtri primrecmptlapp primrecdec primrecrun mptru eqeltri ) ACIZJKZBIZJKZL
+      ZUBIZUCUDUAUAUCIUIMUJJXREJEIZUKMZYDULMZNMZUMUSZOZMZUNUOPUPZMZUEJUEIZFJFIZ
+      YNUQUSGJGIZUKMHIUQUSUFJUFIZULMNMYPUKMUTPVAVBOMPUTHPYOULMZVCUSVDYQUNVEVNVF
+      VGOMOZMNMYMUTPVAVBOZMPUTUGIYKMYSMPVHUGPYCVCUSVIXTYLYRMUTVJUBJVKZLZCBVLZVM
+      AYBXRULMZXTXRUKMZVOMVPZLZCBVLUUBDUUFUUACBYBUUEYTYBUUEUUDUUCNMZUMUSZXTNMZV
+      QVRMZVPZYTYBUUEUUCJKZYALZUUKLZUUKYBUUDJKZUUEUUNWEYBXSUUOXSYAVSZXRVTQZUUDX
+      TUUCWAQYBUUMUUKYBUULYAYBXSUULUUPXRWBQZXSYAWFZRWCWDYBYJUUIUUJVPZUUKYTYBYJU
+      UHUUIUUJYBEXRYHUUHJYIUAYIWGYDXRUTZYEUUDYGUUGUMUVAYDXRUKUVAWHZWIUVAYFUUCNU
+      VAYDXRULUVBWIWIWJUUPUUHUAKYBUUDUUGUMWQWKWLZWMYBYJJKZYALUUTYTWEYBUVDYAYBYJ
+      UUHJUVCYBUUOUUGJKZLUUHJKYBUUOUVEUUQYBUULUVEUURUUCWNQRUUDUUGWOQWPUUSRUHURU
+      DUCYJUGUBYSXTYRURUFHUHIUEFGWRUFHURIFGWSWTQXAXBXCXFXLUUBVMKZSUITKZYSTKZLZY
+      ITKZYRTKZLZLUVFSUVIUVLSUVGUVHUVGSXDWKUVHSUFHUEFGXEWKRSUVJUVKSEJYEOTKZEJYG
+      OTKZLUVJSUVMUVNSEJYDOTKZUVMUVOSEXGWKZEYDXHQSEJYFOTKZNTKZLUVNSUVQUVRSUVOUV
+      QUVPEYDXIQUVRSXJWKREYFNXKQREYEYGXMQUVKSUFHFGXNWKRRUDUCUIUGUBBCYSYIYRXOQXP
+      XQ $.
+  $}
+
+  ${
+    $d m n p w x y $.
+    $d n w x y E $.
+    $d w x y U $.
+    $d m p E $.
+    univco.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd `
+      p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The function defined by the term ` E ` is the universal function
+       composed with the pairing of ` E ` with the input.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    univco $p |- ( E e. NN0 -> ( LamFn ` E ) = ( U o. ( n e. NN0 |-> ( E
+        NCPair n ) ) ) ) $=
+      ( vx vy cn0 wcel cfv cv cncpair co wrel wa clnum wbr a1i wb vw cmpt clapp
+      clamfn ccom clbeta crtcl copab relopab lamfnval releqd mpbiri relco simpr
+      id adantr lamfnbr syl mpbid simplld ex cdm vex breldm dmcoss eqid dmmptss
+      wi sstri sseli cvv wceq oveq2 stkbrmpt ncpaircl stkbrcot univbr pm5.21ndd
+      ovex bitr2d eqbrrdv ) DIJZGHDUDKZACIDCLZMNZUBZUEZWBWCOWDIJBLZIJPDWDQKUCNW
+      HQKUFUGKZRPZCBUHZOWJCBUIWBWCWKDBCUJUKULWGOWBAWFUMSWBGLZIJZWLHLZWCRZWLWNWG
+      RZWBWOWMWBWOPZWMWNIJZDWLQKUCNWNQKWIRZWQWOWMWRPWSPZWBWOUNWQWBWOWTTWBWBWOWB
+      UOUPDWNWLUQURUSUTVAWPWMVHWBWPWLWGVBZJWMWLWNWGGVCHVCZVDXAIWLXAWFVBIAWFVECI
+      WEWFWFVFVGVIVJURSWBWMWOWPTWBWMPZWPDWLMNZWNARWOXCUAAWFIVKXDIWLWNXCWMWLUALZ
+      WFRXEXDVLTWBWMUNZWEXDWLXECWDWLDMVMDWDMVSDWLMVSVNURDWLVOXFWNVKJXCXBSVPABDW
+      NWLEFVQVTVAVRWA $.
+  $}
+
+  ${
+    $d e f m n p $.
+    $d e f U $.
+    univenum.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd
+      ` p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  Every partial recursive function is the universal function
+       composed with the pairing of a fixed index with the input.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    univenum $p |- A. f e. PartRec E. e e. NN0 f = ( U o. ( n e. NN0 |-> (
+        e NCPair n ) ) ) $=
+      ( cv cn0 cncpair co cmpt ccom wceq wrex cpartrec wcel clamfn cfv clamdef
+      lamdefeq eleq2i ellamdef biimpi sylbir univco eqeq2d biimpd reximia rgen
+      syl ) CHZAEIBHZEHJKLMZNZBIOZCPULPQZULUMRSZNZBIOZUPUQULTQZUTTPULUAUBVAUTBU
+      LUCUDUEUSUOBIUMIQZUSUOVBURUNULADEUMFGUFUGUHUIUKUJ $.
+  $}
+
+  ${
+    $d e f m n p u $.
+    $( The enumeration theorem:  there is a universal partial recursive
+       function, that is one partial recursive function ` u ` that computes
+       every partial recursive function ` f ` when it is given an index ` e `
+       of ` f ` paired with the input.  Here ` u ` runs the lambda term ` e ` ,
+       by ~ univpartrec and ~ univenum .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    partrecuniv $p |- E. u e. PartRec A. f e. PartRec E. e e. NN0 f = ( u
+        o. ( n e. NN0 |-> ( e NCPair n ) ) ) $=
+      ( vp vm cv cn0 wcel cnc2nd cfv cnc1st clamfn cpartrec ccom wceq wrex wral
+      wa wbr copab cncpair cmpt eqid univpartrec univenum coeq1 rexbidv ralbidv
+      co eqeq2d rspcev mp2an ) EGZHIFGZHISUNJKUOUNLKMKTSEFUAZNICGZUPDHBGDGUBUJU
+      CZOZPZBHQZCNRZUQAGZUROZPZBHQZCNRZANQUPFEUPUDZUEUPBCFDEVHUFVGVBAUPNVCUPPZV
+      FVACNVIVEUTBHVIVDUSUQVCUPURUGUKUHUIULUM $.
+  $}
+
+  ${
+    $d d e f m n p $.
+    $( There is a universal Turing machine:  a single machine ` d ` that,
+       given the code ` e ` of a program together with its input, computes
+       every partial recursive function, hence every Turing computable and
+       every lambda definable function, see ~ univtmtmcomp and ~ univtmlamdef .
+       The machine computes the universal function of ~ partrecuniv , which is
+       Turing computable by ~ tmcompeq .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmuniv $p |- E. d e. TM A. f e. PartRec E. e e. NN0 f = ( ( TMFn ` d )
+        o. ( n e. NN0 |-> ( e NCPair n ) ) ) $=
+      ( vp vm cv cn0 wcel wa cnc2nd cfv cnc1st wceq ctm wrex ccom cpartrec wral
+      ctmcomp clamfn wbr copab cncpair co cmpt eqid univpartrec tmcompeq eleq2i
+      ctmfn mpbir eltmcomp mpbi coeq1 eqeq2d rexbidv ralbidv mpbii reximi ax-mp
+      univenum ) EGZHIFGZHIJVCKLVDVCMLUALUBJEFUCZDGUKLZNZDOPZBGZVFCHAGCGUDUEUFZ
+      QZNZAHPZBRSZDOPVETIZVHVOVERIVEFEVEUGZUHTRVEUIUJULVEDUMUNVGVNDOVGVIVEVJQZN
+      ZAHPZBRSVNVEABFCEVPVBVGVSVMBRVGVRVLAHVGVQVKVIVEVFVJUOUPUQURUSUTVA $.
+  $}
+
+  ${
+    $d d e f n $.
+    $( There is a universal Turing machine for the Turing computable
+       functions:  one machine computes every Turing computable function from
+       its index and the input.  By ~ tmuniv and ~ tmcompeq .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    univtmtmcomp $p |- E. d e. TM A. f e. TMComp E. e e. NN0 f = ( ( TMFn `
+        d ) o. ( n e. NN0 |-> ( e NCPair n ) ) ) $=
+      ( cv ctmfn cfv cn0 cncpair co cmpt ccom wceq wrex ctmcomp wral ctm tmuniv
+      cpartrec tmcompeq raleqi rexbii mpbir ) BEDEFGCHAECEIJKLMAHNZBOPZDQNUDBSP
+      ZDQNABCDRUEUFDQUDBOSTUAUBUC $.
+  $}
+
+  ${
+    $d d e f n $.
+    $( There is a universal Turing machine for the lambda definable
+       functions:  one machine computes every lambda definable function from
+       its index and the input.  By ~ tmuniv and ~ lamdefeq .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    univtmlamdef $p |- E. d e. TM A. f e. LamDef E. e e. NN0 f = ( ( TMFn `
+        d ) o. ( n e. NN0 |-> ( e NCPair n ) ) ) $=
+      ( cv ctmfn cfv cn0 cncpair co cmpt ccom wceq wrex clamdef wral ctm tmuniv
+      cpartrec lamdefeq raleqi rexbii mpbir ) BEDEFGCHAECEIJKLMAHNZBOPZDQNUDBSP
+      ZDQNABCDRUEUFDQUDBOSTUAUBUC $.
+  $}
+
+  ${
+    $d m p y E $.
+    $d m p y N $.
+    $d y U $.
+    univdm.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd `
+      p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The universal function is defined at the pair of a term ` E ` and
+       an input ` N ` exactly when ` E ` is defined at ` N ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    univdm $p |- ( ( E e. NN0 /\ N e. NN0 ) -> ( ( E NCPair N ) e. dom U
+        <-> N e. dom ( LamFn ` E ) ) ) $=
+      ( vy cn0 wcel wa cncpair co cv wbr wex clamfn cdm wb eldmg syl cfv univbr
+      exbidv ncpaircl simpr 3bitr4d ) CHIZDHIZJZCDKLZGMZANZGOZDUKCPUAZNZGOZUJAQ
+      IZDUNQIZUIULUOGABCUKDEFUBUCUIUJHIUQUMRCDUDGUJAHSTUIUHURUPRUGUHUEGDUNHSTUF
+      $.
+  $}
+
+  ${
+    $d e g n q $.
+    $d e g n U $.
+    $d e m p $.
+    univhalt.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd
+      ` p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The halting problem for the universal function is undecidable:
+       no total partial recursive function decides whether ` U ` is defined at
+       ` n ` .  Otherwise the minimization of the zero test of the diagonal
+       would be defined at ` x ` exactly when ` U ` is not defined at ` ( x
+       NCPair x ) ` , and a lambda term for it gives a contradiction, as in ~
+       halting .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    univhalt $p |- -. E. g e. PartRec ( g : NN0 --> NN0 /\ A. n e. NN0 ( (
+        g ` n ) = 0 <-> n e. dom U ) ) $=
+      ( vq ve cn0 cv cfv cc0 wceq wcel wb wa cpartrec wn jca syl wf cdm wral wi
+      cnc1st cncpair co cmpt ccom cif cprmin clamfn wrex clamdef simpl cprimrec
+      c1 primrecmptid primrecmptpair mp2an primrecsspartrec sseli a1i partrecco
+      ax-mp simprl primrecf partrecsgbarco partrecmin1 lamdefeq eleq2i ellamdef
+      fco sylibr sylib pm5.19 dmeq eleq2d adantl wne simpr prlemhalt2 fvco3 cvv
+      eqid oveq12d ovex fvmptd3 fveq2d eqtrd neeq1d bitrd df-ne simprr ncpaircl
+      id adantr fveq2 eqeq1d eleq1 bibi12d rspcv univdm notbid bitrid bitr3d ex
+      mpd mtoi ralrimiva ralnex pm2.65i imnan mpbir nrex ) IIBJZUAZDJZXPKZLMZXR
+      AUBZNZOZDIUCZPZBQXPQNZYERUDYFYEPZRYGDIXRUEKXPGIGJZYHUFUGZUHZUIZKLMUQLUJUH
+      ZUKKZHJZULKZMZHIUMZYGYMUNNZYQYGYMQNZYRYGYLQNZYSYGYKQNZIIYKUAZPYTYGUUAUUBY
+      GYFYJQNZPUUAYGYFUUCYFYEUOUUCYGYJUPNZUUCGIYHUHUPNZUUEUUDGURZUUFGYHYHUSUTZU
+      PQYJVAVBVEVCSXPYJVDTYGXQIIYJUAZPUUBYGXQUUHYFXQYDVFUUHYGUUDUUHUUGYJVGVEZVC
+      SIIIXPYJVMTSDYKVHTYLVITUNQYMVJVKVNHYMVLVOYGYPRZHIUCYQRYGUUJHIYGYNINZPZYPY
+      NYOUBZNZUUNRZOZUUNVPUULYPUUPUULYPPYNYMUBZNZUUNUUOYPUURUUNOUULYPUUQUUMYNYM
+      YOVQVRVSUULUURUUOOYPUULUURYNYNUFUGZXPKZLVTZUUOUULUURYNYKKZLVTZUVAUULUUKUU
+      RUVCOYGUUKWAZHDYKWBTUULUVBUUTLUULUVBYNYJKZXPKZUUTUULUUHUUKPUVBUVFMUULUUHU
+      UKUUHUULUUIVCUVDSIIYNXPYJWCTUULUVEUUSXPUULGYNYIUUSIYJWDYJWEYHYNMZYHYNYHYN
+      UFUVGWPZUVHWFUVDUUSWDNUULYNYNUFWGVCWHWIWJWKWLUVAUUTLMZRUULUUOUUTLWMUULUVI
+      UUNUULUVIUUSYANZUUNUULYDUVIUVJOZYGYDUUKYFXQYDWNWQUULUUSINZYDUVKUDUULUUKUU
+      KPZUVLUULUUKUUKUVDUVDSZYNYNWOTYCUVKDUUSIXRUUSMZXTUVIYBUVJUVOXSUUTLXRUUSXP
+      WRWSXRUUSYAWTXAXBTXHUULUVMUVJUUNOUVNACYNYNEFXCTWLXDXEWLWQXFXGXIXJYPHIXKVO
+      XLYFYEXMXNXO $.
+  $}
+
+  ${
+    $d c i j $.
+    $d k u $.
+    $( There is a lambda term that computes the Cantor pairing on Church
+       numerals, by ~ lncpairred .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    univpaircode $p |- E. c e. NN0 A. i e. NN0 A. j e. NN0 ( ( c LApp (
+        LNum ` i ) ) LApp ( LNum ` j ) ) ( t* ` LBeta ) ( LNum ` ( i NCPair j )
+        ) $=
+      ( vk vu clvar cfv clapp co cc0 clabs clnum cn0 cv wral wtru wceq a1i jca
+      wa c3 c1 c2 wcel cncpair clbeta crtcl wbr wrex cle clsub wi lclncpair syl
+      eqid simpld mptru simpl simpr lncpairred rgen2 oveq1 oveq1d breq1d rspcev
+      2ralbidv mp2an ) UAFGUBFGZHIUCFGZVHHIJFGZHIZHIKGKGKGKGZVJVJVJVIHIVHHIKGKG
+      KGVHVKHIKGKGKGVHHIZHIVLVJHIVMHIHIKGKGHIKGZHIVJJLGZHIVOHIKGHIVOHIKGZVLVHHI
+      VJHIHIHIVJHIKGKGZMUDZVQANZLGZHIZBNZLGZHIZVSWBUEILGZUFUGGZUHZBMOAMOZCNZVTH
+      IZWCHIZWEWFUHZBMOAMOZCMUIVRPVRJDNZUJUHWNENVQUKGIVQQULEMODMOZPVNVNQZVPVPQZ
+      TZVQVQQZTZVRWOTPWRWSPWPWQWPPVNUOZRWQPVPUOZRSWSPVQUOZRSEVQDVNVPUMUNUPUQWGA
+      BMMVSMUDZWBMUDZTZWTXFTWGXFWTXFXFWRWSXFWPWQWPXFXARWQXFXBRSWSXFXCRSXFXDXEXD
+      XEURXDXEUSSSVSWBVQVNVPUTUNVAWMWHCVQMWIVQQZWLWGABMMXGWKWDWEWFXGWJWAWCHWIVQ
+      VTHVBVCVDVFVEVG $.
+  $}
+
+  ${
+    $d c i j $.
+    $d i j A $.
+    $d i j E $.
+    $d i j N $.
+    $( Lemma for ~ univsmn :  if ` c ` computes the pairing on Church
+       numerals, the term that applies ` E ` to the pair of the numeral of ` A
+       ` and its argument, applied to the numeral of ` N ` , reduces to ` E `
+       applied to the numeral of ` ( A NCPair N ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    univsmnred $p |- ( ( ( c e. NN0 /\ A. i e. NN0 A. j e. NN0 ( ( c LApp (
+        LNum ` i ) ) LApp ( LNum ` j ) ) ( t* ` LBeta ) ( LNum ` ( i NCPair j )
+        ) ) /\ ( E e. NN0 /\ A e. NN0 /\ N e. NN0 ) ) -> ( ( LAbs ` ( ( ( LLift
+        ` E ) ` 0 ) LApp ( ( ( LLift ` ( c LApp ( LNum ` A ) ) ) ` 0 ) LApp (
+        LVar ` 0 ) ) ) ) LApp ( LNum ` N ) ) ( t* ` LBeta ) ( E LApp ( LNum ` (
+        A NCPair N ) ) ) ) $=
+      ( cn0 wcel clnum cfv clapp co cncpair wbr wa cc0 clsub jca syl wceq crtcl
+      cv clbeta wral w3a cllift clvar clabs simpr1 lliftcl simpll simpr2 lnumcl
+      0nn0 a1i lappcl2 lvarcl simpr3 lbetasbeta lsubapp 3jca lsublift lsubvareq
+      oveq12d eqtrd breqtrd simplr wi fveq2 oveq2d oveq1d fveq2d breq12d rspc2v
+      oveq1 oveq2 mpd lbetasapp2 lbetastr ) FUBZGHZVTBUBZIJZKLZCUBZIJZKLZWBWEML
+      ZIJZUCUAJZNZCGUDBGUDZOZDGHZAGHZEGHZUEZOZPDUFJJZPVTAIJZKLZUFJJZPUGJZKLZKLZ
+      UHJEIJZKLZDXAXFKLZKLZWJNZXIDAEMLZIJZKLZWJNZOXGXMWJNWRXJXNWRXGPXFXEQJLZXIW
+      JWRXEGHZXFGHZOXGXOWJNWRXPXQWRWSGHZXDGHZOZXPWRXRXSWRWNPGHZOXRWRWNYAWMWNWOW
+      PUIZYAWRUNUOZRPDUJSWRXBGHZXCGHZOZXSWRYDYEWRXAGHZYAOYDWRYGYAWRWAWTGHZOYGWR
+      WAYHWAWLWQUKWRWOYHWMWNWOWPULZAUMSRVTWTUPSZYCRPXAUJSWRYAYEYCPUQSRZXBXCUPSR
+      ZWSXDUPSWRWPXQWMWNWOWPURZEUMSZRXEXFUSSWRXOPXFWSQJLZPXFXDQJLZKLZXIWRXTYAXQ
+      OZOXOYQTWRXTYRYLWRYAXQYCYNRZRWSXDXFPUTSWRYODYPXHKWRWNYAXQUEYODTWRWNYAXQYB
+      YCYNVADXFPVBSWRYPPXFXBQJLZPXFXCQJLZKLZXHWRYFYROYPUUBTWRYFYRYKYSRXBXCXFPUT
+      SWRYTXAUUAXFKWRYGYAXQUEYTXATWRYGYAXQYJYCYNVAXAXFPVBSWRYRUUAXFTYSXFPVCSVDV
+      EVDVEVFWRXHXLWJNZWNOXNWRUUCWNWRWLUUCWAWLWQVGWRWOWPOWLUUCVHWRWOWPYIYMRWKUU
+      CXAWFKLZAWEMLZIJZWJNBCAEGGWBATZWGUUDWIUUFWJUUGWDXAWFKUUGWCWTVTKWBAIVIVJVK
+      UUGWHUUEIWBAWEMVOVLVMWEETZUUDXHUUFXLWJUUHWFXFXAKWEEIVIVJUUHUUEXKIWEEAMVPV
+      LVMVNSVQYBRXHXLDVRSRXGXIXMVSS $.
+  $}
+
+  ${
+    $d c i j $.
+    $d i j A $.
+    $d i j E $.
+    $d i j N $.
+    $d m p c $.
+    $d m p i j $.
+    $d m p A $.
+    $d m p E $.
+    $d m p N $.
+    $d m p M $.
+    univsmnbr.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd
+      ` p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  Lemma for ~ univsmn :  the term that fixes the first component of
+       the input of ` E ` to ` A ` has the same values at ` N ` as ` E ` has at
+       ` ( A NCPair N ) ` .  By ~ univsmnred , ~ lbetasnf and ~ lnumnf .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    univsmnbr $p |- ( ( ( c e. NN0 /\ A. i e. NN0 A. j e. NN0 ( ( c LApp (
+        LNum ` i ) ) LApp ( LNum ` j ) ) ( t* ` LBeta ) ( LNum ` ( i NCPair j )
+        ) ) /\ ( E e. NN0 /\ A e. NN0 /\ N e. NN0 ) ) -> ( ( ( LAbs ` ( ( (
+        LLift ` E ) ` 0 ) LApp ( ( ( LLift ` ( c LApp ( LNum ` A ) ) ) ` 0 )
+        LApp ( LVar ` 0 ) ) ) ) NCPair N ) U M <-> ( E NCPair ( A NCPair N ) )
+        U M ) ) $=
+      ( cn0 wcel clnum cfv co wbr wa jca syl cv clapp cncpair clbeta crtcl wral
+      w3a cc0 cllift clvar clabs clamfn wb simpr1 0nn0 a1i simpll simpr2 lnumcl
+      lliftcl lappcl2 lvarcl labscl simpr3 univbr lamfnbr bitrd biantrurd anass
+      bitr4di bitr4d cdm wn univsmnred adantr simpr lnumnf lbetasnf lbetastr ex
+      impbida pm5.32d ncpaircl ) JUAZLMZWDCUAZNOUBPDUAZNOUBPWFWGUCPNOUDUEOZQDLU
+      FCLUFZRZFLMZALMZHLMZUGZRZUHFUIOOZUHWDANOZUBPZUIOOZUHUJOZUBPZUBPZUKOZHUCPG
+      BQZAHUCPZGFULOQZFXEUCPGBQZWOXDXELMZGLMZRFXENOUBPZGNOZWHQZRZXFWOXDXIXLRZXM
+      WOXDXIXCHNOUBPZXKWHQZRZXNWOXDWMXIRXPRZXQWOXDHGXCULOQZXRWOXCLMZWMRXDXSUMWO
+      XTWMWOXBLMZXTWOWPLMZXALMZRYAWOYBYCWOWKUHLMZRYBWOWKYDWJWKWLWMUNZYDWOUOUPZS
+      UHFUTTWOWSLMZWTLMZRYCWOYGYHWOWRLMZYDRYGWOYIYDWOWEWQLMZRYIWOWEYJWEWIWNUQWO
+      WLYJWJWKWLWMURZAUSTSWDWQVATYFSUHWRUTTWOYDYHYFUHVBTSWSWTVATSWPXAVATXBVCTZW
+      JWKWLWMVDZSBEXCGHIKVETWOXTXSXRUMYLXCGHVFTVGWOXQWMXQRXRWOWMXQYMVHWMXIXPVIV
+      JVKWOXIXPXLWOXIXPXLUMWOXIRZXPXLYNXPRZXOXJWHQZXPRZXKUDVLMVMZRXLYOYQYRYOYPX
+      PYNYPXPWOYPXIACDFHJVNVOZVOYNXPVPSYOXIYRYNXIXPWOXIVPVOGVQTSXOXJXKVRTYNXLRZ
+      YPXLRXPYTYPXLYNYPXLYSVOYNXLVPSXOXJXKVSTWAVTWBVGWOXNXHXNRXMWOXHXNWOWLWMRXH
+      WOWLWMYKYMSAHWCTZVHXHXIXLVIVJVGWOWKXFXMUMYEFGXEVFTVKWOWKXHRXGXFUMWOWKXHYE
+      UUASBEFGXEIKVETVK $.
+  $}
+
+  ${
+    $d a c e i j m n p r s y $.
+    $d a c e n s y U $.
+    univsmn.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd `
+      p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The parameter theorem (s-m-n theorem) for the universal function:
+       a primitive recursive ` s ` computes from the index ` e ` and a
+       parameter ` a ` an index ` ( s `` ( e NCPair a ) ) ` whose value at ` n
+       ` is the value of ` e ` at ` ( a NCPair n ) ` , both defined or both
+       undefined.  The new index is the term that applies ` e ` to the pairing
+       term of ~ univpaircode at the numeral of ` a ` and the argument, see ~
+       univsmnbr .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    univsmn $p |- E. s e. PrimRec A. e e. NN0 A. a e. NN0 A. n e. NN0 A. y
+        ( ( ( s ` ( e NCPair a ) ) NCPair n ) U y <-> ( e NCPair ( a NCPair n )
+        ) U y ) $=
+      ( vr cfv clapp co cn0 cprimrec wcel wa cc0 cmpt syl vc vi vj clnum clbeta
+      cv cncpair crtcl wbr wral wrex wb univpaircode cnc1st cllift cnc2nd clvar
+      wal clabs primrecmptid primrecmpt1st 0nn0 primrecmptconst primrecmptllift
+      a1i jca primrecmpt2nd primreclnum primrecmptco primrecmptlapp primreclabs
+      simpl lvarcl w3a cvv eqid wceq fveq2d fveq1d oveq2d oveq1d oveq12d simpr1
+      id simpr2 ncpaircl fvex fvmptd3 nc1stpair nc2ndpair eqtrd univsmnbr bitrd
+      breq1d alrimiv ralrimivvva fveq1 bibi1d albidv ralbidv 2ralbidv rexlimiva
+      rspcev ax-mp ) UAUFZUBUFZUDKLMUCUFZUDKLMXFXGUGMUDKUEUHKUIUCNUJUBNUJZUANUK
+      CUFZHUFZUGMZFUFZKZEUFZUGMZAUFZBUIZXIXJXNUGMUGMXPBUIZULZAURZENUJZHNUJCNUJZ
+      FOUKZUBUCUAUMXHYCUANXENPZXHQZJNRJUFZUNKZUOKZKZRXEYFUPKZUDKZLMZUOKZKZRUQKZ
+      LMZLMZUSKZSZOPZXKYSKZXNUGMZXPBUIZXRULZAURZENUJZHNUJCNUJZQYCYEYTUUGYEJNYQS
+      OPZUSOPZQYTYEUUHUUIYEJNYISOPZJNYPSOPZQUUHYEUUJUUKYEJNYGSOPZJNRSOPZQUUJYEU
+      ULUUMYEJNYFSOPZUULUUNYEJUTVEZJYFVATYERNPZUUMUUPYEVBVEZJRVCTZVFJYGRVDTYEJN
+      YNSOPZJNYOSOPZQUUKYEUUSUUTYEJNYLSOPZUUMQUUSYEUVAUUMYEJNXESOPZJNYKSOPZQUVA
+      YEUVBUVCYEYDUVBYDXHVLJXEVCTYEJNYJSOPZUDOPZQUVCYEUVDUVEYEUUNUVDUUOJYFVGTUV
+      EYEVHVEVFJYJUDVITVFJXEYKVJTUURVFJYLRVDTYEYONPZUUTYEUUPUVFUUQRVMTJYOVCTVFJ
+      YNYOVJTVFJYIYPVJTUUIYEVKVEVFJYQUSVITYEUUECHENNNYEXINPZXJNPZXNNPZVNQZUUDAU
+      VJUUCRXIUOKZKZRXEXJUDKZLMZUOKZKZYOLMZLMZUSKZXNUGMZXPBUIXRUVJUUBUVTXPBUVJU
+      UAUVSXNUGUVJUUARXKUNKZUOKZKZRXEXKUPKZUDKZLMZUOKZKZYOLMZLMZUSKZUVSUVJJXKYR
+      UWKNYSVOYSVPYFXKVQZYQUWJUSUWLYIUWCYPUWILUWLRYHUWBUWLYGUWAUOUWLYFXKUNUWLWD
+      ZVRVRVSUWLYNUWHYOLUWLRYMUWGUWLYLUWFUOUWLYKUWEXELUWLYJUWDUDUWLYFXKUPUWMVRV
+      RVTVRVSWAWBVRUVJUVGUVHQZXKNPUVJUVGUVHYEUVGUVHUVIWCYEUVGUVHUVIWEVFZXIXJWFT
+      UWKVOPUVJUWJUSWGVEWHUVJUWJUVRUSUVJUWCUVLUWIUVQLUVJRUWBUVKUVJUWAXIUOUVJUWN
+      UWAXIVQUWOXIXJWITVRVSUVJUWHUVPYOLUVJRUWGUVOUVJUWFUVNUOUVJUWEUVMXELUVJUWDX
+      JUDUVJUWNUWDXJVQUWOXIXJWJTVRVTVRVSWAWBVRWKWAWNXJBUBUCDXIXPXNGUAIWLWMWOWPV
+      FYBUUGFYSOXLYSVQZYAUUFCHNNUWPXTUUEENUWPXSUUDAUWPXQUUCXRUWPXOUUBXPBUWPXMUU
+      AXNUGXKXLYSWQWAWNWRWSWTXAXCTXBXD $.
+  $}
+
+  ${
+    $d a e m n p s y $.
+    $d a e n s y U $.
+    univsmnfv.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd
+      ` p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function:  it maps ` p ` to the
+       value of the lambda term ` ( NC1st `` p ) ` at the input ` ( NC2nd `` p
+       ) ` .  The parameter theorem (s-m-n theorem) in terms of values:  for a
+       primitive recursive ` s ` , the universal function is defined at ` ( ( s
+       `` ( e NCPair a ) ) NCPair n ) ` exactly when it is defined at ` ( e
+       NCPair ( a NCPair n ) ) ` , and the values agree, by ~ univsmn .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    univsmnfv $p |- E. s e. PrimRec A. e e. NN0 A. a e. NN0 A. n e. NN0 ( (
+        ( ( s ` ( e NCPair a ) ) NCPair n ) e. dom U <-> ( e NCPair ( a NCPair
+        n ) ) e. dom U ) /\ ( U ` ( ( s ` ( e NCPair a ) ) NCPair n ) ) = ( U `
+        ( e NCPair ( a NCPair n ) ) ) ) $=
+      ( vy cv cncpair co cfv wbr wb cn0 wral cprimrec wrex ralimi wal wcel wceq
+      cdm wa univsmn wex exbi ovex eldm 3bitr4g cio iotabi df-fv 3eqtr4g reximi
+      jca ax-mp ) BJZGJZKLEJMZDJZKLZIJZANZUSUTVBKLZKLZVDANZOIUAZDPQZGPQZBPQZERS
+      VCAUDZUBZVGVMUBZOZVCAMZVGAMZUCZUEZDPQZGPQZBPQZERSIABCDEFGHUFVLWCERVKWBBPV
+      JWAGPVIVTDPVIVPVSVIVEIUGVHIUGVNVOVEVHIUHIVCAVAVBKUIUJIVGAUSVFKUIUJUKVIVEI
+      ULVHIULVQVRVEVHIUMIVCAUNIVGAUNUOUQTTTUPUR $.
+  $}
+
 
 $(
 ###############################################################################

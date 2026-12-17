@@ -3,6 +3,13 @@
 #   tools/port/merge.sh anchor module stop markup "commit message"
 # Rebuilds the module against mm/set.mm, runs every verifier and commits.
 MMCHECK="${MMCHECK:-/tmp/mmcheck}"
+# One merge at a time: several coordinators share mm/set.mm.
+LOCK=$MMCHECK/merge.lock
+until mkdir $LOCK 2>/dev/null; do
+  find $LOCK -maxdepth 0 -mmin +20 -exec rmdir {} \; 2>/dev/null
+  sleep 3
+done
+trap 'rmdir $LOCK 2>/dev/null' EXIT
 rm -f $MMCHECK/work/set.mm*
 python3 -I tools/port/build.py $1 $2 > $MMCHECK/work/blocks.txt 2>$MMCHECK/work/build.err || { tail -3 $MMCHECK/work/build.err; exit 1; }
 L=$(python3 -I -c "

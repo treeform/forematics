@@ -571077,6 +571077,462 @@ $(
 $)
 
 
+$(
+###############################################################################
+  COMPUTABILITY THEORY
+###############################################################################
+
+  This part works towards the equivalence of three models of computation:
+  partial recursive functions, the lambda calculus and Turing machines.  A
+  computable function is here a partial function on the nonnegative integers,
+  that is a member of ` ( NN0 ^pm NN0 ) ` .  The classes ` PartRec ` ,
+  ` LamDef ` and ` TMComp ` collect the functions computed in each model.
+  Syntax (lambda terms) is coded by nonnegative integers with the pairing
+  function ` NCPair ` , so that every nonnegative integer is a term and
+  recursion over terms is recursion over smaller numbers.  The recursive
+  functions follow Lean's Mathlib (Mathlib.Computability), the lambda
+  calculus follows the de Bruijn presentation of Nipkow.
+
+  AI generated:  the definitions, statements, proofs and descriptions in this
+  part were written by Claude AI models, not by a human.  Every proof was
+  machine checked by Forematics, metamath.exe and mmverify.py.
+$)
+
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Recursive functions
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Cantor pairing
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c NCPair $.
+  $c NC1st $.
+  $c NC2nd $.
+
+  $( Extend class notation with the Cantor pairing function. $)
+  cncpair $a class NCPair $.
+
+  $( Extend class notation with the first component of an unpaired number. $)
+  cnc1st $a class NC1st $.
+
+  $( Extend class notation with the second component of an unpaired
+     number. $)
+  cnc2nd $a class NC2nd $.
+
+  ${
+    $d x y $.
+    $( Define the Cantor pairing function on the nonnegative integers.  The
+       pair of ` x ` and ` y ` is the triangular number of ` ( x + y ) ` plus
+       ` y ` .  Unlike ` NPair ` it is one-to-one and onto, so every
+       nonnegative integer codes exactly one pair.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2 AI
+       model, not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-ncpair $a |- NCPair = ( x e. NN0 , y e. NN0
+                             |-> ( ( ( ( x + y ) + 1 ) _C 2 ) + y ) ) $.
+  $}
+
+  $( Define the first component of the pair coded by a nonnegative integer,
+     see ~ df-ncpair .  AI generated:  this definition and its description
+     were written by the Claude Fable 5.2 AI model, not by a human.
+     (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+  df-nc1st $a |- NC1st = ( 1st o. `' NCPair ) $.
+
+  $( Define the second component of the pair coded by a nonnegative integer,
+     see ~ df-ncpair .  AI generated:  this definition and its description
+     were written by the Claude Fable 5.2 AI model, not by a human.
+     (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+  df-nc2nd $a |- NC2nd = ( 2nd o. `' NCPair ) $.
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Primitive and partial recursive functions
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c prPair $.
+  $c prRec $.
+  $c prMin $.
+  $c PrimRec $.
+  $c PartRec $.
+
+  $( Extend class notation with the pairing of two partial functions. $)
+  cprpair $a class prPair $.
+
+  $( Extend class notation with primitive recursion on partial functions. $)
+  cprrec $a class prRec $.
+
+  $( Extend class notation with unbounded minimization of a partial
+     function. $)
+  cprmin $a class prMin $.
+
+  $( Extend class notation with the class of primitive recursive
+     functions. $)
+  cprimrec $a class PrimRec $.
+
+  $( Extend class notation with the class of partial recursive functions. $)
+  cpartrec $a class PartRec $.
+
+  ${
+    $d f g n $.
+    $( Define the pairing of two partial functions on the nonnegative
+       integers.  The value at ` n ` is the Cantor pair of the two values,
+       and it is defined where both functions are.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2 AI
+       model, not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-prpair $a |- prPair = ( f e. _V , g e. _V |-> ( n e. ( dom f i^i dom g )
+        |-> ( ( f ` n ) NCPair ( g ` n ) ) ) ) $.
+  $}
+
+  ${
+    $d f g i k m n y $.
+    $( Define primitive recursion on partial functions.  With ` n ` the
+       Cantor pair of ` a ` and ` k ` , the value ` h ( a , k ) ` is given by
+       ` h ( a , 0 ) = f ( a ) ` and
+       ` h ( a , j + 1 ) = g ( a , j , h ( a , j ) ) ` , where the arguments
+       of ` g ` are paired to the right.  The empty set stands for an
+       undefined value inside the sequence, and the result is kept only when
+       it is a nonnegative integer.  This is the constructor prec of
+       Nat.Partrec in Lean's Mathlib.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-prrec $a |- prRec = ( f e. _V , g e. _V |-> { <. n , m >. |
+        ( ( n e. NN0 /\ m e. NN0 ) /\ m = ( seq 0 ( ( i e. _V , y e. _V |->
+              ( g ` ( ( NC1st ` n ) NCPair ( ( y - 1 ) NCPair i ) ) ) ) ,
+            ( k e. NN0 |-> if ( k = 0 , ( f ` ( NC1st ` n ) ) , k ) ) )
+          ` ( NC2nd ` n ) ) ) } ) $.
+  $}
+
+  ${
+    $d f m n x $.
+    $( Define unbounded minimization of a partial function.  The value at
+       ` x ` is the least ` n ` such that ` f ` is zero at the pair of ` x `
+       and ` n ` and is defined and nonzero at the pairs with smaller second
+       component.  This is the constructor rfind of Nat.Partrec in Lean's
+       Mathlib.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-prmin $a |- prMin = ( f e. _V |-> { <. x , n >. |
+        ( ( x e. NN0 /\ n e. NN0 ) /\ ( ( f ` ( x NCPair n ) ) = 0
+          /\ A. m e. ( 0 ..^ n ) ( f ` ( x NCPair m ) ) e. NN ) ) } ) $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( Define the class of primitive recursive functions.  It is the smallest
+       class that contains the zero function, the successor function and the
+       two unpairing functions and is closed under composition, pairing and
+       primitive recursion.  Its members are functions from ` NN0 ` to
+       ` NN0 ` ; functions of several arguments are handled by pairing.  This
+       is Nat.Primrec in Lean's Mathlib.  AI generated:  this definition and
+       its description were written by the Claude Fable 5.2 AI model, not by
+       a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-primrec $a |- PrimRec = |^| { s | (
+        ( ( NN0 X. { 0 } ) e. s /\ ( n e. NN0 |-> ( n + 1 ) ) e. s )
+        /\ ( NC1st e. s /\ NC2nd e. s )
+        /\ A. f e. s A. g e. s ( ( f o. g ) e. s /\ ( f prPair g ) e. s
+          /\ ( f prRec g ) e. s ) ) } $.
+
+    $( Define the class of partial recursive functions.  It is the smallest
+       class that contains the zero function, the successor function and the
+       two unpairing functions and is closed under composition, pairing,
+       primitive recursion and unbounded minimization.  Its members are
+       partial functions on ` NN0 ` .  This is Nat.Partrec in Lean's Mathlib.
+       AI generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable 5.2
+       AI, 16-Dec-2026.) $)
+    df-partrec $a |- PartRec = |^| { s | (
+        ( ( NN0 X. { 0 } ) e. s /\ ( n e. NN0 |-> ( n + 1 ) ) e. s )
+        /\ ( NC1st e. s /\ NC2nd e. s )
+        /\ A. f e. s ( ( prMin ` f ) e. s /\ A. g e. s ( ( f o. g ) e. s
+          /\ ( f prPair g ) e. s /\ ( f prRec g ) e. s ) ) ) } $.
+  $}
+
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Lambda calculus
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  Untyped lambda terms with de Bruijn indices.  A term is a nonnegative
+  integer:  ` ( 3 x. n ) ` is the variable with index ` n ` , three times a
+  Cantor pair plus one is an application, and ` ( ( 3 x. a ) + 2 ) ` is the
+  abstraction of ` a ` .  Every nonnegative integer is exactly one of these.
+$)
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Lambda terms
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c LVar $.
+  $c LApp $.
+  $c LAbs $.
+
+  $( Extend class notation with the variable constructor of lambda terms. $)
+  clvar $a class LVar $.
+
+  $( Extend class notation with the application of lambda terms. $)
+  clapp $a class LApp $.
+
+  $( Extend class notation with the abstraction of lambda terms. $)
+  clabs $a class LAbs $.
+
+  ${
+    $( Define the lambda term that is the variable with de Bruijn index
+       ` n ` .  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-lvar $a |- LVar = ( n e. NN0 |-> ( 3 x. n ) ) $.
+  $}
+
+  ${
+    $d x y $.
+    $( Define the application of one lambda term to another.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-lapp $a |- LApp = ( x e. NN0 , y e. NN0
+                           |-> ( ( 3 x. ( x NCPair y ) ) + 1 ) ) $.
+  $}
+
+  ${
+    $( Define the abstraction of a lambda term.  It binds the variable with
+       index zero.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-labs $a |- LAbs = ( x e. NN0 |-> ( ( 3 x. x ) + 2 ) ) $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Lifting and substitution
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c LLift $.
+  $c LSub $.
+
+  $( Extend class notation with the lifting of lambda terms. $)
+  cllift $a class LLift $.
+
+  $( Extend class notation with the substitution of lambda terms. $)
+  clsub $a class LSub $.
+
+  ${
+    $d c h q t $.
+    $( Define the lifting of lambda terms.  ` ( ( LLift `` T ) `` C ) ` adds
+       one to every variable of ` T ` whose index, counted from outside the
+       term, is at least ` C ` .  It is defined by recursion over smaller
+       numbers:  in the recursion step ` t ` is the term, recovered as the
+       size of the domain of the values so far, and ` q ` is its integer
+       third.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-llift $a |- LLift = wrecs ( < , NN0 , ( h e. _V |->
+        [_ ( # ` dom h ) / t ]_ [_ ( |_ ` ( t / 3 ) ) / q ]_ ( c e. NN0 |->
+          if ( ( t mod 3 ) = 0 , ( LVar ` if ( q < c , q , ( q + 1 ) ) ) ,
+            if ( ( t mod 3 ) = 1 , ( ( ( h ` ( NC1st ` q ) ) ` c )
+                LApp ( ( h ` ( NC2nd ` q ) ) ` c ) ) ,
+              ( LAbs ` ( ( h ` q ) ` ( c + 1 ) ) ) ) ) ) ) ) $.
+  $}
+
+  ${
+    $d h k q t u $.
+    $( Define the substitution of lambda terms.  ` ( K ( LSub `` T ) U ) `
+       replaces the variable with index ` K ` in ` T ` by ` U ` and lowers
+       the variables above it by one, as needed for beta reduction.  It is
+       defined by recursion over smaller numbers like ~ df-llift .  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable 5.2
+       AI, 16-Dec-2026.) $)
+    df-lsub $a |- LSub = wrecs ( < , NN0 , ( h e. _V |->
+        [_ ( # ` dom h ) / t ]_ [_ ( |_ ` ( t / 3 ) ) / q ]_
+        ( k e. NN0 , u e. NN0 |-> if ( ( t mod 3 ) = 0 ,
+            if ( q < k , t , if ( q = k , u , ( LVar ` ( q - 1 ) ) ) ) ,
+            if ( ( t mod 3 ) = 1 , ( ( k ( h ` ( NC1st ` q ) ) u )
+                LApp ( k ( h ` ( NC2nd ` q ) ) u ) ) ,
+              ( LAbs ` ( ( k + 1 ) ( h ` q ) ( ( LLift ` u ) ` 0 ) ) ) ) ) )
+        ) ) $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Beta reduction
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c LBeta $.
+
+  $( Extend class notation with one step beta reduction. $)
+  clbeta $a class LBeta $.
+
+  ${
+    $d r x y z $.
+    $( Define one step beta reduction of lambda terms.  It is the smallest
+       relation that relates an applied abstraction to the substituted body
+       and is closed under abstraction and under application on either
+       side.  Reduction in several steps is ` ( t* `` LBeta ) ` .  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable 5.2
+       AI, 16-Dec-2026.) $)
+    df-lbeta $a |- LBeta = |^| { r | A. x e. NN0 A. y e. NN0 (
+        ( ( LAbs ` x ) LApp y ) r ( 0 ( LSub ` x ) y )
+        /\ ( x r y -> ( LAbs ` x ) r ( LAbs ` y ) )
+        /\ ( x r y -> A. z e. NN0 ( ( x LApp z ) r ( y LApp z )
+            /\ ( z LApp x ) r ( z LApp y ) ) ) ) } $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Church numerals
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c LNum $.
+  $c LamFn $.
+  $c LamDef $.
+
+  $( Extend class notation with the Church numerals. $)
+  clnum $a class LNum $.
+
+  $( Extend class notation with the function computed by a lambda term. $)
+  clamfn $a class LamFn $.
+
+  $( Extend class notation with the class of lambda definable functions. $)
+  clamdef $a class LamDef $.
+
+  ${
+    $d n x y $.
+    $( Define the Church numerals.  The numeral of ` n ` is the lambda term
+       with two abstractions whose body applies the outer variable ` n `
+       times to the inner one.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-lnum $a |- LNum = ( n e. NN0 |-> ( LAbs ` ( LAbs ` ( seq 0 (
+        ( x e. _V , y e. _V |-> ( ( LVar ` 1 ) LApp x ) ) ,
+        ( NN0 X. { ( LVar ` 0 ) } ) ) ` n ) ) ) ) $.
+  $}
+
+  ${
+    $d m n t $.
+    $( Define the partial function computed by a lambda term.  It maps
+       ` n ` to ` m ` when the term applied to the numeral of ` n ` beta
+       reduces to the numeral of ` m ` .  AI generated:  this definition and
+       its description were written by the Claude Fable 5.2 AI model, not by
+       a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-lamfn $a |- LamFn = ( t e. NN0 |-> { <. n , m >. |
+        ( ( n e. NN0 /\ m e. NN0 )
+          /\ ( t LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` m ) ) } ) $.
+  $}
+
+  $( Define the class of lambda definable functions:  the partial functions
+     computed by some lambda term, see ~ df-lamfn .  AI generated:  this
+     definition and its description were written by the Claude Fable 5.2 AI
+     model, not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+  df-lamdef $a |- LamDef = ran LamFn $.
+
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Turing machines
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  A Turing machine with one tape that is infinite in both directions.
+  States and tape symbols are nonnegative integers, the start state and the
+  blank symbol are zero.  A configuration is a pair of a state and a tape,
+  where the tape is a function on the integers and the head is at cell
+  zero:  moving the head shifts the tape.
+$)
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Machines and computed functions
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c TM $.
+  $c TMStep $.
+  $c TMFn $.
+  $c TMComp $.
+
+  $( Extend class notation with the class of Turing machines. $)
+  ctm $a class TM $.
+
+  $( Extend class notation with the step function of a Turing machine. $)
+  ctmstep $a class TMStep $.
+
+  $( Extend class notation with the function computed by a Turing
+     machine. $)
+  ctmfn $a class TMFn $.
+
+  $( Extend class notation with the class of Turing computable functions. $)
+  ctmcomp $a class TMComp $.
+
+  $( Define the class of Turing machines.  A machine is a finite partial
+     function that maps a state and a scanned symbol to a new state, a
+     symbol to write and a head move of minus one, zero or one.  The machine
+     halts where the function is undefined.  AI generated:  this definition
+     and its description were written by the Claude Fable 5.2 AI model, not
+     by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+  df-tm $a |- TM = ( ( ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } )
+                       ^pm ( NN0 X. NN0 ) ) i^i Fin ) $.
+
+  ${
+    $d a c d e i $.
+    $( Define the step function of a Turing machine ` d ` .  It is defined
+       on the configurations whose state and scanned symbol have a
+       transition ` a ` , and it writes the new symbol at cell zero and then
+       shifts the tape by the head move.  AI generated:  this definition and
+       its description were written by the Claude Fable 5.2 AI model, not by
+       a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-tmstep $a |- TMStep = ( d e. _V |-> ( c e. { e e. ( NN0 X.
+            ( NN0 ^m ZZ ) ) | <. ( 1st ` e ) , ( ( 2nd ` e ) ` 0 ) >.
+            e. dom d }
+        |-> [_ ( d ` <. ( 1st ` c ) , ( ( 2nd ` c ) ` 0 ) >. ) / a ]_
+          <. ( 1st ` ( 1st ` a ) ) , ( i e. ZZ |->
+            if ( ( i + ( 2nd ` a ) ) = 0 , ( 2nd ` ( 1st ` a ) ) ,
+              ( ( 2nd ` c ) ` ( i + ( 2nd ` a ) ) ) ) ) >. ) ) $.
+  $}
+
+  ${
+    $d c d i m n $.
+    $( Define the partial function computed by a Turing machine.  The input
+       ` n ` is written as ` n ` consecutive ones starting at the head, in
+       state zero.  The value is the number of ones on the tape when the
+       machine halts, and the function is undefined when it does not halt.
+       AI generated:  this definition and its description were written by
+       the Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-tmfn $a |- TMFn = ( d e. _V |-> { <. n , m >. |
+        ( ( n e. NN0 /\ m e. NN0 ) /\ E. c e. ( { <. 0 , ( i e. ZZ |->
+                if ( i e. ( 0 ..^ n ) , 1 , 0 ) ) >. }
+              u. ( ( t* ` ( TMStep ` d ) ) " { <. 0 , ( i e. ZZ |->
+                  if ( i e. ( 0 ..^ n ) , 1 , 0 ) ) >. } ) )
+            ( -. c e. dom ( TMStep ` d )
+              /\ m = ( # ` ( `' ( 2nd ` c ) " { 1 } ) ) ) ) } ) $.
+  $}
+
+  $( Define the class of Turing computable functions:  the partial functions
+     computed by some Turing machine, see ~ df-tmfn .  AI generated:  this
+     definition and its description were written by the Claude Fable 5.2 AI
+     model, not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+  df-tmcomp $a |- TMComp = ( TMFn " TM ) $.
+
+
 $( Begin $[ set-guidesetc.mm $] $)
 $(
 ###############################################################################
@@ -587408,6 +587864,70 @@ htmldef "Ack" as 'Ack';
 htmldef "NPair" as 'NPair';
  althtmldef "NPair" as 'NPair';
  latexdef "NPair" as "\mathrm{NPair}";
+/* Computability theory */
+htmldef "NCPair" as 'NCPair';
+ althtmldef "NCPair" as 'NCPair';
+ latexdef "NCPair" as "\mathrm{NCPair}";
+htmldef "NC1st" as 'NC1st';
+ althtmldef "NC1st" as 'NC1st';
+ latexdef "NC1st" as "\mathrm{NC1st}";
+htmldef "NC2nd" as 'NC2nd';
+ althtmldef "NC2nd" as 'NC2nd';
+ latexdef "NC2nd" as "\mathrm{NC2nd}";
+htmldef "prPair" as 'prPair';
+ althtmldef "prPair" as 'prPair';
+ latexdef "prPair" as "\mathrm{prPair}";
+htmldef "prRec" as 'prRec';
+ althtmldef "prRec" as 'prRec';
+ latexdef "prRec" as "\mathrm{prRec}";
+htmldef "prMin" as 'prMin';
+ althtmldef "prMin" as 'prMin';
+ latexdef "prMin" as "\mathrm{prMin}";
+htmldef "PrimRec" as 'PrimRec';
+ althtmldef "PrimRec" as 'PrimRec';
+ latexdef "PrimRec" as "\mathrm{PrimRec}";
+htmldef "PartRec" as 'PartRec';
+ althtmldef "PartRec" as 'PartRec';
+ latexdef "PartRec" as "\mathrm{PartRec}";
+htmldef "LVar" as 'LVar';
+ althtmldef "LVar" as 'LVar';
+ latexdef "LVar" as "\mathrm{LVar}";
+htmldef "LApp" as 'LApp';
+ althtmldef "LApp" as 'LApp';
+ latexdef "LApp" as "\mathrm{LApp}";
+htmldef "LAbs" as 'LAbs';
+ althtmldef "LAbs" as 'LAbs';
+ latexdef "LAbs" as "\mathrm{LAbs}";
+htmldef "LLift" as 'LLift';
+ althtmldef "LLift" as 'LLift';
+ latexdef "LLift" as "\mathrm{LLift}";
+htmldef "LSub" as 'LSub';
+ althtmldef "LSub" as 'LSub';
+ latexdef "LSub" as "\mathrm{LSub}";
+htmldef "LBeta" as 'LBeta';
+ althtmldef "LBeta" as 'LBeta';
+ latexdef "LBeta" as "\mathrm{LBeta}";
+htmldef "LNum" as 'LNum';
+ althtmldef "LNum" as 'LNum';
+ latexdef "LNum" as "\mathrm{LNum}";
+htmldef "LamFn" as 'LamFn';
+ althtmldef "LamFn" as 'LamFn';
+ latexdef "LamFn" as "\mathrm{LamFn}";
+htmldef "LamDef" as 'LamDef';
+ althtmldef "LamDef" as 'LamDef';
+ latexdef "LamDef" as "\mathrm{LamDef}";
+htmldef "TM" as 'TM';
+ althtmldef "TM" as 'TM';
+ latexdef "TM" as "\mathrm{TM}";
+htmldef "TMStep" as 'TMStep';
+ althtmldef "TMStep" as 'TMStep';
+ latexdef "TMStep" as "\mathrm{TMStep}";
+htmldef "TMFn" as 'TMFn';
+ althtmldef "TMFn" as 'TMFn';
+ latexdef "TMFn" as "\mathrm{TMFn}";
+htmldef "TMComp" as 'TMComp';
+ althtmldef "TMComp" as 'TMComp';
+ latexdef "TMComp" as "\mathrm{TMComp}";
 /* Elementary geometry (extension)  */
 htmldef "LineM" as 'LineM';
  althtmldef "LineM" as 'Line<sub>M</sub>';

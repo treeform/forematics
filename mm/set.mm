@@ -656153,6 +656153,278 @@ $)
       PXNXEXOXPXQXRXS $.
   $}
 
+  ${
+    $( The domain of a Sigma-1 definable relation is a Sigma-1 definable
+       set:  its restricted identity is the intersection of ` ( ``' R o. R ) `
+       with the identity on ` NN0 ` , by ~ sigma1rco , ~ sigma1rcnv , ~
+       sigma1rin and ~ sigma1rid .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrdm $p |- ( R e. Sigma1Rel -> ( _I |` dom R ) e. Sigma1Rel ) $=
+      ( csigma1rel wcel ccnv ccom cid cn0 cres cin wceq inss2 sstri dmss ssres2
+      cdm wss ax-mp a1i syl syl2anc resss iss mpbi inss1 dmcoss idresdmsscocnv1
+      eqsstri cxp sigma1relss dmxpss sstrdi ssind eqssd id sigma1rcnv sigma1rco
+      sigma1rid sigma1rin eqeltrrd ) ABCZADZAEZFGHZIZFAOZHZBUTVDVFVDVFPUTVDFVDO
+      ZHZVFVDFPVDVHJVDVCFVBVCKFGUALVDUBUCVGVEPVHVFPVGVBOZVEVDVBPVGVIPVBVCUDVDVB
+      MQVAAUELVGVEFNQUGRUTVFVBVCVFVBPUTAUFRUTVEGPVFVCPUTVEGGUHZOZGUTAVJPVEVKPAU
+      IAVJMSGGUJUKVEGFNSULUMUTVBBCZVCBCZVDBCUTUTVABCVLUTUNAUOAVAUPTVMUTUQRVBVCU
+      RTUS $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $( The preimage of a Sigma-1 definable set ` A ` under a Sigma-1
+       definable function ` F : NN0 --> NN0 ` is Sigma-1 definable:  it is the
+       domain of ` ( ( _I |`` A ) o. F ) ` , by ~ gincrdm .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    gincrpre $p |- ( ( ( _I |` A ) e. Sigma1Rel /\ F e. Sigma1Rel /\ F :
+        NN0 --> NN0 ) -> ( _I |` { x e. NN0 | ( F ` x ) e. A } ) e. Sigma1Rel )
+        $=
+      ( cid cres csigma1rel wcel cn0 wf w3a ccom cdm cv cfv crab ccnv cima dmco
+      dmresi syl imaeq2i eqtri wfn wceq simp3 ffn fncnvima2 reseq2d simp2 simp1
+      eqtrid sigma1rco syl2anc gincrdm eqeltrrd ) DBEZFGZCFGZHHCIZJZDUPCKZLZEZD
+      AMCNBGAHOZEFUTVBVDDUTVBCPZBQZVDVBVEUPLZQVFUPCRVGBVEBSUAUBUTCHUCZVFVDUDUTU
+      SVHUQURUSUEHHCUFTAHBCUGTUKUHUTVAFGZVCFGUTURUQVIUQURUSUIUQURUSUJCUPULUMVAU
+      NTUO $.
+  $}
+
+  ${
+    $( The intersection of two Sigma-1 definable sets is Sigma-1 definable,
+       by ~ sigma1rin and ~ resindi .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrin $p |- ( ( ( _I |` A ) e. Sigma1Rel /\ ( _I |` B ) e. Sigma1Rel
+        ) -> ( _I |` ( A i^i B ) ) e. Sigma1Rel ) $=
+      ( cid cres csigma1rel wcel wa cin sigma1rin resindi eleq1i sylibr ) CADZE
+      FCBDZEFGMNHZEFCABHDZEFMNIPOECABJKL $.
+  $}
+
+  ${
+    $( The set ` { 1 } ` is Sigma-1 definable:  it is the domain of the
+       converse of the constant function ` ( NN0 X. { 1 } ) ` , the composition
+       of ~ sigma1r0 and ~ sigma1rsuc .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrsn1 $p |- ( _I |` { 1 } ) e. Sigma1Rel $=
+      ( vn cid cn0 c1 caddc co cc0 csn cxp ccnv cdm cres csigma1rel mp2an ax-mp
+      wcel wceq ovex 0nn0 eqtri cmpt ccom sigma1r0 sigma1rsuc sigma1rco gincrdm
+      cv sigma1rcnv cfv wfn eqid fnmpti fcoconst oveq1 fvmpt 0p1e1 sneqi xpeq2i
+      cnveqi cnvxp dmeqi c0 wne ne0i dmxp reseq2i eleq1i mpbi ) BACAUGZDEFZUAZC
+      GHIZUBZJZKZLZMPZBDHZLZMPVNMPZVQVMMPZVTVLMPVKMPWAUCAUDVLVKUENVMUHOVNUFOVPV
+      SMVOVRBVOVRCIZKZVRVNWBVNCVRIZJWBVMWDVMCGVKUIZHZIZWDVKCUJGCPZVMWGQACVJVKVI
+      DERVKUKZULSVKCCGUMNWFVRCWEDWEGDEFZDWHWEWJQSAGVJWJCVKVIGDEUNWIGDERUOOUPTUQ
+      URTUSCVRUTTVACVBVCZWCVRQWHWKSCGVDOVRCVEOTVFVGVH $.
+  $}
+
+  ${
+    $d n p x $.
+    $d n C $.
+    $d n H $.
+    $d n T $.
+    $d p C $.
+    $d p H $.
+    $d p T $.
+    $d x C $.
+    $d x H $.
+    $d x T $.
+    $( The diagonal set of ~ gincfirst is Sigma-1 definable if the provable
+       set of ` T ` is, the diagonal map is given by a primitive recursive
+       function ` H ` on formulas of level 1, and the characteristic function `
+       C ` of the formulas of level 1 without free variables is primitive
+       recursive:  the diagonal set is the intersection of the preimages of ` {
+       1 } ` under ` C ` and of the provable set under ` H ` , by ~ gincrpre ,
+       ~ gincrsn1 and ~ gincrin .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrdl $p |- ( ( ( _I |` { p | T |-n p } ) e. Sigma1Rel /\ ( H e.
+        PrimRec /\ A. n e. ( SForm ` 1 ) ( H ` n ) = ( FNeg ` ( 0 ( FSubst ` n
+        ) ( Numn ` n ) ) ) ) /\ ( C e. PrimRec /\ A. n e. NN0 ( C ` n ) = if (
+        ( n e. ( SForm ` 1 ) /\ ( FSh ` n ) = n ) , 1 , 0 ) ) ) -> ( _I |` { n
+        e. ( SForm ` 1 ) | ( ( FSh ` n ) = n /\ T |-n ( FNeg ` ( 0 ( FSubst ` n
+        ) ( Numn ` n ) ) ) ) } ) e. Sigma1Rel ) $=
+      ( cid cprvn cres csigma1rel wcel cfv cc0 wceq c1 wa cn0 simpld simprd jca
+      syl vx cv wbr cab cprimrec cnumn cfsubst co csform wral cfsh cif w3a crab
+      cfneg csn cin wss sformss simpr sseldd simp3 adantr fveq2 eqeq12d anbi12d
+      a1i eleq1 id ifbid rspcv sylc iftrue eqtrd 1ex eqeltrd simp2 fveq2d eqidd
+      snid oveq123d breqtrrd cvv wb fvex breq2 elabg ax-mp sylibr elsni if10eq1
+      ex eqtr3d sylib breqtrd impbid breq12d elrab eleq12d 3bitr4g eqrdv eqtr4d
+      inrab reseq2d gincrsn1 sigma1pprimrec sseli primrecf 3jca gincrpre simp1
+      wf gincrin ) FBEUBZGUCZEUDZHIJZDUEJZCUBZDKZLXSUFKZXSUGKZUHZUOKZMZCNUIKZUJ
+      ZOZAUEJZXSAKZXSYFJZXSUKKZXSMZOZNLULZMZCPUJZOZUMZFYMBYDGUCZOZCYFUNZHFYJNUP
+      ZJZCPUNZXTXPJZCPUNZUQZHZIYSUUBUUHFYSUUBUUDUUFOZCPUNZUUHYSUAUUBUUKYSUAUBZY
+      FJZUULUKKZUULMZBLUULUFKZUULUGKZUHZUOKZGUCZOZOZUULPJZUULAKZUUCJZUULDKZXPJZ
+      OZOZUULUUBJUULUUKJYSUVBUVIYSUVBUVIYSUVBOZUVCUVHUVJYFPUULYFPURUVJNUSVGUVJU
+      UMUVAYSUVBUTZQZVAZUVJUVEUVGUVJUVDNUUCUVJUVDUUMUUOOZNLULZNUVJUVCYQUVDUVOMZ
+      UVMYSYQUVBYSYIYQXQYHYRVBZRZVCYPUVPCUULPXSUULMZYJUVDYOUVOXSUULAVDUVSYNUVNN
+      LUVSYKUUMYMUUOXSUULYFVHUVSYLUUNXSUULXSUULUKVDUVSVIZVEVFVJVEVKZVLUVJUVNUVO
+      NMZUVJUUMUUOUVLUVJUUOUUTUVJUUMUVAUVKRZQSUVNNLVMTVNNUUCJUVJNVOVTVGVPUVJBUV
+      FGUCZUVGUVJBUUSUVFGUVJUUOUUTUWCRUVJUUMYGUVFUUSMZUVLYSYGUVBYSXRYGXQYHYRVQZ
+      RZVCYEUWECUULYFUVSXTUVFYDUUSUVSXSUULDUVTVRZUVSYCUURUOUVSLLYAUUPYBUUQUVSXS
+      UULUGUVTVRUVSLVSUVSXSUULUFUVTVRWAVRZVEVKZVLWBUVFWCJUVGUWDWDUULDWEXOUWDEUV
+      FWCXNUVFBGWFWGWHZWISSWLYSUVIUVBYSUVIOZUUMUVAUWLUUMUUOUWLUWBUVNUWLUVDUVONU
+      WLUVCYQUVPUWLUVCUVHYSUVIUTZQYSYQUVIUVRVCUWAVLUWLUVEUVDNMUWLUVEUVGUWLUVCUV
+      HUWMRZQUVDNWJTWMUVNWKWNZQZUWLUUOUUTUWLUUMUUOUWORUWLBUVFUUSGUWLUVGUWDUWLUV
+      EUVGUWNRUWKWNUWLUUMYGUWEUWPYSYGUVIUWGVCUWJVLWOSSWLWPUUAUVACUULYFUVSYMUUOY
+      TUUTUVSYLUUNXSUULUVSXSUULUKUVTVRUVTVEUVSBBYDUUSGUVSBVSUWIWQVFWRUUJUVHCUUL
+      PUVSUUDUVEUUFUVGUVSYJUVDUUCUUCUVSXSUULAUVTVRUVSUUCVSWSUVSXTUVFXPXPUWHUVSX
+      PVSWSVFWRWTXAUUHUUKMYSUUDUUFCPXCVGXBXDYSFUUEHIJZFUUGHIJZOUUIIJYSUWQUWRYSF
+      UUCHIJZAIJZPPAXLZUMUWQYSUWSUWTUXAUWSYSXEVGYSYIUWTYSYIYQUVQQZUEIAXFXGTYSYI
+      UXAUXBAXHTXICUUCAXJTYSXQDIJZPPDXLZUMUWRYSXQUXCUXDXQYHYRXKYSXRUXCYSXRYGUWF
+      QZUEIDXFXGTYSXRUXDUXEDXHTXICXPDXJTSUUEUUGXMTVP $.
+  $}
+
+  ${
+    $d c h n p $.
+    $d c T $.
+    $d h T $.
+    $d n T $.
+    $d p T $.
+    $( The diagonal set of ~ gincfirst is Sigma-1 definable if the provable
+       set of ` T ` is Sigma-1 definable, the diagonal map is primitive
+       recursive on formulas of level 1, and the set of formulas of level 1
+       without free variables is primitive recursive, by ~ gincrdl .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrdx $p |- ( ( ( _I |` { p | T |-n p } ) e. Sigma1Rel /\ E. h e.
+        PrimRec A. n e. ( SForm ` 1 ) ( h ` n ) = ( FNeg ` ( 0 ( FSubst ` n ) (
+        Numn ` n ) ) ) /\ E. c e. PrimRec A. n e. NN0 ( c ` n ) = if ( ( n e. (
+        SForm ` 1 ) /\ ( FSh ` n ) = n ) , 1 , 0 ) ) -> ( _I |` { n e. ( SForm
+        ` 1 ) | ( ( FSh ` n ) = n /\ T |-n ( FNeg ` ( 0 ( FSubst ` n ) ( Numn `
+        n ) ) ) ) } ) e. Sigma1Rel ) $=
+      ( cid cv cprvn wbr cres csigma1rel wcel cfv cc0 wceq c1 wral cprimrec wa
+      wi cab cnumn cfsubst cfneg csform wrex cfsh cif cn0 crab gincrdl 3exp imp
+      co expd rexlimdv ex com23 3imp ) FADGHIDUAJKLZCGZBGZMNVAUBMVAUCMUNUDMZOCP
+      UEMZQZBRUFZVAEGZMVAVDLVAUGMVAOZSPNUHOCUIQZERUFZFVHAVCHISCVDUJJKLZUTVJVFVK
+      UTVJVFVKTUTVJSZVEVKBRVLVBRLZVEVKUTVJVMVESZVKTUTVNVJVKUTVNVJVKTUTVNSZVIVKE
+      RVOVGRLZVIVKUTVNVPVISZVKTUTVNVQVKVGACVBDUKULUMUOUPUQURUMUOUPUQURUS $.
+  $}
+
+  ${
+    $d a c g h m n p $.
+    $d a T $.
+    $d c T $.
+    $d g T $.
+    $d h T $.
+    $d m T $.
+    $d n T $.
+    $d p T $.
+    $( Goedel's first incompleteness theorem:  a theory ` T ` with ` R0n C_
+       T C_ ( SForm `` 0 ) ` that is sound for Sigma-1 sentences, whose set of
+       provable formulas is Sigma-1 definable, has a sentence that it neither
+       proves nor refutes, provided the diagonal map is primitive recursive on
+       formulas of level 1 and the set of formulas of level 1 without free
+       variables is primitive recursive.  This is ~ gincfirst with the
+       definability of the diagonal set derived by ~ gincrdx .  In the Lean
+       theorem, ` T ` is Delta-1 definable and the computability of the
+       syntactic operations is proved; here they are hypotheses.  Ported from
+       theorem "incomplete" in the Foundation library for Lean
+       (Foundation.FirstOrder.Incompleteness.First).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    gincrfirst $p |- ( ( ( R0n C_ T /\ T C_ ( SForm ` 0 ) /\ A. a ( ( ( 0
+        Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 ) |=n a
+        ) ) /\ ( ( _I |` { p | T |-n p } ) e. Sigma1Rel /\ E. h e. PrimRec A. n
+        e. ( SForm ` 1 ) ( h ` n ) = ( FNeg ` ( 0 ( FSubst ` n ) ( Numn ` n ) )
+        ) /\ E. c e. PrimRec A. n e. NN0 ( c ` n ) = if ( ( n e. ( SForm ` 1 )
+        /\ ( FSh ` n ) = n ) , 1 , 0 ) ) ) -> E. g e. Sentn ( -. T |-n g /\ -.
+        T |-n ( FNeg ` g ) ) ) $=
+      ( cid cv cprvn wbr csigma1rel wcel cfv cc0 cfneg wceq cfsh wa fveq2d cres
+      vm cab cnumn cfsubst co c1 csform wral cprimrec wrex cif cn0 w3a crzn wss
+      csigma1n ccnfld cress cmodn wi crab wn csentn gincrdx id eqeq12d oveq123d
+      wal eqidd breq12d anbi12d cbvrabv reseq2i eleq1i sylibr gincfirst sylan2
+      ) HAEIJKEUCUALMDIZCINOVSUDNZVSUENZUFZPNZQDUGUHNZUICUJUKVSGINVSWDMVSRNZVSQ
+      ZSUGOULQDUMUIGUJUKUNZUOAUPAOUHNUPOFIZUQKWHRNWHQSAWHJKSURUMUSUFWHUTKVAFVIU
+      NHUBIZRNZWIQZAOWIUDNZWIUENZUFZPNZJKZSZUBWDVBZUAZLMZABIZJKVCAXAPNJKVCSBVDU
+      KWGHWFAWCJKZSZDWDVBZUAZLMWTACDEGVEWSXELWRXDHWQXCUBDWDWIVSQZWKWFWPXBXFWJWE
+      WIVSXFWIVSRXFVFZTXGVGXFAAWOWCJXFAVJXFWNWBPXFOOWLVTWMWAXFWIVSUEXGTXFOVJXFW
+      IVSUDXGTVHTVKVLVMZVNVOVPWRABDFXHVQVR $.
+  $}
+
+  ${
+    $( The domain of a partial recursive function is Sigma-1 definable, by ~
+       sigma1ppartrec and ~ gincrdm .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrpr $p |- ( F e. PartRec -> ( _I |` dom F ) e. Sigma1Rel ) $=
+      ( cpartrec wcel csigma1rel cid cdm cres sigma1ppartrec sseli gincrdm syl
+      ) ABCADCEAFGDCBDAHIAJK $.
+  $}
+
+  ${
+    $d f p $.
+    $d f T $.
+    $d p T $.
+    $( If the set of formulas provable in ` T ` is the domain of a partial
+       recursive function, it is Sigma-1 definable, by ~ gincrpr .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrce $p |- ( E. f e. PartRec { p | T |-n p } = dom f -> ( _I |` { p
+        | T |-n p } ) e. Sigma1Rel ) $=
+      ( cprvn wbr cab cdm wceq cid cres csigma1rel wcel cpartrec gincrpr reseq2
+      cv eleq1d syl5ibrcom rexlimiv ) ACPDECFZBPZGZHZITJZKLZBMUAMLUEUCIUBJZKLUA
+      NUCUDUFKTUBIOQRS $.
+  $}
+
+  ${
+    $d a c f g h n p $.
+    $d a T $.
+    $d c T $.
+    $d f T $.
+    $d g T $.
+    $d h T $.
+    $d n T $.
+    $d p T $.
+    $( Goedel's first incompleteness theorem for theories with a computably
+       enumerable set of theorems:  ~ gincrfirst with the Sigma-1 definability
+       of the provable set replaced by its being the domain of a partial
+       recursive function, by ~ gincrce .  Compare incomplete__of__RE in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Incompleteness.First), where the axioms are
+       computably enumerable and the syntactic operations are proved computable
+       instead of being hypotheses.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrfirstpr $p |- ( ( ( R0n C_ T /\ T C_ ( SForm ` 0 ) /\ A. a ( ( ( 0
+        Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 ) |=n a
+        ) ) /\ ( E. f e. PartRec { p | T |-n p } = dom f /\ E. h e. PrimRec A.
+        n e. ( SForm ` 1 ) ( h ` n ) = ( FNeg ` ( 0 ( FSubst ` n ) ( Numn ` n )
+        ) ) /\ E. c e. PrimRec A. n e. NN0 ( c ` n ) = if ( ( n e. ( SForm ` 1
+        ) /\ ( FSh ` n ) = n ) , 1 , 0 ) ) ) -> E. g e. Sentn ( -. T |-n g /\
+        -. T |-n ( FNeg ` g ) ) ) $=
+      ( cv cprvn wbr wceq wrex cfv cc0 co cfneg c1 wa w3a cab cdm cnumn cfsubst
+      cpartrec csform wral cprimrec wcel cfsh cif cn0 wss csigma1n ccnfld cress
+      crzn cmodn wi wal cid cres csigma1rel wn csentn gincrce gincrfirst sylan2
+      3anim1i ) AFIJKFUAZBIUBLBUEMZEIZDINOVLUCNVLUDNPQNLERUFNZUGDUHMZVLHINVLVMU
+      IVLUJNVLLSROUKLEULUGHUHMZTUQAUMAOUFNUMOGIZUNKVPUJNVPLSAVPJKSUOULUPPVPURKU
+      SGUTTVAVJVBVCUIZVNVOTACIZJKVDAVRQNJKVDSCVEMVKVQVNVOABFVFVIACDEFGHVGVH $.
+  $}
+
 
 $( Begin $[ set-guidesetc.mm $] $)
 $(

@@ -443084,6 +443084,114 @@ $)
   $}
 
   ${
+    $d x z F $.
+    $d x z N $.
+    $d x z S $.
+    $( The degree of a power of a polynomial is the exponent times the
+       degree of the polynomial.  Compare ~ dgrcolem1 , which requires positive
+       exponent and degree.  Ported from theorem "Polynomial.natDegree__pow" in
+       Lean's Mathlib (Mathlib.Algebra.Polynomial.Degree.Domain).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dgrpow $p |- ( ( F e. ( Poly ` S ) /\ N e. NN0 ) -> ( deg ` ( x e. CC
+        |-> ( ( F ` x ) ^ N ) ) ) = ( N x. ( deg ` F ) ) ) $=
+      ( vz cply cfv wcel wa cc cv cexp co cmpt cdgr cmul syl fveq2d eqid c1 cn0
+      ccom wf simpl plyf ffvelcdmda feqmptd eqidd oveq1 fmptco simpr wss ax-1cn
+      ssid plypow mp3an12 plyssc sseli adantr expcld mullidd mpteq2dva wceq cc0
+      dgrco wne ax-1ne0 dgr1term eqtr3d oveq1d eqtrd ) CBFGZHZDUAHZIZEJEKZDLMZN
+      ZCUBZOGZAJAKZCGZDLMZNZOGDCOGZPMZVOVSWDOVOAEJJWBVQWCCVRVOJJWACVOVMJJCUCVMV
+      NUDZBCUEQZUFVOAJJCWHUGVOVRUHVPWBDLUIUJRVOVTVROGZWEPMWFVOJVRCWIWEWISWESVOV
+      NVRJFGZHZVMVNUKZJJULTJHZVNWKJUNUMEJDUOUPQVOVMCWJHWGVLWJCBUQURQVEVOWIDWEPV
+      OEJTVQPMZNZOGZWIDVOWOVROVOEJWNVQVOVPJHZIZVQWRVPDVOWQUKVOVNWQWLUSUTVAVBRVO
+      VNWPDVCZWLWMTVDVFVNWSUMVGETWODWOSVHUPQVIVJVKVI $.
+  $}
+
+  ${
+    fta1eq0.1 $e |- R = ( `' F " { 0 } ) $.
+    $( A complex polynomial with more roots than its degree is the zero
+       polynomial.  Contrapositive of ~ fta1 .  Ported from theorem
+       "Polynomial.eq__zero__of__natDegree__lt__card__of__eval__eq__zero'" in
+       Lean's Mathlib (Mathlib.Algebra.Polynomial.Roots).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fta1eq0 $p |- ( ( F e. ( Poly ` S ) /\ A C_ R /\ ( deg ` F ) < ( # ` A
+        ) ) -> F = 0p ) $=
+      ( cfv wcel chash clt wbr c0p wn wa cvv cxr cfn adantr cle syl2anc syl wss
+      cply cdgr w3a wne wceq simp2 simp1 simpr fta1 simpld ssexg hashxrcl dgrcl
+      cn0 nn0red rexrd hashss simprd xrletrd simp3 xrlelttrd pm2.65da nne sylib
+      xrltnr ) DCUBFGZABUAZDUCFZAHFZIJZUDZDKUEZLDKUFVLVMVJVJIJZVLVMMZVJVIVJVOAN
+      GZVJOGZVOVHBPGZVPVLVHVMVGVHVKUGQZVOVRBHFZVIRJZVOVGVMVRWAMVLVGVMVGVHVKUHQZ
+      VLVMUIBCDEUJSZUKZABPULSANUMTZVOVIVOVIVOVGVIUOGWBCDUNTUPUQZWEVOVJVTVIWEVOV
+      RVTOGWDBPUMTWFVOVRVHVJVTRJWDVSBAPURSVOVRWAWCUSUTVLVKVMVGVHVKVAQVBVOVQVNLW
+      EVJVFTVCDKVDVE $.
+  $}
+
+  ${
+    dgrsubr.1 $e |- M = ( deg ` F ) $.
+    dgrsubr.2 $e |- N = ( deg ` G ) $.
+    $( The degree of a difference of polynomials is the degree of the
+       subtrahend when it is larger than the degree of the minuend.  Compare ~
+       dgradd2 .  Ported from theorem
+       "Polynomial.degree__sub__eq__right__of__degree__lt" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dgrsubr $p |- ( ( F e. ( Poly ` S ) /\ G e. ( Poly ` S ) /\ M < N ) ->
+        ( deg ` ( F oF - G ) ) = N ) $=
+      ( cply cfv wcel clt wbr cof co cdgr cc cvv wf wceq syl w3a cmin cneg cmul
+      c1 csn cxp caddc cnex a1i simp1 plyf simp2 ofnegsub syl3anc fveq2d plyssc
+      sseli wss ssid plyconst mp2an plymulcl mpan simp3 cc0 wne neg1ne0 dgrmulc
+      neg1cn mp3an12 eqcomi eqtrdi breqtrrd eqid dgradd2 eqtr3d eqtrd ) BAHIZJZ
+      CVSJZDEKLZUAZBCUBMNZOIZPUEUCZUFUGZCUDMNZOIZEWCBWHUHMNZOIZWEWIWCWJWDOWCPQJ
+      ZPPBRZPPCRZWJWDSWLWCUIUJWCVTWMVTWAWBUKZABULTWCWAWNVTWAWBUMZACULTPBCQUNUOU
+      PWCBPHIZJZWHWQJZDWIKLWKWISWCVTWRWOVSWQBAUQZURTWCCWQJZWSWCWAXAWPVSWQCWTURT
+      WGWQJZXAWSPPUSWFPJZXBPUTVJWFPVAVBPWGCVCVDTWCDEWIKVTWAWBVEWCWICOIZEWCWAWIX
+      DSZWPXCWFVFVGWAXEVJVHWFACVIVKTEXDGVLVMZVNPBWHDWIFWIVOVPUOVQXFVR $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y G $.
+    $d x y M $.
+    $d x y N $.
+    $d x y S $.
+    dgrsubl.1 $e |- M = ( deg ` F ) $.
+    dgrsubl.2 $e |- N = ( deg ` G ) $.
+    $( The degree of a difference of polynomials is the degree of the
+       minuend when it is larger than the degree of the subtrahend.  Compare ~
+       dgradd2 .  Ported from theorem
+       "Polynomial.degree__sub__eq__left__of__degree__lt" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dgrsubl $p |- ( ( F e. ( Poly ` S ) /\ G e. ( Poly ` S ) /\ N < M ) ->
+        ( deg ` ( F oF - G ) ) = M ) $=
+      ( cfv wcel clt cof co cdgr cc caddc cvv wf wceq plyf syl vx cply wbr cmin
+      vy w3a c1 cneg csn cxp cmul cnex a1i simp1 ofnegsub syl3anc fveq2d plyssc
+      simp2 sseli wss ssid neg1cn plyconst mp2an plymulcl mpan cv addcom adantl
+      wa caofcom eqtr3d cc0 neg1ne0 dgrmulc mp3an12 eqcomi eqtrdi simp3 eqbrtrd
+      wne eqid dgradd2 eqtrd ) BAUBHZIZCWFIZEDJUCZUFZBCUDKLZMHZNUGUHZUIUJZCUKKL
+      ZBOKZLZMHZDWJBWOWPLZMHWLWRWJWSWKMWJNPIZNNBQZNNCQZWSWKRWTWJULUMZWJWGXAWGWH
+      WIUNZABSTZWJWHXBWGWHWIUSZACSTNBCPUOUPUQWJWSWQMWJUAUENONBWOPXCXEWJWONUBHZI
+      ZNNWOQWJCXGIZXHWJWHXIXFWFXGCAURZUTTWNXGIZXIXHNNVAWMNIZXKNVBVCWMNVDVENWNCV
+      FVGTZNWOSTUAVHZNIUEVHZNIVKXNXOOLXOXNOLRWJXNXOVIVJVLUQVMWJXHBXGIZWOMHZDJUC
+      WRDRXMWJWGXPXDWFXGBXJUTTWJXQEDJWJXQCMHZEWJWHXQXRRZXFXLWMVNWBWHXSVCVOWMACV
+      PVQTEXRGVRVSWGWHWIVTWANWOBXQDXQWCFWDUPWE $.
+  $}
+
+  ${
     $d F x y $.  $d ph x y $.
     rnplynfin.f $e |- ( ph -> F e. ( Poly ` S ) ) $.
     rnplynfin.1 $e |- ( ph -> ( deg ` F ) =/= 0 ) $.

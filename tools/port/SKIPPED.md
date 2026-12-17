@@ -1883,7 +1883,8 @@ Ported in `agent_lvec2.py` (anchor `lvecinvvs2`).
 | `LinearMap.eqOn_span`, `ext_on_range`, `Submodule.notMem_span_of_apply_notMem_span_image` | covered | Forms of the ported `lmhmeqlsp`, `lmhmeqlsp2`, `lmhmlspel`. |
 | `smul_right_inj`, `smul_left_inj`, `span_singleton_eq_span_singleton`, `disjoint_span_singleton` | exists | `lvecvscan`, `lvecvscan2`, `lspsneq`, `lspdisj`, `lspdisjb` |
 | `linearIndepOn_insert` (one direction) | exists in a mathbox | `lindsadd` |
-| `LinearMap.ext_on_codisjoint`, `Submodule.span_neg` | open | From `lmhmeqlsm`, or about 30 steps. |
+| `LinearMap.ext_on_codisjoint` | ported | `lmhmeqcodisj` (`agent_o23lm.py`). |
+| `Submodule.span_neg` | open | About 30 steps. |
 | `Submodule.linearMap_eq_zero_iff_of_span_eq_top` | blocked | No natural notation for the zero homomorphism. |
 
 ## Distance to a set and complete subsets (`Mathlib.Topology.MetricSpace.HausdorffDistance`, `Topology.UniformSpace.Cauchy`, `MetricSpace.Bounded`)
@@ -1912,7 +1913,8 @@ cardinals are written with the disjoint union.
 | `mk_le_of_injective`, `mk_le_of_surjective`, `mk_congr`, `mk_image_le`, `mk_range_le`, `mk_union_le`, `mk_prod`, `mk_sum`, `cantor`, `mk_set`, `power_*`, `mk_iUnion_le`, `mk_lt_aleph0_iff` | exists | `f1dom`, `fodomg`, `f1oen`, `imadomg`, `fnrndomg`, `undjudom`, `xpen`, `djuen`, `canth2g`, `pw2en`, `mapdom1`, `mapdom2`, `mapxpen`, `iundom`, `isfinite` |
 | `mk_eq_two_iff` | exists in a mathbox | `en2pr` |
 | `WellFounded.has_min`, `min_mem`, `not_lt_min`, well-order on a subset | exists | `fri`, `frminex`, `wess`, `frss`, `weinxp` |
-| `two_le_iff'`, `mk_eq_two_iff'`, `WellFounded.not_rel_apply_succ`, `mk_image_eq_of_injOn` | open | 25 to 40 steps each. |
+| `Cardinal.mk_image_eq_of_injOn` | ported | `fnresimaen` (`agent_o23card.py`). |
+| `two_le_iff'`, `mk_eq_two_iff'`, `WellFounded.not_rel_apply_succ` | open | 25 to 40 steps each. |
 | `StrictMono.id_le` for well-orders, `Function.Injective.isWellOrder`, `mk_le_mk_mul_of_mk_preimage_le` | hard | Transfinite argument or sums over fibres. |
 
 ## Uniform convergence (`Mathlib.Topology.UniformSpace.UniformConvergence`)
@@ -1950,7 +1952,8 @@ MapsTo `( F " A ) C_ B`, SurjOn `B C_ ( F " A )`, BijOn
 |---|---|---|
 | `injOn_of_injective`, `InjOn.image_eq_image_iff`, `LeftInverse.injective`, `RightInverse.surjective`, `mapsTo_preimage` | exists | `funres11`, `f1imaeq`, `fcof1`, `fcofo`, `funimacnvss` |
 | `EqOn.symm`, `trans`, `*.congr`, `MapsTo.mono`, `union`, `inter`, `SurjOn.mono`, `union`, `RightInvOn.*` | covered | One or two steps of equality or subset lemmas, or the left-inverse forms with letters swapped. |
-| `eqOn_singleton`, `injOn_pair`, `InjOn.preimage_image_inter`, `InjOn.mem_image_iff`, `BijOn.union`, `BijOn.inter`, `BijOn.insert`, `LeftInvOn.comp` | open | 10 to 40 steps each. |
+| `eqOn_singleton`, `InjOn.preimage_image_inter`, `InjOn.mem_image_iff`, `BijOn.inter`, `BijOn.union`, `BijOn.subset_right`, `LeftInvOn.comp` | ported | `agent_o23fn.py` (anchor `coresidf1o`). |
+| `injOn_pair`, `BijOn.insert`, `LeftInvOn.image_inter` | open | 35 to 40 steps each. |
 | `invFunOn` lemmas, `SurjOn.exists_bijOn_subset` | blocked | No inverse-on-a-set construction in the main part. |
 
 ## Words, third pass (`Mathlib.Data.List.Basic`, `Algebra.BigOperators.Group.List.Basic`)
@@ -1974,10 +1977,10 @@ Ported in `agent_conj2.py` (anchor `lagghmrn`). The commutator element is
 | Mathlib | Status | Note |
 |---|---|---|
 | `normalizer_eq_top_iff`, `le_normalizer`, `center_le_normalizer`, `Normal.map`, `Normal.comap`, `normal_of_comm`, `Normal.conj_mem` | exists | `isnsg4`, `ssnmz`, `cntrnmz`, `ghmnsgima`, `ghmnsgpreima`, `ablnsg`, `nsgconj` |
-| `Subgroup.normalizer_empty`, `inf_normalizer_le_normalizer_inf`, `CommGroup.normalizer_eq_top` | open | Were blocked by long normalizer hypotheses; `build.py` now wraps `$e` lines. |
+| `Subgroup.normalizer_empty`, `inf_normalizer_le_normalizer_inf`, `CommGroup.normalizer_eq_top` | ported | `nmz0`, `nmzin` (`agent_o23idx.py`), `ablnmz` (`agent_o23abl.py`). |
 | `isConj_*`, `Subgroup.commutator` lemmas, `relIndex*` | blocked | No `IsConj`, commutator subgroup or relative index in set.mm. |
 | `commutatorElement_mul_left_eq_conj_mul`, Hall-Witt identities, `index_eq_two_iff`, `index_inf_le`, `index_map*` | hard | Long rewriting or maps of quotients. |
-| `Subgroup.index_strictAnti`, `Subgroup.index_ker` | open | About 25 to 40 steps. |
+| `Subgroup.index_strictAnti`, `Subgroup.index_ker` | ported | `lagidxlt`, `lagidxker` (`agent_o23idx.py`). |
 
 ## Geometric sums and sums over half-open ranges (`Mathlib.Algebra.Ring.GeomSum`, `Algebra.BigOperators.Intervals`)
 
@@ -1987,7 +1990,8 @@ Ported in `agent_geosum.py` (anchor `pwm1geoser`) and `agent_geosum2.py`
 | Mathlib | Status | Note |
 |---|---|---|
 | `sum_range_succ_comm`, `sum_Ico_succ_top`, `sum_range_reflect`, `eq_sum_range_sub`, `sum_range_id_mul_two`, `sum_Ico_eq_sum_range`, `geom_sum_eq`, `geom_sum_mul`, `Commute.geom_sum₂_mul` | exists | `fsump1`, `fzosump1`, `fsumrev`, `telfsumo`, `arisum2`, `fsumshft`, `geoser`, `pwm1geoser`, `pwdif` |
-| `zero_geom_sum`, `neg_one_geom_sum`, two-variable `geom_sum₂` lemmas, `pow_sub_pow_dvd_pow_sub_pow`, `dvd_pow_sub_one_of_dvd`, `geom_sum_pos`, `geom_sum_lt`, `prod_Ico_consecutive` | open | Case splits, reindexing or sign analysis; 30 steps and more. |
+| `Finset.prod_Ico_consecutive`, `geom_sum_pos`, `dvd_pow_sub_one_of_dvd` | ported | `fzoprodsplit`, `geosumgt0`, `dvdspwm1dvds` (`agent_o23geo.py`); the integer form of `Nat.pow_sub_pow_dvd_pow_sub_pow` is the helper `dvdspwsubdvds`. |
+| `zero_geom_sum`, `neg_one_geom_sum`, two-variable `geom_sum₂` lemmas, `geom_sum_lt` | open | Case splits, reindexing or sign analysis; 30 steps and more. |
 | `prod_Ico_eq_div`, `prod_range_succ_div_prod` | blocked | Division of products needs a commutative group. |
 
 ## Compactness, third pass (`Mathlib.Topology.Compactness.Compact`, `LocallyCompact`, `Topology.Order.Compact`)
@@ -2001,6 +2005,59 @@ Ported in `agent_cmp3.py` (anchor `txcmpb`) and `agent_cmp3r.py` (anchor
 | `exists_compact_between`, `exists_compact_superset`, `Pi.locallyCompactSpace` | hard | Finite subcovers of neighborhoods, products of families. |
 | `IsCompact.isBounded` in ball form, `Homeomorph` preserving local compactness | open | Over 40 steps, or not checked. |
 | `IsCompact.exists_isGLB`, `exists_isLUB` | blocked | No `IsLUB` predicate; content is in `recmpsup`, `recmpinf`. |
+
+## Group isomorphisms and images of cyclic subgroups (`Mathlib.Algebra.Group.Subgroup.Map`, `Subgroup.Ker`, `ZPowers.Basic`, `GroupTheory.Subgroup.Center`)
+
+Ported in `agent_gim.py` (anchor `ghmcntr2`). `MonoidHom.ofInjective` and
+`Subgroup.equivMapOfInjective` are helpers naming the constructions.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `MonoidHom.isOfFinOrder`, `Monoid.exponent_*` under homs, `MulEquiv.orderOf_eq`, `orderOf_map_dvd`, `MulEquiv.symm`, `trans`, `ofBijective`, `map_eq_one_iff`, `MulEquiv.isCyclic` | exists | `odnnmhm`, `gexghmf1`, `gexghmfo`, `gexgim`, `odmhmf1`, `odmhmdvds`, `gimcnv`, `gimco`, `isgim2`, `gim0to0`, `giccyg` |
+| `MulEquiv.apply_symm_apply` and relatives | exists | Generic `f1ocnvfv*` facts through `gimf1o`. |
+| `Subgroup.comap_injective_isMulCommutative` | open | `gicabl` is only in a mathbox. |
+| `Subgroup.map_equiv_normalizer_eq` | hard | Over 40 steps. |
+
+## Indexed unions and intersections (`Mathlib.Data.Set.Lattice.*`)
+
+Ported in `agent_iun2.py` (anchor `imauni`). Nearly everything in these
+files exists already; see the worksheet for the twenty gaps found.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `iUnion_subset_iff`, `subset_iInter_iff`, `iUnion_mono`, `inter_iUnion`, `union_iInter`, `iUnion_comm`, `biUnion_union`, `biUnion_singleton`, `image_iUnion`, `preimage_iUnion`, `preimage_iInter`, `prod_iUnion`, `sUnion_union`, `sInter_union`, `sUnion_subset_iff`, `PairwiseDisjoint.subset` | exists | `iunss`, `ssiin`, `ss2iun`, `iunin2`, `iinun2`, `iuncom`, `iunxun`, `iunxsn`, `imaiun`, `iunpreima`, `iinpreima`, `xpiundi`, `uniun`, `intun`, `unissb`, `disjss1` |
+| `biUnion_insert`, `iUnion_eq_empty` | exists in a mathbox | `iunxunsn`, `iuneq0` |
+| `sUnion_inter_sUnion`, `biUnion_mono`, `iUnion_symmDiff_subset`, `iUnion_iUnion_eq_left` | open | Not attempted or would need `lean=None`. |
+
+## Filters, limits and cluster points, second pass (`Mathlib.Order.Filter.Ultrafilter.Defs`, `Topology.ClusterPt`)
+
+Ported in `agent_fil2.py` (anchor `cnfcf`). Mathlib's `f ≤ g` is `g C_ f`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `ClusterPt.of_le_nhds`, `ClusterPt.mono`, `Ultrafilter.clusterPt_iff`, `isCompact_iff_ultrafilter_le_nhds`, `Ultrafilter.map`, `le_nhds_iff` | exists | `flimfcls`, `fclsss2`, `uffclsflim`, `ufilcmp`, `fmufil`, `flimopn` |
+| `tendsto_const_nhds`, `clusterPt_principal_iff`, `Ultrafilter.inf_neBot_iff` | open | About 30 steps each. |
+| `Ultrafilter.finite_sUnion_mem_iff` | hard | Induction over finite sets. |
+
+## Polynomials, third pass (`Mathlib.Algebra.Polynomial.Degree.*`, `Div`, `Monic`, `Eval.Defs`)
+
+Ported in `agent_ply3.py` (anchor `deg1moncom`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `coeff_C`, `coeff_C_mul_X_pow`, `degree_C_le`, `degree_X_pow_le`, `zero_modByMonic`, `modByMonic_eq_zero_iff_dvd`, `eval_X_pow` | exists | `coe1sclfv`, `coe1tm`, `deg1sclle`, `deg1pwle`, `r1p0`, `dvdsr1p`, `evl1varpwval` |
+| `IsRoot` facts, `natDegree_*` | blocked | No root predicate or `natDegree` for `Poly1`. |
+
+## Parity of integers (`Mathlib.Algebra.Ring.Int.Parity`, `Algebra.Group.Int.Even`, `Algebra.Ring.Parity`)
+
+Ported in `agent_parity.py` (anchor `n2dvdsexpbd`). Even is `2 || N`, odd is
+`-. 2 || N`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Even.add`, `Odd.add_odd`, `Odd.sub_odd`, `Odd.mul`, `Odd.pow`, `Int.even_iff`, `Int.odd_iff`, `Int.natAbs_even`, `Int.eight_dvd_sq_sub_one_of_odd` | exists | `dvds2add`, `opoe`, `omoe`, `n2dvdsmulbd`, `n2dvdsexpbd`, `mod2eq0even`, `mod2eq1n2dvds`, `dvdsabsb`, `sqoddm1div8z` |
+| `Int.two_mul_ediv_two_add_one_of_odd` | exists in a mathbox | `oddfl` |
+| `Int.four_dvd_add_or_sub_of_odd`, `Int.even_sign_iff`, `Int.sq_emod_four`, `Nat.add_one_lt_of_even`, `neg_one_pow_eq_pow_mod_two` | open | 15 to 40 steps each. |
 
 ## Areas nobody has looked at yet
 

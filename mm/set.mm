@@ -613416,6 +613416,501 @@ $)
       KYQVDVDWCVOBCUGDEHFWGIKXILMNWDWE $.
   $}
 
+  ${
+    pamnrnummul.t $e |- .x. = ( .r ` W ) $.
+    pamnrnummul.o $e |- .1. = ( 1r ` W ) $.
+    $( In a semiring, the multiple of the unit by a product is the product
+       of the multiples:  the value of the numeral of ` ( M x. N ) ` is the
+       product of the values of the numerals of ` M ` and ` N ` .  The
+       corresponding fact for sums is ~ mulgnn0dir .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrnummul $p |- ( ( W e. SRing /\ M e. NN0 /\ N e. NN0 ) -> ( ( M x.
+        N ) ( .g ` W ) .1. ) = ( ( M ( .g ` W ) .1. ) .x. ( N ( .g ` W ) .1. )
+        ) ) $=
+      ( csrg wcel cn0 w3a cmul co cmg cfv cmnd cbs wceq simp1 srgmnd syl simp2
+      simp3 eqid srgidcl 3jca mulgnn0ass syl2anc mulgnn0cl syl3anc srgmulgass
+      srglidm oveq2d eqtrd eqtr4d ) EHIZCJIZDJIZKZCDLMBENOZMZCDBUTMZUTMZCBUTMVB
+      AMZUSEPIZUQURBEQOZIZKVAVCRUSUPVEUPUQURSZETUAZUSUQURVGUPUQURUBZUPUQURUCZUS
+      UPVGVHVFEBVFUDZGUEUAZUFVFUTECDBVLUTUDZUGUHUSVDCBVBAMZUTMZVCUSUPUQVGVBVFIZ
+      KVDVPRVHUSUQVGVQVJVMUSVEURVGVQVIVKVMVFUTEDBVLVNUIUJZUFVFEUTACBVBVLVNFUKUH
+      USVOVBCUTUSUPVQVOVBRVHVRVFEABVBVLFGULUHUMUNUO $.
+  $}
+
+  ${
+    $d p W $.
+    pamnrlt1.b $e |- B = ( Base ` W ) $.
+    pamnrlt1.p $e |- .+ = ( +g ` W ) $.
+    pamnrlt1.z $e |- .0. = ( 0g ` W ) $.
+    pamnrlt1.o $e |- .1. = ( 1r ` W ) $.
+    pamnrlt1.l $e |- .< = ( lt ` W ) $.
+    pamnrlt1.s $e |- ( ph -> W e. SRing ) $.
+    pamnrlt1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the zero is
+       below the successor of every element.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrlt1 $p |- ( ( ph /\ X e. B ) -> .0. .< ( X .+ .1. ) ) $=
+      ( wcel wa wbr co wceq cv cmodn cpamn wral csrg simpl syl srg0cl jca
+      adantr pamnm0lt1 cmnd srgmnd srgidcl mndlid syl2anc simpr w3a wi 3jca
+      pamnmaddlt mpd eqbrtrrd mndcl syl3anc pamnmlttr oveq1d eqtr3d breqtrd wo
+      pamnm0le mpjaodan ) AGBQZRZHGDSZHGECTZDSZHGUAZVOVPRZHEDSZEVQDSZRZVRVTWAWB
+      VTHBQZFIUBUCSIUDUEZRZWAVOWFVPVOWDWEVOFUFQZWDVOAWGAVNUGZOUHZBFHJLUIUHZVOAW
+      EWHPUHUJZUKZBDEFHIJLMNULZUHVTHECTZEVQDVTFUMQZEBQZWNEUAZVOWOVPVOWGWOWIFUNU
+      HZUKVOWPVPVOWGWPWIBFEJMUOUHZUKZBCFEHJKLUPZUQVTVPWNVQDSZVOVPURVTWFWDVNWPUS
+      VPXBUTWLVTWDVNWPVOWDVPWJUKZVOVNVPAVNURZUKWTVABCDFHGHEIJKLNVBUQVCVDUJVTWFW
+      DWPVQBQZUSWCVRUTWLVTWDWPXEXCWTVOXEVPVOWOVNWPXEWRXDWSBCFGEJKVEVFUKVABDFHEH
+      VQIJLNVGUQVCVOVSRZHEVQDXFWFWAVOWFVSWKUKWMUHXFWNEVQXFWOWPWQVOWOVSWRUKVOWPV
+      SWSUKXAUQXFHGECVOVSURVHVIVJVOWFVNVPVSVKWKXDBDFGHIJLNVLUQVM $.
+  $}
+
+  ${
+    $d p W $.
+    pamnrltadd.b $e |- B = ( Base ` W ) $.
+    pamnrltadd.p $e |- .+ = ( +g ` W ) $.
+    pamnrltadd.z $e |- .0. = ( 0g ` W ) $.
+    pamnrltadd.l $e |- .< = ( lt ` W ) $.
+    pamnrltadd.s $e |- ( ph -> W e. SRing ) $.
+    pamnrltadd.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding an
+       element above zero makes an element strictly larger.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrltadd $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< Y -> X .< ( X
+        .+ Y ) ) ) $=
+      ( wcel w3a wbr co cv cmodn cpamn wral wa wi csrg simp1 syl srg0cl jca
+      simp3 simp2 3jca pamnmaddlt syl2anc cmnd wceq srgmnd mndlid pamnmaddcom
+      breq12d sylibd ) AFBPZGBPZQZHGDRZHFCSZGFCSZDRZFFGCSZDRVEHBPZEITUARIUBUCZU
+      DZVKVDVCQVFVIUEVEVKVLVEEUFPZVKVEAVNAVCVDUGZNUHZBEHJLUIUHZVEAVLVOOUHUJZVEV
+      KVDVCVQAVCVDUKZAVCVDULZUMBCDEHGHFIJKLMUNUOVEVGFVHVJDVEEUPPZVCVGFUQVEVNWAV
+      PEURUHVTBCEFHJKLUSUOVEVMVDVCUDVHVJUQVRVEVDVCVSVTUJBCEGFHIJKLUTUOVAVB $.
+  $}
+
+  ${
+    $d p W $.
+    pamnrnumpos.b $e |- B = ( Base ` W ) $.
+    pamnrnumpos.p $e |- .+ = ( +g ` W ) $.
+    pamnrnumpos.z $e |- .0. = ( 0g ` W ) $.
+    pamnrnumpos.o $e |- .1. = ( 1r ` W ) $.
+    pamnrnumpos.l $e |- .< = ( lt ` W ) $.
+    pamnrnumpos.s $e |- ( ph -> W e. SRing ) $.
+    pamnrnumpos.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the value of
+       the numeral of a positive integer is above zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrnumpos $p |- ( ( ph /\ N e. NN ) -> .0. .< ( N ( .g ` W ) .1. ) )
+        $=
+      ( cn wcel wa c1 cmin co cmg cfv wbr simpl cmnd cn0 csrg syl srgmnd simpr
+      nnm1nn0 srgidcl eqid mulgnn0cl syl3anc pamnrlt1 syl2anc caddc wceq
+      mulgnn0p1 cc nncn npcan1 oveq1d eqtr3d breqtrd ) AFQRZSZHFTUAUBZEGUCUDZUB
+      ZECUBZFEVLUBZDVJAVMBRZHVNDUEAVIUFZVJGUGRZVKUHRZEBRZVPVJGUIRZVRVJAWAVQOUJZ
+      GUKUJZVJVIVSAVIULZFUMUJZVJWAVTWBBGEJMUNUJZBVLGVKEJVLUOZUPUQABCDEGVMHIJKLM
+      NOPURUSVJVKTUTUBZEVLUBZVNVOVJVRVSVTWIVNVAWCWEWFBCVLGVKEJWGKVBUQVJWHFEVLVJ
+      FVCRZWHFVAVJVIWJWDFVDUJFVEUJVFVGVH $.
+  $}
+
+  ${
+    $d p W $.
+    pamnrnumlt.b $e |- B = ( Base ` W ) $.
+    pamnrnumlt.p $e |- .+ = ( +g ` W ) $.
+    pamnrnumlt.z $e |- .0. = ( 0g ` W ) $.
+    pamnrnumlt.o $e |- .1. = ( 1r ` W ) $.
+    pamnrnumlt.l $e |- .< = ( lt ` W ) $.
+    pamnrnumlt.s $e |- ( ph -> W e. SRing ) $.
+    pamnrnumlt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the values of
+       numerals are in the order of the numbers.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrnumlt $p |- ( ( ph /\ M e. NN0 /\ N e. NN0 ) -> ( M < N -> ( M (
+        .g ` W ) .1. ) .< ( N ( .g ` W ) .1. ) ) ) $=
+      ( cn0 wcel w3a clt wbr cmg cfv co wa cmin cn simp1 adantr simpr cz wb
+      simp2 nn0zd simp3 znnsub syl2anc mpbid pamnrnumpos wi cmnd csrg syl
+      srgmnd srgidcl eqid mulgnn0cl syl3anc nnnn0d pamnrltadd mpd caddc wceq
+      3jca mulgnn0dir cc nn0cnd pncan3 oveq1d eqtr3d breqtrd ex ) AFRSZGRSZTZFG
+      UAUBZFEHUCUDZUEZGEWHUEZDUBWFWGUFZWIWIGFUGUEZEWHUEZCUEZWJDWKIWMDUBZWIWNDUB
+      ZWKAWLUHSZWOWFAWGAWDWEUIUJZWKWGWQWFWGUKWKFULSGULSWGWQUMWKFWFWDWGAWDWEUNUJ
+      ZUOWKGWFWEWGAWDWEUPUJZUOFGUQURUSZABCDEWLHIJKLMNOPQUTURWKAWIBSZWMBSZWOWPVA
+      WRWKHVBSZWDEBSZXBWKHVCSZXDWKAXFWRPVDZHVEVDZWSWKXFXEXGBHEKNVFVDZBWHHFEKWHV
+      GZVHVIWKXDWLRSZXEXCXHWKWLXAVJZXIBWHHWLEKXJVHVIABCDHWIWMIJKLMOPQVKVIVLWKFW
+      LVMUEZEWHUEZWNWJWKXDWDXKXETXNWNVNXHWKWDXKXEWSXLXIVOBCWHHFWLEKXJLVPURWKXMG
+      EWHWKFVQSGVQSXMGVNWKFWSVRWKGWTVRFGVSURVTWAWBWC $.
+  $}
+
+  ${
+    $d p W $.
+    pamnrnlt0.b $e |- B = ( Base ` W ) $.
+    pamnrnlt0.z $e |- .0. = ( 0g ` W ) $.
+    pamnrnlt0.l $e |- .< = ( lt ` W ) $.
+    pamnrnlt0.s $e |- ( ph -> W e. SRing ) $.
+    pamnrnlt0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, no element is
+       below zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrnlt0 $p |- ( ( ph /\ X e. B ) -> -. X .< .0. ) $=
+      ( wcel wa wbr wceq simpr adantr jca cv cmodn cpamn wral w3a wi csrg simpl
+      syl srg0cl 3jca pamnmlttr syl2anc mpd eqbrtrd wo pamnm0le mpjaodan wn
+      pamnmltirr pm2.65da ) AEBMZNZEFCOZFFCOZVBVCNZFECOZVDFEPZVEVFNZVFVCNZVDVHV
+      FVCVEVFQVEVCVFVBVCQZRSVHFBMZDGTUAOGUBUCZNZVKVAVKUDVIVDUEVEVMVFVEVKVLVBVKV
+      CVBDUFMZVKVBAVNAVAUGZKUHBDFHIUIUHRZVEAVLVBAVCVORLUHSZRVHVKVAVKVEVKVFVPRZV
+      EVAVFVBVAVCAVAQRZRVRUJBCDFEFFGHIJUKULUMVEVGNFEFCVEVGQVEVCVGVJRUNVEVMVAVFV
+      GUOVQVSBCDEFGHIJUPULUQVEVMVKVDURVQVPBCDFFGHIJUSULUT $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .0. $.
+    $d z .1. $.
+    $d z .< $.
+    pamnrltp1.b $e |- B = ( Base ` W ) $.
+    pamnrltp1.p $e |- .+ = ( +g ` W ) $.
+    pamnrltp1.z $e |- .0. = ( 0g ` W ) $.
+    pamnrltp1.o $e |- .1. = ( 1r ` W ) $.
+    pamnrltp1.l $e |- .< = ( lt ` W ) $.
+    pamnrltp1.s $e |- ( ph -> W e. SRing ) $.
+    pamnrltp1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       below the successor of ` Y ` is below ` Y ` or equal to it:  nothing
+       lies strictly between an element and its successor.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrltp1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< ( Y .+ .1. ) ->
+        ( X .< Y \/ X = Y ) ) ) $=
+      ( wcel w3a co wbr wceq wo wa cv cmodn cpamn wral csrg simp1 syl srg0cl
+      adantr jca simp2 simp3 pamnmlttri syl2anc wn wi vz wrex simpr pamnmaddeq
+      mpd srgidcl simpld 3jca pamnmaddlt pamnmaddcom breq12d mpbid simprd
+      breqtrd cmnd srgmnd mndcl syl3anc pamnmlttr oveq2d eqtrd pamnm1le
+      mpjaodan mndrid eqtr3d breq1d pamnm0le rexlimddv pamnmltirr pm2.65da
+      orel2 orim2d ex ) AGBRZHBRZSZGHECTZDUAZGHDUAZGHUBZUCZWPWRUDZWSWTHGDUAZUCZ
+      UCZXAXBIBRZFJUEUFUAJUGUHZUDZWNWOUDXEXBXFXGWPXFWRWPFUIRZXFWPAXIAWNWOUJZPUK
+      ZBFIKMULUKUMZXBAXGWPAWRXJUMZQUKUNXBWNWOWPWNWRAWNWOUOUMZWPWOWRAWNWOUPZUMZU
+      NBDFGHIJKMOUQURXBXDWTWSXBXCUSXDWTUTXBXCGGDUAZXBXCUDZVAUEZGDUAXSGUBUCZHXSC
+      TZGUBZUDZXQVABXRXCYCVABVBZXBXCVCZXRXHWOWNUDXCYDUTXRXFXGXBXFXCXLUMXRAXGXBA
+      XCXMUMQUKUNZXRWOWNXBWOXCXPUMZXBWNXCXNUMZUNVABCDFHGIJKLMOVDURVEXRXSBRZYCUD
+      ZUDZIXSDUAZXQIXSUBZYKYLUDZEXSDUAZXQEXSUBZYNYOUDZWRWQGDUAZUDZXQYQWRYRYNWRY
+      OYKWRYLXRWRYJXBWRXCWPWRVCUMUMUMZUMYQWQYAGDYQEHCTZXSHCTZDUAZWQYADUAYQYOUUC
+      YNYOVCYQXHEBRZYIWOSYOUUCUTYNXHYOYKXHYLXRXHYJYFUMZUMZUMZYQUUDYIWOYNUUDYOYK
+      UUDYLXRUUDYJXBUUDXCWPUUDWRWPXIUUDXKBFEKNVFUKZUMUMUMUMUMZYNYIYOYKYIYLYKYIY
+      CXRYJVCZVGZUMZUMZYNWOYOYKWOYLXRWOYJYGUMZUMUMZVHBCDFEXSIHJKLMOVIURVEYQUUAW
+      QUUBYADYQXHUUDWOUDUUAWQUBUUGYQUUDWOUUIUUOUNBCFEHIJKLMVJURYQXHYIWOUDUUBYAU
+      BUUGYQYIWOUUMUUOUNBCFXSHIJKLMVJURVKVLYNYBYOYKYBYLYKXTYBYKYIYCUUJVMVMZUMZU
+      MVNUNYQXHWNWQBRZWNSYSXQUTUUGYQWNUURWNYNWNYOYKWNYLXRWNYJYHUMUMUMZYNUURYOYK
+      UURYLXRUURYJXBUURXCWPUURWRWPFVORZWOUUDUURWPXIUUTXKFVPUKZXOUUHBCFHEKLVQVRU
+      MUMUMUMUMUUSVHBDFGWQIGJKMOVSURVEYNYPUDZGWQGDYNWRYPYTUMUVBWQYAGUVBEXSHCYNY
+      PVCVTYNYBYPUUQUMWAVNYNYLYOYPUCZYKYLVCYNXHYIYLUVCUTUUFUULBDEFXSIJKMNOWBURV
+      EWCYKYMUDZXCXQYKXCYMXRXCYJYEUMUMUVDHGGDUVDHYAGUVDHICTZHYAUVDUUTWOUVEHUBYK
+      UUTYMXRUUTYJXBUUTXCWPUUTWRUVAUMUMUMUMYKWOYMUUNUMBCFHIKLMWDURUVDIXSHCYKYMV
+      CVTWEYKYBYMUUPUMWAWFVLYKXHYIYLYMUCUUEUUKBDFXSIJKMOWGURWCWHXRXHWNXQUSYFYHB
+      DFGIJKMOWIURWJXCWTWKUKWLVEWM $.
+  $}
+
+  ${
+    $d p W $.
+    $d i x y $.
+    $d i x y ph $.
+    $d i x y B $.
+    $d i x y W $.
+    $d i x y X $.
+    $d i x y N $.
+    $d i x y .+ $.
+    $d i x y .0. $.
+    $d i x y .1. $.
+    $d i x y .< $.
+    pamnrltnumi.b $e |- B = ( Base ` W ) $.
+    pamnrltnumi.p $e |- .+ = ( +g ` W ) $.
+    pamnrltnumi.z $e |- .0. = ( 0g ` W ) $.
+    pamnrltnumi.o $e |- .1. = ( 1r ` W ) $.
+    pamnrltnumi.l $e |- .< = ( lt ` W ) $.
+    pamnrltnumi.s $e |- ( ph -> W e. SRing ) $.
+    pamnrltnumi.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( Lemma for ~ pamnrltnum :  in a model of PA minus ~ df-pamn which is a
+       semiring, an element below the value of the numeral of ` N ` is the
+       value of the numeral of a smaller number.  Proved by induction on ` N `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrltnumi $p |- ( ( ( ph /\ X e. B ) /\ N e. NN0 ) -> ( X .< ( N ( .g
+        ` W ) .1. ) -> E. i e. ( 0 ..^ N ) X = ( i ( .g ` W ) .1. ) ) ) $=
+      ( wcel wa vx cv cmg cfv co wbr wceq cc0 cfzo wrex wi vy c1 caddc oveq1
+      breq2d oveq2 rexeqdv imbi12d wn simpl simpr pamnrnlt0 syl2anc csrg syl
+      srgidcl eqid mulg0 mtbird pm2.21d cn0 adantr mpd wss simplr fzossfzop1
+      ssrexv fzonn0p1 eqeq2d rspcev wo cmnd simpll simpld srgmnd mulgnn0p1
+      syl3anc breqtrd simprd mulgnn0cl pamnrltp1 mpjaodan ex nn0indd ) AIBSZTZI
+      UAUBZEHUCUDZUEZDUFZIFUBZEWSUEZUGZFUHWRUIUEZUJZUKIUHEWSUEZDUFZXDFUHUHUIUEZ
+      UJZUKIULUBZEWSUEZDUFZXDFUHXKUIUEZUJZUKZIXKUMUNUEZEWSUEZDUFZXDFUHXQUIUEZUJ
+      ZUKIGEWSUEZDUFZXDFUHGUIUEZUJZUKUAULGWRUHUGZXAXHXFXJYFWTXGIDWRUHEWSUOUPYFX
+      DFXEXIWRUHUHUIUQURUSWRXKUGZXAXMXFXOYGWTXLIDWRXKEWSUOUPYGXDFXEXNWRXKUHUIUQ
+      URUSWRXQUGZXAXSXFYAYHWTXRIDWRXQEWSUOUPYHXDFXEXTWRXQUHUIUQURUSWRGUGZXAYCXF
+      YEYIWTYBIDWRGEWSUOUPYIXDFXEYDWRGUHUIUQURUSWQXHXJWQXHIJDUFZWQAWPYJUTAWPVAZ
+      AWPVBABDHIJKLNPQRVCVDWQXGJIDWQEBSZXGJUGWQHVESZYLWQAYMYKQVFBHELOVGZVFBWSHE
+      JLNWSVHZVIVFUPVJVKWQXKVLSZTZXPTZXSYAYRXSTZXMYAIXLUGZYSXMTZXOYAUUAXMXOYSXM
+      VBYSXPXMYRXPXSYQXPVBVMVMVNUUAXNXTVOZXOYAUKUUAYPUUBYSYPXMYRYPXSWQYPXPVPVMZ
+      VMXKVQVFXDFXNXTVRVFVNYSYTTZXKXTSZYTYAUUDYPUUEYSYPYTUUCVMXKVSVFYSYTVBXDYTF
+      XKXTXBXKUGXCXLIXBXKEWSUOVTWAVDYSIXLECUEZDUFZXMYTWBZYSIXRUUFDYRXSVBYSHWCSZ
+      YPYLXRUUFUGYSYMUUIYSAYMYRAXSYRAWPWQYPXPWDZWEVMZQVFZHWFVFZUUCYSYMYLUULYNVF
+      ZBCWSHXKELYOMWGWHWIYSAWPXLBSZUUGUUHUKUUKYRWPXSYRAWPUUJWJVMYSUUIYPYLUUOUUM
+      UUCUUNBWSHXKELYOWKWHABCDEHIXLJKLMNOPQRWLWHVNWMWNWO $.
+  $}
+
+  ${
+    $d p W $.
+    $d i ph $.
+    $d i B $.
+    $d i W $.
+    $d i X $.
+    $d i N $.
+    $d i .+ $.
+    $d i .0. $.
+    $d i .1. $.
+    $d i .< $.
+    pamnrltnum.b $e |- B = ( Base ` W ) $.
+    pamnrltnum.p $e |- .+ = ( +g ` W ) $.
+    pamnrltnum.z $e |- .0. = ( 0g ` W ) $.
+    pamnrltnum.o $e |- .1. = ( 1r ` W ) $.
+    pamnrltnum.l $e |- .< = ( lt ` W ) $.
+    pamnrltnum.s $e |- ( ph -> W e. SRing ) $.
+    pamnrltnum.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the elements
+       below the value of the numeral of ` N ` are exactly the values of the
+       numerals of the numbers below ` N ` .  This is the fact behind the axiom
+       ~ rznbor of Cobham's theory.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pamnrltnum $p |- ( ( ph /\ X e. B /\ N e. NN0 ) -> ( X .< ( N ( .g ` W
+        ) .1. ) <-> E. i e. ( 0 ..^ N ) X = ( i ( .g ` W ) .1. ) ) ) $=
+      ( wcel cn0 w3a cmg cfv co wbr cv wceq cc0 cfzo wrex wa wi simp1 simp2 jca
+      simp3 pamnrltnumi syl2anc clt simpr elfzolt2 syl adantr elfzonn0
+      pamnrnumlt syl3anc mpd breq1 biimprcd rexlimdva impbid ) AIBSZGTSZUAZIGEH
+      UBUCZUDZDUEZIFUFZEVOUDZUGZFUHGUIUDZUJZVNAVLUKVMVQWBULVNAVLAVLVMUMZAVLVMUN
+      UOAVLVMUPZABCDEFGHIJKLMNOPQRUQURVNVTVQFWAVNVRWASZUKZVSVPDUEZVTVQULWFVRGUS
+      UEZWGWFWEWHVNWEUTZVRUHGVAVBWFAVRTSZVMWHWGULVNAWEWCVCWFWEWJWIVRGVDVBVNVMWE
+      WDVCABCDEVRGHJKLMNOPQRVEVFVGVTVQWGIVSVPDVHVIVBVJVK $.
+  $}
+
+  ${
+    $d i x y $.
+    $d i x y A $.
+    $d i x y B $.
+    $d i x y F $.
+    $d i x y N $.
+    $d i x y W $.
+    $( In a semiring, the formula ~ df-born at ` N ` holds of a value ` A `
+       of the bound variable of index zero exactly when ` A ` is the value of
+       the numeral of a number below ` N ` .  This generalizes ~ rznmborstd .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrbor $p |- ( ( W e. SRing /\ ( A e. ( Base ` W ) /\ B e. ( ( Base `
+        W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0 ) ) /\ N e. NN0 ) -> ( ( A
+        Consn B ) ( ( Satn ` W ) ` ( BOrn ` N ) ) F <-> E. i e. ( 0 ..^ N ) A =
+        ( i ( .g ` W ) ( 1r ` W ) ) ) ) $=
+      ( csrg wcel cbs cfv cn0 cmap co w3a cconsn cborn csatn wbr cv cur cmg
+      wceq cc0 cfzo wrex wb wa vx wi vy c1 caddc fveq2 fveq2d breqd oveq2
+      rexeqdv bibi12d imbi2d cbotn0 cvv wn simpl elex syl satnbotb born0 fveq2i
+      breqi a1i mtbird c0 rex0 fzo0 rexeqi mtbir 2falsed wo cbvar cnumn ceqn
+      corn adantr bornp1 simpr simpld csform sformss bornsform sselid 0nn0
+      tcbvarcl ax-mp numnnn0 fceqnn0 syl2anc satnorb syl3anc mpd ctvaln satneqb
+      simprd simp1d simp2d consncl simp3d jca biantrurd bitr4d tvalnbvar consn0
+      eqtrd stdnnum eqeq12d bitrd orbi12d 3bitrd csn cun cuz elnn0uz sylib
+      fzosplitsn rexun oveq1 eqeq2d rexsng orbi2d ex nn0ind impcom 3impa ) FGHZ
+      AFIJZHZBYNKLMZHZDYPHZNZEKHZABOMZDEPJZFQJZJZRZACSZFTJZFUAJZMZUBZCUCEUDMZUE
+      ZUFZYTYMYSUGZUUMUUNUUADUHSZPJZUUCJZRZUUJCUCUUOUDMZUEZUFZUIUUNUUADUCPJZUUC
+      JZRZUUJCUCUCUDMZUEZUFZUIUUNUUADUJSZPJZUUCJZRZUUJCUCUVHUDMZUEZUFZUIZUUNUUA
+      DUVHUKULMZPJZUUCJZRZUUJCUCUVPUDMZUEZUFZUIZUUNUUMUIUHUJEUUOUCUBZUVAUVGUUNU
+      WDUURUVDUUTUVFUWDUUQUVCUUADUWDUUPUVBUUCUUOUCPUMUNUOUWDUUJCUUSUVEUUOUCUCUD
+      UPUQURUSUUOUVHUBZUVAUVNUUNUWEUURUVKUUTUVMUWEUUQUVJUUADUWEUUPUVIUUCUUOUVHP
+      UMUNUOUWEUUJCUUSUVLUUOUVHUCUDUPUQURUSUUOUVPUBZUVAUWBUUNUWFUURUVSUUTUWAUWF
+      UUQUVRUUADUWFUUPUVQUUCUUOUVPPUMUNUOUWFUUJCUUSUVTUUOUVPUCUDUPUQURUSUUOEUBZ
+      UVAUUMUUNUWGUURUUEUUTUULUWGUUQUUDUUADUWGUUPUUBUUCUUOEPUMUNUOUWGUUJCUUSUUK
+      UUOEUCUDUPUQURUSUUNUVDUVFUUNUVDUUADUTUUCJZRZUUNFVAHZUWIVBUUNYMUWJYMYSVCFG
+      VDZVEUUADVAFVFVEUVDUWIUFUUNUUADUVCUWHUVBUTUUCVGVHVIVJVKUVFVBUUNUVFUUJCVLU
+      EUUJCVMUUJCUVEVLUCVNVOVPVJVQUVHKHZUVOUWCUWLUVOUGZUUNUWBUWMUUNUGZUVSUVMAUV
+      HUUGUUHMZUBZVRZUWAUWNUVSUUADUVIUCVSJZUVHVTJZWAMZWBMZUUCJZRZUVKUUADUWTUUCJ
+      RZVRZUWQUWNUVRUXBUUADUWNUVQUXAUUCUWNUWLUVQUXAUBUWMUWLUUNUWLUVOVCWCZUVHWDV
+      EUNUOUWNUWJUVIKHUWTKHZUXCUXEUFUWNYMUWJUWNYMYSUWMUUNWEZWFZUWKVEZUWNUKWGJZK
+      UVIUKWHUWNUWLUVIUXKHUXFUVHWIVEWJUWNUWRKHZUWSKHZUXGUXLUWNUCKHZUXLWKUCWLWMV
+      JZUWNUWLUXMUXFUVHWNVEZUWRUWSWOWPUVIUUAUWTDVAFWQWRUWNUVKUVMUXDUWPUWNUUNUVN
+      UXHUWMUVOUUNUWLUVOWEWCWSUWNUXDUUADUWRFWTJZJMZUUADUWSUXQJMZUBZUWPUWNUXDUUA
+      YPHZYRUGZUXTUGZUXTUWNUWJUXLUXMUXDUYCUFUXJUXOUXPUWRUUAUWSDVAFXAWRUWNUYBUXT
+      UWNUYAYRUWNYOYQUYAUWNYOYQYRUWNYMYSUXHXBZXCZUWNYOYQYRUYDXDZABYNXEWPUWNYOYQ
+      YRUYDXFXGZXHXIUWNUXRAUXSUWOUWNUXRUCUUAJZAUWNUWJUYBUXNUXRUYHUBUXJUYGUXNUWN
+      WKVJUCUUADVAFXJWRUWNYOYQUYHAUBUYEUYFABYNYPXKWPXLUWNYMUYBUWLUXSUWOUBUXIUYG
+      UXFUUADUVHFXMWRXNXOXPXQUWNUWAUUJCUVLUVHXRZXSZUEZUVMUUJCUYIUEZVRZUWQUWNUUJ
+      CUVTUYJUWNUVHUCXTJHZUVTUYJUBUWNUWLUYNUXFUVHYAYBUCUVHYCVEUQUYKUYMUFUWNUUJC
+      UVLUYIYDVJUWNUYLUWPUVMUWNUWLUYLUWPUFUXFUUJUWPCUVHKUUFUVHUBUUIUWOAUUFUVHUU
+      GUUHYEYFYGVEYHXQXIYIYIYJYKYL $.
+  $}
+
+  ${
+    $d b f i x $.
+    $d b f i x N $.
+    $d b f i x W $.
+    $d b f i x p $.
+    $d p W $.
+    $( The axiom ~ rznbor of Cobham's theory, saying that the elements below
+       the numeral of ` N ` are the smaller numerals, is true in every model of
+       PA minus ~ df-pamn which is a semiring.  This generalizes ~ rznmbor .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrmbor $p |- ( ( W e. SRing /\ A. p e. PAmn W |=n p /\ N e. NN0 ) ->
+        W |=n ( A.n ` ( ( ( ( BVar ` 0 ) <n ( Numn ` N ) ) ->n ( BOrn ` N ) )
+        /\n ( ( BOrn ` N ) ->n ( ( BVar ` 0 ) <n ( Numn ` N ) ) ) ) ) ) $=
+      ( csrg wcel cv cmodn wbr cpamn wral cn0 w3a cc0 cbvar cfv cnumn cltn co
+      cborn cimn cann caln vb vf csatn cbs cmap wa vx cconsn simpr wi vi cur
+      cmg wceq cfzo wrex ctvaln cplt wb simp1 adantr 0nn0 tcbvarcl ax-mp a1i
+      simp3 numnnn0 syl satnltb syl3anc simpld consncl syl2anc simprd jca
+      biantrurd bitr4d tvalnbvar consn0 eqtrd stdnnum breq12d simp2 cplusg c0g
+      eqid simpl pamnrltnum 3bitrd 3jca pamnrbor biimpd c1 csform csterm clt
+      0lt1 1nn0 stermbvar mp2an mpbir numnsterm sformlt mpbird bornsform
+      eqthnmim biimprd sformss lkndimcln sselid satnanb ralrimiva fcannn0
+      satnalb ralrimivva rznborsf modnsform ) BDEZBCFGHCIJZAKEZLZBMNOZAPOZQRZAS
+      OZTRZYGYFTRZUARZUBOZGHZUCFZUDFZYKBUEOZOHZUDBUFOZKUGRZJUCYRJZYCYPUCUDYRYRY
+      CYMYREZYNYREZUHZUHZYPUUBUIFZYMUJRZYNYJYOOHZUIYQJZUHZUUCUUBUUGYCUUBUKZUUCU
+      UFUIYQUUCUUDYQEZUHZUUFUUEYNYHYOOHZUUEYNYIYOOHZUHZUUKUULUUMUUKUULUUEYNYFYO
+      OHZUUEYNYGYOOHZULZUUKUUOUUPUUKUUOUUDUMFBUNOZBUOOZRUPUMMAUQRURZUUPUUKUUOUU
+      EYNYDBUSOZORZUUEYNYEUVAORZBUTOZHZUUDAUURUUSRZUVDHZUUTUUKUUOUUEYREZUUAUHZU
+      VEUHZUVEUUKXTYDKEZYEKEZUUOUVJVAUUCXTUUJYCXTUUBXTYAYBVBZVCZVCZUUCUVKUUJUVK
+      UUCMKEZUVKVDMVEVFVGZVCUUCUVLUUJUUCYBUVLYCYBUUBXTYAYBVHZVCZAVIVJZVCYDUUEYE
+      YNDBVKVLUUKUVIUVEUUKUVHUUAUUKUUJYTUVHUUCUUJUKZUUCYTUUJUUCYTUUAUUIVMVCZUUD
+      YMYQVNVOUUCUUAUUJUUCYTUUAUUIVPVCZVQZVRVSUUKUVBUUDUVCUVFUVDUUKUVBMUUEOZUUD
+      UUKXTUVIUVPUVBUWEUPUVOUWDUVPUUKVDVGMUUEYNDBVTVLUUKUUJYTUWEUUDUPUWAUWBUUDY
+      MYQYRWAVOWBUUKXTUVIYBUVCUVFUPUVOUWDUUCYBUUJUVSVCZUUEYNABWCVLWDUUKXTYAUHZU
+      UJYBUVGUUTVAUUKXTYAUVOUUCYAUUJYCYAUUBXTYAYBWEVCVCVQUWAUWFUWGYQBWFOZUVDUUR
+      UMABUUDBWGOZCYQWHUWHWHUWIWHUURWHUVDWHXTYAWIXTYAUKWJVLWKUUKXTUUJYTUUALYBUU
+      PUUTVAUVOUUKUUJYTUUAUWAUWBUWCWLUWFUUDYMUMYNABWMVLVSZWNUUKXTYFWOWPOZEZYGUW
+      KEZUHZUHZUVIUHUULUUQVAUUKUWOUVIUUKXTUWNUVOUUCUWNUUJUUCUWLUWMUUCUWLYDWOWQO
+      ZEZYEUWPEZUHZUUCUWQUWRUWQUUCUWQMWOWRHZWSWOKEZUVPUWQUWTVAWTVDMWOXAXBXCVGUU
+      CYBUXAUWRUVSUXAUUCWTVGZWOAXDVOVQUUCUXAUVKUVLUWLUWSVAUXBUVQUVTYDYEWOXEVLXF
+      ZUUCYBUWMUVSAXGVJZVQVCVQUWDVQYFUUEYGYNWODBXHVJXFUUKUUMUUPUUOULZUUKUUOUUPU
+      WJXIUUKXTUWMUWLUHZUHZUVIUHUUMUXEVAUUKUXGUVIUUKXTUXFUVOUUCUXFUUJUUCUWMUWLU
+      XDUXCVQVCVQUWDVQYGUUEYFYNWODBXHVJXFVQUUKXTYHKEZYIKEZUUFUUNVAUVOUUCUXHUUJU
+      UCUWKKYHWOXJZUUCUWLUWMYHUWKEUXCUXDYFYGWOXKVOXLZVCUUCUXIUUJUUCUWKKYIUXJUUC
+      UWMUWLYIUWKEUXDUXCYGYFWOXKVOXLZVCYHUUEYIYNDBXMVLXFXNVQUUCXTYJKEZYPUUHVAUV
+      NUUCUXHUXIUXMUXKUXLYHYIXOVOYJYMYNDBUIXPVOXFXQYCXTYKMWPOEZYLYSVAUVMYCYBUXN
+      UVRAXRVJYKUDMDBUCXSVOXF $.
+  $}
+
+  ${
+    $d b f $.
+    $d b f M $.
+    $d b f N $.
+    $d b f W $.
+    $( The sum of two numerals equals the numeral of the sum in every
+       semiring, by ~ mulgnn0dir .  This generalizes ~ stdnmpln .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrmpln $p |- ( ( W e. SRing /\ M e. NN0 /\ N e. NN0 ) -> W |=n ( ( (
+        Numn ` M ) +n ( Numn ` N ) ) =n ( Numn ` ( M + N ) ) ) ) $=
+      ( csrg wcel cn0 w3a cnumn cfv cpln co caddc ceqn cmodn wbr vb cv vf csatn
+      cbs cmap wral wa ctvaln wceq simpr cur cmg cplusg simp1 adantr simp2
+      numnnn0 syl simp3 jca tvalnpln syl3anc stdnnum oveq12d eqtrd nn0addcl
+      syl2anc cmnd srgmnd eqid srgidcl 3jca mulgnn0dir eqtr4d wb cn tcplnnn
+      nnnn0d satneqb mpbird ralrimivva cc0 csform csterm 0nn0 a1i numnsterm
+      stermplncl sformeq modnsform ) CDEZAFEZBFEZGZCAHIZBHIZJKZABLKZHIZMKZNOZPQ
+      ZRQZWPCSIIOZRCTIZFUAKZUBPXBUBZWJWTPRXBXBWJWRXBEWSXBEUCZUCZWTXDWRWSWMCUDIZ
+      IKZWRWSWOXFIKZUEZUCZXEXDXIWJXDUFZXEXGACUGIZCUHIZKZBXLXMKZCUIIZKZXHXEXGWRW
+      SWKXFIKZWRWSWLXFIKZXPKZXQXEWGXDWKFEZWLFEZUCXGXTUEWJWGXDWGWHWIUJZUKZXKXEYA
+      YBWJYAXDWJWHYAWGWHWIULZAUMUNZUKWJYBXDWJWIYBWGWHWIUOZBUMUNZUKUPWKWRWLWSDCU
+      QURXEXRXNXSXOXPXEWGXDWHXRXNUEYDXKWJWHXDYEUKZWRWSACUSURXEWGXDWIXSXOUEYDXKW
+      JWIXDYGUKZWRWSBCUSURUTVAXEXHWNXLXMKZXQXEWGXDWNFEZXHYKUEYDXKWJYLXDWJWHWIYL
+      YEYGABVBVCZUKWRWSWNCUSURXECVDEZWHWIXLXAEZGYKXQUEXEWGYNYDCVEUNXEWHWIYOYIYJ
+      XEWGYOYDXACXLXAVFZXLVFVGUNVHXAXPXMCABXLYPXMVFXPVFVIVCVAVJUPXEWGWMFEZWOFEZ
+      WTXJVKYDWJYQXDWJWMWJYAYBWMVLEYFYHWKWLVMVCVNZUKWJYRXDWJYLYRYMWNUMUNZUKWMWR
+      WOWSDCVOURVPVQWJWGWPVRVSIEZWQXCVKYCWJUUAWMVRVTIZEZWOUUBEZUCZWJUUCUUDWJWKU
+      UBEZWLUUBEZUUCWJWHVRFEZUUFYEUUHWJWAWBZVRAWCVCWJWIUUHUUGYGUUIVRBWCVCWKWLVR
+      WDVCWJYLUUHUUDYMUUIVRWNWCVCUPWJUUHYQYRUUAUUEVKUUIYSYTWMWOVRWEURVPWPRVRDCP
+      WFVCVP $.
+  $}
+
+  ${
+    $d b f $.
+    $d b f M $.
+    $d b f N $.
+    $d b f W $.
+    $( The product of two numerals equals the numeral of the product in
+       every semiring, by ~ pamnrnummul .  This generalizes ~ stdnmmun .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrmmun $p |- ( ( W e. SRing /\ M e. NN0 /\ N e. NN0 ) -> W |=n ( ( (
+        Numn ` M ) .n ( Numn ` N ) ) =n ( Numn ` ( M x. N ) ) ) ) $=
+      ( csrg wcel cn0 w3a cnumn cfv cmun co cmul ceqn cmodn wbr vb cv vf csatn
+      cbs cmap wral wa ctvaln wceq simpr cur cmg cmulr simp1 adantr simp2
+      numnnn0 syl simp3 jca tvalnmun syl3anc stdnnum oveq12d eqtrd nn0mulcl
+      syl2anc eqid pamnrnummul eqtr4d wb cn tcmunnn nnnn0d satneqb mpbird
+      ralrimivva cc0 csform csterm 0nn0 a1i numnsterm stermmuncl sformeq
+      modnsform ) CDEZAFEZBFEZGZCAHIZBHIZJKZABLKZHIZMKZNOZPQZRQZWLCSIIOZRCTIFUA
+      KZUBPWQUBZWFWPPRWQWQWFWNWQEWOWQEUCZUCZWPWSWNWOWICUDIZIKZWNWOWKXAIKZUEZUCZ
+      WTWSXDWFWSUFZWTXBACUGIZCUHIZKZBXGXHKZCUIIZKZXCWTXBWNWOWGXAIKZWNWOWHXAIKZX
+      KKZXLWTWCWSWGFEZWHFEZUCXBXOUEWFWCWSWCWDWEUJZUKZXFWTXPXQWFXPWSWFWDXPWCWDWE
+      ULZAUMUNZUKWFXQWSWFWEXQWCWDWEUOZBUMUNZUKUPWGWNWHWODCUQURWTXMXIXNXJXKWTWCW
+      SWDXMXIUEXSXFWFWDWSXTUKZWNWOACUSURWTWCWSWEXNXJUEXSXFWFWEWSYBUKZWNWOBCUSUR
+      UTVAWTXCWJXGXHKZXLWTWCWSWJFEZXCYFUEXSXFWFYGWSWFWDWEYGXTYBABVBVCZUKWNWOWJC
+      USURWTWCWDWEYFXLUEXSYDYEXKXGABCXKVDXGVDVEURVAVFUPWTWCWIFEZWKFEZWPXEVGXSWF
+      YIWSWFWIWFXPXQWIVHEYAYCWGWHVIVCVJZUKWFYJWSWFYGYJYHWJUMUNZUKWIWNWKWODCVKUR
+      VLVMWFWCWLVNVOIEZWMWRVGXRWFYMWIVNVPIZEZWKYNEZUCZWFYOYPWFWGYNEZWHYNEZYOWFW
+      DVNFEZYRXTYTWFVQVRZVNAVSVCWFWEYTYSYBUUAVNBVSVCWGWHVNVTVCWFYGYTYPYHUUAVNWJ
+      VSVCUPWFYTYIYJYMYQVGUUAYKYLWIWKVNWAURVLWLRVNDCPWBVCVL $.
+  $}
+
+  ${
+    $d m n p W $.
+    $( Every model of PA minus ~ df-pamn which is a semiring is a model of
+       Cobham's theory ~ df-rzn .  With the completeness theorem this gives
+       that PA minus proves every axiom of Cobham's theory, which is the
+       instance R0 of PA minus in the Foundation library for Lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrmrzn $p |- ( ( W e. SRing /\ A. p e. PAmn W |=n p ) -> A. p e. R0n
+        W |=n p ) $=
+      ( csrg wcel cv cmodn wbr cpamn wral wa crzn nfv nfra1 nfan ceqthn vm
+      cnumn cfv vn cpln co caddc ceqn wceq cn0 wrex wo cmun cmul cc0 cbvar cltn
+      cborn cimn cann caln rznel wi simpl eqthnmall syl rsp adantr simpr simpld
+      simprd pamnrmpln syl3anc breq2 biimprcd rexlimdvva jaod pamnrmmun
+      pamnrmbor rexlimdva syl5 ralrimi ) ACDZABEZFGZBHIZJZVTBKVRWABVRBLVTBHMNVS
+      KDVSODZVSPEZQRZSEZQRZTUAWDWFUBUAQRUCUAZUDZSUEUFPUEUFZUGZVSWEWGUHUAWDWFUIU
+      AQRUCUAZUDZSUEUFPUEUFZVSUJUKRWGULUAZWFUMRZUNUAWPWOUNUAUOUAUPRZUDZSUEUFZUG
+      ZUGWBVTVSPSUQWBWKVTWTWBWCVTWJWBVTBOIZWCVTURWBVRXAVRWAUSZABUTVAVTBOVBVAWBW
+      IVTPSUEUEWBWDUEDZWFUEDZJZJZAWHFGZWIVTURXFVRXCXDXGWBVRXEXBVCZXFXCXDWBXEVDZ
+      VEZXFXCXDXIVFZWDWFAVGVHWIVTXGVSWHAFVIVJVAVKVLWBWNVTWSWBWMVTPSUEUEXFAWLFGZ
+      WMVTURXFVRXCXDXLXHXJXKWDWFAVMVHWMVTXLVSWLAFVIVJVAVKWBWRVTSUEWBXDJZAWQFGZW
+      RVTURXMVRWAXDXNWBVRXDXBVCWBWAXDVRWAVDVCWBXDVDWFABVNVHWRVTXNVSWQAFVIVJVAVO
+      VLVLVPVQ $.
+  $}
+
   $c TFRewn $.
 
   $( Extend class notation with the constant ` TFRewn ` . $)

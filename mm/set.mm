@@ -421038,6 +421038,149 @@ $)
   $}
 
   ${
+    $d j k n F $.
+    $d j k n M $.
+    $d j k n Z $.
+    $d j k n ph $.
+    $d j k n $.
+    monoiuz.z $e |- Z = ( ZZ>= ` M ) $.
+    monoiuz.f $e |- ( ph -> F : Z --> Z ) $.
+    monoiuz.i $e |- ( ( ph /\ n e. Z ) -> ( F ` n ) < ( F ` ( n + 1 ) ) ) $.
+    $( If ` F ` is a strictly increasing map from an upper set of integers
+       to itself, then ` ( F `` k ) ` is at least ` j ` whenever ` k ` is.
+       This is the index form of Mathlib's StrictMono.tendsto__atTop, obtained
+       from ~ monoidle .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    monoiuz $p |- ( ( ( ph /\ j e. Z ) /\ k e. ( ZZ>= ` j ) ) -> ( F ` k )
+        e. ( ZZ>= ` j ) ) $=
+      ( cv wcel wa cuz cfv cz wbr eluzelz syl syl2anc cle simpr ad2antrr simplr
+      wf uztrn2 ffvelcdmd eleqtrdi c1 caddc co adantlr monoidle eluz2 syl3anbrc
+      clt uztrn ) ABKZGLZMZCKZURNOZLZMZVAEOZVANOLZVCVEVBLVDVAPLZVEPLZVAVEUAQVFV
+      DVCVGUTVCUBZURVARSVDVEFNOZLVHVDVEGVJVDGGVAEAGGEUEUSVCIUCZVDUSVCVAGLAUSVCU
+      DVIFVAURGHUFTZUGHUHFVERSVDDEFVAGHVKUTDKZGLZVMEOVMUIUJUKEOUPQZVCAVNVOUSJUL
+      ULVLUMVAVEUNUOVIVAVEURUQT $.
+  $}
+
+  ${
+    $d j k m n u $.
+    $d j k m n u F $.
+    $d j k m n u G $.
+    $d j k m n u J $.
+    $d j k m n u M $.
+    $d j k m n u P $.
+    $d j k m n u X $.
+    $d j k m n u Z $.
+    $d j k m n u ph $.
+    lmsubseq.z $e |- Z = ( ZZ>= ` M ) $.
+    lmsubseq.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    lmsubseq.m $e |- ( ph -> M e. ZZ ) $.
+    lmsubseq.f $e |- ( ph -> F : Z --> X ) $.
+    lmsubseq.g $e |- ( ph -> G : Z --> Z ) $.
+    lmsubseq.i $e |- ( ( ph /\ n e. Z ) -> ( G ` n ) < ( G ` ( n + 1 ) ) ) $.
+    lmsubseq.l $e |- ( ph -> F ( ~~>t ` J ) P ) $.
+    $( A subsequence of a convergent sequence in a topological space
+       converges to the same limit.  The index map ` G ` is strictly
+       increasing.  This combines Mathlib's Filter.Tendsto.comp and
+       StrictMono.tendsto__atTop.  Compare ~ lmcvg and ~ monoiuz .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lmsubseq $p |- ( ph -> ( F o. G ) ( ~~>t ` J ) P ) $=
+      ( vu vj cfv wcel vk vm ccom clm wbr cv cuz wral wrex wi eqidd lmbrf mpbid
+      wa monoiuz wceq fveq2 eleq1d syl ralrimdva reximdva imim2d ralimdv anim2d
+      rspcv mpd wf fco syl2anc fvco3 sylan mpbird ) ADEUCZBFUDSZUEBHTZBQUFZTZUA
+      UFZESZDSZVPTZUARUFZUGSZUHZRIUIZUJZQFUHZUNZAVOVQUBUFZDSZVPTZUBWCUHZRIUIZUJ
+      ZQFUHZUNZWHADBVNUEWPPAQWJBRUBDFGHIKJLMAWIITUNWJUKULUMAWOWGVOAWNWFQFAWMWEV
+      QAWLWDRIAWBITUNZWLWAUAWCWQVRWCTUNVSWCTWLWAUJARUACEGIJNOUOWKWAUBVSWCWIVSUP
+      WJVTVPWIVSDUQURVEUSUTVAVBVCVDVFAQVTBRUAVMFGHIKJLAIHDVGIIEVGZIHVMVGMNIIHDE
+      VHVIAWRVRITVRVMSVTUPNIIVRDEVJVKULVL $.
+  $}
+
+  ${
+    $d a b j k m n x $.
+    $d a b j k m n x D $.
+    $d a b j k m n x F $.
+    $d a b j k m n x G $.
+    $d a b j k m n x M $.
+    $d a b j k m n x X $.
+    $d a b j k m n x Z $.
+    $d a b j k m n x ph $.
+    causubseq.z $e |- Z = ( ZZ>= ` M ) $.
+    causubseq.d $e |- ( ph -> D e. ( *Met ` X ) ) $.
+    causubseq.m $e |- ( ph -> M e. ZZ ) $.
+    causubseq.f $e |- ( ph -> F : Z --> X ) $.
+    causubseq.g $e |- ( ph -> G : Z --> Z ) $.
+    causubseq.i $e |- ( ( ph /\ n e. Z ) -> ( G ` n ) < ( G ` ( n + 1 ) ) ) $.
+    causubseq.c $e |- ( ph -> F e. ( Cau ` D ) ) $.
+    $( A subsequence of a Cauchy sequence is Cauchy.  The index map ` G ` is
+       strictly increasing.  This combines Mathlib's CauchySeq.comp__tendsto
+       and StrictMono.tendsto__atTop.  Compare ~ cauf2 and ~ monoiuz .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    causubseq $p |- ( ph -> ( F o. G ) e. ( Cau ` D ) ) $=
+      ( vx vj cfv wcel clt vm vk va vb ccom ccau cv wbr cuz wral wrex crp cauf2
+      co mpbid wa monoiuz adantr adantlr wceq fveq2 oveq1d breq1d oveq2d rspc2v
+      wi syl2anc wf ad3antrrr simpllr simplr uztrn2 fvco3 simpr oveq12d sylibrd
+      ralrimdva reximdva ralimdv mpd fco mpbird ) ADEUEZBUFRZSUAUGZWCRZUBUGZWCR
+      ZBUNZPUGZTUHZUBQUGZUIRZUJZUAWMUJZQHUKZPULUJZAUCUGZDRZUDUGZDRZBUNZWJTUHZUD
+      WMUJUCWMUJZQHUKZPULUJZWQADWDSXFOAPBQUDUCDFGHIJKLUMUOAXEWPPULAXDWOQHAWLHSZ
+      UPZXDWNUAWMXHWEWMSZUPZXDWKUBWMXJWGWMSZUPZXDWEERZDRZWGERZDRZBUNZWJTUHZWKXL
+      XMWMSZXOWMSZXDXRVFXJXSXKAQUACEFHIMNUQURXHXKXTXIAQUBCEFHIMNUQUSXCXRXNXABUN
+      ZWJTUHUCUDXMXOWMWMWRXMUTZXBYAWJTYBWSXNXABWRXMDVAVBVCWTXOUTZYAXQWJTYCXAXPX
+      NBWTXODVAVDVCVEVGXLWIXQWJTXLWFXNWHXPBXLHHEVHZWEHSZWFXNUTAYDXGXIXKMVIZXLXG
+      XIYEAXGXIXKVJZXHXIXKVKFWEWLHIVLVGHHWEDEVMVGXLYDWGHSZWHXPUTYFXLXGXKYHYGXJX
+      KVNFWGWLHIVLVGHHWGDEVMVGVOVCVPVQVQVRVSVTAPBQUBUAWCFGHIJKAHGDVHYDHGWCVHLMH
+      HGDEWAVGUMWB $.
+  $}
+
+  ${
+    $d i n y $.
+    $d i n y F $.
+    $d i n y J $.
+    $d i n y K $.
+    $d i n y M $.
+    $d i n y P $.
+    $d i n y X $.
+    $d i n y Z $.
+    $d i n y ph $.
+    lmshft.z $e |- Z = ( ZZ>= ` M ) $.
+    lmshft.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    lmshft.m $e |- ( ph -> M e. ZZ ) $.
+    lmshft.f $e |- ( ph -> F : Z --> X ) $.
+    lmshft.k $e |- ( ph -> K e. NN0 ) $.
+    lmshft.l $e |- ( ph -> F ( ~~>t ` J ) P ) $.
+    $( A sequence shifted by ` K ` terms converges to the same limit.  This
+       is the forward direction of Mathlib's
+       Filter.tendsto__add__atTop__iff__nat, obtained from ~ lmsubseq .
+       Compare ~ climshft .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lmshft $p |- ( ph -> ( n e. Z |-> ( F ` ( n + K ) ) ) ( ~~>t ` J ) P )
+        $=
+      ( caddc co cfv wbr wcel vi vy cv cmpt ccom clm wa cuz cn0 eleqtrdi adantr
+      simpr uzaddcl syl2anc eleqtrrdi fmpttd c1 clt eluzelz zred ltp1d peano2re
+      cz syl nn0red ltadd1d mpbid eqid oveq1 fvmptd3 peano2uzs 3brtr4d lmsubseq
+      cr eqidd feqmptd fveq2 fmptco breq1d ) ADCICUCZFPQZUDZUEZBEUFRZSCIWADRZUD
+      ZBWDSABUADWBEGHIJKLMACIWAIAVTITZUGZWAGUHRZIWHVTWITFUITZWAWITWHVTIWIAWGULJ
+      UJAWJWGNUKFGVTUMUNJUOZUPAUAUCZITZUGZWLFPQZWLUQPQZFPQZWLWBRWPWBRURWNWLWPUR
+      SWOWQURSWNWLWNWLWNWLWITZWLVCTWNWLIWIAWMULZJUJZGWLUSVDUTZVAWNWLWPFXAWNWLVN
+      TWPVNTXAWLVBVDWNFAWJWMNUKZVEVFVGWNCWLWAWOIWBIWBVHZVTWLFPVIWSWNWOWIIWNWRWJ
+      WOWITWTXBFGWLUMUNJUOVJWNCWPWAWQIWBIXCVTWPFPVIWNWMWPITWSGWLIJVKVDZWNWQWIIW
+      NWPWITWJWQWITWNWPIWIXDJUJXBFGWPUMUNJUOVJVLOVMAWCWFBWDACUBIIWAUBUCZDRWEWBD
+      WKAWBVOAUBIHDMVPXEWADVQVRVSVG $.
+  $}
+
+  ${
     $d f x D $.  $d f x J $.  $d f x X $.  $d f x Y $.
     metsscmetcld.j $e |- J = ( MetOpen ` D ) $.
     $( A complete subspace of a metric space is closed in the parent space.

@@ -13,11 +13,6 @@ const axioms = [
   ("Infinity", "ax-inf", "An infinite set exists."),
   ("Choice", "ax-ac", "We can choose one element from each set in a family of nonempty sets.")
 ]
-const derived = [
-  ("Separation schema", "ax-sep", "axsep"),
-  ("Empty set", "ax-nul", "axnul"),
-  ("Pairing", "ax-pr", "axpr")
-]
 
 # Order from https://www.cs.ru.nl/~freek/100/ and set.mm proof labels from
 # https://us.metamath.org/mm_100.html. Multiple labels cover parts or variants.
@@ -163,20 +158,8 @@ adds these seven axioms to first-order logic with equality.</p>
   for (name, label, meaning) in axioms:
     let row = "<span>" & name & "</span><small>" & meaning & "</small><code>" & label & "</code>"
     result.add "<li>" & link(page(label, "Axiom"), row) & "</li>\n"
-  result.add "</ul>"
-
-  var consequences: string
-  for (name, label, proof) in derived:
-    let url = page(label, "Axiom")
-    if url.len == 0: continue
-    consequences.add "<li>" & link(url, name & " <code>" & label & "</code>")
-    if page(proof).len > 0: consequences.add link(page(proof), "Proof")
-    consequences.add "</li>\n"
-  if consequences.len > 0:
-    result.add "<p>In this formulation, the following axioms can be proved from the seven above.</p>" &
-      "<ul class=\"derived-list\">" & consequences & "</ul>"
   result.add """
-</section>
+</ul></section>
 <section class="reading-guide" aria-labelledby="theorems">
 <h2 id="theorems">100 mathematical theorems</h2>
 <p>The order follows Freek Wiedijk’s

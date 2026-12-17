@@ -201,7 +201,8 @@ class ExplorerTest(unittest.TestCase):
 
     def test_set_mm_reading_guide(self):
         # Resolve by label and assertion kind, even if the page numbers shift.
-        axioms = "ax-ext ax-rep ax-pow ax-un ax-reg ax-inf ax-ac ax-sep ax-nul ax-pr".split()
+        core = "ax-ext ax-rep ax-pow ax-un ax-reg ax-inf ax-ac".split()
+        axioms = core + ["ax-sep", "ax-nul", "ax-pr"]
         proofs = "axsep axnul axpr sqrt2irr ftc1 ftc2 broucube flt3 flt4".split()
         for extra in ([], ["earlier"]):
             labels = extra + axioms + ["fta"] + proofs
@@ -218,8 +219,15 @@ class ExplorerTest(unittest.TestCase):
             rows = re.findall(r'<li id="theorem-(\d+)">(.*?)</li>', html, re.S)
             self.assertEqual([int(number) for number, _ in rows], list(range(1, 101)))
             guide = html.split('id="zfc"')[1].split('id="contents"')[0]
-            for label in axioms + proofs:
-                self.assertIn(f'href="th{labels.index(label) + 1}.html"', guide)
+            zfc = guide.split("</section>")[0]
+            self.assertEqual(re.findall(r"<code>(.*?)</code>", zfc), core)
+            self.assertEqual(re.findall(r'href="(th[0-9]+[.]html)"', zfc),
+                             [f"th{labels.index(label) + 1}.html" for label in core])
+            self.assertNotIn("derived-list", guide)
+            for label in ["ax-sep", "ax-nul", "ax-pr", "axsep", "axnul", "axpr"]:
+                filename = f"th{labels.index(label) + 1}.html"
+                self.assertNotIn(f'href="{filename}"', guide)
+                self.assertIn(label, Page(self.site / filename).headings["h1"])
             self.assertNotIn(f'href="th{labels.index("fta") + 1}.html"', guide)
             for number, label in [(1, "sqrt2irr"), (15, "ftc1"), (15, "ftc2"),
                                   (33, "flt3"), (33, "flt4"), (36, "broucube")]:

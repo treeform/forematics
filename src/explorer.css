@@ -92,15 +92,14 @@ a:hover { text-decoration-thickness: .1em }
 .axiom-list a:hover span { text-decoration-thickness: .1em }
 .axiom-list small { font-size: .97rem; color: var(--ink) }
 .axiom-list code { text-align: right }
-.derived-list li, .theorem-list li > div {
+.theorem-list li > div {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: .2rem 1rem;
   padding: .43rem 0;
 }
-.derived-list a:first-child { display: flex; gap: .7rem; align-items: baseline }
-.derived-list a + a, .theorem-list span { font: .87rem/1.4 var(--sans); color: var(--muted) }
+.theorem-list span { font: .87rem/1.4 var(--sans); color: var(--muted) }
 .reading-guide .theorem-list { padding-left: 2.3rem }
 .theorem-list li::marker { color: var(--muted); font-variant-numeric: tabular-nums }
 .theorem-list span { flex-shrink: 0; text-align: right }

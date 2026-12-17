@@ -571971,6 +571971,1015 @@ $(
   ~ bj-babygodel , which states the same argument with a connective on wffs.
 $)
 
+  ${
+    $d x y A $.
+    $d x y C $.
+    $d x y I $.
+    $d x y P $.
+    $d x y S $.
+    $d x y ph $.
+    aprvmp.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P )
+      -> y e. P ) ) $.
+    aprvmp.ha $e |- ( ph -> A e. S ) $.
+    aprvmp.hc $e |- ( ph -> C e. S ) $.
+    aprvmp.h1 $e |- ( ph -> A e. P ) $.
+    aprvmp.h2 $e |- ( ph -> ( A I C ) e. P ) $.
+    $( Modus ponens in an abstract Hilbert system: the set ` P ` of provable
+       sentences among the sentences ` S ` is closed under detachment along the
+       implication operation ` I ` .  Used for the abstract form of the
+       incompleteness theorems.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvmp $p |- ( ph -> C e. P ) $=
+      ( wcel co wa cv wi wral eleq1d jca id oveq1d anbi12d imbi1d oveq2d anbi2d
+      wceq imbi12d rspc2v syl2anc mpd ) ADFNZDEHOZFNZPZEFNZAUMUOLMUAABQZFNZURCQ
+      ZHOZFNZPZUTFNZRZCGSBGSZUPUQRZIADGNEGNVFVGRJKVEVGUMDUTHOZFNZPZVDRBCDEGGURD
+      UHZVCVJVDVKUSUMVBVIVKURDFVKUBZTVKVAVHFVKURDUTHVLUCTUDUEUTEUHZVJUPVDUQVMVI
+      UOUMVMVHUNFVMUTEDHVMUBZUFTUGVMUTEFVNTUIUJUKULUL $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y C $.
+    $d x y I $.
+    $d x y P $.
+    $d x y S $.
+    $d x y ph $.
+    aprvk.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvk.ha $e |- ( ph -> A e. S ) $.
+    aprvk.hc $e |- ( ph -> C e. S ) $.
+    $( Instance of the axiom K, ` ( A I ( C I A ) ) ` , of an abstract
+       Hilbert system with implication ` I ` and provable sentences ` P ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvk $p |- ( ph -> ( A I ( C I A ) ) e. P ) $=
+      ( cv co wcel wral wi wceq id oveq2d eleq1d oveq12d oveq1d rspc2v syl2anc
+      mpd ) ABLZCLZUFHMZHMZFNZCGOBGOZDEDHMZHMZFNZIADGNEGNUKUNPJKUJUNDUGDHMZHMZF
+      NBCDEGGUFDQZUIUPFUQUFDUHUOHUQRZUQUFDUGHURSUATUGEQZUPUMFUSUOULDHUSUGEDHUSR
+      UBSTUCUDUE $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z C $.
+    $d x y z D $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvs.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) ) I
+      ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvs.ha $e |- ( ph -> A e. S ) $.
+    aprvs.hc $e |- ( ph -> C e. S ) $.
+    aprvs.hd $e |- ( ph -> D e. S ) $.
+    $( Instance of the axiom S (self-distributivity of implication) of an
+       abstract Hilbert system with implication ` I ` and provable sentences `
+       P ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvs $p |- ( ph -> ( ( A I ( C I D ) ) I ( ( A I C ) I ( A I D ) ) )
+        e. P ) $=
+      ( cv co wcel oveq1d oveq12d oveq2d wral wi wceq eleq1d rspc3v syl3anc mpd
+      id ) ABOZCOZDOZJPZJPZUIUJJPZUIUKJPZJPZJPZHQZDIUACIUABIUAZEFGJPZJPZEFJPZEG
+      JPZJPZJPZHQZKAEIQFIQGIQUSVFUBLMNURVFEULJPZEUJJPZEUKJPZJPZJPZHQEFUKJPZJPZV
+      BVIJPZJPZHQBCDEFGIIIUIEUCZUQVKHVPUMVGUPVJJVPUIEULJVPUHZRVPUNVHUOVIJVPUIEU
+      JJVQRVPUIEUKJVQRSSUDUJFUCZVKVOHVRVGVMVJVNJVRULVLEJVRUJFUKJVRUHZRTVRVHVBVI
+      JVRUJFEJVSTRSUDUKGUCZVOVEHVTVMVAVNVDJVTVLUTEJVTUKGFJVTUHZTTVTVIVCVBJVTUKG
+      EJWATTSUDUEUFUG $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvid.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvid.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P )
+      -> y e. P ) ) $.
+    aprvid.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvid.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) ) I
+      ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvid.ha $e |- ( ph -> A e. S ) $.
+    $( Every sentence implies itself in an abstract Hilbert system with the
+       axioms K and S, see ~ aprvk and ~ aprvs .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvid $p |- ( ph -> ( A I A ) e. P ) $=
+      ( co fovcdmd aprvk aprvs aprvmp ) ABCEEEHNZHNZSFGHJAESGGGHIMAEEGGGHIMMOZO
+      ZUAABCEEFGHKMMPABCESEHNZHNTSHNFGHJAEUCGGGHIMASEGGGHIUAMOOATSGGGHIUBUAOABC
+      ESFGHKMUAPABCDESEFGHLMUAMQRR $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y C $.
+    $d x y I $.
+    $d x y P $.
+    $d x y S $.
+    $d x y ph $.
+    aprva1d.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprva1d.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprva1d.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprva1d.ha $e |- ( ph -> A e. S ) $.
+    aprva1d.hc $e |- ( ph -> C e. S ) $.
+    aprva1d.h1 $e |- ( ph -> C e. P ) $.
+    $( Weakening in an abstract Hilbert system: a provable sentence is
+       implied by any sentence.  Compare ~ a1d .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprva1d $p |- ( ph -> ( A I C ) e. P ) $=
+      ( co fovcdmd aprvk aprvmp ) ABCEDEHOFGHJMADEGGGHILMPNABCEDFGHKMLQR $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z C $.
+    $d x y z D $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvmpd.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvmpd.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvmpd.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) )
+      I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvmpd.ha $e |- ( ph -> A e. S ) $.
+    aprvmpd.hc $e |- ( ph -> C e. S ) $.
+    aprvmpd.hd $e |- ( ph -> D e. S ) $.
+    aprvmpd.h1 $e |- ( ph -> ( A I ( C I D ) ) e. P ) $.
+    aprvmpd.h2 $e |- ( ph -> ( A I C ) e. P ) $.
+    $( Modus ponens under an antecedent in an abstract Hilbert system.
+       Compare ~ mpd .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvmpd $p |- ( ph -> ( A I D ) e. P ) $=
+      ( co fovcdmd aprvs aprvmp ) ABCEFJSZEGJSZHIJLAEFIIIJKNOTZAEGIIIJKNPTZRABC
+      EFGJSZJSUCUDJSHIJLAEUGIIIJKNAFGIIIJKOPTTAUCUDIIIJKUEUFTQABCDEFGHIJMNOPUAU
+      BUB $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z C $.
+    $d x y z D $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvsyl.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvsyl.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvsyl.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvsyl.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) )
+      I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvsyl.ha $e |- ( ph -> A e. S ) $.
+    aprvsyl.hc $e |- ( ph -> C e. S ) $.
+    aprvsyl.hd $e |- ( ph -> D e. S ) $.
+    aprvsyl.h1 $e |- ( ph -> ( A I C ) e. P ) $.
+    aprvsyl.h2 $e |- ( ph -> ( C I D ) e. P ) $.
+    $( Transitivity of implication (syllogism) in an abstract Hilbert
+       system.  Compare ~ syl .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvsyl $p |- ( ph -> ( A I D ) e. P ) $=
+      ( co fovcdmd aprva1d aprvmpd ) ABCDEFGHIJKLNOPQABCEFGJTHIJKLMOAFGIIIJKPQU
+      ASUBRUC $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z C $.
+    $d x y z D $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvcom.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvcom.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvcom.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvcom.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) )
+      I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvcom.ha $e |- ( ph -> A e. S ) $.
+    aprvcom.hc $e |- ( ph -> C e. S ) $.
+    aprvcom.hd $e |- ( ph -> D e. S ) $.
+    aprvcom.h1 $e |- ( ph -> ( A I ( C I D ) ) e. P ) $.
+    $( Swapping the antecedents of a provable implication in an abstract
+       Hilbert system.  Compare ~ com12 .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvcom $p |- ( ph -> ( C I ( A I D ) ) e. P ) $=
+      ( co fovcdmd aprvk aprvs aprvmp aprvsyl ) ABCDFEFJSZEGJSZHIJKLMNPAEFIIIJK
+      OPTZAEGIIIJKOQTZABCFEHIJMPOUAABCEFGJSZJSUEUFJSHIJLAEUIIIIJKOAFGIIIJKPQTTA
+      UEUFIIIJKUGUHTRABCDEFGHIJNOPQUBUCUD $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z C $.
+    $d x y z D $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvim1.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvim1.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvim1.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvim1.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) )
+      I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvim1.ha $e |- ( ph -> A e. S ) $.
+    aprvim1.hc $e |- ( ph -> C e. S ) $.
+    aprvim1.hd $e |- ( ph -> D e. S ) $.
+    aprvim1.h1 $e |- ( ph -> ( A I C ) e. P ) $.
+    $( A provable implication ` ( A I C ) ` gives the provable implication `
+       ( ( C I D ) I ( A I D ) ) ` in an abstract Hilbert system.  Compare ~
+       imim1i .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvim1 $p |- ( ph -> ( ( C I D ) I ( A I D ) ) e. P ) $=
+      ( co fovcdmd aprvs aprva1d aprvk aprvmpd ) ABCDFGJSZEFJSZEGJSZHIJKLNAFGII
+      IJKPQTZAEFIIIJKOPTZAEGIIIJKOQTZABCDUEEUEJSZUFUGJSZHIJKLNUHAEUEIIIJKOUHTZA
+      UFUGIIIJKUIUJTZABCUEUKULJSHIJKLMUHAUKULIIIJKUMUNTABCDEFGHIJNOPQUAUBABCUEE
+      HIJMUHOUCUDABCUEUFHIJKLMUHUIRUBUD $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x P $.
+    $d x ph $.
+    aprvd1.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvd1.h1 $e |- ( ph -> A e. P ) $.
+    $( Instance of the derivability condition D1 for an abstract provability
+       operator ` B ` : if ` A ` is provable then so is ` ( B `` A ) ` , the
+       sentence stating that ` A ` is provable.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvd1 $p |- ( ph -> ( B ` A ) e. P ) $=
+      ( cv cfv wcel wral wi wceq id fveq2d eleq1d rspcv syl mpd ) ABHZDIZEJZBEK
+      ZCDIZEJZFACEJUCUELGUBUEBCETCMZUAUDEUFTCDUFNOPQRS $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $d x y I $.
+    $d x y P $.
+    $d x y S $.
+    $d x y ph $.
+    aprvd2.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B `
+      x ) I ( B ` y ) ) ) e. P ) $.
+    aprvd2.ha $e |- ( ph -> A e. S ) $.
+    aprvd2.hc $e |- ( ph -> C e. S ) $.
+    $( Instance of the derivability condition D2 for an abstract provability
+       operator ` B ` : provability is closed under modus ponens, provably.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvd2 $p |- ( ph -> ( ( B ` ( A I C ) ) I ( ( B ` A ) I ( B ` C ) ) )
+        e. P ) $=
+      ( cv co cfv wcel wral wceq id fveq2d oveq1d oveq12d eleq1d oveq2d syl2anc
+      wi rspc2v mpd ) ABMZCMZINZEOZUIEOZUJEOZINZINZGPZCHQBHQZDFINZEOZDEOZFEOZIN
+      ZINZGPZJADHPFHPURVEUFKLUQVEDUJINZEOZVAUNINZINZGPBCDFHHUIDRZUPVIGVJULVGUOV
+      HIVJUKVFEVJUIDUJIVJSZUATVJUMVAUNIVJUIDEVKTUAUBUCUJFRZVIVDGVLVGUTVHVCIVLVF
+      USEVLUJFDIVLSZUDTVLUNVBVAIVLUJFEVMTUDUBUCUGUEUH $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x I $.
+    $d x P $.
+    $d x S $.
+    $d x ph $.
+    aprvd3.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e. P )
+      $.
+    aprvd3.ha $e |- ( ph -> A e. S ) $.
+    $( Instance of the derivability condition D3 for an abstract provability
+       operator ` B ` : provability is provably provable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aprvd3 $p |- ( ph -> ( ( B ` A ) I ( B ` ( B ` A ) ) ) e. P ) $=
+      ( cv cfv co wcel wral wi wceq id fveq2d oveq12d eleq1d rspcv syl mpd ) AB
+      JZDKZUEDKZGLZEMZBFNZCDKZUJDKZGLZEMZHACFMUIUMOIUHUMBCFUDCPZUGULEUNUEUJUFUK
+      GUNUDCDUNQRZUNUEUJDUORSTUAUBUC $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $d x y I $.
+    $d x y P $.
+    $d x y S $.
+    $d x y ph $.
+    aprvmono.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvmono.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvmono.hb $e |- ( ph -> B : S --> S ) $.
+    aprvmono.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvmono.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvmono.ha $e |- ( ph -> A e. S ) $.
+    aprvmono.hc $e |- ( ph -> C e. S ) $.
+    aprvmono.h1 $e |- ( ph -> ( A I C ) e. P ) $.
+    $( An abstract provability operator satisfying the derivability
+       conditions D1 and D2 is monotone: a provable implication gives a
+       provable implication between the provability sentences.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aprvmono $p |- ( ph -> ( ( B ` A ) I ( B ` C ) ) e. P ) $=
+      ( co cfv ffvelcdmd fovcdmd aprvd1 aprvd2 aprvmp ) ABCDFIRZESDESZFESZIRGHI
+      KAHHUEELADFHHHIJOPUATAUFUGHHHIJAHHDELOTAHHFELPTUAABUEEGMQUBABCDEFGHINOPUC
+      UD $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z B $.
+    $d x y z I $.
+    $d x y z K $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvbb.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvbb.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P )
+      -> y e. P ) ) $.
+    aprvbb.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvbb.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) ) I
+      ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvbb.hb $e |- ( ph -> B : S --> S ) $.
+    aprvbb.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvbb.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B `
+      x ) I ( B ` y ) ) ) e. P ) $.
+    aprvbb.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e. P )
+      $.
+    aprvbb.hkk $e |- ( ph -> K e. S ) $.
+    aprvbb.ha $e |- ( ph -> A e. S ) $.
+    aprvbb.hk1 $e |- ( ph -> ( K I ( ( B ` K ) I A ) ) e. P ) $.
+    $( If ` K ` provably implies that its own provability implies ` A ` ,
+       then the provability of ` K ` provably implies the provability of ` A `
+       .  This is the main lemma for Loeb's theorem ~ aprvloebd and the second
+       incompleteness theorem ~ aprvinc2 .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvbb $p |- ( ph -> ( ( B ` K ) I ( B ` A ) ) e. P ) $=
+      ( cfv ffvelcdmd co fovcdmd aprvmono aprvd2 aprvsyl aprvd3 aprvmpd ) ABCDJ
+      FUBZUKFUBZEFUBZGHIKLNAHHJFOSUCZAHHUKFOUNUCZAHHEFOTUCZABCDUKUKEIUDZFUBULUM
+      IUDGHIKLMNUNAHHUQFOAUKEHHHIKUNTUEZUCAULUMHHHIKUOUPUEABCJFUQGHIKLOPQSURUAU
+      FABCUKFEGHIQUNTUGUHABJFGHIRSUIUJ $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z B $.
+    $d x y z I $.
+    $d x y z K $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvloebd.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvloebd.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvloebd.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvloebd.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvloebd.hb $e |- ( ph -> B : S --> S ) $.
+    aprvloebd.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvloebd.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvloebd.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e.
+      P ) $.
+    aprvloebd.hkk $e |- ( ph -> K e. S ) $.
+    aprvloebd.ha $e |- ( ph -> A e. S ) $.
+    aprvloebd.hk1 $e |- ( ph -> ( K I ( ( B ` K ) I A ) ) e. P ) $.
+    aprvloebd.hk2 $e |- ( ph -> ( ( ( B ` K ) I A ) I K ) e. P ) $.
+    aprvloebd.h1 $e |- ( ph -> ( ( B ` A ) I A ) e. P ) $.
+    $( Loeb's theorem in an abstract setting, deduction form: if a sentence
+       ` K ` is provably equivalent to ` ( ( B `` K ) I A ) ` and ` ( ( B `` A
+       ) I A ) ` is provable, then ` A ` is provable.  This is the abstract
+       form of Loeb's theorem in the Foundation library for Lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvloebd $p |- ( ph -> A e. P ) $=
+      ( cfv ffvelcdmd co fovcdmd aprvbb aprvsyl aprvmp aprvd1 ) ABCJFUDZEGHILAH
+      HJFOSUEZTABJFGPABCULEIUFJGHILAULEHHHIKUMTUGSABCDULEFUDEGHIKLMNUMAHHEFOTUE
+      TABCDEFGHIJKLMNOPQRSTUAUHUCUIZUBUJUKUNUJ $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z B $.
+    $d x y z I $.
+    $d x y z K $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvloeb.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvloeb.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvloeb.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvloeb.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) )
+      I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvloeb.hb $e |- ( ph -> B : S --> S ) $.
+    aprvloeb.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvloeb.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvloeb.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e. P
+      ) $.
+    aprvloeb.hkk $e |- ( ph -> K e. S ) $.
+    aprvloeb.ha $e |- ( ph -> A e. S ) $.
+    aprvloeb.hk1 $e |- ( ph -> ( K I ( ( B ` K ) I A ) ) e. P ) $.
+    aprvloeb.hk2 $e |- ( ph -> ( ( ( B ` K ) I A ) I K ) e. P ) $.
+    $( Loeb's theorem for an abstract provability operator ` B ` satisfying
+       the derivability conditions: if ` ( B `` A ) ` provably implies ` A ` ,
+       then ` A ` is provable.  The sentence ` K ` is a Kreisel fixed point of
+       ` ( ( B `` K ) I A ) ` .  See ~ aprvloebd .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aprvloeb $p |- ( ph -> ( ( ( B ` A ) I A ) e. P -> A e. P ) ) $=
+      ( cfv co wcel wa cxp wf adantr cv wi wral simpr aprvloebd ex ) AEFUCEIUDG
+      UEZEGUEAUPUFBCDEFGHIJAHHUGHIUHUPKUIABUJZGUEUQCUJZIUDZGUEUFURGUEUKCHULBHUL
+      UPLUIAUQURUQIUDIUDGUECHULBHULUPMUIAUQURDUJZIUDIUDUSUQUTIUDIUDIUDGUEDHULCH
+      ULBHULUPNUIAHHFUHUPOUIAUQFUCZGUEBGULUPPUIAUSFUCVAURFUCIUDIUDGUECHULBHULUP
+      QUIAVAVAFUCIUDGUEBHULUPRUIAJHUEUPSUIAEHUEUPTUIAJJFUCEIUDZIUDGUEUPUAUIAVBJ
+      IUDGUEUPUBUIAUPUMUNUO $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z B $.
+    $d x y z I $.
+    $d x y z K $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z ph $.
+    aprvfloeb.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvfloeb.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvfloeb.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvfloeb.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvfloeb.hb $e |- ( ph -> B : S --> S ) $.
+    aprvfloeb.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvfloeb.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvfloeb.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e.
+      P ) $.
+    aprvfloeb.hkk $e |- ( ph -> K e. S ) $.
+    aprvfloeb.ha $e |- ( ph -> A e. S ) $.
+    aprvfloeb.hk1 $e |- ( ph -> ( K I ( ( B ` K ) I A ) ) e. P ) $.
+    aprvfloeb.hk2 $e |- ( ph -> ( ( ( B ` K ) I A ) I K ) e. P ) $.
+    $( Formalized Loeb's theorem for an abstract provability operator: ` ( B
+       `` ( ( B `` A ) I A ) ) ` provably implies ` ( B `` A ) ` .  Compare ~
+       aprvloeb .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvfloeb $p |- ( ph -> ( ( B ` ( ( B ` A ) I A ) ) I ( B ` A ) ) e. P
+        ) $=
+      ( cfv co ffvelcdmd fovcdmd aprvbb aprvim1 aprvsyl aprvmono ) ABCDEFUCZEIU
+      DZFUCJFUCZUKGHIKLMNAHHULFOAUKEHHHIKAHHEFOTUEZTUFZUEAHHJFOSUEZUNABCULFJGHI
+      KLOPQUOSABCDULUMEIUDJGHIKLMNUOAUMEHHHIKUPTUFSABCDUMUKEGHIKLMNUPUNTABCDEFG
+      HIJKLMNOPQRSTUAUGZUHUBUIUJUQUI $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y I $.
+    $d x y K $.
+    $d x y P $.
+    $d x y S $.
+    $d x y ph $.
+    aprvgzd.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvgzd.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvgzd.hb $e |- ( ph -> B : S --> S ) $.
+    aprvgzd.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvgzd.hkk $e |- ( ph -> K e. S ) $.
+    aprvgzd.ha $e |- ( ph -> A e. S ) $.
+    aprvgzd.hk1 $e |- ( ph -> ( K I ( ( B ` K ) I A ) ) e. P ) $.
+    aprvgzd.h1 $e |- ( ph -> K e. P ) $.
+    $( If ` K ` provably implies that its own provability implies ` A ` ,
+       and ` K ` is provable, then ` A ` is provable.  Uses only the
+       derivability condition D1.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvgzd $p |- ( ph -> A e. P ) $=
+      ( cfv ffvelcdmd aprvmp aprvd1 co fovcdmd ) ABCIERZDFGHKAGGIELNSZOABIEFMQU
+      AABCIUDDHUBFGHKNAUDDGGGHJUEOUCQPTT $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y G $.
+    $d x y I $.
+    $d x y P $.
+    $d x y S $.
+    $d x y Z $.
+    $d x y ph $.
+    aprvinc1.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvinc1.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvinc1.hb $e |- ( ph -> B : S --> S ) $.
+    aprvinc1.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvinc1.hz $e |- ( ph -> Z e. S ) $.
+    aprvinc1.hg $e |- ( ph -> G e. S ) $.
+    aprvinc1.hg1 $e |- ( ph -> ( G I ( ( B ` G ) I Z ) ) e. P ) $.
+    $( First incompleteness theorem, first half, in the abstract form of the
+       Foundation library for Lean: if ` G ` is provably equivalent to ` ( ( B
+       `` G ) I Z ) ` (only one direction is used) and the system is
+       consistent, then ` G ` is not provable.  The provability operator ` B `
+       need only satisfy D1.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvinc1 $p |- ( ph -> ( -. Z e. P -> -. G e. P ) ) $=
+      ( wcel adantr co wral wa cxp wf cv wi cfv simpr aprvgzd ex con3d ) AGEQZI
+      EQZAUKULAUKUABCIDEFHGAFFUBFHUCUKJRABUDZEQUMCUDZHSEQUAUNEQUECFTBFTUKKRAFFD
+      UCUKLRAUMDUFEQBETUKMRAGFQUKORAIFQUKNRAGGDUFIHSHSEQUKPRAUKUGUHUIUJ $.
+  $}
+
+  ${
+    $d x y z B $.
+    $d x y z G $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvinc1b.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvinc1b.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvinc1b.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvinc1b.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvinc1b.hb $e |- ( ph -> B : S --> S ) $.
+    aprvinc1b.hz $e |- ( ph -> Z e. S ) $.
+    aprvinc1b.hg $e |- ( ph -> G e. S ) $.
+    aprvinc1b.hg2 $e |- ( ph -> ( ( ( B ` G ) I Z ) I G ) e. P ) $.
+    aprvinc1b.hdn $e |- ( ph -> A. x e. S ( ( ( x I Z ) I Z ) I x ) e. P ) $.
+    aprvinc1b.hkr $e |- ( ph -> A. x e. S ( ( B ` x ) e. P -> x e. P ) ) $.
+    $( First incompleteness theorem, second half, in the abstract form of
+       the Foundation library for Lean: if ` G ` is a fixed point of ` ( ( B ``
+       G ) I Z ) ` (only one direction is used), double negation elimination
+       holds and ` B ` satisfies the Kreisel condition, then a consistent
+       system does not refute ` G ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvinc1b $p |- ( ph -> ( -. Z e. P -> -. ( G I Z ) e. P ) ) $=
+      ( co wcel wa cv wi wral adantr cfv cxp wf ffvelcdmd fovcdmd simpr aprvsyl
+      wceq id oveq1d oveq12d eleq1d rspcv syl mpd aprvmp fveq2d imbi12d con3d
+      ex ) AHJIUAFUBZJFUBZAVHVIAVHUCZBCHJFGIABUDZFUBZVKCUDZIUAZFUBUCVMFUBUECGUF
+      BGUFVHLUGZAHGUBZVHQUGZAJGUBVHPUGZVJHEUHZFUBZHFUBZVJBCVSJIUAZJIUAZVSFGIVOV
+      JWBJGGGIAGGUIGIUJVHKUGZVJVSJGGGIWDVJGGHEAGGEUJVHOUGVQUKZVRULZVRULWEVJBCDW
+      BHJFGIWDVOAVKVMVKIUAIUAFUBCGUFBGUFVHMUGAVKVMDUDZIUAIUAVNVKWGIUAIUAIUAFUBD
+      GUFCGUFBGUFVHNUGWFVQVRAWBHIUAFUBVHRUGAVHUMZUNVJVKJIUAZJIUAZVKIUAZFUBZBGUF
+      ZWCVSIUAZFUBZAWMVHSUGVJVSGUBWMWOUEWEWLWOBVSGVKVSUOZWKWNFWPWJWCVKVSIWPWIWB
+      JIWPVKVSJIWPUPZUQUQWQURUSUTVAVBVCVJVKEUHZFUBZVLUEZBGUFZVTWAUEZAXAVHTUGVJV
+      PXAXBUEVQWTXBBHGVKHUOZWSVTVLWAXCWRVSFXCVKHEXCUPZVDUSXCVKHFXDUSVEUTVAVBVBW
+      HVCVGVF $.
+  $}
+
+  ${
+    $d x y z B $.
+    $d x y z G $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvinc2.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvinc2.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvinc2.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvinc2.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) )
+      I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvinc2.hb $e |- ( ph -> B : S --> S ) $.
+    aprvinc2.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvinc2.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvinc2.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e. P
+      ) $.
+    aprvinc2.hz $e |- ( ph -> Z e. S ) $.
+    aprvinc2.hg $e |- ( ph -> G e. S ) $.
+    aprvinc2.hg1 $e |- ( ph -> ( G I ( ( B ` G ) I Z ) ) e. P ) $.
+    aprvinc2.hg2 $e |- ( ph -> ( ( ( B ` G ) I Z ) I G ) e. P ) $.
+    $( Second incompleteness theorem for an abstract provability operator `
+       B ` satisfying the derivability conditions D1, D2 and D3: a consistent
+       system does not prove its own consistency statement ` ( ( B `` Z ) I Z )
+       ` .  The Goedel sentence ` G ` is only used to apply Loeb's theorem ~
+       aprvloeb at ` Z ` .  Ported from theorem "con__unprovable" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Incompleteness.ProvabilityAbstraction.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvinc2 $p |- ( ph -> ( -. Z e. P -> -. ( ( B ` Z ) I Z ) e. P ) ) $=
+      ( cfv co wcel aprvloeb con3d ) AJEUCJIUDFUEJFUEABCDJEFGIHKLMNOPQRTSUAUBUF
+      UG $.
+  $}
+
+  ${
+    $d x y z B $.
+    $d x y z G $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvfinc1.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvfinc1.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvfinc1.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvfinc1.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvfinc1.hb $e |- ( ph -> B : S --> S ) $.
+    aprvfinc1.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvfinc1.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvfinc1.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e.
+      P ) $.
+    aprvfinc1.hz $e |- ( ph -> Z e. S ) $.
+    aprvfinc1.hg $e |- ( ph -> G e. S ) $.
+    aprvfinc1.hg1 $e |- ( ph -> ( G I ( ( B ` G ) I Z ) ) e. P ) $.
+    $( Formalized first incompleteness theorem in the abstract form of the
+       Foundation library for Lean: the consistency statement ` ( ( B `` Z ) I
+       Z ) ` provably implies that the Goedel sentence is not provable.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvfinc1 $p |- ( ph -> ( ( ( B ` Z ) I Z ) I ( ( B ` G ) I Z ) ) e. P
+        ) $=
+      ( cfv ffvelcdmd aprvbb aprvim1 ) ABCDHEUBJEUBJFGIKLMNAGGHEOTUCAGGJEOSUCSA
+      BCDJEFGIHKLMNOPQRTSUAUDUE $.
+  $}
+
+  ${
+    $d x y z B $.
+    $d x y z G $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvgcon1.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvgcon1.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvgcon1.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvgcon1.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvgcon1.hb $e |- ( ph -> B : S --> S ) $.
+    aprvgcon1.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvgcon1.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvgcon1.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e.
+      P ) $.
+    aprvgcon1.hz $e |- ( ph -> Z e. S ) $.
+    aprvgcon1.hg $e |- ( ph -> G e. S ) $.
+    aprvgcon1.hg1 $e |- ( ph -> ( G I ( ( B ` G ) I Z ) ) e. P ) $.
+    aprvgcon1.hg2 $e |- ( ph -> ( ( ( B ` G ) I Z ) I G ) e. P ) $.
+    $( The consistency statement ` ( ( B `` Z ) I Z ) ` provably implies the
+       Goedel sentence ` G ` .  One half of the abstract form of the
+       equivalence of the Goedel sentence with consistency in the Foundation
+       library for Lean.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvgcon1 $p |- ( ph -> ( ( ( B ` Z ) I Z ) I G ) e. P ) $=
+      ( cfv co ffvelcdmd fovcdmd aprvfinc1 aprvsyl ) ABCDJEUCZJIUDHEUCZJIUDHFGI
+      KLMNAUIJGGGIKAGGJEOSUESUFAUJJGGGIKAGGHEOTUESUFTABCDEFGHIJKLMNOPQRSTUAUGUB
+      UH $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z B $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvconex.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvconex.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvconex.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvconex.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvconex.hb $e |- ( ph -> B : S --> S ) $.
+    aprvconex.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvconex.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvconex.hz $e |- ( ph -> Z e. S ) $.
+    aprvconex.ha $e |- ( ph -> A e. S ) $.
+    aprvconex.hdn $e |- ( ph -> A. x e. S ( ( ( x I Z ) I Z ) I x ) e. P ) $.
+    $( If some sentence is not provable then the system is consistent,
+       provably: ` ( ( B `` A ) I Z ) ` provably implies the consistency
+       statement ` ( ( B `` Z ) I Z ) ` .  Ex falso quodlibet is derived from
+       double negation elimination.  Ported from theorem
+       "formalized__consistent__of__existance__unprovable" in the Foundation
+       library for Lean
+       (Foundation.FirstOrder.Incompleteness.ProvabilityAbstraction.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvconex $p |- ( ph -> ( ( ( B ` A ) I Z ) I ( ( B ` Z ) I Z ) ) e. P
+        ) $=
+      ( cfv ffvelcdmd co fovcdmd aprvk cv wcel wral wi id oveq1d oveq12d eleq1d
+      wceq rspcv syl mpd aprvsyl aprvmono aprvim1 ) ABCDJFUAEFUAJGHIKLMNAHHJFOR
+      UBAHHEFOSUBRABCJFEGHIKLOPQRSABCDJEJIUCZJIUCZEGHIKLMNRAVAJHHHIKAEJHHHIKSRU
+      DZRUDSABCJVAGHIMRVCUEABUFZJIUCZJIUCZVDIUCZGUGZBHUHZVBEIUCZGUGZTAEHUGVIVKU
+      ISVHVKBEHVDEUNZVGVJGVLVFVBVDEIVLVEVAJIVLVDEJIVLUJZUKUKVMULUMUOUPUQURUSUT
+      $.
+  $}
+
+  ${
+    $d x y z B $.
+    $d x y z G $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvgcon2.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvgcon2.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvgcon2.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvgcon2.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvgcon2.hb $e |- ( ph -> B : S --> S ) $.
+    aprvgcon2.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvgcon2.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvgcon2.hz $e |- ( ph -> Z e. S ) $.
+    aprvgcon2.hg $e |- ( ph -> G e. S ) $.
+    aprvgcon2.hg1 $e |- ( ph -> ( G I ( ( B ` G ) I Z ) ) e. P ) $.
+    aprvgcon2.hdn $e |- ( ph -> A. x e. S ( ( ( x I Z ) I Z ) I x ) e. P ) $.
+    $( The Goedel sentence ` G ` provably implies the consistency statement
+       ` ( ( B `` Z ) I Z ) ` .  With ~ aprvgcon1 this is the abstract form of
+       the equivalence of the Goedel sentence with consistency in the
+       Foundation library for Lean.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvgcon2 $p |- ( ph -> ( G I ( ( B ` Z ) I Z ) ) e. P ) $=
+      ( cfv co ffvelcdmd fovcdmd aprvconex aprvsyl ) ABCDHHEUBZJIUCJEUBZJIUCFGI
+      KLMNSAUHJGGGIKAGGHEOSUDRUEAUIJGGGIKAGGJEORUDRUETABCDHEFGIJKLMNOPQRSUAUFUG
+      $.
+  $}
+
+  ${
+    $d x y z B $.
+    $d x y z G $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvconu.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvconu.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvconu.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvconu.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z ) )
+      I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvconu.hb $e |- ( ph -> B : S --> S ) $.
+    aprvconu.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvconu.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvconu.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e. P
+      ) $.
+    aprvconu.hz $e |- ( ph -> Z e. S ) $.
+    aprvconu.hg $e |- ( ph -> G e. S ) $.
+    aprvconu.hg1 $e |- ( ph -> ( G I ( ( B ` G ) I Z ) ) e. P ) $.
+    aprvconu.hg2 $e |- ( ph -> ( ( ( B ` G ) I Z ) I G ) e. P ) $.
+    aprvconu.hdn $e |- ( ph -> A. x e. S ( ( ( x I Z ) I Z ) I x ) e. P ) $.
+    aprvconu.hkr $e |- ( ph -> A. x e. S ( ( B ` x ) e. P -> x e. P ) ) $.
+    $( A consistent system does not refute its own consistency statement ` (
+       ( B `` Z ) I Z ) ` , for an abstract provability operator satisfying the
+       derivability conditions and the Kreisel condition, with double negation
+       elimination.  Ported from theorem "con__unrefutable" in the Foundation
+       library for Lean
+       (Foundation.FirstOrder.Incompleteness.ProvabilityAbstraction.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvconu $p |- ( ph -> ( -. Z e. P -> -. ( ( ( B ` Z ) I Z ) I Z ) e. P
+        ) ) $=
+      ( wcel wn co cfv aprvinc1b wa wf adantr cv wi ffvelcdmd fovcdmd aprvgcon2
+      cxp wral simpr aprvsyl ex con3d syld ) AJFUEUFHJIUGFUEZUFJEUHZJIUGZJIUGFU
+      EZUFABCDEFGHIJKLMNOSTUBUCUDUIAVHVEAVHVEAVHUJZBCDHVGJFGIAGGURGIUKVHKULZABU
+      MZFUEVKCUMZIUGZFUEUJVLFUEUNCGUSBGUSVHLULZAVKVLVKIUGIUGFUECGUSBGUSVHMULZAV
+      KVLDUMZIUGIUGVMVKVPIUGIUGIUGFUEDGUSCGUSBGUSVHNULZAHGUEVHTULZVIVFJGGGIVJVI
+      GGJEAGGEUKVHOULZAJGUEVHSULZUOVTUPVTVIBCDEFGHIJVJVNVOVQVSAVKEUHZFUEBFUSVHP
+      ULAVMEUHWAVLEUHIUGIUGFUECGUSBGUSVHQULVTVRAHHEUHJIUGIUGFUEVHUAULAVKJIUGJIU
+      GVKIUGFUEBGUSVHUCULUQAVHUTVAVBVCVD $.
+  $}
+
+  ${
+    $d x y z B $.
+    $d x y z G $.
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvfinc2.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvfinc2.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvfinc2.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvfinc2.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvfinc2.hb $e |- ( ph -> B : S --> S ) $.
+    aprvfinc2.hd1 $e |- ( ph -> A. x e. P ( B ` x ) e. P ) $.
+    aprvfinc2.hd2 $e |- ( ph -> A. x e. S A. y e. S ( ( B ` ( x I y ) ) I ( ( B
+      ` x ) I ( B ` y ) ) ) e. P ) $.
+    aprvfinc2.hd3 $e |- ( ph -> A. x e. S ( ( B ` x ) I ( B ` ( B ` x ) ) ) e.
+      P ) $.
+    aprvfinc2.hz $e |- ( ph -> Z e. S ) $.
+    aprvfinc2.hg $e |- ( ph -> G e. S ) $.
+    aprvfinc2.hg1 $e |- ( ph -> ( G I ( ( B ` G ) I Z ) ) e. P ) $.
+    aprvfinc2.hg2 $e |- ( ph -> ( ( ( B ` G ) I Z ) I G ) e. P ) $.
+    $( Formalized second incompleteness theorem for an abstract provability
+       operator: the consistency statement ` ( ( B `` Z ) I Z ) ` provably
+       implies that it is not itself provable.  Follows from ~ aprvfloeb .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvfinc2 $p |- ( ph -> ( ( ( B ` Z ) I Z ) I ( ( B ` ( ( B ` Z ) I Z )
+        ) I Z ) ) e. P ) $=
+      ( cfv co ffvelcdmd fovcdmd aprvfloeb aprvim1 ) ABCDJEUCZJIUDZEUCUIJFGIKLM
+      NAGGUJEOAUIJGGGIKAGGJEOSUEZSUFUEUKSABCDJEFGIHKLMNOPQRTSUAUBUGUH $.
+  $}
+
+  ${
+    $d x y I $.
+    $d x y P $.
+    $d x y Q $.
+    $d x y R $.
+    $d x y S $.
+    $d x y Z $.
+    $d x y ph $.
+    aprvrosu.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvrosu.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvrosu.hr $e |- ( ph -> R : S --> S ) $.
+    aprvrosu.hz $e |- ( ph -> Z e. S ) $.
+    aprvrosu.hq $e |- ( ph -> Q e. S ) $.
+    aprvrosu.hq2 $e |- ( ph -> ( ( ( R ` Q ) I Z ) I Q ) e. P ) $.
+    aprvrosu.hros $e |- ( ph -> A. x e. S ( ( x I Z ) e. P -> ( ( R ` x ) I Z )
+      e. P ) ) $.
+    $( Rosser's variant of the first incompleteness theorem, refutation
+       half: if the operator ` R ` satisfies the Rosser condition and ` Q ` is
+       a fixed point of ` ( ( R `` Q ) I Z ) ` (only one direction is used),
+       then a consistent system does not refute ` Q ` .  No double negation
+       elimination or Kreisel condition is needed.  Ported from theorem
+       "unrefutable__rosser" in the Foundation library for Lean
+       (Foundation.FirstOrder.Incompleteness.ProvabilityAbstraction.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvrosu $p |- ( ph -> ( -. Z e. P -> -. ( Q I Z ) e. P ) ) $=
+      ( co wcel wi adantr wa cv wral cfv cxp wf ffvelcdmd fovcdmd simpr wceq id
+      oveq1d eleq1d fveq2d imbi12d rspcv syl mpd aprvmp ex con3d ) AEIHQZDRZIDR
+      ZAVCVDAVCUAZBCEIDGHABUBZDRVFCUBZHQDRUAVGDRSCGUCBGUCVCKTZAEGRZVCNTZAIGRVCM
+      TZVEBCEFUDZIHQZEDGHVHVEVLIGGGHAGGUEGHUFVCJTVEGGEFAGGFUFVCLTVJUGVKUHVJVEVC
+      VMDRZAVCUIZVEVFIHQZDRZVFFUDZIHQZDRZSZBGUCZVCVNSZAWBVCPTVEVIWBWCSVJWAWCBEG
+      VFEUJZVQVCVTVNWDVPVBDWDVFEIHWDUKZULUMWDVSVMDWDVRVLIHWDVFEFWEUNULUMUOUPUQU
+      RURAVMEHQDRVCOTUSVOUSUTVA $.
+  $}
+
+  ${
+    $d x y I $.
+    $d x y P $.
+    $d x y Q $.
+    $d x y R $.
+    $d x y S $.
+    $d x y Z $.
+    $d x y ph $.
+    aprvrosi.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvrosi.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e. P
+      ) -> y e. P ) ) $.
+    aprvrosi.hr $e |- ( ph -> R : S --> S ) $.
+    aprvrosi.hr1 $e |- ( ph -> A. x e. P ( R ` x ) e. P ) $.
+    aprvrosi.hz $e |- ( ph -> Z e. S ) $.
+    aprvrosi.hq $e |- ( ph -> Q e. S ) $.
+    aprvrosi.hq1 $e |- ( ph -> ( Q I ( ( R ` Q ) I Z ) ) e. P ) $.
+    aprvrosi.hq2 $e |- ( ph -> ( ( ( R ` Q ) I Z ) I Q ) e. P ) $.
+    aprvrosi.hros $e |- ( ph -> A. x e. S ( ( x I Z ) e. P -> ( ( R ` x ) I Z )
+      e. P ) ) $.
+    $( Rosser's form of the first incompleteness theorem for an abstract
+       operator ` R ` satisfying D1 and the Rosser condition: in a consistent
+       system the fixed point ` Q ` of ` ( ( R `` Q ) I Z ) ` is neither
+       provable nor refutable.  See ~ aprvinc1 and ~ aprvrosu .  Ported from
+       theorem "rosser__independent" in the Foundation library for Lean
+       (Foundation.FirstOrder.Incompleteness.ProvabilityAbstraction.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvrosi $p |- ( ph -> ( -. Z e. P -> ( -. Q e. P /\ -. ( Q I Z ) e. P
+        ) ) ) $=
+      ( wcel wn co aprvinc1 aprvrosu jcad ) AIDSTEDSTEIHUADSTABCFDGEHIJKLMNOPUB
+      ABCDEFGHIJKLNOQRUCUD $.
+  $}
+
+  ${
+    $d x y z I $.
+    $d x y z P $.
+    $d x y z R $.
+    $d x y z S $.
+    $d x y z Z $.
+    $d x y z ph $.
+    aprvroscon.hi $e |- ( ph -> I : ( S X. S ) --> S ) $.
+    aprvroscon.hmp $e |- ( ph -> A. x e. S A. y e. S ( ( x e. P /\ ( x I y ) e.
+      P ) -> y e. P ) ) $.
+    aprvroscon.hk $e |- ( ph -> A. x e. S A. y e. S ( x I ( y I x ) ) e. P ) $.
+    aprvroscon.hs $e |- ( ph -> A. x e. S A. y e. S A. z e. S ( ( x I ( y I z )
+      ) I ( ( x I y ) I ( x I z ) ) ) e. P ) $.
+    aprvroscon.hz $e |- ( ph -> Z e. S ) $.
+    aprvroscon.hros $e |- ( ph -> A. x e. S ( ( x I Z ) e. P -> ( ( R ` x ) I Z
+      ) e. P ) ) $.
+    $( Kreisel's remark: an operator ` R ` satisfying the Rosser condition
+       proves its own consistency statement ` ( ( R `` Z ) I Z ) ` , so Rosser
+       provability cannot satisfy all derivability conditions by ~ aprvinc2 .
+       Ported from theorem "kreisel__remark" in the Foundation library for Lean
+       (Foundation.FirstOrder.Incompleteness.ProvabilityAbstraction.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    aprvroscon $p |- ( ph -> ( ( R ` Z ) I Z ) e. P ) $=
+      ( co wcel cfv wi oveq1d aprvid cv wral id eleq1d fveq2d imbi12d rspcv syl
+      wceq mpd ) AIIHPZEQZIFRZIHPZEQZABCDIEGHJKLMNUAABUBZIHPZEQZUQFRZIHPZEQZSZB
+      GUCZUMUPSZOAIGQVDVESNVCVEBIGUQIUJZUSUMVBUPVFURULEVFUQIIHVFUDZTUEVFVAUOEVF
+      UTUNIHVFUQIFVGUFTUEUGUHUIUKUK $.
+  $}
+
 
 $(
 ###############################################################################

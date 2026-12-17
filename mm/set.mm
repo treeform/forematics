@@ -586373,6 +586373,1637 @@ $)
   $}
 
   ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The free shift of an atom is satisfied with an extended free
+       assignment exactly when the atom is satisfied, by ~ tvalnsshconsn .
+       Lemma for ~ satnsshind .  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    satnsshatom $p |- ( ( W e. V /\ A e. ( STerm ` N ) /\ C e. ( STerm ` N
+        ) ) -> ( ( A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m
+        NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W ) ` ( FSh ` ( A =n C ) ) )
+        ( v Consn t ) <-> u ( ( Satn ` W ) ` ( A =n C ) ) t ) /\ A. u e. ( (
+        Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base ` W
+        ) ( u ( ( Satn ` W ) ` ( FSh ` ( A =/=n C ) ) ) ( v Consn t ) <-> u ( (
+        Satn ` W ) ` ( A =/=n C ) ) t ) ) /\ ( A. u e. ( ( Base ` W ) ^m NN0 )
+        A. t e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W )
+        ` ( FSh ` ( A <n C ) ) ) ( v Consn t ) <-> u ( ( Satn ` W ) ` ( A <n C
+        ) ) t ) /\ A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m
+        NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W ) ` ( FSh ` ( A -.<n C ) )
+        ) ( v Consn t ) <-> u ( ( Satn ` W ) ` ( A -.<n C ) ) t ) ) ) ) $=
+      ( wcel cfv co wbr wb wral wa syl adantr syl3anc bitr4d ralrimiva w3a ceqn
+      csterm cv cconsn cfsh csatn cbs cn0 cmap cnen cltn cnltn ctvaln wceq ctsh
+      simp2 stermelnn0 simp3 jca stermoptshcl fsheq syl2anc breqd simp1 satneqb
+      fveq2d simpr consncl ibar bitrd tvalnsshconsn eqeq12d wne satnneb neeq12d
+      fshne cplt fshlt satnltb breq12d wn fshnlt satnnltb notbid ) HGIZDFUCJZIZ
+      EWGIZUAZBUDZAUDZCUDZUEKZDEUBKZUFJZHUGJZJZLZWKWMWOWQJLZMZAHUHJZNZCXBUIUJKZ
+      NZBXDNZWKWNDEUKKZUFJZWQJZLZWKWMXGWQJLZMZAXBNZCXDNZBXDNZOWKWNDEULKZUFJZWQJ
+      ZLZWKWMXPWQJLZMZAXBNZCXDNZBXDNZWKWNDEUMKZUFJZWQJZLZWKWMYEWQJLZMZAXBNZCXDN
+      ZBXDNZOWJXFXOWJXEBXDWJWKXDIZOZXCCXDYOWMXDIZOZXAAXBYQWLXBIZOZWSWKWMDHUNJZJ
+      KZWKWMEYTJKZUOZWTYSWSWKWNDUPJZYTJKZWKWNEUPJZYTJKZUOZUUCYSWSWKWNUUDUUFUBKZ
+      WQJZLZUUHYSWRUUJWKWNYSWPUUIWQYQWPUUIUOZYRYOUULYPWJUULYNWJDUIIZEUIIZOZUUDU
+      IIZUUFUIIZOZUULWJUUMUUNWJWHUUMWFWHWIUQZDFURPZWJWIUUNWFWHWIUSZEFURPZUTZWJU
+      UPUUQWJUUDWGIZUUPWJWHUVDUUSDFVAPUUDFURPZWJUUFWGIZUUQWJWIUVFUVAEFVAPUUFFUR
+      PZUTZDEVBVCQQQVGVDYSUUKYNWNXDIZOZUUHOZUUHYSWFUUPUUQUUKUVKMYQWFYRYOWFYPWJW
+      FYNWFWHWIVEQQQZYQUUPYRYOUUPYPWJUUPYNUVEQQQZYQUUQYRYOUUQYPWJUUQYNUVGQQQZUU
+      DWKUUFWNGHVFRYSUVJUUHUVKMYSYNUVIYQYNYRYOYNYPWJYNVHQQZYSYRYPUVIYQYRVHZYQYP
+      YRYOYPVHQZWLWMXBVIVCUTZUVJUUHVJPSVKYSUUEUUAUUGUUBYSWFYNYPOZYRWHOUUEUUAUOU
+      VLYSYNYPUVOUVQUTZYSYRWHUVPYQWHYRYOWHYPWJWHYNUUSQQQUTDWKWMFGHWLVLRZYSWFUVS
+      YRWIOUUGUUBUOUVLUVTYSYRWIUVPYQWIYRYOWIYPWJWIYNUVAQQQUTEWKWMFGHWLVLRZVMVKY
+      SWTUVSUUCOZUUCYSWFUUMUUNWTUWCMUVLYQUUMYRYOUUMYPWJUUMYNUUTQQQZYQUUNYRYOUUN
+      YPWJUUNYNUVBQQQZDWKEWMGHVFRYSUVSUUCUWCMUVTUVSUUCVJPSSTTTWJXNBXDYOXMCXDYQX
+      LAXBYSXJUUAUUBVNZXKYSXJUUEUUGVNZUWFYSXJWKWNUUDUUFUKKZWQJZLZUWGYSXIUWIWKWN
+      YSXHUWHWQYQXHUWHUOZYRYOUWKYPWJUWKYNWJUUOUURUWKUVCUVHDEVQVCQQQVGVDYSUWJUVJ
+      UWGOZUWGYSWFUUPUUQUWJUWLMUVLUVMUVNUUDWKUUFWNGHVORYSUVJUWGUWLMUVRUVJUWGVJP
+      SVKYSUUEUUAUUGUUBUWAUWBVPVKYSXKUVSUWFOZUWFYSWFUUMUUNXKUWMMUVLUWDUWEDWKEWM
+      GHVORYSUVSUWFUWMMUVTUVSUWFVJPSSTTTUTWJYDYMWJYCBXDYOYBCXDYQYAAXBYSXSUUAUUB
+      HVRJZLZXTYSXSUUEUUGUWNLZUWOYSXSWKWNUUDUUFULKZWQJZLZUWPYSXRUWRWKWNYSXQUWQW
+      QYQXQUWQUOZYRYOUWTYPWJUWTYNWJUUOUURUWTUVCUVHDEVSVCQQQVGVDYSUWSUVJUWPOZUWP
+      YSWFUUPUUQUWSUXAMUVLUVMUVNUUDWKUUFWNGHVTRYSUVJUWPUXAMUVRUVJUWPVJPSVKYSUUE
+      UUAUUGUUBUWNUWAUWBWAZVKYSXTUVSUWOOZUWOYSWFUUMUUNXTUXCMUVLUWDUWEDWKEWMGHVT
+      RYSUVSUWOUXCMUVTUVSUWOVJPSSTTTWJYLBXDYOYKCXDYQYJAXBYSYHUWOWBZYIYSYHUWPWBZ
+      UXDYSYHWKWNUUDUUFUMKZWQJZLZUXEYSYGUXGWKWNYSYFUXFWQYQYFUXFUOZYRYOUXIYPWJUX
+      IYNWJUUOUURUXIUVCUVHDEWCVCQQQVGVDYSUXHUVJUXEOZUXEYSWFUUPUUQUXHUXJMUVLUVMU
+      VNUUDWKUUFWNGHWDRYSUVJUXEUXJMUVRUVJUXEVJPSVKYSUWPUWOUXBWEVKYSYIUVSUXDOZUX
+      DYSWFUUMUUNYIUXKMUVLUWDUWEDWKEWMGHWDRYSUVSUXDUXKMUVTUVSUXDVJPSSTTTUTUT $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The free shift of true and false is satisfied with an extended free
+       assignment exactly when the constant is satisfied.  Lemma for ~
+       satnsshind .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnsshconst $p |- ( W e. V -> ( A. u e. ( ( Base ` W ) ^m NN0 ) A. t
+        e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W ) ` (
+        FSh ` T.n ) ) ( v Consn t ) <-> u ( ( Satn ` W ) ` T.n ) t ) /\ A. u e.
+        ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base
+        ` W ) ( u ( ( Satn ` W ) ` ( FSh ` F.n ) ) ( v Consn t ) <-> u ( ( Satn
+        ` W ) ` F.n ) t ) ) ) $=
+      ( wcel cv co ctopn0 cfv wbr wb wral cbotn0 simpr adantr jca syl ralrimiva
+      wa cconsn cfsh csatn cbs cn0 cmap fshtop fveq2i breqi a1i consncl syl2anc
+      id satntopb mpbird 2thd bitrd fshbot wn satnbotb 2falsed ) EDFZBGZAGZCGZU
+      AHZIUBJZEUCJZJZKZVCVEIVHJZKZLZAEUDJZMZCVNUEUFHZMZBVPMVCVFNUBJZVHJZKZVCVEN
+      VHJZKZLZAVNMZCVPMZBVPMVBVQBVPVBVCVPFZTZVOCVPWGVEVPFZTZVMAVNWIVDVNFZTZVJVC
+      VFVKKZVLVJWLLWKVCVFVIVKVGIVHUGUHUIUJWKWLVLWKWLWFVFVPFZTZWKWFWMWIWFWJWGWFW
+      HVBWFOPPZWKWJWHWMWIWJOWIWHWJWGWHOPZVDVEVNUKULQWKVBWLWNLWIVBWJWGVBWHVBVBWF
+      VBUMPPPZVCVFDEUNRUOWKVLWFWHTZWKWFWHWOWPQWKVBVLWRLWQVCVEDEUNRUOUPUQSSSVBWE
+      BVPWGWDCVPWIWCAVNWKVTVCVFWAKZWBVTWSLWKVCVFVSWAVRNVHURUHUIUJWKWSWBWKVBWSUS
+      WQVCVFDEUTRWKVBWBUSWQVCVEDEUTRVAUQSSSQ $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The free shift of a conjunction or a disjunction is satisfied with an
+       extended free assignment exactly when the original is, if this holds for
+       the parts.  Lemma for ~ satnsshind .  This is set.mm infrastructure for
+       the semantics of arithmetic, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    satnsshbin $p |- ( ( W e. V /\ A e. ( SForm ` N ) /\ C e. ( SForm ` N )
+        ) -> ( ( A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0
+        ) A. v e. ( Base ` W ) ( u ( ( Satn ` W ) ` ( FSh ` A ) ) ( v Consn t )
+        <-> u ( ( Satn ` W ) ` A ) t ) /\ A. u e. ( ( Base ` W ) ^m NN0 ) A. t
+        e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W ) ` (
+        FSh ` C ) ) ( v Consn t ) <-> u ( ( Satn ` W ) ` C ) t ) ) -> ( A. u e.
+        ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base
+        ` W ) ( u ( ( Satn ` W ) ` ( FSh ` ( A /\n C ) ) ) ( v Consn t ) <-> u
+        ( ( Satn ` W ) ` ( A /\n C ) ) t ) /\ A. u e. ( ( Base ` W ) ^m NN0 )
+        A. t e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W )
+        ` ( FSh ` ( A \/n C ) ) ) ( v Consn t ) <-> u ( ( Satn ` W ) ` ( A \/n
+        C ) ) t ) ) ) ) $=
+      ( vg vd wcel cfv wbr wb wral adantr eqidd breq12d bibi12d ralbidv vc cfsh
+      csform w3a cv cconsn co csatn cbs cn0 cmap wa cann corn wceq simpl simp2d
+      wi sformss sseli syl simp3d sformopshcl fshan syl2anc fveq2d breqd simp1d
+      jca satnanb syl3anc bitrd simpr simpld id rspcv sylc oveq12d biidd simprd
+      anbi12d bitr4d ralrimiva wo fshor satnorb orbi12d cbvralvw ralbii anbi12i
+      ex bitri imbi1i sylibr ) HGKZDFUCLZKZEWPKZUDZUAUEZIUEZJUEZUFUGZDUBLZHUHLZ
+      LZMZWTXBDXELZMZNZIHUILZOZJXKUJUKUGZOZUAXMOZWTXCEUBLZXELZMZWTXBEXELZMZNZIX
+      KOZJXMOZUAXMOZULZBUEZAUEZCUEZUFUGZDEUMUGZUBLZXELZMZYFYHYJXELMZNZAXKOZCXMO
+      ZBXMOZYFYIDEUNUGZUBLZXELZMZYFYHYSXELMZNZAXKOZCXMOZBXMOZULZURYFYIXFMZYFYHX
+      HMZNZAXKOZCXMOZBXMOZYFYIXQMZYFYHXSMZNZAXKOZCXMOZBXMOZULZUUHURWSYEUUHWSYEU
+      LZYRUUGUVBYQBXMUVBYFXMKZULZYPCXMUVDYHXMKZULZYOAXKUVFYGXKKZULZYMUUJUUPULZY
+      NUVHYMUUIUUOULZUVIUVHYMYFYIXDXPUMUGZXELZMZUVJUVHYLUVLYFYIUVHYKUVKXEUVFYKU
+      VKUOZUVGUVDUVNUVEUVBUVNUVCUVBDUJKZEUJKZULZXDUJKZXPUJKZULZUVNUVBUVOUVPUVBW
+      QUVOUVBWOWQWRWSYEUPZUQZWPUJDFUSZUTVAZUVBWRUVPUVBWOWQWRUWAVBZWPUJEUWCUTVAZ
+      VIZUVBUVRUVSUVBXDWPKZUVRUVBWQUWHUWBDFVCVAWPUJXDUWCUTVAZUVBXPWPKZUVSUVBWRU
+      WJUWEEFVCVAWPUJXPUWCUTVAZVIZDEVDVEPPPVFVGUVHWOUVRUVSUVMUVJNUVFWOUVGUVDWOU
+      VEUVBWOUVCUVBWOWQWRUWAVHPPPZUVFUVRUVGUVDUVRUVEUVBUVRUVCUWIPPPZUVFUVSUVGUV
+      DUVSUVEUVBUVSUVCUWKPPPZXDYFXPYIGHVJVKVLUVHUUIUUJUUOUUPUVHUVGYFXAYHUFUGZXF
+      MZUUJNZIXKOZUUKUVFUVGVMZUVHUVEYFXCXFMZYFXBXHMZNZIXKOZJXMOZUWSUVFUVEUVGUVD
+      UVEVMPZUVHUVCXOUXEUVFUVCUVGUVDUVCUVEUVBUVCVMPPZUVFXOUVGUVDXOUVEUVBXOUVCUV
+      BXOYDWSYEVMZVNPPPXNUXEUAYFXMWTYFUOZXLUXDJXMUXIXJUXCIXKUXIXGUXAXIUXBUXIWTY
+      FXCXCXFUXIVOZUXIXCQZRUXIWTYFXBXBXHUXJUXIXBQZRSTTVPVQUXDUWSJYHXMXBYHUOZUXC
+      UWRIXKUXMUXAUWQUXBUUJUXMYFYFXCUWPXFUXMYFQZUXMXAXAXBYHUFUXMXAQUXMVOZVRZRUX
+      MYFYFXBYHXHUXNUXORSTVPVQUWRUUKIYGXKXAYGUOZUWQUUIUUJUUJUXQYFYFUWPYIXFUXQYF
+      QZUXQXAYGYHYHUFUXQVOUXQYHQVRZRUXQUUJVSSVPVQZUVHUVGYFUWPXQMZUUPNZIXKOZUUQU
+      WTUVHUVEYFXCXQMZYFXBXSMZNZIXKOZJXMOZUYCUXFUVHUVCYDUYHUXGUVFYDUVGUVDYDUVEU
+      VBYDUVCUVBXOYDUXHVTPPPYCUYHUAYFXMUXIYBUYGJXMUXIYAUYFIXKUXIXRUYDXTUYEUXIWT
+      YFXCXCXQUXJUXKRUXIWTYFXBXBXSUXJUXLRSTTVPVQUYGUYCJYHXMUXMUYFUYBIXKUXMUYDUY
+      AUYEUUPUXMYFYFXCUWPXQUXNUXPRUXMYFYFXBYHXSUXNUXORSTVPVQUYBUUQIYGXKUXQUYAUU
+      OUUPUUPUXQYFYFUWPYIXQUXRUXSRUXQUUPVSSVPVQZWAVLUVHWOUVOUVPYNUVINUWMUVFUVOU
+      VGUVDUVOUVEUVBUVOUVCUWDPPPZUVFUVPUVGUVDUVPUVEUVBUVPUVCUWFPPPZDYFEYHGHVJVK
+      WBWCWCWCUVBUUFBXMUVDUUECXMUVFUUDAXKUVHUUBUUJUUPWDZUUCUVHUUBUUIUUOWDZUYLUV
+      HUUBYFYIXDXPUNUGZXELZMZUYMUVHUUAUYOYFYIUVHYTUYNXEUVFYTUYNUOZUVGUVDUYQUVEU
+      VBUYQUVCUVBUVQUVTUYQUWGUWLDEWEVEPPPVFVGUVHWOUVRUVSUYPUYMNUWMUWNUWOXDYFXPY
+      IGHWFVKVLUVHUUIUUJUUOUUPUXTUYIWGVLUVHWOUVOUVPUUCUYLNUWMUYJUYKDYFEYHGHWFVK
+      WBWCWCWCVIWKUVAYEUUHUUNXOUUTYDUUNWTYIXFMZWTYHXHMZNZAXKOZCXMOZUAXMOXOUUMVU
+      BBUAXMYFWTUOZUULVUACXMVUCUUKUYTAXKVUCUUIUYRUUJUYSVUCYFWTYIYIXFVUCVOZVUCYI
+      QZRVUCYFWTYHYHXHVUDVUCYHQZRSTTWHVUBXNUAXMVUBWTYGXBUFUGZXFMZXINZAXKOZJXMOX
+      NVUAVUJCJXMYHXBUOZUYTVUIAXKVUKUYRVUHUYSXIVUKWTWTYIVUGXFVUKWTQZVUKYGYGYHXB
+      UFVUKYGQVUKVOZVRZRVUKWTWTYHXBXHVULVUMRSTWHVUJXLJXMVUIXJAIXKYGXAUOZVUHXGXI
+      XIVUOWTWTVUGXCXFVUOWTQZVUOYGXAXBXBUFVUOVOVUOXBQVRZRVUOXIVSSWHWIWLWIWLUUTW
+      TYIXQMZWTYHXSMZNZAXKOZCXMOZUAXMOYDUUSVVBBUAXMVUCUURVVACXMVUCUUQVUTAXKVUCU
+      UOVURUUPVUSVUCYFWTYIYIXQVUDVUERVUCYFWTYHYHXSVUDVUFRSTTWHVVBYCUAXMVVBWTVUG
+      XQMZXTNZAXKOZJXMOYCVVAVVECJXMVUKVUTVVDAXKVUKVURVVCVUSXTVUKWTWTYIVUGXQVULV
+      UNRVUKWTWTYHXBXSVULVUMRSTWHVVEYBJXMVVDYAAIXKVUOVVCXRXTXTVUOWTWTVUGXCXQVUP
+      VUQRVUOXTVSSWHWIWLWIWLWJWMWN $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The free shift of a quantification is satisfied with an extended free
+       assignment exactly when the original is, if this holds for the body.
+       Lemma for ~ satnsshind .  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    satnsshquant $p |- ( ( W e. V /\ N e. NN0 /\ A e. ( SForm ` ( N + 1 ) )
+        ) -> ( A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 )
+        A. v e. ( Base ` W ) ( u ( ( Satn ` W ) ` ( FSh ` A ) ) ( v Consn t )
+        <-> u ( ( Satn ` W ) ` A ) t ) -> ( A. u e. ( ( Base ` W ) ^m NN0 ) A.
+        t e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W ) `
+        ( FSh ` ( A.n ` A ) ) ) ( v Consn t ) <-> u ( ( Satn ` W ) ` ( A.n ` A
+        ) ) t ) /\ A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m
+        NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W ) ` ( FSh ` ( E.n ` A ) ) )
+        ( v Consn t ) <-> u ( ( Satn ` W ) ` ( E.n ` A ) ) t ) ) ) ) $=
+      ( vg vd va wcel cfv cconsn wbr wb wral wa adantr eqidd breq12d cn0 csform
+      vc c1 caddc co w3a cv cfsh csatn cbs cmap caln cexn wi wceq simpl sformss
+      simp3d sseli sformopshcl fshal syl2anc fveq2d breqd satnalb simpr consncl
+      syl simp1d jca ibar bitr4d bitrd bibi12d ralbidv rspcv sylc oveq12d biidd
+      id ralbidva ralrimiva fshex satnexb rexbidva cbvralvw ralbii bitri imbi1i
+      wrex ex sylibr ) GFKZEUAKZDEUDUEUFZUBLZKZUGZUCUHZHUHZIUHZMUFZDUILZGUJLZLZ
+      NZWTXBDXELZNZOZHGUKLZPZIXKUAULUFZPZUCXMPZBUHZAUHZCUHZMUFZDUMLZUILZXELZNZX
+      PXRXTXELNZOZAXKPZCXMPZBXMPZXPXSDUNLZUILZXELZNZXPXRYIXELNZOZAXKPZCXMPZBXMP
+      ZQZUOXPXSXFNZXPXRXHNZOZAXKPZCXMPZBXMPZYRUOWSXOYRWSXOQZYHYQUUEYGBXMUUEXPXM
+      KZQZYFCXMUUGXRXMKZQZYEAXKUUIXQXKKZQZYCJUHZXPMUFZXRXHNZJXKPZYDUUKYCUUMXSXF
+      NZJXKPZUUOUUKYCXPXSXDUMLZXELZNZUUQUUKYBUUSXPXSUUKYAUURXEUUIYAUURUPZUUJUUG
+      UVAUUHUUEUVAUUFUUEDUAKZXDUAKZUVAUUEWRUVBUUEWNWOWRWSXOUQZUSZWQUADWPURZUTVI
+      ZUUEXDWQKZUVCUUEWRUVHUVEDWPVAVIWQUAXDUVFUTVIZDVBVCRRRVDVEUUKUUTUUFXSXMKZQ
+      ZUUQQZUUQUUKWNUVCUUTUVLOUUIWNUUJUUGWNUUHUUEWNUUFUUEWNWOWRUVDVJRRRZUUIUVCU
+      UJUUGUVCUUHUUEUVCUUFUVIRRRZXDXPXSFGJVFVCUUKUVKUUQUVLOUUKUUFUVJUUIUUFUUJUU
+      GUUFUUHUUEUUFVGRRZUUKUUJUUHUVJUUIUUJVGZUUIUUHUUJUUGUUHVGRZXQXRXKVHVCVKZUV
+      KUUQVLVIVMVNUUKUUPUUNJXKUUKUULXKKZQZUUJUUMXAXRMUFZXFNZUUNOZHXKPZUUPUUNOZU
+      UKUUJUVSUVPRUVTUUHUUMXCXFNZUUMXBXHNZOZHXKPZIXMPZUWDUUKUUHUVSUVQRUVTUUMXMK
+      ZXOUWJUVTUVSUUFUWKUUKUVSVGUUKUUFUVSUVORUULXPXKVHVCUUKXOUVSUUIXOUUJUUGXOUU
+      HUUEXOUUFWSXOVGRRRRXNUWJUCUUMXMWTUUMUPZXLUWIIXMUWLXJUWHHXKUWLXGUWFXIUWGUW
+      LWTUUMXCXCXFUWLWAZUWLXCSTUWLWTUUMXBXBXHUWMUWLXBSTVOVPVPVQVRUWIUWDIXRXMXBX
+      RUPZUWHUWCHXKUWNUWFUWBUWGUUNUWNUUMUUMXCUWAXFUWNUUMSZUWNXAXAXBXRMUWNXASUWN
+      WAZVSTUWNUUMUUMXBXRXHUWOUWPTVOVPVQVRUWCUWEHXQXKXAXQUPZUWBUUPUUNUUNUWQUUMU
+      UMUWAXSXFUWQUUMSUWQXAXQXRXRMUWQWAUWQXRSVSTUWQUUNVTVOVQVRZWBVNUUKYDUUFUUHQ
+      ZUUOQZUUOUUKWNUVBYDUWTOUVMUUIUVBUUJUUGUVBUUHUUEUVBUUFUVGRRRZDXPXRFGJVFVCU
+      UKUWSUUOUWTOUUKUUFUUHUVOUVQVKZUWSUUOVLVIVMVMWCWCWCUUEYPBXMUUGYOCXMUUIYNAX
+      KUUKYLUUNJXKWKZYMUUKYLUUPJXKWKZUXCUUKYLXPXSXDUNLZXELZNZUXDUUKYKUXFXPXSUUK
+      YJUXEXEUUIYJUXEUPZUUJUUGUXHUUHUUEUXHUUFUUEUVBUVCUXHUVGUVIDWDVCRRRVDVEUUKU
+      XGUVKUXDQZUXDUUKWNUVCUXGUXIOUVMUVNXDXPXSFGJWEVCUUKUVKUXDUXIOUVRUVKUXDVLVI
+      VMVNUUKUUPUUNJXKUWRWFVNUUKYMUWSUXCQZUXCUUKWNUVBYMUXJOUVMUXADXPXRFGJWEVCUU
+      KUWSUXCUXJOUXBUWSUXCVLVIVMVMWCWCWCVKWLUUDXOYRUUDWTXSXFNZWTXRXHNZOZAXKPZCX
+      MPZUCXMPXOUUCUXOBUCXMXPWTUPZUUBUXNCXMUXPUUAUXMAXKUXPYSUXKYTUXLUXPXPWTXSXS
+      XFUXPWAZUXPXSSTUXPXPWTXRXRXHUXQUXPXRSTVOVPVPWGUXOXNUCXMUXOWTXQXBMUFZXFNZX
+      IOZAXKPZIXMPXNUXNUYACIXMXRXBUPZUXMUXTAXKUYBUXKUXSUXLXIUYBWTWTXSUXRXFUYBWT
+      SZUYBXQXQXRXBMUYBXQSUYBWAZVSTUYBWTWTXRXBXHUYCUYDTVOVPWGUYAXLIXMUXTXJAHXKX
+      QXAUPZUXSXGXIXIUYEWTWTUXRXCXFUYEWTSUYEXQXAXBXBMUYEWAUYEXBSVSTUYEXIVTVOWGW
+      HWIWHWIWJWM $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Membership of a pair ` <. N , A >. ` in the class of pairs of a level
+       and a code with the property proved by induction in ~ satnsshind .  This
+       is set.mm infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnsshlem $p |- ( ( N e. _V /\ A e. _V ) -> ( <. N , A >. e. { <. x ,
+        y >. | A. u e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 )
+        A. v e. ( Base ` W ) ( u ( ( Satn ` W ) ` ( FSh ` y ) ) ( v Consn t )
+        <-> u ( ( Satn ` W ) ` y ) t ) } <-> A. u e. ( ( Base ` W ) ^m NN0 ) A.
+        t e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base ` W ) ( u ( ( Satn ` W ) `
+        ( FSh ` A ) ) ( v Consn t ) <-> u ( ( Satn ` W ) ` A ) t ) ) ) $=
+      ( cv co cfsh cfv wbr wb wral cvv wceq eqidd fveq2d ralbidv cconsn cbs cn0
+      csatn cmap wa simpr breq123d bibi12d opelopabga ) DIZCIEIZUAJZBIZKLZHUDLZ
+      LZMZUKULUNUPLZMZNZCHUBLZOZEVBUCUEJZOZDVDOUKUMFKLZUPLZMZUKULFUPLZMZNZCVBOZ
+      EVDOZDVDOABGFPPAIGQZUNFQZUFZVEVMDVDVPVCVLEVDVPVAVKCVBVPURVHUTVJVPUKUKUMUM
+      UQVGVPUKRZVPUOVFUPVPUNFKVNVOUGZSSVPUMRUHVPUKUKULULUSVIVQVPUNFUPVRSVPULRUH
+      UITTTUJ $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Satisfaction of the free shift of a semiformula with an extended free
+       assignment is satisfaction of the semiformula, for all assignments.  The
+       proof is by induction with ~ sformind .  This is set.mm infrastructure
+       for the semantics of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    satnsshind $p |- ( ( W e. V /\ A e. ( SForm ` N ) ) -> A. u e. ( ( Base
+        ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) A. v e. ( Base ` W ) ( u
+        ( ( Satn ` W ) ` ( FSh ` A ) ) ( v Consn t ) <-> u ( ( Satn ` W ) ` A )
+        t ) ) $=
+      ( vy vx wcel cfv wa cop cfsh wbr wb wral cn0 cvv satnsshlem csform cconsn
+      vp vn va vb cv co csatn cbs cmap copab simpr sfnegdm ceqn cnen cltn cnltn
+      syl csterm ctopn0 cbotn0 cann corn wi c1 caddc caln cexn id simpld simprd
+      w3a simp2d simp3d satnsshatom syl3anc vex ovex anbi12i sylibr ralrimivvva
+      mp2an satnsshconst adantr fctopnn0 elexi ralrimiva jca satnsshbin imbi12i
+      fcbotnn0 satnsshquant fvex ralrimivva wceq fveq2d opeq1d eleq1d raleqbidv
+      sformind rspcv sylc opeq2 elexd syl2anc mpbid ) GFJZDEUAKZJZLZEDMZBUGZAUG
+      CUGZUBUHZHUGZNKGUIKZKOXMXNXPXQKOPAGUJKZQCXRRUKUHZQBXSQIHULZJZXMXODNKXQKOX
+      MXNDXQKOPAXRQCXSQBXSQZXKXJEUCUGZMZXTJZUCXIQZYAXHXJUMZXKERJZUDUGZYCMZXTJZU
+      CYIUAKZQZUDRQZYFXKXJYHYGDEUNUSZXHYNXJXHYIUEUGZUFUGZUOUHZMXTJZYIYPYQUPUHZM
+      XTJZLZYIYPYQUQUHZMXTJZYIYPYQURUHZMXTJZLZLZUFYIUTKZQUEUUIQUDRQZYIVAMXTJZYI
+      VBMXTJZLZUDRQZLZYIYPMXTJZYIYQMXTJZLZYIYPYQVCUHZMXTJZYIYPYQVDUHZMXTJZLZVEZ
+      UFYLQUEYLQUDRQZYIVFVGUHZYPMXTJZYIYPVHKZMXTJZYIYPVIKZMXTJZLZVEZUEUVFUAKZQU
+      DRQZLZLYNXHUUOUVPXHUUJUUNXHUUHUDUEUFRUUIUUIXHYIRJZYPUUIJZYQUUIJZVMZLZXMXO
+      YRNKXQKOXMXNYRXQKOPAXRQCXSQBXSQZXMXOYTNKXQKOXMXNYTXQKOPAXRQCXSQBXSQZLZXMX
+      OUUCNKXQKOXMXNUUCXQKOPAXRQCXSQBXSQZXMXOUUENKXQKOXMXNUUEXQKOPAXRQCXSQBXSQZ
+      LZLZUUHUWAXHUVRUVSUWHUWAXHUVTUWAVJZVKUWAUVQUVRUVSUWAXHUVTUWIVLZVNUWAUVQUV
+      RUVSUWJVOABCYPYQYIFGVPVQUUBUWDUUGUWGYSUWBUUAUWCYISJZYRSJYSUWBPUDVRZYPYQUO
+      VSIHABCYRYIGTWCUWKYTSJUUAUWCPUWLYPYQUPVSIHABCYTYIGTWCVTUUDUWEUUFUWFUWKUUC
+      SJUUDUWEPUWLYPYQUQVSIHABCUUCYIGTWCUWKUUESJUUFUWFPUWLYPYQURVSIHABCUUEYIGTW
+      CVTVTWAWBXHUUMUDRXHUVQLXMXOVANKXQKOXMXNVAXQKOPAXRQCXSQBXSQZXMXOVBNKXQKOXM
+      XNVBXQKOPAXRQCXSQBXSQZLZUUMXHUWOUVQABCFGWDWEUUKUWMUULUWNUWKVASJUUKUWMPUWL
+      VARWFWGIHABCVAYIGTWCUWKVBSJUULUWNPUWLVBRWLWGIHABCVBYIGTWCVTWAWHWIXHUVEUVO
+      XHUVDUDUEUFRYLYLXHUVQYPYLJZYQYLJZVMZLZXMXOYPNKXQKOXMXNYPXQKOPAXRQCXSQBXSQ
+      ZXMXOYQNKXQKOXMXNYQXQKOPAXRQCXSQBXSQZLZXMXOUUSNKXQKOXMXNUUSXQKOPAXRQCXSQB
+      XSQZXMXOUVANKXQKOXMXNUVAXQKOPAXRQCXSQBXSQZLZVEZUVDUWSXHUWPUWQUXFUWSXHUWRU
+      WSVJZVKUWSUVQUWPUWQUWSXHUWRUXGVLZVNUWSUVQUWPUWQUXHVOABCYPYQYIFGWJVQUURUXB
+      UVCUXEUUPUWTUUQUXAUWKYPSJZUUPUWTPUWLUEVRZIHABCYPYIGTWCUWKYQSJUUQUXAPUWLUF
+      VRIHABCYQYIGTWCVTUUTUXCUVBUXDUWKUUSSJUUTUXCPUWLYPYQVCVSIHABCUUSYIGTWCUWKU
+      VASJUVBUXDPUWLYPYQVDVSIHABCUVAYIGTWCVTWKWAWBXHUVMUDUERUVNXHUVQYPUVNJZLZLZ
+      UWTXMXOUVHNKXQKOXMXNUVHXQKOPAXRQCXSQBXSQZXMXOUVJNKXQKOXMXNUVJXQKOPAXRQCXS
+      QBXSQZLZVEZUVMUXMXHUVQUXKUXQUXMXHUXLUXMVJZVKUXMUVQUXKUXMXHUXLUXRVLZVKUXMU
+      VQUXKUXSVLABCYPYIFGWMVQUVGUWTUVLUXPUVFSJUXIUVGUWTPYIVFVGVSUXJIHABCYPUVFGT
+      WCUVIUXNUVKUXOUWKUVHSJUVIUXNPUWLYPVHWNIHABCUVHYIGTWCUWKUVJSJUVKUXOPUWLYPV
+      IWNIHABCUVJYIGTWCVTWKWAWOWIWIXTUDUCUEUFXAUSWEYMYFUDERYIEWPZYKYEUCYLXIUXTY
+      IEUAUXTVJZWQUXTYJYDXTUXTYIEYCUYAWRWSWTXBXCYEYAUCDXIYCDWPYDXLXTYCDEXDWSXBX
+      CXKESJDSJYAYBPXKERYOXEXKDXIYGXEIHABCDEGTXFXG $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Satisfaction of the free shift ~ df-fsh of a semiformula with the
+       free assignment extended by ` X ` with ~ df-consn is satisfaction of the
+       semiformula: the shift makes room for a new free variable 0.  This is
+       the semantic counterpart of the shift of formulas in the universal rule
+       of the sequent calculus ~ df-lkn .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssh $p |- ( ( W e. V /\ A e. ( SForm ` N ) /\ ( ( B e. ( ( Base ` W
+        ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0 ) ) /\ X e. ( Base ` W ) ) )
+        -> ( B ( ( Satn ` W ) ` ( FSh ` A ) ) ( X Consn F ) <-> B ( ( Satn ` W
+        ) ` A ) F ) ) $=
+      ( vv vt vu wcel cfv co cv cconsn wbr wb wral eqidd breq12d csform cbs cn0
+      cmap wa w3a cfsh csatn simp3 simprd simpld simp1 simp2 satnsshind syl2anc
+      wceq id bibi12d ralbidv rspcv sylc oveq12d biidd ) FEKZADUALKZBFUBLZUCUDM
+      ZKZCVGKZUEZGVFKZUEZUFZVKBHNZCOMZAUGLFUHLZLZPZBCAVPLZPZQZHVFRZBGCOMZVQPZVT
+      QZVMVJVKVDVEVLUIZUJVMVIBVNINZOMZVQPZBWGVSPZQZHVFRZIVGRZWBVMVHVIVMVJVKWFUK
+      ZUJVMVHJNZWHVQPZWOWGVSPZQZHVFRZIVGRZJVGRZWMVMVHVIWNUKVMVDVEXAVDVEVLULVDVE
+      VLUMHJIADEFUNUOWTWMJBVGWOBUPZWSWLIVGXBWRWKHVFXBWPWIWQWJXBWOBWHWHVQXBUQZXB
+      WHSTXBWOBWGWGVSXCXBWGSTURUSUSUTVAWLWBICVGWGCUPZWKWAHVFXDWIVRWJVTXDBBWHVOV
+      QXDBSZXDVNVNWGCOXDVNSXDUQZVBTXDBBWGCVSXEXFTURUSUTVAWAWEHGVFVNGUPZVRWDVTVT
+      XGBBVOWCVQXGBSXGVNGCCOXGUQXGCSVBTXGVTVCURUTVA $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Updating the bound assignment at ` ( K + 1 ) ` by the value of the
+       shifted term ` ( TBSh `` U ) ` in the extended assignment is extending
+       the assignment updated at ` K ` by the value of ` U ` , by ~ tvalnsbsh
+       and ~ tvalnsupdconsn .  Lemma for ~ satnssbquant .  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssbupd $p |- ( ( ( W e. SRing /\ X e. ( Base ` W ) ) /\ ( B e. ( (
+        Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0 ) ) /\ ( K e. NN0 /\
+        U e. ( STerm ` N ) ) ) -> ( k e. NN0 |-> if ( k = ( K + 1 ) , ( ( X
+        Consn B ) ( ( TValn ` W ) ` ( TBSh ` U ) ) F ) , ( ( X Consn B ) ` k )
+        ) ) = ( X Consn ( k e. NN0 |-> if ( k = K , ( B ( ( TValn ` W ) ` U ) F
+        ) , ( B ` k ) ) ) ) ) $=
+      ( csrg wcel cfv wa cn0 co wceq cconsn cif cmpt simpld jca cbs cmap csterm
+      cv c1 caddc ctbsh ctvaln simp1 simp2 simprd simp3 tvalnsbsh eqcomd ifeq1d
+      w3a syl3anc mpteq2dv tvalncl tvalnsupdconsn syl2anc eqtr4d ) GIJZHGUAKZJZ
+      LZAVDMUBNZJZDVGJZLZEMJZBFUCKJZLZUPZCMCUDZEUEUFNOZHAPNZDBUGKGUHKZKNZVOVQKZ
+      QZRCMVPADBVRKNZVTQZRZHCMVOEOWBVOAKQRPNZVNCMWAWCVNVPVSWBVTVNWBVSVNVCVJVEVL
+      LWBVSOVNVCVEVFVJVMUIZSZVFVJVMUJZVNVEVLVNVCVEWFUKZVNVKVLVFVJVMULZUKZTBADFI
+      GHUMUQUNUOURVNVEWBVDJZLVHVKLWEWDOVNVEWLWIVNVCVJVLWLWGWHWKBADFGUSUQTVNVHVK
+      VNVHVIWHSVNVKVLWJSTACEGHWBUTVAVB $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Satisfaction of the substitution in an atom is satisfaction of the
+       atom with the updated bound assignment, by ~ tvalnssubst .  Lemma for ~
+       satnssbind .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssbatom $p |- ( ( W e. SRing /\ A e. ( STerm ` N ) /\ C e. ( STerm
+        ` N ) ) -> ( ( A. i e. NN0 A. u e. ( STerm ` N ) A. v e. ( ( Base ` W )
+        ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i (
+        FSubst ` ( A =n C ) ) u ) ) t <-> ( k e. NN0 |-> if ( k = i , ( v ( (
+        TValn ` W ) ` u ) t ) , ( v ` k ) ) ) ( ( Satn ` W ) ` ( A =n C ) ) t )
+        /\ A. i e. NN0 A. u e. ( STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0 ) A.
+        t e. ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` ( A
+        =/=n C ) ) u ) ) t <-> ( k e. NN0 |-> if ( k = i , ( v ( ( TValn ` W )
+        ` u ) t ) , ( v ` k ) ) ) ( ( Satn ` W ) ` ( A =/=n C ) ) t ) ) /\ ( A.
+        i e. NN0 A. u e. ( STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0 ) A. t e.
+        ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` ( A <n C )
+        ) u ) ) t <-> ( k e. NN0 |-> if ( k = i , ( v ( ( TValn ` W ) ` u ) t )
+        , ( v ` k ) ) ) ( ( Satn ` W ) ` ( A <n C ) ) t ) /\ A. i e. NN0 A. u
+        e. ( STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W )
+        ^m NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` ( A -.<n C ) ) u ) ) t <->
+        ( k e. NN0 |-> if ( k = i , ( v ( ( TValn ` W ) ` u ) t ) , ( v ` k ) )
+        ) ( ( Satn ` W ) ` ( A -.<n C ) ) t ) ) ) ) $=
+      ( wcel cfv co wbr cn0 wb wral wa adantr syl3anc ralrimiva csrg csterm w3a
+      cv ceqn cfsubst csatn wceq ctvaln cif cmpt cbs cmap cnen cltn cnltn simpr
+      ctsubst stermelnn0 simp2 simp3 tvalnssubstnn0 fsubsteq fveq2d breqd simp1
+      syl jca satneqb ibar bitr4d bitrd tvalncl tvalnssubst eqeq12d tvalnsupdcl
+      3jca syl2anc wne fsubstne satnneb neeq12d cplt fsubstlt satnltb fsubstnlt
+      breq12d wn satnnltb notbid ) IUAJZDHUBKZJZEWLJZUCZAUDZCUDZFUDZBUDZDEUELZU
+      FKLZIUGKZKZMZGNGUDZWRUHWPWQWSIUIKZKLZXEWPKUJUKZWQWTXBKMZOZCIULKZNUMLZPZAX
+      LPZBWLPZFNPZWPWQWRWSDEUNLZUFKLZXBKZMZXHWQXQXBKMZOZCXLPZAXLPZBWLPZFNPZQWPW
+      QWRWSDEUOLZUFKLZXBKZMZXHWQYGXBKMZOZCXLPZAXLPZBWLPZFNPZWPWQWRWSDEUPLZUFKLZ
+      XBKZMZXHWQYQXBKMZOZCXLPZAXLPZBWLPZFNPZQWOXPYFWOXOFNWOWRNJZQZXNBWLUUHWSWLJ
+      ZQZXMAXLUUJWPXLJZQZXJCXLUULWQXLJZQZXDXHWQDXFKLZXHWQEXFKLZUHZXIUUNXDWPWQDW
+      RWSURLZKZXFKLZWPWQEUURKZXFKLZUHZUUQUUNXDWPWQUUSUVAUELZXBKZMZUVCUUNXCUVEWP
+      WQUUNXAUVDXBUUNUUGWSNJZQZDNJZENJZQZUUSNJZUVANJZQZXAUVDUHUUNUUGUVGUULUUGUU
+      MUUJUUGUUKUUHUUGUUIWOUUGUQRRRZUUNUUIUVGUULUUIUUMUUJUUIUUKUUHUUIUQRRZWSHUS
+      VGZVHZUULUVKUUMUUJUVKUUKUUHUVKUUIWOUVKUUGWOUVIUVJWOWMUVIWKWMWNUTZDHUSVGZW
+      OWNUVJWKWMWNVAZEHUSVGZVHRRRRZUUNUVLUVMUUNUUGUVGWMUVLUVOUVQUULWMUUMUUJWMUU
+      KUUHWMUUIWOWMUUGUVSRRRRZDWSWRHVBSZUUNUUGUVGWNUVMUVOUVQUULWNUUMUUJWNUUKUUH
+      WNUUIWOWNUUGUWARRRRZEWSWRHVBSZVHZDEWSWRVCSVDVEUUNUVFUUKUUMQZUVCQZUVCUUNWK
+      UVLUVMUVFUWJOUULWKUUMUUJWKUUKUUHWKUUIWOWKUUGWKWMWNVFRRRRZUWEUWGUUSWPUVAWQ
+      UAIVISUUNUWIUVCUWJOUUNUUKUUMUULUUKUUMUUJUUKUQRZUULUUMUQZVHZUWIUVCVJVGVKVL
+      UUNUUTUUOUVBUUPUUNWKUWIUUGUVGXGXKJZQZWMUCUUTUUOUHUWKUWNUUNUUGUWPWMUVOUUNU
+      VGUWOUVQUUNWKUWIUUIUWOUWKUWNUVPWSWPWQHIVMSZVHZUWDVQDWPWSGWQWRHUAIVNSZUUNW
+      KUWIUUGUWPWNUCUVBUUPUHUWKUWNUUNUUGUWPWNUVOUWRUWFVQEWPWSGWQWRHUAIVNSZVOVLU
+      UNXIXHXLJZUUMQZUUQQZUUQUUNWKUVIUVJXIUXCOUWKUULUVIUUMUUJUVIUUKUUHUVIUUIWOU
+      VIUUGUVTRRRRZUULUVJUUMUUJUVJUUKUUHUVJUUIWOUVJUUGUWBRRRRZDXHEWQUAIVISUUNUX
+      BUUQUXCOUUNUXAUUMUUNUUKUWOUXAUWLUWQWPGWRXKXGVPVRUWMVHZUXBUUQVJVGVKVKTTTTW
+      OYEFNUUHYDBWLUUJYCAXLUULYBCXLUUNXTUUOUUPVSZYAUUNXTUUTUVBVSZUXGUUNXTWPWQUU
+      SUVAUNLZXBKZMZUXHUUNXSUXJWPWQUUNXRUXIXBUUNUVHUVKUVNXRUXIUHUVRUWCUWHDEWSWR
+      VTSVDVEUUNUXKUWIUXHQZUXHUUNWKUVLUVMUXKUXLOUWKUWEUWGUUSWPUVAWQUAIWASUUNUWI
+      UXHUXLOUWNUWIUXHVJVGVKVLUUNUUTUUOUVBUUPUWSUWTWBVLUUNYAUXBUXGQZUXGUUNWKUVI
+      UVJYAUXMOUWKUXDUXEDXHEWQUAIWASUUNUXBUXGUXMOUXFUXBUXGVJVGVKVKTTTTVHWOYPUUF
+      WOYOFNUUHYNBWLUUJYMAXLUULYLCXLUUNYJUUOUUPIWCKZMZYKUUNYJUUTUVBUXNMZUXOUUNY
+      JWPWQUUSUVAUOLZXBKZMZUXPUUNYIUXRWPWQUUNYHUXQXBUUNUVHUVKUVNYHUXQUHUVRUWCUW
+      HDEWSWRWDSVDVEUUNUXSUWIUXPQZUXPUUNWKUVLUVMUXSUXTOUWKUWEUWGUUSWPUVAWQUAIWE
+      SUUNUWIUXPUXTOUWNUWIUXPVJVGVKVLUUNUUTUUOUVBUUPUXNUWSUWTWGZVLUUNYKUXBUXOQZ
+      UXOUUNWKUVIUVJYKUYBOUWKUXDUXEDXHEWQUAIWESUUNUXBUXOUYBOUXFUXBUXOVJVGVKVKTT
+      TTWOUUEFNUUHUUDBWLUUJUUCAXLUULUUBCXLUUNYTUXOWHZUUAUUNYTUXPWHZUYCUUNYTWPWQ
+      UUSUVAUPLZXBKZMZUYDUUNYSUYFWPWQUUNYRUYEXBUUNUVHUVKUVNYRUYEUHUVRUWCUWHDEWS
+      WRWFSVDVEUUNUYGUWIUYDQZUYDUUNWKUVLUVMUYGUYHOUWKUWEUWGUUSWPUVAWQUAIWISUUNU
+      WIUYDUYHOUWNUWIUYDVJVGVKVLUUNUXPUXOUYAWJVLUUNUUAUXBUYCQZUYCUUNWKUVIUVJUUA
+      UYIOUWKUXDUXEDXHEWQUAIWISUUNUXBUYCUYIOUXFUXBUYCVJVGVKVKTTTTVHVH $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Substitution in true and false does not change them, and their
+       satisfaction does not depend on the assignments.  Lemma for ~ satnssbind
+       .  This is set.mm infrastructure for the semantics of arithmetic, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssbconst $p |- ( W e. SRing -> ( A. i e. NN0 A. u e. ( STerm ` N )
+        A. v e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) ( v ( (
+        Satn ` W ) ` ( i ( FSubst ` T.n ) u ) ) t <-> ( k e. NN0 |-> if ( k = i
+        , ( v ( ( TValn ` W ) ` u ) t ) , ( v ` k ) ) ) ( ( Satn ` W ) ` T.n )
+        t ) /\ A. i e. NN0 A. u e. ( STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0
+        ) A. t e. ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst `
+        F.n ) u ) ) t <-> ( k e. NN0 |-> if ( k = i , ( v ( ( TValn ` W ) ` u )
+        t ) , ( v ` k ) ) ) ( ( Satn ` W ) ` F.n ) t ) ) ) $=
+      ( csrg wcel cv ctopn0 cfv co wbr cn0 wral wa adantr syl ralrimiva cfsubst
+      csatn wceq ctvaln cif cmpt wb cbs cmap csterm cbotn0 simpr stermelnn0 jca
+      fsubsttop fveq2d breqd id mpbird tvalncl syl3anc tvalnsupdcl syl2anc 2thd
+      satntopb bitrd fsubstbot wn satnbotb 2falsed ) GHIZAJZCJZDJZBJZKUALMZGUBL
+      ZLZNZEOEJZVNUCVLVMVOGUDLLMZVTVLLUEUFZVMKVQLZNZUGZCGUHLZOUIMZPZAWGPZBFUJLZ
+      PZDOPVLVMVNVOUKUALMZVQLZNZWBVMUKVQLZNZUGZCWGPZAWGPZBWJPZDOPVKWKDOVKVNOIZQ
+      ZWIBWJXBVOWJIZQZWHAWGXDVLWGIZQZWECWGXFVMWGIZQZVSVLVMWCNZWDXHVRWCVLVMXHVPK
+      VQXHXAVOOIZQZVPKUCXHXAXJXFXAXGXDXAXEXBXAXCVKXAULRRRXHXCXJXFXCXGXDXCXEXBXC
+      ULRRZVOFUMSUNZVOVNUOSUPUQXHXIWDXHXIXEXGQZXHXEXGXFXEXGXDXEULRZXFXGULZUNZXH
+      VKXIXNUGXFVKXGXDVKXEXBVKXCVKVKXAVKURRRRRZVLVMHGVESUSXHWDWBWGIZXGQZXHXSXGX
+      HXEWAWFIZXSXOXHVKXNXCYAXRXQXLVOVLVMFGUTVAVLEVNWFWAVBVCXPUNXHVKWDXTUGXRWBV
+      MHGVESUSVDVFTTTTVKWTDOXBWSBWJXDWRAWGXFWQCWGXHWNVLVMWONZWPXHWMWOVLVMXHWLUK
+      VQXHXKWLUKUCXMVOVNVGSUPUQXHYBWPXHVKYBVHXRVLVMHGVISXHVKWPVHXRWBVMHGVISVJVF
+      TTTTUN $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Satisfaction of the substitution in a conjunction or a disjunction is
+       satisfaction with the updated bound assignment if this holds for the
+       parts.  Lemma for ~ satnssbind .  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    satnssbbin $p |- ( ( W e. SRing /\ A e. ( SForm ` N ) /\ C e. ( SForm `
+        N ) ) -> ( ( A. i e. NN0 A. u e. ( STerm ` N ) A. v e. ( ( Base ` W )
+        ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i (
+        FSubst ` A ) u ) ) t <-> ( k e. NN0 |-> if ( k = i , ( v ( ( TValn ` W
+        ) ` u ) t ) , ( v ` k ) ) ) ( ( Satn ` W ) ` A ) t ) /\ A. i e. NN0 A.
+        u e. ( STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W
+        ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` C ) u ) ) t <-> ( k e.
+        NN0 |-> if ( k = i , ( v ( ( TValn ` W ) ` u ) t ) , ( v ` k ) ) ) ( (
+        Satn ` W ) ` C ) t ) ) -> ( A. i e. NN0 A. u e. ( STerm ` N ) A. v e. (
+        ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W
+        ) ` ( i ( FSubst ` ( A /\n C ) ) u ) ) t <-> ( k e. NN0 |-> if ( k = i
+        , ( v ( ( TValn ` W ) ` u ) t ) , ( v ` k ) ) ) ( ( Satn ` W ) ` ( A
+        /\n C ) ) t ) /\ A. i e. NN0 A. u e. ( STerm ` N ) A. v e. ( ( Base ` W
+        ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i (
+        FSubst ` ( A \/n C ) ) u ) ) t <-> ( k e. NN0 |-> if ( k = i , ( v ( (
+        TValn ` W ) ` u ) t ) , ( v ` k ) ) ) ( ( Satn ` W ) ` ( A \/n C ) ) t
+        ) ) ) ) $=
+      ( vg cfv co wbr cn0 wb wral adantr eqidd breq12d ralbidv csrg wcel csform
+      vh vc vd w3a cfsubst csatn wceq ctvaln cif cmpt cbs cmap csterm cann corn
+      cv wa simpr stermelnn0 syl jca simpl simp2d sformss simp3d sformopsubstcl
+      sseli syl3anc fsubstan fveq2d breqd simp1d satnanb bitrd oveq12d breq123d
+      wi simpld id eqeq12d ifbieq12d mpteq2dv bibi12d rspcv sylc biidd oveq123d
+      fveq12d simprd anbi12d bitr4d ralrimiva fsubstor satnorb orbi12d cbvralvw
+      wo ex ralbii bitri anbi12i imbi1i sylibr ) IUAUBZDHUCKZUBZEXHUBZUGZJUSZUD
+      USZUEUSZUFUSZDUHKZLZIUIKZKZMZGNGUSZXNUJZXLXMXOIUKKZKZLZYAXLKZULZUMZXMDXRK
+      ZMZOZUDIUNKNUOLZPZJYLPZUFHUPKZPZUENPZXLXMXNXOEUHKZLZXRKZMZYHXMEXRKZMZOZUD
+      YLPZJYLPZUFYOPZUENPZUTZAUSZCUSZFUSZBUSZDEUQLZUHKLZXRKZMZGNYAUULUJZUUJUUKU
+      UMYCKZLZYAUUJKZULZUMZUUKUUNXRKMZOZCYLPZAYLPZBYOPZFNPZUUJUUKUULUUMDEURLZUH
+      KLZXRKZMZUVCUUKUVJXRKMZOZCYLPZAYLPZBYOPZFNPZUTZVTUUJUUKUULUUMXPLZXRKZMZUV
+      CUUKYIMZOZCYLPZAYLPZBYOPZFNPZUUJUUKUULUUMYRLZXRKZMZUVCUUKUUBMZOZCYLPZAYLP
+      ZBYOPZFNPZUTZUVTVTXKUUIUVTXKUUIUTZUVIUVSUWTUVHFNUWTUULNUBZUTZUVGBYOUXBUUM
+      YOUBZUTZUVFAYLUXDUUJYLUBZUTZUVECYLUXFUUKYLUBZUTZUUQUWDUWMUTZUVDUXHUUQUWCU
+      WLUTZUXIUXHUUQUUJUUKUWAUWJUQLZXRKZMZUXJUXHUUPUXLUUJUUKUXHUUOUXKXRUXHUXAUU
+      MNUBZUTZDNUBZENUBZUTZUWANUBZUWJNUBZUTZUUOUXKUJUXHUXAUXNUXFUXAUXGUXDUXAUXE
+      UXBUXAUXCUWTUXAVAQQQZUXHUXCUXNUXFUXCUXGUXDUXCUXEUXBUXCVAQQZUUMHVBVCVDZUXF
+      UXRUXGUXDUXRUXEUXBUXRUXCUWTUXRUXAUWTUXPUXQUWTXIUXPUWTXGXIXJXKUUIVEZVFZXHN
+      DHVGZVJVCZUWTXJUXQUWTXGXIXJUYEVHZXHNEUYGVJVCZVDQQQQZUXHUXSUXTUXHUWAXHUBZU
+      XSUXHXIUXCUXAUYLUXFXIUXGUXDXIUXEUXBXIUXCUWTXIUXAUYFQQQQUYCUYBDUUMUULHVIVK
+      XHNUWAUYGVJVCZUXHUWJXHUBZUXTUXHXJUXCUXAUYNUXFXJUXGUXDXJUXEUXBXJUXCUWTXJUX
+      AUYIQQQQUYCUYBEUUMUULHVIVKXHNUWJUYGVJVCZVDZDEUUMUULVLVKVMVNUXHXGUXSUXTUXM
+      UXJOUXFXGUXGUXDXGUXEUXBXGUXCUWTXGUXAUWTXGXIXJUYEVOQQQQZUYMUYOUWAUUJUWJUUK
+      UAIVPVKVQUXHUWCUWDUWLUWMUXHUXGUUJXMUWBMZGNUURUUJXMUUSLZUVAULZUMZXMYIMZOZU
+      DYLPZUWEUXFUXGVAZUXHUXEXLXMUWBMZGNUURXLXMUUSLZYFULZUMZXMYIMZOZUDYLPZJYLPZ
+      VUDUXFUXEUXGUXDUXEVAQZUXHUXCXLXMUULXOXPLZXRKZMZGNUURYEYFULZUMZXMYIMZOZUDY
+      LPZJYLPZUFYOPZVUMUYCUXHUXAYQVVDUYBUXFYQUXGUXDYQUXEUXBYQUXCUWTYQUXAUWTYQUU
+      HXKUUIVAZWAQQQQYPVVDUEUULNXNUULUJZYNVVCUFYOVVFYMVVBJYLVVFYKVVAUDYLVVFXTVU
+      QYJVUTVVFXLXLXMXMXSVUPVVFXLRZVVFXQVUOXRVVFXNUULXOXOXPVVFWBZVVFXORZVRVMVVF
+      XMRZVSVVFYHVUSXMXMYIVVFGNYGVURVVFYBUURYEYFYEYFVVFYAYAXNUULVVFYARVVHWCVVFY
+      ERVVFYFRWDWEZVVJSWFTTTWGWHVVCVUMUFUUMYOXOUUMUJZVVBVULJYLVVLVVAVUKUDYLVVLV
+      UQVUFVUTVUJVVLXLXLXMXMVUPUWBVVLXLRZVVLVUOUWAXRVVLUULUULXOUUMXPVVLUULRZVVL
+      WBZVRVMVVLXMRZVSVVLVUSVUIXMXMYIVVLGNVURVUHVVLUURUURYEYFVUGYFVVLUURWIVVLXL
+      XLXMXMYDUUSVVLXOUUMYCVVOVMVVMVVPWJVVLYFRWDWEZVVPSWFTTWGWHVULVUDJUUJYLXLUU
+      JUJZVUKVUCUDYLVVRVUFUYRVUJVUBVVRXLUUJXMXMUWBVVRWBZVVRXMRZSVVRVUIVUAXMXMYI
+      VVRGNVUHUYTVVRUURUURVUGYFUYSUVAVVRUURWIVVRXLUUJXMXMUUSVVSVVTVRVVRYAYAXLUU
+      JVVSVVRYARWKWDWEZVVTSWFTWGWHVUCUWEUDUUKYLXMUUKUJZUYRUWCVUBUWDVWBUUJUUJXMU
+      UKUWBVWBUUJRZVWBWBZSVWBVUAUVCXMUUKYIVWBGNUYTUVBVWBUURUURUYSUVAUUTUVAVWBUU
+      RWIVWBUUJUUJXMUUKUUSVWCVWDVRVWBUVARWDWEZVWDSWFWGWHZUXHUXGUUJXMUWKMZVUAXMU
+      UBMZOZUDYLPZUWNVUEUXHUXEXLXMUWKMZVUIXMUUBMZOZUDYLPZJYLPZVWJVUNUXHUXCXLXMU
+      ULXOYRLZXRKZMZVUSXMUUBMZOZUDYLPZJYLPZUFYOPZVWOUYCUXHUXAUUHVXCUYBUXFUUHUXG
+      UXDUUHUXEUXBUUHUXCUWTUUHUXAUWTYQUUHVVEWLQQQQUUGVXCUEUULNVVFUUFVXBUFYOVVFU
+      UEVXAJYLVVFUUDVWTUDYLVVFUUAVWRUUCVWSVVFXLXLXMXMYTVWQVVGVVFYSVWPXRVVFXNUUL
+      XOXOYRVVHVVIVRVMVVJVSVVFYHVUSXMXMUUBVVKVVJSWFTTTWGWHVXBVWOUFUUMYOVVLVXAVW
+      NJYLVVLVWTVWMUDYLVVLVWRVWKVWSVWLVVLXLXLXMXMVWQUWKVVMVVLVWPUWJXRVVLUULUULX
+      OUUMYRVVNVVOVRVMVVPVSVVLVUSVUIXMXMUUBVVQVVPSWFTTWGWHVWNVWJJUUJYLVVRVWMVWI
+      UDYLVVRVWKVWGVWLVWHVVRXLUUJXMXMUWKVVSVVTSVVRVUIVUAXMXMUUBVWAVVTSWFTWGWHVW
+      IUWNUDUUKYLVWBVWGUWLVWHUWMVWBUUJUUJXMUUKUWKVWCVWDSVWBVUAUVCXMUUKUUBVWEVWD
+      SWFWGWHZWMVQUXHXGUXPUXQUVDUXIOUYQUXFUXPUXGUXDUXPUXEUXBUXPUXCUWTUXPUXAUYHQ
+      QQQZUXFUXQUXGUXDUXQUXEUXBUXQUXCUWTUXQUXAUYJQQQQZDUVCEUUKUAIVPVKWNWOWOWOWO
+      UWTUVRFNUXBUVQBYOUXDUVPAYLUXFUVOCYLUXHUVMUWDUWMWTZUVNUXHUVMUWCUWLWTZVXGUX
+      HUVMUUJUUKUWAUWJURLZXRKZMZVXHUXHUVLVXJUUJUUKUXHUVKVXIXRUXHUXOUXRUYAUVKVXI
+      UJUYDUYKUYPDEUUMUULWPVKVMVNUXHXGUXSUXTVXKVXHOUYQUYMUYOUWAUUJUWJUUKUAIWQVK
+      VQUXHUWCUWDUWLUWMVWFVXDWRVQUXHXGUXPUXQUVNVXGOUYQVXEVXFDUVCEUUKUAIWQVKWNWO
+      WOWOWOVDXAUWSUUIUVTUWIYQUWRUUHUWIUUJUUKXNUUMXPLZXRKZMZGNYBUUTUVAULZUMZUUK
+      YIMZOZCYLPZAYLPZBYOPZUENPYQUWHVYAFUENUULXNUJZUWGVXTBYOVYBUWFVXSAYLVYBUWEV
+      XRCYLVYBUWCVXNUWDVXQVYBUUJUUJUUKUUKUWBVXMVYBUUJRZVYBUWAVXLXRVYBUULXNUUMUU
+      MXPVYBWBZVYBUUMRZVRVMVYBUUKRZVSVYBUVCVXPUUKUUKYIVYBGNUVBVXOVYBUURYBUUTUVA
+      UUTUVAVYBYAYAUULXNVYBYARVYDWCVYBUUTRVYBUVARWDWEZVYFSWFTTTWSVYAYPUENVYAUUJ
+      UUKXSMZGNYBUUJUUKYDLZUVAULZUMZUUKYIMZOZCYLPZAYLPZUFYOPYPVXTVYOBUFYOUUMXOU
+      JZVXSVYNAYLVYPVXRVYMCYLVYPVXNVYHVXQVYLVYPUUJUUJUUKUUKVXMXSVYPUUJRZVYPVXLX
+      QXRVYPXNXNUUMXOXPVYPXNRZVYPWBZVRVMVYPUUKRZVSVYPVXPVYKUUKUUKYIVYPGNVXOVYJV
+      YPYBYBUUTUVAVYIUVAVYPYBWIVYPUUJUUJUUKUUKUUSYDVYPUUMXOYCVYSVMVYQVYTWJVYPUV
+      ARWDWEZVYTSWFTTWSVYOYNUFYOVYOXLUUKXSMZGNYBXLUUKYDLZYFULZUMZUUKYIMZOZCYLPZ
+      JYLPYNVYNWUHAJYLUUJXLUJZVYMWUGCYLWUIVYHWUBVYLWUFWUIUUJXLUUKUUKXSWUIWBZWUI
+      UUKRZSWUIVYKWUEUUKUUKYIWUIGNVYJWUDWUIYBYBVYIUVAWUCYFWUIYBWIWUIUUJXLUUKUUK
+      YDWUJWUKVRWUIYAYAUUJXLWUJWUIYARWKWDWEZWUKSWFTWSWUHYMJYLWUGYKCUDYLUUKXMUJZ
+      WUBXTWUFYJWUMXLXLUUKXMXSWUMXLRZWUMWBZSWUMWUEYHUUKXMYIWUMGNWUDYGWUMYBYBWUC
+      YFYEYFWUMYBWIWUMXLXLUUKXMYDWUNWUOVRWUMYFRWDWEZWUOSWFWSXBXCXBXCXBXCUWRUUJU
+      UKXNUUMYRLZXRKZMZVXPUUKUUBMZOZCYLPZAYLPZBYOPZUENPUUHUWQWVDFUENVYBUWPWVCBY
+      OVYBUWOWVBAYLVYBUWNWVACYLVYBUWLWUSUWMWUTVYBUUJUUJUUKUUKUWKWURVYCVYBUWJWUQ
+      XRVYBUULXNUUMUUMYRVYDVYEVRVMVYFVSVYBUVCVXPUUKUUKUUBVYGVYFSWFTTTWSWVDUUGUE
+      NWVDUUJUUKYTMZVYKUUKUUBMZOZCYLPZAYLPZUFYOPUUGWVCWVIBUFYOVYPWVBWVHAYLVYPWV
+      AWVGCYLVYPWUSWVEWUTWVFVYPUUJUUJUUKUUKWURYTVYQVYPWUQYSXRVYPXNXNUUMXOYRVYRV
+      YSVRVMVYTVSVYPVXPVYKUUKUUKUUBWUAVYTSWFTTWSWVIUUFUFYOWVIXLUUKYTMZWUEUUKUUB
+      MZOZCYLPZJYLPUUFWVHWVMAJYLWUIWVGWVLCYLWUIWVEWVJWVFWVKWUIUUJXLUUKUUKYTWUJW
+      UKSWUIVYKWUEUUKUUKUUBWULWUKSWFTWSWVMUUEJYLWVLUUDCUDYLWUMWVJUUAWVKUUCWUMXL
+      XLUUKXMYTWUNWUOSWUMWUEYHUUKXMUUBWUPWUOSWFWSXBXCXBXCXBXCXDXEXF $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Satisfaction of the substitution in a quantification is satisfaction
+       with the updated bound assignment if this holds for the body at the next
+       level, with the shifted term ~ df-tbsh and the next index, by ~
+       satnssbupd .  Lemma for ~ satnssbind .  This is set.mm infrastructure
+       for the semantics of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssbquant $p |- ( ( W e. SRing /\ N e. NN0 /\ A e. ( SForm ` ( N + 1
+        ) ) ) -> ( A. i e. NN0 A. u e. ( STerm ` ( N + 1 ) ) A. v e. ( ( Base `
+        W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i (
+        FSubst ` A ) u ) ) t <-> ( k e. NN0 |-> if ( k = i , ( v ( ( TValn ` W
+        ) ` u ) t ) , ( v ` k ) ) ) ( ( Satn ` W ) ` A ) t ) -> ( A. i e. NN0
+        A. u e. ( STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base
+        ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` ( A.n ` A ) ) u ) )
+        t <-> ( k e. NN0 |-> if ( k = i , ( v ( ( TValn ` W ) ` u ) t ) , ( v `
+        k ) ) ) ( ( Satn ` W ) ` ( A.n ` A ) ) t ) /\ A. i e. NN0 A. u e. (
+        STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m
+        NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` ( E.n ` A ) ) u ) ) t <-> ( k
+        e. NN0 |-> if ( k = i , ( v ( ( TValn ` W ) ` u ) t ) , ( v ` k ) ) ) (
+        ( Satn ` W ) ` ( E.n ` A ) ) t ) ) ) ) $=
+      ( wcel cn0 co cfv wbr wceq wb wral wa adantr eqidd breq12d vg vh vc vd va
+      csrg c1 caddc csform w3a cv cfsubst csatn ctvaln cif cmpt cbs cmap csterm
+      caln cexn wi cconsn ctbsh simpr stermelnn0 syl simpl simp3d sformss sseli
+      jca stermoptbshcl peano2nn0 sformopsubstcl syl3anc fsubstal fveq2d simp1d
+      breqd satnalb syl2anc ibar bitr4d bitrd consncl oveq12d eqeq12d ifbieq12d
+      id breq123d mpteq2dv bibi12d ralbidv rspcv sylc biidd oveq123d satnssbupd
+      fveq12d breq1d ralbidva tvalncl tvalnsupdcl ralrimiva fsubstex satnexb ex
+      wrex rexbidva cbvralvw ralbii bitri imbi1i sylibr ) HUFIZGJIZDGUGUHKZUILZ
+      IZUJZUAUKZUBUKZUCUKZUDUKZDULLZKZHUMLZLZMZFJFUKZYDNZYBYCYEHUNLZLZKZYKYBLZU
+      OZUPZYCDYHLZMZOZUBHUQLZJURKZPZUAUUCPZUDXRUSLZPZUCJPZAUKZCUKZEUKZBUKZDUTLZ
+      ULLKZYHLZMZFJYKUUKNZUUIUUJUULYMLZKZYKUUILZUOZUPZUUJUUMYHLMZOZCUUCPZAUUCPZ
+      BGUSLZPZEJPZUUIUUJUUKUULDVALZULLKZYHLZMZUVBUUJUVJYHLMZOZCUUCPZAUUCPZBUVGP
+      ZEJPZQZVBUUIUUJUUKUULYFKZYHLZMZUVBUUJYSMZOZCUUCPZAUUCPZBUUFPZEJPZUVTVBYAU
+      UHUVTYAUUHQZUVIUVSUWJUVHEJUWJUUKJIZQZUVFBUVGUWLUULUVGIZQZUVEAUUCUWNUUIUUC
+      IZQZUVDCUUCUWPUUJUUCIZQZUUPUEUKZUVBVCKZUUJYSMZUEUUBPZUVCUWRUUPUWSUUIVCKZU
+      UJUUKUGUHKZUULVDLZYFKZYHLZMZUEUUBPZUXBUWRUUPUUIUUJUXFUTLZYHLZMZUXIUWRUUOU
+      XKUUIUUJUWRUUNUXJYHUWRUWKUULJIZQZDJIZUXFJIZUUNUXJNUWRUWKUXMUWPUWKUWQUWNUW
+      KUWOUWLUWKUWMUWJUWKVERRRZUWRUWMUXMUWPUWMUWQUWNUWMUWOUWLUWMVERRZUULGVFVGVL
+      ZUWPUXOUWQUWNUXOUWOUWLUXOUWMUWJUXOUWKUWJXTUXOUWJXPXQXTYAUUHVHZVIZXSJDXRVJ
+      ZVKVGRRRRZUWRUXFXSIZUXPUWRXTUXEUUFIZUXDJIZUYDUWPXTUWQUWNXTUWOUWLXTUWMUWJX
+      TUWKUYARRRRUWRUWMUYEUXRUULGVMVGZUWRUWKUYFUXQUUKVNVGZDUXEUXDXRVOVPXSJUXFUY
+      BVKVGZDUULUUKVQVPVRVTUWRUXLUWOUWQQZUXIQZUXIUWRXPUXPUXLUYKOUWPXPUWQUWNXPUW
+      OUWLXPUWMUWJXPUWKUWJXPXQXTUXTVSRRRRZUYIUXFUUIUUJUFHUEWAWBUWRUYJUXIUYKOUWR
+      UWOUWQUWPUWOUWQUWNUWOVERZUWPUWQVEZVLZUYJUXIWCVGWDWEUWRUXHUXAUEUUBUWRUWSUU
+      BIZQZUXHFJYKUXDNZUXCUUJUXEYMLZKZYKUXCLZUOZUPZUUJYSMZUXAUYQUWQUXCYCUXGMZFJ
+      UYRUXCYCUYSKZVUAUOZUPZYCYSMZOZUBUUCPZUXHVUDOZUWRUWQUYPUYNRUYQUXCUUCIZYBYC
+      UXGMZFJUYRYBYCUYSKZYPUOZUPZYCYSMZOZUBUUCPZUAUUCPZVUKUYQUYPUWOVUMUWRUYPVEZ
+      UWRUWOUYPUYMRUWSUUIUUBWFWBUYQUYEYBYCUXDYEYFKZYHLZMZFJUYRYOYPUOZUPZYCYSMZO
+      ZUBUUCPZUAUUCPZUDUUFPZVVAUWRUYEUYPUYGRUYQUYFUUHVVLUWRUYFUYPUYHRUWRUUHUYPU
+      WPUUHUWQUWNUUHUWOUWLUUHUWMUWJUUHUWKYAUUHVERRRRRUUGVVLUCUXDJYDUXDNZUUEVVKU
+      DUUFVVMUUDVVJUAUUCVVMUUAVVIUBUUCVVMYJVVEYTVVHVVMYBYBYCYCYIVVDVVMYBSVVMYGV
+      VCYHVVMYDUXDYEYEYFVVMWJZVVMYESWGVRVVMYCSZWKVVMYRVVGYCYCYSVVMFJYQVVFVVMYLU
+      YRYOYPYOYPVVMYKYKYDUXDVVMYKSVVNWHVVMYOSVVMYPSWIWLVVOTWMWNWNWNWOWPVVKVVAUD
+      UXEUUFYEUXENZVVJVUTUAUUCVVPVVIVUSUBUUCVVPVVEVUNVVHVURVVPYBYBYCYCVVDUXGVVP
+      YBSZVVPVVCUXFYHVVPUXDUXDYEUXEYFVVPUXDSVVPWJZWGVRVVPYCSZWKVVPVVGVUQYCYCYSV
+      VPFJVVFVUPVVPUYRUYRYOYPVUOYPVVPUYRWQVVPYBYBYCYCYNUYSVVPYEUXEYMVVRVRVVQVVS
+      WRVVPYPSWIWLVVSTWMWNWNWOWPVUTVUKUAUXCUUCYBUXCNZVUSVUJUBUUCVVTVUNVUEVURVUI
+      VVTYBUXCYCYCUXGVVTWJZVVTYCSZTVVTVUQVUHYCYCYSVVTFJVUPVUGVVTUYRUYRVUOYPVUFV
+      UAVVTUYRWQVVTYBUXCYCYCUYSVWAVWBWGVVTYKYKYBUXCVWAVVTYKSWTWIWLVWBTWMWNWOWPV
+      UJVULUBUUJUUCYCUUJNZVUEUXHVUIVUDVWCUXCUXCYCUUJUXGVWCUXCSZVWCWJZTVWCVUHVUC
+      YCUUJYSVWCFJVUGVUBVWCUYRUYRVUFVUAUYTVUAVWCUYRWQVWCUXCUXCYCUUJUYSVWDVWEWGV
+      WCVUASWIWLVWETWMWOWPUYQVUCUWTUUJYSUYQXPUYPQUYJUWKUWMQVUCUWTNUYQXPUYPUWRXP
+      UYPUYLRVVBVLUWRUYJUYPUYORUYQUWKUWMUWRUWKUYPUXQRUWRUWMUYPUXRRVLUUIUULFUUJU
+      UKGHUWSWSVPXAWEZXBWEUWRUVCUVBUUCIZUWQQZUXBQZUXBUWRXPUXOUVCVWIOUYLUYCDUVBU
+      UJUFHUEWAWBUWRVWHUXBVWIOUWRVWGUWQUWRUWOUUSUUBIZVWGUYMUWRXPUYJUWMVWJUYLUYO
+      UXRUULUUIUUJGHXCVPUUIFUUKUUBUUSXDWBUYNVLZVWHUXBWCVGWDWDXEXEXEXEUWJUVREJUW
+      LUVQBUVGUWNUVPAUUCUWPUVOCUUCUWRUVMUXAUEUUBXIZUVNUWRUVMUXHUEUUBXIZVWLUWRUV
+      MUUIUUJUXFVALZYHLZMZVWMUWRUVLVWOUUIUUJUWRUVKVWNYHUWRUXNUXOUXPUVKVWNNUXSUY
+      CUYIDUULUUKXFVPVRVTUWRVWPUYJVWMQZVWMUWRXPUXPVWPVWQOUYLUYIUXFUUIUUJUFHUEXG
+      WBUWRUYJVWMVWQOUYOUYJVWMWCVGWDWEUWRUXHUXAUEUUBVWFXJWEUWRUVNVWHVWLQZVWLUWR
+      XPUXOUVNVWROUYLUYCDUVBUUJUFHUEXGWBUWRVWHVWLVWROVWKVWHVWLWCVGWDWDXEXEXEXEV
+      LXHUWIUUHUVTUWIUUIUUJYDUULYFKZYHLZMZFJYLUUSUUTUOZUPZUUJYSMZOZCUUCPZAUUCPZ
+      BUUFPZUCJPUUHUWHVXHEUCJUUKYDNZUWGVXGBUUFVXIUWFVXFAUUCVXIUWEVXECUUCVXIUWCV
+      XAUWDVXDVXIUUIUUIUUJUUJUWBVWTVXIUUISVXIUWAVWSYHVXIUUKYDUULUULYFVXIWJZVXIU
+      ULSWGVRVXIUUJSZWKVXIUVBVXCUUJUUJYSVXIFJUVAVXBVXIUUQYLUUSUUTUUSUUTVXIYKYKU
+      UKYDVXIYKSVXJWHVXIUUSSVXIUUTSWIWLVXKTWMWNWNWNXKVXHUUGUCJVXHUUIUUJYIMZFJYL
+      UUIUUJYNKZUUTUOZUPZUUJYSMZOZCUUCPZAUUCPZUDUUFPUUGVXGVXSBUDUUFUULYENZVXFVX
+      RAUUCVXTVXEVXQCUUCVXTVXAVXLVXDVXPVXTUUIUUIUUJUUJVWTYIVXTUUISZVXTVWSYGYHVX
+      TYDYDUULYEYFVXTYDSVXTWJZWGVRVXTUUJSZWKVXTVXCVXOUUJUUJYSVXTFJVXBVXNVXTYLYL
+      UUSUUTVXMUUTVXTYLWQVXTUUIUUIUUJUUJUURYNVXTUULYEYMVYBVRVYAVYCWRVXTUUTSWIWL
+      VYCTWMWNWNXKVXSUUEUDUUFVXSYBUUJYIMZFJYLYBUUJYNKZYPUOZUPZUUJYSMZOZCUUCPZUA
+      UUCPUUEVXRVYJAUAUUCUUIYBNZVXQVYICUUCVYKVXLVYDVXPVYHVYKUUIYBUUJUUJYIVYKWJZ
+      VYKUUJSZTVYKVXOVYGUUJUUJYSVYKFJVXNVYFVYKYLYLVXMUUTVYEYPVYKYLWQVYKUUIYBUUJ
+      UUJYNVYLVYMWGVYKYKYKUUIYBVYLVYKYKSWTWIWLVYMTWMWNXKVYJUUDUAUUCVYIUUACUBUUC
+      UUJYCNZVYDYJVYHYTVYNYBYBUUJYCYIVYNYBSZVYNWJZTVYNVYGYRUUJYCYSVYNFJVYFYQVYN
+      YLYLVYEYPYOYPVYNYLWQVYNYBYBUUJYCYNVYOVYPWGVYNYPSWIWLVYPTWMXKXLXMXLXMXLXMX
+      NXO $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Membership of a pair ` <. N , A >. ` in the class of pairs of a level
+       and a code with the property proved by induction in ~ satnssbind .  This
+       is set.mm infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssblem $p |- ( ( N e. _V /\ A e. _V ) -> ( <. N , A >. e. { <. x ,
+        y >. | A. i e. NN0 A. u e. ( STerm ` x ) A. v e. ( ( Base ` W ) ^m NN0
+        ) A. t e. ( ( Base ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` y
+        ) u ) ) t <-> ( k e. NN0 |-> if ( k = i , ( v ( ( TValn ` W ) ` u ) t )
+        , ( v ` k ) ) ) ( ( Satn ` W ) ` y ) t ) } <-> A. i e. NN0 A. u e. (
+        STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base ` W ) ^m
+        NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` A ) u ) ) t <-> ( k e. NN0
+        |-> if ( k = i , ( v ( ( TValn ` W ) ` u ) t ) , ( v ` k ) ) ) ( ( Satn
+        ` W ) ` A ) t ) ) ) $=
+      ( cv cfsubst cfv co wbr cn0 wceq wral fveq2d eqidd ctvaln cif cmpt wb cbs
+      csatn cmap csterm simpl simpr oveq123d breq123d bibi12d ralbidv raleqbidv
+      cvv wa opelopabga ) CKZEKZGKZDKZBKZLMZNZJUFMZMZOZHPHKZVAQUSUTVBJUAMMNVIUS
+      MUBUCZUTVCVFMZOZUDZEJUEMPUGNZRZCVNRZDAKZUHMZRZGPRUSUTVAVBFLMZNZVFMZOZVJUT
+      FVFMZOZUDZEVNRZCVNRZDIUHMZRZGPRABIFUPUPVQIQZVCFQZUQZVSWJGPWMVPWHDVRWIWMVQ
+      IUHWKWLUISWMVOWGCVNWMVMWFEVNWMVHWCVLWEWMUSUSUTUTVGWBWMUSTWMVEWAVFWMVAVAVB
+      VBVDVTWMVCFLWKWLUJZSWMVATWMVBTUKSWMUTTZULWMVJVJUTUTVKWDWMVJTWMVCFVFWNSWOU
+      LUMUNUNUOUNUR $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Satisfaction of the substitution of a term of the same level in a
+       semiformula is satisfaction with the updated bound assignment, for all
+       indices, terms and assignments.  The proof is by induction with ~
+       sformind .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssbind $p |- ( ( W e. SRing /\ A e. ( SForm ` N ) ) -> A. i e. NN0
+        A. u e. ( STerm ` N ) A. v e. ( ( Base ` W ) ^m NN0 ) A. t e. ( ( Base
+        ` W ) ^m NN0 ) ( v ( ( Satn ` W ) ` ( i ( FSubst ` A ) u ) ) t <-> ( k
+        e. NN0 |-> if ( k = i , ( v ( ( TValn ` W ) ` u ) t ) , ( v ` k ) ) ) (
+        ( Satn ` W ) ` A ) t ) ) $=
+      ( vy vx wcel cfv wa cop co wbr cn0 wb wral cvv vp vn va vb csrg csform cv
+      cfsubst csatn wceq ctvaln cif cmpt cbs cmap csterm copab sfnegdm syl ceqn
+      simpr cnen cltn cnltn ctopn0 cbotn0 cann corn wi c1 caddc caln w3a simpld
+      cexn simprd simp2d simp3d satnssbatom syl3anc vex ovex satnssblem anbi12i
+      mp2an sylibr ralrimivvva satnssbconst adantr fctopnn0 elexi ralrimiva jca
+      id fcbotnn0 satnssbbin imbi12i satnssbquant fvex ralrimivva fveq2d opeq1d
+      sformind eleq1d raleqbidv rspcv sylc opeq2 elexd syl2anc mpbid ) HUEKZDGU
+      FLZKZMZGDNZAUGZCUGZEUGZBUGZIUGZUHLOHUILZLPFQFUGZXSUJXQXRXTHUKLLOYCXQLULUM
+      ZXRYAYBLPRCHUNLQUOOZSAYESBJUGUPLSEQSJIUQZKZXQXRXSXTDUHLOYBLPYDXRDYBLPRCYE
+      SAYESBGUPLSEQSZXOXNGUAUGZNZYFKZUAXMSZYGXLXNVAZXOGQKZUBUGZYINZYFKZUAYOUFLZ
+      SZUBQSZYLXOXNYNYMDGURUSZXLYTXNXLYOUCUGZUDUGZUTOZNYFKZYOUUBUUCVBOZNYFKZMZY
+      OUUBUUCVCOZNYFKZYOUUBUUCVDOZNYFKZMZMZUDYOUPLZSUCUUOSUBQSZYOVENYFKZYOVFNYF
+      KZMZUBQSZMZYOUUBNYFKZYOUUCNYFKZMZYOUUBUUCVGOZNYFKZYOUUBUUCVHOZNYFKZMZVIZU
+      DYRSUCYRSUBQSZYOVJVKOZUUBNYFKZYOUUBVLLZNYFKZYOUUBVOLZNYFKZMZVIZUCUVLUFLZS
+      UBQSZMZMYTXLUVAUWBXLUUPUUTXLUUNUBUCUDQUUOUUOXLYOQKZUUBUUOKZUUCUUOKZVMZMZX
+      QXRXSXTUUDUHLOYBLPYDXRUUDYBLPRCYESAYESBUUOSEQSZXQXRXSXTUUFUHLOYBLPYDXRUUF
+      YBLPRCYESAYESBUUOSEQSZMZXQXRXSXTUUIUHLOYBLPYDXRUUIYBLPRCYESAYESBUUOSEQSZX
+      QXRXSXTUUKUHLOYBLPYDXRUUKYBLPRCYESAYESBUUOSEQSZMZMZUUNUWGXLUWDUWEUWNUWGXL
+      UWFUWGWNZVNUWGUWCUWDUWEUWGXLUWFUWOVPZVQUWGUWCUWDUWEUWPVRABCUUBUUCEFYOHVSV
+      TUUHUWJUUMUWMUUEUWHUUGUWIYOTKZUUDTKUUEUWHRUBWAZUUBUUCUTWBJIABCUUDEFYOHWCW
+      EUWQUUFTKUUGUWIRUWRUUBUUCVBWBJIABCUUFEFYOHWCWEWDUUJUWKUULUWLUWQUUITKUUJUW
+      KRUWRUUBUUCVCWBJIABCUUIEFYOHWCWEUWQUUKTKUULUWLRUWRUUBUUCVDWBJIABCUUKEFYOH
+      WCWEWDWDWFWGXLUUSUBQXLUWCMXQXRXSXTVEUHLOYBLPYDXRVEYBLPRCYESAYESBUUOSEQSZX
+      QXRXSXTVFUHLOYBLPYDXRVFYBLPRCYESAYESBUUOSEQSZMZUUSXLUXAUWCABCEFYOHWHWIUUQ
+      UWSUURUWTUWQVETKUUQUWSRUWRVEQWJWKJIABCVEEFYOHWCWEUWQVFTKUURUWTRUWRVFQWOWK
+      JIABCVFEFYOHWCWEWDWFWLWMXLUVKUWAXLUVJUBUCUDQYRYRXLUWCUUBYRKZUUCYRKZVMZMZX
+      QXRXSXTUUBUHLOYBLPYDXRUUBYBLPRCYESAYESZBUUOSEQSZXQXRXSXTUUCUHLOYBLPYDXRUU
+      CYBLPRCYESAYESBUUOSEQSZMZXQXRXSXTUVEUHLOYBLPYDXRUVEYBLPRCYESAYESBUUOSEQSZ
+      XQXRXSXTUVGUHLOYBLPYDXRUVGYBLPRCYESAYESBUUOSEQSZMZVIZUVJUXEXLUXBUXCUXMUXE
+      XLUXDUXEWNZVNUXEUWCUXBUXCUXEXLUXDUXNVPZVQUXEUWCUXBUXCUXOVRABCUUBUUCEFYOHW
+      PVTUVDUXIUVIUXLUVBUXGUVCUXHUWQUUBTKZUVBUXGRUWRUCWAZJIABCUUBEFYOHWCWEUWQUU
+      CTKUVCUXHRUWRUDWAJIABCUUCEFYOHWCWEWDUVFUXJUVHUXKUWQUVETKUVFUXJRUWRUUBUUCV
+      GWBJIABCUVEEFYOHWCWEUWQUVGTKUVHUXKRUWRUUBUUCVHWBJIABCUVGEFYOHWCWEWDWQWFWG
+      XLUVSUBUCQUVTXLUWCUUBUVTKZMZMZUXFBUVLUPLSEQSZXQXRXSXTUVNUHLOYBLPYDXRUVNYB
+      LPRCYESAYESBUUOSEQSZXQXRXSXTUVPUHLOYBLPYDXRUVPYBLPRCYESAYESBUUOSEQSZMZVIZ
+      UVSUXTXLUWCUXRUYEUXTXLUXSUXTWNZVNUXTUWCUXRUXTXLUXSUYFVPZVNUXTUWCUXRUYGVPA
+      BCUUBEFYOHWRVTUVMUYAUVRUYDUVLTKUXPUVMUYARYOVJVKWBUXQJIABCUUBEFUVLHWCWEUVO
+      UYBUVQUYCUWQUVNTKUVOUYBRUWRUUBVLWSJIABCUVNEFYOHWCWEUWQUVPTKUVQUYCRUWRUUBV
+      OWSJIABCUVPEFYOHWCWEWDWQWFWTWMWMYFUBUAUCUDXCUSWIYSYLUBGQYOGUJZYQYKUAYRXMU
+      YHYOGUFUYHWNZXAUYHYPYJYFUYHYOGYIUYIXBXDXEXFXGYKYGUADXMYIDUJYJXPYFYIDGXHXD
+      XFXGXOGTKDTKYGYHRXOGQUUAXIXODXMYMXIJIABCDEFGHWCXJXK $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Substitution lemma for semiformulas: the substitution ~ df-fsubst of
+       a term ` U ` of the same level for the bound index ` K ` is satisfied
+       exactly when the semiformula is satisfied with the bound assignment
+       updated at ` K ` by the value of ` U ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssubst $p |- ( ( W e. SRing /\ A e. ( SForm ` N ) /\ ( ( K e. NN0
+        /\ U e. ( STerm ` N ) ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( (
+        Base ` W ) ^m NN0 ) ) ) ) -> ( B ( ( Satn ` W ) ` ( K ( FSubst ` A ) U
+        ) ) F <-> ( k e. NN0 |-> if ( k = K , ( B ( ( TValn ` W ) ` U ) F ) , (
+        B ` k ) ) ) ( ( Satn ` W ) ` A ) F ) ) $=
+      ( vt vv vu wcel cfv cn0 co wbr wceq wral eqidd breq12d csrg csform csterm
+      vi wa cbs cmap w3a cv cfsubst csatn ctvaln cif cmpt wb simp3 simprd simp1
+      simpld simp2 satnssbind syl2anc oveq12d fveq2d breq123d eqeq12d ifbieq12d
+      id mpteq2dv bibi12d ralbidv rspcv sylc biidd oveq123d fveq12d ) HUALZAGUB
+      MLZFNLZCGUCMZLZUEZBHUFMNUGOZLZEWCLZUEZUEZUHZWEBIUIZFCAUJMZOZHUKMZMZPZDNDU
+      IZFQZBWICHULMZMZOZWOBMZUMZUNZWIAWLMZPZUOZIWCRZBEWMPZDNWPBEWROZWTUMZUNZEXC
+      PZUOZWHWDWEWHWBWFVQVRWGUPZUQZUQWHWDJUIZWIWMPZDNWPXOWIWROZWOXOMZUMZUNZWIXC
+      PZUOZIWCRZJWCRZXFWHWDWEXNUSWHWAXOWIFKUIZWJOZWLMZPZDNWPXOWIYEWQMZOZXRUMZUN
+      ZWIXCPZUOZIWCRZJWCRZKVTRZYDWHVSWAWHWBWFXMUSZUQWHVSXOWIUDUIZYEWJOZWLMZPZDN
+      WOYSQZYJXRUMZUNZWIXCPZUOZIWCRZJWCRZKVTRZUDNRZYQWHVSWAYRUSWHVQVRUUKVQVRWGU
+      RVQVRWGUTJKIAUDDGHVAVBUUJYQUDFNYSFQZUUIYPKVTUULUUHYOJWCUULUUGYNIWCUULUUBY
+      HUUFYMUULXOXOWIWIUUAYGUULXOSUULYTYFWLUULYSFYEYEWJUULVHZUULYESVCVDUULWISZV
+      EUULUUEYLWIWIXCUULDNUUDYKUULUUCWPYJXRYJXRUULWOWOYSFUULWOSUUMVFUULYJSUULXR
+      SVGVIUUNTVJVKVKVKVLVMYPYDKCVTYECQZYOYCJWCUUOYNYBIWCUUOYHXPYMYAUUOXOXOWIWI
+      YGWMUUOXOSZUUOYFWKWLUUOFFYECWJUUOFSUUOVHZVCVDUUOWISZVEUUOYLXTWIWIXCUUODNY
+      KXSUUOWPWPYJXRXQXRUUOWPVNUUOXOXOWIWIYIWRUUOYECWQUUQVDUUPUURVOUUOXRSVGVIUU
+      RTVJVKVKVLVMYCXFJBWCXOBQZYBXEIWCUUSXPWNYAXDUUSXOBWIWIWMUUSVHZUUSWISZTUUSX
+      TXBWIWIXCUUSDNXSXAUUSWPWPXQXRWSWTUUSWPVNUUSXOBWIWIWRUUTUVAVCUUSWOWOXOBUUT
+      UUSWOSVPVGVIUVATVJVKVLVMXEXLIEWCWIEQZWNXGXDXKUVBBBWIEWMUVBBSZUVBVHZTUVBXB
+      XJWIEXCUVBDNXAXIUVBWPWPWSWTXHWTUVBWPVNUVBBBWIEWRUVCUVDVCUVBWTSVGVIUVDTVJV
+      LVM $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Satisfaction of the substitution of a closed term ` U ` for the bound
+       index 0 in a semiformula of level 1 is satisfaction of the semiformula
+       with the value of ` U ` put in front of the bound assignment.  This is
+       the instance of ~ satnssubst that the quantifier rules of the sequent
+       calculus ~ df-lkn use.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    satnssubst0 $p |- ( ( W e. SRing /\ A e. ( SForm ` 1 ) /\ ( U e. (
+        STerm ` 0 ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m
+        NN0 ) ) ) ) -> ( B ( ( Satn ` W ) ` ( 0 ( FSubst ` A ) U ) ) F <-> ( (
+        B ( ( TValn ` W ) ` U ) F ) Consn B ) ( ( Satn ` W ) ` A ) F ) ) $=
+      ( vk csrg wcel c1 cfv cc0 csterm cn0 co wa w3a wbr jca syl3anc syl2anc cv
+      csform cbs cmap cfsubst csatn wceq ctvaln cmpt cconsn wb simp1 simp2 0nn0
+      cif a1i wss cuz 1nn0 elnn0uz mpbi stermmono mp2an simp3 simpld satnssubst
+      sseldd cfzo cres tvalncl tvalnsupdcl consncl 3jca tvalnsupdres satnireseq
+      simprd bitrd ) EGHZAIUBJHZCKLJZHZBEUCJZMUDNZHZDWCHZOZOZPZBDKCAUEJNEUFJZJQ
+      ZFMFUAZKUGBDCEUHJJNZWKBJUOUIZDAWIJZQZWLBUJNZDWNQZWHVRVSKMHZCILJZHZOZWFOWJ
+      WOUKVRVSWGULZVRVSWGUMZWHXAWFWHWRWTWRWHUNUPWHVTWSCVTWSUQZWHWRIKURJHZXDUNIM
+      HXEUSIUTVAIKVBVCUPWHWAWFVRVSWGVDZVEZVGRWHWAWFXFVPZRABCFDKIEVFSWHVRVSWMWCH
+      ZWPWCHZWEPZWMKIVHNZVIWPXLVIUGZOWOWQUKXBXCWHXKXMWHXIXJWEWHWDWLWBHZXIWHWDWE
+      XHVEZWHVRWFWAXNXBXHXGCBDKEVJSZBFKWBWLVKTWHXNWDXJXPXOWLBWBVLTWHWDWEXHVPVMW
+      HWDXNXMXOXPBFWBWLVNTRAWMWPDIGEVOSVQ $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Membership in the class of derivable sequents that are valid in ` W `
+       , used for the rule induction in ~ lknsndss .  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lknsndel $p |- ( X e. ( { x | A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. (
+        ( Base ` W ) ^m NN0 ) E. w e. x y ( ( Satn ` W ) ` w ) z } i^i LKn )
+        <-> ( A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0 )
+        E. w e. X y ( ( Satn ` W ) ` w ) z /\ X e. LKn ) ) $=
+      ( cv csatn cfv wbr wrex cbs cn0 cmap wral clkn wcel wa cvv ralbidv co cab
+      cin elin wb elex wceq id biidd rexeqbidv elabg syl pm5.32ri bitri ) FBGCG
+      DGEHIIJZDAGZKZCELIMNUAZOZBUROZAUBZPUCQFVAQZFPQZRUODFKZCUROZBUROZVCRFVAPUD
+      VCVBVFVCFSQVBVFUEFPUFUTVFAFSUPFUGZUSVEBURVGUQVDCURVGUOUODUPFVGUHVGUOUIUJT
+      TUKULUMUN $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The axiom sequents ` { A , ( FNeg ` ` A ) } ` of ~ df-lkn are valid,
+       by ~ satniexmid .  Lemma for ~ lknsndss .  This is set.mm infrastructure
+       for the semantics of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lknsndid $p |- ( ( W e. SRing /\ A e. ( SForm ` 0 ) ) -> A. y e. ( (
+        Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0 ) E. w e. { A , (
+        FNeg ` A ) } y ( ( Satn ` W ) ` w ) z ) $=
+      ( csrg wcel cc0 csform cfv wa cv csatn wbr cfneg eqidd id fveq2d breq123d
+      wceq cpr wrex cbs cmap co wo simpl simpld simprd simpr satniexmid syl3anc
+      cn0 wb sfnegcl syl rexprg syl2anc mpbird ralrimivva ) EFGZDHIJZGZKZALZBLZ
+      CLZEMJZJZNZCDDOJZUAUBZABEUCJUMUDUEZVMVDVEVMGVFVMGKZKZVLVEVFDVHJZNZVEVFVKV
+      HJZNZUFZVOVAVCVNVTVOVAVCVDVNUGZUHVOVAVCWAUIZVDVNUJDVEVFHFEUKULVOVCVKVBGZV
+      LVTUNWBVOVCWCWBDHUOUPVJVQVSCDVKVBVBVGDTZVEVEVFVFVIVPWDVEPWDVGDVHWDQRWDVFP
+      SVGVKTZVEVEVFVFVIVRWEVEPWEVGVKVHWEQRWEVFPSUQURUSUT $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The axiom sequent ` { T.n } ` of ~ df-lkn is valid, by ~ satntopb .
+       Lemma for ~ lknsndss .  This is set.mm infrastructure for the semantics
+       of arithmetic, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lknsndtop $p |- ( W e. SRing -> A. y e. ( ( Base ` W ) ^m NN0 ) A. z e.
+        ( ( Base ` W ) ^m NN0 ) E. w e. { T.n } y ( ( Satn ` W ) ` w ) z ) $=
+      ( csrg wcel cv csatn cfv wbr ctopn0 csn wrex cbs cn0 cmap co wa wb eqidd
+      simpr simpl satntopb mpbird fctopnn0 wceq id fveq2d breq123d rexsng ax-mp
+      syl sylibr ralrimivva ) DEFZAGZBGZCGZDHIZIZJZCKLMZABDNIOPQZVCUOUPVCFUQVCF
+      RZRZUPUQKUSIZJZVBVEVGVDUOVDUAVEUOVGVDSUOVDUBUPUQEDUCULUDKOFVBVGSUEVAVGCKO
+      URKUFZUPUPUQUQUTVFVHUPTVHURKUSVHUGUHVHUQTUIUJUKUMUN $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Weakening preserves validity of sequents.  Lemma for ~ lknsndss .
+       This is set.mm infrastructure for the semantics of arithmetic, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lknsndwk $p |- ( S C_ U -> ( A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. (
+        ( Base ` W ) ^m NN0 ) E. w e. S y ( ( Satn ` W ) ` w ) z -> A. y e. ( (
+        Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0 ) E. w e. U y ( (
+        Satn ` W ) ` w ) z ) ) $=
+      ( wss cv csatn cfv wbr wrex cbs cn0 cmap co wi wcel wa ssrexv ralimdvva
+      adantr ) DEGZAHZBHZCHFIJJKZCDLZUFCELZABFMJNOPZUIUCUGUHQUDUIRUEUIRSUFCDETU
+      BUA $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The disjunction rule of ~ df-lkn preserves validity of sequents, by ~
+       satnorb .  Lemma for ~ lknsndss .  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lknsndor $p |- ( ( W e. SRing /\ A e. ( SForm ` 0 ) /\ C e. ( SForm ` 0
+        ) ) -> ( A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0
+        ) E. w e. ( S u. { A , C } ) y ( ( Satn ` W ) ` w ) z -> A. y e. ( (
+        Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0 ) E. w e. ( S u. { (
+        A \/n C ) } ) y ( ( Satn ` W ) ` w ) z ) ) $=
+      ( wcel cfv cv wbr wrex cn0 wo wb a1i wceq eqidd id fveq2d csrg cc0 csform
+      w3a csatn cpr cun corn co csn cbs cmap rexun simpl simp2d simp3d breq123d
+      wa rexprg syl2anc orbi2d bitrd cvv ovex rexsng syl simp1d sformss satnorb
+      sseli syl3anc bitr4d biimpd ralimdvva ) GUAHZDUBUCIZHZEVPHZUDZAJZBJZCJZGU
+      EIZIZKZCFDEUFZUGLZWECFDEUHUIZUJZUGLZABGUKIMULUIZWKVSVTWKHWAWKHURZURZWGWJW
+      MWGWECFLZVTWADWCIZKZVTWAEWCIZKZNZNZWJWMWGWNWECWFLZNZWTWGXBOWMWECFWFUMPWMX
+      AWSWNWMVQVRXAWSOWMVOVQVRVSWLUNZUOZWMVOVQVRXCUPZWEWPWRCDEVPVPWBDQZVTVTWAWA
+      WDWOXFVTRXFWBDWCXFSTXFWARUQWBEQZVTVTWAWAWDWQXGVTRXGWBEWCXGSTXGWARUQUSUTVA
+      VBWMWJWNVTWAWHWCIZKZNZWTWMWJWNWECWILZNZXJWJXLOWMWECFWIUMPWMXKXIWNWMWHVCHZ
+      XKXIOXMWMDEUHVDPWEXICWHVCWBWHQZVTVTWAWAWDXHXNVTRXNWBWHWCXNSTXNWARUQVEVFVA
+      VBWMXIWSWNWMVODMHZEMHZXIWSOWMVOVQVRXCVGWMVQXOXDVPMDUBVHZVJVFWMVRXPXEVPMEX
+      QVJVFDVTEWAUAGVIVKVAVBVLVMVN $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The conjunction rule of ~ df-lkn preserves validity of sequents, by ~
+       satnanb .  Lemma for ~ lknsndss .  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lknsndan $p |- ( ( W e. SRing /\ A e. ( SForm ` 0 ) /\ C e. ( SForm ` 0
+        ) ) -> ( ( A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m
+        NN0 ) E. w e. ( S u. { A } ) y ( ( Satn ` W ) ` w ) z /\ A. y e. ( (
+        Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0 ) E. w e. ( S u. { C
+        } ) y ( ( Satn ` W ) ` w ) z ) -> A. y e. ( ( Base ` W ) ^m NN0 ) A. z
+        e. ( ( Base ` W ) ^m NN0 ) E. w e. ( S u. { ( A /\n C ) } ) y ( ( Satn
+        ` W ) ` w ) z ) ) $=
+      ( cfv wbr wrex cn0 wral wa wcel wo wb a1i eqidd syl bitrd cv csn cun cmap
+      csatn cbs co csrg cc0 csform w3a cann r19.26-2 bicomi rexun cvv ovex wceq
+      id fveq2d breq123d rexsng orbi2d simpl simp1d simp2d sformss sseli simp3d
+      satnanb syl3anc ordi anbi12d bitr4d biimprd ralimdvva biimtrid ) AUAZBUAZ
+      CUAZGUEHZHZIZCFDUBZUCJZBGUFHKUDUGZLAWFLWCCFEUBZUCJZBWFLAWFLMZWEWHMZBWFLAW
+      FLZGUHNZDUIUJHZNZEWMNZUKZWCCFDEULUGZUBZUCJZBWFLAWFLWKWIWEWHABWFWFUMUNWPWJ
+      WSABWFWFWPVRWFNVSWFNMZMZWSWJXAWSWCCFJZVRVSDWAHZIZOZXBVRVSEWAHZIZOZMZWJXAW
+      SXBXDXGMZOZXIXAWSXBVRVSWQWAHZIZOZXKXAWSXBWCCWRJZOZXNWSXPPXAWCCFWRUOQXAXOX
+      MXBXAWQUPNZXOXMPXQXADEULUQQWCXMCWQUPVTWQURZVRVRVSVSWBXLXRVRRXRVTWQWAXRUSU
+      TXRVSRVAVBSVCTXAXMXJXBXAWLDKNZEKNZXMXJPXAWLWNWOWPWTVDZVEXAWNXSXAWLWNWOYAV
+      FZWMKDUIVGZVHSXAWOXTXAWLWNWOYAVIZWMKEYCVHSDVREVSUHGVJVKVCTXKXIPXAXBXDXGVL
+      QTXAWEXEWHXHXAWEXBWCCWDJZOZXEWEYFPXAWCCFWDUOQXAYEXDXBXAWNYEXDPYBWCXDCDWMV
+      TDURZVRVRVSVSWBXCYGVRRYGVTDWAYGUSUTYGVSRVAVBSVCTXAWHXBWCCWGJZOZXHWHYIPXAW
+      CCFWGUOQXAYHXGXBXAWOYHXGPYDWCXGCEWMVTEURZVRVRVSVSWBXFYJVRRYJVTEWAYJUSUTYJ
+      VSRVAVBSVCTVMVNVOVPVQ $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The cut rule of ~ df-lkn preserves validity of sequents, by ~
+       satnicon .  Lemma for ~ lknsndss .  This is set.mm infrastructure for
+       the semantics of arithmetic, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lknsndcut $p |- ( ( W e. SRing /\ A e. ( SForm ` 0 ) ) -> ( ( A. y e. (
+        ( Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0 ) E. w e. ( S u. {
+        A } ) y ( ( Satn ` W ) ` w ) z /\ A. y e. ( ( Base ` W ) ^m NN0 ) A. z
+        e. ( ( Base ` W ) ^m NN0 ) E. w e. ( T u. { ( FNeg ` A ) } ) y ( ( Satn
+        ` W ) ` w ) z ) -> A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W
+        ) ^m NN0 ) E. w e. ( S u. T ) y ( ( Satn ` W ) ` w ) z ) ) $=
+      ( cv cfv wbr cun wrex wral wa wcel cc0 wo wb rexun eqidd csn cbs cn0 cmap
+      csatn co cfneg csrg csform r19.26-2 bicomi a1i simpl simprd wceq breq123d
+      id fveq2d rexsng syl orbi2d bitrd sfnegcl anbi12d simpr simpld ord adantr
+      wn wi satnicon syl3anc imnan sylibr syld con1d sylbid imbitrrdi ralimdvva
+      orrd ex biimtrid ) AHZBHZCHZGUEIZIZJZCEDUAZKLZBGUBIUCUDUFZMAWKMWHCFDUGIZU
+      AZKLZBWKMAWKMNZWJWNNZBWKMAWKMZGUHOZDPUIIZOZNZWHCEFKLZBWKMAWKMWQWOWJWNABWK
+      WKUJUKXAWPXBABWKWKXAWCWKOWDWKONZNZWPWHCELZWHCFLZQZXBXDWPXEWCWDDWFIZJZQZXF
+      WCWDWLWFIZJZQZNZXGXDWJXJWNXMXDWJXEWHCWILZQZXJWJXPRXDWHCEWISULXDXOXIXEXDWT
+      XOXIRXDWRWTXAXCUMZUNZWHXICDWSWEDUOZWCWCWDWDWGXHXSWCTXSWEDWFXSUQURXSWDTUPU
+      SUTVAVBXDWNXFWHCWMLZQZXMWNYARXDWHCFWMSULXDXTXLXFXDWLWSOZXTXLRXDWTYBXRDPVC
+      UTWHXLCWLWSWEWLUOZWCWCWDWDWGXKYCWCTYCWEWLWFYCUQURYCWDTUPUSUTVAVBVDXDXNXGX
+      DXNNZXEXFYDXEVIZXLVIZXFYDYEXIYFYDXEXIYDXJXMXDXNVEZVFVGYDXIXLNVIZXIYFVJYDW
+      RWTXCYHXDWRXNXDWRWTXQVFVHXDWTXNXRVHXDXCXNXAXCVEVHDWCWDPUHGVKVLXIXLVMVNVOY
+      DXFXLYDXFXLYDXJXMYGUNVGVPVOVTWAVQWHCEFSVRVSWB $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The existential rule of ~ df-lkn preserves validity of sequents, by ~
+       satnssubst0 .  Lemma for ~ lknsndss .  This is set.mm infrastructure for
+       the semantics of arithmetic, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lknsndex $p |- ( ( W e. SRing /\ A e. ( SForm ` 1 ) /\ U e. ( STerm ` 0
+        ) ) -> ( A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0
+        ) E. w e. ( S u. { ( 0 ( FSubst ` A ) U ) } ) y ( ( Satn ` W ) ` w ) z
+        -> A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0 ) E. w
+        e. ( S u. { ( E.n ` A ) } ) y ( ( Satn ` W ) ` w ) z ) ) $=
+      ( va wcel cfv cc0 cv wbr co wrex wa wo wb eqidd adantr csrg csform csterm
+      c1 w3a csatn cfsubst csn cun cexn cbs cn0 cmap rexun a1i cvv ovex wceq id
+      fveq2d breq123d rexsng syl orbi2d bitrd cconsn simpr ctvaln simp1d simp3d
+      simpl tvalncl syl3anc simp2d jca satnssubst0 mpbid oveq12d breq12d rspcev
+      syl2anc sformss sseli satnexb mpbird orim2d sylbid fvex sylibrd ralimdvva
+      ex ) GUAIZDUDUBJZIZFKUCJIZUEZALZBLZCLZGUFJZJZMZCEKFDUGJZNZUHZUIOZXBCEDUJJ
+      ZUHZUIOZABGUKJZULUMNZXKWPWQXKIWRXKIPZPZXFXBCEOZWQWRXGWTJZMZQZXIXMXFXNWQWR
+      XDWTJZMZQZXQXMXFXNXBCXEOZQZXTXFYBRXMXBCEXEUNUOXMYAXSXNXMXDUPIZYAXSRYCXMKF
+      XCUQUOXBXSCXDUPWSXDURZWQWQWRWRXAXRYDWQSYDWSXDWTYDUSUTYDWRSVAVBVCVDVEXMXSX
+      PXNXMXSXPXMXSPZXPXLHLZWQVFNZWRDWTJZMZHXJOZPZYEXLYJXMXLXSWPXLVGTZYEWQWRFGV
+      HJJNZXJIZYMWQVFNZWRYHMZYJYEWLXLWOYNXMWLXSXMWLWNWOWPXLVKZVITZYLXMWOXSXMWLW
+      NWOYQVJTZFWQWRKGVLVMYEXSYPXMXSVGYEWLWNWOXLPXSYPRYRXMWNXSXMWLWNWOYQVNZTYEW
+      OXLYSYLVODWQFWRGVPVMVQYIYPHYMXJYFYMURZYGYOWRWRYHUUAYFYMWQWQVFUUAUSUUAWQSV
+      RUUAWRSVSVTWAVOYEWLDULIZXPYKRYRXMUUBXSXMWNUUBYTWMULDUDWBWCVCTDWQWRUAGHWDW
+      AWEWKWFWGXMXIXNXBCXHOZQZXQXIUUDRXMXBCEXHUNUOXMUUCXPXNXMXGUPIZUUCXPRUUEXMD
+      UJWHUOXBXPCXGUPWSXGURZWQWQWRWRXAXOUUFWQSUUFWSXGWTUUFUSUTUUFWRSVAVBVCVDVEW
+      IWJ $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( The universal rule of ~ df-lkn preserves validity of sequents: if no
+       member of ` S ` holds, then for every value ` a ` the premise at the
+       free assignment extended by ` a ` gives the eigenvariable instance, by ~
+       satnssh and ~ satnssubst0 .  Lemma for ~ lknsndss .  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lknsndal $p |- ( ( W e. SRing /\ S e. ( ~P ( SForm ` 0 ) i^i Fin ) /\ A
+        e. ( SForm ` 1 ) ) -> ( A. y e. ( ( Base ` W ) ^m NN0 ) A. z e. ( (
+        Base ` W ) ^m NN0 ) E. w e. ( ( FSh " S ) u. { ( 0 ( FSubst ` ( FSh ` A
+        ) ) ( FVar ` 0 ) ) } ) y ( ( Satn ` W ) ` w ) z -> A. y e. ( ( Base ` W
+        ) ^m NN0 ) A. z e. ( ( Base ` W ) ^m NN0 ) E. w e. ( S u. { ( A.n ` A )
+        } ) y ( ( Satn ` W ) ` w ) z ) ) $=
+      ( vg wcel cc0 cfv wbr wrex cn0 wral wa adantr wb wceq eqidd id vc vd csrg
+      va ve csform cpw cfn cin c1 w3a csatn cfsh cima cfvar cfsubst csn cun cbs
+      cv co cmap caln wi wo wn cconsn simpr jca wfn wss fshfn a1i simpl elinel1
+      simp2d elpwi sformss fveq2d breq123d rexima syl2anc simp1d sseldd satnssh
+      syl sstrd syl3anc rexbidva bitrd cbvrexvw consncl breq12d rexbidv ralbidv
+      mtbird rspcv sylc rexun sylib ord mpd cvv ovex rexsng ax-mp ctvaln csterm
+      mpbid simp3d sformopshcl 0nn0 stermfvar mp2an satnssubst0 tvalnfvar eqtrd
+      consn0 oveq1d breq1d ralrimiva sseli satnalb mpbird ex orrd fvex cbvralvw
+      orbi2d ralbii bitri imbi1i sylibr ) FUCHZEIUFJZUGZUHUIHZDUJUFJZHZUKZUAUTZ
+      UBUTZGUTZFULJZJZKZGUMEUNZIIUOJZDUMJZUPJZVAZUQZURZLZUBFUSJZMVBVAZNZUAUUPNZ
+      AUTZBUTZCUTZUUDJZKZCEDVCJZUQZURLZBUUPNZAUUPNZVDUVCCUUMLZBUUPNZAUUPNZUVHVD
+      YTUURUVHYTUUROZUVGAUUPUVLUUSUUPHZOZUVFBUUPUVNUUTUUPHZOZUVFUVCCELZUUSUUTUV
+      DUUDJZKZVEZUVPUVQUVSUVPUVQVFZUVSUVPUWAOZUVSUVMUVOOZUDUTZUUSVGVAZUUTDUUDJK
+      ZUDUUONZOZUWBUWCUWGUVPUWCUWAUVPUVMUVOUVNUVMUVOUVLUVMVHPZUVNUVOVHZVIPZUWBU
+      WFUDUUOUWBUWDUUOHZOZUUSUWDUUTVGVAZUUKUUDJZKZUWFUWMUUSUWNUUEKZGUULLZUWPUWM
+      UWQGUUGLZVFUWRUWMUWSUVQUWBUWAUWLUVPUWAVHPUWMUWSUUSUUTUEUTZUUDJZKZUEELZUVQ
+      UWMUWSUUSUWNUWTUMJZUUDJZKZUEELZUXCUWMUMMVJZEMVKZUWSUXGQUWBUXHUWLUVPUXHUWA
+      UVNUXHUVOUVLUXHUVMUXHUVLVLVMPPPPUWBUXIUWLUVPUXIUWAUVNUXIUVOUVLUXIUVMUVLEY
+      OMUVLEYPHZEYOVKZUVLYQUXJUVLYNYQYSYTUURVNZVPEYPUHVOWFEYOVQWFZYOMVKUVLIVRVM
+      WGPPPPUWQUXFGUEMEUMUUCUXDRZUUSUUSUWNUWNUUEUXEUXNUUSSUXNUUCUXDUUDUXNTVSUXN
+      UWNSVTWAWBUWMUXFUXBUEEUWMUWTEHZOZYNUWTYOHUWCUWLOUXFUXBQUWMYNUXOUWBYNUWLUV
+      PYNUWAUVNYNUVOUVLYNUVMUVLYNYQYSUXLWCPPPZPZPUXPEYOUWTUWMUXKUXOUWBUXKUWLUVP
+      UXKUWAUVNUXKUVOUVLUXKUVMUXMPPPPPUWMUXOVHWDUXPUWCUWLUWMUWCUXOUWBUWCUWLUWKP
+      PUWMUWLUXOUWBUWLVHZPVIUWTUUSUUTIUCFUWDWEWHWIWJUXCUVQQUWMUXBUVCUECEUWTUVAR
+      ZUUSUUSUUTUUTUXAUVBUXTUUSSUXTUWTUVAUUDUXTTVSUXTUUTSVTWKVMWJWPUWMUWSUWRUWM
+      UWQGUUMLZUWSUWRVEUWMUWNUUPHZUUSUUBUUEKZGUUMLZUBUUPNZUYAUWMUWLUVOUYBUXSUWB
+      UVOUWLUVPUVOUWAUWJPPZUWDUUTUUOWLWBZUWMUVMUURUYEUWBUVMUWLUVPUVMUWAUWIPPZUW
+      BUURUWLUVPUURUWAUVNUURUVOUVLUURUVMYTUURVHPPPPUUQUYEUAUUSUUPUUAUUSRZUUNUYD
+      UBUUPUYIUUFUYCGUUMUYIUUAUUSUUBUUBUUEUYITUYIUUBSWMWNWOWQWRUYDUYAUBUWNUUPUU
+      BUWNRZUYCUWQGUUMUYJUUSUUSUUBUWNUUEUYJUUSSUYJTWMWNWQWRUWQGUUGUULWSWTXAXBUW
+      RUWPQZUWMUUKXCHUYKIUUHUUJXDUWQUWPGUUKXCUUCUUKRZUUSUUSUWNUWNUUEUWOUYLUUSSU
+      YLUUCUUKUUDUYLTVSUYLUWNSVTXEXFVMXIUWMUWPUWEUWNUUIUUDJZKZUWFUWMUWPUUSUWNUU
+      HFXGJJVAZUUSVGVAZUWNUYMKZUYNUWMYNUUIYRHZUUHIXHJHZUVMUYBOZOUWPUYQQUXRUWBUY
+      RUWLUVPUYRUWAUVNUYRUVOUVLUYRUVMUVLYSUYRUVLYNYQYSUXLXJZDUJXKWFPPPPUWMUYSUY
+      TUWBUYSUWLUVPUYSUWAUVNUYSUVOUVLUYSUVMUYSUVLIMHZVUBUYSXLXLIIXMXNVMPPPPUWMU
+      VMUYBUYHUYGVIZVIUUIUUSUUHUWNFXOWHUWMUYPUWEUWNUYMUWMUYOUWDUUSVGUWMUYOIUWNJ
+      ZUWDUWMYNUYTVUBUYOVUDRUXRVUCUWBVUBUWLUVPVUBUWAUVNVUBUVOUVLVUBUVMVUBUVLXLV
+      MPPPPIUUSUWNUCFXPWHUWMUWLUVOVUDUWDRUXSUYFUWDUUTUUOUUPXRWBXQXSXTWJUWMYNYSU
+      WEUUPHZUVOOZUWLOUYNUWFQUXRUWBYSUWLUVPYSUWAUVNYSUVOUVLYSUVMVUAPPPPUWMVUFUW
+      LUWMVUEUVOUWMUWLUVMVUEUXSUYHUWDUUSUUOWLWBUYFVIUXSVIDUWEUUTUJUCFUWDWEWHWJX
+      IYAVIUWBYNDMHZUVSUWHQUXQUVPVUGUWAUVNVUGUVOUVLVUGUVMUVLYSVUGVUAYRMDUJVRYBW
+      FPPPDUUSUUTUCFUDYCWBYDYEYFUVPUVFUVQUVCCUVELZVEZUVTUVFVUIQUVPUVCCEUVEWSVMU
+      VPVUHUVSUVQUVPUVDXCHZVUHUVSQVUJUVPDVCYGVMUVCUVSCUVDXCUVAUVDRZUUSUUSUUTUUT
+      UVBUVRVUKUUSSVUKUVAUVDUUDVUKTVSVUKUUTSVTXEWFYIWJYDYAYAYEUVKUURUVHUVKUUAUU
+      TUVBKZCUUMLZBUUPNZUAUUPNUURUVJVUNAUAUUPUUSUUARZUVIVUMBUUPVUOUVCVULCUUMVUO
+      UUSUUAUUTUUTUVBVUOTVUOUUTSWMWNWOYHVUNUUQUAUUPVUNUUAUUBUVBKZCUUMLZUBUUPNUU
+      QVUMVUQBUBUUPUUTUUBRZVULVUPCUUMVURUUAUUAUUTUUBUVBVURUUASVURTWMWNYHVUQUUNU
+      BUUPVUPUUFCGUUMUVAUUCRZUUAUUAUUBUUBUVBUUEVUSUUASVUSUVAUUCUUDVUSTVSVUSUUBS
+      VTWKYJYKYJYKYLYM $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Every derivable sequent ~ df-lkn is valid in the semiring ` W ` : the
+       derivable sequents are contained in the class of sequents of which some
+       member holds for every pair of assignments.  The proof is by the rule
+       induction ~ lknind2 .  This is set.mm infrastructure for the semantics
+       of arithmetic, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lknsndss $p |- ( W e. SRing -> LKn C_ { x | A. y e. ( ( Base ` W ) ^m
+        NN0 ) A. z e. ( ( Base ` W ) ^m NN0 ) E. w e. x y ( ( Satn ` W ) ` w )
+        z } ) $=
+      ( vp wcel cv cfv wrex wral clkn csn wi cun adantr simpr lknsndel syl3anc
+      wa vs vt vq vu csrg cfneg cpr csatn wbr cbs cn0 cmap co cab csform ctopn0
+      cin cc0 wss cpw cfn corn cann cfsh cima cfvar cfsubst caln cexn csterm c1
+      w3a lknsndid syl2anc syl jca sylibr ralrimiva lknsndtop lkntop a1i simpld
+      id lknid sylib lknsndwk mpd simprd lknwk ralrimivva 3jca lknsndor anim12d
+      lknor imbi12i an4 lknsndan lknan biimtrid anbi12i lknsndal lknal lknsndex
+      ex lknexn lknsndcut lkncut lknind2 ) EUEGZFHZXJUFIZUGZBHCHDHEUHIIUIZDAHJC
+      EUJIUKULUMZKBXNKAUNZLUQZGZFURUOIZKZUPMZXPGZUAHZUBHZUSZYCXPGZNZUBXRUTVAUQZ
+      KUAXPKZVLZYBXJUCHZUGOZXPGZYBXJYJVBUMMOZXPGZNZYBXJMOZXPGZYBYJMOZXPGZTZYBXJ
+      YJVCUMMOZXPGZNZTZUCXRKFXRKZVDYBVEURURVFIXJVDIVGIUMMOZXPGZYBXJVHIMOZXPGZNZ
+      YBURUDHZXJVGIUMMOZXPGZYBXJVIIMOZXPGZNZUDURVJIZKZTZFVKUOIZKZYQYCXKMOZXPGZT
+      ZYBYCOZXPGZNZFXRKUBYGKZVLZUAYGKZTLXOUSXIYIUVJXIXSYAYHXIXQFXRXIXJXRGZTZXMD
+      XLJCXNKBXNKZXLLGZTXQUVLUVMUVNUVLXIUVKUVMXIXIUVKXIWCZPXIUVKQZBCDXJEVMVNUVL
+      UVKUVNUVPXJWDVOVPABCDEXLRVQVRXIXMDXTJCXNKBXNKZXTLGZTYAXIUVQUVRXIXIUVQUVOB
+      CDEVSVOUVRXIVTWAVPABCDEXTRVQXIYFUAUBXPYGXIYBXPGZYCYGGZTZTZYDYEUWBYDTZXMDY
+      CJCXNKBXNKZYCLGZTYEUWCUWDUWEUWCXMDYBJCXNKBXNKZUWDUWCUWFYBLGZUWBUWFUWGTZYD
+      UWBUVSUWHUWBUVSUVTXIUWAQZWBABCDEYBRWEPZWBUWCYDUWFUWDNUWBYDQZBCDYBYCEWFVOW
+      GUWCUWGUVTYDUWEUWCUWFUWGUWJWHUWBUVTYDUWBUVSUVTUWIWHPUWKYBYCWISVPABCDEYCRV
+      QXDWJWKXIUVIUAYGXIYBYGGZTZUUEUVAUVHUWMUUDFUCXRXRUWMUVKYJXRGZTZTZYOUUCUWPX
+      MDYKJCXNKBXNKZYKLGZTZXMDYMJCXNKBXNKZYMLGZTZNYOUWPUWQUWTUWRUXAUWPXIUVKUWNU
+      WQUWTNUWMXIUWOXIXIUWLUVOPZPZUWPUVKUWNUWMUWOQZWBZUWPUVKUWNUXEWHZBCDXJYJYBE
+      WLSUWPUWLUVKUWNUWRUXANUWMUWLUWOXIUWLQZPZUXFUXGXJYJYBWNSWMYLUWSYNUXBABCDEY
+      KRABCDEYMRWOVQUWPXMDYPJCXNKBXNKZYPLGZTZXMDYRJCXNKBXNKZYRLGZTZTZXMDUUAJCXN
+      KBXNKZUUALGZTZNUUCUXPUXJUXMTZUXKUXNTZTUWPUXSUXJUXKUXMUXNWPUWPUXTUXQUYAUXR
+      UWPXIUVKUWNUXTUXQNUXDUXFUXGBCDXJYJYBEWQSUWPUWLUVKUWNUYAUXRNUXIUXFUXGXJYJY
+      BWRSWMWSYTUXPUUBUXSYQUXLYSUXOABCDEYPRZABCDEYRRWTABCDEUUARWOVQVPWJUWMUUSFU
+      UTUWMXJUUTGZTZUUJUURUYDXMDUUFJCXNKBXNKZUUFLGZTZXMDUUHJCXNKBXNKZUUHLGZTZNU
+      UJUYDUYEUYHUYFUYIUYDXIUWLUYCUYEUYHNUWMXIUYCUXCPZUWMUWLUYCUXHPZUWMUYCQZBCD
+      XJYBEXASUYDUWLUYCUYFUYINUYLUYMXJYBXBVNWMUUGUYGUUIUYJABCDEUUFRABCDEUUHRWOV
+      QUYDUUPUDUUQUYDUUKUUQGZTZXMDUULJCXNKBXNKZUULLGZTZXMDUUNJCXNKBXNKZUUNLGZTZ
+      NUUPUYOUYPUYSUYQUYTUYOXIUYCUYNUYPUYSNUYDXIUYNUYKPUYDUYCUYNUYMPZUYDUYNQZBC
+      DXJYBUUKEXCSUYOUWLUYCUYNUYQUYTNUYDUWLUYNUYLPVUBVUCXJYBUUKXESWMUUMUYRUUOVU
+      AABCDEUULRABCDEUUNRWOVQVRVPVRUWMUVGUBFYGXRUWMUVTUVKTZTZUXLXMDUVBJCXNKBXNK
+      ZUVBLGZTZTZXMDUVEJCXNKBXNKZUVELGZTZNUVGVUIUXJVUFTZUXKVUGTZTVUEVULUXJUXKVU
+      FVUGWPVUEVUMVUJVUNVUKVUEXIUVKVUMVUJNUWMXIVUDUXCPVUEUVTUVKUWMVUDQZWHZBCDXJ
+      YBYCEXFVNVUEUWLUVTUVKVUNVUKNUWMUWLVUDUXHPVUEUVTUVKVUOWBVUPXJYBYCXGSWMWSUV
+      DVUIUVFVULYQUXLUVCVUHUYBABCDEUVBRWTABCDEUVERWOVQWJWKVRVPUDUBXOUAUCFXHVO
+      $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Soundness of the sequent calculus ~ df-lkn : for every derivable
+       sequent ` S ` and every pair of assignments, some member of ` S ` is
+       satisfied in the semiring ` W ` .  This corresponds to soundness in the
+       Foundation library for Lean, in FirstOrder/LK/Soundness.lean.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lknsnd $p |- ( ( W e. SRing /\ S e. LKn /\ ( B e. ( ( Base ` W ) ^m NN0
+        ) /\ F e. ( ( Base ` W ) ^m NN0 ) ) ) -> E. p e. S B ( ( Satn ` W ) ` p
+        ) F ) $=
+      ( vw vz vy vx wcel clkn cfv wa cv wbr wrex wral wceq id eqidd csrg cbs co
+      cn0 w3a csatn simp3 simprd simpld cab cin wss simp1 lknsndss simp2 sseldd
+      cmap syl elind lknsndel sylib breq12d rexbidv ralbidv rspcv sylc breq123d
+      fveq2d cbvrexvw ) DUAJZBKJZADUBLUDUQUCZJZCVLJZMZUEZACFNZDUFLZLZOZFBPZACEN
+      ZVRLZOZEBPVPVNAGNZVSOZFBPZGVLQZWAVPVMVNVJVKVOUGZUHVPVMHNZWEVSOZFBPZGVLQZH
+      VLQZWHVPVMVNWIUIVPWNVKVPBWKFINPGVLQHVLQIUJZKUKJWNVKMVPWOKBVPKWOBVPVJKWOUL
+      VJVKVOUMIHGFDUNURVJVKVOUOZUPWPUSIHGFDBUTVAUIWMWHHAVLWJARZWLWGGVLWQWKWFFBW
+      QWJAWEWEVSWQSWQWETVBVCVDVEVFWGWAGCVLWECRZWFVTFBWRAAWECVSWRATWRSVBVCVEVFVT
+      WDFEBVQWBRZAACCVSWCWSATWSVQWBVRWSSVHWSCTVGVIVA $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( Soundness of provability ~ df-prvn : a formula provable from a set `
+       T ` of formulas that are all true in the semiring ` W ` is true in ` W `
+       , by ~ lknsnd .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnsnd $p |- ( ( W e. SRing /\ T C_ ( SForm ` 0 ) /\ A. p e. T W |=n p
+        ) -> ( T |-n A -> W |=n A ) ) $=
+      ( vb vf wcel cc0 cfv wss cv wbr wral wa wrex simpr wb adantr cn0 eqidd vs
+      vq csrg csform cmodn w3a cprvn cima csn cun clkn cpw cfn cin cvv fvex a1i
+      cfneg simp2 ssexd prvnsf syl prvnbr syl2anc mpbid csatn cbs co wn elinel1
+      cmap elpwi sseldd simp3 wceq breq12d rspcv sylc simp1 sstrd modnsform rsp
+      id notnotd jca satnfneg syl3anc mtbird nrexdv wfn fnegfn sformss breq123d
+      fveq2d rexima wo lknsnd rexun sylib ord rexsng ralrimiva mpbird rexlimdva
+      mpd ex ) CUCGZBHUDIZJZCDKZUELZDBMZUFZBAUGLZCAUELZXMXNNZURUAKZUHZAUIZUJZUK
+      GZUABULZUMUNZOZXOXPXNYDXMXNPZXPBUOGAXHGZXNYDQXPBXHUOXHUOGXPHUDUPUQXMXIXNX
+      GXIXLUSRZUTXPXNYFYEABVAVBZABUOXHUAVCVDVEXPYAXOUAYCXPXQYCGZNZYAXOYJYANZXOE
+      KZFKZACVFIZIZLZFCVGISVKVHZMZEYQMZYKYREYQYKYLYQGZNZYPFYQUUAYMYQGZNZYLYMXJY
+      NIZLZDXSOZYPUUCUUEDXROZVIUUFUUCUUGYLYMUBKZURIZYNIZLZUBXQOZUUCUUKUBXQUUCUU
+      HXQGZNZUUKYLYMUUHYNILZVIZUUNUUOUUNUUOFYQMZUUBUUOUUNUUQEYQMZYTUUQUUNCUUHUE
+      LZUURUUNUUHBGXLUUSUUNXQBUUHUUCXQBJZUUMUUCXQYBGZUUTUUCYIUVAUUAYIUUBYKYIYTY
+      JYIYAXPYIPRRRXQYBUMVJVBXQBVLVBZRUUCUUMPZVMUUCXLUUMUUAXLUUBYKXLYTYJXLYAXPX
+      LYIXMXLXNXGXIXLVNRRRRRRXKUUSDUUHBXJUUHVOZCCXJUUHUEUVDCTUVDWCVPVQVRUUNXGUU
+      HXHGZUUSUURQUUCXGUUMUUAXGUUBYKXGYTYJXGYAXPXGYIXMXGXNXGXIXLVSRRRZRRZRZUUNX
+      QXHUUHUUCXQXHJUUMUUCXQBXHUVBUUAXIUUBYKXIYTYJXIYAXPXIYIYGRRRRVTZRUVCVMZUUH
+      FHUCCEWAVDVEUUCYTUUMUUAYTUUBYKYTPRZRUUQEYQWBVRUUCUUBUUMUUAUUBPZRUUOFYQWBV
+      RWDUUNXGUVEYTUUBNZUUKUUPQUVHUVJUUCUVMUUMUUCYTUUBUVKUVLWEZRUUHYLYMHUCCWFWG
+      WHWIUUCURSWJZXQSJUUGUULQUVOUUCWKUQUUCXQXHSUVIXHSJUUCHWLUQVTUUEUUKDUBSXQUR
+      XJUUIVOZYLYLYMYMUUDUUJUVPYLTUVPXJUUIYNUVPWCWNUVPYMTWMWOVDWHUUCUUGUUFUUCUU
+      EDXTOZUUGUUFWPUUCXGYAUVMUVQUVGUUAYAUUBYKYAYTYJYAPRRUVNYLXTYMCDWQWGUUEDXRX
+      SWRWSWTXEUUCYFUUFYPQUUAYFUUBYKYFYTYJYFYAXPYFYIYHRRZRRUUEYPDAXHXJAVOZYLYLY
+      MYMUUDYOUVSYLTUVSXJAYNUVSWCWNUVSYMTWMXAVBVEXBXBYKXGYFXOYSQUVFUVRAFHUCCEWA
+      VDXCXFXDXEXF $.
+  $}
+
+  ${
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z A $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z B $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z C $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z D $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z F $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z K $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z N $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z S $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z T $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z U $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z W $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z V $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z X $.
+    $d a b c d e f g h i j k m n o p q r s t u v w x y z Y $.
+    $( A set ` T ` of formulas that are all true in a semiring ` W ` does
+       not prove falsity ` F.n ` : a theory with a model is consistent, by ~
+       prvnsnd and ~ satnimodncon .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnsndcon $p |- ( ( W e. SRing /\ T C_ ( SForm ` 0 ) /\ A. p e. T W
+        |=n p ) -> -. T |-n F.n ) $=
+      ( csrg wcel cc0 csform cfv wss cv cmodn wbr wral w3a cbotn0 ctopn0 sylibr
+      syl wn eqid cprvn cfneg simp1 modntop fnegbot breq2i wa wi cbs c0 wne c0g
+      srg0cl ne0i cn0 0nn0 sformbot mp1i satnimodncon syl3anc mt2d prvnsnd mtod
+      imnan ) BDEZAFGHZIZBCJKLCAMZNZAOUALBOKLZVIVJBOUBHZKLZVIBPKLZVLVIVEVMVEVGV
+      HUCZDBUDRVKPBKUEUFQVIVJVLUGSZVJVLSUHVIVEBUIHZUJUKZOVFEZVOVNVIVEVQVNVEBULH
+      ZVPEVQVPBVSVPTVSTUMVPVSUNRRFUOEVRVIUPFUQUROFDBUSUTVJVLVDQVAOABCVBVC $.
+  $}
+
+  ${
     $( The base set of the standard model of arithmetic is the set of
        nonnegative integers.  This is set.mm infrastructure for the semantics
        of arithmetic, with no Lean counterpart.  AI generated: this statement,

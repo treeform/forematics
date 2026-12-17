@@ -584531,6 +584531,722 @@ $)
       GHDIZUEUFJDKLZEKMZHEPZNUGUFPUHUIUJOEQRSKEDHTUAUBUCUD $.
   $}
 
+  ${
+    $( Membership in the set of points reached from ` A ` together with ` A
+       ` itself in the reflexive-transitive closure.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    elrtrclun $p |- ( ( A e. V /\ B e. W ) -> ( B e. ( { A } u. ( ( t* ` R
+        ) " { A } ) ) <-> ( A = B \/ A ( t* ` R ) B ) ) ) $=
+      ( csn crtcl cfv cima cun wcel wo wa wceq wbr elun wb simpr elsng syl cop
+      eqcom bitrdi elimasng df-br bitr4di orbi12d bitrid ) BAFZCGHZUIIZJKBUIKZB
+      UKKZLADKZBEKZMZABNZABUJOZLBUIUKPUPULUQUMURUPULBANZUQUPUOULUSQUNUORBAESTBA
+      UBUCUPUMABUAUJKURUJABDEUDABUJUEUFUGUH $.
+  $}
+
+  ${
+    $( For a function, a point outside its domain that is equal to ` A ` or
+       reached from ` A ` in the reflexive-transitive closure is unique, see ~
+       rtrclfunhalt .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    rtrclfunhalt2 $p |- ( ( ( R e. V /\ Fun R ) /\ ( ( A = B \/ A ( t* ` R
+        ) B ) /\ -. B e. dom R ) /\ ( ( A = C \/ A ( t* ` R ) C ) /\ -. C e.
+        dom R ) ) -> B = C ) $=
+      ( wcel wa wceq wbr wo simpr adantr idd jca eleq1d mtbird rtrclndm syl3anc
+      wn ad2antrr wfun crtcl cfv cdm w3a simp3l wrel simp1 simpld simprd funrel
+      syl simp2r ex jaod mpd eqtr3d simp2l simp3r adantlr rtrclfunhalt mpjaodan
+      simplr ) DEFZDUAZGZABHZABDUBUCZIZJZBDUDZFZSZGZACHZACVHIZJZCVKFZSZGZUEZVGB
+      CHZVIWAVGGZABCWAVGKZWCVQVOWAVQVGVFVNVQVSUFZLWCVOVOVPWCVOMWCVPVOWCVPGVDDUG
+      ZGZVPAVKFZSZVOWCWGVPWAWGVGWAVDWFWAVDVEVFVNVTUHZUIWAVEWFWAVDVEWJUJDUKULNZL
+      LWCVPKWCWIVPWCWHVLWAVMVGVFVJVMVTUMZLWCABVKWDOPLACDEQRUNUOUPUQWAVIGZVOWBVP
+      WMVOGABCWAVOVGVIWAVOGZVJVGWAVJVOVFVJVMVTURZLWNVGVGVIWNVGMWNVIVGWNVIGWGVIW
+      IVGWNWGVIWAWGVOWKLLWNVIKWNWIVIWNWHVRWAVSVOVFVNVQVSUSZLWNACVKWAVOKOPLABDEQ
+      RUNUOUPUTWMVOKUQWMVPGZVFVIVMGVPVSGWBWAVFVIVPWJTWQVIVMWAVIVPVCWAVMVIVPWLTN
+      WQVPVSWMVPKWAVSVIVPWPTNABCDEVARWAVQVIWELVBWOVB $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z D $.
+    $( The function computed by a Turing machine is a function:  the halting
+       configuration reached from the initial one is unique.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmfnfun $p |- Fun ( TMFn ` D ) $=
+      ( vx vy vz vc vb vi cvv wcel cfv wfun cv wbr wceq cn0 cc0 wrex simprd syl
+      wa ctmfn wrel wi wal cxp wss tmfnss relxp relss mp2 a1i ctmstep c2nd ccnv
+      cdm wn c1 csn cima chash cz cfzo co cif cmpt cop crtcl cun tmfnbr adantrr
+      biimpa eleq1 notbid cnveqd imaeq1d fveq2d eqeq2d anbi12d cbvrexvw adantrl
+      fveq2 sylib reeanv sylibr simprl wo fvex tmstepfun pm3.2i simplrl wb opex
+      jca vex elrtrclun mp2an biimpi simpld simplrr rtrclfunhalt2 syl3anc eqtrd
+      simprr eqtr4d rexlimdvva adantr mpd alrimiv alrimivv dffun2 sylanbrc fun0
+      ex c0 fvprc funeq mpbiri pm2.61i ) AHIZAUAJZKZXSXTUBZBLZCLZXTMZYCDLZXTMZT
+      ZYDYFNZUCZDUDZCUDBUDYAYBXSXTOOUEZUFYLUBYBAUGOOUHXTYLUIUJUKXSYKBCXSYJDXSYH
+      YIXSYHTZELZAULJZUOZIZUPZYDYNUMJZUNZUQURZUSZUTJZNZTZFLZYPIZUPZYFUUFUMJZUNZ
+      UUAUSZUTJZNZTZTZFPGVAGLPYCVBVCIUQPVDVEZVFZURZYOVGJZUURUSVHZQEUUTQZYIYMUUE
+      EUUTQZUUNFUUTQZTUVAYMUVBUVCXSYEUVBYGXSYETYCOIZYDOITZUVBXSYEUVEUVBTAGYDYCH
+      EVIVKRVJXSYGUVCYEXSYGTZYRYFUUCNZTZEUUTQZUVCUVFUVDYFOITZUVIXSYGUVJUVITAGYF
+      YCHEVIVKRUVHUUNEFUUTYNUUFNZYRUUHUVGUUMUVKYQUUGYNUUFYPVLVMUVKUUCUULYFUVKUU
+      BUUKUTUVKYTUUJUUAUVKYSUUIYNUUFUMWAVNVOVPZVQVRVSWBVTWMUUEUUNEFUUTUUTWCWDXS
+      UVAYIUCYHXSUUOYIEFUUTUUTXSYNUUTIZUUFUUTIZTTZUUOYIUVOUUOTZYDUULYFUVPYDUUCU
+      ULUVPYRUUDUVOUUEUUNWEZRUVPUVKUUCUULNUVPYOHIZYOKZTZUUQYNNUUQYNUUSMWFZYRTUU
+      QUUFNUUQUUFUUSMWFZUUHTUVKUVTUVPUVRUVSAULWGAWHWIUKUVPUWAYRUVPUVMUWAXSUVMUV
+      NUUOWJUVMUWAUUQHIZYNHIUVMUWAWKPUUPWLZEWNUUQYNYOHHWOWPWQSUVPYRUUDUVQWRWMUV
+      PUWBUUHUVPUVNUWBXSUVMUVNUUOWSUVNUWBUWCUUFHIUVNUWBWKUWDFWNUUQUUFYOHHWOWPWQ
+      SUVPUUHUUMUVOUUEUUNXCZWRWMUUQYNUUFYOHWTXAUVLSXBUVPUUHUUMUWERXDXMXEXFXGXMX
+      HXIBCDXTXJXKXSUPZYAXNKZXLUWFXTXNNYAUWGWKAUAXOXTXNXPSXQXR $.
+  $}
+
+  ${
+    $( The function computed by a Turing machine is a partial function on
+       the nonnegative integers.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmfnpm $p |- ( TMFn ` D ) e. ( NN0 ^pm NN0 ) $=
+      ( ctmfn cfv cn0 cpm co wcel wfun cxp wss tmfnfun tmfnss wa wb nn0ex elpmg
+      cvv mp2an mpbir2an ) ABCZDDEFGZTHZTDDIJZAKALDQGZUDUAUBUCMNOODDTQQPRS $.
+  $}
+
+  ${
+    $( Turing computable functions are partial functions on the nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmcompss $p |- TMComp C_ ( NN0 ^pm NN0 ) $=
+      ( vx ctmcomp ctmfn ctm cima cn0 cpm co df-tmcomp crn imassrn cvv wfn wcel
+      cv cfv wral wss tmfnfn tmfnpm rgenw fnfvrnss mp2an sstri eqsstri ) BCDEZF
+      FGHZIUFCJZUGCDKCLMAOZCPUGNZALQUHUGRSUJALUITUAALUGCUBUCUDUE $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z D $.
+    $d a b c d e i j k m n x y z Q $.
+    $d a b c d e i j k m n x y z T $.
+    $d a b c d e i j k m n x y z R $.
+    $d a b c d e i j k m n x y z S $.
+    $d a b c d e i j k m n x y z M $.
+    $d a b c d e i j k m n x y z V $.
+    $( One step of a machine in relation form, see ~ tmstepfv .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmstepbr $p |- ( ( ( D e. V /\ Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) /\ ( R
+        e. NN0 /\ S e. NN0 /\ M e. ZZ ) /\ ( <. Q , ( T ` 0 ) >. e. dom D /\ (
+        D ` <. Q , ( T ` 0 ) >. ) = <. <. R , S >. , M >. ) ) -> <. Q , T >. (
+        TMStep ` D ) <. R , ( i e. ZZ |-> if ( ( i + M ) = 0 , S , ( T ` ( i +
+        M ) ) ) ) >. ) $=
+      ( wcel cn0 cz cmap co w3a cc0 cfv cop cdm wceq wb wa ctmstep cv caddc cif
+      cmpt wbr tmstepfv wfun tmstepfun a1i simp3 simpld simp1 tmstepdmel mpbird
+      syl funbrfvb syl2anc mpbid ) AHIBJIEJKLMINZCJIDJIGKINZBOEPQZARIZVCAPCDQGQ
+      SZUAZNZBEQZAUBPZPCFKFUCGUDMZOSDVJEPUEUFQZSZVHVKVIUGZABCDEFGHUHVGVIUIZVHVI
+      RIZVLVMTVNVGAUJUKVGVOVDVGVDVEVAVBVFULUMVGVAVOVDTVAVBVFUNABEHUOUQUPVHVKVIU
+      RUSUT $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z C $.
+    $d a b c d e i j k m n x y z D $.
+    $d a b c d e i j k m n x y z N $.
+    $d a b c d e i j k m n x y z V $.
+    $( A machine started on input ` N ` that reaches a halting configuration
+       ` C ` relates ` N ` to the number of ones on the tape of ` C ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmfnbrhalt $p |- ( ( ( D e. V /\ N e. NN0 /\ C e. ( NN0 X. ( NN0 ^m ZZ
+        ) ) ) /\ ( ( <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0 ) ) >.
+        = C \/ <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0 ) ) >. ( t* `
+        ( TMStep ` D ) ) C ) /\ -. C e. dom ( TMStep ` D ) ) /\ ( # ` ( `' (
+        2nd ` C ) " { 1 } ) ) e. NN0 ) -> N ( TMFn ` D ) ( # ` ( `' ( 2nd ` C )
+        " { 1 } ) ) ) $=
+      ( vc wcel cn0 cz co w3a cc0 wceq cfv wa c2nd cima chash syl jca cmap cfzo
+      cxp cv c1 cif cmpt cop ctmstep crtcl wbr wo cdm ccnv csn ctmfn wrex simp1
+      wn cun simp2 simp3 simpld cvv wb opex a1i elrtrclun syl2anc mpbird simprd
+      eleq1 notbid fveq2 cnveqd imaeq1d fveq2d eqeq2d anbi12d rspcev tmfnbr
+      eqid ) BEGZDHGZAHHIUAJUCZGZKZLCICUDLDUBJGUELUFUGZUHZAMWIABUINZUJNZUKULZAW
+      JUMZGZUSZOZAPNZUNZUEUOZQZRNZHGZKZDXABUPNUKZWDXBOZFUDZWMGZUSZXAXFPNZUNZWSQ
+      ZRNZMZOZFWIUOZWKXOQUTZUQZOZXCXEXQXCWDXBXCWGWDWGWPXBURZWCWDWFVASWGWPXBVBTX
+      CAXPGZWOXAXAMZOZXQXCXTWLXCWLWOWGWPXBVAZVCXCWIVDGZWFXTWLVEYDXCLWHVFVGXCWGW
+      FXSWCWDWFVBSWIAWJVDWEVHVIVJXCWOYAXCWLWOYCVKYAXCXAWBVGTXNYBFAXPXFAMZXHWOXM
+      YAYEXGWNXFAWMVLVMYEXLXAXAYEXKWTRYEXJWRWSYEXIWQXFAPVNVOVPVQVRVSVTVITXCWCXD
+      XRVEXCWGWCXSWCWDWFURSBCXADEFWASVJ $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z C $.
+    $d a b c d e i j k m n x y z D $.
+    $d a b c d e i j k m n x y z N $.
+    $d a b c d e i j k m n x y z V $.
+    $( The value of the function computed by a machine on input ` N ` when
+       the machine started on ` N ` reaches the halting configuration ` C ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmfnhalt $p |- ( ( ( D e. V /\ N e. NN0 /\ C e. ( NN0 X. ( NN0 ^m ZZ )
+        ) ) /\ ( ( <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0 ) ) >. =
+        C \/ <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0 ) ) >. ( t* ` (
+        TMStep ` D ) ) C ) /\ -. C e. dom ( TMStep ` D ) ) /\ ( # ` ( `' ( 2nd
+        ` C ) " { 1 } ) ) e. NN0 ) -> ( ( TMFn ` D ) ` N ) = ( # ` ( `' ( 2nd `
+        C ) " { 1 } ) ) ) $=
+      ( wcel cn0 cz cmap co cxp w3a cc0 cv cfzo c1 cif wceq cfv wbr cop ctmstep
+      cmpt crtcl wo cdm wn wa c2nd ccnv csn cima chash ctmfn tmfnbrhalt wfun wi
+      tmfnfun funbrfv ax-mp syl ) BEFDGFAGGHIJKFLMCHCNMDOJFPMQUCUAZARVBABUBSZUD
+      STUEAVCUFFUGUHAUISUJPUKULUMSZGFLDVDBUNSZTZDVESVDRZABCDEUOVEUPVFVGUQBURDVD
+      VEUSUTVA $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z D $.
+    $d a b c d e i j k m n x y z F $.
+    $( A machine computes the function ` F ` on the nonnegative integers if
+       it relates every ` n ` to its value ` ( F `` n ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmfneq $p |- ( ( F Fn NN0 /\ A. n e. NN0 n ( TMFn ` D ) ( F ` n ) ) ->
+        ( TMFn ` D ) = F ) $=
+      ( cn0 wfn cv cfv ctmfn wbr wral wa wceq simpr ax-mp ralimi syl wb cdm wss
+      wfun wi tmfnfun funbrfv funfn mpbi cxp tmfnss dmss dmxpss sstri wcel wrel
+      funrel releldm dfss3 sylibr eqssd fneq2 mpbii simpl eqfnfv syl2anc mpbird
+      a1i mpan ) CDEZBFZVGCGZAHGZIZBDJZKZVICLZVGVIGVHLZBDJZVLVKVOVFVKMZVJVNBDVI
+      TZVJVNUAAUBZVGVHVIUCNOPVLVIDEZVFVMVOQVLVIVIRZEZVSVQWAVRVIUDUEVLVTDLWAVSQV
+      LVTDVTDSVLVTDDUFZRZDVIWBSVTWCSAUGVIWBUHNDDUIUJVDVLVKDVTSZVPVKVGVTUKZBDJWD
+      VJWEBDVIULZVJWEVQWFVRVIUMNVGVHVIUNVEOBDVTUOUPPUQVTDVIURPUSVFVKUTBDVICVAVB
+      VC $.
+  $}
+
+  ${
+    tmtp.1 $e |- A e. ( NN0 X. NN0 ) $.
+    tmtp.2 $e |- B e. ( NN0 X. NN0 ) $.
+    tmtp.3 $e |- C e. ( NN0 X. NN0 ) $.
+    tmtp.4 $e |- D e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) $.
+    tmtp.5 $e |- E e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) $.
+    tmtp.6 $e |- F e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) $.
+    tmtp.7 $e |- A =/= B $.
+    tmtp.8 $e |- A =/= C $.
+    tmtp.9 $e |- B =/= C $.
+    $( A machine with three transitions given as an unordered triple of
+       ordered pairs is a Turing machine.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmtp $p |- { <. A , D >. , <. B , E >. , <. C , F >. } e. TM $=
+      ( ctp wcel cn0 cvv elexi cop ctm cxp c1 cneg cc0 cpm co cfn wa nn0ex xpex
+      wf wss tpex pm3.2i ftp tpssi mp3an fss mp2an elpm2r tpfi eltm mpbir2an )
+      ADUAZBEUAZCFUAZPZUBQVIRRUCZUDUEZUFUDPZUCZVJUGUHQZVIUIQVMSQZVJSQZUJABCPZVM
+      VIUMZVQVJUNZUJVNVOVPVJVLRRUKUKULZVKUFUDUOULVTUPVRVSVQDEFPZVIUMWAVMUNZVRAB
+      CDEFAVJGTBVJHTCVJITDVMJTEVMKTFVMLTMNOUQDVMQEVMQFVMQWBJKLDEFVMURUSVQWAVMVI
+      UTVAAVJQBVJQCVJQVSGHIABCVJURUSUPVMVJVQVISSVBVAVFVGVHVCVIVDVE $.
+  $}
+
+  ${
+    tmpr.1 $e |- A e. ( NN0 X. NN0 ) $.
+    tmpr.2 $e |- B e. ( NN0 X. NN0 ) $.
+    tmpr.3 $e |- C e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) $.
+    tmpr.4 $e |- D e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) $.
+    tmpr.5 $e |- A =/= B $.
+    $( A machine with two transitions given as an unordered pair of ordered
+       pairs is a Turing machine.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmpr $p |- { <. A , C >. , <. B , D >. } e. TM $=
+      ( cop cpr wcel cn0 cxp c1 cc0 cvv wa elexi mp2an ctm cneg ctp cpm cfn wss
+      co wf nn0ex xpex tpex pm3.2i wne fpr ax-mp prssi fss elpm2r prfi mpbir2an
+      eltm ) ACJZBDJZKZUALVDMMNZOUBZPOUCZNZVEUDUGLZVDUELVHQLZVEQLZRABKZVHVDUHZV
+      LVEUFZRVIVJVKVEVGMMUIUIUJZVFPOUKUJVOULVMVNVLCDKZVDUHZVPVHUFZVMABUMVQIABCD
+      AVEESBVEFSCVHGSDVHHSUNUOCVHLDVHLVRGHCDVHUPTVLVPVHVDUQTAVELBVELVNEFABVEUPT
+      ULVHVEVLVDQQURTVBVCUSVDVAUT $.
+  $}
+
+  ${
+    tmsn.1 $e |- A e. ( NN0 X. NN0 ) $.
+    tmsn.2 $e |- B e. ( ( NN0 X. NN0 ) X. { -u 1 , 0 , 1 } ) $.
+    $( A machine with one transition is a Turing machine.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmsn $p |- { <. A , B >. } e. TM $=
+      ( csn wcel cn0 cxp c1 cc0 cvv wa wss nn0ex xpex pm3.2i elexi snssi ax-mp
+      wf cop ctm cneg ctp cpm co cfn tpex wceq eqid fsn mpbir mp2an elpm2r snfi
+      fss eltm mpbir2an ) ABUAZEZUBFUTGGHZIUCZJIUDZHZVAUEUFFZUTUGFVDKFZVAKFZLAE
+      ZVDUTTZVHVAMZLVEVFVGVAVCGGNNOZVBJIUHOVKPVIVJVHBEZUTTZVLVDMZVIVMUTUTUIUTUJ
+      ABUTAVACQBVDDQUKULBVDFVNDBVDRSVHVLVDUTUPUMAVAFVJCAVARSPVDVAVHUTKKUNUMUSUO
+      UTUQUR $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z X $.
+    $( The tape with ones exactly on the integers in ` X ` is a tape, see ~
+       tminitcl .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmtapecl $p |- ( i e. ZZ |-> if ( i e. X , 1 , 0 ) ) e. ( NN0 ^m ZZ )
+        $=
+      ( cz cv wcel c1 cc0 cif cmpt cn0 cmap co eqid 1nn0 0nn0 ifcli fmpti nn0ex
+      wf a1i zex elmap mpbir ) ACADZBEZFGHZIZJCKLECJUGSACJUFUGUGMUFJEUDCEUEFGJN
+      OPTQJCUGRUAUBUC $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z A $.
+    $d a b c d e i j k m n x y z X $.
+    $( The symbol at cell ` A ` of the tape with ones exactly on ` X ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmtapefv $p |- ( A e. ZZ -> ( ( i e. ZZ |-> if ( i e. X , 1 , 0 ) ) ` A
+        ) = if ( A e. X , 1 , 0 ) ) $=
+      ( cv wcel c1 cc0 cif cz cmpt wceq eleq1 ifbid eqid 1ex c0ex ifex fvmpt )
+      BABDZCEZFGHZACEZFGHIBIUAJZSAKTUBFGSACLMUCNUBFGOPQR $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z X $.
+    $( The cells with a one on the tape with ones exactly on a set ` X ` of
+       integers, see ~ tminitones .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmtapeones $p |- ( X C_ ZZ -> ( `' ( i e. ZZ |-> if ( i e. X , 1 , 0 )
+        ) " { 1 } ) = X ) $=
+      ( cz wss cv wcel c1 cc0 cif cmpt ccnv csn cima cin crab eqid mptpreima wa
+      wceq wn wo 1ex elsn2 eqcom eqif 3bitri biantru ax-1ne0 neii biorfri bitri
+      intnan bitr4i rabbii eqtri dfin5 eqtr4i sseqin2 biimpi eqtrid ) BCDZACAEB
+      FZGHIZJZKGLZMZCBNZBVFVBACOZVGVFVCVEFZACOVHACVCVEVDVDPQVIVBACVIVBGGSZRZVBT
+      ZGHSZRZUAZVBVIVCGSGVCSVOVCGUBUCVCGUDVBGGHUEUFVBVKVOVJVBGPUGVNVKVMVLGHUHUI
+      ULUJUKUMUNUOACBUPUQVAVGBSBCURUSUT $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z M $.
+    $d a b c d e i j k m n x y z X $.
+    $( Writing a one at the head and shifting by ` M ` the tape with ones
+       exactly on ` X ` , in the form of ~ tmstepfv .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmtapestep1 $p |- ( M e. ZZ -> ( j e. ZZ |-> if ( ( j + M ) = 0 , 1 , (
+        ( i e. ZZ |-> if ( i e. X , 1 , 0 ) ) ` ( j + M ) ) ) ) = ( i e. ZZ |->
+        if ( i e. { k e. ZZ | ( k + M ) e. ( X u. { 0 } ) } , 1 , 0 ) ) ) $=
+      ( cz wcel cv caddc co cc0 wceq c1 cif cmpt cfv csn wo syl ifbid cun simpr
+      crab wa simpl zaddcld tmtapefv ifeq2d ifor eqtr4di wb oveq1 eleq1d elrab3
+      elun c0ex elsn2 orbi2i orcom 3bitri bitrdi eqtr4d mpteq2dva eleq1 cbvmptv
+      eqtrdi ) DFGZBFBHZDIJZKLZMVIAFAHZEGMKNOPZNZOBFVHCHZDIJZEKQZUAZGZCFUCZGZMK
+      NZOAFVKVSGZMKNZOVGBFVMWAVGVHFGZUDZVMVJVIEGZRZMKNZWAWEVMVJMWFMKNZNWHWEVJVL
+      WIMWEVIFGVLWILWEVHDVGWDUBZVGWDUEUFVIAEUGSUHVJWFMKUIUJWEVTWGMKWEWDVTWGUKWJ
+      WDVTVIVQGZWGVRWKCVHFVNVHLVOVIVQVNVHDIULUMUNWKWFVIVPGZRWFVJRWGVIEVPUOWLVJW
+      FVIKUPUQURWFVJUSUTVASTVBVCBAFWAWCVHVKLVTWBMKVHVKVSVDTVEVF $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z M $.
+    $d a b c d e i j k m n x y z X $.
+    $( Writing a zero at the head and shifting by ` M ` the tape with ones
+       exactly on ` X ` , in the form of ~ tmstepfv .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmtapestep0 $p |- ( M e. ZZ -> ( j e. ZZ |-> if ( ( j + M ) = 0 , 0 , (
+        ( i e. ZZ |-> if ( i e. X , 1 , 0 ) ) ` ( j + M ) ) ) ) = ( i e. ZZ |->
+        if ( i e. { k e. ZZ | ( k + M ) e. ( X \ { 0 } ) } , 1 , 0 ) ) ) $=
+      ( cz wcel cv caddc co cc0 wceq c1 cif cmpt wa wn syl eqtr4di ifbid ifeq2d
+      cfv csn cdif crab simpr simpl zaddcld tmtapefv ifnot ifan wb oveq1 eleq1d
+      elrab3 eldif c0ex elsn2 notbii anbi2i ancom 3bitri bitrdi mpteq2dva eleq1
+      eqtr4d cbvmptv eqtrdi ) DFGZBFBHZDIJZKLZKVKAFAHZEGMKNOUBZNZOBFVJCHZDIJZEK
+      UCZUDZGZCFUEZGZMKNZOAFVMWAGZMKNZOVIBFVOWCVIVJFGZPZVOVLQZVKEGZPZMKNZWCWGVO
+      WHWIMKNZKNZWKWGVOVLKWLNWMWGVLVNWLKWGVKFGVNWLLWGVJDVIWFUFZVIWFUGUHVKAEUIRU
+      AVLWLKUJSWHWIMKUKSWGWBWJMKWGWFWBWJULWNWFWBVKVSGZWJVTWOCVJFVPVJLVQVKVSVPVJ
+      DIUMUNUOWOWIVKVRGZQZPWIWHPWJVKEVRUPWQWHWIWPVLVKKUQURUSUTWIWHVAVBVCRTVFVDB
+      AFWCWEVJVMLWBWDMKVJVMWAVETVGVH $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z X $.
+    $( Lemma for ~ tmcompsuc :  writing a one without moving adds the head
+       cell to the set of ones.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmsuclem1 $p |- ( X C_ ZZ -> { k e. ZZ | ( k + 0 ) e. ( X u. { 0 } ) }
+        = ( X u. { 0 } ) ) $=
+      ( cz wss cv cc0 caddc co csn cun wcel crab cin wceq zcn addrid syl eleq1d
+      cc rabbiia dfin5 eqtr4i 0z snssi ax-mp wa unss biimpi mpan2 sseqin2 sylib
+      eqtrid ) BCDZAEZFGHZBFIZJZKZACLZCUQMZUQUSUNUQKZACLUTURVAACUNCKZUOUNUQVBUN
+      SKUOUNNUNOUNPQRTACUQUAUBUMUQCDZUTUQNUMUPCDZVCFCKVDUCFCUDUEUMVDUFVCBUPCUGU
+      HUIUQCUJUKUL $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z X $.
+    $( Lemma for ~ tmcompsuc :  the number of ones after writing a one
+       without moving on a cell that held a zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmsuclem2 $p |- ( ( X C_ ZZ /\ X e. Fin /\ -. 0 e. X ) -> ( # ` ( `' (
+        i e. ZZ |-> if ( i e. { k e. ZZ | ( k + 0 ) e. ( X u. { 0 } ) } , 1 , 0
+        ) ) " { 1 } ) ) = ( ( # ` X ) + 1 ) ) $=
+      ( cz wss cfn wcel cc0 wn cv caddc co csn c1 chash cfv wceq ax-mp syl cvv
+      w3a cun crab cif cmpt ccnv cima ssrab2 tmtapeones fveq2i tmsuclem1 fveq2d
+      simp1 wa 3simpc wi c0ex hashunsng eqtrd eqtrid ) CDEZCFGZHCGIZUAZADAJBJHK
+      LCHMUBZGZBDUCZGNHUDUEUFNMUGZOPVGOPZCOPNKLZVHVGOVGDEVHVGQVFBDUHAVGUIRUJVDV
+      IVEOPZVJVDVGVEOVDVAVGVEQVAVBVCUMBCUKSULVDVBVCUNZVKVJQZVAVBVCUOHTGVLVMUPUQ
+      CHTURRSUSUT $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z N $.
+    $( Lemma for ~ tmcompsuc :  the ones after the first step on a positive
+       input.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmsuclem3 $p |- ( N e. NN -> { k e. ZZ | ( k + -u 1 ) e. ( ( 0 ..^ N )
+        u. { 0 } ) } = ( 1 ..^ ( N + 1 ) ) ) $=
+      ( wcel c1 caddc co cc0 cfzo cz crab wa cmin wb wss wceq syl adantr a1i cc
+      jca cn cv cneg csn cun lbfzo0 biimpri snssi ssequn2 sylib eleq2d 0z simpr
+      nnz neg1z elfzomelpfzo bitr4d 0cn ax-1cn subneg mp2an 0p1e1 eqtri oveq12d
+      nncn mpan2 bitrd rabbidva cin dfin5 fzossz sseqin2 mpbi eqtr3i eqtrdi ) B
+      UACZAUBZDUCZEFZGBHFZGUDZUEZCZAIJVQDBDEFZHFZCZAIJZWEVPWCWFAIVPVQICZKZWCVQG
+      VRLFZBVRLFZHFZCZWFWIWCVSVTCZWMVPWCWNMWHVPWBVTVSVPWAVTNZWBVTOVPGVTCZWOWPVP
+      BUFUGGVTUHPWAVTUIUJUKQWIGICZBICZKZWHVRICZKZKWMWNMWIWSXAWIWQWRWQWIULRVPWRW
+      HBUNQTWIWHWTVPWHUMWTWIUORTTVQVRGBUPPUQVPWMWFMWHVPWLWEVQVPWJDWKWDHWJDOVPWJ
+      GDEFZDGSCDSCZWJXBOURUSGDUTVAVBVCRVPBSCZWKWDOZBVEXDXCXEUSBDUTVFPVDUKQVGVHI
+      WEVIZWGWEAIWEVJWEINXFWEODWDVKWEIVLVMVNVO $.
+  $}
+
+  ${
+    $( The machine of ~ tmcompsuc is a Turing machine:  in state 0 reading 0
+       it writes 1 and halts in state 2, in state 0 reading 1 it moves left to
+       state 1, and in state 1 reading 0 it writes 1 and halts in state 2.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmsuc $p |- { <. <. 0 , 0 >. , <. <. 2 , 1 >. , 0 >. >. , <. <. 0 , 1
+        >. , <. <. 1 , 1 >. , -u 1 >. >. , <. <. 1 , 0 >. , <. <. 2 , 1 >. , 0
+        >. >. } e. TM $=
+      ( cc0 cop c1 c2 cneg cn0 wcel cxp 0nn0 opelxpi mp2an 1nn0 ctp c0ex wne wo
+      0ne1 opthne mpbir orci 2nn0 tpid2 negex tpid1 olci 1ex tmtp ) AABZACBZCAB
+      ZDCBZABZCCBZCEZBZULAFGZUPUHFFHZGIIAAFFJKUPCFGZUIUQGILACFFJKURUPUJUQGLICAF
+      FJKUKUQGZAUNACMZGULUQUTHZGDFGURUSUALDCFFJKUNACNUBUKAUQUTJKZUMUQGZUNUTGUOV
+      AGURURVCLLCCFFJKUNACCUCUDUMUNUQUTJKVBUHUIOAAOZACOZPVEVDQUEAAACNNRSUHUJOVE
+      VDPVEVDQTAACANNRSUIUJOVECAOZPVEVFQTACCANUFRSUG $.
+  $}
+
+  ${
+    $( The machine of ~ tmsuc has no transition in state 2.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmsucdm $p |- -. <. 2 , ( T ` 0 ) >. e. dom { <. <. 0 , 0 >. , <. <. 2
+        , 1 >. , 0 >. >. , <. <. 0 , 1 >. , <. <. 1 , 1 >. , -u 1 >. >. , <. <.
+        1 , 0 >. , <. <. 2 , 1 >. , 0 >. >. } $=
+      ( c2 cc0 cfv cop c1 cneg ctp cdm wcel wceq w3o wn w3a neii 2ex opth1 opex
+      mto mtbir 2ne0 fvex 1ne2 necomi 3pm3.2i 3ioran mpbir eltp dmtpop eleq2i )
+      BCADZEZCCEZBFEZCEZECFEZFFEZFGZEZEFCEZUOEHIZJULUMUPUTHZJZVCULUMKZULUPKZULU
+      TKZLZVGMVDMZVEMZVFMZNVHVIVJVDBCKZBCUAOZBUKCCPCAUBZQSVEVKVLBUKCFPVMQSVFBFK
+      BFFBUCUDOBUKFCPVMQSUEVDVEVFUFUGULUMUPUTBUKRUHTVAVBULUMUOUPUSUTUOUNCRZUQUR
+      RVNUIUJT $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $( The machine of ~ tmsuc maps 0 to 1.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmsuc0 $p |- 0 ( TMFn ` { <. <. 0 , 0 >. , <. <. 2 , 1 >. , 0 >. >. ,
+        <. <. 0 , 1 >. , <. <. 1 , 1 >. , -u 1 >. >. , <. <. 1 , 0 >. , <. <. 2
+        , 1 >. , 0 >. >. } ) ( 0 + 1 ) $=
+      ( vx vk vi vj cc0 c2 cz caddc co wcel c1 cif cop cfv cvv cn0 wceq 3pm3.2i
+      w3a ax-mp cfzo csn cun crab cmpt c2nd ccnv cima chash cneg ctp ctmfn cmap
+      cv cxp ctmstep crtcl wbr wo wn tpex 0nn0 2nn0 tmtapecl opelxpi mp2an wrel
+      cdm wa fvex wfun tmstepfun funrel pm3.2i tminitcl 1nn0 tmtapefv noel fzo0
+      0z c0 eleq2i mtbir iffalse eqtri opeq2i opex tpid1 dmtpop eleqtrri fveq2i
+      eqeltri 0ne1 olci c0ex opthne mpbir orci fvtp1 tmstepbr tmtapestep1 eleq1
+      wne ifbid cbvmptv breqtri rtrclbr1 tmsucdm tmstepdmel mp3an 2ex zex mptex
+      wb op2nd cnveqi imaeq1i wss fzossz fzofi tmsuclem2 hashfzo0 oveq1i 3eqtri
+      cfn peano2nn0 tmfnbrhalt ) EFAGAUNZBUNEHIEEUAIZEUBUCJBGUDZJZKELZUEZMZUFNZ
+      UGZKUBZUHZUINZEKHIZEEMZFKMZEMZMZEKMZKKMZKUJZMZMZKEMZUUCMZUKZULNZUULOJZEPJ
+      ZYNPPGUMIZUOJZSZECGCUNZYIJKELUEZMZYNQZUVAYNUULUPNZUQNURZUSZYNUVCVHJZUTZVI
+      ZYSPJZSEYSUUMURUURUVHUVIUUNUUOUUQUUDUUIUUKVAZVBFPJZYMUUPJZUUQVCAYJVDZFYMP
+      UUPVEVFRUVEUVGUVDUVBUVCOJZUVCVGZVIUVAYNUVCURUVDUVNUVOUULUPVJUVCVKUVOUULVL
+      UVCVMTVNUVAFDGDUNEHIZEQKUVPUUTNLUEZMZYNUVCUUNUUOUUTUUPJZSZUVKKPJZEGJZSZEE
+      UUTNZMZUULVHZJZUWEUULNZUUCQZVIZSUVAUVRUVCURUVTUWCUWJUUNUUOUVSUVJVBCEVORUV
+      KUWAUWBVCVPVTRUWGUWIUWEUUAUWFUWDEEUWDEYIJZKELZEUWBUWDUWLQVTECYIVQTUWKUTZU
+      WLEQUWKEWAJEVRYIWAEEVSWBWCZUWKKEWDTWEWFZUUAUUAUUEUUJUKUWFUUAUUEUUJEEWGZWH
+      UUAUUCUUEUUHUUJUUCUUBEWGZUUFUUGWGUWQWIWJWLUWHUUAUULNZUUCUWEUUAUULUWOWKUUA
+      UUEXCZUUAUUJXCZUWRUUCQUWSEEXCZEKXCZUSUXBUXAWMWNEEEKWOWOWPWQUWTUXBUXAUSUXB
+      UXAWMWREEKEWOWOWPWQUUAUUEUUJUUCUUHUUCUWPUWQWSVFWEVNRUULEFKUUTDEOWTTUVQYMF
+      UVQCGUUSYJJZKELZUEZYMUWBUVQUXEQVTCDBEYIXATCAGUXDYLUUSYHQUXCYKKEUUSYHYJXBX
+      DXEWEWFXFUVAYNUVCOXGVFWNUVFFEYMNMUWFJZYMXHUUNUVKUVLUVFUXFXNUVJVCUVMUULFYM
+      OXIXJWCVNYSYTPYSYMUGZYQUHZUINZYIUINZKHIZYTYRUXHUIYPUXGYQYOYMFYMXKAGYLXLXM
+      XOXPXQWKYIGXRYIYEJUWMUXIUXKQEEXSEEXTUWNABYIYAXJUXJEKHUUOUXJEQVBEYBTYCYDZU
+      UOYTPJVBEYFTWLRYNUULCEOYGTUXLXF $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z N $.
+    $( The machine of ~ tmsuc maps a positive integer ` N ` to ` N + 1 ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmsucnn $p |- ( N e. NN -> N ( TMFn ` { <. <. 0 , 0 >. , <. <. 2 , 1 >.
+        , 0 >. >. , <. <. 0 , 1 >. , <. <. 1 , 1 >. , -u 1 >. >. , <. <. 1 , 0
+        >. , <. <. 2 , 1 >. , 0 >. >. } ) ( N + 1 ) ) $=
+      ( vk vi vj wcel c2 cz cc0 caddc co cif cop cfv cvv cn0 w3a wceq wbr a1i
+      c1 vx cn cv cfzo csn cun crab cmpt c2nd ccnv cima chash cneg ctp cmap cxp
+      ctmfn ctmstep crtcl wo cdm wn tpex nnnn0 2nn0 tmtapecl opelxpi mp2an 3jca
+      wa wrel fvex wfun tmstepfun funrel ax-mp 0nn0 tminitcl 3pm3.2i 1nn0 neg1z
+      pm3.2i tmtapefv lbfzo0 biimpri iftrue syl eqtrid opeq2d opex tpid2 dmtpop
+      0z eleqtrri eqeltrd fveq2d wne 0ne1 olci c0ex opthne mpbir orci 1ex fvtp2
+      eqtrd jca tmstepbr tmtapestep1 tmsuclem3 eleq2d mpteq2dv breqtrd rtrclbr1
+      ifbid mpan cle clt 0lt1 cr 0re 1re ltnle mpbi elfzole1 mto iffalse opeq2i
+      eqtri tpid3 eqeltri fveq2i fvtp3 eleq1 cbvmptv breqtri rtrclstepr mp3an
+      wb cc syl3anc tmsucdm tmstepdmel mtbir 2ex zex mptex op2nd cnveqi imaeq1i
+      olcd wss cfn fzossz fzofi tmsuclem2 cmin cuz peano2nn elnnuz hashfzo nncn
+      sylib ax-1cn pncan mpan2 oveq1d peano2nn0 tmfnbrhalt ) AUBEZAFUAGUAUCZBUC
+      ZHIJTATIJZUDJZHUEZUFEBGUGZEZTHKZUHZLZUIMZUJZTUEZUKZULMZUVMHHLZFTLZHLZLZHT
+      LZTTLZTUMZLZLZTHLZUWHLZUNZUQMZUVJUWQNEZAOEZUVTOOGUOJZUPEZPZHCGCUCZHAUDJZE
+      THKUHZLZUVTQZUXGUVTUWQURMZUSMZRZUTZUVTUXIVAEZVBZVJZUWEOEZPAUWEUWRRUVJUXCU
+      XOUXPUVJUWSUWTUXBUWSUVJUWIUWNUWPVCZSAVDZUXBUVJFOEZUVSUXAEZUXBVEUAUVPVFZFU
+      VSOUXAVGVHSVIUVJUXLUXNUVJUXKUXHUVJUXINEZUXIVKZVJZUXGTCGUXDUVNEZTHKZUHZLZU
+      XJRZUYHUVTUXIRZUXKUYDUVJUYBUYCUWQURVLUXIVMUYCUWQVNUXIVOVPWBZSUVJUXGUYHUXI
+      RZUYIUVJUXGTDGDUCZUWLIJZHQTUYNUXFMKUHZLZUYHUXIUVJUWSHOEZUXFUXAEZPZTOEZUYT
+      UWLGEZPZHHUXFMZLZUWQVAZEZVUDUWQMZUWMQZVJZPUXGUYPUXIRUVJUYSVUBVUIUYSUVJUWS
+      UYQUYRUXQVQCAVRVSSVUBUVJUYTUYTVUAVTVTWAVSSUVJVUFVUHUVJVUDUWJVUEUVJVUCTHUV
+      JVUCHUXEEZTHKZTHGEZVUCVUKQWMHCUXEWCVPUVJVUJVUKTQVUJUVJAWDWEVUJTHWFWGWHWIZ
+      UWJVUEEUVJUWJUWFUWJUWOUNZVUEUWFUWJUWOHTWJZWKUWFUWHUWJUWMUWOUWHUWGHWJZUWKU
+      WLWJZVUPWLZWNSWOUVJVUGUWJUWQMZUWMUVJVUDUWJUWQVUMWPVUSUWMQZUVJUWFUWJWQZUWJ
+      UWOWQZVUTVVAHHWQZHTWQZUTVVDVVCWRWSHHHTWTWTXAXBVVBVVDTHWQZUTVVDVVEWRXCHTTH
+      WTXDXAXBZUWFUWJUWOUWHUWMUWHVUOVUQXEVHSXFXGVIUWQHTTUXFDUWLNXHWGUVJUYOUYGTU
+      VJUYOCGUXDUVLUWLIJUXEUVOUFEBGUGZEZTHKZUHZUYGVUAUYOVVJQWACDBUWLUXEXIVPUVJC
+      GVVIUYFUVJVVHUYETHUVJVVGUVNUXDBAXJXKXOXLWHWIXMUYDUYLUYIUYKUXGUYHUXINXNXPW
+      GUYJUVJUYHFDGUYMHIJZHQTVVKUYGMKUHZLZUVTUXIUWSUYTUYGUXAEZPZUXSUYTVULPZTHUY
+      GMZLZVUEEZVVRUWQMZUWHQZVJZPUYHVVMUXIRVVOVVPVWBUWSUYTVVNUXQVTCUVNVFVSUXSUY
+      TVULVEVTWMVSVVSVWAVVRUWOVUEVVQHTVVQHUVNEZTHKZHVULVVQVWDQWMHCUVNWCVPVWCVBZ
+      VWDHQVWCTHXQRZHTXRRZVWFVBZXSHXTETXTEVWGVWHYSYAYBHTYCVHYDHTUVMYEYFZVWCTHYG
+      VPYIYHZUWOVUNVUEUWFUWJUWOTHWJZYJVURWNYKVVTUWOUWQMZUWHVVRUWOUWQVWJYLUWFUWO
+      WQZVVBVWLUWHQVWMVVDVVCUTVVDVVCWRXCHHTHWTWTXAXBVVFUWFUWJUWOUWHUWMUWHVWKVUP
+      YMVHYIWBVSUWQTFTUYGDHNXHVPVVLUVSFVVLCGUXDUVPEZTHKZUHZUVSVULVVLVWPQWMCDBHU
+      VNXIVPCUAGVWOUVRUXDUVKQVWNUVQTHUXDUVKUVPYNXOYOYIYHYPSUXGUYHUVTUXINYQUUAUU
+      KUXNUVJUXMFHUVSMLVUEEZUVSUUBUWSUXSUXTUXMVWQYSUXQVEUYAUWQFUVSNUUCYRUUDSXGU
+      VJUWEUVMOUVJUWEUVNULMZTIJZUVMUWEUVSUJZUWCUKZULMZVWSUWDVXAULUWBVWTUWCUWAUV
+      SFUVSUUEUAGUVRUUFUUGUUHUUIUUJYLUVNGUULUVNUUMEVWEVXBVWSQTUVMUUNTUVMUUOVWIU
+      ABUVNUUPYRYIUVJVWRATIUVJVWRUVMTUUQJZAUVJUVMTUURMEZVWRVXCQUVJUVMUBEVXDAUUS
+      UVMUUTUVCTUVMUVAWGUVJAYTEZVXCAQZAUVBVXETYTEVXFUVDATUVEUVFWGXFUVGWHZUVJUWT
+      UVMOEUXRAUVHWGWOVIUVTUWQCANUVIWGVXGXM $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $( The successor function on the nonnegative integers is Turing
+       computable, by the machine of ~ tmsuc .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmcompsuc $p |- ( n e. NN0 |-> ( n + 1 ) ) e. TMComp $=
+      ( vx cn0 cv c1 caddc co cmpt ctmcomp oveq1 ctmfn ctm cc0 cop cfv wfn wceq
+      wbr wcel cvv cbvmptv cima c2 cneg ctp wral ovex eqid fnmpti cn wo tmsucnn
+      elnn0 tmsuc0 id breq12d mpbiri jaoi sylbi fvmpt breq2d mpbird rgen tmfneq
+      mp2an wss w3a ssv tmsuc 3pm3.2i fnfvima ax-mp eqeltrri df-tmcomp eleqtrri
+      tmfnfn ) BCBDZEFGZHZACADZEFGZHIBACVRWAVQVTEFJZUAVSKLUBZIMMNUCENMNZNMENEEN
+      EUDNNEMNWDNUEZKOZVSWCVSCPVTVTVSOZWFRZACUFWFVSQBCVRVSVQEFUGVSUHZUIWHACVTCS
+      ZWHVTWAWFRZWJVTUJSZVTMQZUKWKVTUMWLWKWMVTULWMWKMMEFGZWFRUNWMVTMWAWNWFWMUOV
+      TMEFJUPUQURUSWJWGWAVTWFBVTVRWACVSWBWIVTEFUGUTVAVBVCWEAVSVDVEKTPZLTVFZWELS
+      ZVGWFWCSWOWPWQVPLVHVIVJTLKWEVKVLVMVNVOVM $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z N $.
+    $( Lemma for ~ tmcomp0 :  erasing the one at the head and moving right
+       turns the tape with ` N + 1 ` ones into the tape with ` N ` ones.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tmzerolem1 $p |- ( N e. NN0 -> { k e. ZZ | ( k + 1 ) e. ( ( 0 ..^ ( N +
+        1 ) ) \ { 0 } ) } = ( 0 ..^ N ) ) $=
+      ( wcel c1 caddc co cc0 cfzo cdif cz crab wa cmin wb cun syl wn adantr jca
+      wceq cn0 cv csn cn nn0p1nn fzo0sn0fzo1 difeq1d difeq1i difun2 cle wbr clt
+      uncom 0lt1 cr 0re 1re ltnle mp2an mpbi elfzole1 difsn ax-mp 3eqtri eqtrdi
+      mto eleq2d 1z simpr elfzomelpfzo bitr4d 1m1e0 cc nn0cn ax-1cn pncan mpan2
+      a1i nnz oveq12d bitrd rabbidva cin dfin5 wss fzossz sseqin2 eqtr3i ) BUAC
+      ZAUBZDEFZGBDEFZHFZGUCZIZCZAJKWJGBHFZCZAJKZWQWIWPWRAJWIWJJCZLZWPWJDDMFZWLD
+      MFZHFZCZWRXAWPWKDWLHFZCZXEWIWPXGNWTWIWOXFWKWIWOWNXFOZWNIZXFWIWMXHWNWIWLUD
+      CZWMXHTBUEZWLUFPUGXIXFWNOZWNIXFWNIZXFXHXLWNWNXFUMUHXFWNUIGXFCZQXMXFTXNDGU
+      JUKZGDULUKZXOQZUNGUOCDUOCXPXQNUPUQGDURUSUTGDWLVAVFGXFVBVCVDVEVGRXADJCZWLJ
+      CZLZWTXRLZLXEXGNXAXTYAXAXRXSXRXAVHVRZWIXSWTWIXJXSXKWLVSPRSXAWTXRWIWTVIYBS
+      SWJDDWLVJPVKWIXEWRNWTWIXDWQWJWIXBGXCBHXBGTWIVLVRWIBVMCZXCBTZBVNYCDVMCYDVO
+      BDVPVQPVTVGRWAWBJWQWCZWSWQAJWQWDWQJWEYEWQTGBWFWQJWGUTWHVE $.
+  $}
+
+  ${
+    $( The machine of ~ tmcomp0 is a Turing machine:  in state 0 reading 1
+       it writes 0 and moves right.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmzero $p |- { <. <. 0 , 1 >. , <. <. 0 , 0 >. , 1 >. >. } e. TM $=
+      ( cc0 c1 cop cn0 wcel cxp 0nn0 1nn0 opelxpi mp2an cneg ctp 1ex tpid3 tmsn
+      ) ABCZAACZBCZADEZBDEPDDFZEGHABDDIJQTEZBBKZABLZERTUCFESSUAGGAADDIJUBABMNQB
+      TUCIJO $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z N $.
+    $( Lemma for ~ tmcomp0 :  one step of the machine of ~ tmzero on the
+       tape with ` N + 1 ` ones gives the tape with ` N ` ones.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmzerolem2 $p |- ( N e. NN0 -> <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ (
+        N + 1 ) ) , 1 , 0 ) ) >. ( TMStep ` { <. <. 0 , 1 >. , <. <. 0 , 0 >. ,
+        1 >. >. } ) <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0 ) ) >. )
+        $=
+      ( vj vk cn0 wcel cc0 cz cv c1 caddc co cif cmpt cop wceq cfv csn w3a a1i
+      cfzo ctmstep cvv cmap cdm wa snex 0nn0 tminitcl 3pm3.2i 1z tmtapefv ax-mp
+      wbr 0z nn0p1nn lbfzo0 biimpri syl iftrue eqtrid opeq2d opex snid eleqtrri
+      dmsnop eqeltrd fveq2d fvsn eqtrd jca 3jca tmstepbr tmtapestep0 tmzerolem1
+      cn cdif crab eleq2d ifbid mpteq2dv breqtrd ) BEFZGAHAIZGBJKLZUALZFJGMNZOZ
+      GCHCIJKLZGPGWIWGQMNZOZGAHWDGBUALZFZJGMZNZOGJOZGGOZJOZOZRZUBQZWCWTUCFZGEFZ
+      WGEHUDLFZSZXCXCJHFZSZGGWGQZOZWTUEZFZXIWTQZWRPZUFZSWHWKXAUNWCXEXGXNXEWCXBX
+      CXDWSUGUHAWEUIUJTXGWCXCXCXFUHUHUKUJTWCXKXMWCXIWPXJWCXHJGWCXHGWFFZJGMZJGHF
+      XHXPPUOGAWFULUMWCXOXPJPWCWEVPFZXOBUPXOXQWEUQURUSXOJGUTUSVAVBZWPXJFWCWPWPR
+      XJWPGJVCZVDWPWRWQJVCZVFVETVGWCXLWPWTQZWRWCXIWPWTXRVHYAWRPWCWPWRXSXTVITVJV
+      KVLWTGGGWGCJUCVMUSWCWJWOGWCWJAHWDDIJKLWFGRVQFDHVRZFZJGMZNZWOXFWJYEPUKACDJ
+      WFVNUMWCAHYDWNWCYCWMJGWCYBWLWDDBVOVSVTWAVAVBWB $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $d a b c d e i j k m n x y z N $.
+    $( Lemma for ~ tmcomp0 :  the machine of ~ tmzero started on ` N ` ones
+       reaches the blank tape.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tmzerolem3 $p |- ( N e. NN0 -> ( <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^
+        N ) , 1 , 0 ) ) >. = <. 0 , ( x e. ZZ |-> if ( x e. ( 0 ..^ 0 ) , 1 , 0
+        ) ) >. \/ <. 0 , ( i e. ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0 ) ) >. (
+        t* ` ( TMStep ` { <. <. 0 , 1 >. , <. <. 0 , 0 >. , 1 >. >. } ) ) <. 0
+        , ( x e. ZZ |-> if ( x e. ( 0 ..^ 0 ) , 1 , 0 ) ) >. ) ) $=
+      ( cc0 cz cv cfzo co wcel c1 cif cmpt cop wceq wbr wo oveq2 ifbid mpteq2dv
+      eleq2d vm vy csn ctmstep crtcl caddc opeq2d eqeq1d breq1d orbi12d cbvmptv
+      cfv eleq1 opeq2i orci cn0 wa tmzerolem2 adantr breqtrd cvv wrel fvex wfun
+      simpr tmstepfun funrel pm3.2i rtrclbr1 mpan syl rtrclstepl syl3anc jaodan
+      ax-mp a1i olcd ex nn0ind ) DBEBFZDUAFZGHZIZJDKZLZMZDAEAFZDDGHZIZJDKZLZMZN
+      ZWFWLDJMDDMJMMUCZUDULZUEULZOZPDBEVTWHIZJDKZLZMZWLNZXAWLWPOZPDBEVTDUBFZGHZ
+      IZJDKZLZMZWLNZXIWLWPOZPZDBEVTDXDJUFHZGHZIZJDKZLZMZWLNZXRWLWPOZPZDBEVTDCGH
+      ZIZJDKZLZMZWLNZYFWLWPOZPUAUBCWADNZWMXBWQXCYIWFXAWLYIWEWTDYIBEWDWSYIWCWRJD
+      YIWBWHVTWADDGQTRSUGZUHYIWFXAWLWPYJUIUJWAXDNZWMXJWQXKYKWFXIWLYKWEXHDYKBEWD
+      XGYKWCXFJDYKWBXEVTWAXDDGQTRSUGZUHYKWFXIWLWPYLUIUJWAXMNZWMXSWQXTYMWFXRWLYM
+      WEXQDYMBEWDXPYMWCXOJDYMWBXNVTWAXMDGQTRSUGZUHYMWFXRWLWPYNUIUJWACNZWMYGWQYH
+      YOWFYFWLYOWEYEDYOBEWDYDYOWCYCJDYOWBYBVTWACDGQTRSUGZUHYOWFYFWLWPYPUIUJXBXC
+      WTWKDBAEWSWJVTWGNWRWIJDVTWGWHUMRUKUNUOXDUPIZXLYAYQXLUQXTXSYQXJXTXKYQXJUQZ
+      XRWLWOOZXTYRXRXIWLWOYQXRXIWOOZXJBXDURZUSYQXJVEUTWOVAIZWOVBZUQZYSXTUUBUUCW
+      NUDVCWOVDUUCWNVFWOVGVOVHZXRWLWOVAVIVJVKYQXKUQZUUDYTXKXTUUDUUFUUEVPYQYTXKU
+      UAUSYQXKVEXRXIWLWOVAVLVMVNVQVRVS $.
+  $}
+
+  ${
+    $d a b c d e i j k m n x y z $.
+    $( The zero function on the nonnegative integers is Turing computable,
+       by the machine of ~ tmzero that erases the input.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tmcomp0 $p |- ( NN0 X. { 0 } ) e. TMComp $=
+      ( vn vx vi cn0 cc0 csn ctmfn ctm cop cfv wbr wceq c0ex ax-mp wcel cvv a1i
+      c1 cz mtbir cxp cima ctmcomp wfn cv wral wf fconst ffn cfzo cif cmpt c2nd
+      co ccnv chash cmap w3a ctmstep crtcl wo cdm wn snex 0nn0 tminitcl opelxpi
+      wa id mp2an 3jca tmzerolem3 0ne1 neii opth simprbi mto opex dmsnop eleq2i
+      elsn2 0z tmtapefv c0 noel iffalse eqtri opeq2i eleq1i wb tmstepdmel mp3an
+      fzo0 jca zex mptex op2nd cnveqi imaeq1i tminitones eqeltri tmfnbrhalt syl
+      fveq2i breqtrd fvconst2 breq2d mpbird rgen tmfneq wss ssv 3pm3.2i fnfvima
+      tmfnfn tmzero eqeltrri df-tmcomp eleqtrri ) DEFZUAZGHUBZUCERIZEEIZRIZIZFZ
+      GJZYAYBYADUDZAUEZYJYAJZYHKZADUFYHYALDXTYAUGYIDEMUHDXTYAUINYLADYJDOZYLYJEY
+      HKYMYJEBSBUEEEUJUNZOREUKZULZIZUMJZUOZRFZUBZUPJZEYHYMYGPOZYMYQDDSUQUNZUAOZ
+      URZECSCUEEYJUJUNOREUKULIZYQLUUGYQYGUSJZUTJKVAZYQUUHVBOZVCZVHZUUBDOZURYJUU
+      BYHKYMUUFUULUUMYMUUCYMUUEUUCYMYFVDZQYMVIUUEYMEDOZYPUUDOZUUEVEBEVFZEYPDUUD
+      VGVJQVKYMUUIUUKBCYJVLUUKYMUUJEEYPJZIZYGVBZOZUVAYDUUTOZUVBYDYCFZOZUVDYDYCL
+      ZUVEERLZERVMVNUVEEELUVFEEERMMVOVPVQYDYCERVRWATUUTUVCYDYCYEYDRVRVSVTTUUSYD
+      UUTUUREEUUREYNOZREUKZEESOUURUVHLWBEBYNWCNUVGVCUVHELUVGEWDOEWEYNWDEEWMVTTU
+      VGREWFNWGWHWITUUCUUOUUPUUJUVAWJUUNVEUUQYGEYPPWKWLTQWNUUMYMUUBEDUUBYPUOZYT
+      UBZUPJZEUUAUVJUPYSUVIYTYRYPEYPMBSYOWOWPWQWRWSXDUUOUVKELVEBEWTNWGZVEXAQVKY
+      QYGCYJPXBXCUUBELYMUVLQXEYMYKEYJYHDEYJMXFXGXHXIYGAYAXJVJGPUDZHPXKZYGHOZURY
+      HYBOUVMUVNUVOXOHXLXPXMPHGYGXNNXQXRXS $.
+  $}
+
 
 $( Begin $[ set-guidesetc.mm $] $)
 $(

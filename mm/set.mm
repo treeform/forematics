@@ -571853,13 +571853,13 @@ $)
     $( Define the lifting of lambda terms.  ` ( ( LLift `` T ) `` C ) ` adds
        one to every variable of ` T ` whose index, counted from outside the
        term, is at least ` C ` .  It is defined by recursion over smaller
-       numbers:  in the recursion step ` t ` is the term, recovered as the
-       size of the domain of the values so far, and ` q ` is its integer
-       third.  AI generated:  this definition and its description were
-       written by the Claude Fable 5.2 AI model, not by a human.
+       numbers, see ~ nn0frecsval :  in the recursion step ` t ` is the
+       term, ` h ` gives the values at smaller terms and ` q ` is the integer
+       third of ` t ` .  AI generated:  this definition and its description
+       were written by the Claude Fable 5.2 AI model, not by a human.
        (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
-    df-llift $a |- LLift = wrecs ( < , NN0 , ( h e. _V |->
-        [_ ( # ` dom h ) / t ]_ [_ ( |_ ` ( t / 3 ) ) / q ]_ ( c e. NN0 |->
+    df-llift $a |- LLift = frecs ( < , NN0 , ( t e. _V , h e. _V |->
+        [_ ( |_ ` ( t / 3 ) ) / q ]_ ( c e. NN0 |->
           if ( ( t mod 3 ) = 0 , ( LVar ` if ( q < c , q , ( q + 1 ) ) ) ,
             if ( ( t mod 3 ) = 1 , ( ( ( h ` ( NC1st ` q ) ) ` c )
                 LApp ( ( h ` ( NC2nd ` q ) ) ` c ) ) ,
@@ -571875,8 +571875,8 @@ $)
        generated:  this definition and its description were written by the
        Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable 5.2
        AI, 16-Dec-2026.) $)
-    df-lsub $a |- LSub = wrecs ( < , NN0 , ( h e. _V |->
-        [_ ( # ` dom h ) / t ]_ [_ ( |_ ` ( t / 3 ) ) / q ]_
+    df-lsub $a |- LSub = frecs ( < , NN0 , ( t e. _V , h e. _V |->
+        [_ ( |_ ` ( t / 3 ) ) / q ]_
         ( k e. NN0 , u e. NN0 |-> if ( ( t mod 3 ) = 0 ,
             if ( q < k , t , if ( q = k , u , ( LVar ` ( q - 1 ) ) ) ) ,
             if ( ( t mod 3 ) = 1 , ( ( k ( h ` ( NC1st ` q ) ) u )

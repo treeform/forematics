@@ -186176,6 +186176,221 @@ $)
   $}
 
   ${
+    absmsqd.a $e |- ( ph -> A e. RR ) $.
+    $( The absolute value of the square of a real, written as a product, is
+       the square itself.  Compare ~ msqge0d .  Ported from theorem
+       "abs__mul__self" in Lean's Mathlib (Mathlib.Algebra.Order.Ring.Abs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    absmsqd $p |- ( ph -> ( abs ` ( A x. A ) ) = ( A x. A ) ) $=
+      ( cmul co remulcld msqge0d absidd ) ABBDEABBCCFABCGH $.
+  $}
+
+  ${
+    absmulabsd.a $e |- ( ph -> A e. RR ) $.
+    $( The product of the absolute value of a real with itself is the square
+       of the real.  Compare ~ absresq .  Ported from theorem
+       "abs__mul__abs__self" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absmulabsd $p |- ( ph -> ( ( abs ` A ) x. ( abs ` A ) ) = ( A x. A ) )
+        $=
+      ( cmul co cabs cfv recnd absmuld absmsqd eqtr3d ) ABBDEZFGBFGZMDELABBABCH
+      ZNIABCJK $.
+  $}
+
+  ${
+    abssqidd.a $e |- ( ph -> A e. RR ) $.
+    $( The absolute value of the square of a real is the square itself.
+       Compare ~ abssq and ~ absresq .  Ported from theorem "abs__sq" in Lean's
+       Mathlib (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abssqidd $p |- ( ph -> ( abs ` ( A ^ 2 ) ) = ( A ^ 2 ) ) $=
+      ( c2 cexp co resqcld sqge0d absidd ) ABDEFABCGABCHI $.
+  $}
+
+  ${
+    abslesqd.a $e |- ( ph -> A e. RR ) $.
+    abslesqd.b $e |- ( ph -> B e. RR ) $.
+    abslesqd.h $e |- ( ph -> ( A ^ 2 ) <_ ( B ^ 2 ) ) $.
+    abslesqd.p $e |- ( ph -> 0 <_ B ) $.
+    $( If the square of a real is at most the square of a nonnegative real,
+       its absolute value is at most that real.  Compare ~ lenegsq .  Ported
+       from theorem "abs__le__of__sq__le__sq" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    abslesqd $p |- ( ph -> ( abs ` A ) <_ B ) $=
+      ( cabs cfv cle c2 cexp co wbr sqabsled mpbid absidd breqtrd ) ABHIZCHIZCJ
+      ABKLMCKLMJNSTJNFABCDEOPACEGQR $.
+  $}
+
+  ${
+    absltsqd.a $e |- ( ph -> A e. RR ) $.
+    absltsqd.b $e |- ( ph -> B e. RR ) $.
+    absltsqd.h $e |- ( ph -> ( A ^ 2 ) < ( B ^ 2 ) ) $.
+    absltsqd.p $e |- ( ph -> 0 <_ B ) $.
+    $( If the square of a real is less than the square of a nonnegative
+       real, its absolute value is less than that real.  Ported from theorem
+       "abs__lt__of__sq__lt__sq" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absltsqd $p |- ( ph -> ( abs ` A ) < B ) $=
+      ( cabs cfv clt c2 cexp co wbr sqabsltd mpbid absidd breqtrd ) ABHIZCHIZCJ
+      ABKLMCKLMJNSTJNFABCDEOPACEGQR $.
+  $}
+
+  ${
+    absltsq2d.a $e |- ( ph -> A e. RR ) $.
+    absltsq2d.b $e |- ( ph -> B e. RR ) $.
+    absltsq2d.h $e |- ( ph -> ( A ^ 2 ) < ( B ^ 2 ) ) $.
+    absltsq2d.p $e |- ( ph -> 0 <_ B ) $.
+    $( If the square of a real is less than the square of a nonnegative real
+       ` B `, the real lies strictly between ` -u B ` and ` B ` .  Ported from
+       theorem "abs__lt__of__sq__lt__sq'" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absltsq2d $p |- ( ph -> ( -u B < A /\ A < B ) ) $=
+      ( cabs cfv clt wbr cneg wa absltsqd absltd mpbid ) ABHICJKCLBJKBCJKMABCDE
+      FGNABCDEOP $.
+  $}
+
+  ${
+    sqlenegd.a $e |- ( ph -> A e. RR ) $.
+    sqlenegd.b $e |- ( ph -> B e. RR ) $.
+    sqlenegd.h1 $e |- ( ph -> -u B <_ A ) $.
+    sqlenegd.h2 $e |- ( ph -> A <_ B ) $.
+    $( A real between ` -u B ` and ` B ` has square at most the square of `
+       B ` .  Unlike ~ lenegsq , no sign condition on ` B ` is assumed.  Ported
+       from theorem "sq__le__sq'" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqlenegd $p |- ( ph -> ( A ^ 2 ) <_ ( B ^ 2 ) ) $=
+      ( c2 cexp co cle wbr cabs cfv recnd abscld cneg absled mpbir2and leabsd
+      letrd sqabsled mpbird ) ABHIJCHIJKLBMNZCMNZKLAUDCUEABABDOPEACACEOPAUDCKLC
+      QBKLBCKLFGABCDERSACETUAABCDEUBUC $.
+  $}
+
+  ${
+    sqltnegd.a $e |- ( ph -> A e. RR ) $.
+    sqltnegd.b $e |- ( ph -> B e. RR ) $.
+    sqltnegd.h1 $e |- ( ph -> -u B < A ) $.
+    sqltnegd.h2 $e |- ( ph -> A < B ) $.
+    $( A real strictly between ` -u B ` and ` B ` has square less than the
+       square of ` B ` .  Ported from theorem "sq__lt__sq'" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqltnegd $p |- ( ph -> ( A ^ 2 ) < ( B ^ 2 ) ) $=
+      ( c2 cexp co clt wbr cabs cfv recnd abscld cneg absltd mpbir2and leabsd
+      ltletrd sqabsltd mpbird ) ABHIJCHIJKLBMNZCMNZKLAUDCUEABABDOPEACACEOPAUDCK
+      LCQBKLBCKLFGABCDERSACETUAABCDEUBUC $.
+  $}
+
+  ${
+    addsqle2d.a $e |- ( ph -> A e. RR ) $.
+    addsqle2d.b $e |- ( ph -> B e. RR ) $.
+    $( The square of a sum of two reals is at most twice the sum of their
+       squares.  Compare ~ sqaddge2muld .  Ported from theorem "add__sq__le" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    addsqle2d $p |- ( ph -> ( ( A + B ) ^ 2 ) <_ ( 2 x. ( ( A ^ 2 ) + ( B ^
+        2 ) ) ) ) $=
+      ( c2 cexp co caddc cmul cle wbr sqaddge2muld cr wcel 2re remulcld resqcld
+      a1i recnd readdcld leadd2d mpbid binom2d add32d eqtrd 2timesd 3brtr4d ) A
+      BFGHZCFGHZIHZFBCJHZJHZIHZUKUKIHZBCIHFGHZFUKJHKAUMUKKLUNUOKLABCDEMAUMUKUKA
+      FULFNOAPSABCDEQQZAUIUJABDRZACERZUAZUTUBUCAUPUIUMIHUJIHUNABCABDTACETUDAUIU
+      MUJAUIURTAUMUQTAUJUSTUEUFAUKAUKUTTUGUH $.
+  $}
+
+  ${
+    exp4lesqd.a $e |- ( ph -> A e. RR ) $.
+    exp4lesqd.b $e |- ( ph -> B e. RR ) $.
+    exp4lesqd.h $e |- ( ph -> ( A ^ 2 ) <_ B ) $.
+    $( If the square of a real is at most ` B ` , its fourth power is at
+       most the square of ` B ` .  Ported from theorem
+       "pow__four__le__pow__two__of__pow__two__le" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    exp4lesqd $p |- ( ph -> ( A ^ 4 ) <_ ( B ^ 2 ) ) $=
+      ( c4 cexp co c2 cle cmul wceq 2t2e4 oveq2i a1i recnd cn0 wcel wbr expmuld
+      2nn0 eqtr3d resqcld sqge0d cc0 0red letrd le2sqd mpbid eqbrtrd ) ABGHIZBJ
+      HIZJHIZCJHIZKABJJLIZHIZULUNUQULMAUPGBHNOPABJJABDQJRSAUBPZURUAUCAUMCKTUNUO
+      KTFAUMCABDUDZEABDUEZAUFUMCAUGUSEUTFUHUIUJUK $.
+  $}
+
+  ${
+    absmsqsubd.a $e |- ( ph -> A e. RR ) $.
+    absmsqsubd.b $e |- ( ph -> B e. RR ) $.
+    $( The product of the absolute value of a difference of reals with
+       itself, expanded.  Compare ~ binom2sub .  Ported from theorem
+       "abs__sub__sq" in Lean's Mathlib (Mathlib.Algebra.Order.Ring.Abs).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    absmsqsubd $p |- ( ph -> ( ( abs ` ( A - B ) ) x. ( abs ` ( A - B ) ) )
+        = ( ( ( A x. A ) + ( B x. B ) ) - ( 2 x. ( A x. B ) ) ) ) $=
+      ( cmin co cabs cmul c2 cexp caddc recnd sqvald eqtr4d cc wcel eqtrd sqcld
+      mulcld cfv resubcld absmulabsd wceq binom2sub syl2anc 2cnd addsubd oveq1d
+      oveq12d ) ABCFGZHUAZULIGZBJKGZCJKGZLGZJBCIGZIGZFGZBBIGZCCIGZLGZURFGAUMUNU
+      RFGUOLGZUSAUMUKJKGZVCAUMUKUKIGVDAUKABCDEUBZUCAUKAUKVEMNOABPQCPQVDVCUDABDM
+      ZACEMZBCUEUFRAUNUOURABVFSACVGSAJUQAUGABCVFVGTTUHOAUPVBURFAUNUTUOVALABVFNA
+      CVGNUJUIR $.
+  $}
+
+  ${
+    absexpeq1d.a $e |- ( ph -> A e. CC ) $.
+    absexpeq1d.n $e |- ( ph -> N e. NN ) $.
+    $( A positive power of a complex number has absolute value one exactly
+       when the number has absolute value one.  Compare ~ absexpd .  Ported
+       from theorem "abs__pow__eq__one" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Abs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absexpeq1d $p |- ( ph -> ( ( abs ` ( A ^ N ) ) = 1 <-> ( abs ` A ) = 1
+        ) ) $=
+      ( cexp co cabs cfv c1 wceq nnnn0d absexpd bitr4d cle wbr letri3d leexp1bd
+      wa reexpcld eqeq1d wcel nnzd 1exp syl eqeq2d abscld 1red absge0d cc0 0le1
+      cz a1i anbi12d bitrd ) ABCFGHIZJKZBHIZCFGZJCFGZKZURJKZAUQUSJKVAAUPUSJABCD
+      ACELZMUAAUTJUSACULUBUTJKACEUCCUDUEUFNAVBUSUTOPZUTUSOPZSZVAAVBURJOPZJUROPZ
+      SVFAURJABDUGZAUHZQAVGVDVHVEAURJCVIVJEABDUIZUJJOPAUKUMZRAJURCVJVIEVLVKRUNU
+      OAUSUTAURCVIVCTAJCVJVCTQNN $.
+  $}
+
+  ${
     maxadd1d.a $e |- ( ph -> A e. RR ) $.
     maxadd1d.b $e |- ( ph -> B e. RR ) $.
     maxadd1d.c $e |- ( ph -> C e. RR ) $.

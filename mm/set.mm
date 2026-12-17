@@ -589913,6 +589913,501 @@ $)
       WNWKVEWKOVFVGXAWPBDWQWPXAWJKLVOVHWNWJKPRVISTVCVCVJ $.
   $}
 
+  ${
+    $( An implication ~ df-imn between semiformulas is satisfied exactly
+       when satisfaction of the antecedent implies satisfaction of the
+       consequent.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmim $p |- ( ( ( W e. V /\ ( A e. ( SForm ` N ) /\ C e. ( SForm ` N
+        ) ) ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0 )
+        ) ) -> ( B ( ( Satn ` W ) ` ( A ->n C ) ) F <-> ( B ( ( Satn ` W ) ` A
+        ) F -> B ( ( Satn ` W ) ` C ) F ) ) ) $=
+      ( wcel csform cfv wa cbs cn0 cmap co wbr wo sselid wb syl3anc csatn wn wi
+      cimn cfneg corn sformss simplrl simplrr lkndimval syl2anc fveq2d sfnegnn0
+      wceq breqd simpll syl satnorb simpr satnfneg orbi1d 3bitrd imor bitr4di )
+      GFHZAEIJZHZCVFHZKZKZBGLJMNOZHDVKHKZKZBDACUDOZGUAJZJZPZBDAVOJPZUBZBDCVOJPZ
+      QZVRVTUCVMVQBDAUEJZCUFOZVOJZPZBDWBVOJPZVTQZWAVMVPWDBDVMVNWCVOVMAMHCMHZVNW
+      CUNVMVFMAEUGZVEVGVHVLUHZRVMVFMCWIVEVGVHVLUIRZACUJUKULUOVMVEWBMHZWHWEWGSVE
+      VIVLUPZVMVGWLWJAEUMUQWKWBBCDFGURTVMWFVSVTVMVEVGVLWFVSSWMWJVJVLUSABDEFGUTT
+      VAVBVRVTVCVD $.
+  $}
+
+  ${
+    $( An implication ~ df-imn whose antecedent is an equation is satisfied
+       exactly when the consequent is satisfied whenever the values of the two
+       terms are equal.  Unlike ~ eqthnmim , the codes need not be
+       semiformulas.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmimeq $p |- ( ( ( W e. V /\ ( A e. NN0 /\ C e. NN0 /\ D e. NN0 ) )
+        /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0 ) ) )
+        -> ( B ( ( Satn ` W ) ` ( ( A =n C ) ->n D ) ) F <-> ( ( B ( ( TValn `
+        W ) ` A ) F ) = ( B ( ( TValn ` W ) ` C ) F ) -> B ( ( Satn ` W ) ` D )
+        F ) ) ) $=
+      ( wcel cn0 w3a wa cfv co wbr wo wceq corn syl2anc wb syl3anc csatn ctvaln
+      cbs cmap ceqn cimn wne wi cfneg simplr1 simplr2 fceqnn0 simplr3 lkndimval
+      fnegeq oveq1d eqtrd fveq2d breqd simpll fcnenn0 satnorb satnneb biantrurd
+      cnen simpr bitr4d orbi1d 3bitrd wn df-ne orbi1i imor bitr4i bitrdi ) GFHZ
+      AIHZCIHZDIHZJZKZBGUCLIUDMZHEWBHKZKZBEACUEMZDUFMZGUALZLZNZBEAGUBLZLMZBECWJ
+      LMZUGZBEDWGLNZOZWKWLPZWNUHZWDWIBEACVEMZDQMZWGLZNZBEWRWGLNZWNOZWOWDWHWTBEW
+      DWFWSWGWDWFWEUILZDQMZWSWDWEIHZVSWFXEPWDVQVRXFVQVRVSVPWCUJZVQVRVSVPWCUKZAC
+      ULRVQVRVSVPWCUMZWEDUNRWDXDWRDQWDVQVRXDWRPXGXHACUORUPUQURUSWDVPWRIHZVSXAXC
+      SVPVTWCUTZWDVQVRXJXGXHACVARXIWRBDEFGVBTWDXBWMWNWDXBWCWMKZWMWDVPVQVRXBXLSX
+      KXGXHABCEFGVCTWDWCWMWAWCVFVDVGVHVIWOWPVJZWNOWQWMXMWNWKWLVKVLWPWNVMVNVO $.
+  $}
+
+  ${
+    $( An implication ~ df-imn whose antecedent is a strict inequality is
+       satisfied exactly when the consequent is satisfied whenever the values
+       of the two terms are in the order of the structure.  Unlike ~ eqthnmim ,
+       the codes need not be semiformulas.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmimlt $p |- ( ( ( W e. V /\ ( A e. NN0 /\ C e. NN0 /\ D e. NN0 ) )
+        /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0 ) ) )
+        -> ( B ( ( Satn ` W ) ` ( ( A <n C ) ->n D ) ) F <-> ( ( B ( ( TValn `
+        W ) ` A ) F ) ( lt ` W ) ( B ( ( TValn ` W ) ` C ) F ) -> B ( ( Satn `
+        W ) ` D ) F ) ) ) $=
+      ( wcel cn0 w3a wa cfv co wbr wo corn wceq syl2anc wb syl3anc csatn ctvaln
+      cbs cmap cltn cimn cplt wn wi cnltn cfneg simplr1 simplr2 fcltnn0 simplr3
+      lkndimval fneglt oveq1d eqtrd fveq2d breqd simpll fcnltnn0 satnnltb simpr
+      satnorb biantrurd bitr4d orbi1d 3bitrd imor bitr4di ) GFHZAIHZCIHZDIHZJZK
+      ZBGUCLIUDMZHEVSHKZKZBEACUEMZDUFMZGUALZLZNZBEAGUBLZLMBECWGLMGUGLNZUHZBEDWD
+      LNZOZWHWJUIWAWFBEACUJMZDPMZWDLZNZBEWLWDLNZWJOZWKWAWEWNBEWAWCWMWDWAWCWBUKL
+      ZDPMZWMWAWBIHZVPWCWSQWAVNVOWTVNVOVPVMVTULZVNVOVPVMVTUMZACUNRVNVOVPVMVTUOZ
+      WBDUPRWAWRWLDPWAVNVOWRWLQXAXBACUQRURUSUTVAWAVMWLIHZVPWOWQSVMVQVTVBZWAVNVO
+      XDXAXBACVCRXCWLBDEFGVFTWAWPWIWJWAWPVTWIKZWIWAVMVNVOWPXFSXEXAXBABCEFGVDTWA
+      VTWIVRVTVEVGVHVIVJWHWJVKVL $.
+  $}
+
+  ${
+    $d b f u x y z W $.
+    $( The equality axiom ~ eqthnrefl , reflexivity of equality, is true in
+       every semiring, where equality is interpreted by equality.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmrefl $p |- ( W e. SRing -> W |=n ( A.n ` ( ( BVar ` 0 ) =n ( BVar
+        ` 0 ) ) ) ) $=
+      ( vb vf vx csrg wcel cc0 cfv co wbr cv cn0 wa simpr a1i wb adantr syl2anc
+      wral mpbird cbvar ceqn caln cmodn csatn cmap cconsn ctvaln wceq eqid 0nn0
+      cbs id tcbvarcl ax-mp satneqb syl3anc simpld consncl simprd jca biantrurd
+      bitr4d ralrimiva fceqnn0 mp2an satnalb ex ralrimivv eqthnreflsf modnsform
+      csform ) AEFZAGUAHZVNUBIZUCHZUDJZBKZCKZVPAUEHZHJZCAULHZLUFIZSBWCSZVMWABCW
+      CWCVMVRWCFZVSWCFZMZWAVMWGMZWAWGDKZVRUGIZVSVOVTHJZDWBSZMZWHWGWLVMWGNZWHWKD
+      WBWHWIWBFZMZWKWJVSVNAUHHHIZWQUIZWRWPWQUJOWPWKWJWCFZWFMZWRMZWRWPVMVNLFZXBW
+      KXAPWHVMWOVMVMWGVMUMZQZQXBWPGLFXBUKGUNUOZOZXFVNWJVNVSEAUPUQWPWTWRWPWSWFWP
+      WOWEWSWHWONWHWEWOWHWEWFWNURQWIVRWBUSRWHWFWOWHWEWFWNUTQVAVBVCTVDVAWHVMVOLF
+      ZWAWMPXDXGWHXBXBXGXEXEVNVNVEVFOVOVRVSEADVGRTVHVIVMVMVPGVLHFZVQWDPXCXHVMVJ
+      OVPCGEABVKRT $.
+  $}
+
+  ${
+    $d b f u x y z W $.
+    $( The equality axiom ~ eqthnsym , symmetry of equality, is true in
+       every semiring, where equality is interpreted by equality.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmsym $p |- ( W e. SRing -> W |=n ( A.n ` ( A.n ` ( ( ( BVar ` 1 )
+        =n ( BVar ` 0 ) ) ->n ( ( BVar ` 0 ) =n ( BVar ` 1 ) ) ) ) ) ) $=
+      ( vb vf vx vy csrg wcel cfv cc0 co wbr cv cn0 wral adantr syl2anc jca a1i
+      wa wb c1 cbvar ceqn cimn caln cmodn csatn cbs cconsn simpr simpld consncl
+      cmap simprd ctvaln wceq wi eqcom biimpi w3a id 1nn0 tcbvarcl 0nn0 fceqnn0
+      ax-mp mp2an 3jca eqthnmimeq satneqb syl3anc biantrurd bitr4d imbi2d bitrd
+      mpbird ralrimiva cfneg cnen fnegeq fcnenn0 eqeltri rznimnn0 mp3an satnalb
+      syl fcalnn0 ex ralrimivv csform eqthnsymsf modnsform ) AFGZAUAUBHZIUBHZUC
+      JZWOWNUCJZUDJZUEHZUEHZUFKZBLZCLZWTAUGHZHKZCAUHHZMUMJZNBXGNZWMXEBCXGXGWMXB
+      XGGZXCXGGZSZXEWMXKSZXEXKDLZXBUIJZXCWSXDHKZDXFNZSZXLXKXPWMXKUJZXLXODXFXLXM
+      XFGZSZXOXNXGGZXJSZELZXNUIJZXCWRXDHKZEXFNZSZXTYBYFXTYAXJXTXSXIYAXLXSUJXLXI
+      XSXLXIXJXRUKOXMXBXFULPZXLXJXSXLXIXJXRUNOZQXTYEEXFXTYCXFGZSZYEYDXCWNAUOHZH
+      JZYDXCWOYLHJZUPZYNYMUPZUQZYQYKYOYPYMYNURUSRYKYEYOYDXCWQXDHKZUQZYQYKWMWNMG
+      ZWOMGZWQMGZUTZSZYDXGGZXJSZSYEYSTYKUUDUUFYKWMUUCXTWMYJXLWMXSWMWMXKWMVAZOZO
+      ZOZYKYTUUAUUBYTYKUAMGYTVBUAVCVFZRZUUAYKIMGUUAVDIVCVFZRZUUBYKUUAYTUUBUUMUU
+      KWOWNVEVGZRVHQYKUUEXJYKYJYAUUEXTYJUJXTYAYJYHOYCXNXFULPXTXJYJYIOQZQWNYDWOW
+      QXCFAVIWFYKYRYPYOYKYRUUFYPSZYPYKWMUUAYTYRUUQTUUJUUNUULWOYDWNXCFAVJVKYKUUF
+      YPUUPVLVMVNVOVPVQQXTWMWRMGZXOYGTUUIUURXTWPMGZUUBWPVRHZMGUURYTUUAUUSUUKUUM
+      WNWOVEVGUUOUUTWNWOVSJZMYTUUAUUTUVAUPUUKUUMWNWOVTVGYTUUAUVAMGUUKUUMWNWOWAV
+      GWBWPWQWCWDZRWRXNXCFAEWEPVPVQQXLWMWSMGZXEXQTUUHUVCXLUURUVCUVBWRWGVFRWSXBX
+      CFADWEPVPWHWIWMWMWTIWJHGZXAXHTUUGUVDWMWKRWTCIFABWLPVP $.
+  $}
+
+  ${
+    $d b f u x y z W $.
+    $( The equality axiom ~ eqthntr , transitivity of equality, is true in
+       every semiring, where equality is interpreted by equality.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmtr $p |- ( W e. SRing -> W |=n ( A.n ` ( A.n ` ( A.n ` ( ( ( BVar
+        ` 2 ) =n ( BVar ` 1 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) ) ->n ( (
+        BVar ` 2 ) =n ( BVar ` 0 ) ) ) ) ) ) ) ) $=
+      ( csrg wcel cfv co cc0 wbr cv cn0 wral wa adantr syl2anc jca a1i wb ax-mp
+      wceq mp2an mpbird vb vf vx vy vz c2 cbvar ceqn cimn caln cmodn csatn cmap
+      c1 cbs cconsn simpr simpld consncl simprd ctvaln wi eqtr ex 2nn0 tcbvarcl
+      w3a id 1nn0 cfneg 0nn0 fceqnn0 cnen fnegeq fcnenn0 eqeltri rznimnn0 mp3an
+      3jca eqthnmimeq syl satneqb syl3anc biantrurd bitr4d imbi2d bitrd satnalb
+      ralrimiva fcalnn0 ralrimivv csform eqthntrsf modnsform ) ABCZAUFUGDZUNUGD
+      ZUHEZWQFUGDZUHEZWPWSUHEZUIEZUIEZUJDZUJDZUJDZUKGZUAHZUBHZXFAULDZDGZUBAUODZ
+      IUMEZJUAXMJZWOXKUAUBXMXMWOXHXMCZXIXMCZKZXKWOXQKZXKXQUCHZXHUPEZXIXEXJDGZUC
+      XLJZKZXRXQYBWOXQUQZXRYAUCXLXRXSXLCZKZYAXTXMCZXPKZUDHZXTUPEZXIXDXJDGZUDXLJ
+      ZKZYFYHYLYFYGXPYFYEXOYGXRYEUQXRXOYEXRXOXPYDURLXSXHXLUSMZXRXPYEXRXOXPYDUTL
+      ZNYFYKUDXLYFYIXLCZKZYKYJXMCZXPKZUEHZYJUPEZXIXCXJDGZUEXLJZKZYQYSUUCYQYRXPY
+      QYPYGYRYFYPUQYFYGYPYNLYIXTXLUSMZYFXPYPYOLZNYQUUBUEXLYQYTXLCZKZUUBUUAXIWPA
+      VADZDEZUUAXIWQUUIDEZRZUUKUUAXIWSUUIDEZRZUUJUUMRZVBZVBZUUQUUHUULUUNUUOUUJU
+      UKUUMVCVDOUUHUUBUULUUAXIXBXJDGZVBZUUQUUHWOWPICZWQICZXBICZVGZKZUUAXMCZXPKZ
+      KUUBUUSPUUHUVDUVFUUHWOUVCYQWOUUGYFWOYPXRWOYEWOWOXQWOVHZLZLZLZLZUUHUUTUVAU
+      VBUUTUUHUFICUUTVEUFVFQZOZUVAUUHUNICUVAVIUNVFQZOZUVBUUHWTICZXAICZWTVJDZICU
+      VBUVAWSICZUVPUVNFICUVSVKFVFQZWQWSVLSUUTUVSUVQUVLUVTWPWSVLSZUVRWQWSVMEZIUV
+      AUVSUVRUWBRUVNUVTWQWSVNSUVAUVSUWBICUVNUVTWQWSVOSVPWTXAVQVRZOVSNUUHUVEXPUU
+      HUUGYRUVEYQUUGUQYQYRUUGUUELYTYJXLUSMYQXPUUGUUFLNZNWPUUAWQXBXIBAVTWAUUHUUR
+      UUPUULUUHUURUUNUUAXIXAXJDGZVBZUUPUUHWOUVAUVSUVQVGZKZUVFKUURUWFPUUHUWHUVFU
+      UHWOUWGUVKUUHUVAUVSUVQUVOUVSUUHUVTOZUVQUUHUWAOVSNUWDNWQUUAWSXAXIBAVTWAUUH
+      UWEUUOUUNUUHUWEUVFUUOKZUUOUUHWOUUTUVSUWEUWJPUVKUVMUWIWPUUAWSXIBAWBWCUUHUV
+      FUUOUWDWDWEWFWGWFWGTWINYQWOXCICZYKUUDPUVJUWKYQWRICZUVBWRVJDZICUWKUUTUVAUW
+      LUVLUVNWPWQVLSUWCUWMWPWQVMEZIUUTUVAUWMUWNRUVLUVNWPWQVNSUUTUVAUWNICUVLUVNW
+      PWQVOSVPWRXBVQVRZOXCYJXIBAUEWHMTWINYFWOXDICZYAYMPUVIUWPYFUWKUWPUWOXCWJQZO
+      XDXTXIBAUDWHMTWINXRWOXEICZXKYCPUVHUWRXRUWPUWRUWQXDWJQOXEXHXIBAUCWHMTVDWKW
+      OWOXFFWLDCZXGXNPUVGUWSWOWMOXFUBFBAUAWNMT $.
+  $}
+
+  ${
+    $d b f u x y z W $.
+    $( The equality axiom ~ eqthnadd , the compatibility of addition with
+       equality, is true in every semiring, where equality is interpreted by
+       equality.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmadd $p |- ( W e. SRing -> W |=n ( A.n ` ( A.n ` ( A.n ` ( A.n ` (
+        ( ( BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) )
+        ->n ( ( ( BVar ` 3 ) +n ( BVar ` 1 ) ) =n ( ( BVar ` 2 ) +n ( BVar ` 0
+        ) ) ) ) ) ) ) ) ) ) $=
+      ( csrg wcel cfv co wbr cv cn0 wral wa adantr syl2anc wceq wi ax-mp mpbird
+      jca a1i wb mp2an vb vf vx vy vz vu c3 cbvar c2 ceqn c1 cc0 cpln cimn caln
+      cmodn csatn cbs cmap cconsn simpld consncl simprd ctvaln cplusg oveq12 ex
+      simpr id 3nn0 tcbvarcl 1nn0 tvalnpln syl3anc 2nn0 0nn0 eqeq12d imbi2d w3a
+      cfneg fceqnn0 cn tcplnnn nnnn0i cnen fnegeq fcnenn0 eqeltri rznimnn0 3jca
+      mp3an eqthnmimeq satneqb biantrurd bitr4d bitrd ralrimiva satnalb fcalnn0
+      syl ralrimivv csform eqthnaddsf modnsform ) ABCZAUGUHDZUIUHDZUJEZUKUHDZUL
+      UHDZUJEZXFXIUMEZXGXJUMEZUJEZUNEZUNEZUODZUODZUODZUODZUPFZUAGZUBGZXTAUQDZDF
+      ZUBAURDZHUSEZIUAYGIZXEYEUAUBYGYGXEYBYGCZYCYGCZJZYEXEYKJZYEYKUCGZYBUTEZYCX
+      SYDDFZUCYFIZJZYLYKYPXEYKVHZYLYOUCYFYLYMYFCZJZYOYNYGCZYJJZUDGZYNUTEZYCXRYD
+      DFZUDYFIZJZYTUUBUUFYTUUAYJYTYSYIUUAYLYSVHYLYIYSYLYIYJYRVAKYMYBYFVBLZYLYJY
+      SYLYIYJYRVCKZQYTUUEUDYFYTUUCYFCZJZUUEUUDYGCZYJJZUEGZUUDUTEZYCXQYDDFZUEYFI
+      ZJZUUKUUMUUQUUKUULYJUUKUUJUUAUULYTUUJVHYTUUAUUJUUHKUUCYNYFVBLZYTYJUUJUUIK
+      ZQUUKUUPUEYFUUKUUNYFCZJZUUPUUOYGCZYJJZUFGZUUOUTEZYCXPYDDFZUFYFIZJZUVBUVDU
+      VHUVBUVCYJUVBUVAUULUVCUUKUVAVHUUKUULUVAUUSKUUNUUDYFVBLZUUKYJUVAUUTKZQUVBU
+      VGUFYFUVBUVEYFCZJZUVGUVFYCXFAVDDZDEZUVFYCXGUVNDEZMZUVFYCXIUVNDEZUVFYCXJUV
+      NDEZMZUVFYCXLUVNDEZUVFYCXMUVNDEZMZNZNZUVMUWEUVQUVTUVOUVRAVEDZEZUVPUVSUWFE
+      ZMZNZNZUWKUVMUVQUVTUWIUVOUVPUVRUVSUWFVFVGRUVMUWDUWJUVQUVMUWCUWIUVTUVMUWAU
+      WGUWBUWHUVMXEUVFYGCZYJJZXFHCZXIHCZJUWAUWGMUVBXEUVLUUKXEUVAYTXEUUJYLXEYSXE
+      XEYKXEVIZKZKZKZKZKZUVMUWLYJUVMUVLUVCUWLUVBUVLVHUVBUVCUVLUVJKUVEUUOYFVBLUV
+      BYJUVLUVKKQZUVMUWNUWOUWNUVMUGHCUWNVJUGVKOZRZUWOUVMUKHCUWOVLUKVKOZRZQXFUVF
+      XIYCBAVMVNUVMXEUWMXGHCZXJHCZJUWBUWHMUXAUXBUVMUXGUXHUXGUVMUIHCUXGVOUIVKOZR
+      ZUXHUVMULHCUXHVPULVKOZRZQXGUVFXJYCBAVMVNVQVRVRPUVMUVGUVQUVFYCXOYDDFZNZUWE
+      UVMXEUWNUXGXOHCZVSZJZUWMJUVGUXNSUVMUXQUWMUVMXEUXPUXAUVMUWNUXGUXOUXDUXJUXO
+      UVMXKHCZXNHCZXKVTDZHCUXOUWOUXHUXRUXEUXKXIXJWATXLHCZXMHCZUXSXLUWNUWOXLWBCU
+      XCUXEXFXIWCTWDZXMUXGUXHXMWBCUXIUXKXGXJWCTWDZXLXMWATZUXTXIXJWEEZHUWOUXHUXT
+      UYFMUXEUXKXIXJWFTUWOUXHUYFHCUXEUXKXIXJWGTWHXKXNWIWKZRWJQUXBQXFUVFXGXOYCBA
+      WLWTUVMUXMUWDUVQUVMUXMUVTUVFYCXNYDDFZNZUWDUVMXEUWOUXHUXSVSZJZUWMJUXMUYISU
+      VMUYKUWMUVMXEUYJUXAUVMUWOUXHUXSUXFUXLUXSUVMUYERWJQUXBQXIUVFXJXNYCBAWLWTUV
+      MUYHUWCUVTUVMUYHUWMUWCJZUWCUVMXEUYAUYBUYHUYLSUXAUYAUVMUYCRUYBUVMUYDRXLUVF
+      XMYCBAWMVNUVMUWMUWCUXBWNWOVRWPVRWPPWQQUVBXEXPHCZUUPUVISUWTUYMUVBXHHCZUXOX
+      HVTDZHCUYMUWNUXGUYNUXCUXIXFXGWATUYGUYOXFXGWEEZHUWNUXGUYOUYPMUXCUXIXFXGWFT
+      UWNUXGUYPHCUXCUXIXFXGWGTWHXHXOWIWKZRXPUUOYCBAUFWRLPWQQUUKXEXQHCZUUEUURSUW
+      SUYRUUKUYMUYRUYQXPWSOZRXQUUDYCBAUEWRLPWQQYTXEXRHCZYOUUGSUWRUYTYTUYRUYTUYS
+      XQWSOZRXRYNYCBAUDWRLPWQQYLXEXSHCZYEYQSUWQVUBYLUYTVUBVUAXRWSORXSYBYCBAUCWR
+      LPVGXAXEXEXTULXBDCZYAYHSUWPVUCXEXCRXTUBULBAUAXDLP $.
+  $}
+
+  ${
+    $d b f u x y z W $.
+    $( The equality axiom ~ eqthnmul , the compatibility of multiplication
+       with equality, is true in every semiring, where equality is interpreted
+       by equality.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmmul $p |- ( W e. SRing -> W |=n ( A.n ` ( A.n ` ( A.n ` ( A.n ` (
+        ( ( BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) )
+        ->n ( ( ( BVar ` 3 ) .n ( BVar ` 1 ) ) =n ( ( BVar ` 2 ) .n ( BVar ` 0
+        ) ) ) ) ) ) ) ) ) ) $=
+      ( csrg wcel cfv co wbr cv cn0 wral wa adantr syl2anc wceq wi ax-mp mpbird
+      jca a1i wb mp2an vb vf vx vy vz vu c3 cbvar c2 ceqn c1 cc0 cmun cimn caln
+      cmodn csatn cbs cconsn simpr simpld consncl simprd ctvaln cmulr oveq12 ex
+      cmap id 3nn0 tcbvarcl 1nn0 tvalnmun syl3anc 2nn0 eqeq12d imbi2d w3a cfneg
+      0nn0 fceqnn0 cn tcmunnn nnnn0i cnen fnegeq fcnenn0 eqeltri rznimnn0 mp3an
+      eqthnmimeq syl satneqb biantrurd bitr4d bitrd ralrimiva satnalb ralrimivv
+      3jca fcalnn0 csform eqthnmulsf modnsform ) ABCZAUGUHDZUIUHDZUJEZUKUHDZULU
+      HDZUJEZXFXIUMEZXGXJUMEZUJEZUNEZUNEZUODZUODZUODZUODZUPFZUAGZUBGZXTAUQDZDFZ
+      UBAURDZHVHEZIUAYGIZXEYEUAUBYGYGXEYBYGCZYCYGCZJZYEXEYKJZYEYKUCGZYBUSEZYCXS
+      YDDFZUCYFIZJZYLYKYPXEYKUTZYLYOUCYFYLYMYFCZJZYOYNYGCZYJJZUDGZYNUSEZYCXRYDD
+      FZUDYFIZJZYTUUBUUFYTUUAYJYTYSYIUUAYLYSUTYLYIYSYLYIYJYRVAKYMYBYFVBLZYLYJYS
+      YLYIYJYRVCKZQYTUUEUDYFYTUUCYFCZJZUUEUUDYGCZYJJZUEGZUUDUSEZYCXQYDDFZUEYFIZ
+      JZUUKUUMUUQUUKUULYJUUKUUJUUAUULYTUUJUTYTUUAUUJUUHKUUCYNYFVBLZYTYJUUJUUIKZ
+      QUUKUUPUEYFUUKUUNYFCZJZUUPUUOYGCZYJJZUFGZUUOUSEZYCXPYDDFZUFYFIZJZUVBUVDUV
+      HUVBUVCYJUVBUVAUULUVCUUKUVAUTUUKUULUVAUUSKUUNUUDYFVBLZUUKYJUVAUUTKZQUVBUV
+      GUFYFUVBUVEYFCZJZUVGUVFYCXFAVDDZDEZUVFYCXGUVNDEZMZUVFYCXIUVNDEZUVFYCXJUVN
+      DEZMZUVFYCXLUVNDEZUVFYCXMUVNDEZMZNZNZUVMUWEUVQUVTUVOUVRAVEDZEZUVPUVSUWFEZ
+      MZNZNZUWKUVMUVQUVTUWIUVOUVPUVRUVSUWFVFVGRUVMUWDUWJUVQUVMUWCUWIUVTUVMUWAUW
+      GUWBUWHUVMXEUVFYGCZYJJZXFHCZXIHCZJUWAUWGMUVBXEUVLUUKXEUVAYTXEUUJYLXEYSXEX
+      EYKXEVIZKZKZKZKZKZUVMUWLYJUVMUVLUVCUWLUVBUVLUTUVBUVCUVLUVJKUVEUUOYFVBLUVB
+      YJUVLUVKKQZUVMUWNUWOUWNUVMUGHCUWNVJUGVKOZRZUWOUVMUKHCUWOVLUKVKOZRZQXFUVFX
+      IYCBAVMVNUVMXEUWMXGHCZXJHCZJUWBUWHMUXAUXBUVMUXGUXHUXGUVMUIHCUXGVOUIVKOZRZ
+      UXHUVMULHCUXHVTULVKOZRZQXGUVFXJYCBAVMVNVPVQVQPUVMUVGUVQUVFYCXOYDDFZNZUWEU
+      VMXEUWNUXGXOHCZVRZJZUWMJUVGUXNSUVMUXQUWMUVMXEUXPUXAUVMUWNUXGUXOUXDUXJUXOU
+      VMXKHCZXNHCZXKVSDZHCUXOUWOUXHUXRUXEUXKXIXJWATXLHCZXMHCZUXSXLUWNUWOXLWBCUX
+      CUXEXFXIWCTWDZXMUXGUXHXMWBCUXIUXKXGXJWCTWDZXLXMWATZUXTXIXJWEEZHUWOUXHUXTU
+      YFMUXEUXKXIXJWFTUWOUXHUYFHCUXEUXKXIXJWGTWHXKXNWIWJZRWTQUXBQXFUVFXGXOYCBAW
+      KWLUVMUXMUWDUVQUVMUXMUVTUVFYCXNYDDFZNZUWDUVMXEUWOUXHUXSVRZJZUWMJUXMUYISUV
+      MUYKUWMUVMXEUYJUXAUVMUWOUXHUXSUXFUXLUXSUVMUYERWTQUXBQXIUVFXJXNYCBAWKWLUVM
+      UYHUWCUVTUVMUYHUWMUWCJZUWCUVMXEUYAUYBUYHUYLSUXAUYAUVMUYCRUYBUVMUYDRXLUVFX
+      MYCBAWMVNUVMUWMUWCUXBWNWOVQWPVQWPPWQQUVBXEXPHCZUUPUVISUWTUYMUVBXHHCZUXOXH
+      VSDZHCUYMUWNUXGUYNUXCUXIXFXGWATUYGUYOXFXGWEEZHUWNUXGUYOUYPMUXCUXIXFXGWFTU
+      WNUXGUYPHCUXCUXIXFXGWGTWHXHXOWIWJZRXPUUOYCBAUFWRLPWQQUUKXEXQHCZUUEUURSUWS
+      UYRUUKUYMUYRUYQXPXAOZRXQUUDYCBAUEWRLPWQQYTXEXRHCZYOUUGSUWRUYTYTUYRUYTUYSX
+      QXAOZRXRYNYCBAUDWRLPWQQYLXEXSHCZYEYQSUWQVUBYLUYTVUBVUAXRXAORXSYBYCBAUCWRL
+      PVGWSXEXEXTULXBDCZYAYHSUWPVUCXEXCRXTUBULBAUAXDLP $.
+  $}
+
+  ${
+    $d b f u x y z W $.
+    $( The equality axiom ~ eqthnlt , the compatibility of the order with
+       equality, is true in every semiring, where equality is interpreted by
+       equality.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmlt $p |- ( W e. SRing -> W |=n ( A.n ` ( A.n ` ( A.n ` ( A.n ` (
+        ( ( BVar ` 3 ) =n ( BVar ` 2 ) ) ->n ( ( ( BVar ` 1 ) =n ( BVar ` 0 ) )
+        ->n ( ( ( BVar ` 3 ) <n ( BVar ` 1 ) ) ->n ( ( BVar ` 2 ) <n ( BVar ` 0
+        ) ) ) ) ) ) ) ) ) ) $=
+      ( csrg wcel cfv co cc0 wbr cv cn0 wral wa adantr syl2anc jca wi a1i ax-mp
+      wb mp2an mpbird vb vf vx vy vz vu c3 cbvar c2 ceqn c1 cltn cimn cmodn cbs
+      caln csatn cmap cconsn simpr simpld simprd ctvaln wceq cplt breq12 biimpd
+      consncl ex w3a id 3nn0 tcbvarcl 2nn0 cfneg 1nn0 0nn0 fceqnn0 cnltn fneglt
+      fcltnn0 fcnltnn0 eqeltri rznimnn0 cnen fnegeq fcnenn0 3jca eqthnmimeq syl
+      mp3an eqthnmimlt satnltb syl3anc biantrurd bitr4d bitrd ralrimiva satnalb
+      imbi2d fcalnn0 ralrimivv csform eqthnltsf modnsform ) ABCZAUGUHDZUIUHDZUJ
+      EZUKUHDZFUHDZUJEZXGXJULEZXHXKULEZUMEZUMEZUMEZUPDZUPDZUPDZUPDZUNGZUAHZUBHZ
+      YAAUQDZDGZUBAUODZIUREZJUAYHJZXFYFUAUBYHYHXFYCYHCZYDYHCZKZYFXFYLKZYFYLUCHZ
+      YCUSEZYDXTYEDGZUCYGJZKZYMYLYQXFYLUTZYMYPUCYGYMYNYGCZKZYPYOYHCZYKKZUDHZYOU
+      SEZYDXSYEDGZUDYGJZKZUUAUUCUUGUUAUUBYKUUAYTYJUUBYMYTUTYMYJYTYMYJYKYSVALYNY
+      CYGVHMZYMYKYTYMYJYKYSVBLZNUUAUUFUDYGUUAUUDYGCZKZUUFUUEYHCZYKKZUEHZUUEUSEZ
+      YDXRYEDGZUEYGJZKZUULUUNUURUULUUMYKUULUUKUUBUUMUUAUUKUTUUAUUBUUKUUILUUDYOY
+      GVHMZUUAYKUUKUUJLZNUULUUQUEYGUULUUOYGCZKZUUQUUPYHCZYKKZUFHZUUPUSEZYDXQYED
+      GZUFYGJZKZUVCUVEUVIUVCUVDYKUVCUVBUUMUVDUULUVBUTUULUUMUVBUUTLUUOUUEYGVHMZU
+      ULYKUVBUVALZNUVCUVHUFYGUVCUVFYGCZKZUVHUVGYDXGAVCDZDEZUVGYDXHUVODEZVDZUVGY
+      DXJUVODEZUVGYDXKUVODEZVDZUVPUVSAVEDZGZUVQUVTUWBGZOZOZOZUWGUVNUVRUWAUWEUVR
+      UWAKUWCUWDUVPUVQUVSUVTUWBVFVGVIPUVNUVHUVRUVGYDXPYEDGZOZUWGUVNXFXGICZXHICZ
+      XPICZVJZKZUVGYHCZYKKZKUVHUWIRUVNUWNUWPUVNXFUWMUVCXFUVMUULXFUVBUUAXFUUKYMX
+      FYTXFXFYLXFVKZLZLZLZLZLZUVNUWJUWKUWLUWJUVNUGICUWJVLUGVMQZPZUWKUVNUIICUWKV
+      NUIVMQZPZUWLUVNXLICZXOICZXLVODZICUWLXJICZXKICZUXGUKICUXJVPUKVMQZFICUXKVQF
+      VMQZXJXKVRSXMICZXNICZXMVODZICUXHUWJUXJUXNUXCUXLXGXJWASUWKUXKUXOUXEUXMXHXK
+      WASZUXPXGXJVSEZIUWJUXJUXPUXRVDUXCUXLXGXJVTSUWJUXJUXRICUXCUXLXGXJWBSWCXMXN
+      WDWKZUXIXJXKWEEZIUXJUXKUXIUXTVDUXLUXMXJXKWFSUXJUXKUXTICUXLUXMXJXKWGSWCXLX
+      OWDWKZPWHNUVNUWOYKUVNUVMUVDUWOUVCUVMUTUVCUVDUVMUVKLUVFUUPYGVHMUVCYKUVMUVL
+      LNZNXGUVGXHXPYDBAWIWJUVNUWHUWFUVRUVNUWHUWAUVGYDXOYEDGZOZUWFUVNXFUXJUXKUXH
+      VJZKZUWPKUWHUYDRUVNUYFUWPUVNXFUYEUXBUVNUXJUXKUXHUXJUVNUXLPZUXKUVNUXMPZUXH
+      UVNUXSPWHNUYBNXJUVGXKXOYDBAWIWJUVNUYCUWEUWAUVNUYCUWCUVGYDXNYEDGZOZUWEUVNX
+      FUWJUXJUXOVJZKZUWPKUYCUYJRUVNUYLUWPUVNXFUYKUXBUVNUWJUXJUXOUXDUYGUXOUVNUXQ
+      PWHNUYBNXGUVGXJXNYDBAWLWJUVNUYIUWDUWCUVNUYIUWPUWDKZUWDUVNXFUWKUXKUYIUYMRU
+      XBUXFUYHXHUVGXKYDBAWMWNUVNUWPUWDUYBWOWPWTWQWTWQWTWQTWRNUVCXFXQICZUUQUVJRU
+      XAUYNUVCXIICZUWLXIVODZICUYNUWJUWKUYOUXCUXEXGXHVRSUYAUYPXGXHWEEZIUWJUWKUYP
+      UYQVDUXCUXEXGXHWFSUWJUWKUYQICUXCUXEXGXHWGSWCXIXPWDWKZPXQUUPYDBAUFWSMTWRNU
+      ULXFXRICZUUFUUSRUWTUYSUULUYNUYSUYRXQXAQZPXRUUEYDBAUEWSMTWRNUUAXFXSICZYPUU
+      HRUWSVUAUUAUYSVUAUYTXRXAQZPXSYOYDBAUDWSMTWRNYMXFXTICZYFYRRUWRVUCYMVUAVUCV
+      UBXSXAQPXTYCYDBAUCWSMTVIXBXFXFYAFXCDCZYBYIRUWQVUDXFXDPYAUBFBAUAXEMT $.
+  $}
+
+  ${
+    $d p W $.
+    $( Every semiring is a model of the equality axioms ~ df-eqthn .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmall $p |- ( W e. SRing -> A. p e. EQn W |=n p ) $=
+      ( wcel cmodn wbr ceqthn cbvar cfv ceqn caln wceq cimn w3o cpln cmun breq2
+      co cltn syl5ibrcom 3jaod csrg cv c1 c2 c3 wo eqthnel eqthnmrefl eqthnmsym
+      cc0 eqthnmtr eqthnmadd eqthnmmul eqthnmlt jaod syl5 ralrimiv ) AUACZABUBZ
+      DEZBFUSFCUSUJGHZVAIQJHZKZUSUCGHZVAIQZVAVDIQLQJHJHZKZUSUDGHZVDIQVEVHVAIQLQ
+      LQJHJHJHZKZMZUSUEGHZVHIQZVEVLVDNQVHVANQIQLQLQJHJHJHJHZKZUSVMVEVLVDOQVHVAO
+      QIQLQLQJHJHJHJHZKZUSVMVEVLVDRQVHVARQLQLQLQJHJHJHJHZKZMZUFURUTUSUGURVKUTVT
+      URVCUTVGVJURUTVCAVBDEAUHUSVBADPSURUTVGAVFDEAUIUSVFADPSURUTVJAVIDEAUKUSVIA
+      DPSTURVOUTVQVSURUTVOAVNDEAULUSVNADPSURUTVQAVPDEAUMUSVPADPSURUTVSAVRDEAUNU
+      SVRADPSTUOUPUQ $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $d x y N $.
+    $( In the standard model of arithmetic, the formula ~ df-born at ` N `
+       holds of a value ` A ` of the bound variable of index zero exactly when
+       ` A ` is less than ` N ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznmborstd $p |- ( ( A e. NN0 /\ ( B e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m
+        NN0 ) ) /\ N e. NN0 ) -> ( ( A Consn B ) ( ( Satn ` ( CCfld |`s NN0 ) )
+        ` ( BOrn ` N ) ) F <-> A < N ) ) $=
+      ( cn0 wcel co wa cborn cfv wbr clt wb cc0 wceq fveq2d breqd syl syl2anc
+      wi vx vy cconsn ccnfld cress csatn cv c1 caddc fveq2 breq2 bibi12d imbi2d
+      cmap wn cbotn0 cvv ovex satnbotb ax-mp born0 fveq2i breqi mtbir a1i simpl
+      nn0nlt0 2falsed wo cbvar ceqn corn adantr bornp1 csform sformss bornsform
+      cnumn sselid 0nn0 tcbvarcl numnnn0 fceqnn0 satnorb syl3anc mpd ctvaln cbs
+      simpr satneqb simpld simprd consncl stdnmap eleqtrdi jca biantrurd bitr4d
+      tvalnbvar consn0 eqtrd stdnnumstd eqeq12d bitrd 3bitrd cle cr nn0re leloe
+      orbi12d nn0leltp1 bitr3d ex nn0ind impcom 3impa ) AEFZBEEUNGZFZCXRFZHZDEF
+      ZABUCGZCDIJZUDEUEGZUFJZJZKZADLKZMZYBXQYAHZYJYKYCCUAUGZIJZYFJZKZAYLLKZMZTY
+      KYCCNIJZYFJZKZANLKZMZTYKYCCUBUGZIJZYFJZKZAUUCLKZMZTZYKYCCUUCUHUIGZIJZYFJZ
+      KZAUUJLKZMZTZYKYJTUAUBDYLNOZYQUUBYKUUQYOYTYPUUAUUQYNYSYCCUUQYMYRYFYLNIUJP
+      QYLNALUKULUMYLUUCOZYQUUHYKUURYOUUFYPUUGUURYNUUEYCCUURYMUUDYFYLUUCIUJPQYLU
+      UCALUKULUMYLUUJOZYQUUOYKUUSYOUUMYPUUNUUSYNUULYCCUUSYMUUKYFYLUUJIUJPQYLUUJ
+      ALUKULUMYLDOZYQYJYKUUTYOYHYPYIUUTYNYGYCCUUTYMYDYFYLDIUJPQYLDALUKULUMYKYTU
+      UAYTUOYKYTYCCUPYFJZKZYEUQFZUVBUOUDEUEURZYCCUQYEUSUTYCCYSUVAYRUPYFVAVBVCVD
+      VEYKXQUUAUOXQYAVFAVGRVHUUCEFZUUIUUPUVEUUIHZYKUUOUVFYKHZUUMUUGAUUCOZVIZUUN
+      UVGUUMYCCUUDNVJJZUUCVRJZVKGZVLGZYFJZKZUUFYCCUVLYFJKZVIZUVIUVGUULUVNYCCUVG
+      UUKUVMYFUVGUVEUUKUVMOUVFUVEYKUVEUUIVFVMZUUCVNRPQUVGUVCUUDEFUVLEFZUVOUVQMU
+      VCUVGUVDVEZUVGUHVOJZEUUDUHVPUVGUVEUUDUWAFUVRUUCVQRVSUVGUVJEFZUVKEFZUVSUWB
+      UVGNEFZUWBVTNWAUTVEZUVGUVEUWCUVRUUCWBRZUVJUVKWCSUUDYCUVLCUQYEWDWEUVGUUFUU
+      GUVPUVHUVGYKUUHUVFYKWIZUVFUUIYKUVEUUIWIVMWFUVGUVPYCCUVJYEWGJZJGZYCCUVKUWH
+      JGZOZUVHUVGUVPYCYEWHJEUNGZFZCUWLFZHZUWKHZUWKUVGUVCUWBUWCUVPUWPMUVTUWEUWFU
+      VJYCUVKCUQYEWJWEUVGUWOUWKUVGUWMUWNUVGYCXRUWLUVGXQXSYCXRFZUVGXQYAUWGWKZUVG
+      XSXTUVGXQYAUWGWLZWKZABEWMSZWNWOUVGCXRUWLUVGXSXTUWSWLZWNWOWPZWQWRUVGUWIAUW
+      JUUCUVGUWINYCJZAUVGUVCUWOUWDUWIUXDOUVTUXCUWDUVGVTVENYCCUQYEWSWEUVGXQXSUXD
+      AOUWRUWTABEXRWTSXAUVGUWQXTHUVEUWJUUCOUVGUWQXTUXAUXBWPUVRYCCUUCXBSXCXDXJXE
+      UVGAUUCXFKZUVIUUNUVGAXGFZUUCXGFZUXEUVIMUVGXQUXFUWRAXHRUVGUVEUXGUVRUUCXHRA
+      UUCXISUVGXQUVEUXEUUNMUWRUVRAUUCXKSXLXDXMXMXNXOXP $.
+  $}
+
+  ${
+    $d b f x N $.
+    $( The axiom ~ rznbor of Cobham's theory, saying that the elements below
+       the numeral of ` N ` are the smaller numerals, is true in the standard
+       model of arithmetic.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznmbor $p |- ( N e. NN0 -> ( CCfld |`s NN0 ) |=n ( A.n ` ( ( ( ( BVar
+        ` 0 ) <n ( Numn ` N ) ) ->n ( BOrn ` N ) ) /\n ( ( BOrn ` N ) ->n ( (
+        BVar ` 0 ) <n ( Numn ` N ) ) ) ) ) ) $=
+      ( vx cn0 wcel co cc0 cfv wbr cv wa jca cvv a1i adantr syl syl3anc syl2anc
+      wb c1 mpbird vf vb ccnfld cress cbvar cnumn cltn cborn cimn cann cmodn id
+      caln rznborsf cmap csatn cconsn wral simpr simpld stdnmap eleqtrdi simprd
+      cbs wi ctvaln cplt ovex 0nn0 tcbvarcl ax-mp simpl numnnn0 satnltb stdnbas
+      eleqtrrdi consncl biantrurd bitr4d wceq tvalnbvar consn0 eqtrd stdnnumstd
+      breq12d stdnlt 3bitrd rznmborstd biimpd csform csterm 0lt1 1nn0 stermbvar
+      mp2an mpbir numnsterm sformlt bornsform eqthnmim biimprd lkndimcln sselid
+      clt sformss satnanb ralrimiva fcannn0 satnalb 2thd stdnmodn ) ACDZUCCUDEZ
+      FUEGZAUFGZUGEZAUHGZUIEZXQXPUIEZUJEZUMGZUKHXLXLULXLXLYAUAFUBAUNXLUBIZCCUOE
+      ZDZUAIZYCDZJZJZYBYEYAXMUPGZGHZXLYHYJYBXMVDGZCUOEZDZYEYLDZJZBIZYBUQEZYEXTY
+      IGHZBYKURZJZYHYOYSYHYMYNYHYBYCYLYHYDYFXLYGUSZUTZVAVBYHYEYCYLYHYDYFUUAVCZV
+      AVBZKYHYRBYKYHYPYKDZJZYRYQYEXRYIGHZYQYEXSYIGHZJZUUFUUGUUHUUFUUGYQYEXPYIGH
+      ZYQYEXQYIGHZVEZUUFUUJUUKUUFUUJYPAXDHZUUKUUFUUJYQYEXNXMVFGZGEZYQYEXOUUNGEZ
+      XMVGGZHZYPAUUQHZUUMUUFUUJYQYLDZYNJZUURJZUURUUFXMLDZXNCDZXOCDZUUJUVBRYHUVC
+      UUEUVCYHUCCUDVHMZNZYHUVDUUEUVDYHFCDZUVDVIFVJVKMZNYHUVEUUEYHXLUVEXLYGVLZAV
+      MOZNXNYQXOYELXMVNPUUFUVAUURUUFUUTYNUUFYQYCYLUUFYPCDZYDYQYCDZUUFYPYKCYHUUE
+      USVOVPZYHYDUUEUUBNZYPYBCVQQZVAVBYHYNUUEUUDNKZVRVSUUFUUOYPUUPAUUQUUFUUOFYQ
+      GZYPUUFUVCUVAUVHUUOUVRVTUVGUVQUVHUUFVIMFYQYELXMWAPUUFUVLYDUVRYPVTUVNUVOYP
+      YBCYCWBQWCUUFUVMYFJXLUUPAVTUUFUVMYFUVPYHYFUUEUUCNKYHXLUUEUVJNZYQYEAWDQWEU
+      UFUVLXLUUSUUMRUVNUVSYPAWFQWGUUFUVLYGXLUUKUUMRUVNYHYGUUEUUANUVSYPYBYEAWHPV
+      SZWIUUFUVCXPSWJGZDZXQUWADZJZJZUVAJUUGUULRUUFUWEUVAUUFUVCUWDUVGYHUWDUUEYHU
+      WBUWCYHUWBXNSWKGZDZXOUWFDZJZYHUWGUWHUWGYHUWGFSXDHZWLSCDZUVHUWGUWJRWMVIFSW
+      NWOWPMYHXLUWKUWHUVJUWKYHWMMZSAWQQKYHUWKUVDUVEUWBUWIRUWLUVIUVKXNXOSWRPTZYH
+      XLUWCUVJAWSOZKNKUVQKXPYQXQYESLXMWTOTUUFUUHUUKUUJVEZUUFUUJUUKUVTXAUUFUVCUW
+      CUWBJZJZUVAJUUHUWORUUFUWQUVAUUFUVCUWPUVGYHUWPUUEYHUWCUWBUWNUWMKNKUVQKXQYQ
+      XPYESLXMWTOTKUUFUVCXRCDZXSCDZYRUUIRUVGYHUWRUUEYHUWACXRSXEZYHUWBUWCXRUWADU
+      WMUWNXPXQSXBQXCZNYHUWSUUEYHUWACXSUWTYHUWCUWBXSUWADUWNUWMXQXPSXBQXCZNXRYQX
+      SYELXMXFPTXGKYHUVCXTCDZYJYTRUVFYHUWRUWSUXCUXAUXBXRXSXHQXTYBYELXMBXIQTUVJX
+      JXKT $.
+  $}
+
+  ${
+    $d m n p $.
+    $( The standard model of arithmetic is a model of Cobham's theory ~
+       df-rzn .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznmstd $p |- A. p e. R0n ( CCfld |`s NN0 ) |=n p $=
+      ( vm vn cn0 co cv cmodn wbr wcel ceqthn cnumn wceq wrex wo breq2 biimprcd
+      cfv wi syl jaoi cress crzn cpln caddc ceqn cmun cmul cc0 cbvar cltn cborn
+      ccnfld cimn cann caln rznel csrg nn0srg eqthnmall ax-mp rspec wa stdnmpln
+      wral rexlimivv stdnmmun rznmbor rexlimiv rgen ) ULDUAEZAFZGHZAUBVKUBIVKJI
+      ZVKBFZKQZCFZKQZUCEVNVPUDEKQUEEZLZCDMBDMZNZVKVOVQUFEVNVPUGEKQUEEZLZCDMBDMZ
+      VKUHUIQVQUJEZVPUKQZUMEWFWEUMEUNEUOQZLZCDMZNZNVLVKBCUPWAVLWJVMVLVTVLAJVJUQ
+      IVLAJVDURVJAUSUTVAVSVLBCDDVNDIVPDIZVBZVJVRGHZVSVLRVNVPVCVSVLWMVKVRVJGOPSV
+      ETWDVLWIWCVLBCDDWLVJWBGHZWCVLRVNVPVFWCVLWNVKWBVJGOPSVEWHVLCDWKVJWGGHZWHVL
+      RVPVGWHVLWOVKWGVJGOPSVHTTSVI $.
+  $}
+
+  ${
+    $d p A $.
+    $( Soundness of Cobham's theory ~ df-rzn for the standard model:  every
+       formula provable from it is true in the standard model of arithmetic.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rznmsnd $p |- ( R0n |-n A -> ( CCfld |`s NN0 ) |=n A ) $=
+      ( vp ccnfld cn0 cress co csrg wcel crzn cc0 csform cfv wss cmodn wbr wral
+      cv cprvn wi nn0srg rznss rznmstd prvnsnd mp3an ) CDEFZGHIJKLMUEBQNOBIPIAR
+      OUEANOSTUABUBAIUEBUCUD $.
+  $}
+
+  ${
+    $( Cobham's theory ~ df-rzn is consistent:  it does not prove the false
+       formula, because the standard model of arithmetic is a model of it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rznmcon $p |- -. R0n |-n F.n $=
+      ( vp ccnfld cn0 cress co csrg wcel crzn cc0 csform cfv wss cmodn wbr wral
+      cv cbotn0 cprvn wn nn0srg rznss rznmstd prvnsndcon mp3an ) BCDEZFGHIJKLUE
+      APMNAHOHQRNSTUAAUBHUEAUCUD $.
+  $}
+
+  ${
+    $( The equality axioms ~ df-eqthn are consistent:  they do not prove the
+       false formula, because the standard model of arithmetic is a model of
+       them.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    eqthnmcon $p |- -. EQn |-n F.n $=
+      ( vp ccnfld cn0 cress co csrg wcel ceqthn cc0 csform cfv wss cv cmodn wbr
+      wral cbotn0 cprvn wn nn0srg eqthnss eqthnmall ax-mp prvnsndcon mp3an ) BC
+      DEZFGZHIJKLUFAMNOAHPZHQROSTUAUGUHTUFAUBUCHUFAUDUE $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

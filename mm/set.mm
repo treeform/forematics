@@ -611770,6 +611770,3438 @@ $)
                   ( NN0 X. { ( i ` n ) } ) ) ` k ) ) ) ) } } $.
   $}
 
+  ${
+    $d d h o A $.
+    $d d h o B $.
+    $d d h o F $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o B $.
+    $d d h o F $.
+    $( Lemma for ~ partrecssklnf :  the partial function described by a fuel
+       function ` F ` relates ` A ` to ` B ` when some fuel ` k ` gives the
+       value ` ( B + 1 ) ` at the pair of ` A ` and ` k ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnffubr $p |- ( A { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o
+        e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } B <-> ( ( A e. NN0 /\ B
+        e. NN0 ) /\ E. o e. NN0 ( F ` ( A NCPair o ) ) = ( B + 1 ) ) ) $=
+      ( cv cncpair co cfv c1 caddc wceq cn0 wrex wcel wa copab simpl oveq1d
+      fveq2d simpr eqeq12d rexbidv eqid brab2a ) FGZDGZHIZEJZCGZKLIZMZDNOZAUHHI
+      ZEJZBKLIZMZDNOFCABNNUGNPUKNPQUNQFCRZUGAMZUKBMZQZUMURDNVBUJUPULUQVBUIUOEVB
+      UGAUHHUTVASTUAVBUKBKLUTVAUBTUCUDUSUEUF $.
+  $}
+
+  ${
+    $d p q r F $.
+    $d p q r N $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r N $.
+    $( Lemma for ~ partrecssklnf :  a monotone fuel function keeps a nonzero
+       value when the fuel grows.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmo $p |- ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ ( N e. NN0 /\ K e. NN0 /\ L e. NN0 ) ) -> ( ( ( F ` (
+        N NCPair K ) ) =/= 0 /\ K <_ L ) -> ( F ` ( N NCPair L ) ) = ( F ` ( N
+        NCPair K ) ) ) ) $=
+      ( cn0 wcel cv cncpair co cfv cc0 wne cle wa wceq wi fveq2d w3a wbr oveq1d
+      wral id neeq1d anbi1d eqeq12d imbi12d oveq2d breq1d anbi12d eqeq2d breq2d
+      anbi2d eqeq1d rspc3v impcom ) DHIBHICHIUAGJZFJZKLZAMZNOZUTEJZPUBZQZUSVDKL
+      ZAMZVBRZSZEHUDFHUDGHUDDBKLZAMZNOZBCPUBZQZDCKLZAMZVLRZSZVJVSDUTKLZAMZNOZVE
+      QZDVDKLZAMZWARZSVMBVDPUBZQZWEVLRZSGFEDBCHHHUSDRZVFWCVIWFWJVCWBVEWJVBWANWJ
+      VAVTAWJUSDUTKWJUEZUCTZUFUGWJVHWEVBWAWJVGWDAWJUSDVDKWKUCTWLUHUIUTBRZWCWHWF
+      WIWMWBVMVEWGWMWAVLNWMVTVKAWMUTBDKWMUEZUJTZUFWMUTBVDPWNUKULWMWAVLWEWOUMUIV
+      DCRZWHVOWIVRWPWGVNVMWPVDCBPWPUEZUNUOWPWEVQVLWPWDVPAWPVDCDKWQUJTUPUIUQUR
+      $.
+  $}
+
+  ${
+    $d p q r $.
+    $d p q r F $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r N $.
+    $( Lemma for ~ partrecssklnf :  a monotone fuel function keeps a nonzero
+       value when the fuel ` K ` is replaced by ` ( K + L ) ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfmoadd1 $p |- ( ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` (
+        p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ ( N e. NN0 /\ K e. NN0 /\ L e. NN0 ) ) /\ ( F ` ( N
+        NCPair K ) ) =/= 0 ) -> ( F ` ( N NCPair ( K + L ) ) ) = ( F ` ( N
+        NCPair K ) ) ) $=
+      ( cv cncpair co cfv cc0 wne cle wbr wa cn0 wral wcel syl2anc wi w3a caddc
+      simpr cr simplr simp2d nn0red simp3d nn0addge1 jca simpll simp1d nn0addcl
+      wceq 3jca klnfmo mpd ) GHZFHZIJAKZLMUTEHZNOPUSVBIJAKVAUOUAEQRFQRGQRZDQSZB
+      QSZCQSZUBZPZDBIJAKZLMZPZVJBBCUCJZNOZPZDVLIJAKVIUOZVKVJVMVHVJUDVKBUESVFVMV
+      KBVKVDVEVFVCVGVJUFZUGZUHVKVDVEVFVPUIZBCUJTUKVKVCVDVEVLQSZUBVNVOUAVCVGVJUL
+      VKVDVEVSVKVDVEVFVPUMVQVKVEVFVSVQVRBCUNTUPABVLDEFGUQTUR $.
+  $}
+
+  ${
+    $d p q r $.
+    $d p q r F $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r N $.
+    $( Lemma for ~ partrecssklnf :  a monotone fuel function keeps a nonzero
+       value when the fuel ` K ` is replaced by ` ( L + K ) ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfmoadd2 $p |- ( ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` (
+        p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ ( N e. NN0 /\ K e. NN0 /\ L e. NN0 ) ) /\ ( F ` ( N
+        NCPair K ) ) =/= 0 ) -> ( F ` ( N NCPair ( L + K ) ) ) = ( F ` ( N
+        NCPair K ) ) ) $=
+      ( cv cncpair co cfv cc0 wne cle wbr wa cn0 wral wcel syl2anc wi w3a caddc
+      simpr cr simplr simp2d nn0red simp3d nn0addge2 jca simpll simp1d nn0addcl
+      wceq 3jca klnfmo mpd ) GHZFHZIJAKZLMUTEHZNOPUSVBIJAKVAUOUAEQRFQRGQRZDQSZB
+      QSZCQSZUBZPZDBIJAKZLMZPZVJBCBUCJZNOZPZDVLIJAKVIUOZVKVJVMVHVJUDVKBUESVFVMV
+      KBVKVDVEVFVCVGVJUFZUGZUHVKVDVEVFVPUIZBCUJTUKVKVCVDVEVLQSZUBVNVOUAVCVGVJUL
+      VKVDVEVSVKVDVEVFVPUMVQVKVFVEVSVRVQCBUNTUPABVLDEFGUQTUR $.
+  $}
+
+  ${
+    $d p q r $.
+    $d p q r F $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r N $.
+    $d p q r Y $.
+    $d p q r Z $.
+    $( Lemma for ~ partrecssklnf :  two fuels that give results for the same
+       input under a monotone fuel function give the same result.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffuneq $p |- ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ ( N e. NN0 /\ K e. NN0 /\ L e. NN0 ) /\ ( Y e. NN0 /\
+        Z e. NN0 ) ) -> ( ( ( F ` ( N NCPair K ) ) = ( Y + 1 ) /\ ( F ` ( N
+        NCPair L ) ) = ( Z + 1 ) ) -> Y = Z ) ) $=
+      ( cncpair co cfv cc0 wne wa wceq cn0 wcel jca syl cv cle wbr wi w3a caddc
+      c1 simprl simpl1 simpl2 cn simpl3 simpld nn0p1nn nnne0 eqnetrd klnfmoadd1
+      wral simp1d simp3d simp2d 3jca simprr simprd klnfmoadd2 eqtr3d eqtrd 1cnd
+      nn0cnd addcan2d mpbid ex ) IUAZHUAZJKALZMNVNGUAZUBUCOVMVPJKALVOPUDGQURHQU
+      RIQURZDQRZBQRZCQRZUEZEQRZFQRZOZUEZDBJKALZEUGUFKZPZDCJKALZFUGUFKZPZOZEFPZW
+      EWLOZWGWJPWMWNWGWIWJWNWFWGWIWEWHWKUHZWNDBCUFKJKALZWFWIWNVQWAOZWFMNZOWPWFP
+      WNWQWRWNVQWAVQWAWDWLUIZVQWAWDWLUJZSWNWFWGMWOWNWGUKRZWGMNWNWBXAWNWBWCVQWAW
+      DWLULZUMZEUNTWGUOTUPSABCDGHIUQTWNVQVRVTVSUEZOZWIMNZOWPWIPWNXEXFWNVQXDWSWN
+      VRVTVSWNVRVSVTWTUSWNVRVSVTWTUTWNVRVSVTWTVAVBSWNWIWJMWEWHWKVCZWNWJUKRZWJMN
+      WNWCXHWNWBWCXBVDZFUNTWJUOTUPSACBDGHIVETVFVFXGVGWNEFUGWNEXCVIWNFXIVIWNVHVJ
+      VKVL $.
+  $}
+
+  ${
+    $d o l x y z F $.
+    $d k l p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r l $.
+    $d p q r o $.
+    $d p q r x $.
+    $d p q r y $.
+    $d p q r z $.
+    $( Lemma for ~ klnffun .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffunlem $p |- ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ ( ( x e. NN0 /\ y e. NN0 ) /\ z e. NN0 ) ) -> ( ( E.
+        o e. NN0 ( F ` ( x NCPair o ) ) = ( y + 1 ) /\ E. l e. NN0 ( F ` ( x
+        NCPair l ) ) = ( z + 1 ) ) -> y = z ) ) $=
+      ( cv cncpair co cfv c1 wceq cn0 wrex wa wral wcel caddc cc0 wne wi reeanv
+      cle wbr w3a simpll simplr simpld simprl simprr 3jca jca klnffuneq syl3anc
+      simprd rexlimdvva biimtrrid ) AJZDJZKLEMBJZNUALOZDPQVAIJZKLEMCJZNUALOZIPQ
+      RVDVGRZIPQDPQHJZGJZKLEMZUBUCVJFJZUFUGRVIVLKLEMVKOUDFPSGPSHPSZVAPTZVCPTZRZ
+      VFPTZRZRZVCVFOZVDVGDIPPUEVSVHVTDIPPVSVBPTZVEPTZRZRZVMVNWAWBUHVOVQRVHVTUDV
+      MVRWCUIWDVNWAWBWDVNVOWDVPVQVMVRWCUJZUKZUKVSWAWBULVSWAWBUMUNWDVOVQWDVNVOWF
+      URWDVPVQWEURUOEVBVEVAVCVFFGHUPUQUSUT $.
+  $}
+
+  ${
+    $d o l x y z F $.
+    $d o l x y z p q r $.
+    $d x y z d h o $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $( Lemma for ~ partrecssklnf :  the partial function described by a
+       monotone fuel function is a function.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffun $p |- ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) -> Fun { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E.
+        o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } ) $=
+      ( vx vy vz vl cv cncpair co cfv wa wceq cn0 wcel wrex cc0 wne cle wi wral
+      wbr c1 caddc copab wrel wal relopab a1i simpl klnffubr sylib simprd simpr
+      id oveq2d fveq2d eqeq1d cbvrexvw jca adantl simpld klnffunlem syl2anc mpd
+      wfun ex alrimiv dffun2 sylibr ) FLZELZMNCOZUAUBVPDLZUCUFPVOVRMNCOVQQUDDRU
+      EERUEFRUEZGLZRSALZRSPVTBLZMNCOWAUGUHNQBRTPZGAUIZUJZHLZILZWDUFZWFJLZWDUFZP
+      ZWGWIQZUDZJUKZIUKZHUKZPWDVJVSWEWPWEVSWCGAULUMVSWOHVSWNIVSWMJVSWKWLVSWKPZW
+      FWBMNZCOZWGUGUHNQBRTZWFKLZMNZCOZWIUGUHNZQZKRTZPZWLWKXGVSWKWTXFWKWFRSZWGRS
+      PZWTWKWHXIWTPWHWJUNWFWGABCGUOUPZUQWKWSXDQZBRTZXFWKXHWIRSZPZXLWKWJXNXLPWHW
+      JURWFWIABCGUOUPZUQXKXEBKRWBXAQZWSXCXDXPWRXBCXPWBXAWFMXPUSUTVAVBVCUPVDVEWQ
+      VSXIXMPZXGWLUDVSWKUNWKXQVSWKXIXMWKXIWTXJVFWKXHXMWKXNXLXOVFUQVDVEHIJBCDEFK
+      VGVHVIVKVLVLVLVDHIJWDVMVN $.
+  $}
+
+  ${
+    $d e w F $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o e $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( Lemma for ~ partrecssklnf :  the partial function described by a
+       monotone primitive recursive fuel function belongs to the class of such
+       partial functions.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffuel $p |- ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e. NN0
+        ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) )
+        = ( F ` ( p NCPair q ) ) ) ) -> { <. d , h >. | ( ( d e. NN0 /\ h e.
+        NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } e. { w | E.
+        e e. PrimRec ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( e ` ( p NCPair
+        q ) ) =/= 0 /\ q <_ r ) -> ( e ` ( p NCPair r ) ) = ( e ` ( p NCPair q
+        ) ) ) /\ w = { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0
+        ( e ` ( d NCPair o ) ) = ( h + 1 ) ) } ) } ) $=
+      ( cprimrec wcel cv cncpair co cfv wa wceq cn0 wral wrex cc0 wne cle wi c1
+      wbr caddc copab cab simpl simpr eqid a1i jca fveq1d neeq1d anbi1d eqeq12d
+      imbi12d ralbidv eqeq1d rexbidv anbi2d opabbidv eqeq2d anbi12d syl2anc cvv
+      id rspcev wb cxp nn0ex xpex opabssxp ssexi elabg ax-mp sylibr ) EJKZHLZGL
+      ZMNZEOZUAUBZWBFLZUCUFZPZWAWFMNZEOZWDQZUDZFRSZGRSZHRSZPZWCBLZOZUAUBZWGPZWI
+      WQOZWRQZUDZFRSZGRSZHRSZILZRKCLZRKPZXGDLMNZEOZXHUEUGNZQZDRTZPZICUHZXIXJWQO
+      ZXLQZDRTZPZICUHZQZPZBJTZXPXFALZYAQZPZBJTZAUIKZWPVTWOXPXPQZPZYDVTWOUJWPWOY
+      JVTWOUKYJWPXPULUMUNYCYKBEJWQEQZXFWOYBYJYLXEWNHRYLXDWMGRYLXCWLFRYLWTWHXBWK
+      YLWSWEWGYLWRWDUAYLWCWQEYLVIZUOZUPUQYLXAWJWRWDYLWIWQEYMUOYNURUSUTUTUTYLYAX
+      PXPYLXTXOICYLXSXNXIYLXRXMDRYLXQXKXLYLXJWQEYMUOVAVBVCVDVEVFVJVGXPVHKYIYDVK
+      XPRRVLRRVMVMVNXNICRRVOVPYHYDAXPVHYEXPQZYGYCBJYOYFYBXFYOYEXPYAYOVIVAVCVBVQ
+      VRVS $.
+  $}
+
+  ${
+    $d e w A $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r V $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o V $.
+    $d d h o e $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( Lemma for ~ partrecssklnf :  membership in the class of partial
+       functions described by monotone primitive recursive fuel functions.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfelfu $p |- ( A e. V -> ( A e. { w | E. e e. PrimRec ( A. p e. NN0
+        A. q e. NN0 A. r e. NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) ->
+        ( e ` ( p NCPair r ) ) = ( e ` ( p NCPair q ) ) ) /\ w = { <. d , h >.
+        | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( e ` ( d NCPair o ) ) = (
+        h + 1 ) ) } ) } <-> E. e e. PrimRec ( A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( e ` ( p NCPair r
+        ) ) = ( e ` ( p NCPair q ) ) ) /\ A = { <. d , h >. | ( ( d e. NN0 /\ h
+        e. NN0 ) /\ E. o e. NN0 ( e ` ( d NCPair o ) ) = ( h + 1 ) ) } ) ) ) $=
+      ( cv cncpair co cfv wa wceq cn0 wral wrex cprimrec cc0 wne cle wi wcel c1
+      wbr caddc copab id eqeq1d anbi2d rexbidv elabg ) IKZHKZLMCKZNZUAUBUPGKZUC
+      UGOUOUSLMUQNURPUDGQRHQRIQRZAKZJKZQUEDKZQUEOVBEKLMUQNVCUFUHMPEQSOJDUIZPZOZ
+      CTSUTBVDPZOZCTSABFVABPZVFVHCTVIVEVGUTVIVABVDVIUJUKULUMUN $.
+  $}
+
+  ${
+    $( Lemma for ~ partrecssklnf :  a nonzero nonnegative integer is the
+       successor of its predecessor.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpred $p |- ( ( A e. NN0 /\ A =/= 0 ) -> ( if ( A = 0 , 0 , ( A - 1
+        ) ) e. NN0 /\ A = ( if ( A = 0 , 0 , ( A - 1 ) ) + 1 ) ) ) $=
+      ( cn0 wcel cc0 wne wa wceq c1 cmin co cif caddc prlempredcl syl ifnefalse
+      simpl simpr oveq1d nn0cnd 1cnd npcand eqtrd eqcomd jca ) ABCZADEZFZADGDAH
+      IJZKZBCZAUIHLJZGUGUEUJUEUFPZAMNUGUKAUGUKUHHLJAUGUIUHHLUGUFUIUHGUEUFQADDUH
+      ONRUGAHUGAULSUGTUAUBUCUD $.
+  $}
+
+  ${
+    $( Lemma for ~ partrecssklnf :  the predecessor of a successor.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpredsuc $p |- ( A e. NN0 -> if ( ( A + 1 ) = 0 , 0 , ( ( A + 1 ) -
+        1 ) ) = A ) $=
+      ( cn0 wcel c1 caddc co cc0 wceq cif wne cn nn0p1nn nnne0 syl ifnefalse cc
+      cmin nn0cn ax-1cn pncan sylancl eqtrd ) ABCZADEFZGHGUDDQFZIZUEAUCUDGJZUFU
+      EHUCUDKCUGALUDMNUDGGUEONUCAPCDPCUEAHARSADTUAUB $.
+  $}
+
+  ${
+    $( Lemma for ~ partrecssklnf :  a case distinction that is zero when ` A
+       ` is zero, and nonzero, has nonzero ` A ` and equals its second case.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfifne $p |- ( if ( A = 0 , 0 , B ) =/= 0 -> ( A =/= 0 /\ if ( A = 0
+        , 0 , B ) = B ) ) $=
+      ( cc0 wceq cif wne iftrue necon3i ifnefalse syl jca ) ACDZCBEZCFZACFZMBDZ
+      ACMCLCBGHZNOPQACCBIJK $.
+  $}
+
+  ${
+    $d d h o $.
+    $d d h o A $.
+    $d d h o B $.
+    $d d h o F $.
+    $d d h o K $.
+    $( Lemma for ~ partrecssklnf :  a fuel that gives a result shows that
+       the described partial function relates the input to the result.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffubri $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ K e. NN0 /\ ( F ` ( A
+        NCPair K ) ) = ( B + 1 ) ) -> A { <. d , h >. | ( ( d e. NN0 /\ h e.
+        NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } B ) $=
+      ( cn0 wcel wa cncpair co cfv c1 caddc wceq w3a cv wrex copab wbr simp1 id
+      simp2 simp3 oveq2d fveq2d eqeq1d rspcev syl2anc jca klnffubr sylibr ) AHI
+      BHIJZFHIZAFKLZEMZBNOLZPZQZUNADRZKLZEMZURPZDHSZJABGRZHICRZHIJVFVAKLEMVGNOL
+      PDHSJGCTUAUTUNVEUNUOUSUBUTUOUSVEUNUOUSUDUNUOUSUEVDUSDFHVAFPZVCUQURVHVBUPE
+      VHVAFAKVHUCUFUGUHUIUJUKABCDEGULUM $.
+  $}
+
+  ${
+    $d a b c ph $.
+    $d a b c p q r $.
+    $d a b c F $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r a $.
+    $d p q r b $.
+    $d p q r c $.
+    klnfmoi.h $e |- ( ( ph /\ ( a e. NN0 /\ b e. NN0 /\ c e. NN0 ) /\ ( ( F ` (
+      a NCPair b ) ) =/= 0 /\ b <_ c ) ) -> ( F ` ( a NCPair c ) ) = ( F ` ( a
+      NCPair b ) ) ) $.
+    $( Lemma for ~ partrecssklnf :  introduce the monotonicity of a fuel
+       function.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmoi $p |- ( ph -> A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) ) $=
+      ( cv cncpair co cfv cc0 cle wa wceq wi cn0 wral wne 3expia ralrimivvva id
+      wbr w3a oveq1d fveq2d neeq1d anbi1d eqeq12d imbi12d oveq2d breq1d anbi12d
+      wcel eqeq2d breq2d anbi2d eqeq1d cbvral3vw sylib ) AFJZGJZKLZBMZNUAZVDHJZ
+      OUEZPZVCVHKLZBMZVFQZRZHSTGSTFSTEJZDJZKLZBMZNUAZVPCJZOUEZPZVOVTKLZBMZVRQZR
+      ZCSTDSTESTAVNFGHSSSAVCSUPVDSUPVHSUPUFVJVMIUBUCVNWFVOVDKLZBMZNUAZVIPZVOVHK
+      LZBMZWHQZRVSVPVHOUEZPZWLVRQZRFGHEDCSSSVCVOQZVJWJVMWMWQVGWIVIWQVFWHNWQVEWG
+      BWQVCVOVDKWQUDZUGUHZUIUJWQVLWLVFWHWQVKWKBWQVCVOVHKWRUGUHWSUKULVDVPQZWJWOW
+      MWPWTWIVSVIWNWTWHVRNWTWGVQBWTVDVPVOKWTUDZUMUHZUIWTVDVPVHOXAUNUOWTWHVRWLXB
+      UQULVHVTQZWOWBWPWEXCWNWAVSXCVHVTVPOXCUDZURUSXCWLWDVRXCWKWCBXCVHVTVOKXDUMU
+      HUTULVAVB $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d x N $.
+    $d x K $.
+    $( Lemma for ~ klnffuco :  the value of the fuel function of a
+       composition.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfcoval $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( x e. NN0 |-> if ( ( G
+        ` x ) = 0 , 0 , ( F ` ( if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) )
+        NCPair ( NC2nd ` x ) ) ) ) ) ` ( N NCPair K ) ) = if ( ( G ` ( N NCPair
+        K ) ) = 0 , 0 , ( F ` ( if ( ( G ` ( N NCPair K ) ) = 0 , 0 , ( ( G ` (
+        N NCPair K ) ) - 1 ) ) NCPair K ) ) ) ) $=
+      ( cn0 wcel wa cncpair co cfv cc0 wceq cmin cif cnc2nd cvv fveq2d ifbieq2d
+      c1 cv cmpt eqid eqeq1d oveq1d oveq12d ncpaircl c0ex fvex ifex a1i fvmptd3
+      id nc2ndpair oveq2d ifeq2d eqtrd ) EFGDFGHZEDIJZAFAUAZCKZLMZLVBLVATNJZOZU
+      TPKZIJZBKZOZUBZKUSCKZLMZLVKLVJTNJZOZUSPKZIJZBKZOZVKLVMDIJZBKZOURAUSVHVQFV
+      IQVIUCUTUSMZVBVKVGVPLVTVAVJLVTUTUSCVTUMZRZUDZVTVFVOBVTVDVMVEVNIVTVBVKVCVL
+      LWCVTVAVJTNWBUESVTUTUSPWARUFRSEDUGVQQGURVKLVPUHVOBUIUJUKULURVKVPVSLURVOVR
+      BURVNDVMIEDUNUORUPUQ $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d n x F G $.
+    $( Lemma for ~ klnffuco :  the fuel function of a composition is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfcopr $p |- ( ( F e. PrimRec /\ G e. PrimRec ) -> ( x e. NN0 |-> if
+        ( ( G ` x ) = 0 , 0 , ( F ` ( if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1
+        ) ) NCPair ( NC2nd ` x ) ) ) ) ) e. PrimRec ) $=
+      ( vn cprimrec wcel wa cn0 cv cfv cmpt cc0 wceq c1 cmin co cif a1i syl2anc
+      simpr cnc2nd cncpair primrecmptid primrecmptco 0nn0 primrecmptconst ax-mp
+      primrecpred eqeq1d oveq1d ifbieq2d primrecmptsb1 syl primrecmptpair simpl
+      primrecmpt2nd primrecmptif0 syl3anc ) BEFZCEFZGZAHAIZCJZKEFZAHLKEFZAHVCLM
+      ZLVCNOPZQZVBUAJZUBPZBJZKEFZAHVFLVKQKEFVAAHVBKEFZUTVDVMVAAUCRZUSUTTAVBCUDS
+      ZVEVALHFVEUEALUFUGRVAAHVJKEFZUSVLVAAHVHKEFZAHVIKEFZVPVADHDIZLMZLVSNOPZQZK
+      EFZVDVQWCVADUHRVOAVCVHDWBVCHFZVSVCMZGZVTVFWAVGLWFVSVCLWDWETZUIWFVSVCNOWGU
+      JUKULSVAVMVRVNAVBUPUMAVHVIUNSUSUTUOAVJBUDSALVKVCUQUR $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d a b c x F G $.
+    $d a b c p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r x $.
+    $( Lemma for ~ klnffuco :  the fuel function of a composition is
+       monotone.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfcomo $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( ( x e. NN0 |-> if ( ( G ` x ) = 0 , 0 , ( F `
+        ( if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) NCPair ( NC2nd ` x ) ) )
+        ) ) ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( ( x e. NN0 |-> if ( ( G `
+        x ) = 0 , 0 , ( F ` ( if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) )
+        NCPair ( NC2nd ` x ) ) ) ) ) ` ( p NCPair r ) ) = ( ( x e. NN0 |-> if (
+        ( G ` x ) = 0 , 0 , ( F ` ( if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 )
+        ) NCPair ( NC2nd ` x ) ) ) ) ) ` ( p NCPair q ) ) ) ) $=
+      ( wcel cv cncpair co cfv cc0 wne wa wceq cn0 wral cif simprd syl2anc cmin
+      va vb vc cprimrec cle wbr wi c1 cnc2nd cmpt simpl simp1d simp3d klnfcoval
+      w3a simpr simpld simp2d neeq1d mpbid klnfifne syl jca klnfmo mpd ifbieq2d
+      eqeq1d oveq1d fveq2d eqtrd eqnetrrd ncpaircl primrecfvcl prlempredcl 3jca
+      ifnefalse eqtr4d 3impa klnfmoi ) BUEGZFHZEHZIJZBKZLMWCDHZUFUGZNWBWFIJZBKW
+      EOUHDPQEPQFPQZNZCUEGZWDCKZLMWGNWHCKWLOUHDPQEPQFPQZNZNZAPAHZCKZLOZLWRLWQUI
+      UAJRWPUJKIJBKRUKZDEFUBUCUDWOUBHZPGZUCHZPGZUDHZPGZUPZWTXBIJZWSKZLMZXBXDUFU
+      GZNZWTXDIJZWSKZXHOWOXFNZXKNZXMXGCKZLOZLXQLXPUIUAJZRZXBIJBKZRZXHXOXMXTYAXO
+      XMXSXDIJZBKZXTXOXMXQLYCRZYCXOXMXLCKZLOZLYFLYEUIUAJZRZXDIJZBKZRZYDXOXAXEXM
+      YKOXOXAXCXEXOWOXFXNXKULZSZUMZXOXAXCXEYMUNZABCXDWTUOTXOYFXQYJYCLXOYEXPLXOX
+      PLMZXJNZYEXPOZXOYPXJXOYPYAXTOZXOYALMZYPYSNXOXIYTXOXIXJXNXKUQZURXOXHYALXOX
+      AXCXHYAOYNXOXAXCXEYMUSZABCXBWTUOTZUTVAZXPXTVBVCZURZXOXIXJUUASZVDXOWMXFYQY
+      RUHXOWKWMXOWJWNXOWOXFYLURZSZSYMCXBXDWTDEFVETVFZVHZXOYIYBBXOYHXSXDIXOYFXQY
+      GXRLUUKXOYEXPUIUAUUJVIVGVIVJVGVKXOYPYDYCOUUFXPLLYCVQVCVKXOXTLMZXJNZYCXTOZ
+      XOUULXJXOYAXTLXOYPYSUUESZUUDVLUUGVDXOWIXSPGZXCXEUPUUMUUNUHXOWAWIXOWJWNUUH
+      URSXOUUPXCXEXOXPPGZUUPXOWKXGPGZUUQXOWKWMUUIURXOXAXCUURYNUUBWTXBVMTCXGVNTX
+      PVOVCUUBYOVPBXBXDXSDEFVETVFVKUUOVRUUCVRVSVT $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d x A $.
+    $d x K $.
+    $d x L $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r B $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r Y $.
+    $d p q r x $.
+    $( Lemma for ~ klnffuco :  fuels for the inner and the outer function
+       add up to a fuel for the composition.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfcolem1 $p |- ( ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r
+        e. NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair
+        r ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A.
+        q e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> (
+        G ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) /\ ( ( A e. NN0 /\
+        Y e. NN0 /\ B e. NN0 ) /\ ( K e. NN0 /\ L e. NN0 ) ) /\ ( ( G ` ( A
+        NCPair K ) ) = ( Y + 1 ) /\ ( F ` ( Y NCPair L ) ) = ( B + 1 ) ) ) -> (
+        ( x e. NN0 |-> if ( ( G ` x ) = 0 , 0 , ( F ` ( if ( ( G ` x ) = 0 , 0
+        , ( ( G ` x ) - 1 ) ) NCPair ( NC2nd ` x ) ) ) ) ) ` ( A NCPair ( K + L
+        ) ) ) = ( B + 1 ) ) $=
+      ( wcel cncpair co cfv cc0 wa wceq cn0 syl cprimrec cv wne cle wbr wi wral
+      w3a c1 caddc cmin cnc2nd cmpt simp2 simpld simp1d simprd nn0addcl syl2anc
+      cif klnfcoval simp1 3jca simp3 cn simp2d nn0p1nn nnne0 eqnetrd klnfmoadd1
+      jca eqeq1d oveq1d ifbieq2d klnfpredsuc fveq2d ifnefalse simp3d klnfmoadd2
+      eqtrd ) DUALZKUBZJUBZMNZDOZPUCWCIUBZUDUEZQWBWFMNZDOWERUFISUGJSUGKSUGZQZEU
+      ALZWDEOZPUCWGQWHEOWLRUFISUGJSUGKSUGZQZQZBSLZHSLZCSLZUHZFSLZGSLZQZQZBFMNEO
+      ZHUIUJNZRZHGMNDOZCUIUJNZRZQZUHZBFGUJNZMNZASAUBZEOZPRZPXPPXOUIUKNUTXNULOMN
+      DOUTUMOZHXLMNZDOZXHXKXQXEPRZPXSUTZXSXKXQXMEOZPRZPYCPYBUIUKNZUTZXLMNZDOZUT
+      ZYAXKWPXLSLZXQYHRXKWPWQWRXKWSXBWOXCXJUNZUOZUPZXKWTXAYIXKWTXAXKWSXBYJUQZUO
+      ZXKWTXAYMUQZFGURUSADEXLBVAUSXKYCXTYGXSPXKYBXEPXKYBXDXEXKWMWPWTXAUHZQZXDPU
+      CZQYBXDRXKYQYRXKWMYPXKWKWMXKWJWNWOXCXJVBZUQUQXKWPWTXAYLYNYOVCVKXKXDXEPXKX
+      FXIWOXCXJVDZUOZXKXEVELZXEPUCZXKWQUUBXKWPWQWRYKVFZHVGTXEVHTZVIVKEFGBIJKVJT
+      UUAVTZVLZXKYFXRDXKYEHXLMXKYEXTPXEUIUKNZUTZHXKYCXTYDUUHPUUGXKYBXEUIUKUUFVM
+      VNXKWQUUIHRUUDHVOTVTVMVPVNVTXKUUCYAXSRUUEXEPPXSVQTVTXKXSXGXHXKWIWQXAWTUHZ
+      QZXGPUCZQXSXGRXKUUKUULXKWIUUJXKWAWIXKWJWNYSUOUQXKWQXAWTUUDYOYNVCVKXKXGXHP
+      XKXFXIYTUQZXKXHVELZXHPUCXKWRUUNXKWPWQWRYKVRCVGTXHVHTVIVKDGFHIJKVSTUUMVTVT
+      $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d x A $.
+    $d x K $.
+    $d x B $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r B $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r K $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r x $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o B $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o K $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o x $.
+    $( Lemma for ~ klnffuco :  a fuel for the composition gives results of
+       the inner and the outer function.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfcolem2 $p |- ( ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r
+        e. NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair
+        r ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A.
+        q e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> (
+        G ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) /\ ( A e. NN0 /\ K
+        e. NN0 /\ B e. NN0 ) /\ ( ( x e. NN0 |-> if ( ( G ` x ) = 0 , 0 , ( F `
+        ( if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) NCPair ( NC2nd ` x ) ) )
+        ) ) ` ( A NCPair K ) ) = ( B + 1 ) ) -> ( A { <. d , h >. | ( ( d e.
+        NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( G ` ( d NCPair o ) ) = ( h + 1 ) ) }
+        if ( ( G ` ( A NCPair K ) ) = 0 , 0 , ( ( G ` ( A NCPair K ) ) - 1 ) )
+        /\ if ( ( G ` ( A NCPair K ) ) = 0 , 0 , ( ( G ` ( A NCPair K ) ) - 1 )
+        ) { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d
+        NCPair o ) ) = ( h + 1 ) ) } B ) ) $=
+      ( wcel cv co cfv cc0 wa wceq cn0 cprimrec cncpair wne cle wbr wi wral w3a
+      c1 cmin cif cnc2nd cmpt caddc wrex copab simp2 simp1d simp1 simprd simpld
+      simp2d ncpaircl syl2anc primrecfvcl klnfcoval simp3 eqtr3d simp3d nn0p1nn
+      cn syl nnne0 eqnetrd klnfifne klnfpred jca 3jca klnffubri ) FUAMKNZJNZUBO
+      ZFPZQUCWAINZUDUEZRVTWDUBOZFPWCSUFITUGJTUGKTUGRZGUAMZWBGPZQUCWERWFGPWISUFI
+      TUGJTUGKTUGZRZRZBTMZHTMZCTMZUHZBHUBOZATANZGPZQSZQWTQWSUIUJOUKWRULPUBOFPUK
+      UMPZCUIUNOZSZUHZBWQGPZQSZQXEUIUJOUKZLNZTMDNZTMRZXHENUBOZGPXIUIUNOZSETUORL
+      DUPUEZXGCXJXKFPXLSETUORLDUPUEZXDWMXGTMZRZWNXEXGUIUNOSZUHXMXDXPWNXQXDWMXOX
+      DWMWNWOWLWPXCUQZURZXDXOXQXDXETMZXEQUCZXOXQRXDWHWQTMZXTXDWHWJXDWGWKWLWPXCU
+      SUTVAXDWMWNYBXSXDWMWNWOXRVBZBHVCVDGWQVEVDXDYAXFQXGHUBOFPZUKZYDSZXDYEQUCYA
+      YFRXDYEXBQXDXAYEXBXDWMWNXAYESXSYCAFGHBVFVDWLWPXCVGVHZXDXBVKMZXBQUCXDWOYHX
+      DWMWNWOXRVIZCVJVLXBVMVLVNXEYDVOVLZVAXEVPVDZVAZVQYCXDXOXQYKUTVRBXGDEGHLVSV
+      LXDXOWORZWNYDXBSZUHXNXDYMWNYNXDXOWOYLYIVQYCXDYEYDXBXDYAYFYJUTYGVHVRXGCDEF
+      HLVSVLVQ $.
+  $}
+
+  ${
+    $d a b i j y x F G $.
+    $d a b i j y d h o p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r x $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o x $.
+    $( Lemma for ~ klnffuco :  the composition of the partial functions
+       described by two monotone fuel functions is described by the fuel
+       function ` ( x e. NN0 |-> if ( ( G `` x ) = 0 , 0 , ( F `` ( z NCPair (
+       NC2nd `` x ) ) ) ) ) ` where ` z ` is the predecessor of ` ( G `` x ) `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfcoeq $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> ( { <. d , h >. |
+        ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h
+        + 1 ) ) } o. { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0
+        ( G ` ( d NCPair o ) ) = ( h + 1 ) ) } ) = { <. d , h >. | ( ( d e. NN0
+        /\ h e. NN0 ) /\ E. o e. NN0 ( ( x e. NN0 |-> if ( ( G ` x ) = 0 , 0 ,
+        ( F ` ( if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) NCPair ( NC2nd ` x
+        ) ) ) ) ) ` ( d NCPair o ) ) = ( h + 1 ) ) } ) $=
+      ( vi wcel cv cncpair co cfv cc0 wa wceq cn0 wrex va vb vy vj cprimrec wne
+      cle wbr wi wral c1 caddc copab ccom cmin cif cnc2nd cmpt wrel a1i relopab
+      relco wex vex brco simprl klnffubr simpld simprr simprd jca oveq2d fveq2d
+      sylib id eqeq1d cbvrexvw reeanv sylibr simplr nn0addcl syl2anc w3a simpll
+      simpl syl 3jca simpr klnfcolem1 syl3anc rspcev ex rexlimdvva mpd biimtrid
+      exlimdv simplll ad2antrr klnfcolem2 c0ex ovex breq2d breq1d anbi12d spcev
+      ifex rexlimdva impbid eqbrrdv ) DUEKHLZGLZMNZDOZPUFXKFLZUGUHZQXJXNMNZDOXM
+      RUIFSUJGSUJHSUJQEUEKXLEOZPUFXOQXPEOXQRUIFSUJGSUJHSUJQQZUAUBILZSKBLZSKQZXS
+      CLZMNZDOXTUKULNZRCSTQIBUMZYAYCEOYDRCSTQIBUMZUNZYAYCASALZEOZPRZPYJPYIUKUON
+      UPYHUQOMNDOUPURZOYDRCSTQZIBUMZYGUSXRYEYFVBUTYMUSXRYLIBVAUTXRUALZUBLZYGUHZ
+      YNYOYMUHZYPYNUCLZYFUHZYRYOYEUHZQZUCVCZXRYQUCYNYOYEYFUAVDUBVDVEZXRUUAYQUCX
+      RUUAYQXRUUAQZYNSKZYOSKZQZYNYBMNZYKOZYOUKULNZRZCSTZQZYQUUDUUGUULUUDUUEUUFU
+      UDUUEYRSKZUUDUUEUUNQZUUHEOZYRUKULNZRZCSTZUUDYSUUOUUSQXRYSYTVFYNYRBCEIVGVN
+      ZVHZVHZUUDUUNUUFUUDUUNUUFQZYRYBMNZDOZUUJRZCSTZUUDYTUVCUVGQXRYSYTVIYRYOBCD
+      IVGVNZVHVJZVKUUDYNJLZMNZEOZUUQRZYRUDLZMNZDOZUUJRZQZUDSTJSTZUULUUDUVMJSTZU
+      VQUDSTZQUVSUUDUVTUWAUUDUUSUVTUUDUUOUUSUUTVJUURUVMCJSYBUVJRZUUPUVLUUQUWBUU
+      HUVKEUWBYBUVJYNMUWBVOVLZVMVPVQVNUUDUVGUWAUUDUVCUVGUVHVJUVFUVQCUDSYBUVNRZU
+      VEUVPUUJUWDUVDUVODUWDYBUVNYRMUWDVOVLVMVPVQVNVKUVMUVQJUDSSVRVSUUDUVRUULJUD
+      SSUUDUVJSKZUVNSKZQZQZUVRUULUWHUVRQZUVJUVNULNZSKZYNUWJMNZYKOZUUJRZUULUWIUW
+      EUWFUWKUWIUWEUWFUUDUWGUVRVTZVHUWIUWEUWFUWOVJUVJUVNWAWBUWIXRUUEUUNUUFWCZUW
+      GQUVRUWNUWIUUDXRUUDUWGUVRWDZXRUUAWEWFUWIUWPUWGUWIUUDUWPUWQUUDUUEUUNUUFUVB
+      UUDUUEUUNUVAVJUVIWGWFUWOVKUWHUVRWHAYNYODEUVJUVNYRFGHWIWJUUKUWNCUWJSYBUWJR
+      ZUUIUWMUUJUWRUUHUWLYKUWRYBUWJYNMUWRVOVLVMVPWKWBWLWMWNVKYNYOBCYKIVGZVSWLWP
+      WOXRYQYPXRYQQZUUBYPUWTUVKYKOZUUJRZJSTZUUBUWTUULUXCUWTUUGUULUWTYQUUMXRYQWH
+      UWSVNZVJUUKUXBCJSUWBUUIUXAUUJUWBUUHUVKYKUWCVMVPVQVNUWTUXBUUBJSUWTUWEQZUXB
+      UUBUXEUXBQZYNUVLPRZPUVLUKUONZUPZYFUHZUXIYOYEUHZQZUUBUXFXRUUEUWEUUFWCUXBUX
+      LXRYQUWEUXBWQUXFUUEUWEUUFUWTUUEUWEUXBUWTUUEUUFUWTUUGUULUXDVHZVHWRUWTUWEUX
+      BVTUWTUUFUWEUXBUWTUUEUUFUXMVJWRWGUXEUXBWHAYNYOBCDEUVJFGHIWSWJUUAUXLUCUXIU
+      XGPUXHWTUVLUKUOXAXFYRUXIRZYSUXJYTUXKUXNYRUXIYNYFUXNVOZXBUXNYRUXIYOYEUXOXC
+      XDXEWFWLXGWNUUCVSWLXHXI $.
+  $}
+
+  ${
+    $d e w x F G $.
+    $d x d h o $.
+    $d x p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o e $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( The partial functions described by monotone primitive recursive fuel
+       functions are closed under composition.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffuco $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> ( { <. d , h >. |
+        ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h
+        + 1 ) ) } o. { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0
+        ( G ` ( d NCPair o ) ) = ( h + 1 ) ) } ) e. { w | E. e e. PrimRec ( A.
+        p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\ q
+        <_ r ) -> ( e ` ( p NCPair r ) ) = ( e ` ( p NCPair q ) ) ) /\ w = { <.
+        d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( e ` ( d NCPair o
+        ) ) = ( h + 1 ) ) } ) } ) $=
+      ( vx wcel cv co cfv cc0 wa wceq cn0 wral cprimrec cncpair wne wi c1 caddc
+      cle wbr wrex copab ccom cmin cif cnc2nd cmpt cab klnfcoeq simpld klnfcopr
+      simpl simpr syl2anc klnfcomo jca klnffuel syl eqeltrd ) EUALZIMZHMZUBNZEO
+      ZPUCVJGMZUGUHZQVIVMUBNZEOVLRUDGSTHSTISTZQZFUALZVKFOZPUCVNQVOFOVSRUDGSTHST
+      ISTZQZQZJMZSLCMZSLQZWCDMUBNZEOWDUEUFNZRDSUIQJCUJWEWFFOWGRDSUIQJCUJUKWEWFK
+      SKMZFOZPRZPWJPWIUEULNUMWHUNOUBNEOUMUOZOWGRDSUIQJCUJZVKBMZOZPUCVNQVOWMOWNR
+      UDGSTHSTISTAMWEWFWMOWGRDSUIQJCUJRQBUAUIAUPZKCDEFGHIJUQWBWKUALZVKWKOZPUCVN
+      QVOWKOWQRUDGSTHSTISTZQWLWOLWBWPWRWBVHVRWPWBVHVPVQWAUTURWBVRVTVQWAVAURKEFU
+      SVBKEFGHIVCVDABCDWKGHIJVEVFVG $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d x N $.
+    $d x K $.
+    $( Lemma for ~ klnffupa :  the value of the fuel function of a pairing.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpaval $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( x e. NN0 |-> if ( ( F
+        ` x ) = 0 , 0 , if ( ( G ` x ) = 0 , 0 , ( ( if ( ( F ` x ) = 0 , 0 , (
+        ( F ` x ) - 1 ) ) NCPair if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) )
+        + 1 ) ) ) ) ` ( N NCPair K ) ) = if ( ( F ` ( N NCPair K ) ) = 0 , 0 ,
+        if ( ( G ` ( N NCPair K ) ) = 0 , 0 , ( ( if ( ( F ` ( N NCPair K ) ) =
+        0 , 0 , ( ( F ` ( N NCPair K ) ) - 1 ) ) NCPair if ( ( G ` ( N NCPair K
+        ) ) = 0 , 0 , ( ( G ` ( N NCPair K ) ) - 1 ) ) ) + 1 ) ) ) ) $=
+      ( cn0 wcel cncpair co cfv cc0 wceq c1 cmin cif cvv fveq2d oveq1d ifbieq2d
+      caddc wa cv cmpt eqid eqeq1d oveq12d ncpaircl c0ex ovex ifex a1i fvmptd3
+      id ) EFGDFGUAZAEDHIZAUBZBJZKLZKUPCJZKLZKURKUQMNIZOZUTKUSMNIZOZHIZMTIZOZOZ
+      UOBJZKLZKUOCJZKLZKVJKVIMNIZOZVLKVKMNIZOZHIZMTIZOZOZFAFVHUCZPWAUDUPUOLZURV
+      JVGVSKWBUQVIKWBUPUOBWBUMZQZUEZWBUTVLVFVRKWBUSVKKWBUPUOCWCQZUEZWBVEVQMTWBV
+      BVNVDVPHWBURVJVAVMKWEWBUQVIMNWDRSWBUTVLVCVOKWGWBUSVKMNWFRSUFRSSEDUGVTPGUN
+      VJKVSUHVLKVRUHVQMTUIUJUJUKUL $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d n x F G $.
+    $( Lemma for ~ klnffupa :  the fuel function of a pairing is primitive
+       recursive.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpapr $p |- ( ( F e. PrimRec /\ G e. PrimRec ) -> ( x e. NN0 |-> if
+        ( ( F ` x ) = 0 , 0 , if ( ( G ` x ) = 0 , 0 , ( ( if ( ( F ` x ) = 0 ,
+        0 , ( ( F ` x ) - 1 ) ) NCPair if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1
+        ) ) ) + 1 ) ) ) ) e. PrimRec ) $=
+      ( vn cprimrec wcel wa cn0 cv cfv cmpt cc0 wceq c1 cmin co cif a1i syl2anc
+      simpr cncpair caddc primrecmptid simpl primrecmptco primrecmptconst ax-mp
+      0nn0 primrecpred eqeq1d oveq1d ifbieq2d primrecmptsb1 primrecmptpair 1nn0
+      primrecmptadd primrecmptif0 syl3anc ) BEFZCEFZGZAHAIZBJZKEFZAHLKEFZAHVBCJ
+      ZLMZLVCLMZLVCNOPZQZVGLVFNOPZQZUAPZNUBPZQZKEFZAHVHLVOQKEFVAAHVBKEFZUSVDVQV
+      AAUCRZUSUTUDAVBBUESZVEVALHFVEUHALUFUGRZVAAHVFKEFZVEAHVNKEFZVPVAVQUTWAVRUS
+      UTTAVBCUESZVTVAAHVMKEFZAHNKEFZWBVAAHVJKEFZAHVLKEFZWDVADHDIZLMZLWHNOPZQZKE
+      FZVDWFWLVADUIRZVSAVCVJDWKVCHFZWHVCMZGZWIVHWJVILWPWHVCLWNWOTZUJWPWHVCNOWQU
+      KULUMSVAWLWAWGWMWCAVFVLDWKVFHFZWHVFMZGZWIVGWJVKLWTWHVFLWRWSTZUJWTWHVFNOXA
+      UKULUMSAVJVLUNSWEVANHFWEUOANUFUGRAVMNUPSALVNVFUQURALVOVCUQUR $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d a b c x F G $.
+    $d a b c p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r x $.
+    $( Lemma for ~ klnffupa :  the fuel function of a pairing is monotone.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpamo $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( ( x e. NN0 |-> if ( ( F ` x ) = 0 , 0 , if ( (
+        G ` x ) = 0 , 0 , ( ( if ( ( F ` x ) = 0 , 0 , ( ( F ` x ) - 1 ) )
+        NCPair if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) ) + 1 ) ) ) ) ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( ( x e. NN0 |-> if ( ( F ` x ) = 0 ,
+        0 , if ( ( G ` x ) = 0 , 0 , ( ( if ( ( F ` x ) = 0 , 0 , ( ( F ` x ) -
+        1 ) ) NCPair if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) ) + 1 ) ) ) )
+        ` ( p NCPair r ) ) = ( ( x e. NN0 |-> if ( ( F ` x ) = 0 , 0 , if ( ( G
+        ` x ) = 0 , 0 , ( ( if ( ( F ` x ) = 0 , 0 , ( ( F ` x ) - 1 ) ) NCPair
+        if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) ) + 1 ) ) ) ) ` ( p NCPair
+        q ) ) ) ) $=
+      ( cv cncpair co cfv cc0 wne wa wceq cn0 wral c1 cmin cif simprd va vb cle
+      vc cprimrec wcel wbr caddc cmpt w3a simpl simp1d simp3d klnfpaval syl2anc
+      wi simpr simpld simp2d neeq1d klnfifne syl jca klnfmo mpd eqeq1d eqnetrrd
+      mpbid oveq1d ifbieq2d oveq12d eqtrd eqtr4d 3impa klnfmoi ) BUEUFZFGZEGZHI
+      ZBJZKLVRDGZUCUGZMVQWAHIZBJVTNUPDOPEOPFOPZMZCUEUFZVSCJZKLWBMWCCJWGNUPDOPEO
+      PFOPZMZMZAOAGZBJZKNZKWKCJZKNZKWMKWLQRISWOKWNQRISHIQUHISSUIZDEFUAUBUDWJUAG
+      ZOUFZUBGZOUFZUDGZOUFZUJZWQWSHIZWPJZKLZWSXAUCUGZMZWQXAHIZWPJZXENWJXCMZXHMZ
+      XJXDBJZKNZKXDCJZKNZKXNKXMQRIZSZXPKXOQRIZSZHIZQUHIZSZSZXEXLXJXIBJZKNZKXICJ
+      ZKNZKYFKYEQRIZSZYHKYGQRIZSZHIZQUHIZSZSZYDXLWRXBXJYPNXLWRWTXBXLWJXCXKXHUKZ
+      TZULZXLWRWTXBYRUMABCXAWQUNUOXLYFXNYOYCKXLYEXMKXLXMKLZXGMZYEXMNZXLYTXGXLYT
+      YDYCNZXLYDKLZYTUUCMXLXFUUDXLXFXGXKXHUQZURXLXEYDKXLWRWTXEYDNYSXLWRWTXBYRUS
+      ABCWSWQUNUOZUTVHZXMYCVAVBZURXLXFXGUUETZVCXLWDXCUUAUUBUPXLVPWDXLWEWIXLWJXC
+      YQURZURTYRBWSXAWQDEFVDUOVEZVFZXLYHXPYNYBKXLYGXOKXLXOKLZXGMZYGXONZXLUUMXGX
+      LUUMYCYBNZXLYCKLUUMUUPMXLYDYCKXLYTUUCUUHTUUGVGXOYBVAVBURUUIVCXLWHXCUUNUUO
+      UPXLWFWHXLWEWIUUJTTYRCWSXAWQDEFVDUOVEZVFZXLYMYAQUHXLYJXRYLXTHXLYFXNYIXQKU
+      ULXLYEXMQRUUKVIVJXLYHXPYKXSKUURXLYGXOQRUUQVIVJVKVIVJVJVLUUFVMVNVO $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d x A $.
+    $d x K $.
+    $d x L $.
+    $d x U $.
+    $d x V $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r U $.
+    $d p q r V $.
+    $d p q r x $.
+    $( Lemma for ~ klnffupa :  fuels for the two functions add up to a fuel
+       for their pairing.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpalem1 $p |- ( ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r
+        e. NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair
+        r ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A.
+        q e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> (
+        G ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) /\ ( ( A e. NN0 /\
+        U e. NN0 /\ V e. NN0 ) /\ ( K e. NN0 /\ L e. NN0 ) ) /\ ( ( F ` ( A
+        NCPair K ) ) = ( U + 1 ) /\ ( G ` ( A NCPair L ) ) = ( V + 1 ) ) ) -> (
+        ( x e. NN0 |-> if ( ( F ` x ) = 0 , 0 , if ( ( G ` x ) = 0 , 0 , ( ( if
+        ( ( F ` x ) = 0 , 0 , ( ( F ` x ) - 1 ) ) NCPair if ( ( G ` x ) = 0 , 0
+        , ( ( G ` x ) - 1 ) ) ) + 1 ) ) ) ) ` ( A NCPair ( K + L ) ) ) = ( ( U
+        NCPair V ) + 1 ) ) $=
+      ( wcel co cfv cc0 wa wceq cn0 c1 cif cprimrec cv cncpair wne cle wbr wral
+      w3a caddc cmin cmpt simp2 simpld simp1d simprd nn0addcl syl2anc klnfpaval
+      wi simp1 3jca jca simp3 simp2d nn0p1nn syl nnne0 eqnetrd klnfmoadd1 eqtrd
+      cn eqeq1d simp3d klnfmoadd2 oveq1d ifbieq2d klnfpredsuc oveq12d ifnefalse
+      ) DUALZKUBZJUBZUCMZDNZOUDWBIUBZUEUFZPWAWEUCMZDNWDQUSIRUGJRUGKRUGZPZEUALZW
+      CENZOUDWFPWGENWKQUSIRUGJRUGKRUGZPZPZBRLZCRLZHRLZUHZFRLZGRLZPZPZBFUCMDNZCS
+      UIMZQZBGUCMENZHSUIMZQZPZUHZBFGUIMZUCMZARAUBZDNZOQZOXMENZOQZOXOOXNSUJMTXQO
+      XPSUJMTUCMSUIMTTUKNZXGOQZOCHUCMZSUIMZTZYAXJXRXDOQZOYBTZYBXJXRXLDNZOQZOXLE
+      NZOQZOYFOYESUJMZTZYHOYGSUJMZTZUCMZSUIMZTZTZYDXJWOXKRLZXRYPQXJWOWPWQXJWRXA
+      WNXBXIULZUMZUNZXJWSWTYQXJWSWTXJWRXAYRUOZUMZXJWSWTUUAUOZFGUPUQADEXKBURUQXJ
+      YFYCYOYBOXJYEXDOXJYEXCXDXJWHWOWSWTUHZPZXCOUDZPYEXCQXJUUEUUFXJWHUUDXJVTWHX
+      JWIWMWNXBXIUTZUMUOXJWOWSWTYTUUBUUCVAVBXJXCXDOXJXEXHWNXBXIVCZUMZXJXDVKLZXD
+      OUDZXJWPUUJXJWOWPWQYSVDZCVEVFXDVGVFZVHVBDFGBIJKVIVFUUIVJZVLZXJYHXSYNYAOXJ
+      YGXGOXJYGXFXGXJWLWOWTWSUHZPZXFOUDZPYGXFQXJUUQUURXJWLUUPXJWJWLXJWIWMUUGUOU
+      OXJWOWTWSYTUUCUUBVAVBXJXFXGOXJXEXHUUHUOZXJXGVKLZXGOUDZXJWQUUTXJWOWPWQYSVM
+      ZHVEVFXGVGVFZVHVBEGFBIJKVNVFUUSVJZVLZXJYMXTSUIXJYJCYLHUCXJYJYCOXDSUJMZTZC
+      XJYFYCYIUVFOUUOXJYEXDSUJUUNVOVPXJWPUVGCQUULCVQVFVJXJYLXSOXGSUJMZTZHXJYHXS
+      YKUVHOUVEXJYGXGSUJUVDVOVPXJWQUVIHQUVBHVQVFVJVRVOVPVPVJXJUUKYDYBQUUMXDOOYB
+      VSVFVJXJUVAYBYAQUVCXGOOYAVSVFVJ $.
+  $}
+
+  ${
+    $d x F $.
+    $d x G $.
+    $d x A $.
+    $d x K $.
+    $d x B $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r B $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r K $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r x $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o B $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o K $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o x $.
+    $( Lemma for ~ klnffupa :  a fuel for the pairing gives results of the
+       two functions.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpalem2 $p |- ( ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r
+        e. NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair
+        r ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A.
+        q e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> (
+        G ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) /\ ( A e. NN0 /\ K
+        e. NN0 /\ B e. NN0 ) /\ ( ( x e. NN0 |-> if ( ( F ` x ) = 0 , 0 , if (
+        ( G ` x ) = 0 , 0 , ( ( if ( ( F ` x ) = 0 , 0 , ( ( F ` x ) - 1 ) )
+        NCPair if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) ) + 1 ) ) ) ) ` ( A
+        NCPair K ) ) = ( B + 1 ) ) -> ( A { <. d , h >. | ( ( d e. NN0 /\ h e.
+        NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } if ( ( F `
+        ( A NCPair K ) ) = 0 , 0 , ( ( F ` ( A NCPair K ) ) - 1 ) ) /\ A { <. d
+        , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( G ` ( d NCPair o )
+        ) = ( h + 1 ) ) } if ( ( G ` ( A NCPair K ) ) = 0 , 0 , ( ( G ` ( A
+        NCPair K ) ) - 1 ) ) /\ B = ( if ( ( F ` ( A NCPair K ) ) = 0 , 0 , ( (
+        F ` ( A NCPair K ) ) - 1 ) ) NCPair if ( ( G ` ( A NCPair K ) ) = 0 , 0
+        , ( ( G ` ( A NCPair K ) ) - 1 ) ) ) ) ) $=
+      ( wcel co cfv cc0 wa wceq cn0 c1 cprimrec cv cncpair wne cle wbr wral w3a
+      cmin cif caddc cmpt wrex copab simp2 simp1d simp1 simpld ncpaircl syl2anc
+      wi simp2d primrecfvcl klnfpaval simp3 eqtr3d simp3d nn0p1nn nnne0 eqnetrd
+      cn syl klnfifne klnfpred simprd 3jca klnffubri eqnetrrd eqtrd nn0cnd 1cnd
+      jca addcan2d mpbid ) FUAMZKUBZJUBZUCNZFOZPUDWGIUBZUEUFZQWFWJUCNZFOWIRVAIS
+      UGJSUGKSUGZQZGUAMZWHGOZPUDWKQWLGOWPRVAISUGJSUGKSUGZQZQZBSMZHSMZCSMZUHZBHU
+      CNZASAUBZFOZPRZPXEGOZPRZPXGPXFTUINUJXIPXHTUINUJUCNTUKNUJUJULOZCTUKNZRZUHZ
+      BXDFOZPRZPXNTUINUJZLUBZSMDUBZSMQZXQEUBUCNZFOXRTUKNZRESUMQLDUNUFZBXDGOZPRZ
+      PYCTUINUJZXSXTGOYARESUMQLDUNUFZCXPYEUCNZRZXMWTXPSMZQZXAXNXPTUKNRZUHYBXMYJ
+      XAYKXMWTYIXMWTXAXBWSXCXLUOZUPZXMYIYKXMXNSMZXNPUDZYIYKQXMWEXDSMZYNXMWEWMXM
+      WNWRWSXCXLUQZURURXMWTXAYPYMXMWTXAXBYLVBZBHUSUTZFXDVCUTXMYOXOPYDPYGTUKNZUJ
+      ZUJZUUARZXMUUBPUDYOUUCQXMUUBXKPXMXJUUBXKXMWTXAXJUUBRYMYRAFGHBVDUTWSXCXLVE
+      VFZXMXKVKMZXKPUDXMXBUUEXMWTXAXBYLVGZCVHVLXKVIVLVJZXNUUAVMVLZURXNVNUTZURZW
+      BYRXMYIYKUUIVOVPBXPDEFHLVQVLXMWTYESMZQZXAYCYETUKNRZUHYFXMUULXAUUMXMWTUUKY
+      MXMUUKUUMXMYCSMZYCPUDZUUKUUMQXMWOYPUUNXMWOWQXMWNWRYQVOURYSGXDVCUTXMUUOUUA
+      YTRZXMUUAPUDUUOUUPQXMUUBUUAPXMYOUUCUUHVOZUUGVRYCYTVMVLZURYCVNUTZURZWBYRXM
+      UUKUUMUUSVOVPBYEDEGHLVQVLXMXKYTRYHXMUUBXKYTUUDXMUUBUUAYTUUQXMUUOUUPUURVOV
+      SVFXMCYGTXMCUUFVTXMYGXMYIUUKYGSMUUJUUTXPYEUSUTVTXMWAWCWDVP $.
+  $}
+
+  ${
+    $d d h o $.
+    $d d h o F $.
+    $( Lemma for ~ partrecssklnf :  the partial function described by a fuel
+       function is a set.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffuex $p |- { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e.
+        NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } e. _V $=
+      ( cv cn0 wcel wa cncpair co cfv caddc wceq wrex copab nn0ex xpex opabssxp
+      c1 cxp ssexi ) DEZFGAEZFGHUBBEIJCKUCSLJMBFNZHDAOFFTFFPPQUDDAFFRUA $.
+  $}
+
+  ${
+    $( Lemma for ~ klnffupa :  the pairing ~ df-prpair of two partial
+       functions relates ` A ` to ` B ` when both are defined at ` A ` and ` B
+       ` is the pair of their values.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfbrprpair $p |- ( ( F e. V /\ G e. W ) -> ( A ( F prPair G ) B <-> (
+        A e. ( dom F i^i dom G ) /\ ( ( F ` A ) NCPair ( G ` A ) ) = B ) ) ) $=
+      ( wcel wa cprpair co wbr cdm cfv wceq cin cncpair wfun wb wfn syl eleq2d
+      prpairfn fnfun funbrfv2b fndm anbi1d prpairfv eqeq1d pm5.32da 3bitrd ) CE
+      GDFGHZABCDIJZKZAULLZGZAULMZBNZHZACLDLOZGZUQHUTACMADMPJZBNZHUKULQZUMURRUKU
+      LUSSZVCCDEFUBZUSULUCTABULUDTUKUOUTUQUKUNUSAUKVDUNUSNVEUSULUETUAUFUKUTUQVB
+      UKUTHUPVABCDAEFUGUHUIUJ $.
+  $}
+
+  ${
+    $d a b i j s t x F G $.
+    $d a b i j s t d h o p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r x $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o x $.
+    $( Lemma for ~ klnffupa :  the pairing of the partial functions
+       described by two monotone fuel functions is described by a fuel function
+       that pairs the predecessors of their values.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfpaeq $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> ( { <. d , h >. |
+        ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h
+        + 1 ) ) } prPair { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e.
+        NN0 ( G ` ( d NCPair o ) ) = ( h + 1 ) ) } ) = { <. d , h >. | ( ( d e.
+        NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( ( x e. NN0 |-> if ( ( F ` x ) = 0 ,
+        0 , if ( ( G ` x ) = 0 , 0 , ( ( if ( ( F ` x ) = 0 , 0 , ( ( F ` x ) -
+        1 ) ) NCPair if ( ( G ` x ) = 0 , 0 , ( ( G ` x ) - 1 ) ) ) + 1 ) ) ) )
+        ` ( d NCPair o ) ) = ( h + 1 ) ) } ) $=
+      ( wcel cv cncpair co cfv cc0 wa wceq cn0 simpld simprd va vb vs vt vi wne
+      vj cprimrec cle wbr wi wral c1 caddc wrex copab cprpair cmin cif cmpt cdm
+      wrel cin wfn cvv klnffuex prpairfn mp2an fnrel ax-mp a1i relopab simpr wb
+      wex klnfbrprpair sylib elin vex eldm jca eeanv sylibr klnffubr wfun simpl
+      simprl klnffun syl funbrfv simprr oveq12d adantr eqtr3d ncpaircl eqeltrrd
+      mpd syl2anc oveq2d fveq2d eqeq1d cbvrexvw reeanv simplr nn0addcl w3a 3jca
+      simpll klnfpalem1 syl3anc oveq1d eqtrd rspcev rexlimdvva exlimdvv simplll
+      id ex ad2antrr klnfpalem2 simp1d funbrfv2b simp2d simp3d eqtr4d rexlimdva
+      mpbid impbid eqbrrdv ) DUHJZHKZGKZLMZDNZOUFYLFKZUIUJZPYKYOLMZDNYNQUKFRULG
+      RULHRULZPZEUHJZYMENZOUFYPPYQENUUAQUKFRULGRULHRULZPZPZUAUBIKZRJBKZRJPZUUEC
+      KZLMZDNUUFUMUNMZQCRUOPIBUPZUUGUUIENUUJQCRUOPIBUPZUQMZUUGUUIARAKZDNZOQZOUU
+      NENZOQZOUUPOUUOUMURMUSUUROUUQUMURMUSLMUMUNMUSUSUTZNUUJQCRUOPZIBUPZUUMVBZU
+      UDUUMUUKVAZUULVAZVCZVDZUVBUUKVEJZUULVEJZUVFBCDIVFZBCEIVFZUUKUULVEVEVGVHUV
+      EUUMVIVJVKUVAVBUUDUUTIBVLVKUUDUAKZUBKZUUMUJZUVKUVLUVAUJZUUDUVMUVNUUDUVMPZ
+      UVKUCKZUUKUJZUVKUDKZUULUJZPZUDVOUCVOZUVNUVOUVQUCVOZUVSUDVOZPUWAUVOUWBUWCU
+      VOUVKUVCJZUWBUVOUWDUVKUVDJZUVOUVKUVEJZUWDUWEPZUVOUWFUVKUUKNZUVKUULNZLMZUV
+      LQZUVOUVMUWFUWKPZUUDUVMVMUVGUVHUVMUWLVNUVIUVJUVKUVLUUKUULVEVEVPVHZVQZSUVK
+      UVCUVDVRZVQZSUCUVKUUKUAVSZVTVQUVOUWEUWCUVOUWDUWEUWPTUDUVKUULUWQVTVQWAUVQU
+      VSUCUDWBWCUVOUVTUVNUCUDUVOUVTUVNUVOUVTPZUVKRJZUVLRJZPZUVKUUHLMZUUSNZUVLUM
+      UNMZQZCRUOZPZUVNUWRUXAUXFUWRUWSUWTUWRUWSUVPRJZUWRUWSUXHPZUXBDNZUVPUMUNMZQ
+      ZCRUOZUWRUVQUXIUXMPUVOUVQUVSWGZUVKUVPBCDIWDVQZSZSZUWRUVPUVRLMZUVLRUWRUWJU
+      XRUVLUWRUWHUVPUWIUVRLUWRUVQUWHUVPQZUXNUWRUUKWEZUVQUXSUKUWRYRUXTUWRYJYRUWR
+      YSUUCUWRUUDUVMUVOUVTWFZSZSTBCDFGHIWHZWIUVKUVPUUKWJWIWQUWRUVSUWIUVRQZUVOUV
+      QUVSWKZUWRUULWEZUVSUYDUKUWRUUBUYFUWRYTUUBUWRYSUUCUYBTTBCEFGHIWHZWIUVKUVRU
+      ULWJWIWQWLUVOUWKUVTUVOUWFUWKUWNTWMWNZUWRUXHUVRRJZUXRRJUWRUWSUXHUXPTZUWRUW
+      SUYIUWRUWSUYIPZUXBENZUVRUMUNMZQZCRUOZUWRUVSUYKUYOPUYEUVKUVRBCEIWDVQZSTZUV
+      PUVRWOWRWPWAUWRUVKUEKZLMZDNZUXKQZUVKUGKZLMZENZUYMQZPZUGRUOUERUOZUXFUWRVUA
+      UERUOZVUEUGRUOZPVUGUWRVUHVUIUWRUXMVUHUWRUXIUXMUXOTUXLVUACUERUUHUYRQZUXJUY
+      TUXKVUJUXBUYSDVUJUUHUYRUVKLVUJXQWSZWTXAXBVQUWRUYOVUIUWRUYKUYOUYPTUYNVUECU
+      GRUUHVUBQZUYLVUDUYMVULUXBVUCEVULUUHVUBUVKLVULXQWSWTXAXBVQWAVUAVUEUEUGRRXC
+      WCUWRVUFUXFUEUGRRUWRUYRRJZVUBRJZPZPZVUFUXFVUPVUFPZUYRVUBUNMZRJZUVKVURLMZU
+      USNZUXDQZUXFVUQVUMVUNVUSVUQVUMVUNUWRVUOVUFXDZSVUQVUMVUNVVCTUYRVUBXEWRVUQV
+      VAUXRUMUNMZUXDVUQUUDUWSUXHUYIXFZVUOPVUFVVAVVDQVUQUWRUUDUWRVUOVUFXHZUWRUVO
+      UUDUYAUUDUVMWFWIWIVUQVVEVUOVUQUWRVVEVVFUWRUWSUXHUYIUXQUYJUYQXGWIVVCWAVUPV
+      UFVMAUVKUVPDEUYRVUBUVRFGHXIXJVUQUXRUVLUMUNVUQUWRUXRUVLQVVFUYHWIXKXLUXEVVB
+      CVURRUUHVURQZUXCVVAUXDVVGUXBVUTUUSVVGUUHVURUVKLVVGXQWSWTXAXMWRXRXNWQWAUVK
+      UVLBCUUSIWDZWCXRXOWQXRUUDUVNUVMUUDUVNPZUYSUUSNZUXDQZUERUOZUVMVVIUXFVVLVVI
+      UXAUXFVVIUVNUXGUUDUVNVMVVHVQZTUXEVVKCUERVUJUXCVVJUXDVUJUXBUYSUUSVUKWTXAXB
+      VQVVIVVKUVMUERVVIVUMPZVVKUVMVVNVVKPZUWLUVMVVOUWFUWKVVOUWGUWFVVOUWDUWEVVOU
+      WDUWHUYTOQOUYTUMURMUSZQZVVOUVKVVPUUKUJZUWDVVQPZVVOVVRUVKUYSENZOQOVVTUMURM
+      USZUULUJZUVLVVPVWALMZQZVVOUUDUWSVUMUWTXFVVKVVRVWBVWDXFUUDUVNVUMVVKXPVVOUW
+      SVUMUWTVVIUWSVUMVVKVVIUWSUWTVVIUXAUXFVVMSZSXSVVIVUMVVKXDVVIUWTVUMVVKVVIUW
+      SUWTVWETXSXGVVNVVKVMAUVKUVLBCDEUYRFGHIXTXJZYAVVOUXTVVRVVSVNVVOYRUXTVVOYJY
+      RVVOYSUUCVVOUUDUVNVVOVVIVUMVVNVVKWFSSZSTUYCWIUVKVVPUUKYBWIYGZSVVOUWEUWIVW
+      AQZVVOVWBUWEVWIPZVVOVVRVWBVWDVWFYCVVOUYFVWBVWJVNVVOUUBUYFVVOYTUUBVVOYSUUC
+      VWGTTUYGWIUVKVWAUULYBWIYGZSWAUWOWCVVOUWJVWCUVLVVOUWHVVPUWIVWALVVOUWDVVQVW
+      HTVVOUWEVWIVWKTWLVVOVVRVWBVWDVWFYDYEWAUWMWCXRYFWQXRYHYI $.
+  $}
+
+  ${
+    $d e w x F G $.
+    $d x d h o $.
+    $d x p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o e $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( The partial functions described by monotone primitive recursive fuel
+       functions are closed under pairing ~ df-prpair .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnffupa $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> ( { <. d , h >. |
+        ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h
+        + 1 ) ) } prPair { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e.
+        NN0 ( G ` ( d NCPair o ) ) = ( h + 1 ) ) } ) e. { w | E. e e. PrimRec (
+        A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\
+        q <_ r ) -> ( e ` ( p NCPair r ) ) = ( e ` ( p NCPair q ) ) ) /\ w = {
+        <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( e ` ( d
+        NCPair o ) ) = ( h + 1 ) ) } ) } ) $=
+      ( vx wcel cv co cfv cc0 wa wceq cn0 wral cprimrec cncpair wne wi c1 caddc
+      cle wbr wrex copab cprpair cmin cmpt klnfpaeq simpl simpld simpr klnfpapr
+      cif cab syl2anc klnfpamo jca klnffuel syl eqeltrd ) EUALZIMZHMZUBNZEOZPUC
+      VIGMZUGUHZQVHVLUBNZEOVKRUDGSTHSTISTZQZFUALZVJFOZPUCVMQVNFOVRRUDGSTHSTISTZ
+      QZQZJMZSLCMZSLQZWBDMUBNZEOWCUEUFNZRDSUIQJCUJWDWEFOWFRDSUIQJCUJUKNWDWEKSKM
+      ZEOZPRZPWGFOZPRZPWIPWHUEULNUSWKPWJUEULNUSUBNUEUFNUSUSUMZOWFRDSUIQJCUJZVJB
+      MZOZPUCVMQVNWNOWORUDGSTHSTISTAMWDWEWNOWFRDSUIQJCUJRQBUAUIAUTZKCDEFGHIJUNW
+      AWLUALZVJWLOZPUCVMQVNWLOWRRUDGSTHSTISTZQWMWPLWAWQWSWAVGVQWQWAVGVOVPVTUOUP
+      WAVQVSVPVTUQUPKEFURVAKEFGHIVBVCABCDWLGHIJVDVEVF $.
+  $}
+
+  ${
+    $( Lemma for ~ partrecssklnf :  a number greater than ` 1 ` is not zero.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfgt1ne0 $p |- ( 1 < A -> A =/= 0 ) $=
+      ( c1 clt wbr cc0 wceq wn 0lt1 cr wcel wi 0re 1re ltnsym mp2an ax-mp breq2
+      mtbiri necon2ai ) BACDZAEAEFTBECDZEBCDZUAGZHEIJBIJUBUCKLMEBNOPAEBCQRS $.
+  $}
+
+  ${
+    $d p q r $.
+    $d p q r F $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r N $.
+    $( Lemma for ~ partrecssklnf :  a monotone fuel function keeps a value
+       greater than ` 1 ` when the fuel ` K ` is replaced by ` ( K + L ) ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmogt1 $p |- ( ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ ( N e. NN0 /\ K e. NN0 /\ L e. NN0 ) ) /\ 1 < ( F ` (
+        N NCPair K ) ) ) -> 1 < ( F ` ( N NCPair ( K + L ) ) ) ) $=
+      ( cv cncpair co cfv cc0 wne wbr wa cn0 wral wcel c1 clt cle wceq wi caddc
+      w3a simpr simpl klnfgt1ne0 syl jca klnfmoadd1 breq2d mpbird ) GHZFHZIJAKZ
+      LMUOEHZUANOUNUQIJAKUPUBUCEPQFPQGPQDPRBPRCPRUEOZSDBIJAKZTNZOZSDBCUDJIJAKZT
+      NUTURUTUFZVAVBUSSTVAURUSLMZOVBUSUBVAURVDURUTUGVAUTVDVCUSUHUIUJABCDEFGUKUI
+      ULUM $.
+  $}
+
+  ${
+    $d p q r $.
+    $d p q r F $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r N $.
+    $( Lemma for ~ partrecssklnf :  a monotone fuel function keeps a value
+       greater than ` 1 ` when the fuel ` K ` is replaced by ` ( L + K ) ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmogt2 $p |- ( ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ ( N e. NN0 /\ K e. NN0 /\ L e. NN0 ) ) /\ 1 < ( F ` (
+        N NCPair K ) ) ) -> 1 < ( F ` ( N NCPair ( L + K ) ) ) ) $=
+      ( cv cncpair co cfv cc0 wne wbr wa cn0 wral wcel c1 clt cle wceq wi caddc
+      w3a simpr simpl klnfgt1ne0 syl jca klnfmoadd2 breq2d mpbird ) GHZFHZIJAKZ
+      LMUOEHZUANOUNUQIJAKUPUBUCEPQFPQGPQDPRBPRCPRUEOZSDBIJAKZTNZOZSDCBUDJIJAKZT
+      NUTURUTUFZVAVBUSSTVAURUSLMZOVBUSUBVAURVDURUTUGVAUTVDVCUSUHUIUJABCDEFGUKUI
+      ULUM $.
+  $}
+
+  ${
+    $d m Y $.
+    $d m ps $.
+    klnfralsplit.h $e |- ( m = Y -> ( ph <-> ps ) ) $.
+    $( Lemma for ~ partrecssklnf :  split off the last index of a restricted
+       universal quantifier over ` ( 0 ..^ ( Y + 1 ) ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfralsplit $p |- ( Y e. NN0 -> ( A. m e. ( 0 ..^ ( Y + 1 ) ) ph <-> (
+        A. m e. ( 0 ..^ Y ) ph /\ ps ) ) ) $=
+      ( cn0 wcel cc0 c1 caddc co cfzo wral csn wa cun cuz cfv wceq elnn0uz syl
+      biimpi fzosplitsn raleqdv ralunb bitrdi ralsng anbi2d bitrd ) DFGZACHDIJK
+      LKZMZACHDLKZMZACDNZMZOZUNBOUJULACUMUOPZMUQUJACUKURUJDHQRGZUKURSUJUSDTUBHD
+      UCUAUDACUMUOUEUFUJUPBUNABCDFEUGUHUI $.
+  $}
+
+  ${
+    $d i k l m y z A $.
+    $d i k l m y z B $.
+    $d i k l m y z F $.
+    $d i k l m y z p q r $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r B $.
+    $d p q r F $.
+    $d p q r k $.
+    $d p q r m $.
+    $( Lemma for ~ partrecssklnf :  collection for a monotone fuel function:
+       if each of finitely many inputs has a fuel with a value greater than ` 1
+       ` , then one fuel works for all of them.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfcoll $p |- ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ A e. NN0 /\ B e. NN0 ) -> ( A. m e. ( 0 ..^ B ) E. k
+        e. NN0 1 < ( F ` ( ( A NCPair m ) NCPair k ) ) -> E. k e. NN0 A. m e. (
+        0 ..^ B ) 1 < ( F ` ( ( A NCPair m ) NCPair k ) ) ) ) $=
+      ( cncpair co cc0 wa wceq cn0 wral wcel c1 clt wrex simpld vz vy vi vl cfv
+      cv wne cle wi cfzo caddc id oveq2d raleqdv rexbidv imbi12d 0nn0 ral0 fzo0
+      wbr c0 raleqi mpbir fveq2d breq2d ralbidv rspcev mp2an a1i simpr wb simpl
+      simprd oveq1d klnfralsplit syl mpbid mpd cbvrexvw sylib jca reeanv sylibr
+      nn0addcl syl2anc simpll simplr elfzonn0 ncpaircl 3jca klnfmogt1 klnfmogt2
+      w3a ex ralimdva mpbird rexlimdvva nn0indd 3impa ) HUFZGUFZIJEUEZKUGXAFUFZ
+      UHUTLWTXCIJEUEXBMUIFNOGNOHNOZANPZBNPQADUFZIJZCUFZIJZEUEZRUTZCNSZDKBUJJZOZ
+      XKDXMOZCNSZUIZXDXELZXLDKUAUFZUJJZOZXKDXTOZCNSZUIXLDKKUJJZOZXKDYDOZCNSZUIZ
+      XLDKUBUFZUJJZOZXKDYJOZCNSZUIZXLDKYIQUKJZUJJZOZXKDYPOZCNSZUIXQUAUBBXSKMZYA
+      YEYCYGYTXLDXTYDYTXSKKUJYTULUMZUNYTYBYFCNYTXKDXTYDUUAUNUOUPXSYIMZYAYKYCYMU
+      UBXLDXTYJUUBXSYIKUJUUBULUMZUNUUBYBYLCNUUBXKDXTYJUUCUNUOUPXSYOMZYAYQYCYSUU
+      DXLDXTYPUUDXSYOKUJUUDULUMZUNUUDYBYRCNUUDXKDXTYPUUEUNUOUPXSBMZYAXNYCXPUUFX
+      LDXTXMUUFXSBKUJUUFULUMZUNUUFYBXOCNUUFXKDXTXMUUGUNUOUPYHXRYGYEKNPQXGKIJZEU
+      EZRUTZDYDOZYGUQUUKUUJDVAOUUJDURUUJDYDVAKUSVBVCYFUUKCKNXHKMZXKUUJDYDUULXJU
+      UIQRUULXIUUHEUULXHKXGIUULULUMVDVEVFVGVHVIVIXRYINPZLZYNLZYQYSUUOYQLZQXGUCU
+      FZIJZEUEZRUTZDYJOZQAYIIJZUDUFZIJZEUEZRUTZLZUDNSUCNSZYSUUPUVAUCNSZUVFUDNSZ
+      LUVHUUPUVIUVJUUPYMUVIUUPYKYMUUPYKQUVBXHIJZEUEZRUTZCNSZUUPYQYKUVNLZUUOYQVJ
+      UUPUUMYQUVOVKUUPXRUUMUUPUUNYNUUOYQVLZTVMXLUVNDYIXFYIMZXKUVMCNUVQXJUVLQRUV
+      QXIUVKEUVQXGUVBXHIUVQXFYIAIUVQULUMZVNVDVEUOVOVPVQZTUUPUUNYNUVPVMVRYLUVACU
+      CNXHUUQMZXKUUTDYJUVTXJUUSQRUVTXIUUREUVTXHUUQXGIUVTULUMVDVEVFVSVTUUPUVNUVJ
+      UUPYKUVNUVSVMUVMUVFCUDNXHUVCMZUVLUVEQRUWAUVKUVDEUWAXHUVCUVBIUWAULUMVDVEVS
+      VTWAUVAUVFUCUDNNWBWCUUPUVGYSUCUDNNUUPUUQNPZUVCNPZLZLZUVGYSUWEUVGLZUUQUVCU
+      KJZNPZQXGUWGIJZEUEZRUTZDYPOZYSUWFUWBUWCUWHUWFUWBUWCUWFUUPUWDUWEUVGVLZVMZT
+      ZUWFUWBUWCUWNVMZUUQUVCWDWEUWFUWLUWKDYJOZQUVBUWGIJZEUEZRUTZLZUWFUWQUWTUWFU
+      VAUWQUWFUVAUVFUWEUVGVJZTUWFXDXEUWDLZLZUVAUWQUIUWFXDUXCUWFXDXEUWFXRUUMUWFU
+      UNYNUWFUUOYQUWFUUPUWDUWMTTTZTZTZUWFXEUWDUWFXDXEUXFVMZUWFUWBUWCUWOUWPWAWAW
+      AUXDUUTUWKDYJUXDXFYJPZLZXDXGNPZUWBUWCWMZLZUUTUWKUIUXJXDUXLXDUXCUXIWFUXJUX
+      KUWBUWCUXJXEXFNPZUXKUXJXEUWDXDUXCUXIWGZTUXJUXIUXNUXDUXIVJXFYIWHVPAXFWIWEU
+      XJUWBUWCUXJXEUWDUXOVMZTUXJUWBUWCUXPVMWJWAUXMUUTUWKEUUQUVCXGFGHWKWNVPWOVPV
+      RUWFXDUVBNPZUWCUWBWMZLZUVFLUWTUWFUXSUVFUWFXDUXRUXGUWFUXQUWCUWBUWFXEUUMUXQ
+      UXHUWFXRUUMUXEVMZAYIWIWEUWPUWOWJWAUWFUVAUVFUXBVMWAEUVCUUQUVBFGHWLVPWAUWFU
+      UMUWLUXAVKUXTUWKUWTDYIUVQUWJUWSQRUVQUWIUWREUVQXGUVBUWGIUVRVNVDVEVOVPWPYRU
+      WLCUWGNXHUWGMZXKUWKDYPUYAXJUWJQRUYAXIUWIEUYAXHUWGXGIUYAULUMVDVEVFVGWEWNWQ
+      VRWNWRWS $.
+  $}
+
+  ${
+    $d y z A $.
+    $d y z K $.
+    $d y z F $.
+    $( Lemma for ~ klnfmintv .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmintvlem $p |- ( ( A e. NN0 /\ K e. NN0 /\ z e. NN0 ) -> ( ( ( y e.
+        NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd ` y ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( ( A NCPair K
+        ) NCPair z ) ) = 0 <-> ( F ` ( ( A NCPair z ) NCPair K ) ) <_ 1 ) ) $=
+      ( cn0 wcel cncpair co cnc1st cfv cnc2nd c1 cle wbr fveq2d oveq12d syl2anc
+      cc0 wceq cv w3a cif cmpt cvv eqid breq1d ifbid simp1 simp2 ncpaircl simp3
+      id c0ex 1ex ifex a1i fvmptd3 nc1stpair nc2ndpair eqeq1d prlemifz01 bitrdi
+      eqtrd ) CFGZEFGZBUAZFGZUBZCEHIZVGHIZAFAUAZJKZJKZVLLKZHIZVMLKZHIZDKZMNOZSM
+      UCZUDZKZSTCVGHIZEHIZDKZMNOZSMUCZSTWGVIWCWHSVIWCVKJKZJKZVKLKZHIZWILKZHIZDK
+      ZMNOZSMUCZWHVIAVKWAWQFWBUEWBUFVLVKTZVTWPSMWRVSWOMNWRVRWNDWRVPWLVQWMHWRVNW
+      JVOWKHWRVMWIJWRVLVKJWRUMZPZPWRVLVKLWSPQWRVMWILWTPQPUGUHVIVJFGZVHVKFGVIVEV
+      FXAVEVFVHUIZVEVFVHUJZCEUKRZVEVFVHULZVJVGUKRWQUEGVIWPSMUNUOUPUQURVIWPWGSMV
+      IWOWFMNVIWNWEDVIWLWDWMEHVIWJCWKVGHVIWJVJJKZCVIWIVJJVIXAVHWIVJTXDXEVJVGUSR
+      ZPVIVEVFXFCTXBXCCEUSRVDVIXAVHWKVGTXDXEVJVGUTRQVIWMVJLKZEVIWIVJLXGPVIVEVFX
+      HETXBXCCEUTRVDQPUGUHVDVAWGVBVC $.
+  $}
+
+  ${
+    $d y z A $.
+    $d y z K $.
+    $d z I $.
+    $d y z F $.
+    $( Lemma for ~ klnffumin :  the test function of the bounded search in
+       the fuel function of a minimization.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmintv $p |- ( ( A e. NN0 /\ K e. NN0 /\ I e. NN0 ) -> ( ( ( y e.
+        NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd ` y ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( ( A NCPair K
+        ) NCPair I ) ) = 0 <-> ( F ` ( ( A NCPair I ) NCPair K ) ) <_ 1 ) ) $=
+      ( vz cn0 wcel w3a cncpair co cv cnc1st cfv cnc2nd c1 cle wbr cc0 wceq cif
+      wb simp3 wi id eleq1d 3anbi3d oveq2d fveq2d eqeq1d oveq1d bibi12d imbi12d
+      cmpt breq1d klnfmintvlem vtoclg mpcom ) DGHZBGHZEGHZUSIZBEJKZDJKZAGALZMNZ
+      MNVEONJKVFONJKCNPQRSPUAUNZNZSTZBDJKZEJKZCNZPQRZUBZUTVAUSUCUTVAFLZGHZIZVCV
+      OJKZVGNZSTZBVOJKZEJKZCNZPQRZUBZUDVBVNUDFDGVODTZVQVBWEVNWFVPUSUTVAWFVODGWF
+      UEZUFUGWFVTVIWDVMWFVSVHSWFVRVDVGWFVODVCJWGUHUIUJWFWCVLPQWFWBVKCWFWAVJEJWF
+      VODBJWGUHUKUIUOULUMAFBCEUPUQUR $.
+  $}
+
+  ${
+    $d i x y $.
+    $d i x N $.
+    $d i x K $.
+    $d i x F $.
+    $( Lemma for ~ klnffumin :  the value of the fuel function of a
+       minimization.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfminval $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( x e. NN0 |-> if ( (
+        F ` ( ( ( NC1st ` x ) NCPair inf ( ( { i e. ( 0 ..^ ( NC2nd ` x ) ) | (
+        ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd
+        ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( x
+        NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) ) NCPair ( NC2nd `
+        x ) ) ) = 1 , ( inf ( ( { i e. ( 0 ..^ ( NC2nd ` x ) ) | ( ( y e. NN0
+        |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd ` y ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( x NCPair i )
+        ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) + 1 ) , 0 ) ) ` ( N NCPair K
+        ) ) = if ( ( F ` ( ( N NCPair inf ( ( { i e. ( 0 ..^ K ) | ( ( y e. NN0
+        |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd ` y ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( ( N NCPair K
+        ) NCPair i ) ) = 0 } u. { K } ) , RR , < ) ) NCPair K ) ) = 1 , ( inf (
+        ( { i e. ( 0 ..^ K ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` (
+        NC1st ` y ) ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) )
+        ) <_ 1 , 0 , 1 ) ) ` ( ( N NCPair K ) NCPair i ) ) = 0 } u. { K } ) ,
+        RR , < ) + 1 ) , 0 ) ) $=
+      ( cn0 cncpair co cnc1st cfv cnc2nd c1 cc0 wceq cfzo cr clt caddc fveq2d
+      wcel wa cv cle wbr cif cmpt crab csn cun cinf cvv id oveq2d oveq1d eqeq1d
+      eqid rabeqbidv sneqd uneq12d infeq1d ifbieq1d ncpaircl ovex c0ex ifex a1i
+      oveq12d fvmptd3 nc1stpair nc2ndpair rabeqdv eqtrd ) FGUAEGUAUBZFEHIZAGAUC
+      ZJKZVPCUCZHIZBGBUCZJKZJKVTLKHIWALKHIDKMUDUENMUFUGZKZNOZCNVPLKZPIZUHZWEUIZ
+      UJZQRUKZHIZWEHIZDKZMOZWJMSIZNUFZUGZKVOJKZVOVRHIZWBKZNOZCNVOLKZPIZUHZXBUIZ
+      UJZQRUKZHIZXBHIZDKZMOZXGMSIZNUFZFXACNEPIZUHZEUIZUJZQRUKZHIZEHIZDKZMOZXRMS
+      IZNUFVNAVOWPXMGWQULWQUQVPVOOZWNXKWOXLNYDWMXJMYDWLXIDYDWKXHWEXBHYDVQWRWJXG
+      HYDVPVOJYDUMZTYDQWIXFRYDWGXDWHXEYDWDXACWFXCYDWEXBNPYDVPVOLYETZUNYDWCWTNYD
+      VSWSWBYDVPVOVRHYEUOTUPURYDWEXBYFUSUTVAZVHYFVHTUPYDWJXGMSYGUOVBFEVCXMULUAV
+      NXKXLNXGMSVDVEVFVGVIVNXKYBXLYCNVNXJYAMVNXIXTDVNXHXSXBEHVNWRFXGXRHFEVJVNQX
+      FXQRVNXDXOXEXPVNXACXCXNVNXBENPFEVKZUNVLVNXBEYHUSUTVAZVHYHVHTUPVNXGXRMSYIU
+      OVBVM $.
+  $}
+
+  ${
+    $d i n x y $.
+    $d i n x y F $.
+    $( Lemma for ~ klnffumin :  the fuel function of a minimization is
+       primitive recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfminpr $p |- ( F e. PrimRec -> ( x e. NN0 |-> if ( ( F ` ( ( ( NC1st
+        ` x ) NCPair inf ( ( { i e. ( 0 ..^ ( NC2nd ` x ) ) | ( ( y e. NN0 |->
+        if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd ` y ) ) NCPair
+        ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( x NCPair i ) ) = 0 }
+        u. { ( NC2nd ` x ) } ) , RR , < ) ) NCPair ( NC2nd ` x ) ) ) = 1 , (
+        inf ( ( { i e. ( 0 ..^ ( NC2nd ` x ) ) | ( ( y e. NN0 |-> if ( ( F ` (
+        ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd ` (
+        NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( x NCPair i ) ) = 0 } u. { (
+        NC2nd ` x ) } ) , RR , < ) + 1 ) , 0 ) ) e. PrimRec ) $=
+      ( cprimrec wcel cn0 cnc1st cfv cncpair co cnc2nd c1 cc0 cmpt wceq a1i syl
+      wa syl2anc vn cv cle wbr cif cfzo crab csn cun cr cinf caddc primrecmptid
+      clt primrecmpt1st primrecmpt2nd primrecmptpair id primrecmptco 1nn0 ax-mp
+      primrecmptconst jca 0nn0 primrecmptifle primrecbmin simpr simpl nc2ndpair
+      fveq2d eqtrd oveq2d nc1stpair oveq1d eqeq1d rabeqbidv sneqd primrecmptsb2
+      uneq12d infeq1d syl3anc primrecmptadd primrecmptifeq ) DEFZAGAUBZHIZWECUB
+      ZJKZBGBUBZHIZHIZWILIZJKZWJLIZJKZDIZMUCUDNMUEOZIZNPZCNWELIZUFKZUGZWTUHZUIZ
+      UJUNUKZJKZWTJKZDIZOEFZAGMOEFZSAGXEMULKZOEFZAGNOEFZSAGXHMPXKNUEOEFWDXIXJWD
+      AGXGOEFZWDXIWDAGXFOEFZAGWTOEFZXNWDAGWFOEFZAGXEOEFZXOWDAGWEOEFZXQXSWDAUMZQ
+      ZAWEUORWDUAGUAUBZHIZWGJKZWQIZNPZCNYBLIZUFKZUGZYGUHZUIZUJUNUKZOEFZXSXPXRWD
+      WQEFZYMWDBGWPOEFZBGMOEFZSBGNOEFZYPSYNWDYOYPWDBGWOOEFZWDYOWDBGWMOEFZBGWNOE
+      FZYRWDBGWKOEFZBGWLOEFZYSWDBGWJOEFZUUAWDBGWIOEFZUUCUUDWDBUMQZBWIUORZBWJUOR
+      WDUUDUUBUUEBWIUPRBWKWLUQTWDUUCYTUUFBWJUPRBWMWNUQTWDURZBWODUSTYPWDMGFZYPUT
+      BMVBVAQZVCWDYQYPYQWDNGFZYQVDBNVBVAQUUIVCBWPMNMVETCUAWQVFRYAXPWDXSXPXTAWEU
+      PZVAQAWEWTXEUAYLWEGFWTGFSZYBWEWTJKZPZSZUJYKXDUNUUOYIXBYJXCUUOYFWSCYHXAUUO
+      YGWTNUFUUOYGUUMLIZWTUUOYBUUMLUULUUNVGZVJUUOUULUUPWTPUULUUNVHZWEWTVIRVKZVL
+      UUOYEWRNUUOYDWHWQUUOYCWEWGJUUOYCUUMHIZWEUUOYBUUMHUUQVJUUOUULUUTWEPUURWEWT
+      VMRVKVNVJVOVPUUOYGWTUUSVQVSVTVRWAZAWFXEUQTWDXSXPYAUUKRAXFWTUQTUUGAXGDUSTX
+      JWDUUHXJUTAMVBVAQZVCWDXLXMWDXRXJXLUVAUVBAXEMWBTXMWDUUJXMVDANVBVAQVCAXHMXK
+      NWCT $.
+  $}
+
+  ${
+    $d a b c i j x y F $.
+    $d a b c j p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r i $.
+    $d p q r x $.
+    $d p q r y $.
+    $( Lemma for ~ klnffumin :  the fuel function of a minimization is
+       monotone.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfminmo $p |- ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e. NN0
+        ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) )
+        = ( F ` ( p NCPair q ) ) ) ) -> A. p e. NN0 A. q e. NN0 A. r e. NN0 ( (
+        ( ( x e. NN0 |-> if ( ( F ` ( ( ( NC1st ` x ) NCPair inf ( ( { i e. ( 0
+        ..^ ( NC2nd ` x ) ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st
+        ` y ) ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_
+        1 , 0 , 1 ) ) ` ( x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , <
+        ) ) NCPair ( NC2nd ` x ) ) ) = 1 , ( inf ( ( { i e. ( 0 ..^ ( NC2nd ` x
+        ) ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair
+        ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) `
+        ( x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) + 1 ) , 0 ) )
+        ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( ( x e. NN0 |-> if ( ( F ` ( (
+        ( NC1st ` x ) NCPair inf ( ( { i e. ( 0 ..^ ( NC2nd ` x ) ) | ( ( y e.
+        NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd ` y ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( x NCPair i )
+        ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) ) NCPair ( NC2nd ` x ) ) ) =
+        1 , ( inf ( ( { i e. ( 0 ..^ ( NC2nd ` x ) ) | ( ( y e. NN0 |-> if ( (
+        F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd
+        ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` ( x NCPair i ) ) = 0 } u. { (
+        NC2nd ` x ) } ) , RR , < ) + 1 ) , 0 ) ) ` ( p NCPair r ) ) = ( ( x e.
+        NN0 |-> if ( ( F ` ( ( ( NC1st ` x ) NCPair inf ( ( { i e. ( 0 ..^ (
+        NC2nd ` x ) ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y )
+        ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0
+        , 1 ) ) ` ( x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) )
+        NCPair ( NC2nd ` x ) ) ) = 1 , ( inf ( ( { i e. ( 0 ..^ ( NC2nd ` x ) )
+        | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair (
+        NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` (
+        x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) + 1 ) , 0 ) ) `
+        ( p NCPair q ) ) ) ) $=
+      ( wcel cv cncpair co cfv cc0 wne cle wbr wceq cn0 c1 syl2anc va vb cnc1st
+      vc vj cprimrec wa wi wral cnc2nd cif cmpt cfzo crab csn cun cr cinf caddc
+      clt simp2 simp1d simp3d klnfminval simp2d prlembminnn0 nn0red prlembminle
+      w3a syl simp3 simprd letrd simpld neeq1d iffalse necon1ai ax-1ne0 eqnetrd
+      mpbid a1i jca simp1 ncpaircl 3jca klnfmo mpd eqtrd 1le1 eqbrtrd klnfmintv
+      wb syl3anc mpbird a1d adantr simpr prlembminnz elfzonn0 mtbid primrecfvcl
+      wn 1re ltnled klnfgt1ne0 breq1d mtbird prlembmineq oveq2d oveq1d ifbieq1d
+      fveq2d eqeq1d ifbid eqtr4d klnfmoi ) DUFHZGIZFIZJKDLZMNXSEIZOPUGXRYAJKDLX
+      TQUHERUIFRUIGRUIZUGZARAIZUCLYDCIZJKBRBIZUCLZUCLYFUJLJKYGUJLJKDLSOPMSUKULZ
+      LMQCMYDUJLZUMKUNYIUOUPUQUTURZJKYIJKDLSQYJSUSKMUKULZEFGUAUBUDYCUAIZRHZUBIZ
+      RHZUDIZRHZVIZYLYNJKZYKLZMNZYNYPOPZUGZVIZYLYPJKZYKLZYLYSYEJKYHLMQCMYNUMKUN
+      YNUOUPUQUTURZJKZYNJKDLZSQZUUGSUSKZMUKZYTUUDUUFUUHYPJKZDLZSQZUUKMUKZUULUUD
+      UUFYLUUEYEJKYHLMQCMYPUMKUNYPUOUPUQUTURZJKZYPJKZDLZSQZUUQSUSKZMUKZUUPUUDYM
+      YQUUFUVCQUUDYMYOYQYCYRUUCVAZVBZUUDYMYOYQUVDVCZABCDYPYLVDTUUDUVAUUOUVBUUKM
+      UUDUUTUUNSUUDUUSUUMDUUDUURUUHYPJUUDUUQUUGYLJUUDUUEUUGCUEYHYPUVFUUDYOUUGRH
+      ZUUDYMYOYQUVDVEZYSCYHYNVFVJZUUDUUGYNYPUUDUUGUVIVGUUDYNUVHVGUUDYPUVFVGUUDY
+      OUUGYNOPUVHYSCYHYNVHVJUUDUUAUUBYCYRUUCVKZVLZVMUUDUUEUUGJKYHLMQZUUGYPUTPUU
+      DUVLUUNSOPZUUDUUNSSOUUDUUNUUISUUDUUIMNZUUBUGZUUNUUIQZUUDUVNUUBUUDUUISMUUD
+      UULMNZUUJUUDUUAUVQUUDUUAUUBUVJVNUUDYTUULMUUDYMYOYTUULQUVEUVHABCDYNYLVDTZV
+      OVTUUJUULMUUJUUKMVPVQVJZSMNUUDVRWAVSUVKWBUUDYBUUHRHZYOYQVIUVOUVPUHUUDXQYB
+      YCYRUUCWCZVLZUUDUVTYOYQUUDYMUVGUVTUVEUVIYLUUGWDTUVHUVFWEDYNYPUUHEFGWFTWGZ
+      UVSWHSSOPUUDWIWAWJUUDYMYQUVGUVLUVMWLUVEUVFUVIBYLDUUGYPWKWMWNWOUUDUEIZMUUG
+      UMKHZUGZUUEUWDJKYHLMQZYLUWDJKZYPJKDLZSOPZUWFUWJUWHYNJKZDLZSOPZUWFYSUWDJKY
+      HLMQZUWMUWFYOUWEUWNXBUUDYOUWEUVHWPZUUDUWEWQZYSCYHUWDYNWRTUWFYMYOUWDRHZUWN
+      UWMWLUUDYMUWEUVEWPZUWOUWFUWEUWQUWPUWDUUGWSVJZBYLDUWDYNWKWMWTZUWFUWIUWLSOU
+      WFUWLMNZUUBUGZUWIUWLQZUWFUXAUUBUWFSUWLUTPZUXAUWFUXDUWMXBUWTUWFSUWLSUQHUWF
+      XCWAUWFUWLUWFXQUWKRHZUWLRHUUDXQUWEUUDXQYBUWAVNWPUWFUWHRHZYOUXEUWFYMUWQUXF
+      UWRUWSYLUWDWDTZUWOUWHYNWDTDUWKXATVGXDWNUWLXEVJUUDUUBUWEUVKWPWBUWFYBUXFYOY
+      QVIUXBUXCUHUUDYBUWEUWBWPUWFUXFYOYQUXGUWOUUDYQUWEUVFWPZWEDYNYPUWHEFGWFTWGX
+      FXGUWFYMYQUWQUWGUWJWLUWRUXHUWSBYLDUWDYPWKWMXGXHZXIXJXLXMUUDUUQUUGSUSUXIXJ
+      XKWHUUDUUOUUJUUKMUUDUUNUUISUWCXMXNWHUVRXOXP $.
+  $}
+
+  ${
+    $d i j m x y A $.
+    $d i j m x y B $.
+    $d i j m x y K $.
+    $d i j m x y L $.
+    $d i j m x y F $.
+    $d j m p q r $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r B $.
+    $d p q r F $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r i $.
+    $d p q r m $.
+    $d p q r x $.
+    $d p q r y $.
+    $( Lemma for ~ klnffumin :  enough fuel for the zero at ` B ` and for
+       the nonzero values below ` B ` gives the result ` B ` of the
+       minimization.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfminlem1 $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( A e. NN0 /\ B e. NN0 ) /\ ( ( K
+        e. NN0 /\ L e. NN0 ) /\ ( ( F ` ( ( A NCPair B ) NCPair L ) ) = 1 /\ A.
+        m e. ( 0 ..^ B ) 1 < ( F ` ( ( A NCPair m ) NCPair K ) ) ) ) ) -> ( ( x
+        e. NN0 |-> if ( ( F ` ( ( ( NC1st ` x ) NCPair inf ( ( { i e. ( 0 ..^ (
+        NC2nd ` x ) ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y )
+        ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0
+        , 1 ) ) ` ( x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) )
+        NCPair ( NC2nd ` x ) ) ) = 1 , ( inf ( ( { i e. ( 0 ..^ ( NC2nd ` x ) )
+        | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair (
+        NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) ` (
+        x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) + 1 ) , 0 ) ) `
+        ( A NCPair ( ( K + L ) + B ) ) ) = ( B + 1 ) ) $=
+      ( wcel cncpair co cfv cc0 wbr cn0 c1 vj cprimrec cv wne cle wceq wral clt
+      wa wi cfzo w3a caddc cnc1st cnc2nd cif cmpt crab csn cr cinf simp2 simpld
+      cun simp3 simprd nn0addcl syl2anc klnfminval nn0red nn0addge2 ax-1ne0 a1i
+      eqnetrd nn0addge1 letrd jca simp1 ncpaircl 3jca klnfmo eqtrd 1le1 eqbrtrd
+      mpd wb klnfmintv syl3anc mpbird a1d wn adantr oveq2d oveq1d fveq2d breq2d
+      simpr id rspcv sylc klnfgt1ne0 syl elfzonn0 1re primrecfvcl ltnled mtbird
+      mpbid prlembmineq eqeq1d ifbieq1d iftrue ) GUBMZLUCZKUCZNOGPZQUDXOJUCZUER
+      UIXNXQNOGPXPUFUJJSUGKSUGLSUGZUIZCSMZDSMZUIZHSMZISMZUIZCDNOZINOGPZTUFZTCFU
+      CZNOZHNOZGPZUHRZFQDUKOZUGZUIZUIZULZCHIUMOZDUMOZNOZASAUCZUNPUUBEUCZNOBSBUC
+      ZUNPZUNPUUDUOPNOUUEUOPNOGPTUERQTUPUQZPQUFEQUUBUOPZUKOURUUGUSVDUTUHVAZNOUU
+      GNOGPTUFUUHTUMOQUPUQPZYFYTNOZGPZTUFZDTUMOZQUPZUUMYRUUICUUAUUCNOUUFPQUFEQY
+      TUKOURYTUSVDUTUHVAZNOZYTNOZGPZTUFZUUOTUMOZQUPZUUNYRXTYTSMZUUIUVAUFYRXTYAX
+      SYBYQVBZVCZYRYSSMZYAUVBYRYCYDUVEYRYCYDYRYEYPXSYBYQVEZVCZVCZYRYCYDUVGVFZHI
+      VGVHZYRXTYAUVCVFZYSDVGVHZABEGYTCVIVHYRUUSUULUUTUUMQYRUURUUKTYRUUQUUJGYRUU
+      PYFYTNYRUUODCNYRUUADEUAUUFYTUVLUVKYRDUTMUVEDYTUERYRDUVKVJUVJDYSVKVHYRUUAD
+      NOUUFPQUFZDYTUHRYRUVMUUKTUERZYRUUKTTUEYRUUKYGTYRYGQUDZIYTUERZUIZUUKYGUFZY
+      RUVOUVPYRYGTQYRYHYOYRYEYPUVFVFZVCZTQUDYRVLVMVNYRIYSYTYRIUVIVJZYRYSUVJVJZY
+      RYTUVLVJZYRIUTMYCIYSUERUWAUVHIHVKVHYRYSUTMYAYSYTUERUWBUVKYSDVOVHZVPVQYRXR
+      YFSMZYDUVBULUVQUVRUJYRXMXRXSYBYQVRZVFZYRUWEYDUVBYRXTYAUWEUVDUVKCDVSVHUVIU
+      VLVTGIYTYFJKLWAVHWEUVTWBZTTUERYRWCVMWDYRXTUVBYAUVMUVNWFUVDUVLUVKBCGDYTWGW
+      HWIWJYRUAUCZYNMZUIZUUAUWINOUUFPQUFZCUWINOZYTNOZGPZTUERZUWKTUWOUHRZUWPWKUW
+      KUWQTUWMHNOZGPZUHRZUWKUWJYOUWTYRUWJWQZYRYOUWJYRYHYOUVSVFWLYMUWTFUWIYNYIUW
+      IUFZYLUWSTUHUXBYKUWRGUXBYJUWMHNUXBYIUWICNUXBWRWMWNWOWPWSWTZUWKUWOUWSTUHUW
+      KUWSQUDZHYTUERZUIZUWOUWSUFZUWKUXDUXEUWKUWTUXDUXCUWSXAXBYRUXEUWJYRHYSYTYRH
+      UVHVJZUWBUWCYRHUTMYDHYSUERUXHUVIHIVOVHUWDVPWLVQUWKXRUWMSMZYCUVBULUXFUXGUJ
+      YRXRUWJUWGWLUWKUXIYCUVBUWKXTUWISMZUXIYRXTUWJUVDWLZUWKUWJUXJUXAUWIDXCXBZCU
+      WIVSVHZYRYCUWJUVHWLYRUVBUWJUVLWLZVTGHYTUWMJKLWAVHWEWPWIUWKTUWOTUTMUWKXDVM
+      UWKUWOUWKXMUWNSMZUWOSMYRXMUWJYRXMXRUWFVCWLUWKUXIUVBUXOUXMUXNUWMYTVSVHGUWN
+      XEVHVJXFXHUWKXTUVBUXJUWLUWPWFUXKUXNUXLBCGUWIYTWGWHXGXIZWMWNWOXJYRUUODTUMU
+      XPWNXKWBYRUULUUNUUMUFUWHUULUUMQXLXBWB $.
+  $}
+
+  ${
+    $d i m x y A $.
+    $d i m x y B $.
+    $d i m x y K $.
+    $d i m x y F $.
+    $d m p q r $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r B $.
+    $d p q r F $.
+    $d p q r K $.
+    $d p q r i $.
+    $d p q r m $.
+    $d p q r x $.
+    $d p q r y $.
+    $( Lemma for ~ klnffumin :  a fuel that gives the result ` B ` of the
+       minimization gives the zero at ` B ` and nonzero values below ` B ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfminlem2 $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( A e. NN0 /\ K e. NN0 /\ B e. NN0
+        ) /\ ( ( x e. NN0 |-> if ( ( F ` ( ( ( NC1st ` x ) NCPair inf ( ( { i
+        e. ( 0 ..^ ( NC2nd ` x ) ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st `
+        ( NC1st ` y ) ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) )
+        ) ) <_ 1 , 0 , 1 ) ) ` ( x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) ,
+        RR , < ) ) NCPair ( NC2nd ` x ) ) ) = 1 , ( inf ( ( { i e. ( 0 ..^ (
+        NC2nd ` x ) ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y )
+        ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0
+        , 1 ) ) ` ( x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) + 1
+        ) , 0 ) ) ` ( A NCPair K ) ) = ( B + 1 ) ) -> ( ( F ` ( ( A NCPair B )
+        NCPair K ) ) = 1 /\ A. m e. ( 0 ..^ B ) 1 < ( F ` ( ( A NCPair m )
+        NCPair K ) ) ) ) $=
+      ( wcel cv cncpair co cfv cc0 wceq cn0 c1 cprimrec wne cle wbr wa wral w3a
+      wi cnc1st cnc2nd cif cmpt cfzo crab csn cun clt caddc simp2 simp1d simp2d
+      cr cinf klnfminval syl2anc simp3 eqtr3d cn simp3d nn0p1nn eqnetrd iffalse
+      syl nnne0 necon1ai iftrue prlembminnn0 nn0cnd 1cnd addcan2d oveq2d oveq1d
+      mpbid fveq2d adantr simpr eleqtrrd prlembminnz elfzonn0 klnfmintv syl3anc
+      wn wb mtbid 1re simp1 simpld ncpaircl primrecfvcl nn0red ltnled ralrimiva
+      a1i mpbird jca ) GUALZKMZJMZNOGPZQUBXHIMZUCUDUEXGXJNOGPXIRUHISUFJSUFKSUFZ
+      UEZCSLZHSLZDSLZUGZCHNOZASAMZUIPXREMZNOBSBMZUIPZUIPXTUJPNOYAUJPNOGPTUCUDQT
+      UKULZPQREQXRUJPZUMOUNYCUOUPVBUQVCZNOYCNOGPTRYDTUROQUKULPZDTUROZRZUGZCDNOZ
+      HNOZGPZTRTCFMZNOZHNOZGPZUQUDZFQDUMOZUFYHCXQXSNOYBPQREQHUMOUNHUOUPVBUQVCZN
+      OZHNOZGPZYKTYHYTYJGYHYSYIHNYHYRDCNYHYRTUROZYFRYRDRYHUUATRZUUBQUKZUUBYFYHU
+      UCUUDUUBRYHUUDQUBUUCYHUUDYFQYHYEUUDYFYHXMXNYEUUDRYHXMXNXOXLXPYGUSZUTZYHXM
+      XNXOUUEVAZABEGHCVDVEXLXPYGVFVGZYHYFVHLZYFQUBYHXOUUIYHXMXNXOUUEVIZDVJVMYFV
+      NVMVKUUCUUDQUUCUUBQVLVOVMZUUCUUBQVPVMUUHVGYHYRDTYHYRYHXNYRSLUUGXQEYBHVQVM
+      VRYHDUUJVRYHVSVTWCZWAWBWDUUKVGYHYPFYQYHYLYQLZUEZYPYOTUCUDZWLUUNXQYLNOYBPQ
+      RZUUOUUNXNYLQYRUMOZLUUPWLYHXNUUMUUGWEZUUNYLYQUUQYHUUMWFZYHUUQYQRUUMYHYRDQ
+      UMUULWAWEWGXQEYBYLHWHVEUUNXMXNYLSLZUUPUUOWMYHXMUUMUUFWEZUURUUNUUMUUTUUSYL
+      DWIVMZBCGYLHWJWKWNUUNTYOTVBLUUNWOXCUUNYOUUNXFYNSLZYOSLYHXFUUMYHXFXKXLXPYG
+      WPWQWEUUNYMSLZXNUVCUUNXMUUTUVDUVAUVBCYLWRVEUURYMHWRVEGYNWSVEWTXAXDXBXE $.
+  $}
+
+  ${
+    $d p q r $.
+    $d p q r A $.
+    $d p q r B $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o B $.
+    $d d h o F $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $( Lemma for ~ partrecssklnf :  the value of the partial function
+       described by a monotone fuel function is a nonnegative integer ` B `
+       exactly when it relates its argument to ` B ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnffveq $p |- ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ B e. NN0 ) -> ( ( { <. d , h >. | ( ( d e. NN0 /\ h
+        e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } ` A ) =
+        B <-> A { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F `
+        ( d NCPair o ) ) = ( h + 1 ) ) } B ) ) $=
+      ( cv cncpair co cfv wa wceq cn0 wral wcel c0 syl cc0 wne cle wbr wi caddc
+      c1 wrex copab cdm wn simpr simplr eqeltrd prlem0nn0 nelne2 ndmfv necon1ai
+      sylancl jca wfun wb simpll klnffun funbrfv2b mpbird simpl funbrfv impbid
+      ex ) HJZGJZKLEMZUAUBVLFJZUCUDNVKVNKLEMVMOUEFPQGPQHPQZBPRZNZAIJZPRCJZPRNVR
+      DJKLEMVSUGUFLODPUHNICUIZMZBOZABVTUDZVQWBWCVQWBNZWCAVTUJRZWBNZWDWEWBWDWASU
+      BZWEWDWAPRSPRUKWGWDWABPVQWBULZVOVPWBUMUNUOWASPUPUSWEWASAVTUQURTWHUTWDVTVA
+      ZWCWFVBWDVOWIVOVPWBVCCDEFGHIVDZTABVTVETVFVJVQWIWCWBUEVQVOWIVOVPVGWJTABVTV
+      HTVI $.
+  $}
+
+  ${
+    $d k o A $.
+    $d k o F $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r k $.
+    $d p q r o $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o F $.
+    $d d h o k $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $( Lemma for ~ partrecssklnf :  the value of the partial function
+       described by a monotone fuel function is zero exactly when some fuel
+       gives the value ` 1 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffv0 $p |- ( ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) /\ A e. NN0 ) -> ( ( { <. d , h >. | ( ( d e. NN0 /\ h
+        e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } ` A ) =
+        0 <-> E. k e. NN0 ( F ` ( A NCPair k ) ) = 1 ) ) $=
+      ( cv cncpair co cfv cc0 wa wceq cn0 wcel c1 wrex wne cle wral caddc copab
+      wbr wi wb simpl 0nn0 a1i klnffveq syl2anc klnffubr bitrdi simpr biantrurd
+      jca bitr4d 0p1e1 eqeq2i rexbii id oveq2d fveq2d eqeq1d cbvrexvw bitri ) H
+      JZGJZKLEMZNUAVJFJZUBUFOVIVLKLEMVKPUGFQUCGQUCHQUCZAQRZOZAIJZQRBJZQROVPDJZK
+      LEMVQSUDLPDQTOIBUEZMNPZAVRKLZEMZNSUDLZPZDQTZACJZKLZEMZSPZCQTZVOVTVNNQRZOZ
+      WEOZWEVOVTANVSUFZWMVOVMWKVTWNUHVMVNUIWKVOUJUKZANBDEFGHIULUMANBDEIUNUOVOWL
+      WEVOVNWKVMVNUPWOURUQUSWEWBSPZDQTWJWDWPDQWCSWBUTVAVBWPWIDCQVRWFPZWBWHSWQWA
+      WGEWQVRWFAKWQVCVDVEVFVGVHUO $.
+  $}
+
+  ${
+    $d i k s A $.
+    $d i k s F $.
+    $d i k s d h o $.
+    $d i k s p q r $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r k $.
+    $d p q r o $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o F $.
+    $d d h o k $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $( Lemma for ~ partrecssklnf :  the value of the partial function
+       described by a monotone primitive recursive fuel function is a positive
+       integer exactly when some fuel gives a value greater than ` 1 ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffvnn $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ A e. NN0 ) -> ( ( { <. d , h >. | (
+        ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h +
+        1 ) ) } ` A ) e. NN <-> E. k e. NN0 1 < ( F ` ( A NCPair k ) ) ) ) $=
+      ( wcel cv cncpair co wbr wa wceq cn0 c1 clt syl vs vi cprimrec cfv cc0 wi
+      wne cle wral caddc wrex copab cn wex cdm c0 simpr nnnn0 prlem0nn0 sylancl
+      wn nelne2 ndmfv necon1ai simplr eldmg mpbid klnffubr simprd oveq2d fveq2d
+      wb sylib id eqeq1d cbvrexvw cr 1re a1i adantr wfun simpld klnffun funbrfv
+      simpl mpd eleq1d ad2antrr nnred peano2re nnge1 ltp1 lelttrd breq2d mpbird
+      rspcev syl2anc rexlimdva exlimdv cmin cif ncpaircl primrecfvcl klnfgt1ne0
+      ex klnfpred cz 1z nn0zd zleltp1 jca elnnnn0c sylibr 3jca klnffubri impbid
+      w3a ) EUCJZHKZGKZLMEUDZUEUGXTFKZUHNOXSYBLMEUDYAPUFFQUIGQUIHQUIZOZAQJZOZAI
+      KZQJBKZQJOYGDKZLMEUDYHRUJMPDQUKOIBULZUDZUMJZRACKZLMZEUDZSNZCQUKZYFYLYQYFY
+      LOZAUAKZYJNZUAUNZYQYRAYJUOJZUUAYRYKUPUGZUUBYRYKQJZUPQJVAUUCYRYLUUDYFYLUQZ
+      YKURTUSYKUPQVBUTUUBYKUPAYJVCVDTYRYEUUBUUAVLYDYEYLVEUAAYJQVFTVGYRYTYQUAYRY
+      TYQYRYTOZAUBKZLMZEUDZYSRUJMZPZUBQUKZYQUUFAYILMZEUDZUUJPZDQUKZUULUUFYEYSQJ
+      OZUUPUUFYTUUQUUPOYRYTUQZAYSBDEIVHVMVIUUOUUKDUBQYIUUGPZUUNUUIUUJUUSUUMUUHE
+      UUSYIUUGALUUSVNVJVKVOVPVMUUFUUKYQUBQUUFUUGQJZOZUUKYQUVAUUKOZUUTRUUISNZYQU
+      UFUUTUUKVEUVBUVCRUUJSNUVBRYSUUJRVQJUVBVRVSUVBYSUUFYSUMJZUUTUUKUUFYLUVDYRY
+      LYTUUEVTUUFYKYSUMUUFYTYKYSPZUURUUFYJWAZYTUVEUFUUFYCUVFUUFXRYCUUFYDYEUUFYF
+      YLYRYTWEWBWBVIBDEFGHIWCZTAYSYJWDTWFWGVGWHZWIZUVBYSVQJZUUJVQJUVIYSWJTUVBUV
+      DRYSUHNUVHYSWKTUVBUVJYSUUJSNUVIYSWLTWMUVBUUIUUJRSUVAUUKUQWNWOYPUVCCUUGQYM
+      UUGPZYOUUIRSUVKYNUUHEUVKYMUUGALUVKVNVJVKWNWPWQXEWRWFXEWSWFXEYFYPYLCQYFYMQ
+      JZOZYPYLUVMYPOZYLYOUEPUEYORWTMXAZUMJZUVNUVOQJZRUVOUHNZOUVPUVNUVQUVRUVNUVQ
+      YOUVORUJMZPZUVNYOQJZYOUEUGZUVQUVTOUVNXRYNQJZUWAUVNXRYCUVNYDYEUVNYFUVLUVMY
+      PWEZWBZWBZWBUVNYEUVLUWCUVNYDYEUWEVIZUVNYFUVLUWDVIZAYMXBWQEYNXCWQUVNYPUWBU
+      VMYPUQZYOXDTYOXFWQZWBZUVNUVRRUVSSNZUVNYPUWLUWIUVNYOUVSRSUVNUVQUVTUWJVIZWN
+      VGUVNRXGJZUVOXGJUVRUWLVLUWNUVNXHVSUVNUVOUWKXIRUVOXJWQWOXKUVOXLXMUVNYKUVOU
+      MUVNAUVOYJNZYKUVOPZUVNYEUVQOZUVLUVTXQUWOUVNUWQUVLUVTUVNYEUVQUWGUWKXKUWHUW
+      MXNAUVOBDEYMIXOTUVNUVFUWOUWPUFUVNYCUVFUVNXRYCUWFVIUVGTAUVOYJWDTWFWGWOXEWR
+      XP $.
+  $}
+
+  ${
+    $d a b j k l m n x f F $.
+    $d a b j k l m n x d h o p q r $.
+    $d a b j k l m n i y $.
+    $d o j l b $.
+    $d i x y F $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r f $.
+    $d p q r h $.
+    $d p q r i $.
+    $d p q r o $.
+    $d p q r x $.
+    $d p q r y $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o f $.
+    $d d h o i $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o x $.
+    $d d h o y $.
+    $( Lemma for ~ klnffumin :  the minimization ~ df-prmin of the partial
+       function described by a monotone primitive recursive fuel function is
+       described by a fuel function that searches, with the given fuel, for the
+       least argument whose value is not greater than ` 1 ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfmineq $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ f = { <. d , h >. | ( ( d e. NN0 /\
+        h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } ) -> (
+        prMin ` f ) = { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0
+        ( ( x e. NN0 |-> if ( ( F ` ( ( ( NC1st ` x ) NCPair inf ( ( { i e. ( 0
+        ..^ ( NC2nd ` x ) ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st
+        ` y ) ) NCPair ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_
+        1 , 0 , 1 ) ) ` ( x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , <
+        ) ) NCPair ( NC2nd ` x ) ) ) = 1 , ( inf ( ( { i e. ( 0 ..^ ( NC2nd ` x
+        ) ) | ( ( y e. NN0 |-> if ( ( F ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair
+        ( NC2nd ` y ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) <_ 1 , 0 , 1 ) ) `
+        ( x NCPair i ) ) = 0 } u. { ( NC2nd ` x ) } ) , RR , < ) + 1 ) , 0 ) )
+        ` ( d NCPair o ) ) = ( h + 1 ) ) } ) $=
+      ( wcel cv cncpair co cfv wa wceq cn0 simpld va vb vm vn vk vj vl cprimrec
+      cc0 wne cle wbr wi wral c1 caddc wrex copab cprmin cnc1st cnc2nd cif cmpt
+      cfzo crab csn cun cr clt cinf cxp wss prminss relxp relss mp2 a1i relopab
+      wrel cn cvv prminval ax-mp breqi simpl simpr oveq12d fveq2d eqeq1d oveq2d
+      vex oveq1d eleq1d raleqbidv anbi12d brab2a bitri wb fveq1d ralbidv adantr
+      eqid simprd ncpaircl syl2anc klnffv0 elfzonn0 syl klnffvnn ralbidva bitrd
+      klnfcoll syl3anc mpd id breq2d cbvrexvw sylib reeanv nn0addcl klnfminlem1
+      jca sylibr rspcev ex rexlimdvva 3jca klnfminlem2 ralimdv rexlimdva impbid
+      w3a sylc pm5.32da bitrid klnffubr bitr4di eqbrrdv ) GUHLZJMZIMZNOGPZUIUJU
+      UAHMZUKULQYTUUCNOGPUUBRUMHSUNISUNJSUNZQZCMZKMZSLDMZSLQZUUGFMZNOZGPUUHUOUP
+      OZRFSUQQKDURZRZQZUAUBUUFUSPZUUIUUKASAMZUTPUUQEMNOBSBMZUTPZUTPUURVAPNOUUSV
+      APNOGPUOUKULUIUOVBVCPUIREUIUUQVAPZVDOVEUUTVFVGVHVIVJZNOUUTNOGPUORUVAUOUPO
+      UIVBVCZPUULRFSUQQZKDURZUUPVSZUUOUUPSSVKZVLUVFVSUVEUUFVMSSVNUUPUVFVOVPVQUV
+      DVSUUOUVCKDVRVQUUOUAMZUBMZUUPULZUVGSLZUVHSLZQZUVGUUJNOZUVBPZUVHUOUPOZRZFS
+      UQZQZUVGUVHUVDULUVIUVLUVGUVHNOZUUFPZUIRZUVGUCMZNOZUUFPZVTLZUCUIUVHVDOZUNZ
+      QZQZUUOUVRUVIUVGUVHUUQSLUDMZSLQUUQUWJNOZUUFPZUIRZUUQUWBNOZUUFPZVTLZUCUIUW
+      JVDOZUNZQZQAUDURZULUWIUVGUVHUUPUWTUUFWALUUPUWTRCWKAUCUDUUFWAWBWCWDUWSUWHA
+      UDUVGUVHSSUWTUUQUVGRZUWJUVHRZQZUWMUWAUWRUWGUXCUWLUVTUIUXCUWKUVSUUFUXCUUQU
+      VGUWJUVHNUXAUXBWEZUXAUXBWFZWGWHWIUXCUWPUWEUCUWQUWFUXCUWJUVHUIVDUXEWJUXCUW
+      OUWDVTUXCUWNUWCUUFUXCUUQUVGUWBNUXDWLWHWMWNWOUWTXBWPWQUUOUVLUWHUVQUUOUVLQZ
+      UWHUVSUEMZNOZGPZUORZUESUQZUOUWCUXGNOZGPZVIULZUESUQZUCUWFUNZQZUVQUXFUWHUVS
+      UUMPZUIRZUWCUUMPZVTLZUCUWFUNZQZUXQUUOUWHUYCWRUVLUUOUWAUXSUWGUYBUUOUVTUXRU
+      IUUOUVSUUFUUMUUEUUNWFZWSWIUUOUWEUYAUCUWFUUOUWDUXTVTUUOUWCUUFUUMUYDWSWMWTW
+      OXAUXFUXSUXKUYBUXPUXFUUDUVSSLZUXSUXKWRUXFYSUUDUXFUUEUUNUUOUVLWETZXCUXFUVJ
+      UVKUYEUXFUVJUVKUUOUVLWFZTZUXFUVJUVKUYGXCUVGUVHXDXEUVSDUEFGHIJKXFXEUXFUYAU
+      XOUCUWFUXFUWBUWFLZQZUUEUWCSLZUYAUXOWRUXFUUEUYIUYFXAUYJUVJUWBSLZUYKUXFUVJU
+      YIUYHXAUYJUYIUYLUXFUYIWFUWBUVHXGXHUVGUWBXDXEUWCDUEFGHIJKXIXEXJWOXKUXFUXQU
+      VQUXFUXQUVQUXFUXQQZUOUWCUFMZNOZGPZVIULZUCUWFUNZUVSUGMZNOZGPZUORZQZUGSUQUF
+      SUQZUVQUYMUYRUFSUQZVUBUGSUQZQVUDUYMVUEVUFUYMUXNUCUWFUNZUESUQZVUEUYMUXPVUH
+      UYMUXKUXPUXFUXQWFZXCUYMUUDUVJUVKUXPVUHUMUYMYSUUDUYMUUEUUNUYMUUOUVLUXFUXQW
+      EZTTXCUYMUVJUVKUYMUUOUVLVUJXCZTUYMUVJUVKVUKXCUVGUVHUEUCGHIJXLXMXNVUGUYRUE
+      UFSUXGUYNRZUXNUYQUCUWFVULUXMUYPUOVIVULUXLUYOGVULUXGUYNUWCNVULXOZWJWHXPZWT
+      XQXRUYMUXKVUFUYMUXKUXPVUITUXJVUBUEUGSUXGUYSRZUXIVUAUOVUOUXHUYTGVUOUXGUYSU
+      VSNVUOXOWJWHWIXQXRYBUYRVUBUFUGSSXSYCUYMVUCUVQUFUGSSUYMUYNSLZUYSSLZQZQZVUC
+      UVQVUSVUCQZUYNUYSUPOZUVHUPOZSLZUVGVVBNOZUVBPZUVORZUVQVUTVVASLZUVKVVCVUTVU
+      PVUQVVGVUTVUPVUQVUTUYMVURVUSVUCWEZXCZTVUTVUPVUQVVIXCUYNUYSXTXEVUTUVJUVKVU
+      TUUOUVLVUTUXFUXQVUTUYMVURVVHTTZXCZXCVVAUVHXTXEVUTUUEUVLVURVUBUYRQZQVVFVUT
+      UUEUUNVUTUUOUVLVVJTTVVKVUTVURVVLVVIVUTVUBUYRVUTUYRVUBVUSVUCWFZXCVUTUYRVUB
+      VVMTYBYBABUVGUVHEUCGUYNUYSHIJYAXMUVPVVFFVVBSUUJVVBRZUVNVVEUVOVVNUVMVVDUVB
+      VVNUUJVVBUVGNVVNXOWJWHWIYDXEYEYFXNYEUXFUVQUXQUXFUVQQZUVGUYNNOZUVBPZUVORZU
+      FSUQZUXQVVOUVQVVSUXFUVQWFUVPVVRFUFSUUJUYNRZUVNVVQUVOVVTUVMVVPUVBVVTUUJUYN
+      UVGNVVTXOWJWHWIXQXRVVOVVRUXQUFSVVOVUPQZVVRUXQVWAVVRQZUXKUXPVWBVUPUVSUYNNO
+      ZGPZUORZUXKVWBVVOVUPVWAVVRWEZXCZVWBVWEUYRVWBUUEUVJVUPUVKYLVVRVWEUYRQVWBUU
+      EUUNVWBUUOUVLVWBUXFUVQVWBVVOVUPVWFTTZTTVWBUVJVUPUVKVWBUVJUVKVWBUUOUVLVWHX
+      CZTVWGVWBUVJUVKVWIXCYGVWAVVRWFABUVGUVHEUCGUYNHIJYHXMZTUXJVWEUEUYNSVULUXIV
+      WDUOVULUXHVWCGVULUXGUYNUVSNVUMWJWHWIYDXEVWBVUPUYRUXPVWGVWBVWEUYRVWJXCVUPU
+      YQUXOUCUWFVUPUYQUXOUXNUYQUEUYNSVUNYDYEYIYMYBYEYJXNYEYKXKYNYOUVGUVHDFUVBKY
+      PYQYR $.
+  $}
+
+  ${
+    $d e w i x y F $.
+    $d i x y d h o $.
+    $d i x y p q r $.
+    $d i x y f $.
+    $d f F $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r f $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o e $.
+    $d d h o f $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( The partial functions described by monotone primitive recursive fuel
+       functions are closed under minimization ~ df-prmin .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnffumin $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ f = { <. d , h >. | ( ( d e. NN0 /\
+        h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } ) -> (
+        prMin ` f ) e. { w | E. e e. PrimRec ( A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( e ` ( p NCPair r
+        ) ) = ( e ` ( p NCPair q ) ) ) /\ w = { <. d , h >. | ( ( d e. NN0 /\ h
+        e. NN0 ) /\ E. o e. NN0 ( e ` ( d NCPair o ) ) = ( h + 1 ) ) } ) } ) $=
+      ( vx cv cncpair co cfv cc0 wa wceq cn0 wral vi vy cprimrec wne cle wbr wi
+      wcel caddc wrex copab cprmin cnc1st cnc2nd cif cmpt cfzo crab csn cun clt
+      c1 cr cinf cab klnfmineq simpll klnfminpr syl simpl klnfminmo jca eqeltrd
+      klnffuel ) FUCUHZILZHLZMNZFOZPUDVQGLZUEUFZQVPVTMNZFOVSRUGGSTHSTISTZQZCLZJ
+      LZSUHDLZSUHQZWFELMNZFOWGVBUINZRESUJQJDUKRZQZWEULOWHWIKSKLZUMOWMUALMNUBSUB
+      LZUMOZUMOWNUNOMNWOUNOMNFOVBUEUFPVBUOUPOPRUAPWMUNOZUQNURWPUSUTVCVAVDZMNWPM
+      NFOVBRWQVBUINPUOUPZOWJRESUJQJDUKZVRBLZOZPUDWAQWBWTOXARUGGSTHSTISTALWHWIWT
+      OWJRESUJQJDUKRQBUCUJAVEZKUBCDUAEFGHIJVFWLWRUCUHZVRWROZPUDWAQWBWROXDRUGGST
+      HSTISTZQWSXBUHWLXCXEWLVOXCVOWCWKVGKUBUAFVHVIWLWDXEWDWKVJKUBUAFGHIVKVIVLAB
+      DEWRGHIJVNVIVM $.
+  $}
+
+  ${
+    $d p q r $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $( Lemma for ~ partrecssklnf :  the partial function described by a
+       monotone fuel function is a partial function on ` NN0 ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnffupm $p |- ( A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( F ` ( p
+        NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) ) = ( F ` ( p
+        NCPair q ) ) ) -> { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e.
+        NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } e. ( NN0 ^pm NN0 ) ) $=
+      ( cv cncpair co cfv wa wceq cn0 wral wcel cdm wss crn ax-mp cc0 wne wi c1
+      cle wbr caddc wrex copab wfun cpm klnffun opabssxp dmss dmxpss sstri rnss
+      cxp a1i rnxpss prlempm syl3anc ) FHZEHZIJCKZUAUBVDDHZUEUFLVCVFIJCKVEMUCDN
+      OENOFNOZGHZNPAHZNPLVHBHIJCKVIUDUGJMBNUHZLGAUIZUJVKQZNRZVKSZNRZVKNNUKJPABC
+      DEFGULVMVGVLNNURZQZNVKVPRZVLVQRVJGANNUMZVKVPUNTNNUOUPUSVOVGVNVPSZNVRVNVTR
+      VSVKVPUQTNNUTUPUSVKVAVB $.
+  $}
+
+  ${
+    $d n y G $.
+    $( Lemma for ~ klnffurec :  the step function of the fuel function of a
+       primitive recursion is primitive recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfrecg1pr $p |- ( G e. PrimRec -> ( y e. NN0 |-> if ( ( NC2nd ` (
+        NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( (
+        NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 ,
+        ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y )
+        ) ) ) ) ) e. PrimRec ) $=
+      ( vn cprimrec wcel cn0 cnc2nd cfv cmpt cc0 cnc1st wceq c1 cmin co cncpair
+      cif a1i syl syl2anc primrecmptid primrecmpt2nd 0nn0 primrecmptconst ax-mp
+      cv primrecmpt1st primrecpred wa simpr eqeq1d primrecmptsb1 primrecmptpair
+      oveq1d ifbieq2d id primrecmptco primrecmptif0 syl3anc ) BDEZAFAUFZGHZGHZI
+      DEZAFJIDEZAFVAKHZKHZVBKHZVCJLZJVCMNOZQZPOZPOZVFGHZPOZBHZIDEZAFVIJVPQIDEUT
+      AFVBIDEZVDUTAFVAIDEZVRVSUTAUARZAVAUBSZAVBUBSZVEUTJFEVEUCAJUDUERUTAFVOIDEZ
+      UTVQUTAFVMIDEZAFVNIDEZWCUTAFVGIDEZAFVLIDEZWDUTAFVFIDEZWFUTVSWHVTAVAUGSZAV
+      FUGSUTAFVHIDEZAFVKIDEZWGUTVRWJWAAVBUGSUTCFCUFZJLZJWLMNOZQZIDEZVDWKWPUTCUH
+      RWBAVCVKCWOVCFEZWLVCLZUIZWMVIWNVJJWSWLVCJWQWRUJZUKWSWLVCMNWTUNUOULTAVHVKU
+      MTAVGVLUMTUTWHWEWIAVFUBSAVMVNUMTUTUPAVOBUQTAJVPVCURUS $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y G $.
+    $( Lemma for ~ klnffurec :  the fuel function of a primitive recursion
+       is primitive recursive.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecpr $p |- ( ( F e. PrimRec /\ G e. PrimRec ) -> ( x e. NN0 |-> (
+        ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G `
+        ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair
+        if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) -
+        1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( ( NC1st ` (
+        NC1st ` x ) ) NCPair ( NC2nd ` x ) ) NCPair ( NC2nd ` ( NC1st ` x ) ) )
+        ) ) e. PrimRec ) $=
+      ( cprimrec wcel cn0 cv cnc1st cfv cnc2nd cncpair co cc0 cif primrecmpt1st
+      cmpt syl primrecmpt2nd syl2anc wa wceq cprrec primrecmptid primrecmptpair
+      c1 cmin a1i simpl simpr klnfrecg1pr primrecrec primrecmptco ) CEFZDEFZUAZ
+      AGAHZIJZIJZUQKJZLMZURKJZLMZQEFZCBGBHZKJZKJZNUBZNVEIJZIJVFIJVHNVGUFUGMOLML
+      MVIKJLMDJOQZUCMZEFZAGVCVKJQEFUPAGVAQEFZAGVBQEFZVDUPAGUSQEFZAGUTQEFZVMUPAG
+      URQEFZVOUPAGUQQEFZVQVRUPAUDUHZAUQPRZAURPRUPVRVPVSAUQSRAUSUTUETUPVQVNVTAUR
+      SRAVAVBUETUPUNVJEFZVLUNUOUIUPUOWAUNUOUJBDUKRCVJULTAVCVKUMT $.
+  $}
+
+  ${
+    $d y F $.
+    $d y G $.
+    $( Lemma for ~ klnffurec :  the start value of the fuel computation of a
+       primitive recursion.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecv0 $p |- ( ( ( F e. PrimRec /\ G e. PrimRec ) /\ ( A e. NN0 /\ K
+        e. NN0 ) ) -> ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) )
+        = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` (
+        NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd
+        ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) )
+        ) ` ( ( A NCPair K ) NCPair 0 ) ) = ( F ` ( A NCPair K ) ) ) $=
+      ( cprimrec wcel wa cn0 co cnc2nd cfv cc0 cnc1st cif cncpair simpld wf syl
+      wceq cpm cv c1 cmin cprrec simpl primrecf prlemfpm simprd klnfrecg1pr jca
+      cmpt simpr ncpaircl syl2anc prrecfv0 ) CFGZDFGZHZBIGZEIGZHZHZCIIUAJZGZAIA
+      UBZKLZKLZMTZMVFNLZNLVGNLVIMVHUCUDJOPJPJVJKLPJDLOULZVDGZHBEPJZIGZVMMPJCVKU
+      EJLVMCLTVCVEVLVCUQVEVCUQURUSVBUFZQUQIICRVECUGCUHSSVCURVLVCUQURVOUIURIIVKR
+      ZVLURVKFGVPADUJVKUGSVKUHSSUKVCUTVAVNVCUTVAUSVBUMZQVCUTVAVQUIBEUNUOVMCVKUP
+      UO $.
+  $}
+
+  ${
+    $d y z A $.
+    $d y z K $.
+    $d y z J $.
+    $d y z G $.
+    $( Lemma for ~ klnfrecg1v .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecg1vlem $p |- ( ( ( A e. NN0 /\ K e. NN0 ) /\ ( J e. NN0 /\ z e.
+        NN0 ) ) -> ( ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , (
+        G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) )
+        NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y
+        ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ` ( ( A NCPair
+        K ) NCPair ( J NCPair z ) ) ) = if ( z = 0 , 0 , ( G ` ( ( A NCPair ( J
+        NCPair if ( z = 0 , 0 , ( z - 1 ) ) ) ) NCPair K ) ) ) ) $=
+      ( cn0 wcel cncpair co cnc2nd cfv cc0 cnc1st c1 cif fveq2d oveq12d syl2anc
+      wceq wa cv cmin cmpt eqid id eqeq1d oveq1d ifbieq2d simpl simpld ncpaircl
+      cvv simprd simpr c0ex fvex ifex a1i fvmptd3 nc2ndpair eqtrd nc1stpair ) C
+      GHZFGHZUAZEGHZBUBZGHZUAZUAZCFIJZEVHIJZIJZAGAUBZKLZKLZMTZMVONLZNLZVPNLZVRM
+      VQOUCJZPZIJZIJZVSKLZIJZDLZPZUDZLVNKLZKLZMTZMVNNLZNLZWKNLZWMMWLOUCJZPZIJZI
+      JZWNKLZIJZDLZPZVHMTZMCEXEMVHOUCJZPZIJZIJZFIJZDLZPVKAVNWIXDGWJUMWJUEVOVNTZ
+      VRWMWHXCMXLVQWLMXLVPWKKXLVOVNKXLUFZQZQZUGZXLWGXBDXLWEWTWFXAIXLVTWOWDWSIXL
+      VSWNNXLVOVNNXMQZQXLWAWPWCWRIXLVPWKNXNQXLVRWMWBWQMXPXLVQWLOUCXOUHUIRRXLVSW
+      NKXQQRQUIVKVLGHZVMGHZVNGHVKVDVEXRVKVDVEVFVJUJZUKZVKVDVEXTUNZCFULSZVKVGVIX
+      SVKVGVIVFVJUOZUKZVKVGVIYDUNZEVHULSZVLVMULSXDUMHVKWMMXCUPXBDUQURUSUTVKWMXE
+      XCXKMVKWLVHMVKWLVMKLZVHVKWKVMKVKXRXSWKVMTYCYGVLVMVASZQVKVGVIYHVHTYEYFEVHV
+      ASVBZUGZVKXBXJDVKWTXIXAFIVKWOCWSXHIVKWOVLNLZCVKWNVLNVKXRXSWNVLTYCYGVLVMVC
+      SZQVKVDVEYLCTYAYBCFVCSVBVKWPEWRXGIVKWPVMNLZEVKWKVMNYIQVKVGVIYNETYEYFEVHVC
+      SVBVKWMXEWQXFMYKVKWLVHOUCYJUHUIRRVKXAVLKLZFVKWNVLKYMQVKVDVEYOFTYAYBCFVASV
+      BRQUIVB $.
+  $}
+
+  ${
+    $d y z A $.
+    $d y z K $.
+    $d y z J $.
+    $d y z G $.
+    $d z Z $.
+    $( Lemma for ~ klnffurec :  the value of the step function of the fuel
+       function of a primitive recursion.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecg1v $p |- ( ( ( A e. NN0 /\ K e. NN0 ) /\ ( J e. NN0 /\ Z e. NN0
+        ) ) -> ( ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G `
+        ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair
+        if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) -
+        1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ` ( ( A NCPair K )
+        NCPair ( J NCPair Z ) ) ) = if ( Z = 0 , 0 , ( G ` ( ( A NCPair ( J
+        NCPair if ( Z = 0 , 0 , ( Z - 1 ) ) ) ) NCPair K ) ) ) ) $=
+      ( vz cn0 wcel wa cncpair co cnc2nd cfv cc0 wceq c1 cmin cif oveq2d cnc1st
+      cv cmpt simprr wi id eleq1d anbi2d fveq2d eqeq1d ifbieq2d eqeq12d imbi12d
+      oveq1d klnfrecg1vlem vtoclg mpcom ) FHIZBHIEHIJZDHIZURJZJZBEKLZDFKLZKLZAH
+      AUBZMNZMNZOPZOVFUANZUANVGUANVIOVHQRLSKLKLVJMNKLCNSUCZNZFOPZOBDVMOFQRLZSZK
+      LZKLZEKLZCNZSZPZUSUTURUDUSUTGUBZHIZJZJZVCDWBKLZKLZVKNZWBOPZOBDWIOWBQRLZSZ
+      KLZKLZEKLZCNZSZPZUEVBWAUEGFHWBFPZWEVBWQWAWRWDVAUSWRWCURUTWRWBFHWRUFZUGUHU
+      HWRWHVLWPVTWRWGVEVKWRWFVDVCKWRWBFDKWSTTUIWRWIVMWOVSOWRWBFOWSUJZWRWNVRCWRW
+      MVQEKWRWLVPBKWRWKVODKWRWIVMWJVNOWTWRWBFQRWSUNUKTTUNUIUKULUMAGBCDEUOUPUQ
+      $.
+  $}
+
+  ${
+    $d y F $.
+    $d y G $.
+    $( Lemma for ~ klnffurec :  the values of the fuel computation of a
+       primitive recursion are nonnegative integers.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfreccl $p |- ( ( ( F e. PrimRec /\ G e. PrimRec ) /\ ( A e. NN0 /\ K
+        e. NN0 /\ J e. NN0 ) ) -> ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` (
+        NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( (
+        NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 ,
+        ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y )
+        ) ) ) ) ) ) ` ( ( A NCPair K ) NCPair J ) ) e. NN0 ) $=
+      ( cprimrec wcel wa cn0 w3a cnc2nd cfv cc0 cnc1st cncpair syl2anc ncpaircl
+      co cif cv wceq cmin cprrec simpl simpld simprd klnfrecg1pr syl primrecrec
+      c1 cmpt simpr simp1d simp2d simp3d primrecfvcl ) CGHZDGHZIZBJHZFJHZEJHZKZ
+      IZCAJAUAZLMZLMZNUBZNVFOMZOMVGOMVINVHUKUCSTPSPSVJLMPSDMTULZUDSZGHZBFPSZEPS
+      ZJHZVOVLMJHVEURVKGHZVMVEURUSUTVDUEZUFVEUSVQVEURUSVRUGADUHUICVKUJQVEVNJHZV
+      CVPVEVAVBVSVEVAVBVCUTVDUMZUNVEVAVBVCVTUOBFRQVEVAVBVCVTUPVNERQVLVOUQQ $.
+  $}
+
+  ${
+    $d y F $.
+    $d y G $.
+    $d y A $.
+    $d y J $.
+    $d y K $.
+    $( Lemma for ~ klnffurec :  the step of the fuel computation of a
+       primitive recursion:  zero stays zero, otherwise the fuel function of `
+       G ` is applied to the pair of ` A ` and of ` J ` and the predecessor of
+       the previous value.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecvsuc $p |- ( ( ( F e. PrimRec /\ G e. PrimRec ) /\ ( A e. NN0 /\
+        K e. NN0 /\ J e. NN0 ) ) -> ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` (
+        NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( (
+        NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 ,
+        ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y )
+        ) ) ) ) ) ) ` ( ( A NCPair K ) NCPair ( J + 1 ) ) ) = if ( ( ( F prRec
+        ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( (
+        NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if (
+        ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) )
+        ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair K )
+        NCPair J ) ) = 0 , 0 , ( G ` ( ( A NCPair ( J NCPair if ( ( ( F prRec (
+        y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st
+        ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( (
+        NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) )
+        ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair K ) NCPair
+        J ) ) = 0 , 0 , ( ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y
+        ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` (
+        NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd
+        ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) )
+        ) ` ( ( A NCPair K ) NCPair J ) ) - 1 ) ) ) ) NCPair K ) ) ) ) $=
+      ( cprimrec wcel wa cn0 cncpair co c1 cnc2nd cfv cc0 wceq cif syl jca cmin
+      w3a caddc cv cnc1st cmpt cprrec cpm simpl simpld primrecf prlemfpm simprd
+      wf klnfrecg1pr simp1d simp2d ncpaircl syl2anc simp3d prrecfvsuc klnfreccl
+      simpr klnfrecg1v eqtrd ) CGHZDGHZIZBJHZFJHZEJHZUBZIZBFKLZEMUCLKLCAJAUDZNO
+      ZNOZPQZPVOUEOZUEOVPUEOVRPVQMUALRKLKLVSNOKLDORUFZUGLZOZVNEVNEKLWAOZKLKLVTO
+      ZWCPQZPBEWEPWCMUALRKLKLFKLDORZVMCJJUHLZHZVTWGHZIVNJHZVKIWBWDQVMWHWIVMVFWH
+      VMVFVGVHVLUIZUJVFJJCUNWHCUKCULSSVMVGWIVMVFVGWKUMVGJJVTUNZWIVGVTGHWLADUOVT
+      UKSVTULSSTVMWJVKVMVIVJWJVMVIVJVKVHVLVCZUPZVMVIVJVKWMUQZBFURUSVMVIVJVKWMUT
+      ZTVNCVTEVAUSVMVIVJIVKWCJHZIWDWFQVMVIVJWNWOTVMVKWQWPABCDEFVBTABDEFWCVDUSVE
+      $.
+  $}
+
+  ${
+    $d x y $.
+    $d x A $.
+    $d x K $.
+    $d x J $.
+    $d x F $.
+    $d x G $.
+    $( Lemma for ~ klnffurec :  the value of the fuel function of a
+       primitive recursion at the pair of ` ( A NCPair J ) ` and the fuel ` K `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecval $p |- ( ( A e. NN0 /\ K e. NN0 /\ J e. NN0 ) -> ( ( x e. NN0
+        |-> ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 ,
+        ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) )
+        NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y
+        ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( (
+        NC1st ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) NCPair ( NC2nd ` ( NC1st
+        ` x ) ) ) ) ) ` ( ( A NCPair J ) NCPair K ) ) = ( ( F prRec ( y e. NN0
+        |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` (
+        NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd `
+        ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair K ) NCPair J
+        ) ) ) $=
+      ( cn0 wcel cncpair co cnc1st cfv cnc2nd wceq fveq2d oveq12d syl2anc eqtrd
+      cc0 w3a cv c1 cmin cif cmpt cprrec cvv eqid id simp1 simp3 ncpaircl simp2
+      fvex a1i fvmptd3 nc1stpair nc2ndpair ) CHIZGHIZFHIZUAZCFJKZGJKZAHAUBZLMZL
+      MZVFNMZJKZVGNMZJKZDBHBUBZNMZNMZTOZTVMLMZLMVNLMVPTVOUCUDKUEJKJKVQNMJKEMUEU
+      FUGKZMZUFZMVELMZLMZVENMZJKZWANMZJKZVRMZCGJKZFJKZVRMVCAVEVSWGHVTUHVTUIVFVE
+      OZVLWFVRWJVJWDVKWEJWJVHWBVIWCJWJVGWALWJVFVELWJUJZPZPWJVFVENWKPQWJVGWANWLP
+      QPVCVDHIZVAVEHIVCUTVBWMUTVAVBUKZUTVAVBULZCFUMRZUTVAVBUNZVDGUMRWGUHIVCWFVR
+      UOUPUQVCWFWIVRVCWDWHWEFJVCWBCWCGJVCWBVDLMZCVCWAVDLVCWMVAWAVDOWPWQVDGURRZP
+      VCUTVBWRCOWNWOCFURRSVCWMVAWCGOWPWQVDGUSRQVCWEVDNMZFVCWAVDNWSPVCUTVBWTFOWN
+      WOCFUSRSQPS $.
+  $}
+
+  ${
+    $d t y z A $.
+    $d t y z K $.
+    $d t y z L $.
+    $d t y z J $.
+    $d t y z F $.
+    $d t y z G $.
+    $d t z p q r $.
+    $d t z d h o $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r J $.
+    $d p q r K $.
+    $d p q r L $.
+    $d p q r y $.
+    $( Lemma for ~ klnffurec :  the fuel computation of a primitive
+       recursion keeps a nonzero value when the fuel grows.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfrecmo1 $p |- ( ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r
+        e. NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair
+        r ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A.
+        q e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> (
+        G ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) /\ ( A e. NN0 /\ K
+        e. NN0 /\ L e. NN0 ) /\ J e. NN0 ) -> ( ( ( ( F prRec ( y e. NN0 |-> if
+        ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y )
+        ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y
+        ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd `
+        ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair K ) NCPair J ) ) =/= 0 /\ K <_
+        L ) -> ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 ,
+        0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y
+        ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd
+        ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A
+        NCPair L ) NCPair J ) ) = ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` (
+        NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( (
+        NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 ,
+        ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y )
+        ) ) ) ) ) ) ` ( ( A NCPair K ) NCPair J ) ) ) ) $=
+      ( wcel cncpair co cfv cc0 wa wceq cn0 simpld simprd vz vt cprimrec cv wne
+      cle wbr wi wral w3a cnc2nd cnc1st c1 cmin cif cmpt cprrec caddc id oveq2d
+      fveq2d neeq1d anbi1d eqeq12d imbi12d simpl simp1d klnfrecv0 syl2anc simpr
+      jca simp3d simp2d mpbid 3jca klnfmo mpd eqtrd eqtr4d klnfrecvsuc klnfifne
+      ex eqeq1d oveq1d ifbieq2d ifnefalse eqnetrrd prlempredcl ncpaircl nn0indd
+      syl klnfreccl 3impa ) CUCKZJUDZIUDZLMZCNZOUEWPHUDZUFUGZPWOWSLMZCNWRQUHHRU
+      IIRUIJRUIZPZDUCKZWQDNZOUEWTPXADNXEQUHHRUIIRUIJRUIZPZPZBRKZFRKZGRKZUJZERKB
+      FLMZELMZCARAUDZUKNZUKNZOQZOXOULNZULNXPULNXROXQUMUNMUOLMLMXSUKNLMDNUOUPUQM
+      ZNZOUEZFGUFUGZPZBGLMZELMZXTNZYAQZUHZXHXLPZXMUAUDZLMZXTNZOUEZYCPZYEYKLMZXT
+      NZYMQZUHXMOLMZXTNZOUEZYCPZYEOLMZXTNZYTQZUHXMUBUDZLMZXTNZOUEZYCPZYEUUFLMZX
+      TNZUUHQZUHZXMUUFUMURMZLMZXTNZOUEZYCPZYEUUOLMZXTNZUUQQZUHYIUAUBEYKOQZYOUUB
+      YRUUEUVCYNUUAYCUVCYMYTOUVCYLYSXTUVCYKOXMLUVCUSZUTVAZVBVCUVCYQUUDYMYTUVCYP
+      UUCXTUVCYKOYELUVDUTVAUVEVDVEYKUUFQZYOUUJYRUUMUVFYNUUIYCUVFYMUUHOUVFYLUUGX
+      TUVFYKUUFXMLUVFUSZUTVAZVBVCUVFYQUULYMUUHUVFYPUUKXTUVFYKUUFYELUVGUTVAUVHVD
+      VEYKUUOQZYOUUSYRUVBUVIYNUURYCUVIYMUUQOUVIYLUUPXTUVIYKUUOXMLUVIUSZUTVAZVBV
+      CUVIYQUVAYMUUQUVIYPUUTXTUVIYKUUOYELUVJUTVAUVKVDVEYKEQZYOYDYRYHUVLYNYBYCUV
+      LYMYAOUVLYLXNXTUVLYKEXMLUVLUSZUTVAZVBVCUVLYQYGYMYAUVLYPYFXTUVLYKEYELUVMUT
+      VAUVNVDVEYJUUBUUEYJUUBPZUUDXMCNZYTUVOUUDYECNZUVPUVOWNXDPZXIXKPUUDUVQQUVOW
+      NXDUVOWNXBUVOXCXGUVOXHXLYJUUBVFZSZSZSUVOXDXFUVOXCXGUVTTSVKZUVOXIXKUVOXIXJ
+      XKUVOXHXLUVSTZVGZUVOXIXJXKUWCVLZVKABCDGVHVIUVOUVPOUEZYCPZUVQUVPQZUVOUWFYC
+      UVOUUAUWFUVOUUAYCYJUUBVJZSUVOYTUVPOUVOUVRXIXJPYTUVPQUWBUVOXIXJUWDUVOXIXJX
+      KUWCVMZVKABCDFVHVIZVBVNUVOUUAYCUWITVKUVOXBXLUWGUWHUHUVOWNXBUWATUVOXIXJXKU
+      WDUWJUWEVOCFGBHIJVPVIVQVRUWKVSWBYJUUFRKZPZUUNPZUUSUVBUWNUUSPZUVAUUHOQZOBU
+      UFUWPOUUHUMUNMZUOZLMZLMZFLMDNZUOZUUQUWOUVAUXAUXBUWOUVAUWTGLMZDNZUXAUWOUVA
+      UWPOUXDUOZUXDUWOUVAUULOQZOBUUFUXFOUULUMUNMZUOZLMZLMZGLMZDNZUOZUXEUWOUVRXI
+      XKUWLUJUVAUXMQUWOWNXDUWOWNXBUWOXCXGUWOXHXLUWOYJUWLUWOUWMUUNUWNUUSVFZSZSZS
+      ZSSUWOXDXFUWOXCXGUXQTZSVKZUWOXIXKUWLUWOXIXJXKUWOXHXLUXPTZVGZUWOXIXJXKUXTV
+      LZUWOYJUWLUXOTZVOABCDUUFGVTVIUWOUXFUWPUXLUXDOUWOUULUUHOUWOUUJUUMUWOUUIYCU
+      WOUUIUXBUXAQZUWOUXBOUEZUUIUYDPUWOUURUYEUWOUURYCUWNUUSVJZSZUWOUUQUXBOUWOUV
+      RXIXJUWLUJZUUQUXBQUXSUWOXIXJUWLUYAUWOXIXJXKUXTVMZUYCVOZABCDUUFFVTVIZVBVNU
+      UHUXAWAWKZSZUWOUURYCUYFTZVKUWOUWMUUNUXNTVQZWCZUWOUXKUXCDUWOUXJUWTGLUWOUXI
+      UWSBLUWOUXHUWRUUFLUWOUXFUWPUXGUWQOUYPUWOUULUUHUMUNUYOWDWEUTUTWDVAWEVRUWOU
+      UIUXEUXDQUYMUUHOOUXDWFWKVRUWOUXAOUEZYCPZUXDUXAQZUWOUYQYCUWOUXBUXAOUWOUUIU
+      YDUYLTZUWOUUQUXBOUYKUYGWGWGUYNVKUWOXFUWTRKZXJXKUJUYRUYSUHUWOXDXFUXRTUWOVU
+      AXJXKUWOXIUWSRKZVUAUYAUWOUWLUWRRKZVUBUYCUWOUUHRKZVUCUWOUVRUYHVUDUXSUYJABC
+      DUUFFWLVIUUHWHWKUUFUWRWIVIBUWSWIVIUYIUYBVODFGUWTHIJVPVIVQVRUYTVSUYKVSWBWJ
+      WM $.
+  $}
+
+  ${
+    $d a b c x y F $.
+    $d a b c x y G $.
+    $d a b c p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r x $.
+    $d p q r y $.
+    $( Lemma for ~ klnffurec :  the fuel function of a primitive recursion
+       is monotone.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecmo $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( ( x e. NN0 |-> ( ( F prRec ( y e. NN0 |-> if (
+        ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) )
+        NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y )
+        ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` (
+        NC1st ` y ) ) ) ) ) ) ) ` ( ( ( NC1st ` ( NC1st ` x ) ) NCPair ( NC2nd
+        ` x ) ) NCPair ( NC2nd ` ( NC1st ` x ) ) ) ) ) ` ( p NCPair q ) ) =/= 0
+        /\ q <_ r ) -> ( ( x e. NN0 |-> ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd
+        ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair
+        ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 ,
+        0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st `
+        y ) ) ) ) ) ) ) ` ( ( ( NC1st ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) )
+        NCPair ( NC2nd ` ( NC1st ` x ) ) ) ) ) ` ( p NCPair r ) ) = ( ( x e.
+        NN0 |-> ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 ,
+        0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y
+        ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd
+        ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( (
+        NC1st ` ( NC1st ` x ) ) NCPair ( NC2nd ` x ) ) NCPair ( NC2nd ` ( NC1st
+        ` x ) ) ) ) ) ` ( p NCPair q ) ) ) ) $=
+      ( wcel cv cncpair co cfv cc0 wne wa wceq cn0 wral cnc1st cnc2nd va vb cle
+      vc cprimrec wbr wi cmin cif cmpt cprrec w3a simp2 simp1d ncpair1st2nd syl
+      c1 oveq1d fveq2d nc1stcl simp3d nc2ndcl eqtr3d simp3 simpld simp2d neeq1d
+      klnfrecval syl3anc mpbid simprd jca simp1 klnfrecmo1 eqtrd eqtr4d klnfmoi
+      3jca mpd ) CUEHGIZFIZJKZCLZMNWAEIZUCUFZOVTWDJKZCLWCPUGEQRFQRGQRODUEHWBDLZ
+      MNWEOWFDLWGPUGEQRFQRGQROOZAQAIZSLZSLWITLJKWJTLJKCBQBIZTLZTLZMPZMWKSLZSLWL
+      SLWNMWMUQUHKUIJKJKWOTLJKDLUIUJUKKZLUJZEFGUAUBUDWHUAIZQHZUBIZQHZUDIZQHZULZ
+      WRWTJKZWQLZMNZWTXBUCUFZOZULZWRXBJKZWQLZWRSLZWTJKWRTLZJKWPLZXFXJXLXMXBJKXN
+      JKWPLZXOXJXMXNJKZXBJKZWQLZXLXPXJXRXKWQXJXQWRXBJXJWSXQWRPXJWSXAXCWHXDXIUMZ
+      UNZWRUOUPZURUSXJXMQHZXCXNQHZXSXPPXJWSYCYAWRUTUPZXJWSXAXCXTVAZXJWSYDYAWRVB
+      UPZABXMCDXNXBVHVIVCXJXOMNZXHOZXPXOPZXJYHXHXJXGYHXJXGXHWHXDXIVDZVEXJXFXOMX
+      JXQWTJKZWQLZXFXOXJYLXEWQXJXQWRWTJYBURUSXJYCXAYDYMXOPYEXJWSXAXCXTVFZYGABXM
+      CDXNWTVHVIVCZVGVJXJXGXHYKVKVLXJWHYCXAXCULYDYIYJUGWHXDXIVMXJYCXAXCYEYNYFVR
+      YGBXMCDXNWTXBEFGVNVIVSVOYOVPVQ $.
+  $}
+
+  ${
+    $d y A $.
+    $d y J $.
+    $d y I $.
+    $d y L $.
+    $d y F $.
+    $d y G $.
+    $d y S $.
+    $d y C $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r C $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r I $.
+    $d p q r J $.
+    $d p q r L $.
+    $d p q r S $.
+    $d p q r y $.
+    $( Lemma for ~ klnffurec :  fuels for the previous step of a primitive
+       recursion and for the step function add up to a fuel for the next step.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecsuc1 $p |- ( ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r
+        e. NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair
+        r ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A.
+        q e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> (
+        G ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) /\ ( ( A e. NN0 /\
+        J e. NN0 ) /\ ( S e. NN0 /\ C e. NN0 ) ) /\ ( ( I e. NN0 /\ L e. NN0 )
+        /\ ( ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0
+        , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y )
+        ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd `
+        y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A
+        NCPair I ) NCPair J ) ) = ( S + 1 ) /\ ( G ` ( ( A NCPair ( J NCPair S
+        ) ) NCPair L ) ) = ( C + 1 ) ) ) ) -> ( ( F prRec ( y e. NN0 |-> if ( (
+        NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) )
+        NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y )
+        ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` (
+        NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair ( I + L ) ) NCPair ( J + 1 ) ) )
+        = ( C + 1 ) ) $=
+      ( wcel cncpair co cfv cc0 wa wceq cn0 cprimrec cv wne cle wbr wral cnc2nd
+      wi cnc1st c1 cmin cif cmpt cprrec caddc w3a simp1 simpld simprd jca simp2
+      simp3 nn0addcl syl2anc klnfrecvsuc cn nn0p1nn syl nnne0 eqnetrd cr nn0red
+      nn0addge1 klnfrecmo1 syl3anc mpd eqtrd eqeq1d oveq1d ifbieq2d klnfpredsuc
+      3jca oveq2d fveq2d ifnefalse ncpaircl klnfmoadd2 ) EUAMZLUBZKUBZNOZEPZQUC
+      WJJUBZUDUEZRWIWMNOZEPWLSUHJTUFKTUFLTUFZRZFUAMZWKFPZQUCWNRWOFPWSSUHJTUFKTU
+      FLTUFZRZRZBTMZHTMZRZDTMZCTMZRZRZGTMZITMZRZBGNOHNOEATAUBZUGPZUGPZQSZQXMUIP
+      ZUIPXNUIPXPQXOUJUKOULNONOXQUGPNOFPULUMUNOZPZDUJUOOZSZBHDNOZNOZINOFPZCUJUO
+      OZSZRZRZUPZBGIUOOZNOZHUJUOONOXRPZYDYEYIYLYCYJNOZFPZYDYIYLXTQSZQYNULZYNYIY
+      LYKHNOXRPZQSZQBHYRQYQUJUKOZULZNOZNOZYJNOZFPZULZYPYIWHWRRXCYJTMZXDUPYLUUES
+      YIWHWRYIWHWPYIWQXAXBXIYHUQZURURYIWRWTYIWQXAUUGUSZURUTYIXCUUFXDYIXCXDYIXEX
+      HXBXIYHVAZURZURZYIXJXKUUFYIXJXKYIXLYGXBXIYHVBZURZURZYIXJXKUUMUSZGIVCVDZYI
+      XCXDUUJUSZWBABEFHYJVEVDYIYRYOUUDYNQYIYQXTQYIYQXSXTYIXSQUCZGYJUDUEZRZYQXSS
+      ZYIUURUUSYIXSXTQYIYAYFYIXLYGUULUSZURZYIXTVFMZXTQUCZYIXFUVDYIXFXGYIXEXHUUI
+      USZURZDVGVHXTVIVHZVJYIGVKMXKUUSYIGUUNVLUUOGIVMVDUTYIXBXCXJUUFUPXDUUTUVAUH
+      UUGYIXCXJUUFUUKUUNUUPWBUUQABEFHGYJJKLVNVOVPUVCVQZVRZYIUUCYMFYIUUBYCYJNYIU
+      UAYBBNYIYTDHNYIYTYOQXTUJUKOZULZDYIYRYOYSUVKQUVJYIYQXTUJUKUVIVSVTYIXFUVLDS
+      UVGDWAVHVQWCWCVSWDVTVQYIUVEYPYNSUVHXTQQYNWEVHVQYIWTYCTMZXKXJUPZRZYDQUCZRY
+      NYDSYIUVOUVPYIWTUVNYIWRWTUUHUSYIUVMXKXJYIXCYBTMZUVMUUKYIXDXFUVQUUQUVGHDWF
+      VDBYBWFVDUUOUUNWBUTYIYDYEQYIYAYFUVBUSZYIYEVFMZYEQUCYIXGUVSYIXFXGUVFUSCVGV
+      HYEVIVHVJUTFIGYCJKLWGVHVQUVRVQ $.
+  $}
+
+  ${
+    $d y A $.
+    $d y J $.
+    $d y I $.
+    $d y F $.
+    $d y G $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r C $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r I $.
+    $d p q r J $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r y $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o C $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o I $.
+    $d d h o J $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o y $.
+    $( Lemma for ~ klnffurec :  a fuel for the next step of a primitive
+       recursion is a fuel for the previous step and for the step function.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfrecsuc2 $p |- ( ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r
+        e. NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair
+        r ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A.
+        q e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> (
+        G ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) /\ ( A e. NN0 /\ I
+        e. NN0 /\ J e. NN0 ) /\ ( C e. NN0 /\ ( ( F prRec ( y e. NN0 |-> if ( (
+        NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) )
+        NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y )
+        ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` (
+        NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair I ) NCPair ( J + 1 ) ) ) = ( C +
+        1 ) ) ) -> ( if ( ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y
+        ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` (
+        NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd
+        ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) )
+        ) ` ( ( A NCPair I ) NCPair J ) ) = 0 , 0 , ( ( ( F prRec ( y e. NN0
+        |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` (
+        NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd `
+        ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair I ) NCPair J
+        ) ) - 1 ) ) e. NN0 /\ ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd
+        ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st
+        ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( (
+        NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) )
+        ) ) ) ) ` ( ( A NCPair I ) NCPair J ) ) = ( if ( ( ( F prRec ( y e. NN0
+        |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` (
+        NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd `
+        ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair I ) NCPair J
+        ) ) = 0 , 0 , ( ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y )
+        ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` (
+        NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd
+        ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) )
+        ) ` ( ( A NCPair I ) NCPair J ) ) - 1 ) ) + 1 ) /\ ( A NCPair ( J
+        NCPair if ( ( ( F prRec ( y e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) =
+        0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd
+        ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` (
+        NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) `
+        ( ( A NCPair I ) NCPair J ) ) = 0 , 0 , ( ( ( F prRec ( y e. NN0 |-> if
+        ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` ( NC1st ` y )
+        ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd ` ( NC2nd ` y
+        ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) ) NCPair ( NC2nd `
+        ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair I ) NCPair J ) ) - 1 ) ) ) ) {
+        <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( G ` ( d
+        NCPair o ) ) = ( h + 1 ) ) } C ) ) $=
+      ( wcel cncpair co cfv cc0 wa cn0 cprimrec cv wne cle wbr wceq wi wral w3a
+      c1 caddc cnc2nd cnc1st cmin cif cmpt cprrec copab simp1 simpld simprd jca
+      wrex simp2 simp1d simp2d simp3d 3jca klnfreccl syl2anc klnfrecvsuc eqtr3d
+      simp3 cn nn0p1nn syl nnne0 eqnetrd klnfifne klnfpred ncpaircl klnffubri )
+      FUANZLUBZKUBZOPZFQZRUCWEJUBZUDUEZSWDWHOPZFQWGUFUGJTUHKTUHLTUHZSZGUANZWFGQ
+      ZRUCWISWJGQWNUFUGJTUHKTUHLTUHZSZSZBTNZHTNZITNZUIZCTNZBHOPZIUJUKPOPFATAUBZ
+      ULQZULQZRUFZRXDUMQZUMQXEUMQXGRXFUJUNPUOOPOPXHULQOPGQUOUPUQPZQZCUJUKPZUFZS
+      ZUIZXCIOPXIQZRUFZRXOUJUNPUOZTNZXOXQUJUKPUFZBIXQOPZOPZCMUBZTNDUBZTNSYBEUBO
+      PGQYCUJUKPUFETVCSMDURUEZXNXRXSXNXOTNZXORUCZXRXSSXNWCWMSZXAYEXNWCWMXNWCWKX
+      NWLWPWQXAXMUSZUTUTXNWMWOXNWLWPYHVAUTVBZXNWRWSWTXNWRWSWTWQXAXMVDZVEZXNWRWS
+      WTYJVFZXNWRWSWTYJVGZVHZABFGIHVIVJXNYFXPRYAHOPGQZUOZYOUFZXNYPRUCYFYQSXNYPX
+      KRXNXJYPXKXNYGXAXJYPUFYIYNABFGIHVKVJXNXBXLWQXAXMVMZVAVLZXNXKVNNZXKRUCXNXB
+      YTXNXBXLYRUTZCVOVPXKVQVPVRXOYOVSVPZUTXOVTVJZUTZXNXRXSUUCVAXNYATNZXBSZWSYO
+      XKUFZUIYDXNUUFWSUUGXNUUEXBXNWRXTTNZUUEYKXNWTXRUUHYMUUDIXQWAVJBXTWAVJUUAVB
+      YLXNYPYOXKXNYFYQUUBVAYSVLVHYACDEGHMWBVPVH $.
+  $}
+
+  ${
+    $d b c i k l s t z A $.
+    $d b c i k l s t z J $.
+    $d b c i k l s t z F $.
+    $d b c i k l s t z G $.
+    $d b c i k l s t z p q r $.
+    $d b c i k l s t z d h o $.
+    $d b c i k l s t z y $.
+    $d y A $.
+    $d y J $.
+    $d y F $.
+    $d y G $.
+    $d p q r $.
+    $d p q r A $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r J $.
+    $d p q r b $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r k $.
+    $d p q r o $.
+    $d p q r y $.
+    $d d h o $.
+    $d d h o A $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o J $.
+    $d d h o b $.
+    $d d h o k $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o y $.
+    $( Lemma for ~ klnffurec :  the primitive recursion ~ df-prrec of the
+       partial functions described by monotone primitive recursive fuel
+       functions relates ` ( A NCPair J ) ` to ` b ` exactly when some fuel
+       makes the fuel computation give ` ( b + 1 ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfrecbr $p |- ( ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) /\ A e. NN0 /\ J e.
+        NN0 ) -> A. b ( ( A NCPair J ) ( { <. d , h >. | ( ( d e. NN0 /\ h e.
+        NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } prRec { <.
+        d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( G ` ( d NCPair o
+        ) ) = ( h + 1 ) ) } ) b <-> ( b e. NN0 /\ E. k e. NN0 ( ( F prRec ( y
+        e. NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st `
+        ( NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd
+        ` ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( A NCPair k ) NCPair J
+        ) ) = ( b + 1 ) ) ) ) $=
+      ( cncpair co cfv wa wceq cn0 syl vz vt vc vs vi cprimrec wcel cc0 wne cle
+      vl cv wbr wi wral caddc wrex copab cprrec cnc2nd cnc1st cmin cif cmpt wal
+      c1 oveq2d breq1d fveq2d eqeq1d rexbidv anbi2d bibi12d albidv cdm prrecfun
+      wb id wfun funbrfv2b ax-mp a1i cpm simpl simpld simprd klnffupm jca simpr
+      prrecdm0 syl2anc prrecfv0 anbi12d bitrd klnffun bitr4d klnffubr biantrurd
+      bitrdi bicomd anbi1d cbvrexvw klnfrecv0 rexbidva bitrid alrimiv wex sylib
+      prrecdmsuc mpbid ncpaircl eldmg funbrfv eleq1d eqtrd eqtr3d mpbird breq2d
+      prrecfvsuc oveq1d eqeq2d reeanv sylibr simplr nn0addcl simpll klnfrecsuc1
+      spvv syl3anc rspcev ex rexlimdvva mpd exlimdv simprr w3a 3jca klnfrecsuc2
+      simprl simp1d simp2d c0ex ovex ifex spcv simp3d rexlimdva cbvalvw nn0indd
+      impbid 3impa ) FUFUGZKULZJULZNOZFPZUHUIUUNIULZUJUMZQUUMUUQNOZFPUUPRUNISUO
+      JSUOKSUOZQZGUFUGZUUOGPZUHUIUURQUUSGPUVCRUNISUOJSUOKSUOZQZQZBSUGZHSUGBHNOZ
+      LULZMULZSUGCULZSUGQZUVJEULZNOZFPUVKVFUPOZRESUQQMCURZUVLUVNGPUVORESUQQMCUR
+      ZUSOZUMZUVISUGZBDULZNOZHNOZFASAULZUTPZUTPZUHRZUHUWDVAPZVAPUWEVAPUWGUHUWFV
+      FVBOVCNONOUWHUTPNOGPVCVDUSOZPZUVIVFUPOZRZDSUQZQZVQZLVEZUVFUVGQZBUAULZNOZU
+      VIUVRUMZUVTUWBUWRNOZUWIPZUWKRZDSUQZQZVQZLVEBUHNOZUVIUVRUMZUVTUWBUHNOZUWIP
+      ZUWKRZDSUQZQZVQZLVEBUBULZNOZUVIUVRUMZUVTUWBUXONOZUWIPZUWKRZDSUQZQZVQZLVEZ
+      BUXOVFUPOZNOZUVIUVRUMZUVTUWBUYENOZUWIPZUWKRZDSUQZQZVQZLVEZUWPUAUBHUWRUHRZ
+      UXFUXNLUYOUWTUXHUXEUXMUYOUWSUXGUVIUVRUYOUWRUHBNUYOVRZVGVHUYOUXDUXLUVTUYOU
+      XCUXKDSUYOUXBUXJUWKUYOUXAUXIUWIUYOUWRUHUWBNUYPVGVIVJVKVLVMVNUWRUXORZUXFUY
+      CLUYQUWTUXQUXEUYBUYQUWSUXPUVIUVRUYQUWRUXOBNUYQVRZVGVHUYQUXDUYAUVTUYQUXCUX
+      TDSUYQUXBUXSUWKUYQUXAUXRUWIUYQUWRUXOUWBNUYRVGVIVJVKVLVMVNUWRUYERZUXFUYMLU
+      YSUWTUYGUXEUYLUYSUWSUYFUVIUVRUYSUWRUYEBNUYSVRZVGVHUYSUXDUYKUVTUYSUXCUYJDS
+      UYSUXBUYIUWKUYSUXAUYHUWIUYSUWRUYEUWBNUYTVGVIVJVKVLVMVNUWRHRZUXFUWOLVUAUWT
+      UVSUXEUWNVUAUWSUVHUVIUVRVUAUWRHBNVUAVRZVGVHVUAUXDUWMUVTVUAUXCUWLDSVUAUXBU
+      WJUWKVUAUXAUWCUWIVUAUWRHUWBNVUBVGVIVJVKVLVMVNUWQUXNLUWQUXHUVTBUVMNOZFPZUW
+      KRZESUQZQZUXMUWQUXHUVGUVTQZVUFQZVUGUWQUXHBUVIUVPUMZVUIUWQUXHBUVPVOUGZBUVP
+      PZUVIRZQZVUJUWQUXHUXGUVRVOZUGZUXGUVRPZUVIRZQZVUNUXHVUSVQZUWQUVRVSZVUTUVPU
+      VQVPZUXGUVIUVRVTWAWBUWQVUPVUKVURVUMUWQUVPSSWCOZUGZUVQVVCUGZQZUVGVUPVUKVQU
+      WQVVDVVEUWQUUTVVDUWQUULUUTUWQUVAUVEUVFUVGWDZWEWFZCEFIJKMWGZTUWQUVDVVEUWQU
+      VBUVDUWQUVAUVEVVGWFWFCEGIJKMWGZTWHZUVFUVGWIZBUVPUVQWJWKUWQVUQVULUVIUWQVVF
+      UVGVUQVULRVVKVVLBUVPUVQWLWKVJWMWNUWQUVPVSZVUJVUNVQUWQUUTVVMVVHCEFIJKMWOTB
+      UVIUVPVTTWPBUVICEFMWQWSUWQVUHUVTVUFUWQUVTVUHUWQUVGUVTVVLWRWTXAWNUWQVUFUXL
+      UVTVUFUWBFPZUWKRZDSUQUWQUXLVUEVVOEDSUVMUWARZVUDVVNUWKVVPVUCUWBFVVPUVMUWAB
+      NVVPVRVGVIVJXBUWQVVOUXKDSUWQUWASUGZQZUXKVVOVVRUXJVVNUWKVVRUULUVBQUVGVVQQU
+      XJVVNRVVRUULUVBVVRUULUUTVVRUVAUVEVVRUVFUVGUWQVVQWDZWEZWEWEVVRUVBUVDVVRUVA
+      UVEVVTWFWEWHVVRUVGVVQVVRUVFUVGVVSWFUWQVVQWIWHABFGUWAXCWKVJWTXDXEVLWNXFUWQ
+      UXOSUGZQZUYDQZUYFUCULZUVRUMZVWDSUGZUYIVWDVFUPOZRZDSUQZQZVQZUCVEUYNVWCVWKU
+      CVWCVWEVWJVWCVWEVWJVWCVWEQZUXPUDULZUVRUMZUDXGZVWJVWLUXPVUOUGZVWOVWLVWPBUX
+      OUXPUVRPZNOZNOZUVQVOZUGZVWLUYFVUOUGZVWPVXAQZVWLVXBUYFUVRPZVWDRZVWLVWEVXBV
+      XEQZVWCVWEWIVVAVWEVXFVQVVBUYFVWDUVRVTWAZXHZWEVWLVWCVXBVXCVQZVWCVWEWDZVWCV
+      VFUVGVWAQZVXIVWCVVDVVEVWCUUTVVDVWCUULUUTVWCUVAUVEVWCUVFUVGVWCUWQVWAVWBUYD
+      WDZWEZWEZWEWFVVITVWCUVDVVEVWCUVBUVDVWCUVAUVEVXNWFWFZVVJTWHZVWCUVGVWAVWCUV
+      FUVGVXMWFZVWCUWQVWAVXLWFZWHZBUVPUVQUXOXIWKZTXJZWEVWLVWCVWPVWOVQZVXJVWCUXP
+      SUGZVYBVWCUVGVWAVYCVXQVXRBUXOXKWKUDUXPUVRSXLTTXJVWLVWNVWJUDVWLVWNVWJVWLVW
+      NQZVWFVWIVYDBUXOVWMNOZNOZSUGZVWFVYDVYGVWFQZVYFUVMNOZGPZVWGRZESUQZVYDVYFVW
+      DUVQUMZVYHVYLQVYDVYMVYFVWTUGZVYFUVQPZVWDRZQZVYDVYNVYPVYDVXAVYNVYDVWLVXAVW
+      LVWNWDZVWLVWPVXAVYAWFTVYDVWSVYFVWTVYDVWRVYEBNVYDVWQVWMUXONVYDVWNVWQVWMRZV
+      WLVWNWIZVVAVWNVYSUNVVBUXPVWMUVRXMWATVGVGZXNXJVYDVXDVYOVWDVYDVXDVWSUVQPZVY
+      OVYDVWCVXDWUBRZVYDVWLVWCVYRVXJTZVWCVVFVXKWUCVXPVXSBUVPUVQUXOXSWKZTVYDVWSV
+      YFUVQWUAVIXOVYDVWLVXEVYRVWLVXBVXEVXHWFTXPWHVYDUVQVSZVYMVYQVQVYDVWCWUFWUDV
+      WCUVDWUFVXOCEGIJKMWOTZTVYFVWDUVQVTTXQVYFVWDCEGMWQXHZWEWFZVYDBUEULZNOZUXON
+      OZUWIPZVWMVFUPOZRZVYFUKULZNOZGPZVWGRZQZUKSUQUESUQZVWIVYDWUOUESUQZWUSUKSUQ
+      ZQWVAVYDWVBWVCVYDUXSWUNRZDSUQZWVBVYDVWMSUGZWVEVYDVWNWVFWVEQZVYTVYDUYDVWNW
+      VGVQZVYDVWCUYDWUDVWBUYDWIZTUYCWVHLUDUVIVWMRZUXQVWNUYBWVGWVJUVIVWMUXPUVRWV
+      JVRZXRWVJUVTWVFUYAWVEWVJUVIVWMSWVKXNWVJUXTWVDDSWVJUWKWUNUXSWVJUVIVWMVFUPW
+      VKXTYAVKWMVMYHTXJZWFWVDWUODUESUWAWUJRZUXSWUMWUNWVMUXRWULUWIWVMUWBWUKUXONW
+      VMUWAWUJBNWVMVRVGZXTVIZVJXBXHVYDVYLWVCVYDVYHVYLWUHWFVYKWUSEUKSUVMWUPRZVYJ
+      WURVWGWVPVYIWUQGWVPUVMWUPVYFNWVPVRVGVIVJXBXHWHWUOWUSUEUKSSYBYCVYDWUTVWIUE
+      UKSSVYDWUJSUGZWUPSUGZQZQZWUTVWIWVTWUTQZWUJWUPUPOZSUGZBWWBNOZUYENOZUWIPZVW
+      GRZVWIWWAWVQWVRWWCWWAWVQWVRVYDWVSWUTYDZWEWWAWVQWVRWWHWFWUJWUPYEWKWWAUVFVX
+      KWVFVWFQZQWVSWUTQWWGWWAVWCUVFWWAVYDVWCVYDWVSWUTYFZWUDTZVWCUWQUVFVWCVWBUWQ
+      VXLUWQVWAWDTZVVGTTWWAVXKWWIWWAUVGVWAWWAVWCUVGWWKVXQTWWAVWCVWAWWKVXRTWHWWA
+      WVFVWFWWAVYDWVFWWJVYDWVFWVEWVLWETWWAVYDVWFWWJWUITWHWHWWAWVSWUTWWHWVTWUTWI
+      WHABVWDVWMFGWUJUXOWUPIJKYGYIVWHWWGDWWBSUWAWWBRZUYIWWFVWGWWMUYHWWEUWIWWMUW
+      BWWDUYENWWMUWAWWBBNWWMVRVGXTVIVJYJWKYKYLYMWHYKYNYMYKVWCVWJVWEVWCVWJQZWUKU
+      YENOZUWIPZVWGRZUESUQZVWEWWNVWIWWRVWCVWFVWIYOVWHWWQDUESWVMUYIWWPVWGWVMUYHW
+      WOUWIWVMUWBWUKUYENWVNXTVIVJXBXHWWNWWQVWEUESWWNWVQQZWWQVWEWWSWWQQZVXFVWEWW
+      TVXBVXEWWTVXBVXCWWTVWPVXAWWTVWPVWQWUMUHRZUHWUMVFVBOZVCZRZWWTUXPWXCUVRUMZV
+      WPWXDQZWWTWXEWXCSUGZUXSWXCVFUPOZRZDSUQZQZWWTWXGWXJWWTWXGWUMWXHRZBUXOWXCNO
+      ZNOZVWDUVQUMZWWTUVFUVGWVQVWAYPVWFWWQQWXGWXLWXOYPWWTUWQUVFWWTVWCUWQWWTWWNV
+      WCWWNWVQWWQYFZVWCVWJWDTZWWLTVVGTWWTUVGWVQVWAWWTVWCUVGWXQVXQTWWNWVQWWQYDZW
+      WTVWCVWAWXQVXRTYQWWTVWFWWQWWTWWNVWFWXPVWCVWFVWIYSTWWSWWQWIWHABVWDCEFGWUJU
+      XOIJKMYRYIZYTWWTWVQWXLWXJWXRWWTWXGWXLWXOWXSUUAWXIWXLDWUJSWVMUXSWUMWXHWVOV
+      JYJWKWHWWTUYDWXEWXKVQZWWTVWCUYDWXQWVITUYCWXTLWXCWXAUHWXBUUBWUMVFVBUUCUUDU
+      VIWXCRZUXQWXEUYBWXKWYAUVIWXCUXPUVRWYAVRZXRWYAUVTWXGUYAWXJWYAUVIWXCSWYBXNW
+      YAUXTWXIDSWYAUWKWXHUXSWYAUVIWXCVFUPWYBXTYAVKWMVMUUETXQVVAWXEWXFVQVVBUXPWX
+      CUVRVTWAXHZWEWWTVXAWXNVWTUGZWWTWYDWXNUVQPZVWDRZWWTWXOWYDWYFQZWWTWXGWXLWXO
+      WXSUUFWWTWUFWXOWYGVQWWTVWCWUFWXQWUGTWXNVWDUVQVTTXJZWEWWTVWSWXNVWTWWTVWRWX
+      MBNWWTVWQWXCUXONWWTVWPWXDWYCWFVGVGZXNXQWHWWTVWCVXIWXQVXTTXQWWTVXDWYEVWDWW
+      TVXDWUBWYEWWTVWCWUCWXQWUETWWTVWSWXNUVQWYIVIXOWWTWYDWYFWYHWFXOWHVXGYCYKUUG
+      YMYKUUJXFVWKUYMUCLVWDUVIRZVWEUYGVWJUYLWYJVWDUVIUYFUVRWYJVRZXRWYJVWFUVTVWI
+      UYKWYJVWDUVISWYKXNWYJVWHUYJDSWYJVWGUWKUYIWYJVWDUVIVFUPWYKXTYAVKWMVMUUHXHU
+      UIUUK $.
+  $}
+
+  ${
+    $d a b k o x y F $.
+    $d a b k o x y G $.
+    $d a b k p q r $.
+    $d a b k d h o $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r x $.
+    $d p q r y $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o x $.
+    $d d h o y $.
+    $( Lemma for ~ klnffurec :  the primitive recursion ~ df-prrec of the
+       partial functions described by two monotone primitive recursive fuel
+       functions is described by the fuel function that runs the recursion on
+       the fuel values.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfreceq $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> ( { <. d , h >. |
+        ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h
+        + 1 ) ) } prRec { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e.
+        NN0 ( G ` ( d NCPair o ) ) = ( h + 1 ) ) } ) = { <. d , h >. | ( ( d e.
+        NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( ( x e. NN0 |-> ( ( F prRec ( y e.
+        NN0 |-> if ( ( NC2nd ` ( NC2nd ` y ) ) = 0 , 0 , ( G ` ( ( ( NC1st ` (
+        NC1st ` y ) ) NCPair ( ( NC1st ` ( NC2nd ` y ) ) NCPair if ( ( NC2nd `
+        ( NC2nd ` y ) ) = 0 , 0 , ( ( NC2nd ` ( NC2nd ` y ) ) - 1 ) ) ) )
+        NCPair ( NC2nd ` ( NC1st ` y ) ) ) ) ) ) ) ` ( ( ( NC1st ` ( NC1st ` x
+        ) ) NCPair ( NC2nd ` x ) ) NCPair ( NC2nd ` ( NC1st ` x ) ) ) ) ) ` ( d
+        NCPair o ) ) = ( h + 1 ) ) } ) $=
+      ( vk wcel cv cncpair co cfv wa wceq cn0 wral va vb cprimrec cc0 wne wi c1
+      cle wbr caddc wrex copab cprrec cnc1st cmin cif cmpt wrel cxp wss prrecss
+      cnc2nd relxp relss mp2 a1i relopab ssbri brxp sylib simpld pm4.71ri simpr
+      ncpair1st2nd syl breq1d wb wal simpl nc1stcl nc2ndcl klnfrecbr syl3anc sp
+      bitr3d adantr oveq1d fveq2d klnfrecval eqtr3d eqeq1d rexbidva id cbvrexvw
+      bicomd oveq2d bitrdi anbi2d bitrd pm5.32da klnffubr anass bitr4di eqbrrdv
+      bitrid bitri ) EUCLIMZHMZNOZEPZUDUEXHGMZUHUIZQXGXKNOZEPXJRUFGSTHSTISTQFUC
+      LXIFPZUDUEXLQXMFPXNRUFGSTHSTISTQQZUAUBJMZSLCMZSLQZXPDMZNOZEPXQUGUJOZRDSUK
+      QJCULZXRXTFPYARDSUKQJCULZUMOZXRXTASAMZUNPZUNPYEVBPNOYFVBPNOEBSBMZVBPZVBPZ
+      UDRZUDYGUNPZUNPYHUNPYJUDYIUGUOOUPNONOYKVBPNOFPUPUQUMOZPUQZPYARDSUKQZJCULZ
+      YDURZXOYDSSUSZUTYQURYPYBYCVAZSSVCYDYQVDVEVFYOURXOYNJCVGVFXOUAMZUBMZYDUIZY
+      SSLZYTSLZYSXSNOZYMPZYTUGUJOZRZDSUKZQZQZYSYTYOUIZUUAUUBUUAQXOUUJUUAUUBUUAU
+      UBUUCUUAYSYTYQUIUUBUUCQZYDYQYSYTYRVHYSYTSSVIVJVKVLXOUUBUUAUUIXOUUBQZUUAUU
+      CYSUNPZKMZNOYSVBPZNOYLPZUUFRZKSUKZQZUUIUUMUUNUUPNOZYTYDUIZUUAUUTUUMUVAYSY
+      TYDUUMUUBUVAYSRZXOUUBVMZYSVNVOZVPUUMUVBUUTVQZUBVRZUVFUUMXOUUNSLZUUPSLZUVG
+      XOUUBVSUUMUUBUVHUVDYSVTVOZUUMUUBUVIUVDYSWAVOZBUUNCKDEFUUPGHIUBJWBWCUVFUBW
+      DVOWEUUMUUSUUHUUCUUMUUSYSUUONOZYMPZUUFRZKSUKUUHUUMUURUVNKSUUMUUOSLZQZUVNU
+      URUVPUVMUUQUUFUVPUVAUUONOZYMPZUVMUUQUVPUVQUVLYMUVPUVAYSUUONUUMUVCUVOUVEWF
+      WGWHUVPUVHUVOUVIUVRUUQRUUMUVHUVOUVJWFUUMUVOVMUUMUVIUVOUVKWFABUUNEFUUPUUOW
+      IWCWJWKWOWLUVNUUGKDSUUOXSRZUVMUUEUUFUVSUVLUUDYMUVSUUOXSYSNUVSWMWPWHWKWNWQ
+      WRWSWTXEUUKUULUUHQUUJYSYTCDYMJXAUUBUUCUUHXBXFXCXD $.
+  $}
+
+  ${
+    $d e w x y F G $.
+    $d x y d h o $.
+    $d x y p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r G $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o G $.
+    $d d h o e $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( The partial functions described by monotone primitive recursive fuel
+       functions are closed under primitive recursion ~ df-prrec .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffurec $p |- ( ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) /\ ( G e. PrimRec /\ A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( G ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( G
+        ` ( p NCPair r ) ) = ( G ` ( p NCPair q ) ) ) ) ) -> ( { <. d , h >. |
+        ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h
+        + 1 ) ) } prRec { <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e.
+        NN0 ( G ` ( d NCPair o ) ) = ( h + 1 ) ) } ) e. { w | E. e e. PrimRec (
+        A. p e. NN0 A. q e. NN0 A. r e. NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\
+        q <_ r ) -> ( e ` ( p NCPair r ) ) = ( e ` ( p NCPair q ) ) ) /\ w = {
+        <. d , h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( e ` ( d
+        NCPair o ) ) = ( h + 1 ) ) } ) } ) $=
+      ( wcel cv cncpair co cfv cc0 wa wceq cn0 wral vx vy cprimrec wne wi caddc
+      cle wbr wrex copab cprrec cnc1st cnc2nd cmin cif cmpt cab klnfreceq simpl
+      c1 simpld simpr klnfrecpr syl2anc klnfrecmo jca klnffuel syl eqeltrd ) EU
+      CKZILZHLZMNZEOZPUDVLGLZUGUHZQVKVOMNZEOVNRUEGSTHSTISTZQZFUCKZVMFOZPUDVPQVQ
+      FOWARUEGSTHSTISTZQZQZJLZSKCLZSKQZWEDLMNZEOWFUTUFNZRDSUIQJCUJWGWHFOWIRDSUI
+      QJCUJUKNWGWHUASUALZULOZULOWJUMOMNWKUMOMNEUBSUBLZUMOZUMOZPRZPWLULOZULOWMUL
+      OWOPWNUTUNNUOMNMNWPUMOMNFOUOUPUKNOUPZOWIRDSUIQJCUJZVMBLZOZPUDVPQVQWSOWTRU
+      EGSTHSTISTALWGWHWSOWIRDSUIQJCUJRQBUCUIAUQZUAUBCDEFGHIJURWDWQUCKZVMWQOZPUD
+      VPQVQWQOXCRUEGSTHSTISTZQWRXAKWDXBXDWDVJVTXBWDVJVRVSWCUSVAWDVTWBVSWCVBVAUA
+      UBEFVCVDUAUBEFGHIVEVFABCDWQGHIJVGVHVI $.
+  $}
+
+  ${
+    $d x F $.
+    $d x N $.
+    $d x K $.
+    $( Lemma for ~ klnffuprim :  the value of the fuel function of a
+       primitive recursive function.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfprval $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( ( x e. NN0 |-> ( ( F `
+        ( NC1st ` x ) ) + 1 ) ) ` ( N NCPair K ) ) = ( ( F ` N ) + 1 ) ) $=
+      ( cn0 wcel wa cncpair co cv cnc1st cfv c1 caddc cmpt cvv eqid wceq fveq2d
+      oveq1d id ncpaircl ovex a1i fvmptd3 nc1stpair eqtrd ) DEFCEFGZDCHIZAEAJZK
+      LZBLZMNIZOZLUIKLZBLZMNIZDBLZMNIUHAUIUMUQEUNPUNQUJUIRZULUPMNUSUKUOBUSUJUIK
+      USUASSTDCUBUQPFUHUPMNUCUDUEUHUPURMNUHUODBDCUFSTUG $.
+  $}
+
+  ${
+    $d a b c o x F $.
+    $d a b c o p q r $.
+    $d a b c d h o $.
+    $d e w x F $.
+    $d n x F $.
+    $d x d h o $.
+    $d x p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o e $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( A primitive recursive function belongs to the class of partial
+       functions described by monotone primitive recursive fuel functions:  the
+       fuel function ignores the fuel and gives the value plus ` 1 ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffuprim $p |- ( F e. PrimRec -> F e. { w | E. e e. PrimRec ( A. p e.
+        NN0 A. q e. NN0 A. r e. NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\ q <_ r
+        ) -> ( e ` ( p NCPair r ) ) = ( e ` ( p NCPair q ) ) ) /\ w = { <. d ,
+        h >. | ( ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( e ` ( d NCPair o ) )
+        = ( h + 1 ) ) } ) } ) $=
+      ( vx cprimrec wcel cv cn0 wa co cfv c1 wceq syl va vb cncpair cnc1st cmpt
+      vc caddc wrex copab cc0 wne cle wbr wi wral wf wrel primrecf frel relopab
+      cab a1i wfun wb ffun funbrfv2b eleq2d anbi1d bitrd klnffubr simplr simpld
+      cdm simpr klnfprval syl2anc eqeq1d rexbidva c0 0nn0 ne0i r19.9rzv bitr4di
+      fdm ax-mp simpl simprl ffvelcdm nn0cnd simprr 1cnd addcan2d bitrid simpll
+      pm5.32da eqeltrrd ex pm4.71rd anass eqbrrdv primrecmptid primrecmpt1st id
+      bitr4d primrecmptco primrecmptconst primrecmptadd w3a simp2 simp1d simp3d
+      1nn0 simp2d eqtr4d klnfmoi jca klnffuel eqeltrd ) EKLZEIMZNLCMZNLOZXTDMZU
+      CPZJNJMZUDQZEQZRUGPUEZQYARUGPZSDNUHOZICUIZHMZGMZUCPZBMZQZUJUKYMFMZULUMZOY
+      LYQUCPZYOQYPSUNFNUOGNUOHNUOAMYBYDYOQYISDNUHOICUISOBKUHAVAZXSUAUBEYKXSNNEU
+      PZEUQEURZNNEUSTYKUQXSYJICUTVBXSUAMZUBMZEUMZUUCNLZUUCEQZUUDSZOZUUCUUDYKUMZ
+      XSUUEUUCEVMZLZUUHOZUUIXSEVCZUUEUUMVDXSUUAUUNUUBNNEVETUUCUUDEVFTXSUULUUFUU
+      HXSUUKNUUCXSUUAUUKNSUUBNNEWDTVGVHVIXSUUJUUFUUDNLZOZUUHOZUUIUUJUUPUUCYCUCP
+      YHQZUUDRUGPZSZDNUHZOXSUUQUUCUUDCDYHIVJXSUUPUVAUUHXSUUPOZUVAUUGRUGPZUUSSZU
+      UHUVBUVAUVDDNUHZUVDUVBUUTUVDDNUVBYCNLZOZUURUVCUUSUVGUUFUVFUURUVCSUVGUUFUU
+      OXSUUPUVFVKVLUVBUVFVNJEYCUUCVOVPVQVRNVSUKZUVDUVEVDUJNLUVHVTNUJWAWEUVDDNWB
+      WEWCUVBUUGUUDRUVBUUGUVBUUAUUFUUGNLZUVBXSUUAXSUUPWFUUBTXSUUFUUOWGNNUUCEWHZ
+      VPWIUVBUUDXSUUFUUOWJWIUVBWKWLVIWOWMXSUUIUUFUUOUUHOZOUUQXSUUFUUHUVKXSUUFOZ
+      UUHUUOUVLUUHUUOUVLUUHOZUUGUUDNUVLUUHVNUVMUUAUUFUVIUVMXSUUAXSUUFUUHWNUUBTX
+      SUUFUUHVKUVJVPWPWQWRWOUUFUUOUUHWSWCXDXDWTXSYHKLZYNYHQZUJUKYROYSYHQUVOSUNF
+      NUOGNUOHNUOZOYKYTLXSUVNUVPXSJNYGUEKLZJNRUEKLZUVNXSJNYFUEKLZXSUVQXSJNYEUEK
+      LZUVSUVTXSJXAVBJYEXBTXSXCJYFEXEVPUVRXSRNLUVRXLJRXFWEVBJYGRXGVPXSYHFGHUAUB
+      UFXSUUFUUOUFMZNLZXHZUUCUUDUCPYHQZUJUKUUDUWAULUMOZXHZUUCUWAUCPYHQZUVCUWDUW
+      FUUFUWBUWGUVCSUWFUUFUUOUWBXSUWCUWEXIZXJZUWFUUFUUOUWBUWHXKJEUWAUUCVOVPUWFU
+      UFUUOUWDUVCSUWIUWFUUFUUOUWBUWHXMJEUUDUUCVOVPXNXOXPABCDYHFGHIXQTXR $.
+  $}
+
+  ${
+    $d e f g u v w $.
+    $d f g u v d h o $.
+    $d f g u v p q r $.
+    $d n e w $.
+    $d f g n $.
+    $d n d h o $.
+    $d n p q r $.
+    $d p q r $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o e $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( Lemma for ~ partrecssklnf :  every partial recursive function is
+       described by a monotone primitive recursive fuel function.  By ~
+       partrecmin , since the class of these partial functions contains the
+       primitive recursive functions ( ~ klnffuprim ) and is closed under
+       composition, pairing, primitive recursion and minimization ( ~ klnffuco
+       , ~ klnffupa , ~ klnffurec , ~ klnffumin ).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfpartrecfu $p |- PartRec C_ { w | E. e e. PrimRec ( A. p e. NN0 A. q
+        e. NN0 A. r e. NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( e
+        ` ( p NCPair r ) ) = ( e ` ( p NCPair q ) ) ) /\ w = { <. d , h >. | (
+        ( d e. NN0 /\ h e. NN0 ) /\ E. o e. NN0 ( e ` ( d NCPair o ) ) = ( h +
+        1 ) ) } ) } $=
+      ( vf cv co cfv wa wceq cn0 wral wcel wrex cprimrec ax-mp vn vg vu cncpair
+      vv cc0 wne cle wbr wi c1 caddc copab cab cvv csn cxp cnc1st cnc2nd cprmin
+      cmpt ccom cprpair w3a cpartrec wss cpw nn0ex xpex pwex wal opabssxp sseq1
+      cprrec mpbiri velpw sylibr adantl a1i rexlimiv ax-gen abss mpbir primrec0
+      klnffuprim primrecsuc pm3.2i primrec1st primrec2nd wb vex klnfelfu fveq1d
+      ssexi neeq1d anbi1d eqeq12d imbi12d ralbidv eqeq1d anbi2d opabbidv eqeq2d
+      id rexbidv anbi12d cbvrexvw bitri simpl simpr simpld jca simprd klnffumin
+      syl coeq12d klnffuco eqeltrd oveq12d klnffupa klnffurec rexlimdv biimtrid
+      3jca exp32 ralrimiv ex sylbi rgen 3pm3.2i partrecmin ) GJZFJZUDKZBJZLZUFU
+      GZYMEJZUHUIZMZYLYRUDKZYOLZYPNZUJZEOPZFOPZGOPZAJZHJZOQCJZOQMZUUIDJUDKZYOLZ
+      UUJUKULKZNZDORZMZHCUMZNZMZBSRZAUNZUOQZOUFUPUQZUVBQZUAOUAJUKULKVAZUVBQZMZU
+      RUVBQZUSUVBQZMZIJZUTLUVBQZUVLUBJZVBZUVBQZUVLUVNVCKZUVBQZUVLUVNVNKZUVBQZVD
+      ZUBUVBPZMZIUVBPZVDZMVEUVBVFUVCUWEUVBOOUQZVGZUWFOOVHVHVIVJUVBUWGVFUVAUUHUW
+      GQZUJZAVKUWIAUUTUWHBSUUTUWHUJYOSQUUSUWHUUGUUSUUHUWFVFZUWHUUSUWJUURUWFVFUU
+      PHCOOVLUUHUURUWFVMVOAUWFVPVQVRVSVTWAUVAAUWGWBWCWNUVHUVKUWDUVEUVGUVDSQUVEW
+      DABCDUVDEFGHWETUVFSQUVGUAWFABCDUVFEFGHWETWGUVIUVJURSQUVIWHABCDUREFGHWETUS
+      SQUVJWIABCDUSEFGHWETWGUWCIUVBUVLUVBQZYNUCJZLZUFUGZYSMZUUAUWLLZUWMNZUJZEOP
+      ZFOPZGOPZUVLUUKUULUWLLZUUNNZDORZMZHCUMZNZMZUCSRZUWCUWKUUGUVLUURNZMZBSRZUX
+      IUVLUOQUWKUXLWJIWKAUVLBCDUOEFGHWLTUXKUXHBUCSYOUWLNZUUGUXAUXJUXGUXMUUFUWTG
+      OUXMUUEUWSFOUXMUUDUWREOUXMYTUWOUUCUWQUXMYQUWNYSUXMYPUWMUFUXMYNYOUWLUXMXDZ
+      WMZWOWPUXMUUBUWPYPUWMUXMUUAYOUWLUXNWMUXOWQWRWSWSWSUXMUURUXFUVLUXMUUQUXEHC
+      UXMUUPUXDUUKUXMUUOUXCDOUXMUUMUXBUUNUXMUULYOUWLUXNWMWTXEXAXBXCXFXGXHUXHUWC
+      UCSUWLSQZUXHUWCUXPUXHMZUVMUWBUXQUXPUXAMZUXGMUVMUXQUXRUXGUXQUXPUXAUXPUXHXI
+      UXQUXAUXGUXPUXHXJZXKXLUXQUXAUXGUXSXMXLABICDUWLEFGHXNXOUXQUWAUBUVBUVNUVBQZ
+      YNUEJZLZUFUGZYSMZUUAUYALZUYBNZUJZEOPZFOPZGOPZUVNUUKUULUYALZUUNNZDORZMZHCU
+      MZNZMZUESRZUXQUWAUXTUUGUVNUURNZMZBSRZUYRUVNUOQUXTVUAWJUBWKAUVNBCDUOEFGHWL
+      TUYTUYQBUESYOUYANZUUGUYJUYSUYPVUBUUFUYIGOVUBUUEUYHFOVUBUUDUYGEOVUBYTUYDUU
+      CUYFVUBYQUYCYSVUBYPUYBUFVUBYNYOUYAVUBXDZWMZWOWPVUBUUBUYEYPUYBVUBUUAYOUYAV
+      UCWMVUDWQWRWSWSWSVUBUURUYOUVNVUBUUQUYNHCVUBUUPUYMUUKVUBUUOUYLDOVUBUUMUYKU
+      UNVUBUULYOUYAVUCWMWTXEXAXBXCXFXGXHUXQUYQUWAUESUXQUYASQZUYQUWAUXQVUEUYQMZM
+      ZUVPUVRUVTVUGUVOUXFUYOVBZUVBVUGUVLUXFUVNUYOVUGUXAUXGVUGUXPUXHUXQVUFXIZXMZ
+      XMZVUGUYJUYPVUGVUEUYQUXQVUFXJZXMZXMZXPVUGUXRVUEUYJMZMZVUHUVBQVUGUXRVUOVUG
+      UXPUXAVUGUXPUXHVUIXKVUGUXAUXGVUJXKXLVUGVUEUYJVUGVUEUYQVULXKVUGUYJUYPVUMXK
+      XLXLZABCDUWLUYAEFGHXQXOXRVUGUVQUXFUYOVCKZUVBVUGUVLUXFUVNUYOVCVUKVUNXSVUGV
+      UPVURUVBQVUQABCDUWLUYAEFGHXTXOXRVUGUVSUXFUYOVNKZUVBVUGUVLUXFUVNUYOVNVUKVU
+      NXSVUGVUPVUSUVBQVUQABCDUWLUYAEFGHYAXOXRYDYEYBYCYFXLYGVTYHYIYJWGUVBIUBUAUO
+      YKT $.
+  $}
+
+  ${
+    $d f h i o s j k m n u v $.
+    $d f h i o s j k m n u v S $.
+    $d f h i o s j k m n u v H $.
+    $d f h i o s j k m n u v I $.
+    $d f h i o s j k m n u v O $.
+    $( The partial function that runs a machine with primitive recursive
+       step function ` S ` , halting test ` H ` , input coding ` I ` and output
+       decoding ` O ` is in Kleene normal form ~ df-klnf .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfi $p |- ( ( ( S e. PrimRec /\ H e. PrimRec ) /\ ( I e. PrimRec /\ O
+        e. PrimRec ) ) -> { <. n , m >. | ( ( n e. NN0 /\ m e. NN0 ) /\ E. k e.
+        NN0 ( ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. {
+        ( I ` n ) } ) ) ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) ( H ` ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( I ` n ) } ) ) ` j ) )
+        =/= 0 /\ m = ( O ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , (
+        NN0 X. { ( I ` n ) } ) ) ` k ) ) ) ) } e. KlNF ) $=
+      ( vi vo cprimrec cv cn0 cfv cc0 wceq wrex rexbidv vs vh wcel cvv cmpo csn
+      vf wa cxp cseq wne cfzo co wral w3a copab cklnf simpl simpld simprd simpr
+      a1i id fveq1d sneqd xpeq2d seqeq3d fveq2d eqeq1d neeq1d ralbidv 3anbi123d
+      eqid eqeq2d anbi2d opabbidv 3anbi3d rspc2ev syl3anc mpoeq3dv 3anbi12d cab
+      seqeq2d df-klnf eleq2i nn0ex xpex opabssxp ssexi elabg ax-mp bitri sylibr
+      wb ) CMUCZHMUCZUHZIMUCZJMUCZUHZUHZGNZOUCFNZOUCUHZENZBAUDUDBNZCPZUEZOXBIPZ
+      UFZUIZQUJZPZHPZQRZDNZXLPZHPZQUKZDQXEULUMZUNZXCXMJPZRZUOZEOSZUHZGFUPZXDXEB
+      AUDUDXFUANZPZUEZOXBKNZPZUFZUIZQUJZPZUBNZPZQRZXPYOPZYQPZQUKZDXTUNZXCYPLNZP
+      ZRZUOZEOSZUHZGFUPZRZLMSZKMSZUBMSZUAMSZYGUQUCZXAWOWPYGXDXEXHYNQUJZPZHPZQRZ
+      XPUUQPZHPZQUKZDXTUNZXCUURUUDPZRZUOZEOSZUHZGFUPZRZLMSZKMSZUUOXAWOWPWQWTURZ
+      USXAWOWPUVNUTXAWRWSYGYGRZUVMXAWRWSWQWTVAZUSXAWRWSUVPUTUVOXAYGVMVBUVKUVOYG
+      XDXOYAXCXMUUDPZRZUOZEOSZUHZGFUPZRKLIJMMYKIRZUVJUWBYGUWCUVIUWAGFUWCUVHUVTX
+      DUWCUVGUVSEOUWCUUTXOUVDYAUVFUVRUWCUUSXNQUWCUURXMHUWCXEUUQXLUWCYNXKXHQUWCY
+      MXJOUWCYLXIUWCXBYKIUWCVCVDVEVFVGZVDZVHVIUWCUVCXSDXTUWCUVBXRQUWCUVAXQHUWCX
+      PUUQXLUWDVDVHVJVKUWCUVEUVQXCUWCUURXMUUDUWEVHVNVLTVOVPVNUUDJRZUWBYGYGUWFUW
+      AYFGFUWFUVTYEXDUWFUVSYDEOUWFUVRYCXOYAUWFUVQYBXCUWFXMUUDJUWFVCVDVNVQTVOVPV
+      NVRVSUUMUVMYGXDUURYQPZQRZUVAYQPZQUKZDXTUNZUVFUOZEOSZUHZGFUPZRZLMSZKMSUAUB
+      CHMMYHCRZUULUWQKMUWRUUKUWPLMUWRUUJUWOYGUWRUUIUWNGFUWRUUHUWMXDUWRUUGUWLEOU
+      WRYSUWHUUCUWKUUFUVFUWRYRUWGQUWRYPUURYQUWRXEYOUUQUWRYJXHYNQUWRBAUDUDYIXGUW
+      RXFYHCUWRVCVDVTWCZVDZVHVIUWRUUBUWJDXTUWRUUAUWIQUWRYTUVAYQUWRXPYOUUQUWSVDV
+      HVJVKUWRUUEUVEXCUWRYPUURUUDUWTVHVNVLTVOVPVNTTYQHRZUWQUVLKMUXAUWPUVKLMUXAU
+      WOUVJYGUXAUWNUVIGFUXAUWMUVHXDUXAUWLUVGEOUXAUWHUUTUWKUVDUVFUXAUWGUUSQUXAUU
+      RYQHUXAVCZVDVIUXAUWJUVCDXTUXAUWIUVBQUXAUVAYQHUXBVDVJVKWATVOVPVNTTVRVSUUPY
+      GUGNZUUJRZLMSZKMSZUBMSZUAMSZUGWBZUCZUUOUQUXIYGABUGUBKDEFGLUAWDWEYGUDUCUXJ
+      UUOWNYGOOUIOOWFWFWGYEGFOOWHWIUXHUUOUGYGUDUXCYGRZUXGUUNUAMUXKUXFUUMUBMUXKU
+      XEUULKMUXKUXDUUKLMUXKUXCYGUUJUXKVCVITTTTWJWKWLWM $.
+  $}
+
+  ${
+    $d t N $.
+    $d t Y $.
+    $( Lemma for ~ klnffuklnf :  the step function of the machine that
+       searches for a fuel increases the fuel.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfsmval $p |- ( ( N e. NN0 /\ Y e. NN0 ) -> ( ( t e. NN0 |-> ( (
+        NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) ) ` ( N NCPair Y ) ) = ( N
+        NCPair ( Y + 1 ) ) ) $=
+      ( cn0 wcel wa cncpair co cv cnc1st cfv cnc2nd c1 caddc cmpt fveq2d oveq1d
+      cvv eqid oveq12d wceq ncpaircl ovex a1i fvmptd3 nc1stpair nc2ndpair eqtrd
+      id ) BDECDEFZBCGHZADAIZJKZULLKZMNHZGHZOZKUKJKZUKLKZMNHZGHZBCMNHZGHUJAUKUP
+      VADUQRUQSULUKUAZUMURUOUTGVCULUKJVCUIZPVCUNUSMNVCULUKLVDPQTBCUBVAREUJURUTG
+      UCUDUEUJURBUTVBGBCUFUJUSCMNBCUGQTUH $.
+  $}
+
+  ${
+    $d t u v y z $.
+    $d u v y z N $.
+    $d u v y z K $.
+    $d t N $.
+    $( Lemma for ~ klnffuklnf :  the iterates of the step function of the
+       machine that searches for a fuel, started at ` ( N NCPair 0 ) ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfiter $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( ( t e. NN0 |-> ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) )
+        ) ` u ) ) , ( NN0 X. { ( N NCPair 0 ) } ) ) ` K ) = ( N NCPair K ) ) $=
+      ( vz vy cn0 wcel cv cvv cfv co cncpair cc0 wceq id fveq2d oveq2d eqeq12d
+      cnc1st cnc2nd c1 caddc cmpt cmpo csn cxp cseq priterval0 ax-mp a1i simplr
+      ovex wa pritervalsuc syl simpr eqtrd simpll klnfsmval syl2anc nn0indd ) E
+      HIZFJZBAKKBJCHCJZUALVFUBLUCUDMNMUEZLUFHEONMZUGUHOUIZLZEVENMZPOVILZVHPZGJZ
+      VILZEVNNMZPZVNUCUDMZVILZEVRNMZPDVILZEDNMZPFGDVEOPZVJVLVKVHWCVEOVIWCQZRWCV
+      EOENWDSTVEVNPZVJVOVKVPWEVEVNVIWEQZRWEVEVNENWFSTVEVRPZVJVSVKVTWGVEVRVIWGQZ
+      RWGVEVRENWHSTVEDPZVJWAVKWBWIVEDVIWIQZRWIVEDENWJSTVMVDVHKIVMEONUNABVHVGKUJ
+      UKULVDVNHIZUOZVQUOZVSVPVGLZVTWMVSVOVGLZWNWMWKVSWOPVDWKVQUMZABVHVGVNUPUQWM
+      VOVPVGWLVQURRUSWMVDWKWNVTPVDWKVQUTWPCEVNVAVBUSVC $.
+  $}
+
+  ${
+    $( Lemma for ~ klnffuklnf :  a case distinction between ` 1 ` and ` 0 `
+       is zero exactly when the condition is false.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfif10 $p |- ( if ( ph , 1 , 0 ) = 0 <-> -. ph ) $=
+      ( c1 cc0 cif wceq ax-1ne0 neii iftrue eqeq1d mtbiri con2i iffalse impbii
+      wn ) ABCDZCEZANAPAPBCEBCFGAOBCABCHIJKABCLM $.
+  $}
+
+  ${
+    $d t A $.
+    $( Lemma for ~ klnffuklnf :  the input coding of the machine that
+       searches for a fuel starts with fuel ` 0 ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfimval $p |- ( A e. NN0 -> ( ( t e. NN0 |-> ( t NCPair 0 ) ) ` A ) =
+        ( A NCPair 0 ) ) $=
+      ( cn0 wcel cv cc0 cncpair co cmpt cvv eqid wceq oveq1d ovex a1i fvmptd3
+      id ) BCDZABAEZFGHZBFGHZCACTIZJUBKSBLZSBFGUCQMRQUAJDRBFGNOP $.
+  $}
+
+  ${
+    $d t z $.
+    $d t z F $.
+    $( Lemma for ~ klnfhmval .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfhmvallem $p |- ( z e. NN0 -> ( ( ( t e. NN0 |-> if ( ( F ` t ) = 0
+        , 1 , 0 ) ) ` z ) = 0 <-> ( F ` z ) =/= 0 ) ) $=
+      ( cv cn0 wcel cfv cc0 wceq c1 cif cmpt wn wne eqid id fveq2d eqeq1d ifbid
+      cvv 1ex c0ex ifex a1i fvmptd3 klnfif10 bitrdi df-ne bitr4di ) ADZEFZUJBEB
+      DZCGZHIZJHKZLZGZHIZUJCGZHIZMZUSHNUKURUTJHKZHIVAUKUQVBHUKBUJUOVBEUPTUPOULU
+      JIZUNUTJHVCUMUSHVCULUJCVCPQRSUKPVBTFUKUTJHUAUBUCUDUERUTUFUGUSHUHUI $.
+  $}
+
+  ${
+    $d t z F $.
+    $d z A $.
+    $( Lemma for ~ klnffuklnf :  the halting test of the machine that
+       searches for a fuel is zero exactly when the fuel function is nonzero.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfhmval $p |- ( A e. NN0 -> ( ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , 1
+        , 0 ) ) ` A ) = 0 <-> ( F ` A ) =/= 0 ) ) $=
+      ( vz cn0 wcel cv cfv cc0 wceq c1 cif cmpt wne wb wi eleq1d fveq2d eqeq1d
+      id neeq1d bibi12d imbi12d klnfhmvallem vtoclg pm2.43i ) BEFZBAEAGCHIJKILM
+      ZHZIJZBCHZINZOZDGZEFZUNUHHZIJZUNCHZINZOZPUGUMPDBEUNBJZUOUGUTUMVAUNBEVATZQ
+      VAUQUJUSULVAUPUIIVAUNBUHVBRSVAURUKIVAUNBCVBRUAUBUCDACUDUEUF $.
+  $}
+
+  ${
+    $d t z $.
+    $d t z F $.
+    $( Lemma for ~ klnfomval .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfomvallem $p |- ( z e. NN0 -> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 ,
+        0 , ( ( F ` t ) - 1 ) ) ) ` z ) = if ( ( F ` z ) = 0 , 0 , ( ( F ` z )
+        - 1 ) ) ) $=
+      ( cv cn0 wcel cfv cc0 wceq c1 cmin cif cmpt cvv eqid fveq2d eqeq1d oveq1d
+      co id ifbieq2d c0ex ovex ifex a1i fvmptd3 ) ADZEFZBUGBDZCGZHIZHUJJKSZLZUG
+      CGZHIZHUNJKSZLZEBEUMMZNUROUIUGIZUKUOULUPHUSUJUNHUSUIUGCUSTPZQUSUJUNJKUTRU
+      AUHTUQNFUHUOHUPUBUNJKUCUDUEUF $.
+  $}
+
+  ${
+    $d t z F $.
+    $d z A $.
+    $( Lemma for ~ klnffuklnf :  the output decoding of the machine that
+       searches for a fuel is the predecessor of the fuel function.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfomval $p |- ( A e. NN0 -> ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , 0 ,
+        ( ( F ` t ) - 1 ) ) ) ` A ) = if ( ( F ` A ) = 0 , 0 , ( ( F ` A ) - 1
+        ) ) ) $=
+      ( vz cn0 wcel cv cfv cc0 wceq c1 cmin co cif cmpt wi eleq1d fveq2d eqeq1d
+      id oveq1d ifbieq2d eqeq12d imbi12d klnfomvallem vtoclg pm2.43i ) BEFZBAEA
+      GCHZIJIUIKLMNOZHZBCHZIJZIULKLMZNZJZDGZEFZUQUJHZUQCHZIJZIUTKLMZNZJZPUHUPPD
+      BEUQBJZURUHVDUPVEUQBEVETZQVEUSUKVCUOVEUQBUJVFRVEVAUMVBUNIVEUTULIVEUQBCVFR
+      ZSVEUTULKLVGUAUBUCUDDACUEUFUG $.
+  $}
+
+  ${
+    $d t u v A $.
+    $d u v K $.
+    $( Lemma for ~ klnffuklnf :  the iterates of the machine that searches
+       for a fuel, started at the coded input.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfitera $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( ( t e. NN0 |-> ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 )
+        ) ) ` u ) ) , ( NN0 X. { ( ( t e. NN0 |-> ( t NCPair 0 ) ) ` A ) } ) )
+        ` K ) = ( A NCPair K ) ) $=
+      ( cn0 wcel wa cvv cv cnc1st cfv cnc2nd co cncpair cmpt cc0 csn cxp cseq
+      c1 caddc cmpo wceq simpl klnfimval syl sneqd xpeq2d fveq1d klnfiter eqtrd
+      seqeq3d ) DFGZEFGZHZEBAIIBJCFCJZKLUQMLUAUBNONPLUCZFDCFUQQONPLZRZSZQTZLEUR
+      FDQONZRZSZQTZLDEONUPEVBVFUPVAVEURQUPUTVDFUPUSVCUPUNUSVCUDUNUOUECDUFUGUHUI
+      UMUJABCEDUKUL $.
+  $}
+
+  ${
+    $d n t F $.
+    $( Lemma for ~ klnffuklnf :  the components of the machine that searches
+       for a fuel are primitive recursive.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmachpr $p |- ( F e. PrimRec -> ( ( ( t e. NN0 |-> ( ( NC1st ` t )
+        NCPair ( ( NC2nd ` t ) + 1 ) ) ) e. PrimRec /\ ( t e. NN0 |-> if ( ( F
+        ` t ) = 0 , 1 , 0 ) ) e. PrimRec ) /\ ( ( t e. NN0 |-> ( t NCPair 0 ) )
+        e. PrimRec /\ ( t e. NN0 |-> if ( ( F ` t ) = 0 , 0 , ( ( F ` t ) - 1 )
+        ) ) e. PrimRec ) ) ) $=
+      ( vn cprimrec wcel cn0 cv cfv c1 co cncpair cmpt cc0 wceq cif wa cmin a1i
+      syl2anc jca cnc1st cnc2nd primrecmpt1st syl primrecmpt2nd primrecmptconst
+      caddc primrecmptid 1nn0 primrecmptadd primrecmptpair id primrecmptco 0nn0
+      ax-mp primrecmptif0 syl3anc primrecpred simpr eqeq1d oveq1d primrecmptsb1
+      ifbieq2d ) BDEZAFAGZUAHZVEUBHZIUGJZKJLDEZAFVEBHZMNZIMOLDEZPAFVEMKJLDEZAFV
+      KMVJIQJZOZLDEZPVDVIVLVDAFVFLDEZAFVHLDEZVIVDAFVELDEZVQVSVDAUHRZAVEUCUDVDAF
+      VGLDEZAFILDEZVRVDVSWAVTAVEUEUDWBVDIFEWBUIAIUFUORZAVGIUJSAVFVHUKSVDAFVJLDE
+      ZWBAFMLDEZVLVDVSVDWDVTVDULAVEBUMSZWCWEVDMFEWEUNAMUFUORZAIMVJUPUQTVDVMVPVD
+      VSWEVMVTWGAVEMUKSVDCFCGZMNZMWHIQJZOZLDEZWDVPWLVDCURRWFAVJVOCWKVJFEZWHVJNZ
+      PZWIVKWJVNMWOWHVJMWMWNUSZUTWOWHVJIQWPVAVCVBSTT $.
+  $}
+
+  ${
+    $d a b i j k m n t u v F $.
+    $d a b i j k m n t u v d h o $.
+    $d a b i j k m n p q r $.
+    $d o i k $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r j $.
+    $d p q r k $.
+    $d p q r m $.
+    $d p q r n $.
+    $d p q r o $.
+    $d p q r t $.
+    $d p q r u $.
+    $d p q r v $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o j $.
+    $d d h o k $.
+    $d d h o m $.
+    $d d h o n $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o t $.
+    $d d h o u $.
+    $d d h o v $.
+    $( Lemma for ~ klnffuklnf :  the partial function described by a
+       monotone primitive recursive fuel function ` F ` is computed by the
+       machine that tries the fuels ` 0 , 1 , 2 , ... ` and halts at the first
+       fuel where ` F ` is nonzero.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmach $p |- ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e. NN0
+        ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r ) )
+        = ( F ` ( p NCPair q ) ) ) ) -> { <. d , h >. | ( ( d e. NN0 /\ h e.
+        NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } = { <. n ,
+        m >. | ( ( n e. NN0 /\ m e. NN0 ) /\ E. k e. NN0 ( ( ( t e. NN0 |-> if
+        ( ( F ` t ) = 0 , 1 , 0 ) ) ` ( seq 0 ( ( u e. _V , v e. _V |-> ( ( t
+        e. NN0 |-> ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) ) ` u ) ) , (
+        NN0 X. { ( ( t e. NN0 |-> ( t NCPair 0 ) ) ` n ) } ) ) ` k ) ) = 0 /\
+        A. j e. ( 0 ..^ k ) ( ( t e. NN0 |-> if ( ( F ` t ) = 0 , 1 , 0 ) ) ` (
+        seq 0 ( ( u e. _V , v e. _V |-> ( ( t e. NN0 |-> ( ( NC1st ` t ) NCPair
+        ( ( NC2nd ` t ) + 1 ) ) ) ` u ) ) , ( NN0 X. { ( ( t e. NN0 |-> ( t
+        NCPair 0 ) ) ` n ) } ) ) ` j ) ) =/= 0 /\ m = ( ( t e. NN0 |-> if ( ( F
+        ` t ) = 0 , 0 , ( ( F ` t ) - 1 ) ) ) ` ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( ( t e. NN0 |-> ( ( NC1st ` t ) NCPair ( ( NC2nd ` t ) + 1 ) ) ) `
+        u ) ) , ( NN0 X. { ( ( t e. NN0 |-> ( t NCPair 0 ) ) ` n ) } ) ) ` k )
+        ) ) ) } ) $=
+      ( co cfv cc0 wa wceq cn0 va vb vi cprimrec wcel cv cncpair wne cle wbr wi
+      wral c1 caddc wrex cvv cnc1st cnc2nd cmpt cmpo csn cxp cseq cif cfzo cmin
+      w3a wrel relopab a1i klnffubr id oveq2d fveq2d eqeq1d cbvrexvw cprmin cdm
+      copab simpl simpld simprd simpr cn nn0p1nn nnne0 eqnetrd ncpaircl syl2anc
+      syl wb klnfhmval mpbird rspcev jca wf klnfmachpr primrecf prmindmtot wfun
+      prminfun funfvbrb ax-mp sylib prminbr mpbid cbvralvw klnfomval klnfmoadd1
+      neeq1d klnfmoadd2 eqtr3d eqtrd oveq1d ifbieq2d klnfpredsuc eqcomd raleqdv
+      eqeq2d 3anbi123d ex rexlimdva biimtrid primrecfvcl simp1d klnfpred simp3d
+      eqtr4d impbid klnfitera adantr elfzonn0 ralbidva rexbidva bitr4d pm5.32da
+      3jca simplrl bitrid fveq1d xpeq2d seqeq3d ralbidv eqeq12d rexbidv bitr4di
+      sneqd eqid brab2a eqbrrdv ) JUDUEZMUFZLUFZUGOJPZQUHUUMKUFZUIUJRUULUUOUGOJ
+      PUUNSUKKTULLTULMTULZRZUAUBNUFZTUEDUFZTUERUURIUFZUGOJPUUSUMUNOSITUORZNDVSZ
+      HUFZTUEGUFZTUERFUFZBAUPUPBUFCTCUFZUQPUVFURPUMUNOUGOUSZPUTZTUVCCTUVFQUGOUS
+      ZPZVAZVBZQVCZPZCTUVFJPZQSZUMQVDUSZPZQSZEUFZUVMPZUVQPZQUHZEQUVEVEOZULZUVDU
+      VNCTUVPQUVOUMVFOVDUSZPZSZVGZFTUOZRZHGVSZUVBVHUUQUVANDVIVJUWLVHUUQUWKHGVIV
+      JUUQUAUFZUBUFZUVBUJZUWMTUEZUWNTUEZRZUVEUVHTUWMUVIPZVAZVBZQVCZPZUVQPZQSZUV
+      TUXBPZUVQPZQUHZEUWDULZUWNUXCUWFPZSZVGZFTUOZRZUWMUWNUWLUJUWOUWRUWMUUTUGOZJ
+      PZUWNUMUNOZSZITUOZRUUQUXNUWMUWNDIJNVKUUQUWRUXSUXMUUQUWRRZUXSUWMUVEUGOZUVQ
+      PZQSZUWMUVTUGOZUVQPZQUHZEUWDULZUWNUYAUWFPZSZVGZFTUOZUXMUXTUXSUYKUXSUWMUCU
+      FZUGOZJPZUXQSZUCTUOUXTUYKUXRUYOIUCTUUTUYLSZUXPUYNUXQUYPUXOUYMJUYPUUTUYLUW
+      MUGUYPVLVMVNVOVPUXTUYOUYKUCTUXTUYLTUEZRZUYOUYKUYRUYORZUWMUVQVQPZPZTUEZUWM
+      VUAUGOZUVQPZQSZUYFEQVUAVEOZULZUWNVUCUWFPZSZVGZUYKUYSUWPVUBUYSUWPVUBRZVUEU
+      WMUVDUGOZUVQPZQUHZGVUFULZRZUYSUWMVUAUYTUJZVUKVUPRZUYSUWMUYTVRUEZVUQUYSVUS
+      UWPUWMUVCUGOZUVQPZQSZHTUOZRZUYSUWPVVCUYSUWPUWQUYSUUQUWRUYSUXTUYQUYRUYOVTZ
+      WAZWBZWAZUYSUYQUYMUVQPZQSZVVCUYSUXTUYQVVEWBZUYSVVJUYNQUHZUYSUYNUXQQUYRUYO
+      WCZUYSUXQWDUEZUXQQUHUYSUWQVVNUYSUWPUWQVVGWBZUWNWEWJUXQWFWJWGZUYSUYMTUEZVV
+      JVVLWKUYSUWPUYQVVQVVHVVKUWMUYLWHWICUYMJWLWJWMVVBVVJHUYLTUVCUYLSZVVAVVIQVV
+      RVUTUYMUVQVVRUVCUYLUWMUGVVRVLVMVNVOWNWIWOUYSTTUVQWPZVUSVVDWKUYSUVQUDUEZVV
+      SUYSUVGUDUEZVVTUYSVWAVVTRZUVIUDUEUWFUDUERZUYSUUKVWBVWCRUYSUUKUUPUYSUUQUWR
+      VVFWAZWACJWQWJWAWBUVQWRWJZHUVQUWMWSWJWMUYTWTVUSVUQWKUVQXAUWMUYTXBXCXDUYSV
+      VSVUQVURWKVWEGUVQVUAUWMXEWJXFZWAWBZUYSVUEVUGVUIUYSVUEVUOUYSVUKVUPVWFWBZWA
+      ZUYSVUOVUGUYSVUEVUOVWHWBVUNUYFGEVUFUVDUVTSZVUMUYEQVWJVULUYDUVQVWJUVDUVTUW
+      MUGVWJVLVMVNXJXGXDUYSVUHUWNUYSVUHVUCJPZQSZQVWKUMVFOZVDZUWNUYSVUCTUEZVUHVW
+      NSUYSUWPVUBVWOVVHVWGUWMVUAWHWIZCVUCJXHWJUYSVWNUXQQSZQUXQUMVFOZVDZUWNUYSVW
+      LVWQVWMVWRQUYSVWKUXQQUYSVWKUYNUXQUYSUWMVUAUYLUNOUGOJPZVWKUYNUYSUUPUWPVUBU
+      YQVGZRZVWKQUHZRVWTVWKSUYSVXBVXCUYSUUPVXAUYSUUKUUPVWDWBZUYSUWPVUBUYQVVHVWG
+      VVKYQWOUYSVUEVXCVWIUYSVWOVUEVXCWKVWPCVUCJWLWJXFWOJVUAUYLUWMKLMXIWJUYSUUPU
+      WPUYQVUBVGZRZVVLRVWTUYNSUYSVXFVVLUYSUUPVXEVXDUYSUWPUYQVUBVVHVVKVWGYQWOVVP
+      WOJUYLVUAUWMKLMXKWJXLVVMXMZVOUYSVWKUXQUMVFVXGXNXOUYSUWQVWSUWNSVVOUWNXPWJX
+      MXMXQYQUYJVUJFVUATUVEVUASZUYCVUEUYGVUGUYIVUIVXHUYBVUDQVXHUYAVUCUVQVXHUVEV
+      UAUWMUGVXHVLZVMZVNVOVXHUYFEUWDVUFVXHUVEVUAQVEVXIVMXRVXHUYHVUHUWNVXHUYAVUC
+      UWFVXJVNXSXTWNWIYAYBYCUXTUYJUXSFTUXTUVETUEZRZUYJUXSVXLUYJRZVXKUYAJPZUXQSZ
+      UXSVXMUXTVXKVXLUYJVTZWBZVXMVXNVXNQSQVXNUMVFOVDZUMUNOZUXQVXMVXRTUEZVXNVXSS
+      ZVXMVXNTUEZVXNQUHZVXTVYARVXMUUKUYATUEZVYBVXMUUKUUPVXMUUQUWRVXMUXTVXKVXPWA
+      ZWAWAVXMUWPVXKVYDVXMUWPUWQVXMUUQUWRVYEWBWAVXQUWMUVEWHWIZJUYAYDWIVXMUYCVYC
+      VXMUYCUYGUYIVXLUYJWCZYEVXMVYDUYCVYCWKVYFCUYAJWLWJXFVXNYFWIWBVXMUWNVXRUMUN
+      VXMUWNUYHVXRVXMUYCUYGUYIVYGYGVXMVYDUYHVXRSVYFCUYAJXHWJXMXNYHUXRVXOIUVETUU
+      TUVESZUXPVXNUXQVYHUXOUYAJVYHUUTUVEUWMUGVYHVLVMVNVOWNWIYAYBYIUXTUXLUYJFTVX
+      LUXEUYCUXIUYGUXKUYIVXLUXDUYBQVXLUXCUYAUVQVXLUWPVXKUXCUYASUUQUWPUWQVXKYRZU
+      XTVXKWCABCUWMUVEYJWIZVNVOVXLUXHUYFEUWDVXLUVTUWDUEZRZUXGUYEQVYLUXFUYDUVQVY
+      LUWPUVTTUEZUXFUYDSVXLUWPVYKVYIYKVYLVYKVYMVXLVYKWCUVTUVEYLWJABCUWMUVTYJWIV
+      NXJYMVXLUXJUYHUWNVXLUXCUYAUWFVYJVNXSXTYNYOYPYSUWJUXMHGUWMUWNTTUWLUVCUWMSZ
+      UVDUWNSZRZUWIUXLFTVYPUVSUXEUWEUXIUWHUXKVYPUVRUXDQVYPUVNUXCUVQVYPUVEUVMUXB
+      VYPUVLUXAUVHQVYPUVKUWTTVYPUVJUWSVYPUVCUWMUVIVYNVYOVTVNUUGUUAUUBZYTZVNVOVY
+      PUWCUXHEUWDVYPUWBUXGQVYPUWAUXFUVQVYPUVTUVMUXBVYQYTVNXJUUCVYPUVDUWNUWGUXJV
+      YNVYOWCVYPUVNUXCUWFVYRVNUUDXTUUEUWLUUHUUIUUFUUJ $.
+  $}
+
+  ${
+    $d j k m n t u v F $.
+    $d j k m n t u v d h o $.
+    $d t p q r $.
+    $d f h i o s t $.
+    $d f h i o s F $.
+    $d j k m n u v p q r $.
+    $d p q r $.
+    $d p q r F $.
+    $d p q r d $.
+    $d p q r h $.
+    $d p q r o $.
+    $d d h o $.
+    $d d h o F $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $( The partial function described by a monotone primitive recursive fuel
+       function is in Kleene normal form ~ df-klnf .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnffuklnf $p |- ( ( F e. PrimRec /\ A. p e. NN0 A. q e. NN0 A. r e.
+        NN0 ( ( ( F ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( F ` ( p NCPair r
+        ) ) = ( F ` ( p NCPair q ) ) ) ) -> { <. d , h >. | ( ( d e. NN0 /\ h
+        e. NN0 ) /\ E. o e. NN0 ( F ` ( d NCPair o ) ) = ( h + 1 ) ) } e. KlNF
+        ) $=
+      ( vn vm vt cprimrec wcel cv cncpair co cfv cc0 wa wceq cn0 vk wne cle wbr
+      vu vv vj wi wral c1 caddc wrex copab cvv cnc1st cnc2nd cmpt cmpo csn cseq
+      cxp cif cfzo cmin w3a cklnf klnfmach simpl klnfmachpr syl klnfi eqeltrd )
+      CKLZFMZEMZNOCPZQUBVODMZUCUDRVNVQNOCPVPSUHDTUIETUIFTUIZRZGMZTLAMZTLRVTBMNO
+      CPWAUJUKOSBTULRGAUMHMZTLIMZTLRUAMZUEUFUNUNUEMJTJMZUOPWEUPPUJUKONOUQZPURTW
+      BJTWEQNOUQZPUSVAQUTZPZJTWECPZQSZUJQVBUQZPQSUGMWHPWLPQUBUGQWDVCOUIWCWIJTWK
+      QWJUJVDOVBUQZPSVEUATULRHIUMZVFUFUEJAUGUAIHBCDEFGVGVSWFKLWLKLRWGKLWMKLRRZW
+      NVFLVSVMWOVMVRVHJCVIVJUFUEWFUGUAIHWLWGWMVKVJVL $.
+  $}
+
+  ${
+    $d e w y $.
+    $d y d h o $.
+    $d y p q r $.
+    $d p q r $.
+    $d p q r d $.
+    $d p q r e $.
+    $d p q r h $.
+    $d p q r o $.
+    $d p q r w $.
+    $d d h o $.
+    $d d h o e $.
+    $d d h o p $.
+    $d d h o q $.
+    $d d h o r $.
+    $d d h o w $.
+    $( Lemma for ~ partrecssklnf :  the partial functions described by
+       monotone primitive recursive fuel functions are in Kleene normal form.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    klnffussklnf $p |- { w | E. e e. PrimRec ( A. p e. NN0 A. q e. NN0 A. r
+        e. NN0 ( ( ( e ` ( p NCPair q ) ) =/= 0 /\ q <_ r ) -> ( e ` ( p NCPair
+        r ) ) = ( e ` ( p NCPair q ) ) ) /\ w = { <. d , h >. | ( ( d e. NN0 /\
+        h e. NN0 ) /\ E. o e. NN0 ( e ` ( d NCPair o ) ) = ( h + 1 ) ) } ) } C_
+        KlNF $=
+      ( vy cv cncpair co cfv wa wceq cn0 wral wcel cprimrec cklnf cc0 wne wi c1
+      cle wbr caddc copab cab cvv wb vex klnfelfu ax-mp simprr simpl simprl jca
+      wrex klnffuklnf syl eqeltrd ex rexlimiv sylbi ssriv ) IGJZFJZKLBJZMZUAUBV
+      HEJZUEUFNVGVKKLVIMVJOUCEPQFPQGPQZAJHJZPRCJZPRNVMDJKLVIMVNUDUGLODPUSNHCUHZ
+      ONBSUSAUIZTIJZVPRZVLVQVOOZNZBSUSZVQTRZVQUJRVRWAUKIULAVQBCDUJEFGHUMUNVTWBB
+      SVISRZVTWBWCVTNZVQVOTWCVLVSUOWDWCVLNVOTRWDWCVLWCVTUPWCVLVSUQURCDVIEFGHUTV
+      AVBVCVDVEVF $.
+  $}
+
+  ${
+    $d d e h o p q r w $.
+    $( Every partial recursive function is in Kleene normal form ~ df-klnf :
+       it is described by a monotone primitive recursive fuel function ( ~
+       klnfpartrecfu ), and the machine that tries the fuels one after the
+       other computes it ( ~ klnffuklnf ).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    partrecssklnf $p |- PartRec C_ KlNF $=
+      ( vp vq ve vr vw vd vh vo cpartrec cv cncpair co cfv cc0 wa wceq cn0 wral
+      wcel wrex wne cle wbr wi c1 caddc cprimrec cab klnfpartrecfu klnffussklnf
+      copab cklnf sstri ) IAJZBJZKLCJZMZNUAUODJZUBUCOUNURKLUPMUQPUDDQRBQRAQREJF
+      JZQSGJZQSOUSHJKLUPMUTUEUFLPHQTOFGUKPOCUGTEUHULECGHDBAFUIECGHDBAFUJUM $.
+  $}
+
+  ${
+    $d f h i o s y $.
+    $d f h i o s y j k m n u v x $.
+    $( The functions in Kleene normal form ~ df-klnf are partial recursive,
+       by ~ primrecrun .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfsspartrec $p |- KlNF C_ PartRec $=
+      ( vn vm vk vu vs vi vh vj vo vf cpartrec cv wcel cn0 wa cfv cc0 wceq wrex
+      cprimrec vy vv cklnf cvv cmpo csn cxp cseq wne cfzo co wral w3a copab cab
+      df-klnf eleq2i vex id eqeq1d rexbidv bitri wi primrecrun eleq1 syl5ibrcom
+      elab ex rexlimdvv rexlimivv sylbi ssriv ) UAUCKUALZUCMZVMALZNMBLZNMOCLZDU
+      BUDUDDLELZPUENVOFLZPUFUGQUHZPZGLZPQRHLVTPWBPQUIHQVQUJUKULVPWAILZPRUMCNSOA
+      BUNZRZITSZFTSZGTSZETSZVMKMZVNVMJLZWDRZITSZFTSZGTSZETSZJUOZMWIUCWQVMUBDJGF
+      HCBAIEUPUQWPWIJVMUAURWKVMRZWOWHETWRWNWGGTWRWMWFFTWRWLWEITWRWKVMWDWRUSUTVA
+      VAVAVAVGVBWGWJEGTTVRTMWBTMOZWEWJFITTWSVSTMWCTMOZWEWJVCWSWTOWJWEWDKMUBDVRH
+      CBAWBVSWCVDVMWDKVEVFVHVIVJVKVL $.
+  $}
+
+  ${
+    $( The Kleene normal form theorem:  the partial functions in Kleene
+       normal form ~ df-klnf are exactly the partial recursive functions.
+       Every partial recursive function is obtained from primitive recursive
+       functions with a single unbounded search:  for primitive recursive ` s `
+       , ` h ` , ` i ` and ` o ` , iterate ` s ` from ` ( i `` n ) ` until ` h
+       ` gives zero and apply ` o ` to the result.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfeq $p |- KlNF = PartRec $=
+      ( cklnf cpartrec klnfsspartrec partrecssklnf eqssi ) ABCDE $.
+  $}
+
+  ${
+    $d f h i o s A $.
+    $d f h i o s j k m n u v $.
+    $( Membership in the class ~ df-klnf of partial functions in Kleene
+       normal form.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    elklnf $p |- ( A e. V -> ( A e. KlNF <-> E. s e. PrimRec E. h e.
+        PrimRec E. i e. PrimRec E. o e. PrimRec A = { <. n , m >. | ( ( n e.
+        NN0 /\ m e. NN0 ) /\ E. k e. NN0 ( ( h ` ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( s ` u ) ) , ( NN0 X. { ( i ` n ) } ) ) ` k ) ) = 0 /\ A. j e. ( 0
+        ..^ k ) ( h ` ( seq 0 ( ( u e. _V , v e. _V |-> ( s ` u ) ) , ( NN0 X.
+        { ( i ` n ) } ) ) ` j ) ) =/= 0 /\ m = ( o ` ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( s ` u ) ) , ( NN0 X. { ( i ` n ) } ) ) ` k ) ) ) ) } ) ) $=
+      ( vf wcel cv cn0 cfv wceq wrex cprimrec cklnf wa cvv cmpo csn cxp cc0 wne
+      cseq cfzo co wral w3a copab df-klnf eleq2i id eqeq1d rexbidv elabg bitrid
+      cab ) CUANCMOZIOZPNHOZPNUBGOZBAUCUCBOLOQUDPVDEOQUEUFUGUIZQZDOZQUGRFOVGQVI
+      QUGUHFUGVFUJUKULVEVHJOQRUMGPSUBIHUNZRZJTSZETSZDTSZLTSZMVBZNCKNCVJRZJTSZET
+      SZDTSZLTSZUAVPCABMDEFGHIJLUOUPVOWAMCKVCCRZVNVTLTWBVMVSDTWBVLVRETWBVKVQJTW
+      BVCCVJWBUQURUSUSUSUSUTVA $.
+  $}
+
+  ${
+    $( Every primitive recursive function is in Kleene normal form ~ df-klnf
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecssklnf $p |- PrimRec C_ KlNF $=
+      ( cprimrec cpartrec cklnf primrecsspartrec klnfeq sseqtrri ) ABCDEF $.
+  $}
+
+  ${
+    $( The functions in Kleene normal form ~ df-klnf are partial functions
+       on ` NN0 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpm $p |- KlNF C_ ( NN0 ^pm NN0 ) $=
+      ( cklnf cpartrec cn0 cpm co klnfeq partrecpm eqsstri ) ABCCDEFGH $.
+  $}
+
+  ${
+    $( The functions in Kleene normal form ~ df-klnf are closed under
+       composition , by ~ klnfeq .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfco $p |- ( ( F e. KlNF /\ G e. KlNF ) -> ( F o. G ) e. KlNF ) $=
+      ( cklnf wcel wa ccom cpartrec klnfeq eleq2i partrecco syl2anb sylibr ) AC
+      DZBCDZEABFZGDZOCDMAGDBGDPNCGAHICGBHIABJKCGOHIL $.
+  $}
+
+  ${
+    $( The functions in Kleene normal form ~ df-klnf are closed under
+       pairing ~ df-prpair , by ~ klnfeq .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfpair $p |- ( ( F e. KlNF /\ G e. KlNF ) -> ( F prPair G ) e. KlNF )
+        $=
+      ( cklnf wcel wa cprpair cpartrec klnfeq eleq2i partrecpair syl2anb sylibr
+      co ) ACDZBCDZEABFMZGDZPCDNAGDBGDQOCGAHICGBHIABJKCGPHIL $.
+  $}
+
+  ${
+    $( The functions in Kleene normal form ~ df-klnf are closed under
+       primitive recursion ~ df-prrec , by ~ klnfeq .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    klnfrec $p |- ( ( F e. KlNF /\ G e. KlNF ) -> ( F prRec G ) e. KlNF )
+        $=
+      ( cklnf wcel wa cprrec cpartrec klnfeq eleq2i partrecrec syl2anb sylibr
+      co ) ACDZBCDZEABFMZGDZPCDNAGDBGDQOCGAHICGBHIABJKCGPHIL $.
+  $}
+
+  ${
+    $( The functions in Kleene normal form ~ df-klnf are closed under
+       minimization ~ df-prmin , by ~ klnfeq .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    klnfmin $p |- ( F e. KlNF -> ( prMin ` F ) e. KlNF ) $=
+      ( cklnf wcel cprmin cfv cpartrec klnfeq eleq2i partrecmin1 sylbi sylibr )
+      ABCZADEZFCZMBCLAFCNBFAGHAIJBFMGHK $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

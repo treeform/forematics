@@ -329902,6 +329902,59 @@ $)
   $}
 
   ${
+    chrtwozrhmod.c $e |- C = ( chr ` R ) $.
+    chrtwozrhmod.l $e |- L = ( ZRHom ` R ) $.
+    chrtwozrhmod.z $e |- .0. = ( 0g ` R ) $.
+    $( In a ring of characteristic two, the image of an integer equals the
+       image of its remainder modulo two.  Compare ~ chrtwozrhif .  Ported from
+       theorem "CharTwo.natCast__eq__mod" in Lean's Mathlib
+       (Mathlib.Algebra.CharP.Two).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwozrhmod $p |- ( ( R e. Ring /\ C = 2 /\ N e. ZZ ) -> ( L ` N ) = (
+        L ` ( N mod 2 ) ) ) $=
+      ( wcel c2 wceq cz cmo co cdvds wbr cfv a1i syl2anc wb crg w3a cmin cr crp
+      simp3 zred 2rp modabs2 eqcomd cn 2nn cn0 zmodcl nn0zd moddvds mpbid simp2
+      syl3anc breq1d mpbird simp1 chrcong ) BUAIZAJKZDLIZUBZADDJMNZUCNZOPZDCQVH
+      CQKZVGVJJVIOPZVGVHVHJMNZKZVLVGVMVHVGDUDIJUEIZVMVHKVGDVDVEVFUFZUGVOVGUHRDJ
+      UISUJVGJUKIZVFVHLIZVNVLTVQVGULRZVPVGVHVGVFVQVHUMIVPVSDJUNSUOZDVHJUPUSUQVG
+      AJVIOVDVEVFURUTVAVGVDVFVRVJVKTVDVEVFVBVPVTABCDVHEFGHVCUSUQ $.
+  $}
+
+  ${
+    $d x C $.
+    $d x L $.
+    $d x R $.
+    $d x .0. $.
+    $d x .1. $.
+    chrtwozrhrn.c $e |- C = ( chr ` R ) $.
+    chrtwozrhrn.l $e |- L = ( ZRHom ` R ) $.
+    chrtwozrhrn.z $e |- .0. = ( 0g ` R ) $.
+    chrtwozrhrn.u $e |- .1. = ( 1r ` R ) $.
+    $( In a ring of characteristic two, the image of the integers is the set
+       of zero and one.  Compare ~ chrtwozrh01 .  Ported from theorem
+       "CharTwo.range__intCast" in Lean's Mathlib (Mathlib.Algebra.CharP.Two).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    chrtwozrhrn $p |- ( ( R e. Ring /\ C = 2 ) -> ran L = { .0. , .1. } )
+        $=
+      ( vx wcel wceq wa cz cfv wss syl syl2anc cc0 c1 crg c2 crn cpr wfn cv cbs
+      wral wf czring crh co simpl zrhrhm zringbas eqid rhmf ffn wo simpll simpr
+      simplr chrtwozrh01 syl3anc fvex elpr ralrimiva fnfvrnss zrh0 a1i fnfvelrn
+      sylibr 0z eqeltrrd zrh1 1z prssi eqssd ) BUAKZAUBLZMZDUCZECUDZWADNUEZJUFZ
+      DOZWCKZJNUHWBWCPWANBUGOZDUIZWDWADUJBUKULKZWIWAVSWJVSVTUMZBDGUNQNWHUJBDUOW
+      HUPUQQNWHDURQZWAWGJNWAWENKZMZWFELWFCLUSZWGWNVSVTWMWOVSVTWMUTVSVTWMVBWAWMV
+      AABCDWEEFGHIVCVDWFECWEDVEVFVLVGJNWCDVHRWAEWBKCWBKWCWBPWASDOZEWBWAVSWPELWK
+      BDEGHVIQWAWDSNKZWPWBKWLWQWAVMVJNSDVKRVNWATDOZCWBWAVSWRCLWKBCDGIVOQWAWDTNK
+      ZWRWBKWLWSWAVPVJNTDVKRVNECWBVQRVR $.
+  $}
+
+  ${
     $d f n s z .<_ $.  $d f n s z N $.  $d n s z U $.
     znval.s $e |- S = ( RSpan ` ZZring ) $.
     $( The set ` n ZZ ` is an ideal in ` ZZ ` .  (Contributed by Mario

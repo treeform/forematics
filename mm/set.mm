@@ -236140,6 +236140,186 @@ $)
       JBCDEFVCIKVGLUORUPUQURUS $.
   $}
 
+  ${
+    subcfulliso.d $e |- D = ( C |`s S ) $.
+    subcfulliso.b $e |- B = ( Base ` D ) $.
+    subcfulliso.h $e |- H = ( Hom ` C ) $.
+    subcfulliso.c $e |- ( ph -> C e. Cat ) $.
+    subcfulliso.s $e |- ( ph -> S e. V ) $.
+    subcfulliso.x $e |- ( ph -> X e. B ) $.
+    subcfulliso.y $e |- ( ph -> Y e. B ) $.
+    subcfulliso.f $e |- ( ph -> F e. ( X H Y ) ) $.
+    subcfulliso.i $e |- I = ( Iso ` C ) $.
+    subcfulliso.j $e |- J = ( Iso ` D ) $.
+    $( A morphism between objects of a full subcategory is an isomorphism of
+       the category iff it is an isomorphism of the full subcategory.  Ported
+       from theorem "CategoryTheory.ObjectProperty.isIso__hom__iff" in Lean's
+       Mathlib (Mathlib.CategoryTheory.ObjectProperty.FullSubcategory).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    subcfulliso $p |- ( ph -> ( F e. ( X I Y ) <-> F e. ( X J Y ) ) ) $=
+      ( wcel cidfu cfv c2nd c1st chom eqid cfth wrel wbr relfth cful inss2 ccat
+      co cin ressffth syl2anc sselid 1st2ndbr sylancr resshom syl oveqd eleqtrd
+      relfull inss1 ffthiso cress resscat eqeltrid idfu2 oveq12d eleq12d bicomd
+      wceq idfu1 bitrd ) AFKLIUQUCZFKLHUQZUCZAWAFKLDUDUEZUFUEZUQUEZKWDUGUEZUEZL
+      WGUEZHUQZUCWCABDCFWGWEDUHUEZIHKLNWKUIZADCUJUQZUKWDWMUCWGWEWMULDCUMADCUNUQ
+      ZWMURZWMWDWNWMUOACUPUCZEJUCZWDWOUCPQCDEWDJMWDUIZUSUTZVAWDWMVBVCRSAFKLGUQK
+      LWKUQTAGWKKLAWQGWKVRQECDGJMOVDVEVFVGZAWNUKWDWNUCWGWEWNULDCVHAWOWNWDWNWMVI
+      WSVAWDWNVBVCUBUAVJAWFFWJWBABDFWKWDKLWRNADCEVKUQZUPMAWPWQXAUPUCPQCEJVLUTVM
+      ZWLRSWTVNAWHKWILHABDWDKWRNXBRVSABDWDLWRNXBSVSVOVPVTVQ $.
+  $}
+
+  ${
+    subcfullinv.d $e |- D = ( C |`s S ) $.
+    subcfullinv.b $e |- B = ( Base ` D ) $.
+    subcfullinv.c $e |- ( ph -> C e. Cat ) $.
+    subcfullinv.s $e |- ( ph -> S e. V ) $.
+    subcfullinv.x $e |- ( ph -> X e. B ) $.
+    subcfullinv.y $e |- ( ph -> Y e. B ) $.
+    subcfullinv.j $e |- J = ( Iso ` D ) $.
+    subcfullinv.m $e |- M = ( Inv ` D ) $.
+    subcfullinv.n $e |- N = ( Inv ` C ) $.
+    subcfullinv.f $e |- ( ph -> F e. ( X J Y ) ) $.
+    $( The inverse of an isomorphism of a full subcategory is its inverse in
+       the category.  Ported from theorem
+       "CategoryTheory.ObjectProperty.hom__inv" in Lean's Mathlib
+       (Mathlib.CategoryTheory.ObjectProperty.FullSubcategory).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    subcfullinv $p |- ( ph -> ( ( X M Y ) ` F ) = ( ( X N Y ) ` F ) ) $=
+      ( cfv wfun wbr wceq cbs eqid cin wcel ressbas syl eqtr4di eleqtrrd elin2d
+      co invfun cidfu c2nd c1st cfunc wrel relfunc cfth fthfunc cful inss2 ccat
+      ressffth syl2anc sselid 1st2ndbr sylancr cress resscat invisoinvr funcinv
+      eqeltrid chom isohom sseldd idfu2 oveq12d invf ffvelcdmd breq123d funbrfv
+      idfu1 mpbid sylc eqcomd ) AFKLIUPZUCZFKLHUPZUCZAWLUDFWOWLUEZWMWOUFACUGUCZ
+      CIKLWQUHZUAOAEWQKAKBEWQUIZQAWSDUGUCZBAEJUJZWSWTUFPEWQDJCMWRUKULNUMZUNUOAE
+      WQLALBWSRXBUNUOUQAFKLDURUCZUSUCZUPUCZWOLKXDUPUCZKXCUTUCZUCZLXGUCZIUPZUEWP
+      ABDCXGXDHIFWOKLNTUAADCVAUPZVBXCXKUJXGXDXKUEDCVCADCVDUPZXKXCDCVEADCVFUPZXL
+      UIZXLXCXMXLVGACVHUJZXAXCXNUJOPCDEXCJMXCUHZVIVJVKVKXCXKVLVMQRABDFGHKLNSTAD
+      CEVNUPZVHMAXOXAXQVHUJOPCEJVOVJVRZQRUBVPVQAXEFXFWOXJWLABDFDVSUCZXCKLXPNXRX
+      SUHZQRAKLGUPZKLXSUPFABDXSGKLNXTSXRQRVTUBWAWBAXHKXILIABDXCKXPNXRQWHABDXCLX
+      PNXRRWHWCABDWOXSXCLKXPNXRXTRQALKGUPZLKXSUPWOABDXSGLKNXTSXRRQVTAYAYBFWNABD
+      GHKLNTXRQRSWDUBWEWAWBWFWIFWOWLWGWJWK $.
+  $}
+
+  ${
+    subcfullid.d $e |- D = ( C |`s S ) $.
+    subcfullid.b $e |- B = ( Base ` D ) $.
+    subcfullid.c $e |- ( ph -> C e. Cat ) $.
+    subcfullid.s $e |- ( ph -> S e. V ) $.
+    subcfullid.x $e |- ( ph -> X e. B ) $.
+    subcfullid.1 $e |- .1. = ( Id ` C ) $.
+    $( The identity morphism of an object of a full subcategory is its
+       identity morphism in the category.  Compare ~ subcid .  Ported from
+       theorem "CategoryTheory.ObjectProperty.FullSubcategory.id__hom" in
+       Lean's Mathlib (Mathlib.CategoryTheory.ObjectProperty.FullSubcategory).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    subcfullid $p |- ( ph -> ( ( Id ` D ) ` X ) = ( .1. ` X ) ) $=
+      ( cfv co eqid ccat wcel syl2anc ccid cidfu cress resscat eqeltrid catidcl
+      c2nd chom idfu2 c1st cfunc wrel wbr relfunc cfth fthfunc cin inss2 sselid
+      cful ressffth 1st2ndbr sylancr funcid idfu1 fveq2d eqtrd eqtr3d ) AHDUAOZ
+      OZHHDUBOZUGOZPOZVJHFOZABDVJDUHOZVKHHVKQZJADCEUCPZRIACRSZEGSZVQRSKLCEGUDTU
+      EZVOQZMMABDVIVOHJWAVIQZVTMUFUIAVMHVKUJOZOZFOVNABDVICWCVLFHJWBNADCUKPZULVK
+      WESWCVLWEUMDCUNADCUOPZWEVKDCUPADCUTPZWFUQZWFVKWGWFURAVRVSVKWHSKLCDEVKGIVP
+      VATUSUSVKWEVBVCMVDAWDHFABDVKHVPJVTMVEVFVGVH $.
+  $}
+
+  ${
+    subciso.d $e |- D = ( C |`cat J ) $.
+    subciso.j $e |- ( ph -> J e. ( Subcat ` C ) ) $.
+    subciso.s $e |- ( ph -> J Fn ( S X. S ) ) $.
+    subciso.x $e |- ( ph -> X e. S ) $.
+    subciso.y $e |- ( ph -> Y e. S ) $.
+    subciso.i $e |- I = ( Iso ` C ) $.
+    subciso.k $e |- K = ( Iso ` D ) $.
+    subciso.f $e |- ( ph -> F e. ( X K Y ) ) $.
+    $( An isomorphism of a subcategory is an isomorphism of the category.
+       This is CategoryTheory.Functor.map__isIso applied to the inclusion
+       functor; see also CategoryTheory.ObjectProperty.isIso__hom__iff for full
+       subcategories and ~ subcfulliso .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subciso $p |- ( ph -> F e. ( X I Y ) ) $=
+      ( cfv co cidfu c2nd c1st cbs eqid cfunc wrel wcel relfunc fthfunc rescfth
+      wbr cfth syl sselid 1st2ndbr sylancr ccat subcrcl subcss1 rescbas eleqtrd
+      csubc funciso chom subccat isohom sseldd idfu2 idfu1 oveq12d 3eltr3d ) AE
+      IJCUASZUBSZTSIVMUCSZSZJVOSZFTEIJFTACUDSZCBVOVNHFEIJVRUEZQPACBUFTZUGVMVTUH
+      VOVNVTULCBUIACBUMTZVTVMCBUJAGBVCSUHZVMWAUHLBCVMGKVMUEZUKUNUOVMVTUPUQAIDVR
+      NABUDSZBCDGURKWDUEZAWBBURUHLBGUSUNMAWDBDGLMWEUTVAZVBZAJDVROWFVBZRVDAVRCEC
+      VESZVMIJWCVSABCGKLVFZWIUEZWGWHAIJHTIJWITEAVRCWIHIJVSWKQWJWGWHVGRVHVIAVPIV
+      QJFAVRCVMIWCVSWJWGVJAVRCVMJWCVSWJWHVJVKVL $.
+  $}
+
+  ${
+    subcmon.d $e |- D = ( C |`cat J ) $.
+    subcmon.j $e |- ( ph -> J e. ( Subcat ` C ) ) $.
+    subcmon.s $e |- ( ph -> J Fn ( S X. S ) ) $.
+    subcmon.x $e |- ( ph -> X e. S ) $.
+    subcmon.y $e |- ( ph -> Y e. S ) $.
+    subcmon.f $e |- ( ph -> F e. ( X J Y ) ) $.
+    subcmon.m $e |- M = ( Mono ` C ) $.
+    subcmon.n $e |- N = ( Mono ` D ) $.
+    subcmon.g $e |- ( ph -> F e. ( X M Y ) ) $.
+    $( A morphism of a subcategory which is a monomorphism of the category
+       is a monomorphism of the subcategory.  This is
+       CategoryTheory.Functor.mono__of__mono__map for the inclusion functor,
+       which is faithful by ~ rescfth .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subcmon $p |- ( ph -> F e. ( X N Y ) ) $=
+      ( cfv cbs cidfu c1st c2nd chom eqid cfth co wrel wbr relfth csubc rescfth
+      wcel syl 1st2ndbr sylancr subcrcl subcss1 rescbas eleqtrd reschom subccat
+      ccat oveqd idfu2 idfu1 oveq12d eleq12d mpbird fthmon ) ACUATZCBECUBTZUCTZ
+      VMUDTZCUETZHGIJVLUFZVPUFZACBUGUHZUIVMVSUNZVNVOVSUJCBUKAFBULTUNZVTLBCVMFKV
+      MUFZUMUOVMVSUPUQAIDVLNABUATZBCDFVDKWCUFZAWABVDUNLBFURUOZMAWCBDFLMWDUSZUTZ
+      VAZAJDVLOWGVAZAEIJFUHIJVPUHPAFVPIJAWCBCDFVDKWDWEMWFVBVEVAZRQAEIJVOUHTZIVN
+      TZJVNTZGUHZUNEIJGUHZUNSAWKEWNWOAVLCEVPVMIJWBVQABCFKLVCZVRWHWIWJVFAWLIWMJG
+      AVLCVMIWBVQWPWHVGAVLCVMJWBVQWPWIVGVHVIVJVK $.
+  $}
+
+  ${
+    subcepi.d $e |- D = ( C |`cat J ) $.
+    subcepi.j $e |- ( ph -> J e. ( Subcat ` C ) ) $.
+    subcepi.s $e |- ( ph -> J Fn ( S X. S ) ) $.
+    subcepi.x $e |- ( ph -> X e. S ) $.
+    subcepi.y $e |- ( ph -> Y e. S ) $.
+    subcepi.f $e |- ( ph -> F e. ( X J Y ) ) $.
+    subcepi.m $e |- M = ( Epi ` C ) $.
+    subcepi.n $e |- N = ( Epi ` D ) $.
+    subcepi.g $e |- ( ph -> F e. ( X M Y ) ) $.
+    $( A morphism of a subcategory which is an epimorphism of the category
+       is an epimorphism of the subcategory.  This is
+       CategoryTheory.Functor.epi__of__epi__map for the inclusion functor,
+       which is faithful by ~ rescfth .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    subcepi $p |- ( ph -> F e. ( X N Y ) ) $=
+      ( cfv cbs cidfu c1st c2nd chom eqid cfth co wrel wbr relfth csubc rescfth
+      wcel syl 1st2ndbr sylancr subcrcl subcss1 rescbas eleqtrd reschom subccat
+      ccat oveqd idfu2 idfu1 oveq12d eleq12d mpbird fthepi ) ACUATZCBGEHCUBTZUC
+      TZVMUDTZCUETZIJVLUFZVPUFZACBUGUHZUIVMVSUNZVNVOVSUJCBUKAFBULTUNZVTLBCVMFKV
+      MUFZUMUOVMVSUPUQAIDVLNABUATZBCDFVDKWCUFZAWABVDUNLBFURUOZMAWCBDFLMWDUSZUTZ
+      VAZAJDVLOWGVAZAEIJFUHIJVPUHPAFVPIJAWCBCDFVDKWDWEMWFVBVEVAZRQAEIJVOUHTZIVN
+      TZJVNTZGUHZUNEIJGUHZUNSAWKEWNWOAVLCEVPVMIJWBVQABCFKLVCZVRWHWIWJVFAWLIWMJG
+      AVLCVMIWBVQWPWHVGAVLCVMJWBVQWPWIVGVHVIVJVK $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

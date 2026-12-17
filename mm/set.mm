@@ -640529,6 +640529,2595 @@ $)
   $}
 
   ${
+    $d c d g i k m q y $.
+    $( The relation ` TMReal ` of ~ df-tmreal is a relation.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmrealrel $p |- Rel TMReal $=
+      ( vd vc vi vm vg vk vq vy cv wcel cncnth co cc0 wceq cuz cfv wral cdm cn0
+      wi ctm ctmstk cop ctmstep crtcl wbr wo wn w3a wrex wa df-tmreal relopabiv
+      wal ctmreal ) AIZUAJBIZCIZKLMNCDIZOPQUQEIZRJZUQUTPZURKLMNCFIZOPQMUQUSUBLU
+      CZGIVBVCUBLUCZNVDVEUPUDPZUEPZUFUGVEVFRZJUHUIFSUJGSUJTVAUHVDHIZNVDVIVGUFUG
+      VIVHJTHUNTUKTDSQBSQUKAEUOHECFDGBAULUM $.
+  $}
+
+  ${
+    $d D c d g i k m q y $.
+    $d G c d g i k m q y $.
+    $( See ~ df-tmreal :  ` D TMReal G ` means that the machine ` D `
+       carries out the function ` G ` on stacks.  The relation written out.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmrealbr $p |- ( ( D e. V /\ G e. W ) -> ( D TMReal G <-> ( D e. TM /\
+        A. c e. NN0 A. m e. NN0 ( A. i e. ( ZZ>= ` m ) ( c NCNth i ) = 0 -> ( (
+        c e. dom G -> E. q e. NN0 E. k e. NN0 ( A. i e. ( ZZ>= ` k ) ( ( G ` c
+        ) NCNth i ) = 0 /\ ( <. 0 , ( c TMStk m ) >. = <. q , ( ( G ` c ) TMStk
+        k ) >. \/ <. 0 , ( c TMStk m ) >. ( t* ` ( TMStep ` D ) ) <. q , ( ( G
+        ` c ) TMStk k ) >. ) /\ -. <. q , ( ( G ` c ) TMStk k ) >. e. dom (
+        TMStep ` D ) ) ) /\ ( -. c e. dom G -> A. y ( ( <. 0 , ( c TMStk m ) >.
+        = y \/ <. 0 , ( c TMStk m ) >. ( t* ` ( TMStep ` D ) ) y ) -> y e. dom
+        ( TMStep ` D ) ) ) ) ) ) ) ) $=
+      ( cv wcel cncnth cc0 wceq cfv wral cn0 wi eqidd vd ctm cuz cdm ctmstk cop
+      vg co ctmstep crtcl wbr wo wn w3a wrex wal wa ctmreal simpl eleq12d biidd
+      simpr fveq12d oveq123d eqeq12d ralbidv opeq12d breq123d orbi12d 3anbi123d
+      dmeqd notbid rexbidv imbi12d albidv anbi12d df-tmreal brabga ) UAKZUBLZJK
+      ZCKZMUHNOCEKZUCPQZWAUGKZUDZLZWAWEPZWBMUHZNOZCDKZUCPZQZNWAWCUEUHUFZIKZWHWK
+      UEUHZUFZOZWNWQVSUIPZUJPZUKZULZWQWSUDZLZUMZUNZDRUOZIRUOZSZWGUMZWNAKZOZWNXK
+      WTUKZULZXKXCLZSZAUPZSZUQZSZERQZJRQZUQBUBLZWDWAFUDZLZWAFPZWBMUHZNOZCWLQZWN
+      WOYFWKUEUHZUFZOZWNYKBUIPZUJPZUKZULZYKYMUDZLZUMZUNZDRUOZIRUOZSZYEUMZXLWNXK
+      YNUKZULZXKYQLZSZAUPZSZUQZSZERQZJRQZUQUAUGBFURGHVSBOZWEFOZUQZVTYCYBUUNUUQV
+      SBUBUBUUOUUPUSZUUQUBTUTUUQYAUUMJRUUQXTUULERUUQWDWDXSUUKUUQWDVAUUQXIUUCXRU
+      UJUUQWGYEXHUUBUUQWAWAWFYDUUQWATZUUQWEFUUOUUPVBZVKUTZUUQXGUUAIRUUQXFYTDRUU
+      QWMYIXBYPXEYSUUQWJYHCWLUUQWIYGNNUUQWHYFWBWBMMUUQMTUUQWAWAWEFUUTUUSVCZUUQW
+      BTVDUUQNTVEVFUUQWRYLXAYOUUQWNWNWQYKUUQWNTZUUQWOWOWPYJUUQWOTUUQWHYFWKWKUEU
+      EUUQUETUVBUUQWKTVDVGZVEUUQWNWNWQYKWTYNUVCUUQWSYMUJUJUUQUJTUUQVSBUIUIUUQUI
+      TUURVCZVCZUVDVHVIUUQXDYRUUQWQYKXCYQUVDUUQWSYMUVEVKZUTVLVJVMVMVNUUQXJUUDXQ
+      UUIUUQWGYEUVAVLUUQXPUUHAUUQXNUUFXOUUGUUQXLXLXMUUEUUQXLVAUUQWNWNXKXKWTYNUV
+      CUVFUUQXKTZVHVIUUQXKXKXCYQUVHUVGUTVNVOVNVPVNVFVFVPAUGCDEIJUAVQVR $.
+  $}
+
+  ${
+    $( See ~ df-tmreal :  ` D TMReal G ` means that the machine ` D `
+       carries out the function ` G ` on stacks.  Both sides are sets.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmrealv $p |- ( D TMReal G -> ( D e. _V /\ G e. _V ) ) $=
+      ( ctmreal wbr wrel cvv wcel wa tmrealrel a1i id brrelex12 syl2anc ) ABCDZ
+      CEZNAFGBFGHONIJNKABCLM $.
+  $}
+
+  ${
+    $d D c i k m q y $.
+    $d G c i k m q y $.
+    $( See ~ df-tmreal :  ` D TMReal G ` means that the machine ` D `
+       carries out the function ` G ` on stacks.  Then ` D ` is a machine.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmrealtm $p |- ( D TMReal G -> D e. TM ) $=
+      ( vc vi vm vk vq vy wbr wcel cv co cc0 wceq cfv wral cn0 wi wa cvv cncnth
+      ctmreal ctm cuz cdm ctmstk cop ctmstep crtcl wo wn w3a wrex id wb tmrealv
+      wal syl tmrealbr mpbid simpld ) ABUBIZAUCJZCKZDKZUALMNDEKZUDOPVDBUEJZVDBO
+      ZVEUALMNDFKZUDOPMVDVFUFLUGZGKVHVIUFLUGZNVJVKAUHOZUIOZIUJVKVLUEZJUKULFQUMG
+      QUMRVGUKVJHKZNVJVOVMIUJVOVNJRHUQRSREQPCQPZVBVBVCVPSZVBUNZVBATJBTJSZVBVQUO
+      VBVBVSVRABUPURHADFEBTTGCUSURUTVA $.
+  $}
+
+  ${
+    $d C c i k m q y $.
+    $d D c i k m q y $.
+    $d G c i k m q y $.
+    $d M i k m q y $.
+    $( See ~ df-tmreal :  ` D TMReal G ` means that the machine ` D `
+       carries out the function ` G ` on stacks.  The defined case:  started on
+       a tape that represents a stack ` C ` in the domain of ` G ` , the
+       machine halts on a tape that represents ` ( G `` C ) ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmrealdef $p |- ( ( D TMReal G /\ ( C e. NN0 /\ M e. NN0 /\ A. i e. (
+        ZZ>= ` M ) ( C NCNth i ) = 0 ) /\ C e. dom G ) -> E. q e. NN0 E. k e.
+        NN0 ( A. i e. ( ZZ>= ` k ) ( ( G ` C ) NCNth i ) = 0 /\ ( <. 0 , ( C
+        TMStk M ) >. = <. q , ( ( G ` C ) TMStk k ) >. \/ <. 0 , ( C TMStk M )
+        >. ( t* ` ( TMStep ` D ) ) <. q , ( ( G ` C ) TMStk k ) >. ) /\ -. <. q
+        , ( ( G ` C ) TMStk k ) >. e. dom ( TMStep ` D ) ) ) $=
+      ( vy wbr cn0 wcel cncnth co cc0 wceq cfv ctmstk wi eqidd imbi12d vc vm cv
+      ctmreal cuz wral w3a cdm cop ctmstep crtcl wo wn wrex simp3 wal simp2 syl
+      wa ctm simp1 wb tmrealv tmrealbr mpbid simprd id oveq123d eqeq12d ralbidv
+      cvv eleq12d fveq12d opeq12d orbi12d notbid 3anbi123d rexbidv biidd albidv
+      breq123d anbi12d raleqbidv rspc2v syl2anc mpd simpld ) BEUDIZAJKZFJKZACUC
+      ZLMZNOZCFUEPZUFZUGZAEUHZKZUGZWRAEPZWKLMZNOZCDUCZUEPZUFZNAFQMZUIZGUCZWTXCQ
+      MZUIZOZXGXJBUJPZUKPZIZULZXJXLUHZKZUMZUGZDJUNZGJUNZWHWPWRUOWSWRYARZWRUMZXG
+      HUCZOZXGYDXMIZULZYDXPKZRZHUPZRZWSWOYBYKUSZWSWPWOWHWPWRUQZWIWJWOUOURWSUAUC
+      ZWKLMZNOZCUBUCZUEPZUFZYNWQKZYNEPZWKLMZNOZCXDUFZNYNYQQMZUIZXHUUAXCQMZUIZOZ
+      UUFUUHXMIZULZUUHXPKZUMZUGZDJUNZGJUNZRZYTUMZUUFYDOZUUFYDXMIZULZYHRZHUPZRZU
+      SZRZUBJUFUAJUFZWOYLRZWSBUTKZUVGWSWHUVIUVGUSZWHWPWRVAZWSBVKKEVKKUSZWHUVJVB
+      WSWHUVLUVKBEVCURHBCDUBEVKVKGUAVDURVEVFWSWIWJUVGUVHRWSWPWIYMWIWJWOVAURWSWP
+      WJYMWIWJWOUQURUVFUVHWMCYRUFZWRXENAYQQMZUIZXJOZUVOXJXMIZULZXRUGZDJUNZGJUNZ
+      RZYCUVOYDOZUVOYDXMIZULZYHRZHUPZRZUSZRUAUBAFJJYNAOZYSUVMUVEUWIUWJYPWMCYRUW
+      JYOWLNNUWJYNAWKWKLLUWJLSZUWJVGZUWJWKSZVHUWJNSZVIVJUWJUUQUWBUVDUWHUWJYTWRU
+      UPUWAUWJYNAWQWQUWLUWJWQSVLZUWJUUOUVTGJUWJUUNUVSDJUWJUUDXEUUKUVRUUMXRUWJUU
+      CXBCXDUWJUUBXANNUWJUUAWTWKWKLLUWKUWJYNAEEUWJESUWLVMZUWMVHUWNVIVJUWJUUIUVP
+      UUJUVQUWJUUFUVOUUHXJUWJNNUUEUVNUWNUWJYNAYQYQQQUWJQSZUWLUWJYQSVHVNZUWJXHXH
+      UUGXIUWJXHSUWJUUAWTXCXCQQUWQUWPUWJXCSVHVNZVIUWJUUFUVOUUHXJXMXMUWRUWJXMSZU
+      WSWAVOUWJUULXQUWJUUHXJXPXPUWSUWJXPSVLVPVQVRVRTUWJUURYCUVCUWGUWJYTWRUWOVPU
+      WJUVBUWFHUWJUVAUWEYHYHUWJUUSUWCUUTUWDUWJUUFUVOYDYDUWRUWJYDSZVIUWJUUFUVOYD
+      YDXMXMUWRUWTUXAWAVOUWJYHVSTVTTWBTYQFOZUVMWOUWIYLUXBWMWMCYRWNUXBYQFUEUEUXB
+      UESUXBVGZVMUXBWMVSWCUXBUWBYBUWHYKUXBWRWRUWAYAUXBWRVSUXBUVTXTGJUXBUVSXSDJU
+      XBXEXEUVRXOXRXRUXBXEVSUXBUVPXKUVQXNUXBUVOXGXJXJUXBNNUVNXFUXBNSUXBAAYQFQQU
+      XBQSUXBASUXCVHVNZUXBXJSZVIUXBUVOXGXJXJXMXMUXDUXBXMSZUXEWAVOUXBXRVSVQVRVRT
+      UXBYCYCUWGYJUXBYCVSUXBUWFYIHUXBUWEYGYHYHUXBUWCYEUWDYFUXBUVOXGYDYDUXDUXBYD
+      SZVIUXBUVOXGYDYDXMXMUXDUXFUXGWAVOUXBYHVSTVTTWBTWDWEWFWFWGWF $.
+  $}
+
+  ${
+    $d C c i k m q y $.
+    $d D c i k m q y $.
+    $d G c i k m q y $.
+    $d M i k m q y $.
+    $d Y y $.
+    $( See ~ df-tmreal :  ` D TMReal G ` means that the machine ` D `
+       carries out the function ` G ` on stacks.  The undefined case:  started
+       on a tape that represents a stack ` C ` outside the domain of ` G ` ,
+       the machine never halts.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmrealndef $p |- ( ( D TMReal G /\ ( C e. NN0 /\ M e. NN0 /\ A. i e. (
+        ZZ>= ` M ) ( C NCNth i ) = 0 ) /\ ( -. C e. dom G /\ ( <. 0 , ( C TMStk
+        M ) >. = Y \/ <. 0 , ( C TMStk M ) >. ( t* ` ( TMStep ` D ) ) Y ) ) )
+        -> Y e. dom ( TMStep ` D ) ) $=
+      ( vy wbr cn0 wcel cncnth co cc0 wceq ctmstk wo syl wi eqidd imbi12d vk vq
+      vc vm ctmreal cv cuz cfv wral w3a cdm wn cop ctmstep crtcl wa simp3 simpr
+      wal simpl wrex simp2 ctm simp1 cvv tmrealv tmrealbr mpbid simprd oveq123d
+      eqeq12d ralbidv eleq12d fveq12d opeq12d breq123d orbi12d notbid 3anbi123d
+      wb rexbidv biidd albidv anbi12d raleqbidv rspc2v syl2anc mpd crn opex a1i
+      id eqeltrrd elex tmreachrn mpjaodan spcgv ) BDUEHZAIJZEIJZACUFZKLZMNZCEUG
+      UHZUIZUJZADUKZJZULZMAEOLZUMZFNZXKFBUNUHZUOUHZHZPZUPZUJZXPFXMUKZJZXRXQXPWR
+      XFXQUQZXIXPURQZXRXKGUFZNZXKYCXNHZPZYCXSJZRZGUSZXPXTRZXRXIYIXRXQXIYAXIXPUT
+      QXRXHADUHZXAKLZMNZCUAUFZUGUHZUIZXKUBUFZYKYNOLZUMZNZXKYSXNHZPZYSXSJZULZUJZ
+      UAIVAZUBIVAZRZXIYIRZXRXEUUHUUIUPZXRXFXEWRXFXQVBZWSWTXEUQQXRUCUFZXAKLZMNZC
+      UDUFZUGUHZUIZUULXGJZUULDUHZXAKLZMNZCYOUIZMUULUUOOLZUMZYQUUSYNOLZUMZNZUVDU
+      VFXNHZPZUVFXSJZULZUJZUAIVAZUBIVAZRZUURULZUVDYCNZUVDYCXNHZPZYGRZGUSZRZUPZR
+      ZUDIUIUCIUIZXEUUJRZXRBVCJZUWEXRWRUWGUWEUPZWRXFXQVDZXRBVEJDVEJUPZWRUWHVTXR
+      WRUWJUWIBDVFQGBCUAUDDVEVEUBUCVGQVHVIXRWSWTUWEUWFRXRXFWSUUKWSWTXEVDQXRXFWT
+      UUKWSWTXEVBQUWDUWFXCCUUPUIZXHYPMAUUOOLZUMZYSNZUWMYSXNHZPZUUDUJZUAIVAZUBIV
+      AZRZXIUWMYCNZUWMYCXNHZPZYGRZGUSZRZUPZRUCUDAEIIUULANZUUQUWKUWCUXGUXHUUNXCC
+      UUPUXHUUMXBMMUXHUULAXAXAKKUXHKSZUXHWLZUXHXASZVJUXHMSZVKVLUXHUVOUWTUWBUXFU
+      XHUURXHUVNUWSUXHUULAXGXGUXJUXHXGSVMZUXHUVMUWRUBIUXHUVLUWQUAIUXHUVBYPUVIUW
+      PUVKUUDUXHUVAYMCYOUXHUUTYLMMUXHUUSYKXAXAKKUXIUXHUULADDUXHDSUXJVNZUXKVJUXL
+      VKVLUXHUVGUWNUVHUWOUXHUVDUWMUVFYSUXHMMUVCUWLUXLUXHUULAUUOUUOOOUXHOSZUXJUX
+      HUUOSVJVOZUXHYQYQUVEYRUXHYQSUXHUUSYKYNYNOOUXOUXNUXHYNSVJVOZVKUXHUVDUWMUVF
+      YSXNXNUXPUXHXNSZUXQVPVQUXHUVJUUCUXHUVFYSXSXSUXQUXHXSSVMVRVSWAWATUXHUVPXIU
+      WAUXEUXHUURXHUXMVRUXHUVTUXDGUXHUVSUXCYGYGUXHUVQUXAUVRUXBUXHUVDUWMYCYCUXPU
+      XHYCSZVKUXHUVDUWMYCYCXNXNUXPUXRUXSVPVQUXHYGWBTWCTWDTUUOENZUWKXEUXGUUJUXTX
+      CXCCUUPXDUXTUUOEUGUGUXTUGSUXTWLZVNUXTXCWBWEUXTUWTUUHUXFUUIUXTXHXHUWSUUGUX
+      TXHWBUXTUWRUUFUBIUXTUWQUUEUAIUXTYPYPUWPUUBUUDUUDUXTYPWBUXTUWNYTUWOUUAUXTU
+      WMXKYSYSUXTMMUWLXJUXTMSUXTAAUUOEOOUXTOSUXTASUYAVJVOZUXTYSSZVKUXTUWMXKYSYS
+      XNXNUYBUXTXNSZUYCVPVQUXTUUDWBVSWAWATUXTXIXIUXEYIUXTXIWBUXTUXDYHGUXTUXCYFY
+      GYGUXTUXAYDUXBYEUXTUWMXKYCYCUYBUXTYCSZVKUXTUWMXKYCYCXNXNUYBUYDUYEVPVQUXTY
+      GWBTWCTWDTWFWGWHWHVIWHXRFVEJZYIYJRXRXLUYFFXMWIZJZXRXLUPZXKFVEXRXLURXKVEJU
+      YIMXJWJWKWMXRUYHUPUYHUYFXRUYHURFUYGWNQXRXPXLUYHPYBBXKFWOQWPYHYJGFVEYCFNZY
+      FXPYGXTUYJYDXLYEXOUYJXKXKYCFUYJXKSZUYJWLZVKUYJXKXKYCFXNXNUYKUYJXNSUYLVPVQ
+      UYJYCFXSXSUYLUYJXSSVMTWQQWHWH $.
+  $}
+
+  ${
+    $d A a r $.
+    $d R a r $.
+    $d a u r v $.
+    $( Lemma for ~ df-tmreal :  the value of the block operation ~ df-tmblk
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemblkval $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( A TMBlk R ) = (
+        seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2
+        NCPair R ) } ) ) ` A ) ) $=
+      ( va vr cn0 wcel ctmblk co cvv cv cncpair c2 csn cc0 cfv wceq id eqidd wa
+      c1 cmpo cseq fveq12d oveq123d sneqd xpeq12d seqeq123d df-tmblk fvex ovmpo
+      cxp syl ) CGHDGHUAZUOCDIJCBAKKUBBLMJUCZGNDMJZOZUMZPUDZQZRUOSEFCDGGELZUPGN
+      FLZMJZOZUMZPUDZQVAICVGQVBCRZVBCVGVGVHVGTVHSUEVCDRZCCVGUTVIUPUPVFUSPPVIPTV
+      IUPTVIGGVEURVIGTVIVDUQVINNVCDMMVIMTVINTVISUFUGUHUIVICTUEABFEUJCUTUKULUN
+      $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ df-tmreal :  the block of the entry ` 0 ` is the cell
+       with ` 2 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemblk0 $p |- ( R e. NN0 -> ( 0 TMBlk R ) = ( 2 NCPair R ) ) $=
+      ( vu vv cn0 wcel cc0 ctmblk co cvv c1 cv cncpair cmpo c2 csn cfv wceq a1i
+      syl2anc eqtrd cxp cseq 0nn0 id tmreallemblkval cz seq1 syl 2nn0 fvconst2g
+      0z ncpaircl ) ADEZFAGHZFBCIIJBKLHMZDNALHZOUAZFUBPZUPUMFDEZUMUNURQUSUMUCRZ
+      UMUDZCBFAUESUMURFUQPZUPUMFUFEZURVBQVCUMUKRUOUQFUGUHUMUPDEZUSVBUPQUMNDEZUM
+      VDVEUMUIRVANAULSUTDUPFDUJSTT $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ df-tmreal :  the block of the entry ` ( A + 1 ) ` is a
+       cell with ` 1 ` followed by the block of ` A ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreallemblksuc $p |- ( ( A e. NN0 /\ R e. NN0 ) -> ( ( A + 1 ) TMBlk R
+        ) = ( 1 NCPair ( A TMBlk R ) ) ) $=
+      ( vu vv cn0 wcel c1 co ctmblk cvv cncpair cc0 cfv tmreallemblkval syl2anc
+      wceq syl fvex a1i eqtrd wa caddc cv cmpo c2 csn cxp simpl peano2nn0 simpr
+      cseq cuz elnn0uz sylib seqp1 tmdeclemonesov oveq2d eqtr4d ) AEFZBEFZUAZAG
+      UBHZBIHZGACDJJGCUCKHUDZEUEBKHUFUGZLUKZMZKHZGABIHZKHVAVCVBVFMZVHVAVBEFZUTV
+      CVJPVAUSVKUSUTUHZAUIQUSUTUJZDCVBBNOVAVJVGVBVEMZVDHZVHVAALULMFZVJVOPVAUSVP
+      VLAUMUNVDVELAUOQVAVGJFZVNJFZVOVHPVQVAAVFRSVRVAVBVERSDCVGVNUPOTTVAVIVGGKVA
+      USUTVIVGPVLVMDCABNOUQUR $.
+  $}
+
+  ${
+    $d R i j $.
+    $d S i j $.
+    $( Lemma for ~ df-tmreal :  a cell with a symbol below ` 3 ` in front of
+       a code whose entries are below ` 3 ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallempr $p |- ( ( S e. ( 0 ..^ 3 ) /\ ( R e. NN0 /\ A. i e. NN0 ( R
+        NCNth i ) e. ( 0 ..^ 3 ) ) ) -> ( ( S NCPair R ) e. NN0 /\ A. i e. NN0
+        ( ( S NCPair R ) NCNth i ) e. ( 0 ..^ 3 ) ) ) $=
+      ( vj cc0 c3 co wcel cn0 cv cncnth wral simpl simpr syl syl2anc wceq eqidd
+      wa id cfzo cncpair wss fzo0ssnn0 a1i sseldd ncpaircl cn c1 tmdeclemconsnn
+      cmin syl3anc wi nnm1nn0 oveq123d eleq12d mpd eqeltrd oveq2d tmdeclemcons0
+      rspcv eqtrd wo elnn0 sylib mpjaodan ralrimiva cbvralvw jca ) BEFUAGZHZAIH
+      ZACJZKGZVJHZCILZSZSZBAUBGZIHZVSVMKGZVJHZCILZVRBIHZVLVTVRVJIBVJIUCVRFUDUEV
+      KVQMZUFZVRVQVLVKVQNZVLVPMZOBAUGPVRVSDJZKGZVJHZDILWCVRWKDIVRWIIHZSZWIUHHZW
+      KWIEQZWMWNSZWJAWIUIUKGZKGZVJWPWDVLWNWJWRQWPVRWDWPWMVRWMWNMVRWLMZOZWFOWPVQ
+      VLWPVRVQWTWGOZWHOWMWNNZBWIAUJULWPVPWRVJHZWPVQVPXAVLVPNOWPWQIHZVPXCUMWPWNX
+      DXBWIUNOVOXCCWQIVMWQQZVNWRVJVJXEAAVMWQKKXEKRXEARXETUOXEVJRUPVAOUQURWMWOSZ
+      WJBVJXFWJVSEKGZBXFWIEVSKWMWONUSXFWDVLXGBQXFVRWDXFWMVRWMWOMWSOZWFOXFVQVLXF
+      VRVQXHWGOWHOBAUTPVBXFVRVKXHWEOURWMWLWNWOVCVRWLNWIVDVEVFVGWKWBDCIWIVMQZWJW
+      AVJVJXIVSVSWIVMKKXIKRXIVSRXITUOXIVJRUPVHVEVI $.
+  $}
+
+  ${
+    $d A i x $.
+    $d R i x y $.
+    $( Lemma for ~ df-tmreal :  the block of an entry in front of a code
+       whose entries are below ` 3 ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemblkpr $p |- ( ( A e. NN0 /\ ( R e. NN0 /\ A. i e. NN0 ( R
+        NCNth i ) e. ( 0 ..^ 3 ) ) ) -> ( ( A TMBlk R ) e. NN0 /\ A. i e. NN0 (
+        ( A TMBlk R ) NCNth i ) e. ( 0 ..^ 3 ) ) ) $=
+      ( wcel cncnth co c3 wral wa ctmblk c1 wceq eqidd oveq123d eleq12d ralbidv
+      cn0 id anbi12d syl vx vy cv cc0 cfzo simpr simpl jca caddc c2 cncpair clt
+      cn wbr w3a 2nn0 3nn 2lt3 3pm3.2i elfzo0 tmreallempr syl2anc tmreallemblk0
+      mpbir a1i wb mpbird 1nn0 1lt3 tmreallemblksuc nn0indd ) AQDZBQDZBCUCZEFUD
+      GUEFZDCQHZIZIZVQVLIABJFZQDZVSVNEFZVODZCQHZIZVRVQVLVLVQUFVLVQUGUHVQUAUCZBJ
+      FZQDZWFVNEFZVODZCQHZIUDBJFZQDZWKVNEFZVODZCQHZIZUBUCZBJFZQDZWRVNEFZVODZCQH
+      ZIZWQKUIFZBJFZQDZXEVNEFZVODZCQHZIZWDUAUBAWEUDLZWGWLWJWOXKWFWKQQXKWEUDBBJJ
+      XKJMXKRXKBMNZXKQMOXKWIWNCQXKWHWMVOVOXKWFWKVNVNEEXKEMXLXKVNMNXKVOMOPSWEWQL
+      ZWGWSWJXBXMWFWRQQXMWEWQBBJJXMJMXMRXMBMNZXMQMOXMWIXACQXMWHWTVOVOXMWFWRVNVN
+      EEXMEMXNXMVNMNXMVOMOPSWEXDLZWGXFWJXIXOWFXEQQXOWEXDBBJJXOJMXORXOBMNZXOQMOX
+      OWIXHCQXOWHXGVOVOXOWFXEVNVNEEXOEMXPXOVNMNXOVOMOPSWEALZWGVTWJWCXQWFVSQQXQW
+      EABBJJXQJMXQRXQBMNZXQQMOXQWIWBCQXQWHWAVOVOXQWFVSVNVNEEXQEMXRXQVNMNXQVOMOP
+      SVQWPUJBUKFZQDZXSVNEFZVODZCQHZIZVQUJVODZVQYDYEVQYEUJQDZGUMDZUJGULUNZUOYFY
+      GYHUPUQURUSUJGUTVDVEVQRBUJCVAVBVQWKXSLZWPYDVFVQVMYIVMVPUGZBVCTYIWLXTWOYCY
+      IWKXSQQYIRZYIQMOYIWNYBCQYIWMYAVOVOYIWKXSVNVNEEYIEMYKYIVNMNYIVOMOPSTVGVQWQ
+      QDZIZXCIZXJKWRUKFZQDZYOVNEFZVODZCQHZIZYNKVODZXCYTUUAYNUUAKQDZYGKGULUNZUOU
+      UBYGUUCVHUQVIUSKGUTVDVEYMXCUFWRKCVAVBYNXEYOLZXJYTVFYNYLVMUUDYNYMYLYMXCUGZ
+      VQYLUFTYNVQVMYNYMVQUUEVQYLUGTYJTWQBVJVBUUDXFYPXIYSUUDXEYOQQUUDRZUUDQMOUUD
+      XHYRCQUUDXGYQVOVOUUDXEYOVNVNEEUUDEMUUFUUDVNMNUUDVOMOPSTVGVKT $.
+  $}
+
+  ${
+    $d C c m u v $.
+    $d M c m u v $.
+    $( Lemma for ~ df-tmreal :  the value of the tape operation ~ df-tmstk .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemstkval $p |- ( ( C e. NN0 /\ M e. NN0 ) -> ( C TMStk M ) = (
+        TMDec ` ( 0 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( ( C NCNth ( M -
+        v ) ) TMBlk u ) ) , ( _I |` NN0 ) ) ` M ) ) ) ) $=
+      ( vc vm cn0 co cc0 cvv cv cncnth ctmblk cfv cncpair ctmdec eqidd oveq123d
+      cmin fveq12d wcel wa ctmstk cmpo cid cres cseq wceq id mpoeq3dv seqeq123d
+      df-tmstk fvex ovmpo syl ) CGUADGUAUBZUPCDUCHIDBAJJCDAKZSHZLHZBKZMHZUDZUEG
+      UFZIUGZNZOHZPNZUHUPUIEFCDGGIFKZBAJJEKZVHUQSHZLHZUTMHZUDZVCIUGZNZOHZPNVGUC
+      IVHBAJJCVJLHZUTMHZUDZVCIUGZNZOHZPNVICUHZVPWBPPWCPQWCIIVOWAOOWCOQWCIQZWCVH
+      VHVNVTWCVMVSVCVCIIWDWCBAJJVLVRWCVKVQUTUTMMWCMQWCVICVJVJLLWCLQWCUIWCVJQRWC
+      UTQRUJWCVCQUKWCVHQTRTVHDUHZWBVFPPWEPQWEIIWAVEOOWEOQWEIQZWEVHDVTVDWEVSVBVC
+      VCIIWFWEBAJJVRVAWEVQUSUTUTMMWEMQWECCVJURLLWELQWECQWEVHDUQUQSSWESQWEUIZWEU
+      QQRRWEUTQRUJWEVCQUKWGTRTABFEULVFPUMUNUO $.
+  $}
+
+  ${
+    $d C u v w z $.
+    $d M u v w z $.
+    $d X w z $.
+    $d Y z $.
+    $( Lemma for ~ df-tmreal :  the operation of the sequence in ~ df-tmstk
+       puts the block of an entry in front.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemstkov $p |- ( ( X e. _V /\ Y e. _V ) -> ( X ( u e. _V , v e.
+        _V |-> ( ( C NCNth ( M - v ) ) TMBlk u ) ) Y ) = ( ( C NCNth ( M - Y )
+        ) TMBlk X ) ) $=
+      ( vw vz cv cvv cmin co cncnth ctmblk cmpo wceq eqidd id oveq123d eqeq12d
+      eqid ovex ovmpo vtocl2ga ) GIZHIZBAJJCDAIZKLZMLZBIZNLZOZLZCDUFKLZMLZUENLZ
+      PEUFULLZUOENLZPEFULLZCDFKLZMLZENLZPGHEFJJUEEPZUMUQUPURVCUEEUFUFULULVCULQV
+      CRZVCUFQSVCUOUOUEENNVCNQVCUOQVDSTUFFPZUQUSURVBVEEEUFFULULVEULQVEEQZVERZSV
+      EUOVAEENNVENQVECCUNUTMMVEMQVECQVEDDUFFKKVEKQVEDQVGSSVFSTBAUEUFJJUKUPULUIU
+      ENLUJUEPZUIUIUJUENNVHNQVHUIQVHRSUGUFPZUIUOUEUENNVINQVICCUHUNMMVIMQVICQVID
+      DUGUFKKVIKQVIDQVIRSSVIUEQSULUAUOUENUBUCUD $.
+  $}
+
+  ${
+    $( Lemma for ~ df-tmreal :  the sequence of ~ df-tmstk starts with ` 0 `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemstk0 $p |- ( seq 0 ( ( u e. _V , v e. _V |-> ( ( C NCNth ( M -
+        v ) ) TMBlk u ) ) , ( _I |` NN0 ) ) ` 0 ) = 0 $=
+      ( cc0 cvv cv cmin co cncnth ctmblk cmpo cid cn0 cres cseq wcel wceq ax-mp
+      cfv cz 0z seq1 0nn0 fvresi eqtri ) EBAFFCDAGHIJIBGKILZMNOZEPTZEUHTZEEUAQU
+      IUJRUBUGUHEUCSENQUJERUDNEUESUF $.
+  $}
+
+  ${
+    $d C u v $.
+    $d M u v $.
+    $( Lemma for ~ df-tmreal :  the recursion of the sequence of ~ df-tmstk
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemstksuc $p |- ( J e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> (
+        ( C NCNth ( M - v ) ) TMBlk u ) ) , ( _I |` NN0 ) ) ` ( J + 1 ) ) = ( (
+        C NCNth ( M - ( J + 1 ) ) ) TMBlk ( seq 0 ( ( u e. _V , v e. _V |-> ( (
+        C NCNth ( M - v ) ) TMBlk u ) ) , ( _I |` NN0 ) ) ` J ) ) ) $=
+      ( cn0 wcel co cvv cv cmin cncnth ctmblk cc0 cfv wceq syl eqidd oveq123d
+      id c1 caddc cmpo cid cres cseq cuz elnn0uz sylib seqp1 a1i tmreallemstkov
+      fvex syl2anc eqtrd wb peano2nn0 fvresi eqeq12d mpbid ) DFGZDUAUBHZBAIICEA
+      JKHLHBJMHUCZUDFUEZNUFZOZCEVBVDOZKHZLHZDVEOZMHZPZVFCEVBKHZLHZVJMHZPZVAVFVJ
+      VGVCHZVKVADNUGOGZVFVQPVAVAVRVATZDUHUIVCVDNDUJQVAVJIGZVGIGZVQVKPVTVADVEUMU
+      KWAVAVBVDUMUKABCEVJVGULUNUOVAVGVBPZVLVPUPVAVBFGZWBVAVAWCVSDUQQFVBURQWBVFV
+      FVKVOWBVFRWBVIVNVJVJMMWBMRWBCCVHVMLLWBLRWBCRWBEEVGVBKKWBKRWBERWBTSSWBVJRS
+      USQUT $.
+  $}
+
+  ${
+    $( Lemma for ~ df-tmreal :  the entries of the code ` 0 ` are below ` 3
+       ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallempr0 $p |- ( 0 e. NN0 /\ A. i e. NN0 ( 0 NCNth i ) e. ( 0 ..^ 3
+        ) ) $=
+      ( cc0 cn0 wcel cv cncnth co c3 cfzo wral 0nn0 cle wbr wceq a1i nn0ge0 syl
+      id tmdeclemsupp syl3anc cn clt w3a 3pos 3pm3.2i elfzo0 mpbir eqeltrd rgen
+      3nn pm3.2i ) BCDZBAEZFGZBHIGZDZACJKUPACUMCDZUNBUOUQULUQBUMLMZUNBNULUQKOUQ
+      RZUQUQURUSUMPQUMBSTBUODZUQUTULHUADZBHUBMZUCULVAVBKUJUDUEBHUFUGOUHUIUK $.
+  $}
+
+  ${
+    $d C i u v x y $.
+    $d J i x $.
+    $d M i u v x y $.
+    $( Lemma for ~ df-tmreal :  the codes in the sequence of ~ df-tmstk have
+       entries below ` 3 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemstkpr $p |- ( ( ( C e. NN0 /\ M e. NN0 ) /\ J e. NN0 ) -> ( J
+        <_ M -> ( ( seq 0 ( ( u e. _V , v e. _V |-> ( ( C NCNth ( M - v ) )
+        TMBlk u ) ) , ( _I |` NN0 ) ) ` J ) e. NN0 /\ A. i e. NN0 ( ( seq 0 ( (
+        u e. _V , v e. _V |-> ( ( C NCNth ( M - v ) ) TMBlk u ) ) , ( _I |` NN0
+        ) ) ` J ) NCNth i ) e. ( 0 ..^ 3 ) ) ) ) $=
+      ( cn0 wcel wa cle co cncnth cc0 wral wceq id eqidd eleq12d oveq123d syl
+      vx vy cv wbr cvv cmin ctmblk cmpo cid cres cseq c3 cfzo wi caddc breq123d
+      cfv fveq12d ralbidv anbi12d imbi12d tmreallempr0 a1i tmreallemstk0 mpbird
+      c1 a1d simpl simpr peano2nn0 nn0sub syl2anc mpbid tmdeclemcl nn0red lep1d
+      wb letrd mpd tmreallemblkpr tmreallemstksuc ex nn0indd ) CGHZFGHZIZUAUCZF
+      JUDZWGBAUEUECFAUCUFKLKBUCUGKUHUIGUJMUKZUQZGHZWJDUCZLKZMULUMKZHZDGNZIZUNMF
+      JUDZMWIUQZGHZWSWLLKZWNHZDGNZIZUNUBUCZFJUDZXEWIUQZGHZXGWLLKZWNHZDGNZIZUNZX
+      EVFUOKZFJUDZXNWIUQZGHZXPWLLKZWNHZDGNZIZUNEFJUDZEWIUQZGHZYCWLLKZWNHZDGNZIZ
+      UNUAUBEWGMOZWHWRWQXDYIWGMFFJJYIPZYIJQYIFQUPYIWKWTWPXCYIWJWSGGYIWGMWIWIYIW
+      IQYJURZYIGQRYIWOXBDGYIWMXAWNWNYIWJWSWLWLLLYILQYKYIWLQSYIWNQRUSUTVAWGXEOZW
+      HXFWQXLYLWGXEFFJJYLPZYLJQYLFQUPYLWKXHWPXKYLWJXGGGYLWGXEWIWIYLWIQYMURZYLGQ
+      RYLWOXJDGYLWMXIWNWNYLWJXGWLWLLLYLLQYNYLWLQSYLWNQRUSUTVAWGXNOZWHXOWQYAYOWG
+      XNFFJJYOPZYOJQYOFQUPYOWKXQWPXTYOWJXPGGYOWGXNWIWIYOWIQYPURZYOGQRYOWOXSDGYO
+      WMXRWNWNYOWJXPWLWLLLYOLQYQYOWLQSYOWNQRUSUTVAWGEOZWHYBWQYHYRWGEFFJJYRPZYRJ
+      QYRFQUPYRWKYDWPYGYRWJYCGGYRWGEWIWIYRWIQYSURZYRGQRYRWOYFDGYRWMYEWNWNYRWJYC
+      WLWLLLYRLQYTYRWLQSYRWNQRUSUTVAWFXDWRWFXDMGHZMWLLKZWNHZDGNZIZUUEWFDVBVCWFW
+      SMOZXDUUEVQUUFWFABCFVDVCUUFWTUUAXCUUDUUFWSMGGUUFPZUUFGQRUUFXBUUCDGUUFXAUU
+      BWNWNUUFWSMWLWLLLUUFLQUUGUUFWLQSUUFWNQRUSUTTVEVGWFXEGHZIZXMIZXOYAUUJXOIZY
+      ACFXNUFKZLKZXGUGKZGHZUUNWLLKZWNHZDGNZIZUUKUUMGHZXLUUSUUKWDUULGHZUUTUUKWFW
+      DUUKUUIWFUUKUUJUUIUUJXOVHZUUIXMVHTZWFUUHVHTZWDWEVHTUUKXOUVAUUJXOVIZUUKXNG
+      HZWEXOUVAVQUUKUUHUVFUUKUUIUUHUVCWFUUHVITZXEVJTZUUKWFWEUVDWDWEVITZXNFVKVLV
+      MUULCVNVLUUKXFXLUUKXEXNFUUKXEUVGVOZUUKXNUVHVOUUKFUVIVOUUKXEUVJVPUVEVRUUKU
+      UJXMUVBUUIXMVITVSUUMXGDVTVLUUKXPUUNOZYAUUSVQUUKUUHUVKUVGABCXEFWATUVKXQUUO
+      XTUURUVKXPUUNGGUVKPZUVKGQRUVKXSUUQDGUVKXRUUPWNWNUVKXPUUNWLWLLLUVKLQUVLUVK
+      WLQSUVKWNQRUSUTTVEWBWC $.
+  $}
+
+  ${
+    $d C i j u v $.
+    $d M i j u v $.
+    $( Lemma for ~ df-tmreal :  the tape of a stack uses only the symbols `
+       0 ` , ` 1 ` and ` 2 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemstk3 $p |- ( ( C e. NN0 /\ M e. NN0 ) -> ( C TMStk M ) e. ( (
+        0 ..^ 3 ) ^m ZZ ) ) $=
+      ( vu vv vj vi cn0 wcel wa co cc0 cvv cv cncnth c3 cz wceq simpl a1i syl
+      ctmstk cmin ctmblk cmpo cid cres cseq cncpair ctmdec cfzo tmreallemstkval
+      cfv cmap simpr syl2anc wf wfn wral cle wbr nn0red leidd wi tmreallemstkpr
+      0nn0 id mpd simpld ncpaircl tmdeccl elmapi ffn cneg cif tmdecpair syl3anc
+      c1 simprd jca elnn0z sylibr eqidd oveq123d rspcv tmdeclemneg tmdeclemsupp
+      eleq12d wn nn0ge0 cn clt w3a 3nn 3pos 3pm3.2i elfzo0 mpbir eqeltrd ifclda
+      ralrimiva ffnfv ovex zex elmapd mpbird ) AGHZBGHZIZABUAJZKBCDLLABDMUBJNJC
+      MUCJUDUEGUFKUGULZUHJZUIULZKOUJJZPUMJZXHXFXGXIXLQXFXGRXFXGUNZDCABUKUOXHXLX
+      NHPXMXLUPZXHXLPUQZEMZXLULZXMHZEPURZIXPXHXQYAXHPGXLUPZXQXHXLGPUMJHZYBXHXKG
+      HZYCXHKGHZXJGHZYDYEXHVESXHYFXJFMZNJZXMHZFGURZXHBBUSUTZYFYJIZXHBXHBXOVAVBX
+      HXHXGYKYLVCXHVFXODCAFBBVDUOVGZVHZKXJVIUOXKVJTXLGPVKTPGXLVLTXHXTEPXHXRPHZI
+      ZXSKXRUSUTZXJXRNJZKXRVMVQUBJZNJZVNZXMYPYEYFYOXSUUAQYEYPVESYPXHYFXHYORZYNT
+      XHYOUNZXJXRKVOVPYPYQYRYTXMYPYQIZYJYRXMHZUUDXHYJUUDYPXHYPYQRZUUBTXHYFYJYMV
+      RTUUDXRGHZYJUUEVCUUDYOYQIUUGUUDYOYQUUDYPYOUUFUUCTYPYQUNVSXRVTWAYIUUEFXRGY
+      GXRQZYHYRXMXMUUHXJXJYGXRNNUUHNWBUUHXJWBUUHVFWCUUHXMWBWGWDTVGYPYQWHZIZYTKX
+      MUUJYEYSGHZKYSUSUTZYTKQYEUUJVESUUJYOUUIUUKUUJYPYOYPUUIRUUCTYPUUIUNXRWEUOZ
+      UUJUUKUULUUMYSWITYSKWFVPKXMHZUUJUUNYEOWJHZKOWKUTZWLYEUUOUUPVEWMWNWOKOWPWQ
+      SWRWSWRWTVSEPXMXLXAWAXHXMPXLLLXMLHXHKOUJXBSPLHXHXCSXDXEWR $.
+  $}
+
+  ${
+    $( Lemma for ~ df-tmreal :  the tape of a stack is a tape with symbols
+       below ` K ` for every ` K >_ 3 ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemstkk $p |- ( ( C e. NN0 /\ M e. NN0 /\ K e. ( ZZ>= ` 3 ) ) ->
+        ( C TMStk M ) e. ( ( 0 ..^ K ) ^m ZZ ) ) $=
+      ( cn0 wcel c3 cuz cfv w3a cc0 cfzo co cz cmap ctmstk cvv wss ovex syl2anc
+      a1i simp3 fzoss2 syl mapss simp1 simp2 tmreallemstk3 sseldd ) ADEZCDEZBFG
+      HEZIZJFKLZMNLZJBKLZMNLZACOLZULUOPEZUMUOQZUNUPQURULJBKRTULUKUSUIUJUKUAFJBU
+      BUCUMUOMPUDSULUIUJUQUNEUIUJUKUEUIUJUKUFACUGSUH $.
+  $}
+
+  ${
+    $( Lemma for ~ df-tmreal :  the tape of a stack is a tape.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemstknn0 $p |- ( ( C e. NN0 /\ M e. NN0 ) -> ( C TMStk M ) e. (
+        NN0 ^m ZZ ) ) $=
+      ( cn0 wcel wa cc0 c3 cfzo co cz cmap ctmstk cvv wss nn0ex fzo0ssnn0 mapss
+      a1i syl2anc simpl simpr tmreallemstk3 sseldd ) ACDZBCDZEZFGHIZJKIZCJKIZAB
+      LIZUFCMDZUGCNZUHUINUKUFORULUFGPRUGCJMQSUFUDUEUJUHDUDUETUDUEUAABUBSUC $.
+  $}
+
+  ${
+    $d C i k q $.
+    $d D i k q $.
+    $d G i k q $.
+    $d c m u v $.
+    $( See ~ df-tmreal :  ` D TMReal G ` means that the machine ` D `
+       carries out the function ` G ` on stacks.  The value of ` G ` at a stack
+       in its domain is a stack, that is, a nonnegative integer.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmrealfv $p |- ( ( D TMReal G /\ C e. NN0 /\ C e. dom G ) -> ( G ` C )
+        e. NN0 ) $=
+      ( vi vk vq vc vm vu cn0 wcel cfv cv co cc0 wceq wa syl syl2anc cz ctmreal
+      vv wbr cdm w3a cncnth cuz wral ctmstk cop ctmstep crtcl wo wn simp1 simp2
+      wrex simpl simpr eluznn0 eluzle tmdeclemsupp syl3anc ralrimiva 3jca simp3
+      cle tmrealdef wfun cmap cxp ctm tmrealtm 0nn0 a1i tmreallemstknn0 opelxpi
+      wf tmreachcl opelxp2 elmapi ffun 0z fdm eleqtrrd funfvop cmin ctmblk cmpo
+      cvv cid cres cseq cncpair ctmdec df-tmstk elmpocl simpld rexlimdvva mpd
+      ex ) BCUAUCZAJKZACUDKZUEZACLZDMZUFNOPDEMZUGLUHZOAAUINZUJZFMZXFXHUINZUJZPX
+      KXNBUKLZULLUCUMZXNXOUDKUNZUEZEJUQFJUQZXFJKZXEXBXCXCAXGUFNOPZDAUGLZUHZUEXD
+      XSXBXCXDUOZXEXCXCYCXBXCXDUPZYEXEYADYBXEXGYBKZQZXCXGJKZAXGVGUCZYAYGXEXCXEY
+      FURYERZYGXCYFYHYJXEYFUSZXGAUTSYGYFYIYKAXGVARXGAVBVCVDVEXBXCXDVFABDECAFVHV
+      CXEXRXTFEJJXEXLJKXHJKZQZQZXRXTYNXRQZXTYLYOOOXMLUJZXMKZXTYLQYOXMVIZOXMUDZK
+      YQYOTJXMVRZYRYOXMJTVJNZKZYTYOXNJUUAVKZKZUUBYOBVLKZXKUUCKZXPUUDYOXBUUEYOXE
+      XBYOYNXEYNXRURXEYMURRZYDRBCVMRYOOJKZXJUUAKZUUFUUHYOVNVOYOXCXCUUIYOXEXCUUG
+      YERZUUJAAVPSOXJJUUAVQSYOXRXPYNXRUSXIXPXQUPRBXKXNVSVCXLXMJUUAVTRXMJTWARZTJ
+      XMWBRYOOTYSOTKYOWCVOYOYTYSTPUUKTJXMWDRWEOXMWFSGHJJOHMZIUBWJWJGMUULUBMWGNU
+      FNIMWHNWIWKJWLOWMLWNNWOLXFXHUIYPUBIHGWPWQRWRXAWSWT $.
+  $}
+
+  ${
+    $( Lemma for ~ tmrealco :  a function carried out by a machine has a
+       unique value at a stack in its domain, so the domain and the value of a
+       composition behave as for functions.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemfco $p |- ( ( D TMReal F /\ C e. NN0 /\ C e. dom F ) -> ( ( C
+        e. dom ( G o. F ) <-> ( F ` C ) e. dom G ) /\ ( ( G o. F ) ` C ) = ( G
+        ` ( F ` C ) ) ) ) $=
+      ( cn0 wcel cdm ccom cfv wb wceq cres a1i bitrd c0 syl syl2anc cvv fvressn
+      cc ctmreal wbr w3a csn eldmeldmressn resco dmeqd eleq2d wfun wne wa simp1
+      wn simp2 simp3 tmrealfv syl3anc nn0cn 0ncn nelne2 fvfundmfvn0 eldmressnsn
+      simprd dmfco elex eleq1d fveq1d eqtr3d fvco fveq2d eqtrd jca ) BCUAUBZAEF
+      ZACGFZUCZADCHZGFZACIZDGZFZJAVQIZVSDIZKVPVRACAUDZLZIZVTFZWAVPVRADWEHZGZFZW
+      GVPVRAVQWDLZGZFZWJVRWMJVPVQAUEMVPWLWIAVPWKWHWKWHKVPDCWDUFMZUGUHNVPWEUIZAW
+      EGFZWJWGJVPVOWOVPVSOUJZVOWOUKVPVSTFZOTFUMZWQVPVSEFZWRVPVMVNVOWTVMVNVOULVM
+      VNVOUNZVMVNVOUOZABCUPUQVSURPWSVPUSMVSOTUTQACVAPVCZVPVOWPXBACVBPZADWEVDQNV
+      PWFVSVTVPARFZWFVSKVPVNXEXAAEVEPZCRASPZVFNVPWBAWHIZWCVPAWKIZWBXHVPXEXIWBKX
+      FVQRASPVPAWKWHWNVGVHVPXHWFDIZWCVPWOWPXHXJKXCXDADWEVIQVPWFVSDXGVJVKVKVL $.
+  $}
+
+  ${
+    $d D a b c i j k l m q y $.
+    $d D o a b c i m p y z $.
+    $d D r a b c j l m s t $.
+    $d D u a b c j l m t w y $.
+    $d E a b c i j k l m q y $.
+    $d E o a b c i m p y z $.
+    $d E r a b c j l m s t $.
+    $d E u a b c j l m t w y $.
+    $d F a b c i j k l m q y $.
+    $d F o a b c i m p y z $.
+    $d F r a b c j l m s $.
+    $d G a b c i j k l m q y $.
+    $d G o a b c i m p y z $.
+    $d G r a b c j l m s $.
+    $d M a b c i j k l m q y $.
+    $d M o a b c i m p y z $.
+    $d M r a b c j l m s t $.
+    $d M u a b c j l m t y $.
+    $d N a b c j k l m q y $.
+    $d N o a b c m p r s t z $.
+    $d N u a b c j l m t w y $.
+    $d o u D a b c m p t w y z $.
+    $( Lemma for ~ tmrealco :  the machine given by ~ tmseqex for ` D ` and
+       ` E ` carries out the composition.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemco $p |- ( ( ( D TMReal F /\ E TMReal G ) /\ N e. NN /\ ( M e.
+        TM /\ A. t e. ( ( 0 ..^ ( N + 3 ) ) ^m ZZ ) ( A. r A. s ( ( ( ( <. 0 ,
+        t >. = r \/ <. 0 , t >. ( t* ` ( TMStep ` D ) ) r ) /\ -. r e. dom (
+        TMStep ` D ) ) /\ ( ( <. 0 , ( 2nd ` r ) >. = s \/ <. 0 , ( 2nd ` r )
+        >. ( t* ` ( TMStep ` E ) ) s ) /\ -. s e. dom ( TMStep ` E ) ) ) -> ( (
+        <. 0 , t >. = <. ( ( 1st ` s ) + N ) , ( 2nd ` s ) >. \/ <. 0 , t >. (
+        t* ` ( TMStep ` M ) ) <. ( ( 1st ` s ) + N ) , ( 2nd ` s ) >. ) /\ -.
+        <. ( ( 1st ` s ) + N ) , ( 2nd ` s ) >. e. dom ( TMStep ` M ) ) ) /\ A.
+        u ( ( ( <. 0 , t >. = u \/ <. 0 , t >. ( t* ` ( TMStep ` M ) ) u ) /\
+        -. u e. dom ( TMStep ` M ) ) -> E. y E. w ( ( ( ( <. 0 , t >. = y \/ <.
+        0 , t >. ( t* ` ( TMStep ` D ) ) y ) /\ -. y e. dom ( TMStep ` D ) ) /\
+        ( ( <. 0 , ( 2nd ` y ) >. = w \/ <. 0 , ( 2nd ` y ) >. ( t* ` ( TMStep
+        ` E ) ) w ) /\ -. w e. dom ( TMStep ` E ) ) ) /\ u = <. ( ( 1st ` w ) +
+        N ) , ( 2nd ` w ) >. ) ) ) ) ) -> M TMReal ( G o. F ) ) $=
+      ( wbr wa wcel cc0 wceq cn0 syl eqidd vc vi vm vk vq vb va vl vj vz vo ctm
+      vp ctmreal cn cv cop ctmstep cfv crtcl wo cdm wn c2nd caddc co wi wal wex
+      c1st c3 cfzo cmap wral w3a ccom cncnth cuz ctmstk simp3 simpl simp1 simpr
+      cz wrex 3jca wss dmcoss sseldd tmrealdef syl3anc biidd id opeq12d eqeq12d
+      a1i breq123d orbi12d eleq12d notbid 3anbi123d fveq12d raleqbidv cbvrex2vw
+      oveq123d sylib tmrealfv wb tmreallemfco simpld mpbid simp2 nnnn0 nn0addcl
+      syl2anc simprd eqcomd ralbidv jca cvv ovex op2ndg cle nnz zaddcld anbi12d
+      3z cr 3re imbi12d albidv exbidv mpd opex ex rexlimdvva pm2.21dd ralrimiva
+      tmrealndef tmrealv eluz2 sylibr tmreallemstkk rspcv spc2gv op1stg rspc2ev
+      nn0addge2 cbvex2vw mtbid tmreachhalt fveq2d eqtrd exmid mpjaodan exlimdvv
+      spvv pm2.18d alrimiv cbvalvw elex coexg tmrealbr mpbird ) EGUNMZFHUNMZNZJ
+      UOOZIULOZPDUPZUQZLUPZQZUVKUVLEURUSZUTUSZMZVAZUVLUVNVBZOZVCZNZPUVLVDUSZUQZ
+      KUPZQZUWCUWDFURUSZUTUSZMZVAZUWDUWFVBZOZVCZNZNZUVKUWDVJUSZJVEVFZUWDVDUSZUQ
+      ZQZUVKUWRIURUSZUTUSZMZVAZUWRUWTVBZOZVCZNZVGZKVHZLVHZUVKCUPZQZUVKUXKUXAMZV
+      AZUXKUXDOZVCZNZUVKAUPZQZUVKUXRUVOMZVAZUXRUVROZVCZNZPUXRVDUSZUQZBUPZQZUYFU
+      YGUWGMZVAZUYGUWJOZVCZNZNZUXKUYGVJUSZJVEVFZUYGVDUSZUQZQZNZBVIZAVIZVGZCVHZN
+      ZDPJVKVEVFZVLVFWDVMVFZVNZNZVOZIHGVPZUNMZUVIUAUPZUBUPZVQVFPQUBUCUPZVRUSVNZ
+      VUMVUKVBZOZVUMVUKUSZVUNVQVFZPQZUBUDUPZVRUSZVNZPVUMVUOVSVFZUQZUEUPZVUSVVBV
+      SVFZUQZQZVVFVVIUXAMZVAZVVIUXDOZVCZVOZUDRWEUERWEZVGZVURVCZVVFUXRQZVVFUXRUX
+      AMZVAZUXRUXDOZVGZAVHZVGZNZVGZUCRVNZUARVNZNZVUJUVIVWIVUJVUIUVIUVGUVHVUIVTZ
+      UVIVUHWASZVUJVWHUARVUJVUMROZNZVWGUCRVWNVUOROZNZVUPVWFVWPVUPNZVVQVWEVWQVUR
+      VVPVWQVURNZVUMGUSZVUNVQVFPQZUBUFUPZVRUSZVNZVVFUGUPZVWSVXAVSVFZUQZQZVVFVXF
+      UVOMZVAZVXFUVROZVCZVOZUFRWEUGRWEZVVPVWRVWTUBVVCVNZVVFVVGVWSVVBVSVFZUQZQZV
+      VFVXPUVOMZVAZVXPUVROZVCZVOZUDRWEUERWEZVXMVWRUVEVWMVWOVUPVOZVUMGVBZOZVYCVW
+      RUVGUVEVWRVUJUVGVWRVWNVUJVWRVWPVWNVWRVWQVWPVWQVURWAZVWPVUPWAZSZVWNVWOWAZS
+      ZVUJVWMWAZSUVGUVHVUIWBZSUVEUVFWAZSZVWRVWMVWOVUPVWRVWNVWMVYKVUJVWMWCZSZVWR
+      VWPVWOVYIVWNVWOWCZSVWRVWQVUPVYGVWPVUPWCZSWFVWRVUQVYEVUMVUQVYEWGVWRHGWHWPV
+      WQVURWCZWIZVUMEUBUDGVUOUEWJZWKVYBVXLVXNVVFVXDVXOUQZQZVVFWUCUVOMZVAZWUCUVR
+      OZVCZVOUEUDUGUFRRVVGVXDQZVXNVXNVXSWUFVYAWUHWUIVXNWLWUIVXQWUDVXRWUEWUIVVFV
+      VFVXPWUCWUIVVFTZWUIVVGVXDVXOVXOWUIWMWUIVXOTWNZWOWUIVVFVVFVXPWUCUVOUVOWUJW
+      UIUVOTWUKWQWRWUIVXTWUGWUIVXPWUCUVRUVRWUKWUIUVRTWSWTXAVVBVXAQZVXNVXCWUFVXI
+      WUHVXKWULVWTVWTUBVVCVXBWULVVBVXAVRVRWULVRTWULWMZXBWULVWTWLXCWULWUDVXGWUEV
+      XHWULVVFVVFWUCVXFWULVVFTZWULVXDVXDVXOVXEWULVXDTWULVWSVWSVVBVXAVSVSWULVSTW
+      ULVWSTWUMXEWNZWOWULVVFVVFWUCVXFUVOUVOWUNWULUVOTWUOWQWRWULWUGVXJWULWUCVXFU
+      VRUVRWUOWULUVRTWSWTXAXDZXFVWRVXLVVPUGUFRRVWRVXDROZVXAROZNZNZVXLVVPWUTVXLN
+      ZVWSHUSZVUNVQVFZPQZUBUHUPZVRUSZVNZPVXEUQZUIUPZWVBWVEVSVFZUQZQZWVHWVKUWGMZ
+      VAZWVKUWJOZVCZVOZUHRWEUIRWEZVVPWVAWVDUBVVCVNZWVHVVGWVBVVBVSVFZUQZQZWVHWWA
+      UWGMZVAZWWAUWJOZVCZVOZUDRWEUERWEZWVRWVAUVFVWSROZWURVXCVOZVWSHVBOZWWHWVAUV
+      GUVFWVAVUJUVGWVAVWNVUJWVAVWPVWNWVAVWQVWPWVAVWRVWQWVAWUTVWRWUTVXLWAZVWRWUS
+      WAZSZVYGSVYHSVYJSVYLSVYMSUVEUVFWCZSWVAWWIWURVXCWVAVWRWWIWWNVWRUVEVWMVYFWW
+      IVYOVYQWUAVUMEGXGZWKSWVAWUSWURWVAWUTWUSWWLVWRWUSWCZSWUQWURWCZSWVAVXLVXCWU
+      TVXLWCZVXCVXIVXKWBZSWFWVAVWRWWKWWNVWRVURWWKVYTVWRVURWWKXHZVUSWVBQZVWRUVEV
+      WMVYFWXAWXBNZVYOVYQWUAVUMEGHXIZWKZXJXKSVWSFUBUDHVXAUEWJWKWWGWVQWVSWVHWVIW
+      VTUQZQZWVHWXFUWGMZVAZWXFUWJOZVCZVOUEUDUIUHRRVVGWVIQZWVSWVSWWDWXIWWFWXKWXL
+      WVSWLWXLWWBWXGWWCWXHWXLWVHWVHWWAWXFWXLWVHTZWXLVVGWVIWVTWVTWXLWMWXLWVTTWNZ
+      WOWXLWVHWVHWWAWXFUWGUWGWXMWXLUWGTWXNWQWRWXLWWEWXJWXLWWAWXFUWJUWJWXNWXLUWJ
+      TWSWTXAVVBWVEQZWVSWVGWXIWVNWXKWVPWXOWVDWVDUBVVCWVFWXOVVBWVEVRVRWXOVRTWXOW
+      MZXBZWXOWVDWLXCWXOWXGWVLWXHWVMWXOWVHWVHWXFWVKWXOWVHTZWXOWVIWVIWVTWVJWXOWV
+      ITWXOWVBWVBVVBWVEVSVSWXOVSTZWXOWVBTWXPXEWNZWOWXOWVHWVHWXFWVKUWGUWGWXRWXOU
+      WGTWXTWQWRWXOWXJWVOWXOWXFWVKUWJUWJWXTWXOUWJTWSWTXAXDXFWVAWVQVVPUIUHRRWVAW
+      VIROZWVEROZNZNZWVQVVPWYDWVQNZWVIJVEVFZROZWYBVVAUBWVFVNZVVFWYFVUSWVEVSVFZU
+      QZQZVVFWYJUXAMZVAZWYJUXDOZVCZVOZVVPWYEWYAJROZWYGWYEWYCWYAWYEWYDWYCWYDWVQW
+      AZWVAWYCWCSZWYAWYBWASZWYEVUJWYQWYEVWNVUJWYEVWPVWNWYEVWQVWPWYEVWRVWQWYEWUT
+      VWRWYEWVAWUTWYEWYDWVAWYRWVAWYCWASZWWLSZWWMSZVYGSVYHSZVYJSZVYLSZVUJUVHWYQU
+      VGUVHVUIXLZJXMSZSWVIJXNXOWYEWYCWYBWYSWYAWYBWCSWYEWYHWYMWYOWYEWVGWYHWYEWVQ
+      WVGWYDWVQWCZWVGWVNWVPWBSWYEWVBVUSQZWVGWYHXHWYEVWRXUJXUCVWRVUSWVBVWRWXAWXB
+      WXEXPXQSZXUJWVDVVAUBWVFXUJWVCVUTPPXUJWVBVUSVUNVUNVQVQXUJVQTXUJWMZXUJVUNTX
+      EXUJPTWOXRSXKWYEWYMWYOWYEVVFWYFWVJUQZQZVVFXUMUXAMZVAZXUMUXDOZVCZNZWYMWYON
+      ZWYEVVFWVKVJUSZJVEVFZWVKVDUSZUQZQZVVFXVDUXAMZVAZXVDUXDOZVCZNZXUSWYEVXIVXK
+      NZPVXFVDUSZUQZWVKQZXVMWVKUWGMZVAZWVPNZNZXVJWYEXVKXVQWYEVXIVXKWYEVXLVXIWYE
+      WVAVXLXUAWWSSZVXCVXIVXKXLZSWYEVXLVXKXVSVXCVXIVXKVTZSXSWYEXVPWVPWYEWVNXVPW
+      YEWVQWVNXUIWVGWVNWVPXLSWYEVXEXVLQZWVNXVPXHWYEXVLVXEWYEWUQVXEXTOZXVLVXEQZW
+      YEWUSWUQWYEWUTWUSXUBWWQSWUQWURWAZSXWCWYEVWSVXAVSYAZWPVXDVXERXTYBZXOXQXWBW
+      VLXVNWVMXVOXWBWVHXVMWVKWVKXWBPPVXEXVLXWBPTXWBWMWNZXWBWVKTZWOXWBWVHXVMWVKW
+      VKUWGUWGXWHXWBUWGTXWIWQWRSXKWYEWVQWVPXUIWVGWVNWVPVTSXSXSWYEVVFUVLQZVVFUVL
+      UVOMZVAZUVTNZUWMNZVVFUWRQZVVFUWRUXAMZVAZUXFNZVGZKVHZLVHZXVRXVJVGZWYEXXAVV
+      FUXKQZVVFUXKUXAMZVAZUXPNZVVSVVFUXRUVOMZVAZUYCNZUYMNZUYSNZBVIZAVIZVGZCVHZW
+      YEVUHXXAXXONZWYEVUIVUHWYEVUJVUIXUFVWKSUVIVUHWCZSWYEVVEVUGOZVUHXXPVGZWYEVW
+      MVWOVUFVKVRUSOZXXRWYEVWNVWMXUEVYPSWYEVWPVWOXUDVYRSWYEVUJXXTXUFVUJVKWDOZVU
+      FWDOZVKVUFYCMZVOXXTVUJXYAXYBXYCXYAVUJYGWPZVUJJVKVUJUVHJWDOXUGJYDSXYDYEVUJ
+      VKYHOZWYQXYCXYEVUJYIWPXUHVKJUUHXOWFVKVUFUUAUUBZSVUMVUFVUOUUCZWKVUEXXPDVVE
+      VUGUVJVVEQZUXJXXAVUDXXOXYHUXIXWTLXYHUXHXWSKXYHUWNXWNUXGXWRXYHUWAXWMUWMUWM
+      XYHUVQXWLUVTUVTXYHUVMXWJUVPXWKXYHUVKVVFUVLUVLXYHPPUVJVVEXYHPTXYHWMWNZXYHU
+      VLTZWOXYHUVKVVFUVLUVLUVOUVOXYIXYHUVOTZXYJWQWRXYHUVTWLYFXYHUWMWLYFXYHUXCXW
+      QUXFUXFXYHUWSXWOUXBXWPXYHUVKVVFUWRUWRXYIXYHUWRTZWOXYHUVKVVFUWRUWRUXAUXAXY
+      IXYHUXATZXYLWQWRXYHUXFWLYFYJYKYKXYHVUCXXNCXYHUXQXXFVUBXXMXYHUXNXXEUXPUXPX
+      YHUXLXXCUXMXXDXYHUVKVVFUXKUXKXYIXYHUXKTZWOXYHUVKVVFUXKUXKUXAUXAXYIXYMXYNW
+      QWRXYHUXPWLYFXYHVUAXXLAXYHUYTXXKBXYHUYNXXJUYSUYSXYHUYDXXIUYMUYMXYHUYAXXHU
+      YCUYCXYHUXSVVSUXTXXGXYHUVKVVFUXRUXRXYIXYHUXRTZWOXYHUVKVVFUXRUXRUVOUVOXYIX
+      YKXYOWQWRXYHUYCWLYFXYHUYMWLYFXYHUYSWLYFYLYLYJYKYFUUDZSYMXJWYEVXFXTOZWVKXT
+      OZXXAXXBVGXYQWYEVXDVXEYNWPXYRWYEWVIWVJYNWPXWSXXBLKVXFWVKXTXTUVLVXFQZUWDWV
+      KQZNZXWNXVRXWRXVJYUAXWMXVKUWMXVQYUAXWLVXIUVTVXKYUAXWJVXGXWKVXHYUAVVFVVFUV
+      LVXFYUAVVFTZXYSXYTWAZWOYUAVVFVVFUVLVXFUVOUVOYUBYUAUVOTYUCWQWRYUAUVSVXJYUA
+      UVLVXFUVRUVRYUCYUAUVRTWSWTYFYUAUWIXVPUWLWVPYUAUWEXVNUWHXVOYUAUWCXVMUWDWVK
+      YUAPPUWBXVLYUAPTYUAUVLVXFVDVDYUAVDTZYUCXBWNZXYSXYTWCZWOYUAUWCXVMUWDWVKUWG
+      UWGYUEYUAUWGTYUFWQWRYUAUWKWVOYUAUWDWVKUWJUWJYUFYUAUWJTWSWTYFYFYUAXWQXVGUX
+      FXVIYUAXWOXVEXWPXVFYUAVVFVVFUWRXVDYUBYUAUWPXVBUWQXVCYUAUWOXVAJJVEVEYUAVET
+      YUAUWDWVKVJVJYUAVJTYUFXBYUAJTXEYUAUWDWVKVDVDYUDYUFXBWNZWOYUAVVFVVFUWRXVDU
+      XAUXAYUBYUAUXATYUGWQWRYUAUXEXVHYUAUWRXVDUXDUXDYUGYUAUXDTWSWTYFYJUUEXOYMYM
+      WYEXVAWVIQZXVCWVJQZNZXVJXUSXHWYEYUHYUIWYEWYAWVJXTOZYUHWYTYUKWYEWVBWVEVSYA
+      WPZWVIWVJRXTUUFXOWYEWYAYUKYUIWYTYULWVIWVJRXTYBXOXSYUJXVGXUPXVIXURYUJXVEXU
+      NXVFXUOYUJVVFVVFXVDXUMYUJVVFTZYUJXVBWYFXVCWVJYUJXVAWVIJJVEVEYUJVETYUHYUIW
+      AYUJJTXEYUHYUIWCWNZWOYUJVVFVVFXVDXUMUXAUXAYUMYUJUXATYUNWQWRYUJXVHXUQYUJXV
+      DXUMUXDUXDYUNYUJUXDTWSWTYFSXKWYEXUJXUSXUTXHXUKXUJXUPWYMXURWYOXUJXUNWYKXUO
+      WYLXUJVVFVVFXUMWYJXUJVVFTZXUJWYFWYFWVJWYIXUJWYFTXUJWVBVUSWVEWVEVSVSXUJVST
+      XULXUJWVETXEWNZWOXUJVVFVVFXUMWYJUXAUXAYUOXUJUXATYUPWQWRXUJXUQWYNXUJXUMWYJ
+      UXDUXDYUPXUJUXDTWSWTYFSXKZXJWYEWYMWYOYUQXPWFVVOWYPVVDVVFWYFVVHUQZQZVVFYUR
+      UXAMZVAZYURUXDOZVCZVOUEUDWYFWVERRVVGWYFQZVVDVVDVVLYVAVVNYVCYVDVVDWLYVDVVJ
+      YUSVVKYUTYVDVVFVVFVVIYURYVDVVFTZYVDVVGWYFVVHVVHYVDWMYVDVVHTWNZWOYVDVVFVVF
+      VVIYURUXAUXAYVEYVDUXATYVFWQWRYVDVVMYVBYVDVVIYURUXDUXDYVFYVDUXDTWSWTXAWXOV
+      VDWYHYVAWYMYVCWYOWXOVVAVVAUBVVCWVFWXQWXOVVAWLXCWXOYUSWYKYUTWYLWXOVVFVVFYU
+      RWYJWXOVVFTZWXOWYFWYFVVHWYIWXOWYFTWXOVUSVUSVVBWVEVSVSWXSWXOVUSTWXPXEWNZWO
+      WXOVVFVVFYURWYJUXAUXAYVGWXOUXATYVHWQWRWXOYVBWYNWXOYURWYJUXDUXDYVHWXOUXDTW
+      SWTXAUUGWKYOYPYMYOYPYMYOVWQVVRVWDVWQVVRNZVVFUJUPZQZVVFYVJUXAMZVAZYVJUXDOZ
+      VGZUJVHZVWDYVIYVOUJYVIYVMYVNYVIYVMNZYVNYVQYVNVCZYVNYVQYVRNZVVFUKUPZQZVVFY
+      VTUVOMZVAZYVTUVROZVCZNZPYVTVDUSZUQZUMUPZQZYWHYWIUWGMZVAZYWIUWJOZVCZNZNZYV
+      JYWIVJUSZJVEVFZYWIVDUSZUQZQZNZUMVIUKVIZYVNYVSXXJYVJUYRQZNZBVIZAVIZYXCYVSY
+      VMYVRNZYXGYVSYVMYVRYVSYVQYVMYVQYVRWAZYVIYVMWCSYVQYVRWCXSYVSXXOYXHYXGVGZYV
+      SXXAXXOYVSVUHXXPYVSVUIVUHYVSVUJVUIYVSVWNVUJYVSVWPVWNYVSVWQVWPYVSYVIVWQYVS
+      YVQYVIYXIYVIYVMWAZSVWQVVRWAZSVYHSZVYJSZVYLSZVWKSXXQSYVSXXRXXSYVSVWMVWOXXT
+      XXRYVSVWNVWMYXNVYPSYVSVWPVWOYXMVYRSYVSVUJXXTYXOXYFSXYGWKXYPSYMXPXXNYXJCUJ
+      UXKYVJQZXXFYXHXXMYXGYXPXXEYVMUXPYVRYXPXXCYVKXXDYVLYXPVVFVVFUXKYVJYXPVVFTZ
+      YXPWMZWOYXPVVFVVFUXKYVJUXAUXAYXQYXPUXATYXRWQWRYXPUXOYVNYXPUXKYVJUXDUXDYXR
+      YXPUXDTWSWTYFYXPXXLYXFAYXPXXKYXEBYXPXXJXXJUYSYXDYXPXXJWLYXPUXKYVJUYRUYRYX
+      RYXPUYRTWOYFYLYLYJUUQSYMYXEYXBABUKUMUXRYVTQZUYGYWIQZNZXXJYWPYXDYXAYYAXXIY
+      WFUYMYWOYYAXXHYWCUYCYWEYYAVVSYWAXXGYWBYYAVVFVVFUXRYVTYYAVVFTZYXSYXTWAZWOY
+      YAVVFVVFUXRYVTUVOUVOYYBYYAUVOTYYCWQWRYYAUYBYWDYYAUXRYVTUVRUVRYYCYYAUVRTWS
+      WTYFYYAUYJYWLUYLYWNYYAUYHYWJUYIYWKYYAUYFYWHUYGYWIYYAPPUYEYWGYYAPTYYAUXRYV
+      TVDVDYYAVDTZYYCXBWNZYXSYXTWCZWOYYAUYFYWHUYGYWIUWGUWGYYEYYAUWGTYYFWQWRYYAU
+      YKYWMYYAUYGYWIUWJUWJYYFYYAUWJTWSWTYFYFYYAYVJYVJUYRYWTYYAYVJTYYAUYPYWRUYQY
+      WSYYAUYOYWQJJVEVEYYAVETYYAUYGYWIVJVJYYAVJTYYFXBYYAJTXEYYAUYGYWIVDVDYYDYYF
+      XBWNWOYFUUIXFYVSYXBYVNUKUMYVSYXBYVNYVSYXBNZVYFYVNVYFVCZYYGVYFNZVXMYVNYYIV
+      YCVXMYYIUVEVYDVYFVYCYYIUVGUVEYYIVUJUVGYYIVWNVUJYYIVWPVWNYYIVWQVWPYYIYVIVW
+      QYYIYVQYVIYYIYVSYVQYYIYYGYVSYYGVYFWAZYVSYXBWAZSYXISYXKSZYXLSZVYHSZVYJSZVY
+      LSVYMSVYNSZYYIVWMVWOVUPYYIVWNVWMYYOVYPSZYYIVWPVWOYYNVYRSYYIVWQVUPYYMVYSSW
+      FYYGVYFWCZWUBWKWUPXFYYIVXLYVNUGUFRRYYIWUSNZVXLYVNYYSVXLNZYWMYVNYYTUVFWWJW
+      WKVCZWVHYWIQZWVHYWIUWGMZVAZNYWMYYTUVGUVFYYTVUJUVGYYTVWNVUJYYTVWPVWNYYTVWQ
+      VWPYYTYVIVWQYYTYVQYVIYYTYVSYVQYYTYYGYVSYYTYYIYYGYYTYYSYYIYYSVXLWAZYYIWUSW
+      ASZYYJSZYYKSYXISYXKSYXLSVYHSVYJSVYLSVYMSWWOSYYTWWIWURVXCYYTYYIWWIUUUFYYIU
+      VEVWMVYFWWIYYPYYQYYRWWPWKSYYTWUSWURYYTYYSWUSUUUEYYIWUSWCSZWWRSYYTVXLVXCYY
+      SVXLWCZWWTSWFYYTUUUAUUUDYYTYYIUUUAUUUFYYIVURWWKYYIYVIVVRYYLVWQVVRWCSYYIWX
+      AWXBYYIUVEVWMVYFWXCYYPYYQYYRWXDWKXJUUJSYYTYWLUUUDYYTYWOYWLYYTYWPYWOYYTYXB
+      YWPYYTYYGYXBUUUGYVSYXBWCZSYWPYXAWAZSZYWFYWOWCSZYWLYWNWASYYTYWGVXEQZYWLUUU
+      DXHYYTYWGXVLVXEYYTYVTVXFVDYYTYWFXVKNYVTVXFQYYTYWFXVKYYTYWCYWEYYTYWFYWCYYT
+      YWPYWFUUULYWFYWOWAZSZYWCYWEWAZSYYTYWFYWEUUUPYWCYWEWCZSXSYYTVXIVXKYYTVXLVX
+      IUUUIXVTSYYTVXLVXKUUUIXWASXSXSEVVFYVTVXFUUKSUULYYTWUQXWCXWDYYTWUSWUQUUUHX
+      WESXWCYYTXWFWPXWGXOUUMUUUNYWJUUUBYWKUUUCUUUNYWHWVHYWIYWIUUUNPPYWGVXEUUUNP
+      TUUUNWMWNZUUUNYWITZWOUUUNYWHWVHYWIYWIUWGUWGUUUSUUUNUWGTUUUTWQWRSXKXSVWSFU
+      BHVXAYWIYSWKYYTYWOYWNUUUMYWLYWNWCSYQYOYPYMYYGYYHNZYWDYVNUUVAUVEVYDYYHYWCN
+      YWDUUVAUVGUVEUUVAVUJUVGUUVAVWNVUJUUVAVWPVWNUUVAVWQVWPUUVAYVIVWQUUVAYVQYVI
+      UUVAYVSYVQUUVAYYGYVSYYGYYHWAZYYKSYXISYXKSYXLSZVYHSZVYJSZVYLSVYMSVYNSUUVAV
+      WMVWOVUPUUVAVWNVWMUUVEVYPSUUVAVWPVWOUUVDVYRSUUVAVWQVUPUUVCVYSSWFUUVAYYHYW
+      CYYGYYHWCUUVAYWFYWCUUVAYWPYWFUUVAYXBYWPUUVAYYGYXBUUVBUUUJSUUUKSUUUOSZUUUQ
+      SXSVUMEUBGVUOYVTYSWKUUVAYWFYWEUUVFUUURSYQVYFYYHVAYYGVYFUUNWPUUOYOUUPYMYOU
+      URYOUUSYVPVWDXHYVIYVOVWCUJAYVJUXRQZYVMVWAYVNVWBUUVGYVKVVSYVLVVTUUVGVVFVVF
+      YVJUXRUUVGVVFTZUUVGWMZWOUUVGVVFVVFYVJUXRUXAUXAUUVHUUVGUXATUUVIWQWRUUVGYVJ
+      UXRUXDUXDUUVIUUVGUXDTWSYJUUTWPXKYOXSYOYRYRXSVUJIXTOZVUKXTOZVULVWJXHVUJUVI
+      UUVJVWLIULUVASVUJHXTOZGXTOZUUVKVUJFXTOZUUVLVUJUVFUUVNUUVLNVUJUVGUVFVYMWWO
+      SFHYTSXPVUJEXTOZUUVMVUJUVEUUVOUUVMNVUJUVGUVEVYMVYNSEGYTSXPHGXTXTUVBXOAIUB
+      UDUCVUKXTXTUEUAUVCXOUVD $.
+  $}
+
+  ${
+    $d D e k m n r s t $.
+    $d D u e k m n t w y $.
+    $d E e k m n r s t $.
+    $d E u e k m n t w y $.
+    $d F d e n $.
+    $d F r e n s $.
+    $d F y e n $.
+    $d G d e n $.
+    $d G r e n s $.
+    $d G y e n $.
+    $( The functions on stacks carried out by Turing machines are closed
+       under composition:  if ` D ` carries out ` F ` and ` E ` carries out ` G
+       ` , some machine carries out ` ( G o. F ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmrealco $p |- ( ( D TMReal F /\ E TMReal G ) -> E. d d TMReal ( G o. F
+        ) ) $=
+      ( vt ve ctmreal wbr wa cc0 cv wceq cfv wo wcel wn ctm syl eqidd vr vs cop
+      vn vm vu vy vw vk ctmstep crtcl cdm c2nd c1st caddc co wi wal wex cfzo cz
+      cmap wral wrex cuz ccom simpl tmrealtm simpr tmseqex syl2anc cn0 nnz uzid
+      cn c3 3nn0 a1i uzaddcl oveq123d biidd raleqbidv rexbidv rspcv mpd fveq12d
+      id breq123d orbi12d dmeqd eleq12d notbid anbi12d imbi12d ralbidv cbvrexvw
+      albidv sylib jca tmreallemco syl3anc ex reximdva rexex cbvexvw rexlimdva
+      ) ACHIZBDHIZJZKFLUCZUALZMXJXKAUJNZUKNZIOXKXLULZPQJKXKUMNUCZUBLZMXOXPBUJNZ
+      UKNZIOXPXQULZPQJJZXJXPUNNUDLZUOUPXPUMNUCZMZXJYBUELZUJNZUKNZIZOZYBYEULZPZQ
+      ZJZUQZUBURZUAURZXJUFLZMZXJYPYFIZOZYPYIPZQZJZXJUGLZMXJUUCXMIOUUCXNPQJKUUCU
+      MNUCZUHLZMUUDUUEXRIOUUEXSPQJJYPUUEUNNYAUOUPUUEUMNUCMJUHUSUGUSZUQZUFURZJZF
+      KUILZUTUPZVAVBUPZVCZUERVDZUIYAVENZVCZUDVOVDZELZDCVFZHIZEUSZXIARPZBRPZUUQX
+      IXGUVBXGXHVGACVHSXIXHUVCXGXHVIBDVHSUGUHUFFAUIUEUDBUBUAVJVKXIUUPUVAUDVOXIY
+      AVOPZJZUUPUVAUVEUUPJZGLZUUSHIZGUSZUVAUVFUVHGRVDZUVIUVFXTYCXJYBUVGUJNZUKNZ
+      IZOZYBUVKULZPZQZJZUQZUBURZUAURZYQXJYPUVLIZOZYPUVOPZQZJZUUFUQZUFURZJZFKYAV
+      PUOUPZUTUPZVAVBUPZVCZGRVDZUVJUVFUUIFUWLVCZUERVDZUWNUVFUUPUWPUVEUUPVIUVFUW
+      JUUOPZUUPUWPUQUVFYAUUOPZVPVLPZUWQUVFYAVAPZUWRUVFUVDUWTUVFUVEUVDUVEUUPVGZX
+      IUVDVIZSYAVMSYAVNSUWSUVFVQVRVPYAYAVSVKUUNUWPUIUWJUUOUUJUWJMZUUMUWOUERUXCU
+      UIUUIFUULUWLUXCUUKUWKVAVAVBVBUXCVBTUXCKKUUJUWJUTUTUXCUTTUXCKTUXCWGVTUXCVA
+      TVTUXCUUIWAWBWCWDSWEUWOUWMUEGRYDUVGMZUUIUWIFUWLUXDYOUWAUUHUWHUXDYNUVTUAUX
+      DYMUVSUBUXDXTXTYLUVRUXDXTWAUXDYHUVNYKUVQUXDYCYCYGUVMUXDYCWAUXDXJXJYBYBYFU
+      VLUXDXJTZUXDYEUVKUKUKUXDUKTUXDYDUVGUJUJUXDUJTUXDWGWFZWFZUXDYBTZWHWIUXDYJU
+      VPUXDYBYBYIUVOUXHUXDYEUVKUXFWJZWKWLWMWNWQWQUXDUUGUWGUFUXDUUBUWFUUFUUFUXDY
+      SUWCUUAUWEUXDYQYQYRUWBUXDYQWAUXDXJXJYPYPYFUVLUXEUXGUXDYPTZWHWIUXDYTUWDUXD
+      YPYPYIUVOUXJUXIWKWLWMUXDUUFWAWNWQWMWOWPWRUVFUWMUVHGRUVFUVGRPZJZUWMUVHUXLU
+      WMJZXIUVDUXKUWMJUVHUXMUVEXIUXMUVFUVEUXMUXLUVFUXLUWMVGZUVFUXKVGSUXASZXIUVD
+      VGSUXMUVEUVDUXOUXBSUXMUXKUWMUXMUXLUXKUXNUVFUXKVISUXLUWMVIWSUGUHUFFABCDUVG
+      YAUBUAWTXAXBXCWEUVHGRXDSUVHUUTGEUVGUURMZUVGUURUUSUUSHHUXPWGUXPHTUXPUUSTWH
+      XEWRXBXFWE $.
+  $}
+
+  ${
+    $d A i $.
+    $d R i $.
+    $( Lemma for ~ df-tmreal :  the first cell of the block of an entry ` A
+       ` is ` 1 ` exactly when ` A ` is not zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreallemblkhd $p |- ( ( A e. NN0 /\ ( R e. NN0 /\ A. i e. NN0 ( R
+        NCNth i ) e. ( 0 ..^ 3 ) ) ) -> ( ( ( A TMBlk R ) NCNth 0 ) = 1 <-> A
+        =/= 0 ) ) $=
+      ( cn0 wcel cncnth co cc0 wa ctmblk wceq simpr syl simpl syl2anc a1i eqidd
+      c1 oveq1d c2 cv c3 cfzo wral cn wne wb cmin cncpair caddc tmreallemblksuc
+      nnm1nn0 cc nncn ax-1cn npcan oveq123d eqeq12d mpbid tmreallemblkpr simpld
+      1nn0 tmdeclemcons0 eqtrd nnne0 2thd 1ne2 nesymi tmreallemblk0 2nn0 eqeq1d
+      id wn mtbird nne sylibr 2falsed wo elnn0 sylib mpjaodan ) ADEZBDEZBCUAZFG
+      HUBUCGZECDUDZIZIZAUEEZABJGZHFGZRKZAHUFZUGAHKZWHWIIZWLWMWOWKRARUHGZBJGZUIG
+      ZHFGZRWOWJWRHFWOWPRUJGZBJGZWRKZWJWRKZWOWPDEZWCXBWOWIXDWHWILZAULMZWOWGWCWO
+      WHWGWHWINWBWGLZMZWCWFNZMWPBUKOWOWTAKZXBXCUGWOAUMEZRUMEZXJWOWIXKXEAUNMXLWO
+      UOPARUPOXJXAWJWRWRXJWTABBJJXJJQXJVLXJBQUQXJWRQURMUSSWORDEZWQDEZWSRKXMWOVB
+      PWOXNWQWDFGWEECDUDZWOXDWGXNXOIXFXHWPBCUTOVARWQVCOVDWOWIWMXEAVEMVFWHWNIZWL
+      WMXPWLTRKZXQVMXPRTVGVHPXPWKTRXPWKTBUIGZHFGZTXPWJXRHFXPWJHBJGZXRXPAHBJWHWN
+      LZSXPWCXTXRKXPWGWCXPWHWGWHWNNXGMXIMZBVIMVDSXPTDEZWCXSTKYCXPVJPYBTBVCOVDVK
+      VNXPWNWMVMYAAHVOVPVQWHWBWIWNVRWBWGNAVSVTWA $.
+  $}
+
+  ${
+    $d C i u v $.
+    $d M i u v $.
+    $( Lemma for ~ df-tmreal :  the cell under the head of the tape of a
+       stack is ` 1 ` exactly when the top entry is not zero.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreallemhd $p |- ( ( C e. NN0 /\ M e. NN0 /\ A. i e. ( ZZ>= ` M ) ( C
+        NCNth i ) = 0 ) -> ( ( ( C TMStk M ) ` 0 ) = 1 <-> ( NC1st ` C ) =/= 0
+        ) ) $=
+      ( vu vv cn0 wcel cncnth co cc0 wceq cfv c1 wb ctmblk syl2anc syl oveq123d
+      cmin eqidd cv cuz wral w3a cn ctmstk cnc1st wne wa cvv cmpo cid cres cseq
+      simpl cncpair ctmdec simp1 simp2 tmreallemstkval fveq1d 0nn0 a1i cfzo cle
+      c3 wbr nn0red leidd wi jca tmreallemstkpr mpd simpld tmdecpairnn0 syl3anc
+      eqtrd eqeq1d caddc simpr nnm1nn0 tmreallemstksuc cc nncn npcan id fveq12d
+      ax-1cn eqeq12d mpbid subid tmdeclem0 oveq1d bitrd tmdeclemcl eleq12d nnre
+      cr lem1 tmreallemblkhd wn nesymi fveq2d tmreallemstk0 tmdeclemsupp mtbird
+      ax-1ne0 simp3 cz nn0z uzid rspcv eqtr3d nne sylibr 2falsed wo elnn0 sylib
+      mpjaodan ) AFGZCFGZABUAZHIZJKZBCUBLZUCZUDZCUEGZJACUFIZLZMKZAUGLZJUHZNCJKZ
+      YHYIUIZYLYMCMSIZDEUJUJACEUASIHIDUAOIUKULFUMJUNZLZOIZJHIZMKZYNYPYLCYRLZJHI
+      ZMKZUUBYPYHYLUUENZYHYIUOZYHYKUUDMYHYKJJUUCUPIUQLZLZUUDYHJYJUUHYHYAYBYJUUH
+      KYAYBYGURZYAYBYGUSZEDACUTPVAYHJFGZUUCFGZUULUUIUUDKUULYHVBVCZYHUUMUUCYCHIJ
+      VFVDIZGBFUCZYHCCVEVGZUUMUUPUIZYHCYHCUUKVHVIYHYAYBUIZYBUUQUURVJYHYAYBUUJUU
+      KVKUUKEDABCCVLPVMVNUUNUUCJJVOVPVQVRZQYPUUDUUAMYPUUCYTJHYPUUCAJHIZYSOIZKZU
+      UCYTKZYPUUCACCSIZHIZYSOIZKZUVCYPYQMVSIZYRLZACUVISIZHIZYSOIZKZUVHYPYQFGZUV
+      NYPYIUVOYHYIVTZCWAQZEDAYQCWBQYPUVICKZUVNUVHNYPCWCGZMWCGZUVRYPYIUVSUVPCWDQ
+      ZUVTYPWHVCCMWEPUVRUVJUUCUVMUVGUVRUVICYRYRUVRYRTUVRWFZWGUVRUVLUVFYSYSOOUVR
+      OTUVRAAUVKUVEHHUVRHTUVRATUVRCCUVICSSUVRSTUVRCTUWBRRUVRYSTRWIQWJYPUVEJKZUV
+      HUVCNYPUVSUWCUWACWKQUWCUUCUUCUVGUVBUWCUUCTUWCUVFUVAYSYSOOUWCOTUWCAAUVEJHH
+      UWCHTUWCATUWCWFRUWCYSTRWIQWJYPUVAYMKZUVCUVDNYPYAUWDYPYHYAUUGUUJQZAWLZQZUW
+      DUUCUUCUVBYTUWDUUCTUWDUVAYMYSYSOOUWDOTUWDWFZUWDYSTRWIQWJWMVRWNYPYMFGZYSFG
+      YSYCHIUUOGBFUCUIZUUBYNNYPUVAFGZUWIYPYAUULUWKUWEUULYPVBVCJAWOPYPUWDUWKUWIN
+      UWGUWDUVAYMFFUWHUWDFTWPQWJYPYQCVEVGZUWJYPCWRGZUWLYPYIUWMUVPCWQQCWSQYPUUSU
+      VOUWLUWJVJYPYAYBUWEYPYHYBUUGUUKQVKUVQEDABYQCVLPVMYMYSBWTPWNYHYOUIZYLYNUWN
+      YLUUEUWNUUEJMKZUWOXAUWNMJXGXBVCUWNUUDJMUWNUUDJJHIZJUWNUUCJJHUWNUUCJYRLZJU
+      WNCJYRYHYOVTZXCUWQJKUWNEDACXDVCVQWMUWNUULUULJJVEVGUWPJKUULUWNVBVCZUWSUWNJ
+      UWNJUWSVHVIJJXEVPVQVRXFUWNYHUUFYHYOUOZUUTQXFUWNYMJKYNXAUWNUVAYMJUWNYAUWDU
+      WNYHYAUWTUUJQUWFQUWNACHIZJKZUVAJKZUWNYGUXBUWNYHYGUWTYAYBYGXHQUWNCYFGZYGUX
+      BVJUWNCXIGZUXDUWNYBUXEUWNYHYBUWTUUKQCXJQCXKQYEUXBBCYFYCCKZYDUXAJJUXFAAYCC
+      HHUXFHTUXFATUXFWFRUXFJTWIXLQVMUWNYOUXBUXCNUWRYOUXAUVAJJYOAACJHHYOHTYOATYO
+      WFRYOJTWIQWJXMYMJXNXOXPYHYBYIYOXQUUKCXRXSXT $.
+  $}
+
+  ${
+    $d G g x y $.
+    $d g z x y $.
+    $( Lemma for ~ tmrealwhile :  the value of ~ df-stkwhile .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemsw $p |- ( G e. V -> ( stkWhile ` G ) = { <. x , y >. | ( ( x
+        e. NN0 /\ y e. NN0 ) /\ ( ( x = y \/ x ( t* ` ( G |` { z e. NN0 | (
+        NC1st ` z ) =/= 0 } ) ) y ) /\ ( NC1st ` y ) = 0 ) ) } ) $=
+      ( vg wcel cvv cv cn0 wa wceq cnc1st cfv cc0 cres crtcl wbr biidd eqidd wo
+      wne crab copab cstkwhile id elex syl cxp nn0ex xpex opabssxp a1i reseq12d
+      fveq12d breq123d orbi12d anbi12d opabbidv df-stkwhile fvmptg syl2anc
+      ssexi ) DEGZDHGZAIZJGBIZJGKZVFVGLZVFVGDCIMNOUBCJUCZPZQNZRZUAZVGMNOLZKZKZA
+      BUDZHGZDUENVRLVDVDVEVDUFDEUGUHVSVDVRJJUIJJUJUJUKVPABJJULVCUMFDVHVIVFVGFIZ
+      VJPZQNZRZUAZVOKZKZABUDVRHHUEVTDLZWFVQABWGVHVHWEVPWGVHSWGWDVNVOVOWGVIVIWCV
+      MWGVISWGVFVFVGVGWBVLWGVFTWGWAVKQQWGQTWGVTDVJVJWGUFWGVJTUNUOWGVGTUPUQWGVOS
+      URURUSABCFUTVAVB $.
+  $}
+
+  ${
+    $d A x y $.
+    $d B x y $.
+    $d G x y $.
+    $d x z y $.
+    $( Lemma for ~ tmrealwhile :  the relation ` ( stkWhile `` G ) ` written
+       out.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemswbr $p |- ( G e. V -> ( A ( stkWhile ` G ) B <-> ( ( A e. NN0
+        /\ B e. NN0 ) /\ ( ( A = B \/ A ( t* ` ( G |` { z e. NN0 | ( NC1st ` z
+        ) =/= 0 } ) ) B ) /\ ( NC1st ` B ) = 0 ) ) ) ) $=
+      ( vx vy wcel cstkwhile cfv wbr cv cn0 wa wceq cnc1st cc0 wo eqeq12d eqidd
+      wne crab cres crtcl copab id tmreallemsw syl breqd wb simpl simpr orbi12d
+      breq123d fveq12d anbi12d eqid brab2a a1i bitrd ) DEHZBCDIJZKBCFLZMHGLZMHN
+      VCVDOZVCVDDALPJQUAAMUBUCUDJZKZRZVDPJZQOZNZNFGUEZKZBMHCMHNBCOZBCVFKZRZCPJZ
+      QOZNZNZVAVBVLBCVAVAVBVLOVAUFFGADEUGUHUIVMVTUJVAVKVSFGBCMMVLVCBOZVDCOZNZVH
+      VPVJVRWCVEVNVGVOWCVCBVDCWAWBUKZWAWBULZSWCVCBVDCVFVFWDWCVFTWEUNUMWCVIVQQQW
+      CVDCPPWCPTWEUOWCQTSUPVLUQURUSUT $.
+  $}
+
+  ${
+    $( Lemma for ~ tmrealwhile :  a function carried out by a machine is
+       single-valued on stacks.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemfvbr $p |- ( ( D TMReal G /\ C e. NN0 /\ C G y ) -> ( G ` C )
+        = y ) $=
+      ( ctmreal wbr cn0 wcel cv w3a csn cfv cvv wceq syl wa a1i c0 cc syl3anc
+      cres simp2 elex fvressn snidg simp3 jca wb vex brres mpbird wi cdm wne wn
+      wfun simp1 breldmg tmrealfv nn0cn 0ncn nelne2 syl2anc fvfundmfvn0 funbrfv
+      simprd mpd eqtr3d ) CDEFZBGHZBAIZDFZJZBDBKZUAZLZBDLZVKVMBMHZVPVQNVMVJVRVI
+      VJVLUBZBGUCODMBUDOVMBVKVOFZVPVKNZVMVTBVNHZVLPZVMWBVLVMVJWBVSBGUEOVIVJVLUF
+      ZUGVMVKMHZVTWCUHWEVMAUIQZVNBVKDMUJOUKVMVOUPZVTWAULVMBDUMHZWGVMVQRUNZWHWGP
+      VMVQSHZRSHUOZWIVMVQGHZWJVMVIVJWHWLVIVJVLUQVSVMVJWEVLWHVSWFWDBVKGMDURTBCDU
+      STVQUTOWKVMVAQVQRSVBVCBDVDOVFBVKVOVEOVGVH $.
+  $}
+
+  ${
+    $( Lemma for ~ tmrealwhile :  a stack in the domain of a function
+       carried out by a machine is related to its value.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreallembrfv $p |- ( ( D TMReal G /\ C e. NN0 /\ C e. dom G ) -> C G (
+        G ` C ) ) $=
+      ( ctmreal wbr cn0 wcel cdm w3a cfv c0 wceq wo fvbr0 a1i wn wi cc wne syl
+      simp1 simp2 simp3 tmrealfv syl3anc nn0cn 0ncn nelne2 syl2anc neneqd orel2
+      mpd ) BCDEZAFGZACHGZIZAACJZCEZUQKLZMZURUTUPCANOUPUSPUTURQUPUQKUPUQRGZKRGP
+      ZUQKSUPUQFGZVAUPUMUNUOVCUMUNUOUAUMUNUOUBUMUNUOUCABCUDUEUQUFTVBUPUGOUQKRUH
+      UIUJUSURUKTUL $.
+  $}
+
+  ${
+    $d Y z $.
+    $( Lemma for ~ tmrealwhile :  a stack with top entry zero is not in the
+       domain of the restriction used in ~ df-stkwhile .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreallemrdm $p |- ( ( NC1st ` Y ) = 0 -> -. Y e. dom ( G |` { z e. NN0
+        | ( NC1st ` z ) =/= 0 } ) ) $=
+      ( cv cnc1st cfv cc0 wne cn0 crab cres cdm wa cin dmres eleq2i sylib eqidd
+      wcel id elin simpld wceq fveq12d neeq12d elrab simprd necon2bi ) CBADZEFZ
+      GHZAIJZKLZSZCEFZGUNCISZUOGHZUNCULSZUPUQMUNURCBLZSZUNCULUSNZSZURUTMUNUNVBU
+      NTUMVACBULOPQCULUSUAQUBUKUQACIUICUCZUJUOGGVCUICEEVCERVCTUDVCGRUEUFQUGUH
+      $.
+  $}
+
+  ${
+    $d D x y $.
+    $d G x y $.
+    $d x z y $.
+    $( Lemma for ~ tmrealwhile :  the restriction used in ~ df-stkwhile of a
+       function carried out by a machine is a function.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreallemrfun $p |- ( D TMReal G -> Fun ( G |` { z e. NN0 | ( NC1st ` z
+        ) =/= 0 } ) ) $=
+      ( vx vy ctmreal wbr cv cnc1st cfv cc0 cn0 wal wa a1i wceq cvv syl alrimiv
+      wcel wne crab cres wrel wmo wfun relres wi simpl simpr wb vex brres mpbid
+      simpld elrabi simprd tmreallemfvbr syl3anc eqcomd ex mo2icl dffun6 sylibr
+      jca ) BCFGZCAHIJKUAZALUBZUCZUDZDHZEHZVIGZEUEZDMZNVIUFVFVJVOVJVFCVHUGOVFVN
+      DVFVMVLVKCJZPZUHZEMVNVFVREVFVMVQVFVMNZVPVLVSVFVKLTZVKVLCGZVPVLPVFVMUIVSVK
+      VHTZVTVSWBWAVSVMWBWANZVFVMUJVSVLQTZVMWCUKWDVSEULOVHVKVLCQUMRUNZUOVGAVKLUP
+      RVSWBWAWEUQEVKBCURUSUTVASVMEVPVBRSVEDEVIVCVD $.
+  $}
+
+  ${
+    $d D w x y $.
+    $d G w x y $.
+    $d w z x y $.
+    $( Lemma for ~ tmrealwhile :  the loop of a function carried out by a
+       machine is a function.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreallemswfun $p |- ( D TMReal G -> Fun ( stkWhile ` G ) ) $=
+      ( vx vy vz vw wbr cfv cv wal cn0 wcel wceq cnc1st cc0 cvv syl simprd jca
+      wa ctmreal cstkwhile wrel wmo wfun wne crab cres crtcl wo copab relopabiv
+      eqid a1i id tmrealv tmreallemsw releqd mpbird wi cdm resexg tmreallemrfun
+      wn simpl simpr wb tmreallemswbr simpld tmreallemrdm rtrclfunhalt2 syl3anc
+      mpbid ex alrimivv eqidd breq123d mo4 sylibr alrimiv dffun6 ) ABUAGZBUBHZU
+      CZCIZDIZWCGZDUDZCJZTWCUEWBWDWIWBWDWEKLZWFKLTZWEWFMWEWFBEINHOUFEKUGZUHZUIH
+      ZGUJZWFNHOMZTZTZCDUKZUCZWTWBWRCDWSWSUMULUNWBWCWSWBBPLZWCWSMWBAPLZXAWBWBXB
+      XATZWBUOABUPZQRCDEBPUQQURUSWBWHCWBWGWEFIZWCGZTZWFXEMZUTZFJDJWHWBXIDFWBXGX
+      HWBXGTZWMPLZWMUEZTWOWFWMVAZLVDZTWEXEMWEXEWNGUJZXEXMLVDZTXHXJXKXLXJXAXKXJX
+      BXAXJWBXCWBXGVEZXDQRZBWLPVBQXJWBXLXQEABVCQSXJWOXNXJWOWPXJWKWQXJWGWRXJXGWG
+      WBXGVFZWGXFVEQXJXAWGWRVGXREWEWFBPVHQVMRZVIXJWPXNXJWOWPXTREBWFVJQSXJXOXPXJ
+      XOXENHOMZXJWJXEKLTZXOYATZXJXFYBYCTZXJXGXFXSWGXFVFQXJXAXFYDVGXREWEXEBPVHQV
+      MRZVIXJYAXPXJXOYAYEREBXEVJQSWEWFXEWMPVKVLVNVOWGXFDFXHWEWEWFXEWCWCXHWEVPXH
+      WCVPXHUOVQVRVSVTSCDWCWAVS $.
+  $}
+
+  ${
+    $d B z $.
+    $d H z $.
+    $( The return transitions of the loop machine:  from state ` ( H + 1 ) `
+       back to state 0 for every symbol below ` B ` , writing the scanned
+       symbol and not moving, form a machine.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopret $p |- ( ( H e. NN0 /\ B e. NN0 ) -> ( z e. ( { ( H + 1 ) } X.
+        ( 0 ..^ B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) e. TM ) $=
+      ( cn0 wcel wa c1 cc0 cxp cop cfn cvv wss nn0ex xpex a1i 0nn0 syl syl2anc
+      co caddc csn cfzo cv c2nd cfv cmpt cneg ctp cpm ctm wf pm3.2i simpr xp2nd
+      tpex elfzonn0 c0ex tpid2 eqid fmptd simpl peano2nn0 snssd fzossnn0 xpss12
+      opelxpi jca elpm2r snfi fzofi xpfi mptfi eltm sylanbrc ) CDEZBDEZFZACGUAT
+      ZUBZHBUCTZIZHAUDZUEUFZJZHJZUGZDDIZGUHZHGUIZIZWHUJTEZWGKEZWGUKEVRWKLEZWHLE
+      ZFZWBWKWGULZWBWHMZFWLWPVRWNWOWHWJDDNNOZWIHGUPOWSUMPVRWQWRVRAWBWFWKWGVRWCW
+      BEZFZWEWHEZHWJEZWFWKEXAHDEZWDDEZXBXDXAQPXAWDWAEZXEXAWTXFVRWTUNWCVTWAUORWD
+      BUQRHWDDDVGSXCXAWIHGURUSPWEHWHWJVGSWGUTVAVRVTDMWADMZWRVRVSDVRVPVSDEVPVQVB
+      CVCRVDVRXDXGXDVRQPHBVERVTDWADVFSVHWKWHWBWGLLVISVRWBKEZWMVRVTKEZWAKEZXHXIV
+      RVSVJPXJVRHBVKPVTWAVLSAWBWFVMRWGVNVO $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d F p q $.
+    $d H z $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  The shifted machine ` E ` has no transition at
+       state 0.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopdme0 $p |- ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) ) /\ (
+        dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^
+        B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H ) X.
+        ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\ E =
+        ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p ) >.
+        e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. , 0
+        >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0 ,
+        ( 2nd ` z ) >. , 0 >. ) ) ) ) -> -. <. 0 , S >. e. dom E ) $=
+      ( wcel cfv w3a cc0 co cn0 cxp c1 cop syl ctm cn cuz cdm cfzo wss crn cneg
+      c3 ctp wa cdif cv c2nd cmpt cun wceq c1st cmin crab caddc csn simpl simp1
+      simp2 jca simp3 3jca tmcm 1nn0 a1i tmshdmss simpr sseldd opelxp1 eleqtrrd
+      nnuz wn 0nnn pm2.65da ) CUAKZGUBKZBUIUCLKZMZCUDZNGUEOZPQUFCUGWFNBUEOZQZRU
+      HNRUJQUFUKZFCAWHWEULGAUMUNLZSNSUOUPUQZEIJUMZURLRUSOWLUNLSFUDKJPPQUTIUMZUR
+      LRUSOWMUNLSFLZURLZURLRVAOWOUNLSWNUNLSUOUQZHNRSRRSNSSVBEUPAGRVAOVBWGQNWJSN
+      SUOUPUQZMZMZNDSZEUDZKZNUBKZWSXBUKZNRUCLZUBXDWTXEPQZKNXEKXDXAXFWTXDWSXAXFU
+      FZWSXBVCWSFUAKZRPKZWPMXGWSXHXIWPWSWAWBUKZWIWKMXHWSXJWIWKWSWAWBWSWDWAWDWIW
+      RVDZWAWBWCVDTWSWDWBXKWAWBWCVETVFWDWIWRVEWSWRWKWDWIWRVGZWKWPWQVDTVHABCFGVI
+      TXIWSVJVKWSWRWPXLWKWPWQVETVHFERIJVLTTWSXBVMVNNDXEPVOTUBXEUQXDVQVKVPXCVRXD
+      VSVKVT $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d F p q $.
+    $d H p $.
+    $d H z $.
+    $d S p $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  The shifted machine ` E ` has no transition at
+       state ` ( H + 1 ) ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopdmeh $p |- ( ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) ) /\ (
+        dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^
+        B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H ) X.
+        ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\ E =
+        ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p ) >.
+        e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. , 0
+        >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0 ,
+        ( 2nd ` z ) >. , 0 >. ) ) ) ) /\ S e. NN0 ) -> -. <. ( H + 1 ) , S >.
+        e. dom E ) $=
+      ( wcel cfv w3a cc0 co cn0 cxp c1 cop syl ctm cn cuz cdm cfzo wss crn cneg
+      c3 ctp wa cdif cv c2nd cmpt cun wceq c1st cmin crab caddc csn simpl simp1
+      simp2 jca simp3 3jca tmcmdmss simpr tmcm 1nn0 a1i nnnn0 tmshdmel2 syl2anc
+      wb mpbid sseldd opelxp1 wn fzonel pm2.65da ) CUAKZGUBKZBUIUCLKZMZCUDZNGUE
+      OZPQZUFCUGWINBUEOZQZRUHNRUJQUFUKZFCAWLWHULGAUMUNLZSNSUOUPUQZEIJUMZURLRUSO
+      WPUNLSFUDZKJPPQUTIUMZURLRUSOWRUNLSFLZURLZURLRVAOWTUNLSWSUNLSUOUQZHNRSRRSN
+      SSVBEUPAGRVAOZVBWKQNWNSNSUOUPUQZMZMZDPKZUKZXBDSEUDKZGWIKZXGXHUKZGDSZWJKXI
+      XJWQWJXKXJWDWEUKZWMWOMZWQWJUFXJXLWMWOXJWDWEXJWGWDXJXEWGXJXGXEXGXHVCZXEXFV
+      CZTZWGWMXDVDZTZWDWEWFVDZTXJWGWEXRWDWEWFVEZTVFXJXEWMXPWGWMXDVEZTXJXDWOXJXE
+      XDXPWGWMXDVGZTWOXAXCVDZTVHABCFGVITXJXHXKWQKZXGXHVJXJXGXHYDVQZXNXGFUAKZRPK
+      ZXAMGPKZXFUKYEXGYFYGXAXGXMYFXGXLWMWOXGWDWEXGWGWDXGXEWGXOXQTZXSTXGWGWEYIXT
+      TZVFXGXEWMXOYATXGXDWOXGXEXDXOYBTZYCTVHABCFGVKTYGXGVLVMXGXDXAYKWOXAXCVETVH
+      XGYHXFXGWEYHYJGVNTXEXFVJVFFGDERIJVOVPTVRVSGDWIPVTTXIWAXJNGWBVMWC $.
+  $}
+
+  ${
+    $d B z $.
+    $d H z $.
+    $( The domain of the return transitions of the loop machine.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopdmret $p |- dom ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <.
+        0 , ( 2nd ` z ) >. , 0 >. ) = ( { ( H + 1 ) } X. ( 0 ..^ B ) ) $=
+      ( cc0 cv c2nd cfv cop cvv wcel c1 caddc csn cfzo cxp wral cmpt cdm wceq
+      co opex a1i rgen dmmptg ax-mp ) DAEZFGHZDHZIJZACKLTMDBNTOZPAUJUHQRUJSUIAU
+      JUIUFUJJUGDUAUBUCAUJUHIUDUE $.
+  $}
+
+  ${
+    $d B z $.
+    $d H z $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  The domain of ` L ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmloopdm $p |- ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) ) /\ ( dom
+        D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B )
+        ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0
+        ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\ E = ( q
+        e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p ) >. e.
+        dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. , 0
+        >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0 ,
+        ( 2nd ` z ) >. , 0 >. ) ) ) ) -> dom L = ( ( { <. 0 , 1 >. } u. dom E )
+        u. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) ) ) $=
+      ( wcel cfv cdm cc0 co cxp c1 c2nd cop cun wceq ctm cn c3 cuz w3a cfzo cn0
+      wss crn cneg ctp wa cdif cv cmpt c1st cmin crab caddc csn simp3 syl dmeqd
+      dmun a1i eqtrd cvv opex dmsnopg ax-mp uneq1d tmloopdmret uneq12d ) CUAJFU
+      BJBUCUDKJUEZCLZMFUFNZUGOUHCUIVPMBUFNZOZPUJMPUKOUHULZECAVRVOUMFAUNQKZRMRUO
+      STZDHIUNZUPKPUQNWBQKRELJIUGUGOURHUNZUPKPUQNWCQKREKZUPKZUPKPUSNWEQKRWDQKRU
+      OTZGMPRZPPRZMRZRUTZDSZAFPUSNUTVQOZMVTRMRUOZSZTZUEZUEZGLZWKLZWMLZSZWGUTZDL
+      ZSZWLSWQWRWNLZXAWQGWNWQWPWOVNVSWPVAWAWFWOVAVBVCXEXATWQWKWMVDVEVFWQWSXDWTW
+      LWQWSWJLZXCSZXDWSXGTWQWJDVDVEWQXFXBXCXFXBTZWQWIVGJXHWHMVHWGWIVGVIVJVEVKVF
+      WTWLTWQABFVLVEVMVF $.
+  $}
+
+  ${
+    $( The test transition of the loop machine:  at state 0 on the symbol 1,
+       go to state 1 writing 1 and not moving.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmlooptst $p |- { <. <. 0 , 1 >. , <. <. 1 , 1 >. , 0 >. >. } e. TM $=
+      ( cc0 cop cn0 wcel cxp 0nn0 1nn0 opelxpi mp2an cneg ctp c0ex tpid2 tmsn
+      c1 ) AOBZOOBZABZACDOCDZPCCEZDFGAOCCHIQTDZAOJZAOKZDRTUCEDSSUAGGOOCCHIUBAOL
+      MQATUCHIN $.
+  $}
+
+  ${
+    $d B x z $.
+    $d D x z $.
+    $d E x $.
+    $d F p q x $.
+    $d H p x $.
+    $d H z x $.
+    $d L x $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  Then ` L ` is a machine.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmlooptm $p |- ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) ) /\ ( dom
+        D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B )
+        ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0
+        ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\ E = ( q
+        e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p ) >. e.
+        dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. , 0
+        >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0 ,
+        ( 2nd ` z ) >. , 0 >. ) ) ) ) -> L e. TM ) $=
+      ( ctm wcel cfv cc0 cn0 c1 cop wceq c1st syl a1i vx cn c3 cuz w3a cdm cfzo
+      co cxp wss crn cneg ctp wa cdif cv c2nd cmpt cun cmin caddc csn simp3 cin
+      crab c0 tmlooptst simp1 simp2 jca 3jca tmcm 1nn0 tmshtm cvv dmsnopg ax-mp
+      opex ineq1d incom eqtrd wn id tmloopdme0 disjsn sylibr tmun syl3anc nnnn0
+      3nn0 eluznn0 syl2anc tmloopret dmun uneq1d tmloopdmret ineq12d wral simpl
+      wo simpr xp1st elsni fveq2d c0ex 1ex op1st eqtr3d peano2nn nnne0 pm2.65da
+      wne neneqd xp2nd elfzonn0 tmloopdmeh 1st2nd2 opeq1d eqcomd eleq12d notbid
+      wb eqidd mpbid ioran elun mtbird ralrimiva disj eqeltrd ) CJKZFUBKZBUCUDL
+      KZUEZCUFZMFUGUHZNUIUJCUKYPMBUGUHZUIZOULMOUMUIUJUNZECAYRYOUOFAUPUQLZPMPURU
+      SQZDHIUPZRLOUTUHUUBUQLPEUFKINNUIVEHUPZRLOUTUHUUCUQLPELZRLZRLOVAUHUUEUQLPU
+      UDUQLPURQZGMOPZOOPZMPZPVBZDUSZAFOVAUHZVBZYQUIZMYTPMPURZUSZQZUEZUEZGUUPJUU
+      SUURUUQYNYSUURVCZUUAUUFUUQVCSUUSUUKJKZUUOJKZUUKUFZUUOUFZVDZVFQUUPJKUUSUUJ
+      JKZDJKZUUJUFZDUFZVDZVFQUVAUVFUUSVGTUUSEJKZONKZUUFUEUVGUUSUVKUVLUUFUUSYKYL
+      UNZYSUUAUEUVKUUSUVMYSUUAUUSYKYLUUSYNYKYNYSUURVHZYKYLYMVHSUUSYNYLUVNYKYLYM
+      VIZSZVJYNYSUURVIUUSUURUUAUUTUUAUUFUUQVHSVKABCEFVLSUVLUUSVMTUUSUURUUFUUTUU
+      AUUFUUQVISVKEDOHIVNSUUSUVJUVIUUGVBZVDZVFUUSUVJUVQUVIVDZUVRUUSUVHUVQUVIUVH
+      UVQQZUUSUUIVOKUVTUUHMVRUUGUUIVOVPVQTZVSUVSUVRQUUSUVQUVIVTTWAUUSUUGUVIKWBZ
+      UVRVFQUUSUUSUWBUUSWCABCODEFGHIWDSUVIUUGWEWFWAUUJDWGWHUUSFNKZBNKZUVBUUSYLU
+      WCUVPFWISUUSUCNKZYMUWDUWEUUSWJTUUSYNYMUVNYKYLYMVCSBUCWKWLABFWMWLUUSUVEUUN
+      UVQUVIUSZVDZVFUUSUVEUWFUUNVDZUWGUUSUVCUWFUVDUUNUUSUVCUVHUVIUSZUWFUVCUWIQU
+      USUUJDWNTUUSUVHUVQUVIUWAWOWAUVDUUNQUUSABFWPTWQUWHUWGQUUSUWFUUNVTTWAUUSUAU
+      PZUWFKZWBZUAUUNWRUWGVFQUUSUWLUAUUNUUSUWJUUNKZUNZUWKUWJUVQKZUWJUVIKZWTZUWN
+      UWOWBZUWPWBZUNUWQWBUWNUWRUWSUWNUWOUULMQUWNUWOUNZUWJRLZUULMUWTUWNUXAUULQZU
+      WNUWOWSZUWNUXAUUMKZUXBUWNUWMUXDUUSUWMXAZUWJUUMYQXBSUXAUULXCSZSUWTUXAUUGRL
+      ZMUWTUWJUUGRUWTUWOUWJUUGQUWNUWOXAUWJUUGXCSXDUXGMQUWTMOXEXFXGTWAXHUWTUULMU
+      WTUULUBKZUULMXLUWTYLUXHUWTYNYLUWTUUSYNUWTUWNUUSUXCUUSUWMWSZSUVNSUVOSFXISU
+      ULXJSXMXKUWNUULUWJUQLZPZUVIKZWBZUWSUWNUUSUXJNKZUXMUXIUWNUXJYQKZUXNUWNUWMU
+      XOUXEUWJUUMYQXNSUXJBXOSABCUXJDEFGHIXPWLUWNUXKUWJQZUXMUWSYBUWNUWJUXKUWNUWJ
+      UXAUXJPZUXKUWNUWMUWJUXQQUXEUWJUUMYQXQSUWNUXAUULUXJUXFXRWAXSUXPUXLUWPUXPUX
+      KUWJUVIUVIUXPWCUXPUVIYCXTYASYDVJUWOUWPYEWFUWKUWQYBUWNUWJUVQUVIYFTYGYHUAUU
+      NUWFYIWFWAUUKUUOWGWHYJ $.
+  $}
+
+  ${
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  The parts of ` L ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopss $p |- ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) ) /\ ( dom
+        D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B )
+        ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0
+        ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\ E = ( q
+        e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p ) >. e.
+        dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. , 0
+        >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0 ,
+        ( 2nd ` z ) >. , 0 >. ) ) ) ) -> ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. ,
+        0 >. >. } C_ L /\ E C_ L /\ ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |->
+        <. <. 0 , ( 2nd ` z ) >. , 0 >. ) C_ L ) ) $=
+      ( wcel cfv cc0 co cxp wss c1 c2nd cop c1st a1i ctm cn c3 cuz w3a cdm cfzo
+      cn0 crn cneg ctp wa cdif cv cmpt cun wceq cmin crab caddc csn ssun1 sstrd
+      simp3 syl sseqtrrd ssun2 3jca ) CUAJFUBJBUCUDKJUEZCUFZLFUGMZUHNOCUIVKLBUG
+      MZNZPUJLPUKNOULZECAVMVJUMFAUNQKZRLRUOUPUQZDHIUNZSKPURMVQQKREUFJIUHUHNUSHU
+      NZSKPURMVRQKREKZSKZSKPUTMVTQKRVSQKRUOUQZGLPRPPRLRRVAZDUPZAFPUTMVAVLNLVORL
+      RUOZUPZUQZUEZUEZWBGODGOWDGOWHWBWEGWHWBWCWEWBWCOWHWBDVBTWCWEOWHWCWDVBTZVCW
+      HWGWFVIVNWGVDVPWAWFVDVEZVFWHDWEGWHDWCWEDWCOWHDWBVGTWIVCWJVFWHWDWEGWDWEOWH
+      WDWCVGTWJVFVH $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d F p q $.
+    $d H p $.
+    $d H z $.
+    $d L i $.
+    $d T i $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  On a tape with ` 1 ` under the head, ` L ` steps
+       from state 0 to state 1.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmlooptstep $p |- ( ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) ) /\
+        ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0
+        ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H
+        ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\
+        E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p )
+        >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) -
+        1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) ,
+        ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. ,
+        0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0
+        , ( 2nd ` z ) >. , 0 >. ) ) ) ) /\ T e. ( NN0 ^m ZZ ) /\ ( T ` 0 ) = 1
+        ) -> <. 0 , T >. ( TMStep ` L ) <. 1 , T >. ) $=
+      ( wcel cfv w3a cc0 co c1 cop wceq syl eqidd vi ctm cn c3 cuz cdm cfzo cn0
+      cxp wss crn cneg ctp wa cdif cv c2nd cmpt cun c1st cmin crab caddc csn cz
+      cmap cif ctmstep wbr cvv simp1 tmlooptm elex 0nn0 a1i simp2 3jca tmloopss
+      1nn0 0z simp1d dmss opex snid dmsnopg ax-mp eleq2i mpbir sseldd wb eqcomd
+      simp3 opeq12d eleq12d mpbid opeq2d fveq2d wfun tmfun funssfv syl3anc fvsn
+      id eqtrd jca tmstepbr tmtapeid biidd ifbieq12d mpteq2dv eqeq12d breq123d
+      ) CUBKGUCKBUDUELKMCUFZNGUGOZUHUIUJCUKXNNBUGOZUIZPULNPUMUIUJUNFCAXPXMUOGAU
+      PUQLZQNQURUSREIJUPZUTLPVAOXRUQLQFUFKJUHUHUIVBIUPZUTLPVAOXSUQLQFLZUTLZUTLP
+      VCOYAUQLQXTUQLQURRHNPQZPPQZNQZQVDZEUSAGPVCOVDXOUINXQQNQURZUSRMMZDUHVEVFOK
+      ZNDLZPRZMZNDQZPUAVEUAUPNVCOZNRZPYMDLZVGZURZQZHVHLZVIZYLPDQZYSVIZYKHVJKZNU
+      HKZYHMPUHKZUUENVEKZMNYIQZHUFZKZUUGHLZYDRZUNYTYKUUCUUDYHYKHUBKZUUCYKYGUULY
+      GYHYJVKZABCEFGHIJVLSZHUBVMSUUDYKVNVOYGYHYJVPZVQYKUUEUUEUUFUUEYKVSVOZUUPUU
+      FYKVTVOVQYKUUIUUKYKYBUUHKZUUIYKYEUFZUUHYBYKYEHUJZUURUUHUJYKUUSEHUJZYFHUJZ
+      YKYGUUSUUTUVAMUUMABCEFGHIJVRSWAZYEHWBSYBUURKZYKUVCYBYBVDZKYBNPWCZWDUURUVD
+      YBYDVJKUURUVDRYCNWCZYBYDVJWEWFWGWHVOZWIYKPYIRZUUQUUIWJYKYIPYGYHYJWLZWKUVH
+      YBUUGUUHUUHUVHNNPYIUVHNTUVHXCWMUVHUUHTWNSWOYKUUJYBHLZYDYKUUGYBHYKYIPNUVIW
+      PWQYKUVJYBYELZYDYKHWRZUUSUVCUVJUVKRYKUULUVLUUNHWSSUVBUVGYBHYEWTXAUVKYDRYK
+      YBYDUVEUVFXBVOXDXDXEHNPPDUANVJXFXAYKYQDRZYTUUBWJYKUAVEYNYIYOVGZURZDRZUVMY
+      KYHUVPUUODUAXGSYKYJUVPUVMWJUVIYJUVOYQDDYJUAVEUVNYPYJYNYNYIYOPYOYJYNXHYJXC
+      YJYOTXIXJYJDTXKSWOUVMYLYLYRUUAYSYSUVMYLTUVMYSTUVMPPYQDUVMPTUVMXCWMXLSWO
+      $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d F p q $.
+    $d H i $.
+    $d H p $.
+    $d H z $.
+    $d L i $.
+    $d U i $.
+    $d U z $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  From the state ` ( H + 1 ) ` on a tape with symbols
+       below ` B ` , ` L ` returns to state 0.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopretstep $p |- ( ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) )
+        /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0
+        ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H
+        ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\
+        E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p )
+        >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) -
+        1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) ,
+        ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. ,
+        0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0
+        , ( 2nd ` z ) >. , 0 >. ) ) ) ) /\ U e. ( ( 0 ..^ B ) ^m ZZ ) ) -> <. (
+        H + 1 ) , U >. ( TMStep ` L ) <. 0 , U >. ) $=
+      ( wcel cfv cc0 co cn0 c1 c2nd cop wceq syl vi ctm cn cuz w3a cdm cfzo cxp
+      c3 wss crn cneg ctp wa cdif cv cmpt cun c1st cmin crab caddc csn cmap cif
+      ctmstep wbr cvv simpl tmlooptm elex simp1 simp2 nnnn0 peano2nn0 nn0ex a1i
+      cz 0nn0 fzossnn0 mapss syl2anc simpr sseldd 3jca wf 0z ffvelcdmd elfzonn0
+      elmapi tmloopss simp3d dmss snidg opelxpi tmloopdmret eleqtrrd wfun tmfun
+      funssfv syl3anc opex eqidd id fveq12d opeq12d eqid fvmptg wb op2ndg mpbid
+      eqeq12d eqtrd jca tmstepbr tmtapeid breq123d ) CUBKZGUCKZBUIUDLKZUEZCUFZM
+      GUGNZOUHUJCUKYCMBUGNZUHZPULMPUMUHUJUNZFCAYEYBUOGAUPZQLZRMRUQURSEIJUPZUSLP
+      UTNYIQLRFUFKJOOUHVAIUPZUSLPUTNYJQLRFLZUSLZUSLPVBNYLQLRYKQLRUQSHMPRPPRMRRV
+      CZEURAGPVBNZVCZYDUHZMYHRZMRZUQZURSUEZUEZDYDVRVDNZKZUNZYNDRZMUAVRUAUPMVBNZ
+      MSMDLZUUFDLVEUQZRZHVFLZVGZUUEMDRZUUJVGZUUDHVHKZYNOKZDOVRVDNZKZUEMOKZUUGOK
+      ZMVRKZUEYNUUGRZHUFZKZUVAHLZMUUGRZMRZSZUNUUKUUDUUNUUOUUQUUDHUBKZUUNUUDUUAU
+      VHUUAUUCVIZABCEFGHIJVJTZHUBVKTUUDGOKZUUOUUDXSUVKUUDYAXSUUDUUAYAUVIYAYFYTV
+      LTXRXSXTVMTGVNTGVOTZUUDUUBUUPDUUDOVHKZYDOUJZUUBUUPUJUVMUUDVPVQUUDUURUVNUU
+      RUUDVSVQZMBVTTYDOVRVHWAWBUUAUUCWCZWDZWEUUDUURUUSUUTUVOUUDUUGYDKZUUSUUDVRY
+      DMDUUDUUCVRYDDWFUVPDYDVRWJTUUTUUDWGVQZWHZUUGBWITZUVSWEUUDUVCUVGUUDYSUFZUV
+      BUVAUUDYSHUJZUWBUVBUJUUDYMHUJZEHUJZUWCUUDUUAUWDUWEUWCUEUVIABCEFGHIJWKTWLZ
+      YSHWMTUUDUVAYPUWBUUDYNYOKZUVRUVAYPKZUUDUUOUWGUVLYNOWNTUVTYNUUGYOYDWOWBZUW
+      BYPSUUDABGWPVQWQZWDUUDUVDUVAYSLZUVFUUDHWRZUWCUVAUWBKUVDUWKSUUDUVHUWLUVJHW
+      STUWFUWJUVAHYSWTXAUUDUWKMUVAQLZRZMRZSZUWKUVFSZUUDUWHUWOVHKZUWPUWIUWRUUDUW
+      NMXBVQAUVAYRUWOYPVHYSYGUVASZYQUWNMMUWSMMYHUWMUWSMXCZUWSYGUVAQQUWSQXCUWSXD
+      XEXFUWTXFYSXGXHWBUUDUWMUUGSZUWPUWQXIUUDUUOUUSUXAUVLUWAYNUUGOOXJWBUXAUWKUW
+      KUWOUVFUXAUWKXCUXAUWNUVEMMUXAMMUWMUUGUXAMXCZUXAXDXFUXBXFXLTXKXMXNHYNMUUGD
+      UAMVHXOXAUUDUUHDSZUUKUUMXIUUDUUQUXCUVQDUAXPTUXCUUEUUEUUIUULUUJUUJUXCUUEXC
+      UXCUUJXCUXCMMUUHDUXCMXCUXCXDXFXQTXK $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d F p q $.
+    $d H p $.
+    $d H z $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  On a tape without ` 1 ` under the head, ` L ` halts
+       at state 0.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloophalt $p |- ( ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) ) /\ (
+        dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^
+        B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H ) X.
+        ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\ E =
+        ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p ) >.
+        e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. , 0
+        >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0 ,
+        ( 2nd ` z ) >. , 0 >. ) ) ) ) /\ T e. ( NN0 ^m ZZ ) /\ ( T ` 0 ) =/= 1
+        ) -> -. <. 0 , T >. e. dom ( TMStep ` L ) ) $=
+      ( wcel cfv cc0 co c1 c2nd cop wceq wn syl ctm cn cuz w3a cdm cfzo cn0 cxp
+      c3 wss crn cneg ctp wa cdif cv cmpt cun c1st cmin crab caddc csn cmap wne
+      cz ctmstep wo c0ex fvex op2nd simpr elsni fveq2d eqtr3d eqtrd simpl simp3
+      a1i 1ex neneqd pm2.65da simp1 tmloopdme0 jca ioran sylibr wb elun opelxp1
+      mtbird simp2 peano2nn nnne0 necomd tmloopdm eleq2d cvv tmlooptm elex 0nn0
+      tmstepdmel syl3anc ) CUAKZGUBKZBUIUCLKZUDZCUEZMGUFNZUGUHUJCUKXIMBUFNZUHZO
+      ULMOUMUHUJUNZFCAXKXHUOGAUPPLZQMQUQURREIJUPZUSLOUTNXNPLQFUEKJUGUGUHVAIUPZU
+      SLOUTNXOPLQFLZUSLZUSLOVBNXQPLQXPPLQUQRHMOQZOOQMQQVCEURAGOVBNZVCZXJUHZMXMQ
+      MQUQURRUDZUDZDUGVFVDNKZMDLZOVEZUDZMDQHVGLUEKZMYEQZHUEZKZYGYKYIXRVCZEUEZUR
+      ZYAURZKZYGYPYIYNKZYIYAKZVHZYGYQSZYRSZUNYSSYGYTUUAYGYQYIYLKZYIYMKZVHZYGUUB
+      SZUUCSZUNUUDSYGUUEUUFYGUUBYEORYGUUBUNZYEXRPLZOUUGYIPLZYEUUHUUIYERUUGMYEVI
+      MDVJVKVSUUGYIXRPUUGUUBYIXRRYGUUBVLYIXRVMTVNVOUUHORUUGMOVIVTVKVSVPUUGYEOUU
+      GYGYFYGUUBVQYCYDYFVRTWAWBYGYCUUFYCYDYFWCZABCYEEFGHIJWDTWEUUBUUCWFWGYQUUDW
+      HYGYIYLYMWIVSWKYGYRMXSRZYGYRUNZMXTKZUUKUULYRUUMYGYRVLMYEXTXJWJTMXSVMTUULM
+      XSUULXSMUULXSUBKZXSMVEUULXEUUNUULXGXEUULYCXGUULYGYCYGYRVQUUJTXGXLYBWCTXDX
+      EXFWLTGWMTXSWNTWOWAWBWEYQYRWFWGYPYSWHYGYIYNYAWIVSWKYGYJYOYIYGYCYJYORUUJAB
+      CEFGHIJWPTWQWKYGHWRKZMUGKZYDYHYKWHYGHUAKZUUOYGYCUUQUUJABCEFGHIJWSTHUAWTTU
+      UPYGXAVSYCYDYFWLHMDWRXBXCWK $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d F p q $.
+    $d H p $.
+    $d H z $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  A run of ` F ` gives a run of ` L ` with the states
+       increased by one.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopsh $p |- ( ( ( ( D e. TM /\ H e. NN /\ B e. ( ZZ>= ` 3 ) ) /\ (
+        dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^
+        B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e. ( ( ( 0 ..^ H ) X.
+        ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) /\ E =
+        ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 ) , ( 2nd ` p ) >.
+        e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <. ( ( 1st ` q ) - 1 )
+        , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( ( 1st ` q ) - 1 ) , (
+        2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. , <. <. 1 , 1 >. , 0
+        >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^ B ) ) |-> <. <. 0 ,
+        ( 2nd ` z ) >. , 0 >. ) ) ) ) /\ ( Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) /\
+        ( R e. NN0 /\ U e. ( NN0 ^m ZZ ) ) ) -> ( ( <. Q , T >. = <. R , U >.
+        \/ <. Q , T >. ( t* ` ( TMStep ` F ) ) <. R , U >. ) -> ( <. ( Q + 1 )
+        , T >. = <. ( R + 1 ) , U >. \/ <. ( Q + 1 ) , T >. ( t* ` ( TMStep ` L
+        ) ) <. ( R + 1 ) , U >. ) ) ) $=
+      ( wcel cfv cc0 co c1 cop syl ctm cn cuz w3a cdm cfzo cn0 cxp wss crn cneg
+      c3 ctp wa cdif cv c2nd cmpt cun wceq c1st cmin crab caddc cz cmap ctmstep
+      csn crtcl wbr wo simpl simp1 tmlooptm tmloopss simp2d simpr wb simp2 3jca
+      jca simp3 tmcm 1nn0 a1i tmshreach syl3anc mpbid tmreachss syl2anc ex ) CU
+      ANZJUBNZBULUCONZUDZCUEZPJUFQZUGUHUICUJWQPBUFQZUHZRUKPRUMUHUIUNZICAWSWPUOJ
+      AUPUQOZSPSURUSUTZHLMUPZVAORVBQXCUQOSIUENMUGUGUHVCLUPZVAORVBQXDUQOSIOZVAOZ
+      VAORVDQXFUQOSXEUQOSURUTZKPRSRRSPSSVHZHUSAJRVDQVHWRUHPXASPSURZUSUTZUDZUDZD
+      UGNFUGVEVFQZNUNZEUGNGXMNUNZUDZDFSZEGSZUTXQXRIVGOVIOVJVKZDRVDQFSZERVDQGSZU
+      TZXTYAKVGOVIOVJVKZXPXSUNZKUANZHKUIZUNYBXTYAHVGOVIOVJVKZYCYDYEYFYDXLYEYDXP
+      XLXPXSVLZXLXNXOVMTZABCHIJKLMVNTYDXHKUIZYFXIKUIZYDXLYJYFYKUDYIABCHIJKLMVOT
+      VPWAYDXSYGXPXSVQYDIUANZRUGNZXGUDXNXOXSYGVRYDYLYMXGYDWLWMUNZWTXBUDYLYDYNWT
+      XBYDWLWMYDWOWLYDXLWOYIWOWTXKVMTZWLWMWNVMTYDWOWMYOWLWMWNVSTWAYDXLWTYIWOWTX
+      KVSTYDXKXBYDXLXKYIWOWTXKWBTZXBXGXJVMTVTABCIJWCTYMYDWDWEYDXKXGYPXBXGXJVSTV
+      TYDXPXNYHXLXNXOVSTYDXPXOYHXLXNXOWBTIDEFGHRLMWFWGWHHKXTYAWIWJWK $.
+  $}
+
+  ${
+    $d B j l z $.
+    $d D i j k l q $.
+    $d D z j l $.
+    $d E j l $.
+    $d F j l p q $.
+    $d G i j k l q $.
+    $d G z j l $.
+    $d H j l p $.
+    $d H z j l $.
+    $d K i j k l q $.
+    $d L j k l $.
+    $d X i j k l q $.
+    $d X z j l $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  If ` D ` carries out ` G ` and the top entry of a
+       stack ` X ` in the domain of ` G ` is not zero, then ` L ` started at
+       state 0 on a tape representing ` X ` reaches state 0 on a tape
+       representing ` ( G `` X ) ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopround $p |- ( ( ( D TMReal G /\ ( ( D e. TM /\ H e. NN /\ B e. (
+        ZZ>= ` 3 ) ) /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0
+        ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e.
+        ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >.
+        , 0 >. ) ) /\ E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 )
+        , ( 2nd ` p ) >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <.
+        ( ( 1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^
+        B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) ) ) ) ) /\ ( X e. NN0 /\ K
+        e. NN0 /\ A. i e. ( ZZ>= ` K ) ( X NCNth i ) = 0 ) /\ ( X e. dom G /\ (
+        NC1st ` X ) =/= 0 ) ) -> E. k e. NN0 ( A. i e. ( ZZ>= ` k ) ( ( G ` X )
+        NCNth i ) = 0 /\ ( <. 0 , ( X TMStk K ) >. = <. 0 , ( ( G ` X ) TMStk k
+        ) >. \/ <. 0 , ( X TMStk K ) >. ( t* ` ( TMStep ` L ) ) <. 0 , ( ( G `
+        X ) TMStk k ) >. ) ) ) $=
+      ( wcel cfv cc0 cn0 cop syl vl vj ctmreal wbr ctm cn c3 cuz w3a cdm co cxp
+      cfzo wss crn c1 cneg ctp wa cdif cv c2nd cmpt cun wceq c1st cmin crab csn
+      caddc cncnth wral cnc1st wne ctmstk ctmstep crtcl wo wn simp1 simpl simp2
+      wrex simp3 tmrealdef syl3anc biidd eqidd opeq12d eqeq12d breq123d orbi12d
+      eleq12d notbid 3anbi123d fveq12d raleqbidv oveq123d cbvrex2vw sylib simpr
+      id cz tmreallemstknn0 syl2anc tmreallemhd mpbird tmlooptstep tmreach1 jca
+      cmap wb 3jca tmreallemstkk tmcmhalt simpld cvv ovex a1i op2ndg mpbid 0nn0
+      nnnn0 tmrealfv tmloopsh 0p1e1 tmreachtr tmloopretstep tmreachstep anbi12d
+      wi mpd rspcev ex rexlimdvva ) CHUCUDZCUEOZIUFOZBUGUHPOZUIZCUJZQIUMUKZRULU
+      NCUOUUBQBUMUKZULZUPUQQUPURULUNUSZGCAUUDUUAUTIAVAVBPZSQSVCVDVEZFMNVAZVFPUP
+      VGUKUUHVBPSGUJONRRULVHMVAZVFPUPVGUKUUIVBPSGPZVFPZVFPUPVJUKUUKVBPSUUJVBPSV
+      CVEZKQUPSUPUPSQSSVIFVDAIUPVJUKZVIUUCULQUUFSQSVCVDVEZUIZUIZUSZLROZJROZLDVA
+      ZVKUKQVEDJUHPVLZUIZLHUJOZLVMPQVNZUSZUIZLHPZUUTVKUKQVEZDUAVAZUHPZVLZQLJVOU
+      KZSZUBVAZUVGUVIVOUKZSZVEZUVMUVPCVPPZVQPZUDZVRZUVPUVRUJZOZVSZUIZUARWCUBRWC
+      ZUVHDEVAZUHPZVLZUVMQUVGUWGVOUKZSZVEZUVMUWKKVPPZVQPZUDZVRZUSZERWCZUVFUWIUV
+      MUUIUWJSZVEZUVMUWSUVSUDZVRZUWSUWBOZVSZUIZERWCMRWCZUWFUVFYPUVBUVCUXFUVFUUQ
+      YPUUQUVBUVEVTZYPUUPWATZUUQUVBUVEWBZUVFUVEUVCUUQUVBUVEWDZUVCUVDWATZLCDEHJM
+      WEWFUXEUWEUWIUVMUVNUWJSZVEZUVMUXLUVSUDZVRZUXLUWBOZVSZUIMEUBUARRUUIUVNVEZU
+      WIUWIUXBUXOUXDUXQUXRUWIWGUXRUWTUXMUXAUXNUXRUVMUVMUWSUXLUXRUVMWHZUXRUUIUVN
+      UWJUWJUXRXBUXRUWJWHWIZWJUXRUVMUVMUWSUXLUVSUVSUXSUXRUVSWHUXTWKWLUXRUXCUXPU
+      XRUWSUXLUWBUWBUXTUXRUWBWHWMWNWOUWGUVIVEZUWIUVKUXOUWAUXQUWDUYAUVHUVHDUWHUV
+      JUYAUWGUVIUHUHUYAUHWHUYAXBZWPUYAUVHWGWQZUYAUXMUVQUXNUVTUYAUVMUVMUXLUVPUYA
+      UVMWHZUYAUVNUVNUWJUVOUYAUVNWHUYAUVGUVGUWGUVIVOVOUYAVOWHUYAUVGWHUYBWRZWIZW
+      JUYAUVMUVMUXLUVPUVSUVSUYDUYAUVSWHUYFWKWLUYAUXPUWCUYAUXLUVPUWBUWBUYFUYAUWB
+      WHWMWNWOWSWTUVFUWEUWRUBUARRUVFUVNROZUVIROZUSZUSZUWEUWRUYJUWEUSZUYHUVKUVMQ
+      UVOSZVEZUVMUYLUWNUDZVRZUSZUWRUYKUYIUYHUYKUYJUYIUYJUWEWAZUVFUYIXATZUYGUYHX
+      ATZUYKUVKUYOUYKUWEUVKUYJUWEXAZUVKUWAUWDVTTUYKUVMUUMUVOSZVEUVMVUAUWNUDVRZV
+      UAUYLUWMUDZUYOUYKUVMUPUVLSZVEUVMVUDUWNUDVRZVUDVUAVEZVUDVUAUWNUDZVRZVUBUYK
+      UVMVUDUWMUDZVUEUYKUVFVUIUYKUYJUVFUYQUVFUYIWATZUVFUUPUVLRXCXKUKZOZQUVLPUPV
+      EZVUIUVFUUQUUPUXGYPUUPXAZTZUVFUURUUSVULUVFUVBUURUXIUURUUSUVAVTTZUVFUVBUUS
+      UXIUURUUSUVAWBTZLJXDXEZUVFVUMUVDUVFUVEUVDUXJUVCUVDXATUVFUVBVUMUVDXLUXILDJ
+      XFTXGABCUVLFGIKMNXHWFTKUVMVUDXITUYKQUPVJUKZUVLSZVUAVEZVUTVUAUWNUDZVRZVUHU
+      YKUVMIUVOSZVEZUVMVVDGVPPZVQPZUDZVRZVVCUYKUVMIUVPVBPZSZVEZUVMVVKVVGUDZVRZV
+      VIUYKVVNVVKVVFUJOVSZUYKYQYRUSZUUEUUGUIUVLUUCXCXKUKZOZUWAUWDUIVVNVVOUSUYKV
+      VPUUEUUGUYKYQYRUYKYTYQUYKUUPYTUYKUUQUUPUYKUVFUUQVUJUXGTVUNTZYTUUEUUOVTZTZ
+      YQYRYSVTTUYKYTYRVWAYQYRYSWBTZXJUYKUUPUUEVVSYTUUEUUOWBTUYKUUOUUGUYKUUPUUOV
+      VSYTUUEUUOWDTUUGUULUUNVTTXMUYKVVRUWAUWDUYKUVFVVRVUJUVFUURUUSYSVVRVUPVUQUV
+      FYTYSUVFUUPYTVUOVVTTYQYRYSWDTZLBJXNWFTUYKUWEUWAUYTUVKUWAUWDWBTUYKUWEUWDUY
+      TUVKUWAUWDWDTXMABCUVLGIUVPXOXEXPUYKVVJUVOVEZVVNVVIXLUYKUYGUVOXQOZVWDUYKUY
+      IUYGUYRUYGUYHWATVWEUYKUVGUVIVOXRXSUVNUVORXQXTXEVWDVVLVVEVVMVVHVWDUVMUVMVV
+      KVVDVWDUVMWHZVWDIIVVJUVOVWDIWHVWDXBWIZWJVWDUVMUVMVVKVVDVVGVVGVWFVWDVVGWHV
+      WGWKWLTYAUYKUUPQROZVULUSIROZUVOVUKOZUSVVIVVCYKVVSUYKVWHVULVWHUYKYBXSUYKUV
+      FVULVUJVURTXJUYKVWIVWJUYKYRVWIVWBIYCTUYKUVGROZUYHVWJUYKUVFVWKVUJUVFYPUURU
+      VCVWKUXHVUPUXKLCHYDWFTZUYSUVGUVIXDXEXJABCQIUVLUVOFGIKMNYEWFYLUYKVUSUPVEZV
+      VCVUHXLVWMUYKYFXSVWMVVAVUFVVBVUGVWMVUTVUDVUAVUAVWMVUSUPUVLUVLVWMXBVWMUVLW
+      HWIZVWMVUAWHZWJVWMVUTVUDVUAVUAUWNUWNVWNVWMUWNWHVWOWKWLTYAKUVMVUDVUAYGXEUY
+      KUUPUVOVVQOZVUCVVSUYKVWKUYHYSVWPVWLUYSUYKUVFYSVUJVWCTUVGBUVIXNWFABCUVOFGI
+      KMNYHXEKUVMVUAUYLYIXEXJUWQUYPEUVIRUYAUWIUVKUWPUYOUYCUYAUWLUYMUWOUYNUYAUVM
+      UVMUWKUYLUYDUYAQQUWJUVOUYAQWHUYEWIZWJUYAUVMUVMUWKUYLUWNUWNUYDUYAUWNWHVWQW
+      KWLYJYMXEYNYOYL $.
+  $}
+
+  ${
+    $d B a b j l y z $.
+    $d C a b i j k l q y $.
+    $d C x a b i j k l y $.
+    $d D a b i j k l q y $.
+    $d D z a b j l y $.
+    $d E a b j l y $.
+    $d F a b j l p q y $.
+    $d G a b i j k l q y $.
+    $d G x a b i j k l y $.
+    $d G z a b j l y $.
+    $d H a b j l p y $.
+    $d H z a b j l y $.
+    $d L a b j k l q y $.
+    $d L x a b j k l y $.
+    $d M a b i j k l q y $.
+    $d M x a b i j k l y $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  If ` D ` carries out ` G ` , then ` L ` started on
+       a tape representing a stack ` C ` in the domain of ` ( stkWhile `` G ) `
+       halts on a tape representing its value.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopdef $p |- ( ( ( D TMReal G /\ ( ( D e. TM /\ H e. NN /\ B e. (
+        ZZ>= ` 3 ) ) /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0
+        ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e.
+        ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >.
+        , 0 >. ) ) /\ E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 )
+        , ( 2nd ` p ) >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <.
+        ( ( 1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^
+        B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) ) ) ) ) /\ ( C e. NN0 /\ M
+        e. NN0 /\ A. i e. ( ZZ>= ` M ) ( C NCNth i ) = 0 ) /\ C e. dom (
+        stkWhile ` G ) ) -> E. q e. NN0 E. k e. NN0 ( A. i e. ( ZZ>= ` k ) ( (
+        ( stkWhile ` G ) ` C ) NCNth i ) = 0 /\ ( <. 0 , ( C TMStk M ) >. = <.
+        q , ( ( ( stkWhile ` G ) ` C ) TMStk k ) >. \/ <. 0 , ( C TMStk M ) >.
+        ( t* ` ( TMStep ` L ) ) <. q , ( ( ( stkWhile ` G ) ` C ) TMStk k ) >.
+        ) /\ -. <. q , ( ( ( stkWhile ` G ) ` C ) TMStk k ) >. e. dom ( TMStep
+        ` L ) ) ) $=
+      ( cc0 cn0 wceq ctmstk syl eqidd vy vl vx va vb vj ctmreal wbr ctm wcel cn
+      c3 cuz cfv w3a cdm cfzo co cxp wss crn c1 cneg ctp cdif c2nd cop cmpt cun
+      wa cv c1st cmin crab caddc csn cncnth wral cstkwhile wex ctmstep crtcl wo
+      wn wrex simp3 cvv wb simp2 simp1 elex eldmg mpbid cnc1st wne cres wrel wi
+      wal simpl tmrealv simprd resexg relres a1i simpr oveq123d eqeq12d ralbidv
+      jca id opeq12d breq123d orbi12d anbi12d rexbidv elrab sylib fveq12d biidd
+      raleqbidv cbvrexvw simpld 3jca vex brres breldmg syl3anc neeq12d tmrealfv
+      tmloopround syl2anc rspcev sylibr eleq12d rexlimdva mpd notbid 3anbi123d
+      ex tmreachtr tmreallemfvbr ralrimiva tmreachrefl tmreallemswbr rtrclorinv
+      alrimiv 0nn0 cz cmap tmreallemstknn0 tmreallemhd mtbird neqned tmloophalt
+      nne wfun tmreallemswfun funbrfv eqcomd rspc2ev exlimdv ) DIUGUHZDUIUJJUKU
+      JBULUMUNUJUODUPZOJUQURZPUSUTDVAUVEOBUQURZUSZVBVCOVBVDUSUTVJHDAUVGUVDVEJAV
+      KZVFUNZVGOVGVHVIQGMNVKZVLUNVBVMURUVJVFUNVGHUPUJNPPUSVNMVKZVLUNVBVMURUVKVF
+      UNVGHUNZVLUNZVLUNVBVOURUVMVFUNVGUVLVFUNVGVHQKOVBVGVBVBVGOVGVGVPGVIAJVBVOU
+      RVPUVFUSOUVIVGOVGVHVIQUOUOZVJZCPUJZLPUJZCEVKZVQURZOQZELUMUNZVRZUOZCIVSUNZ
+      UPUJZUOZCUAVKZUWDUHZUAVTZCUWDUNZUVRVQURZOQZEFVKZUMUNZVRZOCLRURZVGZUVKUWJU
+      WMRURZVGZQZUWQUWSKWAUNZWBUNZUHZWCZUWSUXAUPZUJZWDZUOZFPWEMPWEZUWFUWEUWIUVO
+      UWCUWEWFUWFCWGUJZUWEUWIWHUWFUVPUXJUWFUWCUVPUVOUWCUWEWIZUVPUVQUWBWJZSCPWKS
+      UACUWDWGWLSWMUWFUWHUXIUAUWFUWHUXIUWFUWHVJZUWGUVRVQURZOQZEUBVKZUMUNZVRZUWQ
+      OUWGUXPRURZVGZQZUWQUXTUXBUHZWCZVJZUBPWEZUXIUXMUXOEUWNVRZUWQOUWGUWMRURZVGZ
+      QZUWQUYHUXBUHZWCZVJZFPWEZUYEUXMUWGPUJZUYMUXMUWGUCVKZUVRVQURZOQZEUWNVRZUWQ
+      OUYOUWMRURZVGZQZUWQUYTUXBUHZWCZVJZFPWEZUCPVNZUJZUYNUYMVJUXMIUVHWNUNZOWOZA
+      PVNZWPZWGUJZVUKWQZVJUDVKZUEVKZVUKUHZVUOVUFUJZWRZUEWSZUDVUFVRCVUFUJZCUWGQC
+      UWGVUKWBUNUHWCZVJVUGUXMVULVUMUXMIWGUJZVULUXMUWFVVBUWFUWHWTZUWFDWGUJZVVBUW
+      FUVCVVDVVBVJUWFUVOUVCUVOUWCUWEWJZUVCUVNWTZSDIXASXBSZIVUJWGXCSVUMUXMIVUJXD
+      XEXJUXMVUSUDVUFUXMVUNVUFUJZVJZVURUEVVIVUPVUQVVIVUPVJZVUNUVRVQURZOQZEUFVKZ
+      UMUNZVRZUWQOVUNVVMRURZVGZQZUWQVVQUXBUHZWCZVJZUFPWEZVUQVVJVVLEUWNVRZUWQOVU
+      NUWMRURZVGZQZUWQVWEUXBUHZWCZVJZFPWEZVWBVVJVUNPUJZVWJVVJVVHVWKVWJVJVVJVVIV
+      VHVVIVUPWTZUXMVVHXFSVUEVWJUCVUNPUYOVUNQZVUDVWIFPVWMUYRVWCVUCVWHVWMUYQVVLE
+      UWNVWMUYPVVKOOVWMUYOVUNUVRUVRVQVQVWMVQTVWMXKZVWMUVRTXGVWMOTZXHXIVWMVUAVWF
+      VUBVWGVWMUWQUWQUYTVWEVWMUWQTZVWMOOUYSVWDVWOVWMUYOVUNUWMUWMRRVWMRTVWNVWMUW
+      MTXGXLZXHVWMUWQUWQUYTVWEUXBUXBVWPVWMUXBTVWQXMXNXOXPXQXRZXBVWIVWAFUFPUWMVV
+      MQZVWCVVOVWHVVTVWSVVLVVLEUWNVVNVWSUWMVVMUMUMVWSUMTVWSXKZXSVWSVVLXTYAVWSVW
+      FVVRVWGVVSVWSUWQUWQVWEVVQVWSUWQTZVWSOOVWDVVPVWSOTVWSVUNVUNUWMVVMRRVWSRTVW
+      SVUNTVWTXGXLZXHVWSUWQUWQVWEVVQUXBUXBVXAVWSUXBTVXBXMXNXOYBXRVVJVWAVUQUFPVV
+      JVVMPUJZVJZVWAVUQVXDVWAVJZVUNIUNZUVRVQURZOQZEUXQVRZVVQOVXFUXPRURZVGZQZVVQ
+      VXKUXBUHZWCZVJZUBPWEZVUQVXEVXHEUWNVRZVVQOVXFUWMRURZVGZQZVVQVXSUXBUHZWCZVJ
+      ZFPWEZVXPVXEUVOVWKVXCVVOUOVUNIUPUJZVUNWNUNZOWOZVJVYDVXEUWFUVOVXEUXMUWFVXE
+      VVIUXMVXEVVJVVIVXEVXDVVJVXDVWAWTZVVJVXCWTZSZVWLSUXMVVHWTZSVVCSVVESVXEVWKV
+      XCVVOVXEVVJVWKVYJVVJVWKVWJVWRYCZSVXEVXDVXCVYHVVJVXCXFSVXEVWAVVOVXDVWAXFZV
+      VOVVTWTSYDVXEVYEVYGVXEVVJVYEVYJVVJVWKVUOWGUJZVUNVUOIUHZVYEVYLVYNVVJUEYEXE
+      ZVVJVUNVUJUJZVYOVVJVUPVYQVYOVJZVVIVUPXFVVJVYNVUPVYRWHVYPVUJVUNVUOIWGYFSWM
+      ZXBZVUNVUOPWGIYGYHZSVXEVVJVYGVYJVVJVWKVYGVVJVYQVWKVYGVJVVJVYQVYOVYSYCVUIV
+      YGAVUNPUVHVUNQZVUHVYFOOWUBUVHVUNWNWNWUBWNTWUBXKXSWUBOTYIXQXRXBSXJABDEFGHI
+      JVVMKVUNMNYKYHVYCVXOFUBPUWMUXPQZVXQVXIVYBVXNWUCVXHVXHEUWNUXQWUCUWMUXPUMUM
+      WUCUMTWUCXKZXSZWUCVXHXTYAZWUCVXTVXLVYAVXMWUCVVQVVQVXSVXKWUCVVQTZWUCOOVXRV
+      XJWUCOTZWUCVXFVXFUWMUXPRRWUCRTZWUCVXFTWUDXGXLZXHWUCVVQVVQVXSVXKUXBUXBWUGW
+      UCUXBTZWUJXMXNXOYBXRVXEVXOVUQUBPVXEUXPPUJZVJZVXOVUQWUMVXOVJZVXFVUFUJZVUQW
+      UNVXFPUJZVXQUWQVXSQZUWQVXSUXBUHZWCZVJZFPWEZVJWUOWUNWUPWVAWUNVVJWUPWUNVXDV
+      VJWUNVXEVXDWUNWUMVXEWUMVXOWTZVXEWULWTSZVYHSVYISZVVJUVCVWKVYEWUPVVJUVOUVCV
+      VJUWFUVOVVJUXMUWFVVJVVIUXMVWLVYKSVVCSVVESVVFSZVYLWUAVUNDIYJYHSWUNWULVXIUW
+      QVXKQZUWQVXKUXBUHZWCZVJZWVAWUNWUMWULWVBVXEWULXFSWUNVXIWVHWUNVXOVXIWUMVXOX
+      FZVXIVXNWTSWUNVVTVXNWVHWUNVWAVVTWUNVXEVWAWVCVYMSVVOVVTXFSWUNVXOVXNWVJVXIV
+      XNXFSKUWQVVQVXKUUAYLXJWUTWVIFUXPPWUCVXQVXIWUSWVHWUFWUCWUQWVFWURWVGWUCUWQU
+      WQVXSVXKWUCUWQTZWUJXHWUCUWQUWQVXSVXKUXBUXBWVKWUKWUJXMXNXOYMYLXJVUEWVAUCVX
+      FPUYOVXFQZVUDWUTFPWVLUYRVXQVUCWUSWVLUYQVXHEUWNWVLUYPVXGOOWVLUYOVXFUVRUVRV
+      QVQWVLVQTWVLXKZWVLUVRTXGWVLOTZXHXIWVLVUAWUQVUBWURWVLUWQUWQUYTVXSWVLUWQTZW
+      VLOOUYSVXRWVNWVLUYOVXFUWMUWMRRWVLRTWVMWVLUWMTXGXLZXHWVLUWQUWQUYTVXSUXBUXB
+      WVOWVLUXBTWVPXMXNXOXPXQYNWUNVXFVUOQZWUOVUQWHWUNVVJWVQWVDVVJUVCVWKVYOWVQWV
+      EVYLVYTUEVUNDIUUBYHSWVQVXFVUOVUFVUFWVQXKWVQVUFTYOSWMYTYPYQYTYPYQYTUUGUUCU
+      XMVUTVVAUXMUVPUVTEUWNVRZUWQOCUWMRURZVGZQZUWQWVTUXBUHZWCZVJZFPWEZVJVUTUXMU
+      VPWWEUXMUWCUVPUXMUWFUWCVVCUXKSZUXLSUXMUVQUWBUWQUWQQZUWQUWQUXBUHZWCZVJZWWE
+      UXMUWCUVQWWFUVPUVQUWBWISUXMUWBWWIUXMUWCUWBWWFUVPUVQUWBWFSWWIUXMKUWQUUDXEX
+      JWWDWWJFLPUWMLQZWVRUWBWWCWWIWWKUVTUVTEUWNUWAWWKUWMLUMUMWWKUMTWWKXKZXSWWKU
+      VTXTYAWWKWWAWWGWWBWWHWWKUWQUWQWVTUWQWWKUWQTZWWKOOWVSUWPWWKOTWWKCCUWMLRRWW
+      KRTWWKCTWWLXGXLZXHWWKUWQUWQWVTUWQUXBUXBWWMWWKUXBTWWNXMXNXOYMYLXJVUEWWEUCC
+      PUYOCQZVUDWWDFPWWOUYRWVRVUCWWCWWOUYQUVTEUWNWWOUYPUVSOOWWOUYOCUVRUVRVQVQWW
+      OVQTWWOXKZWWOUVRTXGWWOOTZXHXIWWOVUAWWAVUBWWBWWOUWQUWQUYTWVTWWOUWQTZWWOOOU
+      YSWVSWWQWWOUYOCUWMUWMRRWWORTWWPWWOUWMTXGXLZXHWWOUWQUWQUYTWVTUXBUXBWWRWWOU
+      XBTWWSXMXNXOXPXQYNUXMVVAUWGWNUNZOQZUXMUVPUYNVJZVVAWXAVJZUXMUWHWXBWXCVJZUW
+      FUWHXFZUXMVVBUWHWXDWHVVGACUWGIWGUUESWMZXBZYCXJUDUECUWGVUFVUKWGUUFYHVUEUYM
+      UCUWGPUYOUWGQZVUDUYLFPWXHUYRUYFVUCUYKWXHUYQUXOEUWNWXHUYPUXNOOWXHUYOUWGUVR
+      UVRVQVQWXHVQTWXHXKZWXHUVRTXGWXHOTZXHXIWXHVUAUYIVUBUYJWXHUWQUWQUYTUYHWXHUW
+      QTZWXHOOUYSUYGWXJWXHUYOUWGUWMUWMRRWXHRTWXIWXHUWMTXGXLZXHWXHUWQUWQUYTUYHUX
+      BUXBWXKWXHUXBTWXLXMXNXOXPXQXRXBUYLUYDFUBPWUCUYFUXRUYKUYCWUCUXOUXOEUWNUXQW
+      UEWUCUXOXTYAWUCUYIUYAUYJUYBWUCUWQUWQUYHUXTWVKWUCOOUYGUXSWUHWUCUWGUWGUWMUX
+      PRRWUIWUCUWGTWUDXGXLZXHWUCUWQUWQUYHUXTUXBUXBWVKWUKWXMXMXNXOYBXRUXMUYDUXIU
+      BPUXMWULVJZUYDUXIWXNUYDVJZOPUJZWULUWLEUXQVRZUWQOUWJUXPRURZVGZQZUWQWXSUXBU
+      HZWCZWXSUXEUJZWDZUOZUXIWXPWXOUUHXEWXOWXNWULWXNUYDWTZUXMWULXFSZWXOUXRUYCUX
+      TUXEUJZWDZUOZWYEWXOUXRUYCWYIWXOUYDUXRWXNUYDXFZUXRUYCWTSZWXOUYDUYCWYKUXRUY
+      CXFSWXOUVNUXSPUUIUUJURUJZOUXSUNZVBWOWYIWXOUVOUVNWXOUWFUVOWXOUXMUWFWXOWXNU
+      XMWYFUXMWULWTSZVVCSVVESUVCUVNXFSWXOUYNWULWYMWXOUXMUYNWYOUXMUVPUYNUXMWXBWX
+      CWXFYCXBSZWYGUWGUXPUUKYLWXOWYNVBWXOWYNVBQZWWTOWOZWXOWXAWYRWDWXOUXMWXAWYOU
+      XMVVAWXAWXGXBSWWTOUUPYNWXOUYNWULUXRUOWYQWYRWHWXOUYNWULUXRWYPWYGWYLYDUWGEU
+      XPUULSUUMUUNABDUXSGHJKMNUUOYHYDWXOUWGUWJQZWYJWYEWHWXOUWJUWGWXOUXMUWJUWGQZ
+      WYOUXMUWHWYTWXEUXMUWDUUQZUWHWYTWRUXMUVCXUAUXMUVOUVCUXMUWFUVOVVCVVESVVFSDI
+      UURSCUWGUWDUUSSYQSUUTWYSUXRWXQUYCWYBWYIWYDWYSUXOUWLEUXQWYSUXNUWKOOWYSUWGU
+      WJUVRUVRVQVQWYSVQTWYSXKZWYSUVRTXGWYSOTZXHXIWYSUYAWXTUYBWYAWYSUWQUWQUXTWXS
+      WYSUWQTZWYSOOUXSWXRXUCWYSUWGUWJUXPUXPRRWYSRTXUBWYSUXPTXGXLZXHWYSUWQUWQUXT
+      WXSUXBUXBXUDWYSUXBTXUEXMXNWYSWYHWYCWYSUXTWXSUXEUXEXUEWYSUXETYOYRYSSWMUXHW
+      YEUWOUWQOUWRVGZQZUWQXUFUXBUHZWCZXUFUXEUJZWDZUOMFOUXPPPUVKOQZUWOUWOUXDXUIU
+      XGXUKXULUWOXTXULUWTXUGUXCXUHXULUWQUWQUWSXUFXULUWQTZXULUVKOUWRUWRXULXKXULU
+      WRTXLZXHXULUWQUWQUWSXUFUXBUXBXUMXULUXBTXUNXMXNXULUXFXUJXULUWSXUFUXEUXEXUN
+      XULUXETYOYRYSWUCUWOWXQXUIWYBXUKWYDWUCUWLUWLEUWNUXQWUEWUCUWLXTYAWUCXUGWXTX
+      UHWYAWUCUWQUWQXUFWXSWVKWUCOOUWRWXRWUHWUCUWJUWJUWMUXPRRWUIWUCUWJTWUDXGXLZX
+      HWUCUWQUWQXUFWXSUXBUXBWVKWUKXUOXMXNWUCXUJWYCWUCXUFWXSUXEUXEXUOWUCUXETYOYR
+      YSUVAYHYTYPYQYTUVBYQ $.
+  $}
+
+  ${
+    $d B a b v y $.
+    $d B z a b y $.
+    $d C a b y $.
+    $d D a b v y $.
+    $d D z a b y $.
+    $d E y $.
+    $d F p q y $.
+    $d G a b y $.
+    $d H a b v y $.
+    $d H p y $.
+    $d H z a b y $.
+    $d L y $.
+    $d M y $.
+    $d X y $.
+    $d a f b i y $.
+    $d a h b i y $.
+    $d f v a b y $.
+    $d h v a b y $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  Lemma for ~ tmloopinv :  a configuration satisfying
+       the invariant of ~ tmloopinv at the test state is not halting, and its
+       successor satisfies the invariant.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopinv1 $p |- ( ( ( ( ( D TMReal G /\ ( ( D e. TM /\ H e. NN /\ B e.
+        ( ZZ>= ` 3 ) ) /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0
+        ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e.
+        ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >.
+        , 0 >. ) ) /\ E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 )
+        , ( 2nd ` p ) >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <.
+        ( ( 1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^
+        B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) ) ) ) ) /\ ( C e. NN0 /\ M
+        e. NN0 /\ A. i e. ( ZZ>= ` M ) ( C NCNth i ) = 0 ) /\ -. C e. dom (
+        stkWhile ` G ) ) /\ ( ( f e. NN0 /\ h e. NN0 /\ A. i e. ( ZZ>= ` h ) (
+        f NCNth i ) = 0 ) /\ ( C = f \/ C ( t* ` ( G |` { z e. NN0 | ( NC1st `
+        z ) =/= 0 } ) ) f ) ) ) /\ X = <. 0 , ( f TMStk h ) >. ) -> ( X e. dom
+        ( TMStep ` L ) /\ A. y ( X ( TMStep ` L ) y -> E. a E. b ( ( ( a e. NN0
+        /\ b e. NN0 /\ A. i e. ( ZZ>= ` b ) ( a NCNth i ) = 0 ) /\ ( C = a \/ C
+        ( t* ` ( G |` { z e. NN0 | ( NC1st ` z ) =/= 0 } ) ) a ) ) /\ ( y = <.
+        0 , ( a TMStk b ) >. \/ ( ( NC1st ` a ) =/= 0 /\ E. v ( ( <. 0 , ( a
+        TMStk b ) >. = v \/ <. 0 , ( a TMStk b ) >. ( t* ` ( TMStep ` D ) ) v )
+        /\ ( ( v e. ( ( 0 ..^ H ) X. ( ( 0 ..^ B ) ^m ZZ ) ) /\ y = <. ( ( 1st
+        ` v ) + 1 ) , ( 2nd ` v ) >. ) \/ ( -. v e. dom ( TMStep ` D ) /\ y =
+        <. ( H + 1 ) , ( 2nd ` v ) >. ) ) ) ) ) ) ) ) ) $=
+      ( ctmreal wbr ctm wcel cn c3 cuz cfv w3a cdm cc0 cfzo co cn0 cxp wss cneg
+      crn c1 ctp wa cdif c2nd cop cmpt cun wceq c1st cmin crab caddc csn cncnth
+      cv wral cstkwhile wn cnc1st wne cres crtcl wo ctmstk ctmstep cmap wex wal
+      cz wi cvv simpr a1i eqeltrd simpl syl simp1 simp2 tmreallemstknn0 syl2anc
+      jca wb tmrealv simprd tmreallemswbr mpbird breldmg syl3anc simp3 pm2.65da
+      neqned tmreallemhd tmlooptstep eqcomd id eqidd breq123d mpbid tmreachrefl
+      opex lbfzo0 tmreallemstkk opelxpi wfun tmstepfun mpd eqtr3d op1stg op2ndg
+      funbrfv 0nn0 oveq123d opeq12d eqeq12d 0p1e1 bitrd orbi12d eleq12d fveq12d
+      anbi12d vex orcd notbid spcegv raleqbidv 3anbi123d neeq12d exbidv spc2egv
+      olcd biidd ex alrimiv ) FLUAUBZFUCUDZMUEUDZDUFUGUHUDZUIZFUJZUKMULUMZUNUOU
+      PFURUUSUKDULUMZUOZUSUQUKUSUTUOUPVAZKFBUVAUURVBMBVNZVCUHZVDUKVDVEVFVGJQRVN
+      ZVHUHUSVIUMUVEVCUHVDKUJUDRUNUNUOVJQVNZVHUHUSVIUMUVFVCUHVDKUHZVHUHZVHUHUSV
+      KUMUVHVCUHVDUVGVCUHVDVEVGNUKUSVDUSUSVDUKVDVDVLJVFBMUSVKUMZVLUUTUOUKUVDVDU
+      KVDVEVFVGUIZUIZVAZEUNUDZOUNUDZEIVNZVMUMUKVGIOUGUHVOZUIZELVPUHZUJUDZVQZUIZ
+      GVNZUNUDZHVNZUNUDZUWBUVOVMUMZUKVGZIUWDUGUHZVOZUIZEUWBVGZEUWBLUVCVRUHUKVSB
+      UNVJVTWAUHZUBZWBZVAZVAZPUKUWBUWDWCUMZVDZVGZVAZPNWDUHZUJUDZPAVNZUXAUBZSVNZ
+      UNUDZTVNZUNUDZUXEUVOVMUMZUKVGZIUXGUGUHZVOZUIZEUXEVGZEUXEUWLUBZWBZVAZUXCUK
+      UXEUXGWCUMZVDZVGZUXEVRUHZUKVSZUXSCVNZVGZUXSUYCFWDUHZWAUHZUBZWBZUYCUUSUUTW
+      HWEUMZUOZUDZUXCUYCVHUHZUSVKUMZUYCVCUHZVDZVGZVAZUYCUYEUJZUDZVQZUXCUVIUYNVD
+      ZVGZVAZWBZVAZCWFZVAZWBZVAZTWFSWFZWIZAWGUWTPWJUDUSUWQVDZWJUDZPVULUXAUBZUXB
+      UWTPUWRWJUWPUWSWKZUWRWJUDZUWTUKUWQXSZWLWMVUMUWTUSUWQXSWLUWTUWRVULUXAUBZVU
+      NUWTUVKUWQUNWHWEUMZUDZUKUWQUHUSVGZVURUWTUVLUVKUWTUWAUVLUWTUWPUWAUWPUWSWNZ
+      UWAUWOWNZWOUVLUVQUVTWPZWOZUUMUVKWKZWOZUWTUWCUWEVUTUWTUWJUWCUWTUWOUWJUWTUW
+      PUWOVVBUWAUWOWKZWOUWJUWNWNZWOZUWCUWEUWIWPZWOZUWTUWJUWEVVJUWCUWEUWIWQWOZUW
+      BUWDWRWSZUWTVVAUWBVRUHZUKVSZUWTVVOUKUWTVVOUKVGZUVSUWTVVQVAZUVMUWCEUWBUVRU
+      BZUVSVVRUVQUVMVVRUWAUVQVVRUWPUWAVVRUWTUWPUWTVVQWNZVVBWOZVVCWOZUVLUVQUVTWQ
+      WOUVMUVNUVPWPWOZVVRUWJUWCVVRUWOUWJVVRUWPUWOVWAVVHWOZVVIWOVVKWOZVVRVVSUVMU
+      WCVAZUWNVVQVAZVAZVVRVWFVWGVVRUVMUWCVWCVWEWTVVRUWNVVQVVRUWOUWNVWDUWJUWNWKZ
+      WOUWTVVQWKWTWTVVRLWJUDZVVSVWHXAVVRUWTVWJVVTUWTFWJUDZVWJUWTUUMVWKVWJVAUWTU
+      VLUUMVVEUUMUVKWNWOFLXBWOXCWOBEUWBLWJXDWOXEEUWBUNUNUVRXFXGVVRUWAUVTVWBUVLU
+      VQUVTXHWOXIXJZUWTUWJVVAVVPXAVVJUWBIUWDXKWOXEBDFUWQJKMNQRXLXGUWTUWRPVGZVUR
+      VUNXAUWTPUWRVUOXMVWMUWRPVULVULUXAUXAVWMXNVWMUXAXOVWMVULXOXPWOXQZPVULWJWJU
+      XAXFXGUWTVUKAUWTUXDVUJUWTUXDVAZUWOUXCUWRVGZVVPUWRUYCVGZUWRUYCUYFUBZWBZVUD
+      VAZCWFZVAZWBZVAZVUJVWOUWOVXCVWOUWJUWNVWOUWOUWJVWOUWPUWOVWOUWTUWPUWTUXDWNZ
+      VVBWOZVVHWOZVVIWOVWOUWOUWNVXGVWIWOWTVWOVXBVWPVWOVVPVXAVWOUWTVVPVXEVWLWOVW
+      OUWRUWRVGZUWRUWRUYFUBZWBZUWRUYJUDZUXCUWRVHUHZUSVKUMZUWRVCUHZVDZVGZVAZUWRU
+      YRUDZVQZUXCUVIVXNVDZVGZVAZWBZVAZVXAVWOVXJVYCVXJVWOFUWRXRWLVWOVXQVYBVWOVXK
+      VXPVWOUKUUSUDZUWQUYIUDZVXKVWOVYEUUOVWOUUQUUOVWOUVKUUQVWOUVLUVKVWOUWAUVLVW
+      OUWPUWAVXFVVCWOVVDWOVVFWOUUQUVBUVJWPZWOUUNUUOUUPWQWOVYEUUOXAVWOMXTWLXEVWO
+      UWTVYFVXEUWTUWCUWEUUPVYFVVLVVMUWTUUQUUPUWTUVKUUQVVGVYGWOUUNUUOUUPXHWOUWBD
+      UWDYAXGWOUKUWQUUSUYIYBWSVWOVXPUXCVULVGZVWOPUXAUHZUXCVULVWOUXDVYIUXCVGZUWT
+      UXDWKVWOUXAYCZUXDVYJWIVYKVWONYDWLZPUXCUXAYIWOYEVWOVUNVYIVULVGZVWOUWTVUNVX
+      EVWNWOVWOVYKVUNVYMWIVYLPVULUXAYIWOYEYFVWOVXPUXCUKUSVKUMZUWQVDZVGZVYHVWOVX
+      LUKVGZVXNUWQVGZVAZVXPVYPXAVWOVYQVYRVWOUKUNUDZVUTVYQVYTVWOYJWLZVWOUWTVUTVX
+      EVVNWOZUKUWQUNVUSYGWSVWOVYTVUTVYRWUAWUBUKUWQUNVUSYHWSWTVYSUXCUXCVXOVYOVYS
+      UXCXOVYSVXMVYNVXNUWQVYSVXLUKUSUSVKVKVYSVKXOVYQVYRWNVYSUSXOYKVYQVYRWKYLYMW
+      OVWOVYNUSVGZVYPVYHXAWUCVWOYNWLWUCUXCUXCVYOVULWUCUXCXOWUCVYNUSUWQUWQWUCXNW
+      UCUWQXOYLYMWOYOXEWTUUAWTVWOVUPVYDVXAWIVUPVWOVUQWLVWTVYDCUWRWJUYCUWRVGZVWS
+      VXJVUDVYCWUDVWQVXHVWRVXIWUDUWRUWRUYCUWRWUDUWRXOZWUDXNZYMWUDUWRUWRUYCUWRUY
+      FUYFWUEWUDUYFXOWUFXPYPWUDUYQVXQVUCVYBWUDUYKVXKUYPVXPWUDUYCUWRUYJUYJWUFWUD
+      UYJXOYQWUDUXCUXCUYOVXOWUDUXCXOZWUDUYMVXMUYNVXNWUDUYLVXLUSUSVKVKWUDVKXOWUD
+      UYCUWRVHVHWUDVHXOWUFYRWUDUSXOYKWUDUYCUWRVCVCWUDVCXOWUFYRZYLYMYSWUDUYTVXSV
+      UBVYAWUDUYSVXRWUDUYCUWRUYRUYRWUFWUDUYRXOYQUUBWUDUXCUXCVUAVXTWUGWUDUVIUVIU
+      YNVXNWUDUVIXOWUHYLYMYSYPYSUUCWOYEWTUUIWTVWOUWBWJUDZUWDWJUDZVXDVUJWIWUIVWO
+      GYTWLWUJVWOHYTWLVUIVXDSTUWBUWDWJWJUXEUWBVGZUXGUWDVGZVAZUXQUWOVUHVXCWUMUXM
+      UWJUXPUWNWUMUXFUWCUXHUWEUXLUWIWUMUXEUWBUNUNWUKWULWNZWUMUNXOZYQWUMUXGUWDUN
+      UNWUKWULWKZWUOYQWUMUXJUWGIUXKUWHWUMUXGUWDUGUGWUMUGXOWUPYRWUMUXIUWFUKUKWUM
+      UXEUWBUVOUVOVMVMWUMVMXOWUNWUMUVOXOYKWUMUKXOZYMUUDUUEWUMUXNUWKUXOUWMWUMEEU
+      XEUWBWUMEXOZWUNYMWUMEEUXEUWBUWLUWLWURWUMUWLXOWUNXPYPYSWUMUXTVWPVUGVXBWUMU
+      XCUXCUXSUWRWUMUXCXOWUMUKUKUXRUWQWUQWUMUXEUWBUXGUWDWCWCWUMWCXOWUNWUPYKYLZY
+      MWUMUYBVVPVUFVXAWUMUYAVVOUKUKWUMUXEUWBVRVRWUMVRXOWUNYRWUQUUFWUMVUEVWTCWUM
+      UYHVWSVUDVUDWUMUYDVWQUYGVWRWUMUXSUWRUYCUYCWUSWUMUYCXOZYMWUMUXSUWRUYCUYCUY
+      FUYFWUSWUMUYFXOWUTXPYPWUMVUDUUJYSUUGYSYPYSUUHWSYEUUKUULWT $.
+  $}
+
+  ${
+    $d B a b v y $.
+    $d B z a b y $.
+    $d C a b y $.
+    $d D a b v y $.
+    $d D z a b y $.
+    $d E y $.
+    $d F p q y $.
+    $d F v y $.
+    $d G a b y $.
+    $d H a b v y $.
+    $d H p y $.
+    $d H z a b y $.
+    $d L y $.
+    $d M y $.
+    $d X y $.
+    $d a f b i y $.
+    $d a h b i y $.
+    $d f v a b y $.
+    $d h v a b y $.
+    $d o p q y $.
+    $d o v y $.
+    $d o z y $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  Lemma for ~ tmloopinv :  a configuration satisfying
+       the invariant of ~ tmloopinv inside a round, before the completed
+       machine halts, is not halting, and its successor satisfies the
+       invariant.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopinv2 $p |- ( ( ( ( ( D TMReal G /\ ( ( D e. TM /\ H e. NN /\ B e.
+        ( ZZ>= ` 3 ) ) /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0
+        ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e.
+        ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >.
+        , 0 >. ) ) /\ E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 )
+        , ( 2nd ` p ) >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <.
+        ( ( 1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^
+        B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) ) ) ) ) /\ ( C e. NN0 /\ M
+        e. NN0 /\ A. i e. ( ZZ>= ` M ) ( C NCNth i ) = 0 ) /\ -. C e. dom (
+        stkWhile ` G ) ) /\ ( ( f e. NN0 /\ h e. NN0 /\ A. i e. ( ZZ>= ` h ) (
+        f NCNth i ) = 0 ) /\ ( C = f \/ C ( t* ` ( G |` { z e. NN0 | ( NC1st `
+        z ) =/= 0 } ) ) f ) ) ) /\ ( ( NC1st ` f ) =/= 0 /\ ( ( <. 0 , ( f
+        TMStk h ) >. = o \/ <. 0 , ( f TMStk h ) >. ( t* ` ( TMStep ` D ) ) o )
+        /\ ( o e. ( ( 0 ..^ H ) X. ( ( 0 ..^ B ) ^m ZZ ) ) /\ X = <. ( ( 1st `
+        o ) + 1 ) , ( 2nd ` o ) >. ) ) ) ) -> ( X e. dom ( TMStep ` L ) /\ A. y
+        ( X ( TMStep ` L ) y -> E. a E. b ( ( ( a e. NN0 /\ b e. NN0 /\ A. i e.
+        ( ZZ>= ` b ) ( a NCNth i ) = 0 ) /\ ( C = a \/ C ( t* ` ( G |` { z e.
+        NN0 | ( NC1st ` z ) =/= 0 } ) ) a ) ) /\ ( y = <. 0 , ( a TMStk b ) >.
+        \/ ( ( NC1st ` a ) =/= 0 /\ E. v ( ( <. 0 , ( a TMStk b ) >. = v \/ <.
+        0 , ( a TMStk b ) >. ( t* ` ( TMStep ` D ) ) v ) /\ ( ( v e. ( ( 0 ..^
+        H ) X. ( ( 0 ..^ B ) ^m ZZ ) ) /\ y = <. ( ( 1st ` v ) + 1 ) , ( 2nd `
+        v ) >. ) \/ ( -. v e. dom ( TMStep ` D ) /\ y = <. ( H + 1 ) , ( 2nd `
+        v ) >. ) ) ) ) ) ) ) ) ) $=
+      ( ctmreal wbr ctm wcel cn c3 cuz cfv w3a cdm cc0 cfzo co cn0 cxp wss cneg
+      crn c1 ctp wa cdif c2nd cop cmpt cun wceq c1st cmin crab caddc csn cncnth
+      cv wral cstkwhile wn cnc1st wne cres crtcl wo ctmstk ctmstep cmap wex wal
+      cz wi cvv simpr syl opex a1i eqeltrd wfun tmstepfun simpl simp1 simp2 jca
+      simp3 3jca tmcmdmin syl2anc funfvop df-br sylibr 1st2nd2 tmstepcl breq12d
+      tmcm mpbid wb 1nn0 xp1st elfzonn0 nn0ex xp2nd syl3anc id breq123d funbrfv
+      mpd eqidd eqeq12d orbi12d eleq12d fveq12d oveq123d opeq12d anbi12d notbid
+      fvex spcegv fveq2d eqtrd olcd vex fzossnn0 mapss sseldd tmshstep tmlooptm
+      0nn0 tmloopss simp2d tmstepss ssbrd eqcomd breldmg tmreachstep orcd nnnn0
+      eqtr3d op1stg op2ndg tmcmstep2 mpjaodan raleqbidv 3anbi123d neeq12d biidd
+      exbidv spc2egv ex alrimiv ) FMUBUCZFUDUEZNUFUEZDUGUHUIUEZUJZFUKZULNUMUNZU
+      OUPUQFUSUVOULDUMUNZUPZUTURULUTVAUPUQVBZLFBUVQUVNVCNBVOZVDUIZVEULVEVFVGVHZ
+      KRSVOZVIUIUTVJUNUWBVDUIVELUKUESUOUOUPVKRVOZVIUIUTVJUNUWCVDUIVELUIZVIUIZVI
+      UIUTVLUNUWEVDUIVEUWDVDUIVEVFVHZOULUTVEUTUTVEULVEVEVMZKVGBNUTVLUNZVMUVPUPU
+      LUVTVEULVEVFZVGVHZUJZUJZVBZEUOUEPUOUEEIVOZVNUNULVHIPUHUIVPUJZEMVQUIUKUEVR
+      ZUJZGVOZUOUEZHVOZUOUEZUWRUWNVNUNZULVHZIUWTUHUIZVPZUJZEUWRVHZEUWRMUVSVSUIU
+      LVTBUOVKWAWBUIZUCZWCZVBZVBZUWRVSUIZULVTZULUWRUWTWDUNZVEZJVOZVHZUXPUXQFWEU
+      IZWBUIZUCZWCZUXQUVOUVPWIWFUNZUPZUEZQUXQVIUIZUTVLUNZUXQVDUIZVEZVHZVBZVBZVB
+      ZVBZQOWEUIZUKUEZQAVOZUYOUCZTVOZUOUEZUAVOZUOUEZUYSUWNVNUNZULVHZIVUAUHUIZVP
+      ZUJZEUYSVHZEUYSUXHUCZWCZVBZUYQULUYSVUAWDUNZVEZVHZUYSVSUIZULVTZVUMCVOZVHZV
+      UMVUQUXTUCZWCZVUQUYDUEZUYQVUQVIUIZUTVLUNZVUQVDUIZVEZVHZVBZVUQUXSUKZUEZVRZ
+      UYQUWHVVDVEZVHZVBZWCZVBZCWGZVBZWCZVBZUAWGTWGZWJZAWHUYNQWKUEUXQLWEUIZUIZVI
+      UIZUTVLUNZVWCVDUIZVEZWKUEZQVWGUYOUCZUYPUYNQUYIWKUYNUYKUYJUYNUYLUYKUYNUYMU
+      YLUXLUYMWLZUXNUYLWLWMZUYBUYKWLWMZUYEUYJWLWMZUYIWKUEUYNUYGUYHWNWOWPVWHUYNV
+      WEVWFWNWOUYNUYIVWGUYOUCZVWIUYNUYIVWGKWEUIZUCZVWNUYNUYFUYHVEZVWDVWFVEZVWBU
+      CZVWPUYNUXQVWCVWBUCZVWSUYNUXQVWCVEVWBUEZVWTUYNVWBWQZUXQVWBUKUEZVXAVXBUYNL
+      WRWOUYNUVJUVKVBZUVRUWAUJZUYEVXCUYNVXDUVRUWAUYNUVJUVKUYNUVMUVJUYNUWLUVMUYN
+      UWMUWLUYNUWQUWMUYNUXLUWQUXLUYMWSZUWQUXKWSZWMUWMUWOUWPWTZWMUVIUWLWLZWMZUVM
+      UVRUWKWTZWMZUVJUVKUVLWTZWMUYNUVMUVKVXLUVJUVKUVLXAZWMZXBUYNUWLUVRVXJUVMUVR
+      UWKXAZWMUYNUWKUWAUYNUWLUWKVXJUVMUVRUWKXCZWMZUWAUWFUWJWTZWMXDZUYNUYKUYEVWL
+      UYEUYJWSWMZBDFLNUXQXEXFZUXQVWBXGXFUXQVWCVWBXHXIZUYNUXQVWQVWCVWRVWBUYNUYEU
+      XQVWQVHVYAUXQUVOUYCXJWMUYNVWCUOUOWIWFUNZUPUEZVWCVWRVHUYNLUDUEZVXCVYEUYNVX
+      EVYFVXTBDFLNXMWMZVYBUXQLXKXFZVWCUOVYDXJWMXLXNUYNVYFUTUOUEZUWFUJUYFUOUEZUY
+      HVYDUEZVBVWDUOUEZVWFVYDUEZVBVWSVWPXOUYNVYFVYIUWFVYGVYIUYNXPWOUYNUWKUWFVXR
+      UWAUWFUWJXAWMXDUYNVYJVYKUYNUYFUVOUEZVYJUYNUYEVYNVYAUXQUVOUYCXQWMUYFNXRWMU
+      YNUYCVYDUYHUYNUOWKUEZUVPUOUQZUYCVYDUQVYOUYNXSWOUYNULUOUEZVYPVYQUYNUUFWOUL
+      DUUAWMUVPUOWIWKUUBXFUYNUYEUYHUYCUEVYAUXQUVOUYCXTWMUUCXBUYNVYLVYMUYNVYEVYL
+      VYHVWCUOVYDXQWMUYNVYEVYMVYHVWCUOVYDXTWMXBLUYFVWDUYHVWFKUTRSUUDYAXNUYNVWOU
+      YOUYIVWGUYNOUDUEZKOUQZVWOUYOUQUYNUWLVYRVXJBDFKLNORSUUEWMUYNUWGOUQZVYSUWIO
+      UQZUYNUWLVYTVYSWUAUJVXJBDFKLNORSUUGWMUUHKOUUIXFUUJYEUYNUYIQVHZVWNVWIXOUYN
+      QUYIVWMUUKWUBUYIQVWGVWGUYOUYOWUBYBWUBUYOYFWUBVWGYFYCWMXNZQVWGWKWKUYOUULYA
+      UYNVWAAUYNUYRVVTUYNUYRVBZUXKUYQUXPVHZUXNUXPVUQVHZUXPVUQUXTUCZWCZVVNVBZCWG
+      ZVBZWCZVBZVVTWUDUXKWULWUDUXFUXJWUDUXKUXFWUDUXLUXKWUDUYNUXLUYNUYRWSZVXFWMZ
+      UWQUXKWLWMZUXFUXJWSWMWUDUXKUXJWUPUXFUXJWLWMXBWUDWUKWUEWUDUXNWUJWUDUYNUXNW
+      UNUYNUYMUXNVWJUXNUYLWSWMWMWUDUXQVWCUXSUCZVWCUYDUEZVBZWUJUXQVVHUEZVRZVWCNU
+      YHVEZVHZVBZWUDWUSVBZUXPVWCVHZUXPVWCUXTUCZWCZWURUYQVWGVHZVBZVWCVVHUEZVRZUY
+      QUWHVWFVEZVHZVBZWCZVBZWUJWVEWVHWVPWVEUYBWUQWVHWVEUYNUYBWVEWUDUYNWUDWUSWSZ
+      WUNWMUYNUYLUYBVWKUYBUYKWSWMZWMWVEWUSWUQWUDWUSWLZWUQWURWSWMFUXPUXQVWCUUMXF
+      WVEWVJWVOWVEWURWVIWVEWUSWURWVTWUQWURWLWMWVEWUDWVIWVRWUDQUYOUIZUYQVWGWUDUY
+      RWWAUYQVHZUYNUYRWLWUDUYOWQZUYRWWBWJWWCWUDOWRWOZQUYQUYOYDWMYEWUDVWIWWAVWGV
+      HZWUDUYNVWIWUNWUCWMWUDWWCVWIWWEWJWWDQVWGUYOYDWMYEUUPZWMXBUUNXBWVEVWCWKUEZ
+      WVQWUJWJWWGWVEUXQVWBYOWOWUIWVQCVWCWKVUQVWCVHZWUHWVHVVNWVPWWHWUFWVFWUGWVGW
+      WHUXPUXPVUQVWCWWHUXPYFZWWHYBZYGWWHUXPUXPVUQVWCUXTUXTWWIWWHUXTYFWWJYCYHWWH
+      VVGWVJVVMWVOWWHVVAWURVVFWVIWWHVUQVWCUYDUYDWWJWWHUYDYFYIWWHUYQUYQVVEVWGWWH
+      UYQYFZWWHVVCVWEVVDVWFWWHVVBVWDUTUTVLVLWWHVLYFWWHVUQVWCVIVIWWHVIYFWWJYJWWH
+      UTYFYKWWHVUQVWCVDVDWWHVDYFWWJYJZYLYGYMWWHVVJWVLVVLWVNWWHVVIWVKWWHVUQVWCVV
+      HVVHWWJWWHVVHYFYIYNWWHUYQUYQVVKWVMWWKWWHUWHUWHVVDVWFWWHUWHYFWWLYLYGYMYHYM
+      YPWMYEWUDWVDVBZUYBUYEUYQUYIVHZVBZWVAUYQUWHUYHVEZVHZVBZWCZVBZWUJWWMUYBWWSW
+      WMUYNUYBWWMWUDUYNWUDWVDWSZWUNWMZWVSWMWWMWWRWWOWWMWVAWWQWWMWVDWVAWUDWVDWLZ
+      WVAWVCWSWMWWMWVIWWQWWMWUDWVIWXAWWFWMWWMVWDNVHZVWFUYHVHZVBZWVIWWQXOWWMWXDW
+      XEWWMVWDWVBVIUIZNWWMVWCWVBVIWWMWVDWVCWXCWVAWVCWLWMZYQWWMNUOUEZUYHWKUEZWXG
+      NVHWWMUYNWXIWXBUYNUVKWXIVXONUUOWMWMZWXJWWMUXQVDYOWOZNUYHUOWKUUQXFYRWWMVWF
+      WVBVDUIZUYHWWMVWCWVBVDWXHYQWWMWXIWXJWXMUYHVHWXKWXLNUYHUOWKUURXFYRXBWXFUYQ
+      UYQVWGWWPWXFUYQYFWXFVWEUWHVWFUYHWXFVWDNUTUTVLVLWXFVLYFWXDWXEWSWXFUTYFYKWX
+      DWXEWLYLYGWMXNXBYSXBWWMUXQWKUEZWWTWUJWJWXNWWMJYTWOWUIWWTCUXQWKVUQUXQVHZWU
+      HUYBVVNWWSWXOWUFUXRWUGUYAWXOUXPUXPVUQUXQWXOUXPYFZWXOYBZYGWXOUXPUXPVUQUXQU
+      XTUXTWXPWXOUXTYFWXQYCYHWXOVVGWWOVVMWWRWXOVVAUYEVVFWWNWXOVUQUXQUYDUYDWXQWX
+      OUYDYFYIWXOUYQUYQVVEUYIWXOUYQYFZWXOVVCUYGVVDUYHWXOVVBUYFUTUTVLVLWXOVLYFWX
+      OVUQUXQVIVIWXOVIYFWXQYJWXOUTYFYKWXOVUQUXQVDVDWXOVDYFWXQYJZYLYGYMWXOVVJWVA
+      VVLWWQWXOVVIWUTWXOVUQUXQVVHVVHWXQWXOVVHYFYIYNWXOUYQUYQVVKWWPWXRWXOUWHUWHV
+      VDUYHWXOUWHYFWXSYLYGYMYHYMYPWMYEWUDVXEUYEVWTVBWUSWVDWCWUDVXDUVRUWAWUDUVJU
+      VKWUDUVMUVJWUDUWLUVMWUDUWMUWLWUDUWQUWMWUDUXLUWQWUOVXGWMVXHWMVXIWMZVXKWMZV
+      XMWMWUDUVMUVKWYAVXNWMXBWUDUWLUVRWXTVXPWMWUDUWKUWAWUDUWLUWKWXTVXQWMVXSWMXD
+      WUDUYEVWTWUDUYNUYEWUNVYAWMWUDUYNVWTWUNVYCWMXBBDFLNVWCUXQUUSXFUUTXBYSXBWUD
+      UWRWKUEZUWTWKUEZWUMVVTWJWYBWUDGYTWOWYCWUDHYTWOVVSWUMTUAUWRUWTWKWKUYSUWRVH
+      ZVUAUWTVHZVBZVUKUXKVVRWULWYFVUGUXFVUJUXJWYFUYTUWSVUBUXAVUFUXEWYFUYSUWRUOU
+      OWYDWYEWSZWYFUOYFZYIWYFVUAUWTUOUOWYDWYEWLZWYHYIWYFVUDUXCIVUEUXDWYFVUAUWTU
+      HUHWYFUHYFWYIYJWYFVUCUXBULULWYFUYSUWRUWNUWNVNVNWYFVNYFWYGWYFUWNYFYKWYFULY
+      FZYGUVAUVBWYFVUHUXGVUIUXIWYFEEUYSUWRWYFEYFZWYGYGWYFEEUYSUWRUXHUXHWYKWYFUX
+      HYFWYGYCYHYMWYFVUNWUEVVQWUKWYFUYQUYQVUMUXPWYFUYQYFWYFULULVULUXOWYJWYFUYSU
+      WRVUAUWTWDWDWYFWDYFWYGWYIYKYLZYGWYFVUPUXNVVPWUJWYFVUOUXMULULWYFUYSUWRVSVS
+      WYFVSYFWYGYJWYJUVCWYFVVOWUICWYFVUTWUHVVNVVNWYFVURWUFVUSWUGWYFVUMUXPVUQVUQ
+      WYLWYFVUQYFZYGWYFVUMUXPVUQVUQUXTUXTWYLWYFUXTYFWYMYCYHWYFVVNUVDYMUVEYMYHYM
+      UVFXFYEUVGUVHXB $.
+  $}
+
+  ${
+    $d B a b j l y z $.
+    $d C a b j l y $.
+    $d D a b i j l y $.
+    $d D k i j l q $.
+    $d D z a b j l y $.
+    $d E j l y $.
+    $d F j l p q y $.
+    $d G a b i j l y $.
+    $d G k i j l q $.
+    $d G v a b j l $.
+    $d G z a b j l y $.
+    $d H a b j l y z $.
+    $d H p j l y $.
+    $d L j l y $.
+    $d M j l y $.
+    $d X j l y $.
+    $d a f b i j l y $.
+    $d f k i j l q $.
+    $d f v a b j l $.
+    $d f z a b j l y $.
+    $d h i j k l q $.
+    $d h y i j l q $.
+    $d j o l y $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  Lemma for ~ tmloopinv :  a configuration satisfying
+       the invariant of ~ tmloopinv at the return state is not halting, and its
+       successor satisfies the invariant.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopinv3 $p |- ( ( ( ( ( D TMReal G /\ ( ( D e. TM /\ H e. NN /\ B e.
+        ( ZZ>= ` 3 ) ) /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0
+        ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e.
+        ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >.
+        , 0 >. ) ) /\ E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 )
+        , ( 2nd ` p ) >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <.
+        ( ( 1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^
+        B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) ) ) ) ) /\ ( C e. NN0 /\ M
+        e. NN0 /\ A. i e. ( ZZ>= ` M ) ( C NCNth i ) = 0 ) /\ -. C e. dom (
+        stkWhile ` G ) ) /\ ( ( f e. NN0 /\ h e. NN0 /\ A. i e. ( ZZ>= ` h ) (
+        f NCNth i ) = 0 ) /\ ( C = f \/ C ( t* ` ( G |` { z e. NN0 | ( NC1st `
+        z ) =/= 0 } ) ) f ) ) ) /\ ( ( NC1st ` f ) =/= 0 /\ ( ( <. 0 , ( f
+        TMStk h ) >. = o \/ <. 0 , ( f TMStk h ) >. ( t* ` ( TMStep ` D ) ) o )
+        /\ ( -. o e. dom ( TMStep ` D ) /\ X = <. ( H + 1 ) , ( 2nd ` o ) >. )
+        ) ) ) -> ( X e. dom ( TMStep ` L ) /\ A. y ( X ( TMStep ` L ) y -> E. a
+        E. b ( ( ( a e. NN0 /\ b e. NN0 /\ A. i e. ( ZZ>= ` b ) ( a NCNth i ) =
+        0 ) /\ ( C = a \/ C ( t* ` ( G |` { z e. NN0 | ( NC1st ` z ) =/= 0 } )
+        ) a ) ) /\ ( y = <. 0 , ( a TMStk b ) >. \/ ( ( NC1st ` a ) =/= 0 /\ E.
+        v ( ( <. 0 , ( a TMStk b ) >. = v \/ <. 0 , ( a TMStk b ) >. ( t* ` (
+        TMStep ` D ) ) v ) /\ ( ( v e. ( ( 0 ..^ H ) X. ( ( 0 ..^ B ) ^m ZZ ) )
+        /\ y = <. ( ( 1st ` v ) + 1 ) , ( 2nd ` v ) >. ) \/ ( -. v e. dom (
+        TMStep ` D ) /\ y = <. ( H + 1 ) , ( 2nd ` v ) >. ) ) ) ) ) ) ) ) ) $=
+      ( vl vj vk ctmreal wbr ctm wcel cn c3 cuz cfv w3a cdm cc0 cfzo co cn0 cxp
+      wss crn c1 cneg ctp wa cdif cv c2nd cop cmpt cun wceq c1st cmin caddc csn
+      crab cncnth wral cstkwhile wn cnc1st cres crtcl wo ctmstk ctmstep wrex cz
+      wne cmap wex wi wal simpl syl simp1 simpr jca tmrealndef syl3anc pm2.65da
+      notnotrd tmrealdef biidd eqidd id opeq12d eqeq12d breq123d orbi12d notbid
+      eleq12d 3anbi123d fveq12d raleqbidv oveq123d cbvrex2vw sylib cvv wb simp2
+      simp3 tmreachhalt fveq2d ovex a1i op2ndg syl2anc eqtrd mpbid opex eqeltrd
+      tmrealfv tmreallemstkk neeq12d funbrfv mpd anbi12d ex eqcomd breldmg 3jca
+      tmloopretstep wrel tmrealv simprd resexg relres sylibr tmreallembrfv fvex
+      elrab brres mpbird rtrclorstep olcd wfun tmstepfun eqtr3d orcd vex exbidv
+      spc2egv alrimiv rexlimdvva ) FMUEUFZFUGUHZNUIUHZDUJUKULUHZUMZFUNZUONUPUQZ
+      URUSUTFVAUVMUODUPUQZUSZVBVCUOVBVDUSUTVEZLFBUVOUVLVFNBVGZVHULZVIUOVIVJVKVL
+      KRSVGZVMULVBVNUQUVSVHULVILUNUHSURURUSVQRVGZVMULVBVNUQUVTVHULVILULZVMULZVM
+      ULVBVOUQUWBVHULVIUWAVHULVIVJVLOUOVBVIVBVBVIUOVIVIVPKVKBNVBVOUQZVPUVNUSUOU
+      VRVIUOVIVJVKVLUMZUMZVEZEURUHPURUHEIVGZVRUQUOVLIPUKULVSUMZEMVTULUNUHWAZUMZ
+      GVGZURUHZHVGZURUHZUWKUWGVRUQUOVLIUWMUKULVSZUMZEUWKVLEUWKMUVQWBULZUOWJZBUR
+      VQZWCZWDULZUFWEZVEZVEZUWKWBULZUOWJZUOUWKUWMWFUQVIZJVGZVLUXGUXHFWGULZWDULZ
+      UFWEZUXHUXIUNZUHZWAZQUWCUXHVHULZVIZVLZVEZVEZVEZVEZUWKMULZUWGVRUQZUOVLZIUB
+      VGZUKULZVSZUXGUCVGZUYBUYEWFUQZVIZVLZUXGUYJUXJUFZWEZUYJUXLUHZWAZUMZUBURWHU
+      CURWHZQOWGULZUNUHZQAVGZUYRUFZTVGZURUHZUAVGZURUHZVUBUWGVRUQZUOVLZIVUDUKULZ
+      VSZUMZEVUBVLZEVUBUXAUFZWEZVEZUYTUOVUBVUDWFUQZVIZVLZVUBWBULZUOWJZVUPCVGZVL
+      ZVUPVUTUXJUFZWEZVUTUVMUVNWIWKUQZUSUHUYTVUTVMULVBVOUQVUTVHULZVIVLVEVUTUXLU
+      HWAUYTUWCVVEVIVLVEWEZVEZCWLZVEZWEZVEZUAWLTWLZWMZAWNZVEZUYAUYDIUDVGZUKULZV
+      SZUXGUVTUYBVVPWFUQZVIZVLZUXGVVTUXJUFZWEZVVTUXLUHZWAZUMZUDURWHRURWHZUYQUYA
+      UVGUWPUWKMUNUHZVWGUYAUWFUVGUYAUWJUWFUYAUXDUWJUXDUXTWOZUWJUXCWOZWPUWFUWHUW
+      IWQZWPZUVGUWEWOZWPZUYAUXCUWPUYAUXDUXCVWIUWJUXCWRZWPUWPUXBWOZWPZUYAVWHUYAV
+      WHWAZUXMUYAVWRVEZUVGUWPVWRUXKVEUXMVWSUWFUVGVWSUWJUWFVWSUXDUWJVWSUYAUXDUYA
+      VWRWOZVWIWPZVWJWPVWKWPVWMWPVWSUXCUWPVWSUXDUXCVXAVWOWPVWPWPVWSVWRUXKUYAVWR
+      WRVWSUXSUXKVWSUXTUXSVWSUYAUXTVWTUXDUXTWRZWPUXFUXSWRZWPUXKUXRWOZWPWSUWKFIM
+      UWMUXHWTXAVWSUYAUXNVWTUYAUXRUXNUYAUXSUXRUYAUXTUXSVXBVXCWPUXKUXRWRZWPZUXNU
+      XQWOZWPWPXBXCZUWKFIUDMUWMRXDXAVWFUYPVVRUXGUYHVVSVIZVLZUXGVXIUXJUFZWEZVXIU
+      XLUHZWAZUMRUDUCUBURURUVTUYHVLZVVRVVRVWCVXLVWEVXNVXOVVRXEVXOVWAVXJVWBVXKVX
+      OUXGUXGVVTVXIVXOUXGXFZVXOUVTUYHVVSVVSVXOXGVXOVVSXFXHZXIVXOUXGUXGVVTVXIUXJ
+      UXJVXPVXOUXJXFVXQXJXKVXOVWDVXMVXOVVTVXIUXLUXLVXQVXOUXLXFXMXLXNVVPUYEVLZVV
+      RUYGVXLUYMVXNUYOVXRUYDUYDIVVQUYFVXRVVPUYEUKUKVXRUKXFVXRXGZXOVXRUYDXEXPVXR
+      VXJUYKVXKUYLVXRUXGUXGVXIUYJVXRUXGXFZVXRUYHUYHVVSUYIVXRUYHXFVXRUYBUYBVVPUY
+      EWFWFVXRWFXFVXRUYBXFVXSXQXHZXIVXRUXGUXGVXIUYJUXJUXJVXTVXRUXJXFVYAXJXKVXRV
+      XMUYNVXRVXIUYJUXLUXLVYAVXRUXLXFXMXLXNXRXSUYAUYPVVOUCUBURURUYAUYHURUHZUYEU
+      RUHZVEZVEZUYPVVOVYEUYPVEZUYSVVNVYFQXTUHUOUYIVIZXTUHZQVYGUYRUFZUYSVYFQUWCU
+      YIVIZXTVYFUXQQVYJVLZVYFUYAUXQVYFVYEUYAVYEUYPWOZUYAVYDWOZWPZUYAUXRUXQVXFUX
+      NUXQWRWPWPVYFUXOUYIVLZUXQVYKYAVYFUXOUYJVHULZUYIVYFUXHUYJVHVYFUXKUXNVEZUYM
+      UYOVEZVEUXHUYJVLVYFVYQVYRVYFUXKUXNVYFUXSUXKVYFUXTUXSVYFUYAUXTVYNVXBWPVXCW
+      PZVXDWPVYFUXRUXNVYFUXSUXRVYSVXEWPVXGWPWSVYFUYMUYOVYFUYPUYMVYEUYPWRZUYGUYM
+      UYOYBWPVYFUYPUYOVYTUYGUYMUYOYCWPWSWSFUXGUXHUYJYDWPYEVYFVYBUYIXTUHZVYPUYIV
+      LVYFVYDVYBVYFVYEVYDVYLUYAVYDWRZWPZVYBVYCWOWPWUAVYFUYBUYEWFYFYGUYHUYIURXTY
+      HYIYJVYOQQUXPVYJVYOQXFVYOUWCUWCUXOUYIVYOUWCXFVYOXGXHXIWPYKZVYJXTUHVYFUWCU
+      YIYLYGYMVYHVYFUOUYIYLYGVYFVYJVYGUYRUFZVYIVYFUWEUYIVVDUHZWUEVYFUWFUWEVYFUW
+      JUWFVYFUXDUWJVYFUYAUXDVYNVWIWPVWJWPVWKWPUVGUWEWRZWPVYFUYBURUHZVYCUVJWUFVY
+      FUYAWUHVYNUYAUVGUWLVWHWUHVWNUYAUWPUWLVWQUWLUWNUWOWQZWPVXHUWKFMYNXAZWPVYFV
+      YDVYCWUCVYBVYCWRZWPVYFUYAUVJVYNUYAUVKUVJUYAUWEUVKUYAUWFUWEVWLWUGWPUVKUVPU
+      WDWQWPUVHUVIUVJYCWPWPUYBDUYEYOXABDFUYIKLNORSUUDYIVYFVYJQVLZWUEVYIYAVYFQVY
+      JWUDUUAWULVYJQVYGVYGUYRUYRWULXGWULUYRXFWULVYGXFXJWPYKZQVYGXTXTUYRUUBXAVYF
+      VVMAVYFVUAVVLVYFVUAVEZWUHVYCUYGUMZEUYBVLZEUYBUXAUFZWEZVEZUYTVYGVLZUYBWBUL
+      ZUOWJZVYGVUTVLZVYGVUTUXJUFZWEZVVFVEZCWLZVEZWEZVEZVVLWUNWUSWVIWUNWUOWURWUN
+      WUHVYCUYGWUNUYAWUHWUNVYEUYAWUNVYFVYEVYFVUAWOZVYLWPZVYMWPZWUJWPWUNVYDVYCWU
+      NVYEVYDWVLWUBWPWUKWPWUNUYPUYGWUNVYFUYPWVKVYTWPUYGUYMUYOWQWPUUCWUNWUQWUPWU
+      NUWTXTUHZUWTUUEZVEZUXBUWKUYBUWTUFZWUQWUNUYAWVPWVMUYAWVNWVOUYAMXTUHZWVNUYA
+      FXTUHZWVRUYAUVGWVSWVRVEVWNFMUUFWPUUGMUWSXTUUHWPWVOUYAMUWSUUIYGWSWPWUNUXCU
+      XBWUNUXDUXCWUNUYAUXDWVMVWIWPZVWOWPZUWPUXBWRWPWUNWVQUWKUWSUHZUWKUYBMUFZVEZ
+      WUNWWBWWCWUNUWLUXFVEWWBWUNUWLUXFWUNUWPUWLWUNUXCUWPWWAVWPWPWUIWPZWUNUYAUXF
+      WVMUYAUXTUXFVXBUXFUXSWOWPWPWSUWRUXFBUWKURUVQUWKVLZUWQUXEUOUOWWFUVQUWKWBWB
+      WWFWBXFWWFXGXOWWFUOXFYPUUMUUJWUNUVGUWLVWHWWCWUNUWFUVGWUNUWJUWFWUNUXDUWJWV
+      TVWJWPVWKWPVWMWPWWEWUNUYAVWHWVMVXHWPUWKFMUUKXAWSWUNUYBXTUHZWVQWWDYAWWGWUN
+      UWKMUULYGZUWSUWKUYBMXTUUNWPUUOEUWKUYBUWTXTUUPXAUUQWSWUNWUTWVHWUNQUYRULZUY
+      TVYGWUNVUAWWIUYTVLZVYFVUAWRWUNUYRUURZVUAWWJWMWWKWUNOUUSYGZQUYTUYRYQWPYRWU
+      NVYIWWIVYGVLZWUNVYFVYIWVKWUMWPWUNWWKVYIWWMWMWWLQVYGUYRYQWPYRUUTUVAWSWUNWW
+      GUYEXTUHZWVJVVLWMWWHWWNWUNUBUVBYGVVKWVJTUAUYBUYEXTXTVUBUYBVLZVUDUYEVLZVEZ
+      VUNWUSVVJWVIWWQVUJWUOVUMWURWWQVUCWUHVUEVYCVUIUYGWWQVUBUYBURURWWOWWPWOZWWQ
+      URXFZXMWWQVUDUYEURURWWOWWPWRZWWSXMWWQVUGUYDIVUHUYFWWQVUDUYEUKUKWWQUKXFWWT
+      XOWWQVUFUYCUOUOWWQVUBUYBUWGUWGVRVRWWQVRXFWWRWWQUWGXFXQWWQUOXFZXIXPXNWWQVU
+      KWUPVULWUQWWQEEVUBUYBWWQEXFZWWRXIWWQEEVUBUYBUXAUXAWXBWWQUXAXFWWRXJXKYSWWQ
+      VUQWUTVVIWVHWWQUYTUYTVUPVYGWWQUYTXFWWQUOUOVUOUYIWXAWWQVUBUYBVUDUYEWFWFWWQ
+      WFXFWWRWWTXQXHZXIWWQVUSWVBVVHWVGWWQVURWVAUOUOWWQVUBUYBWBWBWWQWBXFWWRXOWXA
+      YPWWQVVGWVFCWWQVVCWVEVVFVVFWWQVVAWVCVVBWVDWWQVUPVYGVUTVUTWXCWWQVUTXFZXIWW
+      QVUPVYGVUTVUTUXJUXJWXCWWQUXJXFWXDXJXKWWQVVFXEYSUVCYSXKYSUVDYIYRYTUVEWSYTU
+      VFYR $.
+  $}
+
+  ${
+    $d B a b f h o v y $.
+    $d B z a b f h o y $.
+    $d C a b f h o y $.
+    $d D a b f h i o y $.
+    $d D q f h i o y $.
+    $d D v a b f h o y $.
+    $d D z a b f h o y $.
+    $d E f h o y $.
+    $d F f h o p q y $.
+    $d F v f h o y $.
+    $d G a b f h i o y $.
+    $d G q f h i o y $.
+    $d G v a b f h o y $.
+    $d G z a b f h o y $.
+    $d H a b f h o v y $.
+    $d H p f h o y $.
+    $d H z a b f h o y $.
+    $d L f h o y $.
+    $d M f h o y $.
+    $d X a b f h o v y $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  Lemma for ~ tmloopndef :  an invariant of the runs
+       of ` L ` started on a stack outside the domain of ` ( stkWhile `` G ) `
+       :  every configuration satisfying it is not halting, and its successor
+       satisfies it too.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopinv $p |- ( ( ( ( D TMReal G /\ ( ( D e. TM /\ H e. NN /\ B e. (
+        ZZ>= ` 3 ) ) /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0
+        ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e.
+        ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >.
+        , 0 >. ) ) /\ E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 )
+        , ( 2nd ` p ) >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <.
+        ( ( 1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^
+        B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) ) ) ) ) /\ ( C e. NN0 /\ M
+        e. NN0 /\ A. i e. ( ZZ>= ` M ) ( C NCNth i ) = 0 ) /\ -. C e. dom (
+        stkWhile ` G ) ) /\ E. a E. b ( ( ( a e. NN0 /\ b e. NN0 /\ A. i e. (
+        ZZ>= ` b ) ( a NCNth i ) = 0 ) /\ ( C = a \/ C ( t* ` ( G |` { z e. NN0
+        | ( NC1st ` z ) =/= 0 } ) ) a ) ) /\ ( X = <. 0 , ( a TMStk b ) >. \/ (
+        ( NC1st ` a ) =/= 0 /\ E. v ( ( <. 0 , ( a TMStk b ) >. = v \/ <. 0 , (
+        a TMStk b ) >. ( t* ` ( TMStep ` D ) ) v ) /\ ( ( v e. ( ( 0 ..^ H ) X.
+        ( ( 0 ..^ B ) ^m ZZ ) ) /\ X = <. ( ( 1st ` v ) + 1 ) , ( 2nd ` v ) >.
+        ) \/ ( -. v e. dom ( TMStep ` D ) /\ X = <. ( H + 1 ) , ( 2nd ` v ) >.
+        ) ) ) ) ) ) ) -> ( X e. dom ( TMStep ` L ) /\ A. y ( X ( TMStep ` L ) y
+        -> E. a E. b ( ( ( a e. NN0 /\ b e. NN0 /\ A. i e. ( ZZ>= ` b ) ( a
+        NCNth i ) = 0 ) /\ ( C = a \/ C ( t* ` ( G |` { z e. NN0 | ( NC1st ` z
+        ) =/= 0 } ) ) a ) ) /\ ( y = <. 0 , ( a TMStk b ) >. \/ ( ( NC1st ` a )
+        =/= 0 /\ E. v ( ( <. 0 , ( a TMStk b ) >. = v \/ <. 0 , ( a TMStk b )
+        >. ( t* ` ( TMStep ` D ) ) v ) /\ ( ( v e. ( ( 0 ..^ H ) X. ( ( 0 ..^ B
+        ) ^m ZZ ) ) /\ y = <. ( ( 1st ` v ) + 1 ) , ( 2nd ` v ) >. ) \/ ( -. v
+        e. dom ( TMStep ` D ) /\ y = <. ( H + 1 ) , ( 2nd ` v ) >. ) ) ) ) ) )
+        ) ) ) $=
+      ( wa syl vf vh vo ctmreal wbr ctm wcel cn c3 cuz cfv w3a cdm cc0 cfzo cn0
+      co cxp wss crn c1 cneg ctp cdif cv c2nd cop cmpt cun wceq c1st cmin caddc
+      crab csn cncnth wral cstkwhile wn cnc1st wne cres crtcl wo ctmstk ctmstep
+      cz cmap wex wi wal simpr simpl eleq12d fveq12d oveq123d eqeq12d raleqbidv
+      eqidd 3anbi123d breq123d orbi12d anbi12d opeq12d neeq12d biidd exbidv jca
+      cbvex2vw sylib tmloopinv1 id notbid cbvexvw tmloopinv2 tmloopinv3 exlimdv
+      mpjaodan ex mpd exlimdvv ) FJUDUEFUFUGKUHUGDUIUJUKUGULFUMZUNKUOUQZUPURUSF
+      UTYCUNDUOUQZURZVAVBUNVAVCURUSSIFBYEYBVDKBVEZVFUKZVGUNVGVHVIVJHOPVEZVKUKVA
+      VLUQYHVFUKVGIUMUGPUPUPURVNOVEZVKUKVAVLUQYIVFUKVGIUKZVKUKZVKUKVAVMUQYKVFUK
+      VGYJVFUKVGVHVJLUNVAVGVAVAVGUNVGVGVOHVIBKVAVMUQZVOYDURUNYGVGUNVGVHVIVJULUL
+      SEUPUGMUPUGEGVEZVPUQUNVJGMUJUKVQULEJVRUKUMUGVSULZQVEZUPUGZRVEZUPUGZYOYMVP
+      UQZUNVJZGYQUJUKZVQZULZEYOVJZEYOJYFVTUKUNWABUPVNWBWCUKZUEZWDZSZNUNYOYQWEUQ
+      ZVGZVJZYOVTUKZUNWAZUUJCVEZVJZUUJUUNFWFUKZWCUKZUEZWDZUUNYCYDWGWHUQURZUGZNU
+      UNVKUKZVAVMUQZUUNVFUKZVGZVJZSZUUNUUPUMZUGZVSZNYLUVDVGZVJZSZWDZSZCWIZSZWDZ
+      SZRWIQWIZSZUAVEZUPUGZUBVEZUPUGZUWBYMVPUQZUNVJZGUWDUJUKZVQZULZEUWBVJZEUWBU
+      UEUEZWDZSZNUNUWBUWDWEUQZVGZVJZUWBVTUKZUNWAZUWPUUNVJZUWPUUNUUQUEZWDZUVNSZC
+      WIZSZWDZSZUBWIUAWIZNLWFUKZUMUGNAVEZUXIUEUUHUXJUUJVJUUMUUSUVAUXJUVEVJSUVJU
+      XJUVKVJSWDSCWISWDSRWIQWIWJAWKSZUWAUVTUXHYNUVTWLUVSUXGQRUAUBYOUWBVJZYQUWDV
+      JZSZUUHUWNUVRUXFUXNUUCUWJUUGUWMUXNYPUWCYRUWEUUBUWIUXNYOUWBUPUPUXLUXMWMZUX
+      NUPWSZWNUXNYQUWDUPUPUXLUXMWLZUXPWNUXNYTUWGGUUAUWHUXNYQUWDUJUJUXNUJWSUXQWO
+      UXNYSUWFUNUNUXNYOUWBYMYMVPVPUXNVPWSUXOUXNYMWSWPUXNUNWSZWQWRWTUXNUUDUWKUUF
+      UWLUXNEEYOUWBUXNEWSZUXOWQUXNEEYOUWBUUEUUEUXSUXNUUEWSUXOXAXBXCUXNUUKUWQUVQ
+      UXEUXNNNUUJUWPUXNNWSUXNUNUNUUIUWOUXRUXNYOUWBYQUWDWEWEUXNWEWSUXOUXQWPXDZWQ
+      UXNUUMUWSUVPUXDUXNUULUWRUNUNUXNYOUWBVTVTUXNVTWSUXOWOUXRXEUXNUVOUXCCUXNUUS
+      UXBUVNUVNUXNUUOUWTUURUXAUXNUUJUWPUUNUUNUXTUXNUUNWSZWQUXNUUJUWPUUNUUNUUQUU
+      QUXTUXNUUQWSUYAXAXBUXNUVNXFXCXGXCXBXCXIXJUWAUXGUXKUAUBUWAUXGUXKUWAUXGSZUW
+      QUXKUXEUYBUWQSZYNUWNSZUWQSUXKUYCUYDUWQUYCYNUWNUYCUWAYNUYCUYBUWAUYBUWQWMZU
+      WAUXGWMZTYNUVTWMZTUYCUXGUWNUYCUYBUXGUYEUWAUXGWLZTUWNUXFWMZTXHUYBUWQWLXHAB
+      CDEFUAUBGHIJKLMNOPQRXKTUYBUXESZUWPUCVEZVJZUWPUYKUUQUEZWDZUYKUUTUGZNUYKVKU
+      KZVAVMUQZUYKVFUKZVGZVJZSZUYKUVHUGZVSZNYLUYRVGZVJZSZWDZSZUCWIZUXKUYJUXDVUI
+      UYJUXEUXDUYBUXEWLZUWSUXDWLTUXCVUHCUCUUNUYKVJZUXBUYNUVNVUGVUKUWTUYLUXAUYMV
+      UKUWPUWPUUNUYKVUKUWPWSZVUKXLZWQVUKUWPUWPUUNUYKUUQUUQVULVUKUUQWSVUMXAXBVUK
+      UVGVUAUVMVUFVUKUVAUYOUVFUYTVUKUUNUYKUUTUUTVUMVUKUUTWSWNVUKNNUVEUYSVUKNWSZ
+      VUKUVCUYQUVDUYRVUKUVBUYPVAVAVMVMVUKVMWSVUKUUNUYKVKVKVUKVKWSVUMWOVUKVAWSWP
+      VUKUUNUYKVFVFVUKVFWSVUMWOZXDWQXCVUKUVJVUCUVLVUEVUKUVIVUBVUKUUNUYKUVHUVHVU
+      MVUKUVHWSWNXMVUKNNUVKVUDVUNVUKYLYLUVDUYRVUKYLWSVUOXDWQXCXBXCXNXJUYJVUHUXK
+      UCUYJVUHUXKUYJVUHSZVUAUXKVUFVUPVUASZUYDUWSUYNVUASZSZSUXKVUQUYDVUSVUQYNUWN
+      VUQUWAYNVUQUYBUWAVUQUYJUYBVUQVUPUYJVUPVUAWMZUYJVUHWMZTZUYBUXEWMZTZUYFTUYG
+      TVUQUXGUWNVUQUYBUXGVVDUYHTUYITXHVUQUWSVURVUQUXEUWSVUQUYJUXEVVBVUJTUWSUXDW
+      MZTVUQUYNVUAVUQVUHUYNVUQVUPVUHVUTUYJVUHWLZTUYNVUGWMZTVUPVUAWLXHXHXHABCDEF
+      UAUBGUCHIJKLMNOPQRXOTVUPVUFSZUYDUWSUYNVUFSZSZSUXKVVHUYDVVJVVHYNUWNVVHUWAY
+      NVVHUYBUWAVVHUYJUYBVVHVUPUYJVUPVUFWMZVVATZVVCTZUYFTUYGTVVHUXGUWNVVHUYBUXG
+      VVMUYHTUYITXHVVHUWSVVIVVHUXEUWSVVHUYJUXEVVLVUJTVVETVVHUYNVUFVVHVUHUYNVVHV
+      UPVUHVVKVVFTVVGTVUPVUFWLXHXHXHABCDEFUAUBGUCHIJKLMNOPQRXPTVUPVUHVUGVVFUYNV
+      UGWLTXRXSXQXTUYBUXGUXFUYHUWNUXFWLTXRXSYAXT $.
+  $}
+
+  ${
+    $d B a b u v x y $.
+    $d B z a b u x y $.
+    $d C a b i u x y $.
+    $d C v a b u x y $.
+    $d D a b i u x y $.
+    $d D q i x y $.
+    $d D v a b u x y $.
+    $d D z a b u x y $.
+    $d E x y $.
+    $d F p q x y $.
+    $d F v x y $.
+    $d G a b i u x y $.
+    $d G q i x y $.
+    $d G v a b u x y $.
+    $d G z a b u x y $.
+    $d H a b u v x y $.
+    $d H p x y $.
+    $d H z a b u x y $.
+    $d L x y $.
+    $d M a b i u x y $.
+    $d M v a b u x y $.
+    $d a w b u v x y $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  If ` D ` carries out ` G ` , then ` L ` started on
+       a tape representing a stack ` C ` outside the domain of ` ( stkWhile ``
+       G ) ` never halts.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopndef $p |- ( ( ( D TMReal G /\ ( ( D e. TM /\ H e. NN /\ B e. (
+        ZZ>= ` 3 ) ) /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0
+        ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e.
+        ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >.
+        , 0 >. ) ) /\ E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 )
+        , ( 2nd ` p ) >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <.
+        ( ( 1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^
+        B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) ) ) ) ) /\ ( C e. NN0 /\ M
+        e. NN0 /\ A. i e. ( ZZ>= ` M ) ( C NCNth i ) = 0 ) /\ ( -. C e. dom (
+        stkWhile ` G ) /\ ( <. 0 , ( C TMStk M ) >. = w \/ <. 0 , ( C TMStk M )
+        >. ( t* ` ( TMStep ` L ) ) w ) ) ) -> w e. dom ( TMStep ` L ) ) $=
+      ( wcel cfv wa wceq eqidd anbi12d vy va vb vv vu vx ctmreal wbr ctm cn cuz
+      c3 w3a cdm cc0 cfzo co cn0 cxp wss crn c1 cneg ctp cdif c2nd cop cmpt cun
+      cv c1st cmin crab caddc csn cncnth wral cstkwhile wn ctmstk ctmstep crtcl
+      wo cnc1st wne cres cz cmap wex wal simp1 simp2 simp3 simpl syl 3jca simpr
+      wi cab cvv wb vex a1i biidd id eqeq12d orbi12d exbidv elabg jca tmloopinv
+      mpbid simprd sp mpd mpbird ex alrimiv ralrimiva eqid orci eleq12d fveq12d
+      orcd elex oveq123d raleqbidv 3anbi123d opeq12d neeq12d spc2egv tmreachinv
+      breq123d syl2anc opex syl3anc simpld ) EIUGUHEUIOJUJOCULUKPOUMEUNZUOJUPUQ
+      ZURUSUTEVAYSUOCUPUQZUSZVBVCUOVBVDUSUTQHEAUUAYRVEJAVJZVFPZVGUOVGVHVIRGMNVJ
+      ZVKPVBVLUQUUDVFPVGHUNONURURUSVMMVJZVKPVBVLUQUUEVFPVGHPZVKPZVKPVBVNUQUUGVF
+      PVGUUFVFPVGVHRKUOVBVGVBVBVGUOVGVGVOGVIAJVBVNUQZVOYTUSUOUUCVGUOVGVHVIRUMUM
+      QZDUROZLUROZDFVJZVPUQZUORZFLUKPZVQZUMZDIVRPUNOVSZUODLVTUQZVGZBVJZRUUTUVAK
+      WAPZWBPUHWCZQZUMZUVAUVBUNZOZUVAUAVJZUVBUHUBVJZUROZUCVJZUROZUVIUULVPUQZUOR
+      ZFUVKUKPZVQZUMZDUVIRZDUVIIUUBWDPUOWEAURVMWFWBPZUHZWCZQZUVHUOUVIUVKVTUQZVG
+      ZRZUVIWDPZUOWEZUWDUDVJZRZUWDUWHEWAPZWBPZUHZWCZUWHYSYTWGWHUQUSOZUVHUWHVKPV
+      BVNUQUWHVFPZVGZRZQZUWHUWJUNOVSZUVHUUHUWOVGZRZQZWCZQZUDWIZQZWCZQZUCWIZUBWI
+      ZWRUAWJZUVEUUIUUQUURUMZUWBUVAUWDRZUWGUWMUWNUVAUWPRZQZUWSUVAUWTRZQZWCZQZUD
+      WIZQZWCZQZUCWIZUBWIZQUVGUXKQUVEUXLUYEUVEUUIUUQUURUUIUUQUVDWKUUIUUQUVDWLZU
+      VEUVDUURUUIUUQUVDWMZUURUVCWNWOWPZUVEUVAUWBUEVJZUWDRZUWGUWMUWNUYIUWPRZQZUW
+      SUYIUWTRZQZWCZQZUDWIZQZWCZQZUCWIZUBWIZUEWSZOZUYEUVEUFVJZUVHUVBUHZUVHVUCOZ
+      WRZUAWJZUFVUCVQUUTVUCOZUVCVUDUVEVUIUFVUCUVEVUEVUCOZQZVUHUAVULVUFVUGVULVUF
+      QZVUGUXJVUMVUFUXJVULVUFWQVUMVUFUXJWRZUAWJZVUNVUMVUEUVFOZVUOVUMUXLUWBVUEUW
+      DRZUWGUWMUWNVUEUWPRZQZUWSVUEUWTRZQZWCZQZUDWIZQZWCZQZUCWIZUBWIZQVUPVUOQVUM
+      UXLVVIVUMUVEUXLVUMVULUVEVULVUFWNZUVEVUKWNWOUYHWOVUMVUKVVIVUMVULVUKVVJUVEV
+      UKWQWOVUMVUEWTOZVUKVVIXAVVKVUMUFXBXCVUBVVIUEVUEWTUYIVUERZVUAVVHUBVVLUYTVV
+      GUCVVLUWBUWBUYSVVFVVLUWBXDVVLUYJVUQUYRVVEVVLUYIVUEUWDUWDVVLXEZVVLUWDSXFVV
+      LUWGUWGUYQVVDVVLUWGXDVVLUYPVVCUDVVLUWMUWMUYOVVBVVLUWMXDVVLUYLVUSUYNVVAVVL
+      UWNUWNUYKVURVVLUWNXDVVLUYIVUEUWPUWPVVMVVLUWPSXFTVVLUWSUWSUYMVUTVVLUWSXDVV
+      LUYIVUEUWTUWTVVMVVLUWTSXFTXGTXHTXGTXHXHXIWOXLXJUAAUDCDEFGHIJKLVUEMNUBUCXK
+      WOXMVUNUAXNWOXOVUMUVHWTOZVUGUXJXAVVNVUMUAXBXCVUBUXJUEUVHWTUYIUVHRZVUAUXIU
+      BVVOUYTUXHUCVVOUWBUWBUYSUXGVVOUWBXDVVOUYJUWEUYRUXFVVOUYIUVHUWDUWDVVOXEZVV
+      OUWDSXFVVOUWGUWGUYQUXEVVOUWGXDVVOUYPUXDUDVVOUWMUWMUYOUXCVVOUWMXDVVOUYLUWR
+      UYNUXBVVOUWNUWNUYKUWQVVOUWNXDVVOUYIUVHUWPUWPVVPVVOUWPSXFTVVOUWSUWSUYMUXAV
+      VOUWSXDVVOUYIUVHUWTUWTVVPVVOUWTSXFTXGTXHTXGTXHXHXIWOXPXQXRXSUVEVUJUWBUUTU
+      WDRZUWGUWMUWNUUTUWPRZQZUWSUUTUWTRZQZWCZQZUDWIZQZWCZQZUCWIZUBWIZUVEUUQDDRZ
+      DDUVSUHZWCZQZUUTUUTRZDWDPZUOWEZUUTUWHRZUUTUWHUWKUHZWCZVWBQZUDWIZQZWCZQZVW
+      IUVEVWMVXCUVEUUQVWLUYFVWLUVEVWJVWKDXTYAXCXJUVEVWNVXBVWNUVEUUTXTXCYDXJUVED
+      WTOZLWTOZVXDVWIWRUVEUUJVXEUVEUUQUUJUYFUUJUUKUUPWKWODURYEWOUVEUUKVXFUVEUUQ
+      UUKUYFUUJUUKUUPWLWOLURYEWOVWGVXDUBUCDLWTWTUVIDRZUVKLRZQZUWBVWMVWFVXCVXIUV
+      QUUQUWAVWLVXIUVJUUJUVLUUKUVPUUPVXIUVIDURURVXGVXHWNZVXIURSZYBVXIUVKLURURVX
+      GVXHWQZVXKYBVXIUVNUUNFUVOUUOVXIUVKLUKUKVXIUKSVXLYCVXIUVMUUMUOUOVXIUVIDUUL
+      UULVPVPVXIVPSVXJVXIUULSYFVXIUOSZXFYGYHVXIUVRVWJUVTVWKVXIDDUVIDVXIDSZVXJXF
+      VXIDDUVIDUVSUVSVXNVXIUVSSVXJYMXGTVXIVVQVWNVWEVXBVXIUUTUUTUWDUUTVXIUUTSVXI
+      UOUOUWCUUSVXMVXIUVIDUVKLVTVTVXIVTSVXJVXLYFYIZXFVXIUWGVWPVWDVXAVXIUWFVWOUO
+      UOVXIUVIDWDWDVXIWDSVXJYCVXMYJVXIVWCVWTUDVXIUWMVWSVWBVWBVXIUWIVWQUWLVWRVXI
+      UWDUUTUWHUWHVXOVXIUWHSZXFVXIUWDUUTUWHUWHUWKUWKVXOVXIUWKSVXPYMXGVXIVWBXDTX
+      HTXGTYKYNXOUVEUUTWTOZVUJVWIXAVXQUVEUOUUSYOXCVUBVWIUEUUTWTUYIUUTRZVUAVWHUB
+      VXRUYTVWGUCVXRUWBUWBUYSVWFVXRUWBXDVXRUYJVVQUYRVWEVXRUYIUUTUWDUWDVXRXEZVXR
+      UWDSXFVXRUWGUWGUYQVWDVXRUWGXDVXRUYPVWCUDVXRUWMUWMUYOVWBVXRUWMXDVXRUYLVVSU
+      YNVWAVXRUWNUWNUYKVVRVXRUWNXDVXRUYIUUTUWPUWPVXSVXRUWPSXFTVXRUWSUWSUYMVVTVX
+      RUWSXDVXRUYIUUTUWTUWTVXSVXRUWTSXFTXGTXHTXGTXHXHXIWOXPUVEUVDUVCUYGUURUVCWQ
+      WOUFUAKVUCUUTUVAYLYPUVEUVAWTOZVUDUYEXAVXTUVEBXBXCVUBUYEUEUVAWTUYIUVARZVUA
+      UYDUBVYAUYTUYCUCVYAUWBUWBUYSUYBVYAUWBXDVYAUYJUXMUYRUYAVYAUYIUVAUWDUWDVYAX
+      EZVYAUWDSXFVYAUWGUWGUYQUXTVYAUWGXDVYAUYPUXSUDVYAUWMUWMUYOUXRVYAUWMXDVYAUY
+      LUXOUYNUXQVYAUWNUWNUYKUXNVYAUWNXDVYAUYIUVAUWPUWPVYBVYAUWPSXFTVYAUWSUWSUYM
+      UXPVYAUWSXDVYAUYIUVAUWTUWTVYBVYAUWTSXFTXGTXHTXGTXHXHXIWOXLXJUAAUDCDEFGHIJ
+      KLUVAMNUBUCXKWOYQ $.
+  $}
+
+  ${
+    $d B c m w z $.
+    $d D c i k m q $.
+    $d D w c i m q $.
+    $d D z c m w $.
+    $d E c m w $.
+    $d F c m p q w $.
+    $d G c i k m q y $.
+    $d G w c i m q y $.
+    $d G z c m w $.
+    $d H c m p w $.
+    $d H z c m w $.
+    $d L c i k m q y $.
+    $d L w c i m q y $.
+    $( Let ` D ` be a machine with states below ` H ` and symbols below ` B
+       >_ 3 ` , ` F ` its completed machine (see ~ tmcm ), ` E ` the machine `
+       F ` with states increased by one, and ` L ` the loop machine made of a
+       test transition at state 0, ` E ` and the return transitions from ` ( H
+       + 1 ) ` to state 0.  If ` D ` carries out ` G ` , then ` L ` carries out
+       the loop ` ( stkWhile `` G ) ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmloopreal $p |- ( ( D TMReal G /\ ( ( D e. TM /\ H e. NN /\ B e. (
+        ZZ>= ` 3 ) ) /\ ( dom D C_ ( ( 0 ..^ H ) X. NN0 ) /\ ran D C_ ( ( ( 0
+        ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 } ) ) /\ ( F = ( D u. ( z e.
+        ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |-> <. <. H , ( 2nd ` z ) >.
+        , 0 >. ) ) /\ E = ( q e. { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - 1 )
+        , ( 2nd ` p ) >. e. dom F } |-> <. <. ( ( 1st ` ( 1st ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) + 1 ) , ( 2nd ` ( 1st ` ( F ` <.
+        ( ( 1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) ) >. , ( 2nd ` ( F ` <. ( (
+        1st ` q ) - 1 ) , ( 2nd ` q ) >. ) ) >. ) /\ L = ( ( { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } u. E ) u. ( z e. ( { ( H + 1 ) } X. ( 0 ..^
+        B ) ) |-> <. <. 0 , ( 2nd ` z ) >. , 0 >. ) ) ) ) ) -> L TMReal (
+        stkWhile ` G ) ) $=
+      ( wcel cfv cc0 co cn0 c1 wa cv cop syl vc vi vm vk vy ctmreal wbr ctm cuz
+      vw cn w3a cdm cfzo cxp wss crn cneg ctp cdif c2nd cmpt cun wceq c1st cmin
+      c3 crab caddc csn cstkwhile cncnth wral ctmstk ctmstep crtcl wo wn wi wal
+      wrex simpr tmlooptm simpl 3jca tmloopdef syl3anc ex tmloopndef alrimiv wb
+      eqidd id eqeq12d breq123d orbi12d eleq12d imbi12d cbvalvw mpbid ralrimiva
+      jca a1i cvv elex fvex tmrealbr syl2anc mpbird ) CFUFUGZCUHKGUKKBVGUILKULC
+      UMZMGUNNZOUOUPCUQXLMBUNNZUOZPURMPUSUOUPQECAXNXKUTGARVALZSMSVBVCVDDIJRZVEL
+      PVFNXPVALSEUMKJOOUOVHIRZVELPVFNXQVALSELZVELZVELPVINXSVALSXRVALSVBVDHMPSPP
+      SMSSVJDVCAGPVINVJXMUOMXOSMSVBVCVDULULZQZHFVKLZUFUGZHUHKZUARZUBRZVLNMVDUBU
+      CRZUILVMZYEYBUMKZYEYBLZYFVLNMVDUBUDRZUILVMMYEYGVNNSZXQYJYKVNNSZVDYLYMHVOL
+      ZVPLZUGVQYMYNUMZKVRULUDOWAIOWAZVSZYIVRZYLUERZVDZYLYTYOUGZVQZYTYPKZVSZUEVT
+      ZVSZQZVSZUCOVMZUAOVMZQZYAYDUUKYAXTYDXJXTWBABCDEGHIJWCTZYAUUJUAOYAYEOKZQZU
+      UIUCOUUOYGOKZQZYHUUHUUQYHQZYRUUGUURYIYQUURYIQZYAUUNUUPYHULZYIYQUUSUUOYAUU
+      SUUQUUOUUSUURUUQUURYIWDZUUQYHWDZTZUUOUUPWDZTZYAUUNWDZTUUSUUNUUPYHUUSUUOUU
+      NUVEYAUUNWBZTUUSUUQUUPUVCUUOUUPWBZTUUSUURYHUVAUUQYHWBZTWEUURYIWBABYECUBUD
+      DEFGHYGIJWFWGWHUURYSUUFUURYSQZYLUJRZVDZYLUVKYOUGZVQZUVKYPKZVSZUJVTZUUFUVJ
+      UVPUJUVJUVNUVOUVJUVNQZYAUUTYSUVNQUVOUVRUUOYAUVRUUQUUOUVRUURUUQUVRUVJUURUV
+      JUVNWDZUURYSWDTZUVBTZUVDTZUVFTUVRUUNUUPYHUVRUUOUUNUWBUVGTUVRUUQUUPUWAUVHT
+      UVRUURYHUVTUVITWEUVRYSUVNUVRUVJYSUVSUURYSWBTUVJUVNWBXBAUJBYECUBDEFGHYGIJW
+      IWGWHWJUVQUUFWKUVJUVPUUEUJUEUVKYTVDZUVNUUCUVOUUDUWCUVLUUAUVMUUBUWCYLYLUVK
+      YTUWCYLWLZUWCWMZWNUWCYLYLUVKYTYOYOUWDUWCYOWLUWEWOWPUWCUVKYTYPYPUWEUWCYPWL
+      WQWRWSXCWTWHXBWHXAXAXBYAHXDKZYBXDKZYCUULWKYAYDUWFUUMHUHXETUWGYAFVKXFXCUEH
+      UBUDUCYBXDXDIUAXGXHXI $.
+  $}
+
+  ${
+    $d D e f l n z $.
+    $d D q e f l $.
+    $d G d e f l n $.
+    $d G q e f l $.
+    $d G z e f l n $.
+    $d e p f l n $.
+    $d p q e f l $.
+    $( The functions on stacks carried out by Turing machines are closed
+       under the loop of stack programs:  if ` D ` carries out ` G ` , some
+       machine carries out ` ( stkWhile `` G ) ` , see ~ df-stkwhile .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmrealwhile $p |- ( D TMReal G -> E. d d TMReal ( stkWhile ` G ) ) $=
+      ( vz ctmreal cc0 cv co cn0 cxp wss c1 wa cfv wcel syl c3 cop cvv a1i cfzo
+      vn vf ve vq vp vl wbr cdm crn cneg ctp cn wrex cstkwhile wex ctm tmrealtm
+      id tmbnd caddc cdif c2nd cmpt cun wceq simpl elex ovex xpex difexg mptexg
+      unexg syl2anc isset sylib c1st cmin crab nn0ex csn snex vex cuz w3a simpr
+      rabexg cz cle 3z nnz zaddcld cr 3re nnnn0 nn0addge2 3jca sylibr uzid 3nn0
+      eluz2 uzaddcl fzoss2 xpss2 xpss1 sstrd jca tmloopreal wi eqidd spcegv mpd
+      breq123d ex exlimdv rexlimdva ) ABEUHZAUIZFUBGZUAHZIJKZAUJZXTXTJZLUKFLULZ
+      JZKZMZUBUMUNZCGZBUONZEUHZCUPZXQAUQOZYHXQXQYMXQUSABURPZAUBUTPXQYGYLUBUMXQX
+      SUMOZMZYGYLYPYGMZUCGZADXTFXSQVAHZUAHZJZXRVBZXSDGVCNZRFRZVDZVEZVFZUCUPZYLY
+      QUUFSOZUUHYQASOZUUESOZUUIYQYMUUJYQXQYMYQYPXQYPYGVGZXQYOVGZPYNPAUQVHPYQUUB
+      SOZUUKYQUUASOZUUNUUOYQXTYTFXSUAVIFYSUAVIZVJTUUAXRSVKPDUUBUUDSVLPAUUESSVMV
+      NUCUUFVOVPYQUUGYLUCYQUUGYLYQUUGMZUDGZUEUFGZVQNLVRHUUSVCNRYRUIOZUFIIJZVSZU
+      EGZVQNLVRHUVCVCNRYRNZVQNZVQNLVAHUVEVCNRUVDVCNRZVDZVFZUDUPZYLUUQUVGSOZUVIU
+      UQUVBSOZUVJUUQUVASOZUVKUVLUUQIIVTVTVJTUUTUFUVASWGPUEUVBUVFSVLPUDUVGVOVPUU
+      QUVHYLUDUUQUVHYLUUQUVHMZUGGZFLRLLRFRRZWAZUURVEZDXSLVAHZWAZYTJZFUUCRFRZVDZ
+      VEZVFZUGUPZYLUVMUWCSOZUWEUVMUVQSOZUWBSOZUWFUVMUVPSOZUURSOZUWGUWIUVMUVOWBT
+      UWJUVMUDWCTUVPUURSSVMVNUVMUVTSOZUWHUWKUVMUVSYTUVRWBUUPVJTDUVTUWASVLPUVQUW
+      BSSVMVNUGUWCVOVPUVMUWDYLUGUVMUWDYLUVMUWDMZUVNYJEUHZYLUWLXQYMYOYSQWDNOZWEZ
+      YAYBUUAYDJZKZMZUUGUVHUWDWEZWEZMUWMUWLXQUWTUWLYPXQUWLYQYPUWLUUQYQUWLUVMUUQ
+      UVMUWDVGZUUQUVHVGPZYQUUGVGPZUULPZUUMPZUWLUWOUWRUWSUWLYMYOUWNUWLXQYMUXEYNP
+      UWLYPYOUXDXQYOWFZPUWLYQUWNUXCYQQWHOZYSWHOZQYSWIUHZWEUWNYQUXGUXHUXIUXGYQWJ
+      TZYQXSQYQYOXSWHOZYQYPYOUULUXFPZXSWKPZUXJWLYQQWMOZXSIOZUXIUXNYQWNTYQYOUXOU
+      XLXSWOPQXSWPVNWQQYSXAWRPWQUWLYAUWQUWLYGYAUWLYQYGUXCYPYGWFZPYAYFVGPUWLYQUW
+      QUXCYQYBYEUWPYQYGYFUXPYAYFWFPYQYCUUAKZYEUWPKYQXTYTKZUXQYQYSXSWDNZOZUXRYQX
+      SUXSOZQIOZUXTYQUXKUYAUXMXSWSPUYBYQWTTQXSXSXBVNXSFYSXCPXTYTXTXDPYCUUAYDXEP
+      XFPXGUWLUUGUVHUWDUWLUUQUUGUXBYQUUGWFPUWLUVMUVHUXAUUQUVHWFPUVMUWDWFWQWQXGD
+      YSAUURYRBXSUVNUEUFXHPUWLUVNSOZUWMYLXIUYCUWLUGWCTYKUWMCUVNSYIUVNVFZYIUVNYJ
+      YJEEUYDUSUYDEXJUYDYJXJXMXKPXLXNXOXLXNXOXLXNXOXLXNXPXL $.
+  $}
+
+  ${
+    $d G d j x $.
+    $( Lemma for ~ stkrecreal :  a function on stacks carried out by a
+       machine is a relation on the nonnegative integers.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreallemss $p |- ( ( E. d d TMReal G /\ Fun G /\ dom G C_ NN0 ) -> G
+        C_ ( NN0 X. NN0 ) ) $=
+      ( vj vx cv ctmreal wbr wex wfun cn0 wss cxp eqidd sylib wa simpl syl wcel
+      simpr syl2anc cdm w3a simp1 wceq id breq123d cbvexvw wf simp2 funfn dffn3
+      crn wfn fssxp simp3 cfv sseldd tmrealfv syl3anc ralrimiva fnfvrnss xpss12
+      wral sstrd ex exlimdv mpd ) BEZAFGZBHZAIZAUAZJKZUBZCEZAFGZCHZAJJLZKZVNVJV
+      QVJVKVMUCVIVPBCVHVOUDZVHVOAAFFVTUEVTFMVTAMUFUGNVNVPVSCVNVPVSVNVPOZAVLAULZ
+      LZVRWAVLWBAUHZAWCKWAAVLUMZWDWAVKWEWAVNVKVNVPPZVJVKVMUIQAUJNZVLAUKNVLWBAUN
+      QWAVMWBJKZWCVRKWAVNVMWFVJVKVMUOZQWAWEDEZAUPJRZDVLVCWHWGWAWKDVLWAWJVLRZOZV
+      PWJJRWLWKWMWAVPWAWLPZVNVPSQWMVLJWJWMVNVMWMWAVNWNWFQWIQWAWLSZUQWOWJVOAURUS
+      UTDVLJAVATVLJWBJVBTVDVEVFVG $.
+  $}
+
+  ${
+    $d G d f g h j k $.
+    $d c d f g h j k $.
+    $d c s d f g h $.
+    $d f x y $.
+    $d x z y $.
+    $( Every function computed by a stack program is carried out by a Turing
+       machine on stacks, provided the seven operations of ~ df-stkrec are.
+       The proof uses ~ tmrealco and ~ tmrealwhile and the minimality of `
+       StkRec ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    stkrecreal $p |- ( ( ( ( E. d d TMReal ( c e. NN0 |-> ( ( ( NC1st ` c )
+        + 1 ) NCPair ( NC2nd ` c ) ) ) /\ E. d d TMReal ( c e. NN0 |-> ( if ( (
+        NC1st ` c ) = 0 , 0 , ( ( NC1st ` c ) - 1 ) ) NCPair ( NC2nd ` c ) ) )
+        /\ E. d d TMReal ( c e. NN0 |-> ( 0 NCPair c ) ) ) /\ ( ( E. d d TMReal
+        NC2nd /\ E. d d TMReal ( c e. NN0 |-> ( ( NC1st ` c ) NCPair c ) ) ) /\
+        ( E. d d TMReal ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( (
+        NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) /\ E. d d TMReal ( c
+        e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) ) NCPair ( ( NC1st ` c
+        ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd
+        ` c ) ) ) ) ) ) ) ) ) ) /\ G e. StkRec ) -> E. d d TMReal G ) $=
+      ( vh cn0 cnc2nd ctmreal wbr wex wceq wa wcel a1i wss syl cvv mpbird eqidd
+      wb id vs vf vg vj vk vx vy vz cv cnc1st cfv c1 caddc co cncpair cmpt cmin
+      cc0 cif w3a cstkrec cxp cpw crab ccom cstkwhile wral cint df-stkrec simpl
+      cab wfun simp1 funmpt eqid dmmptss tmreallemss syl3anc nn0ex xpex syl2anc
+      cdm ssexg elpwg jca breq123d exbidv elrab simp2 simp3 3jca wf fssxp ax-mp
+      nc2ndf simpr cossxp sylib simpld elex mpbid dmss dmxpss sstrd rnss rnxpss
+      crn xpss12 simprd cbvexvw tmrealco ex exlimdv mpd wne cres crtcl wo copab
+      tmreallemsw opabssxp eqsstrd tmrealwhile ralrimiva pwex eleq12d 3anbi123d
+      vex rabexg anbi12d raleqbidv elabg intss1 sseldd ) CUIZBEBUIZUJUKZULUMUNY
+      PFUKZUOUNZUPZGHZCIZYOBEYQURJURYQULUQUNUSYRUOUNZUPZGHZCIZYOBEURYPUOUNZUPZG
+      HZCIZUTZYOFGHZCIZYOBEYQYPUOUNZUPZGHZCIZKZYOBEYRUJUKZYQYRFUKZUOUNUOUNZUPZG
+      HZCIZYOBEUUTUJUKYQUUSUUTFUKUOUNUOUNUOUNZUPZGHZCIZKZKZKZAVALZKZAEEVBZVCZLZ
+      YOAGHZCIZUVMAYODUIZGHZCIZDUVOVDZLUVPUVRKUVMVAUWBAUVMVAYTUAUIZLZUUDUWCLZUU
+      HUWCLZUTZFUWCLZUUOUWCLZKZUVBUWCLZUVFUWCLZKZKZUBUIZUCUIZVEZUWCLZUWOVFUKZUW
+      CLZKZUCUWCVGZUBUWCVGZUTZUAVKZVHZUWBVAUXFJUVMUBUCUABVIMUVMUWBUXELZUXFUWBNU
+      VMUXGYTUWBLZUUDUWBLZUUHUWBLZUTZFUWBLZUUOUWBLZKZUVBUWBLZUVFUWBLZKZKZUWQUWB
+      LZUWSUWBLZKZUCUWBVGZUBUWBVGZUTZUVMUXKUXRUYCUVMUXHUXIUXJUVMUXHYTUVOLZUUBKZ
+      UVMUYEUUBUVMUYEYTUVNNZUVMUUBYTVLZYTWBENZUYGUVMUUKUUBUVMUVKUUKUVKUVLVJZUUK
+      UVJVJOZUUBUUFUUJVMOZUYHUVMBEYSVNMUYIUVMBEYSYTYTVOVPMYTCVQVRZUVMYTPLZUYEUY
+      GSUVMUYGUVNPLZUYNUYMUYOUVMEEVSVSVTZMZYTUVNPWCWAYTUVNPWDOQUYLWEUXHUYFSUVMU
+      WAUUBDYTUVOUVSYTJZUVTUUACUYRYOYOUVSYTGGUYRYORUYRGRUYRTWFWGWHMQUVMUXIUUDUV
+      OLZUUFKZUVMUYSUUFUVMUYSUUDUVNNZUVMUUFUUDVLZUUDWBENZVUAUVMUUKUUFUYKUUBUUFU
+      UJWIOZVUBUVMBEUUCVNMVUCUVMBEUUCUUDUUDVOVPMUUDCVQVRZUVMUUDPLZUYSVUASUVMVUA
+      UYOVUFVUEUYQUUDUVNPWCWAUUDUVNPWDOQVUDWEUXIUYTSUVMUWAUUFDUUDUVOUVSUUDJZUVT
+      UUECVUGYOYOUVSUUDGGVUGYORVUGGRVUGTWFWGWHMQUVMUXJUUHUVOLZUUJKZUVMVUHUUJUVM
+      VUHUUHUVNNZUVMUUJUUHVLZUUHWBENZVUJUVMUUKUUJUYKUUBUUFUUJWJOZVUKUVMBEUUGVNM
+      VULUVMBEUUGUUHUUHVOVPMUUHCVQVRZUVMUUHPLZVUHVUJSUVMVUJUYOVUOVUNUYQUUHUVNPW
+      CWAUUHUVNPWDOQVUMWEUXJVUISUVMUWAUUJDUUHUVOUVSUUHJZUVTUUICVUPYOYOUVSUUHGGV
+      UPYORVUPGRVUPTWFWGWHMQWKUVMUXNUXQUVMUXLUXMUVMUXLFUVOLZUUMKZUVMVUQUUMUVMVU
+      QFUVNNZVUSUVMEEFWLVUSWOEEFWMWNMZUVMFPLZVUQVUSSUVMVUSUYOVVAVUTUYQFUVNPWCWA
+      FUVNPWDOQUVMUURUUMUVMUVJUURUVMUVKUVJUYJUUKUVJWPOZUURUVIVJOZUUMUUQVJOWEUXL
+      VURSUVMUWAUUMDFUVOUVSFJZUVTUULCVVDYOYOUVSFGGVVDYORVVDGRVVDTWFWGWHMQUVMUXM
+      UUOUVOLZUUQKZUVMVVEUUQUVMVVEUUOUVNNZUVMUUQUUOVLZUUOWBENZVVGUVMUURUUQVVCUU
+      MUUQWPOZVVHUVMBEUUNVNMVVIUVMBEUUNUUOUUOVOVPMUUOCVQVRZUVMUUOPLZVVEVVGSUVMV
+      VGUYOVVLVVKUYQUUOUVNPWCWAUUOUVNPWDOQVVJWEUXMVVFSUVMUWAUUQDUUOUVOUVSUUOJZU
+      VTUUPCVVMYOYOUVSUUOGGVVMYORVVMGRVVMTWFWGWHMQWEUVMUXOUXPUVMUXOUVBUVOLZUVDK
+      ZUVMVVNUVDUVMVVNUVBUVNNZUVMUVDUVBVLZUVBWBENZVVPUVMUVIUVDUVMUVJUVIVVBUURUV
+      IWPOZUVDUVHVJOZVVQUVMBEUVAVNMVVRUVMBEUVAUVBUVBVOVPMUVBCVQVRZUVMUVBPLZVVNV
+      VPSUVMVVPUYOVWBVWAUYQUVBUVNPWCWAUVBUVNPWDOQVVTWEUXOVVOSUVMUWAUVDDUVBUVOUV
+      SUVBJZUVTUVCCVWCYOYOUVSUVBGGVWCYORVWCGRVWCTWFWGWHMQUVMUXPUVFUVOLZUVHKZUVM
+      VWDUVHUVMVWDUVFUVNNZUVMUVHUVFVLZUVFWBENZVWFUVMUVIUVHVVSUVDUVHWPOZVWGUVMBE
+      UVEVNMVWHUVMBEUVEUVFUVFVOVPMUVFCVQVRZUVMUVFPLZVWDVWFSUVMVWFUYOVWKVWJUYQUV
+      FUVNPWCWAUVFUVNPWDOQVWIWEUXPVWESUVMUWAUVHDUVFUVOUVSUVFJZUVTUVGCVWLYOYOUVS
+      UVFGGVWLYORVWLGRVWLTWFWGWHMQWEWEUVMUYBUBUWBUVMUWOUWBLZKZUYAUCUWBVWNUWPUWB
+      LZKZUXSUXTVWPUXSUWQUVOLZYOUWQGHZCIZKZVWPVWQVWSVWPVWQUWQUVNNZVWPUWQUWPWBZU
+      WOXGZVBZUVNUWQVXDNVWPUWOUWPWQMVWPVXBENVXCENVXDUVNNVWPVXBUVNWBZEVWPUWPUVNN
+      ZVXBVXENVWPUWPUVOLZVXFVWPVXGYOUWPGHZCIZVWPVWOVXGVXIKVWNVWOWPZUWAVXIDUWPUV
+      OUVSUWPJZUVTVXHCVXKYOYOUVSUWPGGVXKYORVXKGRVXKTWFWGWHWRZWSVWPUWPPLZVXGVXFS
+      VWPVWOVXMVXJUWPUWBWTOUWPUVNPWDOXAUWPUVNXBOVXEENVWPEEXCMXDVWPVXCUVNXGZEVWP
+      UWOUVNNZVXCVXNNVWPUWOUVOLZVXOVWPVXPYOUWOGHZCIZVWPVWMVXPVXRKVWPVWNVWMVWNVW
+      OVJZUVMVWMWPOZUWAVXRDUWOUVOUVSUWOJZUVTVXQCVYAYOYOUVSUWOGGVYAYORVYAGRVYATW
+      FWGWHWRZWSVWPUWOPLZVXPVXOSVWPVWMVYCVXTUWOUWBWTOUWOUVNPWDOXAUWOUVNXEOVXNEN
+      VWPEEXFMXDVXBEVXCEXHWAXDZVWPUWQPLZVWQVXASVWPVXAUYOVYEVYDVWPUVMUYOVWPVWNUV
+      MVXSUVMVWMVJOUYQOZUWQUVNPWCWAUWQUVNPWDOQVWPUDUIZUWPGHZUDIZVWSVWPVXIVYIVWP
+      VXGVXIVXLXIVXHVYHCUDYOVYGJZYOVYGUWPUWPGGVYJTZVYJGRZVYJUWPRWFXJWRVWPVYHVWS
+      UDVWPVYHVWSVWPVYHKZUEUIZUWOGHZUEIZVWSVYMVXRVYPVYMVWPVXRVWPVYHVJVWPVXPVXRV
+      YBXIZOVXQVYOCUEYOVYNJZYOVYNUWOUWOGGVYRTVYRGRVYRUWORWFXJWRVYMVYOVWSUEVYMVY
+      OVWSVYMVYOKZVYHVYOVWSVYSVYMVYHVYMVYOVJVWPVYHWPOVYMVYOWPVYGVYNUWPUWOCXKWAX
+      LXMXNXLXMXNWEUXSVWTSVWPUWAVWSDUWQUVOUVSUWQJZUVTVWRCVYTYOYOUVSUWQGGVYTYORV
+      YTGRVYTTWFWGWHMQVWPUXTUWSUVOLZYOUWSGHZCIZKZVWPWUAWUCVWPWUAUWSUVNNZVWPUWSU
+      FUIZELUGUIZELKWUFWUGJWUFWUGUWOUHUIUJUKURXOUHEVDXPXQUKHXRWUGUJUKURJKZKUFUG
+      XSZUVNVWPVYCUWSWUIJVYCVWPUBYHMUFUGUHUWOPXTOWUIUVNNVWPWUHUFUGEEYAMYBZVWPUW
+      SPLZWUAWUESVWPWUEUYOWUKWUJVYFUWSUVNPWCWAUWSUVNPWDOQVWPVYGUWOGHZUDIZWUCVWP
+      VXRWUMVYQVXQWULCUDVYJYOVYGUWOUWOGGVYKVYLVYJUWORWFXJWRVWPWULWUCUDVWPWULWUC
+      VWPWULKWULWUCVWPWULWPVYGUWOCYCOXLXMXNWEUXTWUDSVWPUWAWUCDUWSUVOUVSUWSJZUVT
+      WUBCWUNYOYOUVSUWSGGWUNYORWUNGRWUNTWFWGWHMQWEYDYDWKUVMUWBPLZUXGUYDSWUOUVMU
+      VOPLWUOUVNUYPYEUWADUVOPYIWNMUXDUYDUAUWBPUWCUWBJZUWGUXKUWNUXRUXCUYCWUPUWDU
+      XHUWEUXIUWFUXJWUPYTYTUWCUWBWUPYTRWUPTZYFWUPUUDUUDUWCUWBWUPUUDRWUQYFWUPUUH
+      UUHUWCUWBWUPUUHRWUQYFYGWUPUWJUXNUWMUXQWUPUWHUXLUWIUXMWUPFFUWCUWBWUPFRWUQY
+      FWUPUUOUUOUWCUWBWUPUUORWUQYFYJWUPUWKUXOUWLUXPWUPUVBUVBUWCUWBWUPUVBRWUQYFW
+      UPUVFUVFUWCUWBWUPUVFRWUQYFYJYJWUPUXBUYBUBUWCUWBWUQWUPUXAUYAUCUWCUWBWUQWUP
+      UWRUXSUWTUXTWUPUWQUWQUWCUWBWUPUWQRWUQYFWUPUWSUWSUWCUWBWUPUWSRWUQYFYJYKYKY
+      GYLOQUWBUXEYMOYBUVKUVLWPYNUWAUVRDAUVOUVSAJZUVTUVQCWURYOYOUVSAGGWURYORWURG
+      RWURTWFWGWHWRXI $.
+  $}
+
+  ${
     $d S u v w z $.
     $d X w z $.
     $d Y z $.

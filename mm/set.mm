@@ -442903,6 +442903,246 @@ $)
   $}
 
   ${
+    ply1sclmul.p $e |- P = ( Poly1 ` R ) $.
+    ply1sclmul.a $e |- A = ( algSc ` P ) $.
+    ply1sclmul.k $e |- K = ( Base ` R ) $.
+    ply1sclmul.t $e |- .x. = ( .r ` R ) $.
+    ply1sclmul.m $e |- .xb = ( .r ` P ) $.
+    $( The constant polynomial of a product is the product of the constant
+       polynomials, over any ring.  Compare ~ asclrhm for commutative rings.
+       Ported from theorem "Polynomial.C__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ply1sclmul $p |- ( ( R e. Ring /\ X e. K /\ Y e. K ) -> ( A ` ( X .x. Y
+        ) ) = ( ( A ` X ) .xb ( A ` Y ) ) ) $=
+      ( wcel cfv co cc0 cle wbr syl2anc crg w3a cco1 cdg1 wceq caddc eqid simp1
+      cbs simp2 ply1sclcl simp3 cn0 0nn0 a1i deg1sclle deg1mulle2 00id breqtrdi
+      wb ply1ring ringcl syl3anc deg1le0 mpbid wa coe1sclmulfv ply1sclid oveq2d
+      syl jca eqtr4d fveq2d eqtrd eqcomd ) CUANZGFNZHFNZUBZGAOZHAOZDPZGHEPZAOZV
+      SWBQWBUCOOZAOZWDVSWBCUDOZOZQRSZWBWFUEZVSWHQQUFPQRVSBUIOZWGCDVTWAQQBIWGUGZ
+      VPVQVRUHZWKUGZMVSVPVQVTWKNZWMVPVQVRUJZAWKBCGFIJKWNUKTZVSVPVRWAWKNZWMVPVQV
+      RULZAWKBCHFIJKWNUKTZQUMNZVSUNUOZXBVSVPVQVTWGOQRSWMWPAWGBCGFWLIKJUPTVSVPVR
+      WAWGOQRSWMWSAWGBCHFWLIKJUPTUQURUSVSVPWBWKNZWIWJUTWMVSBUANZWOWRXCVSVPXDWMB
+      CIVAVJWQWTWKBDVTWAWNMVBVCAWKWGBCWBWLIWNJVDTVEVSWEWCAVSWEGQWAUCOOZEPZWCVSV
+      PVQWRVFXAWEXFUEWMVSVQWRWPWTVKXBAWKBCDEFGWAQIWNKJMLVGVCVSHXEGEVSVPVRHXEUEW
+      MWSABCFHIJKVHTVIVLVMVNVO $.
+  $}
+
+  ${
+    ply1sclunit.p $e |- P = ( Poly1 ` R ) $.
+    ply1sclunit.a $e |- A = ( algSc ` P ) $.
+    ply1sclunit.k $e |- K = ( Base ` R ) $.
+    ply1sclunit.u $e |- U = ( Unit ` P ) $.
+    ply1sclunit.v $e |- V = ( Unit ` R ) $.
+    $( A constant polynomial is a unit iff its constant is a unit, over any
+       ring.  Compare ~ ply1asclunit for fields.  Ported from theorem
+       "Polynomial.isUnit__C" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Coeff).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ply1sclunit $p |- ( ( R e. Ring /\ X e. K ) -> ( ( A ` X ) e. U <-> X
+        e. V ) ) $=
+      ( wcel cfv wbr cc0 co eqid syl2anc wceq crg wa cur cdsr coppr cinvr cmulr
+      cco1 simplr cbs cn0 simpll ply1ring syl simpr unitinvcl unitcl coe1fvalcl
+      0nn0 a1i dvdsrmul jca coe1sclmul2fv syl3anc unitlinv fveq2d fveq1d eqtr3d
+      ringidcl ply1sclid ply1scl1 eqtrd eqtr4d breqtrd opprbas opprmul breqtrdi
+      coe1sclmulfv unitrinv isunit sylanbrc ex ply1sclcl ply1sclmul impbid ) CU
+      AMZGEMZUBZGANZDMZGFMZWHWJWKWHWJUBZGCUCNZCUDNZOGWMCUENZUDNZOWKWLGPWIBUFNZN
+      ZUHNZNZGCUGNZQZWMWNWLWGWTEMZGXBWNOWFWGWJUIZWLWRBUJNZMZPUKMZXCWLWRDMZXFWLB
+      UAMZWJXHWLWFXIWFWGWJULZBCHUMUNZWHWJUOZBDWQWIKWQRZUPSXEBDWRXERZKUQUNZXGWLU
+      SUTZWSXEBCWREPWSRXNHJURSZEWNCXAGWTJWNRZXARZVASWLXBPBUCNZUHNZNZWMWLPWRWIBU
+      GNZQZUHNZNZXBYBWLWFWGXFUBZXGYFXBTXJWLWGXFXDXOVBZXPAXEBCYCXAEPGWRHXNJIYCRZ
+      XSVCVDWLPYEYAWLYDXTUHWLXIWJYDXTTXKXLBYCDXTWQWIKXMYIXTRZVESVFVGVHWLWMPWMAN
+      ZUHNZNZYBWLWFWMEMZWMYMTXJWLWFYNXJECWMJWMRZVIUNABCEWMHIJVJSWLPYLYAWLYKXTUH
+      WLWFYKXTTZXJABCWMXTHIYOYJVKZUNVFVGVLZVMVNWLGGWTXAQZWMWPWLGWTGWOUGNZQZYSWP
+      WLWGXCGUUAWPOXDXQEWPWOYTGWTECWOWORZJVOWPRZYTRZVASECYTXAWOWTGJXSUUBUUDVPVQ
+      WLYSYBWMWLPWIWRYCQZUHNZNZYSYBWLWFYGXGUUGYSTXJYHXPAXEBCYCXAEGWRPHXNJIYIXSV
+      RVDWLPUUFYAWLUUEXTUHWLXIWJUUEXTTXKXLBYCDXTWQWIKXMYIYJVSSVFVGVHYRVMVNWNCWO
+      FWMWPGLYOXRUUBUUCVTWAWBWHWKWJWHWKUBZWIXTBUDNZOWIXTBUENZUDNZOWJUUHWIGCUFNZ
+      NZANZWIYCQZXTUUIUUHWIXEMZUUNXEMZWIUUOUUIOUUHWFWGUUPWFWGWKULZWFWGWKUIZAXEB
+      CGEHIJXNWCSZUUHWFUUMEMZUUQUURUUHUUMFMZUVAUUHWFWKUVBUURWHWKUOZCFUULGLUULRZ
+      UPSECFUUMJLUQUNZAXEBCUUMEHIJXNWCSZXEUUIBYCWIUUNXNUUIRZYIVASUUHUUOYKXTUUHU
+      UMGXAQZANZUUOYKUUHWFUVAWGUVIUUOTUURUVEUUSABCYCXAEUUMGHIJXSYIWDVDUUHUVHWMA
+      UUHWFWKUVHWMTUURUVCCXAFWMUULGLUVDXSYOVESVFVHUUHWFYPUURYQUNZVLVNUUHWIWIUUN
+      YCQZXTUUKUUHWIUUNWIUUJUGNZQZUVKUUKUUHUUPUUQWIUVMUUKOUUTUVFXEUUKUUJUVLWIUU
+      NXEBUUJUUJRZXNVOUUKRZUVLRZVASXEBUVLYCUUJUUNWIXNYIUVNUVPVPVQUUHUVKYKXTUUHG
+      UUMXAQZANZUVKYKUUHWFWGUVAUVRUVKTUURUUSUVEABCYCXAEGUUMHIJXSYIWDVDUUHUVQWMA
+      UUHWFWKUVQWMTUURUVCCXAFWMUULGLUVDXSYOVSSVFVHUVJVLVNUUIBUUJDXTUUKWIKYJUVGU
+      VNUVOVTWAWBWE $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $d x P $.
+    $d x R $.
+    $d x U $.
+    $d x V $.
+    ply1domunit.p $e |- P = ( Poly1 ` R ) $.
+    ply1domunit.a $e |- A = ( algSc ` P ) $.
+    ply1domunit.u $e |- U = ( Unit ` P ) $.
+    ply1domunit.v $e |- V = ( Unit ` R ) $.
+    $( The units of the polynomial ring over a domain are the constant
+       polynomials of the units.  Compare ~ deg1unit .  Ported from theorem
+       "Polynomial.isUnit__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Units).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ply1domunit $p |- ( R e. Domn -> ( F e. U <-> E. x e. V ( A ` x ) = F )
+        ) $=
+      ( wcel cfv wceq wa cc0 cbs syl eqid syl2anc cdomn cv wrex cco1 cdg1 simpl
+      crg domnring simpr unitcl deg1unit deg1eq0 syl3anc eqeltrrd wb coe1fvalcl
+      cn0 a1i ply1sclunit mpbid eqcomd fveqeq2 rspcev ex mpbird eleq1 syl5ibcom
+      0nn0 rexlimdva impbid ) DUALZFELZAUBZBMZFNZAGUCZVKVLVPVKVLOZPFUDMZMZGLZVS
+      BMZFNZVPVQWAELZVTVQFWAEVQDUGLZFCQMZLZFDUEMZMPNFWANVQVKWDVKVLUFDUHZRZVQVLW
+      FVKVLUIZWECEFWESZJUJRZWGCDEFWGSZHJUKBWEWGCDFWMHWKIULUMZWJUNVQWDVSDQMZLZWC
+      VTUOWIVQWFPUQLZWPWLWQVQVHURVRWECDFWOPVRSWKHWOSZUPTBCDEWOGVSHIWRJKUSTUTVQF
+      WAWNVAVOWBAVSGVMVSFBVBVCTVDVKVOVLAGVKVMGLZOZVNELZVOVLWTXAWSVKWSUIZWTWDVMW
+      OLZXAWSUOWTVKWDVKWSUFWHRWTWSXCXBWODGVMWRKUJRBCDEWOGVMHIWRJKUSTVEVNFEVFVGV
+      IVJ $.
+  $}
+
+  ${
+    q1peq0.q $e |- Q = ( quot1p ` R ) $.
+    q1peq0.p $e |- P = ( Poly1 ` R ) $.
+    q1peq0.b $e |- B = ( Base ` P ) $.
+    q1peq0.d $e |- D = ( deg1 ` R ) $.
+    q1peq0.z $e |- .0. = ( 0g ` P ) $.
+    q1peq0.c $e |- C = ( Unic1p ` R ) $.
+    $( The quotient of a division by a unitic polynomial is zero iff the
+       dividend has smaller degree than the divisor.  Mathlib states this for
+       monic divisors.  Compare ~ r1pid2 .  Ported from theorem
+       "Polynomial.divByMonic__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Div).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    q1peq0 $p |- ( ( R e. Ring /\ F e. B /\ G e. C ) -> ( ( F Q G ) = .0.
+        <-> ( D ` F ) < ( D ` G ) ) ) $=
+      ( wcel co wceq cfv syl crg w3a clt wbr wa cmulr csg q1peqb simp1 ply1ring
+      eqid simp3 uc1pcl ringlz syl2anc oveq2d cgrp simp2 grpsubid1 eqtrd fveq2d
+      ringgrp breq1d anbi2d bitr3d ring0cl biantrurd bitr4d ) FUAPZGAPZHBPZUBZG
+      HEQIRZIAPZGCSZHCSZUCUDZUEZVQVLVNGIHDUFSZQZDUGSZQZCSZVPUCUDZUEVMVRABCDEFVS
+      GHWAIJKLMWAUKZVSUKZOUHVLWDVQVNVLWCVOVPUCVLWBGCVLWBGIWAQZGVLVTIGWAVLDUAPZH
+      APZVTIRVLVIWHVIVJVKUIDFKUJTZVLVKWIVIVJVKULABDFHKLOUMTADVSHILWFNUNUOUPVLDU
+      QPZVJWGGRVLWHWKWJDVBTVIVJVKURADWAGILNWEUSUOUTVAVCVDVEVLVNVQVLWHVNWJADILNV
+      FTVGVH $.
+  $}
+
+  ${
+    ldg1mulmon.d $e |- D = ( deg1 ` R ) $.
+    ldg1mulmon.p $e |- P = ( Poly1 ` R ) $.
+    ldg1mulmon.b $e |- B = ( Base ` P ) $.
+    ldg1mulmon.t $e |- .x. = ( .r ` P ) $.
+    ldg1mulmon.z $e |- .0. = ( 0g ` P ) $.
+    ldg1mulmon.m $e |- M = ( Monic1p ` R ) $.
+    ldg1mulmon.r $e |- ( ph -> R e. Ring ) $.
+    ldg1mulmon.f $e |- ( ph -> F e. B ) $.
+    ldg1mulmon.g $e |- ( ph -> G e. M ) $.
+    $( Multiplying on the right by a monic polynomial does not change the
+       leading coefficient.  Compare ~ deg1mulmon .  Ported from theorem
+       "Polynomial.leadingCoeff__mul__monic" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ldg1mulmon $p |- ( ph -> ( ( coe1 ` ( F .x. G ) ) ` ( D ` ( F .x. G ) )
+        ) = ( ( coe1 ` F ) ` ( D ` F ) ) ) $=
+      ( cfv co cco1 wceq wa oveq1d crg wcel ply1ring syl mon1pcl ringlz syl2anc
+      simpr adantr eqtrd eqtr4d fveq2d fveq12d wne cur cmulr deg1mulmon mon1pn0
+      caddc eqid coe1mul4 mon1pldg oveq2d cbs cn0 deg1nn0cl coe1fvalcl ringridm
+      syl3anc pm2.61dane ) AGHFUAZCTZVPUBTZTZGCTZGUBTZTZUCGJAGJUCZUDZVQVTVRWAWD
+      VPGUBWDVPJGWDVPJHFUAZJWDGJHFAWCUMZUEAWEJUCZWCADUFUGZHBUGZWGAEUFUGZWHQDELU
+      HUIAHIUGZWISBDEHILMPUJUIZBDFHJMNOUKULUNUOWFUPZUQWDVPGCWMUQURAGJUSZUDZVSWB
+      EUTTZEVATZUAZWBWOVSWBHCTZHUBTTZWQUAZWRWOVSVTWSVDUAZVRTXAWOVQXBVRWOBCDEFGH
+      IJKLMNOPAWJWNQUNZAGBUGZWNRUNZAWNUMZAWKWNSUNVBUQWOBCEFWQGHDJLNWQVEZMKOXCXE
+      XFAWIWNWLUNAHJUSZWNAWKXHSDEHIJLOPVCUIUNVFUOWOWTWPWBWQAWTWPUCZWNAWKXISCEWP
+      HIKWPVEZPVGUIUNVHUOWOWJWBEVITZUGZWRWBUCXCWOXDVTVJUGZXLXEWOWJXDWNXMXCXEXFB
+      CDEGJKLOMVKVNWABDEGXKVTWAVEMLXKVEZVLULXKEWQWPWBXNXGXJVMULUOVO $.
+  $}
+
+  ${
+    ldg1monmul.d $e |- D = ( deg1 ` R ) $.
+    ldg1monmul.p $e |- P = ( Poly1 ` R ) $.
+    ldg1monmul.b $e |- B = ( Base ` P ) $.
+    ldg1monmul.t $e |- .x. = ( .r ` P ) $.
+    ldg1monmul.z $e |- .0. = ( 0g ` P ) $.
+    ldg1monmul.m $e |- M = ( Monic1p ` R ) $.
+    ldg1monmul.r $e |- ( ph -> R e. Ring ) $.
+    ldg1monmul.f $e |- ( ph -> F e. B ) $.
+    ldg1monmul.g $e |- ( ph -> G e. M ) $.
+    $( Multiplying on the left by a monic polynomial does not change the
+       leading coefficient.  Compare ~ ldg1mulmon .  Ported from theorem
+       "Polynomial.leadingCoeff__monic__mul" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Degree.Operations).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ldg1monmul $p |- ( ph -> ( ( coe1 ` ( G .x. F ) ) ` ( D ` ( G .x. F ) )
+        ) = ( ( coe1 ` F ) ` ( D ` F ) ) ) $=
+      ( cfv co cco1 wceq wa oveq2d crg wcel ply1ring syl mon1pcl ringrz syl2anc
+      simpr adantr eqtrd eqtr4d fveq2d fveq12d wne cur cmulr caddc eqid mon1pn0
+      crlreg mon1pldg cui unitrrg 1unit sseldd eqeltrd deg1mul2 coe1mul4 oveq1d
+      wss cbs cn0 deg1nn0cl syl3anc coe1fvalcl ringlidm pm2.61dane ) AHGFUAZCTZ
+      WCUBTZTZGCTZGUBTZTZUCGJAGJUCZUDZWDWGWEWHWKWCGUBWKWCJGWKWCHJFUAZJWKGJHFAWJ
+      UMZUEAWLJUCZWJADUFUGZHBUGZWNAEUFUGZWOQDELUHUIAHIUGZWPSBDEHILMPUJUIZBDFHJM
+      NOUKULUNUOWMUPZUQWKWCGCWTUQURAGJUSZUDZWFEUTTZWIEVATZUAZWIXBWFHCTZHUBTTZWI
+      XDUAZXEXBWFXFWGVBUAZWETXHXBWDXIWEXBBCDEFEVETZHGJKLXJVCZMNOAWQXAQUNZAWPXAW
+      SUNZAHJUSZXAAWRXNSDEHIJLOPVDUIUNZXBXGXCXJAXGXCUCZXAAWRXPSCEXCHIKXCVCZPVFU
+      IUNZXBEVGTZXJXCXBWQXSXJVOXLEXSXJXKXSVCZVHUIXBWQXCXSUGXLEXSXCXTXQVIUIVJVKA
+      GBUGZXARUNZAXAUMZVLUQXBBCEFXDHGDJLNXDVCZMKOXLXMXOYBYCVMUOXBXGXCWIXDXRVNUO
+      XBWQWIEVPTZUGZXEWIUCXLXBYAWGVQUGZYFYBXBWQYAXAYGXLYBYCBCDEGJKLOMVRVSWHBDEG
+      YEWGWHVCMLYEVCZVTULYEEXDXCWIYHYDXQWAULUOWB $.
+  $}
+
+  ${
+    deg1moncom.d $e |- D = ( deg1 ` R ) $.
+    deg1moncom.p $e |- P = ( Poly1 ` R ) $.
+    deg1moncom.b $e |- B = ( Base ` P ) $.
+    deg1moncom.t $e |- .x. = ( .r ` P ) $.
+    deg1moncom.z $e |- .0. = ( 0g ` P ) $.
+    deg1moncom.m $e |- M = ( Monic1p ` R ) $.
+    deg1moncom.r $e |- ( ph -> R e. Ring ) $.
+    deg1moncom.f $e |- ( ph -> F e. B ) $.
+    deg1moncom.g $e |- ( ph -> G e. M ) $.
+    $( Multiplying by a monic polynomial on the left or on the right gives
+       the same degree.  Compare ~ deg1mulmon .  Ported from theorem
+       "Polynomial.Monic.degree__mul__comm" in Lean's Mathlib
+       (Mathlib.Algebra.Polynomial.Monic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    deg1moncom $p |- ( ph -> ( D ` ( G .x. F ) ) = ( D ` ( F .x. G ) ) ) $=
+      ( cfv co wceq wa simpr oveq2d crg wcel ply1ring syl mon1pcl ringrz adantr
+      syl2anc eqtrd eqtr4d oveq1d ringlz fveq2d wne caddc eqid mon1pn0 cco1 cur
+      crlreg mon1pldg cui wss unitrrg 1unit sseldd eqeltrd deg1mul2 cn0 syl3anc
+      deg1nn0cl nn0cnd addcomd deg1mulmon pm2.61dane ) AHGFUAZCTZGHFUAZCTZUBGJA
+      GJUBZUCZWAWCCWFWAGWCWFWAJGWFWAHJFUAZJWFGJHFAWEUDZUEAWGJUBZWEADUFUGZHBUGZW
+      IAEUFUGZWJQDELUHUIZAHIUGZWKSBDEHILMPUJUIZBDFHJMNOUKUMULUNWHUOWFWCJGWFWCJH
+      FUAZJWFGJHFWHUPAWPJUBZWEAWJWKWQWMWOBDFHJMNOUQUMULUNWHUOUOURAGJUSZUCZWBGCT
+      ZHCTZUTUAZWDWSWBXAWTUTUAXBWSBCDEFEVETZHGJKLXCVAZMNOAWLWRQULZAWKWRWOULZAHJ
+      USZWRAWNXGSDEHIJLOPVBUIULZWSXAHVCTTZEVDTZXCAXIXJUBZWRAWNXKSCEXJHIKXJVAZPV
+      FUIULWSEVGTZXCXJWSWLXMXCVHXEEXMXCXDXMVAZVIUIWSWLXJXMUGXEEXMXJXNXLVJUIVKVL
+      AGBUGZWRRULZAWRUDZVMWSXAWTWSXAWSWLWKXGXAVNUGXEXFXHBCDEHJKLOMVPVOVQWSWTWSW
+      LXOWRWTVNUGXEXPXQBCDEGJKLOMVPVOVQVRUNWSBCDEFGHIJKLMNOPXEXPXQAWNWRSULVSUOV
+      T $.
+  $}
+
+  ${
     drnguc1p.p $e |- P = ( Poly1 ` R ) $.
     drnguc1p.b $e |- B = ( Base ` P ) $.
     drnguc1p.z $e |- .0. = ( 0g ` P ) $.

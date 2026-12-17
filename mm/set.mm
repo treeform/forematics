@@ -193283,6 +193283,692 @@ $)
   $}
 
   ${
+    $d j k $.
+    $d j A $.
+    $d j B $.
+    $d j F $.
+    $d j G $.
+    $d j H $.
+    $d j M $.
+    $d j Z $.
+    $d j ph $.
+    $d k F $.
+    $d k G $.
+    $d k H $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    iseradd.1 $e |- Z = ( ZZ>= ` M ) $.
+    iseradd.2 $e |- ( ph -> M e. ZZ ) $.
+    iseradd.3 $e |- ( ph -> seq M ( + , F ) ~~> A ) $.
+    iseradd.4 $e |- ( ph -> seq M ( + , G ) ~~> B ) $.
+    iseradd.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    iseradd.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. CC ) $.
+    iseradd.7 $e |- ( ( ph /\ k e. Z ) -> ( H ` k ) =
+      ( ( F ` k ) + ( G ` k ) ) ) $.
+    $( The sum of two convergent series converges to the sum of their
+       limits.  Compare ~ isermulc2 .  Ported from theorem "HasSum.add" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.InfiniteSum.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iseradd $p |- ( ph -> seq M ( + , H ) ~~> ( A + B ) ) $=
+      ( caddc wcel cc cfv vj cseq cvv seqex a1i cv serf ffvelcdmda wa cuz simpr
+      eleqtrdi cfz co simpll elfzuz syl eleqtrrdi syl2anc wceq seradd climadd )
+      ABCUAQEHUBZQFHUBZQGHUBZHUCIJKLVEUCRAQGHUDUEMAISUAUFZVCADEHIJKNUGUHAISVFVD
+      ADFHIJKOUGUHAVFIRZUIZDEFGHVFVHVFIHUJTZAVGUKJULVHDUFZHVFUMUNRZUIZAVJIRZVJE
+      TZSRAVGVKUOZVLVJVIIVLVKVJVIRVHVKUKVJHVFUPUQJURZNUSVLAVMVJFTZSRVOVPOUSVLAV
+      MVJGTVNVQQUNUTVOVPPUSVAVB $.
+  $}
+
+  ${
+    $d j k $.
+    $d j A $.
+    $d j B $.
+    $d j F $.
+    $d j G $.
+    $d j H $.
+    $d j M $.
+    $d j Z $.
+    $d j ph $.
+    $d k F $.
+    $d k G $.
+    $d k H $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    isersub.1 $e |- Z = ( ZZ>= ` M ) $.
+    isersub.2 $e |- ( ph -> M e. ZZ ) $.
+    isersub.3 $e |- ( ph -> seq M ( + , F ) ~~> A ) $.
+    isersub.4 $e |- ( ph -> seq M ( + , G ) ~~> B ) $.
+    isersub.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    isersub.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. CC ) $.
+    isersub.7 $e |- ( ( ph /\ k e. Z ) -> ( H ` k ) =
+      ( ( F ` k ) - ( G ` k ) ) ) $.
+    $( The difference of two convergent series converges to the difference
+       of their limits.  Compare ~ isermulc2 .  Ported from theorem
+       "HasSum.sub" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Group).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isersub $p |- ( ph -> seq M ( + , H ) ~~> ( A - B ) ) $=
+      ( caddc wcel cc cfv vj cseq cvv seqex a1i cv serf ffvelcdmda wa cuz simpr
+      eleqtrdi cfz simpll elfzuz syl eleqtrrdi syl2anc cmin wceq sersub climsub
+      co ) ABCUAQEHUBZQFHUBZQGHUBZHUCIJKLVFUCRAQGHUDUEMAISUAUFZVDADEHIJKNUGUHAI
+      SVGVEADFHIJKOUGUHAVGIRZUIZDEFGHVGVIVGIHUJTZAVHUKJULVIDUFZHVGUMVCRZUIZAVKI
+      RZVKETZSRAVHVLUNZVMVKVJIVMVLVKVJRVIVLUKVKHVGUOUPJUQZNURVMAVNVKFTZSRVPVQOU
+      RVMAVNVKGTVOVRUSVCUTVPVQPURVAVB $.
+  $}
+
+  ${
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    isermulc1.1 $e |- Z = ( ZZ>= ` M ) $.
+    isermulc1.2 $e |- ( ph -> M e. ZZ ) $.
+    isermulc1.3 $e |- ( ph -> C e. CC ) $.
+    isermulc1.4 $e |- ( ph -> seq M ( + , F ) ~~> A ) $.
+    isermulc1.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    isermulc1.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) x. C ) ) $.
+    $( Multiplication of a convergent series by a constant on the right.
+       Compare ~ isermulc2 .  Ported from theorem "HasSum.mul__right" in Lean's
+       Mathlib (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isermulc1 $p |- ( ph -> seq M ( + , G ) ~~> ( A x. C ) ) $=
+      ( caddc cseq cmul co cli wcel cv wa cfv cc adantr mulcomd eqtrd isermulc2
+      wbr climcl syl breqtrrd ) AOFGPCBQRBCQRSABCDEFGHIJKLMADUAZHTZUBZUMFUCUMEU
+      CZCQRCUPQRNUOUPCMACUDTUNKUEUFUGUHABCAOEGPZBSUIBUDTLBUQUJUKKUFUL $.
+  $}
+
+  ${
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    iserdivc.1 $e |- Z = ( ZZ>= ` M ) $.
+    iserdivc.2 $e |- ( ph -> M e. ZZ ) $.
+    iserdivc.3 $e |- ( ph -> C e. CC ) $.
+    iserdivc.4 $e |- ( ph -> C =/= 0 ) $.
+    iserdivc.5 $e |- ( ph -> seq M ( + , F ) ~~> A ) $.
+    iserdivc.6 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    iserdivc.7 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) / C ) ) $.
+    $( Division of a convergent series by a nonzero constant.  Ported from
+       theorem "HasSum.div__const" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iserdivc $p |- ( ph -> seq M ( + , G ) ~~> ( A / C ) ) $=
+      ( caddc cseq cdiv co wcel c1 cmul cli reccld cv wa cfv adantr cc0 divrecd
+      cc wne eqtrd isermulc1 wbr climcl syl breqtrrd ) APFGQBUACRSZUBSBCRSUCABU
+      SDEFGHIJACKLUDMNADUEZHTZUFZUTFUGUTEUGZCRSVCUSUBSOVBVCCNACUKTVAKUHACUIULVA
+      LUHUJUMUNABCAPEGQZBUCUOBUKTMBVDUPUQKLUJUR $.
+  $}
+
+  ${
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    iserneg.1 $e |- Z = ( ZZ>= ` M ) $.
+    iserneg.2 $e |- ( ph -> M e. ZZ ) $.
+    iserneg.3 $e |- ( ph -> seq M ( + , F ) ~~> A ) $.
+    iserneg.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    iserneg.5 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = -u ( F ` k ) ) $.
+    $( The termwise negation of a convergent series converges to the negated
+       limit.  Ported from theorem "HasSum.neg" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Group).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iserneg $p |- ( ph -> seq M ( + , G ) ~~> -u A ) $=
+      ( caddc cseq cneg cmul co cli cc wcel c1 neg1cn a1i cfv mulm1d eqtr4d wbr
+      cv wa isermulc2 climcl syl breqtrd ) AMEFNUAOZBPQBORABUNCDEFGHIUNSTAUBUCJ
+      KACUHZGTUIZUOEUDUODUDZOUNUQPQLUPUQKUEUFUJABAMDFNZBRUGBSTJBURUKULUEUM $.
+  $}
+
+  ${
+    $d k F $.
+    $d k G $.
+    $d k H $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgadd.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgadd.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgadd.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgadd.4 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. CC ) $.
+    cvgadd.5 $e |- ( ( ph /\ k e. Z ) -> ( H ` k ) =
+      ( ( F ` k ) + ( G ` k ) ) ) $.
+    cvgadd.6 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    cvgadd.7 $e |- ( ph -> seq M ( + , G ) e. dom ~~> ) $.
+    $( The termwise sum of two convergent series is a convergent series.
+       Ported from theorem "Summable.add" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgadd $p |- ( ph -> seq M ( + , H ) e. dom ~~> ) $=
+      ( caddc cseq cli cfv wbr wcel co cdm climdm iseradd climrel releldmi syl
+      sylib ) AOEFPZOCFPZQRZODFPZQRZOUAZQSUIQUBZTAUKUMBCDEFGHIAUJUOTUJUKQSMUJUC
+      UHAULUOTULUMQSNULUCUHJKLUDUIUNQUEUFUG $.
+  $}
+
+  ${
+    $d k F $.
+    $d k G $.
+    $d k H $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgsub.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgsub.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgsub.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgsub.4 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. CC ) $.
+    cvgsub.5 $e |- ( ( ph /\ k e. Z ) -> ( H ` k ) =
+      ( ( F ` k ) - ( G ` k ) ) ) $.
+    cvgsub.6 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    cvgsub.7 $e |- ( ph -> seq M ( + , G ) e. dom ~~> ) $.
+    $( The termwise difference of two convergent series is a convergent
+       series.  Ported from theorem "Summable.sub" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Group).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgsub $p |- ( ph -> seq M ( + , H ) e. dom ~~> ) $=
+      ( caddc cseq cli cfv wbr wcel cmin co cdm climdm isersub climrel releldmi
+      sylib syl ) AOEFPZOCFPZQRZODFPZQRZUAUBZQSUJQUCZTAULUNBCDEFGHIAUKUPTUKULQS
+      MUKUDUHAUMUPTUMUNQSNUMUDUHJKLUEUJUOQUFUGUI $.
+  $}
+
+  ${
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgmulc2.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgmulc2.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgmulc2.3 $e |- ( ph -> C e. CC ) $.
+    cvgmulc2.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgmulc2.5 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( C x. ( F ` k ) ) ) $.
+    cvgmulc2.6 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    $( Multiplying the terms of a convergent series by a constant gives a
+       convergent series.  Ported from theorem "Summable.mul__left" in Lean's
+       Mathlib (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgmulc2 $p |- ( ph -> seq M ( + , G ) e. dom ~~> ) $=
+      ( caddc cseq cli cfv cmul wbr wcel co cdm climdm sylib isermulc2 releldmi
+      climrel syl ) ANEFOZBNDFOZPQZRUAZPSUIPUBZTAUKBCDEFGHIJAUJUMTUJUKPSMUJUCUD
+      KLUEUIULPUGUFUH $.
+  $}
+
+  ${
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgmulc2b.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgmulc2b.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgmulc2b.3 $e |- ( ph -> C e. CC ) $.
+    cvgmulc2b.4 $e |- ( ph -> C =/= 0 ) $.
+    cvgmulc2b.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgmulc2b.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( C x. ( F ` k ) ) ) $.
+    $( Multiplying the terms of a series by a nonzero constant does not
+       change whether it converges.  Compare ~ cvgmulc2 .  Ported from theorem
+       "summable__mul__left__iff" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgmulc2b $p |- ( ph -> ( seq M ( + , G ) e. dom ~~> <-> seq M ( + , F
+        ) e. dom ~~> ) ) $=
+      ( wcel wa cdiv co adantr cc adantlr caddc cseq cli cdm c1 reccld cfv cmul
+      cz cv mulcld eqeltrd wceq oveq1d cc0 divcan3d eqtrd divrec2d eqtr3d simpr
+      wne cvgmulc2 impbida ) AUAEFUBUCUDZNZUADFUBVDNZAVEOUEBPQZCEDFGHAFUINZVEIR
+      AVGSNVEABJKUFRACUJZGNZVIEUGZSNVEAVJOZVKBVIDUGZUHQZSMVLBVMABSNZVJJRZLUKULZ
+      TAVJVMVGVKUHQZUMVEVLVKBPQZVMVRVLVSVNBPQVMVLVKVNBPMUNVLVMBLVPABUOVAVJKRZUP
+      UQVLVKBVQVPVTURUSTAVEUTVBAVFOBCDEFGHAVHVFIRAVOVFJRAVJVMSNVFLTAVJVKVNUMVFM
+      TAVFUTVBVC $.
+  $}
+
+  ${
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgnegb.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgnegb.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgnegb.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgnegb.4 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = -u ( F ` k ) ) $.
+    $( Negating the terms of a series does not change whether it converges.
+       Ported from theorem "summable__neg__iff" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Group).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgnegb $p |- ( ph -> ( seq M ( + , G ) e. dom ~~> <-> seq M ( + , F )
+        e. dom ~~> ) ) $=
+      ( c1 cneg cc wcel neg1cn a1i cc0 wne neg1ne0 cfv cv wa cmul mulm1d eqtr4d
+      co cvgmulc2b ) AKLZBCDEFGHUHMNAOPUHQRASPIABUAZFNUBZUIDTUICTZLUHUKUCUFJUJU
+      KIUDUEUG $.
+  $}
+
+  ${
+    $d k C $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    cvgdivc.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgdivc.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgdivc.3 $e |- ( ph -> C e. CC ) $.
+    cvgdivc.4 $e |- ( ph -> C =/= 0 ) $.
+    cvgdivc.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    cvgdivc.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( ( F ` k ) / C ) ) $.
+    cvgdivc.7 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    $( Dividing the terms of a convergent series by a nonzero constant gives
+       a convergent series.  Ported from theorem "Summable.div__const" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cvgdivc $p |- ( ph -> seq M ( + , G ) e. dom ~~> ) $=
+      ( c1 cdiv co wcel cfv adantr reccld cv wa cmul cc divrec2d eqtrd cvgmulc2
+      cc0 wne ) AOBPQZCDEFGHIABJKUALACUBZGRZUCZULESULDSZBPQUKUOUDQMUNUOBLABUERU
+      MJTABUIUJUMKTUFUGNUH $.
+  $}
+
+  ${
+    $d j k m F $.
+    $d j k m G $.
+    $d j k M $.
+    $d j k ph $.
+    $d j k m Z $.
+    $d j A $.
+    $d j B $.
+    isumsub.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumsub.2 $e |- ( ph -> M e. ZZ ) $.
+    isumsub.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumsub.4 $e |- ( ( ph /\ k e. Z ) -> A e. CC ) $.
+    isumsub.5 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = B ) $.
+    isumsub.6 $e |- ( ( ph /\ k e. Z ) -> B e. CC ) $.
+    isumsub.7 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    isumsub.8 $e |- ( ph -> seq M ( + , G ) e. dom ~~> ) $.
+    $( Subtraction of infinite sums.  Compare ~ isumadd .  Ported from
+       theorem "Summable.tsum__sub" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Group).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumsub $p |- ( ph -> sum_ k e. Z ( A - B ) = ( sum_ k e. Z A - sum_ k
+        e. Z B ) ) $=
+      ( vm cmin co cfv cv cmpt wcel wa cc eqid wceq fveq2 oveq12d simpr eqeltrd
+      csu subcld fvmptd3 eqtrd isumclim2 isersub isumclim ) ABCRSZHBDULZHCDULZR
+      SDQHQUAZETZVBFTZRSZUBZGHIJADUAZHUCZUDZVGVFTVGETZVGFTZRSZUSVIQVGVEVLHVFUEV
+      FUFVBVGUGVCVJVDVKRVBVGEUHVBVGFUHUIAVHUJVIVJVKVIVJBUEKLUKZVIVKCUEMNUKZUMUN
+      ZVIVJBVKCRKMUIUOVIBCLNUMAUTVADEFVFGHIJABDEGHIJKLOUPACDFGHIJMNPUPVMVNVOUQU
+      R $.
+  $}
+
+  ${
+    $d k B $.
+    $d k F $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    isumclimb.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumclimb.2 $e |- ( ph -> M e. ZZ ) $.
+    isumclimb.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumclimb.4 $e |- ( ( ph /\ k e. Z ) -> A e. CC ) $.
+    isumclimb.5 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    $( A convergent series converges to ` B ` exactly when its sum is ` B `
+       .  Compare ~ isumclim and ~ isumclim2 .  Ported from theorem
+       "Summable.hasSum__iff" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumclimb $p |- ( ph -> ( seq M ( + , F ) ~~> B <-> sum_ k e. Z A = B )
+        ) $=
+      ( caddc cseq cli wbr csu wa adantr simpr climuni syl2anc breqtrd impbida
+      wceq isumclim2 ) AMEFNZCOPZGBDQZCUEZAUHRUGUIOPZUHUJAUKUHABDEFGHIJKLUFZSAU
+      HTUICUGUAUBAUJRUGUICOAUKUJULSAUJTUCUD $.
+  $}
+
+  ${
+    $d k F $.
+    $d k M $.
+    $d k N $.
+    $d k Z $.
+    $d k ph $.
+    iserfvle.1 $e |- Z = ( ZZ>= ` M ) $.
+    iserfvle.2 $e |- ( ph -> M e. ZZ ) $.
+    iserfvle.3 $e |- ( ph -> seq M ( + , F ) ~~> A ) $.
+    iserfvle.4 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    iserfvle.5 $e |- ( ( ph /\ k e. Z ) -> 0 <_ ( F ` k ) ) $.
+    iserfvle.6 $e |- ( ph -> N e. Z ) $.
+    $( A term of a convergent series of nonnegative real numbers is at most
+       its limit.  Mathlib only needs the other terms to be nonnegative.
+       Compare ~ climserle .  Ported from theorem "le__hasSum" in Lean's
+       Mathlib (Mathlib.Topology.Algebra.InfiniteSum.Order).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iserfvle $p |- ( ph -> ( F ` N ) <_ A ) $=
+      ( cfv csu cle wcel cc wceq cli cv fveq2 eleq1d wa recnd ralrimiva rspcdva
+      csn sumsn syl2anc cfn snfi a1i snssd eqidd caddc wbr cdm climrel releldmi
+      cseq syl isumless eqbrtrrd isumclim breqtrd ) AFDNZGCUAZDNZCOZBPAFUHZVICO
+      ZVGVJPAFGQVGRQZVLVGSMAVIRQZVMCGFVHFSVIVGRVHFDUBZUCAVNCGAVHGQUDZVIKUEZUFMU
+      GVIVGCFGVOUIUJAVKVICDEGHIVKUKQAFULUMAFGMUNVPVIUOZKLAUPDEVAZBTUQVSTURQJVSB
+      TUSUTVBVCVDAVIBCDEGHIVRVQJVEVF $.
+  $}
+
+  ${
+    $d k B $.
+    $d k F $.
+    $d k M $.
+    $d k N $.
+    $d k Z $.
+    $d k ph $.
+    isumgt0.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumgt0.2 $e |- ( ph -> M e. ZZ ) $.
+    isumgt0.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumgt0.4 $e |- ( ( ph /\ k e. Z ) -> A e. RR ) $.
+    isumgt0.5 $e |- ( ( ph /\ k e. Z ) -> 0 <_ A ) $.
+    isumgt0.6 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    isumgt0.7 $e |- ( k = N -> A = B ) $.
+    isumgt0.8 $e |- ( ph -> N e. Z ) $.
+    isumgt0.9 $e |- ( ph -> 0 < B ) $.
+    $( A convergent series of nonnegative real numbers with a positive term
+       has a positive sum.  Compare ~ isumge0 .  Ported from theorem
+       "Summable.tsum__pos" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Order).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumgt0 $p |- ( ph -> 0 < sum_ k e. Z A ) $=
+      ( cr wcel wceq cc0 csu cv eleq1d ralrimiva rspcdva isumrecl cfv cle fveq2
+      0red eqeq12d recnd isumclim2 eqeltrd breqtrrd iserfvle eqbrtrrd ltletrd
+      wa ) AUACHBDUBZAUKABRSZCRSDHGDUCZGTZBCROUDAVBDHLUEPUFABDEFHIJKLNUGQAGEUHZ
+      CVAUIAVCEUHZBTZVECTDHGVDVFVEBCVCGEUJOULAVGDHKUEPUFAVADEFGHIJABDEFHIJKAVCH
+      SUTZBLUMNUNVHVFBRKLUOVHUABVFUIMKUPPUQURUS $.
+  $}
+
+  ${
+    $d j k m F $.
+    $d j k m G $.
+    $d j k M $.
+    $d j k ph $.
+    $d j k m Z $.
+    $d j A $.
+    $d j B $.
+    $d k C $.
+    $d k D $.
+    $d k N $.
+    $d m k $.
+    $d m M $.
+    $d m ph $.
+    isumlt.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumlt.2 $e |- ( ph -> M e. ZZ ) $.
+    isumlt.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumlt.4 $e |- ( ( ph /\ k e. Z ) -> A e. RR ) $.
+    isumlt.5 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = B ) $.
+    isumlt.6 $e |- ( ( ph /\ k e. Z ) -> B e. RR ) $.
+    isumlt.7 $e |- ( ( ph /\ k e. Z ) -> A <_ B ) $.
+    isumlt.8 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    isumlt.9 $e |- ( ph -> seq M ( + , G ) e. dom ~~> ) $.
+    isumlt.10 $e |- ( k = N -> A = C ) $.
+    isumlt.11 $e |- ( k = N -> B = D ) $.
+    isumlt.12 $e |- ( ph -> N e. Z ) $.
+    isumlt.13 $e |- ( ph -> C < D ) $.
+    $( Strict comparison of infinite sums: if every term of a convergent
+       real series is at most the corresponding term of another, and one is
+       strictly smaller, then so is the sum.  Compare ~ isumle .  Ported from
+       theorem "Summable.tsum__lt__tsum" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Order).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumlt $p |- ( ph -> sum_ k e. Z A < sum_ k e. Z B ) $=
+      ( vm csu clt wbr cc0 cmin co cv cfv cmpt wcel wa cc eqid wceq fveq2 simpr
+      oveq12d recnd eqeltrd subcld fvmptd3 eqtrd resubcld subge0d mpbird cvgsub
+      cle cr eleq1d ralrimiva rspcdva posdifd isumgt0 isumsub breqtrd isumrecl
+      mpbid ) AKBFUFZKCFUFZUGUHUIWDWCUJUKZUGUHAUIKCBUJUKZFUFWEUGAWFEDUJUKZFUEKU
+      EULZHUMZWHGUMZUJUKZUNZIJKLMAFULZKUOZUPZWMWLUMWMHUMZWMGUMZUJUKZWFWOUEWMWKW
+      RKWLUQWLURWHWMUSWIWPWJWQUJWHWMHUTWHWMGUTVBAWNVAWOWPWQWOWPCUQPWOCQVCZVDZWO
+      WQBUQNWOBOVCZVDZVEVFZWOWPCWQBUJPNVBVGWOCBQOVHWOUIWFVLUHBCVLUHRWOCBQOVIVJA
+      FHGWLIKLMWTXBXCTSVKWMJUSZCEBDUJUBUAVBUCADEUGUHUIWGUGUHUDADEABVMUOZDVMUOFK
+      JXDBDVMUAVNAXEFKOVOUCVPACVMUOZEVMUOFKJXDCEVMUBVNAXFFKQVOUCVPVQWBVRACBFHGI
+      KLMPWSNXATSVSVTAWCWDABFGIKLMNOSWAACFHIKLMPQTWAVQVJ $.
+  $}
+
+  ${
+    $d k F $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    isumle0.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumle0.2 $e |- ( ph -> M e. ZZ ) $.
+    isumle0.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumle0.4 $e |- ( ( ph /\ k e. Z ) -> A e. RR ) $.
+    isumle0.5 $e |- ( ( ph /\ k e. Z ) -> A <_ 0 ) $.
+    isumle0.6 $e |- ( ph -> seq M ( + , F ) e. dom ~~> ) $.
+    $( An infinite sum of nonpositive terms is nonpositive.  Compare ~
+       isumge0 .  Ported from theorem "tsum__nonpos" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Order).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumle0 $p |- ( ph -> sum_ k e. Z A <_ 0 ) $=
+      ( csu cc0 cle cfv wcel wceq syl cli cuz csn cxp cv wa simpr eleqtrdi c0ex
+      fvconst2 0red caddc cseq wbr cdm serclim0 climrel releldmi isumle wss cfn
+      cz wo eqimssi orci sumz ax-mp breqtrdi ) AFBCMFNCMZNOABNCDEUAPZNUBUCZEFGH
+      IJACUDZFQZUEZVKVIQVKVJPNRVMVKFVIAVLUFGUGVINVKUHUISVMUJKLAUKVJEULZNTUMZVNT
+      UNQAEVAQVOHEUOSVNNTUPUQSURFVIUSZFUTQZVBVHNRVPVQFVIGVCVDFCEVEVFVG $.
+  $}
+
+  ${
+    $d j k $.
+    $d j F $.
+    $d j M $.
+    $d j Z $.
+    $d j ph $.
+    $d k F $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    isereq0.1 $e |- Z = ( ZZ>= ` M ) $.
+    isereq0.2 $e |- ( ph -> M e. ZZ ) $.
+    isereq0.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    isereq0.4 $e |- ( ( ph /\ k e. Z ) -> 0 <_ ( F ` k ) ) $.
+    $( A series of nonnegative real numbers converges to zero exactly when
+       all its terms are zero.  Ported from theorem
+       "hasSum__zero__iff__of__nonneg" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Order).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isereq0 $p |- ( ph -> ( seq M ( + , F ) ~~> 0 <-> A. k e. Z ( F ` k ) =
+        0 ) ) $=
+      ( vj cc0 wbr cfv wceq wral wa wcel cle adantr adantlr caddc cli cv simplr
+      cseq cz simpr iserfvle fveq2 breq2d ralrimiva ad2antrr rspcdva jca eleq1d
+      0red letri3d mpbird cuz csn cxp eqeq1d eleqtrrdi c0ex fvconst2 syl eqtr4d
+      cr seqfeq serclim0 eqbrtrd impbida cbvralvw bitrdi ) AUACDUEZKUBLZJUCZCMZ
+      KNZJEOZBUCZCMZKNZBEOAVPVTAVPPZVSJEWDVQEQZPZVSVRKRLZKVRRLZPWFWGWHWFKBCDVQE
+      FWDDUFQZWEAWIVPGSSAVPWEUDWDWAEQZWBVHQZWEAWJWKVPHTTWDWJKWBRLZWEAWJWLVPITTW
+      DWEUGZUHWFWLWHBEVQWAVQNZWBVRKRWAVQCUIZUJAWLBEOVPWEAWLBEIUKULWMUMUNWFVRKWF
+      WKVRVHQBEVQWNWBVRVHWOUOAWKBEOVPWEAWKBEHUKULWMUMWFUPUQURUKAVTPZVOUADUSMZKU
+      TVAZDUEZKUBWPUABCWRDAWIVTGSZWPWAWQQZPZWBKWAWRMZXBVSWCJEWAVQWANVRWBKVQWACU
+      IVBZWPVTXAAVTUGSXBWAWQEWPXAUGZFVCUMXBXAXCKNXEWQKWAVDVEVFVGVIWPWIWSKUBLWTD
+      VJVFVKVLVSWCJBEXDVMVN $.
+  $}
+
+  ${
+    $d j k $.
+    $d j x $.
+    $d k x $.
+    $d j C $.
+    $d j F $.
+    $d j M $.
+    $d j Z $.
+    $d j ph $.
+    $d k F $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    $d x C $.
+    $d x F $.
+    $d x M $.
+    $d x Z $.
+    $d x ph $.
+    cvgub.1 $e |- Z = ( ZZ>= ` M ) $.
+    cvgub.2 $e |- ( ph -> M e. ZZ ) $.
+    cvgub.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. RR ) $.
+    cvgub.4 $e |- ( ( ph /\ k e. Z ) -> 0 <_ ( F ` k ) ) $.
+    cvgub.5 $e |- ( ph -> C e. RR ) $.
+    cvgub.6 $e |- ( ( ph /\ j e. Z ) -> ( seq M ( + , F ) ` j ) <_ C ) $.
+    $( A series of nonnegative real numbers whose partial sums are bounded
+       above converges.  Compare ~ isumsup2 .  Ported from theorem
+       "summable__of__sum__range__le" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgub $p |- ( ph -> seq M ( + , F ) e. dom ~~> ) $=
+      ( vx cr cli wbr wcel cv cle caddc cseq crn clt csup cdm cfv eqid wa eqidd
+      wral wrex ralrimiva wceq ralbidv rspcev syl2anc isumsup2 climrel releldmi
+      breq2 syl ) AUAEFUBZVCUCOUDUEZPQVCPUFRANDSZEUGZCDEVCFGHVCUHIAVEGRUIVFUJJK
+      ABORCSVCUGZBTQZCGUKZVGNSZTQZCGUKZNOULLAVHCGMUMVLVINBOVJBUNVKVHCGVJBVGTVAU
+      OUPUQURVCVDPUSUTVB $.
+  $}
+
+  ${
+    $d j k $.
+    $d j A $.
+    $d j C $.
+    $d j F $.
+    $d j M $.
+    $d j Z $.
+    $d j ph $.
+    $d k C $.
+    $d k F $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    isumlub.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumlub.2 $e |- ( ph -> M e. ZZ ) $.
+    isumlub.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumlub.4 $e |- ( ( ph /\ k e. Z ) -> A e. RR ) $.
+    isumlub.5 $e |- ( ( ph /\ k e. Z ) -> 0 <_ A ) $.
+    isumlub.6 $e |- ( ph -> C e. RR ) $.
+    isumlub.7 $e |- ( ( ph /\ j e. Z ) -> ( seq M ( + , F ) ` j ) <_ C ) $.
+    $( An upper bound of the partial sums of a series of nonnegative real
+       numbers is an upper bound of its sum.  Compare ~ cvgub .  Ported from
+       theorem "Real.tsum__le__of__sum__range__le" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumlub $p |- ( ph -> sum_ k e. Z A <_ C ) $=
+      ( cv wcel wa cfv cr csu caddc cseq csn cxp recnd eqeltrd cc0 cle breqtrrd
+      cvgub isumclim2 cc cz cli wbr cuz eqimss2i cvv eqeltri climconst2 syl2anc
+      fvex serfre ffvelcdmda wceq adantr simpr fvconst2g climle ) AHBEUACDUBFGU
+      CZHCUDUEZGHIJABEFGHIJKAEPZHQRZBLUFACDEFGHIJVNVMFSZBTKLUGZVNUHBVOUIMKUJNOU
+      KULACUMQGUNQVLCUOUPACNUFJCGHHGUQSZIURHVQUSIGUQVCUTVAVBAHTDPZVKAEFGHIJVPVD
+      VEAVRHQZRZVRVLSZCTVTCTQZVSWACVFAWBVSNVGZAVSVHHCVRTVIVBZWCUGVTVRVKSCWAUIOW
+      DUJVJ $.
+  $}
+
+  ${
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    isumabs.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumabs.2 $e |- ( ph -> M e. ZZ ) $.
+    isumabs.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumabs.4 $e |- ( ( ph /\ k e. Z ) -> A e. CC ) $.
+    isumabs.5 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) = ( abs ` A ) ) $.
+    isumabs.6 $e |- ( ph -> seq M ( + , G ) e. dom ~~> ) $.
+    $( Triangle inequality for an absolutely convergent infinite sum.
+       Compare ~ fsumabs and ~ iserabs .  Ported from theorem
+       "norm__tsum__le__tsum__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.InfiniteSum).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isumabs $p |- ( ph -> ( abs ` sum_ k e. Z A ) <_ sum_ k e. Z ( abs ` A
+        ) ) $=
+      ( csu cabs cfv cv wcel wa isumclim2 fveq2d eqtr4d eqeltrd abscvgcvg recnd
+      cc abscld iserabs ) AGBCNGBOPZCNCDEFGHABCDFGHIJKACEDFGHIACQZGRSZUJEPUIUJD
+      PZOPLUKULBOJUAUBZUKULBUFJKUCZMUDTAUICEFGHILUKUIUKBKUGUEMTIUNUMUH $.
+  $}
+
+  ${
     $d j k n x F $.  $d j k n x G $.  $d x N $.  $d j k n x ph $.
     climcnds.1 $e |- ( ( ph /\ k e. NN ) -> ( F ` k ) e. RR ) $.
     climcnds.2 $e |- ( ( ph /\ k e. NN ) -> 0 <_ ( F ` k ) ) $.

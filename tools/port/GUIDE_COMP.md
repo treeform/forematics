@@ -59,18 +59,18 @@ In the text above one backtick is written doubled; in set.mm it is single.
   module for repeated step patterns, and prove small lemmas first. Build
   often: put finished theorems first in `ALL` and add one at a time.
 - Bound variables need `dvlines`. The verifiers report a missing `$d`.
-- `STOP` for `finish.sh`: the label of the first real `$p` after your
-  insertion point in your snapshot. The coordinator gives it to you. Do not
-  take a label that only appears inside a comment (`anything` in the guides
-  section is one); the first `$p` after the whole part is `conventions`.
-- `MARKUP` takes one label pattern. If your labels share no prefix, run
-  `finish.sh` once per pattern or use a pattern such as `*` that covers them
-  (slow but fine).
+- Check your work with the Nim tool, from the repository root:
+  `WORK=<dir> SRC=<dir>/base.mm tools/port/finish label1 label2 ...`
+  It compresses the proofs, runs `./forematics` on the whole work file and
+  fails on new lines over 79 characters. It ends with
+  "ALL CHECKS PASSED for N theorems". There are no `STOP` and `MARKUP`
+  settings any more, and metamath.exe and mmverify.py are not used. If the
+  binary is missing, build it once with `nimble porttools`.
 - Do not add to `SKIPPED.md`. Do not edit any file except your own module.
 
 ## Report back
 
-Give: the module path, the anchor, the `STOP` label, the exact `finish.sh`
+Give: the module path, the anchor, the exact `tools/port/finish`
 output of your last run, a table of label and statement for every theorem in
 order, which targets were not reached and why, and any definition that looks
 wrong or awkward to you.

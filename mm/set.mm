@@ -630221,6 +630221,28 @@ $)
 
 
 
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Coded syntax is primitive recursive
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  The operations on codes of terms and formulas of arithmetic are
+  primitive recursive functions, in the sense of the part on computability
+  theory.
+$)
+
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Provability is computably enumerable
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  Derivations of the sequent calculus are coded as numbers, a primitive
+  recursive function checks them, and the set of theorems of a decidable
+  theory is the domain of a partial recursive function.
+$)
+
+
 $( Begin $[ set-guidesetc.mm $] $)
 $(
 ###############################################################################

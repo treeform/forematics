@@ -213138,6 +213138,304 @@ $)
       UFUGUQUHUSHBUIUJTUQVEUTVASVFAURBULUMT $.
   $}
 
+  ${
+    $( The Euler ` phi ` function is at most its argument.  Compare ~ phicl2
+       .  Ported from theorem "Nat.totient__le" in Lean's Mathlib
+       (Mathlib.Data.Nat.Totient).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    phile $p |- ( N e. NN -> ( phi ` N ) <_ N ) $=
+      ( cn wcel cphi cfv c1 cfz co cle wbr phicl2 elfzle2 syl ) ABCADEZFAGHCNAI
+      JAKNFALM $.
+  $}
+
+  ${
+    $( The Euler ` phi ` function is less than its argument from ` 2 ` on.
+       Compare ~ phibnd .  Ported from theorem "Nat.totient__lt" in Lean's
+       Mathlib (Mathlib.Data.Nat.Totient).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    philt $p |- ( N e. ( ZZ>= ` 2 ) -> ( phi ` N ) < N ) $=
+      ( c2 cuz cfv wcel cphi clt wbr c1 cmin co cle phibnd cz wb eluz2nn phicld
+      nnzd zltlem1 syl2anc mpbird ) ABCDEZAFDZAGHZUCAIJKLHZAMUBUCNEANEUDUEOUBUC
+      UBAAPZQRUBAUFRUCASTUA $.
+  $}
+
+  ${
+    $( Value of the Euler ` phi ` function at ` 2 ` .  Ported from theorem
+       "Nat.totient__two" in Lean's Mathlib (Mathlib.Data.Nat.Totient).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    phi2 $p |- ( phi ` 2 ) = 1 $=
+      ( c2 cphi cfv c1 cmin co cprime wcel wceq 2prm phiprm ax-mp 2m1e1 eqtri )
+      ABCZADEFZDAGHOPIJAKLMN $.
+  $}
+
+  ${
+    $( Value of the Euler ` phi ` function at a prime power, with the
+       exponent written as a successor.  Compare ~ phiprmpw .  Ported from
+       theorem "Nat.totient__prime__pow__succ" in Lean's Mathlib
+       (Mathlib.Data.Nat.Totient).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    phiprmpwp1 $p |- ( ( P e. Prime /\ K e. NN0 ) -> ( phi ` ( P ^ ( K + 1
+        ) ) ) = ( ( P ^ K ) x. ( P - 1 ) ) ) $=
+      ( cprime wcel cn0 wa c1 caddc co cexp cphi cfv cmin cmul wceq simpl simpr
+      cn nn0p1nn syl phiprmpw syl2anc cc nn0cnd pncan1 oveq2d oveq1d eqtrd ) AC
+      DZBEDZFZABGHIZJIKLZAULGMIZJIZAGMIZNIZABJIZUPNIUKUIULRDZUMUQOUIUJPUKUJUSUI
+      UJQZBSTAULUAUBUKUOURUPNUKUNBAJUKBUCDUNBOUKBUTUDBUETUFUGUH $.
+  $}
+
+  ${
+    $( The Euler ` phi ` function of a prime times a number not divisible by
+       it.  Compare ~ phimul .  Ported from theorem
+       "Nat.totient__mul__of__prime__of__not__dvd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Totient).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    phimulprm $p |- ( ( P e. Prime /\ N e. NN /\ -. P || N ) -> ( phi ` ( P
+        x. N ) ) = ( ( P - 1 ) x. ( phi ` N ) ) ) $=
+      ( cprime wcel cn cdvds wbr wn w3a cmul co cphi cmin cgcd wceq simp1 prmnn
+      cfv c1 syl simp2 simp3 cz nnzd coprm syl2anc phimul syl3anc phiprm oveq1d
+      wb mpbid eqtrd ) ACDZBEDZABFGHZIZABJKLRZALRZBLRZJKZASMKZUTJKUQAEDZUOABNKS
+      OZURVAOUQUNVCUNUOUPPZAQTUNUOUPUAZUQUPVDUNUOUPUBUQUNBUCDUPVDUKVEUQBVFUDABU
+      EUFULABUGUHUQUSVBUTJUQUNUSVBOVEAUITUJUM $.
+  $}
+
+  ${
+    $( The Euler ` phi ` function is even from ` 3 ` on.  The proof applies
+       Euler's theorem ~ eulerth to ` -u 1 ` .  Ported from theorem
+       "Nat.totient__even" in Lean's Mathlib (Mathlib.Data.Nat.Totient).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    phieven $p |- ( N e. ( ZZ>= ` 3 ) -> 2 || ( phi ` N ) ) $=
+      ( c3 cuz cfv wcel c2 cdvds wbr wn cle c1 co cmo wceq syl nnzd syl2anc a1i
+      cz cn cphi wa cneg cmin simpl uzuzle23 eluz2nn phicld simpr m1expo oveq1d
+      cexp cgcd neg1z 1z neggcd 1gcd eqtrd eulerth syl3anc eqtr3d moddvds mpbid
+      eqcomd wb caddc cc ax-1cn subneg mp2an 1p1e2 eqtri breqtrdi wi 2nn dvdsle
+      mpd clt cr 2re 3re nnred 2lt3 eluzle ltletrd ltnled pm2.65da notnotrd ) A
+      BCDEZFAUADZGHZWIWKIZAFJHZWIWLUBZAFGHZWMWNAKKUCZUDLZFGWNKAMLZWPAMLZNZAWQGH
+      ZWNWSWRWNWPWJULLZAMLZWSWRWNXBWPAMWNWJSEWLXBWPNWNWJWNAWNWIATEZWIWLUEZWIAFC
+      DEXDAUFAUGOOZUHPWIWLUIWJUJQUKWNXDWPSEZWPAUMLZKNXCWRNXFXGWNUNRZWNXHKAUMLZK
+      WNKSEZASEZXHXJNXKWNUORZWNAXFPZKAUPQWNXLXJKNXNAUQOURWPAUSUTVAVDWNXDXKXGWTX
+      AVEXFXMXIKWPAVBUTVCWQKKVFLZFKVGEZXPWQXONVHVHKKVIVJVKVLVMWNXLFTEZWOWMVNXNX
+      QWNVORAFVPQVQWNFAVRHWMIWNFBAFVSEWNVTRZBVSEWNWARWNAXFWBZFBVRHWNWCRWNWIBAJH
+      XEBAWDOWEWNFAXRXSWFVCWGWH $.
+  $}
+
+  ${
+    $( The Euler ` phi ` function is odd only at ` 1 ` and ` 2 ` .  Compare
+       ~ phieven .  Ported from theorem "Nat.odd__totient__iff" in Lean's
+       Mathlib (Mathlib.Data.Nat.Totient).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    phiodd $p |- ( N e. NN -> ( -. 2 || ( phi ` N ) <-> ( N = 1 \/ N = 2 )
+        ) ) $=
+      ( cn wcel c2 cphi cfv cdvds wbr wn c1 wceq cuz elnn1uz2 biimpi orim2i syl
+      wo c3 fveq2 eqtrdi caddc co id 2p1e3 fveq2i eleqtrdi orass sylibr phieven
+      uzp1 ord syl6 con1d wi phi1 phi2 jaoi n2dvds1 breq2 mtbiri a1i impbid ) A
+      BCZDAEFZGHZIZAJKZADKZQZVCVIVEVCVIIARLFZCZVEVCVIVKVCVGVHVKQZQZVIVKQVCVGADL
+      FCZQZVMVCVOAMNVNVLVGVNVHADJUAUBZLFZCZQVLDAUJVRVKVHVRAVQVJVRUCVPRLUDUEUFOP
+      OPVGVHVKUGUHUKAUIULUMVIVFUNVCVIVDJKZVFVGVSVHVGVDJEFJAJESUOTVHVDDEFJADESUP
+      TUQVSVEDJGHURVDJDGUSUTPVAVB $.
+  $}
+
+  ${
+    $( The Euler ` phi ` function takes the value ` 1 ` only at ` 1 ` and `
+       2 ` .  Compare ~ phiodd .  Ported from theorem
+       "Nat.totient__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Data.Nat.Totient).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    phieq1 $p |- ( N e. NN -> ( ( phi ` N ) = 1 <-> ( N = 1 \/ N = 2 ) ) )
+        $=
+      ( cn wcel cphi cfv c1 wceq c2 wo cdvds wbr wn n2dvds1 breq2 mtbiri phiodd
+      biimpd syl5 fveq2 eqtrdi wi phi1 phi2 jaoi a1i impbid ) ABCZADEZFGZAFGZAH
+      GZIZUIHUHJKZLZUGULUIUMHFJKMUHFHJNOUGUNULAPQRULUIUAUGUJUIUKUJUHFDEFAFDSUBT
+      UKUHHDEFAHDSUCTUDUEUF $.
+  $}
+
+  ${
+    $d x z N $.
+    $( A positive integer ` N ` is prime iff ` ( phi `` N ) = ( N - 1 ) ` .
+       Compare ~ phiprm .  Ported from theorem "Nat.totient__eq__iff__prime" in
+       Lean's Mathlib (Mathlib.Data.Nat.Totient).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    phiprmb $p |- ( N e. NN -> ( ( phi ` N ) = ( N - 1 ) <-> N e. Prime ) )
+        $=
+      ( vz vx cn wcel cphi cfv c1 cmin co wceq wa c2 cuz cv wn cfz cc0 syl cgcd
+      cprime cdvds wbr wral wne simpl simpr ax-1ne0 neii fveq2 phi1 oveq1 1m1e0
+      eqtrdi eqeq12d mtbiri con2i neqned sylanbrc crab wss 2eluzge1 fzss1 ax-mp
+      eluz2b3 sselid fzfid phibndlem chash phival eqtr3d nnm1nn0 hashfz1 eqtr4d
+      phphashrd adantr eleqtrrd eqeq1d elrab sylib simprd elfzuz biimpi eqnetrd
+      cn0 necomd neneqd wb eluz2nn gcdeq syl2anc ralrimiva isprm3 phiprm adantl
+      mtbid impbida ) ADEZAFGZAHIJZKZAUAEZWRXALZAMNGZEZBOZAUBUCZPZBMWTQJZUDXBXC
+      WRAHUEXEWRXAUFZXCAHXCXAAHKZPWRXAUGZXKXAXKXAHRKHRUHUIXKWSHWTRXKWSHFGHAHFUJ
+      UKUNXKWTHHIJRAHHIULUMUNUOUPUQSURAVEUSZXCXHBXIXCXFXIEZLZXFATJZXFKZXGXOXPXF
+      XOXPHXFXOXFHAQJZEZXPHKZXOXFCOZATJZHKZCXRUTZEXSXTLXOXFHWTQJZYDXOXIYEXFMHNG
+      EXIYEVAVBMHWTVCVDXCXNUGZVFXCYDYEKXNXCYDYEXCHWTVGXCXEYDYEVAXMCAVHSXCYDVIGZ
+      WTYEVIGZXCWSYGWTXCWRWSYGKXJCAVJSXLVKXCWTWEEZYHWTKXCWRYIXJAVLSWTVMSVNVOVPV
+      QYCXTCXFXRYAXFKYBXPHYAXFATULVRVSVTWAXOXFHXOXFDEZXFHUEZXOXFXDEZYJYKLZXOXNY
+      LYFXFMWTWBSZYLYMXFVEWCSWAWFWDWGXOYJWRXQXGWHXOYLYJYNXFWISXCWRXNXJVPXFAWJWK
+      WPWLBAWMUSXBXAWRAWNWOWQ $.
+  $}
+
+  ${
+    $( The order of ` A ` modulo ` N ` is ` 1 ` iff ` A ` is congruent to `
+       1 ` .  Compare ~ odzdvds .  Ported from theorem "orderOf__eq__one__iff"
+       in Lean's Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    odzeq1 $p |- ( ( N e. NN /\ A e. ZZ /\ ( A gcd N ) = 1 ) -> ( ( ( odZ `
+        N ) ` A ) = 1 <-> N || ( A - 1 ) ) ) $=
+      ( cn wcel cz cgcd co wceq w3a cmin cdvds wbr codz cfv cexp simp2 zcnd cn0
+      c1 wb exp1d oveq1d breq2d 1nn0 odzdvds mpan2 bitr3d odzcl dvds1 syl bitrd
+      nnnn0d bicomd ) BCDZAEDZABFGSHZIZBASJGZKLZABMNNZSHZUQUSUTSKLZVAUQBASOGZSJ
+      GZKLZUSVBUQVDURBKUQVCASJUQAUQAUNUOUPPQUAUBUCUQSRDVEVBTUDASBUEUFUGUQUTRDVB
+      VATUQUTABUHULUTUIUJUKUM $.
+  $}
+
+  ${
+    $( The order of ` 1 ` modulo ` N ` is ` 1 ` .  Ported from theorem
+       "orderOf__one" in Lean's Mathlib (Mathlib.GroupTheory.OrderOfElement).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    odz1 $p |- ( N e. NN -> ( ( odZ ` N ) ` 1 ) = 1 ) $=
+      ( cn wcel c1 codz cfv wceq cmin co cdvds wbr cc0 cz id nnzd syl breqtrrdi
+      dvds0 1m1e0 cgcd wb 1z a1i 1gcd odzeq1 syl3anc mpbird ) ABCZDAEFFDGZADDHI
+      ZJKZUHALUJJUHAMCZALJKUHAUHNZOZARPSQUHUHDMCZDATIDGZUIUKUAUMUOUHUBUCUHULUPU
+      NAUDPDAUEUFUG $.
+  $}
+
+  ${
+    $( The order of a power of ` A ` modulo ` N ` divides the order of ` A `
+       .  Compare ~ odzdvds .  Ported from theorem "orderOf__pow__dvd" in
+       Lean's Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    odzexpdvds $p |- ( ( ( N e. NN /\ A e. ZZ /\ ( A gcd N ) = 1 ) /\ K e.
+        NN0 ) -> ( ( odZ ` N ) ` ( A ^ K ) ) || ( ( odZ ` N ) ` A ) ) $=
+      ( cn wcel cz cgcd co c1 wceq cn0 cexp cfv cmin cdvds nnzd syl2anc odzdvds
+      wbr wb w3a wa codz cmul simpr nn0zd simpl odzcl dvdsmul2 nnnn0d nn0mulcld
+      syl mpbird simpl2 expmuld oveq1d breqtrd simpl1 zexpcld simpl3 wi rpexp1i
+      zcnd syl3anc mpd syl31anc mpbid ) CDEZAFEZACGHIJZUAZBKEZUBZCABLHZACUCMZMZ
+      LHZINHZOSZVNVOMVPOSZVMCABVPUDHZLHZINHZVROVMCWCOSZVPWAOSZVMBFEVPFEWEVMBVKV
+      LUEZUFVMVPVMVKVPDEVKVLUGZACUHULZPBVPUIQVMVKWAKEWDWETWGVMBVPWFVMVPWHUJZUKA
+      WACRQUMVMWBVQINVMABVPVMAVHVIVJVLUNZVCWIWFUOUPUQVMVHVNFEVNCGHIJZVPKEVSVTTV
+      HVIVJVLURZVMABWJWFUSVMVJWKVHVIVJVLUTVMVICFEVLVJWKVAWJVMCWLPWFACBVBVDVEWIV
+      NVPCRVFVG $.
+  $}
+
+  ${
+    $( Two powers of ` A ` are congruent modulo ` N ` iff their exponents
+       are congruent modulo the order of ` A ` .  Compare ~ odzdvds .  Ported
+       from theorem "pow__eq__pow__iff__modEq" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odzexpeq $p |- ( ( ( N e. NN /\ A e. ZZ /\ ( A gcd N ) = 1 ) /\ ( K e.
+        NN0 /\ L e. NN0 ) ) -> ( ( ( A ^ K ) mod N ) = ( ( A ^ L ) mod N ) <->
+        ( K mod ( ( odZ ` N ) ` A ) ) = ( L mod ( ( odZ ` N ) ` A ) ) ) ) $=
+      ( wcel cz co c1 wceq wa cexp wb cmin cdvds adantr zexpcld syl3anc cmul wi
+      wbr cgcd w3a cn0 cmo codz cfv simprr nn0red simprl cle simpl1 simpl2 zcnd
+      cn moddvds expcld simpr nn0sub2 1cnd subdid expaddd nn0cnd pncan3d oveq2d
+      caddc eqtr3d mulridd oveq12d eqtrd breq2d nnzd gcdcom syl2anc rpexp1i mpd
+      simpl3 peano2zm syl coprmdvds mpan2d dvdsmultr2 impbid bitr3d bitrd simpl
+      odzdvds odzcl nn0zd bitr4d eqcom 3bitr4g lecasei ) DUNEZAFEZADUAGHIZUBZBU
+      CEZCUCEZJZJZABKGZDUDGZACKGZDUDGZIZBADUEUFUFZUDGZCXFUDGZIZLCBWTCWPWQWRUGZU
+      HWTBWPWQWRUIZUHWTCBUJTZJZXEXFBCMGZNTZXIXMXEDAXNKGZHMGZNTZXOXMXEDXAXCMGZNT
+      ZXRXMWMXAFEZXCFEZXEXTLWTWMXLWMWNWOWSUKZOZXMABWTWNXLWMWNWOWSULZOZWTWQXLXKO
+      ZPXMACYFWTWRXLXJOZPZXAXCDUOQXMDXCXQRGZNTZXTXRXMYJXSDNXMYJXCXPRGZXCHRGZMGX
+      SXMXCXPHXMACXMAYFUMZYHUPZXMAXNYNXMWRWQXLXNUCEZYHYGWTXLUQCBURQZUPXMUSUTXMY
+      LXAYMXCMXMACXNVEGZKGYLXAXMACXNYNYQYHVAXMYRBAKXMCBXMCYHVBXMBYGVBVCVDVFXMXC
+      YOVGVHVIVJXMYKXRXMYKDXCUAGZHIZXRXMYSXCDUAGZHXMDFEZYBYSUUAIXMDYDVKZYIDXCVL
+      VMXMWOUUAHIZWTWOXLWMWNWOWSVPZOXMWNUUBWRWOUUDSYFUUCYHADCVNQVOVIXMUUBYBXQFE
+      ZYKYTJXRSUUCYIXMXPFEUUFXMAXNYFYQPXPVQVRZDXCXQVSQVTXMUUBYBUUFXRYKSUUCYIUUG
+      DXCXQWAQWBWCWDXMWPYPXRXOLWTWPXLWPWSWEZOYQAXNDWFVMWDXMXFUNEZBFEZCFEZXIXOLW
+      TUUIXLWTWPUUIUUHADWGVRZOXMBYGWHXMCYHWHBCXFUOQWIWTBCUJTZJZXDXBIZXHXGIZXEXI
+      UUNUUOXFCBMGZNTZUUPUUNUUODAUUQKGZHMGZNTZUURUUNUUODXCXAMGZNTZUVAUUNWMYBYAU
+      UOUVCLWTWMUUMYCOZUUNACWTWNUUMYEOZWTWRUUMXJOZPUUNABUVEWTWQUUMXKOZPZXCXADUO
+      QUUNDXAUUTRGZNTZUVCUVAUUNUVIUVBDNUUNUVIXAUUSRGZXAHRGZMGUVBUUNXAUUSHUUNABU
+      UNAUVEUMZUVGUPZUUNAUUQUVMUUNWQWRUUMUUQUCEZUVGUVFWTUUMUQBCURQZUPUUNUSUTUUN
+      UVKXCUVLXAMUUNABUUQVEGZKGUVKXCUUNABUUQUVMUVPUVGVAUUNUVQCAKUUNBCUUNBUVGVBU
+      UNCUVFVBVCVDVFUUNXAUVNVGVHVIVJUUNUVJUVAUUNUVJDXAUAGZHIZUVAUUNUVRXADUAGZHU
+      UNUUBYAUVRUVTIUUNDUVDVKZUVHDXAVLVMUUNWOUVTHIZWTWOUUMUUEOUUNWNUUBWQWOUWBSU
+      VEUWAUVGADBVNQVOVIUUNUUBYAUUTFEZUVJUVSJUVASUWAUVHUUNUUSFEUWCUUNAUUQUVEUVP
+      PUUSVQVRZDXAUUTVSQVTUUNUUBYAUWCUVAUVJSUWAUVHUWDDXAUUTWAQWBWCWDUUNWPUVOUVA
+      UURLWTWPUUMUUHOUVPAUUQDWFVMWDUUNUUIUUKUUJUUPUURLWTUUIUUMUULOUUNCUVFWHUUNB
+      UVGWHCBXFUOQWIXBXDWJXGXHWJWKWL $.
+  $}
+
+  ${
+    $( A power of ` A ` is congruent modulo ` N ` to the power whose
+       exponent is reduced modulo the order of ` A ` .  Compare ~ odzexpeq .
+       Ported from theorem "pow__mod__orderOf" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odzexpmod $p |- ( ( ( N e. NN /\ A e. ZZ /\ ( A gcd N ) = 1 ) /\ K e.
+        NN0 ) -> ( ( A ^ ( K mod ( ( odZ ` N ) ` A ) ) ) mod N ) = ( ( A ^ K )
+        mod N ) ) $=
+      ( cn wcel cz cgcd co c1 wceq w3a cn0 wa codz cfv cmo cexp cr crp syl2anc
+      simpr nn0red simpl odzcl syl nnrpd modabs2 nn0zd zmodcl odzexpeq syl12anc
+      wb mpbird ) CDEAFEACGHIJKZBLEZMZABACNOOZPHZQHCPHABQHCPHJZURUQPHURJZUPBREU
+      QSEUTUPBUNUOUAZUBUPUQUPUNUQDEZUNUOUCZACUDUEZUFBUQUGTUPUNURLEZUOUSUTULVCUP
+      BFEVBVEUPBVAUHVDBUQUITVAAURBCUJUKUM $.
+  $}
+
+  ${
+    $( The order of an integer not divisible by a prime ` P ` modulo ` P `
+       divides ` P - 1 ` .  Compare ~ odzphi .  Ported from theorem
+       "ZMod.orderOf__dvd__card__sub__one" in Lean's Mathlib
+       (Mathlib.FieldTheory.Finite.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odzprmdvds $p |- ( ( P e. Prime /\ A e. ZZ /\ -. P || A ) -> ( ( odZ `
+        P ) ` A ) || ( P - 1 ) ) $=
+      ( cprime wcel cz cdvds wbr wn w3a codz cfv cphi c1 cmin cgcd wceq syl2anc
+      co cn syl simp1 prmnn simp2 nnzd gcdcom simp3 wb coprm mpbid eqtrd odzphi
+      syl3anc phiprm breqtrd ) BCDZAEDZBAFGHZIZABJKKZBLKZBMNRZFURBSDZUPABORZMPU
+      SUTFGURUOVBUOUPUQUAZBUBTZUOUPUQUCZURVCBAORZMURUPBEDVCVGPVFURBVEUDABUEQURU
+      QVGMPZUOUPUQUFURUOUPUQVHUGVDVFBAUHQUIUJABUKULURUOUTVAPVDBUMTUN $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

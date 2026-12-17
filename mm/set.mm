@@ -121986,6 +121986,26 @@ $)
   $}
 
   ${
+    $d y A $.
+    $d y B $.
+    $d y F $.
+    $( The domain of a function into a countable set is countable if the
+       preimage of each point is countable.  Compare ~ cnvimafi .  Ported from
+       theorem "Countable.of__preimage__singleton" in Lean's Mathlib
+       (Mathlib.Data.Set.Countable).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fibctb $p |- ( ( F : A --> B /\ B ~<_ _om /\ A. y e. B ( `' F " { y } )
+        ~<_ _om ) -> A ~<_ _om ) $=
+      ( wf com cdom wbr ccnv cv csn cima wral w3a wceq fimacnv 3ad2ant1 wa ciun
+      iunid imaeq2i imaiun eqtr3i iunctb eqbrtrid 3adant1 eqbrtrrd ) BCDEZCFGHZ
+      DIZAJKZLZFGHACMZNUJCLZBFGUHUIUNBOUMBCDPQUIUMUNFGHUHUIUMRUNACULSZFGUJACUKS
+      ZLUNUOUPCUJACTUAAUJCUKUBUCACULUDUEUFUG $.
+  $}
+
+  ${
     $d x A $.  $d x B $.
     $( An exponentiation law for infinite cardinals.  Similar to Lemma 6.2 of
        [Jech] p. 43.  (Contributed by NM, 1-Oct-2004.)  (Proof shortened by

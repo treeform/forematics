@@ -308095,6 +308095,246 @@ $)
       FVCUBVFVGVDPFVAVBVE $.
   $}
 
+  ${
+    ringnilmulr.b $e |- B = ( Base ` R ) $.
+    ringnilmulr.t $e |- .x. = ( .r ` R ) $.
+    ringnilmulr.0 $e |- .0. = ( 0g ` R ) $.
+    ringnilmulr.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringnilmulr.r $e |- ( ph -> R e. Ring ) $.
+    ringnilmulr.x $e |- ( ph -> X e. B ) $.
+    ringnilmulr.y $e |- ( ph -> Y e. B ) $.
+    ringnilmulr.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    ringnilmulr.n0 $e |- ( ph -> N e. NN0 ) $.
+    ringnilmulr.nx0 $e |- ( ph -> ( N .^ X ) = .0. ) $.
+    $( If an element commutes with a nilpotent element, their product is
+       nilpotent: the same power vanishes.  Ported from theorem
+       "Commute.isNilpotent__mul__right" in Lean's Mathlib
+       (Mathlib.RingTheory.Nilpotent.Defs).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringnilmulr $p |- ( ph -> ( N .^ ( X .x. Y ) ) = .0. ) $=
+      ( co cmgp cfv cmnd wcel cn0 w3a wceq crg eqid ringmgp syl mgpbas mgpplusg
+      3jca mndmulgdi syl3anc oveq1d mulgnn0cl ringlz syl2anc 3eqtrd ) AFGHDTZET
+      ZFGETZFHETZDTZIVEDTZIACUAUBZUCUDZFUEUDZGBUDZHBUDZUFVBHGDTUGVCVFUGACUHUDZV
+      INCVHVHUIZUJUKZAVJVKVLROPUNQBDEVHFGHBCVHVNJULZMCDVHVNKUMUOUPAVDIVEDSUQAVM
+      VEBUDZVGIUGNAVIVJVLVQVORPBEVHFHVPMURUPBCDVEIJKLUSUTVA $.
+  $}
+
+  ${
+    ringnilmull.b $e |- B = ( Base ` R ) $.
+    ringnilmull.t $e |- .x. = ( .r ` R ) $.
+    ringnilmull.0 $e |- .0. = ( 0g ` R ) $.
+    ringnilmull.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringnilmull.r $e |- ( ph -> R e. Ring ) $.
+    ringnilmull.x $e |- ( ph -> X e. B ) $.
+    ringnilmull.y $e |- ( ph -> Y e. B ) $.
+    ringnilmull.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    ringnilmull.n0 $e |- ( ph -> N e. NN0 ) $.
+    ringnilmull.ny0 $e |- ( ph -> ( N .^ Y ) = .0. ) $.
+    $( If an element commutes with a nilpotent element, their product is
+       nilpotent, with the nilpotent factor on the right.  Compare ~
+       ringnilmulr .  Ported from theorem "Commute.isNilpotent__mul__left" in
+       Lean's Mathlib (Mathlib.RingTheory.Nilpotent.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ringnilmull $p |- ( ph -> ( N .^ ( X .x. Y ) ) = .0. ) $=
+      ( co cmgp cfv cmnd wcel cn0 w3a wceq crg eqid ringmgp syl mgpbas mgpplusg
+      3jca mndmulgdi syl3anc oveq2d mulgnn0cl ringrz syl2anc 3eqtrd ) AFGHDTZET
+      ZFGETZFHETZDTZVDIDTZIACUAUBZUCUDZFUEUDZGBUDZHBUDZUFVBHGDTUGVCVFUGACUHUDZV
+      INCVHVHUIZUJUKZAVJVKVLROPUNQBDEVHFGHBCVHVNJULZMCDVHVNKUMUOUPAVEIVDDSUQAVM
+      VDBUDZVGIUGNAVIVJVKVQVOROBEVHFGVPMURUPBCDVDIJKLUSUTVA $.
+  $}
+
+  ${
+    ringnilneg.b $e |- B = ( Base ` R ) $.
+    ringnilneg.0 $e |- .0. = ( 0g ` R ) $.
+    ringnilneg.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    ringnilneg.i $e |- I = ( invg ` R ) $.
+    ringnilneg.r $e |- ( ph -> R e. Ring ) $.
+    ringnilneg.x $e |- ( ph -> X e. B ) $.
+    ringnilneg.n0 $e |- ( ph -> N e. NN0 ) $.
+    ringnilneg.nx0 $e |- ( ph -> ( N .^ X ) = .0. ) $.
+    $( The negative of a nilpotent element is nilpotent: the same power
+       vanishes.  Ported from theorem "IsNilpotent.neg" in Lean's Mathlib
+       (Mathlib.RingTheory.Nilpotent.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringnilneg $p |- ( ph -> ( N .^ ( I ` X ) ) = .0. ) $=
+      ( cfv co eqid wcel cur cmulr ringnegl ringgrpd crg ringidcl syl grpinvcld
+      oveq2d ringlidmd ringridmd eqtr4d ringcomnegl ringnilmull eqtr3d ) AFCUAQ
+      ZEQZGCUBQZRZDRFGEQZDRHAUSUTFDABCURUPEGIURSZUPSZLMNUCUIABCURDFUQGHIVAJKMAB
+      CEUPILACMUDACUETUPBTMBCUPIVBUFUGZUHNABCUREUPGIVALMVCNAUPGURRGGUPURRABCURU
+      PGIVAVBMNUJABCURUPGIVAVBMNUKULUMOPUNUO $.
+  $}
+
+  ${
+    rhmnil.b $e |- B = ( Base ` R ) $.
+    rhmnil.0 $e |- .0. = ( 0g ` R ) $.
+    rhmnil.z $e |- Z = ( 0g ` S ) $.
+    rhmnil.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    rhmnil.q $e |- .X. = ( .g ` ( mulGrp ` S ) ) $.
+    rhmnil.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmnil.x $e |- ( ph -> X e. B ) $.
+    rhmnil.n0 $e |- ( ph -> N e. NN0 ) $.
+    rhmnil.nx0 $e |- ( ph -> ( N .^ X ) = .0. ) $.
+    $( The image of a nilpotent element under a ring homomorphism is
+       nilpotent: the same power vanishes.  Ported from theorem
+       "IsNilpotent.map" in Lean's Mathlib (Mathlib.RingTheory.Nilpotent.Defs).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    rhmnil $p |- ( ph -> ( N .X. ( F ` X ) ) = Z ) $=
+      ( co cfv cmgp cmhm wcel cn0 wceq crh rhmmhm mgpbas mhmmulg syl3anc fveq2d
+      eqid syl rhm0 eqtrd eqtr3d ) AHIFUAZGUBZHIGUBEUAZKAGCUCUBZDUCUBZUDUAUEZHU
+      FUEIBUEUTVAUGAGCDUHUAUEZVDQCDGVBVCVBUNZVCUNUIUOSRBFEGVBVCHIBCVBVFLUJOPUKU
+      LAUTJGUBZKAUSJGTUMAVEVGKUGQCDGJKMNUPUOUQUR $.
+  $}
+
+  ${
+    rhmidm.b $e |- B = ( Base ` R ) $.
+    rhmidm.t $e |- .x. = ( .r ` R ) $.
+    rhmidm.ts $e |- .X. = ( .r ` S ) $.
+    rhmidm.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmidm.x $e |- ( ph -> X e. B ) $.
+    rhmidm.ide $e |- ( ph -> ( X .x. X ) = X ) $.
+    $( The image of an idempotent element under a ring homomorphism is
+       idempotent.  Ported from theorem "IsIdempotentElem.map" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Idempotent).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rhmidm $p |- ( ph -> ( ( F ` X ) .X. ( F ` X ) ) = ( F ` X ) ) $=
+      ( co cfv crh wcel wceq rhmmul syl3anc fveq2d eqtr3d ) AHHEOZGPZHGPZUFFOZU
+      FAGCDQORHBRZUHUEUGSLMMHHCDEFGBIJKTUAAUDHGNUBUC $.
+  $}
+
+  ${
+    ringidmmulcom.b $e |- B = ( Base ` R ) $.
+    ringidmmulcom.t $e |- .x. = ( .r ` R ) $.
+    ringidmmulcom.r $e |- ( ph -> R e. Ring ) $.
+    ringidmmulcom.x $e |- ( ph -> X e. B ) $.
+    ringidmmulcom.y $e |- ( ph -> Y e. B ) $.
+    ringidmmulcom.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    ringidmmulcom.ide $e |- ( ph -> ( X .x. X ) = X ) $.
+    ringidmmulcom.idy $e |- ( ph -> ( Y .x. Y ) = Y ) $.
+    $( The product of two commuting idempotent elements is idempotent.
+       Ported from theorem "IsIdempotentElem.mul__of__commute" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Idempotent).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ringidmmulcom $p |- ( ph -> ( ( X .x. Y ) .x. ( X .x. Y ) ) = ( X .x. Y
+        ) ) $=
+      ( co ringassd oveq1d eqtrd eqtr3d oveq2d ringcld 3eqtrd ) AEFDOZUCDOEFUCD
+      OZDOEUCDOZUCABCDEFUCGHIJKABCDEFGHIJKUAPAUDUCEDAUDEFFDOZDOZUCAUCFDOZUDUGAU
+      HFEDOZFDOUDAUCUIFDLQABCDFEFGHIKJKPRABCDEFFGHIJKKPSAUFFEDNTRTAEEDOZFDOUEUC
+      ABCDEEFGHIJJKPAUJEFDMQSUB $.
+  $}
+
+  ${
+    ringidmaddsub.b $e |- B = ( Base ` R ) $.
+    ringidmaddsub.t $e |- .x. = ( .r ` R ) $.
+    ringidmaddsub.pa $e |- .+ = ( +g ` R ) $.
+    ringidmaddsub.m $e |- .- = ( -g ` R ) $.
+    ringidmaddsub.r $e |- ( ph -> R e. Ring ) $.
+    ringidmaddsub.x $e |- ( ph -> X e. B ) $.
+    ringidmaddsub.y $e |- ( ph -> Y e. B ) $.
+    ringidmaddsub.xy $e |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $.
+    ringidmaddsub.ide $e |- ( ph -> ( X .x. X ) = X ) $.
+    ringidmaddsub.idy $e |- ( ph -> ( Y .x. Y ) = Y ) $.
+    $( If two commuting elements are idempotent, so is their sum minus their
+       product.  The proof writes its complement as the product of their
+       complements.  Compare ~ ringidmmulcom .  Ported from theorem
+       "IsIdempotentElem.add__sub__mul__of__commute" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Idempotent).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ringidmaddsub $p |- ( ph -> ( ( ( X .+ Y ) .- ( X .x. Y ) ) .x. ( ( X
+        .+ Y ) .- ( X .x. Y ) ) ) = ( ( X .+ Y ) .- ( X .x. Y ) ) ) $=
+      ( co wceq cur cfv ringgrpd crg wcel eqid ringidcl syl grpsubcld ringlidmd
+      ringridmd eqtr4d ringcomsubr ringidm1subb mpbird ringidmmulcom ringsubdir
+      ringcomsubl ringsubdi oveq1d oveq12d cabl ringabl ringcld ablsubsub4 cgrp
+      grpaddsubass syl13anc ablcom syl3anc eqtr3d oveq2d 3eqtrd eqeq12d grpcld
+      eqtrd mpbid ) ADUAUBZGHCSZGHESZFSZFSZWBESZWBTZWAWAESWATAVRGFSZVRHFSZESZWG
+      ESZWGTWDABDEWEWFIJMABDFVRGILADMUCZADUDUEZVRBUEMBDVRIVRUFZUGUHZNUIABDFVRHI
+      LWIWLOUIZABDEFVRGWFILJMWLNWMAVRWFESZWFWFVRESABDEVRWFIJWKMWMUJZABDEVRWFIJW
+      KMWMUKULABDEFGVRHILJMNWLOAGVRESZGVRGESABDEVRGIJWKMNUKZABDEVRGIJWKMNUJULPU
+      MURAWEWEESWETGGESGTQABDEVRFGIJWKLMNUNUOAWFWFESWFTHHESHTRABDEVRFHIJWKLMOUN
+      UOUPAWHWCWGWBAWGWBWGWBEAWGWFGVTFSZFSZVRHWRCSZFSWBAWGWNGWFESZFSWSABDEFVRGW
+      FIJLMWLNWMUQAWNWFXAWRFWOAXAWPVTFSWRABDEFGVRHIJLMNWLOUSAWPGVTFWQUTVPVAVPAB
+      CDFVRHWRIKLAWJDVBUEZMDVCUHZWLOABDFGVTILWINABDEGHIJMNOVDZUIVEAWTWAVRFAHGCS
+      ZVTFSZWTWAADVFUEHBUEZGBUEZVTBUEXFWTTWIONXDBCDFHGVTIKLVGVHAXEVSVTFAXBXGXHX
+      EVSTXCONBCDHGIKVIVJUTVKVLVMZXIVAXIVNVQABDEVRFWAIJWKLMABDFVSVTILWIABCDGHIK
+      WINOVOXDUIUNVQ $.
+  $}
+
+  ${
+    domnrrgss.b $e |- B = ( Base ` R ) $.
+    domnrrgss.e $e |- E = ( RLReg ` R ) $.
+    domnrrgss.0 $e |- .0. = ( 0g ` R ) $.
+    $( In a domain, every subset of the base set not containing zero
+       consists of left-regular elements.  Mathlib states it for submonoids.
+       Compare ~ isdomn2 .  Ported from theorem
+       "le__nonZeroDivisors__of__noZeroDivisors" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.NonZeroDivisors).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    domnrrgss $p |- ( ( R e. Domn /\ S C_ B /\ -. .0. e. S ) -> S C_ E ) $=
+      ( cdomn wcel wss wn w3a csn cdif wa simp2 simp3 jca ssdifsn simp1 isdomn2
+      sylibr cnzr simprbi syl sstrd ) BIJZCAKZECJLZMZCAENOZDUKUIUJPCULKUKUIUJUH
+      UIUJQUHUIUJRSCAETUCUKUHULDKZUHUIUJUAUHBUDJUMABDEFGHUBUEUFUG $.
+  $}
+
+  ${
+    rhmrrg.e $e |- E = ( RLReg ` R ) $.
+    rhmrrg.k $e |- K = ( RLReg ` S ) $.
+    rhmrrg.b $e |- B = ( Base ` R ) $.
+    rhmrrg.c $e |- C = ( Base ` S ) $.
+    rhmrrg.0 $e |- .0. = ( 0g ` R ) $.
+    rhmrrg.z $e |- Z = ( 0g ` S ) $.
+    rhmrrg.rn $e |- ( ph -> R e. NzRing ) $.
+    rhmrrg.sd $e |- ( ph -> S e. Domn ) $.
+    rhmrrg.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
+    rhmrrg.f1 $e |- ( ph -> F : B -1-1-> C ) $.
+    rhmrrg.xe $e |- ( ph -> X e. E ) $.
+    $( An injective ring homomorphism from a nonzero ring into a domain maps
+       left-regular elements to left-regular elements.  Mathlib states it for
+       maps preserving zero.  Compare ~ rhmf1rrg .  Ported from theorem
+       "map__mem__nonZeroDivisors" in Lean's Mathlib
+       (Mathlib.Algebra.GroupWithZero.NonZeroDivisors).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    rhmrrg $p |- ( ph -> ( F ` X ) e. K ) $=
+      ( cdomn wcel cfv wne wf1 wf f1f syl wss rrgss sseldd ffvelcdmd cnzr rrgn0
+      a1i syl2anc wceq crg nzrring ring0cl f1fveq syl12anc necon3bid mpbird crh
+      wb co rhm0 neeq2d mpbid domnrrg syl3anc ) AEUCUDIGUEZCUDVOKUFZVOHUDSABCIG
+      ABCGUGZBCGUHUABCGUIUJAFBIFBUKABDFLNULUQUBUMZUNAVOJGUEZUFZVPAVTIJUFZADUOUD
+      ZIFUDWARUBDFIJLPUPURAVOVSIJAVQIBUDJBUDZVOVSUSIJUSVHUAVRADUTUDZWCAWBWDRDVA
+      UJBDJNPVBUJBCIJGVCVDVEVFAVSKVOAGDEVGVIUDVSKUSTDEGJKPQVJUJVKVLCEHVOKOMQVMV
+      N $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

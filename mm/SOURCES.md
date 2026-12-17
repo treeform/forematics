@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic) and [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory) and [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -294,3 +294,71 @@ The 127 archived proofs include intermediate steps such as `bnj1410` for `bnj141
 The 34 proofs from Dante-Broggi’s fork use current notation and dependency names. The 13 Mendelson exercises from Boris Shminke’s collection use local generalization and substitution rules. A class relation represents the binary predicate in `bspr46` and `bspr49`.
 
 Forematics, Metamath and mmverify.py verified all 62,275 proofs. Metamath also checked markup and mathbox independence. The new entries introduce no axioms, definitions or symbols. The comparison against the core, optional editions and quarantine found no duplicate statements up to variable renaming.
+
+## Public proofs of bounds, irrationality and geometry
+
+This batch adds 371 proofs, including supporting lemmas and historical formulations, to [the core at b3b15d7](https://github.com/treeform/forematics/commit/b3b15d70a1aac9545b38a2338c05dfc4d17e2e3e). The tables link to the exact source revisions. The individual statements retain the original credits.
+
+### Real and complex analysis, order and graphs
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Order, products and complex inequality (`sowlin`, `iset-apreim`) | Jim Kingdon and Matthew House | 22 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Suprema of integer sets and the floor function (`suprzclex`, `iset-apbtwnz`) | Jim Kingdon and Norman Megill | 14 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Powers, complex conjugates and absolute values (`iset-cjap`, `ltabs`) | Jim Kingdon | 15 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Maximum and minimum of a real pair using absolute value (`maxabs`, `minabs`) | Jim Kingdon, Benoît Jubin and Norman Megill | 30 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Bounds in the extended reals and intersections of open intervals (`xrminadd`, `iooinsup`) | Jim Kingdon, Norman Megill and Mario Carneiro | 27 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Products, continuity of reciprocals and irrationality (`iset-reccn2ap`, `iset-eirrap`, `iset-sqrt2irrap`) | Mario Carneiro, Jim Kingdon, Scott Fenton and Paul Chapman | 13 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Finite sets of bags and finite support (`psrbagmax`, `psrbagfsuppd`) | Mario Carneiro and Jim Kingdon | 9 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Product metrics and continuous operations (`xmetxp`, `cnrehmeocntop`) | Norman Megill, Mario Carneiro, Jim Kingdon and Glauco Siliprandi | 28 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Exponentials, change of base and irrational logarithms (`iset-rplogbchbase`, `iset-logbgcd1irrap`, `iset-2irrexpqap`) | Jim Kingdon, Mario Carneiro, David A. Wheeler, Stefan O’Rear, Alexander van der Vekens and Taylor Barrella | 26 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Hypergraph incidence and edges of simple graphs (`isuhgrm`, `isusgren`, `subumgredg2en`) | Alexander van der Vekens and Mario Carneiro | 19 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Piecewise functions and distances to rational numbers (`repiecef`, `iset-apdiff`) | Jim Kingdon | 9 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+
+The [Intuitionistic Logic Explorer](https://us.metamath.org/ileuni/mmil.html) supplied 212 results. Of these, 116 keep their original statements. In the remaining 96, the prefix `iset-` identifies a classical interpretation of numerical apartness (`=//=`) as inequality (`=/=`). The comparison with the source checked the conclusions and hypotheses under this substitution and confirmed that the mandatory distinct-variable conditions were unchanged.
+
+OpenAI Codex supplied new proofs of `sowlin`, `iset-remulext1`, `iset-apreim`, `isuhgrm` and `isusgren` using the core’s order, equality and graph results. In Jim Kingdon’s `iset-2irrexpqap`, the square root of two raised to the logarithm of nine to base two equals three. Both the base and exponent are irrational.
+
+### Archived geometry, algebra, set theory and graph proofs
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Image filters and convergence via a filter base (`filfm`, `flimfbas`) | Jeff Hankins | 7 | [set.mm 14-Aug-2015 · e11ee1e](https://github.com/metamath/set.mm/blob/e11ee1e8205608aff34f8d0eb59dba6eef90ac87/set.mm) |
+| Nonvanishing of rising factorials on the domain of the gamma function (`risefacn0`) | Scott Fenton | 2 | [set.mm 15-Jan-2018 · c88ee69](https://github.com/metamath/set.mm/blob/c88ee69c6907354c7a5c5d0b3cf6d48385d51ca5/set.mm) |
+| Index bounds for subwords that cross a concatenation boundary (`swrdccatin12lem3b`) | Alexander van der Vekens | 3 | [set.mm 13-May-2018 · cd9b2ad](https://github.com/metamath/set.mm/blob/cd9b2ad0512431b006ebc7d14a5c86d8dee9bb45/set.mm) |
+| Successive substitutions of variables (`wl-sbcom3`) | Giovanni Mascellani, with proof shortening by Wolf Lammen | 1 | [set.mm 18-Sep-2018 · c5b226a](https://github.com/metamath/set.mm/blob/c5b226ae77c79d46781aac18c2d8bf04f76961be/set.mm) |
+| Index bounds for cyclic shifts of closed walks (`clwwisshclwwlem1`) | Alexander van der Vekens | 6 | [set.mm 11-Oct-2018 · 3841b39](https://github.com/metamath/set.mm/blob/3841b3961e177b82a8651cfc663349cf21ea035b/set.mm) |
+| A nonempty word fixed by a one-place cyclic shift is constant (`cshw1v`) | Alexander van der Vekens | 1 | [set.mm 30-Oct-2018 · d34602d](https://github.com/metamath/set.mm/blob/d34602d58e785722aa98dcf6045224fe67c05bb4/set.mm) |
+| Entries of two-by-two matrices and column vectors (`ma2muvecfvlem2`) | Alexander van der Vekens | 2 | [set.mm 19-Jan-2019 · 36f1f90](https://github.com/metamath/set.mm/blob/36f1f900d7ede73204210c3f2c570679c7a67bc0/set.mm) |
+| Extending finitely supported coefficients in linear independence arguments (`lindslinindimp1lem2`) | Alexander van der Vekens | 2 | [set.mm 11-May-2019 · 427824c](https://github.com/metamath/set.mm/blob/427824cab37d2b9ea47314b2638395a2d73ec84a/set.mm) |
+| Point reflections preserve distance in Tarski geometry (`mirdis`) | Thierry Arnoux | 7 | [set.mm 29-May-2019 · 1fe4215](https://github.com/metamath/set.mm/blob/1fe4215e1a24f7c45aad394b83b554506abec59f/set.mm) |
+| Finite support expressed using an inverse image (`rabfsupp`) | Thierry Arnoux | 1 | [set.mm 8-Jul-2019 · 1681406](https://github.com/metamath/set.mm/blob/16814063865a17395d1b25cd417fc7900431a3f7/set.mm) |
+| Substitution and quantifier reduction for uniqueness arguments (`wl-lem-moreduce`) | Wolf Lammen | 2 | [set.mm 5-Oct-2019 · e69c111](https://github.com/metamath/set.mm/blob/e69c1111234b9327d2148aeffe8f0c1e6efd388f/set.mm) |
+| Induction step for a telescoping group sum (`telescfzgsumlem`) | Alexander van der Vekens | 1 | [set.mm 23-Nov-2019 · 5f2887c](https://github.com/metamath/set.mm/blob/5f2887c379e4dc0a792ecd607d8ae1e19e60c0d8/set.mm) |
+| Polynomial matrices expanded using coefficient matrices (`pmatcollpw1id`, `hist-pmatcollpw3`) | Alexander van der Vekens | 14 | [set.mm 1-Dec-2019 · b914949](https://github.com/metamath/set.mm/blob/b914949c436f390e3f8a9c952b0b9257e5fd4895/set.mm) |
+| Additive group isomorphism between a ring and its one-by-one matrices (`mat1gic`) | Alexander van der Vekens | 2 | [set.mm 29-Dec-2019 · ed48d55](https://github.com/metamath/set.mm/blob/ed48d556e36c8171556ac71e7a0001935bf0fe6a/set.mm) |
+| Suprema in the converse order, least common multiples and primorial divisibility (`lcms`, `prmordvdslcms`) | Alexander van der Vekens and Norman Megill | 12 | [set.mm 19-Aug-2020 · d323658](https://github.com/metamath/set.mm/blob/d32365801053c72dd8dce460035f1cb7c159a6f3/set.mm) |
+| Restrictions, loops, empty graphs and neighborhoods (`usgr0v0e`, `nbgrnv0`) | Alexander van der Vekens | 6 | [set.mm 12-Nov-2020 · bdc0de7](https://github.com/metamath/set.mm/blob/bdc0de7fc457117a9f47b48f326837df9629f5da/set.mm) |
+| Vertex functions for zero-length walks and walks traversing one edge twice (`1wlk2v2elem2`) | Alexander van der Vekens | 2 | [set.mm 24-Mar-2021 · 6d6b407](https://github.com/metamath/set.mm/blob/6d6b40745e465c8a8e260cb29afd7f3fab318193/set.mm) |
+| Transfer of unique existence, subwords of concatenations and graph structures (`hist-reuxfr`, `swrdccatin12`) | Norman Megill, Benoît Jubin, Mario Carneiro and Alexander van der Vekens | 13 | [set.mm · 4ac08a2](https://github.com/metamath/set.mm/blob/4ac08a28742ffbc49c913989932c5a55b31be633/set.mm) |
+| Closed walks of positive length counted by starting vertex and the degree formula for length two (`hist-numclwwlk4`, `numclwwlkovf2num`) | Alexander van der Vekens | 10 | [set.mm · ce43189](https://github.com/metamath/set.mm/blob/ce43189d5d1b7933e1701ed239deeef833bb9e1f/set.mm) |
+| Closed subwalks expressed as substrings (`extwwlkfablem`, `2clwwlk2clwwlklem1`) | Alexander van der Vekens | 3 | [set.mm · 24b016c](https://github.com/metamath/set.mm/blob/24b016cdc5164db90c1a584de3f319d1d9dec3ab/set.mm) |
+| Agreement and unions of partial functions in founded recursion and a surreal birthday bound (`frrlem5c`, `noetalem4`) | Paul Chapman and Scott Fenton, with revisions by Mario Carneiro and Scott Fenton | 5 | [set.mm · dbfdb3f](https://github.com/metamath/set.mm/blob/dbfdb3fffad32007fad4eea091a3ca4bed8f4dba/set.mm) |
+| Uniqueness over a Cartesian product and substitution in a negated formula (`opreu2reurex1`, `hist-nsb`) | Alexander van der Vekens and Steven Nguyen | 2 | [set.mm · e104897](https://github.com/metamath/set.mm/blob/e1048972f5a2eac49d7a12de416ae2e6cc06c78c/set.mm) |
+| Counting hereditarily finite sets via the Ackermann bijection, recursion over nested pairs, projective space, injectivity and lines in the plane (`r1om`, `hist-frpoins3xp3g`, `hist-rrx2linest2`) | Stefan O’Rear, Scott Fenton, Steven Nguyen, BTernaryTau and Alexander van der Vekens | 14 | [set.mm · 9779cec](https://github.com/metamath/set.mm/blob/9779cec1ffc588ccf2014577bb9b1e263991ef54/set.mm) |
+| Inference forms for cross products, antisymmetry, the scalar triple product and the vector triple product identity (`crosspalti`, `crosspdoti`, `crossp3i`) | Jiamin Zhao | 16 | [set.mm · 851e268](https://github.com/metamath/set.mm/blob/851e268976236865fd28f16cc92deabd62707dea/set.mm) |
+
+The 134 archived proofs include 48 historical formulations with the `hist-` prefix. Two proofs use the current concatenation theorem `ccatval1` with the same alphabet for both words. The Ackermann bijection in `hist-ackbij2` uses `r1fun`, `r1dmlim` and `pm3.2i`. In the Cartesian product results, `hist-ralxp3f` uses explicit non-freeness hypotheses, and `hist-ralxp3` derives them from distinct-variable conditions.
+
+### Contributor forks and New Foundations
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Commutativity when every group element squares to the identity, with a substitution lemma (`monsterord2com`, `sbceq1ddi2`) | Giovanni Mascellani, using Prover9, GAPT and mmpp | 2 | [giomasce/set.mm · 6b64e80](https://github.com/giomasce/set.mm/blob/6b64e8068b1c1c82d2fb714c42ae2615bee80094/set.mm) · [CC0](https://github.com/giomasce/set.mm/blob/6b64e8068b1c1c82d2fb714c42ae2615bee80094/LICENSE) |
+| Evaluation of functions and binary operations in maps-to notation (`fvmpti2`, `ovmpti2`) | Drahflow | 2 | [Drahflow/set.mm · f0c76e6](https://github.com/Drahflow/set.mm/blob/f0c76e60eab8a533075e357e92f21a835653fbb5/set.mm) · [CC0](https://github.com/Drahflow/set.mm/blob/f0c76e60eab8a533075e357e92f21a835653fbb5/LICENSE) |
+| Real intervals, subgroups and ring identities (`0icopnfimpicc`, `subgimpssbas`, `rngimpidbas`) | David A. Wheeler | 9 | [Dante-Broggi/set.mm · bb5aeb4](https://github.com/Dante-Broggi/set.mm/blob/bb5aeb46de3fd0cde92edf64eb9acfc9aa6c04cb/set.mm) · [CC0](https://github.com/Dante-Broggi/set.mm/blob/bb5aeb46de3fd0cde92edf64eb9acfc9aa6c04cb/LICENSE) |
+| Class complements, restricted inclusion and equality, and the sets containing a given object (`nf-elcomplg`, `nf-ssofss`, `nf-eqrelk`, `nf-setswith`) | Scott Fenton, with a syllogism by Norman Megill, adapted with OpenAI Codex | 12 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+The 13 proofs from contributor forks include Giovanni Mascellani’s machine-generated group proof with explicit substitutions. The 12 ports from nf.mm use the core’s class operations and ordered pairs. Class complements are differences from the universal class. The proof of `nf-setswith` uses Peter Mazsa’s existing notation for sets containing a given object.
+
+Forematics, Metamath and mmverify.py verified all 62,752 proofs. Metamath also checked markup and mathbox independence. The comparison against the core, optional editions and quarantine found no duplicates up to variable renaming. The additions introduce no axioms, definitions or symbols.

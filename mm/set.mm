@@ -595981,6 +595981,731 @@ $)
       UT $.
   $}
 
+  ${
+    $d u v w z S $.
+    $d w z X $.
+    $d w z Y $.
+    $( Lemma for ~ pritervalsuc :  the operation of the sequence that
+       iterates ` S ` applies ` S ` to its first argument.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    priterlemov $p |- ( ( X e. _V /\ Y e. _V ) -> ( X ( u e. _V , v e. _V
+        |-> ( S ` u ) ) Y ) = ( S ` X ) ) $=
+      ( vw vz cv cvv cfv cmpo wceq oveq1 fveq2 eqeq12d oveq2 eqeq1d eqidd eqid
+      co fvex ovmpo vtocl2ga ) FHZGHZBAIIBHZCJZKZTZUDCJZLDUEUHTZDCJZLDEUHTZULLF
+      GDEIIUDDLUIUKUJULUDDUEUHMUDDCNOUEELUKUMULUEEDUHPQBAUDUEIIUGUJUHUJUFUDCNAH
+      UELUJRUHSUDCUAUBUC $.
+  $}
+
+  ${
+    $d u v S $.
+    $( The ` 0 ` -fold iterate of ` S ` at ` A ` is ` A ` .  The iterate is
+       written as a sequence ~ df-seq whose operation applies ` S ` to the
+       previous value.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    priterval0 $p |- ( A e. V -> ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u
+        ) ) , ( NN0 X. { A } ) ) ` 0 ) = A ) $=
+      ( wcel cc0 cvv cv cfv cmpo cn0 csn cxp cseq cz wceq 0z seq1 ax-mp eqtrid
+      0nn0 fvconst2g mpan2 ) CEFZGBAHHBIDJKZLCMNZGOJZGUGJZCGPFUHUIQRUFUGGSTUEGL
+      FUICQUBLCGEUCUDUA $.
+  $}
+
+  ${
+    $d u v S $.
+    $( The ` ( K + 1 ) ` -fold iterate of ` S ` at ` A ` is ` S ` applied to
+       the ` K ` -fold iterate, see ~ priterval0 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pritervalsuc $p |- ( K e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> ( S
+        ` u ) ) , ( NN0 X. { A } ) ) ` ( K + 1 ) ) = ( S ` ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) ) $=
+      ( cn0 wcel c1 caddc co cvv cv cfv cmpo csn cxp cc0 cseq wceq fvex elnn0uz
+      cuz biimpi seqp1 syl priterlemov mp2an eqtrdi ) EFGZEHIJZBAKKBLDMNZFCOPZQ
+      RZMZEUMMZUJULMZUKJZUODMZUIEQUBMGZUNUQSUIUSEUAUCUKULQEUDUEUOKGUPKGUQURSEUM
+      TUJULTABDUOUPUFUGUH $.
+  $}
+
+  ${
+    $d u v x y S $.
+    $d x y A $.
+    $d x y K $.
+    $( The iterates of a function from ` NN0 ` to ` NN0 ` at a nonnegative
+       integer are nonnegative integers.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pritercl $p |- ( ( S : NN0 --> NN0 /\ A e. NN0 /\ K e. NN0 ) -> ( seq 0
+        ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) e. NN0
+        ) $=
+      ( vx vy cn0 wf wcel w3a cvv cv cfv cmpo cc0 co wa wceq vex csn cxp adantr
+      cuz simp3 elnn0uz sylib cfz simp2 simpr elfznn0 fvconst2g syl2anc eqeltrd
+      syl priterlemov mp2an simp1 ffvelcdm sylan adantrr eqeltrid seqcl ) HHDIZ
+      CHJZEHJZKZFGBALLBMDNOZHHCUAUBZPEVGVFEPUDNJVDVEVFUEEUFUGVGFMZPEUHQJZRZVJVI
+      NZCHVLVEVJHJZVMCSVGVEVKVDVEVFUIUCZVLVKVNVGVKUJVJEUKUOHCVJHULUMVOUNVGVNGMZ
+      HJZRRVJVPVHQZVJDNZHVJLJVPLJVRVSSFTGTABDVJVPUPUQVGVNVSHJZVQVGVDVNVTVDVEVFU
+      RHHVJDUSUTVAVBVC $.
+  $}
+
+  ${
+    $d n u v $.
+    $d n A $.
+    $d n K $.
+    $d n S $.
+    $d u v S $.
+    $( Lemma for ~ primreciter :  the value of the iteration function at a
+       pair.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    priterlemfv $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( ( n e. NN0 |-> ( seq
+        0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( NC1st ` n ) } )
+        ) ` ( NC2nd ` n ) ) ) ` ( A NCPair K ) ) = ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) $=
+      ( cn0 wcel cv cnc2nd cfv cvv cnc1st csn cxp cc0 cseq fveq2 sneqd xpeq2d
+      wa cncpair co cmpo cmpt eqid wceq seqeq3d fveq12d ncpaircl fvex nc1stpair
+      a1i fvmptd3 nc2ndpair eqtrd ) CGHFGHUAZCFUBUCZEGEIZJKZBALLBIDKUDZGUSMKZNZ
+      OZPQZKZUEZKURJKZVAGURMKZNZOZPQZKZFVAGCNZOZPQZKUQEURVFVMGVGLVGUFUSURUGZUTV
+      HVEVLVQVDVKVAPVQVCVJGVQVBVIUSURMRSTUHUSURJRUICFUJVMLHUQVHVLUKUMUNUQVHFVLV
+      PUQVKVOVAPUQVJVNGUQVICCFULSTUHCFUOUIUP $.
+  $}
+
+  ${
+    $d a k n x u v $.
+    $d a k n x S $.
+    $d u v S $.
+    $( Iteration of a primitive recursive function is primitive recursive:
+       the ` K ` -fold iterate of ` S ` at ` A ` , as a function of the Cantor
+       pair of ` A ` and ` K ` .  By ~ primrecmptrec with the identity as the
+       initial function and ` S ` applied to the previous value as the step.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primreciter $p |- ( S e. PrimRec -> ( n e. NN0 |-> ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( NC1st ` n ) } ) ) ` ( NC2nd `
+        n ) ) ) e. PrimRec ) $=
+      ( vx cprimrec wcel cn0 cv cnc2nd cfv cmpt cvv cc0 cncpair co wceq syl2anc
+      syl fveq2d vk va cid cres cmpo cnc1st csn cxp cseq primrecid primrecmptid
+      primrecmpt2nd ax-mp primrecmptco mpan wa wf primrecf adantr simpr nc1stcl
+      a1i nc2ndcl pritercl syl3anc eqid fmptd 0nn0 priterlemfv priterval0 eqtrd
+      fvresi eqtr4d w3a c1 caddc simp2 simp3 peano2nn0 pritervalsuc fveq2 simp1
+      ncpaircl ffvelcdm fvex fvmptd3 nc2ndpair 3eqtrd primrecmptrec ) CFGZUAUCH
+      UDZEHEIZJKZJKZCKZLZDHDIZJKZBAMMBICKUEZHWQUFKZUGUHNUIKZLZUBWKFGWJUJVBEHWNL
+      FGZWJWPFGEHWMLFGZXCEHWLLFGXDEUKEWLULUMEWMULUMEWNCUNUOWJDHXAHXBWJWQHGZUPZH
+      HCUQZWTHGZWRHGZXAHGWJXGXECURUSXFXEXHWJXEUTZWQVASXFXEXIXJWQVCSABWTCWRVDVEX
+      BVFVGZWJUBIZHGZUPZXLNOPXBKZXLXLWKKZXNXONWSHXLUGUHNUIZKZXLXNXMNHGZXOXRQWJX
+      MUTZXSXNVHVBABXLCDNVIRXNXMXRXLQXTABXLCHVJSVKXNXMXPXLQXTHXLVLSVMWJXMUAIZHG
+      ZVNZXLYAVOVPPZOPXBKZYAXQKZCKZXLYAXLYAOPZXBKZOPZOPZWPKZYCYEYDXQKZYGYCXMYDH
+      GZYEYMQWJXMYBVQZYCYBYNWJXMYBVRZYAVSSABXLCDYDVIRYCYBYMYGQYPABXLCYAVTSVKYCY
+      LYKJKZJKZCKZYGYCEYKWOYSHWPMWPVFWLYKQZWNYRCYTWMYQJWLYKJWATTYCXMYJHGZYKHGYO
+      YCYBYIHGZUUAYPYCHHXBUQZYHHGZUUBYCWJUUCWJXMYBWBXKSYCXMYBUUDYOYPXLYAWCRHHYH
+      XBWDRZYAYIWCRZXLYJWCRYSMGYCYRCWEVBWFYCYRYFCYCYRYJJKZYIYFYCYQYJJYCXMUUAYQY
+      JQYOUUFXLYJWGRTYCYBUUBUUGYIQYPUUEYAYIWGRYCXMYBYIYFQYOYPABXLCDYAVIRWHTVKVM
+      WI $.
+  $}
+
+  ${
+    $d n x u v $.
+    $d n x S $.
+    $d n A $.
+    $d n K $.
+    $d u v S $.
+    $( Substitution form of ~ primreciter :  the ` K ` -fold iterate of a
+       primitive recursive function ` S ` at ` A ` , for ` A ` and ` K ` given
+       by primitive recursive mappings, is primitive recursive.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    primrecmptiter $p |- ( ( S e. PrimRec /\ ( x e. NN0 |-> A ) e. PrimRec
+        /\ ( x e. NN0 |-> K ) e. PrimRec ) -> ( x e. NN0 |-> ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) e. PrimRec )
+        $=
+      ( vn cprimrec wcel cn0 cv cnc2nd cfv cvv cnc1st csn cxp cc0 cmpt wceq syl
+      cmpo cseq primreciter wa cncpair simpr fveq2d simpl nc1stpair eqtrd sneqd
+      co xpeq2d seqeq3d nc2ndpair fveq12d primrecmptsb2 syl3an1 ) EHIGJGKZLMZCB
+      NNCKEMUBZJUTOMZPZQZRUCZMZSHIAJDSHIAJFSHIAJFVBJDPZQZRUCZMZSHIBCEGUDADFVKGV
+      GDJIFJIUEZUTDFUFUMZTZUEZVAFVFVJVOVEVIVBRVOVDVHJVOVCDVOVCVMOMZDVOUTVMOVLVN
+      UGZUHVOVLVPDTVLVNUIZDFUJUAUKULUNUOVOVAVMLMZFVOUTVMLVQUHVOVLVSFTVRDFUPUAUK
+      UQURUS $.
+  $}
+
+  ${
+    $d x y u v $.
+    $d x y A $.
+    $d x y J $.
+    $d x y K $.
+    $d x y S $.
+    $d u v S $.
+    $( Iterating ` K ` times and then ` J ` times is iterating ` ( J + K ) `
+       times.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    priteradd $p |- ( ( J e. NN0 /\ K e. NN0 ) -> ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` ( J + K ) ) = ( seq 0 ( (
+        u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) } ) ) ` J ) ) $=
+      ( cn0 wcel caddc co cvv cv cfv cc0 wceq c1 oveq1 fveq2d fveq2 eqeq12d csn
+      vx vy cmpo cxp cseq cc nn0cn addlid syl fvex priterval0 a1i eqtr4d simplr
+      ax-mp wa nn0cnd simpll add32 syl3anc nn0addcl syl2anc pritervalsuc 3eqtrd
+      1cnd simpr nn0indd ancoms ) FGHZEGHEFIJZBAKKBLDMUDZGCUAUENUFZMZEVLGFVMMZU
+      AUENUFZMZOZVJUBLZFIJZVMMZVSVPMZONFIJZVMMZNVPMZOUCLZFIJZVMMZWFVPMZOZWFPIJZ
+      FIJZVMMZWKVPMZOVRUBUCEVSNOZWAWDWBWEWOVTWCVMVSNFIQRVSNVPSTVSWFOZWAWHWBWIWP
+      VTWGVMVSWFFIQRVSWFVPSTVSWKOZWAWMWBWNWQVTWLVMVSWKFIQRVSWKVPSTVSEOZWAVNWBVQ
+      WRVTVKVMVSEFIQRVSEVPSTVJWDVOWEVJWCFVMVJFUGHZWCFOFUHFUIUJRWEVOOZVJVOKHWTFV
+      MUKABVODKULUPUMUNVJWFGHZUQZWJUQZWMWGPIJZVMMZWHDMZWNXCWLXDVMXCWFUGHPUGHWSW
+      LXDOXCWFVJXAWJUOZURXCVFXCFVJXAWJUSZURWFPFUTVARXCWGGHZXEXFOXCXAVJXIXGXHWFF
+      VBVCABCDWGVDUJXCXFWIDMZWNXCWHWIDXBWJVGRXCXAWNXJOXGABVODWFVDUJUNVEVHVI $.
+  $}
+
+  ${
+    $d m n x H $.
+    $d m n x X $.
+    $d m n x N $.
+    $( The minimization ~ df-prmin of a total function relates ` X ` to ` N
+       ` exactly when ` N ` is the least zero of ` H ` at the pairs of ` X `
+       and nonnegative integers.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prminbr $p |- ( H : NN0 --> NN0 -> ( X ( prMin ` H ) N <-> ( ( X e. NN0
+        /\ N e. NN0 ) /\ ( ( H ` ( X NCPair N ) ) = 0 /\ A. m e. ( 0 ..^ N ) (
+        H ` ( X NCPair m ) ) =/= 0 ) ) ) ) $=
+      ( vx vn cn0 cfv wbr wcel wa cncpair co cc0 wceq cv cn cfzo wral syl copab
+      wf cprmin prlemfpm prminval breqd oveq12 fveq2d eqeq1d simpr oveq2d simpl
+      wne cpm oveq1d eleq1d raleqbidv anbi12d eqid brab2a bitrdi simpll simplrl
+      elfzonn0 ncpaircl syl2anc ffvelcdm elnnne0 ralbidva anbi2d pm5.32da bitrd
+      wb baib ) GGBUBZDCBUCHZIZDGJZCGJZKZDCLMZBHZNOZDAPZLMZBHZQJZANCRMZSZKZKZVT
+      WCWFNUMZAWHSZKZKVOVQDCEPZGJFPZGJKWOWPLMZBHZNOZWOWDLMZBHZQJZANWPRMZSZKZKEF
+      UAZIWKVOVPXFDCVOBGGUNMZJVPXFOBUDEAFBXGUETUFXEWJEFDCGGXFWODOZWPCOZKZWSWCXD
+      WIXJWRWBNXJWQWABWODWPCLUGUHUIXJXBWGAXCWHXJWPCNRXHXIUJUKXJXAWFQXJWTWEBXJWO
+      DWDLXHXIULUOUHUPUQURXFUSUTVAVOVTWJWNVOVTKZWIWMWCXKWGWLAWHXKWDWHJZKZWFGJZW
+      GWLVMXMVOWEGJZXNVOVTXLVBXMVRWDGJZXOVOVRVSXLVCXMXLXPXKXLUJWDCVDTDWDVEVFGGW
+      EBVGVFWGXNWLWFVHVNTVIVJVKVL $.
+  $}
+
+  ${
+    $d m H $.
+    $d m X $.
+    $d m N $.
+    $( The value of the minimization ~ df-prmin of a total function at ` X `
+       is the least ` N ` at which it is zero at the pair of ` X ` and ` N ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prminfv $p |- ( ( ( H : NN0 --> NN0 /\ X e. NN0 /\ N e. NN0 ) /\ ( ( H
+        ` ( X NCPair N ) ) = 0 /\ A. m e. ( 0 ..^ N ) ( H ` ( X NCPair m ) )
+        =/= 0 ) ) -> ( ( prMin ` H ) ` X ) = N ) $=
+      ( cn0 wf wcel w3a cncpair co cfv cc0 wceq cv wne cfzo wral wa jca syl wbr
+      cprmin simpl2 simpl3 simpr wb simpl1 prminbr mpbird wfun prminfun funbrfv
+      wi ax-mp ) EEBFZDEGZCEGZHZDCIJBKLMDANIJBKLOALCPJQRZRZDCBUBKZUAZDVAKCMZUTV
+      BUPUQRZUSRZUTVDUSUTUPUQUOUPUQUSUCUOUPUQUSUDSURUSUESUTUOVBVEUFUOUPUQUSUGAB
+      CDUHTUIVAUJVBVCUMBUKDCVAULUNT $.
+  $}
+
+  ${
+    $d j k m n $.
+    $d j k m n H $.
+    $d j k m n X $.
+    $( The minimization ~ df-prmin of a total function is defined at ` X `
+       exactly when the function is zero at the pair of ` X ` and some
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prmindmtot $p |- ( H : NN0 --> NN0 -> ( X e. dom ( prMin ` H ) <-> ( X
+        e. NN0 /\ E. n e. NN0 ( H ` ( X NCPair n ) ) = 0 ) ) ) $=
+      ( vm vj vk cn0 cfv wcel cv cncpair co cc0 wceq wa wbr simpld jca ex syl
+      wf cprmin cdm wrex wne cfzo wral wfun wb prminfun funfvbrb prminbr bitrid
+      ax-mp biimpa simprd oveq2 fveq2d eqeq1d rspcev syl2anc cle cuz wss ssrab2
+      crab c0 nn0uz sseqtri simprr rabn0 sylibr uzwo sylancr simplr elrab sylib
+      simpllr clt wn simpr elfzolt2 elfzonn0 nn0red adantr ltnled mpbid biimpri
+      wi breq2 rspcv com12 syld neqned ralrimiva simplll mpbird breldmg syl3anc
+      mtod rexlimdva mpd impbid ) GGBUAZCBUBHZUCIZCGIZCAJZKLZBHZMNZAGUDZOZXDXFX
+      MXDXFOZXGXLXNXGCXEHZGIZXNXGXPOZCXOKLZBHZMNZCDJZKLZBHZMUEZDMXOUFLUGZOZXDXF
+      XQYFOZXFCXOXEPZXDYGXEUHXFYHUIBUJCXEUKUNDBXOCULUMUOZQZQXNXPXTXLXNXGXPYJUPX
+      NXTYEXNXQYFYIUPQXKXTAXOGXHXONZXJXSMYKXIXRBXHXOCKUQURUSUTVARSXDXMXFXDXMOZE
+      JZFJZVBPZFXKAGVFZUGZEYPUDZXFYLYPMVCHZVDYPVGUEZYRYPGYSXKAGVEVHVIYLXLYTXDXG
+      XLVJXKAGVKVLYPEFMVMVNYLYQXFEYPYLYMYPIZOZYQXFUUBYQOZXGYMGIZCYMXEPZXFUUCXGX
+      LXDXMUUAYQVRQZUUCUUDCYMKLZBHZMNZUUCUUAUUDUUIOYLUUAYQVOXKUUIAYMGXHYMNZXJUU
+      HMUUJXIUUGBXHYMCKUQURUSVPVQZQZUUCUUEXGUUDOZUUIYDDMYMUFLZUGZOZOZUUCUUMUUPU
+      UCXGUUDUUFUULRUUCUUIUUOUUCUUDUUIUUKUPUUCYDDUUNUUCYAUUNIZOZYCMUUSYCMNZYMYA
+      VBPZUUSYAYMVSPZUVAVTUUSUURUVBUUCUURWAZYAMYMWBTUUSYAYMUUSYAUUSUURYAGIZUVCY
+      AYMWCTZWDUUSYMUUCUUDUURUULWEWDWFWGUUSUUTYAYPIZUVAUUSUVDUUTUVFWIUVEUVDUUTU
+      VFUVFUVDUUTOXKUUTAYAGXHYANZXJYCMUVGXIYBBXHYACKUQURUSVPWHSTUUSYQUVFUVAWIUU
+      BYQUURVOUVFYQUVAYOUVAFYAYPYNYAYMVBWJWKWLTWMWTWNWORRUUCXDUUEUUQUIXDXMUUAYQ
+      WPDBYMCULTWQCYMGGXEWRWSSXAXBSXC $.
+  $}
+
+  ${
+    $( The minimization ~ df-prmin of a primitive recursive function is
+       partial recursive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prminpartrec $p |- ( H e. PrimRec -> ( prMin ` H ) e. PartRec ) $=
+      ( cprimrec wcel cpartrec cprmin cfv primrecpartrec partrecmin1 syl ) ABCA
+      DCAEFDCAGAHI $.
+  $}
+
+  ${
+    $( The composition of ` Q ` with the pairing of the identity and the
+       minimization ~ df-prmin of ` P ` relates ` X ` to ` Y ` exactly when the
+       minimization is defined at ` X ` and ` Y ` is the value of ` Q ` at the
+       pair of ` X ` and the least zero.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prmincobr $p |- ( ( P : NN0 --> NN0 /\ Q : NN0 --> NN0 ) -> ( X ( Q o.
+        ( ( _I |` NN0 ) prPair ( prMin ` P ) ) ) Y <-> ( X e. dom ( prMin ` P )
+        /\ ( Q ` ( X NCPair ( ( prMin ` P ) ` X ) ) ) = Y ) ) ) $=
+      ( cn0 wf wa cfv co cdm wcel wceq cncpair wfun simpr syl wfn cvv ax-mp wss
+      cid cres cprmin cprpair ccom wbr wb ffun cin nn0ex resiexg prpairfn mp2an
+      prminex dmresi ineq1i prmindmss sseqin2 mpbi eqtri fneq2i fnfun funbrfv2b
+      funco mpan2 crn cpm cprimrec primrecid primrecf prlemfpm prminpm prpairpm
+      elpmi simpli frn a1i fdm sseqtrrd dmcosseq eqtrdi eleq2d anbi1d eleqtrrdi
+      fndm bitrd fvco sylancr pm3.2i prpairfv sselid fvresi oveq1d eqtrd fveq2d
+      eqeq1d pm5.32da ) EEAFZEEBFZGZCDBUAEUBZAUCHZUDIZUEZUFZCXBJZKZCXDHZDLZGZXG
+      CCXBHZMIZBHZDLZGWTXECXDJZKZXIGZXJWTXDNZXEXQUGWTBNZXRWTWSXSWRWSOZEEBUHPXSX
+      CNZXRXCXFQZYAXCXAJZXFUIZQZYBXARKZXBRKZYEERKYFUJERUKSZAUNZXAXBRRULUMYDXFXC
+      YDEXFUIZXFYCEXFEUOUPXFETYJXFLAUQZXFEURUSUTZVAUSZXFXCVBSZBXCVDVEPCDXDVCPWT
+      XPXGXIWTXOXFCWTXOXCJZXFWTXCVFZBJZTXOYOLWTYPEYQYPETZWTYOEXCFZYRYSYOETZXCEE
+      VGIZKZYSYTGXAUUAKZXBUUAKUUBEEXAFZUUCXAVHKUUDVIXAVJSXAVKSAVLXAXBVMUMEEXCVN
+      SVOYOEXCVPSVQWTWSYQELXTEEBVRPVSBXCVTPYBYOXFLYMXFXCWESZWAWBWCWFWTXGXIXNWTX
+      GGZXHXMDUUFXHCXCHZBHZXMUUFYACYOKXHUUHLYNUUFCXFYOWTXGOZUUEWDCBXCWGWHUUFUUG
+      XLBUUFUUGCXAHZXKMIZXLUUFYFYGGCYDKUUGUUKLYFYGYHYIWIUUFCXFYDUUIYLWDXAXBCRRW
+      JWHUUFUUJCXKMUUFCEKUUJCLUUFXFECYKUUIWKECWLPWMWNWOWNWPWQWF $.
+  $}
+
+  ${
+    $d a b j k m n $.
+    $d a b j k m n P $.
+    $d a b j k m n Q $.
+    $( The composition of ` Q ` with the pairing of the identity and the
+       minimization ~ df-prmin of ` P ` , for total ` P ` and ` Q ` :  it
+       relates ` n ` to the value of ` Q ` at the pair of ` n ` and the least
+       zero of ` P ` at the pairs of ` n ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prmincoeq $p |- ( ( P : NN0 --> NN0 /\ Q : NN0 --> NN0 ) -> ( Q o. ( (
+        _I |` NN0 ) prPair ( prMin ` P ) ) ) = { <. n , m >. | ( ( n e. NN0 /\
+        m e. NN0 ) /\ E. k e. NN0 ( ( P ` ( n NCPair k ) ) = 0 /\ A. j e. ( 0
+        ..^ k ) ( P ` ( n NCPair j ) ) =/= 0 /\ m = ( Q ` ( n NCPair k ) ) ) )
+        } ) $=
+      ( cn0 wa cfv co cv wcel cncpair cc0 wceq cfzo wbr simpld jca fveq2d va vb
+      wf cid cres cprmin cprpair ccom wne wral w3a wrex copab relco a1i relopab
+      wrel cdm prmincobr simprl wb prminfun funfvbrb ax-mp sylib simpll prminbr
+      wfun mpbid simprr simplr simprd ncpaircl syl2anc ffvelcdm eqeltrrd eqcomd
+      syl oveq2 eqeq1d raleqdv eqeq2d 3anbi123d rspcev ex simpr ad2antrr simp1d
+      3jca simp2d simplll mpbird breldmg syl3anc oveq2d simp3d eqtr4d rexlimdva
+      wi funbrfv impr impbid bitrd oveq1d neeq1d ralbidv eqeq12d rexbidv brab2a
+      simpl eqid bitr4di eqbrrdv ) GGAUCZGGBUCZHZUAUBBUDGUEAUFIZUGJZUHZFKZGLEKZ
+      GLHXTDKZMJZAIZNOZXTCKZMJZAIZNUIZCNYBPJZUJZYAYCBIZOZUKZDGULZHZFEUMZXSUQXPB
+      XRUNUOYQUQXPYPFEUPUOXPUAKZUBKZXSQZYRGLZYSGLZHZYRYBMJZAIZNOZYRYFMJZAIZNUIZ
+      CYJUJZYSUUDBIZOZUKZDGULZHZYRYSYQQXPYTYRXQURLZYRYRXQIZMJZBIZYSOZHZUUOABYRY
+      SUSXPUVAUUOXPUVAUUOXPUVAHZUUCUUNUVBUUAUUBUVBUUAUUQGLZUVBUUAUVCHZUURAIZNOZ
+      UUICNUUQPJZUJZHZUVBYRUUQXQQZUVDUVIHZUVBUUPUVJXPUUPUUTUTXQVHZUUPUVJVAAVBZY
+      RXQVCVDVEUVBXNUVJUVKVAXNXOUVAVFCAUUQYRVGVRVIZRZRZUVBUUSYSGXPUUPUUTVJZUVBX
+      OUURGLZUUSGLXNXOUVAVKUVBUUAUVCUVRUVPUVBUUAUVCUVOVLZYRUUQVMVNGGUURBVOVNVPS
+      UVBUVCUVFUVHYSUUSOZUKZUUNUVSUVBUVFUVHUVTUVBUVFUVHUVBUVDUVIUVNVLZRUVBUVFUV
+      HUWBVLUVBUUSYSUVQVQWIUUMUWADUUQGYBUUQOZUUFUVFUUJUVHUULUVTUWCUUEUVENUWCUUD
+      UURAYBUUQYRMVSZTVTUWCUUICYJUVGYBUUQNPVSWAUWCUUKUUSYSUWCUUDUURBUWDTWBWCWDV
+      NSWEXPUUOUVAXPUUCUUNUVAXPUUCHZUUMUVADGUWEYBGLZHZUUMUVAUWGUUMHZUUPUUTUWHUU
+      AUWFYRYBXQQZUUPUWEUUAUWFUUMUWEUUAUUBXPUUCWFRWGZUWEUWFUUMVKZUWHUWIUUAUWFHZ
+      UUFUUJHZHZUWHUWLUWMUWHUUAUWFUWJUWKSUWHUUFUUJUWHUUFUUJUULUWGUUMWFZWHUWHUUF
+      UUJUULUWOWJSSUWHXNUWIUWNVAUWHXNXOXPUUCUWFUUMWKRCAYBYRVGVRWLZYRYBGGXQWMWNU
+      WHUUSUUKYSUWHUURUUDBUWHUUQYBYRMUWHUWIUUQYBOZUWPUVLUWIUWQWSUVMYRYBXQWTVDVR
+      WOTUWHUUFUUJUULUWOWPWQSWEWRXAWEXBXCYOUUNFEYRYSGGYQXTYROZYAYSOZHZYNUUMDGUW
+      TYEUUFYKUUJYMUULUWTYDUUENUWTYCUUDAUWTXTYRYBMUWRUWSXJZXDZTVTUWTYIUUICYJUWT
+      YHUUHNUWTYGUUGAUWTXTYRYFMUXAXDTXEXFUWTYAYSYLUUKUWRUWSWFUWTYCUUDBUXBTXGWCX
+      HYQXKXIXLXM $.
+  $}
+
+  ${
+    $d j k m n $.
+    $d j k m n P $.
+    $d j k m n Q $.
+    $( For primitive recursive ` P ` and ` Q ` , the partial function that
+       maps ` n ` to the value of ` Q ` at the pair of ` n ` and the least zero
+       of ` P ` at the pairs of ` n ` is partial recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prmincopartrec $p |- ( ( P e. PrimRec /\ Q e. PrimRec ) -> { <. n , m
+        >. | ( ( n e. NN0 /\ m e. NN0 ) /\ E. k e. NN0 ( ( P ` ( n NCPair k ) )
+        = 0 /\ A. j e. ( 0 ..^ k ) ( P ` ( n NCPair j ) ) =/= 0 /\ m = ( Q ` (
+        n NCPair k ) ) ) ) } e. PartRec ) $=
+      ( cprimrec wcel wa cn0 cfv co cv cncpair cc0 wceq cpartrec primrecf syl
+      wf cid cres cprmin cprpair ccom wne cfzo wral w3a copab anim12i prmincoeq
+      wrex primrecpartrec prminpartrec primrecid ax-mp partrecpair mpan syl2anr
+      partrecco eqeltrrd ) AGHZBGHZIZBUAJUBZAUCKZUDLZUEZFMZJHEMZJHIVJDMZNLZAKOP
+      VJCMNLAKOUFCOVLUGLUHVKVMBKPUIDJUMIFEUJZQVEJJATZJJBTZIVIVNPVCVOVDVPARBRUKA
+      BCDEFULSVDBQHVHQHZVIQHVCBUNVCVGQHZVQAUOVFQHZVRVQVFGHVSUPVFUNUQVFVGURUSSBV
+      HVAUTVB $.
+  $}
+
+  ${
+    $d x u v $.
+    $d x A $.
+    $d x K $.
+    $d x F $.
+    $d x I $.
+    $d x S $.
+    $d u v S $.
+    $( Lemma for ~ primrecrun :  value at a pair of a function applied to
+       the iterate of ` S ` at the input ` ( I `` A ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    priterlemfv2 $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( ( x e. NN0 |-> ( F `
+        ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( I ` (
+        NC1st ` x ) ) } ) ) ` ( NC2nd ` x ) ) ) ) ` ( A NCPair K ) ) = ( F ` (
+        seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( I ` A ) } )
+        ) ` K ) ) ) $=
+      ( cn0 wcel cv cnc2nd cfv cvv cnc1st csn cxp cc0 cseq fveq2d wa cncpair co
+      cmpo cmpt eqid wceq fveq2 sneqd seqeq3d fveq12d ncpaircl fvex a1i fvmptd3
+      xpeq2d nc1stpair nc2ndpair eqtrd ) DIJHIJUAZDHUBUCZAIAKZLMZCBNNCKEMUDZIVB
+      OMZGMZPZQZRSZMZFMZUEZMVALMZVDIVAOMZGMZPZQZRSZMZFMZHVDIDGMZPZQZRSZMZFMUTAV
+      AVKVTIVLNVLUFVBVAUGZVJVSFWFVCVMVIVRWFVHVQVDRWFVGVPIWFVFVOWFVEVNGVBVAOUHTU
+      IUPUJVBVALUHUKTDHULVTNJUTVSFUMUNUOUTVSWEFUTVMHVRWDUTVQWCVDRUTVPWBIUTVOWAU
+      TVNDGDHUQTUIUPUJDHURUKTUS $.
+  $}
+
+  ${
+    $d j k m n x u v $.
+    $d j k m n x S $.
+    $d j k m n x H $.
+    $d j k m n x I $.
+    $d j k m n x O $.
+    $d u v S $.
+    $( The bridge from machine models to partial recursive functions:  for a
+       primitive recursive step function ` S ` on coded configurations, a
+       primitive recursive halting test ` H ` (value ` 0 ` means halted), input
+       coding ` I ` and output decoding ` O ` , the partial function that maps
+       ` n ` to the output at the first halting configuration of the run from `
+       ( I `` n ) ` is partial recursive.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecrun $p |- ( ( ( S e. PrimRec /\ H e. PrimRec ) /\ ( I e. PrimRec
+        /\ O e. PrimRec ) ) -> { <. n , m >. | ( ( n e. NN0 /\ m e. NN0 ) /\ E.
+        k e. NN0 ( ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0
+        X. { ( I ` n ) } ) ) ` k ) ) = 0 /\ A. j e. ( 0 ..^ k ) ( H ` ( seq 0 (
+        ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { ( I ` n ) } ) ) ` j )
+        ) =/= 0 /\ m = ( O ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , (
+        NN0 X. { ( I ` n ) } ) ) ` k ) ) ) ) } e. PartRec ) $=
+      ( vx cprimrec wcel wa cn0 cfv cc0 wceq cmpt syl2anc cvv cmpo csn cxp cseq
+      cv wne cfzo co wral w3a copab cncpair cnc2nd cnc1st cpartrec simpll simpr
+      priterlemfv2 eqeq1d simplll elfzonn0 syl neeq1d ralbidva eqeq2d 3anbi123d
+      wrex pm5.32i opabbii simprl primrecmptid primrecmpt1st ax-mp primrecmptco
+      rexbidva primrecmpt2nd primrecmptiter mp3an3 sylan2 simplr prmincopartrec
+      mpan simprr eqeltrrid ) CLMZHLMZNZILMZJLMZNZNZGUFZOMZFUFZOMZNZEUFZBAUAUAB
+      UFCPUBZOWMIPUCUDQUEZPZHPZQRZDUFZWTPHPZQUGZDQWRUHUIZUJZWOXAJPZRZUKZEOVHZNZ
+      GFULWQWMWRUMUIZKOKUFZUNPZWSOXOUOPZIPZUCUDQUEPZHPSZPZQRZWMXDUMUIXTPZQUGZDX
+      GUJZWOXNKOXSJPSZPZRZUKZEOVHZNZGFULZUPYKXMGFWQYJXLWQYIXKEOWQWROMZNZYBXCYEX
+      HYHXJYNYAXBQYNWNYMYAXBRWNWPYMUQZWQYMURZKABWMCHIWRUSTUTYNYDXFDXGYNXDXGMZNZ
+      YCXEQYRWNXDOMZYCXERWNWPYMYQVAYRYQYSYNYQURXDWRVBVCKABWMCHIXDUSTVDVEYNYGXIW
+      OYNWNYMYGXIRYOYPKABWMCJIWRUSTVFVGVPVIVJWLXTLMZYFLMZYLUPMWLKOXSSLMZWGYTWLW
+      FWIUUBWFWGWKUQWHWIWJVKWIWFKOXRSLMZUUBKOXQSLMZWIUUCKOXOSLMZUUDKVLZKXOVMVNK
+      XQIVOWCWFUUCKOXPSLMZUUBUUEUUGUUFKXOVQVNKABXRCXPVRVSVTTZWFWGWKWAKXSHVOTWLU
+      UBWJUUAUUHWHWIWJWDKXSJVOTXTYFDEFGWBTWE $.
+  $}
+
+  ${
+    $d a b H $.
+    $d a b S $.
+    priterlemrel.r $e |- R = { <. a , b >. | ( ( a e. NN0 /\ b e. NN0 ) /\ ( (
+      H ` a ) =/= 0 /\ b = ( S ` a ) ) ) } $.
+    $( Lemma for ~ priterrtrcl :  the step relation of a machine with step
+       function ` S ` and halting test ` H ` is a relation and a set.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    priterlemrel $p |- ( R e. _V /\ Rel R ) $=
+      ( cvv wcel wrel cn0 cxp nn0ex xpex cv wa cfv cc0 wne wceq copab relopabiv
+      opabssxp eqsstri ssexi pm3.2i ) AGHAIAJJKZJJLLMADNZJHENZJHOUGCPQRUHUGBPSO
+      ZOZDETUFFUIDEJJUBUCUDUJDEAFUAUE $.
+  $}
+
+  ${
+    $d a b H $.
+    $d a b S $.
+    $d a b X $.
+    $d a b Y $.
+    priterlembr.r $e |- R = { <. a , b >. | ( ( a e. NN0 /\ b e. NN0 ) /\ ( ( H
+      ` a ) =/= 0 /\ b = ( S ` a ) ) ) } $.
+    $( Lemma for ~ priterrtrcl :  the step relation relates ` X ` to ` Y `
+       when ` X ` has not halted and ` Y ` is the next configuration.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    priterlembr $p |- ( X R Y <-> ( ( X e. NN0 /\ Y e. NN0 ) /\ ( ( H ` X )
+        =/= 0 /\ Y = ( S ` X ) ) ) ) $=
+      ( cv cfv cc0 wne wceq wa cn0 simpl fveq2d neeq1d simpr eqeq12d anbi12d
+      brab2a ) FIZCJZKLZGIZUCBJZMZNDCJZKLZEDBJZMZNFGDEOOAUCDMZUFEMZNZUEUJUHULUO
+      UDUIKUOUCDCUMUNPZQRUOUFEUGUKUMUNSUOUCDBUPQTUAHUB $.
+  $}
+
+  ${
+    $d j u v $.
+    $d j u v A $.
+    $d j u v H $.
+    $d j u v K $.
+    $d j u v S $.
+    $d u v S $.
+    $( Lemma for ~ priterrtrcl :  the iterates below ` ( K + 1 ) ` have not
+       halted when those below ` K ` and the ` K ` -th have not.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    priterlemsplit $p |- ( K e. NN0 -> ( A. j e. ( 0 ..^ ( K + 1 ) ) ( H `
+        ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` j
+        ) ) =/= 0 <-> ( A. j e. ( 0 ..^ K ) ( H ` ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 /\ ( H ` ( seq 0 ( (
+        u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) =/= 0 )
+        ) ) $=
+      ( cn0 wcel cv cvv cfv csn cc0 wne co cfzo wral wa wceq cmpo cseq c1 caddc
+      cxp cun cuz elnn0uz biimpi fzosplitsn syl raleqdv ralunb bitrdi id fveq2d
+      neeq1d ralsng anbi2d bitrd ) GHIZEJZBAKKBJDLUAHCMUENUBZLZFLZNOZENGUCUDPQP
+      ZRZVFENGQPZRZVFEGMZRZSZVJGVCLZFLZNOZSVAVHVFEVIVKUFZRVMVAVFEVGVQVAGNUGLIZV
+      GVQTVAVRGUHUINGUJUKULVFEVIVKUMUNVAVLVPVJVFVPEGHVBGTZVEVONVSVDVNFVSVBGVCVS
+      UOUPUPUQURUSUT $.
+  $}
+
+  ${
+    $d j k u v $.
+    $d j k u v A $.
+    $d j k u v H $.
+    $d j k u v S $.
+    $d u v S $.
+    $( Lemma for ~ priterrtrcl :  ` A ` is its own ` 0 ` -fold iterate, and
+       no iterate below ` 0 ` has halted.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    priterlemrt0 $p |- ( A e. NN0 -> E. k e. NN0 ( A = ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` k ) /\ A. j e. ( 0 ..^
+        k ) ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A
+        } ) ) ` j ) ) =/= 0 ) ) $=
+      ( cn0 wcel cc0 cvv cv cfv cmpo wceq cfzo co wral wa c0 csn cseq wrex 0nn0
+      cxp wne priterval0 eqcomd ral0 fzo0 raleqi mpbir a1i fveq2 eqeq2d raleqdv
+      jca oveq2 anbi12d rspcev sylancr ) CHIZJHICJBAKKBLDMNHCUAUEJUBZMZOZELVCMG
+      MJUFZEJJPQZRZSZCFLZVCMZOZVFEJVJPQZRZSZFHUCUDVBVEVHVBVDCABCDHUGUHVHVBVHVFE
+      TRVFEUIVFEVGTJUJUKULUMUQVOVIFJHVJJOZVLVEVNVHVPVKVDCVJJVCUNUOVPVFEVMVGVJJJ
+      PURUPUSUTVA $.
+  $}
+
+  ${
+    $d a b H $.
+    $d a b S $.
+    $d j k l w y z u v $.
+    $d j k l w y z u v A $.
+    $d j k l w y z u v B $.
+    $d j k l w y z u v H $.
+    $d j k l w y z u v R $.
+    $d j k l w y z u v S $.
+    $d a b j k l w y z $.
+    $d a b A $.
+    $d a b u v $.
+    $d u v S $.
+    priterlemrt1.r $e |- R = { <. a , b >. | ( ( a e. NN0 /\ b e. NN0 ) /\ ( (
+      H ` a ) =/= 0 /\ b = ( S ` a ) ) ) } $.
+    $( Lemma for ~ priterrtrcl :  every configuration reachable from ` A `
+       in the step relation is an iterate of ` S ` at ` A ` , and the iterates
+       before it have not halted.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    priterlemrt1 $p |- ( ( ( S : NN0 --> NN0 /\ A e. NN0 ) /\ A ( t* ` R )
+        B ) -> E. k e. NN0 ( B = ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) )
+        , ( NN0 X. { A } ) ) ` k ) /\ A. j e. ( 0 ..^ k ) ( H ` ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 ) )
+        $=
+      ( cn0 wcel wa cfv cv cvv cc0 wceq vw vz vy vl crtcl wbr cmpo csn cxp cseq
+      wf wne cfzo co wral wrex simpr wrel priterlemrel simpri simplr relrtrclfv
+      a1i ax-mp brrelex2 sylancr eqeq1 anbi1d rexbidv priterlemrt0 syl wi fveq2
+      eqeq2d oveq2 raleqdv anbi12d cbvrexvw caddc peano2nn0 simpllr priterlembr
+      sylib simprd simpld fveq2d eqtrd pritervalsuc eqtr4d mpbid priterlemsplit
+      c1 neeq1d jca wb mpbird rspcev syl2anc ex rexlimdva biimtrid rtrclind mpd
+      ) MMFUKZCMNZOZCDEUEPZUFZOZXHDHQZBARRBQFPUGMCUHUISUJZPZTZGQXKPIPSULZGSXJUM
+      UNZUOZOZHMUPZXFXHUQZUAQZXLTZXPOZHMUPUBQZXLTZXPOZHMUPZCXLTZXPOZHMUPZUCQZXL
+      TZXPOZHMUPZXRXIUBECUAUCMRDEURZXIERNZYNEFIJKLUSZUTVCXDXEXHVAZXIXGURZXHDRNY
+      OYNOYRYPERVBVDXSCDXGVEVFXTCTZYBYHHMYSYAYGXPXTCXLVGVHVIXTYCTZYBYEHMYTYAYDX
+      PXTYCXLVGVHVIXTYJTZYBYLHMUUAYAYKXPXTYJXLVGVHVIYCDTZYEXQHMUUBYDXMXPYCDXLVG
+      VHVIXIXEYIYQABCFGHIVJVKXIYJYCEUFZYMYFVLYMYJUDQZXKPZTZXNGSUUDUMUNZUOZOZUDM
+      UPXIUUCOZYFYLUUIHUDMXJUUDTZYKUUFXPUUHUUKXLUUEYJXJUUDXKVMVNUUKXNGXOUUGXJUU
+      DSUMVOVPVQVRUUJUUIYFUDMUUJUUDMNZOZUUIYFUUMUUIOZUUDWLVSUNZMNZYCUUOXKPZTZXN
+      GSUUOUMUNZUOZOZYFUUNUULUUPUUJUULUUIVAZUUDVTVKUUNUURUUTUUNYCUUEFPZUUQUUNYC
+      YJFPZUVCUUNYJIPZSULZYCUVDTZUUNYJMNYCMNOZUVFUVGOZUUNUUCUVHUVIOXIUUCUULUUIW
+      AEFIYJYCJKLWBWCWDZWDUUNYJUUEFUUNUUFUUHUUMUUIUQZWEZWFWGUUNUULUUQUVCTUVBABC
+      FUUDWHVKWIUUNUUTUUHUUEIPZSULZOZUUNUUHUVNUUNUUFUUHUVKWDUUNUVFUVNUUNUVFUVGU
+      VJWEUUNUVEUVMSUUNYJUUEIUVLWFWMWJWNUUNUULUUTUVOWOUVBABCFGIUUDWKVKWPWNYEUVA
+      HUUOMXJUUOTZYDUURXPUUTUVPXLUUQYCXJUUOXKVMVNUVPXNGXOUUSXJUUOSUMVOVPVQWQWRW
+      SWTXAWSXBXC $.
+  $}
+
+  ${
+    $d a b H $.
+    $d a b S $.
+    $d x y j u v $.
+    $d x y j u v A $.
+    $d x y j u v H $.
+    $d x y j u v K $.
+    $d x y j u v R $.
+    $d x y j u v S $.
+    $d a b x y $.
+    $d a b A $.
+    $d a b u v $.
+    $d u v S $.
+    priterlemrt2.r $e |- R = { <. a , b >. | ( ( a e. NN0 /\ b e. NN0 ) /\ ( (
+      H ` a ) =/= 0 /\ b = ( S ` a ) ) ) } $.
+    $( Lemma for ~ priterrtrcl :  if no iterate below ` K ` has halted, the
+       ` K ` -th iterate is ` A ` or reachable from ` A ` in the step relation.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    priterlemrt2 $p |- ( ( S : NN0 --> NN0 /\ A e. NN0 /\ K e. NN0 ) -> (
+        A. j e. ( 0 ..^ K ) ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S ` u ) )
+        , ( NN0 X. { A } ) ) ` j ) ) =/= 0 -> ( A = ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) \/ A ( t* ` R ) ( seq 0 (
+        ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) ) ) $=
+      ( cn0 wcel cfv cc0 cfzo co wceq wbr wa vx vy wf cvv cmpo csn cxp cseq wne
+      cv crtcl wo wi c1 caddc oveq2 raleqdv fveq2 eqeq2d breq2d orbi12d imbi12d
+      wral simpr priterval0 syl eqcomd orcd a1d wb simpllr priterlemsplit mpbid
+      simpld simplr mpd priterlemrel a1i adantr simplll simprd pritercl syl3anc
+      wrel peano2nn0 jca pritervalsuc priterlembr sylibr breq1d mpbird rtrclbr1
+      syl2anc ex rtrclstepr jaod olcd nn0indd 3impa ) LLEUCZCLMZHLMFUJBAUDUDBUJ
+      ENUELCUFUGOUHZNGNOUIZFOHPQZVCZCHXBNZRZCXFDUKNZSZULZUMZWTXATZXCFOUAUJZPQZV
+      CZCXMXBNZRZCXPXHSZULZUMXCFOOPQZVCZCOXBNZRZCYBXHSZULZUMXCFOUBUJZPQZVCZCYFX
+      BNZRZCYIXHSZULZUMZXCFOYFUNUOQZPQZVCZCYNXBNZRZCYQXHSZULZUMXKUAUBHXMORZXOYA
+      XSYEUUAXCFXNXTXMOOPUPUQUUAXQYCXRYDUUAXPYBCXMOXBURZUSUUAXPYBCXHUUBUTVAVBXM
+      YFRZXOYHXSYLUUCXCFXNYGXMYFOPUPUQUUCXQYJXRYKUUCXPYICXMYFXBURZUSUUCXPYICXHU
+      UDUTVAVBXMYNRZXOYPXSYTUUEXCFXNYOXMYNOPUPUQUUEXQYRXRYSUUEXPYQCXMYNXBURZUSU
+      UEXPYQCXHUUFUTVAVBXMHRZXOXEXSXJUUGXCFXNXDXMHOPUPUQUUGXQXGXRXIUUGXPXFCXMHX
+      BURZUSUUGXPXFCXHUUHUTVAVBXLYEYAXLYCYDXLYBCXLXAYBCRWTXAVDABCELVEVFVGVHVIXL
+      YFLMZTZYMTZYPYTUUKYPTZYSYRUULYLYSUULYHYLUULYHYIGNOUIZUULYPYHUUMTZUUKYPVDU
+      ULUUIYPUUNVJXLUUIYMYPVKZABCEFGYFVLVFVMZVNUUJYMYPVOVPUULYJYSYKUULYJYSUULYJ
+      TZDUDMDWDTZCYQDSZYSUULUURYJUURUULDEGIJKVQVRZVSUUQUUSYIYQDSZUULUVAYJUULYIL
+      MZYQLMZTZUUMYQYIENRZTZTUVAUULUVDUVFUULUVBUVCUULWTXAUUIUVBUULWTXAXLUUIYMYP
+      VTZVNZUULWTXAUVGWAZUUOABCEYFWBWCUULWTXAYNLMZUVCUVHUVIUULUUIUVJUUOYFWEVFAB
+      CEYNWBWCWFUULUUMUVEUULYHUUMUUPWAUULUUIUVEUUOABCEYFWGVFWFWFDEGYIYQIJKWHWIZ
+      VSUUQCYIYQDUULYJVDWJWKCYQDUDWLWMWNUULYKYSUULYKTUURYKUVAYSUULUURYKUUTVSUUL
+      YKVDUULUVAYKUVKVSCYIYQDUDWOWCWNWPVPWQWNWRWS $.
+  $}
+
+  ${
+    $d a b H $.
+    $d a b S $.
+    $d j k u v $.
+    $d j k u v A $.
+    $d j k u v B $.
+    $d j k u v H $.
+    $d j k u v R $.
+    $d j k u v S $.
+    $d a b j k $.
+    $d a b A $.
+    $d a b u v $.
+    $d u v S $.
+    priterrtrcl.r $e |- R = { <. a , b >. | ( ( a e. NN0 /\ b e. NN0 ) /\ ( ( H
+      ` a ) =/= 0 /\ b = ( S ` a ) ) ) } $.
+    $( For a machine with step function ` S ` and halting test ` H ` , ` B `
+       is ` A ` or reachable from ` A ` in the step relation ` R ` exactly when
+       ` B ` is an iterate of ` S ` at ` A ` and no earlier iterate has halted.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    priterrtrcl $p |- ( ( S : NN0 --> NN0 /\ A e. NN0 ) -> ( ( A = B \/ A (
+        t* ` R ) B ) <-> E. k e. NN0 ( B = ( seq 0 ( ( u e. _V , v e. _V |-> (
+        S ` u ) ) , ( NN0 X. { A } ) ) ` k ) /\ A. j e. ( 0 ..^ k ) ( H ` ( seq
+        0 ( ( u e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` j ) )
+        =/= 0 ) ) ) $=
+      ( cn0 wcel wa wceq cfv wbr cv cc0 wf crtcl cvv cmpo csn cxp cseq wne cfzo
+      wo co wral wrex simpr priterlemrt0 syl eqeq1 rexbidv biimpcd priterlemrt1
+      anbi1d jaod simprd simplll simpllr simplr priterlemrt2 syl3anc mpd simpld
+      wi ex eqcomd eqeq2d breq2d orbi12d mpbid rexlimdva impbid ) MMFUAZCMNZOZC
+      DPZCDEUBQZRZUJZDHSZBAUCUCBSFQUDMCUEUFTUGZQZPZGSWHQIQTUHGTWGUIUKULZOZHMUMZ
+      WBWCWMWEWBCWIPZWKOZHMUMZWCWMVKWBWAWPVTWAUNABCFGHIUOUPWCWPWMWCWOWLHMWCWNWJ
+      WKCDWIUQVAURUSUPWBWEWMABCDEFGHIJKLUTVLVBWBWLWFHMWBWGMNZOZWLWFWRWLOZWNCWIW
+      DRZUJZWFWSWKXAWSWJWKWRWLUNZVCWSVTWAWQWKXAVKVTWAWQWLVDVTWAWQWLVEWBWQWLVFAB
+      CEFGIWGJKLVGVHVIWSWNWCWTWEWSWIDCWSDWIWSWJWKXBVJVMZVNWSWIDCWDXCVOVPVQVLVRV
+      S $.
+  $}
+
+  ${
+    $d a b H $.
+    $d a b S $.
+    $d j k u v $.
+    $d j k u v A $.
+    $d j k u v B $.
+    $d j k u v H $.
+    $d j k u v R $.
+    $d j k u v S $.
+    $d a b j k $.
+    $d a b A $.
+    $d a b u v $.
+    $d u v S $.
+    priterhalt.r $e |- R = { <. a , b >. | ( ( a e. NN0 /\ b e. NN0 ) /\ ( ( H
+      ` a ) =/= 0 /\ b = ( S ` a ) ) ) } $.
+    $( For a machine with step function ` S ` and halting test ` H ` , ` B `
+       is a halted configuration that is ` A ` or reachable from ` A ` in the
+       step relation ` R ` exactly when ` B ` is the iterate of ` S ` at ` A `
+       at the first halting time.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    priterhalt $p |- ( ( S : NN0 --> NN0 /\ A e. NN0 ) -> ( ( ( A = B \/ A
+        ( t* ` R ) B ) /\ ( H ` B ) = 0 ) <-> E. k e. NN0 ( B = ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( S ` u ) ) , ( NN0 X. { A } ) ) ` k ) /\ ( H ` B )
+        = 0 /\ A. j e. ( 0 ..^ k ) ( H ` ( seq 0 ( ( u e. _V , v e. _V |-> ( S
+        ` u ) ) , ( NN0 X. { A } ) ) ` j ) ) =/= 0 ) ) ) $=
+      ( cn0 wa wceq cfv cc0 cv cvv wrex wf wcel crtcl wbr cmpo csn cxp cseq wne
+      wo cfzo wral w3a priterrtrcl anbi1d 3anan32 rexbii r19.41v bitri bitr4di
+      co ) MMFUACMUBNZCDOCDEUCPUDUJZDIPQOZNDHRZBASSBRFPUEMCUFUGQUHZPOZGRVFPIPQU
+      IGQVEUKVAULZNZHMTZVDNZVGVDVHUMZHMTZVBVCVJVDABCDEFGHIJKLUNUOVMVIVDNZHMTVKV
+      LVNHMVGVDVHUPUQVIVDHMURUSUT $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

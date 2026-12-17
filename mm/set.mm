@@ -375150,6 +375150,60 @@ $)
       KUUIXFUUEXEWGUUSXIUUHXJXFUUEXHWIWJWKWLUNWMWQWMWQWNHFGXBWOVLWP $.
   $}
 
+  ${
+    $d x y J $.
+    $d x y S $.
+    $d x y T $.
+    $d x y X $.
+    $d x y A $.
+    $d x y $.
+    hausfisep.1 $e |- X = U. J $.
+    $( In a Hausdorff space, two disjoint finite sets have disjoint open
+       neighborhoods.  Compare ~ hauscmpsep and ~ hausnei .  Ported from
+       theorem "SeparatedNhds.of__finite" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hausfisep $p |- ( ( ( J e. Haus /\ ( S C_ X /\ S e. Fin ) /\ ( T C_ X
+        /\ T e. Fin ) ) /\ ( S i^i T ) = (/) ) -> E. x e. J E. y e. J ( S C_ x
+        /\ T C_ y /\ ( x i^i y ) = (/) ) ) $=
+      ( wcel wss cfn wa w3a cin c0 wceq crest co ccmp cv jca wrex simpl1 simpl2
+      cha simpld ctop haustop syl simprd cmprestfi simpl3 3jca simpr hauscmpsep
+      syl2anc ) EUDHZCFIZCJHZKZDFIZDJHZKZLZCDMNOZKZUPUQECPQRHZKZUTEDPQRHZKZLZVD
+      KCASZIDBSZIVKVLMNOLBEUAAEUAVEVJVDVEUPVGVIUPUSVBVDUBZVEUQVFVEUQURUPUSVBVDU
+      CZUEVEEUFHZURVFVEUPVOVMEUGUHZVEUQURVNUICEUJUOTVEUTVHVEUTVAUPUSVBVDUKZUEVE
+      VOVAVHVPVEUTVAVQUIDEUJUOTULVCVDUMTABCDEFGUNUH $.
+  $}
+
+  ${
+    $d x y J $.
+    $d x y S $.
+    $d x y T $.
+    $d x y X $.
+    $d x y A $.
+    $d x y $.
+    hausfisepsn.1 $e |- X = U. J $.
+    $( In a Hausdorff space, a finite set and a point outside it have
+       disjoint open neighborhoods.  Mathlib names the point first.  Compare ~
+       hauscmpsepsn .  Ported from theorem
+       "SeparatedNhds.of__singleton__finset" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hausfisepsn $p |- ( ( J e. Haus /\ ( S C_ X /\ S e. Fin ) /\ A e. ( X \
+        S ) ) -> E. x e. J E. y e. J ( S C_ x /\ A e. y /\ ( x i^i y ) = (/) )
+        ) $=
+      ( cha wcel wss cfn wa cdif w3a crest co ccmp cv cin wrex wceq simp1 simp2
+      simpld ctop haustop syl simprd cmprestfi syl2anc jca hauscmpsepsn syl3anc
+      c0 simp3 ) EHIZDFJZDKIZLZCFDMIZNZUPUQEDOPQIZLUTDARZJCBRZIVCVDSUNUANBETAET
+      UPUSUTUBZVAUQVBVAUQURUPUSUTUCZUDVAEUEIZURVBVAUPVGVEEUFUGVAUQURVFUHDEUIUJU
+      KUPUSUTUOABCDEFGULUM $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

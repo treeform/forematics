@@ -71353,6 +71353,40 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x B $.
+    $( Indexed union is monotone in the index set and in the indexed class.
+       Compare ~ iunss1 and ~ ss2iun .  Ported from theorem "Set.biUnion__mono"
+       in Lean's Mathlib (Mathlib.Data.Set.Lattice.Bounded).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iunss12 $p |- ( ( A C_ B /\ A. x e. B C C_ D ) -> U_ x e. A C C_ U_ x
+        e. B D ) $=
+      ( wss wral wa ciun simpl iunss1 syl simpr ss2iun sstrd ) BCFZDEFACGZHZABD
+      IZACDIZACEIZRPSTFPQJABCDKLRQTUAFPQMACDENLO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( Indexed intersection is antitone in the index set and monotone in the
+       indexed class.  Compare ~ iinss1 and ~ ss2iin .  Ported from theorem
+       "Set.biInter__mono" in Lean's Mathlib
+       (Mathlib.Data.Set.Lattice.Bounded).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iinss12 $p |- ( ( B C_ A /\ A. x e. B C C_ D ) -> |^|_ x e. A C C_ |^|_
+        x e. B D ) $=
+      ( wss wral wa ciin simpl iinss1 syl simpr ss2iin sstrd ) CBFZDEFACGZHZABD
+      IZACDIZACEIZRPSTFPQJACBDKLRQTUAFPQMACDENLO $.
+  $}
+
+  ${
     $d x y A $.  $d x y F $.
     $( The indexed union of a function's values is the union of its range.
        Compare Definition 5.4 of [Monk1] p. 50.  (Contributed by NM,

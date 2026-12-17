@@ -404099,6 +404099,441 @@ $)
       DEFUJUHUKBCUTULUM $.
   $}
 
+  ${
+    nmoile3.n $e |- N = ( S normOp T ) $.
+    nmoile3.v $e |- V = ( Base ` S ) $.
+    nmoile3.l $e |- L = ( norm ` S ) $.
+    nmoile3.m $e |- M = ( norm ` T ) $.
+    $( Bound on the norm of the image of a vector under a bounded group
+       homomorphism, from bounds on the operator norm and on the norm of the
+       vector.  Compare ~ nmoi .  Ported from theorem
+       "ContinuousLinearMap.le__of__opNorm__le__of__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmoile3 $p |- ( ( ( F e. ( S NGHom T ) /\ X e. V ) /\ ( A e. RR /\ B e.
+        RR ) /\ ( ( N ` F ) <_ A /\ ( L ` X ) <_ B ) ) -> ( M ` ( F ` X ) ) <_
+        ( A x. B ) ) $=
+      ( wcel cr cfv cle wbr syl cnghm co wa w3a cmul cngp simp1 simpld nghmrcl2
+      cghm wf nghmghm eqid ghmf simprd ffvelcdmd nmcl syl2anc nghmrcl1 remulcld
+      cbs nghmcl simp2 nmoi cc0 nmoge0 syl3anc nmge0 simp3 lemul12ad letrd ) EC
+      DUAUBOZJIOZUCZAPOZBPOZUCZEHQZARSZJFQZBRSZUCZUDZJEQZGQZVRVTUEUBZABUEUBWCDU
+      FOZWDDVAQZOWEPOWCVLWGWCVLVMVNVQWBUGZUHZCDEUITZWCIWHJEWCECDUJUBOZIWHEUKWCV
+      LWLWJCDEULTZCDEIWHLWHUMZUNTWCVLVMWIUOZUPWDDGWHWNNUQURWCVRVTWCVLVRPOWJCDEH
+      KVBTZWCCUFOZVMVTPOWCVLWQWJCDEUSTZWOJCFILMUQURZUTWCABWCVOVPVNVQWBVCZUHZWCV
+      OVPWTUOZUTWCVLVMWEWFRSWJWOCDEFGHIJKLMNVDURWCVRAVTBWPXAWSXBWCWQWGWLVEVRRSW
+      RWKWMCDEHKVFVGWCWQVMVEVTRSWRWOJCFILMVHURWCVSWAVNVQWBVIZUHWCVSWAXCUOVJVK
+      $.
+  $}
+
+  ${
+    nmoile.n $e |- N = ( S normOp T ) $.
+    nmoile.v $e |- V = ( Base ` S ) $.
+    nmoile.l $e |- L = ( norm ` S ) $.
+    nmoile.m $e |- M = ( norm ` T ) $.
+    $( Bound on the norm of the image of a vector under a bounded group
+       homomorphism, from a bound on the norm of the vector.  Compare ~ nmoi .
+       Ported from theorem "ContinuousLinearMap.le__opNorm__of__le" in Lean's
+       Mathlib (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmoile $p |- ( ( ( F e. ( S NGHom T ) /\ X e. V ) /\ ( A e. RR /\ ( L `
+        X ) <_ A ) ) -> ( M ` ( F ` X ) ) <_ ( ( N ` F ) x. A ) ) $=
+      ( co wcel wa cr cfv cle wbr cnghm simpl simpld nghmcl syl simpr jca leidd
+      cmul simprd nmoile3 syl3anc ) DBCUANOZIHOZPZAQOZIERASTZPZPZUODGRZQOZUPPUT
+      UTSTZUQPIDRFRUTAUINSTUOURUBZUSVAUPUSUMVAUSUMUNVCUCBCDGJUDUEZUSUPUQUOURUFZ
+      UCUGUSVBUQUSUTVDUHUSUPUQVEUJUGUTABCDEFGHIJKLMUKUL $.
+  $}
+
+  ${
+    nmoile2.n $e |- N = ( S normOp T ) $.
+    nmoile2.v $e |- V = ( Base ` S ) $.
+    nmoile2.l $e |- L = ( norm ` S ) $.
+    nmoile2.m $e |- M = ( norm ` T ) $.
+    $( Bound on the norm of the image of a vector under a bounded group
+       homomorphism, from a bound on the operator norm.  Compare ~ nmoi .
+       Ported from theorem "ContinuousLinearMap.le__of__opNorm__le" in Lean's
+       Mathlib (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmoile2 $p |- ( ( ( F e. ( S NGHom T ) /\ X e. V ) /\ ( A e. RR /\ ( N
+        ` F ) <_ A ) ) -> ( M ` ( F ` X ) ) <_ ( A x. ( L ` X ) ) ) $=
+      ( co wcel wa cr cfv cle wbr cnghm cmul simpl simpr simpld nghmrcl1 simprd
+      cngp syl nmcl syl2anc jca leidd nmoile3 syl3anc ) DBCUANOZIHOZPZAQOZDGRAS
+      TZPZPZURUSIERZQOZPUTVCVCSTZPIDRFRAVCUBNSTURVAUCZVBUSVDVBUSUTURVAUDZUEVBBU
+      HOZUQVDVBUPVHVBUPUQVFUEBCDUFUIVBUPUQVFUGIBEHKLUJUKZULVBUTVEVBUSUTVGUGVBVC
+      VIUMULAVCBCDEFGHIJKLMUNUO $.
+  $}
+
+  ${
+    nmoile1.n $e |- N = ( S normOp T ) $.
+    nmoile1.v $e |- V = ( Base ` S ) $.
+    nmoile1.l $e |- L = ( norm ` S ) $.
+    nmoile1.m $e |- M = ( norm ` T ) $.
+    $( A bounded group homomorphism maps a vector of norm at most one to a
+       vector of norm at most the operator norm.  Compare ~ nmoi .  Ported from
+       theorem "ContinuousLinearMap.unit__le__opNorm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmoile1 $p |- ( ( ( F e. ( S NGHom T ) /\ X e. V ) /\ ( L ` X ) <_ 1 )
+        -> ( M ` ( F ` X ) ) <_ ( N ` F ) ) $=
+      ( co wcel wa cfv c1 cle wbr cr cnghm cmul simpl 1re a1i simpr jca syl2anc
+      nmoile simpld nghmcl syl recnd mulridd breqtrd ) CABUAMNZHGNZOZHDPQRSZOZH
+      CPEPZCFPZQUBMZVBRUTURQTNZUSOVAVCRSURUSUCZUTVDUSVDUTUDUEURUSUFUGQABCDEFGHI
+      JKLUIUHUTVBUTVBUTUPVBTNUTUPUQVEUJABCFIUKULUMUNUO $.
+  $}
+
+  ${
+    $d x A $.  $d x F $.  $d x L $.  $d x M $.  $d x N $.  $d x S $.  $d x T $.
+    $d x V $.
+    nmolbb.n $e |- N = ( S normOp T ) $.
+    nmolbb.v $e |- V = ( Base ` S ) $.
+    nmolbb.l $e |- L = ( norm ` S ) $.
+    nmolbb.m $e |- M = ( norm ` T ) $.
+    $( The operator norm of a group homomorphism is at most a nonnegative
+       real number exactly when that number bounds the ratio of norms
+       everywhere.  Compare ~ nmolb and ~ nmoleub .  Ported from theorem
+       "ContinuousLinearMap.opNorm__le__iff" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmolbb $p |- ( ( ( S e. NrmGrp /\ T e. NrmGrp /\ F e. ( S GrpHom T ) )
+        /\ A e. RR /\ 0 <_ A ) -> ( ( N ` F ) <_ A <-> A. x e. V ( M ` ( F ` x
+        ) ) <_ ( A x. ( L ` x ) ) ) ) $=
+      ( wcel co cle wbr cfv wa adantr cngp cghm w3a cr cc0 cv cmul cnghm simpl1
+      wral simp1d simp2d simp3d simpl2 simpr bddnghm syl32anc nmoile2 ralrimiva
+      jca syl2anc ex nmolb impbid ) CUANZDUANZECDUBONZUCZBUDNZUEBPQZUCZEHRBPQZA
+      UFZERGRBVMFRUGOPQZAIUJZVKVLVOVKVLSZVNAIVPVMINZSZECDUHONZVQSVIVLSVNVRVSVQV
+      PVSVQVPVEVFVGVIVLVSVPVEVFVGVHVIVJVLUIZUKVPVEVFVGVTULVPVEVFVGVTUMVHVIVJVLU
+      NZVKVLUOZBCDEHJUPUQTVPVQUOUTVRVIVLVPVIVQWATVPVLVQWBTUTBCDEFGHIVMJKLMURVAU
+      SVBABCDEFGHIJKLMVCVD $.
+  $}
+
+  ${
+    $d r x A $.  $d r x F $.  $d r x L $.  $d r x M $.  $d r x N $.
+    $d r x S $.  $d r x T $.  $d r x V $.  $d r x $.
+    nmoeq.n $e |- N = ( S normOp T ) $.
+    nmoeq.v $e |- V = ( Base ` S ) $.
+    nmoeq.l $e |- L = ( norm ` S ) $.
+    nmoeq.m $e |- M = ( norm ` T ) $.
+    nmoeq.1 $e |- ( ph -> S e. NrmGrp ) $.
+    nmoeq.2 $e |- ( ph -> T e. NrmGrp ) $.
+    nmoeq.3 $e |- ( ph -> F e. ( S GrpHom T ) ) $.
+    nmoeq.4 $e |- ( ph -> A e. RR ) $.
+    nmoeq.5 $e |- ( ph -> 0 <_ A ) $.
+    nmoeq.6 $e |- ( ph -> A. x e. V
+      ( M ` ( F ` x ) ) <_ ( A x. ( L ` x ) ) ) $.
+    nmoeq.7 $e |- ( ph -> A. r e. ( 0 [,) +oo ) ( A. x e. V
+      ( M ` ( F ` x ) ) <_ ( r x. ( L ` x ) ) -> A <_ r ) ) $.
+    $( A nonnegative bound on the ratio of norms which is below every other
+       such bound is the operator norm.  Compare ~ nmolb and ~ nmogelb .
+       Ported from theorem "ContinuousLinearMap.opNorm__eq__of__bounds" in
+       Lean's Mathlib (Mathlib.Analysis.Normed.Operator.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmoeq $p |- ( ph -> ( N ` F ) = A ) $=
+      ( cfv cngp wcel cghm co cxr nmocl syl3anc rexrd cv cmul cle wbr cr cc0 wi
+      wral nmolb syl311anc mpd cpnf cico wb nmogelb syl31anc mpbird xrletrid )
+      AFIUCZCADUDUEZEUDUEZFDEUFUGUEZVJUHUEPQRDEFILUIUJACSUKZABULZFUCHUCZCVOGUCZ
+      UMUGUNUOBJUSZVJCUNUOZUAAVKVLVMCUPUEUQCUNUOVRVSURPQRSTBCDEFGHIJLMNOUTVAVBA
+      CVJUNUOZVPKULZVQUMUGUNUOBJUSCWAUNUOURKUQVCVDUGUSZUBAVKVLVMCUHUEVTWBVEPQRV
+      NBCDEFGHIJKLMNOVFVGVHVI $.
+  $}
+
+  ${
+    $d x N $.  $d x S $.  $d x V $.
+    nmoidle.n $e |- N = ( S normOp S ) $.
+    nmoidle.v $e |- V = ( Base ` S ) $.
+    $( The operator norm of the identity of a normed group is at most one.
+       Compare ~ nmoid , which needs a nontrivial group.  Ported from theorem
+       "ContinuousLinearMap.norm__id__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmoidle $p |- ( S e. NrmGrp -> ( N ` ( _I |` V ) ) <_ 1 ) $=
+      ( vx cngp wcel cv cid cres cfv cnm c1 co cle wbr cr syl a1i cmul wa simpr
+      wral wceq fvresi fveq2d eqid eqeltrd recnd mullidd eqtr4d eqled ralrimiva
+      nmcl cghm cc0 wi id cgrp ngpgrp idghm 1re 0le1 nmolb syl311anc mpd ) AGHZ
+      FIZJCKZLZAMLZLZNVIVLLZUAOZPQZFCUDZVJBLNPQZVHVPFCVHVICHZUBZVMVOVTVMVNRVTVK
+      VIVLVTVSVKVIUEVHVSUCCVIUFSUGZVIAVLCEVLUHZUOZUIVTVMVNVOWAVTVNVTVNWCUJUKULU
+      MUNVHVHVHVJAAUPOHZNRHZUQNPQZVQVRURVHUSZWGVHAUTHZWDVHVHWHWGAVASCAEVBSWEVHV
+      CTWFVHVDTFNAAVJVLVLBCDEWBWBVEVFVG $.
+  $}
+
+  ${
+    $d x F $.  $d x L $.  $d x M $.  $d x N $.  $d x S $.  $d x T $.  $d x V $.
+    nmoisle1.n $e |- N = ( S normOp T ) $.
+    nmoisle1.v $e |- V = ( Base ` S ) $.
+    nmoisle1.l $e |- L = ( norm ` S ) $.
+    nmoisle1.m $e |- M = ( norm ` T ) $.
+    $( A group homomorphism between normed groups which preserves the norm
+       has operator norm at most one.  Ported from theorem
+       "LinearIsometry.norm__toContinuousLinearMap__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmoisle1 $p |- ( ( ( S e. NrmGrp /\ T e. NrmGrp /\ F e. ( S GrpHom T )
+        ) /\ A. x e. V ( M ` ( F ` x ) ) = ( L ` x ) ) -> ( N ` F ) <_ 1 ) $=
+      ( cngp wcel co cfv wral c1 cle wbr cghm w3a cv wceq wa wi cr simp1 adantr
+      cmul simpr syl2anc recnd mullidd eqcomd eqled breq1 biimprcd syl ralimdva
+      nmcl cc0 simp2 simp3 1re a1i 0le1 nmolb syl311anc syld imp ) BMNZCMNZDBCU
+      AONZUBZAUCZDPFPZVPEPZUDZAHQZDGPRSTZVOVTVQRVRUJOZSTZAHQZWAVOVSWCAHVOVPHNZU
+      EZVRWBSTZVSWCUFWFVRWBWFVLWEVRUGNVOVLWEVLVMVNUHZUIVOWEUKVPBEHJKVAULZWFWBVR
+      WFVRWFVRWIUMUNUOUPVSWCWGVQVRWBSUQURUSUTVOVLVMVNRUGNZVBRSTZWDWAUFWHVLVMVNV
+      CVLVMVNVDWJVOVEVFWKVOVGVFARBCDEFGHIJKLVHVIVJVK $.
+  $}
+
+  ${
+    $d x A $.  $d x G $.  $d x H $.  $d x N $.
+    nmosubgle1.h $e |- H = ( G |`s A ) $.
+    nmosubgle1.n $e |- N = ( H normOp G ) $.
+    $( The inclusion of a subgroup of a normed group has operator norm at
+       most one.  Compare ~ nmoidle .  Ported from theorem
+       "Submodule.norm__subtypeL__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmosubgle1 $p |- ( ( G e. NrmGrp /\ A e. ( SubGrp ` G ) ) -> ( N ` ( _I
+        |` A ) ) <_ 1 ) $=
+      ( vx cngp wcel cfv wa cid cres cghm co cnm wceq simpr syl eqid csubg wral
+      cv cbs c1 cle wbr subgngp simpl subgbas reseq2d cgrp ngpgrp idghm eqeltrd
+      resghm2 syl2anc adantr eleqtrrd fvresi fveq2d ralrimiva nmoisle1 syl31anc
+      subgnm2 eqtr4d ) BHIZABUAJIZKZCHIZVGLAMZCBNOIZGUCZVKJZBPJZJZVMCPJZJZQZGCU
+      DJZUBVKDJUEUFUGABCEUHZVGVHUIVIVKCCNOZIVHVLVIVKLVTMZWBVIAVTLVIVHAVTQZVGVHR
+      ZABCEUJSZUKVICULIZWCWBIVIVJWGWACUMSVTCVTTZUNSUOWECBCVKAEUPUQVIVSGVTVIVMVT
+      IZKZVPVMVOJZVRWJVNVMVOWJVMAIZVNVMQWJVMVTAVIWIRVIWDWIWFURUSZAVMUTSVAWJVHWL
+      VRWKQVIVHWIWEURWMABCVQVOVMEVOTZVQTZVEUQVFVBGCBVKVQVODVTFWHWOWNVCVD $.
+  $}
+
+  ${
+    $d x F $.  $d x I $.  $d x S $.  $d x T $.
+    nghmneg.i $e |- I = ( invg ` T ) $.
+    $( The negation of a bounded group homomorphism into an abelian normed
+       group is bounded.  Compare ~ nghmplusg and
+       ContinuousLinearMap.opNorm__neg in Lean's Mathlib.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nghmneg $p |- ( ( T e. Abel /\ F e. ( S NGHom T ) ) -> ( I o. F ) e. (
+        S NGHom T ) ) $=
+      ( vx wcel co wa cngp cghm cfv cle wbr simpr syl cbs eqid syl2anc adantr
+      cabl cnghm ccom cnmo nghmrcl1 nghmrcl2 simpl invghm biimpi nghmghm nghmcl
+      cr ghmco cv cnm cmul wral wf wceq ghmf fvco3 fveq2d ffvelcdmd nminv eqtrd
+      nmoi eqbrtrd ralrimiva cc0 wi nmoge0 syl3anc nmolb syl311anc mpd syl32anc
+      bddnghm ) BUAGZCABUBHZGZIZAJGZBJGZDCUCZABKHZGZCABUDHZLZULGZWDWGLWHMNZWDVS
+      GWAVTWBVRVTOZABCUEPZWAVTWCWKABCUFPZWADBBKHGZCWEGZWFWAVRWNVRVTUGVRWNBQLZBD
+      WPRZEUHUIPWAVTWOWKABCUJPZABBDCUMSZWAVTWIWKABCWGWGRZUKPZWAFUNZWDLZBUOLZLZW
+      HXBAUOLZLUPHZMNZFAQLZUQZWJWAXHFXIWAXBXIGZIZXEXBCLZXDLZXGMXLXEXMDLZXDLZXNX
+      LXCXOXDXLXIWPCURZXKXCXOUSWAXQXKWAWOXQWRABCXIWPXIRZWQUTPTZWAXKOZXIWPXBDCVA
+      SVBXLWCXMWPGXPXNUSWAWCXKWMTXLXIWPXBCXSXTVCXMBDXDWPWQXDRZEVDSVEXLVTXKXNXGM
+      NWAVTXKWKTXTABCXFXDWGXIXBWTXRXFRZYAVFSVGVHWAWBWCWFWIVIWHMNZXJWJVJWLWMWSXA
+      WAWBWCWOYCWLWMWRABCWGWTVKVLFWHABWDXFXDWGXIWTXRYBYAVMVNVOWHABWDWGWTVQVP $.
+  $}
+
+  ${
+    $d x F $.  $d x I $.  $d x N $.  $d x S $.  $d x T $.
+    nmoneg.n $e |- N = ( S normOp T ) $.
+    nmoneg.i $e |- I = ( invg ` T ) $.
+    $( The operator norm of the negation of a bounded group homomorphism
+       into an abelian normed group equals the operator norm of the
+       homomorphism.  Ported from theorem "ContinuousLinearMap.opNorm__neg" in
+       Lean's Mathlib (Mathlib.Analysis.Normed.Operator.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmoneg $p |- ( ( T e. Abel /\ F e. ( S NGHom T ) ) -> ( N ` ( I o. F )
+        ) = ( N ` F ) ) $=
+      ( vx wcel co wa cfv wceq cle wbr cnm syl eqid adantr syl2anc cabl ccom cv
+      cnghm cmul cbs wral wf cghm simpr nghmghm ghmf fvco3 fveq2d cngp nghmrcl2
+      ffvelcdmd nminv eqtrd nmoi eqbrtrd ralrimiva cr cc0 nghmrcl1 simpl invghm
+      wi biimpi ghmco nghmcl nmoge0 syl3anc nmolb syl311anc mpd nghmneg letri3d
+      eqbrtrrd mpbir2and ) BUAIZCABUDJZIZKZDCUBZELZCELZMWFWGNOZWGWFNOZWDHUCZWEL
+      ZBPLZLZWGWJAPLZLZUEJZNOZHAUFLZUGZWHWDWQHWRWDWJWRIZKZWMWJCLZWLLZWPNXAWMXBD
+      LZWLLZXCXAWKXDWLXAWRBUFLZCUHZWTWKXDMWDXGWTWDCABUIJZIZXGWDWCXIWAWCUJZABCUK
+      QZABCWRXFWRRZXFRZULQSZWDWTUJZWRXFWJDCUMTUNXABUOIZXBXFIXEXCMWDXPWTWDWCXPXJ
+      ABCUPQZSXAWRXFWJCXNXOUQXBBDWLXFXMWLRZGURTUSZXAWCWTXCWPNOWDWCWTXJSXOABCWNW
+      LEWRWJFXLWNRZXRUTTVAVBWDAUOIZXPWEXHIZWGVCIZVDWGNOZWSWHVHWDWCYAXJABCVEQZXQ
+      WDDBBUIJIZXIYBWDWAYFWAWCVFWAYFXFBDXMGVGVIQXKABBDCVJTZWDWCYCXJABCEFVKQZWDY
+      AXPXIYDYEXQXKABCEFVLVMHWGABWEWNWLEWRFXLXTXRVNVOVPWDXCWFWOUEJZNOZHWRUGZWIW
+      DYJHWRXAWMXCYINXSXAWEWBIZWTWMYINOWDYLWTABCDGVQZSXOABWEWNWLEWRWJFXLXTXRUTT
+      VSVBWDYAXPXIWFVCIZVDWFNOZYKWIVHYEXQXKWDYLYNYMABWEEFVKQZWDYAXPYBYOYEXQYGAB
+      WEEFVLVMHWFABCWNWLEWRFXLXTXRVNVOVPWDWFWGYPYHVRVT $.
+  $}
+
+  ${
+    $d x A $.  $d x E $.  $d x F $.  $d x J $.  $d x K $.  $d x N $.  $d x S $.
+    $d x T $.  $d x V $.  $d x .x. $.
+    nmovsle.n $e |- N = ( S normOp T ) $.
+    nmovsle.v $e |- V = ( Base ` S ) $.
+    nmovsle.s $e |- .x. = ( .s ` T ) $.
+    nmovsle.j $e |- J = ( Scalar ` T ) $.
+    nmovsle.k $e |- K = ( Base ` J ) $.
+    nmovsle.e $e |- E = ( norm ` J ) $.
+    $( The operator norm of a scalar multiple of a bounded linear map into a
+       normed module over a commutative ring is at most the norm of the scalar
+       times the operator norm.  Compare ~ nmvs and ~ lmhmvsca .  Ported from
+       theorem "ContinuousLinearMap.opNorm__smul__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmovsle $p |- ( ( J e. CRing /\ A e. K /\ F e. ( S NMHom T ) ) -> ( N `
+        ( ( V X. { A } ) oF .x. F ) ) <_ ( ( E ` A ) x. ( N ` F ) ) ) $=
+      ( wcel co cfv syl vx ccrg cnmhm w3a csn cxp cof cnm cmul cle wbr wral cvv
+      cv wa cbs fvexi a1i simp2 wfn cghm simp3 nmhmghm eqid ghmf ffn eqidd ofc1
+      wf fveq2d cnlm wceq nmhmrcl2 adantr simpr ffvelcdmd nmvs syl3anc eqtrd cr
+      cngp nlmngp syl2anc cnghm nmhmnghm nghmcl nmhmrcl1 remulcld nlmnrg nrgngp
+      nmcl cnrg nmge0 nmoi lemul2ad eqbrtrd recnd mulassd breqtrrd ralrimiva wi
+      cc0 clmhm simp1 nmhmlmhm lmhmvsca lmghm nmoge0 mulge0d nmolb syl311anc
+      mpd ) GUBQZAHQZFBCUCRQZUDZUAUNZJAUEUFFDUGRZSZCUHSZSZAESZFISZUIRZXQBUHSZSZ
+      UIRZUJUKZUAJULZXRISYDUJUKZXPYHUAJXPXQJQZUOZYAYBYCYFUIRZUIRZYGUJYLYAYBXQFS
+      ZXTSZUIRZYNUJYLYAAYODRZXTSZYQYLXSYRXTXPJAYODFUMHXQJUMQXPJBUPLUQURXMXNXOUS
+      ZXPJCUPSZFVIZFJUTXPFBCVARZQZUUBXPXOUUDXMXNXOVBZBCFVCTZBCFJUUALUUAVDZVETZJ
+      UUAFVFTYLYOVGVHVJYLCVKQZXNYOUUAQZYSYQVLXPUUIYKXPXOUUIUUEBCFVMTZVNXPXNYKYT
+      VNYLJUUAXQFXPUUBYKUUHVNXPYKVOZVPZEDGHXTUUACAYOUUGXTVDZMNOPVQVRVSYLYPYMYBY
+      LCWAQZUUJYPVTQXPUUOYKXPUUIUUOUUKCWBTZVNUUMYOCXTUUAUUGUUNWKWCYLYCYFXPYCVTQ
+      ZYKXPFBCWDRQZUUQXPXOUURUUEBCFWETZBCFIKWFTZVNZYLBWAQZYKYFVTQXPUVBYKXPBVKQZ
+      UVBXPXOUVCUUEBCFWGTBWBTZVNUULXQBYEJLYEVDZWKWCZWHXPYBVTQZYKXPGWAQZXNUVGXPG
+      WLQZUVHXPUUIUVIUUKGCNWITGWJTZYTAGEHOPWKWCZVNZXPXBYBUJUKZYKXPUVHXNUVMUVJYT
+      AGEHOPWMWCZVNYLUURYKYPYMUJUKXPUURYKUUSVNUULBCFYEXTIJXQKLUVEUUNWNWCWOWPYLY
+      BYCYFYLYBUVLWQYLYCUVAWQYLYFUVFWQWRWSWTXPUVBUUOXRUUCQZYDVTQXBYDUJUKYIYJXAU
+      VDUUPXPXRBCXCRZQZUVOXPXMXNFUVPQZUVQXMXNXOXDYTXPXOUVRUUEBCFXETADFGHBCJLMNO
+      XFVRBCXRXGTXPYBYCUVKUUTWHXPYBYCUVKUUTUVNXPUVBUUOUUDXBYCUJUKUVDUUPUUFBCFIK
+      XHVRXIUAYDBCXRYEXTIJKLUVEUUNXJXKXL $.
+  $}
+
+  ${
+    $d x A $.  $d x F $.  $d x J $.  $d x K $.  $d x S $.  $d x T $.  $d x V $.
+    $d x .x. $.
+    nmhmvsca.v $e |- V = ( Base ` S ) $.
+    nmhmvsca.s $e |- .x. = ( .s ` T ) $.
+    nmhmvsca.j $e |- J = ( Scalar ` T ) $.
+    nmhmvsca.k $e |- K = ( Base ` J ) $.
+    $( A scalar multiple of a bounded linear map into a normed module over a
+       commutative ring is a bounded linear map.  Compare ~ lmhmvsca , ~
+       nmhmplusg and ContinuousLinearMap.opNorm__smul__le in Lean's Mathlib.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    nmhmvsca $p |- ( ( J e. CRing /\ A e. K /\ F e. ( S NMHom T ) ) -> ( (
+        V X. { A } ) oF .x. F ) e. ( S NMHom T ) ) $=
+      ( wcel co cfv cr cle wbr syl adantr ccrg cnmhm w3a csn cxp cof cnmo cnghm
+      vx cngp cghm cnm cmul simp3 nmhmrcl1 nlmngp nmhmrcl2 clmhm simp1 nmhmlmhm
+      cnlm simp2 lmhmvsca syl3anc cnrg nlmnrg nrgngp eqid nmcl syl2anc nmhmnghm
+      lmghm nghmcl remulcld cv wral wa cvv cbs fvexi a1i wfn nmhmghm ghmf eqidd
+      wf ffn ofc1 fveq2d wceq simpr ffvelcdmd nmvs eqtrd cc0 nmge0 nmoi eqbrtrd
+      lemul2ad recnd mulassd breqtrrd ralrimiva wi nmoge0 mulge0d syl311anc mpd
+      nmolb bddnghm syl32anc wb isnmhm2 mpbird ) FUAMZAGMZEBCUBNZMZUCZHAUDUEEDU
+      FNZXQMZXTBCUGNZOZPMZXSXTBCUHNZMZYDXSBUJMZCUJMZXTBCUKNZMZAFULOZOZEYBOZUMNZ
+      PMZYCYNQRZYFXSBVAMZYGXSXRYQXOXPXRUNZBCEUOSZBUPSZXSCVAMZYHXSXRUUAYRBCEUQSZ
+      CUPSZXSXTBCURNZMZYJXSXOXPEUUDMZUUEXOXPXRUSXOXPXRVBZXSXRUUFYRBCEUTSADEFGBC
+      HIJKLVCVDZBCXTVLSZXSYLYMXSFUJMZXPYLPMZXSFVEMZUUJXSUUAUULUUBFCKVFSFVGSZUUG
+      AFYKGLYKVHZVIVJZXSEYEMZYMPMZXSXRUUPYRBCEVKSZBCEYBYBVHZVMSZVNZXSUIVOZXTOZC
+      ULOZOZYNUVBBULOZOZUMNZQRZUIHVPZYPXSUVIUIHXSUVBHMZVQZUVEYLYMUVGUMNZUMNZUVH
+      QUVLUVEYLUVBEOZUVDOZUMNZUVNQUVLUVEAUVODNZUVDOZUVQUVLUVCUVRUVDXSHAUVODEVRG
+      UVBHVRMXSHBVSIVTWAUUGXSHCVSOZEWFZEHWBXSEYIMZUWAXSXRUWBYRBCEWCSZBCEHUVTIUV
+      TVHZWDSZHUVTEWGSUVLUVOWEWHWIUVLUUAXPUVOUVTMZUVSUVQWJXSUUAUVKUUBTXSXPUVKUU
+      GTUVLHUVTUVBEXSUWAUVKUWETXSUVKWKZWLZYKDFGUVDUVTCAUVOUWDUVDVHZJKLUUNWMVDWN
+      UVLUVPUVMYLUVLYHUWFUVPPMXSYHUVKUUCTUWHUVOCUVDUVTUWDUWIVIVJUVLYMUVGXSUUQUV
+      KUUTTZUVLYGUVKUVGPMXSYGUVKYTTUWGUVBBUVFHIUVFVHZVIVJZVNXSUUKUVKUUOTZXSWOYL
+      QRZUVKXSUUJXPUWNUUMUUGAFYKGLUUNWPVJZTUVLUUPUVKUVPUVMQRXSUUPUVKUURTUWGBCEU
+      VFUVDYBHUVBUUSIUWKUWIWQVJWSWRUVLYLYMUVGUVLYLUWMWTUVLYMUWJWTUVLUVGUWLWTXAX
+      BXCXSYGYHYJYOWOYNQRUVJYPXDYTUUCUUIUVAXSYLYMUUOUUTUWOXSYGYHUWBWOYMQRYTUUCU
+      WCBCEYBUUSXEVDXFUIYNBCXTUVFUVDYBHUUSIUWKUWIXIXGXHYNBCXTYBUUSXJXKBCXTYBUUS
+      VMSXSYQUUAUUEYAYDXLYSUUBUUHBCXTYBUUSXMVDXN $.
+  $}
+
+  ${
+    $d x y A $.  $d x y C $.  $d x y D $.  $d x y F $.  $d x y N $.
+    $d x y S $.  $d x y T $.  $d x y V $.  $d x y $.
+    nmolip.n $e |- N = ( S normOp T ) $.
+    nmolip.v $e |- V = ( Base ` S ) $.
+    nmolip.c $e |- C = ( dist ` S ) $.
+    nmolip.d $e |- D = ( dist ` T ) $.
+    $( A group homomorphism between normed groups which is Lipschitz with a
+       nonnegative constant has operator norm at most that constant.  Compare ~
+       nmods .  Ported from theorem
+       "ContinuousLinearMap.opNorm__le__of__lipschitzWith" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmolip $p |- ( ( ( S e. NrmGrp /\ T e. NrmGrp /\ F e. ( S GrpHom T ) )
+        /\ ( A e. RR /\ 0 <_ A ) /\ A. x e. V A. y e. V ( ( F ` x ) D ( F ` y )
+        ) <_ ( A x. ( x C y ) ) ) -> ( N ` F ) <_ A ) $=
+      ( wcel co cle wbr cfv syl cngp cghm w3a cr cc0 wa cv cmul wral cnm c0g wi
+      cgrp simpl simp1d ngpgrp eqid grpidcl adantr wceq id fveq2d breq12d rspcv
+      oveq2d wf simp3d ghmf simpr ffvelcdmd nmval ghmid eqtr4d sylibrd ralimdva
+      cbs simp2d simpld simprd nmolb syl311anc syld 3impia ) FUAOZGUAOZHFGUBPOZ
+      UCZCUDOZUECQRZUFZAUGZHSZBUGZHSZEPZCWKWMDPZUHPZQRZBJUIZAJUIZHISCQRZWGWJUFZ
+      WTWLGUJSZSZCWKFUJSZSZUHPZQRZAJUIZXAXBWSXHAJXBWKJOZUFZWSWLFUKSZHSZEPZCWKXL
+      DPZUHPZQRZXHXKXLJOZWSXQULXBXRXJXBFUMOZXRXBWDXSXBWDWEWFWGWJUNZUOZFUPTJFXLL
+      XLUQZURTUSWRXQBXLJWMXLUTZWOXNWQXPQYCWNXMWLEYCWMXLHYCVAZVBVEYCWPXOCUHYCWMX
+      LWKDYDVEVEVCVDTXKXDXNXGXPQXKXDWLGUKSZEPZXNXKWLGVPSZOXDYFUTXKJYGWKHXBJYGHV
+      FZXJXBWFYHXBWDWEWFXTVGZFGHJYGLYGUQZVHTUSXBXJVIZVJWLEXCGYGYEXCUQZYJYEUQZNV
+      KTXKXMYEWLEXBXMYEUTZXJXBWFYNYIFGHXLYEYBYMVLTUSVEVMXKXFXOCUHXKXJXFXOUTYKWK
+      DXEFJXLXEUQZLYBMVKTVEVCVNVOXBWDWEWFWHWIXIXAULYAXBWDWEWFXTVQYIXBWHWIWGWJVI
+      ZVRXBWHWIYPVSACFGHXEXCIJKLYOYLVTWAWBWC $.
+  $}
+
+  ${
+    nmodsle.n $e |- N = ( S normOp T ) $.
+    nmodsle.v $e |- V = ( Base ` S ) $.
+    nmodsle.c $e |- C = ( dist ` S ) $.
+    nmodsle.d $e |- D = ( dist ` T ) $.
+    $( A bounded group homomorphism is Lipschitz with any bound on its
+       operator norm as constant.  Compare ~ nmods .  Ported from theorem
+       "ContinuousLinearMap.lipschitzWith__of__opNorm__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Operator.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmodsle $p |- ( ( F e. ( S NGHom T ) /\ ( A e. V /\ B e. V ) /\ ( R e.
+        RR /\ ( N ` F ) <_ R ) ) -> ( ( F ` A ) D ( F ` B ) ) <_ ( R x. ( A C B
+        ) ) ) $=
+      ( co wcel cr cfv syl syl3anc cnghm wa cle wbr w3a cmul cms cbs cngp simp1
+      nghmrcl2 ngpms cghm nghmghm eqid ghmf simpld ffvelcdmd simprd mscl nghmcl
+      simp2 nghmrcl1 remulcld simp3 nmods cxms cc0 ngpxms xmsge0 lemul1ad letrd
+      wf ) HFGUAOPZAJPZBJPZUBZEQPZHIRZEUCUDZUBZUEZAHRZBHRZDOZVSABCOZUFOZEWFUFOW
+      BGUGPZWCGUHRZPWDWIPWEQPWBGUIPZWHWBVNWJVNVQWAUJZFGHUKSGULSWBJWIAHWBHFGUMOP
+      ZJWIHVMWBVNWLWKFGHUNSFGHJWILWIUOZUPSZWBVOVPVNVQWAVBZUQZURWBJWIBHWNWBVOVPW
+      OUSZURWCWDDGWIWMNUTTWBVSWFWBVNVSQPWKFGHIKVASZWBFUGPZVOVPWFQPWBFUIPZWSWBVN
+      WTWKFGHVCSZFULSWPWQABCFJLMUTTZVDWBEWFWBVRVTVNVQWAVEZUQZXBVDWBVNVOVPWEWGUC
+      UDWKWPWQABCDFGHIJKLMNVFTWBVSEWFWRXDXBWBFVGPZVOVPVHWFUCUDWBWTXEXAFVISWPWQA
+      BCFJLMVJTWBVRVTXCUSVKVL $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

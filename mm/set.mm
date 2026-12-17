@@ -269595,6 +269595,43 @@ $)
       CLSUDZQCFTZCETZUIQUEZUJSULUKSABCULDEFGHIJKLMNOPUFUGUH $.
   $}
 
+  ${
+    $d g x y z w A $.
+    $d g x y z w B $.
+    $d g x y z w G $.
+    $d g x y z w X $.
+    $d g x y z w Y $.
+    $d g x y z w .(+) $.
+    $d g x y z w .~ $.
+    $d g x y z w $.
+    gaorbima.o $e |- .~ = { <. x , y >. |
+      ( { x , y } C_ Y /\ E. g e. X ( g .(+) x ) = y ) } $.
+    gaorbima.b $e |- X = ( Base ` G ) $.
+    $( Acting by a fixed group element maps an orbit onto itself.  Image
+       form of ~ gaorbcl .  Ported from theorem "MulAction.smul__orbit" in
+       Lean's Mathlib (Mathlib.GroupTheory.GroupAction.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gaorbima $p |- ( ( .(+) e. ( G GrpAct Y ) /\ B e. X ) -> ( ( z e. Y |->
+        ( B .(+) z ) ) " [ A ] .~ ) = [ A ] .~ ) $=
+      ( vw co wcel wa cmpt wceq syl cga cv cec cima wrex cab crn cin mptima wss
+      simpl gaorber ecss sseqin2 sylib mpteq1d rneqd eqtrid eqid eqtrdi cminusg
+      wer rnmpt cfv simpll simpr gagrp simplr grpinvcl syl2anc gaorbcl syl21anc
+      cgrp eqidd wb sselda adantr sseldd gainveq syl13anc mpbid oveq2 eqeq2d ex
+      rspcev wi eleq1a rexlimdva impbid eqabdv eqtr4d ) FIKUAOPZEJPZQZCKECUBZFO
+      ZRDGUCZUDZNUBZWPSZCWQUEZNUFZWQWNWRCWQWPRZUGZXBWNWRCKWQUHZWPRZUGXDCKWPWQUI
+      WNXFXCWNCXEWQWPWNWQKUJZXEWQSWNDGKWNWLKGVBWLWMUKABFGHIJKLMULTUMZWQKUNUOUPU
+      QURCNWQWPXCXCUSVCUTWNXANWQWNWSWQPZXAWNXIXAWNXIQZEIVAVDZVDZWSFOZWQPZWSEXMF
+      OZSZXAXJWLXIXLJPZXNWLWMXIVEZWNXIVFXJIVMPZWMXQXJWLXSXRFIKVGTWLWMXIVHZJIXKE
+      MXKUSZVIVJABDWSXLFGHIJKLMVKVLZXJXMXMSZXPXJXMVNXJWLWMWSKPXMKPYCXPVOXRXTWNW
+      QKWSXHVPXJWQKXMWNXGXIXHVQYBVREWSXMFIXKJKMYAVSVTWAWTXPCXMWQWOXMSWPXOWSWOXM
+      EFWBWCWEVJWDWNWTXICWQWNWOWQPZQZWPWQPZWTXIWFYEWLYDWMYFWLWMYDVEWNYDVFWLWMYD
+      VHABDWOEFGHIJKLMVKVLWPWQWSWGTWHWIWJWK $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

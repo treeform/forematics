@@ -627394,6 +627394,2915 @@ $)
       $.
   $}
 
+  ${
+    $d k L $.
+    $d k R $.
+    $( A renaming ` R ` of indices below ` L ` gives a substitution ` ( BVar
+       o. R ) ` of semiterms of level ` L ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setbvf $p |- ( R : NN0 --> ( 0 ..^ L ) -> ( BVar o. R ) : NN0 -->
+        ( STerm ` L ) ) $=
+      ( cn0 cc0 cfzo co wf cbvar ccom wfn vk cv cfv csterm wcel wral tcbvarf
+      a1i wss id 0nn0 fzossnn0 syl fss syl2anc fco ffn wa wceq adantr simpr
+      fvco3 clt wbr cn w3a ffvelcdmd elfzo0 sylib simp3d wb simp2d nnnn0 simp1d
+      jca stermbvar mpbird eqeltrd ralrimiva ffnfv sylanbrc ) CDBEFZAGZHAIZCJZK
+      LZVNMZBNMZOZKCPCVRVNGVMCCVNGZVOVMCCHGZCCAGZVTWAVMQRVMVMVLCSZWBVMTZVMDCOZW
+      CWEVMUARDBUBUCCVLCAUDUECCCHAUFUECCVNUGUCVMVSKCVMVPCOZUHZVQVPAMZHMZVRWGVMW
+      FVQWIUIVMVMWFWDUJZVMWFUKZCVLVPHAULUEWGWIVROZWHBUMUNZWGWHCOZBUOOZWMWGWHVLO
+      WNWOWMUPWGCVLVPAWJWKUQWHBURUSZUTWGBCOZWNUHWLWMVAWGWQWNWGWOWQWGWNWOWMWPVBB
+      VCUCWGWNWOWMWPVDVEWHBVFUCVGVHVIKCVRVNVJVK $.
+  $}
+
+  ${
+    $( A simultaneous substitution ` S ` of semiterms of any level ` M ` in
+       a bounded universal quantifier is again a bounded universal quantifier:
+       the bound is substituted with ` S ` and the body with the lifted
+       substitution.  This generalizes ~ rznsalsh from closed terms to any
+       level.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1setalsh $p |- ( ( A e. ( STerm ` N ) /\ P e. ( SForm ` ( N + 1 )
+        ) /\ S : NN0 --> ( STerm ` M ) ) -> ( ( FRewn ` ( A.n ` ( ( ( BVar ` 0
+        ) -.<n ( TBSh ` A ) ) \/n P ) ) ) ` S ) = ( A.n ` ( ( ( BVar ` 0 ) -.<n
+        ( TBSh ` ( ( TRewn ` S ) ` A ) ) ) \/n ( ( FRewn ` P ) ` ( ( BVar ` 0 )
+        Consn ( TBSh o. S ) ) ) ) ) ) $=
+      ( csterm cfv wcel c1 caddc co csform cn0 wf w3a cc0 cbvar ctbsh cnltn
+      corn caln cfrewn ccom cconsn ctrewn cmap wceq simp3 rznsmap syl wss
+      sformss a1i wa clt wbr simp1 stermdm nn0p1gt0 wb peano2nn0 0nn0 jca
+      stermbvar mpbird stermoptbshcl stermelnn0 3jca sformnlt simp2 sseldd
+      sformor frewnliftf frewncl frewnal frewnliftcl frewnor trewncl frewnnlt
+      trewnbvar frewnlift0 eqtrd trewnxlift oveq12d oveq1d fveq2d ) AEFGHZBEIJK
+      ZLGZHZMDFGCNZOZCPQGZARGZSKZBTKZUAGUBGGZWMRCUCUDKZWPUBGGZUAGZWMACUEGGRGZSK
+      ZWRBUBGGZTKZUAGWLCMMUFKZHZWPMHZWSMHZOWQWTUGWLXFXGXHWLWKXFWGWJWKUHZCDUIUJZ
+      WLWIMWPWIMUKWLWHULUMZWLWPWIHZWOWIHZWJUNZWLXMWJWLXMWMWHFGZHZWNXOHZUNZWLXPX
+      QWLXPPWHUOUPZWLEMHZXSWLWGXTWGWJWKUQZAEURUJZEUSUJWLWHMHZPMHZUNXPXSUTWLYCYD
+      WLXTYCYBEVAUJZYDWLVBUMZVCPWHVDUJVEZWLWGXQYAAEVFUJZVCWLYCWMMHZWNMHZOXMXRUT
+      WLYCYIYJYEWLXPYIYGWMWHVGUJZWLXQYJYHWNWHVGUJZVHWMWNWHVIUJVEZWGWJWKVJZVCWLY
+      CWOMHZBMHZOXLXNUTWLYCYOYPYEWLWIMWOXKYMVKZWLWIMBXKYNVKZVHWOBWHVLUJVEZVKWLD
+      IJKZLGZMWSUUAMUKWLYTULUMZWLXLMYTFGZWRNZUNWSUUAHWLXLUUDYSWLWKUUDXICDVMUJZV
+      CWPWRYTWHVNUJVKVHWPCVOUJWLWSXDUAWLWSWRWOUBGGZXCTKZXDWLWRXEHZYOYPUNZUUFMHZ
+      XCMHZUNZOWSUUGUGWLUUHUUIUULWLWKUUHXICDVPUJZWLYOYPYQYRVCWLUUJUUKWLUUAMUUFU
+      UBWLXMUUDUNUUFUUAHWLXMUUDYMUUEVCWOWRYTWHVNUJVKWLUUAMXCUUBWLWJUUDUNXCUUAHW
+      LWJUUDYNUUEVCBWRYTWHVNUJVKVCVHWOBWRVQUJWLUUFXBXCTWLUUFWMWRUEGZGZWNUUNGZSK
+      ZXBWLUUHYIYJUNZUUOMHZUUPMHZUNZOUUFUUQUGWLUUHUURUVAUUMWLYIYJYKYLVCWLUUSUUT
+      WLUUOUUCHZUUSWLXPUUDUNUVBWLXPUUDYGUUEVCWMWRYTWHVRUJUUOYTVGUJWLUUPUUCHZUUT
+      WLXQUUDUNUVCWLXQUUDYHUUEVCWNWRYTWHVRUJUUPYTVGUJVCVHWMWNWRVSUJWLUUOWMUUPXA
+      SWLUUOPWRGZWMWLUUHYDUNUUOUVDUGWLUUHYDUUMYFVCPWRXEVTUJWLXFUVDWMUGXJCXEWAUJ
+      WBWLWGWKUNUUPXAUGWLWGWKYAXIVCACDEWCUJWDWBWEWBWFWB $.
+  $}
+
+  ${
+    $( A simultaneous substitution ` S ` of semiterms of any level ` M ` in
+       a bounded existential quantifier is again a bounded existential
+       quantifier:  the bound is substituted with ` S ` and the body with the
+       lifted substitution.  This generalizes ~ rznsexsh from closed terms to
+       any level.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1setexsh $p |- ( ( A e. ( STerm ` N ) /\ P e. ( SForm ` ( N + 1 )
+        ) /\ S : NN0 --> ( STerm ` M ) ) -> ( ( FRewn ` ( E.n ` ( ( ( BVar ` 0
+        ) <n ( TBSh ` A ) ) /\n P ) ) ) ` S ) = ( E.n ` ( ( ( BVar ` 0 ) <n (
+        TBSh ` ( ( TRewn ` S ) ` A ) ) ) /\n ( ( FRewn ` P ) ` ( ( BVar ` 0 )
+        Consn ( TBSh o. S ) ) ) ) ) ) $=
+      ( csterm cfv wcel c1 caddc co csform cn0 wf w3a cc0 cbvar ctbsh cltn cann
+      cexn cfrewn ccom cconsn ctrewn cmap wceq simp3 rznsmap syl wss sformss
+      a1i wa clt wbr simp1 stermdm nn0p1gt0 wb peano2nn0 0nn0 jca stermbvar
+      mpbird stermoptbshcl stermelnn0 3jca sformlt simp2 sseldd sforman
+      frewnliftf frewncl frewnex frewnliftcl frewnan trewncl frewnlt trewnbvar
+      frewnlift0 eqtrd trewnxlift oveq12d oveq1d fveq2d ) AEFGHZBEIJKZLGZHZMDFG
+      CNZOZCPQGZARGZSKZBTKZUAGUBGGZWMRCUCUDKZWPUBGGZUAGZWMACUEGGRGZSKZWRBUBGGZT
+      KZUAGWLCMMUFKZHZWPMHZWSMHZOWQWTUGWLXFXGXHWLWKXFWGWJWKUHZCDUIUJZWLWIMWPWIM
+      UKWLWHULUMZWLWPWIHZWOWIHZWJUNZWLXMWJWLXMWMWHFGZHZWNXOHZUNZWLXPXQWLXPPWHUO
+      UPZWLEMHZXSWLWGXTWGWJWKUQZAEURUJZEUSUJWLWHMHZPMHZUNXPXSUTWLYCYDWLXTYCYBEV
+      AUJZYDWLVBUMZVCPWHVDUJVEZWLWGXQYAAEVFUJZVCWLYCWMMHZWNMHZOXMXRUTWLYCYIYJYE
+      WLXPYIYGWMWHVGUJZWLXQYJYHWNWHVGUJZVHWMWNWHVIUJVEZWGWJWKVJZVCWLYCWOMHZBMHZ
+      OXLXNUTWLYCYOYPYEWLWIMWOXKYMVKZWLWIMBXKYNVKZVHWOBWHVLUJVEZVKWLDIJKZLGZMWS
+      UUAMUKWLYTULUMZWLXLMYTFGZWRNZUNWSUUAHWLXLUUDYSWLWKUUDXICDVMUJZVCWPWRYTWHV
+      NUJVKVHWPCVOUJWLWSXDUAWLWSWRWOUBGGZXCTKZXDWLWRXEHZYOYPUNZUUFMHZXCMHZUNZOW
+      SUUGUGWLUUHUUIUULWLWKUUHXICDVPUJZWLYOYPYQYRVCWLUUJUUKWLUUAMUUFUUBWLXMUUDU
+      NUUFUUAHWLXMUUDYMUUEVCWOWRYTWHVNUJVKWLUUAMXCUUBWLWJUUDUNXCUUAHWLWJUUDYNUU
+      EVCBWRYTWHVNUJVKVCVHWOBWRVQUJWLUUFXBXCTWLUUFWMWRUEGZGZWNUUNGZSKZXBWLUUHYI
+      YJUNZUUOMHZUUPMHZUNZOUUFUUQUGWLUUHUURUVAUUMWLYIYJYKYLVCWLUUSUUTWLUUOUUCHZ
+      UUSWLXPUUDUNUVBWLXPUUDYGUUEVCWMWRYTWHVRUJUUOYTVGUJWLUUPUUCHZUUTWLXQUUDUNU
+      VCWLXQUUDYHUUEVCWNWRYTWHVRUJUUPYTVGUJVCVHWMWNWRVSUJWLUUOWMUUPXASWLUUOPWRG
+      ZWMWLUUHYDUNUUOUVDUGWLUUHYDUUMYFVCPWRXEVTUJWLXFUVDWMUGXJCXEWAUJWBWLWGWKUN
+      UUPXAUGWLWGWKYAXIVCACDEWCUJWDWBWEWBWFWB $.
+  $}
+
+  ${
+    $d f i m s $.
+    $d f A $.
+    $d f N $.
+    $d i A $.
+    $d i N $.
+    $d m A $.
+    $d m N $.
+    $d s A $.
+    $d s N $.
+    $( Lemma for ~ delta0setsb :  membership in the class of bounded
+       formulas all of whose substitution instances are bounded formulas of the
+       target level.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    delta0setsbel $p |- ( <. N , A >. e. ( { <. i , f >. | A. m e. NN0 A. s
+        e. ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i
+        Delta0n ) <-> ( N Delta0n A /\ A. m e. NN0 A. s e. ( ( STerm ` m ) ^m
+        NN0 ) m Delta0n ( ( FRewn ` A ) ` s ) ) ) $=
+      ( cop cv cfrewn cfv cdelta0n wbr csterm cn0 cmap co wral copab cin wcel
+      wa elin df-br bicomi anbi2i ancom 3bitri cvv wb delta0nrel brrelex12i
+      wceq biidd eqidd id fveq2d fveq12d breq12d ralbidv opelopabg syl pm5.32i
+      bitri ) EAGZDHZFHZBHZIJZJZKLZFVEMJNOPZQZDNQZCBRZKSTZEAKLZVDVNTZUAZVPVEVFA
+      IJZJZKLZFVKQZDNQZUAVOVQVDKTZUAVQVPUAVRVDVNKUBWDVPVQVPWDEAKUCUDUEVQVPUFUGV
+      PVQWCVPEUHTAUHTUAVQWCUIEAKUJUKVMVMWCCBEAUHUHCHEULVMUMVGAULZVLWBDNWEVJWAFV
+      KWEVEVEVIVTKWEVEUNWEVFVFVHVSWEVGAIWEUOUPWEVFUNUQURUSUSUTVAVBVC $.
+  $}
+
+  ${
+    $d f g i j m n p q s t x y $.
+    $( Lemma for ~ delta0setsb :  the bounded formulas all of whose
+       substitution instances are bounded formulas satisfy the closure
+       condition of ~ df-delta0n .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    delta0setsbcl $p |- A. n e. NN0 ( ( A. x e. ( STerm ` n ) A. y e. (
+        STerm ` n ) ( ( <. n , ( x =n y ) >. e. ( { <. i , f >. | A. m e. NN0
+        A. s e. ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i
+        Delta0n ) /\ <. n , ( x =/=n y ) >. e. ( { <. i , f >. | A. m e. NN0 A.
+        s e. ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i
+        Delta0n ) ) /\ ( <. n , ( x <n y ) >. e. ( { <. i , f >. | A. m e. NN0
+        A. s e. ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i
+        Delta0n ) /\ <. n , ( x -.<n y ) >. e. ( { <. i , f >. | A. m e. NN0 A.
+        s e. ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i
+        Delta0n ) ) ) /\ ( <. n , T.n >. e. ( { <. i , f >. | A. m e. NN0 A. s
+        e. ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i
+        Delta0n ) /\ <. n , F.n >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( (
+        STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i Delta0n ) )
+        ) /\ A. p A. q ( ( <. n , p >. e. ( { <. i , f >. | A. m e. NN0 A. s e.
+        ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i Delta0n
+        ) /\ <. n , q >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m
+        ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i Delta0n ) ) -> ( <. n
+        , ( p /\n q ) >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m
+        ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i Delta0n ) /\ <. n , (
+        p \/n q ) >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m )
+        ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i Delta0n ) ) ) /\ A. t e.
+        ( STerm ` n ) A. p ( <. ( n + 1 ) , p >. e. ( { <. i , f >. | A. m e.
+        NN0 A. s e. ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) }
+        i^i Delta0n ) -> ( <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) )
+        \/n p ) ) >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m )
+        ^m NN0 ) m Delta0n ( ( FRewn ` f ) ` s ) } i^i Delta0n ) /\ <. n , (
+        E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. ( { <. i , f
+        >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0 ) m Delta0n ( ( FRewn `
+        f ) ` s ) } i^i Delta0n ) ) ) ) $=
+      ( cv ceqn co cop cfrewn cfv cdelta0n wbr csterm cn0 cmap wral copab cin
+      wcel cnen wa cltn cnltn ctopn0 cbotn0 cann corn wi wal c1 caddc cc0 cbvar
+      ctbsh caln cexn w3a simpr adantr jca delta0neq syl ctrewn wf elmapi
+      trewncl wceq rznsmap stermelnn0 3jca frewneq breqtrrd ralrimiva wb
+      delta0setsbel a1i mpbird delta0nne frewnne delta0nlt frewnlt delta0nnlt
+      frewnnlt id delta0ntop frewntop delta0nbot frewnbot simpld mpbid simprd
+      delta0nan vj vg csform wss sformss delta0nsf sseldd eqidd fveq2d breq12d
+      cbvralvw ralbii oveq12d raleqbidv bitri sylib rspcv sylc simpl frewnan
+      delta0nor frewnor ex alrimivv delta0nbal ccom cconsn simp1 frewnliftel
+      peano2nn0 simp3 simp2 sigma1setalsh delta0nbex sigma1setexsh alrimiv rgen
+      ) GKZAKZBKZLMZNFKZHKZDKOPPQRHYTSPZTUAMZUBFTUBEDUCQUDZUEZYPYQYRUFMZNUUDUEZ
+      UGZYPYQYRUHMZNUUDUEZYPYQYRUIMZNUUDUEZUGZUGZBYPSPZUBZAUUOUBZYPUJNUUDUEZYPU
+      KNUUDUEZUGZUGZYPJKZNUUDUEZYPIKZNUUDUEZUGZYPUVBUVDULMZNUUDUEZYPUVBUVDUMMZN
+      UUDUEZUGZUNZIUOJUOZYPUPUQMZUVBNUUDUEZYPURUSPZCKZUTPZUIMUVBUMMVAPZNUUDUEZY
+      PUVPUVRUHMUVBULMVBPZNUUDUEZUGZUNZJUOZCUUOUBZVCGTYPTUEZUVAUVMUWFUWGUUQUUTU
+      WGUUPAUUOUWGYQUUOUEZUGZUUNBUUOUWIYRUUOUEZUGZUUHUUMUWKUUEUUGUWKUUEYPYSQRZY
+      TUUAYSOPPZQRZHUUCUBZFTUBZUGZUWKUWLUWPUWKUWHUWJUGZUWLUWKUWHUWJUWIUWHUWJUWG
+      UWHVDVEZUWIUWJVDZVFZYQYRYPVGVHUWKUWOFTUWKYTTUEZUGZUWNHUUCUXCUUAUUCUEZUGZY
+      TYQUUAVIPZPZYRUXFPZLMZUWMQUXEUXGUUBUEZUXHUUBUEZUGZYTUXIQRUXEUXJUXKUXEUWHT
+      UUBUUAVJZUGUXJUXEUWHUXMUXCUWHUXDUWKUWHUXBUWSVEVEZUXEUXDUXMUXCUXDVDUUAUUBT
+      VKZVHZVFYQUUAYTYPVLVHZUXEUWJUXMUGUXKUXEUWJUXMUXCUWJUXDUWKUWJUXBUWTVEVEZUX
+      PVFYRUUAYTYPVLVHZVFZUXGUXHYTVGVHUXEUUATTUAMUEZYQTUEZYRTUEZUGZUXGTUEZUXHTU
+      EZUGZVCZUWMUXIVMUXEUYAUYDUYGUXEUXMUYAUXPUUAYTVNZVHUXEUYBUYCUXEUWHUYBUXNYQ
+      YPVOVHUXEUWJUYCUXRYRYPVOVHVFUXEUYEUYFUXEUXJUYEUXQUXGYTVOVHUXEUXKUYFUXSUXH
+      YTVOVHVFVPZYQYRUUAVQVHVRVSVSVFUUEUWQVTUWKYSDEFYPHWAWBWCUWKUUGYPUUFQRZYTUU
+      AUUFOPPZQRZHUUCUBZFTUBZUGZUWKUYKUYOUWKUWRUYKUXAYQYRYPWDVHUWKUYNFTUXCUYMHU
+      UCUXEYTUXGUXHUFMZUYLQUXEUXLYTUYQQRUXTUXGUXHYTWDVHUXEUYHUYLUYQVMUYJYQYRUUA
+      WEVHVRVSVSVFUUGUYPVTUWKUUFDEFYPHWAWBWCVFUWKUUJUULUWKUUJYPUUIQRZYTUUAUUIOP
+      PZQRZHUUCUBZFTUBZUGZUWKUYRVUBUWKUWRUYRUXAYQYRYPWFVHUWKVUAFTUXCUYTHUUCUXEY
+      TUXGUXHUHMZUYSQUXEUXLYTVUDQRUXTUXGUXHYTWFVHUXEUYHUYSVUDVMUYJYQYRUUAWGVHVR
+      VSVSVFUUJVUCVTUWKUUIDEFYPHWAWBWCUWKUULYPUUKQRZYTUUAUUKOPPZQRZHUUCUBZFTUBZ
+      UGZUWKVUEVUIUWKUWRVUEUXAYQYRYPWHVHUWKVUHFTUXCVUGHUUCUXEYTUXGUXHUIMZVUFQUX
+      EUXLYTVUKQRUXTUXGUXHYTWHVHUXEUYHVUFVUKVMUYJYQYRUUAWIVHVRVSVSVFUULVUJVTUWK
+      UUKDEFYPHWAWBWCVFVFVSVSUWGUURUUSUWGUURYPUJQRZYTUUAUJOPPZQRZHUUCUBZFTUBZUG
+      ZUWGVULVUPUWGUWGVULUWGWJZYPWKVHUWGVUOFTUWGUXBUGZVUNHUUCVUSUXDUGZYTUJVUMQV
+      UTUXBYTUJQRVUSUXBUXDUWGUXBVDVEZYTWKVHVUTUYAVUMUJVMVUTUXMUYAVUTUXDUXMVUSUX
+      DVDUXOVHUYIVHZUUAWLVHVRVSVSVFUURVUQVTUWGUJDEFYPHWAWBWCUWGUUSYPUKQRZYTUUAU
+      KOPPZQRZHUUCUBZFTUBZUGZUWGVVCVVGUWGUWGVVCVURYPWMVHUWGVVFFTVUSVVEHUUCVUTYT
+      UKVVDQVUTUXBYTUKQRVVAYTWMVHVUTUYAVVDUKVMVVBUUAWNVHVRVSVSVFUUSVVHVTUWGUKDE
+      FYPHWAWBWCVFVFUWGUVLJIUWGUVFUVKUWGUVFUGZUVHUVJVVIUVHYPUVGQRZYTUUAUVGOPPZQ
+      RZHUUCUBZFTUBZUGZVVIVVJVVNVVIYPUVBQRZYPUVDQRZUGZVVJVVIVVPVVQVVIVVPYTUUAUV
+      BOPZPZQRZHUUCUBZFTUBZVVIUVCVVPVWCUGZVVIUVCUVEUWGUVFVDZWOUVCVWDVTVVIUVBDEF
+      YPHWAWBWPZWOZVVIVVQYTUUAUVDOPZPZQRZHUUCUBZFTUBZVVIUVEVVQVWLUGZVVIUVCUVEVW
+      EWQUVEVWMVTVVIUVDDEFYPHWAWBWPZWOZVFZUVBUVDYPWRVHVVIUVBTUEZUVDTUEZUGZWSKZW
+      TKZVVSPZQRZWTVWTSPZTUAMZUBZWSTUBZVWTVXAVWHPZQRZWTVXEUBZWSTUBZUGZUGZVVNVVI
+      VWSVXLVVIVWQVWRVVIYPXAPZTUVBVXNTXBVVIYPXCWBZVVIUWGUVBVXNUEZVVIVVPUWGVXPUG
+      VWGUVBYPXDVHWQXEVVIVXNTUVDVXOVVIUWGUVDVXNUEZVVIVVQUWGVXQUGVWOUVDYPXDVHWQX
+      EVFVVIVXGVXKVVIVWCVXGVVIVVPVWCVWFWQVWCYTVXBQRZWTUUCUBZFTUBVXGVWBVXSFTVWAV
+      XRHWTUUCUUAVXAVMZYTYTVVTVXBQVXTYTXFZVXTUUAVXAVVSVXTWJZXGXHXIXJVXSVXFFWSTY
+      TVWTVMZVXRVXCWTUUCVXEVYCUUBVXDTTUAVYCYTVWTSVYCWJZXGVYCTXFXKZVYCYTVWTVXBVX
+      BQVYDVYCVXBXFXHXLXIXMZXNVVIVWLVXKVVIVVQVWLVWNWQVWLYTVXHQRZWTUUCUBZFTUBVXK
+      VWKVYHFTVWJVYGHWTUUCVXTYTYTVWIVXHQVYAVXTUUAVXAVWHVYBXGXHXIXJVYHVXJFWSTVYC
+      VYGVXIWTUUCVXEVYEVYCYTVWTVXHVXHQVYDVYCVXHXFXHXLXIXMXNVFVFZVXMVVMFTVXMUXBU
+      GZVVLHUUCVYJUXDUGZYTVVTVWIULMZVVKQVYKVWAVWJUGZYTVYLQRVYKVWAVWJVYKUXDVXSVW
+      AVYJUXDVDZVYKUXBVXGVXSVYJUXBUXDVXMUXBVDVEZVYJVXGUXDVXMVXGUXBVXMVXGVXKVWSV
+      XLVDZWOVEVEVXFVXSWSYTTVWTYTVMZVXCVXRWTVXEUUCVYQVXDUUBTTUAVYQVWTYTSVYQWJZX
+      GVYQTXFXKZVYQVWTYTVXBVXBQVYRVYQVXBXFXHXLXOXPVXRVWAWTUUAUUCVXAUUAVMZYTYTVX
+      BVVTQVYTYTXFZVYTVXAUUAVVSVYTWJZXGXHXOXPZVYKUXDVYHVWJVYNVYKUXBVXKVYHVYOVYJ
+      VXKUXDVXMVXKUXBVXMVXGVXKVYPWQVEVEVXJVYHWSYTTVYQVXIVYGWTVXEUUCVYSVYQVWTYTV
+      XHVXHQVYRVYQVXHXFXHXLXOXPVYGVWJWTUUAUUCVYTYTYTVXHVWIQWUAVYTVXAUUAVWHWUBXG
+      XHXOXPZVFZVVTVWIYTWRVHVYKUYAVWSVVTTUEZVWITUEZUGZVCZVVKVYLVMVYKUYAVWSWUHVY
+      KUXMUYAVYKUXDUXMVYNUXOVHUYIVHVYJVWSUXDVXMVWSUXBVWSVXLXQVEVEVYKWUFWUGVYKYT
+      XAPZTVVTWUJTXBVYKYTXCWBZVYKUXBVVTWUJUEZVYKVWAUXBWULUGWUCVVTYTXDVHWQXEVYKW
+      UJTVWIWUKVYKUXBVWIWUJUEZVYKVWJUXBWUMUGWUDVWIYTXDVHWQXEVFVPZUVBUVDUUAXRVHV
+      RVSVSVHVFUVHVVOVTVVIUVGDEFYPHWAWBWCVVIUVJYPUVIQRZYTUUAUVIOPPZQRZHUUCUBZFT
+      UBZUGZVVIWUOWUSVVIVVRWUOVWPUVBUVDYPXSVHVVIVXMWUSVYIVXMWURFTVYJWUQHUUCVYKY
+      TVVTVWIUMMZWUPQVYKVYMYTWVAQRWUEVVTVWIYTXSVHVYKWUIWUPWVAVMWUNUVBUVDUUAXTVH
+      VRVSVSVHVFUVJWUTVTVVIUVIDEFYPHWAWBWCVFYAYBUWGUWECUUOUWGUVQUUOUEZUGZUWDJWV
+      CUVOUWCWVCUVOUGZUVTUWBWVDUVTYPUVSQRZYTUUAUVSOPPZQRZHUUCUBZFTUBZUGZWVDWVEW
+      VIWVDWVBUVNUVBQRZUGZWVEWVDWVBWVKWVCWVBUVOUWGWVBVDVEZWVDWVKVWCWVDUVOWVKVWC
+      UGZWVCUVOVDUVOWVNVTWVDUVBDEFUVNHWAWBWPZWOZVFZUVBUVQYPYCVHWVDWVBUVBUVNXAPU
+      EZVXGVCZWVIWVDWVBWVRVXGWVMWVDUVNTUEZWVRWVDWVKWVTWVRUGWVPUVBUVNXDVHWQWVDVW
+      CVXGWVDWVKVWCWVOWQVYFXNVPZWVSWVHFTWVSUXBUGZWVGHUUCWWBUXDUGZYTUVPUVQUXFPZU
+      TPZUIMUVPUTUUAYDYEMZVVSPZUMMVAPZWVFQWWCWWDUUBUEZYTUPUQMZWWGQRZUGZYTWWHQRW
+      WCWWIWWKWWCWVBUXMUGWWIWWCWVBUXMWWBWVBUXDWVSWVBUXBWVBWVRVXGYFVEVEZWWCUXDUX
+      MWWBUXDVDZUXOVHZVFUVQUUAYTYPVLVHWWCWWFWWJSPZTUAMZUEZWWJVXBQRZWTWWQUBZWWKW
+      WCUXDWWRWWNUUAYTYGVHWWCWWJTUEZVXGWWTWWCUXBWXAWWBUXBUXDWVSUXBVDVEYTYHVHWWB
+      VXGUXDWVSVXGUXBWVBWVRVXGYIVEVEVXFWWTWSWWJTVWTWWJVMZVXCWWSWTVXEWWQWXBVXDWW
+      PTTUAWXBVWTWWJSWXBWJZXGWXBTXFXKWXBVWTWWJVXBVXBQWXCWXBVXBXFXHXLXOXPWWSWWKW
+      TWWFWWQVXAWWFVMZWWJWWJVXBWWGQWXDWWJXFWXDVXAWWFVVSWXDWJXGXHXOXPVFZWWGWWDYT
+      YCVHWWCWVBWVRUXMVCZWVFWWHVMWWCWVBWVRUXMWWMWWBWVRUXDWVSWVRUXBWVBWVRVXGYJVE
+      VEWWOVPZUVQUVBUUAYTYPYKVHVRVSVSVHVFUVTWVJVTWVDUVSDEFYPHWAWBWCWVDUWBYPUWAQ
+      RZYTUUAUWAOPPZQRZHUUCUBZFTUBZUGZWVDWXHWXLWVDWVLWXHWVQUVBUVQYPYLVHWVDWVSWX
+      LWWAWVSWXKFTWWBWXJHUUCWWCYTUVPWWEUHMWWGULMVBPZWXIQWWCWWLYTWXNQRWXEWWGWWDY
+      TYLVHWWCWXFWXIWXNVMWXGUVQUVBUUAYTYPYMVHVRVSVSVHVFUWBWXMVTWVDUWADEFYPHWAWB
+      WCVFYAYNVSVPYO $.
+  $}
+
+  ${
+    $d f i m n p q s t x y $.
+    $d f A $.
+    $d f M $.
+    $d f N $.
+    $d f S $.
+    $d i A $.
+    $d i M $.
+    $d i N $.
+    $d i S $.
+    $d m A $.
+    $d m M $.
+    $d m N $.
+    $d m S $.
+    $d n A $.
+    $d n M $.
+    $d n N $.
+    $d n S $.
+    $d p A $.
+    $d p M $.
+    $d p N $.
+    $d p S $.
+    $d q A $.
+    $d q M $.
+    $d q N $.
+    $d q S $.
+    $d s A $.
+    $d s M $.
+    $d s N $.
+    $d s S $.
+    $d t A $.
+    $d t M $.
+    $d t N $.
+    $d t S $.
+    $d x A $.
+    $d x M $.
+    $d x N $.
+    $d x S $.
+    $d y A $.
+    $d y M $.
+    $d y N $.
+    $d y S $.
+    $( A simultaneous substitution of semiterms of level ` M ` for the bound
+       variables of a bounded formula gives a bounded formula of level ` M ` .
+       Proved by rule induction ~ delta0nind2 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setsb $p |- ( ( S : NN0 --> ( STerm ` M ) /\ N Delta0n A ) -> M
+        Delta0n ( ( FRewn ` A ) ` S ) ) $=
+      ( cn0 csterm cfv wf cdelta0n wbr wa cmap co wcel vs cv cfrewn wral simpl
+      cvv wb fvex a1i nn0ex jca elmapg syl mpbird vm cc0 0nn0 ffvelcdmd stermdm
+      cop vf vi copab cin vn vx vy ceqn cnen cltn cnltn ctopn0 cbotn0 vp vq
+      cann corn wi wal c1 caddc cbvar vt ctbsh caln cexn w3a wss delta0setsbcl
+      delta0nind2 simpr df-br sylib sseldd elin sylibr delta0setsbel mpbid
+      simprd wceq id fveq2d eqidd oveq12d breq12d raleqbidv rspcv sylc ) ECFGZB
+      HZDAIJZKZBXCELMZNZCOPZAQGZGZIJZOXGRZCBXJGZIJZXFXHXDXDXESZXFXCTNZETNZKXHXD
+      UAXFXQXRXQXFCFUBUCXRXFUDUCUEXCEBTTUFUGUHXFCENZUIPZXKIJZOXTFGZELMZRZUIERZX
+      MXFUJBGZXCNXSXFEXCUJBXPUJENXFUKUCULYFCUMUGXFXEYEXFDAUNZXTXIUOPQGGIJOYCRUI
+      ERUPUOUQZIURZNZXEYEKZXFYGYHNZYGINZKYJXFYLYMXFIYHYGXFUSPZUTPZVAPZVBMUNYINY
+      NYOYPVCMUNYINKYNYOYPVDMUNYINYNYOYPVEMUNYINKKVAYNFGZRUTYQRYNVFUNYINYNVGUNY
+      INKKYNVHPZUNYINYNVIPZUNYINKYNYRYSVJMUNYINYNYRYSVKMUNYINKVLVIVMVHVMYNVNVOM
+      YRUNYINYNUJVPGZVQPVRGZVEMYRVKMVSGUNYINYNYTUUAVDMYRVJMVTGUNYINKVLVHVMVQYQR
+      WAUSERZIYHWBUUBXFUTVAVQUOUPUIUSOVIVHWCUCUTVAVQYHUSVIVHWDUGXFXEYMXDXEWEDAI
+      WFWGZWHUUCUEYGYHIWIWJYJYKUAXFAUOUPUIDOWKUCWLWMYDXMUICEXTCWNZYAXLOYCXGUUDY
+      BXCEELUUDXTCFUUDWOZWPUUDEWQWRUUDXTCXKXKIUUEUUDXKWQWSWTXAXBXLXOOBXGXIBWNZC
+      CXKXNIUUFCWQUUFXIBXJUUFWOWPWSXAXB $.
+  $}
+
+  ${
+    $d f i m s $.
+    $d f A $.
+    $d f N $.
+    $d i A $.
+    $d i N $.
+    $d m A $.
+    $d m N $.
+    $d s A $.
+    $d s N $.
+    $( Lemma for ~ sigma1setsb :  membership in the class of Sigma-1
+       formulas all of whose substitution instances are Sigma-1 formulas of the
+       target level.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sigma1setsbel $p |- ( <. N , A >. e. ( { <. i , f >. | A. m e. NN0 A. s
+        e. ( ( STerm ` m ) ^m NN0 ) m Sigma1n ( ( FRewn ` f ) ` s ) } i^i
+        Sigma1n ) <-> ( N Sigma1n A /\ A. m e. NN0 A. s e. ( ( STerm ` m ) ^m
+        NN0 ) m Sigma1n ( ( FRewn ` A ) ` s ) ) ) $=
+      ( cop cv cfrewn cfv csigma1n wbr csterm cn0 cmap co wral copab cin wcel
+      wa elin df-br bicomi anbi2i ancom 3bitri cvv wb sigma1nrel brrelex12i
+      wceq biidd eqidd id fveq2d fveq12d breq12d ralbidv opelopabg syl pm5.32i
+      bitri ) EAGZDHZFHZBHZIJZJZKLZFVEMJNOPZQZDNQZCBRZKSTZEAKLZVDVNTZUAZVPVEVFA
+      IJZJZKLZFVKQZDNQZUAVOVQVDKTZUAVQVPUAVRVDVNKUBWDVPVQVPWDEAKUCUDUEVQVPUFUGV
+      PVQWCVPEUHTAUHTUAVQWCUIEAKUJUKVMVMWCCBEAUHUHCHEULVMUMVGAULZVLWBDNWEVJWAFV
+      KWEVEVEVIVTKWEVEUNWEVFVFVHVSWEVGAIWEUOUPWEVFUNUQURUSUSUTVAVBVC $.
+  $}
+
+  ${
+    $d f g i j m n p q s t $.
+    $( Lemma for ~ sigma1setsb :  the Sigma-1 formulas all of whose
+       substitution instances are Sigma-1 formulas satisfy the closure
+       condition of ~ df-sigma1n .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sigma1setsbcl $p |- A. n e. NN0 ( ( A. p ( n Delta0n p -> <. n , p >.
+        e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0 ) m
+        Sigma1n ( ( FRewn ` f ) ` s ) } i^i Sigma1n ) ) /\ A. p ( <. ( n + 1 )
+        , p >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0
+        ) m Sigma1n ( ( FRewn ` f ) ` s ) } i^i Sigma1n ) -> <. n , ( E.n ` p )
+        >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0 ) m
+        Sigma1n ( ( FRewn ` f ) ` s ) } i^i Sigma1n ) ) ) /\ A. p A. q ( ( <. n
+        , p >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0
+        ) m Sigma1n ( ( FRewn ` f ) ` s ) } i^i Sigma1n ) /\ <. n , q >. e. ( {
+        <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0 ) m Sigma1n (
+        ( FRewn ` f ) ` s ) } i^i Sigma1n ) ) -> ( <. n , ( p /\n q ) >. e. ( {
+        <. i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0 ) m Sigma1n (
+        ( FRewn ` f ) ` s ) } i^i Sigma1n ) /\ <. n , ( p \/n q ) >. e. ( { <.
+        i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0 ) m Sigma1n ( (
+        FRewn ` f ) ` s ) } i^i Sigma1n ) ) ) /\ A. t e. ( STerm ` n ) A. p (
+        <. ( n + 1 ) , p >. e. ( { <. i , f >. | A. m e. NN0 A. s e. ( ( STerm
+        ` m ) ^m NN0 ) m Sigma1n ( ( FRewn ` f ) ` s ) } i^i Sigma1n ) -> ( <.
+        n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p ) ) >. e. ( { <.
+        i , f >. | A. m e. NN0 A. s e. ( ( STerm ` m ) ^m NN0 ) m Sigma1n ( (
+        FRewn ` f ) ` s ) } i^i Sigma1n ) /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n
+        ( TBSh ` t ) ) /\n p ) ) >. e. ( { <. i , f >. | A. m e. NN0 A. s e. (
+        ( STerm ` m ) ^m NN0 ) m Sigma1n ( ( FRewn ` f ) ` s ) } i^i Sigma1n )
+        ) ) ) $=
+      ( cv cdelta0n wbr cop cfrewn cfv csigma1n csterm cn0 cmap co wral copab
+      cin wcel wi wal c1 caddc cexn wa cann corn cc0 cbvar ctbsh cnltn caln
+      cltn w3a simpr sigma1nd0 syl wf elmapi adantr jca delta0setsb ralrimiva
+      wb sigma1setsbel a1i mpbird ex alrimiv id mpbid simpld sigma1nexn csform
+      vj vg sigma1nsf simprd wceq eqidd fveq2d breq12d cbvralvw ralbii oveq12d
+      raleqbidv bitri sylib ccom cconsn frewnliftel peano2nn0 rspcv sylc
+      rznsmap wss sformss simpl sseldd 3jca frewnex breqtrrd sigma1nan frewnan
+      sigma1nor frewnor alrimivv sigma1nbal ctrewn simp1 trewncl simp3 simp2
+      sigma1setalsh sigma1nbex sigma1setexsh rgen ) EIZHIZJKZYBYCLDIZFIZBIMNNOK
+      FYEPNZQRSZTDQTCBUAOUBZUCZUDZHUEZYBUFUGSZYCLYIUCZYBYCUHNZLYIUCZUDZHUEZUIZY
+      JYBGIZLYIUCZUIZYBYCYTUJSZLYIUCZYBYCYTUKSZLYIUCZUIZUDZGUEHUEZYNYBULUMNZAIZ
+      UNNZUOSYCUKSUPNZLYIUCZYBUUJUULUQSYCUJSUHNZLYIUCZUIZUDZHUEZAYBPNZTZUREQYBQ
+      UCZYSUUIUVAUVBYLYRUVBYKHUVBYDYJUVBYDUIZYJYBYCOKZYEYFYCMNZNZOKZFYHTZDQTZUI
+      ZUVCUVDUVIUVCYDUVDUVBYDUSZYCYBUTVAUVCUVHDQUVCYEQUCZUIZUVGFYHUVMYFYHUCZUIZ
+      YEUVFJKZUVGUVOQYGYFVBZYDUIUVPUVOUVQYDUVOUVNUVQUVMUVNUSYFYGQVCZVAUVMYDUVNU
+      VCYDUVLUVKVDVDVEYCYFYEYBVFVAUVFYEUTVAVGVGVEYJUVJVHZUVCYCBCDYBFVIZVJVKVLVM
+      UVBYQHUVBYNYPUVBYNUIZYPYBYOOKZYEYFYOMNNZOKZFYHTZDQTZUIZUWAUWBUWFUWAUVBYMY
+      COKZUIUWBUWAUVBUWHUVBUVBYNUVBVNVDUWAUWHUVIUWAYNUWHUVIUIZUVBYNUSYNUWIVHZUW
+      AYCBCDYMFVIZVJVOZVPZVEYCYBVQVAUWAYCYMVRNZUCZVSIZVTIZUVENZOKZVTUWPPNZQRSZT
+      ZVSQTZUIZUWFUWAUWOUXCUWAYMQUCZUWOUWAUWHUXEUWOUIZUWMYCYMWAZVAWBUWAUVIUXCUW
+      AUWHUVIUWLWBUVIYEUWROKZVTYHTZDQTUXCUVHUXIDQUVGUXHFVTYHYFUWQWCZYEYEUVFUWRO
+      UXJYEWDZUXJYFUWQUVEUXJVNZWEWFWGWHUXIUXBDVSQYEUWPWCZUXHUWSVTYHUXAUXMYGUWTQ
+      QRUXMYEUWPPUXMVNZWEUXMQWDWIZUXMYEUWPUWRUWROUXNUXMUWRWDWFWJWGWKZWLVEUXDUWE
+      DQUXDUVLUIZUWDFYHUXQUVNUIZYEUUJUNYFWMWNSZUVENZUHNZUWCOUXRUVLYEUFUGSZUXTOK
+      ZUIYEUYAOKUXRUVLUYCUXQUVLUVNUXDUVLUSVDZUXRUXSUYBPNZQRSZUCZUYBUWROKZVTUYFT
+      ZUYCUXRUVNUYGUXQUVNUSZYFYEWOZVAUXRUYBQUCZUXCUYIUXRUVLUYLUYDYEWPZVAUXQUXCU
+      VNUXDUXCUVLUWOUXCUSVDVDUXBUYIVSUYBQUWPUYBWCZUWSUYHVTUXAUYFUYNUWTUYEQQRUYN
+      UWPUYBPUYNVNZWEUYNQWDWIUYNUWPUYBUWRUWROUYOUYNUWRWDWFWJWQZWRUYHUYCVTUXSUYF
+      UWQUXSWCZUYBUYBUWRUXTOUYQUYBWDUYQUWQUXSUVEUYQVNWEWFWQZWRZVEUXTYEVQVAUXRYF
+      QQRSUCZYCQUCZUXTQUCZURUWCUYAWCUXRUYTVUAVUBUXRUVQUYTUXRUVNUVQUYJUVRVAYFYEW
+      SZVAUXRUWNQYCUWNQWTUXRYMXAVJUXQUWOUVNUXDUWOUVLUWOUXCXBVDVDXCUXRUYBVRNZQUX
+      TVUDQWTUXRUYBXAVJUXRUYLUXTVUDUCZUXRUYCUYLVUEUIUYSUXTUYBWAVAWBXCXDYCYFXEVA
+      XFVGVGVAVEYPUWGVHUWAYOBCDYBFVIVJVKVLVMVEUVBUUHHGUVBUUBUUGUVBUUBUIZUUDUUFV
+      UFUUDYBUUCOKZYEYFUUCMNNZOKZFYHTZDQTZUIZVUFVUGVUKVUFUVDYBYTOKZUIZVUGVUFUVD
+      VUMVUFUVDUVIVUFYJUVJVUFYJUUAUVBUUBUSZVPUVSVUFUVTVJVOZVPZVUFVUMYEYFYTMNZNZ
+      OKZFYHTZDQTZVUFUUAVUMVVBUIZVUFYJUUAVUOWBUUAVVCVHVUFYTBCDYBFVIVJVOZVPZVEZY
+      CYTYBXGVAVUFVUAYTQUCZUIZUXCUWPUWQVURNZOKZVTUXATZVSQTZUIZUIZVUKVUFVVHVVMVU
+      FVUAVVGVUFYBVRNZQYCVVOQWTVUFYBXAVJZVUFUVBYCVVOUCZVUFUVDUVBVVQUIVUQYCYBWAV
+      AWBXCVUFVVOQYTVVPVUFUVBYTVVOUCZVUFVUMUVBVVRUIVVEYTYBWAVAWBXCVEVUFUXCVVLVU
+      FUVIUXCVUFUVDUVIVUPWBUXPWLVUFVVBVVLVUFVUMVVBVVDWBVVBYEVVIOKZVTYHTZDQTVVLV
+      VAVVTDQVUTVVSFVTYHUXJYEYEVUSVVIOUXKUXJYFUWQVURUXLWEWFWGWHVVTVVKDVSQUXMVVS
+      VVJVTYHUXAUXOUXMYEUWPVVIVVIOUXNUXMVVIWDWFWJWGWKWLVEVEZVVNVUJDQVVNUVLUIZVU
+      IFYHVWBUVNUIZYEUVFVUSUJSZVUHOVWCUVGVUTUIZYEVWDOKVWCUVGVUTVWCUVNUXIUVGVWBU
+      VNUSZVWCUVLUXCUXIVWBUVLUVNVVNUVLUSVDZVWBUXCUVNVVNUXCUVLVVNUXCVVLVVHVVMUSZ
+      VPVDVDUXBUXIVSYEQUWPYEWCZUWSUXHVTUXAYHVWIUWTYGQQRVWIUWPYEPVWIVNZWEVWIQWDW
+      IZVWIUWPYEUWRUWROVWJVWIUWRWDWFWJWQWRUXHUVGVTYFYHUWQYFWCZYEYEUWRUVFOVWLYEW
+      DZVWLUWQYFUVEVWLVNZWEWFWQWRZVWCUVNVVTVUTVWFVWCUVLVVLVVTVWGVWBVVLUVNVVNVVL
+      UVLVVNUXCVVLVWHWBVDVDVVKVVTVSYEQVWIVVJVVSVTUXAYHVWKVWIUWPYEVVIVVIOVWJVWIV
+      VIWDWFWJWQWRVVSVUTVTYFYHVWLYEYEVVIVUSOVWMVWLUWQYFVURVWNWEWFWQWRZVEZUVFVUS
+      YEXGVAVWCUYTVVHUVFQUCZVUSQUCZUIZURZVUHVWDWCVWCUYTVVHVWTVWCUVQUYTVWCUVNUVQ
+      VWFUVRVAVUCVAVWBVVHUVNVVNVVHUVLVVHVVMXBVDVDVWCVWRVWSVWCYEVRNZQUVFVXBQWTVW
+      CYEXAVJZVWCUVLUVFVXBUCZVWCUVGUVLVXDUIVWOUVFYEWAVAWBXCVWCVXBQVUSVXCVWCUVLV
+      USVXBUCZVWCVUTUVLVXEUIVWPVUSYEWAVAWBXCVEXDZYCYTYFXHVAXFVGVGVAVEUUDVULVHVU
+      FUUCBCDYBFVIVJVKVUFUUFYBUUEOKZYEYFUUEMNNZOKZFYHTZDQTZUIZVUFVXGVXKVUFVUNVX
+      GVVFYCYTYBXIVAVUFVVNVXKVWAVVNVXJDQVWBVXIFYHVWCYEUVFVUSUKSZVXHOVWCVWEYEVXM
+      OKVWQUVFVUSYEXIVAVWCVXAVXHVXMWCVXFYCYTYFXJVAXFVGVGVAVEUUFVXLVHVUFUUEBCDYB
+      FVIVJVKVEVLXKUVBUUSAUUTUVBUUKUUTUCZUIZUURHVXOYNUUQVXOYNUIZUUNUUPVXPUUNYBU
+      UMOKZYEYFUUMMNNZOKZFYHTZDQTZUIZVXPVXQVYAVXPVXNUWHUIZVXQVXPVXNUWHVXOVXNYNU
+      VBVXNUSVDZVXPUWHUVIVXPYNUWIVXOYNUSUWJVXPUWKVJVOZVPZVEZYCUUKYBXLVAVXPVXNUW
+      OUXCURZVYAVXPVXNUWOUXCVYDVXPUXEUWOVXPUWHUXFVYFUXGVAWBVXPUVIUXCVXPUWHUVIVY
+      EWBUXPWLXDZVYHVXTDQVYHUVLUIZVXSFYHVYJUVNUIZYEUUJUUKYFXMNNZUNNZUOSUXTUKSUP
+      NZVXROVYKVYLYGUCZUYCUIZYEVYNOKVYKVYOUYCVYKVXNUVQUIVYOVYKVXNUVQVYJVXNUVNVY
+      HVXNUVLVXNUWOUXCXNVDVDZVYKUVNUVQVYJUVNUSZUVRVAZVEUUKYFYEYBXOVAVYKUYGUYIUY
+      CVYKUVNUYGVYRUYKVAVYKUYLUXCUYIVYKUVLUYLVYJUVLUVNVYHUVLUSVDUYMVAVYJUXCUVNV
+      YHUXCUVLVXNUWOUXCXPVDVDUYPWRUYRWRVEZUXTVYLYEXLVAVYKVXNUWOUVQURZVXRVYNWCVY
+      KVXNUWOUVQVYQVYJUWOUVNVYHUWOUVLVXNUWOUXCXQVDVDVYSXDZUUKYCYFYEYBXRVAXFVGVG
+      VAVEUUNVYBVHVXPUUMBCDYBFVIVJVKVXPUUPYBUUOOKZYEYFUUOMNNZOKZFYHTZDQTZUIZVXP
+      WUCWUGVXPVYCWUCVYGYCUUKYBXSVAVXPVYHWUGVYIVYHWUFDQVYJWUEFYHVYKYEUUJVYMUQSU
+      XTUJSUHNZWUDOVYKVYPYEWUIOKVYTUXTVYLYEXSVAVYKWUAWUDWUIWCWUBUUKYCYFYEYBXTVA
+      XFVGVGVAVEUUPWUHVHVXPUUOBCDYBFVIVJVKVEVLVMVGXDYA $.
+  $}
+
+  ${
+    $d f i m n p q s t $.
+    $d f A $.
+    $d f M $.
+    $d f N $.
+    $d f S $.
+    $d i A $.
+    $d i M $.
+    $d i N $.
+    $d i S $.
+    $d m A $.
+    $d m M $.
+    $d m N $.
+    $d m S $.
+    $d n A $.
+    $d n M $.
+    $d n N $.
+    $d n S $.
+    $d p A $.
+    $d p M $.
+    $d p N $.
+    $d p S $.
+    $d q A $.
+    $d q M $.
+    $d q N $.
+    $d q S $.
+    $d s A $.
+    $d s M $.
+    $d s N $.
+    $d s S $.
+    $d t A $.
+    $d t M $.
+    $d t N $.
+    $d t S $.
+    $( A simultaneous substitution of semiterms of level ` M ` for the bound
+       variables of a Sigma-1 formula gives a Sigma-1 formula of level ` M ` .
+       Proved by rule induction ~ sigma1nind2 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setsb $p |- ( ( S : NN0 --> ( STerm ` M ) /\ N Sigma1n A ) -> M
+        Sigma1n ( ( FRewn ` A ) ` S ) ) $=
+      ( cn0 csterm cfv wf csigma1n wbr wa cmap co wcel vs cv cfrewn wral simpl
+      cvv wb fvex a1i nn0ex jca elmapg syl mpbird vm cc0 0nn0 ffvelcdmd stermdm
+      cop vf vi copab cin vn vp cdelta0n wi wal c1 caddc cexn vq cann corn
+      cbvar vt ctbsh cnltn caln cltn w3a wss sigma1setsbcl sigma1nind2 simpr
+      df-br sylib sseldd elin sylibr sigma1setsbel mpbid simprd wceq id fveq2d
+      eqidd oveq12d breq12d raleqbidv rspcv sylc ) ECFGZBHZDAIJZKZBWRELMZNZCOPZ
+      AQGZGZIJZOXBRZCBXEGZIJZXAXCWSWSWTSZXAWRTNZETNZKXCWSUAXAXLXMXLXACFUBUCXMXA
+      UDUCUEWREBTTUFUGUHXACENZUIPZXFIJZOXOFGZELMZRZUIERZXHXAUJBGZWRNXNXAEWRUJBX
+      KUJENXAUKUCULYACUMUGXAWTXTXADAUNZXOXDUOPQGGIJOXRRUIERUPUOUQZIURZNZWTXTKZX
+      AYBYCNZYBINZKYEXAYGYHXAIYCYBXAUSPZUTPZVAJYIYJUNYDNZVBUTVCYIVDVEMYJUNYDNZY
+      IYJVFGUNYDNVBUTVCKYKYIVGPZUNYDNKYIYJYMVHMUNYDNYIYJYMVIMUNYDNKVBVGVCUTVCYL
+      YIUJVJGZVKPVLGZVMMYJVIMVNGUNYDNYIYNYOVOMYJVHMVFGUNYDNKVBUTVCVKYIFGRVPUSER
+      ZIYCVQYPXAVKUOUPUIUSOVGUTVRUCVKYCUSVGUTVSUGXAWTYHWSWTVTDAIWAWBZWCYQUEYBYC
+      IWDWEYEYFUAXAAUOUPUIDOWFUCWGWHXSXHUICEXOCWIZXPXGOXRXBYRXQWREELYRXOCFYRWJZ
+      WKYREWLWMYRXOCXFXFIYSYRXFWLWNWOWPWQXGXJOBXBXDBWIZCCXFXIIYTCWLYTXDBXEYTWJW
+      KWNWPWQ $.
+  $}
+
+  ${
+    $( A simultaneous substitution of semiterms without free variables
+       (fixed by ` TSh ` ) in a semiformula without free variables gives a
+       semiformula without free variables, by ~ frewnxfsh .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setfsh $p |- ( ( A e. ( SForm ` N ) /\ S : NN0 --> ( STerm ` M )
+        /\ ( ( TSh o. S ) = S /\ ( FSh ` A ) = A ) ) -> ( FSh ` ( ( FRewn ` A )
+        ` S ) ) = ( ( FRewn ` A ) ` S ) ) $=
+      ( csform cfv wcel cn0 csterm wf ctsh ccom wceq cfsh wa w3a cfrewn simp1
+      simp2 jca frewnxfsh syl simp3 simprd fveq2d simpld fveq12d eqtrd ) ADEFGZ
+      HCIFBJZKBLZBMZANFZAMZOZPZBAQFZFZNFZUKUMQFZFZURUPUIUJOUSVAMUPUIUJUIUJUORUI
+      UJUOSTABCDUAUBUPUKBUTUQUPUMAQUPULUNUIUJUOUCZUDUEUPULUNVBUFUGUH $.
+  $}
+
+  ${
+    $d k R $.
+    $( A renaming of bound variables has no free variables:  it is fixed by
+       the shift ` TSh ` , by ~ tshbvar .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1settshbv $p |- ( R : NN0 --> NN0 -> ( TSh o. ( BVar o. R ) ) = (
+        BVar o. R ) ) $=
+      ( cn0 wf vk ctsh cbvar ccom wfn tshfn a1i tcbvarf id fco syl2anc fnfco
+      ffn syl cv wcel wa cfv wceq adantr simpr fvco3 fveq2d eqtrd ffvelcdmd
+      tshbvar eqtr4d eqfnfvd ) BBACZDBEFAGZGZUMULEBHZBBUMCZUNBHUOULIJULBBFCZULU
+      PUQULKJULLZBBBFAMNZBBEUMONULUPUMBHUSBBUMPQULDRZBSZTZUTUNUAZUTAUAZFUAZUTUM
+      UAZVBVCVEEUAZVEVBVCVFEUAZVGVBUPVAVCVHUBULUPVAUSUCULVAUDZBBUTEUMUENVBVFVEE
+      VBULVAVFVEUBULULVAURUCZVIBBUTFAUENZUFUGVBVDBSVGVEUBVBBBUTAVJVIUHVDUIQUGVK
+      UJUK $.
+  $}
+
+  ${
+    $( In a semiring, the constant assignment ` ( NN0 X. { ( 0g `` W ) } ) `
+       used as the free assignment in ~ df-sigma1setn is an assignment.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setf0 $p |- ( W e. SRing -> ( NN0 X. { ( 0g ` W ) } ) e. ( ( Base
+        ` W ) ^m NN0 ) ) $=
+      ( csrg wcel cn0 c0g cfv csn cxp cbs cmap co wf id eqid srg0cl syl
+      fconst6g cvv wa wb fvex a1i nn0ex jca elmapg mpbird ) ABCZDAEFZGHZAIFZDJK
+      CZDUJUILZUGUHUJCZULUGUGUMUGMUJAUHUJNUHNOPDUHUJQPUGUJRCZDRCZSUKULTUGUNUOUN
+      UGAIUAUBUOUGUCUBUDUJDUIRRUEPUF $.
+  $}
+
+  ${
+    $d b n p s w $.
+    $d b N $.
+    $d b V $.
+    $d b W $.
+    $d n N $.
+    $d n V $.
+    $d n W $.
+    $d p N $.
+    $d p V $.
+    $d p W $.
+    $d s N $.
+    $d s V $.
+    $d s W $.
+    $d w N $.
+    $d w V $.
+    $d w W $.
+    $( The value of ` Delta0Setn ` of ~ df-delta0setn .  This part follows
+       the definability of sets and relations in the Foundation library for
+       Lean (Foundation/FirstOrder/Arithmetic/Definability).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setval $p |- ( ( W e. V /\ N e. NN0 ) -> ( W Delta0Setn N ) = { s
+        | E. p ( ( N Delta0n p /\ ( FSh ` p ) = p ) /\ s = { b e. ( ( Base ` W
+        ) ^m NN0 ) | b ( ( Satn ` W ) ` p ) ( NN0 X. { ( 0g ` W ) } ) } ) } )
+        $=
+      ( wcel cn0 wa cvv cv cdelta0n wbr cfsh cfv wceq c0g csn cxp csatn cbs
+      cmap co crab wex cab cdelta0setn simpl elex syl simpr cpw ovex pwex wss
+      wi abss ssrab2 sseq1 mpbiri adantl exlimiv velpw sylibr mpgbir ssexi a1i
+      vw vn fveq2 oveq1d eqidd fveq1d sneqd xpeq2d breq123d rabeqbidv eqeq2d
+      anbi2d exbidv abbidv breq1 anbi1d df-delta0setn ovmpog syl3anc ) CBGZAHGZ
+      IZCJGZWHAEKZLMZWKNOWKPZIZDKZFKZHCQOZRZSZWKCTOZOZMZFCUAOZHUBUCZUDZPZIZEUEZ
+      DUFZJGZCAUGUCXIPWIWGWJWGWHUHCBUIUJWGWHUKXJWIXIXDULZXDXCHUBUMUNXIXKUOXHWOX
+      KGZUPDXHDXKUQXHWOXDUOZXLXGXMEXFXMWNXFXMXEXDUOXBFXDURWOXEXDUSUTVAVBDXDVCVD
+      VEVFVGVHVICAJHVIKZWKLMZWMIZWOWPHVHKZQOZRZSZWKXQTOZOZMZFXQUAOZHUBUCZUDZPZI
+      ZEUEZDUFXIUGXPXFIZEUEZDUFJXQCPZYIYKDYLYHYJEYLYGXFXPYLYFXEWOYLYCXBFYEXDYLY
+      DXCHUBXQCUAVJVKYLWPWPXTWSYBXAYLWPVLYLWKYAWTXQCTVJVMYLXSWRHYLXRWQXQCQVJVNV
+      OVPVQVRVSVTWAXNAPZYKXHDYMYJXGEYMXPWNXFYMXOWLWMXNAWKLWBWCWCVTWAVHVIDEFWDWE
+      WF $.
+  $}
+
+  ${
+    $d b p s $.
+    $d b N $.
+    $d b V $.
+    $d b W $.
+    $d p N $.
+    $d p S $.
+    $d p V $.
+    $d p W $.
+    $d s N $.
+    $d s S $.
+    $d s V $.
+    $d s W $.
+    $( Membership in the class ` ( W Delta0Setn N ) ` of sets definable by
+       bounded formulas:  ` S ` is the set of assignments that satisfy a
+       bounded formula of level ` N ` without free variables.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setel $p |- ( ( W e. V /\ N e. NN0 ) -> ( S e. ( W Delta0Setn N )
+        <-> E. p ( ( N Delta0n p /\ ( FSh ` p ) = p ) /\ S = { b e. ( ( Base `
+        W ) ^m NN0 ) | b ( ( Satn ` W ) ` p ) ( NN0 X. { ( 0g ` W ) } ) } ) ) )
+        $=
+      ( wcel cn0 wa cdelta0setn co cv cdelta0n wbr cfsh cfv wceq vs c0g csn cxp
+      csatn cbs cmap crab wex cab simpl simpr jca delta0setval syl eleq2d cvv
+      wi wb id ovex rabex eqeltrdi adantl exlimiv eqeq1 anbi2d exbidv elab3g
+      ax-mp bitrdi ) DCGZBHGZIZADBJKZGABELZMNVMOPVMQIZRLZFLHDSPTUAVMDUBPPNZFDUC
+      PZHUDKZUEZQZIZEUFZRUGZGZVNAVSQZIZEUFZVKVLWCAVKVKVLWCQVKVIVJVIVJUHVIVJUIUJ
+      BCDREFUKULUMWGAUNGZUOWDWGUPWFWHEWEWHVNWEAVSUNWEUQVPFVRVQHUDURUSUTVAVBWBWG
+      RAUNVOAQZWAWFEWIVTWEVNVOAVSVCVDVEVFVGVH $.
+  $}
+
+  ${
+    $d b n p s w $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d n N $.
+    $d n S $.
+    $d n W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $d s N $.
+    $d s S $.
+    $d s W $.
+    $d w N $.
+    $d w S $.
+    $d w W $.
+    $( The arguments of a nonempty value of ` Delta0Setn ` are a set and a
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    delta0setelcl $p |- ( S e. ( W Delta0Setn N ) -> ( W e. _V /\ N e. NN0
+        ) ) $=
+      ( vw vn cvv cn0 cv vp cdelta0n wbr cfsh cfv wceq wa vs vb c0g csn cxp
+      csatn cbs cmap co crab wex cab cdelta0setn df-delta0setn elmpocl ) DEFGEH
+      IHZJKUKLMUKNOPHQHGDHZRMSTUKULUAMMKQULUBMGUCUDUENOIUFPUGCBUHADEPIQUIUJ $.
+  $}
+
+  ${
+    $d b p $.
+    $d b N $.
+    $d b P $.
+    $d b V $.
+    $d b W $.
+    $d p N $.
+    $d p P $.
+    $d p V $.
+    $d p W $.
+    $( Introduction rule for ` Delta0Setn ` :  the set of assignments that
+       satisfy a bounded formula ` P ` of level ` N ` without free variables is
+       definable.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0setig $p |- ( ( W e. V /\ ( N Delta0n P /\ ( FSh ` P ) = P ) ) ->
+        { b e. ( ( Base ` W ) ^m NN0 ) | b ( ( Satn ` W ) ` P ) ( NN0 X. { ( 0g
+        ` W ) } ) } e. ( W Delta0Setn N ) ) $=
+      ( wcel cdelta0n wbr cfsh cfv wceq wa cv cn0 c0g csn cxp csatn cbs cmap co
+      crab cdelta0setn vp wex cvv simpr simpld delta0nrel brrelex2i syl eqidd
+      jca id breq12d fveq2d eqeq12d anbi12d breqd rabbidv spcegv sylc wb simpl
+      csform delta0nsf delta0setel mpbird ) DCFZBAGHZAIJZAKZLZLZEMZNDOJPQZADRJZ
+      JZHZEDSJNTUAZUBZDBUCUAFZBUDMZGHZWCIJZWCKZLZWAVOVPWCVQJZHZEVTUBZKZLZUDUEZV
+      NAUFFZVMWAWAKZLZWMVNVJWNVNVJVLVIVMUGZUHZBAGUIUJUKVNVMWOWQVNWAULUMWLWPUDAU
+      FWCAKZWGVMWKWOWSWDVJWFVLWSBBWCAGWSBULWSUNZUOWSWEVKWCAWSWCAIWTUPWTUQURWSWA
+      WAWJWAWSWAULWSWIVSEVTWSWHVRVOVPWSWCAVQWTUPUSUTUQURVAVBVNVIBNFZLWBWMVCVNVI
+      XAVIVMVDVNXAABVEJFZVNVJXAXBLWRABVFUKUHUMWABCDUDEVGUKVH $.
+  $}
+
+  ${
+    $d b p $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $( A set definable by a bounded formula is a set of assignments.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setss $p |- ( S e. ( W Delta0Setn N ) -> S C_ ( ( Base ` W ) ^m
+        NN0 ) ) $=
+      ( cdelta0setn co wcel vp cv cdelta0n wbr cfsh cfv wceq wa vb cn0 c0g csn
+      cxp csatn cbs cmap crab wex wss id cvv wb delta0setelcl syl delta0setel
+      mpbid ssrab2 sseq1 mpbiri adantl exlimiv ) ACBDEFZBGHZIJUSKLUSMNZAOHPCQLR
+      SUSCTLLJZOCUALPUBEZUCZMZNZGUDZAVBUEZURURVFURUFZURCUGFBPFNZURVFUHURURVIVHA
+      BCUIUJABUGCGOUKUJULVEVGGVDVGUTVDVGVCVBUEVAOVBUMAVCVBUNUOUPUQUJ $.
+  $}
+
+  ${
+    $d b n p s w $.
+    $d b N $.
+    $d b V $.
+    $d b W $.
+    $d n N $.
+    $d n V $.
+    $d n W $.
+    $d p N $.
+    $d p V $.
+    $d p W $.
+    $d s N $.
+    $d s V $.
+    $d s W $.
+    $d w N $.
+    $d w V $.
+    $d w W $.
+    $( The value of ` Sigma1Setn ` of ~ df-sigma1setn .  This part follows
+       the definability of sets and relations in the Foundation library for
+       Lean (Foundation/FirstOrder/Arithmetic/Definability).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setval $p |- ( ( W e. V /\ N e. NN0 ) -> ( W Sigma1Setn N ) = { s
+        | E. p ( ( N Sigma1n p /\ ( FSh ` p ) = p ) /\ s = { b e. ( ( Base ` W
+        ) ^m NN0 ) | b ( ( Satn ` W ) ` p ) ( NN0 X. { ( 0g ` W ) } ) } ) } )
+        $=
+      ( wcel cn0 wa cvv cv csigma1n wbr cfsh cfv wceq c0g csn cxp csatn cbs
+      cmap co crab wex cab csigma1setn simpl elex syl simpr cpw ovex pwex wss
+      wi abss ssrab2 sseq1 mpbiri adantl exlimiv velpw sylibr mpgbir ssexi a1i
+      vw vn fveq2 oveq1d eqidd fveq1d sneqd xpeq2d breq123d rabeqbidv eqeq2d
+      anbi2d exbidv abbidv breq1 anbi1d df-sigma1setn ovmpog syl3anc ) CBGZAHGZ
+      IZCJGZWHAEKZLMZWKNOWKPZIZDKZFKZHCQOZRZSZWKCTOZOZMZFCUAOZHUBUCZUDZPZIZEUEZ
+      DUFZJGZCAUGUCXIPWIWGWJWGWHUHCBUIUJWGWHUKXJWIXIXDULZXDXCHUBUMUNXIXKUOXHWOX
+      KGZUPDXHDXKUQXHWOXDUOZXLXGXMEXFXMWNXFXMXEXDUOXBFXDURWOXEXDUSUTVAVBDXDVCVD
+      VEVFVGVHVICAJHVIKZWKLMZWMIZWOWPHVHKZQOZRZSZWKXQTOZOZMZFXQUAOZHUBUCZUDZPZI
+      ZEUEZDUFXIUGXPXFIZEUEZDUFJXQCPZYIYKDYLYHYJEYLYGXFXPYLYFXEWOYLYCXBFYEXDYLY
+      DXCHUBXQCUAVJVKYLWPWPXTWSYBXAYLWPVLYLWKYAWTXQCTVJVMYLXSWRHYLXRWQXQCQVJVNV
+      OVPVQVRVSVTWAXNAPZYKXHDYMYJXGEYMXPWNXFYMXOWLWMXNAWKLWBWCWCVTWAVHVIDEFWDWE
+      WF $.
+  $}
+
+  ${
+    $d b p s $.
+    $d b N $.
+    $d b V $.
+    $d b W $.
+    $d p N $.
+    $d p S $.
+    $d p V $.
+    $d p W $.
+    $d s N $.
+    $d s S $.
+    $d s V $.
+    $d s W $.
+    $( Membership in the class ` ( W Sigma1Setn N ) ` of sets definable by
+       Sigma-1 formulas:  ` S ` is the set of assignments that satisfy a
+       Sigma-1 formula of level ` N ` without free variables.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setel $p |- ( ( W e. V /\ N e. NN0 ) -> ( S e. ( W Sigma1Setn N )
+        <-> E. p ( ( N Sigma1n p /\ ( FSh ` p ) = p ) /\ S = { b e. ( ( Base `
+        W ) ^m NN0 ) | b ( ( Satn ` W ) ` p ) ( NN0 X. { ( 0g ` W ) } ) } ) ) )
+        $=
+      ( wcel cn0 wa csigma1setn co cv csigma1n wbr cfsh cfv wceq vs c0g csn cxp
+      csatn cbs cmap crab wex cab simpl simpr jca sigma1setval syl eleq2d cvv
+      wi wb id ovex rabex eqeltrdi adantl exlimiv eqeq1 anbi2d exbidv elab3g
+      ax-mp bitrdi ) DCGZBHGZIZADBJKZGABELZMNVMOPVMQIZRLZFLHDSPTUAVMDUBPPNZFDUC
+      PZHUDKZUEZQZIZEUFZRUGZGZVNAVSQZIZEUFZVKVLWCAVKVKVLWCQVKVIVJVIVJUHVIVJUIUJ
+      BCDREFUKULUMWGAUNGZUOWDWGUPWFWHEWEWHVNWEAVSUNWEUQVPFVRVQHUDURUSUTVAVBWBWG
+      RAUNVOAQZWAWFEWIVTWEVNVOAVSVCVDVEVFVGVH $.
+  $}
+
+  ${
+    $d b n p s w $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d n N $.
+    $d n S $.
+    $d n W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $d s N $.
+    $d s S $.
+    $d s W $.
+    $d w N $.
+    $d w S $.
+    $d w W $.
+    $( The arguments of a nonempty value of ` Sigma1Setn ` are a set and a
+       nonnegative integer.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sigma1setelcl $p |- ( S e. ( W Sigma1Setn N ) -> ( W e. _V /\ N e. NN0
+        ) ) $=
+      ( vw vn cvv cn0 cv vp csigma1n wbr cfsh cfv wceq wa vs vb c0g csn cxp
+      csatn cbs cmap co crab wex cab csigma1setn df-sigma1setn elmpocl ) DEFGEH
+      IHZJKUKLMUKNOPHQHGDHZRMSTUKULUAMMKQULUBMGUCUDUENOIUFPUGCBUHADEPIQUIUJ $.
+  $}
+
+  ${
+    $d b p $.
+    $d b N $.
+    $d b P $.
+    $d b V $.
+    $d b W $.
+    $d p N $.
+    $d p P $.
+    $d p V $.
+    $d p W $.
+    $( Introduction rule for ` Sigma1Setn ` :  the set of assignments that
+       satisfy a Sigma-1 formula ` P ` of level ` N ` without free variables is
+       definable.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1setig $p |- ( ( W e. V /\ ( N Sigma1n P /\ ( FSh ` P ) = P ) ) ->
+        { b e. ( ( Base ` W ) ^m NN0 ) | b ( ( Satn ` W ) ` P ) ( NN0 X. { ( 0g
+        ` W ) } ) } e. ( W Sigma1Setn N ) ) $=
+      ( wcel csigma1n wbr cfsh cfv wceq wa cv cn0 c0g csn cxp csatn cbs cmap co
+      crab csigma1setn vp wex cvv simpr simpld sigma1nrel brrelex2i syl eqidd
+      jca id breq12d fveq2d eqeq12d anbi12d breqd rabbidv spcegv sylc wb simpl
+      csform sigma1nsf sigma1setel mpbird ) DCFZBAGHZAIJZAKZLZLZEMZNDOJPQZADRJZ
+      JZHZEDSJNTUAZUBZDBUCUAFZBUDMZGHZWCIJZWCKZLZWAVOVPWCVQJZHZEVTUBZKZLZUDUEZV
+      NAUFFZVMWAWAKZLZWMVNVJWNVNVJVLVIVMUGZUHZBAGUIUJUKVNVMWOWQVNWAULUMWLWPUDAU
+      FWCAKZWGVMWKWOWSWDVJWFVLWSBBWCAGWSBULWSUNZUOWSWEVKWCAWSWCAIWTUPWTUQURWSWA
+      WAWJWAWSWAULWSWIVSEVTWSWHVRVOVPWSWCAVQWTUPUSUTUQURVAVBVNVIBNFZLWBWMVCVNVI
+      XAVIVMVDVNXAABVEJFZVNVJXAXBLWRABVFUKUHUMWABCDUDEVGUKVH $.
+  $}
+
+  ${
+    $d b p $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $( A set definable by a Sigma-1 formula is a set of assignments.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setss $p |- ( S e. ( W Sigma1Setn N ) -> S C_ ( ( Base ` W ) ^m
+        NN0 ) ) $=
+      ( csigma1setn co wcel vp cv csigma1n wbr cfsh cfv wceq wa vb cn0 c0g csn
+      cxp csatn cbs cmap crab wex wss id cvv wb sigma1setelcl syl sigma1setel
+      mpbid ssrab2 sseq1 mpbiri adantl exlimiv ) ACBDEFZBGHZIJUSKLUSMNZAOHPCQLR
+      SUSCTLLJZOCUALPUBEZUCZMZNZGUDZAVBUEZURURVFURUFZURCUGFBPFNZURVFUHURURVIVHA
+      BCUIUJABUGCGOUKUJULVEVGGVDVGUTVDVGVCVBUEVAOVBUMAVCVBUNUOUPUQUJ $.
+  $}
+
+  ${
+    $d b p $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $( A set definable by a bounded formula is definable by a Sigma-1
+       formula, by ~ sigma1nd0 .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sigma1setd0 $p |- ( S e. ( W Delta0Setn N ) -> S e. ( W Sigma1Setn N )
+        ) $=
+      ( cdelta0setn co wcel csigma1setn vp cv csigma1n wbr cfsh cfv wceq wa vb
+      cn0 c0g csn cxp csatn cbs cmap crab wex cdelta0n id cvv wb delta0setelcl
+      syl delta0setel mpbid sigma1nd0 anim1i eximi sigma1setel mpbird ) ACBDEFZ
+      ACBGEFZBHIZJKZVALMVANZOZAPIQCRMSTVACUAMMKPCUBMQUCEUDNZOZHUEZUSBVAUFKZVCOZ
+      VEOZHUEZVGUSUSVKUSUGZUSCUHFBQFOZUSVKUIUSUSVMVLABCUJUKZABUHCHPULUKUMVJVFHV
+      IVDVEVHVBVCVABUNUOUOUPUKUSVMUTVGUIVNABUHCHPUQUKUR $.
+  $}
+
+  ${
+    $d s N $.
+    $d s W $.
+    $( The sets definable by bounded formulas are definable by Sigma-1
+       formulas.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1setd0ss $p |- ( W Delta0Setn N ) C_ ( W Sigma1Setn N ) $=
+      ( vs cdelta0setn co csigma1setn cv sigma1setd0 ssriv ) CBADEBAFECGABHI $.
+  $}
+
+  ${
+    $d b c p $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $( Elimination rule for ` Delta0Setn ` :  a definable set is
+       characterized among the assignments by a bounded formula of level ` N `
+       without free variables.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    delta0setelim $p |- ( S e. ( W Delta0Setn N ) -> E. p ( ( N Delta0n p
+        /\ ( FSh ` p ) = p ) /\ A. c e. ( ( Base ` W ) ^m NN0 ) ( c e. S <-> c
+        ( ( Satn ` W ) ` p ) ( NN0 X. { ( 0g ` W ) } ) ) ) ) $=
+      ( cdelta0setn co wcel cv cdelta0n wbr cfsh cfv wceq wa vb cn0 c0g csn cxp
+      csatn cbs cmap crab wex wb wral id cvv delta0setelcl syl delta0setel
+      mpbid adantr eleq2d breq1 elrab bitrdi simpr biantrurd bitr4d ralrimiva
+      anim2i eximi ) ACBFGHZBDIZJKVFLMVFNOZAPIZQCRMSTZVFCUAMMZKZPCUBMQUCGZUDZNZ
+      OZDUEZVGEIZAHZVQVIVJKZUFZEVLUGZOZDUEVEVEVPVEUHZVECUIHBQHOZVEVPUFVEVEWDWCA
+      BCUJUKABUICDPULUKUMVOWBDVNWAVGVNVTEVLVNVQVLHZOZVRWEVSOZVSWFVRVQVMHWGWFAVM
+      VQVNVNWEVNUHUNUOVKVSPVQVLVHVQVIVJUPUQURWFWEVSVNWEUSUTVAVBVCVDUK $.
+  $}
+
+  ${
+    $d b N $.
+    $d b P $.
+    $d b S $.
+    $d b V $.
+    $d b W $.
+    $( Introduction rule for ` Delta0Setn ` :  a set of assignments is
+       definable if the assignments in it are those that satisfy a bounded
+       formula of level ` N ` without free variables.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setig2 $p |- ( ( W e. V /\ ( N Delta0n P /\ ( FSh ` P ) = P ) /\
+        ( S C_ ( ( Base ` W ) ^m NN0 ) /\ A. b e. ( ( Base ` W ) ^m NN0 ) ( b
+        e. S <-> b ( ( Satn ` W ) ` P ) ( NN0 X. { ( 0g ` W ) } ) ) ) ) -> S e.
+        ( W Delta0Setn N ) ) $=
+      ( wcel cdelta0n wbr cfsh cfv wceq wa cbs cn0 cmap co wss cv c0g csn cxp
+      csatn wb wral w3a crab cdelta0setn cin simp3 simpld sseqin2 sylib eqcomd
+      dfin5 a1i eqtrd simprd rabbi simp1 simp2 jca delta0setig syl eqeltrd ) ED
+      GZCAHIAJKALMZBENKOPQZRZFSZBGZVJOETKUAUBAEUCKKIZUDFVHUEZMZUFZBVLFVHUGZECUH
+      QZVOBVKFVHUGZVPVOBVHBUIZVRVOVSBVOVIVSBLVOVIVMVFVGVNUJZUKBVHULUMUNVSVRLVOF
+      VHBUOUPUQVOVMVRVPLVOVIVMVTURVKVLFVHUSUMUQVOVFVGMVPVQGVOVFVGVFVGVNUTVFVGVN
+      VAVBACDEFVCVDVE $.
+  $}
+
+  ${
+    $d b c p $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $( Elimination rule for ` Sigma1Setn ` :  a definable set is
+       characterized among the assignments by a Sigma-1 formula of level ` N `
+       without free variables.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sigma1setelim $p |- ( S e. ( W Sigma1Setn N ) -> E. p ( ( N Sigma1n p
+        /\ ( FSh ` p ) = p ) /\ A. c e. ( ( Base ` W ) ^m NN0 ) ( c e. S <-> c
+        ( ( Satn ` W ) ` p ) ( NN0 X. { ( 0g ` W ) } ) ) ) ) $=
+      ( csigma1setn co wcel cv csigma1n wbr cfsh cfv wceq wa vb cn0 c0g csn cxp
+      csatn cbs cmap crab wex wb wral id cvv sigma1setelcl syl sigma1setel
+      mpbid adantr eleq2d breq1 elrab bitrdi simpr biantrurd bitr4d ralrimiva
+      anim2i eximi ) ACBFGHZBDIZJKVFLMVFNOZAPIZQCRMSTZVFCUAMMZKZPCUBMQUCGZUDZNZ
+      OZDUEZVGEIZAHZVQVIVJKZUFZEVLUGZOZDUEVEVEVPVEUHZVECUIHBQHOZVEVPUFVEVEWDWCA
+      BCUJUKABUICDPULUKUMVOWBDVNWAVGVNVTEVLVNVQVLHZOZVRWEVSOZVSWFVRVQVMHWGWFAVM
+      VQVNVNWEVNUHUNUOVKVSPVQVLVHVQVIVJUPUQURWFWEVSVNWEUSUTVAVBVCVDUK $.
+  $}
+
+  ${
+    $d b N $.
+    $d b P $.
+    $d b S $.
+    $d b V $.
+    $d b W $.
+    $( Introduction rule for ` Sigma1Setn ` :  a set of assignments is
+       definable if the assignments in it are those that satisfy a Sigma-1
+       formula of level ` N ` without free variables.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setig2 $p |- ( ( W e. V /\ ( N Sigma1n P /\ ( FSh ` P ) = P ) /\
+        ( S C_ ( ( Base ` W ) ^m NN0 ) /\ A. b e. ( ( Base ` W ) ^m NN0 ) ( b
+        e. S <-> b ( ( Satn ` W ) ` P ) ( NN0 X. { ( 0g ` W ) } ) ) ) ) -> S e.
+        ( W Sigma1Setn N ) ) $=
+      ( wcel csigma1n wbr cfsh cfv wceq wa cbs cn0 cmap co wss cv c0g csn cxp
+      csatn wb wral w3a crab csigma1setn cin simp3 simpld sseqin2 sylib eqcomd
+      dfin5 a1i eqtrd simprd rabbi simp1 simp2 jca sigma1setig syl eqeltrd ) ED
+      GZCAHIAJKALMZBENKOPQZRZFSZBGZVJOETKUAUBAEUCKKIZUDFVHUEZMZUFZBVLFVHUGZECUH
+      QZVOBVKFVHUGZVPVOBVHBUIZVRVOVSBVOVIVSBLVOVIVMVFVGVNUJZUKBVHULUMUNVSVRLVOF
+      VHBUOUPUQVOVMVRVPLVOVIVMVTURVKVLFVHUSUMUQVOVFVGMVPVQGVOVFVGVFVGVNUTVFVGVN
+      VAVBACDEFVCVDVE $.
+  $}
+
+  ${
+    $d f i m $.
+    $d f A $.
+    $d f N $.
+    $d i A $.
+    $d i N $.
+    $d m A $.
+    $d m N $.
+    $( Lemma for ~ delta0setlvlf :  membership in the class of bounded
+       formulas that are bounded formulas of every higher level.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setlvlel $p |- ( <. N , A >. e. ( { <. i , f >. | A. m e. ( ZZ>=
+        ` i ) m Delta0n f } i^i Delta0n ) <-> ( N Delta0n A /\ A. m e. ( ZZ>= `
+        N ) m Delta0n A ) ) $=
+      ( cop cv cdelta0n wbr cuz cfv wral copab cin wcel wa elin df-br bicomi
+      anbi2i ancom 3bitri cvv wb delta0nrel brrelex12i wceq id fveq2d biidd
+      raleqbidv eqidd breq12d ralbidv opelopabg syl pm5.32i bitri ) EAFZDGZBGZH
+      IZDCGZJKZLZCBMZHNOZEAHIZUSVFOZPZVHUTAHIZDEJKZLZPVGVIUSHOZPVIVHPVJUSVFHQVN
+      VHVIVHVNEAHRSTVIVHUAUBVHVIVMVHEUCOAUCOPVIVMUDEAHUEUFVEVBDVLLVMCBEAUCUCVCE
+      UGZVBVBDVDVLVOVCEJVOUHUIVOVBUJUKVAAUGZVBVKDVLVPUTUTVAAHVPUTULVPUHUMUNUOUP
+      UQUR $.
+  $}
+
+  ${
+    $d f i j m n p q t x y $.
+    $( Lemma for ~ delta0setlvlf :  the bounded formulas that are bounded
+       formulas of every higher level satisfy the closure condition of ~
+       df-delta0n .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    delta0setlvlcl $p |- A. n e. NN0 ( ( A. x e. ( STerm ` n ) A. y e. (
+        STerm ` n ) ( ( <. n , ( x =n y ) >. e. ( { <. i , f >. | A. m e. (
+        ZZ>= ` i ) m Delta0n f } i^i Delta0n ) /\ <. n , ( x =/=n y ) >. e. ( {
+        <. i , f >. | A. m e. ( ZZ>= ` i ) m Delta0n f } i^i Delta0n ) ) /\ (
+        <. n , ( x <n y ) >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m
+        Delta0n f } i^i Delta0n ) /\ <. n , ( x -.<n y ) >. e. ( { <. i , f >.
+        | A. m e. ( ZZ>= ` i ) m Delta0n f } i^i Delta0n ) ) ) /\ ( <. n , T.n
+        >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m Delta0n f } i^i Delta0n
+        ) /\ <. n , F.n >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m Delta0n
+        f } i^i Delta0n ) ) ) /\ A. p A. q ( ( <. n , p >. e. ( { <. i , f >. |
+        A. m e. ( ZZ>= ` i ) m Delta0n f } i^i Delta0n ) /\ <. n , q >. e. ( {
+        <. i , f >. | A. m e. ( ZZ>= ` i ) m Delta0n f } i^i Delta0n ) ) -> (
+        <. n , ( p /\n q ) >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m
+        Delta0n f } i^i Delta0n ) /\ <. n , ( p \/n q ) >. e. ( { <. i , f >. |
+        A. m e. ( ZZ>= ` i ) m Delta0n f } i^i Delta0n ) ) ) /\ A. t e. ( STerm
+        ` n ) A. p ( <. ( n + 1 ) , p >. e. ( { <. i , f >. | A. m e. ( ZZ>= `
+        i ) m Delta0n f } i^i Delta0n ) -> ( <. n , ( A.n ` ( ( ( BVar ` 0 )
+        -.<n ( TBSh ` t ) ) \/n p ) ) >. e. ( { <. i , f >. | A. m e. ( ZZ>= `
+        i ) m Delta0n f } i^i Delta0n ) /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n (
+        TBSh ` t ) ) /\n p ) ) >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m
+        Delta0n f } i^i Delta0n ) ) ) ) $=
+      ( cv ceqn co cop cdelta0n wbr cuz cfv wral copab cin wcel cnen wa cltn
+      cnltn csterm ctopn0 cbotn0 cann corn wi wal c1 caddc cc0 cbvar ctbsh caln
+      cexn w3a cn0 simpr adantr jca delta0neq syl wss id stermmono sseldd
+      ralrimiva wb delta0setlvlel a1i mpbird delta0nne delta0nlt delta0nnlt
+      delta0ntop eluznn0 delta0nbot simpld mpbid simprd delta0nan vj wceq eqidd
+      breq12d cbvralvw sylib rspcv sylc delta0nor ex alrimivv delta0nbal 3jca
+      simp1 simp2 eluzp1p1 simp3 delta0nbex alrimiv rgen ) GJZAJZBJZKLZMFJZDJNO
+      FEJPQREDSNTZUAZXFXGXHUBLZMXKUAZUCZXFXGXHUDLZMXKUAZXFXGXHUELZMXKUAZUCZUCZB
+      XFUFQZRZAYBRZXFUGMXKUAZXFUHMXKUAZUCZUCZXFIJZMXKUAZXFHJZMXKUAZUCZXFYIYKUIL
+      ZMXKUAZXFYIYKUJLZMXKUAZUCZUKZHULIULZXFUMUNLZYIMXKUAZXFUOUPQZCJZUQQZUELYIU
+      JLURQZMXKUAZXFUUCUUEUDLYIUILUSQZMXKUAZUCZUKZIULZCYBRZUTGVAXFVAUAZYHYTUUMU
+      UNYDYGUUNYCAYBUUNXGYBUAZUCZYABYBUUPXHYBUAZUCZXOXTUURXLXNUURXLXFXINOZXJXIN
+      OZFXFPQZRZUCZUURUUSUVBUURUUOUUQUCZUUSUURUUOUUQUUPUUOUUQUUNUUOVBVCZUUPUUQV
+      BZVDZXGXHXFVEVFUURUUTFUVAUURXJUVAUAZUCZXGXJUFQZUAZXHUVJUAZUCZUUTUVIUVKUVL
+      UVIYBUVJXGUVIUUNUVHUCZYBUVJVGZUVIUUNUVHUURUUNUVHUUPUUNUUQUUNUUNUUOUUNVHZV
+      CVCVCUURUVHVBVDXJXFVIZVFZUURUUOUVHUVEVCVJUVIYBUVJXHUVRUURUUQUVHUVFVCVJVDZ
+      XGXHXJVEVFVKVDXLUVCVLUURXIDEFXFVMVNVOUURXNXFXMNOZXJXMNOZFUVARZUCZUURUVTUW
+      BUURUVDUVTUVGXGXHXFVPVFUURUWAFUVAUVIUVMUWAUVSXGXHXJVPVFVKVDXNUWCVLUURXMDE
+      FXFVMVNVOVDUURXQXSUURXQXFXPNOZXJXPNOZFUVARZUCZUURUWDUWFUURUVDUWDUVGXGXHXF
+      VQVFUURUWEFUVAUVIUVMUWEUVSXGXHXJVQVFVKVDXQUWGVLUURXPDEFXFVMVNVOUURXSXFXRN
+      OZXJXRNOZFUVARZUCZUURUWHUWJUURUVDUWHUVGXGXHXFVRVFUURUWIFUVAUVIUVMUWIUVSXG
+      XHXJVRVFVKVDXSUWKVLUURXRDEFXFVMVNVOVDVDVKVKUUNYEYFUUNYEXFUGNOZXJUGNOZFUVA
+      RZUCZUUNUWLUWNUUNUUNUWLUVPXFVSVFUUNUWMFUVAUVNXJVAUAZUWMUVNUVNUWPUVNUUNUVH
+      UUNUUNUVHUVPVCUUNUVHVBVDXJXFVTVFZXJVSVFVKVDYEUWOVLUUNUGDEFXFVMVNVOUUNYFXF
+      UHNOZXJUHNOZFUVARZUCZUUNUWRUWTUUNUUNUWRUVPXFWAVFUUNUWSFUVAUVNUWPUWSUWQXJW
+      AVFVKVDYFUXAVLUUNUHDEFXFVMVNVOVDVDUUNYSIHUUNYMYRUUNYMUCZYOYQUXBYOXFYNNOZX
+      JYNNOZFUVARZUCZUXBUXCUXEUXBXFYINOZXFYKNOZUCZUXCUXBUXGUXHUXBUXGXJYINOZFUVA
+      RZUXBYJUXGUXKUCZUXBYJYLUUNYMVBZWBYJUXLVLUXBYIDEFXFVMVNWCZWBUXBUXHXJYKNOZF
+      UVARZUXBYLUXHUXPUCZUXBYJYLUXMWDYLUXQVLUXBYKDEFXFVMVNWCZWBVDZYIYKXFWEVFUXB
+      UUNWFJZYINOZWFUVARZUXTYKNOZWFUVARZUCZUCZUXEUXBUUNUYEUUNUUNYMUVPVCUXBUYBUY
+      DUXBUXKUYBUXBUXGUXKUXNWDUXJUYAFWFUVAXJUXTWGZXJUXTYIYINUYGVHZUYGYIWHWIZWJW
+      KUXBUXPUYDUXBUXHUXPUXRWDUXOUYCFWFUVAUYGXJUXTYKYKNUYHUYGYKWHWIWJWKVDVDZUYF
+      UXDFUVAUYFUVHUCZUXJUXOUCZUXDUYKUXJUXOUYKUVHUYBUXJUYFUVHVBZUYFUYBUVHUYFUYB
+      UYDUUNUYEVBZWBVCUYAUXJWFXJUVAUXTXJWGZUXTXJYIYINUYOVHZUYOYIWHWIWLWMUYKUVHU
+      YDUXOUYMUYFUYDUVHUYFUYBUYDUYNWDVCUYCUXOWFXJUVAUYOUXTXJYKYKNUYPUYOYKWHWIWL
+      WMVDZYIYKXJWEVFVKVFVDYOUXFVLUXBYNDEFXFVMVNVOUXBYQXFYPNOZXJYPNOZFUVARZUCZU
+      XBUYRUYTUXBUXIUYRUXSYIYKXFWNVFUXBUYFUYTUYJUYFUYSFUVAUYKUYLUYSUYQYIYKXJWNV
+      FVKVFVDYQVUAVLUXBYPDEFXFVMVNVOVDWOWPUUNUULCYBUUNUUDYBUAZUCZUUKIVUCUUBUUJV
+      UCUUBUCZUUGUUIVUDUUGXFUUFNOZXJUUFNOZFUVARZUCZVUDVUEVUGVUDVUBUUAYINOZUCZVU
+      EVUDVUBVUIVUCVUBUUBUUNVUBVBVCZVUDVUIUXJFUUAPQZRZVUDUUBVUIVUMUCZVUCUUBVBUU
+      BVUNVLVUDYIDEFUUAVMVNWCZWBVDZYIUUDXFWQVFVUDUUNVUBUYAWFVULRZUTZVUGVUDUUNVU
+      BVUQVUCUUNUUBUUNUUNVUBUVPVCVCVUKVUDVUMVUQVUDVUIVUMVUOWDUXJUYAFWFVULUYIWJW
+      KWRZVURVUFFUVAVURUVHUCZUUDUVJUAZXJUMUNLZYINOZUCZVUFVUTVVAVVCVUTYBUVJUUDVU
+      TUVNUVOVUTUUNUVHVURUUNUVHUUNVUBVUQWSVCVURUVHVBZVDUVQVFVURVUBUVHUUNVUBVUQW
+      TVCVJVUTVVBVULUAZVUQVVCVUTUVHVVFVVEXFXJXAVFVURVUQUVHUUNVUBVUQXBVCUYAVVCWF
+      VVBVULUXTVVBWGZUXTVVBYIYINVVGVHVVGYIWHWIWLWMVDZYIUUDXJWQVFVKVFVDUUGVUHVLV
+      UDUUFDEFXFVMVNVOVUDUUIXFUUHNOZXJUUHNOZFUVARZUCZVUDVVIVVKVUDVUJVVIVUPYIUUD
+      XFXCVFVUDVURVVKVUSVURVVJFUVAVUTVVDVVJVVHYIUUDXJXCVFVKVFVDUUIVVLVLVUDUUHDE
+      FXFVMVNVOVDWOXDVKWRXE $.
+  $}
+
+  ${
+    $d f i m n p q t x y $.
+    $d f A $.
+    $d f K $.
+    $d f N $.
+    $d i A $.
+    $d i K $.
+    $d i N $.
+    $d m A $.
+    $d m K $.
+    $d m N $.
+    $d n A $.
+    $d n K $.
+    $d n N $.
+    $d p A $.
+    $d p K $.
+    $d p N $.
+    $d q A $.
+    $d q K $.
+    $d q N $.
+    $d t A $.
+    $d t K $.
+    $d t N $.
+    $d x A $.
+    $d x K $.
+    $d x N $.
+    $d y A $.
+    $d y K $.
+    $d y N $.
+    $( A bounded formula of level ` N ` is a bounded formula of every higher
+       level ` K ` .  Proved by rule induction ~ delta0nind2 .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setlvlf $p |- ( ( N Delta0n A /\ K e. ( ZZ>= ` N ) ) -> K Delta0n
+        A ) $=
+      ( cdelta0n wbr cuz cfv wcel wa vm cv wral simpr cop vf vi copab cin vn vx
+      vy ceqn co cnen cltn cnltn csterm ctopn0 cbotn0 vp vq cann corn wi wal c1
+      caddc cc0 cbvar vt ctbsh caln cexn w3a cn0 wss delta0setlvlcl a1i
+      delta0nind2 syl simpl df-br sylib sseldd jca elin sylibr wb
+      delta0setlvlel mpbid simprd wceq id eqidd breq12d rspcv sylc ) CADEZBCFGZ
+      HZIZWJJKZADEZJWILZBADEZWHWJMWKWHWNWKCANZWLOKDEJPKFGLPOQZDRZHZWHWNIZWKWPWQ
+      HZWPDHZIWSWKXAXBWKDWQWPWKSKZTKZUAKZUBUCNWRHXCXDXEUDUCNWRHIXCXDXEUEUCNWRHX
+      CXDXEUFUCNWRHIIUAXCUGGZLTXFLXCUHNWRHXCUINWRHIIXCUJKZNWRHXCUKKZNWRHIXCXGXH
+      ULUCNWRHXCXGXHUMUCNWRHIUNUKUOUJUOXCUPUQUCXGNWRHXCURUSGZUTKVAGZUFUCXGUMUCV
+      BGNWRHXCXIXJUEUCXGULUCVCGNWRHIUNUJUOUTXFLVDSVELZDWQVFXKWKTUAUTOPJSUKUJVGV
+      HTUAUTWQSUKUJVIVJWKWHXBWHWJVKCADVLVMZVNXLVOWPWQDVPVQWSWTVRWKAOPJCVSVHVTWA
+      WMWOJBWIWLBWBZWLBAADXMWCXMAWDWEWFWG $.
+  $}
+
+  ${
+    $d f i m $.
+    $d f A $.
+    $d f N $.
+    $d i A $.
+    $d i N $.
+    $d m A $.
+    $d m N $.
+    $( Lemma for ~ sigma1setlvlf :  membership in the class of Sigma-1
+       formulas that are Sigma-1 formulas of every higher level.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setlvlel $p |- ( <. N , A >. e. ( { <. i , f >. | A. m e. ( ZZ>=
+        ` i ) m Sigma1n f } i^i Sigma1n ) <-> ( N Sigma1n A /\ A. m e. ( ZZ>= `
+        N ) m Sigma1n A ) ) $=
+      ( cop cv csigma1n wbr cuz cfv wral copab cin wcel wa elin df-br bicomi
+      anbi2i ancom 3bitri cvv wb sigma1nrel brrelex12i wceq id fveq2d biidd
+      raleqbidv eqidd breq12d ralbidv opelopabg syl pm5.32i bitri ) EAFZDGZBGZH
+      IZDCGZJKZLZCBMZHNOZEAHIZUSVFOZPZVHUTAHIZDEJKZLZPVGVIUSHOZPVIVHPVJUSVFHQVN
+      VHVIVHVNEAHRSTVIVHUAUBVHVIVMVHEUCOAUCOPVIVMUDEAHUEUFVEVBDVLLVMCBEAUCUCVCE
+      UGZVBVBDVDVLVOVCEJVOUHUIVOVBUJUKVAAUGZVBVKDVLVPUTUTVAAHVPUTULVPUHUMUNUOUP
+      UQUR $.
+  $}
+
+  ${
+    $d f i j m n p q t $.
+    $( Lemma for ~ sigma1setlvlf :  the Sigma-1 formulas that are Sigma-1
+       formulas of every higher level satisfy the closure condition of ~
+       df-sigma1n .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sigma1setlvlcl $p |- A. n e. NN0 ( ( A. p ( n Delta0n p -> <. n , p >.
+        e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m Sigma1n f } i^i Sigma1n ) )
+        /\ A. p ( <. ( n + 1 ) , p >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i )
+        m Sigma1n f } i^i Sigma1n ) -> <. n , ( E.n ` p ) >. e. ( { <. i , f >.
+        | A. m e. ( ZZ>= ` i ) m Sigma1n f } i^i Sigma1n ) ) ) /\ A. p A. q ( (
+        <. n , p >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m Sigma1n f } i^i
+        Sigma1n ) /\ <. n , q >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m
+        Sigma1n f } i^i Sigma1n ) ) -> ( <. n , ( p /\n q ) >. e. ( { <. i , f
+        >. | A. m e. ( ZZ>= ` i ) m Sigma1n f } i^i Sigma1n ) /\ <. n , ( p \/n
+        q ) >. e. ( { <. i , f >. | A. m e. ( ZZ>= ` i ) m Sigma1n f } i^i
+        Sigma1n ) ) ) /\ A. t e. ( STerm ` n ) A. p ( <. ( n + 1 ) , p >. e. (
+        { <. i , f >. | A. m e. ( ZZ>= ` i ) m Sigma1n f } i^i Sigma1n ) -> (
+        <. n , ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` t ) ) \/n p ) ) >. e. ( {
+        <. i , f >. | A. m e. ( ZZ>= ` i ) m Sigma1n f } i^i Sigma1n ) /\ <. n
+        , ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` t ) ) /\n p ) ) >. e. ( { <. i ,
+        f >. | A. m e. ( ZZ>= ` i ) m Sigma1n f } i^i Sigma1n ) ) ) ) $=
+      ( cv cdelta0n wbr cop csigma1n cuz cfv wral copab cin wcel wi wal c1
+      caddc co cexn wa cann corn cc0 cbvar ctbsh cnltn caln cltn csterm w3a cn0
+      simpr sigma1nd0 syl adantr jca delta0setlvlf ralrimiva wb sigma1setlvlel
+      a1i mpbird ex alrimiv id mpbid simpld sigma1nexn vj simprd wceq eqidd
+      breq12d cbvralvw sylib simpl eluznn0 eluzp1p1 rspcv sylc sigma1nan
+      sigma1nor alrimivv sigma1nbal 3jca wss simp1 stermmono simp2 sseldd simp3
+      sigma1nbex rgen ) EHZGHZIJZWSWTKDHZBHLJDCHMNOCBPLQZRZSZGTZWSUAUBUCZWTKXCR
+      ZWSWTUDNZKXCRZSZGTZUEZXDWSFHZKXCRZUEZWSWTXNUFUCZKXCRZWSWTXNUGUCZKXCRZUEZS
+      ZFTGTZXHWSUHUINZAHZUJNZUKUCWTUGUCULNZKXCRZWSYDYFUMUCWTUFUCUDNZKXCRZUEZSZG
+      TZAWSUNNZOZUOEUPWSUPRZXMYCYOYPXFXLYPXEGYPXAXDYPXAUEZXDWSWTLJZXBWTLJZDWSMN
+      ZOZUEZYQYRUUAYQXAYRYPXAUQZWTWSURUSYQYSDYTYQXBYTRZUEZXBWTIJZYSUUEXAUUDUEUU
+      FUUEXAUUDYQXAUUDUUCUTYQUUDUQVAWTXBWSVBUSWTXBURUSVCVAXDUUBVDZYQWTBCDWSVEZV
+      FVGVHVIYPXKGYPXHXJYPXHUEZXJWSXILJZXBXILJZDYTOZUEZUUIUUJUULUUIYPXGWTLJZUEU
+      UJUUIYPUUNYPYPXHYPVJZUTZUUIUUNYSDXGMNZOZUUIXHUUNUURUEZYPXHUQXHUUSVDZUUIWT
+      BCDXGVEZVFVKZVLVAWTWSVMUSUUIYPVNHZWTLJZVNUUQOZUEZUULUUIYPUVEUUPUUIUURUVEU
+      UIUUNUURUVBVOYSUVDDVNUUQXBUVCVPZXBUVCWTWTLUVGVJZUVGWTVQVRZVSZVTVAUVFUUKDY
+      TUVFUUDUEZXBUPRZXBUAUBUCZWTLJZUEUUKUVKUVLUVNUVKYPUUDUEZUVLUVKYPUUDUVFYPUU
+      DYPUVEWAUTUVFUUDUQZVAXBWSWBUSUVKUVMUUQRZUVEUVNUVKUUDUVQUVPWSXBWCZUSUVFUVE
+      UUDYPUVEUQUTUVDUVNVNUVMUUQUVCUVMVPZUVCUVMWTWTLUVSVJUVSWTVQVRWDZWEVAWTXBVM
+      USVCUSVAXJUUMVDUUIXIBCDWSVEVFVGVHVIVAYPYBGFYPXPYAYPXPUEZXRXTUWAXRWSXQLJZX
+      BXQLJZDYTOZUEZUWAUWBUWDUWAYRWSXNLJZUEZUWBUWAYRUWFUWAYRUUAUWAXDUUBUWAXDXOY
+      PXPUQZVLUUGUWAUUHVFVKZVLUWAUWFXBXNLJZDYTOZUWAXOUWFUWKUEZUWAXDXOUWHVOXOUWL
+      VDUWAXNBCDWSVEVFVKZVLVAZWTXNWSWFUSUWAYPUVDVNYTOZUVCXNLJZVNYTOZUEZUEZUWDUW
+      AYPUWRYPYPXPUUOUTUWAUWOUWQUWAUUAUWOUWAYRUUAUWIVOYSUVDDVNYTUVIVSVTUWAUWKUW
+      QUWAUWFUWKUWMVOUWJUWPDVNYTUVGXBUVCXNXNLUVHUVGXNVQVRVSVTVAVAZUWSUWCDYTUWSU
+      UDUEZYSUWJUEZUWCUXAYSUWJUXAUUDUWOYSUWSUUDUQZUWSUWOUUDUWSUWOUWQYPUWRUQZVLU
+      TUVDYSVNXBYTUVCXBVPZUVCXBWTWTLUXEVJZUXEWTVQVRWDWEUXAUUDUWQUWJUXCUWSUWQUUD
+      UWSUWOUWQUXDVOUTUWPUWJVNXBYTUXEUVCXBXNXNLUXFUXEXNVQVRWDWEVAZWTXNXBWFUSVCU
+      SVAXRUWEVDUWAXQBCDWSVEVFVGUWAXTWSXSLJZXBXSLJZDYTOZUEZUWAUXHUXJUWAUWGUXHUW
+      NWTXNWSWGUSUWAUWSUXJUWTUWSUXIDYTUXAUXBUXIUXGWTXNXBWGUSVCUSVAXTUXKVDUWAXSB
+      CDWSVEVFVGVAVHWHYPYMAYNYPYEYNRZUEZYLGUXMXHYKUXMXHUEZYHYJUXNYHWSYGLJZXBYGL
+      JZDYTOZUEZUXNUXOUXQUXNUXLUUNUEZUXOUXNUXLUUNUXMUXLXHYPUXLUQUTZUXNUUNUURUXN
+      XHUUSUXMXHUQUUTUXNUVAVFVKZVLVAZWTYEWSWIUSUXNYPUXLUVEUOZUXQUXNYPUXLUVEUXMY
+      PXHYPYPUXLUUOUTUTUXTUXNUURUVEUXNUUNUURUYAVOUVJVTWJZUYCUXPDYTUYCUUDUEZYEXB
+      UNNZRZUVNUEZUXPUYEUYGUVNUYEYNUYFYEUYEUVOYNUYFWKUYEYPUUDUYCYPUUDYPUXLUVEWL
+      UTUYCUUDUQZVAXBWSWMUSUYCUXLUUDYPUXLUVEWNUTWOUYEUVQUVEUVNUYEUUDUVQUYIUVRUS
+      UYCUVEUUDYPUXLUVEWPUTUVTWEVAZWTYEXBWIUSVCUSVAYHUXRVDUXNYGBCDWSVEVFVGUXNYJ
+      WSYILJZXBYILJZDYTOZUEZUXNUYKUYMUXNUXSUYKUYBWTYEWSWQUSUXNUYCUYMUYDUYCUYLDY
+      TUYEUYHUYLUYJWTYEXBWQUSVCUSVAYJUYNVDUXNYIBCDWSVEVFVGVAVHVIVCWJWR $.
+  $}
+
+  ${
+    $d f i m n p q t $.
+    $d f A $.
+    $d f K $.
+    $d f N $.
+    $d i A $.
+    $d i K $.
+    $d i N $.
+    $d m A $.
+    $d m K $.
+    $d m N $.
+    $d n A $.
+    $d n K $.
+    $d n N $.
+    $d p A $.
+    $d p K $.
+    $d p N $.
+    $d q A $.
+    $d q K $.
+    $d q N $.
+    $d t A $.
+    $d t K $.
+    $d t N $.
+    $( A Sigma-1 formula of level ` N ` is a Sigma-1 formula of every higher
+       level ` K ` .  Proved by rule induction ~ sigma1nind2 .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setlvlf $p |- ( ( N Sigma1n A /\ K e. ( ZZ>= ` N ) ) -> K Sigma1n
+        A ) $=
+      ( csigma1n wbr cuz cfv wcel wa vm cv wral simpr cop vf vi copab cin vn vp
+      cdelta0n wi wal c1 caddc co cexn vq cann corn cc0 cbvar vt ctbsh cnltn
+      caln cltn csterm w3a cn0 wss sigma1setlvlcl a1i sigma1nind2 syl simpl
+      df-br sylib sseldd jca elin sylibr wb sigma1setlvlel mpbid simprd wceq id
+      eqidd breq12d rspcv sylc ) CADEZBCFGZHZIZWEJKZADEZJWDLZBADEZWCWEMWFWCWIWF
+      CANZWGOKDEJPKFGLPOQZDRZHZWCWIIZWFWKWLHZWKDHZIWNWFWPWQWFDWLWKWFSKZTKZUAEWR
+      WSNWMHZUBTUCWRUDUEUFWSNWMHZWRWSUGGNWMHUBTUCIWTWRUHKZNWMHIWRWSXBUIUFNWMHWR
+      WSXBUJUFNWMHIUBUHUCTUCXAWRUKULGZUMKUNGZUOUFWSUJUFUPGNWMHWRXCXDUQUFWSUIUFU
+      GGNWMHIUBTUCUMWRURGLUSSUTLZDWLVAXEWFUMOPJSUHTVBVCUMWLSUHTVDVEWFWCWQWCWEVF
+      CADVGVHZVIXFVJWKWLDVKVLWNWOVMWFAOPJCVNVCVOVPWHWJJBWDWGBVQZWGBAADXGVRXGAVS
+      VTWAWB $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k F $.
+    $d k L $.
+    $d k N $.
+    $d k R $.
+    $d k W $.
+    $( Semantics of a renaming of bound variables in a semiring:  the
+       renaming of a semiformula ` A ` by ` R ` , substituting ` ( BVar `` ( R
+       `` k ) ) ` for ` ( BVar `` k ) ` , holds for the bound assignment ` B `
+       exactly when ` A ` holds for ` ( B o. R ) ` , by ~ frewnsat and ~
+       tvalnbvar .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sigma1setsatren $p |- ( ( W e. SRing /\ R : NN0 --> ( 0 ..^ L ) /\ ( A
+        e. ( SForm ` N ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W
+        ) ^m NN0 ) ) ) ) -> ( B ( ( Satn ` W ) ` ( ( FRewn ` A ) ` ( BVar o. R
+        ) ) ) F <-> ( B o. R ) ( ( Satn ` W ) ` A ) F ) ) $=
+      ( csrg wcel cn0 cc0 cfzo co wf csform cfv cbs cmap wa w3a cbvar ccom
+      cfrewn csatn wbr vk cv ctvaln cmpt wb simp3 simpld csterm wi simp1 simp2
+      sigma1setbvf syl simprd 3jca frewnsat mpd wceq adantr simpr fvco3 syl2anc
+      fveq2d oveqd wss 0nn0 a1i fzossnn0 fss ffvelcdmd tvalnbvar eqtrd
+      mpteq2dva elmapi jca fcompt eqtr4d breq1d bitrd ) GHIZJKELMZCNZAFOPIZBGQP
+      ZJRMZIZDWJIZSZSZTZBDUACUBZAUCPPGUDPZPUEZUFJBDUFUGZWPPZGUHPZPZMZUIZDAWQPZU
+      EZBCUBZDXEUEWOWHWRXFUJZWOWHWMWEWGWNUKZULWOWEJEUMPWPNZWMTWHXHUNWOWEXJWMWEW
+      GWNUOZWOWGXJWEWGWNUPZCEUQURWOWHWMXIUSZUTABWPUFDEFGVAURVBWOXDXGDXEWOXDUFJW
+      SCPZBPZUIZXGWOUFJXCXOWOWSJIZSZXCBDXNUAPZXAPZMZXOXRXBXTBDXRWTXSXAXRWGXQWTX
+      SVCWOWGXQXLVDWOXQVEZJWFWSUACVFVGVHVIXRWEWMXNJIZTYAXOVCXRWEWMYCWOWEXQXKVDW
+      OWMXQXMVDXRJJWSCWOJJCNZXQWOWGWFJVJZYDXLWOKJIZYEYFWOVKVLKEVMURJWFJCVNVGZVD
+      YBVOUTXNBDHGVPURVQVRWOJWIBNZYDSXGXPVCWOYHYDWOWKYHWOWKWLXMULBWIJVSURYGVTUF
+      BCJJWIWAURWBWCWD $.
+  $}
+
+  ${
+    $d i A $.
+    $d i E $.
+    $d i F $.
+    $d i N $.
+    $d i P $.
+    $d i V $.
+    $d i W $.
+    $( Semantics of bounded quantifiers in any structure:  a bounded
+       universal quantifier holds exactly when the body holds for every ` i `
+       below the value of the bound, with ` i ` put in front of the bound
+       assignment, by ~ satnalb and ~ tvalnsbsh .  This generalizes ~ rznsalsat
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setalsat $p |- ( ( W e. V /\ ( E e. ( ( Base ` W ) ^m NN0 ) /\ F
+        e. ( ( Base ` W ) ^m NN0 ) ) /\ ( A e. ( STerm ` N ) /\ P e. ( SForm `
+        ( N + 1 ) ) ) ) -> ( E ( ( Satn ` W ) ` ( A.n ` ( ( ( BVar ` 0 ) -.<n (
+        TBSh ` A ) ) \/n P ) ) ) F <-> A. i e. ( Base ` W ) ( i ( lt ` W ) ( E
+        ( ( TValn ` W ) ` A ) F ) -> ( i Consn E ) ( ( Satn ` W ) ` P ) F ) ) )
+        $=
+      ( wcel cbs cfv cn0 cmap co wa csterm c1 caddc csform w3a cc0 cbvar ctbsh
+      cnltn corn caln csatn wbr cv cconsn wral ctvaln cplt wi wb simp1 wss
+      sformss a1i clt simp3 simpld stermdm syl nn0p1gt0 peano2nn0 0nn0 jca
+      stermbvar mpbird stermoptbshcl stermelnn0 3jca sformnlt simprd sseldd
+      sformor satnalb simp2 biantrurd bitr4d wn wo adantr satnorb satnnltb
+      simpr consncl wceq tvalnbvar consn0 eqtrd tvalnsbsh eqcomd breq12d notbid
+      bitrd orbi1d imor bitr4di ralbidva ) HGIZDHJKZLMNZIZEXDIZOZAFPKIZBFQRNZSK
+      ZIZOZTZDEUAUBKZAUCKZUDNZBUENZUFKHUGKZKUHZCUIZDUJNZEXQXRKUHZCXCUKZXTDEAHUL
+      KZKNZHUMKZUHZYAEBXRKUHZUNZCXCUKXMXSXGYCOZYCXMXBXQLIZOXSYJUOXMXBYKXBXGXLUP
+      ZXMXJLXQXJLUQXMXIURUSZXMXQXJIZXPXJIZXKOZXMYOXKXMYOXNXIPKZIZXOYQIZOZXMYRYS
+      XMYRUAXIUTUHZXMFLIZUUAXMXHUUBXMXHXKXBXGXLVAZVBZAFVCVDZFVEVDXMXILIZUALIZOY
+      RUUAUOXMUUFUUGXMUUBUUFUUEFVFVDZUUGXMVGUSZVHUAXIVIVDVJZXMXHYSUUDAFVKVDZVHX
+      MUUFXNLIZXOLIZTYOYTUOXMUUFUULUUMUUHXMYRUULUUJXNXIVLVDZXMYSUUMUUKXOXIVLVDZ
+      VMXNXOXIVNVDVJZXMXHXKUUCVOZVHXMUUFXPLIZBLIZTYNYPUOXMUUFUURUUSUUHXMXJLXPYM
+      UUPVPZXMXJLBYMUUQVPZVMXPBXIVQVDVJVPVHXQDEGHCVRVDXMXGYCXBXGXLVSZVTWAXMYBYI
+      CXCXMXTXCIZOZYBYGWBZYHWCZYIUVDYBYAEXPXRKUHZYHWCZUVFUVDXBUURUUSTYBUVHUOUVD
+      XBUURUUSXMXBUVCYLWDZXMUURUVCUUTWDXMUUSUVCUVAWDVMXPYABEGHWEVDUVDUVGUVEYHUV
+      DUVGYAEXNYDKNZYAEXOYDKNZYFUHZWBZUVEUVDUVGYAXDIZXFOZUVMOZUVMUVDXBUULUUMTUV
+      GUVPUOUVDXBUULUUMUVIXMUULUVCUUNWDXMUUMUVCUUOWDVMXNYAXOEGHWFVDUVDUVOUVMUVD
+      UVNXFUVDUVCXEOZUVNUVDUVCXEXMUVCWGZXMXEUVCXMXEXFUVBVBWDVHZXTDXCWHVDXMXFUVC
+      XMXEXFUVBVOWDVHZVTWAUVDUVLYGUVDUVJXTUVKYEYFUVDUVJUAYAKZXTUVDXBUVOUUGTUVJU
+      WAWIUVDXBUVOUUGUVIUVTXMUUGUVCUUIWDVMUAYAEGHWJVDUVDUVQUWAXTWIUVSXTDXCXDWKV
+      DWLUVDYEUVKUVDXBXGUVCXHOZTYEUVKWIUVDXBXGUWBUVIXMXGUVCUVBWDUVDUVCXHUVRXMXH
+      UVCUUDWDVHVMADEFGHXTWMVDWNWOWPWQWRWQYGYHWSWTXAWQ $.
+  $}
+
+  ${
+    $d i A $.
+    $d i E $.
+    $d i F $.
+    $d i N $.
+    $d i P $.
+    $d i V $.
+    $d i W $.
+    $( Semantics of bounded quantifiers in any structure:  a bounded
+       existential quantifier holds exactly when the body holds for some ` i `
+       below the value of the bound, with ` i ` put in front of the bound
+       assignment, by ~ satnexb and ~ tvalnsbsh .  This generalizes ~ rznsexsat
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setexsat $p |- ( ( W e. V /\ ( E e. ( ( Base ` W ) ^m NN0 ) /\ F
+        e. ( ( Base ` W ) ^m NN0 ) ) /\ ( A e. ( STerm ` N ) /\ P e. ( SForm `
+        ( N + 1 ) ) ) ) -> ( E ( ( Satn ` W ) ` ( E.n ` ( ( ( BVar ` 0 ) <n (
+        TBSh ` A ) ) /\n P ) ) ) F <-> E. i e. ( Base ` W ) ( i ( lt ` W ) ( E
+        ( ( TValn ` W ) ` A ) F ) /\ ( i Consn E ) ( ( Satn ` W ) ` P ) F ) ) )
+        $=
+      ( wcel cbs cfv cn0 cmap co wa csterm c1 caddc csform w3a cc0 cbvar ctbsh
+      cltn cann cexn csatn wbr cv cconsn wrex ctvaln cplt wb simp1 wss sformss
+      a1i clt simp3 simpld stermdm syl nn0p1gt0 peano2nn0 0nn0 jca stermbvar
+      mpbird stermoptbshcl stermelnn0 3jca sformlt simprd sseldd sforman
+      satnexb simp2 biantrurd bitr4d adantr satnanb satnltb simpr consncl wceq
+      tvalnbvar consn0 eqtrd tvalnsbsh eqcomd breq12d bitrd anbi1d rexbidva ) H
+      GIZDHJKZLMNZIZEWRIZOZAFPKIZBFQRNZSKZIZOZTZDEUAUBKZAUCKZUDNZBUENZUFKHUGKZK
+      UHZCUIZDUJNZEXKXLKUHZCWQUKZXNDEAHULKZKNZHUMKZUHZXOEBXLKUHZOZCWQUKXGXMXAXQ
+      OZXQXGWPXKLIZOXMYDUNXGWPYEWPXAXFUOZXGXDLXKXDLUPXGXCUQURZXGXKXDIZXJXDIZXEO
+      ZXGYIXEXGYIXHXCPKZIZXIYKIZOZXGYLYMXGYLUAXCUSUHZXGFLIZYOXGXBYPXGXBXEWPXAXF
+      UTZVAZAFVBVCZFVDVCXGXCLIZUALIZOYLYOUNXGYTUUAXGYPYTYSFVEVCZUUAXGVFURZVGUAX
+      CVHVCVIZXGXBYMYRAFVJVCZVGXGYTXHLIZXILIZTYIYNUNXGYTUUFUUGUUBXGYLUUFUUDXHXC
+      VKVCZXGYMUUGUUEXIXCVKVCZVLXHXIXCVMVCVIZXGXBXEYQVNZVGXGYTXJLIZBLIZTYHYJUNX
+      GYTUULUUMUUBXGXDLXJYGUUJVOZXGXDLBYGUUKVOZVLXJBXCVPVCVIVOVGXKDEGHCVQVCXGXA
+      XQWPXAXFVRZVSVTXGXPYCCWQXGXNWQIZOZXPXOEXJXLKUHZYBOZYCUURWPUULUUMTXPUUTUNU
+      URWPUULUUMXGWPUUQYFWAZXGUULUUQUUNWAXGUUMUUQUUOWAVLXJXOBEGHWBVCUURUUSYAYBU
+      URUUSXOEXHXRKNZXOEXIXRKNZXTUHZYAUURUUSXOWRIZWTOZUVDOZUVDUURWPUUFUUGTUUSUV
+      GUNUURWPUUFUUGUVAXGUUFUUQUUHWAXGUUGUUQUUIWAVLXHXOXIEGHWCVCUURUVFUVDUURUVE
+      WTUURUUQWSOZUVEUURUUQWSXGUUQWDZXGWSUUQXGWSWTUUPVAWAVGZXNDWQWEVCXGWTUUQXGW
+      SWTUUPVNWAVGZVSVTUURUVBXNUVCXSXTUURUVBUAXOKZXNUURWPUVFUUATUVBUVLWFUURWPUV
+      FUUAUVAUVKXGUUAUUQUUCWAVLUAXOEGHWGVCUURUVHUVLXNWFUVJXNDWQWRWHVCWIUURXSUVC
+      UURWPXAUUQXBOZTXSUVCWFUURWPXAUVMUVAXGXAUUQUUPWAUURUUQXBUVIXGXBUUQYRWAVGVL
+      ADEFGHXNWJVCWKWLWMWNWMWOWM $.
+  $}
+
+  ${
+    $d b N $.
+    $d b P $.
+    $d b V $.
+    $d b W $.
+    $( Introduction rule for ` Delta0Setn ` with a set builder:  the set of
+       assignments with a property ` ph ` is definable if ` ph ` is expressed
+       by a bounded formula of level ` N ` without free variables.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setrab $p |- ( ( W e. V /\ ( N Delta0n P /\ ( FSh ` P ) = P ) /\
+        A. b e. ( ( Base ` W ) ^m NN0 ) ( b ( ( Satn ` W ) ` P ) ( NN0 X. { (
+        0g ` W ) } ) <-> ph ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ph } e. ( W
+        Delta0Setn N ) ) $=
+      ( wcel cdelta0n wbr cfsh cfv wceq wa cv cn0 c0g csn cxp csatn wb cbs cmap
+      co wral w3a crab cdelta0setn simp3 rabbi sylib simp1 simp2 jca
+      delta0setig syl eqeltrrd ) EDGZCBHIBJKBLMZFNOEPKQRBESKKIZATFEUAKOUBUCZUDZ
+      UEZUSFUTUFZAFUTUFZECUGUCZVBVAVCVDLUQURVAUHUSAFUTUIUJVBUQURMVCVEGVBUQURUQU
+      RVAUKUQURVAULUMBCDEFUNUOUP $.
+  $}
+
+  ${
+    $d b c p $.
+    $d b K $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c K $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p K $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $( A set definable by a bounded formula of level ` N ` is definable at
+       every higher level ` K ` , by ~ delta0setlvlf .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setlvl $p |- ( ( S e. ( W Delta0Setn N ) /\ K e. ( ZZ>= ` N ) )
+        -> S e. ( W Delta0Setn K ) ) $=
+      ( cdelta0setn co wcel cuz cfv wa vp cv cdelta0n wbr cfsh wceq vc cn0 c0g
+      csn cxp csatn wb cbs cmap wral wex simpl delta0setelim syl cvv wss vb w3a
+      delta0setelcl simpld adantr simpr jca delta0setlvlf simprd delta0setss id
+      eqidd eleq12d breq12d bibi12d rspcv sylc ralrimiva 3jca delta0setig2 ex
+      exlimdv mpd ) ADCEFGZBCHIGZJZCKLZMNZVSOIVSPZJZQLZAGZWCRDSITUAZVSDUBIIZNZU
+      CZQDUDIRUEFZUFZJZKUGZADBEFGZVRVPWLVPVQUHZACDKQUIUJVRWKWMKVRWKWMVRWKJZDUKG
+      ZBVSMNZWAJZAWIULZUMLZAGZWTWEWFNZUCZUMWIUFZJZUNWMWOWPWRXEVRWPWKVRWPCRGZVRV
+      PWPXFJWNACDUOUJUPUQWOWQWAWOVTVQJWQWOVTVQWOVTWAWOWBWJVRWKURZUPZUPVRVQWKVPV
+      QURUQUSVSBCUTUJWOVTWAXHVAUSWOWSXDVRWSWKVRVPWSWNACDVBUJUQWOXCUMWIWOWTWIGZJ
+      XIWJXCWOXIURWOWJXIWOWBWJXGVAUQWHXCQWTWIWCWTPZWDXAWGXBXJWCWTAAXJVCZXJAVDVE
+      XJWCWTWEWEWFXKXJWEVDVFVGVHVIVJUSVKVSABUKDUMVLUJVMVNVO $.
+  $}
+
+  ${
+    $d b c p q $.
+    $d b N $.
+    $d b S $.
+    $d b T $.
+    $d b W $.
+    $d c N $.
+    $d c S $.
+    $d c T $.
+    $d c W $.
+    $d p N $.
+    $d p S $.
+    $d p T $.
+    $d p W $.
+    $d q N $.
+    $d q S $.
+    $d q T $.
+    $d q W $.
+    $( The intersection of two sets definable by bounded formulas is
+       definable.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0setin $p |- ( ( W e. SRing /\ S e. ( W Delta0Setn N ) /\ T e. ( W
+        Delta0Setn N ) ) -> ( S i^i T ) e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cdelta0setn co w3a vp cv cdelta0n wbr cfsh cfv wceq wa vc cn0
+      c0g csn cxp csatn wb cbs cmap wral wex cin simp2 delta0setelim syl vq
+      simp3 adantr cann wss vb simp1 simpr simpld jca delta0nan csform sformss
+      a1i delta0nsf simprd sseldd eqeltrd fshan oveq12d eqtrd delta0setss
+      ssinss1 elin id eqidd eleq12d breq12d bibi12d rspcv sylc anbi12d bitrd
+      3jca satnanb bitr4d ralrimiva delta0setig2 ex exlimdv mpd ) DEFZADCGHZFZB
+      WOFZIZCJKZLMZWSNOZWSPZQZRKZAFZXDSDTOUAUBZWSDUCOZOZMZUDZRDUEOSUFHZUGZQZJUH
+      ZABUIZWOFZWRWPXNWNWPWQUJZACDJRUKULWRXMXPJWRXMXPWRXMQZCUMKZLMZXSNOZXSPZQZX
+      DBFZXDXFXSXGOZMZUDZRXKUGZQZUMUHZXPXRWQYJWRWQXMWNWPWQUNUOBCDUMRUKULXRYIXPU
+      MXRYIXPXRYIQZWNCWSXSUPHZLMZYLNOZYLPZQZXOXKUQZURKZXOFZYRXFYLXGOMZUDZURXKUG
+      ZQZIXPYKWNYPUUCXRWNYIWRWNXMWNWPWQUSUOUOZYKYMYOYKWTXTQYMYKWTXTXRWTYIXRWTXB
+      XRXCXLWRXMUTZVAZVAZUOYKXTYBYKYCYHXRYIUTZVAZVAZVBWSXSCVCULYKYNXAYAUPHZYLYK
+      WSSFZXSSFZQZXASFZYASFZQZQYNUUKPYKUUNUUQYKUULUUMXRUULYIXRCVDOZSWSUURSUQZXR
+      CVEVFZXRCSFZWSUURFZXRWTUVAUVBQUUGWSCVGULVHVIUOZYKUURSXSXRUUSYIUUTUOYKUVAX
+      SUURFZYKXTUVAUVDQUUJXSCVGULVHVIZVBYKUUOUUPYKXAWSSXRXBYIXRWTXBUUFVHUOZUVCV
+      JYKYAXSSYKXTYBUUIVHZUVEVJVBVBWSXSVKULYKXAWSYAXSUPUVFUVGVLVMVBYKYQUUBXRYQY
+      IWRYQXMWRAXKUQZYQWRWPUVHXQACDVNULABXKVOULUOUOYKUUAURXKYKYRXKFZQZYSYRXFXHM
+      ZYRXFYEMZQZYTUVJYSYRAFZYRBFZQZUVMYSUVPUDUVJYRABVPVFUVJUVNUVKUVOUVLUVJUVIX
+      LUVNUVKUDZYKUVIUTZYKXLUVIXRXLYIXRXCXLUUEVHUOUOXJUVQRYRXKXDYRPZXEUVNXIUVKU
+      VSXDYRAAUVSVQZUVSAVRVSUVSXDYRXFXFXHUVTUVSXFVRZVTWAWBWCUVJUVIYHUVOUVLUDZUV
+      RYKYHUVIYKYCYHUUHVHUOYGUWBRYRXKUVSYDUVOYFUVLUVSXDYRBBUVTUVSBVRVSUVSXDYRXF
+      XFYEUVTUWAVTWAWBWCWDWEUVJWNUULUUMIYTUVMUDUVJWNUULUUMYKWNUVIUUDUOYKUULUVIU
+      VCUOYKUUMUVIUVEUOWFWSYRXSXFEDWGULWHWIVBWFYLXOCEDURWJULWKWLWMWKWLWM $.
+  $}
+
+  ${
+    $d b c p q $.
+    $d b N $.
+    $d b S $.
+    $d b T $.
+    $d b W $.
+    $d c N $.
+    $d c S $.
+    $d c T $.
+    $d c W $.
+    $d p N $.
+    $d p S $.
+    $d p T $.
+    $d p W $.
+    $d q N $.
+    $d q S $.
+    $d q T $.
+    $d q W $.
+    $( The union of two sets definable by bounded formulas is definable.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setun $p |- ( ( W e. SRing /\ S e. ( W Delta0Setn N ) /\ T e. ( W
+        Delta0Setn N ) ) -> ( S u. T ) e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cdelta0setn co w3a vp cv cdelta0n wbr cfsh cfv wceq wa vc cn0
+      c0g csn cxp csatn wb cbs cmap wral wex cun simp2 delta0setelim syl vq
+      simp3 adantr corn wss vb simp1 simpr simpld jca delta0nor csform sformss
+      a1i delta0nsf simprd sseldd eqeltrd fshor oveq12d eqtrd delta0setss unss
+      sylib wo elun id eqidd eleq12d breq12d bibi12d rspcv sylc orbi12d bitrd
+      3jca satnorb bitr4d ralrimiva delta0setig2 ex exlimdv mpd ) DEFZADCGHZFZB
+      WQFZIZCJKZLMZXANOZXAPZQZRKZAFZXFSDTOUAUBZXADUCOZOZMZUDZRDUEOSUFHZUGZQZJUH
+      ZABUIZWQFZWTWRXPWPWRWSUJZACDJRUKULWTXOXRJWTXOXRWTXOQZCUMKZLMZYANOZYAPZQZX
+      FBFZXFXHYAXIOZMZUDZRXMUGZQZUMUHZXRXTWSYLWTWSXOWPWRWSUNZUOBCDUMRUKULXTYKXR
+      UMXTYKXRXTYKQZWPCXAYAUPHZLMZYONOZYOPZQZXQXMUQZURKZXQFZUUAXHYOXIOMZUDZURXM
+      UGZQZIXRYNWPYSUUFXTWPYKWTWPXOWPWRWSUSUOUOZYNYPYRYNXBYBQYPYNXBYBXTXBYKXTXB
+      XDXTXEXNWTXOUTZVAZVAZUOYNYBYDYNYEYJXTYKUTZVAZVAZVBXAYACVCULYNYQXCYCUPHZYO
+      YNXASFZYASFZQZXCSFZYCSFZQZQYQUUNPYNUUQUUTYNUUOUUPXTUUOYKXTCVDOZSXAUVASUQZ
+      XTCVEVFZXTCSFZXAUVAFZXTXBUVDUVEQUUJXACVGULVHVIUOZYNUVASYAXTUVBYKUVCUOYNUV
+      DYAUVAFZYNYBUVDUVGQUUMYACVGULVHVIZVBYNUURUUSYNXCXASXTXDYKXTXBXDUUIVHUOZUV
+      FVJYNYCYASYNYBYDUULVHZUVHVJVBVBXAYAVKULYNXCXAYCYAUPUVIUVJVLVMVBYNYTUUEXTY
+      TYKWTYTXOWTAXMUQZBXMUQZQYTWTUVKUVLWTWRUVKXSACDVNULWTWSUVLYMBCDVNULVBABXMV
+      OVPUOUOYNUUDURXMYNUUAXMFZQZUUBUUAXHXJMZUUAXHYGMZVQZUUCUVNUUBUUAAFZUUABFZV
+      QZUVQUUBUVTUDUVNUUAABVRVFUVNUVRUVOUVSUVPUVNUVMXNUVRUVOUDZYNUVMUTZYNXNUVMX
+      TXNYKXTXEXNUUHVHUOUOXLUWARUUAXMXFUUAPZXGUVRXKUVOUWCXFUUAAAUWCVSZUWCAVTWAU
+      WCXFUUAXHXHXJUWDUWCXHVTZWBWCWDWEUVNUVMYJUVSUVPUDZUWBYNYJUVMYNYEYJUUKVHUOY
+      IUWFRUUAXMUWCYFUVSYHUVPUWCXFUUABBUWDUWCBVTWAUWCXFUUAXHXHYGUWDUWEWBWCWDWEW
+      FWGUVNWPUUOUUPIUUCUVQUDUVNWPUUOUUPYNWPUVMUUGUOYNUUOUVMUVFUOYNUUPUVMUVHUOW
+      HXAUUAYAXHEDWIULWJWKVBWHYOXQCEDURWLULWMWNWOWMWNWO $.
+  $}
+
+  ${
+    $d b N $.
+    $d b P $.
+    $d b V $.
+    $d b W $.
+    $( Introduction rule for ` Sigma1Setn ` with a set builder:  the set of
+       assignments with a property ` ph ` is definable if ` ph ` is expressed
+       by a Sigma-1 formula of level ` N ` without free variables.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setrab $p |- ( ( W e. V /\ ( N Sigma1n P /\ ( FSh ` P ) = P ) /\
+        A. b e. ( ( Base ` W ) ^m NN0 ) ( b ( ( Satn ` W ) ` P ) ( NN0 X. { (
+        0g ` W ) } ) <-> ph ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ph } e. ( W
+        Sigma1Setn N ) ) $=
+      ( wcel csigma1n wbr cfsh cfv wceq wa cv cn0 c0g csn cxp csatn wb cbs cmap
+      co wral w3a crab csigma1setn simp3 rabbi sylib simp1 simp2 jca
+      sigma1setig syl eqeltrrd ) EDGZCBHIBJKBLMZFNOEPKQRBESKKIZATFEUAKOUBUCZUDZ
+      UEZUSFUTUFZAFUTUFZECUGUCZVBVAVCVDLUQURVAUHUSAFUTUIUJVBUQURMVCVEGVBUQURUQU
+      RVAUKUQURVAULUMBCDEFUNUOUP $.
+  $}
+
+  ${
+    $d b c p $.
+    $d b K $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c K $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p K $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $( A set definable by a Sigma-1 formula of level ` N ` is definable at
+       every higher level ` K ` , by ~ sigma1setlvlf .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setlvl $p |- ( ( S e. ( W Sigma1Setn N ) /\ K e. ( ZZ>= ` N ) )
+        -> S e. ( W Sigma1Setn K ) ) $=
+      ( csigma1setn co wcel cuz cfv wa vp cv csigma1n wbr cfsh wceq vc cn0 c0g
+      csn cxp csatn wb cbs cmap wral wex simpl sigma1setelim syl cvv wss vb w3a
+      sigma1setelcl simpld adantr simpr jca sigma1setlvlf simprd sigma1setss id
+      eqidd eleq12d breq12d bibi12d rspcv sylc ralrimiva 3jca sigma1setig2 ex
+      exlimdv mpd ) ADCEFGZBCHIGZJZCKLZMNZVSOIVSPZJZQLZAGZWCRDSITUAZVSDUBIIZNZU
+      CZQDUDIRUEFZUFZJZKUGZADBEFGZVRVPWLVPVQUHZACDKQUIUJVRWKWMKVRWKWMVRWKJZDUKG
+      ZBVSMNZWAJZAWIULZUMLZAGZWTWEWFNZUCZUMWIUFZJZUNWMWOWPWRXEVRWPWKVRWPCRGZVRV
+      PWPXFJWNACDUOUJUPUQWOWQWAWOVTVQJWQWOVTVQWOVTWAWOWBWJVRWKURZUPZUPVRVQWKVPV
+      QURUQUSVSBCUTUJWOVTWAXHVAUSWOWSXDVRWSWKVRVPWSWNACDVBUJUQWOXCUMWIWOWTWIGZJ
+      XIWJXCWOXIURWOWJXIWOWBWJXGVAUQWHXCQWTWIWCWTPZWDXAWGXBXJWCWTAAXJVCZXJAVDVE
+      XJWCWTWEWEWFXKXJWEVDVFVGVHVIVJUSVKVSABUKDUMVLUJVMVNVO $.
+  $}
+
+  ${
+    $d b c p q $.
+    $d b N $.
+    $d b S $.
+    $d b T $.
+    $d b W $.
+    $d c N $.
+    $d c S $.
+    $d c T $.
+    $d c W $.
+    $d p N $.
+    $d p S $.
+    $d p T $.
+    $d p W $.
+    $d q N $.
+    $d q S $.
+    $d q T $.
+    $d q W $.
+    $( The intersection of two sets definable by Sigma-1 formulas is
+       definable.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sigma1setin $p |- ( ( W e. SRing /\ S e. ( W Sigma1Setn N ) /\ T e. ( W
+        Sigma1Setn N ) ) -> ( S i^i T ) e. ( W Sigma1Setn N ) ) $=
+      ( csrg wcel csigma1setn co w3a vp cv csigma1n wbr cfsh cfv wceq wa vc cn0
+      c0g csn cxp csatn wb cbs cmap wral wex cin simp2 sigma1setelim syl vq
+      simp3 adantr cann wss vb simp1 simpr simpld jca sigma1nan csform sformss
+      a1i sigma1nsf simprd sseldd eqeltrd fshan oveq12d eqtrd sigma1setss
+      ssinss1 elin id eqidd eleq12d breq12d bibi12d rspcv sylc anbi12d bitrd
+      3jca satnanb bitr4d ralrimiva sigma1setig2 ex exlimdv mpd ) DEFZADCGHZFZB
+      WOFZIZCJKZLMZWSNOZWSPZQZRKZAFZXDSDTOUAUBZWSDUCOZOZMZUDZRDUEOSUFHZUGZQZJUH
+      ZABUIZWOFZWRWPXNWNWPWQUJZACDJRUKULWRXMXPJWRXMXPWRXMQZCUMKZLMZXSNOZXSPZQZX
+      DBFZXDXFXSXGOZMZUDZRXKUGZQZUMUHZXPXRWQYJWRWQXMWNWPWQUNUOBCDUMRUKULXRYIXPU
+      MXRYIXPXRYIQZWNCWSXSUPHZLMZYLNOZYLPZQZXOXKUQZURKZXOFZYRXFYLXGOMZUDZURXKUG
+      ZQZIXPYKWNYPUUCXRWNYIWRWNXMWNWPWQUSUOUOZYKYMYOYKWTXTQYMYKWTXTXRWTYIXRWTXB
+      XRXCXLWRXMUTZVAZVAZUOYKXTYBYKYCYHXRYIUTZVAZVAZVBWSXSCVCULYKYNXAYAUPHZYLYK
+      WSSFZXSSFZQZXASFZYASFZQZQYNUUKPYKUUNUUQYKUULUUMXRUULYIXRCVDOZSWSUURSUQZXR
+      CVEVFZXRCSFZWSUURFZXRWTUVAUVBQUUGWSCVGULVHVIUOZYKUURSXSXRUUSYIUUTUOYKUVAX
+      SUURFZYKXTUVAUVDQUUJXSCVGULVHVIZVBYKUUOUUPYKXAWSSXRXBYIXRWTXBUUFVHUOZUVCV
+      JYKYAXSSYKXTYBUUIVHZUVEVJVBVBWSXSVKULYKXAWSYAXSUPUVFUVGVLVMVBYKYQUUBXRYQY
+      IWRYQXMWRAXKUQZYQWRWPUVHXQACDVNULABXKVOULUOUOYKUUAURXKYKYRXKFZQZYSYRXFXHM
+      ZYRXFYEMZQZYTUVJYSYRAFZYRBFZQZUVMYSUVPUDUVJYRABVPVFUVJUVNUVKUVOUVLUVJUVIX
+      LUVNUVKUDZYKUVIUTZYKXLUVIXRXLYIXRXCXLUUEVHUOUOXJUVQRYRXKXDYRPZXEUVNXIUVKU
+      VSXDYRAAUVSVQZUVSAVRVSUVSXDYRXFXFXHUVTUVSXFVRZVTWAWBWCUVJUVIYHUVOUVLUDZUV
+      RYKYHUVIYKYCYHUUHVHUOYGUWBRYRXKUVSYDUVOYFUVLUVSXDYRBBUVTUVSBVRVSUVSXDYRXF
+      XFYEUVTUWAVTWAWBWCWDWEUVJWNUULUUMIYTUVMUDUVJWNUULUUMYKWNUVIUUDUOYKUULUVIU
+      VCUOYKUUMUVIUVEUOWFWSYRXSXFEDWGULWHWIVBWFYLXOCEDURWJULWKWLWMWKWLWM $.
+  $}
+
+  ${
+    $d b c p q $.
+    $d b N $.
+    $d b S $.
+    $d b T $.
+    $d b W $.
+    $d c N $.
+    $d c S $.
+    $d c T $.
+    $d c W $.
+    $d p N $.
+    $d p S $.
+    $d p T $.
+    $d p W $.
+    $d q N $.
+    $d q S $.
+    $d q T $.
+    $d q W $.
+    $( The union of two sets definable by Sigma-1 formulas is definable.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setun $p |- ( ( W e. SRing /\ S e. ( W Sigma1Setn N ) /\ T e. ( W
+        Sigma1Setn N ) ) -> ( S u. T ) e. ( W Sigma1Setn N ) ) $=
+      ( csrg wcel csigma1setn co w3a vp cv csigma1n wbr cfsh cfv wceq wa vc cn0
+      c0g csn cxp csatn wb cbs cmap wral wex cun simp2 sigma1setelim syl vq
+      simp3 adantr corn wss vb simp1 simpr simpld jca sigma1nor csform sformss
+      a1i sigma1nsf simprd sseldd eqeltrd fshor oveq12d eqtrd sigma1setss unss
+      sylib wo elun id eqidd eleq12d breq12d bibi12d rspcv sylc orbi12d bitrd
+      3jca satnorb bitr4d ralrimiva sigma1setig2 ex exlimdv mpd ) DEFZADCGHZFZB
+      WQFZIZCJKZLMZXANOZXAPZQZRKZAFZXFSDTOUAUBZXADUCOZOZMZUDZRDUEOSUFHZUGZQZJUH
+      ZABUIZWQFZWTWRXPWPWRWSUJZACDJRUKULWTXOXRJWTXOXRWTXOQZCUMKZLMZYANOZYAPZQZX
+      FBFZXFXHYAXIOZMZUDZRXMUGZQZUMUHZXRXTWSYLWTWSXOWPWRWSUNZUOBCDUMRUKULXTYKXR
+      UMXTYKXRXTYKQZWPCXAYAUPHZLMZYONOZYOPZQZXQXMUQZURKZXQFZUUAXHYOXIOMZUDZURXM
+      UGZQZIXRYNWPYSUUFXTWPYKWTWPXOWPWRWSUSUOUOZYNYPYRYNXBYBQYPYNXBYBXTXBYKXTXB
+      XDXTXEXNWTXOUTZVAZVAZUOYNYBYDYNYEYJXTYKUTZVAZVAZVBXAYACVCULYNYQXCYCUPHZYO
+      YNXASFZYASFZQZXCSFZYCSFZQZQYQUUNPYNUUQUUTYNUUOUUPXTUUOYKXTCVDOZSXAUVASUQZ
+      XTCVEVFZXTCSFZXAUVAFZXTXBUVDUVEQUUJXACVGULVHVIUOZYNUVASYAXTUVBYKUVCUOYNUV
+      DYAUVAFZYNYBUVDUVGQUUMYACVGULVHVIZVBYNUURUUSYNXCXASXTXDYKXTXBXDUUIVHUOZUV
+      FVJYNYCYASYNYBYDUULVHZUVHVJVBVBXAYAVKULYNXCXAYCYAUPUVIUVJVLVMVBYNYTUUEXTY
+      TYKWTYTXOWTAXMUQZBXMUQZQYTWTUVKUVLWTWRUVKXSACDVNULWTWSUVLYMBCDVNULVBABXMV
+      OVPUOUOYNUUDURXMYNUUAXMFZQZUUBUUAXHXJMZUUAXHYGMZVQZUUCUVNUUBUUAAFZUUABFZV
+      QZUVQUUBUVTUDUVNUUAABVRVFUVNUVRUVOUVSUVPUVNUVMXNUVRUVOUDZYNUVMUTZYNXNUVMX
+      TXNYKXTXEXNUUHVHUOUOXLUWARUUAXMXFUUAPZXGUVRXKUVOUWCXFUUAAAUWCVSZUWCAVTWAU
+      WCXFUUAXHXHXJUWDUWCXHVTZWBWCWDWEUVNUVMYJUVSUVPUDZUWBYNYJUVMYNYEYJUUKVHUOY
+      IUWFRUUAXMUWCYFUVSYHUVPUWCXFUUABBUWDUWCBVTWAUWCXFUUAXHXHYGUWDUWEWBWCWDWEW
+      FWGUVNWPUUOUUPIUUCUVQUDUVNWPUUOUUPYNWPUVMUUGUOYNUUOUVMUVFUOYNUUPUVMUVHUOW
+      HXAUUAYAXHEDWIULWJWKVBWHYOXQCEDURWLULWMWNWOWMWNWO $.
+  $}
+
+  ${
+    $d b c p $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $( The complement in the set of assignments of a set definable by a
+       bounded formula is definable, by ~ delta0nneg and ~ satnfneg .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setdif $p |- ( ( W e. SRing /\ S e. ( W Delta0Setn N ) ) -> ( ( (
+        Base ` W ) ^m NN0 ) \ S ) e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cdelta0setn co wa vp cv cdelta0n wbr cfsh cfv wceq vc cn0 c0g
+      csn cxp csatn wb cbs cmap wral wex cdif simpr delta0setelim syl cfneg wss
+      vb w3a simpl adantr simpld delta0nneg csform delta0nsf simprd sfnegopsh
+      fveq2d eqtrd jca difss a1i wn eldif biantrurd bitr4d id eqidd eleq12d
+      breq12d bibi12d rspcv sylc notbid bitrd sigma1setf0 3jca satnfneg
+      ralrimiva delta0setig2 ex exlimdv mpd ) CDEZACBFGZEZHZBIJZKLZWMMNZWMOZHZP
+      JZAEZWRQCRNSTZWMCUANZNZLZUBZPCUCNQUDGZUEZHZIUFZXEAUGZWJEZWLWKXHWIWKUHABCI
+      PUIUJWLXGXJIWLXGXJWLXGHZWIBWMUKNZKLZXLMNZXLOZHZXIXEULZUMJZXIEZXRWTXLXANLZ
+      UBZUMXEUEZHZUNXJXKWIXPYCWLWIXGWIWKUOZUPZXKXMXOXKWNXMXKWNWPXKWQXFWLXGUHZUQ
+      ZUQZWMBURUJXKXNWOUKNZXLXKWMBUSNEZXNYIOXKBQEZYJXKWNYKYJHYHWMBUTUJVAZWMBVBU
+      JXKWOWMUKXKWNWPYGVAVCVDVEXKXQYBWLXQXGXQWLXEAVFVGUPXKYAUMXEXKXRXEEZHZXSXRW
+      TXBLZVHZXTYNXSXRAEZVHZYPYNXSYMYRHZYRXSYSUBYNXRXEAVIVGYNYMYRXKYMUHZVJVKYNY
+      QYOYNYMXFYQYOUBZYTXKXFYMXKWQXFYFVAUPXDUUAPXRXEWRXROZWSYQXCYOUUBWRXRAAUUBV
+      LZUUBAVMVNUUBWRXRWTWTXBUUCUUBWTVMVOVPVQVRVSVTYNWIYJYMWTXEEZHZUNXTYPUBYNWI
+      YJUUEXKWIYMYEUPXKYJYMYLUPYNYMUUDYTXKUUDYMWLUUDXGWLWIUUDYDCWAUJUPUPVEWBWMX
+      RWTBDCWCUJVKWDVEWBXLXIBDCUMWEUJWFWGWH $.
+  $}
+
+  ${
+    $d b N $.
+    $d b W $.
+    $( The set of all assignments is definable by a bounded formula, namely
+       ` T.n ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    delta0setfull $p |- ( ( W e. SRing /\ N e. NN0 ) -> ( ( Base ` W ) ^m
+        NN0 ) e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cn0 wa ctopn0 cdelta0n wbr cfsh cfv wceq cbs cmap co wss vb
+      cv c0g csn cxp csatn wb wral w3a cdelta0setn simpl simpr delta0ntop syl
+      fshtop a1i jca ssid sigma1setf0 adantr satntopb mpbird 2thd ralrimiva
+      3jca delta0setig2 ) BCDZAEDZFZVCAGHIZGJKGLZFZBMKENOZVIPZQRZVIDZVKEBSKTUAZ
+      GBUBKKIZUCZQVIUDZFZUEVIBAUFODVEVCVHVQVCVDUGZVEVFVGVEVDVFVCVDUHAUIUJVGVEUK
+      ULUMVEVJVPVJVEVIUNULVEVOQVIVEVLFZVLVNVEVLUHZVSVNVLVMVIDZFZVSVLWAVTVEWAVLV
+      EVCWAVRBUOUJUPUMVSVCVNWBUCVEVCVLVRUPVKVMCBUQUJURUSUTUMVAGVIACBQVBUJ $.
+  $}
+
+  ${
+    $( The set of all assignments is definable by a Sigma-1 formula.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setfull $p |- ( ( W e. SRing /\ N e. NN0 ) -> ( ( Base ` W ) ^m
+        NN0 ) e. ( W Sigma1Setn N ) ) $=
+      ( csrg wcel cn0 wa cbs cfv cmap co cdelta0setn csigma1setn simpl simpr
+      jca delta0setfull syl sigma1setd0 ) BCDZAEDZFZBGHEIJZBAKJDZUBBALJDUAUAUCU
+      ASTSTMSTNOABPQUBABRQ $.
+  $}
+
+  ${
+    $d b N $.
+    $d b W $.
+    $( The empty set is definable by a bounded formula, namely ` F.n ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0set0 $p |- ( ( W e. SRing /\ N e. NN0 ) -> (/) e. ( W Delta0Setn
+        N ) ) $=
+      ( csrg wcel cn0 wa cbotn0 cdelta0n wbr cfsh cfv wceq c0 cbs cmap co wss
+      vb cv c0g csn cxp csatn wb wral w3a cdelta0setn simpl simpr delta0nbot
+      syl fshbot a1i jca 0ss wn noel adantr satnbotb 2falsed ralrimiva 3jca
+      delta0setig2 ) BCDZAEDZFZVDAGHIZGJKGLZFZMBNKEOPZQZRSZMDZVLEBTKUAUBZGBUCKK
+      IZUDZRVJUEZFZUFMBAUGPDVFVDVIVRVDVEUHZVFVGVHVFVEVGVDVEUIAUJUKVHVFULUMUNVFV
+      KVQVKVFVJUOUMVFVPRVJVFVLVJDZFZVMVOVMUPWAVLUQUMWAVDVOUPVFVDVTVSURVLVNCBUSU
+      KUTVAUNVBGMACBRVCUK $.
+  $}
+
+  ${
+    $( The empty set is definable by a Sigma-1 formula.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1set0 $p |- ( ( W e. SRing /\ N e. NN0 ) -> (/) e. ( W Sigma1Setn
+        N ) ) $=
+      ( csrg wcel cn0 wa c0 cdelta0setn co csigma1setn simpl simpr jca
+      delta0set0 syl sigma1setd0 ) BCDZAEDZFZGBAHIDZGBAJIDSSTSQRQRKQRLMABNOGABP
+      O $.
+  $}
+
+  ${
+    $d b A $.
+    $d b C $.
+    $d b N $.
+    $d b W $.
+    $( Atomic definable sets:  for semiterms ` A ` and ` C ` of level ` N `
+       without free variables, the set of assignments for which the value of `
+       A ` equals the value of ` C ` is definable by a bounded formula.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0seteq $p |- ( ( W e. SRing /\ ( A e. ( STerm ` N ) /\ ( TSh ` A )
+        = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh ` C ) = C ) ) -> { b e. ( ( Base
+        ` W ) ^m NN0 ) | ( b ( ( TValn ` W ) ` A ) ( NN0 X. { ( 0g ` W ) } ) )
+        = ( b ( ( TValn ` W ) ` C ) ( NN0 X. { ( 0g ` W ) } ) ) } e. ( W
+        Delta0Setn N ) ) $=
+      ( csrg wcel csterm cfv ctsh wceq wa w3a ceqn co cdelta0n wbr cfsh cv cn0
+      c0g csn cxp csatn ctvaln wb cbs cmap wral crab cdelta0setn simp1 simp2
+      simpld simp3 jca delta0neq syl stermelnn0 simprd eqeltrd fsheq oveq12d
+      eqtrd adantr 3jca satneqb simpr sigma1setf0 biantrurd bitr4d ralrimiva
+      delta0setrab ) DFGZACHIZGZAJIZAKZLZBVOGZBJIZBKZLZMZVNCABNOZPQZWERIZWEKZLZ
+      ESZTDUAIUBUCZWEDUDIIQZWJWKADUEIZIOWJWKBWMIOKZUFZEDUGITUHOZUIZMWNEWPUJDCUK
+      OGWDVNWIWQVNVSWCULZWDWFWHWDVPVTLWFWDVPVTWDVPVRVNVSWCUMZUNZWDVTWBVNVSWCUOZ
+      UNZUPABCUQURWDWGVQWANOZWEWDATGZBTGZLZVQTGZWATGZLZLWGXCKWDXFXIWDXDXEWDVPXD
+      WTACUSURZWDVTXEXBBCUSURZUPWDXGXHWDVQATWDVPVRWSUTZXJVAWDWABTWDVTWBXAUTZXKV
+      AUPUPABVBURWDVQAWABNXLXMVCVDUPWDWOEWPWDWJWPGZLZWLXNWKWPGZLZWNLZWNXOVNXDXE
+      MWLXRUFXOVNXDXEWDVNXNWRVEWDXDXNXJVEWDXEXNXKVEVFAWJBWKFDVGURXOXQWNXOXNXPWD
+      XNVHWDXPXNWDVNXPWRDVIURVEUPVJVKVLVFWNWECFDEVMUR $.
+  $}
+
+  ${
+    $d b A $.
+    $d b C $.
+    $d b N $.
+    $d b W $.
+    $( Atomic definable sets:  for semiterms ` A ` and ` C ` of level ` N `
+       without free variables, the set of assignments for which the value of `
+       A ` is less than the value of ` C ` is definable by a bounded formula.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setlt $p |- ( ( W e. SRing /\ ( A e. ( STerm ` N ) /\ ( TSh ` A )
+        = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh ` C ) = C ) ) -> { b e. ( ( Base
+        ` W ) ^m NN0 ) | ( b ( ( TValn ` W ) ` A ) ( NN0 X. { ( 0g ` W ) } ) )
+        ( lt ` W ) ( b ( ( TValn ` W ) ` C ) ( NN0 X. { ( 0g ` W ) } ) ) } e. (
+        W Delta0Setn N ) ) $=
+      ( csrg wcel csterm cfv ctsh wceq wa w3a cltn co cdelta0n wbr cfsh cv cn0
+      c0g csn cxp csatn ctvaln cplt wb cbs cmap wral crab cdelta0setn simp1
+      simp2 simpld simp3 jca delta0nlt syl stermelnn0 simprd eqeltrd fshlt
+      oveq12d eqtrd adantr 3jca satnltb simpr sigma1setf0 biantrurd bitr4d
+      ralrimiva delta0setrab ) DFGZACHIZGZAJIZAKZLZBVPGZBJIZBKZLZMZVOCABNOZPQZW
+      FRIZWFKZLZESZTDUAIUBUCZWFDUDIIQZWKWLADUEIZIOWKWLBWNIODUFIQZUGZEDUHITUIOZU
+      JZMWOEWQUKDCULOGWEVOWJWRVOVTWDUMZWEWGWIWEVQWALWGWEVQWAWEVQVSVOVTWDUNZUOZW
+      EWAWCVOVTWDUPZUOZUQABCURUSWEWHVRWBNOZWFWEATGZBTGZLZVRTGZWBTGZLZLWHXDKWEXG
+      XJWEXEXFWEVQXEXAACUTUSZWEWAXFXCBCUTUSZUQWEXHXIWEVRATWEVQVSWTVAZXKVBWEWBBT
+      WEWAWCXBVAZXLVBUQUQABVCUSWEVRAWBBNXMXNVDVEUQWEWPEWQWEWKWQGZLZWMXOWLWQGZLZ
+      WOLZWOXPVOXEXFMWMXSUGXPVOXEXFWEVOXOWSVFWEXEXOXKVFWEXFXOXLVFVGAWKBWLFDVHUS
+      XPXRWOXPXOXQWEXOVIWEXQXOWEVOXQWSDVJUSVFUQVKVLVMVGWOWFCFDEVNUS $.
+  $}
+
+  ${
+    $d b I $.
+    $d b J $.
+    $d b K $.
+    $d b N $.
+    $d b W $.
+    $( In a semiring, the graph of the addition, ` ( b `` K ) = ( ( b `` I )
+       ( +g `` W ) ( b `` J ) ) ` , for indices below ` N ` is definable by a
+       bounded formula, by ~ delta0seteq .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setadd $p |- ( ( W e. SRing /\ ( I e. ( 0 ..^ N ) /\ J e. ( 0 ..^
+        N ) /\ K e. ( 0 ..^ N ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b ` K
+        ) = ( ( b ` I ) ( +g ` W ) ( b ` J ) ) } e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cc0 cfzo co w3a wa cv cn0 c0g cfv csn cxp cbvar ctvaln cpln
+      wceq cbs cmap crab cplusg cdelta0setn simpl cn clt wbr simpr simp1d
+      elfzo0 sylib simp2d simp3d 3jca jca adantr sigma1setf0 syl tvalnbvar
+      tcbvarcl tvalnpln oveq12d eqtrd eqeq12d rabbidva csterm ctsh wb nnnn0
+      stermbvar mpbird tshbvar stermplncl tshpln delta0seteq eqeltrrd ) EGHZAID
+      JKZHZBWCHZCWCHZLZMZFNZOEPQRSZCTQZEUAQZQKZWIWJATQZBTQZUBKZWLQKZUCZFEUDQOUE
+      KZUFZCWIQZAWIQZBWIQZEUGQZKZUCZFWSUFZEDUHKZWHWBAOHZBOHZCOHZLZMZWTXGUCWHWBX
+      LWBWGUIZWHXIXJXKWHXIDUJHZADUKULZWHWDXIXOXPLWHWDWEWFWBWGUMZUNADUOUPZUNZWHX
+      JXOBDUKULZWHWEXJXOXTLWHWDWEWFXQUQBDUOUPZUNZWHXKXOCDUKULZWHWFXKXOYCLWHWDWE
+      WFXQURCDUOUPZUNZUSUTXMWRXFFWSXMWIWSHZMZWMXAWQXEYGWBYFWJWSHZMZXKLWMXAUCYGW
+      BYIXKXMWBYFWBXLUIZVAZYGYFYHXMYFUMXMYHYFXMWBYHYJEVBVCVAUTZXMXKYFXMXIXJXKWB
+      XLUMZURVAUSCWIWJGEVDVCYGWQWIWJWNWLQKZWIWJWOWLQKZXDKZXEYGWBYIWNOHZWOOHZMZL
+      WQYPUCYGWBYIYSYKYLYGYQYRYGXIYQXMXIYFXMXIXJXKYMUNVAZAVEZVCYGXJYRXMXJYFXMXI
+      XJXKYMUQVAZBVEZVCUTUSWNWIWOWJGEVFVCYGYNXBYOXCXDYGWBYIXILYNXBUCYGWBYIXIYKY
+      LYTUSAWIWJGEVDVCYGWBYIXJLYOXCUCYGWBYIXJYKYLUUBUSBWIWJGEVDVCVGVHVIVJVCWHWB
+      WKDVKQZHZWKVLQWKUCZMZWPUUDHZWPVLQZWPUCZMZLWTXHHWHWBUUGUUKXNWHUUEUUFWHUUEY
+      CWHXKXOYCYDURWHDOHZXKMUUEYCVMWHUULXKWHXOUULWHXIXOXPXRUQDVNVCZYEUTCDVOVCVP
+      WHXKUUFYECVQVCUTWHUUHUUJWHWNUUDHZWOUUDHZMUUHWHUUNUUOWHUUNXPWHXIXOXPXRURWH
+      UULXIMUUNXPVMWHUULXIUUMXSUTADVOVCVPWHUUOXTWHXJXOXTYAURWHUULXJMUUOXTVMWHUU
+      LXJUUMYBUTBDVOVCVPUTWNWODVRVCWHUUIWNVLQZWOVLQZUBKZWPWHYSUUIUURUCWHYQYRWHX
+      IYQXSUUAVCWHXJYRYBUUCVCUTWNWOVSVCWHUUPWNUUQWOUBWHXIUUPWNUCXSAVQVCWHXJUUQW
+      OUCYBBVQVCVGVHUTUSWKWPDEFVTVCWA $.
+  $}
+
+  ${
+    $d b I $.
+    $d b J $.
+    $d b K $.
+    $d b N $.
+    $d b W $.
+    $( In a semiring, the graph of the multiplication, ` ( b `` K ) = ( ( b
+       `` I ) ( .r `` W ) ( b `` J ) ) ` , for indices below ` N ` is definable
+       by a bounded formula, by ~ delta0seteq .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setmul $p |- ( ( W e. SRing /\ ( I e. ( 0 ..^ N ) /\ J e. ( 0 ..^
+        N ) /\ K e. ( 0 ..^ N ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b ` K
+        ) = ( ( b ` I ) ( .r ` W ) ( b ` J ) ) } e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cc0 cfzo co w3a wa cv cn0 c0g cfv csn cxp cbvar ctvaln cmun
+      wceq cbs cmap crab cmulr cdelta0setn simpl cn clt wbr simpr simp1d elfzo0
+      sylib simp2d simp3d 3jca jca adantr sigma1setf0 syl tvalnbvar tcbvarcl
+      tvalnmun oveq12d eqtrd eqeq12d rabbidva csterm ctsh wb nnnn0 stermbvar
+      mpbird tshbvar stermmuncl tshmun delta0seteq eqeltrrd ) EGHZAIDJKZHZBWCHZ
+      CWCHZLZMZFNZOEPQRSZCTQZEUAQZQKZWIWJATQZBTQZUBKZWLQKZUCZFEUDQOUEKZUFZCWIQZ
+      AWIQZBWIQZEUGQZKZUCZFWSUFZEDUHKZWHWBAOHZBOHZCOHZLZMZWTXGUCWHWBXLWBWGUIZWH
+      XIXJXKWHXIDUJHZADUKULZWHWDXIXOXPLWHWDWEWFWBWGUMZUNADUOUPZUNZWHXJXOBDUKULZ
+      WHWEXJXOXTLWHWDWEWFXQUQBDUOUPZUNZWHXKXOCDUKULZWHWFXKXOYCLWHWDWEWFXQURCDUO
+      UPZUNZUSUTXMWRXFFWSXMWIWSHZMZWMXAWQXEYGWBYFWJWSHZMZXKLWMXAUCYGWBYIXKXMWBY
+      FWBXLUIZVAZYGYFYHXMYFUMXMYHYFXMWBYHYJEVBVCVAUTZXMXKYFXMXIXJXKWBXLUMZURVAU
+      SCWIWJGEVDVCYGWQWIWJWNWLQKZWIWJWOWLQKZXDKZXEYGWBYIWNOHZWOOHZMZLWQYPUCYGWB
+      YIYSYKYLYGYQYRYGXIYQXMXIYFXMXIXJXKYMUNVAZAVEZVCYGXJYRXMXJYFXMXIXJXKYMUQVA
+      ZBVEZVCUTUSWNWIWOWJGEVFVCYGYNXBYOXCXDYGWBYIXILYNXBUCYGWBYIXIYKYLYTUSAWIWJ
+      GEVDVCYGWBYIXJLYOXCUCYGWBYIXJYKYLUUBUSBWIWJGEVDVCVGVHVIVJVCWHWBWKDVKQZHZW
+      KVLQWKUCZMZWPUUDHZWPVLQZWPUCZMZLWTXHHWHWBUUGUUKXNWHUUEUUFWHUUEYCWHXKXOYCY
+      DURWHDOHZXKMUUEYCVMWHUULXKWHXOUULWHXIXOXPXRUQDVNVCZYEUTCDVOVCVPWHXKUUFYEC
+      VQVCUTWHUUHUUJWHWNUUDHZWOUUDHZMUUHWHUUNUUOWHUUNXPWHXIXOXPXRURWHUULXIMUUNX
+      PVMWHUULXIUUMXSUTADVOVCVPWHUUOXTWHXJXOXTYAURWHUULXJMUUOXTVMWHUULXJUUMYBUT
+      BDVOVCVPUTWNWODVRVCWHUUIWNVLQZWOVLQZUBKZWPWHYSUUIUURUCWHYQYRWHXIYQXSUUAVC
+      WHXJYRYBUUCVCUTWNWOVSVCWHUUPWNUUQWOUBWHXIUUPWNUCXSAVQVCWHXJUUQWOUCYBBVQVC
+      VGVHUTUSWKWPDEFVTVCWA $.
+  $}
+
+  ${
+    $d b I $.
+    $d b J $.
+    $d b N $.
+    $d b W $.
+    $( In a semiring, the equality ` ( b `` I ) = ( b `` J ) ` of two values
+       for indices below ` N ` is definable by a bounded formula, by ~
+       delta0seteq .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    delta0seteqv $p |- ( ( W e. SRing /\ ( I e. ( 0 ..^ N ) /\ J e. ( 0 ..^
+        N ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b ` I ) = ( b ` J ) } e.
+        ( W Delta0Setn N ) ) $=
+      ( csrg wcel cc0 cfzo co wa cv cn0 c0g cfv csn cxp cbvar ctvaln wceq cbs
+      cmap crab cdelta0setn simpl cn clt wbr w3a simpr simpld elfzo0 sylib
+      simp1d simprd jca adantr sigma1setf0 syl 3jca tvalnbvar eqeq12d rabbidva
+      csterm ctsh simp3d wb simp2d nnnn0 stermbvar mpbird tshbvar delta0seteq
+      eqeltrrd ) DFGZAHCIJZGZBVPGZKZKZELZMDNOPQZAROZDSOZOJZWAWBBROZWDOJZTZEDUAO
+      MUBJZUCZAWAOZBWAOZTZEWIUCZDCUDJZVTVOAMGZBMGZKZKZWJWNTVTVOWRVOVSUEZVTWPWQV
+      TWPCUFGZACUGUHZVTVQWPXAXBUIVTVQVRVOVSUJZUKACULUMZUNZVTWQXABCUGUHZVTVRWQXA
+      XFUIVTVQVRXCUOBCULUMZUNZUPUPWSWHWMEWIWSWAWIGZKZWEWKWGWLXJVOXIWBWIGZKZWPUI
+      WEWKTXJVOXLWPWSVOXIVOWRUEZUQZXJXIXKWSXIUJWSXKXIWSVOXKXMDURUSUQUPZWSWPXIWS
+      WPWQVOWRUJZUKUQUTAWAWBFDVAUSXJVOXLWQUIWGWLTXJVOXLWQXNXOWSWQXIWSWPWQXPUOUQ
+      UTBWAWBFDVAUSVBVCUSVTVOWCCVDOZGZWCVEOWCTZKZWFXQGZWFVEOWFTZKZUIWJWOGVTVOXT
+      YCWTVTXRXSVTXRXBVTWPXAXBXDVFVTCMGZWPKXRXBVGVTYDWPVTXAYDVTWPXAXBXDVHCVIUSZ
+      XEUPACVJUSVKVTWPXSXEAVLUSUPVTYAYBVTYAXFVTWQXAXFXGVFVTYDWQKYAXFVGVTYDWQYEX
+      HUPBCVJUSVKVTWQYBXHBVLUSUPUTWCWFCDEVMUSVN $.
+  $}
+
+  ${
+    $d b I $.
+    $d b J $.
+    $d b N $.
+    $d b W $.
+    $( In a semiring, the order relation ` ( b `` I ) ( lt `` W ) ( b `` J )
+       ` for indices below ` N ` is definable by a bounded formula, by ~
+       delta0setlt .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    delta0setltv $p |- ( ( W e. SRing /\ ( I e. ( 0 ..^ N ) /\ J e. ( 0 ..^
+        N ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b ` I ) ( lt ` W ) ( b `
+        J ) } e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cc0 cfzo co wa cv cn0 c0g cfv csn cxp cbvar ctvaln cplt wbr
+      cbs cmap crab cdelta0setn wceq simpl cn clt w3a simpr simpld elfzo0 sylib
+      simp1d simprd jca adantr sigma1setf0 syl 3jca tvalnbvar breq12d rabbidva
+      csterm ctsh simp3d wb simp2d nnnn0 stermbvar mpbird tshbvar delta0setlt
+      eqeltrrd ) DFGZAHCIJZGZBVQGZKZKZELZMDNOPQZAROZDSOZOJZWBWCBROZWEOJZDTOZUAZ
+      EDUBOMUCJZUDZAWBOZBWBOZWIUAZEWKUDZDCUEJZWAVPAMGZBMGZKZKZWLWPUFWAVPWTVPVTU
+      GZWAWRWSWAWRCUHGZACUIUAZWAVRWRXCXDUJWAVRVSVPVTUKZULACUMUNZUOZWAWSXCBCUIUA
+      ZWAVSWSXCXHUJWAVRVSXEUPBCUMUNZUOZUQUQXAWJWOEWKXAWBWKGZKZWFWMWHWNWIXLVPXKW
+      CWKGZKZWRUJWFWMUFXLVPXNWRXAVPXKVPWTUGZURZXLXKXMXAXKUKXAXMXKXAVPXMXODUSUTU
+      RUQZXAWRXKXAWRWSVPWTUKZULURVAAWBWCFDVBUTXLVPXNWSUJWHWNUFXLVPXNWSXPXQXAWSX
+      KXAWRWSXRUPURVABWBWCFDVBUTVCVDUTWAVPWDCVEOZGZWDVFOWDUFZKZWGXSGZWGVFOWGUFZ
+      KZUJWLWQGWAVPYBYEXBWAXTYAWAXTXDWAWRXCXDXFVGWACMGZWRKXTXDVHWAYFWRWAXCYFWAW
+      RXCXDXFVICVJUTZXGUQACVKUTVLWAWRYAXGAVMUTUQWAYCYDWAYCXHWAWSXCXHXIVGWAYFWSK
+      YCXHVHWAYFWSYGXJUQBCVKUTVLWAWSYDXJBVMUTUQVAWDWGCDEVNUTVO $.
+  $}
+
+  ${
+    $d b I $.
+    $d b N $.
+    $d b W $.
+    $( In a semiring, the condition that the value at ` I ` is zero for
+       indices below ` N ` is definable by a bounded formula, by ~ delta0seteq
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setzero $p |- ( ( W e. SRing /\ I e. ( 0 ..^ N ) ) -> { b e. ( (
+        Base ` W ) ^m NN0 ) | ( b ` I ) = ( 0g ` W ) } e. ( W Delta0Setn N ) )
+        $=
+      ( csrg wcel cc0 cfzo co wa cv cn0 c0g cfv csn cxp cbvar ctvaln czeron
+      wceq cbs cmap crab cdelta0setn simpl cn clt wbr w3a simpr elfzo0 sylib
+      simp1d jca adantr sigma1setf0 syl 3jca tvalnbvar tvalnzero eqeq12d
+      rabbidva csterm ctsh simp3d wb simp2d nnnn0 stermbvar mpbird tshbvar
+      stermzero tshzero a1i delta0seteq eqeltrrd ) CEFZAGBHIFZJZDKZLCMNZOPZAQNZ
+      CRNZNIZVTWBSWDNIZTZDCUANLUBIZUCZAVTNZWATZDWHUCZCBUDIZVSVQALFZJZWIWLTVSVQW
+      NVQVRUEZVSWNBUFFZABUGUHZVSVRWNWQWRUIVQVRUJABUKULZUMZUNWOWGWKDWHWOVTWHFZJZ
+      WEWJWFWAXBVQXAWBWHFZJZWNUIWEWJTXBVQXDWNWOVQXAVQWNUEZUOZXBXAXCWOXAUJWOXCXA
+      WOVQXCXECUPUQUOUNZWOWNXAVQWNUJUOURAVTWBECUSUQXBVQXDJWFWATXBVQXDXFXGUNVTWB
+      ECUTUQVAVBUQVSVQWCBVCNZFZWCVDNWCTZJZSXHFZSVDNSTZJZUIWIWMFVSVQXKXNWPVSXIXJ
+      VSXIWRVSWNWQWRWSVEVSBLFZWNJXIWRVFVSXOWNVSWQXOVSWNWQWRWSVGBVHUQZWTUNABVIUQ
+      VJVSWNXJWTAVKUQUNVSXLXMVSXOXLXPBVLUQXMVSVMVNUNURWCSBCDVOUQVP $.
+  $}
+
+  ${
+    $d b I $.
+    $d b N $.
+    $d b W $.
+    $( In a semiring, the condition that the value at ` I ` is one for
+       indices below ` N ` is definable by a bounded formula, by ~ delta0seteq
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setone $p |- ( ( W e. SRing /\ I e. ( 0 ..^ N ) ) -> { b e. ( (
+        Base ` W ) ^m NN0 ) | ( b ` I ) = ( 1r ` W ) } e. ( W Delta0Setn N ) )
+        $=
+      ( csrg wcel cc0 cfzo co wa cv cn0 c0g cfv csn cxp cbvar ctvaln conen wceq
+      cbs cmap crab cur cdelta0setn simpl cn clt wbr w3a simpr elfzo0 sylib
+      simp1d jca adantr sigma1setf0 syl 3jca tvalnbvar tvalnone eqeq12d
+      rabbidva csterm ctsh simp3d wb simp2d nnnn0 stermbvar mpbird tshbvar
+      stermone tshone a1i delta0seteq eqeltrrd ) CEFZAGBHIFZJZDKZLCMNOPZAQNZCRN
+      ZNIZWAWBSWDNIZTZDCUANLUBIZUCZAWANZCUDNZTZDWHUCZCBUEIZVTVRALFZJZWIWMTVTVRW
+      OVRVSUFZVTWOBUGFZABUHUIZVTVSWOWRWSUJVRVSUKABULUMZUNZUOWPWGWLDWHWPWAWHFZJZ
+      WEWJWFWKXCVRXBWBWHFZJZWOUJWEWJTXCVRXEWOWPVRXBVRWOUFZUPZXCXBXDWPXBUKWPXDXB
+      WPVRXDXFCUQURUPUOZWPWOXBVRWOUKUPUSAWAWBECUTURXCVRXEJWFWKTXCVRXEXGXHUOWAWB
+      ECVAURVBVCURVTVRWCBVDNZFZWCVENWCTZJZSXIFZSVENSTZJZUJWIWNFVTVRXLXOWQVTXJXK
+      VTXJWSVTWOWRWSWTVFVTBLFZWOJXJWSVGVTXPWOVTWRXPVTWOWRWSWTVHBVIURZXAUOABVJUR
+      VKVTWOXKXAAVLURUOVTXMXNVTXPXMXQBVMURXNVTVNVOUOUSWCSBCDVPURVQ $.
+  $}
+
+  ${
+    $d b I $.
+    $d b J $.
+    $d b N $.
+    $d b W $.
+    $( In a semiring, the relation less than or equal at two indices below `
+       N ` is definable by a bounded formula.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setlev $p |- ( ( W e. SRing /\ ( I e. ( 0 ..^ N ) /\ J e. ( 0 ..^
+        N ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( ( b ` I ) ( lt ` W ) ( b
+        ` J ) \/ ( b ` I ) = ( b ` J ) ) } e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cc0 cfzo co wa cv cfv cplt wbr cbs cn0 cmap crab wceq cun wo
+      cdelta0setn unrab a1i w3a simpl simpr jca delta0setltv syl delta0seteqv
+      3jca delta0setun eqeltrrd ) DFGZAHCIJZGBUQGKZKZAELZMZBUTMZDNMOZEDPMQRJZSZ
+      VAVBTZEVDSZUAZVCVFUBEVDSZDCUCJZVHVITUSVCVFEVDUDUEUSUPVEVJGZVGVJGZUFVHVJGU
+      SUPVKVLUPURUGZUSUSVKUSUPURVMUPURUHUIZABCDEUJUKUSUSVLVNABCDEULUKUMVEVGCDUN
+      UKUO $.
+  $}
+
+  ${
+    $( The list ` ( I Consn ( J Consn ( NN0 X. { 0 } ) ) ) ` of 2 indices
+       below ` L ` is a renaming of indices below ` L ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setrf $p |- ( ( I e. ( 0 ..^ L ) /\ J e. ( 0 ..^ L ) ) -> ( I
+        Consn ( J Consn ( NN0 X. { 0 } ) ) ) : NN0 --> ( 0 ..^ L ) ) $=
+      ( cc0 cfzo co wcel wa cn0 csn cxp cconsn cmap wf id simpld simprd cn clt
+      wbr w3a elfzo0 sylib simp2d lbfzo0 sylibr fconst6g syl cvv wb ovex a1i
+      nn0ex jca elmapg mpbird consncl elmapi ) ADCEFZGZBUSGZHZABIDJKZLFZLFZUSIM
+      FZGZIUSVENVBUTVDVFGZHVGVBUTVHVBUTVAVBOZPZVBVAVCVFGZHVHVBVAVKVBUTVAVIQVBVK
+      IUSVCNZVBDUSGZVLVBCRGZVMVBAIGZVNACSTZVBUTVOVNVPUAVJACUBUCUDCUEUFIDUSUGUHV
+      BUSUIGZIUIGZHVKVLUJVBVQVRVQVBDCEUKULVRVBUMULUNUSIVCUIUIUOUHUPUNBVCUSUQUHU
+      NAVDUSUQUHVEUSIURUH $.
+  $}
+
+  ${
+    $( The list ` ( I Consn ( J Consn ( K Consn ( NN0 X. { 0 } ) ) ) ) ` of
+       3 indices below ` L ` is a renaming of indices below ` L ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setrf3 $p |- ( ( I e. ( 0 ..^ L ) /\ J e. ( 0 ..^ L ) /\ K e. ( 0
+        ..^ L ) ) -> ( I Consn ( J Consn ( K Consn ( NN0 X. { 0 } ) ) ) ) : NN0
+        --> ( 0 ..^ L ) ) $=
+      ( cc0 cfzo co wcel w3a cn0 csn cxp cconsn cmap wf wa id simp1d simp2d
+      simp3d cn clt wbr elfzo0 sylib lbfzo0 sylibr fconst6g syl cvv wb ovex a1i
+      nn0ex jca elmapg mpbird consncl elmapi ) AEDFGZHZBUTHZCUTHZIZABCJEKLZMGZM
+      GZMGZUTJNGZHZJUTVHOVDVAVGVIHZPVJVDVAVKVDVAVBVCVDQZRZVDVBVFVIHZPVKVDVBVNVD
+      VAVBVCVLSVDVCVEVIHZPVNVDVCVOVDVAVBVCVLTVDVOJUTVEOZVDEUTHZVPVDDUAHZVQVDAJH
+      ZVRADUBUCZVDVAVSVRVTIVMADUDUESDUFUGJEUTUHUIVDUTUJHZJUJHZPVOVPUKVDWAWBWAVD
+      EDFULUMWBVDUNUMUOUTJVEUJUJUPUIUQUOCVEUTURUIUOBVFUTURUIUOAVGUTURUIVHUTJUSU
+      I $.
+  $}
+
+  ${
+    $d b c p $.
+    $d b K $.
+    $d b N $.
+    $d b R $.
+    $d b S $.
+    $d b W $.
+    $d c K $.
+    $d c N $.
+    $d c R $.
+    $d c S $.
+    $d c W $.
+    $d p K $.
+    $d p N $.
+    $d p R $.
+    $d p S $.
+    $d p W $.
+    $( Reindexing of definable sets:  if ` S ` is definable by a bounded
+       formula of level ` N ` , and ` R ` maps the indices to indices below ` K
+       ` , then the set of assignments ` b ` with ` ( b o. R ) ` in ` S ` is
+       definable at level ` K ` .  The formula is the renaming of the formula
+       of ` S ` by ` R ` , see ~ sigma1setsatren .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setren $p |- ( ( W e. SRing /\ S e. ( W Delta0Setn N ) /\ R : NN0
+        --> ( 0 ..^ K ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b o. R ) e. S }
+        e. ( W Delta0Setn K ) ) $=
+      ( csrg wcel cdelta0setn co cn0 cc0 cfzo wf w3a vp cv cdelta0n wbr cfsh
+      cfv wceq wa vc c0g csn cxp csatn wb cbs cmap wral wex ccom crab simp2
+      delta0setelim syl cbvar cfrewn simp1 adantr csterm simp3 sigma1setbvf
+      simpr simpld jca delta0setsb csform ctsh delta0nsf simprd wss 0nn0 a1i
+      fzossnn0 fss syl2anc sigma1settshbv 3jca sigma1setfsh sigma1setf0
+      sigma1setsatren elmapi fco cvv fvex nn0ex elmapg mpbird id eqidd eleq12d
+      breq12d bibi12d rspcv sylc bitr4d ralrimiva delta0setrab ex exlimdv mpd )
+      EGHZBEDIJHZKLCMJZANZOZDPQZRSZXJTUAXJUBZUCZUDQZBHZXNKEUEUAUFUGZXJEUHUAZUAZ
+      SZUIZUDEUJUAZKUKJZULZUCZPUMZFQZAUNZBHZFYBUOECIJHZXIXFYEXEXFXHUPBDEPUDUQUR
+      XIYDYIPXIYDYIXIYDUCZXECUSAUNZXJUTUAUAZRSZYLTUAYLUBZUCZYFXPYLXQUASZYHUIZFY
+      BULZOYIYJXEYOYRXIXEYDXEXFXHVAZVBZYJYMYNYJKCVCUAYKNZXKUCYMYJUUAXKYJXHUUAXI
+      XHYDXEXFXHVDVBZACVEURZYJXKXLYJXMYCXIYDVFZVGZVGZVHXJYKCDVIURYJXJDVJUAHZUUA
+      VKYKUNYKUBZXLUCZOYNYJUUGUUAUUIYJDKHZUUGYJXKUUJUUGUCUUFXJDVLURVMZUUCYJUUHX
+      LYJKKANZUUHYJXHXGKVNZUULUUBYJLKHZUUMUUNYJVOVPLCVQURKXGKAVRVSZAVTURYJXKXLU
+      UEVMVHWAXJYKCDWBURVHYJYQFYBYJYFYBHZUCZYPYGXPXRSZYHUUQXEXHUUGUUPXPYBHZUCZU
+      CZOYPUURUIUUQXEXHUVAYJXEUUPYTVBYJXHUUPUUBVBUUQUUGUUTYJUUGUUPUUKVBUUQUUPUU
+      SYJUUPVFZYJUUSUUPXIUUSYDXIXEUUSYSEWCURVBVBVHVHWAXJYFAXPCDEWDURUUQYGYBHZYC
+      YHUURUIZUUQUVCKYAYGNZUUQKYAYFNZUULUVEUUQUUPUVFUVBYFYAKWEURYJUULUUPUUOVBKK
+      YAYFAWFVSUUQYAWGHZKWGHZUCUVCUVEUIUUQUVGUVHUVGUUQEUJWHVPUVHUUQWIVPVHYAKYGW
+      GWGWJURWKYJYCUUPYJXMYCUUDVMVBXTUVDUDYGYBXNYGUBZXOYHXSUURUVIXNYGBBUVIWLZUV
+      IBWMWNUVIXNYGXPXPXRUVJUVIXPWMWOWPWQWRWSWTWAYHYLCGEFXAURXBXCXD $.
+  $}
+
+  ${
+    $d b z $.
+    $d b I $.
+    $d b J $.
+    $d b L $.
+    $d b T $.
+    $d b W $.
+    $d z I $.
+    $d z J $.
+    $d z L $.
+    $d z T $.
+    $d z W $.
+    $( Definable relations with chosen indices:  if a binary relation ` T `
+       between the values at 0 and 1 is definable by a bounded formula, then
+       the same relation between the values at any indices ` I ` , ` J ` below
+       ` L ` is definable at level ` L ` , by ~ delta0setren .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setren2 $p |- ( ( W e. SRing /\ { b e. ( ( Base ` W ) ^m NN0 ) |
+        ( b ` 0 ) T ( b ` 1 ) } e. ( W Delta0Setn 2 ) /\ ( I e. ( 0 ..^ L ) /\
+        J e. ( 0 ..^ L ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b ` I ) T (
+        b ` J ) } e. ( W Delta0Setn L ) ) $=
+      ( csrg wcel cc0 cv cfv c1 wbr cbs cn0 cmap co crab c2 cdelta0setn cfzo wa
+      w3a csn cxp cconsn ccom vz wf wceq simp3 sigma1setrf syl jca wb id eqidd
+      fveq12d breq12d elrab a1i simpr elmapi wss simpl adantr 0nn0 fzossnn0 fss
+      syl2anc fco cvv fvex nn0ex elmapg mpbird biantrurd bitr4d fvco3 simpld
+      elexd ovex consn0 fveq2d eqtrd 1nn0 caddc 0p1e1 3jca consnp1 simprd snex
+      xpex eqtr3d bitrd rabbidva simp1 cbvrabv simp2 eqeltrrd delta0setren ) EG
+      HZIFJZKZLXCKZAMZFENKZOPQZRZESTQZHZBIDUAQZHZCXLHZUBZUCZXCBCOIUDZUEZUFQZUFQ
+      ZUGZIUHJZKZLYBKZAMZUHXHRZHZFXHRZBXCKZCXCKZAMZFXHRZEDTQZXPOXLXTUIZXOUBZYHY
+      LUJXPYNXOXPXOYNXBXKXOUKZBCDULUMZYPUNYOYGYKFXHYOXCXHHZUBZYGIYAKZLYAKZAMZYK
+      YSYGYAXHHZUUBUBZUUBYGUUDUOYSYEUUBUHYAXHYBYAUJZYCYTYDUUAAUUEIIYBYAUUEUPZUU
+      EIUQURUUELLYBYAUUFUUELUQURUSUTVAYSUUCUUBYSUUCOXGYAUIZYSOXGXCUIZOOXTUIZUUG
+      YSYRUUHYOYRVBXCXGOVCUMYSYNXLOVDZUUIYOYNYRYNXOVEVFZYSIOHZUUJUULYSVGVAZIDVH
+      UMOXLOXTVIVJOOXGXCXTVKVJYSXGVLHZOVLHZUBUUCUUGUOYSUUNUUOUUNYSENVMVAUUOYSVN
+      VAUNXGOYAVLVLVOUMVPVQVRYSYTYIUUAYJAYSYTIXTKZXCKZYIYSYNUULUBYTUUQUJYSYNUUL
+      UUKUUMUNOXLIXCXTVSUMYSUUPBXCYSBVLHZXSVLHZUBUUPBUJYSUURUUSYSBXLYOXMYRYOXMX
+      NYNXOVBZVTVFWAZUUSYSCXRUFWBVAZUNBXSVLVLWCUMWDWEYSUUALXTKZXCKZYJYSYNLOHZUB
+      UUAUVDUJYSYNUVEUUKUVEYSWFVAUNOXLLXCXTVSUMYSUVCCXCYSILWGQZXTKZUVCCYSUVFLXT
+      UVFLUJYSWHVAWDYSUVGIXSKZCYSUURUUSUULUCUVGUVHUJYSUURUUSUULUVAUVBUUMWIBXSIV
+      LVLWJUMYSCVLHZXRVLHZUBUVHCUJYSUVIUVJYSCXLYOXNYRYOXMXNUUTWKVFWAUVJYSOXQVNI
+      WLWMVAUNCXRVLVLWCUMWEWNWDWEUSWOWPUMXPXBYFXJHZYNUCYHYMHXPXBUVKYNXBXKXOWQXP
+      XIYFXJXIYFUJXPXFYEFUHXHXCYBUJZXDYCXEYDAUVLIIXCYBUVLUPZUVLIUQURUVLLLXCYBUV
+      MUVLLUQURUSWRVAXBXKXOWSWTYQWIXTYFDSEFXAUMWT $.
+  $}
+
+  ${
+    $d b z $.
+    $d b I $.
+    $d b J $.
+    $d b K $.
+    $d b L $.
+    $d b T $.
+    $d b W $.
+    $d z I $.
+    $d z J $.
+    $d z K $.
+    $d z L $.
+    $d z T $.
+    $d z W $.
+    $( Definable relations with chosen indices:  if a ternary relation ` T `
+       between the values at 0, 1 and 2 is definable by a bounded formula, then
+       the same relation between the values at any indices ` I ` , ` J ` , ` K
+       ` below ` L ` is definable at level ` L ` , by ~ delta0setren .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setren3 $p |- ( ( W e. SRing /\ { b e. ( ( Base ` W ) ^m NN0 ) |
+        <. ( b ` 0 ) , ( b ` 1 ) >. T ( b ` 2 ) } e. ( W Delta0Setn 3 ) /\ ( I
+        e. ( 0 ..^ L ) /\ J e. ( 0 ..^ L ) /\ K e. ( 0 ..^ L ) ) ) -> { b e. (
+        ( Base ` W ) ^m NN0 ) | <. ( b ` I ) , ( b ` J ) >. T ( b ` K ) } e. (
+        W Delta0Setn L ) ) $=
+      ( csrg wcel cc0 cv cfv c1 cop c2 wbr cbs cn0 cmap co crab c3 cdelta0setn
+      cfzo w3a csn cxp cconsn ccom vz wf wa wceq simp3 sigma1setrf3 syl jca wb
+      id eqidd fveq12d opeq12d breq12d elrab a1i simpr elmapi wss simpl adantr
+      0nn0 fzossnn0 fss syl2anc fco cvv fvex nn0ex elmapg mpbird biantrurd
+      bitr4d fvco3 simp1d elexd ovex consn0 fveq2d eqtrd 1nn0 caddc 0p1e1 3jca
+      consnp1 simp2d eqtr3d 2nn0 1p1e2 simp3d snex xpex bitrd rabbidva simp1
+      cbvrabv simp2 eqeltrrd delta0setren ) FHIZJGKZLZMXJLZNZOXJLZAPZGFQLZRSTZU
+      AZFUBUCTZIZBJEUDTZIZCYAIZDYAIZUEZUEZXJBCDRJUFZUGZUHTZUHTZUHTZUIZJUJKZLZMY
+      MLZNZOYMLZAPZUJXQUAZIZGXQUAZBXJLZCXJLZNZDXJLZAPZGXQUAZFEUCTZYFRYAYKUKZYEU
+      LZUUAUUGUMYFUUIYEYFYEUUIXIXTYEUNZBCDEUOUPZUUKUQUUJYTUUFGXQUUJXJXQIZULZYTJ
+      YLLZMYLLZNZOYLLZAPZUUFUUNYTYLXQIZUUSULZUUSYTUVAURUUNYRUUSUJYLXQYMYLUMZYPU
+      UQYQUURAUVBYNUUOYOUUPUVBJJYMYLUVBUSZUVBJUTVAUVBMMYMYLUVCUVBMUTVAVBUVBOOYM
+      YLUVCUVBOUTVAVCVDVEUUNUUTUUSUUNUUTRXPYLUKZUUNRXPXJUKZRRYKUKZUVDUUNUUMUVEU
+      UJUUMVFXJXPRVGUPUUNUUIYARVHZUVFUUJUUIUUMUUIYEVIVJZUUNJRIZUVGUVIUUNVKVEZJE
+      VLUPRYARYKVMVNRRXPXJYKVOVNUUNXPVPIZRVPIZULUUTUVDURUUNUVKUVLUVKUUNFQVQVEUV
+      LUUNVRVEUQXPRYLVPVPVSUPVTWAWBUUNUUQUUDUURUUEAUUNUUOUUBUUPUUCUUNUUOJYKLZXJ
+      LZUUBUUNUUIUVIULUUOUVNUMUUNUUIUVIUVHUVJUQRYAJXJYKWCUPUUNUVMBXJUUNBVPIZYJV
+      PIZULUVMBUMUUNUVOUVPUUNBYAUUJYBUUMUUJYBYCYDUUIYEVFZWDVJWEZUVPUUNCYIUHWFVE
+      ZUQBYJVPVPWGUPWHWIUUNUUPMYKLZXJLZUUCUUNUUIMRIZULUUPUWAUMUUNUUIUWBUVHUWBUU
+      NWJVEZUQRYAMXJYKWCUPUUNUVTCXJUUNJMWKTZYKLZUVTCUUNUWDMYKUWDMUMUUNWLVEZWHUU
+      NUWEJYJLZCUUNUVOUVPUVIUEUWEUWGUMUUNUVOUVPUVIUVRUVSUVJWMBYJJVPVPWNUPUUNCVP
+      IZYIVPIZULUWGCUMUUNUWHUWIUUNCYAUUJYCUUMUUJYBYCYDUVQWOVJWEZUWIUUNDYHUHWFVE
+      ZUQCYIVPVPWGUPWIWPWHWIVBUUNUUROYKLZXJLZUUEUUNUUIORIZULUURUWMUMUUNUUIUWNUV
+      HUWNUUNWQVEUQRYAOXJYKWCUPUUNUWLDXJUUNMMWKTZYKLZUWLDUUNUWOOYKUWOOUMUUNWRVE
+      WHUUNUWPMYJLZDUUNUVOUVPUWBUEUWPUWQUMUUNUVOUVPUWBUVRUVSUWCWMBYJMVPVPWNUPUU
+      NUWDYJLZUWQDUUNUWDMYJUWFWHUUNUWRJYILZDUUNUWHUWIUVIUEUWRUWSUMUUNUWHUWIUVIU
+      WJUWKUVJWMCYIJVPVPWNUPUUNDVPIZYHVPIZULUWSDUMUUNUWTUXAUUNDYAUUJYDUUMUUJYBY
+      CYDUVQWSVJWEUXAUUNRYGVRJWTXAVEUQDYHVPVPWGUPWIWPWIWPWHWIVCXBXCUPYFXIYSXSIZ
+      UUIUEUUAUUHIYFXIUXBUUIXIXTYEXDYFXRYSXSXRYSUMYFXOYRGUJXQXJYMUMZXMYPXNYQAUX
+      CXKYNXLYOUXCJJXJYMUXCUSZUXCJUTVAUXCMMXJYMUXDUXCMUTVAVBUXCOOXJYMUXDUXCOUTV
+      AVCXEVEXIXTYEXFXGUULWMYKYSEUBFGXHUPXG $.
+  $}
+
+  ${
+    $d b c p $.
+    $d b K $.
+    $d b N $.
+    $d b R $.
+    $d b S $.
+    $d b W $.
+    $d c K $.
+    $d c N $.
+    $d c R $.
+    $d c S $.
+    $d c W $.
+    $d p K $.
+    $d p N $.
+    $d p R $.
+    $d p S $.
+    $d p W $.
+    $( Reindexing of definable sets:  if ` S ` is definable by a Sigma-1
+       formula of level ` N ` , and ` R ` maps the indices to indices below ` K
+       ` , then the set of assignments ` b ` with ` ( b o. R ) ` in ` S ` is
+       definable at level ` K ` .  The formula is the renaming of the formula
+       of ` S ` by ` R ` , see ~ sigma1setsatren .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setren $p |- ( ( W e. SRing /\ S e. ( W Sigma1Setn N ) /\ R : NN0
+        --> ( 0 ..^ K ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b o. R ) e. S }
+        e. ( W Sigma1Setn K ) ) $=
+      ( csrg wcel csigma1setn co cn0 cc0 cfzo wf w3a vp cv csigma1n wbr cfsh
+      cfv wceq wa vc c0g csn cxp csatn wb cbs cmap wral wex ccom crab simp2
+      sigma1setelim syl cbvar cfrewn simp1 adantr csterm simp3 sigma1setbvf
+      simpr simpld jca sigma1setsb csform ctsh sigma1nsf simprd wss 0nn0 a1i
+      fzossnn0 fss syl2anc sigma1settshbv 3jca sigma1setfsh sigma1setf0
+      sigma1setsatren elmapi fco cvv fvex nn0ex elmapg mpbird id eqidd eleq12d
+      breq12d bibi12d rspcv sylc bitr4d ralrimiva sigma1setrab ex exlimdv mpd )
+      EGHZBEDIJHZKLCMJZANZOZDPQZRSZXJTUAXJUBZUCZUDQZBHZXNKEUEUAUFUGZXJEUHUAZUAZ
+      SZUIZUDEUJUAZKUKJZULZUCZPUMZFQZAUNZBHZFYBUOECIJHZXIXFYEXEXFXHUPBDEPUDUQUR
+      XIYDYIPXIYDYIXIYDUCZXECUSAUNZXJUTUAUAZRSZYLTUAYLUBZUCZYFXPYLXQUASZYHUIZFY
+      BULZOYIYJXEYOYRXIXEYDXEXFXHVAZVBZYJYMYNYJKCVCUAYKNZXKUCYMYJUUAXKYJXHUUAXI
+      XHYDXEXFXHVDVBZACVEURZYJXKXLYJXMYCXIYDVFZVGZVGZVHXJYKCDVIURYJXJDVJUAHZUUA
+      VKYKUNYKUBZXLUCZOYNYJUUGUUAUUIYJDKHZUUGYJXKUUJUUGUCUUFXJDVLURVMZUUCYJUUHX
+      LYJKKANZUUHYJXHXGKVNZUULUUBYJLKHZUUMUUNYJVOVPLCVQURKXGKAVRVSZAVTURYJXKXLU
+      UEVMVHWAXJYKCDWBURVHYJYQFYBYJYFYBHZUCZYPYGXPXRSZYHUUQXEXHUUGUUPXPYBHZUCZU
+      CZOYPUURUIUUQXEXHUVAYJXEUUPYTVBYJXHUUPUUBVBUUQUUGUUTYJUUGUUPUUKVBUUQUUPUU
+      SYJUUPVFZYJUUSUUPXIUUSYDXIXEUUSYSEWCURVBVBVHVHWAXJYFAXPCDEWDURUUQYGYBHZYC
+      YHUURUIZUUQUVCKYAYGNZUUQKYAYFNZUULUVEUUQUUPUVFUVBYFYAKWEURYJUULUUPUUOVBKK
+      YAYFAWFVSUUQYAWGHZKWGHZUCUVCUVEUIUUQUVGUVHUVGUUQEUJWHVPUVHUUQWIVPVHYAKYGW
+      GWGWJURWKYJYCUUPYJXMYCUUDVMVBXTUVDUDYGYBXNYGUBZXOYHXSUURUVIXNYGBBUVIWLZUV
+      IBWMWNUVIXNYGXPXPXRUVJUVIXPWMWOWPWQWRWSWTWAYHYLCGEFXAURXBXCXD $.
+  $}
+
+  ${
+    $d b z $.
+    $d b I $.
+    $d b J $.
+    $d b L $.
+    $d b T $.
+    $d b W $.
+    $d z I $.
+    $d z J $.
+    $d z L $.
+    $d z T $.
+    $d z W $.
+    $( Definable relations with chosen indices:  if a binary relation ` T `
+       between the values at 0 and 1 is definable by a Sigma-1 formula, then
+       the same relation between the values at any indices ` I ` , ` J ` below
+       ` L ` is definable at level ` L ` , by ~ sigma1setren .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setren2 $p |- ( ( W e. SRing /\ { b e. ( ( Base ` W ) ^m NN0 ) |
+        ( b ` 0 ) T ( b ` 1 ) } e. ( W Sigma1Setn 2 ) /\ ( I e. ( 0 ..^ L ) /\
+        J e. ( 0 ..^ L ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b ` I ) T (
+        b ` J ) } e. ( W Sigma1Setn L ) ) $=
+      ( csrg wcel cc0 cv cfv c1 wbr cbs cn0 cmap co crab c2 csigma1setn cfzo wa
+      w3a csn cxp cconsn ccom vz wf wceq simp3 sigma1setrf syl jca wb id eqidd
+      fveq12d breq12d elrab a1i simpr elmapi wss simpl adantr 0nn0 fzossnn0 fss
+      syl2anc fco cvv fvex nn0ex elmapg mpbird biantrurd bitr4d fvco3 simpld
+      elexd ovex consn0 fveq2d eqtrd 1nn0 caddc 0p1e1 3jca consnp1 simprd snex
+      xpex eqtr3d bitrd rabbidva simp1 cbvrabv simp2 eqeltrrd sigma1setren ) EG
+      HZIFJZKZLXCKZAMZFENKZOPQZRZESTQZHZBIDUAQZHZCXLHZUBZUCZXCBCOIUDZUEZUFQZUFQ
+      ZUGZIUHJZKZLYBKZAMZUHXHRZHZFXHRZBXCKZCXCKZAMZFXHRZEDTQZXPOXLXTUIZXOUBZYHY
+      LUJXPYNXOXPXOYNXBXKXOUKZBCDULUMZYPUNYOYGYKFXHYOXCXHHZUBZYGIYAKZLYAKZAMZYK
+      YSYGYAXHHZUUBUBZUUBYGUUDUOYSYEUUBUHYAXHYBYAUJZYCYTYDUUAAUUEIIYBYAUUEUPZUU
+      EIUQURUUELLYBYAUUFUUELUQURUSUTVAYSUUCUUBYSUUCOXGYAUIZYSOXGXCUIZOOXTUIZUUG
+      YSYRUUHYOYRVBXCXGOVCUMYSYNXLOVDZUUIYOYNYRYNXOVEVFZYSIOHZUUJUULYSVGVAZIDVH
+      UMOXLOXTVIVJOOXGXCXTVKVJYSXGVLHZOVLHZUBUUCUUGUOYSUUNUUOUUNYSENVMVAUUOYSVN
+      VAUNXGOYAVLVLVOUMVPVQVRYSYTYIUUAYJAYSYTIXTKZXCKZYIYSYNUULUBYTUUQUJYSYNUUL
+      UUKUUMUNOXLIXCXTVSUMYSUUPBXCYSBVLHZXSVLHZUBUUPBUJYSUURUUSYSBXLYOXMYRYOXMX
+      NYNXOVBZVTVFWAZUUSYSCXRUFWBVAZUNBXSVLVLWCUMWDWEYSUUALXTKZXCKZYJYSYNLOHZUB
+      UUAUVDUJYSYNUVEUUKUVEYSWFVAUNOXLLXCXTVSUMYSUVCCXCYSILWGQZXTKZUVCCYSUVFLXT
+      UVFLUJYSWHVAWDYSUVGIXSKZCYSUURUUSUULUCUVGUVHUJYSUURUUSUULUVAUVBUUMWIBXSIV
+      LVLWJUMYSCVLHZXRVLHZUBUVHCUJYSUVIUVJYSCXLYOXNYRYOXMXNUUTWKVFWAUVJYSOXQVNI
+      WLWMVAUNCXRVLVLWCUMWEWNWDWEUSWOWPUMXPXBYFXJHZYNUCYHYMHXPXBUVKYNXBXKXOWQXP
+      XIYFXJXIYFUJXPXFYEFUHXHXCYBUJZXDYCXEYDAUVLIIXCYBUVLUPZUVLIUQURUVLLLXCYBUV
+      MUVLLUQURUSWRVAXBXKXOWSWTYQWIXTYFDSEFXAUMWT $.
+  $}
+
+  ${
+    $d b z $.
+    $d b I $.
+    $d b J $.
+    $d b K $.
+    $d b L $.
+    $d b T $.
+    $d b W $.
+    $d z I $.
+    $d z J $.
+    $d z K $.
+    $d z L $.
+    $d z T $.
+    $d z W $.
+    $( Definable relations with chosen indices:  if a ternary relation ` T `
+       between the values at 0, 1 and 2 is definable by a Sigma-1 formula, then
+       the same relation between the values at any indices ` I ` , ` J ` , ` K
+       ` below ` L ` is definable at level ` L ` , by ~ sigma1setren .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setren3 $p |- ( ( W e. SRing /\ { b e. ( ( Base ` W ) ^m NN0 ) |
+        <. ( b ` 0 ) , ( b ` 1 ) >. T ( b ` 2 ) } e. ( W Sigma1Setn 3 ) /\ ( I
+        e. ( 0 ..^ L ) /\ J e. ( 0 ..^ L ) /\ K e. ( 0 ..^ L ) ) ) -> { b e. (
+        ( Base ` W ) ^m NN0 ) | <. ( b ` I ) , ( b ` J ) >. T ( b ` K ) } e. (
+        W Sigma1Setn L ) ) $=
+      ( csrg wcel cc0 cv cfv c1 cop c2 wbr cbs cn0 cmap co crab c3 csigma1setn
+      cfzo w3a csn cxp cconsn ccom vz wf wa wceq simp3 sigma1setrf3 syl jca wb
+      id eqidd fveq12d opeq12d breq12d elrab a1i simpr elmapi wss simpl adantr
+      0nn0 fzossnn0 fss syl2anc fco cvv fvex nn0ex elmapg mpbird biantrurd
+      bitr4d fvco3 simp1d elexd ovex consn0 fveq2d eqtrd 1nn0 caddc 0p1e1 3jca
+      consnp1 simp2d eqtr3d 2nn0 1p1e2 simp3d snex xpex bitrd rabbidva simp1
+      cbvrabv simp2 eqeltrrd sigma1setren ) FHIZJGKZLZMXJLZNZOXJLZAPZGFQLZRSTZU
+      AZFUBUCTZIZBJEUDTZIZCYAIZDYAIZUEZUEZXJBCDRJUFZUGZUHTZUHTZUHTZUIZJUJKZLZMY
+      MLZNZOYMLZAPZUJXQUAZIZGXQUAZBXJLZCXJLZNZDXJLZAPZGXQUAZFEUCTZYFRYAYKUKZYEU
+      LZUUAUUGUMYFUUIYEYFYEUUIXIXTYEUNZBCDEUOUPZUUKUQUUJYTUUFGXQUUJXJXQIZULZYTJ
+      YLLZMYLLZNZOYLLZAPZUUFUUNYTYLXQIZUUSULZUUSYTUVAURUUNYRUUSUJYLXQYMYLUMZYPU
+      UQYQUURAUVBYNUUOYOUUPUVBJJYMYLUVBUSZUVBJUTVAUVBMMYMYLUVCUVBMUTVAVBUVBOOYM
+      YLUVCUVBOUTVAVCVDVEUUNUUTUUSUUNUUTRXPYLUKZUUNRXPXJUKZRRYKUKZUVDUUNUUMUVEU
+      UJUUMVFXJXPRVGUPUUNUUIYARVHZUVFUUJUUIUUMUUIYEVIVJZUUNJRIZUVGUVIUUNVKVEZJE
+      VLUPRYARYKVMVNRRXPXJYKVOVNUUNXPVPIZRVPIZULUUTUVDURUUNUVKUVLUVKUUNFQVQVEUV
+      LUUNVRVEUQXPRYLVPVPVSUPVTWAWBUUNUUQUUDUURUUEAUUNUUOUUBUUPUUCUUNUUOJYKLZXJ
+      LZUUBUUNUUIUVIULUUOUVNUMUUNUUIUVIUVHUVJUQRYAJXJYKWCUPUUNUVMBXJUUNBVPIZYJV
+      PIZULUVMBUMUUNUVOUVPUUNBYAUUJYBUUMUUJYBYCYDUUIYEVFZWDVJWEZUVPUUNCYIUHWFVE
+      ZUQBYJVPVPWGUPWHWIUUNUUPMYKLZXJLZUUCUUNUUIMRIZULUUPUWAUMUUNUUIUWBUVHUWBUU
+      NWJVEZUQRYAMXJYKWCUPUUNUVTCXJUUNJMWKTZYKLZUVTCUUNUWDMYKUWDMUMUUNWLVEZWHUU
+      NUWEJYJLZCUUNUVOUVPUVIUEUWEUWGUMUUNUVOUVPUVIUVRUVSUVJWMBYJJVPVPWNUPUUNCVP
+      IZYIVPIZULUWGCUMUUNUWHUWIUUNCYAUUJYCUUMUUJYBYCYDUVQWOVJWEZUWIUUNDYHUHWFVE
+      ZUQCYIVPVPWGUPWIWPWHWIVBUUNUUROYKLZXJLZUUEUUNUUIORIZULUURUWMUMUUNUUIUWNUV
+      HUWNUUNWQVEUQRYAOXJYKWCUPUUNUWLDXJUUNMMWKTZYKLZUWLDUUNUWOOYKUWOOUMUUNWRVE
+      WHUUNUWPMYJLZDUUNUVOUVPUWBUEUWPUWQUMUUNUVOUVPUWBUVRUVSUWCWMBYJMVPVPWNUPUU
+      NUWDYJLZUWQDUUNUWDMYJUWFWHUUNUWRJYILZDUUNUWHUWIUVIUEUWRUWSUMUUNUWHUWIUVIU
+      WJUWKUVJWMCYIJVPVPWNUPUUNDVPIZYHVPIZULUWSDUMUUNUWTUXAUUNDYAUUJYDUUMUUJYBY
+      CYDUVQWSVJWEUXAUUNRYGVRJWTXAVEUQDYHVPVPWGUPWIWPWIWPWHWIVCXBXCUPYFXIYSXSIZ
+      UUIUEUUAUUHIYFXIUXBUUIXIXTYEXDYFXRYSXSXRYSUMYFXOYRGUJXQXJYMUMZXMYPXNYQAUX
+      CXKYNXLYOUXCJJXJYMUXCUSZUXCJUTVAUXCMMXJYMUXDUXCMUTVAVBUXCOOXJYMUXDUXCOUTV
+      AVCXEVEXIXTYEXFXGUULWMYKYSEUBFGXHUPXG $.
+  $}
+
+  ${
+    $d b c p x $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $d x N $.
+    $d x S $.
+    $d x W $.
+    $( Projection of definable sets:  if ` S ` is definable by a Sigma-1
+       formula of level ` N + 1 ` , then the set of assignments ` b ` such that
+       ` ( x Consn b ) ` is in ` S ` for some element ` x ` of the structure is
+       definable at level ` N ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sigma1setex $p |- ( ( W e. SRing /\ N e. NN0 /\ S e. ( W Sigma1Setn ( N
+        + 1 ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | E. x e. ( Base ` W ) ( x
+        Consn b ) e. S } e. ( W Sigma1Setn N ) ) $=
+      ( csrg wcel cn0 c1 caddc co csigma1setn w3a vp cv csigma1n wbr cfsh cfv
+      wceq wa vc c0g csn cxp csatn wb cbs cmap wral wex cconsn wrex crab simp3
+      sigma1setelim syl cexn simp1 adantr simp2 simpr simpld jca sigma1nexn
+      csform wss sformss a1i sigma1nsf simprd sseldd eqeltrd fshex fveq2d eqtrd
+      satnexb sigma1setf0 biantrurd bitr4d consncl id eqidd eleq12d breq12d
+      bibi12d rspcv sylc bicomd rexbidva bitrd ralrimiva 3jca sigma1setrab ex
+      exlimdv mpd ) DFGZCHGZBDCIJKZLKGZMZWTNOZPQZXCRSZXCTZUAZUBOZBGZXHHDUCSUDUE
+      ZXCDUFSZSZQZUGZUBDUHSZHUIKZUJZUAZNUKZAOZEOZULKZBGZAXOUMZEXPUNDCLKGZXBXAXS
+      WRWSXAUOBWTDNUBUPUQXBXRYENXBXRYEXBXRUAZWRCXCURSZPQZYGRSZYGTZUAZYAXJYGXKSQ
+      ZYDUGZEXPUJZMYEYFWRYKYNXBWRXRWRWSXAUSZUTZYFYHYJYFWSXDUAYHYFWSXDXBWSXRWRWS
+      XAVAUTYFXDXFYFXGXQXBXRVBZVCZVCZVDXCCVEUQYFYIXEURSZYGYFXCHGZXEHGZUAYIYTTYF
+      UUAUUBYFWTVFSZHXCUUCHVGYFWTVHVIYFWTHGZXCUUCGZYFXDUUDUUEUAYSXCWTVJUQVKVLZY
+      FXEXCHYFXDXFYRVKZUUFVMVDXCVNUQYFXEXCURUUGVOVPVDYFYMEXPYFYAXPGZUAZYLYBXJXL
+      QZAXOUMZYDUUIYLUUHXJXPGZUAZUUKUAZUUKUUIWRUUAUAYLUUNUGUUIWRUUAYFWRUUHYPUTY
+      FUUAUUHUUFUTVDXCYAXJFDAVQUQUUIUUMUUKUUIUUHUULYFUUHVBZYFUULUUHXBUULXRXBWRU
+      ULYODVRUQUTUTVDVSVTUUIUUJYCAXOUUIXTXOGZUAZYCUUJUUQYBXPGZXQYCUUJUGZUUQUUPU
+      UHUAUURUUQUUPUUHUUIUUPVBUUIUUHUUPUUOUTVDXTYAXOWAUQUUIXQUUPYFXQUUHYFXGXQYQ
+      VKUTUTXNUUSUBYBXPXHYBTZXIYCXMUUJUUTXHYBBBUUTWBZUUTBWCWDUUTXHYBXJXJXLUVAUU
+      TXJWCWEWFWGWHWIWJWKWLWMYDYGCFDEWNUQWOWPWQ $.
+  $}
+
+  ${
+    $d b c p x $.
+    $d b A $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c A $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p A $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $d x A $.
+    $d x N $.
+    $d x S $.
+    $d x W $.
+    $( Bounded universal quantification of definable sets:  if ` S ` is
+       definable by a bounded formula of level ` N + 1 ` and ` A ` is a
+       semiterm of level ` N ` without free variables, then quantifying the
+       first index of ` S ` over the elements below the value of ` A ` gives a
+       set definable at level ` N ` , by ~ sigma1setalsat .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setbal $p |- ( ( W e. SRing /\ ( A e. ( STerm ` N ) /\ ( TSh ` A
+        ) = A ) /\ S e. ( W Delta0Setn ( N + 1 ) ) ) -> { b e. ( ( Base ` W )
+        ^m NN0 ) | A. x e. ( Base ` W ) ( x ( lt ` W ) ( b ( ( TValn ` W ) ` A
+        ) ( NN0 X. { ( 0g ` W ) } ) ) -> ( x Consn b ) e. S ) } e. ( W
+        Delta0Setn N ) ) $=
+      ( csrg wcel csterm cfv ctsh wceq wa c1 caddc co cdelta0setn w3a vp cv
+      cdelta0n wbr cfsh vc cn0 c0g csn cxp csatn wb cbs cmap wral wex ctvaln
+      cplt cconsn wi crab simp3 delta0setelim syl cc0 cbvar ctbsh cnltn corn
+      caln simp1 adantr simp2 simpld simpr jca delta0nbal csform wss sformss
+      a1i clt stermdm nn0p1gt0 peano2nn0 0nn0 stermbvar mpbird stermoptbshcl
+      stermelnn0 3jca sformnlt delta0nsf simprd sseldd sformor tshbvar eqeltrd
+      stermoptshtbsh fveq2d eqtrd fshnlt oveq12d fshor fshal sigma1setf0
+      sigma1setalsat consncl id eqidd eleq12d breq12d bibi12d rspcv sylc bicomd
+      imbi2d ralbidva bitrd ralrimiva delta0setrab ex exlimdv mpd ) EGHZBDIJHZB
+      KJZBLZMZCEDNOPZQPHZRZYHSTZUAUBZYKUCJZYKLZMZUDTZCHZYPUEEUFJUGUHZYKEUIJZJZU
+      BZUJZUDEUKJZUEULPZUMZMZSUNZATZFTZYRBEUOJJPEUPJUBZUUHUUIUQPZCHZURZAUUCUMZF
+      UUDUSEDQPHZYJYIUUGYCYGYIUTCYHESUDVAVBYJUUFUUOSYJUUFUUOYJUUFMZYCDVCVDJZBVE
+      JZVFPZYKVGPZVHJZUAUBZUVAUCJZUVALZMZUUIYRUVAYSJUBZUUNUJZFUUDUMZRUUOUUPYCUV
+      EUVHYJYCUUFYCYGYIVIZVJZUUPUVBUVDUUPYDYLMUVBUUPYDYLYJYDUUFYJYDYFYCYGYIVKZV
+      LVJZUUPYLYNUUPYOUUEYJUUFVMZVLZVLZVNYKBDVOVBUUPUVCUUTUCJZVHJZUVAUUPUUTUEHZ
+      UVPUEHZMUVCUVQLUUPUVRUVSUUPYHVPJZUEUUTUVTUEVQUUPYHVRVSZUUPUUTUVTHZUUSUVTH
+      ZYKUVTHZMZUUPUWCUWDUUPUWCUUQYHIJZHZUURUWFHZMZUUPUWGUWHUUPUWGVCYHVTUBZUUPD
+      UEHZUWJUUPYDUWKUVLBDWAVBZDWBVBUUPYHUEHZVCUEHZMUWGUWJUJUUPUWMUWNUUPUWKUWMU
+      WLDWCVBZUWNUUPWDVSZVNVCYHWEVBWFZUUPYDUWHUVLBDWGVBZVNUUPUWMUUQUEHZUURUEHZR
+      UWCUWIUJUUPUWMUWSUWTUWOUUPUWGUWSUWQUUQYHWHVBZUUPUWHUWTUWRUURYHWHVBZWIUUQU
+      URYHWJVBWFZUUPUWMUWDUUPYLUWMUWDMUVOYKYHWKVBWLZVNUUPUWMUUSUEHZYKUEHZRUWBUW
+      EUJUUPUWMUXEUXFUWOUUPUVTUEUUSUWAUXCWMZUUPUVTUEYKUWAUXDWMZWIUUSYKYHWNVBWFW
+      MZUUPUVPUUTUEUUPUVPUUSUCJZYMVGPZUUTUUPUXEUXFMZUXJUEHZYMUEHZMZMUVPUXKLUUPU
+      XLUXOUUPUXEUXFUXGUXHVNUUPUXMUXNUUPUXJUUSUEUUPUXJUUQKJZUURKJZVFPZUUSUUPUWS
+      UWTMZUXPUEHZUXQUEHZMZMUXJUXRLUUPUXSUYBUUPUWSUWTUXAUXBVNUUPUXTUYAUUPUXPUUQ
+      UEUUPUWNUXPUUQLUWPVCWOVBZUXAWPUUPUXQUURUEUUPUXQYEVEJZUURUUPYDUXQUYDLUVLBD
+      WQVBUUPYEBVEYJYFUUFYJYDYFUVKWLVJWRWSZUXBWPVNVNUUQUURWTVBUUPUXPUUQUXQUURVF
+      UYCUYEXAWSZUXGWPUUPYMYKUEUUPYLYNUVNWLZUXHWPVNVNUUSYKXBVBUUPUXJUUSYMYKVGUY
+      FUYGXAWSZUXIWPVNUUTXCVBUUPUVPUUTVHUYHWRWSVNUUPUVGFUUDUUPUUIUUDHZMZUVFUUJU
+      UKYRYTUBZURZAUUCUMZUUNUYJYCUYIYRUUDHZMZYDUWDMZRUVFUYMUJUYJYCUYOUYPUUPYCUY
+      IUVJVJUYJUYIUYNUUPUYIVMZUUPUYNUYIYJUYNUUFYJYCUYNUVIEXDVBVJVJVNUYJYDUWDUUP
+      YDUYIUVLVJUUPUWDUYIUXDVJVNWIBYKAUUIYRDGEXEVBUYJUYLUUMAUUCUYJUUHUUCHZMZUYK
+      UULUUJUYSUULUYKUYSUUKUUDHZUUEUULUYKUJZUYSUYRUYIMUYTUYSUYRUYIUYJUYRVMUYJUY
+      IUYRUYQVJVNUUHUUIUUCXFVBUYJUUEUYRUUPUUEUYIUUPYOUUEUVMWLVJVJUUBVUAUDUUKUUD
+      YPUUKLZYQUULUUAUYKVUBYPUUKCCVUBXGZVUBCXHXIVUBYPUUKYRYRYTVUCVUBYRXHXJXKXLX
+      MXNXOXPXQXRWIUUNUVADGEFXSVBXTYAYB $.
+  $}
+
+  ${
+    $d b c p x $.
+    $d b A $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c A $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p A $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $d x A $.
+    $d x N $.
+    $d x S $.
+    $d x W $.
+    $( Bounded existential quantification of definable sets:  if ` S ` is
+       definable by a bounded formula of level ` N + 1 ` and ` A ` is a
+       semiterm of level ` N ` without free variables, then quantifying the
+       first index of ` S ` over the elements below the value of ` A ` gives a
+       set definable at level ` N ` , by ~ sigma1setexsat .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    delta0setbex $p |- ( ( W e. SRing /\ ( A e. ( STerm ` N ) /\ ( TSh ` A
+        ) = A ) /\ S e. ( W Delta0Setn ( N + 1 ) ) ) -> { b e. ( ( Base ` W )
+        ^m NN0 ) | E. x e. ( Base ` W ) ( x ( lt ` W ) ( b ( ( TValn ` W ) ` A
+        ) ( NN0 X. { ( 0g ` W ) } ) ) /\ ( x Consn b ) e. S ) } e. ( W
+        Delta0Setn N ) ) $=
+      ( csrg wcel csterm cfv ctsh wceq wa c1 caddc co cdelta0setn w3a vp cv
+      cdelta0n wbr cfsh vc cn0 c0g csn cxp csatn wb cbs cmap wral wex ctvaln
+      cplt cconsn wrex crab simp3 delta0setelim syl cc0 cbvar ctbsh cltn cann
+      cexn simp1 adantr simp2 simpld simpr jca delta0nbex csform wss sformss
+      a1i clt stermdm nn0p1gt0 peano2nn0 0nn0 stermbvar mpbird stermoptbshcl
+      stermelnn0 3jca sformlt delta0nsf simprd sseldd sforman tshbvar eqeltrd
+      stermoptshtbsh fveq2d eqtrd fshlt oveq12d fshan fshex sigma1setf0
+      sigma1setexsat consncl id eqidd eleq12d breq12d bibi12d rspcv sylc bicomd
+      anbi2d rexbidva bitrd ralrimiva delta0setrab ex exlimdv mpd ) EGHZBDIJHZB
+      KJZBLZMZCEDNOPZQPHZRZYHSTZUAUBZYKUCJZYKLZMZUDTZCHZYPUEEUFJUGUHZYKEUIJZJZU
+      BZUJZUDEUKJZUEULPZUMZMZSUNZATZFTZYRBEUOJJPEUPJUBZUUHUUIUQPZCHZMZAUUCURZFU
+      UDUSEDQPHZYJYIUUGYCYGYIUTCYHESUDVAVBYJUUFUUOSYJUUFUUOYJUUFMZYCDVCVDJZBVEJ
+      ZVFPZYKVGPZVHJZUAUBZUVAUCJZUVALZMZUUIYRUVAYSJUBZUUNUJZFUUDUMZRUUOUUPYCUVE
+      UVHYJYCUUFYCYGYIVIZVJZUUPUVBUVDUUPYDYLMUVBUUPYDYLYJYDUUFYJYDYFYCYGYIVKZVL
+      VJZUUPYLYNUUPYOUUEYJUUFVMZVLZVLZVNYKBDVOVBUUPUVCUUTUCJZVHJZUVAUUPUUTUEHZU
+      VPUEHZMUVCUVQLUUPUVRUVSUUPYHVPJZUEUUTUVTUEVQUUPYHVRVSZUUPUUTUVTHZUUSUVTHZ
+      YKUVTHZMZUUPUWCUWDUUPUWCUUQYHIJZHZUURUWFHZMZUUPUWGUWHUUPUWGVCYHVTUBZUUPDU
+      EHZUWJUUPYDUWKUVLBDWAVBZDWBVBUUPYHUEHZVCUEHZMUWGUWJUJUUPUWMUWNUUPUWKUWMUW
+      LDWCVBZUWNUUPWDVSZVNVCYHWEVBWFZUUPYDUWHUVLBDWGVBZVNUUPUWMUUQUEHZUURUEHZRU
+      WCUWIUJUUPUWMUWSUWTUWOUUPUWGUWSUWQUUQYHWHVBZUUPUWHUWTUWRUURYHWHVBZWIUUQUU
+      RYHWJVBWFZUUPUWMUWDUUPYLUWMUWDMUVOYKYHWKVBWLZVNUUPUWMUUSUEHZYKUEHZRUWBUWE
+      UJUUPUWMUXEUXFUWOUUPUVTUEUUSUWAUXCWMZUUPUVTUEYKUWAUXDWMZWIUUSYKYHWNVBWFWM
+      ZUUPUVPUUTUEUUPUVPUUSUCJZYMVGPZUUTUUPUXEUXFMZUXJUEHZYMUEHZMZMUVPUXKLUUPUX
+      LUXOUUPUXEUXFUXGUXHVNUUPUXMUXNUUPUXJUUSUEUUPUXJUUQKJZUURKJZVFPZUUSUUPUWSU
+      WTMZUXPUEHZUXQUEHZMZMUXJUXRLUUPUXSUYBUUPUWSUWTUXAUXBVNUUPUXTUYAUUPUXPUUQU
+      EUUPUWNUXPUUQLUWPVCWOVBZUXAWPUUPUXQUURUEUUPUXQYEVEJZUURUUPYDUXQUYDLUVLBDW
+      QVBUUPYEBVEYJYFUUFYJYDYFUVKWLVJWRWSZUXBWPVNVNUUQUURWTVBUUPUXPUUQUXQUURVFU
+      YCUYEXAWSZUXGWPUUPYMYKUEUUPYLYNUVNWLZUXHWPVNVNUUSYKXBVBUUPUXJUUSYMYKVGUYF
+      UYGXAWSZUXIWPVNUUTXCVBUUPUVPUUTVHUYHWRWSVNUUPUVGFUUDUUPUUIUUDHZMZUVFUUJUU
+      KYRYTUBZMZAUUCURZUUNUYJYCUYIYRUUDHZMZYDUWDMZRUVFUYMUJUYJYCUYOUYPUUPYCUYIU
+      VJVJUYJUYIUYNUUPUYIVMZUUPUYNUYIYJUYNUUFYJYCUYNUVIEXDVBVJVJVNUYJYDUWDUUPYD
+      UYIUVLVJUUPUWDUYIUXDVJVNWIBYKAUUIYRDGEXEVBUYJUYLUUMAUUCUYJUUHUUCHZMZUYKUU
+      LUUJUYSUULUYKUYSUUKUUDHZUUEUULUYKUJZUYSUYRUYIMUYTUYSUYRUYIUYJUYRVMUYJUYIU
+      YRUYQVJVNUUHUUIUUCXFVBUYJUUEUYRUUPUUEUYIUUPYOUUEUVMWLVJVJUUBVUAUDUUKUUDYP
+      UUKLZYQUULUUAUYKVUBYPUUKCCVUBXGZVUBCXHXIVUBYPUUKYRYRYTVUCVUBYRXHXJXKXLXMX
+      NXOXPXQXRWIUUNUVADGEFXSVBXTYAYB $.
+  $}
+
+  ${
+    $d b c p x $.
+    $d b A $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c A $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p A $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $d x A $.
+    $d x N $.
+    $d x S $.
+    $d x W $.
+    $( Bounded universal quantification of definable sets:  if ` S ` is
+       definable by a Sigma-1 formula of level ` N + 1 ` and ` A ` is a
+       semiterm of level ` N ` without free variables, then quantifying the
+       first index of ` S ` over the elements below the value of ` A ` gives a
+       set definable at level ` N ` , by ~ sigma1setalsat .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setbal $p |- ( ( W e. SRing /\ ( A e. ( STerm ` N ) /\ ( TSh ` A
+        ) = A ) /\ S e. ( W Sigma1Setn ( N + 1 ) ) ) -> { b e. ( ( Base ` W )
+        ^m NN0 ) | A. x e. ( Base ` W ) ( x ( lt ` W ) ( b ( ( TValn ` W ) ` A
+        ) ( NN0 X. { ( 0g ` W ) } ) ) -> ( x Consn b ) e. S ) } e. ( W
+        Sigma1Setn N ) ) $=
+      ( csrg wcel csterm cfv ctsh wceq wa c1 caddc co csigma1setn w3a vp cv
+      csigma1n wbr cfsh vc cn0 c0g csn cxp csatn wb cbs cmap wral wex ctvaln
+      cplt cconsn wi crab simp3 sigma1setelim syl cc0 cbvar ctbsh cnltn corn
+      caln simp1 adantr simp2 simpld simpr jca sigma1nbal csform wss sformss
+      a1i clt stermdm nn0p1gt0 peano2nn0 0nn0 stermbvar mpbird stermoptbshcl
+      stermelnn0 3jca sformnlt sigma1nsf simprd sseldd sformor tshbvar eqeltrd
+      stermoptshtbsh fveq2d eqtrd fshnlt oveq12d fshor fshal sigma1setf0
+      sigma1setalsat consncl id eqidd eleq12d breq12d bibi12d rspcv sylc bicomd
+      imbi2d ralbidva bitrd ralrimiva sigma1setrab ex exlimdv mpd ) EGHZBDIJHZB
+      KJZBLZMZCEDNOPZQPHZRZYHSTZUAUBZYKUCJZYKLZMZUDTZCHZYPUEEUFJUGUHZYKEUIJZJZU
+      BZUJZUDEUKJZUEULPZUMZMZSUNZATZFTZYRBEUOJJPEUPJUBZUUHUUIUQPZCHZURZAUUCUMZF
+      UUDUSEDQPHZYJYIUUGYCYGYIUTCYHESUDVAVBYJUUFUUOSYJUUFUUOYJUUFMZYCDVCVDJZBVE
+      JZVFPZYKVGPZVHJZUAUBZUVAUCJZUVALZMZUUIYRUVAYSJUBZUUNUJZFUUDUMZRUUOUUPYCUV
+      EUVHYJYCUUFYCYGYIVIZVJZUUPUVBUVDUUPYDYLMUVBUUPYDYLYJYDUUFYJYDYFYCYGYIVKZV
+      LVJZUUPYLYNUUPYOUUEYJUUFVMZVLZVLZVNYKBDVOVBUUPUVCUUTUCJZVHJZUVAUUPUUTUEHZ
+      UVPUEHZMUVCUVQLUUPUVRUVSUUPYHVPJZUEUUTUVTUEVQUUPYHVRVSZUUPUUTUVTHZUUSUVTH
+      ZYKUVTHZMZUUPUWCUWDUUPUWCUUQYHIJZHZUURUWFHZMZUUPUWGUWHUUPUWGVCYHVTUBZUUPD
+      UEHZUWJUUPYDUWKUVLBDWAVBZDWBVBUUPYHUEHZVCUEHZMUWGUWJUJUUPUWMUWNUUPUWKUWMU
+      WLDWCVBZUWNUUPWDVSZVNVCYHWEVBWFZUUPYDUWHUVLBDWGVBZVNUUPUWMUUQUEHZUURUEHZR
+      UWCUWIUJUUPUWMUWSUWTUWOUUPUWGUWSUWQUUQYHWHVBZUUPUWHUWTUWRUURYHWHVBZWIUUQU
+      URYHWJVBWFZUUPUWMUWDUUPYLUWMUWDMUVOYKYHWKVBWLZVNUUPUWMUUSUEHZYKUEHZRUWBUW
+      EUJUUPUWMUXEUXFUWOUUPUVTUEUUSUWAUXCWMZUUPUVTUEYKUWAUXDWMZWIUUSYKYHWNVBWFW
+      MZUUPUVPUUTUEUUPUVPUUSUCJZYMVGPZUUTUUPUXEUXFMZUXJUEHZYMUEHZMZMUVPUXKLUUPU
+      XLUXOUUPUXEUXFUXGUXHVNUUPUXMUXNUUPUXJUUSUEUUPUXJUUQKJZUURKJZVFPZUUSUUPUWS
+      UWTMZUXPUEHZUXQUEHZMZMUXJUXRLUUPUXSUYBUUPUWSUWTUXAUXBVNUUPUXTUYAUUPUXPUUQ
+      UEUUPUWNUXPUUQLUWPVCWOVBZUXAWPUUPUXQUURUEUUPUXQYEVEJZUURUUPYDUXQUYDLUVLBD
+      WQVBUUPYEBVEYJYFUUFYJYDYFUVKWLVJWRWSZUXBWPVNVNUUQUURWTVBUUPUXPUUQUXQUURVF
+      UYCUYEXAWSZUXGWPUUPYMYKUEUUPYLYNUVNWLZUXHWPVNVNUUSYKXBVBUUPUXJUUSYMYKVGUY
+      FUYGXAWSZUXIWPVNUUTXCVBUUPUVPUUTVHUYHWRWSVNUUPUVGFUUDUUPUUIUUDHZMZUVFUUJU
+      UKYRYTUBZURZAUUCUMZUUNUYJYCUYIYRUUDHZMZYDUWDMZRUVFUYMUJUYJYCUYOUYPUUPYCUY
+      IUVJVJUYJUYIUYNUUPUYIVMZUUPUYNUYIYJUYNUUFYJYCUYNUVIEXDVBVJVJVNUYJYDUWDUUP
+      YDUYIUVLVJUUPUWDUYIUXDVJVNWIBYKAUUIYRDGEXEVBUYJUYLUUMAUUCUYJUUHUUCHZMZUYK
+      UULUUJUYSUULUYKUYSUUKUUDHZUUEUULUYKUJZUYSUYRUYIMUYTUYSUYRUYIUYJUYRVMUYJUY
+      IUYRUYQVJVNUUHUUIUUCXFVBUYJUUEUYRUUPUUEUYIUUPYOUUEUVMWLVJVJUUBVUAUDUUKUUD
+      YPUUKLZYQUULUUAUYKVUBYPUUKCCVUBXGZVUBCXHXIVUBYPUUKYRYRYTVUCVUBYRXHXJXKXLX
+      MXNXOXPXQXRWIUUNUVADGEFXSVBXTYAYB $.
+  $}
+
+  ${
+    $d b c p x $.
+    $d b A $.
+    $d b N $.
+    $d b S $.
+    $d b W $.
+    $d c A $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p A $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $d x A $.
+    $d x N $.
+    $d x S $.
+    $d x W $.
+    $( Bounded existential quantification of definable sets:  if ` S ` is
+       definable by a Sigma-1 formula of level ` N + 1 ` and ` A ` is a
+       semiterm of level ` N ` without free variables, then quantifying the
+       first index of ` S ` over the elements below the value of ` A ` gives a
+       set definable at level ` N ` , by ~ sigma1setexsat .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setbex $p |- ( ( W e. SRing /\ ( A e. ( STerm ` N ) /\ ( TSh ` A
+        ) = A ) /\ S e. ( W Sigma1Setn ( N + 1 ) ) ) -> { b e. ( ( Base ` W )
+        ^m NN0 ) | E. x e. ( Base ` W ) ( x ( lt ` W ) ( b ( ( TValn ` W ) ` A
+        ) ( NN0 X. { ( 0g ` W ) } ) ) /\ ( x Consn b ) e. S ) } e. ( W
+        Sigma1Setn N ) ) $=
+      ( csrg wcel csterm cfv ctsh wceq wa c1 caddc co csigma1setn w3a vp cv
+      csigma1n wbr cfsh vc cn0 c0g csn cxp csatn wb cbs cmap wral wex ctvaln
+      cplt cconsn wrex crab simp3 sigma1setelim syl cc0 cbvar ctbsh cltn cann
+      cexn simp1 adantr simp2 simpld simpr jca sigma1nbex csform wss sformss
+      a1i clt stermdm nn0p1gt0 peano2nn0 0nn0 stermbvar mpbird stermoptbshcl
+      stermelnn0 3jca sformlt sigma1nsf simprd sseldd sforman tshbvar eqeltrd
+      stermoptshtbsh fveq2d eqtrd fshlt oveq12d fshan fshex sigma1setf0
+      sigma1setexsat consncl id eqidd eleq12d breq12d bibi12d rspcv sylc bicomd
+      anbi2d rexbidva bitrd ralrimiva sigma1setrab ex exlimdv mpd ) EGHZBDIJHZB
+      KJZBLZMZCEDNOPZQPHZRZYHSTZUAUBZYKUCJZYKLZMZUDTZCHZYPUEEUFJUGUHZYKEUIJZJZU
+      BZUJZUDEUKJZUEULPZUMZMZSUNZATZFTZYRBEUOJJPEUPJUBZUUHUUIUQPZCHZMZAUUCURZFU
+      UDUSEDQPHZYJYIUUGYCYGYIUTCYHESUDVAVBYJUUFUUOSYJUUFUUOYJUUFMZYCDVCVDJZBVEJ
+      ZVFPZYKVGPZVHJZUAUBZUVAUCJZUVALZMZUUIYRUVAYSJUBZUUNUJZFUUDUMZRUUOUUPYCUVE
+      UVHYJYCUUFYCYGYIVIZVJZUUPUVBUVDUUPYDYLMUVBUUPYDYLYJYDUUFYJYDYFYCYGYIVKZVL
+      VJZUUPYLYNUUPYOUUEYJUUFVMZVLZVLZVNYKBDVOVBUUPUVCUUTUCJZVHJZUVAUUPUUTUEHZU
+      VPUEHZMUVCUVQLUUPUVRUVSUUPYHVPJZUEUUTUVTUEVQUUPYHVRVSZUUPUUTUVTHZUUSUVTHZ
+      YKUVTHZMZUUPUWCUWDUUPUWCUUQYHIJZHZUURUWFHZMZUUPUWGUWHUUPUWGVCYHVTUBZUUPDU
+      EHZUWJUUPYDUWKUVLBDWAVBZDWBVBUUPYHUEHZVCUEHZMUWGUWJUJUUPUWMUWNUUPUWKUWMUW
+      LDWCVBZUWNUUPWDVSZVNVCYHWEVBWFZUUPYDUWHUVLBDWGVBZVNUUPUWMUUQUEHZUURUEHZRU
+      WCUWIUJUUPUWMUWSUWTUWOUUPUWGUWSUWQUUQYHWHVBZUUPUWHUWTUWRUURYHWHVBZWIUUQUU
+      RYHWJVBWFZUUPUWMUWDUUPYLUWMUWDMUVOYKYHWKVBWLZVNUUPUWMUUSUEHZYKUEHZRUWBUWE
+      UJUUPUWMUXEUXFUWOUUPUVTUEUUSUWAUXCWMZUUPUVTUEYKUWAUXDWMZWIUUSYKYHWNVBWFWM
+      ZUUPUVPUUTUEUUPUVPUUSUCJZYMVGPZUUTUUPUXEUXFMZUXJUEHZYMUEHZMZMUVPUXKLUUPUX
+      LUXOUUPUXEUXFUXGUXHVNUUPUXMUXNUUPUXJUUSUEUUPUXJUUQKJZUURKJZVFPZUUSUUPUWSU
+      WTMZUXPUEHZUXQUEHZMZMUXJUXRLUUPUXSUYBUUPUWSUWTUXAUXBVNUUPUXTUYAUUPUXPUUQU
+      EUUPUWNUXPUUQLUWPVCWOVBZUXAWPUUPUXQUURUEUUPUXQYEVEJZUURUUPYDUXQUYDLUVLBDW
+      QVBUUPYEBVEYJYFUUFYJYDYFUVKWLVJWRWSZUXBWPVNVNUUQUURWTVBUUPUXPUUQUXQUURVFU
+      YCUYEXAWSZUXGWPUUPYMYKUEUUPYLYNUVNWLZUXHWPVNVNUUSYKXBVBUUPUXJUUSYMYKVGUYF
+      UYGXAWSZUXIWPVNUUTXCVBUUPUVPUUTVHUYHWRWSVNUUPUVGFUUDUUPUUIUUDHZMZUVFUUJUU
+      KYRYTUBZMZAUUCURZUUNUYJYCUYIYRUUDHZMZYDUWDMZRUVFUYMUJUYJYCUYOUYPUUPYCUYIU
+      VJVJUYJUYIUYNUUPUYIVMZUUPUYNUYIYJUYNUUFYJYCUYNUVIEXDVBVJVJVNUYJYDUWDUUPYD
+      UYIUVLVJUUPUWDUYIUXDVJVNWIBYKAUUIYRDGEXEVBUYJUYLUUMAUUCUYJUUHUUCHZMZUYKUU
+      LUUJUYSUULUYKUYSUUKUUDHZUUEUULUYKUJZUYSUYRUYIMUYTUYSUYRUYIUYJUYRVMUYJUYIU
+      YRUYQVJVNUUHUUIUUCXFVBUYJUUEUYRUUPUUEUYIUUPYOUUEUVMWLVJVJUUBVUAUDUUKUUDYP
+      UUKLZYQUULUUAUYKVUBYPUUKCCVUBXGZVUBCXHXIVUBYPUUKYRYRYTVUCVUBYRXHXJXKXLXMX
+      NXOXPXQXRWIUUNUVADGEFXSVBXTYAYB $.
+  $}
+
+  ${
+    $d c p q x $.
+    $d c B $.
+    $d c N $.
+    $d c S $.
+    $d c W $.
+    $d p B $.
+    $d p N $.
+    $d p S $.
+    $d p W $.
+    $d q B $.
+    $d q N $.
+    $d q S $.
+    $d q W $.
+    $d x B $.
+    $d x N $.
+    $d x S $.
+    $d x W $.
+    $( Induction for definable sets in a model of I-Sigma-1:  if ` S ` is
+       definable by a Sigma-1 formula of level ` N + 1 ` , then for every
+       assignment ` B ` , if ` ( ( 0g `` W ) Consn B ) ` is in ` S ` and ` ( x
+       Consn B ) ` in ` S ` implies that ` S ` contains ` ( ( x ( +g `` W ) (
+       1r `` W ) ) Consn B ) ` , then ` ( x Consn B ) ` is in ` S ` for every
+       element ` x ` of the structure, by ~ isigma1nind .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sigma1setind $p |- ( ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) /\ (
+        N e. NN0 /\ S e. ( W Sigma1Setn ( N + 1 ) ) ) /\ B e. ( ( Base ` W ) ^m
+        NN0 ) ) -> ( ( ( ( 0g ` W ) Consn B ) e. S /\ A. x e. ( Base ` W ) ( (
+        x Consn B ) e. S -> ( ( x ( +g ` W ) ( 1r ` W ) ) Consn B ) e. S ) ) ->
+        A. x e. ( Base ` W ) ( x Consn B ) e. S ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cn0 c1 caddc co csigma1setn
+      cbs cfv cmap w3a vq csigma1n cfsh wceq vc c0g csn cxp csatn wb wex cconsn
+      cur cplusg wi simp2 simprd sigma1setelim syl simp1 adantr simpld simpr
+      3jca simp3 sigma1setf0 jca isigma1nind eqid srg0cl consncl id eqidd
+      eleq12d breq12d bibi12d rspcv sylc srgidcl srgacl syl3anc imbi12d
+      ralbidva anbi12d mpbird ex exlimdv mpd ) EGHZEFIJKFLMZNZDOHZCEDPQRZSRHZNZ
+      BETUAZOUBRZHZUCZWPUDIZUEKZXCUFUAXCUGZNZUHIZCHZXGOEUIUAZUJUKZXCEULUAUAZKZU
+      MZUHWTMZNZUDUNZXIBUORZCHZAIZBUORZCHZXSEUPUAZEUQUAZRZBUORZCHZURZAWSMZNZYAA
+      WSMZURZXBWQXPXBWOWQWNWRXAUSZUTCWPEUDUHVAVBXBXOYKUDXBXOYKXBXONZYKXQXJXKKZX
+      TXJXKKZYEXJXKKZURZAWSMZNZYOAWSMZURZYMWNWOXDXEUCZXAXJWTHZNZUCUUAYMWNUUBUUD
+      XBWNXOWNWRXAVCZVDYMWOXDXEXBWOXOXBWOWQYLVEVDYMXDXEYMXFXNXBXOVFZVEZVEYMXDXE
+      UUGUTVGYMXAUUCXBXAXOWNWRXAVHVDZXBUUCXOXBWLUUCXBWLWMUUEVEZEVIVBVDVJVGABXCX
+      JDEFVKVBYMYIYSYJYTYMXRYNYHYRYMXQWTHZXNXRYNUMZYMXIWSHZXANUUJYMUULXAXBUULXO
+      XBWLUULUUIWSEXIWSVLZXIVLVMVBVDUUHVJXIBWSVNVBYMXFXNUUFUTZXMUUKUHXQWTXGXQUG
+      ZXHXRXLYNUUOXGXQCCUUOVOZUUOCVPVQUUOXGXQXJXJXKUUPUUOXJVPVRVSVTWAYMYGYQAWSY
+      MXSWSHZNZYAYOYFYPUURXTWTHZXNYAYOUMZUURUUQXANUUSUURUUQXAYMUUQVFZYMXAUUQUUH
+      VDZVJXSBWSVNVBYMXNUUQUUNVDZXMUUTUHXTWTXGXTUGZXHYAXLYOUVDXGXTCCUVDVOZUVDCV
+      PVQUVDXGXTXJXJXKUVEUVDXJVPVRVSVTWAZUURYEWTHZXNYFYPUMZUURYDWSHZXANUVGUURUV
+      IXAUURWLUUQYBWSHZUVIYMWLUUQXBWLXOUUIVDVDUVAYMUVJUUQXBUVJXOXBWLUVJUUIWSEYB
+      UUMYBVLWBVBVDVDWSYCEXSYBUUMYCVLWCWDUVBVJYDBWSVNVBUVCXMUVHUHYEWTXGYEUGZXHY
+      FXLYPUVKXGYECCUVKVOZUVKCVPVQUVKXGYEXJXJXKUVLUVKXJVPVRVSVTWAWEWFWGYMYAYOAW
+      SUVFWFWEWHWIWJWK $.
+  $}
+
 
 
 $(

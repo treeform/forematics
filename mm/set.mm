@@ -474327,6 +474327,330 @@ $)
   $}
 
   ${
+    $d x X $.
+    $d x ph $.
+    efcncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    $( The exponential of a continuous complex function is continuous.
+       Compare ~ efcn .  Ported from theorem "ContinuousOn.cexp" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Exp).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    efcncf $p |- ( ph -> ( x e. X |-> ( exp ` A ) ) e. ( X -cn-> CC ) ) $=
+      ( ce cc ccncf co wcel efcn a1i cncfmpt1f ) ABCFDFGGHIJAKLEM $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    sincncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    $( The sine of a continuous complex function is continuous.  Mathlib
+       proves this with fun_prop from Complex.continuous__sin .  Compare ~
+       sincn .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sincncf $p |- ( ph -> ( x e. X |-> ( sin ` A ) ) e. ( X -cn-> CC ) ) $=
+      ( csin cc ccncf co wcel sincn a1i cncfmpt1f ) ABCFDFGGHIJAKLEM $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    coscncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    $( The cosine of a continuous complex function is continuous.  Mathlib
+       proves this with fun_prop from Complex.continuous__cos .  Compare ~
+       coscn .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coscncf $p |- ( ph -> ( x e. X |-> ( cos ` A ) ) e. ( X -cn-> CC ) ) $=
+      ( ccos cc ccncf co wcel coscn a1i cncfmpt1f ) ABCFDFGGHIJAKLEM $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    cjcncfg.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    $( The complex conjugate of a continuous complex function is continuous.
+       Compare ~ cjcncf .  Ported from theorem "ContinuousOn.conj" in Lean's
+       Mathlib (Mathlib.Analysis.RCLike.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cjcncfg $p |- ( ph -> ( x e. X |-> ( * ` A ) ) e. ( X -cn-> CC ) ) $=
+      ( ccj cc ccncf co wcel cjcncf a1i cncfmpt1f ) ABCFDFGGHIJAKLEM $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    abscncfg.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    $( The absolute value of a continuous complex function is a continuous
+       real function.  Compare ~ abscncf .  Ported from theorem
+       "ContinuousOn.norm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Continuity).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    abscncfg $p |- ( ph -> ( x e. X |-> ( abs ` A ) ) e. ( X -cn-> RR ) )
+        $=
+      ( cabs cfv cmpt cr ccncf co wcel wf cv wa cc syl wss ax-resscn a1i cncfss
+      cncff fvmptelcdm abscl eqid fmptd wb ssid mp2an abscncf cncfmpt1f cncfcdm
+      sselii syl2anc mpbird ) ABDCFGZHZDIJKLZDIUQMZABDUPIUQABNDLOCPLUPILABDCPAB
+      DCHZDPJKZLDPUTMEDPUTUBQUCCUDQUQUEUFAIPRZUQVALURUSUGVBASTABCFDFPPJKZLAPIJK
+      ZVCFVBPPRVDVCRSPUHPIPUAUIUJUMTEUKDPIUQULUNUO $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    recncfg.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    $( The real part of a continuous complex function is a continuous real
+       function.  Compare ~ recncf .  Ported from theorem "ContinuousOn.re" in
+       Lean's Mathlib (Mathlib.Analysis.RCLike.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    recncfg $p |- ( ph -> ( x e. X |-> ( Re ` A ) ) e. ( X -cn-> RR ) ) $=
+      ( cre cfv cmpt cr ccncf co wcel wf cv wa cc syl wss ax-resscn a1i recl wb
+      cncff fvmptelcdm eqid fmptd cncfss mp2an recncf cncfmpt1f cncfcdm syl2anc
+      ssid sselii mpbird ) ABDCFGZHZDIJKLZDIUQMZABDUPIUQABNDLOCPLUPILABDCPABDCH
+      ZDPJKZLDPUTMEDPUTUCQUDCUAQUQUEUFAIPRZUQVALURUSUBVBASTABCFDFPPJKZLAPIJKZVC
+      FVBPPRVDVCRSPUMPIPUGUHUIUNTEUJDPIUQUKULUO $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    imcncfg.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    $( The imaginary part of a continuous complex function is a continuous
+       real function.  Compare ~ imcncf .  Ported from theorem
+       "ContinuousOn.im" in Lean's Mathlib (Mathlib.Analysis.RCLike.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    imcncfg $p |- ( ph -> ( x e. X |-> ( Im ` A ) ) e. ( X -cn-> RR ) ) $=
+      ( cim cfv cmpt cr ccncf co wcel wf cv wa cc syl wss ax-resscn a1i imcl wb
+      cncff fvmptelcdm eqid fmptd cncfss mp2an imcncf cncfmpt1f cncfcdm syl2anc
+      ssid sselii mpbird ) ABDCFGZHZDIJKLZDIUQMZABDUPIUQABNDLOCPLUPILABDCPABDCH
+      ZDPJKZLDPUTMEDPUTUCQUDCUAQUQUEUFAIPRZUQVALURUSUBVBASTABCFDFPPJKZLAPIJKZVC
+      FVBPPRVDVCRSPUMPIPUGUHUIUNTEUJDPIUQUKULUO $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    reefcncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> RR ) ) $.
+    $( The exponential of a continuous real function is a continuous real
+       function.  Compare ~ efcncf .  Ported from theorem "ContinuousOn.rexp"
+       in Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Exp).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    reefcncf $p |- ( ph -> ( x e. X |-> ( exp ` A ) ) e. ( X -cn-> RR ) )
+        $=
+      ( ce cfv cmpt cr ccncf co wcel wf cv wa cncff syl cc wss ax-resscn reefcl
+      fvmptelcdm eqid fmptd a1i ssid cncfss mp2an sselid efcncf cncfcdm syl2anc
+      wb mpbird ) ABDCFGZHZDIJKZLZDIUPMZABDUOIUPABNDLOCILUOILABDCIABDCHZUQLDIUT
+      MEDIUTPQUBCUAQUPUCUDAIRSZUPDRJKZLURUSUMVAATUEABCDAUQVBUTVARRSUQVBSTRUFDIR
+      UGUHEUIUJDRIUPUKULUN $.
+  $}
+
+  ${
+    $d x y X $.
+    $d x y ph $.
+    $d y A $.
+    logcncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    logcncf.2 $e |- ( ( ph /\ x e. X ) -> A e. ( CC \ ( -oo (,] 0 ) ) ) $.
+    $( The logarithm of a continuous complex function with values off the
+       closed negative real half-line is continuous.  Compare ~ logcn .  Ported
+       from theorem "ContinuousOn.clog" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Log).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    logcncf $p |- ( ph -> ( x e. X |-> ( log ` A ) ) e. ( X -cn-> CC ) ) $=
+      ( vy cc cmnf cc0 cioc co clog cfv cmpt ccncf wcel wf eqid a1i cdif cv nfv
+      fmptd wb difss cncfcdm syl2anc mpbird cres logcn cncff ax-mp feqmptd wceq
+      wss fvres adantl mpteq2dva eqtrd eqeltrrd ssidd fveq2 cncfcompt2 ) ABGDHI
+      JKLZUAZVFCGUBZMNZCMNHABUCABDCOZDVFPLQZDVFVIRZABDCVFVIFVISUDAVFHUPZVIDHPLQ
+      VJVKUEVLAHVEUFTEDHVFVIUGUHUIAMVFUJZGVFVHOZVFHPLZAVMGVFVGVMNZOVNAGVFHVMVFH
+      VMRZAVMVOQZVQVFVFSUKZVFHVMULUMTUNAGVFVPVHVGVFQVPVHUOAVGVFMUQURUSUTVRAVSTV
+      AAVFVBVGCMVCVD $.
+  $}
+
+  ${
+    $d x y X $.
+    $d x y ph $.
+    $d y A $.
+    relogcncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> RR ) ) $.
+    relogcncf.2 $e |- ( ( ph /\ x e. X ) -> A e. RR+ ) $.
+    $( The logarithm of a continuous positive real function is a continuous
+       real function.  This is ContinuousOn.log for positive functions.
+       Compare ~ relogcn .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    relogcncf $p |- ( ph -> ( x e. X |-> ( log ` A ) ) e. ( X -cn-> RR ) )
+        $=
+      ( vy crp cv clog cfv cr cmpt ccncf co wcel wf cc a1i relogcn nfv eqid wss
+      fmptd wb rpssre ax-resscn sstri cncfcdm syl2anc mpbird cres cncff feqmptd
+      ax-mp wceq fvres adantl mpteq2dva eqtrd eqeltrrd ssidd fveq2 cncfcompt2 )
+      ABGDHHCGIZJKZCJKLABUAABDCMZDHNOPZDHVGQZABDCHVGFVGUBUDAHRUCZVGDLNOPVHVIUEV
+      JAHLRUFUGUHSEDLHVGUIUJUKAJHULZGHVFMZHLNOZAVKGHVEVKKZMVLAGHLVKHLVKQZAVKVMP
+      ZVOTHLVKUMUOSUNAGHVNVFVEHPVNVFUPAVEHJUQURUSUTVPATSVAAHVBVECJVCVD $.
+  $}
+
+  ${
+    $d x y X $.
+    $d x y ph $.
+    $d y A $.
+    resqrtcncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> RR ) ) $.
+    resqrtcncf.2 $e |- ( ( ph /\ x e. X ) -> 0 <_ A ) $.
+    $( The square root of a continuous nonnegative real function is a
+       continuous real function.  This is ContinuousOn.sqrt for nonnegative
+       functions.  Compare ~ resqrtcn .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    resqrtcncf $p |- ( ph -> ( x e. X |-> ( sqrt ` A ) ) e. ( X -cn-> RR )
+        ) $=
+      ( vy cc0 co cv csqrt cfv cr cmpt ccncf wcel wf wa cncff a1i cpnf cico nfv
+      cle wbr syl fvmptelcdm jca elrege0 sylibr fmptd cc wss rge0ssre ax-resscn
+      eqid sstri cncfcdm syl2anc mpbird cres resqrtcn ax-mp feqmptd wceq adantl
+      wb fvres mpteq2dva eqtrd eqeltrrd ssidd fveq2 cncfcompt2 ) ABGDHUAUBIZVOC
+      GJZKLZCKLMABUCABDCNZDVOOIPZDVOVRQZABDCVOVRABJDPRZCMPZHCUDUEZRCVOPWAWBWCAB
+      DCMAVRDMOIPZDMVRQEDMVRSUFUGFUHCUIUJVRUPUKAVOULUMZWDVSVTVGWEAVOMULUNUOUQTE
+      DMVOVRURUSUTAKVOVAZGVOVQNZVOMOIZAWFGVOVPWFLZNWGAGVOMWFVOMWFQZAWFWHPZWJVBV
+      OMWFSVCTVDAGVOWIVQVPVOPWIVQVEAVPVOKVHVFVIVJWKAVBTVKAVOVLVPCKVMVN $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    reccncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> ( CC \ { 0 } ) ) ) $.
+    $( The reciprocal of a continuous nonvanishing complex function is
+       continuous.  This is ContinuousOn.inv0 in Mathlib (with a subscript
+       zero).  Compare ~ divcncf .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    reccncf $p |- ( ph -> ( x e. X |-> ( 1 / A ) ) e. ( X -cn-> CC ) ) $=
+      ( c1 cc wcel wss cmpt ccncf 1cnd cc0 csn cdif cncfrss syl ssidd cncfmptc
+      co syl3anc divcncf ) ABFCDAFGHDGIZGGIBDFJDGKTHALABDCJZDGMNOZKTHUCEDUEUDPQ
+      AGRBFDGSUAEUB $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    $d x B $.
+    divccncfg.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    divccncfg.2 $e |- ( ph -> B e. CC ) $.
+    divccncfg.3 $e |- ( ph -> B =/= 0 ) $.
+    $( The quotient of a continuous complex function by a nonzero constant
+       is continuous.  Compare ~ divccncf .  Ported from theorem
+       "ContinuousOn.div__const" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.GroupWithZero).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    divccncfg $p |- ( ph -> ( x e. X |-> ( A / B ) ) e. ( X -cn-> CC ) ) $=
+      ( cc cc0 csn cdif wcel wss cmpt ccncf co eldifsnd cncfrss syl cncfmptc
+      difssd syl3anc divcncf ) ABCDEFADIJKZLZMEINZUFINBEDOEUFPQMADIJGHRABECOZEI
+      PQMUGFEIUHSTAIUEUBBDEUFUAUCUD $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    cxpcncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    cxpcncf.2 $e |- ( ph -> ( x e. X |-> B ) e. ( X -cn-> CC ) ) $.
+    cxpcncf.3 $e |- ( ( ph /\ x e. X ) -> A e. ( CC \ ( -oo (,] 0 ) ) ) $.
+    $( The power ` ( A ^c B ) ` of two continuous complex functions is
+       continuous when the base avoids the closed negative real half-line.
+       Compare ~ cxpcn .  Ported from theorem "ContinuousOn.cpow" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Pow.Continuity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cxpcncf $p |- ( ph -> ( x e. X |-> ( A ^c B ) ) e. ( X -cn-> CC ) ) $=
+      ( ccxp co cmpt clog cfv cc wcel cc0 wf cncff syl fvmptelcdm cmul ce ccncf
+      cv wne wceq cmnf cioc cdif eqid logdmn0 syl3anc mpteq2dva logcncf mulcncf
+      wa cxpef efcncf eqeltrd ) ABECDIJZKBEDCLMZUAJZUBMZKENUCJZABEUTVCABUDEOUPZ
+      CNOCPUEZDNOUTVCUFABECNABECKZVDOENVGQFENVGRSTVECNUGPUHJUIZOVFHCVHVHUJUKSAB
+      EDNABEDKZVDOENVIQGENVIRSTCDUQULUMABVBEABDVAEGABCEFHUNUOURUS $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    $d x B $.
+    cxpccncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    cxpccncf.2 $e |- ( ph -> B e. CC ) $.
+    cxpccncf.3 $e |- ( ( ph /\ x e. X ) -> A e. ( CC \ ( -oo (,] 0 ) ) ) $.
+    $( A constant complex power of a continuous complex function is
+       continuous when the base avoids the closed negative real half-line.
+       Compare ~ cxpcncf .  Ported from theorem "ContinuousOn.cpow__const" in
+       Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Pow.Continuity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cxpccncf $p |- ( ph -> ( x e. X |-> ( A ^c B ) ) e. ( X -cn-> CC ) ) $=
+      ( cc wcel wss cmpt ccncf co cncfrss syl ssidd cncfmptc syl3anc cxpcncf )
+      ABCDEFADIJEIKZIIKBEDLEIMNZJGABECLZUBJUAFEIUCOPAIQBDEIRSHT $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    $d x B $.
+    ccxpcncf.1 $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> CC ) ) $.
+    ccxpcncf.2 $e |- ( ph -> B e. CC ) $.
+    ccxpcncf.3 $e |- ( ph -> B =/= 0 ) $.
+    $( A nonzero constant raised to a continuous complex function is
+       continuous.  This is the case b =/= 0 of the Mathlib statement.  Compare
+       ~ cxpcncf .  Ported from theorem "ContinuousOn.const__cpow" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Pow.Continuity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ccxpcncf $p |- ( ph -> ( x e. X |-> ( B ^c A ) ) e. ( X -cn-> CC ) ) $=
+      ( ccxp co cmpt clog cfv cmul cc wcel adantr syl syl3anc wss ccncf cc0 wne
+      ce cv wa wceq wf cncff fvmptelcdm cxpef mpteq2dva logcld cncfrss cncfmptc
+      ssidd mulcncf efcncf eqeltrd ) ABEDCIJZKBECDLMZNJZUDMZKEOUAJZABEUTVCABUEE
+      PZUFDOPZDUBUCZCOPUTVCUGAVFVEGQAVGVEHQABECOABECKZVDPZEOVHUHFEOVHUIRUJDCUKS
+      ULABVBEABCVAEFAVAOPEOTZOOTBEVAKVDPADGHUMAVIVJFEOVHUNRAOUPBVAEOUOSUQURUS
+      $.
+  $}
+
+  ${
     cxpaddlelem.1 $e |- ( ph -> A e. RR ) $.
     cxpaddlelem.2 $e |- ( ph -> 0 <_ A ) $.
     cxpaddlelem.3 $e |- ( ph -> A <_ 1 ) $.

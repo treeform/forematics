@@ -1560,6 +1560,24 @@ orthocomplement works on any subset. The old `~H` development is separate.
 | `IsOrtho.*`, `OrthogonalFamily.*`, `real_inner_*` | blocked | No such notions. |
 | `orthogonal_eq_bot_iff`, `orthogonal_orthogonal_eq_closure` | exists | `pjth`, `cldcss`, with completeness. |
 
+## Derivatives of real and complex functions (`Mathlib.Analysis.Calculus.Deriv.*`, `Calculus.MeanValue`, `SpecialFunctions.*Deriv`)
+
+Ported in `agent_dvmpt.py` (anchor `dvsincos`), `agent_dvlog.py` (anchor
+`dvcnsqrt`) and `agent_dvmono.py` (anchor `dvle`), in the maps-to style of
+`dvmptadd`. Glauco Siliprandi's mathbox has many `dv` lemmas. The chain forms
+for `log`, `sqrt` and real powers need a positive inner function.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `deriv_add`, `deriv_sub`, `deriv_neg`, `deriv_mul`, `deriv_div`, `deriv_const_mul`, `deriv_comp`, `deriv_sum`, `deriv_const`, `deriv_id`, `deriv_inv`, `deriv_zpow` | exists | `dvmptadd`, `dvmptsub`, `dvmptneg`, `dvmptmul`, `dvmptdiv`, `dvmptcmul`, `dvmptco`, `dvmptfsum`, `dvmptc`, `dvmptid`, `dvrec`, `dvexp3` |
+| `deriv_exp`, `deriv_sin`, `deriv_cos`, `Real.deriv_log`, `Real.deriv_sqrt`, `Real.deriv_rpow_const` | exists | `dvef`, `dvsin`, `dvcos`, `dvrelog`, `dvsqrt`, `dvcxp1` |
+| `deriv_tan`, inverse trigonometric derivatives, finite products | exists in a mathbox | `dvtan`, `dvasin`, `dvacos`, `dvmptfprod` |
+| `HasDerivAt.unique`, `DifferentiableAt.continuousAt`, `IsLocalMin.deriv_eq_zero`, `exists_deriv_eq_zero`, `exists_deriv_eq_slope`, `is_const_of_deriv_eq_zero`, `strictMonoOn_of_deriv_pos`, `monotoneOn_of_deriv_nonneg`, L'Hopital | exists | `perfdvf`, `dvcn`, `dvferm`, `rolle`, `mvth`, `dveq0`, `dvgt0`, `dvge0`, `lhop` |
+| `deriv_comp_const_add`, `deriv_comp_neg`, `deriv_comp_mul_left` | open | Only special cases exist (`dvsinax`, `fourierdlem28`). |
+| chain rule for the complex logarithm | open | Straightforward with `dvlog` and `dvmptco`. |
+| `deriv_sinh`, `deriv_cosh` | open | Hyperbolic functions are defined only in a mathbox. |
+| mean value theorems on unbounded intervals | hard | Need limits at infinity. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

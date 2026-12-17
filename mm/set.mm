@@ -237937,6 +237937,133 @@ $)
       NVLTWSVOAWAWGBBWMXFWMXFHJAWABBGGHJABBCEDFGGGHIJLNMVLTWSVOOWGVTWAVPVQVR $.
   $}
 
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x D $.
+    $d x F $.
+    $d x G $.
+    $d x H $.
+    $d x I $.
+    $d x J $.
+    $d x K $.
+    $d x L $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d x X $.
+    $d x Y $.
+    $d x Z $.
+    $d x .x. $.
+    $d x ph $.
+    $d x S $.
+    $d x W $.
+    fucisolcan2.q $e |- Q = ( C FuncCat D ) $.
+    fucisolcan2.b $e |- B = ( Base ` C ) $.
+    fucisolcan2.n $e |- N = ( C Nat D ) $.
+    fucisolcan2.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucisolcan2.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucisolcan2.i $e |- I = ( Iso ` Q ) $.
+    fucisolcan2.j $e |- J = ( Iso ` D ) $.
+    fucisolcan2.h $e |- H = ( Hom ` D ) $.
+    fucisolcan2.o $e |- .x. = ( comp ` D ) $.
+    fucisolcan2.a $e |- ( ph -> A e. ( F I G ) ) $.
+    fucisolcan2.x $e |- ( ph -> X e. B ) $.
+    fucisolcan2.w $e |- ( ph -> W e. ( Base ` D ) ) $.
+    fucisolcan2.y $e |- ( ph -> Y e. ( Base ` D ) ) $.
+    fucisolcan2.z $e |- ( ph -> Z e. ( Base ` D ) ) $.
+    fucisolcan2.r $e |- ( ph -> R e. ( W H Y ) ) $.
+    fucisolcan2.k $e |- ( ph -> K e. ( Y H ( ( 1st ` F ) ` X ) ) ) $.
+    fucisolcan2.s $e |- ( ph -> S e. ( W H Z ) ) $.
+    fucisolcan2.l $e |- ( ph -> L e. ( Z H ( ( 1st ` F ) ` X ) ) ) $.
+    $( A component of an isomorphism of functors can be cancelled on the
+       left of a composite.  Compare ~ fucisolcan .  Ported from theorem
+       "CategoryTheory.NatIso.cancel__natIso__hom__right__assoc" in Lean's
+       Mathlib (Mathlib.CategoryTheory.NatIso).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucisolcan2 $p |- ( ph -> ( ( ( ( A ` X ) ( <. Y , ( ( 1st ` F ) ` X )
+        >. .x. ( ( 1st ` G ) ` X ) ) K ) ( <. W , Y >. .x. ( ( 1st ` G ) ` X )
+        ) R ) = ( ( ( A ` X ) ( <. Z , ( ( 1st ` F ) ` X ) >. .x. ( ( 1st ` G )
+        ` X ) ) L ) ( <. W , Z >. .x. ( ( 1st ` G ) ` X ) ) S ) <-> ( K ( <. W
+        , Y >. .x. ( ( 1st ` F ) ` X ) ) R ) = ( L ( <. W , Z >. .x. ( ( 1st `
+        F ) ` X ) ) S ) ) ) $=
+      ( vx cfv c1st cop co wceq cbs eqid ccat wcel cfunc wa funcrcl simprd c2nd
+      syl wbr relfunc 1st2ndbr sylancr funcf1 ffvelcdmd isohom cv fveq2 oveq12d
+      wrel eleq12d wral fuciso rspcdva sseldd catass eqeq12d catcocl fucisolcan
+      mpbid bitrd ) ASBVAZOTSJVBVAZVAZVCSKVBVAZVAZIVDVDGRTVCZXBIVDVDZWRPUAWTVCX
+      BIVDVDHRUAVCZXBIVDVDZVEWROGXCWTIVDVDZRWTVCXBIVDZVDZWRPHXEWTIVDVDZXHVDZVEX
+      GXJVEAXDXIXFXKAEVFVAZEIGOLWRXBRTWTXLVGZUIUJADVHVIZEVHVIZAJDEVJVDZVIZXNXOV
+      KUEDEJVLVOVMZUMUNACXLSWSACXLDEWSJVNVAZUCXMAXPWFZXQWSXSXPVPDEVQZUEJXPVRVSV
+      TULWAZUPUQACXLSXAACXLDEXAKVNVAZUCXMAXTKXPVIXAYCXPVPYAUFKXPVRVSVTULWAZAWTX
+      BNVDZWTXBLVDWRAXLELNWTXBXMUIUHXRYBYDWBAUTWCZBVAZYFWSVAZYFXAVAZNVDZVIZWRYE
+      VIUTCSYFSVEZYGWRYJYEYFSBWDYLYHWTYIXBNYFSWSWDYFSXAWDWEWGABJKQVDVIZYKUTCWHZ
+      ABJKMVDVIYMYNVKUKAUTBCDEFJKMNQUBUCUDUEUFUGUHWIWPVMULWJWKZWLAXLEIHPLWRXBRU
+      AWTXMUIUJXRUMUOYBURUSYDYOWLWMABCDEFIJKLMNXGXJQSRUBUCUDUEUFUGUHUIUJUKULUMA
+      XLEIGOLRTWTXMUIUJXRUMUNYBUPUQWNAXLEIHPLRUAWTXMUIUJXRUMUOYBURUSWNWOWQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x D $.
+    $d x F $.
+    $d x G $.
+    $d x H $.
+    $d x I $.
+    $d x J $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d x X $.
+    $d x Y $.
+    $d x .x. $.
+    $d x ph $.
+    fucisomap.q $e |- Q = ( C FuncCat D ) $.
+    fucisomap.b $e |- B = ( Base ` C ) $.
+    fucisomap.n $e |- N = ( C Nat D ) $.
+    fucisomap.f $e |- ( ph -> F e. ( C Func D ) ) $.
+    fucisomap.g $e |- ( ph -> G e. ( C Func D ) ) $.
+    fucisomap.i $e |- I = ( Iso ` Q ) $.
+    fucisomap.j $e |- J = ( Iso ` D ) $.
+    fucisomap.h $e |- H = ( Hom ` C ) $.
+    fucisomap.o $e |- .x. = ( comp ` D ) $.
+    fucisomap.a $e |- ( ph -> A e. ( F I G ) ) $.
+    fucisomap.x $e |- ( ph -> X e. B ) $.
+    fucisomap.y $e |- ( ph -> Y e. B ) $.
+    fucisomap.r $e |- ( ph -> R e. ( X H Y ) ) $.
+    $( If two functors are isomorphic, one maps a morphism to an isomorphism
+       if and only if the other does.  Compare ~ nati .  Ported from theorem
+       "CategoryTheory.NatIso.isIso__map__iff" in Lean's Mathlib
+       (Mathlib.CategoryTheory.NatIso).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fucisomap $p |- ( ph -> ( ( ( X ( 2nd ` F ) Y ) ` R ) e. ( ( ( 1st ` F
+        ) ` X ) J ( ( 1st ` F ) ` Y ) ) <-> ( ( X ( 2nd ` G ) Y ) ` R ) e. ( (
+        ( 1st ` G ) ` X ) J ( ( 1st ` G ) ` Y ) ) ) ) $=
+      ( vx cfv c2nd co c1st cop wcel cv wral fuciso mpbid simpld nat1st2nd nati
+      wa eleq1d cbs chom eqid ccat funcrcl syl simprd wrel wbr relfunc 1st2ndbr
+      cfunc sylancr funcf1 funcf2 wceq fveq2 oveq12d eleq12d rspcdva isocoisob2
+      ffvelcdmd isocoisob1 3bitr3d ) APBUKZGOPIULUKZUMZUKZOIUNUKZUKZPWNUKZUOPJU
+      NUKZUKZHUMUMZWOWRMUMZUPGOPJULUKZUMZUKZOBUKZWOOWQUKZUOWRHUMUMZWTUPWMWOWPMU
+      MUPXCXEWRMUMUPAWSXFWTABCDEGHWNWKKWQXANOPSABDEIJNSABIJNUMUPZUJUQZBUKZXHWNU
+      KZXHWQUKZMUMZUPZUJCURZABIJLUMUPXGXNVDUFAUJBCDEFIJLMNQRSTUAUBUCUSUTZVAVBRU
+      DUEUGUHUIVCVEAEVFUKZEHWMWJEVGUKZMWOWPWRXPVHZXQVHZUEUCADVIUPZEVIUPZAIDEVQU
+      MZUPZXTYAVDTDEIVJVKVLZACXPOWNACXPDEWNWKRXRAYBVMZYCWNWKYBVNDEVOZTIYBVPVRZV
+      SZUGWGZACXPPWNYHUHWGACXPPWQACXPDEWQXARXRAYEJYBUPWQXAYBVNYFUAJYBVPVRZVSZUH
+      WGZAOPKUMZWOWPXQUMGWLACDEWNWKKXQOPRUDXSYGUGUHVTUIWGAXMWJWPWRMUMZUPUJCPXHP
+      WAZXIWJXLYNXHPBWBYOXJWPXKWRMXHPWNWBXHPWQWBWCWDAXGXNXOVLZUHWEWFAXPEHXDXCXQ
+      MWOXEWRXRXSUEUCYDYIACXPOWQYKUGWGYLAXMXDWOXEMUMZUPUJCOXHOWAZXIXDXLYQXHOBWB
+      YRXJWOXKXEMXHOWNWBXHOWQWBWCWDYPUGWEAYMXEWRXQUMGXBACDEWQXAKXQOPRUDXSYJUGUH
+      VTUIWGWHWI $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

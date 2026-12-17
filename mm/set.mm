@@ -574001,6 +574001,152 @@ $)
             /\ ( z LApp x ) r ( z LApp y ) ) ) ) } $.
   $}
 
+  ${
+    $d r x y z A $.
+    $d r x y z B $.
+    $( Two terms are related by one step beta reduction exactly when every
+       relation that satisfies the closure condition of ~ df-lbeta relates
+       them.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    brlbeta $p |- ( A LBeta B <-> A. r ( A. x e. NN0 A. y e. NN0 ( ( ( LAbs
+        ` x ) LApp y ) r ( 0 ( LSub ` x ) y ) /\ ( x r y -> ( LAbs ` x ) r (
+        LAbs ` y ) ) /\ ( x r y -> A. z e. NN0 ( ( x LApp z ) r ( y LApp z ) /\
+        ( z LApp x ) r ( z LApp y ) ) ) ) -> A r B ) ) $=
+      ( clbeta wbr cv clabs cfv clapp co wi cn0 wral wcel wal df-br bitri clsub
+      cc0 wa w3a cop cab cint df-lbeta eleq2i opex elintab imbi2i albii bitr4i
+      ) DEGHZAIZJKZBIZLMUBURUPUAKMFIZHUPURUSHZUQURJKUSHNUTUPCIZLMURVALMUSHVAUPL
+      MVAURLMUSHUCCOPNUDBOPAOPZDEUEZUSQZNZFRZVBDEUSHZNZFRUOVCVBFUFUGZQZVFUOVCGQ
+      VJDEGSGVIVCABCFUHUITVBFVCDEUJUKTVHVEFVGVDVBDEUSSULUMUN $.
+  $}
+
+  ${
+    $d r x y z A $.
+    $d r x y z B $.
+    $( Beta rule:  an abstraction applied to a term reduces in one step to
+       the body with the term substituted for index zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lbetabeta $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( ( LAbs ` A ) LApp B )
+        LBeta ( 0 ( LSub ` A ) B ) ) $=
+      ( vx vy vr vz cn0 wcel wa cv clabs cfv clapp co cc0 clsub wbr wral ralimi
+      wi w3a wal clbeta simp1 wceq fveq2 oveq1d oveqd breq12d oveq2 rspc2v syl5
+      alrimiv brlbeta sylibr ) AGHBGHIZCJZKLZDJZMNZOUSUQPLZNZEJZQZUQUSVCQZURUSK
+      LVCQTZVEUQFJZMNUSVGMNVCQVGUQMNVGUSMNVCQIFGRTZUAZDGRZCGRZAKLZBMNZOBAPLZNZV
+      CQZTZEUBVMVOUCQUPVQEVKVDDGRZCGRUPVPVJVRCGVIVDDGVDVFVHUDSSVDVPVLUSMNZOUSVN
+      NZVCQCDABGGUQAUEZUTVSVBVTVCWAURVLUSMUQAKUFUGWAVAVNOUSUQAPUFUHUIUSBUEVSVMV
+      TVOVCUSBVLMUJUSBOVNUJUIUKULUMCDFVMVOEUNUO $.
+  $}
+
+  ${
+    $d r x y z A $.
+    $d r x y z B $.
+    $( One step beta reduction is closed under abstraction.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lbetaabs $p |- ( ( A e. NN0 /\ B e. NN0 /\ A LBeta B ) -> ( LAbs ` A )
+        LBeta ( LAbs ` B ) ) $=
+      ( vx vy vr vz cn0 wcel clbeta wbr w3a cv clabs cfv clapp wral wal brlbeta
+      co wi cc0 clsub wa simp3 sylib syl simp2 ralimi wceq breq1 breq1d imbi12d
+      sp fveq2 breq2 breq2d rspc2v 3adant3 syl5 mpdd alrimiv sylibr ) AGHZBGHZA
+      BIJZKZCLZMNZDLZOSUAVIVGUBNSELZJZVGVIVJJZVHVIMNZVJJZTZVLVGFLZOSVIVPOSVJJVP
+      VGOSVPVIOSVJJUCFGPTZKZDGPZCGPZAMNZBMNZVJJZTZEQWAWBIJVFWDEVFVTABVJJZWCVFVT
+      WETZEQZWFVFVEWGVCVDVEUDCDFABERUEWFEUMUFVTVODGPZCGPZVFWEWCTZVSWHCGVRVODGVK
+      VOVQUGUHUHVCVDWIWJTVEVOWJAVIVJJZWAVMVJJZTCDABGGVGAUIZVLWKVNWLVGAVIVJUJWMV
+      HWAVMVJVGAMUNUKULVIBUIZWKWEWLWCVIBAVJUOWNVMWBWAVJVIBMUNUPULUQURUSUTVACDFW
+      AWBERVB $.
+  $}
+
+  ${
+    $d r x y z A $.
+    $d r x y z B $.
+    $d r x y z C $.
+    $( One step beta reduction is closed under application on the left:  if
+       ` A ` reduces to ` B ` then ` A ` applied to ` C ` reduces to ` B `
+       applied to ` C ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lbetaapp1 $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ A LBeta B ) /\ C e. NN0 )
+        -> ( A LApp C ) LBeta ( B LApp C ) ) $=
+      ( vx vy vr vz cn0 wcel wbr wa cv cfv clapp co wi wral wceq oveq1 oveq2 sp
+      clbeta w3a clabs cc0 clsub simpl3 brlbeta sylib simp3 ralimi simpl1 breq1
+      wal syl simpl2 breq1d anbi12d ralbidv imbi12d breq2 breq2d rspc2v syl2anc
+      syl5 mpdd simpr breq12d rspcv syld simpl syl6 alrimiv sylibr ) AHIZBHIZAB
+      UBJZUCZCHIZKZDLZUDMZELZNOUEWCWAUFMOFLZJZWAWCWDJZWBWCUDMWDJPZWFWAGLZNOZWCW
+      HNOZWDJZWHWANOZWHWCNOZWDJZKZGHQZPZUCZEHQZDHQZACNOZBCNOZWDJZPZFUNXAXBUBJVT
+      XDFVTWTXCCANOZCBNOZWDJZKZXCVTWTAWHNOZBWHNOZWDJZWHANOZWHBNOZWDJZKZGHQZXHVT
+      WTABWDJZXPVTWTXQPZFUNZXRVTVQXSVOVPVQVSUGDEGABFUHUIXRFUAUOWTWQEHQZDHQZVTXQ
+      XPPZWSXTDHWRWQEHWEWGWQUJUKUKVTVOVPYAYBPVOVPVQVSULVOVPVQVSUPWQYBAWCWDJZXIW
+      JWDJZXLWMWDJZKZGHQZPDEABHHWAARZWFYCWPYGWAAWCWDUMYHWOYFGHYHWKYDWNYEYHWIXIW
+      JWDWAAWHNSUQYHWLXLWMWDWAAWHNTUQURUSUTWCBRZYCXQYGXPWCBAWDVAYIYFXOGHYIYDXKY
+      EXNYIWJXJXIWDWCBWHNSVBYIWMXMXLWDWCBWHNTVBURUSUTVCVDVEVFVTVSXPXHPVRVSVGXOX
+      HGCHWHCRZXKXCXNXGYJXIXAXJXBWDWHCANTWHCBNTVHYJXLXEXMXFWDWHCANSWHCBNSVHURVI
+      UOVJXCXGVKVLVMDEGXAXBFUHVN $.
+  $}
+
+  ${
+    $d r x y z A $.
+    $d r x y z B $.
+    $d r x y z C $.
+    $( One step beta reduction is closed under application on the right:  if
+       ` A ` reduces to ` B ` then ` C ` applied to ` A ` reduces to ` C `
+       applied to ` B ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lbetaapp2 $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ A LBeta B ) /\ C e. NN0 )
+        -> ( C LApp A ) LBeta ( C LApp B ) ) $=
+      ( vx vy vr vz cn0 wcel wbr wa cv cfv clapp co wi wral wceq oveq1 oveq2 sp
+      clbeta w3a clabs cc0 clsub simpl3 brlbeta sylib simp3 ralimi simpl1 breq1
+      wal syl simpl2 breq1d anbi12d ralbidv imbi12d breq2 breq2d rspc2v syl2anc
+      syl5 mpdd simpr breq12d rspcv syld syl6 alrimiv sylibr ) AHIZBHIZABUBJZUC
+      ZCHIZKZDLZUDMZELZNOUEWBVTUFMOFLZJZVTWBWCJZWAWBUDMWCJPZWEVTGLZNOZWBWGNOZWC
+      JZWGVTNOZWGWBNOZWCJZKZGHQZPZUCZEHQZDHQZCANOZCBNOZWCJZPZFUNWTXAUBJVSXCFVSW
+      SACNOZBCNOZWCJZXBKZXBVSWSAWGNOZBWGNOZWCJZWGANOZWGBNOZWCJZKZGHQZXGVSWSABWC
+      JZXOVSWSXPPZFUNZXQVSVPXRVNVOVPVRUGDEGABFUHUIXQFUAUOWSWPEHQZDHQZVSXPXOPZWR
+      XSDHWQWPEHWDWFWPUJUKUKVSVNVOXTYAPVNVOVPVRULVNVOVPVRUPWPYAAWBWCJZXHWIWCJZX
+      KWLWCJZKZGHQZPDEABHHVTARZWEYBWOYFVTAWBWCUMYGWNYEGHYGWJYCWMYDYGWHXHWIWCVTA
+      WGNSUQYGWKXKWLWCVTAWGNTUQURUSUTWBBRZYBXPYFXOWBBAWCVAYHYEXNGHYHYCXJYDXMYHW
+      IXIXHWCWBBWGNSVBYHWLXLXKWCWBBWGNTVBURUSUTVCVDVEVFVSVRXOXGPVQVRVGXNXGGCHWG
+      CRZXJXFXMXBYIXHXDXIXEWCWGCANTWGCBNTVHYIXKWTXLXAWCWGCANSWGCBNSVHURVIUOVJXF
+      XBVGVKVLDEGWTXAFUHVM $.
+  $}
+
+  ${
+    $d r x y z R $.
+    $d r x y z V $.
+    $( One step beta reduction is the smallest relation that satisfies the
+       closure condition of ~ df-lbeta :  it is contained in every set relation
+       ` R ` with the three closure properties.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lbetamin $p |- ( ( R e. V /\ A. x e. NN0 A. y e. NN0 ( ( ( LAbs ` x )
+        LApp y ) R ( 0 ( LSub ` x ) y ) /\ ( x R y -> ( LAbs ` x ) R ( LAbs ` y
+        ) ) /\ ( x R y -> A. z e. NN0 ( ( x LApp z ) R ( y LApp z ) /\ ( z LApp
+        x ) R ( z LApp y ) ) ) ) ) -> LBeta C_ R ) $=
+      ( vr wcel cv clabs cfv clapp co wbr wi wa cn0 wral w3a breq ralbidv clsub
+      cc0 cab cint wss clbeta wceq imbi12d anbi12d 3anbi123d biimpar intss1 syl
+      elabg df-lbeta sseq1i sylibr ) DEGZAHZIJZBHZKLZUBVAUSUAJLZDMZUSVADMZUTVAI
+      JZDMZNZVEUSCHZKLZVAVIKLZDMZVIUSKLZVIVAKLZDMZOZCPQZNZRZBPQZAPQZOZVBVCFHZMZ
+      USVAWCMZUTVFWCMZNZWEVJVKWCMZVMVNWCMZOZCPQZNZRZBPQZAPQZFUCZUDZDUEZUFDUEWBD
+      WPGZWRURWSWAWOWAFDEWCDUGZWNVTAPWTWMVSBPWTWDVDWGVHWLVRVBVCWCDSWTWEVEWFVGUS
+      VAWCDSZUTVFWCDSUHWTWEVEWKVQXAWTWJVPCPWTWHVLWIVOVJVKWCDSVMVNWCDSUITUHUJTTU
+      NUKDWPULUMUFWQDABCFUOUPUQ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

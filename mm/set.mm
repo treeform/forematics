@@ -659745,6 +659745,1265 @@ $)
         ( NN0 X. { ( n e. NN0 |-> ( n + 1 ) ) } ) ) $.
   $}
 
+  ${
+    $d f j n u v $.
+    $( The Ackermann function ~ df-prack is a sequence of functions indexed
+       by the nonnegative integers.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackfn $p |- PRAck Fn NN0 $=
+      ( vf vj vn vu vv cprack cn0 wfn cc0 cuz cfv cvv cv cmpo csn cxp cseq cmpt
+      c1 mpbir caddc co cz wcel 0z seqfn ax-mp df-prack fneq1i nn0uz fneq2i ) F
+      GHFIJKZHZUMABLLCGCMSUAUBZDELLDMAMKNGSOPIQKRNZGCGUNROPZIQZULHZIUCUDURUEUOU
+      PIUFUGULFUQEDABCUHUITGULFUJUKT $.
+  $}
+
+  ${
+    $d f j n u v $.
+    $( The first row of the Ackermann function is the successor function.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prack0 $p |- ( PRAck ` 0 ) = ( n e. NN0 |-> ( n + 1 ) ) $=
+      ( vf vj vu vv cc0 cprack cfv cn0 cv cmpt csn cxp cvv cmpo cseq wcel eqtri
+      c1 wceq caddc co df-prack fveq1i cz seq1 ax-mp nn0ex mptex 0nn0 fvconst2g
+      0z mp2an ) FGHZFIAIAJSUAUBZKZLMZHZUPUNFBCNNAIUODENNDJBJHOISLMFPHKOZUQFPZH
+      ZURFGUTEDBCAUCUDFUEQVAURTULUSUQFUFUGRUPNQFIQURUPTAIUOUHUIUJIUPFNUKUMR $.
+  $}
+
+  ${
+    $d f j n u v $.
+    $d f j n u v M $.
+    $( The row ` ( M + 1 ) ` of the Ackermann function maps ` n ` to the ` (
+       n + 1 ) ` -fold iterate of row ` M ` at ` 1 ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pracksuc $p |- ( M e. NN0 -> ( PRAck ` ( M + 1 ) ) = ( n e. NN0 |-> (
+        seq 0 ( ( u e. _V , v e. _V |-> ( ( PRAck ` M ) ` u ) ) , ( NN0 X. { 1
+        } ) ) ` ( n + 1 ) ) ) ) $=
+      ( vf vj cn0 wcel c1 co cprack cfv cv cmpt cvv cmpo cc0 cseq wceq fveq1d
+      caddc csn cxp a1i cuz elnn0uz biimpi seqp1 syl eqcomd oveq1d eqeq2d mpbid
+      df-prack eqtrd id mpoeq3dv seqeq2d mpteq2dv eqidd nn0ex mptex ovmpo mp2an
+      fvex eqid ) DGHZDIUAJZKLZDKLZVHGCGCMIUAJZNUBUCZLZEFOOCGVKBAOOBMZEMZLZPZGI
+      UBUCZQRZLZNZPZJZCGVKBAOOVNVJLZPZVRQRZLZNZVGVIVHWBVLQRZLZWCVGVHKWIKWISVGAB
+      EFCUNUDZTVGWJDWILZVMWBJZSZWJWCSVGDQUELHZWNVGWODUFUGWBVLQDUHUIVGWMWCWJVGWL
+      VJVMWBVGDWIKVGKWIWKUJTUKULUMUOWCWHSZVGVJOHVMOHWPDKVEVHVLVEEFVJVMOOWAWHWBW
+      HVOVJSZCGVTWGWQVKVSWFWQVQWEVRQWQBAOOVPWDWQVNVOVJWQUPTUQURTUSFMVMSWHUTWBVF
+      CGWGVAVBVCVDUDUO $.
+  $}
+
+  ${
+    $d n N $.
+    $( The Ackermann function at ` 0 ` and ` N ` is ` ( N + 1 ) ` .  Ported
+       from theorem "ack__zero" in Lean's Mathlib
+       (Mathlib.Computability.Ackermann).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prack0v $p |- ( N e. NN0 -> ( ( PRAck ` 0 ) ` N ) = ( N + 1 ) ) $=
+      ( vn cn0 wcel cc0 cprack cfv cv c1 caddc co cmpt prack0 fveq1i eqid oveq1
+      id peano2nn0 fvmptd3 eqtrid ) ACDZAEFGZGABCBHZIJKZLZGAIJKZAUBUEBMNUABAUDU
+      FCUECUEOUCAIJPUAQARST $.
+  $}
+
+  ${
+    $d n u v $.
+    $d n u v M $.
+    $d n u v N $.
+    $( The value of the row ` ( M + 1 ) ` of the Ackermann function at ` N `
+       is the ` ( N + 1 ) ` -fold iterate of row ` M ` at ` 1 ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pracksucv $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( PRAck ` ( M + 1 ) ) `
+        N ) = ( seq 0 ( ( u e. _V , v e. _V |-> ( ( PRAck ` M ) ` u ) ) , ( NN0
+        X. { 1 } ) ) ` ( N + 1 ) ) ) $=
+      ( vn cn0 wcel wa c1 caddc co cprack cfv cv cvv cmpo csn cxp cc0 wceq cseq
+      cmpt simpl pracksuc syl fveq1d eqid id oveq1d fveq2d simpr fvex a1i eqtrd
+      fvmptd3 ) CFGZDFGZHZDCIJKLMZMDEFENZIJKZBAOOBNCLMMPFIQRSUAZMZUBZMDIJKZVBMZ
+      URDUSVDURUPUSVDTUPUQUCABECUDUEUFUREDVCVFFVDOVDUGUTDTZVAVEVBVGUTDIJVGUHUIU
+      JUPUQUKVFOGURVEVBULUMUOUN $.
+  $}
+
+  ${
+    $d i j n u v $.
+    $d i j n u v M $.
+    $( Each row of the Ackermann function is a function from the nonnegative
+       integers to themselves.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackf $p |- ( M e. NN0 -> ( PRAck ` M ) : NN0 --> NN0 ) $=
+      ( vn vu vv wtru cn0 wcel cprack cfv wf cv cc0 c1 id fveq2d feq1d wa simpr
+      wceq syl vi vj tru caddc cmpt eqid peano2nn0 fmpti prack0 feq1i mpbir a1i
+      co cvv cmpo csn cseq simpl 1nn0 nn0addcld pritercl syl3anc fmptd pracksuc
+      cxp mpbird nn0indd mpan ) EAFGFFAHIZJZUCEFFUAKZHIZJFFLHIZJZFFUBKZHIZJZFFV
+      OMUDUMZHIZJZVJUAUBAVKLSZFFVLVMWAVKLHWANOPVKVOSZFFVLVPWBVKVOHWBNOPVKVRSZFF
+      VLVSWCVKVRHWCNOPVKASZFFVLVIWDVKAHWDNOPVNEVNFFBFBKZMUDUMZUEZJBFFWFWGWGUFWE
+      UGUHFFVMWGBUIUJUKULEVOFGZQZVQQZVTFFBFWFCDUNUNCKVPIUOFMUPVELUQIZUEZJWJBFWK
+      FWLWJWEFGZQZVQMFGZWFFGWKFGWNWJVQWJWMURWIVQRTWOWNUSULZWNWEMWJWMRWPUTDCMVPW
+      FVAVBWLUFVCWJFFVSWLWJWHVSWLSWJWIWHWIVQUREWHRTDCBVOVDTPVFVGVH $.
+  $}
+
+  ${
+    $( The Ackermann function has nonnegative integer values.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackcl $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( PRAck ` M ) ` N ) e.
+        NN0 ) $=
+      ( cn0 wcel wa cprack cfv wf simpl prackf syl simpr ffvelcdm syl2anc ) ACD
+      ZBCDZEZCCAFGZHZPBRGCDQOSOPIAJKOPLCCBRMN $.
+  $}
+
+  ${
+    $d u v $.
+    $d u v M $.
+    $( The Ackermann function at ` ( M + 1 ) ` and ` 0 ` is its value at ` M
+       ` and ` 1 ` .  Ported from theorem "ack__succ__zero" in Lean's Mathlib
+       (Mathlib.Computability.Ackermann).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pracks0 $p |- ( M e. NN0 -> ( ( PRAck ` ( M + 1 ) ) ` 0 ) = ( ( PRAck `
+        M ) ` 1 ) ) $=
+      ( vu vv cn0 wcel cc0 c1 caddc co cprack cfv cvv cmpo csn cxp wceq a1i syl
+      cv eqtrd cseq 0nn0 pracksucv syl2anc pritervalsuc 1nn0 priterval0 fveq2d
+      id ) ADEZFAGHIJKKZFBCLLBSAJKZKMDGNOFUAZKZULKZGULKUJUKFGHIUMKZUOUJUJFDEZUK
+      UPPUJUIUQUJUBQZCBAFUCUDUJUQUPUOPURCBGULFUERTUJUNGULUJGDEZUNGPUSUJUFQCBGUL
+      DUGRUHT $.
+  $}
+
+  ${
+    $d u v $.
+    $d u v M $.
+    $d u v N $.
+    $( The recursion equation of the Ackermann function:  its value at ` ( M
+       + 1 ) ` and ` ( N + 1 ) ` is the value at ` M ` and the value at ` ( M +
+       1 ) ` and ` N ` .  Ported from theorem "ack__succ__succ" in Lean's
+       Mathlib (Mathlib.Computability.Ackermann).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackss $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( PRAck ` ( M + 1 ) ) ` (
+        N + 1 ) ) = ( ( PRAck ` M ) ` ( ( PRAck ` ( M + 1 ) ) ` N ) ) ) $=
+      ( vu vv cn0 wcel wa c1 caddc co cprack cfv cvv cv cmpo csn wceq pracksucv
+      syl2anc eqtrd cxp cc0 cseq simpl simpr 1nn0 nn0addcld pritervalsuc eqcomd
+      a1i syl fveq2d ) AEFZBEFZGZBHIJZAHIJKLZLZUPCDMMCNAKLZLOEHPUAUBUCZLZUSLZBU
+      QLZUSLUOURUPHIJUTLZVBUOUMUPEFZURVDQUMUNUDZUOBHUMUNUEZHEFUOUFUJUGZDCAUPRSU
+      OVEVDVBQVHDCHUSUPUHUKTUOVAVCUSUOVCVAUOUMUNVCVAQVFVGDCABRSUIULT $.
+  $}
+
+  ${
+    $d i j $.
+    $d i j N $.
+    $( The second row of the Ackermann function adds ` 2 ` .  Ported from
+       theorem "ack__one" in Lean's Mathlib (Mathlib.Computability.Ackermann).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prack1 $p |- ( N e. NN0 -> ( ( PRAck ` 1 ) ` N ) = ( N + 2 ) ) $=
+      ( wtru cn0 wcel c1 cprack cfv c2 caddc wceq cc0 fveq2d oveq1d eqeq12d a1i
+      co id syl fveq1d eqtrd vi vj tru cv 0nn0 pracks0 0p1e1 mpbid 1nn0 prack0v
+      eqeq1d 1p1e2 cc 2cn addlidd eqtr4d wa simpl simpr prackss syl2anc prackcl
+      nn0cnd 2nn0 add32d nn0indd mpan ) BACDAEFGZGZAHIPZJZUCBUAUDZVHGZVLHIPZJKV
+      HGZKHIPZJUBUDZVHGZVQHIPZJZVQEIPZVHGZWAHIPZJVKUAUBAVLKJZVMVOVNVPWDVLKVHWDQ
+      ZLWDVLKHIWEMNVLVQJZVMVRVNVSWFVLVQVHWFQZLWFVLVQHIWGMNVLWAJZVMWBVNWCWHVLWAV
+      HWHQZLWHVLWAHIWIMNVLAJZVMVIVNVJWJVLAVHWJQZLWJVLAHIWKMNBVOHVPBVOEEIPZHBVOE
+      KFGZGZWLBKKEIPZFGZGZWNJZVOWNJBKCDZWRWSBUEOKUFRBWQVOWNBKWPVHBWOEFWOEJZBUGO
+      LSUKUHBECDZWNWLJXABUIOEUJRTWLHJBULOTBHHUMDBUNOUOUPBVQCDZUQZVTUQZWBVSEIPZW
+      CXDWBVREIPZXEXDWBVRWMGZXFXDWAWPGZVQWPGZWMGZJZWBXGJXDWSXBXKWSXDUEOXDXCXBXC
+      VTURBXBUSRZKVQUTVAXDXHWBXJXGXDWAWPVHXDWOEFWTXDUGOLZSXDXIVRWMXDVQWPVHXMSLN
+      UHXDVRCDZXGXFJXDXAXBXNXAXDUIOZXLEVQVBVAVRUJRTXDVRVSEIXCVTUSMTXDVQHEXDVQXL
+      VCXDHHCDXDVDOVCXDEXOVCVETVFVG $.
+  $}
+
+  ${
+    $d i j $.
+    $d i j N $.
+    $( The third row of the Ackermann function.  Ported from theorem
+       "ack__two" in Lean's Mathlib (Mathlib.Computability.Ackermann).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prack2 $p |- ( N e. NN0 -> ( ( PRAck ` 2 ) ` N ) = ( ( 2 x. N ) + 3 ) )
+        $=
+      ( wtru cn0 wcel c2 cprack cfv cmul co caddc wceq cc0 fveq2d oveq2d oveq1d
+      c3 c1 eqeq12d a1i eqtrd vi vj tru cv 1nn0 pracks0 syl 1p1e2 fveq1d eqeq1d
+      id mpbid prack1 1p2e3 2cn mul01i cc addlidd eqtr4d wa simpl simpr prackss
+      3cn syl2anc 2nn0 prackcl nn0mulcld nn0cnd 3nn0 add32d adddid nn0indd mpan
+      2t1e2 ) BACDAEFGZGZEAHIZPJIZKZUCBUAUDZVPGZEWAHIZPJIZKLVPGZELHIZPJIZKUBUDZ
+      VPGZEWHHIZPJIZKZWHQJIZVPGZEWMHIZPJIZKVTUAUBAWALKZWBWEWDWGWQWALVPWQUKZMWQW
+      CWFPJWQWALEHWRNORWAWHKZWBWIWDWKWSWAWHVPWSUKZMWSWCWJPJWSWAWHEHWTNORWAWMKZW
+      BWNWDWPXAWAWMVPXAUKZMXAWCWOPJXAWAWMEHXBNORWAAKZWBVQWDVSXCWAAVPXCUKZMXCWCV
+      RPJXCWAAEHXDNORBWEPWGBWEQEJIZPBWEQQFGZGZXEBLQQJIZFGZGZXGKZWEXGKBQCDZXKXLB
+      UESZQUFUGBXJWEXGBLXIVPBXHEFXHEKZBUHSMUIUJULBXLXGXEKXMQUMUGTXEPKBUNSTBWGLP
+      JIPBWFLPJWFLKBEUOUPSOBPPUQDBVDSURTUSBWHCDZUTZWLUTZWNWJEJIZPJIZWPXQWNWKEJI
+      ZXSXQWNWIEJIZXTXQWNWIXFGZYAXQWMXIGZWHXIGZXFGZKZWNYBKXQXLXOYFXLXQUESZXQXPX
+      OXPWLVABXOVBUGZQWHVCVEXQYCWNYEYBXQWMXIVPXQXHEFXNXQUHSMZUIXQYDWIXFXQWHXIVP
+      YIUIMRULXQWICDZYBYAKXQECDZXOYJYKXQVFSZYHEWHVGVEWIUMUGTXQWIWKEJXPWLVBOTXQW
+      JPEXQWJXQEWHYLYHVHVIXQPPCDXQVJSVIXQEYLVIZVKTXQWOXRPJXQWOWJEQHIZJIXRXQEWHQ
+      YMXQWHYHVIXQQYGVIVLXQYNEWJJYNEKXQVOSNTOUSVMVN $.
+  $}
+
+  ${
+    $d i j k l n w $.
+    $d i j k l n w M $.
+    $d i j k l n w N $.
+    $( The Ackermann function is greater than its second argument.  Ported
+       from theorem "lt__ack__right" in Lean's Mathlib
+       (Mathlib.Computability.Ackermann).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackltr $p |- ( ( M e. NN0 /\ N e. NN0 ) -> N < ( ( PRAck ` M ) ` N )
+        ) $=
+      ( vn cn0 wcel wa cprack cfv clt wbr wtru cc0 c1 wceq fveq2d breq2d nn0red
+      id syl breq12d vi vj vw vk vl cv wral simpr simpl caddc co fveq1d ralbidv
+      tru ltp1d prack0v ralrimiva 0nn0 a1i 1nn0 prackcl syl2anc 0lt1 rspcv sylc
+      mpbird lttrd pracks0 nn0addcld wb nn0ltp1le mpbid lelttrd prackss nn0indd
+      cle cbvralvw sylib mpan ) ADEZBDEZFZWACUFZWCAGHZHZIJZCDUGZBBWDHZIJZVTWAUH
+      WBVTWGVTWAUIKVTWGUNKWCWCUAUFZGHZHZIJZCDUGWCWCLGHZHZIJZCDUGWCWCUBUFZGHZHZI
+      JZCDUGZWCWCWQMUJUKZGHZHZIJZCDUGZWGUAUBAWJLNZWMWPCDXGWLWOWCIXGWCWKWNXGWJLG
+      XGROULPUMWJWQNZWMWTCDXHWLWSWCIXHWCWKWRXHWJWQGXHROULPUMWJXBNZWMXECDXIWLXDW
+      CIXIWCWKXCXIWJXBGXIROULPUMWJANZWMWFCDXJWLWEWCIXJWCWKWDXJWJAGXJROULPUMKWPC
+      DKWCDEZFZWPWCWCMUJUKZIJXLWCXLWCKXKUHZQUOXLWOXMWCIXLXKWOXMNXNWCUPSPVFUQKWQ
+      DEZFZXAFZUCUFZXRXCHZIJZUCDUGXFXQXTUCDXQUDUFZYAXCHZIJLLXCHZIJZUEUFZYEXCHZI
+      JZYEMUJUKZYHXCHZIJZXTUDUEXRYALNZYALYBYCIYKRZYKYALXCYLOTYAYENZYAYEYBYFIYMR
+      ZYMYAYEXCYNOTYAYHNZYAYHYBYIIYORZYOYAYHXCYPOTYAXRNZYAXRYBXSIYQRZYQYAXRXCYR
+      OTXQYDLMWRHZIJXQLMYSXQLLDEXQURUSQXQMMDEZXQUTUSZQXQYSXQXOYTYSDEXQXPXOXPXAU
+      IZKXOUHZSZUUAWQMVAVBQLMIJXQVCUSXQYTXAMYSIJZUUAXPXAUHZWTUUECMDWCMNZWCMWSYS
+      IUUGRZUUGWCMWRUUHOTVDVEVGXQYCYSLIXQXOYCYSNUUDWQVHSPVFXQYEDEZFZYGFZYJYHYFW
+      RHZIJUUKYHYFUULUUKYHUUKYEMUUKUUJUUIUUJYGUIZXQUUIUHSZYTUUKUTUSZVIQUUKYFUUK
+      XBDEUUIYFDEZUUKWQMUUKXPXOUUKXQXPUUKUUJXQUUMXQUUIUISZUUBSUUCSZUUOVIUUNXBYE
+      VAVBZQUUKUULUUKXOUUPUULDEUURUUSWQYFVAVBQUUKYGYHYFVPJZUUJYGUHUUKUUIUUPYGUU
+      TVJUUNUUSYEYFVKVBVLUUKUUPXAYFUULIJZUUSUUKXQXAUUQUUFSWTUVACYFDWCYFNZWCYFWS
+      UULIUVBRZUVBWCYFWRUVCOTVDVEVMUUKYIUULYHIUUKXOUUIYIUULNUURUUNWQYEVNVBPVFVO
+      UQXTXEUCCDXRWCNZXRWCXSXDIUVDRZUVDXRWCXCUVEOTVQVRVOVSSWFWICBDWCBNZWCBWEWHI
+      UVFRZUVFWCBWDUVGOTVDVE $.
+  $}
+
+  ${
+    $d i j n w $.
+    $d i j n w M $.
+    $d i j n w N $.
+    $( The Ackermann function is strictly increasing in its second argument,
+       one step.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackltsuc $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( PRAck ` M ) ` N ) <
+        ( ( PRAck ` M ) ` ( N + 1 ) ) ) $=
+      ( vn cn0 wcel wa cprack cfv c1 caddc clt wbr wral wtru wceq fveq2d fveq1d
+      co id breq12d vi vj vw cv simpr tru cc0 ralbidv 1nn0 a1i nn0addcld nn0red
+      simpl ltp1d prack0v syl mpbird ralrimiva prackcl syl2anc prackltr prackss
+      breq2d oveq1d cbvralvw sylib nn0indd mpan rspcv sylc ) ADEZBDEZFZVLCUDZAG
+      HZHZVNIJRZVOHZKLZCDMZBVOHZBIJRZVOHZKLZVKVLUEVMVKVTVKVLUMNVKVTUFNVNUAUDZGH
+      ZHZVQWFHZKLZCDMVNUGGHZHZVQWJHZKLZCDMVNUBUDZGHZHZVQWOHZKLZCDMZVNWNIJRZGHZH
+      ZVQXAHZKLZCDMZVTUAUBAWEUGOZWIWMCDXFWGWKWHWLKXFVNWFWJXFWEUGGXFSPZQXFVQWFWJ
+      XGQTUHWEWNOZWIWRCDXHWGWPWHWQKXHVNWFWOXHWEWNGXHSPZQXHVQWFWOXIQTUHWEWTOZWIX
+      DCDXJWGXBWHXCKXJVNWFXAXJWEWTGXJSPZQXJVQWFXAXKQTUHWEAOZWIVSCDXLWGVPWHVRKXL
+      VNWFVOXLWEAGXLSPZQXLVQWFVOXMQTUHNWMCDNVNDEZFZWMVQVQIJRZKLXOVQXOVQXOVNINXN
+      UEZIDEZXOUIUJUKZULUNXOWKVQWLXPKXOXNWKVQOXQVNUOUPXOVQDEWLXPOXSVQUOUPTUQURN
+      WNDEZFZWSFZUCUDZXAHZYCIJRZXAHZKLZUCDMXEYBYGUCDYBYCDEZFZYGYDYDWOHZKLZYIXTY
+      DDEZYKYIYAXTYIYBYAYBYHUMYAWSUMUPNXTUEUPZYIWTDEYHYLYIWNIYMXRYIUIUJUKYBYHUE
+      ZWTYCUSUTWNYDVAUTYIYFYJYDKYIXTYHYFYJOYMYNWNYCVBUTVCUQURYGXDUCCDYCVNOZYDXB
+      YFXCKYOYCVNXAYOSZPYOYEVQXAYOYCVNIJYPVDPTVEVFVGVHUPVSWDCBDVNBOZVPWAVRWCKYQ
+      VNBVOYQSZPYQVQWBVOYQVNBIJYRVDPTVIVJ $.
+  $}
+
+  ${
+    $d k K $.
+    $d k M $.
+    $d k N $.
+    $( The Ackermann function is nondecreasing in its second argument.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prackle $p |- ( ( ( M e. NN0 /\ N e. NN0 /\ K e. NN0 ) /\ N <_ K ) -> (
+        ( PRAck ` M ) ` N ) <_ ( ( PRAck ` M ) ` K ) ) $=
+      ( vk cn0 wbr wa cfv simpr cz simpl syl nn0zd syl2anc cfz co elfzuz nn0red
+      wcel c1 w3a cle cprack cuz wb simp2 simp3 mpbird cv simp1 eluznn0 prackcl
+      eluz cmin caddc 1nn0 a1i nn0addcld clt prackltsuc ltled monoord ) BESZCES
+      ZAESZUAZCAUBFZGZDBUCHZCAVHACUDHZSZVGVFVGIVHCJSAJSVKVGUEVHCVHVFVDVFVGKZVCV
+      DVEUFZLMVHAVHVFVEVLVCVDVEUGLMCAUMNUHVHDUIZCAOPSZGZVNVIHZVPVCVNESZVQESZVPV
+      FVCVPVHVFVHVOKVLLZVCVDVEUJZLVPVDVNVJSZVRVPVFVDVTVMLVPVOWBVHVOIVNCAQLVNCUK
+      ZNBVNULZNRVHVNCATUNPZOPSZGZVQVNTUOPZVIHZWGVQWGVCVRVSWGVFVCWGVHVFVHWFKVLLZ
+      WALZWGVDWBVRWGVFVDWJVMLWGWFWBVHWFIVNCWEQLWCNZWDNRWGWIWGVCWHESWIESWKWGVNTW
+      LTESWGUPUQURBWHULNRWGVCVRVQWIUSFWKWLBVNUTNVAVB $.
+  $}
+
+  ${
+    $( The Ackermann function is strictly increasing in its second argument.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prackltmono $p |- ( ( ( M e. NN0 /\ N e. NN0 /\ K e. NN0 ) /\ N < K )
+        -> ( ( PRAck ` M ) ` N ) < ( ( PRAck ` M ) ` K ) ) $=
+      ( cn0 wcel w3a clt wbr wa cprack cfv c1 caddc co simpl syl prackcl nn0red
+      syl2anc cle simp1 simp2 1nn0 a1i nn0addcld simp3 prackltsuc 3jca simpr wb
+      nn0ltp1le mpbid jca prackle ltletrd ) BDEZCDEZADEZFZCAGHZIZCBJKZKZCLMNZVB
+      KZAVBKZVAVCVAUPUQVCDEVAUSUPUSUTOZUPUQURUAPZVAUSUQVGUPUQURUBPZBCQSRVAVEVAU
+      PVDDEZVEDEVHVACLVILDEVAUCUDUEZBVDQSRVAVFVAUPURVFDEVHVAUSURVGUPUQURUFPZBAQ
+      SRVAUPUQVCVEGHVHVIBCUGSVAUPVJURFZVDATHZIVEVFTHVAVMVNVAUPVJURVHVKVLUHVAUTV
+      NUSUTUIVAUQURUTVNUJVIVLCAUKSULUMABVDUNPUO $.
+  $}
+
+  ${
+    $d i j $.
+    $d i j M $.
+    $d i j N $.
+    $( The Ackermann function at ` M ` and ` ( N + 1 ) ` is at most its
+       value at ` ( M + 1 ) ` and ` N ` .  Ported from theorem
+       "ack__succ__right__le__ack__succ__left" in Lean's Mathlib
+       (Mathlib.Computability.Ackermann).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackle1 $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( PRAck ` M ) ` ( N + 1
+        ) ) <_ ( ( PRAck ` ( M + 1 ) ) ` N ) ) $=
+      ( cn0 wcel c1 caddc co cfv cle wbr cc0 wceq oveq1d fveq2d breq12d syl2anc
+      id a1i nn0red syl vi vj cv cprack 1nn0 prackcl leidd 0p1e1 pracks0 mpbird
+      wa w3a simpl simpr nn0addcld 3jca clt prackltr ltletrd wb nn0ltp1le mpbid
+      jca prackle prackss breq2d nn0indd ) ACDZUAUCZEFGZAUDHZHZVIAEFGZUDHZHZIJK
+      EFGZVKHZKVNHZIJZUBUCZEFGZVKHZVTVNHZIJZWAEFGZVKHZWAVNHZIJZBEFGZVKHZBVNHZIJ
+      UAUBBVIKLZVLVQVOVRIWLVJVPVKWLVIKEFWLQZMNWLVIKVNWMNOVIVTLZVLWBVOWCIWNVJWAV
+      KWNVIVTEFWNQZMNWNVIVTVNWONOVIWALZVLWFVOWGIWPVJWEVKWPVIWAEFWPQZMNWPVIWAVNW
+      QNOVIBLZVLWJVOWKIWRVJWIVKWRVIBEFWRQZMNWRVIBVNWSNOVHVSEVKHZWTIJVHWTVHWTVHV
+      HECDZWTCDVHQZXAVHUERAEUFPSUGVHVQWTVRWTIVHVPEVKVPELVHUHRNVHVHVRWTLXBAUITOU
+      JVHVTCDZUKZWDUKZWHWFWCVKHZIJZXEVHWECDZWCCDZULZWEWCIJZUKXGXEXJXKXEVHXHXIXE
+      XDVHXDWDUMZVHXCUMTZXEWAEXEVTEXEXDXCXLVHXCUNTZXAXEUERZUOZXOUOXEVMCDXCXIXEA
+      EXMXOUOXNVMVTUFPZUPXEWAWCUQJZXKXEWAWBWCXEWAXPSXEWBXEVHWACDZWBCDXMXPAWAUFP
+      SXEWCXQSXEVHXSWAWBUQJXMXPAWAURPXDWDUNUSXEXSXIXRXKUTXPXQWAWCVAPVBVCWCAWEVD
+      TXEWGXFWFIXEVHXCWGXFLXMXNAVTVEPVFUJVG $.
+  $}
+
+  ${
+    $( The Ackermann function is strictly increasing in its first argument,
+       one step.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackltsucl $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( PRAck ` M ) ` N ) <
+        ( ( PRAck ` ( M + 1 ) ) ` N ) ) $=
+      ( cn0 wcel wa cprack cfv c1 caddc simpl simpr prackcl syl2anc nn0red 1nn0
+      co a1i nn0addcld clt wbr prackltsuc cle prackle1 ltletrd ) ACDZBCDZEZBAFG
+      ZGZBHIPZUHGZBAHIPZFGGZUGUIUGUEUFUICDUEUFJZUEUFKZABLMNUGUKUGUEUJCDUKCDUNUG
+      BHUOHCDUGOQZRAUJLMNUGUMUGULCDUFUMCDUGAHUNUPRUOULBLMNUGUEUFUIUKSTUNUOABUAM
+      UGUEUFUKUMUBTUNUOABUCMUD $.
+  $}
+
+  ${
+    $d k m $.
+    $d k m K $.
+    $d k m M $.
+    $d k m N $.
+    $( The Ackermann function is nondecreasing in its first argument.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prackmono1 $p |- ( ( ( M e. NN0 /\ K e. NN0 /\ N e. NN0 ) /\ M <_ K )
+        -> ( ( PRAck ` M ) ` N ) <_ ( ( PRAck ` K ) ` N ) ) $=
+      ( vm cn0 wcel cle wbr cprack cfv syl2anc co prackcl wceq id fveq2d fveq1d
+      syl fvmptd3 c1 vk w3a wa cv cmpt simpr cz wb simpl simp1 nn0zd simp2 eluz
+      cuz mpbird cfz cr elfzuz eluznn0 simp3 nn0red eqid eleq1d cmin caddc 1nn0
+      a1i nn0addcld clt prackltsucl ltled breq12d monoord mpbid ) BEFZAEFZCEFZU
+      BZBAGHZUCZBDECDUDZIJZJZUEZJZAWDJZGHCBIJZJZCAIJZJZGHVTUAWDBAVTABUNJZFZVSVR
+      VSUFVTBUGFAUGFWLVSUHVTBVTVRVOVRVSUIZVOVPVQUJZRZUKVTAVTVRVPWMVOVPVQULRZUKB
+      AUMKUOVTUAUDZBAUPLFZUCZWQWDJZUQFCWQIJZJZUQFWSXBWSWQEFZVQXBEFZWSVOWQWKFZXC
+      WSVRVOWSVTVRVTWRUIWMRZWNRWSWRXEVTWRUFWQBAURRWQBUSZKZWSVRVQXFVOVPVQUTZRWQC
+      MZKZVAWSWTXBUQWSDWQWCXBEWDEWDVBZWAWQNZCWBXAXMWAWQIXMOPQZXHXKSVCUOVTWQBATV
+      DLZUPLFZUCZWTWQTVELZWDJZGHXBCXRIJZJZGHXQXBYAXQXBXQXCVQXDXQVOXEXCXQVRVOXQV
+      TVRVTXPUIWMRZWNRXQXPXEVTXPUFWQBXOURRXGKZXQVRVQYBXIRZXJKZVAXQYAXQXREFVQYAE
+      FXQWQTYCTEFXQVFVGVHZYDXRCMKZVAXQXCVQXBYAVIHYCYDWQCVJKVKXQWTXBXSYAGXQDWQWC
+      XBEWDEXLXNYCYESXQDXRWCYAEWDEXLWAXRNZCWBXTYHWAXRIYHOPQYFYGSVLUOVMVTWEWHWFW
+      JGVTDBWCWHEWDEXLWABNZCWBWGYIWABIYIOPQWOVTVOVQWHEFWOVTVRVQWMXIRZBCMKSVTDAW
+      CWJEWDEXLWAANZCWBWIYKWAAIYKOPQWPVTVPVQWJEFWPYJACMKSVLVN $.
+  $}
+
+  ${
+    $( The Ackermann function is strictly increasing in its first argument.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prackltmono1 $p |- ( ( ( M e. NN0 /\ K e. NN0 /\ N e. NN0 ) /\ M < K )
+        -> ( ( PRAck ` M ) ` N ) < ( ( PRAck ` K ) ` N ) ) $=
+      ( cn0 wcel w3a clt wbr wa cprack cfv c1 caddc co simpl syl prackcl nn0red
+      syl2anc cle simp1 simp3 1nn0 a1i nn0addcld simp2 prackltsucl wb nn0ltp1le
+      3jca simpr mpbid jca prackmono1 ltletrd ) BDEZADEZCDEZFZBAGHZIZCBJKKZCBLM
+      NZJKKZCAJKKZVAVBVAUPURVBDEVAUSUPUSUTOZUPUQURUAPZVAUSURVFUPUQURUBPZBCQSRVA
+      VDVAVCDEZURVDDEVABLVGLDEVAUCUDUEZVHVCCQSRVAVEVAUQURVEDEVAUSUQVFUPUQURUFPZ
+      VHACQSRVAUPURVBVDGHVGVHBCUGSVAVIUQURFZVCATHZIVDVETHVAVLVMVAVIUQURVJVKVHUJ
+      VAUTVMUSUTUKVAUPUQUTVMUHVGVKBAUISULUMAVCCUNPUO $.
+  $}
+
+  ${
+    $d i j n w $.
+    $d i j n w M $.
+    $d i j n w N $.
+    $( The Ackermann function is greater than the sum of its arguments.
+       Ported from theorem "add__lt__ack" in Lean's Mathlib
+       (Mathlib.Computability.Ackermann).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackaddlt $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( M + N ) < ( ( PRAck `
+        M ) ` N ) ) $=
+      ( vn cn0 wcel wa caddc co cprack cfv clt wbr wral wtru cc0 c1 wceq fveq2d
+      id breq12d vi vj vw cv simpr simpl tru oveq1d fveq1d ralbidv a1i prackltr
+      0nn0 syl2anc nn0cnd addlidd breq1d mpbird ralrimiva 1nn0 nn0addcld nn0red
+      syl prackcl oveq2d rspcv sylc cle prackle1 ltletrd addassd eqtrd cbvralvw
+      add32d sylib nn0indd mpan ) ADEZBDEZFZVSACUDZGHZWAAIJZJZKLZCDMZABGHZBWCJZ
+      KLZVRVSUEVTVRWFVRVSUFNVRWFUGNUAUDZWAGHZWAWJIJZJZKLZCDMOWAGHZWAOIJZJZKLZCD
+      MUBUDZWAGHZWAWSIJZJZKLZCDMZWSPGHZWAGHZWAXEIJZJZKLZCDMZWFUAUBAWJOQZWNWRCDX
+      KWKWOWMWQKXKWJOWAGXKSZUHXKWAWLWPXKWJOIXLRUITUJWJWSQZWNXCCDXMWKWTWMXBKXMWJ
+      WSWAGXMSZUHXMWAWLXAXMWJWSIXNRUITUJWJXEQZWNXICDXOWKXFWMXHKXOWJXEWAGXOSZUHX
+      OWAWLXGXOWJXEIXPRUITUJWJAQZWNWECDXQWKWBWMWDKXQWJAWAGXQSZUHXQWAWLWCXQWJAIX
+      RRUITUJNWRCDNWADEZFZWRWAWQKLZXTODEZXSYAYBXTUMUKNXSUEZOWAULUNXTWOWAWQKXTWA
+      XTWAYCUOUPUQURUSNWSDEZFZXDFZXEUCUDZGHZYGXGJZKLZUCDMXJYFYJUCDYFYGDEZFZYJWS
+      YGPGHZGHZYIKLYLYNYMXAJZYIYLYNYLWSYMYLYEYDYLYFYEYFYKUFZYEXDUFVCNYDUEVCZYLY
+      GPYFYKUEZPDEYLUTUKZVAZVAVBYLYOYLYDYMDEZYODEYQYTWSYMVDUNVBYLYIYLXEDEYKYIDE
+      YLWSPYQYSVAYRXEYGVDUNVBYLUUAXDYNYOKLZYTYLYFXDYPYEXDUEVCXCUUBCYMDWAYMQZWTY
+      NXBYOKUUCWAYMWSGUUCSZVEUUCWAYMXAUUDRTVFVGYLYDYKYOYIVHLYQYRWSYGVIUNVJYLYHY
+      NYIKYLYHWSYGGHPGHYNYLWSPYGYLWSYQUOZYLPYSUOZYLYGYRUOZVNYLWSYGPUUEUUGUUFVKV
+      LUQURUSYJXIUCCDYGWAQZYHXFYIXHKUUHYGWAXEGUUHSZVEUUHYGWAXGUUIRTVMVOVPVQVCWE
+      WICBDWABQZWBWGWDWHKUUJWABAGUUJSZVEUUJWABWCUUKRTVFVG $.
+  $}
+
+  ${
+    $( Nesting the Ackermann function:  a row ` M ` applied to a row ` K `
+       is below row ` ( J + 2 ) ` when ` J ` bounds ` M ` and ` K ` .  See ~
+       prackack for the form with the maximum.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackneslt $p |- ( ( ( M e. NN0 /\ K e. NN0 /\ N e. NN0 ) /\ ( J e. NN0
+        /\ M <_ J /\ K <_ J ) ) -> ( ( PRAck ` M ) ` ( ( PRAck ` K ) ` N ) ) <
+        ( ( PRAck ` ( J + 2 ) ) ` N ) ) $=
+      ( cn0 w3a cle wbr wa cprack cfv c1 caddc co c2 syl prackcl syl2anc nn0red
+      wcel simpl simp1 simp2 simp3 simpr 1nn0 a1i nn0addcld 2nn0 jca prackmono1
+      3jca prackltsucl lelttrd prackltmono prackle1 prackss breq1d mpbid nn0cnd
+      clt wceq addassd 1p1e2 oveq2d eqtrd fveq2d fveq1d breq2d ltletrd ) CETZBE
+      TZDETZFZAETZCAGHZBAGHZFZIZDBJKKZCJKKZDALMNZJKZKZAJKZKZDAOMNZJKZKZVSWAVSVK
+      VTETZWAETVSVNVKVNVRUAZVKVLVMUBPZVSVLVMWJVSVNVLWKVKVLVMUCPZVSVNVMWKVKVLVMU
+      DPZBDQRZCVTQRSZVSWFVSVOWDETZWFETVSVRVOVNVRUEZVOVPVQUBPZVSWBETZVMWQVSALWSL
+      ETVSUFUGZUHZWNWBDQRZAWDQRSZVSWIVSWGETVMWIETVSAOWSOETVSUIUGUHWNWGDQRSVSWAV
+      TWEKZWFWPVSXEVSVOWJXEETWSWOAVTQRSXDVSVKVOWJFZVPIWAXEGHVSXFVPVSVKVOWJWLWSW
+      OULVSVRVPWRVOVPVQUCPUJACVTUKPVSVOWJWQFZVTWDVAHZIXEWFVAHVSXGXHVSVOWJWQWSWO
+      XCULVSVTDWEKZWDVSVTWOSVSXIVSVOVMXIETWSWNADQRSVSWDXCSVSVLVOVMFZVQIVTXIGHVS
+      XJVQVSVLVOVMWMWSWNULVSVRVQWRVOVPVQUDPUJABDUKPVSVOVMXIWDVAHWSWNADUMRUNUJWD
+      AVTUOPUNVSWFDWBLMNZJKZKZGHZWFWIGHVSDLMNWCKZXMGHZXNVSWTVMXPXBWNWBDUPRVSXOW
+      FXMGVSVOVMXOWFVBWSWNADUQRURUSVSXMWIWFGVSDXLWHVSXKWGJVSXKALLMNZMNWGVSALLVS
+      AWSUTVSLXAUTZXRVCVSXQOAMXQOVBVSVDUGVEVFVGVHVIUSVJ $.
+  $}
+
+  ${
+    $( Nesting the Ackermann function:  a row applied to a row is below the
+       row two above the larger of the two.  Ported from theorem
+       "ack__ack__lt__ack__max__add__two" in Lean's Mathlib
+       (Mathlib.Computability.Ackermann).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackack $p |- ( ( M e. NN0 /\ K e. NN0 /\ N e. NN0 ) -> ( ( PRAck ` M
+        ) ` ( ( PRAck ` K ) ` N ) ) < ( ( PRAck ` ( if ( M <_ K , K , M ) + 2 )
+        ) ` N ) ) $=
+      ( cn0 wcel w3a cle wbr cif wa cprack cfv c2 caddc clt 3jca nn0red syl2anc
+      co cr simp1 simp2 simp3 ifcld max1 max2 jca prackneslt syl ) BDEZADEZCDEZ
+      FZUMBAGHZABIZDEZBUOGHZAUOGHZFZJCAKLLBKLLCUOMNSKLLOHUMUMUSUMUJUKULUJUKULUA
+      ZUJUKULUBZUJUKULUCPUMUPUQURUMUNABDVAUTUDUMBTEZATEZUQUMBUTQZUMAVAQZBAUERUM
+      VBVCURVDVEBAUFRPUGUOABCUHUI $.
+  $}
+
+  ${
+    $d i j $.
+    $d i j N $.
+    $( The binomial coefficient ` ( N _C 2 ) ` is below the fourth row of
+       the Ackermann function.  Lemma for ~ prackpair3 .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackbc $p |- ( N e. NN0 -> ( N _C 2 ) < ( ( PRAck ` 3 ) ` N ) ) $=
+      ( wtru cn0 wcel c2 cbc co c3 cprack cfv clt wbr caddc wceq fveq2d breq12d
+      cc0 a1i syl2anc nn0red vi vj tru cv c1 oveq1d 3nn0 0nn0 prackltr 2nn bc0k
+      id cn ax-mp breq1d mpbird wa cmul cz simpl simpr syl 2nn0 nn0zd nn0addcld
+      bccl prackcl nn0mulcld lt2addd nn0cnd 2timesd breq2d cr nn0addge1 ltletrd
+      ncpairtri prackss 2p1e3 fveq1d eqeq12d mpbid prack2 eqtrd nn0indd mpan
+      cle ) BACDAEFGZAHIJZJZKLZUCBUAUDZEFGZWKWHJZKLQEFGZQWHJZKLZUBUDZEFGZWQWHJZ
+      KLZWQUEMGZEFGZXAWHJZKLZWJUAUBAWKQNZWLWNWMWOKXEWKQEFXEULZUFXEWKQWHXFOPWKWQ
+      NZWLWRWMWSKXGWKWQEFXGULZUFXGWKWQWHXHOPWKXANZWLXBWMXCKXIWKXAEFXIULZUFXIWKX
+      AWHXJOPWKANZWLWGWMWIKXKWKAEFXKULZUFXKWKAWHXLOPBWPQWOKLZBHCDZQCDZXMXNBUGRX
+      OBUHRHQUISBWNQWOKWNQNZBEUMDXPUJEUKUNRUOUPBWQCDZUQZWTUQZXDWRWQMGZEWSURGZHM
+      GZKLXSXTYAYBXSXTXSWRWQXSXQEUSDWRCDXSXRXQXRWTUTBXQVAVBZXSEECDZXSVCRZVDEWQV
+      FSZYCVETXSYAXSEWSYEXSXNXQWSCDZXNXSUGRZYCHWQVGSZVHZTZXSYBXSYAHYJYHVETXSXTY
+      AKLXTWSWSMGZKLXSWRWQWSWSXSWRYFTXSWQYCTXSWSYITZYMXRWTVAXSXNXQWQWSKLYHYCHWQ
+      UISVIXSYAYLXTKXSWSXSWSYIVJVKVLUPXSYAVMDXNYAYBWFLYKYHYAHVNSVOXSXBXTXCYBKXS
+      XQXBXTNYCWQVPVBXSXCWSEIJZJZYBXSXAEUEMGZIJZJZWQYQJZYNJZNZXCYONXSYDXQUUAYEY
+      CEWQVQSXSYRXCYTYOXSXAYQWHXSYPHIYPHNXSVRROZVSXSYSWSYNXSWQYQWHUUBVSOVTWAXSY
+      GYOYBNYIWSWBVBWCPUPWDWE $.
+  $}
+
+  ${
+    $( The Cantor pair of ` X ` and ` Y ` is below the fourth row of the
+       Ackermann function at ` ( ( X + Y ) + 2 ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackpair3 $p |- ( ( X e. NN0 /\ Y e. NN0 ) -> ( X NCPair Y ) < ( (
+        PRAck ` 3 ) ` ( ( X + Y ) + 2 ) ) ) $=
+      ( cn0 wcel co caddc c2 c3 cfv clt wbr c1 cbc nn0addcld a1i syl2anc nn0red
+      cle mpbid wceq wa cncpair cprack cz simpl simpr 1nn0 2nn0 nn0zd bccl 3nn0
+      prackcl cr nn0addge2 leadd2d ltadd2d lelttrd prackbc syl ncpairtri breq1d
+      ltp1d lttrd ncpairval nn0cnd addassd oveq2d eqcomd fveq2d breq12d mpbird
+      1p1e2 eqtrd ) ACDZBCDZUAZABUBEZABFEZGFEZHUCIZIZJKVRLFEZGMEZBFEZWBLFEZVTIZ
+      JKVPWDWCWBFEZWFVPWDVPWCBVPWBCDZGUDDWCCDVPVRLVPABVNVOUEZVNVOUFZNZLCDVPUGOZ
+      NZVPGGCDVPUHOUIGWBUJPZWJNQZVPWGVPWCWBWNWMNQZVPWFVPHCDZWECDZWFCDWQVPUKOVPW
+      BLWMWLNZHWEULPQVPWDWCVRFEZWGWOVPWTVPWCVRWNWKNQWPVPBVRRKZWDWTRKVPBUMDVNXAV
+      PBWJQZWIBAUNPVPBVRWCXBVPVRWKQZVPWCWNQZUOSVPVRWBJKWTWGJKVPVRXCVBVPVRWBWCXC
+      VPWBWMQXDUPSUQVPWEGMEZWFJKZWGWFJKVPWRXFWSWEURUSVPXEWGWFJVPWHXEWGTWMWBUTUS
+      VASVCVPVQWDWAWFJVPVNVOVQWDTWIWJABVDPVPVSWEVTVPWEVSVPWEVRLLFEZFEVSVPVRLLVP
+      VRWKVEVPLWLVEZXHVFVPXGGVRFXGGTVPVLOVGVMVHVIVJVK $.
+  $}
+
+  ${
+    $( The Cantor pair of two numbers at most ` Z ` is below the sixth row
+       of the Ackermann function at ` Z ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackpair5 $p |- ( ( ( X e. NN0 /\ Y e. NN0 /\ Z e. NN0 ) /\ ( X <_ Z
+        /\ Y <_ Z ) ) -> ( X NCPair Y ) < ( ( PRAck ` 5 ) ` Z ) ) $=
+      ( cn0 w3a cle wbr co c2 cprack cfv c3 c5 syl syl2anc nn0red a1i caddc clt
+      wcel cncpair simpl simp1 simp2 ncpaircl 3nn0 2nn0 simp3 prackcl nn0addcld
+      wa 5nn0 prackpair3 3jca cmul nn0mulcld simpr le2addd nn0cnd breq2d mpbird
+      2timesd leadd1d mpbid 2lt3 ltadd2d mpbii lelttrd prack2 prackltmono lttrd
+      wceq jca leidd ltled prackneslt 3p2e5 fveq2d fveq1d ) ADTZBDTZCDTZEZACFGZ
+      BCFGZUKZUKZABUAHZCIJKKZLJKZKZCMJKZKZWGWHWGVTWAWHDTWGWCVTWCWFUBZVTWAWBUCNZ
+      WGWCWAWNVTWAWBUDNZABUEOPZWGWKWGLDTZWIDTZWKDTWRWGUFQZWGIDTZWBWSXAWGUGQZWGW
+      CWBWNVTWAWBUHNZICUIOZLWIUIOPZWGWMWGMDTZWBWMDTXFWGULQXCMCUIOPWGWHABRHZIRHZ
+      WJKZWKWQWGXIWGWRXHDTZXIDTWTWGXGIWGABWOWPUJZXBUJZLXHUIOPXEWGVTWAWHXISGWOWP
+      ABUMOWGWRXJWSEZXHWISGZUKXIWKSGWGXMXNWGWRXJWSWTXLXDUNWGXNXHICUOHZLRHZSGWGX
+      HXOIRHZXPWGXHXLPWGXQWGXOIWGICXBXCUPZXBUJPWGXPWGXOLXRWTUJPWGXGXOFGZXHXQFGW
+      GXSXGCCRHZFGWGABCCWGAWOPWGBWPPWGCXCPZYAWGWFWDWCWFUQZWDWEUBNWGWFWEYBWDWEUQ
+      NURWGXOXTXGFWGCWGCXCUSVBUTVAWGXGXOIWGXGXKPWGXOXRPZWGIXBPZVCVDWGILSGZXQXPS
+      GVEWGILXOYDWGLWTPZYCVFVGVHWGWIXPXHSWGWBWIXPVLXCCVINUTVAVMWILXHVJNVKWGWKCL
+      IRHZJKZKZSGZWKWMSGWGWRXAWBEZWRLLFGZILFGZEZUKYJWGYKYNWGWRXAWBWTXBXCUNWGWRY
+      LYMWTWGLYFVNWGILYDYFYEWGVEQVOUNVMLILCVPNWGYIWMWKSWGCYHWLWGYGMJYGMVLWGVQQV
+      RVSUTVDVK $.
+  $}
+
+  ${
+    $( The Cantor pair of two numbers below rows ` M ` and ` K ` of the
+       Ackermann function at ` N ` is below row ` ( ( M + K ) + 7 ) ` at ` N `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prackpairlt $p |- ( ( ( M e. NN0 /\ K e. NN0 /\ N e. NN0 ) /\ ( X e.
+        NN0 /\ Y e. NN0 ) /\ ( X <_ ( ( PRAck ` M ) ` N ) /\ Y <_ ( ( PRAck ` K
+        ) ` N ) ) ) -> ( X NCPair Y ) < ( ( PRAck ` ( ( M + K ) + 7 ) ) ` N ) )
+        $=
+      ( cn0 wcel w3a wa cprack cfv cle wbr co caddc c5 c7 syl syl2anc nn0red cr
+      cncpair simp2 simpl simpr ncpaircl 5nn0 a1i simp1 nn0addcld simp3 prackcl
+      7nn0 clt 3jca nn0addge1 jca prackmono1 nn0addge2 prackpair5 c2 prackneslt
+      letrd nn0cnd addassd 5p2e7 oveq2d eqtrd fveq2d fveq1d breq2d mpbid lttrd
+      2nn0 wceq ) BFGZAFGZCFGZHZDFGZEFGZIZDCBJKKZLMZECAJKKZLMZIZHZDEUBNZCBAONZJ
+      KKZPJKKZCWJQONZJKZKZWHWIWHVTWAWIFGWHWBVTVSWBWGUCZVTWAUDRZWHWBWAWPVTWAUERZ
+      DEUFSTWHWLWHPFGZWKFGZWLFGWSWHUGUHZWHWJFGZVRWTWHBAWHVSVPVSWBWGUIZVPVQVRUIR
+      ZWHVSVQXCVPVQVRUCRZUJZWHVSVRXCVPVQVRUKRZWJCULSZPWKULSTWHWOWHWMFGVRWOFGWHW
+      JQXFQFGWHUMUHUJXGWMCULSTWHVTWAWTHZDWKLMZEWKLMZIZIWIWLUNMWHXIXLWHVTWAWTWQW
+      RXHUOWHXJXKWHDWCWKWHDWQTWHWCWHVPVRWCFGXDXGBCULSTWHWKXHTZWHWGWDVSWBWGUKZWD
+      WFUDRWHVPXBVRHZBWJLMZIWCWKLMWHXOXPWHVPXBVRXDXFXGUOWHBUAGVQXPWHBXDTXEBAUPS
+      UQWJBCURRVCWHEWEWKWHEWRTWHWEWHVQVRWEFGXEXGACULSTXMWHWGWFXNWDWFUERWHVQXBVR
+      HZAWJLMZIWEWKLMWHXQXRWHVQXBVRXEXFXGUOWHAUAGVPXRWHAXETXDABUSSUQWJACURRVCUQ
+      UQDEWKUTRWHWLCWJPONZVAONZJKZKZUNMZWLWOUNMWHWSXBVRHZXSFGZPXSLMZWJXSLMZHZIY
+      CWHYDYHWHWSXBVRXAXFXGUOWHYEYFYGWHWJPXFXAUJWHPUAGXBYFWHPXATXFPWJUSSWHWJUAG
+      WSYGWHWJXFTXAWJPUPSUOUQXSWJPCVBRWHYBWOWLUNWHCYAWNWHXTWMJWHXTWJPVAONZONWMW
+      HWJPVAWHWJXFVDWHPXAVDWHVAVAFGWHVNUHVDVEWHYIQWJOYIQVOWHVFUHVGVHVIVJVKVLVM
+      $.
+  $}
+
+  ${
+    $( The Cantor pair of two rows of the Ackermann function is below a
+       higher row.  This is the analogue of ack__pair__lt in Lean's Mathlib for
+       the Cantor pairing ~ df-ncpair .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackpair $p |- ( ( M e. NN0 /\ K e. NN0 /\ N e. NN0 ) -> ( ( ( PRAck `
+        M ) ` N ) NCPair ( ( PRAck ` K ) ` N ) ) < ( ( PRAck ` ( ( M + K ) + 7
+        ) ) ` N ) ) $=
+      ( cn0 wcel w3a cprack cfv wa cle wbr cncpair co caddc prackcl syl2anc jca
+      3jca nn0red leidd c7 clt simp1 simp2 simp3 prackpairlt syl ) BDEZADEZCDEZ
+      FZUKCBGHHZDEZCAGHHZDEZIZULULJKZUNUNJKZIZFULUNLMCBANMUANMGHHUBKUKUKUPUSUKU
+      HUIUJUHUIUJUCZUHUIUJUDZUHUIUJUEZRUKUMUOUKUHUJUMUTVBBCOPZUKUIUJUOVAVBACOPZ
+      QUKUQURUKULUKULVCSTUKUNUKUNVDSTQRABCULUNUFUG $.
+  $}
+
+  ${
+    $d w z $.
+    $d w z F $.
+    $d w z G $.
+    $d w z K $.
+    $d w z M $.
+    $( Lemma for ~ prackmaj :  the composition of two functions below rows `
+       M ` and ` K ` of the Ackermann function is below row ` ( ( M + K ) + 2 )
+       ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prackmajco $p |- ( ( ( F e. PrimRec /\ G e. PrimRec ) /\ ( M e. NN0 /\
+        K e. NN0 ) /\ ( A. z e. NN0 ( F ` z ) < ( ( PRAck ` M ) ` z ) /\ A. z
+        e. NN0 ( G ` z ) < ( ( PRAck ` K ) ` z ) ) ) -> A. z e. NN0 ( ( F o. G
+        ) ` z ) < ( ( PRAck ` ( ( M + K ) + 2 ) ) ` z ) ) $=
+      ( vw wcel cn0 cfv clt wbr wral w3a simpl syl simpr syl2anc nn0red fveq2d
+      wa cprimrec cv cprack ccom caddc co c2 wf simp1 primrecf ffvelcdm prackcl
+      simp2 nn0addcld 2nn0 a1i simp3 wceq id breq12d rspcv sylc jca prackltmono
+      lttrd cle cr nn0addge1 nn0addge2 prackneslt fvco3 breq1d mpbird ralrimiva
+      3jca cbvralvw sylib ) BUAGZCUAGZTZEHGZDHGZTZAUBZBIZWDEUCIZIZJKZAHLZWDCIZW
+      DDUCIZIZJKZAHLZTZMZFUBZBCUDZIZWQEDUEUFZUGUEUFZUCIZIZJKZFHLWDWRIZWDXBIZJKZ
+      AHLWPXDFHWPWQHGZTZXDWQCIZBIZXCJKXIXKWQWKIZWFIZXCXIXKXIHHBUHZXJHGZXKHGXIVR
+      XNXIVTVRXIWPVTWPXHNZVTWCWOUIOZVRVSNOBUJOXIHHCUHZXHXOXIVSXRXIVTVSXQVRVSPOC
+      UJOZWPXHPZHHWQCUKQZHHXJBUKQRZXIXMXIWAXLHGZXMHGXIWCWAXIWPWCXPVTWCWOUMOZWAW
+      BNOZXIWBXHYCXIWCWBYDWAWBPOZXTDWQULQZEXLULQRZXIXCXIXAHGXHXCHGXIWTUGXIEDYEY
+      FUNZUGHGXIUOUPUNXTXAWQULQRXIXKXJWFIZXMYBXIYJXIWAXOYJHGYEYAEXJULQRYHXIXOWI
+      XKYJJKZYAXIWOWIXIWPWOXPVTWCWOUQOZWIWNNOWHYKAXJHWDXJURZWEXKWGYJJYMWDXJBYMU
+      SZSYMWDXJWFYNSUTVAVBXIWAXOYCMZXJXLJKZTYJXMJKXIYOYPXIWAXOYCYEYAYGVOXIXHWNY
+      PXTXIWOWNYLWIWNPOWMYPAWQHWDWQURZWJXJWLXLJYQWDWQCYQUSZSYQWDWQWKYRSUTVAVBVC
+      XLEXJVDOVEXIWAWBXHMZWTHGZEWTVFKZDWTVFKZMZTXMXCJKXIYSUUCXIWAWBXHYEYFXTVOXI
+      YTUUAUUBYIXIEVGGWBUUAXIEYERYFEDVHQXIDVGGWAUUBXIDYFRYEDEVIQVOVCWTDEWQVJOVE
+      XIWSXKXCJXIXRXHWSXKURXSXTHHWQBCVKQVLVMVNXDXGFAHWQWDURZWSXEXCXFJUUDWQWDWRU
+      UDUSZSUUDWQWDXBUUESUTVPVQ $.
+  $}
+
+  ${
+    $d w z $.
+    $d w z F $.
+    $d w z G $.
+    $d w z K $.
+    $d w z M $.
+    $( Lemma for ~ prackmaj :  the pairing of two functions below rows ` M `
+       and ` K ` of the Ackermann function is below row ` ( ( M + K ) + 7 ) ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prackmajpr $p |- ( ( ( F e. PrimRec /\ G e. PrimRec ) /\ ( M e. NN0 /\
+        K e. NN0 ) /\ ( A. z e. NN0 ( F ` z ) < ( ( PRAck ` M ) ` z ) /\ A. z
+        e. NN0 ( G ` z ) < ( ( PRAck ` K ) ` z ) ) ) -> A. z e. NN0 ( ( F
+        prPair G ) ` z ) < ( ( PRAck ` ( ( M + K ) + 7 ) ) ` z ) ) $=
+      ( vw wcel wa cn0 cfv clt wbr wral co simpl syl simpr syl2anc jca fveq2d
+      cprimrec cv cprack w3a cprpair caddc c7 cncpair simp2 3jca simp1 primrecf
+      cle wf ffvelcdm nn0red prackcl simp3 wceq breq12d rspcv ltled prackpairlt
+      id sylc prpairfv2 breq1d mpbird ralrimiva cbvralvw sylib ) BUAGZCUAGZHZEI
+      GZDIGZHZAUBZBJZVREUCJZJZKLZAIMZVRCJZVRDUCJZJZKLZAIMZHZUDZFUBZBCUENZJZWKED
+      UFNUGUFNUCJZJZKLZFIMVRWLJZVRWNJZKLZAIMWJWPFIWJWKIGZHZWPWKBJZWKCJZUHNZWOKL
+      ZXAVOVPWTUDZXBIGZXCIGZHZXBWKVTJZUMLZXCWKWEJZUMLZHZUDXEXAXFXIXNXAVOVPWTXAV
+      QVOXAWJVQWJWTOZVNVQWIUIPZVOVPOPZXAVQVPXPVOVPQPZWJWTQZUJXAXGXHXAIIBUNZWTXG
+      XAVLXTXAVNVLXAWJVNXOVNVQWIUKPZVLVMOPBULPZXSIIWKBUORZXAIICUNZWTXHXAVMYDXAV
+      NVMYAVLVMQPCULPZXSIIWKCUORZSXAXKXMXAXBXJXAXBYCUPXAXJXAVOWTXJIGXQXSEWKUQRU
+      PXAWTWCXBXJKLZXSXAWIWCXAWJWIXOVNVQWIURPZWCWHOPWBYGAWKIVRWKUSZVSXBWAXJKYIV
+      RWKBYIVDZTYIVRWKVTYJTUTVAVEVBXAXCXLXAXCYFUPXAXLXAVPWTXLIGXRXSDWKUQRUPXAWT
+      WHXCXLKLZXSXAWIWHYHWCWHQPWGYKAWKIYIWDXCWFXLKYIVRWKCYJTYIVRWKWEYJTUTVAVEVB
+      SUJDEWKXBXCVCPXAWMXDWOKXAXTYDHZWTHWMXDUSXAYLWTXAXTYDYBYESXSSBCWKVFPVGVHVI
+      WPWSFAIWKVRUSZWMWQWOWRKYMWKVRWLYMVDZTYMWKVRWNYNTUTVJVK $.
+  $}
+
+  ${
+    $d i j z $.
+    $d i j z F $.
+    $d i j z G $.
+    $d i j z K $.
+    $d i j z M $.
+    $d i j z X $.
+    $d i j z Y $.
+    $( Lemma for ~ prackmajrec :  the bound by induction on the recursion
+       argument.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackmajreclem $p |- ( ( ( ( ( F e. PrimRec /\ G e. PrimRec ) /\ ( M e.
+        NN0 /\ K e. NN0 ) /\ ( A. z e. NN0 ( F ` z ) < ( ( PRAck ` M ) ` z ) /\
+        A. z e. NN0 ( G ` z ) < ( ( PRAck ` K ) ` z ) ) ) /\ X e. NN0 ) /\ Y e.
+        NN0 ) -> ( ( F prRec G ) ` ( X NCPair Y ) ) < ( ( PRAck ` ( ( ( M + K )
+        + 9 ) + 1 ) ) ` ( X + Y ) ) ) $=
+      ( wcel wa cn0 cfv clt wbr co caddc syl syl2anc nn0red cle c7 vi vj cprack
+      cprimrec cv wral w3a cncpair cprrec c9 c1 cc0 id oveq2d fveq2d breq12d wf
+      wceq simpl simp1 primrecf simpr ffvelcdm simp2 prackcl nn0addcld 9nn0 a1i
+      1nn0 simp3 rspcv sylc 3jca cr nn0addge1 letrd jca prackmono1 ltletrd cmap
+      cpm wss wi primrecssmap ssel ax-mp mapsspm prrecfv0 nn0cnd addridd mpbird
+      c2 primrecrec ncpaircl 7nn0 2nn0 c5 5nn0 prackltr lelttrd lttrd nn0addge2
+      ltled prackpair5 prackltmono leidd prackneslt 5p2e7 fveq1d breq2d leadd1d
+      mpbid addassd 7p2e9 eqtrd breq1d prrecfvsuc prackss eqeq1d nn0indd ) BUDH
+      ZCUDHZIZEJHZDJHZIZAUEZBKZYGEUCKZKZLMZAJUFZYGCKZYGDUCKZKZLMZAJUFZIZUGZFJHZ
+      IZFUAUEZUHNZBCUINZKZFUUBONZEDONZUJONZUKONZUCKZKZLMFULUHNZUUDKZFULONZUUJKZ
+      LMZFUBUEZUHNZUUDKZFUUQONZUUJKZLMZFUUQUKONZUHNZUUDKZFUVCONZUUJKZLMZFGUHNZU
+      UDKZFGONZUUJKZLMUAUBGUUBULURZUUEUUMUUKUUOLUVMUUCUULUUDUVMUUBULFUHUVMUMZUN
+      UOUVMUUFUUNUUJUVMUUBULFOUVNUNUOUPUUBUUQURZUUEUUSUUKUVALUVOUUCUURUUDUVOUUB
+      UUQFUHUVOUMZUNUOUVOUUFUUTUUJUVOUUBUUQFOUVPUNUOUPUUBUVCURZUUEUVEUUKUVGLUVQ
+      UUCUVDUUDUVQUUBUVCFUHUVQUMZUNUOUVQUUFUVFUUJUVQUUBUVCFOUVRUNUOUPUUBGURZUUE
+      UVJUUKUVLLUVSUUCUVIUUDUVSUUBGFUHUVSUMZUNUOUVSUUFUVKUUJUVSUUBGFOUVTUNUOUPU
+      UAUUPFBKZFUUJKZLMUUAUWAFYIKZUWBUUAUWAUUAJJBUQZYTUWAJHUUAYAUWDUUAYCYAUUAYS
+      YCYSYTUSZYCYFYRUTZPZYAYBUSZPZBVAPYSYTVBZJJFBVCQRUUAUWCUUAYDYTUWCJHUUAYFYD
+      UUAYSYFUWEYCYFYRVDZPZYDYEUSZPZUWJEFVEQRUUAUWBUUAUUIJHZYTUWBJHUUAUUHUKUUAU
+      UGUJUUAEDUWNUUAYFYEUWLYDYEVBZPZVFZUJJHZUUAVGVHZVFZUKJHZUUAVIVHZVFZUWJUUIF
+      VEQRUUAYTYLUWAUWCLMZUWJUUAYRYLUUAYSYRUWEYCYFYRVJZPYLYQUSPYKUXEAFJYGFURZYH
+      UWAYJUWCLUXGYGFBUXGUMZUOUXGYGFYIUXHUOUPVKVLUUAYDUWOYTUGZEUUISMZIUWCUWBSMU
+      UAUXIUXJUUAYDUWOYTUWNUXDUWJVMUUAEUUHUUIUUAEUWNRZUUAUUHUXARZUUAUUIUXDRUUAE
+      UUGUUHUXKUUAUUGUWRRZUXLUUAEVNHYEEUUGSMUXKUWQEDVOQUUAUUGVNHUWSUUGUUHSMUXMU
+      WTUUGUJVOQVPUUAUUHVNHUXBUUHUUISMUXLUXCUUHUKVOQVPVQUUIEFVRPVSUUAUUMUWAUUOU
+      WBLUUABJJWANZHZCUXNHZIZYTIUUMUWAURUUAUXQYTUUAUXOUXPUUAYAUXOUWIYABJJVTNZHZ
+      UXOUDUXRWBZYAUXSWCWDUDUXRBWEWFUXRUXNWBZUXSUXOWCJJWGZUXRUXNBWEWFPZPUUAYBUX
+      PUUAYCYBUWGYAYBVBZPYBCUXRHZUXPUXTYBUYEWCWDUDUXRCWEWFUYAUYEUXPWCUYBUXRUXNC
+      WEWFPZPVQUWJVQFBCWHPUUAUUNFUUJUUAFUUAFUWJWIWJUOUPWKUUAUUQJHZIZUVBIZUVHFUU
+      QUUSUHNZUHNZCKZUVAUUHUCKKZLMUYIUYLUVADTONZWLONZUCKKZUYMUYIUYLUYIJJCUQZUYK
+      JHZUYLJHUYIYBUYQUYIYCYBUYIYSYCUYIUUAYSUYIUYHUUAUYHUVBUSZUUAUYGUSPZUWEPZUW
+      FPZUYDPZCVAPUYIYTUYJJHZUYRUYIUUAYTUYTUWJPZUYIUYGUUSJHZVUDUYIUYHUYGUYSUUAU
+      YGVBPZUYIJJUUDUQZUURJHZVUFUYIUUDUDHZVUHUYIYAYBVUJUYIYCYAVUBUWHPZVUCBCWMQU
+      UDVAPUYIYTUYGVUIVUEVUGFUUQWNQJJUURUUDVCQZUUQUUSWNQZFUYJWNQZJJUYKCVCQRZUYI
+      UYPUYIUYOJHZUVAJHZUYPJHUYIUYNWLUYIDTUYIYFYEUYIYSYFVUAUWKPZUWPPZTJHZUYIWOV
+      HZVFZWLJHUYIWPVHZVFZUYIUWOUUTJHZVUQUYIUUHUKUYIUUGUJUYIEDUYIYFYDVURUWMPZVU
+      SVFZUWSUYIVGVHZVFZUXBUYIVIVHZVFZUYIFUUQVUEVUGVFZUUIUUTVEQZUYOUVAVEQRZUYIU
+      YMUYIUUHJHZVUQUYMJHVVIVVMUUHUVAVEQRUYIUYLUVATUCKZKZYNKZUYPVUOUYIVVRUYIYEV
+      VQJHZVVRJHVUSUYIVUTVUQVVSVVAVVMTUVAVEQZDVVQVEQRZVVNUYIUYLUVAWQUCKZKZVWBKZ
+      YNKZVVRVUOUYIVWEUYIYEVWDJHZVWEJHVUSUYIWQJHZVWCJHZVWFVWGUYIWRVHZUYIVWGVUQV
+      WHVWIVVMWQUVAVEQZWQVWCVEQZDVWDVEQRZVWAUYIUYLUYKYNKZVWEVUOUYIVWMUYIYEUYRVW
+      MJHVUSVUNDUYKVEQRVWLUYIUYRYQUYLVWMLMZVUNUYIYRYQUYIYSYRVUAUXFPYLYQVBPYPVWN
+      AUYKJYGUYKURZYMUYLYOVWMLVWOYGUYKCVWOUMZUOVWOYGUYKYNVWPUOUPVKVLUYIYEUYRVWF
+      UGZUYKVWDLMZIVWMVWELMUYIVWQVWRUYIYEUYRVWFVUSVUNVWKVMUYIYTVUDVWHUGZFVWCSMZ
+      UYJVWCSMZIZIVWRUYIVWSVXBUYIYTVUDVWHVUEVUMVWJVMUYIVWTVXAUYIFVWCUYIFVUERZUY
+      IVWCVWJRZUYIFUVAVWCVXCUYIUVAVVMRZVXDUYIFUUTUVAVXCUYIUUTVVLRZVXEUYIFVNHUYG
+      FUUTSMVXCVUGFUUQVOQUYIUWOVVEUUTUVALMVVKVVLUUIUUTWSQZWTUYIVWGVUQUVAVWCLMVW
+      IVVMWQUVAWSQXAXCUYIUYJVWCUYIUYJVUMRVXDUYIUYGVUFVUQUGZUUQUVASMZUUSUVASMZIZ
+      IUYJVWCLMUYIVXHVXKUYIUYGVUFVUQVUGVULVVMVMUYIVXIVXJUYIUUQUVAUYIUUQVUGRZVXE
+      UYIUUQUUTUVAVXLVXFVXEUYIUUQVNHYTUUQUUTSMVXLVUEUUQFXBQVXGWTXCUYIUUSUVAUYIU
+      USVULRVXEUYHUVBVBXCVQVQUUQUUSUVAXDPXCVQVQFUYJVWCXDPVQVWDDUYKXEPXAUYIYEVWF
+      VVSUGZVWDVVQLMZIVWEVVRLMUYIVXMVXNUYIYEVWFVVSVUSVWKVVTVMUYIVWDUVAWQWLONZUC
+      KZKZLMZVXNUYIVWGVWGVUQUGZVWGWQWQSMZVXTUGZIVXRUYIVXSVYAUYIVWGVWGVUQVWIVWIV
+      VMVMUYIVWGVXTVXTVWIUYIWQUYIWQVWIRXFZVYBVMVQWQWQWQUVAXGPUYIVXQVVQVWDLUYIUV
+      AVXPVVPUYIVXOTUCVXOTURUYIXHVHUOXIXJXLVQVVQDVWDXEPXAUYIYEVUTVUQUGZUYNJHZDU
+      YNSMZTUYNSMZUGZIVVRUYPLMUYIVYCVYGUYIYEVUTVUQVUSVVAVVMVMUYIVYDVYEVYFVVBUYI
+      DVNHZVUTVYEUYIDVUSRZVVADTVOQUYITVNHYEVYFUYITVVARVUSTDXBQVMVQUYNTDUVAXGPXA
+      UYIVUPVVOVUQUGZUYOUUHSMZIUYPUYMSMUYIVYJVYKUYIVUPVVOVUQVVDVVIVVMVMUYIVYKDU
+      JONZUUHSMZUYIDUUGSMZVYMUYIVYHYDVYNVYIVVFDEXBQUYIDUUGUJVYIUYIUUGVVGRUYIUJV
+      VHRXKXLUYIUYOVYLUUHSUYIUYODTWLONZONVYLUYIDTWLUYIDVUSWIUYITVVAWIUYIWLVVCWI
+      XMUYIVYOUJDOVYOUJURUYIXNVHUNXOXPWKVQUUHUYOUVAVRPVSUYIUVEUYLUVGUYMLUYIUXQY
+      TUYGIZIUVEUYLURUYIUXQVYPUYIUXOUXPUYIYAUXOVUKUYCPUYIYBUXPVUCUYFPVQUYIYTUYG
+      VUEVUGVQVQFBCUUQXQPUYIUUTUKONZUUJKZUYMURZUVGUYMURUYIVVOVVEVYSVVIVVLUUHUUT
+      XRQUYIVYRUVGUYMUYIVYQUVFUUJUYIFUUQUKUYIFVUEWIUYIUUQVUGWIUYIUKVVJWIXMUOXSX
+      LUPWKXT $.
+  $}
+
+  ${
+    $d w z $.
+    $d w z F $.
+    $d w z G $.
+    $d w z K $.
+    $d w z M $.
+    $( Lemma for ~ prackmaj :  the primitive recursion of two functions
+       below rows ` M ` and ` K ` of the Ackermann function is below a higher
+       row.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prackmajrec $p |- ( ( ( F e. PrimRec /\ G e. PrimRec ) /\ ( M e. NN0 /\
+        K e. NN0 ) /\ ( A. z e. NN0 ( F ` z ) < ( ( PRAck ` M ) ` z ) /\ A. z
+        e. NN0 ( G ` z ) < ( ( PRAck ` K ) ` z ) ) ) -> A. z e. NN0 ( ( F prRec
+        G ) ` z ) < ( ( PRAck ` ( ( ( M + K ) + 9 ) + 1 ) ) ` z ) ) $=
+      ( vw cprimrec wcel wa cn0 cfv clt wbr wral co caddc syl syl2anc nn0addcld
+      fveq2d cv cprack w3a cprrec c9 c1 cnc1st cnc2nd cncpair simpl simp1 simpr
+      wf primrecrec primrecf nc1stcl nc2ndcl ncpaircl ffvelcdm nn0red simp2 a1i
+      9nn0 1nn0 prackcl jca prackmajreclem cle 3jca ncpairaddle prackle ltletrd
+      wceq ncpair1st2nd breq12d mpbid ralrimiva id cbvralvw sylib ) BGHZCGHZIZE
+      JHZDJHZIZAUAZBKWGEUBKKLMAJNWGCKWGDUBKKLMAJNIZUCZFUAZBCUDOZKZWJEDPOZUEPOZU
+      FPOZUBKZKZLMZFJNWGWKKZWGWPKZLMZAJNWIWRFJWIWJJHZIZWJUGKZWJUHKZUIOZWKKZXFWP
+      KZLMWRXCXGXDXEPOZWPKZXHXCXGXCJJWKUMZXFJHZXGJHXCWKGHZXKXCWAWBXMXCWCWAXCWIW
+      CWIXBUJZWCWFWHUKQZWAWBUJQXCWCWBXOWAWBULQBCUNRWKUOQXCXDJHZXEJHZXLXCXBXPWIX
+      BULZWJUPQZXCXBXQXRWJUQQZXDXEURRZJJXFWKUSRUTXCXJXCWOJHZXIJHZXJJHXCWNUFXCWM
+      UEXCEDXCWFWDXCWIWFXNWCWFWHVAQZWDWEUJQXCWFWEYDWDWEULQSUEJHXCVCVBSUFJHXCVDV
+      BSZXCXDXEXSXTSZWOXIVERUTXCXHXCYBXLXHJHYEYAWOXFVERUTXCWIXPIZXQIXGXJLMXCYGX
+      QXCWIXPXNXSVFXTVFABCDEXDXEVGQXCYBYCXLUCZXIXFVHMZIXJXHVHMXCYHYIXCYBYCXLYEY
+      FYAVIXCXPXQYIXSXTXDXEVJRVFXFWOXIVKQVLXCXGWLXHWQLXCXFWJWKXCXBXFWJVMXRWJVNQ
+      ZTXCXFWJWPYJTVOVPVQWRXAFAJWJWGVMZWLWSWQWTLYKWJWGWKYKVRZTYKWJWGWPYLTVOVSVT
+      $.
+  $}
+
+  ${
+    $d a b f g m n w x z $.
+    $d a b f g m n w x z F $.
+    $( Every primitive recursive function is below a row of the Ackermann
+       function.  Ported from theorem "exists__lt__ack__of__nat__primrec" in
+       Lean's Mathlib (Mathlib.Computability.Ackermann).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackmaj $p |- ( F e. PrimRec -> E. m e. NN0 A. n e. NN0 ( F ` n ) < (
+        ( PRAck ` m ) ` n ) ) $=
+      ( vz wcel cfv cprack clt wbr cn0 wral wrex cc0 wceq fveq1d ralbidv fveq2d
+      id wtru syl vx vf vg vw va vb cprimrec cv csn cxp c1 caddc co cmpt cnc1st
+      cnc2nd ccom cprpair cprrec breq1d rexbidv 0nn0 wb breq2d adantl wa nn0red
+      a1i prackcl syl2anc nn0ge0d prackltr lelttrd cvv c0ex fvconst2g ralrimiva
+      simpr mpbird breq12d cbvralvw sylib rspcedvd mptru 1nn0 1lt2 2nn0 ltadd2d
+      mpbii eqid oveq1 nn0addcld fvmptd3 prack1 nc1stcl nc1stle nc2ndcl nc2ndle
+      c2 cle cbvrexvw anbi12i reeanv sylibr wi simpl w3a jca 3jca prackmajco ex
+      rexlimdvva mpd c7 7nn0 prackmajpr c9 9nn0 prackmajrec primrecind rexbii )
+      CUGEDUHZCFZYBAUHZGFZFZHIZDJKZAJLZBUHZCFZYJYEFZHIZBJKZAJLYBUAUHZFZYFHIZDJK
+      ZAJLYBJMUIUJZFZYFHIZDJKZAJLZYBBJYJUKULUMZUNZFZYFHIZDJKZAJLZYBUOFZYFHIZDJK
+      ZAJLZYBUPFZYFHIZDJKZAJLZYBUBUHZFZYFHIZDJKZAJLZYBUCUHZFZYFHIZDJKZAJLZYBUUR
+      UVCUQZFZYFHIZDJKZAJLZYBUURUVCURUMZFZYFHIZDJKZAJLZYBUURUVCUSUMZFZYFHIZDJKZ
+      AJLZYIUAUBUCBCYOYSNZYRUUBAJUWCYQUUADJUWCYPYTYFHUWCYBYOYSUWCROUTPVAYOUUENZ
+      YRUUHAJUWDYQUUGDJUWDYPUUFYFHUWDYBYOUUEUWDROUTPVAYOUONZYRUULAJUWEYQUUKDJUW
+      EYPUUJYFHUWEYBYOUOUWEROUTPVAYOUPNZYRUUPAJUWFYQUUODJUWFYPUUNYFHUWFYBYOUPUW
+      FROUTPVAYOUURNZYRUVAAJUWGYQUUTDJUWGYPUUSYFHUWGYBYOUURUWGROUTPVAYOUVCNZYRU
+      VFAJUWHYQUVEDJUWHYPUVDYFHUWHYBYOUVCUWHROUTPVAYOUVHNZYRUVKAJUWIYQUVJDJUWIY
+      PUVIYFHUWIYBYOUVHUWIROUTPVAYOUVMNZYRUVPAJUWJYQUVODJUWJYPUVNYFHUWJYBYOUVMU
+      WJROUTPVAYOUVRNZYRUWAAJUWKYQUVTDJUWKYPUVSYFHUWKYBYOUVRUWKROUTPVAYOCNZYRYH
+      AJUWLYQYGDJUWLYPYCYFHUWLYBYOCUWLROUTPVAUUCSUUBYTYBMGFZFZHIZDJKZAMJMJEZSVB
+      VHZYDMNZUUBUWPVCSUWSUUAUWODJUWSYFUWNYTHUWSYBYEUWMUWSYDMGUWSRQOZVDPVESUDUH
+      ZYSFZUXAUWMFZHIZUDJKUWPSUXDUDJSUXAJEZVFZUXDMUXCHIUXFMUXAUXCUXFMUWQUXFVBVH
+      ZVGUXFUXASUXEVRZVGZUXFUXCUXFUWQUXEUXCJEUXGUXHMUXAVIVJVGZUXFUXAUXHVKUXFUWQ
+      UXEUXAUXCHIUXGUXHMUXAVLVJZVMUXFUXBMUXCHUXFMVNEZUXEUXBMNUXLUXFVOVHUXHJMUXA
+      VNVPVJUTVSVQUXDUWOUDDJUXAYBNZUXBYTUXCUWNHUXMUXAYBYSUXMRZQUXMUXAYBUWMUXNQZ
+      VTWAWBWCWDUUISUUHUUFYBUKGFZFZHIZDJKZAUKJUKJEZSWEVHYDUKNZUUHUXSVCSUYAUUGUX
+      RDJUYAYFUXQUUFHUYAYBYEUXPUYAYDUKGUYARQOVDPVESUXAUUEFZUXAUXPFZHIZUDJKUXSSU
+      YDUDJUXFUYDUXAUKULUMZUXAWSULUMZHIZUXFUKWSHIUYGWFUXFUKWSUXAUXFUKUXTUXFWEVH
+      ZVGUXFWSWSJEZUXFWGVHVGUXIWHWIUXFUYBUYEUYCUYFHUXFBUXAUUDUYEJUUEJUUEWJYJUXA
+      UKULWKUXHUXFUXAUKUXHUYHWLWMUXFUXEUYCUYFNUXHUXAWNTVTVSVQUYDUXRUDDJUXMUYBUU
+      FUYCUXQHUXMUXAYBUUEUXNQUXMUXAYBUXPUXNQVTWAWBWCWDUUMSUULUUJUWNHIZDJKZAMJUW
+      RUWSUULUYKVCSUWSUUKUYJDJUWSYFUWNUUJHUWTVDPVESUXAUOFZUXCHIZUDJKUYKSUYMUDJU
+      XFUYLUXAUXCUXFUYLUXFUXEUYLJEUXHUXAWOTVGUXIUXJUXFUXEUYLUXAWTIUXHUXAWPTUXKV
+      MVQUYMUYJUDDJUXMUYLUUJUXCUWNHUXMUXAYBUOUXNQUXOVTWAWBWCWDUUQSUUPUUNUWNHIZD
+      JKZAMJUWRUWSUUPUYOVCSUWSUUOUYNDJUWSYFUWNUUNHUWTVDPVESUXAUPFZUXCHIZUDJKUYO
+      SUYQUDJUXFUYPUXAUXCUXFUYPUXFUXEUYPJEUXHUXAWQTVGUXIUXJUXFUXEUYPUXAWTIUXHUX
+      AWRTUXKVMVQUYQUYNUDDJUXMUYPUUNUXCUWNHUXMUXAYBUPUXNQUXOVTWAWBWCWDUURUGEZUV
+      CUGEZVFZUVBUVGVFZVFZUUSYBUEUHZGFZFZHIZDJKZUVDYBUFUHZGFZFZHIZDJKZVFZUFJLUE
+      JLZUVLVUBVUGUEJLZVULUFJLZVFZVUNVUBVUAVUQUYTVUAVRUVBVUOUVGVUPUVAVUGAUEJYDV
+      UCNZUUTVUFDJVURYFVUEUUSHVURYBYEVUDVURYDVUCGVURRQOVDPXAUVFVULAUFJYDVUHNZUV
+      EVUKDJVUSYFVUJUVDHVUSYBYEVUIVUSYDVUHGVUSRQOVDPXAXBWBVUGVULUEUFJJXCXDZVUBU
+      YTVUNUVLXEUYTVUAXFZUYTVUMUVLUEUFJJUYTVUCJEZVUHJEZVFZVFZVUMUVLVVEVUMVFZUVK
+      UVIYBVUCVUHULUMZWSULUMZGFZFZHIZDJKZAVVHJVVFVVGWSVVFVUCVUHVVFVVDVVBVVFVVEV
+      VDVVEVUMXFZUYTVVDVRTZVVBVVCXFTZVVFVVDVVCVVNVVBVVCVRTZWLZUYIVVFWGVHWLYDVVH
+      NZUVKVVLVCVVFVVRUVJVVKDJVVRYFVVJUVIHVVRYBYEVVIVVRYDVVHGVVRRQOVDPVEVVFUYTV
+      VDVUMXGZVVLVVFUYTVVDVUMVVFUYRUYSVVFUYTUYRVVFVVEUYTVVMUYTVVDXFTZUYRUYSXFTV
+      VFUYTUYSVVTUYRUYSVRTXHVVFVVBVVCVVOVVPXHVVFVUGVULVVFVUMVUGVVEVUMVRZVUGVULX
+      FTVVFVUMVULVWAVUGVULVRTXHXIZDUURUVCVUHVUCXJTWCXKXLTXMVUBVUNUVQVUTVUBUYTVU
+      NUVQXEVVAUYTVUMUVQUEUFJJVVEVUMUVQVVFUVPUVNYBVVGXNULUMZGFZFZHIZDJKZAVWCJVV
+      FVVGXNVVQXNJEVVFXOVHWLYDVWCNZUVPVWGVCVVFVWHUVOVWFDJVWHYFVWEUVNHVWHYBYEVWD
+      VWHYDVWCGVWHRQOVDPVEVVFVVSVWGVWBDUURUVCVUHVUCXPTWCXKXLTXMVUBVUNUWBVUTVUBU
+      YTVUNUWBXEVVAUYTVUMUWBUEUFJJVVEVUMUWBVVFUWAUVSYBVVGXQULUMZUKULUMZGFZFZHIZ
+      DJKZAVWJJVVFVWIUKVVFVVGXQVVQXQJEVVFXRVHWLUXTVVFWEVHWLYDVWJNZUWAVWNVCVVFVW
+      OUVTVWMDJVWOYFVWLUVSHVWOYBYEVWKVWOYDVWJGVWORQOVDPVEVVFVVSVWNVWBDUURUVCVUH
+      VUCXSTWCXKXLTXMXTYHYNAJYGYMDBJYBYJNZYCYKYFYLHVWPYBYJCVWPRZQVWPYBYJYEVWQQV
+      TWAYAWB $.
+  $}
+
+  ${
+    $d k m n $.
+    $( The diagonal of the Ackermann function is not primitive recursive.
+       Ported from theorem "not__nat__primrec__ack__self" in Lean's Mathlib
+       (Mathlib.Computability.Ackermann).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pracknprimrec $p |- -. ( n e. NN0 |-> ( ( PRAck ` n ) ` n ) ) e.
+        PrimRec $=
+      ( vk vm cn0 cv cprack cfv cmpt cprimrec wcel clt wbr wral wrex wn wa wceq
+      id fveq2d fveq12d simpl simpr breq12d sylc prackcl syl2anc fvmptd3 breq1d
+      rspcv eqid mpbid nn0red pm2.65da rgen ralnex mpbi prackmaj cbvmptv eleq1i
+      ltnrd mto mtbi ) BDBEZVCFGZGZHZIJZADAEZVHFGZGZHZIJVGVHVFGZVHCEZFGZGZKLZAD
+      MZCDNZVQOZCDMVROVSCDVMDJZVQVMVNGZWAKLZVTVQPZVMVFGZWAKLZWBWCVTVQWEVTVQUAZV
+      TVQUBVPWEAVMDVHVMQZVLWDVOWAKWGVHVMVFWGRZSWGVHVMVNWHSUCUIUDWCWDWAWAKWCBVMV
+      EWADVFDVFUJVCVMQZVCVMVDVNWIVCVMFWIRZSWJTWFWCVTVTWADJWFWFVMVMUEUFZUGUHUKWC
+      WAWCWAWKULUTUMUNVQCDUOUPCAVFUQVAVFVKIBADVEVJVCVHQZVCVHVDVIWLVCVHFWLRZSWMT
+      URUSVB $.
+  $}
+
+  ${
+    $d n p $.
+    $( The Ackermann function as a function of a Cantor pair is not
+       primitive recursive.  This is the analogue of the theorem of Lean's
+       Mathlib that ack is not a primitive recursive function of two arguments.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prack2nprimrec $p |- -. ( p e. NN0 |-> ( ( PRAck ` ( NC1st ` p ) ) ` (
+        NC2nd ` p ) ) ) e. PrimRec $=
+      ( vn cn0 cv cnc2nd cnc1st cprack cmpt cprimrec wcel cncpair pracknprimrec
+      cfv co wceq id fveq2d fveq12d syl2anc syl nc1stcl nc2ndcl prackcl fvmptd3
+      eqid ncpaircl nc1stpair eqeq2d mpbid mpteq2ia eleq1i mtbir primrecmptpair
+      nc2ndpair primrecmptid mp2an primrecmptco mpan mto ) ACADZEMZUTFMZGMZMZHZ
+      IJZBCBDZVGKNZVEMZHZIJZVKBCVGVGGMZMZHZIJBLVJVNIBCVIVMVGCJZVIVHEMZVHFMZGMZM
+      ZOVIVMOVOAVHVDVSCVECVEUEUTVHOZVAVPVCVRVTVBVQGVTUTVHFVTPZQQVTUTVHEWAQRVOVO
+      VOVHCJZVOPZWCVGVGUFSZVOVQCJZVPCJZVSCJVOWBWEWDVHUATVOWBWFWDVHUBTVQVPUCSUDV
+      OVSVMVIVOVPVGVRVLVOVQVGGVOVOVOVQVGOWCWCVGVGUGSQVOVOVOVPVGOWCWCVGVGUNSRUHU
+      IUJUKULBCVHHIJZVFVKBCVGHIJZWHWGBUOZWIBVGVGUMUPBVHVEUQURUS $.
+  $}
+
+  ${
+    $d k u $.
+    $d k u U $.
+    prackllem1.hu $e |- U = ( LAbs ` ( LAbs ` ( ( ( LVar ` 0 ) LApp ( LVar ` 1
+      ) ) LApp ( ( LVar ` 1 ) LApp ( LNum ` 1 ) ) ) ) ) $.
+    $( Lemma for ~ prackpartrec :  the lambda term ` U ` , which maps ` f `
+       to the function ` n ` |-> ` n f ( f 1 ) ` , is closed.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackllem1 $p |- ( U e. NN0 /\ A. k e. NN0 A. u e. NN0 ( 0 <_ k -> ( k
+        ( LSub ` U ) u ) = U ) ) $=
+      ( cn0 wcel cc0 clsub cfv co wceq wi wral wa wtru c1 a1i syl jca c2 cv cle
+      wbr clvar clapp clnum clabs 0nn0 lvarcl 1nn0 lappcl2 syl2anc lnumcl caddc
+      labscl 2nn0 2pos lclvar syl3anc lclapp lclnum 1p1e2 breq1d imbi1d ralbidv
+      clt mpbird lclabs 0p1e1 eqcomd eleq1d fveq2d oveqd eqeq12d imbi2d anbi12d
+      1lt2 mpbid mptru ) BEFZGCUAZUBUCZWAAUAZBHIZJZBKZLZAEMZCEMZNZOGUDIZPUDIZUE
+      JZWLPUFIZUEJZUEJZUGIZUGIZEFZWBWAWCWRHIZJZWRKZLZAEMZCEMZNWJOWSXEOWQEFZWSOW
+      PEFZXFOWMEFZWOEFZXGOWKEFZWLEFZXHOGEFZXJXLOUHQZGUIRZOPEFZXKXOOUJQZPUIRZWKW
+      LUKULZOXKWNEFZXIXQOXOXSXPPUMRZWLWNUKULZWMWOUKULZWPUORZWQUOROXFXLNZGPUNJZW
+      AUBUCZWAWCWQHIJWQKZLZAEMZCEMZNXEOYDYJOXFXLYCXMSOYJPWAUBUCZYGLZAEMZCEMZOXG
+      XONZPPUNJZWAUBUCZWAWCWPHIJWPKZLZAEMZCEMZNYNOYOUUAOXGXOYBXPSOUUATWAUBUCZYR
+      LZAEMZCEMZOXHXINZUUBWAWCWMHIJWMKLAEMCEMZUUBWAWCWOHIJWOKLAEMCEMZNZNUUEOUUF
+      UUIOXHXIXRYASOUUGUUHOXJXKNZUUBWAWCWKHIJWKKLAEMCEMZUUBWAWCWLHIJWLKLAEMCEMZ
+      NZNUUGOUUJUUMOXJXKXNXQSOUUKUULOXLTEFZGTVFUCZUUKXMUUNOUPQZUUOOUQQATCGURUSO
+      XOUUNPTVFUCZUULXPUUPUUQOVQQATCPURUSZSSAWKWLTCUTROXKXSNZUULUUBWAWCWNHIJWNK
+      LAEMCEMZNZNUUHOUUSUVAOXKXSXQXTSOUULUUTUUROXOUUTXPATCPVARSSAWLWNTCUTRSSAWM
+      WOTCUTROYTUUDCEOYSUUCAEOYQUUBYROYPTWAUBYPTKOVBQVCVDVEVEVGSAWPPCVHROYIYMCE
+      OYHYLAEOYFYKYGOYEPWAUBYEPKOVIQVCVDVEVEVGSAWQGCVHRSOWSVTXEWIOWRBEOBWRBWRKO
+      DQVJZVKOXDWHCEOXCWGAEOXBWFWBOXAWEWRBOWTWDWAWCOWRBHUVBVLVMUVBVNVOVEVEVPVRV
+      S $.
+  $}
+
+  ${
+    $d k u $.
+    $d k u N $.
+    $d k u U $.
+    $d k u X $.
+    prackllem2.hu $e |- U = ( LAbs ` ( LAbs ` ( ( ( LVar ` 0 ) LApp ( LVar ` 1
+      ) ) LApp ( ( LVar ` 1 ) LApp ( LNum ` 1 ) ) ) ) ) $.
+    $( Lemma for ~ prackpartrec :  the term ` U ` applied to a closed term `
+       X ` and the numeral of ` N ` reduces to ` N X ( X 1 ) ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackllem2 $p |- ( ( ( X e. NN0 /\ A. k e. NN0 A. u e. NN0 ( 0 <_ k ->
+        ( k ( LSub ` X ) u ) = X ) ) /\ N e. NN0 ) -> ( ( U LApp X ) LApp (
+        LNum ` N ) ) ( t* ` LBeta ) ( ( ( LNum ` N ) LApp X ) LApp ( X LApp (
+        LNum ` 1 ) ) ) ) $=
+      ( cn0 wcel cc0 wbr clsub cfv co wceq wa clapp c1 syl syl2anc jca cle wral
+      cv wi clnum clbeta crtcl clvar 0nn0 a1i lvarcl 1nn0 lappcl2 lnumcl labscl
+      clabs simpl lbetasbeta caddc cllift lsubabs syl3anc 0p1e1 lcllift oveq12d
+      simpr fveq2d eqeq2d lsubapp w3a clt 3jca 0lt1 lsubvarlt lsubvareq lnumsub
+      mpbid breq2d lbetasapp1 lclsubid lbetastr oveq1d breq1d mpbird ) EGHZICUC
+      ZUAJWFAUCEKLZMENUDAGUBCGUBZOZDGHZOZBEPMZDUELZPMZWMEPMZEQUELZPMZPMZUFUGLZJ
+      IUHLZQUHLZPMZXAWPPMZPMZUPLZUPLZEPMZWMPMZWRWSJZWKXHWTEPMZWQPMZUPLZWMPMZWSJ
+      ZXMWRWSJZXIWKXGXLWSJZWMGHZXNWKXGIEXEKLMZWSJZXPWKXEGHZWEXSWKXDGHZXTWKXBGHZ
+      XCGHZYAWKWTGHZXAGHZYBWKIGHZYDYFWKUIUJZIUKRZWKQGHZYEYIWKULUJZQUKRZWTXAUMSZ
+      WKYEWPGHZYCYKWKYIYMYJQUNRZXAWPUMSZXBXCUMSZXDUORWKWIWEWIWJUQZWEWHUQRZXEEUR
+      SWKXRXLXGWSWKXRQEXDKLZMZUPLZNZXRXLNWKXRIQUSMZIEUTLLZYSMZUPLZNZUUBWKYAYFWE
+      UUGYPYGYRXDEIVAVBWKUUFUUAXRWKUUEYTUPWKUUCQUUDEYSUUCQNWKVCUJWKWEYFOZWHOUUD
+      ENWKUUHWHWKWEYFYRYGTWKWIWHYQWEWHVFRZTAIECVDRVEVGVHVQWKUUAXLXRWKYTXKUPWKYT
+      QEWTKLZMZQEXAKLMZPMZUULQEWPKLZMZPMZPMZNZYTXKNWKYTQEXBKLMZQEXCKLMZPMZNZUUR
+      WKYBYCOZYIWEOZOUVBWKUVCUVDWKYBYCYLYOTWKYIWEYJYRTZTXBXCEQVIRWKUVAUUQYTWKUU
+      SUUMUUTUUPPWKYDYEOZUVDOUUSUUMNWKUVFUVDWKYDYEYHYKTUVETWTXAEQVIRWKYEYMOZUVD
+      OUUTUUPNWKUVGUVDWKYEYMYKYNTUVETXAWPEQVIRVEVHVQWKUUQXKYTWKUUMXJUUPWQPWKUUK
+      WTUULEPWKYFYIWEVJZIQVKJZOUUKWTNWKUVHUVIWKYFYIWEYGYJYRVLUVIWKVMUJTEQIVNRWK
+      YIWEUULENYJYREQVOSZVEWKUULEUUOWPPUVJWKYIYIWEUUOWPNYJYJYREQQVPVBVEVEVHVQVG
+      VHVQVRVQWKWJXQWIWJVFDUNRZXGXLWMVSSWKXMIWMXKKLMZWSJZXOWKXKGHZXQUVMWKXJGHZW
+      QGHZUVNWKYDWEUVOYHYRWTEUMSZWKWEYMUVPYRYNEWPUMSZXJWQUMSUVKXKWMURSWKUVLWRXM
+      WSWKUVLIWMUUJMZIWMWGMZPMZUVTIWMUUNMZPMZPMZNZUVLWRNWKUVLIWMXJKLMZIWMWQKLMZ
+      PMZNZUWEWKUVOUVPOZYFXQOZOUWIWKUWJUWKWKUVOUVPUVQUVRTWKYFXQYGUVKTZTXJWQWMIV
+      IRWKUWHUWDUVLWKUWFUWAUWGUWCPWKYDWEOZUWKOUWFUWANWKUWMUWKWKYDWEYHYRTUWLTWTE
+      WMIVIRWKWEYMOZUWKOUWGUWCNWKUWNUWKWKWEYMYRYNTUWLTEWPWMIVIRVEVHVQWKUWDWRUVL
+      WKUWAWOUWCWQPWKUVSWMUVTEPWKYFXQUVSWMNYGUVKWMIVOSWKUWKWHOUVTENWKUWKWHUWLUU
+      ITAEWMCIVTRZVEWKUVTEUWBWPPUWOWKYIYFXQUWBWPNYJYGUVKWMIQVPVBVEVEVHVQVRVQXHX
+      MWRWASWKWNXHWRWSWKWLXGWMPWKBXFEPBXFNWKFUJWBWBWCWD $.
+  $}
+
+  ${
+    $d a i j k n u w x y $.
+    $d a i j k n u w x y M $.
+    $d a i j k n u w T $.
+    $d a i j k n u w x y U $.
+    prackrep.hu $e |- U = ( LAbs ` ( LAbs ` ( ( ( LVar ` 0 ) LApp ( LVar ` 1 )
+      ) LApp ( ( LVar ` 1 ) LApp ( LNum ` 1 ) ) ) ) ) $.
+    prackrep.ht $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( U LApp x ) ) , (
+      NN0 X. { ( LAbs ` ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( ( ( LVar ` 2 )
+      LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) ) } ) ) $.
+    $( Lemma for ~ prackpartrec :  the term ` ( T `` M ) ` , the ` M ` -fold
+       iterate of ` U ` at the successor term, is a closed term which
+       represents row ` M ` of the Ackermann function.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackrep $p |- ( M e. NN0 -> ( ( ( T ` M ) e. NN0 /\ A. k e. NN0 A. u
+        e. NN0 ( 0 <_ k -> ( k ( LSub ` ( T ` M ) ) u ) = ( T ` M ) ) ) /\ A. n
+        e. NN0 ( ( T ` M ) LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( (
+        PRAck ` M ) ` n ) ) ) ) $=
+      ( cn0 wcel cfv co wceq wral clnum clapp fveq2d syl vi vj vw va cc0 cv cle
+      wtru wbr clsub wi wa cprack clbeta crtcl c1 caddc id eleq1d oveqd eqeq12d
+      imbi2d ralbidv anbi12d oveq1d fveq1d breq12d clvar c2 clabs lclsuc simpld
+      tru a1i lappiter0 mpbird simprd simpr lnumsucred prack0v ralrimiva oveq2d
+      jca cbvralvw sylib prackllem1 simpl lappcl2 syl2anc lappitersuc lclapp wb
+      cmpt prackllem2 1nn0 rspcv sylc lbetasapp2 eqid nn0addcld prackcl fvmptd3
+      lnumcl 0nn0 pracks0 eqtrd eqcomd mpbid lbetastr w3a 3jca prackss literred
+      breq2d breq1d nn0indd mpan ) UHHKLHDMZKLZUEFUFZUGUIZXTCUFZXRUJMZNZXROZUKZ
+      CKPZFKPZULZXRGUFZQMZRNZYJHUMMZMZQMZUNUOMZUIZGKPZULZVMUHUAUFZDMZKLZYAXTYBU
+      UAUJMZNZUUAOZUKZCKPZFKPZULZUUAYKRNZYJYTUMMZMZQMZYPUIZGKPZULUEDMZKLZYAXTYB
+      UUPUJMZNZUUPOZUKZCKPZFKPZULZUUPYKRNZYJUEUMMZMZQMZYPUIZGKPZULUBUFZDMZKLZYA
+      XTYBUVLUJMZNZUVLOZUKZCKPZFKPZULZUVLYKRNZYJUVKUMMZMZQMZYPUIZGKPZULZUVKUPUQ
+      NZDMZKLZYAXTYBUWIUJMZNZUWIOZUKZCKPZFKPZULZUWIYKRNZYJUWHUMMZMZQMZYPUIZGKPZ
+      ULYSUAUBHYTUEOZUUIUVDUUOUVJUXDUUBUUQUUHUVCUXDUUAUUPKUXDYTUEDUXDURZSZUSUXD
+      UUGUVBFKUXDUUFUVACKUXDUUEUUTYAUXDUUDUUSUUAUUPUXDUUCUURXTYBUXDUUAUUPUJUXFS
+      UTUXFVAVBVCVCVDUXDUUNUVIGKUXDUUJUVEUUMUVHYPUXDUUAUUPYKRUXFVEUXDUULUVGQUXD
+      YJUUKUVFUXDYTUEUMUXESVFSVGVCVDYTUVKOZUUIUVTUUOUWFUXGUUBUVMUUHUVSUXGUUAUVL
+      KUXGYTUVKDUXGURZSZUSUXGUUGUVRFKUXGUUFUVQCKUXGUUEUVPYAUXGUUDUVOUUAUVLUXGUU
+      CUVNXTYBUXGUUAUVLUJUXISUTUXIVAVBVCVCVDUXGUUNUWEGKUXGUUJUWAUUMUWDYPUXGUUAU
+      VLYKRUXIVEUXGUULUWCQUXGYJUUKUWBUXGYTUVKUMUXHSVFSVGVCVDYTUWHOZUUIUWQUUOUXC
+      UXJUUBUWJUUHUWPUXJUUAUWIKUXJYTUWHDUXJURZSZUSUXJUUGUWOFKUXJUUFUWNCKUXJUUEU
+      WMYAUXJUUDUWLUUAUWIUXJUUCUWKXTYBUXJUUAUWIUJUXLSUTUXLVAVBVCVCVDUXJUUNUXBGK
+      UXJUUJUWRUUMUXAYPUXJUUAUWIYKRUXLVEUXJUULUWTQUXJYJUUKUWSUXJYTUWHUMUXKSVFSV
+      GVCVDYTHOZUUIYIUUOYRUXMUUBXSUUHYHUXMUUAXRKUXMYTHDUXMURZSZUSUXMUUGYGFKUXMU
+      UFYFCKUXMUUEYEYAUXMUUDYDUUAXRUXMUUCYCXTYBUXMUUAXRUJUXOSUTUXOVAVBVCVCVDUXM
+      UUNYQGKUXMUUJYLUUMYOYPUXMUUAXRYKRUXOVEUXMUULYNQUXMYJUUKYMUXMYTHUMUXNSVFSV
+      GVCVDUHUVDUVJUHUUQUVCUHUUQUPVHMZVIVHMUXPRNUEVHMRNRNVJMVJMVJMZKLZUHUXRYAXT
+      YBUXQUJMZNZUXQOZUKZCKPZFKPZUXRUYDULZUHCFVKZVNZVLZUHUUPUXQKUHUXRUUPUXQOZUY
+      HABDEKUXQJVOZTZUSVPUHUVCUYDUHUXRUYDUYGVQUHUVBUYCFKUHUVAUYBCKUHUUTUYAYAUHU
+      USUXTUUPUXQUHUURUXSXTYBUHUUPUXQUJUYKSUTUYKVAVBVCVCVPWCUHUUPUCUFZQMZRNZUYL
+      UVFMZQMZYPUIZUCKPUVJUHUYQUCKUHUYLKLZULZUYQUXQUYMRNZUYLUPUQNZQMZYPUIZUYSUY
+      RVUCUHUYRVRZUYLVSTUYSUYNUYTUYPVUBYPUYSUUPUXQUYMRUYSUXRUYIUYSUXRUYDUYEUYSU
+      YFVNVLUYJTVEUYSUYOVUAQUYSUYRUYOVUAOVUDUYLVTTSVGVPWAUYQUVIUCGKUYLYJOZUYNUV
+      EUYPUVHYPVUEUYMYKUUPRVUEUYLYJQVUEURZSZWBVUEUYOUVGQVUEUYLYJUVFVUFSSVGWDWEW
+      CUHUVKKLZULZUWGULZUWQUXCVUJUWJUWPVUJUWJEUVLRNZKLZVUJEKLZUVMVULVUJVUMYAXTY
+      BEUJMNEOUKCKPFKPZVUMVUNULVUJCEFIWFVNZVLZVUJUVTUVMVUJUWGUVTVUIUWGVRZUVTUWF
+      WGZTZUVMUVSWGZTZEUVLWHWIVUJUWIVUKKVUJVUHUWIVUKOZVUJVUIVUHVUIUWGWGZUHVUHVR
+      ZTABDEUVKUXQJWJZTZUSVPVUJUWPYAXTYBVUKUJMZNZVUKOZUKZCKPZFKPZVUJVUMUVMULZVU
+      NUVSULZULVVLVUJVVMVVNVUJVUMUVMVUPVVAWCVUJVUNUVSVUJVUMVUNVUOVQVUJUVTUVSVUS
+      UVMUVSVRZTWCWCCEUVLUEFWKTVUJVVBUWPVVLWLVVFVVBUWOVVKFKVVBUWNVVJCKVVBUWMVVI
+      YAVVBUWLVVHUWIVUKVVBUWKVVGXTYBVVBUWIVUKUJVVBURZSUTVVPVAVBVCVCTVPWCVUJUWIU
+      YMRNZUYLUWSMZQMZYPUIZUCKPUXCVUJVVTUCKVUJUYRULZVVTVUKUYMRNZVVSYPUIZVWAVWBU
+      YMUVLRNZUEUDKUDUFZUWSMZQMZWMZMZRNZYPUIZVWJVVSYPUIZVWCVWAVWBVWDUVLUPQMZRNZ
+      RNZYPUIZVWOVWJYPUIZVWKVWAUVTUYRULVWPVWAUVTUYRVWAUVMUVSVWAUVTUVMVWAUWGUVTV
+      WAVUJUWGVUJUYRWGZVUQTZVURTZVUTTZVWAUVTUVSVWTVVOTWCVUJUYRVRZWCCEFUYLUVLIWN
+      TVWAVWOVWDUPUWBMZQMZRNZYPUIZVWQVWAVWNVXDYPUIZVWDKLZVXFVWAUPKLZUWFVXGVXIVW
+      AWOVNZVWAUWGUWFVWSUVTUWFVRZTUWEVXGGUPKYJUPOZUWAVWNUWDVXDYPVXLYKVWMUVLRVXL
+      YJUPQVXLURZSWBVXLUWCVXCQVXLYJUPUWBVXMSSVGWPWQVWAUYMKLZUVMVXHVWAUYRVXNVXBU
+      YLXCTVXAUYMUVLWHWIVWNVXDVWDWRWIVWAVXEVWJVWOYPVWAVXDVWIVWDRVWAVWIVXDVWAVWI
+      UEUWSMZQMZVXDVWAUDUEVWGVXPKVWHKVWHWSZVWEUEOZVWFVXOQVXRVWEUEUWSVXRURSSUEKL
+      ZVWAXDVNZVWAVXOKLZVXPKLVWAUWHKLZVXSVYAVWAUVKUPVWAVUIVUHVWAVUJVUIVWRVVCTVV
+      DTZVXJWTZVXTUWHUEXAWIVXOXCTXBVWAVXOVXCQVWAVUHVXOVXCOVYCUVKXETSXFZXGWBXNXH
+      VWBVWOVWJXIWIVWAVWJUYLVWHMZYPUIZVWLVWAUYRUVMVWIKLZXJZUVLYTVWHMZRNZYTUPUQN
+      ZVWHMZYPUIZUAKPZULVYGVWAVYIVYOVWAUYRUVMVYHVXBVXAVWAVYHVXDKLZVWAVXCKLZVYPV
+      WAVUHVXIVYQVYCVXJUVKUPXAWIVXCXCTVWAVWIVXDKVYEUSVPXKVWAVYNUAKVWAYTKLZULZVY
+      NUVLYTUWSMZQMZRNZVYTUWBMZQMZYPUIZVYSVYTKLZUWFWUEVYSVYBVYRWUFVYSUVKUPVYSVU
+      IVUHVYSVUJVUIVYSVWAVUJVWAVYRWGVWRTZVVCTVVDTZVXIVYSWOVNZWTZVWAVYRVRZUWHYTX
+      AWIZVYSUWGUWFVYSVUJUWGWUGVUQTVXKTUWEWUEGVYTKYJVYTOZUWAWUBUWDWUDYPWUMYKWUA
+      UVLRWUMYJVYTQWUMURZSWBWUMUWCWUCQWUMYJVYTUWBWUNSSVGWPWQVYSVYKWUBVYMWUDYPVY
+      SVYJWUAUVLRVYSUDYTVWGWUAKVWHKVXQVWEYTOZVWFVYTQWUOVWEYTUWSWUOURSSWUKVYSWUF
+      WUAKLWULVYTXCTXBWBVYSVYMVYLUWSMZQMZWUDVYSUDVYLVWGWUQKVWHKVXQVWEVYLOZVWFWU
+      PQWURVWEVYLUWSWURURSSVYSYTUPWUKWUIWTZVYSWUPKLZWUQKLVYSVYBVYLKLWUTWUJWUSUW
+      HVYLXAWIWUPXCTXBVYSWUPWUCQVYSVUHVYRWUPWUCOWUHWUKUVKYTXLWISXFVGVPWAWCUAUVL
+      UYLVWHXMTVWAVYFVVSVWJYPVWAUDUYLVWGVVSKVWHKVXQVWEUYLOZVWFVVRQWVAVWEUYLUWSW
+      VAURSSVXBVWAVVRKLZVVSKLVWAVYBUYRWVBVYDVXBUWHUYLXAWIVVRXCTXBXNXHVWBVWJVVSX
+      IWIVWAVVQVWBVVSYPVWAUWIVUKUYMRVWAVUHVVBVYCVVETVEXOVPWAVVTUXBUCGKVUEVVQUWR
+      VVSUXAYPVUEUYMYKUWIRVUGWBVUEVVRUWTQVUEUYLYJUWSVUFSSVGWDWEWCXPXQ $.
+  $}
+
+  ${
+    $d k n p u w x y $.
+    $d k n p u w x y Q $.
+    $d k n p u w T $.
+    $d k n p u w x y U $.
+    $d k n p u w x y V $.
+    prackllem4.hu $e |- U = ( LAbs ` ( LAbs ` ( ( ( LVar ` 0 ) LApp ( LVar ` 1
+      ) ) LApp ( ( LVar ` 1 ) LApp ( LNum ` 1 ) ) ) ) ) $.
+    prackllem4.ht $e |- T = seq 0 ( ( x e. _V , y e. _V |-> ( U LApp x ) ) , (
+      NN0 X. { ( LAbs ` ( LAbs ` ( LAbs ` ( ( LVar ` 1 ) LApp ( ( ( LVar ` 2 )
+      LApp ( LVar ` 1 ) ) LApp ( LVar ` 0 ) ) ) ) ) ) } ) ) $.
+    $( Lemma for ~ prackpartrec :  with closed terms ` Q ` and ` V ` for the
+       two inverses of the Cantor pairing, the term ` p ` |-> ` ( Q p ) U S ( V
+       p ) ` , with ` S ` the successor term, defines the Ackermann function of
+       a pair.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackllem4 $p |- ( ( ( Q e. NN0 /\ A. k e. NN0 A. u e. NN0 ( 0 <_ k ->
+        ( k ( LSub ` Q ) u ) = Q ) /\ A. n e. NN0 ( Q LApp ( LNum ` n ) ) ( t*
+        ` LBeta ) ( LNum ` ( NC1st ` n ) ) ) /\ ( V e. NN0 /\ A. k e. NN0 A. u
+        e. NN0 ( 0 <_ k -> ( k ( LSub ` V ) u ) = V ) /\ A. n e. NN0 ( V LApp (
+        LNum ` n ) ) ( t* ` LBeta ) ( LNum ` ( NC2nd ` n ) ) ) ) -> ( p e. NN0
+        |-> ( ( PRAck ` ( NC1st ` p ) ) ` ( NC2nd ` p ) ) ) e. LamDef ) $=
+      ( cn0 wcel cc0 cfv co wceq clapp syl vw cv cle clsub wi wral clnum cnc1st
+      wbr clbeta crtcl cnc2nd wa clvar c1 c2 clabs cprack cmpt wf clamdef simpl
+      w3a simp1 0nn0 a1i lvarcl lappcl2 syl2anc prackllem1 simpld lclsuc labscl
+      simpr nc1stcl nc2ndcl prackcl eqid lnumcl lbetasbeta jca lsubapp lclsubid
+      fmptd simp2 lsubvareq oveq12d eqeq2d mpbid simprd breq2d id fveq2d oveq2d
+      simp3 breq12d rspcv sylc lbetasapp1 lbetasapp lbetastr lnumbeta2 prackrep
+      syl3anc fveq12d fvmptd3 mpbird ralrimiva cbvralvw sylib lamdeftot ) DMNZO
+      GUBZUCUIZXMCUBZDUDPZQDRUECMUFGMUFZDHUBZUGPZSQZXRUHPZUGPZUJUKPZUIZHMUFZVCZ
+      IMNZXNXMXOIUDPZQIRUECMUFGMUFZIXSSQZXRULPZUGPZYCUIZHMUFZVCZUMZDOUNPZSQZFSQ
+      ZUOUNPZUPUNPYTSQYQSQSQUQPUQPUQPZSQZIYQSQZSQZUQPZMNZMMJMJUBZULPZUUGUHPZURP
+      ZPZUSZUTUUEXSSQZXRUULPZUGPZYCUIZHMUFZUULVANYPUUDMNZUUFYPUUBMNZUUCMNZUURYP
+      YSMNZUUAMNZUUSYPYRMNZFMNZUVAYPXLYQMNZUVCYPYFXLYFYOVBZXLXQYEVDZTYPOMNZUVEU
+      VHYPVEVFOVGZTZDYQVHZVIYPUVDXNXMXOFUDPZQFRUECMUFGMUFZUVDUVMUMZYPCFGKVJZVFV
+      KYRFVHZVIYPUVBXNXMXOUUAUDPZQUUARUECMUFGMUFZUVBUVRUMZYPCGVLZVFVKYSUUAVHZVI
+      YPYGUVEUUTYPYOYGYFYOVNZYGYIYNVDZTUVJIYQVHZVIUUBUUCVHZVIUUDVMTYPJMUUKMUULY
+      PUUGMNZUMZUUIMNZUUHMNZUUKMNUWGUWFUWHYPUWFVNZUUGVOTUWGUWFUWIUWJUUGVPTUUIUU
+      HVQVIUULVRZWDYPUUEUAUBZUGPZSQZUWLUULPZUGPZYCUIZUAMUFUUQYPUWQUAMYPUWLMNZUM
+      ZUWQUWNUWLULPZUWLUHPZURPZPZUGPZYCUIZUWSUWNUXAEPZUWTUGPZSQZYCUIZUXHUXDYCUI
+      ZUXEUWSUWNUXAUGPZFSQZUUASQZUXGSQZYCUIZUXNUXHYCUIZUXIUWSUWNDUWMSQZFSQZUUAS
+      QZIUWMSQZSQZYCUIZUYAUXNYCUIZUXOUWSUWNOUWMUUDUDPQZYCUIZUYBUWSUURUWMMNZUYEU
+      WSUUSUUTUURUWSUVAUVBUUSUWSUVCUVDUVAUWSXLUVEUVCUWSYFXLUWSYPYFYPUWRVBZUVFTZ
+      UVGTZUWSUVHUVEUVHUWSVEVFZUVITZUVKVIZUWSUVDUVMUVNUWSUVOVFZVKZUVPVIZUWSUVBU
+      VRUVSUWSUVTVFZVKZUWAVIZUWSYGUVEUUTUWSYOYGUWSYPYOUYGUWBTZUWCTZUYKUWDVIZUWE
+      VIUWSUWRUYFYPUWRVNZUWLVSTZUUDUWMVTVIUWSUYDUYAUWNYCUWSUYDOUWMUUBUDPQZOUWMU
+      UCUDPQZSQZRZUYDUYARUWSUUSUUTUMZUVHUYFUMZUMVUGUWSVUHVUIUWSUUSUUTUYRVUAWAUW
+      SUVHUYFUYJVUCWAZWAUUBUUCUWMOWBTUWSVUFUYAUYDUWSVUDUXSVUEUXTSUWSVUDOUWMYSUD
+      PQZOUWMUVQQZSQZRZVUDUXSRUWSUVAUVBUMZVUIUMVUNUWSVUOVUIUWSUVAUVBUYOUYQWAVUJ
+      WAYSUUAUWMOWBTUWSVUMUXSVUDUWSVUKUXRVULUUASUWSVUKOUWMYRUDPQZOUWMUVLQZSQZRZ
+      VUKUXRRUWSUVCUVDUMZVUIUMVUSUWSVUTVUIUWSUVCUVDUYLUYNWAVUJWAYRFUWMOWBTUWSVU
+      RUXRVUKUWSVUPUXQVUQFSUWSVUPOUWMXPQZOUWMYQUDPQZSQZRZVUPUXQRUWSXLUVEUMZVUIU
+      MVVDUWSVVEVUIUWSXLUVEUYIUYKWAVUJWADYQUWMOWBTUWSVVCUXQVUPUWSVVADVVBUWMSUWS
+      VUIXQUMVVADRUWSVUIXQVUJUWSYFXQUYHXLXQYEWETWACDUWMGOWCTUWSUVHUYFVVBUWMRUYJ
+      VUCUWMOWFVIZWGWHWIUWSVUIUVMUMVUQFRUWSVUIUVMVUJUWSUVDUVMUYMWJWACFUWMGOWCTW
+      GWHWIUWSVUIUVRUMVULUUARUWSVUIUVRVUJUWSUVBUVRUYPWJWACUUAUWMGOWCTWGWHWIUWSV
+      UEOUWMYHQZVVBSQZRZVUEUXTRUWSYGUVEUMZVUIUMVVIUWSVVJVUIUWSYGUVEUYTUYKWAVUJW
+      AIYQUWMOWBTUWSVVHUXTVUEUWSVVGIVVBUWMSUWSVUIYIUMVVGIRUWSVUIYIVUJUWSYOYIUYS
+      YGYIYNWETWACIUWMGOWCTVVFWGWHWIWGWHWIWKWIUWSUXSUXMYCUIZUXTUXGYCUIZUYCUWSUX
+      RUXLYCUIZUVBVVKUWSUXQUXKYCUIZUVDVVMUWSUWRYEVVNVUBUWSYFYEUYHXLXQYEWOTYDVVN
+      HUWLMXRUWLRZXTUXQYBUXKYCVVOXSUWMDSVVOXRUWLUGVVOWLZWMZWNVVOYAUXAUGVVOXRUWL
+      UHVVPWMWMWPWQWRUYNUXQUXKFWSVIUYQUXRUXLUUAWSVIUWSUWRYNVVLVUBUWSYOYNUYSYGYI
+      YNWOTYMVVLHUWLMVVOYJUXTYLUXGYCVVOXSUWMISVVQWNVVOYKUWTUGVVOXRUWLULVVPWMWMW
+      PWQWRUXSUXMUXTUXGWTVIUWNUYAUXNXAVIUWSUXMUXFYCUIZUXGMNZUXPUWSUXAMNZUVDUVBV
+      VRUWSUWRVVTVUBUWLVOTZUYNUYQABEFUXAUUALXBXDUWSUWTMNZVVSUWSUWRVWBVUBUWLVPTZ
+      UWTVSTUXMUXFUXGWSVIUWNUXNUXHXAVIUWSVWBUXFXSSQZXRUXBPZUGPZYCUIZHMUFZUXJVWC
+      UWSUXFMNXNXMXOUXFUDPQUXFRUECMUFGMUFUMZVWHUWSVVTVWIVWHUMVWAABCEFGHUXAKLXCT
+      WJVWGUXJHUWTMXRUWTRZVWDUXHVWFUXDYCVWJXSUXGUXFSVWJXRUWTUGVWJWLZWMWNVWJVWEU
+      XCUGVWJXRUWTUXBVWKWMWMWPWQWRUWNUXHUXDXAVIUWSUWPUXDUWNYCUWSUWOUXCUGUWSJUWL
+      UUKUXCMUULMUWKUUGUWLRZUUHUWTUUJUXBVWLUUIUXAURVWLUUGUWLUHVWLWLZWMWMVWLUUGU
+      WLULVWMWMXEVUBUWSVVTVWBUXCMNVWAVWCUXAUWTVQVIXFWMWKXGXHUWQUUPUAHMUWLXRRZUW
+      NUUMUWPUUOYCVWNUWMXSUUESVWNUWLXRUGVWNWLZWMWNVWNUWOUUNUGVWNUWLXRUULVWOWMWM
+      WPXIXJUUEHUULXKXD $.
+  $}
+
+  ${
+    $d k n p s t u x y $.
+    $( The Ackermann function, as a function of a Cantor pair, is partial
+       recursive.  It is lambda definable by ~ prackllem4 , with closed terms
+       for the inverses of the pairing from ~ lamdef1st and ~ lamdef2nd , and
+       lambda definable functions are partial recursive by ~ lamdefeq .  Lean's
+       Mathlib proves that ack is computable with its codes of partial
+       recursive functions.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prackpartrec $p |- ( p e. NN0 |-> ( ( PRAck ` ( NC1st ` p ) ) ` ( NC2nd
+        ` p ) ) ) e. PartRec $=
+      ( vk vu vt vn vs cn0 cv cnc2nd cfv cnc1st co wral clapp wa wcel simpl syl
+      simpr clabs vx vy cprack cmpt clamdef cpartrec cc0 cle wbr clsub wi clnum
+      wceq clbeta crtcl wf nc1stf lamdef1st lamdefcl mp2an nc2ndf lamdef2nd w3a
+      wrex 3jca jca cvv clvar c1 cmpo c2 csn cxp cseq eqid prackllem4 rexlimdva
+      ex rexlimiva mp2 lamdefeq eleqtri ) AGAHZIJWCKJUCJJUDZUEUFUGBHZUHUIZWECHZ
+      DHZUJJLWHUMUKCGMBGMZWHEHZULJZNLWJKJULJUNUOJZUIEGMZOZDGVDZWFWEWGFHZUJJLWPU
+      MUKCGMBGMZWPWKNLWJIJULJWLUIEGMZOZFGVDZWDUEPZGGKUPKUEPWOUQURCDBEKUSUTGGIUP
+      IUEPWTVAVBCFBEIUSUTWNWTXAUKDGWHGPZWNOZWSXAFGXCWPGPZOZWSXAXEWSOZXBWIWMVCZX
+      DWQWRVCZOXAXFXGXHXFXBWIWMXFXCXBXFXEXCXEWSQZXCXDQRZXBWNQRXFWNWIXFXCWNXJXBW
+      NSRZWIWMQRXFWNWMXKWIWMSRVEXFXDWQWRXFXEXDXIXCXDSRXFWSWQXEWSSZWQWRQRXFWSWRX
+      LWQWRSRVEVFUAUBCWHUAUBVGVGUGVHJZVIVHJZNLXNVIULJNLNLTJTJZUAHNLVJGXNVKVHJXN
+      NLXMNLNLTJTJTJVLVMUGVNZXOBEWPAXOVOXPVOVPRVRVQVSVTWAWB $.
+  $}
+
+  ${
+    $( The Ackermann function, as a function of a Cantor pair, is total and
+       partial recursive but not primitive recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prackcomp $p |- ( ( p e. NN0 |-> ( ( PRAck ` ( NC1st ` p ) ) ` ( NC2nd
+        ` p ) ) ) : NN0 --> NN0 /\ ( p e. NN0 |-> ( ( PRAck ` ( NC1st ` p ) ) `
+        ( NC2nd ` p ) ) ) e. PartRec /\ -. ( p e. NN0 |-> ( ( PRAck ` ( NC1st `
+        p ) ) ` ( NC2nd ` p ) ) ) e. PrimRec ) $=
+      ( cn0 cv cnc2nd cnc1st cprack cmpt wf cpartrec wcel cprimrec eqid nc1stcl
+      cfv wn id syl nc2ndcl prackcl syl2anc prackpartrec prack2nprimrec 3pm3.2i
+      fmpti ) BBABACZDNZUEENZFNNZGZHUIIJUIKJOABBUHUIUILUEBJZUGBJZUFBJZUHBJUJUJU
+      KUJPZUEMQUJUJULUMUERQUGUFSTUDAUAAUBUC $.
+  $}
+
+  ${
+    $( The primitive recursive functions are a proper subset of the total
+       partial recursive functions:  the Ackermann function is a witness, see ~
+       prackcomp .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primrecpsspartrectot $p |- PrimRec C. ( PartRec i^i ( NN0 ^m NN0 ) ) $=
+      ( vp cprimrec cpartrec cn0 cmap co cin wss cv cnc2nd cfv cnc1st cmpt wcel
+      cprack wn wa nn0ex mpbir pm3.2i wpss primrecsspartrec primrecssmap simp2i
+      ssini wf prackcomp simp1i elmap elin simp3i ssnelpss mp2 ) BCDDEFZGZHADAI
+      ZJKUPLKOKKMZUONZUQBNPZQBUOUABCUNUBUCUEURUSURUQCNZUQUNNZQUTVADDUQUFZUTUSAU
+      GZUDVAVBVBUTUSVCUHDDUQRRUISTUQCUNUJSVBUTUSVCUKTBUOUQULUM $.
+  $}
+
 
 $(
 ###############################################################################

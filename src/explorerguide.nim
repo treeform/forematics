@@ -9,7 +9,7 @@ const axioms = [
   ("Replacement schema", "ax-rep", "The image of a set under a function is a set."),
   ("Power set", "ax-pow", "The subsets of a set form a set."),
   ("Union", "ax-un", "The union of a set of sets is a set."),
-  ("Regularity (Foundation)", "ax-reg", "Every nonempty set has an element disjoint from it."),
+  ("Regularity", "ax-reg", "Every nonempty set has an element disjoint from it."),
   ("Infinity", "ax-inf", "An infinite set exists."),
   ("Choice", "ax-ac", "We can choose one element from each set in a family of nonempty sets.")
 ]

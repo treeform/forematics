@@ -162387,6 +162387,72 @@ $)
   $}
 
   ${
+    $d k F $.
+    $d k M $.
+    $d k N $.
+    $d k ph $.
+    monoord2lt.m $e |- ( ph -> M e. ZZ ) $.
+    monoord2lt.n $e |- ( ph -> N e. ( ZZ>= ` ( M + 1 ) ) ) $.
+    monoord2lt.r $e |- ( ( ph /\ k e. ( M ... N ) ) -> ( F ` k ) e. RR ) $.
+    monoord2lt.s $e |- ( ( ph /\ k e. ( M ... ( N - 1 ) ) ) ->
+      ( F ` ( k + 1 ) ) < ( F ` k ) ) $.
+    $( Ordering relation for a strictly monotonic sequence, decreasing case.
+       Analogous to ~ monoord2 , with the case ` M = N ` excluded.  Compare the
+       increasing case ~ smonoord .  Ported from theorem
+       "strictAnti__nat__of__succ__lt" in Lean's Mathlib
+       (Mathlib.Order.Monotone.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    monoord2lt $p |- ( ph -> ( F ` N ) < ( F ` M ) ) $=
+      ( cfv c1 caddc co cr wcel cfz syl rspcdva clt cxr cv wceq fveq2 ralrimiva
+      eleq1d cuz cz peano2uzr syl2anc eluzfz2 fzp1ss eluzfz1 sseldd sselda cmin
+      wss syldan wa wbr cle wi ltrelxr brel xrltle mpd monoord2 fvoveq1 breq12d
+      eluzp1m1 lelttrd ) AECJZDKLMZCJZDCJZABUAZCJZNOZVKNOBDEPMZEVOEUBVPVKNVOECU
+      CUEAVQBVRHUDZAEDUFJZOZEVROADUGOZEVLUFJOZWAFGDEUHUIZDEUJQRAVQVMNOBVRVLVOVL
+      UBVPVMNVOVLCUCUEVSAVLEPMZVRVLAWBWEVRUPFDEUKQZAWCVLWEOGVLEULQUMRAVQVNNOBVR
+      DVODUBZVPVNNVODCUCZUEVSAWADVROWDDEULQRABCVLEGAVOWEOVOVROVQAWEVRVOWFUNHUQA
+      VOVLEKUOMZPMZOZURZVOKLMCJZVPSUSZWMVPUTUSZAWKVODWIPMZOWNAWJWPVOAWBWJWPUPFD
+      WIUKQUNIUQZWLWMTOVPTOURZWNWOVAWLWNWRWQWMVPTTSVBVCQWMVPVDQVEVFAWNVMVNSUSBW
+      PDWGWMVMVPVNSVODKCLVGWHVHAWNBWPIUDAWIVTOZDWPOAWBWCWSFGDEVIUIDWIULQRVJ $.
+  $}
+
+  ${
+    $d j k F $.
+    $d j k M $.
+    $d j k N $.
+    $d j k ph $.
+    $d j k Z $.
+    $d j k $.
+    monoidle.z $e |- Z = ( ZZ>= ` M ) $.
+    monoidle.f $e |- ( ph -> F : Z --> Z ) $.
+    monoidle.i $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) < ( F ` ( k + 1 ) ) ) $.
+    monoidle.n $e |- ( ph -> N e. Z ) $.
+    $( A strictly increasing sequence of integers from an upper set of
+       integers to itself satisfies ` N <_ ( F `` N ) ` .  This combines
+       Mathlib's strictMono__nat__of__lt__succ and StrictMono.le__apply.
+       Compare ~ monoord .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    monoidle $p |- ( ph -> N <_ ( F ` N ) ) $=
+      ( cfv wcel cle wbr eleqtrdi wi wceq id fveq2 syl vj cv c1 caddc co imbi2d
+      cuz breq12d cz eluzel2 uzid eleqtrrdi ffvelcdmd eluzle a1i wa clt eluzelz
+      simpll zred wf simplr peano2uz simpr syl2anc lelttrd wb zltp1le mpbid a2d
+      exp31 uzind4 mpcom ) EDUGKZLZAEECKZMNZAEFVNJGOZAUAUBZVSCKZMNZPADDCKZMNZPZ
+      ABUBZWECKZMNZPAWEUCUDUEZWHCKZMNZPAVQPUABDEVSDQZWAWCAWKVSDVTWBMWKRVSDCSUHU
+      FVSWEQZWAWGAWLVSWEVTWFMWLRVSWECSUHUFVSWHQZWAWJAWMVSWHVTWIMWMRVSWHCSUHUFVS
+      EQZWAVQAWNVSEVTVPMWNRVSECSUHUFWDDUILZAWBVNLWCAWBFVNAFFDCHADVNFAWODVNLAVOW
+      OVRDEUJTDUKTGULUMGODWBUNTUOWEVNLZAWGWJWPAWGWJWPAUPZWGUPZWEWIUQNZWJWRWEWFW
+      IWRWEWRWPWEUILZWPAWGUSZDWEURTZUTWRWFWRWFVNLWFUILWRWFFVNWRFFWECWRAFFCVAWPA
+      WGVBZHTZWRWEVNFXAGULZUMGODWFURTUTWRWIWRWIVNLWIUILZWRWIFVNWRFFWHCXDWRWHVNF
+      WRWPWHVNLXADWEVCTGULUMGODWIURTZUTWQWGVDWRAWEFLWFWIUQNXCXEIVEVFWRWTXFWSWJV
+      GXBXGWEWIVHVEVIVKVJVLVM $.
+  $}
+
+  ${
     $d k x y F $.  $d k x y K $.  $d k x y M $.  $d k x y N $.  $d k x y ph $.
     sermono.1 $e |- ( ph -> K e. ( ZZ>= ` M ) ) $.
     sermono.2 $e |- ( ph -> N e. ( ZZ>= ` K ) ) $.

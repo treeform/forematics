@@ -570889,6 +570889,382 @@ $)
                            |-> ( ( ( x + y ) x. ( x + y ) ) + y ) ) $.
   $}
 
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( Value of the pairing function ` NPair ` of ~ df-npair at two
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairval $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A NPair B ) = ( ( ( A +
+        B ) x. ( A + B ) ) + B ) ) $=
+      ( vx vy cv caddc co cmul cnpair wceq wa simpl simpr oveq12d df-npair ovex
+      cn0 ovmpoa ) CDABQQCEZDEZFGZUAHGZTFGABFGZUCHGZBFGISAJZTBJZKZUBUDTBFUGUAUC
+      UAUCHUGSATBFUEUFLUEUFMZNZUINUHNCDOUDBFPR $.
+  $}
+
+  ${
+    $( Value of the pairing function ` NPair ` written with a square, as in
+       ~ nn0opth2 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairval2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A NPair B ) = ( ( ( A +
+        B ) ^ 2 ) + B ) ) $=
+      ( cn0 wcel wa cnpair co caddc cmul c2 cexp npairval simpl simpr nn0addcld
+      nn0cnd sqvald oveq1d eqtr4d ) ACDZBCDZEZABFGABHGZUCIGZBHGUCJKGZBHGABLUBUE
+      UDBHUBUCUBUCUBABTUAMTUANOPQRS $.
+  $}
+
+  ${
+    $( Closure of the pairing function ` NPair ` on the nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npaircl $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A NPair B ) e. NN0 ) $=
+      ( cn0 wcel wa cnpair co caddc cmul npairval simpl simpr nn0addcld eqeltrd
+      nn0mulcld ) ACDZBCDZEZABFGABHGZSIGZBHGCABJRTBRSSRABPQKPQLZMZUBOUAMN $.
+  $}
+
+  ${
+    $d x y $.
+    $( The pairing function ` NPair ` maps pairs of nonnegative integers to
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairf $p |- NPair : ( NN0 X. NN0 ) --> NN0 $=
+      ( vx vy cv caddc co cmul cn0 wcel wral cnpair wf wa simpl simpr nn0addcld
+      cxp nn0mulcld rgen2 df-npair fmpo mpbi ) ACZBCZDEZUDFEZUCDEZGHZBGIAGIGGPG
+      JKUGABGGUBGHZUCGHZLZUEUCUJUDUDUJUBUCUHUIMUHUINZOZULQUKORABGGUFGJABSTUA $.
+  $}
+
+  ${
+    $( The pairing function ` NPair ` is a function on pairs of nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairfn $p |- NPair Fn ( NN0 X. NN0 ) $=
+      ( cn0 cxp cnpair wf wfn npairf ffn ax-mp ) AABZACDCIEFIACGH $.
+  $}
+
+  ${
+    $( The pairing function ` NPair ` is one-to-one: equal pairs have equal
+       components.  This is ~ nn0opth2 in terms of ` NPair ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    npairopth $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( C e. NN0 /\ D e. NN0
+        ) ) -> ( ( A NPair B ) = ( C NPair D ) <-> ( A = C /\ B = D ) ) ) $=
+      ( cn0 wcel wa cnpair co wceq caddc cexp npairval2 adantr eqeq12d nn0opth2
+      c2 adantl bitrd ) AEFBEFGZCEFDEFGZGZABHIZCDHIZJABKIQLIBKIZCDKIQLIDKIZJACJ
+      BDJGUBUCUEUDUFTUCUEJUAABMNUAUDUFJTCDMROABCDPS $.
+  $}
+
+  ${
+    $( The pairing function ` NPair ` at an ordered pair of nonnegative
+       integers, through its components.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairfv $p |- ( A e. ( NN0 X. NN0 ) -> ( NPair ` A ) = ( ( 1st ` A )
+        NPair ( 2nd ` A ) ) ) $=
+      ( cn0 cxp wcel cnpair cfv c1st c2nd co 1st2nd2 fveq2d df-ov eqcomi eqtrdi
+      cop ) ABBCDZAEFAGFZAHFZOZEFZQREIZPASEABBJKUATQRELMN $.
+  $}
+
+  ${
+    $( Lemma for ~ npairf1 :  two ordered pairs of nonnegative integers with
+       the same value of ` NPair ` are equal.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairinj $p |- ( ( A e. ( NN0 X. NN0 ) /\ B e. ( NN0 X. NN0 ) ) -> ( (
+        NPair ` A ) = ( NPair ` B ) -> A = B ) ) $=
+      ( cn0 cxp wcel wa cnpair cfv wceq c1st co simpl npairfv syl simpr eqeq12d
+      c2nd wb xp1st xp2nd npairopth syl22anc xpopth 3bitrd biimpd ) ACCDZEZBUFE
+      ZFZAGHZBGHZIZABIZUIULAJHZAQHZGKZBJHZBQHZGKZIZUNUQIUOURIFZUMUIUJUPUKUSUIUG
+      UJUPIUGUHLZAMNUIUHUKUSIUGUHOZBMNPUIUNCEZUOCEZUQCEZURCEZUTVARUIUGVDVBACCSN
+      UIUGVEVBACCTNUIUHVFVCBCCSNUIUHVGVCBCCTNUNUOUQURUAUBABCCCCUCUDUE $.
+  $}
+
+  ${
+    $d x y $.
+    $( The pairing function ` NPair ` is a one-to-one function from pairs of
+       nonnegative integers to nonnegative integers.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    npairf1 $p |- NPair : ( NN0 X. NN0 ) -1-1-> NN0 $=
+      ( vx vy cn0 cxp cnpair wf1 wf cv wceq wi wral npairf npairinj rgen2 dff13
+      cfv mpbir2an ) CCDZCEFRCEGAHZEPBHZEPISTIJZBRKARKLUAABRRSTMNABRCEOQ $.
+  $}
+
+  ${
+    $( The second component is at most the value of the pairing function `
+       NPair ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairge2 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> B <_ ( A NPair B ) ) $=
+      ( cn0 wcel wa caddc co c2 cexp cnpair cle cr simpr nn0red simpl nn0addcld
+      wbr nn0sqcl syl nn0addge2 syl2anc npairval2 breqtrrd ) ACDZBCDZEZBABFGZHI
+      GZBFGZABJGKUFBLDUHCDZBUIKQUFBUDUEMZNUFUGCDUJUFABUDUEOUKPUGRSBUHTUAABUBUC
+      $.
+  $}
+
+  ${
+    $( The sum of the components is at most the value of the pairing
+       function ` NPair ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairgeadd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A + B ) <_ ( A NPair B
+        ) ) $=
+      ( cn0 wcel wa caddc co c2 cnpair cle simpl simpr nn0addcld nn0red nn0sqcl
+      cexp syl cz wbr nn0zd zzlesq nn0addge1 syl2anc letrd npairval2 breqtrrd
+      cr ) ACDZBCDZEZABFGZUKHPGZBFGZABIGJUJUKULUMUJUKUJABUHUIKUHUILZMZNUJULUJUK
+      CDULCDUOUKOQZNZUJUMUJULBUPUNMNUJUKRDUKULJSUJUKUOTUKUAQUJULUGDUIULUMJSUQUN
+      ULBUBUCUDABUEUF $.
+  $}
+
+  ${
+    $( The first component is at most the value of the pairing function `
+       NPair ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairge1 $p |- ( ( A e. NN0 /\ B e. NN0 ) -> A <_ ( A NPair B ) ) $=
+      ( cn0 wcel wa caddc co cnpair simpl nn0red simpr nn0addcld npaircl cr cle
+      wbr nn0addge1 syl2anc npairgeadd letrd ) ACDZBCDZEZAABFGZABHGZUCAUAUBIZJZ
+      UCUDUCABUFUAUBKZLJUCUEABMJUCANDUBAUDOPUGUHABQRABST $.
+  $}
+
+  ${
+    $( The payload ` A ` is less than the code ` ( ( T NPair A ) + 1 ) ` .
+       Codes of terms and formulas have this form.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    npaircodegt $p |- ( ( T e. NN0 /\ A e. NN0 ) -> A < ( ( T NPair A ) + 1
+        ) ) $=
+      ( cn0 wcel wa cnpair co caddc simpr nn0red npaircl peano2nn0 syl npairge2
+      c1 ltp1d lelttrd ) BCDZACDZEZABAFGZUAOHGZTARSIJTUABAKZJZTUBTUACDUBCDUCUAL
+      MJBANTUAUDPQ $.
+  $}
+
+  ${
+    $( The tag ` T ` is less than the code ` ( ( T NPair A ) + 1 ) ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    npaircodegt1 $p |- ( ( T e. NN0 /\ A e. NN0 ) -> T < ( ( T NPair A ) +
+        1 ) ) $=
+      ( cn0 wcel wa cnpair co caddc simpl nn0red npaircl peano2nn0 syl npairge1
+      c1 ltp1d lelttrd ) BCDZACDZEZBBAFGZUAOHGZTBRSIJTUABAKZJZTUBTUACDUBCDUCUAL
+      MJBANTUAUDPQ $.
+  $}
+
+  ${
+    $( A code ` ( ( T NPair A ) + 1 ) ` is a positive integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    npaircodenn $p |- ( ( T e. NN0 /\ A e. NN0 ) -> ( ( T NPair A ) + 1 )
+        e. NN ) $=
+      ( cn0 wcel wa cnpair co c1 caddc cn npaircl nn0p1nn syl ) BCDACDEBAFGZCDN
+      HIGJDBAKNLM $.
+  $}
+
+  ${
+    $( A code ` ( ( T NPair A ) + 1 ) ` is not zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    npaircodene0 $p |- ( ( T e. NN0 /\ A e. NN0 ) -> ( ( T NPair A ) + 1 )
+        =/= 0 ) $=
+      ( cn0 wcel wa cnpair co c1 caddc npaircodenn nnne0d ) BCDACDEBAFGHIGABJK
+      $.
+  $}
+
+  ${
+    $( Two codes ` ( ( T NPair A ) + 1 ) ` are equal if and only if their
+       tags and their payloads are equal.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npaircodeeq $p |- ( ( ( T e. NN0 /\ A e. NN0 ) /\ ( U e. NN0 /\ C e.
+        NN0 ) ) -> ( ( ( T NPair A ) + 1 ) = ( ( U NPair C ) + 1 ) <-> ( T = U
+        /\ A = C ) ) ) $=
+      ( cn0 wcel wa cnpair co c1 caddc wceq npaircl adantr nn0cnd 1cnd addcan2d
+      adantl npairopth bitrd ) CEFAEFGZDEFBEFGZGZCAHIZJKIDBHIZJKILUDUELCDLABLGU
+      CUDUEJUCUDUAUDEFUBCAMNOUCUEUBUEEFUADBMROUCPQCADBST $.
+  $}
+
+  ${
+    $( The first component of a pair payload is less than the code ` ( ( T
+       NPair ( A NPair B ) ) + 1 ) ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairnestgt1 $p |- ( ( T e. NN0 /\ ( A e. NN0 /\ B e. NN0 ) ) -> A < (
+        ( T NPair ( A NPair B ) ) + 1 ) ) $=
+      ( cn0 wcel wa cnpair co c1 caddc simpr simpl syl nn0red npaircl peano2nn0
+      syl2anc cle wbr npairge1 clt npaircodegt lelttrd ) CDEZADEZBDEZFZFZAABGHZ
+      CUIGHZIJHZUHAUHUGUEUDUGKZUEUFLMNUHUIUHUGUIDEZULABOMZNUHUKUHUJDEZUKDEUHUDU
+      MUOUDUGLZUNCUIOQUJPMNUHUGAUIRSULABTMUHUDUMUIUKUASUPUNUICUBQUC $.
+  $}
+
+  ${
+    $( The second component of a pair payload is less than the code ` ( ( T
+       NPair ( A NPair B ) ) + 1 ) ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npairnestgt2 $p |- ( ( T e. NN0 /\ ( A e. NN0 /\ B e. NN0 ) ) -> B < (
+        ( T NPair ( A NPair B ) ) + 1 ) ) $=
+      ( cn0 wcel wa cnpair co c1 caddc simpr syl nn0red npaircl simpl peano2nn0
+      syl2anc cle wbr npairge2 clt npaircodegt lelttrd ) CDEZADEZBDEZFZFZBABGHZ
+      CUIGHZIJHZUHBUHUGUFUDUGKZUEUFKLMUHUIUHUGUIDEZULABNLZMUHUKUHUJDEZUKDEUHUDU
+      MUOUDUGOZUNCUINQUJPLMUHUGBUIRSULABTLUHUDUMUIUKUASUPUNUICUBQUC $.
+  $}
+
+  ${
+    $( Two codes ` ( ( T NPair ( A NPair B ) ) + 1 ) ` with pair payloads
+       are equal if and only if their tags and all components are equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    npairnesteq $p |- ( ( ( T e. NN0 /\ ( A e. NN0 /\ B e. NN0 ) ) /\ ( U
+        e. NN0 /\ ( C e. NN0 /\ D e. NN0 ) ) ) -> ( ( ( T NPair ( A NPair B ) )
+        + 1 ) = ( ( U NPair ( C NPair D ) ) + 1 ) <-> ( T = U /\ ( A = C /\ B =
+        D ) ) ) ) $=
+      ( cn0 wcel wa cnpair co c1 caddc wceq wb simpll simplr npaircl syl simprl
+      simprr npaircodeeq syl22anc npairopth syl2anc anbi2d bitrd ) EGHZAGHBGHIZ
+      IZFGHZCGHDGHIZIZIZEABJKZJKLMKFCDJKZJKLMKNZEFNZUOUPNZIZURACNBDNIZIUNUHUOGH
+      ZUKUPGHZUQUTOUHUIUMPUNUIVBUHUIUMQZABRSUJUKULTUNULVCUJUKULUAZCDRSUOUPEFUBU
+      CUNUSVAURUNUIULUSVAOVDVEABCDUDUEUFUG $.
+  $}
+
+  ${
+    $( The converse of the pairing function ` NPair ` recovers the ordered
+       pair of components.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npaircnv $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( `' NPair ` ( A NPair B )
+        ) = <. A , B >. ) $=
+      ( cn0 wcel wa cnpair co ccnv cfv cop fveq2i cxp crn wf1o wceq wf1 npairf1
+      df-ov f1f1orn ax-mp a1i opelxpi f1ocnvfv1 syl2anc eqtrid ) ACDBCDEZABFGZF
+      HZIABJZFIZUHIZUIUGUJUHABFRKUFCCLZFMZFNZUIULDUKUIOUNUFULCFPUNQULCFSTUAABCC
+      UBULUMUIFUCUDUE $.
+  $}
+
+  ${
+    $( The first component of a pair is recovered from its ` NPair ` value.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    npaircnv1st $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( 1st ` ( `' NPair ` (
+        A NPair B ) ) ) = A ) $=
+      ( cn0 wcel wa cnpair co ccnv cfv c1st cop npaircnv fveq2d op1stg eqtrd )
+      ACDBCDEZABFGFHIZJIABKZJIAPQRJABLMABCCNO $.
+  $}
+
+  ${
+    $( The second component of a pair is recovered from its ` NPair ` value.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    npaircnv2nd $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( 2nd ` ( `' NPair ` (
+        A NPair B ) ) ) = B ) $=
+      ( cn0 wcel wa cnpair co ccnv cfv c2nd cop npaircnv fveq2d op2ndg eqtrd )
+      ACDBCDEZABFGFHIZJIABKZJIBPQRJABLMABCCNO $.
+  $}
+
+  ${
+    $( The pairing function ` NPair ` is monotone in its first argument.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    npairle1 $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ C e. NN0 ) /\ A <_ C ) ->
+        ( A NPair B ) <_ ( C NPair B ) ) $=
+      ( cn0 wcel cle wbr cnpair co caddc c2 cexp npairval2 syl2anc cr nn0addcld
+      wceq nn0red leadd1d mpbid w3a wa simpl1 simpl2 cc0 nn0ge0d simpr syl22anc
+      simpl3 le2sq2 resqcld eqbrtrd breqtrrd ) ADEZBDEZCDEZUAZACFGZUBZABHIZCBJI
+      ZKLIZBJIZCBHIZFUSUTABJIZKLIZBJIZVCFUSUNUOUTVGQUNUOUPURUCZUNUOUPURUDZABMNU
+      SVFVBFGZVGVCFGUSVEOEUEVEFGVAOEVEVAFGZVJUSVEUSABVHVIPZRZUSVEVLUFUSVAUSCBUN
+      UOUPURUIZVIPRZUSURVKUQURUGUSACBUSAVHRUSCVNRUSBVIRZSTVEVAUJUHUSVFVBBUSVEVM
+      UKUSVAVOUKVPSTULUSUPUOVDVCQVNVICBMNUM $.
+  $}
+
+  ${
+    $( The pairing function ` NPair ` is monotone in its second argument.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    npairle2 $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ D e. NN0 ) /\ B <_ D ) ->
+        ( A NPair B ) <_ ( A NPair D ) ) $=
+      ( cn0 wcel w3a cle wbr cnpair caddc cexp wceq npairval2 syl2anc nn0addcld
+      co c2 nn0red resqcld cr wa simpl1 simpl2 simpl3 cc0 nn0ge0d simpr leadd2d
+      mpbid le2sq2 syl22anc le2addd eqbrtrd breqtrrd ) ADEZBDEZCDEZFZBCGHZUAZAB
+      IPZACJPZQKPZCJPZACIPZGUTVAABJPZQKPZBJPZVDGUTUOUPVAVHLUOUPUQUSUBZUOUPUQUSU
+      CZABMNUTVGBVCCUTVFUTVFUTABVIVJOZRZSUTBVJRZUTVBUTVBUTACVIUOUPUQUSUDZORZSUT
+      CVNRZUTVFTEUEVFGHVBTEVFVBGHZVGVCGHVLUTVFVKUFVOUTUSVQURUSUGZUTBCAVMVPUTAVI
+      RUHUIVFVBUJUKVRULUMUTUOUQVEVDLVIVNACMNUN $.
+  $}
+
+  ${
+    $( The pair of two zeros is zero.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    npair00 $p |- ( 0 NPair 0 ) = 0 $=
+      ( cc0 cnpair co caddc cmul cn0 wcel wceq 0nn0 npairval mp2an 00id oveq12i
+      0cn mul01i eqtri oveq1i ) AABCZAADCZSECZADCZAAFGZUBRUAHIIAAJKUASATAADTAAE
+      CASASAELLMANOPQLPP $.
+  $}
+
 
 
 $(

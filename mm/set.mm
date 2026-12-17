@@ -703445,6 +703445,46 @@ $)
       MCRXBWHWLWEXBWGWKWDBDVGVHVIVJVCVKVL $.
   $}
 
+  ${
+    $d a g p t $.
+    $( The first incompleteness theorem for PA minus ~ df-pamn :  some
+       sentence is neither provable nor refutable from it.  It follows from ~
+       godel1w , since PA minus proves Cobham's theory by ~ pamnrprzn , is
+       sound for the standard model by ~ pamnmsnd and is decidable by ~
+       pamndecex .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrgodel1 $p |- E. g e. Sentn ( -. PAmn |-n g /\ -. PAmn |-n ( FNeg `
+        g ) ) $=
+      ( cpamn vp cv cprvn wbr crzn wral cc0 csform cfv wss va csigma1n cfsh
+      wceq wa ccnfld cn0 cress co cmodn wi wal w3a vt wcel c1 cif cprimrec wrex
+      wn cfneg csentn pamnrprzn pamnss pamnmsnd adantl ax-gen 3pm3.2i pamndecex
+      pm3.2i godel1w ax-mp ) BCDZEFCGHZBIJKLZIMDZNFVHOKVHPQZBVHEFZQRSTUAVHUBFZU
+      CZMUDZUEZVEUFDKVEBUGUHIUIPCSHUFUJUKZQBADZEFULBVPUMKEFULQAUNUKVNVOVFVGVMCU
+      OUPVLMVJVKVIVHUQURUSUTUFCVAVBUFBACMVCVD $.
+  $}
+
+  ${
+    $d a g p t $.
+    $( The first incompleteness theorem for PA minus ~ df-pamn , true form:
+       some sentence true in the standard model of arithmetic is not provable
+       from PA minus.  It follows from ~ godel1wtrue with ~ pamnrprzn , ~
+       pamnmstd and ~ pamndecex .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrgodel1t $p |- E. g e. Sentn ( ( CCfld |`s NN0 ) |=n g /\ -. PAmn
+        |-n g ) $=
+      ( cpamn vp cv cprvn wbr crzn wral cc0 csform cfv wss ccnfld cn0 cress co
+      cmodn w3a vt wcel c1 cif wceq cprimrec wrex wa wn csentn pamnrprzn pamnss
+      pamnmstd 3pm3.2i pamndecex pm3.2i godel1wtrue ax-mp ) BCDZEFCGHZBIJKLZMNO
+      PZUQQFCBHZRZUQSDKUQBTUAIUBUCCNHSUDUEZUFUTADZQFBVDEFUGUFAUHUEVBVCURUSVACUI
+      UJCUKULSCUMUNSBACUOUP $.
+  $}
+
 
 $( Begin $[ set-algorithm-tools.mm $] $)
 

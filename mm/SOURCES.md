@@ -127,7 +127,7 @@ Forematics, Metamath and mmverify.py checked all 60,773 proofs. Metamath also ch
 
 ## Selected proofs from The Art of Computer Programming
 
-The [proof index](TAOCP.md) maps 14 topics in Donald Knuth’s [The Art of Computer Programming](https://www-cs-faculty.stanford.edu/~knuth/taocp.html) to the new chapter in [set.mm](set.mm), from `knprmsq` through `knsatruref`. It gives the book references, related formalizations and the hypotheses and scope of each result. OpenAI Codex wrote 125 new Metamath proofs, including supporting lemmas.
+The [proof index](TAOCP.md) maps 20 topics in Donald Knuth’s [The Art of Computer Programming](https://www-cs-faculty.stanford.edu/~knuth/taocp.html) to the chapter in [set.mm](set.mm), from `kneucrec` through `knsatruref`. It gives the book references, related formalizations and the hypotheses and scope of each result. OpenAI Codex wrote 227 Metamath proofs, including supporting lemmas. The second group adds 102 proofs and moves two existing Fibonacci lemmas (`kneucrec` and `kneucpos`) to Volume 1 for reuse in the recurrence arguments.
 
 The shared prerequisites include Thierry Arnoux’s strong recursion and Fibonacci section, Zhi Wang’s finite product argument through `hashixp` and his exponential estimate `eftle`. Their existing statements and proofs are unchanged. Forematics, Metamath and mmverify.py checked the core with the chapter included. The new proofs use six of the seven permitted set-theory axioms and add no definitions or axioms.
 

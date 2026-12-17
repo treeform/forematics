@@ -273372,6 +273372,124 @@ $)
   $}
 
   ${
+    gexprmodb.b $e |- X = ( Base ` G ) $.
+    gexprmodb.e $e |- E = ( gEx ` G ) $.
+    gexprmodb.o $e |- O = ( od ` G ) $.
+    gexprmodb.z $e |- .0. = ( 0g ` G ) $.
+    $( In a group whose exponent is a prime, an element has order equal to
+       the exponent iff it is not the identity.  Common form of Mathlib's
+       "orderOf__eq__two__iff" and the forward direction of
+       "Monoid.exponent__eq__prime__iff".  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexprmodb $p |- ( ( G e. Grp /\ E e. Prime /\ A e. X ) -> ( ( O ` A ) =
+        E <-> A =/= .0. ) ) $=
+      ( wcel cprime wceq wn c1 syl notbid syl2anc cn wb w3a cfv wne simp2 1nprm
+      wi eleq1 mtbiri con2i eqeq1 biimprcd cdvds wbr wo simp1 simp3 gexod prmnn
+      cgrp gexnnod syl3anc dvdsprime mpbid orcomd ord odeq1 bitrd df-ne bitr4di
+      impbid ) CUSKZBLKZAEKZUAZADUBZBMZAFMZNZAFUCVNVPVOOMZNZVRVNVPVTVNBOMZNZVPV
+      TUFVNVLWBVKVLVMUDZWAVLWAVLOLKUEBOLUGUHUIPVPVTWBVPVSWAVOBOUJQUKPVNVSVPVNVP
+      VSVNVOBULUMZVPVSUNZVNVKVMWDVKVLVMUOZVKVLVMUPZABCDEGHIUQRVNVLVOSKZWDWETWCV
+      NVKBSKZVMWHWFVNVLWIWCBURPWGABCDEGHIUTVABVOVBRVCVDVEVJVNVSVQVNVKVMVSVQTWFW
+      GACDEFIJGVFRQVGAFVHVI $.
+  $}
+
+  ${
+    gex2od2b.b $e |- X = ( Base ` G ) $.
+    gex2od2b.e $e |- E = ( gEx ` G ) $.
+    gex2od2b.o $e |- O = ( od ` G ) $.
+    gex2od2b.z $e |- .0. = ( 0g ` G ) $.
+    $( In a group of exponent two, the elements of order two are exactly the
+       elements other than the identity.  Ported from theorem
+       "orderOf__eq__two__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gex2od2b $p |- ( ( G e. Grp /\ E = 2 /\ A e. X ) -> ( ( O ` A ) = 2 <->
+        A =/= .0. ) ) $=
+      ( cgrp wcel c2 wceq w3a cfv wne simp2 eqeq2d cprime wb simp1 eleq1 mpbiri
+      2prm syl simp3 gexprmodb syl3anc bitr3d ) CKLZBMNZAELZOZADPZBNZUOMNAFQZUN
+      BMUOUKULUMRZSUNUKBTLZUMUPUQUAUKULUMUBUNULUSURULUSMTLUEBMTUCUDUFUKULUMUGAB
+      CDEFGHIJUHUIUJ $.
+  $}
+
+  ${
+    $d x y E $.
+    $d x y G $.
+    $d x y O $.
+    $d x y P $.
+    $d x y X $.
+    $d x y .0. $.
+    gexeqprm.b $e |- X = ( Base ` G ) $.
+    gexeqprm.e $e |- E = ( gEx ` G ) $.
+    gexeqprm.o $e |- O = ( od ` G ) $.
+    gexeqprm.z $e |- .0. = ( 0g ` G ) $.
+    $( A nontrivial group has prime exponent ` P ` iff every element other
+       than the identity has order ` P ` .  Ported from theorem
+       "Monoid.exponent__eq__prime__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gexeqprm $p |- ( ( G e. Grp /\ P e. Prime /\ 1 < ( # ` X ) ) -> ( E = P
+        <-> A. x e. X ( x =/= .0. -> ( O ` x ) = P ) ) ) $=
+      ( vy wcel c1 cfv wbr wceq wa cdvds syl cgrp cprime chash clt w3a wne wral
+      cv wi simpll1 simpll2 simplr eleq1d mpbird simpr gexprmodb syl3anc eqeq2d
+      wb bitr3d biimpd ralrimiva ex cn0 simpl1 gexcl simpl2 prmnn nnnn0d breq1d
+      cn fveq2 neeq1 fveqeq2 imbi12d cbvralvw sylib r19.21bi imp cz prmz adantr
+      iddvds eqbrtrd od1 1dvds pm2.61ne gexdvds2 syl2anc wrex cvv cbs fvexi a1i
+      simpl3 hashgt12el2 necomd gexod eqbrtrrd rexlimdva dvdseq syl22anc impbid
+      grpidcl mpd ) DUAMZBUBMZNFUCOUDPZUEZCBQZAUHZGUFZXKEOZBQZUIZAFUGZXIXJXPXIX
+      JRZXOAFXQXKFMZRZXLXNXSXMCQZXLXNXSXFCUBMZXRXTXLUSXFXGXHXJXRUJXSYAXGXFXGXHX
+      JXRUKXSCBUBXIXJXRULZUMUNXQXRUOXKCDEFGHIJKUPUQXSCBXMYBURUTVAVBVCXIXPXJXIXP
+      RZCVDMZBVDMCBSPZBCSPZXJYCXFYDXFXGXHXPVEZCDUAFHIVFTYCBYCXGBVKMXFXGXHXPVGZB
+      VHTVIYCYELUHZEOZBSPZLFUGZYCYKLFYCYIFMZRZYKGEOZBSPYIGYIGQYJYOBSYIGEVLVJYNY
+      IGUFZRZYJBBSYNYPYJBQZYCYPYRUIZLFYCXPYSLFUGXIXPUOXOYSALFXKYIQXLYPXNYRXKYIG
+      VMXKYIBEVNVOVPVQVRZVSYQBVTMZBBSPYNUUAYPYCUUAYMYCXGUUAYHBWATZWBZWBBWCTWDYN
+      YONBSYNXFYONQXFXGXHXPYMUJZDEGJKWETYNUUANBSPUUCBWFTWDWGVBYCXFUUAYEYLUSYGUU
+      BLCDBEFHIJWHWIUNYCGYIUFZLFWJZYFYCFWKMZXHGFMZUUFUUGYCFDWLHWMWNXFXGXHXPWOYC
+      XFUUHYGFDGHKXDTGFWKLWPUQYCUUEYFLFYNUUEYFYNUUERZYJBCSUUIYPYRUUIGYIYNUUEUOW
+      QYNYSUUEYTWBXEYNYJCSPZUUEYNXFYMUUJUUDYCYMUOYICDEFHIJWRWIWBWSVCWTXECBXAXBV
+      CXC $.
+  $}
+
+  ${
+    od2addnel.b $e |- X = ( Base ` G ) $.
+    od2addnel.o $e |- O = ( od ` G ) $.
+    od2addnel.z $e |- .0. = ( 0g ` G ) $.
+    od2addnel.p $e |- .+ = ( +g ` G ) $.
+    od2addnel.n $e |- N = ( invg ` G ) $.
+    $( The sum of two distinct elements of order two differs from both of
+       them and from the identity.  Ported from theorem
+       "mul__notMem__of__orderOf__eq__two" in Lean's Mathlib
+       (Mathlib.GroupTheory.Exponent).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    od2addnel $p |- ( ( ( G e. Grp /\ A e. X /\ B e. X ) /\ ( ( O ` A ) = 2
+        /\ ( O ` B ) = 2 /\ A =/= B ) ) -> -. ( A .+ B ) e. { A , B , .0. } )
+        $=
+      ( wcel c2 wceq wne c1 wb necon3bid cgrp w3a cfv wa co w3o ctp simpr2 1ne2
+      wn necomi a1i eqnetrd simpl1 simpl3 odeq1 syl2anc mpbid grpidrcan syl3anc
+      simpl2 mpbird neneqd simpr1 grpidlcan simpr3 grpinvid1 eqeq1d bitr3d 3jca
+      odeq2inv 3ioran sylibr ovex eltp sylnibr ) DUANZAGNZBGNZUBZAFUCZOPZBFUCZO
+      PZABQZUBZUDZABCUEZAPZWHBPZWHHPZUFZWHABHUGNWGWIUJZWJUJZWKUJZUBWLUJWGWMWNWO
+      WGWHAWGWHAQBHQZWGWCRQWPWGWCORVTWBWDWEUHORQWGROUIUKULZUMWGWCRBHWGVQVSWCRPB
+      HPZSVQVRVSWFUNZVQVRVSWFUOZBDFGHJKIUPUQTURWGWHABHWGVQVRVSWIWRSWSVQVRVSWFVA
+      ZWTGCDAHBILKUSUTTVBVCWGWHBWGWHBQAHQZWGWARQXBWGWAORVTWBWDWEVDZWQUMWGWARAHW
+      GVQVRWARPAHPZSWSXAADFGHJKIUPUQTURWGWHBAHWGVQVSVRWJXDSWSWTXAGCDBHAILKVEUTT
+      VBVCWGWHHWGWHHQWEVTWBWDWEVFWGWHHABWGAEUCZBPZWKABPWGVQVRVSXFWKSWSXAWTGCDEA
+      BHILKMVGUTWGXEABWGVQVRWBXEAPWSXAXCADEFGIJMVKUTVHVITVBVCVJWIWJWKVLVMWHABHA
+      BCVNVOVP $.
+  $}
+
+  ${
     $d g n p x G $.  $d g p O $.  $d g n p x P $.  $d g p x X $.
     ispgp.1 $e |- X = ( Base ` G ) $.
     ispgp.2 $e |- O = ( od ` G ) $.

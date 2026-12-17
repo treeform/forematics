@@ -403989,6 +403989,343 @@ $)
       WOVJVCVDVLBVOVTWSVEVFVGAVNVOWQWKVHVK $.
   $}
 
+  ${
+    tsmsfi.b $e |- B = ( Base ` G ) $.
+    tsmsfi.1 $e |- ( ph -> G e. CMnd ) $.
+    tsmsfi.2 $e |- ( ph -> G e. TopSp ) $.
+    tsmsfi.a $e |- ( ph -> A e. Fin ) $.
+    tsmsfi.f $e |- ( ph -> F : A --> B ) $.
+    $( A function on a finite index set sums to its finite group sum.
+       Compare ~ tsmsid .  Ported from theorem "hasSum__fintype" in Lean's
+       Mathlib (Mathlib.Topology.Algebra.InfiniteSum.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmsfi $p |- ( ph -> ( G gsum F ) e. ( G tsums F ) ) $=
+      ( cfn c0g cfv eqid cvv fvexd fdmfifsupp tsmsid ) ABCDEKELMZFSNGHIJABCDOSJ
+      IAELPQR $.
+  $}
+
+  ${
+    tsmspt.b $e |- B = ( Base ` G ) $.
+    tsmspt.z $e |- .0. = ( 0g ` G ) $.
+    tsmspt.1 $e |- ( ph -> G e. CMnd ) $.
+    tsmspt.2 $e |- ( ph -> G e. TopSp ) $.
+    tsmspt.a $e |- ( ph -> A e. V ) $.
+    tsmspt.x $e |- ( ph -> X e. A ) $.
+    tsmspt.f $e |- ( ph -> F : A --> B ) $.
+    tsmspt.s $e |- ( ph -> ( F supp .0. ) C_ { X } ) $.
+    $( A function whose support is contained in the singleton ` { X } ` sums
+       to its value at ` X ` .  Compare ~ gsumpt .  Ported from theorem
+       "hasSum__single" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmspt $p |- ( ph -> ( F ` X ) e. ( G tsums F ) ) $=
+      ( co wcel cvv a1i cgsu cfv ctsu ccmn cmnd cmnmnd syl fexd c0g fvexi ffund
+      gsumpt csn csupp cfn snfi ssfid isfsuppd tsmsid eqeltrrd ) AEDUAQGDUBEDUC
+      QABCDEFGHIJAEUDREUERKEUFUGMNOPULABCDEFHIJKLMOADSSHABCFDOMUHHSRAHEUIJUJTAB
+      CDOUKAGUMZDHUNQVAUORAGUPTPUQURUSUT $.
+  $}
+
+  ${
+    tsmssn.b $e |- B = ( Base ` G ) $.
+    tsmssn.1 $e |- ( ph -> G e. CMnd ) $.
+    tsmssn.2 $e |- ( ph -> G e. TopSp ) $.
+    tsmssn.x $e |- ( ph -> X e. V ) $.
+    tsmssn.f $e |- ( ph -> F : { X } --> B ) $.
+    $( A function on a singleton sums to its only value.  Compare ~ tsmspt .
+       Ported from theorem "hasProd__unique" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmssn $p |- ( ph -> ( F ` X ) e. ( G tsums F ) ) $=
+      ( csn cvv c0g cfv eqid wcel snex a1i syl snidg csupp co cdm suppssdm wceq
+      wss wf fdm sseqtrd tsmspt ) AFLZBCDMFDNOZGUMPHIULMQAFRSAFEQFULQJFEUATKACU
+      MUBUCZCUDZULUNUOUGACUMUESAULBCUHUOULUFKULBCUITUJUK $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $d x G $.
+    $d x X $.
+    $d x ph $.
+    $d x .0. $.
+    tsmsite.b $e |- B = ( Base ` G ) $.
+    tsmsite.z $e |- .0. = ( 0g ` G ) $.
+    tsmsite.1 $e |- ( ph -> G e. CMnd ) $.
+    tsmsite.2 $e |- ( ph -> G e. TopSp ) $.
+    tsmsite.a $e |- ( ph -> A e. V ) $.
+    tsmsite.x $e |- ( ph -> X e. A ) $.
+    tsmsite.c $e |- ( ph -> C e. B ) $.
+    tsmsite.f $e |- F = ( x e. A |-> if ( x = X , C , .0. ) ) $.
+    $( The function which is ` C ` at ` X ` and zero elsewhere sums to ` C `
+       .  Compare ~ gsummptif1n0 .  Ported from theorem "hasSum__ite__eq" in
+       Lean's Mathlib (Mathlib.Topology.Algebra.InfiniteSum.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tsmsite $p |- ( ph -> C e. ( G tsums F ) ) $=
+      ( co wcel cgsu ctsu ccmn cmnd cmnmnd syl cbs cfv eleqtrdi gsummptif1n0 cv
+      wceq cif mndidcl ifcld adantr fmptd cvv c0g a1i sniffsupp tsmsid eqeltrrd
+      fvexi ) AGFUASEGFUBSAEBFGCHIJLAGUCTGUDTZMGUEUFZOPRAEDGUGUHQKUIUJACDFGHJKL
+      MNOABCBUKZIULZEJUMZDFAVIDTVGCTAVHEJDQAVEJDTVFDGJKLUNUFUOUPRUQABEFCHURIJOJ
+      URTAJGUSLVDUTRVAVBVC $.
+  $}
+
+  ${
+    $d x G $.
+    $d x ph $.
+    $d x .0. $.
+    tsmsemp.z $e |- .0. = ( 0g ` G ) $.
+    tsmsemp.1 $e |- ( ph -> G e. CMnd ) $.
+    tsmsemp.2 $e |- ( ph -> G e. TopSp ) $.
+    $( The empty function sums to zero.  Compare ~ tsms0 .  Ported from
+       theorem "hasProd__empty" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmsemp $p |- ( ph -> .0. e. ( G tsums (/) ) ) $=
+      ( vx c0 cmpt ctsu co cvv wcel 0ex a1i tsms0 mpt0 oveq2i eleqtrdi ) ACBGHC
+      IZJKBHJKAGHBLCDEFHLMANOPTHBJGCQRS $.
+  $}
+
+  ${
+    tsmsdif.b $e |- B = ( Base ` G ) $.
+    tsmsdif.p $e |- .+ = ( +g ` G ) $.
+    tsmsdif.1 $e |- ( ph -> G e. CMnd ) $.
+    tsmsdif.2 $e |- ( ph -> G e. TopMnd ) $.
+    tsmsdif.a $e |- ( ph -> A e. V ) $.
+    tsmsdif.f $e |- ( ph -> F : A --> B ) $.
+    tsmsdif.c $e |- ( ph -> C C_ A ) $.
+    tsmsdif.x $e |- ( ph -> X e. ( G tsums ( F |` C ) ) ) $.
+    tsmsdif.y $e |- ( ph -> Y e. ( G tsums ( F |` ( A \ C ) ) ) ) $.
+    $( If the restrictions of ` F ` to ` C ` and to its complement sum to `
+       X ` and ` Y ` , then ` F ` sums to ` ( X .+ Y ) ` .  Compare ~ tsmssplit
+       .  Ported from theorem "HasProd.mul__compl" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmsdif $p |- ( ph -> ( X .+ Y ) e. ( G tsums F ) ) $=
+      ( wceq cdif cin c0 disjdif a1i cun wss undif sylib eqcomd tsmssplit ) ABC
+      DBDUAZEFGHIJKLMNOPRSDULUBUCTADBUDUEADULUFZBADBUGUMBTQDBUHUIUJUK $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y R $.
+    $d x y ph $.
+    $d x y X $.
+    $d x y Q $.
+    $d y C $.
+    $d x y .x. $.
+    tsmsmulc2.b $e |- B = ( Base ` R ) $.
+    tsmsmulc2.t $e |- .x. = ( .r ` R ) $.
+    tsmsmulc2.r $e |- ( ph -> R e. TopRing ) $.
+    tsmsmulc2.a $e |- ( ph -> A e. V ) $.
+    tsmsmulc2.c $e |- ( ( ph /\ x e. A ) -> C e. B ) $.
+    tsmsmulc2.x $e |- ( ph -> X e. ( R tsums ( x e. A |-> C ) ) ) $.
+    tsmsmulc2.y $e |- ( ph -> Q e. B ) $.
+    $( Multiplying every term of an infinite sum on the left by a constant
+       multiplies the sum, in a topological ring.  Compare ~ isummulc2 .
+       Ported from theorem "HasSum.mul__left" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmsmulc2 $p |- ( ph -> ( Q .x. X ) e. ( R tsums ( x e. A |-> ( Q .x. C
+        ) ) ) ) $=
+      ( vy co wcel cv cmpt cfv ctsu wceq crg ccmn ctrg trgring syl ringcmn ctps
+      trgtps eqid fmptd tsmscl sseldd oveq2 ovex fvmpt ccom ctopn cghm ringlghm
+      cmhm syl2anc ghmmhm ctmd ctopon trgtmd2 cnmptc cnmptid cnmpt1mulr tsmsmhm
+      tmdtopon eqidd fmptco oveq2d eleqtrd eqeltrrd ) AJRDFRUAZHSZUBZUCZFJHSZGB
+      CFEHSZUBZUDSZAJDTWDWEUEAGBCEUBZUDSDJACDWIGIKAGUFTZGUGTAGUHTZWJMGUIUJZGUKU
+      JZAWKGULTMGUMUJZNABCEDWIOWIUNUOZUPPUQRJWBWEDWCWAJFHURWCUNFJHUSUTUJAWDGWCW
+      IVAZUDSWHACDWCWIGGGVBUCZWQIJKWQUNZWRWMWNWMWNAWCGGVCSTZWCGGVESTAWJFDTWSWLQ
+      RDGHFKLVDVFGGWCVGUJARFWAGHWQWQDWRLMAGVHTZWQDVIUCTAWKWTMGVJUJGWQDWRKVOUJZA
+      RFWQWQDDXAXAQVKARWQDXAVLVMNWOPVNAWPWGGUDABRCDEWBWFWIWCOAWIVPAWCVPWAEFHURV
+      QVRVSVT $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y R $.
+    $d x y ph $.
+    $d x y X $.
+    $d x y Q $.
+    $d y C $.
+    $d x y .x. $.
+    tsmsmulc1.b $e |- B = ( Base ` R ) $.
+    tsmsmulc1.t $e |- .x. = ( .r ` R ) $.
+    tsmsmulc1.r $e |- ( ph -> R e. TopRing ) $.
+    tsmsmulc1.a $e |- ( ph -> A e. V ) $.
+    tsmsmulc1.c $e |- ( ( ph /\ x e. A ) -> C e. B ) $.
+    tsmsmulc1.x $e |- ( ph -> X e. ( R tsums ( x e. A |-> C ) ) ) $.
+    tsmsmulc1.y $e |- ( ph -> Q e. B ) $.
+    $( Multiplying every term of an infinite sum on the right by a constant
+       multiplies the sum, in a topological ring.  Compare ~ isummulc1 .
+       Ported from theorem "HasSum.mul__right" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmsmulc1 $p |- ( ph -> ( X .x. Q ) e. ( R tsums ( x e. A |-> ( C .x. Q
+        ) ) ) ) $=
+      ( vy co wcel cv cmpt cfv ctsu wceq crg ccmn ctrg trgring syl ringcmn ctps
+      trgtps eqid fmptd tsmscl sseldd oveq1 ovex fvmpt ccom ctopn cghm ringrghm
+      cmhm syl2anc ghmmhm ctmd ctopon trgtmd2 cnmptid cnmptc cnmpt1mulr tsmsmhm
+      tmdtopon eqidd fmptco oveq2d eleqtrd eqeltrrd ) AJRDRUAZFHSZUBZUCZJFHSZGB
+      CEFHSZUBZUDSZAJDTWDWEUEAGBCEUBZUDSDJACDWIGIKAGUFTZGUGTAGUHTZWJMGUIUJZGUKU
+      JZAWKGULTMGUMUJZNABCEDWIOWIUNUOZUPPUQRJWBWEDWCWAJFHURWCUNJFHUSUTUJAWDGWCW
+      IVAZUDSWHACDWCWIGGGVBUCZWQIJKWQUNZWRWMWNWMWNAWCGGVCSTZWCGGVESTAWJFDTWSWLQ
+      RDGHFKLVDVFGGWCVGUJARWAFGHWQWQDWRLMAGVHTZWQDVIUCTAWKWTMGVJUJGWQDWRKVOUJZA
+      RWQDXAVKARFWQWQDDXAXAQVLVMNWOPVNAWPWGGUDABRCDEWBWFWIWCOAWIVPAWCVPWAEFHURV
+      QVRVSVT $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y V $.
+    $d x y W $.
+    $d x y ph $.
+    $d x y X $.
+    $d x y Q $.
+    $d y C $.
+    $d x y .x. $.
+    $d x y F $.
+    $d x y K $.
+    tsmsvsca.v $e |- V = ( Base ` W ) $.
+    tsmsvsca.f $e |- F = ( Scalar ` W ) $.
+    tsmsvsca.s $e |- .x. = ( .s ` W ) $.
+    tsmsvsca.k $e |- K = ( Base ` F ) $.
+    tsmsvsca.w $e |- ( ph -> W e. TopMod ) $.
+    tsmsvsca.a $e |- ( ph -> A e. U ) $.
+    tsmsvsca.c $e |- ( ( ph /\ x e. A ) -> C e. V ) $.
+    tsmsvsca.x $e |- ( ph -> X e. ( W tsums ( x e. A |-> C ) ) ) $.
+    tsmsvsca.y $e |- ( ph -> Q e. K ) $.
+    $( Multiplying every term of an infinite sum by a fixed scalar
+       multiplies the sum, in a topological module.  Compare ~ tsmsmulc2 .
+       Ported from theorem "HasSum.const__smul" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Module).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmsvsca $p |- ( ph -> ( Q .x. X ) e. ( W tsums ( x e. A |-> ( Q .x. C
+        ) ) ) ) $=
+      ( vy cv co cmpt cfv ctsu wcel wceq cabl ccmn clmod tlmlmod lmodabl ablcmn
+      ctlm syl ctps tlmtps eqid fmptd tsmscl sseldd oveq2 ovex fvmpt ccom ctopn
+      cghm cmhm lmodvsghm syl2anc ghmmhm ctopon tlmtmd tmdtopon tlmscatps istps
+      ctmd sylib cnmptc cnmptid cnmpt1vsca tsmsmhm eqidd fmptco oveq2d eqeltrrd
+      eleqtrd ) ALUBJEUBUCZFUDZUEZUFZELFUDZKBCEDFUDZUEZUGUDZALJUHWMWNUIAKBCDUEZ
+      UGUDJLACJWRKGMAKUJUHZKUKUHAKULUHZWSAKUPUHZWTQKUMUQZKUNUQKUOUQZAXAKURUHQKU
+      SUQZRABCDJWRSWRUTVAZVBTVCUBLWKWNJWLWJLEFVDWLUTELFVEVFUQAWMKWLWRVGZUGUDWQA
+      CJWLWRKKKVHUFZXGGLMXGUTZXHXCXDXCXDAWLKKVIUDUHZWLKKVJUDUHAWTEIUHXIXBUAUBEF
+      HIJKMNOPVKVLKKWLVMUQAUBEWJFHXGHVHUFZXGKJNOXHXJUTZQAKVSUHZXGJVNUFUHAXAXLQK
+      VOUQKXGJXHMVPUQZAUBEXGXJJIXMAHURUHZXJIVNUFUHAXAXNQHKNVQUQIXJHPXKVRVTUAWAA
+      UBXGJXMWBWCRXETWDAXFWPKUGABUBCJDWKWOWRWLSAWRWEAWLWEWJDEFVDWFWGWIWH $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y G $.
+    $d x y ph $.
+    $d x y X $.
+    $d x y Q $.
+    $d y C $.
+    $d x y .x. $.
+    tsmsmulg.b $e |- B = ( Base ` G ) $.
+    tsmsmulg.t $e |- .x. = ( .g ` G ) $.
+    tsmsmulg.1 $e |- ( ph -> G e. CMnd ) $.
+    tsmsmulg.2 $e |- ( ph -> G e. TopMnd ) $.
+    tsmsmulg.a $e |- ( ph -> A e. V ) $.
+    tsmsmulg.c $e |- ( ( ph /\ x e. A ) -> C e. B ) $.
+    tsmsmulg.x $e |- ( ph -> X e. ( G tsums ( x e. A |-> C ) ) ) $.
+    tsmsmulg.y $e |- ( ph -> Q e. NN0 ) $.
+    $( Multiplying every term of an infinite sum by a fixed nonnegative
+       integer multiplies the sum, in a commutative topological monoid.
+       Compare ~ tsmsadd .  Ported from theorem "HasProd.pow" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmsmulg $p |- ( ph -> ( Q .x. X ) e. ( G tsums ( x e. A |-> ( Q .x. C
+        ) ) ) ) $=
+      ( co wcel vy cv cmpt cfv ctsu wceq ctmd ctps tmdtps syl eqid fmptd tsmscl
+      oveq2 ovex fvmpt ccom ctopn ccmn cn0 cmhm mulgmhm syl2anc tmdmulg tsmsmhm
+      sseldd ccn eqidd fmptco oveq2d eleqtrd eqeltrrd ) AJUADFUAUBZGSZUCZUDZFJG
+      SZHBCFEGSZUCZUESZAJDTVPVQUFAHBCEUCZUESDJACDWAHIKMAHUGTZHUHTNHUIUJZOABCEDW
+      APWAUKULZUMQVFUAJVNVQDVOVMJFGUNVOUKFJGUOUPUJAVPHVOWAUQZUESVTACDVOWAHHHURU
+      DZWFIJKWFUKZWGMWCMWCAHUSTFUTTZVOHHVASTMRUADGHFKLVBVCAWBWHVOWFWFVGSTNRUADG
+      HWFFWGLKVDVCOWDQVEAWEVSHUEABUACDEVNVRWAVOPAWAVHAVOVHVMEFGUNVIVJVKVL $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x R $.
+    $d x ph $.
+    $d x X $.
+    $d x Q $.
+    $d x U $.
+    $d x ./ $.
+    tsmsdivc.b $e |- B = ( Base ` R ) $.
+    tsmsdivc.d $e |- ./ = ( /r ` R ) $.
+    tsmsdivc.u $e |- U = ( Unit ` R ) $.
+    tsmsdivc.r $e |- ( ph -> R e. TopRing ) $.
+    tsmsdivc.a $e |- ( ph -> A e. V ) $.
+    tsmsdivc.c $e |- ( ( ph /\ x e. A ) -> C e. B ) $.
+    tsmsdivc.x $e |- ( ph -> X e. ( R tsums ( x e. A |-> C ) ) ) $.
+    tsmsdivc.y $e |- ( ph -> Q e. U ) $.
+    $( Dividing every term of an infinite sum by a unit divides the sum, in
+       a topological ring.  Compare ~ isumdivc .  Ported from theorem
+       "HasSum.div__const" in Lean's Mathlib
+       (Mathlib.Topology.Algebra.InfiniteSum.Ring).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsmsdivc $p |- ( ph -> ( X ./ Q ) e. ( R tsums ( x e. A |-> ( C ./ Q )
+        ) ) ) $=
+      ( wcel co cinvr cfv cmpt ctsu wceq crg ccmn ctrg trgring syl ringcmn ctps
+      cmulr trgtps eqid tsmscl sseldd dvrval syl2anc unitss unitinvcl tsmsmulc1
+      fmptd sselid cv wa adantr mpteq2dva oveq2d eleqtrrd eqeltrd ) AKGFUAZKGHU
+      BUCZUCZHUNUCZUAZHBCEGFUAZUDZUEUAZAKDTGITZVMVQUFAHBCEUDZUEUADKACDWBHJLAHUG
+      TZHUHTAHUITZWCOHUJUKZHULUKAWDHUMTOHUOUKPABCEDWBQWBUPVDUQRURSDFHVPIVNKGLVP
+      UPZNVNUPZMUSUTAVQHBCEVOVPUAZUDZUEUAVTABCDEVOHVPJKLWFOPQRAIDVODHILNVAAWCWA
+      VOITWESHIVNGNWGVBUTVEVCAVSWIHUEABCVRWHABVFCTZVGEDTWAVRWHUFQAWAWJSVHDFHVPI
+      VNEGLWFNWGMUSUTVIVJVKVL $.
+  $}
+
   $( A topological vector space is a topological module.  (Contributed by Mario
      Carneiro, 5-Oct-2015.) $)
   tvctlm $p |- ( W e. TopVec -> W e. TopMod ) $=

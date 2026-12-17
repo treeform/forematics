@@ -421530,6 +421530,350 @@ $)
   $}
 
   ${
+    $d x y $.
+    $d x y F $.
+    $d x y J $.
+    $d x y K $.
+    $d x y X $.
+    $d x y ph $.
+    htpyidne0.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    htpyidne0.f $e |- ( ph -> F e. ( J Cn K ) ) $.
+    $( Every continuous function is homotopic to itself.  Compare ~ htpyid .
+       Ported from theorem "ContinuousMap.Homotopic.refl" in Lean's Mathlib
+       (Mathlib.Topology.Homotopy.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    htpyidne0 $p |- ( ph -> ( F ( J Htpy K ) F ) =/= (/) ) $=
+      ( vx vy chtpy co cc0 c1 cicc cv cfv cmpo eqid htpyid ne0d ) ABBCDJKKHIELM
+      NKHOBPQZAHIBUACDEUARFGST $.
+  $}
+
+  ${
+    $d h x y $.
+    $d h x y F $.
+    $d h x y G $.
+    $d h x y J $.
+    $d h x y K $.
+    $d h x y X $.
+    $d h x y ph $.
+    htpycomne0.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    htpycomne0.f $e |- ( ph -> F e. ( J Cn K ) ) $.
+    htpycomne0.g $e |- ( ph -> G e. ( J Cn K ) ) $.
+    htpycomne0.n $e |- ( ph -> ( F ( J Htpy K ) G ) =/= (/) ) $.
+    $( Being homotopic is a symmetric relation on continuous functions.
+       Compare ~ htpycom .  Ported from theorem "ContinuousMap.Homotopic.symm"
+       in Lean's Mathlib (Mathlib.Topology.Homotopy.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    htpycomne0 $p |- ( ph -> ( G ( J Htpy K ) F ) =/= (/) ) $=
+      ( vh vx vy cv co wcel c0 wne c1 adantr chtpy wex sylib cc0 cicc cmin cmpo
+      n0 wa ctopon cfv ccn eqid simpr htpycom ne0d ex exlimdv mpd ) AKNZBCDEUAO
+      ZOZPZKUBZCBVAOZQRZAVBQRVDJKVBUHUCAVCVFKAVCVFAVCUIZVELMFUDSUEOLNSMNUFOUTOU
+      GZVGLMBCUTDEVHFADFUJUKPVCGTABDEULOZPVCHTACVIPVCITVHUMAVCUNUOUPUQURUS $.
+  $}
+
+  ${
+    $d u v x y $.
+    $d u v x y F $.
+    $d u v x y G $.
+    $d u v x y H $.
+    $d u v x y J $.
+    $d u v x y K $.
+    $d u v x y X $.
+    $d u v x y ph $.
+    htpyccne0.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    htpyccne0.f $e |- ( ph -> F e. ( J Cn K ) ) $.
+    htpyccne0.g $e |- ( ph -> G e. ( J Cn K ) ) $.
+    htpyccne0.k $e |- ( ph -> H e. ( J Cn K ) ) $.
+    htpyccne0.fg $e |- ( ph -> ( F ( J Htpy K ) G ) =/= (/) ) $.
+    htpyccne0.gh $e |- ( ph -> ( G ( J Htpy K ) H ) =/= (/) ) $.
+    $( Being homotopic is a transitive relation on continuous functions.
+       Compare ~ htpycc .  Ported from theorem "ContinuousMap.Homotopic.trans"
+       in Lean's Mathlib (Mathlib.Topology.Homotopy.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    htpyccne0 $p |- ( ph -> ( F ( J Htpy K ) H ) =/= (/) ) $=
+      ( vu vv vx cv co wcel ad2antrr vy chtpy wex c0 wne n0 sylib wa adantr cc0
+      c1 cicc cdiv cle wbr cmul cmin cif cmpo eqid ctopon cfv ccn simplr htpycc
+      c2 simpr ne0d ex exlimdv mpd ) ANQZBCEFUBRZRZSZNUCZBDVMRZUDUEZAVNUDUEVPLN
+      VNUFUGAVOVRNAVOVRAVOUHZOQZCDVMRZSZOUCZVRAWCVOAWAUDUEWCMOWAUFUGUIVSWBVROVS
+      WBVRVSWBUHZVQPUAGUJUKULRUAQZUKVFUMRUNUOPQZVFWEUPRZVLRWFWGUKUQRVTRURUSZWDP
+      UABCDEFVLVTWHGWHUTAEGVAVBSVOWBHTABEFVCRZSVOWBITACWISVOWBJTADWISVOWBKTAVOW
+      BVDVSWBVGVEVHVIVJVKVIVJVK $.
+  $}
+
+  ${
+    $d h x y $.
+    $d h x y F $.
+    $d h x y G $.
+    $d h x y J $.
+    $d h x y K $.
+    $d h x y L $.
+    $d h x y P $.
+    $d h x y Q $.
+    $d h x y X $.
+    $d h x y ph $.
+    htpycone0.j $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    htpycone0.f $e |- ( ph -> F e. ( J Cn K ) ) $.
+    htpycone0.g $e |- ( ph -> G e. ( J Cn K ) ) $.
+    htpycone0.p $e |- ( ph -> P e. ( K Cn L ) ) $.
+    htpycone0.q $e |- ( ph -> Q e. ( K Cn L ) ) $.
+    htpycone0.fg $e |- ( ph -> ( F ( J Htpy K ) G ) =/= (/) ) $.
+    htpycone0.pq $e |- ( ph -> ( P ( K Htpy L ) Q ) =/= (/) ) $.
+    $( Composition of continuous functions respects homotopy: if ` F ` is
+       homotopic to ` G ` and ` P ` to ` Q ` , then ` ( P o. F ) ` is homotopic
+       to ` ( Q o. G ) ` .  Compare ~ htpyco1 and ~ htpyco2 .  Ported from
+       theorem "ContinuousMap.Homotopic.comp" in Lean's Mathlib
+       (Mathlib.Topology.Homotopy.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    htpycone0 $p |- ( ph -> ( ( P o. F ) ( J Htpy L ) ( Q o. G ) ) =/= (/)
+        ) $=
+      ( vh co wcel adantr vx vy ccom ccn cnco syl2anc cv chtpy wex c0 wne sylib
+      n0 wa simpr htpyco2 ne0d ex exlimdv mpd cc0 c1 cicc cfv cmpo eqid htpyco1
+      ctopon htpyccne0 ) ABDUCZBEUCZCEUCZFHIJADFGUDRZSZBGHUDRZSZVJFHUDRZSKMDBFG
+      HUEUFAEVMSZVPVKVQSLMEBFGHUEUFAVRCVOSZVLVQSLNECFGHUEUFAQUGZDEFGUHRRZSZQUIZ
+      VJVKFHUHRZRZUJUKZAWAUJUKWCOQWAUMULAWBWFQAWBWFAWBUNZWEBVTUCWGBDEVTFGHAVNWB
+      KTAVRWBLTAVPWBMTAWBUOUPUQURUSUTAVTBCGHUHRRZSZQUIZVKVLWDRZUJUKZAWHUJUKWJPQ
+      WHUMULAWIWLQAWIWLAWIUNZWKUAUBIVAVBVCRUAUGEVDUBUGVTRVEZWMUAUBEBCVTFGHWNIWN
+      VFAFIVHVDSWIJTAVRWILTAVPWIMTAVSWINTAWIUOVGUQURUSUTVI $.
+  $}
+
+  ${
+    $d f A $.
+    $d f J $.
+    $( Every point of a topological space is joined to itself by a path.
+       Compare ~ pcoptcl .  Ported from theorem "Joined.refl" in Lean's Mathlib
+       (Mathlib.Topology.Connected.PathConnected).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pthjoinid $p |- ( ( J e. ( TopOn ` X ) /\ A e. X ) -> E. f e. ( II Cn J
+        ) ( ( f ` 0 ) = A /\ ( f ` 1 ) = A ) ) $=
+      ( ctopon cfv wcel wa cc0 c1 cicc co csn cxp cii ccn wceq cv fveq1 eqeq1d
+      wrex w3a eqid pcoptcl 3anass sylib anbi12d rspcev syl ) CDEFGADGHZIJKLAMN
+      ZOCPLZGZIUKFZAQZJUKFZAQZHZHZIBRZFZAQZJUTFZAQZHZBULUAUJUMUOUQUBUSUKCDAUKUC
+      UDUMUOUQUEUFVEURBUKULUTUKQZVBUOVDUQVFVAUNAIUTUKSTVFVCUPAJUTUKSTUGUHUI $.
+  $}
+
+  ${
+    $d f g x $.
+    $d f g x A $.
+    $d f g x B $.
+    $d f g x J $.
+    $( Being joined by a path is a symmetric relation.  Compare ~ pcorevcl .
+       Ported from theorem "Joined.symm" in Lean's Mathlib
+       (Mathlib.Topology.Connected.PathConnected).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pthjoincom $p |- ( E. f e. ( II Cn J ) ( ( f ` 0 ) = A /\ ( f ` 1 ) = B
+        ) -> E. f e. ( II Cn J ) ( ( f ` 0 ) = B /\ ( f ` 1 ) = A ) ) $=
+      ( vg vx cc0 cv cfv wceq c1 wa cii co wrex wcel eqtrd fveq1 eqeq1d anbi12d
+      ccn cicc cmin cmpt w3a pcorevcl adantr simp1d simp2d simprr simp3d simprl
+      eqid jca rspcev syl2anc rexlimiva cbvrexvw sylib ) GCHZIZAJZKUTIZBJZLZCMD
+      UANZOGEHZIZBJZKVGIZAJZLZEVFOZVABJZVCAJZLZCVFOVEVMCVFUTVFPZVELZFGKUBNKFHUC
+      NUTIUDZVFPZGVSIZBJZKVSIZAJZLZVMVRVTWAVCJZWCVAJZVQVTWFWGUEVEFUTVSDVSUMUFUG
+      ZUHVRWBWDVRWAVCBVRVTWFWGWHUIVQVBVDUJQVRWCVAAVRVTWFWGWHUKVQVBVDULQUNVLWEEV
+      SVFVGVSJZVIWBVKWDWIVHWABGVGVSRSWIVJWCAKVGVSRSTUOUPUQVLVPECVFVGUTJZVIVNVKV
+      OWJVHVABGVGUTRSWJVJVCAKVGUTRSTURUS $.
+  $}
+
+  ${
+    $d f g h $.
+    $d f g h A $.
+    $d f g h B $.
+    $d f g h C $.
+    $d f g h J $.
+    $( Being joined by a path is a transitive relation.  Compare ~ pcocn , ~
+       pco0 and ~ pco1 .  Ported from theorem "Joined.trans" in Lean's Mathlib
+       (Mathlib.Topology.Connected.PathConnected).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pthjointr $p |- ( ( E. f e. ( II Cn J ) ( ( f ` 0 ) = A /\ ( f ` 1 ) =
+        B ) /\ E. f e. ( II Cn J ) ( ( f ` 0 ) = B /\ ( f ` 1 ) = C ) ) -> E. f
+        e. ( II Cn J ) ( ( f ` 0 ) = A /\ ( f ` 1 ) = C ) ) $=
+      ( vh vg cc0 cv cfv wceq c1 wa co wrex fveq1 eqeq1d anbi12d cbvrexvw wcel
+      cii anbi2i reeanv cpco simpll simplr simprlr simprrl eqtr4d pcocn simprll
+      ccn pco0 eqtrd simprrr jca rspcev syl2anc ex rexlimivv sylbir sylbi sylib
+      pco1 ) HDIZJZAKZLVEJZBKZMZDUAEULNZOZVFBKZVHCKZMZDVKOZMZHFIZJZAKZLVRJZCKZM
+      ZFVKOZVGVNMZDVKOVQVLHGIZJZBKZLWFJZCKZMZGVKOZMZWDVPWLVLVOWKDGVKVEWFKZVMWHV
+      NWJWNVFWGBHVEWFPQWNVHWICLVEWFPQRSUBWMVJWKMZGVKODVKOWDVJWKDGVKVKUCWOWDDGVK
+      VKVEVKTZWFVKTZMZWOWDWRWOMZVEWFEUDJNZVKTHWTJZAKZLWTJZCKZMZWDWSVEWFEWPWQWOU
+      EZWPWQWOUFZWSVHBWGWRVGVIWKUGWRVJWHWJUHUIUJWSXBXDWSXAVFAWSVEWFEXFXGUMWRVGV
+      IWKUKUNWSXCWICWSVEWFEXFXGVDWRVJWHWJUOUNUPWCXEFWTVKVRWTKZVTXBWBXDXHVSXAAHV
+      RWTPQXHWAXCCLVRWTPQRUQURUSUTVAVBWCWEFDVKVRVEKZVTVGWBVNXIVSVFAHVRVEPQXIWAV
+      HCLVRVEPQRSVC $.
+  $}
+
+  ${
+    $d f g $.
+    $d f g A $.
+    $d f g B $.
+    $d f g F $.
+    $d f g J $.
+    $d f g K $.
+    $( The image of two points joined by a path under a continuous function
+       is joined by a path.  Compare ~ cnco .  Ported from theorem "Joined.map"
+       in Lean's Mathlib (Mathlib.Topology.Connected.PathConnected).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    pthjoinco $p |- ( F e. ( J Cn K ) -> ( E. f e. ( II Cn J ) ( ( f ` 0 )
+        = A /\ ( f ` 1 ) = B ) -> E. f e. ( II Cn K ) ( ( f ` 0 ) = ( F ` A )
+        /\ ( f ` 1 ) = ( F ` B ) ) ) ) $=
+      ( vg ccn co wcel cc0 cfv wceq c1 wa cii wrex syl2anc fveq1 eqeq1d cv ccom
+      simplr simpll cnco cicc cuni iiuni eqid cnf syl 0elunit a1i simprl fveq2d
+      fvco3 eqtrd 1elunit simprr jca anbi12d rspcev rexlimdva cbvrexvw imbitrdi
+      wf ex ) DEFHIJZKCUAZLZAMZNVILZBMZOZCPEHIZQKGUAZLZADLZMZNVPLZBDLZMZOZGPFHI
+      ZQZVJVRMZVLWAMZOZCWDQVHVNWECVOVHVIVOJZOZVNWEWJVNOZDVIUBZWDJZKWLLZVRMZNWLL
+      ZWAMZOZWEWKWIVHWMVHWIVNUCZVHWIVNUDVIDPEFUERWKWOWQWKWNVJDLZVRWKKNUFIZEUGZV
+      IVFZKXAJZWNWTMWKWIXCWSVIPEXAXBUHXBUIUJUKZXDWKULUMXAXBKDVIUPRWKVJADWJVKVMU
+      NUOUQWKWPVLDLZWAWKXCNXAJZWPXFMXEXGWKURUMXAXBNDVIUPRWKVLBDWJVKVMUSUOUQUTWC
+      WRGWLWDVPWLMZVSWOWBWQXHVQWNVRKVPWLSTXHVTWPWANVPWLSTVAVBRVGVCWCWHGCWDVPVIM
+      ZVSWFWBWGXIVQVJVRKVPVISTXIVTVLWANVPVISTVAVDVE $.
+  $}
+
+  ${
+    $d x y F $.
+    pcorevrev.g $e |- G = ( x e. ( 0 [,] 1 ) |-> ( F ` ( 1 - x ) ) ) $.
+    pcorevrev.h $e |- H = ( y e. ( 0 [,] 1 ) |-> ( G ` ( 1 - y ) ) ) $.
+    $( Reversing a path twice gives back the original path.  Compare ~
+       pcorevcl .  Ported from theorem "Path.symm__symm" in Lean's Mathlib
+       (Mathlib.Topology.Path).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcorevrev $p |- ( F e. ( II Cn J ) -> H = F ) $=
+      ( cii co wcel c1 cv cfv cmpt cmin wceq fveq2d syl cc ccn cicc iirev oveq2
+      cc0 fvex fvmpt elunitcn ax-1cn nncan mpan eqtrd mpteq2ia eqtri cuni iiuni
+      wfn wf eqid cnf ffn dffn5 sylib eqtr4id ) CIFUAJKZEBUELUBJZBMZCNZOZCEBVFL
+      VGPJZDNZOVIHBVFVKVHVGVFKZVKLVJPJZCNZVHVLVJVFKVKVNQVGUCAVJLAMZPJZCNVNVFDVO
+      VJQVPVMCVOVJLPUDRGVMCUFUGSVLVMVGCVLVGTKZVMVGQZVGUHLTKVQVRUILVGUJUKSRULUMU
+      NVECVFUQZCVIQVEVFFUOZCURVSCIFVFVTUPVTUSUTVFVTCVASBVFCVBVCVD $.
+  $}
+
+  ${
+    $d x Y $.
+    $d x V $.
+    pcorevpt.p $e |- P = ( ( 0 [,] 1 ) X. { Y } ) $.
+    pcorevpt.g $e |- G = ( x e. ( 0 [,] 1 ) |-> ( P ` ( 1 - x ) ) ) $.
+    $( The reverse of a constant path is the same constant path.  Compare ~
+       pcoptcl .  Ported from theorem "Path.refl__symm" in Lean's Mathlib
+       (Mathlib.Topology.Path).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcorevpt $p |- ( Y e. V -> G = P ) $=
+      ( wcel cc0 c1 cicc co cmpt cv cmin cfv wa csn wceq eqtrid cxp fveq1 ax-mp
+      simpl simpr iirev syl fvconst2g syl2anc mpteq2dva fconstmpt eqtri eqtr4di
+      ) EDHZCAIJKLZEMZBUNCAUOJANZOLZBPZMUPGUNAUOUSEUNUQUOHZQZUSURUOERUAZPZEBVBS
+      USVCSFURBVBUBUCVAUNURUOHZVCESUNUTUDVAUTVDUNUTUEUQUFUGUOEURDUHUITUJTBVBUPF
+      AUOEUKULUM $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x J $.
+    $d y G $.
+    pcorevrn.g $e |- G = ( x e. ( 0 [,] 1 ) |-> ( F ` ( 1 - x ) ) ) $.
+    $( A path and its reverse have the same range.  Compare ~ pcorevcl .
+       Ported from theorem "Path.symm__range" in Lean's Mathlib
+       (Mathlib.Topology.Path).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pcorevrn $p |- ( F e. ( II Cn J ) -> ran G = ran F ) $=
+      ( vy cii co wcel crn c1 cv cmin cfv wral wss wfn syl iirev wceq cicc cuni
+      ccn cc0 wa wf iiuni eqid cnf ffn simpr fnfvelrn syl2anc ralrimiva rnmptss
+      adantr oveq2 fveq2d fvex fvmpt cc elunitcn ax-1cn nncan mpan eqtrd fnmpti
+      eqeltrrd rgen fnfvrnss mpan2 eqssd ) BGDUCHIZCJZBJZVMKALZMHZBNZVOIZAUDKUA
+      HZOVNVOPVMVSAVTVMVPVTIZUEZBVTQZVQVTIZVSVMWCWAVMVTDUBZBUFWCBGDVTWEUGWEUHUI
+      VTWEBUJRZUPWBWAWDVMWAUKVPSRVTVQBULUMUNAVTVRVOCEUORVMWCVOVNPZWFWCFLZBNZVNI
+      ZFVTOWGWJFVTWHVTIZKWHMHZCNZWIVNWKWMKWLMHZBNZWIWKWLVTIZWMWOTWHSZAWLVRWOVTC
+      VPWLTVQWNBVPWLKMUQUREWNBUSUTRWKWNWHBWKWHVAIZWNWHTZWHVBKVAIWRWSVCKWHVDVERU
+      RVFWKWPWMVNIZWQCVTQWPWTAVTVRCVQBUSEVGVTWLCULVERVHVIFVTVNBVJVKRVL $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y H $.
+    $d x y J $.
+    $d x K $.
+    pcorevco.g $e |- G = ( x e. ( 0 [,] 1 ) |-> ( F ` ( 1 - x ) ) ) $.
+    pcorevco.m $e |- M = ( x e. ( 0 [,] 1 ) |-> ( ( H o. F ) ` ( 1 - x ) ) ) $.
+    $( The image of the reverse of a path under a continuous function is the
+       reverse of the image of the path.  Compare ~ copco .  Ported from
+       theorem "Path.map__symm" in Lean's Mathlib (Mathlib.Topology.Path).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    pcorevco $p |- ( ( F e. ( II Cn J ) /\ H e. ( J Cn K ) ) -> ( H o. G )
+        = M ) $=
+      ( vy cii ccn co wcel wa ccom cfv cmpt syl wceq cc0 c1 cicc cv cmin simpll
+      cuni iiuni eqid cnf simpr iirev ffvelcdm syl2anc a1i wfn ffn dffn5 adantl
+      wf sylib fveq2 fmptco fvco3 mpteq2dva eqtrid eqtr4d ) BKELMNZDEFLMNZOZDCP
+      AUAUBUCMZUBAUDZUEMZBQZDQZRZGVJAJVKEUGZVNJUDZDQZVOCDVJVLVKNZOZVKVQBUTZVMVK
+      NZVNVQNWAVHWBVHVIVTUFBKEVKVQUHVQUIZUJSZWAVTWCVJVTUKVLULSZVKVQVMBUMUNCAVKV
+      NRTVJHUOVIDJVQVSRTZVHVIDVQUPZWGVIVQFUGZDUTWHDEFVQWIWDWIUIUJVQWIDUQSJVQDUR
+      VAUSVRVNDVBVCVJGAVKVMDBPQZRVPIVJAVKWJVOWAWBWCWJVOTWEWFVKVQVMDBVDUNVEVFVG
+      $.
+  $}
+
+  ${
+    $d x J $.
+    $d x P $.
+    $d x X $.
+    $d x Y $.
+    pcoptpt.p $e |- P = ( ( 0 [,] 1 ) X. { Y } ) $.
+    $( The concatenation of a constant path with itself is the same constant
+       path.  Compare ~ pcopt .  Ported from theorem "Path.refl__trans__refl"
+       in Lean's Mathlib (Mathlib.Topology.Path).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pcoptpt $p |- ( ( J e. ( TopOn ` X ) /\ Y e. X ) -> ( P ( *p ` J ) P )
+        = P ) $=
+      ( vx cfv wcel wa co cc0 c1 cicc cmpt c2 cif wceq fveq1 ax-mp syl cpco cle
+      ctopon cv cdiv wbr cmul cmin cii ccn pcoptcl simp1d pcoval csn cxp simplr
+      simpllr simpr jca elii1 biimpri iihalf1 fvconst2g syl2anc eqtrid wn elii2
+      ifeq1da iihalf2 ifeq2da eqtrd eqtrdi mpteq2dva fconstmpt eqtri eqtr4di
+      ifid ) BCUCGHZDCHZIZAABUAGJZFKLMJZDNZAVTWAFWBFUDZLOUEJZUBUFZOWDUGJZAGZWGL
+      UHJZAGZPZNWCVTFAABVTAUIBUJJHKAGDQLAGDQABCDEUKULZWLUMVTFWBWKDVTWDWBHZIZWKW
+      FDDPZDWNWKWFDWJPWOWNWFWHDWJWNWFIZWHWGWBDUNUOZGZDAWQQZWHWRQEWGAWQRSWPVSWGW
+      BHZWRDQVRVSWMWFUQWPWDKWEMJHZWTWPWMWFIZXAWPWMWFVTWMWFUPWNWFURUSXAXBWDUTVAT
+      WDVBTWBDWGCVCVDVEVHWNWFWJDDWNWFVFZIZWJWIWQGZDWSWJXEQEWIAWQRSXDVSWIWBHZXED
+      QVRVSWMXCUQXDWDWELMJHZXFXDWMXCIXGXDWMXCVTWMXCUPWNXCURUSWDVGTWDVITWBDWICVC
+      VDVEVJVKWFDVQVLVMVKAWQWCEFWBDVNVOVP $.
+  $}
+
+  ${
     $d j y B $.  $d f j y J $.  $d f j y ph $.  $d f j y Y $.  $d j y K $.
     $d j y .+ $.
     om1val.o $e |- O = ( J Om1 Y ) $.

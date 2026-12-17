@@ -597555,6 +597555,194 @@ $)
       GUJCEUQRUAUFUKULUFUDUKUNABTOUFUEULUDUESACTOUBUC $.
   $}
 
+  ${
+    $d x y z $.
+    $( One step beta reduction is contained in parallel beta reduction.
+       This is the theorem beta__subset__par__beta of Nipkow's Isabelle theory
+       ParRed.  Proved with ~ lbetamin .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lbetasslpar $p |- LBeta C_ LPar $=
+      ( vx vy vz clpar cvv wcel cv clabs cfv clapp co wbr cn0 wral lparrefl syl
+      wi wa simpr syl2anc cc0 clsub w3a clbeta wss simpl lparbeta2 lparabs2 a1i
+      lparex lparapp2 jca ralrimiva ex 3jca rgen2 lbetamin mp2an ) DEFAGZHIZBGZ
+      JKUAVAUSUBIKDLZUSVADLZUTVAHIDLQZVCUSCGZJKVAVEJKDLZVEUSJKVEVAJKDLZRZCMNZQZ
+      UCZBMNAMNUDDUEUJVKABMMUSMFZVAMFZRZVBVDVJVNUSUSDLZVAVADLZVBVNVLVOVLVMUFUSO
+      PVNVMVPVLVMSVAOPUSUSVAVAUGTVDVNUSVAUHUIVNVCVIVNVCRZVHCMVQVEMFZRZVFVGVSVCV
+      EVEDLZVFVSVQVCVQVRUFVNVCSPZVSVRVTVQVRSVEOPZUSVAVEVEUKTVSVTVCVGWBWAVEVEUSV
+      AUKTULUMUNUOUPABCDEUQUR $.
+  $}
+
+  ${
+    $( If the body of an applied abstraction and the argument reduce in
+       several steps, then the application reduces in several steps to the
+       substitution of the reduced argument in the reduced body.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lbetasbeta2 $p |- ( ( A ( t* ` LBeta ) B /\ C ( t* ` LBeta ) D ) -> ( (
+        LAbs ` A ) LApp C ) ( t* ` LBeta ) ( 0 ( LSub ` B ) D ) ) $=
+      ( clbeta crtcl cfv wbr wa clabs clapp co cc0 clsub simpl syl syl2anc wcel
+      cn0 lbetascl2 lbetasabs simpr lbetasapp lbetasbeta lbetastr ) ABEFGZHZCDU
+      FHZIZAJGZCKLZBJGZDKLZUFHZUMMDBNGLZUFHZUKUOUFHUIUJULUFHZUHUNUIUGUQUGUHOZAB
+      UAPUGUHUBZUJULCDUCQUIBSRZDSRZUPUIUGUTURABTPUIUHVAUSCDTPBDUDQUKUMUOUEQ $.
+  $}
+
+  ${
+    $d w x y z $.
+    $( Parallel beta reduction is contained in beta reduction in several
+       steps.  This is the theorem par__beta__subset__beta of Nipkow's Isabelle
+       theory ParRed.  Proved with ~ lparmin .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparsslbetas $p |- LPar C_ ( t* ` LBeta ) $=
+      ( vx vy vz vw clbeta crtcl cfv cvv wcel cv wbr clabs wi wa clapp cn0 wral
+      co simpl a1i clvar cc0 clsub w3a wss fvex lvarcl syl lbetasrefl lbetasabs
+      clpar simpr lbetasapp syl2anc lbetasbeta2 jca rgen2 3jca lparmin mp2an )
+      EFGZHIAJZUAGZVCVAKZVBBJZVAKZVBLGZVELGVAKMZVFCJZDJZVAKZNZVBVIORVEVJORVAKZV
+      GVIORUBVJVEUCGRVAKZNMZDPQCPQZUDZBPQAPQUKVAUEEFUFVQABPPVBPIZVEPIZNZVDVHVPV
+      TVCPIZVDVTVRWAVRVSSVBUGUHVCUIUHVHVTVBVEUJTVPVTVOCDPPVOVIPIVJPINVLVMVNVLVF
+      VKVMVFVKSZVFVKULZVBVEVIVJUMUNVLVFVKVNWBWCVBVEVIVJUOUNUPTUQTURUQABCDVAHUSU
+      T $.
+  $}
+
+  ${
+    $( Parallel beta reduction and one step beta reduction have the same
+       reflexive-transitive closure, by ~ lbetasslpar , ~ lparsslbetas and ~
+       rtrclsub .  This is the theorem beta__star__eq__par__star of Nipkow's
+       Isabelle theory ParRed.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparsrtrcl $p |- ( t* ` LPar ) = ( t* ` LBeta ) $=
+      ( clbeta cvv wcel wrel wa clpar wss crtcl cfv w3a lbetaex lbetarel pm3.2i
+      wceq lparex lparrel lbetasslpar lparsslbetas 3pm3.2i rtrclsub ax-mp ) ABC
+      ZADZEZFBCZFDZEZAFGZFAHIZGZEZJFHIUINUDUGUKUBUCKLMUEUFOPMUHUJQRMSAFBBTUA $.
+  $}
+
+  ${
+    $d d w x y z $.
+    $d d w x y z A $.
+    $d d w x y z B $.
+    $d d w x y z C $.
+    $( The Church-Rosser theorem, the confluence of beta reduction:  two
+       terms obtained from the same term by beta reduction in several steps
+       reduce to a common term.  This is the theorem confluent__beta of
+       Nipkow's Isabelle theory ParRed, proved from the diamond property ~
+       lpardiamond of parallel reduction with ~ rtrcldiamond and ~ lparsrtrcl .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lbetacr $p |- ( ( A ( t* ` LBeta ) B /\ A ( t* ` LBeta ) C ) -> E. d e.
+        NN0 ( B ( t* ` LBeta ) d /\ C ( t* ` LBeta ) d ) ) $=
+      ( vx vy vz vw crtcl cfv wbr wa cv wex cn0 wrex clpar breqd wal syl clbeta
+      simpl wceq lparsrtrcl a1i mpbird simpr wcel wrel wi lparex lparrel pm3.2i
+      cvv lpardiamond rexex ax-gen gen2 rtrcldiamond ax-mp syl2anc exbidv mpbid
+      anbi12d lbetascl2 ancri eximi df-rex sylibr ) ABUAIJZKZACVJKZLZBDMZVJKZCV
+      NVJKZLZDNZVQDOPZVMBVNQIJZKZCVNVTKZLZDNZVRVMABVTKZACVTKZWDVMWEVKVKVLUBVMVT
+      VJABVTVJUCVMUDUEZRUFVMWFVLVKVLUGVMVTVJACWGRUFQUNUHZQUIZLZEMZFMZQKWKGMZQKL
+      ZWLHMZQKWMWOQKLZHNZUJZGSZFSESZLWEWFLWDUJWJWTWHWIUKULUMWSEFWRGWNWPHOPWQWKW
+      LWMHUOWPHOUPTUQURUMEFGHABCQUNDUSUTVAVMWCVQDVMWAVOWBVPVMVTVJBVNWGRVMVTVJCV
+      NWGRVDVBVCVRVNOUHZVQLZDNVSVQXBDVQXAVQVPXAVOVPUGCVNVETVFVGVQDOVHVIT $.
+  $}
+
+  ${
+    $d w x y z $.
+    $d w x y z A $.
+    $d w x y z B $.
+    $d w x y z C $.
+    $( Uniqueness of normal forms:  a term reduces in several steps to at
+       most one term that cannot be reduced further.  This follows from the
+       Church-Rosser theorem ~ lbetacr with ~ rtrclnf .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lbetanfuniq $p |- ( ( ( A ( t* ` LBeta ) B /\ -. B e. dom LBeta ) /\ (
+        A ( t* ` LBeta ) C /\ -. C e. dom LBeta ) ) -> B = C ) $=
+      ( vx vy vz vw clbeta cvv wcel wrel wa cv crtcl cfv wbr wal wn pm3.2i cn0
+      wex wi cdm wceq lbetaex lbetarel wrex lbetacr rexex syl gen2 rtrclnf mpan
+      ax-gen ) HIJZHKZLZDMZEMZHNOZPURFMZUTPLZUSGMZUTPVAVCUTPLZGUAZUBZFQZEQDQZLA
+      BUTPBHUCZJRLACUTPCVIJRLLBCUDUQVHUOUPUEUFSVGDEVFFVBVDGTUGVEURUSVAGUHVDGTUI
+      UJUNUKSDEFGABCHIULUM $.
+  $}
+
+  ${
+    $d y N $.
+    $( A variable is a normal form:  it does not reduce in one step.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lbetanfvar $p |- ( N e. NN0 -> -. ( LVar ` N ) e. dom LBeta ) $=
+      ( vy cn0 wcel clvar cfv cv clbeta wbr wex cdm wn wal lbetavar syl alrimiv
+      id alnex sylib wrel wb lbetarel releldmb ax-mp sylnibr ) ACDZAEFZBGZHIZBJ
+      ZUGHKDZUFUILZBMUJLUFULBUFUFULUFQUHANOPUIBRSHTUKUJUAUBBUGHUCUDUE $.
+  $}
+
+  ${
+    $d b y A $.
+    $( An abstraction reduces in one step exactly when its body does.  Hence
+       the abstraction of a normal form is a normal form.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lbetanfabs $p |- ( A e. NN0 -> ( ( LAbs ` A ) e. dom LBeta <-> A e. dom
+        LBeta ) ) $=
+      ( vy vb cn0 wcel clabs cfv clbeta wa cv wbr wex simpr wb lbetarel syl2anc
+      simpl syl ex mpd cdm wrel releldmb ax-mp sylib wceq lbetaabsinv rexlimdva
+      wrex a1i releldm exlimdv lbetacl2 lbetaabs syl3anc impbid ) ADEZAFGZHUAZE
+      ZAUSEZUQUTVAUQUTIZURBJZHKZBLZVAVBUTVEUQUTMHUBZUTVENOBURHUCUDUEVBVDVABVBVD
+      VAVBVDIZACJZHKZVCVHFGUFZIZCDUIZVAVGUQVDVLVGVBUQVBVDQUQUTQRVBVDMAVCCUGPVGV
+      KVACDVGVHDEIZVKVAVMVKIZVFVIVAVFVNOUJVNVKVIVMVKMVIVJQRAVHHUKPSUHTSULTSUQVA
+      UTUQVAIZAVCHKZBLZUTVOVAVQUQVAMVFVAVQNOBAHUCUDUEVOVPUTBVOVPUTVOVPIZVFURVCF
+      GZHKZUTVFVROUJVRUQVCDEZVPVTVRVOUQVOVPQUQVAQRVRVPWAVOVPMZAVCUMRWBAVCUNUOUR
+      VSHUKPSULTSUP $.
+  $}
+
+  ${
+    $d a b y N $.
+    $d a b y A $.
+    $( A variable applied to a term reduces in one step exactly when the
+       term does.  Hence a variable applied to a normal form is a normal form.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lbetanfvarapp $p |- ( ( N e. NN0 /\ A e. NN0 ) -> ( ( ( LVar ` N ) LApp
+        A ) e. dom LBeta <-> A e. dom LBeta ) ) $=
+      ( vy va vb cn0 wcel wa cfv clapp co clbeta cv wbr simpr lbetarel wceq syl
+      simpl ex clvar cdm wex wrel releldmb ax-mp sylib clabs cc0 clsub wrex w3o
+      wb lvarcl jca lbetaappinv wne lvarneabs syl2anc neneqd pm2.21dd rexlimdva
+      lbetavar a1i releldm 3jaod mpd exlimdv w3a lbetacl2 3jca lbetaapp2 impbid
+      wn ) BFGZAFGZHZBUAIZAJKZLUBZGZAVTGZVQWAWBVQWAHZVSCMZLNZCUCZWBWCWAWFVQWAOL
+      UDZWAWFUMPCVSLUEUFUGWCWEWBCWCWEWBWCWEHZVRDMZUHIZQZWDUIAWIUJIKQZHZDFUKZVRW
+      ILNZWDWIAJKQZHZDFUKZAEMZLNZWDVRWSJKQZHZEFUKZULZWBWHVRFGZVPHZWEHXDWHXFWEWH
+      XEVPWHVOXEWHVQVOWHWCVQWCWESZVQWASZRZVOVPSZRBUNZRWHVQVPXIVOVPOZRUOWCWEOUOV
+      RAWDDEUPRWHWNWBWRXCWHWMWBDFWHWIFGZHZWMWBXNWMHZWKWBXOWMWKXNWMOWKWLSRXOVRWJ
+      XOVOXMVRWJUQXOVQVOXOWCVQXOWHWCXOXNWHXNWMSZWHXMSZRXGRXHRXJRXOXNXMXPWHXMORW
+      IBURUSUTVATVBWHWQWBDFXNWQWBXNWQHZWOWBXRWQWOXNWQOWOWPSRXRVOWOVNXRVQVOXRWCV
+      QXRWHWCXRXNWHXNWQSXQRXGRXHRXJRWIBVCRVATVBWHXBWBEFWHWSFGHZXBWBXSXBHZWGWTWB
+      WGXTPVDXTXBWTXSXBOWTXASRAWSLVEUSTVBVFVGTVHVGTVQWBWAVQWBHZAWDLNZCUCZWAYAWB
+      YCVQWBOWGWBYCUMPCALUEUFUGYAYBWACYAYBWAYAYBHZWGVSVRWDJKZLNZWAWGYDPVDYDVPWD
+      FGZYBVIZXEHYFYDYHXEYDVPYGYBYDVQVPYDYAVQYAYBSVQWBSRZXLRYDYBYGYAYBOZAWDVJRY
+      JVKYDVOXEYDVQVOYIXJRXKRUOAWDVRVLRVSYELVEUSTVHVGTVM $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

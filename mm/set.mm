@@ -518190,6 +518190,485 @@ $)
       $.
   $}
 
+  ${
+    $d e A $.
+    $d e B $.
+    $d e E $.
+    $d e G $.
+    usgrpredgb.e $e |- E = ( Edg ` G ) $.
+    $( Two vertices are adjacent in a simple graph if and only if they are
+       different and some edge contains both.  Ported from theorem
+       "SimpleGraph.adj__iff__exists__edge" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrpredgb $p |- ( G e. USGraph -> ( { A , B } e. E <-> ( A =/= B /\ E.
+        e e. E ( A e. e /\ B e. e ) ) ) ) $=
+      ( cusgr wcel cpr wne cv wa wrex usgredgne simpr syl jca wceq eleq2 ex cfv
+      cvtx eqid usgrpredgv simpld prid1g simprd prid2g anbi12d rspcev cupgr wss
+      syl2anc simplll usgrupgr simplr simprl simpllr upgredgpr syl33anc eqeltrd
+      simprr prssd rexlimdva expimpd impbid ) EGHZABIZDHZABJZACKZHZBVKHZLZCDMZL
+      ZVGVIVPVGVILZVJVODEABFNVQVIAVHHZBVHHZLZVOVGVIOVQVRVSVQAEUBUAZHZVRVQWBBWAH
+      ZDEABWAFWAUCZUDZUEABWAUFPVQWCVSVQWBWCWEUGABWAUHPQVNVTCVHDVKVHRVLVRVMVSVKV
+      HASVKVHBSUIUJUMQTVGVJVOVIVGVJLZVNVICDWFVKDHZLZVNVIWHVNLZVHVKDWIEUKHZWGVHV
+      KULVLVMVJVHVKRWIVGWJVGVJWGVNUNEUOPWFWGVNUPZWIABVKWHVLVMUQZWHVLVMVBZVCWLWM
+      VGVJWGVNURABVKVKDEWAVKWDFUSUTWKVATVDVEVF $.
+  $}
+
+  ${
+    $d a b c E $.
+    $d a b c G $.
+    $d a b c V $.
+    usgredgn0.v $e |- V = ( Vtx ` G ) $.
+    usgredgn0.e $e |- E = ( Edg ` G ) $.
+    $( A simple graph has an edge if and only if two of its vertices are
+       adjacent.  Ported from theorem "SimpleGraph.ne__bot__iff__exists__adj"
+       in Lean's Mathlib (Mathlib.Combinatorics.SimpleGraph.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    usgredgn0 $p |- ( G e. USGraph -> ( E =/= (/) <-> E. a e. V E. b e. V {
+        a , b } e. E ) ) $=
+      ( vc cusgr wcel c0 wne cv cpr wrex wex wa wi reximdv a1i n0 usgredg simpr
+      wceq eleq1 biimpcd syl adantld mpd exlimdv biimtrid ne0i rexlimivv impbid
+      ex ) BIJZAKLZDMZEMZNZAJZECOZDCOZUQHMZAJZHPUPVCHAUAUPVEVCHUPVEVCUPVEQZURUS
+      LZVDUTUDZQZECOZDCOVCVDABCDEFGUBVFVJVBDCVFVIVAECVFVHVAVGVFVEVHVARUPVEUCVHV
+      EVAVDUTAUEUFUGUHSSUIUOUJUKVCUQRUPVAUQDECCVAUQRURCJUSCJQAUTULTUMTUN $.
+  $}
+
+  ${
+    $d n v E $.
+    $d n v G $.
+    $d n v N $.
+    $d n v V $.
+    nbusgrn0.v $e |- V = ( Vtx ` G ) $.
+    nbusgrn0.e $e |- E = ( Edg ` G ) $.
+    $( A vertex of a simple graph has a neighbor if and only if it is
+       adjacent to some vertex.  Ported from theorem
+       "SimpleGraph.nonempty__neighborSet" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nbusgrn0 $p |- ( G e. USGraph -> ( ( G NeighbVtx N ) =/= (/) <-> E. v
+        e. V { N , v } e. E ) ) $=
+      ( vn cusgr wcel cnbgr co c0 wne cv cpr crab wrex nbusgr neeq1d rabn0 wceq
+      preq2 eleq1d cbvrexvw bitri bitrdi ) CIJZCDKLZMNDHOZPZBJZHEQZMNZDAOZPZBJZ
+      AERZUHUIUMMHBCDEFGSTUNULHERURULHEUAULUQHAEUJUOUBUKUPBUJUODUCUDUEUFUG $.
+  $}
+
+  ${
+    $( The neighborhood of a vertex is never the whole vertex set, since it
+       does not contain the vertex itself.  Ported from theorem
+       "SimpleGraph.neighborSet__ne__univ" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nbgrnevtx $p |- ( N e. ( Vtx ` G ) -> ( G NeighbVtx N ) =/= ( Vtx ` G )
+        ) $=
+      ( cvtx cfv wcel cnbgr co wceq wn wne nbgrnself2 neli nelneq2 mpan2 sylibr
+      nesym ) BACDZEZQABFGZHIZSQJRBSEITBSABKLBQSMNSQPO $.
+  $}
+
+  ${
+    nbusgrinel.e $e |- E = ( Edg ` G ) $.
+    $( A vertex is a common neighbor of two vertices of a simple graph, that
+       is, it lies in both neighborhoods (Mathlib defines
+       SimpleGraph.commonNeighbors as their intersection), if and only if it is
+       adjacent to both.  Ported from theorem
+       "SimpleGraph.mem__commonNeighbors" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nbusgrinel $p |- ( G e. USGraph -> ( N e. ( ( G NeighbVtx K ) i^i ( G
+        NeighbVtx L ) ) <-> ( { K , N } e. E /\ { L , N } e. E ) ) ) $=
+      ( cnbgr co cin wcel wa cusgr elin nbusgreledg prcom eleq1i bitrdi anbi12d
+      cpr bitrid ) EBCGHZBDGHZIJEUAJZEUBJZKBLJZCESZAJZDESZAJZKEUAUBMUEUCUGUDUIU
+      EUCECSZAJUGABCEFNUJUFAECOPQUEUDEDSZAJUIABDEFNUKUHAEDOPQRT $.
+  $}
+
+  ${
+    $( The first of two vertices is not a common neighbor of them.  Ported
+       from theorem "SimpleGraph.notMem__commonNeighbors__left" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nbgrinnself1 $p |- U e/ ( ( G NeighbVtx U ) i^i ( G NeighbVtx W ) ) $=
+      ( cnbgr co cin wcel nbgrnself2 neli elinel1 mto nelir ) ABADEZBCDEZFZAOGA
+      MGAMBAHIAMNJKL $.
+  $}
+
+  ${
+    $( The second of two vertices is not a common neighbor of them.  Ported
+       from theorem "SimpleGraph.notMem__commonNeighbors__right" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nbgrinnself2 $p |- W e/ ( ( G NeighbVtx U ) i^i ( G NeighbVtx W ) ) $=
+      ( cnbgr co cin wcel nbgrnself2 neli elinel2 mto nelir ) CBADEZBCDEZFZCOGC
+      NGCNBCHICMNJKL $.
+  $}
+
+  ${
+    nbcplgrin.v $e |- V = ( Vtx ` G ) $.
+    $( The common neighbors of two vertices of a complete graph are the
+       other vertices.  Ported from theorem
+       "SimpleGraph.commonNeighbors__top__eq" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nbcplgrin $p |- ( ( G e. ComplGraph /\ U e. V /\ W e. V ) -> ( ( G
+        NeighbVtx U ) i^i ( G NeighbVtx W ) ) = ( V \ { U , W } ) ) $=
+      ( ccplgr wcel w3a cnbgr co cin csn cdif cpr wa wceq 3simpa nbcplgr 3simpb
+      syl ineq12d cun df-pr difeq2i difundi eqtri eqtr4di ) BFGZACGZDCGZHZBAIJZ
+      BDIJZKCALZMZCDLZMZKZCADNZMZUKULUOUMUQUKUHUIOULUOPUHUIUJQBACERTUKUHUJOUMUQ
+      PUHUIUJSBDCERTUAUTCUNUPUBZMURUSVACADUCUDCUNUPUEUFUG $.
+  $}
+
+  ${
+    hashnbcplgrin.v $e |- V = ( Vtx ` G ) $.
+    $( Two different vertices of a finite complete graph have two fewer
+       common neighbors than there are vertices.  Ported from theorem
+       "SimpleGraph.card__commonNeighbors__top" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashnbcplgrin $p |- ( ( G e. ComplGraph /\ V e. Fin /\ ( U e. V /\ W e.
+        V /\ U =/= W ) ) -> ( # ` ( ( G NeighbVtx U ) i^i ( G NeighbVtx W ) ) )
+        = ( ( # ` V ) - 2 ) ) $=
+      ( ccplgr wcel cfn wne w3a cnbgr co cin chash cfv cpr cdif c2 cmin wceq
+      simp1 simp31 simp32 nbcplgrin syl3anc simp2 simp3 hashdifpr syl2anc eqtrd
+      fveq2d ) BFGZCHGZACGZDCGZADIZJZJZBAKLBDKLMZNOCADPQZNOZCNORSLZURUSUTNURULU
+      NUOUSUTTULUMUQUAULUMUNUOUPUBULUMUNUOUPUCABCDEUDUEUKURUMUQVAVBTULUMUQUFULU
+      MUQUGCADUHUIUJ $.
+  $}
+
+  ${
+    $d v E $.
+    $d v G $.
+    $d v U $.
+    $d v V $.
+    usgrvd0nedgb.v $e |- V = ( Vtx ` G ) $.
+    usgrvd0nedgb.e $e |- E = ( Edg ` G ) $.
+    $( A vertex of a simple graph has degree zero if and only if it is
+       isolated, that is, adjacent to no vertex.  Compare ~ usgrvd0nedg .
+       Ported from theorem "SimpleGraph.degree__eq__zero" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrvd0nedgb $p |- ( ( G e. USGraph /\ U e. V ) -> ( ( ( VtxDeg ` G ) `
+        U ) = 0 <-> -. E. v e. V { U , v } e. E ) ) $=
+      ( cusgr wcel wa cnbgr co chash cfv cc0 wceq cvtxdg c0 cvv wb hashnbusgrvd
+      cv cpr wrex wn eqeq1d ovex hasheq0 ax-mp necon1bbid adantr bitr4id bitr3d
+      nbusgrn0 ) DHIZBEIZJZDBKLZMNZOPZBDQNNZOPBAUBUCCIAEUDZUEZUQUSVAOBDEFUAUFUQ
+      UTURRPZVCURSIUTVDTDBKUGURSUHUIUOVCVDTUPUOVBURRACDBEFGUNUJUKULUM $.
+  $}
+
+  ${
+    $d v E $.
+    $d v G $.
+    $d v U $.
+    $d v V $.
+    usgrvdgt0.v $e |- V = ( Vtx ` G ) $.
+    usgrvdgt0.e $e |- E = ( Edg ` G ) $.
+    $( A vertex of a simple graph has positive degree if and only if it is
+       adjacent to some vertex.  Ported from theorem
+       "SimpleGraph.degree__pos__iff__exists__adj" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrvdgt0 $p |- ( ( G e. USGraph /\ U e. V ) -> ( 0 < ( ( VtxDeg ` G )
+        ` U ) <-> E. v e. V { U , v } e. E ) ) $=
+      ( cusgr wcel wa cc0 cnbgr co chash cfv clt wbr cvtxdg cvv wb hashnbusgrvd
+      cv cpr wrex breq2d wne ovex hashneq0 ax-mp nbusgrn0 adantr bitrid bitr3d
+      c0 ) DHIZBEIZJZKDBLMZNOZPQZKBDROOZPQBAUBUCCIAEUDZUQUSVAKPBDEFUAUEUTURUNUF
+      ZUQVBURSIUTVCTDBLUGURSUHUIUOVCVBTUPACDBEFGUJUKULUM $.
+  $}
+
+  ${
+    $d v E $.
+    $d v G $.
+    $d v U $.
+    $d v W $.
+    usgredgvdgt0.e $e |- E = ( Edg ` G ) $.
+    $( An endpoint of an edge of a simple graph has positive degree.  Ported
+       from theorem "SimpleGraph.Adj.degree__pos__left" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgredgvdgt0 $p |- ( ( G e. USGraph /\ { U , W } e. E ) -> 0 < ( (
+        VtxDeg ` G ) ` U ) ) $=
+      ( vv cusgr wcel cpr wa cc0 cvtxdg cfv clt wbr cv cvtx wrex eqid syl2anc
+      usgrpredgv simprd simpr preq2 eleq1d rspcev simpl simpld usgrvdgt0 mpbird
+      wceq wb ) CGHZADIZBHZJZKACLMMNOZAFPZIZBHZFCQMZRZUPDVAHZUOVBUPAVAHZVCBCADV
+      AEVASZUAZUBUMUOUCUTUOFDVAURDUKUSUNBURDAUDUEUFTUPUMVDUQVBULUMUOUGUPVDVCVFU
+      HFABCVAVEEUITUJ $.
+  $}
+
+  ${
+    $d n v E $.
+    $d n v G $.
+    $d n v U $.
+    $d n v V $.
+    usgrvd1eu.v $e |- V = ( Vtx ` G ) $.
+    usgrvd1eu.e $e |- E = ( Edg ` G ) $.
+    $( A vertex of a simple graph has degree one if and only if it is
+       adjacent to exactly one vertex.  Ported from theorem
+       "SimpleGraph.degree__eq__one__iff__existsUnique__adj" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgrvd1eu $p |- ( ( G e. USGraph /\ U e. V ) -> ( ( ( VtxDeg ` G ) ` U
+        ) = 1 <-> E! v e. V { U , v } e. E ) ) $=
+      ( vn cusgr wcel wa cnbgr cfv c1 wceq cv cpr weu cvv wb chash hashnbusgrvd
+      co cvtxdg wreu eqeq1d ovex euhash1 ax-mp nbusgr eleq2d preq2 eleq1d elrab
+      crab bitrdi eubidv df-reu bitr4di adantr bitrid bitr3d ) DIJZBEJZKZDBLUCZ
+      UAMZNOZBDUDMMZNOBAPZQZCJZAEUEZVEVGVINBDEFUBUFVHVJVFJZARZVEVMVFSJVHVOTDBLU
+      GVFSAUHUIVCVOVMTVDVCVOVJEJVLKZARVMVCVNVPAVCVNVJBHPZQZCJZHEUOZJVPVCVFVTVJH
+      CDBEFGUJUKVSVLHVJEVQVJOVRVKCVQVJBULUMUNUPUQVLAEURUSUTVAVB $.
+  $}
+
+  ${
+    fusgrvdltvtx.v $e |- V = ( Vtx ` G ) $.
+    $( The degree of a vertex of a finite simple graph is less than the
+       number of vertices.  Ported from theorem
+       "SimpleGraph.degree__lt__card__verts" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fusgrvdltvtx $p |- ( ( G e. FinUSGraph /\ U e. V ) -> ( ( VtxDeg ` G )
+        ` U ) < ( # ` V ) ) $=
+      ( cfusgr wcel wa cnbgr co chash cfv cvtxdg clt cusgr wceq simpl fusgrusgr
+      syl nn0red cr simpr hashnbusgrvd syl2anc c1 cmin hashnbusgrnn0 fusgrvtxfi
+      cfn cn0 hashcl peano2rem nbfusgrlevtxm1 ltm1d lelttrd eqbrtrrd ) BEFZACFZ
+      GZBAHIJKZABLKKZCJKZMURBNFZUQUSUTOURUPVBUPUQPZBQRUPUQUAABCDUBUCURUSVAUDUEI
+      ZVAURUSABCDUFSURVATFVDTFURVAURCUHFZVAUIFURUPVEVCBCDUGRCUJRSZVAUKRVFABCDUL
+      URVAVFUMUNUO $.
+  $}
+
+  ${
+    fusgrvdltm1.v $e |- V = ( Vtx ` G ) $.
+    $( A vertex of a finite simple graph has degree less than the number of
+       vertices minus one if and only if it is not universal.  Compare ~
+       usgruvtxvdb .  Ported from theorem
+       "SimpleGraph.degree__lt__card__sub__one" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fusgrvdltm1 $p |- ( ( G e. FinUSGraph /\ U e. V ) -> ( ( ( VtxDeg ` G )
+        ` U ) < ( ( # ` V ) - 1 ) <-> -. U e. ( UnivVtx ` G ) ) ) $=
+      ( cfusgr wcel wa cvtxdg cfv chash c1 cmin co clt wbr wne cn0 syl nn0red
+      cr cuvtx wn cnbgr cusgr wceq fusgrusgr hashnbusgrvd syl2anc hashnbusgrnn0
+      simpl simpr eqeltrrd cfn fusgrvtxfi peano2rem cle nbfusgrlevtxm1 eqbrtrrd
+      hashcl leltned usgruvtxvdb necon3bbid necom bitrdi bitr4d ) BEFZACFZGZABH
+      IIZCJIZKLMZNOVKVIPZABUAIFZUBZVHVIVKVHVIVHBAUCMJIZVIQVHBUDFZVGVOVIUEVHVFVP
+      VFVGUJZBUFRVFVGUKABCDUGUHZABCDUIULSVHVJTFVKTFVHVJVHCUMFZVJQFVHVFVSVQBCDUN
+      RCUSRSVJUORVHVOVIVKUPVRABCDUQURUTVHVNVIVKPVLVHVMVIVKABCDVAVBVIVKVCVDVE $.
+  $}
+
+  ${
+    $d e E $.
+    $d e G $.
+    $d e U $.
+    $d e V $.
+    usgrvdleedg.v $e |- V = ( Vtx ` G ) $.
+    usgrvdleedg.e $e |- E = ( Edg ` G ) $.
+    $( The degree of a vertex of a simple graph is at most the number of
+       edges.  Ported from theorem "SimpleGraph.degree__le__card__edgeFinset"
+       in Lean's Mathlib (Mathlib.Combinatorics.SimpleGraph.Finite).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    usgrvdleedg $p |- ( ( G e. USGraph /\ U e. V ) -> ( ( VtxDeg ` G ) ` U
+        ) <_ ( # ` E ) ) $=
+      ( ve cusgr wcel wa cvtxdg cfv crab chash cle eqid vtxdusgrfvedg wbr cvv
+      cv wss cedg fvexi ssrab2 hashss mp2an a1i eqbrtrd ) CHIADIJZACKLZLAGTIZGB
+      MZNLZBNLZOUJAGBCDEFUJPQUMUNORZUIBSIULBUAUOBCUBFUCUKGBUDBULSUEUFUGUH $.
+  $}
+
+  ${
+    hashnbusgrinle1.v $e |- V = ( Vtx ` G ) $.
+    $( The number of common neighbors of two vertices of a simple graph is
+       at most the degree of the first vertex.  Ported from theorem
+       "SimpleGraph.card__commonNeighbors__le__degree__left" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashnbusgrinle1 $p |- ( ( G e. USGraph /\ U e. V ) -> ( # ` ( ( G
+        NeighbVtx U ) i^i ( G NeighbVtx W ) ) ) <_ ( ( VtxDeg ` G ) ` U ) ) $=
+      ( cusgr wcel wa cnbgr co cin chash cfv cvtxdg cle wbr cvv wss ovex inss1
+      hashss mp2an a1i hashnbusgrvd breqtrd ) BFGACGHZBAIJZBDIJZKZLMZUGLMZABNMM
+      OUJUKOPZUFUGQGUIUGRULBAISUGUHTUGUIQUAUBUCABCEUDUE $.
+  $}
+
+  ${
+    hashnbusgrinle2.v $e |- V = ( Vtx ` G ) $.
+    $( The number of common neighbors of two vertices of a simple graph is
+       at most the degree of the second vertex.  Ported from theorem
+       "SimpleGraph.card__commonNeighbors__le__degree__right" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashnbusgrinle2 $p |- ( ( G e. USGraph /\ W e. V ) -> ( # ` ( ( G
+        NeighbVtx U ) i^i ( G NeighbVtx W ) ) ) <_ ( ( VtxDeg ` G ) ` W ) ) $=
+      ( cusgr wcel wa cnbgr co cin chash cfv cvtxdg cle wbr cvv wss ovex inss2
+      hashss mp2an a1i hashnbusgrvd breqtrd ) BFGDCGHZBAIJZBDIJZKZLMZUHLMZDBNMM
+      OUJUKOPZUFUHQGUIUHRULBDISUGUHTUHUIQUAUBUCDBCEUDUE $.
+  $}
+
+  ${
+    hashnbfusgrinlt.v $e |- V = ( Vtx ` G ) $.
+    $( The number of common neighbors of two vertices of a finite simple
+       graph is less than the number of vertices.  Ported from theorem
+       "SimpleGraph.card__commonNeighbors__lt__card__verts" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashnbfusgrinlt $p |- ( ( G e. FinUSGraph /\ U e. V ) -> ( # ` ( ( G
+        NeighbVtx U ) i^i ( G NeighbVtx W ) ) ) < ( # ` V ) ) $=
+      ( cfusgr wcel wa cnbgr cin chash cfv cvtxdg cxr cvv ovex hashxrcl syl cfn
+      co inex1 ax-mp a1i cxnn0 simpr vtxdgelxnn0 simpl fusgrvtxfi cusgr cle wbr
+      xnn0xr fusgrusgr hashnbusgrinle1 syl2anc fusgrvdltvtx xrlelttrd ) BFGZACG
+      ZHZBAITZBDITZJZKLZABMLLZCKLZVDNGZUTVCOGVGVAVBBAIPUAVCOQUBUCUTVEUDGZVENGUT
+      USVHURUSUEZBCAEUFRVEULRUTCSGZVFNGUTURVJURUSUGZBCEUHRCSQRUTBUIGZUSVDVEUJUK
+      UTURVLVKBUMRVIABCDEUNUOABCEUPUQ $.
+  $}
+
+  ${
+    hashnbfusgrinltvd.e $e |- E = ( Edg ` G ) $.
+    $( The number of common neighbors of two adjacent vertices of a finite
+       simple graph is less than the degree of each of them.  Ported from
+       theorem "SimpleGraph.Adj.card__commonNeighbors__lt__degree" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.Finite).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashnbfusgrinltvd $p |- ( ( G e. FinUSGraph /\ { U , W } e. E ) -> ( #
+        ` ( ( G NeighbVtx U ) i^i ( G NeighbVtx W ) ) ) < ( ( VtxDeg ` G ) ` U
+        ) ) $=
+      ( cfusgr wcel cpr wa cnbgr cin chash cfv cvtxdg clt cfn wpss syl syl2anc
+      co wbr cvtx simpl cusgr fusgrusgr simpr eqid usgrpredgv simpld nbfiusgrfi
+      wn prcom eleq1i sylib wb nbusgreledg mpbird nbgrinnself2 a1i wss wi inss1
+      neli ssnelpss ax-mp hashpss wceq hashnbusgrvd breqtrd ) CFGZADHZBGZIZCAJT
+      ZCDJTZKZLMZVNLMZACNMMZOVMVNPGZVPVNQZVQVROUAVMVJACUBMZGZVTVJVLUCZVMWCDWBGZ
+      VMCUDGZVLWCWEIVMVJWFWDCUERZVJVLUFZBCADWBEWBUGZUHSUIZCAUJSVMDVNGZDVPGUKZWA
+      VMWKDAHZBGZVMVLWNWHVKWMBADULUMUNVMWFWKWNUOWGBCADEUPRUQWLVMDVPACDURVCUSVPV
+      NUTWKWLIWAVAVNVOVBVPVNDVDVESVNVPVFSVMWFWCVRVSVGWGWJACWBWIVHSVI $.
+  $}
+
+  ${
+    $d v D $.
+    $d v G $.
+    $d v U $.
+    $d v V $.
+    fusgrvtxdgodd.v $e |- V = ( Vtx ` G ) $.
+    fusgrvtxdgodd.d $e |- D = ( VtxDeg ` G ) $.
+    $( If a vertex of a finite simple graph has odd degree, then the number
+       of other vertices of odd degree is odd.  Ported from theorem
+       "SimpleGraph.odd__card__odd__degree__vertices__ne" in Lean's Mathlib
+       (Mathlib.Combinatorics.SimpleGraph.DegreeSum).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fusgrvtxdgodd $p |- ( ( G e. FinUSGraph /\ U e. V /\ -. 2 || ( D ` U )
+        ) -> -. 2 || ( # ` { v e. V | ( v =/= U /\ -. 2 || ( D ` v ) ) } ) ) $=
+      ( wcel c2 cfv cdvds wbr wn wa crab chash c1 syl wceq breq2d cfusgr w3a cv
+      wne cmin co simp1 ciedg eqid fusgrvtxdgonume caddc cz wb fusgrvtxfi rabfi
+      cn0 cfn hashcl nn0z peano2zm oddp1even cc zcnd npcan1 bitrd mpbird difrab
+      ancom df-ne anbi1i bitr4i rabbii eqtri simp2 rabsn difeq2d eqtr3id fveq2d
+      csn cdif simp3 fveq2 notbid elrab sylibr hashdifsn syl2anc eqtrd mtbird
+      jca ) DUAHZCEHZICBJZKLZMZUBZIAUCZCUDZIWQBJZKLZMZNZAEOZPJZKLIXAAEOZPJZQUEU
+      FZKLZWPXHMZIXFKLZWPWKXJWKWLWOUGZABDDUHJZEFXLUIGUJRWPXIIXGQUKUFZKLZXJWPXGU
+      LHZXIXNUMWPXFULHZXOWPXFUPHZXPWPXEUQHZXQWPEUQHZXRWPWKXSXKDEFUNRXAAEUORZXEU
+      RRXFUSRZXFUTRXGVARWPXMXFIKWPXFVBHXMXFSWPXFYAVCXFVDRTVEVFWPXDXGIKWPXDXECVS
+      ZVTZPJZXGWPXCYCPWPXCXEWQCSZAEOZVTZYCYGXAYEMZNZAEOXCXAYEAEVGYIXBAEYIYHXANX
+      BXAYHVHWRYHXAWQCVIVJVKVLVMWPYFYBXEWPWLYFYBSWKWLWOVNZAECVORVPVQVRWPXRCXEHZ
+      YDXGSXTWPWLWONYKWPWLWOYJWKWLWOWAWJXAWOACEYEWTWNYEWSWMIKWQCBWBTWCWDWEXECWF
+      WGWHTWI $.
+  $}
+
+  ${
+    $d v D $.
+    $d v G $.
+    $d v U $.
+    $d v V $.
+    fusgrvtxdgoddex.v $e |- V = ( Vtx ` G ) $.
+    fusgrvtxdgoddex.d $e |- D = ( VtxDeg ` G ) $.
+    $( If a vertex of a finite simple graph has odd degree, then some other
+       vertex has odd degree.  Ported from theorem
+       "SimpleGraph.exists__ne__odd__degree__of__exists__odd__degree" in Lean's
+       Mathlib (Mathlib.Combinatorics.SimpleGraph.DegreeSum).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fusgrvtxdgoddex $p |- ( ( G e. FinUSGraph /\ U e. V /\ -. 2 || ( D ` U
+        ) ) -> E. v e. V ( v =/= U /\ -. 2 || ( D ` v ) ) ) $=
+      ( cfusgr wcel c2 cfv cdvds wbr wn w3a cv wne c0 chash cc0 crab wrex fveq2
+      fusgrvtxdgodd wceq z0even hash0 eqtrdi breq2d mpbiri necon3bi rabn0 sylib
+      wa syl ) DHICEIJCBKLMNOZAPZCQJUQBKLMNUNZAEUAZRQZURAEUBUPJUSSKZLMZNUTABCDE
+      FGUDVBUSRUSRUEZVBJTLMUFVCVATJLVCVARSKTUSRSUCUGUHUIUJUKUOURAEULUM $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

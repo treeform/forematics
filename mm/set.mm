@@ -308513,6 +308513,242 @@ $)
   $}
 
   ${
+    $d x y R $.
+    $d x y S $.
+    $d x y T $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y $.
+    xpsfstrhm.t $e |- T = ( R Xs. S ) $.
+    xpsfstrhm.x $e |- X = ( Base ` R ) $.
+    xpsfstrhm.y $e |- Y = ( Base ` S ) $.
+    $( The projection of a binary product of rings onto its first factor is
+       a ring homomorphism.  This ports the construction "RingHom.fst" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Prod).  Compare ~ xpsfstghm .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsfstrhm $p |- ( ( R e. Ring /\ S e. Ring ) -> ( 1st |` ( X X. Y ) )
+        e. ( T RingHom R ) ) $=
+      ( crg wcel wa cfv c1st eqid cop wceq syl fvres eqtrd co vx vy cbs cur cxp
+      cmulr cres simpl simpr xpsringd xpsring1d fveq2d ringidcl opelxpd syl2anc
+      op1stg cv c2nd simprl xpsbas adantr eleqtrrd 1st2nd2 simprr oveq12d xp1st
+      xp2nd ringcl syl3anc xpsmul eqeltrd eqtr4d cgrp ringgrp xpsfstghm isrhm2d
+      cghm ) AIJZBIJZKZUAUBCUCLZCACUFLZAUFLZCUDLZMDEUEZUGZAUDLZWANWDNWGNZWBNZWC
+      NZVTBACFVRVSUHZVRVSUIZUJWKVTWDWFLZWGBUDLZOZMLZWGVTWMWOWFLZWPVTWDWOWFVTBAC
+      FWKWLUKULVTWOWEJWQWPPVTWGWNDEVTVRWGDJZWKDAWGGWHUMQZVTVSWNEJZWLEBWNHWNNUMQ
+      ZUNWOWEMRQSVTWRWTWPWGPWSXAWGWNDEUPUOSVTUAUQZWAJZUBUQZWAJZKZKZXBXDWBTZWFLZ
+      XBMLZXDMLZWCTZXBWFLZXDWFLZWCTXGXIXLXBURLZXDURLZBUFLZTZOZMLZXLXGXIXHMLZXTX
+      GXHWEJXIYAPXGXHXSWEXGXHXJXOOZXKXPOZWBTXSXGXBYBXDYCWBXGXBWEJZXBYBPXGXBWAWE
+      VTXCXEUSVTWEWAPXFVTABCIIDEFGHWKWLUTVAZVBZXBDEVCQXGXDWEJZXDYCPXGXDWAWEVTXC
+      XEVDYEVBZXDDEVCQVEXGXJXOXKXPABWBCWCXQIIDEFGHVTVRXFWKVAZVTVSXFWLVAZXGYDXJD
+      JZYFXBDEVFQZXGYDXOEJZYFXBDEVGQZXGYGXKDJZYHXDDEVFQZXGYGXPEJZYHXDDEVGQZXGVR
+      YKYOXLDJZYIYLYPDAWCXJXKGWJVHVIZXGVSYMYQXREJZYJYNYREBXQXOXPHXQNZVHVIZWJUUB
+      WIVJSZXGXLXRDEYTUUCUNVKXHWEMRQXGXHXSMUUDULSXGYSUUAXTXLPYTUUCXLXRDEUPUOSXG
+      XMXJXNXKWCXGYDXMXJPYFXBWEMRQXGYGXNXKPYHXDWEMRQVEVLVTAVMJZBVMJZWFCAVQTJVTV
+      RUUEWKAVNQVTVSUUFWLBVNQABCDEFGHVOUOVP $.
+  $}
+
+  ${
+    $d x y R $.
+    $d x y S $.
+    $d x y T $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y $.
+    xpssndrhm.t $e |- T = ( R Xs. S ) $.
+    xpssndrhm.x $e |- X = ( Base ` R ) $.
+    xpssndrhm.y $e |- Y = ( Base ` S ) $.
+    $( The projection of a binary product of rings onto its second factor is
+       a ring homomorphism.  This ports the construction "RingHom.snd" in
+       Lean's Mathlib (Mathlib.Algebra.Ring.Prod).  Compare ~ xpssndghm .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xpssndrhm $p |- ( ( R e. Ring /\ S e. Ring ) -> ( 2nd |` ( X X. Y ) )
+        e. ( T RingHom S ) ) $=
+      ( crg wcel wa cfv c2nd eqid cop wceq syl fvres eqtrd co vx vy cbs cur cxp
+      cmulr cres simpl simpr xpsringd xpsring1d fveq2d ringidcl opelxpd syl2anc
+      op2ndg cv c1st simprl xpsbas adantr eleqtrrd 1st2nd2 simprr oveq12d xp1st
+      xp2nd ringcl syl3anc xpsmul eqeltrd eqtr4d cgrp ringgrp xpssndghm isrhm2d
+      cghm ) AIJZBIJZKZUAUBCUCLZCBCUFLZBUFLZCUDLZMDEUEZUGZBUDLZWANWDNWGNZWBNZWC
+      NZVTBACFVRVSUHZVRVSUIZUJWLVTWDWFLZAUDLZWGOZMLZWGVTWMWOWFLZWPVTWDWOWFVTBAC
+      FWKWLUKULVTWOWEJWQWPPVTWNWGDEVTVRWNDJZWKDAWNGWNNUMQZVTVSWGEJZWLEBWGHWHUMQ
+      ZUNWOWEMRQSVTWRWTWPWGPWSXAWNWGDEUPUOSVTUAUQZWAJZUBUQZWAJZKZKZXBXDWBTZWFLZ
+      XBMLZXDMLZWCTZXBWFLZXDWFLZWCTXGXIXBURLZXDURLZAUFLZTZXLOZMLZXLXGXIXHMLZXTX
+      GXHWEJXIYAPXGXHXSWEXGXHXOXJOZXPXKOZWBTXSXGXBYBXDYCWBXGXBWEJZXBYBPXGXBWAWE
+      VTXCXEUSVTWEWAPXFVTABCIIDEFGHWKWLUTVAZVBZXBDEVCQXGXDWEJZXDYCPXGXDWAWEVTXC
+      XEVDYEVBZXDDEVCQVEXGXOXJXPXKABWBCXQWCIIDEFGHVTVRXFWKVAZVTVSXFWLVAZXGYDXOD
+      JZYFXBDEVFQZXGYDXJEJZYFXBDEVGQZXGYGXPDJZYHXDDEVFQZXGYGXKEJZYHXDDEVGQZXGVR
+      YKYOXRDJZYIYLYPDAXQXOXPGXQNZVHVIZXGVSYMYQXLEJZYJYNYREBWCXJXKHWJVHVIZYTWJW
+      IVJSZXGXRXLDEUUAUUCUNVKXHWEMRQXGXHXSMUUDULSXGYSUUBXTXLPUUAUUCXRXLDEUPUOSX
+      GXMXJXNXKWCXGYDXMXJPYFXBWEMRQXGYGXNXKPYHXDWEMRQVEVLVTAVMJZBVMJZWFCBVQTJVT
+      VRUUEWKAVNQVTVSUUFWLBVNQABCDEFGHVOUOVP $.
+  $}
+
+  ${
+    $d u v x B $.
+    $d u v x F $.
+    $d u v x G $.
+    $d u v x R $.
+    $d u v x S $.
+    $d u v x T $.
+    $d u v x U $.
+    $d u v x X $.
+    $d u v x Y $.
+    $d u v x $.
+    xpsprdrhm.t $e |- T = ( R Xs. S ) $.
+    xpsprdrhm.x $e |- X = ( Base ` R ) $.
+    xpsprdrhm.y $e |- Y = ( Base ` S ) $.
+    xpsprdrhm.b $e |- B = ( Base ` U ) $.
+    $( Two ring homomorphisms with a common domain combine into a ring
+       homomorphism into the binary product, mapping ` x ` to the pair of its
+       images.  This ports the construction "RingHom.prod" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.Prod).  Compare ~ xpsprdghm .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpsprdrhm $p |- ( ( F e. ( U RingHom R ) /\ G e. ( U RingHom S ) ) -> (
+        x e. B |-> <. ( F ` x ) , ( G ` x ) >. ) e. ( U RingHom T ) ) $=
+      ( co wcel cfv eqid syl cvv vu vv crh wa cmulr cur cv cop cmpt crg rhmrcl1
+      simpl rhmrcl2 simpr xpsringd wceq fveq2d opeq12d ringidcl opex a1i fvmptd
+      eqidd xpsring1d eqtr4d adantr simprl simprr ringcl syl3anc rhmmul oveq12d
+      rhm1 eqtrd wf rhmf ffvelcdmd xpsmul cghm rhmghm xpsprdghm syl2an isrhm2d
+      ) GFCUCOPZHFDUCOPZUDZUAUBBFEFUEQZEUEQZFUFQZABAUGZGQZWJHQZUHZUIZEUFQZNWIRZ
+      WORWGRZWHRZWFWDFUJPZWDWEULZFCGUKSZWFDCEKWFWDCUJPZWTFCGUMSZWFWEDUJPZWDWEUN
+      ZFDHUMSZUOWFWIWNQZCUFQZDUFQZUHZWOWFXGWIGQZWIHQZUHZXJWFAWIWMXMBWNTWFWNVCWF
+      WJWIUPZUDZWKXKWLXLXOWJWIGWFXNUNZUQXOWJWIHXPUQURWFWSWIBPXABFWINWPUSSXMTPWF
+      XKXLUTVAVBWFXKXHXLXIWFWDXKXHUPWTFCWIGXHWPXHRVMSWFWEXLXIUPXEFDWIHXIWPXIRVM
+      SURVNWFDCEKXCXFVDVEWFUAUGZBPZUBUGZBPZUDZUDZXQXSWGOZWNQZXQGQZXSGQZCUEQZOZX
+      QHQZXSHQZDUEQZOZUHZXQWNQZXSWNQZWHOZYBYDYCGQZYCHQZUHZYMYBAYCWMYSBWNTYBWNVC
+      ZYBWJYCUPZUDZWKYQWLYRUUBWJYCGYBUUAUNZUQUUBWJYCHUUCUQURYBWSXRXTYCBPWFWSYAX
+      AVFWFXRXTVGZWFXRXTVHZBFWGXQXSNWQVIVJYSTPYBYQYRUTVAVBYBYQYHYRYLYBWDXRXTYQY
+      HUPWFWDYAWTVFZUUDUUEXQXSFCWGYGGBNWQYGRZVKVJYBWEXRXTYRYLUPWFWEYAXEVFZUUDUU
+      EXQXSFDWGYKHBNWQYKRZVKVJURVNYBYPYEYIUHZYFYJUHZWHOYMYBYNUUJYOUUKWHYBAXQWMU
+      UJBWNTYTYBWJXQUPZUDZWKYEWLYIUUMWJXQGYBUULUNZUQUUMWJXQHUUNUQURUUDUUJTPYBYE
+      YIUTVAVBYBAXSWMUUKBWNTYTYBWJXSUPZUDZWKYFWLYJUUPWJXSGYBUUOUNZUQUUPWJXSHUUQ
+      UQURUUEUUKTPYBYFYJUTVAVBVLYBYEYIYFYJCDWHEYGYKUJUJIJKLMWFXBYAXCVFZWFXDYAXF
+      VFZYBBIXQGYBWDBIGVOUUFBIFCGNLVPSZUUDVQZYBBJXQHYBWEBJHVOUUHBJFDHNMVPSZUUDV
+      QZYBBIXSGUUTUUEVQZYBBJXSHUVBUUEVQZYBXBYEIPYFIPYHIPUURUVAUVDICYGYEYFLUUGVI
+      VJYBXDYIJPYJJPYLJPUUSUVCUVEJDYKYIYJMUUIVIVJUUGUUIWRVRVNVEWDGFCVSOPHFDVSOP
+      WNFEVSOPWEFCGVTFDHVTABCDEFGHIJKLMNWAWBWC $.
+  $}
+
+  ${
+    $d x y R $.
+    $d x y S $.
+    $d x y T $.
+    $d x y $.
+    xpscrng.t $e |- T = ( R Xs. S ) $.
+    $( The binary product of commutative rings is a commutative ring.
+       Compare ~ xpsringd and ~ xpscmn .  Ported from theorem
+       "Prod.instCommRing" in Lean's Mathlib (Mathlib.Algebra.Ring.Prod).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xpscrng $p |- ( ( R e. CRing /\ S e. CRing ) -> T e. CRing ) $=
+      ( vx vy ccrg wcel wa crg cmulr cfv co wceq cop eqid adantr ringcl syl3anc
+      syl cbs wral simpl crngringd simpr xpsringd c1st c2nd cxp simprl eleqtrrd
+      cv xpsbas 1st2nd2 simprr oveq12d xp1st xp2nd xpsmul eqtrd crngcom opeq12d
+      eqtr4d ralrimivva iscrng2 sylanbrc ) AGHZBGHZIZCJHEULZFULZCKLZMZVKVJVLMZN
+      ZFCUALZUBEVPUBCGHVIBACDVIAVGVHUCZUDZVIBVGVHUEZUDZUFVIVOEFVPVPVIVJVPHZVKVP
+      HZIZIZVMVKUGLZVJUGLZAKLZMZVKUHLZVJUHLZBKLZMZOZVNWDVMWFWEWGMZWJWIWKMZOZWMW
+      DVMWFWJOZWEWIOZVLMWPWDVJWQVKWRVLWDVJAUALZBUALZUIZHZVJWQNWDVJVPXAVIWAWBUJV
+      IXAVPNWCVIABCJJWSWTDWSPZWTPZVRVTUMQZUKZVJWSWTUNTZWDVKXAHZVKWRNWDVKVPXAVIW
+      AWBUOXEUKZVKWSWTUNTZUPWDWFWJWEWIABVLCWGWKJJWSWTDXCXDVIAJHZWCVRQZVIBJHZWCV
+      TQZWDXBWFWSHZXFVJWSWTUQTZWDXBWJWTHZXFVJWSWTURTZWDXHWEWSHZXIVKWSWTUQTZWDXH
+      WIWTHZXIVKWSWTURTZWDXKXOXSWNWSHXLXPXTWSAWGWFWEXCWGPZRSWDXMXQYAWOWTHXNXRYB
+      WTBWKWJWIXDWKPZRSYCYDVLPZUSUTWDWNWHWOWLWDVGXOXSWNWHNVIVGWCVQQXPXTWSAWGWFW
+      EXCYCVASWDVHXQYAWOWLNVIVHWCVSQXRYBWTBWKWJWIXDYDVASVBUTWDVNWRWQVLMWMWDVKWR
+      VJWQVLXJXGUPWDWEWIWFWJABVLCWGWKJJWSWTDXCXDXLXNXTYBXPXRWDXKXSXOWHWSHXLXTXP
+      WSAWGWEWFXCYCRSWDXMYAXQWLWTHXNYBXRWTBWKWIWJXDYDRSYCYDYEUSUTVCVDEFVPCVLVPP
+      YEVEVF $.
+  $}
+
+  ${
+    xpsunit.t $e |- T = ( R Xs. S ) $.
+    xpsunit.x $e |- X = ( Base ` R ) $.
+    xpsunit.y $e |- Y = ( Base ` S ) $.
+    xpsunit.r $e |- ( ph -> R e. Ring ) $.
+    xpsunit.s $e |- ( ph -> S e. Ring ) $.
+    xpsunit.a $e |- ( ph -> A e. X ) $.
+    xpsunit.b $e |- ( ph -> B e. Y ) $.
+    $( An element of a binary product of rings is a unit exactly when both
+       of its components are units.  Compare ~ xpsring1d .  Ported from theorem
+       "Prod.isUnit__iff" in Lean's Mathlib (Mathlib.Algebra.Group.Prod).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    xpsunit $p |- ( ph -> ( <. A , B >. e. ( Unit ` T ) <-> ( A e. ( Unit `
+        R ) /\ B e. ( Unit ` S ) ) ) ) $=
+      ( cfv wcel wceq syl2anc eqid cop cui wa c1st cxp opelxpd fvres syl op1stg
+      cres eqtrd adantr crh co crg xpsfstrhm elrhmunit sylan eqeltrrd xpssndrhm
+      c2nd op2ndg jca ex cur wbr coppr cinvr cmulr cbs xpsbas eleqtrd ringinvcl
+      simprl simprr dvdsrmul unitlinv ringidcl eqeltrd xpsmul opeq12d xpsring1d
+      eqtr4d breqtrd opprbas opprmul breqtrdi unitrinv isunit sylanbrc impbid
+      cdsr ) ABCUAZFUBPZQZBDUBPZQZCEUBPZQZUCZAWOWTAWOUCZWQWSXAWMUDGHUEZUJZPZBWP
+      AXDBRWOAXDWMUDPZBAWMXBQZXDXERABCGHNOUFZWMXBUDUGUHABGQZCHQZXEBRNOBCGHUISUK
+      ULAXCFDUMUNQZWOXDWPQADUOQZEUOQZXJLMDEFGHIJKUPSWMFDXCUQURUSXAWMVAXBUJZPZCW
+      RAXNCRWOAXNWMVAPZCAXFXNXORXGWMXBVAUGUHAXHXIXOCRNOBCGHVBSUKULAXMFEUMUNQZWO
+      XNWRQAXKXLXPLMDEFGHIJKUTSWMFEXMUQURUSVCVDAWTWOAWTUCZWMFVEPZFWLPZVFWMXRFVG
+      PZWLPZVFWOXQWMBDVHPZPZCEVHPZPZUAZWMFVIPZUNZXRXSXQWMFVJPZQZYFYIQZWMYHXSVFX
+      QWMXBYIXQBCGHAXHWTNULZAXIWTOULZUFXQDEFUOUOGHIJKAXKWTLULZAXLWTMULZVKZVLZXQ
+      YFXBYIXQYCYEGHXQXKWQYCGQYNAWQWSVNZGDWPYBBWPTZYBTZJVMSZXQXLWSYEHQYOAWQWSVO
+      ZHEWRYDCWRTZYDTZKVMSZUFYPVLZYIXSFYGWMYFYITZXSTZYGTZVPSXQYHDVEPZEVEPZUAZXR
+      XQYHYCBDVIPZUNZYECEVIPZUNZUAUULXQYCYEBCDEYGFUUMUUOUOUOGHIJKYNYOUUAUUEYLYM
+      XQUUNUUJGXQXKWQUUNUUJRYNYRDUUMWPUUJYBBYSYTUUMTZUUJTZVQSZXQXKUUJGQYNGDUUJJ
+      UURVRUHZVSXQUUPUUKHXQXLWSUUPUUKRYOUUBEUUOWRUUKYDCUUCUUDUUOTZUUKTZVQSZXQXL
+      UUKHQYOHEUUKKUVBVRUHZVSUUQUVAUUIVTXQUUNUUJUUPUUKUUSUVCWAUKXQEDFIYNYOWBZWC
+      WDXQWMWMYFYGUNZXRYAXQWMYFWMXTVIPZUNZUVFYAXQYJYKWMUVHYAVFYQUUFYIYAXTUVGWMY
+      FYIFXTXTTZUUGWEYATZUVGTZVPSYIFUVGYGXTYFWMUUGUUIUVIUVKWFWGXQUVFUULXRXQUVFB
+      YCUUMUNZCYEUUOUNZUAUULXQBCYCYEDEYGFUUMUUOUOUOGHIJKYNYOYLYMUUAUUEXQUVLUUJG
+      XQXKWQUVLUUJRYNYRDUUMWPUUJYBBYSYTUUQUURWHSZUUTVSXQUVMUUKHXQXLWSUVMUUKRYOU
+      UBEUUOWRUUKYDCUUCUUDUVAUVBWHSZUVDVSUUQUVAUUIVTXQUVLUUJUVMUUKUVNUVOWAUKUVE
+      WCWDXSFXTWNXRYAWMWNTXRTUUHUVIUVJWIWJVDWK $.
+  $}
+
+  ${
+    xpsndomn.t $e |- T = ( R Xs. S ) $.
+    $( The binary product of two nonzero rings is not a domain: the pair of
+       unity and zero and the pair of zero and unity are nonzero with product
+       zero.  Ported from theorem "false__of__nontrivial__of__product__domain"
+       in Lean's Mathlib (Mathlib.Algebra.Ring.Prod).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    xpsndomn $p |- ( ( R e. NzRing /\ S e. NzRing ) -> -. T e. Domn ) $=
+      ( wcel wa cfv c0g cop cmulr wceq crg cbs eqid syl simpr syl2anc wne mpd
+      co cnzr cur cdomn wn simpl nzrring ringidcl ring0cl ringrz eqeltrd ringlz
+      xpsmul opeq12d eqtrd cmnd ringmnd xpsmnd0 eqtr4d cxp opelxpd xpsbas nzrnz
+      eleqtrd wb opthg biimpd syl6 necon3d neeqtrrd adantr domnmuln0 syl3anc ex
+      jca necon2bd ) AUAEZBUAEZFZAUBGZBHGZIZAHGZBUBGZIZCJGZTZCHGZKCUCEZUDVRWFWB
+      VTIZWGVRWFVSWBAJGZTZVTWCBJGZTZIWIVRVSVTWBWCABWECWJWLLLAMGZBMGZDWNNZWONZVR
+      VPALEZVPVQUEZAUFOZVRVQBLEZVPVQPZBUFOZVRWRVSWNEZWTWNAVSWPVSNZUGOZVRXAVTWOE
+      ZXCWOBVTWQVTNZUHOZVRWRWBWNEZWTWNAWBWPWBNZUHOZVRXAWCWOEZXCWOBWCWQWCNZUGOZV
+      RWKWBWNVRWRXDWKWBKWTXFWNAWJVSWBWPWJNZXKUIQZXLUJVRWMVTWOVRXAXMWMVTKXCXOWOB
+      WLWCVTWQWLNZXHUKQZXIUJXPXRWENZULVRWKWBWMVTXQXSUMUNVRAUOEZBUOEZWGWIKVRWRYA
+      WTAUPOVRXAYBXCBUPOABCDUQQZURVRWHWFWGVRWHWFWGRZVRWHFWHWACMGZEZWAWGRZFZWDYE
+      EZWDWGRZFZYDVRWHPVRYHWHVRYFYGVRWAWNWOUSZYEVRVSVTWNWOXFXIUTVRABCLLWNWODWPW
+      QWTXCVAZVCVRWAWIWGVRVSWBRZWAWIRVRVPYNWSAVSWBXEXKVBOVRWAWIVSWBVRWAWIKZVSWB
+      KZVTVTKZFZYPVRYOYRVRXDXGYOYRVDXFXIVSVTWBVTWNWOVEQVFYPYQUEVGVHSYCVIVNVJVRY
+      KWHVRYIYJVRWDYLYEVRWBWCWNWOXLXOUTYMVCVRWDWIWGVRWCVTRZWDWIRVRVQYSXBBWCVTXN
+      XHVBOVRWDWIWCVTVRWDWIKZWBWBKZWCVTKZFZUUBVRYTUUCVRXJXMYTUUCVDXLXOWBWCWBVTW
+      NWOVEQVFUUAUUBPVGVHSYCVIVNVJYECWEWAWDWGYENXTWGNVKVLVMVOS $.
+  $}
+
+  ${
     $d .0. a b $.
     $( The equivalence between the right conjuncts in the right hand sides of
        ~ isdomn and ~ isdomn2 , in predicate calculus form.  (Contributed by

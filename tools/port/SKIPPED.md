@@ -2059,6 +2059,67 @@ Ported in `agent_parity.py` (anchor `n2dvdsexpbd`). Even is `2 || N`, odd is
 | `Int.two_mul_ediv_two_add_one_of_odd` | exists in a mathbox | `oddfl` |
 | `Int.four_dvd_add_or_sub_of_odd`, `Int.even_sign_iff`, `Int.sq_emod_four`, `Nat.add_one_lt_of_even`, `neg_one_pow_eq_pow_mod_two` | open | 15 to 40 steps each. |
 
+## Symmetric matrices and matrix times vector (`Mathlib.LinearAlgebra.Matrix.Symmetric`, `Data.Matrix.Mul`)
+
+Ported in `agent_mat4.py` (anchor `mattposf1`) and `agent_mat4b.py` (anchor
+`mavmul0g`). Symmetric is `tpos M = M`; `mulVec` is the square case only.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Matrix.IsSymm.ext_iff`, `isSymm_zero`, `isSymm_one`, `isSymm_diagonal`, `one_mulVec`, `mulVec_mulVec`, `mul_add`, `smul_mul`, `det_fin_two` | exists | `tpossym`, `mattpos0`, `mattpos1`, `dmattpos`, `1mavmul`, `mavmulass`, `mamudi`, `mamuvs1`, `m2detleib` |
+| `Matrix.mulVec_neg`, `mulVec_sub`, `mulVec_smul`, `smul_mulVec`, `isSymm_smul_iff` | open | Same pattern as `mavmuldi`, about 60 steps each. |
+| `Matrix.IsSymm.pow` | hard | Induction. |
+| `IsSymm.map`, `submatrix`, `fromBlocks` | blocked | No matching constructions. |
+
+## Normed rings and algebra maps (`Mathlib.Analysis.Normed.Ring.Basic`, `Normed.Module.Basic`)
+
+Ported in `agent_nlm2.py` (anchor `nlmdsdir`), `agent_nlm2g.py` (anchor
+`nmleadd`), `agent_nlm2c.py` (anchor `ncvs1`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `norm_add_le_of_le`, `norm_sub_le_of_le`, `norm_le_insert`, `norm_nsmul_le`, `norm_sub_eq_zero_iff`, `norm_sub_norm_le`, `norm_smul_of_nonneg`, `norm_smul_inv_norm` | exists | `nmtrile`, `nmmtrile`, `nmlesub2`, `nmmulgle`, `nmsubeq0`, `nmrtri`, `ncvsge0`, `ncvs1` |
+| `norm_smul_le`, `norm_mul_le`, `norm_pow_le` | covered | Weaker than `nmvs`, `nmmul`, `nmexp`. |
+| `norm_zsmul`, `norm_natCast` | exists in a mathbox | `nmmulg`, `zrhnm` |
+| `norm_add_sub_norm_sub_le_two_mul_min` | open | Minimum written with `if`, over 40 steps. |
+| `dist_inv_inv₀`, `norm_commutator_sub_one_le` | hard | About 65 steps. |
+
+## Rational numbers and irrationals (`Mathlib.Data.Rat.Lemmas`, `Algebra.Order.Ring.Unbundled.Rat`, `NumberTheory.Real.Irrational`)
+
+Ported in `agent_qnum.py` (anchor `posqsqznn`) and `agent_qirr.py` (anchor
+`sqrt2irr`). Irrational is membership in `( RR \ QQ )`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Rat.num_pos`, `num_div_den`, `mul_den_eq_num`, `den_eq_one_iff`, `mul_self_num`, `exists_rat_btwn`, `irrational_sqrt_two`, `Irrational.add_ratCast`, `mul_ratCast` | exists | `qnumgt0`, `qeqnumdivden`, `qmuldeneqnum`, `qden1elz`, `numsq`, `qbtwnre`, `sqrt2irr0`, `irradd`, `irrmul` |
+| `Rat.num_neg_eq_neg_num`, `Rat.num_intCast` | exists in a mathbox | `numdenneg`, `znumd`, `zdend` |
+| `Rat.num_eq_zero`, `num_nonneg`, `den_pos` | naming | Declared in Lean core, not Mathlib. |
+| `Rat.num_ne_zero`, `num_lt_denom_iff`, `sub_den_dvd`, `add_intCast_den`, `inv_intCast_num_of_pos`, `den_inv_of_ne_zero`, `div_int_inj`, `Irrational.ne_int`, `of_neg`, `of_inv`, `div_cases`, `ratCast_div`, `of_zpow` | open | Short variants of the ported theorems, up to about 30 steps. |
+
+## Complex polynomials and more degree facts (`Mathlib.Algebra.Polynomial.Degree.*`, `Coeff`, `Monic`)
+
+Ported in `agent_ply3c.py` (anchor `dgrsubl`, complex `Poly`) and
+`agent_ply4.py` (anchor `deg1ltmulvr1`, `Poly1`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `natDegree_C`, `natDegree_X`, `natDegree_pow`, `natDegree_mul`, `natDegree_add_le`, `natDegree_comp`, `coeff_add`, `coeff_mul`, `leadingCoeff_mul`, `card_roots'`, `root_mul`, `dvd_iff_isRoot` (complex) | exists | `0dgr`, `dgrid`, `dgrpow`, `dgrmul`, `dgradd`, `dgrco`, `coeadd`, `coemul`, `coemulhi`, `fta1`, `ofmulrt`, `facth` |
+| `eval_add`, `eval_mul`, `eval_sub`, `eval_neg`, `eval_pow`, `eval_smul` (`Poly1`) | exists | `evl1addfv`, `evl1mulfv`, `evl1subfv`, `evl1negfv`, `evl1expfv`, `evl1vsfv` |
+| `Monic.mul`, `Monic.pow` | exists in a mathbox | `mon1psubm` |
+| `degree_X_sub_C_le`, `monic_X_pow_sub_C`, `leadingCoeff_X_sub_C` without `CRing`, derivative facts for complex polynomials | open | Not attempted or needs bookkeeping. |
+
+## Product topology, third pass (`Mathlib.Topology.Constructions.SumProd`)
+
+Ported in `agent_tx3.py` (anchor `neitxex`).
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `continuous_fst`, `continuous_snd`, `Continuous.prodMk`, `continuous_swap`, `Continuous.comp₂`, `isClosed_diagonal`, `isClosed_eq`, `isOpen_ne_fun`, `Homeomorph.prodCongr` | exists | `tx1cn`, `tx2cn`, `cnmpt1t`, `txswaphmeo`, `cnmpt12`, `hausdiag`, `hauseqlcld`, `hausneopn`, `txhmeo` |
+| `Continuous.ext_on`, `Continuous.isClosed_graph` | exists in a mathbox | `hauseqcn`, `hausgraph` |
+| `ContinuousAt.fst`, `ContinuousAt.snd`, `DenseRange.prodMap` | open | 25 to 30 steps. |
+| `Homeomorph.prodAssoc`, T0 and regular products | hard | Converse of a nested mapping; over 40 steps. |
+| `isOpenMap_fst`, `isOpenMap_snd`, `frontier_prod_eq`, `nhds_prod_eq` | blocked | No open map notion, no frontier. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

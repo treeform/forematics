@@ -216461,6 +216461,187 @@ $)
       UQURTULUIUJUSUIUJUKUAZUIUJUKUBZABUCUDUTVAUMABUEUFUGUH $.
   $}
 
+  ${
+    $( The canonical numerator of a rational number is nonzero iff the
+       number is.  Compare ~ qnumeq0 .  Ported from theorem "Rat.num__ne__zero"
+       in Lean's Mathlib (Mathlib.Data.Rat.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qnumne0 $p |- ( A e. QQ -> ( ( numer ` A ) =/= 0 <-> A =/= 0 ) ) $=
+      ( cq wcel cc0 wne cnumer cfv qnumeq0 necon3bid bicomd ) ABCZADEAFGZDEKADL
+      DAHIJ $.
+  $}
+
+  ${
+    $( A rational number is less than one iff its canonical numerator is
+       less than its canonical denominator.  Compare ~ qnumleden .  Ported from
+       theorem "Rat.num__lt__denom__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Ring.Unbundled.Rat).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    qnumltden $p |- ( A e. QQ -> ( A < 1 <-> ( numer ` A ) < ( denom ` A )
+        ) ) $=
+      ( cq wcel c1 clt wbr cdenom cfv cmul co cnumer qre cn id qdencl syl nnrpd
+      1red ltmul1d qmuldeneqnum nncnd mullidd breq12d bitrd ) ABCZADEFAAGHZIJZD
+      UFIJZEFAKHZUFEFUEADUFALUERUEUFUEUEUFMCUENAOPZQSUEUGUIUHUFEATUEUFUEUFUJUAU
+      BUCUD $.
+  $}
+
+  ${
+    $( The canonical denominator of a difference of rationals divides the
+       product of their canonical denominators.  Compare ~ qadddendvds .
+       Ported from theorem "Rat.sub__den__dvd" in Lean's Mathlib
+       (Mathlib.Data.Rat.Lemmas).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qsubdendvds $p |- ( ( A e. QQ /\ B e. QQ ) -> ( denom ` ( A - B ) ) ||
+        ( ( denom ` A ) x. ( denom ` B ) ) ) $=
+      ( cq wcel cmin co cdenom cfv cnumer cmul cdiv cdvds wceq qeqnumdivden syl
+      cz qnumcl zcnd cn qdencl wa simpl simpr oveq12d nncnd nnne0d eqtrd fveq2d
+      divsubdivd wbr nnzd zmulcld zsubcld nnmulcld divdendvds syl2anc eqbrtrd )
+      ACDZBCDZUAZABEFZGHAIHZBGHZJFZBIHZAGHZJFZEFZVFVCJFZKFZGHZVILUTVAVJGUTVAVBV
+      FKFZVEVCKFZEFVJUTAVLBVMEUTURAVLMURUSUBZANOUTUSBVMMURUSUCZBNOUDUTVBVFVEVCU
+      TVBUTURVBPDVNAQOZRUTVFUTURVFSDVNATOZUEUTVEUTUSVEPDVOBQOZRUTVCUTUSVCSDVOBT
+      OZUEUTVFVQUFUTVCVSUFUIUGUHUTVHPDVISDVKVILUJUTVDVGUTVBVCVPUTVCVSUKULUTVEVF
+      VRUTVFVQUKULUMUTVFVCVQVSUNVHVIUOUPUQ $.
+  $}
+
+  ${
+    $( Adding an integer to a rational number does not change its canonical
+       denominator.  Compare ~ qadddendvds .  Ported from theorem
+       "Rat.add__intCast__den" in Lean's Mathlib (Mathlib.Data.Rat.Lemmas).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    qaddzden $p |- ( ( A e. QQ /\ N e. ZZ ) -> ( denom ` ( A + N ) ) = (
+        denom ` A ) ) $=
+      ( cq wcel cz wa caddc co cdenom cfv cn0 cdvds wbr wceq cn syl2anc cmul c1
+      syl eqtrd simpl simpr zq qaddcl qdencl nnnn0d jca qadddendvds wb qden1elz
+      mpbird oveq2d mulridd breqtrd cneg cmin cc qcn zcnd addcld negsubd pncand
+      nncnd fveq2d znegcld eqbrtrrd dvdseq ) ACDZBEDZFZABGHZIJZKDZAIJZKDZFVLVNL
+      MZVNVLLMZFVLVNNVJVMVOVJVLVJVKCDZVLODVJVHBCDZVRVHVIUAZVJVIVSVHVIUBZBUCSZAB
+      UDPZVKUESZUFVJVNVJVHVNODVTAUESZUFUGVJVPVQVJVLVNBIJZQHZVNLVJVHVSVLWGLMVTWB
+      ABUHPVJWGVNRQHVNVJWFRVNQVJWFRNZVIWAVJVSWHVIUIWBBUJSUKULVJVNVJVNWEVCUMTUNV
+      JVNVLBUOZIJZQHZVLLVJVKWIGHZIJZVNWKLVJWLAIVJWLVKBUPHAVJVKBVJABVJVHAUQDVTAU
+      RSZVJBWAUSZUTWOVAVJABWNWOVBTVDVJVRWICDZWMWKLMWCVJWIEDZWPVJBWAVEZWIUCSZVKW
+      IUHPVFVJWKVLRQHVLVJWJRVLQVJWJRNZWQWRVJWPWTWQUIWSWIUJSUKULVJVLVJVLWDVCUMTU
+      NUGVLVNVGP $.
+  $}
+
+  ${
+    $( Subtracting an integer from a rational number does not change its
+       canonical denominator.  Compare ~ qaddzden .  Ported from theorem
+       "Rat.sub__intCast__den" in Lean's Mathlib (Mathlib.Data.Rat.Lemmas).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    qsubzden $p |- ( ( A e. QQ /\ N e. ZZ ) -> ( denom ` ( A - N ) ) = (
+        denom ` A ) ) $=
+      ( cq wcel cz wa cneg caddc co cdenom cfv cmin cc simpl qcn syl simpr zcnd
+      negsubd fveq2d wceq znegcld qaddzden syl2anc eqtr3d ) ACDZBEDZFZABGZHIZJK
+      ZABLIZJKAJKZUHUJULJUHABUHUFAMDUFUGNZAOPUHBUFUGQZRSTUHUFUIEDUKUMUAUNUHBUOU
+      BAUIUCUDUE $.
+  $}
+
+  ${
+    $( Adding a rational number to an integer gives the canonical
+       denominator of the rational number.  Compare ~ qaddzden .  Ported from
+       theorem "Rat.intCast__add__den" in Lean's Mathlib
+       (Mathlib.Data.Rat.Lemmas).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    zaddqden $p |- ( ( A e. QQ /\ N e. ZZ ) -> ( denom ` ( N + A ) ) = (
+        denom ` A ) ) $=
+      ( cq wcel cz wa caddc co cdenom cfv simpr cc simpl qcn syl addcomd fveq2d
+      zcnd qaddzden eqtrd ) ACDZBEDZFZBAGHZIJABGHZIJAIJUCUDUEIUCBAUCBUAUBKRUCUA
+      ALDUAUBMANOPQABST $.
+  $}
+
+  ${
+    $( The canonical numerator of the reciprocal of a positive integer is
+       one.  Compare ~ numdivcoprm .  Ported from theorem
+       "Rat.inv__natCast__num__of__pos" in Lean's Mathlib
+       (Mathlib.Data.Rat.Lemmas).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    numrecnn $p |- ( N e. NN -> ( numer ` ( 1 / N ) ) = 1 ) $=
+      ( cn wcel c1 cz cgcd co wceq cdiv cnumer cfv 1zzd id nnzd syl numdivcoprm
+      1gcd syl3anc ) ABCZDECSDAFGDHZDAIGJKDHSLSMZSAECTSAUANAQODAPR $.
+  $}
+
+  ${
+    $( The canonical denominator of the reciprocal of a positive integer is
+       the integer.  Compare ~ dendivcoprm .  Ported from theorem
+       "Rat.inv__natCast__den__of__pos" in Lean's Mathlib
+       (Mathlib.Data.Rat.Lemmas).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    denrecnn $p |- ( N e. NN -> ( denom ` ( 1 / N ) ) = N ) $=
+      ( cn wcel c1 cz cgcd co wceq cdiv cdenom cfv 1zzd id nnzd syl dendivcoprm
+      1gcd syl3anc ) ABCZDECSDAFGDHZDAIGJKAHSLSMZSAECTSAUANAQODAPR $.
+  $}
+
+  ${
+    $( The canonical denominator of the reciprocal of a nonzero rational
+       number is the absolute value of its canonical numerator.  Compare ~
+       denabs .  Ported from theorem "Rat.den__inv__of__ne__zero" in Lean's
+       Mathlib (Mathlib.Data.Rat.Lemmas).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    qrecden $p |- ( ( A e. QQ /\ A =/= 0 ) -> ( denom ` ( 1 / A ) ) = ( abs
+        ` ( numer ` A ) ) ) $=
+      ( cq wcel cc0 wne c1 cdiv co cdenom cfv cabs wceq syl cz cn fveq2d 3eqtrd
+      eqtrd cgcd syl2anc wa cnumer qreccl denabs simpl qeqnumdivden oveq2d zcnd
+      qnumcl qdencl nncnd simpr wb qnumne0 mpbird nnne0d recdivd absdivd nnnn0d
+      nn0ge0d absidd oveq1d eqtr3d nnzd nnabscl gcdcom qnumdencoprm dendivcoprm
+      nnred gcdabs1 syl3anc ) ABCZADEZUAZFAGHZIJZAIJZAUBJZKJZGHZIJZVSVNVOKJZIJZ
+      VPWAVNVOBCWCVPLAUCVOUDMVNWBVTIVNWBVQVRGHZKJVQKJZVSGHVTVNVOWDKVNVOFVRVQGHZ
+      GHWDVNAWFFGVNVLAWFLVLVMUEZAUFMUGVNVRVQVNVRVNVLVRNCZWGAUIMZUHZVNVQVNVLVQOC
+      WGAUJMZUKZVNVRDEZVMVLVMULVNVLWMVMUMWGAUNMUOZVNVQWKUPUQRPVNVQVRWLWJWNURVNW
+      EVQVSGVNVQVNVQWKVIVNVQVNVQWKUSUTVAVBQPVCVNVQNCZVSOCZVQVSSHZFLWAVSLVNVQWKV
+      DZVNWHWMWPWIWNVRVETZVNWQVSVQSHZVRVQSHZFVNWOVSNCWQWTLWRVNVSWSVDVQVSVFTVNWH
+      WOWTXALWIWRVQVRVJTVNVLXAFLWGAVGMQVQVSVHVKR $.
+  $}
+
+  ${
+    $( Two quotients in lowest terms with positive divisors are equal only
+       if their dividends and their divisors are equal.  Compare ~ qnumdenbi .
+       Ported from theorem "Rat.div__int__inj" in Lean's Mathlib
+       (Mathlib.Data.Rat.Lemmas).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    divnumdeninj $p |- ( ( ( ( A e. ZZ /\ B e. NN /\ ( A gcd B ) = 1 ) /\ (
+        C e. ZZ /\ D e. NN /\ ( C gcd D ) = 1 ) ) /\ ( A / B ) = ( C / D ) ) ->
+        ( A = C /\ B = D ) ) $=
+      ( cz wcel cn cgcd co c1 wceq w3a wa cdiv cnumer numdivcoprm fveq2d cdenom
+      cfv syl simpll simpr eqtr3d simplr eqtrd dendivcoprm jca ) AEFBGFABHIJKLZ
+      CEFDGFCDHIJKLZMZABNIZCDNIZKZMZACKBDKUNAULOSZCUNUKOSZAUOUNUHUPAKUHUIUMUAZA
+      BPTUNUKULOUJUMUBZQUCUNUIUOCKUHUIUMUDZCDPTUEUNBULRSZDUNUKRSZBUTUNUHVABKUQA
+      BUFTUNUKULRURQUCUNUIUTDKUSCDUFTUEUG $.
+  $}
+
   $( Elevating a rational number to the power ` N ` has the same effect on its
      canonical components.  Same as ~ numdensq , extended to nonnegative
      exponents.  (Contributed by Steven Nguyen, 5-Apr-2023.) $)

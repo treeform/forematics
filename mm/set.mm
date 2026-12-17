@@ -579551,6 +579551,514 @@ $)
       ` ( CSnd ` x ) ) f ) ) , (/) ) ) ) ) ) ) ) ) ) ) $.
   $}
 
+  ${
+    $d a b k $.
+    $d a b k A $.
+    $d a b k B $.
+    $d k V $.
+    $d k W $.
+    $( The extension ~ df-consn of the assignment ` B ` by the value ` A ` ,
+       as a function on ` NN0 ` .  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    consnval $p |- ( ( A e. V /\ B e. W ) -> ( A Consn B ) = ( k e. NN0 |->
+        if ( k = 0 , A , ( B ` ( k - 1 ) ) ) ) ) $=
+      ( va vb wcel wa cvv cn0 cv wceq co cfv cif cmpt cconsn simpl elexd cc0 c1
+      cmin simpr nn0ex mptex fveq1d ifeq12d mpteq2dv df-consn ovmpoga syl3anc
+      a1i ) ADHZBEHZIZAJHBJHCKCLZUAMZAUQUBUCNZBOZPZQZJHZABRNVBMUPADUNUOSTUPBEUN
+      UOUDTVCUPCKVAUEUFUMFGABJJCKURFLZUSGLZOZPZQVBRJVDAMZVEBMZIZCKVGVAVJURVDAVF
+      UTVHVISVJUSVEBVHVIUDUGUHUICFGUJUKUL $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k V $.
+    $d k W $.
+    $( The extension ~ df-consn of an assignment by the value ` A ` takes
+       the value ` A ` at index zero.  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    consn0 $p |- ( ( A e. V /\ B e. W ) -> ( ( A Consn B ) ` 0 ) = A ) $=
+      ( vk wcel wa cc0 cv wceq c1 cmin co cfv cif cconsn consnval simpr iftrued
+      cn0 0nn0 a1i simpl fvmptd ) ACFZBDFZGZEHEIZHJZAUHKLMBNZOATABPMCABECDQUGUI
+      GUIAUJUGUIRSHTFUGUAUBUEUFUCUD $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k K $.
+    $d k V $.
+    $d k W $.
+    $( The extension ~ df-consn of an assignment ` B ` takes at index ` K +
+       1 ` the value of ` B ` at ` K ` .  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    consnp1 $p |- ( ( A e. V /\ B e. W /\ K e. NN0 ) -> ( ( A Consn B ) ` (
+        K + 1 ) ) = ( B ` K ) ) $=
+      ( vk wcel cn0 w3a c1 caddc co cv cc0 wceq cmin cfv syl adantr eqtrd simp1
+      cif cconsn cvv simp2 consnval syl2anc wa simpr wne cn simp3 nn0p1nn nnne0
+      cmpt eqnetrd neneqd iffalsed oveq1d nn0cnd pncan1 fveq2d peano2nn0 fvmptd
+      cc fvexd ) ADGZBEGZCHGZIZFCJKLZFMZNOZAVLJPLZBQZUBZCBQZHABUCLZUDVJVGVHVRFH
+      VPUOOVGVHVIUAVGVHVIUEABFDEUFUGVJVLVKOZUHZVPVOVQVTVMAVOVTVLNVTVLVKNVJVSUIZ
+      VJVKNUJZVSVJVKUKGZWBVJVIWCVGVHVIULZCUMRVKUNRSUPUQURVTVNCBVTVNVKJPLZCVTVLV
+      KJPWAUSVTCVEGWECOVTCVJVIVSWDSUTCVARTVBTVJVIVKHGWDCVCRVJCBVFVD $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k X $.
+    $( The extension ~ df-consn of an assignment of values in ` X ` by a
+       value in ` X ` is an assignment of values in ` X ` .  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    consncl $p |- ( ( A e. X /\ B e. ( X ^m NN0 ) ) -> ( A Consn B ) e. ( X
+        ^m NN0 ) ) $=
+      ( vk wcel cn0 cmap co wa cconsn cv cc0 wceq c1 cmin cfv cif cvv simpr syl
+      cmpt consnval elmapex simpld nn0ex simplll wn wf simpllr elmapi cn simplr
+      a1i wne neqned elnnne0 sylibr nnm1nn0 ffvelcdmd ifclda eqid fmptd elmapdd
+      jca eqeltrd ) ACEZBCFGHZEZIZABJHDFDKZLMZAVJNOHZBPZQZUAZVGABDCVGUBVICFVORR
+      VICREZFREZVIVHVPVQIVFVHSBCFUCTUDVQVIUEUMVIDFVNCVOVIVJFEZIZVKAVMCVFVHVRVKU
+      FVSVKUGZIZFCVLBWAVHFCBUHVFVHVRVTUIBCFUJTWAVJUKEZVLFEWAVRVJLUNZIWBWAVRWCVI
+      VRVTULWAVJLVSVTSUOVDVJUPUQVJURTUSUTVOVAVBVCVE $.
+  $}
+
+  ${
+    $d b f g w x $.
+    $d b f g w x V $.
+    $d b f g w x W $.
+    $( The value ~ df-tvaln of terms in the structure ` W ` is a function
+       defined by recursion over all smaller codes.  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnfrecs $p |- ( W e. V -> ( TValn ` W ) = frecs ( < , NN0 , ( x e.
+        _V , g e. _V |-> ( b e. ( ( Base ` W ) ^m NN0 ) , f e. ( ( Base ` W )
+        ^m NN0 ) |-> if ( ( CTag ` x ) = 0 , ( b ` ( CArg ` x ) ) , if ( ( CTag
+        ` x ) = 1 , ( f ` ( CArg ` x ) ) , if ( x = 0n , ( 0g ` W ) , if ( x =
+        1n , ( 1r ` W ) , if ( ( CTag ` x ) = 4 , ( ( b ( g ` ( CFst ` x ) ) f
+        ) ( +g ` W ) ( b ( g ` ( CSnd ` x ) ) f ) ) , if ( ( CTag ` x ) = 5 , (
+        ( b ( g ` ( CFst ` x ) ) f ) ( .r ` W ) ( b ( g ` ( CSnd ` x ) ) f ) )
+        , (/) ) ) ) ) ) ) ) ) ) ) $=
+      ( vw cn0 clt cvv cv cfv co wceq c0 cif eqidd fveq2d biidd ifbieq12d cctag
+      wcel cbs cc0 ccarg c1 czeron c0g conen cur c4 ccfst ccsnd cplusg c5 cmulr
+      cmap cmpo cfrecs ctvaln df-tvaln a1i wa simpr oveq12d oveq123d mpoeq123dv
+      cmpt mpoeq3dv frecseq123 syl3anc id elexd eqid nn0frecs1 nn0ex fnex mp2an
+      wfn fvmptd ) EDUBZGEHIACJJFBGKZUCLZHUQMZWDAKZUALZUDNZWEUELZFKZLZWFUFNZWHB
+      KZLZWEUGNZWBUHLZWEUINZWBUJLZWFUKNZWIWLWEULLCKZLMZWIWLWEUMLWSLMZWBUNLZMZWF
+      UONZWTXAWBUPLZMZOPZPZPZPZPZPZURZURZUSZHIACJJFBEUCLZHUQMZXQWGWJWKWMWNEUHLZ
+      WPEUJLZWRWTXAEUNLZMZXDWTXAEUPLZMZOPZPZPZPZPZPZURZURZUSZJUTJUTGJXOVHNWAAGB
+      CFVAVBWAWBENZVCZIINHHNXNYKNXOYLNYNIQYNHQZYNACJJXMYJYNFBWDWDXLXQXQYIYNWCXP
+      HHUQYNWBEUCWAYMVDZRYOVEZYQYNWGWGWJXKWJYHYNWGSYNWJQYNWKWKWMXJWMYGYNWKSYNWM
+      QYNWNWNWOXIXRYFYNWNSYNWBEUHYPRYNWPWPWQXHXSYEYNWPSYNWBEUJYPRYNWRWRXCXGYAYD
+      YNWRSYNWTWTXAXAXBXTYNWBEUNYPRYNWTQZYNXAQZVFYNXDXDXFOYCOYNXDSYNWTWTXAXAXEY
+      BYNWBEUPYPRYRYSVFYNOQTTTTTTVGVIHHIIXNYKVJVKWAEDWAVLVMYLJUBZWAYLHVSHJUBYTY
+      LYKYLVNVOVPHJYLVQVRVBVT $.
+  $}
+
+  ${
+    $d b f g x $.
+    $d b f g x V $.
+    $d b f g x W $.
+    $( The value ~ df-tvaln of terms in the structure ` W ` is a function on
+       ` NN0 ` .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnfn $p |- ( W e. V -> ( TValn ` W ) Fn NN0 ) $=
+      ( vx vg vb vf wcel ctvaln cfv cn0 wfn clt cvv cbs cmap co wceq cif cmpo
+      cv cctag cc0 ccarg c1 czeron c0g conen cur c4 ccfst ccsnd cplusg c5 cmulr
+      c0 cfrecs eqid nn0frecs1 tvalnfrecs fneq1d mpbiri ) BAGZBHIZJKJLCDMMEFBNI
+      JOPZVDCTZUAIZUBQVEUCIZETZIVFUDQVGFTZIVEUEQBUFIVEUGQBUHIVFUIQVHVIVEUJIDTZI
+      PZVHVIVEUKIVJIPZBULIPVFUMQVKVLBUNIPUORRRRRRSSZUPZJKVNVMVNUQURVBJVCVNCFDAB
+      EUSUTVA $.
+  $}
+
+  ${
+    $d b f g x $.
+    $d b f g x N $.
+    $d b f g x V $.
+    $d b f g x W $.
+    $( The value ~ df-tvaln of the term code ` N ` in the structure ` W ` ,
+       as a function of the assignments of bound and free variables, unfolded
+       from its definition with ~ nn0frecs2 .  This is set.mm infrastructure
+       for the semantics of arithmetic, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnval $p |- ( ( W e. V /\ N e. NN0 ) -> ( ( TValn ` W ) ` N ) = ( b
+        e. ( ( Base ` W ) ^m NN0 ) , f e. ( ( Base ` W ) ^m NN0 ) |-> if ( (
+        CTag ` N ) = 0 , ( b ` ( CArg ` N ) ) , if ( ( CTag ` N ) = 1 , ( f ` (
+        CArg ` N ) ) , if ( N = 0n , ( 0g ` W ) , if ( N = 1n , ( 1r ` W ) , if
+        ( ( CTag ` N ) = 4 , ( ( b ( ( ( TValn ` W ) |` ( 0 ..^ N ) ) ` ( CFst
+        ` N ) ) f ) ( +g ` W ) ( b ( ( ( TValn ` W ) |` ( 0 ..^ N ) ) ` ( CSnd
+        ` N ) ) f ) ) , if ( ( CTag ` N ) = 5 , ( ( b ( ( ( TValn ` W ) |` ( 0
+        ..^ N ) ) ` ( CFst ` N ) ) f ) ( .r ` W ) ( b ( ( ( TValn ` W ) |` ( 0
+        ..^ N ) ) ` ( CSnd ` N ) ) f ) ) , (/) ) ) ) ) ) ) ) ) $=
+      ( wcel cn0 cfv cc0 co cvv wceq c1 czeron conen cif fveq2d eqidd ifbieq12d
+      eqeq12d vx vg wa ctvaln cfzo cres cbs cmap cv cctag ccarg c0g ccfst ccsnd
+      cur c4 cplusg c5 cmulr c0 cmpo clt cfrecs simpl tvalnfrecs syl simpr eqid
+      fveq1d nn0frecs2 eqtrd eqcomd reseq1d oveq2d elexd fvex resex a1i fveq12d
+      ovex mpoex oveq123d oveq12d mpoeq3dv ovmpoga syl3anc ) DCFZBGFZUCZBDUDHZH
+      ZBWJIBUEJZUFZUAUBKKEADUGHZGUHJZWOUAUIZUJHZILZWPUKHZEUIZHZWQMLZWSAUIZHZWPN
+      LZDULHZWPOLZDUOHZWQUPLZWTXCWPUMHZUBUIZHZJZWTXCWPUNHZXKHZJZDUQHZJZWQURLZXM
+      XPDUSHZJZUTPZPZPZPZPZPZVAZVAZJZEAWOWOBUJHZILZBUKHZWTHZYKMLZYMXCHZBNLZXFBO
+      LZXHYKUPLZWTXCBUMHZWMHZJZWTXCBUNHZWMHZJZXQJZYKURLZUUBUUEXTJZUTPZPZPZPZPZP
+      ZVAZWIWKBGVBYIVCZWLUFZYIJZYJWIWKBUUPHZUURWIBWJUUPWIWGWJUUPLWGWHVDUAAUBCDE
+      VEVFZVIWIWHUUSUURLWGWHVGZUUPYIBUUPVHVJVFVKWIUUQWMBYIWIUUPWJWLWIWJUUPUUTVL
+      VMVNVKWIBKFWMKFZUUOKFZYJUUOLWIBGUVAVOUVBWIWJWLDUDVPVQVRUVCWIEAWOWOUUNWNGU
+      HVTZUVDWAVRUAUBBWMKKYHUUOYIKWPBLZXKWMLZUCZEAWOWOYGUUNUVGWRYLXAYFYNUUMUVGW
+      QYKIIUVGWPBUJUVEUVFVDZQZUVGIRTUVGWSYMWTUVGWPBUKUVHQZQUVGXBYOXDYEYPUULUVGW
+      QYKMMUVIUVGMRTUVGWSYMXCUVJQUVGXEYQXFYDXFUUKUVGWPBNNUVHUVGNRTUVGXFRUVGXGYR
+      XHYCXHUUJUVGWPBOOUVHUVGORTUVGXHRUVGXIYSXRYBUUFUUIUVGWQYKUPUPUVIUVGUPRTUVG
+      XMUUBXPUUEXQUVGWTWTXCXCXLUUAUVGXJYTXKWMUVEUVFVGZUVGWPBUMUVHQVSUVGWTRZUVGX
+      CRZWBZUVGWTWTXCXCXOUUDUVGXNUUCXKWMUVKUVGWPBUNUVHQVSUVLUVMWBZWCUVGXSUUGYAU
+      TUUHUTUVGWQYKURURUVIUVGURRTUVGXMUUBXPUUEXTUVNUVOWCUVGUTRSSSSSSWDYIVHWEWFV
+      K $.
+  $}
+
+  ${
+    $d b f $.
+    $d b f B $.
+    $d b f F $.
+    $d b f N $.
+    $d b f V $.
+    $d b f W $.
+    $( The value ~ df-tvaln of the term code ` N ` in the structure ` W `
+       under the assignment ` B ` of bound variables and ` F ` of free
+       variables.  Lemma for the equations at each term constructor.  This is
+       set.mm infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnlemval $p |- ( ( W e. V /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e.
+        ( ( Base ` W ) ^m NN0 ) ) /\ N e. NN0 ) -> ( B ( ( TValn ` W ) ` N ) F
+        ) = if ( ( CTag ` N ) = 0 , ( B ` ( CArg ` N ) ) , if ( ( CTag ` N ) =
+        1 , ( F ` ( CArg ` N ) ) , if ( N = 0n , ( 0g ` W ) , if ( N = 1n , (
+        1r ` W ) , if ( ( CTag ` N ) = 4 , ( ( B ( ( ( TValn ` W ) |` ( 0 ..^ N
+        ) ) ` ( CFst ` N ) ) F ) ( +g ` W ) ( B ( ( ( TValn ` W ) |` ( 0 ..^ N
+        ) ) ` ( CSnd ` N ) ) F ) ) , if ( ( CTag ` N ) = 5 , ( ( B ( ( ( TValn
+        ` W ) |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) F ) ( .r ` W ) ( B ( ( ( TValn
+        ` W ) |` ( 0 ..^ N ) ) ` ( CSnd ` N ) ) F ) ) , (/) ) ) ) ) ) ) ) $=
+      ( vb vf wcel cfv co wceq c0 cif biidd eqidd oveq12d ifbieq12d fvexd ifexd
+      cvv cbs cn0 cmap wa w3a cctag cc0 ccarg cv c1 czeron c0g conen cur ctvaln
+      c4 ccfst cfzo cres ccsnd cplusg c5 cmulr cmpo simp1 simp3 tvalnval simprl
+      syl2anc fveq12d simprr simp2l simp2r ovexd 0ex a1i ovmpod ) EDHZAEUAIUBUC
+      JZHZBVSHZUDZCUBHZUEZFGABVSVSCUFIZUGKZCUHIZFUIZIZWEUJKZWGGUIZIZCUKKZEULIZC
+      UMKZEUNIZWEUPKZWHWKCUQIEUOIZUGCURJUSZIZJZWHWKCUTIWSIZJZEVAIZJZWEVBKZXAXCE
+      VCIZJZLMZMZMZMZMZMZWFWGAIZWJWGBIZWMWNWOWPWQABWTJZABXBJZXDJZXFXQXRXGJZLMZM
+      ZMZMZMZMCWRIZTWDVRWCYFFGVSVSXNVDKVRWBWCVEVRWBWCVFGCDEFVGVIWDWHAKZWKBKZUDU
+      DZWFWFWIXMXOYEYIWFNYIWGWGWHAWDYGYHVHZYIWGOZVJYIWJWJWLXLXPYDYIWJNYIWGWGWKB
+      WDYGYHVKZYKVJYIWMWMWNXKWNYCYIWMNYIWNOYIWOWOWPXJWPYBYIWONYIWPOYIWQWQXEXIXS
+      YAYIWQNYIXAXQXCXRXDYIWHAWKBWTYJYLPZYIWHAWKBXBYJYLPZPYIXFXFXHLXTLYIXFNYIXA
+      XQXCXRXGYMYNPYILOQQQQQQVRVTWAWCVLVRVTWAWCVMWDWFXOYETTWDWGARWDWJXPYDTTWDWG
+      BRWDWMWNYCTTWDEULRWDWOWPYBTTWDEUNRWDWQXSYATTWDXQXRXDVNWDXFXTLTTWDXQXRXGVN
+      LTHWDVOVPSSSSSSVQ $.
+  $}
+
+  ${
+    $( The value ~ df-tvaln of a bound variable is given by the assignment `
+       B ` of bound variables.  This is set.mm infrastructure for the semantics
+       of arithmetic, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnbvar $p |- ( ( W e. V /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. (
+        ( Base ` W ) ^m NN0 ) ) /\ A e. NN0 ) -> ( B ( ( TValn ` W ) ` ( BVar `
+        A ) ) F ) = ( B ` A ) ) $=
+      ( wcel cbs cfv cn0 cmap co wa w3a cbvar ctvaln cc0 wceq cif syl eqtrd c0g
+      ccarg cctag c1 czeron conen cur c4 ccfst cfzo ccsnd cplusg c5 cmulr simp1
+      cres simp2 simp3 tcbvarcl tvalnlemval syl3anc tcbvartag iftrued tcbvararg
+      c0 fveq2d ) EDFZBEGHIJKZFCVHFLZAIFZMZBCANHZEOHZHKZVLUBHZBHZABHVKVNVLUCHZP
+      QZVPVQUDQVOCHVLUEQEUAHVLUFQEUGHVQUHQBCVLUIHVMPVLUJKUPZHKZBCVLUKHVSHKZEULH
+      KVQUMQVTWAEUNHKVERRRRRZRZVPVKVGVIVLIFZVNWCQVGVIVJUOVGVIVJUQVKVJWDVGVIVJUR
+      ZAUSSBCVLDEUTVAVKVRVPWBVKVJVRWEAVBSVCTVKVOABVKVJVOAQWEAVDSVFT $.
+  $}
+
+  ${
+    $( The value ~ df-tvaln of a free variable is given by the assignment `
+       F ` of free variables.  This is set.mm infrastructure for the semantics
+       of arithmetic, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnfvar $p |- ( ( W e. V /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. (
+        ( Base ` W ) ^m NN0 ) ) /\ A e. NN0 ) -> ( B ( ( TValn ` W ) ` ( FVar `
+        A ) ) F ) = ( F ` A ) ) $=
+      ( wcel cbs cfv cn0 cmap co wa w3a cfvar c1 wceq cc0 cif syl eqtrd c0g cur
+      ctvaln ccarg cctag czeron conen c4 ccfst cfzo ccsnd cplusg c5 cmulr simp1
+      cres c0 simp2 simp3 tcfvarcl tvalnlemval syl3anc tcfvartag wne 0re ltneii
+      0lt1 necomi a1i eqnetrd neneqd iffalsed iftrued tcfvararg fveq2d ) EDFZBE
+      GHIJKZFCVQFLZAIFZMZBCANHZEUCHZHKZWAUDHZCHZACHVTWCWAUEHZOPZWEWAUFPEUAHWAUG
+      PEUBHWFUHPBCWAUIHWBQWAUJKUPZHKZBCWAUKHWHHKZEULHKWFUMPWIWJEUNHKUQRRRRZRZWE
+      VTWCWFQPZWDBHZWLRZWLVTVPVRWAIFZWCWOPVPVRVSUOVPVRVSURVTVSWPVPVRVSUSZAUTSBC
+      WADEVAVBVTWMWNWLVTWFQVTWFOQVTVSWGWQAVCSZOQVDVTQOQOVEVGVFVHVIVJVKVLTVTWGWE
+      WKWRVMTVTWDACVTVSWDAPWQAVNSVOT $.
+  $}
+
+  ${
+    $( The value ~ df-tvaln of the constant zero is the zero of the
+       structure.  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnzero $p |- ( ( W e. V /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. (
+        ( Base ` W ) ^m NN0 ) ) ) -> ( B ( ( TValn ` W ) ` 0n ) F ) = ( 0g ` W
+        ) ) $=
+      ( wcel cfv cn0 co wa czeron wceq cc0 cif c1 a1i wne ltneii necomi eqtrd
+      c2 cbs cmap ctvaln c0g conen cur cctag c4 ccfst cfzo cres ccsnd cplusg c5
+      cmulr c0 ccarg simpl tczeronn0 tvalnlemval syl3anc tczerotag 2pos eqnetrd
+      simpr 0re neneqd iffalsed 1re 1lt2 eqidd iftrued ) DCEZADUAFGUBHZEBVNEIZI
+      ZABJDUCFZFHZJJKZDUDFZJUEKDUFFJUGFZUHKABJUIFVQLJUJHUKZFHZABJULFWBFHZDUMFHW
+      AUNKWCWDDUOFHUPMMMZMZVTVPVRWANKZJUQFZBFZWFMZWFVPVRWALKZWHAFZWJMZWJVPVMVOJ
+      GEZVRWMKVMVOURVMVOVEWNVPUSOABJCDUTVAVPWKWLWJVPWALVPWATLWATKVPVBOZTLPVPLTL
+      TVFVCQROVDVGVHSVPWGWIWFVPWANVPWATNWOTNPVPNTNTVIVJQROVDVGVHSVPVSVTWEVPJVKV
+      LS $.
+  $}
+
+  ${
+    $( The value ~ df-tvaln of the constant one is the unity of the
+       structure.  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnone $p |- ( ( W e. V /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( (
+        Base ` W ) ^m NN0 ) ) ) -> ( B ( ( TValn ` W ) ` 1n ) F ) = ( 1r ` W )
+        ) $=
+      ( wcel cfv co conen wceq cc0 cif czeron c1 a1i wne necomi neneqd iffalsed
+      c3 eqtrd cbs cn0 cmap wa ctvaln cur cctag c4 ccfst cfzo cres ccsnd cplusg
+      c5 cmulr c0g ccarg simpl simpr tconenn0 tvalnlemval syl3anc tconetag 3pos
+      c0 0re ltneii eqnetrd 1re 1lt3 tczerone1 eqidd iftrued ) DCEZADUAFUBUCGZE
+      BVOEUDZUDZABHDUEFZFGZHHIZDUFFZHUGFZUHIABHUIFVRJHUJGUKZFGZABHULFWCFGZDUMFG
+      WBUNIWDWEDUOFGVEKKZKZWAVQVSHLIZDUPFZWGKZWGVQVSWBMIZHUQFZBFZWJKZWJVQVSWBJI
+      ZWLAFZWNKZWNVQVNVPHUBEZVSWQIVNVPURVNVPUSWRVQUTNABHCDVAVBVQWOWPWNVQWBJVQWB
+      SJWBSIVQVCNZSJOVQJSJSVFVDVGPNVHQRTVQWKWMWJVQWBMVQWBSMWSSMOVQMSMSVIVJVGPNV
+      HQRTVQWHWIWGVQHLHLOVQLHVKPNQRTVQVTWAWFVQHVLVMT $.
+  $}
+
+  ${
+    $( The value ~ df-tvaln of a sum is the sum of the values in the
+       structure.  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnpln $p |- ( ( W e. V /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( (
+        Base ` W ) ^m NN0 ) ) /\ ( A e. NN0 /\ C e. NN0 ) ) -> ( B ( ( TValn `
+        W ) ` ( A +n C ) ) F ) = ( ( B ( ( TValn ` W ) ` A ) F ) ( +g ` W ) ( B
+        ( ( TValn ` W ) ` C ) F ) ) ) $=
+      ( wcel cfv cn0 co cc0 c4 wceq cif c1 syl2anc wne neneqd iffalsed eqtrd wa
+      cbs cmap cpln ctvaln ccfst cfzo cres ccsnd cplusg cctag c5 cmulr c0 conen
+      w3a cur czeron c0g ccarg simp1 simp3l simp3r tcplncl tvalnlemval tcplntag
+      simp2 syl3anc 0re ltneii necomi a1i eqnetrd 1re tcplnne0 tcplnne1 iftrued
+      4pos tcplnfst fveq2d clt wbr tcplngt1 nn0frecsres eqidd oveq123d tcplnsnd
+      1lt4 tcplngt2 oveq12d ) FEGZBFUBHIUCJZGDWLGUAZAIGZCIGZUAZUPZBDACUDJZFUEHZ
+      HJZBDWRUFHZWSKWRUGJUHZHZJZBDWRUIHZXBHZJZFUJHZJZBDAWSHZJZBDCWSHZJZXHJWQWTW
+      RUKHZLMZXIXNULMXDXGFUMHJUNNZNZXIWQWTWRUOMZFUQHZXQNZXQWQWTWRURMZFUSHZXTNZX
+      TWQWTXNOMZWRUTHZDHZYCNZYCWQWTXNKMZYEBHZYGNZYGWQWKWMWRIGZWTYJMWKWMWPVAWKWM
+      WPVGWQWNWOYKWKWMWNWOVBZWKWMWNWOVCZACVDPZBDWREFVEVHWQYHYIYGWQXNKWQXNLKWQWN
+      WOXOYLYMACVFPZLKQWQKLKLVIVRVJVKVLVMRSTWQYDYFYCWQXNOWQXNLOYOLOQWQOLOLVNWHV
+      JVKVLVMRSTWQYAYBXTWQWRURWQWNWOWRURQYLYMACVOPRSTWQXRXSXQWQWRUOWQWNWOWRUOQY
+      LYMACVPPRSTWQXOXIXPYOVQTWQXDXKXGXMXHWQBBDDXCXJWQXCAXBHZXJWQXAAXBWQWNWOXAA
+      MYLYMACVSPVTWQYKWNAWRWAWBZYPXJMYNYLWQWNWOYQYLYMACWCPWSAWRWDVHTWQBWEZWQDWE
+      ZWFWQBBDDXFXLWQXFCXBHZXLWQXECXBWQWNWOXECMYLYMACWGPVTWQYKWOCWRWAWBZYTXLMYN
+      YMWQWNWOUUAYLYMACWIPWSCWRWDVHTYRYSWFWJT $.
+  $}
+
+  ${
+    $( The value ~ df-tvaln of a product is the product of the values in the
+       structure.  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnmun $p |- ( ( W e. V /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( (
+        Base ` W ) ^m NN0 ) ) /\ ( A e. NN0 /\ C e. NN0 ) ) -> ( B ( ( TValn `
+        W ) ` ( A .n C ) ) F ) = ( ( B ( ( TValn ` W ) ` A ) F ) ( .r ` W ) ( B
+        ( ( TValn ` W ) ` C ) F ) ) ) $=
+      ( wcel cfv co cc0 c5 wceq cif c4 c1 syl2anc wne neneqd iffalsed eqtrd cbs
+      cn0 cmap wa cmun ctvaln ccfst cfzo cres ccsnd cmulr cctag c0 cplusg conen
+      w3a cur czeron c0g ccarg simp1 simp3l simp3r tcmuncl tvalnlemval tcmuntag
+      syl3anc 0re 5pos ltneii necomi a1i eqnetrd 1re 1lt5 tcmunne0 tcmunne1 4re
+      simp2 iftrued tcmunfst fveq2d clt wbr tcmungt1 nn0frecsres eqidd oveq123d
+      4lt5 tcmunsnd tcmungt2 oveq12d ) FEGZBFUAHUBUCIZGDWNGUDZAUBGZCUBGZUDZUPZB
+      DACUEIZFUFHZHIZBDWTUGHZXAJWTUHIUIZHZIZBDWTUJHZXDHZIZFUKHZIZBDAXAHZIZBDCXA
+      HZIZXJIWSXBWTULHZKLZXKUMMZXKWSXBXPNLZXFXIFUNHIZXRMZXRWSXBWTUOLZFUQHZYAMZY
+      AWSXBWTURLZFUSHZYDMZYDWSXBXPOLZWTUTHZDHZYGMZYGWSXBXPJLZYIBHZYKMZYKWSWMWOW
+      TUBGZXBYNLWMWOWRVAWMWOWRVSWSWPWQYOWMWOWPWQVBZWMWOWPWQVCZACVDPZBDWTEFVEVGW
+      SYLYMYKWSXPJWSXPKJWSWPWQXQYPYQACVFPZKJQWSJKJKVHVIVJVKVLVMRSTWSYHYJYGWSXPO
+      WSXPKOYSKOQWSOKOKVNVOVJVKVLVMRSTWSYEYFYDWSWTURWSWPWQWTURQYPYQACVPPRSTWSYB
+      YCYAWSWTUOWSWPWQWTUOQYPYQACVQPRSTWSXSXTXRWSXPNWSXPKNYSKNQWSNKNKVRWIVJVKVL
+      VMRSTWSXQXKUMYSVTTWSXFXMXIXOXJWSBBDDXEXLWSXEAXDHZXLWSXCAXDWSWPWQXCALYPYQA
+      CWAPWBWSYOWPAWTWCWDZYTXLLYRYPWSWPWQUUAYPYQACWEPXAAWTWFVGTWSBWGZWSDWGZWHWS
+      BBDDXHXNWSXHCXDHZXNWSXGCXDWSWPWQXGCLYPYQACWJPWBWSYOWQCWTWCWDZUUDXNLYRYQWS
+      WPWQUUEYPYQACWKPXACWTWFVGTUUBUUCWHWLT $.
+  $}
+
+  ${
+    $d a b t $.
+    $d a b t W $.
+    $d a b t B $.
+    $d a b t F $.
+    $d a b t A $.
+    $d a b t N $.
+    $( The value ~ df-tvaln of a semiterm in a semiring is an element of the
+       semiring.  Proved by structural induction with ~ stermind .  This is
+       set.mm infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalncl $p |- ( ( W e. SRing /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e.
+        ( ( Base ` W ) ^m NN0 ) ) /\ A e. ( STerm ` N ) ) -> ( B ( ( TValn ` W
+        ) ` A ) F ) e. ( Base ` W ) ) $=
+      ( vt wcel cfv cn0 co wa syl adantr wceq jca fveq2d eqidd oveq123d eleq12d
+      id va vb csrg cbs cmap csterm w3a ctvaln cv crab clt wbr cbvar wral cfvar
+      wi czeron conen cpln cin wss simp3 stermdm simpr tcbvarcl simp1 tvalnbvar
+      cmun simp2 syl3anc simpld elmapi ffvelcdmd eqeltrd elrab sylibr ralrimiva
+      tcfvarcl tvalnfvar simprd tczeronn0 a1i c0g tvalnzero syl2anc eqid srg0cl
+      wf ex tconenn0 cur tvalnone srgidcl elinel1 sylib tcplncl cplusg tvalnpln
+      srgacl tcmuncl cmulr tvalnmun srgcl ralrimivva 3jca stermind sseldd ) EUC
+      GZBEUDHZIUEJZGZCXJGZKZADUFHZGZUGZAIGZBCAEUHHZHZJZXIGZXPABCFUIZXRHZJZXIGZF
+      IUJZGXQYAKXPXNYFAXPDIGZUAUIZDUKULZYHUMHZYFGZUPZUAIUNZYHUOHZYFGZUAIUNZKZUQ
+      YFGZURYFGZKZYHUBUIZUSJZYFGZYHUUAVHJZYFGZKZUBYFXNUTZUNUAUUGUNZUGZKXNYFVAXP
+      YGUUIXPXOYGXHXMXOVBZADVCLXPYQYTUUHXPYMYPXPYLUAIXPYHIGZKZYIYKUULYIKZYJIGZB
+      CYJXRHZJZXIGZKYKUUMUUNUUQUUMUUKUUNUULUUKYIXPUUKVDZMZYHVELUUMUUPYHBHZXIUUM
+      XHXMUUKUUPUUTNUULXHYIXPXHUUKXHXMXOVFZMZMUULXMYIXPXMUUKXHXMXOVIZMZMUUSYHBC
+      UCEVGVJUUMIXIYHBUULIXIBWHZYIXPUVEUUKXPXKUVEXPXKXLUVCVKBXIIVLLMMUUSVMVNOYE
+      UUQFYJIYBYJNZYDUUPXIXIUVFBBCCYCUUOUVFYBYJXRUVFTPUVFBQUVFCQRUVFXIQSVOVPWIV
+      QXPYOUAIUULYNIGZBCYNXRHZJZXIGZKYOUULUVGUVJUULUUKUVGUURYHVRLUULUVIYHCHZXIU
+      ULXHXMUUKUVIUVKNUVBUVDUURYHBCUCEVSVJUULIXIYHCXPIXICWHZUUKXPXLUVLXPXKXLUVC
+      VTCXIIVLLMUURVMVNOYEUVJFYNIYBYNNZYDUVIXIXIUVMBBCCYCUVHUVMYBYNXRUVMTPUVMBQ
+      UVMCQRUVMXIQSVOVPVQOXPYRYSXPUQIGZBCUQXRHZJZXIGZKYRXPUVNUVQUVNXPWAWBXPUVPE
+      WCHZXIXPXHXMUVPUVRNUVAUVCBCUCEWDWEXPXHUVRXIGUVAXIEUVRXIWFZUVRWFWGLVNOYEUV
+      QFUQIYBUQNZYDUVPXIXIUVTBBCCYCUVOUVTYBUQXRUVTTPUVTBQUVTCQRUVTXIQSVOVPXPURI
+      GZBCURXRHZJZXIGZKYSXPUWAUWDUWAXPWJWBXPUWCEWKHZXIXPXHXMUWCUWENUVAUVCBCUCEW
+      LWEXPXHUWEXIGUVAXIEUWEUVSUWEWFWMLVNOYEUWDFURIYBURNZYDUWCXIXIUWFBBCCYCUWBU
+      WFYBURXRUWFTPUWFBQUWFCQRUWFXIQSVOVPOXPUUFUAUBUUGUUGXPYHUUGGZUUAUUGGZKZKZU
+      UCUUEUWJUUBIGZBCUUBXRHZJZXIGZKUUCUWJUWKUWNUWJUUKUUAIGZUWKUWJUUKBCYHXRHZJZ
+      XIGZUWJYHYFGZUUKUWRKUWJUWGUWSUWJUWGUWHXPUWIVDZVKYHYFXNWNLYEUWRFYHIYBYHNZY
+      DUWQXIXIUXABBCCYCUWPUXAYBYHXRUXATPUXABQUXACQRUXAXIQSVOWOZVKZUWJUWOBCUUAXR
+      HZJZXIGZUWJUUAYFGZUWOUXFKUWJUWHUXGUWJUWGUWHUWTVTUUAYFXNWNLYEUXFFUUAIYBUUA
+      NZYDUXEXIXIUXHBBCCYCUXDUXHYBUUAXRUXHTPUXHBQUXHCQRUXHXIQSVOWOZVKZYHUUAWPWE
+      UWJUWMUWQUXEEWQHZJZXIUWJXHXMUUKUWOKZUWMUXLNXPXHUWIUVAMZXPXMUWIUVCMZUWJUUK
+      UWOUXCUXJOZYHBUUACUCEWRVJUWJXHUWRUXFUXLXIGUXNUWJUUKUWRUXBVTZUWJUWOUXFUXIV
+      TZXIUXKEUWQUXEUVSUXKWFWSVJVNOYEUWNFUUBIYBUUBNZYDUWMXIXIUXSBBCCYCUWLUXSYBU
+      UBXRUXSTPUXSBQUXSCQRUXSXIQSVOVPUWJUUDIGZBCUUDXRHZJZXIGZKUUEUWJUXTUYCUWJUU
+      KUWOUXTUXCUXJYHUUAWTWEUWJUYBUWQUXEEXAHZJZXIUWJXHXMUXMUYBUYENUXNUXOUXPYHBU
+      UACUCEXBVJUWJXHUWRUXFUYEXIGUXNUXQUXRXIEUYDUWQUXEUVSUYDWFXCVJVNOYEUYCFUUDI
+      YBUUDNZYDUYBXIXIUYFBBCCYCUYAUYFYBUUDXRUYFTPUYFBQUYFCQRUYFXIQSVOVPOXDXEOYF
+      DUAUBXFLUUJXGYEYAFAIYBANZYDXTXIXIUYGBBCCYCXSUYGYBAXRUYGTPUYGBQUYGCQRUYGXI
+      QSVOWOVT $.
+  $}
+
+  ${
+    $d a b t $.
+    $d a b t W $.
+    $d a b t V $.
+    $d a b t B $.
+    $d a b t C $.
+    $d a b t F $.
+    $d a b t A $.
+    $d a b t N $.
+    $( The value ~ df-tvaln of a semiterm with ` N ` bound variables depends
+       only on the values of the assignment of bound variables below ` N ` .
+       Proved by structural induction with ~ stermind .  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tvalnreseq $p |- ( ( W e. V /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ C e. (
+        ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0 ) ) /\ ( A e. (
+        STerm ` N ) /\ ( B |` ( 0 ..^ N ) ) = ( C |` ( 0 ..^ N ) ) ) ) -> ( B (
+        ( TValn ` W ) ` A ) F ) = ( C ( ( TValn ` W ) ` A ) F ) ) $=
+      ( vt wcel cfv cn0 co wceq wa adantr jca id fveq2d eqidd oveq123d cbs cmap
+      va vb w3a csterm cc0 cfzo cres ctvaln cv crab clt wbr cbvar wi wral cfvar
+      czeron conen cpln cmun cin wss simp3l stermdm simpr tcbvarcl simp1 simp21
+      simp23 tvalnbvar syl3anc cz nn0zd 3jca elfzo0z sylibr fvres simp3r fveq1d
+      syl eqtr3d eqtrd simp22 eqtr4d eqeq12d elrab ralrimiva tcfvarcl tvalnfvar
+      ex tczeronn0 a1i c0g tvalnzero syl2anc tconenn0 cur tvalnone simpld sylib
+      elinel1 simprd tcplncl tvalnpln oveq12d tcmuncl cmulr tvalnmun ralrimivva
+      cplusg stermind sseldd ) GFIZBGUAJKUBLZIZCXPIZDXPIZUEZAEUFJZIZBUGEUHLZUIZ
+      CYCUIZMZNZUEZAKIZBDAGUJJZJZLZCDYKLZMZYHABDHUKZYJJZLZCDYPLZMZHKULZIYIYNNYH
+      YAYTAYHEKIZUCUKZEUMUNZUUBUOJZYTIZUPZUCKUQZUUBURJZYTIZUCKUQZNZUSYTIZUTYTIZ
+      NZUUBUDUKZVALZYTIZUUBUUOVBLZYTIZNZUDYTYAVCZUQUCUVAUQZUEZNYAYTVDYHUUAUVCYH
+      YBUUAXOXTYBYFVEZAEVFWBZYHUUKUUNUVBYHUUGUUJYHUUFUCKYHUUBKIZNZUUCUUEUVGUUCN
+      ZUUDKIZBDUUDYJJZLZCDUVJLZMZNUUEUVHUVIUVMUVHUVFUVIUVGUVFUUCYHUVFVGZOZUUBVH
+      WBUVHUVKUUBCJZUVLUVHUVKUUBBJZUVPUVHXOXQXSNZUVFUVKUVQMUVGXOUUCYHXOUVFXOXTY
+      GVIZOZOZUVGUVRUUCYHUVRUVFYHXQXSXOXQXRXSYGVJXOXQXRXSYGVKZPZOZOUVOUUBBDFGVL
+      VMUVHUVQUUBYEJZUVPUVHUUBYDJZUVQUWEUVHUUBYCIZUWFUVQMUVHUVFEVNIZUUCUEUWGUVH
+      UVFUWHUUCUVOUVHEUVGUUAUUCYHUUAUVFUVEOOVOUVGUUCVGVPUUBEVQVRZUUBYCBVSWBUVHU
+      UBYDYEUVGYFUUCYHYFUVFXOXTYBYFVTOOWAWCUVHUWGUWEUVPMUWIUUBYCCVSWBWDWDUVHXOX
+      RXSNZUVFUVLUVPMUWAUVGUWJUUCYHUWJUVFYHXRXSXOXQXRXSYGWEUWBPZOZOUVOUUBCDFGVL
+      VMWFPYSUVMHUUDKYOUUDMZYQUVKYRUVLUWMBBDDYPUVJUWMYOUUDYJUWMQRZUWMBSUWMDSZTU
+      WMCCDDYPUVJUWNUWMCSUWOTWGWHVRWLWIYHUUIUCKUVGUUHKIZBDUUHYJJZLZCDUWQLZMZNUU
+      IUVGUWPUWTUVGUVFUWPUVNUUBWJWBUVGUWRUUBDJZUWSUVGXOUVRUVFUWRUXAMUVTUWDUVNUU
+      BBDFGWKVMUVGXOUWJUVFUWSUXAMUVTUWLUVNUUBCDFGWKVMWFPYSUWTHUUHKYOUUHMZYQUWRY
+      RUWSUXBBBDDYPUWQUXBYOUUHYJUXBQRZUXBBSUXBDSZTUXBCCDDYPUWQUXCUXBCSUXDTWGWHV
+      RWIPYHUULUUMYHUSKIZBDUSYJJZLZCDUXFLZMZNUULYHUXEUXIUXEYHWMWNYHUXGGWOJZUXHY
+      HXOUVRUXGUXJMUVSUWCBDFGWPWQYHXOUWJUXHUXJMUVSUWKCDFGWPWQWFPYSUXIHUSKYOUSMZ
+      YQUXGYRUXHUXKBBDDYPUXFUXKYOUSYJUXKQRZUXKBSUXKDSZTUXKCCDDYPUXFUXLUXKCSUXMT
+      WGWHVRYHUTKIZBDUTYJJZLZCDUXOLZMZNUUMYHUXNUXRUXNYHWRWNYHUXPGWSJZUXQYHXOUVR
+      UXPUXSMUVSUWCBDFGWTWQYHXOUWJUXQUXSMUVSUWKCDFGWTWQWFPYSUXRHUTKYOUTMZYQUXPY
+      RUXQUXTBBDDYPUXOUXTYOUTYJUXTQRZUXTBSUXTDSZTUXTCCDDYPUXOUYAUXTCSUYBTWGWHVR
+      PYHUUTUCUDUVAUVAYHUUBUVAIZUUOUVAIZNZNZUUQUUSUYFUUPKIZBDUUPYJJZLZCDUYHLZMZ
+      NUUQUYFUYGUYKUYFUVFUUOKIZUYGUYFUVFBDUUBYJJZLZCDUYMLZMZUYFUUBYTIZUVFUYPNUY
+      FUYCUYQUYFUYCUYDYHUYEVGZXAUUBYTYAXCWBYSUYPHUUBKYOUUBMZYQUYNYRUYOUYSBBDDYP
+      UYMUYSYOUUBYJUYSQRZUYSBSUYSDSZTUYSCCDDYPUYMUYTUYSCSVUATWGWHXBZXAZUYFUYLBD
+      UUOYJJZLZCDVUDLZMZUYFUUOYTIZUYLVUGNUYFUYDVUHUYFUYCUYDUYRXDUUOYTYAXCWBYSVU
+      GHUUOKYOUUOMZYQVUEYRVUFVUIBBDDYPVUDVUIYOUUOYJVUIQRZVUIBSVUIDSZTVUICCDDYPV
+      UDVUJVUICSVUKTWGWHXBZXAZUUBUUOXEWQUYFUYIUYOVUFGXLJZLZUYJUYFUYIUYNVUEVUNLZ
+      VUOUYFXOUVRUVFUYLNZUYIVUPMYHXOUYEUVSOZYHUVRUYEUWCOZUYFUVFUYLVUCVUMPZUUBBU
+      UODFGXFVMUYFUYNUYOVUEVUFVUNUYFUVFUYPVUBXDZUYFUYLVUGVULXDZXGWDUYFXOUWJVUQU
+      YJVUOMVURYHUWJUYEUWKOZVUTUUBCUUODFGXFVMWFPYSUYKHUUPKYOUUPMZYQUYIYRUYJVVDB
+      BDDYPUYHVVDYOUUPYJVVDQRZVVDBSVVDDSZTVVDCCDDYPUYHVVEVVDCSVVFTWGWHVRUYFUURK
+      IZBDUURYJJZLZCDVVHLZMZNUUSUYFVVGVVKUYFUVFUYLVVGVUCVUMUUBUUOXHWQUYFVVIUYOV
+      UFGXIJZLZVVJUYFVVIUYNVUEVVLLZVVMUYFXOUVRVUQVVIVVNMVURVUSVUTUUBBUUODFGXJVM
+      UYFUYNUYOVUEVUFVVLVVAVVBXGWDUYFXOUWJVUQVVJVVMMVURVVCVUTUUBCUUODFGXJVMWFPY
+      SVVKHUURKYOUURMZYQVVIYRVVJVVOBBDDYPVVHVVOYOUURYJVVOQRZVVOBSVVODSZTVVOCCDD
+      YPVVHVVPVVOCSVVQTWGWHVRPXKVPPYTEUCUDXMWBUVDXNYSYNHAKYOAMZYQYLYRYMVVRBBDDY
+      PYKVVRYOAYJVVRQRZVVRBSVVRDSZTVVRCCDDYPYKVVSVVRCSVVTTWGWHXBXD $.
+  $}
+
   $c Satn $.
 
   $( Extend class notation with the constant ` Satn ` . $)

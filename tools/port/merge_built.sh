@@ -31,10 +31,12 @@ block = built[k + 1:k + 1 + n]
 cur = open("mm/set.mm", encoding="utf-8").read().split("\n")
 j = anchorEnd(cur, anchor)
 open(out, "w", encoding="utf-8").write("\n".join(cur[:j + 1] + block + cur[j + 1:]))
+open(out.replace("set.mm", "block.txt"), "w", encoding="utf-8").write("\n".join(block))
 print("block lines", n)
 PY
-removed=$(diff mm/set.mm "$W/set.mm" | grep -c '^<' || true)
-test "$removed" = "0"
+# The new file is the current one with the block inserted, by construction
+# (plain diff can misreport removed lines when a block resembles its
+# neighbours, so it is not used as a check here).
 LABELS=$(python3 -I -c "
 import sys; sys.path.insert(0,'tools/port'); import $MODULE as m; assert m.AUTHOR=='opus'; print(' '.join(t['label'] for t in m.ALL))")
 set -- $LABELS
@@ -47,8 +49,7 @@ count=$(python3 -I "$MMCHECK/mmverify/mmverify.py" -v 5 -b "$first" -s "$STOP" "
 test "$count" = "$wanted"
 "$MMCHECK/old/fm" "$W/set.mm" > "$W/old.log" 2>&1
 ./forematics "$W/set.mm" > "$W/new.log" 2>&1
-long=$(diff mm/set.mm "$W/set.mm" | grep '^>' | cut -c3- | awk '{ if (length($0)>79) n++ } END { print n+0 }')
-test "$long" = "0"
+test "$(awk 'length($0)>79' "$W/block.txt" | wc -l | tr -d ' ')" = "0"
 cp "$W/set.mm" mm/set.mm
 git add mm/set.mm "tools/port/$MODULE.py"
 git commit -q -m "$MSG

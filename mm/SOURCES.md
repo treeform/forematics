@@ -81,15 +81,39 @@ Xander Mackay’s [proof collection also uses CC0](https://github.com/amackay/mm
 
 This batch added only proved statements (`$p`). All existing statements, proofs and definitions were preserved. No constants or `$a` declarations were added.
 
-A separate verification run replayed the 1,498 proofs and their prerequisites in a reduced database. It replaced 28 redundant axiom references with proofs of the same statements, such as `axsep` for `ax-sep` and `ax1cn` for `ax-1cn`. All 9,451 proofs in that extract verified using the existing syntax, definitions and first-order logic, with only the [seven ZFC axioms](https://us.metamath.org/mpeuni/mmset.html#zfcaxioms) for set theory (`ax-ext`, `ax-rep`, `ax-pow`, `ax-un`, `ax-reg`, `ax-inf`, `ax-ac`). This earlier check covered the new batch. The split below applies to the full library.
+A separate verification run replayed the 1,498 proofs and their prerequisites in a reduced database. It replaced 28 redundant axiom references with proofs of the same statements, such as `axsep` for `ax-sep` and `ax1cn` for `ax-1cn`. All 9,451 proofs in that extract verified using the existing syntax, definitions and first-order logic, with only the [seven ZFC axioms](https://us.metamath.org/mpeuni/mmset.html#zfcaxioms) for set theory (`ax-ext`, `ax-rep`, `ax-pow`, `ax-un`, `ax-reg`, `ax-inf`, `ax-ac`). This earlier check covered the new batch. The split described below applied to the full library at the time.
+
+## Assumptions in the combined database
+
+[set.mm](set.mm) now includes all 22 proofs from `groth.mm` and all 1,230 from `extra.mm`. The merge reduced the 31 proposed additional assumptions to 12. None of the 64,616 proofs in [the previous main database](https://github.com/treeform/forematics/blob/76b61f453ca5096275c419405d9275365c26337f/mm/set.mm) acquired a dependency on the following assumptions.
+
+| Additional assumptions | What uses them |
+| --- | --- |
+| `ax-groth` | Tarski–Grothendieck universes, inaccessible cardinals and Rohan Ridenour’s equivalent formulations |
+| `ax-hilspace`, `ax-hilprod` | The historical complex Hilbert space theory with fixed operations and inner product |
+| `ax-prv1`, `ax-prv2`, `ax-prv3` | Benoît Jubin’s provability logic for the primitive predicate `Prv` |
+| `ax-exfinfld` | Existence of finite fields in metakunt’s proof of `aks5` |
+| `ax-hgt749`, `ax-ros335`, `ax-ros336` | The analytic estimates in Thierry Arnoux’s large-number case of the ternary Goldbach theorem |
+| `ax-bgbltosilva`, `ax-hgprmladder` | The computational bounds in Alexander van der Vekens’s treatment of the remaining Goldbach cases |
+
+OpenAI Codex adapted the following proofs and definitions for the merge. The original statements retain their contributor credits.
+
+* **Hilbert space.** The two structure assumptions instantiate Norman Megill’s conditional theorems `axhfvadd-zf` through `axhcompl-zf`. All 17 historical postulates are now `$p` statements. In the other direction, see `hilhl` and `hhip`. The smaller list expresses the same structure requirements. The carrier proof `ax-hilex` remains independent of them.
+* **Extended reals.** The six components of Mario Carneiro’s original `RR*s` are preserved in `RR*s0`. The new `df-xrs` supplies `RRfld` and `*e` in the previously absent scalar slots. Eight supporting lemmas recover the original components and properties. Thierry Arnoux’s `ax-xrssca` and `ax-xrsvsca` now follow by proof, as do `xrge0slmod`, `sitmcl` and `sitmf`.
+* **Goldbach.** The duplicate `ax-tgoldbachgt` follows from Arnoux’s `tgoldbachgt`. Moving shared prerequisites out of van der Vekens’s mathbox lets both developments use them without a cross-mathbox dependency. The full `tgoldbach` proof uses all five assumptions listed for Goldbach above.
+* **Roots of 2.** `nrt2irr` follows directly from Steven Nguyen’s `rtprmirr`. Prof. Loof Lirpa’s original argument is preserved as `nrt2irrALT`. Its only use of Fermat’s Last Theorem is now a local hypothesis (`ax-flt $e`) for the equal-summand case. The database neither assumes nor proves the full theorem.
+
+The merge added 1,281 proofs in total. Alongside the 1,252 restored proofs are 20 derivations of former assumptions, eight extended-real lemmas and the alternate root proof. Forematics, Metamath and mmverify.py verified all 65,897 proofs. Metamath also checked markup and mathbox independence.
+
+The [foundation tests](../tests/test_foundations.py) check the assumption list and trace selected dependencies. Verification checks deductions from these premises. It does not establish consistency or minimality.
 
 ## Separation by proof foundations
 
-The starting point was [Forematics 3add726](https://github.com/treeform/forematics/blob/3add726a254dc9f1f3883745568c24032de877fe/mm/set.mm). All 62,458 original proofs are accounted for across the files below. Individual contribution comments, hypotheses and distinct-variable conditions are preserved. Where a scope was shared across files, the separate copy uses `alt.` prefixes for local hypothesis labels.
+The original split started from [Forematics 3add726](https://github.com/treeform/forematics/blob/3add726a254dc9f1f3883745568c24032de877fe/mm/set.mm). All 62,458 original proofs are accounted for across the files produced by that split. Individual contribution comments, hypotheses and distinct-variable conditions are preserved. Where a scope was shared across files, the separate copy uses `alt.` prefixes for local hypothesis labels.
 
 * [set.mm](set.mm) retained 60,053 original proofs plus 72 derived statements at the split. Its set-theory axioms are `ax-ext`, `ax-rep`, `ax-pow`, `ax-un`, `ax-reg`, `ax-inf` and `ax-ac`. It retains the first-order logic rules and axioms `ax-mp`, `ax-gen` and `ax-1` through `ax-13`, as well as syntax and definitions.
-* [groth.mm](groth.mm) contains `ax-groth` and the 22 proofs that use it directly or indirectly. These include five results from Rohan Ridenour’s mathbox. Conditional results about inaccessible cardinals and universes remain in the core when they can be proved there.
-* [extra.mm](extra.mm) contains 30 other assumptions and 1,230 proofs that use them. They include 17 postulates for the old Hilbert space symbols, two extended-real structure assumptions, three provability rules, a finite-field existence assumption and seven number-theory assumptions. These are results relative to the stated assumptions. The split makes no claim that a different proof in ZFC is impossible.
+* [groth.mm](https://github.com/treeform/forematics/blob/76b61f453ca5096275c419405d9275365c26337f/mm/groth.mm) contained `ax-groth` and the 22 proofs that use it directly or indirectly. These included five results from Rohan Ridenour’s mathbox. Conditional results about inaccessible cardinals and universes stayed in the core when they could be proved there.
+* [extra.mm](https://github.com/treeform/forematics/blob/76b61f453ca5096275c419405d9275365c26337f/mm/extra.mm) contained 30 other assumptions and 1,230 proofs that use them. They included 17 postulates for the old Hilbert space symbols, two extended-real structure assumptions, three provability rules, a finite-field existence assumption and seven number-theory assumptions. These are results relative to the stated assumptions. The split makes no claim that a different proof in ZFC is impossible.
 * [quarantine.mm.disabled](quarantine.mm.disabled) preserves the old `ax-riotaBAD` and 1,153 dependent proofs for repair. The original authors warn that this axiom conflicts with `df-riota`. The archive also holds the unused syntax and definition of `mGMdl`. In `df-gmdl` the variable `c` in the second conjunct is outside its quantifier. No theorem uses this definition.
 * [unfinished.mm](unfinished.mm) is a comments-only collection of drafts and open goals. Its 100-theorem notes distinguish five goals with verified special cases from 17 without linked proofs. A draft can share a label with a later completed proof.
 

@@ -13,23 +13,11 @@ nimble build -d:release
 
 ### Proof foundations
 
-The default [set.mm](mm/set.mm) contains completed proofs using the seven ZFC axioms, first-order logic, syntax and definitions. A historical label such as `ax-sep` can now name a proved theorem (`$p`). The [source notes](mm/SOURCES.md) explain the conversion and checks.
+[set.mm](mm/set.mm) is the complete active database. It includes the Tarski–Grothendieck axiom (`ax-groth`) and the proofs formerly in `groth.mm` and `extra.mm`. The usual verification command above checks them all.
 
-| File | Contents |
-| --- | --- |
-| [unfinished.mm](mm/unfinished.mm) | Open goals from the 100-theorem guide and unfinished sketches, all in comments. Completed special cases remain in the core. |
-| [groth.mm](mm/groth.mm) | The Tarski–Grothendieck axiom and its consequences. |
-| [extra.mm](mm/extra.mm) | Other assumptions and their dependent proofs, including the historical Hilbert space postulates. |
-| [quarantine.mm.disabled](mm/quarantine.mm.disabled) | Archival material with a known conflict or a suspect definition. Excluded from all builds. |
+The base uses first-order logic, seven ZFC axioms, syntax and definitions. Some proofs rely on [additional assumptions](mm/SOURCES.md#assumptions-in-the-combined-database). A historical `ax-` label can name a proved theorem (`$p`). Run `python3 tests/test_foundations.py` to check the list of allowed assumptions and selected proof dependencies.
 
-The optional files depend on the core. To verify an extension, build a separate copy from the project root.
-
-```sh
-python3 tools/with_extensions.py groth
-./forematics tmp/set-with-groth.mm
-```
-
-Use `extra` for the other assumptions or `extra groth` for both. The script prints the output path and keeps each contributor’s proofs in their original section. Normal verification and `nimble tree` use only the core.
+[unfinished.mm](mm/unfinished.mm) keeps drafts and open goals from the 100-theorem guide in comments. [quarantine.mm.disabled](mm/quarantine.mm.disabled) preserves material with a known conflict or a suspect definition. Both stay outside the active database.
 
 ### Generate the proof explorer and tree
 

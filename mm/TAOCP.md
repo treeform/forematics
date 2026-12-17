@@ -196,7 +196,7 @@ The converse applies to every permutation. Let R be the sum of the row indices a
 
 The chapter adds only `$p` statements with complete proofs. It uses the existing logic, syntax and definitions. The union of its set-theory dependencies is `ax-ext`, `ax-rep`, `ax-pow`, `ax-un`, `ax-reg` and `ax-inf`. The seventh allowed axiom, `ax-ac` (Choice), does not occur in these proofs or their prerequisites. At integration, a separate database with these 1,072 results and their prerequisites verified all 11,865 proofs without Choice.
 
-From the project root, run `./forematics mm/set.mm` to replay the core and `python3 tests/test_foundations.py` to check the permitted assumptions and optional extensions. In the Metamath command-line verifier, the following commands check the proofs and report the axioms used by each statement in this chapter.
+From the project root, run `./forematics mm/set.mm` to replay the full database and `python3 tests/test_foundations.py` to check the permitted assumptions and selected proof dependencies. In the Metamath command-line verifier, the following commands check the proofs and report the axioms used by each statement in this chapter.
 
 ```text
 read "mm/set.mm"

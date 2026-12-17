@@ -1,20 +1,16 @@
 """Check Forematics' bundled edition, independently of generic verifier tests."""
-import os
 from pathlib import Path
 import re
-import subprocess
-import sys
-from tempfile import TemporaryDirectory
 import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
-from with_extensions import assemble
-
-BINARY = os.environ.get("FOREMATICS_BINARY", str(ROOT / "forematics"))
 LOGIC = {"ax-mp", "ax-gen"} | {f"ax-{i}" for i in range(1, 14)}
 ZFC = {"ax-ext", "ax-rep", "ax-pow", "ax-un", "ax-reg", "ax-inf", "ax-ac"}
+HILBERT = {"ax-hilspace", "ax-hilprod"}
+PROVABILITY = {"ax-prv1", "ax-prv2", "ax-prv3"}
+GOLDBACH = {"ax-hgt749", "ax-ros335", "ax-ros336", "ax-bgbltosilva", "ax-hgprmladder"}
+ADDITIONAL = {"ax-groth", "ax-exfinfld"} | HILBERT | PROVABILITY | GOLDBACH
 PROOF = re.compile(r"(?<!\S)(\S+)\s+\$p\s+[^$]*\$=([^$]*)\$\.")
 
 
@@ -30,34 +26,61 @@ def assumptions(text):
 
 
 class FoundationsTest(unittest.TestCase):
-    def test_core(self):
-        core = active("set.mm")
-        self.assertSetEqual(assumptions(core), LOGIC | ZFC)
-        self.assertFalse("$[" in core, "The default edition must be self-contained")
-        for proof in PROOF.finditer(core):
-            self.assertNotIn("?", proof[2], proof[1])
+    @classmethod
+    def setUpClass(cls):
+        cls.database = active("set.mm")
+        cls.dependencies = {}
+        # Proof references point backward. For compressed proofs the labels
+        # precede the closing parenthesis, followed by encoded proof steps.
+        for match in PROOF.finditer(cls.database):
+            label, proof = match.groups()
+            if "?" in proof:
+                raise AssertionError(f"Incomplete proof of {label}")
+            refs = proof.partition(")")[0].split()
+            used = ADDITIONAL.intersection(refs)
+            for ref in refs:
+                if ref in cls.dependencies:
+                    used.update(cls.dependencies[ref])
+            cls.dependencies[label] = used
+
+    def test_foundations(self):
+        self.assertSetEqual(assumptions(self.database), LOGIC | ZFC | ADDITIONAL)
+        self.assertFalse("$[" in self.database, "The database must be self-contained")
+        self.assertFalse("df-gmdl " in self.database)
 
     def test_drafts_are_inactive(self):
         self.assertFalse(active("unfinished.mm").strip())
 
     def test_groth_closure(self):
-        extension = active("groth.mm")
-        self.assertSetEqual(assumptions(extension), {"ax-groth"})
-        dependent = {"ax-groth"}
-        for label, proof in PROOF.findall(extension):
-            # A compressed proof lists its references before the closing parenthesis.
-            self.assertFalse(dependent.isdisjoint(proof.partition(")")[0].split()), label)
-            dependent.add(label)
-        self.assertIn("gruex", dependent)
-        self.assertIn("rr-grothshort", dependent)
+        original = set("""
+            axgroth5 axgroth2 grothpw grothpwex axgroth6 grothomex grothac
+            axgroth3 axgroth4 grothprim grothtsk inaprc tskmval tskmid tskmcl
+            sstskm eltskm inaex gruex rr-groth rr-grothprim rr-grothshort
+        """.split())
+        for label in original:
+            self.assertEqual(self.dependencies[label], {"ax-groth"}, label)
 
-    def test_independent_extensions(self):
-        with TemporaryDirectory(dir=ROOT) as tmp:
-            target = Path(tmp) / "edition.mm"
-            for name in ("groth", "extra"):
-                with self.subTest(name=name):
-                    target.write_bytes(assemble([name]))
-                    subprocess.run([BINARY, target], stdout=subprocess.DEVNULL, check=True)
+    def test_derived_statements(self):
+        for label in ("ax-sep", "ax-hilex", "ax-xrssca", "ax-xrsvsca",
+                      "xrge0slmod", "sitmcl", "sitmf", "nrt2irr"):
+            self.assertEqual(self.dependencies[label], set(), label)
+        self.assertIn("nrt2irrALT", self.dependencies)
+        self.assertIsNotNone(re.search(r"\bax-flt\s+\$e\s", self.database))
+        postulates = """
+            ax-hfvadd ax-hvcom ax-hvass ax-hv0cl ax-hvaddid ax-hfvmul
+            ax-hvmulid ax-hvmulass ax-hvdistr1 ax-hvdistr2 ax-hvmul0
+            ax-hfi ax-his1 ax-his2 ax-his3 ax-his4 ax-hcompl
+        """
+        for label in postulates.split():
+            used = self.dependencies[label]
+            self.assertIn("ax-hilspace", used, label)
+            self.assertLessEqual(used, HILBERT, label)
+        self.assertEqual(self.dependencies["ax-tgoldbachgt"], self.dependencies["tgoldbachgt"])
+
+    def test_other_assumptions(self):
+        self.assertEqual(self.dependencies["tgoldbach"], GOLDBACH)
+        self.assertEqual(self.dependencies["aks5"], {"ax-exfinfld"})
+        self.assertEqual(self.dependencies["bj-godellob"], PROVABILITY)
 
 
 if __name__ == "__main__":

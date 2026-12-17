@@ -586372,6 +586372,416 @@ $)
       GYCVKYDXMWJWJXGYEVLVMVNVCXJWDWHXKXIUHXSYAXQAWJWJBCDVQVRVTWAWBWC $.
   $}
 
+  ${
+    $( The base set of the standard model of arithmetic is the set of
+       nonnegative integers.  This is set.mm infrastructure for the semantics
+       of arithmetic, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnbas $p |- NN0 = ( Base ` ( CCfld |`s NN0 ) ) $=
+      ( cn0 ccnfld csubmnd cfv wcel cress cbs wceq nn0subm eqid submbas ax-mp
+      co ) ABCDEABAFMZGDHIANBNJKL $.
+  $}
+
+  ${
+    $( The zero of the standard model of arithmetic is the number zero.
+       This is set.mm infrastructure for the semantics of arithmetic, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdn0 $p |- 0 = ( 0g ` ( CCfld |`s NN0 ) ) $=
+      ( cn0 ccnfld csubmnd cfv wcel cc0 cress co wceq nn0subm eqid cnfld0 subm0
+      c0g ax-mp ) ABCDEFBAGHZNDIJAPBFPKLMO $.
+  $}
+
+  ${
+    $( The unity of the standard model of arithmetic is the number one.  Its
+       multiplicative monoid is a restriction of the one of ~ df-cnfld , see ~
+       mgpress .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdn1 $p |- 1 = ( 1r ` ( CCfld |`s NN0 ) ) $=
+      ( c1 ccnfld cn0 cress cmgp cfv c0g cur cmnd wcel wss wceq crg cnring eqid
+      co cc ringmgp ringidval cvv ax-mp 1nn0 nn0sscn mgpbas cnfld1 ress0g mp3an
+      cnfldbas cnfldex nn0ex mgpress mp2an fveq2i eqtri eqtr4i ) ABCDPZEFZGFZUP
+      HFZABEFZCDPZGFZURUTIJZACJCQKAVBLBMJVCNBUTUTOZRUAUBUCCQUTVAAVAOQBUTVDUHUDB
+      AUTVDUESUFUGVAUQGBTJCTJVAUQLUIUJCBUPUTTTUPOVDUKULUMUNUPUSUQUQOUSOSUO $.
+  $}
+
+  ${
+    $( The addition of the standard model of arithmetic is the addition of
+       complex numbers.  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnadd $p |- + = ( +g ` ( CCfld |`s NN0 ) ) $=
+      ( cn0 cvv wcel caddc ccnfld cress co cplusg cfv wceq nn0ex eqid ressplusg
+      cnfldadd ax-mp ) ABCDEAFGZHIJKADEPBPLNMO $.
+  $}
+
+  ${
+    $( The multiplication of the standard model of arithmetic is the
+       multiplication of complex numbers.  This is set.mm infrastructure for
+       the semantics of arithmetic, with no Lean counterpart.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    stdnmul $p |- x. = ( .r ` ( CCfld |`s NN0 ) ) $=
+      ( cn0 cvv wcel cmul ccnfld cress co cmulr cfv wceq eqid cnfldmul ressmulr
+      nn0ex ax-mp ) ABCDEAFGZHIJNAEPDBPKLMO $.
+  $}
+
+  ${
+    $( The order of the standard model of arithmetic is the order of the
+       real numbers.  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnle $p |- <_ = ( le ` ( CCfld |`s NN0 ) ) $=
+      ( cn0 cvv wcel cle ccnfld cress co cple cfv wceq nn0ex eqid cnfldle ax-mp
+      ressle ) ABCDEAFGZHIJKAEDBPPLMON $.
+  $}
+
+  ${
+    $( The strict order of the standard model of arithmetic is the strict
+       order of the integers, by ~ pltval and ~ stdnle .  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnlt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( A ( lt ` ( CCfld |`s NN0 )
+        ) B <-> A < B ) ) $=
+      ( cn0 wcel wa ccnfld cress co cplt cfv wbr cple wne clt cvv wb eqid nn0re
+      cle cr ovex pltval mp3an1 ltlen syl2an stdnle breqi anbi12i bitrdi bitr4d
+      necom ) ACDZBCDZEZABFCGHZIJZKZABUOLJZKZABMZEZABNKZUOODULUMUQVAPFCGUAOCCUP
+      UOURABURQUPQUBUCUNVBABSKZBAMZEZVAULATDBTDVBVEPUMARBRABUDUEVCUSVDUTABSURUF
+      UGBAUKUHUIUJ $.
+  $}
+
+  ${
+    $( The value of the numeral of a successor in a semiring is the value of
+       the numeral plus one.  The two cases of ~ numnsuc are handled with ~
+       numnp1 and ~ numn1 .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnnumsuc $p |- ( ( W e. SRing /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F
+        e. ( ( Base ` W ) ^m NN0 ) ) /\ N e. NN0 ) -> ( B ( ( TValn ` W ) ` (
+        Numn ` ( N + 1 ) ) ) F ) = ( ( B ( ( TValn ` W ) ` ( Numn ` N ) ) F ) (
+        +g ` W ) ( 1r ` W ) ) ) $=
+      ( csrg wcel cfv cn0 co wa c1 cnumn wceq cc0 conen syl fveq2d syl2anc eqid
+      adantr cbs cmap w3a caddc ctvaln cur cplusg cpln simpr numnp1 oveqd simp1
+      cn simp2 numnnn0 tconenn0 a1i jca tvalnpln syl3anc tvalnone oveq2d 3eqtrd
+      nnnn0 oveq1d 0p1e1 eqtrdi numn1 eqtrd czeron numn0 tvalnzero cmnd srgidcl
+      c0g srgmnd mndlid eqtr4d wo simp3 elnn0 sylib mpjaodan ) DEFZADUAGZHUBIZF
+      BWFFJZCHFZUCZCUMFZABCKUDIZLGZDUEGZGZIZABCLGZWMGZIZDUFGZDUGGZIZMCNMZWIWJJZ
+      WOABWPOUHIZWMGZIZWRABOWMGZIZWTIZXAXCWNXEABXCWLXDWMXCWJWLXDMWIWJUIZCUJPQUK
+      XCWDWGWPHFZOHFZJXFXIMWIWDWJWDWGWHULZTZWIWGWJWDWGWHUNZTZXCXKXLXCWHXKXCWJWH
+      XJCVDPCUOPXLXCUPUQURWPAOBEDUSUTXCXHWSWRWTXCWDWGXHWSMZXNXPABEDVAZRVBVCWIXB
+      JZWOWSXAXSWOXHWSXSWNXGABXSWLOWMXSWLKLGOXSWKKLXSWKNKUDIKXSCNKUDWIXBUIZVEVF
+      VGQVHVGQUKXSWDWGXQWIWDXBXMTZWIWGXBXOTZXRRVIXSXADVOGZWSWTIZWSXSWRYCWSWTXSW
+      RABVJWMGZIZYCXSWQYEABXSWPVJWMXSWPNLGVJXSCNLXTQVKVGQUKXSWDWGYFYCMYAYBABEDV
+      LRVIVEXSDVMFZWSWEFZYDWSMXSWDYGYADVPPXSWDYHYAWEDWSWESZWSSVNPWEWTDWSYCYIWTS
+      YCSVQRVIVRWIWHWJXBVSWDWGWHVTCWAWBWC $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y F $.
+    $d x y N $.
+    $d x y W $.
+    $( The value of the numeral of ` N ` in a semiring is the ` N ` -th
+       multiple of the unity.  The proof is by induction with ~ nn0indd and ~
+       stdnnumsuc .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnnum $p |- ( ( W e. SRing /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e.
+        ( ( Base ` W ) ^m NN0 ) ) /\ N e. NN0 ) -> ( B ( ( TValn ` W ) ` ( Numn
+        ` N ) ) F ) = ( N ( .g ` W ) ( 1r ` W ) ) ) $=
+      ( vx wcel cfv cn0 co wa cnumn wceq cc0 id fveq2d oveqd oveq1d eqeq12d syl
+      eqid vy csrg cbs ctvaln cur cmg cv c1 caddc c0g czeron numn0 fveq2i oveqi
+      tvalnzero eqtrid simpl srgidcl mulg0 eqtr4d cplusg simplll simpllr simplr
+      cmap stdnnumsuc syl3anc simpr eqtrd cmnd srgmnd mulgnn0p1 nn0indd 3impa )
+      DUBFZADUCGZHVEIZFBVQFJZCHFABCKGZDUDGZGZIZCDUEGZDUFGZIZLZVOVRJZABEUGZKGZVT
+      GZIZWHWCWDIZLABMKGZVTGZIZMWCWDIZLABUAUGZKGZVTGZIZWQWCWDIZLZABWQUHUIIZKGZV
+      TGZIZXCWCWDIZLWFEUACWHMLZWKWOWLWPXHWJWNABXHWIWMVTXHWHMKXHNZOOPXHWHMWCWDXI
+      QRWHWQLZWKWTWLXAXJWJWSABXJWIWRVTXJWHWQKXJNZOOPXJWHWQWCWDXKQRWHXCLZWKXFWLX
+      GXLWJXEABXLWIXDVTXLWHXCKXLNZOOPXLWHXCWCWDXMQRWHCLZWKWBWLWEXNWJWAABXNWIVSV
+      TXNWHCKXNNZOOPXNWHCWCWDXOQRWGWODUJGZWPWGWOABUKVTGZIXPWNXQABWMUKVTULUMUNAB
+      UBDUOUPWGWCVPFZWPXPLWGVOXRVOVRUQVPDWCVPTZWCTURZSVPWDDWCXPXSXPTWDTZUSSUTWG
+      WQHFZJZXBJZXFXAWCDVAGZIZXGYDXFWTWCYEIZYFYDVOVRYBXFYGLVOVRYBXBVBZVOVRYBXBV
+      CWGYBXBVDZABWQDVFVGYDWTXAWCYEYCXBVHQVIYDDVJFZYBXRXGYFLYDVOYJYHDVKSYIYDVOX
+      RYHXTSVPYEWDDWQWCXSYAYETVLVGUTVMVN $.
+  $}
+
+  ${
+    $( In the standard model of arithmetic the ` N ` -th multiple of the
+       unity is ` N ` .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnmulg1 $p |- ( N e. NN0 -> ( N ( .g ` ( CCfld |`s NN0 ) ) ( 1r ` (
+        CCfld |`s NN0 ) ) ) = N ) $=
+      ( cn0 wcel ccnfld cress co cur cfv cmg c1 stdn1 csubmnd wceq nn0subm 1nn0
+      oveq2i eqid submmulg cc syl mp3an13 cmul cz ax-1cn cnfldmulg mpan2 mulrid
+      nn0z nn0cn eqtrd eqtr3d eqtr3id ) ABCZADBEFZGHZUNIHZFAJUPFZAJUOAUPKPUMAJD
+      IHZFZUQABDLHCUMJBCUSUQMNOBURUPDUNAJURQUNQUPQRUAUMUSAJUBFZAUMAUCCZUSUTMZAU
+      HVAJSCVBUDAJUEUFTUMASCUTAMAUIAUGTUJUKUL $.
+  $}
+
+  ${
+    $( The assignments of the standard model of arithmetic are the sequences
+       of nonnegative integers.  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    stdnmap $p |- ( NN0 ^m NN0 ) = ( ( Base ` ( CCfld |`s NN0 ) ) ^m NN0 )
+        $=
+      ( cn0 ccnfld cress co cbs cfv cmap stdnbas oveq1i ) ABACDEFAGHI $.
+  $}
+
+  ${
+    $( In the standard model of arithmetic the value of the numeral of ` N `
+       is ` N ` , under any assignments.  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    stdnnumstd $p |- ( ( ( B e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) /\
+        N e. NN0 ) -> ( B ( ( TValn ` ( CCfld |`s NN0 ) ) ` ( Numn ` N ) ) F )
+        = N ) $=
+      ( cn0 cmap co wcel wa cnumn cfv ccnfld cress ctvaln cur cmg csrg cbs wceq
+      stdnmap eleq2i nn0srg simpl anbi12i sylib simpr stdnnum syl3anc stdnmulg1
+      a1i syl eqtrd ) ADDEFZGZBULGZHZCDGZHZABCIJKDLFZMJJFZCURNJUROJFZCUQURPGZAU
+      RQJDEFZGZBVBGZHZUPUSUTRVAUQUAUIUQUOVEUOUPUBUMVCUNVDULVBASTULVBBSTUCUDUOUP
+      UEZABCURUFUGUQUPUTCRVFCUHUJUK $.
+  $}
+
+  ${
+    $d b f A $.
+    $d b f K $.
+    $d b f ph $.
+    $d b f ps $.
+    stdnmodn.h1 $e |- ( ph -> A e. ( SForm ` K ) ) $.
+    stdnmodn.h2 $e |- ( ( ph /\ ( b e. ( NN0 ^m NN0 ) /\ f e. ( NN0 ^m NN0 ) )
+      ) -> ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) f <-> ps ) ) $.
+    $( A semiformula is true in the standard model of arithmetic if its
+       satisfaction under any pair of assignments is equivalent to a statement
+       independent of the assignments.  Used for closed atomic formulas, see ~
+       stdnmeq .  This is set.mm infrastructure for the semantics of
+       arithmetic, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnmodn $p |- ( ph -> ( ( CCfld |`s NN0 ) |=n A <-> ps ) ) $=
+      ( ccnfld cn0 cress co wbr wral cfv cvv wcel wb c0 ax-mp cmodn cmap cv cbs
+      csatn csform ovex a1i modnsform syl2anc stdnmap raleqi raleqbii 2ralbidva
+      bitr4di bitrd wne cc0 0nn0 ne0i wceq wa nn0ex map0g mp2an simplbi necon3i
+      r19.3rzv bitri ) AIJKLZCUAMZBDJJUBLZNZFVLNZBAVKFUCDUCCVJUEOOMZDVLNZFVLNZV
+      NAVKVODVJUDOJUBLZNZFVRNZVQAVJPQZCEUFOQVKVTRWAAIJKUGUHGCDEPVJFUIUJVPVSFVLV
+      RUKVODVLVRUKULUMUOAVOBFDVLVLHUNUPBVMVNVLSUQZBVMRJSUQZWBURJQWCUSJURUTTVLSJ
+      SVLSVAZJSVAZWCJPQZWFWDWEWCVBRVCVCJJPPVDVEVFVGTZBDVLVHTWBVMVNRWGVMFVLVHTVI
+      UO $.
+  $}
+
+  ${
+    $d b f M $.
+    $d b f N $.
+    $( An equation between numerals is true in the standard model of
+       arithmetic exactly when the numbers are equal.  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnmeq $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( CCfld |`s NN0 ) |=n ( (
+        Numn ` M ) =n ( Numn ` N ) ) <-> M = N ) ) $=
+      ( vf vb cn0 wcel wa wceq cnumn cfv co cc0 numnsterm syl2anc simpr numnnn0
+      a1i wb syl syl3anc ceqn csform csterm simpl 0nn0 sformeq mpbird cv ccnfld
+      jca cmap cress csatn wbr ctvaln cbs cvv ovex simpll simplr satneqb eleq2i
+      stdnmap anbi12i sylib biantrurd bitr4d stdnnumstd eqeq12d bitrd stdnmodn
+      ) AEFZBEFZGZABHZAIJZBIJZUAKZCLDVNVRLUBJFZVPLUCJZFZVQVTFZGZVNWAWBVNVLLEFZW
+      AVLVMUDZWDVNUEQZLAMNVNVMWDWBVLVMOZWFLBMNUJVNWDVPEFZVQEFZVSWCRWFVNVLWHWEAP
+      ZSVNVMWIWGBPZSVPVQLUFTUGVNDUHZEEUKKZFZCUHZWMFZGZGZWLWOVRUIEULKZUMJJUNZWLW
+      OVPWSUOJZJKZWLWOVQXAJKZHZVOWRWTWLWSUPJEUKKZFZWOXEFZGZXDGZXDWRWSUQFZWHWIWT
+      XIRXJWRUIEULURQWRVLWHVLVMWQUSZWJSWRVMWIVLVMWQUTZWKSVPWLVQWOUQWSVATWRXHXDW
+      RWQXHVNWQOZWNXFWPXGWMXEWLVCVBWMXEWOVCVBVDVEVFVGWRXBAXCBWRWQVLXBAHXMXKWLWO
+      AVHNWRWQVMXCBHXMXLWLWOBVHNVIVJVK $.
+  $}
+
+  ${
+    $d b f M $.
+    $d b f N $.
+    $( An inequation between numerals is true in the standard model of
+       arithmetic exactly when the numbers differ.  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnmne $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( CCfld |`s NN0 ) |=n ( (
+        Numn ` M ) =/=n ( Numn ` N ) ) <-> M =/= N ) ) $=
+      ( vf vb cn0 wcel wa wne cnumn cfv cc0 a1i numnsterm syl2anc simpr numnnn0
+      co wb syl syl3anc cnen csform csterm simpl 0nn0 jca sformne mpbird ccnfld
+      cv cmap cress csatn wbr ctvaln cbs cvv ovex simpll simplr satnneb stdnmap
+      eleq2i anbi12i sylib biantrurd bitr4d stdnnumstd neeq12d bitrd stdnmodn
+      wceq ) AEFZBEFZGZABHZAIJZBIJZUAQZCKDVOVSKUBJFZVQKUCJZFZVRWAFZGZVOWBWCVOVM
+      KEFZWBVMVNUDZWEVOUELZKAMNVOVNWEWCVMVNOZWGKBMNUFVOWEVQEFZVREFZVTWDRWGVOVMW
+      IWFAPZSVOVNWJWHBPZSVQVRKUGTUHVODUJZEEUKQZFZCUJZWNFZGZGZWMWPVSUIEULQZUMJJU
+      NZWMWPVQWTUOJZJQZWMWPVRXBJQZHZVPWSXAWMWTUPJEUKQZFZWPXFFZGZXEGZXEWSWTUQFZW
+      IWJXAXJRXKWSUIEULURLWSVMWIVMVNWRUSZWKSWSVNWJVMVNWRUTZWLSVQWMVRWPUQWTVATWS
+      XIXEWSWRXIVOWROZWOXGWQXHWNXFWMVBVCWNXFWPVBVCVDVEVFVGWSXCAXDBWSWRVMXCAVLXN
+      XLWMWPAVHNWSWRVNXDBVLXNXMWMWPBVHNVIVJVK $.
+  $}
+
+  ${
+    $d b f M $.
+    $d b f N $.
+    $( A strict inequality between numerals is true in the standard model of
+       arithmetic exactly when it holds between the numbers.  This is set.mm
+       infrastructure for the semantics of arithmetic, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnmlt $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( CCfld |`s NN0 ) |=n ( (
+        Numn ` M ) <n ( Numn ` N ) ) <-> M < N ) ) $=
+      ( vf vb cn0 wcel wa wbr cnumn cfv cc0 a1i numnsterm syl2anc simpr numnnn0
+      co wb syl syl3anc clt cltn csform csterm simpl 0nn0 jca sformlt mpbird cv
+      cmap ccnfld cress csatn ctvaln cplt cbs cvv simpll simplr satnltb stdnmap
+      ovex eleq2i anbi12i sylib biantrurd bitr4d wceq stdnnumstd breq12d stdnlt
+      bitrd stdnmodn ) AEFZBEFZGZABUAHZAIJZBIJZUBQZCKDVQWAKUCJFZVSKUDJZFZVTWCFZ
+      GZVQWDWEVQVOKEFZWDVOVPUEZWGVQUFLZKAMNVQVPWGWEVOVPOZWIKBMNUGVQWGVSEFZVTEFZ
+      WBWFRWIVQVOWKWHAPZSVQVPWLWJBPZSVSVTKUHTUIVQDUJZEEUKQZFZCUJZWPFZGZGZWOWRWA
+      ULEUMQZUNJJHZWOWRVSXBUOJZJQZWOWRVTXDJQZXBUPJZHZVRXAXCWOXBUQJEUKQZFZWRXIFZ
+      GZXHGZXHXAXBURFZWKWLXCXMRXNXAULEUMVCLXAVOWKVOVPWTUSZWMSXAVPWLVOVPWTUTZWNS
+      VSWOVTWRURXBVATXAXLXHXAWTXLVQWTOZWQXJWSXKWPXIWOVBVDWPXIWRVBVDVEVFVGVHXAXH
+      ABXGHZVRXAXEAXFBXGXAWTVOXEAVIXQXOWOWRAVJNXAWTVPXFBVIXQXPWOWRBVJNVKXAVOVPX
+      RVRRXOXPABVLNVMVMVN $.
+  $}
+
+  ${
+    $d b f M $.
+    $d b f N $.
+    $( A negated strict inequality between numerals is true in the standard
+       model of arithmetic exactly when the numbers are not in strict order.
+       This is set.mm infrastructure for the semantics of arithmetic, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    stdnmnlt $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( ( CCfld |`s NN0 ) |=n (
+        ( Numn ` M ) -.<n ( Numn ` N ) ) <-> -. M < N ) ) $=
+      ( vf vb cn0 wcel wa wbr wn cnumn cfv co cc0 a1i numnsterm syl2anc numnnn0
+      simpr wb syl clt cnltn csform csterm simpl jca sformnlt syl3anc mpbird cv
+      0nn0 cmap ccnfld cress csatn ctvaln cplt cbs ovex simpll satnnltb stdnmap
+      cvv simplr eleq2i anbi12i biantrurd bitr4d wceq stdnnumstd breq12d stdnlt
+      sylib bitrd notbid stdnmodn ) AEFZBEFZGZABUAHZIZAJKZBJKZUBLZCMDVSWDMUCKFZ
+      WBMUDKZFZWCWFFZGZVSWGWHVSVQMEFZWGVQVRUEZWJVSUKNZMAOPVSVRWJWHVQVRRZWLMBOPU
+      FVSWJWBEFZWCEFZWEWISWLVSVQWNWKAQZTVSVRWOWMBQZTWBWCMUGUHUIVSDUJZEEULLZFZCU
+      JZWSFZGZGZWRXAWDUMEUNLZUOKKHZWRXAWBXEUPKZKLZWRXAWCXGKLZXEUQKZHZIZWAXDXFWR
+      XEURKEULLZFZXAXMFZGZXLGZXLXDXEVCFZWNWOXFXQSXRXDUMEUNUSNXDVQWNVQVRXCUTZWPT
+      XDVRWOVQVRXCVDZWQTWBWRWCXAVCXEVAUHXDXPXLXDXCXPVSXCRZWTXNXBXOWSXMWRVBVEWSX
+      MXAVBVEVFVMVGVHXDXKVTXDXKABXJHZVTXDXHAXIBXJXDXCVQXHAVIYAXSWRXAAVJPXDXCVRX
+      IBVIYAXTWRXABVJPVKXDVQVRYBVTSXSXTABVLPVNVOVNVP $.
+  $}
+
+  ${
+    $d b f M $.
+    $d b f N $.
+    $( The sum of two numerals equals the numeral of the sum, in the
+       standard model of arithmetic.  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    stdnmpln $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( CCfld |`s NN0 ) |=n ( (
+        ( Numn ` M ) +n ( Numn ` N ) ) =n ( Numn ` ( M + N ) ) ) ) $=
+      ( vf cn0 wcel wa co cnumn cfv caddc cc0 a1i numnsterm syl2anc numnnn0 syl
+      wceq syl3anc cvv stdnnumstd ccnfld cress cpln ceqn cmodn wbr eqidd csform
+      vb csterm simpl 0nn0 simpr stermplncl nn0addcl jca tcplnnn nnnn0d sformeq
+      wb cn mpbird cv cmap ctvaln cbs ovex simpll simplr satneqb stdnmap eleq2i
+      csatn anbi12i sylib biantrurd bitr4d cplusg tvalnpln stdnadd eqcomi eqtrd
+      oveq123d eqeq12d bitrd stdnmodn ) ADEZBDEZFZUADUBGZAHIZBHIZUCGZABJGZHIZUD
+      GZUEUFWNWNQZWIWNUGWIWQWPCKUIWIWPKUHIEZWMKUJIZEZWOWSEZFZWIWTXAWIWKWSEZWLWS
+      EZWTWIWGKDEZXCWGWHUKZXEWIULLZKAMNWIWHXEXDWGWHUMZXGKBMNWKWLKUNNWIWNDEZXEXA
+      WIWGWHXIXFXHABUOZNZXGKWNMNUPWIXEWMDEZWODEZWRXBUTXGWIWMWIWKDEZWLDEZWMVAEZW
+      IWGXNXFAOZPWIWHXOXHBOZPWKWLUQZNURWIXIXMXKWNOZPWMWOKUSRVBWIUIVCZDDVDGZEZCV
+      CZYBEZFZFZYAYDWPWJVMIIUFZYAYDWMWJVEIZIGZYAYDWOYIIGZQZWQYGYHYAWJVFIDVDGZEZ
+      YDYMEZFZYLFZYLYGWJSEZXLXMYHYQUTYRYGUADUBVGLZYGWMYGXNXOXPYGWGXNWGWHYFVHZXQ
+      PZYGWHXOWGWHYFVIZXRPZXSNURYGXIXMYGWGWHXIYTUUBXJNZXTPWMYAWOYDSWJVJRYGYPYLY
+      GYFYPWIYFUMZYCYNYEYOYBYMYAVKVLYBYMYDVKVLVNVOZVPVQYGYJWNYKWNYGYJYAYDWKYIIG
+      ZYAYDWLYIIGZWJVRIZGZWNYGYRYPXNXOFYJUUJQYSUUFYGXNXOUUAUUCUPWKYAWLYDSWJVSRY
+      GUUGAUUHBUUIJUUIJQYGJUUIVTWALYGYFWGUUGAQUUEYTYAYDATNYGYFWHUUHBQUUEUUBYAYD
+      BTNWCWBYGYFXIYKWNQUUEUUDYAYDWNTNWDWEWFVB $.
+  $}
+
+  ${
+    $d b f M $.
+    $d b f N $.
+    $( The product of two numerals equals the numeral of the product, in the
+       standard model of arithmetic.  This is set.mm infrastructure for the
+       semantics of arithmetic, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    stdnmmun $p |- ( ( M e. NN0 /\ N e. NN0 ) -> ( CCfld |`s NN0 ) |=n ( (
+        ( Numn ` M ) .n ( Numn ` N ) ) =n ( Numn ` ( M x. N ) ) ) ) $=
+      ( vf cn0 wcel wa co cnumn cfv cmul wceq cc0 a1i numnsterm syl2anc numnnn0
+      syl syl3anc cvv stdnnumstd ccnfld cress cmun ceqn cmodn wbr csform csterm
+      vb eqidd simpl simpr stermmuncl nn0mulcl jca wb cn tcmunnn nnnn0d sformeq
+      0nn0 mpbird cv cmap csatn ctvaln cbs simpll simplr satneqb stdnmap eleq2i
+      ovex anbi12i sylib biantrurd bitr4d cmulr tvalnmun stdnmul oveq123d eqtrd
+      eqcomi eqeq12d bitrd stdnmodn ) ADEZBDEZFZUADUBGZAHIZBHIZUCGZABJGZHIZUDGZ
+      UEUFWNWNKZWIWNUJWIWQWPCLUIWIWPLUGIEZWMLUHIZEZWOWSEZFZWIWTXAWIWKWSEZWLWSEZ
+      WTWIWGLDEZXCWGWHUKZXEWIVAMZLANOWIWHXEXDWGWHULZXGLBNOWKWLLUMOWIWNDEZXEXAWI
+      WGWHXIXFXHABUNZOZXGLWNNOUOWIXEWMDEZWODEZWRXBUPXGWIWMWIWKDEZWLDEZWMUQEZWIW
+      GXNXFAPZQWIWHXOXHBPZQWKWLURZOUSWIXIXMXKWNPZQWMWOLUTRVBWIUIVCZDDVDGZEZCVCZ
+      YBEZFZFZYAYDWPWJVEIIUFZYAYDWMWJVFIZIGZYAYDWOYIIGZKZWQYGYHYAWJVGIDVDGZEZYD
+      YMEZFZYLFZYLYGWJSEZXLXMYHYQUPYRYGUADUBVMMZYGWMYGXNXOXPYGWGXNWGWHYFVHZXQQZ
+      YGWHXOWGWHYFVIZXRQZXSOUSYGXIXMYGWGWHXIYTUUBXJOZXTQWMYAWOYDSWJVJRYGYPYLYGY
+      FYPWIYFULZYCYNYEYOYBYMYAVKVLYBYMYDVKVLVNVOZVPVQYGYJWNYKWNYGYJYAYDWKYIIGZY
+      AYDWLYIIGZWJVRIZGZWNYGYRYPXNXOFYJUUJKYSUUFYGXNXOUUAUUCUOWKYAWLYDSWJVSRYGU
+      UGAUUHBUUIJUUIJKYGJUUIVTWCMYGYFWGUUGAKUUEYTYAYDATOYGYFWHUUHBKUUEUUBYAYDBT
+      OWAWBYGYFXIYKWNKUUEUUDYAYDWNTOWDWEWFVB $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

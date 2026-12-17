@@ -18,7 +18,7 @@ available. Mathboxes are not.
 - Anchors. Besides a `$p` label, the anchor may be a `$a` label (for example
   `df-npair`) or `sec:<exact section title>` (for example
   `sec:Abstract provability`), which inserts right after that section header.
-  `ANCHOR=... show.py` accepts the same forms.
+  `ANCHOR=... show` accepts the same forms.
 - Put `LIBRARY = "the Foundation library for Lean"` in a module whose `lean`
   names come from Foundation. The `module` field is then the Foundation module,
   such as `Foundation.FirstOrder.Incompleteness.First`.
@@ -40,10 +40,10 @@ available. Mathboxes are not.
 Read the sections "Codes with a tag", "Codes of terms of arithmetic" and
 "Codes of formulas of arithmetic" in `mm/set.mm` (grep `df-ctag`, `df-bvar`,
 `df-eqn`). Finished modules to copy from and whose theorems you use:
-`agent_gpair.py` (`npair*`), `agent_grec.py` (`nn0frecs*`), `agent_gacc.py`
-(`ctag*`, `carg*`, `cfst*`, `csnd*`, `ccode*`), `agent_gtc.py` (`tc*`, term
-constructors), `agent_gfc.py` (`fc*`, formula constructors). Their docstrings
-and `text` fields describe each theorem; get exact statements with `show.py`.
+`tmp/port/agent_gpair.py` (`npair*`), `tmp/port/agent_grec.py` (`nn0frecs*`), `tmp/port/agent_gacc.py`
+(`ctag*`, `carg*`, `cfst*`, `csnd*`, `ccode*`), `tmp/port/agent_gtc.py` (`tc*`, term
+constructors), `tmp/port/agent_gfc.py` (`fc*`, formula constructors). Their docstrings
+and `text` fields describe each theorem; get exact statements with `show`.
 
 Every recursive operation is `F = frecs ( < , NN0 , ( x e. _V , g e. _V |-> C ) )`.
 The recipe for an equation such as "value of F at `( A +n B )`":
@@ -88,19 +88,30 @@ that mentions three verifiers, `verify markup` or `mmverify`.
   set.mm conventions (ASCII, `~ label` references to existing labels,
   math tokens in backquotes separated by spaces).
 
-## Tools are Nim programs (since 17-Dec-2026)
+## Tools are Nim programs, worksheets are throwaway files
 
-`compress`, `finish`, `merge` and `defs` are Nim programs in `tools/port/`
-(`compress.nim`, `finish.nim`, `merge.nim`, `defs.nim`, shared code in
-`common.nim`). Build them once with `nimble porttools`; the binaries land
-next to the sources and are ignored by git. There are no shell scripts any
-more: `finish.sh`, `merge.sh`, `merge_built.sh`, `defs_apply.sh`,
-`setup.sh` and `compress.py` are gone.
+Since 17-Dec-2026 every lasting tool is a Nim program in `tools/port/`
+(`build`, `show`, `compress`, `finish`, `merge`, `defs`, `namecheck`,
+`defcheck`; shared code in `common.nim` and `provers.nim`). Build them once
+with `nimble porttools`. There are no shell or Python tools any more.
 
-- Worker: `WORK=dir SRC=dir/base.mm tools/port/finish label1 label2 ...`
-- Coordinator: `tools/port/merge build anchor module "message"` rebuilds a
-  worksheet module against the current database;
-  `tools/port/merge built anchor workdir module "message"` takes the block
-  a work folder's `set.mm` adds to its `base.mm`. Definitions:
-  `tools/port/defs generator.py "message"`.
+Worksheets, the scripts that generate them and one-shot definition
+generators are not kept: they live in your work directory or in
+`tmp/port/` (ignored by git) and are never committed. The modules this
+guide names as examples (`agent_gpair.py` and so on) are in `tmp/port/` on
+this machine; they are Python modules with a list `ALL`, and many import
+helper engines from each other and from the old `tmp/port/port.py`, so put
+`tmp/port` on `sys.path` when you reuse them. The expander reads JSON:
+turn a module into a worksheet with
+`json.dump({"author": AUTHOR, "library": LIBRARY, "theorems": ALL}, f)`.
+
+- Worker: `SRC=dir/base.mm WORK=dir tools/port/build <anchor> sheet.json`,
+  then `SRC=dir/base.mm WORK=dir tools/port/finish label1 label2 ...`.
+  Report the worksheet path and the work directory; the coordinator merges
+  from them.
+- Coordinator: `tools/port/merge build <anchor> sheet.json "message"`
+  rebuilds a worksheet against the current database;
+  `tools/port/merge built <anchor> <workdir> "message"` takes the block a
+  work folder's `set.mm` adds to its `base.mm`. Definitions: write the new
+  database to a file, then `tools/port/defs new.mm "message"`.
 - `STOP` and `MARKUP` are no longer used.

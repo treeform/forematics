@@ -259,7 +259,10 @@ proc theoremLabels*(text: string): seq[string] =
     if words.len > 2 and words[1] == "$p":
       result.add(words[0])
 
-proc anchorEnd*(lines: seq[string], anchor: string): int {.raises: [PortError].} =
+proc anchorEnd*(
+  lines: seq[string],
+  anchor: string
+): int {.raises: [PortError].} =
   ## Returns the index of the last line of an anchor's block or header.
   if anchor.startsWith("sec:"):
     let title = "  " & anchor[4 .. ^1]

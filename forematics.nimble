@@ -13,5 +13,5 @@ task tree, "Build the offline Tree of Mathematics and its proof pages":
   echo "Open tmp/explorer/tree.html in a browser."
 
 task porttools, "Build the porting tools next to their sources":
-  for tool in ["compress", "finish", "merge", "defs"]:
+  for tool in ["build", "show", "compress", "finish", "merge", "defs", "namecheck", "defcheck"]:
     exec "nim c -d:release --hints:off tools/port/" & tool & ".nim"

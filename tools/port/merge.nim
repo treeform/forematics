@@ -1,9 +1,9 @@
 ## Coordinator's merge step: adds a worker's theorems to `mm/set.mm`.
 ##
-##   nim r -d:release tools/port/merge.nim build anchor module "message"
-##   nim r -d:release tools/port/merge.nim built anchor workdir module "message"
+##   tools/port/merge build anchor worksheet.json "message"
+##   tools/port/merge built anchor workdir "message"
 ##
-## `build` expands the worksheet module against the current database.
+## `build` expands the worksheet against the current database.
 ## `built` takes the block that a work folder's `set.mm` adds to its
 ## `base.mm`, for batches whose proofs are already there. Both run inside
 ## the merge lock, verify the whole result and commit it.
@@ -14,14 +14,14 @@ import
 const
   Trailer = "\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"
 
-proc buildBlock(anchor, module, target: string): seq[string] =
-  ## Expands a worksheet module into a new database and lists its labels.
-  discard run(
-    "cd " & quoteShell(repoDir()) & " && WORK=" & quoteShell(target.parentDir) &
-    " python3 -I tools/port/build.py " & quoteShell(anchor) & " " &
-    quoteShell(module) & " > " & quoteShell(target.parentDir / "blocks.txt")
+proc buildBlock(anchor, sheet, target: string): seq[string] =
+  ## Expands a worksheet into a new database and lists its labels.
+  let blocks = run(
+    "WORK=" & quoteShell(target.parentDir) & " " &
+    quoteShell(repoDir() / "tools" / "port" / "build") & " " &
+    quoteShell(anchor) & " " & quoteShell(sheet) & " 2>/dev/null"
   )
-  theoremLabels(readFile(target.parentDir / "blocks.txt"))
+  theoremLabels(blocks)
 
 proc spliceBlock(anchor, workDir, target: string): seq[string] =
   ## Puts a work folder's added block after the anchor of the database.
@@ -49,13 +49,12 @@ proc merge(mode: string, args: seq[string]) =
     work = checkDir() / "merge"
     target = work / "set.mm"
     database = repoDir() / "mm" / "set.mm"
-    module = args[^2]
     message = args[^1]
   createDir(work)
   let labels =
     case mode
     of "build":
-      buildBlock(args[0], module, target)
+      buildBlock(args[0], args[1], target)
     of "built":
       spliceBlock(args[0], args[1], target)
     else:
@@ -70,17 +69,15 @@ proc merge(mode: string, args: seq[string]) =
     fail($long & " new lines are longer than " & $MaxLine & " characters")
   copyFile(target, database)
   discard run(
-    "cd " & quoteShell(repoDir()) & " && git add mm/set.mm tools/port/" &
-    module & ".py && git commit -q -m " & quoteShell(message & Trailer)
+    "cd " & quoteShell(repoDir()) & " && git add mm/set.mm && " &
+    "git commit -q -m " & quoteShell(message & Trailer)
   )
   echo "ALL CHECKS PASSED for ", labels.len, " theorems, committed"
 
 let args = commandLineParams()
-if args.len notin [4, 5] or
-  (args[0] == "build" and args.len != 4) or
-  (args[0] == "built" and args.len != 5):
-    quit("usage: merge build anchor module message | " &
-      "merge built anchor workdir module message")
+if args.len != 4 or args[0] notin ["build", "built"]:
+  quit("usage: merge build anchor worksheet.json message | " &
+    "merge built anchor workdir message")
 lockMerges()
 try:
   merge(args[0], args[1 .. ^1])

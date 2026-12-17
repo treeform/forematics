@@ -570890,6 +570890,525 @@ $)
   $}
 
 
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Codes with a tag
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+  A code is a number ` ( ( T NPair X ) + 1 ) ` with tag ` T ` and argument
+  ` X ` .  Adding one makes every code larger than its argument, and keeps
+  zero from being a code.  When the argument is itself a pair, ` CFst ` and
+  ` CSnd ` give its parts.
+$)
+
+  $c CTag $.
+
+  $( Extend class notation with the constant ` CTag ` . $)
+  cctag $a class CTag $.
+
+  ${
+    $( Define the tag of a code, see ~ df-npair .  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-ctag $a |- CTag = ( x e. NN0 |-> ( 1st ` ( `' NPair ` ( x - 1 ) )
+      ) ) $.
+  $}
+
+  $c CArg $.
+
+  $( Extend class notation with the constant ` CArg ` . $)
+  ccarg $a class CArg $.
+
+  ${
+    $( Define the argument of a code, see ~ df-ctag .  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-carg $a |- CArg = ( x e. NN0 |-> ( 2nd ` ( `' NPair ` ( x - 1 ) )
+      ) ) $.
+  $}
+
+  $c CFst $.
+
+  $( Extend class notation with the constant ` CFst ` . $)
+  ccfst $a class CFst $.
+
+  ${
+    $( Define the first part of the argument of a code whose argument is a
+       pair.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-cfst $a |- CFst = ( x e. NN0 |-> ( 1st ` ( `' NPair ` ( CArg ` x )
+      ) ) ) $.
+  $}
+
+  $c CSnd $.
+
+  $( Extend class notation with the constant ` CSnd ` . $)
+  ccsnd $a class CSnd $.
+
+  ${
+    $( Define the second part of the argument of a code whose argument is a
+       pair.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-csnd $a |- CSnd = ( x e. NN0 |-> ( 2nd ` ( `' NPair ` ( CArg ` x )
+      ) ) ) $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Codes of terms of arithmetic
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+  Terms of the language of ordered rings, coded as nonnegative integers.
+  Bound variables are de Bruijn indices and free variables are numbered
+  separately, as in the Foundation library for Lean.
+$)
+
+  $c BVar $.
+
+  $( Extend class notation with the constant ` BVar ` . $)
+  cbvar $a class BVar $.
+
+  ${
+    $( Define the code of the bound variable with a given de Bruijn index.
+       AI generated:  this definition and its description were written by
+       the Claude Fable 5.2 AI model, not by a human.  (Contributed by
+       Fable 5.2 AI, 16-Dec-2026.) $)
+    df-bvar $a |- BVar = ( x e. NN0 |-> ( ( 0 NPair x ) + 1 ) ) $.
+  $}
+
+  $c FVar $.
+
+  $( Extend class notation with the constant ` FVar ` . $)
+  cfvar $a class FVar $.
+
+  ${
+    $( Define the code of the free variable with a given number.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-fvar $a |- FVar = ( x e. NN0 |-> ( ( 1 NPair x ) + 1 ) ) $.
+  $}
+
+  $c 0n $.
+
+  $( Extend class notation with the constant ` 0n ` . $)
+  czeron $a class 0n $.
+
+  ${
+    $( Define the code of the constant zero of arithmetic.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-zeron $a |- 0n = ( ( 2 NPair 0 ) + 1 ) $.
+  $}
+
+  $c 1n $.
+
+  $( Extend class notation with the constant ` 1n ` . $)
+  conen $a class 1n $.
+
+  ${
+    $( Define the code of the constant one of arithmetic.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-onen $a |- 1n = ( ( 3 NPair 0 ) + 1 ) $.
+  $}
+
+  $c +n $.
+
+  $( Extend class notation with the constant ` +n ` . $)
+  cpln $a class +n $.
+
+  ${
+    $d x y $.
+    $( Define the code of a sum of two terms.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-pln $a |- +n = ( x e. NN0 , y e. NN0 |-> ( ( 4 NPair ( x NPair y )
+      ) + 1 ) ) $.
+  $}
+
+  $c .n $.
+
+  $( Extend class notation with the constant ` .n ` . $)
+  cmun $a class .n $.
+
+  ${
+    $d x y $.
+    $( Define the code of a product of two terms.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-mun $a |- .n = ( x e. NN0 , y e. NN0 |-> ( ( 5 NPair ( x NPair y )
+      ) + 1 ) ) $.
+  $}
+
+  $c TLv $.
+
+  $( Extend class notation with the constant ` TLv ` . $)
+  ctlv $a class TLv $.
+
+  ${
+    $d g x $.
+    $( Define the set of levels of a number: the numbers ` n ` such that it
+       is the code of a term whose bound variables all have index less than
+       ` n ` . It is empty for a number that is not the code of a term.
+       See ~ df-sterm .  AI generated:  this definition and its description
+       were written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-tlv $a |- TLv = frecs ( < , NN0 , ( x e. _V , g e. _V |-> if ( (
+      CTag ` x ) = 0 , ( ZZ>= ` ( ( CArg ` x ) + 1 ) ) , if ( ( CTag ` x
+      ) = 1 , NN0 , if ( ( x = 0n \/ x = 1n ) , NN0 , if ( ( ( CTag ` x )
+      = 4 \/ ( CTag ` x ) = 5 ) , ( ( g ` ( CFst ` x ) ) i^i ( g ` ( CSnd
+      ` x ) ) ) , (/) ) ) ) ) ) ) $.
+  $}
+
+  $c STerm $.
+
+  $( Extend class notation with the constant ` STerm ` . $)
+  csterm $a class STerm $.
+
+  ${
+    $d n t $.
+    $( Define the set of codes of semiterms with ` n ` bound variables:
+       terms whose bound variables all have index less than ` n ` .  The
+       value at zero is the set of codes of terms without bound variables.
+       AI generated:  this definition and its description were written by
+       the Claude Fable 5.2 AI model, not by a human.  (Contributed by
+       Fable 5.2 AI, 16-Dec-2026.) $)
+    df-sterm $a |- STerm = ( n e. NN0 |-> { t e. NN0 | n e. ( TLv ` t ) }
+      ) $.
+  $}
+
+  $c TBSh $.
+
+  $( Extend class notation with the constant ` TBSh ` . $)
+  ctbsh $a class TBSh $.
+
+  ${
+    $d g x $.
+    $( Define the shift of bound variables in a term: every index is raised
+       by one.  It is used when a term is moved under a quantifier.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-tbsh $a |- TBSh = frecs ( < , NN0 , ( x e. _V , g e. _V |-> if ( (
+      CTag ` x ) = 0 , ( BVar ` ( ( CArg ` x ) + 1 ) ) , if ( ( CTag ` x
+      ) = 4 , ( ( g ` ( CFst ` x ) ) +n ( g ` ( CSnd ` x ) ) ) , if ( (
+      CTag ` x ) = 5 , ( ( g ` ( CFst ` x ) ) .n ( g ` ( CSnd ` x ) ) ) ,
+      x ) ) ) ) ) $.
+  $}
+
+  $c TSh $.
+
+  $( Extend class notation with the constant ` TSh ` . $)
+  ctsh $a class TSh $.
+
+  ${
+    $d g x $.
+    $( Define the shift of free variables in a term: every free variable
+       number is raised by one, which makes the free variable zero fresh.
+       AI generated:  this definition and its description were written by
+       the Claude Fable 5.2 AI model, not by a human.  (Contributed by
+       Fable 5.2 AI, 16-Dec-2026.) $)
+    df-tsh $a |- TSh = frecs ( < , NN0 , ( x e. _V , g e. _V |-> if ( (
+      CTag ` x ) = 1 , ( FVar ` ( ( CArg ` x ) + 1 ) ) , if ( ( CTag ` x
+      ) = 4 , ( ( g ` ( CFst ` x ) ) +n ( g ` ( CSnd ` x ) ) ) , if ( (
+      CTag ` x ) = 5 , ( ( g ` ( CFst ` x ) ) .n ( g ` ( CSnd ` x ) ) ) ,
+      x ) ) ) ) ) $.
+  $}
+
+  $c TSubst $.
+
+  $( Extend class notation with the constant ` TSubst ` . $)
+  ctsubst $a class TSubst $.
+
+  ${
+    $d g k u x $.
+    $( Define substitution in a term: ` ( ( K TSubst U ) `` A ) ` is the
+       term ` A ` with the bound variable of index ` K ` replaced by the
+       term ` U ` .  AI generated:  this definition and its description
+       were written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-tsubst $a |- TSubst = ( k e. NN0 , u e. NN0 |-> frecs ( < , NN0 ,
+      ( x e. _V , g e. _V |-> if ( x = ( BVar ` k ) , u , if ( ( CTag ` x
+      ) = 4 , ( ( g ` ( CFst ` x ) ) +n ( g ` ( CSnd ` x ) ) ) , if ( (
+      CTag ` x ) = 5 , ( ( g ` ( CFst ` x ) ) .n ( g ` ( CSnd ` x ) ) ) ,
+      x ) ) ) ) ) ) $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Codes of formulas of arithmetic
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+  Formulas of the language of ordered rings in negation normal form, coded
+  as nonnegative integers.  The atoms are equality and order and their
+  negations.  Negation of a formula is the function ` FNeg ` .  A tag below
+  four marks an atom, four and five the constants, six and seven the binary
+  connectives, eight and nine the quantifiers.
+$)
+
+  $c =n $.
+
+  $( Extend class notation with the constant ` =n ` . $)
+  ceqn $a class =n $.
+
+  ${
+    $d x y $.
+    $( Define the code of an equation between two terms.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-eqn $a |- =n = ( x e. NN0 , y e. NN0 |-> ( ( 0 NPair ( x NPair y )
+      ) + 1 ) ) $.
+  $}
+
+  $c =/=n $.
+
+  $( Extend class notation with the constant ` =/=n ` . $)
+  cnen $a class =/=n $.
+
+  ${
+    $d x y $.
+    $( Define the code of a negated equation between two terms.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-nen $a |- =/=n = ( x e. NN0 , y e. NN0 |-> ( ( 1 NPair ( x NPair y
+      ) ) + 1 ) ) $.
+  $}
+
+  $c <n $.
+
+  $( Extend class notation with the constant ` <n ` . $)
+  cltn $a class <n $.
+
+  ${
+    $d x y $.
+    $( Define the code of an order comparison of two terms.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-ltn $a |- <n = ( x e. NN0 , y e. NN0 |-> ( ( 2 NPair ( x NPair y )
+      ) + 1 ) ) $.
+  $}
+
+  $c -.<n $.
+
+  $( Extend class notation with the constant ` -.<n ` . $)
+  cnltn $a class -.<n $.
+
+  ${
+    $d x y $.
+    $( Define the code of a negated order comparison of two terms.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-nltn $a |- -.<n = ( x e. NN0 , y e. NN0 |-> ( ( 3 NPair ( x NPair
+      y ) ) + 1 ) ) $.
+  $}
+
+  $c T.n $.
+
+  $( Extend class notation with the constant ` T.n ` . $)
+  ctopn0 $a class T.n $.
+
+  ${
+    $( Define the code of the true formula.  AI generated:  this definition
+       and its description were written by the Claude Fable 5.2 AI model,
+       not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-topn0 $a |- T.n = ( ( 4 NPair 0 ) + 1 ) $.
+  $}
+
+  $c F.n $.
+
+  $( Extend class notation with the constant ` F.n ` . $)
+  cbotn0 $a class F.n $.
+
+  ${
+    $( Define the code of the false formula.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-botn0 $a |- F.n = ( ( 5 NPair 0 ) + 1 ) $.
+  $}
+
+  $c /\n $.
+
+  $( Extend class notation with the constant ` /\n ` . $)
+  cann $a class /\n $.
+
+  ${
+    $d x y $.
+    $( Define the code of a conjunction of two formulas.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-ann $a |- /\n = ( x e. NN0 , y e. NN0 |-> ( ( 6 NPair ( x NPair y
+      ) ) + 1 ) ) $.
+  $}
+
+  $c \/n $.
+
+  $( Extend class notation with the constant ` \/n ` . $)
+  corn $a class \/n $.
+
+  ${
+    $d x y $.
+    $( Define the code of a disjunction of two formulas.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-orn $a |- \/n = ( x e. NN0 , y e. NN0 |-> ( ( 7 NPair ( x NPair y
+      ) ) + 1 ) ) $.
+  $}
+
+  $c A.n $.
+
+  $( Extend class notation with the constant ` A.n ` . $)
+  caln $a class A.n $.
+
+  ${
+    $( Define the code of a universal quantification.  The quantifier binds
+       the bound variable of index zero of its argument.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-aln $a |- A.n = ( x e. NN0 |-> ( ( 8 NPair x ) + 1 ) ) $.
+  $}
+
+  $c E.n $.
+
+  $( Extend class notation with the constant ` E.n ` . $)
+  cexn $a class E.n $.
+
+  ${
+    $( Define the code of an existential quantification.  The quantifier
+       binds the bound variable of index zero of its argument.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-exn $a |- E.n = ( x e. NN0 |-> ( ( 9 NPair x ) + 1 ) ) $.
+  $}
+
+  $c FLv $.
+
+  $( Extend class notation with the constant ` FLv ` . $)
+  cflv $a class FLv $.
+
+  ${
+    $d g n x $.
+    $( Define the set of levels of a number: the numbers ` n ` such that it
+       is the code of a formula whose unbound de Bruijn indices are all
+       less than ` n ` .  It is empty for a number that is not the code of
+       a formula.  See ~ df-sform .  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-flv $a |- FLv = frecs ( < , NN0 , ( x e. _V , g e. _V |-> if ( (
+      CTag ` x ) < 4 , ( ( TLv ` ( CFst ` x ) ) i^i ( TLv ` ( CSnd ` x )
+      ) ) , if ( ( x = T.n \/ x = F.n ) , NN0 , if ( ( ( CTag ` x ) = 6
+      \/ ( CTag ` x ) = 7 ) , ( ( g ` ( CFst ` x ) ) i^i ( g ` ( CSnd ` x
+      ) ) ) , if ( ( ( CTag ` x ) = 8 \/ ( CTag ` x ) = 9 ) , { n e. NN0
+      | ( n + 1 ) e. ( g ` ( CArg ` x ) ) } , (/) ) ) ) ) ) ) $.
+  $}
+
+  $c SForm $.
+
+  $( Extend class notation with the constant ` SForm ` . $)
+  csform $a class SForm $.
+
+  ${
+    $d n p $.
+    $( Define the set of codes of semiformulas with ` n ` bound variables.
+       The value at zero is the set of codes of formulas, which may have
+       free variables.  AI generated:  this definition and its description
+       were written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-sform $a |- SForm = ( n e. NN0 |-> { p e. NN0 | n e. ( FLv ` p ) }
+      ) $.
+  $}
+
+  $c FNeg $.
+
+  $( Extend class notation with the constant ` FNeg ` . $)
+  cfneg $a class FNeg $.
+
+  ${
+    $d g x $.
+    $( Define the negation of a formula in negation normal form: it swaps
+       each atom with its negated atom, true with false, conjunction with
+       disjunction and the two quantifiers.  AI generated:  this definition
+       and its description were written by the Claude Fable 5.2 AI model,
+       not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-fneg $a |- FNeg = frecs ( < , NN0 , ( x e. _V , g e. _V |-> if ( (
+      CTag ` x ) = 0 , ( ( 1 NPair ( CArg ` x ) ) + 1 ) , if ( ( CTag ` x
+      ) = 1 , ( ( 0 NPair ( CArg ` x ) ) + 1 ) , if ( ( CTag ` x ) = 2 ,
+      ( ( 3 NPair ( CArg ` x ) ) + 1 ) , if ( ( CTag ` x ) = 3 , ( ( 2
+      NPair ( CArg ` x ) ) + 1 ) , if ( ( CTag ` x ) = 4 , ( ( 5 NPair (
+      CArg ` x ) ) + 1 ) , if ( ( CTag ` x ) = 5 , ( ( 4 NPair ( CArg ` x
+      ) ) + 1 ) , if ( ( CTag ` x ) = 6 , ( ( 7 NPair ( ( g ` ( CFst ` x
+      ) ) NPair ( g ` ( CSnd ` x ) ) ) ) + 1 ) , if ( ( CTag ` x ) = 7 ,
+      ( ( 6 NPair ( ( g ` ( CFst ` x ) ) NPair ( g ` ( CSnd ` x ) ) ) ) +
+      1 ) , if ( ( CTag ` x ) = 8 , ( ( 9 NPair ( g ` ( CArg ` x ) ) ) +
+      1 ) , if ( ( CTag ` x ) = 9 , ( ( 8 NPair ( g ` ( CArg ` x ) ) ) +
+      1 ) , x ) ) ) ) ) ) ) ) ) ) ) ) $.
+  $}
+
+  $c FSh $.
+
+  $( Extend class notation with the constant ` FSh ` . $)
+  cfsh $a class FSh $.
+
+  ${
+    $d g x $.
+    $( Define the shift of free variables in a formula, see ~ df-tsh .  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-fsh $a |- FSh = frecs ( < , NN0 , ( x e. _V , g e. _V |-> if ( (
+      CTag ` x ) < 4 , ( ( ( CTag ` x ) NPair ( ( TSh ` ( CFst ` x ) )
+      NPair ( TSh ` ( CSnd ` x ) ) ) ) + 1 ) , if ( ( CTag ` x ) < 6 , x
+      , if ( ( CTag ` x ) < 8 , ( ( ( CTag ` x ) NPair ( ( g ` ( CFst ` x
+      ) ) NPair ( g ` ( CSnd ` x ) ) ) ) + 1 ) , if ( ( CTag ` x ) < ; 1
+      0 , ( ( ( CTag ` x ) NPair ( g ` ( CArg ` x ) ) ) + 1 ) , x ) ) ) )
+      ) ) $.
+  $}
+
+  $c FSubst $.
+
+  $( Extend class notation with the constant ` FSubst ` . $)
+  cfsubst $a class FSubst $.
+
+  ${
+    $d g k u x $.
+    $( Define substitution in a formula: ` ( K ( FSubst `` A ) U ) ` is the
+       formula ` A ` with the bound variable of index ` K ` replaced by the
+       term ` U ` .  Under a quantifier the index is raised by one and the
+       bound variables of the term are shifted.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-fsubst $a |- FSubst = frecs ( < , NN0 , ( x e. _V , g e. _V |-> (
+      k e. NN0 , u e. NN0 |-> if ( ( CTag ` x ) < 4 , ( ( ( CTag ` x )
+      NPair ( ( ( k TSubst u ) ` ( CFst ` x ) ) NPair ( ( k TSubst u ) `
+      ( CSnd ` x ) ) ) ) + 1 ) , if ( ( CTag ` x ) < 6 , x , if ( ( CTag
+      ` x ) < 8 , ( ( ( CTag ` x ) NPair ( ( k ( g ` ( CFst ` x ) ) u )
+      NPair ( k ( g ` ( CSnd ` x ) ) u ) ) ) + 1 ) , if ( ( CTag ` x ) <
+      ; 1 0 , ( ( ( CTag ` x ) NPair ( ( k + 1 ) ( g ` ( CArg ` x ) ) (
+      TBSh ` u ) ) ) + 1 ) , x ) ) ) ) ) ) ) $.
+  $}
+
+
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Recursion over smaller nonnegative integers
@@ -587864,6 +588383,96 @@ htmldef "Ack" as 'Ack';
 htmldef "NPair" as 'NPair';
  althtmldef "NPair" as 'NPair';
  latexdef "NPair" as "\mathrm{NPair}";
+htmldef "CTag" as 'CTag ';
+ althtmldef "CTag" as 'CTag ';
+ latexdef "CTag" as "\mathrm{CTag}";
+htmldef "CArg" as 'CArg ';
+ althtmldef "CArg" as 'CArg ';
+ latexdef "CArg" as "\mathrm{CArg}";
+htmldef "CFst" as 'CFst ';
+ althtmldef "CFst" as 'CFst ';
+ latexdef "CFst" as "\mathrm{CFst}";
+htmldef "CSnd" as 'CSnd ';
+ althtmldef "CSnd" as 'CSnd ';
+ latexdef "CSnd" as "\mathrm{CSnd}";
+htmldef "BVar" as 'BVar ';
+ althtmldef "BVar" as 'BVar ';
+ latexdef "BVar" as "\mathrm{BVar}";
+htmldef "FVar" as 'FVar ';
+ althtmldef "FVar" as 'FVar ';
+ latexdef "FVar" as "\mathrm{FVar}";
+htmldef "0n" as '0n ';
+ althtmldef "0n" as '0<sub>n</sub> ';
+ latexdef "0n" as "0_n";
+htmldef "1n" as '1n ';
+ althtmldef "1n" as '1<sub>n</sub> ';
+ latexdef "1n" as "1_n";
+htmldef "+n" as '+n ';
+ althtmldef "+n" as '+<sub>n</sub> ';
+ latexdef "+n" as "+_n";
+htmldef ".n" as '.n ';
+ althtmldef ".n" as '&middot;<sub>n</sub> ';
+ latexdef ".n" as "\cdot_n";
+htmldef "TLv" as 'TLv ';
+ althtmldef "TLv" as 'TLv ';
+ latexdef "TLv" as "\mathrm{TLv}";
+htmldef "STerm" as 'STerm ';
+ althtmldef "STerm" as 'STerm ';
+ latexdef "STerm" as "\mathrm{STerm}";
+htmldef "TBSh" as 'TBSh ';
+ althtmldef "TBSh" as 'TBSh ';
+ latexdef "TBSh" as "\mathrm{TBSh}";
+htmldef "TSh" as 'TSh ';
+ althtmldef "TSh" as 'TSh ';
+ latexdef "TSh" as "\mathrm{TSh}";
+htmldef "TSubst" as 'TSubst ';
+ althtmldef "TSubst" as 'TSubst ';
+ latexdef "TSubst" as "\mathrm{TSubst}";
+htmldef "=n" as '=n ';
+ althtmldef "=n" as '=<sub>n</sub> ';
+ latexdef "=n" as "=_n";
+htmldef "=/=n" as '=/=n ';
+ althtmldef "=/=n" as '&ne;<sub>n</sub> ';
+ latexdef "=/=n" as "\ne_n";
+htmldef "<n" as '<n ';
+ althtmldef "<n" as '&lt;<sub>n</sub> ';
+ latexdef "<n" as "<_n";
+htmldef "-.<n" as '-.<n ';
+ althtmldef "-.<n" as '&#8814;<sub>n</sub> ';
+ latexdef "-.<n" as "\not<_n";
+htmldef "T.n" as 'T.n ';
+ althtmldef "T.n" as '&#x22A4;<sub>n</sub> ';
+ latexdef "T.n" as "\top_n";
+htmldef "F.n" as 'F.n ';
+ althtmldef "F.n" as '&perp;<sub>n</sub> ';
+ latexdef "F.n" as "\bot_n";
+htmldef "/\n" as '/\n ';
+ althtmldef "/\n" as '&and;<sub>n</sub> ';
+ latexdef "/\n" as "\wedge_n";
+htmldef "\/n" as '\/n ';
+ althtmldef "\/n" as '&or;<sub>n</sub> ';
+ latexdef "\/n" as "\vee_n";
+htmldef "A.n" as 'A.n ';
+ althtmldef "A.n" as '&forall;<sub>n</sub> ';
+ latexdef "A.n" as "\forall_n";
+htmldef "E.n" as 'E.n ';
+ althtmldef "E.n" as '&exist;<sub>n</sub> ';
+ latexdef "E.n" as "\exists_n";
+htmldef "FLv" as 'FLv ';
+ althtmldef "FLv" as 'FLv ';
+ latexdef "FLv" as "\mathrm{FLv}";
+htmldef "SForm" as 'SForm ';
+ althtmldef "SForm" as 'SForm ';
+ latexdef "SForm" as "\mathrm{SForm}";
+htmldef "FNeg" as 'FNeg ';
+ althtmldef "FNeg" as 'FNeg ';
+ latexdef "FNeg" as "\mathrm{FNeg}";
+htmldef "FSh" as 'FSh ';
+ althtmldef "FSh" as 'FSh ';
+ latexdef "FSh" as "\mathrm{FSh}";
+htmldef "FSubst" as 'FSubst ';
+ althtmldef "FSubst" as 'FSubst ';
+ latexdef "FSubst" as "\mathrm{FSubst}";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

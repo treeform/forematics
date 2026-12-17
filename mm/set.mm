@@ -374407,6 +374407,74 @@ $)
       VTWLAVTWLAWJVTWLJVOVREGVEVFVGVLVHWLVTWAUSVIVJTVKTVJTVM $.
   $}
 
+  ${
+    $d f x J $.
+    $d f x S $.
+    $d f x X $.
+    $d f x $.
+    1stccld.1 $e |- X = U. J $.
+    $( In a first-countable space, a set is closed iff it contains the limit
+       of every convergent sequence of its points.  Mathlib states this for
+       sequential spaces, which include first-countable spaces.  Compare ~
+       metcld and ~ 1stcelcls .  Ported from theorem
+       "isSeqClosed__iff__isClosed" in Lean's Mathlib
+       (Mathlib.Topology.Sequences).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    1stccld $p |- ( ( J e. 1stc /\ S C_ X ) -> ( S e. ( Clsd ` J ) <-> A. x
+        A. f ( ( f : NN --> S /\ f ( ~~>t ` J ) x ) -> x e. S ) ) ) $=
+      ( c1stc wcel wss wa ccld cfv ccl cn cv wf clm wbr wi wal wb simpl 1stctop
+      syl simpr iscld4 syl2anc df-ss wex 1stcelcls imbi1d 19.23v bitr4di albidv
+      ctop bitrid bitrd ) DGHZBEIZJZBDKLHZBDMLLZBIZNBCOZPVDAOZDQLRJZVEBHZSCTZAT
+      ZUTDUOHZUSVAVCUAUTURVJURUSUBDUCUDURUSUEBDEFUFUGVCVEVBHZVGSZATUTVIAVBBUHUT
+      VLVHAUTVLVFCUIZVGSVHUTVKVMVGVEBCDEFUJUKVFVGCULUMUNUPUQ $.
+  $}
+
+  ${
+    $d a b g p t u v w x A $.
+    $d a b g p t u v w x J $.
+    $d a b g p t u v w x $.
+    $( In a second-countable space, every family of open sets has a
+       countable subfamily with the same union.  In particular every open cover
+       has a countable subcover, so the space is Lindelof.  Compare ~ 2ndcdisj2
+       .  Ported from theorem "TopologicalSpace.isOpen__sUnion__countable" in
+       Lean's Mathlib (Mathlib.Topology.Bases).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2ndcunictb $p |- ( ( J e. 2ndc /\ A C_ J ) -> E. x e. ~P A ( x ~<_ _om
+        /\ U. x = U. A ) ) $=
+      ( vb vt va vw wcel wss wa cv com cdom wbr wceq ctb wrex cvv syl syl2anc
+      vg vp vu vv c2ndc ctg cfv cuni cpw simpl is2ndc sylib crab wral wex sseq1
+      wf rexbidv elrab simprbi rgen wi simprl rabexg sseq2 ac6sg mpi frnd simpr
+      crn wb ad2antrr elpw2g mpbird wfn adantr ffnd fnrndomg sylc ssrab2 ssdomg
+      ssexg simprrl domtr eluni2 simplr sseldd simprrr eleqtrrd rspcev sylanbrc
+      uniss tg2 simprr ad3antrrr fveq2 sseq12d rspcv fnfvelrn elunii rexlimdvaa
+      id mpd ex rexlimdva biimtrid ssrdv eqssd jca breq1 eqeq1d anbi12d exlimdv
+      unieq ) CUEHZBCIZJZDKZLMNZXRUFUGZCOZJZDPQZAKZLMNZYDUHZBUHZOZJZABUIZQZXQXO
+      YCXOXPUJZDCUKULXQYBYKDPXQXRPHZYBJZJZEKZFKZIZFBQZEXRUMZBUAKZUQZGKZUUCUUAUG
+      ZIZGYTUNZJZUAUOZYKYOUUCYQIZFBQZGYTUNZUUHUUJGYTUUCYTHUUCXRHUUJYSUUJEUUCXRY
+      PUUCOYRUUIFBYPUUCYQUPURUSUTVAYOYTRHZUUKUUHVBYOYMUULXQYMYBVCZYSEXRPVDSZUUI
+      UUEGFYTBUARYQUUDUUCVEVFSVGYOUUGYKUAYOUUGYKYOUUGJZUUAVJZYJHZUUPLMNZUUPUHZY
+      GOZJZYKUUOUUQUUPBIZUUOYTBUUAYOUUBUUFVCZVHZUUOBRHZUUQUVBVKXQUVEYNUUGXQXPXO
+      UVEXOXPVIZYLBCUEWBTVLUUPBRVMSVNUUOUURUUTUUOUUPYTMNZYTLMNZUURUUOUULUUAYTVO
+      ZUVGYOUULUUGUUNVPUUOYTBUUAUVCVQZYTRUUAVRVSYOUVHUUGYOYTXRMNZXSUVHYOYTXRIZU
+      VKYSEXRVTYOYMUVLUVKVBUUMYTXRPWASVGXQYMXSYAWCYTXRLWDTVPUUPYTLWDTUUOUUSYGUU
+      OUVBUUSYGIUVDUUPBWLSUUOUBYGUUSUBKZYGHUVMUCKZHZUCBQUUOUVMUUSHZUCUVMBWEUUOU
+      VOUVPUCBUUOUVNBHZJZUVOUVPUVRUVOJZUVMUDKZHZUVTUVNIZJZUDXRQZUVPUVSUVNXTHUVO
+      UWDUVSUVNCXTUVSBCUVNUUOXPUVQUVOXQXPYNUUGUVFVLVLUUOUVQUVOWFZWGUUOYAUVQUVOY
+      OYAUUGXQYMXSYAWHVPVLWIUVRUVOVIUDUVNXRUVMWMTUVSUWCUVPUDXRUVSUVTXRHZUWCJZJZ
+      UVMUVTUUAUGZHUWIUUPHZUVPUWHUVTUWIUVMUWHUVTYTHZUUFUVTUWIIZUWHUWFUVTYQIZFBQ
+      ZUWKUVSUWFUWCVCUWHUVQUWBUWNUVSUVQUWGUWEVPUVSUWFUWAUWBWHUWMUWBFUVNBYQUVNUV
+      TVEWJTYSUWNEUVTXRYPUVTOYRUWMFBYPUVTYQUPURUSWKZUUOUUFUVQUVOUWGYOUUBUUFWNWO
+      UUEUWLGUVTYTUUCUVTOZUUCUVTUUDUWIUWPXBUUCUVTUUAWPWQWRVSUVSUWFUWAUWBWCWGUWH
+      UVIUWKUWJUUOUVIUVQUVOUWGUVJWOUWOYTUVTUUAWSTUVMUWIUUPWTTXAXCXDXEXFXGXHXIYI
+      UVAAUUPYJYDUUPOZYEUURYHUUTYDUUPLMXJUWQYFUUSYGYDUUPXNXKXLWJTXDXMXCXAXC $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -599872,6 +599872,896 @@ $)
       YOBDYDXDYFXEYIWBWCYDWQYJYPYETWRWQYCYMVDYLBDYEWDSWEWFWRFGGCYBWGWIWJWK $.
   $}
 
+  ${
+    $( A sequence of semiterms is a sequence of natural numbers, an element
+       of ` ( NN0 ^m NN0 ) ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsmap $p |- ( S : NN0 --> ( STerm ` L ) -> S e. ( NN0 ^m NN0 ) ) $=
+      ( cn0 csterm cfv wf cmap co wcel wss id stermss a1i fss syl2anc cvv wa wb
+      nn0ex jca elmapg syl mpbird ) CBDEZAFZACCGHIZCCAFZUEUEUDCJZUGUEKUHUEBLMCU
+      DCANOUECPIZUIQUFUGRUEUIUIUIUESMZUJTCCAPPUAUBUC $.
+  $}
+
+  ${
+    $d k E $.
+    $( The numeral substitution ` ( Numn o. E ) ` , which replaces the bound
+       variable ` ( BVar `` k ) ` by the numeral of ` ( E `` k ) ` , is a
+       sequence of closed terms.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsnumf $p |- ( E : NN0 --> NN0 -> ( Numn o. E ) : NN0 --> ( STerm ` 0
+        ) ) $=
+      ( vk cn0 wf cnumn ccom wfn cfv cc0 csterm wcel wral numnf a1i fco syl2anc
+      cv id syl wa ffn wceq adantr simpr fvco3 ffvelcdmd 0nn0 numnsterm eqeltrd
+      jca ralrimiva ffnfv sylanbrc ) CCADZEAFZCGZBQZUOHZIJHZKZBCLCUSUODUNCCUODZ
+      UPUNCCEDZUNVAVBUNMNUNRZCCCEAOPCCUOUASUNUTBCUNUQCKZTZURUQAHZEHZUSVEUNVDURV
+      GUBUNUNVDVCUCZUNVDUDZCCUQEAUEPVEVFCKZICKZTVGUSKVEVJVKVECCUQAVHVIUFVKVEUGN
+      UJIVFUHSUIUKBCUSUOULUM $.
+  $}
+
+  ${
+    $d k E $.
+    $( The numeral substitution is not changed by the shift ` TSh ` of free
+       variables, because numerals are closed, by ~ numntsh .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rznsnumtsh $p |- ( E : NN0 --> NN0 -> ( TSh o. ( Numn o. E ) ) = ( Numn
+        o. E ) ) $=
+      ( vk cn0 wf ctsh cnumn ccom wfn tshfn a1i numnf syl2anc syl wcel cfv wceq
+      id adantr fvco3 eqtrd fco fnfco ffn cv wa fveq2d ffvelcdmd numntsh eqtr4d
+      simpr eqfnfvd ) CCADZBCEFAGZGZUMULECHZCCUMDZUNCHUOULIJULCCFDZULUPUQULKJUL
+      QZCCCFAUALZCCEUMUBLULUPUMCHUSCCUMUCMULBUDZCNZUEZUTUNOZUTAOZFOZUTUMOZVBVCV
+      EEOZVEVBVCVFEOZVGVBUPVAVCVHPULUPVAUSRULVAUJZCCUTEUMSLVBVFVEEVBULVAVFVEPUL
+      ULVAURRZVICCUTFASLZUFTVBVDCNVGVEPVBCCUTAVJVIUGVDUHMTVKUIUK $.
+  $}
+
+  ${
+    $d k E $.
+    $( The numeral substitution is not changed by the shift ` TBSh ` of
+       bound variables, because numerals are closed, by ~ numntbsh .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsnumtbsh $p |- ( E : NN0 --> NN0 -> ( TBSh o. ( Numn o. E ) ) = (
+        Numn o. E ) ) $=
+      ( vk cn0 wf ctbsh cnumn ccom wfn tbshfn a1i numnf id syl2anc syl wcel cfv
+      wceq adantr fvco3 eqtrd fco fnfco ffn cv wa simpr fveq2d ffvelcdmd eqtr4d
+      numntbsh eqfnfvd ) CCADZBCEFAGZGZUMULECHZCCUMDZUNCHUOULIJULCCFDZULUPUQULK
+      JULLZCCCFAUAMZCCEUMUBMULUPUMCHUSCCUMUCNULBUDZCOZUEZUTUNPZUTAPZFPZUTUMPZVB
+      VCVEEPZVEVBVCVFEPZVGVBUPVAVCVHQULUPVAUSRULVAUFZCCUTEUMSMVBVFVEEVBULVAVFVE
+      QULULVAURRZVICCUTFASMZUGTVBVDCOVGVEQVBCCUTAVJVIUHVDUJNTVKUIUK $.
+  $}
+
+  ${
+    $( The numeral instance of a semiterm without free variables is a ground
+       term:  a closed term fixed by the shift ` TSh ` , by ~ trewnxtsh and ~
+       rznsnumtsh .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsgnd $p |- ( ( E : NN0 --> NN0 /\ ( A e. ( STerm ` N ) /\ ( TSh ` A
+        ) = A ) ) -> ( ( ( TRewn ` ( Numn o. E ) ) ` A ) e. ( STerm ` 0 ) /\ (
+        TSh ` ( ( TRewn ` ( Numn o. E ) ) ` A ) ) = ( ( TRewn ` ( Numn o. E ) )
+        ` A ) ) ) $=
+      ( cn0 wf csterm cfv wcel ctsh wceq wa cnumn ctrewn cc0 simpr simpld simpl
+      ccom syl jca rznsnumf trewncl trewnxtsh rznsnumtsh fveq2d simprd fveq12d
+      eqtrd ) DDBEZACFGHZAIGZAJZKZKZALBRZMGZGZNFGZHZUQIGZUQJUNUJDURUOEZKZUSUNUJ
+      VAUNUJULUIUMOZPUNUIVAUIUMQZBUASTZAUONCUBSUNUTUKIUORZMGZGZUQUNVBUTVHJVEAUO
+      NCUCSUNUKAVGUPUNVFUOMUNUIVFUOJVDBUDSUEUNUJULVCUFUGUHT $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k E $.
+    $d k F $.
+    $d k N $.
+    $( The value in the standard model ` ( CCfld |``s NN0 ) ` of the numeral
+       instance of a semiterm, under any assignments, is the value of the
+       semiterm with ` E ` as the bound assignment, by ~ frewnstval and ~
+       stdnnumstd .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsgval $p |- ( ( E : NN0 --> NN0 /\ A e. ( STerm ` N ) /\ ( B e. (
+        NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) ) -> ( B ( ( TValn ` ( CCfld |`s
+        NN0 ) ) ` ( ( TRewn ` ( Numn o. E ) ) ` A ) ) F ) = ( E ( ( TValn ` (
+        CCfld |`s NN0 ) ) ` A ) F ) ) $=
+      ( vk cn0 wf csterm cfv wcel cmap co wa w3a cnumn cmpt wceq cc0 syl ctrewn
+      ccom ccnfld cress ctvaln cv simp2 csrg cbs wi nn0srg simp1 rznsnumf simp3
+      a1i simpld stdnmap eleqtrdi simprd jca 3jca frewnstval adantr simpr fvco3
+      mpd syl2anc fveq2d oveqd ffvelcdmd stdnnumstd eqtrd feqmptd eqtr4d oveq1d
+      mpteq2dva ) GGCHZAEIJKZBGGLMZKZDVSKZNZOZBDAPCUBZUAJJUCGUDMZUEJZJMZFGBDFUF
+      ZWDJZWFJZMZQZDAWFJZMZCDWMMWCVRWGWNRZVQVRWBUGWCWEUHKZGSIJWDHZBWEUIJGLMZKZD
+      WRKZNZOVRWOUJWCWPWQXAWPWCUKUOWCVQWQVQVRWBULZCUMTWCWSWTWCBVSWRWCVTWAVQVRWB
+      UNZUPUQURWCDVSWRWCVTWAXCUSUQURUTVAABWDFDSEWEVBTVFWCWLCDWMWCWLFGWHCJZQCWCF
+      GWKXDWCWHGKZNZWKBDXDPJZWFJZMZXDXFWJXHBDXFWIXGWFXFVQXEWIXGRWCVQXEXBVCZWCXE
+      VDZGGWHPCVEVGVHVIXFWBXDGKZNXIXDRXFWBXLWCWBXEXCVCXFGGWHCXJXKVJUTBDXDVKTVLV
+      PWCFGGCXBVMVNVOVL $.
+  $}
+
+  ${
+    $( Cobham's theory ` R0n ` proves that the numeral instance of a
+       semiterm without free variables equals the numeral of the value of the
+       semiterm with ` E ` as the bound assignment, by ~ rzntnum and ~ rznsgval
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsgnum $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( A e.
+        ( STerm ` N ) /\ ( TSh ` A ) = A ) ) -> R0n |-n ( ( ( TRewn ` ( Numn o.
+        E ) ) ` A ) =n ( Numn ` ( E ( ( TValn ` ( CCfld |`s NN0 ) ) ` A ) F ) )
+        ) ) $=
+      ( cn0 wf co wcel wa csterm cfv ctsh wceq crzn cnumn ceqn cprvn jca simpld
+      syl cmap ccom ctrewn ccnfld cress ctvaln cc0 simpl simprd rznsgnd rzntnum
+      wbr simpr w3a 3jca rznsgval fveq2d oveq2d breqtrd ) EEBFZCEEUAGHZIZADJKHZ
+      ALKAMZIZIZNAOBUBUCKKZCCVGUDEUEGUFKZKGZOKZPGZVGBCAVHKGZOKZPGQVFVAVAIZVGUGJ
+      KHVGLKVGMIZINVKQULVFVNVOVFVAVAVFUTVAVBVEUHZUIZVQRZVFUTVEIVOVFUTVEVFUTVAVP
+      SZVBVEUMZRABDUJTRVGCCUKTVFVJVMVGPVFVIVLOVFUTVCVNUNVIVLMVFUTVCVNVSVFVCVDVT
+      SVRUOACBCDUPTUQURUS $.
+  $}
+
+  ${
+    $( The standard model satisfies the equation between the numeral
+       instances of two semiterms without free variables exactly when the
+       equation holds between their values with ` E ` as the bound assignment,
+       by ~ rzntsateq and ~ rznsgval .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsmeq $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( ( CCfld |`s NN0 ) |=n ( ( ( TRewn ` ( Numn o. E )
+        ) ` A ) =n ( ( TRewn ` ( Numn o. E ) ) ` C ) ) <-> ( E ( ( TValn ` (
+        CCfld |`s NN0 ) ) ` A ) F ) = ( E ( ( TValn ` ( CCfld |`s NN0 ) ) ` C )
+        F ) ) ) $=
+      ( cn0 co wcel csterm cfv ctsh wceq simprd jca simpld rznsgnd syl w3a 3jca
+      wa wf cmap ccnfld cress cnumn ccom ctrewn ceqn cmodn wbr ctvaln cc0 simpl
+      wb simpr rzntsateq rznsgval eqeq12d bitrd ) FFCUAZDFFUBGHZTZAEIJZHZAKJALZ
+      TZBVCHZBKJBLZTZTZTZUCFUDGZAUECUFUGJZJZBVMJZUHGUIUJZDDVNVLUKJZJGZDDVOVQJGZ
+      LZCDAVQJGZCDBVQJGZLVKVAVATZVNULIJZHVNKJVNLTZVOWDHVOKJVOLTZTZTVPVTUNVKWCWG
+      VKVAVAVKUTVAVBVJUMZMZWINZVKWEWFVKUTVFTWEVKUTVFVKUTVAWHOZVKVFVIVBVJUOZOZNA
+      CEPQVKUTVITWFVKUTVIWKVKVFVIWLMZNBCEPQNNVNDVODUPQVKVRWAVSWBVKUTVDWCRVRWALV
+      KUTVDWCWKVKVDVEWMOWJSADCDEUQQVKUTVGWCRVSWBLVKUTVGWCWKVKVGVHWNOWJSBDCDEUQQ
+      URUS $.
+  $}
+
+  ${
+    $( The standard model satisfies the inequality between the numeral
+       instances of two semiterms without free variables exactly when the
+       inequality holds between their values with ` E ` as the bound
+       assignment, by ~ rzntsatlt and ~ rznsgval .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rznsmlt $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( ( CCfld |`s NN0 ) |=n ( ( ( TRewn ` ( Numn o. E )
+        ) ` A ) <n ( ( TRewn ` ( Numn o. E ) ) ` C ) ) <-> ( E ( ( TValn ` (
+        CCfld |`s NN0 ) ) ` A ) F ) < ( E ( ( TValn ` ( CCfld |`s NN0 ) ) ` C )
+        F ) ) ) $=
+      ( cn0 co wcel csterm cfv ctsh wceq wbr clt simprd jca simpld rznsgnd syl
+      wa wf cmap ccnfld cress cnumn ccom ctrewn cmodn ctvaln cc0 wb simpl simpr
+      cltn rzntsatlt w3a 3jca rznsgval breq12d bitrd ) FFCUAZDFFUBGHZTZAEIJZHZA
+      KJALZTZBVDHZBKJBLZTZTZTZUCFUDGZAUECUFUGJZJZBVNJZUNGUHMZDDVOVMUIJZJGZDDVPV
+      RJGZNMZCDAVRJGZCDBVRJGZNMVLVBVBTZVOUJIJZHVOKJVOLTZVPWEHVPKJVPLTZTZTVQWAUK
+      VLWDWHVLVBVBVLVAVBVCVKULZOZWJPZVLWFWGVLVAVGTWFVLVAVGVLVAVBWIQZVLVGVJVCVKU
+      MZQZPACERSVLVAVJTWGVLVAVJWLVLVGVJWMOZPBCERSPPVODVPDUOSVLVSWBVTWCNVLVAVEWD
+      UPVSWBLVLVAVEWDWLVLVEVFWNQWKUQADCDEURSVLVAVHWDUPVTWCLVLVAVHWDWLVLVHVIWOQW
+      KUQBDCDEURSUSUT $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for atomic formulas:  for semiterms ` A ` and
+       ` C ` without free variables, if the standard model satisfies ` ( A =n C
+       ) ` with ` E ` as the bound assignment, then ` R0n ` proves its numeral
+       instance.  This follows from ~ rzntcpeq and ~ rzntcpne with ~ rznsmeq .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsceq $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( E ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A =n C ) ) F
+        -> R0n |-n ( ( FRewn ` ( A =n C ) ) ` ( Numn o. E ) ) ) ) $=
+      ( cn0 co wcel wa cfv ctsh wceq wbr cvv simpld stermelnn0 syl jca adantr
+      wb cmap csterm ceqn ccnfld cress csatn crzn cnumn ccom cfrewn cprvn cmodn
+      wf ctrewn ctvaln simpr cbs w3a ovex a1i simprd satneqb simpl nn0ex elmapg
+      3jca mpbird stdnmap eleqtrdi biantrurd mpbid rznsmeq cc0 rznsgnd rzntcpeq
+      bitr4d wi mpd rznsnumf rznsmap frewneq breqtrrd ex ) FFCUMZDFFUAGZHZIZAEU
+      BJZHZAKJALZIZBWHHZBKJBLZIZIZIZCDABUCGZUDFUEGZUFJJMZUGUHCUIZWQUJJJZUKMWPWS
+      IZUGAWTUNJZJZBXCJZUCGZXAUKXBWRXFULMZUGXFUKMZXBXGCDAWRUOJZJGCDBXIJGLZXBWSX
+      JWPWSUPWPWSXJTWSWPWSCWRUQJFUAGZHZDXKHZIZXJIZXJWPWRNHZAFHZBFHZURWSXOTWPXPX
+      QXRXPWPUDFUEUSUTWPWIXQWPWIWJWPWKWNWGWOUPZOZOAEPQZWPWLXRWPWLWMWPWKWNXSVAZO
+      BEPQZVFACBDNWRVBQWPXNXJWPXLXMWPCWEXKWPCWEHZWDWPWDWFWGWOVCZOZWPFNHZYGIYDWD
+      TWPYGYGYGWPVDUTZYHRFFCNNVEQVGVHVIWPDWEXKWPWDWFYEVAVHVIRVJVPSVKWPXGXJTZWSW
+      PWPYIWPWGWOYEXSRABCDEVLQSVGXBXDVMUBJZHZXDKJXDLZIZXEYJHZXEKJXELZIZIXGXHVQX
+      BYMYPWPYMWSWPWDWKIYMWPWDWKYFXTRACEVNQZSWPYPWSWPWDWNIYPWPWDWNYFYBRBCEVNQZS
+      RXDXEVOQVRWPXAXFLZWSWPWTWEHZXQXRIZXDFHZXEFHZIZURYSWPYTUUAUUDWPFYJWTUMZYTW
+      PWDUUEYFCVSQWTVMVTQWPXQXRYAYCRWPUUBUUCWPYKUUBWPYKYLYQOXDVMPQWPYNUUCWPYNYO
+      YROXEVMPQRVFABWTWAQSWBWC $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for atomic formulas:  for semiterms ` A ` and
+       ` C ` without free variables, if the standard model does not satisfy ` (
+       A =n C ) ` with ` E ` as the bound assignment, then ` R0n ` refutes its
+       numeral instance.  This follows from ~ rzntcpeq and ~ rzntcpne with ~
+       rznsmeq .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsreq $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( -. E ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A =n C ) )
+        F -> R0n |-n ( FNeg ` ( ( FRewn ` ( A =n C ) ) ` ( Numn o. E ) ) ) ) )
+        $=
+      ( cn0 co wcel wa cfv ctsh wceq wbr cvv simpld stermelnn0 syl jca adantr
+      wb wf cmap csterm ceqn ccnfld cress csatn wn crzn cnumn ccom cfrewn cfneg
+      cprvn ctrewn cnen cmodn ctvaln simpr cbs w3a ovex a1i simprd 3jca satneqb
+      simpl nn0ex elmapg mpbird stdnmap eleqtrdi biantrurd bitr4d mtbid rznsmeq
+      mtbird cc0 wi rznsgnd rzntcpne mpd rznsnumf rznsmap frewneq fveq2d fnegeq
+      eqtrd breqtrrd ex ) FFCUAZDFFUBGZHZIZAEUCJZHZAKJALZIZBWOHZBKJBLZIZIZIZCDA
+      BUDGZUEFUFGZUGJJMZUHZUIUJCUKZXDULJJZUMJZUNMXCXGIZUIAXHUOJZJZBXLJZUPGZXJUN
+      XKXEXMXNUDGZUQMZUHZUIXOUNMZXKXQCDAXEURJZJGCDBXTJGLZXKXFYAXCXGUSXCXFYATXGX
+      CXFCXEUTJFUBGZHZDYBHZIZYAIZYAXCXENHZAFHZBFHZVAXFYFTXCYGYHYIYGXCUEFUFVBVCX
+      CWPYHXCWPWQXCWRXAWNXBUSZOZOAEPQZXCWSYIXCWSWTXCWRXAYJVDZOBEPQZVEACBDNXEVFQ
+      XCYEYAXCYCYDXCCWLYBXCCWLHZWKXCWKWMWNXBVGZOZXCFNHZYRIYOWKTXCYRYRYRXCVHVCZY
+      SRFFCNNVIQVJVKVLXCDWLYBXCWKWMYPVDVKVLRVMVNSVOXCXQYATZXGXCXCYTXCWNXBYPYJRA
+      BCDEVPQSVQXKXMVRUCJZHZXMKJXMLZIZXNUUAHZXNKJXNLZIZIXRXSVSXKUUDUUGXCUUDXGXC
+      WKWRIUUDXCWKWRYQYKRACEVTQZSXCUUGXGXCWKXAIUUGXCWKXAYQYMRBCEVTQZSRXMXNWAQWB
+      XCXJXOLXGXCXJXPUMJZXOXCXIXPUMXCXHWLHZYHYIIZXMFHZXNFHZIZVAXIXPLXCUUKUULUUO
+      XCFUUAXHUAZUUKXCWKUUPYQCWCQXHVRWDQXCYHYIYLYNRXCUUMUUNXCUUBUUMXCUUBUUCUUHO
+      XMVRPQXCUUEUUNXCUUEUUFUUIOXNVRPQRZVEABXHWEQWFXCUUOUUJXOLUUQXMXNWGQWHSWIWJ
+      $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for atomic formulas:  for semiterms ` A ` and
+       ` C ` without free variables, if the standard model satisfies ` ( A =/=n
+       C ) ` with ` E ` as the bound assignment, then ` R0n ` proves its
+       numeral instance.  This follows from ~ rzntcpeq and ~ rzntcpne with ~
+       rznsmeq .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznscne $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( E ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A =/=n C ) )
+        F -> R0n |-n ( ( FRewn ` ( A =/=n C ) ) ` ( Numn o. E ) ) ) ) $=
+      ( cn0 co wcel wa cfv ctsh wceq wbr cvv simpld stermelnn0 syl jca adantr
+      wb cmap csterm cnen ccnfld cress csatn crzn cnumn ccom cfrewn ctrewn ceqn
+      wf cprvn cmodn wn ctvaln wne simpr cbs w3a ovex simprd 3jca satnneb simpl
+      nn0ex elmapg mpbird stdnmap eleqtrdi biantrurd bitr4d mpbid neneqd mtbird
+      a1i rznsmeq cc0 wi rznsgnd rzntcpne mpd rznsnumf rznsmap frewnne breqtrrd
+      ex ) FFCUMZDFFUAGZHZIZAEUBJZHZAKJALZIZBWMHZBKJBLZIZIZIZCDABUCGZUDFUEGZUFJ
+      JMZUGUHCUIZXBUJJJZUNMXAXDIZUGAXEUKJZJZBXHJZUCGZXFUNXGXCXIXJULGUOMZUPZUGXK
+      UNMZXGXLCDAXCUQJZJGZCDBXOJGZLZXGXPXQXGXDXPXQURZXAXDUSXAXDXSTXDXAXDCXCUTJF
+      UAGZHZDXTHZIZXSIZXSXAXCNHZAFHZBFHZVAXDYDTXAYEYFYGYEXAUDFUEVBVQXAWNYFXAWNW
+      OXAWPWSWLWTUSZOZOAEPQZXAWQYGXAWQWRXAWPWSYHVCZOBEPQZVDACBDNXCVEQXAYCXSXAYA
+      YBXACWJXTXACWJHZWIXAWIWKWLWTVFZOZXAFNHZYPIYMWITXAYPYPYPXAVGVQZYQRFFCNNVHQ
+      VIVJVKXADWJXTXAWIWKYNVCVJVKRVLVMSVNVOXAXLXRTZXDXAXAYRXAWLWTYNYHRABCDEVRQS
+      VPXGXIVSUBJZHZXIKJXILZIZXJYSHZXJKJXJLZIZIXMXNVTXGUUBUUEXAUUBXDXAWIWPIUUBX
+      AWIWPYOYIRACEWAQZSXAUUEXDXAWIWSIUUEXAWIWSYOYKRBCEWAQZSRXIXJWBQWCXAXFXKLZX
+      DXAXEWJHZYFYGIZXIFHZXJFHZIZVAUUHXAUUIUUJUUMXAFYSXEUMZUUIXAWIUUNYOCWDQXEVS
+      WEQXAYFYGYJYLRXAUUKUULXAYTUUKXAYTUUAUUFOXIVSPQXAUUCUULXAUUCUUDUUGOXJVSPQR
+      VDABXEWFQSWGWH $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for atomic formulas:  for semiterms ` A ` and
+       ` C ` without free variables, if the standard model does not satisfy ` (
+       A =/=n C ) ` with ` E ` as the bound assignment, then ` R0n ` refutes
+       its numeral instance.  This follows from ~ rzntcpeq and ~ rzntcpne with
+       ~ rznsmeq .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsrne $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( -. E ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A =/=n C )
+        ) F -> R0n |-n ( FNeg ` ( ( FRewn ` ( A =/=n C ) ) ` ( Numn o. E ) ) )
+        ) ) $=
+      ( cn0 co wcel wa cfv ctsh wceq wbr cvv simpld stermelnn0 syl jca adantr
+      wb wf cmap csterm cnen ccnfld cress csatn wn crzn cnumn ccom cfrewn cfneg
+      cprvn ctrewn ceqn cmodn ctvaln wne simpr cbs w3a ovex simprd 3jca satnneb
+      a1i simpl nn0ex elmapg mpbird stdnmap eleqtrdi biantrurd bitr4d mtbid nne
+      sylib rznsmeq cc0 wi rznsgnd rzntcpeq mpd rznsnumf rznsmap frewnne fveq2d
+      fnegne eqtrd breqtrrd ex ) FFCUAZDFFUBGZHZIZAEUCJZHZAKJALZIZBWQHZBKJBLZIZ
+      IZIZCDABUDGZUEFUFGZUGJJMZUHZUIUJCUKZXFULJJZUMJZUNMXEXIIZUIAXJUOJZJZBXNJZU
+      PGZXLUNXMXGXQUQMZUIXQUNMZXMXRCDAXGURJZJGZCDBXTJGZLZXMYAYBUSZUHYCXMXHYDXEX
+      IUTXEXHYDTXIXEXHCXGVAJFUBGZHZDYEHZIZYDIZYDXEXGNHZAFHZBFHZVBXHYITXEYJYKYLY
+      JXEUEFUFVCVGXEWRYKXEWRWSXEWTXCWPXDUTZOZOAEPQZXEXAYLXEXAXBXEWTXCYMVDZOBEPQ
+      ZVEACBDNXGVFQXEYHYDXEYFYGXECWNYEXECWNHZWMXEWMWOWPXDVHZOZXEFNHZUUAIYRWMTXE
+      UUAUUAUUAXEVIVGZUUBRFFCNNVJQVKVLVMXEDWNYEXEWMWOYSVDVLVMRVNVOSVPYAYBVQVRXE
+      XRYCTZXIXEXEUUCXEWPXDYSYMRABCDEVSQSVKXMXOVTUCJZHZXOKJXOLZIZXPUUDHZXPKJXPL
+      ZIZIXRXSWAXMUUGUUJXEUUGXIXEWMWTIUUGXEWMWTYTYNRACEWBQZSXEUUJXIXEWMXCIUUJXE
+      WMXCYTYPRBCEWBQZSRXOXPWCQWDXEXLXQLXIXEXLXOXPUDGZUMJZXQXEXKUUMUMXEXJWNHZYK
+      YLIZXOFHZXPFHZIZVBXKUUMLXEUUOUUPUUSXEFUUDXJUAZUUOXEWMUUTYTCWEQXJVTWFQXEYK
+      YLYOYQRXEUUQUURXEUUEUUQXEUUEUUFUUKOXOVTPQXEUUHUURXEUUHUUIUULOXPVTPQRZVEAB
+      XJWGQWHXEUUSUUNXQLUVAXOXPWIQWJSWKWL $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for atomic formulas:  for semiterms ` A ` and
+       ` C ` without free variables, if the standard model satisfies ` ( A <n C
+       ) ` with ` E ` as the bound assignment, then ` R0n ` proves its numeral
+       instance.  This follows from ~ rzntcplt and ~ rzntcpnlt with ~ rznsmlt .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsclt $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( E ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A <n C ) ) F
+        -> R0n |-n ( ( FRewn ` ( A <n C ) ) ` ( Numn o. E ) ) ) ) $=
+      ( cn0 co wcel wa cfv ctsh wceq wbr wb cvv w3a simpld syl jca adantr cress
+      cmap csterm cltn ccnfld csatn crzn cnumn cfrewn cprvn ctrewn cmodn ctvaln
+      wf ccom clt simpr cplt cbs ovex a1i stermelnn0 simprd satnltb simpl nn0ex
+      3jca elmapg mpbird stdnmap eleqtrdi biantrurd bitr4d csrg tvalncl stdnbas
+      nn0srg eleqtrrdi stdnlt bitrd mpbid rznsmlt cc0 rznsgnd rzntcplt rznsnumf
+      wi mpd rznsmap frewnlt breqtrrd ex ) FFCUNZDFFUBGZHZIZAEUCJZHZAKJALZIZBWQ
+      HZBKJBLZIZIZIZCDABUDGZUEFUAGZUFJJMZUGUHCUOZXFUIJJZUJMXEXHIZUGAXIUKJZJZBXL
+      JZUDGZXJUJXKXGXOULMZUGXOUJMZXKXPCDAXGUMJZJGZCDBXRJGZUPMZXKXHYAXEXHUQXEXHY
+      ANXHXEXHXSXTXGURJMZYAXEXHCXGUSJZFUBGZHZDYDHZIZYBIZYBXEXGOHZAFHZBFHZPXHYHN
+      XEYIYJYKYIXEUEFUAUTVAXEWRYJXEWRWSXEWTXCWPXDUQZQZQZAEVBRZXEXAYKXEXAXBXEWTX
+      CYLVCZQZBEVBRZVGACBDOXGVDRXEYGYBXEYEYFXECWNYDXECWNHZWMXEWMWOWPXDVEZQZXEFO
+      HZUUBIYSWMNXEUUBUUBUUBXEVFVAZUUCSFFCOOVHRVIVJVKXEDWNYDXEWMWOYTVCVJVKSZVLV
+      MXEXSFHZXTFHZIYBYANXEUUEUUFXEXSYCFXEXGVNHZYGWRPXSYCHXEUUGYGWRUUGXEVQVAZUU
+      DYNVGACDEXGVORVPVRXEXTYCFXEUUGYGXAPXTYCHXEUUGYGXAUUHUUDYQVGBCDEXGVORVPVRS
+      XSXTVSRVTTWAXEXPYANZXHXEXEUUIXEWPXDYTYLSABCDEWBRTVIXKXMWCUCJZHZXMKJXMLZIZ
+      XNUUJHZXNKJXNLZIZIXPXQWGXKUUMUUPXEUUMXHXEWMWTIUUMXEWMWTUUAYMSACEWDRZTXEUU
+      PXHXEWMXCIUUPXEWMXCUUAYPSBCEWDRZTSXMXNWERWHXEXJXOLZXHXEXIWNHZYJYKIZXMFHZX
+      NFHZIZPUUSXEUUTUVAUVDXEFUUJXIUNZUUTXEWMUVEUUACWFRXIWCWIRXEYJYKYOYRSXEUVBU
+      VCXEUUKUVBXEUUKUULUUQQXMWCVBRXEUUNUVCXEUUNUUOUURQXNWCVBRSVGABXIWJRTWKWL
+      $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for atomic formulas:  for semiterms ` A ` and
+       ` C ` without free variables, if the standard model does not satisfy ` (
+       A <n C ) ` with ` E ` as the bound assignment, then ` R0n ` refutes its
+       numeral instance.  This follows from ~ rzntcplt and ~ rzntcpnlt with ~
+       rznsmlt .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsrlt $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( -. E ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A <n C ) )
+        F -> R0n |-n ( FNeg ` ( ( FRewn ` ( A <n C ) ) ` ( Numn o. E ) ) ) ) )
+        $=
+      ( cn0 co wcel wa cfv ctsh wceq wbr wb cvv w3a simpld syl jca adantr cress
+      wf cmap csterm cltn ccnfld csatn crzn cnumn ccom cfrewn cfneg cprvn cnltn
+      wn ctrewn cmodn ctvaln clt simpr cplt cbs ovex a1i stermelnn0 simprd 3jca
+      satnltb simpl elmapg mpbird stdnmap eleqtrdi biantrurd bitr4d csrg nn0srg
+      nn0ex tvalncl stdnbas eleqtrrdi stdnlt bitrd mtbid rznsmlt mtbird rznsgnd
+      cc0 wi rzntcpnlt rznsnumf rznsmap frewnlt fveq2d fneglt eqtrd breqtrrd ex
+      mpd ) FFCUBZDFFUCGZHZIZAEUDJZHZAKJALZIZBXDHZBKJBLZIZIZIZCDABUEGZUFFUAGZUG
+      JJMZUOZUHUICUJZXMUKJJZULJZUMMXLXPIZUHAXQUPJZJZBYAJZUNGZXSUMXTXNYBYCUEGZUQ
+      MZUOZUHYDUMMZXTYFCDAXNURJZJGZCDBYIJGZUSMZXTXOYLXLXPUTXLXOYLNXPXLXOYJYKXNV
+      AJMZYLXLXOCXNVBJZFUCGZHZDYOHZIZYMIZYMXLXNOHZAFHZBFHZPXOYSNXLYTUUAUUBYTXLU
+      FFUAVCVDXLXEUUAXLXEXFXLXGXJXCXKUTZQZQZAEVERZXLXHUUBXLXHXIXLXGXJUUCVFZQZBE
+      VERZVGACBDOXNVHRXLYRYMXLYPYQXLCXAYOXLCXAHZWTXLWTXBXCXKVIZQZXLFOHZUUMIUUJW
+      TNXLUUMUUMUUMXLVRVDZUUNSFFCOOVJRVKVLVMXLDXAYOXLWTXBUUKVFVLVMSZVNVOXLYJFHZ
+      YKFHZIYMYLNXLUUPUUQXLYJYNFXLXNVPHZYRXEPYJYNHXLUURYRXEUURXLVQVDZUUOUUEVGAC
+      DEXNVSRVTWAXLYKYNFXLUURYRXHPYKYNHXLUURYRXHUUSUUOUUHVGBCDEXNVSRVTWASYJYKWB
+      RWCTWDXLYFYLNZXPXLXLUUTXLXCXKUUKUUCSABCDEWERTWFXTYBWHUDJZHZYBKJYBLZIZYCUV
+      AHZYCKJYCLZIZIYGYHWIXTUVDUVGXLUVDXPXLWTXGIUVDXLWTXGUULUUDSACEWGRZTXLUVGXP
+      XLWTXJIUVGXLWTXJUULUUGSBCEWGRZTSYBYCWJRWSXLXSYDLXPXLXSYEULJZYDXLXRYEULXLX
+      QXAHZUUAUUBIZYBFHZYCFHZIZPXRYELXLUVKUVLUVOXLFUVAXQUBZUVKXLWTUVPUULCWKRXQW
+      HWLRXLUUAUUBUUFUUISXLUVMUVNXLUVBUVMXLUVBUVCUVHQYBWHVERXLUVEUVNXLUVEUVFUVI
+      QYCWHVERSZVGABXQWMRWNXLUVOUVJYDLUVQYBYCWORWPTWQWR $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for atomic formulas:  for semiterms ` A ` and
+       ` C ` without free variables, if the standard model satisfies ` ( A -.<n
+       C ) ` with ` E ` as the bound assignment, then ` R0n ` proves its
+       numeral instance.  This follows from ~ rzntcplt and ~ rzntcpnlt with ~
+       rznsmlt .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznscnlt $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( E ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A -.<n C ) )
+        F -> R0n |-n ( ( FRewn ` ( A -.<n C ) ) ` ( Numn o. E ) ) ) ) $=
+      ( cn0 co wcel wa cfv ctsh wceq wbr wb cvv w3a simpld syl jca adantr cnltn
+      wf cmap csterm ccnfld cress csatn crzn cnumn ccom cfrewn cprvn cltn cmodn
+      ctrewn ctvaln clt simpr cplt cbs ovex a1i stermelnn0 simprd 3jca satnnltb
+      wn simpl nn0ex elmapg mpbird stdnmap biantrurd bitr4d csrg nn0srg tvalncl
+      eleqtrdi stdnbas eleqtrrdi stdnlt notbid bitrd rznsmlt mtbird cc0 rznsgnd
+      mpbid wi rzntcpnlt mpd rznsnumf rznsmap frewnnlt breqtrrd ex ) FFCUBZDFFU
+      CGZHZIZAEUDJZHZAKJALZIZBXAHZBKJBLZIZIZIZCDABUAGZUEFUFGZUGJJMZUHUICUJZXJUK
+      JJZULMXIXLIZUHAXMUOJZJZBXPJZUAGZXNULXOXKXQXRUMGUNMZVGZUHXSULMZXOXTCDAXKUP
+      JZJGZCDBYCJGZUQMZXOXLYFVGZXIXLURXIXLYGNXLXIXLYDYEXKUSJMZVGZYGXIXLCXKUTJZF
+      UCGZHZDYKHZIZYIIZYIXIXKOHZAFHZBFHZPXLYONXIYPYQYRYPXIUEFUFVAVBXIXBYQXIXBXC
+      XIXDXGWTXHURZQZQZAEVCRZXIXEYRXIXEXFXIXDXGYSVDZQZBEVCRZVEACBDOXKVFRXIYNYIX
+      IYLYMXICWRYKXICWRHZWQXIWQWSWTXHVHZQZXIFOHZUUIIUUFWQNXIUUIUUIUUIXIVIVBZUUJ
+      SFFCOOVJRVKVLVRXIDWRYKXIWQWSUUGVDVLVRSZVMVNXIYHYFXIYDFHZYEFHZIYHYFNXIUULU
+      UMXIYDYJFXIXKVOHZYNXBPYDYJHXIUUNYNXBUUNXIVPVBZUUKUUAVEACDEXKVQRVSVTXIYEYJ
+      FXIUUNYNXEPYEYJHXIUUNYNXEUUOUUKUUDVEBCDEXKVQRVSVTSYDYEWARWBWCTWHXIXTYFNZX
+      LXIXIUUPXIWTXHUUGYSSABCDEWDRTWEXOXQWFUDJZHZXQKJXQLZIZXRUUQHZXRKJXRLZIZIYA
+      YBWIXOUUTUVCXIUUTXLXIWQXDIUUTXIWQXDUUHYTSACEWGRZTXIUVCXLXIWQXGIUVCXIWQXGU
+      UHUUCSBCEWGRZTSXQXRWJRWKXIXNXSLZXLXIXMWRHZYQYRIZXQFHZXRFHZIZPUVFXIUVGUVHU
+      VKXIFUUQXMUBZUVGXIWQUVLUUHCWLRXMWFWMRXIYQYRUUBUUESXIUVIUVJXIUURUVIXIUURUU
+      SUVDQXQWFVCRXIUVAUVJXIUVAUVBUVEQXRWFVCRSVEABXMWNRTWOWP $.
+  $}
+
+  ${
+    $( Completeness of ` R0n ` for atomic formulas:  for semiterms ` A ` and
+       ` C ` without free variables, if the standard model does not satisfy ` (
+       A -.<n C ) ` with ` E ` as the bound assignment, then ` R0n ` refutes
+       its numeral instance.  This follows from ~ rzntcplt and ~ rzntcpnlt with
+       ~ rznsmlt .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsrnlt $p |- ( ( ( E : NN0 --> NN0 /\ F e. ( NN0 ^m NN0 ) ) /\ ( ( A
+        e. ( STerm ` N ) /\ ( TSh ` A ) = A ) /\ ( C e. ( STerm ` N ) /\ ( TSh
+        ` C ) = C ) ) ) -> ( -. E ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A -.<n C )
+        ) F -> R0n |-n ( FNeg ` ( ( FRewn ` ( A -.<n C ) ) ` ( Numn o. E ) ) )
+        ) ) $=
+      ( cn0 co wcel wa cfv ctsh wceq wbr wb cvv w3a simpld syl jca adantr cnltn
+      wf cmap csterm ccnfld cress csatn wn crzn cnumn cfrewn cfneg cprvn ctrewn
+      ccom cltn cmodn ctvaln clt simpr cplt cbs ovex a1i stermelnn0 simprd 3jca
+      satnnltb simpl nn0ex elmapg mpbird stdnmap eleqtrdi biantrurd bitr4d csrg
+      nn0srg tvalncl stdnbas eleqtrrdi stdnlt notbid bitrd notnotrd rznsmlt cc0
+      mtbid rznsgnd rzntcplt mpd rznsnumf rznsmap frewnnlt fveq2d fnegnlt eqtrd
+      wi breqtrrd ex ) FFCUBZDFFUCGZHZIZAEUDJZHZAKJALZIZBXEHZBKJBLZIZIZIZCDABUA
+      GZUEFUFGZUGJJMZUHZUIUJCUOZXNUKJJZULJZUMMXMXQIZUIAXRUNJZJZBYBJZUPGZXTUMYAX
+      OYEUQMZUIYEUMMZYAYFCDAXOURJZJGZCDBYHJGZUSMZYAYKYAXPYKUHZXMXQUTXMXPYLNXQXM
+      XPYIYJXOVAJMZUHZYLXMXPCXOVBJZFUCGZHZDYPHZIZYNIZYNXMXOOHZAFHZBFHZPXPYTNXMU
+      UAUUBUUCUUAXMUEFUFVCVDXMXFUUBXMXFXGXMXHXKXDXLUTZQZQZAEVERZXMXIUUCXMXIXJXM
+      XHXKUUDVFZQZBEVERZVGACBDOXOVHRXMYSYNXMYQYRXMCXBYPXMCXBHZXAXMXAXCXDXLVIZQZ
+      XMFOHZUUNIUUKXANXMUUNUUNUUNXMVJVDZUUOSFFCOOVKRVLVMVNXMDXBYPXMXAXCUULVFVMV
+      NSZVOVPXMYMYKXMYIFHZYJFHZIYMYKNXMUUQUURXMYIYOFXMXOVQHZYSXFPYIYOHXMUUSYSXF
+      UUSXMVRVDZUUPUUFVGACDEXOVSRVTWAXMYJYOFXMUUSYSXIPYJYOHXMUUSYSXIUUTUUPUUIVG
+      BCDEXOVSRVTWASYIYJWBRWCWDTWHWEXMYFYKNZXQXMXMUVAXMXDXLUULUUDSABCDEWFRTVLYA
+      YCWGUDJZHZYCKJYCLZIZYDUVBHZYDKJYDLZIZIYFYGWRYAUVEUVHXMUVEXQXMXAXHIUVEXMXA
+      XHUUMUUESACEWIRZTXMUVHXQXMXAXKIUVHXMXAXKUUMUUHSBCEWIRZTSYCYDWJRWKXMXTYELX
+      QXMXTYCYDUAGZULJZYEXMXSUVKULXMXRXBHZUUBUUCIZYCFHZYDFHZIZPXSUVKLXMUVMUVNUV
+      QXMFUVBXRUBZUVMXMXAUVRUUMCWLRXRWGWMRXMUUBUUCUUGUUJSXMUVOUVPXMUVCUVOXMUVCU
+      VDUVIQYCWGVERXMUVFUVPXMUVFUVGUVJQYDWGVERSZVGABXRWNRWOXMUVQUVLYELUVSYCYDWP
+      RWQTWSWT $.
+  $}
+
+  ${
+    $( Elimination of a disjunction:  if ` ( A \/n B ) ` is provable and
+       both ` A ` and ` B ` imply ` C ` , then ` C ` is provable.  By ~
+       prvnlorm , ` ( C \/n C ) ` is provable, and adding the negation of ` C `
+       gives a contradiction.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsorel $p |- ( ( T C_ ( SForm ` 0 ) /\ ( A e. ( SForm ` 0 ) /\ B e. (
+        SForm ` 0 ) /\ C e. ( SForm ` 0 ) ) /\ ( T |-n ( A ->n C ) /\ T |-n ( B
+        ->n C ) /\ T |-n ( A \/n B ) ) ) -> T |-n C ) $=
+      ( cc0 csform cfv wcel w3a cimn co cprvn wbr cbotn0 syl a1i jca 3jca cvv
+      wa wss corn cfneg csn cun simp2 simp3d sfnegcl 0nn0 sformbot simp1 simp1d
+      cn0 simp2d simp3 prvnlorm wceq eqthnpornim breqtrrd prvnddedl snssd unssd
+      wi mpd fvex ssexg snex unexg snidg elun2 prvnax prvndcon sfnegneg breqtrd
+      eqthnpraa ) DEFGZUAZAVPHZBVPHZCVPHZIZDACJKLMZDBCJKLMZDABUBKLMZIZIZDCUCGZU
+      CGZCLWFWGVPHZDWGUDZUEZNLMZTDWHLMWFWIWLWFVTWIWFVRVSVTVQWAWEUFZUGZCEUHOZWFN
+      VPHZWKCLMZWKWGLMZIWLWFWPWQWRWFEUMHZWPWSWFUIPEUJOWFDWGCJKZLMZWQWFDCCUBKZWT
+      LWFVQVRVSTZVTVTTZTZWBWCTZWDTZIDXBLMWFVQXEXGVQWAWEUKZWFXCXDWFVRVSWFVRVSVTW
+      MULWFVRVSVTWMUNQWFVTVTWNWNQZQWFXFWDWFWBWCWFWBWCWDVQWAWEUOZULWFWBWCWDXJUNQ
+      WFWBWCWDXJUGQRABCCDUPOWFXDWTXBUQXICCUROUSWFVQWIVTIXAWQVCWFVQWIVTXHWOWNRWG
+      CDUTOVDWFWKVPUAZWKSHZWGWKHZIWRWFXKXLXMWFDWJVPXHWFWGVPWOVAVBWFDSHZWJSHZTXL
+      WFXNXOWFVQVPSHZTXNWFVQXPXHXPWFEFVEPQDVPSVFOXOWFWGVGPQDWJSSVHOWFWGWJHZXMWF
+      WIXQWOWGVPVIOWGWJDVJORWGWKSVKORCNWKVLOQWGDVOOWFVTWHCUQWNCEVMOVN $.
+  $}
+
+  ${
+    $d i x y $.
+    $d i C $.
+    $d i K $.
+    $d i T $.
+    $d i U $.
+    $d x C $.
+    $d x K $.
+    $d x T $.
+    $d x U $.
+    $d y C $.
+    $d y K $.
+    $d y T $.
+    $d y U $.
+    $( If a closed term ` U ` equal to any numeral less than ` K ` implies `
+       C ` , then the formula ` ( BOrn `` K ) ` of ~ df-born with ` U `
+       substituted implies ` C ` .  Proved by induction on ` K ` with ~
+       rznpborsb and ~ rznsorel .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsborim $p |- ( ( ( T C_ ( SForm ` 0 ) /\ U e. ( STerm ` 0 ) /\ C e.
+        ( SForm ` 0 ) ) /\ K e. NN0 ) -> ( A. i e. ( 0 ..^ K ) T |-n ( ( U =n (
+        Numn ` i ) ) ->n C ) -> T |-n ( ( 0 ( FSubst ` ( BOrn ` K ) ) U ) ->n C
+        ) ) ) $=
+      ( cc0 cfv wcel co cimn cprvn wbr cfzo cborn cfsubst eqidd oveq123d cvv wa
+      syl vx vy csform wss csterm w3a cv cnumn ceqn wral wi c1 caddc wceq biidd
+      id raleqbidv fveq12d breq12d imbi12d cbotn0 simp1 fvex a1i ssexg prvndax4
+      jca simp3 born0 fveq2d oveqd 0nn0 simp2 stermelnn0 fsubstbot eqtrd oveq1d
+      cn0 breqtrrd a1d corn csn cun simpl simpld simp1d adantr simprd bornsform
+      0p1e1 eleqtrrd simp2d sformopsubstlw numnsterm eqthnpsfeq wb sformss 3jca
+      sseldd mpbird snssd unssd simp3d ssun1 snex unexg simpr fzossfzop1 ssralv
+      sformor prvnss fzonn0p1 rspcv sylc snidg elun2 prvnax prvnddedr rznpborsb
+      mpd rznsorel ex nn0indd ) BFUCGZUDZCFUEGZHZAYDHZUFZBCDUGZUHGZUIIZAJIZKLZD
+      FUAUGZMIZUJZBFCYONGZOGZIZAJIZKLZUKYNDFFMIZUJZBFCFNGZOGZIZAJIZKLZUKYNDFUBU
+      GZMIZUJZBFCUUJNGZOGZIZAJIZKLZUKZYNDFUUJULUMIZMIZUJZBFCUUSNGZOGZIZAJIZKLZU
+      KYNDFEMIZUJZBFCENGZOGZIZAJIZKLZUKUAUBEYOFUNZYQUUDUUBUUIUVNYNYNDYPUUCUVNFF
+      YOFMMUVNMPUVNFPZUVNUPZQUVNYNUOUQUVNBBUUAUUHKUVNBPUVNYTUUGAAJJUVNJPUVNFFCC
+      YSUUFUVNYRUUEOOUVNOPUVNYOFNNUVNNPUVPURURUVOUVNCPQUVNAPQUSUTYOUUJUNZYQUULU
+      UBUUQUVQYNYNDYPUUKUVQFFYOUUJMMUVQMPUVQFPZUVQUPZQUVQYNUOUQUVQBBUUAUUPKUVQB
+      PUVQYTUUOAAJJUVQJPUVQFFCCYSUUNUVQYRUUMOOUVQOPUVQYOUUJNNUVQNPUVSURURUVRUVQ
+      CPQUVQAPQUSUTYOUUSUNZYQUVAUUBUVFUVTYNYNDYPUUTUVTFFYOUUSMMUVTMPUVTFPZUVTUP
+      ZQUVTYNUOUQUVTBBUUAUVEKUVTBPUVTYTUVDAAJJUVTJPUVTFFCCYSUVCUVTYRUVBOOUVTOPU
+      VTYOUUSNNUVTNPUWBURURUWAUVTCPQUVTAPQUSUTYOEUNZYQUVHUUBUVMUWCYNYNDYPUVGUWC
+      FFYOEMMUWCMPUWCFPZUWCUPZQUWCYNUOUQUWCBBUUAUVLKUWCBPUWCYTUVKAAJJUWCJPUWCFF
+      CCYSUVJUWCYRUVIOOUWCOPUWCYOENNUWCNPUWEURURUWDUWCCPQUWCAPQUSUTYIUUIUUDYIBV
+      AAJIZUUHKYIBRHZYHSBUWFKLYIUWGYHYIYEYDRHZSZUWGYIYEUWHYEYGYHVBUWHYIFUCVCZVD
+      VGBYDRVEZTYEYGYHVHVGABRVFTYIUUGVAAJYIUUGFCVAOGZIZVAYIUUFUWLFCYIUUEVAOUUEV
+      AUNYIVIVDVJVKYIFVRHZCVRHZSUWMVAUNYIUWNUWOUWNYIVLVDYIYGUWOYEYGYHVMCFVNTVGC
+      FVOTVPVQVSVTYIUUJVRHZSZUURSZUVAUVFUWRUVASZBUUOCUUJUHGZUIIZWAIZAJIZUVEKUWS
+      BUXBWBZWCZAKLZBUXCKLZUWSUXEYDUDZUUOYDHZUXAYDHZYHUFZUXEUUPKLZUXEUXAAJIZKLZ
+      UXEUXBKLZUFZUFUXFUWSUXHUXKUXPUWSBUXDYDUWRYEUVAUWRYEYGYHUWRYIUWPUWQUURWDZW
+      EZWFWGZUWSUXBYDUWSUXBYDHZUXIUXJSZUWSUXIUXJUWSUUMFULUMIZUCGZHZYGSUXIUWSUYD
+      YGUWSUUMULUCGZUYCUWSUWPUUMUYEHUWRUWPUVAUWRYIUWPUXQWHWGZUUJWITUWSUYBULUCUY
+      BULUNUWSWJVDVJWKUWRYGUVAUWRYEYGYHUXRWLWGZVGUUMCFWMTZUWSYGUWTYFHZSUXJUWSYG
+      UYIUYGUWSUWPUWNSUYIUWSUWPUWNUYFUWNUWSVLVDZVGFUUJWNTVGCUWTFWOTZVGUWSUWNUUO
+      VRHZUXAVRHZUFUXTUYAWPUWSUWNUYLUYMUYJUWSYDVRUUOYDVRUDUWSFWQVDZUYHWSUWSYDVR
+      UXAUYNUYKWSWRUUOUXAFXJTWTZXAXBZUWSUXIUXJYHUYHUYKUWRYHUVAUWRYEYGYHUXRXCWGW
+      RUWSUXLUXNUXOUWSBUXEUDZUXERHZUUQUFUXLUWSUYQUYRUUQUYQUWSBUXDXDVDZUWSUWGUXD
+      RHZSUYRUWSUWGUYTUWSUWIUWGUWSYEUWHUXSUWHUWSUWJVDVGUWKTUYTUWSUXBXEVDVGBUXDR
+      RXFTZUWSUULUUQUWSUVAUULUWRUVAXGZUWSUUKUUTUDZUVAUULUKUWSUWPVUCUYFUUJXHTYND
+      UUKUUTXITXTUWRUURUVAUWQUURXGWGXTWRUUPBUXERXKTUWSUYQUYRBUXMKLZUFUXNUWSUYQU
+      YRVUDUYSVUAUWSUUJUUTHZUVAVUDUWSUWPVUEUYFUUJXLTVUBYNVUDDUUJUUTYJUUJUNZBBYM
+      UXMKVUFBPVUFYLUXAAAJJVUFJPVUFCCYKUWTUIUIVUFUIPVUFCPVUFYJUUJUHUHVUFUHPVUFU
+      PURQVUFAPQUSXMXNWRUXMBUXERXKTUWSUXHUYRUXBUXEHZUFUXOUWSUXHUYRVUGUYPVUAUWSU
+      XBUXDHZVUGUWSUXTVUHUYOUXBYDXOTUXBUXDBXPTWRUXBUXERXQTWRWRUUOUXAAUXEYATUWSU
+      XTUXFUXGUKUYOUXBABXRTXTUWSUVDUXBAJUWSUWPYGSUVDUXBUNUWSUWPYGUYFUYGVGCUUJXS
+      TVQVSYBYC $.
+  $}
+
+  ${
+    $d i C $.
+    $d i K $.
+    $d i T $.
+    $d i U $.
+    $( Elimination of the bounded disjunction ` ( BOrn `` K ) ` of ~ df-born
+       :  if its instance at a closed term ` U ` is provable, and ` U ` equal
+       to any numeral less than ` K ` implies ` C ` , then ` C ` is provable,
+       by ~ rznsborim .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsborel $p |- ( ( T C_ ( SForm ` 0 ) /\ ( U e. ( STerm ` 0 ) /\ C e.
+        ( SForm ` 0 ) /\ K e. NN0 ) ) -> ( ( T |-n ( 0 ( FSubst ` ( BOrn ` K )
+        ) U ) /\ A. i e. ( 0 ..^ K ) T |-n ( ( U =n ( Numn ` i ) ) ->n C ) ) ->
+        T |-n C ) ) $=
+      ( cc0 csform cfv wss wcel w3a wa co cprvn wbr cimn simpr adantr 3jca syl
+      csterm cn0 cborn cfsubst cv cnumn ceqn cfzo simp2d simpld simprd wi simpl
+      wral simp1d simp3d jca rznsborim mpd prvndmp ex ) BFGHZIZCFUAHJZAVBJZEUBJ
+      ZKZLZBFCEUCHUDHMZNOZBCDUEUFHUGMAPMNODFEUHMUNZLZBANOZVHVLLZVEVJBVIAPMNOZKV
+      MVNVEVJVOVHVEVLVHVDVEVFVCVGQZUIRZVNVJVKVHVLQZUJVNVKVOVNVJVKVRUKVNVCVDVEKZ
+      VFLVKVOULVNVSVFVNVCVDVEVHVCVLVCVGUMRVHVDVLVHVDVEVFVPUORVQSVHVFVLVHVDVEVFV
+      PUPRUQABCDEURTUSSVIABUTTVA $.
+  $}
+
+  ${
+    $d i C $.
+    $d i K $.
+    $d i U $.
+    $( The bounded quantifier rule of ` R0n ` :  if a closed term ` U `
+       equal to any numeral less than ` K ` implies ` C ` , then ` U ` less
+       than the numeral of ` K ` implies ` C ` .  This is the key use of the
+       axioms ~ rznbor , through ~ rznpborl and ~ rznsborim .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rznsbql $p |- ( ( U e. ( STerm ` 0 ) /\ K e. NN0 /\ C e. ( SForm ` 0 )
+        ) -> ( A. i e. ( 0 ..^ K ) R0n |-n ( ( U =n ( Numn ` i ) ) ->n C ) ->
+        R0n |-n ( ( U <n ( Numn ` K ) ) ->n C ) ) ) $=
+      ( cc0 cfv wcel csform w3a crzn co cimn cprvn wbr wa syl a1i jca cvv 3jca
+      csterm cn0 cv cnumn ceqn cfzo wral cltn csn cborn cfsubst simp3 adantr c1
+      cun caddc simp2 bornsform wceq 0p1e1 fveq2d eleqtrrd simp1 sformopsubstlw
+      rznss 0nn0 numnsterm eqthnpsflt snssd unssd rznex snex unexg snidg prvnax
+      wss elun2 ssun1 rznpborl prvnss prvndmp simpr wi rznsborim mpd prvnddedr
+      ex ) BEUAFZGZDUBGZAEHFZGZIZJBCUCUDFUEKALKMNCEDUFKUGZJBDUDFZUHKZALKMNZWMWN
+      OZJWPUIZUOZAMNZWQWRWLWTEBDUJFZUKFKZMNZWTXCALKZMNZIXAWRWLXDXFWMWLWNWIWJWLU
+      LUMZWRXCWKGZWTWPMNZWTWPXCLKZMNZIXDWRXHXIXKWRXBEUNUPKZHFZGZWIOXHWRXNWIWRXB
+      UNHFZXMWRWJXBXOGWMWJWNWIWJWLUQUMZDURPWRXLUNHXLUNUSWRUTQVAVBWMWIWNWIWJWLVC
+      UMZRXBBEVDPWRWTWKVPZWTSGZWPWTGZIXIWRXRXSXTWRJWSWKJWKVPZWRVEQZWRWPWKWRWIWO
+      WHGZOWPWKGZWRWIYCXQWRWJEUBGZOYCWRWJYEXPYEWRVFQREDVGPRBWOEVHPZVIVJWRJSGZWS
+      SGZOXSWRYGYHYGWRVKQYHWRWPVLQRJWSSSVMPZWRWPWSGZXTWRYDYJYFWPWKVNPWPWSJVQPTW
+      PWTSVOPWRJWTVPZXSJXJMNZIXKWRYKXSYLYKWRJWSVRQZYIWRWJWIOYLWRWJWIXPXQRBDVSPT
+      XJJWTSVTPTWPXCWTWAPWRYKXSJXEMNZIXFWRYKXSYNYMYIWRWNYNWMWNWBWRYAWIWLIZWJOWN
+      YNWCWRYOWJWRYAWIWLYBXQXGTXPRAJBCDWDPWETXEJWTSVTPTXCAWTWAPWRYDXAWQWCYFWPAJ
+      WFPWEWG $.
+  $}
+
+  ${
+    $( The simultaneous substitution ` S ` of closed terms in the bounded
+       universal quantifier, ` A.n ` applied to ` ( ( ( BVar `` 0 ) -.<n ( TBSh
+       `` A ) ) \/n P ) ` , is again a bounded quantifier:  the bound is
+       substituted with ` S ` and the body with the lifted substitution, by ~
+       frewnal , ~ frewnor , ~ frewnnlt and ~ trewnxlift .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rznsalsh $p |- ( ( A e. ( STerm ` N ) /\ P e. ( SForm ` ( N + 1 ) ) /\
+        S : NN0 --> ( STerm ` 0 ) ) -> ( ( FRewn ` ( A.n ` ( ( ( BVar ` 0 )
+        -.<n ( TBSh ` A ) ) \/n P ) ) ) ` S ) = ( A.n ` ( ( ( BVar ` 0 ) -.<n (
+        TBSh ` ( ( TRewn ` S ) ` A ) ) ) \/n ( ( FRewn ` P ) ` ( ( BVar ` 0 )
+        Consn ( TBSh o. S ) ) ) ) ) ) $=
+      ( csterm cfv wcel co cn0 cc0 w3a cnltn corn caln wceq syl jca 3jca sseldd
+      wa c1 caddc csform wf cbvar ctbsh cfrewn ccom cconsn ctrewn simp3 rznsmap
+      cmap wss sformss a1i clt wbr stermdm nn0p1gt0 wb peano2nn0 0nn0 stermbvar
+      simp1 mpbird stermoptbshcl stermelnn0 sformnlt sformor frewnliftf frewncl
+      simp2 frewnal frewnliftcl frewnor trewncl trewnbvar frewnlift0 trewnxlift
+      frewnnlt eqtrd oveq12d oveq1d fveq2d ) ADEFGZBDUAUBHZUCFZGZIJEFCUDZKZCJUE
+      FZAUFFZLHZBMHZNFUGFFZWLUFCUHUIHZWOUGFFZNFZWLACUJFFUFFZLHZWQBUGFFZMHZNFWKC
+      IIUMHZGZWOIGZWRIGZKWPWSOWKXEXFXGWKWJXEWFWIWJUKZCJULPZWKWHIWOWHIUNWKWGUOUP
+      ZWKWOWHGZWNWHGZWITZWKXLWIWKXLWLWGEFZGZWMXNGZTZWKXOXPWKXOJWGUQURZWKDIGZXRW
+      KWFXSWFWIWJVEZADUSPZDUTPWKWGIGZJIGZTXOXRVAWKYBYCWKXSYBYADVBPZYCWKVCUPZQJW
+      GVDPVFZWKWFXPXTADVGPZQWKYBWLIGZWMIGZKXLXQVAWKYBYHYIYDWKXOYHYFWLWGVHPZWKXP
+      YIYGWMWGVHPZRWLWMWGVIPVFZWFWIWJVMZQWKYBWNIGZBIGZKXKXMVAWKYBYNYOYDWKWHIWNX
+      JYLSZWKWHIBXJYMSZRWNBWGVJPVFZSWKJUAUBHZUCFZIWRYTIUNWKYSUOUPZWKXKIYSEFZWQU
+      DZTWRYTGWKXKUUCYRWKWJUUCXHCJVKPZQWOWQYSWGVLPSRWOCVNPWKWRXCNWKWRWQWNUGFFZX
+      BMHZXCWKWQXDGZYNYOTZUUEIGZXBIGZTZKWRUUFOWKUUGUUHUUKWKWJUUGXHCJVOPZWKYNYOY
+      PYQQWKUUIUUJWKYTIUUEUUAWKXLUUCTUUEYTGWKXLUUCYLUUDQWNWQYSWGVLPSWKYTIXBUUAW
+      KWIUUCTXBYTGWKWIUUCYMUUDQBWQYSWGVLPSQRWNBWQVPPWKUUEXAXBMWKUUEWLWQUJFZFZWM
+      UUMFZLHZXAWKUUGYHYITZUUNIGZUUOIGZTZKUUEUUPOWKUUGUUQUUTUULWKYHYIYJYKQWKUUR
+      UUSWKUUNUUBGZUURWKXOUUCTUVAWKXOUUCYFUUDQWLWQYSWGVQPUUNYSVHPWKUUOUUBGZUUSW
+      KXPUUCTUVBWKXPUUCYGUUDQWMWQYSWGVQPUUOYSVHPQRWLWMWQWAPWKUUNWLUUOWTLWKUUNJW
+      QFZWLWKUUGYCTUUNUVCOWKUUGYCUULYEQJWQXDVRPWKXEUVCWLOXICXDVSPWBWKWFWJTUUOWT
+      OWKWFWJXTXHQACJDVTPWCWBWDWBWEWB $.
+  $}
+
+  ${
+    $( The simultaneous substitution ` S ` of closed terms in the bounded
+       existential quantifier, ` E.n ` applied to ` ( ( ( BVar `` 0 ) <n ( TBSh
+       `` A ) ) /\n P ) ` , is again a bounded quantifier:  the bound is
+       substituted with ` S ` and the body with the lifted substitution, by ~
+       frewnex , ~ frewnan , ~ frewnlt and ~ trewnxlift .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rznsexsh $p |- ( ( A e. ( STerm ` N ) /\ P e. ( SForm ` ( N + 1 ) ) /\
+        S : NN0 --> ( STerm ` 0 ) ) -> ( ( FRewn ` ( E.n ` ( ( ( BVar ` 0 ) <n
+        ( TBSh ` A ) ) /\n P ) ) ) ` S ) = ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh `
+        ( ( TRewn ` S ) ` A ) ) ) /\n ( ( FRewn ` P ) ` ( ( BVar ` 0 ) Consn (
+        TBSh o. S ) ) ) ) ) ) $=
+      ( csterm cfv wcel co cn0 cc0 w3a cltn cann cexn wceq syl jca 3jca sseldd
+      wa c1 caddc csform wf cbvar ctbsh cfrewn ccom cconsn ctrewn simp3 rznsmap
+      cmap wss sformss a1i clt wbr stermdm nn0p1gt0 wb peano2nn0 0nn0 stermbvar
+      simp1 stermoptbshcl stermelnn0 sformlt sforman frewnliftf frewncl frewnex
+      simp2 frewnliftcl frewnan trewncl frewnlt trewnbvar frewnlift0 trewnxlift
+      mpbird eqtrd oveq12d oveq1d fveq2d ) ADEFGZBDUAUBHZUCFZGZIJEFCUDZKZCJUEFZ
+      AUFFZLHZBMHZNFUGFFZWLUFCUHUIHZWOUGFFZNFZWLACUJFFUFFZLHZWQBUGFFZMHZNFWKCII
+      UMHZGZWOIGZWRIGZKWPWSOWKXEXFXGWKWJXEWFWIWJUKZCJULPZWKWHIWOWHIUNWKWGUOUPZW
+      KWOWHGZWNWHGZWITZWKXLWIWKXLWLWGEFZGZWMXNGZTZWKXOXPWKXOJWGUQURZWKDIGZXRWKW
+      FXSWFWIWJVEZADUSPZDUTPWKWGIGZJIGZTXOXRVAWKYBYCWKXSYBYADVBPZYCWKVCUPZQJWGV
+      DPWAZWKWFXPXTADVFPZQWKYBWLIGZWMIGZKXLXQVAWKYBYHYIYDWKXOYHYFWLWGVGPZWKXPYI
+      YGWMWGVGPZRWLWMWGVHPWAZWFWIWJVMZQWKYBWNIGZBIGZKXKXMVAWKYBYNYOYDWKWHIWNXJY
+      LSZWKWHIBXJYMSZRWNBWGVIPWAZSWKJUAUBHZUCFZIWRYTIUNWKYSUOUPZWKXKIYSEFZWQUDZ
+      TWRYTGWKXKUUCYRWKWJUUCXHCJVJPZQWOWQYSWGVKPSRWOCVLPWKWRXCNWKWRWQWNUGFFZXBM
+      HZXCWKWQXDGZYNYOTZUUEIGZXBIGZTZKWRUUFOWKUUGUUHUUKWKWJUUGXHCJVNPZWKYNYOYPY
+      QQWKUUIUUJWKYTIUUEUUAWKXLUUCTUUEYTGWKXLUUCYLUUDQWNWQYSWGVKPSWKYTIXBUUAWKW
+      IUUCTXBYTGWKWIUUCYMUUDQBWQYSWGVKPSQRWNBWQVOPWKUUEXAXBMWKUUEWLWQUJFZFZWMUU
+      MFZLHZXAWKUUGYHYITZUUNIGZUUOIGZTZKUUEUUPOWKUUGUUQUUTUULWKYHYIYJYKQWKUURUU
+      SWKUUNUUBGZUURWKXOUUCTUVAWKXOUUCYFUUDQWLWQYSWGVPPUUNYSVGPWKUUOUUBGZUUSWKX
+      PUUCTUVBWKXPUUCYGUUDQWMWQYSWGVPPUUOYSVGPQRWLWMWQVQPWKUUNWLUUOWTLWKUUNJWQF
+      ZWLWKUUGYCTUUNUVCOWKUUGYCUULYEQJWQXDVRPWKXEUVCWLOXICXDVSPWBWKWFWJTUUOWTOW
+      KWFWJXTXHQACJDVTPWCWBWDWBWEWB $.
+  $}
+
+  ${
+    $( The instance at a closed term ` U ` of the body of a bounded
+       universal quantifier after a substitution ` S ` of closed terms, as
+       given by ~ rznsalsh :  the bound variable becomes ` U ` and the body is
+       substituted with ` ( U Consn S ) ` , by ~ frewnxinst , ~ eqthnptbsh and
+       ~ eqthnptsb .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsalin $p |- ( ( A e. ( STerm ` N ) /\ P e. ( SForm ` ( N + 1 ) ) /\
+        ( S : NN0 --> ( STerm ` 0 ) /\ U e. ( STerm ` 0 ) ) ) -> ( 0 ( FSubst `
+        ( ( ( BVar ` 0 ) -.<n ( TBSh ` ( ( TRewn ` S ) ` A ) ) ) \/n ( ( FRewn
+        ` P ) ` ( ( BVar ` 0 ) Consn ( TBSh o. S ) ) ) ) ) U ) = ( ( U -.<n ( (
+        TRewn ` S ) ` A ) ) \/n ( ( FRewn ` P ) ` ( U Consn S ) ) ) ) $=
+      ( cfv wcel co cn0 cc0 w3a cnltn corn wceq stermelnn0 syl jca 3jca sseldd
+      wa csterm c1 caddc csform wf cbvar ctrewn ccom cconsn cfrewn cfsubst 0nn0
+      ctbsh a1i simp3 simprd wss sformss nn0p1gt0 wb peano2nn0 stermbvar mpbird
+      clt simp1 simpld trewncl stermoptbshcl sformnlt frewnliftf sformopsubstlw
+      wbr simp2 frewncl fsubstor ctsubst tsubstbvar eqthnptbsh fveq2d eqthnptsb
+      eqeltrd eqtrd fsubstnlt oveq12d frewnxinst ) AEUAFGZBEUBUCHZUDFGZIJUAFZCU
+      EZDWIGZTZKZJDJUFFZACUGFFZUMFZLHZWNUMCUHUIHZBUJFZFZMHUKFHZJDWQUKFHZJDWTUKF
+      HZMHZDWOLHZDCUIHWSFZMHWMJIGZDIGZTZWQIGZWTIGZTZXBIGZXCIGZTZKXAXDNWMXIXLXOW
+      MXGXHXGWMULUNZWMWKXHWMWJWKWFWHWLUOZUPZDJOPZQZWMXJXKWMJUBUCHZUDFZIWQYBIUQW
+      MYAURUNZWMWQYBGZWNYAUAFZGZWPYEGZTZWMYFYGWMYFJYAVDVLZWMXGYIXPJUSPWMYAIGZXG
+      TYFYIUTWMYJXGWMXGYJXPJVAPZXPQJYAVBPVCZWMWOWIGZYGWMWFWJTYMWMWFWJWFWHWLVEWM
+      WJWKXQVFZQACJEVGPZWOJVHPZQWMYJWNIGZWPIGZKYDYHUTWMYJYQYRYKWMYFYQYLWNYAOPZW
+      MYGYRYPWPYAOPZRWNWPYAVIPVCZSWMYBIWTYCWMWHIYEWRUEZTWTYBGZWMWHUUBWFWHWLVMZW
+      MWJUUBYNCJVJPQBWRYAWGVNPZSQWMXMXNWMJUDFZIXBUUFIUQWMJURUNZWMYDWKTXBUUFGWMY
+      DWKUUAXRQWQDJVKPSWMUUFIXCUUGWMUUCWKTXCUUFGWMUUCWKUUEXRQWTDJVKPSQRWQWTDJVO
+      PWMXBXEXCXFMWMXBWNJDVPHZFZWPUUHFZLHZXEWMXIYQYRTZUUIIGZUUJIGZTZKXBUUKNWMXI
+      UULUUOXTWMYQYRYSYTQWMUUMUUNWMUUIDIWMXIUUIDNXTDJVQPZXSWAWMUUJWOIWMUUJWOUUH
+      FZWOWMWPWOUUHWMYMWPWONYOWOVRPVSWMYMXHXGKUUQWONWMYMXHXGYOXSXPRWODJVTPWBZWM
+      YMWOIGYOWOJOPWAQRWNWPDJWCPWMUUIDUUJWOLUUPUURWDWBWMWHWJWKKXCXFNWMWHWJWKUUD
+      YNXRRBCWGDWEPWDWB $.
+  $}
+
+  ${
+    $( The instance at a closed term ` U ` of the body of a bounded
+       existential quantifier after a substitution ` S ` of closed terms, as
+       given by ~ rznsexsh :  the bound variable becomes ` U ` and the body is
+       substituted with ` ( U Consn S ) ` , by ~ frewnxinst , ~ eqthnptbsh and
+       ~ eqthnptsb .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rznsexin $p |- ( ( A e. ( STerm ` N ) /\ P e. ( SForm ` ( N + 1 ) ) /\
+        ( S : NN0 --> ( STerm ` 0 ) /\ U e. ( STerm ` 0 ) ) ) -> ( 0 ( FSubst `
+        ( ( ( BVar ` 0 ) <n ( TBSh ` ( ( TRewn ` S ) ` A ) ) ) /\n ( ( FRewn `
+        P ) ` ( ( BVar ` 0 ) Consn ( TBSh o. S ) ) ) ) ) U ) = ( ( U <n ( (
+        TRewn ` S ) ` A ) ) /\n ( ( FRewn ` P ) ` ( U Consn S ) ) ) ) $=
+      ( cfv wcel co cn0 cc0 w3a cltn cann wceq stermelnn0 syl jca 3jca sseldd
+      wa csterm c1 caddc csform wf cbvar ctrewn ccom cconsn cfrewn cfsubst 0nn0
+      ctbsh a1i simp3 simprd wss sformss nn0p1gt0 wb peano2nn0 stermbvar mpbird
+      clt wbr simp1 simpld trewncl stermoptbshcl sformlt frewncl sformopsubstlw
+      simp2 frewnliftf fsubstan ctsubst tsubstbvar eqeltrd eqthnptbsh eqthnptsb
+      fveq2d eqtrd fsubstlt oveq12d frewnxinst ) AEUAFGZBEUBUCHZUDFGZIJUAFZCUEZ
+      DWIGZTZKZJDJUFFZACUGFFZUMFZLHZWNUMCUHUIHZBUJFZFZMHUKFHZJDWQUKFHZJDWTUKFHZ
+      MHZDWOLHZDCUIHWSFZMHWMJIGZDIGZTZWQIGZWTIGZTZXBIGZXCIGZTZKXAXDNWMXIXLXOWMX
+      GXHXGWMULUNZWMWKXHWMWJWKWFWHWLUOZUPZDJOPZQZWMXJXKWMJUBUCHZUDFZIWQYBIUQWMY
+      AURUNZWMWQYBGZWNYAUAFZGZWPYEGZTZWMYFYGWMYFJYAVDVEZWMXGYIXPJUSPWMYAIGZXGTY
+      FYIUTWMYJXGWMXGYJXPJVAPZXPQJYAVBPVCZWMWOWIGZYGWMWFWJTYMWMWFWJWFWHWLVFWMWJ
+      WKXQVGZQACJEVHPZWOJVIPZQWMYJWNIGZWPIGZKYDYHUTWMYJYQYRYKWMYFYQYLWNYAOPZWMY
+      GYRYPWPYAOPZRWNWPYAVJPVCZSWMYBIWTYCWMWHIYEWRUEZTWTYBGZWMWHUUBWFWHWLVMZWMW
+      JUUBYNCJVNPQBWRYAWGVKPZSQWMXMXNWMJUDFZIXBUUFIUQWMJURUNZWMYDWKTXBUUFGWMYDW
+      KUUAXRQWQDJVLPSWMUUFIXCUUGWMUUCWKTXCUUFGWMUUCWKUUEXRQWTDJVLPSQRWQWTDJVOPW
+      MXBXEXCXFMWMXBWNJDVPHZFZWPUUHFZLHZXEWMXIYQYRTZUUIIGZUUJIGZTZKXBUUKNWMXIUU
+      LUUOXTWMYQYRYSYTQWMUUMUUNWMUUIDIWMXIUUIDNXTDJVQPZXSVRWMUUJWOIWMUUJWOUUHFZ
+      WOWMWPWOUUHWMYMWPWONYOWOVSPWAWMYMXHXGKUUQWONWMYMXHXGYOXSXPRWODJVTPWBZWMYM
+      WOIGYOWOJOPVRQRWNWPDJWCPWMUUIDUUJWOLUUPUURWDWBWMWHWJWKKXCXFNWMWHWJWKUUDYN
+      XRRBCWGDWEPWDWB $.
+  $}
+
+  ${
+    $d i A $.
+    $d i E $.
+    $d i F $.
+    $d i N $.
+    $d i P $.
+    $( Semantics of bounded quantifiers:  a bounded universal quantifier
+       holds in the standard model exactly when the body holds for every ` i `
+       below the value of the bound, with ` i ` put in front of the bound
+       assignment, by ~ satnalb , ~ tvalnsbsh and ~ stdnlt .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rznsalsat $p |- ( ( ( E e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) /\ A
+        e. ( STerm ` N ) /\ P e. ( SForm ` ( N + 1 ) ) ) -> ( E ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` A ) ) \/n P
+        ) ) ) F <-> A. i e. NN0 ( i < ( E ( ( TValn ` ( CCfld |`s NN0 ) ) ` A )
+        F ) -> ( i Consn E ) ( ( Satn ` ( CCfld |`s NN0 ) ) ` P ) F ) ) ) $=
+      ( cn0 co wcel wa cfv w3a cc0 wbr cvv wb syl jca 3jca adantr cmap c1 caddc
+      csterm csform cbvar ctbsh cnltn corn caln ccnfld cress cconsn wral ctvaln
+      csatn cv clt wi cbs ovex a1i wss sformss simp2 stermdm nn0p1gt0 peano2nn0
+      stermbvar mpbird stermoptbshcl stermelnn0 sformnlt sseldd sformor satnalb
+      0nn0 simp3 simpld stdnmap eleqtrdi simprd biantrurd bitr4d stdnbas raleqi
+      simp1 bitr4di wn satnorb cplt satnnltb simpr consncl wceq tvalnbvar eqtrd
+      wo consn0 tvalnsbsh eqcomd breq12d nn0srg tvalncl eleqtrrdi stdnlt notbid
+      csrg bitrd orbi1d imor ralbidva ) DGGUAHZIZEXMIZJZAFUDKIZBFUBUCHZUEKZIZLZ
+      DEMUFKZAUGKZUHHZBUIHZUJKUKGULHZUPKZKNZCUQZDUMHZEYEYGKNZCGUNZYIDEAYFUOKZKH
+      ZURNZYJEBYGKNZUSZCGUNYAYHYKCYFUTKZUNZYLYAYHDYRGUAHZIZEYTIZJZYSJZYSYAYFOIZ
+      YEGIZJYHUUDPYAUUEUUFUUEYAUKGULVAVBZYAXSGYEXSGVCYAXRVDVBZYAYEXSIZYDXSIZXTJ
+      ZYAUUJXTYAUUJYBXRUDKZIZYCUULIZJZYAUUMUUNYAUUMMXRURNZYAFGIZUUPYAXQUUQXPXQX
+      TVEZAFVFQZFVGQYAXRGIZMGIZJUUMUUPPYAUUTUVAYAUUQUUTUUSFVHQZUVAYAVQVBZRMXRVI
+      QVJZYAXQUUNUURAFVKQZRYAUUTYBGIZYCGIZLUUJUUOPYAUUTUVFUVGUVBYAUUMUVFUVDYBXR
+      VLQZYAUUNUVGUVEYCXRVLQZSYBYCXRVMQVJZXPXQXTVRZRYAUUTYDGIZBGIZLUUIUUKPYAUUT
+      UVLUVMUVBYAXSGYDUUHUVJVNZYAXSGBUUHUVKVNZSYDBXRVOQVJVNRYEDEOYFCVPQYAUUCYSY
+      AUUAUUBYADXMYTYAXNXOXPXQXTWGZVSZVTWAZYAEXMYTYAXNXOUVPWBVTWAZRZWCWDYKCGYRW
+      EWFWHYAYKYQCGYAYIGIZJZYKYOWIZYPWRZYQUWBYKYJEYDYGKNZYPWRZUWDUWBUUEUVLUVMLY
+      KUWFPUWBUUEUVLUVMYAUUEUWAUUGTZYAUVLUWAUVNTYAUVMUWAUVOTSYDYJBEOYFWJQUWBUWE
+      UWCYPUWBUWEYJEYBYMKHZYJEYCYMKHZYFWKKZNZWIZUWCUWBUWEYJYTIZUUBJZUWLJZUWLUWB
+      UUEUVFUVGLUWEUWOPUWBUUEUVFUVGUWGYAUVFUWAUVHTYAUVGUWAUVITSYBYJYCEOYFWLQUWB
+      UWNUWLUWBUWMUUBUWBYIYRIZUUAJUWMUWBUWPUUAUWBYIGYRYAUWAWMZWEWAZYAUUAUWAUVRT
+      RYIDYRWNQYAUUBUWAUVSTRZWCWDUWBUWKYOUWBUWKYIYNUWJNZYOUWBUWHYIUWIYNUWJUWBUW
+      HMYJKZYIUWBUUEUWNUVALUWHUXAWOUWBUUEUWNUVAUWGUWSYAUVAUWAUVCTSMYJEOYFWPQUWB
+      UWAXNJUXAYIWOUWBUWAXNUWQYAXNUWAUVQTRYIDGXMWSQWQUWBYNUWIUWBUUEUUCUWPXQJZLY
+      NUWIWOUWBUUEUUCUXBUWGYAUUCUWAUVTTUWBUWPXQUWRYAXQUWAUURTRSADEFOYFYIWTQXAXB
+      UWBUWAYNGIZJUWTYOPUWBUWAUXCUWQYAUXCUWAYAYNYRGYAYFXHIZUUCXQLYNYRIYAUXDUUCX
+      QUXDYAXCVBUVTUURSADEFYFXDQWEXETRYIYNXFQXIXGXIXJXIYOYPXKWHXLXI $.
+  $}
+
+  ${
+    $d i A $.
+    $d i E $.
+    $d i F $.
+    $d i N $.
+    $d i P $.
+    $( Semantics of bounded quantifiers:  a bounded existential quantifier
+       holds in the standard model exactly when the body holds for some ` i `
+       below the value of the bound, with ` i ` put in front of the bound
+       assignment, by ~ satnexb , ~ tvalnsbsh and ~ stdnlt .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rznsexsat $p |- ( ( ( E e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) /\ A
+        e. ( STerm ` N ) /\ P e. ( SForm ` ( N + 1 ) ) ) -> ( E ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` A ) ) /\n P )
+        ) ) F <-> E. i e. NN0 ( i < ( E ( ( TValn ` ( CCfld |`s NN0 ) ) ` A ) F
+        ) /\ ( i Consn E ) ( ( Satn ` ( CCfld |`s NN0 ) ) ` P ) F ) ) ) $=
+      ( cn0 co wcel wa cfv w3a cc0 wbr cvv wb syl jca 3jca adantr cmap c1 caddc
+      csterm csform cbvar ctbsh cltn cann cexn ccnfld cress csatn cconsn ctvaln
+      cv wrex clt cbs ovex a1i wss sformss stermdm nn0p1gt0 peano2nn0 stermbvar
+      simp2 0nn0 mpbird stermoptbshcl stermelnn0 sformlt sseldd sforman satnexb
+      simp3 simp1 simpld stdnmap simprd biantrurd bitr4d stdnbas rexeqi bitr4di
+      eleqtrdi satnanb cplt satnltb simpr wceq tvalnbvar consn0 eqtrd tvalnsbsh
+      consncl eqcomd breq12d csrg nn0srg eleqtrrdi stdnlt bitrd anbi1d rexbidva
+      tvalncl ) DGGUAHZIZEXHIZJZAFUDKIZBFUBUCHZUEKZIZLZDEMUFKZAUGKZUHHZBUIHZUJK
+      UKGULHZUMKZKNZCUPZDUNHZEXTYBKNZCGUQZYDDEAYAUOKZKHZURNZYEEBYBKNZJZCGUQXPYC
+      YFCYAUSKZUQZYGXPYCDYMGUAHZIZEYOIZJZYNJZYNXPYAOIZXTGIZJYCYSPXPYTUUAYTXPUKG
+      ULUTVAZXPXNGXTXNGVBXPXMVCVAZXPXTXNIZXSXNIZXOJZXPUUEXOXPUUEXQXMUDKZIZXRUUG
+      IZJZXPUUHUUIXPUUHMXMURNZXPFGIZUUKXPXLUULXKXLXOVHZAFVDQZFVEQXPXMGIZMGIZJUU
+      HUUKPXPUUOUUPXPUULUUOUUNFVFQZUUPXPVIVAZRMXMVGQVJZXPXLUUIUUMAFVKQZRXPUUOXQ
+      GIZXRGIZLUUEUUJPXPUUOUVAUVBUUQXPUUHUVAUUSXQXMVLQZXPUUIUVBUUTXRXMVLQZSXQXR
+      XMVMQVJZXKXLXOVQZRXPUUOXSGIZBGIZLUUDUUFPXPUUOUVGUVHUUQXPXNGXSUUCUVEVNZXPX
+      NGBUUCUVFVNZSXSBXMVOQVJVNRXTDEOYACVPQXPYRYNXPYPYQXPDXHYOXPXIXJXKXLXOVRZVS
+      ZVTWGZXPEXHYOXPXIXJUVKWAVTWGZRZWBWCYFCGYMWDWEWFXPYFYLCGXPYDGIZJZYFYEEXSYB
+      KNZYKJZYLUVQYTUVGUVHLYFUVSPUVQYTUVGUVHXPYTUVPUUBTZXPUVGUVPUVITXPUVHUVPUVJ
+      TSXSYEBEOYAWHQUVQUVRYJYKUVQUVRYEEXQYHKHZYEEXRYHKHZYAWIKZNZYJUVQUVRYEYOIZY
+      QJZUWDJZUWDUVQYTUVAUVBLUVRUWGPUVQYTUVAUVBUVTXPUVAUVPUVCTXPUVBUVPUVDTSXQYE
+      XREOYAWJQUVQUWFUWDUVQUWEYQUVQYDYMIZYPJUWEUVQUWHYPUVQYDGYMXPUVPWKZWDWGZXPY
+      PUVPUVMTRYDDYMWQQXPYQUVPUVNTRZWBWCUVQUWDYDYIUWCNZYJUVQUWAYDUWBYIUWCUVQUWA
+      MYEKZYDUVQYTUWFUUPLUWAUWMWLUVQYTUWFUUPUVTUWKXPUUPUVPUURTSMYEEOYAWMQUVQUVP
+      XIJUWMYDWLUVQUVPXIUWIXPXIUVPUVLTRYDDGXHWNQWOUVQYIUWBUVQYTYRUWHXLJZLYIUWBW
+      LUVQYTYRUWNUVTXPYRUVPUVOTUVQUWHXLUWJXPXLUVPUUMTRSADEFOYAYDWPQWRWSUVQUVPYI
+      GIZJUWLYJPUVQUVPUWOUWIXPUWOUVPXPYIYMGXPYAWTIZYRXLLYIYMIXPUWPYRXLUWPXPXAVA
+      UVOUUMSADEFYAXGQWDXBTRYDYIXCQXDXDXEXDXFXD $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

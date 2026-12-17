@@ -376105,6 +376105,23 @@ $)
   $}
 
   ${
+    t1sninc.1 $e |- X = U. J $.
+    $( In a T_1 space, the intersection of a point with a set of points is
+       closed.  Compare ~ t1sncld and ~ t1ficld .  Ported from theorem
+       "isClosed__singleton__inter" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    t1sninc $p |- ( ( J e. Fre /\ S C_ X ) -> ( { A } i^i S ) e. ( Clsd ` J
+        ) ) $=
+      ( ct1 wcel wss csn cin cfn ccld cfv simpl inss2 simpr sstrid snfi inss1
+      wa ssfi mp2an a1i t1ficld syl3anc ) CFGZBDHZTZUFAIZBJZDHUJKGZUJCLMGUFUGNU
+      HUJBDUIBOUFUGPQUKUHUIKGUJUIHUKARUIBSUIUJUAUBUCUJCDEUDUE $.
+  $}
+
+  ${
     lpcld.1 $e |- X = U. J $.
     $( In a T1 space, the set of limit points of a set is closed.  Compare ~
        lpcls .  Ported from theorem "isClosed__derivedSet" in Lean's Mathlib

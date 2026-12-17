@@ -90744,6 +90744,85 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $( An ordinal is less than a sum with a nonzero right summand iff it is
+       at most the sum with some smaller right summand.  Compare ~ oaordi and ~
+       oawordex .  Ported from theorem "Ordinal.lt__add__iff" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Arithmetic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oaelrex $p |- ( ( ( A e. On /\ B e. On /\ C e. On ) /\ (/) e. C ) -> (
+        A e. ( B +o C ) <-> E. x e. C A C_ ( B +o x ) ) ) $=
+      ( con0 wcel c0 wa coa co wss wrex wi syl imp syl2anc adantlr wb ad3antrrr
+      wceq w3a cv simplr simpl2 onelss oa0 adantr sseqtrrd sseq2d rspcev simpl1
+      oveq2 wn ontri1 oawordex bitr3d biimpd simprr simpllr simprl simpl3 oaord
+      eqeltrd syl3anc mpbird eqimsscd reximssdv pm2.61dan ex oacl ontr2 expcomd
+      oaordi syld rexlimdv impbid ) BEFZCEFZDEFZUAZGDFZHZBCDIJZFZBCAUBZIJZKZADL
+      ZWBWDWHWBWDHZBCFZWHWBWJWHWDWBWJHZWABCGIJZKZWHVTWAWJUCWKBCWLWBWJBCKZWBVRWJ
+      WNMVQVRVSWAUDZCBUENOWBWLCTZWJWBVRWPWOCUFNUGUHWGWMAGDWEGTWFWLBWEGCIULUIUJP
+      QWIWJUMZHZWFBTZWGADEWBWQWSAELZWDWBWQWTWBWQWTWBCBKZWQWTWBVRVQXAWQRWOVQVRVS
+      WAUKZCBUNPWBVRVQXAWTRWOXBACBUOPUPUQOQWRWEEFZWSHZHZWEDFZWFWCFZXEWFBWCWRXCW
+      SURZWBWDWQXDUSVCXEXCVSVRXFXGRWRXCWSUTWBVSWDWQXDVQVRVSWAVAZSWBVRWDWQXDWOSW
+      EDCVBVDVEXEWFBXHVFVGVHVIWBWGWDADWBXFXGWGWDMWBVSVRXFXGMXIWOWEDCVMPWBWGXGWD
+      WBVQWCEFZWGXGHWDMXBWBVRVSXJWOXICDVJPBWFWCVKPVLVNVOVP $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x C $.
+    $( A sum with a nonzero right summand is at most an ordinal iff the sum
+       with every smaller right summand is less than it.  Compare ~ oaelrex .
+       Ported from theorem "Ordinal.add__le__iff" in Lean's Mathlib
+       (Mathlib.SetTheory.Ordinal.Arithmetic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    oassral $p |- ( ( ( A e. On /\ B e. On /\ C e. On ) /\ (/) e. B ) -> (
+        ( A +o B ) C_ C <-> A. x e. B ( A +o x ) e. C ) ) $=
+      ( con0 wcel w3a c0 wa coa co wss wn wral oacl syl2anc ontri1 simpr adantr
+      wb cv wrex simpl1 simpl2 simpl3 3jca jca oaelrex syl notbid bitrd bitr4di
+      ralnex onelon con2bid ralbidva bitr4d ) BEFZCEFZDEFZGZHCFZIZBCJKZDLZDBAUA
+      ZJKZLZMZACNZVGDFZACNVCVEVHACUBZMZVJVCVEDVDFZMZVMVCVDEFZUTVEVOTVCURUSVPURU
+      SUTVBUCZURUSUTVBUDZBCOPURUSUTVBUEZVDDQPVCVNVLVCUTURUSGZVBIVNVLTVCVTVBVCUT
+      URUSVSVQVRUFVAVBRUGADBCUHUIUJUKVHACUMULVCVKVIACVCVFCFZIZVHVKWBUTVGEFZVHVK
+      MTVCUTWAVSSWBURVFEFZWCVCURWAVQSWBUSWAWDVCUSWAVRSVCWARCVFUNPBVFOPDVGQPUOUP
+      UQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $( An ordinal sum is a limit ordinal iff the right summand is a limit
+       ordinal, or it is zero and the left summand is a limit ordinal.  Compare
+       ~ oalimcl .  Ported from theorem "Ordinal.isSuccLimit__add__iff" in
+       Lean's Mathlib (Mathlib.SetTheory.Ordinal.Arithmetic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    oalimb $p |- ( ( A e. On /\ B e. On ) -> ( Lim ( A +o B ) <-> ( Lim B
+        \/ ( B = (/) /\ Lim A ) ) ) ) $=
+      ( vx con0 wcel wa coa co wlim c0 wceq cvv simplr syl simpr wb oveq2 ex wn
+      csuc wo cv w3o onzsl biimpi simplll oa0 sylan9eqr limeq syl2anc mpbid jca
+      wrex olcd ovex nlimsucg ax-mp oasuc mtbiri exp31 rexlimdv adantlr pm2.21d
+      con2d imp wi orcd a1i 3jaod oalimcl anassrs biimprd expimpd adantr impbid
+      mpd jaod ) ADEZBDEZFZABGHZIZBIZBJKZAIZFZUAZVTWBWGVTWBFZWDBCUBZTZKZCDUMZBL
+      EZWCFZUCZWGWHVSWOVRVSWBMVSWOCBUDUENWHWDWGWLWNWHWDWGWHWDFZWFWCWPWDWEWHWDOZ
+      WPWBWEVTWBWDMWPVRWDWBWEPZVRVSWBWDUFWQVRWDFZWAAKWRWDVRWAAJGHABJAGQAUGUHWAA
+      UINZUJUKULUNRWHWLWGVRWBWLSZVSVRWBXAVRWLWBVRWKWBSZCDVRWIDEZWKXBVRXCFZWKFZW
+      BAWIGHZTZIZXFLEXHSAWIGUOXFLUPUQXEWAXGKWBXHPWKXDWAAWJGHXGBWJAGQAWIURUHWAXG
+      UINUSUTVAVDVEVBVCWNWGVFWHWNWCWFWMWCOVGVHVIVPRVTWCWBWFVTWCWBVRVSWCWBABDVJV
+      KRVRWFWBVFVSVRWDWEWBWSWBWEWTVLVMVNVQVO $.
+  $}
+
+  ${
     $d a d e w x y z A $.  $d a d e w x y z B $.  $d a d e D $.  $d a d e E $.
     $d a d e w y z X $.
     oeeu.1 $e |- X = U. |^| { x e. On | B e. ( A ^o x ) } $.

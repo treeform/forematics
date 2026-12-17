@@ -239565,6 +239565,181 @@ $)
   $}
 
   ${
+    setccofv.c $e |- C = ( SetCat ` U ) $.
+    setccofv.u $e |- ( ph -> U e. V ) $.
+    setccofv.o $e |- .x. = ( comp ` C ) $.
+    setccofv.x $e |- ( ph -> X e. U ) $.
+    setccofv.y $e |- ( ph -> Y e. U ) $.
+    setccofv.z $e |- ( ph -> Z e. U ) $.
+    setccofv.f $e |- ( ph -> F : X --> Y ) $.
+    setccofv.g $e |- ( ph -> G : Y --> Z ) $.
+    setccofv.a $e |- ( ph -> A e. X ) $.
+    $( Value of a composite of functions in the category of sets.  Compare ~
+       setcco .  Ported from theorem "CategoryTheory.types__comp__apply" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Types.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    setccofv $p |- ( ph -> ( ( G ( <. X , Y >. .x. Z ) F ) ` A ) = ( G ` (
+        F ` A ) ) ) $=
+      ( cop co cfv ccom setcco fveq1d wf wcel wceq fvco3 syl2anc eqtrd ) ABGFIJ
+      UAKDUBUBZUCBGFUDZUCZBFUCGUCZABUMUNACDEFGHIJKLMNOPQRSUEUFAIJFUGBIUHUOUPUIR
+      TIJBGFUJUKUL $.
+  $}
+
+  ${
+    setcidfv.c $e |- C = ( SetCat ` U ) $.
+    setcidfv.o $e |- .1. = ( Id ` C ) $.
+    setcidfv.u $e |- ( ph -> U e. V ) $.
+    setcidfv.x $e |- ( ph -> X e. U ) $.
+    setcidfv.a $e |- ( ph -> A e. X ) $.
+    $( Value of an identity function in the category of sets.  Compare ~
+       setcid .  Ported from theorem "CategoryTheory.types__id__apply" in
+       Lean's Mathlib (Mathlib.CategoryTheory.Types.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    setcidfv $p |- ( ph -> ( ( .1. ` X ) ` A ) = A ) $=
+      ( cfv cid cres setcid fveq1d wcel wceq fvresi syl eqtrd ) ABGEMZMBNGOZMZB
+      ABUCUDACDEFGHIJKPQABGRUEBSLGBTUAUB $.
+  $}
+
+  ${
+    $d b h $.
+    $d b h C $.
+    $d b h U $.
+    $d b h V $.
+    $d b h X $.
+    $d b h ph $.
+    setcinito.c $e |- C = ( SetCat ` U ) $.
+    setcinito.u $e |- ( ph -> U e. V ) $.
+    setcinito.x $e |- ( ph -> X e. U ) $.
+    setcinito.0 $e |- ( ph -> (/) e. U ) $.
+    $( A set is an initial object of the category of sets iff it is empty,
+       provided the empty set is an object.  Ported from theorem
+       "CategoryTheory.Limits.Types.initial__iff__empty" in Lean's Mathlib
+       (Mathlib.CategoryTheory.Limits.Types.Coproducts).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    setcinito $p |- ( ph -> ( X e. ( InitO ` C ) <-> X = (/) ) ) $=
+      ( vh vb cfv wcel c0 wceq cmap co syl adantr c1o cinito wa wne chom cv wex
+      weu cbs oveq2 eleq2d eubidv wral eqid ccat setccat simprd setcbas eleqtrd
+      isinitoi rspcdva euex n0 sylibr setchom neeq1d mpbid necon1i cen wbr 1oex
+      map0b enref euen1b mpbi a1i simpr eleqtrrd simplr oveq2d 3eqtrd ralrimiva
+      map0e mpbird isinito impbida ) AEBUALMZENOZAWFUBZNEPQZNUCZWGWHENBUDLZQZNU
+      CZWJWHJUEZWLMZJUFZWMWHWOJUGZWPWHWNEKUEZWKQZMZJUGZWQKBUHLZNWRNOZWTWOJXCWSW
+      LWNWRNEWKUIUJUKWHEXBMZXAKXBULZAXBBJWKEKXBUMZWKUMZACDMZBUNMZGBCDFUORZUSUPW
+      HNCXBANCMWFISZACXBOZWFABCDFGUQZSURUTWOJVARJWLVBVCWHWLWINWHBCWKDENFAXHWFGS
+      XGAECMZWFHSXKVDVEVFENWINEVKVGRAWGUBZWFXEXOXAKXBXOWRXBMZUBZXAWNTMZJUGZXSXQ
+      TTVHVIXSTVJVLJTVMVNVOXQWTXRJXQWSTWNXQWSWREPQWRNPQZTXQBCWKDEWRFXOXHXPAXHWG
+      GSSXGXOXNXPAXNWGHSSXQWRXBCXOXPVPXOXLXPAXLWGXMSSVQZVDXQENWRPAWGXPVRVSXQWRC
+      MXTTOYAWRCWBRVTUJUKWCWAXOXBBJWKEKXFXGAXIWGXJSAXDWGAECXBHXMURSWDWCWE $.
+  $}
+
+  ${
+    $d b h $.
+    $d b h C $.
+    $d b h U $.
+    $d b h V $.
+    $d b h X $.
+    $d b h ph $.
+    setctermo.c $e |- C = ( SetCat ` U ) $.
+    setctermo.u $e |- ( ph -> U e. V ) $.
+    setctermo.x $e |- ( ph -> X e. U ) $.
+    setctermo.1 $e |- ( ph -> 1o e. U ) $.
+    $( A set is a terminal object of the category of sets iff it is a
+       singleton, provided ` 1o ` is an object.  This is
+       CategoryTheory.Limits.Types.isTerminalEquivUnique in
+       Mathlib.CategoryTheory.Limits.Types.Products, an equivalence of types.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    setctermo $p |- ( ph -> ( X e. ( TermO ` C ) <-> X ~~ 1o ) ) $=
+      ( vh vb cfv wcel c1o cen wbr cmap co adantr weu ctermo wa c0 df1o2 oveq2i
+      csn cvv 0ex a1i mapsnend eqbrtrid ensymd cv chom wceq oveq1 eleq2d eubidv
+      cbs wral eqid setccat syl istermoi simprd setcbas eleqtrd rspcdva setchom
+      ccat mpbid euen1b sylibr syl2anc simplr simpr eleqtrrd enrefg mapen sylib
+      entr map1 mpbird ralrimiva istermo impbida ) AEBUALMZENOPZAWGUBZEENQRZOPW
+      JNOPZWHWIWJEWIWJEUCUFZQREONWLEQUDUEWIEUCCUGAECMZWGHSZUCUGMWIUHUIUJUKULWIJ
+      UMZWJMZJTZWKWIWONEBUNLZRZMZJTZWQWIWOKUMZEWRRZMZJTZXAKBUSLZNXBNUOZXDWTJXGX
+      CWSWOXBNEWRUPUQURWIEXFMZXEKXFUTZAXFBJWREKXFVAZWRVAZACDMZBVJMZGBCDFVBVCZVD
+      VEWINCXFANCMWGISZACXFUOZWGABCDFGVFZSVGVHWIWTWPJWIWSWJWOWIBCWRDNEFAXLWGGSX
+      KXOWNVIUQURVKJWJVLVMEWJNWAVNAWHUBZWGXIXRXEKXFXRXBXFMZUBZXEWOEXBQRZMZJTZXT
+      YANOPZYCXTYANXBQRZOPZYENOPZYDXTWHXBXBOPZYFAWHXSVOXTXBCMZYHXTXBXFCXRXSVPXR
+      XPXSAXPWHXQSSVQZXBCVRVCENXBXBVSVNXTYIYGYJXBCWBVCYAYENWAVNJYAVLVTXTXDYBJXT
+      XCYAWOXTBCWRDXBEFXRXLXSAXLWHGSSXKYJXRWMXSAWMWHHSSVIUQURWCWDXRXFBJWREKXJXK
+      AXMWHXNSAXHWHAECXFHXQVGSWEWCWF $.
+  $}
+
+  ${
+    setcfuncco.s $e |- S = ( SetCat ` U ) $.
+    setcfuncco.u $e |- ( ph -> U e. V ) $.
+    setcfuncco.b $e |- B = ( Base ` D ) $.
+    setcfuncco.h $e |- H = ( Hom ` D ) $.
+    setcfuncco.f $e |- ( ph -> F ( D Func S ) G ) $.
+    setcfuncco.x $e |- ( ph -> X e. B ) $.
+    setcfuncco.y $e |- ( ph -> Y e. B ) $.
+    setcfuncco.z $e |- ( ph -> Z e. B ) $.
+    setcfuncco.o $e |- .x. = ( comp ` D ) $.
+    setcfuncco.m $e |- ( ph -> M e. ( X H Y ) ) $.
+    setcfuncco.n $e |- ( ph -> N e. ( Y H Z ) ) $.
+    setcfuncco.a $e |- ( ph -> A e. ( F ` X ) ) $.
+    $( A functor into the category of sets maps a composite to the composite
+       of functions, elementwise.  This is
+       CategoryTheory.FunctorToTypes.map__comp__apply, generated by the
+       elementwise attribute from CategoryTheory.Functor.map__comp in
+       Mathlib.CategoryTheory.Types.Basic.  Compare ~ funcco .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    setcfuncco $p |- ( ph -> ( ( ( X G Z ) ` ( N ( <. X , Y >. .x. Z ) M )
+        ) ` A ) = ( ( ( Y G Z ) ` N ) ` ( ( ( X G Y ) ` M ) ` A ) ) ) $=
+      ( cop co cfv cco eqid funcco fveq1d cbs funcf1 ffvelcdmd setcbas eleqtrrd
+      chom wcel wf funcf2 elsetchom mpbid setccofv eqtrd ) ABLKNOUIPFUJUJNPIUJU
+      KZUKBLOPIUJZUKZKNOIUJZUKZNHUKZOHUKZUIPHUKZEULUKZUJUJZUKBVMUKVKUKABVIVRACD
+      FEHIJKLVQNOPSTUEVQUMZUAUBUCUDUFUGUNUOABEVQGVMVKMVNVOVPQRVSAVNEUPUKZGACVTN
+      HACVTDEHISVTUMUAUQZUBURAEGMQRUSZUTZAVOVTGACVTOHWAUCURWBUTZAVPVTGACVTPHWAU
+      DURWBUTZAVMVNVOEVAUKZUJZVBVNVOVMVCANOJUJWGKVLACDEHIJWFNOSTWFUMZUAUBUCVDUF
+      URAEGVMWFMVNVOQRWHWCWDVEVFAVKVOVPWFUJZVBVOVPVKVCAOPJUJWILVJACDEHIJWFOPSTW
+      HUAUCUDVDUGURAEGVKWFMVOVPQRWHWDWEVEVFUHVGVH $.
+  $}
+
+  ${
+    setcfuncid.s $e |- S = ( SetCat ` U ) $.
+    setcfuncid.u $e |- ( ph -> U e. V ) $.
+    setcfuncid.b $e |- B = ( Base ` D ) $.
+    setcfuncid.f $e |- ( ph -> F ( D Func S ) G ) $.
+    setcfuncid.x $e |- ( ph -> X e. B ) $.
+    setcfuncid.1 $e |- .1. = ( Id ` D ) $.
+    setcfuncid.a $e |- ( ph -> A e. ( F ` X ) ) $.
+    $( A functor into the category of sets maps an identity morphism to an
+       identity function, elementwise.  This is
+       CategoryTheory.FunctorToTypes.map__id__apply, generated by the
+       elementwise attribute from CategoryTheory.Functor.map__id in
+       Mathlib.CategoryTheory.Types.Basic.  Compare ~ funcid .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    setcfuncid $p |- ( ph -> ( ( ( X G X ) ` ( .1. ` X ) ) ` A ) = A ) $=
+      ( cfv eqid ccid funcid fveq1d cbs funcf1 ffvelcdmd setcbas eleqtrrd eqtrd
+      co setcidfv ) ABKGSKKIUJSZSBKHSZEUASZSZSBABULUOACDGEHIUNKNQUNTZOPUBUCABEF
+      UNJUMLUPMAUMEUDSZFACUQKHACUQDEHINUQTOUEPUFAEFJLMUGUHRUKUI $.
+  $}
+
+  ${
     $d f g x y z C $.  $d f g x y z D $.  $d f g x y z ph $.  $d f g x y z V $.
     $d f E $.
     resssetc.c $e |- C = ( SetCat ` U ) $.

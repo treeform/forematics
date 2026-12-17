@@ -453813,6 +453813,217 @@ $)
       IVIWLWMVCURVIFVOGVJVKVF $.
   $}
 
+  ${
+    coshalfsqrt.b $e |- ( ph -> B e. RR+ ) $.
+    coshalfsqrt.l $e |- ( ph -> B <_ _pi ) $.
+    coshalfsqrt.c $e |- ( ph -> ( 2 x. ( cos ` B ) ) = C ) $.
+    $( Half-angle formula for the cosine with the doubled cosine as a
+       parameter, for an angle in ` ( 0 (,] _pi ) ` .  Helper for Mathlib's
+       "Real.cos__pi__div__eight" and its siblings; a form of "Real.cos__half"
+       and of ~ cos2h .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coshalfsqrt $p |- ( ph -> ( cos ` ( B / 2 ) ) = ( ( sqrt ` ( 2 + C ) )
+        / 2 ) ) $=
+      ( c2 cdiv co cfv caddc c4 csqrt wcel a1i cc0 cle wbr cr c1 ccos crp rpred
+      cexp 2rp rpdivcld recoscld cpi cneg cicc w3a pirp renegcld le0neg2d mpbid
+      0red rpge0d pire lediv1dd 3jca wb elicc2 syl2anc mpbird cosq14ge0 sqrtsqd
+      letrd syl cmul cc wceq recnd cossqcos2t 2cn wne 2ne0 fveq2d oveq1d oveq2d
+      divcan2d eqtrd ax-1cn adddid 2t1e2 oveq12d addcld divcan5d eqtr3d divdird
+      2t2e4 eqtr4d 2re remulcld eqeltrrd readdcld sqge0d breqtrd cn 4nn ge0divd
+      nnrpd sqrtdivd sqrt4 3eqtrd ) ABGHIZUAJZGCKIZLHIZMJZXGMJZLMJZHIXJGHIAXFGU
+      DIZMJXFXIAXFAXEAXEABGDGUBNAUEOZUFZUCZUGZAXEUHGHIZUIZXQUJINZPXFQRAXSXESNZX
+      RXEQRZXEXQQRZUKZAXTYAYBXOAXRPXEAXQAXQAUHGUHUBNAULOXMUFZUCZUMZAUPXOAPXQQRX
+      RPQRAXQYDUQAXQYEUNUOAXEXNUQVGABUHGABDUCZUHSNAUROXMEUSUTAXRSNXQSNXSYCVAYFY
+      EXRXQXEVBVCVDXEVEVHVFAXLXHMAXLTGHIZBUAJZGHIZKIZXHAXLYHGXEVIIZUAJZGHIZKIZY
+      KAXEVJNXLYOVKAXEXOVLXEVMVHAYNYJYHKAYMYIGHAYLBUAABGABYGVLGVJNAVNOZGPVOAVPO
+      ZVTVQVRVSWAAXHTYIKIZGHIZYKAGYRVIIZGGVIIZHIXHYSAYTXGUUALHAYTGTVIIZGYIVIIZK
+      IXGAGTYIYPTVJNAWBOZAYIABYGUGZVLZWCAUUBGUUCCKUUBGVKAWDOFWEWAUUALVKAWJOWEAY
+      RGGATYIUUDUUFWFYPYPYQYQWGWHATYIGUUDUUFYPYQWIWAWKZVQWHAXGLAGCGSNAWLOZAUUCC
+      SFAGYIUUHUUEWMWNWOZAPXGQRPXHQRAPXLXHQAXFXPWPUUGWQAXGLUUIALLWRNAWSOXAZWTVD
+      UUJXBAXKGXJHXKGVKAXCOVSXD $.
+  $}
+
+  ${
+    sinhalfsqrt.b $e |- ( ph -> B e. RR+ ) $.
+    sinhalfsqrt.l $e |- ( ph -> B <_ _pi ) $.
+    sinhalfsqrt.c $e |- ( ph -> ( 2 x. ( cos ` B ) ) = C ) $.
+    $( Half-angle formula for the sine with the doubled cosine as a
+       parameter, for an angle in ` ( 0 (,] _pi ) ` .  Helper for Mathlib's
+       "Real.sin__pi__div__eight" and its siblings; a form of
+       "Real.sin__half__eq__sqrt" and of ~ sin2h .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sinhalfsqrt $p |- ( ph -> ( sin ` ( B / 2 ) ) = ( ( sqrt ` ( 2 - C ) )
+        / 2 ) ) $=
+      ( c2 cdiv co cfv cmin c4 csqrt wcel a1i cc0 cpi cle wbr c1 csin crp rpred
+      cexp 2rp rpdivcld resincld cicc cr w3a rpge0d pirp pire lediv1dd rphalflt
+      clt ltled letrd 3jca wb 0red elicc2 syl2anc mpbird sinq12ge0 sqrtsqd ccos
+      syl cmul wceq recnd sinsqcos2t 2cn wne 2ne0 divcan2d fveq2d oveq1d oveq2d
+      eqtrd ax-1cn recoscld subdid 2t1e2 oveq12d 2t2e4 subcld eqtr3d divsubdird
+      cc divcan5d eqtr4d 2re remulcld eqeltrrd resubcld sqge0d breqtrd cn nnrpd
+      4nn ge0divd sqrtdivd sqrt4 3eqtrd ) ABGHIZUAJZGCKIZLHIZMJZXHMJZLMJZHIXKGH
+      IAXGGUDIZMJXGXJAXGAXFAXFABGDGUBNAUEOZUFZUCZUGZAXFPQUHINZPXGRSAXRXFUINZPXF
+      RSZXFQRSZUJZAXSXTYAXPAXFXOUKAXFQGHIZQXPAYCAQGQUBNZAULOZXNUFUCZQUINZAUMOZA
+      BQGABDUCZYHXNEUNAYCQYFYHAYDYCQUPSYEQUOVHUQURUSAPUINYGXRYBUTAVAYHPQXFVBVCV
+      DXFVEVHVFAXMXIMAXMTGHIZBVGJZGHIZKIZXIAXMYJGXFVIIZVGJZGHIZKIZYMAXFWJNXMYQV
+      JAXFXPVKXFVLVHAYPYLYJKAYOYKGHAYNBVGABGABYIVKGWJNAVMOZGPVNAVOOZVPVQVRVSVTA
+      XITYKKIZGHIZYMAGYTVIIZGGVIIZHIXIUUAAUUBXHUUCLHAUUBGTVIIZGYKVIIZKIXHAGTYKY
+      RTWJNAWAOZAYKABYIWBZVKZWCAUUDGUUECKUUDGVJAWDOFWEVTUUCLVJAWFOWEAYTGGATYKUU
+      FUUHWGYRYRYSYSWKWHATYKGUUFUUHYRYSWIVTWLZVQWHAXHLAGCGUINAWMOZAUUECUIFAGYKU
+      UJUUGWNWOWPZAPXHRSPXIRSAPXMXIRAXGXQWQUUIWRAXHLUUKALLWSNAXAOWTZXBVDUULXCAX
+      LGXKHXLGVJAXDOVSXE $.
+  $}
+
+  ${
+    $( The cosine of ` ( _pi / 8 ) ` as a nested square root.  Ported from
+       theorem "Real.cos__pi__div__eight" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cos8thpi $p |- ( cos ` ( _pi / 8 ) ) = ( ( sqrt ` ( 2 + ( sqrt ` 2 ) )
+        ) / 2 ) $=
+      ( cpi c4 cdiv co c2 ccos cfv cmul cc wcel cc0 wne wceq 4nn ax-mp wtru crp
+      wa cle wbr c8 csqrt caddc picn cn nnne0 pm3.2i 2cnne0 divdiv1 mp3an 4t2e8
+      nncn oveq2i eqtri fveq2i pirp nnrp rpdivcl mp2an a1i leidi cr c1 wi nnge1
+      pire ledivge1le sincos4thpi simpri 2cn sqrt2re recni 2rp rpsqrtcl divreci
+      csin rpne0 eqtr4i 0le2 sqrtthi oveq1i divcan3i eqtr3i coshalfsqrt mptru
+      2re ) ABCDZECDZFGZAUACDZFGEEUBGZUCDUBGECDZWHWJFWHABEHDZCDZWJAIJBIJZBKLZRE
+      IJEKLRWHWNMUDWOWPBUEJZWONBULOWQWPNBUFOUGUHABEUIUJWMUAACUKUMUNUOWIWLMPWGWK
+      WGQJZPAQJZBQJZWRUPWQWTNBUQOZABURUSUTWGASTZPAASTZXBAVFVAAVBJWSWTVCBSTZRXCX
+      BVDVFUPWTXDXAWQXDNBVEOUGAABVGUJOUTEWGFGZHDZWKMPXFEWKCDZWKXFEVCWKCDZHDXGXE
+      XHEHWGVPGXHMXEXHMVHVIUMEWKVJWKVKVLZWKQJZWKKLEQJXJVMEVNOWKVQOZVOVRWKWKHDZW
+      KCDXGWKXLEWKCKESTXLEMVSEWFVTOWAWKWKXIXIXKWBWCUNUTWDWEWC $.
+  $}
+
+  ${
+    $( The sine of ` ( _pi / 8 ) ` as a nested square root.  Ported from
+       theorem "Real.sin__pi__div__eight" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sin8thpi $p |- ( sin ` ( _pi / 8 ) ) = ( ( sqrt ` ( 2 - ( sqrt ` 2 ) )
+        ) / 2 ) $=
+      ( cpi c4 cdiv co c2 csin cfv cmul cc wcel cc0 wne wceq 4nn ax-mp wtru crp
+      wa cle wbr c8 csqrt cmin picn cn nnne0 pm3.2i 2cnne0 divdiv1 mp3an oveq2i
+      nncn 4t2e8 eqtri fveq2i pirp nnrp rpdivcl mp2an pire leidi cr c1 wi nnge1
+      a1i ledivge1le ccos sincos4thpi simpri 2cn sqrt2re recni rpsqrtcl divreci
+      2rp rpne0 eqtr4i 0le2 sqrtthi oveq1i divcan3i eqtr3i sinhalfsqrt mptru
+      2re ) ABCDZECDZFGZAUACDZFGEEUBGZUCDUBGECDZWHWJFWHABEHDZCDZWJAIJBIJZBKLZRE
+      IJEKLRWHWNMUDWOWPBUEJZWONBULOWQWPNBUFOUGUHABEUIUJWMUAACUMUKUNUOWIWLMPWGWK
+      WGQJZPAQJZBQJZWRUPWQWTNBUQOZABURUSVFWGASTZPAASTZXBAUTVAAVBJWSWTVCBSTZRXCX
+      BVDUTUPWTXDXAWQXDNBVEOUGAABVGUJOVFEWGVHGZHDZWKMPXFEWKCDZWKXFEVCWKCDZHDXGX
+      EXHEHWGFGXHMXEXHMVIVJUKEWKVKWKVLVMZWKQJZWKKLEQJXJVPEVNOWKVQOZVOVRWKWKHDZW
+      KCDXGWKXLEWKCKESTXLEMVSEWFVTOWAWKWKXIXIXKWBWCUNVFWDWEWC $.
+  $}
+
+  ${
+    $( The cosine of ` ( _pi / ; 1 6 ) ` as a nested square root.  Ported
+       from theorem "Real.cos__pi__div__sixteen" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cos16thpi $p |- ( cos ` ( _pi / ; 1 6 ) ) = ( ( sqrt ` ( 2 + ( sqrt ` (
+        2 + ( sqrt ` 2 ) ) ) ) ) / 2 ) $=
+      ( cpi c8 cdiv co c2 ccos cfv csqrt cmul cc wcel wa wceq 8nn ax-mp crp a1i
+      wtru cle wbr c1 c6 cdc caddc cc0 picn cn nncn nnne0 pm3.2i 2cnne0 divdiv1
+      mp3an 8t2e16 oveq2i eqtri fveq2i pirp nnrp rpdivcl mp2an pire leidi cr wi
+      wne nnge1 ledivge1le cos8thpi 2cn sqrt2re recni addcli sqrtcl coshalfsqrt
+      2ne0 divcan2i mptru eqtr3i ) ABCDZECDZFGZAUAUBUCZCDZFGEEEHGZUDDZHGZUDDHGE
+      CDZWAWDFWAABEIDZCDZWDAJKBJKZBUEVFZLEJKEUEVFLWAWJMUFWKWLBUGKZWKNBUHOWMWLNB
+      UIOUJUKABEULUMWIWCACUNUOUPUQWBWHMRVTWGVTPKZRAPKZBPKZWNURWMWPNBUSOZABUTVAQ
+      VTASTZRAASTZWRAVBVCAVDKWOWPUABSTZLWSWRVEVBURWPWTWQWMWTNBVGOUJAABVHUMOQEVT
+      FGZIDZWGMRXBEWGECDZIDWGXAXCEIVIUOWGEWFJKWGJKEWEVJWEVKVLVMWFVNOVJVPVQUPQVO
+      VRVS $.
+  $}
+
+  ${
+    $( The sine of ` ( _pi / ; 1 6 ) ` as a nested square root.  Ported from
+       theorem "Real.sin__pi__div__sixteen" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sin16thpi $p |- ( sin ` ( _pi / ; 1 6 ) ) = ( ( sqrt ` ( 2 - ( sqrt ` (
+        2 + ( sqrt ` 2 ) ) ) ) ) / 2 ) $=
+      ( cpi c8 cdiv co c2 csin cfv csqrt cmul cc wcel wa wceq 8nn ax-mp crp a1i
+      wtru cle wbr c1 c6 cdc caddc cmin cc0 wne picn nncn pm3.2i 2cnne0 divdiv1
+      nnne0 mp3an 8t2e16 oveq2i eqtri fveq2i pirp nnrp rpdivcl mp2an pire leidi
+      cn cr nnge1 ledivge1le ccos cos8thpi 2cn sqrt2re recni addcli sqrtcl 2ne0
+      wi divcan2i sinhalfsqrt mptru eqtr3i ) ABCDZECDZFGZAUAUBUCZCDZFGEEEHGZUDD
+      ZHGZUEDHGECDZWCWFFWCABEIDZCDZWFAJKBJKZBUFUGZLEJKEUFUGLWCWLMUHWMWNBVEKZWMN
+      BUIOWOWNNBUMOUJUKABEULUNWKWEACUOUPUQURWDWJMRWBWIWBPKZRAPKZBPKZWPUSWOWRNBU
+      TOZABVAVBQWBASTZRAASTZWTAVCVDAVFKWQWRUABSTZLXAWTVQVCUSWRXBWSWOXBNBVGOUJAA
+      BVHUNOQEWBVIGZIDZWIMRXDEWIECDZIDWIXCXEEIVJUPWIEWHJKWIJKEWGVKWGVLVMVNWHVOO
+      VKVPVRUQQVSVTWA $.
+  $}
+
+  ${
+    $( The cosine of ` ( _pi / ; 3 2 ) ` as a nested square root.  Ported
+       from theorem "Real.cos__pi__div__thirty__two" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cos32ndpi $p |- ( cos ` ( _pi / ; 3 2 ) ) = ( ( sqrt ` ( 2 + ( sqrt ` (
+        2 + ( sqrt ` ( 2 + ( sqrt ` 2 ) ) ) ) ) ) ) / 2 ) $=
+      ( cpi c1 c6 cdiv co c2 ccos cfv c3 csqrt caddc cmul cc wcel wa wceq ax-mp
+      1nn0 2cn wtru cdc cc0 wne picn cn 6nn decnncl nnne0 pm3.2i 2cnne0 divdiv1
+      nncn mp3an 2nn0 6nn0 eqid mullidi oveq1i 2p1e3 eqtri 6t2e12 oveq2i fveq2i
+      decmul1c crp pirp nnrp rpdivcl mp2an a1i cle wbr pire leidi cr ledivge1le
+      wi nnge1 cos16thpi sqrt2re recni addcli sqrtcl divcan2i coshalfsqrt mptru
+      2ne0 eqtr3i ) ABCUAZDEZFDEZGHZAIFUAZDEZGHFFFFJHZKEZJHZKEZJHZKEJHFDEZWKWNG
+      WKAWIFLEZDEZWNAMNWIMNZWIUBUCZOFMNFUBUCOWKXBPUDXCXDWIUENZXCBCRUFUGZWIULQXE
+      XDXFWIUHQUIUJAWIFUKUMXAWMADBCIFFBWIUNRUOWIUPUNRBFLEZBKEFBKEIXGFBKFSUQURUS
+      UTVAVDVBUTVCWLWTPTWJWSWJVENZTAVENZWIVENZXHVFXEXJXFWIVGQZAWIVHVIVJWJAVKVLZ
+      TAAVKVLZXLAVMVNAVONXIXJBWIVKVLZOXMXLVQVMVFXJXNXKXEXNXFWIVRQUIAAWIVPUMQVJF
+      WJGHZLEZWSPTXPFWSFDEZLEWSXOXQFLVSVBWSFWRMNWSMNFWQSWPMNWQMNFWOSWOVTWAWBWPW
+      CQWBWRWCQSWGWDUTVJWEWFWH $.
+  $}
+
+  ${
+    $( The sine of ` ( _pi / ; 3 2 ) ` as a nested square root.  Ported from
+       theorem "Real.sin__pi__div__thirty__two" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sin32ndpi $p |- ( sin ` ( _pi / ; 3 2 ) ) = ( ( sqrt ` ( 2 - ( sqrt ` (
+        2 + ( sqrt ` ( 2 + ( sqrt ` 2 ) ) ) ) ) ) ) / 2 ) $=
+      ( cpi c1 c6 cdiv co c2 csin cfv c3 csqrt caddc cmul cc wcel wa wceq ax-mp
+      1nn0 2cn wtru cdc cmin cc0 wne picn 6nn decnncl nncn nnne0 pm3.2i divdiv1
+      cn 2cnne0 mp3an 2nn0 6nn0 eqid mullidi oveq1i 2p1e3 eqtri 6t2e12 decmul1c
+      oveq2i fveq2i crp pirp nnrp rpdivcl mp2an a1i cle wbr pire leidi cr nnge1
+      wi ledivge1le ccos cos16thpi sqrt2re recni addcli sqrtcl 2ne0 sinhalfsqrt
+      divcan2i mptru eqtr3i ) ABCUAZDEZFDEZGHZAIFUAZDEZGHFFFFJHZKEZJHZKEZJHZUBE
+      JHFDEZWMWPGWMAWKFLEZDEZWPAMNWKMNZWKUCUDZOFMNFUCUDOWMXDPUEXEXFWKULNZXEBCRU
+      FUGZWKUHQXGXFXHWKUIQUJUMAWKFUKUNXCWOADBCIFFBWKUORUPWKUQUORBFLEZBKEFBKEIXI
+      FBKFSURUSUTVAVBVCVDVAVEWNXBPTWLXAWLVFNZTAVFNZWKVFNZXJVGXGXLXHWKVHQZAWKVIV
+      JVKWLAVLVMZTAAVLVMZXNAVNVOAVPNXKXLBWKVLVMZOXOXNVRVNVGXLXPXMXGXPXHWKVQQUJA
+      AWKVSUNQVKFWLVTHZLEZXAPTXRFXAFDEZLEXAXQXSFLWAVDXAFWTMNXAMNFWSSWRMNWSMNFWQ
+      SWQWBWCWDWRWEQWDWTWEQSWFWHVAVKWGWIWJ $.
+  $}
+
   $( TODO - is there possibly a more direct proof which does not break into
      real/imaginary parts? $)
   $( The real part of the tangent of a complex number with real part in the

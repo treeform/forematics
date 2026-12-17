@@ -585020,6 +585020,62 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Parallel reduction and confluence
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c LPar $.
+  $c LCd $.
+
+  $( Extend class notation with parallel beta reduction. $)
+  clpar $a class LPar $.
+
+  $( Extend class notation with the complete development of lambda terms. $)
+  clcdev $a class LCd $.
+
+  ${
+    $d r w x y z $.
+    $( Define parallel beta reduction of lambda terms, which contracts any
+       number of the redexes of a term in one step.  It is the smallest
+       relation that relates every variable to itself, is closed under
+       abstraction and application, and relates an applied abstraction to
+       the substituted body of the reducts.  It is used to prove the
+       confluence of beta reduction, following Tait, Martin-Loef and the
+       theory ParRed of Nipkow.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-lpar $a |- LPar = |^| { r | A. x e. NN0 A. y e. NN0 (
+        ( LVar ` x ) r ( LVar ` x )
+        /\ ( x r y -> ( LAbs ` x ) r ( LAbs ` y ) )
+        /\ A. z e. NN0 A. w e. NN0 ( ( x r y /\ z r w ) ->
+          ( ( x LApp z ) r ( y LApp w )
+            /\ ( ( LAbs ` x ) LApp z ) r ( 0 ( LSub ` y ) w ) ) ) ) } $.
+  $}
+
+  ${
+    $d h q t $.
+    $( Define the complete development of a lambda term, which contracts all
+       redexes that are present in the term.  A variable is kept, an
+       abstraction is developed in its body, an applied abstraction becomes
+       the developed body with the developed argument substituted, and any
+       other application is developed on both sides.  It is defined by
+       recursion over smaller numbers like ~ df-llift .  This is the function
+       cd of Takahashi and of the theory ParRed of Nipkow.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-lcd $a |- LCd = frecs ( < , NN0 , ( t e. _V , h e. _V |->
+        [_ ( |_ ` ( t / 3 ) ) / q ]_ if ( ( t mod 3 ) = 0 , t ,
+          if ( ( t mod 3 ) = 2 , ( LAbs ` ( h ` q ) ) ,
+            if ( ( ( NC1st ` q ) mod 3 ) = 2 ,
+              ( 0 ( LSub ` ( h ` ( |_ ` ( ( NC1st ` q ) / 3 ) ) ) )
+                ( h ` ( NC2nd ` q ) ) ) ,
+              ( ( h ` ( NC1st ` q ) ) LApp ( h ` ( NC2nd ` q ) ) ) ) ) ) ) ) $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Church numerals
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
@@ -603024,6 +603080,12 @@ htmldef "TMComp" as 'TMComp';
 htmldef "PREval" as 'PREval';
  althtmldef "PREval" as 'PREval';
  latexdef "PREval" as "\mathrm{PREval}";
+htmldef "LPar" as 'LPar';
+ althtmldef "LPar" as 'LPar';
+ latexdef "LPar" as "\mathrm{LPar}";
+htmldef "LCd" as 'LCd';
+ althtmldef "LCd" as 'LCd';
+ latexdef "LCd" as "\mathrm{LCd}";
 /* Elementary geometry (extension)  */
 htmldef "LineM" as 'LineM';
  althtmldef "LineM" as 'Line<sub>M</sub>';

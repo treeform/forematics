@@ -197011,6 +197011,329 @@ $)
   $}
 
   ${
+    $d k M $.
+    $d k N $.
+    $d k P $.
+    $d k ph $.
+    fzosumsplit.n $e |- ( ph -> N e. ( M ... P ) ) $.
+    fzosumsplit.a $e |- ( ( ph /\ k e. ( M ..^ P ) ) -> A e. CC ) $.
+    $( Split a finite sum over a half-open integer range into two
+       consecutive pieces.  Compare ~ fzosplit and ~ fsumsplit .  Ported from
+       theorem "Finset.sum__Ico__consecutive" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Intervals).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzosumsplit $p |- ( ph -> sum_ k e. ( M ..^ P ) A = ( sum_ k e. ( M ..^
+        N ) A + sum_ k e. ( N ..^ P ) A ) ) $=
+      ( cfzo co cin c0 wceq fzodisj a1i cfz wcel cun fzosplit syl cfn fsumsplit
+      fzofi ) AEFIJZFCIJZBECIJZDUDUEKLMAEFCNOAFECPJQUFUDUERMGECFSTUFUAQAECUCOHU
+      B $.
+  $}
+
+  ${
+    $d k M $.
+    $d k N $.
+    $d k ph $.
+    fzosumsub.m $e |- ( ph -> M e. ( 0 ... N ) ) $.
+    fzosumsub.a $e |- ( ( ph /\ k e. ( 0 ..^ N ) ) -> A e. CC ) $.
+    $( A finite sum over ` ( M ..^ N ) ` is the difference of the sums over
+       ` ( 0 ..^ N ) ` and ` ( 0 ..^ M ) ` .  Compare ~ fzosumsplit .  Ported
+       from theorem "Finset.sum__Ico__eq__sub" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Intervals).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzosumsub $p |- ( ph -> sum_ k e. ( M ..^ N ) A = ( sum_ k e. ( 0 ..^ N
+        ) A - sum_ k e. ( 0 ..^ M ) A ) ) $=
+      ( cc0 cfzo co csu cmin cfn wcel fzofi a1i cuz cfv wss syl caddc oveq1d cv
+      fzosumsplit cfz elfzuz3 fzoss2 sselda syldan fsumcl elfzuz fzoss1 pncan2d
+      cc eqtrd eqcomd ) AHEIJZBCKZHDIJZBCKZLJZDEIJZBCKZAVAUTVCUAJZUTLJVCAURVDUT
+      LABECHDFGUDUBAUTVCAUSBCUSMNAHDOPACUCZUSNVEUQNZBUNNZAUSUQVEAEDQRNZUSUQSADH
+      EUEJNZVHFDHEUFTDHEUGTUHGUIUJAVBBCVBMNADEOPAVEVBNVFVGAVBUQVEADHQRNZVBUQSAV
+      IVJFDHEUKTDHEULTUHGUIUJUMUOUP $.
+  $}
+
+  ${
+    $d k B $.
+    $d k N $.
+    $d k ph $.
+    fzosump1sub.n $e |- ( ph -> N e. NN0 ) $.
+    fzosump1sub.a $e |- ( ( ph /\ k e. ( 0 ... N ) ) -> A e. CC ) $.
+    fzosump1sub.b $e |- ( k = N -> A = B ) $.
+    $( The difference of consecutive partial sums is the last term.  Compare
+       ~ fzosump1 .  Ported from theorem "Finset.sum__range__succ__sub__sum" in
+       Lean's Mathlib (Mathlib.Algebra.BigOperators.Intervals).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzosump1sub $p |- ( ph -> ( sum_ k e. ( 0 ..^ ( N + 1 ) ) A - sum_ k e.
+        ( 0 ..^ N ) A ) = B ) $=
+      ( cc0 c1 caddc co cfzo csu cmin cn0 cuz wcel a1i cc cfv eleqtrdi fzosump1
+      nn0uz oveq1d cfn fzofi cv cfz fzossfz sselda syldan fsumcl wceq ralrimiva
+      wss eleq1d nn0fz0 sylib rspcdva pncan2d eqtrd ) AIEJKLMLBDNZIEMLZBDNZOLVE
+      CKLZVEOLCAVCVFVEOABCDIEAEPIQUAFUDUBGHUCUEAVECAVDBDVDUFRAIEUGSADUHZVDRVGIE
+      UILZRBTRZAVDVHVGVDVHUPAIEUJSUKGULUMAVICTRDVHEVGEUNBCTHUQAVIDVHGUOAEPREVHR
+      FEURUSUTVAVB $.
+  $}
+
+  ${
+    $d k B $.
+    $d k M $.
+    $d k N $.
+    $d k ph $.
+    fzosum1p.m $e |- ( ph -> M e. ZZ ) $.
+    fzosum1p.n $e |- ( ph -> N e. ( ZZ>= ` ( M + 1 ) ) ) $.
+    fzosum1p.a $e |- ( ( ph /\ k e. ( M ..^ N ) ) -> A e. CC ) $.
+    fzosum1p.b $e |- ( k = M -> A = B ) $.
+    $( Separate out the first term in a finite sum over a half-open integer
+       range.  Compare ~ fsum1p and ~ fzosump1 .  Ported from theorem
+       "Finset.sum__eq__sum__Ico__succ__bot" in Lean's Mathlib
+       (Mathlib.Algebra.Order.BigOperators.Group.LocallyFinite).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fzosum1p $p |- ( ph -> sum_ k e. ( M ..^ N ) A = ( B + sum_ k e. ( ( M
+        + 1 ) ..^ N ) A ) ) $=
+      ( c1 co cfz csu caddc cfzo cz wcel cuz syl cmin cfv eluzp1m1 syl2anc wceq
+      cv cc eluzelz fzoval eleq2d biimpar syldan fsum1p sumeq1d oveq2d 3eqtr4d
+      ) AEFKUALZMLZBDNCEKOLZUQMLZBDNZOLEFPLZBDNCUSFPLZBDNZOLABCDEUQAEQRFUSSUBRZ
+      UQESUBRGHEFUCUDADUFZURRZVFVBRZBUGRAVHVGAVBURVFAFQRZVBURUEAVEVIHUSFUHTZEFU
+      ITZUJUKIULJUMAVBURBDVKUNAVDVACOAVCUTBDAVIVCUTUEVJUSFUITUNUOUP $.
+  $}
+
+  ${
+    $d j k A $.
+    $d j k M $.
+    $d j k N $.
+    $d j k ph $.
+    geofzomul.a $e |- ( ph -> A e. CC ) $.
+    geofzomul.m $e |- ( ph -> M e. NN0 ) $.
+    geofzomul.n $e |- ( ph -> N e. ( ZZ>= ` M ) ) $.
+    $( A finite geometric sum over ` ( M ..^ N ) ` times ` ( A - 1 ) ` is `
+       ( ( A ^ N ) - ( A ^ M ) ) ` .  Unlike ~ geoserg , no hypothesis ` A =/=
+       1 ` is needed.  Ported from theorem "geom__sum__Ico__mul" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geofzomul $p |- ( ph -> ( sum_ k e. ( M ..^ N ) ( A ^ k ) x. ( A - 1 )
+        ) = ( ( A ^ N ) - ( A ^ M ) ) ) $=
+      ( vj co cv cexp csu c1 cmin cmul wcel 1cnd cn0 oveq2 cfzo caddc cfn fzofi
+      a1i subcld wa cc adantr cuz elfzouz syl2an expcld fsummulc1 subdid expp1d
+      cfv eluznn0 mulridd eqcomd oveq12d eqtr4d sumeq2dv cfz elfzuz telfsumo2
+      3eqtrd ) ADEUAJZBCKZLJZCMBNOJZPJVHVJVKPJZCMVHBVINUBJZLJZVJOJZCMBELJZBDLJZ
+      OJAVHVJVKCVHUCQADEUDUEABNFARUFAVIVHQZUGZBVIABUHQZVRFUIZADSQZVIDUJUQZQVISQ
+      VRGVIDEUKVIDURULZUMZUNAVHVLVOCVSVLVJBPJZVJNPJZOJVOVSVJBNWEWAVSRUOVSVNWFVJ
+      WGOVSBVIWAWDUPVSWGVJVSVJWEUSUTVAVBVCABIKZLJVJVNVQCIVPDEWHVIBLTWHVMBLTWHDB
+      LTWHEBLTHAWHDEVDJQZUGBWHAVTWIFUIAWBWHWCQWHSQWIGWHDEVEWHDURULUMVFVG $.
+  $}
+
+  ${
+    $d j k A $.
+    $d j k M $.
+    $d j k N $.
+    $d j k ph $.
+    geofzomulneg.a $e |- ( ph -> A e. CC ) $.
+    geofzomulneg.m $e |- ( ph -> M e. NN0 ) $.
+    geofzomulneg.n $e |- ( ph -> N e. ( ZZ>= ` M ) ) $.
+    $( A finite geometric sum over ` ( M ..^ N ) ` times ` ( 1 - A ) ` is `
+       ( ( A ^ M ) - ( A ^ N ) ) ` .  Unlike ~ geoserg , no hypothesis ` A =/=
+       1 ` is needed.  Ported from theorem "geom__sum__Ico__mul__neg" in Lean's
+       Mathlib (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geofzomulneg $p |- ( ph -> ( sum_ k e. ( M ..^ N ) ( A ^ k ) x. ( 1 - A
+        ) ) = ( ( A ^ M ) - ( A ^ N ) ) ) $=
+      ( vj co cv cexp csu c1 cmin cmul wcel 1cnd cn0 oveq2 cfzo caddc cfn fzofi
+      a1i subcld adantr cuz cfv elfzouz eluznn0 syl2an expcld fsummulc1 mulridd
+      wa cc subdid eqcomd expp1d oveq12d eqtr4d sumeq2dv elfzuz telfsumo 3eqtrd
+      cfz ) ADEUAJZBCKZLJZCMNBOJZPJVHVJVKPJZCMVHVJBVINUBJZLJZOJZCMBDLJZBELJZOJA
+      VHVJVKCVHUCQADEUDUEANBARFUFAVIVHQZUPZBVIABUQQZVRFUGZADSQZVIDUHUIZQVISQVRG
+      VIDEUJVIDUKULZUMZUNAVHVLVOCVSVLVJNPJZVJBPJZOJVOVSVJNBWEVSRWAURVSVJWFVNWGO
+      VSWFVJVSVJWEUOUSVSBVIWAWDUTVAVBVCABIKZLJVJVNVPCIVQDEWHVIBLTWHVMBLTWHDBLTW
+      HEBLTHAWHDEVGJQZUPBWHAVTWIFUGAWBWHWCQWHSQWIGWHDEVDWHDUKULUMVEVF $.
+  $}
+
+  ${
+    $d k A $.
+    $d k N $.
+    $d k ph $.
+    geomulneg.a $e |- ( ph -> A e. CC ) $.
+    geomulneg.n $e |- ( ph -> N e. NN0 ) $.
+    $( A finite geometric sum times ` ( 1 - A ) ` .  Unlike ~ geoser , no
+       hypothesis ` A =/= 1 ` is needed.  Compare ~ pwm1geoser .  Ported from
+       theorem "geom__sum__mul__neg" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geomulneg $p |- ( ph -> ( sum_ k e. ( 0 ..^ N ) ( A ^ k ) x. ( 1 - A )
+        ) = ( 1 - ( A ^ N ) ) ) $=
+      ( cc0 cfzo co cv cexp csu c1 cmin cmul cn0 wcel 0nn0 a1i cuz cfv eleqtrdi
+      nn0uz geofzomulneg exp0d oveq1d eqtrd ) AGDHIBCJKICLMBNIOIBGKIZBDKIZNIMUI
+      NIABCGDEGPQARSADPGTUAFUCUBUDAUHMUINABEUEUFUG $.
+  $}
+
+  ${
+    $d k A $.
+    $d k N $.
+    $d k ph $.
+    geosump1.a $e |- ( ph -> A e. CC ) $.
+    geosump1.n $e |- ( ph -> N e. NN0 ) $.
+    $( Separate out the last term of a finite geometric sum.  Compare ~
+       fzosump1 .  Ported from theorem "geom__sum__succ'" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geosump1 $p |- ( ph -> sum_ k e. ( 0 ..^ ( N + 1 ) ) ( A ^ k ) = ( ( A
+        ^ N ) + sum_ k e. ( 0 ..^ N ) ( A ^ k ) ) ) $=
+      ( cc0 c1 caddc co cfzo cv cexp csu cn0 wcel wa adantr adantl expcld nn0uz
+      cuz cfv eleqtrdi cfz elfznn0 oveq2 fzosump1 cfn fzofi a1i elfzonn0 fsumcl
+      cc addcomd eqtrd ) AGDHIJKJBCLZMJZCNGDKJZURCNZBDMJZIJVAUTIJAURVACGDADOGUB
+      UCFUAUDAUQGDUEJPZQBUQABUNPZVBERVBUQOPZAUQDUFSTUQDBMUGUHAUTVAAUSURCUSUIPAG
+      DUJUKAUQUSPZQBUQAVCVEERVEVDAUQDULSTUMABDEFTUOUP $.
+  $}
+
+  ${
+    $d k A $.
+    $d k N $.
+    $d k ph $.
+    geosump1b.a $e |- ( ph -> A e. CC ) $.
+    geosump1b.n $e |- ( ph -> N e. NN0 ) $.
+    $( A finite geometric sum with one more term is ` A ` times the shorter
+       sum plus one.  Compare ~ geosump1 .  Ported from theorem
+       "geom__sum__succ" in Lean's Mathlib (Mathlib.Algebra.Ring.GeomSum).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    geosump1b $p |- ( ph -> sum_ k e. ( 0 ..^ ( N + 1 ) ) ( A ^ k ) = ( ( A
+        x. sum_ k e. ( 0 ..^ N ) ( A ^ k ) ) + 1 ) ) $=
+      ( cc0 c1 caddc co cfzo cexp csu cmul expcld wcel a1i cn0 cmin eqtrd fzofi
+      cv geosump1 cfn adantr elfzonn0 adantl fsumcl addcomd wceq mulcomd oveq1d
+      wa 1cnd subdid mulridd oveq2d 0nn0 cuz cfv nn0uz eleqtrdi geofzomul exp0d
+      cc eqtr3d mulcld addsubeq4d mpbird 3eqtrd ) AGDHIJKJBCUBZLJZCMBDLJZGDKJZV
+      LCMZIJVOVMIJZBVONJZHIJZABCDEFUCAVMVOABDEFOZAVNVLCVNUDPAGDUAQAVKVNPZUMBVKA
+      BVEPVTEUEVTVKRPAVKDUFUGOUHZUIAVPVRUJVQVOSJZVMHSJZUJAWBVOBNJZVOSJZWCAVQWDV
+      OSABVOEWAUKULAVOBHSJNJZWEWCAWFWDVOHNJZSJWEAVOBHWAEAUNZUOAWGVOWDSAVOWAUPUQ
+      TAWFVMBGLJZSJWCABCGDEGRPAURQADRGUSUTFVAVBVCAWIHVMSABEVDUQTVFTAVOVMVQHWAVS
+      ABVOEWAVGWHVHVIVJ $.
+  $}
+
+  ${
+    $d k A $.
+    $( A finite geometric sum with one term is one.  Ported from theorem
+       "geom__sum__one" in Lean's Mathlib (Mathlib.Algebra.Ring.GeomSum).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    geosum1 $p |- ( A e. CC -> sum_ k e. ( 0 ..^ 1 ) ( A ^ k ) = 1 ) $=
+      ( cc wcel cc0 c1 cfzo co cv cexp csu fzo01 sumeq1i cz wceq 0z exp0 ax-1cn
+      csn eqeltrdi oveq2 sumsn sylancr eqtrid eqtrd ) ACDZEFGHZABIZJHZBKZAEJHZF
+      UFUJESZUIBKZUKUGULUIBLMUFENDUKCDUMUKOPUFUKFCAQZRTUIUKBENUHEAJUAUBUCUDUNUE
+      $.
+  $}
+
+  ${
+    $d k A $.
+    $( A finite geometric sum with two terms.  Ported from theorem
+       "geom__sum__two" in Lean's Mathlib (Mathlib.Algebra.Ring.GeomSum).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    geosum2 $p |- ( A e. CC -> sum_ k e. ( 0 ..^ 2 ) ( A ^ k ) = ( A + 1 )
+        ) $=
+      ( cc wcel cc0 c2 cfzo co cv cexp csu c1 caddc 1p1e2 oveq2i sumeq1i id cn0
+      1nn0 a1i geosump1 eqtr3id exp1 geosum1 oveq12d eqtrd ) ACDZEFGHZABIJHZBKZ
+      ALJHZELGHUIBKZMHZALMHUGUJELLMHZGHZUIBKUMUOUHUIBUNFEGNOPUGABLUGQLRDUGSTUAU
+      BUGUKAULLMAUCABUDUEUF $.
+  $}
+
+  ${
+    $d k N $.
+    $( A finite geometric sum with ratio one counts its terms.  Ported from
+       theorem "one__geom__sum" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geo1sum $p |- ( N e. NN0 -> sum_ k e. ( 0 ..^ N ) ( 1 ^ k ) = N ) $=
+      ( cn0 wcel cc0 cfzo co c1 cv cexp csu chash cfv cmul wceq cz elfzoelz syl
+      1exp cc adantl sumeq2dv cfn fzofi ax-1cn fsumconst eqtrdi hashfzo0 oveq1d
+      mp2an nn0cn mulrid 3eqtrd ) BCDZEBFGZHAIZJGZAKZUOLMZHNGZBHNGZBUNURUOHAKZU
+      TUNUOUQHAUPUODZUQHOZUNVCUPPDVDUPEBQUPSRUAUBUOUCDHTDVBUTOEBUDUEUOHAUFUJUGU
+      NUSBHNBUHUIUNBTDVABOBUKBULRUM $.
+  $}
+
+  ${
+    $d k A $.
+    $d k N $.
+    $d k ph $.
+    geop1mul.a $e |- ( ph -> A e. CC ) $.
+    geop1mul.n $e |- ( ph -> N e. NN0 ) $.
+    $( A finite geometric sum with ratio ` ( A + 1 ) ` times ` A ` , plus
+       one, is ` ( ( A + 1 ) ^ N ) ` .  Compare ~ geofzomul .  Ported from
+       theorem "geom__sum__mul__add" in Lean's Mathlib
+       (Mathlib.Algebra.Ring.GeomSum).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geop1mul $p |- ( ph -> ( ( sum_ k e. ( 0 ..^ N ) ( ( A + 1 ) ^ k ) x. A
+        ) + 1 ) = ( ( A + 1 ) ^ N ) ) $=
+      ( cc0 cfzo co c1 caddc cv cexp csu cmul cmin 1cnd oveq2d cn0 eqtrd pncand
+      addcld wcel 0nn0 a1i cuz cfv nn0uz eleqtrdi geofzomul eqtr3d exp0d oveq1d
+      expcld npcand ) AGDHIBJKIZCLMICNZBOIZJKIUPDMIZJPIZJKIUSAURUTJKAURUSUPGMIZ
+      PIZUTAUQUPJPIZOIURVBAVCBUQOABJEAQZUARAUPCGDABJEVDUBZGSUCAUDUEADSGUFUGFUHU
+      IUJUKAVAJUSPAUPVEULRTUMAUSJAUPDVEFUNVDUOT $.
+  $}
+
+  ${
+    $d k A $.
+    $d k N $.
+    $d k ph $.
+    geosumself.a $e |- ( ph -> A e. CC ) $.
+    geosumself.n $e |- ( ph -> N e. NN ) $.
+    $( A sum of products of two powers of ` A ` whose exponents add up to `
+       ( N - 1 ) ` .  This is Mathlib's geom sum two self lemma, the diagonal
+       case of ~ pwdif .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geosumself $p |- ( ph -> sum_ k e. ( 0 ..^ N ) ( ( A ^ k ) x. ( A ^ ( (
+        N - k ) - 1 ) ) ) = ( N x. ( A ^ ( N - 1 ) ) ) ) $=
+      ( cc0 co cexp cmin c1 cmul csu wcel caddc cc adantr cn0 elfzonn0 syl cfzo
+      cv chash wa ubmelm1fzo adantl expaddd nn0cnd nncnd subcld 1cnd addsubassd
+      cfv pncan3d oveq1d eqtr3d oveq2d sumeq2dv cfn fzofi a1i cn nnm1nn0 expcld
+      wceq fsumconst syl2anc nnnn0d hashfzo0 3eqtrd ) AGDUAHZBCUBZIHBDVLJHZKJHZ
+      IHLHZCMVKBDKJHZIHZCMZVKUCUMZVQLHZDVQLHAVKVOVQCAVLVKNZUDZBVLVNOHZIHVOVQWBB
+      VLVNABPNWAEQWAVNRNZAWAVNVKNWDVLDUEVNDSTUFWAVLRNAVLDSUFZUGWBWCVPBIWBVLVMOH
+      ZKJHWCVPWBVLVMKWBVLWEUHZWBDVLADPNWAADFUIQZWGUJWBUKULWBWFDKJWBVLDWGWHUNUOU
+      PUQUPURAVKUSNZVQPNVRVTVEWIAGDUTVAABVPEADVBNVPRNFDVCTVDVKVQCVFVGAVSDVQLADR
+      NVSDVEADFVHDVITUOVJ $.
+  $}
+
+  ${
     $d j k n A $.  $d j k F $.  $d j k M $.  $d j k ph $.
     geolim.1 $e |- ( ph -> A e. CC ) $.
     geolim.2 $e |- ( ph -> ( abs ` A ) < 1 ) $.

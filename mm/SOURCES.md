@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry), [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives), [twelfth batch](#public-proofs-of-partitions-relations-and-polynomial-decomposition) and [thirteenth batch](#public-proofs-of-finite-sums-closure-and-incomparability) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry), [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives), [twelfth batch](#public-proofs-of-partitions-relations-and-polynomial-decomposition), [thirteenth batch](#public-proofs-of-finite-sums-closure-and-incomparability) and [fourteenth batch](#public-proofs-of-disjoint-unions-countability-and-closed-walks) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -790,3 +790,75 @@ The historical proof `hist-minveclem7` gives an alternative derivation of the ne
 
 Nim Forematics verified all 66,370 proofs with `./forematics mm/set.mm`.
 A second Nim Forematics run verified all 109 additions together with their prerequisites in a 9,549-proof extract. The extract contained the seven ZFC axioms, first-order logic, syntax and definitions. It omitted all 12 additional assumptions.
+
+## Public proofs of disjoint unions, countability and closed walks
+
+These 142 proofs build on [Forematics 7139e57](https://github.com/treeform/forematics/commit/7139e57299c9b16bf3e89a9db8e68d3b6ceb7420). OpenAI Codex adapted 139 public proofs and proved three statements proposed in the comments of `iset.mm`. Counts include supporting lemmas and historical formulations of known results. The additions use existing axioms, definitions and syntax.
+
+### Functions on disjoint unions and countable sets
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Functions and relations defined by cases, left and right evaluation, injectivity and dominance of disjoint unions (`djucasefun`, `djucasedm`, `djucasef1`, `djucaseinl`, `djudom`) | Benoît Jubin and Jim Kingdon, using Mario Carneiro and Benoît Jubin’s construction | 9 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L74003-L74171) |
+| Function, domain and injectivity laws with the two injections restricted to the respective domains (`djufun`, `djudm`, `djuinj`) | Benoît Jubin, using Mario Carneiro and Benoît Jubin’s construction | 3 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L74374-L74431) |
+| Equality of the two constructions and the range of each (`djucasern`, `djudcase`, `djudrn`) | Statements from Benoît Jubin and Mario Carneiro, new proofs by OpenAI Codex | 3 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L74033-L74036) · [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L74376-L74407) |
+| An explicit bijection after adding a point to omega, and injections after removing a point or a finite subset (`omp1eomlem`, `omp1eom`, `difinfsnlem`, `difinfsn`, `difinfinf`, `inffinp1`) | Jim Kingdon | 6 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L74172-L74371) · [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L156164-L156190) |
+| Characterizing countability by a surjection from a subset of omega (`ctsslemn0`, `ctsscl`, `ctsslemr`, `ctss`) | Jim Kingdon, with expanded steps by Jeff Madsen and Benoît Jubin | 4 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L74509-L74672) |
+| Choosing enumerations, countable unions and subsets of the natural numbers (`omctfn`, `omiunct`, `ssomct`, `ssnnctlemct`, `ssnnct`) | Jim Kingdon | 5 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L156465-L156564) |
+
+The port expands `df-case` and `df-djud` using the existing left and right injections. The theorem `djudcase` proves that restricting the injections before composition gives the same relation. In both forms the range is exactly the union of the original ranges.
+
+In `difinfinf` the proof starts with an injection from omega. In `ctss` the extra point in the target allows an enumeration even when the original set is empty. Classical excluded middle discharges the source’s decidability hypotheses. The proof of `omctfn` uses `ac6s2` to choose a sequence of enumerations. The proof of `ssnnctlemct` uses the existing recursion on omega via `om2uzf1oi`.
+
+### Relations and ordered pairs
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Irreflexive, asymmetric and negatively transitive relations, preorders, fixed points and incomparability (`dfirrefrels7`, `elnegtrrelsrel`, `elpreospreo`, `dffix4`, `incompareltovvdif`) | Peter Mazsa, adapted by OpenAI Codex | 15 | [mazsa/set.mm · ef2cb59](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L556770-L558681) · [CC0](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/LICENSE) |
+| Union within a relation’s domain and range, the empty domain quotient, and common targets under a parallel product (`uniinxpdmrn`, `dmcnvepressn0qs`, `ss1cosscnvpp`) | Peter Mazsa, adapted by OpenAI Codex with expanded steps by Richard Penner | 3 | [mazsa/set.mm · ef2cb59](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L552775-L552818) · [Quotient](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L555811-L555819) · [Parallel product](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L556296-L556321) · [CC0](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/LICENSE) |
+| Reversal of ordered pairs, its graph and inverse, bijections between relations and their converses, and the second projection (`nf-dfswap4`, `nf-elswap`, `nf-brswap`, `nf-cnvswap`, `nf-swapf1o`, `nf-swapres`, `nf-df2nd2`) | Scott Fenton, adapted with OpenAI Codex using the class of ordered pairs as the domain | 7 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Preimages of ordered pairs and the converse of a class as its image under reversal (`nf-brswap2`, `nf-dfcnv2`) | set.mm contributors, adapted with OpenAI Codex using an explicit reversal map | 2 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+The proofs expand the source’s names for classes of relations using existing restricted class abstractions. For example, `dfirrefrels7` shows that to test a relation for irreflexivity it suffices to look for loops at points of its domain. The proof of `dffix4` uses Scott Fenton’s existing `Fix` notation in his mathbox. The proof of `ss1cosscnvpp` writes the parallel product using the two projections to keep the mathboxes independent.
+
+In the ports from `nf.mm` the reversal map is a bijection on the class of ordered pairs. Its restriction maps a relation bijectively onto its converse. These statements require no axioms of New Foundations.
+
+### Pull requests
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Infimum of sizes of members of a class, including invariance under removing positive infinity (`undiscolminxr`, `undiscolminmpi`), generalized by omitting unused coloring hypotheses | Ender Ting | 2 | [PR 5196](https://github.com/metamath/set.mm/pull/5196) · [3d06ffb](https://github.com/metamath/set.mm/blob/3d06ffbf31763ed073a682ff45561f7a4d02c7d4/set.mm) |
+| Reducing an equivalence with a conjunction and commuting quantifiers in a substitution proof (`wl-bian2bi`, `sballem`) | Wolf Lammen and Norman Megill, with revisions by Wolf Lammen and Steven Nguyen | 2 | [PR 5581](https://github.com/metamath/set.mm/pull/5581) · [9daaada](https://github.com/metamath/set.mm/blob/9daaadad687800554c5534bb475f28a50fa94f96/set.mm) |
+| A quantified witness when no instance satisfies a predicate (`nexmolem`) | Wolf Lammen | 1 | [PR 5319](https://github.com/metamath/set.mm/pull/5319) · [0004d2f](https://github.com/metamath/set.mm/blob/0004d2f8c8d4411b8497703ddab99943770ed727/set.mm) |
+| Morley side identity for either nontrivial cube root of unity (`hist-morlemeqd`) | Jorge Agra | 1 | [PR 5566](https://github.com/metamath/set.mm/pull/5566) · [87031a1](https://github.com/metamath/set.mm/blob/87031a1ff8cbeea1ab7c762810fe15a93c6fa662/set.mm) |
+| Multiplication identities, bounds on quotients, divisibility and the odd completion of Liouville’s function (`fmulassd`, `fldiv2boundsd`, `prmgt3mulned`, `liouodd23valsd`) | Zhi Wang | 23 | [PR 5560](https://github.com/metamath/set.mm/pull/5560) · [2b857b3](https://github.com/metamath/set.mm/blob/2b857b375741305241151385c0fcc6d9c9933a8e/set.mm) |
+| Exercises on unions, intersections, arithmetic closure and distributivity (`uneq12ineqi`, `elssinuni`, `nn0addmulcl2i`, `2adddirevd`) | Owen Orger, with OpenAI Codex | 9 | [PR 5609](https://github.com/metamath/set.mm/pull/5609) · [c616fa0](https://github.com/metamath/set.mm/blob/c616fa0a11ba9e163ef56b8e3f800553ce507abf/set.mm) |
+
+The two proofs from PR 5196 apply to arbitrary classes after removing six unused coloring hypotheses. The side identity `hist-morlemeqd` allows either nontrivial cube root of unity.
+
+### Earlier editions of set.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Complement of a closed real interval (`cdrci`) | Frédéric Liné | 1 | [set.mm 27-Feb-2013 · 3f525b0](https://github.com/metamath/set.mm/blob/3f525b0bc2545b05adbb8258ef72ea4c4daf21d1/set.mm) |
+| The symmetric group operation and the family of all finite intersections (`symgoprab`, `abfi`, `ficli`) | Frédéric Liné and Paul Chapman | 5 | [set.mm 28-Nov-2013 · e0d904b](https://github.com/metamath/set.mm/blob/e0d904b5ced34c145c3ff32906b551a9ea417620/set.mm) |
+| Finiteness of a set indexed by a finite set with at most one value per index (`firnfi`) | Jeff Madsen | 1 | [set.mm 28-Feb-2014 · 94dc3ad](https://github.com/metamath/set.mm/blob/94dc3ad674701f48bf4d40e21a7c2a3311ed7d6e/set.mm) |
+| Exponential series terms and the complex exponential on the unit circle (`hist-eftval`, `eft0vali`, `efielcirc`) | Paul Chapman, with expanded steps by the set.mm contributors | 4 | [set.mm 30-May-2014 · c14cf57](https://github.com/metamath/set.mm/blob/c14cf57905a8b1f909f58e7fab3281bff808b9a9/set.mm) |
+| Measurability under almost-everywhere equality, cardinal bounds and the intersection of Tarski classes (`mbfeq`, `tarax3d4`, `inttar1`) | Frédéric Liné and Mario Carneiro, with expanded steps by Norman Megill and Andrew Salmon | 5 | [set.mm 20-Aug-2014 · d9e30ee](https://github.com/metamath/set.mm/blob/d9e30ee54e2cf2387cf0cf9c5d87b8e3cf5d5eaf/set.mm) |
+| Transferring universal quantification to the image of a subset (`raleqfn`) | Jeff Madsen, with expanded steps by Mario Carneiro | 1 | [set.mm 30-Nov-2014 · e2363e0](https://github.com/metamath/set.mm/blob/e2363e04ce6bf979ad984304624e9b77c5f36c85/set.mm) |
+| Parity in base four, change of codomain for continuous functions, left cancellation and discrete topology (`dec2dvds3`, `cncffvrn`, `njtlc`, `dtopcl`) | Mario Carneiro, Frédéric Liné and Paul Chapman | 5 | [set.mm 28-Feb-2015 · b960c05](https://github.com/metamath/set.mm/blob/b960c05c4477f6cc689a98189bd18f01d71ce1c3/set.mm) |
+| Functions on two elements and the unique line through two distinct points in an incidence geometry (`repfuntw`, `efp2`) | Frédéric Liné, with expanded steps by Norman Megill | 2 | [set.mm 2-Nov-2015 · d9b75ab](https://github.com/metamath/set.mm/blob/d9b75ab10693d6e132ece351deeff7a0adc53041/set.mm) |
+| Embedding the reals in sequences of rationals (`hist-rpnnen1`) | Mario Carneiro | 1 | [set.mm 28-Dec-2020 · 30ec865](https://github.com/metamath/set.mm/blob/30ec86509ddc2e00968523025c26fa3d8f307896/set.mm) |
+| Extending a closed walk by traversing an edge in both directions (`numclwwlkovf2ex`) | Alexander van der Vekens, with expanded steps by Mario Carneiro, Stefan O’Rear and Jim Kingdon | 1 | [set.mm 8-Jan-2022 · 4e32cf8](https://github.com/metamath/set.mm/blob/4e32cf84fb0c52a22059e9eecf85e8cc6cf4af08/set.mm) |
+| Splitting a closed walk into a shorter closed walk and a final excursion to a neighbor, using substrings (`hist-extwwlkfab`, `numclwlk1lem2f1o`) | Alexander van der Vekens, with expanded steps by Glauco Siliprandi | 8 | [set.mm 10-Jul-2022 · 106719d](https://github.com/metamath/set.mm/blob/106719dc8e237bea87877e1a6413352bbf778585/set.mm) |
+| Counting one-edge extensions and encoding closed walks by substrings (`hist-wwlksnexthasheq`, `hist-clwlknf1oclwwlkn`) | Alexander van der Vekens, with expanded steps by Norman Megill | 4 | [set.mm 10-Oct-2022 · 22c5236](https://github.com/metamath/set.mm/blob/22c5236a21f0f1a6e6bd2b0ffd6e4fb9cb9f2a7b/set.mm) |
+| Carrying the cross term in multiplication of decimal numerals (`hist-decpmul`) | Steven Nguyen | 1 | [set.mm 8-Jan-2023 · ea0e468](https://github.com/metamath/set.mm/blob/ea0e4681446abcc1a870dd697fc2c67c40034f0c/set.mm) |
+| Transferring nonfreeness under distinct-variable conditions (`dvelimfw`, `dvelimdfw`, `dvelimnfw`) | Gino Giotto | 3 | [set.mm 14-Jan-2024 · fac4d62](https://github.com/metamath/set.mm/blob/fac4d62d1656ffc24f6243b00da83fe71de237a0/set.mm) |
+| Reading components of product structures and bounding a fifth power of a binary logarithm using 3/2 (`hist-prdsvallem`, `hist-3lexlogpow5ineq2`) | metakunt and Mario Carneiro, with revisions by Thierry Arnoux | 3 | [set.mm 10-Jul-2024 · d5e19de](https://github.com/metamath/set.mm/blob/d5e19de6f4e3c36a240370e7e0b33292947dd8e7/set.mm) |
+| The degree of a finite tower of quadratic field extensions is a power of two (`hist-fldext2chn`) | Thierry Arnoux | 1 | [set.mm 9-Oct-2025 · 1d1df35](https://github.com/metamath/set.mm/blob/1d1df35660fbd2956f8516c8fab50edd6c538181/set.mm) |
+| The zero-dimensional simplex with coordinates numbered from one (`hist-k0004val0`) | Richard Penner | 1 | [set.mm 10-Jul-2026 · 629288a](https://github.com/metamath/set.mm/blob/629288adebd1ef5617b74cc52df4ea322fd4bb2b/set.mm) |
+
+The historical real-number embedding `hist-rpnnen1` uses the earlier approximation lemmas already in Forematics. The closed-walk proofs split walks into substrings and construct bijections to count them. Gino Giotto’s nonfreeness proofs use distinct-variable conditions on the auxiliary variables and avoid `ax-13`.
+
+Nim Forematics verified all 66,512 proofs with `./forematics mm/set.mm`.
+A second Nim Forematics run verified all 142 additions together with their prerequisites in a 10,850-proof extract. The extract contained the seven ZFC axioms, first-order logic, syntax and definitions. It omitted all 12 additional assumptions.

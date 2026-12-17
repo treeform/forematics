@@ -400390,6 +400390,411 @@ $)
   $}
 
   ${
+    $d x y $.
+    $d y F $.
+    $d y G $.
+    $d y K $.
+    $d y L $.
+    $d y ph $.
+    opnmapco.1 $e |- ( ( ph /\ x e. J ) -> ( F " x ) e. K ) $.
+    opnmapco.2 $e |- ( ( ph /\ y e. K ) -> ( G " y ) e. L ) $.
+    $( The composite of two open maps is an open map.  Compare ~ qtopomap .
+       Ported from theorem "IsOpenMap.comp" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnmapco $p |- ( ( ph /\ x e. J ) -> ( ( G o. F ) " x ) e. L ) $=
+      ( cv wcel wa ccom cima imaco wral ralrimiva adantr wceq imaeq2 rspcv sylc
+      eleq1d eqeltrid ) ABKZFLZMZEDNUFOEDUFOZOZHEDUFPUHUIGLECKZOZHLZCGQZUJHLZIA
+      UNUGAUMCGJRSUMUOCUIGUKUITULUJHUKUIEUAUDUBUCUE $.
+  $}
+
+  ${
+    $d x y $.
+    $d y F $.
+    $d y G $.
+    $d y K $.
+    $d y L $.
+    $d y ph $.
+    cldmapco.1 $e |- ( ( ph /\ x e. ( Clsd ` J ) ) -> ( F " x ) e. ( Clsd ` K )
+      ) $.
+    cldmapco.2 $e |- ( ( ph /\ y e. ( Clsd ` K ) ) -> ( G " y ) e. ( Clsd ` L )
+      ) $.
+    $( The composite of two closed maps is a closed map.  Compare ~ qtopcmap
+       .  Ported from theorem "IsClosedMap.comp" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cldmapco $p |- ( ( ph /\ x e. ( Clsd ` J ) ) -> ( ( G o. F ) " x ) e. (
+        Clsd ` L ) ) $=
+      ( cv ccld cfv wcel wa ccom cima imaco wral ralrimiva adantr imaeq2 eleq1d
+      wceq rspcv sylc eqeltrid ) ABKZFLMNZOZEDPUHQEDUHQZQZHLMZEDUHRUJUKGLMZNECK
+      ZQZUMNZCUNSZULUMNZIAURUIAUQCUNJTUAUQUSCUKUNUOUKUDUPULUMUOUKEUBUCUEUFUG $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x ph $.
+    opnmapntr.1 $e |- X = U. J $.
+    opnmapntr.2 $e |- Y = U. K $.
+    opnmapntr.3 $e |- ( ph -> J e. Top ) $.
+    opnmapntr.4 $e |- ( ph -> K e. Top ) $.
+    opnmapntr.5 $e |- ( ph -> F : X --> Y ) $.
+    opnmapntr.6 $e |- ( ph -> A C_ X ) $.
+    opnmapntr.7 $e |- ( ( ph /\ x e. J ) -> ( F " x ) e. K ) $.
+    $( An open map sends the interior of a set into the interior of its
+       image.  Compare ~ hmeontr .  Ported from theorem
+       "IsOpenMap.image__interior__subset" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnmapntr $p |- ( ph -> ( F " ( ( int ` J ) ` A ) ) C_ ( ( int ` K ) `
+        ( F " A ) ) ) $=
+      ( ctop wcel cima wss cfv cnt crn imassrn wf frn syl sstrid cv wceq imaeq2
+      eleq1d ralrimiva ntropn syl2anc rspcdva ntrss2 imass2 ssntr syl22anc ) AF
+      PQDCRZHSDCEUATTZRZFQZVBUTSZVBUTFUATTSLAUTDUBZHDCUCAGHDUDVEHSMGHDUEUFUGADB
+      UHZRZFQZVCBEVAVFVAUIVGVBFVFVADUJUKAVHBEOULAEPQZCGSZVAEQKNCEGIUMUNUOAVACSZ
+      VDAVIVJVKKNCEGIUPUNVACDUQUFUTFVBHJURUS $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x ph $.
+    cldmapcls.1 $e |- X = U. J $.
+    cldmapcls.2 $e |- Y = U. K $.
+    cldmapcls.3 $e |- ( ph -> J e. Top ) $.
+    cldmapcls.4 $e |- ( ph -> A C_ X ) $.
+    cldmapcls.5 $e |- ( ( ph /\ x e. ( Clsd ` J ) ) -> ( F " x ) e. ( Clsd ` K
+      ) ) $.
+    $( The closure of the image of a set under a closed map is contained in
+       the image of its closure.  Compare ~ hmeocls .  Ported from theorem
+       "IsClosedMap.closure__image__subset" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cldmapcls $p |- ( ph -> ( ( cls ` K ) ` ( F " A ) ) C_ ( F " ( ( cls `
+        J ) ` A ) ) ) $=
+      ( ccl cfv cima ccld wcel wss syl2anc cv wceq imaeq2 eleq1d ralrimiva ctop
+      clscld rspcdva sscls imass2 syl clsss2 ) ADCENOOZPZFQOZRZDCPZUNSZUQFNOOUN
+      SADBUAZPZUORZUPBEQOZUMUSUMUBUTUNUOUSUMDUCUDAVABVBMUEAEUFRZCGSZUMVBRKLCEGI
+      UGTUHACUMSZURAVCVDVEKLCEGIUITCUMDUJUKUNUQFHJULT $.
+  $}
+
+  ${
+    $( A function whose converse is continuous is an open map.  Compare ~
+       hmeoima .  Ported from theorem "IsOpenMap.of__inverse" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnmapinv $p |- ( ( `' F e. ( K Cn J ) /\ A e. J ) -> ( F " A ) e. K )
+        $=
+      ( ccnv ccn co wcel wa cima imacnvcnv cnima eqeltrrid ) BEZDCFGHACHIBAJNEA
+      JDBAKANDCLM $.
+  $}
+
+  ${
+    $( A function whose converse is continuous is a closed map.  Compare ~
+       hmeocld .  Ported from theorem "IsClosedMap.of__inverse" in Lean's
+       Mathlib (Mathlib.Topology.Maps.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cldmapinv $p |- ( ( `' F e. ( K Cn J ) /\ A e. ( Clsd ` J ) ) -> ( F "
+        A ) e. ( Clsd ` K ) ) $=
+      ( ccnv ccn co wcel ccld cfv wa cima imacnvcnv cnclima eqeltrrid ) BEZDCFG
+      HACIJHKBALPEALDIJBAMAPDCNO $.
+  $}
+
+  ${
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $d x ph $.
+    opnmaprn.1 $e |- X = U. J $.
+    opnmaprn.2 $e |- ( ph -> J e. Top ) $.
+    opnmaprn.3 $e |- ( ph -> F Fn X ) $.
+    opnmaprn.4 $e |- ( ( ph /\ x e. J ) -> ( F " x ) e. K ) $.
+    $( The range of an open map is open.  Ported from theorem
+       "IsOpenMap.isOpen__range" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    opnmaprn $p |- ( ph -> ran F e. K ) $=
+      ( cima crn wfn wceq fnima syl cv wcel imaeq2 eleq1d ralrimiva ctop topopn
+      rspcdva eqeltrrd ) ACFKZCLZEACFMUFUGNIFCOPACBQZKZERZUFERBDFUHFNUIUFEUHFCS
+      TAUJBDJUAADUBRFDRHDFGUCPUDUE $.
+  $}
+
+  ${
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $d x ph $.
+    cldmaprn.1 $e |- X = U. J $.
+    cldmaprn.2 $e |- ( ph -> J e. Top ) $.
+    cldmaprn.3 $e |- ( ph -> F Fn X ) $.
+    cldmaprn.4 $e |- ( ( ph /\ x e. ( Clsd ` J ) ) -> ( F " x ) e. ( Clsd ` K )
+      ) $.
+    $( The range of a closed map is closed.  Ported from theorem
+       "IsClosedMap.isClosed__range" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cldmaprn $p |- ( ph -> ran F e. ( Clsd ` K ) ) $=
+      ( cima crn ccld cfv wfn wceq fnima syl cv wcel imaeq2 eleq1d ctop rspcdva
+      ralrimiva topcld eqeltrrd ) ACFKZCLZEMNZACFOUHUIPIFCQRACBSZKZUJTZUHUJTBDM
+      NZFUKFPULUHUJUKFCUAUBAUMBUNJUEADUCTFUNTHDFGUFRUDUG $.
+  $}
+
+  ${
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $d x Y $.
+    $( A homeomorphism is the same as a continuous bijection that is an open
+       map.  This is the defining property of Mathlib's structure IsHomeomorph.
+       Compare ~ ishmeo .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ishmeo2 $p |- ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) ) -> ( F e.
+        ( J Homeo K ) <-> ( F e. ( J Cn K ) /\ F : X -1-1-onto-> Y /\ A. x e. J
+        ( F " x ) e. K ) ) ) $=
+      ( ctopon cfv wcel wa chmeo co ccn wf1o cima wral adantl ccnv ex syl 3expa
+      cv w3a hmeocn hmeof1o2 hmeocnvcn opnmapinv sylan ralrimiva 3jca simpr1 wf
+      simpr2 f1ocnv f1of simpr3 imacnvcnv eleq1i ralbii sylibr wb simplr simpll
+      iscn syl2anc mpbir2and ishmeo sylanbrc impbid ) CEGHIZDFGHIZJZBCDKLIZBCDM
+      LIZEFBNZBAUBZOZDIZACPZUCZVLVMVTVLVMJVNVOVSVMVNVLBCDUDQVJVKVMVOBCDEFUEUAVM
+      VSVLVMVRACVMBRZDCMLIZVPCIVRBCDUFVPBCDUGUHUIQUJSVLVTVMVLVTJZVNWBVMVLVNVOVS
+      UKWCWBFEWAULZWARVPOZDIZACPZWCFEWANZWDWCVOWHVLVNVOVSUMEFBUNTFEWAUOTWCVSWGV
+      LVNVOVSUPWFVRACWEVQDBVPUQURUSUTWCVKVJWBWDWGJVAVJVKVTVBVJVKVTVCAWADCFEVDVE
+      VFBCDVGVHSVI $.
+  $}
+
+  ${
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $d x Y $.
+    $( A homeomorphism is the same as a continuous bijection that is a
+       closed map.  Compare ~ ishmeo2 and ~ cmphaushmeo .  Ported from theorem
+       "isHomeomorph__iff__continuous__isClosedMap__bijective" in Lean's
+       Mathlib (Mathlib.Topology.Homeomorph.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ishmeo3 $p |- ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) ) -> ( F e.
+        ( J Homeo K ) <-> ( F e. ( J Cn K ) /\ F : X -1-1-onto-> Y /\ A. x e. (
+        Clsd ` J ) ( F " x ) e. ( Clsd ` K ) ) ) ) $=
+      ( ctopon cfv wcel wa co ccn wf1o cima ccld wral adantl ccnv ex syl cv w3a
+      chmeo hmeocn hmeof1o2 3expa hmeocnvcn cldmapinv sylan ralrimiva simpr1 wf
+      3jca simpr2 f1ocnv simpr3 imacnvcnv eleq1i ralbii sylibr wb simplr simpll
+      f1of iscncl syl2anc mpbir2and ishmeo sylanbrc impbid ) CEGHIZDFGHIZJZBCDU
+      CKIZBCDLKIZEFBMZBAUAZNZDOHZIZACOHZPZUBZVMVNWCVMVNJVOVPWBVNVOVMBCDUDQVKVLV
+      NVPBCDEFUEUFVNWBVMVNVTAWAVNBRZDCLKIZVQWAIVTBCDUGVQBCDUHUIUJQUMSVMWCVNVMWC
+      JZVOWEVNVMVOVPWBUKWFWEFEWDULZWDRVQNZVSIZAWAPZWFFEWDMZWGWFVPWKVMVOVPWBUNEF
+      BUOTFEWDVDTWFWBWJVMVOVPWBUPWIVTAWAWHVRVSBVQUQURUSUTWFVLVKWEWGWJJVAVKVLWCV
+      BVKVLWCVCAWDDCFEVEVFVGBCDVHVISVJ $.
+  $}
+
+  ${
+    $( A homeomorphism is the same as an embedding, that is a homeomorphism
+       onto its range, which is onto.  Compare ~ hmeof1o2 .  Ported from
+       theorem "isHomeomorph__iff__isEmbedding__surjective" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Lemmas).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ishmeoemb $p |- ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) ) -> ( F
+        e. ( J Homeo K ) <-> ( F e. ( J Homeo ( K |`t ran F ) ) /\ ran F = Y )
+        ) ) $=
+      ( ctopon cfv wcel wa chmeo co crn wceq crest wfo syl ex oveq2d cvv wss wb
+      wf1o hmeof1o2 3expa f1ofo forn pm4.71d simpr cpw simplr toponmax elexd c0
+      cpr topgele simprd restid2 syl2anc eqtrd eleq2d pm5.32rd bitr4d ) BDFGHZC
+      EFGHZIZABCJKZHZVGALZEMZIABCVHNKZJKZHZVIIVEVGVIVEVGVIVEVGIZDEAOZVIVMDEAUBZ
+      VNVCVDVGVOABCDEUCUDDEAUEPDEAUFPQUGVEVIVLVGVEVIVLVGUAVEVIIZVKVFAVPVJCBJVPV
+      JCENKZCVPVHECNVEVIUHRVPESHCEUITZVQCMVPECVPVDECHVCVDVIUJZECUKPULVPUMEUNCTZ
+      VRVPVDVTVRIVSCEUOPUPECSUQURUSRUTQVAVB $.
+  $}
+
+  ${
+    $( A homeomorphism is the same as a bijective quotient map.  Compare ~
+       hmeoqtop and ~ qtopf1 .  Ported from theorem
+       "isHomeomorph__iff__isQuotientMap__injective" in Lean's Mathlib
+       (Mathlib.Topology.Homeomorph.Lemmas).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ishmeoqtop $p |- ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) ) -> ( F
+        e. ( J Homeo K ) <-> ( F : X -1-1-onto-> Y /\ K = ( J qTop F ) ) ) ) $=
+      ( ctopon cfv wcel wa chmeo wf1o cqtop wceq hmeof1o2 3expa hmeoqtop adantl
+      co jca ex simpll wf1 simprl f1of1 qtopf1 simprr oveq2d eleqtrrd impbid
+      syl ) BDFGHZCEFGHZIZABCJRZHZDEAKZCBALRZMZIZUMUOUSUMUOIUPURUKULUOUPABCDENO
+      UOURUMABCPQSTUMUSUOUMUSIZABUQJRUNUTABDEUKULUSUAUTUPDEAUBUMUPURUCDEAUDUJUE
+      UTCUQBJUMUPURUFUGUHTUI $.
+  $}
+
+  ${
+    $( A space embedded in a Hausdorff space is Hausdorff.  Compare ~ cnhaus
+       .  Ported from theorem "Topology.IsEmbedding.t2Space" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Hausdorff).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    embhaus $p |- ( ( K e. Haus /\ F e. ( J Homeo ( K |`t ran F ) ) ) -> J
+        e. Haus ) $=
+      ( cha wcel crn crest co chmeo wa cvv simpl simpr rnexg syl resthaus chmph
+      syl2anc wbr wi hmphi hmphsym haushmph mpd ) CDEZABCAFZGHZIHZEZJZUGDEZBDEZ
+      UJUEUFKEZUKUEUILUJUIUMUEUIMZAUHNOUFCKPRUJUGBQSZUKULTUJUIUOUNUIBUGQSUOABUG
+      UABUGUBOOUGBUCOUD $.
+  $}
+
+  ${
+    $( A space embedded in a T1 space is T1.  Compare ~ cnt1 .  Ported from
+       theorem "Topology.IsEmbedding.t1Space" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    embt1 $p |- ( ( K e. Fre /\ F e. ( J Homeo ( K |`t ran F ) ) ) -> J e.
+        Fre ) $=
+      ( ct1 wcel crn crest co chmeo wa cvv simpl simpr rnexg syl restt1 syl2anc
+      chmph wbr wi hmphi hmphsym t1hmph mpd ) CDEZABCAFZGHZIHZEZJZUGDEZBDEZUJUE
+      UFKEZUKUEUILUJUIUMUEUIMZAUHNOUFCKPQUJUGBRSZUKULTUJUIUOUNUIBUGRSUOABUGUABU
+      GUBOOUGBUCOUD $.
+  $}
+
+  ${
+    $( A space embedded in a T0 space is T0.  Compare ~ cnt0 .  Ported from
+       theorem "Topology.IsEmbedding.t0Space" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    embt0 $p |- ( ( K e. Kol2 /\ F e. ( J Homeo ( K |`t ran F ) ) ) -> J e.
+        Kol2 ) $=
+      ( ct0 wcel crn crest co chmeo wa cvv simpl simpr rnexg syl restt0 syl2anc
+      chmph wbr wi hmphi hmphsym t0hmph mpd ) CDEZABCAFZGHZIHZEZJZUGDEZBDEZUJUE
+      UFKEZUKUEUILUJUIUMUEUIMZAUHNOUFCKPQUJUGBRSZUKULTUJUIUOUNUIBUGRSUOABUGUABU
+      GUBOOUGBUCOUD $.
+  $}
+
+  ${
+    $( A space embedded in a regular space is regular.  Compare ~ regrest .
+       Ported from theorem "Topology.IsInducing.regularSpace" in Lean's Mathlib
+       (Mathlib.Topology.Separation.Regular).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    embreg $p |- ( ( K e. Reg /\ F e. ( J Homeo ( K |`t ran F ) ) ) -> J e.
+        Reg ) $=
+      ( creg wcel crn crest co chmeo wa cvv simpl simpr rnexg cuni eqid regrest
+      syl chmph wbr syl2anc wi hmphi hmphsym reghmph mpd ) CDEZABCAFZGHZIHZEZJZ
+      UIDEZBDEZULUGUHKEZUMUGUKLULUKUOUGUKMZAUJNRUHCKCOZUQPQUAULUIBSTZUMUNUBULUK
+      URUPUKBUISTURABUIUCBUIUDRRUIBUERUF $.
+  $}
+
+  ${
+    embopn.1 $e |- ( ph -> K e. Top ) $.
+    embopn.2 $e |- ( ph -> F e. ( J Homeo ( K |`t ran F ) ) ) $.
+    embopn.3 $e |- ( ph -> ran F e. K ) $.
+    $( An embedding with open range is an open map.  Compare ~ restopn2 .
+       Ported from theorem "Topology.IsInducing.isOpenMap" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    embopn $p |- ( ( ph /\ x e. J ) -> ( F " x ) e. K ) $=
+      ( cv wcel wa cima crn wss crest co chmeo hmeoima sylan wb restopn2 adantr
+      ctop syl2anc mpbid simpld ) ABIZDJZKZCUGLZEJZUJCMZNZUIUJEULOPZJZUKUMKZACD
+      UNQPJUHUOGUGCDUNRSAUOUPTZUHAEUCJULEJUQFHULUJEUAUDUBUEUF $.
+  $}
+
+  ${
+    embcld.1 $e |- X = U. J $.
+    embcld.2 $e |- ( ph -> F e. ( J Homeo ( K |`t ran F ) ) ) $.
+    embcld.3 $e |- ( ph -> ran F e. ( Clsd ` K ) ) $.
+    $( An embedding with closed range is a closed map.  Compare ~ restcldr .
+       Ported from theorem "Topology.IsInducing.isClosedMap" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    embcld $p |- ( ( ph /\ x e. ( Clsd ` J ) ) -> ( F " x ) e. ( Clsd ` K )
+        ) $=
+      ( cv ccld cfv wcel wa crn cima crest co adantr syl2anc simpr chmeo wss wb
+      cldss syl hmeocld mpbid restcldr ) ABJZDKLMZNZCOZEKLZMZCUJPZEUMQRZKLMZUPU
+      NMAUOUKISULUKURAUKUAZULCDUQUBRMZUJFUCZUKURUDAUTUKHSULUKVAUSUJDFGUEUFUJCDU
+      QFGUGTUHUMUPEUIT $.
+  $}
+
+  ${
+    $( An embedding is continuous.  Compare ~ hmeocn and ~ cnrest2r .
+       Ported from theorem "Topology.IsEmbedding.continuous" in Lean's Mathlib
+       (Mathlib.Topology.Maps.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    embcn $p |- ( ( K e. Top /\ F e. ( J Homeo ( K |`t ran F ) ) ) -> F e.
+        ( J Cn K ) ) $=
+      ( ctop wcel crn crest co chmeo wa ccn wss simpl cnrest2r syl simpr hmeocn
+      sseldd ) CDEZABCAFZGHZIHEZJZBUAKHZBCKHZAUCSUDUELSUBMTBCNOUCUBAUDESUBPABUA
+      QOR $.
+  $}
+
+  ${
+    $( The inclusion of a subspace is an embedding.  Compare ~ idhmeo .
+       Ported from theorem "Topology.IsEmbedding.subtypeVal" in Lean's Mathlib
+       (Mathlib.Topology.Constructions).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    restidhmeo $p |- ( ( J e. ( TopOn ` X ) /\ A C_ X ) -> ( _I |` A ) e. (
+        ( J |`t A ) Homeo ( J |`t ran ( _I |` A ) ) ) ) $=
+      ( ctopon cfv wcel wss wa cid cres crest co chmeo crn resttopon idhmeo syl
+      rnresi oveq2i eleqtrrdi ) BCDEFACGHZIAJZBAKLZUCMLZUCBUBNZKLZMLUAUCADEFUBU
+      DFABCOUCAPQUFUCUCMUEABKARSST $.
+  $}
+
+  ${
     $d x y J $.  $d x y X $.
     t0kq.1 $e |- F = ( x e. X |-> { y e. J | x e. y } ) $.
     $( A topological space is T_0 iff the quotient map is a homeomorphism onto

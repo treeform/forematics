@@ -472768,6 +472768,73 @@ $)
       PVGURFCVHVACAUSAVGUTVBSVCTAVDVE $.
   $}
 
+  ${
+    $( The binomial coefficient at the floor of half the row number is the
+       largest in its row.  This extends ~ bcmax to odd rows.  Ported from
+       theorem "Nat.choose__le__middle" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcmaxfl $p |- ( ( N e. NN0 /\ K e. ZZ ) -> ( N _C K ) <_ ( N _C ( |_ `
+        ( N / 2 ) ) ) ) $=
+      ( wcel cz wa cbc co c2 cfv cle wbr clt adantr simpr zred cr mpbid syl2anc
+      mpbird wb cn0 cdiv cfl cmin wceq bccmpl cuz simpl c1 caddc zsubcld nn0red
+      nn0zd rehalfcld flcld peano2zd resubcld zltp1led lesub2d cmul syl crp 2rp
+      flltp1 a1i ltdivmuld recnd 2timesd breqtrd ltsubaddd lelttrd zleltp1 eluz
+      flle bcmono syl3anc eqbrtrd ltlecasei ) BUACZADCZEZBAFGZBBHUBGZUCIZFGZJKZ
+      WDAWAWDALKZEZWBBBAUDGZFGZWEJWAWBWJUEWGABUFMWHVSWDWIUGICZWDWCJKZWJWEJKWAVS
+      WGVSVTUHZMWHWKWIWDJKZWHWNWIWDUIUJGZLKZWHWIBWOUDGZWOWHWIWHBAWABDCWGWABWMUM
+      MWAVTWGVSVTNZMZUKZOWHBWOWABPCWGWABWMULZMZWHWOWHWDWAWDDCZWGWAWCWABXAUNZUOZ
+      MZUPOZUQXGWHWOAJKZWIWQJKWHWGXHWAWGNWHWDAXFWSURQWHWOABXGWAAPCWGWAAWROZMXBU
+      SQWHWQWOLKBWOWOUJGZLKWHBHWOUTGZXJLWHWCWOLKZBXKLKWHWCPCZXLWAXMWGXDMWCVDVAW
+      HBWOHXBXGHVBCWHVCVEVFQWHWOWHWOXGVGVHVIWHBWOWOXBXGXGVJSVKWHWIDCZXCWNWPTWTX
+      FWIWDVLRSWHXNXCWKWNTWTXFWIWDVMRSWAWLWGWAXMWLXDWCVNVAZMWIWDBVOVPVQWAAWDJKZ
+      EZVSWDAUGICZWLWFWAVSXPWMMXQXRXPWAXPNXQVTXCXRXPTWAVTXPWRMWAXCXPXEMAWDVMRSW
+      AWLXPXOMAWDBVOVPWAWDXEOXIVR $.
+  $}
+
+  ${
+    $( A binomial coefficient is at most the power of the row number divided
+       by the factorial of the column.  Compare ~ fallfacleexp .  Ported from
+       theorem "Nat.choose__le__pow__div" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Bounds).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcleexpfac $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( N _C K ) <_ ( ( N ^ K
+        ) / ( ! ` K ) ) ) $=
+      ( cn0 wcel wa cbc co cexp cdiv cle wbr clt cc0 wceq adantr nn0red eqbrtrd
+      simpr syl cr cfa cfv cz wo simpl nn0zd olcd bcval4 nn0expcld faccld nnrpd
+      syl3anc nn0ge0d divge0d cfallfac cfz w3a 3jca biimpri refallfaccl syl2anc
+      elfz2nn0 bcfallfac fallfacleexp lediv1dd ltlecasei ) BCDZACDZEZBAFGZBAHGZ
+      AUAUBZIGZJKBAVIBALKZEZVJMVMJVOVGAUCDZAMLKZVNUDVJMNVIVGVNVGVHUEZOVIVPVNVIA
+      VGVHRZUFOVOVNVQVIVNRUGABUHULVIMVMJKVNVIVKVLVIVKVIBAVRVSUIZPZVIVLVIAVSUJUK
+      ZVIVKVTUMUNOQVIABJKZEZVJBAUOGZVLIGZVMJWDAMBUPGDZVJWFNWDVHVGWCUQZWGWDVHVGW
+      CVIVHWCVSOVIVGWCVROVIWCRURWGWHABVBUSSABVCSVIWFVMJKWCVIWEVKVLVIBTDVHWETDVI
+      BVRPZVSBAUTVAWAWBABVDVEOQWIVIAVSPVF $.
+  $}
+
+  ${
+    $( A binomial coefficient is at most the power of the row number with
+       the column as exponent.  Ported from theorem "Nat.choose__le__pow" in
+       Lean's Mathlib (Mathlib.Data.Nat.Choose.Bounds).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    bcleexp $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( N _C K ) <_ ( N ^ K ) )
+        $=
+      ( cn0 wcel wa cbc co cexp cfa cfv cdiv cz simpl simpr bccl syl2anc nn0red
+      nn0zd nn0expcld faccld nnrpd rerpdivcld bcleexpfac cn cle wbr nn0ledivnn
+      letrd ) BCDZACDZEZBAFGZBAHGZAIJZKGZUMUKULUKUIALDULCDUIUJMZUKAUIUJNZRABOPQ
+      UKUMUNUKUMUKBAUPUQSZQZUKUNUKAUQTZUAUBUSABUCUKUMCDUNUDDUOUMUEUFURUTUMUNUGP
+      UH $.
+  $}
+
   $( Convert a bound on a power to a bound on the exponent.  (Contributed by
      Mario Carneiro, 11-Mar-2014.) $)
   efexple $p |- ( ( ( A e. RR /\ 1 < A ) /\ N e. ZZ /\ B e. RR+ ) ->

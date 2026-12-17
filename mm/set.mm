@@ -211721,6 +211721,175 @@ $)
       WOWFWEVDVEWNWOWFWLWOWNWFWLVFWAEVGVJVHVIVKVLABWAEMKDVMVNVOABDVPVQ $.
   $}
 
+  ${
+    $d z M $.
+    $d z N $.
+    $d z S $.
+    minprmfct.hs $e |- S = { z e. Prime | z || N } $.
+    $( The set of prime factors of an integer greater than or equal to 2
+       contains its infimum, the least prime factor, which Mathlib calls
+       Nat.minFac .  Compare ~ maxprmfct .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minprmfct $p |- ( N e. ( ZZ>= ` 2 ) -> inf ( S , RR , < ) e. S ) $=
+      ( c2 cuz cfv wcel wss c0 wne cr clt cinf cprime cv cdvds wbr crab ssrab2
+      eqsstri prmssuz2 sstri wrex exprmfct neeq1i rabn0 bitri infssuzcl syl2anc
+      a1i sylibr ) CEFGZHZBUMIZBJKZBLMNBHUOUNBOUMBAPCQRZAOSZODUQAOTUAUBUCUKUNUQ
+      AOUDZUPCAUEUPURJKUSBURJDUFUQAOUGUHULBEUIUJ $.
+  $}
+
+  ${
+    $d z M $.
+    $d z N $.
+    $d z S $.
+    minprmfctprm.hs $e |- S = { z e. Prime | z || N } $.
+    $( The least prime factor of an integer greater than or equal to 2 is a
+       prime.  Mathlib writes it Nat.minFac and needs only ` N =/= 1 ` .
+       Ported from theorem "Nat.minFac__prime" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minprmfctprm $p |- ( N e. ( ZZ>= ` 2 ) -> inf ( S , RR , < ) e. Prime )
+        $=
+      ( c2 cuz cfv wcel cr clt cprime cdvds wbr wa minprmfct breq1 elrab2 sylib
+      cinf cv simpld ) CEFGHZBIJSZKHZUCCLMZUBUCBHUDUENABCDOATZCLMUEAUCKBUFUCCLP
+      DQRUA $.
+  $}
+
+  ${
+    $d z M $.
+    $d z N $.
+    $d z S $.
+    minprmfctdvds.hs $e |- S = { z e. Prime | z || N } $.
+    $( The least prime factor of an integer greater than or equal to 2
+       divides it.  Mathlib states it for every natural number.  Ported from
+       theorem "Nat.minFac__dvd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minprmfctdvds $p |- ( N e. ( ZZ>= ` 2 ) -> inf ( S , RR , < ) || N ) $=
+      ( c2 cuz cfv wcel cr clt cprime cdvds wbr wa minprmfct breq1 elrab2 sylib
+      cinf cv simprd ) CEFGHZBIJSZKHZUCCLMZUBUCBHUDUENABCDOATZCLMUEAUCKBUFUCCLP
+      DQRUA $.
+  $}
+
+  ${
+    $d z M $.
+    $d z N $.
+    $d z S $.
+    minprmfctle.hs $e |- S = { z e. Prime | z || N } $.
+    $( The least prime factor of ` N ` is at most every divisor of ` N `
+       greater than or equal to 2.  Ported from theorem
+       "Nat.minFac__le__of__dvd" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minprmfctle $p |- ( ( N e. ZZ /\ M e. ( ZZ>= ` 2 ) /\ M || N ) -> inf (
+        S , RR , < ) <_ M ) $=
+      ( cz wcel c2 cuz cdvds wbr cprime cr cle syl wa wi syl2anc zred mpd simp2
+      cfv w3a wrex clt cinf exprmfct wss crab ssrab2 eqsstri prmssuz2 sstri a1i
+      cv wne simplr simpr simpll simp3 prmz eluzelz simp1 dvdstr syl3anc mp2and
+      c0 eleq2i rabid sylanbrc ne0d infssuzcl sseldd eluzelre infssuzle eluz2nn
+      bitri cn dvdsle letrd ex rexlimdva ) DFGZCHIUBZGZCDJKZUCZAUOZCJKZALUDZBMU
+      EUFZCNKZWGWEWJWCWEWFUAZCAUGOWGWIWLALWGWHLGZPZWIWLWOWIPZWKWHCWPWKWDGWKMGWP
+      BWDWKBWDUHZWPBLWDBWHDJKZALUIZLEWRALUJUKULUMUNZWPWQBVGUPWKBGWTWPBWHWPWNWRW
+      HBGZWGWNWIUQZWPWIWFWRWOWIURZWPWGWFWGWNWIUSZWCWEWFUTOWPWHFGZCFGZWCWIWFPWRQ
+      WPWNXEXBWHVAOZWPWEXFWPWGWEXDWMOZHCVBOZWPWGWCXDWCWEWFVCOWHCDVDVEVFXAWHWSGW
+      NWRPBWSWHEVHWRALVIVQVJZVKBHVLRVMHWKVNOWPWHXGSWPCXISWPWQXAWKWHNKWTXJWHBHVO
+      RWPWIWHCNKZXCWPXECVRGZWIXKQXGWPWEXLXHCVPOWHCVSRTVTWAWBT $.
+  $}
+
+  ${
+    $d z M $.
+    $d z N $.
+    $d z S $.
+    minprmfctlen.hs $e |- S = { z e. Prime | z || N } $.
+    $( The least prime factor of an integer greater than or equal to 2 is at
+       most the integer.  Ported from theorem "Nat.minFac__le" in Lean's
+       Mathlib (Mathlib.Data.Nat.Prime.Defs).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minprmfctlen $p |- ( N e. ( ZZ>= ` 2 ) -> inf ( S , RR , < ) <_ N ) $=
+      ( c2 cuz cfv wcel cz cdvds wbr cr clt cinf cle eluzelz iddvds minprmfctle
+      id syl syl3anc ) CEFGHZCIHZUBCCJKZBLMNCOKECPZUBSUBUCUDUECQTABCCDRUA $.
+  $}
+
+  ${
+    $d z M $.
+    $d z N $.
+    $d z S $.
+    prmminprmfct.hs $e |- S = { z e. Prime | z || N } $.
+    $( The least prime factor of a prime is the prime itself.  Ported from
+       theorem "Nat.Prime.minFac__eq" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmminprmfct $p |- ( N e. Prime -> inf ( S , RR , < ) = N ) $=
+      ( cprime wcel cr clt cinf cdvds wbr wceq cuz cfv prmuz2 minprmfctdvds syl
+      c2 wb minprmfctprm id dvdsprm syl2anc mpbid ) CEFZBGHIZCJKZUFCLZUECRMNZFZ
+      UGCOZABCDPQUEUFUIFZUEUGUHSUEUFEFZULUEUJUMUKABCDTQUFOQUEUACUFUBUCUD $.
+  $}
+
+  ${
+    $d z M $.
+    $d z N $.
+    $d z S $.
+    minprmfcteq2.hs $e |- S = { z e. Prime | z || N } $.
+    $( The least prime factor of an integer greater than or equal to 2 is 2
+       iff the integer is even.  Ported from theorem "Nat.minFac__eq__two__iff"
+       in Lean's Mathlib (Mathlib.Data.Nat.Prime.Defs).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    minprmfcteq2 $p |- ( N e. ( ZZ>= ` 2 ) -> ( inf ( S , RR , < ) = 2 <->
+        2 || N ) ) $=
+      ( c2 cuz cfv wcel cr clt cinf wceq cdvds wbr syl wa cle cz adantr a1i jca
+      wi minprmfctdvds breq1 biimpcd eluzelz 2z ax-mp simpr minprmfctle syl3anc
+      uzid cprime minprmfctprm prmuz2 eluzle eluzelre 2re letri3d mpbird impbid
+      ex ) CEFGZHZBIJKZELZECMNZVDVECMNZVFVGUBABCDUCVFVHVGVEECMUDUEOVDVGVFVDVGPZ
+      VFVEEQNZEVEQNZPVIVJVKVICRHZEVCHZVGVJVDVLVGECUFSVMVIERHVMUGEULUHTVDVGUIABE
+      CDUJUKVIVEVCHZVKVIVEUMHZVNVDVOVGABCDUNSVEUOOZEVEUPOUAVIVEEVIVNVEIHVPEVEUQ
+      OEIHVIURTUSUTVBVA $.
+  $}
+
+  ${
+    $d z M $.
+    $d z N $.
+    $d z S $.
+    minprmfctlt.hs $e |- S = { z e. Prime | z || N } $.
+    $( An integer greater than or equal to 2 is not a prime iff its least
+       prime factor is smaller than it.  Ported from theorem
+       "Nat.not__prime__iff__minFac__lt" in Lean's Mathlib
+       (Mathlib.Data.Nat.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    minprmfctlt $p |- ( N e. ( ZZ>= ` 2 ) -> ( -. N e. Prime <-> inf ( S ,
+        RR , < ) < N ) ) $=
+      ( c2 cuz cfv wcel cprime wn cr clt cinf wbr wa wne adantr wi syl eluzelre
+      cle minprmfctlen wceq minprmfctprm biimpcd necon3bd imp necomd jca prmuz2
+      eleq1 wb ltlend mpbird prmnn nnred ltnrd prmminprmfct breq1d mtbird con2i
+      ex a1i impbid ) CEFGZHZCIHZJZBKLMZCLNZVFVHVJVFVHOZVJVICUANZCVIPZOZVKVLVMV
+      FVLVHABCDUBQVKVICVFVHVICPVFVGVICVFVIIHZVICUCZVGRABCDUDZVPVOVGVICIUKUESUFU
+      GUHUIVFVJVNULVHVFVICVFVIVEHZVIKHVFVOVRVQVIUJSEVITSECTUMQUNVBVJVHRVFVGVJVG
+      VJCCLNVGCVGCCUOUPUQVGVICCLABCDURUSUTVAVCVD $.
+  $}
+
   $( Either ` A / ( A gcd B ) ` is odd or ` B / ( A gcd B ) ` is odd.
      (Contributed by Scott Fenton, 19-Apr-2014.) $)
   divgcdodd $p |- ( ( A e. NN /\ B e. NN ) ->

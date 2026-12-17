@@ -578079,6 +578079,279 @@ $)
       DUCRUEUHFRTUBIAJPKUCTUIUGFRTUBLSMPNUCUAAHRTUBQKN $.
   $}
 
+  ${
+    $d n p $.
+    $( If ` ( SForm `` N ) ` has an element then ` N ` is a nonnegative
+       integer.  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sfnegdm $p |- ( A e. ( SForm ` N ) -> N e. NN0 ) $=
+      ( vn vp csform cfv wcel cdm cn0 elfvdm cv cflv df-sform dmmptss sseli syl
+      crab ) ABEFGBEHZGBIGABEJRIBCICKDKLFGDIQECDMNOP $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y A $.
+    $( Membership of a pair ` <. N , A >. ` in the class of pairs ` <. x , y
+       >. ` such that its negation is a semiformula with ` x ` bound variables
+       and its double negation is ` y ` .  Lemma for ~ sfnegclinv .  This is
+       set.mm infrastructure for codes of formulas, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sfneglem1 $p |- ( ( N e. _V /\ A e. _V ) -> ( <. N , A >. e. { <. x , y
+        >. | ( ( FNeg ` y ) e. ( SForm ` x ) /\ ( FNeg ` ( FNeg ` y ) ) = y ) }
+        <-> ( ( FNeg ` A ) e. ( SForm ` N ) /\ ( FNeg ` ( FNeg ` A ) ) = A ) )
+        ) $=
+      ( cv cfneg cfv csform wcel wceq wa cvv simpr fveq2d simpl eleq12d eqeq12d
+      anbi12d opelopabga ) BEZFGZAEZHGZIZUAFGZTJZKCFGZDHGZIZUGFGZCJZKABDCLLUBDJ
+      ZTCJZKZUDUIUFUKUNUAUGUCUHUNTCFULUMMZNZUNUBDHULUMONPUNUEUJTCUNUAUGFUPNUOQR
+      S $.
+  $}
+
+  ${
+    $d a b n p x y A $.
+    $d a b n p x y N $.
+    $d a b n p x y $.
+    $( The negation of a semiformula with ` N ` bound variables is a
+       semiformula with ` N ` bound variables, and negating twice gives the
+       semiformula back.  The proof is by induction with ~ sformind , using the
+       double negation steps ~ fnegnegeq to ~ fnegnegex .  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sfnegclinv $p |- ( A e. ( SForm ` N ) -> ( ( FNeg ` A ) e. ( SForm ` N
+        ) /\ ( FNeg ` ( FNeg ` A ) ) = A ) ) $=
+      ( vy vx vn cfv wcel cop cfneg wceq wral cn0 syl jca syl3anc cvv sfneglem1
+      wa wb mp2an vp va vb csform cv copab sfnegdm ceqn cnen cltn csterm ctopn0
+      co cnltn cbotn0 cann corn wi caddc caln cexn w3a simp2d stermelnn0 simp3d
+      c1 fnegeq simp1d sformne mpbird eqeltrd fnegnegeq vex ovex sylibr sformeq
+      id fnegne fnegnegne sformnlt fnegneglt fnegnlt sformlt fnegnegnlt fnegtop
+      fneglt rgen3 sformbot eqeltrid fnegnegtop fctopnn0 elexi fnegbot sformtop
+      a1i fnegnegbot fcbotnn0 pm3.2i simpld sformss sseli fnegan simprd sformor
+      rgen fnegnegan fnegor sforman fnegnegor ex anbi12i imbi12i fnegal syl2anc
+      sformexn fnegnegal fnegex sformaln fnegnegex rgen2 sformind fveq2d opeq1d
+      fvex ax-mp eleq1d raleqbidv rspcv mpi opeq2 mpd elexd elex mpbid ) ABUDFZ
+      GZBAHZCUEZIFZDUEUDFGYSIFYRJRDCUFZGZAIFZYOGUUBIFAJRZYPBUAUEZHZYTGZUAYOKZUU
+      AYPBLGZUUGABUGZUUHEUEZUUDHZYTGZUAUUJUDFZKZELKZUUGUUJUBUEZUCUEZUHUMZHYTGZU
+      UJUUPUUQUIUMZHYTGZRZUUJUUPUUQUJUMZHYTGZUUJUUPUUQUNUMZHYTGZRZRZUCUUJUKFZKU
+      BUVIKELKZUUJULHYTGZUUJUOHYTGZRZELKZRZUUJUUPHYTGZUUJUUQHYTGZRZUUJUUPUUQUPU
+      MZHYTGZUUJUUPUUQUQUMZHYTGZRZURZUCUUMKUBUUMKELKZUUJVFUSUMZUUPHYTGZUUJUUPUT
+      FZHYTGZUUJUUPVAFZHYTGZRZURZUBUWFUDFZKELKZRZRUUOUVOUWPUVJUVNUVHEUBUCLUVIUV
+      IUUJLGZUUPUVIGZUUQUVIGZVBZUVBUVGUWTUUSUVAUWTUURIFZUUMGZUXAIFUURJZRZUUSUWT
+      UXBUXCUWTUXAUUTUUMUWTUUPLGZUUQLGZRZUXAUUTJUWTUXEUXFUWTUWRUXEUWTUWQUWRUWSU
+      WTVQZVCZUUPUUJVDMZUWTUWSUXFUWTUWQUWRUWSUXHVEZUUQUUJVDMZNZUUPUUQVGMUWTUUTU
+      UMGZUWRUWSRZUWTUWRUWSUXIUXKNZUWTUWQUXEUXFUXNUXOSUWTUWQUWRUWSUXHVHZUXJUXLU
+      UPUUQUUJVIOVJVKUWTUXGUXCUXMUUPUUQVLMNUUJPGZUURPGUUSUXDSEVMZUUPUUQUHVNDCUU
+      RUUJQTVOUWTUUTIFZUUMGZUXTIFUUTJZRZUVAUWTUYAUYBUWTUXTUURUUMUWTUXGUXTUURJUX
+      MUUPUUQVRMUWTUURUUMGZUXOUXPUWTUWQUXEUXFUYDUXOSUXQUXJUXLUUPUUQUUJVPOVJVKUW
+      TUXGUYBUXMUUPUUQVSMNUXRUUTPGUVAUYCSUXSUUPUUQUIVNDCUUTUUJQTVONUWTUVDUVFUWT
+      UVCIFZUUMGZUYEIFUVCJZRZUVDUWTUYFUYGUWTUYEUVEUUMUWTUXGUYEUVEJUXMUUPUUQWFMU
+      WTUVEUUMGZUXOUXPUWTUWQUXEUXFUYIUXOSUXQUXJUXLUUPUUQUUJVTOVJVKUWTUXGUYGUXMU
+      UPUUQWAMNUXRUVCPGUVDUYHSUXSUUPUUQUJVNDCUVCUUJQTVOUWTUVEIFZUUMGZUYJIFUVEJZ
+      RZUVFUWTUYKUYLUWTUYJUVCUUMUWTUXGUYJUVCJUXMUUPUUQWBMUWTUVCUUMGZUXOUXPUWTUW
+      QUXEUXFUYNUXOSUXQUXJUXLUUPUUQUUJWCOVJVKUWTUXGUYLUXMUUPUUQWDMNUXRUVEPGUVFU
+      YMSUXSUUPUUQUNVNDCUVEUUJQTVONNWGUVMELUWQUVKUVLUWQULIFZUUMGZUYOIFULJZRZUVK
+      UWQUYPUYQUWQUYOUOUUMWEUUJWHWIUYQUWQWJWONUXRULPGUVKUYRSUXSULLWKWLDCULUUJQT
+      VOUWQUOIFZUUMGZUYSIFUOJZRZUVLUWQUYTVUAUWQUYSULUUMWMUUJWNWIVUAUWQWPWONUXRU
+      OPGUVLVUBSUXSUOLWQWLDCUOUUJQTVONXEWRUWEUWOUWDEUBUCLUUMUUMUWQUUPUUMGZUUQUU
+      MGZVBZUUPIFZUUMGZVUFIFUUPJZRZUUQIFZUUMGZVUJIFUUQJZRZRZUVSIFZUUMGZVUOIFUVS
+      JZRZUWAIFZUUMGZVUSIFUWAJZRZRZURUWDVUEVUNVVCVUEVUNRZVURVVBVVDVUPVUQVVDVUOV
+      UFVUJUQUMZUUMVVDUXGVUOVVEJVVDUXEUXFVVDVUCUXEVVDUWQVUCVUDVVDVUEVUNVVDVQZWS
+      ZVCUUMLUUPUUJWTZXAMVVDVUDUXFVVDUWQVUCVUDVVGVEUUMLUUQVVHXAMNZUUPUUQXBMVVDV
+      VEUUMGZVUGVUKRZVVDVUGVUKVVDVUGVUHVVDVUIVUMVVDVUEVUNVVFXCZWSZWSZVVDVUKVULV
+      VDVUIVUMVVLXCZWSZNZVVDUWQVUFLGZVUJLGZVVJVVKSVVDUWQVUCVUDVVGVHZVVDVUGVVRVV
+      NUUMLVUFVVHXAMZVVDVUKVVSVVPUUMLVUJVVHXAMZVUFVUJUUJXDOVJVKVVDUXGVVRVVSRZVU
+      HVULRZVUQVVIVVDVVRVVSVWAVWBNZVVDVUHVULVVDVUGVUHVVMXCVVDVUKVULVVOXCNZUUPUU
+      QXFONVVDVUTVVAVVDVUSVUFVUJUPUMZUUMVVDUXGVUSVWGJVVIUUPUUQXGMVVDVWGUUMGZVVK
+      VVQVVDUWQVVRVVSVWHVVKSVVTVWAVWBVUFVUJUUJXHOVJVKVVDUXGVWCVWDVVAVVIVWEVWFUU
+      PUUQXIONNXJUVRVUNUWCVVCUVPVUIUVQVUMUXRUUPPGZUVPVUISUXSUBVMZDCUUPUUJQTUXRU
+      UQPGUVQVUMSUXSUCVMDCUUQUUJQTXKUVTVURUWBVVBUXRUVSPGUVTVURSUXSUUPUUQUPVNDCU
+      VSUUJQTUXRUWAPGUWBVVBSUXSUUPUUQUQVNDCUWAUUJQTXKXLVOWGUWMEUBLUWNUWQUUPUWNG
+      ZRZVUFUWNGZVUHRZUWHIFZUUMGZVWOIFUWHJZRZUWJIFZUUMGZVWSIFUWJJZRZRZURUWMVWLV
+      WNVXCVWLVWNRZVWRVXBVXDVWPVWQVXDVWOVUFVAFZUUMVXDUXEVWOVXEJVXDVWKUXEVXDUWQV
+      WKVXDVWLVWNVXDVQZWSZXCUWNLUUPUWFWTZXAMZUUPXMMVXDVXEUUMGZVWMVXDVWMVUHVXDVW
+      LVWNVXFXCZWSZVXDUWQVVRVXJVWMSVXDUWQVWKVXGWSZVXDVWMVVRVXLUWNLVUFVXHXAMZVUF
+      UUJXOXNVJVKVXDUXEVVRVUHVWQVXIVXNVXDVWMVUHVXKXCZUUPXPONVXDVWTVXAVXDVWSVUFU
+      TFZUUMVXDUXEVWSVXPJVXIUUPXQMVXDVXPUUMGZVWMVXLVXDUWQVVRVXQVWMSVXMVXNVUFUUJ
+      XRXNVJVKVXDUXEVVRVUHVXAVXIVXNVXOUUPXSONNXJUWGVWNUWLVXCUWFPGVWIUWGVWNSUUJV
+      FUSVNVWJDCUUPUWFQTUWIVWRUWKVXBUXRUWHPGUWIVWRSUXSUUPUTYDDCUWHUUJQTUXRUWJPG
+      UWKVXBSUXSUUPVAYDDCUWJUUJQTXKXLVOXTWRWRYTEUAUBUCYAYEUUNUUGEBLUUJBJZUULUUF
+      UAUUMYOVXRUUJBUDVXRVQZYBVXRUUKUUEYTVXRUUJBUUDVXSYCYFYGYHYIMUUFUUAUAAYOUUD
+      AJUUEYQYTUUDABYJYFYHYKYPBPGAPGUUAUUCSYPBLUUIYLAYOYMDCABQXNYN $.
+  $}
+
+  ${
+    $( The semiformulas with ` N ` bound variables are closed under
+       negation.  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sfnegcl $p |- ( A e. ( SForm ` N ) -> ( FNeg ` A ) e. ( SForm ` N ) )
+        $=
+      ( csform cfv wcel cfneg wceq sfnegclinv simpld ) ABCDZEAFDZJEKFDAGABHI $.
+  $}
+
+  ${
+    $( Negation is an involution on semiformulas.  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sfnegneg $p |- ( A e. ( SForm ` N ) -> ( FNeg ` ( FNeg ` A ) ) = A ) $=
+      ( csform cfv wcel cfneg wceq sfnegclinv simprd ) ABCDZEAFDZJEKFDAGABHI $.
+  $}
+
+  ${
+    $( The negation of a semiformula is a nonnegative integer.  This is
+       set.mm infrastructure for codes of formulas, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sfnegnn0 $p |- ( A e. ( SForm ` N ) -> ( FNeg ` A ) e. NN0 ) $=
+      ( csform cfv wcel cfneg cn0 sfnegcl sformss sseli syl ) ABCDZEAFDZLEMGEAB
+      HLGMBIJK $.
+  $}
+
+  ${
+    $( Negation is one-to-one on semiformulas.  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sfneg11 $p |- ( ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) -> ( (
+        FNeg ` A ) = ( FNeg ` B ) <-> A = B ) ) $=
+      ( csform cfv wcel wa cfneg wceq wi fveq2 a1i adantr adantl eqeq12d sylibd
+      sfnegneg impbid ) ACDEZFZBSFZGZAHEZBHEZIZABIZUBUEUCHEZUDHEZIZUFUEUIJUBUCU
+      DHKLUBUGAUHBTUGAIUAACQMUAUHBITBCQNOPUFUEJUBABHKLR $.
+  $}
+
+  ${
+    $( Moving negation to the other side of an equation of semiformulas.
+       This is set.mm infrastructure for codes of formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sfnegcon2 $p |- ( ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) -> ( (
+        FNeg ` A ) = B <-> A = ( FNeg ` B ) ) ) $=
+      ( csform wcel wa cfneg wceq wi fveq2 sfnegneg adantr eqeq1d sylibd adantl
+      cfv a1i eqeq2d impbid ) ACDPZEZBTEZFZAGPZBHZABGPZHZUCUEUDGPZUFHZUGUEUIIUC
+      UDBGJQUCUHAUFUAUHAHUBACKLMNUCUGUDUFGPZHZUEUGUKIUCAUFGJQUCUJBUDUBUJBHUABCK
+      ORNS $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y A $.
+    $( Membership of a pair ` <. N , A >. ` in the class of pairs ` <. x , y
+       >. ` such that its negation differs from ` y ` .  Lemma for ~ sfnegneid
+       .  This is set.mm infrastructure for codes of formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sfneglem2 $p |- ( ( N e. _V /\ A e. _V ) -> ( <. N , A >. e. { <. x , y
+        >. | ( FNeg ` y ) =/= y } <-> ( FNeg ` A ) =/= A ) ) $=
+      ( cv cfneg cfv wne cvv wceq wa simpr fveq2d neeq12d opelopabga ) BEZFGZPH
+      CFGZCHABDCIIAEDJZPCJZKZQRPCUAPCFSTLZMUBNO $.
+  $}
+
+  ${
+    $d a b n p x y A $.
+    $d a b n p x y N $.
+    $d a b n p x y $.
+    $( Negation never fixes a semiformula, since it changes the tag of the
+       outermost constructor.  The proof is by induction with ~ sformind ,
+       where the induction hypothesis is not needed.  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    sfnegneid $p |- ( A e. ( SForm ` N ) -> ( FNeg ` A ) =/= A ) $=
+      ( vy vx vn cfv wcel cop cfneg wne cn0 wa cctag wceq syl a1i cvv sfneglem2
+      wb mp2an vp va vb csform cv copab wral sfnegdm ceqn co cnen csterm ctopn0
+      cltn cnltn cbotn0 cann corn wi c1 caddc caln w3a cc0 id simp2d stermelnn0
+      cexn simp3d jca fnegeq fveq2d fcnetag eqtrd 0lt1 eqnetrd fceqtag neeqtrrd
+      0re gtneii fveq2 necon3i vex ovex sylibr fnegne ltneii c2 fneglt fcnlttag
+      c3 2re fclttag fnegnlt rgen3 c4 c5 fnegtop fcbottag 4re fctoptag fctopnn0
+      2lt3 4lt5 elexi fnegbot fcbotnn0 pm3.2i c6 c7 simpld sformss sseli fnegan
+      rgen sfnegnn0 fcortag 6lt7 fcantag fnegor ex anbi12i imbi12i c8 c9 simprd
+      6re fnegal fcextag 8re 8lt9 fcaltag fnegex fvex rgen2 ax-mp opeq1d eleq1d
+      sformind rspcv raleqbidv mpi opeq2 mpd elexd elex syl2anc mpbid ) ABUDFZG
+      ZBAHZCUEZIFUULJDCUFZGZAIFAJZUUJBUAUEZHZUUMGZUAUUIUGZUUNUUJBKGZUUSABUHZUUT
+      EUEZUUPHZUUMGZUAUVBUDFZUGZEKUGZUUSUVBUBUEZUCUEZUIUJZHUUMGZUVBUVHUVIUKUJZH
+      UUMGZLZUVBUVHUVIUNUJZHUUMGZUVBUVHUVIUOUJZHUUMGZLZLZUCUVBULFZUGUBUWAUGEKUG
+      ZUVBUMHUUMGZUVBUPHUUMGZLZEKUGZLZUVBUVHHUUMGZUVBUVIHUUMGZLZUVBUVHUVIUQUJZH
+      UUMGZUVBUVHUVIURUJZHUUMGZLZUSZUCUVEUGUBUVEUGEKUGZUVBUTVAUJZUVHHUUMGZUVBUV
+      HVBFZHUUMGZUVBUVHVHFZHUUMGZLZUSZUBUWRUDFZUGEKUGZLZLUVGUWGUXHUWBUWFUVTEUBU
+      CKUWAUWAUVBKGZUVHUWAGZUVIUWAGZVCZUVNUVSUXLUVKUVMUXLUVJIFZUVJJZUVKUXLUXMMF
+      ZUVJMFZJUXNUXLUXOVDUXPUXLUXOUTVDUXLUXOUVLMFZUTUXLUXMUVLMUXLUVHKGZUVIKGZLZ
+      UXMUVLNUXLUXRUXSUXLUXJUXRUXLUXIUXJUXKUXLVEZVFUVHUVBVGOUXLUXKUXSUXLUXIUXJU
+      XKUYAVIUVIUVBVGOVJZUVHUVIVKOVLUXLUXTUXQUTNUYBUVHUVIVMOZVNUTVDJUXLVDUTVSVO
+      VTPVPUXLUXTUXPVDNUYBUVHUVIVQOZVRUXMUVJUXOUXPUXMUVJMWAWBOUVBQGZUVJQGUVKUXN
+      SEWCZUVHUVIUIWDDCUVJUVBRTWEUXLUVLIFZUVLJZUVMUXLUYGMFZUXQJUYHUXLUYIUTUXQUX
+      LUYIVDUTUXLUYIUXPVDUXLUYGUVJMUXLUXTUYGUVJNUYBUVHUVIWFOVLUYDVNVDUTJUXLVDUT
+      VSVOWGPVPUYCVRUYGUVLUYIUXQUYGUVLMWAWBOUYEUVLQGUVMUYHSUYFUVHUVIUKWDDCUVLUV
+      BRTWEVJUXLUVPUVRUXLUVOIFZUVOJZUVPUXLUYJMFZUVOMFZJUYKUXLUYLWHUYMUXLUYLWKWH
+      UXLUYLUVQMFZWKUXLUYJUVQMUXLUXTUYJUVQNUYBUVHUVIWIOVLUXLUXTUYNWKNUYBUVHUVIW
+      JOZVNWKWHJUXLWHWKWLXCVTPVPUXLUXTUYMWHNUYBUVHUVIWMOZVRUYJUVOUYLUYMUYJUVOMW
+      AWBOUYEUVOQGUVPUYKSUYFUVHUVIUNWDDCUVOUVBRTWEUXLUVQIFZUVQJZUVRUXLUYQMFZUYN
+      JUYRUXLUYSWKUYNUXLUYSWHWKUXLUYSUYMWHUXLUYQUVOMUXLUXTUYQUVONUYBUVHUVIWNOVL
+      UYPVNWHWKJUXLWHWKWLXCWGPVPUYOVRUYQUVQUYSUYNUYQUVQMWAWBOUYEUVQQGUVRUYRSUYF
+      UVHUVIUOWDDCUVQUVBRTWEVJVJWOUWEEKUXIUWCUWDUXIUMIFZUMJZUWCUXIUYTMFZUMMFZJV
+      UAUXIVUBWPVUCUXIVUBWQWPUXIVUBUPMFZWQUXIUYTUPMUYTUPNUXIWRPVLVUDWQNUXIWSPZV
+      NWQWPJUXIWPWQWTXDVTPVPVUCWPNUXIXAPZVRUYTUMVUBVUCUYTUMMWAWBOUYEUMQGUWCVUAS
+      UYFUMKXBXEDCUMUVBRTWEUXIUPIFZUPJZUWDUXIVUGMFZVUDJVUHUXIVUIWQVUDUXIVUIWPWQ
+      UXIVUIVUCWPUXIVUGUMMVUGUMNUXIXFPVLVUFVNWPWQJUXIWPWQWTXDWGPVPVUEVRVUGUPVUI
+      VUDVUGUPMWAWBOUYEUPQGUWDVUHSUYFUPKXGXEDCUPUVBRTWEVJXOXHUWQUXGUWPEUBUCKUVE
+      UVEUXIUVHUVEGZUVIUVEGZVCZUVHIFZUVHJZUVIIFZUVIJZLZUWKIFZUWKJZUWMIFZUWMJZLZ
+      USUWPVULVUQVVBVULVUQLZVUSVVAVVCVURMFZUWKMFZJVUSVVCVVDXIVVEVVCVVDXJXIVVCVV
+      DVUMVUOURUJZMFZXJVVCVURVVFMVVCUXTVURVVFNVVCUXRUXSVVCVUJUXRVVCUXIVUJVUKVVC
+      VULVUQVVCVEXKZVFZUVEKUVHUVBXLZXMOVVCVUKUXSVVCUXIVUJVUKVVHVIZUVEKUVIVVJXMO
+      VJZUVHUVIXNOVLVVCVUMKGZVUOKGZLZVVGXJNVVCVVMVVNVVCVUJVVMVVIUVHUVBXPOVVCVUK
+      VVNVVKUVIUVBXPOVJZVUMVUOXQOVNXJXIJVVCXIXJYGXRVTPVPVVCUXTVVEXINVVLUVHUVIXS
+      OVRVURUWKVVDVVEVURUWKMWAWBOVVCVUTMFZUWMMFZJVVAVVCVVQXJVVRVVCVVQXIXJVVCVVQ
+      VUMVUOUQUJZMFZXIVVCVUTVVSMVVCUXTVUTVVSNVVLUVHUVIXTOVLVVCVVOVVTXINVVPVUMVU
+      OXSOVNXIXJJVVCXIXJYGXRWGPVPVVCUXTVVRXJNVVLUVHUVIXQOVRVUTUWMVVQVVRVUTUWMMW
+      AWBOVJYAUWJVUQUWOVVBUWHVUNUWIVUPUYEUVHQGZUWHVUNSUYFUBWCZDCUVHUVBRTUYEUVIQ
+      GUWIVUPSUYFUCWCDCUVIUVBRTYBUWLVUSUWNVVAUYEUWKQGUWLVUSSUYFUVHUVIUQWDDCUWKU
+      VBRTUYEUWMQGUWNVVASUYFUVHUVIURWDDCUWMUVBRTYBYCWEWOUXEEUBKUXFUXIUVHUXFGZLZ
+      VUNUWTIFZUWTJZUXBIFZUXBJZLZUSUXEVWDVUNVWIVWDVUNLZVWFVWHVWJVWEMFZUWTMFZJVW
+      FVWJVWKYDVWLVWJVWKYEYDVWJVWKVUMVHFZMFZYEVWJVWEVWMMVWJUXRVWEVWMNVWJVWCUXRV
+      WJUXIVWCVWJVWDVUNVWJVEXKYFZUXFKUVHUWRXLXMOZUVHYHOVLVWJVVMVWNYENVWJVWCVVMV
+      WOUVHUWRXPOZVUMYIOVNYEYDJVWJYDYEYJYKVTPVPVWJUXRVWLYDNVWPUVHYLOVRVWEUWTVWK
+      VWLVWEUWTMWAWBOVWJVWGMFZUXBMFZJVWHVWJVWRYEVWSVWJVWRYDYEVWJVWRVUMVBFZMFZYD
+      VWJVWGVWTMVWJUXRVWGVWTNVWPUVHYMOVLVWJVVMVXAYDNVWQVUMYLOVNYDYEJVWJYDYEYJYK
+      WGPVPVWJUXRVWSYENVWPUVHYIOVRVWGUXBVWRVWSVWGUXBMWAWBOVJYAUWSVUNUXDVWIUWRQG
+      VWAUWSVUNSUVBUTVAWDVWBDCUVHUWRRTUXAVWFUXCVWHUYEUWTQGUXAVWFSUYFUVHVBYNDCUW
+      TUVBRTUYEUXBQGUXCVWHSUYFUVHVHYNDCUXBUVBRTYBYCWEYOXHXHUUMEUAUBUCYSYPUVFUUS
+      EBKUVBBNZUVDUURUAUVEUUIVXBUVBBUDVXBVEZVLVXBUVCUUQUUMVXBUVBBUUPVXCYQYRUUAY
+      TUUBOUURUUNUAAUUIUUPANUUQUUKUUMUUPABUUCYRYTUUDUUJBQGAQGUUNUUOSUUJBKUVAUUE
+      AUUIUUFDCABRUUGUUH $.
+  $}
+
   $c FSh $.
 
   $( Extend class notation with the constant ` FSh ` . $)

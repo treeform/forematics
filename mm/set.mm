@@ -484399,6 +484399,288 @@ $)
   $}
 
   ${
+    $( The Mobius function at ` 1 ` .  Compare ~ sqf1 and ~ muval2 .  Ported
+       from theorem "ArithmeticFunction.moebius__apply__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Moebius).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mu1 $p |- ( mmu ` 1 ) = 1 $=
+      ( vp c1 cmu cfv cneg cv cdvds wbr cprime crab chash cexp co cc0 wcel wceq
+      cn wne 1nn c0 sqf1 muval2 mp2an wn wral nprmdvds1 rgen rabeq0 mpbir hash0
+      fveq2i eqtri oveq2i cc neg1cn exp0 ax-mp 3eqtri ) BCDZBEZAFZBGHZAIJZKDZLM
+      ZUTNLMZBBQOUSNRUSVEPSUABAUBUCVDNUTLVDTKDNVCTKVCTPVBUDZAIUEVGAIVAUFUGVBAIU
+      HUIUKUJULUMUTUNOVFBPUOUTUPUQUR $.
+  $}
+
+  ${
+    $d p P $.
+    $( The Mobius function at a prime is ` -u 1 ` .  Compare ~ sqfprm and ~
+       vmaprm .  Ported from theorem "ArithmeticFunction.moebius__apply__prime"
+       in Lean's Mathlib (Mathlib.NumberTheory.ArithmeticFunction.Moebius).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    muprm $p |- ( P e. Prime -> ( mmu ` P ) = -u 1 ) $=
+      ( vp cprime wcel cmu cfv c1 cneg cv cdvds wbr crab chash cexp co cc0 wceq
+      cn syl2anc eqtrd wne prmnn sqfprm muval2 csn wa c2 cuz simpr prmuz2 simpl
+      wb syl dvdsprm rabbidva rabsn fveq2d hashsng oveq2d neg1cn exp1 ax-mp a1i
+      cc 3eqtrd ) ACDZAEFZGHZBIZAJKZBCLZMFZNOZVHGNOZVHVFARDVGPUAVGVMQAUBAUCABUD
+      SVFVLGVHNVFVLAUEZMFGVFVKVOMVFVKVIAQZBCLVOVFVJVPBCVFVICDZUFZVIUGUHFDZVFVJV
+      PULVRVQVSVFVQUIVIUJUMVFVQUKAVIUNSUOBCAUPTUQACURTUSVNVHQZVFVHVDDVTUTVHVAVB
+      VCVE $.
+  $}
+
+  ${
+    $( The Mobius function vanishes at a prime power that is not a prime,
+       written with an exponent at least ` 2 ` .  Compare ~ muprmpw .  Ported
+       from theorem "ArithmeticFunction.moebius__apply__isPrimePow__not__prime"
+       in Lean's Mathlib (Mathlib.NumberTheory.ArithmeticFunction.Moebius).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    muprmpw2 $p |- ( ( P e. Prime /\ K e. ( ZZ>= ` 2 ) ) -> ( mmu ` ( P ^ K
+        ) ) = 0 ) $=
+      ( cprime wcel c2 cuz cfv wa cexp co cn cdvds wbr cmu cc0 wceq simpl prmnn
+      syl syl3anc simpr eluz2nn nnnn0d nnexpcld prmuz2 cz cn0 nnzd 2nn0 dvdsexp
+      a1i muval1 ) ACDZBEFGZDZHZABIJZKDAUNDZAEIJUQLMZUQNGOPUPABUPUMAKDUMUOQZARS
+      ZUPBUPUOBKDUMUOUAZBUBSUCUDUPUMURUTAUESUPAUFDEUGDZUOUSUPAVAUHVCUPUIUKVBAEB
+      UJTUQAULT $.
+  $}
+
+  ${
+    $( The Mobius function at a positive power of a prime.  Compare ~ muprm
+       and ~ muprmpw2 .  Ported from theorem
+       "ArithmeticFunction.moebius__apply__prime__pow" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Moebius).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    muprmpw $p |- ( ( P e. Prime /\ K e. NN ) -> ( mmu ` ( P ^ K ) ) = if (
+        K = 1 , -u 1 , 0 ) ) $=
+      ( cprime wcel cn wa cexp co cmu cfv c1 wceq cneg cc0 cif simpr simpll syl
+      eqtrd eqtr4d oveq2d prmnn nncnd exp1d fveq2d muprm iftrue wne cuz eluz2b3
+      c2 simplr sylanbrc muprmpw2 syl2anc wn neneqd iffalse pm2.61dane ) ACDZBE
+      DZFZABGHZIJZBKLZKMZNOZLBKVBVEFZVDVFVGVHVDAIJZVFVHVCAIVHVCAKGHAVHBKAGVBVEP
+      ZUAVHAVHAVHUTAEDUTVAVEQZAUBRUCUDSUEVHUTVIVFLVKAUFRSVHVEVGVFLVJVEVFNUGRTVB
+      BKUHZFZVDNVGVMUTBUKUIJDZVDNLUTVAVLQVMVAVLVNUTVAVLULVBVLPZBUJUMABUNUOVMVEU
+      PVGNLVMBKVOUQVEVFNURRTUS $.
+  $}
+
+  ${
+    $d p A $.
+    $( The Mobius function takes only the values ` 0 ` , ` 1 ` and ` -u 1 `
+       .  Compare ~ mucl and ~ mule1 .  Ported from theorem
+       "ArithmeticFunction.moebius__eq__or" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Moebius).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mu3or $p |- ( A e. NN -> ( ( mmu ` A ) = 0 \/ ( mmu ` A ) = 1 \/ ( mmu
+        ` A ) = -u 1 ) ) $=
+      ( vp cn wcel cmu cfv cc0 wceq c1 cneg w3o wa simpr 3mix1d wne wo cv cdvds
+      cpr syl wbr cprime crab chash co muval2 cz cfn cn0 simpl prmdvdsfi hashcl
+      cexp nn0zd m1expcl2 eqeltrd elpri orcomd olcd 3orass sylibr pm2.61dane )
+      ACDZAEFZGHZVDIHZVDIJZHZKZVDGVCVELVEVFVHVCVEMNVCVDGOZLZVEVFVHPZPVIVKVLVEVK
+      VHVFVKVDVGISZDVHVFPVKVDVGBQARUABUBUCZUDFZUMUEZVMABUFVKVOUGDVPVMDVKVOVKVNU
+      HDZVOUIDVKVCVQVCVJUJABUKTVNULTUNVOUOTUPVDVGIUQTURUSVEVFVHUTVAVB $.
+  $}
+
+  ${
+    $d p A $.
+    $( The Mobius function has absolute value ` 1 ` at a squarefree number.
+       Compare ~ mule1 .  Ported from theorem
+       "ArithmeticFunction.abs__moebius__eq__one__of__squarefree" in Lean's
+       Mathlib (Mathlib.NumberTheory.ArithmeticFunction.Moebius).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    muabs1 $p |- ( ( A e. NN /\ ( mmu ` A ) =/= 0 ) -> ( abs ` ( mmu ` A )
+        ) = 1 ) $=
+      ( vp cn wcel cmu cfv cc0 wne wa cabs c1 cv cdvds wbr cprime cexp wceq a1i
+      co syl crab chash cneg muval2 fveq2d cc cn0 neg1cn simpl prmdvdsfi hashcl
+      cfn absexp syl2anc ax-1cn absnegi abs1 eqtri oveq1i 3eqtrd cz nn0zd eqtrd
+      1exp ) ACDZAEFZGHZIZVFJFZKBLAMNBOUAZUBFZPSZKVHVIKUCZVKPSZJFZVMJFZVKPSZVLV
+      HVFVNJABUDUEVHVMUFDZVKUGDZVOVQQVRVHUHRVHVJULDZVSVHVEVTVEVGUIABUJTVJUKTZVM
+      VKUMUNVQVLQVHVPKVKPVPKJFKKUOUPUQURUSRUTVHVKVADVLKQVHVKWAVBVKVDTVC $.
+  $}
+
+  ${
+    $( The square of the Mobius function is ` 1 ` at a squarefree number.
+       Compare ~ muabs1 .  Ported from theorem
+       "ArithmeticFunction.moebius__sq__eq__one__of__squarefree" in Lean's
+       Mathlib (Mathlib.NumberTheory.ArithmeticFunction.Moebius).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    musq1 $p |- ( ( A e. NN /\ ( mmu ` A ) =/= 0 ) -> ( ( mmu ` A ) ^ 2 ) =
+        1 ) $=
+      ( cn wcel cmu cfv cc0 wne wa c2 cexp co c1 cabs cr wceq cz simpl mucl syl
+      zred absresq muabs1 oveq1d eqtr3d sq1 a1i eqtrd ) ABCZADEZFGZHZUIIJKZLIJK
+      ZLUKUIMEZIJKZULUMUKUINCUOULOUKUIUKUHUIPCUHUJQARSTUIUASUKUNLIJAUBUCUDUMLOU
+      KUEUFUG $.
+  $}
+
+  ${
+    $( The Mobius function is nonzero exactly where it is ` 1 ` or ` -u 1 `
+       .  Compare ~ mu3or .  Ported from theorem
+       "ArithmeticFunction.moebius__ne__zero__iff__eq__or" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.Moebius).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mune0or $p |- ( A e. NN -> ( ( mmu ` A ) =/= 0 <-> ( ( mmu ` A ) = 1 \/
+        ( mmu ` A ) = -u 1 ) ) ) $=
+      ( cn wcel cmu cfv cc0 wne c1 wceq cneg wo wn neneq w3o mu3or 3orass sylib
+      ord neeq1 mpbiri syl5 wi ax-1ne0 neg1ne0 jaoi a1i impbid ) ABCZADEZFGZUIH
+      IZUIHJZIZKZUJUIFIZLUHUNUIFMUHUOUNUHUOUKUMNUOUNKAOUOUKUMPQRUAUNUJUBUHUKUJU
+      MUKUJHFGUCUIHFSTUMUJULFGUDUIULFSTUEUFUG $.
+  $}
+
+  ${
+    $d p A $.
+    $d p K $.
+    $( The von Mangoldt function does not change under a positive power.
+       Compare ~ vmappw .  Ported from theorem
+       "ArithmeticFunction.vonMangoldt__apply__pow" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    vmaexp $p |- ( ( A e. NN /\ K e. NN ) -> ( Lam ` ( A ^ K ) ) = ( Lam `
+        A ) ) $=
+      ( vp cn wcel wa cvma cfv cdvds wbr cprime crab chash c1 wceq cuni cc0 cif
+      clog simpr cexp co cv simpl nnnn0d nnexpcld eqid vmaval cz wb simpll nnzd
+      syl simplr prmdvdsexp rabbidva fveq2d eqeq1d unieqd ifbieq1d eqtrd eqtr4d
+      syl3anc ) ADEZBDEZFZABUAUBZGHZCUCZAIJZCKLZMHZNOZVKPZSHZQRZAGHZVFVHVIVGIJZ
+      CKLZMHZNOZVSPZSHZQRZVPVFVGDEVHWDOVFABVDVEUDZVFBVDVETUEUFVGVSCVSUGUHUMVFWA
+      VMWCVOQVFVTVLNVFVSVKMVFVRVJCKVFVIKEZFZWFAUIEVEVRVJUJVFWFTWGAVDVEWFUKULVDV
+      EWFUNAVIBUOVCUPZUQURVFWBVNSVFVSVKWHUSUQUTVAVFVDVQVPOWEAVKCVKUGUHUMVB $.
+  $}
+
+  ${
+    $d A k p $.
+    $( The von Mangoldt function is positive exactly at prime powers.
+       Compare ~ isppw2 and ~ vmage0 .  Ported from theorem
+       "ArithmeticFunction.vonMangoldt__pos__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    vmagt0 $p |- ( A e. NN -> ( 0 < ( Lam ` A ) <-> E. p e. Prime E. k e.
+        NN A = ( p ^ k ) ) ) $=
+      ( cn wcel cvma cfv cc0 wne clt wbr cv cexp co wceq wrex cprime cr cle wb
+      vmacl vmage0 ne0gt0 syl2anc isppw2 bitr3d ) ADEZAFGZHIZHUHJKZACLBLMNOBDPC
+      QPUGUHREHUHSKUIUJTAUAAUBUHUCUDABCUEUF $.
+  $}
+
+  ${
+    $d A k p $.
+    $( The von Mangoldt function vanishes exactly away from prime powers.
+       Compare ~ isppw2 .  Ported from theorem
+       "ArithmeticFunction.vonMangoldt__eq__zero__iff" in Lean's Mathlib
+       (Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    vmaeq0 $p |- ( A e. NN -> ( ( Lam ` A ) = 0 <-> -. E. p e. Prime E. k
+        e. NN A = ( p ^ k ) ) ) $=
+      ( cvma cfv cc0 wceq wne wn cn wcel cv cexp wrex cprime nne isppw2 bitr3id
+      co notbid ) ADEZFGUAFHZIAJKZACLBLMSGBJNCONZIUAFPUCUBUDABCQTR $.
+  $}
+
+  ${
+    $( The first Chebyshev function at ` 0 ` .  Compare ~ cht1 .  Ported
+       from theorem "Chebyshev.theta__zero" in Lean's Mathlib
+       (Mathlib.NumberTheory.Chebyshev).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cht0 $p |- ( theta ` 0 ) = 0 $=
+      ( cc0 ccht cfv wceq c2 clt wbr 2pos cr wcel wb 0re chteq0 ax-mp mpbir ) A
+      BCADZAEFGZHAIJPQKLAMNO $.
+  $}
+
+  ${
+    $( The second Chebyshev function at ` 0 ` .  Compare ~ chp1 .  Ported
+       from theorem "Chebyshev.psi__zero" in Lean's Mathlib
+       (Mathlib.NumberTheory.Chebyshev).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chp0 $p |- ( psi ` 0 ) = 0 $=
+      ( cc0 cchp cfv wceq c2 clt wbr 2pos cr wcel wb 0re chpeq0 ax-mp mpbir ) A
+      BCADZAEFGZHAIJPQKLAMNO $.
+  $}
+
+  ${
+    $( The prime counting function at ` 0 ` .  Compare ~ ppi1 .  Ported from
+       theorem "Nat.primeCounting__zero" in Lean's Mathlib
+       (Mathlib.NumberTheory.PrimeCounting).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ppi0 $p |- ( ppi ` 0 ) = 0 $=
+      ( cc0 cppi cfv wceq c2 clt wbr 2pos cr wcel wb 0re ppieq0 ax-mp mpbir ) A
+      BCADZAEFGZHAIJPQKLAMNO $.
+  $}
+
+  ${
+    $( The first Chebyshev function vanishes at arguments at most ` 1 ` .
+       Compare ~ chteq0 .  Ported from theorem
+       "Chebyshev.theta__eq__zero__of__le__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.Chebyshev).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chtle1 $p |- ( ( A e. RR /\ A <_ 1 ) -> ( theta ` A ) = 0 ) $=
+      ( cr wcel c1 cle wbr wa ccht cfv cc0 wceq c2 clt simpl 1re a1i simpr 1lt2
+      2re lelttrd wb chteq0 syl mpbird ) ABCZADEFZGZAHIJKZALMFZUGADLUEUFNZDBCUG
+      OPLBCUGSPUEUFQDLMFUGRPTUGUEUHUIUAUJAUBUCUD $.
+  $}
+
+  ${
+    $( The second Chebyshev function vanishes at arguments at most ` 1 ` .
+       Compare ~ chpeq0 .  Ported from theorem
+       "Chebyshev.psi__eq__zero__of__le__one" in Lean's Mathlib
+       (Mathlib.NumberTheory.Chebyshev).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    chple1 $p |- ( ( A e. RR /\ A <_ 1 ) -> ( psi ` A ) = 0 ) $=
+      ( cr wcel c1 cle wbr wa cchp cfv cc0 wceq c2 clt simpl 1re a1i simpr 1lt2
+      2re lelttrd wb chpeq0 syl mpbird ) ABCZADEFZGZAHIJKZALMFZUGADLUEUFNZDBCUG
+      OPLBCUGSPUEUFQDLMFUGRPTUGUEUHUIUAUJAUBUCUD $.
+  $}
+
+  ${
     $d n x A $.  $d k n x y N $.
     $( Show the stronger statement ` log ( x ! ) = x log x - x + O ( log x ) `
        alluded to in ~ logfacrlim .  (Contributed by Mario Carneiro,

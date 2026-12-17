@@ -76,8 +76,8 @@ used; do not run metamath.exe, mmverify.py or other verifiers (they are slow
 on this database). This replaces every instruction above or in `GUIDE.md`
 that mentions three verifiers, `verify markup` or `mmverify`.
 
-- `tools/port/finish.sh label1 label2 ...` now compresses the proofs with
-  `tools/port/compress.py` (seconds, any proof size) and runs
+- `tools/port/finish label1 label2 ...` now compresses the proofs with
+  `tools/port/compress` (seconds, any proof size) and runs
   `./forematics` on the whole work file; success ends with
   "ALL CHECKS PASSED". It also fails on new lines over 79 characters.
 - To check a block quickly while developing:
@@ -87,3 +87,20 @@ that mentions three verifiers, `verify markup` or `mmverify`.
 - Without the markup check, take care yourself that comments follow the
   set.mm conventions (ASCII, `~ label` references to existing labels,
   math tokens in backquotes separated by spaces).
+
+## Tools are Nim programs (since 17-Dec-2026)
+
+`compress`, `finish`, `merge` and `defs` are Nim programs in `tools/port/`
+(`compress.nim`, `finish.nim`, `merge.nim`, `defs.nim`, shared code in
+`common.nim`). Build them once with `nimble porttools`; the binaries land
+next to the sources and are ignored by git. There are no shell scripts any
+more: `finish.sh`, `merge.sh`, `merge_built.sh`, `defs_apply.sh`,
+`setup.sh` and `compress.py` are gone.
+
+- Worker: `WORK=dir SRC=dir/base.mm tools/port/finish label1 label2 ...`
+- Coordinator: `tools/port/merge build anchor module "message"` rebuilds a
+  worksheet module against the current database;
+  `tools/port/merge built anchor workdir module "message"` takes the block
+  a work folder's `set.mm` adds to its `base.mm`. Definitions:
+  `tools/port/defs generator.py "message"`.
+- `STOP` and `MARKUP` are no longer used.

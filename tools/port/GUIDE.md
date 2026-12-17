@@ -1,12 +1,12 @@
 # Porting Lean Mathlib theorems into set.mm
 
-Paths are relative to the repository root. Run `sh tools/port/setup.sh` once to
-fetch and build the outside verifiers into `/tmp/mmcheck` (set `MMCHECK` to use
-another folder) and build `./forematics` with `nimble build -d:release`.
+Paths are relative to the repository root. Build the verifier with
+`nimble build -d:release` and the porting tools with `nimble porttools`.
+Only the Nim verifier `./forematics` is used.
 
 Goal: add theorems that Lean's Mathlib has and `mm/set.mm`
 (a Metamath database, about 52 MB) lacks. You write short worksheets, the tools
-expand them into full Metamath proofs and run three verifiers.
+expand them into full Metamath proofs and run the verifier.
 
 ## Files (read these, they are short)
 
@@ -19,7 +19,7 @@ expand them into full Metamath proofs and run three verifiers.
   worksheets for groups. `agent_ring.py`, `agent_mnd.py`, `agent_ogrp.py`: earlier
   workers' modules for rings, monoids (with group multiples) and ordered groups. `theorems15.py`, `theorems17.py`: posets and total
   orders, with bound variables. Copy their style.
-- `build.py`, `show.py`, `finish.sh`: the pipeline, described below.
+- `build.py`, `show.py`, `finish`: the pipeline, described below.
 
 ## Worksheet format
 
@@ -61,17 +61,15 @@ tokens in a formula must be separated by spaces, exactly as in set.mm.
    being merged. So take one snapshot at the start,
    `cp mm/set.mm /tmp/mmcheck/w-<yourname>/base.mm`,
    and put `SRC=/tmp/mmcheck/w-<yourname>/base.mm` in front of every `show.py`,
-   `build.py` and `finish.sh` command below, and grep that snapshot, not the
+   `build.py` and `finish` command below, and grep that snapshot, not the
    repo file.
 4. Build: `WORK=/tmp/mmcheck/w-<yourname> python3 -I tools/port/build.py <anchor> agent_<yourname> > /dev/null`
    Errors name the failing step and show what did not match. Fix and repeat.
-5. Verify: `WORK=/tmp/mmcheck/w-<yourname> STOP=<next label> MARKUP='<prefix>*' tools/port/finish.sh label1 label2 ...`
-   `STOP` is the label of the first `$p` theorem after the anchor block in the
-   original file. `MARKUP` is a label pattern covering your new labels. Pass
-   every new label. Success looks like: "All proofs in the database were
-   verified", "No errors were found", "mmverify correct proofs: N" with N equal
-   to your theorem count, and both "forematics ok" lines. Any `LONG` line or
-   markup warning must be fixed.
+5. Verify: `WORK=/tmp/mmcheck/w-<yourname> SRC=/tmp/mmcheck/w-<yourname>/base.mm tools/port/finish label1 label2 ...`
+   Pass every new label. It compresses the proofs and runs the Nim verifier
+   `./forematics` on the whole work file. Success ends with
+   "ALL CHECKS PASSED for N theorems". New lines over 79 characters fail.
+   Build the tools once with `nimble porttools`.
 
 ## Proofs by induction
 
@@ -109,7 +107,7 @@ helpers `render`, `has`, `eqsteps`, `subst`, `induct` and `dvs`.
 
 ## Report back
 
-Give: the module path, the anchor, the `STOP` label, the `MARKUP` pattern, the
-exact `finish.sh` output of your last run, a table of label, Mathlib name, Mathlib
+Give: the module path, the anchor, the final `finish` output, the
+exact `finish` output of your last run, a table of label, Mathlib name, Mathlib
 module and one-line statement, and a list of candidates you dropped and why.
 Put that last list into `tools/port/SKIPPED.md` as well, in the same table style.

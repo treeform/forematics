@@ -613911,6 +613911,2387 @@ $)
       VLVLVPVQ $.
   $}
 
+  ${
+    $d p W $.
+    pamnoltasym.b $e |- B = ( Base ` W ) $.
+    pamnoltasym.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltasym.l $e |- .< = ( lt ` W ) $.
+    pamnoltasym.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltasym.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the order is
+       asymmetric.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoltasym $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> -. Y .< X
+        ) ) $=
+      ( wcel w3a wbr wn wa simpr adantr jca cv cmodn cpamn wral wi csrg simp1
+      syl srg0cl simp2 simp3 3jca pamnmlttr syl2anc mpd pamnmltirr pm2.65da ex
+      ) AEBNZFBNZOZEFCPZFECPZQVBVCRZVDEECPZVEVDRZVCVDRZVFVGVCVDVEVCVDVBVCSTVEVD
+      SUAVGGBNZDHUBUCPHUDUEZRZUTVAUTOVHVFUFVGVIVJVGDUGNZVIVGAVLVEAVDVBAVCAUTVAU
+      HTTZLUIBDGIJUJUIVGAVJVMMUIUAZVGUTVAUTVEUTVDVBUTVCAUTVAUKTTZVEVAVDVBVAVCAU
+      TVAULTTVOUMBCDEFGEHIJKUNUOUPVGVKUTVFQVNVOBCDEGHIJKUQUOURUS $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltnsym.b $e |- B = ( Base ` W ) $.
+    pamnoltnsym.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltnsym.l $e |- .< = ( lt ` W ) $.
+    pamnoltnsym.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltnsym.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, two elements
+       are not below each other.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoltnsym $p |- ( ( ph /\ X e. B /\ Y e. B ) -> -. ( X .< Y /\ Y .< X
+        ) ) $=
+      ( wcel w3a wbr wn wi wa simp1 simp2 simp3 pamnoltasym syl3anc imnan sylib
+      ) AEBNZFBNZOZEFCPZFECPZQRZUJUKSQUIAUGUHULAUGUHTAUGUHUAAUGUHUBABCDEFGHIJKL
+      MUCUDUJUKUEUF $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltne.b $e |- B = ( Base ` W ) $.
+    pamnoltne.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltne.l $e |- .< = ( lt ` W ) $.
+    pamnoltne.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltne.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       below another one is different from it.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltne $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> X =/= Y ) )
+        $=
+      ( wcel w3a wbr wne wa wceq simpr adantr breqtrrd cv cmodn cpamn wral wn
+      csrg simp1 syl srg0cl jca simp2 pamnmltirr syl2anc pm2.65da neqned ex ) A
+      EBNZFBNZOZEFCPZEFQVAVBRZEFVCEFSZEECPZVCVDRZEFECVCVBVDVAVBTUAVCVDTUBVFGBNZ
+      DHUCUDPHUEUFZRUSVEUGVFVGVHVFDUHNZVGVFAVIVCAVDVAAVBAUSUTUIUAUAZLUJBDGIJUKU
+      JVFAVHVJMUJULVCUSVDVAUSVBAUSUTUMUAUABCDEGHIJKUNUOUPUQUR $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolttri3or.b $e |- B = ( Base ` W ) $.
+    pamnolttri3or.z $e |- .0. = ( 0g ` W ) $.
+    pamnolttri3or.l $e |- .< = ( lt ` W ) $.
+    pamnolttri3or.s $e |- ( ph -> W e. SRing ) $.
+    pamnolttri3or.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, of two elements
+       one is below the other or they are equal.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolttri3or $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y \/ Y .< X
+        \/ X = Y ) ) $=
+      ( wcel w3a wbr wceq wo w3o cv cmodn cpamn wral wa csrg simp1 syl srg0cl
+      jca simp2 simp3 pamnmlttri syl2anc orcom orbi2i 3orass bitr4i sylib ) AEB
+      NZFBNZOZEFCPZEFQZFECPZRZRZVBVDVCSZVAGBNZDHTUAPHUBUCZUDUSUTUDVFVAVHVIVADUE
+      NZVHVAAVJAUSUTUFZLUGBDGIJUHUGVAAVIVKMUGUIVAUSUTAUSUTUJAUSUTUKUIBCDEFGHIJK
+      ULUMVFVBVDVCRZRVGVEVLVBVCVDUNUOVBVDVCUPUQUR $.
+  $}
+
+  ${
+    $d p W $.
+    pamnonlt.b $e |- B = ( Base ` W ) $.
+    pamnonlt.z $e |- .0. = ( 0g ` W ) $.
+    pamnonlt.l $e |- .< = ( lt ` W ) $.
+    pamnonlt.s $e |- ( ph -> W e. SRing ) $.
+    pamnonlt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       not below another one exactly when it is above it or equal to it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnonlt $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( -. X .< Y <-> ( Y .< X
+        \/ Y = X ) ) ) $=
+      ( wcel w3a wbr wn wceq wo wa simpr adantr pm2.21dd eqcomd olcd orcd
+      mpjaodan cv cmodn cpamn wral csrg simp1 syl srg0cl jca simp2 simp3
+      pamnmlttri syl2anc wi pamnoltasym syl3anc mpd pamnmltirr breq2d mtbird
+      impbida ) AEBNZFBNZOZEFCPZQZFECPZFERZSZVKVMTZVLVPEFRZVNSZVQVLTVLVPVQVLUAV
+      QVMVLVKVMUAUBUCVQVSTZVRVPVNVTVRTZVOVNWAEFVTVRUAUDUEVTVNTVNVOVTVNUAUFVQVSU
+      AUGVQGBNZDHUHUIPHUJUKZTZVIVJTVLVSSVQWBWCVQDULNZWBVQAWEVKAVMAVIVJUMZUBZLUN
+      BDGIJUOZUNVQAWCWGMUNUPVQVIVJVKVIVMAVIVJUQZUBVKVJVMAVIVJURZUBUPBCDEFGHIJKU
+      SUTUGVKVPTZVNVMVOWKVNTZVNVMWKVNUAWLAVJVIVNVMVAWKAVNVKAVPWFUBZUBWKVJVNVKVJ
+      VPWJUBUBWKVIVNVKVIVPWIUBZUBABCDFEGHIJKLMVBVCVDWKVOTZVLEECPZWOWDVIWPQWOWBW
+      CWOWEWBWOAWEWKAVOWMUBZLUNWHUNWOAWCWQMUNUPWKVIVOWNUBBCDEGHIJKVEUTWOFEECWKV
+      OUAVFVGVKVPUAUGVH $.
+  $}
+
+  ${
+    $d p W $.
+    pamnonle.b $e |- B = ( Base ` W ) $.
+    pamnonle.z $e |- .0. = ( 0g ` W ) $.
+    pamnonle.l $e |- .< = ( lt ` W ) $.
+    pamnonle.s $e |- ( ph -> W e. SRing ) $.
+    pamnonle.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       not below or equal to another one exactly when it is above it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnonle $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( -. ( X .< Y \/ X = Y )
+        <-> Y .< X ) ) $=
+      ( wcel w3a wbr wceq wo wn wb simp1 simp3 simp2 pamnonlt syl3anc con1bid )
+      AEBNZFBNZOZFECPZEFCPEFQRZUIAUHUGUJSUKTAUGUHUAAUGUHUBAUGUHUCABCDFEGHIJKLMU
+      DUEUF $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolttri2.b $e |- B = ( Base ` W ) $.
+    pamnolttri2.z $e |- .0. = ( 0g ` W ) $.
+    pamnolttri2.l $e |- .< = ( lt ` W ) $.
+    pamnolttri2.s $e |- ( ph -> W e. SRing ) $.
+    pamnolttri2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, two elements
+       are different exactly when one of them is below the other.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolttri2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X =/= Y <-> ( X .<
+        Y \/ Y .< X ) ) ) $=
+      ( wcel w3a wne wbr wo wa wceq simpr orcd adantr neneqd pm2.21dd olcd
+      mpjaodan cv cmodn cpamn wral csrg simp1 syl srg0cl jca simp2 simp3
+      pamnmlttri syl2anc wi pamnoltne syl3anc mpd necomd impbida ) AEBNZFBNZOZE
+      FPZEFCQZFECQZRZVIVJSZVKVMEFTZVLRZVNVKSVKVLVNVKUAUBVNVPSZVOVMVLVQVOSZVOVMV
+      QVOUAVREFVQVJVOVNVJVPVIVJUAUCUCUDUEVQVLSVLVKVQVLUAUFVNVPUAUGVNGBNZDHUHUIQ
+      HUJUKZSVGVHSVKVPRVNVSVTVNDULNZVSVNAWAVIAVJAVGVHUMZUCZLUNBDGIJUOUNVNAVTWCM
+      UNUPVNVGVHVIVGVJAVGVHUQZUCVIVHVJAVGVHURZUCUPBCDEFGHIJKUSUTUGVIVMSZVKVJVLW
+      FVKSZVKVJWFVKUAWGAVGVHVKVJVAWFAVKVIAVMWBUCZUCWFVGVKVIVGVMWDUCZUCWFVHVKVIV
+      HVMWEUCZUCABCDEFGHIJKLMVBVCVDWFVLSZFEWKVLFEPZWFVLUAWKAVHVGVLWLVAWFAVLWHUC
+      WFVHVLWJUCWFVGVLWIUCABCDFEGHIJKLMVBVCVDVEVIVMUAUGVF $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolttri4.b $e |- B = ( Base ` W ) $.
+    pamnolttri4.z $e |- .0. = ( 0g ` W ) $.
+    pamnolttri4.l $e |- .< = ( lt ` W ) $.
+    pamnolttri4.s $e |- ( ph -> W e. SRing ) $.
+    pamnolttri4.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, two elements
+       are equal exactly when neither is below the other.  With ~ pamnolttri3or
+       , ~ pamnoltasym and ~ pamnoltne , exactly one of ` X .< Y ` , ` X = Y `
+       and ` Y .< X ` holds.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnolttri4 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X = Y <-> ( -. X .<
+        Y /\ -. Y .< X ) ) ) $=
+      ( wcel w3a wne wn wbr wo wceq wa wb simp1 simp2 simp3 pamnolttri2 syl3anc
+      notbid nne a1i ioran 3bitr3d ) AEBNZFBNZOZEFPZQZEFCRZFECRZSZQZEFTZURQUSQU
+      AZUOUPUTUOAUMUNUPUTUBAUMUNUCAUMUNUDAUMUNUEABCDEFGHIJKLMUFUGUHUQVBUBUOEFUI
+      UJVAVCUBUOURUSUKUJUL $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoleid.b $e |- B = ( Base ` W ) $.
+    pamnoleid.l $e |- .< = ( lt ` W ) $.
+    pamnoleid.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleid.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       is reflexive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoleid $p |- ( ( ph /\ X e. B ) -> ( X .< X \/ X = X ) ) $=
+      ( wcel wa wceq wbr eqidd olcd ) AEBKLZEEMEECNQEOP $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolttr.b $e |- B = ( Base ` W ) $.
+    pamnolttr.z $e |- .0. = ( 0g ` W ) $.
+    pamnolttr.l $e |- .< = ( lt ` W ) $.
+    pamnolttr.s $e |- ( ph -> W e. SRing ) $.
+    pamnolttr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the order is
+       transitive.  Ported from theorem "lt__trans" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolttr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .<
+        Y /\ Y .< Z ) -> X .< Z ) ) $=
+      ( wcel w3a wa cv cmodn wbr cpamn wral wi csrg simpl syl srg0cl jca simpr
+      pamnmlttr syl2anc ) AEBOFBOHBOPZQZGBOZDIRSTIUAUBZQULEFCTFHCTQEHCTUCUMUNUO
+      UMDUDOZUNUMAUPAULUEZMUFBDGJKUGUFUMAUOUQNUFUHAULUIBCDEFGHIJKLUJUK $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltletr.b $e |- B = ( Base ` W ) $.
+    pamnoltletr.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltletr.l $e |- .< = ( lt ` W ) $.
+    pamnoltletr.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltletr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, below followed
+       by less or equal gives below.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pamnoltletr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .< Y /\ ( Y .< Z \/ Y = Z ) ) -> X .< Z ) ) $=
+      ( wcel w3a wa wbr wceq wo simpr simpld adantr jca cv cmodn cpamn wral wi
+      csrg simpl syl srg0cl pamnmlttr syl2anc mpd breqtrd simprd mpjaodan ex )
+      AEBOFBOHBOPZQZEFCRZFHCRZFHSZTZQZEHCRZVBVGQZVDVHVEVIVDQZVCVDQZVHVJVCVDVIVC
+      VDVIVCVFVBVGUAZUBZUCVIVDUAUDVJGBOZDIUEUFRIUGUHZQVAVKVHUIVJVNVOVJDUJOZVNVJ
+      AVPVIAVDVBAVGAVAUKUCUCZMULBDGJKUMULVJAVOVQNULUDVIVAVDVBVAVGAVAUAUCUCBCDEF
+      GHIJKLUNUOUPVIVEQEFHCVIVCVEVMUCVIVEUAUQVIVCVFVLURUSUT $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolelttr.b $e |- B = ( Base ` W ) $.
+    pamnolelttr.z $e |- .0. = ( 0g ` W ) $.
+    pamnolelttr.l $e |- .< = ( lt ` W ) $.
+    pamnolelttr.s $e |- ( ph -> W e. SRing ) $.
+    pamnolelttr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       followed by below gives below.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pamnolelttr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( ( X
+        .< Y \/ X = Y ) /\ Y .< Z ) -> X .< Z ) ) $=
+      ( wcel w3a wa wbr wceq wo simpr simprd adantr jca cv cmodn cpamn wral wi
+      csrg simpl syl srg0cl pamnmlttr syl2anc mpd eqbrtrd simpld mpjaodan ex )
+      AEBOFBOHBOPZQZEFCRZEFSZTZFHCRZQZEHCRZVBVGQZVCVHVDVIVCQZVCVFQZVHVJVCVFVIVC
+      UAVIVFVCVIVEVFVBVGUAZUBZUCUDVJGBOZDIUEUFRIUGUHZQVAVKVHUIVJVNVOVJDUJOZVNVJ
+      AVPVIAVCVBAVGAVAUKUCUCZMULBDGJKUMULVJAVOVQNULUDVIVAVCVBVAVGAVAUAUCUCBCDEF
+      GHIJKLUNUOUPVIVDQEFHCVIVDUAVIVFVDVMUCUQVIVEVFVLURUSUT $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoletr.b $e |- B = ( Base ` W ) $.
+    pamnoletr.z $e |- .0. = ( 0g ` W ) $.
+    pamnoletr.l $e |- .< = ( lt ` W ) $.
+    pamnoletr.s $e |- ( ph -> W e. SRing ) $.
+    pamnoletr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       is transitive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoletr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( ( X
+        .< Y \/ X = Y ) /\ ( Y .< Z \/ Y = Z ) ) -> ( X .< Z \/ X = Z ) ) ) $=
+      ( wcel w3a wa wbr wceq wo simpr simprd adantr jca wi simpl pamnoltletr
+      syl2anc mpd orcd eqidd breq12d eqeq12d orbi12d mpbird simpld mpjaodan ex
+      ) AEBOFBOHBOPZQZEFCRZEFSZTZFHCRZFHSZTZQZEHCRZEHSZTZUTVGQZVAVJVBVKVAQZVHVI
+      VLVAVFQZVHVLVAVFVKVAUAVKVFVAVKVCVFUTVGUAZUBZUCUDVLAUSVMVHUEVKAVAUTAVGAUSU
+      FUCUCVKUSVAUTUSVGAUSUAUCUCABCDEFGHIJKLMNUGUHUIUJVKVBQZVJVFVKVFVBVOUCVPVHV
+      DVIVEVPEFHHCVKVBUAZVPHUKZULVPEFHHVQVRUMUNUOVKVCVFVNUPUQUR $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoleasym.b $e |- B = ( Base ` W ) $.
+    pamnoleasym.z $e |- .0. = ( 0g ` W ) $.
+    pamnoleasym.l $e |- .< = ( lt ` W ) $.
+    pamnoleasym.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleasym.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       is antisymmetric.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoleasym $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( ( X .< Y \/ X = Y
+        ) /\ ( Y .< X \/ Y = X ) ) -> X = Y ) ) $=
+      ( wcel w3a wbr wceq wo wa simpr simprd adantr wn wb simp1 simp3 simp2
+      pamnonle syl3anc mpbird pm2.21dd simpld mpjaodan ex ) AEBNZFBNZOZEFCPZEFQ
+      ZRZFECPFEQRZSZUSUQVBSZURUSUSVCURSZVAUSVCVAURVCUTVAUQVBTZUAUBVDVAUCZURVCUR
+      TVDAUPUOVFURUDVCAURUQAVBAUOUPUEUBUBVCUPURUQUPVBAUOUPUFUBUBVCUOURUQUOVBAUO
+      UPUGUBUBABCDFEGHIJKLMUHUIUJUKVCUSTVCUTVAVEULUMUN $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoletri.b $e |- B = ( Base ` W ) $.
+    pamnoletri.z $e |- .0. = ( 0g ` W ) $.
+    pamnoletri.l $e |- .< = ( lt ` W ) $.
+    pamnoletri.s $e |- ( ph -> W e. SRing ) $.
+    pamnoletri.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       is total.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnoletri $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .< Y \/ X = Y )
+        \/ ( Y .< X \/ Y = X ) ) ) $=
+      ( wcel w3a wbr wceq wo wa simpr orcd olcd mpjaodan cv cmodn cpamn wral
+      csrg simp1 syl srg0cl jca simp2 simp3 pamnmlttri syl2anc ) AEBNZFBNZOZEFC
+      PZUTEFQZRZFECPZFEQZRZRZVAVCRZUSUTSZVBVEVHUTVAUSUTTUAUAUSVGSZVAVFVCVIVASZV
+      BVEVJVAUTVIVATUBUAVIVCSZVEVBVKVCVDVIVCTUAUBUSVGTUCUSGBNZDHUDUEPHUFUGZSUQU
+      RSUTVGRUSVLVMUSDUHNZVLUSAVNAUQURUIZLUJBDGIJUKUJUSAVMVOMUJULUSUQURAUQURUMA
+      UQURUNULBCDEFGHIJKUOUPUC $.
+  $}
+
+  ${
+    $d p W $.
+    pamno0le.b $e |- B = ( Base ` W ) $.
+    pamno0le.z $e |- .0. = ( 0g ` W ) $.
+    pamno0le.l $e |- .< = ( lt ` W ) $.
+    pamno0le.s $e |- ( ph -> W e. SRing ) $.
+    pamno0le.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, zero is less
+       than or equal to every element.  Ported from theorem "zero__le" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamno0le $p |- ( ( ph /\ X e. B ) -> ( .0. .< X \/ .0. = X ) ) $=
+      ( wcel wa cv cmodn wbr cpamn wral wceq wo csrg simpl syl srg0cl jca simpr
+      pamnm0le syl2anc ) AEBMZNZFBMZDGOPQGRSZNUJFECQFETUAUKULUMUKDUBMZULUKAUNAU
+      JUCZKUDBDFHIUEUDUKAUMUOLUDUFAUJUGBCDEFGHIJUHUI $.
+  $}
+
+  ${
+    $d p W $.
+    pamnole0.b $e |- B = ( Base ` W ) $.
+    pamnole0.z $e |- .0. = ( 0g ` W ) $.
+    pamnole0.l $e |- .< = ( lt ` W ) $.
+    pamnole0.s $e |- ( ph -> W e. SRing ) $.
+    pamnole0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the only
+       element less than or equal to zero is zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnole0 $p |- ( ( ph /\ X e. B ) -> ( ( X .< .0. \/ X = .0. ) <-> X =
+        .0. ) ) $=
+      ( wcel wa wbr wceq wo simpr wn simpl adantr pamnrnlt0 syl2anc pm2.21dd
+      mpjaodan olcd impbida ) AEBMZNZEFCOZEFPZQZUKUIULNZUJUKUKUMUJNZUJUKUMUJRUN
+      AUHUJSUMAUJUIAULAUHTUAUAUMUHUJUIUHULAUHRUAUAABCDEFGHIJKLUBUCUDUMUKRUIULRU
+      EUIUKNUKUJUIUKRUFUG $.
+  $}
+
+  ${
+    $d p W $.
+    pamno0lt.b $e |- B = ( Base ` W ) $.
+    pamno0lt.z $e |- .0. = ( 0g ` W ) $.
+    pamno0lt.l $e |- .< = ( lt ` W ) $.
+    pamno0lt.s $e |- ( ph -> W e. SRing ) $.
+    pamno0lt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       above zero exactly when it is not zero.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamno0lt $p |- ( ( ph /\ X e. B ) -> ( .0. .< X <-> X =/= .0. ) ) $=
+      ( wcel wa wbr wne simpr wi simpl adantr csrg syl srg0cl pamnoltne syl3anc
+      mpd necomd wceq eqcomd neneqd pm2.21dd cv cmodn cpamn wral wo jca
+      pamnm0le syl2anc mpjaodan impbida ) AEBMZNZFECOZEFPZVCVDNZFEVFVDFEPZVCVDQ
+      VFAFBMZVBVDVGRVCAVDAVBSZTZVFDUAMZVHVFAVKVJKUBBDFHIUCZUBVCVBVDAVBQZTABCDFE
+      FGHIJKLUDUEUFUGVCVENZVDVDFEUHZVNVDQVNVONZEFUHVDVPFEVNVOQUIVPEFVNVEVOVCVEQ
+      TUJUKVNVHDGULUMOGUNUOZNVBVDVOUPVNVHVQVNVKVHVNAVKVCAVEVITZKUBVLUBVNAVQVRLU
+      BUQVCVBVEVMTBCDEFGHIJURUSUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltadd1.b $e |- B = ( Base ` W ) $.
+    pamnoltadd1.p $e |- .+ = ( +g ` W ) $.
+    pamnoltadd1.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltadd1.l $e |- .< = ( lt ` W ) $.
+    pamnoltadd1.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltadd1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the right keeps the order.  Ported from theorem
+       "add__lt__add" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltadd1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<
+        Y -> ( X .+ Z ) .< ( Y .+ Z ) ) ) $=
+      ( wcel w3a wa cv cmodn wbr cpamn wral co wi csrg simpl syl srg0cl jca
+      simpr pamnmaddlt syl2anc ) AFBQGBQIBQRZSZHBQZEJTUAUBJUCUDZSUOFGDUBFICUEGI
+      CUEDUBUFUPUQURUPEUGQZUQUPAUSAUOUHZOUIBEHKMUJUIUPAURUTPUIUKAUOULBCDEFGHIJK
+      LMNUMUN $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltadd2.b $e |- B = ( Base ` W ) $.
+    pamnoltadd2.p $e |- .+ = ( +g ` W ) $.
+    pamnoltadd2.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltadd2.l $e |- .< = ( lt ` W ) $.
+    pamnoltadd2.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltadd2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the left keeps the order.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltadd2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<
+        Y -> ( Z .+ X ) .< ( Z .+ Y ) ) ) $=
+      ( wcel w3a wa wbr co cv cmodn cpamn wral wi csrg simpl syl srg0cl jca
+      simpr pamnmaddlt syl2anc wceq simp1d simp3d pamnmaddcom simp2d breq12d
+      sylibd ) AFBQZGBQZIBQZRZSZFGDTZFICUAZGICUAZDTZIFCUAZIGCUAZDTVFHBQZEJUBUCT
+      JUDUEZSZVEVGVJUFVFVMVNVFEUGQZVMVFAVPAVEUHZOUIBEHKMUJUIVFAVNVQPUIUKZAVEULZ
+      BCDEFGHIJKLMNUMUNVFVHVKVIVLDVFVOVBVDSVHVKUOVRVFVBVDVFVBVCVDVSUPVFVBVCVDVS
+      UQZUKBCEFIHJKLMURUNVFVOVCVDSVIVLUOVRVFVCVDVFVBVCVDVSUSVTUKBCEGIHJKLMURUNU
+      TVA $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoleadd1.b $e |- B = ( Base ` W ) $.
+    pamnoleadd1.p $e |- .+ = ( +g ` W ) $.
+    pamnoleadd1.z $e |- .0. = ( 0g ` W ) $.
+    pamnoleadd1.l $e |- .< = ( lt ` W ) $.
+    pamnoleadd1.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleadd1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the right keeps less or equal.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoleadd1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .< Y \/ X = Y ) -> ( ( X .+ Z ) .< ( Y .+ Z ) \/ ( X .+ Z ) = ( Y .+ Z
+        ) ) ) ) $=
+      ( wcel w3a wa wbr wceq wo co simpr wi simpl adantr pamnoltadd1 syl2anc
+      mpd orcd oveq1d olcd mpjaodan ex ) AFBQGBQIBQRZSZFGDTZFGUAZUBZFICUCZGICUC
+      ZDTZVAVBUAZUBZUQUTSZURVEUSVFURSZVCVDVGURVCVFURUDVGAUPURVCUEVFAURUQAUTAUPU
+      FUGUGVFUPURUQUPUTAUPUDUGUGABCDEFGHIJKLMNOPUHUIUJUKVFUSSZVDVCVHFGICVFUSUDU
+      LUMUQUTUDUNUO $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoleadd2.b $e |- B = ( Base ` W ) $.
+    pamnoleadd2.p $e |- .+ = ( +g ` W ) $.
+    pamnoleadd2.z $e |- .0. = ( 0g ` W ) $.
+    pamnoleadd2.l $e |- .< = ( lt ` W ) $.
+    pamnoleadd2.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleadd2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the left keeps less or equal.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoleadd2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .< Y \/ X = Y ) -> ( ( Z .+ X ) .< ( Z .+ Y ) \/ ( Z .+ X ) = ( Z .+ Y
+        ) ) ) ) $=
+      ( wcel w3a wa wbr wceq wo co simpr wi simpl adantr pamnoltadd2 syl2anc
+      mpd orcd oveq2d olcd mpjaodan ex ) AFBQGBQIBQRZSZFGDTZFGUAZUBZIFCUCZIGCUC
+      ZDTZVAVBUAZUBZUQUTSZURVEUSVFURSZVCVDVGURVCVFURUDVGAUPURVCUEVFAURUQAUTAUPU
+      FUGUGVFUPURUQUPUTAUPUDUGUGABCDEFGHIJKLMNOPUHUIUJUKVFUSSZVDVCVHFGICVFUSUDU
+      LUMUQUTUDUNUO $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoaddcan1.b $e |- B = ( Base ` W ) $.
+    pamnoaddcan1.p $e |- .+ = ( +g ` W ) $.
+    pamnoaddcan1.z $e |- .0. = ( 0g ` W ) $.
+    pamnoaddcan1.l $e |- .< = ( lt ` W ) $.
+    pamnoaddcan1.s $e |- ( ph -> W e. SRing ) $.
+    pamnoaddcan1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, addition on the
+       right can be cancelled.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoaddcan1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .+ Z ) = ( Y .+ Z ) -> X = Y ) ) $=
+      ( wcel w3a wa co wceq wbr wo simpr adantr wi simpl pamnoltadd1 syl2anc
+      mpd eqbrtrrd cv cmodn cpamn wral wn csrg syl srg0cl jca cmnd srgmnd
+      simp2d simp3d mndcl syl3anc pamnmltirr pm2.21dd simp1d 3jca breqtrd
+      mpjaodan pamnmlttri ex ) AFBQZGBQZIBQZRZSZFICTZGICTZUAZFGUAZVSWBSZFGDUBZW
+      CWCGFDUBZUCZWDWESZWAWADUBZWCWHVTWAWADWDWBWEVSWBUDZUEWHWEVTWADUBZWDWEUDWHA
+      VRWEWKUFWDAWEVSAWBAVRUGUEZUEWDVRWEVSVRWBAVRUDZUEUEABCDEFGHIJKLMNOPUHUIUJU
+      KWHHBQZEJULUMUBJUNUOZSZWABQZWIUPZWDWPWEWDWNWOWDEUQQZWNWDAWSWLOURZBEHKMUSU
+      RWDAWOWLPURUTZUEWHEVAQZVPVQWQWHWSXBWDWSWEWTUEEVBZURWDVPWEVSVPWBVSVOVPVQWM
+      VCUEZUEWDVQWEVSVQWBVSVOVPVQWMVDUEZUEBCEGIKLVEZVFBDEWAHJKMNVGZUIVHWDWGSZWC
+      WCWFXHWCUDXHWFSZWIWCXIWAVTWADXIWFWAVTDUBZXHWFUDXIAVPVOVQRWFXJUFXHAWFWDAWG
+      WLUEUEXIVPVOVQXHVPWFWDVPWGXDUEUEZXHVOWFWDVOWGVSVOWBVSVOVPVQWMVIUEZUEUEXHV
+      QWFWDVQWGXEUEUEZVJABCDEGFHIJKLMNOPUHUIUJXHWBWFWDWBWGWJUEUEVKXIWPWQWRXHWPW
+      FWDWPWGXAUEUEXIXBVPVQWQXIWSXBXHWSWFWDWSWGWTUEUEXCURXKXMXFVFXGUIVHWDWGUDVL
+      WDWPVOVPSWEWGUCXAWDVOVPXLXDUTBDEFGHJKMNVMUIVLVN $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoaddcan2.b $e |- B = ( Base ` W ) $.
+    pamnoaddcan2.p $e |- .+ = ( +g ` W ) $.
+    pamnoaddcan2.z $e |- .0. = ( 0g ` W ) $.
+    pamnoaddcan2.l $e |- .< = ( lt ` W ) $.
+    pamnoaddcan2.s $e |- ( ph -> W e. SRing ) $.
+    pamnoaddcan2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, addition on the
+       left can be cancelled.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoaddcan2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( Z
+        .+ X ) = ( Z .+ Y ) -> X = Y ) ) $=
+      ( wcel w3a wa co wceq simpr cv cmodn wbr cpamn wral csrg simpl adantr syl
+      srg0cl jca simp3d simp1d pamnmaddcom syl2anc simp2d 3eqtr3d wi
+      pamnoaddcan1 mpd ex ) AFBQZGBQZIBQZRZSZIFCTZIGCTZUAZFGUAZVHVKSZFICTZGICTZ
+      UAZVLVMVIVJVNVOVHVKUBVMHBQZEJUCUDUEJUFUGZSZVFVDSVIVNUAVMVQVRVMEUHQZVQVMAV
+      TVHAVKAVGUIUJZOUKBEHKMULUKVMAVRWAPUKUMZVMVFVDVHVFVKVHVDVEVFAVGUBZUNUJZVHV
+      DVKVHVDVEVFWCUOUJUMBCEIFHJKLMUPUQVMVSVFVESVJVOUAWBVMVFVEWDVHVEVKVHVDVEVFW
+      CURUJUMBCEIGHJKLMUPUQUSVMAVGVPVLUTWAVHVGVKWCUJABCDEFGHIJKLMNOPVAUQVBVC $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltadd1b.b $e |- B = ( Base ` W ) $.
+    pamnoltadd1b.p $e |- .+ = ( +g ` W ) $.
+    pamnoltadd1b.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltadd1b.l $e |- .< = ( lt ` W ) $.
+    pamnoltadd1b.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltadd1b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the right neither creates nor destroys the order.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltadd1b $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .+ Z ) .< ( Y .+ Z ) <-> X .< Y ) ) $=
+      ( wcel w3a wa co wbr wceq wo wn simpr wb simpl adantr cmnd csrg syl
+      srgmnd simp2d simp3d mndcl syl3anc simp1d pamnonle mpbird wi 3jca
+      pamnoleadd1 syl2anc mtod mpbid pamnoltadd1 mpd impbida ) AFBQZGBQZIBQZRZS
+      ZFICTZGICTZDUAZFGDUAZVMVPSZGFDUAGFUBUCZUDZVQVRVSVOVNDUAVOVNUBUCZVRWAUDZVP
+      VMVPUEVRAVOBQZVNBQZWBVPUFVMAVPAVLUGZUHZVREUIQZVJVKWCVREUJQZWGVRAWHWFOUKEU
+      LUKZVMVJVPVMVIVJVKAVLUEZUMUHZVMVKVPVMVIVJVKWJUNUHZBCEGIKLUOUPVRWGVIVKWDWI
+      VMVIVPVMVIVJVKWJUQUHZWLBCEFIKLUOUPABDEVOVNHJKMNOPURUPUSVRAVJVIVKRVSWAUTWF
+      VRVJVIVKWKWMWLVAABCDEGFHIJKLMNOPVBVCVDVRAVJVIVTVQUFWFWKWMABDEGFHJKMNOPURU
+      PVEVMVQSZVQVPVMVQUEWNAVLVQVPUTVMAVQWEUHVMVLVQWJUHABCDEFGHIJKLMNOPVFVCVGVH
+      $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltadd2b.b $e |- B = ( Base ` W ) $.
+    pamnoltadd2b.p $e |- .+ = ( +g ` W ) $.
+    pamnoltadd2b.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltadd2b.l $e |- .< = ( lt ` W ) $.
+    pamnoltadd2b.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltadd2b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the left neither creates nor destroys the order.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltadd2b $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( Z
+        .+ X ) .< ( Z .+ Y ) <-> X .< Y ) ) $=
+      ( wcel w3a wa co wbr cv cmodn cpamn wral wceq csrg simpl syl srg0cl jca
+      simpr simp3d simp1d pamnmaddcom syl2anc simp2d breq12d wb pamnoltadd1b
+      bitrd ) AFBQZGBQZIBQZRZSZIFCTZIGCTZDUAFICTZGICTZDUAZFGDUAZVFVGVIVHVJDVFHB
+      QZEJUBUCUAJUDUEZSZVDVBSVGVIUFVFVMVNVFEUGQZVMVFAVPAVEUHZOUIBEHKMUJUIVFAVNV
+      QPUIUKZVFVDVBVFVBVCVDAVEULZUMZVFVBVCVDVSUNUKBCEIFHJKLMUOUPVFVOVDVCSVHVJUF
+      VRVFVDVCVTVFVBVCVDVSUQUKBCEIGHJKLMUOUPURVFAVEVKVLUSVQVSABCDEFGHIJKLMNOPUT
+      UPVA $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoleadd1b.b $e |- B = ( Base ` W ) $.
+    pamnoleadd1b.p $e |- .+ = ( +g ` W ) $.
+    pamnoleadd1b.z $e |- .0. = ( 0g ` W ) $.
+    pamnoleadd1b.l $e |- .< = ( lt ` W ) $.
+    pamnoleadd1b.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleadd1b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the right neither creates nor destroys less or equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoleadd1b $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( (
+        X .+ Z ) .< ( Y .+ Z ) \/ ( X .+ Z ) = ( Y .+ Z ) ) <-> ( X .< Y \/ X =
+        Y ) ) ) $=
+      ( wcel w3a wa co wbr wceq wo wn wb simpl cmnd csrg syl srgmnd simpr
+      simp1d simp3d mndcl syl3anc simp2d pamnonle 3jca pamnoltadd1b syl2anc
+      bitrd bitr4d con4bid ) AFBQZGBQZIBQZRZSZFICTZGICTZDUAVIVJUBUCZFGDUAFGUBUC
+      ZVHVKUDZGFDUAZVLUDZVHVMVJVIDUAZVNVHAVIBQZVJBQZVMVPUEAVGUFZVHEUGQZVDVFVQVH
+      EUHQZVTVHAWAVSOUIEUJUIZVHVDVEVFAVGUKZULZVHVDVEVFWCUMZBCEFIKLUNUOVHVTVEVFV
+      RWBVHVDVEVFWCUPZWEBCEGIKLUNUOABDEVIVJHJKMNOPUQUOVHAVEVDVFRVPVNUEVSVHVEVDV
+      FWFWDWEURABCDEGFHIJKLMNOPUSUTVAVHAVDVEVOVNUEVSWDWFABDEFGHJKMNOPUQUOVBVC
+      $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltaddb.b $e |- B = ( Base ` W ) $.
+    pamnoltaddb.p $e |- .+ = ( +g ` W ) $.
+    pamnoltaddb.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltaddb.l $e |- .< = ( lt ` W ) $.
+    pamnoltaddb.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltaddb.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding an
+       element makes an element larger exactly when the added element is above
+       zero.  See also ~ pamnrltadd .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pamnoltaddb $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< ( X .+ Y ) <->
+        .0. .< Y ) ) $=
+      ( wcel w3a co wbr cmnd wceq csrg simp1 syl srgmnd simp2 mndrid syl2anc
+      breq1d wb srg0cl simp3 3jca pamnoltadd2b bitr3d ) AFBPZGBPZQZFHCRZFGCRZDS
+      ZFUTDSHGDSZURUSFUTDURETPZUPUSFUAUREUBPZVCURAVDAUPUQUCZNUDZEUEUDAUPUQUFZBC
+      EFHJKLUGUHUIURAHBPZUQUPQVAVBUJVEURVHUQUPURVDVHVFBEHJLUKUDAUPUQULVGUMABCDE
+      HGHFIJKLMNOUNUHUO $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoleaddr.b $e |- B = ( Base ` W ) $.
+    pamnoleaddr.p $e |- .+ = ( +g ` W ) $.
+    pamnoleaddr.z $e |- .0. = ( 0g ` W ) $.
+    pamnoleaddr.l $e |- .< = ( lt ` W ) $.
+    pamnoleaddr.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleaddr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       less than or equal to its sum with any element.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoleaddr $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< ( X .+ Y ) \/
+        X = ( X .+ Y ) ) ) $=
+      ( wcel w3a co wbr wceq wo cv cmodn cpamn wral wa csrg simp1 syl srg0cl
+      jca simp3 pamnm0le syl2anc wi simp2 3jca pamnoleadd2 mpd cmnd srgmnd
+      mndrid eqidd breq12d eqeq12d orbi12d mpbid ) AFBPZGBPZQZFHCRZFGCRZDSZVKVL
+      TZUAZFVLDSZFVLTZUAVJHGDSHGTUAZVOVJHBPZEIUBUCSIUDUEZUFVIVRVJVSVTVJEUGPZVSV
+      JAWAAVHVIUHZNUIZBEHJLUJUIZVJAVTWBOUIUKAVHVIULZBDEGHIJLMUMUNVJAVSVIVHQVRVO
+      UOWBVJVSVIVHWDWEAVHVIUPZUQABCDEHGHFIJKLMNOURUNUSVJVMVPVNVQVJVKFVLVLDVJEUT
+      PZVHVKFTVJWAWGWCEVAUIWFBCEFHJKLVBUNZVJVLVCZVDVJVKFVLVLWHWIVEVFVG $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .0. $.
+    $d z .< $.
+    pamnoleex.b $e |- B = ( Base ` W ) $.
+    pamnoleex.p $e |- .+ = ( +g ` W ) $.
+    pamnoleex.z $e |- .0. = ( 0g ` W ) $.
+    pamnoleex.l $e |- .< = ( lt ` W ) $.
+    pamnoleex.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleex.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       less than or equal to another one exactly when the other one is obtained
+       from it by adding an element.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pamnoleex $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .< Y \/ X = Y )
+        <-> E. z e. B ( X .+ z ) = Y ) ) $=
+      ( wcel w3a wbr wceq wo cv co wrex wa simpr cmodn cpamn wral wi csrg simp1
+      adantr syl srg0cl jca simp2 simp3 pamnmaddeq syl2anc mpd reximi cmnd
+      srgmnd mndrid eqtrd oveq2 eqeq1d rspcev mpjaodan ex pamnoleaddr syl3anc
+      eqidd breq12d eqeq12d orbi12d mpbid rexlimdva impbid ) AGCQZHCQZRZGHESZGH
+      TZUAZGBUBZDUCZHTZBCUDZWCWFWJWCWFUEZWDWJWEWKWDUEZWGHESWGHTUAZWIUEZBCUDZWJW
+      LWDWOWKWDUFWLICQZFJUBUGSJUHUIZUEWAWBUEWDWOUJWLWPWQWLFUKQZWPWLAWRWKAWDWCAW
+      FAWAWBULZUMZUMZOUNCFIKMUOZUNWLAWQXAPUNUPWLWAWBWKWAWDWCWAWFAWAWBUQZUMZUMWK
+      WBWDWCWBWFAWAWBURUMUMUPBCDEFGHIJKLMNUSUTVAWNWIBCWMWIUFVBUNWKWEUEZWPGIDUCZ
+      HTZWJXEWRWPXEAWRWKAWEWTUMOUNZXBUNXEXFGHXEFVCQZWAXFGTXEWRXIXHFVDUNWKWAWEXD
+      UMCDFGIKLMVEUTWKWEUFVFWIXGBICWGITWHXFHWGIGDVGVHVIUTWCWFUFVJVKWCWIWFBCWCWG
+      CQZUEZWIWFXKWIUEZGWHESZGWHTZUAZWFXLAWAXJXOXKAWIWCAXJWSUMUMXKWAWIWCWAXJXCU
+      MUMXKXJWIWCXJUFUMACDEFGWGIJKLMNOPVLVMXLXMWDXNWEXLGGWHHEXLGVNZXKWIUFZVOXLG
+      GWHHXPXQVPVQVRVKVSVT $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .0. $.
+    $d z .< $.
+    pamnoltexadd.b $e |- B = ( Base ` W ) $.
+    pamnoltexadd.p $e |- .+ = ( +g ` W ) $.
+    pamnoltexadd.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltexadd.l $e |- .< = ( lt ` W ) $.
+    pamnoltexadd.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltexadd.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       above another one is obtained from it by adding an element.  Ported from
+       theorem "add__eq__of__lt" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltexadd $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> E. z e.
+        B ( X .+ z ) = Y ) ) $=
+      ( wcel w3a wbr cv co wceq wrex wa wo simpr orcd wb simp1 adantr simp2
+      simp3 pamnoleex syl3anc mpbid ex ) AGCQZHCQZRZGHESZGBTDUAHUBBCUCZUSUTUDZU
+      TGHUBZUEZVAVBUTVCUSUTUFUGVBAUQURVDVAUHUSAUTAUQURUIUJUSUQUTAUQURUKUJUSURUT
+      AUQURULUJABCDEFGHIJKLMNOPUMUNUOUP $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .0. $.
+    $d z .< $.
+    pamnoltex.b $e |- B = ( Base ` W ) $.
+    pamnoltex.p $e |- .+ = ( +g ` W ) $.
+    pamnoltex.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltex.l $e |- .< = ( lt ` W ) $.
+    pamnoltex.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltex.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below another one exactly when the other one is obtained from it by
+       adding an element above zero.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pamnoltex $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y <-> E. z e. B
+        ( .0. .< z /\ ( X .+ z ) = Y ) ) ) $=
+      ( wcel w3a wbr cv co wceq wa wrex wo simpr cmodn cpamn wral wi csrg simp1
+      adantr syl srg0cl jca simp2 simp3 pamnmaddeq syl2anc mpd simprd breqtrrd
+      wb pamnoltaddb syl3anc mpbid ex reximdva simpld mpbird breqtrd rexlimdva
+      impbid ) AGCQZHCQZRZGHESZIBTZESZGVSDUAZHUBZUCZBCUDZVQVRWDVQVRUCZVSHESVSHU
+      BUEZWBUCZBCUDZWDWEVRWHVQVRUFZWEICQZFJTUGSJUHUIZUCVOVPUCVRWHUJWEWJWKWEFUKQ
+      ZWJWEAWLVQAVRAVOVPULZUMZOUNCFIKMUOUNWEAWKWNPUNUPWEVOVPVQVOVRAVOVPUQZUMZVQ
+      VPVRAVOVPURUMUPBCDEFGHIJKLMNUSUTVAWEWGWCBCWEVSCQZUCZWGWCWRWGUCZVTWBWSGWAE
+      SZVTWSGHWAEWRVRWGWEVRWQWIUMUMWSWFWBWRWGUFVBZVCWSAVOWQWTVTVDZWRAWGWEAWQWNU
+      MUMWRVOWGWEVOWQWPUMUMWRWQWGWEWQUFUMACDEFGVSIJKLMNOPVEZVFVGXAUPVHVIVAVHVQW
+      CVRBCVQWQUCZWCVRXDWCUCZGWAHEXEWTVTXEVTWBXDWCUFZVJXEAVOWQXBXDAWCVQAWQWMUMU
+      MXDVOWCVQVOWQWOUMUMXDWQWCVQWQUFUMXCVFVKXEVTWBXFVBVLVHVMVN $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoadd0b.b $e |- B = ( Base ` W ) $.
+    pamnoadd0b.p $e |- .+ = ( +g ` W ) $.
+    pamnoadd0b.z $e |- .0. = ( 0g ` W ) $.
+    pamnoadd0b.l $e |- .< = ( lt ` W ) $.
+    pamnoadd0b.s $e |- ( ph -> W e. SRing ) $.
+    pamnoadd0b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a sum is zero
+       exactly when both summands are zero.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoadd0b $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .+ Y ) = .0. <->
+        ( X = .0. /\ Y = .0. ) ) ) $=
+      ( wcel w3a co wceq wa wbr wo simp1 adantr simp2 simp3 pamnoleaddr syl3anc
+      eqidd simpr breq12d eqeq12d orbi12d mpbid wb pamnole0 syl2anc oveq1d
+      eqtr3d cmnd csrg syl srgmnd mndlid eqtrd eqcomd jca simpld simprd oveq12d
+      srg0cl mndrid impbida ) AFBPZGBPZQZFGCRZHSZFHSZGHSZTZVPVRTZVSVTWBFHDUAZVS
+      UBZVSWBFVQDUAZFVQSZUBZWDWBAVNVOWGVPAVRAVNVOUCZUDZVPVNVRAVNVOUEUDZVPVOVRAV
+      NVOUFUDZABCDEFGHIJKLMNOUGUHWBWEWCWFVSWBFFVQHDWBFUIZVPVRUJZUKWBFFVQHWLWMUL
+      UMUNWBAVNWDVSUOWIWJABDEFHIJLMNOUPUQUNZWBHGWBHHGCRZGWBVQHWOWMWBFHGCWNURUSW
+      BEUTPZVOWOGSWBEVAPZWPWBAWQWINVBEVCZVBWKBCEGHJKLVDUQVEVFVGVPWATZVQHHCRZHWS
+      FHGHCWSVSVTVPWAUJZVHWSVSVTXAVIVJWSWPHBPZWTHSWSWQWPWSAWQVPAWAWHUDNVBZWRVBW
+      SWQXBXCBEHJLVKVBBCEHHJKLVLUQVEVM $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltp1.b $e |- B = ( Base ` W ) $.
+    pamnoltp1.p $e |- .+ = ( +g ` W ) $.
+    pamnoltp1.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltp1.o $e |- .1. = ( 1r ` W ) $.
+    pamnoltp1.l $e |- .< = ( lt ` W ) $.
+    pamnoltp1.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltp1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below its successor.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoltp1 $p |- ( ( ph /\ X e. B ) -> X .< ( X .+ .1. ) ) $=
+      ( wcel wa wbr co cv cmodn cpamn wral csrg simpl syl srg0cl jca pamnm0lt1
+      wi simpr srgidcl pamnrltadd syl3anc mpd ) AGBQZRZHEDSZGGECTDSZURHBQZFIUAU
+      BSIUCUDZRUSURVAVBURFUEQZVAURAVCAUQUFZOUGZBFHJLUHUGURAVBVDPUGUIBDEFHIJLMNU
+      JUGURAUQEBQZUSUTUKVDAUQULURVCVFVEBFEJMUMUGABCDFGEHIJKLNOPUNUOUP $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltp1b.b $e |- B = ( Base ` W ) $.
+    pamnoltp1b.p $e |- .+ = ( +g ` W ) $.
+    pamnoltp1b.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltp1b.o $e |- .1. = ( 1r ` W ) $.
+    pamnoltp1b.l $e |- .< = ( lt ` W ) $.
+    pamnoltp1b.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltp1b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below the successor of ` Y ` exactly when it is less than or equal to `
+       Y ` .  Ported from theorem "lt__succ__iff__le" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltp1b $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< ( Y .+ .1. )
+        <-> ( X .< Y \/ X = Y ) ) ) $=
+      ( wcel w3a co wbr wceq wo wi simp1 simp2 simp3 pamnrltp1 syl3anc wa simpr
+      adantr pamnoltp1 syl2anc jca cv cmodn cpamn wral csrg syl srg0cl cmnd
+      srgmnd srgidcl mndcl 3jca pamnmlttr mpd eqbrtrd mpjaodan ex impbid ) AGBR
+      ZHBRZSZGHECTZDUAZGHDUAZGHUBZUCZVPAVNVOVRWAUDAVNVOUEZAVNVOUFZAVNVOUGZABCDE
+      FGHIJKLMNOPQUHUIVPWAVRVPWAUJZVSVRVTWEVSUJZVSHVQDUAZUJZVRWFVSWGWEVSUKWEWGV
+      SWEAVOWGVPAWAWBULZVPVOWAWDULZABCDEFHIJKLMNOPQUMUNZULUOWFIBRZFJUPUQUAJURUS
+      ZUJVNVOVQBRZSWHVRUDWFWLWMWFFUTRZWLWFAWOWEAVSWIULZPVAZBFIKMVBVAWFAWMWPQVAU
+      OWFVNVOWNWEVNVSVPVNWAWCULULWEVOVSWJULZWFFVCRZVOEBRZWNWFWOWSWQFVDVAWRWFWOW
+      TWQBFEKNVEVABCFHEKLVFUIVGBDFGHIVQJKMOVHUNVIWEVTUJGHVQDWEVTUKWEWGVTWKULVJV
+      PWAUKVKVLVM $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltp1le.b $e |- B = ( Base ` W ) $.
+    pamnoltp1le.p $e |- .+ = ( +g ` W ) $.
+    pamnoltp1le.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltp1le.o $e |- .1. = ( 1r ` W ) $.
+    pamnoltp1le.l $e |- .< = ( lt ` W ) $.
+    pamnoltp1le.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltp1le.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below another one exactly when its successor is less than or equal to
+       the other one.  Ported from theorem "lt__iff__succ__le" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltp1le $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y <-> ( ( X .+
+        .1. ) .< Y \/ ( X .+ .1. ) = Y ) ) ) $=
+      ( wcel w3a co wbr wceq wo wn wb simp1 cmnd csrg syl srgmnd simp2 srgidcl
+      mndcl syl3anc simp3 pamnonle pamnoltp1b bitrd con1bid bitr4d con4bid
+      bicomd ) AGBRZHBRZSZGECTZHDUAVFHUBUCZGHDUAZVEVGVHVEVGUDZHGDUAHGUBUCZVHUDV
+      EVIHVFDUAZVJVEAVFBRZVDVIVKUEAVCVDUFZVEFUGRZVCEBRZVLVEFUHRZVNVEAVPVMPUIZFU
+      JUIAVCVDUKZVEVPVOVQBFEKNULUIBCFGEKLUMUNAVCVDUOZABDFVFHIJKMOPQUPUNVEAVDVCV
+      KVJUEVMVSVRABCDEFHGIJKLMNOPQUQUNURVEVJVHVEAVDVCVJUDVHUEVMVSVRABDFHGIJKMOP
+      QUPUNUSUTVAVB $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolt1b.b $e |- B = ( Base ` W ) $.
+    pamnolt1b.p $e |- .+ = ( +g ` W ) $.
+    pamnolt1b.z $e |- .0. = ( 0g ` W ) $.
+    pamnolt1b.o $e |- .1. = ( 1r ` W ) $.
+    pamnolt1b.l $e |- .< = ( lt ` W ) $.
+    pamnolt1b.s $e |- ( ph -> W e. SRing ) $.
+    pamnolt1b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the only
+       element below one is zero.  Ported from theorem "lt__one__iff__eq__zero"
+       in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolt1b $p |- ( ( ph /\ X e. B ) -> ( X .< .1. <-> X = .0. ) ) $=
+      ( wcel wa co wbr wceq wo wb simpl simpr csrg syl srg0cl pamnoltp1b
+      syl3anc cmnd srgmnd srgidcl mndlid syl2anc breq2d pamnole0 3bitr3d ) AGBQ
+      ZRZGHECSZDTZGHDTGHUAZUBZGEDTVCUTAUSHBQZVBVDUCAUSUDZAUSUEZUTFUFQZVEUTAVHVF
+      OUGZBFHJLUHUGABCDEFGHHIJKLMNOPUIUJUTVAEGDUTFUKQZEBQZVAEUAUTVHVJVIFULUGUTV
+      HVKVIBFEJMUMUGBCFEHJKLUNUOUPUTAUSVDVCUCVFVGABDFGHIJLNOPUQUOUR $.
+  $}
+
+  ${
+    $d p W $.
+    pamnopos1le.b $e |- B = ( Base ` W ) $.
+    pamnopos1le.p $e |- .+ = ( +g ` W ) $.
+    pamnopos1le.z $e |- .0. = ( 0g ` W ) $.
+    pamnopos1le.o $e |- .1. = ( 1r ` W ) $.
+    pamnopos1le.l $e |- .< = ( lt ` W ) $.
+    pamnopos1le.s $e |- ( ph -> W e. SRing ) $.
+    pamnopos1le.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       above zero exactly when it is at least one.  Ported from theorem
+       "pos__iff__one__le" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnopos1le $p |- ( ( ph /\ X e. B ) -> ( .0. .< X <-> ( .1. .< X \/
+        .1. = X ) ) ) $=
+      ( wcel wa wbr co wceq wo wb simpl csrg syl srg0cl simpr pamnoltp1le
+      syl3anc cmnd srgmnd srgidcl mndlid syl2anc eqidd breq12d eqeq12d orbi12d
+      bitrd ) AGBQZRZHGDSZHECTZGDSZVDGUAZUBZEGDSZEGUAZUBVBAHBQZVAVCVGUCAVAUDZVB
+      FUEQZVJVBAVLVKOUFZBFHJLUGUFAVAUHABCDEFHGHIJKLMNOPUIUJVBVEVHVFVIVBVDEGGDVB
+      FUKQZEBQZVDEUAVBVLVNVMFULUFVBVLVOVMBFEJMUMUFBCFEHJKLUNUOZVBGUPZUQVBVDEGGV
+      PVQURUSUT $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z .+ $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    pamnosuccpos.b $e |- B = ( Base ` W ) $.
+    pamnosuccpos.p $e |- .+ = ( +g ` W ) $.
+    pamnosuccpos.z $e |- .0. = ( 0g ` W ) $.
+    pamnosuccpos.o $e |- .1. = ( 1r ` W ) $.
+    pamnosuccpos.l $e |- .< = ( lt ` W ) $.
+    pamnosuccpos.s $e |- ( ph -> W e. SRing ) $.
+    pamnosuccpos.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, every element
+       above zero is a successor.  Ported from theorem "eq__succ__of__pos" in
+       the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnosuccpos $p |- ( ( ph /\ X e. B ) -> ( .0. .< X -> E. y e. B X = (
+        y .+ .1. ) ) ) $=
+      ( wcel wa wbr cv co wceq wrex vz wo simpr wb simpl adantr pamnopos1le
+      syl2anc mpbid csrg syl srgidcl pamnoleex syl3anc cmodn cpamn wral srg0cl
+      jca pamnmaddcom eqtr3d eqcomd oveq1 eqeq2d rspcev ex rexlimdva mpd ) AHCR
+      ZSZIHETZHBUAZFDUBZUCZBCUDZVNVOSZFUEUAZDUBZHUCZUECUDZVSVTFHETFHUCUFZWDVTVO
+      WEVNVOUGVTAVMVOWEUHVNAVOAVMUIUJZVNVMVOAVMUGUJZACDEFGHIJKLMNOPQUKULUMVTAFC
+      RZVMWEWDUHWFVTGUNRZWHVTAWIWFPUOZCGFKNUPUOZWGAUECDEGFHIJKLMOPQUQURUMVTWCVS
+      UECVTWACRZSZWCVSWMWCSZWLHWAFDUBZUCZVSWMWLWCVTWLUGUJZWNWOHWNWBWOHWNICRZGJU
+      AUSTJUTVAZSWHWLSWBWOUCWNWRWSWNWIWRWMWIWCVTWIWLWJUJUJCGIKMVBUOWNAWSWMAWCVT
+      AWLWFUJUJQUOVCWNWHWLWMWHWCVTWHWLWKUJUJWQVCCDGFWAIJKLMVDULWMWCUGVEVFVRWPBW
+      ACVPWAUCVQWOHVPWAFDVGVHVIULVJVKVLVJ $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .+ $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    pamnosucc.b $e |- B = ( Base ` W ) $.
+    pamnosucc.p $e |- .+ = ( +g ` W ) $.
+    pamnosucc.z $e |- .0. = ( 0g ` W ) $.
+    pamnosucc.o $e |- .1. = ( 1r ` W ) $.
+    pamnosucc.l $e |- .< = ( lt ` W ) $.
+    pamnosucc.s $e |- ( ph -> W e. SRing ) $.
+    pamnosucc.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, every element
+       different from zero is a successor.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnosucc $p |- ( ( ph /\ X e. B ) -> ( X =/= .0. -> E. y e. B X = ( y
+        .+ .1. ) ) ) $=
+      ( wcel wa wne wbr cv co wceq wrex wb simpl simpr pamno0lt syl2anc biimprd
+      wi pamnosuccpos syld ) AHCRZSZHITZIHEUAZHBUBFDUCUDBCUEZUPURUQUPAUOURUQUFA
+      UOUGZAUOUHZACEGHIJKMOPQUIUJUKUPAUOURUSULUTVAABCDEFGHIJKLMNOPQUMUJUN $.
+  $}
+
+  ${
+    $d p W $.
+    pamno1ne0.b $e |- B = ( Base ` W ) $.
+    pamno1ne0.z $e |- .0. = ( 0g ` W ) $.
+    pamno1ne0.o $e |- .1. = ( 1r ` W ) $.
+    pamno1ne0.l $e |- .< = ( lt ` W ) $.
+    pamno1ne0.s $e |- ( ph -> W e. SRing ) $.
+    pamno1ne0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, one is
+       different from zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamno1ne0 $p |- ( ph -> .1. =/= .0. ) $=
+      ( wbr wne wcel cv cmodn cpamn wral wa csrg id syl srg0cl jca pamnm0lt1 wi
+      srgidcl pamnoltne syl3anc mpd necomd ) AFDAFDCNZFDOZAFBPZEGQRNGSTZUAUNAUP
+      UQAEUBPZUPAAURAUCZLUDZBEFHIUEUDZAAUQUSMUDUFBCDEFGHIJKUGUDAAUPDBPZUNUOUHUS
+      VAAURVBUTBEDHJUIUDABCEFDFGHIKLMUJUKULUM $.
+  $}
+
+  ${
+    $d p W $.
+    pamno0nep1.b $e |- B = ( Base ` W ) $.
+    pamno0nep1.p $e |- .+ = ( +g ` W ) $.
+    pamno0nep1.z $e |- .0. = ( 0g ` W ) $.
+    pamno0nep1.o $e |- .1. = ( 1r ` W ) $.
+    pamno0nep1.l $e |- .< = ( lt ` W ) $.
+    pamno0nep1.s $e |- ( ph -> W e. SRing ) $.
+    pamno0nep1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, zero is not a
+       successor.  Ported from theorem "zero__ne__add__one" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamno0nep1 $p |- ( ( ph /\ X e. B ) -> .0. =/= ( X .+ .1. ) ) $=
+      ( wcel wa co wbr wne simpl simpr pamnrlt1 syl2anc wi csrg syl srg0cl cmnd
+      srgmnd srgidcl mndcl syl3anc pamnoltne mpd ) AGBQZRZHGECSZDTZHUSUAZURAUQU
+      TAUQUBZAUQUCZABCDEFGHIJKLMNOPUDUEURAHBQZUSBQZUTVAUFVBURFUGQZVDURAVFVBOUHZ
+      BFHJLUIUHURFUJQZUQEBQZVEURVFVHVGFUKUHVCURVFVIVGBFEJMULUHBCFGEJKUMUNABDFHU
+      SHIJLNOPUOUNUP $.
+  $}
+
+  ${
+    $d p W $.
+    pamnole1.b $e |- B = ( Base ` W ) $.
+    pamnole1.p $e |- .+ = ( +g ` W ) $.
+    pamnole1.z $e |- .0. = ( 0g ` W ) $.
+    pamnole1.o $e |- .1. = ( 1r ` W ) $.
+    pamnole1.l $e |- .< = ( lt ` W ) $.
+    pamnole1.s $e |- ( ph -> W e. SRing ) $.
+    pamnole1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the elements
+       less than or equal to one are zero and one.  Ported from theorem
+       "le__one__iff__eq__zero__or__one" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnole1 $p |- ( ( ph /\ X e. B ) -> ( ( X .< .1. \/ X = .1. ) <-> ( X
+        = .0. \/ X = .1. ) ) ) $=
+      ( wcel wa wbr wceq wb simpl simpr pamnolt1b syl2anc orbi1d ) AGBQZRZGEDSZ
+      GHTZGETUHAUGUIUJUAAUGUBAUGUCABCDEFGHIJKLMNOPUDUEUF $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolt2.b $e |- B = ( Base ` W ) $.
+    pamnolt2.p $e |- .+ = ( +g ` W ) $.
+    pamnolt2.z $e |- .0. = ( 0g ` W ) $.
+    pamnolt2.o $e |- .1. = ( 1r ` W ) $.
+    pamnolt2.l $e |- .< = ( lt ` W ) $.
+    pamnolt2.s $e |- ( ph -> W e. SRing ) $.
+    pamnolt2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below two, written ` ( .1. .+ .1. ) ` , exactly when it is less than or
+       equal to one.  Ported from theorem "lt__two__iff__le__one" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolt2 $p |- ( ( ph /\ X e. B ) -> ( X .< ( .1. .+ .1. ) <-> ( X .<
+        .1. \/ X = .1. ) ) ) $=
+      ( wcel wa co wbr wceq wo wb simpl simpr csrg syl srgidcl pamnoltp1b
+      syl3anc ) AGBQZRZAUKEBQZGEECSDTGEDTGEUAUBUCAUKUDZAUKUEULFUFQZUMULAUOUNOUG
+      BFEJMUHUGABCDEFGEHIJKLMNOPUIUJ $.
+  $}
+
+  ${
+    $d p W $.
+    pamno1lt2le.b $e |- B = ( Base ` W ) $.
+    pamno1lt2le.p $e |- .+ = ( +g ` W ) $.
+    pamno1lt2le.z $e |- .0. = ( 0g ` W ) $.
+    pamno1lt2le.o $e |- .1. = ( 1r ` W ) $.
+    pamno1lt2le.l $e |- .< = ( lt ` W ) $.
+    pamno1lt2le.s $e |- ( ph -> W e. SRing ) $.
+    pamno1lt2le.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       above one exactly when it is at least two, written ` ( .1. .+ .1. ) ` .
+       Ported from theorem "one__lt__iff__two__le" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamno1lt2le $p |- ( ( ph /\ X e. B ) -> ( .1. .< X <-> ( ( .1. .+ .1. )
+        .< X \/ ( .1. .+ .1. ) = X ) ) ) $=
+      ( wcel wa wbr co wceq wo wb simpl csrg syl srgidcl simpr pamnoltp1le
+      syl3anc ) AGBQZRZAEBQZUKEGDSEECTZGDSUNGUAUBUCAUKUDZULFUEQZUMULAUPUOOUFBFE
+      JMUGUFAUKUHABCDEFEGHIJKLMNOPUIUJ $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmul1.b $e |- B = ( Base ` W ) $.
+    pamnoltmul1.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmul1.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmul1.l $e |- .< = ( lt ` W ) $.
+    pamnoltmul1.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmul1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the right by an element above zero keeps the order.  Ported from theorem
+       "mul__lt__mul" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltmul1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<
+        Y -> ( .0. .< Z -> ( X .x. Z ) .< ( Y .x. Z ) ) ) ) $=
+      ( wcel w3a wa wbr co cv cmodn cpamn wral wi csrg simpl syl srg0cl jca
+      simpr pamnmmullt syl2anc expd ) AFBQGBQIBQRZSZFGCTZHICTZFIDUAGIDUACTZUQHB
+      QZEJUBUCTJUDUEZSUPURUSSUTUFUQVAVBUQEUGQZVAUQAVCAUPUHZOUIBEHKMUJUIUQAVBVDP
+      UIUKAUPULBCDEFGHIJKLMNUMUNUO $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmul2.b $e |- B = ( Base ` W ) $.
+    pamnoltmul2.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmul2.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmul2.l $e |- .< = ( lt ` W ) $.
+    pamnoltmul2.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmul2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the left by an element above zero keeps the order.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltmul2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<
+        Y -> ( .0. .< Z -> ( Z .x. X ) .< ( Z .x. Y ) ) ) ) $=
+      ( wcel w3a wa wbr co cv cmodn cpamn wral wi csrg simpl syl srg0cl jca
+      simpr pamnmmullt syl2anc wceq simp1d simp3d pamnmmulcom simp2d breq12d
+      sylibd expd ) AFBQZGBQZIBQZRZSZFGCTZHICTZIFDUAZIGDUAZCTZVGVHVISZFIDUAZGID
+      UAZCTZVLVGHBQZEJUBUCTJUDUEZSZVFVMVPUFVGVQVRVGEUGQZVQVGAVTAVFUHZOUIBEHKMUJ
+      UIVGAVRWAPUIUKZAVFULZBCDEFGHIJKLMNUMUNVGVNVJVOVKCVGVSVCVESVNVJUOWBVGVCVEV
+      GVCVDVEWCUPVGVCVDVEWCUQZUKBDEFIHJKLMURUNVGVSVDVESVOVKUOWBVGVDVEVGVCVDVEWC
+      USWDUKBDEGIHJKLMURUNUTVAVB $.
+  $}
+
+  ${
+    $d p W $.
+    pamnomulpos.b $e |- B = ( Base ` W ) $.
+    pamnomulpos.t $e |- .x. = ( .r ` W ) $.
+    pamnomulpos.z $e |- .0. = ( 0g ` W ) $.
+    pamnomulpos.l $e |- .< = ( lt ` W ) $.
+    pamnomulpos.s $e |- ( ph -> W e. SRing ) $.
+    pamnomulpos.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the product of
+       two elements above zero is above zero.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnomulpos $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( .0. .< X /\ .0.
+        .< Y ) -> .0. .< ( X .x. Y ) ) ) $=
+      ( wcel w3a wbr wa co cv cmodn cpamn wral wi csrg simp1 syl srg0cl jca
+      simp2 simp3 3jca pamnmmullt syl2anc wceq pamnmmulcom pamnmmul0 eqtrd
+      breq1d sylibd ) AFBPZGBPZQZHFCRHGCRSZHGDTZFGDTZCRZHVGCRVDHBPZEIUAUBRIUCUD
+      ZSZVIVBVCQVEVHUEVDVIVJVDEUFPZVIVDAVLAVBVCUGZNUHBEHJLUIUHZVDAVJVMOUHUJZVDV
+      IVBVCVNAVBVCUKAVBVCULZUMBCDEHFHGIJKLMUNUOVDVFHVGCVDVFGHDTZHVDVKVIVCSVFVQU
+      PVOVDVIVCVNVPUJBDEHGHIJKLUQUOVDVKVCVQHUPVOVPBDEGHIJKLURUOUSUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolemul1.b $e |- B = ( Base ` W ) $.
+    pamnolemul1.t $e |- .x. = ( .r ` W ) $.
+    pamnolemul1.z $e |- .0. = ( 0g ` W ) $.
+    pamnolemul1.l $e |- .< = ( lt ` W ) $.
+    pamnolemul1.s $e |- ( ph -> W e. SRing ) $.
+    pamnolemul1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the right keeps less or equal.  Ported from theorem
+       "mul__le__mul__right" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolemul1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .< Y \/ X = Y ) -> ( ( X .x. Z ) .< ( Y .x. Z ) \/ ( X .x. Z ) = ( Y
+        .x. Z ) ) ) ) $=
+      ( wcel w3a wa wbr wceq wo co simpr adantr jca cv cmodn cpamn wral wi csrg
+      simpl syl srg0cl pamnmmullt syl2anc mpd orcd eqcomd oveq2d simp1d
+      pamnmmul0 eqtrd simp2d eqtr4d olcd simp3d pamnm0le mpjaodan oveq1d ex ) A
+      FBQZGBQZIBQZRZSZFGCTZFGUAZUBZFIDUCZGIDUCZCTZWAWBUAZUBZVQVTSZVRWEVSWFVRSZH
+      ICTZWEHIUAZWGWHSZWCWDWJVRWHSZWCWJVRWHWGVRWHWFVRUDUEWGWHUDUFWJHBQZEJUGUHTJ
+      UIUJZSZVPWKWCUKWGWNWHWGWLWMWGEULQZWLWGAWOWFAVRVQAVTAVPUMUEUEZOUNBEHKMUOUN
+      WGAWMWPPUNUFZUEWGVPWHWFVPVRVQVPVTAVPUDZUEUEUEBCDEFGHIJKLMNUPUQURUSWGWISZW
+      DWCWSWAHWBWSWAFHDUCZHWSIHFDWSHIWGWIUDUTZVAWSWNVMWTHUAWGWNWIWQUEZWGVMWIWFV
+      MVRVQVMVTVQVMVNVOWRVBUEUEUEBDEFHJKLMVCUQVDWSWBGHDUCZHWSIHGDXAVAWSWNVNXCHU
+      AXBWGVNWIWFVNVRVQVNVTVQVMVNVOWRVEUEUEUEBDEGHJKLMVCUQVDVFVGWGWNVOWHWIUBWQW
+      FVOVRVQVOVTVQVMVNVOWRVHUEUEBCEIHJKMNVIUQVJWFVSSZWDWCXDFGIDWFVSUDVKVGVQVTU
+      DVJVL $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolemul2.b $e |- B = ( Base ` W ) $.
+    pamnolemul2.t $e |- .x. = ( .r ` W ) $.
+    pamnolemul2.z $e |- .0. = ( 0g ` W ) $.
+    pamnolemul2.l $e |- .< = ( lt ` W ) $.
+    pamnolemul2.s $e |- ( ph -> W e. SRing ) $.
+    pamnolemul2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the left keeps less or equal.  Ported from theorem "mul__le__mul__left"
+       in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolemul2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X
+        .< Y \/ X = Y ) -> ( ( Z .x. X ) .< ( Z .x. Y ) \/ ( Z .x. X ) = ( Z
+        .x. Y ) ) ) ) $=
+      ( wcel w3a wa wbr wceq wo co wi simpl simpr pamnolemul1 syl2anc cv cmodn
+      cpamn wral csrg syl srg0cl jca simp1d simp3d pamnmmulcom simp2d breq12d
+      eqeq12d orbi12d sylibd ) AFBQZGBQZIBQZRZSZFGCTFGUAUBZFIDUCZGIDUCZCTZVKVLU
+      AZUBZIFDUCZIGDUCZCTZVPVQUAZUBVIAVHVJVOUDAVHUEZAVHUFZABCDEFGHIJKLMNOPUGUHV
+      IVMVRVNVSVIVKVPVLVQCVIHBQZEJUIUJTJUKULZSZVEVGSVKVPUAVIWBWCVIEUMQZWBVIAWEV
+      TOUNBEHKMUOUNVIAWCVTPUNUPZVIVEVGVIVEVFVGWAUQVIVEVFVGWAURZUPBDEFIHJKLMUSUH
+      ZVIWDVFVGSVLVQUAWFVIVFVGVIVEVFVGWAUTWGUPBDEGIHJKLMUSUHZVAVIVKVPVLVQWHWIVB
+      VCVD $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmulcan1.b $e |- B = ( Base ` W ) $.
+    pamnoltmulcan1.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmulcan1.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmulcan1.l $e |- .< = ( lt ` W ) $.
+    pamnoltmulcan1.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmulcan1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, if the products
+       with the same element on the right are in order, so are the factors.
+       Ported from theorem "lt__of__mul__lt__mul__right" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltmulcan1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        X .x. Z ) .< ( Y .x. Z ) -> X .< Y ) ) $=
+      ( wcel w3a wa co wbr wceq wo wn simpr wb simpl adantr csrg syl simp2d
+      simp3d srgcl syl3anc simp1d pamnonle mpbird wi 3jca pamnolemul1 syl2anc
+      mtod mpbid ex ) AFBQZGBQZIBQZRZSZFIDTZGIDTZCUAZFGCUAZVIVLSZGFCUAGFUBUCZUD
+      ZVMVNVOVKVJCUAVKVJUBUCZVNVQUDZVLVIVLUEVNAVKBQZVJBQZVRVLUFVIAVLAVHUGUHZVNE
+      UIQZVFVGVSVNAWBWAOUJZVIVFVLVIVEVFVGAVHUEZUKUHZVIVGVLVIVEVFVGWDULUHZBEDGIK
+      LUMUNVNWBVEVGVTWCVIVEVLVIVEVFVGWDUOUHZWFBEDFIKLUMUNABCEVKVJHJKMNOPUPUNUQV
+      NAVFVEVGRVOVQURWAVNVFVEVGWEWGWFUSABCDEGFHIJKLMNOPUTVAVBVNAVFVEVPVMUFWAWEW
+      GABCEGFHJKMNOPUPUNVCVD $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmulcan2.b $e |- B = ( Base ` W ) $.
+    pamnoltmulcan2.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmulcan2.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmulcan2.l $e |- .< = ( lt ` W ) $.
+    pamnoltmulcan2.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmulcan2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, if the products
+       with the same element on the left are in order, so are the factors.
+       Ported from theorem "lt__of__mul__lt__mul__left" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltmulcan2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( (
+        Z .x. X ) .< ( Z .x. Y ) -> X .< Y ) ) $=
+      ( wcel w3a wa co wbr cv cmodn cpamn wral wceq csrg simpl syl srg0cl jca
+      simpr simp3d simp1d pamnmmulcom syl2anc simp2d breq12d wi pamnoltmulcan1
+      sylbid ) AFBQZGBQZIBQZRZSZIFDTZIGDTZCUAFIDTZGIDTZCUAZFGCUAZVFVGVIVHVJCVFH
+      BQZEJUBUCUAJUDUEZSZVDVBSVGVIUFVFVMVNVFEUGQZVMVFAVPAVEUHZOUIBEHKMUJUIVFAVN
+      VQPUIUKZVFVDVBVFVBVCVDAVEULZUMZVFVBVCVDVSUNUKBDEIFHJKLMUOUPVFVOVDVCSVHVJU
+      FVRVFVDVCVTVFVBVCVDVSUQUKBDEIGHJKLMUOUPURVFAVEVKVLUSVQVSABCDEFGHIJKLMNOPU
+      TUPVA $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmul1b.b $e |- B = ( Base ` W ) $.
+    pamnoltmul1b.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmul1b.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmul1b.l $e |- .< = ( lt ` W ) $.
+    pamnoltmul1b.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmul1b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the right by an element above zero neither creates nor destroys the
+       order.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnoltmul1b $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( .0.
+        .< Z -> ( ( X .x. Z ) .< ( Y .x. Z ) <-> X .< Y ) ) ) $=
+      ( wcel w3a wa wbr co wb wi simpl adantr simpr pamnoltmulcan1 syl2anc
+      pamnoltmul1 mpd ex impbid ) AFBQGBQIBQRZSZHICTZFIDUAGIDUACTZFGCTZUBUNUOSZ
+      UPUQURAUMUPUQUCUNAUOAUMUDUEZUNUMUOAUMUFUEZABCDEFGHIJKLMNOPUGUHURUQUPURUQS
+      ZUOUPURUOUQUNUOUFUEVAUQUOUPUCZURUQUFVAAUMUQVBUCURAUQUSUEURUMUQUTUEABCDEFG
+      HIJKLMNOPUIUHUJUJUKULUK $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmul2b.b $e |- B = ( Base ` W ) $.
+    pamnoltmul2b.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmul2b.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmul2b.l $e |- .< = ( lt ` W ) $.
+    pamnoltmul2b.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmul2b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the left by an element above zero neither creates nor destroys the
+       order.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnoltmul2b $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( .0.
+        .< Z -> ( ( Z .x. X ) .< ( Z .x. Y ) <-> X .< Y ) ) ) $=
+      ( wcel w3a wa wbr co wb wi simpl adantr simpr pamnoltmulcan2 syl2anc
+      pamnoltmul2 mpd ex impbid ) AFBQGBQIBQRZSZHICTZIFDUAIGDUACTZFGCTZUBUNUOSZ
+      UPUQURAUMUPUQUCUNAUOAUMUDUEZUNUMUOAUMUFUEZABCDEFGHIJKLMNOPUGUHURUQUPURUQS
+      ZUOUPURUOUQUNUOUFUEVAUQUOUPUCZURUQUFVAAUMUQVBUCURAUQUSUEURUMUQUTUEABCDEFG
+      HIJKLMNOPUIUHUJUJUKULUK $.
+  $}
+
+  ${
+    $d p W $.
+    pamnomulcan1.b $e |- B = ( Base ` W ) $.
+    pamnomulcan1.t $e |- .x. = ( .r ` W ) $.
+    pamnomulcan1.z $e |- .0. = ( 0g ` W ) $.
+    pamnomulcan1.l $e |- .< = ( lt ` W ) $.
+    pamnomulcan1.s $e |- ( ph -> W e. SRing ) $.
+    pamnomulcan1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplication
+       on the right by an element above zero can be cancelled.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnomulcan1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( .0.
+        .< Z -> ( ( X .x. Z ) = ( Y .x. Z ) -> X = Y ) ) ) $=
+      ( wcel w3a wa wbr co wceq wi wo simpr adantr wb simpl pamnoltmul1b
+      syl2anc mpd mpbird eqbrtrrd cv cmodn cpamn wral wn csrg syl srg0cl jca
+      simp2d simp3d srgcl syl3anc pamnmltirr pm2.21dd simp1d 3jca breqtrd
+      mpjaodan pamnmlttri ex ) AFBQZGBQZIBQZRZSZHICTZFIDUAZGIDUAZUBZFGUBZUCVSVT
+      SZWCWDWEWCSZFGCTZWDWDGFCTZUDZWFWGSZWBWBCTZWDWJWAWBWBCWFWCWGWEWCUEZUFWJWAW
+      BCTZWGWFWGUEWJVTWMWGUGZWFVTWGWEVTWCVSVTUEUFZUFWJAVRVTWNUCWFAWGWEAWCVSAVTA
+      VRUHUFUFZUFWFVRWGWEVRWCVSVRVTAVRUEZUFUFUFABCDEFGHIJKLMNOPUIUJUKULUMWJHBQZ
+      EJUNUOTJUPUQZSZWBBQZWKURZWFWTWGWFWRWSWFEUSQZWRWFAXCWPOUTZBEHKMVAUTWFAWSWP
+      PUTVBZUFWJXCVPVQXAWFXCWGXDUFWFVPWGWEVPWCVSVPVTVSVOVPVQWQVCUFUFZUFWFVQWGWE
+      VQWCVSVQVTVSVOVPVQWQVDUFUFZUFBEDGIKLVEZVFBCEWBHJKMNVGZUJVHWFWISZWDWDWHXJW
+      DUEXJWHSZWKWDXKWBWAWBCXKWBWACTZWHXJWHUEXKVTXLWHUGZXJVTWHWFVTWIWOUFUFXKAVP
+      VOVQRVTXMUCXJAWHWFAWIWPUFUFXKVPVOVQXJVPWHWFVPWIXFUFUFZXJVOWHWFVOWIWEVOWCV
+      SVOVTVSVOVPVQWQVIUFUFZUFUFXJVQWHWFVQWIXGUFUFZVJABCDEGFHIJKLMNOPUIUJUKULXJ
+      WCWHWFWCWIWLUFUFVKXKWTXAXBXJWTWHWFWTWIXEUFUFXKXCVPVQXAXJXCWHWFXCWIXDUFUFX
+      NXPXHVFXIUJVHWFWIUEVLWFWTVOVPSWGWIUDXEWFVOVPXOXFVBBCEFGHJKMNVMUJVLVNVN $.
+  $}
+
+  ${
+    $d p W $.
+    pamnomulcan2.b $e |- B = ( Base ` W ) $.
+    pamnomulcan2.t $e |- .x. = ( .r ` W ) $.
+    pamnomulcan2.z $e |- .0. = ( 0g ` W ) $.
+    pamnomulcan2.l $e |- .< = ( lt ` W ) $.
+    pamnomulcan2.s $e |- ( ph -> W e. SRing ) $.
+    pamnomulcan2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplication
+       on the left by an element above zero can be cancelled.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnomulcan2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( .0.
+        .< Z -> ( ( Z .x. X ) = ( Z .x. Y ) -> X = Y ) ) ) $=
+      ( wcel w3a wa wbr co wceq wi simpr cv cmodn cpamn wral csrg simpl adantr
+      syl srg0cl jca simp3d simp1d pamnmmulcom syl2anc simp2d 3eqtr3d
+      pamnomulcan1 mpd ex ) AFBQZGBQZIBQZRZSZHICTZIFDUAZIGDUAZUBZFGUBZUCVHVISZV
+      LVMVNVLSZFIDUAZGIDUAZUBZVMVOVJVKVPVQVNVLUDVOHBQZEJUEUFTJUGUHZSZVFVDSVJVPU
+      BVOVSVTVOEUIQZVSVOAWBVNAVLVHAVIAVGUJUKUKZOULBEHKMUMULVOAVTWCPULUNZVOVFVDV
+      NVFVLVHVFVIVHVDVEVFAVGUDZUOUKUKZVNVDVLVHVDVIVHVDVEVFWEUPUKUKUNBDEIFHJKLMU
+      QURVOWAVFVESVKVQUBWDVOVFVEWFVNVEVLVHVEVIVHVDVEVFWEUSUKUKUNBDEIGHJKLMUQURU
+      TVOVIVRVMUCZVNVIVLVHVIUDUKVOAVGVIWGUCWCVNVGVLVHVGVIWEUKUKABCDEFGHIJKLMNOP
+      VAURVBVBVCVC $.
+  $}
+
+  ${
+    $d p W $.
+    pamnomuleq0.b $e |- B = ( Base ` W ) $.
+    pamnomuleq0.t $e |- .x. = ( .r ` W ) $.
+    pamnomuleq0.z $e |- .0. = ( 0g ` W ) $.
+    pamnomuleq0.l $e |- .< = ( lt ` W ) $.
+    pamnomuleq0.s $e |- ( ph -> W e. SRing ) $.
+    pamnomuleq0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a product is
+       zero exactly when one of the factors is zero:  there are no zero
+       divisors.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnomuleq0 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .x. Y ) = .0.
+        <-> ( X = .0. \/ Y = .0. ) ) ) $=
+      ( wcel w3a co wceq wo wa wbr simpr adantr jca wi simp1 simp2 simp3
+      pamnomulpos syl3anc mpd breqtrd cv cmodn cpamn wral wn csrg syl srg0cl
+      pamnmltirr syl2anc pm2.21dd eqcomd olcd pamnm0le mpjaodan orcd oveq1d
+      pamnmmulcom pamnmmul0 eqtrd oveq2d impbida ) AFBPZGBPZQZFGDRZHSZFHSZGHSZT
+      ZVRVTUAZHFCUBZWCHFSZWDWEUAZHGCUBZWCHGSZWGWHUAZHHCUBZWCWJHVSHCWJWEWHUAZHVS
+      CUBZWJWEWHWGWEWHWDWEUCUDWGWHUCUEWJAVPVQWLWMUFWGAWHWDAWEVRAVTAVPVQUGZUDZUD
+      UDWGVPWHWDVPWEVRVPVTAVPVQUHZUDZUDUDWGVQWHWDVQWEVRVQVTAVPVQUIZUDUDZUDABCDE
+      FGHIJKLMNOUJUKULWGVTWHWDVTWEVRVTUCUDUDUMWJHBPZEIUNUOUBIUPUQZUAZWTWKURWGXB
+      WHWDXBWEWDWTXAWDEUSPZWTWDAXCWONUTBEHJLVAZUTZWDAXAWOOUTUEZUDZUDWGWTWHWDWTW
+      EXEUDUDBCEHHIJLMVBVCVDWGWIUAZWBWAXHHGWGWIUCVEVFWGXBVQWHWITXGWSBCEGHIJLMVG
+      VCVHWDWFUAZWAWBXIHFWDWFUCVEVIWDXBVPWEWFTXFWQBCEFHIJLMVGVCVHVRWCUAZWAVTWBX
+      JWAUAZVSHGDRZHXKFHGDXJWAUCVJXKXLGHDRZHXKXBWTVQUAXLXMSXKWTXAXKXCWTXKAXCXJA
+      WAVRAWCWNUDZUDZNUTXDUTZXKAXAXOOUTUEZXKWTVQXPXJVQWAVRVQWCWRUDUDZUEBDEHGHIJ
+      KLVKVCXKXBVQXMHSXQXRBDEGHIJKLVLVCVMVMXJWBUAZVSFHDRZHXSGHFDXJWBUCVNXSXBVPX
+      THSXSWTXAXSXCWTXSAXCXJAWBXNUDZNUTXDUTXSAXAYAOUTUEXJVPWBVRVPWCWPUDUDBDEFHI
+      JKLVLVCVMVRWCUCVHVO $.
+  $}
+
+  ${
+    $d p W $.
+    pamnomuleq1.b $e |- B = ( Base ` W ) $.
+    pamnomuleq1.p $e |- .+ = ( +g ` W ) $.
+    pamnomuleq1.t $e |- .x. = ( .r ` W ) $.
+    pamnomuleq1.z $e |- .0. = ( 0g ` W ) $.
+    pamnomuleq1.o $e |- .1. = ( 1r ` W ) $.
+    pamnomuleq1.l $e |- .< = ( lt ` W ) $.
+    pamnomuleq1.s $e |- ( ph -> W e. SRing ) $.
+    pamnomuleq1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a product is
+       one exactly when both factors are one.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnomuleq1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .x. Y ) = .1.
+        <-> ( X = .1. /\ Y = .1. ) ) ) $=
+      ( wcel w3a co wceq wa wbr wo simpr wb simp1 adantr simp3 pamnopos1le
+      syl2anc mpbid eqcomd olcd simp2 pamnomuleq0 syl3anc mpbird eqtr3d wn wne
+      pamno1ne0 syl neneqd pm2.21dd cv cmodn cpamn wral csrg srg0cl jca
+      pamnm0le mpjaodan wi srgidcl 3jca pamnolemul2 mpd pamnmmul1 breq12d
+      eqeq12d orbi12d orcd pamnoleasym pamnolemul1 pamnmmulcom eqtrd simpld
+      simprd oveq12d impbida ) AHBTZIBTZUAZHIEUBZFUCZHFUCZIFUCZUDZWQWSUDZWTXAXC
+      HFDUEZWTUFZFHDUEFHUCUFZUDZWTXCXEXFXCHFEUBZWRDUEZXHWRUCZUFZXEXCFIDUEFIUCUF
+      ZXKXCJIDUEZXLJIUCZXCXMUDZXMXLXCXMUGXOAWPXMXLUHXCAXMWQAWSAWOWPUIZUJZUJXCWP
+      XMWQWPWSAWOWPUKUJZUJABCDFGIJKLMOPQRSULUMUNXCXNUDZFJUCZXLXSWRFJXCWSXNWQWSU
+      GZUJXSWRJUCZHJUCZIJUCZUFZXSYDYCXSJIXCXNUGUOUPXSAWOWPYBYEUHZXCAXNXQUJXCWOX
+      NWQWOWSAWOWPUQUJZUJXCWPXNXRUJABDEGHIJKLNOQRSURZUSUTVAXCXTVBZXNXCFJXCAFJVC
+      XQABDFGJKLOPQRSVDVEVFZUJVGXCJBTZGKVHVIUEKVJVKZUDZWPXMXNUFXCYKYLXCGVLTZYKX
+      CAYNXQRVEZBGJLOVMZVEXCAYLXQSVEVNZXRBDGIJKLOQVOUMVPZXCAFBTZWPWOUAXLXKVQXQX
+      CYSWPWOXCYNYSYOBGFLPVRZVEZXRYGVSABDEGFIJHKLNOQRSVTUMWAXCXIXDXJWTXCXHHWRFD
+      XCYMWOXHHUCYQYGBEFGHJKLNOPWBUMZYAWCXCXHHWRFUUBYAWDWEUNXCJHDUEZXFJHUCZXCUU
+      CUDZUUCXFXCUUCUGUUEAWOUUCXFUHXCAUUCXQUJXCWOUUCYGUJABCDFGHJKLMOPQRSULUMUNX
+      CUUDUDZXTXFUUFWRFJXCWSUUDYAUJUUFYBYEUUFYCYDUUFJHXCUUDUGUOWFUUFAWOWPYFXCAU
+      UDXQUJXCWOUUDYGUJXCWPUUDXRUJYHUSUTVAXCYIUUDYJUJVGXCYMWOUUCUUDUFYQYGBDGHJK
+      LOQVOUMVPZVNXCAWOYSXGWTVQXQYGUUAABDGHFJKLOQRSWGUSWAXCIFDUEZXAUFZXLUDZXAXC
+      UUIXLXCFIEUBZWRDUEZUUKWRUCZUFZUUIXCXFUUNUUGXCAYSWOWPUAXFUUNVQXQXCYSWOWPUU
+      AYGXRVSABDEGFHJIKLNOQRSWHUMWAXCUULUUHUUMXAXCUUKIWRFDXCUUKIFEUBZIXCYMYSWPU
+      DUUKUUOUCYQXCYSWPUUAXRVNBEGFIJKLNOWIUMXCYMWPUUOIUCYQXRBEFGIJKLNOPWBUMWJZY
+      AWCXCUUKIWRFUUPYAWDWEUNYRVNXCAWPYSUUJXAVQXQXRUUAABDGIFJKLOQRSWGUSWAVNWQXB
+      UDZWRFFEUBZFUUQHFIFEUUQWTXAWQXBUGZWKUUQWTXAUUSWLWMUUQYMYSUURFUCUUQYKYLUUQ
+      YNYKUUQAYNWQAXBXPUJZRVEZYPVEUUQAYLUUTSVEVNUUQYNYSUVAYTVEBEFGFJKLNOPWBUMWJ
+      WN $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolemulsf.b $e |- B = ( Base ` W ) $.
+    pamnolemulsf.p $e |- .+ = ( +g ` W ) $.
+    pamnolemulsf.t $e |- .x. = ( .r ` W ) $.
+    pamnolemulsf.z $e |- .0. = ( 0g ` W ) $.
+    pamnolemulsf.o $e |- .1. = ( 1r ` W ) $.
+    pamnolemulsf.l $e |- .< = ( lt ` W ) $.
+    pamnolemulsf.s $e |- ( ph -> W e. SRing ) $.
+    pamnolemulsf.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, every element
+       is less than or equal to its square.  Ported from theorem
+       "le__mul__self" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolemulsf $p |- ( ( ph /\ X e. B ) -> ( X .< ( X .x. X ) \/ X = ( X
+        .x. X ) ) ) $=
+      ( wcel wa wbr co wceq wo simpr wb simpl adantr pamnopos1le syl2anc mpbid
+      w3a wi csrg syl srgidcl 3jca pamnolemul2 mpd cv cmodn cpamn wral srg0cl
+      jca pamnmmul1 eqidd breq12d eqeq12d orbi12d pamnmmul0 oveq12d eqtr3d olcd
+      pamnm0le mpjaodan ) AHBSZTZIHDUAZHHHEUBZDUAZHVTUCZUDZIHUCZVRVSTZHFEUBZVTD
+      UAZWFVTUCZUDZWCWEFHDUAFHUCUDZWIWEVSWJVRVSUEWEAVQVSWJUFVRAVSAVQUGZUHZVRVQV
+      SAVQUEZUHZABCDFGHIJKLNOPQRUIUJUKWEAFBSZVQVQULWJWIUMWLWEWOVQVQVRWOVSVRGUNS
+      ZWOVRAWPWKQUOZBGFKOUPUOUHWNWNUQABDEGFHIHJKMNPQRURUJUSWEWGWAWHWBWEWFHVTVTD
+      WEIBSZGJUTVAUAJVBVCZTZVQWFHUCVRWTVSVRWRWSVRWPWRWQBGIKNVDUOZVRAWSWKRUOVEZU
+      HWNBEFGHIJKMNOVFUJZWEVTVGZVHWEWFHVTVTXCXDVIVJUKVRWDTZWBWAXEIHVTVRWDUEZXEI
+      IEUBZIVTXEWTWRXGIUCVRWTWDXBUHVRWRWDXAUHBEGIIJKMNVKUJXEIHIHEXFXFVLVMVMVNVR
+      WTVQVSWDUDXBWMBDGHIJKNPVOUJVP $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolemulpos1.b $e |- B = ( Base ` W ) $.
+    pamnolemulpos1.p $e |- .+ = ( +g ` W ) $.
+    pamnolemulpos1.t $e |- .x. = ( .r ` W ) $.
+    pamnolemulpos1.z $e |- .0. = ( 0g ` W ) $.
+    pamnolemulpos1.o $e |- .1. = ( 1r ` W ) $.
+    pamnolemulpos1.l $e |- .< = ( lt ` W ) $.
+    pamnolemulpos1.s $e |- ( ph -> W e. SRing ) $.
+    pamnolemulpos1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the right by an element above zero does not make an element smaller.
+       Ported from theorem "le__mul__of__pos__right" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolemulpos1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< Y -> ( X
+        .< ( X .x. Y ) \/ X = ( X .x. Y ) ) ) ) $=
+      ( wcel w3a wbr co wceq wo wa simpr wb simp1 adantr simp3 pamnopos1le
+      syl2anc mpbid wi csrg syl srgidcl simp2 3jca pamnolemul2 mpd cv cmodn
+      cpamn wral srg0cl jca pamnmmul1 eqidd breq12d eqeq12d orbi12d ex ) AHBTZI
+      BTZUAZJIDUBZHHIEUCZDUBZHVSUDZUEZVQVRUFZHFEUCZVSDUBZWDVSUDZUEZWBWCFIDUBFIU
+      DUEZWGWCVRWHVQVRUGWCAVPVRWHUHVQAVRAVOVPUIZUJZVQVPVRAVOVPUKUJZABCDFGIJKLMO
+      PQRSULUMUNWCAFBTZVPVOUAWHWGUOWJWCWLVPVOVQWLVRVQGUPTZWLVQAWMWIRUQZBGFLPURU
+      QUJWKVQVOVRAVOVPUSUJZUTABDEGFIJHKLNOQRSVAUMVBWCWEVTWFWAWCWDHVSVSDWCJBTZGK
+      VCVDUBKVEVFZUFVOWDHUDWCWPWQWCWMWPVQWMVRWNUJBGJLOVGUQWCAWQWJSUQVHWOBEFGHJK
+      LNOPVIUMZWCVSVJZVKWCWDHVSVSWRWSVLVMUNVN $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolemulpos2.b $e |- B = ( Base ` W ) $.
+    pamnolemulpos2.p $e |- .+ = ( +g ` W ) $.
+    pamnolemulpos2.t $e |- .x. = ( .r ` W ) $.
+    pamnolemulpos2.z $e |- .0. = ( 0g ` W ) $.
+    pamnolemulpos2.o $e |- .1. = ( 1r ` W ) $.
+    pamnolemulpos2.l $e |- .< = ( lt ` W ) $.
+    pamnolemulpos2.s $e |- ( ph -> W e. SRing ) $.
+    pamnolemulpos2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the left by an element above zero does not make an element smaller.
+       Ported from theorem "le__mul__of__pos__left" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolemulpos2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< Y -> ( X
+        .< ( Y .x. X ) \/ X = ( Y .x. X ) ) ) ) $=
+      ( wcel w3a wbr co wceq wo wa simpr wb simp1 adantr simp3 pamnopos1le
+      syl2anc mpbid wi csrg syl srgidcl simp2 3jca pamnolemul1 mpd cv cmodn
+      cpamn wral srg0cl jca pamnmmulcom pamnmmul1 eqtrd eqidd breq12d eqeq12d
+      orbi12d ex ) AHBTZIBTZUAZJIDUBZHIHEUCZDUBZHWAUDZUEZVSVTUFZFHEUCZWADUBZWFW
+      AUDZUEZWDWEFIDUBFIUDUEZWIWEVTWJVSVTUGWEAVRVTWJUHVSAVTAVQVRUIZUJZVSVRVTAVQ
+      VRUKUJZABCDFGIJKLMOPQRSULUMUNWEAFBTZVRVQUAWJWIUOWLWEWNVRVQVSWNVTVSGUPTZWN
+      VSAWOWKRUQZBGFLPURUQUJZWMVSVQVTAVQVRUSUJZUTABDEGFIJHKLNOQRSVAUMVBWEWGWBWH
+      WCWEWFHWAWADWEWFHFEUCZHWEJBTZGKVCVDUBKVEVFZUFZWNVQUFWFWSUDWEWTXAWEWOWTVSW
+      OVTWPUJBGJLOVGUQWEAXAWLSUQVHZWEWNVQWQWRVHBEGFHJKLNOVIUMWEXBVQWSHUDXCWRBEF
+      GHJKLNOPVJUMVKZWEWAVLZVMWEWFHWAWAXDXEVNVOUNVP $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmulgt1.b $e |- B = ( Base ` W ) $.
+    pamnoltmulgt1.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmulgt1.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmulgt1.o $e |- .1. = ( 1r ` W ) $.
+    pamnoltmulgt1.l $e |- .< = ( lt ` W ) $.
+    pamnoltmulgt1.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmulgt1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying an
+       element above zero on the right by an element above one makes it larger.
+       Ported from theorem "lt__mul__of__pos__of__one__lt__right" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltmulgt1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< X -> ( .1.
+        .< Y -> X .< ( X .x. Y ) ) ) ) $=
+      ( wcel w3a wbr co wi wa cv cmodn cpamn wral wceq csrg simp1 syl adantr
+      srg0cl jca simp2 pamnmmul1 syl2anc simpr srgidcl simp3 3jca pamnoltmul2
+      mpd eqbrtrrd ex ) AGBRZHBRZSZIGCTZEHCTZGGHDUAZCTZUBVHVIUCZVJVLVMVJUCZGEDU
+      AZGVKCVNIBRZFJUDUETJUFUGZUCVFVOGUHVNVPVQVNFUIRZVPVMVRVJVHVRVIVHAVRAVFVGUJ
+      ZPUKZULULBFIKMUMUKVNAVQVMAVJVHAVIVSULULZQUKUNVMVFVJVHVFVIAVFVGUOULULZBDEF
+      GIJKLMNUPUQVNVIVOVKCTZVMVIVJVHVIURULVNVJVIWCUBZVMVJURVNAEBRZVGVFSVJWDUBWA
+      VNWEVGVFVMWEVJVHWEVIVHVRWEVTBFEKNUSUKULULVMVGVJVHVGVIAVFVGUTULULWBVAABCDF
+      EHIGJKLMOPQVBUQVCVCVDVEVE $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmulgt1l.b $e |- B = ( Base ` W ) $.
+    pamnoltmulgt1l.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmulgt1l.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmulgt1l.o $e |- .1. = ( 1r ` W ) $.
+    pamnoltmulgt1l.l $e |- .< = ( lt ` W ) $.
+    pamnoltmulgt1l.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmulgt1l.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying an
+       element above zero on the left by an element above one makes it larger.
+       Ported from theorem "lt__mul__of__pos__of__one__lt__left" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltmulgt1l $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< X -> (
+        .1. .< Y -> X .< ( Y .x. X ) ) ) ) $=
+      ( wcel w3a wbr co wi wa cv cmodn cpamn wral wceq csrg simp1 syl adantr
+      srg0cl jca srgidcl simp2 pamnmmulcom syl2anc pamnmmul1 eqtrd simpr simp3
+      3jca pamnoltmul1 mpd eqbrtrrd ex ) AGBRZHBRZSZIGCTZEHCTZGHGDUAZCTZUBVJVKU
+      CZVLVNVOVLUCZEGDUAZGVMCVPVQGEDUAZGVPIBRZFJUDUETJUFUGZUCZEBRZVHUCVQVRUHVPV
+      SVTVPFUIRZVSVOWCVLVJWCVKVJAWCAVHVIUJZPUKZULULBFIKMUMUKVPAVTVOAVLVJAVKWDUL
+      ULZQUKUNZVPWBVHVOWBVLVJWBVKVJWCWBWEBFEKNUOUKULULZVOVHVLVJVHVKAVHVIUPULULZ
+      UNBDFEGIJKLMUQURVPWAVHVRGUHWGWIBDEFGIJKLMNUSURUTVPVKVQVMCTZVOVKVLVJVKVAUL
+      VPVLVKWJUBZVOVLVAVPAWBVIVHSVLWKUBWFVPWBVIVHWHVOVIVLVJVIVKAVHVIVBULULWIVCA
+      BCDFEHIGJKLMOPQVDURVEVEVFVGVG $.
+  $}
+
+  ${
+    $d p W $.
+    pamnomulsf1.b $e |- B = ( Base ` W ) $.
+    pamnomulsf1.p $e |- .+ = ( +g ` W ) $.
+    pamnomulsf1.t $e |- .x. = ( .r ` W ) $.
+    pamnomulsf1.z $e |- .0. = ( 0g ` W ) $.
+    pamnomulsf1.o $e |- .1. = ( 1r ` W ) $.
+    pamnomulsf1.l $e |- .< = ( lt ` W ) $.
+    pamnomulsf1.s $e |- ( ph -> W e. SRing ) $.
+    pamnomulsf1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the square of
+       an element is one exactly when the element is one.  Ported from theorem
+       "mul__self__eq__one__iff" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnomulsf1 $p |- ( ( ph /\ X e. B ) -> ( ( X .x. X ) = .1. <-> X = .1.
+        ) ) $=
+      ( wcel wa co wceq wb simpl simpr pamnomuleq1 syl3anc anidm a1i bitrd ) AH
+      BSZTZHHEUAFUBZHFUBZUNTZUNULAUKUKUMUOUCAUKUDAUKUEZUPABCDEFGHHIJKLMNOPQRUFU
+      GUOUNUCULUNUHUIUJ $.
+  $}
+
+  ${
+    $d p W $.
+    pamno1ltmulsf.b $e |- B = ( Base ` W ) $.
+    pamno1ltmulsf.t $e |- .x. = ( .r ` W ) $.
+    pamno1ltmulsf.z $e |- .0. = ( 0g ` W ) $.
+    pamno1ltmulsf.o $e |- .1. = ( 1r ` W ) $.
+    pamno1ltmulsf.l $e |- .< = ( lt ` W ) $.
+    pamno1ltmulsf.s $e |- ( ph -> W e. SRing ) $.
+    pamno1ltmulsf.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the square of
+       an element is above one exactly when the element is above one.  Ported
+       from theorem "one__lt__mul__self__iff" in the Foundation library for
+       Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamno1ltmulsf $p |- ( ( ph /\ X e. B ) -> ( .1. .< ( X .x. X ) <-> .1.
+        .< X ) ) $=
+      ( wcel wa co wbr wn wceq wo simpr wb simpl adantr csrg syl srgidcl
+      pamnonlt syl3anc mpbid w3a wi 3jca pamnolemul1 syl2anc mpd pamnolemul2
+      jca srgcl pamnoletr eqidd cv cmodn cpamn wral srg0cl pamnmmul1 breq12d
+      eqeq12d orbi12d mpbird ex con4d pamnm0lt1 pamnmlttr pamnoltmulgt1 impbid
+      ) AGBQZRZEGGDSZCTZEGCTZWBWEWDWBWEUAZWDUAZWBWFRZWGWCECTZWCEUBZUCZWHWCEEDSZ
+      CTZWCWLUBZUCZWKWHWCEGDSZCTWCWPUBUCZWPWLCTWPWLUBUCZRZWOWHWQWRWHGECTGEUBUCZ
+      WQWHWFWTWBWFUDWHAEBQZWAWFWTUEWBAWFAWAUFZUGZWBXAWFWBFUHQZXAWBAXDXBOUIZBFEJ
+      MUJUIZUGZWBWAWFAWAUDZUGZABCFEGHIJLNOPUKULUMZWHAWAXAWAUNWTWQUOXCWHWAXAWAXI
+      XGXIUPABCDFGEHGIJKLNOPUQURUSWHWTWRXJWHAWAXAXAUNWTWRUOXCWHWAXAXAXIXGXGUPAB
+      CDFGEHEIJKLNOPUTURUSVAWHAWCBQZWPBQZWLBQZUNWSWOUOXCWHXKXLXMWHXDWAWAXKWBXDW
+      FXEUGZXIXIBFDGGJKVBZULZWHXDXAWAXLXNXGXIBFDEGJKVBULWHXDXAXAXMXNXGXGBFDEEJK
+      VBULUPABCFWCWPHWLIJLNOPVCURUSWHWMWIWNWJWHWCWCWLECWHWCVDZWHHBQZFIVEVFTIVGV
+      HZRZXAWLEUBWHXRXSWBXRWFWBXDXRXEBFHJLVIUIZUGWHAXSXCPUIVAXGBDEFEHIJKLMVJURZ
+      VKWHWCWCWLEXQYBVLVMUMWHAXAXKWGWKUEXCXGXPABCFEWCHIJLNOPUKULVNVOVPWBWEWDWBW
+      ERZWEGWCCTZRZWDYCWEYDWBWEUDZYCWEYDYFYCHGCTZWEYDUOZYCHECTZWERZYGYCYIWEYCXT
+      YIYCXRXSWBXRWEYAUGZYCAXSWBAWEXBUGZPUIVAZBCEFHIJLMNVQUIYFVAYCXTXRXAWAUNYJY
+      GUOYMYCXRXAWAYKWBXAWEXFUGZWBWAWEXHUGZUPBCFHEHGIJLNVRURUSYCAWAWAYGYHUOYLYO
+      YOABCDEFGGHIJKLMNOPVSULUSUSVAYCXTXAWAXKUNYEWDUOYMYCXAWAXKYNYOYCXDWAWAXKWB
+      XDWEXEUGYOYOXOULUPBCFEGHWCIJLNVRURUSVOVT $.
+  $}
+
+  ${
+    $d p W $.
+    pamnonumcl.b $e |- B = ( Base ` W ) $.
+    pamnonumcl.o $e |- .1. = ( 1r ` W ) $.
+    pamnonumcl.s $e |- ( ph -> W e. SRing ) $.
+    pamnonumcl.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the value of
+       the numeral of a nonnegative integer is an element.  This holds in every
+       semiring.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnonumcl $p |- ( ( ph /\ N e. NN0 ) -> ( N ( .g ` W ) .1. ) e. B ) $=
+      ( cn0 wcel wa cmnd cmg cfv co csrg simpl syl srgmnd simpr srgidcl eqid
+      mulgnn0cl syl3anc ) ADKLZMZENLZUGCBLZDCEOPZQBLUHERLZUIUHAULAUGSITZEUATAUG
+      UBUHULUJUMBECGHUCTBUKEDCGUKUDUEUF $.
+  $}
+
+  ${
+    $d p W $.
+    pamnonumlt.b $e |- B = ( Base ` W ) $.
+    pamnonumlt.p $e |- .+ = ( +g ` W ) $.
+    pamnonumlt.z $e |- .0. = ( 0g ` W ) $.
+    pamnonumlt.o $e |- .1. = ( 1r ` W ) $.
+    pamnonumlt.l $e |- .< = ( lt ` W ) $.
+    pamnonumlt.s $e |- ( ph -> W e. SRing ) $.
+    pamnonumlt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the values of
+       the numerals of two nonnegative integers are in order exactly when the
+       integers are.  Ported from theorem "coe__coe__lt" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnonumlt $p |- ( ( ph /\ M e. NN0 /\ N e. NN0 ) -> ( ( M ( .g ` W )
+        .1. ) .< ( N ( .g ` W ) .1. ) <-> M < N ) ) $=
+      ( cn0 wcel w3a cmg cfv co wbr clt wn wa wceq simpr wi simp1 adantr simp3
+      simp2 pamnrnumlt syl3anc mpd cmnd csrg syl srgmnd srgidcl eqid mulgnn0cl
+      pamnoltasym cv cmodn cpamn wral srg0cl jca pamnmltirr syl2anc oveq1d
+      breq2d mtbird cle wo cr wb nn0re lenlt mpbird leloe mpbid mpjaodan ex
+      con4d impbid ) AFRSZGRSZTZFEHUAUBZUCZGEWMUCZDUDZFGUEUDZWLWQWPWLWQUFZWPUFZ
+      WLWRUGZGFUEUDZWSGFUHZWTXAUGZWOWNDUDZWSXCXAXDWTXAUIXCAWKWJXAXDUJWTAXAWLAWR
+      AWJWKUKZULZULZWTWKXAWLWKWRAWJWKUMZULZULZWTWJXAWLWJWRAWJWKUNZULZULZABCDEGF
+      HIJKLMNOPQUOUPUQXCAWOBSZWNBSZXDWSUJXGXCHURSZWKEBSZXNXCHUSSZXPXCAXRXGPUTZH
+      VAZUTZXJXCXRXQXSBHEKNVBZUTZBWMHGEKWMVCZVDUPXCXPWJXQXOYAXMYCBWMHFEKYDVDZUP
+      ABDHWOWNIJKMOPQVEUPUQWTXBUGZWPWNWNDUDZYFIBSZHJVFVGUDJVHVIZUGXOYGUFYFYHYIY
+      FXRYHYFAXRWTAXBXFULZPUTZBHIKMVJUTYFAYIYJQUTVKYFXPWJXQXOYFXRXPYKXTUTWTWJXB
+      XLULYFXRXQYKYBUTYEUPBDHWNIJKMOVLVMYFWOWNWNDYFGFEWMWTXBUIVNVOVPWTGFVQUDZXA
+      XBVRZWTYLWRWLWRUIWTGVSSZFVSSZYLWRVTWTWKYNXIGWAUTZWTWJYOXLFWAUTZGFWBVMWCWT
+      YNYOYLYMVTYPYQGFWDVMWEWFWGWHWLAWJWKWQWPUJXEXKXHABCDEFGHIJKLMNOPQUOUPWI $.
+  $}
+
+  ${
+    $d p W $.
+    pamnonum11.b $e |- B = ( Base ` W ) $.
+    pamnonum11.p $e |- .+ = ( +g ` W ) $.
+    pamnonum11.z $e |- .0. = ( 0g ` W ) $.
+    pamnonum11.o $e |- .1. = ( 1r ` W ) $.
+    pamnonum11.l $e |- .< = ( lt ` W ) $.
+    pamnonum11.s $e |- ( ph -> W e. SRing ) $.
+    pamnonum11.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the values of
+       the numerals of two nonnegative integers are equal exactly when the
+       integers are:  the numeral map is one-to-one.  Ported from theorem
+       "nat__cast__inj" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnonum11 $p |- ( ( ph /\ M e. NN0 /\ N e. NN0 ) -> ( ( M ( .g ` W )
+        .1. ) = ( N ( .g ` W ) .1. ) <-> M = N ) ) $=
+      ( cn0 wcel w3a cmg cfv co wceq wn wa clt wbr wne simpr wb simp1 adantr
+      simp2 simp3 pamnonumlt syl3anc mpbird wi cmnd csrg syl srgmnd srgidcl
+      eqid mulgnn0cl pamnoltne mpd neneqd necomd wo neqned cr nn0re lttri2
+      syl2anc mpbid mpjaodan ex con4d oveq1d impbid ) AFRSZGRSZTZFEHUAUBZUCZGEW
+      FUCZUDZFGUDZWEWJWIWEWJUEZWIUEZWEWKUFZFGUGUHZWLGFUGUHZWMWNUFZWGWHWPWGWHDUH
+      ZWGWHUIZWPWQWNWMWNUJWPAWCWDWQWNUKWMAWNWEAWKAWCWDULUMZUMZWMWCWNWEWCWKAWCWD
+      UNUMZUMZWMWDWNWEWDWKAWCWDUOUMZUMZABCDEFGHIJKLMNOPQUPUQURWPAWGBSZWHBSZWQWR
+      USWTWPHUTSZWCEBSZXEWPHVASZXGWPAXIWTPVBZHVCZVBZXBWPXIXHXJBHEKNVDZVBZBWFHFE
+      KWFVEZVFZUQWPXGWDXHXFXLXDXNBWFHGEKXOVFZUQABDHWGWHIJKMOPQVGUQVHVIWMWOUFZWG
+      WHXRWHWGXRWHWGDUHZWHWGUIZXRXSWOWMWOUJXRAWDWCXSWOUKWMAWOWSUMZWMWDWOXCUMZWM
+      WCWOXAUMZABCDEGFHIJKLMNOPQUPUQURXRAXFXEXSXTUSYAXRXGWDXHXFXRXIXGXRAXIYAPVB
+      ZXKVBZYBXRXIXHYDXMVBZXQUQXRXGWCXHXEYEYCYFXPUQABDHWHWGIJKMOPQVGUQVHVJVIWMF
+      GUIZWNWOVKZWMFGWEWKUJVLWMFVMSZGVMSZYGYHUKWMWCYIXAFVNVBWMWDYJXCGVNVBFGVOVP
+      VQVRVSVTWEWJWIWEWJUFFGEWFWEWJUJWAVSWB $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoleaddadd1.b $e |- B = ( Base ` W ) $.
+    pamnoleaddadd1.p $e |- .+ = ( +g ` W ) $.
+    pamnoleaddadd1.z $e |- .0. = ( 0g ` W ) $.
+    pamnoleaddadd1.l $e |- .< = ( lt ` W ) $.
+    pamnoleaddadd1.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleaddadd1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the first of
+       three summands is less than or equal to the sum.  Ported from theorem
+       "le__add__add__left" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoleaddadd1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X
+        .< ( ( X .+ Y ) .+ Z ) \/ X = ( ( X .+ Y ) .+ Z ) ) ) $=
+      ( wcel w3a wa co wbr wceq wo simpl simpr simp1d cmnd csrg syl srgmnd
+      simp2d simp3d mndcl syl3anc pamnoleaddr eqidd cv cmodn cpamn wral srg0cl
+      jca pamnmaddass syl2anc eqcomd breq12d eqeq12d orbi12d mpbid ) AFBQZGBQZI
+      BQZRZSZFFGICTZCTZDUAZFVPUBZUCZFFGCTICTZDUAZFVTUBZUCVNAVJVOBQZVSAVMUDZVNVJ
+      VKVLAVMUEZUFVNEUGQZVKVLWCVNEUHQZWFVNAWGWDOUIZEUJUIVNVJVKVLWEUKVNVJVKVLWEU
+      LBCEGIKLUMUNABCDEFVOHJKLMNOPUOUNVNVQWAVRWBVNFFVPVTDVNFUPZVNVTVPVNHBQZEJUQ
+      URUAJUSUTZSVMVTVPUBVNWJWKVNWGWJWHBEHKMVAUIVNAWKWDPUIVBWEBCEFGHIJKLMVCVDVE
+      ZVFVNFFVPVTWIWLVGVHVI $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoleaddadd2.b $e |- B = ( Base ` W ) $.
+    pamnoleaddadd2.p $e |- .+ = ( +g ` W ) $.
+    pamnoleaddadd2.z $e |- .0. = ( 0g ` W ) $.
+    pamnoleaddadd2.l $e |- .< = ( lt ` W ) $.
+    pamnoleaddadd2.s $e |- ( ph -> W e. SRing ) $.
+    pamnoleaddadd2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the second of
+       three summands is less than or equal to the sum.  Ported from theorem
+       "le__add__add__right" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoleaddadd2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Y
+        .< ( ( X .+ Y ) .+ Z ) \/ Y = ( ( X .+ Y ) .+ Z ) ) ) $=
+      ( wcel w3a wa co wbr wceq wo simpl simpr simp2d simp1d pamnoleaddr
+      syl3anc eqidd cv cmodn cpamn wral csrg syl srg0cl jca pamnmaddcom syl2anc
+      breq12d eqeq12d orbi12d mpbid cmnd srgmnd mndcl simp3d wi 3jca pamnoletr
+      mpd ) AFBQZGBQZIBQZRZSZGFGCTZDUAZGVRUBZUCZVRVRICTZDUAVRWBUBUCZSZGWBDUAGWB
+      UBUCZVQWAWCVQGGFCTZDUAZGWFUBZUCZWAVQAVNVMWIAVPUDZVQVMVNVOAVPUEZUFZVQVMVNV
+      OWKUGZABCDEGFHJKLMNOPUHUIVQWGVSWHVTVQGGWFVRDVQGUJZVQHBQZEJUKULUAJUMUNZSVN
+      VMSWFVRUBVQWOWPVQEUOQZWOVQAWQWJOUPZBEHKMUQUPVQAWPWJPUPURVQVNVMWLWMURBCEGF
+      HJKLMUSUTZVAVQGGWFVRWNWSVBVCVDVQAVRBQZVOWCWJVQEVEQZVMVNWTVQWQXAWREVFUPZWM
+      WLBCEFGKLVGUIZVQVMVNVOWKVHZABCDEVRIHJKLMNOPUHUIURVQAVNWTWBBQZRWDWEVIWJVQV
+      NWTXEWLXCVQXAWTVOXEXBXCXDBCEVRIKLVGUIVJABDEGVRHWBJKMNOPVKUTVL $.
+  $}
+
+  ${
+    $d p W $.
+    pamno2pos.b $e |- B = ( Base ` W ) $.
+    pamno2pos.p $e |- .+ = ( +g ` W ) $.
+    pamno2pos.z $e |- .0. = ( 0g ` W ) $.
+    pamno2pos.o $e |- .1. = ( 1r ` W ) $.
+    pamno2pos.l $e |- .< = ( lt ` W ) $.
+    pamno2pos.s $e |- ( ph -> W e. SRing ) $.
+    pamno2pos.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, two, written `
+       ( .1. .+ .1. ) ` , is above zero.  Ported from theorem "two__pos" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamno2pos $p |- ( ph -> .0. .< ( .1. .+ .1. ) ) $=
+      ( wcel co wbr id csrg syl srgidcl pamnrlt1 syl2anc ) AAEBPZGEECQDRASZAFTP
+      ZUEAAUGUFNUABFEILUBUAABCDEFEGHIJKLMNOUCUD $.
+  $}
+
+  ${
+    $d p W $.
+    pamnole2mul.b $e |- B = ( Base ` W ) $.
+    pamnole2mul.p $e |- .+ = ( +g ` W ) $.
+    pamnole2mul.t $e |- .x. = ( .r ` W ) $.
+    pamnole2mul.z $e |- .0. = ( 0g ` W ) $.
+    pamnole2mul.o $e |- .1. = ( 1r ` W ) $.
+    pamnole2mul.l $e |- .< = ( lt ` W ) $.
+    pamnole2mul.s $e |- ( ph -> W e. SRing ) $.
+    pamnole2mul.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, every element
+       is less than or equal to its double.  Ported from theorem
+       "le__two__mul__left" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnole2mul $p |- ( ( ph /\ X e. B ) -> ( X .< ( ( .1. .+ .1. ) .x. X )
+        \/ X = ( ( .1. .+ .1. ) .x. X ) ) ) $=
+      ( wcel wa co wbr wceq wo simpl pamno2pos syl wi simpr cmnd csrg srgmnd
+      srgidcl mndcl syl3anc pamnolemulpos2 mpd ) AHBSZTZIFFCUAZDUBZHUTHEUAZDUBH
+      VBUCUDZUSAVAAURUEZABCDFGIJKLNOPQRUFUGUSAURUTBSZVAVCUHVDAURUIUSGUJSZFBSZVG
+      VEUSGUKSZVFUSAVHVDQUGZGULUGUSVHVGVIBGFKOUMUGZVJBCGFFKLUNUOABCDEFGHUTIJKLM
+      NOPQRUPUOUQ $.
+  $}
+
+  ${
+    $d p W $.
+    pamnop1le2mul.b $e |- B = ( Base ` W ) $.
+    pamnop1le2mul.p $e |- .+ = ( +g ` W ) $.
+    pamnop1le2mul.t $e |- .x. = ( .r ` W ) $.
+    pamnop1le2mul.z $e |- .0. = ( 0g ` W ) $.
+    pamnop1le2mul.o $e |- .1. = ( 1r ` W ) $.
+    pamnop1le2mul.l $e |- .< = ( lt ` W ) $.
+    pamnop1le2mul.s $e |- ( ph -> W e. SRing ) $.
+    pamnop1le2mul.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the successor
+       of an element above zero is less than or equal to its double.  Ported
+       from theorem "succ__le__double__of__pos" in the Foundation library for
+       Lean (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnop1le2mul $p |- ( ( ph /\ X e. B ) -> ( .0. .< X -> ( ( X .+ .1. )
+        .< ( ( .1. .+ .1. ) .x. X ) \/ ( X .+ .1. ) = ( ( .1. .+ .1. ) .x. X )
+        ) ) ) $=
+      ( wcel wa wbr co wceq wo simpr wb simpl adantr pamnopos1le syl2anc mpbid
+      w3a wi csrg syl srgidcl 3jca pamnoleadd2 mpd eqidd cv cmodn cpamn wral
+      srg0cl jca cmnd srgmnd mndcl syl3anc pamnmmulcom pamnmdistr eqtrd
+      pamnmmul1 oveq12d eqcomd breq12d eqeq12d orbi12d ex ) AHBSZTZIHDUAZHFCUBZ
+      FFCUBZHEUBZDUAZWDWFUCZUDZWBWCTZWDHHCUBZDUAZWDWKUCZUDZWIWJFHDUAFHUCUDZWNWJ
+      WCWOWBWCUEWJAWAWCWOUFWBAWCAWAUGZUHZWBWAWCAWAUEUHZABCDFGHIJKLNOPQRUIUJUKWJ
+      AFBSZWAWAULWOWNUMWQWJWSWAWAWBWSWCWBGUNSZWSWBAWTWPQUOZBGFKOUPUOUHZWRWRUQAB
+      CDGFHIHJKLNPQRURUJUSWJWLWGWMWHWJWDWDWKWFDWJWDUTZWJWFWKWJWFHFEUBZXDCUBZWKW
+      JWFHWEEUBZXEWJIBSZGJVAVBUAJVCVDZTZWEBSZWATWFXFUCWJXGXHWJWTXGWBWTWCXAUHZBG
+      IKNVEUOWJAXHWQRUOVFZWJXJWAWJGVGSZWSWSXJWJWTXMXKGVHUOXBXBBCGFFKLVIVJWRVFBE
+      GWEHIJKMNVKUJWJXIWAWSWSULXFXEUCXLWJWAWSWSWRXBXBUQBCEGHFIFJKLMNVLUJVMWJXDH
+      XDHCWJXIWAXDHUCXLWRBEFGHIJKMNOVNUJZXNVOVMVPZVQWJWDWDWKWFXCXOVRVSUKVT $.
+  $}
+
+  ${
+    $d p W $.
+    pamno2mulp1lt.b $e |- B = ( Base ` W ) $.
+    pamno2mulp1lt.p $e |- .+ = ( +g ` W ) $.
+    pamno2mulp1lt.t $e |- .x. = ( .r ` W ) $.
+    pamno2mulp1lt.z $e |- .0. = ( 0g ` W ) $.
+    pamno2mulp1lt.o $e |- .1. = ( 1r ` W ) $.
+    pamno2mulp1lt.l $e |- .< = ( lt ` W ) $.
+    pamno2mulp1lt.s $e |- ( ph -> W e. SRing ) $.
+    pamno2mulp1lt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, if ` X ` is
+       below ` Y ` then the double of ` X ` plus one is below the double of ` Y
+       ` .  Ported from theorem "two__mul__add__one__lt__two__mul__of__lt" in
+       the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamno2mulp1lt $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> ( ( (
+        .1. .+ .1. ) .x. X ) .+ .1. ) .< ( ( .1. .+ .1. ) .x. Y ) ) ) $=
+      ( wcel w3a wbr co wa wceq wo simp1 adantr csrg syl srgidcl pamnoltp1
+      syl2anc wi cmnd srgmnd mndcl syl3anc simp2 srgcl 3jca pamnoltadd2 mpd
+      simpr wb simp3 pamnoltp1le mpbid pamnolemul2 cv cmodn cpamn wral srg0cl
+      jca pamnmdistr pamnmmul1 oveq2d eqtrd eqidd breq12d eqeq12d orbi12d
+      pamnoltletr ex ) AHBTZIBTZUAZHIDUBZFFCUCZHEUCZFCUCZWJIEUCZDUBZWHWIUDZWLWK
+      WJCUCZDUBZWPWMDUBZWPWMUEZUFZUDZWNWOWQWTWOFWJDUBZWQWOAFBTZXBWHAWIAWFWGUGZU
+      HZWHXCWIWHGUITZXCWHAXFXDRUJZBGFLPUKUJUHZABCDFGFJKLMOPQRSULUMWOAXCWJBTZWKB
+      TZUAXBWQUNXEWOXCXIXJXHWOGUOTZXCXCXIWOXFXKWHXFWIXGUHZGUPUJZXHXHBCGFFLMUQUR
+      ZWOXFXIWFXJXLXNWHWFWIAWFWGUSUHZBGEWJHLNUTURZVAABCDGFWJJWKKLMOQRSVBUMVCWOW
+      JHFCUCZEUCZWMDUBZXRWMUEZUFZWTWOXQIDUBXQIUEUFZYAWOWIYBWHWIVDWOAWFWGWIYBVEX
+      EXOWHWGWIAWFWGVFUHZABCDFGHIJKLMOPQRSVGURVHWOAXQBTZWGXIUAYBYAUNXEWOYDWGXIW
+      OXKWFXCYDXMXOXHBCGHFLMUQURYCXNVAABDEGXQIJWJKLNOQRSVIUMVCWOXSWRXTWSWOXRWPW
+      MWMDWOXRWKWJFEUCZCUCZWPWOJBTZGKVJVKUBKVLVMZUDZXIWFXCUAXRYFUEWOYGYHWOXFYGX
+      LBGJLOVNUJWOAYHXESUJVOZWOXIWFXCXNXOXHVABCEGWJHJFKLMNOVPUMWOYEWJWKCWOYIXIY
+      EWJUEYJXNBEFGWJJKLNOPVQUMVRVSZWOWMVTZWAWOXRWPWMWMYKYLWBWCVHVOWOAWLBTZWPBT
+      ZWMBTZUAXAWNUNXEWOYMYNYOWOXKXJXCYMXMXPXHBCGWKFLMUQURWOXKXJXIYNXMXPXNBCGWK
+      WJLMUQURWOXFXIWGYOXLXNYCBGEWJILNUTURVAABDGWLWPJWMKLOQRSWDUMVCWE $.
+  $}
+
+  ${
+    $d p W $.
+    pamnole2.b $e |- B = ( Base ` W ) $.
+    pamnole2.p $e |- .+ = ( +g ` W ) $.
+    pamnole2.z $e |- .0. = ( 0g ` W ) $.
+    pamnole2.o $e |- .1. = ( 1r ` W ) $.
+    pamnole2.l $e |- .< = ( lt ` W ) $.
+    pamnole2.s $e |- ( ph -> W e. SRing ) $.
+    pamnole2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the elements
+       less than or equal to two, written ` ( .1. .+ .1. ) ` , are zero, one
+       and two.  Ported from theorem "le__two__iff__eq__zero__or__one__or__two"
+       in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnole2 $p |- ( ( ph /\ X e. B ) -> ( ( X .< ( .1. .+ .1. ) \/ X = (
+        .1. .+ .1. ) ) <-> ( X = .0. \/ X = .1. \/ X = ( .1. .+ .1. ) ) ) ) $=
+      ( wcel wa co wbr wceq wo w3o wb simpl simpr pamnolt2 syl2anc pamnole1
+      bitrd orbi1d df-3or a1i bitr4d ) AGBQZRZGEECSZDTZGUQUAZUBGHUAZGEUAZUBZUSU
+      BZUTVAUSUCZUPURVBUSUPURGEDTVAUBZVBUPAUOURVEUDAUOUEZAUOUFZABCDEFGHIJKLMNOP
+      UGUHUPAUOVEVBUDVFVGABCDEFGHIJKLMNOPUIUHUJUKVDVCUDUPUTVAUSULUMUN $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltmulsf.b $e |- B = ( Base ` W ) $.
+    pamnoltmulsf.t $e |- .x. = ( .r ` W ) $.
+    pamnoltmulsf.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltmulsf.l $e |- .< = ( lt ` W ) $.
+    pamnoltmulsf.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltmulsf.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, squaring keeps
+       the order.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnoltmulsf $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> ( X .x.
+        X ) .< ( Y .x. Y ) ) ) $=
+      ( wcel w3a wbr co wa wceq wo simpr orcd wi simp1 adantr simp2 simp3 3jca
+      pamnolemul2 syl2anc mpd cv cmodn cpamn wral csrg syl srg0cl jca pamnm0le
+      pamnolelttr pamnoltmul1 srgcl syl3anc ex ) AFBPZGBPZQZFGCRZFFDSZGGDSZCRZV
+      JVKTZVLFGDSZCRVLVPUAUBZVPVMCRZTZVNVOVQVRVOVKFGUAZUBZVQVOVKVTVJVKUCZUDVOAV
+      HVIVHQWAVQUEVJAVKAVHVIUFZUGZVOVHVIVHVJVHVKAVHVIUHUGZVJVIVKAVHVIUIUGZWEUJA
+      BCDEFGHFIJKLMNOUKULUMVOHGCRZVRVOHFCRHFUAUBZVKTZWGVOWHVKVOHBPZEIUNUORIUPUQ
+      ZTVHWHVOWJWKVJWJVKVJEURPZWJVJAWLWCNUSZBEHJLUTUSUGZVOAWKWDOUSVAWEBCEFHIJLM
+      VBULWBVAVOAWJVHVIQWIWGUEWDVOWJVHVIWNWEWFUJABCEHFHGIJLMNOVCULUMVOVKWGVRUEZ
+      WBVOAVHVIVIQVKWOUEWDVOVHVIVIWEWFWFUJABCDEFGHGIJKLMNOVDULUMUMVAVOAVLBPZVPB
+      PZVMBPZQVSVNUEWDVOWPWQWRVOWLVHVHWPVJWLVKWMUGZWEWEBEDFFJKVEVFVOWLVHVIWQWSW
+      EWFBEDFGJKVEVFVOWLVIVIWRWSWFWFBEDGGJKVEVFUJABCEVLVPHVMIJLMNOVCULUMVG $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolemulsf2.b $e |- B = ( Base ` W ) $.
+    pamnolemulsf2.t $e |- .x. = ( .r ` W ) $.
+    pamnolemulsf2.z $e |- .0. = ( 0g ` W ) $.
+    pamnolemulsf2.l $e |- .< = ( lt ` W ) $.
+    pamnolemulsf2.s $e |- ( ph -> W e. SRing ) $.
+    pamnolemulsf2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, squaring keeps
+       less or equal.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnolemulsf2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .< Y \/ X = Y
+        ) -> ( ( X .x. X ) .< ( Y .x. Y ) \/ ( X .x. X ) = ( Y .x. Y ) ) ) ) $=
+      ( wcel w3a wbr wceq wo co wa simpr wi simp1 adantr simp2 simp3 3jca
+      pamnolemul1 syl2anc mpd pamnolemul2 jca csrg syl srgcl syl3anc pamnoletr
+      ex ) AFBPZGBPZQZFGCRFGSTZFFDUAZGGDUAZCRVEVFSTZVCVDUBZVEGFDUAZCRVEVISTZVIV
+      FCRVIVFSTZUBZVGVHVJVKVHVDVJVCVDUCZVHAVAVBVAQVDVJUDVCAVDAVAVBUEUFZVHVAVBVA
+      VCVAVDAVAVBUGUFZVCVBVDAVAVBUHUFZVOUIABCDEFGHFIJKLMNOUJUKULVHVDVKVMVHAVAVB
+      VBQVDVKUDVNVHVAVBVBVOVPVPUIABCDEFGHGIJKLMNOUMUKULUNVHAVEBPZVIBPZVFBPZQVLV
+      GUDVNVHVQVRVSVHEUOPZVAVAVQVHAVTVNNUPZVOVOBEDFFJKUQURVHVTVBVAVRWAVPVOBEDGF
+      JKUQURVHVTVBVBVSWAVPVPBEDGGJKUQURUIABCEVEVIHVFIJLMNOUSUKULUT $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltsq.b $e |- B = ( Base ` W ) $.
+    pamnoltsq.t $e |- .x. = ( .r ` W ) $.
+    pamnoltsq.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltsq.l $e |- .< = ( lt ` W ) $.
+    pamnoltsq.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltsq.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the squares of
+       two elements are in order exactly when the elements are.  This is
+       sq__lt__sq of the Lean file with the square written as a product.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltsq $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .x. X ) .< ( Y
+        .x. Y ) <-> X .< Y ) ) $=
+      ( wcel w3a co wbr wn wa wceq wo simpr wb simp1 adantr simp2 simp3
+      pamnonlt syl3anc mpbid wi pamnolemulsf2 mpd csrg syl srgcl mpbird ex
+      con4d pamnoltmulsf impbid ) AFBPZGBPZQZFFDRZGGDRZCSZFGCSZVFVJVIVFVJTZVITZ
+      VFVKUAZVLVHVGCSVHVGUBUCZVMGFCSGFUBUCZVNVMVKVOVFVKUDVMAVDVEVKVOUEVFAVKAVDV
+      EUFZUGZVFVDVKAVDVEUHZUGZVFVEVKAVDVEUIZUGZABCEFGHIJLMNOUJUKULVMAVEVDVOVNUM
+      VQWAVSABCDEGFHIJKLMNOUNUKUOVMAVGBPZVHBPZVLVNUEVQVMEUPPZVDVDWBVMAWDVQNUQZV
+      SVSBEDFFJKURUKVMWDVEVEWCWEWAWABEDGGJKURUKABCEVGVHHIJLMNOUJUKUSUTVAVFAVDVE
+      VJVIUMVPVRVTABCDEFGHIJKLMNOVBUKVC $.
+  $}
+
+  ${
+    $d p W $.
+    pamnolesq.b $e |- B = ( Base ` W ) $.
+    pamnolesq.t $e |- .x. = ( .r ` W ) $.
+    pamnolesq.z $e |- .0. = ( 0g ` W ) $.
+    pamnolesq.l $e |- .< = ( lt ` W ) $.
+    pamnolesq.s $e |- ( ph -> W e. SRing ) $.
+    pamnolesq.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the squares of
+       two elements are less than or equal exactly when the elements are.  This
+       is sq__le__sq of the Lean file with the square written as a product.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnolesq $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( ( X .x. X ) .< ( Y
+        .x. Y ) \/ ( X .x. X ) = ( Y .x. Y ) ) <-> ( X .< Y \/ X = Y ) ) ) $=
+      ( wcel w3a co wbr wceq wo wn wb simp1 csrg syl simp2 srgcl syl3anc simp3
+      pamnonle pamnoltsq bitrd bitr4d con4bid ) AFBPZGBPZQZFFDRZGGDRZCSUSUTTUAZ
+      FGCSFGTUAZURVAUBZGFCSZVBUBZURVCUTUSCSZVDURAUSBPZUTBPZVCVFUCAUPUQUDZUREUEP
+      ZUPUPVGURAVJVINUFZAUPUQUGZVLBEDFFJKUHUIURVJUQUQVHVKAUPUQUJZVMBEDGGJKUHUIA
+      BCEUSUTHIJLMNOUKUIURAUQUPVFVDUCVIVMVLABCDEGFHIJKLMNOULUIUMURAUPUQVEVDUCVI
+      VLVMABCEFGHIJLMNOUKUIUNUO $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoltsqself.b $e |- B = ( Base ` W ) $.
+    pamnoltsqself.t $e |- .x. = ( .r ` W ) $.
+    pamnoltsqself.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltsqself.o $e |- .1. = ( 1r ` W ) $.
+    pamnoltsqself.l $e |- .< = ( lt ` W ) $.
+    pamnoltsqself.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltsqself.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       above one is below its square.  This is lt__square__of__lt of the Lean
+       file with the square written as a product.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltsqself $p |- ( ( ph /\ X e. B ) -> ( .1. .< X -> X .< ( X .x. X
+        ) ) ) $=
+      ( wcel wa wbr co simpr wi cv cmodn cpamn wral csrg simpl syl srg0cl
+      adantr jca pamnm0lt1 w3a srgidcl 3jca pamnmlttr syl2anc mpd pamnoltmulgt1
+      syl3anc ex ) AGBQZRZEGCSZGGGDTCSZVDVERZVEVFVDVEUAZVGHGCSZVEVFUBZVGHECSZVE
+      RZVIVGVKVEVGHBQZFIUCUDSIUEUFZRZVKVGVMVNVDVMVEVDFUGQZVMVDAVPAVCUHZOUIZBFHJ
+      LUJUIUKZVGAVNVDAVEVQUKZPUIULZBCEFHIJLMNUMUIVHULVGVOVMEBQZVCUNVLVIUBWAVGVM
+      WBVCVSVDWBVEVDVPWBVRBFEJMUOUIUKVDVCVEAVCUAUKZUPBCFHEHGIJLNUQURUSVGAVCVCVI
+      VJUBVTWCWCABCDEFGGHIJKLMNOPUTVAUSUSVB $.
+  $}
+
+  ${
+    $d p W $.
+    pamno2mullesq.b $e |- B = ( Base ` W ) $.
+    pamno2mullesq.p $e |- .+ = ( +g ` W ) $.
+    pamno2mullesq.t $e |- .x. = ( .r ` W ) $.
+    pamno2mullesq.z $e |- .0. = ( 0g ` W ) $.
+    pamno2mullesq.o $e |- .1. = ( 1r ` W ) $.
+    pamno2mullesq.l $e |- .< = ( lt ` W ) $.
+    pamno2mullesq.s $e |- ( ph -> W e. SRing ) $.
+    pamno2mullesq.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the double of
+       an element which is at least two is less than or equal to its square.
+       This is two__mul__le__sq of the Lean file with the square written as a
+       product.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamno2mullesq $p |- ( ( ph /\ X e. B ) -> ( ( ( .1. .+ .1. ) .< X \/ (
+        .1. .+ .1. ) = X ) -> ( ( ( .1. .+ .1. ) .x. X ) .< ( X .x. X ) \/ ( (
+        .1. .+ .1. ) .x. X ) = ( X .x. X ) ) ) ) $=
+      ( wcel wa co w3a wbr wceq wo wi simpl cmnd csrg syl srgmnd srgidcl mndcl
+      syl3anc simpr 3jca pamnolemul1 syl2anc ) AHBSZTZAFFCUAZBSZUSUSUBVAHDUCVAH
+      UDUEVAHEUAZHHEUAZDUCVCVDUDUEUFAUSUGZUTVBUSUSUTGUHSZFBSZVGVBUTGUISZVFUTAVH
+      VEQUJZGUKUJUTVHVGVIBGFKOULUJZVJBCGFFKLUMUNAUSUOZVKUPABDEGVAHIHJKMNPQRUQUR
+      $.
+  $}
+
+  ${
+    $d p W $.
+    pamno2mulltsq.b $e |- B = ( Base ` W ) $.
+    pamno2mulltsq.p $e |- .+ = ( +g ` W ) $.
+    pamno2mulltsq.t $e |- .x. = ( .r ` W ) $.
+    pamno2mulltsq.z $e |- .0. = ( 0g ` W ) $.
+    pamno2mulltsq.o $e |- .1. = ( 1r ` W ) $.
+    pamno2mulltsq.l $e |- .< = ( lt ` W ) $.
+    pamno2mulltsq.s $e |- ( ph -> W e. SRing ) $.
+    pamno2mulltsq.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the double of
+       an element above two is below its square.  This is two__mul__lt__sq of
+       the Lean file with the square written as a product.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamno2mulltsq $p |- ( ( ph /\ X e. B ) -> ( ( .1. .+ .1. ) .< X -> ( (
+        .1. .+ .1. ) .x. X ) .< ( X .x. X ) ) ) $=
+      ( wcel wa co wbr simpl adantr pamno2pos syl simpr jca cv cmodn cpamn wral
+      w3a wi csrg srg0cl cmnd srgmnd srgidcl mndcl syl3anc 3jca pamnmlttr
+      syl2anc mpd pamnoltmul1 ex ) AHBSZTZFFCUAZHDUBZVJHEUAHHEUADUBZVIVKTZIHDUB
+      ZVLVMIVJDUBZVKTZVNVMVOVKVMAVOVIAVKAVHUCZUDZABCDFGIJKLNOPQRUEUFVIVKUGZUHVM
+      IBSZGJUIUJUBJUKULZTVTVJBSZVHUMVPVNUNVMVTWAVIVTVKVIGUOSZVTVIAWCVQQUFZBGIKN
+      UPUFUDZVMAWAVRRUFUHVMVTWBVHWEVMGUQSZFBSZWGWBVMWCWFVIWCVKWDUDZGURUFVMWCWGW
+      HBGFKOUSUFZWIBCGFFKLUTVAZVIVHVKAVHUGUDZVBBDGIVJIHJKNPVCVDVEVMVKVNVLUNZVSV
+      MAWBVHVHUMVKWLUNVRVMWBVHVHWJWKWKVBABDEGVJHIHJKMNPQRVFVDVEVEVG $.
+  $}
+
+  ${
+    $d p W $.
+    pamnomulsfpos.b $e |- B = ( Base ` W ) $.
+    pamnomulsfpos.t $e |- .x. = ( .r ` W ) $.
+    pamnomulsfpos.z $e |- .0. = ( 0g ` W ) $.
+    pamnomulsfpos.l $e |- .< = ( lt ` W ) $.
+    pamnomulsfpos.s $e |- ( ph -> W e. SRing ) $.
+    pamnomulsfpos.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the square of
+       an element is above zero exactly when the element is.  This is
+       opos__lt__sq__pos__iff of the Lean file with the square written as a
+       product.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnomulsfpos $p |- ( ( ph /\ X e. B ) -> ( .0. .< ( X .x. X ) <-> .0.
+        .< X ) ) $=
+      ( wcel wa co wbr wceq simpr adantr cv cmodn cpamn wral csrg simpl syl
+      srg0cl jca pamnmmul0 syl2anc oveq12d eqtr3d breqtrrd wn pamnmltirr
+      pm2.21dd wo pamnm0le mpjaodan ex wi pamnomulpos syl3anc mpd impbid ) AFBO
+      ZPZGFFDQZCRZGFCRZVIVKVLVIVKPZVLVLGFSZVMVLTVMVNPZGGCRZVLVOGVJGCVMVKVNVIVKT
+      UAVOGGDQZGVJVOGBOZEHUBUCRHUDUEZPZVRVQGSVMVTVNVMVRVSVIVRVKVIEUFOZVRVIAWAAV
+      HUGZMUHBEGIKUIUHUAZVMAVSVIAVKWBUANUHUJZUAZVMVRVNWCUAZBDEGGHIJKUKULVOGFGFD
+      VMVNTZWGUMUNUOVOVTVRVPUPWEWFBCEGGHIKLUQULURVMVTVHVLVNUSWDVIVHVKAVHTZUABCE
+      FGHIKLUTULVAVBVIVLVKVIVLPZVLVLPZVKWIVLVLVIVLTZWKUJWIAVHVHWJVKVCVIAVLWBUAV
+      IVHVLWHUAZWLABCDEFFGHIJKLMNVDVEVFVBVG $.
+  $}
+
+  ${
+    $d p W $.
+    pamnoaddsucc.b $e |- B = ( Base ` W ) $.
+    pamnoaddsucc.p $e |- .+ = ( +g ` W ) $.
+    pamnoaddsucc.z $e |- .0. = ( 0g ` W ) $.
+    pamnoaddsucc.o $e |- .1. = ( 1r ` W ) $.
+    pamnoaddsucc.s $e |- ( ph -> W e. SRing ) $.
+    pamnoaddsucc.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding a
+       successor gives the successor of the sum, which is the axiom addSucc of
+       Robinson's theory Q.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnoaddsucc $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .+ ( Y .+ .1. )
+        ) = ( ( X .+ Y ) .+ .1. ) ) $=
+      ( wcel w3a co cv cmodn wbr cpamn wral wa wceq csrg simp1 syl srg0cl jca
+      simp2 simp3 srgidcl 3jca pamnmaddass syl2anc eqcomd ) AFBPZGBPZQZFGCRDCRZ
+      FGDCRCRZUTHBPZEISTUAIUBUCZUDURUSDBPZQVAVBUEUTVCVDUTEUFPZVCUTAVFAURUSUGZNU
+      HZBEHJLUIUHUTAVDVGOUHUJUTURUSVEAURUSUKAURUSULUTVFVEVHBEDJMUMUHUNBCEFGHDIJ
+      KLUOUPUQ $.
+  $}
+
+  ${
+    $d p W $.
+    pamnomulsucc.b $e |- B = ( Base ` W ) $.
+    pamnomulsucc.p $e |- .+ = ( +g ` W ) $.
+    pamnomulsucc.t $e |- .x. = ( .r ` W ) $.
+    pamnomulsucc.z $e |- .0. = ( 0g ` W ) $.
+    pamnomulsucc.o $e |- .1. = ( 1r ` W ) $.
+    pamnomulsucc.s $e |- ( ph -> W e. SRing ) $.
+    pamnomulsucc.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying by
+       a successor, which is the axiom mulSucc of Robinson's theory Q.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnomulsucc $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .x. ( Y .+ .1. )
+        ) = ( ( X .x. Y ) .+ X ) ) $=
+      ( wcel w3a co cv cmodn wbr cpamn wral wa wceq csrg simp1 syl srg0cl jca
+      simp2 simp3 srgidcl 3jca pamnmdistr syl2anc pamnmmul1 oveq2d eqtrd ) AGBR
+      ZHBRZSZGHECTDTZGHDTZGEDTZCTZVFGCTVDIBRZFJUAUBUCJUDUEZUFZVBVCEBRZSVEVHUGVD
+      VIVJVDFUHRZVIVDAVMAVBVCUIZPUJZBFIKNUKUJVDAVJVNQUJULZVDVBVCVLAVBVCUMZAVBVC
+      UNVDVMVLVOBFEKOUOUJUPBCDFGHIEJKLMNUQURVDVGGVFCVDVKVBVGGUGVPVQBDEFGIJKMNOU
+      SURUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .+ $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    pamno0orsucc.b $e |- B = ( Base ` W ) $.
+    pamno0orsucc.p $e |- .+ = ( +g ` W ) $.
+    pamno0orsucc.z $e |- .0. = ( 0g ` W ) $.
+    pamno0orsucc.o $e |- .1. = ( 1r ` W ) $.
+    pamno0orsucc.l $e |- .< = ( lt ` W ) $.
+    pamno0orsucc.s $e |- ( ph -> W e. SRing ) $.
+    pamno0orsucc.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, every element
+       is zero or a successor, which is the axiom zeroOrSucc of Robinson's
+       theory Q.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamno0orsucc $p |- ( ( ph /\ X e. B ) -> ( X = .0. \/ E. y e. B X = ( y
+        .+ .1. ) ) ) $=
+      ( wcel wa wceq cv co wrex wn wne simpr neqned wi simpl adantr pamnosucc
+      syl2anc mpd ex orrd ) AHCRZSZHITZHBUAFDUBTBCUCZUQURUDZUSUQUTSZHIUEZUSVAHI
+      UQUTUFUGVAAUPVBUSUHUQAUTAUPUIUJUQUPUTAUPUFUJABCDEFGHIJKLMNOPQUKULUMUNUO
+      $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .0. $.
+    $d z .1. $.
+    $d z .< $.
+    pamnoltdef.b $e |- B = ( Base ` W ) $.
+    pamnoltdef.p $e |- .+ = ( +g ` W ) $.
+    pamnoltdef.z $e |- .0. = ( 0g ` W ) $.
+    pamnoltdef.o $e |- .1. = ( 1r ` W ) $.
+    pamnoltdef.l $e |- .< = ( lt ` W ) $.
+    pamnoltdef.s $e |- ( ph -> W e. SRing ) $.
+    pamnoltdef.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below another one exactly when the other one is a sum with the successor
+       of the first, which is the axiom ltDef of Robinson's theory Q.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnoltdef $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y <-> E. z e. B
+        ( z .+ ( X .+ .1. ) ) = Y ) ) $=
+      ( wcel w3a wbr co wceq wo cv wrex wb simp1 simp2 simp3 pamnoltp1le
+      syl3anc cmnd csrg syl srgmnd srgidcl mndcl pamnoleex wa cmodn cpamn wral
+      adantr srg0cl jca simpr pamnmaddcom syl2anc eqeq1d rexbidva 3bitrd ) AHCS
+      ZICSZTZHIEUAZHFDUBZIEUAVQIUCUDZVQBUEZDUBZIUCZBCUFZVSVQDUBZIUCZBCUFVOAVMVN
+      VPVRUGAVMVNUHZAVMVNUIZAVMVNUJZACDEFGHIJKLMNOPQRUKULVOAVQCSZVNVRWBUGWEVOGU
+      MSZVMFCSZWHVOGUNSZWIVOAWKWEQUOZGUPUOWFVOWKWJWLCGFLOUQUOCDGHFLMURULZWGABCD
+      EGVQIJKLMNPQRUSULVOWAWDBCVOVSCSZUTZVTWCIWOJCSZGKUEVAUAKVBVCZUTWHWNUTVTWCU
+      CWOWPWQWOWKWPVOWKWNWLVDCGJLNVEUOWOAWQVOAWNWEVDRUOVFWOWHWNVOWHWNWMVDVOWNVG
+      VFCDGVQVSJKLMNVHVIVJVKVL $.
+  $}
+
   $c TFRewn $.
 
   $( Extend class notation with the constant ` TFRewn ` . $)

@@ -572039,11 +572039,13 @@ $)
      (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
   df-nc1st $a |- NC1st = ( 1st o. `' NCPair ) $.
 
-  $( Define the second component of the pair coded by a nonnegative integer,
-     see ~ df-ncpair .  AI generated:  this definition and its description
-     were written by the Claude Fable 5.2 AI model, not by a human.
-     (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
-  df-nc2nd $a |- NC2nd = ( 2nd o. `' NCPair ) $.
+  ${
+    $( Define the second component of the pair coded by a nonnegative integer,
+       see ~ df-ncpair .  AI generated:  this definition and its description
+       were written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-nc2nd $a |- NC2nd = ( 2nd o. `' NCPair ) $.
+  $}
 
 
 $(
@@ -572333,11 +572335,13 @@ $)
           /\ ( t LApp ( LNum ` n ) ) ( t* ` LBeta ) ( LNum ` m ) ) } ) $.
   $}
 
-  $( Define the class of lambda definable functions:  the partial functions
-     computed by some lambda term, see ~ df-lamfn .  AI generated:  this
-     definition and its description were written by the Claude Fable 5.2 AI
-     model, not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
-  df-lamdef $a |- LamDef = ran LamFn $.
+  ${
+    $( Define the class of lambda definable functions:  the partial functions
+       computed by some lambda term, see ~ df-lamfn .  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2 AI
+       model, not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-lamdef $a |- LamDef = ran LamFn $.
+  $}
 
 
 $(
@@ -572421,11 +572425,13 @@ $)
               /\ m = ( # ` ( `' ( 2nd ` c ) " { 1 } ) ) ) ) } ) $.
   $}
 
-  $( Define the class of Turing computable functions:  the partial functions
-     computed by some Turing machine, see ~ df-tmfn .  AI generated:  this
-     definition and its description were written by the Claude Fable 5.2 AI
-     model, not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
-  df-tmcomp $a |- TMComp = ( TMFn " TM ) $.
+  ${
+    $( Define the class of Turing computable functions:  the partial functions
+       computed by some Turing machine, see ~ df-tmfn .  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2 AI
+       model, not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-tmcomp $a |- TMComp = ( TMFn " TM ) $.
+  $}
 
 
 $( Begin $[ set-guidesetc.mm $] $)

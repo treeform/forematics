@@ -183632,6 +183632,34 @@ $)
   $}
 
   ${
+    $( The absolute value of a complex number is at most ` sqrt 2 ` times
+       the larger of the absolute values of its real and imaginary parts.
+       Compare ~ absrele and ~ absimle .  Ported from theorem
+       "Complex.norm__le__sqrt__two__mul__max" in Lean's Mathlib
+       (Mathlib.Analysis.Complex.Norm).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    absmaxreim $p |- ( A e. CC -> ( abs ` A ) <_ ( ( sqrt ` 2 ) x. if ( (
+        abs ` ( Re ` A ) ) <_ ( abs ` ( Im ` A ) ) , ( abs ` ( Im ` A ) ) , (
+        abs ` ( Re ` A ) ) ) ) ) $=
+      ( wcel cabs cfv c2 cle cmul co cexp caddc recnd abscld resqcld cr syl2anc
+      wbr absge0d cc0 le2sqd mpbid cc csqrt cre cim recld imcld ifcld max1 0red
+      cif letrd max2 le2addd absvalsq2 wceq absresq syl oveq12d eqtr4d 2re 0le2
+      a1i resqrtcld sqmuld 2cnd sqsqrtd oveq1d 2timesd 3eqtrd remulcld sqrtge0d
+      id 3brtr4d mulge0d mpbird ) AUABZACDZEUBDZAUCDZCDZAUDDZCDZFPZWBVTUJZGHZFP
+      VQEIHZWEEIHZFPVPVTEIHZWBEIHZJHZWDEIHZWKJHZWFWGFVPWHWIWKWKVPVTVPVSVPVSVPAV
+      PVLZUEZKZLZMVPWBVPWAVPWAVPAWMUFZKZLZMVPWDVPWCWBVTNWSWPUGZMZXAVPVTWDFPZWHW
+      KFPVPVTNBZWBNBZXBWPWSVTWBUHOZVPVTWDWPWTVPVSWOQZVPRVTWDVPUIWPWTXFXEUKZSTVP
+      WBWDFPZWIWKFPVPXCXDXHWPWSVTWBULOVPWBWDWSWTVPWAWRQXGSTUMVPWFVSEIHZWAEIHZJH
+      WJAUNVPWHXIWIXJJVPVSNBWHXIUOWNVSUPUQVPWANBWIXJUOWQWAUPUQURUSVPWGVREIHZWKG
+      HEWKGHWLVPVRWDVPVRVPEENBVPUTVBZREFPVPVAVBZVCZKVPWDWTKVDVPXKEWKGVPEVPVEVFV
+      GVPWKVPWKXAKVHVIVMVPVQWEVPAWMLVPVRWDXNWTVJVPAWMQVPVRWDXNWTVPEXLXMVKXGVNSV
+      O $.
+  $}
+
+  ${
     sqaddge2muld.a $e |- ( ph -> A e. RR ) $.
     sqaddge2muld.b $e |- ( ph -> B e. RR ) $.
     $( Twice a product of two reals is at most the sum of their squares, the

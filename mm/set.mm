@@ -627492,6 +627492,2540 @@ $)
       $.
   $}
 
+  ${
+    $d w x y $.
+    $d w x y B $.
+    $d w x y W $.
+    $d w x y .< $.
+    $d w V $.
+    lewval.b $e |- B = ( Base ` W ) $.
+    lewval.l $e |- .< = ( lt ` W ) $.
+    $( Value of the less or equal relation ~ df-lew of a structure:  the
+       pairs of elements of the base which are in the strict order or equal.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewval $p |- ( W e. V -> ( <_w ` W ) = { <. x , y >. | ( ( x e. B /\ y
+        e. B ) /\ ( x .< y \/ x = y ) ) } ) $=
+      ( wcel vw cv cbs cfv wa cplt wbr wceq wo copab cvv clew df-lew fveq2
+      eqtr4di eleq2d anbi12d breqd orbi1d opabbidv elex cxp fvex eqeltri xpex
+      opabssxp ssexi a1i fvmptd3 ) FEIZJFAKZJKZLMZIZBKZVBIZNZUTVDVAOMZPZUTVDQZR
+      ZNZABSUTCIZVDCIZNZUTVDDPZVIRZNZABSZTUATABJUBVAFQZVKVQABVSVFVNVJVPVSVCVLVE
+      VMVSVBCUTVSVBFLMZCVAFLUCGUDZUEVSVBCVDWAUEUFVSVHVOVIVSVGDUTVDVSVGFOMDVAFOU
+      CHUDUGUHUFUIFEUJVRTIUSVRCCUKCCCVTTGFLULUMZWBUNVPABCCUOUPUQUR $.
+  $}
+
+  ${
+    $d x y B $.
+    $d x y W $.
+    $d x y X $.
+    $d x y Y $.
+    $d x y .< $.
+    brlew.b $e |- B = ( Base ` W ) $.
+    brlew.l $e |- .< = ( lt ` W ) $.
+    brlew.e $e |- .<_ = ( <_w ` W ) $.
+    $( The less or equal relation ~ df-lew of a structure holds between two
+       elements of the base exactly when they are in the strict order or equal.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    brlew $p |- ( W e. V -> ( X .<_ Y <-> ( ( X e. B /\ Y e. B ) /\ ( X .<
+        Y \/ X = Y ) ) ) ) $=
+      ( wcel wbr vx cv vy wa wceq wo copab clew cfv lewval eqtrid breqd breq12
+      eqeq12 orbi12d eqid brab2a bitrdi ) EDKZFGCLFGMNZAKONZAKPULUMBLZULUMQZRZP
+      MOSZLFAKGAKPFGBLZFGQZRZPUKCUQFGUKCETUAUQJMOABDEHIUBUCUDUPUTMOFGAAUQULFQUM
+      GQPUNURUOUSULFUMGBUEULFUMGUFUGUQUHUIUJ $.
+  $}
+
+  ${
+    $d p W $.
+    lewb.b $e |- B = ( Base ` W ) $.
+    lewb.l $e |- .< = ( lt ` W ) $.
+    lewb.e $e |- .<_ = ( <_w ` W ) $.
+    lewb.s $e |- ( ph -> W e. SRing ) $.
+    lewb.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       less than or equal to another one ~ df-lew exactly when it is below it
+       or equal to it.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    lewb $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .<_ Y <-> ( X .< Y \/ X
+        = Y ) ) ) $=
+      ( wcel w3a wbr wa wceq wo csrg wb simp1 syl brlew simp2 simp3 jca
+      biantrurd bitr4d ) AFBNZGBNZOZFGDPZUJUKQZFGCPFGRSZQZUOULETNZUMUPUAULAUQAU
+      JUKUBLUCBCDTEFGIJKUDUCULUNUOULUJUKAUJUKUEAUJUKUFUGUHUI $.
+  $}
+
+  ${
+    $d p W $.
+    lewid.b $e |- B = ( Base ` W ) $.
+    lewid.l $e |- .< = ( lt ` W ) $.
+    lewid.e $e |- .<_ = ( <_w ` W ) $.
+    lewid.s $e |- ( ph -> W e. SRing ) $.
+    lewid.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       is reflexive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    lewid $p |- ( ( ph /\ X e. B ) -> X .<_ X ) $=
+      ( wcel wa wbr wceq wo simpl simpr pamnoleid syl2anc wb lewb syl3anc
+      mpbird ) AFBMZNZFFDOZFFCOFFPQZUGAUFUIAUFRZAUFSZABCEFGHIKLTUAUGAUFUFUHUIUB
+      UJUKUKABCDEFFGHIJKLUCUDUE $.
+  $}
+
+  ${
+    $d p W $.
+    lewtr.b $e |- B = ( Base ` W ) $.
+    lewtr.z $e |- .0. = ( 0g ` W ) $.
+    lewtr.l $e |- .< = ( lt ` W ) $.
+    lewtr.e $e |- .<_ = ( <_w ` W ) $.
+    lewtr.s $e |- ( ph -> W e. SRing ) $.
+    lewtr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       is transitive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    lewtr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .<_ Y
+        /\ Y .<_ Z ) -> X .<_ Z ) ) $=
+      ( wcel w3a wa wbr wi wceq wo simpl simpr pamnoletr syl2anc wb simp1d
+      simp2d lewb syl3anc simp3d anbi12d imbi12d mpbird ) AFBQZGBQZIBQZRZSZFGDT
+      ZGIDTZSZFIDTZUAFGCTFGUBUCZGICTGIUBUCZSZFICTFIUBUCZUAZVAAUTVJAUTUDZAUTUEZA
+      BCEFGHIJKLMOPUFUGVAVDVHVEVIVAVBVFVCVGVAAUQURVBVFUHVKVAUQURUSVLUIZVAUQURUS
+      VLUJZABCDEFGJKMNOPUKULVAAURUSVCVGUHVKVNVAUQURUSVLUMZABCDEGIJKMNOPUKULUNVA
+      AUQUSVEVIUHVKVMVOABCDEFIJKMNOPUKULUOUP $.
+  $}
+
+  ${
+    $d p W $.
+    lewasym.b $e |- B = ( Base ` W ) $.
+    lewasym.z $e |- .0. = ( 0g ` W ) $.
+    lewasym.l $e |- .< = ( lt ` W ) $.
+    lewasym.e $e |- .<_ = ( <_w ` W ) $.
+    lewasym.s $e |- ( ph -> W e. SRing ) $.
+    lewasym.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       is antisymmetric.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    lewasym $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .<_ Y /\ Y .<_ X )
+        -> X = Y ) ) $=
+      ( wcel w3a wbr wa wceq wi wo simp1 simp2 simp3 pamnoleasym syl3anc wb
+      lewb anbi12d biidd imbi12d mpbird ) AFBPZGBPZQZFGDRZGFDRZSZFGTZUAFGCRUTUB
+      ZGFCRGFTUBZSZUTUAZUPAUNUOVDAUNUOUCZAUNUOUDZAUNUOUEZABCEFGHIJKLNOUFUGUPUSV
+      CUTUTUPUQVAURVBUPAUNUOUQVAUHVEVFVGABCDEFGIJLMNOUIUGUPAUOUNURVBUHVEVGVFABC
+      DEGFIJLMNOUIUGUJUPUTUKULUM $.
+  $}
+
+  ${
+    $d p W $.
+    lewtri.b $e |- B = ( Base ` W ) $.
+    lewtri.z $e |- .0. = ( 0g ` W ) $.
+    lewtri.l $e |- .< = ( lt ` W ) $.
+    lewtri.e $e |- .<_ = ( <_w ` W ) $.
+    lewtri.s $e |- ( ph -> W e. SRing ) $.
+    lewtri.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       is total.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lewtri $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .<_ Y \/ Y .<_ X ) )
+        $=
+      ( wcel w3a wbr wo wceq simp1 simp2 simp3 pamnoletri syl3anc wb lewb
+      orbi12d mpbird ) AFBPZGBPZQZFGDRZGFDRZSFGCRFGTSZGFCRGFTSZSZULAUJUKUQAUJUK
+      UAZAUJUKUBZAUJUKUCZABCEFGHIJKLNOUDUEULUMUOUNUPULAUJUKUMUOUFURUSUTABCDEFGI
+      JLMNOUGUEULAUKUJUNUPUFURUTUSABCDEGFIJLMNOUGUEUHUI $.
+  $}
+
+  ${
+    $d p W $.
+    lewnle.b $e |- B = ( Base ` W ) $.
+    lewnle.z $e |- .0. = ( 0g ` W ) $.
+    lewnle.l $e |- .< = ( lt ` W ) $.
+    lewnle.e $e |- .<_ = ( <_w ` W ) $.
+    lewnle.s $e |- ( ph -> W e. SRing ) $.
+    lewnle.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       not less than or equal to another one exactly when it is above it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewnle $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( -. X .<_ Y <-> Y .< X )
+        ) $=
+      ( wcel w3a wbr wn wb wceq wo simp1 simp2 simp3 pamnonle syl3anc lewb
+      notbid biidd bibi12d mpbird ) AFBPZGBPZQZFGDRZSZGFCRZTFGCRFGUAUBZSZURTZUO
+      AUMUNVAAUMUNUCZAUMUNUDZAUMUNUEZABCEFGHIJKLNOUFUGUOUQUTURURUOUPUSUOAUMUNUP
+      USTVBVCVDABCDEFGIJLMNOUHUGUIUOURUJUKUL $.
+  $}
+
+  ${
+    $d p W $.
+    lewltletr.b $e |- B = ( Base ` W ) $.
+    lewltletr.z $e |- .0. = ( 0g ` W ) $.
+    lewltletr.l $e |- .< = ( lt ` W ) $.
+    lewltletr.e $e |- .<_ = ( <_w ` W ) $.
+    lewltletr.s $e |- ( ph -> W e. SRing ) $.
+    lewltletr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, below followed
+       by less or equal gives below.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    lewltletr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .<
+        Y /\ Y .<_ Z ) -> X .< Z ) ) $=
+      ( wcel w3a wa wbr wi wceq wo simpl simpr pamnoltletr syl2anc biidd wb
+      simp2d simp3d lewb syl3anc anbi12d imbi12d mpbird ) AFBQZGBQZIBQZRZSZFGCT
+      ZGIDTZSZFICTZUAVBGICTGIUBUCZSZVEUAZVAAUTVHAUTUDZAUTUEZABCEFGHIJKLMOPUFUGV
+      AVDVGVEVEVAVBVBVCVFVAVBUHVAAURUSVCVFUIVIVAUQURUSVJUJVAUQURUSVJUKABCDEGIJK
+      MNOPULUMUNVAVEUHUOUP $.
+  $}
+
+  ${
+    $d p W $.
+    lewleltr.b $e |- B = ( Base ` W ) $.
+    lewleltr.z $e |- .0. = ( 0g ` W ) $.
+    lewleltr.l $e |- .< = ( lt ` W ) $.
+    lewleltr.e $e |- .<_ = ( <_w ` W ) $.
+    lewleltr.s $e |- ( ph -> W e. SRing ) $.
+    lewleltr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, less or equal
+       followed by below gives below.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    lewleltr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .<_
+        Y /\ Y .< Z ) -> X .< Z ) ) $=
+      ( wcel w3a wa wbr wi wceq wo simpl simpr pamnolelttr syl2anc wb simp1d
+      simp2d lewb syl3anc biidd anbi12d imbi12d mpbird ) AFBQZGBQZIBQZRZSZFGDTZ
+      GICTZSZFICTZUAFGCTFGUBUCZVCSZVEUAZVAAUTVHAUTUDZAUTUEZABCEFGHIJKLMOPUFUGVA
+      VDVGVEVEVAVBVFVCVCVAAUQURVBVFUHVIVAUQURUSVJUIVAUQURUSVJUJABCDEFGJKMNOPUKU
+      LVAVCUMUNVAVEUMUOUP $.
+  $}
+
+  ${
+    $d p W $.
+    lew0.b $e |- B = ( Base ` W ) $.
+    lew0.z $e |- .0. = ( 0g ` W ) $.
+    lew0.l $e |- .< = ( lt ` W ) $.
+    lew0.e $e |- .<_ = ( <_w ` W ) $.
+    lew0.s $e |- ( ph -> W e. SRing ) $.
+    lew0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, zero is less
+       than or equal to every element.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    lew0 $p |- ( ( ph /\ X e. B ) -> .0. .<_ X ) $=
+      ( wcel wa wbr wceq wo simpl simpr pamno0le syl2anc wb csrg syl srg0cl
+      lewb syl3anc mpbird ) AFBOZPZGFDQZGFCQGFRSZULAUKUNAUKTZAUKUAZABCEFGHIJKMN
+      UBUCULAGBOZUKUMUNUDUOULEUEOZUQULAURUOMUFBEGIJUGUFUPABCDEGFHIKLMNUHUIUJ $.
+  $}
+
+  ${
+    $d p W $.
+    lewle0.b $e |- B = ( Base ` W ) $.
+    lewle0.z $e |- .0. = ( 0g ` W ) $.
+    lewle0.l $e |- .< = ( lt ` W ) $.
+    lewle0.e $e |- .<_ = ( <_w ` W ) $.
+    lewle0.s $e |- ( ph -> W e. SRing ) $.
+    lewle0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the only
+       element less than or equal to zero is zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewle0 $p |- ( ( ph /\ X e. B ) -> ( X .<_ .0. <-> X = .0. ) ) $=
+      ( wcel wa wbr wceq wb wo simpl simpr pamnole0 syl2anc csrg syl srg0cl
+      lewb syl3anc biidd bibi12d mpbird ) AFBOZPZFGDQZFGRZSFGCQUPTZUPSZUNAUMURA
+      UMUAZAUMUBZABCEFGHIJKMNUCUDUNUOUQUPUPUNAUMGBOZUOUQSUSUTUNEUEOZVAUNAVBUSMU
+      FBEGIJUGUFABCDEFGHIKLMNUHUIUNUPUJUKUL $.
+  $}
+
+  ${
+    $d p W $.
+    lewadd1.b $e |- B = ( Base ` W ) $.
+    lewadd1.p $e |- .+ = ( +g ` W ) $.
+    lewadd1.z $e |- .0. = ( 0g ` W ) $.
+    lewadd1.l $e |- .< = ( lt ` W ) $.
+    lewadd1.e $e |- .<_ = ( <_w ` W ) $.
+    lewadd1.s $e |- ( ph -> W e. SRing ) $.
+    lewadd1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the right keeps less or equal.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewadd1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<_ Y
+        -> ( X .+ Z ) .<_ ( Y .+ Z ) ) ) $=
+      ( wcel w3a wa wbr co wi wceq wo simpl simpr pamnoleadd1 syl2anc wb simp1d
+      simp2d lewb syl3anc cmnd csrg syl srgmnd simp3d mndcl imbi12d mpbird ) AG
+      BSZHBSZJBSZTZUAZGHEUBZGJCUCZHJCUCZEUBZUDGHDUBGHUEUFZVJVKDUBVJVKUEUFZUDZVH
+      AVGVOAVGUGZAVGUHZABCDFGHIJKLMNOQRUIUJVHVIVMVLVNVHAVDVEVIVMUKVPVHVDVEVFVQU
+      LZVHVDVEVFVQUMZABDEFGHKLOPQRUNUOVHAVJBSZVKBSZVLVNUKVPVHFUPSZVDVFVTVHFUQSZ
+      WBVHAWCVPQURFUSURZVRVHVDVEVFVQUTZBCFGJLMVAUOVHWBVEVFWAWDVSWEBCFHJLMVAUOAB
+      DEFVJVKKLOPQRUNUOVBVC $.
+  $}
+
+  ${
+    $d p W $.
+    lewadd2.b $e |- B = ( Base ` W ) $.
+    lewadd2.p $e |- .+ = ( +g ` W ) $.
+    lewadd2.z $e |- .0. = ( 0g ` W ) $.
+    lewadd2.l $e |- .< = ( lt ` W ) $.
+    lewadd2.e $e |- .<_ = ( <_w ` W ) $.
+    lewadd2.s $e |- ( ph -> W e. SRing ) $.
+    lewadd2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the left keeps less or equal.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewadd2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<_ Y
+        -> ( Z .+ X ) .<_ ( Z .+ Y ) ) ) $=
+      ( wcel w3a wa wbr co wi wceq wo simpl simpr pamnoleadd2 syl2anc wb simp1d
+      simp2d lewb syl3anc cmnd csrg syl srgmnd simp3d mndcl imbi12d mpbird ) AG
+      BSZHBSZJBSZTZUAZGHEUBZJGCUCZJHCUCZEUBZUDGHDUBGHUEUFZVJVKDUBVJVKUEUFZUDZVH
+      AVGVOAVGUGZAVGUHZABCDFGHIJKLMNOQRUIUJVHVIVMVLVNVHAVDVEVIVMUKVPVHVDVEVFVQU
+      LZVHVDVEVFVQUMZABDEFGHKLOPQRUNUOVHAVJBSZVKBSZVLVNUKVPVHFUPSZVFVDVTVHFUQSZ
+      WBVHAWCVPQURFUSURZVHVDVEVFVQUTZVRBCFJGLMVAUOVHWBVFVEWAWDWEVSBCFJHLMVAUOAB
+      DEFVJVKKLOPQRUNUOVBVC $.
+  $}
+
+  ${
+    $d p W $.
+    lewadd1b.b $e |- B = ( Base ` W ) $.
+    lewadd1b.p $e |- .+ = ( +g ` W ) $.
+    lewadd1b.z $e |- .0. = ( 0g ` W ) $.
+    lewadd1b.l $e |- .< = ( lt ` W ) $.
+    lewadd1b.e $e |- .<_ = ( <_w ` W ) $.
+    lewadd1b.s $e |- ( ph -> W e. SRing ) $.
+    lewadd1b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the right neither creates nor destroys less or equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewadd1b $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .+ Z
+        ) .<_ ( Y .+ Z ) <-> X .<_ Y ) ) $=
+      ( wcel w3a wa co wbr wb wceq wo simpl simpr pamnoleadd1b syl2anc cmnd
+      csrg syl srgmnd simp1d simp3d mndcl syl3anc simp2d lewb bibi12d mpbird )
+      AGBSZHBSZJBSZTZUAZGJCUBZHJCUBZEUCZGHEUCZUDVHVIDUCVHVIUEUFZGHDUCGHUEUFZUDZ
+      VGAVFVNAVFUGZAVFUHZABCDFGHIJKLMNOQRUIUJVGVJVLVKVMVGAVHBSZVIBSZVJVLUDVOVGF
+      UKSZVCVEVQVGFULSZVSVGAVTVOQUMFUNUMZVGVCVDVEVPUOZVGVCVDVEVPUPZBCFGJLMUQURV
+      GVSVDVEVRWAVGVCVDVEVPUSZWCBCFHJLMUQURABDEFVHVIKLOPQRUTURVGAVCVDVKVMUDVOWB
+      WDABDEFGHKLOPQRUTURVAVB $.
+  $}
+
+  ${
+    $d p W $.
+    lewaddr.b $e |- B = ( Base ` W ) $.
+    lewaddr.p $e |- .+ = ( +g ` W ) $.
+    lewaddr.z $e |- .0. = ( 0g ` W ) $.
+    lewaddr.l $e |- .< = ( lt ` W ) $.
+    lewaddr.e $e |- .<_ = ( <_w ` W ) $.
+    lewaddr.s $e |- ( ph -> W e. SRing ) $.
+    lewaddr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       less than or equal to its sum with any element.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewaddr $p |- ( ( ph /\ X e. B /\ Y e. B ) -> X .<_ ( X .+ Y ) ) $=
+      ( wcel w3a co wbr wceq wo simp1 simp2 simp3 pamnoleaddr syl3anc wb cmnd
+      csrg syl srgmnd mndcl lewb mpbird ) AGBRZHBRZSZGGHCTZEUAZGUTDUAGUTUBUCZUS
+      AUQURVBAUQURUDZAUQURUEZAUQURUFZABCDFGHIJKLMNPQUGUHUSAUQUTBRZVAVBUIVCVDUSF
+      UJRZUQURVFUSFUKRZVGUSAVHVCPULFUMULVDVEBCFGHKLUNUHABDEFGUTJKNOPQUOUHUP $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .0. $.
+    $d z .< $.
+    $d z .<_ $.
+    lewex.b $e |- B = ( Base ` W ) $.
+    lewex.p $e |- .+ = ( +g ` W ) $.
+    lewex.z $e |- .0. = ( 0g ` W ) $.
+    lewex.l $e |- .< = ( lt ` W ) $.
+    lewex.e $e |- .<_ = ( <_w ` W ) $.
+    lewex.s $e |- ( ph -> W e. SRing ) $.
+    lewex.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       less than or equal to another one exactly when the other one is obtained
+       from it by adding an element.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    lewex $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .<_ Y <-> E. z e. B ( X
+        .+ z ) = Y ) ) $=
+      ( wcel w3a wbr cv co wceq wrex wb wo simp1 simp2 simp3 pamnoleex syl3anc
+      lewb biidd bibi12d mpbird ) AHCSZICSZTZHIFUAZHBUBDUCIUDBCUEZUFHIEUAHIUDUG
+      ZVAUFZUSAUQURVCAUQURUHZAUQURUIZAUQURUJZABCDEGHIJKLMNOQRUKULUSUTVBVAVAUSAU
+      QURUTVBUFVDVEVFACEFGHIKLOPQRUMULUSVAUNUOUP $.
+  $}
+
+  ${
+    $d p W $.
+    lewltp1.b $e |- B = ( Base ` W ) $.
+    lewltp1.p $e |- .+ = ( +g ` W ) $.
+    lewltp1.z $e |- .0. = ( 0g ` W ) $.
+    lewltp1.o $e |- .1. = ( 1r ` W ) $.
+    lewltp1.l $e |- .< = ( lt ` W ) $.
+    lewltp1.e $e |- .<_ = ( <_w ` W ) $.
+    lewltp1.s $e |- ( ph -> W e. SRing ) $.
+    lewltp1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below another one exactly when its successor is less than or equal to
+       the other one.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    lewltp1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y <-> ( X .+ .1. )
+        .<_ Y ) ) $=
+      ( wcel w3a wbr co wb wceq wo simp1 simp2 simp3 pamnoltp1le syl3anc biidd
+      cmnd csrg syl srgmnd srgidcl mndcl lewb bibi12d mpbird ) AHBTZIBTZUAZHIDU
+      BZHECUCZIFUBZUDVEVFIDUBVFIUEUFZUDZVDAVBVCVIAVBVCUGZAVBVCUHZAVBVCUIZABCDEG
+      HIJKLMNOPRSUJUKVDVEVEVGVHVDVEULVDAVFBTZVCVGVHUDVJVDGUMTZVBEBTZVMVDGUNTZVN
+      VDAVPVJRUOZGUPUOVKVDVPVOVQBGELOUQUOBCGHELMURUKVLABDFGVFIKLPQRSUSUKUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    lewltp1b.b $e |- B = ( Base ` W ) $.
+    lewltp1b.p $e |- .+ = ( +g ` W ) $.
+    lewltp1b.z $e |- .0. = ( 0g ` W ) $.
+    lewltp1b.o $e |- .1. = ( 1r ` W ) $.
+    lewltp1b.l $e |- .< = ( lt ` W ) $.
+    lewltp1b.e $e |- .<_ = ( <_w ` W ) $.
+    lewltp1b.s $e |- ( ph -> W e. SRing ) $.
+    lewltp1b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below the successor of ` Y ` exactly when it is less than or equal to `
+       Y ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewltp1b $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< ( Y .+ .1. ) <->
+        X .<_ Y ) ) $=
+      ( wcel w3a co wbr wb wceq wo simp1 simp2 simp3 pamnoltp1b syl3anc biidd
+      lewb bibi12d mpbird ) AHBTZIBTZUAZHIECUBDUCZHIFUCZUDUSHIDUCHIUEUFZUDZURAU
+      PUQVBAUPUQUGZAUPUQUHZAUPUQUIZABCDEGHIJKLMNOPRSUJUKURUSUSUTVAURUSULURAUPUQ
+      UTVAUDVCVDVEABDFGHIKLPQRSUMUKUNUO $.
+  $}
+
+  ${
+    $d p W $.
+    lewmul1.b $e |- B = ( Base ` W ) $.
+    lewmul1.t $e |- .x. = ( .r ` W ) $.
+    lewmul1.z $e |- .0. = ( 0g ` W ) $.
+    lewmul1.l $e |- .< = ( lt ` W ) $.
+    lewmul1.e $e |- .<_ = ( <_w ` W ) $.
+    lewmul1.s $e |- ( ph -> W e. SRing ) $.
+    lewmul1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the right keeps less or equal.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    lewmul1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<_ Y
+        -> ( X .x. Z ) .<_ ( Y .x. Z ) ) ) $=
+      ( wcel w3a wa wbr co wi wceq wo simpl simpr pamnolemul1 syl2anc wb simp1d
+      simp2d lewb syl3anc csrg syl simp3d srgcl imbi12d mpbird ) AGBSZHBSZJBSZT
+      ZUAZGHEUBZGJDUCZHJDUCZEUBZUDGHCUBGHUEUFZVHVICUBVHVIUEUFZUDZVFAVEVMAVEUGZA
+      VEUHZABCDFGHIJKLMNOQRUIUJVFVGVKVJVLVFAVBVCVGVKUKVNVFVBVCVDVOULZVFVBVCVDVO
+      UMZABCEFGHKLOPQRUNUOVFAVHBSZVIBSZVJVLUKVNVFFUPSZVBVDVRVFAVTVNQUQZVPVFVBVC
+      VDVOURZBFDGJLMUSUOVFVTVCVDVSWAVQWBBFDHJLMUSUOABCEFVHVIKLOPQRUNUOUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    lewmul2.b $e |- B = ( Base ` W ) $.
+    lewmul2.t $e |- .x. = ( .r ` W ) $.
+    lewmul2.z $e |- .0. = ( 0g ` W ) $.
+    lewmul2.l $e |- .< = ( lt ` W ) $.
+    lewmul2.e $e |- .<_ = ( <_w ` W ) $.
+    lewmul2.s $e |- ( ph -> W e. SRing ) $.
+    lewmul2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying on
+       the left keeps less or equal.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    lewmul2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<_ Y
+        -> ( Z .x. X ) .<_ ( Z .x. Y ) ) ) $=
+      ( wcel w3a wa wbr co wi wceq wo simpl simpr pamnolemul2 syl2anc wb simp1d
+      simp2d lewb syl3anc csrg syl simp3d srgcl imbi12d mpbird ) AGBSZHBSZJBSZT
+      ZUAZGHEUBZJGDUCZJHDUCZEUBZUDGHCUBGHUEUFZVHVICUBVHVIUEUFZUDZVFAVEVMAVEUGZA
+      VEUHZABCDFGHIJKLMNOQRUIUJVFVGVKVJVLVFAVBVCVGVKUKVNVFVBVCVDVOULZVFVBVCVDVO
+      UMZABCEFGHKLOPQRUNUOVFAVHBSZVIBSZVJVLUKVNVFFUPSZVDVBVRVFAVTVNQUQZVFVBVCVD
+      VOURZVPBFDJGLMUSUOVFVTVDVCVSWAWBVQBFDJHLMUSUOABCEFVHVIKLOPQRUNUOUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    lewpos1.b $e |- B = ( Base ` W ) $.
+    lewpos1.p $e |- .+ = ( +g ` W ) $.
+    lewpos1.z $e |- .0. = ( 0g ` W ) $.
+    lewpos1.o $e |- .1. = ( 1r ` W ) $.
+    lewpos1.l $e |- .< = ( lt ` W ) $.
+    lewpos1.e $e |- .<_ = ( <_w ` W ) $.
+    lewpos1.s $e |- ( ph -> W e. SRing ) $.
+    lewpos1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       above zero exactly when it is at least one.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewpos1 $p |- ( ( ph /\ X e. B ) -> ( .0. .< X <-> .1. .<_ X ) ) $=
+      ( wcel wa wbr wb wceq wo simpl simpr pamnopos1le syl2anc biidd csrg syl
+      srgidcl lewb syl3anc bibi12d mpbird ) AHBSZTZIHDUAZEHFUAZUBUSEHDUAEHUCUDZ
+      UBZURAUQVBAUQUEZAUQUFZABCDEGHIJKLMNOQRUGUHURUSUSUTVAURUSUIURAEBSZUQUTVAUB
+      VCURGUJSZVEURAVFVCQUKBGEKNULUKVDABDFGEHJKOPQRUMUNUOUP $.
+  $}
+
+  ${
+    $d p W $.
+    lewmulpos1.b $e |- B = ( Base ` W ) $.
+    lewmulpos1.p $e |- .+ = ( +g ` W ) $.
+    lewmulpos1.t $e |- .x. = ( .r ` W ) $.
+    lewmulpos1.z $e |- .0. = ( 0g ` W ) $.
+    lewmulpos1.o $e |- .1. = ( 1r ` W ) $.
+    lewmulpos1.l $e |- .< = ( lt ` W ) $.
+    lewmulpos1.e $e |- .<_ = ( <_w ` W ) $.
+    lewmulpos1.s $e |- ( ph -> W e. SRing ) $.
+    lewmulpos1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying by
+       an element above zero on the right does not make an element smaller.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewmulpos1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< Y -> X .<_ (
+        X .x. Y ) ) ) $=
+      ( wcel w3a wbr co wi wceq wo simp1 simp2 simp3 pamnolemulpos1 syl3anc
+      biidd wb csrg syl srgcl lewb imbi12d mpbird ) AIBUBZJBUBZUCZKJDUDZIIJEUEZ
+      GUDZUFVEIVFDUDIVFUGUHZUFZVDAVBVCVIAVBVCUIZAVBVCUJZAVBVCUKZABCDEFHIJKLMNOP
+      QRTUAULUMVDVEVEVGVHVDVEUNVDAVBVFBUBZVGVHUOVJVKVDHUPUBZVBVCVMVDAVNVJTUQVKV
+      LBHEIJMOURUMABDGHIVFLMRSTUAUSUMUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    lewmulpos2.b $e |- B = ( Base ` W ) $.
+    lewmulpos2.p $e |- .+ = ( +g ` W ) $.
+    lewmulpos2.t $e |- .x. = ( .r ` W ) $.
+    lewmulpos2.z $e |- .0. = ( 0g ` W ) $.
+    lewmulpos2.o $e |- .1. = ( 1r ` W ) $.
+    lewmulpos2.l $e |- .< = ( lt ` W ) $.
+    lewmulpos2.e $e |- .<_ = ( <_w ` W ) $.
+    lewmulpos2.s $e |- ( ph -> W e. SRing ) $.
+    lewmulpos2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying by
+       an element above zero on the left does not make an element smaller.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewmulpos2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< Y -> X .<_ (
+        Y .x. X ) ) ) $=
+      ( wcel w3a wbr co wi wceq wo simp1 simp2 simp3 pamnolemulpos2 syl3anc
+      biidd wb csrg syl srgcl lewb imbi12d mpbird ) AIBUBZJBUBZUCZKJDUDZIJIEUEZ
+      GUDZUFVEIVFDUDIVFUGUHZUFZVDAVBVCVIAVBVCUIZAVBVCUJZAVBVCUKZABCDEFHIJKLMNOP
+      QRTUAULUMVDVEVEVGVHVDVEUNVDAVBVFBUBZVGVHUOVJVKVDHUPUBZVCVBVMVDAVNVJTUQVLV
+      KBHEJIMOURUMABDGHIVFLMRSTUAUSUMUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    lewnlt.b $e |- B = ( Base ` W ) $.
+    lewnlt.z $e |- .0. = ( 0g ` W ) $.
+    lewnlt.l $e |- .< = ( lt ` W ) $.
+    lewnlt.e $e |- .<_ = ( <_w ` W ) $.
+    lewnlt.s $e |- ( ph -> W e. SRing ) $.
+    lewnlt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       less than or equal to another one exactly when it is not above it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewnlt $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .<_ Y <-> -. Y .< X )
+        ) $=
+      ( wcel w3a wbr wn wb simp1 simp2 simp3 lewnle syl3anc con1bid bicomd ) AF
+      BPZGBPZQZGFCRZSFGDRZUJULUKUJAUHUIULSUKTAUHUIUAAUHUIUBAUHUIUCABCDEFGHIJKLM
+      NOUDUEUFUG $.
+  $}
+
+  ${
+    $d p W $.
+    lewltle.b $e |- B = ( Base ` W ) $.
+    lewltle.l $e |- .< = ( lt ` W ) $.
+    lewltle.e $e |- .<_ = ( <_w ` W ) $.
+    lewltle.s $e |- ( ph -> W e. SRing ) $.
+    lewltle.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, below implies
+       less or equal.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    lewltle $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> X .<_ Y ) )
+        $=
+      ( wcel w3a wbr wa wceq wo simpr orcd wb simp1 adantr simp2 simp3 lewb
+      syl3anc mpbird ex ) AFBNZGBNZOZFGCPZFGDPZUMUNQZUOUNFGRZSZUPUNUQUMUNTUAUPA
+      UKULUOURUBUMAUNAUKULUCUDUMUKUNAUKULUEUDUMULUNAUKULUFUDABCDEFGHIJKLMUGUHUI
+      UJ $.
+  $}
+
+  ${
+    $d p W $.
+    lewlt.b $e |- B = ( Base ` W ) $.
+    lewlt.z $e |- .0. = ( 0g ` W ) $.
+    lewlt.l $e |- .< = ( lt ` W ) $.
+    lewlt.e $e |- .<_ = ( <_w ` W ) $.
+    lewlt.s $e |- ( ph -> W e. SRing ) $.
+    lewlt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       below another one exactly when it is less than or equal to it and
+       different from it.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    lewlt $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y <-> ( X .<_ Y /\ X
+        =/= Y ) ) ) $=
+      ( wcel w3a wbr wne wa simpr wi simp1 adantr simp2 simp3 lewltle syl3anc
+      mpd pamnoltne jca wceq simprd neneqd pm2.21dd wo simpld wb lewb mpbid
+      mpjaodan impbida ) AFBPZGBPZQZFGCRZFGDRZFGSZTZVEVFTZVGVHVJVFVGVEVFUAZVJAV
+      CVDVFVGUBVEAVFAVCVDUCZUDZVEVCVFAVCVDUEZUDZVEVDVFAVCVDUFZUDZABCDEFGIJLMNOU
+      GUHUIVJVFVHVKVJAVCVDVFVHUBVMVOVQABCEFGHIJKLNOUJUHUIUKVEVITZVFVFFGULZVRVFU
+      AVRVSTZVSVFVRVSUAVTFGVRVHVSVRVGVHVEVIUAZUMUDUNUOVRVGVFVSUPZVRVGVHWAUQVRAV
+      CVDVGWBURVEAVIVLUDVEVCVIVNUDVEVDVIVPUDABCDEFGIJLMNOUSUHUTVAVB $.
+  $}
+
+  ${
+    $d p W $.
+    lewaddl.b $e |- B = ( Base ` W ) $.
+    lewaddl.p $e |- .+ = ( +g ` W ) $.
+    lewaddl.z $e |- .0. = ( 0g ` W ) $.
+    lewaddl.l $e |- .< = ( lt ` W ) $.
+    lewaddl.e $e |- .<_ = ( <_w ` W ) $.
+    lewaddl.s $e |- ( ph -> W e. SRing ) $.
+    lewaddl.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       less than or equal to its sum with any element on the left.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewaddl $p |- ( ( ph /\ X e. B /\ Y e. B ) -> X .<_ ( Y .+ X ) ) $=
+      ( wcel w3a co wbr simp1 simp2 simp3 lewaddr syl3anc cv cmodn cpamn wral
+      wa wceq csrg syl srg0cl jca pamnmaddcom syl2anc breqtrd ) AGBRZHBRZSZGGHC
+      TZHGCTZEVBAUTVAGVCEUAAUTVAUBZAUTVAUCZAUTVAUDZABCDEFGHIJKLMNOPQUEUFVBIBRZF
+      JUGUHUAJUIUJZUKUTVAUKVCVDULVBVHVIVBFUMRZVHVBAVJVEPUNBFIKMUOUNVBAVIVEQUNUP
+      VBUTVAVFVGUPBCFGHIJKLMUQURUS $.
+  $}
+
+  ${
+    $d p W $.
+    lewadd2b.b $e |- B = ( Base ` W ) $.
+    lewadd2b.p $e |- .+ = ( +g ` W ) $.
+    lewadd2b.z $e |- .0. = ( 0g ` W ) $.
+    lewadd2b.l $e |- .< = ( lt ` W ) $.
+    lewadd2b.e $e |- .<_ = ( <_w ` W ) $.
+    lewadd2b.s $e |- ( ph -> W e. SRing ) $.
+    lewadd2b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the same
+       element on the left neither creates nor destroys less or equal.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewadd2b $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( Z .+ X
+        ) .<_ ( Z .+ Y ) <-> X .<_ Y ) ) $=
+      ( wcel w3a wa co wbr cv cmodn cpamn wral wceq csrg simpl syl srg0cl jca
+      simpr simp1d simp3d pamnmaddcom syl2anc simp2d breq12d wb lewadd1b bitr3d
+      ) AGBSZHBSZJBSZTZUAZGJCUBZHJCUBZEUCZJGCUBZJHCUBZEUCGHEUCZVHVIVLVJVMEVHIBS
+      ZFKUDUEUCKUFUGZUAZVDVFUAVIVLUHVHVOVPVHFUISZVOVHAVRAVGUJZQUKBFILNULUKVHAVP
+      VSRUKUMZVHVDVFVHVDVEVFAVGUNZUOVHVDVEVFWAUPZUMBCFGJIKLMNUQURVHVQVEVFUAVJVM
+      UHVTVHVEVFVHVDVEVFWAUSWBUMBCFHJIKLMNUQURUTVHAVGVKVNVAVSWAABCDEFGHIJKLMNOP
+      QRVBURVC $.
+  $}
+
+  ${
+    $d p W $.
+    lewmulne1.b $e |- B = ( Base ` W ) $.
+    lewmulne1.p $e |- .+ = ( +g ` W ) $.
+    lewmulne1.t $e |- .x. = ( .r ` W ) $.
+    lewmulne1.z $e |- .0. = ( 0g ` W ) $.
+    lewmulne1.o $e |- .1. = ( 1r ` W ) $.
+    lewmulne1.l $e |- .< = ( lt ` W ) $.
+    lewmulne1.e $e |- .<_ = ( <_w ` W ) $.
+    lewmulne1.s $e |- ( ph -> W e. SRing ) $.
+    lewmulne1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying by
+       an element different from zero on the right does not make an element
+       smaller.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lewmulne1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y =/= .0. -> X .<_ (
+        X .x. Y ) ) ) $=
+      ( wcel w3a wne wbr co wb simp1 simp3 pamno0lt syl2anc biimprd wi simp2
+      lewmulpos1 syl3anc syld ) AIBUBZJBUBZUCZJKUDZKJDUEZIIJEUFGUEZUTVBVAUTAUSV
+      BVAUGAURUSUHZAURUSUIZABDHJKLMPRTUAUJUKULUTAURUSVBVCUMVDAURUSUNVEABCDEFGHI
+      JKLMNOPQRSTUAUOUPUQ $.
+  $}
+
+  ${
+    $d p W $.
+    lewmulne2.b $e |- B = ( Base ` W ) $.
+    lewmulne2.p $e |- .+ = ( +g ` W ) $.
+    lewmulne2.t $e |- .x. = ( .r ` W ) $.
+    lewmulne2.z $e |- .0. = ( 0g ` W ) $.
+    lewmulne2.o $e |- .1. = ( 1r ` W ) $.
+    lewmulne2.l $e |- .< = ( lt ` W ) $.
+    lewmulne2.e $e |- .<_ = ( <_w ` W ) $.
+    lewmulne2.s $e |- ( ph -> W e. SRing ) $.
+    lewmulne2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying by
+       an element different from zero on the left does not make an element
+       smaller.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lewmulne2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y =/= .0. -> X .<_ (
+        Y .x. X ) ) ) $=
+      ( wcel w3a wne wbr co wb simp1 simp3 pamno0lt syl2anc biimprd wi simp2
+      lewmulpos2 syl3anc syld ) AIBUBZJBUBZUCZJKUDZKJDUEZIJIEUFGUEZUTVBVAUTAUSV
+      BVAUGAURUSUHZAURUSUIZABDHJKLMPRTUAUJUKULUTAURUSVBVCUMVDAURUSUNVEABCDEFGHI
+      JKLMNOPQRSTUAUOUPUQ $.
+  $}
+
+  ${
+    $d w x y z $.
+    $d w x y z B $.
+    $d w x y z W $.
+    $d w x y z X $.
+    $d w x y z Y $.
+    $d w x y z .+ $.
+    $d w x y z .< $.
+    $d w x y z .0. $.
+    $d w V $.
+    subwval.b $e |- B = ( Base ` W ) $.
+    subwval.p $e |- .+ = ( +g ` W ) $.
+    subwval.z $e |- .0. = ( 0g ` W ) $.
+    subwval.l $e |- .< = ( lt ` W ) $.
+    subwval.d $e |- .- = ( -w ` W ) $.
+    $( Value of truncated subtraction ~ df-subw in a structure:  the element
+       ` z ` of the base with ` ( Y .+ z ) = X ` , or zero when ` X ` is below
+       ` Y ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    subwval $p |- ( ( W e. V /\ X e. B /\ Y e. B ) -> ( X .- Y ) = ( iota_
+        z e. B ( ( Y .+ z ) = X \/ ( X .< Y /\ z = .0. ) ) ) ) $=
+      ( wcel co cv wceq wbr wa wo crio vx vy cmpo csubw cfv vw cbs cplusg cplt
+      c0g cvv df-subw fveq2 eqtr4di oveqd eqeq1d breqd eqeq2d anbi12d orbi12d
+      riotaeqbidv mpoeq123dv elex fvex eqeltri mpoex a1i fvmptd3 eqtrid eqeq2
+      breq1 anbi1d riotabidv oveq1 breq2 eqid riotaex ovmpo sylan9eq 3impb ) GF
+      PZHBPZIBPZHIEQZIARZCQZHSZHIDTZWHJSZUAZUBZABUCZSWDWEWFUAWGHIUDUEBBUERZWHCQ
+      ZUDRZSZWRWPDTZWLUAZUBZABUCZUFZQWOWDEXDHIWDEGUGUHXDOWDUIGUDUEUIRZUJUHZXFWP
+      WHXEUKUHZQZWRSZWRWPXEULUHZTZWHXEUMUHZSZUAZUBZAXFUCZUFXDUNUGUNUDUEAUIUOXEG
+      SZUDUEXFXFXPBBXCXQXFGUJUHZBXEGUJUPKUQZXSXQXOXBAXFBXSXQXIWSXNXAXQXHWQWRXQX
+      GCWPWHXQXGGUKUHCXEGUKUPLUQURUSXQXKWTXMWLXQXJDWRWPXQXJGULUHDXEGULUPNUQUTXQ
+      XLJWHXQXLGUMUHJXEGUMUPMUQVAVBVCVDVEGFVFXDUNPWDUDUEBBXCBXRUNKGUJVGVHZXTVIV
+      JVKVLURUDUEHIBBXCWOXDWQHSZHWPDTZWLUAZUBZABUCWRHSZXBYDABYEWSYAXAYCWRHWQVMY
+      EWTYBWLWRHWPDVNVOVCVPWPISZYDWNABYFYAWJYCWMYFWQWIHWPIWHCVQUSYFYBWKWLWPIHDV
+      RVOVCVPXDVSWNABVTWAWBWC $.
+  $}
+
+  ${
+    $d p W $.
+    $d w z $.
+    $d w z ph $.
+    $d w z B $.
+    $d w z W $.
+    $d w z X $.
+    $d w z Y $.
+    $d w z .+ $.
+    $d w z .0. $.
+    $d w z .< $.
+    subweu.b $e |- B = ( Base ` W ) $.
+    subweu.p $e |- .+ = ( +g ` W ) $.
+    subweu.z $e |- .0. = ( 0g ` W ) $.
+    subweu.l $e |- .< = ( lt ` W ) $.
+    subweu.s $e |- ( ph -> W e. SRing ) $.
+    subweu.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the defining
+       property of truncated subtraction ~ df-subw has exactly one solution:  `
+       z ` with ` ( Y .+ z ) = X ` , or zero when ` X ` is below ` Y ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subweu $p |- ( ( ph /\ X e. B /\ Y e. B ) -> E! z e. B ( ( Y .+ z ) = X
+        \/ ( X .< Y /\ z = .0. ) ) ) $=
+      ( wcel w3a cv co wceq wbr wa wo wrex vw wi wral wreu wn csrg simp1 adantr
+      syl srg0cl simpr eqidd jca olcd oveq2 eqeq1d eqeq1 anbi2d orbi12d rspcev
+      syl2anc wb simp2 simp3 pamnonlt syl3anc mpbid pamnoleex orc reximi exmidd
+      mpjaodan simpld pamnoleaddr breq12d eqeq12d pamnonle mpbird pm2.21dd
+      simprd eqtr4d 3jca pamnoaddcan2 mpd ex ralrimivva reu4 sylibr ) AGCQZHCQZ
+      RZHBSZDTZGUAZGHEUBZWQIUAZUCZUDZBCUEZXCHUFSZDTZGUAZWTXEIUAZUCZUDZUCZWQXEUA
+      ZUGZUFCUHBCUHZUCXCBCUIWPXDXNWPWTXDWTUJZWPWTUCZICQZHIDTZGUAZWTIIUAZUCZUDZX
+      DXPFUKQZXQXPAYCWPAWTAWNWOULZUMOUNCFIKMUOUNXPYAXSXPWTXTWPWTUPXPIUQURUSXCYB
+      BICXAWSXSXBYAXAWRXRGWQIHDUTVAXAXAXTWTWQIIVBVCVDVEVFWPXOUCZWSBCUEZXDYEHGEU
+      BZHGUAZUDZYFYEXOYIWPXOUPYEAWNWOXOYIVGWPAXOYDUMZWPWNXOAWNWOVHZUMZWPWOXOAWN
+      WOVIZUMZACEFGHIJKMNOPVJVKVLYEAWOWNYIYFVGYJYNYLABCDEFHGIJKLMNOPVMVKVLWSXCB
+      CWSXBVNVOUNWPWTVPVQWPXMBUFCCWPWQCQZXECQZUCZUCZXKXLYRXKUCZWTXLXOYSWTUCZWQI
+      XEYTWSXAXBYTWSUCZYIXAUUAHWREUBZHWRUAZUDZYIUUAAWOYOUUDYTAWSYSAWTYRAXKWPAYQ
+      YDUMUMZUMZUMZYTWOWSYSWOWTYRWOXKWPWOYQYMUMUMZUMZUMZYTYOWSYSYOWTYRYOXKYRYOY
+      PWPYQUPZVRUMZUMUMACDEFHWQIJKLMNOPVSVKUUAUUBYGUUCYHUUAHHWRGEUUAHUQZYTWSUPZ
+      VTUUAHHWRGUUMUUNWAVDVLUUAYIUJZWTYTWTWSYSWTUPZUMUUAAWOWNUUOWTVGZUUGUUJYTWN
+      WSYSWNWTYRWNXKWPWNYQYKUMUMUMZUMACEFHGIJKMNOPWBZVKWCWDYTXBUCWTXAYTXBUPWEYS
+      XCWTYSXCXJYRXKUPZVRZUMVQYTXGXHXIYTXGUCZYIXHUVBHXFEUBZHXFUAZUDZYIUVBAWOYPU
+      VEYTAXGUUFUMZYTWOXGUUIUMZYTYPXGYSYPWTYRYPXKYRYOYPUUKWEUMZUMUMACDEFHXEIJKL
+      MNOPVSVKUVBUVCYGUVDYHUVBHHXFGEUVBHUQZYTXGUPZVTUVBHHXFGUVIUVJWAVDVLUVBUUOW
+      TYTWTXGUUPUMUVBAWOWNUUQUVFUVGYTWNXGUURUMUUSVKWCWDYTXIUCWTXHYTXIUPWEYSXJWT
+      YSXCXJUUTWEZUMVQWFYSXOUCZWRXFUAZXLUVLWRGXFUVLWSWSXBUVLWSUPUVLXBUCZWTWSUVN
+      WTXAUVLXBUPVRUVLXOXBYSXOUPZUMWDYSXCXOUVAUMVQUVLXGXGXIUVLXGUPUVLXIUCZWTXGU
+      VPWTXHUVLXIUPVRUVLXOXIUVOUMWDYSXJXOUVKUMVQWFUVLAYOYPWORUVMXLUGYSAXOUUEUMU
+      VLYOYPWOYSYOXOUULUMYSYPXOUVHUMYSWOXOUUHUMWGACDEFWQXEIHJKLMNOPWHVFWIYSWTVP
+      VQWJWKURXCXJBUFCXLWSXGXBXIXLWRXFGWQXEHDUTVAXLXAXHWTWQXEIVBVCVDWLWM $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .0. $.
+    $d z .< $.
+    $d z .- $.
+    subwcl.b $e |- B = ( Base ` W ) $.
+    subwcl.p $e |- .+ = ( +g ` W ) $.
+    subwcl.z $e |- .0. = ( 0g ` W ) $.
+    subwcl.l $e |- .< = ( lt ` W ) $.
+    subwcl.d $e |- .- = ( -w ` W ) $.
+    subwcl.s $e |- ( ph -> W e. SRing ) $.
+    subwcl.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, closure of
+       truncated subtraction ~ df-subw .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    subwcl $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .- Y ) e. B ) $=
+      ( wcel w3a co vz cv wceq wbr wa wo crio csrg simp1 syl simp2 simp3
+      subwval syl3anc wreu subweu riotacl eqeltrd ) AGBRZHBRZSZGHETZHUAUBZCTGUC
+      GHDUDVCIUCUEUFZUABUGZBVAFUHRZUSUTVBVEUCVAAVFAUSUTUIZPUJAUSUTUKZAUSUTULZUA
+      BCDEUHFGHIKLMNOUMUNVAVDUABUOZVEBRVAAUSUTVJVGVHVIAUABCDFGHIJKLMNPQUPUNVDUA
+      BUQUJUR $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z Z $.
+    $d z .+ $.
+    $d z .0. $.
+    $d z .< $.
+    $d z .- $.
+    subweq.b $e |- B = ( Base ` W ) $.
+    subweq.p $e |- .+ = ( +g ` W ) $.
+    subweq.z $e |- .0. = ( 0g ` W ) $.
+    subweq.l $e |- .< = ( lt ` W ) $.
+    subweq.d $e |- .- = ( -w ` W ) $.
+    subweq.s $e |- ( ph -> W e. SRing ) $.
+    subweq.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the
+       characteristic property of truncated subtraction ~ df-subw :  ` ( X .- Y
+       ) ` is the element ` Z ` with ` ( Y .+ Z ) = X ` , or zero when ` X ` is
+       below ` Y ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    subweq $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .- Y )
+        = Z <-> ( ( Y .+ Z ) = X \/ ( X .< Y /\ Z = .0. ) ) ) ) $=
+      ( wcel w3a wa co wceq vz cv wbr wo crio csrg simpl syl simpr simp1d
+      simp2d subwval syl3anc eqeq1d wreu wb simp3d subweu oveq2 eqeq1 anbi2d
+      orbi12d riota2 syl2anc bitr4d ) AGBSZHBSZJBSZTZUAZGHEUBZJUCHUDUEZCUBZGUCZ
+      GHDUFZVOIUCZUAZUGZUDBUHZJUCZHJCUBZGUCZVRJIUCZUAZUGZVMVNWBJVMFUISZVIVJVNWB
+      UCVMAWIAVLUJZQUKVMVIVJVKAVLULZUMZVMVIVJVKWKUNZUDBCDEUIFGHILMNOPUOUPUQVMVK
+      WAUDBURZWHWCUSVMVIVJVKWKUTVMAVIVJWNWJWLWMAUDBCDFGHIKLMNOQRVAUPWAWHUDBJVOJ
+      UCZVQWEVTWGWOVPWDGVOJHCVBUQWOVSWFVRVOJIVCVDVEVFVGVH $.
+  $}
+
+  ${
+    $d p W $.
+    subwadd.b $e |- B = ( Base ` W ) $.
+    subwadd.p $e |- .+ = ( +g ` W ) $.
+    subwadd.z $e |- .0. = ( 0g ` W ) $.
+    subwadd.l $e |- .< = ( lt ` W ) $.
+    subwadd.e $e |- .<_ = ( <_w ` W ) $.
+    subwadd.d $e |- .- = ( -w ` W ) $.
+    subwadd.s $e |- ( ph -> W e. SRing ) $.
+    subwadd.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the
+       difference to the smaller element gives the larger one.  Ported from
+       theorem "add__tsub__self__of__le" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwadd $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y .<_ X -> ( Y .+ ( X
+        .- Y ) ) = X ) ) $=
+      ( wcel w3a wbr co wceq wa simpr simpld wn wb simp1 adantr simp3 simp2
+      lewnlt syl3anc mpbid pm2.21dd wo eqidd subwcl 3jca subweq syl2anc
+      mpjaodan ex ) AHBTZIBTZUAZIHEUBZIHIFUCZCUCHUDZVHVIUEZVKVKHIDUBZVJJUDZUEZV
+      LVKUFVLVOUEZVMVKVPVMVNVLVOUFUGVLVMUHZVOVLVIVQVHVIUFVLAVGVFVIVQUIVHAVIAVFV
+      GUJUKZVHVGVIAVFVGULUKZVHVFVIAVFVGUMUKZABDEGIHJKLNOPRSUNUOUPUKUQVLVJVJUDZV
+      KVOURZVLVJUSVLAVFVGVJBTZUAWAWBUIVRVLVFVGWCVTVSVLAVFVGWCVRVTVSABCDFGHIJKLM
+      NOQRSUTUOVAABCDFGHIJVJKLMNOQRSVBVCUPVDVE $.
+  $}
+
+  ${
+    $d p W $.
+    subwadd2.b $e |- B = ( Base ` W ) $.
+    subwadd2.p $e |- .+ = ( +g ` W ) $.
+    subwadd2.z $e |- .0. = ( 0g ` W ) $.
+    subwadd2.l $e |- .< = ( lt ` W ) $.
+    subwadd2.e $e |- .<_ = ( <_w ` W ) $.
+    subwadd2.d $e |- .- = ( -w ` W ) $.
+    subwadd2.s $e |- ( ph -> W e. SRing ) $.
+    subwadd2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, adding the
+       smaller element to the difference gives the larger one.  Ported from
+       theorem "sub__add__self__of__le" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwadd2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y .<_ X -> ( ( X .- Y
+        ) .+ Y ) = X ) ) $=
+      ( wcel w3a wbr co wceq wa cv cmodn cpamn wral csrg simp1 adantr syl
+      srg0cl jca simp2 simp3 subwcl syl3anc pamnmaddcom syl2anc simpr wi
+      subwadd mpd eqtrd ex ) AHBTZIBTZUAZIHEUBZHIFUCZICUCZHUDVJVKUEZVMIVLCUCZHV
+      NJBTZGKUFUGUBKUHUIZUEVLBTZVIUEVMVOUDVNVPVQVNGUJTZVPVNAVSVJAVKAVHVIUKULZRU
+      MBGJLNUNUMVNAVQVTSUMUOVNVRVIVNAVHVIVRVTVJVHVKAVHVIUPULZVJVIVKAVHVIUQULZAB
+      CDFGHIJKLMNOQRSURUSWBUOBCGVLIJKLMNUTVAVNVKVOHUDZVJVKVBVNAVHVIVKWCVCVTWAWB
+      ABCDEFGHIJKLMNOPQRSVDUSVEVFVG $.
+  $}
+
+  ${
+    $d p W $.
+    subwle0.b $e |- B = ( Base ` W ) $.
+    subwle0.p $e |- .+ = ( +g ` W ) $.
+    subwle0.z $e |- .0. = ( 0g ` W ) $.
+    subwle0.l $e |- .< = ( lt ` W ) $.
+    subwle0.e $e |- .<_ = ( <_w ` W ) $.
+    subwle0.d $e |- .- = ( -w ` W ) $.
+    subwle0.s $e |- ( ph -> W e. SRing ) $.
+    subwle0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the truncated
+       difference of an element and a larger or equal one is zero.  Ported from
+       theorem "sub__spec__of__le" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwle0 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .<_ Y -> ( X .- Y ) =
+        .0. ) ) $=
+      ( wcel w3a wbr co wceq wa wo simpr eqidd jca olcd cmnd csrg simp1 adantr
+      syl srgmnd simp3 mndrid syl2anc eqtr4d orcd wb simp2 lewb syl3anc mpbid
+      mpjaodan srg0cl 3jca subweq mpbird ex ) AHBTZIBTZUAZHIEUBZHIFUCJUDZVOVPUE
+      ZVQIJCUCZHUDZHIDUBZJJUDZUEZUFZVRWAWDHIUDZVRWAUEZWCVTWFWAWBVRWAUGWFJUHUIUJ
+      VRWEUEZVTWCWGVSIHWGGUKTZVNVSIUDWGGULTZWHVRWIWEVRAWIVOAVPAVMVNUMUNZRUOZUNG
+      UPUOVRVNWEVOVNVPAVMVNUQUNZUNBCGIJLMNURUSVRWEUGUTVAVRVPWAWEUFZVOVPUGVRAVMV
+      NVPWMVBWJVOVMVPAVMVNVCUNZWLABDEGHIKLOPRSVDVEVFVGVRAVMVNJBTZUAVQWDVBWJVRVM
+      VNWOWNWLVRWIWOWKBGJLNVHUOVIABCDFGHIJJKLMNOQRSVJUSVKVL $.
+  $}
+
+  ${
+    $d p W $.
+    subwlt0.b $e |- B = ( Base ` W ) $.
+    subwlt0.p $e |- .+ = ( +g ` W ) $.
+    subwlt0.z $e |- .0. = ( 0g ` W ) $.
+    subwlt0.l $e |- .< = ( lt ` W ) $.
+    subwlt0.e $e |- .<_ = ( <_w ` W ) $.
+    subwlt0.d $e |- .- = ( -w ` W ) $.
+    subwlt0.s $e |- ( ph -> W e. SRing ) $.
+    subwlt0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the truncated
+       difference of an element and a larger one is zero.  Ported from theorem
+       "sub__spec__of__lt" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwlt0 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> ( X .- Y ) =
+        .0. ) ) $=
+      ( wcel w3a wbr co wceq wi simp1 simp2 simp3 lewltle syl3anc subwle0 syld
+      ) AHBTZIBTZUAZHIDUBZHIEUBZHIFUCJUDZUOAUMUNUPUQUEAUMUNUFZAUMUNUGZAUMUNUHZA
+      BDEGHIKLOPRSUIUJUOAUMUNUQURUEUSUTVAABCDEFGHIJKLMNOPQRSUKUJUL $.
+  $}
+
+  ${
+    $d p W $.
+    subweq0.b $e |- B = ( Base ` W ) $.
+    subweq0.p $e |- .+ = ( +g ` W ) $.
+    subweq0.z $e |- .0. = ( 0g ` W ) $.
+    subweq0.l $e |- .< = ( lt ` W ) $.
+    subweq0.e $e |- .<_ = ( <_w ` W ) $.
+    subweq0.d $e |- .- = ( -w ` W ) $.
+    subweq0.s $e |- ( ph -> W e. SRing ) $.
+    subweq0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a truncated
+       difference is zero exactly when the first element is less than or equal
+       to the second one.  Ported from theorem "sub__eq__zero__iff__le" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subweq0 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .- Y ) = .0. <-> X
+        .<_ Y ) ) $=
+      ( wcel w3a co wceq wbr wa wo cmnd csrg simp1 adantr syl srgmnd simp3
+      mndrid syl2anc simpr eqtr3d eqcomd olcd simpld orcd wb simp2 srg0cl 3jca
+      subweq mpbid mpjaodan lewb syl3anc mpbird wi subwle0 mpd impbida ) AHBTZI
+      BTZUAZHIFUBJUCZHIEUDZVRVSUEZVTHIDUDZHIUCZUFZWAIJCUBZHUCZWDWBJJUCZUEZWAWFU
+      EZWCWBWIIHWIWEIHWIGUGTZVQWEIUCWIGUHTZWJWAWKWFWAAWKVRAVSAVPVQUIZUJZRUKZUJG
+      ULUKWAVQWFVRVQVSAVPVQUMZUJZUJBCGIJLMNUNUOWAWFUPUQURUSWAWHUEZWBWCWQWBWGWAW
+      HUPUTVAWAVSWFWHUFZVRVSUPWAAVPVQJBTZUAVSWRVBWMWAVPVQWSVRVPVSAVPVQVCZUJZWPW
+      AWKWSWNBGJLNVDUKVEABCDFGHIJJKLMNOQRSVFUOVGVHWAAVPVQVTWDVBWMXAWPABDEGHIKLO
+      PRSVIVJVKVRVTUEZVTVSVRVTUPXBAVPVQVTVSVLVRAVTWLUJVRVPVTWTUJVRVQVTWOUJABCDE
+      FGHIJKLMNOPQRSVMVJVNVO $.
+  $}
+
+  ${
+    $d p W $.
+    subwpos.b $e |- B = ( Base ` W ) $.
+    subwpos.p $e |- .+ = ( +g ` W ) $.
+    subwpos.z $e |- .0. = ( 0g ` W ) $.
+    subwpos.l $e |- .< = ( lt ` W ) $.
+    subwpos.e $e |- .<_ = ( <_w ` W ) $.
+    subwpos.d $e |- .- = ( -w ` W ) $.
+    subwpos.s $e |- ( ph -> W e. SRing ) $.
+    subwpos.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a truncated
+       difference is above zero exactly when the first element is above the
+       second one.  Ported from theorem "pos__sub__iff__lt" in the Foundation
+       library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwpos $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< ( X .- Y ) <-> Y
+        .< X ) ) $=
+      ( wcel w3a co wbr wn wne wceq wb simp1 simp2 simp3 subwcl syl3anc
+      pamno0lt syl2anc df-ne a1i subweq0 notbid 3bitrd lewnle bitrd ) AHBTZIBTZ
+      UAZJHIFUBZDUCZHIEUCZUDZIHDUCZVDVFVEJUEZVEJUFZUDZVHVDAVEBTZVFVJUGAVBVCUHZV
+      DAVBVCVMVNAVBVCUIZAVBVCUJZABCDFGHIJKLMNOQRSUKULABDGVEJKLNORSUMUNVJVLUGVDV
+      EJUOUPVDVKVGVDAVBVCVKVGUGVNVOVPABCDEFGHIJKLMNOPQRSUQULURUSVDAVBVCVHVIUGVN
+      VOVPABDEGHIJKLNOPRSUTULVA $.
+  $}
+
+  ${
+    $d p W $.
+    subwpncan.b $e |- B = ( Base ` W ) $.
+    subwpncan.p $e |- .+ = ( +g ` W ) $.
+    subwpncan.z $e |- .0. = ( 0g ` W ) $.
+    subwpncan.l $e |- .< = ( lt ` W ) $.
+    subwpncan.d $e |- .- = ( -w ` W ) $.
+    subwpncan.s $e |- ( ph -> W e. SRing ) $.
+    subwpncan.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, subtracting a
+       summand from a sum gives the other summand.  Ported from theorem
+       "add__sub__self" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwpncan $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .+ Y ) .- Y ) = X
+        ) $=
+      ( wcel w3a co wceq wbr wa wo cv cmodn cpamn wral csrg simp1 syl srg0cl
+      jca simp3 simp2 pamnmaddcom syl2anc orcd wb cmnd srgmnd mndcl syl3anc
+      3jca subweq mpbird ) AGBRZHBRZSZGHCTZHETGUAZHGCTVJUAZVJHDUBGIUAUCZUDZVIVL
+      VMVIIBRZFJUEUFUBJUGUHZUCVHVGUCVLVIVOVPVIFUIRZVOVIAVQAVGVHUJZPUKZBFIKMULUK
+      VIAVPVRQUKUMVIVHVGAVGVHUNZAVGVHUOZUMBCFHGIJKLMUPUQURVIAVJBRZVHVGSVKVNUSVR
+      VIWBVHVGVIFUTRZVGVHWBVIVQWCVSFVAUKWAVTBCFGHKLVBVCVTWAVDABCDEFVJHIGJKLMNOP
+      QVEUQVF $.
+  $}
+
+  ${
+    $d p W $.
+    subwpncan2.b $e |- B = ( Base ` W ) $.
+    subwpncan2.p $e |- .+ = ( +g ` W ) $.
+    subwpncan2.z $e |- .0. = ( 0g ` W ) $.
+    subwpncan2.l $e |- .< = ( lt ` W ) $.
+    subwpncan2.d $e |- .- = ( -w ` W ) $.
+    subwpncan2.s $e |- ( ph -> W e. SRing ) $.
+    subwpncan2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, subtracting the
+       first summand from a sum gives the second one.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwpncan2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( Y .+ X ) .- Y ) =
+        X ) $=
+      ( wcel w3a co wceq wbr wa wo eqidd orcd wb simp1 cmnd csrg syl srgmnd
+      simp3 simp2 mndcl syl3anc 3jca subweq syl2anc mpbird ) AGBRZHBRZSZHGCTZHE
+      TGUAZVDVDUAZVDHDUBGIUAUCZUDZVCVFVGVCVDUEUFVCAVDBRZVBVASVEVHUGAVAVBUHZVCVI
+      VBVAVCFUIRZVBVAVIVCFUJRZVKVCAVLVJPUKFULUKAVAVBUMZAVAVBUNZBCFHGKLUOUPVMVNU
+      QABCDEFVDHIGJKLMNOPQURUSUT $.
+  $}
+
+  ${
+    $d p W $.
+    subwid.b $e |- B = ( Base ` W ) $.
+    subwid.p $e |- .+ = ( +g ` W ) $.
+    subwid.z $e |- .0. = ( 0g ` W ) $.
+    subwid.l $e |- .< = ( lt ` W ) $.
+    subwid.e $e |- .<_ = ( <_w ` W ) $.
+    subwid.d $e |- .- = ( -w ` W ) $.
+    subwid.s $e |- ( ph -> W e. SRing ) $.
+    subwid.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       minus itself is zero.  Ported from theorem "sub__self" in the Foundation
+       library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwid $p |- ( ( ph /\ X e. B ) -> ( X .- X ) = .0. ) $=
+      ( wcel wa wbr co wceq simpl simpr lewid syl2anc wi subwle0 syl3anc mpd )
+      AHBSZTZHHEUAZHHFUBIUCZUMAULUNAULUDZAULUEZABDEGHJKNOQRUFUGUMAULULUNUOUHUPU
+      QUQABCDEFGHHIJKLMNOPQRUIUJUK $.
+  $}
+
+  ${
+    $d p W $.
+    subwid1.b $e |- B = ( Base ` W ) $.
+    subwid1.p $e |- .+ = ( +g ` W ) $.
+    subwid1.z $e |- .0. = ( 0g ` W ) $.
+    subwid1.l $e |- .< = ( lt ` W ) $.
+    subwid1.d $e |- .- = ( -w ` W ) $.
+    subwid1.s $e |- ( ph -> W e. SRing ) $.
+    subwid1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       minus zero is the element.  Ported from theorem "sub__zero" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwid1 $p |- ( ( ph /\ X e. B ) -> ( X .- .0. ) = X ) $=
+      ( wcel wa co wceq wbr wo cmnd csrg simpl syl srgmnd simpr mndlid syl2anc
+      orcd w3a wb srg0cl 3jca subweq mpbird ) AGBQZRZGHESGTZHGCSGTZGHDUAGHTRZUB
+      ZUSVAVBUSFUCQZURVAUSFUDQZVDUSAVEAURUEZOUFZFUGUFAURUHZBCFGHJKLUIUJUKUSAURH
+      BQZURULUTVCUMVFUSURVIURVHUSVEVIVGBFHJLUNUFVHUOABCDEFGHHGIJKLMNOPUPUJUQ $.
+  $}
+
+  ${
+    $d p W $.
+    subw0l.b $e |- B = ( Base ` W ) $.
+    subw0l.p $e |- .+ = ( +g ` W ) $.
+    subw0l.z $e |- .0. = ( 0g ` W ) $.
+    subw0l.l $e |- .< = ( lt ` W ) $.
+    subw0l.e $e |- .<_ = ( <_w ` W ) $.
+    subw0l.d $e |- .- = ( -w ` W ) $.
+    subw0l.s $e |- ( ph -> W e. SRing ) $.
+    subw0l.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, zero minus any
+       element is zero.  Ported from theorem "zero__sub" in the Foundation
+       library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subw0l $p |- ( ( ph /\ X e. B ) -> ( .0. .- X ) = .0. ) $=
+      ( wcel wa wbr co wceq simpl simpr lew0 syl2anc wi csrg syl srg0cl subwle0
+      syl3anc mpd ) AHBSZTZIHEUAZIHFUBIUCZUPAUOUQAUOUDZAUOUEZABDEGHIJKMNOQRUFUG
+      UPAIBSZUOUQURUHUSUPGUISZVAUPAVBUSQUJBGIKMUKUJUTABCDEFGIHIJKLMNOPQRULUMUN
+      $.
+  $}
+
+  ${
+    $d p W $.
+    subwrem.b $e |- B = ( Base ` W ) $.
+    subwrem.p $e |- .+ = ( +g ` W ) $.
+    subwrem.z $e |- .0. = ( 0g ` W ) $.
+    subwrem.l $e |- .< = ( lt ` W ) $.
+    subwrem.d $e |- .- = ( -w ` W ) $.
+    subwrem.s $e |- ( ph -> W e. SRing ) $.
+    subwrem.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, subtracting a
+       summand from a sum gives the other summand.  Ported from theorem
+       "sub__remove__left" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwrem $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X = ( Y
+        .+ Z ) -> ( X .- Z ) = Y ) ) $=
+      ( wcel w3a wa co wceq wbr wo cv cmodn cpamn wral csrg simpl adantr syl
+      srg0cl jca simpr simp3d simp2d pamnmaddcom syl2anc eqtr4d orcd wb simp1d
+      3jca subweq mpbird ex ) AGBSZHBSZJBSZTZUAZGHJCUBZUCZGJEUBHUCZVMVOUAZVPJHC
+      UBZGUCZGJDUDHIUCUAZUEZVQVSVTVQVRVNGVQIBSZFKUFUGUDKUHUIZUAVKVJUAVRVNUCVQWB
+      WCVQFUJSZWBVQAWDVMAVOAVLUKULZQUMBFILNUNUMVQAWCWERUMUOVQVKVJVMVKVOVMVIVJVK
+      AVLUPZUQULZVMVJVOVMVIVJVKWFURULZUOBCFJHIKLMNUSUTVMVOUPVAVBVQAVIVKVJTVPWAV
+      CWEVQVIVKVJVMVIVOVMVIVJVKWFVDULWGWHVEABCDEFGJIHKLMNOPQRVFUTVGVH $.
+  $}
+
+  ${
+    $d p W $.
+    subwle.b $e |- B = ( Base ` W ) $.
+    subwle.p $e |- .+ = ( +g ` W ) $.
+    subwle.z $e |- .0. = ( 0g ` W ) $.
+    subwle.l $e |- .< = ( lt ` W ) $.
+    subwle.e $e |- .<_ = ( <_w ` W ) $.
+    subwle.d $e |- .- = ( -w ` W ) $.
+    subwle.s $e |- ( ph -> W e. SRing ) $.
+    subwle.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a truncated
+       difference is less than or equal to the first element.  Ported from
+       theorem "sub__le__self" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwle $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .- Y ) .<_ X ) $=
+      ( wcel w3a wbr co wa simp1 adantr simp2 simp3 subwcl syl3anc lewaddl wceq
+      simpr wi subwadd mpd breqtrd subwle0 lew0 syl2anc eqbrtrd wo lewtri
+      mpjaodan ) AHBTZIBTZUAZIHEUBZHIFUCZHEUBHIEUBZVGVHUDZVIIVICUCZHEVKAVIBTZVF
+      VIVLEUBVGAVHAVEVFUEZUFZVKAVEVFVMVOVGVEVHAVEVFUGZUFZVGVFVHAVEVFUHZUFZABCDF
+      GHIJKLMNOQRSUIUJVSABCDEGVIIJKLMNOPRSUKUJVKVHVLHULZVGVHUMVKAVEVFVHVTUNVOVQ
+      VSABCDEFGHIJKLMNOPQRSUOUJUPUQVGVJUDZVIJHEWAVJVIJULZVGVJUMWAAVEVFVJWBUNVGA
+      VJVNUFZVGVEVJVPUFZVGVFVJVRUFABCDEFGHIJKLMNOPQRSURUJUPWAAVEJHEUBWCWDABDEGH
+      JKLNOPRSUSUTVAVGAVFVEVHVJVBVNVRVPABDEGIHJKLNOPRSVCUJVD $.
+  $}
+
+  ${
+    $d p W $.
+    subwlesub.b $e |- B = ( Base ` W ) $.
+    subwlesub.p $e |- .+ = ( +g ` W ) $.
+    subwlesub.z $e |- .0. = ( 0g ` W ) $.
+    subwlesub.l $e |- .< = ( lt ` W ) $.
+    subwlesub.e $e |- .<_ = ( <_w ` W ) $.
+    subwlesub.d $e |- .- = ( -w ` W ) $.
+    subwlesub.s $e |- ( ph -> W e. SRing ) $.
+    subwlesub.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a truncated
+       difference ` ( X .- Y ) ` is at most ` Z ` exactly when ` X ` is at most
+       ` ( Z .+ Y ) ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    subwlesub $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .-
+        Y ) .<_ Z <-> X .<_ ( Z .+ Y ) ) ) $=
+      ( wcel w3a wa wbr co wb simpl adantr simpr simp1d simp2d subwcl syl3anc
+      simp3d 3jca lewadd1b syl2anc wceq wi subwadd2 mpd breq1d bitr3d subwle0
+      lew0 eqbrtrd lewaddl jca cmnd csrg syl srgmnd mndcl lewtr 2thd wo lewtri
+      mpjaodan ) AHBUAZIBUAZKBUAZUBZUCZIHEUDZHIFUEZKEUDZHKICUEZEUDZUFHIEUDZWCWD
+      UCZWEICUEZWGEUDZWFWHWJAWEBUAZWAVTUBWLWFUFWCAWDAWBUGZUHZWJWMWAVTWJAVSVTWMW
+      OWCVSWDWCVSVTWAAWBUIZUJZUHZWCVTWDWCVSVTWAWPUKZUHZABCDFGHIJLMNOPRSTULUMWCW
+      AWDWCVSVTWAWPUNZUHWTUOABCDEGWEKJILMNOPQSTUPUQWJWKHWGEWJWDWKHURZWCWDUIWJAV
+      SVTWDXBUSWOWRWTABCDEFGHIJLMNOPQRSTUTUMVAVBVCWCWIUCZWFWHXCWEJKEXCWIWEJURZW
+      CWIUIZXCAVSVTWIXDUSWCAWIWNUHZWCVSWIWQUHZWCVTWIWSUHZABCDEFGHIJLMNOPQRSTVDU
+      MVAXCAWAJKEUDXFWCWAWIXAUHZABDEGKJLMOPQSTVEUQVFXCWIIWGEUDZUCZWHXCWIXJXEXCA
+      VTWAXJXFXHXIABCDEGIKJLMNOPQSTVGUMVHXCAVSVTWGBUAZUBXKWHUSXFXCVSVTXLXGXHXCG
+      VIUAZWAVTXLXCGVJUAZXMXCAXNXFSVKGVLVKXIXHBCGKIMNVMUMUOABDEGHIJWGLMOPQSTVNU
+      QVAVOWCAVTVSWDWIVPWNWSWQABDEGIHJLMOPQSTVQUMVR $.
+  $}
+
+  ${
+    $d p W $.
+    subwlesadd.b $e |- B = ( Base ` W ) $.
+    subwlesadd.p $e |- .+ = ( +g ` W ) $.
+    subwlesadd.z $e |- .0. = ( 0g ` W ) $.
+    subwlesadd.l $e |- .< = ( lt ` W ) $.
+    subwlesadd.e $e |- .<_ = ( <_w ` W ) $.
+    subwlesadd.d $e |- .- = ( -w ` W ) $.
+    subwlesadd.s $e |- ( ph -> W e. SRing ) $.
+    subwlesadd.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element is
+       at most the sum of its truncated difference with ` Y ` and ` Y ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwlesadd $p |- ( ( ph /\ X e. B /\ Y e. B ) -> X .<_ ( ( X .- Y ) .+
+        Y ) ) $=
+      ( wcel w3a co wbr simp1 simp2 simp3 subwcl syl3anc lewid syl2anc wb 3jca
+      subwlesub mpbid ) AHBTZIBTZUAZHIFUBZUREUCZHURICUBEUCZUQAURBTZUSAUOUPUDZUQ
+      AUOUPVAVBAUOUPUEZAUOUPUFZABCDFGHIJKLMNOQRSUGUHZABDEGURKLOPRSUIUJUQAUOUPVA
+      UAUSUTUKVBUQUOUPVAVCVDVEULABCDEFGHIJURKLMNOPQRSUMUJUN $.
+  $}
+
+  ${
+    $d p W $.
+    subwsub.b $e |- B = ( Base ` W ) $.
+    subwsub.p $e |- .+ = ( +g ` W ) $.
+    subwsub.z $e |- .0. = ( 0g ` W ) $.
+    subwsub.l $e |- .< = ( lt ` W ) $.
+    subwsub.e $e |- .<_ = ( <_w ` W ) $.
+    subwsub.d $e |- .- = ( -w ` W ) $.
+    subwsub.s $e |- ( ph -> W e. SRing ) $.
+    subwsub.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, subtracting two
+       elements one after the other is subtracting their sum.  Ported from
+       theorem "sub__sub" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwsub $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .- Y
+        ) .- Z ) = ( X .- ( Y .+ Z ) ) ) $=
+      ( wcel w3a wa co wbr wceq simpr wi simpl adantr simp1d cmnd csrg syl
+      srgmnd simp2d simp3d mndcl syl3anc subwadd2 mpd cv cmodn cpamn wral
+      srg0cl jca pamnmaddcom syl2anc oveq2d subwcl 3jca pamnmaddass oveq1d
+      eqtr3d eqtrd subwrem subwpncan2 breqtrd wb subwlesub mpbird subwle0
+      eqtr4d wo lewtri mpjaodan ) AHBUAZIBUAZKBUAZUBZUCZIKCUDZHEUEZHIFUDZKFUDZH
+      WMFUDZUFHWMEUEZWLWNUCZWPKWQCUDZKFUDZWQWSWOWTKFWSHWTICUDZUFZWOWTUFZWSWQWMC
+      UDZHXBWSWNXEHUFZWLWNUGWSAWHWMBUAZWNXFUHWLAWNAWKUIZUJZWLWHWNWLWHWIWJAWKUGZ
+      UKZUJZWLXGWNWLGULUAZWIWJXGWLGUMUAZXMWLAXNXHSUNZGUOUNZWLWHWIWJXJUPZWLWHWIW
+      JXJUQZBCGIKMNURUSZUJZABCDEFGHWMJLMNOPQRSTUTUSVAWSXEWQKICUDZCUDZXBWSWMYAWQ
+      CWSJBUAZGLVBVCUELVDVEZUCZWIWJUCZWMYAUFZWSYCYDWSXNYCWLXNWNXOUJBGJMOVFZUNWS
+      AYDXITUNVGZWSWIWJWLWIWNXQUJZWLWJWNXRUJZVGBCGIKJLMNOVHZVIVJWSWQKCUDZICUDZY
+      BXBWSYEWQBUAZWJWIUBYNYBUFYIWSYOWJWIWSAWHXGYOXIXLXTABCDFGHWMJLMNOPRSTVKUSZ
+      YKYJVLBCGWQKJILMNOVMVIWSYMWTICWSYEYOWJUCYMWTUFYIWSYOWJYPYKVGBCGWQKJLMNOVH
+      VIVNVOVPVOWSAWHWTBUAZWIUBXCXDUHXIWSWHYQWIXLWSXMWJYOYQWLXMWNXPUJYKYPBCGKWQ
+      MNURUSYJVLABCDFGHWTJILMNOPRSTVQVIVAVNWSAYOWJXAWQUFXIYPYKABCDFGWQKJLMNOPRS
+      TVRUSVPWLWRUCZWPJWQYRWOKEUEZWPJUFZYRYSHYAEUEZYRHWMYAEWLWRUGZYRYEYFYGYRYCY
+      DYRXNYCWLXNWRXOUJYHUNYRAYDWLAWRXHUJZTUNVGYRWIWJWLWIWRXQUJZWLWJWRXRUJZVGYL
+      VIVSYRAWKYSUUAVTUUCWLWKWRXJUJABCDEFGHIJKLMNOPQRSTWAVIWBYRAWOBUAZWJYSYTUHU
+      UCYRAWHWIUUFUUCWLWHWRXKUJZUUDABCDFGHIJLMNOPRSTVKUSUUEABCDEFGWOKJLMNOPQRST
+      WCUSVAYRWRWQJUFZUUBYRAWHXGWRUUHUHUUCUUGWLXGWRXSUJABCDEFGHWMJLMNOPQRSTWCUS
+      VAWDWLAXGWHWNWRWEXHXSXKABDEGWMHJLMOPQSTWFUSWG $.
+  $}
+
+  ${
+    $d p W $.
+    subwdir.b $e |- B = ( Base ` W ) $.
+    subwdir.p $e |- .+ = ( +g ` W ) $.
+    subwdir.t $e |- .x. = ( .r ` W ) $.
+    subwdir.z $e |- .0. = ( 0g ` W ) $.
+    subwdir.l $e |- .< = ( lt ` W ) $.
+    subwdir.e $e |- .<_ = ( <_w ` W ) $.
+    subwdir.d $e |- .- = ( -w ` W ) $.
+    subwdir.s $e |- ( ph -> W e. SRing ) $.
+    subwdir.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplication
+       distributes over truncated subtraction on the right.  Unlike the
+       corresponding theorem of the Foundation library, no order hypothesis is
+       needed.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    subwdir $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .- Y
+        ) .x. Z ) = ( ( X .x. Z ) .- ( Y .x. Z ) ) ) $=
+      ( wcel w3a wa wbr co wceq simpr wi simpl adantr simp1d simp2d subwadd
+      syl3anc mpd oveq1d cv cmodn cpamn wral csrg syl srg0cl jca cmnd srgmnd
+      subwcl mndcl simp3d pamnmmulcom syl2anc 3jca pamnmdistr eqtrd oveq12d
+      eqtr4d eqtr3d srgcl pamnmaddcom subwrem eqcomd subwle0 pamnmmul0 lewmul1
+      wo lewtri mpjaodan ) AIBUCZJBUCZLBUCZUDZUEZJIFUFZIJGUGZLEUGZILEUGZJLEUGZG
+      UGZUHIJFUFZWNWOUEZWTWQXBWRWQWSCUGZUHZWTWQUHZXBWRWSWQCUGZXCXBJWPCUGZLEUGZW
+      RXFXBXGILEXBWOXGIUHZWNWOUIXBAWJWKWOXIUJWNAWOAWMUKZULZWNWJWOWNWJWKWLAWMUIZ
+      UMZULZWNWKWOWNWJWKWLXLUNZULZABCDFGHIJKMNOQRSTUAUBUOUPUQURXBXHLJEUGZLWPEUG
+      ZCUGZXFXBXHLXGEUGZXSXBKBUCZHMUSUTUFMVAVBZUEZXGBUCZWLUEXHXTUHXBYAYBXBHVCUC
+      ZYAXBAYEXKUAVDZBHKNQVEZVDXBAYBXKUBVDVFZXBYDWLXBHVGUCZWKWPBUCZYDXBYEYIYFHV
+      HVDXPXBAWJWKYJXKXNXPABCDGHIJKMNOQRTUAUBVIUPZBCHJWPNOVJUPWNWLWOWNWJWKWLXLV
+      KZULZVFBEHXGLKMNPQVLVMXBYCWLWKYJUDXTXSUHYHXBWLWKYJYMXPYKVNBCEHLJKWPMNOPQV
+      OVMVPXBWSXQWQXRCXBYCWKWLUEWSXQUHYHXBWKWLXPYMVFBEHJLKMNPQVLVMXBYCYJWLUEWQX
+      RUHYHXBYJWLYKYMVFBEHWPLKMNPQVLVMVQVRVSXBYCWSBUCZWQBUCZUEXFXCUHYHXBYNYOXBY
+      EWKWLYNYFXPYMBHEJLNPVTZUPZXBYEYJWLYOYFYKYMBHEWPLNPVTUPZVFBCHWSWQKMNOQWAVM
+      VPXBAWRBUCZYOYNUDXDXEUJXKXBYSYOYNXBYEWJWLYSYFXNYMBHEILNPVTZUPYRYQVNABCDGH
+      WRWQKWSMNOQRTUAUBWBVMUQWCWNXAUEZWQKWTUUAWQKLEUGZKUUAWPKLEUUAXAWPKUHZWNXAU
+      IZUUAAWJWKXAUUCUJWNAXAXJULZWNWJXAXMULZWNWKXAXOULZABCDFGHIJKMNOQRSTUAUBWDU
+      PUQURUUAUUBLKEUGZKUUAYCYAWLUEUUBUUHUHUUAYAYBUUAYEYAUUAAYEUUEUAVDZYGVDZUUA
+      AYBUUEUBVDVFZUUAYAWLUUJWNWLXAYLULZVFBEHKLKMNPQVLVMUUAYCWLUUHKUHUUKUULBEHL
+      KMNPQWEVMVPVPUUAWRWSFUFZWTKUHZUUAXAUUMUUDUUAAWMXAUUMUJUUEWNWMXAXLULABDEFH
+      IJKLMNPQRSUAUBWFVMUQUUAAYSYNUUMUUNUJUUEUUAYEWJWLYSUUIUUFUULYTUPUUAYEWKWLY
+      NUUIUUGUULYPUPABCDFGHWRWSKMNOQRSTUAUBWDUPUQVRWNAWKWJWOXAWGXJXOXMABDFHJIKM
+      NQRSUAUBWHUPWI $.
+  $}
+
+  ${
+    $d p W $.
+    subwdi.b $e |- B = ( Base ` W ) $.
+    subwdi.p $e |- .+ = ( +g ` W ) $.
+    subwdi.t $e |- .x. = ( .r ` W ) $.
+    subwdi.z $e |- .0. = ( 0g ` W ) $.
+    subwdi.l $e |- .< = ( lt ` W ) $.
+    subwdi.e $e |- .<_ = ( <_w ` W ) $.
+    subwdi.d $e |- .- = ( -w ` W ) $.
+    subwdi.s $e |- ( ph -> W e. SRing ) $.
+    subwdi.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplication
+       distributes over truncated subtraction on the left.  Unlike the
+       corresponding theorem of the Foundation library, no order hypothesis is
+       needed.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    subwdi $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Z .x. ( X
+        .- Y ) ) = ( ( Z .x. X ) .- ( Z .x. Y ) ) ) $=
+      ( wcel w3a wa co cv cmodn wbr cpamn wral wceq csrg simpl syl srg0cl jca
+      simpr simp3d simp1d simp2d subwcl syl3anc pamnmmulcom syl2anc subwdir
+      eqtrd oveq12d eqtr4d ) AIBUCZJBUCZLBUCZUDZUEZLIJGUFZEUFZILEUFZJLEUFZGUFZL
+      IEUFZLJEUFZGUFVNVPVOLEUFZVSVNKBUCZHMUGUHUIMUJUKZUEZVLVOBUCZUEVPWBULVNWCWD
+      VNHUMUCZWCVNAWGAVMUNZUAUOBHKNQUPUOVNAWDWHUBUOUQZVNVLWFVNVJVKVLAVMURZUSZVN
+      AVJVKWFWHVNVJVKVLWJUTZVNVJVKVLWJVAZABCDGHIJKMNOQRTUAUBVBVCUQBEHLVOKMNPQVD
+      VEVNAVMWBVSULWHWJABCDEFGHIJKLMNOPQRSTUAUBVFVEVGVNVTVQWAVRGVNWEVLVJUEVTVQU
+      LWIVNVLVJWKWLUQBEHLIKMNPQVDVEVNWEVLVKUEWAVRULWIVNVLVKWKWMUQBEHLJKMNPQVDVE
+      VHVI $.
+  $}
+
+  ${
+    $d p W $.
+    subwaddass.b $e |- B = ( Base ` W ) $.
+    subwaddass.p $e |- .+ = ( +g ` W ) $.
+    subwaddass.z $e |- .0. = ( 0g ` W ) $.
+    subwaddass.l $e |- .< = ( lt ` W ) $.
+    subwaddass.e $e |- .<_ = ( <_w ` W ) $.
+    subwaddass.d $e |- .- = ( -w ` W ) $.
+    subwaddass.s $e |- ( ph -> W e. SRing ) $.
+    subwaddass.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, subtracting
+       from a sum an element at most the second summand can be done on the
+       second summand.  Ported from theorem "add__sub__of__le" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwaddass $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Z .<_
+        Y -> ( ( X .+ Y ) .- Z ) = ( X .+ ( Y .- Z ) ) ) ) $=
+      ( wcel w3a wa wbr co wceq cv cmodn cpamn wral csrg simpl adantr syl
+      srg0cl jca simpr simp1d simp2d simp3d subwcl syl3anc 3jca pamnmaddass
+      syl2anc wi subwadd2 mpd oveq2d eqtrd eqcomd cmnd srgmnd mndcl subwrem ex
+      ) AHBUAZIBUAZKBUAZUBZUCZKIEUDZHICUEZKFUEHIKFUEZCUEZUFZWAWBUCZWCWEKCUEZUFZ
+      WFWGWHWCWGWHHWDKCUEZCUEZWCWGJBUAZGLUGUHUDLUIUJZUCVQWDBUAZVSUBWHWKUFWGWLWM
+      WGGUKUAZWLWGAWOWAAWBAVTULUMZSUNZBGJMOUOUNWGAWMWPTUNUPWGVQWNVSWAVQWBWAVQVR
+      VSAVTUQZURUMZWGAVRVSWNWPWAVRWBWAVQVRVSWRUSUMZWAVSWBWAVQVRVSWRUTUMZABCDFGI
+      KJLMNOPRSTVAVBZXAVCBCGHWDJKLMNOVDVEWGWJIHCWGWBWJIUFZWAWBUQWGAVRVSWBXCVFWP
+      WTXAABCDEFGIKJLMNOPQRSTVGVBVHVIVJVKWGAWCBUAZWEBUAZVSUBWIWFVFWPWGXDXEVSWGG
+      VLUAZVQVRXDWGWOXFWQGVMUNZWSWTBCGHIMNVNVBWGXFVQWNXEXGWSXBBCGHWDMNVNVBXAVCA
+      BCDFGWCWEJKLMNOPRSTVOVEVHVP $.
+  $}
+
+  ${
+    $d p W $.
+    subwmono1.b $e |- B = ( Base ` W ) $.
+    subwmono1.p $e |- .+ = ( +g ` W ) $.
+    subwmono1.z $e |- .0. = ( 0g ` W ) $.
+    subwmono1.l $e |- .< = ( lt ` W ) $.
+    subwmono1.e $e |- .<_ = ( <_w ` W ) $.
+    subwmono1.d $e |- .- = ( -w ` W ) $.
+    subwmono1.s $e |- ( ph -> W e. SRing ) $.
+    subwmono1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, truncated
+       subtraction is monotone in its first argument.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwmono1 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<_ Y
+        -> ( X .- Z ) .<_ ( Y .- Z ) ) ) $=
+      ( wcel w3a wa wbr co simpr simpl adantr simp2d simp3d subwlesadd syl3anc
+      jca wi simp1d cmnd csrg syl srgmnd subwcl mndcl 3jca lewtr syl2anc mpd wb
+      subwlesub mpbird ex ) AHBUAZIBUAZKBUAZUBZUCZHIEUDZHKFUEIKFUEZEUDZVNVOUCZV
+      QHVPKCUEZEUDZVRVOIVSEUDZUCZVTVRVOWAVNVOUFVRAVKVLWAVNAVOAVMUGUHZVNVKVOVNVJ
+      VKVLAVMUFZUIUHZVNVLVOVNVJVKVLWDUJUHZABCDEFGIKJLMNOPQRSTUKULUMVRAVJVKVSBUA
+      ZUBWBVTUNWCVRVJVKWGVNVJVOVNVJVKVLWDUOUHZWEVRGUPUAZVPBUAZVLWGVRGUQUAZWIVRA
+      WKWCSURGUSURVRAVKVLWJWCWEWFABCDFGIKJLMNOPRSTUTULZWFBCGVPKMNVAULVBABDEGHIJ
+      VSLMOPQSTVCVDVEVRAVJVLWJUBVQVTVFWCVRVJVLWJWHWFWLVBABCDEFGHKJVPLMNOPQRSTVG
+      VDVHVI $.
+  $}
+
+  ${
+    $d p W $.
+    subwmono2.b $e |- B = ( Base ` W ) $.
+    subwmono2.p $e |- .+ = ( +g ` W ) $.
+    subwmono2.z $e |- .0. = ( 0g ` W ) $.
+    subwmono2.l $e |- .< = ( lt ` W ) $.
+    subwmono2.e $e |- .<_ = ( <_w ` W ) $.
+    subwmono2.d $e |- .- = ( -w ` W ) $.
+    subwmono2.s $e |- ( ph -> W e. SRing ) $.
+    subwmono2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, truncated
+       subtraction is antitone in its second argument.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwmono2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<_ Y
+        -> ( Z .- Y ) .<_ ( Z .- X ) ) ) $=
+      ( wcel w3a wa wbr co simpl adantr simpr simp3d simp1d subwlesadd syl3anc
+      wi simp2d subwcl 3jca lewadd2 syl2anc mpd jca cmnd csrg syl srgmnd mndcl
+      lewtr wb subwlesub mpbird ex ) AHBUAZIBUAZKBUAZUBZUCZHIEUDZKIFUEKHFUEZEUD
+      ZVOVPUCZVRKVQICUEZEUDZVSKVQHCUEZEUDZWBVTEUDZUCZWAVSWCWDVSAVMVKWCVOAVPAVNU
+      FUGZVOVMVPVOVKVLVMAVNUHZUIUGZVOVKVPVOVKVLVMWGUJUGZABCDEFGKHJLMNOPQRSTUKUL
+      VSVPWDVOVPUHVSAVKVLVQBUAZUBVPWDUMWFVSVKVLWJWIVOVLVPVOVKVLVMWGUNUGZVSAVMVK
+      WJWFWHWIABCDFGKHJLMNOPRSTUOULZUPABCDEGHIJVQLMNOPQSTUQURUSUTVSAVMWBBUAZVTB
+      UAZUBWEWAUMWFVSVMWMWNWHVSGVAUAZWJVKWMVSGVBUAZWOVSAWPWFSVCGVDVCZWLWIBCGVQH
+      MNVEULVSWOWJVLWNWQWLWKBCGVQIMNVEULUPABDEGKWBJVTLMOPQSTVFURUSVSAVMVLWJUBVR
+      WAVGWFVSVMVLWJWHWKWLUPABCDEFGKIJVQLMNOPQRSTVHURVIVJ $.
+  $}
+
+  ${
+    $d p W $.
+    subwlt.b $e |- B = ( Base ` W ) $.
+    subwlt.p $e |- .+ = ( +g ` W ) $.
+    subwlt.z $e |- .0. = ( 0g ` W ) $.
+    subwlt.l $e |- .< = ( lt ` W ) $.
+    subwlt.e $e |- .<_ = ( <_w ` W ) $.
+    subwlt.d $e |- .- = ( -w ` W ) $.
+    subwlt.s $e |- ( ph -> W e. SRing ) $.
+    subwlt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, if ` Y ` is at
+       most ` X ` , then ` ( X .- Y ) ` is below ` Z ` exactly when ` X ` is
+       below ` ( Z .+ Y ) ` .  Ported from theorem "tsub__lt__iff__left" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwlt $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Y .<_ X ->
+        ( ( X .- Y ) .< Z <-> X .< ( Z .+ Y ) ) ) ) $=
+      ( wcel w3a wa wbr co wb simpl adantr simpr simp1d simp2d subwcl syl3anc
+      simp3d 3jca pamnoltadd1b syl2anc wceq wi subwadd2 mpd breq1d bitr3d ex )
+      AHBUAZIBUAZKBUAZUBZUCZIHEUDZHIFUEZKDUDZHKICUEZDUDZUFVIVJUCZVKICUEZVMDUDZV
+      LVNVOAVKBUAZVGVFUBVQVLUFVIAVJAVHUGUHZVOVRVGVFVOAVEVFVRVSVIVEVJVIVEVFVGAVH
+      UIZUJUHZVIVFVJVIVEVFVGVTUKUHZABCDFGHIJLMNOPRSTULUMVIVGVJVIVEVFVGVTUNUHWBU
+      OABCDGVKKJILMNOPSTUPUQVOVPHVMDVOVJVPHURZVIVJUIVOAVEVFVJWCUSVSWAWBABCDEFGH
+      IJLMNOPQRSTUTUMVAVBVCVD $.
+  $}
+
+  ${
+    $d p W $.
+    subw1lt.b $e |- B = ( Base ` W ) $.
+    subw1lt.p $e |- .+ = ( +g ` W ) $.
+    subw1lt.z $e |- .0. = ( 0g ` W ) $.
+    subw1lt.o $e |- .1. = ( 1r ` W ) $.
+    subw1lt.l $e |- .< = ( lt ` W ) $.
+    subw1lt.e $e |- .<_ = ( <_w ` W ) $.
+    subw1lt.d $e |- .- = ( -w ` W ) $.
+    subw1lt.s $e |- ( ph -> W e. SRing ) $.
+    subw1lt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       above zero minus one is below the element.  Ported from theorem
+       "pred__lt__self__of__pos" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subw1lt $p |- ( ( ph /\ X e. B ) -> ( .0. .< X -> ( X .- .1. ) .< X ) )
+        $=
+      ( wcel wa wbr co simpl adantr simpr csrg syl srgidcl subwcl syl3anc
+      pamnoltp1 syl2anc wceq wb lewpos1 mpbid wi subwadd2 mpd breqtrd ex ) AIBU
+      AZUBZJIDUCZIEGUDZIDUCVEVFUBZVGVGECUDZIDVHAVGBUAZVGVIDUCVEAVFAVDUEUFZVHAVD
+      EBUAZVJVKVEVDVFAVDUGUFZVHHUHUAZVLVHAVNVKSUIBHELOUJUIZABCDGHIEJKLMNPRSTUKU
+      LABCDEHVGJKLMNOPSTUMUNVHEIFUCZVIIUOZVHVFVPVEVFUGVHAVDVFVPUPVKVMABCDEFHIJK
+      LMNOPQSTUQUNURVHAVDVLVPVQUSVKVMVOABCDFGHIEJKLMNPQRSTUTULVAVBVC $.
+  $}
+
+  ${
+    $d p W $.
+    lewsubw1.b $e |- B = ( Base ` W ) $.
+    lewsubw1.p $e |- .+ = ( +g ` W ) $.
+    lewsubw1.z $e |- .0. = ( 0g ` W ) $.
+    lewsubw1.o $e |- .1. = ( 1r ` W ) $.
+    lewsubw1.l $e |- .< = ( lt ` W ) $.
+    lewsubw1.e $e |- .<_ = ( <_w ` W ) $.
+    lewsubw1.d $e |- .- = ( -w ` W ) $.
+    lewsubw1.s $e |- ( ph -> W e. SRing ) $.
+    lewsubw1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       below ` Y ` is at most ` Y ` minus one.  Ported from theorem
+       "le__sub__one__of__lt" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lewsubw1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> X .<_ ( Y .-
+        .1. ) ) ) $=
+      ( wcel w3a wbr co wa simpr wceq simp1 adantr simp2 lew0 syl2anc jca wi
+      csrg syl srg0cl simp3 3jca lewleltr mpd wb lewpos1 mpbid srgidcl subwadd2
+      syl3anc breq2d mpbird subwcl lewltp1b ex ) AIBUBZJBUBZUCZIJDUDZIJEGUEZFUD
+      ZVPVQUFZIVRECUEZDUDZVSVTWBVQVPVQUGZVTWAJIDVTEJFUDZWAJUHZVTKJDUDZWDVTKIFUD
+      ZVQUFZWFVTWGVQVTAVNWGVPAVQAVNVOUIUJZVPVNVQAVNVOUKUJZABDFHIKLMOQRTUAULUMWC
+      UNVTAKBUBZVNVOUCWHWFUOWIVTWKVNVOVTHUPUBZWKVTAWLWITUQZBHKMOURUQWJVPVOVQAVN
+      VOUSUJZUTABDFHKIKJLMOQRTUAVAUMVBVTAVOWFWDVCWIWNABCDEFHJKLMNOPQRTUAVDUMVEV
+      TAVOEBUBZWDWEUOWIWNVTWLWOWMBHEMPVFUQZABCDFGHJEKLMNOQRSTUAVGVHVBVIVJVTAVNV
+      RBUBZWBVSVCWIWJVTAVOWOWQWIWNWPABCDGHJEKLMNOQSTUAVKVHABCDEFHIVRKLMNOPQRTUA
+      VLVHVEVM $.
+  $}
+
+  ${
+    $d p W $.
+    subwsucc.b $e |- B = ( Base ` W ) $.
+    subwsucc.p $e |- .+ = ( +g ` W ) $.
+    subwsucc.z $e |- .0. = ( 0g ` W ) $.
+    subwsucc.o $e |- .1. = ( 1r ` W ) $.
+    subwsucc.l $e |- .< = ( lt ` W ) $.
+    subwsucc.e $e |- .<_ = ( <_w ` W ) $.
+    subwsucc.d $e |- .- = ( -w ` W ) $.
+    subwsucc.s $e |- ( ph -> W e. SRing ) $.
+    subwsucc.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, moving one from
+       the subtracted element to the added one.  Ported from theorem
+       "sub__succ__add__succ" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    subwsucc $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Y .< X
+        -> ( ( X .- ( Y .+ .1. ) ) .+ ( Z .+ .1. ) ) = ( ( X .- Y ) .+ Z ) ) )
+        $=
+      ( wcel w3a wa wbr co wceq cv cmodn cpamn wral csrg simpl adantr syl
+      srg0cl jca simpr simp1d cmnd srgmnd simp2d srgidcl mndcl syl3anc subwcl
+      3jca pamnmaddass syl2anc pamnmaddcom oveq2d eqtrd wb lewltp1 mpbid wi
+      subwadd2 mpd eqcomd subwrem oveq1d simp3d 3eqtrd ex ) AIBUCZJBUCZLBUCZUDZ
+      UEZJIDUFZIJECUGZGUGZLECUGZCUGZIJGUGZLCUGZUHWJWKUEZWQWOWRWQWMECUGZLCUGZWME
+      LCUGZCUGZWOWRWPWSLCWRIWSJCUGZUHZWPWSUHZWRXCIWRXCWMWLCUGZIWRXCWMEJCUGZCUGZ
+      XFWRKBUCZHMUIUJUFMUKULZUEZWMBUCZEBUCZWGUDXCXHUHWRXIXJWRHUMUCZXIWRAXNWJAWK
+      AWIUNUOZUAUPZBHKNPUQUPWRAXJXOUBUPURZWRXLXMWGWRAWFWLBUCZXLXOWJWFWKWJWFWGWH
+      AWIUSZUTUOZWRHVAUCZWGXMXRWRXNYAXPHVBUPZWJWGWKWJWFWGWHXSVCUOZWRXNXMXPBHENQ
+      VDUPZBCHJENOVEVFZABCDGHIWLKMNOPRTUAUBVGVFZYDYCVHBCHWMEKJMNOPVIVJWRXGWLWMC
+      WRXKXMWGUEXGWLUHXQWRXMWGYDYCURBCHEJKMNOPVKVJVLVMWRWLIFUFZXFIUHZWRWKYGWJWK
+      USWRAWGWFWKYGVNXOYCXTABCDEFHJIKMNOPQRSUAUBVOVFVPWRAWFXRYGYHVQXOXTYEABCDFG
+      HIWLKMNOPRSTUAUBVRVFVSVMVTWRAWFWSBUCZWGUDXDXEVQXOWRWFYIWGXTWRYAXLXMYIYBYF
+      YDBCHWMENOVEVFYCVHABCDGHIWSKJMNOPRTUAUBWAVJVSWBWRXKXLXMWHUDWTXBUHXQWRXLXM
+      WHYFYDWJWHWKWJWFWGWHXSWCUOZVHBCHWMEKLMNOPVIVJWRXAWNWMCWRXKXMWHUEXAWNUHXQW
+      RXMWHYDYJURBCHELKMNOPVKVJVLWDVTWE $.
+  $}
+
+  ${
+    $d p W $.
+    subwaddeq.b $e |- B = ( Base ` W ) $.
+    subwaddeq.p $e |- .+ = ( +g ` W ) $.
+    subwaddeq.z $e |- .0. = ( 0g ` W ) $.
+    subwaddeq.l $e |- .< = ( lt ` W ) $.
+    subwaddeq.e $e |- .<_ = ( <_w ` W ) $.
+    subwaddeq.d $e |- .- = ( -w ` W ) $.
+    subwaddeq.s $e |- ( ph -> W e. SRing ) $.
+    subwaddeq.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, if ` Y ` is at
+       most ` X ` , then ` ( X .- Y ) ` is ` Z ` exactly when ` X ` is ` ( Y .+
+       Z ) ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    subwaddeq $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Y .<_ X
+        -> ( ( X .- Y ) = Z <-> X = ( Y .+ Z ) ) ) ) $=
+      ( wcel w3a wa wbr co wceq wb wo simpl adantr simpr subweq syl2anc wn
+      simp2d simp1d lewnlt syl3anc mpbid intnanrd biorf syl orcom a1i bitrd
+      bitr4d eqcom ex ) AHBUAZIBUAZKBUAZUBZUCZIHEUDZHIFUEKUFZHIKCUEZUFZUGVMVNUC
+      ZVOVPHUFZVQVRVOVSHIDUDZKJUFZUCZUHZVSVRAVLVOWCUGVMAVNAVLUIUJZVMVLVNAVLUKZU
+      JABCDFGHIJKLMNOPRSTULUMVRVSWBVSUHZWCVRWBUNVSWFUGVRVTWAVRVNVTUNZVMVNUKVRAV
+      JVIVNWGUGWDVMVJVNVMVIVJVKWEUOUJVMVIVNVMVIVJVKWEUPUJABDEGIHJLMOPQSTUQURUSU
+      TWBVSVAVBWFWCUGVRWBVSVCVDVEVFVSVQUGVRVPHVGVDVEVH $.
+  $}
+
+  ${
+    $d w x y z $.
+    $d w x y z B $.
+    $d w x y z W $.
+    $d w x y z .x. $.
+    $d w V $.
+    dvdswval.b $e |- B = ( Base ` W ) $.
+    dvdswval.t $e |- .x. = ( .r ` W ) $.
+    $( Value of the divisibility relation ~ df-dvdsw of a structure:  the
+       pairs of elements of the base such that the second one is the first one
+       times an element of the base.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    dvdswval $p |- ( W e. V -> ( ||w ` W ) = { <. x , y >. | ( ( x e. B /\
+        y e. B ) /\ E. z e. B ( x .x. z ) = y ) } ) $=
+      ( wcel vw cv cbs cfv wa cmulr co wceq wrex copab cvv cdvdsw df-dvdsw
+      fveq2 eqtr4di eleq2d anbi12d oveqd eqeq1d rexeqbidv opabbidv elex cxp
+      fvex eqeltri xpex opabssxp ssexi a1i fvmptd3 ) GFJZKGALZKLZMNZJZBLZVDJZOZ
+      VBCLZVCPNZQZVFRZCVDSZOZABTVBDJZVFDJZOZVBVIEQZVFRZCDSZOZABTZUAUBUAABCKUCVC
+      GRZVNWAABWCVHVQVMVTWCVEVOVGVPWCVDDVBWCVDGMNZDVCGMUDHUEZUFWCVDDVFWEUFUGWCV
+      LVSCVDDWEWCVKVRVFWCVJEVBVIWCVJGPNEVCGPUDIUEUHUIUJUGUKGFULWBUAJVAWBDDUMDDD
+      WDUAHGMUNUOZWFUPVTABDDUQURUSUT $.
+  $}
+
+  ${
+    $d x y z $.
+    $d x y z B $.
+    $d x y z W $.
+    $d x y z X $.
+    $d x y z Y $.
+    $d x y z .x. $.
+    brdvdsw.b $e |- B = ( Base ` W ) $.
+    brdvdsw.t $e |- .x. = ( .r ` W ) $.
+    brdvdsw.v $e |- .|| = ( ||w ` W ) $.
+    $( The divisibility relation ~ df-dvdsw of a structure:  ` X ` divides `
+       Y ` when both are in the base and ` Y ` is ` X ` times an element of the
+       base.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    brdvdsw $p |- ( W e. V -> ( X .|| Y <-> ( ( X e. B /\ Y e. B ) /\ E. z
+        e. B ( X .x. z ) = Y ) ) ) $=
+      ( wcel wbr vx cv vy wa co wceq wrex copab cdvdsw cfv dvdswval eqtrid
+      breqd oveq1 adantr simpr eqeq12d rexbidv eqid brab2a bitrdi ) FELZGHCMGHN
+      OZBLPOZBLQUPAOZDRZUQSZABTZQNPUAZMGBLHBLQGURDRZHSZABTZQUOCVBGHUOCFUBUCVBKN
+      PABDEFIJUDUEUFVAVENPGHBBVBUPGSZUQHSZQZUTVDABVHUSVCUQHVFUSVCSVGUPGURDUGUHV
+      FVGUIUJUKVBULUMUN $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .x. $.
+    $d z .|| $.
+    dvdswb.b $e |- B = ( Base ` W ) $.
+    dvdswb.t $e |- .x. = ( .r ` W ) $.
+    dvdswb.v $e |- .|| = ( ||w ` W ) $.
+    dvdswb.s $e |- ( ph -> W e. SRing ) $.
+    dvdswb.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       divides another one ~ df-dvdsw exactly when the other one is the first
+       one times an element.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    dvdswb $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .|| Y <-> E. z e. B (
+        X .x. z ) = Y ) ) $=
+      ( wcel w3a wbr wa cv co wceq wrex csrg wb simp1 syl brdvdsw simp2 simp3
+      jca biantrurd bitr4d ) AGCOZHCOZPZGHDQZUMUNRZGBSETHUABCUBZRZURUOFUCOZUPUS
+      UDUOAUTAUMUNUEMUFBCDEUCFGHJKLUGUFUOUQURUOUMUNAUMUNUHAUMUNUIUJUKUL $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z .x. $.
+    $d z .0. $.
+    $d z .1. $.
+    $d z .|| $.
+    dvdswid.b $e |- B = ( Base ` W ) $.
+    dvdswid.t $e |- .x. = ( .r ` W ) $.
+    dvdswid.z $e |- .0. = ( 0g ` W ) $.
+    dvdswid.o $e |- .1. = ( 1r ` W ) $.
+    dvdswid.v $e |- .|| = ( ||w ` W ) $.
+    dvdswid.s $e |- ( ph -> W e. SRing ) $.
+    dvdswid.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, divisibility is
+       reflexive.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    dvdswid $p |- ( ( ph /\ X e. B ) -> X .|| X ) $=
+      ( wcel wa wbr vz cv co wceq wrex csrg simpl syl srgidcl cmodn cpamn wral
+      srg0cl jca simpr pamnmmul1 syl2anc oveq2 eqeq1d rspcev wb dvdswb syl3anc
+      mpbird ) AGBQZRZGGCSZGTUAZDUBZGUCZTBUDZVEEBQZGEDUBZGUCZVJVEFUEQZVKVEAVNAV
+      DUFZOUGZBFEJMUHUGVEHBQZFIUAUISIUJUKZRVDVMVEVQVRVEVNVQVPBFHJLULUGVEAVRVOPU
+      GUMAVDUNZBDEFGHIJKLMUOUPVIVMTEBVGEUCVHVLGVGEGDUQURUSUPVEAVDVDVFVJUTVOVSVS
+      ATBCDFGGIJKNOPVAVBVC $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z .x. $.
+    $d z .0. $.
+    $d z .|| $.
+    dvdsw0.b $e |- B = ( Base ` W ) $.
+    dvdsw0.t $e |- .x. = ( .r ` W ) $.
+    dvdsw0.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw0.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw0.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw0.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, every element
+       divides zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    dvdsw0 $p |- ( ( ph /\ X e. B ) -> X .|| .0. ) $=
+      ( wcel wa wbr vz cv co wceq wrex csrg simpl syl srg0cl cmodn cpamn wral
+      jca simpr pamnmmul0 syl2anc oveq2 eqeq1d rspcev wb dvdswb syl3anc mpbird
+      ) AFBOZPZFGCQZFRSZDTZGUAZRBUBZVBGBOZFGDTZGUAZVGVBEUCOZVHVBAVKAVAUDZMUEBEG
+      IKUFUEZVBVHEHSUGQHUHUIZPVAVJVBVHVNVMVBAVNVLNUEUJAVAUKZBDEFGHIJKULUMVFVJRG
+      BVDGUAVEVIGVDGFDUNUOUPUMVBAVAVHVCVGUQVLVOVMARBCDEFGHIJLMNURUSUT $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z .x. $.
+    $d z .0. $.
+    $d z .1. $.
+    $d z .|| $.
+    dvdswone.b $e |- B = ( Base ` W ) $.
+    dvdswone.t $e |- .x. = ( .r ` W ) $.
+    dvdswone.z $e |- .0. = ( 0g ` W ) $.
+    dvdswone.o $e |- .1. = ( 1r ` W ) $.
+    dvdswone.v $e |- .|| = ( ||w ` W ) $.
+    dvdswone.s $e |- ( ph -> W e. SRing ) $.
+    dvdswone.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, one divides
+       every element.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    dvdswone $p |- ( ( ph /\ X e. B ) -> .1. .|| X ) $=
+      ( wcel wa wbr vz cv co wceq wrex simpr cmodn cpamn wral csrg simpl syl
+      srg0cl jca srgidcl pamnmmulcom syl2anc pamnmmul1 eqtrd oveq2 eqeq1d
+      rspcev wb dvdswb syl3anc mpbird ) AGBQZRZEGCSZETUAZDUBZGUCZTBUDZVGVFEGDUB
+      ZGUCZVLAVFUEZVGVMGEDUBZGVGHBQZFIUAUFSIUGUHZRZEBQZVFRVMVPUCVGVQVRVGFUIQZVQ
+      VGAWAAVFUJZOUKZBFHJLULUKVGAVRWBPUKUMZVGVTVFVGWAVTWCBFEJMUNUKZVOUMBDFEGHIJ
+      KLUOUPVGVSVFVPGUCWDVOBDEFGHIJKLMUQUPURVKVNTGBVIGUCVJVMGVIGEDUSUTVAUPVGAVT
+      VFVHVLVBWBWEVOATBCDFEGIJKNOPVCVDVE $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .x. $.
+    $d z .|| $.
+    dvdswmulr.b $e |- B = ( Base ` W ) $.
+    dvdswmulr.t $e |- .x. = ( .r ` W ) $.
+    dvdswmulr.v $e |- .|| = ( ||w ` W ) $.
+    dvdswmulr.s $e |- ( ph -> W e. SRing ) $.
+    dvdswmulr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       divides its products with any element on the right.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswmulr $p |- ( ( ph /\ X e. B /\ Y e. B ) -> X .|| ( X .x. Y ) ) $=
+      ( wcel w3a co wbr vz cv wceq wrex simp3 eqidd oveq2 eqeq1d rspcev syl2anc
+      wb simp1 simp2 csrg syl srgcl syl3anc dvdswb mpbird ) AFBNZGBNZOZFFGDPZCQ
+      ZFRSZDPZUTTZRBUAZUSURUTUTTZVEAUQURUBZUSUTUCVDVFRGBVBGTVCUTUTVBGFDUDUEUFUG
+      USAUQUTBNZVAVEUHAUQURUIZAUQURUJZUSEUKNZUQURVHUSAVKVILULVJVGBEDFGIJUMUNARB
+      CDEFUTHIJKLMUOUNUP $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .x. $.
+    $d z .0. $.
+    $d z .|| $.
+    dvdswmull.b $e |- B = ( Base ` W ) $.
+    dvdswmull.t $e |- .x. = ( .r ` W ) $.
+    dvdswmull.z $e |- .0. = ( 0g ` W ) $.
+    dvdswmull.v $e |- .|| = ( ||w ` W ) $.
+    dvdswmull.s $e |- ( ph -> W e. SRing ) $.
+    dvdswmull.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       divides its products with any element on the left.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswmull $p |- ( ( ph /\ X e. B /\ Y e. B ) -> X .|| ( Y .x. X ) ) $=
+      ( wcel w3a co wbr vz cv wceq wrex simp3 cmodn cpamn wral wa csrg simp1
+      syl srg0cl jca simp2 pamnmmulcom syl2anc oveq2 eqeq1d rspcev wb srgcl
+      syl3anc dvdswb mpbird ) AFBPZGBPZQZFGFDRZCSZFTUAZDRZVHUBZTBUCZVGVFFGDRZVH
+      UBZVMAVEVFUDZVGHBPZEIUAUESIUFUGZUHVEVFUHVOVGVQVRVGEUIPZVQVGAVSAVEVFUJZNUK
+      ZBEHJLULUKVGAVRVTOUKUMVGVEVFAVEVFUNZVPUMBDEFGHIJKLUOUPVLVOTGBVJGUBVKVNVHV
+      JGFDUQURUSUPVGAVEVHBPZVIVMUTVTWBVGVSVFVEWCWAVPWBBEDGFJKVAVBATBCDEFVHIJKMN
+      OVCVBVD $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .|| $.
+    dvdswzero.b $e |- B = ( Base ` W ) $.
+    dvdswzero.t $e |- .x. = ( .r ` W ) $.
+    dvdswzero.z $e |- .0. = ( 0g ` W ) $.
+    dvdswzero.v $e |- .|| = ( ||w ` W ) $.
+    dvdswzero.s $e |- ( ph -> W e. SRing ) $.
+    dvdswzero.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, zero divides
+       only zero.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    dvdswzero $p |- ( ( ph /\ X e. B ) -> ( .0. .|| X <-> X = .0. ) ) $=
+      ( wcel wa wbr wceq vu cv co wrex vz simpr wb simpl adantr csrg syl srg0cl
+      dvdswb syl3anc mpbid oveq2 eqeq1d cbvrexvw sylib cmodn cpamn wral jca
+      pamnmmulcom syl2anc pamnmmul0 eqtrd eqtr3d ex rexlimdva mpd dvdsw0
+      breqtrrd impbida ) AFBOZPZGFCQZFGRZVNVOPZGSTZDUAZFRZSBUBZVPVQGUCTZDUAZFRZ
+      UCBUBZWAVQVOWEVNVOUDVQAGBOZVMVOWEUEVNAVOAVMUFZUGZVNWFVOVNEUHOZWFVNAWIWGMU
+      IBEGIKUJUIZUGZVNVMVOAVMUDUGAUCBCDEGFHIJLMNUKULUMWDVTUCSBWBVRRWCVSFWBVRGDU
+      NUOUPUQVQVTVPSBVQVRBOZPZVTVPWMVTPZVSFGWMVTUDWNVSVRGDUAZGWNWFEHTURQHUSUTZP
+      ZWFWLPVSWORWNWFWPWMWFVTVQWFWLWKUGUGZWNAWPWMAVTVQAWLWHUGUGNUIVAZWNWFWLWRWM
+      WLVTVQWLUDUGZVABDEGVRGHIJKVBVCWNWQWLWOGRWSWTBDEVRGHIJKVDVCVEVFVGVHVIVNVPP
+      ZGGFCXAAWFGGCQVNAVPWGUGVNWFVPWJUGABCDEGGHIJKLMNVJVCVNVPUDVKVL $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z Y $.
+    $d u w z Z $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .|| $.
+    dvdswtr.b $e |- B = ( Base ` W ) $.
+    dvdswtr.t $e |- .x. = ( .r ` W ) $.
+    dvdswtr.z $e |- .0. = ( 0g ` W ) $.
+    dvdswtr.v $e |- .|| = ( ||w ` W ) $.
+    dvdswtr.s $e |- ( ph -> W e. SRing ) $.
+    dvdswtr.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, divisibility is
+       transitive.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    dvdswtr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .|| Y
+        /\ Y .|| Z ) -> X .|| Z ) ) $=
+      ( wcel w3a wa wbr vu cv co wceq wrex vz simpr simpld wb simpl adantr
+      simp1d simp2d dvdswb syl3anc mpbid oveq2 eqeq1d cbvrexvw sylib vw simprd
+      simp3d csrg syl srgcl cmodn cpamn wral srg0cl jca 3jca pamnmmulass
+      syl2anc oveq1d eqtr3d eqtrd rspcev mpbird ex rexlimdva mpd ) AFBQZGBQZIBQ
+      ZRZSZFGCTZGICTZSZFICTZWGWJSZFUAUBZDUCZGUDZUABUEZWKWLFUFUBZDUCZGUDZUFBUEZW
+      PWLWHWTWLWHWIWGWJUGZUHWLAWCWDWHWTUIWGAWJAWFUJUKZWGWCWJWGWCWDWEAWFUGZULUKZ
+      WGWDWJWGWCWDWEXCUMUKZAUFBCDEFGJKLNOPUNUOUPWSWOUFUABWQWMUDWRWNGWQWMFDUQURU
+      SUTWLWOWKUABWLWMBQZSZWOWKXGWOSZGVAUBZDUCZIUDZVABUEZWKXHGWQDUCZIUDZUFBUEZX
+      LXHWIXOXGWIWOWLWIXFWLWHWIXAVBUKUKXHAWDWEWIXOUIXGAWOWLAXFXBUKUKZXGWDWOWLWD
+      XFXEUKUKXGWEWOWLWEXFWGWEWJWGWCWDWEXCVCUKUKUKZAUFBCDEGIJKLNOPUNUOUPXNXKUFV
+      ABWQXIUDXMXJIWQXIGDUQURUSUTXHXKWKVABXHXIBQZSZXKWKXSXKSZWKWRIUDZUFBUEZXTWM
+      XIDUCZBQZFYCDUCZIUDZYBXTEVDQZXFXRYDXTAYGXSAXKXHAXRXPUKUKZOVEZXSXFXKXHXFXR
+      XGXFWOWLXFUGUKUKUKZXSXRXKXHXRUGUKZBEDWMXIKLVFUOXTYEXJIXTWNXIDUCZYEXJXTHBQ
+      ZEJUBVGTJVHVIZSWCXFXRRYLYEUDXTYMYNXTYGYMYIBEHKMVJVEXTAYNYHPVEVKXTWCXFXRXS
+      WCXKXHWCXRXGWCWOWLWCXFXDUKUKUKUKZYJYKVLBDEFWMHXIJKLMVMVNXTWNGXIDXSWOXKXHW
+      OXRXGWOUGUKUKVOVPXSXKUGVQYAYFUFYCBWQYCUDWRYEIWQYCFDUQURVRVNXTAWCWEWKYBUIY
+      HYOXSWEXKXHWEXRXQUKUKAUFBCDEFIJKLNOPUNUOVSVTWAWBVTWAWBVT $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z Y $.
+    $d u w z Z $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .|| $.
+    dvdswmul.b $e |- B = ( Base ` W ) $.
+    dvdswmul.t $e |- .x. = ( .r ` W ) $.
+    dvdswmul.z $e |- .0. = ( 0g ` W ) $.
+    dvdswmul.v $e |- .|| = ( ||w ` W ) $.
+    dvdswmul.s $e |- ( ph -> W e. SRing ) $.
+    dvdswmul.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       dividing ` Y ` divides its products with any element on the right.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswmul $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .|| Y
+        -> X .|| ( Y .x. Z ) ) ) $=
+      ( wcel w3a wa wbr co vu cv wceq wrex vz simpr wb simpl adantr simp1d
+      simp2d dvdswb syl3anc mpbid oveq2 eqeq1d cbvrexvw sylib csrg syl simp3d
+      srgcl cmodn cpamn wral srg0cl jca 3jca pamnmmulass syl2anc oveq1d eqtr3d
+      rspcev mpbird ex rexlimdva mpd ) AFBQZGBQZIBQZRZSZFGCTZFGIDUAZCTZWCWDSZFU
+      BUCZDUAZGUDZUBBUEZWFWGFUFUCZDUAZGUDZUFBUEZWKWGWDWOWCWDUGWGAVSVTWDWOUHWCAW
+      DAWBUIUJZWCVSWDWCVSVTWAAWBUGZUKUJZWCVTWDWCVSVTWAWQULUJZAUFBCDEFGJKLNOPUMU
+      NUOWNWJUFUBBWLWHUDWMWIGWLWHFDUPUQURUSWGWJWFUBBWGWHBQZSZWJWFXAWJSZWFWMWEUD
+      ZUFBUEZXBWHIDUAZBQZFXEDUAZWEUDZXDXBEUTQZWTWAXFXBAXIXAAWJWGAWTWPUJUJZOVAZX
+      AWTWJWGWTUGUJZXAWAWJWGWAWTWCWAWDWCVSVTWAWQVBUJUJUJZBEDWHIKLVCUNXBWIIDUAZX
+      GWEXBHBQZEJUCVDTJVEVFZSVSWTWARXNXGUDXBXOXPXBXIXOXKBEHKMVGVAXBAXPXJPVAVHXB
+      VSWTWAXAVSWJWGVSWTWRUJUJZXLXMVIBDEFWHHIJKLMVJVKXBWIGIDXAWJUGVLVMXCXHUFXEB
+      WLXEUDWMXGWEWLXEFDUPUQVNVKXBAVSWEBQZWFXDUHXJXQXBXIVTWAXRXKXAVTWJWGVTWTWSU
+      JUJXMBEDGIKLVCUNAUFBCDEFWEJKLNOPUMUNVOVPVQVRVP $.
+  $}
+
+  ${
+    $d p W $.
+    dvdswmul2.b $e |- B = ( Base ` W ) $.
+    dvdswmul2.t $e |- .x. = ( .r ` W ) $.
+    dvdswmul2.z $e |- .0. = ( 0g ` W ) $.
+    dvdswmul2.v $e |- .|| = ( ||w ` W ) $.
+    dvdswmul2.s $e |- ( ph -> W e. SRing ) $.
+    dvdswmul2.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       dividing ` Y ` divides its products with any element on the left.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswmul2 $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .|| Y
+        -> X .|| ( Z .x. Y ) ) ) $=
+      ( wcel w3a wa wbr co wi simpl simpr dvdswmul syl2anc cv cmodn cpamn wral
+      wceq csrg syl srg0cl jca simp2d simp3d pamnmmulcom breq2d sylibd ) AFBQZG
+      BQZIBQZRZSZFGCTZFGIDUAZCTZFIGDUAZCTVEAVDVFVHUBAVDUCZAVDUDZABCDEFGHIJKLMNO
+      PUEUFVEVGVIFCVEHBQZEJUGUHTJUIUJZSVBVCSVGVIUKVEVLVMVEEULQZVLVEAVNVJOUMBEHK
+      MUNUMVEAVMVJPUMUOVEVBVCVEVAVBVCVKUPVEVAVBVCVKUQUOBDEGIHJKLMURUFUSUT $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z Y $.
+    $d u w z Z $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .|| $.
+    dvdswmulmul.b $e |- B = ( Base ` W ) $.
+    dvdswmulmul.t $e |- .x. = ( .r ` W ) $.
+    dvdswmulmul.z $e |- .0. = ( 0g ` W ) $.
+    dvdswmulmul.v $e |- .|| = ( ||w ` W ) $.
+    dvdswmulmul.s $e |- ( ph -> W e. SRing ) $.
+    dvdswmulmul.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, multiplying
+       both sides of a divisibility by the same element keeps it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswmulmul $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .||
+        Y -> ( X .x. Z ) .|| ( Y .x. Z ) ) ) $=
+      ( wcel w3a wa wbr co vu cv wceq wrex vz simpr wb simpl adantr simp1d
+      simp2d dvdswb syl3anc mpbid oveq2 eqeq1d cbvrexvw sylib cmodn cpamn wral
+      csrg syl srg0cl jca simp3d 3jca pamnmmulass syl2anc pamnmmulcom oveq2d
+      eqtrd eqtr4d oveq1d rspcev srgcl mpbird ex rexlimdva mpd ) AFBQZGBQZIBQZR
+      ZSZFGCTZFIDUAZGIDUAZCTZWFWGSZFUBUCZDUAZGUDZUBBUEZWJWKFUFUCZDUAZGUDZUFBUEZ
+      WOWKWGWSWFWGUGWKAWBWCWGWSUHWFAWGAWEUIUJZWFWBWGWFWBWCWDAWEUGZUKUJZWFWCWGWF
+      WBWCWDXAULUJZAUFBCDEFGJKLNOPUMUNUOWRWNUFUBBWPWLUDZWQWMGWPWLFDUPUQURUSWKWN
+      WJUBBWKWLBQZSZWNWJXFWNSZWJWHWPDUAZWIUDZUFBUEZXGXEWHWLDUAZWIUDZXJXFXEWNWKX
+      EUGUJZXGXKWMIDUAZWIXGXKFWLIDUAZDUAZXNXGXKFIWLDUAZDUAZXPXGHBQZEJUCUTTJVAVB
+      ZSZWBWDXERXKXRUDXGXSXTXGEVCQZXSXGAYBXFAWNWKAXEWTUJUJZOVDZBEHKMVEVDXGAXTYC
+      PVDVFZXGWBWDXEXFWBWNWKWBXEXBUJUJZXFWDWNWKWDXEWFWDWGWFWBWCWDXAVGUJUJUJZXMV
+      HBDEFIHWLJKLMVIVJXGXQXOFDXGYAWDXESXQXOUDYEXGWDXEYGXMVFBDEIWLHJKLMVKVJVLVM
+      XGYAWBXEWDRXNXPUDYEXGWBXEWDYFXMYGVHBDEFWLHIJKLMVIVJVNXGWMGIDXFWNUGVOVMXIX
+      LUFWLBXDXHXKWIWPWLWHDUPUQVPVJXGAWHBQZWIBQZWJXJUHYCXGYBWBWDYHYDYFYGBEDFIKL
+      VQUNXGYBWCWDYIYDXFWCWNWKWCXEXCUJUJYGBEDGIKLVQUNAUFBCDEWHWIJKLNOPUMUNVRVSV
+      TWAVS $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z Y $.
+    $d u w z Z $.
+    $d u w z .+ $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .|| $.
+    dvdswadd.b $e |- B = ( Base ` W ) $.
+    dvdswadd.p $e |- .+ = ( +g ` W ) $.
+    dvdswadd.t $e |- .x. = ( .r ` W ) $.
+    dvdswadd.z $e |- .0. = ( 0g ` W ) $.
+    dvdswadd.v $e |- .|| = ( ||w ` W ) $.
+    dvdswadd.s $e |- ( ph -> W e. SRing ) $.
+    dvdswadd.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       dividing two elements divides their sum.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswadd $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .||
+        Y /\ X .|| Z ) -> X .|| ( Y .+ Z ) ) ) $=
+      ( wcel w3a wa wbr co vu cv wceq wrex vz simpr simpld wb simpl adantr
+      simp1d simp2d dvdswb syl3anc mpbid oveq2 eqeq1d cbvrexvw sylib vw simprd
+      simp3d cmnd csrg syl srgmnd mndcl cmodn cpamn wral srg0cl jca 3jca
+      pamnmdistr syl2anc oveq12d eqtrd rspcev mpbird ex rexlimdva mpd ) AGBSZHB
+      SZJBSZTZUAZGHCUBZGJCUBZUAZGHJDUCZCUBZWJWMUAZGUDUEZEUCZHUFZUDBUGZWOWPGUHUE
+      ZEUCZHUFZUHBUGZWTWPWKXDWPWKWLWJWMUIZUJWPAWFWGWKXDUKWJAWMAWIULUMZWJWFWMWJW
+      FWGWHAWIUIZUNUMZWJWGWMWJWFWGWHXGUOUMZAUHBCEFGHKLNPQRUPUQURXCWSUHUDBXAWQUF
+      XBWRHXAWQGEUSUTVAVBWPWSWOUDBWPWQBSZUAZWSWOXKWSUAZGVCUEZEUCZJUFZVCBUGZWOXL
+      XBJUFZUHBUGZXPXLWLXRXKWLWSWPWLXJWPWKWLXEVDUMUMXLAWFWHWLXRUKXKAWSWPAXJXFUM
+      UMZXKWFWSWPWFXJXHUMUMZXKWHWSWPWHXJWJWHWMWJWFWGWHXGVEUMUMUMZAUHBCEFGJKLNPQ
+      RUPUQURXQXOUHVCBXAXMUFXBXNJXAXMGEUSUTVAVBXLXOWOVCBXLXMBSZUAZXOWOYCXOUAZWO
+      XBWNUFZUHBUGZYDWQXMDUCZBSZGYGEUCZWNUFZYFYDFVFSZXJYBYHYDFVGSZYKYDAYLYCAXOX
+      LAYBXSUMUMZQVHZFVIVHZYCXJXOXLXJYBXKXJWSWPXJUIUMUMUMZYCYBXOXLYBUIUMZBDFWQX
+      MLMVJUQYDYIWRXNDUCZWNYDIBSZFKUEVKUBKVLVMZUAWFXJYBTYIYRUFYDYSYTYDYLYSYNBFI
+      LOVNVHYDAYTYMRVHVOYDWFXJYBYCWFXOXLWFYBXTUMUMZYPYQVPBDEFGWQIXMKLMNOVQVRYDW
+      RHXNJDYCWSXOXLWSYBXKWSUIUMUMYCXOUIVSVTYEYJUHYGBXAYGUFXBYIWNXAYGGEUSUTWAVR
+      YDAWFWNBSZWOYFUKYMUUAYDYKWGWHUUBYOYCWGXOXLWGYBXKWGWSWPWGXJXIUMUMUMUMYCWHX
+      OXLWHYBYAUMUMBDFHJLMVJUQAUHBCEFGWNKLNPQRUPUQWBWCWDWEWCWDWEWC $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z Y $.
+    $d u w z Z $.
+    $d u w z .+ $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .< $.
+    $d u w z .<_ $.
+    $d u w z .- $.
+    $d u w z .|| $.
+    dvdswsub.b $e |- B = ( Base ` W ) $.
+    dvdswsub.p $e |- .+ = ( +g ` W ) $.
+    dvdswsub.t $e |- .x. = ( .r ` W ) $.
+    dvdswsub.z $e |- .0. = ( 0g ` W ) $.
+    dvdswsub.l $e |- .< = ( lt ` W ) $.
+    dvdswsub.e $e |- .<_ = ( <_w ` W ) $.
+    dvdswsub.d $e |- .- = ( -w ` W ) $.
+    dvdswsub.v $e |- .|| = ( ||w ` W ) $.
+    dvdswsub.s $e |- ( ph -> W e. SRing ) $.
+    dvdswsub.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       dividing two elements divides their truncated difference.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswsub $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( X .||
+        Y /\ X .|| Z ) -> X .|| ( Y .- Z ) ) ) $=
+      ( wcel w3a wa wbr co vu cv wceq wrex vz simpr simpld wb simpl adantr
+      simp1d simp2d dvdswb syl3anc mpbid oveq2 eqeq1d cbvrexvw sylib vw simprd
+      simp3d subwcl 3jca subwdi syl2anc oveq12d eqtrd rspcev mpbird ex
+      rexlimdva mpd ) AJBUEZKBUEZMBUEZUFZUGZJKCUHZJMCUHZUGZJKMHUIZCUHZWGWJUGZJU
+      JUKZFUIZKULZUJBUMZWLWMJUNUKZFUIZKULZUNBUMZWQWMWHXAWMWHWIWGWJUOZUPWMAWCWDW
+      HXAUQWGAWJAWFURUSZWGWCWJWGWCWDWEAWFUOZUTUSZWGWDWJWGWCWDWEXDVAUSZAUNBCFIJK
+      NOQUBUCUDVBVCVDWTWPUNUJBWRWNULWSWOKWRWNJFVEVFVGVHWMWPWLUJBWMWNBUEZUGZWPWL
+      XHWPUGZJVIUKZFUIZMULZVIBUMZWLXIWSMULZUNBUMZXMXIWIXOXHWIWPWMWIXGWMWHWIXBVJ
+      USUSXIAWCWEWIXOUQXHAWPWMAXGXCUSUSZXHWCWPWMWCXGXEUSUSZXHWEWPWMWEXGWGWEWJWG
+      WCWDWEXDVKUSUSUSZAUNBCFIJMNOQUBUCUDVBVCVDXNXLUNVIBWRXJULWSXKMWRXJJFVEVFVG
+      VHXIXLWLVIBXIXJBUEZUGZXLWLXTXLUGZWLWSWKULZUNBUMZYAWNXJHUIZBUEZJYDFUIZWKUL
+      ZYCYAAXGXSYEXTAXLXIAXSXPUSUSZXTXGXLXIXGXSXHXGWPWMXGUOUSUSUSZXTXSXLXIXSUOU
+      SZABDEHIWNXJLNOPRSUAUCUDVLVCYAYFWOXKHUIZWKYAAXGXSWCUFYFYKULYHYAXGXSWCYIYJ
+      XTWCXLXIWCXSXQUSUSZVMABDEFGHIWNXJLJNOPQRSTUAUCUDVNVOYAWOKXKMHXTWPXLXIWPXS
+      XHWPUOUSUSXTXLUOVPVQYBYGUNYDBWRYDULWSYFWKWRYDJFVEVFVRVOYAAWCWKBUEZWLYCUQY
+      HYLYAAWDWEYMYHXTWDXLXIWDXSXHWDWPWMWDXGXFUSUSUSUSXTWEXLXIWEXSXRUSUSABDEHIK
+      MLNOPRSUAUCUDVLVCAUNBCFIJWKNOQUBUCUDVBVCVSVTWAWBVTWAWBVT $.
+  $}
+
+  ${
+    $d p W $.
+    dvdswadd2b.b $e |- B = ( Base ` W ) $.
+    dvdswadd2b.p $e |- .+ = ( +g ` W ) $.
+    dvdswadd2b.t $e |- .x. = ( .r ` W ) $.
+    dvdswadd2b.z $e |- .0. = ( 0g ` W ) $.
+    dvdswadd2b.l $e |- .< = ( lt ` W ) $.
+    dvdswadd2b.e $e |- .<_ = ( <_w ` W ) $.
+    dvdswadd2b.d $e |- .- = ( -w ` W ) $.
+    dvdswadd2b.v $e |- .|| = ( ||w ` W ) $.
+    dvdswadd2b.s $e |- ( ph -> W e. SRing ) $.
+    dvdswadd2b.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, if an element
+       divides ` Y ` , it divides ` ( Y .+ Z ) ` exactly when it divides ` Z `
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswadd2b $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .||
+        Y -> ( X .|| ( Y .+ Z ) <-> X .|| Z ) ) ) $=
+      ( wcel w3a wa wbr co wb simpr adantr jca wi simpl simp1d cmnd csrg syl
+      srgmnd simp2d simp3d mndcl syl3anc 3jca dvdswsub syl2anc mpd wceq
+      subwpncan2 breqtrd dvdswadd impbida ex ) AJBUEZKBUEZMBUEZUFZUGZJKCUHZJKMD
+      UIZCUHZJMCUHZUJVSVTUGZWBWCWDWBUGZJWAKHUIZMCWEWBVTUGZJWFCUHZWEWBVTWDWBUKWD
+      VTWBVSVTUKZULUMWEAVOWABUEZVPUFWGWHUNWDAWBVSAVTAVRUOULZULZWEVOWJVPWDVOWBVS
+      VOVTVSVOVPVQAVRUKZUPULULWEIUQUEZVPVQWJWEIURUEZWNWEAWOWLUCUSIUTUSWDVPWBVSV
+      PVTVSVOVPVQWMVAULULZWDVQWBVSVQVTVSVOVPVQWMVBULULZBDIKMOPVCVDWPVEABCDEFGHI
+      JWALKNOPQRSTUAUBUCUDVFVGVHWEAVQVPWFMVIWLWQWPABDEHIMKLNOPRSUAUCUDVJVDVKWDW
+      CUGZVTWCUGZWBWRVTWCWDVTWCWIULWDWCUKUMWRAVRWSWBUNWDAWCWKULWDVRWCVSVRVTWMUL
+      ULABCDFIJKLMNOPQRUBUCUDVLVGVHVMVN $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z Y $.
+    $d u w z .+ $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .1. $.
+    $d u w z .< $.
+    $d u w z .<_ $.
+    $d u w z .|| $.
+    dvdswle.b $e |- B = ( Base ` W ) $.
+    dvdswle.p $e |- .+ = ( +g ` W ) $.
+    dvdswle.t $e |- .x. = ( .r ` W ) $.
+    dvdswle.z $e |- .0. = ( 0g ` W ) $.
+    dvdswle.o $e |- .1. = ( 1r ` W ) $.
+    dvdswle.l $e |- .< = ( lt ` W ) $.
+    dvdswle.e $e |- .<_ = ( <_w ` W ) $.
+    dvdswle.v $e |- .|| = ( ||w ` W ) $.
+    dvdswle.s $e |- ( ph -> W e. SRing ) $.
+    dvdswle.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a divisor of an
+       element above zero is at most that element.  Ported from theorem
+       "le__of__dvd" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswle $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< Y -> ( X .|| Y
+        -> X .<_ Y ) ) ) $=
+      ( wcel w3a wbr wi wa vu cv co wceq wrex vz simpr wb simp1 adantr simp2
+      simp3 dvdswb syl3anc mpbid oveq2 eqeq1d cbvrexvw sylib wne oveq2d eqtr3d
+      cmodn cpamn wral csrg syl srg0cl jca pamnmmul0 syl2anc eqtrd breqtrd wn
+      pamnmltirr pm2.65da neqned pamno0lt mpbird lewmulpos1 mpd ex rexlimdva )
+      AJBUDZKBUDZUEZLKEUFZJKCUFZJKHUFZUGWNWOUHZWPWQWRWPUHZJUIUJZFUKZKULZUIBUMZW
+      QWSJUNUJZFUKZKULZUNBUMZXCWSWPXGWRWPUOWSAWLWMWPXGUPWRAWPWNAWOAWLWMUQURURZW
+      RWLWPWNWLWOAWLWMUSURURZWRWMWPWNWMWOAWLWMUTURURAUNBCFIJKMNPUAUBUCVAVBVCXFX
+      BUNUIBXDWTULXEXAKXDWTJFVDVEVFVGWSXBWQUIBWSWTBUDZUHZXBWQXKXBUHZJXAKHXLLWTE
+      UFZJXAHUFZXLXMWTLVHZXLWTLXLWTLULZLLEUFZXLXPUHZLKLEXLWOXPXKWOXBWSWOXJWRWOW
+      PWNWOUOURURURURXRKJLFUKZLXRXAKXSXLXBXPXKXBUOZURXRWTLJFXLXPUOVIVJXRLBUDZIM
+      UJVKUFMVLVMZUHZWLXSLULXRYAYBXLYAXPXLIVNUDZYAXLAYDXKAXBWSAXJXHURURZUBVOBIL
+      NQVPVOURZXRAYBXLAXPYEURUCVOVQZXLWLXPXKWLXBWSWLXJXIURURZURBFIJLMNPQVRVSVTW
+      AXRYCYAXQWBYGYFBEILLMNQSWCVSWDWEXLAXJXMXOUPYEXKXJXBWSXJUOURZABEIWTLMNQSUB
+      UCWFVSWGXLAWLXJXMXNUGYEYHYIABDEFGHIJWTLMNOPQRSTUBUCWHVBWIXTWAWJWKWIWJWJ
+      $.
+  $}
+
+  ${
+    $d p W $.
+    dvdswlene.b $e |- B = ( Base ` W ) $.
+    dvdswlene.p $e |- .+ = ( +g ` W ) $.
+    dvdswlene.t $e |- .x. = ( .r ` W ) $.
+    dvdswlene.z $e |- .0. = ( 0g ` W ) $.
+    dvdswlene.o $e |- .1. = ( 1r ` W ) $.
+    dvdswlene.l $e |- .< = ( lt ` W ) $.
+    dvdswlene.e $e |- .<_ = ( <_w ` W ) $.
+    dvdswlene.v $e |- .|| = ( ||w ` W ) $.
+    dvdswlene.s $e |- ( ph -> W e. SRing ) $.
+    dvdswlene.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a divisor of an
+       element different from zero is at most that element.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswlene $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .|| Y /\ Y =/=
+        .0. ) -> X .<_ Y ) ) $=
+      ( wcel w3a wbr wne wa simpr simpld wi simprd wb simp1 adantr simp3
+      pamno0lt syl2anc mpbird simp2 dvdswle syl3anc mpd ex ) AJBUDZKBUDZUEZJKCU
+      FZKLUGZUHZJKHUFZVGVJUHZVHVKVLVHVIVGVJUIZUJVLLKEUFZVHVKUKZVLVNVIVLVHVIVMUL
+      VLAVFVNVIUMVGAVJAVEVFUNUOZVGVFVJAVEVFUPUOZABEIKLMNQSUBUCUQURUSVLAVEVFVNVO
+      UKVPVGVEVJAVEVFUTUOVQABCDEFGHIJKLMNOPQRSTUAUBUCVAVBVCVCVD $.
+  $}
+
+  ${
+    $d p W $.
+    dvdswnlt.b $e |- B = ( Base ` W ) $.
+    dvdswnlt.p $e |- .+ = ( +g ` W ) $.
+    dvdswnlt.t $e |- .x. = ( .r ` W ) $.
+    dvdswnlt.z $e |- .0. = ( 0g ` W ) $.
+    dvdswnlt.o $e |- .1. = ( 1r ` W ) $.
+    dvdswnlt.l $e |- .< = ( lt ` W ) $.
+    dvdswnlt.e $e |- .<_ = ( <_w ` W ) $.
+    dvdswnlt.v $e |- .|| = ( ||w ` W ) $.
+    dvdswnlt.s $e |- ( ph -> W e. SRing ) $.
+    dvdswnlt.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, an element
+       above zero is not divisible by a larger element.  Ported from theorem
+       "not__dvd__of__lt" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswnlt $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< Y -> ( Y .< X
+        -> -. X .|| Y ) ) ) $=
+      ( wcel w3a wbr wn wi wa simpr wb simp1 adantr simp2 simp3 lewnle syl3anc
+      mpbird dvdswle mpd mtod ex ) AJBUDZKBUDZUEZLKEUFZKJEUFZJKCUFZUGZUHVEVFUIZ
+      VGVIVJVGUIZVHJKHUFZVKVLUGZVGVJVGUJVKAVCVDVMVGUKVJAVGVEAVFAVCVDULUMUMZVJVC
+      VGVEVCVFAVCVDUNUMUMZVJVDVGVEVDVFAVCVDUOUMUMZABEHIJKLMNQSTUBUCUPUQURVKVFVH
+      VLUHZVJVFVGVEVFUJUMVKAVCVDVFVQUHVNVOVPABCDEFGHIJKLMNOPQRSTUAUBUCUSUQUTVAV
+      BVB $.
+  $}
+
+  ${
+    $d p W $.
+    dvdswasym.b $e |- B = ( Base ` W ) $.
+    dvdswasym.p $e |- .+ = ( +g ` W ) $.
+    dvdswasym.t $e |- .x. = ( .r ` W ) $.
+    dvdswasym.z $e |- .0. = ( 0g ` W ) $.
+    dvdswasym.o $e |- .1. = ( 1r ` W ) $.
+    dvdswasym.l $e |- .< = ( lt ` W ) $.
+    dvdswasym.e $e |- .<_ = ( <_w ` W ) $.
+    dvdswasym.v $e |- .|| = ( ||w ` W ) $.
+    dvdswasym.s $e |- ( ph -> W e. SRing ) $.
+    dvdswasym.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, divisibility is
+       antisymmetric.  Ported from theorem "dvd__antisymm" in the Foundation
+       library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswasym $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .|| Y /\ Y .|| X
+        ) -> X = Y ) ) $=
+      ( wcel w3a wbr wa wceq wn simpr simpld adantr breq1d mpbid wb simp1 simp3
+      dvdswzero syl2anc eqtr4d simprd simp2 pm2.21dd wi wne neqned pamno0lt
+      mpbird dvdswle syl3anc mpd jca lewasym exmidd mpjaodan ex ) AJBUDZKBUDZUE
+      ZJKCUFZKJCUFZUGZJKUHZVSWBUGZJLUHZWCWEUIZWDWEUGZJLKWDWEUJZWGLKCUFZKLUHZWGV
+      TWIWDVTWEWDVTWAVSWBUJZUKZULWGJLKCWHUMUNWGAVRWIWJUOWDAWEVSAWBAVQVRUPULZULW
+      DVRWEVSVRWBAVQVRUQULZULABCFIKLMNPQUAUBUCURUSUNUTWDWFUGZWJWCWJUIZWOWJUGZWE
+      WCWQLJCUFZWEWQWAWRWOWAWJWDWAWFWDVTWAWKVAULZULWQKLJCWOWJUJUMUNWQAVQWRWEUOW
+      OAWJWDAWFWMULZULWOVQWJWDVQWFVSVQWBAVQVRVBULULZULABCFIJLMNPQUAUBUCURUSUNWO
+      WFWJWDWFUJZULVCWOWPUGZJKHUFZKJHUFZUGZWCXCXDXEXCVTXDWOVTWPWDVTWFWLULULXCLK
+      EUFZVTXDVDZXCXGKLVEZXCKLWOWPUJVFXCAVRXGXIUOWOAWPWTULZWOVRWPWDVRWFWNULZULZ
+      ABEIKLMNQSUBUCVGUSVHXCAVQVRXGXHVDXJWOVQWPXAULZXLABCDEFGHIJKLMNOPQRSTUAUBU
+      CVIVJVKVKWOXEWPWOWAXEWSWOLJEUFZWAXEVDZWOXNJLVEZWOJLXBVFWOAVQXNXPUOWTXAABE
+      IJLMNQSUBUCVGUSVHWOAVRVQXNXOVDWTXKXAABCDEFGHIKJLMNOPQRSTUAUBUCVIVJVKVKULV
+      LXCAVQVRXFWCVDXJXMXLABEHIJKLMNQSTUBUCVMVJVKWOWJVNVOWDWEVNVOVP $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw1.b $e |- B = ( Base ` W ) $.
+    dvdsw1.p $e |- .+ = ( +g ` W ) $.
+    dvdsw1.t $e |- .x. = ( .r ` W ) $.
+    dvdsw1.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw1.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw1.l $e |- .< = ( lt ` W ) $.
+    dvdsw1.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw1.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw1.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw1.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, the only
+       divisor of one is one.  Ported from theorem "dvd__one__iff" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.PeanoMinus.Functions).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw1 $p |- ( ( ph /\ X e. B ) -> ( X .|| .1. <-> X = .1. ) ) $=
+      ( wcel wa wbr wceq simpr simpl adantr dvdswone syl2anc jca wi csrg syl
+      srgidcl dvdswasym syl3anc mpd dvdswid eqbrtrd impbida ) AJBUCZUDZJGCUEZJG
+      UFZVDVEUDZVEGJCUEZUDZVFVGVEVHVDVEUGVGAVCVHVDAVEAVCUHZUIZVDVCVEAVCUGUIZABC
+      FGIJKLMOPQTUAUBUJUKULVGAVCGBUCZVIVFUMVKVLVDVMVEVDIUNUCZVMVDAVNVJUAUOBIGMQ
+      UPUOZUIABCDEFGHIJGKLMNOPQRSTUAUBUQURUSVDVFUDZJGGCVDVFUGVPAVMGGCUEVDAVFVJU
+      IVDVMVFVOUIABCFGIGKLMOPQTUAUBUTUKVAVB $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z Y $.
+    $d u w z .+ $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .1. $.
+    $d u w z .< $.
+    $d u w z .<_ $.
+    $d u w z .|| $.
+    dvdswbnd.b $e |- B = ( Base ` W ) $.
+    dvdswbnd.p $e |- .+ = ( +g ` W ) $.
+    dvdswbnd.t $e |- .x. = ( .r ` W ) $.
+    dvdswbnd.z $e |- .0. = ( 0g ` W ) $.
+    dvdswbnd.o $e |- .1. = ( 1r ` W ) $.
+    dvdswbnd.l $e |- .< = ( lt ` W ) $.
+    dvdswbnd.e $e |- .<_ = ( <_w ` W ) $.
+    dvdswbnd.v $e |- .|| = ( ||w ` W ) $.
+    dvdswbnd.s $e |- ( ph -> W e. SRing ) $.
+    dvdswbnd.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, divisibility
+       with a bounded quantifier:  ` X ` divides ` Y ` exactly when ` Y ` is `
+       X ` times an element at most ` Y ` .  This is the form used to show that
+       divisibility is defined by a bounded formula, as in the Foundation
+       library.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    dvdswbnd $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .|| Y <-> E. z e. B
+        ( z .<_ Y /\ ( X .x. z ) = Y ) ) ) $=
+      ( wcel w3a wbr cv co wceq wa wrex vu simpr wb simp1 adantr simp2 simp3
+      dvdswb syl3anc mpbid oveq2 eqeq1d cbvrexvw sylib wn csrg syl srg0cl lew0
+      syl2anc cmodn cpamn wral jca pamnmmul0 oveq1d eqtr3d pamnmmulcom eqtrd
+      eqtr4d breq1 anbi12d rspcev wne neqned pamno0lt mpbird wi lewmulpos2 mpd
+      breqtrd exmidd mpjaodan ex rexlimdva reximi a1i biimprd syld impbid ) AKC
+      UEZLCUEZUFZKLDUGZBUHZLIUGZKXGGUIZLUJZUKZBCULZXEXFXLXEXFUKZKUMUHZGUIZLUJZU
+      MCULZXLXMXJBCULZXQXMXFXRXEXFUNXMAXCXDXFXRUOZXEAXFAXCXDUPZUQZXEXCXFAXCXDUR
+      ZUQZXEXDXFAXCXDUSZUQZABCDGJKLNOQUBUCUDUTZVAVBXJXPBUMCXGXNUJZXIXOLXGXNKGVC
+      VDZVEVFXMXPXLUMCXMXNCUEZUKZXPXLYJXPUKZKMUJZXLYLVGZYKYLUKZMCUEZMLIUGZKMGUI
+      ZLUJZUKZXLYKYOYLYKJVHUEZYOYKAYTYJAXPXMAYIYAUQUQZUCVICJMORVJVIUQZYNYPYRYNA
+      XDYPYKAYLUUAUQZYKXDYLYJXDXPXMXDYIYEUQUQUQACFIJLMNORTUAUCUDVKVLYNYQMLYNYOJ
+      NUHVMUGNVNVOZUKZXCYQMUJYNYOUUDUUBYNAUUDUUCUDVIVPZYKXCYLYJXCXPXMXCYIYCUQUQ
+      ZUQCGJKMNOQRVQVLYNLMXNGUIZMYNXOLUUHYKXPYLYJXPUNZUQYNKMXNGYKYLUNVRVSYNUUHX
+      NMGUIZMYNUUEYOYIUKUUHUUJUJUUFYNYOYIUUBYKYIYLYJYIXPXMYIUNUQZUQZVPCGJMXNMNO
+      QRVTVLYNUUEYIUUJMUJUUFUULCGJXNMNOQRVQVLWAWAWBVPXKYSBMCXGMUJZXHYPXJYRXGMLI
+      WCUUMXIYQLXGMKGVCVDWDWEVLYKYMUKZYIXNLIUGZXPUKZXLYKYIYMUUKUQZUUNUUOXPUUNXN
+      XOLIUUNMKFUGZXNXOIUGZUUNUURKMWFZUUNKMYKYMUNWGUUNAXCUURUUTUOYKAYMUUAUQZYKX
+      CYMUUGUQZACFJKMNORTUCUDWHVLWIUUNAYIXCUURUUSWJUVAUUQUVBACEFGHIJXNKMNOPQRST
+      UAUCUDWKVAWLYKXPYMUUIUQZWMUVCVPXKUUPBXNCYGXHUUOXJXPXGXNLIWCYHWDWEVLYKYLWN
+      WOWPWQWLWPXEXLXRXFXLXRWJXEXKXJBCXHXJUNWRWSXEXFXRXEAXCXDXSXTYBYDYFVAWTXAXB
+      $.
+  $}
+
+  ${
+    $d p W $.
+    $d u w z $.
+    $d u w z ph $.
+    $d u w z B $.
+    $d u w z W $.
+    $d u w z X $.
+    $d u w z Y $.
+    $d u w z Z $.
+    $d u w z .x. $.
+    $d u w z .0. $.
+    $d u w z .< $.
+    $d u w z .|| $.
+    dvdswmulb.b $e |- B = ( Base ` W ) $.
+    dvdswmulb.t $e |- .x. = ( .r ` W ) $.
+    dvdswmulb.z $e |- .0. = ( 0g ` W ) $.
+    dvdswmulb.l $e |- .< = ( lt ` W ) $.
+    dvdswmulb.v $e |- .|| = ( ||w ` W ) $.
+    dvdswmulb.s $e |- ( ph -> W e. SRing ) $.
+    dvdswmulb.m $e |- ( ph -> A. p e. PAmn W |=n p ) $.
+    $( In a model of PA minus ~ df-pamn which is a semiring, a factor above
+       zero can be cancelled on both sides of a divisibility.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswmulb $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( .0. .<
+        Z -> ( ( X .x. Z ) .|| ( Y .x. Z ) <-> X .|| Y ) ) ) $=
+      ( wcel w3a wa wbr co wb vu cv wceq wrex vz simpr simpl adantr csrg syl
+      simp1d simp3d srgcl syl3anc simp2d dvdswb mpbid oveq2 eqeq1d cbvrexvw
+      sylib cmodn cpamn wral srg0cl jca 3jca pamnmmulass syl2anc pamnmmulcom
+      oveq2d eqtrd eqtr4d eqtr3d wi pamnomulcan1 mpd rspcev mpbird ex rexlimdva
+      dvdswmulmul impbida ) AGBSZHBSZJBSZTZUAZIJDUBZGJEUCZHJEUCZCUBZGHCUBZUDWLW
+      MUAZWPWQWRWPUAZWNUEUFZEUCZWOUGZUEBUHZWQWSWNUIUFZEUCZWOUGZUIBUHZXCWSWPXGWR
+      WPUJWSAWNBSZWOBSZWPXGUDWRAWPWLAWMAWKUKULZULZWSFUMSZWHWJXHWSAXLXKQUNZWRWHW
+      PWLWHWMWLWHWIWJAWKUJZUOULULZWRWJWPWLWJWMWLWHWIWJXNUPULULZBFEGJLMUQURWSXLW
+      IWJXIXMWRWIWPWLWIWMWLWHWIWJXNUSULULZXPBFEHJLMUQURAUIBCEFWNWOKLMPQRUTURVAX
+      FXBUIUEBXDWTUGZXEXAWOXDWTWNEVBVCVDVEWSXBWQUEBWSWTBSZUAZXBWQXTXBUAZWQGXDEU
+      CZHUGZUIBUHZYAXSGWTEUCZHUGZYDXTXSXBWSXSUJULZYAYEJEUCZWOUGZYFYAXAYHWOYAXAG
+      WTJEUCZEUCZYHYAXAGJWTEUCZEUCZYKYAIBSZFKUFVFUBKVGVHZUAZWHWJXSTXAYMUGYAYNYO
+      YAXLYNXTXLXBWSXLXSXMULULZBFILNVIUNYAAYOXTAXBWSAXSXKULULZRUNVJZYAWHWJXSXTW
+      HXBWSWHXSXOULULZXTWJXBWSWJXSXPULULZYGVKBEFGJIWTKLMNVLVMYAYLYJGEYAYPWJXSUA
+      YLYJUGYSYAWJXSUUAYGVJBEFJWTIKLMNVNVMVOVPYAYPWHXSWJTYHYKUGYSYAWHXSWJYTYGUU
+      AVKBEFGWTIJKLMNVLVMVQXTXBUJVRYAWMYIYFVSZXTWMXBWSWMXSWRWMWPWLWMUJULULULYAA
+      YEBSZWIWJTWMUUBVSYRYAUUCWIWJYAXLWHXSUUCYQYTYGBFEGWTLMUQURXTWIXBWSWIXSXQUL
+      ULZUUAVKABDEFYEHIJKLMNOQRVTVMWAWAYCYFUIWTBXRYBYEHXDWTGEVBVCWBVMYAAWHWIWQY
+      DUDYRYTUUDAUIBCEFGHKLMPQRUTURWCWDWEWAWRWQUAZWQWPWRWQUJUUEAWKWQWPVSWRAWQXJ
+      ULWRWKWQWLWKWMXNULULABCEFGHIJKLMNPQRWFVMWAWGWD $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

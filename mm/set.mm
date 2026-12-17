@@ -392320,6 +392320,52 @@ $)
   $}
 
   ${
+    $( A function into a product topology that is continuous at a point
+       stays continuous there after the projection onto the first factor.
+       Compare ~ tx1cn and ~ cnpco .  Ported from theorem "ContinuousAt.fst" in
+       Lean's Mathlib (Mathlib.Topology.Constructions.SumProd).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cnp1st $p |- ( ( K e. ( TopOn ` X ) /\ L e. ( TopOn ` Y ) /\ F e. ( ( J
+        CnP ( K tX L ) ) ` P ) ) -> ( ( 1st |` ( X X. Y ) ) o. F ) e. ( ( J CnP
+        K ) ` P ) ) $=
+      ( ctopon cfv wcel ctx co ccnp w3a c1st cxp cuni syl2anc syl eqid cres ccn
+      ccom simp3 simp1 simp2 tx1cn ctop cnptop1 toptopon2 sylib txtopon syl3anc
+      wf cnpf2 cnprcl ffvelcdmd wceq toponuni eleqtrd cncnpi cnpco ) DFHIJZEGHI
+      JZBACDEKLZMLIJZNZVFOFGPZUAZABIZVEDMLIJZVIBUCACDMLIJVCVDVFUDZVGVIVEDUBLJZV
+      JVEQZJVKVGVCVDVMVCVDVFUEZVCVDVFUFZDEFGUGRVGVJVHVNVGCQZVHABVGCVQHIJZVEVHHI
+      JZVFVQVHBUNVGCUHJZVRVGVFVTVLABCVEUISCUJUKVGVCVDVSVOVPDEFGULRZVLABCVEVQVHU
+      OUMVGVFAVQJVLABCVEVQVQTUPSUQVGVSVHVNURWAVHVEUSSUTVJVIVEDVNVNTVARABVICVEDV
+      BR $.
+  $}
+
+  ${
+    $( A function into a product topology that is continuous at a point
+       stays continuous there after the projection onto the second factor.
+       Compare ~ tx2cn and ~ cnpco .  Ported from theorem "ContinuousAt.snd" in
+       Lean's Mathlib (Mathlib.Topology.Constructions.SumProd).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cnp2nd $p |- ( ( K e. ( TopOn ` X ) /\ L e. ( TopOn ` Y ) /\ F e. ( ( J
+        CnP ( K tX L ) ) ` P ) ) -> ( ( 2nd |` ( X X. Y ) ) o. F ) e. ( ( J CnP
+        L ) ` P ) ) $=
+      ( ctopon cfv wcel ctx co ccnp w3a c2nd cxp cuni syl2anc syl eqid cres ccn
+      ccom simp3 simp1 simp2 tx2cn ctop cnptop1 toptopon2 sylib txtopon syl3anc
+      wf cnpf2 cnprcl ffvelcdmd wceq toponuni eleqtrd cncnpi cnpco ) DFHIJZEGHI
+      JZBACDEKLZMLIJZNZVFOFGPZUAZABIZVEEMLIJZVIBUCACEMLIJVCVDVFUDZVGVIVEEUBLJZV
+      JVEQZJVKVGVCVDVMVCVDVFUEZVCVDVFUFZDEFGUGRVGVJVHVNVGCQZVHABVGCVQHIJZVEVHHI
+      JZVFVQVHBUNVGCUHJZVRVGVFVTVLABCVEUISCUJUKVGVCVDVSVOVPDEFGULRZVLABCVEVQVHU
+      OUMVGVFAVQJVLABCVEVQVQTUPSUQVGVSVHVNURWAVHVEUSSUTVJVIVEEVNVNTVARABVICVEEV
+      BR $.
+  $}
+
+  ${
     $d y A $.  $d y J $.  $d y K $.  $d y R $.  $d y X $.
     imasnopn.1 $e |- X = U. J $.
     $( If a relation graph is open, then an image set of a singleton is also

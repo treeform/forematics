@@ -576788,6 +576788,113 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Sequent calculus and provability for arithmetic
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c ->n $.
+
+  $( Extend class notation with the constant ` ->n ` . $)
+  cimn $a class ->n $.
+
+  ${
+    $d p q $.
+    $( Define the code of an implication between two formulas.  In negation
+       normal form it is the disjunction of the negated first formula and
+       the second.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-imn $a |- ->n = ( p e. NN0 , q e. NN0 |-> ( ( FNeg ` p ) \/n q ) )
+      $.
+  $}
+
+  $c Numn $.
+
+  $( Extend class notation with the constant ` Numn ` . $)
+  cnumn $a class Numn $.
+
+  ${
+    $d n x y $.
+    $( Define the numeral of a nonnegative integer: the closed term of
+       arithmetic that denotes it.  The numeral of zero is ` 0n ` , of one
+       is ` 1n ` , and the numeral of a successor adds ` 1n ` on the right.
+       AI generated:  this definition and its description were written by
+       the Claude Fable 5.2 AI model, not by a human.  (Contributed by
+       Fable 5.2 AI, 16-Dec-2026.) $)
+    df-numn $a |- Numn = ( n e. NN0 |-> if ( n = 0 , 0n , ( seq 1 ( ( x
+      e. _V , y e. _V |-> ( x +n 1n ) ) , ( NN X. { 1n } ) ) ` n ) ) ) $.
+  $}
+
+  $c Sentn $.
+
+  $( Extend class notation with the constant ` Sentn ` . $)
+  csentn $a class Sentn $.
+
+  ${
+    $( Define the set of codes of sentences of arithmetic: formulas without
+       unbound de Bruijn indices and without free variables.  A formula has
+       no free variable exactly when the shift of free variables leaves it
+       unchanged.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-sentn $a |- Sentn = { p e. ( SForm ` 0 ) | ( FSh ` p ) = p } $.
+  $}
+
+  $c LKn $.
+
+  $( Extend class notation with the constant ` LKn ` . $)
+  clkn $a class LKn $.
+
+  ${
+    $d d p q s t u $.
+    $( Define the set of derivable sequents of the one-sided sequent
+       calculus for classical first-order logic in the language of
+       arithmetic.  A sequent is a finite set of formulas, read as their
+       disjunction.  The set is the smallest one closed under the rules: a
+       formula with its negation, the true formula, weakening, disjunction,
+       conjunction, the universal quantifier (with the free variable zero
+       as the fresh variable, after shifting the rest of the sequent), the
+       existential quantifier (with any term as witness) and cut.  It
+       follows the derivations of the Foundation library for Lean, with
+       finite sets in place of multisets.  AI generated:  this definition
+       and its description were written by the Claude Fable 5.2 AI model,
+       not by a human.  (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-lkn $a |- LKn = |^| { d | ( ( A. p e. ( SForm ` 0 ) { p , ( FNeg `
+      p ) } e. d /\ { T.n } e. d /\ A. s e. d A. t e. ( ~P ( SForm ` 0 )
+      i^i Fin ) ( s C_ t -> t e. d ) ) /\ A. s e. ( ~P ( SForm ` 0 ) i^i
+      Fin ) ( A. p e. ( SForm ` 0 ) A. q e. ( SForm ` 0 ) ( ( ( s u. { p
+      , q } ) e. d -> ( s u. { ( p \/n q ) } ) e. d ) /\ ( ( ( s u. { p }
+      ) e. d /\ ( s u. { q } ) e. d ) -> ( s u. { ( p /\n q ) } ) e. d )
+      ) /\ A. p e. ( SForm ` 1 ) ( ( ( ( FSh " s ) u. { ( 0 ( FSubst ` (
+      FSh ` p ) ) ( FVar ` 0 ) ) } ) e. d -> ( s u. { ( A.n ` p ) } ) e.
+      d ) /\ A. u e. ( STerm ` 0 ) ( ( s u. { ( 0 ( FSubst ` p ) u ) } )
+      e. d -> ( s u. { ( E.n ` p ) } ) e. d ) ) /\ A. t e. ( ~P ( SForm `
+      0 ) i^i Fin ) A. p e. ( SForm ` 0 ) ( ( ( s u. { p } ) e. d /\ ( t
+      u. { ( FNeg ` p ) } ) e. d ) -> ( s u. t ) e. d ) ) ) } $.
+  $}
+
+  $c |-n $.
+
+  $( Extend class notation with the constant ` |-n ` . $)
+  cprvn $a class |-n $.
+
+  ${
+    $d p s t $.
+    $( Define provability in first-order arithmetic: ` T |-n A ` means that
+       the formula ` A ` is derivable from finitely many members of the set
+       ` T ` of formulas, that is, the sequent made of the negations of
+       those members and of ` A ` is in ` LKn ` .  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-prvn $a |- |-n = { <. t , p >. | E. s e. ( ~P t i^i Fin ) ( ( FNeg
+      " s ) u. { p } ) e. LKn } $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -597860,6 +597967,21 @@ htmldef "FSh" as 'FSh ';
 htmldef "FSubst" as 'FSubst ';
  althtmldef "FSubst" as 'FSubst ';
  latexdef "FSubst" as "\mathrm{FSubst}";
+htmldef "->n" as '->n ';
+ althtmldef "->n" as '&rarr;<sub>n</sub> ';
+ latexdef "->n" as "\to_n";
+htmldef "Numn" as 'Numn ';
+ althtmldef "Numn" as 'Num<sub>n</sub> ';
+ latexdef "Numn" as "\mathrm{Num}_n";
+htmldef "Sentn" as 'Sentn ';
+ althtmldef "Sentn" as 'Sent<sub>n</sub> ';
+ latexdef "Sentn" as "\mathrm{Sent}_n";
+htmldef "LKn" as 'LKn ';
+ althtmldef "LKn" as 'LK<sub>n</sub> ';
+ latexdef "LKn" as "\mathrm{LK}_n";
+htmldef "|-n" as '|-n ';
+ althtmldef "|-n" as '&#8866;<sub>n</sub> ';
+ latexdef "|-n" as "\vdash_n";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

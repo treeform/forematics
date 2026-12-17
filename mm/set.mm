@@ -651765,6 +651765,401 @@ $)
       ULVHIULVQVRVEVHIUMIVCAUNIVGAUNUOUQTTTUPUR $.
   $}
 
+  ${
+    $d m p r $.
+    krecwpartrec.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ (
+      NC2nd ` p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function of ~ univbr :  it maps ` p
+       ` to the value of the lambda term ` ( NC1st `` p ) ` at the input ` (
+       NC2nd `` p ) ` .  Lemma for ~ krecfix :  the function that maps ` ( x
+       NCPair n ) ` to the value of ` U ` at the pair of the value of ` U ` at
+       ` ( x NCPair x ) ` and ` n ` is partial recursive.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    krecwpartrec $p |- ( U o. ( ( U o. ( r e. NN0 |-> ( ( NC1st ` r )
+        NCPair ( NC1st ` r ) ) ) ) prPair NC2nd ) ) e. PartRec $=
+      ( cn0 cv co cmpt ccom cnc2nd cpartrec wcel wtru wa a1i cprimrec partrecco
+      syl jca cnc1st cfv cncpair cprpair univpartrec primrecmptid primrecmpt1st
+      primrecmptpair primrecsspartrec sseli partrec2nd partrecpair mptru ) AACF
+      CGZUAUBZUOUCHIZJZKUDHZJLMZNALMZURLMZOUSNUTVAUTNABDEUEPZNUQLMZKLMZOVANVCVD
+      NUTUPLMZOVCNUTVEVBNUPQMZVENCFUOIQMZVGOVFNVGVGNCFUNIQMZVGVHNCUFPCUNUGSZVIT
+      CUOUOUHSQLUPUIUJSTAUPRSVDNUKPTUQKULSTAURRSUM $.
+  $}
+
+  ${
+    $d m p r $.
+    $d r z N $.
+    $d r z X $.
+    $d r y z U $.
+    $d m p y z $.
+    $d r y $.
+    krecwbr.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ ( NC2nd `
+      p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function of ~ univbr :  it maps ` p
+       ` to the value of the lambda term ` ( NC1st `` p ) ` at the input ` (
+       NC2nd `` p ) ` .  Lemma for ~ krecfix :  the function of ~ krecwpartrec
+       is defined at ` ( X NCPair N ) ` exactly when ` U ` is defined at ` ( X
+       NCPair X ) ` and at the pair of that value and ` N ` , and then it has
+       the value of ` U ` there.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    krecwbr $p |- ( ( X e. NN0 /\ N e. NN0 ) -> ( ( X NCPair N ) ( U o. ( (
+        U o. ( r e. NN0 |-> ( ( NC1st ` r ) NCPair ( NC1st ` r ) ) ) ) prPair
+        NC2nd ) ) y <-> ( ( X NCPair X ) e. dom U /\ ( ( U ` ( X NCPair X ) )
+        NCPair N ) U y ) ) ) $=
+      ( cn0 wcel wa cncpair co cfv cnc2nd cvv wceq wtru a1i syl vz cv cmpt ccom
+      cnc1st cprpair wbr cdm cin wb cpartrec univpartrec cprimrec primrecmpt1st
+      primrecmptid primrecmptpair primrecsspartrec sseli mptru elexi partrec2nd
+      jca partrecco klnfbrprpair mp2an eqcom anbi2i bitri ovex ncpaircl stkbrco
+      vex wf nc2ndf fdm ax-mp eleq2i mpbird biantrud elin bitr4di wfun primrecf
+      ffun eleqtrrd dmfco eqid id fveq2d oveq12d fvmptd3 nc1stpair eqtrd eleq1d
+      bitrd bitr3d fvco3 nc2ndpair breq1d anbi12d ) EIJDIJKZEDLMZAUBZBBFIFUBZUE
+      NZXELMZUCZUDZOUFMZUDUGXBXHUHZOUHZUIJZXBXHNZXBONZLMZXCBUGZKEELMZBUHZJZXQBN
+      ZDLMZXCBUGZKXAXLUABXIIPXOPXBXCXBUAUBZXIUGZXLYCXOQZKZUJXAYDXLXOYCQZKZYFXHP
+      JOPJYDYHUJXHUKXHUKJZRBUKJZXGUKJZKYIRYJYKYJRBCGHULSRXGUMJZYKRFIXEUCUMJZYMK
+      ZYLRYMYMRFIXDUCUMJZYMYORFUOZSFXDUNZTZYRVBFXEXEUPZTUMUKXGUQURTVBBXGVCTUSUT
+      OUKVAUTXBYCXHOPPVDVEYGYEXLXOYCVFVGVHSXOPJXAXMXNLVISEDVJZXCPJXAAVLSVKXAXLX
+      SXPYBXAXBXJJZXLXSXAUUAUUAXBXKJZKXLXAUUBUUAXAUUBXBIJZYTUUBUUCUJXAXKIXBIIOV
+      MXKIQVNIIOVOVPVQSVRVSXBXJXKVTWAXAUUAXBXGNZXRJZXSXAXGWBZXBXGUHZJZKUUAUUEUJ
+      XAUUFUUHXAIIXGVMZUUFXAYLUUIXAYNYLXAYMYMXAYOYMYOXAYPSYQTZUUJVBYSTXGWCTZIIX
+      GWDTXAXBIUUGYTXAUUIUUGIQUUKIIXGVOTWEVBXBBXGWFTXAUUDXQXRXAUUDXBUENZUULLMZX
+      QXAFXBXFUUMIXGPXGWGXDXBQZXEUULXEUULLUUNXDXBUEUUNWHWIZUUOWJYTUUMPJXAUULUUL
+      LVISWKXAUULEUULELEDWLZUUPWJWMZWNWOWPXAXOYAXCBXAXMXTXNDLXAXMUUDBNZXTXAUUIU
+      UCKXMUURQXAUUIUUCUUKYTVBIIXBBXGWQTXAUUDXQBUUQWIWMEDWRWJWSWTWO $.
+  $}
+
+  ${
+    $d i j k z S $.
+    $d i j k z T $.
+    $d i j k z $.
+    $( Lemma for ~ krecfix :  two lambda terms define the same partial
+       function if they have the same values at every nonnegative integer.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    kreclamfneq $p |- ( ( S e. NN0 /\ T e. NN0 /\ A. k e. NN0 A. z ( k (
+        LamFn ` S ) z <-> k ( LamFn ` T ) z ) ) -> ( LamFn ` S ) = ( LamFn ` T
+        ) ) $=
+      ( vi vj cn0 wcel cv clamfn cfv wbr wb wrel wi syl wa simpr adantr ex wral
+      wal w3a cxp relxp wss simp1 lamfnss relss mpi simp2 clnum clapp co clbeta
+      crtcl lamfnbr mpbid simplld simp3 wceq breq1 bibi12d rspcv mpd breq2 spvv
+      albidv pm5.21ndd eqbrrdv ) BGHZCGHZDIZAIZBJKZLZVMVNCJKZLZMZAUBZDGUAZUCZEF
+      VOVQWBGGUDZNZVONZGGUEZWBVOWCUFZWDWEOWBVKWGVKVLWAUGZBUHPVOWCUIPUJWBWDVQNZW
+      FWBVQWCUFZWDWIOWBVLWJVKVLWAUKZCUHPVQWCUIPUJWBEIZGHZWLFIZVOLZWLWNVQLZWBWOW
+      MWBWOQZWMWNGHZBWLULKZUMUNWNULKZUOUPKZLZWQWOWMWRQZXBQZWBWORWQVKWOXDMWBVKWO
+      WHSBWNWLUQPURUSTWBWPWMWBWPQZWMWRCWSUMUNWTXALZXEWPXCXFQZWBWPRXEVLWPXGMWBVL
+      WPWKSCWNWLUQPURUSTWBWMWOWPMZWBWMQZWLVNVOLZWLVNVQLZMZAUBZXHXIWAXMWBWAWMVKV
+      LWAUTSXIWMWAXMOWBWMRVTXMDWLGVMWLVAZVSXLAXNVPXJVRXKVMWLVNVOVBVMWLVNVQVBVCV
+      HVDPVEXLXHAFVNWNVAXJWOXKWPVNWNWLVOVFVNWNWLVQVFVCVGPTVIVJ $.
+  $}
+
+  ${
+    $d a e k n r s v w x y z $.
+    $d a e k n r s v w x y z F $.
+    $d a e k n r s v w x y z U $.
+    $d m p a e k n r s v w x y z $.
+    $d m p F $.
+    krecfixlem.u $e |- U = { <. p , m >. | ( ( p e. NN0 /\ m e. NN0 ) /\ (
+      NC2nd ` p ) ( LamFn ` ( NC1st ` p ) ) m ) } $.
+    $( The class ` U ` is the universal function of ~ univbr :  it maps ` p
+       ` to the value of the lambda term ` ( NC1st `` p ) ` at the input ` (
+       NC2nd `` p ) ` .  Lemma for ~ krecfix :  with an index ` w ` of the
+       function of ~ krecwpartrec and the parameter function ` s ` of ~ univsmn
+       , the index ` ( s `` ( w NCPair x ) ) ` runs the value of ` x ` at ` x `
+       on its input.  For an index ` v ` of the composition of ` F ` with this
+       map, the index ` ( s `` ( w NCPair v ) ) ` is a fixed point.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    krecfixlem $p |- ( ( F e. PartRec /\ F : NN0 --> NN0 ) -> E. e e. NN0 (
+        LamFn ` e ) = ( LamFn ` ( F ` e ) ) ) $=
+      ( vy wcel cn0 wa cv cfv cncpair co wceq wbr wb adantr syl jca vr vw va vs
+      vn vx vv vk cpartrec cnc1st cmpt ccom cnc2nd cprpair clamfn wrex wal wral
+      vz cprimrec simpr primrecf ncpaircl ffvelcdm w3a cdm univbr oveq1d fveq2d
+      wf wi breq1d bibi12d albidv ralbidv oveq2d rspc2v mpd rspcv breq2d bitr3d
+      id spvv bitrd breqd bitr4d krecwbr dmeqd primrecmptconst primrecmptid a1i
+      primrecmptpair primrecmptco fco fdm eqtr3d univdm mpbird biantrurd univfv
+      eleqtrrd fveq1d fvco3 cvv eqid fvex fvmptd3 alrimiv ralrimiva kreclamfneq
+      eqtrd fveq2 eqeq12d rspcev clamdef simpl primrecsspartrec sseli partrecco
+      3jca lamdefeq eleq2i sylibr sylib r19.29a univsmn krecwpartrec mpbir mpbi
+      ellamdef ) DUIHZIIDVJZJZAAUAIUAKUJLZYNMNUKULUMUNNULZUBKZUOLZOZBKZUOLZYSDL
+      ZUOLZOZBIUPZUBIYMYPIHZJZYRJZYSUCKZMNZUDKZLZUEKZMNZGKZAPZYSUUHUULMNZMNZUUN
+      APZQZGUQZUEIURZUCIURBIURZUUDUDUTUUGUUJUTHZJZUVBJZDUFIYPUFKZMNZUUJLZUKZULZ
+      UGKZUOLZOZUUDUGIUVEUVKIHZJZUVMJZYPUVKMNZUUJLZIHZUVRUOLZUVRDLZUOLZOZJUUDUV
+      PUVSUWCUVPIIUUJVJZUVQIHZJZUVSUVPUWDUWEUVOUWDUVMUVEUWDUVNUVEUVCUWDUVDUVCUV
+      BUUGUVCVARZUUJVBSRRZUVPUUEUVNJZUWEUVPUUEUVNUVOUUEUVMUVEUUEUVNUVDUUEUVBUUG
+      UUEUVCUUFUUEYRYMUUEVARRRZRRZUVOUVNUVMUVEUVNVARZTYPUVKVCZSTIIUVQUUJVDZSZUV
+      PUVSUWAIHZUHKZUSKZUVTPZUWQUWRUWBPZQZUSUQZUHIURZVEUWCUVPUVSUWPUXCUWOUVPYLU
+      VSJZUWPUVPYLUVSUVOYLUVMUVEYLUVNUVDYLUVBUUGYLUVCUUFYLYRYMYLUUEYKYLVARRRRZR
+      RZUWOTIIUVRDVDZSUVPUXBUHIUVPUWQIHZJZUXAUSUXIUWSUWAUWQMNZUWRAPZUWTUXIUWSUV
+      KUVKMNZALZUWQMNZUWRAPZUXKUXIUWSUXLAVFHZUXOJZUXOUXIUWSUVKUWQMNZUWRYOPZUXQU
+      XIUWSUXRUWRYQPZUXSUXIUWSYPUXRMNZUWRAPZUXTUXIUVRUWQMNZUWRAPZUWSUYBUXIUVSUX
+      HJUYDUWSQUXIUVSUXHUXIUWFUVSUXIUWDUWEUVPUWDUXHUWHRUXIUWIUWEUXIUUEUVNUVPUUE
+      UXHUWKRZUVPUVNUXHUWLRZTZUWMSTUWNSZUVPUXHVAZTACUVRUWRUWQEFVGSUXIUYCUUNAPZU
+      YAUUNAPZQZGUQZUYDUYBQZUXIUVRUULMNZUUNAPZYPUVKUULMNZMNZUUNAPZQZGUQZUEIURZU
+      YMUXIUVBVUBUVPUVBUXHUVOUVBUVMUVEUVBUVNUVDUVBVARRRUXIUWIUVBVUBVKUYGUVAVUBY
+      PUUHMNZUUJLZUULMNZUUNAPZYPUUPMNZUUNAPZQZGUQZUEIURBUCYPUVKIIYSYPOZUUTVUJUE
+      IVUKUUSVUIGVUKUUOVUFUURVUHVUKUUMVUEUUNAVUKUUKVUDUULMVUKUUIVUCUUJVUKYSYPUU
+      HMVUKWBZVHVIVHVLVUKUUQVUGUUNAVUKYSYPUUPMVULVHVLVMVNVOUUHUVKOZVUJVUAUEIVUM
+      VUIUYTGVUMVUFUYPVUHUYSVUMVUEUYOUUNAVUMVUDUVRUULMVUMVUCUVQUUJVUMUUHUVKYPMV
+      UMWBZVPVIVHVLVUMVUGUYRUUNAVUMUUPUYQYPMVUMUUHUVKUULMVUNVHVPVLVMVNVOVQSVRUX
+      IUXHVUBUYMVKUYIVUAUYMUEUWQIUULUWQOZUYTUYLGVUOUYPUYJUYSUYKVUOUYOUYCUUNAVUO
+      UULUWQUVRMVUOWBZVPVLVUOUYRUYAUUNAVUOUYQUXRYPMVUOUULUWQUVKMVUPVPVPVLVMVNVS
+      SVRUYLUYNGUSUUNUWROZUYJUYDUYKUYBVUQUUNUWRUYCAVUQWBZVTVUQUUNUWRUYAAVURVTVM
+      WCSWAUXIUUEUXRIHZJUYBUXTQUXIUUEVUSUYEUXIUVNUXHJZVUSUXIUVNUXHUYFUYITZUVKUW
+      QVCSTACYPUWRUXREFVGSWDUXIYOYQUXRUWRUVPYRUXHUVOYRUVMUVEYRUVNUVDYRUVBUUGYRU
+      VCUUFYRVARRRRRWEWFUXIVUTUXSUXQQVVAUSACUWQUVKUAEFWGSWDUXIUXPUXOUXIUXPUVKUV
+      LVFZHZUXIUVKIVVBUYFUXIUVJVFZVVBIUXIUVJUVLUVPUVMUXHUVOUVMVARZWHUXIIIUVJVJZ
+      VVDIOUVPVVFUXHUVOVVFUVMUVEVVFUVNUVEYLIIUVIVJZJVVFUVEYLVVGUXEUVEUVIUTHZVVG
+      UVEUFIUVGUKUTHZUVCJVVHUVEVVIUVCUVEUFIYPUKUTHZUFIUVFUKUTHZJVVIUVEVVJVVKUVE
+      UUEVVJUWJUFYPWISVVKUVEUFWJWKTUFYPUVFWLSUWGTUFUVGUUJWMSZUVIVBSZTIIIDUVIWNS
+      RRRIIUVJWOSWPXAUXIUVNUVNJZUXPVVCQUXIUVNUVNUYFUYFTZACUVKUVKEFWQSWRWSWFUXIU
+      XNUXJUWRAUXIUXMUWAUWQMUXIUXMUVKUVLLZUWAUXIVVNUXMVVPOVVOACUVKUVKEFWTSUXIUV
+      KUVJLZVVPUWAUXIUVKUVJUVLVVEXBUXIVVQUVKUVILZDLZUWAUXIVVGUVNJVVQVVSOUXIVVGU
+      VNUVPVVGUXHUVOVVGUVMUVEVVGUVNVVMRRRUYFTIIUVKDUVIXCSUXIVVRUVRDUXIUFUVKUVHU
+      VRIUVIXDUVIXEUVFUVKOZUVGUVQUUJVVTUVFUVKYPMVVTWBVPVIUYFUVRXDHUXIUVQUUJXFWK
+      XGVIXKWPXKVHVLWDUXIUWPUXHJUXKUWTQUXIUWPUXHUXIUXDUWPUXIYLUVSUVPYLUXHUXFRUY
+      HTUXGSUYITACUWAUWRUWQEFVGSWDXHXIXTUSUVRUWAUHXJSTUUCUWCBUVRIYSUVROZYTUVTUU
+      BUWBYSUVRUOXLVWAUUAUWAUOYSUVRDXLVIXMXNSUVEUVJXOHZUVMUGIUPUVEUVJUIHZVWBUVE
+      YKUVIUIHZJVWCUVEYKVWDUVDYKUVBUUGYKUVCUUFYKYRYMYKUUEYKYLXPRRRRUVEVVHVWDVVL
+      UTUIUVIXQXRSTDUVIXSSXOUIUVJYAYBYCUGUVJYJYDYEUVBUDUTUPUUGGABCUEUDEUCFYFWKY
+      EYRUBIUPZYMYOXOHZVWEVWFYOUIHACUAEFYGXOUIYOYAYBYHUBYOYJYIWKYE $.
+  $}
+
+  ${
+    $d e m p $.
+    $d e F $.
+    $d m p F $.
+    $( Kleene's recursion theorem (fixed point theorem) in the form of
+       Rogers:  for every total partial recursive function ` F ` there is a
+       lambda term ` e ` such that ` e ` and ` ( F `` e ) ` compute the same
+       partial function.  The proof diagonalizes with the universal function
+       and the parameter theorem ~ univsmn , see ~ krecfixlem .  This is
+       Mathlib's Nat.Partrec.Code.fixed__point (Roger's fixed point theorem)
+       for lambda terms as indices.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    krecfix $p |- ( ( F e. PartRec /\ F : NN0 --> NN0 ) -> E. e e. NN0 (
+        LamFn ` e ) = ( LamFn ` ( F ` e ) ) ) $=
+      ( vp vm cv cn0 wcel wa cnc2nd cfv cnc1st clamfn wbr copab eqid krecfixlem
+      ) CEZFGDEZFGHQIJRQKJLJMHCDNZADBCSOP $.
+  $}
+
+  ${
+    $d e k m p t $.
+    $d e k m p t A $.
+    $d e k m p t B $.
+    $d e k m p t C $.
+    $d e k m p t G $.
+    $( Lemma for ~ rice :  if a total partial recursive function ` G `
+       decides for every lambda term ` e ` whether ` ( LamFn `` e ) ` belongs
+       to ` C ` , and the function of the term ` A ` belongs to ` C ` , then so
+       does the function of every term ` B ` .  Otherwise the function that
+       maps ` e ` to ` B ` when ` ( G `` e ) = 0 ` and to ` A ` otherwise has
+       no fixed point, against ~ krecfix .  This is Mathlib's
+       ComputablePred.rice for lambda terms as indices.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    ricelem $p |- ( ( ( G e. PartRec /\ G : NN0 --> NN0 /\ A. e e. NN0 ( (
+        G ` e ) = 0 <-> ( LamFn ` e ) e. C ) ) /\ ( A e. NN0 /\ B e. NN0 ) ) ->
+        ( ( LamFn ` A ) e. C -> ( LamFn ` B ) e. C ) ) $=
+      ( vt vk wcel cn0 cfv cc0 wceq clamfn wb wa wn cprimrec syl jca adantr w3a
+      cpartrec wf wral cif cmpt ccom wrex primrecmptid a1i 0nn0 primrecmptconst
+      cv wi simprr simprl primrecmptifeq primrecsspartrec sseli simpl1 primrecf
+      partrecco simpl2 krecfix fveq2 fveq2d eqeq12d cbvrexvw sylib pm5.19 simpr
+      fco simpl3 eqeq1d eleq1d bibi12d rspcv fvco3 eqid id ifbid ffvelcdm ifcld
+      mpd fvmptd3 eqtrd bitrd iftrue mtbird ex con2d iffalse mpbird impbid mtoi
+      ralrimiva ralnex pm2.65da iman sylibr ) EUBHZIIEUCZDUMZEJZKLZXCMJZCHZNZDI
+      UDZUAZAIHZBIHZOZOZAMJZCHZBMJZCHZPZOZPXPXRUNXNXTFUMZMJZYAGIGUMZKLZBAUEZUFZ
+      EUGZJZMJZLZFIUHZXNXTOZXFXCYGJZMJZLZDIUHZYKYLYGUBHZIIYGUCZOYPYLYQYRYLYFUBH
+      ZXAOYQYLYSXAYLYFQHZYSYLGIYCUFQHZGIKUFQHZOZGIBUFQHZGIAUFQHZOZOYTYLUUCUUFYL
+      UUAUUBUUAYLGUIUJYLKIHZUUBUUGYLUKUJGKULRSYLUUDUUEYLXLUUDXNXLXTXJXKXLUOTZGB
+      ULRYLXKUUEXNXKXTXJXKXLUPTZGAULRSSGYCKBAUQRZQUBYFURUSRXNXAXTXAXBXIXMUTTSYF
+      EVBRYLIIYFUCZXBOYRYLUUKXBYLYTUUKUUJYFVARXNXBXTXAXBXIXMVCTZSIIIYFEVLRSDYGV
+      DRYOYJDFIXCYALZXFYBYNYIXCYAMVEZUUMYMYHMXCYAYGVEVFVGVHVIYLYJPZFIUDYKPYLUUO
+      FIYLYAIHZOZYJYAEJZKLZUUSPZNZUUSVJUUQYJUVAUUQYJOZUUSUUSBAUEZMJZCHZUUTUVBUU
+      SYBCHZUVEUVBXIUUSUVFNZUUQXIYJYLXIUUPXNXIXTXAXBXIXMVMTTTUVBUUPXIUVGUNUUQUU
+      PYJYLUUPVKTZXHUVGDYAIUUMXEUUSXGUVFUUMXDUURKXCYAEVEVNUUMXFYBCUUNVOVPVQRWDU
+      VBYBUVDCUVBYBYIUVDUUQYJVKUVBYHUVCMUVBYHUURYFJZUVCUVBXBUUPOZYHUVILUVBXBUUP
+      UUQXBYJYLXBUUPUULTTUVHSZIIYAYFEVRRUVBGUURYEUVCIYFIYFVSYCUURLZYDUUSBAUVLYC
+      UURKUVLVTVNWAUVBUVJUURIHUVKIIYAEWBRUVBUUSBAIUUQXLYJYLXLUUPUUHTTUUQXKYJYLX
+      KUUPUUITTWCWEWFVFWFVOWGUVBUVEUUTUVBUUSUVEUVBUUSUVEPUVBUUSOZUVEXRUVBXSUUSU
+      UQXSYJYLXSUUPXNXPXSUOTTTUVMUUSUVEXRNUVBUUSVKUUSUVDXQCUUSUVCBMUUSBAWHVFVOR
+      WIWJWKUVBUUTUVEUVBUUTOZUVEXPUVBXPUUTUUQXPYJYLXPUUPXNXPXSUPTTTUVNUUTUVEXPN
+      UVBUUTVKUUTUVDXOCUUTUVCAMUUSBAWLVFVORWMWJWNWGWJWOWPYJFIWQVIWRXPXRWSWT $.
+  $}
+
+  ${
+    $d a b e k m p t $.
+    $d a b e k m p t C $.
+    $d a b e k m p t G $.
+    $( Rice's theorem for index sets:  if a total partial recursive function
+       ` G ` decides for every lambda term ` e ` whether ` ( LamFn `` e ) `
+       belongs to ` C ` , then either no lambda term or every lambda term
+       defines a function in ` C ` .  By ~ ricelem .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    riceidx $p |- ( ( G e. PartRec /\ G : NN0 --> NN0 /\ A. e e. NN0 ( ( G
+        ` e ) = 0 <-> ( LamFn ` e ) e. C ) ) -> ( A. a e. NN0 -. ( LamFn ` a )
+        e. C \/ A. b e. NN0 ( LamFn ` b ) e. C ) ) $=
+      ( cpartrec wcel cn0 wf cv cfv cc0 wceq clamfn wral wn wa simpr adantr jca
+      wb w3a wrex dfrex2 wi id ricelem syl mpd ralrimiva ex rexlimdva biimtrrid
+      orrd ) CFGHHCIBJZCKLMUONKAGUABHOUBZDJZNKAGZPDHOZEJZNKAGZEHOZUSPURDHUCUPVB
+      URDHUDUPURVBDHUPUQHGZQZURVBVDURQZVAEHVEUTHGZQZURVAVEURVFVDURRSVGUPVCVFQZQ
+      URVAUEVGUPVHVEUPVFVDUPURUPUPVCUPUFSSSVGVCVFVEVCVFVDVCURUPVCRSSVEVFRTTUQUT
+      ABCUGUHUIUJUKULUMUN $.
+  $}
+
+  ${
+    $d a b e f k m p t $.
+    $d a b e f k m p t C $.
+    $d a b e f k m p t G $.
+    $( Rice's theorem:  if a total partial recursive function ` G ` decides
+       for every lambda term ` e ` whether the partial function ` ( LamFn `` e
+       ) ` belongs to the class ` C ` , then ` C ` contains no partial
+       recursive function or all of them.  By ~ riceidx , ~ lamdefeq and ~
+       ellamdef .  Compare Mathlib's ComputablePred.rice for its codes.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rice $p |- ( ( G e. PartRec /\ G : NN0 --> NN0 /\ A. e e. NN0 ( ( G ` e
+        ) = 0 <-> ( LamFn ` e ) e. C ) ) -> ( ( PartRec i^i C ) = (/) \/
+        PartRec C_ C ) ) $=
+      ( va vb vf vt cpartrec wcel cn0 cv cfv wceq clamfn wa adantr simpr eleq1d
+      wral sylibr wf cc0 wb w3a wn wo cin c0 wss riceidx id wi fveq2 notbid syl
+      rspcv mpd mpbird clamdef lamdefeq eleq2i ellamdef sylib r19.29a ralrimiva
+      wrex disj dfss3 orim12i ) CHIJJCUABKZCLUBMVJNLAIUCBJSUDDKZNLZAIZUEZDJSZEK
+      ZNLZAIZEJSZUFHAUGUHMZHAUIZUFABCDEUJVOVTVSWAVOFKZAIZUEZFHSVTVOWDFHVOWBHIZO
+      ZWBGKZNLZMZWDGJWFWGJIZOZWIOZWDWHAIZUEZWLVOWNWKVOWIWFVOWJVOVOWEVOUKPPPWLWJ
+      VOWNULWKWJWIWFWJQPVNWNDWGJVKWGMZVMWMWOVLWHAVKWGNUMRUNUPUOUQWLWCWMWLWBWHAW
+      KWIQRUNURWFWBUSIZWIGJVFZWFWEWPVOWEQUSHWBUTVAZTGWBVBZVCVDVEFHAVGTVSWCFHSWA
+      VSWCFHVSWEOZWIWCGJWTWJOZWIOZWCWMXBVSWMXAVSWIWTVSWJVSVSWEVSUKPPPXBWJVSWMUL
+      XAWJWIWTWJQPVRWMEWGJVPWGMVQWHAVPWGNUMRUPUOUQXBWBWHAXAWIQRURWTWPWQWTWEWPVS
+      WEQWRTWSVCVDVEFHAVHTVIUO $.
+  $}
+
+  ${
+    $d e g A $.
+    $d e g B $.
+    $d e g C $.
+    $d a b e f g k m p t $.
+    $d a b f g k m p t C $.
+    $( Rice's theorem, applied:  if the class ` C ` contains a partial
+       recursive function ` A ` and misses a partial recursive function ` B ` ,
+       then no total partial recursive function decides for every lambda term `
+       e ` whether ` ( LamFn `` e ) ` belongs to ` C ` .  By ~ rice .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ricenex $p |- ( ( ( A e. PartRec /\ A e. C ) /\ ( B e. PartRec /\ -. B
+        e. C ) ) -> -. E. g e. PartRec ( g : NN0 --> NN0 /\ A. e e. NN0 ( ( g `
+        e ) = 0 <-> ( LamFn ` e ) e. C ) ) ) $=
+      ( cpartrec wcel wa wn cn0 cv cfv wceq wral wi c0 jca sylibr syl mtod wrex
+      wf cc0 clamfn wb w3a cin wss wo wne simpll simplr elin ne0i neneqd simprr
+      simprl ssel com12 ioran rice 3anass notbii sylib imnan ralrimiv ralnex
+      a1i ) AFGZACGZHZBFGZBCGZIZHZHZJJEKZUBZDKZVQLUCMVSUDLCGUEDJNZHZIZEFNWAEFUA
+      IVPWBEFVPVQFGZWAHZIZWCWBOVPWCVRVTUFZIWEVPWFFCUGZPMZFCUHZUIZVPWHIZWIIZHWJI
+      VPWKWLVPWGPVPAWGGZWGPUJVPVKWMVPVIVJVIVJVOUKVIVJVOULQAFCUMRWGAUNSUOVPWIVMV
+      KVLVNUPVPVLWIVMOVKVLVNUQWIVLVMFCBURUSSTQWHWIUTRWFWJOVPCDVQVAVHTWFWDWCVRVT
+      VBVCVDWCWAVERVFWAEFVGVD $.
+  $}
+
+  ${
+    $d e f g $.
+    $d a b e f g k m p t $.
+    $d e f g N $.
+    $( The halting problem for a fixed input ` N ` is undecidable:  no total
+       partial recursive function decides for every lambda term ` e ` whether `
+       ( LamFn `` e ) ` is defined at ` N ` .  By ~ ricenex with the constant
+       function ` ( NN0 X. { 0 } ) ` and the empty function.  This is Mathlib's
+       ComputablePred.halting__problem for lambda terms as indices.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ricehalt $p |- ( N e. NN0 -> -. E. g e. PartRec ( g : NN0 --> NN0 /\ A.
+        e e. NN0 ( ( g ` e ) = 0 <-> N e. dom ( LamFn ` e ) ) ) ) $=
+      ( vf cn0 wcel cv cfv cc0 wceq cdm wa cpartrec wn a1i dmeq eleq2d elab jca
+      c0 wf clamfn cab wb wral wrex csn cxp partrec0 elexi c0ex snnz dmxp ax-mp
+      wne eleq2i bitri biimpri partrecempty noel 0ex dm0 mtbir ricenex syl fvex
+      bibi2i ralbii anbi2i rexbii notbii sylib ) CEFZEEBGZUAZAGZVNHIJZVPUBHZCDG
+      ZKZFZDUCZFZUDZAEUEZLZBMUFZNZVOVQCVRKZFZUDZAEUEZLZBMUFZNVMEIUGZUHZMFZWPWBF
+      ZLZTMFZTWBFZNZLZLWHVMWSXCVMWQWRWQVMUIOWRVMWRCWPKZFZVMWAXEDWPWPMUIUJVSWPJV
+      TXDCVSWPPQRXDECWOTUOXDEJIUKULEWOUMUNUPUQURSVMWTXBWTVMUSOXBVMXACTFZCUTXACT
+      KZFZXFWAXHDTVAVSTJVTXGCVSTPQRXGTCVBUPUQVCOSSWPTWBABVDVEWGWNWFWMBMWEWLVOWD
+      WKAEWCWJVQWAWJDVRVPUBVFVSVRJVTWICVSVRPQRVGVHVIVJVKVL $.
+  $}
+
+  ${
+    $d e f g $.
+    $d a b e f g k m p t $.
+    $( It is undecidable whether a lambda term defines the empty function:
+       no total partial recursive function decides for every lambda term ` e `
+       whether ` ( LamFn `` e ) = (/) ` .  By ~ ricenex .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    riceemp $p |- -. E. g e. PartRec ( g : NN0 --> NN0 /\ A. e e. NN0 ( ( g
+        ` e ) = 0 <-> ( LamFn ` e ) = (/) ) ) $=
+      ( cn0 cv cfv cc0 wceq clamfn c0 wb wral wa cpartrec wrex wn wtru wcel a1i
+      jca wne wf csn cxp partrecempty snid partrec0 0nn0 ne0i ax-mp c0ex pm3.2i
+      0ex snnz xpnz mpbi neii elexi elsn mtbir ricenex syl bibi2i ralbii anbi2i
+      fvex rexbii notbii sylib mptru ) CCBDZUAZADZVJEFGZVLHEZIGZJZACKZLZBMNZOZP
+      VKVMVNIUBZQZJZACKZLZBMNZOZVTPIMQZIWAQZLZCFUBZUCZMQZWLWAQZOZLZLWGPWJWPPWHW
+      IWHPUDRWIPIULUERSPWMWOWMPUFRWOPWNWLIGWLICITZWKITZLWLITWQWRFCQWQUGCFUHUIFU
+      JUMUKCWKUNUOUPWLIWLMUFUQURUSRSSIWLWAABUTVAWFVSWEVRBMWDVQVKWCVPACWBVOVMVNI
+      VLHVEURVBVCVDVFVGVHVI $.
+  $}
+
+  ${
+    $d e f g $.
+    $d a b e f g k m p t $.
+    $( It is undecidable whether a lambda term defines a total function:  no
+       total partial recursive function decides for every lambda term ` e `
+       whether ` ( LamFn `` e ) ` is defined everywhere.  By ~ ricenex .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    ricetot $p |- -. E. g e. PartRec ( g : NN0 --> NN0 /\ A. e e. NN0 ( ( g
+        ` e ) = 0 <-> dom ( LamFn ` e ) = NN0 ) ) $=
+      ( vf cn0 cv cfv cc0 wceq cdm wa cpartrec wn wtru wcel c0 dmeq eqeq1d elab
+      a1i jca wf clamfn wral wrex cab csn cxp partrec0 wne c0ex snnz dmxp ax-mp
+      elexi mpbir partrecempty 0nn0 ne0i necomi neii 0ex dm0 eqeq1i bitri mtbir
+      wb ricenex syl fvex bibi2i ralbii anbi2i rexbii notbii sylib mptru ) DDBE
+      ZUAZAEZVQFGHZVSUBFZIZDHZVFZADUCZJZBKUDZLZMVRVTWACEZIZDHZCUEZNZVFZADUCZJZB
+      KUDZLZWHMDGUFZUGZKNZWTWLNZJZOKNZOWLNZLZJZJWRMXCXGMXAXBXAMUHSXBMXBWTIZDHZW
+      SOUIXIGUJUKDWSULUMWKXICWTWTKUHUNWIWTHWJXHDWIWTPQRUOSTMXDXFXDMUPSXFMXEODHZ
+      ODDOGDNDOUIUQDGURUMUSUTXEOIZDHZXJWKXLCOVAWIOHWJXKDWIOPQRXKODVBVCVDVESTTWT
+      OWLABVGVHWQWGWPWFBKWOWEVRWNWDADWMWCVTWKWCCWAVSUBVIWIWAHWJWBDWIWAPQRVJVKVL
+      VMVNVOVP $.
+  $}
+
 
 $(
 ###############################################################################

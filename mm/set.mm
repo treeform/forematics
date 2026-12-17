@@ -329857,6 +329857,236 @@ $)
       VEVJVOQZVAVEUTBAMVTVCHBAUMABCEFIJTUNUOURUS $.
   $}
 
+  ${
+    psgnsq.s $e |- S = ( SymGrp ` D ) $.
+    psgnsq.n $e |- N = ( pmSgn ` D ) $.
+    psgnsq.p $e |- P = ( Base ` S ) $.
+    $( The square of the sign of a permutation is 1.  This is
+       Int.units__mul__self in Lean's Mathlib (Mathlib.Data.Int.Order.Units)
+       for the values of the sign.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    psgnsq $p |- ( ( D e. Fin /\ F e. P ) -> ( ( N ` F ) x. ( N ` F ) ) = 1
+        ) $=
+      ( cfn wcel cfv c1 cmul co wceq cbs id oveq12d eqtrdi syl cpr csymg fveq2i
+      wa cneg eqtri psgnran wo elpri 1t1e1 neg1mulneg1e1 jaoi ) AIJDBJUDDEKZLLU
+      EZUAJZUMUMMNZLOZBDEABCPKAUBKZPKHCURPFUCUFGUGUOUMLOZUMUNOZUHUQUMLUNUIUSUQU
+      TUSUPLLMNLUSUMLUMLMUSQZVARUJSUTUPUNUNMNLUTUMUNUMUNMUTQZVBRUKSULTT $.
+  $}
+
+  ${
+    psgnabs.s $e |- S = ( SymGrp ` D ) $.
+    psgnabs.n $e |- N = ( pmSgn ` D ) $.
+    psgnabs.p $e |- P = ( Base ` S ) $.
+    $( The absolute value of the sign of a permutation is 1.  Ported from
+       theorem "Equiv.Perm.sign__abs" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Sign).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    psgnabs $p |- ( ( D e. Fin /\ F e. P ) -> ( abs ` ( N ` F ) ) = 1 ) $=
+      ( cfn wcel cfv c1 cabs wceq cbs eqtri fveq2 abs1 eqtrdi syl wa cneg csymg
+      cpr fveq2i psgnran wo elpri cc ax-1cn absneg ax-mp jaoi ) AIJDBJUADEKZLLU
+      BZUDJZUNMKZLNZBDEABCOKAUCKZOKHCUSOFUEPGUFUPUNLNZUNUONZUGURUNLUOUHUTURVAUT
+      UQLMKZLUNLMQRSVAUQUOMKZLUNUOMQVCVBLLUIJVCVBNUJLUKULRPSUMTT $.
+  $}
+
+  ${
+    psgnconj.s $e |- S = ( SymGrp ` D ) $.
+    psgnconj.n $e |- N = ( pmSgn ` D ) $.
+    psgnconj.p $e |- P = ( Base ` S ) $.
+    $( A permutation and its conjugate have the same sign.  Mathlib states
+       this for a conjugating bijection between two types, here both are ` D `
+       .  Ported from theorem "Equiv.Perm.sign__symm__trans__trans" in Lean's
+       Mathlib (Mathlib.GroupTheory.Perm.Sign).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    psgnconj $p |- ( ( D e. Fin /\ F e. P /\ G e. P ) -> ( N ` ( ( G o. F )
+        o. `' G ) ) = ( N ` F ) ) $=
+      ( cfn wcel cfv cmul co c1 wceq wf1o syl syl2anc cc simp1 simp3 symgbasf1o
+      w3a ccom ccnv simp2 f1oco elsymgbas mpbird f1ocnv syl3anc psgninv oveq12d
+      wb psgnco cneg cpr wss ax-1cn neg1cn prssi mp2an cbs csymg fveq2i psgnran
+      eqtri sselid mul32 3eqtrd psgnsq oveq1d mullid ) AJKZDBKZEBKZUDZEDUEZEUFZ
+      UEFLZEFLZWBMNZDFLZMNZOWDMNZWDVRWAVSFLZVTFLZMNZWBWDMNZWBMNZWEVRVOVSBKZVTBK
+      ZWAWIPVOVPVQUAZVRWLAAVSQZVRAAEQZAADQZWOVRVQWPVOVPVQUBZABECGIUCRZVRVPWQVOV
+      PVQUGZABDCGIUCRAAAEDUHSVRVOWLWOUOWNABVSCJGIUIRUJVRWMAAVTQZVRWPXAWSAAEUKRV
+      RVOWMXAUOWNABVTCJGIUIRUJABCVSVTFGHIUPULVRWGWJWHWBMVRVOVQVPWGWJPWNWRWTABCE
+      DFGHIUPULVRVOVQWHWBPWNWRABCEFGHIUMSUNVRWBTKZWDTKZXBWKWEPVROOUQZURZTWBOTKX
+      DTKXETUSUTVAOXDTVBVCZVRVOVQWBXEKWNWRBEFABCVDLAVELZVDLICXGVDGVFVHZHVGSVIZV
+      RXETWDXFVRVOVPWDXEKWNWTBDFAXHHVGSVIZXIWBWDWBVJULVKVRWCOWDMVRVOVQWCOPWNWRA
+      BCEFGHIVLSVMVRXCWFWDPXJWDVNRVK $.
+  $}
+
+  ${
+    psgnconj2.s $e |- S = ( SymGrp ` D ) $.
+    psgnconj2.n $e |- N = ( pmSgn ` D ) $.
+    psgnconj2.p $e |- P = ( Base ` S ) $.
+    $( A permutation and its conjugate by an inverse have the same sign.
+       Mathlib states this for a conjugating bijection between two types, here
+       both are ` D ` .  Ported from theorem
+       "Equiv.Perm.sign__trans__trans__symm" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Sign).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    psgnconj2 $p |- ( ( D e. Fin /\ F e. P /\ G e. P ) -> ( N ` ( ( `' G o.
+        F ) o. G ) ) = ( N ` F ) ) $=
+      ( cfn wcel cfv cmul co c1 wceq wf1o syl syl2anc cc simp1 simp3 symgbasf1o
+      w3a ccnv ccom f1ocnv simp2 elsymgbas mpbird psgnco syl3anc psgninv oveq1d
+      f1oco eqtrd cneg cpr wss ax-1cn neg1cn prssi mp2an cbs csymg fveq2i eqtri
+      wb psgnran sselid mul32 3eqtrd psgnsq mullid ) AJKZDBKZEBKZUDZEUEZDUFZEUF
+      FLZEFLZWBMNZDFLZMNZOWDMNZWDVRWAVTFLZWBMNZWBWDMNZWBMNZWEVRVOVTBKZVQWAWHPVO
+      VPVQUAZVRWKAAVTQZVRAAVSQZAADQZWMVRAAEQZWNVRVQWPVOVPVQUBZABECGIUCRAAEUGRZV
+      RVPWOVOVPVQUHZABDCGIUCRAAAVSDUOSVRVOWKWMVHWLABVTCJGIUIRUJWQABCVTEFGHIUKUL
+      VRWGWIWBMVRWGVSFLZWDMNZWIVRVOVSBKZVPWGXAPWLVRXBWNWRVRVOXBWNVHWLABVSCJGIUI
+      RUJWSABCVSDFGHIUKULVRWTWBWDMVRVOVQWTWBPWLWQABCEFGHIUMSUNUPUNVRWBTKZWDTKZX
+      CWJWEPVROOUQZURZTWBOTKXETKXFTUSUTVAOXETVBVCZVRVOVQWBXFKWLWQBEFABCVDLAVELZ
+      VDLICXHVDGVFVGZHVISVJZVRXFTWDXGVRVOVPWDXFKWLWSBDFAXIHVISVJZXJWBWDWBVKULVL
+      VRWCOWDMVRVOVQWCOPWLWQABCEFGHIVMSUNVRXDWFWDPXKWDVNRVL $.
+  $}
+
+  ${
+    pmtrcoevpm.t $e |- T = ran ( pmTrsp ` D ) $.
+    $( The composition of two transpositions is an even permutation.
+       Compare ~ pmtrodpm .  Ported from theorem
+       "Equiv.Perm.mul__mem__alternatingGroup__of__isSwap" in Lean's Mathlib
+       (Mathlib.GroupTheory.SpecificGroups.Alternating).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    pmtrcoevpm $p |- ( ( D e. Fin /\ F e. T /\ G e. T ) -> ( F o. G ) e. (
+        pmEven ` D ) ) $=
+      ( cfn wcel w3a ccom cevpm cfv c1 wceq co eqid sselid syl2anc psgnpmtr syl
+      cmul csymg cbs cpsgn wa cplusg symgtrf simp2 simp3 symgov symgcl eqeltrrd
+      simp1 psgnco syl3anc cneg oveq12d neg1mulneg1e1 eqtrdi eqtrd wb psgnevpmb
+      jca mpbird ) AFGZCBGZDBGZHZCDIZAJKGZVHAUAKZUBKZGZVHAUCKZKZLMZUDZVGVLVOVGC
+      DVJUEKZNZVHVKVGCVKGZDVKGZVRVHMVGBVKCVKABVJEVJOZVKOZUFZVDVEVFUGZPZVGBVKDWC
+      VDVEVFUHZPZAVKVQVJCDWAWBVQOZUIQVGVSVTVRVKGWEWGAVKVQVJCDWAWBWHUJQUKVGVNCVM
+      KZDVMKZTNZLVGVDVSVTVNWKMVDVEVFULZWEWGAVKVJCDVMWAVMOZWBUMUNVGWKLUOZWNTNLVG
+      WIWNWJWNTVGVEWIWNMWDACBVJVMWAEWMRSVGVFWJWNMWFADBVJVMWAEWMRSUPUQURUSVBVGVD
+      VIVPUTWLAVKVJVHVMWAWBWMVASVC $.
+  $}
+
+  ${
+    gsmtrevpmb.s $e |- S = ( SymGrp ` D ) $.
+    gsmtrevpmb.t $e |- T = ran ( pmTrsp ` D ) $.
+    $( A composition of transpositions is even if and only if the number of
+       transpositions is even.  Ported from theorem
+       "Equiv.Perm.prod__list__swap__mem__alternatingGroup__iff__even__length"
+       in Lean's Mathlib (Mathlib.GroupTheory.SpecificGroups.Alternating).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    gsmtrevpmb $p |- ( ( D e. Fin /\ W e. Word T ) -> ( ( S gsum W ) e. (
+        pmEven ` D ) <-> 2 || ( # ` W ) ) ) $=
+      ( cfn wcel cword wa cgsu co cevpm cfv cpsgn c1 wceq wb eqid syl cneg cexp
+      chash c2 cdvds wbr cbs simpl psgnevpmb gsmtrcl biantrurd bitr4d psgnvalii
+      eqeq1d cz cn0 simpr lencl nn0zd m1exp1 3bitrd ) AGHZDCIHZJZBDKLZAMNHZVEAO
+      NZNZPQZPUADUCNZUBLZPQZUDVJUEUFZVDVFVEBUGNZHZVIJZVIVDVBVFVPRVBVCUHAVNBVEVG
+      EVNSZVGSZUITVDVOVIVNBCADEVQFUJUKULVDVHVKPACBVGGDEFVRUMUNVDVJUOHVLVMRVDVJV
+      DVCVJUPHVBVCUQCDURTUSVJUTTVA $.
+  $}
+
+  ${
+    $d a b D $.
+    $d a b N $.
+    $d a b P $.
+    $d a b S $.
+    $d a b $.
+    psgnfo.s $e |- S = ( SymGrp ` D ) $.
+    psgnfo.n $e |- N = ( pmSgn ` D ) $.
+    psgnfo.p $e |- P = ( Base ` S ) $.
+    $( The sign of permutations of a set with at least two elements takes
+       both values 1 and -1.  Ported from theorem "Equiv.Perm.sign__surjective"
+       in Lean's Mathlib (Mathlib.GroupTheory.Perm.Sign).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    psgnfo $p |- ( ( D e. Fin /\ 1 < ( # ` D ) ) -> N : P -onto-> { 1 , -u
+        1 } ) $=
+      ( va vb cfn wcel c1 cfv wa wceq eqid syl wss syl2anc cbs clt wbr cneg cpr
+      chash wf crn wfo ccnfld cmgp cress cghm simpl psgnghm2 cnmsgnbas ghmf frn
+      co wne wrex hashgt12el cpmtr ccom cevpm simplll c2o simplrl simplrr prssd
+      cen simpr neneqd enpr2d pmtrrn syl3anc pmtrcoevpm psgnevpm wfn ffn evpmss
+      cv ad2antrr sselid fnfvelrn eqeltrrd csymg psgnpmtr fveq2i eqtri sseqtrri
+      symgtrf ex rexlimdvva mpd eqssd dffo2 sylanbrc ) AJKZLAUEMUAUBZNZBLLUCZUD
+      ZDUFZDUGZXBOBXBDUHWTDCUIUJMXBUKURZULURKZXCWTWRXFWRWSUMACXEDEFXEPZUNQCXEDB
+      XBGXEXGUOUPQZWTXDXBWTXCXDXBRXHBXBDUQQWTHWAZIWAZUSZIAUTHAUTXBXDRZAJHIVAWTX
+      KXLHIAAWTXIAKZXJAKZNZNZXKXLXPXKNZLXAXDXQXIXJUDZAVBMZMZXTVCZDMZLXDXQWRYAAV
+      DMZKZYBLOWRWSXOXKVEZXQWRXTXSUGZKZYGYDYEXQWRXRARXRVFVJUBYGYEXQXIXJAWTXMXNX
+      KVGZWTXMXNXKVHZVIXQXIXJAAYHYIXQXIXJXPXKVKVLVMAXRYFXSJXSPYFPZVNVOZYKAYFXTX
+      TYJVPVOZABCYADEGFVQSXQDBVRZYABKYBXDKWTYMXOXKWTXCYMXHBXBDVSQWBZXQYCBYAABCE
+      GVTYLWCBYADWDSWEXQXTDMZXAXDXQYGYOXAOYKAXTYFAWFMZDYPPZYJFWGQXQYMXTBKYOXDKY
+      NXQYFBXTYFYPTMZBYRAYFYPYJYQYRPWKBCTMYRGCYPTEWHWIWJYKWCBXTDWDSWEVIWLWMWNWO
+      BXBDWPWQ $.
+  $}
+
+  ${
+    $d a b f D $.
+    $d a b f P $.
+    $d a b f S $.
+    $d a b f $.
+    evpm2hash.s $e |- S = ( SymGrp ` D ) $.
+    evpm2hash.p $e |- P = ( Base ` S ) $.
+    $( On a set with at least two elements, exactly half of the permutations
+       are even.  Ported from theorem "two__mul__card__alternatingGroup" in
+       Lean's Mathlib (Mathlib.GroupTheory.SpecificGroups.Alternating).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    evpm2hash $p |- ( ( D e. Fin /\ 1 < ( # ` D ) ) -> ( 2 x. ( # ` (
+        pmEven ` D ) ) ) = ( # ` P ) ) $=
+      ( va vb vf cfn wcel chash cfv wbr wa co cc wceq syl syl2anc cv c1 c2 cmul
+      clt cevpm caddc cn0 simpl symgbasfi evpmss ssfi hashcl nn0cnd 2times cmin
+      wss a1i cdif cen wne wrex hashgt12el cpr cpmtr cmpt wf1o ad2antrr simplll
+      cplusg crn simplrl simplrr prssd simpr neneqd enpr2d eqid pmtrrn pmtrodpm
+      syl3anc evpmodpmf1o f1oeng ex rexlimdvva wb diffi hashen mpbird hashssdif
+      c2o mpd eqtrd eqcomd subadd mpbid ) AIJZUAAKLUDMZNZUBAUELZKLZUCOZWTWTUFOZ
+      BKLZWRWTPJZXAXBQWRWTWRWSIJZWTUGJWRBIJZWSBUPZXEWRWPXFWPWQUHABCDEUIRZXGWRAB
+      CDEUJUQZBWSUKSZWSULRUMZWTUNRWRXCWTUOOZWTQZXBXCQZWRWTXLWRWTBWSURZKLZXLWRWT
+      XPQZWSXOUSMZWRFTZGTZUTZGAVAFAVAXRAIFGVBWRYAXRFGAAWRXSAJZXTAJZNZNZYAXRYEYA
+      NZXEWSXOHWSXSXTVCZAVDLZLZHTCVILOVEZVFZXRWRXEYDYAXJVGYFWPYIXOJZYKWPWQYDYAV
+      HZYFWPYIYHVJZJZYLYMYFWPYGAUPYGWJUSMYOYMYFXSXTAWRYBYCYAVKZWRYBYCYAVLZVMYFX
+      SXTAAYPYQYFXSXTYEYAVNVOVPAYGYNYHIYHVQYNVQZVRVTABCYNYIDEYRVSSABCHYIDEWASWS
+      XOIYJWBSWCWDWKWRXEXOIJZXQXRWEXJWRXFYSXHBWSWFRWSXOWGSWHWRXFXGXPXLQXHXIBWSW
+      ISWLWMWRXCPJXDXDXMXNWEWRXCWRXFXCUGJXHBULRUMXKXKXCWTWTWNVTWOWL $.
+  $}
+
+  ${
+    $( The number of even permutations of a finite set with at least two
+       elements.  Ported from theorem "card__alternatingGroup" in Lean's
+       Mathlib (Mathlib.GroupTheory.SpecificGroups.Alternating).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    evpmhash $p |- ( ( D e. Fin /\ 1 < ( # ` D ) ) -> ( # ` ( pmEven ` D )
+        ) = ( ( ! ` ( # ` D ) ) / 2 ) ) $=
+      ( cfn wcel c1 chash cfv clt wbr wa cfa c2 cdiv co wceq eqid syl cc hashcl
+      cn0 a1i cevpm cmul csymg cbs evpm2hash simpl symghash eqtrd cc0 wne wb cn
+      faccl nncnd wss symgbasfi evpmss ssfi syl2anc nn0cnd 2cnne0 divmul mpbird
+      syl3anc eqcomd ) ABCZDAEFZGHZIZVGJFZKLMZAUAFZEFZVIVKVMNZKVMUBMZVJNZVIVOAU
+      CFZUDFZEFZVJAVRVQVQOZVROZUEVIVFVSVJNVFVHUFZAVRVQVTWAUGPUHVIVJQCVMQCKQCKUI
+      UJIZVNVPUKVIVJVIVGSCZVJULCVIVFWDWBARPVGUMPUNVIVMVIVLBCZVMSCVIVRBCZVLVRUOZ
+      WEVIVFWFWBAVRVQVTWAUPPWGVIAVRVQVTWAUQTVRVLURUSVLRPUTWCVIVATVJVMKVBVDVCVE
+      $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

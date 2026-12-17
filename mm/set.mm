@@ -439014,6 +439014,334 @@ $)
       EGHIPABCDEFQR $.
   $}
 
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x C $.
+    ditgmulc1.x $e |- ( ph -> X e. RR ) $.
+    ditgmulc1.y $e |- ( ph -> Y e. RR ) $.
+    ditgmulc1.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgmulc1.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgmulc1.k $e |- ( ph -> C e. CC ) $.
+    ditgmulc1.d $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> D e. V ) $.
+    ditgmulc1.j $e |- ( ph -> ( x e. ( X (,) Y ) |-> D ) e. L^1 ) $.
+    $( Multiply a directed integral by a constant on the right.  Compare ~
+       ditgmulc2 .  Ported from theorem "intervalIntegral.integral__mul__const"
+       in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ditgmulc1 $p |- ( ph -> ( S_ [ A -> B ] D _d x x. C ) = S_ [ A -> B ] (
+        D x. C ) _d x ) $=
+      ( cmul co cmin wcel cdit cioo citg cxr cle wbr cicc rexrd eliccxr iccgelb
+      syl syl3anc iccleub xrletrd lbicc2 ditgsubl ditgpos oveq12d eqtr3d oveq1d
+      wss iooss2 syl2anc sselda syldan cvol cdm ioombl a1i iblss itgcl itgmulc1
+      cv subdird 3eqtrd cvv wa ovex iblmulc1 eqtr4d ) ABCDFUAZEQRZBHDUBRZFEQRZU
+      CZBHCUBRZWDUCZSRZBCDWDUAZAWBBWCFUCZBWFFUCZSRZEQRWJEQRZWKEQRZSRWHAWAWLEQAB
+      HDFUAZBHCFUAZSRWAWLABHDCFGHIJKAHUDTZIUDTZHIUEUFHHIUGRZTAHJUHZAIKUHZAHCIWT
+      ACWSTZCUDTLCHIUIUKXAAWQWRXBHCUEUFWTXALHICUJULZAWQWRXBCIUEUFZWTXALHICUMULZ
+      UNHIUOULZMLOPUPAWOWJWPWKSABHDFAWQWRDWSTZHDUEUFWTXAMHIDUJULZUQABHCFXCUQURU
+      SUTAWJWKEABWCFGABVMZWCTXIHIUBRZTZFGTZAWCXJXIAWRDIUEUFZWCXJVAXAAWQWRXGXMWT
+      XAMHIDUMULHDIVBVCZVDOVEZABWCXJFGXNWCVFVGZTAHDVHVIOPVJZVKABWFFGAXIWFTXKXLA
+      WFXJXIAWRXDWFXJVAXAXEHCIVBVCZVDOVEZABWFXJFGXRWFXPTAHCVHVIOPVJZVKNVNAWMWEW
+      NWGSABWCFEGNXOXQVLABWFFEGNXSXTVLURVOABHDWDUAZBHCWDUAZSRWIWHABHDCWDVPHIJKX
+      FMLWDVPTAXKVQFEQVRVIABXJFEGNOPVSUPAYAWEYBWGSABHDWDXHUQABHCWDXCUQURUSVT $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x C $.
+    ditgdivc.x $e |- ( ph -> X e. RR ) $.
+    ditgdivc.y $e |- ( ph -> Y e. RR ) $.
+    ditgdivc.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgdivc.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgdivc.k $e |- ( ph -> C e. CC ) $.
+    ditgdivc.z $e |- ( ph -> C =/= 0 ) $.
+    ditgdivc.d $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> D e. V ) $.
+    ditgdivc.j $e |- ( ph -> ( x e. ( X (,) Y ) |-> D ) e. L^1 ) $.
+    $( Divide a directed integral by a nonzero constant.  Compare ~ itgdivc
+       .  Ported from theorem "intervalIntegral.integral__div" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ditgdivc $p |- ( ph -> ( S_ [ A -> B ] D _d x / C ) = S_ [ A -> B ] ( D
+        / C ) _d x ) $=
+      ( co cmin wcel cdit cdiv cioo citg cxr cle wbr cicc rexrd eliccxr iccgelb
+      syl syl3anc iccleub xrletrd lbicc2 ditgsubl ditgpos oveq12d eqtr3d oveq1d
+      cv wss iooss2 syl2anc sselda syldan cdm ioombl a1i iblss itgcl divsubdird
+      cvol itgdivc 3eqtrd cvv wa ovex ibldivc eqtr4d ) ABCDFUAZEUBRZBHDUCRZFEUB
+      RZUDZBHCUCRZWEUDZSRZBCDWEUAZAWCBWDFUDZBWGFUDZSRZEUBRWKEUBRZWLEUBRZSRWIAWB
+      WMEUBABHDFUAZBHCFUAZSRWBWMABHDCFGHIJKAHUETZIUETZHIUFUGHHIUHRZTAHJUIZAIKUI
+      ZAHCIXAACWTTZCUETLCHIUJULXBAWRWSXCHCUFUGXAXBLHICUKUMZAWRWSXCCIUFUGZXAXBLH
+      ICUNUMZUOHIUPUMZMLPQUQAWPWKWQWLSABHDFAWRWSDWTTZHDUFUGXAXBMHIDUKUMZURABHCF
+      XDURUSUTVAAWKWLEABWDFGABVBZWDTXJHIUCRZTZFGTZAWDXKXJAWSDIUFUGZWDXKVCXBAWRW
+      SXHXNXAXBMHIDUNUMHDIVDVEZVFPVGZABWDXKFGXOWDVNVHZTAHDVIVJPQVKZVLABWGFGAXJW
+      GTXLXMAWGXKXJAWSXEWGXKVCXBXFHCIVDVEZVFPVGZABWGXKFGXSWGXQTAHCVIVJPQVKZVLNO
+      VMAWNWFWOWHSABWDFEGNOXPXRVOABWGFEGNOXTYAVOUSVPABHDWEUAZBHCWEUAZSRWJWIABHD
+      CWEVQHIJKXGMLWEVQTAXLVRFEUBVSVJABXKFEGNOPQVTUQAYBWFYCWHSABHDWEXIURABHCWEX
+      DURUSUTWA $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x C $.
+    $d x D $.
+    ditgaddcom.x $e |- ( ph -> X e. RR ) $.
+    ditgaddcom.y $e |- ( ph -> Y e. RR ) $.
+    ditgaddcom.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgaddcom.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgaddcom.c $e |- ( ph -> C e. ( X [,] Y ) ) $.
+    ditgaddcom.d $e |- ( ph -> D e. ( X [,] Y ) ) $.
+    ditgaddcom.e $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> E e. V ) $.
+    ditgaddcom.i $e |- ( ph -> ( x e. ( X (,) Y ) |-> E ) e. L^1 ) $.
+    $( Exchange the upper limits in a sum of two directed integrals.  Ported
+       from theorem "intervalIntegral.integral__interval__add__interval__comm"
+       in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ditgaddcom $p |- ( ph -> ( S_ [ A -> B ] E _d x + S_ [ C -> D ] E _d x
+        ) = ( S_ [ A -> D ] E _d x + S_ [ C -> B ] E _d x ) ) $=
+      ( caddc co cdit ditgsplit oveq1d ditgcl add32d eqtrd eqtr4d ) ABCDGUAZBEF
+      GUAZSTZBCEGUAZUISTZBEDGUAZSTZBCFGUAZUMSTAUJUKUMSTZUISTUNAUHUPUISABCEDGHIJ
+      KLMONQRUBUCAUKUMUIABCEGHIJKLMOQRUDABEDGHIJKLONQRUDABEFGHIJKLOPQRUDUEUFAUO
+      ULUMSABCEFGHIJKLMOPQRUBUCUG $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x C $.
+    $d x D $.
+    ditgsubcom.x $e |- ( ph -> X e. RR ) $.
+    ditgsubcom.y $e |- ( ph -> Y e. RR ) $.
+    ditgsubcom.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgsubcom.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgsubcom.c $e |- ( ph -> C e. ( X [,] Y ) ) $.
+    ditgsubcom.d $e |- ( ph -> D e. ( X [,] Y ) ) $.
+    ditgsubcom.e $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> E e. V ) $.
+    ditgsubcom.i $e |- ( ph -> ( x e. ( X (,) Y ) |-> E ) e. L^1 ) $.
+    $( Exchange limits in a difference of two directed integrals.  Compare ~
+       ditgsubl .  Ported from theorem
+       "intervalIntegral.integral__interval__sub__interval__comm" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ditgsubcom $p |- ( ph -> ( S_ [ A -> B ] E _d x - S_ [ C -> D ] E _d x
+        ) = ( S_ [ A -> C ] E _d x - S_ [ B -> D ] E _d x ) ) $=
+      ( cmin co caddc ditgsplit oveq12d ditgcl addcomd oveq1d pnpcand 3eqtrd
+      cdit ) ABCDGUIZBEFGUIZSTBCEGUIZBEDGUIZUATZUMBDFGUIZUATZSTUMULUATZUPSTULUO
+      STAUJUNUKUPSABCEDGHIJKLMONQRUBABEDFGHIJKLONPQRUBUCAUNUQUPSAULUMABCEGHIJKL
+      MOQRUDZABEDGHIJKLONQRUDZUEUFAUMULUOUSURABDFGHIJKLNPQRUDUGUH $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x ph $.
+    ditgconstp1.a $e |- ( ph -> A e. RR ) $.
+    ditgconstp1.c $e |- ( ph -> C e. CC ) $.
+    $( The directed integral of a constant over an interval of length one.
+       Compare ~ ditgconst .  Ported from theorem
+       "integral__const__on__unit__interval" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Integrals.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ditgconstp1 $p |- ( ph -> S_ [ A -> ( A + 1 ) ] C _d x = C ) $=
+      ( c1 caddc co cdit cmin cmul 1red readdcld ditgconst recnd pncan2d oveq2d
+      1cnd mulridd 3eqtrd ) ABCCGHIZDJDUBCKIZLIDGLIDABCUBDEACGEAMNFOAUCGDLACGAC
+      EPASQRADFTUA $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    ditgabs2.x $e |- ( ph -> X e. RR ) $.
+    ditgabs2.y $e |- ( ph -> Y e. RR ) $.
+    ditgabs2.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgabs2.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgabs2.c $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> C e. V ) $.
+    ditgabs2.i $e |- ( ph -> ( x e. ( X (,) Y ) |-> C ) e. L^1 ) $.
+    $( The absolute value of a directed integral is at most the absolute
+       value of the directed integral of the absolute value, in any order of
+       the limits.  Compare ~ ditgabs .  Ported from theorem
+       "intervalIntegral.norm__integral__le__abs__integral__norm" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ditgabs2 $p |- ( ph -> ( abs ` S_ [ A -> B ] C _d x ) <_ ( abs ` S_ [ A
+        -> B ] ( abs ` C ) _d x ) ) $=
+      ( cabs cfv cle wbr cr wcel cdit cicc wss iccssre syl2anc sseldd cioo citg
+      co wa cv cxr rexrd jca iccgelb syl3anc iccleub ioossioo sselda syldan cdm
+      cvol ioombl a1i iblss itgcl abscld cmpt cibl cmbf iblmbf mbfmptcl itgrecl
+      iblabs recnd itgabs leabsd letrd adantr simpr ditgpos fveq2d 3brtr4d cneg
+      syl ditgneg cc absnegd eqtrd lecasei ) ABCDEUAZOPZBCDEOPZUAZOPZQRCDAGHUBU
+      IZSCAGSTHSTWPSUCIJGHUDUEZKUFZAWPSDWQLUFZACDQRZUJZBCDUGUIZEUHZOPZBXBWMUHZO
+      PZWLWOQAXDXFQRWTAXDXEXFAXCABXBEFABUKZXBTZXGGHUGUIZTZEFTZAXBXIXGAGULTZHULT
+      ZUJZGCQRZDHQRZUJXBXIUCAXLXMAGIUMZAHJUMZUNZAXOXPAXLXMCWPTZXOXQXRKGHCUOUPAX
+      LXMDWPTZXPXQXRLGHDUQUPUNGHCDURUEZUSMUTZABXBXIEFYBXBVBVAZTACDVCVDMNVEZVFVG
+      ABXBWMAXHUJEABXBEFABXBEVHZVITYFVJTYEYFVKWEYCVLVGABXBEFYCYEVNVMZAXEAXEYGVO
+      VGABXBEFYCYEVPAXEYGVQVRVSXAWKXCOXABCDEAWTVTZWAWBXAWNXEOXABCDWMYHWAWBWCADC
+      QRZUJZBDCUGUIZEUHZOPZBYKWMUHZOPZWLWOQAYMYOQRYIAYMYNYOAYLABYKEFAXGYKTZXJXK
+      AYKXIXGAXNGDQRZCHQRZUJYKXIUCXSAYQYRAXLXMYAYQXQXRLGHDUOUPAXLXMXTYRXQXRKGHC
+      UQUPUNGHDCURUEZUSMUTZABYKXIEFYSYKYDTADCVCVDMNVEZVFZVGABYKWMAYPUJEABYKEFAB
+      YKEVHZVITUUCVJTUUAUUCVKWEYTVLVGABYKEFYTUUAVNVMZAYNAYNUUDVOZVGABYKEFYTUUAV
+      PAYNUUDVQVRVSYJWLYLWDZOPYMYJWKUUFOYJBDCEAYIVTZADSTYIWSVSZACSTYIWRVSZWFWBY
+      JYLAYLWGTYIUUBVSWHWIYJWOYNWDZOPYOYJWNUUJOYJBDCWMUUGUUHUUIWFWBYJYNAYNWGTYI
+      UUEVSWHWIWCWJ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x D $.
+    ditgabsle.x $e |- ( ph -> X e. RR ) $.
+    ditgabsle.y $e |- ( ph -> Y e. RR ) $.
+    ditgabsle.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgabsle.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgabsle.c $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> C e. V ) $.
+    ditgabsle.i $e |- ( ph -> ( x e. ( X (,) Y ) |-> C ) e. L^1 ) $.
+    ditgabsle.r $e |- ( ph -> D e. RR ) $.
+    ditgabsle.e $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> ( abs ` C ) <_ D ) $.
+    $( Bound the absolute value of a directed integral, in any order of the
+       limits, by a bound on the absolute value of the integrand times the
+       length of the interval.  Ported from theorem
+       "intervalIntegral.norm__integral__le__of__norm__le__const" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ditgabsle $p |- ( ph -> ( abs ` S_ [ A -> B ] C _d x ) <_ ( D x. ( abs
+        ` ( B - A ) ) ) ) $=
+      ( cle wcel syl3anc cdit cabs cfv cmin co cmul wbr cicc cr iccssre syl2anc
+      wss sseldd wa cioo cvol simpr ditgpos fveq2d cv cxr rexrd iccgelb iccleub
+      citg jca ioossioo sselda syldan cdm ioombl a1i iblss itgcl cmpt cibl cmbf
+      abscld iblmbf syl mbfmptcl iblabs itgrecl ioovolcl remulcld csn fconstmpt
+      itgabs cxp cc recnd iblconst eqeltrrid adantr itgle wceq itgconst breqtrd
+      letrd eqbrtrd volioo abssubge0 eqtr4d oveq2d cneg ditgneg eqtrd abssuble0
+      absnegd lecasei ) ABCDEUAZUBUCZFDCUDUEZUBUCZUFUEZRUGCDAHIUHUEZUICAHUISIUI
+      SXPUIULJKHIUJUKZLUMZAXPUIDXQMUMZACDRUGZUNZXLFCDUOUEZUPUCZUFUEZXORYAXLBYBE
+      VEZUBUCZYDRYAXKYEUBYABCDEAXTUQZURUSAYFYDRUGXTAYFBYBEUBUCZVEZYDAYEABYBEGAB
+      UTZYBSZYJHIUOUEZSZEGSZAYBYLYJAHVASZIVASZUNZHCRUGZDIRUGZUNYBYLULAYOYPAHJVB
+      ZAIKVBZVFZAYRYSAYOYPCXPSZYRYTUUALHICVCTAYOYPDXPSZYSYTUUAMHIDVDTVFHICDVGUK
+      ZVHZNVIZABYBYLEGUUEYBUPVJZSZACDVKVLZNOVMZVNVRABYBYHAYKUNEABYBEGABYBEVOZVP
+      SUULVQSUUKUULVSVTUUGWAVRZABYBEGUUGUUKWBZWCAFYCPACUISZDUISZYCUISZXRXSCDWDU
+      KZWEABYBEGUUGUUKWHAYIBYBFVEZYDRABYBYHFUUNABYBFVOYBFWFZWIZVPBYBFWGAUUIUUQF
+      WJSZUVAVPSUUJUURAFPWKZYBFWLTWMUUMAFUISZYKPWNAYKYMYHFRUGZUUFQVIWOAUUIUUQUV
+      BUUSYDWPUUJUURUVCBYBFWQTWRWSWNWTYAYCXNFUFYAYCXMXNYAUUOUUPXTYCXMWPAUUOXTXR
+      WNZAUUPXTXSWNZYGCDXATYAUUOUUPXTXNXMWPUVFUVGYGCDXBTXCXDWRADCRUGZUNZXLFDCUO
+      UEZUPUCZUFUEZXORUVIXLBUVJEVEZUBUCZUVLRUVIXLUVMXEZUBUCUVNUVIXKUVOUBUVIBDCE
+      AUVHUQZAUUPUVHXSWNZAUUOUVHXRWNZXFUSUVIUVMAUVMWJSUVHABUVJEGAYJUVJSZYMYNAUV
+      JYLYJAYQHDRUGZCIRUGZUNUVJYLULUUBAUVTUWAAYOYPUUDUVTYTUUAMHIDVCTAYOYPUUCUWA
+      YTUUALHICVDTVFHIDCVGUKZVHZNVIZABUVJYLEGUWBUVJUUHSZADCVKVLZNOVMZVNZWNXIXGA
+      UVNUVLRUGUVHAUVNBUVJYHVEZUVLAUVMUWHVRABUVJYHAUVSUNEABUVJEGABUVJEVOZVPSUWJ
+      VQSUWGUWJVSVTUWDWAVRZABUVJEGUWDUWGWBZWCAFUVKPAUUPUUOUVKUISZXSXRDCWDUKZWEA
+      BUVJEGUWDUWGWHAUWIBUVJFVEZUVLRABUVJYHFUWLABUVJFVOUVJUUTWIZVPBUVJFWGAUWEUW
+      MUVBUWPVPSUWFUWNUVCUVJFWLTWMUWKAUVDUVSPWNAUVSYMUVEUWCQVIWOAUWEUWMUVBUWOUV
+      LWPUWFUWNUVCBUVJFWQTWRWSWNWTUVIUVKXNFUFUVIUVKCDUDUEZXNUVIUUPUUOUVHUVKUWQW
+      PUVQUVRUVPDCXATUVIUUPUUOUVHXNUWQWPUVQUVRUVPDCXHTXCXDWRXJ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x k $.
+    $d x M $.
+    $d k ph $.
+    $d k M $.
+    $d k A $.
+    $d k B $.
+    $d k X $.
+    $d k Y $.
+    ditgfs.x $e |- ( ph -> X e. RR ) $.
+    ditgfs.y $e |- ( ph -> Y e. RR ) $.
+    ditgfs.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgfs.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgfs.f $e |- ( ph -> M e. Fin ) $.
+    ditgfs.c $e |- ( ( ph /\ ( x e. ( X (,) Y ) /\ k e. M ) ) -> C e. V ) $.
+    ditgfs.i $e |- ( ( ph /\ k e. M ) -> ( x e. ( X (,) Y ) |-> C ) e. L^1 ) $.
+    $( The directed integral of a finite sum is the sum of the directed
+       integrals.  Compare ~ itgfsum .  Ported from theorem
+       "intervalIntegral.integral__finsetSum" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ditgfs $p |- ( ph -> S_ [ A -> B ] sum_ k e. M C _d x = sum_ k e. M S_
+        [ A -> B ] C _d x ) $=
+      ( co wcel adantr csu cdit cioo citg cmin cvv cxr cle wbr cicc eliccxr syl
+      rexrd iccgelb syl3anc iccleub xrletrd lbicc2 cv sumex cmpt cibl wceq cvol
+      a1i cdm ioombl itgfsum simpld ditgsubl ditgpos oveq12d eqtr3d wss syl2anc
+      wa iooss2 sseld anim1d syldan ancom2s anassrs iblss simprd eqtrd sumeq2dv
+      imp cr itgcl fsumsub eqtr4d ) ABCDGEFUAZUBZGBIDUCRZEUDZFUAZGBICUCRZEUDZFU
+      AZUERZGBCDEUBZFUAZAWMBWNWLUDZBWQWLUDZUERZWTABIDWLUBZBICWLUBZUERWMXEABIDCW
+      LUFIJKLAIUGSZJUGSZIJUHUIIIJUJRZSZAIKUMZAJLUMZAICJXLACXJSZCUGSMCIJUKULXMAX
+      HXIXNICUHUIZXLXMMIJCUNUOZAXHXIXNCJUHUIZXLXMMIJCUPUOZUQIJURUOZNMWLUFSABUSZ
+      IJUCRZSZVPGEFUTVEABYAWLVAVBSBYAWLUDGBYAEUDFUAVCABYAGEFHYAVDVFZSAIJVGVEOPQ
+      VHVIVJAXFXCXGXDUEABIDWLAXHXIDXJSZIDUHUIZXLXMNIJDUNUOZVKABICWLXPVKVLVMAXCW
+      PXDWSUEABWNWLVAVBSXCWPVCABWNGEFHWNYCSZAIDVGVEZOAXTWNSZFUSGSZVPZYBYJVPZEHS
+      ZAYKYLAYIYBYJAWNYAXTAXIDJUHUIZWNYAVNZXMAXHXIYDYNXLXMNIJDUPUOIDJVQVOZVRVSW
+      GPVTZAYJVPZBWNYAEHAYOYJYPTAYGYJYHTAYJYBYMAYBYJYMPWAWBZQWCZVHWDABWQWLVAVBS
+      XDWSVCABWQGEFHWQYCSZAICVGVEZOAXTWQSZYJVPZYLYMAUUDYLAUUCYBYJAWQYAXTAXIXQWQ
+      YAVNZXMXRICJVQVOZVRVSWGPVTZYRBWQYAEHAUUEYJUUFTAUUAYJUUBTYSQWCZVHWDVLWEAXB
+      GWOWRUERZFUAWTAGXAUUIFYRBIDEUBZBICEUBZUERXAUUIYRBIDCEHIJAIWHSYJKTAJWHSYJL
+      TAXKYJXSTAYDYJNTAXNYJMTYSQVJYRUUJWOUUKWRUEYRBIDEAYEYJYFTVKYRBICEAXOYJXPTV
+      KVLVMWFAGWOWRFOYRBWNEHAYJYIYMAYIYJYMYQWAWBYTWIYRBWQEHAYJUUCYMAUUCYJYMUUGW
+      AWBUUHWIWJWEWK $.
+  $}
+
 $( End $[ set-numanal.mm $] $)
 
 

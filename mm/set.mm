@@ -446875,6 +446875,159 @@ $)
   $}
 
   ${
+    $d x ph $.
+    $d x S $.
+    dvmptnegid.s $e |- ( ph -> S e. { RR , CC } ) $.
+    $( The derivative of the negation function is the constant ` -u 1 ` .
+       Combines ~ dvmptneg and ~ dvmptid .  Ported from theorem "deriv__neg''"
+       in Lean's Mathlib (Mathlib.Analysis.Calculus.Deriv.Add).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmptnegid $p |- ( ph -> ( S _D ( x e. S |-> -u x ) ) = ( x e. S |-> -u
+        1 ) ) $=
+      ( cv c1 cc cr cpr wcel wss recnprss syl sselda wa 1cnd dvmptid dvmptneg )
+      ABBEZFCGCDACGSACHGIJCGKDCLMNASCJOPABCDQR $.
+  $}
+
+  ${
+    $d x ph $.
+    $d x S $.
+    $d x V $.
+    $d x X $.
+    dvmptrec.s $e |- ( ph -> S e. { RR , CC } ) $.
+    dvmptrec.a $e |- ( ( ph /\ x e. X ) -> A e. ( CC \ { 0 } ) ) $.
+    dvmptrec.b $e |- ( ( ph /\ x e. X ) -> B e. V ) $.
+    dvmptrec.da $e |- ( ph -> ( S _D ( x e. X |-> A ) ) = ( x e. X |-> B ) ) $.
+    $( Function-builder for derivative, chain rule for the reciprocal
+       function.  Special case of ~ dvrecg .  Ported from theorem
+       "deriv__fun__inv''" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Inv).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmptrec $p |- ( ph -> ( S _D ( x e. X |-> ( 1 / A ) ) ) = ( x e. X |->
+        -u ( B / ( A ^ 2 ) ) ) ) $=
+      ( c1 cdiv co cmpt cdv cmul cneg wcel cc c2 cexp 1cnd dvrecg cv wa cc0 csn
+      cdif eldifi syl dvmptcl mullidd oveq1d negeqd mpteq2dva eqtrd ) AEBGLCMNO
+      PNBGLDQNZCUAUBNZMNZRZOBGDUSMNZRZOABLCDEFGHAUCIJKUDABGVAVCABUEGSUFZUTVBVDU
+      RDUSMVDDABCDEFGHVDCTUGUHZUISCTSICTVEUJUKJKULUMUNUOUPUQ $.
+  $}
+
+  ${
+    $( Derivative of the sine function on the reals.  Ported from theorem
+       "Real.deriv__sin" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvresin $p |- ( RR _D ( x e. RR |-> ( sin ` x ) ) ) = ( x e. RR |-> (
+        cos ` x ) ) $=
+      ( cr cv csin cfv cmpt cdv co ccos wceq wtru c1 cmul cc cpr reelprrecn a1i
+      wcel wa simpr recnd dvmptid dvmptsin coscld mulridd mpteq2dva eqtrd mptru
+      1cnd ) BABACZDEFGHZABUJIEZFZJKUKABULLMHZFUMKAUJLBNBBBNORKPQZKUJBRZSZUJKUP
+      TUAZUQUIKABUOUBUCKABUNULUQULUQUJURUDUEUFUGUH $.
+  $}
+
+  ${
+    $d x C $.
+    $d x M $.
+    $d x N $.
+    $d x P $.
+    $d x R $.
+    $d x X $.
+    $d x Y $.
+    $d x ph $.
+    dvlemul.m $e |- ( ph -> M e. RR ) $.
+    dvlemul.n $e |- ( ph -> N e. RR ) $.
+    dvlemul.a $e |- ( ph -> ( x e. ( M [,] N ) |-> A ) e. ( ( M [,] N ) -cn->
+      RR ) ) $.
+    dvlemul.b $e |- ( ph -> ( RR _D ( x e. ( M (,) N ) |-> A ) ) = ( x e. ( M
+      (,) N ) |-> B ) ) $.
+    dvlemul.c $e |- ( ph -> C e. RR ) $.
+    dvlemul.f $e |- ( ( ph /\ x e. ( M (,) N ) ) -> B <_ C ) $.
+    dvlemul.x $e |- ( ph -> X e. ( M [,] N ) ) $.
+    dvlemul.y $e |- ( ph -> Y e. ( M [,] N ) ) $.
+    dvlemul.l $e |- ( ph -> X <_ Y ) $.
+    dvlemul.p $e |- ( x = X -> A = P ) $.
+    dvlemul.r $e |- ( x = Y -> A = R ) $.
+    $( If the derivative of a function on a closed interval is at most ` C `
+       , the function grows at most like ` C ` times the distance.  Uses ~ dvle
+       .  Ported from theorem "Convex.image__sub__le__mul__sub__of__deriv__le"
+       in Lean's Mathlib (Mathlib.Analysis.Calculus.Deriv.MeanValue).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dvlemul $p |- ( ph -> ( R - P ) <_ ( C x. ( Y - X ) ) ) $=
+      ( cmin co cmul cle cv c1 cr ccnfld ctopn cfv cicc eqid mulcn wcel cc cmpt
+      wss ccncf iccssre syl2anc ax-resscn a1i sstrd cncfmptc syl3anc cncfmpt2ss
+      cncfmptid remulcl crest cioo reelprrecn wa recnd adantr simpr mulcld 1cnd
+      cpr dvmptid ioossre crn iooretop tgioo4 eleqtri dvmptres mulridd breqtrrd
+      dvmptcmul ctg oveq2 dvle sseldd subdid ) AGFUCUDEKUEUDZEJUEUDZUCUDEKJUCUD
+      UEUDUFABCDEBUGZUEUDZEUHUEUDZFWQGWPHIJKLMNOABEWRUIUEUJUKULZHIUMUDZXAUNZXAX
+      CUOAEUIUPXBUQUSUIUQUSZBXBEURXBUIUTUDZUPPAXBUIUQAHUIUPIUIUPXBUIUSZLMHIVAVB
+      ZXDAVCVDZVEXHBEXBUIVFVGAXFXDBXBWRURXEUPXGXHBXBUIVIVBVCEWRVJVHABWSWTUIXAUI
+      VKUDZXAUQUIHIVLUDZUIUIUQVTUPAVMVDZAWRUIUPZVNZEWRAEUQUPZXLAEPVOZVPZXMWRAXL
+      VQVOZVRXMEUHXPXMVSZVRABWRUHEUIUQUIXKXQXRABUIXKWAXOWJXJUIUSAHIWBVDXIUNXCXJ
+      XIUPAXJVLWCWKULXIHIWDWEWFVDWGAWRXJUPZVNZDEWTUFQXTEAXNXSXOVPWHWIRSTUAWRJEU
+      EWLUBWRKEUEWLWMAEKJXOAKAXBUIKXGSWNVOAJAXBUIJXGRWNVOWOWI $.
+  $}
+
+  ${
+    $d x C $.
+    $d x M $.
+    $d x N $.
+    $d x P $.
+    $d x R $.
+    $d x X $.
+    $d x Y $.
+    $d x ph $.
+    dvmulle.m $e |- ( ph -> M e. RR ) $.
+    dvmulle.n $e |- ( ph -> N e. RR ) $.
+    dvmulle.a $e |- ( ph -> ( x e. ( M [,] N ) |-> A ) e. ( ( M [,] N ) -cn->
+      RR ) ) $.
+    dvmulle.b $e |- ( ph -> ( RR _D ( x e. ( M (,) N ) |-> A ) ) = ( x e. ( M
+      (,) N ) |-> B ) ) $.
+    dvmulle.c $e |- ( ph -> C e. RR ) $.
+    dvmulle.f $e |- ( ( ph /\ x e. ( M (,) N ) ) -> C <_ B ) $.
+    dvmulle.x $e |- ( ph -> X e. ( M [,] N ) ) $.
+    dvmulle.y $e |- ( ph -> Y e. ( M [,] N ) ) $.
+    dvmulle.l $e |- ( ph -> X <_ Y ) $.
+    dvmulle.p $e |- ( x = X -> A = P ) $.
+    dvmulle.r $e |- ( x = Y -> A = R ) $.
+    $( If the derivative of a function on a closed interval is at least ` C
+       ` , the function grows at least like ` C ` times the distance.  Uses ~
+       dvle .  Ported from theorem
+       "Convex.mul__sub__le__image__sub__of__le__deriv" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.MeanValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvmulle $p |- ( ph -> ( C x. ( Y - X ) ) <_ ( R - P ) ) $=
+      ( cmin co cmul cle recnd cicc cr wcel iccssre syl2anc sseldd subdid cv c1
+      wss ccnfld ctopn cfv eqid mulcn cc cmpt ccncf ax-resscn a1i sstrd syl3anc
+      cncfmptc cncfmptid remulcl cncfmpt2ss crest cioo cpr reelprrecn wa adantr
+      simpr mulcld 1cnd dvmptid dvmptcmul ioossre crn iooretop eleqtri dvmptres
+      ctg tgioo4 mulridd eqbrtrd oveq2 dvle ) AEKJUCUDUEUDEKUEUDZEJUEUDZUCUDGFU
+      CUDUFAEKJAEPUGZAKAHIUHUDZUIKAHUIUJIUIUJWSUIUQZLMHIUKULZSUMUGAJAWSUIJXARUM
+      UGUNABEBUOZUEUDZEUPUEUDZCDWQFWPGHIJKLMABEXBUIUEURUSUTZWSXEVAZXEXFVBAEUIUJ
+      WSVCUQUIVCUQZBWSEVDWSUIVEUDZUJPAWSUIVCXAXGAVFVGZVHXIBEWSUIVJVIAWTXGBWSXBV
+      DXHUJXAXIBWSUIVKULVFEXBVLVMABXCXDUIXEUIVNUDZXEVCUIHIVOUDZUIUIVCVPUJAVQVGZ
+      AXBUIUJZVRZEXBAEVCUJZXMWRVSZXNXBAXMVTUGZWAXNEUPXPXNWBZWAABXBUPEUIVCUIXLXQ
+      XRABUIXLWCWRWDXKUIUQAHIWEVGXJVAXFXKXJUJAXKVOWFWJUTXJHIWGWKWHVGWINOAXBXKUJ
+      ZVRZXDEDUFXTEAXOXSWRVSWLQWMRSTXBJEUEWNUAXBKEUEWNUBWOWM $.
+  $}
+
+  ${
     $d w x y A $.  $d w x y B $.  $d w x y F $.  $d w x z G $.  $d w x y z M $.
     $d x y C $.  $d w x y z N $.  $d w x y z ph $.
     dvivth.1 $e |- ( ph -> M e. ( A (,) B ) ) $.

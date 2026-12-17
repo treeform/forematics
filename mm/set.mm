@@ -370049,6 +370049,27 @@ $)
   $}
 
   ${
+    $d x J $.
+    $d x S $.
+    $d x X $.
+    densrabind.1 $e |- X = U. J $.
+    $( A property that holds on a dense set and defines a closed set holds
+       everywhere.  Compare ~ clsss2 .  Ported from theorem "Dense.induction"
+       in Lean's Mathlib (Mathlib.Topology.Closure).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    densrabind $p |- ( ( ( S C_ X /\ ( ( cls ` J ) ` S ) = X ) /\ ( A. x e.
+        S ph /\ { x e. X | ph } e. ( Clsd ` J ) ) ) -> A. x e. X ph ) $=
+      ( wss ccl cfv wceq wral crab ccld wcel simplr simprr simpll simprl ssrab
+      wa jca sylibr clsss2 syl2anc eqsstrrd sylib simprd ) CEGZCDHIIZEJZTZABCKZ
+      ABELZDMINZTZTZEEGZABEKZUPEUMGUQURTUPEUIUMUHUJUOOUPUNCUMGZUIUMGUKULUNPUPUH
+      ULTUSUPUHULUHUJUOQUKULUNRUAABECSUBUMCDEFUCUDUEABEESUFUG $.
+  $}
+
+  ${
     $d x y F $.  $d x y J $.  $d x y K $.  $d x y X $.  $d x y Y $.
     $( Continuity in terms of closure.  (Contributed by Mario Carneiro,
        25-Aug-2015.) $)

@@ -586289,6 +586289,584 @@ $)
       UTUNIHVFUQIFVGUFTUEUGUHUIUKUK $.
   $}
 
+  ${
+    $d p A T ph $.
+    $( Membership in the class of formulas provable from ` T ` , the class
+       that plays the role of the provable sentences in the instances of the
+       abstract incompleteness theorems such as ~ prvninc2 .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prvnincel $p |- ( A e. { p | T |-n p } <-> T |-n A ) $=
+      ( cprvn wbr cvv wcel wi cv cab wb prvnrel brrelex2i breq2 elab3g ax-mp )
+      BADEZAFGHABCIZDEZCJGQKBADLMSQCAFRABDNOP $.
+  $}
+
+  ${
+    $d p q x y $.
+    $d p ph $.
+    $d q ph $.
+    $d x ph $.
+    $d y ph $.
+    $( Implication ` ->n ` restricted to the coded sentences ` ( SForm `` 0
+       ) ` is an operation on them, the hypothesis on ` I ` of the abstract
+       theorems such as ~ aprvinc2 .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincf $p |- ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) : ( (
+        SForm ` 0 ) X. ( SForm ` 0 ) ) --> ( SForm ` 0 ) $=
+      ( vx vy vp vq cc0 cfv cxp cimn wfn cv co wcel wral cn0 wss corn cvv rgen2
+      wa mp2an csform cres wf cfneg ovex a1i df-imn fnmpo ax-mp sformss fnssres
+      xpss12 wceq simpl simpr ovres syl2anc lkndimcl eqeltrd ffnov mpbir2an ) E
+      UAFZVBGZVBHVCUBZUCVDVCIZAJZBJZVDKZVBLZBVBMAVBMHNNGZIZVCVJOZVECJZUDFZDJZPK
+      ZQLZDNMCNMVKVQCDNNVQVMNLVONLSVNVOPUEUFRCDNNVPHQDCUGUHUIVBNOZVRVLEUJZVSVBN
+      VBNULTVJVCHUKTVIABVBVBVFVBLZVGVBLZSZVHVFVGHKZVBWBVTWAVHWCUMVTWAUNZVTWAUOZ
+      VFVGVBVBHUPUQWBVTWAWCVBLWDWEVFVGURUQUSRABVBVBVBVDUTVA $.
+  $}
+
+  ${
+    $d p A C T ph $.
+    $( For sentences ` A ` and ` C ` , the restricted implication of ~
+       prvnincf gives ` ( A ->n C ) ` (by ~ ovres ), so it is provable from ` T
+       ` exactly when ` ( A ->n C ) ` is.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincov $p |- ( ( A e. ( SForm ` 0 ) /\ C e. ( SForm ` 0 ) ) -> ( ( A
+        ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) C ) e. { p | T |-n p }
+        <-> T |-n ( A ->n C ) ) ) $=
+      ( cc0 csform cfv wcel wa cimn cxp cres co cprvn wbr cab wceq simpl simpr
+      cv ovres syl2anc eleq1d wb prvnincel a1i bitrd ) AEFGZHZBUHHZIZABJUHUHKLM
+      ZCDTNODPZHABJMZUMHZCUNNOZUKULUNUMUKUIUJULUNQUIUJRUIUJSABUHUHJUAUBUCUOUPUD
+      UKUNCDUEUFUG $.
+  $}
+
+  ${
+    $d p x y $.
+    $d p T ph $.
+    $d x T ph $.
+    $d y T ph $.
+    $( The formulas provable from any class ` T ` are closed under modus
+       ponens for the restricted implication of ~ prvnincf , the modus ponens
+       hypothesis of the abstract theorems such as ~ aprvinc2 .  From ~ prvndmp
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincmp $p |- A. x e. ( SForm ` 0 ) A. y e. ( SForm ` 0 ) ( ( x e. {
+        p | T |-n p } /\ ( x ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) y )
+        e. { p | T |-n p } ) -> y e. { p | T |-n p } ) $=
+      ( cv cprvn wbr cab wcel cimn cc0 csform cfv cxp co wa wi wb prvnincel a1i
+      cres simpr prvndmp 3exp syl impd simpl ovres syl2anc eleq1d bitrd anbi12d
+      wceq 3imtr4d rgen2 ) AEZCDEFGDHZIZUPBEZJKLMZUTNUAOZUQIZPZUSUQIZQABUTUTUPU
+      TIZUSUTIZPZCUPFGZCUPUSJOZFGZPCUSFGZVCVDVGVHVJVKVGVFVHVJVKQQVEVFUBZVFVHVJV
+      KUPUSCUCUDUEUFVGURVHVBVJURVHRVGUPCDSTVGVBVIUQIZVJVGVAVIUQVGVEVFVAVIUMVEVF
+      UGVLUPUSUTUTJUHUIUJVMVJRVGVICDSTUKULVDVKRVGUSCDSTUNUO $.
+  $}
+
+  ${
+    $d p x y $.
+    $d p T V ph $.
+    $d x T V ph $.
+    $d y T V ph $.
+    $( The axiom K holds for provability from any set ` T ` with the
+       restricted implication of ~ prvnincf , the hypothesis on axiom K of the
+       abstract theorems such as ~ aprvinc2 .  From ~ prvndax1 .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prvninck $p |- ( T e. V -> A. x e. ( SForm ` 0 ) A. y e. ( SForm ` 0 )
+        ( x ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) ( y ( ->n |` ( (
+        SForm ` 0 ) X. ( SForm ` 0 ) ) ) x ) ) e. { p | T |-n p } ) $=
+      ( wcel cv cimn cc0 csform cfv cxp cres co cprvn wbr wa wceq ovres syl2anc
+      cab simpl simprl simprr prvndax1 syl3anc oveq2d lkndimcl eleq1d prvnincel
+      eqtrd wb a1i bitrd mpbird ralrimivva ) CDFZAGZBGZURHIJKZUTLMZNZVANZCEGOPE
+      UAZFZABUTUTUQURUTFZUSUTFZQZQZVECURUSURHNZHNZOPZVIUQVFVGVLUQVHUBUQVFVGUCZU
+      QVFVGUDZURUSCDUEUFVIVEVKVDFZVLVIVCVKVDVIVCURVJVANZVKVIVBVJURVAVIVGVFVBVJR
+      VNVMUSURUTUTHSTUGVIVFVJUTFZVPVKRVMVIVGVFVQVNVMUSURUHTURVJUTUTHSTUKUIVOVLU
+      LVIVKCEUJUMUNUOUP $.
+  $}
+
+  ${
+    $d p x y z $.
+    $d p T V ph $.
+    $d x T V ph $.
+    $d y T V ph $.
+    $d z T V ph $.
+    $( The axiom S holds for provability from any set ` T ` with the
+       restricted implication of ~ prvnincf , the hypothesis on axiom S of the
+       abstract theorems such as ~ aprvinc2 .  From ~ prvndax2 .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prvnincs $p |- ( T e. V -> A. x e. ( SForm ` 0 ) A. y e. ( SForm ` 0 )
+        A. z e. ( SForm ` 0 ) ( ( x ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) )
+        ) ( y ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) z ) ) ( ->n |` ( (
+        SForm ` 0 ) X. ( SForm ` 0 ) ) ) ( ( x ( ->n |` ( ( SForm ` 0 ) X. (
+        SForm ` 0 ) ) ) y ) ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) ( x (
+        ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) z ) ) ) e. { p | T |-n p }
+        ) $=
+      ( wcel cv cimn cc0 csform cprvn wceq ovres syl2anc lkndimcl eqtrd oveq12d
+      co wbr cfv cxp cres cab wa prvndax2 simpr2 simpr3 oveq2d simpr1 eleq1d wb
+      w3a prvnincel a1i bitrd mpbird ralrimivvva ) DEGZAHZBHZCHZIJKUAZVCUBUCZSZ
+      VDSZUTVAVDSZUTVBVDSZVDSZVDSZDFHLTFUDZGZABCVCVCVCUSUTVCGZVAVCGZVBVCGZUMUEZ
+      VLDUTVAVBISZISZUTVAISZUTVBISZISZISZLTZUTVAVBDEUFVPVLWBVKGZWCVPVJWBVKVPVJV
+      RWAVDSZWBVPVFVRVIWAVDVPVFUTVQVDSZVRVPVEVQUTVDVPVNVOVEVQMUSVMVNVOUGZUSVMVN
+      VOUHZVAVBVCVCINOUIVPVMVQVCGZWFVRMUSVMVNVOUJZVPVNVOWIWGWHVAVBPOZUTVQVCVCIN
+      OQVPVIVSVTVDSZWAVPVGVSVHVTVDVPVMVNVGVSMWJWGUTVAVCVCINOVPVMVOVHVTMWJWHUTVB
+      VCVCINORVPVSVCGZVTVCGZWLWAMVPVMVNWMWJWGUTVAPOZVPVMVOWNWJWHUTVBPOZVSVTVCVC
+      INOQRVPVRVCGZWAVCGZWEWBMVPVMWIWQWJWKUTVQPOVPWMWNWRWOWPVSVTPOVRWAVCVCINOQU
+      KWDWCULVPWBDFUNUOUPUQUR $.
+  $}
+
+  ${
+    $d p x $.
+    $d p T V ph $.
+    $d x T V ph $.
+    $( Double negation elimination holds for provability from any set ` T `
+       with the restricted implication of ~ prvnincf and the false formula `
+       F.n ` , the hypothesis of the abstract theorems such as ~ aprvinc1b .
+       From ~ prvndax3 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincdn $p |- ( T e. V -> A. x e. ( SForm ` 0 ) ( ( ( x ( ->n |` ( (
+        SForm ` 0 ) X. ( SForm ` 0 ) ) ) F.n ) ( ->n |` ( ( SForm ` 0 ) X. (
+        SForm ` 0 ) ) ) F.n ) ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) x )
+        e. { p | T |-n p } ) $=
+      ( wcel cv cbotn0 cimn cc0 csform co cprvn wbr wceq ovres syl2anc lkndimcl
+      a1i oveq1d eqtrd cfv cxp cres cab prvndax3 simpr cn0 0nn0 sformbot eleq1d
+      wa ax-mp wb prvnincel bitrd mpbird ralrimiva ) BCEZAFZGHIJUAZUTUBUCZKZGVA
+      KZUSVAKZBDFLMDUDZEZAUTURUSUTEZUKZVFBUSGHKZGHKZUSHKZLMZUSBCUEVHVFVKVEEZVLV
+      HVDVKVEVHVDVJUSVAKZVKVHVCVJUSVAVHVCVIGVAKZVJVHVBVIGVAVHVGGUTEZVBVINURVGUF
+      ZVPVHIUGEVPUHIUIULRZUSGUTUTHOPSVHVIUTEZVPVOVJNVHVGVPVSVQVRUSGQPZVRVIGUTUT
+      HOPTSVHVJUTEZVGVNVKNVHVSVPWAVTVRVIGQPVQVJUSUTUTHOPTUJVMVLUMVHVKBDUNRUOUPU
+      Q $.
+  $}
+
+  ${
+    $d p x $.
+    $d p B T ph $.
+    $d x B T ph $.
+    prvnincd1.hd1 $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n x -> T |-n ( B `
+      x ) ) ) $.
+    $( The derivability condition D1 for an operator ` B ` on the coded
+       sentences, stated with ` |-n ` , gives D1 in the form of the abstract
+       theorems such as ~ aprvinc2 , where the provable sentences are the class
+       of ~ prvnincel .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincd1 $p |- ( ph -> A. x e. { p | T |-n p } ( B ` x ) e. { p | T
+        |-n p } ) $=
+      ( cv cfv cprvn wbr cab wcel wa simpr prvnincel sylib wi cc0 csform wral
+      adantr prvnsf syl rspa syl2anc mpd sylibr ralrimiva ) ABGZCHZDEGIJEKZLZBU
+      KAUIUKLZMZDUJIJZULUNDUIIJZUOUNUMUPAUMNUIDEOPZUNUPUOQZBRSHZTZUIUSLZURAUTUM
+      FUAUNUPVAUQUIDUBUCURBUSUDUEUFUJDEOUGUH $.
+  $}
+
+  ${
+    $d p x y $.
+    $d p B T ph $.
+    $d x B T ph $.
+    $d y B T ph $.
+    prvnincd2.hb $e |- ( ph -> B : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvnincd2.hd2 $e |- ( ph -> A. x e. ( SForm ` 0 ) A. y e. ( SForm ` 0 ) T
+      |-n ( ( B ` ( x ->n y ) ) ->n ( ( B ` x ) ->n ( B ` y ) ) ) ) $.
+    $( The derivability condition D2 for an operator ` B ` on the coded
+       sentences, stated with ` |-n ` and ` ->n ` , gives D2 in the form of the
+       abstract theorems such as ~ aprvinc2 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincd2 $p |- ( ph -> A. x e. ( SForm ` 0 ) A. y e. ( SForm ` 0 ) ( (
+        B ` ( x ( ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) y ) ) ( ->n |` (
+        ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) ( ( B ` x ) ( ->n |` ( ( SForm ` 0 )
+        X. ( SForm ` 0 ) ) ) ( B ` y ) ) ) e. { p | T |-n p } ) $=
+      ( cv cimn cfv co cprvn wbr wcel wa wceq ovres syl2anc ffvelcdmd cres wral
+      cc0 csform cxp cab wi rsp2 syl imp simprl simprr fveq2d wf adantr oveq12d
+      lkndimcl eqtrd eleq1d wb prvnincel a1i bitrd mpbird ralrimivva ) ABIZCIZJ
+      UCUDKZVHUEUAZLZDKZVFDKZVGDKZVILZVILZEFIMNFUFZOZBCVHVHAVFVHOZVGVHOZPZPZVQE
+      VFVGJLZDKZVLVMJLZJLZMNZAVTWFAWFCVHUBBVHUBVTWFUGHWFBCVHVHUHUIUJWAVQWEVPOZW
+      FWAVOWEVPWAVOWCWDVILZWEWAVKWCVNWDVIWAVJWBDWAVRVSVJWBQAVRVSUKZAVRVSULZVFVG
+      VHVHJRSUMWAVLVHOZVMVHOZVNWDQWAVHVHVFDAVHVHDUNVTGUOZWITZWAVHVHVGDWMWJTZVLV
+      MVHVHJRSUPWAWCVHOWDVHOZWHWEQWAVHVHWBDWMWAVRVSWBVHOWIWJVFVGUQSTWAWKWLWPWNW
+      OVLVMUQSWCWDVHVHJRSURUSWGWFUTWAWEEFVAVBVCVDVE $.
+  $}
+
+  ${
+    $d p x $.
+    $d p B T ph $.
+    $d x B T ph $.
+    prvnincd3.hb $e |- ( ph -> B : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvnincd3.hd3 $e |- ( ph -> A. x e. ( SForm ` 0 ) T |-n ( ( B ` x ) ->n ( B
+      ` ( B ` x ) ) ) ) $.
+    $( The derivability condition D3 for an operator ` B ` on the coded
+       sentences, stated with ` |-n ` and ` ->n ` , gives D3 in the form of the
+       abstract theorems such as ~ aprvinc2 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincd3 $p |- ( ph -> A. x e. ( SForm ` 0 ) ( ( B ` x ) ( ->n |` ( (
+        SForm ` 0 ) X. ( SForm ` 0 ) ) ) ( B ` ( B ` x ) ) ) e. { p | T |-n p }
+        ) $=
+      ( cv cfv cimn cc0 csform cxp cres co cprvn wbr cab wcel ffvelcdmd wa wral
+      wi rsp syl imp wceq wf adantr simpr ovres syl2anc eleq1d wb prvnincel a1i
+      bitrd mpbird ralrimiva ) ABHZCIZVACIZJKLIZVCMNOZDEHPQERZSZBVCAUTVCSZUAZVF
+      DVAVBJOZPQZAVGVJAVJBVCUBVGVJUCGVJBVCUDUEUFVHVFVIVESZVJVHVDVIVEVHVAVCSVBVC
+      SVDVIUGVHVCVCUTCAVCVCCUHVGFUIZAVGUJTZVHVCVCVACVLVMTVAVBVCVCJUKULUMVKVJUNV
+      HVIDEUOUPUQURUS $.
+  $}
+
+  ${
+    $d p x $.
+    $d p B T ph $.
+    $d x B T ph $.
+    prvninckr.hkr $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n ( B ` x ) -> T
+      |-n x ) ) $.
+    $( The Kreisel condition (soundness of ` B ` with respect to ` T ` )
+       stated with ` |-n ` gives the Kreisel condition in the form of the
+       abstract theorem ~ aprvinc1b .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvninckr $p |- ( ph -> A. x e. ( SForm ` 0 ) ( ( B ` x ) e. { p | T
+        |-n p } -> x e. { p | T |-n p } ) ) $=
+      ( cv cfv cprvn wbr cab wcel wi cc0 csform wa wral wb prvnincel a1i mpbird
+      rsp syl imp imbi12d ralrimiva ) ABGZCHZDEGIJEKZLZUGUILZMZBNOHZAUGUMLZPZUL
+      DUHIJZDUGIJZMZAUNURAURBUMQUNURMFURBUMUBUCUDUOUJUPUKUQUJUPRUOUHDESTUKUQRUO
+      UGDESTUEUAUF $.
+  $}
+
+  ${
+    $d p x $.
+    $d p R T ph $.
+    $d x R T ph $.
+    prvnincrc.hr $e |- ( ph -> R : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvnincrc.hros $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n ( x ->n F.n ) ->
+      T |-n ( ( R ` x ) ->n F.n ) ) ) $.
+    $( The Rosser condition for an operator ` R ` on the coded sentences,
+       stated with ` |-n ` and ` ->n ` , gives the Rosser condition in the form
+       of the abstract theorem ~ aprvrosi .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincrc $p |- ( ph -> A. x e. ( SForm ` 0 ) ( ( x ( ->n |` ( ( SForm
+        ` 0 ) X. ( SForm ` 0 ) ) ) F.n ) e. { p | T |-n p } -> ( ( R ` x ) (
+        ->n |` ( ( SForm ` 0 ) X. ( SForm ` 0 ) ) ) F.n ) e. { p | T |-n p } )
+        ) $=
+      ( cv cbotn0 cimn cc0 cfv co cprvn wbr wcel wi wceq a1i ovres cxp cres cab
+      csform wa wral rsp syl imp simpr cn0 0nn0 sformbot ax-mp eleq1d prvnincel
+      syl2anc wb bitrd wf adantr ffvelcdmd imbi12d mpbird ralrimiva ) ABHZIJKUD
+      LZVGUAUBZMZDEHNOEUCZPZVFCLZIVHMZVJPZQZBVGAVFVGPZUEZVODVFIJMZNOZDVLIJMZNOZ
+      QZAVPWBAWBBVGUFVPWBQGWBBVGUGUHUIVQVKVSVNWAVQVKVRVJPZVSVQVIVRVJVQVPIVGPZVI
+      VRRAVPUJZWDVQKUKPWDULKUMUNSZVFIVGVGJTUQUOWCVSURVQVRDEUPSUSVQVNVTVJPZWAVQV
+      MVTVJVQVLVGPWDVMVTRVQVGVGVFCAVGVGCUTVPFVAWEVBWFVLIVGVGJTUQUOWGWAURVQVTDEU
+      PSUSVCVDVE $.
+  $}
+
+  ${
+    $( If a set of sentences ` T ` proves the negation of a sentence ` A ` ,
+       then it proves ` ( A ->n F.n ) ` , by the deduction theorem ~ prvnddedr
+       and ~ prvndcon .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincneg $p |- ( ( T C_ ( SForm ` 0 ) /\ T e. V /\ A e. ( SForm ` 0 )
+        ) -> ( T |-n ( FNeg ` A ) -> T |-n ( A ->n F.n ) ) ) $=
+      ( cc0 csform cfv wss wcel w3a cfneg cprvn wbr cbotn0 cimn a1i cvv syl3anc
+      co wa syl csn cun cn0 0nn0 sformbot ax-mp simpl1 simpl3 snssd simpl2 snex
+      unssd unexg syl2anc snidg elun2 prvnax ssun1 prvnss prvndcon wi prvnddedr
+      simpr mpd ex ) BDEFZGZBCHZAVFHZIZBAJFZKLZBAMNRKLZVJVLSZBAUAZUBZMKLZVMVNMV
+      FHZVPAKLZVPVKKLZVQVRVNDUCHVRUDDUEUFOVNVPVFGVPPHZAVPHZVSVNBVOVFVGVHVIVLUGV
+      NAVFVGVHVIVLUHZUIULVNVHVOPHZWAVGVHVIVLUJWDVNAUKOBVOCPUMUNZVNAVOHZWBVNVIWF
+      WCAVFUOTAVOBUPTAVPPUQQVNBVPGZWAVLVTWGVNBVOUROWEVJVLVCVKBVPPUSQAMVPUTQVNVI
+      VQVMVAWCAMBVBTVDVE $.
+  $}
+
+  ${
+    $d p x y z $.
+    $d p B G T V ph $.
+    $d x B G T V ph $.
+    $d y B G T V ph $.
+    $d z B G T V ph $.
+    prvninc2.ht $e |- ( ph -> T e. V ) $.
+    prvninc2.hb $e |- ( ph -> B : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvninc2.hd1 $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n x -> T |-n ( B ` x
+      ) ) ) $.
+    prvninc2.hd2 $e |- ( ph -> A. x e. ( SForm ` 0 ) A. y e. ( SForm ` 0 ) T
+      |-n ( ( B ` ( x ->n y ) ) ->n ( ( B ` x ) ->n ( B ` y ) ) ) ) $.
+    prvninc2.hd3 $e |- ( ph -> A. x e. ( SForm ` 0 ) T |-n ( ( B ` x ) ->n ( B
+      ` ( B ` x ) ) ) ) $.
+    prvninc2.hg $e |- ( ph -> G e. ( SForm ` 0 ) ) $.
+    prvninc2.hg1 $e |- ( ph -> T |-n ( G ->n ( ( B ` G ) ->n F.n ) ) ) $.
+    prvninc2.hg2 $e |- ( ph -> T |-n ( ( ( B ` G ) ->n F.n ) ->n G ) ) $.
+    $( Second incompleteness theorem for coded theories: if ` B ` is an
+       operator on the coded sentences satisfying the derivability conditions
+       D1, D2 and D3 for ` T ` , and ` G ` is a fixed point of ` ( ( B `` G )
+       ->n F.n ) ` , then a consistent ` T ` does not prove its consistency
+       statement ` ( ( B `` F.n ) ->n F.n ) ` .  The derivability conditions
+       and the fixed point are hypotheses, so this theorem reduces the
+       incompleteness theorems for a coded theory to constructing a provability
+       formula and the diagonal lemma.  Instance of ~ aprvinc2 .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prvninc2 $p |- ( ph -> ( -. T |-n F.n -> -. T |-n ( ( B ` F.n ) ->n F.n
+        ) ) ) $=
+      ( vp cbotn0 wcel cimn co vz cv cprvn wbr cab wn cfv cc0 csform cres wi wf
+      cxp prvnincf a1i wral prvnincmp prvninck syl prvnincs prvnincd1 prvnincd2
+      wa prvnincd3 cn0 0nn0 sformbot ax-mp wceq ffvelcdmd ovres oveq2d lkndimcl
+      syl2anc eqtrd eleq1d prvnincel bitrd mpbird oveq1d aprvinc2 imbi12d mpbid
+      wb notbid ) AQEPUBUCUDPUEZRZUFZQDUGZQSUHUIUGZWJUMZUJZTZWFRZUFZUKEQUCUDZUF
+      ZEWIQSTZUCUDZUFZUKABCUADWFWJFWLQWKWJWLULAUNUOBUBZWFRXACUBZWLTZWFRVCXBWFRU
+      KCWJUPBWJUPABCEPUQUOAEGRZXAXBXAWLTWLTWFRCWJUPBWJUPHBCEGPURUSAXDXAXBUAUBZW
+      LTWLTXCXAXEWLTWLTWLTWFRUAWJUPCWJUPBWJUPHBCUAEGPUTUSIABDEPJVAABCDEPIKVBABD
+      EPILVDQWJRZAUHVERXFVFUHVGVHUOZMAFFDUGZQWLTZWLTZWFRZEFXHQSTZSTZUCUDZNAXKXM
+      WFRZXNAXJXMWFAXJFXLWLTZXMAXIXLFWLAXHWJRZXFXIXLVIAWJWJFDIMVJZXGXHQWJWJSVKV
+      NZVLAFWJRZXLWJRZXPXMVIMAXQXFYAXRXGXHQVMVNZFXLWJWJSVKVNVOVPXOXNWDAXMEPVQUO
+      VRVSAXIFWLTZWFRZEXLFSTZUCUDZOAYDYEWFRZYFAYCYEWFAYCXLFWLTZYEAXIXLFWLXSVTAY
+      AXTYHYEVIYBMXLFWJWJSVKVNVOVPYGYFWDAYEEPVQUOVRVSWAAWHWQWOWTAWGWPWGWPWDAQEP
+      VQUOWEAWNWSAWNWRWFRZWSAWMWRWFAWIWJRXFWMWRVIAWJWJQDIXGVJXGWIQWJWJSVKVNVPYI
+      WSWDAWREPVQUOVRWEWBWC $.
+  $}
+
+  ${
+    $d p x y $.
+    $d p B G T ph $.
+    $d x B G T ph $.
+    $d y B G T ph $.
+    prvninc1.hb $e |- ( ph -> B : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvninc1.hd1 $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n x -> T |-n ( B ` x
+      ) ) ) $.
+    prvninc1.hg $e |- ( ph -> G e. ( SForm ` 0 ) ) $.
+    prvninc1.hg1 $e |- ( ph -> T |-n ( G ->n ( ( B ` G ) ->n F.n ) ) ) $.
+    $( First incompleteness theorem for coded theories, first half: if ` B `
+       satisfies D1 for ` T ` and ` T ` proves ` ( G ->n ( ( B `` G ) ->n F.n )
+       ) ` , then a consistent ` T ` does not prove the Goedel sentence ` G ` .
+       The derivability conditions and the fixed point are hypotheses, so this
+       theorem reduces the incompleteness theorems for a coded theory to
+       constructing a provability formula and the diagonal lemma.  Instance of
+       ~ aprvinc1 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvninc1 $p |- ( ph -> ( -. T |-n F.n -> -. T |-n G ) ) $=
+      ( vp vy cbotn0 cv cprvn wbr wcel wn cimn a1i co cab wi cc0 csform cfv cxp
+      cres wf prvnincf wa wral prvnincmp prvnincd1 cn0 0nn0 sformbot ax-mp wceq
+      ffvelcdmd ovres syl2anc oveq2d lkndimcl eqtrd wb prvnincel bitrd aprvinc1
+      eleq1d mpbird notbid imbi12d mpbid ) ALDJMNOJUAZPZQZEVNPZQZUBDLNOZQZDENOZ
+      QZUBABKCVNUCUDUEZERWCWCUFZUGZLWDWCWEUHAUISBMZVNPWFKMZWETVNPUJWGVNPUBKWCUK
+      BWCUKABKDJULSFABCDJGUMLWCPZAUCUNPWHUOUCUPUQSZHAEECUEZLWETZWETZVNPZDEWJLRT
+      ZRTZNOZIAWMWOVNPZWPAWLWOVNAWLEWNWETZWOAWKWNEWEAWJWCPZWHWKWNURAWCWCECFHUSZ
+      WIWJLWCWCRUTVAVBAEWCPWNWCPZWRWOURHAWSWHXAWTWIWJLVCVAEWNWCWCRUTVAVDVIWQWPV
+      EAWODJVFSVGVJVHAVPVTVRWBAVOVSVOVSVEALDJVFSVKAVQWAVQWAVEAEDJVFSVKVLVM $.
+  $}
+
+  ${
+    $d p x y z $.
+    $d p B G T V ph $.
+    $d x B G T V ph $.
+    $d y B G T V ph $.
+    $d z B G T V ph $.
+    prvninc1b.ht $e |- ( ph -> T e. V ) $.
+    prvninc1b.hb $e |- ( ph -> B : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvninc1b.hg $e |- ( ph -> G e. ( SForm ` 0 ) ) $.
+    prvninc1b.hg2 $e |- ( ph -> T |-n ( ( ( B ` G ) ->n F.n ) ->n G ) ) $.
+    prvninc1b.hkr $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n ( B ` x ) -> T
+      |-n x ) ) $.
+    $( First incompleteness theorem for coded theories, second half: if ` B
+       ` satisfies the Kreisel condition for ` T ` and ` T ` proves ` ( ( ( B
+       `` G ) ->n F.n ) ->n G ) ` , then a consistent ` T ` does not prove ` (
+       G ->n F.n ) ` .  The derivability conditions and the fixed point are
+       hypotheses, so this theorem reduces the incompleteness theorems for a
+       coded theory to constructing a provability formula and the diagonal
+       lemma.  Instance of ~ aprvinc1b .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvninc1b $p |- ( ph -> ( -. T |-n F.n -> -. T |-n ( G ->n F.n ) ) ) $=
+      ( vp vy vz cbotn0 wcel cimn co a1i wral cprvn wbr cab cc0 csform cfv cres
+      cv wn cxp wi wf prvnincf wa prvnincmp prvninck syl prvnincs 0nn0 sformbot
+      ax-mp wceq ffvelcdmd ovres syl2anc oveq1d lkndimcl eqtrd eleq1d prvnincel
+      cn0 wb bitrd mpbird prvnincdn prvninckr aprvinc1b notbid imbi12d mpbid )
+      AODLUHUAUBLUCZPZUIZEOQUDUEUFZWDUJZUGZRZWAPZUIZUKDOUAUBZUIZDEOQRZUAUBZUIZU
+      KABMNCWAWDEWFOWEWDWFULAUMSBUHZWAPWOMUHZWFRZWAPUNWPWAPUKMWDTBWDTABMDLUOSAD
+      FPZWOWPWOWFRWFRWAPMWDTBWDTGBMDFLUPUQAWRWOWPNUHZWFRWFRWQWOWSWFRWFRWFRWAPNW
+      DTMWDTBWDTGBMNDFLURUQHOWDPZAUDVKPWTUSUDUTVASZIAECUFZOWFRZEWFRZWAPZDXBOQRZ
+      EQRZUAUBZJAXEXGWAPZXHAXDXGWAAXDXFEWFRZXGAXCXFEWFAXBWDPZWTXCXFVBAWDWDECHIV
+      CZXAXBOWDWDQVDVEVFAXFWDPZEWDPZXJXGVBAXKWTXMXLXAXBOVGVEIXFEWDWDQVDVEVHVIXI
+      XHVLAXGDLVJSVMVNAWRWOOWFROWFRWOWFRWAPBWDTGBDFLVOUQABCDLKVPVQAWCWKWIWNAWBW
+      JWBWJVLAODLVJSVRAWHWMAWHWLWAPZWMAWGWLWAAXNWTWGWLVBIXAEOWDWDQVDVEVIXOWMVLA
+      WLDLVJSVMVRVSVT $.
+  $}
+
+  ${
+    $d x B G T V ph $.
+    prvninc1n.hss $e |- ( ph -> T C_ ( SForm ` 0 ) ) $.
+    prvninc1n.ht $e |- ( ph -> T e. V ) $.
+    prvninc1n.hb $e |- ( ph -> B : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvninc1n.hg $e |- ( ph -> G e. ( SForm ` 0 ) ) $.
+    prvninc1n.hg2 $e |- ( ph -> T |-n ( ( ( B ` G ) ->n F.n ) ->n G ) ) $.
+    prvninc1n.hkr $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n ( B ` x ) -> T
+      |-n x ) ) $.
+    $( First incompleteness theorem for coded theories, second half with
+       negation: if ` B ` satisfies the Kreisel condition for a set of
+       sentences ` T ` and ` T ` proves ` ( ( ( B `` G ) ->n F.n ) ->n G ) ` ,
+       then a consistent ` T ` does not prove the negation of ` G ` .  The
+       derivability conditions and the fixed point are hypotheses, so this
+       theorem reduces the incompleteness theorems for a coded theory to
+       constructing a provability formula and the diagonal lemma.  From ~
+       prvninc1b and ~ prvnincneg .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvninc1n $p |- ( ph -> ( -. T |-n F.n -> -. T |-n ( FNeg ` G ) ) ) $=
+      ( cbotn0 cprvn wbr wn cimn co cfv wcel cfneg prvninc1b cc0 wss prvnincneg
+      csform wi syl3anc con3d syld ) ADMNOPDEMQRNOZPDEUASNOZPABCDEFHIJKLUBAULUK
+      ADUCUFSZUDDFTEUMTULUKUGGHJEDFUEUHUIUJ $.
+  $}
+
+  ${
+    $d x B G T V ph $.
+    prvnincind.hss $e |- ( ph -> T C_ ( SForm ` 0 ) ) $.
+    prvnincind.ht $e |- ( ph -> T e. V ) $.
+    prvnincind.hb $e |- ( ph -> B : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvnincind.hd1 $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n x -> T |-n ( B `
+      x ) ) ) $.
+    prvnincind.hg $e |- ( ph -> G e. ( SForm ` 0 ) ) $.
+    prvnincind.hg1 $e |- ( ph -> T |-n ( G ->n ( ( B ` G ) ->n F.n ) ) ) $.
+    prvnincind.hg2 $e |- ( ph -> T |-n ( ( ( B ` G ) ->n F.n ) ->n G ) ) $.
+    prvnincind.hkr $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n ( B ` x ) -> T
+      |-n x ) ) $.
+    $( First incompleteness theorem for coded theories: if ` B ` satisfies
+       D1 and the Kreisel condition for a set of sentences ` T ` and ` G ` is a
+       fixed point of ` ( ( B `` G ) ->n F.n ) ` provably in ` T ` , then in a
+       consistent ` T ` the sentence ` G ` is independent: neither it nor its
+       negation is provable.  The derivability conditions and the fixed point
+       are hypotheses, so this theorem reduces the incompleteness theorems for
+       a coded theory to constructing a provability formula and the diagonal
+       lemma.  See ~ prvninc1 and ~ prvninc1n .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincind $p |- ( ph -> ( -. T |-n F.n -> ( -. T |-n G /\ -. T |-n (
+        FNeg ` G ) ) ) ) $=
+      ( cbotn0 cprvn wbr wn cfneg cfv prvninc1 prvninc1n jcad ) ADOPQRDEPQRDEST
+      PQRABCDEIJKLUAABCDEFGHIKMNUBUC $.
+  $}
+
+  ${
+    $d p x y z $.
+    $d p A B K T V ph $.
+    $d x A B K T V ph $.
+    $d y A B K T V ph $.
+    $d z A B K T V ph $.
+    prvnincloeb.ht $e |- ( ph -> T e. V ) $.
+    prvnincloeb.hb $e |- ( ph -> B : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvnincloeb.hd1 $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n x -> T |-n ( B
+      ` x ) ) ) $.
+    prvnincloeb.hd2 $e |- ( ph -> A. x e. ( SForm ` 0 ) A. y e. ( SForm ` 0 ) T
+      |-n ( ( B ` ( x ->n y ) ) ->n ( ( B ` x ) ->n ( B ` y ) ) ) ) $.
+    prvnincloeb.hd3 $e |- ( ph -> A. x e. ( SForm ` 0 ) T |-n ( ( B ` x ) ->n (
+      B ` ( B ` x ) ) ) ) $.
+    prvnincloeb.hkk $e |- ( ph -> K e. ( SForm ` 0 ) ) $.
+    prvnincloeb.ha $e |- ( ph -> A e. ( SForm ` 0 ) ) $.
+    prvnincloeb.hk1 $e |- ( ph -> T |-n ( K ->n ( ( B ` K ) ->n A ) ) ) $.
+    prvnincloeb.hk2 $e |- ( ph -> T |-n ( ( ( B ` K ) ->n A ) ->n K ) ) $.
+    $( Loeb's theorem for coded theories: if ` B ` satisfies the
+       derivability conditions D1, D2 and D3 for ` T ` and ` K ` is a fixed
+       point of ` ( ( B `` K ) ->n A ) ` provably in ` T ` , then ` T ` proves
+       ` A ` as soon as it proves ` ( ( B `` A ) ->n A ) ` .  The derivability
+       conditions and the fixed point are hypotheses, so this reduces Loeb's
+       theorem for a coded theory to constructing a provability formula and the
+       diagonal lemma.  Instance of ~ aprvloeb .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prvnincloeb $p |- ( ph -> ( T |-n ( ( B ` A ) ->n A ) -> T |-n A ) ) $=
+      ( vp co wcel vz cfv cimn cc0 csform cxp cres cv cprvn wbr cab wi prvnincf
+      wf a1i wral prvnincmp prvninck syl prvnincs prvnincd1 prvnincd2 prvnincd3
+      wa wceq ffvelcdmd ovres syl2anc oveq2d lkndimcl eqtrd eleq1d wb prvnincel
+      bitrd mpbird oveq1d aprvloeb imbi12d mpbid ) ADEUBZDUCUDUEUBZWBUFZUGZSZFR
+      UHUIUJRUKZTZDWFTZULFWADUCSZUIUJZFDUIUJZULABCUADEWFWBWDGWCWBWDUNAUMUOBUHZW
+      FTWLCUHZWDSZWFTVDWMWFTULCWBUPBWBUPABCFRUQUOAFHTZWLWMWLWDSWDSWFTCWBUPBWBUP
+      IBCFHRURUSAWOWLWMUAUHZWDSWDSWNWLWPWDSWDSWDSWFTUAWBUPCWBUPBWBUPIBCUAFHRUTU
+      SJABEFRKVAABCEFRJLVBABEFRJMVCNOAGGEUBZDWDSZWDSZWFTZFGWQDUCSZUCSZUIUJZPAWT
+      XBWFTZXCAWSXBWFAWSGXAWDSZXBAWRXAGWDAWQWBTZDWBTZWRXAVEAWBWBGEJNVFZOWQDWBWB
+      UCVGVHZVIAGWBTZXAWBTZXEXBVENAXFXGXKXHOWQDVJVHZGXAWBWBUCVGVHVKVLXDXCVMAXBF
+      RVNUOVOVPAWRGWDSZWFTZFXAGUCSZUIUJZQAXNXOWFTZXPAXMXOWFAXMXAGWDSZXOAWRXAGWD
+      XIVQAXKXJXRXOVEXLNXAGWBWBUCVGVHVKVLXQXPVMAXOFRVNUOVOVPVRAWGWJWHWKAWGWIWFT
+      ZWJAWEWIWFAWAWBTXGWEWIVEAWBWBDEJOVFOWADWBWBUCVGVHVLXSWJVMAWIFRVNUOVOWHWKV
+      MADFRVNUOVSVT $.
+  $}
+
+  ${
+    $d p x y $.
+    $d p Q R T ph $.
+    $d x Q R T ph $.
+    $d y Q R T ph $.
+    prvnincros.hr $e |- ( ph -> R : ( SForm ` 0 ) --> ( SForm ` 0 ) ) $.
+    prvnincros.hr1 $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n x -> T |-n ( R `
+      x ) ) ) $.
+    prvnincros.hq $e |- ( ph -> Q e. ( SForm ` 0 ) ) $.
+    prvnincros.hq1 $e |- ( ph -> T |-n ( Q ->n ( ( R ` Q ) ->n F.n ) ) ) $.
+    prvnincros.hq2 $e |- ( ph -> T |-n ( ( ( R ` Q ) ->n F.n ) ->n Q ) ) $.
+    prvnincros.hros $e |- ( ph -> A. x e. ( SForm ` 0 ) ( T |-n ( x ->n F.n )
+      -> T |-n ( ( R ` x ) ->n F.n ) ) ) $.
+    $( Rosser's form of the first incompleteness theorem for coded theories:
+       if ` R ` satisfies D1 and the Rosser condition for ` T ` and ` Q ` is a
+       fixed point of ` ( ( R `` Q ) ->n F.n ) ` provably in ` T ` , then in a
+       consistent ` T ` the sentence ` Q ` is neither provable nor refutable.
+       The Rosser condition and the fixed point are hypotheses, so this reduces
+       Rosser's theorem for a coded theory to constructing a Rosser provability
+       formula and the diagonal lemma.  Instance of ~ aprvrosi .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prvnincros $p |- ( ph -> ( -. T |-n F.n -> ( -. T |-n Q /\ -. T |-n ( Q
+        ->n F.n ) ) ) ) $=
+      ( vp cbotn0 cprvn wbr wcel wn cimn co a1i vy cv cab cc0 csform cfv cxp wa
+      cres wi wf prvnincf wral prvnincmp prvnincd1 cn0 0nn0 sformbot ax-mp wceq
+      ffvelcdmd ovres syl2anc oveq2d lkndimcl eleq1d wb prvnincel mpbird oveq1d
+      eqtrd bitrd prvnincrc aprvrosi notbid anbi12d imbi12d mpbid ) AMELUBNOLUC
+      ZPZQZCVSPZQZCMRUDUEUFZWDUGZUIZSZVSPZQZUHZUJEMNOZQZECNOZQZECMRSZNOZQZUHZUJ
+      ABUAVSCDWDWFMWEWDWFUKAULTBUBZVSPWSUAUBZWFSVSPUHWTVSPUJUAWDUMBWDUMABUAELUN
+      TFABDELGUOMWDPZAUDUPPXAUQUDURUSTZHACCDUFZMWFSZWFSZVSPZECXCMRSZRSZNOZIAXFX
+      HVSPZXIAXEXHVSAXECXGWFSZXHAXDXGCWFAXCWDPZXAXDXGUTAWDWDCDFHVAZXBXCMWDWDRVB
+      VCZVDACWDPZXGWDPZXKXHUTHAXLXAXPXMXBXCMVEVCZCXGWDWDRVBVCVKVFXJXIVGAXHELVHT
+      VLVIAXDCWFSZVSPZEXGCRSZNOZJAXSXTVSPZYAAXRXTVSAXRXGCWFSZXTAXDXGCWFXNVJAXPX
+      OYCXTUTXQHXGCWDWDRVBVCVKVFYBYAVGAXTELVHTVLVIABDELFKVMVNAWAWLWJWRAVTWKVTWK
+      VGAMELVHTVOAWCWNWIWQAWBWMWBWMVGACELVHTVOAWHWPAWHWOVSPZWPAWGWOVSAXOXAWGWOU
+      THXBCMWDWDRVBVCVFYDWPVGAWOELVHTVLVOVPVQVR $.
+  $}
+
 
 $(
 ###############################################################################

@@ -23,15 +23,15 @@ MARKS = {
     "fable": (
         "AI generated: this statement, its proof and this description "
         "were written by the Claude Fable 5.2 AI model, not by a human, "
-        "and the proof was machine checked by Forematics, metamath.exe "
-        "and mmverify.py.  (Contributed by Fable 5.2 AI, " + TODAY + ".)"
+        "and the proof was machine checked by Forematics.  (Contributed "
+        "by Fable 5.2 AI, " + TODAY + ".)"
     ),
     "opus": (
         "AI generated: this statement, its proof and this description "
         "were written by the Claude Opus 5.5 AI model, not by a human, "
         "coordinated and reviewed by the Claude Fable 5.2 AI model, and "
-        "the proof was machine checked by Forematics, metamath.exe and "
-        "mmverify.py.  (Contributed by Opus 5.5 AI, " + TODAY + ".)"
+        "the proof was machine checked by Forematics.  (Contributed by "
+        "Opus 5.5 AI, " + TODAY + ".)"
     ),
 }
 

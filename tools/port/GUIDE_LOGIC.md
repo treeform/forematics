@@ -68,3 +68,22 @@ The recipe for an equation such as "value of F at `( A +n B )`":
 Statements should be in terms of the constructors (`( A +n B )`,
 `( A.n ` A )`), with antecedents `A e. NN0` and so on, never in terms of raw
 pairs.
+
+## Verification: the Nim verifier only (since 17-Dec-2026)
+
+The repository owner asked that only the Nim verifier `./forematics` be
+used; do not run metamath.exe, mmverify.py or other verifiers (they are slow
+on this database). This replaces every instruction above or in `GUIDE.md`
+that mentions three verifiers, `verify markup` or `mmverify`.
+
+- `tools/port/finish.sh label1 label2 ...` now compresses the proofs with
+  `tools/port/compress.py` (seconds, any proof size) and runs
+  `./forematics` on the whole work file; success ends with
+  "ALL CHECKS PASSED". It also fails on new lines over 79 characters.
+- To check a block quickly while developing:
+  `./forematics <work set.mm> <first new label> <label after the block>`
+  verifies only that range (about a second). A wrong proof gives a nonzero
+  exit status and a message naming the statement.
+- Without the markup check, take care yourself that comments follow the
+  set.mm conventions (ASCII, `~ label` references to existing labels,
+  math tokens in backquotes separated by spaces).

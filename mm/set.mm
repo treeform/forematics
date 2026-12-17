@@ -609295,6 +609295,1071 @@ $)
         ( ( NC1st ` c ) NCNth ( -u i - 1 ) ) ) ) ) $.
   $}
 
+  ${
+    $d i n u v $.
+    $d i n N $.
+    $d i n I $.
+    $( Lemma for ~ tmdecval :  value of the entries ~ df-ncnth of a coded
+       sequence, as the first component of an iterate of ` NC2nd ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemval $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( N NCNth I ) = ( NC1st
+        ` ( seq 0 ( ( u e. _V , v e. _V |-> ( NC2nd ` u ) ) , ( NN0 X. { N } )
+        ) ` I ) ) ) $=
+      ( vn vi cn0 cv cvv cnc2nd cfv cmpo csn cxp cseq cnc1st cncnth wceq fveq2d
+      cc0 sneq xpeq2d seqeq3d fveq1d fveq2 df-ncnth fvex ovmpo ) EFDCGGFHZBAIIB
+      HJKLZGEHZMZNZTOZKZPKCUJGDMZNZTOZKZPKQUIURKZPKUKDRZUOUTPVAUIUNURVAUMUQUJTV
+      AULUPGUKDUAUBUCUDSUICRUTUSPUICURUESABFEUFUSPUGUH $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdeccl :  the entries of a coded sequence are
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemcl $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( N NCNth I ) e. NN0 )
+        $=
+      ( vu vv cn0 wcel wa cncnth co cvv cnc2nd cfv cmpo csn cxp cc0 cseq cnc1st
+      cv tmdeclemval wf nc2ndf a1i simpl simpr pritercl syl3anc nc1stcl eqeltrd
+      syl ) BEFZAEFZGZBAHIACDJJCSKLMEBNOPQLZRLZEDCABTUMUNEFZUOEFUMEEKUAZUKULUPU
+      QUMUBUCUKULUDUKULUEDCBKAUFUGUNUHUJUI $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecfv0 :  entry ` 0 ` of the sequence coded by ` N ` is
+       the first component of ` N ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclem0 $p |- ( N e. NN0 -> ( N NCNth 0 ) = ( NC1st ` N ) ) $=
+      ( vu vv cn0 wcel cc0 cncnth co cvv cv cnc2nd cfv cmpo csn cxp cseq cnc1st
+      wceq 0nn0 tmdeclemval mpan2 priterval0 fveq2d eqtrd ) ADEZAFGHZFBCIIBJKLM
+      DANOFPLZQLZAQLUEFDEUFUHRSCBFATUAUEUGAQCBAKDUBUCUD $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecmovr :  entry ` ( I + 1 ) ` of the sequence coded by
+       ` N ` is entry ` I ` of the sequence coded by the second component of `
+       N ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemsuc $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( N NCNth ( I + 1 ) ) =
+        ( ( NC2nd ` N ) NCNth I ) ) $=
+      ( vu vv cn0 wcel caddc cncnth cvv cnc2nd cfv csn cxp cc0 cseq cnc1st wceq
+      c1 co syl wa cv cmpo simpl simpr peano2nn0 tmdeclemval syl2anc 1nn0 mpan2
+      0p1e1 fveq2 ax-mp 0nn0 pritervalsuc eqtr3i priterval0 fveq2d eqtrid sneqd
+      priteradd xpeq2d seqeq3d fveq1d eqtrd nc2ndcl eqtr4d ) BEFZAEFZUAZBARGSZH
+      SZVKCDIICUBJKUCZEBLMNOZKZPKZBJKZAHSZVJVHVKEFZVLVPQVHVIUDZVJVIVSVHVIUEZAUF
+      TDCVKBUGUHVJVPAVMEVQLZMZNOZKZPKZVRVJVOWEPVJVOAVMERVNKZLZMZNOZKZWEVJVIVOWK
+      QZWAVIREFWLUIDCBJARVAUJTVJAWJWDVJWIWCVMNVJWHWBEVJWGVQVJVHWGVQQVTVHWGNVNKZ
+      JKZVQNRGSZVNKZWGWNWORQWPWGQUKWORVNULUMNEFWPWNQUNDCBJNUOUMUPVHWMBJDCBJEUQU
+      RUSTUTVBVCVDVEURVJVQEFZVIVRWFQVJVHWQVTBVFTWADCAVQUGUHVGVE $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecwrite :  entry ` 0 ` of the sequence coded by the
+       pair of ` A ` and ` L ` is ` A ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemcons0 $p |- ( ( A e. NN0 /\ L e. NN0 ) -> ( ( A NCPair L )
+        NCNth 0 ) = A ) $=
+      ( cn0 wcel wa cncpair cc0 cncnth cnc1st wceq ncpaircl tmdeclem0 nc1stpair
+      co cfv syl eqtrd ) ACDBCDEZABFNZGHNZSIOZARSCDTUAJABKSLPABMQ $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecwrite :  entry ` ( I + 1 ) ` of the sequence coded
+       by the pair of ` A ` and ` L ` is entry ` I ` of the sequence coded by `
+       L ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemconssuc $p |- ( ( A e. NN0 /\ L e. NN0 /\ I e. NN0 ) -> ( ( A
+        NCPair L ) NCNth ( I + 1 ) ) = ( L NCNth I ) ) $=
+      ( cn0 wcel w3a cncpair co c1 caddc cncnth cnc2nd cfv simp1 simp2 ncpaircl
+      wceq syl2anc simp3 tmdeclemsuc nc2ndpair oveq1d eqtrd ) ADEZCDEZBDEZFZACG
+      HZBIJHKHZUHLMZBKHZCBKHUGUHDEZUFUIUKQUGUDUEULUDUEUFNZUDUEUFOZACPRUDUEUFSBU
+      HTRUGUJCBKUGUDUEUJCQUMUNACUARUBUC $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecmovl :  a positive entry of the sequence coded by `
+       N ` is the previous entry of the sequence coded by the second component
+       of ` N ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemsucnn $p |- ( ( N e. NN0 /\ I e. NN ) -> ( N NCNth I ) = ( (
+        NC2nd ` N ) NCNth ( I - 1 ) ) ) $=
+      ( cn0 wcel cn wa c1 cmin co caddc cncnth cnc2nd cfv cc wceq nncn syl 1cnd
+      simpr syl2anc npcan oveq2d simpl nnm1nn0 tmdeclemsuc eqtr3d ) BCDZAEDZFZB
+      AGHIZGJIZKIZBAKIBLMUJKIZUIUKABKUIANDZGNDUKAOUIUHUNUGUHSZAPQUIRAGUATUBUIUG
+      UJCDZULUMOUGUHUCUIUHUPUOAUDQUJBUETUF $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecwrite :  a positive entry of the sequence coded by
+       the pair of ` A ` and ` L ` is the previous entry of the sequence coded
+       by ` L ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemconsnn $p |- ( ( A e. NN0 /\ L e. NN0 /\ I e. NN ) -> ( ( A
+        NCPair L ) NCNth I ) = ( L NCNth ( I - 1 ) ) ) $=
+      ( cn0 wcel cn w3a cncpair co cncnth cnc2nd cmin wceq simp1 simp2 ncpaircl
+      cfv c1 syl2anc simp3 tmdeclemsucnn nc2ndpair oveq1d eqtrd ) ADEZCDEZBFEZG
+      ZACHIZBJIZUIKQZBRLIZJIZCULJIUHUIDEZUGUJUMMUHUEUFUNUEUFUGNZUEUFUGOZACPSUEU
+      FUGTBUIUASUHUKCULJUHUEUFUKCMUOUPACUBSUCUD $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdeccl :  the index into the left sequence of a cell
+       left of the head is a nonnegative integer.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdeclemneg $p |- ( ( I e. ZZ /\ -. 0 <_ I ) -> ( -u I - 1 ) e. NN0 )
+        $=
+      ( cz wcel cc0 cle wbr wn wa cneg cn c1 cmin co cn0 simpl simpr nn0ge0 a1i
+      wi mtod znnn0nn syl2anc nnm1nn0 syl ) ABCZDAEFZGZHZAIZJCZUIKLMNCUHUEANCZG
+      UJUEUGOUHUKUFUEUGPUKUFSUHAQRTAUAUBUIUCUD $.
+  $}
+
+  ${
+    $d c i $.
+    $d c i C $.
+    $( Value of the tape decoding ~ df-tmdec :  cell ` i ` is entry ` i ` of
+       the right sequence for ` 0 <_ i ` and entry ` ( -u i - 1 ) ` of the left
+       sequence for ` i < 0 ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecval $p |- ( C e. NN0 -> ( TMDec ` C ) = ( i e. ZZ |-> if ( 0 <_ i
+        , ( ( NC2nd ` C ) NCNth i ) , ( ( NC1st ` C ) NCNth ( -u i - 1 ) ) ) )
+        ) $=
+      ( vc cz cc0 cv cle wbr cnc2nd cfv cncnth co cnc1st cneg c1 cmin cif fveq2
+      cmpt oveq1d cn0 ctmdec wceq ifeq12d mpteq2dv df-tmdec zex mptex fvmpt ) C
+      ABDEBFZGHZCFZIJZUJKLZULMJZUJNOPLZKLZQZSBDUKAIJZUJKLZAMJZUPKLZQZSUAUBULAUC
+      ZBDURVCVDUKUNUTUQVBVDUMUSUJKULAIRTVDUOVAUPKULAMRTUDUEBCUFBDVCUGUHUI $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $d i I $.
+    $( The symbol at cell ` I ` of the tape decoded from ` C ` , see ~
+       df-tmdec .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecfv $p |- ( ( C e. NN0 /\ I e. ZZ ) -> ( ( TMDec ` C ) ` I ) = if (
+        0 <_ I , ( ( NC2nd ` C ) NCNth I ) , ( ( NC1st ` C ) NCNth ( -u I - 1 )
+        ) ) ) $=
+      ( vi wcel cz wa cc0 cle wbr cfv cncnth co cneg c1 cmin cif cvv wceq simpr
+      oveq2d cn0 cnc2nd cnc1st ctmdec cmpt tmdecval adantr breq2d negeqd oveq1d
+      cv ifbieq12d ovex ifex a1i fvmptd ) AUADZBEDZFZCBGCUKZHIZAUBJZUTKLZAUCJZU
+      TMZNOLZKLZPZGBHIZVBBKLZVDBMZNOLZKLZPZEAUDJZQUQVOCEVHUERURACUFUGUSUTBRZFZV
+      AVIVCVGVJVMVQUTBGHUSVPSZUHVQUTBVBKVRTVQVFVLVDKVQVEVKNOVQUTBVRUIUJTULUQURS
+      VNQDUSVIVJVMVBBKUMVDVLKUMUNUOUP $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $( The tape decoded from a nonnegative integer is a tape.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdeccl $p |- ( C e. NN0 -> ( TMDec ` C ) e. ( NN0 ^m ZZ ) ) $=
+      ( vi cn0 wcel ctmdec cfv cz cc0 cv cle wbr cncnth co wa simpll syl simplr
+      simpr tmdeclemcl syl2anc cnc2nd cnc1st cneg c1 cmin cmpt cmap tmdecval wf
+      cif nc2ndcl elnn0z sylanbrc wn nc1stcl tmdeclemneg ifclda fmptd nn0ex zex
+      eqid elmap sylibr eqeltrd ) ACDZAEFBGHBIZJKZAUAFZVFLMZAUBFZVFUCUDUEMZLMZU
+      JZUFZCGUGMZABUHVEGCVNUIVNVODVEBGVMCVNVEVFGDZNZVGVIVLCVQVGNZVHCDZVFCDZVICD
+      VRVEVSVEVPVGOAUKPVRVPVGVTVEVPVGQVQVGRVFULUMVFVHSTVQVGUNZNZVJCDZVKCDZVLCDW
+      BVEWCVEVPWAOAUOPWBVPWAWDVEVPWAQVQWARVFUPTVKVJSTUQVNVAURCGVNUSUTVBVCVD $.
+  $}
+
+  ${
+    $d u v $.
+    $( The symbol at a cell ` I ` right of the head, or at the head, of the
+       tape decoded from ` C ` is entry ` I ` of the sequence coded by the
+       second component of ` C ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecfvnn0 $p |- ( ( C e. NN0 /\ I e. NN0 ) -> ( ( TMDec ` C ) ` I ) =
+        ( ( NC2nd ` C ) NCNth I ) ) $=
+      ( cn0 wcel wa ctmdec cfv cc0 cle wbr cnc2nd cncnth co cnc1st cneg c1 cmin
+      cif wceq syl cz simpl simpr nn0z tmdecfv syl2anc nn0ge0 iftrue eqtrd ) AC
+      DZBCDZEZBAFGGZHBIJZAKGBLMZANGBOPQMLMZRZUOULUJBUADZUMUQSUJUKUBULUKURUJUKUC
+      ZBUDTABUEUFULUNUQUOSULUKUNUSBUGTUNUOUPUHTUI $.
+  $}
+
+  ${
+    $d u v $.
+    $( The symbol at a cell ` I ` left of the head of the tape decoded from
+       ` C ` is entry ` ( -u I - 1 ) ` of the sequence coded by the first
+       component of ` C ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecfvneg $p |- ( ( C e. NN0 /\ I e. ZZ /\ I < 0 ) -> ( ( TMDec ` C )
+        ` I ) = ( ( NC1st ` C ) NCNth ( -u I - 1 ) ) ) $=
+      ( cn0 wcel cz cc0 clt wbr w3a ctmdec cfv cle cnc2nd cncnth co cnc1st cneg
+      c1 cmin wceq cif simp1 simp2 tmdecfv syl2anc wn simp3 zred 0re a1i ltnled
+      cr mpbid iffalse syl eqtrd ) ACDZBEDZBFGHZIZBAJKKZFBLHZAMKBNOZAPKBQRSONOZ
+      UAZVDUTUQURVAVETUQURUSUBUQURUSUCZABUDUEUTVBUFZVEVDTUTUSVGUQURUSUGUTBFUTBV
+      FUHFULDUTUIUJUKUMVBVCVDUNUOUP $.
+  $}
+
+  ${
+    $d u v $.
+    $( The scanned symbol of the tape decoded from ` C ` is the first
+       component of the second component of ` C ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdecfv0 $p |- ( C e. NN0 -> ( ( TMDec ` C ) ` 0 ) = ( NC1st ` ( NC2nd
+        ` C ) ) ) $=
+      ( cn0 wcel cc0 ctmdec cfv cnc2nd cncnth cnc1st wceq 0nn0 tmdecfvnn0 mpan2
+      co nc2ndcl tmdeclem0 syl eqtrd ) ABCZDAEFFZAGFZDHNZUAIFZSDBCTUBJKADLMSUAB
+      CUBUCJAOUAPQR $.
+  $}
+
+  ${
+    $d u v $.
+    $( The tape decoded from the pair of two codes ` L ` and ` R ` of
+       sequences:  ` R ` gives the cells from the head to the right and ` L `
+       the cells to the left of the head.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecpair $p |- ( ( L e. NN0 /\ R e. NN0 /\ I e. ZZ ) -> ( ( TMDec ` (
+        L NCPair R ) ) ` I ) = if ( 0 <_ I , ( R NCNth I ) , ( L NCNth ( -u I -
+        1 ) ) ) ) $=
+      ( cn0 wcel cz w3a cncpair co ctmdec cfv cc0 cle wbr cnc2nd cncnth syl2anc
+      cif wceq oveq1d cneg c1 cmin simp1 simp2 ncpaircl simp3 tmdecfv nc2ndpair
+      cnc1st nc1stpair ifeq12d eqtrd ) CDEZADEZBFEZGZBCAHIZJKKZLBMNZUROKZBPIZUR
+      UJKZBUAUBUCIZPIZRZUTABPIZCVDPIZRUQURDEZUPUSVFSUQUNUOVIUNUOUPUDZUNUOUPUEZC
+      AUFQUNUOUPUGURBUHQUQUTVBVGVEVHUQVAABPUQUNUOVAASVJVKCAUIQTUQVCCVDPUQUNUOVC
+      CSVJVKCAUKQTULUM $.
+  $}
+
+  ${
+    $d u v $.
+    $( The cells from the head to the right of the tape decoded from the
+       pair of ` L ` and ` R ` are the entries of the sequence coded by ` R ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecpairnn0 $p |- ( ( L e. NN0 /\ R e. NN0 /\ I e. NN0 ) -> ( ( TMDec
+        ` ( L NCPair R ) ) ` I ) = ( R NCNth I ) ) $=
+      ( cn0 wcel w3a cncpair ctmdec cfv cnc2nd cncnth wceq simp1 simp2 ncpaircl
+      co syl2anc simp3 tmdecfvnn0 nc2ndpair oveq1d eqtrd ) CDEZADEZBDEZFZBCAGPZ
+      HIIZUGJIZBKPZABKPUFUGDEZUEUHUJLUFUCUDUKUCUDUEMZUCUDUENZCAOQUCUDUERUGBSQUF
+      UIABKUFUCUDUIALULUMCATQUAUB $.
+  $}
+
+  ${
+    $d u v $.
+    $( The cells left of the head of the tape decoded from the pair of ` L `
+       and ` R ` are the entries of the sequence coded by ` L ` , nearest
+       first.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecpairneg $p |- ( ( L e. NN0 /\ R e. NN0 /\ ( I e. ZZ /\ I < 0 ) )
+        -> ( ( TMDec ` ( L NCPair R ) ) ` I ) = ( L NCNth ( -u I - 1 ) ) ) $=
+      ( cn0 wcel cz cc0 clt wbr wa w3a cncpair co ctmdec cfv cnc1st cneg cncnth
+      wceq syl2anc cmin simp1 simp2 ncpaircl simp3l simp3r tmdecfvneg nc1stpair
+      c1 syl3anc oveq1d eqtrd ) CDEZADEZBFEZBGHIZJZKZBCALMZNOOZUSPOZBQUIUAMZRMZ
+      CVBRMURUSDEZUOUPUTVCSURUMUNVDUMUNUQUBZUMUNUQUCZCAUDTUMUNUOUPUEUMUNUOUPUFU
+      SBUGUJURVACVBRURUMUNVACSVEVFCAUHTUKUL $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $( Lemma for ~ tmdecwrite :  the tape decoded from ` C ` as a mapping of
+       its cells.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemmpt $p |- ( C e. NN0 -> ( TMDec ` C ) = ( i e. ZZ |-> ( ( TMDec
+        ` C ) ` i ) ) ) $=
+      ( cn0 wcel ctmdec cfv cz wfn cv cmpt wceq wf cmap co tmdeccl elmapi dffn5
+      syl ffn sylib ) ACDZAEFZGHZUBBGBIUBFJKUAGCUBLZUCUAUBCGMNDUDAOUBCGPRGCUBSR
+      BGUBQT $.
+  $}
+
+  ${
+    $d u v $.
+    $d i L $.
+    $d i R $.
+    $d i S $.
+    $( Writing the symbol ` S ` at the head of a coded tape:  replacing the
+       first entry of the right sequence ` R ` by ` S ` gives the code of the
+       tape with ` S ` at cell ` 0 ` and unchanged elsewhere.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdecwrite $p |- ( ( L e. NN0 /\ R e. NN0 /\ S e. NN0 ) -> ( TMDec ` (
+        L NCPair ( S NCPair ( NC2nd ` R ) ) ) ) = ( i e. ZZ |-> if ( i = 0 , S
+        , ( ( TMDec ` ( L NCPair R ) ) ` i ) ) ) ) $=
+      ( cn0 wcel cfv cncpair co cz cc0 wceq syl syl2anc wa cncnth simpr syl3anc
+      adantr eqtrd w3a cnc2nd ctmdec cv cmpt simp1 simp3 simp2 nc2ndcl ncpaircl
+      cif tmdeclemmpt clt wbr cneg c1 simpl1 simpl3 simpl2 jca tmdecpairneg wne
+      cmin cr zred ltned ifnefalse eqtr4d fveq2d a1i tmdecpairnn0 tmdeclemcons0
+      iftrue cn elnnz sylanbrc nnnn0 tmdeclemconsnn nnne0 tmdeclemsucnn w3o 0re
+      0nn0 lttri4 mpjao3dan mpteq2dva ) DEFZAEFZBEFZUAZDBAUBGZHIZHIZUCGZCJCUDZW
+      NGZUEZCJWOKLZBWODAHIUCGGZUKZUEWJWMEFZWNWQLWJWGWLEFZXAWGWHWIUFWJWIWKEFZXBW
+      GWHWIUGWJWHXCWGWHWIUHAUIZMBWKUJZNDWLUJNWMCULMWJCJWPWTWJWOJFZOZWOKUMUNZWPW
+      TLWRKWOUMUNZXGXHOZWPDWOUOUPVCIPIZWTXJWGXBXFXHOZWPXKLXGWGXHWGWHWIXFUQZSZXG
+      XBXHXGWIXCXBWGWHWIXFURZXGWHXCWGWHWIXFUSZXDMZXENZSXJXFXHXGXFXHWJXFQZSXGXHQ
+      ZUTZWLWODVARXJWTWSXKXJWOKVBZWTWSLZXJWOKXGWOVDFZXHXGWOXSVEZSXTVFWOKBWSVGZM
+      XJWGWHXLWSXKLXNXGWHXHXPSYAAWODVARTVHXGWROZWPBWTYGWPWLKPIZBYGWPKWNGZYHYGWO
+      KWNXGWRQZVIYGWGXBKEFZYIYHLXGWGWRXMSXGXBWRXRSYKYGWCVJWLKDVKRTYGWIXCYHBLXGW
+      IWRXOSXGXCWRXQSBWKVLNTYGWRWTBLYJWRBWSVMMVHXGXIOZWPWKWOUPVCIPIZWTYLWPWLWOP
+      IZYMYLWGXBWOEFZWPYNLXGWGXIXMSZXGXBXIXRSYLWOVNFZYOYLXFXIYQXGXFXIXSSXGXIQWO
+      VOVPZWOVQMZWLWODVKRYLWIXCYQYNYMLXGWIXIXOSXGXCXIXQSYRBWOWKVRRTYLWTAWOPIZYM
+      YLWTWSYTYLYBYCYLYQYBYRWOVSMYFMYLWGWHYOWSYTLYPXGWHXIXPSZYSAWODVKRTYLWHYQYT
+      YMLUUAYRWOAVTNTVHXGYDKVDFZXHWRXIWAYEUUBXGWBVJWOKWDNWEWFT $.
+  $}
+
+  ${
+    $d u v $.
+    $d i L $.
+    $d i R $.
+    $( Moving the head of a coded tape one cell to the right:  the first
+       entry of the right sequence is put in front of the left sequence, which
+       gives the code of the tape shifted by ` 1 ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdecmovr $p |- ( ( L e. NN0 /\ R e. NN0 ) -> ( TMDec ` ( ( ( NC1st ` R
+        ) NCPair L ) NCPair ( NC2nd ` R ) ) ) = ( i e. ZZ |-> ( ( TMDec ` ( L
+        NCPair R ) ) ` ( i + 1 ) ) ) ) $=
+      ( cn0 wcel wa cfv co cz c1 wceq syl syl2anc cc0 clt cncnth adantr syl3anc
+      wbr eqtrd cnc1st cncpair cnc2nd ctmdec cv cmpt caddc simpr simpl ncpaircl
+      nc1stcl nc2ndcl tmdeclemmpt cneg cmin simplr simpll zred peano2zd 0re a1i
+      cr ltp1d lttrd jca tmdecpairneg cc zcnd 1cnd negdi2 eqcomd oveq2d znegcld
+      cn lt0neg1 mpbid elnnz sylanbrc tmdeclemconsnn eqtr4d breqtrd negeqd neg0
+      wb eqtrdi tmdeclemcons0 fveq2d 0nn0 tmdecpairnn0 tmdeclem0 cle 0z zleltp1
+      mpbird elnn0z peano2nn0 tmdeclemsuc w3o lttri4 mpjao3dan mpteq2dva ) CDEZ
+      ADEZFZAUAGZCUBHZAUCGZUBHZUDGZBIBUEZXIGZUFZBIXJJUGHZCAUBHUDGZGZUFXDXHDEZXI
+      XLKXDXFDEZXGDEZXPXDXEDEZXBXQXDXCXSXBXCUHZAUKZLXBXCUIXECUJZMXDXCXRXTAULZLX
+      FXGUJMXHBUMLXDBIXKXOXDXJIEZFZXMNOSZXKXOKXMNKZNXMOSZYEYFFZXKCXMUNZJUOHPHZX
+      OYIXKXFYJPHZYKYIXKXFXJUNJUOHZPHZYLYIXQXRYDXJNOSZFZXKYNKZYEXQYFYEXSXBXQYEX
+      CXSXBXCYDUPZYALZXBXCYDUQZYBMZQYEXRYFYEXCXRYRYCLZQYIYDYOYEYDYFXDYDUHZQYIXJ
+      XMNYEXJVBEYFYEXJUUCURZQYEXMVBEZYFYEXMYEXJUUCUSZURZQZYENVBEZYFUUIYEUTVAZQY
+      EXJXMOSZYFYEXJUUDVCZQYEYFUHZVDVEXGXJXFVFZRYIYMYJXFPYIYJYMYEYJYMKZYFYEXJVG
+      EJVGEUUOYEXJUUCVHYEVIXJJVJMZQVKVLTYIXSXBYJVNEZYLYKKYEXSYFYSQYEXBYFYTQZYIY
+      JIENYJOSZUUQYIXMYEXMIEZYFUUFQZVMYIYFUUSUUMYIUUEYFUUSWDUUHXMVOLVPYJVQVRXEY
+      JCVSRTYIXBXCUUTYFFXOYKKUURYEXCYFYRQYIUUTYFUVAUUMVEAXMCVFRVTYEYGFZXKXEXOUV
+      BXKXFNPHZXEUVBXKYNUVCUVBXQXRYPYQYEXQYGUUAQYEXRYGUUBQUVBYDYOYEYDYGUUCQUVBX
+      JXMNOYEUUKYGUULQYEYGUHZWAVEUUNRUVBYMNXFPUVBYMNUNZNUVBYMYJUVEUVBYJYMYEUUOY
+      GUUPQVKUVBXMNUVDWBTWCWEVLTUVBXSXBUVCXEKYEXSYGYSQYEXBYGYTQZXECWFMTUVBXOANP
+      HZXEUVBXONXNGZUVGUVBXMNXNUVDWGUVBXBXCNDEZUVHUVGKUVFYEXCYGYRQZUVIUVBWHVAAN
+      CWIRTUVBXCUVGXEKUVJAWJLTVTYEYHFZXKXGXJPHZXOUVKXQXRXJDEZXKUVLKYEXQYHUUAQYE
+      XRYHUUBQUVKYDNXJWKSZUVMYEYDYHUUCQZUVKUVNYHYEYHUHUVKNIEZYDUVNYHWDUVPUVKWLV
+      AUVONXJWMMWNXJWOVRZXGXJXFWIRUVKXOAXMPHZUVLUVKXBXCXMDEZXOUVRKYEXBYHYTQYEXC
+      YHYRQZUVKUVMUVSUVQXJWPLAXMCWIRUVKXCUVMUVRUVLKUVTUVQXJAWQMTVTYEUUEUUIYFYGY
+      HWRUUGUUJXMNWSMWTXAT $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecmovl :  the index into the left sequence of the cell
+       ` ( I + -u 1 ) ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemar $p |- ( I e. CC -> ( -u ( I + -u 1 ) - 1 ) = -u I ) $=
+      ( cc wcel c1 cneg caddc cmin wceq neg1cn negdi mpan2 ax-1cn negneg oveq2i
+      co ax-mp eqtrdi oveq1d negcl pncan syl eqtrd ) ABCZADEZFOEZDGOAEZDFOZDGOZ
+      UFUCUEUGDGUCUEUFUDEZFOZUGUCUDBCUEUJHIAUDJKUIDUFFDBCZUIDHLDMPNQRUCUFBCZUHU
+      FHZASULUKUMLUFDTKUAUB $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecmovl :  a cell left of the head of the tape decoded
+       from the pair of ` L ` and ` R ` , written with ` ( I + -u 1 ) ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemmovl $p |- ( ( L e. NN0 /\ R e. NN0 /\ ( I e. ZZ /\ ( I + -u 1
+        ) < 0 ) ) -> ( ( TMDec ` ( L NCPair R ) ) ` ( I + -u 1 ) ) = ( L NCNth
+        -u I ) ) $=
+      ( cn0 wcel cz c1 cneg caddc co cc0 clt wbr wa w3a cncpair ctmdec cfv wceq
+      cncnth cmin simp1 simp2 simp3l neg1z a1i zaddcld jca tmdecpairneg syl3anc
+      simp3r cc zcnd tmdeclemar syl oveq2d eqtrd ) CDEZADEZBFEZBGHZIJZKLMZNZOZV
+      BCAPJQRRZCVBHGUAJZTJZCBHZTJVEURUSVBFEZVCNVFVHSURUSVDUBURUSVDUCVEVJVCVEBVA
+      URUSUTVCUDZVAFEVEUEUFUGURUSUTVCUKUHAVBCUIUJVEVGVICTVEBULEVGVISVEBVKUMBUNU
+      OUPUQ $.
+  $}
+
+  ${
+    $d u v $.
+    $d i L $.
+    $d i R $.
+    $( Moving the head of a coded tape one cell to the left:  the first
+       entry of the left sequence is put in front of the right sequence, which
+       gives the code of the tape shifted by ` -u 1 ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdecmovl $p |- ( ( L e. NN0 /\ R e. NN0 ) -> ( TMDec ` ( ( NC2nd ` L )
+        NCPair ( ( NC1st ` L ) NCPair R ) ) ) = ( i e. ZZ |-> ( ( TMDec ` ( L
+        NCPair R ) ) ` ( i + -u 1 ) ) ) ) $=
+      ( cn0 wcel wa cfv co cz wceq syl simpr syl2anc cc0 clt wbr cncnth syl3anc
+      adantr eqtrd cnc2nd cnc1st cncpair ctmdec cv cmpt c1 cneg nc2ndcl nc1stcl
+      caddc simpl ncpaircl tmdeclemmpt cmin simpll simplr tmdecpairneg cr neg1z
+      jca a1i zaddcld zred 0re zcnd negsubd ltm1d eqbrtrd lttrd tmdeclemmovl cn
+      znegcld wb lt0neg1 mpbid elnnz sylanbrc tmdeclemsucnn eqtr4d tmdecpairnn0
+      1cnd fveq2d 0nn0 tmdeclemcons0 breqtrd negeqd neg0 eqtrdi tmdeclem0 nnnn0
+      oveq2d tmdeclemconsnn nnm1nn0 w3o lttri4 mpjao3dan mpteq2dva ) CDEZADEZFZ
+      CUAGZCUBGZAUCHZUCHZUDGZBIBUEZXFGZUFZBIXGUGUHZUKHZCAUCHUDGZGZUFXAXEDEZXFXI
+      JXAXBDEZXDDEZXNXAWSXOWSWTULZCUIZKXAXCDEZWTXPXAWSXSXQCUJZKWSWTLXCAUMZMXBXD
+      UMMXEBUNKXABIXHXMXAXGIEZFZXGNOPZXHXMJXGNJZNXGOPZYCYDFZXHXBXGUHZUGUOHQHZXM
+      YGXOXPYBYDFXHYIJYCXOYDYCWSXOWSWTYBUPZXRKZSYCXPYDYCXSWTXPYCWSXSYJXTKZWSWTY
+      BUQZYAMZSYGYBYDYCYBYDXAYBLZSZYCYDLZVAXDXGXBURRYGXMCYHQHZYIYGWSWTYBXKNOPZF
+      ZXMYRJZYCWSYDYJSZYCWTYDYMSYGYBYSYPYGXKXGNYCXKUSEYDYCXKYCXGXJYOXJIEYCUTVBV
+      CVDSYCXGUSEZYDYCXGYOVDZSZYCNUSEZYDUUFYCVEVBZSYCXKXGOPZYDYCXKXGUGUOHZXGOYC
+      XGUGYCXGYOVFYCWBVGZYCXGUUDVHVIZSYQVJVAAXGCVKZRYGWSYHVLEZYRYIJUUBYGYHIENYH
+      OPZUUMYGXGYPVMYGYDUUNYQYGUUCYDUUNVNUUEXGVOKVPYHVQVRYHCVSMTVTYCYEFZXHXCXMU
+      UOXHXDNQHZXCUUOXHNXFGZUUPUUOXGNXFYCYELZWCUUOXOXPNDEZUUQUUPJYCXOYEYKSYCXPY
+      EYNSUUSUUOWDVBXDNXBWARTUUOXSWTUUPXCJYCXSYEYLSYCWTYEYMSZXCAWEMTUUOXMCNQHZX
+      CUUOXMYRUVAUUOWSWTYTUUAYCWSYEYJSZUUTUUOYBYSYCYBYEYOSUUOXKXGNOYCUUHYEUUKSU
+      URWFVAUULRUUOYHNCQUUOYHNUHNUUOXGNUURWGWHWIWLTUUOWSUVAXCJUVBCWJKTVTYCYFFZX
+      HAUUIQHZXMUVCXHXDXGQHZUVDUVCXOXPXGDEZXHUVEJYCXOYFYKSYCXPYFYNSUVCXGVLEZUVF
+      UVCYBYFUVGYCYBYFYOSYCYFLXGVQVRZXGWKKXDXGXBWARUVCXSWTUVGUVEUVDJYCXSYFYLSYC
+      WTYFYMSZUVHXCXGAWMRTUVCXMUUIXLGZUVDUVCXKUUIXLYCXKUUIJYFUUJSWCUVCWSWTUUIDE
+      ZUVJUVDJYCWSYFYJSUVIUVCUVGUVKUVHXGWNKAUUICWARTVTYCUUCUUFYDYEYFWOUUDUUGXGN
+      WPMWQWRT $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $d i S $.
+    $( Lemma for ~ tmdecstep :  writing ` S ` at the head of the tape
+       decoded from ` C ` , see ~ tmdecwrite .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemw $p |- ( ( C e. NN0 /\ S e. NN0 ) -> ( TMDec ` ( ( NC1st ` C )
+        NCPair ( S NCPair ( NC2nd ` ( NC2nd ` C ) ) ) ) ) = ( i e. ZZ |-> if (
+        i = 0 , S , ( ( TMDec ` C ) ` i ) ) ) ) $=
+      ( cn0 wcel wa cnc1st cfv cnc2nd cncpair co ctmdec cz cv cc0 wceq cif cmpt
+      simpl syl nc1stcl nc2ndcl simpr syl3anc ncpair1st2nd fveq2d fveq1d ifeq2d
+      tmdecwrite mpteq2dv eqtrd ) ADEZBDEZFZAGHZBAIHZIHJKJKLHZCMCNZOPZBURUOUPJK
+      ZLHZHZQZRZCMUSBURALHZHZQZRUNUODEZUPDEZUMUQVDPUNULVHULUMSZAUATUNULVIVJAUBT
+      ULUMUCUPBCUOUIUDUNCMVCVGUNUSVBVFBUNURVAVEUNUTALUNULUTAPVJAUETUFUGUHUJUK
+      $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $d i S $.
+    $d i K $.
+    $( Lemma for ~ tmdecstep :  the cells of the tape after writing ` S ` at
+       the head.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemwfv $p |- ( ( C e. NN0 /\ S e. NN0 /\ K e. ZZ ) -> ( ( TMDec `
+        ( ( NC1st ` C ) NCPair ( S NCPair ( NC2nd ` ( NC2nd ` C ) ) ) ) ) ` K )
+        = if ( K = 0 , S , ( ( TMDec ` C ) ` K ) ) ) $=
+      ( vi cn0 wcel cz w3a cv cc0 wceq ctmdec cfv cif cnc1st cnc2nd cncpair cvv
+      co syl2anc cmpt simp1 simp2 tmdeclemw simpr eqeq1d eqidd fveq2d ifbieq12d
+      wa simp3 elexd fvex a1i ifcl fvmptd ) AEFZBEFZCGFZHZDCDIZJKZBVAALMZMZNZCJ
+      KZBCVCMZNZGAOMBAPMPMQSQSLMZRUTUQURVIDGVEUAKUQURUSUBUQURUSUCZABDUDTUTVACKZ
+      UJZVBVFBVDBVGVLVACJUTVKUEZUFVLBUGVLVACVCVMUHUIUQURUSUKUTBRFVGRFZVHRFUTBEV
+      JULVNUTCVCUMUNVFBVGRUOTUP $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $d i S $.
+    $( Writing ` S ` at the head of the tape decoded from ` C ` without
+       moving, in the form of ~ tmstepfv .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecstep0 $p |- ( ( C e. NN0 /\ S e. NN0 ) -> ( TMDec ` ( ( NC1st ` C
+        ) NCPair ( S NCPair ( NC2nd ` ( NC2nd ` C ) ) ) ) ) = ( i e. ZZ |-> if
+        ( ( i + 0 ) = 0 , S , ( ( TMDec ` C ) ` ( i + 0 ) ) ) ) ) $=
+      ( cn0 wcel wa cfv cnc2nd cncpair co ctmdec cz cc0 cmpt wceq simpr nc2ndcl
+      syl ncpaircl syl2anc cnc1st cv caddc cif nc1stcl tmdeclemmpt zcnd addridd
+      simpl fveq2d eqcomd mpteq2dva eqtrd simpll simplr a1i zaddcld tmdeclemwfv
+      0z syl3anc ) ADEZBDEZFZAUAGZBAHGZHGZIJZIJZKGZCLCUBZMUCJZVIGZNZCLVKMOBVKAK
+      GGUDZNVCVICLVJVIGZNZVMVCVHDEZVIVPOVCVDDEZVGDEZVQVCVAVRVAVBUIZAUERVCVBVFDE
+      ZVSVAVBPVCVEDEZWAVCVAWBVTAQRVEQRBVFSTVDVGSTVHCUFRVCCLVOVLVCVJLEZFZVLVOWDV
+      KVJVIWDVJWDVJVCWCPZUGUHUJUKULUMVCCLVLVNWDVAVBVKLEVLVNOVAVBWCUNVAVBWCUOWDV
+      JMWEMLEWDUSUPUQABVKURUTULUM $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $d i S $.
+    $( Writing ` S ` at the head of the tape decoded from ` C ` and moving
+       right, in the form of ~ tmstepfv .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecstep1 $p |- ( ( C e. NN0 /\ S e. NN0 ) -> ( TMDec ` ( ( S NCPair (
+        NC1st ` C ) ) NCPair ( NC2nd ` ( NC2nd ` C ) ) ) ) = ( i e. ZZ |-> if (
+        ( i + 1 ) = 0 , S , ( ( TMDec ` C ) ` ( i + 1 ) ) ) ) ) $=
+      ( cn0 wcel wa cnc1st cfv cncpair co cnc2nd ctmdec cz c1 cmpt wceq nc2ndcl
+      simpr syl syl2anc caddc cc0 cif nc1stpair oveq1d nc2ndpair oveq12d fveq2d
+      simpl nc1stcl ncpaircl tmdecmovr eqtr3d simpll simplr zaddcld tmdeclemwfv
+      cv 1z a1i syl3anc mpteq2dva eqtrd ) ADEZBDEZFZBAGHZIJZAKHZKHZIJZLHZCMCURZ
+      NUAJZVGBVJIJZIJLHHZOZCMVNUBPBVNALHHUCZOVFVOGHZVGIJZVOKHZIJZLHZVLVQVFWBVKL
+      VFVTVHWAVJIVFVSBVGIVFVEVJDEZVSBPVDVERZVFVIDEZWDVFVDWFVDVEUIZAQSVIQSZBVJUD
+      TUEVFVEWDWAVJPWEWHBVJUFTUGUHVFVGDEZVODEZWCVQPVFVDWIWGAUJSVFVEWDWJWEWHBVJU
+      KTVOCVGULTUMVFCMVPVRVFVMMEZFZVDVEVNMEVPVRPVDVEWKUNVDVEWKUOWLVMNVFWKRNMEWL
+      USUTUPABVNUQVAVBVC $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $d i S $.
+    $( Writing ` S ` at the head of the tape decoded from ` C ` and moving
+       left, in the form of ~ tmstepfv .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecstepn1 $p |- ( ( C e. NN0 /\ S e. NN0 ) -> ( TMDec ` ( ( NC2nd ` (
+        NC1st ` C ) ) NCPair ( ( NC1st ` ( NC1st ` C ) ) NCPair ( S NCPair (
+        NC2nd ` ( NC2nd ` C ) ) ) ) ) ) = ( i e. ZZ |-> if ( ( i + -u 1 ) = 0 ,
+        S , ( ( TMDec ` C ) ` ( i + -u 1 ) ) ) ) ) $=
+      ( cn0 wcel wa cnc1st cfv cnc2nd cncpair co ctmdec cz cv cmpt wceq nc2ndcl
+      syl simpr syl2anc c1 cneg caddc cc0 cif nc1stcl ncpaircl tmdecmovl simpll
+      simpl simplr neg1z a1i zaddcld tmdeclemwfv syl3anc mpteq2dva eqtrd ) ADEZ
+      BDEZFZAGHZIHVBGHBAIHZIHZJKZJKJKLHZCMCNZUAUBZUCKZVBVEJKLHHZOZCMVIUDPBVIALH
+      HUEZOVAVBDEZVEDEZVFVKPVAUSVMUSUTUJZAUFRVAUTVDDEZVNUSUTSVAVCDEZVPVAUSVQVOA
+      QRVCQRBVDUGTVECVBUHTVACMVJVLVAVGMEZFZUSUTVIMEVJVLPUSUTVRUIUSUTVRUKVSVGVHV
+      AVRSVHMEVSULUMUNABVIUOUPUQUR $.
+  $}
+
+  ${
+    $d u v $.
+    $( The code of the tape after writing ` S ` and moving by ` M ` , see ~
+       tmdecstep , is a nonnegative integer.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecstepcl $p |- ( ( C e. NN0 /\ S e. NN0 ) -> if ( M = 1 , ( ( S
+        NCPair ( NC1st ` C ) ) NCPair ( NC2nd ` ( NC2nd ` C ) ) ) , if ( M = 0
+        , ( ( NC1st ` C ) NCPair ( S NCPair ( NC2nd ` ( NC2nd ` C ) ) ) ) , ( (
+        NC2nd ` ( NC1st ` C ) ) NCPair ( ( NC1st ` ( NC1st ` C ) ) NCPair ( S
+        NCPair ( NC2nd ` ( NC2nd ` C ) ) ) ) ) ) ) e. NN0 ) $=
+      ( cn0 wcel wa wceq cnc1st cfv cncpair cnc2nd cc0 nc1stcl ncpaircl syl2anc
+      c1 co syl nc2ndcl ifcld cif simpr simpl ) ADEZBDEZFZCPGBAHIZJQZAKIZKIZJQZ
+      CLGZUGBUJJQZJQZUGKIZUGHIZUMJQZJQZUADUFUHDEZUJDEZUKDEUFUEUGDEZUSUDUEUBZUFU
+      DVAUDUEUCZAMRZBUGNOUFUIDEZUTUFUDVEVCASRUISRZUHUJNOUFULUNURDUFVAUMDEZUNDEV
+      DUFUEUTVGVBVFBUJNOZUGUMNOUFUODEZUQDEZURDEUFVAVIVDUGSRUFUPDEZVGVJUFVAVKVDU
+      GMRVHUPUMNOUOUQNOTT $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $d i S $.
+    $d i M $.
+    $( Writing the symbol ` S ` and moving by ` M ` on coded tapes:  the
+       code built from ` C ` decodes to the tape of the next configuration in ~
+       tmstepfv .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecstep $p |- ( ( C e. NN0 /\ S e. NN0 /\ M e. { -u 1 , 0 , 1 } ) ->
+        ( TMDec ` if ( M = 1 , ( ( S NCPair ( NC1st ` C ) ) NCPair ( NC2nd ` (
+        NC2nd ` C ) ) ) , if ( M = 0 , ( ( NC1st ` C ) NCPair ( S NCPair (
+        NC2nd ` ( NC2nd ` C ) ) ) ) , ( ( NC2nd ` ( NC1st ` C ) ) NCPair ( (
+        NC1st ` ( NC1st ` C ) ) NCPair ( S NCPair ( NC2nd ` ( NC2nd ` C ) ) ) )
+        ) ) ) ) = ( i e. ZZ |-> if ( ( i + M ) = 0 , S , ( ( TMDec ` C ) ` ( i
+        + M ) ) ) ) ) $=
+      ( c1 cc0 wceq cfv cncpair co cif ctmdec cz caddc cmpt wa wne eqtrd fveq2d
+      syl cn0 wcel cneg ctp w3a cnc1st cnc2nd simpr neg1rr clt wbr neg1lt0 0lt1
+      0re 1re lttri mp2an ltneii a1i eqnetrd ifnefalse neg1ne0 simp1 jca adantr
+      cv simp2 tmdecstepn1 eqcomd oveq2d eqeq1d eqidd ifbieq12d mpteq2dv iftrue
+      0ne1 tmdecstep0 tmdecstep1 w3o simp3 eltpi mpjao3dan ) AUAUBZBUAUBZDEUCZF
+      EUDUBZUEZDWEGZDEGZBAUFHZIJAUGHUGHZIJZDFGZWJBWKIJZIJZWJUGHWJUFHWNIJIJZKZKZ
+      LHZCMCVFZDNJZFGZBXAALHZHZKZOZGWMWIWGWHPZWSCMWTWENJZFGZBXHXCHZKZOZXFXGWSWP
+      LHZXLXGWRWPLXGWRWQWPXGDEQZWRWQGZXGDWEEWGWHUHZWEEQXGWEEUIWEFUJUKFEUJUKWEEU
+      JUKULUMWEFEUIUNUOUPUQURUSUTDEWLWQVAZTXGDFQWQWPGXGDWEFXPWEFQXGVBUSUTDFWOWP
+      VATRSXGWCWDPZXMXLGWGXRWHWGWCWDWCWDWFVCWCWDWFVGVDZVEABCVHTRXGCMXKXEXGXIXBB
+      XJBXDXGXHXAFXGWEDWTNXGDWEXPVIVJZVKXGBVLXGXHXAXCXTSVMVNRWGWMPZWSCMWTFNJZFG
+      ZBYBXCHZKZOZXFYAWSWOLHZYFYAWRWOLYAWRWQWOYAXNXOYADFEWGWMUHZFEQYAVPUSUTXQTY
+      AWMWQWOGYHWMWOWPVOTRSYAXRYGYFGWGXRWMXSVEABCVQTRYACMYEXEYAYCXBBYDBXDYAYBXA
+      FYAFDWTNYADFYHVIVJZVKYABVLYAYBXAXCYISVMVNRWGWIPZWSCMWTENJZFGZBYKXCHZKZOZX
+      FYJWSWLLHZYOYJWRWLLYJWIWRWLGWGWIUHZWIWLWQVOTSYJXRYPYOGWGXRWIXSVEABCVRTRYJ
+      CMYNXEYJYLXBBYMBXDYJYKXAFYJEDWTNYJDEYQVIVJZVKYJBVLYJYKXAXCYRSVMVNRWGWFWHW
+      MWIVSWCWDWFVTDWEFEWATWB $.
+  $}
+
+  ${
+    $d u v $.
+    $d i C $.
+    $d i D $.
+    $d i M $.
+    $d i Q $.
+    $d i R $.
+    $d i S $.
+    $( One step of a Turing machine on a configuration with a coded tape:
+       the next tape is decoded from the code of ~ tmdecstep , so that the
+       steps of a machine can be followed on nonnegative integers.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecstepfv $p |- ( ( ( D e. TM /\ Q e. NN0 /\ C e. NN0 ) /\ ( <. Q , (
+        NC1st ` ( NC2nd ` C ) ) >. e. dom D /\ ( D ` <. Q , ( NC1st ` ( NC2nd `
+        C ) ) >. ) = <. <. R , S >. , M >. ) ) -> ( ( TMStep ` D ) ` <. Q , (
+        TMDec ` C ) >. ) = <. R , ( TMDec ` if ( M = 1 , ( ( S NCPair ( NC1st `
+        C ) ) NCPair ( NC2nd ` ( NC2nd ` C ) ) ) , if ( M = 0 , ( ( NC1st ` C )
+        NCPair ( S NCPair ( NC2nd ` ( NC2nd ` C ) ) ) ) , ( ( NC2nd ` ( NC1st `
+        C ) ) NCPair ( ( NC1st ` ( NC1st ` C ) ) NCPair ( S NCPair ( NC2nd ` (
+        NC2nd ` C ) ) ) ) ) ) ) ) >. ) $=
+      ( vi wcel cn0 w3a cnc2nd cfv cop wceq wa cz co cc0 c1 cncpair ctm ctmstep
+      cnc1st cdm ctmdec cv caddc cif cmpt cmap simpl1 simpl2 simpl3 tmdeccl syl
+      3jca cxp cneg ctp simprr wf simprl ffvelcdmd eqeltrrd opelxp sylib simpld
+      tmf simprd wss neg1z 0z 1z 3pm3.2i negex c0ex 1ex tpss mpbi sselid opeq2d
+      tmdecfv0 eqeltrd fveq2d eqtrd jca tmstepfv syl3anc tmdecstep eqtr4d ) BUA
+      HZCIHZAIHZJZCAKLZUCLZMZBUDZHZWQBLZDEMZFMZNZOZOZCAUELZMBUBLLZDGPGUFFUGQZRN
+      EXHXFLUHUIZMZDFSNEAUCLZTQWOKLZTQFRNXKEXLTQZTQXKKLXKUCLXMTQTQUHUHUELZMXEWK
+      WLXFIPUJQHZJDIHZEIHZFPHZJCRXFLZMZWRHZXTBLZXBNZOXGXJNXEWKWLXOWKWLWMXDUKZWK
+      WLWMXDULXEWMXOWKWLWMXDUMZAUNUOUPXEXPXQXRXEXPXQXEXAIIUQZHZXPXQOXEYGFSURZRS
+      USZHZXEXBYFYIUQZHYGYJOXEWTXBYKWNWSXCUTZXEWRYKWQBXEWKWRYKBVAYDBVHUOWNWSXCV
+      BZVCVDXAFYFYIVEVFZVGDEIIVEVFZVGXEXPXQYOVIZXEYIPFYHPHZRPHZSPHZJYIPVJYQYRYS
+      VKVLVMVNYHRSPSVOVPVQVRVSXEYGYJYNVIZVTUPXEYAYCXEXTWQWRXEXSWPCXEWMXSWPNYEAW
+      BUOWAZYMWCXEYBWTXBXEXTWQBUUAWDYLWEWFBCDEXFGFUAWGWHXEXNXIDXEWMXQYJXNXINYEY
+      PYTAEGFWIWHWAWJ $.
+  $}
+
+  ${
+    $d u v $.
+    $( A configuration with a coded tape is in the domain of the step
+       function if and only if the machine has a transition for its state and
+       the scanned symbol read off the code, see ~ tmdecfv0 .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdecstepdm $p |- ( ( D e. TM /\ Q e. NN0 /\ C e. NN0 ) -> ( <. Q , (
+        TMDec ` C ) >. e. dom ( TMStep ` D ) <-> <. Q , ( NC1st ` ( NC2nd ` C )
+        ) >. e. dom D ) ) $=
+      ( ctm wcel cn0 w3a ctmdec cfv cop ctmstep cdm cnc2nd cnc1st cz cmap co wb
+      cc0 syl simp1 simp2 simp3 tmdeccl tmstepdmel syl3anc wceq tmdecfv0 opeq2d
+      eleq1d bitrd ) BDEZCFEZAFEZGZCAHIZJBKILEZCSUPIZJZBLZEZCAMINIZJZUTEUOULUMU
+      PFOPQEZUQVARULUMUNUAULUMUNUBUOUNVDULUMUNUCZAUDTBCUPDUEUFUOUSVCUTUOURVBCUO
+      UNURVBUGVEAUHTUIUJUK $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdeclemsupp :  the second component of a positive
+       integer is smaller than the integer.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemlt $p |- ( N e. NN -> ( NC2nd ` N ) < N ) $=
+      ( cn wcel cfv clt wbr cc0 wceq caddc co cr cn0 syl nn0red adantr readdcld
+      mpbid cle syl2anc c2 cnc2nd wa nnnn0 nc2ndcl simpl nnred nngt0d ltaddposd
+      simpr cnc1st nc1stcl nn0addcld nn0addge2 leadd1d c1 cbc cz bccl ncpairtri
+      2z breqtrrd eqeltrd cncpair ncpairval ncpair1st2nd eqtr3d breqtrd ltletrd
+      a1i letrd eqbrtrd wo elnn0 sylib mpjaodan ) ABCZAUADZBCZVQAEFVQGHZVPVRUBZ
+      VQVQVQIJZAVPVQKCZVRVPVQVPALCZVQLCZAUCZAUDMZNZOZVTVQVQWHWHPZVTAVPVRUEUFZVT
+      GVQEFVQWAEFVTVQVPVRUIUGVTVQVQWHWHUHQVTWAAUJDZVQIJZVQIJZAWIVTWLVQVPWLKCZVR
+      VPWLVPWKVQVPWCWKLCZWEAUKMZWFULZNZOZWHPWJVTVQWLRFZWAWMRFVTWBWOWTWHVPWOVRWP
+      OVQWKUMSVTVQWLVQWHWSWHUNQVPWMARFVRVPWMWLUOIJTUPJZVQIJZARVPWLXARFWMXBRFVPW
+      LWLTUPJZWLIJZXARVPWNXCLCZWLXDRFWRVPWLLCZTUQCZXEWQXGVPUTVITWLURSZWLXCUMSVP
+      XFXAXDHWQWLUSMZVAVPWLXAVQWRVPXAXDKXIVPXCWLVPXCXHNWRPVBWGUNQVPWKVQVCJZXBAV
+      PWOWDXJXBHWPWFWKVQVDSVPWCXJAHWEAVEMVFVGOVJVHVPVSUBZVQGAEVPVSUIXKAVPVSUEUG
+      VKVPWDVRVSVLWFVQVMVNVO $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdeclemsupp :  the second component of a nonnegative
+       integer at most ` ( K + 1 ) ` is at most ` K ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdeclemle $p |- ( ( M e. NN0 /\ K e. NN0 /\ M <_ ( K + 1 ) ) -> (
+        NC2nd ` M ) <_ K ) $=
+      ( cn0 wcel c1 caddc co cle wbr w3a cn cnc2nd cfv cc0 wa clt adantr nn0red
+      syl simpr wceq simp1 nc2ndcl simp2 peano2nn0 tmdeclemlt ltletrd nn0leltp1
+      simp3 wb syl2anc mpbird fveq2d nc2nd0 eqtrdi nn0ge0d elnn0 sylib mpjaodan
+      eqbrtrd wo ) BCDZACDZBAEFGZHIZJZBKDZBLMZAHIZBNUAZVFVGOZVIVHVDPIZVKVHBVDVK
+      VHVKVBVHCDZVFVBVGVBVCVEUBZQZBUCSZRVKBVORVKVDVKVCVDCDVFVCVGVBVCVEUDZQZAUES
+      RVKVGVHBPIVFVGTBUFSVFVEVGVBVCVEUIQUGVKVMVCVIVLUJVPVRVHAUHUKULVFVJOZVHNAHV
+      SVHNLMNVSBNLVFVJTUMUNUOVSAVFVCVJVQQUPUTVFVBVGVJVAVNBUQURUS $.
+  $}
+
+  ${
+    $d u v $.
+    $d j k m n $.
+    $d j k m n I $.
+    $d j k m n N $.
+    $( Lemma for ~ tmdecones :  a coded sequence has finite support, entry `
+       I ` of the sequence coded by ` N ` is ` 0 ` when ` N <_ I ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemsupp $p |- ( ( N e. NN0 /\ I e. NN0 /\ N <_ I ) -> ( N NCNth I
+        ) = 0 ) $=
+      ( vm vn cn0 wcel cle wbr cncnth co cc0 wceq cv wi wral breq2 oveq2 eqeq1d
+      imbi12d ralbidv vj vk w3a simp3 simp2 c1 caddc wa nn0le0eq0 biimpa oveq1d
+      cnc1st cfv 0nn0 tmdeclem0 ax-mp nc1st0 eqtri eqtrdi ex rgen cnc2nd simprl
+      simpll tmdeclemsuc syl2anc simprr tmdeclemle syl3anc simplr nc2ndcl breq1
+      syl oveq1 rspcv mpd eqtrd expr ralrimiva cbvralvw sylib nn0ind simp1 ) BE
+      FZAEFZBAGHZUCZWFBAIJZKLZWDWEWFUDWGCMZAGHZWJAIJZKLZNZCEOZWFWINZWGWEWOWDWEW
+      FUEWJUAMZGHZWJWQIJZKLZNZCEOWJKGHZWJKIJZKLZNZCEOWJUBMZGHZWJXFIJZKLZNZCEOZW
+      JXFUFUGJZGHZWJXLIJZKLZNZCEOZWOUAUBAWQKLZXAXECEXRWRXBWTXDWQKWJGPXRWSXCKWQK
+      WJIQRSTWQXFLZXAXJCEXSWRXGWTXIWQXFWJGPXSWSXHKWQXFWJIQRSTWQXLLZXAXPCEXTWRXM
+      WTXOWQXLWJGPXTWSXNKWQXLWJIQRSTWQALZXAWNCEYAWRWKWTWMWQAWJGPYAWSWLKWQAWJIQR
+      STXECEWJEFZXBXDYBXBUHZXCKKIJZKYCWJKKIYBXBWJKLWJUIUJUKYDKULUMZKKEFYDYELUNK
+      UOUPUQURUSUTVAXFEFZXKXQYFXKUHZDMZXLGHZYHXLIJZKLZNZDEOXQYGYLDEYGYHEFZYIYKY
+      GYMYIUHZUHZYJYHVBUMZXFIJZKYOYMYFYJYQLYGYMYIVCZYFXKYNVDZXFYHVEVFYOYPXFGHZY
+      QKLZYOYMYFYIYTYRYSYGYMYIVGXFYHVHVIYOXKYTUUANZYFXKYNVJYOYPEFZXKUUBNYOYMUUC
+      YRYHVKVMXJUUBCYPEWJYPLZXGYTXIUUAWJYPXFGVLUUDXHYQKWJYPXFIVNRSVOVMVPVPVQVRV
+      SYLXPDCEYHWJLZYIXMYKXOYHWJXLGVLUUEYJXNKYHWJXLIVNRSVTWAUTWBVMWGWDWOWPNWDWE
+      WFWCWNWPCBEWJBLZWKWFWMWIWJBAGVLUUFWLWHKWJBAIVNRSVOVMVPVP $.
+  $}
+
+  ${
+    $d u v w z $.
+    $d w z X $.
+    $d w z Y $.
+    $( Lemma for ~ tmdecones :  the operation of the sequence of codes of
+       ones puts ` 1 ` in front of its first argument.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdeclemonesov $p |- ( ( X e. _V /\ Y e. _V ) -> ( X ( u e. _V , v e.
+        _V |-> ( 1 NCPair u ) ) Y ) = ( 1 NCPair X ) ) $=
+      ( vw vz cv cvv c1 cncpair cmpo wceq oveq1 oveq2 eqeq12d eqeq1d eqidd eqid
+      co ovex ovmpo vtocl2ga ) EGZFGZBAHHIBGZJSZKZSZIUCJSZLCUDUGSZICJSZLCDUGSZU
+      KLEFCDHHUCCLUHUJUIUKUCCUDUGMUCCIJNOUDDLUJULUKUDDCUGNPBAUCUDHHUFUIUGUIUEUC
+      IJNAGUDLUIQUGRIUCJTUAUB $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecones :  the code of no ones is ` 0 ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemones0 $p |- ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) )
+        , ( NN0 X. { 0 } ) ) ` 0 ) = 0 $=
+      ( cc0 cvv c1 cv cncpair co cmpo cn0 csn cxp cseq cfv cz wcel wceq 0z seq1
+      0nn0 ax-mp fvconst2g mp2an eqtri ) CBADDEBFGHIZJCKLZCMNZCUFNZCCOPUGUHQRUE
+      UFCSUACJPZUIUHCQTTJCCJUBUCUD $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecones :  the code of ` ( K + 1 ) ` ones is the pair
+       of ` 1 ` and the code of ` K ` ones.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemonessuc $p |- ( K e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> (
+        1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` ( K + 1 ) ) = ( 1 NCPair ( seq 0
+        ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` K ) )
+        ) $=
+      ( cn0 wcel c1 caddc co cvv cv cncpair cmpo cc0 csn cxp cseq cfv wceq fvex
+      cuz elnn0uz biimpi seqp1 syl tmdeclemonesov mp2an eqtrdi ) CDEZCFGHZBAIIF
+      BJKHLZDMNOZMPZQZCULQZUIUKQZUJHZFUNKHZUHCMTQEZUMUPRUHURCUAUBUJUKMCUCUDUNIE
+      UOIEUPUQRCULSUIUKSABUNUOUEUFUG $.
+  $}
+
+  ${
+    $d j k u v $.
+    $d j k K $.
+    $( Lemma for ~ tmdecones :  the code of ` K ` ones is a nonnegative
+       integer.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemonescl $p |- ( K e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> (
+        1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` K ) e. NN0 ) $=
+      ( vj vk cv cvv c1 cncpair cmpo cn0 cc0 csn cxp cfv wcel wceq fveq2 eleq1d
+      co cseq caddc tmdeclemones0 0nn0 eqeltri wa tmdeclemonessuc 1nn0 ncpaircl
+      adantr mpan adantl eqeltrd ex nn0ind ) DFZBAGGHBFITJKLMNLUAZOZKPLUQOZKPEF
+      ZUQOZKPZUTHUBTZUQOZKPZCUQOZKPDECUPLQURUSKUPLUQRSUPUTQURVAKUPUTUQRSUPVCQUR
+      VDKUPVCUQRSUPCQURVFKUPCUQRSUSLKABUCUDUEUTKPZVBVEVGVBUFVDHVAITZKVGVDVHQVBA
+      BUTUGUJVBVHKPZVGHKPVBVIUHHVAUIUKULUMUNUO $.
+  $}
+
+  ${
+    $d j k m n u v $.
+    $d j k m n I $.
+    $d j k m n N $.
+    $( Lemma for ~ tmdecones :  the entries of the code of ` N ` ones.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemones $p |- ( ( N e. NN0 /\ I e. NN0 ) -> ( ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` N ) NCNth I ) =
+        if ( I e. ( 0 ..^ N ) , 1 , 0 ) ) $=
+      ( vm cn0 wcel c1 cc0 cncnth cfzo cif wceq wral oveq2 ifbid eqeq12d adantr
+      co wa vj vk vn cvv cv cncpair cmpo csn cxp cseq caddc fveq2 oveq1d eleq2d
+      cfv ralbidv tmdeclemones0 oveq1i cle wbr 0nn0 a1i id tmdeclemsupp syl3anc
+      nn0ge0 eqtrid wn noel fzo0 eleq2i mtbir iffalse ax-mp eqtr4di rgen simpll
+      c0 tmdeclemonessuc syl cn cmin tmdeclemonescl simpr tmdeclemconsnn simplr
+      1nn0 wi nnm1nn0 eleq1 rspcv mpd eqtrd clt cr wb nnred 1re nn0red ltsubadd
+      cz w3a elfzo0z df-3an bitri jca biantrurd bitr4id peano2zd 3bitr4d oveq2d
+      nn0zd tmdeclemcons0 syl2anc nn0p1nn lbfzo0 sylibr eleq1d mpbird iftrue wo
+      eqtr4d elnn0 sylib mpjaodan ralrimiva cbvralvw ex nn0ind impcom sylan ) D
+      FGDBAUDUDHBUEUFSUGFIUHUIIUJZUOZEUEZJSZYNIDKSZGZHILZMZEFNZCFGZYMCJSZCYPGZH
+      ILZMZUAUEZYLUOZYNJSZYNIUUFKSZGZHILZMZEFNIYLUOZYNJSZYNIIKSZGZHILZMZEFNUBUE
+      ZYLUOZYNJSZYNIUUSKSZGZHILZMZEFNZUUSHUKSZYLUOZYNJSZYNIUVGKSZGZHILZMZEFNZYT
+      UAUBDUUFIMZUULUUREFUVOUUHUUNUUKUUQUVOUUGUUMYNJUUFIYLULUMUVOUUJUUPHIUVOUUI
+      UUOYNUUFIIKOUNPQUPUUFUUSMZUULUVEEFUVPUUHUVAUUKUVDUVPUUGUUTYNJUUFUUSYLULUM
+      UVPUUJUVCHIUVPUUIUVBYNUUFUUSIKOUNPQUPUUFUVGMZUULUVMEFUVQUUHUVIUUKUVLUVQUU
+      GUVHYNJUUFUVGYLULUMUVQUUJUVKHIUVQUUIUVJYNUUFUVGIKOUNPQUPUUFDMZUULYSEFUVRU
+      UHYOUUKYRUVRUUGYMYNJUUFDYLULUMUVRUUJYQHIUVRUUIYPYNUUFDIKOUNPQUPUUREFYNFGZ
+      UUNIUUQUVSUUNIYNJSZIUUMIYNJABUQURUVSIFGZUVSIYNUSUTUVTIMUWAUVSVAVBUVSVCYNV
+      FYNIVDVEVGUUPVHUUQIMUUPYNVRGYNVIUUOVRYNIVJVKVLUUPHIVMVNVOVPUUSFGZUVFUVNUW
+      BUVFTZUVHUCUEZJSZUWDUVJGZHILZMZUCFNUVNUWCUWHUCFUWCUWDFGZTZUWEHUUTUFSZUWDJ
+      SZUWGUWJUVHUWKUWDJUWJUWBUVHUWKMUWBUVFUWIVQZABUUSVSVTUMUWJUWDWAGZUWLUWGMUW
+      DIMZUWJUWNTZUWLUWDHWBSZUVBGZHILZUWGUWPUWLUUTUWQJSZUWSUWPHFGZUUTFGZUWNUWLU
+      WTMUWJUXAUWNUXAUWJWGVBZRUWJUXBUWNUWJUWBUXBUWMABUUSWCVTZRUWJUWNWDZHUWDUUTW
+      EVEUWPUVFUWTUWSMZUWJUVFUWNUWBUVFUWIWFRUWPUWQFGZUVFUXFWHUWPUWNUXGUXEUWDWIV
+      TZUVEUXFEUWQFYNUWQMZUVAUWTUVDUWSYNUWQUUTJOUXIUVCUWRHIYNUWQUVBWJPQWKVTWLWM
+      UWPUWRUWFHIUWPUWQUUSWNUTZUWDUVGWNUTZUWRUWFUWPUWDWOGHWOGZUUSWOGUXJUXKWPUWP
+      UWDUXEWQUXLUWPWRVBUWPUUSUWJUWBUWNUWMRZWSUWDHUUSWTVEUWPUWRUXGUUSXAGZTZUXJT
+      ZUXJUWRUXGUXNUXJXBUXPUWQUUSXCUXGUXNUXJXDXEUWPUXOUXJUWPUXGUXNUXHUWPUUSUXMX
+      LZXFXGXHUWPUWFUWIUVGXAGZTZUXKTZUXKUWFUWIUXRUXKXBUXTUWDUVGXCUWIUXRUXKXDXEU
+      WPUXSUXKUWPUWIUXRUWJUWIUWNUWCUWIWDZRUWPUUSUXQXIXFXGXHXJPWMUWJUWOTZUWLHUWG
+      UYBUWLUWKIJSZHUYBUWDIUWKJUWJUWOWDZXKUYBUXAUXBUYCHMUWJUXAUWOUXCRUWJUXBUWOU
+      XDRHUUTXMXNWMUYBUWFUWGHMUYBUWFIUVJGZUYBUVGWAGZUYEUYBUWBUYFUWJUWBUWOUWMRUU
+      SXOVTUVGXPXQUYBUWDIUVJUYDXRXSUWFHIXTVTYBUWJUWIUWNUWOYAUYAUWDYCYDYEWMYFUWH
+      UVMUCEFUWDYNMZUWEUVIUWGUVLUWDYNUVHJOUYGUWFUVKHIUWDYNUVJWJPQYGYDYHYIUUAYTU
+      UEYSUUEECFYNCMZYOUUBYRUUDYNCYMJOUYHYQUUCHIYNCYPWJPQWKYJYK $.
+  $}
+
+  ${
+    $d u v $.
+    $d i N $.
+    $d i u $.
+    $d i v $.
+    $( The initial tape of a Turing machine with ` N ` ones, see ~ df-tmfn ,
+       is decoded from the pair of ` 0 ` and the code of ` N ` ones.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecones $p |- ( N e. NN0 -> ( TMDec ` ( 0 NCPair ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { 0 } ) ) ` N ) ) ) = ( i e.
+        ZZ |-> if ( i e. ( 0 ..^ N ) , 1 , 0 ) ) ) $=
+      ( cn0 wcel cc0 c1 co cfv cz wceq a1i syl2anc syl wbr adantr simpr syl3anc
+      wa cvv cncpair cmpo csn cxp cseq ctmdec cmpt cfzo cif 0nn0 tmdeclemonescl
+      cv ncpaircl tmdeclemmpt cle cncnth simpl elnn0z tmdecpairnn0 tmdeclemones
+      sylanbrc eqtrd wn cneg cmin clt zred cr 0re ltnled mpbird jca tmdeclemneg
+      tmdecpairneg nn0ge0d tmdeclemsupp wi elfzole1 iffalse pm2.61dan mpteq2dva
+      mtod eqtr4d ) DEFZGDBAUAUAHBUMUBIUCEGUDUEGUFJZUBIZUGJZCKCUMZWHJZUHZCKWIGD
+      UIIFZHGUJZUHWEWGEFZWHWKLWEGEFZWFEFZWNWOWEUKMABDULZGWFUNNWGCUOOWECKWJWMWEW
+      IKFZTZGWIUPPZWJWMLWSWTTZWJWFWIUQIZWMXAWOWPWIEFZWJXBLWSWOWTWOWSUKMZQWSWPWT
+      WSWEWPWEWRURZWQOZQXAWRWTXCWSWRWTWEWRRZQWSWTRWIUSVBZWFWIGUTSXAWEXCXBWMLWSW
+      EWTXEQXHABWIDVANVCWSWTVDZTZWJGWMXJWJGWIVEHVFIZUQIZGXJWOWPWRWIGVGPZTWJXLLW
+      SWOXIXDQZWSWPXIXFQXJWRXMWSWRXIXGQZXJXMXIWSXIRZXJWIGXJWIXOVHGVIFXJVJMVKVLV
+      MWFWIGVOSXJWOXKEFZGXKUPPXLGLXNXJWRXIXQXOXPWIVNNZXJXKXRVPXKGVQSVCXJWLVDWMG
+      LXJWLWTXPWLWTVRXJWIGDVSMWCWLHGVTOWDWAWBVC $.
+  $}
+
+  ${
+    $d u v $.
+    $d i N $.
+    $( Lemma for ~ tmdecout :  a coded sequence has finitely many entries
+       equal to ` 1 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdeclemfin $p |- ( N e. NN0 -> { i e. NN0 | ( N NCNth i ) = 1 } e. Fin
+        ) $=
+      ( cn0 wcel cv cncnth co c1 wceq crab cc0 cfn wa simpr adantr wn ex nn0red
+      wbr sylibr cfzo wss wi wral cz clt simpl nn0zd simpll simplr tmdeclemsupp
+      w3a cle syl3anc wne 0ne1 a1i eqnetrd neneqd con2d ltnled sylibrd imp 3jca
+      elfzo0z ralrimiva rabss fzofi ssfi mpan syl ) BCDZBAEZFGZHIZACJZKBUAGZUBZ
+      VPLDZVLVOVMVQDZUCZACUDVRVLWAACVLVMCDZMZVOVTWCVOMZWBBUEDZVMBUFSZULVTWDWBWE
+      WFWCWBVOVLWBNZOWCWEVOWCBVLWBUGZUHOWCVOWFWCVOBVMUMSZPWFWCWIVOWCWIVOPWCWIMZ
+      VNHWJVNKHWJVLWBWIVNKIVLWBWIUIVLWBWIUJWCWINVMBUKUNKHUOWJUPUQURUSQUTWCVMBWC
+      VMWGRWCBWHRVAVBVCVDVMBVETQVFVOACVQVGTVQLDVRVSKBVHVQVPVIVJVK $.
+  $}
+
+  ${
+    $d u v $.
+    $( Lemma for ~ tmdecout :  the map from cells left of the head to
+       indices into the left sequence is an involution.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdeclemngng $p |- ( X e. CC -> ( -u ( -u X - 1 ) - 1 ) = X ) $=
+      ( cc wcel cneg c1 cmin co caddc wceq negcl negsubdi2 syl2anc subneg eqtrd
+      1cnd id oveq1d pncan2 ) ABCZADZEFGDZEFGEAHGZEFGZASUAUBEFSUAETFGZUBSTBCEBC
+      ZUAUDIAJSOZTEKLSUESUDUBIUFSPZEAMLNQSUESUCAIUFUGEARLN $.
+  $}
+
+  ${
+    $d u v $.
+    $d i j k n C $.
+    $d i j k n $.
+    $( Lemma for ~ tmdecout :  the cells left of the head with a ` 1 `
+       correspond to the entries ` 1 ` of the left sequence.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmdeclemnl $p |- ( C e. NN0 -> ( { i e. ZZ | ( -. 0 <_ i /\ ( ( NC1st `
+        C ) NCNth ( -u i - 1 ) ) = 1 ) } e. Fin /\ ( # ` { i e. ZZ | ( -. 0 <_
+        i /\ ( ( NC1st ` C ) NCNth ( -u i - 1 ) ) = 1 ) } ) = ( # ` { k e. NN0
+        | ( ( NC1st ` C ) NCNth k ) = 1 } ) ) ) $=
+      ( cn0 wcel cc0 cv cle wbr cneg c1 cmin co cncnth wceq wa cfn eqeq1d syl
+      cz vn vj wn cnc1st crab chash oveq2 cbvrabv nc1stcl tmdeclemfin eqeltrrid
+      cfv cen wb cmpt wf1o eqid simpr breq2 notbid negeqd oveq1d oveq2d anbi12d
+      id elrab sylib simpld tmdeclemneg syl2anc sylanbrc nn0zd znegcld peano2zm
+      simprd clt nn0red renegcld cr 0re a1i ltm1d nn0ge0d le0neg2 mpbid ltletrd
+      zred ltnled cc nn0cnd tmdeclemngng jca simprr elrabi adantr eqcomd simprl
+      eqtrd ex zcnd impbid f1o2d cvv zex rabex f1oeng mpan enfi mpbird hashen )
+      ADEZFBGZHIZUCZAUDULZXLJZKLMZNMZKOZPZBTUEZQEZYAUFULXOCGZNMZKOZCDUEZUFULOZX
+      KYBYFQEZXKYFXOXLNMZKOZBDUEZQYJYEBCDXLYCOYIYDKXLYCXONUGRUHXKXODEYKQEAUIBXO
+      UJSUKZXKYAYFUMIZYBYHUNXKYAYFUAYAUAGZJZKLMZUOZUPZYMXKUAUBYAYFYPUBGZJZKLMZY
+      QYQUQXKYNYAEZPZYPDEZXOYPNMZKOZYPYFEUUCYNTEZFYNHIZUCZUUDUUCUUGUUIUUFPZUUCU
+      UBUUGUUJPXKUUBURXTUUJBYNTXLYNOZXNUUIXSUUFUUKXMUUHXLYNFHUSUTUUKXRUUEKUUKXQ
+      YPXONUUKXPYOKLUUKXLYNUUKVEVAVBVCRVDVFVGZVHUUCUUIUUFUUCUUGUUJUULVOZVHYNVIV
+      JUUCUUIUUFUUMVOYEUUFCYPDYCYPOYDUUEKYCYPXONUGRVFVKXKYSYFEZPZUUATEZFUUAHIZU
+      CZXOUUAJZKLMZNMZKOZPZUUAYAEUUOYTTEUUPUUOYSUUOYSUUOYSDEZXOYSNMZKOZUUOUUNUV
+      DUVFPXKUUNURYEUVFCYSDYCYSOYDUVEKYCYSXONUGRVFVGZVHZVLVMYTVNSZUUOUURUVBUUOU
+      UAFVPIUURUUOUUAYTFUUOUUAUVIWGZUUOYSUUOYSUVHVQZVRZFVSEUUOVTWAZUUOYTUVLWBUU
+      OFYSHIZYTFHIZUUOYSUVHWCUUOYSVSEUVNUVOUNUVKYSWDSWEWFUUOUUAFUVJUVMWHWEUUOUV
+      AUVEKUUOUUTYSXONUUOYSWIEZUUTYSOZUUOYSUVHWJYSWKZSVCUUOUVDUVFUVGVOWRWLXTUVC
+      BUUATXLUUAOZXNUURXSUVBUVSXMUUQXLUUAFHUSUTUVSXRUVAKUVSXQUUTXONUVSXPUUSKLUV
+      SXLUUAUVSVEVAVBVCRVDVFVKXKUUBUUNPPZYNUUAOZYSYPOZUVTUWAUWBUVTUWAPZYPYSUWCY
+      PUUTYSUWCYOUUSKLUWCYNUUAUVTUWAURVAVBUWCUVPUVQUVTUVPUWAUVTYSUVTUUNUVDXKUUB
+      UUNWMYECYSDWNSWJWOUVRSWRWPWSUVTUWBUWAUVTUWBPZUUAYNUWDUUAYPJZKLMZYNUWDYTUW
+      EKLUWDYSYPUVTUWBURVAVBUWDYNWIEZUWFYNOUVTUWGUWBUVTYNUVTUUBUUGXKUUBUUNWQXTB
+      YNTWNSWTWOYNWKSWRWPWSXAXBYAXCEYRYMXTBTXDXEYAYFXCYQXFXGSZYAYFXHSXIZXKYGYMU
+      WHXKYBYHYGYMUNUWIYLYAYFXJVJXIWL $.
+  $}
+
+  ${
+    $d u v $.
+    $d i k C $.
+    $d i k $.
+    $( The number of ones on the tape decoded from ` C ` , the output of a
+       Turing machine in ~ df-tmfn , is the number of entries ` 1 ` of the left
+       sequence plus the number of entries ` 1 ` of the right sequence.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmdecout $p |- ( C e. NN0 -> ( # ` ( `' ( TMDec ` C ) " { 1 } ) ) = ( (
+        # ` { i e. NN0 | ( ( NC1st ` C ) NCNth i ) = 1 } ) + ( # ` { i e. NN0 |
+        ( ( NC2nd ` C ) NCNth i ) = 1 } ) ) ) $=
+      ( vk cn0 wcel cfv c1 chash cncnth co wceq crab caddc wa cz eqcom c0 eqtrd
+      cfn syl ctmdec ccnv csn cima cnc2nd cv cnc1st cc0 cle wbr wn cneg cun cif
+      cmin cmpt tmdecval cnveqd imaeq1d eqid mptpreima wo 1ex elsn2 eqif 3bitri
+      anbi2i orbi12i bitri rabbii unrab eqtr4i eqtri eqtrdi fveq2d elnn0z anass
+      anbi1i bitr2i rabbia2 nc2ndcl tmdeclemfin eqeltrid tmdeclemnl simpld wral
+      cin inrab simpll simprl pm2.65i rgenw rabeq0 hashun syl3anc fveq2i simprd
+      mpbir oveq2 eqeq1d cbvrabv eqtr4di oveq12d hashcl nn0cnd nc1stcl addcomd
+      a1i ) ADEZAUAFZUBZGUCZUDZHFZAUEFZBUFZIJZGKZBDLZHFZAUGFZXPIJZGKZBDLZHFZMJZ
+      YEXTMJXIXNUHXPUIUJZXRNZBOLZHFZYGUKZYAXPULGUOJIJZGKZNZBOLZHFZMJZYFXIXNYIYO
+      UMZHFZYQXIXMYRHXIXMBOYGXQYLUNZUPZUBZXLUDZYRXIXKUUBXLXIXJUUAABUQURUSUUCYTX
+      LEZBOLZYRBOYTXLUUAUUAUTVAUUEYHYNVBZBOLYRUUDUUFBOUUDYGGXQKZNZYKGYLKZNZVBZU
+      UFUUDYTGKGYTKUUKYTGVCVDYTGPYGGXQYLVEVFUUHYHUUJYNUUGXRYGGXQPVGUUIYMYKGYLPV
+      GVHVIVJYHYNBOVKVLVMVNVOXIYISEYOSEZYIYOWGZQKZYSYQKXIYIXSSYHXRBODXPDEZXRNXP
+      OEZYGNZXRNUUPYHNUUOUUQXRXPVPVRUUPYGXRVQVSVTZXIXODEXSSEZAWABXOWBTZWCXIUULY
+      PYACUFZIJZGKZCDLZHFZKZABCWDZWEUUNXIUUMYHYNNZBOLZQYHYNBOWHUVIQKUVHUKZBOWFU
+      VJBOUVHYGYGXRYNWIYHYKYMWJWKWLUVHBOWMWRVMXHYIYOWNWORXIYJXTYPYEMYJXTKXIYIXS
+      HUURWPXHXIYPUVEYEXIUULUVFUVGWQYDUVDHYCUVCBCDXPUVAKYBUVBGXPUVAYAIWSWTXAWPX
+      BXCRXIXTYEXIXTXIUUSXTDEUUTXSXDTXEXIYEXIYDSEZYEDEXIYADEUVKAXFBYAWBTYDXDTXE
+      XGR $.
+  $}
+
 
 $( Begin $[ set-guidesetc.mm $] $)
 $(

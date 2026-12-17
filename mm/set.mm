@@ -282525,6 +282525,99 @@ $)
   $}
 
   ${
+    gsumrevinv.b $e |- B = ( Base ` G ) $.
+    gsumrevinv.i $e |- I = ( invg ` G ) $.
+    $( In a group, the sum of a reversed word is the inverse of the sum of
+       the word of inverses.  Compare ~ gsumwinv and ~ gsumwrev .  Ported from
+       theorem "List.prod__reverse__noncomm" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumrevinv $p |- ( ( G e. Grp /\ W e. Word B ) -> ( G gsum ( reverse `
+        W ) ) = ( I ` ( G gsum ( I o. W ) ) ) ) $=
+      ( cgrp wcel ccom cgsu co cfv creverse wceq wf syl2anc coeq1d eqtr3d eqtrd
+      syl cword simpl simpr grpinvf wrdco gsumwinv coass a1i cid cres grpinvcnv
+      wa ccnv wf1o grpinvf1o f1ococnv1 cc0 chash cfzo wrdf fveq2d oveq2d eqcomd
+      fcoi2 ) BGHZDAUAZHZULZBCDIZJKCLZBDMLZJKZVHVJBCVIIZMLZJKZVLVHVEVIVFHZVJVON
+      VEVGUBZVHVGAACOZVPVEVGUCZVHVEVRVQABCEFUDTAACDUEPABCVIEFUFPVHVNVKBJVHVMDMV
+      HCCIZDIZVMDWAVMNVHCCDUGUHVHWAUIAUJZDIZDVHVTWBDVHCUMZCIZVTWBVHWDCCVHVEWDCN
+      VQABCEFUKTQVHAACUNWEWBNVHABCEFVQUOAACUPTRQVHUQDURLUSKZADOZWCDNVHVGWGVSADU
+      TTWFADVDTSRVAVBSVC $.
+  $}
+
+  ${
+    gsumswrdp1.b $e |- B = ( Base ` G ) $.
+    gsumswrdp1.p $e |- .+ = ( +g ` G ) $.
+    gsumswrdp1.i $e |- I = ( invg ` G ) $.
+    $( In a group, the sum of the suffix of a word starting after position `
+       N ` is the inverse of the symbol at ` N ` plus the sum of the suffix
+       starting at ` N ` .  Compare ~ gsumpfxp1 and ~ s1cctswrd .  Ported from
+       theorem "List.prod__drop__succ" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumswrdp1 $p |- ( ( G e. Grp /\ W e. Word B /\ N e. ( 0 ..^ ( # ` W )
+        ) ) -> ( G gsum ( W substr <. ( N + 1 ) , ( # ` W ) >. ) ) = ( ( I ` (
+        W ` N ) ) .+ ( G gsum ( W substr <. N , ( # ` W ) >. ) ) ) ) $=
+      ( wcel cfv co cop csubstr cgsu wceq syl2anc syl swrdcl syl3anc cgrp cword
+      cc0 chash cfzo w3a c1 caddc simp1 simp2 simp3 wrdsymbcl grpmnd grpasscan1
+      cmnd gsumwcl cconcat s1cctswrd oveq2d s1cl gsumccat eqtr3d gsumws1 oveq1d
+      cs1 eqtrd wb grpinvcl grpcl grplcan syl13anc mpbid eqcomd ) CUAJZFAUBZJZE
+      UCFUDKZUELJZUFZEFKZDKZCFEVQMNLZOLZBLZCFEUGUHLZVQMNLZOLZVSVTWDBLZVTWGBLZPZ
+      WDWGPZVSWHWCWIVSVNVTAJZWCAJZWHWCPVNVPVRUIZVSVPVRWLVNVPVRUJZVNVPVRUKZEAFUL
+      QZVSCUOJZWBVOJZWMVSVNWRWNCUMRZVSVPWSWOAFEVQSRACWBGUPQZABCDVTWCGHIUNTVSWCC
+      VTVEZOLZWGBLZWIVSCXBWFUQLZOLZWCXDVSXEWBCOVSVPVRXEWBPWOWPEAFURQUSVSWRXBVOJ
+      ZWFVOJZXFXDPWTVSWLXGWQVTAUTRVSVPXHWOAFWEVQSRZABCXBWFGHVATVBVSXCVTWGBVSWLX
+      CVTPWQAVTCGVCRVDVFVFVSVNWDAJZWGAJZWLWJWKVGWNVSVNWAAJZWMXJWNVSVNWLXLWNWQAC
+      DVTGIVHQXAABCWAWCGHVITVSWRXHXKWTXIACWFGUPQWQABCWDWGVTGHVJVKVLVM $.
+  $}
+
+  ${
+    $d i n B $.
+    $d i n G $.
+    $d i n U $.
+    $d i n W $.
+    $d i n .+ $.
+    gsumpfxeqwrd.b $e |- B = ( Base ` G ) $.
+    gsumpfxeqwrd.p $e |- .+ = ( +g ` G ) $.
+    $( Two words of the same length over a group whose prefixes of every
+       length have equal sums are equal.  Mathlib states this for left
+       cancellative monoids.  Compare ~ gsumpfxp1 and ~ eqwrd .  Ported from
+       theorem "List.eq__of__prod__take__eq" in Lean's Mathlib
+       (Mathlib.Algebra.BigOperators.Group.List.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    gsumpfxeqwrd $p |- ( ( G e. Grp /\ W e. Word B /\ U e. Word B ) -> ( (
+        ( # ` W ) = ( # ` U ) /\ A. n e. ( 0 ... ( # ` W ) ) ( G gsum ( W
+        prefix n ) ) = ( G gsum ( U prefix n ) ) ) -> W = U ) ) $=
+      ( vi wcel cfv wceq cpfx co cgsu cc0 wa oveq2 oveq2d syl cgrp cword w3a cv
+      chash wral cfzo simprl eqeq12d simplrr simpr elfzofz rspcdva oveq1d caddc
+      cfz cmnd simpll1 grpmnd simpll2 gsumpfxp1 syl3anc fzofzp1 simpll3 simplrl
+      c1 eqtr3d eleqtrd eqtrd wb wrdsymbcl syl2anc pfxcl gsumwcl syl13anc mpbid
+      grplcan ralrimiva jca simpl2 simpl3 eqwrd mpbird ex ) EUAJZFAUBZJZCWFJZUC
+      ZFUEKZCUEKZLZEFDUDZMNZONZECWMMNZONZLZDPWJUPNZUFZQZFCLZWIXAQZXBWLIUDZFKZXD
+      CKZLZIPWJUGNZUFZQZXCWLXIWIWLWTUHXCXGIXHXCXDXHJZQZECXDMNZONZXEBNZXNXFBNZLZ
+      XGXLEFXDMNZONZXEBNZXOXPXLXSXNXEBXLWRXSXNLDWSXDWMXDLZWOXSWQXNYAWNXREOWMXDF
+      MRSYAWPXMEOWMXDCMRSUIWIWLWTXKUJZXLXKXDWSJXCXKUKZXDPWJULTUMUNXLXTECXDVFUON
+      ZMNZONZXPXLEFYDMNZONZXTYFXLEUQJZWGXKYHXTLXLWEYIWEWGWHXAXKURZEUSTZWEWGWHXA
+      XKUTZYCABEXDFGHVAVBXLWRYHYFLDWSYDWMYDLZWOYHWQYFYMWNYGEOWMYDFMRSYMWPYEEOWM
+      YDCMRSUIYBXLXKYDWSJYCPWJXDVCTUMVGXLYIWHXDPWKUGNZJZYFXPLYKWEWGWHXAXKVDZXLX
+      DXHYNYCXLWJWKPUGWIWLWTXKVESVHZABEXDCGHVAVBVIVGXLWEXEAJZXFAJZXNAJZXQXGVJYJ
+      XLWGXKYRYLYCXDAFVKVLXLWHYOYSYPYQXDACVKVLXLYIXMWFJZYTYKXLWHUUAYPACXDVMTAEX
+      MGVNVLABEXEXFXNGHVQVOVPVRVSXCWGWHXBXJVJWEWGWHXAVTWEWGWHXAWAAAFICWBVLWCWD
+      $.
+  $}
+
+  ${
     $d k l A $.  $d l B $.  $d l G $.  $d l X $.
     gsumconstf.k $e |- F/_ k X $.
     gsumconstf.b $e |- B = ( Base ` G ) $.

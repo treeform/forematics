@@ -408215,6 +408215,196 @@ $)
   $}
 
   ${
+    cphneg1.h $e |- ., = ( .i ` W ) $.
+    cphneg1.v $e |- V = ( Base ` W ) $.
+    cphneg1.i $e |- M = ( invg ` W ) $.
+    $( The inner product with a negated left argument is the negative of the
+       inner product.  Compare ~ cphsubdir .  Ported from theorem
+       "inner__neg__left" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cphneg1 $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( ( M ` A ) .,
+        B ) = -u ( A ., B ) ) $=
+      ( wcel w3a cfv co cc0 cmin wceq syl eqid syl2anc oveq1d ccph cneg c0g csg
+      cgrp clmod simp1 cphlmod lmodgrp simp2 grpinvval2 lmod0vcl 3jca cphsubdir
+      simp3 cphip0l 3eqtrd df-neg eqtr4di ) FUAJZAEJZBEJZKZADLZBCMZNABCMZOMZVFU
+      BVCVEFUCLZAFUDLZMZBCMZVHBCMZVFOMZVGVCVDVJBCVCFUEJZVAVDVJPVCFUFJZVNVCUTVOU
+      TVAVBUGZFUHQZFUIQUTVAVBUJZEFVIDAVHHVIRZIVHRZUKSTVCUTVHEJZVAVBKVKVMPVPVCWA
+      VAVBVCVOWAVQEFVHHVTULQVRUTVAVBUOZUMVHABCVIEFGHVSUNSVCVLNVFOVCUTVBVLNPVPWB
+      BCEFVHGHVTUPSTUQVFURUS $.
+  $}
+
+  ${
+    cphneg2.h $e |- ., = ( .i ` W ) $.
+    cphneg2.v $e |- V = ( Base ` W ) $.
+    cphneg2.i $e |- M = ( invg ` W ) $.
+    $( The inner product with a negated right argument is the negative of
+       the inner product.  Compare ~ cphsubdi .  Ported from theorem
+       "inner__neg__right" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cphneg2 $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( A ., ( M ` B
+        ) ) = -u ( A ., B ) ) $=
+      ( ccph wcel w3a cfv co cc0 cmin wceq syl eqid syl2anc cneg c0g cgrp clmod
+      csg simp1 cphlmod lmodgrp simp3 grpinvval2 oveq2d simp2 lmod0vcl cphsubdi
+      3jca cphip0r oveq1d 3eqtrd df-neg eqtr4di ) FJKZAEKZBEKZLZABDMZCNZOABCNZP
+      NZVGUAVDVFAFUBMZBFUEMZNZCNZAVICNZVGPNZVHVDVEVKACVDFUCKZVCVEVKQVDFUDKZVOVD
+      VAVPVAVBVCUFZFUGRZFUHRVAVBVCUIZEFVJDBVIHVJSZIVISZUJTUKVDVAVBVIEKZVCLVLVNQ
+      VQVDVBWBVCVAVBVCULZVDVPWBVREFVIHWAUMRVSUOAVIBCVJEFGHVTUNTVDVMOVGPVDVAVBVM
+      OQVQWCACEFVIGHWAUPTUQURVGUSUT $.
+  $}
+
+  ${
+    ipgt0.v $e |- V = ( Base ` W ) $.
+    ipgt0.h $e |- ., = ( .i ` W ) $.
+    ipgt0.z $e |- .0. = ( 0g ` W ) $.
+    $( The inner product of a vector with itself is positive iff the vector
+       is nonzero.  Mathlib takes the real part, which is not needed here by ~
+       reipcl .  Ported from theorem "re__inner__self__pos" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ipgt0 $p |- ( ( W e. CPreHil /\ A e. V ) -> ( 0 < ( A ., A ) <-> A =/=
+        .0. ) ) $=
+      ( ccph wcel wa co cc0 wne clt wbr cr cle wb reipcl ipge0 syl2anc cphipeq0
+      ne0gt0 necon3bid bitr3d ) DIJACJKZAABLZMNZMUHOPZAENUGUHQJMUHRPUIUJSABCDFG
+      TABCDFGUAUHUDUBUGUHMAEABCDEGFHUCUEUF $.
+  $}
+
+  ${
+    reipcau.v $e |- V = ( Base ` W ) $.
+    reipcau.h $e |- ., = ( .i ` W ) $.
+    reipcau.n $e |- N = ( norm ` W ) $.
+    $( The real part of an inner product is at most the product of the
+       norms.  Compare ~ ipcau .  Ported from theorem "re__inner__le__norm" in
+       Lean's Mathlib (Mathlib.Analysis.InnerProductSpace.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    reipcau $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( Re ` ( A ., B
+        ) ) <_ ( ( N ` A ) x. ( N ` B ) ) ) $=
+      ( ccph wcel w3a co cre cfv cabs cr syl nmcl syl2anc cmul recld cngp simp1
+      cphipcl abscld cphngp simp2 simp3 remulcld cc cle wbr releabs ipcau letrd
+      ) FJKZAEKZBEKZLZABCMZNOZVAPOZADOZBDOZUAMUTVAABCEFGHUEZUBUTVAVFUFUTVDVEUTF
+      UCKZURVDQKUTUQVGUQURUSUDFUGRZUQURUSUHAFDEGISTUTVGUSVEQKVHUQURUSUIBFDEGIST
+      UJUTVAUKKVBVCULUMVFVAUNRCDEFABGHIUOUP $.
+  $}
+
+  ${
+    reipcom.h $e |- ., = ( .i ` W ) $.
+    reipcom.v $e |- V = ( Base ` W ) $.
+    $( The real part of an inner product does not depend on the order of the
+       arguments.  Compare ~ cphipcj .  Ported from theorem "inner__re__symm"
+       in Lean's Mathlib (Mathlib.Analysis.InnerProductSpace.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    reipcom $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( Re ` ( A ., B
+        ) ) = ( Re ` ( B ., A ) ) ) $=
+      ( ccph wcel w3a co ccj cfv cre cc wceq cphipcl recj syl cphipcj fveq2d
+      eqtr3d ) EHIADIBDIJZABCKZLMZNMZUDNMZBACKZNMUCUDOIUFUGPABCDEGFQUDRSUCUEUHN
+      ABCDEFGTUAUB $.
+  $}
+
+  ${
+    nmaddsq.v $e |- V = ( Base ` W ) $.
+    nmaddsq.h $e |- ., = ( .i ` W ) $.
+    nmaddsq.p $e |- .+ = ( +g ` W ) $.
+    nmaddsq.n $e |- N = ( norm ` W ) $.
+    $( Expansion of the square of the norm of a sum.  Compare ~ nmpar and ~
+       cphpyth .  Ported from theorem "norm__add__sq" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmaddsq $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( ( N ` ( A .+
+        B ) ) ^ 2 ) = ( ( ( ( N ` A ) ^ 2 ) + ( 2 x. ( Re ` ( A ., B ) ) ) ) +
+        ( ( N ` B ) ^ 2 ) ) ) $=
+      ( wcel co cfv c2 caddc wceq syl3anc cc cphipcl ccph cexp cmul simp1 clmod
+      w3a cre cphlmod syl simp2 simp3 lmodvacl nmsq cph2di addcld add32d 3eqtrd
+      syl2anc eqcomd ccj cphipcj oveq2d addcj eqtr3d oveq12d eqtrd ) GUALZAFLZB
+      FLZUFZABCMZENOUBMZAADMZABDMZBADMZPMZPMZBBDMZPMZAENOUBMZOVNUGNUCMZPMZBENOU
+      BMZPMVJVLVKVKDMZVMVRPMVPPMVSVJVGVKFLZVLWDQVGVHVIUDZVJGUELZVHVIWEVJVGWGWFG
+      UHUIVGVHVIUJZVGVHVIUKZCFGABHJULRVKDEFGHIKUMURVJABABCDFGIHJWFWHWIWHWIUNVJV
+      MVRVPVJVGVHVHVMSLWFWHWHAADFGHITRVJVGVIVIVRSLWFWIWIBBDFGHITRVJVNVOABDFGHIT
+      ZVJVGVIVHVOSLWFWIWHBADFGHITRUOUPUQVJVQWBVRWCPVJVMVTVPWAPVJVTVMVJVGVHVTVMQ
+      WFWHADEFGHIKUMURUSVJVNVNUTNZPMZVPWAVJWKVOVNPABDFGIHVAVBVJVNSLWLWAQWJVNVCU
+      IVDVEVJWCVRVJVGVIWCVRQWFWIBDEFGHIKUMURUSVEVF $.
+  $}
+
+  ${
+    nmsubsq.v $e |- V = ( Base ` W ) $.
+    nmsubsq.h $e |- ., = ( .i ` W ) $.
+    nmsubsq.m $e |- .- = ( -g ` W ) $.
+    nmsubsq.n $e |- N = ( norm ` W ) $.
+    $( Expansion of the square of the norm of a difference.  Compare ~
+       nmaddsq .  Ported from theorem "norm__sub__sq" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    nmsubsq $p |- ( ( W e. CPreHil /\ A e. V /\ B e. V ) -> ( ( N ` ( A .-
+        B ) ) ^ 2 ) = ( ( ( ( N ` A ) ^ 2 ) - ( 2 x. ( Re ` ( A ., B ) ) ) ) +
+        ( ( N ` B ) ^ 2 ) ) ) $=
+      ( wcel co cfv c2 caddc cmin wceq syl3anc cc ccph w3a cexp cre simp1 clmod
+      cmul cphlmod simp2 simp3 lmodvsubcl nmsq syl2anc cph2subdi cphipcl addcld
+      syl addsubd 3eqtrd eqcomd ccj cphipcj oveq2d addcj eqtr3d oveq12d eqtrd )
+      GUALZAFLZBFLZUBZABDMZENOUCMZAACMZABCMZBACMZPMZQMZBBCMZPMZAENOUCMZOVOUDNUG
+      MZQMZBENOUCMZPMVKVMVLVLCMZVNVSPMVQQMVTVKVHVLFLZVMWERVHVIVJUEZVKGUFLZVIVJW
+      FVKVHWHWGGUHUQVHVIVJUIZVHVIVJUJZDFGABHJUKSVLCEFGHIKULUMVKABABCDFGIHJWGWIW
+      JWIWJUNVKVNVSVQVKVHVIVIVNTLWGWIWIAACFGHIUOSVKVHVJVJVSTLWGWJWJBBCFGHIUOSVK
+      VOVPABCFGHIUOZVKVHVJVIVPTLWGWJWIBACFGHIUOSUPURUSVKVRWCVSWDPVKVNWAVQWBQVKW
+      AVNVKVHVIWAVNRWGWIACEFGHIKULUMUTVKVOVOVANZPMZVQWBVKWLVPVOPABCFGIHVBVCVKVO
+      TLWMWBRWKVOVDUQVEVFVKWDVSVKVHVJWDVSRWGWJBCEFGHIKULUMUTVFVG $.
+  $}
+
+  ${
+    cphpyth2.v $e |- V = ( Base ` W ) $.
+    cphpyth2.h $e |- ., = ( .i ` W ) $.
+    cphpyth2.m $e |- .- = ( -g ` W ) $.
+    cphpyth2.n $e |- N = ( norm ` W ) $.
+    cphpyth2.w $e |- ( ph -> W e. CPreHil ) $.
+    cphpyth2.a $e |- ( ph -> A e. V ) $.
+    cphpyth2.b $e |- ( ph -> B e. V ) $.
+    $( The Pythagorean theorem for the difference of two orthogonal vectors.
+       Mathlib has it for real inner product spaces as
+       norm__sub__sq__eq__norm__sq__add__norm__sq__real .  Compare ~ cphpyth .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cphpyth2 $p |- ( ( ph /\ ( A ., B ) = 0 ) -> ( ( N ` ( A .- B ) ) ^ 2 )
+        = ( ( ( N ` A ) ^ 2 ) + ( ( N ` B ) ^ 2 ) ) ) $=
+      ( co cc0 cfv c2 wcel wceq wa cexp cre cmul cmin caddc ccph nmsubsq adantr
+      syl3anc simpr fveq2d re0 eqtrdi oveq2d 2t0e0 nmsq syl2anc cphipcl eqeltrd
+      cc subid1d eqtrd oveq1d ) ABCDPZQUAZUBZBCEPFRSUCPZBFRSUCPZSVFUDRZUEPZUFPZ
+      CFRSUCPZUGPZVJVNUGPAVIVOUAZVGAHUHTZBGTZCGTVPMNOBCDEFGHIJKLUIUKUJVHVMVJVNU
+      GVHVMVJQUFPVJVHVLQVJUFVHVLSQUEPQVHVKQSUEVHVKQUDRQVHVFQUDAVGULUMUNUOUPUQUO
+      UPVHVJAVJVBTVGAVJBBDPZVBAVQVRVJVSUAMNBDFGHIJLURUSAVQVRVRVSVBTMNNBBDGHIJUT
+      UKVAUJVCVDVEVD $.
+  $}
+
+  ${
     $d k N $.  $d k A $.  $d k B $.  $d k X $.
     cphipfval.x $e |- X = ( Base ` W ) $.
     cphipfval.p $e |- .+ = ( +g ` W ) $.

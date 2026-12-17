@@ -573227,6 +573227,555 @@ $)
       x ) ) ) ) ) ) $.
   $}
 
+  ${
+    $d g x $.
+    $( The function the shift ~ df-tbsh of bound variables in a term is a
+       function on ` NN0 ` .  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tbshfn $p |- TBSh Fn NN0 $=
+      ( vx vg ctbsh cvv cv cctag cfv cc0 ccarg c1 caddc co cbvar c4 ccfst ccsnd
+      wceq cpln c5 cif cmun cmpo df-tbsh nn0frecs1 ) CABDDAEZFGZHQUEIGJKLMGUFNQ
+      UEOGBEZGZUEPGUGGZRLUFSQUHUIUALUETTTUBABUCUD $.
+  $}
+
+  ${
+    $d g x $.
+    $d g N $.
+    $d x N $.
+    $( The value of the shift ~ df-tbsh of bound variables at a code ` N ` ,
+       unfolded from its definition ~ df-tbsh with ~ nn0frecsval .  This is
+       set.mm infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tbshval $p |- ( N e. NN0 -> ( TBSh ` N ) = if ( ( CTag ` N ) = 0 , (
+        BVar ` ( ( CArg ` N ) + 1 ) ) , if ( ( CTag ` N ) = 4 , ( ( ( TBSh |` (
+        0 ..^ N ) ) ` ( CFst ` N ) ) +n ( ( TBSh |` ( 0 ..^ N ) ) ` ( CSnd ` N
+        ) ) ) , if ( ( CTag ` N ) = 5 , ( ( ( TBSh |` ( 0 ..^ N ) ) ` ( CFst `
+        N ) ) .n ( ( TBSh |` ( 0 ..^ N ) ) ` ( CSnd ` N ) ) ) , N ) ) ) ) $=
+      ( vx vg cctag cfv cc0 wceq ccarg c1 caddc co cbvar c4 cpln c5 cmun fveq2d
+      cif cvv eqidd wcel ccfst ctbsh cfzo cres ccsnd fvexd ovexd id elexd ifexd
+      cn0 cv df-tbsh wa simpl eqeq12d oveq12d simpr ifbieq12d nn0frecsval mpdan
+      fveq12d ) AULUAZADEZFGZAHEZIJKZLEZVEMGZAUBEZUCFAUDKUEZEZAUFEZVLEZNKZVEOGZ
+      VMVOPKZARZRZRZSUAAUCEWAGVDVFVIVTSSVDVHLUGVDVJVPVSSSVDVMVONUHVDVQVRASSVDVM
+      VOPUHVDAULVDUIUJUKUKUKBBUMZDEZFGZWBHEZIJKZLEZWCMGZWBUBEZCUMZEZWBUFEZWJEZN
+      KZWCOGZWKWMPKZWBRZRZRWACUCASBCUNWBAGZWJVLGZUOZWDVFWGWRVIVTXAWCVEFFXAWBADW
+      SWTUPZQZXAFTUQXAWFVHLXAWEVGIIJXAWBAHXBQXAITURQXAWHVJWNWQVPVSXAWCVEMMXCXAM
+      TUQXAWKVMWMVONXAWIVKWJVLWSWTUSZXAWBAUBXBQVCZXAWLVNWJVLXDXAWBAUFXBQVCZURXA
+      WOVQWPWBVRAXAWCVEOOXCXAOTUQXAWKVMWMVOPXEXFURXBUTUTUTVAVB $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tbsh of bound variables at a bound
+       variable, see ~ tbshval .  This is set.mm infrastructure for codes of
+       terms, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tbshbvar $p |- ( A e. NN0 -> ( TBSh ` ( BVar ` A ) ) = ( BVar ` ( A + 1
+        ) ) ) $=
+      ( cn0 wcel cbvar cfv ctbsh ccarg c1 caddc co cctag cc0 wceq c4 ccfst cfzo
+      cres cif syl eqtrd ccsnd cpln c5 cmun tbshval tcbvartag iftrued tcbvararg
+      id tcbvarcl eqidd oveq12d fveq2d ) ABCZADEZFEZUOGEZHIJZDEZAHIJZDEUNUPUOKE
+      ZLMZUSVANMUOOEFLUOPJQZEZUOUAEVCEZUBJVAUCMVDVEUDJUORRZRZUSUNUOBCZUPVGMUNUN
+      VHUNUIZAUJSUOUESUNVBUSVFUNUNVBVIAUFSUGTUNURUTDUNUQAHHIUNUNUQAMVIAUHSUNHUK
+      ULUMT $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tbsh of bound variables at a free
+       variable, see ~ tbshval .  This is set.mm infrastructure for codes of
+       terms, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tbshfvar $p |- ( A e. NN0 -> ( TBSh ` ( FVar ` A ) ) = ( FVar ` A ) )
+        $=
+      ( cn0 wcel cfv ctbsh cc0 wceq c1 co cif syl wne ltneii a1i eqnetrd neneqd
+      c4 c5 iffalsed eqtrd cfvar cctag ccarg caddc cbvar cfzo cres cpln cmun id
+      ccfst ccsnd tcfvarcl tbshval tcfvartag 0re 0lt1 necomi 1re 1lt4 1lt5 ) AB
+      CZAUADZEDZVCUBDZFGZVCUCDHUDIUEDZVEQGZVCUKDEFVCUFIUGZDZVCULDVIDZUHIZVERGZV
+      JVKUIIZVCJZJZJZVCVBVCBCZVDVQGVBVBVRVBUJZAUMKVCUNKVBVQVOVCVBVQVPVOVBVFVGVP
+      VBVEFVBVEHFVBVBVEHGVSAUOKZHFLVBFHFHUPUQMURNOPSVBVHVLVOVBVEQVBVEHQVTHQLVBH
+      QUSUTMNOPSTVBVMVNVCVBVERVBVEHRVTHRLVBHRUSVAMNOPSTT $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tbsh of bound variables at the constant
+       zero, see ~ tbshval .  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tbshzero $p |- ( TBSh ` 0n ) = 0n $=
+      ( czeron cn0 ctbsh cfv wceq tczeronn0 cc0 co c4 c5 cif a1i c2 wne eqnetrd
+      ltneii neneqd iffalsed 2re eqtrd wcel cctag ccarg caddc cbvar ccfst ccsnd
+      cfzo cres cpln cmun tbshval syl tczerotag 0re 2pos necomi 2lt4 2lt5 ax-mp
+      c1 ) ABUAZACDZAEFVBVCAUBDZGEZAUCDVAUDHUEDZVDIEZAUFDCGAUHHUIZDZAUGDVHDZUJH
+      ZVDJEZVIVJUKHZAKZKZKZAVBVBVCVPEVBVBFLAULUMVBVPVNAVBVPVOVNVBVEVFVOVBVDGVBV
+      DMGVDMEVBUNLZMGNVBGMGMUOUPPUQLOQRVBVGVKVNVBVDIVBVDMIVQMINVBMISURPLOQRTVBV
+      LVMAVBVDJVBVDMJVQMJNVBMJSUSPLOQRTTUT $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tbsh of bound variables at the constant
+       one, see ~ tbshval .  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tbshone $p |- ( TBSh ` 1n ) = 1n $=
+      ( conen cn0 ctbsh cfv tconenn0 cc0 co c4 c5 cif a1i c3 wne ltneii eqnetrd
+      wceq neneqd iffalsed 3re eqtrd wcel cctag ccarg c1 caddc cbvar ccfst cfzo
+      cres ccsnd cpln cmun tbshval syl tconetag 0re 3pos necomi 3lt4 3lt5 ax-mp
+      ) ABUAZACDZAPEVBVCAUBDZFPZAUCDUDUEGUFDZVDHPZAUGDCFAUHGUIZDZAUJDVHDZUKGZVD
+      IPZVIVJULGZAJZJZJZAVBVBVCVPPVBVBEKAUMUNVBVPVNAVBVPVOVNVBVEVFVOVBVDFVBVDLF
+      VDLPVBUOKZLFMVBFLFLUPUQNURKOQRVBVGVKVNVBVDHVBVDLHVQLHMVBLHSUSNKOQRTVBVLVM
+      AVBVDIVBVDLIVQLIMVBLISUTNKOQRTTVA $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tbsh of bound variables at a sum, see ~
+       tbshval .  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tbshpln $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( TBSh ` ( A +n B ) ) = ( (
+        TBSh ` A ) +n ( TBSh ` B ) ) ) $=
+      ( cn0 wcel wa cpln co ctbsh cfv cc0 wceq cif syl2anc eqtrd fveq2d clt wbr
+      c4 nn0frecsres syl3anc ccfst cfzo cres ccsnd cctag ccarg caddc cbvar cmun
+      c1 c5 simpl simpr tcplncl tbshval syl tcplntag wne 0re 4pos ltneii necomi
+      a1i eqnetrd iffalsed iftrued tcplnfst tcplngt1 tcplnsnd tcplngt2 oveq12d
+      neneqd ) ACDZBCDZEZABFGZHIZVPUAIZHJVPUBGUCZIZVPUDIZVSIZFGZAHIZBHIZFGVOVQV
+      PUEIZJKZVPUFIUJUGGUHIZWFRKZWCWFUKKVTWBUIGVPLZLZLZWCVOVPCDZVQWLKVOVMVNWMVM
+      VNULZVMVNUMZABUNMZVPUOUPVOWLWKWCVOWGWHWKVOWFJVOWFRJVOVMVNWIWNWOABUQMZRJUR
+      VOJRJRUSUTVAVBVCVDVLVEVOWIWCWJWQVFNNVOVTWDWBWEFVOVTAVSIZWDVOVRAVSVOVMVNVR
+      AKWNWOABVGMOVOWMVMAVPPQZWRWDKWPWNVOVMVNWSWNWOABVHMHAVPSTNVOWBBVSIZWEVOWAB
+      VSVOVMVNWABKWNWOABVIMOVOWMVNBVPPQZWTWEKWPWOVOVMVNXAWNWOABVJMHBVPSTNVKN $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tbsh of bound variables at a product, see
+       ~ tbshval .  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tbshmun $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( TBSh ` ( A .n B ) ) = ( (
+        TBSh ` A ) .n ( TBSh ` B ) ) ) $=
+      ( cn0 wcel cmun co ctbsh cfv cc0 wceq c4 c5 cif syl2anc wne ltneii necomi
+      a1i eqnetrd eqtrd wa ccfst cfzo ccsnd cctag ccarg caddc cbvar simpl simpr
+      cres c1 cpln tcmuncl tbshval syl tcmuntag 0re neneqd iffalsed 4re iftrued
+      5pos 4lt5 tcmunfst clt wbr tcmungt1 nn0frecsres syl3anc tcmunsnd tcmungt2
+      fveq2d oveq12d ) ACDZBCDZUAZABEFZGHZVRUBHZGIVRUCFUKZHZVRUDHZWAHZEFZAGHZBG
+      HZEFVQVSVRUEHZIJZVRUFHULUGFUHHZWHKJZWBWDUMFZWHLJZWEVRMZMZMZWEVQVRCDZVSWPJ
+      VQVOVPWQVOVPUIZVOVPUJZABUNNZVRUOUPVQWPWNWEVQWPWOWNVQWIWJWOVQWHIVQWHLIVQVO
+      VPWMWRWSABUQNZLIOVQILILURVCPQRSUSUTVQWKWLWNVQWHKVQWHLKXALKOVQKLKLVAVDPQRS
+      USUTTVQWMWEVRXAVBTTVQWBWFWDWGEVQWBAWAHZWFVQVTAWAVQVOVPVTAJWRWSABVENVMVQWQ
+      VOAVRVFVGZXBWFJWTWRVQVOVPXCWRWSABVHNGAVRVIVJTVQWDBWAHZWGVQWCBWAVQVOVPWCBJ
+      WRWSABVKNVMVQWQVPBVRVFVGZXDWGJWTWSVQVOVPXEWRWSABVLNGBVRVIVJTVNT $.
+  $}
+
+  ${
+    $d g x $.
+    $( The function the shift ~ df-tsh of free variables in a term is a
+       function on ` NN0 ` .  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tshfn $p |- TSh Fn NN0 $=
+      ( vx vg ctsh cvv cv cctag cfv c1 wceq ccarg caddc co cfvar c4 ccfst ccsnd
+      cpln c5 cmun cif cmpo df-tsh nn0frecs1 ) CABDDAEZFGZHIUDJGHKLMGUENIUDOGBE
+      ZGZUDPGUFGZQLUERIUGUHSLUDTTTUAABUBUC $.
+  $}
+
+  ${
+    $d g x $.
+    $d g N $.
+    $d x N $.
+    $( The value of the shift ~ df-tsh of free variables at a code ` N ` ,
+       unfolded from its definition ~ df-tsh with ~ nn0frecsval .  This is
+       set.mm infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tshval $p |- ( N e. NN0 -> ( TSh ` N ) = if ( ( CTag ` N ) = 1 , ( FVar
+        ` ( ( CArg ` N ) + 1 ) ) , if ( ( CTag ` N ) = 4 , ( ( ( TSh |` ( 0 ..^
+        N ) ) ` ( CFst ` N ) ) +n ( ( TSh |` ( 0 ..^ N ) ) ` ( CSnd ` N ) ) ) ,
+        if ( ( CTag ` N ) = 5 , ( ( ( TSh |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) .n
+        ( ( TSh |` ( 0 ..^ N ) ) ` ( CSnd ` N ) ) ) , N ) ) ) ) $=
+      ( vx vg cctag cfv c1 wceq ccarg caddc co cfvar c4 ccfst ctsh cpln c5 cmun
+      cif cvv fveq2d cn0 wcel cc0 cfzo cres ccsnd fvexd ovexd id elexd ifexd cv
+      df-tsh wa simpl eqidd eqeq12d oveq12d simpr fveq12d ifbieq12d nn0frecsval
+      mpdan ) AUAUBZADEZFGZAHEZFIJZKEZVELGZAMEZNUCAUDJUEZEZAUFEZVLEZOJZVEPGZVMV
+      OQJZARZRZRZSUBANEWAGVDVFVIVTSSVDVHKUGVDVJVPVSSSVDVMVOOUHVDVQVRASSVDVMVOQU
+      HVDAUAVDUIUJUKUKUKBBULZDEZFGZWBHEZFIJZKEZWCLGZWBMEZCULZEZWBUFEZWJEZOJZWCP
+      GZWKWMQJZWBRZRZRWACNASBCUMWBAGZWJVLGZUNZWDVFWGWRVIVTXAWCVEFFXAWBADWSWTUOZ
+      TZXAFUPZUQXAWFVHKXAWEVGFFIXAWBAHXBTXDURTXAWHVJWNWQVPVSXAWCVELLXCXALUPUQXA
+      WKVMWMVOOXAWIVKWJVLWSWTUSZXAWBAMXBTUTZXAWLVNWJVLXEXAWBAUFXBTUTZURXAWOVQWP
+      WBVRAXAWCVEPPXCXAPUPUQXAWKVMWMVOQXFXGURXBVAVAVAVBVC $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tsh of free variables at a bound
+       variable, see ~ tshval .  This is set.mm infrastructure for codes of
+       terms, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tshbvar $p |- ( A e. NN0 -> ( TSh ` ( BVar ` A ) ) = ( BVar ` A ) ) $=
+      ( cn0 wcel cfv c1 wceq co c4 cc0 c5 cif syl wne 0re ltneii eqnetrd neneqd
+      a1i iffalsed eqtrd cbvar ctsh cctag ccarg caddc cfvar cfzo cres cpln cmun
+      ccfst ccsnd id tcbvarcl tshval tcbvartag 0lt1 4pos 5pos ) ABCZAUADZUBDZVA
+      UCDZEFZVAUDDEUEGUFDZVCHFZVAUKDUBIVAUGGUHZDZVAULDVGDZUIGZVCJFZVHVIUJGZVAKZ
+      KZKZVAUTVABCZVBVOFUTUTVPUTUMZAUNLVAUOLUTVOVMVAUTVOVNVMUTVDVEVNUTVCEUTVCIE
+      UTUTVCIFVQAUPLZIEMUTIENUQORPQSUTVFVJVMUTVCHUTVCIHVRIHMUTIHNURORPQSTUTVKVL
+      VAUTVCJUTVCIJVRIJMUTIJNUSORPQSTT $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tsh of free variables at a free variable,
+       see ~ tshval .  This is set.mm infrastructure for codes of terms, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tshfvar $p |- ( A e. NN0 -> ( TSh ` ( FVar ` A ) ) = ( FVar ` ( A + 1 )
+        ) ) $=
+      ( cn0 wcel cfvar cfv ctsh ccarg c1 caddc co cctag wceq c4 ccfst cfzo cres
+      cc0 cif syl eqtrd ccsnd cpln c5 cmun id tcfvarcl tshval tcfvartag iftrued
+      tcfvararg eqidd oveq12d fveq2d ) ABCZADEZFEZUOGEZHIJZDEZAHIJZDEUNUPUOKEZH
+      LZUSVAMLUONEFQUOOJPZEZUOUAEVCEZUBJVAUCLVDVEUDJUORRZRZUSUNUOBCZUPVGLUNUNVH
+      UNUEZAUFSUOUGSUNVBUSVFUNUNVBVIAUHSUITUNURUTDUNUQAHHIUNUNUQALVIAUJSUNHUKUL
+      UMT $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tsh of free variables at the constant
+       zero, see ~ tshval .  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tshzero $p |- ( TSh ` 0n ) = 0n $=
+      ( czeron cn0 ctsh cfv tczeronn0 c1 co c4 c5 cif a1i c2 wne ltneii eqnetrd
+      wceq neneqd iffalsed 2re eqtrd wcel cctag ccarg caddc cfvar cc0 cfzo cres
+      ccfst ccsnd cpln cmun tshval syl tczerotag 1lt2 necomi 2lt4 2lt5 ax-mp
+      1re ) ABUAZACDZAPEVBVCAUBDZFPZAUCDFUDGUEDZVDHPZAUIDCUFAUGGUHZDZAUJDVHDZUK
+      GZVDIPZVIVJULGZAJZJZJZAVBVBVCVPPVBVBEKAUMUNVBVPVNAVBVPVOVNVBVEVFVOVBVDFVB
+      VDLFVDLPVBUOKZLFMVBFLFLVAUPNUQKOQRVBVGVKVNVBVDHVBVDLHVQLHMVBLHSURNKOQRTVB
+      VLVMAVBVDIVBVDLIVQLIMVBLISUSNKOQRTTUT $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tsh of free variables at the constant
+       one, see ~ tshval .  This is set.mm infrastructure for codes of terms,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tshone $p |- ( TSh ` 1n ) = 1n $=
+      ( conen cn0 ctsh cfv wceq tconenn0 c1 co c4 c5 cif a1i wne ltneii eqnetrd
+      c3 neneqd iffalsed 3re eqtrd wcel cctag ccarg caddc cfvar ccfst cfzo cres
+      cc0 ccsnd cpln cmun tshval syl tconetag 1re 1lt3 necomi 3lt4 3lt5 ax-mp )
+      ABUAZACDZAEFVBVCAUBDZGEZAUCDGUDHUEDZVDIEZAUFDCUIAUGHUHZDZAUJDVHDZUKHZVDJE
+      ZVIVJULHZAKZKZKZAVBVBVCVPEVBVBFLAUMUNVBVPVNAVBVPVOVNVBVEVFVOVBVDGVBVDPGVD
+      PEVBUOLZPGMVBGPGPUPUQNURLOQRVBVGVKVNVBVDIVBVDPIVQPIMVBPISUSNLOQRTVBVLVMAV
+      BVDJVBVDPJVQPJMVBPJSUTNLOQRTTVA $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tsh of free variables at a sum, see ~
+       tshval .  This is set.mm infrastructure for codes of terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tshpln $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( TSh ` ( A +n B ) ) = ( (
+        TSh ` A ) +n ( TSh ` B ) ) ) $=
+      ( cn0 wcel wa cpln co ctsh cfv c1 c4 cif syl2anc eqtrd fveq2d nn0frecsres
+      wceq clt wbr syl3anc ccfst cc0 cfzo cres ccsnd cctag ccarg caddc cfvar c5
+      cmun simpl tcplncl tshval syl tcplntag wne 1re 1lt4 ltneii necomi eqnetrd
+      simpr neneqd iffalsed iftrued tcplnfst tcplngt1 tcplnsnd tcplngt2 oveq12d
+      a1i ) ACDZBCDZEZABFGZHIZVPUAIZHUBVPUCGUDZIZVPUEIZVSIZFGZAHIZBHIZFGVOVQVPU
+      FIZJQZVPUGIJUHGUIIZWFKQZWCWFUJQVTWBUKGVPLZLZLZWCVOVPCDZVQWLQVOVMVNWMVMVNU
+      LZVMVNVCZABUMMZVPUNUOVOWLWKWCVOWGWHWKVOWFJVOWFKJVOVMVNWIWNWOABUPMZKJUQVOJ
+      KJKURUSUTVAVLVBVDVEVOWIWCWJWQVFNNVOVTWDWBWEFVOVTAVSIZWDVOVRAVSVOVMVNVRAQW
+      NWOABVGMOVOWMVMAVPRSZWRWDQWPWNVOVMVNWSWNWOABVHMHAVPPTNVOWBBVSIZWEVOWABVSV
+      OVMVNWABQWNWOABVIMOVOWMVNBVPRSZWTWEQWPWOVOVMVNXAWNWOABVJMHBVPPTNVKN $.
+  $}
+
+  ${
+    $( The value of the shift ~ df-tsh of free variables at a product, see ~
+       tshval .  This is set.mm infrastructure for codes of terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tshmun $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( TSh ` ( A .n B ) ) = ( (
+        TSh ` A ) .n ( TSh ` B ) ) ) $=
+      ( cn0 wcel cmun co ctsh cfv c1 wceq cif syl2anc wne ltneii necomi eqnetrd
+      c4 c5 a1i eqtrd wa ccfst cc0 cfzo cres ccsnd cctag ccarg caddc cfvar cpln
+      simpl simpr tcmuncl tshval syl tcmuntag 1re 1lt5 neneqd iffalsed 4re 4lt5
+      iftrued tcmunfst fveq2d clt tcmungt1 nn0frecsres syl3anc tcmunsnd oveq12d
+      wbr tcmungt2 ) ACDZBCDZUAZABEFZGHZVRUBHZGUCVRUDFUEZHZVRUFHZWAHZEFZAGHZBGH
+      ZEFVQVSVRUGHZIJZVRUHHIUIFUJHZWHQJZWBWDUKFZWHRJZWEVRKZKZKZWEVQVRCDZVSWPJVQ
+      VOVPWQVOVPULZVOVPUMZABUNLZVRUOUPVQWPWNWEVQWPWOWNVQWIWJWOVQWHIVQWHRIVQVOVP
+      WMWRWSABUQLZRIMVQIRIRURUSNOSPUTVAVQWKWLWNVQWHQVQWHRQXARQMVQQRQRVBVCNOSPUT
+      VATVQWMWEVRXAVDTTVQWBWFWDWGEVQWBAWAHZWFVQVTAWAVQVOVPVTAJWRWSABVELVFVQWQVO
+      AVRVGVMZXBWFJWTWRVQVOVPXCWRWSABVHLGAVRVIVJTVQWDBWAHZWGVQWCBWAVQVOVPWCBJWR
+      WSABVKLVFVQWQVPBVRVGVMZXDWGJWTWSVQVOVPXEWRWSABVNLGBVRVIVJTVLT $.
+  $}
+
+  ${
+    $d g k u x $.
+    $d g k u x K $.
+    $d g k u x U $.
+    $( The substitution ~ df-tsubst of a term ` U ` for the bound variable `
+       K ` is a function defined by recursion over all smaller codes.  This is
+       set.mm infrastructure for codes of terms, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    tsubstfrecs $p |- ( ( K e. NN0 /\ U e. NN0 ) -> ( K TSubst U ) = frecs
+        ( < , NN0 , ( x e. _V , g e. _V |-> if ( x = ( BVar ` K ) , U , if ( (
+        CTag ` x ) = 4 , ( ( g ` ( CFst ` x ) ) +n ( g ` ( CSnd ` x ) ) ) , if
+        ( ( CTag ` x ) = 5 , ( ( g ` ( CFst ` x ) ) .n ( g ` ( CSnd ` x ) ) ) ,
+        x ) ) ) ) ) ) $=
+      ( vk vu cn0 wcel wa clt cvv cv cbvar cfv wceq co cif cmpo cfrecs eqidd c4
+      cctag ccfst ccsnd cpln c5 cmun ctsubst df-tsubst a1i simprl fveq2d simprr
+      eqeq12d ifbieq12d mpoeq3dv frecseq123 syl3anc simpl simpr nn0frecs1 nn0ex
+      wfn eqid fnex mp2an ovmpod ) DGHZBGHZIZEFDBGGGJACKKALZELZMNZOZFLZVKUBNZUA
+      OVKUCNCLZNZVKUDNVQNZUEPVPUFOVRVSUGPVKQQZQZRZSZGJACKKVKDMNZOZBVTQZRZSZUHKU
+      HEFGGWCROVJAFCEUIUJVJVLDOZVOBOZIIZJJOGGOWBWGOWCWHOWKJTWKGTWKACKKWAWFWKVNW
+      EVOVTBVTWKVKVKVMWDWKVKTWKVLDMVJWIWJUKULUNVJWIWJUMWKVTTUOUPGGJJWBWGUQURVHV
+      IUSVHVIUTWHKHZVJWHGVCGKHWLWHWGWHVDVAVBGKWHVEVFUJVG $.
+  $}
+
+  ${
+    $d g x $.
+    $d g x K $.
+    $d g x U $.
+    $( The substitution ~ df-tsubst in a term is a function on ` NN0 ` .
+       This is set.mm infrastructure for codes of terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tsubstfn $p |- ( ( K e. NN0 /\ U e. NN0 ) -> ( K TSubst U ) Fn NN0 ) $=
+      ( vx vg cn0 wcel wa ctsubst co wfn clt cvv cv cbvar cfv wceq cctag c4 cif
+      ccfst ccsnd cpln c5 cmun cmpo cfrecs nn0frecs1 tsubstfrecs fneq1d mpbiri
+      eqid ) BEFAEFGZBAHIZEJEKCDLLCMZBNOPAUNQOZRPUNTODMZOZUNUAOUPOZUBIUOUCPUQUR
+      UDIUNSSSUEZUFZEJUTUSUTUKUGULEUMUTCADBUHUIUJ $.
+  $}
+
+  ${
+    $d g x $.
+    $d g x K $.
+    $d g x U $.
+    $d g x N $.
+    $( The value of the substitution ~ df-tsubst at a code ` N ` , unfolded
+       from its definition with ~ nn0frecs2 .  This is set.mm infrastructure
+       for codes of terms, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsubstval $p |- ( ( K e. NN0 /\ U e. NN0 /\ N e. NN0 ) -> ( ( K TSubst
+        U ) ` N ) = if ( N = ( BVar ` K ) , U , if ( ( CTag ` N ) = 4 , ( ( ( (
+        K TSubst U ) |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) +n ( ( ( K TSubst U ) |`
+        ( 0 ..^ N ) ) ` ( CSnd ` N ) ) ) , if ( ( CTag ` N ) = 5 , ( ( ( ( K
+        TSubst U ) |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) .n ( ( ( K TSubst U ) |` (
+        0 ..^ N ) ) ` ( CSnd ` N ) ) ) , N ) ) ) ) $=
+      ( vx vg cn0 wcel co cfv cvv wceq cctag c4 ccfst ccsnd cpln cmun cif eqidd
+      c5 w3a ctsubst cc0 cfzo cres cv cbvar cmpo cfrecs simp1 simp2 tsubstfrecs
+      clt jca syl fveq1d simp3 eqid nn0frecs2 eqtrd eqcomd reseq1d oveq2d elexd
+      ovex resex a1i ovexd ifexd simpl eqeq12d fveq2d fveq12d oveq12d ifbieq12d
+      wa simpr ovmpoga syl3anc ) BFGZAFGZCFGZUAZCBAUBHZIZCWDUCCUDHZUEZDEJJDUFZB
+      UGIZKZAWHLIZMKZWHNIZEUFZIZWHOIZWNIZPHZWKTKZWOWQQHZWHRZRZRZUHZHZCWIKZACLIZ
+      MKZCNIZWGIZCOIZWGIZPHZXGTKZXJXLQHZCRZRZRZWCWECFUMXDUIZWFUEZXDHZXEWCWECXSI
+      ZYAWCCWDXSWCVTWAVPWDXSKWCVTWAVTWAWBUJVTWAWBUKZUNDAEBULUOZUPWCWBYBYAKVTWAW
+      BUQZXSXDCXSURUSUOUTWCXTWGCXDWCXSWDWFWCWDXSYDVAVBVCUTWCCJGWGJGZXRJGXEXRKWC
+      CFYEVDZYFWCWDWFBAUBVEVFVGWCXFAXQJJWCAFYCVDWCXHXMXPJJWCXJXLPVHWCXNXOCJJWCX
+      JXLQVHYGVIVIVIDECWGJJXCXRXDJWHCKZWNWGKZVPZWJXFAXBAXQYJWHCWIWIYHYIVJZYJWIS
+      VKYJASYJWLXHWRXAXMXPYJWKXGMMYJWHCLYKVLZYJMSVKYJWOXJWQXLPYJWMXIWNWGYHYIVQZ
+      YJWHCNYKVLVMZYJWPXKWNWGYMYJWHCOYKVLVMZVNYJWSXNWTWHXOCYJWKXGTTYLYJTSVKYJWO
+      XJWQXLQYNYOVNYKVOVOVOXDURVRVSUT $.
+  $}
+
+  ${
+    $( Substituting ` U ` for the bound variable ` K ` in the term ` ( BVar
+       `` K ) ` gives ` U ` , see ~ tsubstval .  This is set.mm infrastructure
+       for codes of terms, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    tsubstbvar $p |- ( ( K e. NN0 /\ U e. NN0 ) -> ( ( K TSubst U ) ` (
+        BVar ` K ) ) = U ) $=
+      ( cn0 wcel wa cbvar cfv ctsubst co wceq cctag c4 ccfst cc0 cfzo cres cpln
+      ccsnd c5 cif cmun simpl simpr tcbvarcl syl tsubstval syl3anc eqidd eqtrd
+      iftrued ) BCDZACDZEZBFGZBAHIZGZUNUNJZAUNKGZLJUNMGUONUNOIPZGZUNRGUSGZQIURS
+      JUTVAUAIUNTTZTZAUMUKULUNCDZUPVCJUKULUBZUKULUCUMUKVDVEBUDUEABUNUFUGUMUQAVB
+      UMUNUHUJUI $.
+  $}
+
+  ${
+    $( Substituting for the bound variable ` K ` leaves another bound
+       variable unchanged, see ~ tsubstval .  This is set.mm infrastructure for
+       codes of terms, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tsubstbvarne $p |- ( ( K e. NN0 /\ U e. NN0 /\ A e. NN0 ) -> ( A =/= K
+        -> ( ( K TSubst U ) ` ( BVar ` A ) ) = ( BVar ` A ) ) ) $=
+      ( cn0 wcel wne cbvar cfv co wceq c4 cc0 c5 cif syl neneqd iffalsed ltneii
+      0re eqtrd w3a ctsubst cctag ccfst cfzo cres ccsnd cpln cmun simpl1 simpl2
+      simpl3 tcbvarcl tsubstval syl3anc simpr tcbvareq syl2anc mtbird tcbvartag
+      wa wb 4pos a1i eqnetrd 5pos ex ) CDEZBDEZADEZUAZACFZAGHZCBUBIZHZVMJVKVLVA
+      ZVOVMCGHJZBVMUCHZKJZVMUDHVNLVMUEIUFZHZVMUGHVTHZUHIZVRMJZWAWBUIIZVMNZNZNZV
+      MVPVHVIVMDEZVOWHJVHVIVJVLUJZVHVIVJVLUKVPVJWIVHVIVJVLULZAUMOBCVMUNUOVPWHWF
+      VMVPWHWGWFVPVQBWGVPVQACJZVPACVKVLUPPVPVJVHVQWLVBWKWJACUQURUSQVPVSWCWFVPVR
+      KVPVRLKVPVJVRLJWKAUTOZLKFVPLKSVCRVDVEPQTVPWDWEVMVPVRMVPVRLMWMLMFVPLMSVFRV
+      DVEPQTTVG $.
+  $}
+
+  ${
+    $( The value of the substitution ~ df-tsubst at a free variable, see ~
+       tsubstval .  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tsubstfvar $p |- ( ( K e. NN0 /\ U e. NN0 /\ A e. NN0 ) -> ( ( K TSubst
+        U ) ` ( FVar ` A ) ) = ( FVar ` A ) ) $=
+      ( cn0 wcel cfv co wceq c4 c5 cif syl wne neneqd iffalsed 1re ltneii eqtrd
+      c1 a1i w3a cfvar ctsubst cbvar cctag ccfst cc0 cfzo cres ccsnd cpln simp1
+      cmun simp2 tcfvarcl tsubstval syl3anc tcfvarnebvar syl2anc tcfvartag 1lt4
+      simp3 eqnetrd 1lt5 ) CDEZBDEZADEZUAZAUBFZCBUCGZFZVICUDFZHZBVIUEFZIHZVIUFF
+      VJUGVIUHGUIZFZVIUJFVPFZUKGZVNJHZVQVRUMGZVIKZKZKZVIVHVEVFVIDEZVKWDHVEVFVGU
+      LZVEVFVGUNVHVGWEVEVFVGVBZAUOLBCVIUPUQVHWDWBVIVHWDWCWBVHVMBWCVHVIVLVHVGVEV
+      IVLMWGWFACURUSNOVHVOVSWBVHVNIVHVNSIVHVGVNSHWGAUTLZSIMVHSIPVAQTVCNORVHVTWA
+      VIVHVNJVHVNSJWHSJMVHSJPVDQTVCNORR $.
+  $}
+
+  ${
+    $( The value of the substitution ~ df-tsubst at the constant zero, see ~
+       tsubstval .  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tsubstzero $p |- ( ( K e. NN0 /\ U e. NN0 ) -> ( ( K TSubst U ) ` 0n )
+        = 0n ) $=
+      ( cn0 wcel czeron co cfv wceq c4 c5 cif a1i wne neneqd iffalsed c2 ltneii
+      2re eqnetrd eqtrd ctsubst cbvar cctag ccfst cc0 cfzo cres ccsnd cpln cmun
+      wa simpl tczeronn0 tsubstval syl3anc tczeronebvar syl tczerotag 2lt4 2lt5
+      simpr ) BCDZACDZUKZEBAUAFZGZEBUBGZHZAEUCGZIHZEUDGVEUEEUFFUGZGZEUHGVKGZUIF
+      ZVIJHZVLVMUJFZEKZKZKZEVDVBVCECDZVFVSHVBVCULZVBVCVAVTVDUMLABEUNUOVDVSVQEVD
+      VSVRVQVDVHAVRVDEVGVDVBEVGMWABUPUQNOVDVJVNVQVDVIIVDVIPIVIPHVDURLZPIMVDPIRU
+      SQLSNOTVDVOVPEVDVIJVDVIPJWBPJMVDPJRUTQLSNOTT $.
+  $}
+
+  ${
+    $( The value of the substitution ~ df-tsubst at the constant one, see ~
+       tsubstval .  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tsubstone $p |- ( ( K e. NN0 /\ U e. NN0 ) -> ( ( K TSubst U ) ` 1n ) =
+        1n ) $=
+      ( cn0 wcel conen co cfv wceq c4 c5 cif a1i wne neneqd iffalsed 3re ltneii
+      c3 eqnetrd eqtrd ctsubst cbvar cctag ccfst cc0 cfzo cres ccsnd cpln simpl
+      cmun simpr tconenn0 tsubstval syl3anc tconenebvar syl tconetag 3lt4 3lt5
+      wa ) BCDZACDZVAZEBAUAFZGZEBUBGZHZAEUCGZIHZEUDGVEUEEUFFUGZGZEUHGVKGZUIFZVI
+      JHZVLVMUKFZEKZKZKZEVDVBVCECDZVFVSHVBVCUJZVBVCULVTVDUMLABEUNUOVDVSVQEVDVSV
+      RVQVDVHAVRVDEVGVDVBEVGMWABUPUQNOVDVJVNVQVDVIIVDVIRIVIRHVDURLZRIMVDRIPUSQL
+      SNOTVDVOVPEVDVIJVDVIRJWBRJMVDRJPUTQLSNOTT $.
+  $}
+
+  ${
+    $( The value of the substitution ~ df-tsubst at a sum, see ~ tsubstval .
+       This is set.mm infrastructure for codes of terms, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tsubstpln $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ ( A e. NN0 /\ B e. NN0
+        ) ) -> ( ( K TSubst U ) ` ( A +n B ) ) = ( ( ( K TSubst U ) ` A ) +n (
+        ( K TSubst U ) ` B ) ) ) $=
+      ( cn0 wcel wa cpln co ctsubst cfv wceq cif syl2anc syl3anc fveq2d clt wbr
+      eqtrd nn0frecsres ccfst cc0 cfzo cres ccsnd cbvar cctag c4 c5 cmun simpll
+      simplr simprl tcplncl tsubstval wne tcplnnebvar iffalsed tcplntag iftrued
+      simprr neneqd tcplnfst tcplngt1 tcplnsnd tcplngt2 oveq12d ) DEFZCEFZGZAEF
+      ZBEFZGZGZABHIZDCJIZKZVOUAKZVPUBVOUCIUDZKZVOUEKZVSKZHIZAVPKZBVPKZHIVNVQVOD
+      UFKZLZCVOUGKZUHLZWCWHUILVTWBUJIVOMZMZMZWCVNVHVIVOEFZVQWLLVHVIVMUKZVHVIVMU
+      LVNVKVLWMVJVKVLUMZVJVKVLVAZABUNNZCDVOUOOVNWLWKWCVNWGCWKVNVOWFVNVKVLVHVOWF
+      UPWOWPWNABDUQOVBURVNWIWCWJVNVKVLWIWOWPABUSNUTSSVNVTWDWBWEHVNVTAVSKZWDVNVR
+      AVSVNVKVLVRALWOWPABVCNPVNWMVKAVOQRZWRWDLWQWOVNVKVLWSWOWPABVDNVPAVOTOSVNWB
+      BVSKZWEVNWABVSVNVKVLWABLWOWPABVENPVNWMVLBVOQRZWTWELWQWPVNVKVLXAWOWPABVFNV
+      PBVOTOSVGS $.
+  $}
+
+  ${
+    $( The value of the substitution ~ df-tsubst at a product, see ~
+       tsubstval .  This is set.mm infrastructure for codes of terms, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    tsubstmun $p |- ( ( ( K e. NN0 /\ U e. NN0 ) /\ ( A e. NN0 /\ B e. NN0
+        ) ) -> ( ( K TSubst U ) ` ( A .n B ) ) = ( ( ( K TSubst U ) ` A ) .n (
+        ( K TSubst U ) ` B ) ) ) $=
+      ( cn0 wcel wa cmun co cfv wceq c4 cif syl2anc syl3anc wne neneqd iffalsed
+      c5 eqtrd ctsubst ccfst cc0 cfzo cres ccsnd cbvar cctag cpln simpll simplr
+      simprl simprr tcmuncl tcmunnebvar tcmuntag 4re 4lt5 ltneii necomi eqnetrd
+      tsubstval a1i iftrued tcmunfst clt tcmungt1 nn0frecsres tcmunsnd tcmungt2
+      fveq2d wbr oveq12d ) DEFZCEFZGZAEFZBEFZGZGZABHIZDCUAIZJZWAUBJZWBUCWAUDIUE
+      ZJZWAUFJZWEJZHIZAWBJZBWBJZHIVTWCWADUGJZKZCWAUHJZLKZWFWHUIIZWNSKZWIWAMZMZM
+      ZWIVTVNVOWAEFZWCWTKVNVOVSUJZVNVOVSUKVTVQVRXAVPVQVRULZVPVQVRUMZABUNNZCDWAV
+      BOVTWTWRWIVTWTWSWRVTWMCWSVTWAWLVTVQVRVNWAWLPXCXDXBABDUOOQRVTWOWPWRVTWNLVT
+      WNSLVTVQVRWQXCXDABUPNZSLPVTLSLSUQURUSUTVCVAQRTVTWQWIWAXFVDTTVTWFWJWHWKHVT
+      WFAWEJZWJVTWDAWEVTVQVRWDAKXCXDABVENVKVTXAVQAWAVFVLZXGWJKXEXCVTVQVRXHXCXDA
+      BVGNWBAWAVHOTVTWHBWEJZWKVTWGBWEVTVQVRWGBKXCXDABVINVKVTXAVRBWAVFVLZXIWKKXE
+      XDVTVQVRXJXCXDABVJNWBBWAVHOTVMT $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

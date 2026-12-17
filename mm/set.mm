@@ -428715,6 +428715,162 @@ $)
   $}
 
   ${
+    dvle0.a $e |- ( ph -> A e. RR ) $.
+    dvle0.b $e |- ( ph -> B e. RR ) $.
+    dvle0.f $e |- ( ph -> F e. ( ( A [,] B ) -cn-> RR ) ) $.
+    dvle0.d $e |- ( ph -> ( RR _D F ) : ( A (,) B ) --> ( -oo (,] 0 ) ) $.
+    dvle0.x $e |- ( ph -> X e. ( A [,] B ) ) $.
+    dvle0.y $e |- ( ph -> Y e. ( A [,] B ) ) $.
+    dvle0.l $e |- ( ph -> X <_ Y ) $.
+    $( A function on a closed interval with nonpositive derivative is weakly
+       decreasing.  Mirror of ~ dvge0 .  Ported from theorem
+       "antitoneOn__of__deriv__nonpos" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.MeanValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dvle0 $p |- ( ph -> ( F ` Y ) <_ ( F ` X ) ) $=
+      ( wbr cle co cc0 cr wcel adantr clt cfv wceq cmin cmul cdiv cmnf cioc w3a
+      wa cicc wi jca dvgt0lem1 ex mpdan imp cxr wb mnfxr 0re elioc2 mp2an sylib
+      simp3d ccncf wf cncff syl ffvelcdmd resubcld 0red crp wss iccssre syl2anc
+      simpr sseldd difrp mpbid ledivmuld rpcnd mul01d breqtrd suble0d eqcomd wo
+      fveq2 eqled leloed mpjaodan ) AEFUANZFDUBZEDUBZONZEFUCZAWLUJZWMWNUDPZQONW
+      OWQWRFEUDPZQUEPZQOWQWRWSUFPZQONZWRWTONWQXARSZUGXAUANZXBWQXAUGQUHPZSZXCXDX
+      BUIZAWLXFAEBCUKPZSZFXHSZUJZWLXFULAXIXJKLUMAXKUJWLXFABCXEDEFGHIJUNUOUPUQUG
+      URSQRSXFXGUSUTVAUGQXAVBVCVDVEWQWRQWSWQWMWNAWMRSZWLAXHRFDADXHRVFPSXHRDVGIX
+      HRDVHVIZLVJZTZAWNRSWLAXHREDXMKVJTZVKWQVLWQWLWSVMSZAWLVQWQERSZFRSZWLXQUSAX
+      RWLAXHREABRSCRSXHRVNGHBCVOVPZKVRZTAXSWLAXHRFXTLVRZTEFVSVPVTZWAVTWQWSWQWSY
+      CWBWCWDWQWMWNXOXPWEVTAWPUJZWMWNAXLWPXNTYDWNWMYDWPWNWMUCAWPVQEFDWHVIWFWIAE
+      FONWLWPWGMAEFYAYBWJVTWK $.
+  $}
+
+  ${
+    $d y z A $.
+    $d y z B $.
+    $d y z F $.
+    $d y z U $.
+    $d y z X $.
+    $d y z ph $.
+    dvmonge0.a $e |- ( ph -> F : X --> RR ) $.
+    dvmonge0.b $e |- ( ph -> X C_ RR ) $.
+    dvmonge0.u $e |- ( ph -> U e. ( A (,) B ) ) $.
+    dvmonge0.s $e |- ( ph -> ( A (,) B ) C_ X ) $.
+    dvmonge0.d $e |- ( ph -> U e. dom ( RR _D F ) ) $.
+    dvmonge0.m $e |- ( ph -> A. y e. X A. z e. X
+      ( y <_ z -> ( F ` y ) <_ ( F ` z ) ) ) $.
+    $( A weakly increasing real function has a nonnegative derivative at
+       every point where it is differentiable.  Converse of ~ dvge0 .  Ported
+       from theorem "MonotoneOn.derivWithin__nonneg" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Slope).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvmonge0 $p |- ( ph -> 0 <_ ( ( RR _D F ) ` U ) ) $=
+      ( cle wbr wcel wa syl clt cv cfv cioo co cr simpr elioore adantr eliooord
+      simprd ltled wceq breq2 fveq2 breq2d imbi12d wral wss cxr eliooxr xrltled
+      wi rexrd iooss2 syl2anc sstrd sseldd syldan rspcdva mpd ralrimiva dvferm2
+      r19.21bi ) ABDEFGHIJKLMABUAZGUBZFGUBZOPZBDFUCUDZAVNVRQZRZVNFOPZVQVTVNFVTV
+      SVNUEQAVSUFZVNDFUGSAFUEQZVSAFDEUCUDZQZWCKFDEUGSZUHVTDVNTPZVNFTPZVTVSWGWHR
+      WBVNDFUISUJUKVTVNCUAZOPZVOWIGUBZOPZVBZWAVQVBCHFWIFULZWJWAWLVQWIFVNOUMWNWK
+      VPVOOWIFGUNUOUPAVSVNHQWMCHUQZVTVRHVNAVRHURVSAVRWDHAEUSQZFEOPVRWDURADUSQZW
+      PAWEWQWPRKFDEUTSUJZAFEAFWFVCWRADFTPZFETPZAWEWSWTRKFDEUISUJVADFEVDVELVFUHW
+      BVGAWOBHNVMVHAFHQVSAWDHFLKVGUHVIVJVKVL $.
+  $}
+
+  ${
+    $d y z A $.
+    $d y z B $.
+    $d y z F $.
+    $d y z U $.
+    $d y z X $.
+    $d y z ph $.
+    dvantle0.a $e |- ( ph -> F : X --> RR ) $.
+    dvantle0.b $e |- ( ph -> X C_ RR ) $.
+    dvantle0.u $e |- ( ph -> U e. ( A (,) B ) ) $.
+    dvantle0.s $e |- ( ph -> ( A (,) B ) C_ X ) $.
+    dvantle0.d $e |- ( ph -> U e. dom ( RR _D F ) ) $.
+    dvantle0.m $e |- ( ph -> A. y e. X A. z e. X
+      ( y <_ z -> ( F ` z ) <_ ( F ` y ) ) ) $.
+    $( A weakly decreasing real function has a nonpositive derivative at
+       every point where it is differentiable.  Converse of ~ dvle0 .  Ported
+       from theorem "AntitoneOn.derivWithin__nonpos" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.Deriv.Slope).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dvantle0 $p |- ( ph -> ( ( RR _D F ) ` U ) <_ 0 ) $=
+      ( cle wbr wcel wa syl clt cv cfv cioo co cr elioore adantr simpr eliooord
+      simpld ltled wi wceq breq2 fveq2 breq1d imbi12d wral breq1 breq2d ralbidv
+      sseldd rspcdva wss cxr eliooxr rexrd xrltled iooss1 syl2anc mpd ralrimiva
+      sstrd dvferm1 ) ABDEFGHIJKLMABUAZGUBZFGUBZOPZBFEUCUDZAVOVSQZRZFVOOPZVRWAF
+      VOAFUEQZVTAFDEUCUDZQZWCKFDEUFSZUGWAVTVOUEQAVTUHZVOFEUFSWAFVOTPZVOETPZWAVT
+      WHWIRWGVOFEUISUJUKWAFCUAZOPZWJGUBZVQOPZULZWBVRULCHVOWJVOUMZWKWBWMVRWJVOFO
+      UNWOWLVPVQOWJVOGUOUPUQAWNCHURZVTAVOWJOPZWLVPOPZULZCHURWPBHFVOFUMZWSWNCHWT
+      WQWKWRWMVOFWJOUSWTVPVQWLOVOFGUOUTUQVANAWDHFLKVBVCUGWAVSHVOAVSHVDVTAVSWDHA
+      DVEQZDFOPVSWDVDAXAEVEQZAWEXAXBRKFDEVFSUJZADFXCAFWFVGADFTPZFETPZAWEXDXERKF
+      DEUISUJVHDFEVIVJLVMUGWGVBVCVKVLVN $.
+  $}
+
+  ${
+    $d x M $.
+    $d x N $.
+    $d x P $.
+    $d x Q $.
+    $d x R $.
+    $d x S $.
+    $d x V $.
+    $d x Y $.
+    $d x ph $.
+    dv11re.m $e |- ( ph -> M e. RR ) $.
+    dv11re.n $e |- ( ph -> N e. RR ) $.
+    dv11re.a $e |- ( ph ->
+      ( x e. ( M [,] N ) |-> A ) e. ( ( M [,] N ) -cn-> RR ) ) $.
+    dv11re.c $e |- ( ph ->
+      ( x e. ( M [,] N ) |-> C ) e. ( ( M [,] N ) -cn-> RR ) ) $.
+    dv11re.bv $e |- ( ( ph /\ x e. ( M (,) N ) ) -> B e. V ) $.
+    dv11re.b $e |- ( ph ->
+      ( RR _D ( x e. ( M (,) N ) |-> A ) ) = ( x e. ( M (,) N ) |-> B ) ) $.
+    dv11re.d $e |- ( ph ->
+      ( RR _D ( x e. ( M (,) N ) |-> C ) ) = ( x e. ( M (,) N ) |-> B ) ) $.
+    dv11re.y $e |- ( ph -> Y e. ( M [,] N ) ) $.
+    dv11re.p $e |- ( x = M -> A = P ) $.
+    dv11re.q $e |- ( x = M -> C = Q ) $.
+    dv11re.e $e |- ( ph -> P = Q ) $.
+    dv11re.r $e |- ( x = Y -> A = R ) $.
+    dv11re.s $e |- ( x = Y -> C = S ) $.
+    $( Two continuous real functions on a closed interval which have the
+       same derivative on its interior and agree at its lower end are equal.
+       Real interval version of ~ dv11cn .  Ported from theorem
+       "eq__of__derivWithin__eq" in Lean's Mathlib
+       (Mathlib.Analysis.Calculus.MeanValue).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dv11re $p |- ( ph -> R = S ) $=
+      ( cr wcel cicc co cv wceq eleq1d cmpt ccncf wf cncff fvmptelcdm ralrimiva
+      syl rspcdva recnd cxr cle wbr rexrd wb elicc2 syl2anc mpbid simp1d simp2d
+      w3a simp3d letrd lbicc2 syl3anc cmin wa cdv cdm wss ioossicc sseli sylan2
+      cioo fmpttd ioossre dvfre sylancl dmeqd wral dmmptg eqtrd feq12d dvle jca
+      leidd resubcld letri3d mpbird oveq2d eqtr4d subcan2d ) AHIFAHACUGUHZHUGUH
+      BJKUIUJZMBUKZMULZCHUGUEUMAXEBXFABXFCUGABXFCUNZXFUGUOUJZUHXFUGXIUPPXFUGXIU
+      QUTURZUSZUAVAZVBAIAEUGUHZIUGUHBXFMXHEIUGUFUMAXNBXFABXFEUGABXFEUNZXJUHXFUG
+      XOUPQXFUGXOUQUTURUSZUAVAZVBAFAXEFUGUHBXFJXGJULZCFUGUBUMXLAJVCUHKVCUHJKVDV
+      EJXFUHAJNVFAKOVFAJMKNAMUGUHZJMVDVEZMKVDVEZAMXFUHZXSXTYAVMZUAAJUGUHKUGUHYB
+      YCVGNOJKMVHVIVJZVKOAXSXTYAYDVLZAXSXTYAYDVNVOJKVPVQZVAZVBAHFVRUJZIGVRUJZIF
+      VRUJAYHYIULYHYIVDVEZYIYHVDVEZVSAYJYKABCDEDFGHIJKJMNOPSQTAXGJKWFUJZUHZVSDA
+      BYLDUGAUGBYLCUNZVTUJZWAZUGYOUPZYLUGBYLDUNZUPAYLUGYNUPYLUGWBYQABYLCUGYMAXG
+      XFUHXEYLXFXGJKWCWDXKWEWGJKWHYLYNWIWJAYPYLUGYOYRSAYPYRWAZYLAYOYRSWKADLUHZB
+      YLWLYSYLULAYTBYLRUSBYLDLWMUTWNWOVJURWRZYFUAYEUBUCUEUFWPABEDCDGFIHJKJMNOQT
+      PSUUAYFUAYEUCUBUFUEWPWQAYHYIAHFXMYGWSAIGXQAXNGUGUHBXFJXREGUGUCUMXPYFVAWSW
+      TXAAFGIVRUDXBXCXD $.
+  $}
+
+  ${
     $d w x y A $.  $d w x y B $.  $d w x y F $.  $d w x z G $.  $d w x y z M $.
     $d x y C $.  $d w x y z N $.  $d w x y z ph $.
     dvivth.1 $e |- ( ph -> M e. ( A (,) B ) ) $.

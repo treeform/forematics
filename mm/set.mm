@@ -203150,6 +203150,63 @@ $)
   $}
 
   ${
+    $( Binomial coefficient of a multiple of ` N ` choose ` N ` .  Compare ~
+       bcp1nk .  Ported from theorem "choose__mul__add" in Lean's Mathlib
+       (Mathlib.Data.Nat.Choose.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    bcmuladd $p |- ( ( M e. NN0 /\ N e. NN ) -> ( ( ( M x. N ) + N ) _C N )
+        = ( ( M + 1 ) x. ( ( ( ( M x. N ) + N ) - 1 ) _C ( N - 1 ) ) ) ) $=
+      ( cn0 wcel cn cmul co caddc cbc cmin cdiv cc0 cle wbr nnm1nn0 syl syl2anc
+      c1 nnred mpbid wa cfz wceq simpr simpl nnnn0d nn0mulcld nn0nnaddcl nn0red
+      nn0ge0d addge02d 1red lesub1d w3a wb elfz2nn0 mpbir3and bcp1nk nncnd 1cnd
+      npcand nn0cnd adddirp1d oveq1d addcld nnne0d divcan4d eqtr3d eqtrd oveq2d
+      a1i oveq12d 3eqtr3d cz nn0zd bccl mulcomd ) ACDZBEDZUAZABFGZBHGZBIGZWBRJG
+      ZBRJGZIGZARHGZFGZWGWFFGVTWDRHGZWERHGZIGZWFWIWJKGZFGZWCWHVTWELWDUBGDZWKWMU
+      CVTWNWECDZWDCDZWEWDMNZVTVSWOVRVSUDZBOPZVTWBEDZWPVTWACDVSWTVTABVRVSUEZVTBW
+      RUFUGZWRWABUHQZWBOPZVTBWBMNZWQVTLWAMNXEVTWAXBUJVTBWAVTBWRSZVTWAXBUIUKTVTB
+      WBRXFVTWBXCSVTULUMTWNWOWPWQUNUOVTWEWDUPVKUQWEWDURPVTWIWBWJBIVTWBRVTWBXCUS
+      VTUTZVAZVTBRVTBWRUSZXGVAZVLVTWLWGWFFVTWLWBBKGZWGVTWIWBWJBKXHXJVLVTWGBFGZB
+      KGXKWGVTXLWBBKVTABVTAXAVBZXIVCVDVTWGBVTARXMXGVEZXIVTBWRVFVGVHVIVJVMVTWFWG
+      VTWFVTWPWEVNDWFCDXDVTWEWSVOWEWDVPQVBXNVQVI $.
+  $}
+
+  ${
+    $d x y N $.
+    $d x y K $.
+    $( A falling factorial of a nonnegative integer is at most the
+       corresponding power.  Compare ~ fallfacgt0 .  Ported from theorem
+       "descFactorial__le__pow" in Lean's Mathlib
+       (Mathlib.Data.Nat.Factorial.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fallfacleexp $p |- ( ( N e. NN0 /\ K e. NN0 ) -> ( N FallFac K ) <_ ( N
+        ^ K ) ) $=
+      ( cn0 wcel cfallfac co cexp cle wbr cc0 c1 oveq2 breq12d cr nn0cnd adantr
+      wceq wa syl2anc nn0red vx vy cv caddc cc fallfac0 syl 1red eqeltrd eqtr4d
+      id exp0d cmul cmin simpll simplr fallfacp1 refallfaccl nn0expcld resubcld
+      eqled 0red peano2nn0 lep1d simpr letrd wb fallfacgt0 mpbird ltled subge0d
+      nn0ge0d subge02d mpbid lemul12ad eqbrtrd expp1d breqtrrd wn mtbird lenltd
+      clt pm2.61dan nn0indd ) BCDZBUAUCZEFZBWFGFZHIBJEFZBJGFZHIBUBUCZEFZBWKGFZH
+      IZBWKKUDFZEFZBWOGFZHIZBAEFZBAGFZHIUAUBAWFJQWGWIWHWJHWFJBELWFJBGLMWFWKQWGW
+      LWHWMHWFWKBELWFWKBGLMWFWOQWGWPWHWQHWFWOBELWFWOBGLMWFAQWGWSWHWTHWFABELWFAB
+      GLMWEWIWJWEWIKNWEBUEDZWIKQWEBWEUKOZBUFUGZWEUHUIWEWIKWJXCWEBXBULUJVAWEWKCD
+      ZRZWNRZWOBHIZWRXFXGRZWPWMBUMFZWQHXHWPWLBWKUNFZUMFZXIHXHXAXDWPXKQXHBXFWEXG
+      WEXDWNUOZPZOXFXDXGWEXDWNUPZPZBWKUQSXHWLWMXJBXFWLNDZXGXFBNDZXDXPXFBXLTZXNB
+      WKURSPZXFWMNDXGXFWMXFBWKXLXNUSTPXHBWKXFXQXGXRPZXFWKNDXGXFWKXNTPZUTXTXHJWL
+      XHVBXSXHJWLWBIZWKBHIZXHWKWOBYAXFWONDXGXFWOXFXDWOCDZXNWKVCUGZTPXTXHWKYAVDX
+      FXGVEVFZXHWEXDYBYCVGXMXOWKBVHSVIVJXHJXJHIYCYFXHBWKXTYAVKVIXFWNXGXEWNVEPXH
+      JWKHIXJBHIXHWKXOVLXHBWKXTYAVMVNVOVPXFWQXIQXGXFBWKXFBXLOXNVQPVRXFXGVSZRZWP
+      JWQXFWPNDZYGXFXQYDYIXRYEBWOURSPZYHVBZYHWQXFWQCDYGXFBWOXLYEUSPZTYHWPJHIJWP
+      WBIZVSYHYMXGXFYGVEXFYMXGVGZYGXFWEYDYNXLYEWOBVHSPVTYHWPJYJYKWAVIYHWQYLVLVF
+      WCWD $.
+  $}
+
+  ${
     $d K m $.  $d M m $.  $d N m $.
     $( If an integer divides another integer, then it also divides any of its
        powers.  (Contributed by Scott Fenton, 7-Apr-2014.)  (Revised by Mario

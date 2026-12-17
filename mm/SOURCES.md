@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence) and [ninth batch](#public-proofs-of-collection-countability-and-recursion) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion) and [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -554,3 +554,53 @@ The 53 proofs from earlier set.mm revisions include five labels prefixed with `h
 The nf.mm ports express the class of singleton subsets of A as the intersection of its power class with Scott Fenton’s existing class of singletons. For `infchn`, OpenAI Codex removed the requirement that the family itself be a set. If the family had a finite member, it would have a minimal member among that member’s subsets, contradicting the deletion property.
 
 Forematics, Metamath and mmverify.py verified all 63,721 proofs. Metamath checked markup and mathbox independence. All 111 new proofs avoid the axiom of choice. The subset collection proof uses only extensionality, replacement and power set beyond logic and definitions. The additions introduce no axioms, symbols or definitions.
+
+## Public proofs of convergence, group actions and geometry
+
+These 130 additions build on [the core at a211f1d](https://github.com/treeform/forematics/commit/a211f1db8010a828039d02285f88dfcbeacac4f9). The count includes supporting lemmas, adaptations and historical formulations. Each proof credits its contributors. The tables link to the source revisions.
+
+### Real sequences, continuity and derivatives
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Convergence with a C/n bound and the Newton iteration for square roots (`cvg1n`, `resqrexlemcvg`, `resqrexlemex`) | Jim Kingdon and Mario Carneiro | 3 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Continuity of the maximum, minimum and a piecewise linear function that vanishes on the unit interval (`iset-maxcncf`, `iset-mincncf`, `hovercncf`) | Jim Kingdon | 3 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Integer powers as a group homomorphism and limits of compositions on punctured domains (`iset-expghmap`, `iset-limccoap`) | Mario Carneiro, with revisions by Alexander van der Vekens and Jim Kingdon | 2 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| The derivative as a union over the interior of the domain and a bound on its differentiability set (`iset-dvfvalap`, `dvbssntrcntop`) | Mario Carneiro, with revisions by Jim Kingdon | 2 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+
+The proof of `cvg1n` converts a pair of strict inequalities into an absolute error bound, applies `climrecvg1n` and converts back to the original formulation. The next two proofs use this result to construct a nonnegative square root by Newton’s method. OpenAI Codex adapted the iset.mm proofs to the classical core, translating numerical apartness to inequality and identifying the metric topology and the punctured domains in the derivative formulas.
+
+### Group actions and representatives
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Nonsolvability of symmetric groups of degree at least five, automorphisms of radical extensions and the symmetric action on generic roots (`symgnabseries`, `rimradicalabl`, `mplfracautgim`) | Beckett Kaplinski, with OpenAI Codex | 37 | [PR 5643](https://github.com/metamath/set.mm/pull/5643) · [a65b6ca](https://github.com/metamath/set.mm/blob/a65b6caf455a9f02bda6aa9d7609de26c3260848/set.mm) |
+| Equivalence class representatives and induced operations, including order, commutativity, associativity and distributivity (`ngereq`, `ngord`, `ngoprcom`, `ngoprass`, `ngoprdi`) | Mario Carneiro, with expanded steps by Norman Megill and Mario Carneiro, adapted by OpenAI Codex | 13 | [Dante-Broggi/set.mm · 0664d89](https://github.com/Dante-Broggi/set.mm/blob/0664d89fab4403ff3f6e1c48a4c372454a4736e1/set.mm#L83596-L83779) · [CC0](https://github.com/Dante-Broggi/set.mm/blob/0664d89fab4403ff3f6e1c48a4c372454a4736e1/set.mm#L15-L17) |
+
+The results from PR 5643 are from the first public revision. The obstruction to an abelian series in `symgnabseries` applies to finite symmetric groups of degree at least five. This is an intermediate result for problem 16. The step from nonsolvability to the general polynomial of every higher degree remains open in this edition.
+
+[Mario Carneiro’s real-number construction](https://github.com/Dante-Broggi/set.mm/commit/0664d89fab4403ff3f6e1c48a4c372454a4736e1) contains 13 general results on representatives. The draft omits distinct-variable declarations needed by several proofs. The port keeps all 13 conclusions, explicitly quantifies the auxiliary variables in the hypotheses, supplies freshness conditions for those variables and omits unused hypotheses. It writes out the historical equivalence predicate to avoid adding a relationhood requirement. All 13 proofs now verify.
+
+### Singletons and equinumerosity
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Equinumerosity and finiteness of classes of singleton subsets, Cantor’s inequality and equality of relations on singletons (`nf-enpw1`, `nf-nenpw1pw`, `nf-pw1fin`, `nf-sikexlem`) | Scott Fenton, adapted with OpenAI Codex using the singleton bijection and a syllogism by Norman Megill | 5 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Equinumerosity classes of the empty set, singletons and power sets (`nf-df0c2`, `nf-df1c3g`, `nf-ncpwpw1`, `nf-ncpw1pwneg`) | Scott Fenton, adapted with OpenAI Codex | 9 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+The nf.mm results use the existing class of singletons and equivalence classes under equinumerosity. The map sending each element to its singleton supplies the bijection needed for the cardinality arguments. No axioms of New Foundations are assumed.
+
+### Earlier set.mm editions
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Function equality on covers, finite support in group sums and free modules, and integer primes (`eqfnung2`, `hist-haustsmsid`, `hist-frlmsslsp`, `dfprime2`) | Mario Carneiro, Stefan O'Rear and Frédéric Liné, with expanded steps by Norman Megill and Jeff Hankins, including a shortening by Wolf Lammen | 39 | [set.mm 1-Feb-2017 · 7a76260](https://github.com/metamath/set.mm/blob/7a7626033a8d86eb185d1830b5b1d6b2d92772f8/set.mm) |
+| Dyadic intervals inside a prescribed half-open neighborhood (`dya2iocseg`) | Thierry Arnoux | 1 | [set.mm 29-Nov-2017 · 8e13d44](https://github.com/metamath/set.mm/blob/8e13d44591910d2bfc32f143b14030316da84459/set.mm) |
+| The entries of a two-by-two matrix times a column vector (`ma2muvecfv`) | Alexander van der Vekens | 1 | [set.mm 08-Feb-2019 · f884220](https://github.com/metamath/set.mm/blob/f88422073849d28e93cc18143e2618e1d95ac080/set.mm) |
+| Equality and sethood for unions with tagged products (`bj-uxtageq`, `bj-uxtagex`) | Benoît Jubin | 2 | [set.mm 4-Apr-2019 · 3b3dda1](https://github.com/metamath/set.mm/blob/3b3dda170e1447fc325b353b8c1bfcd0975e4d0f/set.mm) |
+| Rays defined by betweenness, opposite sides of a line and unique triangle construction in a specified half-plane (`hist-opphl`, `hist-trgcopyeu`) | Thierry Arnoux | 12 | [set.mm 8-Aug-2020 · f40c4c7](https://github.com/metamath/set.mm/blob/f40c4c73ad32efd09ac1a9113689631d4150fd15/set.mm) |
+| The primorial is at most the least common multiple of the first n positive integers (`prmorlelcms`) | Alexander van der Vekens | 1 | [set.mm 27-Aug-2020 · 0b9ce73](https://github.com/metamath/set.mm/blob/0b9ce7324f061a4218153f91e39c01be31043966/set.mm) |
+
+The group sums and free module results use explicit expressions for the support of a function. In the geometry proofs, `hist-opphllem3` and `hist-opphllem4` treat special cases used to prove the more general `hist-opphllem6` and `hist-opphllem5` respectively.
+
+Forematics, Metamath and mmverify.py verified all 63,867 proofs. Metamath also checked markup and mathbox independence. The 130 additions introduce no axioms, symbols or definitions. All existing statements and proofs are unchanged.

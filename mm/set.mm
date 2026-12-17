@@ -199473,6 +199473,382 @@ $)
       UVIVWHABDFUORUSUVRJLVYGYDYOUVEUVF $.
   $}
 
+  ${
+    $d k B $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    $d n F $.
+    $d n Z $.
+    $d n k $.
+    isumabsle.1 $e |- Z = ( ZZ>= ` M ) $.
+    isumabsle.2 $e |- ( ph -> M e. ZZ ) $.
+    isumabsle.3 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) = A ) $.
+    isumabsle.4 $e |- ( ( ph /\ k e. Z ) -> A e. CC ) $.
+    isumabsle.5 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. RR ) $.
+    isumabsle.6 $e |- ( ( ph /\ k e. Z ) -> ( abs ` A ) <_ ( G ` k ) ) $.
+    isumabsle.7 $e |- ( ph -> seq M ( + , G ) ~~> B ) $.
+    $( If the absolute values of the terms of a series are bounded by the
+       terms of a series with sum ` B ` , then the absolute value of its sum is
+       at most ` B ` .  The first series converges by ~ cvgcmp and ~ abscvgcvg
+       .  Compare ~ isumabs .  Ported from theorem "tsum__of__norm__bounded" in
+       Lean's Mathlib (Mathlib.Analysis.Normed.Group.InfiniteSum).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    isumabsle $p |- ( ph -> ( abs ` sum_ k e. Z A ) <_ B ) $=
+      ( cabs cfv cli cle wcel vn csu caddc cseq cdm wbr cv cmpt wa cr eqid wceq
+      fveq2 fveq2d simpr cc eqeltrd abscld fvmptd3 cuz uzid syl eleqtrrdi eqtrd
+      cz climrel releldmi cc0 absge0d breqtrrd syl2anc eqbrtrd cvgcmp abscvgcvg
+      simpl climdm sylib isumclim climcl recnd isumrecl eqeltrrd iserabs iserle
+      eqidd letrd ) AHBDUBZPQUCEGUDZRQZPQZCSAWGWIPABWIDEGHIJKLAWHRUEZTWHWIRUFZA
+      DUAHUAUGZEQZPQZUHZEGHIJADUGZHTZUIZUAWQWOWQEQZPQZHWPUJWPUKWMWQULWNWTPWMWQE
+      UMUNAWRUOWSWTWSWTBUPKLUQZURUSZXBADFWPGGHIAGGUTQZHAGVETGXDTJGVAVBIVCMWSWQW
+      PQZBPQZUJWSXEXAXFXCWSWTBPKUNVDZWSBLURZUQZAUCFGUDZCRUFXJWKTOXJCRVFVGVBZAWQ
+      XDTZUIZAWRVHXESUFAXLVOZXMWQXDHAXLUOIVCZWSVHXFXESWSBLVIXGVJVKXMAWRXEWQFQZS
+      UFXNXOWSXEXFXPSXGNVLZVKVMZVNWHVPVQZVRUNAWJUCWPGUDZRQZCAWIAWLWIUPTXSWIWHVS
+      VBURAHXFDUBYAUJAXFYADWPGHIJXGWSXFXHVTAXTWKTXTYARUFXRXTVPVQZVRAXFDWPGHIJXG
+      XHXRWAWBAHXPDUBCUJAXPCDFGHIJWSXPWEZWSXPMVTOVRAXPDFGHIJYCMXKWAWBAWIYADEWPG
+      HIXSYBJXBXCWCAYACDWPFGHIJYBOXIMXQWDWFVL $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k F $.
+    $d k G $.
+    $d k M $.
+    $d k Z $.
+    $d k ph $.
+    iserabsle.1 $e |- Z = ( ZZ>= ` M ) $.
+    iserabsle.2 $e |- ( ph -> M e. ZZ ) $.
+    iserabsle.3 $e |- ( ph -> seq M ( + , F ) ~~> A ) $.
+    iserabsle.4 $e |- ( ph -> seq M ( + , G ) ~~> B ) $.
+    iserabsle.5 $e |- ( ( ph /\ k e. Z ) -> ( F ` k ) e. CC ) $.
+    iserabsle.6 $e |- ( ( ph /\ k e. Z ) -> ( G ` k ) e. RR ) $.
+    iserabsle.7 $e |- ( ( ph /\ k e. Z ) -> ( abs ` ( F ` k ) ) <_ ( G ` k ) )
+      $.
+    $( If the absolute values of the terms of a convergent series are
+       bounded by the terms of a series with sum ` B ` , then the absolute
+       value of its sum is at most ` B ` .  Compare ~ iserabs .  Ported from
+       theorem "HasSum.norm__le__of__bounded" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.InfiniteSum).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iserabsle $p |- ( ph -> ( abs ` A ) <_ B ) $=
+      ( cv cfv csu cabs cle wcel wa eqidd isumclim fveq2d isumabsle eqbrtrrd )
+      AHDPZEQZDRZSQBSQCTAUJBSAUIBDEGHIJAUHHUAUBUIUCZMKUDUEAUICDEFGHIJUKMNOLUFUG
+      $.
+  $}
+
+  ${
+    $d k A $.
+    $( Bound for the absolute value of the sum of a geometric series.
+       Mathlib states it in a normed ring with an extra term, the norm of 1
+       minus 1, which is zero here.  Compare ~ geoisum .  Ported from theorem
+       "tsum__geometric__le__of__norm__lt__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Normed).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geoisumabsle $p |- ( ( A e. CC /\ ( abs ` A ) < 1 ) -> ( abs ` sum_ k
+        e. NN0 ( A ^ k ) ) <_ ( 1 / ( 1 - ( abs ` A ) ) ) ) $=
+      ( cc wcel cabs cfv c1 clt wbr co cmin cdiv cle cc0 crp abscld abs1 oveq1i
+      cr wb wa cn0 cv cexp csu geoisum fveq2d 1cnd simpl subcld wne simpr difrp
+      1red syl2anc mpbid abs2difd eqbrtrrid rpgecl syl3anc rpgt0d absgt0 mpbird
+      syl absdivd eqtrdi eqtrd 0le1 a1i lediv2ad eqbrtrd ) ACDZAEFZGHIZUAZUBABU
+      CUDJBUEZEFZGGAKJZEFZLJZGGVMKJZLJMVOVQGVRLJZEFZVTVOVPWBEABUFUGVOWCGEFZVSLJ
+      VTVOGVRVOUHZVOGAWEVLVNUIZUJZVOVRNUKZNVSHIZVOVSVOWAODZVSSDWAVSMIVSODVOVNWJ
+      VLVNULVOVMSDGSDVNWJTVOAWFPVOUNZVMGUMUOUPZVOVRWGPVOWAWDVMKJVSMWDGVMKQRVOGA
+      WEWFUQURZWAVSUSUTZVAVOVRCDWHWITWGVRVBVDVCVEWDGVSLQRVFVGVOWAVSGWLWNWKNGMIV
+      OVHVIWMVJVK $.
+  $}
+
+  ${
+    $d k n $.
+    $d k A $.
+    $d k M $.
+    $d n A $.
+    $d n M $.
+    $( The sum of a geometric series starting at the term of index ` M ` .
+       Compare ~ geolim2 and ~ geoisum .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isumgeouz $p |- ( ( A e. CC /\ ( abs ` A ) < 1 /\ M e. NN0 ) -> sum_ k
+        e. ( ZZ>= ` M ) ( A ^ k ) = ( ( A ^ M ) / ( 1 - A ) ) ) $=
+      ( vn cc wcel cabs cfv c1 clt wbr cn0 w3a cv cexp co cmin cdiv eqid adantr
+      cuz simp3 nn0zd wa oveq2 simpr simp1 eluznn0 syl2anc expcld fvmptd3 simp2
+      cmpt geolim2 isumclim ) AEFZAGHIJKZCLFZMZABNZOPZACOPIAQPRPBDCUAHZADNZOPZU
+      MZCVBVBSUSCUPUQURUBZUCUSUTVBFZUDZDUTVDVAVBVEEVESVCUTAOUEUSVGUFZVHAUTUSUPV
+      GUPUQURUGZTVHURVGUTLFUSURVGVFTVIUTCUHUIUJZUKZVKUSABVECVJUPUQURULVFVLUNUO
+      $.
+  $}
+
+  ${
+    $d k N $.
+    $( The tail of the geometric series 1 + 1/2 + 1/4 + ... from the term of
+       index ` N ` sums to twice that term.  Compare ~ isumgeohalf .  Ported
+       from theorem "tsum__geometric__inv__two__ge" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isumgeohalfuz $p |- ( N e. NN0 -> sum_ k e. ( ZZ>= ` N ) ( ( 1 / 2 ) ^
+        k ) = ( 2 x. ( ( 1 / 2 ) ^ N ) ) ) $=
+      ( wcel cfv c1 c2 cdiv cexp cmul clt wbr wceq halfcn cc0 oveq2i eqtrdi a1i
+      co cc 2ne0 cn0 cuz cv csu cmin cabs halfge0 halfre absidi halflt1 eqbrtri
+      cle ax-mp isumgeouz mp3an12 1mhlfehlf expcld 2cnd wne recne0d divrecd 2cn
+      id recrec mp2an mulcomd eqtrd ) BUACZBUBDEFGRZAUCHRAUDZVIBHRZVIGRZFVKIRZV
+      HVJVKEVIUERZGRZVLVISCZVIUFDZEJKVHVJVOLMVQVIEJNVIULKVQVILUGVIUHUIUMUJUKVIA
+      BUNUOVNVIVKGUPOPVHVLVKFIRZVMVHVLVKEVIGRZIRVRVHVKVIVHVIBVPVHMQZVHVCUQZVTVH
+      FVHURZFNUSZVHTQUTVAVSFVKIFSCWCVSFLVBTFVDVEOPVHVKFWAWBVFVGVG $.
+  $}
+
+  ${
+    $d k n $.
+    $( The geometric series 1 + 1/2 + 1/4 + ... converges to 2.  Compare ~
+       isumgeohalf and ~ geo2lim .  Ported from theorem
+       "hasSum__geometric__two" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geolimhalf $p |- seq 0 ( + , ( n e. NN0 |-> ( ( 1 / 2 ) ^ n ) ) ) ~~> 2
+        $=
+      ( vk caddc cn0 c1 c2 cdiv co cv cexp cc0 cli wbr wtru wcel halfcn a1i clt
+      cc wceq cmpt cseq cmin cabs cfv cle halfge0 halfre absidi halflt1 eqbrtri
+      ax-mp wa oveq2 simpr expcld fvmptd3 geolim mptru 1mhlfehlf oveq2i wne 2cn
+      eqid 2ne0 recrec mp2an eqtri breqtri ) CADEFGHZAIZJHZUAZKUBZEEVJUCHZGHZFL
+      VNVPLMNVJBVMVJSOZNPQVJUDUEZERMNVRVJERKVJUFMVRVJTUGVJUHUIULUJUKQNBIZDOZUMZ
+      AVSVLVJVSJHDVMSVMVDVKVSVJJUNNVTUOZWAVJVSVQWAPQWBUPUQURUSVPEVJGHZFVOVJEGUT
+      VAFSOFKVBWCFTVCVEFVFVGVHVI $.
+  $}
+
+  ${
+    $d k n $.
+    $d k A $.
+    $d k ph $.
+    $d n A $.
+    geolimhalf2.1 $e |- ( ph -> A e. CC ) $.
+    $( The series A/2 + A/4 + A/8 + ... converges to ` A ` .  Mathlib states
+       it for real numbers.  Compare ~ isumgeohalf2 and ~ geo2lim .  Ported
+       from theorem "hasSum__geometric__two'" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geolimhalf2 $p |- ( ph -> seq 0 ( + , ( n e. NN0 |-> ( ( A / 2 ) / ( 2
+        ^ n ) ) ) ) ~~> A ) $=
+      ( vk caddc cn0 c2 cdiv co cv cexp cmpt cc0 cmul a1i wcel cc oveq2d eqtr4d
+      cseq cli c1 nn0uz 0zd 2cnd wne 2ne0 divcld wbr geolimhalf cfv oveq2 simpr
+      wa eqid halfcn expcld fvmptd3 eqeltrd wceq adantr expne0d exprecd divrecd
+      nn0zd isermulc2 divcan1d breqtrd ) AFCGBHIJZHCKZLJZIJZMZNUAVJHOJBUBAHVJEC
+      GUCHIJZVKLJZMZVNNGUDAUEABHDAUFZHNUGZAUHPZUIZFVQNUAHUBUJACUKPAEKZGQZUOZWBV
+      QULZVOWBLJZRWDCWBVPWFGVQRVQUPVKWBVOLUMAWCUNZWDVOWBVORQWDUQPWGURZUSZWHUTWD
+      WBVNULZVJWFOJZVJWEOJWDWJVJHWBLJZIJZWKWDCWBVMWMGVNRVNUPVKWBVAVLWLVJIVKWBHL
+      UMSWGWDVJWLAVJRQWCWAVBZWDHWBWDUFZWGURZWDHWBWOVSWDUHPZWDWBWGVFZVCZUIUSWDWK
+      VJUCWLIJZOJWMWDWFWTVJOWDHWBWOWQWRVDSWDVJWLWNWPWSVETTWDWEWFVJOWISTVGABHDVR
+      VTVHVI $.
+  $}
+
+  ${
+    $d n A $.
+    cvggeohalf2.1 $e |- ( ph -> A e. CC ) $.
+    $( The series A/2 + A/4 + A/8 + ... converges.  Mathlib states it for
+       real numbers.  Compare ~ cvggeohalf .  Ported from theorem
+       "summable__geometric__two'" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cvggeohalf2 $p |- ( ph -> seq 0 ( + , ( n e. NN0 |-> ( ( A / 2 ) / ( 2
+        ^ n ) ) ) ) e. dom ~~> ) $=
+      ( caddc cn0 c2 cdiv co cv cexp cmpt cc0 cseq cli wbr cdm wcel geolimhalf2
+      climrel releldmi syl ) AECFBGHIGCJKIHILMNZBOPUCOQRABCDSUCBOTUAUB $.
+  $}
+
+  ${
+    $d k n $.
+    $d k N $.
+    $( A partial sum of the geometric series 1 + 1/2 + 1/4 + ... is at most
+       2.  Compare ~ isumgeohalf .  Ported from theorem
+       "sum__geometric__two__le" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fzogeohalfle $p |- ( N e. NN0 -> sum_ k e. ( 0 ..^ N ) ( ( 1 / 2 ) ^ k
+        ) <_ 2 ) $=
+      ( vn cn0 wcel cc0 cfzo co c1 c2 cdiv cv cexp csu cle cmpt nn0uz 0zd a1i
+      cc cfn fzofi wss 0nn0 fzossnn0 ax-mp wa oveq2 simpr halfcn expcld fvmptd3
+      eqid cr halfre reexpcld wbr halfge0 expge0d caddc cseq cli cdm cvggeohalf
+      isumless isumgeohalf breqtrdi ) BDEZFBGHZIJKHZALZMHZANDVLANJOVHVIVLACDVJC
+      LZMHZPZFDQVHRVIUAEVHFBUBSVIDUCZVHFDEVPUDFBUEUFSVHVKDEZUGZCVKVNVLDVOTVOUMV
+      MVKVJMUHVHVQUIZVRVJVKVJTEVRUJSVSUKULVRVJVKVJUNEVRUOSZVSUPVRVJVKVTVSFVJOUQ
+      VRURSUSUTVOFVAVBVCEVHCVDSVEAVFVG $.
+  $}
+
+  ${
+    $d k n $.
+    $d k A $.
+    $d k F $.
+    $d k G $.
+    $d k ph $.
+    $d n A $.
+    cvgrecexp.1 $e |- ( ph -> A e. RR ) $.
+    cvgrecexp.2 $e |- ( ph -> 1 < A ) $.
+    cvgrecexp.3 $e |- ( ( ph /\ k e. NN0 ) -> ( G ` k ) e. NN0 ) $.
+    cvgrecexp.4 $e |- ( ( ph /\ k e. NN0 ) -> k <_ ( G ` k ) ) $.
+    cvgrecexp.5 $e |- ( ( ph /\ k e. NN0 ) -> ( F ` k ) = ( 1 / ( A ^ ( G ` k )
+      ) ) ) $.
+    $( A series whose terms are reciprocals of powers of a number greater
+       than one, with exponents at least the index, converges.  Compare ~
+       cvggeo .  Ported from theorem "summable__one__div__pow__of__le" in
+       Lean's Mathlib (Mathlib.Analysis.SpecificLimits.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cvgrecexp $p |- ( ph -> seq 0 ( + , F ) e. dom ~~> ) $=
+      ( cn0 c1 co cexp cc0 wcel cfv cr wbr cle vn cdiv cmpt nn0uz 0nn0 a1i eqid
+      cv wa oveq2 simpr 0red 1red clt 0lt1 lttrd elrpd rpreccld adantr reexpcld
+      rpred fvmptd3 eqeltrd crp nn0zd rpexpcld recnd cabs rpge0d absidd syl2anc
+      wb recgt1 mpbid eqbrtrd cvggeo cuz simpl eleqtrrdi breqtrrd 0le1 ltled cz
+      eluz mpbird leexp2ad lediv2ad rpne0d exprecd eqtrd cvgcmp ) ACUAKLBUBMZUA
+      UHZNMZUCZDOOKUDOKPAUEUFACUHZKPZUIZWPWOQZWLWPNMZRWRUAWPWNWTKWORWOUGWMWPWLN
+      UJAWQUKZWRWLWPAWLRPWQAWLABABFAOLBAULAUMZFOLUNSAUOUFGUPZUQZURZVAZUSXAUTZVB
+      ZXGVCWRWPDQZLBWPEQZNMZUBMZRJWRXLWRXKWRBXJABVDPWQXDUSZWRXJHVEZVFZURZVAVCAW
+      LCWOAWLXFVGAWLVHQWLLUNAWLXFAWLXEVIVJALBUNSZWLLUNSZGABRPOBUNSXQXRVLFXCBVMV
+      KVNVOXHVPAWPOVQQZPZUIZAWQOXITSAXTVRZYAWPXSKAXTUKUDVSZWROXLXITWRXLXPVIJVTV
+      KYAAWQXIWSTSYBYCWRXIXLWSTJWRXLLBWPNMZUBMZWSTWRYDXKLWRBWPXMWRWPXAVEZVFXOWR
+      UMOLTSWRWAUFWRBWPXJWRBXMVAZALBTSWQALBXBFGWBUSWRXJWPVQQPZWPXJTSZIWRWPWCPXJ
+      WCPYHYIVLYFXNWPXJWDVKWEWFWGWRWSWTYEXHWRBWPWRBYGVGWRBXMWHYFWIWJVTVOVKWK $.
+  $}
+
+  ${
+    $d k A $.
+    $( The sum of a geometric series times one minus its ratio is one.
+       Compare ~ geoisum .  Ported from theorem "geom__series__mul__neg" in
+       Lean's Mathlib (Mathlib.Analysis.SpecificLimits.Normed).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    geoisummul $p |- ( ( A e. CC /\ ( abs ` A ) < 1 ) -> ( sum_ k e. NN0 (
+        A ^ k ) x. ( 1 - A ) ) = 1 ) $=
+      ( cc wcel cabs cfv c1 clt wbr wa cn0 cv cexp co csu cmin cmul geoisum wne
+      cdiv oveq1d 1cnd simpl subcld abscld simpr ltned wceq abs1 eqtrdi necon3i
+      fveq2 syl necomd subne0d recid2d eqtrd ) ACDZAEFZGHIZJZKABLMNBOZGAPNZQNGV
+      CTNZVCQNGVAVBVDVCQABRUAVAVCVAGAVAUBZURUTUCZUDVAGAVEVFVAAGVAUSGSAGSVAUSGVA
+      AVFUEURUTUFUGAGUSGAGUHUSGEFGAGEULUIUJUKUMUNUOUPUQ $.
+  $}
+
+  ${
+    $d k A $.
+    $( One minus the ratio of a geometric series times its sum is one.
+       Compare ~ geoisummul .  Ported from theorem "mul__neg__geom__series" in
+       Lean's Mathlib (Mathlib.Analysis.SpecificLimits.Normed).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    geoisummul2 $p |- ( ( A e. CC /\ ( abs ` A ) < 1 ) -> ( ( 1 - A ) x.
+        sum_ k e. NN0 ( A ^ k ) ) = 1 ) $=
+      ( cc wcel cabs cfv c1 clt wbr wa cmin co cn0 cv cexp csu cmul geoisum wne
+      cdiv oveq2d 1cnd simpl subcld abscld simpr ltned wceq abs1 eqtrdi necon3i
+      fveq2 syl necomd subne0d recidd eqtrd ) ACDZAEFZGHIZJZGAKLZMABNOLBPZQLVBG
+      VBTLZQLGVAVCVDVBQABRUAVAVBVAGAVAUBZURUTUCZUDVAGAVEVFVAAGVAUSGSAGSVAUSGVAA
+      VFUEURUTUFUGAGUSGAGUHUSGEFGAGEULUIUJUKUMUNUOUPUQ $.
+  $}
+
+  ${
+    $d k A $.
+    $( One plus the ratio of a geometric series times its sum.  Compare ~
+       geoisummul2 .  Ported from theorem "geom__series__mul__one__add" in
+       Lean's Mathlib (Mathlib.Analysis.SpecificLimits.Normed).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    geoisum1pmul $p |- ( ( A e. CC /\ ( abs ` A ) < 1 ) -> ( ( 1 + A ) x.
+        sum_ k e. NN0 ( A ^ k ) ) = ( ( 2 x. sum_ k e. NN0 ( A ^ k ) ) - 1 ) )
+        $=
+      ( cc wcel cabs cfv c1 clt wbr wa caddc co cn0 cmul cmin wne oveq1d eqtr3d
+      wceq eqtrd cv cexp csu c2 1cnd simpl cdiv subcld abscld simpr ltned fveq2
+      geoisum abs1 eqtrdi necon3i necomd subne0d reccld eqeltrd adddird mullidd
+      subdird geoisummul2 mulcld subaddd subadd2d mpbird eqcomd oveq12d 2timesd
+      syl mpbid addsubassd eqtr4d ) ACDZAEFZGHIZJZGAKLMABUAUBLBUCZNLZVTVTGOLZKL
+      ZUDVTNLZGOLZVSWAGVTNLZAVTNLZKLWCVSGAVTVSUEZVPVRUFZVSVTGGAOLZUGLCABUMVSWJV
+      SGAWHWIUHVSGAWHWIVSAGVSVQGPAGPVSVQGVSAWIUIVPVRUJUKAGVQGAGSVQGEFGAGEULUNUO
+      UPVLUQURUSUTZVAVSWFVTWGWBKVSVTWKVBZVSWBWGVSWBWGSWGGKLVTSZVSVTWGOLZGSWMVSW
+      FWGOLZWNGVSWFVTWGOWLQVSWJVTNLWOGVSGAVTWHWIWKVCABVDRRVSVTWGGWKVSAVTWIWKVEZ
+      WHVFVMVSVTGWGWKWHWPVGVHVIVJTVSWEVTVTKLZGOLWCVSWDWQGOVSVTWKVKQVSVTVTGWKWKW
+      HVNTVO $.
+  $}
+
+  ${
+    $d k n $.
+    $d k A $.
+    $d n A $.
+    $( The ratio of a geometric series times its sum is the sum of the
+       series shifted by one term.  Compare ~ geoisum1 .  Ported from theorem
+       "geom__series__mul__shift" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Normed).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    geoisummulsh $p |- ( ( A e. CC /\ ( abs ` A ) < 1 ) -> ( A x. sum_ k e.
+        NN0 ( A ^ k ) ) = sum_ k e. NN0 ( A ^ ( k + 1 ) ) ) $=
+      ( vn cc wcel cabs cfv c1 clt wbr wa cn0 cv cexp csu cmul caddc cmpt simpr
+      co cc0 nn0uz 0zd eqid oveq2 simpl adantr expcld fvmptd3 isummulc2 mulcomd
+      cvggeo expp1d eqtr4d sumeq2dv eqtrd ) ADEZAFGHIJZKZALABMZNTZBOPTLAVAPTZBO
+      LAUTHQTNTZBOUSVAABCLACMZNTZRZUALUBUSUCUSUTLEZKZCUTVEVALVFDVFUDVDUTANUEUSV
+      GSZVHAUTUSUQVGUQURUFZUGZVIUHZUIZVLUSABVFVJUQURSVMULVJUJUSLVBVCBVHVBVAAPTV
+      CVHAVAVKVLUKVHAUTVKVIUMUNUOUP $.
+  $}
+
+  ${
+    $d k A $.
+    $d k F $.
+    $d k ph $.
+    cvggeoabs.1 $e |- ( ph -> A e. CC ) $.
+    cvggeoabs.2 $e |- ( ph -> ( abs ` A ) < 1 ) $.
+    cvggeoabs.3 $e |- ( ( ph /\ k e. NN0 ) -> ( F ` k ) = ( abs ` ( A ^ k ) ) )
+      $.
+    $( The series of absolute values of a geometric series with ratio of
+       absolute value less than one converges.  Compare ~ cvggeo .  Ported from
+       theorem "summable__norm__geometric__of__norm__lt__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecificLimits.Normed).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cvggeoabs $p |- ( ph -> seq 0 ( + , F ) e. dom ~~> ) $=
+      ( cabs cfv abscld recnd c1 clt absge0d absidd eqbrtrd cv wcel cexp co cn0
+      wa cc adantr simpr absexpd eqtrd cvggeo ) ABHIZCDAUIABEJZKAUIHIUILMAUIUJA
+      BENOFPACQZUARZUBZUKDIBUKSTHIUIUKSTGUMBUKABUCRULEUDAULUEUFUGUH $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

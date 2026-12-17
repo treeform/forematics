@@ -574985,6 +574985,572 @@ $)
       1 ) , x ) ) ) ) ) ) ) ) ) ) ) ) $.
   $}
 
+  ${
+    $d g x $.
+    $( The negation ` FNeg ` of ~ df-fneg is a function on all nonnegative
+       integers.  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegfn $p |- FNeg Fn NN0 $=
+      ( vx vg cvv cv cfv cc0 wceq c1 cnpair co caddc c2 c3 c4 c5 c6 c7 c8 cif
+      c9 cfneg cctag ccarg ccfst ccsnd cmpo df-fneg nn0frecs1 ) UAABCCADZUBEZFG
+      HUIUCEZIJHKJUJHGFUKIJHKJUJLGMUKIJHKJUJMGLUKIJHKJUJNGOUKIJHKJUJOGNUKIJHKJU
+      JPGQUIUDEBDZEUIUEEULEIJZIJHKJUJQGPUMIJHKJUJRGTUKULEZIJHKJUJTGRUNIJHKJUISS
+      SSSSSSSSUFABUGUH $.
+  $}
+
+  ${
+    $d g x N $.
+    $( The value of ` FNeg ` at a nonnegative integer ` N ` , unfolded from
+       its definition ~ df-fneg with ~ nn0frecsval .  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegval $p |- ( N e. NN0 -> ( FNeg ` N ) = if ( ( CTag ` N ) = 0 , ( (
+        1 NPair ( CArg ` N ) ) + 1 ) , if ( ( CTag ` N ) = 1 , ( ( 0 NPair (
+        CArg ` N ) ) + 1 ) , if ( ( CTag ` N ) = 2 , ( ( 3 NPair ( CArg ` N ) )
+        + 1 ) , if ( ( CTag ` N ) = 3 , ( ( 2 NPair ( CArg ` N ) ) + 1 ) , if (
+        ( CTag ` N ) = 4 , ( ( 5 NPair ( CArg ` N ) ) + 1 ) , if ( ( CTag ` N )
+        = 5 , ( ( 4 NPair ( CArg ` N ) ) + 1 ) , if ( ( CTag ` N ) = 6 , ( ( 7
+        NPair ( ( ( FNeg |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) NPair ( ( FNeg |` (
+        0 ..^ N ) ) ` ( CSnd ` N ) ) ) ) + 1 ) , if ( ( CTag ` N ) = 7 , ( ( 6
+        NPair ( ( ( FNeg |` ( 0 ..^ N ) ) ` ( CFst ` N ) ) NPair ( ( FNeg |` (
+        0 ..^ N ) ) ` ( CSnd ` N ) ) ) ) + 1 ) , if ( ( CTag ` N ) = 8 , ( ( 9
+        NPair ( ( FNeg |` ( 0 ..^ N ) ) ` ( CArg ` N ) ) ) + 1 ) , if ( ( CTag
+        ` N ) = 9 , ( ( 8 NPair ( ( FNeg |` ( 0 ..^ N ) ) ` ( CArg ` N ) ) ) +
+        1 ) , N ) ) ) ) ) ) ) ) ) ) ) $=
+      ( cfv cc0 wceq c1 cnpair co caddc c2 c3 c4 c5 cif cvv ovexd ifexd eqeq12d
+      eqidd oveq12d ifbieq12d vx vg cn0 wcel cctag ccarg c6 c7 ccfst cfneg cfzo
+      ccsnd c8 c9 id elexd cv df-fneg wa simpl fveq2d simpr fveq12d nn0frecsval
+      cres syl2anc ) AUCUDZVGAUEBZCDZEAUFBZFGZEHGZVHEDZCVJFGZEHGZVHIDZJVJFGZEHG
+      ZVHJDZIVJFGZEHGZVHKDZLVJFGZEHGZVHLDZKVJFGZEHGZVHUGDZUHAUIBZUJCAUKGVEZBZAU
+      LBZWJBZFGZFGZEHGZVHUHDZUGWNFGZEHGZVHUMDZUNVJWJBZFGZEHGZVHUNDZUMXAFGZEHGZA
+      MZMZMZMZMZMZMZMZMZMZNUDAUJBXPDVGUOZVGVIVLXONNVGVKEHOVGVMVOXNNNVGVNEHOVGVP
+      VRXMNNVGVQEHOVGVSWAXLNNVGVTEHOVGWBWDXKNNVGWCEHOVGWEWGXJNNVGWFEHOVGWHWPXIN
+      NVGWOEHOVGWQWSXHNNVGWREHOVGWTXCXGNNVGXBEHOVGXDXFANNVGXEEHOVGAUCXQUPPPPPPP
+      PPPPUAUAUQZUEBZCDZEXRUFBZFGZEHGZXSEDZCYAFGZEHGZXSIDZJYAFGZEHGZXSJDZIYAFGZ
+      EHGZXSKDZLYAFGZEHGZXSLDZKYAFGZEHGZXSUGDZUHXRUIBZUBUQZBZXRULBZUUABZFGZFGZE
+      HGZXSUHDZUGUUEFGZEHGZXSUMDZUNYAUUABZFGZEHGZXSUNDZUMUULFGZEHGZXRMZMZMZMZMZ
+      MZMZMZMZMXPUBUJANUAUBURXRADZUUAWJDZUSZXTVIYCUVFVLXOUVIXSVHCCUVIXRAUEUVGUV
+      HUTZVAZUVICRZQUVIYBVKEEHUVIEEYAVJFUVIERZUVIXRAUFUVJVAZSUVMSUVIYDVMYFUVEVO
+      XNUVIXSVHEEUVKUVMQUVIYEVNEEHUVICCYAVJFUVLUVNSUVMSUVIYGVPYIUVDVRXMUVIXSVHI
+      IUVKUVIIRZQUVIYHVQEEHUVIJJYAVJFUVIJRZUVNSUVMSUVIYJVSYLUVCWAXLUVIXSVHJJUVK
+      UVPQUVIYKVTEEHUVIIIYAVJFUVOUVNSUVMSUVIYMWBYOUVBWDXKUVIXSVHKKUVKUVIKRZQUVI
+      YNWCEEHUVILLYAVJFUVILRZUVNSUVMSUVIYPWEYRUVAWGXJUVIXSVHLLUVKUVRQUVIYQWFEEH
+      UVIKKYAVJFUVQUVNSUVMSUVIYSWHUUGUUTWPXIUVIXSVHUGUGUVKUVIUGRZQUVIUUFWOEEHUV
+      IUHUHUUEWNFUVIUHRZUVIUUBWKUUDWMFUVIYTWIUUAWJUVGUVHVBZUVIXRAUIUVJVAVCUVIUU
+      CWLUUAWJUWAUVIXRAULUVJVAVCSZSUVMSUVIUUHWQUUJUUSWSXHUVIXSVHUHUHUVKUVTQUVIU
+      UIWREEHUVIUGUGUUEWNFUVSUWBSUVMSUVIUUKWTUUNUURXCXGUVIXSVHUMUMUVKUVIUMRZQUV
+      IUUMXBEEHUVIUNUNUULXAFUVIUNRZUVIYAVJUUAWJUWAUVNVCZSUVMSUVIUUOXDUUQXRXFAUV
+      IXSVHUNUNUVKUWDQUVIUUPXEEEHUVIUMUMUULXAFUWCUWESUVMSUVJTTTTTTTTTTVDVF $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( The code ` ( ( 6 NPair ( A NPair B ) ) + 1 ) ` is a conjunction ` ( A
+       /\n B ) ` for all classes, both sides being empty outside the
+       nonnegative integers.  Lemma for ~ fnegor .  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegcodean $p |- ( ( 6 NPair ( A NPair B ) ) + 1 ) = ( A /\n B ) $=
+      ( vx vy cn0 wcel wa c6 cnpair co c1 caddc cann wceq wn c0 cv mpondm0 0ncn
+      cc fcanval eqcomd df-npair oveq2d nn0cn mto intnan ax-mp a1i eqtrd oveq1d
+      cmul intnanr cxp ax-addf fdmi ndmov df-ann eqtr4d pm2.61i ) AEFBEFGZHABIJ
+      ZIJZKLJZABMJZNVAVEVDABUAUBVAOZVDPVEVFVDPKLJZPVFVCPKLVFVCHPIJZPVFVBPHICDCQ
+      ZDQZLJZVKULJVJLJZIABEECDUCZRUDVHPNZVFHEFZPEFZGOVNVPVOVPPTFZSPUEUFUGCDVLIH
+      PEEVMRUHUIUJUKVGPNZVFVQKTFZGOVRVQVSSUMPKTLTTUNTLUOUPUQUHUIUJCDHVIVJIJIJKL
+      JMABEECDURRUSUT $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( The code ` ( ( 7 NPair ( A NPair B ) ) + 1 ) ` is a disjunction ` ( A
+       \/n B ) ` for all classes, both sides being empty outside the
+       nonnegative integers.  Lemma for ~ fnegan .  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegcodeor $p |- ( ( 7 NPair ( A NPair B ) ) + 1 ) = ( A \/n B ) $=
+      ( vx vy cn0 wcel wa c7 cnpair co c1 caddc corn wceq wn c0 cv mpondm0 0ncn
+      cc fcorval eqcomd df-npair oveq2d nn0cn mto intnan ax-mp a1i eqtrd oveq1d
+      cmul intnanr cxp ax-addf fdmi ndmov df-orn eqtr4d pm2.61i ) AEFBEFGZHABIJ
+      ZIJZKLJZABMJZNVAVEVDABUAUBVAOZVDPVEVFVDPKLJZPVFVCPKLVFVCHPIJZPVFVBPHICDCQ
+      ZDQZLJZVKULJVJLJZIABEECDUCZRUDVHPNZVFHEFZPEFZGOVNVPVOVPPTFZSPUEUFUGCDVLIH
+      PEEVMRUHUIUJUKVGPNZVFVQKTFZGOVRVQVSSUMPKTLTTUNTLUOUPUQUHUIUJCDHVIVJIJIJKL
+      JMABEECDURRUSUT $.
+  $}
+
+  ${
+    $d x y A $.
+    $( The code ` ( ( 8 NPair A ) + 1 ) ` is a universal quantification ` (
+       A.n `` A ) ` for all classes, both sides being empty outside the
+       nonnegative integers.  Lemma for ~ fnegex .  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegcodeal $p |- ( ( 8 NPair A ) + 1 ) = ( A.n ` A ) $=
+      ( vx vy cn0 wcel c8 cnpair co c1 caddc caln cfv wceq fcalval eqcomd wn c0
+      wa cv cc id intnand cmul df-npair mpondm0 syl oveq1d 0ncn intnanr ax-addf
+      cxp fdmi ndmov ax-mp a1i eqtrd df-aln fvmptndm eqtr4d pm2.61i ) ADEZFAGHZ
+      IJHZAKLZMVAVDVCANOVAPZVCQVDVEVCQIJHZQVEVBQIJVEFDEZVARPVBQMVEVAVGVEUAUBBCB
+      SZCSZJHZVJUCHVIJHGFADDBCUDUEUFUGVFQMZVEQTEZITEZRPVKVLVMUHUIQITJTTUKTJUJUL
+      UMUNUOUPBDFVHGHIJHKABUQURUSUT $.
+  $}
+
+  ${
+    $d x y A $.
+    $( The code ` ( ( 9 NPair A ) + 1 ) ` is an existential quantification `
+       ( E.n `` A ) ` for all classes, both sides being empty outside the
+       nonnegative integers.  Lemma for ~ fnegal .  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegcodeex $p |- ( ( 9 NPair A ) + 1 ) = ( E.n ` A ) $=
+      ( vx vy cn0 wcel c9 cnpair co c1 caddc cexn cfv wceq fcexval eqcomd wn c0
+      wa cv cc id intnand cmul df-npair mpondm0 syl oveq1d 0ncn intnanr ax-addf
+      cxp fdmi ndmov ax-mp a1i eqtrd df-exn fvmptndm eqtr4d pm2.61i ) ADEZFAGHZ
+      IJHZAKLZMVAVDVCANOVAPZVCQVDVEVCQIJHZQVEVBQIJVEFDEZVARPVBQMVEVAVGVEUAUBBCB
+      SZCSZJHZVJUCHVIJHGFADDBCUDUEUFUGVFQMZVEQTEZITEZRPVKVLVMUHUIQITJTTUKTJUJUL
+      UMUNUOUPBDFVHGHIJHKABUQURUSUT $.
+  $}
+
+  ${
+    $( The negation of an equation is a negated equation.  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegeq $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( A =n B ) ) = ( A
+        =/=n B ) ) $=
+      ( cn0 wcel co cfneg cfv c1 cnpair caddc ccarg cc0 wceq c2 c3 c4 c5 c6 cif
+      eqtrd wa ceqn cnen cctag c7 ccfst cfzo cres ccsnd fceqnn0 fnegval fceqtag
+      c8 syl iftrued eqidd fceqval fveq2d 0nn0 npaircl cargcode syl2anc oveq12d
+      c9 a1i fcneval eqtr4d ) ACDBCDUAZABUBEZFGZHABIEZIEZHJEZABUCEVHVJHVIKGZIEZ
+      HJEZVMVHVJVIUDGZLMZVPVQHMLVNIEHJEVQNMOVNIEHJEVQOMNVNIEHJEVQPMQVNIEHJEVQQM
+      PVNIEHJEVQRMUEVIUFGFLVIUGEUHZGVIUIGVSGIEZIEHJEVQUEMRVTIEHJEVQUMMVDVNVSGZI
+      EHJEVQVDMUMWAIEHJEVISSSSSSSSSZSZVPVHVICDVJWCMABUJVIUKUNVHVRVPWBABULUOTVHV
+      OVLHHJVHHHVNVKIVHHUPZVHVNLVKIEHJEZKGZVKVHVIWEKABUQURVHLCDZVKCDWFVKMWGVHUS
+      VEABUTVKLVAVBTVCWDVCTABVFVG $.
+  $}
+
+  ${
+    $( The negation of a negated equation is an equation.  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegne $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( A =/=n B ) ) = (
+        A =n B ) ) $=
+      ( cn0 wcel co cfneg cfv cc0 cnpair c1 caddc ccarg wceq c2 c3 c4 c5 c6 cif
+      eqtrd wa cnen ceqn cctag c7 ccfst cfzo cres ccsnd fcnenn0 fnegval fcnetag
+      c8 c9 syl wne 0re 0lt1 gtneii a1i eqnetrd neneqd iffalsed iftrued fcneval
+      eqidd fveq2d 1nn0 npaircl cargcode syl2anc oveq12d fceqval eqtr4d ) ACDBC
+      DUAZABUBEZFGZHABIEZIEZJKEZABUCEVOVQHVPLGZIEZJKEZVTVOVQVPUDGZHMZJWAIEJKEZW
+      DJMZWCWDNMOWAIEJKEWDOMNWAIEJKEWDPMQWAIEJKEWDQMPWAIEJKEWDRMUEVPUFGFHVPUGEU
+      HZGVPUIGWHGIEZIEJKEWDUEMRWIIEJKEWDUMMUNWAWHGZIEJKEWDUNMUMWJIEJKEVPSSSSSSS
+      SZSZSZWCVOVPCDVQWMMABUJVPUKUOVOWMWLWCVOWEWFWLVOWDHVOWDJHABULZJHUPVOHJUQUR
+      USUTVAVBVCVOWGWCWKWNVDTTVOWBVSJJKVOHHWAVRIVOHVFVOWAJVRIEJKEZLGZVRVOVPWOLA
+      BVEVGVOJCDZVRCDWPVRMWQVOVHUTABVIVRJVJVKTVLVOJVFVLTABVMVN $.
+  $}
+
+  ${
+    $( The negation of an order comparison is a negated order comparison.
+       This is set.mm infrastructure for codes of formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fneglt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( A <n B ) ) = ( A
+        -.<n B ) ) $=
+      ( cn0 wcel co cfneg cfv c3 cnpair c1 caddc ccarg cc0 wceq c2 c4 cif eqtrd
+      c5 a1i wa cltn cnltn cctag c6 c7 ccfst cfzo cres ccsnd c8 fcltnn0 fnegval
+      c9 syl fclttag wne 0re 2pos gtneii eqnetrd neneqd iffalsed 1re 1lt2 eqidd
+      iftrued fcltval fveq2d npaircl cargcode syl2anc oveq12d fcnltval eqtr4d
+      2nn0 ) ACDBCDUAZABUBEZFGZHABIEZIEZJKEZABUCEVQVSHVRLGZIEZJKEZWBVQVSVRUDGZM
+      NZJWCIEJKEZWFJNZMWCIEJKEZWFONZWEWFHNOWCIEJKEWFPNSWCIEJKEWFSNPWCIEJKEWFUEN
+      UFVRUGGFMVRUHEUIZGVRUJGWLGIEZIEJKEWFUFNUEWMIEJKEWFUKNUNWCWLGZIEJKEWFUNNUK
+      WNIEJKEVRQQQQQQQZQZQZQZWEVQVRCDVSWRNABULVRUMUOVQWRWPWEVQWRWQWPVQWGWHWQVQW
+      FMVQWFOMABUPZOMUQVQMOURUSUTTVAVBVCVQWIWJWPVQWFJVQWFOJWSOJUQVQJOVDVEUTTVAV
+      BVCRVQWKWEWOWSVGRRVQWDWAJJKVQHHWCVTIVQHVFVQWCOVTIEJKEZLGZVTVQVRWTLABVHVIV
+      QOCDZVTCDXAVTNXBVQVPTABVJVTOVKVLRVMVQJVFVMRABVNVO $.
+  $}
+
+  ${
+    $( The negation of a negated order comparison is an order comparison.
+       This is set.mm infrastructure for codes of formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegnlt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( A -.<n B ) ) = (
+        A <n B ) ) $=
+      ( cn0 wcel co cfv c2 cnpair c1 caddc ccarg cc0 wceq c3 cif wne gtneii a1i
+      eqnetrd eqtrd wa cnltn cfneg cltn cctag c4 c5 c6 c7 ccfst cfzo cres ccsnd
+      c8 c9 fcnltnn0 fnegval syl fcnlttag 0re 3pos neneqd iffalsed 1re 1lt3 2re
+      2lt3 iftrued eqidd fcnltval 3nn0 npaircl cargcode syl2anc oveq12d fcltval
+      fveq2d eqtr4d ) ACDBCDUAZABUBEZUCFZGABHEZHEZIJEZABUDEVSWAGVTKFZHEZIJEZWDV
+      SWAVTUEFZLMZIWEHEIJEZWHIMZLWEHEIJEZWHGMZNWEHEIJEZWHNMZWGWHUFMUGWEHEIJEWHU
+      GMUFWEHEIJEWHUHMUIVTUJFUCLVTUKEULZFVTUMFWPFHEZHEIJEWHUIMUHWQHEIJEWHUNMUOW
+      EWPFZHEIJEWHUOMUNWRHEIJEVTOOOOOOZOZOZOZOZWGVSVTCDWAXCMABUPVTUQURVSXCWTWGV
+      SXCXAWTVSXCXBXAVSWIWJXBVSWHLVSWHNLABUSZNLPVSLNUTVAQRSVBVCVSWKWLXAVSWHIVSW
+      HNIXDNIPVSINVDVEQRSVBVCTVSWMWNWTVSWHGVSWHNGXDNGPVSGNVFVGQRSVBVCTVSWOWGWSX
+      DVHTTVSWFWCIIJVSGGWEWBHVSGVIVSWENWBHEIJEZKFZWBVSVTXEKABVJVQVSNCDZWBCDXFWB
+      MXGVSVKRABVLWBNVMVNTVOVSIVIVOTABVPVR $.
+  $}
+
+  ${
+    $( The negation of true is false.  This is set.mm infrastructure for
+       codes of formulas, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fnegtop $p |- ( FNeg ` T.n ) = F.n $=
+      ( ctopn0 cfv wceq c5 cc0 cnpair co c1 caddc c2 cif a1i wne gtneii eqnetrd
+      c3 c4 neneqd iffalsed eqtrd cn0 wcel cfneg cbotn0 fctopnn0 ccarg cctag c6
+      c7 ccfst cfzo cres ccsnd c8 c9 fnegval syl fctoptag 0re 4pos 1re 1lt4 2re
+      id 2lt4 3re 3lt4 iftrued eqidd fctoparg oveq12d df-botn0 eqtr4d ax-mp ) A
+      UAUBZAUCBZUDCUEVOVPDEFGZHIGZUDVOVPDAUFBZFGZHIGZVRVOVPAUGBZECZHVSFGHIGZWBH
+      CZEVSFGHIGZWBJCZPVSFGHIGZWBPCZJVSFGHIGZWBQCZWAWBDCQVSFGHIGWBUHCUIAUJBUCEA
+      UKGULZBAUMBWLBFGZFGHIGWBUICUHWMFGHIGWBUNCUOVSWLBZFGHIGWBUOCUNWNFGHIGAKKKK
+      KZKZKZKZKZKZWAVOVOVPWTCVOVDAUPUQVOWTWPWAVOWTWQWPVOWTWRWQVOWTWSWRVOWCWDWSV
+      OWBEVOWBQEWKVOURLZQEMVOEQUSUTNLORSVOWEWFWRVOWBHVOWBQHXAQHMVOHQVAVBNLORSTV
+      OWGWHWQVOWBJVOWBQJXAQJMVOJQVCVENLORSTVOWIWJWPVOWBPVOWBQPXAQPMVOPQVFVGNLOR
+      STVOWKWAWOXAVHTTVOVTVQHHIVODDVSEFVODVIVSECVOVJLVKVOHVIVKTUDVRCVOVLLVMVN
+      $.
+  $}
+
+  ${
+    $( The negation of false is true.  This is set.mm infrastructure for
+       codes of formulas, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fnegbot $p |- ( FNeg ` F.n ) = T.n $=
+      ( cbotn0 cfv wceq c4 cc0 cnpair co c1 caddc c2 cif a1i wne gtneii eqnetrd
+      c3 c5 neneqd iffalsed eqtrd cn0 wcel cfneg ctopn0 fcbotnn0 ccarg cctag c6
+      c7 ccfst cfzo cres ccsnd c8 c9 fnegval syl fcbottag 0re 5pos 1re 1lt5 2re
+      id 2lt5 3re 3lt5 4re iftrued eqidd fcbotarg oveq12d df-topn0 eqtr4d ax-mp
+      4lt5 ) AUAUBZAUCBZUDCUEVQVRDEFGZHIGZUDVQVRDAUFBZFGZHIGZVTVQVRAUGBZECZHWAF
+      GHIGZWDHCZEWAFGHIGZWDJCZPWAFGHIGZWDPCZJWAFGHIGZWDDCZQWAFGHIGZWDQCZWCWDUHC
+      UIAUJBUCEAUKGULZBAUMBWPBFGZFGHIGWDUICUHWQFGHIGWDUNCUOWAWPBZFGHIGWDUOCUNWR
+      FGHIGAKKKKZKZKZKZKZKZKZWCVQVQVRXECVQVDAUPUQVQXEWTWCVQXEXAWTVQXEXBXAVQXEXC
+      XBVQXEXDXCVQWEWFXDVQWDEVQWDQEWOVQURLZQEMVQEQUSUTNLORSVQWGWHXCVQWDHVQWDQHX
+      FQHMVQHQVAVBNLORSTVQWIWJXBVQWDJVQWDQJXFQJMVQJQVCVENLORSTVQWKWLXAVQWDPVQWD
+      QPXFQPMVQPQVFVGNLORSTVQWMWNWTVQWDDVQWDQDXFQDMVQDQVHVPNLORSTVQWOWCWSXFVITT
+      VQWBVSHHIVQDDWAEFVQDVJWAECVQVKLVLVQHVJVLTUDVTCVQVMLVNVO $.
+  $}
+
+  ${
+    $( The negation of a conjunction is a disjunction of the negations of
+       the parts.  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegan $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( A /\n B ) ) = ( (
+        FNeg ` A ) \/n ( FNeg ` B ) ) ) $=
+      ( co cfneg cfv c7 cnpair c1 caddc cc0 wceq c2 c3 c4 c5 cif wne a1i eqtrd
+      c6 wcel wa cann corn ccfst cfzo cres ccsnd cctag ccarg c8 fcannn0 fnegval
+      cn0 syl fcantag 0re 6pos gtneii eqnetrd neneqd iffalsed 1re 1lt6 2re 2lt6
+      3re 3lt6 4re 4lt6 5re 5lt6 iftrued eqidd fcanfst fveq2d clt simpl fcanlt1
+      c9 wbr nn0frecsres syl3anc fcansnd simpr fcanlt2 oveq12d fnegcodeor ) AUN
+      UAZBUNUAZUBZABUCCZDEZFADEZBDEZGCZGCZHICZWNWOUDCZWKWMFWLUEEZDJWLUFCUGZEZWL
+      UHEZXAEZGCZGCZHICZWRWKWMWLUIEZJKZHWLUJEZGCHICZXHHKZJXJGCHICZXHLKZMXJGCHIC
+      ZXHMKZLXJGCHICZXHNKZOXJGCHICZXHOKZNXJGCHICZXHTKZXGXHFKTXEGCHICXHUKKVTXJXA
+      EZGCHICXHVTKUKYCGCHICWLPPPZPZPZPZPZPZPZPZXGWKWLUNUAZWMYKKABULZWLUMUOWKYKY
+      EXGWKYKYFYEWKYKYGYFWKYKYHYGWKYKYIYHWKYKYJYIWKXIXKYJWKXHJWKXHTJABUPZTJQWKJ
+      TUQURUSRUTVAVBWKXLXMYIWKXHHWKXHTHYNTHQWKHTVCVDUSRUTVAVBSWKXNXOYHWKXHLWKXH
+      TLYNTLQWKLTVEVFUSRUTVAVBSWKXPXQYGWKXHMWKXHTMYNTMQWKMTVGVHUSRUTVAVBSWKXRXS
+      YFWKXHNWKXHTNYNTNQWKNTVIVJUSRUTVAVBSWKXTYAYEWKXHOWKXHTOYNTOQWKOTVKVLUSRUT
+      VAVBSWKYBXGYDYNVMSSWKXFWQHHIWKFFXEWPGWKFVNWKXBWNXDWOGWKXBAXAEZWNWKWTAXAAB
+      VOVPWKYLWIAWLVQWAYOWNKYMWIWJVRABVSDAWLWBWCSWKXDBXAEZWOWKXCBXAABWDVPWKYLWJ
+      BWLVQWAYPWOKYMWIWJWEABWFDBWLWBWCSWGWGWKHVNWGSWRWSKWKWNWOWHRS $.
+  $}
+
+  ${
+    $( The negation of a disjunction is a conjunction of the negations of
+       the parts.  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegor $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( A \/n B ) ) = ( (
+        FNeg ` A ) /\n ( FNeg ` B ) ) ) $=
+      ( co cfneg cfv c6 cnpair caddc cc0 wceq cif wne gtneii a1i eqnetrd neneqd
+      c1 c7 iffalsed eqtrd cn0 wcel corn cann ccfst cfzo cres ccsnd cctag ccarg
+      wa c2 c3 c4 c5 fcornn0 fnegval syl fcortag 0re 7pos 1re 1lt7 2re 2lt7 3re
+      c8 3lt7 4re 4lt7 5re 5lt7 6re 6lt7 iftrued eqidd fcorfst fveq2d clt simpl
+      wbr fcorlt1 nn0frecsres syl3anc fcorsnd simpr fcorlt2 oveq12d fnegcodean
+      c9 ) AUAUBZBUAUBZUKZABUCCZDEZFADEZBDEZGCZGCZQHCZWPWQUDCZWMWOFWNUEEZDIWNUF
+      CUGZEZWNUHEZXCEZGCZGCZQHCZWTWMWOWNUIEZIJZQWNUJEZGCQHCZXJQJZIXLGCQHCZXJULJ
+      ZUMXLGCQHCZXJUMJZULXLGCQHCZXJUNJZUOXLGCQHCZXJUOJZUNXLGCQHCZXJFJZRXGGCQHCZ
+      XJRJZXIXJVGJWJXLXCEZGCQHCXJWJJVGYGGCQHCWNKKZKZKZKZKZKZKZKZKZXIWMWNUAUBZWO
+      YPJABUPZWNUQURWMYPYIXIWMYPYJYIWMYPYKYJWMYPYLYKWMYPYMYLWMYPYNYMWMYPYOYNWMX
+      KXMYOWMXJIWMXJRIABUSZRILWMIRUTVAMNOPSWMXNXOYNWMXJQWMXJRQYSRQLWMQRVBVCMNOP
+      STWMXPXQYMWMXJULWMXJRULYSRULLWMULRVDVEMNOPSTWMXRXSYLWMXJUMWMXJRUMYSRUMLWM
+      UMRVFVHMNOPSTWMXTYAYKWMXJUNWMXJRUNYSRUNLWMUNRVIVJMNOPSTWMYBYCYJWMXJUOWMXJ
+      RUOYSRUOLWMUORVKVLMNOPSTWMYDYEYIWMXJFWMXJRFYSRFLWMFRVMVNMNOPSTWMYFXIYHYSV
+      OTTWMXHWSQQHWMFFXGWRGWMFVPWMXDWPXFWQGWMXDAXCEZWPWMXBAXCABVQVRWMYQWKAWNVSW
+      AYTWPJYRWKWLVTABWBDAWNWCWDTWMXFBXCEZWQWMXEBXCABWEVRWMYQWLBWNVSWAUUAWQJYRW
+      KWLWFABWGDBWNWCWDTWHWHWMQVPWHTWTXAJWMWPWQWINT $.
+  $}
+
+  ${
+    $( The negation of a universal quantification is an existential
+       quantification of the negation of the body.  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegal $p |- ( A e. NN0 -> ( FNeg ` ( A.n ` A ) ) = ( E.n ` ( FNeg ` A
+        ) ) ) $=
+      ( cfv c9 cnpair co c1 caddc cc0 wceq c2 cif wne gtneii a1i eqnetrd neneqd
+      c3 c8 iffalsed eqtrd cn0 wcel caln cfneg cexn ccarg cfzo cres cctag c4 c5
+      c6 ccfst ccsnd fcalnn0 fnegval syl fcaltag 0re 8pos 1re 1lt8 2re 2lt8 3re
+      3lt8 4re 4lt8 5re 5lt8 6re 6lt8 7re 7lt8 iftrued eqidd fcalarg fveq2d clt
+      c7 wbr id fcallt nn0frecsres syl3anc oveq12d fnegcodeex ) AUAUBZAUCBZUDBZ
+      CAUDBZDEZFGEZWKUEBZWHWJCWIUFBZUDHWIUGEUHZBZDEZFGEZWMWHWJWIUIBZHIZFWODEFGE
+      ZWTFIZHWODEFGEZWTJIZQWODEFGEZWTQIZJWODEFGEZWTUJIZUKWODEFGEZWTUKIZUJWODEFG
+      EZWTULIZVTWIUMBWPBWIUNBWPBDEZDEFGEZWTVTIZULXNDEFGEZWTRIZWSWTCIRWQDEFGEWIK
+      ZKZKZKZKZKZKZKZKZKZWSWHWIUAUBZWJYHIAUOZWIUPUQWHYHXTWSWHYHYAXTWHYHYBYAWHYH
+      YCYBWHYHYDYCWHYHYEYDWHYHYFYEWHYHYGYFWHXAXBYGWHWTHWHWTRHAURZRHLWHHRUSUTMNO
+      PSWHXCXDYFWHWTFWHWTRFYKRFLWHFRVAVBMNOPSTWHXEXFYEWHWTJWHWTRJYKRJLWHJRVCVDM
+      NOPSTWHXGXHYDWHWTQWHWTRQYKRQLWHQRVEVFMNOPSTWHXIXJYCWHWTUJWHWTRUJYKRUJLWHU
+      JRVGVHMNOPSTWHXKXLYBWHWTUKWHWTRUKYKRUKLWHUKRVIVJMNOPSTWHXMXOYAWHWTULWHWTR
+      ULYKRULLWHULRVKVLMNOPSTWHXPXQXTWHWTVTWHWTRVTYKRVTLWHVTRVMVNMNOPSTWHXRWSXS
+      YKVOTTWHWRWLFFGWHCCWQWKDWHCVPWHWQAWPBZWKWHWOAWPAVQVRWHYIWHAWIVSWAYLWKIYJW
+      HWBAWCUDAWIWDWETWFWHFVPWFTWMWNIWHWKWGNT $.
+  $}
+
+  ${
+    $( The negation of an existential quantification is a universal
+       quantification of the negation of the body.  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegex $p |- ( A e. NN0 -> ( FNeg ` ( E.n ` A ) ) = ( A.n ` ( FNeg ` A
+        ) ) ) $=
+      ( cfv c8 cnpair co c1 caddc cc0 wceq c2 cif wne gtneii a1i eqnetrd neneqd
+      c3 c9 iffalsed eqtrd cn0 wcel cexn cfneg caln ccarg cfzo cres cctag c4 c5
+      c6 ccfst ccsnd fcexnn0 fnegval syl fcextag 0re 9pos 1re 1lt9 2re 2lt9 3re
+      c7 3lt9 4re 4lt9 5re 5lt9 6re 6lt9 7re 7lt9 8re 8lt9 iftrued eqidd fveq2d
+      fcexarg clt wbr id fcexlt nn0frecsres syl3anc oveq12d fnegcodeal ) AUAUBZ
+      AUCBZUDBZCAUDBZDEZFGEZWMUEBZWJWLCWKUFBZUDHWKUGEUHZBZDEZFGEZWOWJWLWKUIBZHI
+      ZFWQDEFGEZXBFIZHWQDEFGEZXBJIZQWQDEFGEZXBQIZJWQDEFGEZXBUJIZUKWQDEFGEZXBUKI
+      ZUJWQDEFGEZXBULIZVFWKUMBWRBWKUNBWRBDEZDEFGEZXBVFIZULXPDEFGEZXBCIZRWSDEFGE
+      ZXBRIZXAWKKZKZKZKZKZKZKZKZKZKZXAWJWKUAUBZWLYLIAUOZWKUPUQWJYLYCXAWJYLYDYCW
+      JYLYEYDWJYLYFYEWJYLYGYFWJYLYHYGWJYLYIYHWJYLYJYIWJYLYKYJWJXCXDYKWJXBHWJXBR
+      HAURZRHLWJHRUSUTMNOPSWJXEXFYJWJXBFWJXBRFYORFLWJFRVAVBMNOPSTWJXGXHYIWJXBJW
+      JXBRJYORJLWJJRVCVDMNOPSTWJXIXJYHWJXBQWJXBRQYORQLWJQRVEVGMNOPSTWJXKXLYGWJX
+      BUJWJXBRUJYORUJLWJUJRVHVIMNOPSTWJXMXNYFWJXBUKWJXBRUKYORUKLWJUKRVJVKMNOPST
+      WJXOXQYEWJXBULWJXBRULYORULLWJULRVLVMMNOPSTWJXRXSYDWJXBVFWJXBRVFYORVFLWJVF
+      RVNVOMNOPSTWJXTYAYCWJXBCWJXBRCYORCLWJCRVPVQMNOPSTWJYBXAWKYOVRTTWJWTWNFFGW
+      JCCWSWMDWJCVSWJWSAWRBZWMWJWQAWRAWAVTWJYMWJAWKWBWCYPWMIYNWJWDAWEUDAWKWFWGT
+      WHWJFVSWHTWOWPIWJWMWINT $.
+  $}
+
+  ${
+    $( Double negation of an equation.  This is a step of the proof by
+       induction that ` FNeg ` is an involution on formulas in negation normal
+       form.  This is set.mm infrastructure for codes of formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegnegeq $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( FNeg ` ( A =n
+        B ) ) ) = ( A =n B ) ) $=
+      ( cn0 wcel wa ceqn co cfneg cfv cnen fnegeq fveq2d fnegne eqtrd ) ACDBCDE
+      ZABFGZHIZHIABJGZHIPOQRHABKLABMN $.
+  $}
+
+  ${
+    $( Double negation of a negated equation.  This is a step of the proof
+       by induction that ` FNeg ` is an involution on formulas in negation
+       normal form.  This is set.mm infrastructure for codes of formulas, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegnegne $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( FNeg ` ( A
+        =/=n B ) ) ) = ( A =/=n B ) ) $=
+      ( cn0 wcel wa cnen co cfneg cfv ceqn fnegne fveq2d fnegeq eqtrd ) ACDBCDE
+      ZABFGZHIZHIABJGZHIPOQRHABKLABMN $.
+  $}
+
+  ${
+    $( Double negation of an order comparison.  This is a step of the proof
+       by induction that ` FNeg ` is an involution on formulas in negation
+       normal form.  This is set.mm infrastructure for codes of formulas, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegneglt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( FNeg ` ( A <n
+        B ) ) ) = ( A <n B ) ) $=
+      ( cn0 wcel wa cltn co cfneg cfv cnltn fneglt fveq2d fnegnlt eqtrd ) ACDBC
+      DEZABFGZHIZHIABJGZHIPOQRHABKLABMN $.
+  $}
+
+  ${
+    $( Double negation of a negated order comparison.  This is a step of the
+       proof by induction that ` FNeg ` is an involution on formulas in
+       negation normal form.  This is set.mm infrastructure for codes of
+       formulas, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegnegnlt $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( FNeg ` ( FNeg ` ( A
+        -.<n B ) ) ) = ( A -.<n B ) ) $=
+      ( cn0 wcel wa cnltn co cfneg cfv cltn fnegnlt fveq2d fneglt eqtrd ) ACDBC
+      DEZABFGZHIZHIABJGZHIPOQRHABKLABMN $.
+  $}
+
+  ${
+    $( Double negation of true.  This is a step of the proof by induction
+       that ` FNeg ` is an involution on formulas in negation normal form.
+       This is set.mm infrastructure for codes of formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegnegtop $p |- ( FNeg ` ( FNeg ` T.n ) ) = T.n $=
+      ( ctopn0 cfneg cfv cbotn0 fnegtop fveq2i fnegbot eqtri ) ABCZBCDBCAIDBEFG
+      H $.
+  $}
+
+  ${
+    $( Double negation of false.  This is a step of the proof by induction
+       that ` FNeg ` is an involution on formulas in negation normal form.
+       This is set.mm infrastructure for codes of formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegnegbot $p |- ( FNeg ` ( FNeg ` F.n ) ) = F.n $=
+      ( cbotn0 cfneg cfv ctopn0 fnegbot fveq2i fnegtop eqtri ) ABCZBCDBCAIDBEFG
+      H $.
+  $}
+
+  ${
+    $( Double negation of a conjunction, given double negation of the parts
+       and that their negations are nonnegative integers.  This is a step of
+       the proof by induction that ` FNeg ` is an involution on formulas in
+       negation normal form.  This is set.mm infrastructure for codes of
+       formulas, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegnegan $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( ( FNeg ` A ) e. NN0
+        /\ ( FNeg ` B ) e. NN0 ) /\ ( ( FNeg ` ( FNeg ` A ) ) = A /\ ( FNeg ` (
+        FNeg ` B ) ) = B ) ) -> ( FNeg ` ( FNeg ` ( A /\n B ) ) ) = ( A /\n B )
+        ) $=
+      ( cn0 wcel wa cfneg cfv wceq w3a cann corn simp1 fnegan syl fveq2d fnegor
+      co simp2 eqtrd simp3l simp3r oveq12d ) ACDBCDEZAFGZCDBFGZCDEZUDFGZAHZUEFG
+      ZBHZEZIZABJQZFGZFGZUGUIJQZUMULUOUDUEKQZFGZUPULUNUQFULUCUNUQHUCUFUKLABMNOU
+      LUFURUPHUCUFUKRUDUEPNSULUGAUIBJUCUFUHUJTUCUFUHUJUAUBS $.
+  $}
+
+  ${
+    $( Double negation of a disjunction, given double negation of the parts
+       and that their negations are nonnegative integers.  This is a step of
+       the proof by induction that ` FNeg ` is an involution on formulas in
+       negation normal form.  This is set.mm infrastructure for codes of
+       formulas, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnegnegor $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( ( FNeg ` A ) e. NN0
+        /\ ( FNeg ` B ) e. NN0 ) /\ ( ( FNeg ` ( FNeg ` A ) ) = A /\ ( FNeg ` (
+        FNeg ` B ) ) = B ) ) -> ( FNeg ` ( FNeg ` ( A \/n B ) ) ) = ( A \/n B )
+        ) $=
+      ( cn0 wcel wa cfneg cfv wceq w3a corn cann simp1 fnegor syl fveq2d fnegan
+      co simp2 eqtrd simp3l simp3r oveq12d ) ACDBCDEZAFGZCDBFGZCDEZUDFGZAHZUEFG
+      ZBHZEZIZABJQZFGZFGZUGUIJQZUMULUOUDUEKQZFGZUPULUNUQFULUCUNUQHUCUFUKLABMNOU
+      LUFURUPHUCUFUKRUDUEPNSULUGAUIBJUCUFUHUJTUCUFUHUJUAUBS $.
+  $}
+
+  ${
+    $( Double negation of a universal quantification, given double negation
+       of the body and that its negation is a nonnegative integer.  This is a
+       step of the proof by induction that ` FNeg ` is an involution on
+       formulas in negation normal form.  This is set.mm infrastructure for
+       codes of formulas, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fnegnegal $p |- ( ( A e. NN0 /\ ( FNeg ` A ) e. NN0 /\ ( FNeg ` ( FNeg
+        ` A ) ) = A ) -> ( FNeg ` ( FNeg ` ( A.n ` A ) ) ) = ( A.n ` A ) ) $=
+      ( cn0 wcel cfneg cfv wceq w3a caln simp1 fnegal fveq2d simp2 fnegex eqtrd
+      cexn syl simp3 ) ABCZADEZBCZSDEZAFZGZAHEZDEZDEZUAHEZUDUCUFSOEZDEZUGUCUEUH
+      DUCRUEUHFRTUBIAJPKUCTUIUGFRTUBLSMPNUCUAAHRTUBQKN $.
+  $}
+
+  ${
+    $( Double negation of an existential quantification, given double
+       negation of the body and that its negation is a nonnegative integer.
+       This is a step of the proof by induction that ` FNeg ` is an involution
+       on formulas in negation normal form.  This is set.mm infrastructure for
+       codes of formulas, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    fnegnegex $p |- ( ( A e. NN0 /\ ( FNeg ` A ) e. NN0 /\ ( FNeg ` ( FNeg
+        ` A ) ) = A ) -> ( FNeg ` ( FNeg ` ( E.n ` A ) ) ) = ( E.n ` A ) ) $=
+      ( cn0 wcel cfneg cfv wceq w3a cexn simp1 fnegex fveq2d simp2 fnegal eqtrd
+      caln syl simp3 ) ABCZADEZBCZSDEZAFZGZAHEZDEZDEZUAHEZUDUCUFSOEZDEZUGUCUEUH
+      DUCRUEUHFRTUBIAJPKUCTUIUGFRTUBLSMPNUCUAAHRTUBQKN $.
+  $}
+
   $c FSh $.
 
   $( Extend class notation with the constant ` FSh ` . $)

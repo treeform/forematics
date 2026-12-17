@@ -124,3 +124,9 @@ The links point to the exact CC0 snapshots used. Counts include supporting lemma
 The 412 proofs from [the Intuitionistic Logic Explorer](https://us.metamath.org/ileuni/mmil.html) replay with the definitions of this classical database. The port preserves their conclusions, hypotheses and required distinct-variable conditions. It adjusts argument order, expands some helper proofs and renames local variables where necessary. The `iset-` prefix distinguishes 37 labels from existing ones.
 
 Forematics, Metamath and mmverify.py checked all 60,773 proofs. Metamath also checked markup and independence of contributor mathboxes. A separate comparison checked for repeated statements and hypotheses up to variable renaming in the core, both extensions and quarantine.
+
+## Selected proofs from The Art of Computer Programming
+
+The [proof index](TAOCP.md) maps 14 topics in Donald Knuth’s [The Art of Computer Programming](https://www-cs-faculty.stanford.edu/~knuth/taocp.html) to the new chapter in [set.mm](set.mm), from `knprmsq` through `knsatruref`. It gives the book references, related formalizations and the hypotheses and scope of each result. OpenAI Codex wrote 125 new Metamath proofs, including supporting lemmas.
+
+The shared prerequisites include Thierry Arnoux’s strong recursion and Fibonacci section, Zhi Wang’s finite product argument through `hashixp` and his exponential estimate `eftle`. Their existing statements and proofs are unchanged. Forematics, Metamath and mmverify.py checked the core with the chapter included. The new proofs use six of the seven permitted set-theory axioms and add no definitions or axioms.

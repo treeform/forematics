@@ -684453,6 +684453,3216 @@ $)
 $( End $[ set-algorithm-tools.mm $] $)
 
 
+$( Begin $[ set-taocp.mm $] $)
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  The Art of Computer Programming
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+
+  Selected arguments from Donald E. Knuth's The Art of Computer
+  Programming.  The sections follow the five published volumes.  These are
+  new Metamath proofs.  Individual statements specify the model and the
+  hypotheses used.  The source notes in mm/SOURCES.md give references and
+  explain the scope of each translation.
+$)
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Volume 1. Fundamental algorithms
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Prime generation by trial division
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    knprmsq.n $e |- ( ph -> N e. NN ) $.
+    knprmsq.p $e |- ( ph -> P e. NN ) $.
+    knprmsq.z $e |- ( ph -> Z e. NN ) $.
+    knprmsq.q $e |- ( ph -> ( |_ ` ( N / P ) ) <_ P ) $.
+    knprmsq.lt $e |- ( ph -> P < Z ) $.
+    $( Quotient test in Knuth, The Art of Computer Programming, Vol. 1,
+       Algorithm P. If the integer quotient is at most the tested value ` P ` ,
+       then any larger positive integer has square greater than the candidate `
+       N ` . AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knprmsq $p |- ( ph -> N < ( Z ^ 2 ) ) $=
+      ( cmul co c2 cexp clt nnred remulcld wbr wcel cz nnrpd cdiv cfl cr nnne0d
+      cfv redivcld flcl syl zred lelttrd wb nnzd syl2anc mpbird ltdivmuld mpbid
+      fllt ltmul1dd lttrd nncnd sqvald breqtrrd ) ACDDJKZDLMKNACBDJKZVCACEOZABD
+      ABFOZADGOZPADDVGVGPACBUAKZDNQZCVDNQAVIVHUBUEZDNQZAVJBDAVJAVHUCRZVJSRACBVE
+      VFABFUDUFZVHUGUHUIVFVGHIUJAVLDSRVIVKUKVMADGULVHDUQUMUNACDBVEVGABFTUOUPABD
+      DVFVGADGTIURUSADADGUTVAVB $.
+  $}
+
+  ${
+    knprmbnd.n $e |- ( ph -> N e. NN ) $.
+    knprmbnd.p $e |- ( ph -> P e. NN ) $.
+    knprmbnd.z $e |- ( ph -> Z e. NN ) $.
+    knprmbnd.q $e |- ( ph -> ( |_ ` ( N / P ) ) <_ P ) $.
+    $( Under the quotient test, every possible small factor from the square
+       bound in ~ isprm5 lies within the tested range. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knprmbnd $p |- ( ph -> ( ( Z ^ 2 ) <_ N -> Z <_ P ) ) $=
+      ( c2 cexp co cle wbr clt wn nnred lenltd cn wcel adantr resqcld biimpd wa
+      cdiv cfl cfv simpr knprmsq ex con3d sylibrd syld ) ADIJKZCLMZCUMNMZOZDBLM
+      ZAUNUPAUMCADADGPZUAACEPQUBAUPBDNMZOUQAUSUOAUSUOAUSUCBCDACRSUSETABRSUSFTAD
+      RSUSGTACBUDKUEUFBLMUSHTAUSUGUHUIUJADBURABFPQUKUL $.
+  $}
+
+  ${
+    knprmrem.n $e |- ( ph -> N e. Prime ) $.
+    knprmrem.p $e |- ( ph -> P e. Prime ) $.
+    knprmrem.l $e |- ( ph -> P < N ) $.
+    $( A successful division with zero remainder by a strictly smaller prime
+       would rule out primality of the candidate in Knuth Algorithm P. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knprmrem $p |- ( ph -> ( N mod P ) =/= 0 ) $=
+      ( cmo co cc0 cdvds wbr wceq cprime wcel cn prmnn syl nnred wb syl2anc cuz
+      ltned neneqd c2 cfv prmuz2 dvdsprm mtbird cz prmz dvdsval3 mtbid neqned )
+      ACBGHZIABCJKZUNILZAUOBCLZABCABCABABMNZBONZEBPQZRFUBUCABUDUAUENZCMNZUOUQSA
+      URVAEBUFQDCBUGTUHAUSCUINZUOUPSUTAVBVCDCUJQBCUKTULUM $.
+  $}
+
+  ${
+    $d z N $.
+    $d z P $.
+    $d z ph $.
+    knprmpasses.n $e |- ( ph -> N e. Prime ) $.
+    knprmpasses.p $e |- ( ph -> P e. NN ) $.
+    knprmpasses.l $e |- ( ph -> P < N ) $.
+    $( The prime candidate passes every remainder test up through a smaller
+       bound. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knprmpasses $p |- ( ph -> A. z e. Prime ( z <_ P -> ( N mod z ) =/= 0 ) )
+        $=
+      ( cv cle wbr cmo co cprime wcel wa adantr cn prmnn syl nnred cc0 wi simpr
+      wne simplr clt lelttrd knprmrem ex ralrimiva ) ABHZCIJZDUKKLUAUDZUBBMAUKM
+      NZOZULUMUOULOZUKDUODMNZULAUQUNEPPZAUNULUEZUPUKCDUPUKUPUNUKQNUSUKRSTUPCUOC
+      QNZULAUTUNFPPTUPDUPUQDQNURDRSTUOULUCUOCDUFJZULAVAUNGPPUGUHUIUJ $.
+  $}
+
+  ${
+    $d z N $.
+    $d z P $.
+    $d z ph $.
+    knprmaccept.n $e |- ( ph -> N e. ( ZZ>= ` 2 ) ) $.
+    knprmaccept.p $e |- ( ph -> P e. NN ) $.
+    knprmaccept.q $e |- ( ph -> ( |_ ` ( N / P ) ) <_ P ) $.
+    knprmaccept.tests $e |- ( ph -> A. z e. Prime ( z <_ P -> ( N mod z ) =/= 0
+      ) ) $.
+    $( Acceptance branch of Knuth Algorithm P. After all primes through ` P `
+       give nonzero remainders, the quotient test certifies primality. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knprmaccept $p |- ( ph -> N e. Prime ) $=
+      ( c2 cfv wcel co cle wbr wi cprime cc0 cn syl adantr cuz cv cexp cdvds wn
+      wral wa cmo wne eluz2nn simpr prmnn cdiv cfl knprmbnd r19.21bi syld cz wb
+      wceq nnzd dvdsval3 syl2anc biimpd necon3ad ralrimiva isprm5 sylanbrc ) AD
+      IUAJKZBUBZIUCLDMNZVJDUDNZUEZOZBPUFDPKEAVNBPAVJPKZUGZVKDVJUHLZQUIZVMVPVKVJ
+      CMNZVRVPCDVJADRKZVOAVIVTEDUJSTZACRKVOFTVPVOVJRKZAVOUKVJULSZADCUMLUNJCMNVO
+      GTUOAVSVROBPHUPUQVPVLVQQVPVLVQQUTZVPWBDURKVLWDUSWCVPDWAVAVJDVBVCVDVEUQVFB
+      DVGVH $.
+  $}
+
+  ${
+    $d z N $.
+    $d z P $.
+    $d w N $.
+    $d w P $.
+    $d w z $.
+    $( Correctness of the trial-division decision in Knuth, The Art of Computer
+       Programming, Vol. 1, Algorithm P, p. 147. Once the integer quotient is
+       no greater than the trial bound, the candidate is prime exactly when
+       every prime through that bound gives a nonzero remainder. For odd
+       candidates, the test at two is automatic. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knprmstop $p |- ( ( N e. ( ZZ>= ` 2 ) /\ P e. NN /\ ( P < N /\ ( |_ ` ( N /
+        P ) ) <_ P ) ) -> ( N e. Prime <-> A. z e. Prime ( z <_ P -> ( N mod z
+        ) =/= 0 ) ) ) $=
+      ( vw cfv wcel wbr co cle wa cprime cv cmo cc0 wne wi wral simpr adantr ex
+      c2 cuz clt cdiv cfl w3a simp2 simp3l knprmpasses simp1 simp3r breq1 oveq2
+      cn wceq neeq1d imbi12d cbvralv sylib knprmaccept impbid ) CUAUBEFZBUNFZBC
+      UCGZCBUDHUEEBIGZJZUFZCKFZALZBIGZCVIMHZNOZPZAKQZVGVHVNVGVHJABCVGVHRVGVCVHV
+      BVCVFUGZSVGVDVHVBVCVDVEUHSUITVGVNVHVGVNJZDBCVGVBVNVBVCVFUJSVGVCVNVOSVGVEV
+      NVBVCVDVEUKSVPVNDLZBIGZCVQMHZNOZPZDKQVGVNRVMWAADKVIVQUOZVJVRVLVTVIVQBIULW
+      BVKVSNVIVQCMUMUPUQURUSUTTVA $.
+  $}
+
+  ${
+    $d z N $.
+    $d z P $.
+    $d z ph $.
+    knprmgap.n $e |- ( ph -> N e. NN ) $.
+    knprmgap.p $e |- ( ph -> P e. NN ) $.
+    knprmgap.g $e |- ( ph -> A. z e. Prime ( P < z -> N <_ z ) ) $.
+    $( If no prime lies strictly between a positive bound and the candidate,
+       Bertrand's postulate bounds the candidate by twice that bound. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knprmgap $p |- ( ph -> N <_ ( 2 x. P ) ) $=
+      ( cv clt wbr c2 cle wa cprime cn wcel syl adantr nnred mpd cmul wrex bpos
+      co simplr prmnn cr 2re remulcld simprl wi r19.21bi simprr letrd rexlimdva
+      a1i ex ) ACBHZIJZURKCUAUDZLJZMZBNUBZDUTLJZACOPZVCFCBUCQAVBVDBNAURNPZMZVBV
+      DVGVBMZDURUTVHDVGDOPZVBAVIVFERRSVHURVHVFUROPAVFVBUEURUFQSVHKCKUGPVHUHUPVH
+      CVGVEVBAVEVFFRRSUIVHUSDURLJZVGUSVAUJVGUSVJUKZVBAVKBNGULRTVGUSVAUMUNUQUOT
+      $.
+  $}
+
+  ${
+    $d z N $.
+    $d z P $.
+    $d w N $.
+    $d w P $.
+    $d w z $.
+    $( There are enough primes in the table for Knuth Algorithm P. If ` P ` is
+       the largest prime below the candidate ` N ` , the quotient test succeeds
+       at the latest at ` P ` . Consequently the primes already listed suffice
+       to decide primality. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knprmtable $p |- ( ( N e. ( ZZ>= ` 2 ) /\ P e. Prime /\ ( P < N /\ A. z e.
+        Prime ( P < z -> N <_ z ) ) ) -> ( ( |_ ` ( N / P ) ) <_ P /\ ( N e.
+        Prime <-> A. z e. Prime ( z <_ P -> ( N mod z ) =/= 0 ) ) ) ) $=
+      ( vw c2 cfv wcel cprime clt wbr cv cle wi wral wa co cr cn syl nnred cdiv
+      cuz w3a cfl cmo cc0 wne wb simp1 eluz2nn simp2 prmnn nnne0d redivcld flcl
+      cz zred flle 2re a1i cmul wceq breq2 imbi12d cbvralv sylib knprmgap nnrpd
+      simp3r ledivmul2d mpbird prmuz2 eluzle letrd simp3l jca knprmstop syl3anc
+      ) CEUBFZGZBHGZBCIJZBAKZIJZCWCLJZMZAHNZOZUCZCBUAPZUDFZBLJZCHGWCBLJCWCUEPUF
+      UGMAHNUHZWIWKWJBWIWKWIWJQGZWKUPGWICBWICWIVTCRGVTWAWHUIZCUJSZTZWIBWIWABRGZ
+      VTWAWHUKZBULSZTZWIBWTUMUNZWJUOSUQXBXAWIWNWKWJLJXBWJURSWIWJEBXBEQGWIUSUTZX
+      AWIWJELJCEBVAPLJWIDBCWPWTWIWGBDKZIJZCXDLJZMZDHNVTWAWBWGVIWFXGADHWCXDVBWDX
+      EWEXFWCXDBIVCWCXDCLVCVDVEVFVGWICEBWQXCWIBWTVHVJVKWIBVSGZEBLJWIWAXHWSBVLSE
+      BVMSVNVNZWIVTWRWBWLOWMWOWTWIWBWLVTWAWBWGVOXIVPABCVQVRVP $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Huffman coding and weighted path length
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    knhufswap.a $e |- ( ph -> A e. RR ) $.
+    knhufswap.b $e |- ( ph -> B e. RR ) $.
+    knhufswap.x $e |- ( ph -> X e. RR ) $.
+    knhufswap.y $e |- ( ph -> Y e. RR ) $.
+    knhufswap.w $e |- ( ph -> A <_ B ) $.
+    knhufswap.dep $e |- ( ph -> X <_ Y ) $.
+    $( Huffman exchange argument, Knuth, TAOCP, Vol. 1, pp. 403-404. A lighter
+       weight A can be moved from depth X to a deeper slot Y by swapping it
+       with B without increasing weighted path length. The saving is the
+       product of the two nonnegative differences. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhufswap $p |- ( ph -> ( ( X x. B ) + ( Y x. A ) ) <_ ( ( X x. A ) + ( Y
+        x. B ) ) ) $=
+      ( cmul co caddc cle cc0 cmin wbr recnd remulcld resubcld subge0d readdcld
+      mpbird mulge0d mulsubd breqtrd mpbid mulcomd oveq2d addcomd eqtrd 3brtr3d
+      ) AEBLMZCDLMZNMZECLMZBDLMZNMZDCLMZUNNMZDBLMZUQNMZOAPUSUPQMZORUPUSORAPEDQM
+      ZCBQMZLMVDOAVEVFAEDIHUAACBGFUAAPVEORDEORKAEDIHUBUDAPVFORBCORJACBGFUBUDUEA
+      EDCBAEISADHSZACGSZABFSZUFUGAUSUPAUQURAECIGTZABDFHTUCAUNUOAEBIFTZACDGHTUCU
+      BUHAUPUNUTNMVAAUOUTUNNACDVHVGUIUJAUNUTAUNVKSAUTADCHGTSUKULAUSUQVBNMVCAURV
+      BUQNABDVIVGUIUJAUQVBAUQVJSAVBADBHFTSUKULUM $.
+  $}
+
+  ${
+    knhufjoin.a $e |- ( ph -> A e. RR ) $.
+    knhufjoin.b $e |- ( ph -> B e. RR ) $.
+    knhufjoin.h $e |- ( ph -> H e. RR ) $.
+    $( Huffman contraction. Replacing sibling leaves of weights A and B by
+       their parent of weight A + B at depth H saves exactly the sum of their
+       weights. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knhufjoin $p |- ( ph -> ( ( ( H + 1 ) x. A ) + ( ( H + 1 ) x. B ) ) = ( ( H
+        x. ( A + B ) ) + ( A + B ) ) ) $=
+      ( c1 caddc co cmul 1red readdcld recnd adddid adddirp1d eqtr3d ) ADHIJZBC
+      IJZKJRBKJRCKJIJDSKJSIJARBCARADHGALMNABENACFNOADSADGNASABCEFMNPQ $.
+  $}
+
+  ${
+    knhufcost.a $e |- ( ph -> A e. RR ) $.
+    knhufcost.b $e |- ( ph -> B e. RR ) $.
+    knhufcost.h $e |- ( ph -> H e. RR ) $.
+    knhufcost.r $e |- ( ph -> R e. RR ) $.
+    $( Huffman contraction with an arbitrary remaining weighted path length R.
+       The cost of splitting a leaf is independent of its depth. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhufcost $p |- ( ph -> ( R + ( ( ( H + 1 ) x. A ) + ( ( H + 1 ) x. B ) ) )
+        = ( ( R + ( H x. ( A + B ) ) ) + ( A + B ) ) ) $=
+      ( c1 caddc cmul knhufjoin oveq2d recnd readdcld remulcld addassd eqtr4d
+      co ) ADEJKTZBLTUACLTKTZKTDEBCKTZLTZUCKTZKTDUDKTUCKTAUBUEDKABCEFGHMNADUDUC
+      ADIOAUDAEUCHABCFGPZQOAUCUFORS $.
+  $}
+
+  ${
+    knhufsplit.a $e |- ( ph -> A e. RR ) $.
+    knhufsplit.b $e |- ( ph -> B e. RR ) $.
+    knhufsplit.h $e |- ( ph -> H e. RR ) $.
+    knhufsplit.k $e |- ( ph -> K e. RR ) $.
+    knhufsplit.r $e |- ( ph -> R e. RR ) $.
+    knhufsplit.s $e |- ( ph -> S e. RR ) $.
+    $( Huffman split equivalence. Comparing two trees with siblings of weights
+       A and B is equivalent to comparing their contractions, even when the
+       parent depths K and H differ. See ~ knhufcost . AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhufsplit $p |- ( ph -> ( ( S + ( ( ( K + 1 ) x. A ) + ( ( K + 1 ) x. B )
+        ) ) <_ ( R + ( ( ( H + 1 ) x. A ) + ( ( H + 1 ) x. B ) ) ) <-> ( S + (
+        K x. ( A + B ) ) ) <_ ( R + ( H x. ( A + B ) ) ) ) ) $=
+      ( c1 caddc co cmul cle wbr readdcld knhufcost breq12d remulcld leadd1d
+      bitr4d ) AEGNOPZBQPUFCQPOPOPZDFNOPZBQPUHCQPOPOPZRSEGBCOPZQPZOPZUJOPZDFUJQ
+      PZOPZUJOPZRSULUORSAUGUMUIUPRABCEGHIKMUAABCDFHIJLUAUBAULUOUJAEUKMAGUJKABCH
+      ITZUCTADUNLAFUJJUQUCTUQUDUE $.
+  $}
+
+  ${
+    knhufsib.a $e |- ( ph -> A e. RR ) $.
+    knhufsib.b $e |- ( ph -> B e. RR ) $.
+    knhufsib.c $e |- ( ph -> C e. RR ) $.
+    knhufsib.d $e |- ( ph -> D e. RR ) $.
+    knhufsib.x $e |- ( ph -> X e. RR ) $.
+    knhufsib.y $e |- ( ph -> Y e. RR ) $.
+    knhufsib.h $e |- ( ph -> H e. RR ) $.
+    knhufsib.r $e |- ( ph -> R e. RR ) $.
+    knhufsib.ac $e |- ( ph -> A <_ C ) $.
+    knhufsib.bd $e |- ( ph -> B <_ D ) $.
+    knhufsib.xd $e |- ( ph -> X <_ ( H + 1 ) ) $.
+    knhufsib.yd $e |- ( ph -> Y <_ ( H + 1 ) ) $.
+    $( Huffman sibling exchange. Move A and B at depths X and Y to deepest
+       sibling slots occupied by C and D. The two exchanges cannot increase
+       total cost, including the untouched contribution R. An already placed
+       leaf needs no exchange, represented by equal weights on that side and an
+       adjustment to R. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knhufsib $p |- ( ph -> ( ( R + ( ( X x. C ) + ( Y x. D ) ) ) + ( ( ( H + 1
+        ) x. A ) + ( ( H + 1 ) x. B ) ) ) <_ ( ( R + ( ( X x. A ) + ( Y x. B )
+        ) ) + ( ( ( H + 1 ) x. C ) + ( ( H + 1 ) x. D ) ) ) ) $=
+      ( cmul co caddc c1 remulcld readdcld 1red knhufswap le2addd recnd 3brtr3d
+      cle add4d leadd2dd addassd 3brtr4d ) AFHDUBUCZIEUBUCZUDUCZGUEUDUCZBUBUCZV
+      ACUBUCZUDUCZUDUCZUDUCFHBUBUCZICUBUCZUDUCZVADUBUCZVAEUBUCZUDUCZUDUCZUDUCFU
+      TUDUCVDUDUCFVHUDUCVKUDUCUMAVEVLFAUTVDAURUSAHDNLUFZAIEOMUFZUGZAVBVCAVABAGU
+      EPAUHUGZJUFZAVACVPKUFZUGZUGAVHVKAVFVGAHBNJUFZAICOKUFZUGZAVIVJAVADVPLUFZAV
+      AEVPMUFZUGZUGQAURVBUDUCZUSVCUDUCZUDUCVFVIUDUCZVGVJUDUCZUDUCVEVLUMAWFWGWHW
+      IAURVBVMVQUGAUSVCVNVRUGAVFVIVTWCUGAVGVJWAWDUGABDHVAJLNVPRTUIACEIVAKMOVPSU
+      AUIUJAURVBUSVCAURVMUKAVBVQUKAUSVNUKAVCVRUKUNAVFVIVGVJAVFVTUKAVIWCUKAVGWAU
+      KAVJWDUKUNULUOAFUTVDAFQUKZAUTVOUKAVDVSUKUPAFVHVKWJAVHWBUKAVKWEUKUPUQ $.
+  $}
+
+  ${
+    knhufstep.a $e |- ( ph -> A e. RR ) $.
+    knhufstep.b $e |- ( ph -> B e. RR ) $.
+    knhufstep.c $e |- ( ph -> C e. RR ) $.
+    knhufstep.d $e |- ( ph -> D e. RR ) $.
+    knhufstep.x $e |- ( ph -> X e. RR ) $.
+    knhufstep.y $e |- ( ph -> Y e. RR ) $.
+    knhufstep.h $e |- ( ph -> H e. RR ) $.
+    knhufstep.k $e |- ( ph -> K e. RR ) $.
+    knhufstep.r $e |- ( ph -> R e. RR ) $.
+    knhufstep.s $e |- ( ph -> S e. RR ) $.
+    knhufstep.ac $e |- ( ph -> A <_ C ) $.
+    knhufstep.bd $e |- ( ph -> B <_ D ) $.
+    knhufstep.xd $e |- ( ph -> X <_ ( H + 1 ) ) $.
+    knhufstep.yd $e |- ( ph -> Y <_ ( H + 1 ) ) $.
+    knhufstep.reduced $e |- ( ph -> ( S + ( K x. ( A + B ) ) ) <_ ( ( R + ( ( X
+      x. C ) + ( Y x. D ) ) ) + ( H x. ( A + B ) ) ) ) $.
+    $( Greedy induction step for Huffman weighted path length (Knuth, TAOCP,
+       Vol. 1, pp. 403-404). Take any competing tree with deepest siblings C
+       and D and remaining contribution R outside the four slots. If a reduced
+       candidate of cost S + K times the merged weight beats or ties the
+       contracted competitor after exchange, expanding the candidate beats or
+       ties the original competitor. This is the numerical comparison, assuming
+       the indicated slots and costs are given. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhufstep $p |- ( ph -> ( S + ( ( ( K + 1 ) x. A ) + ( ( K + 1 ) x. B ) ) )
+        <_ ( ( R + ( ( X x. A ) + ( Y x. B ) ) ) + ( ( ( H + 1 ) x. C ) + ( ( H
+        + 1 ) x. D ) ) ) ) $=
+      ( c1 caddc cmul 1red readdcld remulcld cle wbr knhufsplit mpbird knhufsib
+      co letrd ) AGIUGUHURZBUIURZUTCUIURZUHURZUHURZFJDUIURZKEUIURZUHURZUHURZHUG
+      UHURZBUIURZVICUIURZUHURZUHURZFJBUIURZKCUIURZUHURZUHURZVIDUIURZVIEUIURZUHU
+      RZUHURAGVCUAAVAVBAUTBAIUGSAUJZUKZLULAUTCWBMULUKUKAVHVLAFVGTAVEVFAJDPNULAK
+      EQOULUKUKZAVJVKAVIBAHUGRWAUKZLULAVICWDMULUKUKAVQVTAFVPTAVNVOAJBPLULAKCQMU
+      LUKUKAVRVSAVIDWDNULAVIEWDOULUKUKAVDVMUMUNGIBCUHURZUIURUHURVHHWEUIURUHURUM
+      UNUFABCVHGHILMRSWCUAUOUPABCDEFHJKLMNOPQRTUBUCUDUEUQUS $.
+  $}
+
+  ${
+    knhuflift.a $e |- ( ph -> A e. RR ) $.
+    knhuflift.b $e |- ( ph -> B e. RR ) $.
+    knhuflift.c $e |- ( ph -> C e. RR ) $.
+    knhuflift.d $e |- ( ph -> D e. RR ) $.
+    knhuflift.x $e |- ( ph -> X e. RR ) $.
+    knhuflift.y $e |- ( ph -> Y e. RR ) $.
+    knhuflift.h $e |- ( ph -> H e. RR ) $.
+    knhuflift.r $e |- ( ph -> R e. RR ) $.
+    knhuflift.t $e |- ( ph -> T e. RR ) $.
+    knhuflift.ac $e |- ( ph -> A <_ C ) $.
+    knhuflift.bd $e |- ( ph -> B <_ D ) $.
+    knhuflift.xd $e |- ( ph -> X <_ ( H + 1 ) ) $.
+    knhuflift.yd $e |- ( ph -> Y <_ ( H + 1 ) ) $.
+    knhuflift.contracted $e |- ( ph -> T <_ ( ( R + ( ( X x. C ) + ( Y x. D ) )
+      ) + ( H x. ( A + B ) ) ) ) $.
+    $( Huffman cost recurrence. If T bounds the exchanged competitor's
+       contracted cost from below, adding the merged weight to T gives a lower
+       bound on the original competitor's cost. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knhuflift $p |- ( ph -> ( T + ( A + B ) ) <_ ( ( R + ( ( X x. A ) + ( Y x.
+        B ) ) ) + ( ( ( H + 1 ) x. C ) + ( ( H + 1 ) x. D ) ) ) ) $=
+      ( caddc co cmul c1 readdcld remulcld 1red cle leadd1dd knhufcost breqtrrd
+      knhufsib letrd ) AGBCUEUFZUEUFZFIDUGUFZJEUGUFZUEUFZUEUFZHUHUEUFZBUGUFZVDC
+      UGUFZUEUFZUEUFZFIBUGUFZJCUGUFZUEUFZUEUFZVDDUGUFZVDEUGUFZUEUFZUEUFAGURSABC
+      KLUIZUIAVCVGAFVBRAUTVAAIDOMUJAJEPNUJUIUIZAVEVFAVDBAHUHQAUKUIZKUJAVDCVRLUJ
+      UIUIAVLVOAFVKRAVIVJAIBOKUJAJCPLUJUIUIAVMVNAVDDVRMUJAVDEVRNUJUIUIAUSVCHURU
+      GUFZUEUFZURUEUFVHULAGVTURSAVCVSVQAHURQVPUJUIVPUDUMABCVCHKLQVQUNUOABCDEFHI
+      JKLMNOPQRTUAUBUCUPUQ $.
+  $}
+
+  ${
+    $d j i u v t $.
+    $d j i u v t ph $.
+    $d j i u v t N $.
+    $d j i u v t F $.
+    $d j i u v t G $.
+    $d u t v A $.
+    $d u t v B $.
+    $d u C $.
+    $d u D $.
+    $d u X $.
+    $d u Y $.
+    $d u H $.
+    $d u R $.
+    knhufopt.n $e |- ( ph -> N e. NN0 ) $.
+    knhufopt.f0 $e |- ( ph -> ( F ` 0 ) = { 0 } ) $.
+    knhufopt.g0 $e |- ( ph -> ( G ` 0 ) = 0 ) $.
+    knhufopt.a $e |- ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) -> A e. RR ) $.
+    knhufopt.b $e |- ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) -> B e. RR ) $.
+    knhufopt.cost $e |- ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) -> ( G ` ( i
+      + 1 ) ) = ( ( G ` i ) + ( A + B ) ) ) $.
+    knhufopt.split $e |- ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) -> A. t e.
+      ( F ` i ) ( t + ( A + B ) ) e. ( F ` ( i + 1 ) ) ) $.
+    knhufopt.c $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F `
+      ( i + 1 ) ) ) -> C e. RR ) $.
+    knhufopt.d $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F `
+      ( i + 1 ) ) ) -> D e. RR ) $.
+    knhufopt.x $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F `
+      ( i + 1 ) ) ) -> X e. RR ) $.
+    knhufopt.y $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F `
+      ( i + 1 ) ) ) -> Y e. RR ) $.
+    knhufopt.h $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F `
+      ( i + 1 ) ) ) -> H e. RR ) $.
+    knhufopt.r $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F `
+      ( i + 1 ) ) ) -> R e. RR ) $.
+    knhufopt.ac $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F
+      ` ( i + 1 ) ) ) -> A <_ C ) $.
+    knhufopt.bd $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F
+      ` ( i + 1 ) ) ) -> B <_ D ) $.
+    knhufopt.xd $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F
+      ` ( i + 1 ) ) ) -> X <_ ( H + 1 ) ) $.
+    knhufopt.yd $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v e. ( F
+      ` ( i + 1 ) ) ) -> Y <_ ( H + 1 ) ) $.
+    knhufopt.original $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v
+      e. ( F ` ( i + 1 ) ) ) -> v = ( ( R + ( ( X x. A ) + ( Y x. B ) ) ) + ( (
+      ( H + 1 ) x. C ) + ( ( H + 1 ) x. D ) ) ) ) $.
+    knhufopt.contract $e |- ( ( ( ph /\ ( i e. ZZ /\ 0 <_ i /\ i < N ) ) /\ v
+      e. ( F ` ( i + 1 ) ) ) -> ( ( R + ( ( X x. C ) + ( Y x. D ) ) ) + ( H x.
+      ( A + B ) ) ) e. ( F ` i ) ) $.
+    $( Huffman optimality by induction on N splits in the weighted cost model
+       of Knuth, TAOCP, Vol. 1, pp. 403-404. F gives feasible cost sets and G
+       greedy costs, starting with the root. At stage i weights A and B are
+       split off. Every old cost increases by their sum under splitting. For
+       each competitor v the hypotheses supply the two exchanges and a feasible
+       contraction, with C, D, X, Y, H and R allowed to depend on v. By ~
+       knhuflift the greedy cost is feasible and minimal. The structural
+       hypotheses describe the tree operations and do not require a minimizing
+       tree in advance. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knhufopt $p |- ( ph -> ( ( G ` N ) e. ( F ` N ) /\ ( G ` N ) e. RR /\ A. u
+        e. ( F ` N ) ( G ` N ) <_ u ) ) $=
+      ( vj cz wcel cc0 cle wbr w3a cfv cr cv wral id nn0zd nn0ge0d nn0red leidd
+      3jca c1 caddc co wceq fveq2 eleq12d eleq1d breq1d raleqbidv 3anbi123d csn
+      c0ex snid eqeltrdi eleqtrrd 0re breqtrd breq2 ralsn sylibr raleqtrrdv clt
+      3simpa syl oveq1 simp3 simp1d rspcdva eqeltrd simp2d readdcld cmul adantr
+      wa 3adantl3 simp3d knhuflift 3brtr4d ralrimiva cbvralvw sylib 0zd syl2anc
+      fzindd ) AANUQURZUSNUTVAZNNUTVAZVBNLVCZNKVCZURZXTVDURZXTCVEZUTVAZCYAVFZVB
+      ZAVGAXQXRXSANQVHZANQVIZANANQVJVKVLAUPVEZLVCZYJKVCZURZYKVDURZYKYDUTVAZCYLV
+      FZVBUSLVCZUSKVCZURZYQVDURZYQYDUTVAZCYRVFZVBJVEZLVCZUUCKVCZURZUUDVDURZUUDY
+      DUTVAZCUUEVFZVBZUUCVMVNVOZLVCZUUKKVCZURZUULVDURZUULYDUTVAZCUUMVFZVBYGUPJN
+      USNYJUSVPZYMYSYNYTYPUUBUURYKYQYLYRYJUSLVQZYJUSKVQZVRUURYKYQVDUUSVSUURYOUU
+      ACYLYRUUTUURYKYQYDUTUUSVTWAWBYJUUCVPZYMUUFYNUUGYPUUIUVAYKUUDYLUUEYJUUCLVQ
+      ZYJUUCKVQZVRUVAYKUUDVDUVBVSUVAYOUUHCYLUUEUVCUVAYKUUDYDUTUVBVTWAWBYJUUKVPZ
+      YMUUNYNUUOYPUUQUVDYKUULYLUUMYJUUKLVQZYJUUKKVQZVRUVDYKUULVDUVEVSUVDYOUUPCY
+      LUUMUVFUVDYKUULYDUTUVEVTWAWBYJNVPZYMYBYNYCYPYFUVGYKXTYLYAYJNLVQZYJNKVQZVR
+      UVGYKXTVDUVHVSUVGYOYECYLYAUVIUVGYKXTYDUTUVHVTWAWBAYSYTUUBAYQUSWCZYRAYQUSU
+      VJSUSWDWEWFRWGAYQUSVDSWHWFZAUUACUVJYRAYQUSUTVAZUUACUVJVFAYQYQUSUTAYQUVKVK
+      SWIUUAUVLCUSWDYDUSYQUTWJWKWLRWMVLAUUCUQURUSUUCUTVAUUCNWNVAVBZUUJVBZUUNUUO
+      UUQUVNUULUUDEFVNVOZVNVOZUUMUVNAUVMXFZUULUVPVPZAUVMUUJWOZUBWPZUVNDVEZUVOVN
+      VOZUUMURZUVPUUMURDUUEUUDUWAUUDVPUWBUVPUUMUWAUUDUVOVNWQVSUVNUVQUWCDUUEVFUV
+      SUCWPUVNUUFUUGUUIAUVMUUJWRZWSWTXAUVNUULUVPVDUVTUVNUUDUVOUVNUUFUUGUUIUWDXB
+      ZUVNEFUVNUVQEVDURZUVSTWPZUVNUVQFVDURZUVSUAWPZXCXCXAUVNUULBVEZUTVAZBUUMVFU
+      UQUVNUWKBUUMUVNUWJUUMURZXFZUVPIOEXDVOPFXDVOVNVOVNVOMVMVNVOZGXDVOUWNHXDVOV
+      NVOVNVOZUULUWJUTUWMEFGHIUUDMOPUVNUWFUWLUWGXEUVNUWHUWLUWIXEAUVMUWLGVDURUUJ
+      UDXGAUVMUWLHVDURUUJUEXGAUVMUWLOVDURUUJUFXGAUVMUWLPVDURUUJUGXGAUVMUWLMVDUR
+      UUJUHXGAUVMUWLIVDURUUJUIXGUVNUUGUWLUWEXEAUVMUWLEGUTVAUUJUJXGAUVMUWLFHUTVA
+      UUJUKXGAUVMUWLOUWNUTVAUUJULXGAUVMUWLPUWNUTVAUUJUMXGUWMUUHUUDIOGXDVOPHXDVO
+      VNVOVNVOMUVOXDVOVNVOZUTVACUUEUWPYDUWPUUDUTWJUVNUUIUWLUVNUUFUUGUUIUWDXHXEA
+      UVMUWLUWPUUEURUUJUOXGWTXIUVNUVRUWLUVTXEAUVMUWLUWJUWOVPUUJUNXGXJXKUWKUUPBC
+      UUMUWJYDUULUTWJXLXMVLAXNYHYIXPXO $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Volume 2. Seminumerical algorithms
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Floyd's cycle-finding algorithm
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i X $.
+    kncycnext.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i )
+      ) ) $.
+    kncycnext.a $e |- ( ph -> A e. NN0 ) $.
+    $( Evaluate one step of the deterministic recurrence in Knuth, The Art of
+       Computer Programming, Vol. 2, Section 3.1, Exercise 6. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kncycnext $p |- ( ph -> ( X ` ( A + 1 ) ) = ( F ` ( X ` A ) ) ) $=
+      ( cv c1 caddc co cfv wceq cn0 oveq1 fveq2d fveq2 eqeq12d rspcdva ) ACHZIJ
+      KZELZTELZDLZMBIJKZELZBELZDLZMCNBTBMZUBUFUDUHUIUAUEETBIJOPUIUCUGDTBEQPRFGS
+      $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d i x y X $.
+    $d i x y F $.
+    $d i x y A $.
+    $d i x y B $.
+    $d i x y K $.
+    kncycshift.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i
+      ) ) ) $.
+    kncycshift.a $e |- ( ph -> A e. NN0 ) $.
+    kncycshift.b $e |- ( ph -> B e. NN0 ) $.
+    kncycshift.eq $e |- ( ph -> ( X ` A ) = ( X ` B ) ) $.
+    kncycshift.k $e |- ( ph -> K e. NN0 ) $.
+    $( After two states coincide, advancing both by the same number of steps
+       preserves equality. Induct on the number of further steps. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kncycshift $p |- ( ph -> ( X ` ( A + K ) ) = ( X ` ( B + K ) ) ) $=
+      ( cn0 caddc co cfv wceq c1 oveq2 fveq2d vx vy wcel cv cc0 eqeq12d addridd
+      nn0cnd 3eqtr4d wa ad2antrr simplr 1cnd addassd nn0addcld kncycnext eqtr3d
+      simpr wral nn0indd mpdan ) AFMUCBFNOZGPZCFNOZGPZQZLABUAUDZNOZGPZCVGNOZGPZ
+      QBUENOZGPZCUENOZGPZQBUBUDZNOZGPZCVPNOZGPZQZBVPRNOZNOZGPZCWBNOZGPZQVFUAUBF
+      VGUEQZVIVMVKVOWGVHVLGVGUEBNSTWGVJVNGVGUECNSTUFVGVPQZVIVRVKVTWHVHVQGVGVPBN
+      STWHVJVSGVGVPCNSTUFVGWBQZVIWDVKWFWIVHWCGVGWBBNSTWIVJWEGVGWBCNSTUFVGFQZVIV
+      CVKVEWJVHVBGVGFBNSTWJVJVDGVGFCNSTUFABGPCGPVMVOKAVLBGABABIUHUGTAVNCGACACJU
+      HUGTUIAVPMUCZUJZWAUJZVREPZVTEPZWDWFWMVRVTEWLWAURTWMVQRNOZGPWDWNWMWPWCGWMB
+      VPRWMBABMUCWKWAIUKZUHWMVPAWKWAULZUHZWMUMZUNTWMVQDEGADUDZRNOGPXAGPEPQDMUSW
+      KWAHUKZWMBVPWQWRUOUPUQWMVSRNOZGPWFWOWMXCWEGWMCVPRWMCACMUCWKWAJUKZUHWSWTUN
+      TWMVSDEGXBWMCVPXDWRUOUPUQUIUTVA $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d i x y X $.
+    $d i x y F $.
+    $d i x y A $.
+    $d i x y T $.
+    $d i x y K $.
+    kncycper.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i )
+      ) ) $.
+    kncycper.a $e |- ( ph -> A e. NN0 ) $.
+    kncycper.t $e |- ( ph -> T e. NN0 ) $.
+    kncycper.per $e |- ( ph -> ( X ` A ) = ( X ` ( A + T ) ) ) $.
+    kncycper.k $e |- ( ph -> K e. NN0 ) $.
+    $( A return after a gap of ` T ` steps gives a return after every
+       nonnegative multiple of that gap, by induction and ~ kncycshift . AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kncycper $p |- ( ph -> ( X ` A ) = ( X ` ( A + ( K x. T ) ) ) ) $=
+      ( cfv cmul co caddc wceq oveq2d fveq2d nn0cnd vx vy cn0 wcel cv cc0 oveq1
+      c1 eqeq2d mul02d addridd eqtr2d simpr ad2antrr nn0addcld simplr nn0mulcld
+      wral kncycshift eqtrd 1cnd adddird mullidd addassd add32d 3eqtr2d nn0indd
+      wa eqtr4d mpdan ) AFUCUDBGMZBFCNOZPOZGMZQZLAVKBUAUEZCNOZPOZGMZQVKBUFCNOZP
+      OZGMZQVKBUBUEZCNOZPOZGMZQZVKBWCUHPOZCNOZPOZGMZQVOUAUBFVPUFQZVSWBVKWLVRWAG
+      WLVQVTBPVPUFCNUGRSUIVPWCQZVSWFVKWMVRWEGWMVQWDBPVPWCCNUGRSUIVPWHQZVSWKVKWN
+      VRWJGWNVQWIBPVPWHCNUGRSUIVPFQZVSVNVKWOVRVMGWOVQVLBPVPFCNUGRSUIABWAGAWABUF
+      POBAVTUFBPACACJTUJRABABITUKULSAWCUCUDZVHZWGVHZVKBCPOZWDPOZGMZWKWRVKWFXAWQ
+      WGUMWRBWSDEWDGADUEZUHPOGMXBGMEMQDUCURWPWGHUNABUCUDWPWGIUNZWRBCXCACUCUDWPW
+      GJUNZUOAVKWSGMQWPWGKUNWRWCCAWPWGUPZXDUQZUSUTWRWJWTGWRWJBWDCPOZPOWECPOWTWR
+      WIXGBPWRWIWDUHCNOZPOXGWRWCUHCWRWCXETWRVAWRCXDTZVBWRXHCWDPWRCXIVCRUTRWRBWD
+      CWRBXCTZWRWDXFTZXIVDWRBWDCXJXKXIVEVFSVIVGVJ $.
+  $}
+
+  ${
+    $d i A $.
+    $d i F $.
+    $d i X $.
+    $d i N $.
+    $d i T $.
+    kncycmeet.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i )
+      ) ) $.
+    kncycmeet.a $e |- ( ph -> A e. NN0 ) $.
+    kncycmeet.t $e |- ( ph -> T e. NN ) $.
+    kncycmeet.per $e |- ( ph -> ( X ` A ) = ( X ` ( A + T ) ) ) $.
+    kncycmeet.n $e |- ( ph -> N e. NN0 ) $.
+    kncycmeet.le $e |- ( ph -> A <_ N ) $.
+    kncycmeet.q $e |- ( ph -> ( N / T ) e. NN0 ) $.
+    $( Floyd's two pointers meet at every multiple of the return gap at least
+       as large as the return index. Shift the repeated state by the difference
+       between the multiple and that index. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kncycmeet $p |- ( ph -> ( X ` N ) = ( X ` ( 2 x. N ) ) ) $=
+      ( co caddc cfv nn0cnd fveq2d cn0 cmin cmul nn0addcld cdiv nnnn0d kncycper
+      c2 nncnd nnne0d divcan1d oveq2d eqtrd wcel cle nn0sub2 syl3anc kncycshift
+      wbr pncan3d add32d oveq1d 2timesd eqtr4d 3eqtr3d ) ABFBUAOZPOZGQBFPOZVEPO
+      ZGQFGQUGFUBOZGQABVGDEVEGHIABFILUCABGQBFCUDOZCUBOZPOZGQVGGQABCDEVJGHIACJUE
+      KNUFAVLVGGAVKFBPAFCAFLRZACJUHACJUIUJUKSULABTUMFTUMBFUNURVETUMILMBFUOUPZUQ
+      AVFFGABFABIRZVMUSZSAVHVIGAVHFFPOZVIAVHVFFPOVQABFVEVOVMAVEVNRUTAVFFFPVPVAU
+      LAFVMVBVCSVD $.
+  $}
+
+  ${
+    kncycround.a $e |- ( ph -> A e. NN0 ) $.
+    kncycround.b $e |- ( ph -> B e. NN0 ) $.
+    kncycround.t $e |- ( ph -> T e. NN ) $.
+    kncycround.gap $e |- ( ph -> T = ( B - A ) ) $.
+    $( Round the later collision index down to a multiple of the gap. This
+       multiple still lies strictly after the earlier index. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kncycround $p |- ( ph -> ( ( B - ( B mod T ) ) e. NN /\ ( A < ( B - ( B mod
+        T ) ) /\ ( B - ( B mod T ) ) <_ B /\ ( ( B - ( B mod T ) ) / T ) e. NN0
+        ) ) ) $=
+      ( co cmin cn wcel clt wbr cle cz cc0 nn0zd nn0red syl2anc cmo cdiv cn0 wa
+      w3a zmodcld zsubcld 0red zred nn0ge0d cr crp nnrpd modlt breqtrd ltsub13d
+      lelttrd jca elnnz sylibr subge02d mpbid cdvds moddifz wne nnne0d dvdsval2
+      wb nnzd syl3anc mpbird nndivdvds nnnn0d 3jca ) ACCDUAIZJIZKLZBVPMNZVPCONZ
+      VPDUBIZUCLZUEAVPPLZQVPMNZUDVQAWBWCACVOACFRZAVOACDWDGUFZRUGZAQBVPAUHABESZA
+      VPWFUIABEUJAVOCBAVOWESZACFSZWGAVODCBJIMACUKLZDULLZVODMNWIADGUMZCDUNTHUOUP
+      ZUQURVPUSUTZAVRVSWAWMAQVOONVSAVOWEUJACVOWIWHVAVBAVTADVPVCNZVTKLZAWOVTPLZA
+      WJWKWQWIWLCDVDTADPLDQVEWBWOWQVHADGVIADGVFWFDVPVGVJVKAVQDKLWOWPVHWNGVPDVLT
+      VBVMVNUR $.
+  $}
+
+  ${
+    $d i n A $.
+    $d i n B $.
+    $d i n F $.
+    $d i n X $.
+    kncycwindow.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i
+      ) ) ) $.
+    kncycwindow.a $e |- ( ph -> A e. NN0 ) $.
+    kncycwindow.b $e |- ( ph -> B e. NN0 ) $.
+    kncycwindow.lt $e |- ( ph -> A < B ) $.
+    kncycwindow.same $e |- ( ph -> ( X ` A ) = ( X ` B ) ) $.
+    $( Floyd's meeting bound from Knuth, The Art of Computer Programming, Vol.
+       2, Section 3.1, Exercise 6. For any two equal states at distinct times,
+       a meeting occurs strictly after the earlier index and no later than the
+       later one. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    kncycwindow $p |- ( ph -> E. n e. NN ( A < n /\ n <_ B /\ ( X ` n ) = ( X `
+        ( 2 x. n ) ) ) ) $=
+      ( clt wbr cle cfv c2 cmul co wcel cv wceq w3a cmo breq2 breq1 fveq2 oveq2
+      cmin cn fveq2d eqeq12d 3anbi123d cdiv cn0 cz cc0 wa nn0zd zsubcld posdifd
+      nn0red mpbid jca elnnz sylibr eqidd kncycround simpld simprd simp1d caddc
+      simp2d nn0cnd pncan3d eqtr4d nnnn0d nnred simp3d kncycmeet 3jca rspcedvdw
+      ltled ) ABEUAZMNZWDCONZWDGPZQWDRSZGPZUBZUCBCCCBUISZUDSUISZMNZWLCONZWLGPZQ
+      WLRSZGPZUBZUCEWLUJWDWLUBZWEWMWFWNWJWRWDWLBMUEWDWLCOUFWSWGWOWIWQWDWLGUGWSW
+      HWPGWDWLQRUHUKULUMAWLUJTZWMWNWLWKUNSUOTZUCZABCWKIJAWKUPTZUQWKMNZURWKUJTAX
+      CXDACBACJUSABIUSUTABCMNXDKABCABIVBZACJVBVAVCVDWKVEVFZAWKVGVHZVIZAWMWNWRAW
+      MWNXAAWTXBXGVJZVKZAWMWNXAXIVMABWKDFWLGHIXFABGPCGPBWKVLSZGPLAXKCGABCABIVNA
+      CJVNVOUKVPAWLXHVQABWLXEAWLXHVRXJWCAWMWNXAXIVSVTWAWB $.
+  $}
+
+  ${
+    $d i n u A $.
+    $d i n u B $.
+    $d i n u F $.
+    $d i n u X $.
+    $d i n u M $.
+    $d u ph $.
+    kncycwithin.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i
+      ) ) ) $.
+    kncycwithin.a $e |- ( ph -> A e. NN0 ) $.
+    kncycwithin.b $e |- ( ph -> B e. NN0 ) $.
+    kncycwithin.m $e |- ( ph -> M e. NN0 ) $.
+    kncycwithin.lt $e |- ( ph -> A < B ) $.
+    kncycwithin.same $e |- ( ph -> ( X ` A ) = ( X ` B ) ) $.
+    kncycwithin.le $e |- ( ph -> B <_ M ) $.
+    $( Pass an upper bound on a repeated index to the two-pointer meeting time.
+       AI generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.)
+       $)
+    kncycwithin $p |- ( ph -> E. n e. NN ( n <_ M /\ ( X ` n ) = ( X ` ( 2 x. n
+        ) ) ) ) $=
+      ( vu wbr cle cfv cn cv clt c2 cmul co wceq wrex wa kncycwindow wcel breq1
+      w3a fveq2 oveq2 fveq2d eqeq12d anbi12d simplr nnred ad2antrr nn0red letrd
+      cn0 simpr2 simpr3 jca rspcedvdw rexlimdva2 mpd ) ABPUAZUBQZVJCRQZVJHSZUCV
+      JUDUEZHSZUFZULZPTUGEUAZGRQZVRHSZUCVRUDUEZHSZUFZUHZETUGZABCDPFHIJKMNUIAVQW
+      EPTAVJTUJZUHZVQUHZWDVJGRQZVPUHEVJTVRVJUFZVSWIWCVPVRVJGRUKWJVTVMWBVOVRVJHU
+      MWJWAVNHVRVJUCUDUNUOUPUQAWFVQURZWHWIVPWHVJCGWHVJWKUSWHCACVCUJWFVQKUTVAWHG
+      AGVCUJWFVQLUTVAWGVKVLVPVDACGRQWFVQOUTVBWGVKVLVPVEVFVGVHVI $.
+  $}
+
+  ${
+    $d i j k n S $.
+    $d i j k n X $.
+    $d i j k n F $.
+    $( Floyd's tortoise and hare theorem with a finite-state bound, after
+       Knuth, The Art of Computer Programming, Vol. 2, Section 3.1, Exercise 6.
+       For a recurrence on a finite set, the two pointers meet on a positive
+       step no later than the number of states. Apply the pigeonhole principle
+       to the initial state and the next states, then use ~ kncycwindow . AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kncyc $p |- ( ( S e. Fin /\ X : NN0 --> S /\ A. i e. NN0 ( X ` ( i + 1 ) )
+        = ( F ` ( X ` i ) ) ) -> E. n e. NN ( n <_ ( # ` S ) /\ ( X ` n ) = ( X
+        ` ( 2 x. n ) ) ) ) $=
+      ( vj vk wcel cn0 cv co cfv wceq w3a wa wrex cle wbr clt adantr wf c1 wral
+      cfn caddc wne cc0 chash cfz c2 cmul cn csdm simp1 hashcl syl nn0red ltp1d
+      hashfz0 breqtrrd fzfid hashsdom syl2anc mpbid simp2 fz0ssnn0 simpr sselid
+      ffvelcdmd fveq2 fphpd simp3 ad2antrr simplrl elfz2nn0 sylib simp1d simp2d
+      wb simplrr simprr simp3d kncycwithin eqcomd wo simprl lttri2d mpjaodan ex
+      rexlimdvva mpd ) AUDHZIAEUAZBJZUBUEKELWNELDLMBIUCZNZFJZGJZUFZWQELZWRELZMZ
+      OZGUGAUHLZUIKZPFXEPCJZXDQRXFELUJXFUKKELMOCULPZWPFGXEAWTXAWPXDXEUHLZSRZAXE
+      UMRZWPXDXDUBUEKZXHSWPXDWPXDWPWLXDIHZWLWMWOUNZAUOUPZUQURWPXLXHXKMXNXDUSUPU
+      TWPWLXEUDHXIXJVSXMWPUGXDVAAXEVBVCVDWPWQXEHZOZIAWQEWPWMXOWLWMWOVETXPXEIWQX
+      DVFWPXOVGVHVIWQWREVJVKWPXCXGFGXEXEWPXOWRXEHZOZOZXCXGXSXCOZWQWRSRZXGWRWQSR
+      ZXTYAOWQWRBCDXDEXTWOYAWPWOXRXCWLWMWOVLVMZTXTWQIHZYAXTYDXLWQXDQRZXTXOYDXLY
+      ENWPXOXQXCVNWQXDVOVPZVQZTXTWRIHZYAXTYHXLWRXDQRZXTXQYHXLYINWPXOXQXCVTWRXDV
+      OVPZVQZTXTXLYAXTYHXLYIYJVRZTXTYAVGXTXBYAXSWSXBWAZTXTYIYAXTYHXLYIYJWBTWCXT
+      YBOWRWQBCDXDEXTWOYBYCTXTYHYBYKTXTYDYBYGTXTXLYBYLTXTYBVGXTXAWTMYBXTWTXAYMW
+      DTXTYEYBXTYDXLYEYFWBTWCXTWSYAYBWEXSWSXBWFXTWQWRXTWQYGUQXTWRYKUQWGVDWHWIWJ
+      WK $.
+  $}
+
+  ${
+    $d i A $.
+    $d i B $.
+    $d i T $.
+    $d i X $.
+    $d i F $.
+    kncyctail.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i )
+      ) ) $.
+    kncyctail.a $e |- ( ph -> A e. NN0 ) $.
+    kncyctail.b $e |- ( ph -> B e. NN0 ) $.
+    kncyctail.t $e |- ( ph -> T e. NN0 ) $.
+    kncyctail.le $e |- ( ph -> A <_ B ) $.
+    kncyctail.return $e |- ( ph -> ( X ` A ) = ( X ` ( A + T ) ) ) $.
+    $( A return at one index propagates with the same gap to every later index
+       of the recurrence. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    kncyctail $p |- ( ph -> ( X ` B ) = ( X ` ( B + T ) ) ) $=
+      ( co caddc cfv cn0 wcel nn0cnd fveq2d cmin cle nn0sub2 syl3anc kncycshift
+      nn0addcld wbr pncan3d add32d oveq1d eqtrd 3eqtr3d ) ABCBUANZONZGPBDONZUMO
+      NZGPCGPCDONZGPABUOEFUMGHIABDIKUFMABQRCQRBCUBUGUMQRIJLBCUCUDZUEAUNCGABCABI
+      SZACJSUHZTAUPUQGAUPUNDONUQABDUMUSADKSAUMURSUIAUNCDOUTUJUKTUL $.
+  $}
+
+  ${
+    $d i A $.
+    $d i N $.
+    $d i T $.
+    $d i X $.
+    $d i F $.
+    kncyclink.rec $e |- ( ph -> A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i )
+      ) ) $.
+    kncyclink.a $e |- ( ph -> A e. NN0 ) $.
+    kncyclink.t $e |- ( ph -> T e. NN ) $.
+    kncyclink.n $e |- ( ph -> N e. NN0 ) $.
+    kncyclink.return $e |- ( ph -> ( X ` A ) = ( X ` ( A + T ) ) ) $.
+    kncyclink.meeting $e |- ( ph -> ( X ` N ) = ( X ` ( 2 x. N ) ) ) $.
+    $( A meeting at index ` N ` forces a return after ` N ` steps from every
+       state on the cycle. Move the state ahead by a multiple of its return gap
+       until ~ kncyctail applies, then use ~ kncycshift . AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kncyclink $p |- ( ph -> ( X ` A ) = ( X ` ( A + N ) ) ) $=
+      ( cfv cmul co caddc nn0red wcel eqtrd nnnn0d kncycper nn0mulcld nn0addcld
+      nnred nn0ge0d nnge1d lemulge11d cr cn0 cle wbr nn0addge2 syl2anc letrd c2
+      nn0cnd 2timesd fveq2d kncyctail kncycshift eqtr4d ) ABGNZBFCOPZQPZFQPGNZB
+      FQPGNAVCVEGNVFABCDEFGHIACJUAZLKUBZAFVEFDEGHKABVDIAFCKVGUCZUDZKAFVDVEAFKRZ
+      AVDVIRZAVEVJRAFCVKACJUEAFKUFACJUGUHAVDUISBUJSVDVEUKULVLIVDBUMUNUOAFGNUPFO
+      PZGNFFQPZGNMAVMVNGAFAFKUQURUSTUTTABVEDEFGHIVJVHKVAVB $.
+  $}
+
+  ${
+    $d i t A $.
+    $d i t N $.
+    $d i t X $.
+    $d i t F $.
+    $( Second phase of Floyd's cycle finding algorithm, after Knuth, The Art of
+       Computer Programming, Vol. 2, Section 3.1, Exercise 6. After a positive
+       meeting at ` N ` , compare the sequence starting at zero with the
+       sequence starting at ` N ` . The comparisons succeed precisely at the
+       indices whose states recur later. Thus the first success locates the
+       cycle entry. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    kncycentry $p |- ( ( ( A. i e. NN0 ( X ` ( i + 1 ) ) = ( F ` ( X ` i ) ) /\
+        A e. NN0 /\ N e. NN ) /\ ( X ` N ) = ( X ` ( 2 x. N ) ) ) -> ( ( X ` A
+        ) = ( X ` ( A + N ) ) <-> E. t e. NN ( X ` A ) = ( X ` ( A + t ) ) ) )
+        $=
+      ( cv c1 caddc co cfv wceq cn0 wral wcel cn w3a wa ad2antrr simpr c2 oveq2
+      cmul wi simpl3 fveq2d eqeq2d rspcev ex syl simpl1 simpl2 simplr kncyclink
+      wrex nnnn0d rexlimdva2 impbid ) CGZHIJFKUSFKDKLCMNZBMOZEPOZQZEFKUAEUCJFKL
+      ZRZBFKZBEIJZFKZLZVFBAGZIJZFKZLZAPUOZVEVBVIVNUDUTVAVBVDUEZVBVIVNVMVIAEPVJE
+      LZVLVHVFVPVKVGFVJEBIUBUFUGUHUIUJVEVMVIAPVEVJPOZRZVMRBVJCDEFVEUTVQVMUTVAVB
+      VDUKSVEVAVQVMUTVAVBVDULSVEVQVMUMVEEMOVQVMVEEVOUPSVRVMTVEVDVQVMVCVDTSUNUQU
+      R $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  The Fisher-Yates shuffle
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    knshufswap.g $e |- G = ( ( F |` ( A \ { X , Y } ) ) u. { <. X , ( F ` Y )
+      >. , <. Y , ( F ` X ) >. } ) $.
+    $( One in-place step of Algorithm P with current last position X and chosen
+       position Y, including the self-swap. This preserves bijectivity, places
+       the chosen item at X and leaves all other positions outside the pair
+       unchanged. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knshufswap $p |- ( ( F : A -1-1-onto-> B /\ X e. A /\ Y e. A ) -> ( G : A
+        -1-1-onto-> B /\ ( G ` X ) = ( F ` Y ) /\ ( G |` ( A \ { X , Y } ) ) =
+        ( F |` ( A \ { X , Y } ) ) ) ) $=
+      ( wf1o wcel w3a cfv wceq cpr cdif cres cop ax-mp syl wss a1i f1ofvswap wb
+      cun f1oeq1 sylibr opex prid1 elun2 eleqtrri wi f1ofun funopfv mpi cdm wfn
+      simp1 f1ofn difss fnssresd fndmd reseq2d sseqtrri funssres syl2anc eqtr3d
+      wfun ssun1 3jca ) ABCHZEAIZFAIZJZABDHZEDKFCKZLZDAEFMZNZOZCVQOZLVLABVSEVNP
+      ZFECKPZMZUCZHZVMABCEFUADWCLVMWDUBGABDWCUDQUEZVLVTDIZVOVTWCDVTWBIVTWCIVTWA
+      EVNUFUGVTWBVSUHQGUIVLDVFZWFVOUJVLVMWGWEABDUKRZEVNDULRUMVLDVSUNZOZVRVSVLWI
+      VQDVLVQVSVLAVQCVLVICAUOVIVJVKUPABCUQRVQASVLAVPURTUSUTVAVLWGVSDSZWJVSLWHWK
+      VLVSWCDVSWBVGGVBTDVSVCVDVEVH $.
+  $}
+
+  ${
+    $d i j k t N $.
+    $( Knuth, The Art of Computer Programming, Volume 2, section 3.4.2,
+       Algorithm P. A history chooses one position from 1 through each
+       remaining length, including the forced choice at length one. Count these
+       histories as a dependent product. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knshufcount $p |- ( N e. NN0 -> ( # ` X_ j e. ( 1 ... N ) ( 1 ... j ) ) = (
+        ! ` N ) ) $=
+      ( vk vt wcel c1 cfz co cv chash cfv cn cfn oveq2 simpr elfznn syl fvmptd3
+      wa fzfid vi cn0 cixp cprod cfa cmpt eqid ixpeq2dva fveq2d eqeltrd hashixp
+      eqtr3d wceq nnnn0d hashfz1 eqtrd prodeq2dv fprodfac eqtr4d ) BUBEZAFBGHZF
+      AIZGHZUCZJKZVACIZCUDZBUEKUTVEVAVFDLFDIZGHZUFZKZJKZCUDZVGUTAVAVBVJKZUCZJKV
+      EVMUTVOVDJUTAVAVNVCUTVBVAEZSZDVBVIVCLVJMVJUGZVHVBFGNVQVPVBLEUTVPOVBBPQVQF
+      VBTRUHUIUTVJUAACVAUTFBTUTUAIZVAEZSZVSVJKFVSGHZMWADVSVIWBLVJMVRVHVSFGNWAVT
+      VSLEUTVTOVSBPQWAFVSTZRWCUJUKULUTVAVLVFCUTVFVAEZSZVLFVFGHZJKZVFWEVKWFJWEDV
+      FVIWFLVJMVRVHVFFGNWEWDVFLEUTWDOVFBPQZWEFVFTRUIWEVFUBEWGVFUMWEVFWHUNVFUOQU
+      PUQUPBCURUS $.
+  $}
+
+  ${
+    $d k N $.
+    $( Probability of a fixed history of independent uniform choices in
+       Algorithm P. Its product of conditional probabilities includes the
+       neutral factor for the final singleton. This also covers the empty
+       input. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knshufprob $p |- ( N e. NN0 -> prod_ k e. ( 1 ... N ) ( 1 / k ) = ( 1 / ( !
+        ` N ) ) ) $=
+      ( cn0 wcel c1 cfz co cv cdiv cprod cfa cfv fzfid wa cn simpr elfznn nncnd
+      syl nnne0d fprodrec fprodfac oveq2d eqtr4d ) BCDZEBFGZEAHZIGAJEUFUGAJZIGE
+      BKLZIGUEUFUGAUEEBMUEUGUFDZNZUGUKUJUGODUEUJPUGBQSZRUKUGULTUAUEUIUHEIBAUBUC
+      UD $.
+  $}
+
+  ${
+    $d j f N $.
+    $( For Algorithm P the number of possible histories is exactly the number
+       of permutations of the input positions. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knshufperm $p |- ( N e. NN0 -> ( # ` X_ j e. ( 1 ... N ) ( 1 ... j ) ) = (
+        # ` { f | f : ( 1 ... N ) -1-1-onto-> ( 1 ... N ) } ) ) $=
+      ( cn0 wcel c1 cfz co cv cixp chash cfv cfa wf1o cab knshufcount cfn fzfid
+      wceq hashfac syl hashfz1 fveq2d eqtrd eqtr4d ) CDEZBFCGHZFBIGHJKLCMLZUGUG
+      AINAOKLZBCPUFUIUGKLZMLZUHUFUGQEUIUKSUFFCRUGATUAUFUJCMCUBUCUDUE $.
+  $}
+
+  ${
+    $d i k N $.
+    $d i k F $.
+    $d i k G $.
+    $d i k ph $.
+    knshufrev.f $e |- ( ph -> F Fn ( 1 ... N ) ) $.
+    knshufrev.g $e |- ( ph -> G Fn ( 1 ... N ) ) $.
+    knshufrev.step $e |- ( ( ph /\ i e. ( 1 ... N ) ) -> ( A. k e. Pred ( `' <
+      , ( 1 ... N ) , i ) ( F ` k ) = ( G ` k ) -> ( F ` i ) = ( G ` i ) ) ) $.
+    $( Decode in descending order. The predecessors under the reverse order on
+       positions are exactly the already visited positions. Agreement there
+       suffices to proceed one position farther. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knshufrev $p |- ( ph -> F = G ) $=
+      ( c1 cv wcel cfv wceq wi clt wor cfn cr fveq2 cfz co ccnv wwe fzssz zssre
+      wss sstri ltso soss mp2 cnvso mpbi fzfi wofi mp2an wse exse ax-mp eqeq12d
+      cz imbi2d cpred wral ra4v expcom ax-2 syl syl5 wfis2 com12 imp eqfnfvd )
+      ABJFUAUBZDEGHABKZVNLZVODMZVOEMZNZVPAVSAVSOZACKZDMZWAEMZNZOZBCVNPUCZVNWFQZ
+      VNRLZVNWFUDVNPQZWGVNSUGSPQWIVNVASJFUEUFUHUIVNSPUJUKVNPULUMJFUNZVNWFUOUPWH
+      VNWFUQWJVNWFRURUSVOWANZVSWDAWKVQWBVRWCVOWADTVOWAETUTVBWECVNWFVOVCZVDAWDCW
+      LVDZOZVPVTAWDCWLVEVPAWMVSOZOWNVTOAVPWOIVFAWMVSVGVHVIVJVKVLVM $.
+  $}
+
+  ${
+    $d x y i j k f N $.
+    $d x y i j k f F $.
+    $d x y i j k f ph $.
+    knshufinj.f $e |- ( ph -> F : X_ j e. ( 1 ... N ) ( 1 ... j ) --> { f | f :
+      ( 1 ... N ) -1-1-onto-> ( 1 ... N ) } ) $.
+    knshufinj.s $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\
+      y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k e.
+      Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> S : ( 1 ... i
+      ) -1-1-> ( 1 ... N ) ) $.
+    knshufinj.rx $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j ) )
+      /\ y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k
+      e. Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> ( ( F ` x )
+      ` i ) = ( S ` ( x ` i ) ) ) $.
+    knshufinj.ry $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j ) )
+      /\ y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k
+      e. Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> ( ( F ` y )
+      ` i ) = ( S ` ( y ` i ) ) ) $.
+    $( Decode the shuffle from its frozen positions. For two histories with the
+       same choices above index i, S is the common injective array of remaining
+       items at that stage. Each run freezes its selected entry at position i.
+       These local rules force the whole history to be recoverable from the
+       output. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knshufinj $p |- ( ph -> F : X_ j e. ( 1 ... N ) ( 1 ... j ) -1-1-> { f | f
+        : ( 1 ... N ) -1-1-onto-> ( 1 ... N ) } ) $=
+      ( cv cfv wceq wa wcel adantr c1 cfz co cixp wf1o cab wf wi wf1 wfn simplr
+      wral ixpfn syl simpr clt cpred fveq1d simpl jca 3eqtr3d oveq2 fvixp sylan
+      ccnv f1veqaeq syl2anc mpd ex knshufrev ralrimiva dff13 sylibr ) AGUAJUBUC
+      ZUAGOZUBUCZUDZVNVNEOUEEUFZIUGZBOZIPZCOZIPZQZVTWBQZUHZCVQULZBVQULZRVQVRIUI
+      AVSWHKAWGBVQAVTVQSZRZWFCVQWJWBVQSZRZWDWEWLWDRZFHVTWBJWMWIVTVNUJWLWIWDAWIW
+      KUKTZGVNVPVTUMUNWMWKWBVNUJWLWKWDWJWKUOTZGVNVPWBUMUNWMFOZVNSZRZHOZVTPWSWBP
+      QHVNUPVEWPUQULZWPVTPZWPWBPZQZWRWTRZXADPZXBDPZQZXCXDWPWAPZWPWCPZXEXFWRXHXI
+      QZWTWMXJWQWMWPWAWCWLWDUOURTTXDWLWQRZWTRZXHXEQXDXKWTWRXKWTWRWLWQWMWLWQWLWD
+      USTWMWQUOUTTWRWTUOUTZMUNXDXLXIXFQXMNUNVAXDUAWPUBUCZVNDUIZXAXNSZXBXNSZRXGX
+      CUHXDXLXOXMLUNXDXPXQWRXPWTWMWIWQXPWNGVNVPWPXNVTVOWPUAUBVBZVCVDTWRXQWTWMWK
+      WQXQWOGVNVPWPXNWBXRVCVDTUTXNVNXAXBDVFVGVHVIVJVIVKVKUTBCVQVRIVLVM $.
+  $}
+
+  ${
+    $d x y i j k f N $.
+    $d x y i j k f F $.
+    $d x y i j k f ph $.
+    knshufbij.n $e |- ( ph -> N e. NN0 ) $.
+    knshufbij.f $e |- ( ph -> F : X_ j e. ( 1 ... N ) ( 1 ... j ) --> { f | f :
+      ( 1 ... N ) -1-1-onto-> ( 1 ... N ) } ) $.
+    knshufbij.s $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\
+      y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k e.
+      Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> S : ( 1 ... i
+      ) -1-1-> ( 1 ... N ) ) $.
+    knshufbij.rx $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j ) )
+      /\ y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k
+      e. Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> ( ( F ` x )
+      ` i ) = ( S ` ( x ` i ) ) ) $.
+    knshufbij.ry $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j ) )
+      /\ y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k
+      e. Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> ( ( F ` y )
+      ` i ) = ( S ` ( y ` i ) ) ) $.
+    $( Knuth shuffle under the local freezing rules of ~ knshufinj . Counting
+       histories upgrades injectivity to bijectivity, so every permutation is
+       reached exactly once. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knshufbij $p |- ( ph -> F : X_ j e. ( 1 ... N ) ( 1 ... j ) -1-1-onto-> { f
+        | f : ( 1 ... N ) -1-1-onto-> ( 1 ... N ) } ) $=
+      ( cfv wceq cn0 wcel syl c1 cfz co cv cixp wf1o cab wf1 chash wa knshufinj
+      knshufperm jca cfn eqcomd cvv f1osetex a1i cfa knshufcount faccld eqeltrd
+      wb wi nnnn0d hashvnfin syl2anc mpd f1ohashf1b mpbird ) AGUAJUBUCZUAGUDUBU
+      CUEZVKVKEUDUFEUGZIUFZVLVMIUHZVLUIPZVMUIPZQZUJZAVOVRABCDEFGHIJLMNOUKAJRSZV
+      RKEGJULTZUMAVMUNSZVNVSVCAVQVPQZWBAVPVQWAUOAVMUPSZVPRSWCWBVDWDAVKVKEUQURAV
+      PJUSPZRAVTVPWEQKGJUTTAWEAJKVAVEVBVMVPUPVFVGVHVLVMIVITVJ $.
+  $}
+
+  ${
+    $d x y i j k f N $.
+    $d x y i j k f F $.
+    $d x y i j k f ph $.
+    knshufuniform.n $e |- ( ph -> N e. NN0 ) $.
+    knshufuniform.f $e |- ( ph -> F : X_ j e. ( 1 ... N ) ( 1 ... j ) --> { f |
+      f : ( 1 ... N ) -1-1-onto-> ( 1 ... N ) } ) $.
+    knshufuniform.s $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j )
+      ) /\ y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k
+      e. Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> S : ( 1 ...
+      i ) -1-1-> ( 1 ... N ) ) $.
+    knshufuniform.rx $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j )
+      ) /\ y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k
+      e. Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> ( ( F ` x )
+      ` i ) = ( S ` ( x ` i ) ) ) $.
+    knshufuniform.ry $e |- ( ( ( ( ( ph /\ x e. X_ j e. ( 1 ... N ) ( 1 ... j )
+      ) /\ y e. X_ j e. ( 1 ... N ) ( 1 ... j ) ) /\ i e. ( 1 ... N ) ) /\ A. k
+      e. Pred ( `' < , ( 1 ... N ) , i ) ( x ` k ) = ( y ` k ) ) -> ( ( F ` y )
+      ` i ) = ( S ` ( y ` i ) ) ) $.
+    knshufuniform.y $e |- ( ph -> Y e. { f | f : ( 1 ... N ) -1-1-onto-> ( 1
+      ... N ) } ) $.
+    $( Exact uniformity of the Fisher-Yates shuffle in the history model. Under
+       the local placement rules of ~ knshufinj the fraction of histories for
+       any prescribed permutation Y is the reciprocal factorial, equal to the
+       probability of one history by ~ knshufprob . AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knshufuniform $p |- ( ph -> ( ( # ` ( `' F " { Y } ) ) / ( # ` X_ j e. ( 1
+        ... N ) ( 1 ... j ) ) ) = ( 1 / ( ! ` N ) ) ) $=
+      ( chash cfv c1 ccnv csn cima cfz co cv cixp cfa cdiv cen wbr wceq cab wss
+      wf1o cvv wcel knshufbij snssd a1i f1ocnvimaen syl3anc hasheni syl hashsng
+      snex eqtrd cn0 knshufcount oveq12d ) AIUAKUBZUCZRSZTGTJUDUEZTGUFUDUEUGZRS
+      ZJUHSZUIAVMVKRSZTAVLVKUJUKZVMVRULAVOVNVNEUFUOEUMZIUOVKVTUNVKUPUQZVSABCDEF
+      GHIJLMNOPURAKVTQUSWAAKVFUTVOVTVKIUPVAVBVLVKVCVDAKVTUQVRTULQKVTVEVDVGAJVHU
+      QVPVQULLGJVIVDVJ $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Error recovery in floating-point addition
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    kntwoerr.a $e |- ( ph -> A e. CC ) $.
+    kntwoerr.b $e |- ( ph -> B e. CC ) $.
+    kntwoerr.s $e |- ( ph -> S e. CC ) $.
+    kntwoerr.v $e |- ( ph -> V e. CC ) $.
+    $( TwoSum residual identity. Whatever approximations ` S ` and ` V ` were
+       produced in the first two steps, splitting at ` V ` recovers the error
+       of the sum in exact arithmetic. AI generated: OpenAI Codex. (Contributed
+       by OpenAI Codex, 17-Dec-2026.) $)
+    kntwoerr $p |- ( ph -> ( ( A - ( S - V ) ) + ( B - V ) ) = ( ( A + B ) - S
+        ) ) $=
+      ( caddc co cmin subcld addsub4d npcand oveq2d eqtr3d ) ABCJKZDELKZEJKZLKB
+      SLKCELKJKRDLKABCSEFGADEHIMINATDRLADEHIOPQ $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y F $.
+    $d x y R $.
+    kntwofix.fix $e |- ( ph -> A. x e. F ( R ` x ) = x ) $.
+    kntwofix.a $e |- ( ph -> A e. F ) $.
+    $( Specialize the exactness of rounding on the representable set ` F `. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kntwofix $p |- ( ph -> ( R ` A ) = A ) $=
+      ( wcel cv cfv wceq wral id fveq2d eqeq12d rspcv sylc ) ACEHBIZDJZRKZBELCD
+      JZCKZGFTUBBCERCKZSUARCUCRCDUCMZNUDOPQ $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y R $.
+    kntwomon.mon $e |- ( ph -> A. x e. RR A. y e. RR ( x <_ y -> ( R ` x ) <_ (
+      R ` y ) ) ) $.
+    kntwomon.a $e |- ( ph -> A e. RR ) $.
+    kntwomon.b $e |- ( ph -> B e. RR ) $.
+    kntwomon.ab $e |- ( ph -> A <_ B ) $.
+    $( Monotonicity of the rounding map at two real arguments. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kntwomon $p |- ( ph -> ( R ` A ) <_ ( R ` B ) ) $=
+      ( cle wbr cfv cr wcel cv wi wral wceq fveq2 wa breq1 breq1d imbi12d breq2
+      jca breq2d rspc2v sylc mpd ) ADEKLZDFMZEFMZKLZJADNOZENOZUABPZCPZKLZUQFMZU
+      RFMZKLZQZCNRBNRUKUNQZAUOUPHIUFGVCVDDURKLZULVAKLZQBCDENNUQDSZUSVEVBVFUQDUR
+      KUBVGUTULVAKUQDFTUCUDURESZVEUKVFUNUREDKUEVHVAUMULKUREFTUGUDUHUIUJ $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    kntwoster.st $e |- ( ph -> A. x e. F A. y e. F ( ( x <_ ( y + y ) /\ y <_ (
+      x + x ) ) -> ( x - y ) e. F ) ) $.
+    kntwoster.a $e |- ( ph -> A e. F ) $.
+    kntwoster.b $e |- ( ph -> B e. F ) $.
+    kntwoster.ab $e |- ( ph -> A <_ ( B + B ) ) $.
+    kntwoster.ba $e |- ( ph -> B <_ ( A + A ) ) $.
+    $( Apply the Sterbenz closure condition. The difference of two nonnegative
+       representable numbers within a factor of two belongs to the same format.
+       AI generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.)
+       $)
+    kntwoster $p |- ( ph -> ( A - B ) e. F ) $=
+      ( caddc co cle wbr wa cmin wcel jca wi cv wral wceq breq1d oveq12d breq2d
+      id anbi12d oveq1d eleq1d imbi12d oveq2d rspc2v sylc mpd ) ADEELMZNOZEDDLM
+      ZNOZPZDEQMZFRZAUQUSJKSADFRZEFRZPBUAZCUAZVFLMZNOZVFVEVELMZNOZPZVEVFQMZFRZT
+      ZCFUBBFUBUTVBTZAVCVDHISGVNVODVGNOZVFURNOZPZDVFQMZFRZTBCDEFFVEDUCZVKVRVMVT
+      WAVHVPVJVQWAVEDVGNWAUGZUDWAVIURVFNWAVEDVEDLWBWBUEUFUHWAVLVSFWAVEDVFQWBUIU
+      JUKVFEUCZVRUTVTVBWCVPUQVQUSWCVGUPDNWCVFEVFELWCUGZWDUEUFWCVFEURNWDUDUHWCVS
+      VAFWCVFEDQWDULUJUKUMUNUO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y R $.
+    $d x y F $.
+    $d x y S $.
+    $d x y V $.
+    kntwocore.fix $e |- ( ph -> A. x e. F ( R ` x ) = x ) $.
+    kntwocore.a $e |- ( ph -> A e. CC ) $.
+    kntwocore.b $e |- ( ph -> B e. CC ) $.
+    kntwocore.s $e |- ( ph -> S e. CC ) $.
+    kntwocore.v $e |- ( ph -> V e. CC ) $.
+    kntwocore.e $e |- ( ph -> ( ( A + B ) - S ) e. F ) $.
+    kntwocore.d $e |- ( ph -> ( V - ( S - A ) ) e. F ) $.
+    kntwocore.sv $e |- ( ph -> ( S - V ) e. F ) $.
+    kntwocore.bv $e |- ( ph -> ( B - V ) e. F ) $.
+    $( Algebraic part of Knuth TwoSum (TAOCP, Vol. 2, Sec. 4.2.2). If the
+       errors of the first two operations and the indicated differences are
+       representable, every subsequent rounding is exact. Here ` R ` fixes the
+       format ` F `. No restriction on the signs of the inputs. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kntwocore $p |- ( ph -> ( S + ( R ` ( ( R ` ( A - ( R ` ( S - V ) ) ) ) + (
+        R ` ( B - V ) ) ) ) ) = ( A + B ) ) $=
+      ( cmin co caddc cfv kntwofix oveq2d fveq2d subsub3d addcomd oveq1d eqtr4d
+      eqtrd eqeltrd oveq12d kntwoerr addcld pncan3d ) AFCFHRSZEUAZRSZEUAZDHRSZE
+      UAZTSZEUAZTSFCDTSZFRSZTSVCAVBVDFTAVBVDEUAVDAVAVDEAVACUORSZUSTSVDAURVEUTUS
+      TAURVEEUAVEAUQVEEAUPUOCRABUOEGIPUBUCUDABVEEGIAVEHFCRSRSZGAVEHCTSZFRSZVFAV
+      ECHTSZFRSVHACFHJLMUEAVIVGFRACHJMUFUGUIAHFCMLJUEUHOUJUBUIABUSEGIQUBUKACDFH
+      JKLMULUIUDABVDEGINUBUIUCAFVCLACDJKUMUNUI $.
+  $}
+
+  ${
+    $d x y S $.
+    $d x y A $.
+    $d x y F $.
+    $d x y R $.
+    kntwosmall.st $e |- ( ph -> A. x e. F A. y e. F ( ( x <_ ( y + y ) /\ y <_
+      ( x + x ) ) -> ( x - y ) e. F ) ) $.
+    kntwosmall.fix $e |- ( ph -> A. x e. F ( R ` x ) = x ) $.
+    kntwosmall.fr $e |- ( ph -> F C_ RR ) $.
+    kntwosmall.a $e |- ( ph -> A e. F ) $.
+    kntwosmall.b $e |- ( ph -> B e. F ) $.
+    kntwosmall.s $e |- ( ph -> S e. F ) $.
+    kntwosmall.g $e |- ( ph -> 0 <_ A ) $.
+    kntwosmall.asum $e |- ( ph -> A <_ S ) $.
+    kntwosmall.lo $e |- ( ph -> S <_ ( A + A ) ) $.
+    kntwosmall.v $e |- ( ph -> V = ( R ` ( S - A ) ) ) $.
+    kntwosmall.e $e |- ( ph -> ( ( A + B ) - S ) e. F ) $.
+    $( TwoSum when the rounded sum is at most twice the first input. Sterbenz
+       gives the second operation exactly. Its complement is the first input,
+       while the other correction is the original rounding error. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kntwosmall $p |- ( ph -> ( ( S - V ) e. F /\ ( B - V ) e. F ) ) $=
+      ( cmin co cfv caddc cr sseldd readdcld cc0 cle wbr 0re a1i letrd addge01d
+      wcel mpbid kntwoster kntwofix eqtrd oveq2d recnd eqeltrd subsub3d addcomd
+      nncand oveq1d 3eqtrd jca ) AGIUAUBZHUOEIUAUBZHUOAVIDHAVIGGDUAUBZUAUBDAIVK
+      GUAAIVKFUCVKSABVKFHKABCGDHJOMRADGGGUDUBZAHUEDLMUFZAHUEGLOUFZAGGVNVNUGQAUH
+      GUIUJGVLUIUJAUHDGUHUEUOAUKULVMVNPQUMAGGVNVNUNUPUMUQURUSZUTAGDAGVNVAZADVMV
+      AZVEUSMVBAVJDEUDUBZGUAUBZHAVJEVKUAUBEDUDUBZGUAUBVSAIVKEUAVOUTAEGDAEAHUEEL
+      NUFVAZVPVQVCAVTVRGUAAEDWAVQVDVFVGTVBVH $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y S $.
+    $d x y V $.
+    $d x y F $.
+    $d x y R $.
+    kntwolarge.st $e |- ( ph -> A. x e. F A. y e. F ( ( x <_ ( y + y ) /\ y <_
+      ( x + x ) ) -> ( x - y ) e. F ) ) $.
+    kntwolarge.fix $e |- ( ph -> A. x e. F ( R ` x ) = x ) $.
+    kntwolarge.mon $e |- ( ph -> A. x e. RR A. y e. RR ( x <_ y -> ( R ` x ) <_
+      ( R ` y ) ) ) $.
+    kntwolarge.fr $e |- ( ph -> F C_ RR ) $.
+    kntwolarge.a $e |- ( ph -> A e. F ) $.
+    kntwolarge.b $e |- ( ph -> B e. F ) $.
+    kntwolarge.s $e |- ( ph -> S e. F ) $.
+    kntwolarge.v $e |- ( ph -> V e. F ) $.
+    kntwolarge.h $e |- ( ph -> ( S / 2 ) e. F ) $.
+    kntwolarge.g $e |- ( ph -> 0 <_ A ) $.
+    kntwolarge.bs $e |- ( ph -> B <_ S ) $.
+    kntwolarge.sb $e |- ( ph -> S <_ ( B + B ) ) $.
+    kntwolarge.ah $e |- ( ph -> A <_ ( S / 2 ) ) $.
+    kntwolarge.vdef $e |- ( ph -> V = ( R ` ( S - A ) ) ) $.
+    $( TwoSum when the first input is at most half the rounded sum and the
+       other input at least half. Monotonicity puts the recovered second part
+       in the same interval. Two applications of the Sterbenz condition now
+       give both differences. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    kntwolarge $p |- ( ph -> ( ( S - V ) e. F /\ ( B - V ) e. F ) ) $=
+      ( cmin co wcel c2 cdiv caddc cle cr sseldd 2halvesd cfv resubcld leadd1dd
+      recnd breqtrd leaddsub2d mpbid kntwomon kntwofix 3brtr3d le2addd eqbrtrrd
+      wbr eqcomd readdcld cc0 subge02d 3brtr4d 0re a1i letrd addge01d kntwoster
+      jca ) AGIUDUEHUFEIUDUEHUFABCGIHJPQAGUGUHUEZVRUIUEZGIIUIUEZUJAGAGAHUKGMPUL
+      ZUQUMZAVRVRIIAHUKVRMRULZWCAHUKIMQULZWDAVRFUNGDUDUEZFUNZVRIUJABCVRWEFLWCAG
+      DWAAHUKDMNULZUOZADVRUIUEZGUJVFVRWEUJVFAWIVSGUJADVRVRWGWCWCUBUPWBURADVRGWG
+      WCWAUSUTVAABVRFHKRVBAIWFUCVGVCZWJVDVEZAIGGGUIUEZWDWAAGGWAWAVHAWFGFUNZIGUJ
+      ABCWEGFLWHWAAVIDUJVFWEGUJVFSAGDWAWGVJUTVAUCAWMGABGFHKPVBVGVKZAVIGUJVFGWLU
+      JVFAVIIGVIUKUFAVLVMZWDWAAVIVRIWOWCWDAVIDVRWOWGWCSUBVNWJVNWNVNAGGWAWAVOUTV
+      NVPABCEIHJOQAEGVTAHUKEMOULZWAAIIWDWDVHTWKVNAIGEEUIUEWDWAAEEWPWPVHWNUAVNVP
+      VQ $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y S $.
+    $d x y R $.
+    $d x y F $.
+    kntwosplit.mon $e |- ( ph -> A. x e. RR A. y e. RR ( x <_ y -> ( R ` x ) <_
+      ( R ` y ) ) ) $.
+    kntwosplit.fix $e |- ( ph -> A. x e. F ( R ` x ) = x ) $.
+    kntwosplit.fr $e |- ( ph -> F C_ RR ) $.
+    kntwosplit.a $e |- ( ph -> A e. F ) $.
+    kntwosplit.b $e |- ( ph -> B e. F ) $.
+    kntwosplit.s $e |- ( ph -> S e. F ) $.
+    kntwosplit.h $e |- ( ph -> ( S / 2 ) e. F ) $.
+    kntwosplit.fa $e |- ( ph -> ( A + A ) e. F ) $.
+    kntwosplit.fb $e |- ( ph -> ( B + B ) e. F ) $.
+    kntwosplit.sdef $e |- ( ph -> S = ( R ` ( A + B ) ) ) $.
+    $( TwoSum case split. Closure under doubling bounds the rounded sum by
+       twice the larger input. If the first input is below half the rounded
+       sum, the second input must account for the other half. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kntwosplit $p |- ( ph -> ( S <_ ( A + A ) \/ ( A <_ ( S / 2 ) /\ S <_ ( B +
+        B ) ) ) ) $=
+      ( cr adantr cle wbr caddc co c2 cdiv wa wo cfv cv wi wral sseldd readdcld
+      wcel leadd2dd kntwomon wceq eqcomd kntwofix 3brtr3d orcd 2halvesd le2addd
+      simpr recnd eqbrtrrd leadd1dd jca olcd letrid mpjaodan ) AEDUAUBZGDDUCUDZ
+      UAUBZDGUEUFUDZUAUBZGEEUCUDZUAUBZUGZUHZDEUAUBZAVMUGZVOVTWCDEUCUDZFUIZVNFUI
+      ZGVNUAWCBCWDVNFABUJZCUJZUAUBWGFUIWHFUIUAUBUKCSULBSULZVMITAWDSUOZVMADEAHSD
+      KLUMZAHSEKMUMZUNZTAVNSUOVMAHSVNKPUMTWCEDDAESUOZVMWLTADSUOZVMWKTZWPAVMVEUP
+      UQAWEGURZVMAGWERUSZTAWFVNURVMABVNFHJPUTTVAVBAWBUGZVPDUAUBZWAVQWSWTUGZVOVT
+      XAVPVPUCUDZGVNUAWSXBGURWTWSGWSGAGSUOWBAHSGKNUMTVFVCTXAVPVPDDWSVPSUOZWTAXC
+      WBAHSVPKOUMTZTZXEWSWOWTAWOWBWKTZTZXGWSWTVEZXHVDVGVBWSVQUGZVTVOXIVQVSWSVQV
+      EWSVSVQWSWEVRFUIZGVRUAWSBCWDVRFAWIWBITAWJWBWMTAVRSUOWBAHSVRKQUMTWSDEEXFAW
+      NWBWLTZXKAWBVEVHUQAWQWBWRTAXJVRURWBABVRFHJQUTTVATVIVJWSVPDXDXFVKVLAEDWLWK
+      VKVL $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y S $.
+    $d x y V $.
+    $d x y F $.
+    $d x y R $.
+    kntwosum.fr $e |- ( ph -> F C_ RR ) $.
+    kntwosum.r $e |- ( ph -> R : RR --> F ) $.
+    kntwosum.fix $e |- ( ph -> A. x e. F ( R ` x ) = x ) $.
+    kntwosum.mon $e |- ( ph -> A. x e. RR A. y e. RR ( x <_ y -> ( R ` x ) <_ (
+      R ` y ) ) ) $.
+    kntwosum.st $e |- ( ph -> A. x e. F A. y e. F ( ( x <_ ( y + y ) /\ y <_ (
+      x + x ) ) -> ( x - y ) e. F ) ) $.
+    kntwosum.a $e |- ( ph -> A e. F ) $.
+    kntwosum.b $e |- ( ph -> B e. F ) $.
+    kntwosum.g $e |- ( ph -> 0 <_ A ) $.
+    kntwosum.j $e |- ( ph -> 0 <_ B ) $.
+    kntwosum.sdef $e |- ( ph -> S = ( R ` ( A + B ) ) ) $.
+    kntwosum.vdef $e |- ( ph -> V = ( R ` ( S - A ) ) ) $.
+    kntwosum.fa $e |- ( ph -> ( A + A ) e. F ) $.
+    kntwosum.fb $e |- ( ph -> ( B + B ) e. F ) $.
+    kntwosum.h $e |- ( ph -> ( S / 2 ) e. F ) $.
+    kntwosum.e $e |- ( ph -> ( ( A + B ) - S ) e. F ) $.
+    kntwosum.d $e |- ( ph -> ( V - ( S - A ) ) e. F ) $.
+    $( Knuth TwoSum on nonnegative inputs (TAOCP, Vol. 2, Sec. 4.2.2). The six
+       operations rounded by ` R ` return an exact sum as a pair. Assume
+       monotone rounding fixing the format ` F `, Sterbenz closure, and
+       representability of both doubled inputs, half the rounded sum and the
+       first two rounding errors. The last four operations are proved exact.
+       This does not verify these format properties for a particular machine.
+       AI generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.)
+       $)
+    kntwosum $p |- ( ph -> ( S + ( R ` ( ( R ` ( A - ( R ` ( S - V ) ) ) ) + (
+        R ` ( B - V ) ) ) ) ) = ( A + B ) ) $=
+      ( cr sseldd recnd caddc cfv readdcld ffvelcdmd eqeltrd cmin resubcld wcel
+      co cle wbr wa c2 cdiv cv wral adantr wceq wss cc0 addge01d mpbid kntwomon
+      wi kntwofix eqcomd simpr kntwosmall addge02d simprd kntwolarge kntwosplit
+      3brtr3d simpld mpjaodan kntwocore ) ABDEFGHILADAHUFDJOUGZUHAEAHUFEJPUGZUH
+      AGAHUFGJAGDEUIUQZFUJZHSAUFHWGFKADEWEWFUKZULUMZUGZUHAIAHUFIJAIGDUNUQZFUJZH
+      TAUFHWLFKAGDWKWEUOULUMZUGUHUDUEAGIUNUQHUPZEIUNUQHUPZAGDDUIUQURUSZWOWPUTDG
+      VAVBUQZURUSZGEEUIUQURUSZUTZAWQUTBCDEFGHIABVCZCVCZXCUIUQURUSXCXBXBUIUQURUS
+      UTXBXCUNUQHUPVLCHVDBHVDZWQNVEAXBFUJZXBVFBHVDZWQLVEAHUFVGZWQJVEADHUPZWQOVE
+      AEHUPZWQPVEAGHUPZWQWJVEAVHDURUSZWQQVEADGURUSWQADFUJWHDGURABCDWGFMWEWIAVHE
+      URUSDWGURUSRADEWEWFVIVJVKABDFHLOVMAGWHSVNZWAVEAWQVOAIWMVFZWQTVEAWGGUNUQHU
+      PWQUDVEVPAXAUTZBCDEFGHIAXDXANVEAXFXALVEAXBXCURUSXEXCFUJURUSVLCUFVDBUFVDXA
+      MVEAXGXAJVEAXHXAOVEAXIXAPVEAXJXAWJVEAIHUPXAWNVEAWRHUPXAUCVEAXKXAQVEAEGURU
+      SXAAEFUJWHEGURABCEWGFMWFWIAXKEWGURUSQAEDWFWEVQVJVKABEFHLPVMXLWAVEXNWSWTAX
+      AVOZVRXNWSWTXOWBAXMXATVEVSABCDEFGHMLJOPWJUCUAUBSVTWCZWBAWOWPXPVRWD $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Euclidean division and the Fibonacci bound
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $( A quotient of at least one gives the lower bound on the dividend used in
+       Knuth, The Art of Computer Programming, Vol. 2, section 4.5.3. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kneucmod $p |- ( ( A e. NN /\ B e. NN /\ B <_ A ) -> ( B + ( A mod B ) ) <_
+        A ) $=
+      ( cn wcel cle wbr w3a cmo co caddc cdiv cfl cfv cmul simp2 nnred cr simp1
+      c1 syl2anc nnne0d redivcld crp nnrpd simp3 divge1 syl3anc nnmulcld modcld
+      flge1nn nnnn0d nn0ge0d nnge1d lemulge12d leadd1dd wceq flpmodeq breqtrd )
+      ACDZBCDZBAEFZGZBABHIZJIABKIZLMZBNIZVCJIZAEVBBVFVCVBBUSUTVAOZPZVBVFVBVEBVB
+      VDQDSVDEFZVECDVBABVBAUSUTVARPZVIVBBVHUAUBVBBUCDZAQDZVAVJVBBVHUDZVKUSUTVAU
+      EBAUFUGVDUJTZVHUHPVBABVKVNUIVBBVEVIVBVEVOPVBBVBBVHUKULVBVEVOUMUNUOVBVMVLV
+      GAUPVKVNABUQTUR $.
+  $}
+
+  ${
+    $( The Fibonacci recurrence ~ fibp1 with the index shifted to avoid
+       subtraction in the Euclidean argument. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kneucrec $p |- ( N e. NN0 -> ( Fibci ` ( ( N + 1 ) + 1 ) ) = ( ( Fibci ` N
+        ) + ( Fibci ` ( N + 1 ) ) ) ) $=
+      ( cn0 wcel c1 caddc co cfib cfv cmin cn nn0p1nn fibp1 syl cc nn0cn pncan1
+      wceq fveq2d oveq1d eqtrd ) ABCZADEFZDEFGHZUBDIFZGHZUBGHZEFZAGHZUFEFUAUBJC
+      UCUGQAKUBLMUAUEUHUFEUAUDAGUAANCUDAQAOAPMRST $.
+  $}
+
+  ${
+    $d x y N $.
+    $( Every pair of Fibonacci numbers starting at a positive index consists of
+       positive integers. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    kneucpos $p |- ( N e. NN -> ( ( Fibci ` N ) e. NN /\ ( Fibci ` ( N + 1 ) )
+        e. NN ) ) $=
+      ( vx vy cv cfib cfv cn wcel c1 caddc co wa wceq fveq2 eleq1d oveq1 fveq2d
+      anbi12d 1nn eqeltri fib1 1p1e2 fveq2i fib2 eqtri pm3.2i simprr cn0 nnnn0d
+      c2 simpl kneucrec syl simprl nnaddcld eqeltrd jca ex nnind ) BDZEFZGHZUTI
+      JKZEFZGHZLIEFZGHZIIJKZEFZGHZLCDZEFZGHZVKIJKZEFZGHZLZVPVNIJKZEFZGHZLZAEFZG
+      HZAIJKZEFZGHZLBCAUTIMZVBVGVEVJWGVAVFGUTIENOWGVDVIGWGVCVHEUTIIJPQORUTVKMZV
+      BVMVEVPWHVAVLGUTVKENOWHVDVOGWHVCVNEUTVKIJPQORUTVNMZVBVPVEVTWIVAVOGUTVNENO
+      WIVDVSGWIVCVREUTVNIJPQORUTAMZVBWCVEWFWJVAWBGUTAENOWJVDWEGWJVCWDEUTAIJPQOR
+      VGVJVFIGUASTVIIGVIUJEFIVHUJEUBUCUDUESTUFVKGHZVQWAWKVQLZVPVTWKVMVPUGZWLVSV
+      LVOJKZGWLVKUHHVSWNMWLVKWKVQUKUIVKULUMWLVLVOWKVMVPUNWMUOUPUQURUS $.
+  $}
+
+  ${
+    $( Strict growth of the Fibonacci numbers from the second index onwards. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kneucfiblt $p |- ( N e. NN -> ( Fibci ` ( N + 1 ) ) < ( Fibci ` ( ( N + 1 )
+        + 1 ) ) ) $=
+      ( cn wcel c1 caddc co cfib cfv clt kneucpos simprd nnred simpld ltaddrp2d
+      nnrpd cn0 wceq nnnn0 kneucrec syl breqtrrd ) ABCZADEFZGHZAGHZUDEFZUCDEFGH
+      ZIUBUDUEUBUDUBUEBCZUDBCZAJZKLUBUEUBUHUIUJMONUBAPCUGUFQARASTUA $.
+  $}
+
+  ${
+    $( Sharpness of the Euclidean bound in Knuth, Vol. 2, section 4.5.3. One
+       division of consecutive Fibonacci numbers gives the previous Fibonacci
+       number until the terminal pair 2 and 1 is reached. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kneucfibmod $p |- ( N e. NN -> ( ( Fibci ` ( ( ( N + 1 ) + 1 ) + 1 ) ) mod
+        ( Fibci ` ( ( N + 1 ) + 1 ) ) ) = ( Fibci ` ( N + 1 ) ) ) $=
+      ( cn wcel caddc cfib cfv cmo cn0 wceq peano2nn nnnn0d kneucrec syl oveq1d
+      c1 co clt wbr wa kneucpos simpld simprd kneucfiblt addmodidr syl3anc
+      eqtrd ) ABCZAODPZODPZODPEFZUIEFZGPUHEFZUKDPZUKGPZULUGUJUMUKGUGUHHCUJUMIUG
+      UHAJZKUHLMNUGULHCUKBCZULUKQRUNULIUGULUGULBCZUPUGUHBCUQUPSUOUHTMZUAKUGUQUP
+      URUBAUCULUKUDUEUF $.
+  $}
+
+  ${
+    kneuctight.a $e |- ( ph -> A e. RR ) $.
+    kneuctight.b $e |- ( ph -> B e. RR ) $.
+    kneuctight.c $e |- ( ph -> C e. RR ) $.
+    kneuctight.ab $e |- ( ph -> A <_ B ) $.
+    kneuctight.cb $e |- ( ph -> ( C + B ) <_ E ) $.
+    kneuctight.f $e |- ( ph -> F = ( C + A ) ) $.
+    $( An equality case in the minimization of two positive remainders. A lower
+       bound on an addend is attained whenever the bound on the sum is
+       attained. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    kneuctight $p |- ( ph -> ( F = E -> A = B ) ) $=
+      ( wceq wa cle wbr adantr caddc cr wcel co breqtrrd breqtrd leadd2d mpbird
+      simpr jca letri3d ex ) AFEMZBCMZAUJNZUKBCOPZCBOPZNULUMUNAUMUJJQULUNDCRUAZ
+      DBRUAZOPULUOFUPOULUOEFOAUOEOPUJKQAUJUFUBAFUPMUJLQUCULCBDACSTUJHQZABSTUJGQ
+      ZADSTUJIQUDUEUGULBCURUQUHUEUI $.
+  $}
+
+  ${
+    $( At the start of a reversed list of positive remainders, the two least
+       possible entries are 1 and 2, the second and third Fibonacci numbers. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kneucbase $p |- ( ( ( R ` 0 ) e. NN /\ ( R ` 1 ) e. NN /\ ( R ` 0 ) < ( R `
+        1 ) ) -> ( ( ( Fibci ` ( ( 0 + 1 ) + 1 ) ) <_ ( R ` 0 ) /\ ( Fibci ` (
+        ( ( 0 + 1 ) + 1 ) + 1 ) ) <_ ( R ` ( 0 + 1 ) ) ) /\ ( ( Fibci ` ( ( ( 0
+        + 1 ) + 1 ) + 1 ) ) = ( R ` ( 0 + 1 ) ) -> ( Fibci ` ( ( 0 + 1 ) + 1 )
+        ) = ( R ` 0 ) ) ) ) $=
+      ( cc0 cfv cn wcel c1 clt wbr caddc co cfib cle wceq c2 0p1e1 oveq1i 1p1e2
+      eqtri fveq2i c3 w3a wa wi fib2 simp1 eqbrtrid 2p1e3 fib3 1red nnred simp2
+      nnge1d simp3 lelttrd wb 1nn nnltp1le syl2anc mpbid eqbrtrrid breqtrrdi cr
+      a1i jca eqeltrid recnd nncnd addcomd eqbrtrd oveq2i eqtr4i kneuctight ) B
+      ACZDEZFACZDEZVMVOGHZUAZBFIJZFIJZKCZVMLHZVTFIJZKCZVSACZLHZUBWDWEMWAVMMUCVR
+      WBWFVRWAFVMLWANKCFVTNKVTFFIJZNVSFFIOPQRZSUDRZVRVMVNVPVQUEZULZUFZVRWDVOWEL
+      VRWDNVOLWDTKCNWCTKWCNFIJTVTNFIWHPUGRSUHRZVRNWGVOLQVRFVOGHZWGVOLHZVRFVMVOV
+      RUIZVRVMWJUJZVRVOVNVPVQUKZUJWKVNVPVQUMZUNVRFDEZVPWNWOUOWTVRUPVCWRFVOUQURU
+      SUTUFVSFAOSZVAVDVRWAVMFWEWDVRWAFVBWIWPVEWQWPWLVRFVMIJZVOWELVRXBVMFIJZVOLV
+      RFVMVRFWPVFVRVMWJVGVHVRVQXCVOLHZWSVRVNVPVQXDUOWJWRVMVOUQURUSVIXAVAWDFWAIJ
+      ZMVRWDNXEWMXEWGNWAFFIWIVJQRVKVCVLVD $.
+  $}
+
+  ${
+    $( Induction step for the lower bound. In reverse order each new dividend
+       dominates the sum of the two preceding terms. The Fibonacci sequence
+       realizes equality. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    kneucstep $p |- ( ( K e. NN0 /\ ( ( Fibci ` ( ( K + 1 ) + 1 ) ) <_ ( R ` K
+        ) /\ ( Fibci ` ( ( ( K + 1 ) + 1 ) + 1 ) ) <_ ( R ` ( K + 1 ) ) ) /\ (
+        ( ( R ` ( K + 1 ) ) e. NN /\ ( R ` ( ( K + 1 ) + 1 ) ) e. NN /\ ( R ` (
+        K + 1 ) ) < ( R ` ( ( K + 1 ) + 1 ) ) ) /\ ( R ` K ) = ( ( R ` ( ( K +
+        1 ) + 1 ) ) mod ( R ` ( K + 1 ) ) ) ) ) -> ( ( ( Fibci ` ( ( ( K + 1 )
+        + 1 ) + 1 ) ) <_ ( R ` ( K + 1 ) ) /\ ( Fibci ` ( ( ( ( K + 1 ) + 1 ) +
+        1 ) + 1 ) ) <_ ( R ` ( ( K + 1 ) + 1 ) ) ) /\ ( ( Fibci ` ( ( ( ( K + 1
+        ) + 1 ) + 1 ) + 1 ) ) = ( R ` ( ( K + 1 ) + 1 ) ) -> ( Fibci ` ( ( ( K
+        + 1 ) + 1 ) + 1 ) ) = ( R ` ( K + 1 ) ) ) ) ) $=
+      ( cn0 wcel c1 caddc co cfib cfv cle wbr wa cn wceq simprd simpld readdcld
+      syl nnred eqbrtrd clt w3a simp2 simp1 nn0p1nn peano2nnd kneucrec kneucpos
+      wi nnnn0d cr simp3 simp2d simp1d nnrpd modcld eqeltrd le2addd recnd nncnd
+      cmo addcomd oveq2d simp3d ltled kneucmod syl3anc jca leadd1dd kneuctight
+      letrd ) BCDZBEFGZEFGZHIZBAIZJKZVNEFGZHIZVMAIZJKZLZVTMDZVNAIZMDZVTWDUAKZUB
+      ZVPWDVTVAGZNZLZUBZWAVREFGHIZWDJKZLWLWDNVSVTNUIWKWAWMWKVQWAVLWBWJUCZOZWKWL
+      VOVSFGZWDJWKVNCDWLWPNWKVNWKVMWKVLVMMDVLWBWJUDBUERUFZUJVNUGRZWKWPVPVTFGZWD
+      WKVOVSWKVOWKVOMDZVSMDZWKVNMDWTXALWQVNUHRZPSZWKVSWKWTXAXBOSZQWKVPVTWKVPWHU
+      KWKWGWIVLWBWJULZOZWKWDVTWKWDWKWCWEWFWKWGWIXEPZUMZSZWKVTWKWCWEWFXGUNZUOUPU
+      QZWKVTXJSZQZXIWKVOVSVPVTXCXDXKXLWKVQWAWNPZWOURWKWSVTVPFGZWDJWKVPVTWKVPXKU
+      SWKVTXJUTVBWKXOVTWHFGZWDJWKVPWHVTFXFVCWKWEWCVTWDJKXPWDJKXHXJWKVTWDXLXIWKW
+      CWEWFXGVDVEWDVTVFVGTTZVKTVHWKVSVTVOWDWLXDXLXCWOWKVOVTFGWSWDWKVOVTXCXLQXMX
+      IWKVOVPVTXCXKXLXNVIXQVKWRVJVH $.
+  $}
+
+  ${
+    $d x y i N $.
+    $d x y i R $.
+    $( Fibonacci extremal bound for Euclid, Theorem F of Knuth, The Art of
+       Computer Programming, Vol. 2, section 4.5.3, p. 360. The proof compares
+       the quotients one at a time by induction. Read the positive remainders
+       and inputs in reverse order, with the last divisor at index zero. For a
+       run of N + 1 divisions, the smaller input at index N is at least
+       Fibonacci number N + 2, and the larger input at index N + 1 is at least
+       Fibonacci number N + 3. Equality for the larger input forces equality
+       for the smaller one. See ~ kneucfibmod for sharpness. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kneuclame $p |- ( ( N e. NN0 /\ ( ( R ` 0 ) e. NN /\ ( R ` 1 ) e. NN /\ ( R
+        ` 0 ) < ( R ` 1 ) ) /\ A. i e. ( 0 ..^ N ) ( ( ( R ` ( i + 1 ) ) e. NN
+        /\ ( R ` ( ( i + 1 ) + 1 ) ) e. NN /\ ( R ` ( i + 1 ) ) < ( R ` ( ( i +
+        1 ) + 1 ) ) ) /\ ( R ` i ) = ( ( R ` ( ( i + 1 ) + 1 ) ) mod ( R ` ( i
+        + 1 ) ) ) ) ) -> ( ( ( Fibci ` ( ( N + 1 ) + 1 ) ) <_ ( R ` N ) /\ (
+        Fibci ` ( ( ( N + 1 ) + 1 ) + 1 ) ) <_ ( R ` ( N + 1 ) ) ) /\ ( ( Fibci
+        ` ( ( ( N + 1 ) + 1 ) + 1 ) ) = ( R ` ( N + 1 ) ) -> ( Fibci ` ( ( N +
+        1 ) + 1 ) ) = ( R ` N ) ) ) ) $=
+      ( wcel cc0 cfv c1 wbr caddc co wceq wa cle cfib wi oveq1d breq12d anbi12d
+      fveq2d eqeq12d vx vy cn0 cn clt w3a cv cfzo wral simp1 nn0red leidd breq1
+      cmo id imbi12d simp2 kneucbase syl a1d simpllr simplll simpr p1le syl3anc
+      cr simplr mpd simpld nn0p1elfzo simp3 oveq1 3anbi123d fveq2 oveq12d rspcv
+      eleq1d sylc kneucstep ex nn0indd mpdan ) CUCDZEAFZUDDGAFZUDDWDWEUEHUFZBUG
+      ZGIJZAFZUDDZWHGIJZAFZUDDZWIWLUEHZUFZWGAFZWLWIUNJZKZLZBECUHJZUIZUFZCCMHZCG
+      IJZGIJZNFZCAFZMHZXEGIJZNFZXDAFZMHZLZXJXKKZXFXGKZOZLZXBCXBCWCWFXAUJZUKULXB
+      WCXCXQOZXRXBUAUGZCMHZXTGIJZGIJZNFZXTAFZMHZYCGIJZNFZYBAFZMHZLZYHYIKZYDYEKZ
+      OZLZOECMHZEGIJZGIJZNFZWDMHZYRGIJZNFZYQAFZMHZLZUUBUUCKZYSWDKZOZLZOUBUGZCMH
+      ZUUJGIJZGIJZNFZUUJAFZMHZUUMGIJZNFZUULAFZMHZLZUURUUSKZUUNUUOKZOZLZOZUULCMH
+      ZUUTUUQGIJZNFZUUMAFZMHZLZUVIUVJKZUVBOZLZOXSUAUBCXTEKZYAYPYOUUIXTECMUMUVPY
+      KUUEYNUUHUVPYFYTYJUUDUVPYDYSYEWDMUVPYCYRNUVPYBYQGIUVPXTEGIUVPUOZPZPZSZUVP
+      XTEAUVQSZQUVPYHUUBYIUUCMUVPYGUUANUVPYCYRGIUVSPSZUVPYBYQAUVRSZQRUVPYLUUFYM
+      UUGUVPYHUUBYIUUCUWBUWCTUVPYDYSYEWDUVTUWATUPRUPXTUUJKZYAUUKYOUVEXTUUJCMUMU
+      WDYKUVAYNUVDUWDYFUUPYJUUTUWDYDUUNYEUUOMUWDYCUUMNUWDYBUULGIUWDXTUUJGIUWDUO
+      ZPZPZSZUWDXTUUJAUWESZQUWDYHUURYIUUSMUWDYGUUQNUWDYCUUMGIUWGPSZUWDYBUULAUWF
+      SZQRUWDYLUVBYMUVCUWDYHUURYIUUSUWJUWKTUWDYDUUNYEUUOUWHUWITUPRUPXTUULKZYAUV
+      GYOUVOXTUULCMUMUWLYKUVLYNUVNUWLYFUUTYJUVKUWLYDUURYEUUSMUWLYCUUQNUWLYBUUMG
+      IUWLXTUULGIUWLUOZPZPZSZUWLXTUULAUWMSZQUWLYHUVIYIUVJMUWLYGUVHNUWLYCUUQGIUW
+      OPSZUWLYBUUMAUWNSZQRUWLYLUVMYMUVBUWLYHUVIYIUVJUWRUWSTUWLYDUURYEUUSUWPUWQT
+      UPRUPXTCKZYAXCYOXQXTCCMUMUWTYKXMYNXPUWTYFXHYJXLUWTYDXFYEXGMUWTYCXENUWTYBX
+      DGIUWTXTCGIUWTUOZPZPZSZUWTXTCAUXASZQUWTYHXJYIXKMUWTYGXINUWTYCXEGIUXCPSZUW
+      TYBXDAUXBSZQRUWTYLXNYMXOUWTYHXJYIXKUXFUXGTUWTYDXFYEXGUXDUXETUPRUPXBUUIYPX
+      BWFUUIWCWFXAUQAURUSUTXBUUJUCDZLZUVFLZUVGUVOUXJUVGLZUXHUVAUUSUDDZUVJUDDZUU
+      SUVJUEHZUFZUUOUVJUUSUNJZKZLZUVOXBUXHUVFUVGVAZUXKUVAUVDUXKUUKUVEUXKUUJVFDC
+      VFDUVGUUKUXKUUJUXSUKUXKCUXKXBWCXBUXHUVFUVGVBZXRUSZUKUXJUVGVCZUUJCVDVEUXIU
+      VFUVGVGVHVIUXKUUJWTDZXAUXRUXKUXHWCUVGUYCUXSUYAUYBUUJCVJVEUXKXBXAUXTWCWFXA
+      VKUSWSUXRBUUJWTWGUUJKZWOUXOWRUXQUYDWJUXLWMUXMWNUXNUYDWIUUSUDUYDWHUULAWGUU
+      JGIVLZSZVQUYDWLUVJUDUYDWKUUMAUYDWHUULGIUYEPSZVQUYDWIUUSWLUVJUEUYFUYGQVMUY
+      DWPUUOWQUXPWGUUJAVNUYDWLUVJWIUUSUNUYGUYFVOTRVPVRAUUJVSVEVTWAWBVH $.
+  $}
+
+  ${
+    $d k N $.
+    $d k R $.
+    kneucval.r $e |- R = ( k e. NN0 |-> ( Fibci ` ( ( k + 1 ) + 1 ) ) ) $.
+    $( The candidate for the shortest inputs in Theorem F starts at the second
+       Fibonacci number. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    kneucval $p |- ( N e. NN0 -> ( R ` N ) = ( Fibci ` ( ( N + 1 ) + 1 ) ) ) $=
+      ( cv c1 caddc co cfib cfv cn0 wceq oveq1 oveq1d fveq2d fvex fvmpt ) BCBEZ
+      FGHZFGHZIJCFGHZFGHZIJKARCLZTUBIUCSUAFGRCFGMNODUBIPQ $.
+  $}
+
+  ${
+    $d k R $.
+    kneucrun0.r $e |- R = ( k e. NN0 |-> ( Fibci ` ( ( k + 1 ) + 1 ) ) ) $.
+    $( For the reversed Fibonacci run the final Euclidean division is 2 divided
+       by 1, with remainder zero. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    kneucrun0 $p |- ( ( ( R ` 0 ) e. NN /\ ( R ` 1 ) e. NN /\ ( R ` 0 ) < ( R `
+        1 ) ) /\ ( ( R ` 1 ) mod ( R ` 0 ) ) = 0 ) $=
+      ( cc0 cfv cn wcel c1 clt cmo co wceq caddc cn0 kneucval ax-mp c2 eqtri c3
+      cfib wbr w3a 0nn0 0p1e1 oveq1i 1p1e2 fib2 1nn eqeltri 1nn0 2p1e3 fib3 2nn
+      fveq2i 1lt2 3brtr4i 3pm3.2i oveq12i cz 2z zmod10 pm3.2i ) DAEZFGZHAEZFGZV
+      CVEIUAZUBVEVCJKZDLVDVFVGVCHFVCDHMKZHMKZTEZHDNGVCVKLUCABDCOPVKQTEHVJQTVJHH
+      MKZQVIHHMUDUEUFRUNUGRRZUHUIVEQFVEVLHMKZTEZQHNGVEVOLUJABHCOPVOSTEQVNSTVNQH
+      MKSVLQHMUFUEUKRUNULRRZUMUIHQVCVEIUOVMVPUPUQVHQHJKZDVEQVCHJVPVMURQUSGVQDLU
+      TQVAPRVB $.
+  $}
+
+  ${
+    $d k N $.
+    $d k R $.
+    kneucrunstep.r $e |- R = ( k e. NN0 |-> ( Fibci ` ( ( k + 1 ) + 1 ) ) ) $.
+    $( Every reversed step of the Fibonacci run is an actual Euclidean division
+       with a positive remainder. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    kneucrunstep $p |- ( N e. NN0 -> ( ( ( R ` ( N + 1 ) ) e. NN /\ ( R ` ( ( N
+        + 1 ) + 1 ) ) e. NN /\ ( R ` ( N + 1 ) ) < ( R ` ( ( N + 1 ) + 1 ) ) )
+        /\ ( R ` N ) = ( ( R ` ( ( N + 1 ) + 1 ) ) mod ( R ` ( N + 1 ) ) ) ) )
+        $=
+      ( cn0 wcel c1 caddc co cfv cn clt wbr wceq cfib nnnn0d kneucval peano2nnd
+      cmo syl nn0p1nn wa kneucpos simpld eqeltrd simprd kneucfiblt 3brtr4d 3jca
+      w3a oveq12d kneucfibmod eqtrd eqtr4d jca ) CEFZCGHIZAJZKFZUQGHIZAJZKFZURV
+      ALMZUJCAJZVAURSIZNUPUSVBVCUPURUTGHIZOJZKUPUQEFURVGNUPUQCUAZPABUQDQTZUPVGK
+      FZVFGHIOJZKFZUPVFKFVJVLUBUPUTUPUQVHRZRVFUCTZUDUEUPVAVKKUPUTEFVAVKNUPUTVMP
+      ABUTDQTZUPVJVLVNUFUEUPVGVKURVALUPUTKFVGVKLMVMUTUGTVIVOUHUIUPVDUTOJZVEABCD
+      QUPVEVKVGSIZVPUPVAVKURVGSVOVIUKUPUQKFVQVPNVHUQULTUMUNUO $.
+  $}
+
+  ${
+    $d k i N $.
+    $d k i R $.
+    kneucrun.r $e |- R = ( k e. NN0 |-> ( Fibci ` ( ( k + 1 ) + 1 ) ) ) $.
+    $( The Fibonacci witness for Theorem F, Knuth, Vol. 2, section 4.5.3. For
+       every N the displayed sequence satisfies all the reversed run conditions
+       of ~ kneuclame including the two equalities, and the last division has
+       remainder zero. Thus both bounds are attained together. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kneucrun $p |- ( N e. NN0 -> ( ( ( ( R ` 0 ) e. NN /\ ( R ` 1 ) e. NN /\ (
+        R ` 0 ) < ( R ` 1 ) ) /\ ( ( R ` 1 ) mod ( R ` 0 ) ) = 0 ) /\ A. i e. (
+        0 ..^ N ) ( ( ( R ` ( i + 1 ) ) e. NN /\ ( R ` ( ( i + 1 ) + 1 ) ) e.
+        NN /\ ( R ` ( i + 1 ) ) < ( R ` ( ( i + 1 ) + 1 ) ) ) /\ ( R ` i ) = (
+        ( R ` ( ( i + 1 ) + 1 ) ) mod ( R ` ( i + 1 ) ) ) ) /\ ( ( R ` N ) = (
+        Fibci ` ( ( N + 1 ) + 1 ) ) /\ ( R ` ( N + 1 ) ) = ( Fibci ` ( ( ( N +
+        1 ) + 1 ) + 1 ) ) ) ) ) $=
+      ( cn0 wcel cc0 cfv cn c1 clt wbr w3a cmo co wceq wa caddc cfib cv a1i syl
+      cfzo wral kneucrun0 elfzonn0 kneucrunstep rgen kneucval peano2nn0 3jca
+      jca ) DFGZHAIZJGKAIZJGUOUPLMNUPUOOPHQRZBUAZKSPZAIZJGUSKSPAIZJGUTVALMNURAI
+      VAUTOPQRZBHDUDPZUEZDAIDKSPZKSPZTIQZVEAIVFKSPTIQZRUQUNACEUFUBVDUNVBBVCURVC
+      GURFGVBURDUGACUREUHUCUIUBUNVGVHACDEUJUNVEFGVHDUKACVEEUJUCUMUL $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Volume 3. Sorting and searching
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  The comparison count of Quicksort
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    knqsshift.n $e |- ( ph -> N e. CC ) $.
+    knqsshift.a $e |- ( ph -> A e. CC ) $.
+    knqsshift.b $e |- ( ph -> B e. CC ) $.
+    knqsshift.r $e |- ( ph -> ( ( N + 1 ) x. B ) = ( ( ( ( N + 1 ) + 1 ) x. A )
+      + ( N x. 2 ) ) ) $.
+    $( In the first-order Quicksort recurrence, subtract four from both
+       comparison counts to make the increment proportional to the next
+       denominator. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knqsshift $p |- ( ph -> ( ( N + 1 ) x. ( B - 4 ) ) = ( ( ( N + 1 ) + 1 ) x.
+        ( ( A - 4 ) + 2 ) ) ) $=
+      ( c1 caddc co c4 cmin cmul c2 addcld oveq1d eqtrd mulcld eqtr4d 1cnd wcel
+      cc 4cn a1i subdid subcld 2cnd adddid addsubd adddirp1d addassd wceq 2p2e4
+      3eqtrd oveq2d oveq12d pnpcan2d ) ADIJKZCLMKNKZUSIJKZBNKZDONKZJKZUSLNKZMKZ
+      VABLMKZOJKNKZAUTUSCNKZVEMKVFAUSCLADIEAUAZPZGLUCUBAUDUEZUFAVIVDVEMHQRAVHVB
+      VAONKZJKZVALNKZMKZVDLJKZVELJKZMKVFAVHVBVOMKZVMJKZVPAVHVAVGNKZVMJKVTAVAVGO
+      AUSIVKVJPZABLFVLUGAUHZUIAWAVSVMJAVABLWBFVLUFQRAVBVMVOAVABWBFSZAVAOWBWCSAV
+      ALWBVLSUJTAVNVQVOVRMAVNVBVCLJKZJKVQAVMWEVBJAVMVCOOJKZJKZWEAVMUSONKZOJKVCO
+      JKZOJKWGAUSOVKWCUKAWHWIOJADOEWCUKQAVCOOADOEWCSZWCWCULUOAWFLVCJWFLUMAUNUEU
+      PRUPAVBVCLWDWJVLULTAUSLVKVLUKUQAVDVELAVBVCWDWJPAUSLVKVLSVLURUOT $.
+  $}
+
+  ${
+    knqsstep.n $e |- ( ph -> N e. CC ) $.
+    knqsstep.a $e |- ( ph -> A e. CC ) $.
+    knqsstep.b $e |- ( ph -> B e. CC ) $.
+    knqsstep.h $e |- ( ph -> H e. CC ) $.
+    knqsstep.nz $e |- ( ph -> ( N + 1 ) =/= 0 ) $.
+    knqsstep.r $e |- ( ph -> ( ( N + 1 ) x. B ) = ( ( ( ( N + 1 ) + 1 ) x. A )
+      + ( N x. 2 ) ) ) $.
+    knqsstep.ih $e |- ( ph -> ( A - 4 ) = ( ( N + 1 ) x. ( ( 2 x. H ) - 4 ) ) )
+      $.
+    $( Advance the shifted comparison count by one entry using the reciprocal
+       increment of the harmonic sum. AI generated: OpenAI Codex. (Contributed
+       by OpenAI Codex, 17-Dec-2026.) $)
+    knqsstep $p |- ( ph -> ( B - 4 ) = ( ( ( N + 1 ) + 1 ) x. ( ( 2 x. ( H + (
+        1 / ( N + 1 ) ) ) ) - 4 ) ) ) $=
+      ( c4 cmin co c1 caddc c2 cmul mulcld cdiv wcel 4cn a1i subcld 1cnd addcld
+      cc 2cnd reccld knqsshift mul12d adddid oveq1d addsubd eqtrd oveq2d recidd
+      mulridd 3eqtrd eqtr4d mulcanad ) ACMNOZEPQOZPQOZRDPVDUAOZQOZSOZMNOZSOZVDA
+      CMHMUHUBAUCUDZUEAVEVIAVDPAEPFAUFZUGZVLUGZAVHMARVGAUIZADVFIAVDVMJUJZUGTVKU
+      EZTVMJAVDVCSOVEBMNOZRQOZSOZVDVJSOZABCEFGHKUKAWAVEVDVISOZSOVTAVDVEVIVMVNVQ
+      ULAWBVSVESAWBVDRDSOZMNOZSOZRQOZVSAWBVDWDRVFSOZQOZSOWEVDWGSOZQOWFAVIWHVDSA
+      VIWCWGQOZMNOWHAVHWJMNARDVFVOIVPUMUNAWCWGMARDVOITZARVFVOVPTZVKUOUPUQAVDWDW
+      GVMAWCMWKVKUEWLUMAWIRWEQAWIRVDVFSOZSORPSORAVDRVFVMVOVPULAWMPRSAVDVMJURUQA
+      RVOUSUTUQUTAVRWERQLUNVAUQUPVAVB $.
+  $}
+
+  ${
+    knqsunshift.n $e |- ( ph -> N e. CC ) $.
+    knqsunshift.a $e |- ( ph -> A e. CC ) $.
+    knqsunshift.h $e |- ( ph -> H e. CC ) $.
+    knqsunshift.ih $e |- ( ph -> ( A - 4 ) = ( ( N + 1 ) x. ( ( 2 x. H ) - 4 )
+      ) ) $.
+    $( Restore the comparison count after solving the shifted recurrence. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knqsunshift $p |- ( ph -> A = ( ( ( N + 1 ) x. ( 2 x. H ) ) - ( N x. 4 ) )
+        ) $=
+      ( c1 caddc co c2 cmul c4 cmin 1cnd addcld 2cnd mulcld cc subcld adddirp1d
+      wcel 4cn a1i subdid oveq2d 3eqtrd subsub4d eqtr4d subcan2d ) ABDIJKZLCMKZ
+      MKZDNMKZOKZNFAUNUOAULUMADIEAPQZALCARGSZSZADNENTUCAUDUEZSZUAUTABNOKZUNUONJ
+      KZOKZUPNOKAVBULUMNOKMKUNULNMKZOKVDHAULUMNUQURUTUFAVEVCUNOADNEUTUBUGUHAUNU
+      ONUSVAUTUIUJUK $.
+  $}
+
+  ${
+    $d k N $.
+    $d k ph $.
+    $( The harmonic number in the Quicksort formula is a finite sum of complex
+       numbers. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knqsharmcl $p |- ( ph -> sum_ k e. ( 1 ... N ) ( 1 / k ) e. CC ) $=
+      ( c1 cfz co cv cdiv fzfid wcel cc elfznn nnrecred recnd adantl fsumcl ) A
+      DCEFZDBGZHFZBADCIRQJZSKJATSTRRCLMNOP $.
+  $}
+
+  ${
+    $d k N $.
+    $d k ph $.
+    knqsharmp1.n $e |- ( ph -> N e. NN0 ) $.
+    $( The harmonic number increases by the reciprocal of the new index,
+       including the first term. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knqsharmp1 $p |- ( ph -> sum_ k e. ( 1 ... ( N + 1 ) ) ( 1 / k ) = ( sum_ k
+        e. ( 1 ... N ) ( 1 / k ) + ( 1 / ( N + 1 ) ) ) ) $=
+      ( c1 caddc co cfz cv cdiv csu cmin cn cuz cfv cn0 wcel nn0p1nn syl nnuz
+      eleqtrdi cc elfznn nnrecred recnd adantl fsumm1 nn0cnd 1cnd pncand oveq2d
+      oveq2 sumeq1d oveq1d eqtrd ) AECEFGZHGZEBIZJGZBKEUPELGZHGZUSBKZEUPJGZFGEC
+      HGZUSBKZVCFGAUSVCBEUPAUPMENOACPQUPMQDCRSTUAURUQQZUSUBQAVFUSVFURURUPUCUDUE
+      UFURUPEJULUGAVBVEVCFAVAVDUSBAUTCEHACEACDUHAUIUJUKUMUNUO $.
+  $}
+
+  ${
+    $d k F $.
+    $d k ph $.
+    knqsbase.f0 $e |- ( ph -> ( F ` 0 ) = 0 ) $.
+    $( Base case of the shifted Quicksort recurrence. The harmonic sum is empty
+       on the empty input. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knqsbase $p |- ( ph -> ( ( F ` 0 ) - 4 ) = ( ( 0 + 1 ) x. ( ( 2 x. sum_ k
+        e. ( 1 ... 0 ) ( 1 / k ) ) - 4 ) ) ) $=
+      ( cc0 cfv c4 cmin co c1 caddc c2 cfz cv csu cmul oveq1d c0 a1i eqtrd cdiv
+      1cnd addlidd wceq fz10 sumeq1i sum0 eqtri oveq2d 2cnd mul01d oveq12d 0cnd
+      cc wcel 4cn subcld mullidd eqtr4d ) AECFZGHIEGHIZEJKIZLJEMIZJBNUAIZBOZPIZ
+      GHIZPIZAUTEGHDQAVHJVAPIVAAVBJVGVAPAJAUBUCAVFEGHAVFLEPIEAVEELPVEEUDAVERVDB
+      OEVCRVDBUEUFVDBUGUHSUIALAUJUKTQULAVAAEGAUMGUNUOAUPSUQURTUS $.
+  $}
+
+  ${
+    $d x y k ph $.
+    $d x y k N $.
+    $d x y k F $.
+    knqsfirst.fun $e |- ( ph -> F : NN0 --> CC ) $.
+    knqsfirst.ini $e |- ( ph -> ( F ` 0 ) = 0 ) $.
+    knqsfirst.recur $e |- ( ( ph /\ y e. NN0 ) -> ( ( y + 1 ) x. ( F ` ( y + 1
+      ) ) ) = ( ( ( ( y + 1 ) + 1 ) x. ( F ` y ) ) + ( y x. 2 ) ) ) $.
+    $( Solve the first-order recurrence for irredundant comparisons of
+       Quicksort by induction. Subtract four from the cost, then use ~ knqsstep
+       to absorb the increment into the harmonic sum. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knqsfirst $p |- ( ( ph /\ N e. NN0 ) -> ( F ` N ) = ( ( ( N + 1 ) x. ( 2 x.
+        sum_ k e. ( 1 ... N ) ( 1 / k ) ) ) - ( N x. 4 ) ) ) $=
+      ( cn0 c1 cfz co c4 cmin caddc c2 cmul wceq cc0 oveq1d vx wcel wa cfv cdiv
+      cv simpr nn0cnd cc ffvelcdmda knqsharmcl fveq2 oveq1 oveq2 sumeq1d oveq2d
+      csu oveq12d eqeq12d knqsbase simplr ad2antrr ffvelcdmd nn0p1nn syl nnnn0d
+      wf cn nnne0d adantr knqsstep id knqsharmp1 eqtr4d nn0indd knqsunshift ) A
+      EIUBZUCZEDUDZJEKLZJCUFUELZCUQZEVREAVQUGUHAIUIEDFUJVRCEUKAUAUFZDUDZMNLZWCJ
+      OLZPJWCKLZWACUQZQLZMNLZQLZRSDUDZMNLZSJOLZPJSKLZWACUQZQLZMNLZQLZRBUFZDUDZM
+      NLZWTJOLZPJWTKLZWACUQZQLZMNLZQLZRZXCDUDZMNLZXCJOLZPJXCKLZWACUQZQLZMNLZQLZ
+      RVSMNLZEJOLZPWBQLZMNLZQLZRUABEWCSRZWEWMWKWSYCWDWLMNWCSDULTYCWFWNWJWRQWCSJ
+      OUMYCWIWQMNYCWHWPPQYCWGWOWACWCSJKUNUOUPTURUSWCWTRZWEXBWKXHYDWDXAMNWCWTDUL
+      TYDWFXCWJXGQWCWTJOUMYDWIXFMNYDWHXEPQYDWGXDWACWCWTJKUNUOUPTURUSWCXCRZWEXKW
+      KXQYEWDXJMNWCXCDULTYEWFXLWJXPQWCXCJOUMYEWIXOMNYEWHXNPQYEWGXMWACWCXCJKUNUO
+      UPTURUSWCERZWEXRWKYBYFWDVSMNWCEDULTYFWFXSWJYAQWCEJOUMYFWIXTMNYFWHWBPQYFWG
+      VTWACWCEJKUNUOUPTURUSACDGUTAWTIUBZUCZXIUCZXKXLPXEJXCUELOLZQLZMNLZQLXQYIXA
+      XJXEWTYIWTAYGXIVAZUHYIIUIWTDAIUIDVGYGXIFVBZYMVCYIIUIXCDYNYIXCYIYGXCVHUBYM
+      WTVDVEZVFVCYIYGXEUIUBYMYGCWTUKVEYIXCYOVIYHXCXJQLXLXAQLWTPQLOLRXIHVJYHXIUG
+      VKYIXPYLXLQYIXOYKMNYIXNYJPQYIYGXNYJRYMYGCWTYGVLVMVEUPTUPVNVOVP $.
+  $}
+
+  ${
+    knqsdiff.n $e |- ( ph -> N e. CC ) $.
+    knqsdiff.a $e |- ( ph -> A e. CC ) $.
+    knqsdiff.s $e |- ( ph -> S e. CC ) $.
+    knqsdiff.prev $e |- ( ph -> ( N x. A ) = ( ( N x. ( N - 1 ) ) + ( 2 x. S )
+      ) ) $.
+    knqsdiff.next $e |- ( ph -> ( ( N + 1 ) x. B ) = ( ( ( N + 1 ) x. ( ( N + 1
+      ) - 1 ) ) + ( 2 x. ( S + A ) ) ) ) $.
+    $( Subtract the Quicksort recurrences for adjacent sizes. The partial sum
+       of all smaller costs cancels. AI generated: OpenAI Codex. (Contributed
+       by OpenAI Codex, 17-Dec-2026.) $)
+    knqsdiff $p |- ( ph -> ( ( N + 1 ) x. B ) = ( ( ( ( N + 1 ) + 1 ) x. A ) +
+        ( N x. 2 ) ) ) $=
+      ( c1 caddc co cmul c2 cmin eqtrd mulcld eqtr4d oveq1d 1cnd adddirp1d 2cnd
+      pncand oveq2d muls1d mulcomd 2timesd oveq12d subcld addassd npcand adddid
+      add4d 3eqtrd add32d eqtr3d wceq df-2 a1i adddird ) AEKLMZCNMZEBNMZOBNMZLM
+      ZEONMZLMZVBKLMZBNMZVGLMAVCVDVGVELMZLMZVHAVCEEKPMZNMZODNMZLMZVKLMZVLAVCVBV
+      BKPMZNMZODBLMNMZLMVNVGLMZVOVELMZLMVQJAVSWAVTWBLAVSVBENMZWAAVREVBNAEKFAUAZ
+      UDUEAWCEENMZELMZWAAEEFFUBAWAWEEPMZELMZELMZWFAWAWGEELMZLMWIAVNWGVGWJLAEEFF
+      UFAVGOENMWJAEOFAUCZUGAEFUHQUIAWGEEAWEEAEEFFRZFUJFFUKSAWHWEELAWEEWLFULTQSQ
+      AODBWKHGUMUIAVNVGVOVEAEVMFAEKFWDUJRAEOFWKRZAODWKHRAOBWKGRZUNUOAVDVPVKLITS
+      AVDVGLMVELMVLVHAVDVGVEAEBFGRZWMWNUKAVDVGVEWOWMWNUPUQQAVJVFVGLAVJEOLMZBNMV
+      FAVIWPBNAVIEKKLMZLMWPAEKKFWDWDUKAOWQELOWQURAUSUTUESTAEOBFWKGVAQTS $.
+  $}
+
+  ${
+    $d k N $.
+    $d k ph $.
+    $d k F $.
+    knqsreduce.nn $e |- ( ph -> N e. NN0 ) $.
+    knqsreduce.fun $e |- ( ph -> F : NN0 --> CC ) $.
+    $( Convert the pivot-average comparison recurrence to a first-order
+       recurrence by separating the last summand and applying ~ knqsdiff . AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knqsreduce $p |- ( ph -> ( ( ( N x. ( F ` N ) ) = ( ( N x. ( N - 1 ) ) + (
+        2 x. sum_ k e. ( 1 ... N ) ( F ` ( k - 1 ) ) ) ) /\ ( ( N + 1 ) x. ( F
+        ` ( N + 1 ) ) ) = ( ( ( N + 1 ) x. ( ( N + 1 ) - 1 ) ) + ( 2 x. sum_ k
+        e. ( 1 ... ( N + 1 ) ) ( F ` ( k - 1 ) ) ) ) ) -> ( ( N + 1 ) x. ( F `
+        ( N + 1 ) ) ) = ( ( ( ( N + 1 ) + 1 ) x. ( F ` N ) ) + ( N x. 2 ) ) ) )
+        $=
+      ( cfv cmul co c1 cmin c2 cfz caddc wceq wa cc wcel adantr cn0 cv fzfid wf
+      csu nn0cnd ffvelcdmd elfznn nnm1nn0 syl adantl fsumcl simprl nn0p1nn nnuz
+      simprr cuz eleqtrdi oveq1 fveq2d fsumm1 1cnd pncand oveq2d sumeq1d oveq1d
+      cn eqtrd knqsdiff ex ) ADDCGZHIDDJKIHILJDMIZBUAZJKIZCGZBUDZHINIOZDJNIZVQC
+      GZHIZVQVQJKIZHIZLJVQMIZVNBUDZHIZNIZOZPZVSVQJNIVJHIDLHINIOAWGPZVJVRVODADQR
+      WGADEUEZSAVJQRWGATQDCFEUFSAVOQRWGAVKVNBAJDUBAVLVKRZPTQVMCATQCUCZWJFSWJVMT
+      RZAWJVLVFRZWLVLDUGVLUHZUIUJUFUKSAVPWFULWHVSWEWALVOVJNIZHIZNIZAVPWFUOAWEWQ
+      OWGAWDWPWANAWCWOLHAWCVOVTCGZNIZWOAWCJVTMIZVNBUDZWRNIWSAVNWRBJVQAVQVFJUPGA
+      DTRVQVFREDUMUIUNUQAVLWBRZPTQVMCAWKXBFSXBWLAXBWMWLVLVQUGWNUIUJUFVLVQOVMVTC
+      VLVQJKURUSUTAXAVOWRNAWTVKVNBAVTDJMADJWIAVAVBZVCVDVEVGAWRVJVONAVTDCXCUSVCV
+      GVCVCSVGVHVI $.
+  $}
+
+  ${
+    $d i j k y F $.
+    $d i j k y N $.
+    $( Exact solution of the Quicksort comparison recurrence. See Knuth, The
+       Art of Computer Programming, Vol. 3, Section 5.2.2. For distinct keys
+       and a uniform pivot, the hypothesis charges one comparison per nonpivot
+       key and averages over the two recursive subproblem sizes. Multiplying by
+       the input size avoids division by zero. The conclusion counts
+       irredundant comparisons, not all operations of Program Q. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knqsavg $p |- ( ( ( ( F : NN0 --> CC /\ ( F ` 0 ) = 0 ) /\ A. j e. NN0 ( j
+        x. ( F ` j ) ) = ( ( j x. ( j - 1 ) ) + ( 2 x. sum_ k e. ( 1 ... j ) (
+        F ` ( k - 1 ) ) ) ) ) /\ N e. NN0 ) -> ( F ` N ) = ( ( ( N + 1 ) x. ( 2
+        x. sum_ i e. ( 1 ... N ) ( 1 / i ) ) ) - ( N x. 4 ) ) ) $=
+      ( cn0 cfv wceq wa cv cmul co c1 cmin c2 cfz csu caddc wcel oveq12d vy cc0
+      cc wf wral simpll simplr simpr id fveq2 oveq1 oveq2 sumeq1d eqeq12d rspcv
+      oveq2d sylc cn nn0p1nn syl nnnn0d jca adantr simpl knqsreduce syl2anc mpd
+      wi knqsfirst ) FUCDUDZUBDGUBHZIZBJZVMDGZKLZVMVMMNLZKLZOMVMPLZCJMNLDGZCQZK
+      LZRLZHZBFUEZIZUAADEVJVKWDUFZVJVKWDUGWEUAJZFSZIZWGWGDGZKLZWGWGMNLZKLZOMWGP
+      LZVSCQZKLZRLZHZWGMRLZWSDGZKLZWSWSMNLZKLZOMWSPLZVSCQZKLZRLZHZIZXAWSMRLWJKL
+      WGOKLRLHZWIWRXHWIWHWDWRWEWHUHZVLWDWHUGZWCWRBWGFVMWGHZVOWKWBWQXMVMWGVNWJKX
+      MUIZVMWGDUJTXMVQWMWAWPRXMVMWGVPWLKXNVMWGMNUKTXMVTWOOKXMVRWNVSCVMWGMPULUMU
+      PTUNUOUQWIWSFSWDXHWIWSWIWHWSURSXKWGUSUTVAXLWCXHBWSFVMWSHZVOXAWBXGXOVMWSVN
+      WTKXOUIZVMWSDUJTXOVQXCWAXFRXOVMWSVPXBKXPVMWSMNUKTXOVTXEOKXOVRXDVSCVMWSMPU
+      LUMUPTUNUOUQVBWIVJWHXIXJVHWEVJWHWFVCXKVJWHICDWGVJWHUHVJWHVDVEVFVGVI $.
+  $}
+
+  ${
+    $d i k F $.
+    $d i k N $.
+    $( Sum the two recursive subproblem costs over every possible pivot rank.
+       Reversing the order of the right costs gives the same sum as for the
+       left costs. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knqspivot $p |- ( ( F : NN0 --> CC /\ N e. NN0 ) -> sum_ k e. ( 1 ... N ) (
+        ( F ` ( k - 1 ) ) + ( F ` ( N - k ) ) ) = ( 2 x. sum_ k e. ( 1 ... N )
+        ( F ` ( k - 1 ) ) ) ) $=
+      ( vi cn0 cc wcel wa c1 co cv cmin cfv caddc csu simpr elfznn syl fveq2d
+      cn wf cfz c2 fzfid simpll nnm1nn0 ffvelcdmd cle wbr nnnn0d simplr elfzle2
+      cmul nn0sub2 syl3anc fsumadd wceq oveq1 fsumrev2 1cnd nn0cnd addcld nncnd
+      subsub4d addcomd oveq2d pnpcand 3eqtrd sumeq2dv eqtrd oveq2 eqtrdi eqtr4d
+      cbvsumv fsumcl 2timesd ) EFBUAZCEGZHZICUBJZAKZILJZBMZCWALJZBMZNJAOZVTWCAO
+      ZWGNJZUCWGUMJVSWFWGVTWEAOZNJWHVSVTWCWEAVSICUDZVSWAVTGZHZEFWBBVQVRWKUEZWLW
+      ATGZWBEGWLWKWNVSWKPZWACQRZWAUFRUGZWLEFWDBWMWLWAEGVRWACUHUIZWDEGWLWAWPUJVQ
+      VRWKUKWLWKWRWOWAICULRWACUNUOUGUPVSWGWIWGNVSWGVTCDKZLJZBMZDOZWIVSWGVTICNJZ
+      WSLJZILJZBMZDOXBVSWCXFADICWQWAXDUQWBXEBWAXDILURSUSVSVTXFXADVSWSVTGZHZXEWT
+      BXHXEXCWSINJZLJXCIWSNJZLJWTXHXCWSIXHICXHUTZXHCVQVRXGUKVAZVBXHWSXHXGWSTGVS
+      XGPWSCQRVCZXKVDXHXIXJXCLXHWSIXMXKVEVFXHICWSXKXLXMVGVHSVIVJVTXAWEDAWSWAUQW
+      TWDBWSWACLVKSVNVLVFVMVSWGVSVTWCAWJWQVOVPVM $.
+  $}
+
+  ${
+    $d i j k F $.
+    $d i j k N $.
+    $( Quicksort comparison count for a uniform pivot rank, following the
+       recurrence analysis in Knuth, The Art of Computer Programming, Vol. 3,
+       Section 5.2.2. For each rank k on j distinct keys, the model charges j
+       minus one comparisons plus the costs at sizes k minus one and j minus k.
+       The hypothesis sums over ranks and clears the denominator. Solve this
+       recurrence using ~ knqspivot and ~ knqsavg . AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knqscost $p |- ( ( ( ( F : NN0 --> CC /\ ( F ` 0 ) = 0 ) /\ A. j e. NN0 ( j
+        x. ( F ` j ) ) = ( ( j x. ( j - 1 ) ) + sum_ k e. ( 1 ... j ) ( ( F ` (
+        k - 1 ) ) + ( F ` ( j - k ) ) ) ) ) /\ N e. NN0 ) -> ( F ` N ) = ( ( (
+        N + 1 ) x. ( 2 x. sum_ i e. ( 1 ... N ) ( 1 / i ) ) ) - ( N x. 4 ) ) )
+        $=
+      ( cn0 cc0 cfv wceq wa cv cmul co c1 cmin cfz caddc csu wral c2 cc wf wcel
+      cdiv c4 simpl simpll simpr knqspivot oveq2d eqeq2d biimpd ralrimiva ralim
+      wi syl sylc jca knqsavg sylan ) FUADUBZGDHGIZJZBKZVDDHLMZVDVDNOMLMZNVDPMZ
+      CKZNOMDHZVDVHOMDHQMCRZQMZIZBFSZJZVCVEVFTVGVICRLMZQMZIZBFSZJEFUCEDHENQMTNE
+      PMNAKUDMARLMLMEUELMOMIVNVCVRVCVMUFVNVAVMVRVAVBVMUGVCVMUHVAVLVQUOZBFSVMVRU
+      OVAVSBFVAVDFUCJZVLVQVTVKVPVEVTVJVOVFQCDVDUIUJUKULUMVLVQBFUNUPUQURABCDEUSU
+      T $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Lower bounds on comparison sorting
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $d p x y A $.
+    $d p x y S $.
+    $d p x y B $.
+    $d p x y F $.
+    $d p x y G $.
+    knsortinj.s $e |- S = ( Base ` ( SymGrp ` A ) ) $.
+    $( A correct comparison sorter distinguishes all input permutations. An
+       input ` p ` sends each rank to its initial position. The map ` F `
+       records the answers to the comparisons. From those answers ` G ` chooses
+       a permutation of positions. If the composition always places each rank
+       at its own position, the input is the inverse of that permutation. This
+       gives the separation step in Knuth, TAOCP, Vol. 3, Sec. 5.3.1. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knsortinj $p |- ( ( F : S --> B /\ G : B --> S /\ A. p e. S ( ( G ` ( F ` p
+        ) ) o. p ) = ( _I |` A ) ) -> F : S -1-1-> B ) $=
+      ( vx vy wf cv cfv ccom wceq wral wcel fveq2 wf1o ffvelcdmd symgbasf1o cid
+      cres w3a wi wf1 simp1 ccnv wa cnveqd simpl2 simpl1 simprl csymg eqid f1of
+      syl 3syl fveq2d id coeq12d eqeq1d simpl3 rspcdva fcof1oinvd simprr biimpd
+      eqeq12d syl5 ralrimivva dff13 sylanbrc ) CBDJZBCEJZFKZDLZELZVNMZUAAUBZNZF
+      COZUCZVLHKZDLZIKZDLZNZWBWDNZUDZICOHCOCBDUEVLVMVTUFWAWHHICCWFWCELZUGZWEELZ
+      UGZNZWAWBCPZWDCPZUHZUHZWGWFWIWKWCWEEQUIWQWMWGWQWJWBWLWDWQAAWIWBWQWICPAAWI
+      RWQBCWCEVLVMVTWPUJZWQCBWBDVLVMVTWPUKZWAWNWOULZSSACWIAUMLZXAUNZGTUPWQWNAAW
+      BRAAWBJWTACWBXAXBGTAAWBUOUQWQVSWIWBMZVRNFCWBVNWBNZVQXCVRXDVPWIVNWBXDVOWCE
+      VNWBDQURXDUSUTVAVLVMVTWPVBZWTVCVDWQAAWKWDWQWKCPAAWKRWQBCWEEWRWQCBWDDWSWAW
+      NWOVEZSSACWKXAXBGTUPWQWOAAWDRAAWDJXFACWDXAXBGTAAWDUOUQWQVSWKWDMZVRNFCWDVN
+      WDNZVQXGVRXHVPWKVNWDXHVOWEEVNWDDQURXHUSUTVAXEXFVCVDVGVFVHVIHICBDVJVK $.
+  $}
+
+  ${
+    knsortcnt.s $e |- S = ( Base ` ( SymGrp ` ( 1 ... N ) ) ) $.
+    $( Counting step of the lower bound in Knuth, TAOCP, Vol. 3, Sec. 5.3.1. If
+       each permutation of ` N ` keys has a different binary transcript of
+       length ` D ` , there are at least as many transcripts as permutations.
+       Each transcript is the set of positions of its true answers. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knsortcnt $p |- ( ( N e. NN0 /\ D e. NN0 /\ F : S -1-1-> ~P ( 1 ... D ) )
+        -> ( ! ` N ) <_ ( 2 ^ D ) ) $=
+      ( cn0 wcel c1 cfz co chash cfv cfa c2 cexp cle wbr cfn fzfi wceq cpw cdom
+      wf1 w3a simp3 elexi pwex f1dom hashdomi 3syl csymg symghash ax-mp hashfz1
+      eqid simp1 syl fveq2d eqtrid hashpw simp2 oveq2d 3brtr3d ) DFGZAFGZBHAIJZ
+      UAZCUCZUDZBKLZVGKLZDMLZNAOJZPVIVHBVGUBQVJVKPQVDVEVHUEBVGCVFVFRHASZUFUGUHB
+      VGUIUJVIVJHDIJZKLZMLZVLVORGVJVQTHDSVOBVOUKLZVRUOEULUMVIVPDMVIVDVPDTVDVEVH
+      UPDUNUQURUSVIVKNVFKLZOJZVMVFRGVKVTTVNVFUTUMVIVSANOVIVEVSATVDVEVHVAAUNUQVB
+      USVC $.
+  $}
+
+  ${
+    $( Round the information bound up to a whole number of binary decisions.
+       The base-two logarithm preserves order on positive reals and ` D ` is an
+       integer. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knsortlg $p |- ( ( X e. RR+ /\ D e. ZZ /\ X <_ ( 2 ^ D ) ) -> ( |^ ` ( 2
+        logb X ) ) <_ D ) $=
+      ( crp wcel cz c2 co cle wbr w3a clogb cr cceil cfv cuz 2z syl2anc syl3anc
+      cexp a1i uzidd simp1 relogbzcl simp2 simp3 wb rpexpcld logbleb mpbid wceq
+      2rp nnlogbexp breqtrd ceille ) BCDZAEDZBFASGZHIZJZFBKGZLDZUPUTAHIUTMNAHIU
+      SFFONDZUOVAUSFFEDUSPTUAZUOUPURUBZFBUCQUOUPURUDZUSUTFUQKGZAHUSURUTVFHIZUOU
+      PURUEUSVBUOUQCDURVGUFVCVDUSFAFCDUSUKTVEUGFBUQUHRUIUSVBUPVFAUJVCVEFAULQUMU
+      TAUNR $.
+  $}
+
+  ${
+    $d p S $.
+    $d p N $.
+    $d p D $.
+    $d p F $.
+    $d p G $.
+    knsort.s $e |- S = ( Base ` ( SymGrp ` ( 1 ... N ) ) ) $.
+    $( Information-theoretic lower bound on comparison sorting, Knuth, TAOCP,
+       Vol. 3, 2nd ed., Sec. 5.3.1, p. 182, Eq. (1). On distinct keys any
+       binary comparison sort using at most ` D ` comparisons has a transcript
+       map ` F ` (pad unused answers with false). Its output permutation ` G `
+       depends only on the transcript. Correct sorting means each rank ends at
+       its own position. Even in this more general model allowing arbitrary
+       binary questions the ceiling of the base-two logarithm of the factorial
+       is a lower bound. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knsort $p |- ( ( N e. NN0 /\ D e. NN0 /\ ( F : S --> ~P ( 1 ... D ) /\ G :
+        ~P ( 1 ... D ) --> S /\ A. p e. S ( ( G ` ( F ` p ) ) o. p ) = ( _I |`
+        ( 1 ... N ) ) ) ) -> ( |^ ` ( 2 logb ( ! ` N ) ) ) <_ D ) $=
+      ( cn0 wcel c1 cfz co cpw wf cfv w3a c2 cle wbr syl3anc ccom cid cres wceq
+      cv wral cfa crp cexp clogb cceil simp1 faccld nnrpd simp2 nn0zd wf1 simp3
+      cz knsortinj syl knsortcnt knsortlg ) EHIZAHIZBJAKLMZCNVFBDNFUEZCODOVGUAU
+      BJEKLZUCUDFBUFPZPZEUGOZUHIAUSIVKQAUILRSZQVKUJLUKOARSVJVKVJEVDVEVIULZUMUNV
+      JAVDVEVIUOZUPVJVDVEBVFCUQZVLVMVNVJVIVOVDVEVIURVHVFBCDFGUTVAABCEGVBTAVKVCT
+      $.
+  $}
+
+  ${
+    $( Lower estimate for the natural logarithm of a factorial. Bound the term
+       of index ` N ` in the exponential series at ` N ` by the whole sum using
+       ~ eftle and take logarithms. This gives the leading terms needed for ~
+       knsortas . AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knsortfac $p |- ( N e. NN -> ( ( N x. ( log ` N ) ) - N ) <_ ( log ` ( ! `
+        N ) ) ) $=
+      ( cn wcel clog cfv cmul co id nnred nnrpd relogcld remulcld nnnn0d faccld
+      cfa cexp cdiv cmin cle wbr ce nn0ge0d eftle nnzd rpexpcld rpdivcld logled
+      rpefcld mpbid relogdivd crp cz wceq relogexp syl2anc oveq1d eqtrd 3brtr3d
+      relogefd subled ) ABCZAADEZFGZAOEZDEZAVAAVBVAAVAHZIZVAAVAAVFJZKLVAVDVAVDV
+      AAVAAVFMZNJZKVGVAAAPGZVDQGZDEZAUAEZDEZVCVERGZASVAVLVNSTVMVOSTVAAAVGVAAVIU
+      BVIUCVAVLVNVAVKVDVAAAVHVAAVFUDZUEZVJUFVAAVGUHUGUIVAVMVKDEZVERGVPVAVKVDVRV
+      JUJVAVSVCVERVAAUKCAULCVSVCUMVHVQAAUNUOUPUQVAAVGUSURUT $.
+  $}
+
+  ${
+    $d p S $.
+    $d p N $.
+    $d p D $.
+    $d p F $.
+    $d p G $.
+    knsortas.s $e |- S = ( Base ` ( SymGrp ` ( 1 ... N ) ) ) $.
+    $( Explicit growth bound for comparison sorting on a positive number of
+       distinct keys. Apply natural logarithms to ~ knsortcnt and use ~
+       knsortfac . This proves the lower estimate up to a linear error in the
+       setting of ~ knsort . See Knuth, TAOCP, Vol. 3, Sec. 5.3.1, p. 183. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knsortas $p |- ( ( N e. NN /\ D e. NN0 /\ ( F : S --> ~P ( 1 ... D ) /\ G :
+        ~P ( 1 ... D ) --> S /\ A. p e. S ( ( G ` ( F ` p ) ) o. p ) = ( _I |`
+        ( 1 ... N ) ) ) ) -> ( ( N x. ( log ` N ) ) - N ) <_ ( D x. ( log ` 2 )
+        ) ) $=
+      ( wcel cn0 c1 cfz co wf cfv wceq clog c2 cle relogcld wbr cn cpw ccom cid
+      cv cres wral w3a cmul cmin cfa simp1 nnred nnrpd remulcld resubcld nnnn0d
+      faccld crp 2rp a1i simp2 nn0zd rpexpcld knsortfac syl wf1 simp3 knsortinj
+      cexp knsortcnt syl3anc logled mpbid letrd cz relogexp syl2anc breqtrd ) E
+      UAHZAIHZBJAKLUBZCMWBBDMFUEZCNDNWCUCUDJEKLZUFOFBUGUHZUHZEEPNZUILZEUJLZQAVJ
+      LZPNZAQPNUILZRWFWIEUKNZPNZWKWFWHEWFEWGWFEVTWAWEULZUMZWFEWFEWOUNSUOWPUPWFW
+      MWFWMWFEWFEWOUQZURUNZSWFWJWFQAQUSHZWFUTVAZWFAVTWAWEVBZVCZVDZSWFVTWIWNRTWO
+      EVEVFWFWMWJRTZWNWKRTWFEIHWABWBCVGZXDWQXAWFWEXEVTWAWEVHWDWBBCDFGVIVFABCEGV
+      KVLWFWMWJWRXCVMVNVOWFWSAVPHWKWLOWTXBQAVQVRVS $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  The zero-one principle for sorting networks
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $d i t y ph $.
+    $d i t y X $.
+    $d i t y W $.
+    $d i t y I $.
+    $d i t y V $.
+    kn01in.w $e |- ( ph -> W e. V ) $.
+    kn01in.i $e |- ( ph -> I e. W ) $.
+    $( Zero-one principle, input rule. A bit vector is the set of positions
+       containing ones. The real input at position ` I ` exceeds a threshold
+       exactly when the thresholded input belongs to the displayed truth table.
+       See Knuth, TAOCP, Vol. 3, Sec. 5.3.4. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kn01in $p |- ( ph -> A. t e. RR ( t < ( X ` I ) <-> { i e. W | t < ( X ` i
+        ) } e. { y e. ~P W | I e. y } ) ) $=
+      ( cv cfv clt wbr crab wcel cpw wb cr elrab3 rabelpw eleq2 3syl wceq fveq2
+      breq2d syl bitrd bicomd adantr ralrimiva ) ACKZEHLZMNZULDKZHLZMNZDGOZEBKZ
+      PZBGQZOPZRZCSAVCULSPAVBUNAVBEURPZUNAGFPURVAPVBVDRIUQDGFUAUTVDBURVAUSUREUB
+      TUCAEGPVDUNRJUQUNDEGUOEUDUPUMULMUOEHUEUFTUGUHUIUJUK $.
+  $}
+
+  ${
+    $d i t ph $.
+    $d i t X $.
+    $d i t W $.
+    $d i t A $.
+    $d i t B $.
+    $d i t F $.
+    $d i t G $.
+    kn01lo.a $e |- ( ph -> A e. RR ) $.
+    kn01lo.b $e |- ( ph -> B e. RR ) $.
+    kn01lo.f $e |- ( ph -> A. t e. RR ( t < A <-> { i e. W | t < ( X ` i ) } e.
+      F ) ) $.
+    kn01lo.g $e |- ( ph -> A. t e. RR ( t < B <-> { i e. W | t < ( X ` i ) } e.
+      G ) ) $.
+    $( Zero-one principle, comparator rule for the minimum, whose bit is the
+       conjunction of the incoming bits. This propagates the threshold
+       invariant through the gate. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    kn01lo $p |- ( ph -> A. t e. RR ( t < if ( A <_ B , A , B ) <-> { i e. W |
+        t < ( X ` i ) } e. ( F i^i G ) ) ) $=
+      ( cv wbr clt wcel wb cr wa cle cif cfv crab simpr adantr syl3anc r19.21bi
+      cin ltmin anbi12d bitrd elin bitr4di ralrimiva ) ABNZCDUAOCDUBPOZUPENIUCP
+      OEHUDZFGUIQZRBSAUPSQZTZUQURFQZURGQZTZUSVAUQUPCPOZUPDPOZTZVDVAUTCSQZDSQZUQ
+      VGRAUTUEAVHUTJUFAVIUTKUFUPCDUJUGVAVEVBVFVCAVEVBRBSLUHAVFVCRBSMUHUKULURFGU
+      MUNUO $.
+  $}
+
+  ${
+    $d i t ph $.
+    $d i t X $.
+    $d i t W $.
+    $d i t A $.
+    $d i t B $.
+    $d i t F $.
+    $d i t G $.
+    kn01hi.a $e |- ( ph -> A e. RR ) $.
+    kn01hi.b $e |- ( ph -> B e. RR ) $.
+    kn01hi.f $e |- ( ph -> A. t e. RR ( t < A <-> { i e. W | t < ( X ` i ) } e.
+      F ) ) $.
+    kn01hi.g $e |- ( ph -> A. t e. RR ( t < B <-> { i e. W | t < ( X ` i ) } e.
+      G ) ) $.
+    $( Zero-one principle, comparator rule for the maximum, whose bit is the
+       disjunction of the incoming bits. This propagates the threshold
+       invariant through the gate. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    kn01hi $p |- ( ph -> A. t e. RR ( t < if ( A <_ B , B , A ) <-> { i e. W |
+        t < ( X ` i ) } e. ( F u. G ) ) ) $=
+      ( cv wbr clt wcel wb cr wo cle cif cfv cun simpr adantr ltmaxord r19.21bi
+      crab wa orbi12d bitrd elun bitr4di ralrimiva ) ABNZCDUAODCUBPOZUPENIUCPOE
+      HUIZFGUDQZRBSAUPSQZUJZUQURFQZURGQZTZUSVAUQUPCPOZUPDPOZTVDVAUPCDAUTUEACSQU
+      TJUFADSQUTKUFUGVAVEVBVFVCAVEVBRBSLUHAVFVCRBSMUHUKULURFGUMUNUO $.
+  $}
+
+  ${
+    $d i t ph $.
+    $d i t X $.
+    $d i t W $.
+    $d i t A $.
+    $d i t F $.
+    $d i t T $.
+    kn01cut.f $e |- ( ph -> A. t e. RR ( t < A <-> { i e. W | t < ( X ` i ) }
+      e. F ) ) $.
+    kn01cut.t $e |- ( ph -> T e. RR ) $.
+    $( Read a channel truth table at the particular threshold ` T `. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kn01cut $p |- ( ph -> ( T < A <-> { i e. W | T < ( X ` i ) } e. F ) ) $=
+      ( cv clt wbr cfv crab wcel wb cr wceq breq1 rabbidv bibi12d rspcdva
+      eleq1d ) ABKZCLMZUEEKHNZLMZEGOZFPZQDCLMZDUGLMZEGOZFPZQBRDUEDSZUFUKUJUNUED
+      CLTUOUIUMFUOUHULEGUEDUGLTUAUDUBIJUC $.
+  $}
+
+  ${
+    $d i t ph $.
+    $d i t X $.
+    $d i t W $.
+    $d i t A $.
+    $d i t B $.
+    $d i t F $.
+    $d i t G $.
+    kn01.a $e |- ( ph -> A e. RR ) $.
+    kn01.b $e |- ( ph -> B e. RR ) $.
+    kn01.f $e |- ( ph -> A. t e. RR ( t < A <-> { i e. W | t < ( X ` i ) } e. F
+      ) ) $.
+    kn01.g $e |- ( ph -> A. t e. RR ( t < B <-> { i e. W | t < ( X ` i ) } e. G
+      ) ) $.
+    kn01.test $e |- ( ph -> F C_ G ) $.
+    $( Knuth's zero-one principle for comparator networks on real inputs, in
+       channel form. The rules ~ kn01in , ~ kn01lo and ~ kn01hi establish the
+       two threshold invariants by construction. If the first channel is high
+       only when the second is high on binary inputs, the real outputs are in
+       order. Use the second output itself as the threshold. Apply to each
+       adjacent pair for a sorting network. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kn01 $p |- ( ph -> A <_ B ) $=
+      ( clt wbr cle wn wcel kn01cut leidd lenltd mpbid cv cfv crab sseld sylbid
+      sylibrd mtod nltled ) ACDJKADCOPZDDOPZADDQPUMRADKUAADDKKUBUCAULDEUDIUEOPE
+      HUFZGSZUMAULUNFSUOABCDEFHILKTAFGUNNUGUHABDDEGHIMKTUIUJUK $.
+  $}
+
+  ${
+    $d i t x z X $.
+    $d i t x z W $.
+    $d i t x z A $.
+    $d i t x z F $.
+    kn01val.m $e |- M = { <. x , z >. | ( ( x e. RR /\ z e. ~P ~P W ) /\ A. t
+      e. RR ( t < x <-> { i e. W | t < ( X ` i ) } e. z ) ) } $.
+    $( Membership in the threshold relation. A channel carries its real value
+       and the set of binary patterns for which the channel is high. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kn01val $p |- ( A M F <-> ( ( A e. RR /\ F e. ~P ~P W ) /\ A. t e. RR ( t <
+        A <-> { i e. W | t < ( X ` i ) } e. F ) ) ) $=
+      ( cv clt wbr cfv wcel wb cr wral cpw wceq crab simpl breq2d simpr bibi12d
+      wa eleq2d ralbidv brab2a ) CKZAKZLMZUJEKINLMEHUAZBKZOZPZCQRUJDLMZUMFOZPZC
+      QRABDFQHSSGUKDTZUNFTZUFZUPUSCQVBULUQUOURVBUKDUJLUTVAUBUCVBUNFUMUTVAUDUGUE
+      UHJUI $.
+  $}
+
+  ${
+    $d i t x z j y W $.
+    $d i t x z j y V $.
+    $d i t x z j y X $.
+    kn01base.m $e |- M = { <. x , z >. | ( ( x e. RR /\ z e. ~P ~P W ) /\ A. t
+      e. RR ( t < x <-> { i e. W | t < ( X ` i ) } e. z ) ) } $.
+    $( Every input projection belongs to the threshold relation. The table
+       lists exactly the patterns with a one at its index. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kn01base $p |- ( ( W e. V /\ X : W --> RR ) -> A. j e. W ( X ` j ) M { y e.
+        ~P W | j e. y } ) $=
+      ( wcel cr wa cv cfv cpw crab wbr clt wf simplr simpr ffvelcdmd cvv simpll
+      wb wral pwexd rabelpw syl jca kn01in kn01val sylibr ralrimiva ) IHLZIMJUA
+      ZNZFOZJPZUTBOLZBIQZRZGSZFIUSUTILZNZVAMLZVDVCQLZNZDOZVATSVKEOJPTSEIRVDLUGD
+      MUHZNVEVGVJVLVGVHVIVGIMUTJUQURVFUBUSVFUCZUDVGVCUELVIVGIHUQURVFUFZUIVBBVCU
+      EUJUKULVGBDEUTHIJVNVMUMULACDVAEVDGIJKUNUOUP $.
+  $}
+
+  ${
+    $d i t x z a b f g W $.
+    $d i t x z a b f g V $.
+    $d i t x z a b f g X $.
+    $d i t M $.
+    kn01gate.m $e |- M = { <. x , z >. | ( ( x e. RR /\ z e. ~P ~P W ) /\ A. t
+      e. RR ( t < x <-> { i e. W | t < ( X ` i ) } e. z ) ) } $.
+    $( Every compare-exchange operation preserves membership in the threshold
+       relation. This holds for the low output and high output together. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kn01gate $p |- ( W e. V -> A. a A. b A. f A. g ( ( a M f /\ b M g ) -> ( if
+        ( a <_ b , a , b ) M ( f i^i g ) /\ if ( a <_ b , b , a ) M ( f u. g )
+        ) ) ) $=
+      ( wcel cv wbr wa cr clt jca cle cif cin cun wi wal cpw cfv crab wb simprl
+      wral kn01val sylib simpld simprr ifcld simpl pwexd simprd elpwid ssinss1d
+      cvv sselpwd kn01lo sylibr unssd kn01hi ex alrimiv ) IHNZKOZDOZGPZLOZEOZGP
+      ZQZVLVOUAPZVLVOUBZVMVPUCZGPZVSVOVLUBZVMVPUDZGPZQZUEZEUFZDUFZLUFKVKWILVKWH
+      DVKWGEVKVRWFVKVRQZWBWEWJVTRNZWAIUGZUGZNZQZCOZVTSPWPFOJUHSPFIUIZWANUJCRULZ
+      QWBWJWOWRWJWKWNWJVSVLVORWJVLRNZVMWMNZWJWSWTQZWPVLSPWQVMNUJCRULZWJVNXAXBQV
+      KVNVQUKABCVLFVMGIJMUMUNZUOZUOZWJVORNZVPWMNZWJXFXGQZWPVOSPWQVPNUJCRULZWJVQ
+      XHXIQVKVNVQUPABCVOFVPGIJMUMUNZUOZUOZUQWJWAWLVCWJIHVKVRURUSZWJVMVPWLWJVMWL
+      WJWSWTXDUTVAZVBVDTWJCVLVOFVMVPIJXEXLWJXAXBXCUTZWJXHXIXJUTZVETABCVTFWAGIJM
+      UMVFWJWCRNZWDWMNZQZWPWCSPWQWDNUJCRULZQWEWJXSXTWJXQXRWJVSVOVLRXLXEUQWJWDWL
+      VCXMWJVMVPWLXNWJVPWLWJXFXGXKUTVAVGVDTWJCVLVOFVMVPIJXEXLXOXPVHTABCWCFWDGIJ
+      MUMVFTVIVJVJVJVJ $.
+  $}
+
+  ${
+    $d a b f g j y r M $.
+    $d a b f g j y r W $.
+    $d a b f g j y r X $.
+    $( Substitute a relation in the two closure conditions for channels. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kn01sub $p |- ( r = M -> ( ( A. j e. W ( X ` j ) r { y e. ~P W | j e. y }
+        /\ A. a A. b A. f A. g ( ( a r f /\ b r g ) -> ( if ( a <_ b , a , b )
+        r ( f i^i g ) /\ if ( a <_ b , b , a ) r ( f u. g ) ) ) ) <-> ( A. j e.
+        W ( X ` j ) M { y e. ~P W | j e. y } /\ A. a A. b A. f A. g ( ( a M f
+        /\ b M g ) -> ( if ( a <_ b , a , b ) M ( f i^i g ) /\ if ( a <_ b , b
+        , a ) M ( f u. g ) ) ) ) ) ) $=
+      ( cv wbr wral wa cif wi wal breq anbi12d albidv wceq cfv wcel cpw cle cin
+      crab cun ralbidv imbi12d ) HKZEUAZDKZGUBZUMAKUCAFUDUGZUKLZDFMUNUOELZDFMIK
+      ZBKZUKLZJKZCKZUKLZNZURVAUELZURVAOZUSVBUFZUKLZVEVAUROZUSVBUHZUKLZNZPZCQZBQ
+      ZJQZIQURUSELZVAVBELZNZVFVGELZVIVJELZNZPZCQZBQZJQZIQULUPUQDFUNUOUKERUIULVP
+      WFIULVOWEJULVNWDBULVMWCCULVDVSVLWBULUTVQVCVRURUSUKERVAVBUKERSULVHVTVKWAVF
+      VGUKERVIVJUKERSUJTTTTS $.
+  $}
+
+  ${
+    $d i t x z a b f g j y r X $.
+    $d i t x z a b f g j y r W $.
+    $d i t x z a b f g j y r V $.
+    $d a b f g j y r M $.
+    $d i t M $.
+    kn01span.m $e |- M = { <. x , z >. | ( ( x e. RR /\ z e. ~P ~P W ) /\ A. t
+      e. RR ( t < x <-> { i e. W | t < ( X ` i ) } e. z ) ) } $.
+    kn01span.r $e |- R = |^| { r e. ~P ( RR X. ~P ~P W ) | ( A. j e. W ( X ` j
+      ) r { y e. ~P W | j e. y } /\ A. a A. b A. f A. g ( ( a r f /\ b r g ) ->
+      ( if ( a <_ b , a , b ) r ( f i^i g ) /\ if ( a <_ b , b , a ) r ( f u. g
+      ) ) ) ) } $.
+    $( Define the generated channels by intersection over all relations
+       containing the input projections and closed under compare-exchange. The
+       threshold relation is one of them, so it contains every generated
+       channel. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    kn01span $p |- ( ( W e. V /\ X : W --> RR ) -> R C_ M ) $=
+      ( cv wbr wcel cr wf wa cfv cpw crab wral cle cif cin cun wal cxp cint wss
+      wi kn01sub cvv reex a1i simpl pwexd xpexd copab opabssxp eqsstrid sselpwd
+      clt wb kn01base kn01gate syl jca elrabd intss1 ) LKUAZLUBMUCZUDZEISZMUEZV
+      TBSUABLUFZUGZNSZTILUHOSZFSZWDTPSZGSZWDTUDWEWGUITZWEWGUJZWFWHUKZWDTWIWGWEU
+      JZWFWHULZWDTUDUQGUMFUMPUMOUMUDZNUBWBUFZUNZUFZUGZUOZJRVSJWRUAWSJUPVSWNWAWC
+      JTILUHZWEWFJTWGWHJTUDWJWKJTWLWMJTUDUQGUMFUMPUMOUMZUDNJWQBFGIJLMNOPURVSJWP
+      USVSUBWOUSUSUBUSUAVSUTVAVSWBUSVSLKVQVRVBZVCVCVDVSJASZUBUACSZWOUAUDDSZXCVI
+      TXEHSMUEVITHLUGXDUAVJDUBUHZUDACVEZWPQXGWPUPVSXFACUBWOVFVAVGVHVSWTXAABCDHI
+      JKLMQVKVSVQXAXBACDFGHJKLMOPQVLVMVNVOJWRVPVMVG $.
+  $}
+
+  ${
+    $d i t x z a b f g j y r X $.
+    $d i t x z a b f g j y r W $.
+    $d i t x z a b f g j y r A $.
+    $d i t x z a b f g j y r B $.
+    $d i t x z a b f g j y r F $.
+    $d i t x z a b f g j y r G $.
+    $d i t x z a b f g j y r V $.
+    $d a b f g j y r M $.
+    $d i t M $.
+    $d i t R $.
+    kn01order.m $e |- M = { <. x , z >. | ( ( x e. RR /\ z e. ~P ~P W ) /\ A. t
+      e. RR ( t < x <-> { i e. W | t < ( X ` i ) } e. z ) ) } $.
+    kn01order.r $e |- R = |^| { r e. ~P ( RR X. ~P ~P W ) | ( A. j e. W ( X ` j
+      ) r { y e. ~P W | j e. y } /\ A. a A. b A. f A. g ( ( a r f /\ b r g ) ->
+      ( if ( a <_ b , a , b ) r ( f i^i g ) /\ if ( a <_ b , b , a ) r ( f u. g
+      ) ) ) ) } $.
+    $( An ordered pair of binary output tables certifies the order of the
+       corresponding real outputs of the generated network. AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kn01order $p |- ( ( ( W e. V /\ X : W --> RR ) /\ ( A R F /\ B R G /\ F C_
+        G ) ) -> A <_ B ) $=
+      ( wcel cr wf wa wbr wss w3a cpw cv clt crab wb wral simpr1 simpl kn01span
+      cfv syl ssbrd mpd kn01val sylib simpld simpr2 simprd simpr3 kn01 ) POUCPU
+      DQUEUFZELGUGZFMGUGZLMUHZUIZUFZDEFJLMPQVOEUDUCZLPUJUJZUCZVOVPVRUFZDUKZEULU
+      GVTJUKQUSULUGJPUMZLUCUNDUDUOZVOELNUGZVSWBUFVOVKWCVJVKVLVMUPVOGNELVOVJGNUH
+      VJVNUQABCDGHIJKNOPQRSTUAUBURUTZVAVBACDEJLNPQUAVCVDZVEVEVOFUDUCZMVQUCZVOWF
+      WGUFZVTFULUGWAMUCUNDUDUOZVOFMNUGZWHWIUFVOVLWJVJVKVLVMVFVOGNFMWDVAVBACDFJM
+      NPQUAVCVDZVEVEVOVSWBWEVGVOWHWIWKVGVJVKVLVMVHVI $.
+  $}
+
+  ${
+    $d i t x z l k X $.
+    $d i t x z l k W $.
+    $( Use fresh bound variables for the threshold and the wire index in the
+       closure argument. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    kn01rename $p |- { <. x , z >. | ( ( x e. RR /\ z e. ~P ~P W ) /\ A. k e.
+        RR ( k < x <-> { l e. W | k < ( X ` l ) } e. z ) ) } = { <. x , z >. |
+        ( ( x e. RR /\ z e. ~P ~P W ) /\ A. t e. RR ( t < x <-> { i e. W | t <
+        ( X ` i ) } e. z ) ) } $=
+      ( cv cr wcel cpw wa clt wbr cfv crab wb wral wceq cbvrabv rabbidv bibi12d
+      breq1 fveq2 breq2d eqtrid eleq1d cbvralv anbi2i opabbii ) AIZJKBIZFLLKMZE
+      IZULNOZUOHIZGPZNOZHFQZUMKZRZEJSZMUNCIZULNOZVDDIZGPZNOZDFQZUMKZRZCJSZMABVC
+      VLUNVBVKECJUOVDTZUPVEVAVJUOVDULNUDVMUTVIUMVMUTUOVGNOZDFQVIUSVNHDFUQVFTURV
+      GUONUQVFGUEUFUAVMVNVHDFUOVDVGNUDUBUGUHUCUIUJUK $.
+  $}
+
+  ${
+    $d i t x z a b f g j y r l k X $.
+    $d i t x z a b f g j y r l k W $.
+    $d i t x z a b f g j y r l k A $.
+    $d i t x z a b f g j y r l k B $.
+    $d i t x z a b f g j y r l k F $.
+    $d i t x z a b f g j y r l k G $.
+    $d i t x z a b f g j y r l k V $.
+    $( Zero-one principle, Knuth, TAOCP, Vol. 3, Sec. 5.3.4. A channel pairs
+       the real output with its truth table on binary inputs. Generate all
+       channels from the projections by closing under both outputs of a
+       comparator. For any two generated channels, inclusion of the first truth
+       table in the second implies the real values occur in order. This single
+       assertion covers arbitrary finite compositions. No threshold commutation
+       is assumed. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    kn01net $p |- ( ( ( W e. V /\ X : W --> RR ) /\ ( A |^| { r e. ~P ( RR X.
+        ~P ~P W ) | ( A. j e. W ( X ` j ) r { y e. ~P W | j e. y } /\ A. a A. b
+        A. f A. g ( ( a r f /\ b r g ) -> ( if ( a <_ b , a , b ) r ( f i^i g )
+        /\ if ( a <_ b , b , a ) r ( f u. g ) ) ) ) } F /\ B |^| { r e. ~P ( RR
+        X. ~P ~P W ) | ( A. j e. W ( X ` j ) r { y e. ~P W | j e. y } /\ A. a
+        A. b A. f A. g ( ( a r f /\ b r g ) -> ( if ( a <_ b , a , b ) r ( f
+        i^i g ) /\ if ( a <_ b , b , a ) r ( f u. g ) ) ) ) } G /\ F C_ G ) )
+        -> A <_ B ) $=
+      ( vx vz cv wcel wbr wa vt vi vk vl cfv cpw crab cle cif cin cun wi wal cr
+      wral cxp cint clt wb copab kn01rename eqid kn01order ) OAPUABCFQZKUEVDAQR
+      AJUFZUGLQZSFJUOMQZDQZVFSNQZEQZVFSTVGVIUHSZVGVIUIVHVJUJVFSVKVIVGUIVHVJUKVF
+      STULEUMDUMNUMMUMTLUNVEUFZUPUFUGUQZDEUBFGHOQZUNRPQZVLRTUCQZVNURSVPUDQKUEUR
+      SUDJUGVORUSUCUNUOTOPUTIJKLMNOPUAUBUCJKUDVAVMVBVC $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Optimal binary search trees
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    knbstshift.a $e |- ( ph -> A e. RR ) $.
+    knbstshift.b $e |- ( ph -> B e. RR ) $.
+    knbstshift.c $e |- ( ph -> C e. RR ) $.
+    knbstshift.d $e |- ( ph -> D e. RR ) $.
+    knbstshift.e $e |- ( ph -> E e. RR ) $.
+    knbstshift.f $e |- ( ph -> F e. RR ) $.
+    knbstshift.opt $e |- ( ph -> ( A + C ) <_ ( B + D ) ) $.
+    knbstshift.qi $e |- ( ph -> ( D + E ) <_ ( C + F ) ) $.
+    $( Cost comparison for the monotone root bound in Knuth, The Art of
+       Computer Programming, Vol. 3, Sec. 6.2.2. The quadrangle inequality on
+       the changing subtree costs preserves the preference for the larger root.
+       AI generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.)
+       $)
+    knbstshift $p |- ( ph -> ( A + E ) <_ ( B + F ) ) $=
+      ( caddc co cle readdcld recnd addcomd 3brtr3d le2addd add4d add42d mpbird
+      wbr leadd1d ) ABFPQZCGPQZRUGUIDEPQZPQZUJUKPQZRUGABDPQZFEPQZPQCEPQZGDPQZPQ
+      ULUMRAUNUOUPUQABDHJSAFELKSACEIKSAGDMJSNAEFPQDGPQUOUQROAEFAEKTZAFLTZUAADGA
+      DJTZAGMTZUAUBUCABDFEABHTUTUSURUDACEGDACITURVAUTUEUBAUIUJUKABFHLSACGIMSADE
+      JKSUHUF $.
+  $}
+
+  ${
+    knbstshiftl.a $e |- ( ph -> A e. RR ) $.
+    knbstshiftl.b $e |- ( ph -> B e. RR ) $.
+    knbstshiftl.c $e |- ( ph -> C e. RR ) $.
+    knbstshiftl.d $e |- ( ph -> D e. RR ) $.
+    knbstshiftl.e $e |- ( ph -> E e. RR ) $.
+    knbstshiftl.f $e |- ( ph -> F e. RR ) $.
+    knbstshiftl.opt $e |- ( ph -> ( C + A ) <_ ( D + B ) ) $.
+    knbstshiftl.qi $e |- ( ph -> ( D + E ) <_ ( F + C ) ) $.
+    $( The comparison of ~ knbstshift with the changing costs on the left of
+       each split. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knbstshiftl $p |- ( ph -> ( E + A ) <_ ( F + B ) ) $=
+      ( caddc co cle recnd addcomd 3brtr3d breqtrd knbstshift ) ABFPQCGPQFBPQGC
+      PQRABCDEFGHIJKLMADBPQECPQBDPQCEPQRNADBADJSZABHSZTAECAEKSACISZTUAAEFPQGDPQ
+      DGPQROAGDAGMSZUDTUBUCABFUEAFLSTACGUFUGTUA $.
+  $}
+
+  ${
+    $d a b c d ph $.
+    $d a b c d A $.
+    $d a b c d B $.
+    $d a b c d C $.
+    $d a b c d D $.
+    $d a b c d F $.
+    knbstquad.qi $e |- ( ph -> A. a e. ZZ A. b e. ZZ A. c e. ZZ A. d e. ZZ ( (
+      a <_ b /\ b <_ c /\ c <_ d ) -> ( ( a F c ) + ( b F d ) ) <_ ( ( b F c )
+      + ( a F d ) ) ) ) $.
+    knbstquad.aint $e |- ( ph -> A e. ZZ ) $.
+    knbstquad.bint $e |- ( ph -> B e. ZZ ) $.
+    knbstquad.cint $e |- ( ph -> C e. ZZ ) $.
+    knbstquad.dint $e |- ( ph -> D e. ZZ ) $.
+    knbstquad.ab $e |- ( ph -> A <_ B ) $.
+    knbstquad.bc $e |- ( ph -> B <_ C ) $.
+    knbstquad.cd $e |- ( ph -> C <_ D ) $.
+    $( Apply the quadrangle inequality for an interval cost table to four
+       ordered integer boundaries. See ~ knbst . AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbstquad $p |- ( ph -> ( ( A F C ) + ( B F D ) ) <_ ( ( B F C ) + ( A F D
+        ) ) ) $=
+      ( cle cz wbr w3a co caddc 3jca wcel cv wi wral wceq breq1d 3anbi1d oveq1d
+      oveq1 oveq2d breq12d imbi12d ralbidv rspcv breq2d 3anbi12d 3anbi23d oveq2
+      id sylc 3anbi3d mpd ) ABCSUAZCDSUAZDESUAZUBZBDFUCZCEFUCZUDUCZCDFUCZBEFUCZ
+      UDUCZSUAZAVHVIVJPQRUEAETUFVHVIDJUGZSUAZUBZVLCVSFUCZUDUCZVOBVSFUCZUDUCZSUA
+      ZUHZJTUIZVKVRUHZOADTUFVHCIUGZSUAZWJVSSUAZUBZBWJFUCZWBUDUCZCWJFUCZWDUDUCZS
+      UAZUHZJTUIZITUIZWHNACTUFBHUGZSUAZXBWJSUAZWLUBZWNXBVSFUCZUDUCZXBWJFUCZWDUD
+      UCZSUAZUHZJTUIZITUIZHTUIZXAMABTUFGUGZXBSUAZXDWLUBZXOWJFUCZXFUDUCZXHXOVSFU
+      CZUDUCZSUAZUHZJTUIZITUIZHTUIZGTUIXNLKYFXNGBTXOBUJZYEXMHTYGYDXLITYGYCXKJTY
+      GXQXEYBXJYGXPXCXDWLYGXOBXBSYGVDUKULYGXSXGYAXISYGXRWNXFUDXOBWJFUNUMYGXTWDX
+      HUDXOBVSFUNUOUPUQURURURUSVEXMXAHCTXBCUJZXLWTITYHXKWSJTYHXEWMXJWRYHXCVHXDW
+      KWLYHXBCBSYHVDZUTYHXBCWJSYIUKVAYHXGWOXIWQSYHXFWBWNUDXBCVSFUNUOYHXHWPWDUDX
+      BCWJFUNUMUPUQURURUSVEWTWHIDTWJDUJZWSWGJTYJWMWAWRWFYJWKVIWLVTVHYJWJDCSYJVD
+      ZUTYJWJDVSSYKUKVBYJWOWCWQWESYJWNVLWBUDWJDBFVCUMYJWPVOWDUDWJDCFVCUMUPUQURU
+      SVEWGWIJETVSEUJZWAVKWFVRYLVTVJVHVIYLVSEDSYLVDUTVFYLWCVNWEVQSYLWBVMVLUDVSE
+      CFVCUOYLWDVPVOUDVSEBFVCUOUPUQUSVEVG $.
+  $}
+
+  ${
+    $d x I $.
+    $d x J $.
+    $d x R $.
+    $d x K $.
+    $d x F $.
+    $d x S $.
+    $d x ph $.
+    knbstmin.k $e |- ( ph -> K e. S ) $.
+    knbstmin.all $e |- ( ph -> A. x e. S ( ( I F ( R - 1 ) ) + ( R F J ) ) <_ (
+      ( I F ( x - 1 ) ) + ( x F J ) ) ) $.
+    $( Apply the minimizing property of a root to another candidate. The score
+       is the sum of the two subtree costs. See ~ knbst . AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbstmin $p |- ( ph -> ( ( I F ( R - 1 ) ) + ( R F J ) ) <_ ( ( I F ( K - 1
+        ) ) + ( K F J ) ) ) $=
+      ( wcel c1 cmin co caddc cv cle wbr wral oveq1 oveq2d oveq12d breq2d rspcv
+      wceq sylc ) AHDKFCLMNENCGENONZFBPZLMNZENZUHGENZONZQRZBDSUGFHLMNZENZHGENZO
+      NZQRZIJUMURBHDUHHUEZULUQUGQUSUJUOUKUPOUSUIUNFEUHHLMTUAUHHGETUBUCUDUF $.
+  $}
+
+  ${
+    $d x I $.
+    $d x J $.
+    $d x R $.
+    $d x K $.
+    $d x F $.
+    $d x S $.
+    $d x ph $.
+    knbsttie.k $e |- ( ph -> K e. S ) $.
+    knbsttie.all $e |- ( ph -> A. x e. S ( ( ( I F ( x - 1 ) ) + ( x F J ) ) <_
+      ( ( I F ( R - 1 ) ) + ( R F J ) ) -> x <_ R ) ) $.
+    $( Apply the tie rule for the greatest minimizing root to a competing root
+       whose score is no larger. The score is the sum of the two subtree costs.
+       See ~ knbst . AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knbsttie $p |- ( ph -> ( ( ( I F ( K - 1 ) ) + ( K F J ) ) <_ ( ( I F ( R -
+        1 ) ) + ( R F J ) ) -> K <_ R ) ) $=
+      ( wcel cv c1 cmin co caddc cle wbr wi oveq1 wral wceq oveq2d breq1d breq1
+      oveq12d imbi12d rspcv sylc ) AHDKFBLZMNOZEOZUJGEOZPOZFCMNOEOCGEOPOZQRZUJC
+      QRZSZBDUAFHMNOZEOZHGEOZPOZUOQRZHCQRZSZIJURVEBHDUJHUBZUPVCUQVDVFUNVBUOQVFU
+      LUTUMVAPVFUKUSFEUJHMNTUCUJHGETUFUDUJHCQUEUGUHUI $.
+  $}
+
+  ${
+    $d a b c d x ph $.
+    $d a b c d x F $.
+    $d a b c d x I $.
+    $d a b c d x J $.
+    $d a b c d x P $.
+    $d a b c d x Q $.
+    knbstlower.f $e |- ( ph -> F : ( ZZ X. ZZ ) --> RR ) $.
+    knbstlower.qi $e |- ( ph -> A. a e. ZZ A. b e. ZZ A. c e. ZZ A. d e. ZZ ( (
+      a <_ b /\ b <_ c /\ c <_ d ) -> ( ( a F c ) + ( b F d ) ) <_ ( ( b F c )
+      + ( a F d ) ) ) ) $.
+    knbstlower.p $e |- ( ph -> P e. ( I ... ( J - 1 ) ) ) $.
+    knbstlower.q $e |- ( ph -> Q e. ( I ... J ) ) $.
+    knbstlower.mp $e |- ( ph -> A. x e. ( I ... ( J - 1 ) ) ( ( ( I - 1 ) F ( P
+      - 1 ) ) + ( P F ( J - 1 ) ) ) <_ ( ( ( I - 1 ) F ( x - 1 ) ) + ( x F ( J
+      - 1 ) ) ) ) $.
+    knbstlower.tq $e |- ( ph -> A. x e. ( I ... J ) ( ( ( ( I - 1 ) F ( x - 1 )
+      ) + ( x F J ) ) <_ ( ( ( I - 1 ) F ( Q - 1 ) ) + ( Q F J ) ) -> x <_ Q )
+      ) $.
+    $( Extend the key interval one place to the right. If the roots were
+       reversed, both would be admissible in both intervals. The quadrangle
+       inequality then transfers the old preference to the new interval,
+       contradicting the tie rule. See ~ knbst . AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbstlower $p |- ( ph -> P <_ Q ) $=
+      ( wbr co cz clt cle wa c1 cmin caddc cr cxp wf adantr cfz wcel elfzel1 1z
+      syl a1i zsubcld elfzelzd fovcdmd elfzel2 elfzle1 zred simpr ltled elfzle2
+      letrd elfzd cv knbstmin w3a wi lem1d knbstquad knbstshift knbsttie mpd wn
+      wral nltled pm2.61dan ) ADCUARZCDUBRZAWAUCZFUDUESZCUDUESZESZCGESZUFSWDDUD
+      UESZESZDGESZUFSZUBRWBWCWFWICGUDUESZESZDWLESWGWJWCWDWEUGTTEATTUHUGEUIWALUJ
+      ZWCFUDWCCFWLUKSZULZFTULAWPWANUJZCFWLUMUOZUDTULWCUNUPZUQZWCCUDWCCFWLWQURZW
+      SUQUSWCWDWHUGTTEWNWTWCDUDWCDFGADFGUKSZULZWAOUJZURZWSUQUSWCCWLUGTTEWNXAWCW
+      PWLTULWQCFWLUTUOZUSWCDWLUGTTEWNXEXFUSWCCGUGTTEWNXAWCXCGTULXDDFGUTUOZUSWCD
+      GUGTTEWNXEXGUSWCBCWOEWDWLDWCDFWLWRXFXEWCXCFDUBRXDDFGVAUOWCDCWLWCDXEVBZWCC
+      XAVBZWCWLXFVBZWCDCXHXIAWAVCVDZWCWPCWLUBRWQCFWLVEUOZVFVGAWFWMUFSWDBVHZUDUE
+      SESZXMWLESUFSUBRBWOVRWAPUJVIWCDCWLGEHIJKAHVHZIVHZUBRXPJVHZUBRXQKVHZUBRVJX
+      OXQESXPXRESUFSXPXQESXOXRESUFSUBRVKKTVRJTVRITVRHTVRWAMUJXEXAXFXGXKXLWCGWCG
+      XGVBZVLZVMVNWCBDXBEWDGCWCCFGWRXGXAWCWPFCUBRWQCFWLVAUOWCCWLGXIXJXSXLXTVFVG
+      AXNXMGESUFSWKUBRXMDUBRVKBXBVRWAQUJVOVPAWAVQZUCCDACUGULYAACACFWLNURVBUJADU
+      GULYAADADFGOURVBUJAYAVCVSVT $.
+  $}
+
+  ${
+    $d a b c d x ph $.
+    $d a b c d x F $.
+    $d a b c d x I $.
+    $d a b c d x J $.
+    $d a b c d x P $.
+    $d a b c d x Q $.
+    knbstupper.f $e |- ( ph -> F : ( ZZ X. ZZ ) --> RR ) $.
+    knbstupper.qi $e |- ( ph -> A. a e. ZZ A. b e. ZZ A. c e. ZZ A. d e. ZZ ( (
+      a <_ b /\ b <_ c /\ c <_ d ) -> ( ( a F c ) + ( b F d ) ) <_ ( ( b F c )
+      + ( a F d ) ) ) ) $.
+    knbstupper.p $e |- ( ph -> P e. ( I ... J ) ) $.
+    knbstupper.q $e |- ( ph -> Q e. ( ( I + 1 ) ... J ) ) $.
+    knbstupper.mp $e |- ( ph -> A. x e. ( I ... J ) ( ( ( I - 1 ) F ( P - 1 ) )
+      + ( P F J ) ) <_ ( ( ( I - 1 ) F ( x - 1 ) ) + ( x F J ) ) ) $.
+    knbstupper.tq $e |- ( ph -> A. x e. ( ( I + 1 ) ... J ) ( ( ( I F ( x - 1 )
+      ) + ( x F J ) ) <_ ( ( I F ( Q - 1 ) ) + ( Q F J ) ) -> x <_ Q ) ) $.
+    $( Move the lower key boundary one place right. If the roots were reversed,
+       both would be admissible in both intervals. The quadrangle inequality
+       then transfers the old preference to the new interval, contradicting the
+       tie rule. See ~ knbst . AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knbstupper $p |- ( ph -> P <_ Q ) $=
+      ( wbr co cz clt cle wa c1 cmin caddc cxp adantr cfz wcel elfzelzd elfzel2
+      cr wf syl fovcdmd elfzel1 1z a1i zsubcld zred lep1d elfzle1 letrd elfzle2
+      elfzd cv wral knbstmin w3a wi lem1d wb leaddsub syl3anc mpbid simpr ltled
+      lesub1dd knbstquad knbstshiftl knbsttie mpd wn nltled pm2.61dan ) ADCUARZ
+      CDUBRZAWGUCZFCUDUESZESZCGESZUFSFDUDUESZESZDGESZUFSZUBRWHWIWLWOFUDUESZWJES
+      ZWQWMESWKWNWICGUMTTEATTUGUMEUNWGLUHZWICFGACFGUISZUJZWGNUHZUKZWIDFUDUFSZGU
+      ISZUJZGTUJAXFWGOUHZDXDGULUOZUPWIDGUMTTEWSWIDXDGXGUKZXHUPWIWQWJUMTTEWSWIFU
+      DWIXAFTUJXBCFGUQUOZUDTUJWIURUSZUTZWICUDXCXKUTZUPWIWQWMUMTTEWSXLWIDUDXIXKU
+      TZUPWIFWJUMTTEWSXJXMUPWIFWMUMTTEWSXJXNUPWIBCWTEWQGDWIDFGXJXHXIWIFXDDWIFXJ
+      VAZWIXDWIXFXDTUJXGDXDGUQUOZVAZWIDXIVAZWIFXOVBWIXFXDDUBRZXGDXDGVCUOZVDWIXF
+      DGUBRXGDXDGVEUOVFAWRWLUFSWQBVGZUDUESZESYAGESZUFSUBRBWTVHWGPUHVIWIWQFWMWJE
+      HIJKAHVGZIVGZUBRYEJVGZUBRYFKVGZUBRVJYDYFESYEYGESUFSYEYFESYDYGESUFSUBRVKKT
+      VHJTVHITVHHTVHWGMUHXLXJXNXMWIFXOVLWIXSFWMUBRZXTWIFUMUJUDUMUJDUMUJZXSYHVMX
+      OWIUDXKVAZXRFUDDVNVOVPWIDCUDXRWICXCVAZYJWIDCXRYKAWGVQVRZVSVTWAWIBDXEEFGCW
+      ICXDGXPXHXCWIXDDCXQXRYKXTYLVDWIXACGUBRXBCFGVEUOVFAFYBESYCUFSWPUBRYADUBRVK
+      BXEVHWGQUHWBWCAWGWDZUCCDACUMUJYMACACFGNUKVAUHAYIYMADADXDGOUKVAUHAYMVQWEWF
+      $.
+  $}
+
+  ${
+    $d a b c d x ph $.
+    $d a b c d x F $.
+    $d a b c d x I $.
+    $d a b c d x J $.
+    $d a b c d x P $.
+    $d a b c d x Q $.
+    $d a b c d x R $.
+    knbst.f $e |- ( ph -> F : ( ZZ X. ZZ ) --> RR ) $.
+    knbst.qi $e |- ( ph -> A. a e. ZZ A. b e. ZZ A. c e. ZZ A. d e. ZZ ( ( a <_
+      b /\ b <_ c /\ c <_ d ) -> ( ( a F c ) + ( b F d ) ) <_ ( ( b F c ) + ( a
+      F d ) ) ) ) $.
+    knbst.p $e |- ( ph -> P e. ( I ... ( J - 1 ) ) ) $.
+    knbst.q $e |- ( ph -> Q e. ( I ... J ) ) $.
+    knbst.r $e |- ( ph -> R e. ( ( I + 1 ) ... J ) ) $.
+    knbst.mp $e |- ( ph -> A. x e. ( I ... ( J - 1 ) ) ( ( ( I - 1 ) F ( P - 1
+      ) ) + ( P F ( J - 1 ) ) ) <_ ( ( ( I - 1 ) F ( x - 1 ) ) + ( x F ( J - 1
+      ) ) ) ) $.
+    knbst.mq $e |- ( ph -> A. x e. ( I ... J ) ( ( ( I - 1 ) F ( Q - 1 ) ) + (
+      Q F J ) ) <_ ( ( ( I - 1 ) F ( x - 1 ) ) + ( x F J ) ) ) $.
+    knbst.tq $e |- ( ph -> A. x e. ( I ... J ) ( ( ( ( I - 1 ) F ( x - 1 ) ) +
+      ( x F J ) ) <_ ( ( ( I - 1 ) F ( Q - 1 ) ) + ( Q F J ) ) -> x <_ Q ) ) $.
+    knbst.tr $e |- ( ph -> A. x e. ( ( I + 1 ) ... J ) ( ( ( I F ( x - 1 ) ) +
+      ( x F J ) ) <_ ( ( I F ( R - 1 ) ) + ( R F J ) ) -> x <_ R ) ) $.
+    $( Knuth root bounds for a split cost table satisfying the quadrangle
+       inequality, as in The Art of Computer Programming, Vol. 3, Sec. 6.2.2.
+       The value at two gap indices is the cost of the keys between them.
+       Minimizing the two subtree costs determines the root, since the interval
+       weight is independent of the root. With ties resolved to the right, the
+       optimal root ` Q ` is bracketed by the roots ` P ` and ` R ` obtained by
+       dropping the last and first keys respectively. This is the monotonicity
+       step of the Yao argument, following Nipkow and Somogyi, Optimal Binary
+       Search Trees, Lemma 3. The quadrangle inequality is a hypothesis. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbst $p |- ( ph -> ( P <_ Q /\ Q <_ R ) ) $=
+      ( cle wbr knbstlower knbstupper jca ) ACDUBUCDEUBUCABCDFGHIJKLMNOPRTUDABD
+      EFGHIJKLMNPQSUAUEUF $.
+  $}
+
+  ${
+    $d a b c d x ph $.
+    $d a b c d x F $.
+    $d a b c d x I $.
+    $d a b c d x J $.
+    $d a b c d x P $.
+    $d a b c d x Q $.
+    $d a b c d x R $.
+    $d a b c d x T $.
+    knbstsearch.f $e |- ( ph -> F : ( ZZ X. ZZ ) --> RR ) $.
+    knbstsearch.qi $e |- ( ph -> A. a e. ZZ A. b e. ZZ A. c e. ZZ A. d e. ZZ (
+      ( a <_ b /\ b <_ c /\ c <_ d ) -> ( ( a F c ) + ( b F d ) ) <_ ( ( b F c
+      ) + ( a F d ) ) ) ) $.
+    knbstsearch.p $e |- ( ph -> P e. ( I ... ( J - 1 ) ) ) $.
+    knbstsearch.q $e |- ( ph -> Q e. ( I ... J ) ) $.
+    knbstsearch.r $e |- ( ph -> R e. ( ( I + 1 ) ... J ) ) $.
+    knbstsearch.mp $e |- ( ph -> A. x e. ( I ... ( J - 1 ) ) ( ( ( I - 1 ) F (
+      P - 1 ) ) + ( P F ( J - 1 ) ) ) <_ ( ( ( I - 1 ) F ( x - 1 ) ) + ( x F (
+      J - 1 ) ) ) ) $.
+    knbstsearch.mq $e |- ( ph -> A. x e. ( I ... J ) ( ( ( I - 1 ) F ( Q - 1 )
+      ) + ( Q F J ) ) <_ ( ( ( I - 1 ) F ( x - 1 ) ) + ( x F J ) ) ) $.
+    knbstsearch.tq $e |- ( ph -> A. x e. ( I ... J ) ( ( ( ( I - 1 ) F ( x - 1
+      ) ) + ( x F J ) ) <_ ( ( ( I - 1 ) F ( Q - 1 ) ) + ( Q F J ) ) -> x <_ Q
+      ) ) $.
+    knbstsearch.tr $e |- ( ph -> A. x e. ( ( I + 1 ) ... J ) ( ( ( I F ( x - 1
+      ) ) + ( x F J ) ) <_ ( ( I F ( R - 1 ) ) + ( R F J ) ) -> x <_ R ) ) $.
+    knbstsearch.t $e |- ( ph -> T e. ( P ... R ) ) $.
+    knbstsearch.mt $e |- ( ph -> A. x e. ( P ... R ) ( ( ( I - 1 ) F ( T - 1 )
+      ) + ( T F J ) ) <_ ( ( ( I - 1 ) F ( x - 1 ) ) + ( x F J ) ) ) $.
+    knbstsearch.tt $e |- ( ph -> A. x e. ( P ... R ) ( ( ( ( I - 1 ) F ( x - 1
+      ) ) + ( x F J ) ) <_ ( ( ( I - 1 ) F ( T - 1 ) ) + ( T F J ) ) -> x <_ T
+      ) ) $.
+    $( Correctness of the restricted root search in Knuth, The Art of Computer
+       Programming, Vol. 3, Sec. 6.2.2. The full search picks the greatest
+       minimizing key ` Q ` for the interval. Under the conditions of ~ knbst ,
+       the same rule restricted to the interval between the neighboring roots
+       picks exactly the same key ` T `. See also Nipkow and Somogyi, Optimal
+       Binary Search Trees, Section 5. AI generated: OpenAI Codex. (Contributed
+       by OpenAI Codex, 17-Dec-2026.) $)
+    knbstsearch $p |- ( ph -> T = Q ) $=
+      ( wceq cle wbr wa c1 cmin co caddc cfz elfzelzd knbst simpld simprd elfzd
+      knbstmin wcel cuz cfv wss elfzuz fzss1 elfzuz3 fzss2 sstrd sseld knbsttie
+      syl mpd jca zred letri3d mpbird ) AFDUFFDUGUHZDFUGUHZUIAVRVSAHUJUKULZFUJU
+      KULGULFIGULUMULZVTDUJUKULGULDIGULUMULZUGUHVRABFCEUNULZGVTIDADCEACHIUJUKUL
+      ZPUOAEHUJUMULZIRUOADHIQUOZACDUGUHZDEUGUHZABCDEGHIJKLMNOPQRSTUAUBUPZUQAWGW
+      HWIURUSZUDUTABDHIUNULZGVTIFAFWCVAFWKVAUCAWCWKFAWCHEUNULZWKACHVBVCVAZWCWLV
+      DACHWDUNULVAWMPCHWDVEVLCHEVFVLAIEVBVCVAZWLWKVDAEWEIUNULVAWNREWEIVGVLEHIVH
+      VLVIVJVMZUAVKVMAWBWAUGUHVSABDWKGVTIFWOTUTABFWCGVTIDWJUEVKVMVNAFDAFAFCEUCU
+      OVOADWFVOVPVQ $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Alphabetic trees and the Garsia-Wachs algorithm
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    kngwsplit.d $e |- ( ph -> D e. RR ) $.
+    kngwsplit.m $e |- ( ph -> M e. RR ) $.
+    kngwsplit.n $e |- ( ph -> N e. RR ) $.
+    $( Cost of splitting a leaf at level ` D ` in the Garsia-Wachs argument.
+       Two leaves of weights ` M ` and ` N ` take its place one level lower.
+       Isolate the extra cost of moving the old leaf of weight ` N ` down. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kngwsplit $p |- ( ph -> ( ( D + 1 ) x. ( M + N ) ) = ( ( ( ( D + 1 ) x. M )
+        + ( D x. N ) ) + N ) ) $=
+      ( c1 caddc co cmul recnd 1cnd addcld adddid adddirp1d oveq2d eqtrd mulcld
+      addassd eqtr4d ) ABHIJZCDIJKJZUBCKJZBDKJZDIJZIJZUDUEIJDIJAUCUDUBDKJZIJUGA
+      UBCDABHABELZAMNZACFLZADGLZOAUHUFUDIABDUIULPQRAUDUEDAUBCUJUKSABDUIULSULTUA
+      $.
+  $}
+
+  ${
+    kngwsave.d $e |- ( ph -> D e. ZZ ) $.
+    kngwsave.h $e |- ( ph -> H e. ZZ ) $.
+    kngwsave.l $e |- ( ph -> L e. RR ) $.
+    kngwsave.m $e |- ( ph -> M e. RR ) $.
+    kngwsave.n $e |- ( ph -> N e. RR ) $.
+    kngwsave.u $e |- ( ph -> U e. RR ) $.
+    kngwsave.pos $e |- ( ph -> 0 <_ M ) $.
+    kngwsave.sib $e |- ( ph -> L <_ U ) $.
+    kngwsave.deep $e |- ( ph -> D < H ) $.
+    $( Garsia-Wachs cost bound in Lemma W of Knuth, The Art of Computer
+       Programming, Vol. 3, Sec. 6.2.2. Three consecutive weights are ` L `, `
+       M `, ` N `. Move the middle leaf from level ` H ` to a split of its
+       successor at level ` D `. Its former sibling of total weight ` U ` rises
+       one level. Cancelling unchanged contributions, the new cost plus ` L `
+       is at most the old cost plus ` N `. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kngwsave $p |- ( ph -> ( ( ( D + 1 ) x. ( M + N ) ) + L ) <_ ( ( ( ( H x. M
+        ) + ( D x. N ) ) + U ) + N ) ) $=
+      ( caddc co cmul readdcld c1 cle zred kngwsplit oveq1d 1red remulcld recnd
+      add32d eqtrd clt wbr zltp1led mpbid lemul1ad leadd1dd le2addd eqbrtrd ) A
+      BUAQRZFGQRSRZEQRZUSFSRZBGSRZQRZEQRZGQRZDFSRZVCQRZCQRZGQRUBAVAVDGQRZEQRVFA
+      UTVJEQABFGABHUCZKLUDUEAVDGEAVDAVBVCAUSFABUAVKAUFTZKUGZABGVKLUGZTZUHAGLUHA
+      EJUHUIUJAVEVIGAVDEVOJTAVHCAVGVCADFADIUCZKUGZVNTZMTLAVDEVHCVOJVRMAVBVGVCVM
+      VQVNAUSDFVLVPKNABDUKULUSDUBULPABDHIUMUNUOUPOUQUPUR $.
+  $}
+
+  ${
+    kngwtie.d $e |- ( ph -> D e. ZZ ) $.
+    kngwtie.h $e |- ( ph -> H e. ZZ ) $.
+    kngwtie.l $e |- ( ph -> L e. RR ) $.
+    kngwtie.m $e |- ( ph -> M e. RR ) $.
+    kngwtie.n $e |- ( ph -> N e. RR ) $.
+    kngwtie.u $e |- ( ph -> U e. RR ) $.
+    kngwtie.pos $e |- ( ph -> 0 <_ M ) $.
+    kngwtie.sib $e |- ( ph -> L <_ U ) $.
+    kngwtie.deep $e |- ( ph -> D < H ) $.
+    kngwtie.opt $e |- ( ph -> ( ( ( H x. M ) + ( D x. N ) ) + U ) <_ ( ( D + 1
+      ) x. ( M + N ) ) ) $.
+    kngwtie.tie $e |- ( ph -> L = N ) $.
+    $( Tie case of the Garsia-Wachs cost argument. If the two outer weights are
+       equal, deletion and splitting preserve optimal cost whenever the old
+       cost was minimal against this move. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kngwtie $p |- ( ph -> ( ( ( H x. M ) + ( D x. N ) ) + U ) = ( ( D + 1 ) x.
+        ( M + N ) ) ) $=
+      ( co caddc cmul c1 wceq cle wbr wa oveq2d kngwsave eqbrtrrd zred readdcld
+      1red remulcld leadd1d mpbird jca letri3d ) ADFUASZBGUASZTSZCTSZBUBTSZFGTS
+      ZUASZUCVAVDUDUEZVDVAUDUEZUFAVEVFQAVFVDGTSZVAGTSZUDUEAVDETSVGVHUDAEGVDTRUG
+      ABCDEFGHIJKLMNOPUHUIAVDVAGAVBVCABUBABHUJZAULUKAFGKLUKUMZAUTCAURUSADFADIUJ
+      KUMABGVILUMUKMUKZLUNUOUPAVAVDVKVJUQUO $.
+  $}
+
+  ${
+    kngwlevel.d $e |- ( ph -> D e. ZZ ) $.
+    kngwlevel.h $e |- ( ph -> H e. ZZ ) $.
+    kngwlevel.l $e |- ( ph -> L e. RR ) $.
+    kngwlevel.m $e |- ( ph -> M e. RR ) $.
+    kngwlevel.n $e |- ( ph -> N e. RR ) $.
+    kngwlevel.u $e |- ( ph -> U e. RR ) $.
+    kngwlevel.pos $e |- ( ph -> 0 <_ M ) $.
+    kngwlevel.sib $e |- ( ph -> L <_ U ) $.
+    kngwlevel.opt $e |- ( ( ph /\ D < H ) -> ( ( ( H x. M ) + ( D x. N ) ) + U
+      ) <_ ( ( D + 1 ) x. ( M + N ) ) ) $.
+    kngwlevel.gt $e |- ( ph -> N < L ) $.
+    $( The strict case of the numerical implication in Knuth's Lemma W for
+       Garsia-Wachs. Local optimality against the delete-and-split move when `
+       D < H ` forces the level order ` H <_ D ` whenever the left outer weight
+       exceeds the right one. As in ~ kngwsave , the geometric premise is that
+       the promoted sibling carries at least weight ` L `. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kngwlevel $p |- ( ph -> H <_ D ) $=
+      ( co wcel adantr zred clt wbr cle wn ltnled mpbid wa c1 caddc cr readdcld
+      cmul 1red remulcld cz cc0 simpr kngwsave leadd1dd letrd leadd2d mpbird ex
+      mtod nltled ) ADBADIUAZABHUAZABDUBUCZEGUDUCZAGEUBUCVJUEQAGELJUFUGAVIVJAVI
+      UHZVJBUIUJRZFGUJRZUMRZEUJRZVNGUJRZUDUCVKVODFUMRZBGUMRZUJRZCUJRZGUJRVPVKVN
+      EAVNUKSVIAVLVMABUIVHAUNULAFGKLULUOTZAEUKSVIJTZULVKVTGAVTUKSVIAVSCAVQVRADF
+      VGKUOABGVHLUOULMULTZAGUKSVILTZULVKVNGWAWDULVKBCDEFGABUPSVIHTADUPSVIITWBAF
+      UKSVIKTWDACUKSVIMTAUQFUDUCVINTAECUDUCVIOTAVIURUSVKVTVNGWCWAWDPUTVAVKEGVNW
+      BWDWAVBVCVDVEVF $.
+  $}
+
+  ${
+    kngwpair.d $e |- ( ph -> D e. ZZ ) $.
+    kngwpair.h $e |- ( ph -> H e. ZZ ) $.
+    kngwpair.l $e |- ( ph -> L e. RR ) $.
+    kngwpair.m $e |- ( ph -> M e. RR ) $.
+    kngwpair.n $e |- ( ph -> N e. RR ) $.
+    kngwpair.u $e |- ( ph -> U e. RR ) $.
+    kngwpair.pos $e |- ( ph -> 0 <_ M ) $.
+    kngwpair.sib $e |- ( ph -> L <_ U ) $.
+    kngwpair.r $e |- ( ph -> R e. RR ) $.
+    kngwpair.v $e |- ( ph -> V e. RR ) $.
+    kngwpair.rpos $e |- ( ph -> 0 <_ N ) $.
+    kngwpair.rsib $e |- ( ph -> R <_ V ) $.
+    kngwpair.left $e |- ( ph -> ( M + N ) < ( L + M ) ) $.
+    kngwpair.right $e |- ( ph -> ( M + N ) < ( N + R ) ) $.
+    kngwpair.opt $e |- ( ( ph /\ D < H ) -> ( ( ( H x. M ) + ( D x. N ) ) + U )
+      <_ ( ( D + 1 ) x. ( M + N ) ) ) $.
+    kngwpair.ropt $e |- ( ( ph /\ H < D ) -> ( ( ( D x. N ) + ( H x. M ) ) + V
+      ) <_ ( ( H + 1 ) x. ( N + M ) ) ) $.
+    $( Strict interior case of the equal-level conclusion used in Lemma X of
+       Knuth, The Art of Computer Programming, Vol. 3, Sec. 6.2.2. For
+       consecutive leaf weights ` L `, ` M `, ` N `, ` R `, let the middle pair
+       be strictly lighter than both adjacent pairs. Local optimality under the
+       two reflected moves of ~ kngwlevel forces the two middle levels to
+       agree. The respective promoted subtrees have weights ` U ` and ` V `. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kngwpair $p |- ( ph -> H = D ) $=
+      ( wceq cle wbr wa caddc co recnd addcomd breqtrd ltadd2d mpbird kngwlevel
+      clt eqbrtrrd jca zred letri3d ) AEBUFEBUGUHZBEUGUHZUIAVCVDABDEFGHJKLMNOPQ
+      UDAHFURUHGHUJUKZGFUJUKZURUHAVEFGUJUKVFURUBAFGAFLULAGMULZUMUNAHFGNLMUOUPUQ
+      AEIBCHGKJRNMSTUAUEAGCURUHHGUJUKZHCUJUKZURUHAVEVHVIURAGHVGAHNULUMUCUSAGCHM
+      RNUOUPUQUTAEBAEKVAABJVAVBUP $.
+  $}
+
+  ${
+    kngwthree.a $e |- ( ph -> A e. RR ) $.
+    kngwthree.b $e |- ( ph -> B e. RR ) $.
+    kngwthree.c $e |- ( ph -> C e. RR ) $.
+    $( Three ordered leaves in the Garsia-Wachs algorithm, Knuth, The Art of
+       Computer Programming, Vol. 3, Sec. 6.2.2. Compare the weighted path
+       lengths of the two possible full trees. Grouping the first two leaves is
+       optimal exactly when they are a lightest adjacent pair. The shared
+       contribution is the sum of all three weights. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kngwthree $p |- ( ph -> ( ( ( 2 x. ( A + B ) ) + C ) <_ ( A + ( 2 x. ( B +
+        C ) ) ) <-> ( A + B ) <_ ( B + C ) ) ) $=
+      ( c2 caddc co cle wbr readdcld recnd 2timesd oveq1d add32d addassd eqtr4d
+      cmul eqtrd oveq2d breq12d leadd2d bitr4d ) AHBCIJZTJZDIJZBHCDIJZTJZIJZKLU
+      FDIJZUFIJZULUIIJZKLUFUIKLAUHUMUKUNKAUHUFUFIJZDIJUMAUGUODIAUFAUFABCEFMZNZO
+      PAUFUFDUQUQADGNZQUAAUKBUIIJZUIIJZUNAUKBUIUIIJZIJUTAUJVABIAUIAUIACDFGMZNZO
+      UBABUIUIABENZVCVCRSAULUSUIIABCDVDACFNURRPSUCAUFUIULUPVBAUFDUPGMUDUE $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Volume 4A. Combinatorial algorithms
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Binary decision diagrams
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $( The low cofactor of a binary decision node. Each child is the set of
+       suffix assignments it accepts. Tagging these suffixes by the next bit
+       constructs the truth set of the parent (Knuth, TAOCP, Vol. 4A, Section
+       7.1.4). AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knbddlo $p |- ( ( ( { 0 } X. A ) u. ( { 1 } X. B ) ) " { 0 } ) = A $=
+      ( cc0 csn cxp c1 cun cima c0 imaundir wcel wceq c0ex snid xpimasn cin cif
+      ax-mp xpima wne ax1ne0 disjsn2 iftruei eqtri uneq12i un0 3eqtri ) CDZAEZF
+      DZBEZGUHHUIUHHZUKUHHZGAIGAUIUKUHJULAUMICUHKULALCMNUHACORUMUJUHPILZIBQIUJB
+      UHSUNIBFCTUNUAFCUBRUCUDUEAUFUG $.
+  $}
+
+  ${
+    $( The high cofactor of a binary decision node. Each child is the set of
+       suffix assignments it accepts. Tagging these suffixes by the next bit
+       constructs the truth set of the parent (Knuth, TAOCP, Vol. 4A, Section
+       7.1.4). AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knbddhi $p |- ( ( ( { 0 } X. A ) u. ( { 1 } X. B ) ) " { 1 } ) = B $=
+      ( cc0 csn cxp c1 cun cima c0 imaundir cin wceq cif xpima wne 0ne1 disjsn2
+      ax-mp iftruei eqtri wcel 1ex snid xpimasn uneq12i 0un 3eqtri ) CDZAEZFDZB
+      EZGUJHUIUJHZUKUJHZGIBGBUIUKUJJULIUMBULUHUJKILZIAMIUHAUJNUNIACFOUNPCFQRSTF
+      UJUAUMBLFUBUCUJBFUDRUEBUFUG $.
+  $}
+
+  ${
+    $( A binary decision on a fixed variable has a unique ordered pair of
+       cofactors. This is the local canonicity step for ordered decision
+       diagrams in Knuth, TAOCP, Vol. 4A, Section 7.1.4. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbddnode $p |- ( ( ( { 0 } X. A ) u. ( { 1 } X. B ) ) = ( ( { 0 } X. C )
+        u. ( { 1 } X. D ) ) <-> ( A = C /\ B = D ) ) $=
+      ( cc0 csn cxp c1 wceq wa cima knbddlo imaeq1 eqtr3id eqtrdi knbddhi simpl
+      cun jca xpeq2d simpr uneq12d impbii ) EFZAGZHFZBGZRZUDCGZUFDGZRZIZACIZBDI
+      ZJZULUMUNULAUKUDKZCULAUHUDKUPABLUHUKUDMNCDLOULBUKUFKZDULBUHUFKUQABPUHUKUF
+      MNCDPOSUOUEUIUGUJUOACUDUMUNQTUOBDUFUMUNUATUBUC $.
+  $}
+
+  ${
+    $( Lifting a truth set through one untested bit gives the same result as a
+       decision with two identical successors. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbddskip $p |- ( { 0 , 1 } X. C ) = ( ( { 0 } X. C ) u. ( { 1 } X. C ) )
+        $=
+      ( cc0 c1 cpr cxp csn cun df-pr xpeq1i xpundir eqtri ) BCDZAEBFZCFZGZAEMAE
+      NAEGLOABCHIMNAJK $.
+  $}
+
+  ${
+    $( The redundant-test rule for a reduced binary decision diagram. A node
+       can be replaced by a given child truth set independent of the bit
+       exactly when both cofactors equal that set (Knuth, TAOCP, Vol. 4A,
+       Section 7.1.4). AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knbddred $p |- ( ( ( { 0 } X. A ) u. ( { 1 } X. B ) ) = ( { 0 , 1 } X. C )
+        <-> ( A = C /\ B = C ) ) $=
+      ( cc0 csn cxp c1 cun cpr wceq wa knbddskip eqeq2i knbddnode bitri ) DEZAF
+      GEZBFHZDGICFZJRPCFQCFHZJACJBCJKSTRCLMABCCNO $.
+  $}
+
+  ${
+    $( Shannon expansion as a relation. Any truth set of pairs of a bit and a
+       suffix is reconstructed by taking the two cofactors and tagging them
+       with their bits. No assumption on the suffix encoding is needed. AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbddexp $p |- ( R C_ ( { 0 , 1 } X. _V ) -> R = ( ( { 0 } X. ( R " { 0 } )
+        ) u. ( { 1 } X. ( R " { 1 } ) ) ) ) $=
+      ( cc0 c1 cpr cvv cxp wss cres csn cima cun wrel cdm wceq relxp relss dmss
+      mpi dmxpss ressn sstrdi relssres syl2anc reseq2i resundi uneq12i eqtr3di
+      df-pr 3eqtri ) ABCDZEFZGZAUJHZABIZAUNJFZCIZAUPJFZKZULALZAMZUJGUMANULUKLUS
+      UJEOAUKPRULUTUKMUJAUKQUJESUAAUJUBUCUMAUNUPKZHAUNHZAUPHZKURUJVAABCUHUDAUNU
+      PUEVBUOVCUQABTACTUFUIUG $.
+  $}
+
+  ${
+    $( Uniqueness of the Shannon expansion. Its two successor truth sets must
+       be the low and high cofactors, respectively. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbdduniq $p |- ( R C_ ( { 0 , 1 } X. _V ) -> ( R = ( ( { 0 } X. A ) u. ( {
+        1 } X. B ) ) <-> ( ( R " { 0 } ) = A /\ ( R " { 1 } ) = B ) ) ) $=
+      ( cc0 c1 cpr cvv cxp wss csn cun wceq wa knbddexp eqeq1d knbddnode bitrdi
+      cima ) CDEFGHIZCDJZAHEJZBHKZLTCTRZHUACUARZHKZUBLUCALUDBLMSCUEUBCNOUCUDABP
+      Q $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d x y F $.
+    $d x y D $.
+    $d x y G $.
+    $d x y A $.
+    knbddstep.map $e |- ( ph -> G : A --> _V ) $.
+    knbddstep.lo $e |- ( ( ph /\ ( x e. A /\ y e. A ) ) -> ( ( L ` x ) e. D /\
+      ( L ` y ) e. D ) ) $.
+    knbddstep.hi $e |- ( ( ph /\ ( x e. A /\ y e. A ) ) -> ( ( R ` x ) e. D /\
+      ( R ` y ) e. D ) ) $.
+    knbddstep.key $e |- ( ( ph /\ ( x e. A /\ y e. A ) ) -> ( ( ( L ` x ) = ( L
+      ` y ) /\ ( R ` x ) = ( R ` y ) ) -> x = y ) ) $.
+    knbddstep.x $e |- ( ( ph /\ ( x e. A /\ y e. A ) ) -> ( G ` x ) = ( ( { 0 }
+      X. ( F ` ( L ` x ) ) ) u. ( { 1 } X. ( F ` ( R ` x ) ) ) ) ) $.
+    knbddstep.y $e |- ( ( ph /\ ( x e. A /\ y e. A ) ) -> ( G ` y ) = ( ( { 0 }
+      X. ( F ` ( L ` y ) ) ) u. ( { 1 } X. ( F ` ( R ` y ) ) ) ) ) $.
+    $( Canonicity at one more variable. Each parent in ` A ` has a low and a
+       high successor in ` D `. Sharing by successor pair means that equal
+       pairs give the same parent. If distinct successors have different truth
+       sets under ` F `, then distinct parents have different truth sets under
+       ` G `. The proof recovers the two child truth sets before using the
+       sharing hypothesis. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knbddstep $p |- ( ( ph /\ F : D -1-1-> _V ) -> G : A -1-1-> _V ) $=
+      ( cvv wa cfv wceq wcel wf1 wf cv wi adantr cc0 csn cxp c1 adantlr eqeq12d
+      wral cun knbddnode simplr f1fveq syl2anc anbi12d bitrid sylbid ralrimivva
+      wb bitrd jca dff13 sylibr ) AEPGUAZQZDPHUBZBUCZHRZCUCZHRZSZVJVLSZUDZCDULB
+      DULZQDPHUAVHVIVQAVIVGJUEVHVPBCDDVHVJDTVLDTQZQZVNVJIRZVLIRZSZVJFRZVLFRZSZQ
+      ZVOVSVNUFUGZVTGRZUHUIUGZWCGRZUHUMZWGWAGRZUHWIWDGRZUHUMZSZWFVSVKWKVMWNAVRV
+      KWKSVGNUJAVRVMWNSVGOUJUKWOWHWLSZWJWMSZQVSWFWHWJWLWMUNVSWPWBWQWEVSVGVTETWA
+      ETQZWPWBVBAVGVRUOZAVRWRVGKUJEPVTWAGUPUQVSVGWCETWDETQZWQWEVBWSAVRWTVGLUJEP
+      WCWDGUPUQURUSVCAVRWFVOUDVGMUJUTVAVDBCDPHVEVF $.
+  $}
+
+  ${
+    $d i k x y ph $.
+    $d i k x y F $.
+    $d i k x y D $.
+    $d i k x y N $.
+    knbddcan.n $e |- ( ph -> N e. NN0 ) $.
+    knbddcan.base $e |- ( ph -> ( F ` 0 ) : ( D ` 0 ) -1-1-> _V ) $.
+    knbddcan.map $e |- ( ( ph /\ ( k e. ZZ /\ 0 <_ k /\ k < N ) ) -> ( F ` ( k
+      + 1 ) ) : ( D ` ( k + 1 ) ) --> _V ) $.
+    knbddcan.lo $e |- ( ( ( ph /\ ( k e. ZZ /\ 0 <_ k /\ k < N ) ) /\ ( x e. (
+      D ` ( k + 1 ) ) /\ y e. ( D ` ( k + 1 ) ) ) ) -> ( ( ( L ` k ) ` x ) e. (
+      D ` k ) /\ ( ( L ` k ) ` y ) e. ( D ` k ) ) ) $.
+    knbddcan.hi $e |- ( ( ( ph /\ ( k e. ZZ /\ 0 <_ k /\ k < N ) ) /\ ( x e. (
+      D ` ( k + 1 ) ) /\ y e. ( D ` ( k + 1 ) ) ) ) -> ( ( ( R ` k ) ` x ) e. (
+      D ` k ) /\ ( ( R ` k ) ` y ) e. ( D ` k ) ) ) $.
+    knbddcan.key $e |- ( ( ( ph /\ ( k e. ZZ /\ 0 <_ k /\ k < N ) ) /\ ( x e. (
+      D ` ( k + 1 ) ) /\ y e. ( D ` ( k + 1 ) ) ) ) -> ( ( ( ( L ` k ) ` x ) =
+      ( ( L ` k ) ` y ) /\ ( ( R ` k ) ` x ) = ( ( R ` k ) ` y ) ) -> x = y ) )
+      $.
+    knbddcan.x $e |- ( ( ( ph /\ ( k e. ZZ /\ 0 <_ k /\ k < N ) ) /\ ( x e. ( D
+      ` ( k + 1 ) ) /\ y e. ( D ` ( k + 1 ) ) ) ) -> ( ( F ` ( k + 1 ) ) ` x )
+      = ( ( { 0 } X. ( ( F ` k ) ` ( ( L ` k ) ` x ) ) ) u. ( { 1 } X. ( ( F `
+      k ) ` ( ( R ` k ) ` x ) ) ) ) ) $.
+    knbddcan.y $e |- ( ( ( ph /\ ( k e. ZZ /\ 0 <_ k /\ k < N ) ) /\ ( x e. ( D
+      ` ( k + 1 ) ) /\ y e. ( D ` ( k + 1 ) ) ) ) -> ( ( F ` ( k + 1 ) ) ` y )
+      = ( ( { 0 } X. ( ( F ` k ) ` ( ( L ` k ) ` y ) ) ) u. ( { 1 } X. ( ( F `
+      k ) ` ( ( R ` k ) ` y ) ) ) ) ) $.
+    $( Canonicity of shared ordered binary decision diagrams in the layered
+       model (Knuth, TAOCP, Vol. 4A, Section 7.1.4). At depth ` k ` from the
+       terminals, ` ( D `` k ) ` is the set of vertex identifiers and ` ( F ``
+       k ) ` assigns their truth sets. The two successor maps for the next
+       level are indexed by ` k `. Suppose terminal meanings are distinct,
+       every vertex is keyed by its ordered pair of successors, and evaluation
+       uses the indicated bit at each level. Then equal Boolean functions have
+       identical identifiers at every finite depth. Skipped tests may be
+       represented by identical successors, by ~ knbddskip . This concerns one
+       shared table, with a fixed variable order. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knbddcan $p |- ( ph -> ( F ` N ) : ( D ` N ) -1-1-> _V ) $=
+      ( cc0 cfv cvv vi cz wcel cle wbr w3a wf1 nn0zd nn0ge0d nn0red leidd cv c1
+      3jca caddc co wceq fveq2 eqidd f1eq123d clt wa knbddstep 3impa 0zd fzindd
+      mpdan ) AIUBUCZRIUDUEZIIUDUEZUFIDSZTIGSZUGZAVHVIVJAIJUHZAIJUIZAIAIJUJUKUN
+      AUAULZDSZTVPGSZUGRDSZTRGSZUGFULZDSZTWAGSZUGZWAUMUOUPZDSZTWEGSZUGZVMUAFIRI
+      VPRUQZVQVSTTVRVTVPRGURVPRDURWITUSUTVPWAUQZVQWBTTVRWCVPWAGURVPWADURWJTUSUT
+      VPWEUQZVQWFTTVRWGVPWEGURVPWEDURWKTUSUTVPIUQZVQVKTTVRVLVPIGURVPIDURWLTUSUT
+      KAWAUBUCRWAUDUEWAIVAUEUFZWDWHAWMVBBCWFWBWAESWCWGWAHSLMNOPQVCVDAVEVNVOVFVG
+      $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Volume 4B. Combinatorial algorithms
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Dancing links
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $( Dancing links, saved pointer. Writing the pointer stored at ` X ` to
+       location ` Y ` leaves it readable at ` X ` even when the two locations
+       coincide. See Knuth, Dancing Links (2000), equation (1). AI generated:
+       OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kndlxsave $p |- ( ( F e. V /\ Y e. W ) -> ( ( F sSet <. Y , ( F ` X ) >. )
+        ` X ) = ( F ` X ) ) $=
+      ( wcel wa cfv cop csts co wceq cif cvv simpl simpr fvexd fvsetsif syl3anc
+      ifid eqtrdi ) ABFZECFZGZDAEDAHZIJKHZDELZUEUEMZUEUDUBUCUENFUFUHLUBUCOUBUCP
+      UDDAQCABNEUEDRSUGUETUA $.
+  $}
+
+  ${
+    kndlxput.f $e |- ( ph -> F : A --> A ) $.
+    kndlxput.a $e |- ( ph -> A e. V ) $.
+    kndlxput.x $e |- ( ph -> X e. A ) $.
+    kndlxput.y $e |- ( ph -> Y e. A ) $.
+    $( Overwrite a link and write ` X ` back. This restores the whole table
+       exactly when the link originally pointed to ` X `. The intermediate
+       value ` B ` drops out by ~ setsabs . AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kndlxput $p |- ( ph -> ( ( ( F sSet <. Y , B >. ) sSet <. Y , X >. ) = F
+        <-> X = ( F ` Y ) ) ) $=
+      ( cop csts co wceq cfv cvv wcel fexd syl2anc setsabs eqeq1d cdm w3a ffund
+      wfun wb ffnd fndmd eleqtrrd 3jca setsfvidb bitrd ) ADGCLMNGFLZMNZDODUNMNZ
+      DOZFGDPOZAUOUPDADQRZFBRZUOUPOABBEDHISZJGCFDQBUATUBAUSDUFZGDUCZRZUDUTUQURU
+      GAUSVBVDVAABBDHUEAGBVCKABDABBDHUHUIUJUKJDQBGFULTUM $.
+  $}
+
+  ${
+    kndlxdel.d $e |- D = ( L sSet <. ( R ` X ) , ( L ` X ) >. ) $.
+    kndlxdel.e $e |- E = ( R sSet <. ( L ` X ) , ( R ` X ) >. ) $.
+    $( Dancing links, bypassing a node. With ` L ` and ` R ` the original left
+       and right tables, the two writes give tables ` D ` and ` E ` that link
+       the neighbors directly. Knuth, Dancing Links (2000), equation (1). AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kndlxdel $p |- ( ( ( A e. V /\ X e. A ) /\ ( L : A --> A /\ R : A --> A ) )
+        -> ( ( D ` ( R ` X ) ) = ( L ` X ) /\ ( E ` ( L ` X ) ) = ( R ` X ) ) )
+        $=
+      ( wcel wa wf cfv wceq cop csts co fveq1i cvv fexd simprl simpll ffvelcdmd
+      simprr simplr fvsetsid syl3anc eqtrid jca ) AFJZGAJZKZAAELZAACLZKZKZGCMZB
+      MZGEMZNUSDMZUQNUPURUQEUQUSOPQZMZUSUQBVAHRUPESJUQAJZUSAJZVBUSNUPAAFEULUMUN
+      UAZUJUKUOUBZTUPAAGCULUMUNUDZUJUKUOUEZUCZUPAAGEVEVHUCZAESAUQUSUFUGUHUPUTUS
+      CUSUQOPQZMZUQUSDVKIRUPCSJVDVCVLUQNUPAAFCVGVFTVJVIACSAUSUQUFUGUHUI $.
+  $}
+
+  ${
+    kndlx.d $e |- D = ( L sSet <. ( R ` X ) , ( L ` X ) >. ) $.
+    kndlx.e $e |- E = ( R sSet <. ( L ` X ) , ( R ` X ) >. ) $.
+    $( Knuth's dancing links, TAOCP Vol. 4B, Section 7.2.2.1. Deleting ` X `
+       and then reinserting it using only the pointers still stored at ` X ` in
+       the modified tables restores both entire tables if and only if both
+       neighbors originally linked back to ` X `. See Knuth, Dancing Links
+       (2000), equations (1) and (2). AI generated: OpenAI Codex. (Contributed
+       by OpenAI Codex, 17-Dec-2026.) $)
+    kndlx $p |- ( ( ( A e. V /\ X e. A ) /\ ( L : A --> A /\ R : A --> A ) ) ->
+        ( ( ( D sSet <. ( E ` X ) , X >. ) = L /\ ( E sSet <. ( D ` X ) , X >.
+        ) = R ) <-> ( X = ( L ` ( R ` X ) ) /\ X = ( R ` ( L ` X ) ) ) ) ) $=
+      ( wcel wa wf cfv cop csts co wceq a1i fveq1i cvv fexd ffvelcdmd kndlxsave
+      simprr simpll simprl simplr syl2anc eqtrid opeq1d oveq12d eqeq1d kndlxput
+      bitrd anbi12d ) AFJZGAJZKZAAELZAACLZKZKZBGDMZGNZOPZEQZGGCMZEMQZDGBMZGNZOP
+      ZCQZGGEMZCMQZVBVFEVGVMNOPZVGGNZOPZEQVHVBVEVQEVBBVOVDVPOBVOQVBHRVBVCVGGVBV
+      CGCVMVGNOPZMZVGGDVRISVBCTJVMAJVSVGQVBAAFCURUSUTUDZUPUQVAUEZUAVBAAGEURUSUT
+      UFZUPUQVAUGZUBZCTAGVMUCUHUIUJUKULVBAVMEFGVGWBWAWCVBAAGCVTWCUBZUMUNVBVLVRV
+      MGNZOPZCQVNVBVKWGCVBDVRVJWFODVRQVBIRVBVIVMGVBVIGVOMZVMGBVOHSVBETJVGAJWHVM
+      QVBAAFEWBWAUAWEETAGVGUCUHUIUJUKULVBAVGCFGVMVTWAWCWDUMUNUO $.
+  $}
+
+  ${
+    $( Dancing links for a permutation. Start with successor table ` R ` and
+       its inverse as predecessor table. For any node, the two bypass writes
+       followed by the two insertion writes recover the original tables. The
+       inverse equations discharge the local condition in ~ kndlx . AI
+       generated: OpenAI Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    kndlxf1o $p |- ( ( A e. V /\ X e. A /\ R : A -1-1-onto-> A ) -> ( ( ( `' R
+        sSet <. ( R ` X ) , ( `' R ` X ) >. ) sSet <. ( ( R sSet <. ( `' R ` X
+        ) , ( R ` X ) >. ) ` X ) , X >. ) = `' R /\ ( ( R sSet <. ( `' R ` X )
+        , ( R ` X ) >. ) sSet <. ( ( `' R sSet <. ( R ` X ) , ( `' R ` X ) >. )
+        ` X ) , X >. ) = R ) ) $=
+      ( wcel wf1o w3a cfv cop csts co wceq wa syl2anc eqcomd jca f1of syl eqid
+      wf ccnv simp3 simp2 f1ocnvfv1 f1ocnvfv2 3simpa f1ocnv 3syl kndlx mpbird
+      wb ) ACEZDAEZAABFZGZBUAZDBHZDUPHZIJKZDBURUQIJKZHDIJKUPLUTDUSHDIJKBLMZDUQU
+      PHZLZDURBHZLZMZUOVCVEUOVBDUOUNUMVBDLULUMUNUBZULUMUNUCZAADBUDNOUOVDDUOUNUM
+      VDDLVGVHAADBUENOPUOULUMMZAAUPTZAABTZMZMVAVFUKUOVIVLULUMUNUFUOVJVKUOUNAAUP
+      FVJVGAABUGAAUPQUHUOUNVKVGAABQRPPAUSBUTUPCDUSSUTSUIRUJ $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Resolution and reverse unit propagation
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $( Soundness of binary resolution in Knuth, The Art of Computer
+       Programming, Vol. 4B, Sec. 7.2.2.2. Represent a clause by the
+       assignments satisfying it. Every model in ` F ` outside ` A ` must
+       satisfy the pivot ` P ` by the first parent clause. Such a model cannot
+       satisfy its negation in the assignment space ` V `, so the second parent
+       forces ` B `. AI generated: OpenAI Codex. (Contributed by OpenAI Codex,
+       17-Dec-2026.) $)
+    knsatres $p |- ( ( F C_ ( A u. P ) /\ F C_ ( ( V \ P ) u. B ) ) -> F C_ ( A
+        u. B ) ) $=
+      ( cun wss cdif wa simpr ssdifssd cin c0 wceq simpl ssundif sylib disjdifg
+      wb disjssun 3syl mpbid sylibr ) DACFGZDECHZBFZGZIZDAHZBGZDABFGUHUIUFGZUJU
+      HDUFAUDUGJKUHUICGZUIUELMNUKUJSUHUDULUDUGODACPQUICERUIUEBTUAUBDABPUC $.
+  $}
+
+  ${
+    knsatlearn.a $e |- ( ph -> ( A u. P ) e. D ) $.
+    knsatlearn.b $e |- ( ph -> ( ( V \ P ) u. B ) e. D ) $.
+    $( Learning a resolvent preserves exactly the models of the clause database
+       ` D `. Its members are truth sets, so their intersection is the set of
+       simultaneous solutions. See ~ knsatres . AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knsatlearn $p |- ( ph -> |^| ( D u. { ( A u. B ) } ) = |^| D ) $=
+      ( cun csn cint cin cvv wcel wceq wss a1i ssexd syl intss1 intsng knsatres
+      intun ssun1 cdif ssun2 unexd ineq2d eqtrid syl2anc dfss2 sylib eqtrd ) AD
+      BCIZJZIKZDKZUNLZUQAUPUQUOKZLURDUOUCAUSUNUQAUNMNUSUNOABCMMABBEIZDGBUTPABEU
+      DQRACFEUEZCIZDHCVBPACVAUFQRUGUNMUASUHUIAUQUNPZURUQOAUQUTPZUQVBPZVCAUTDNVD
+      GUTDTSAVBDNVEHVBDTSBCEUQFUBUJUQUNUKULUM $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d x y N $.
+    $d x y F $.
+    knsattrace.n $e |- ( ph -> N e. NN0 ) $.
+    knsattrace.a $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( ( A ` y
+      ) u. ( P ` y ) ) e. ( F ` y ) ) $.
+    knsattrace.b $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( ( V \ (
+      P ` y ) ) u. ( B ` y ) ) e. ( F ` y ) ) $.
+    knsattrace.add $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( F ` (
+      y + 1 ) ) = ( ( F ` y ) u. { ( ( A ` y ) u. ( B ` y ) ) } ) ) $.
+    $( A finite resolution trace preserves the initial models. The value ` ( F
+       `` y ) ` is the database after ` y ` additions. At each index below ` N
+       `, the two parent clauses must be present. Their remainders and the
+       pivot may depend on the index. Apply ~ knsatlearn at each step and
+       induct on the trace length. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knsattrace $p |- ( ph -> |^| ( F ` N ) = |^| ( F ` 0 ) ) $=
+      ( cc0 wbr cfv cint wceq fveq2 inteqd eqeq1d vx wcel cle w3a nn0zd nn0ge0d
+      cz nn0red leidd 3jca cv c1 caddc co eqidd clt wa cun csn knsatlearn eqtrd
+      3adant3 simp3 0zd fzindd mpdan ) AGUGUBZMGUCNZGGUCNZUDGFOZPZMFOZPZQZAVGVH
+      VIAGIUEZAGIUFZAGAGIUHUIUJAUAUKZFOZPZVMQVMVMQBUKZFOZPZVMQZVTULUMUNZFOZPZVM
+      QVNUABGMGVQMQZVSVMVMWGVRVLVQMFRSTVQVTQZVSWBVMWHVRWAVQVTFRSTVQWDQZVSWFVMWI
+      VRWEVQWDFRSTVQGQZVSVKVMWJVRVJVQGFRSTAVMUOAVTUGUBMVTUCNVTGUPNUDZWCUDWFWBVM
+      AWKWFWBQWCAWKUQZWFWAVTCOZVTDOZURUSURZPWBWLWEWOLSWLWMWNWAVTEOHJKUTVAVBAWKW
+      CVCVAAVDVOVPVEVF $.
+  $}
+
+  ${
+    $d y ph $.
+    $d y F $.
+    $d y N $.
+    knsatref.n $e |- ( ph -> N e. NN0 ) $.
+    knsatref.a $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( ( A ` y )
+      u. ( P ` y ) ) e. ( F ` y ) ) $.
+    knsatref.b $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( ( V \ ( P
+      ` y ) ) u. ( B ` y ) ) e. ( F ` y ) ) $.
+    knsatref.add $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( F ` ( y
+      + 1 ) ) = ( ( F ` y ) u. { ( ( A ` y ) u. ( B ` y ) ) } ) ) $.
+    knsatref.end $e |- ( ph -> (/) e. ( F ` N ) ) $.
+    $( Resolution refutation certificate, Knuth, The Art of Computer
+       Programming, Vol. 4B, Sec. 7.2.2.2. If the last database of a finite
+       trace contains the empty clause, the initial clauses have no common
+       satisfying assignment. The hypotheses check each resolution step,
+       independently of how the solver chose its pivots. AI generated: OpenAI
+       Codex. (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knsatref $p |- ( ph -> |^| ( F ` 0 ) = (/) ) $=
+      ( cfv cint cc0 c0 knsattrace wcel wceq int0el syl eqtr3d ) AGFNZOZPFNOQAB
+      CDEFGHIJKLRAQUDSUEQTMUDUAUBUC $.
+  $}
+
+  ${
+    knsatrustep.m $e |- ( ph -> H C_ |^| D ) $.
+    knsatrustep.t $e |- ( ph -> H C_ T ) $.
+    knsatrustep.c $e |- ( ph -> ( A u. P ) e. D ) $.
+    knsatrustep.a $e |- ( ph -> ( T i^i A ) = (/) ) $.
+    $( Unit propagation in a clause database, Knuth, The Art of Computer
+       Programming, Vol. 4B, Sec. 7.2.2.2. Each model in ` H ` is still
+       possible under the current trail ` T `. If the trail rules out the
+       remainder ` A ` of a clause, forcing its remaining literal ` P ` keeps
+       every such model. AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knsatrustep $p |- ( ph -> H C_ ( T i^i P ) ) $=
+      ( cun wss cint wcel intss1 syl sstrd cin c0 wceq wb ssdisj disjssun mpbid
+      syl2anc ssind ) AFEDHAFBDKZLZFDLZAFCMZUGGAUGCNUJUGLIUGCOPQAFBRSTZUHUIUAAF
+      ELEBRSTUKHJFEBUBUEFBDUCPUDUF $.
+  $}
+
+  ${
+    $d x y ph $.
+    $d x y N $.
+    $d x y V $.
+    $d x y D $.
+    $d x y C $.
+    $d x y T $.
+    knsatrup.n $e |- ( ph -> N e. NN0 ) $.
+    knsatrup.start $e |- ( ph -> ( T ` 0 ) = ( V \ C ) ) $.
+    knsatrup.cl $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( ( A ` y )
+      u. ( P ` y ) ) e. D ) $.
+    knsatrup.no $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( ( T ` y )
+      i^i ( A ` y ) ) = (/) ) $.
+    knsatrup.force $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( T ` (
+      y + 1 ) ) = ( ( T ` y ) i^i ( P ` y ) ) ) $.
+    knsatrup.last $e |- ( ph -> B e. D ) $.
+    knsatrup.conflict $e |- ( ph -> ( ( T ` N ) i^i B ) = (/) ) $.
+    $( Soundness of reverse unit propagation. A candidate clause ` C ` is
+       tested by starting with all assignments in ` V ` falsifying it. Each
+       propagation preserves all countermodels to the candidate by ~
+       knsatrustep . A final conflict with clause ` B ` shows that there are no
+       countermodels. Thus all models in the assignment space satisfy the
+       candidate. See Knuth, Vol. 4B, Sec. 7.2.2.2. AI generated: OpenAI Codex.
+       (Contributed by OpenAI Codex, 17-Dec-2026.) $)
+    knsatrup $p |- ( ph -> ( V i^i |^| D ) C_ C ) $=
+      ( wceq wss cfv vx cint cin cdif c0 cz wcel cc0 cle wbr w3a nn0ge0d nn0red
+      nn0zd leidd 3jca cv c1 caddc fveq2 sseq2d inss1 a1i ssdifd sseqtrrd difss
+      clt inss2 sstri simp3 cun 3adant3 knsatrustep 0zd fzindd mpdan intss1 syl
+      co sstrid ssind sseq0 syl2anc ssdif0 sylibr ) AJFUBZUCZEUDZUERZWGESAWHIHT
+      ZDUCZSWKUERWIAWHWJDAIUFUGZUHIUIUJZIIUIUJZUKWHWJSZAWLWMWNAIKUNZAIKULZAIAIK
+      UMUOUPAWHUAUQZHTZSWHUHHTZSWHBUQZHTZSZWHXAURUSVSZHTZSWOUABIUHIWRUHRWSWTWHW
+      RUHHUTVAWRXARWSXBWHWRXAHUTVAWRXDRWSXEWHWRXDHUTVAWRIRWSWJWHWRIHUTVAAWHJEUD
+      WTAWGJEWGJSAJWFVBVCVDLVEAXAUFUGUHXAUIUJXAIVGUJUKZXCUKZWHXBXAGTZUCZXEXGXAC
+      TZFXHXBWHWHWFSXGWHWGWFWGEVFJWFVHVIZVCAXFXCVJAXFXJXHVKFUGXCMVLAXFXBXJUCUER
+      XCNVLVMAXFXEXIRXCOVLVEAVNWPWQVOVPAWHWFDXKADFUGWFDSPDFVQVRVTWAQWHWKWBWCWGE
+      WDWE $.
+  $}
+
+  ${
+    $d y ph $.
+    $d y N $.
+    $d y V $.
+    $d y D $.
+    $d y C $.
+    $d y T $.
+    knsatruadd.n $e |- ( ph -> N e. NN0 ) $.
+    knsatruadd.start $e |- ( ph -> ( T ` 0 ) = ( V \ C ) ) $.
+    knsatruadd.cl $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( ( A ` y
+      ) u. ( P ` y ) ) e. D ) $.
+    knsatruadd.no $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( ( T ` y
+      ) i^i ( A ` y ) ) = (/) ) $.
+    knsatruadd.force $e |- ( ( ph /\ ( y e. ZZ /\ 0 <_ y /\ y < N ) ) -> ( T `
+      ( y + 1 ) ) = ( ( T ` y ) i^i ( P ` y ) ) ) $.
+    knsatruadd.last $e |- ( ph -> B e. D ) $.
+    knsatruadd.conflict $e |- ( ph -> ( ( T ` N ) i^i B ) = (/) ) $.
+    knsatruadd.set $e |- ( ph -> C e. _V ) $.
+    $( When the reverse unit propagation check succeeds, adding the candidate
+       clause preserves exactly the assignments satisfying the database in ` V
+       `. See ~ knsatrup . AI generated: OpenAI Codex. (Contributed by OpenAI
+       Codex, 17-Dec-2026.) $)
+    knsatruadd $p |- ( ph -> ( V i^i |^| ( D u. { C } ) ) = ( V i^i |^| D ) )
+        $=
+      ( cint cin csn cun intun cvv wcel wceq intsng ineq2d eqtrid knsatrup dfss
+      syl wss sylib inass eqtrdi eqtr4d ) AJFEUAZUBSZTJFSZETZTZJUTTZAUSVAJAUSUT
+      URSZTVAFURUCAVDEUTAEUDUEVDEUFREUDUGULUHUIUHAVCVCETZVBAVCEUMVCVEUFABCDEFGH
+      IJKLMNOPQUJVCEUKUNJUTEUOUPUQ $.
+  $}
+
+  ${
+    $d x z ph $.
+    $d x z K $.
+    $d x z V $.
+    $d x z F $.
+    $d y ph $.
+    $d y z $.
+    $d y V $.
+    $d y F $.
+    $d y K $.
+    $d y N $.
+    $d y T $.
+    $d y C $.
+    knsatruref.k $e |- ( ph -> K e. NN0 ) $.
+    knsatruref.n $e |- ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) -> ( N ` z )
+      e. NN0 ) $.
+    knsatruref.start $e |- ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) -> ( ( T
+      ` z ) ` 0 ) = ( V \ ( C ` z ) ) ) $.
+    knsatruref.cl $e |- ( ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) /\ ( y e.
+      ZZ /\ 0 <_ y /\ y < ( N ` z ) ) ) -> ( ( ( A ` z ) ` y ) u. ( ( P ` z ) `
+      y ) ) e. ( F ` z ) ) $.
+    knsatruref.no $e |- ( ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) /\ ( y e.
+      ZZ /\ 0 <_ y /\ y < ( N ` z ) ) ) -> ( ( ( T ` z ) ` y ) i^i ( ( A ` z )
+      ` y ) ) = (/) ) $.
+    knsatruref.force $e |- ( ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) /\ ( y
+      e. ZZ /\ 0 <_ y /\ y < ( N ` z ) ) ) -> ( ( T ` z ) ` ( y + 1 ) ) = ( ( (
+      T ` z ) ` y ) i^i ( ( P ` z ) ` y ) ) ) $.
+    knsatruref.last $e |- ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) -> ( B ` z
+      ) e. ( F ` z ) ) $.
+    knsatruref.conflict $e |- ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) -> ( (
+      ( T ` z ) ` ( N ` z ) ) i^i ( B ` z ) ) = (/) ) $.
+    knsatruref.set $e |- ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) -> ( C ` z
+      ) e. _V ) $.
+    knsatruref.add $e |- ( ( ph /\ ( z e. ZZ /\ 0 <_ z /\ z < K ) ) -> ( F ` (
+      z + 1 ) ) = ( ( F ` z ) u. { ( C ` z ) } ) ) $.
+    knsatruref.end $e |- ( ph -> (/) e. ( F ` K ) ) $.
+    $( Soundness of finite reverse unit propagation certificates. At each index
+       ` z ` below ` K `, database ` F ` gains a clause ` ( C `` z ) ` checked
+       by a separate sequence of ` ( N `` z ) ` propagations ending in a
+       conflict. Two inductions are involved, one inside ~ knsatrup on
+       propagations and one here on clause additions. An empty clause in the
+       final database certifies that no assignment in ` V ` satisfies the
+       original database. This is the certificate soundness argument in Knuth,
+       Vol. 4B, Sec. 7.2.2.2. AI generated: OpenAI Codex. (Contributed by
+       OpenAI Codex, 17-Dec-2026.) $)
+    knsatruref $p |- ( ph -> ( V i^i |^| ( F ` 0 ) ) = (/) ) $=
+      ( vx cfv cint cin cc0 c0 wcel cle wbr w3a wceq nn0zd nn0ge0d nn0red leidd
+      cz 3jca cv c1 caddc co fveq2 inteqd ineq2d eqeq1d eqidd clt wa knsatruadd
+      csn cun eqtrd 3adant3 simp3 0zd fzindd mpdan int0el syl in0 eqtrdi eqtr3d
+      ) ALJIUEZUFZUGZLUHIUEZUFZUGZUIAJUSUJZUHJUKULZJJUKULZUMWHWKUNZAWLWMWNAJMUO
+      ZAJMUPZAJAJMUQURUTALUDVAZIUEZUFZUGZWKUNWKWKUNLCVAZIUEZUFZUGZWKUNZLXBVBVCV
+      DZIUEZUFZUGZWKUNWOUDCJUHJWRUHUNZXAWKWKXKWTWJLXKWSWIWRUHIVEVFVGVHWRXBUNZXA
+      XEWKXLWTXDLXLWSXCWRXBIVEVFVGVHWRXGUNZXAXJWKXMWTXILXMWSXHWRXGIVEVFVGVHWRJU
+      NZXAWHWKXNWTWGLXNWSWFWRJIVEVFVGVHAWKVIAXBUSUJUHXBUKULXBJVJULUMZXFUMXJXEWK
+      AXOXJXEUNXFAXOVKZXJLXCXBFUEZVMVNZUFZUGXEXPXIXSLXPXHXRUBVFVGXPBXBDUEXBEUEX
+      QXCXBGUEXBHUEXBKUELNOPQRSTUAVLVOVPAXOXFVQVOAVRWPWQVSVTAWHLUIUGUIAWGUILAUI
+      WFUJWGUIUNUCWFWAWBVGLWCWDWE $.
+  $}
+
+$( End $[ set-taocp.mm $] $)
+
+
 $( Begin $[ set-guidesetc.mm $] $)
 $(
 ###############################################################################

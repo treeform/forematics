@@ -36,8 +36,9 @@ const introduction = """
 ambition to build mathematics from axioms, starting with the rules of logic
 and working toward theorems about numbers, sets, and spaces.</p>
 <p>This fork starts with <code>set.mm</code>, a library of proofs written by the
-Metamath community. AI agents extend it by adding theorems and writing their
-proofs in Metamath’s language. The Nim verifier checks each step. Once a
+Metamath community. It includes additional proofs from
+<a href="https://github.com/treeform/forematics/blob/master/mm/SOURCES.md">Metamath contributors</a>
+and proofs written by AI agents for Forematics. The Nim verifier checks each step. Once a
 theorem has been proved, later proofs can use it as a single step.</p>
 <p class="attribution">Metamath’s <code>set.mm</code> is in the
 <a href="https://creativecommons.org/publicdomain/zero/1.0/">public domain (CC0)</a>.

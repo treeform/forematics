@@ -14,9 +14,9 @@ const axioms = [
   ("Choice", "ax-ac", "We can choose one element from each set in a family of nonempty sets.")
 ]
 
-# Order from https://www.cs.ru.nl/~freek/100/ and set.mm proof labels from
-# https://us.metamath.org/mm_100.html. Multiple labels cover parts or variants.
-# An empty label list means the entry has no credited Metamath formalization.
+# Order from https://www.cs.ru.nl/~freek/100/ and proof labels from
+# https://us.metamath.org/mm_100.html plus the Forematics collection.
+# Multiple labels can cover parts or variants of the same theorem.
 const hundred: array[1..100, tuple[title, labels: string]] = [
   ("Irrationality of √2", "sqrt2irr"),
   ("Fundamental theorem of algebra", "fta"),
@@ -60,7 +60,7 @@ const hundred: array[1..100, tuple[title, labels: string]] = [
   ("Solution of the cubic equation", "cubic"),
   ("Arithmetic–geometric mean inequality", "amgm"),
   ("Solutions of Pell’s equation", "rmxycomplete"),
-  ("Minkowski’s convex body theorem", ""),
+  ("Minkowski’s convex body theorem", "minkowski"),
   # 41–50
   ("Puiseux’s theorem", ""),
   ("Sum of the reciprocals of triangular numbers", "trirecip"),
@@ -79,7 +79,7 @@ const hundred: array[1..100, tuple[title, labels: string]] = [
   ("Seven bridges of Königsberg", "konigsberg"),
   ("Intersecting chords theorem", "chordthm"),
   ("Hermite–Lindemann theorem", ""),
-  ("Heron’s formula for the area of a triangle", "heron"),
+  ("Heron’s formula for the area of a triangle", "heron heronaread"),
   ("Formula for the number of combinations", "hashbc"),
   ("Laws of large numbers", ""),
   ("Bézout’s identity", "bezout"),
@@ -109,7 +109,7 @@ const hundred: array[1..100, tuple[title, labels: string]] = [
   ("Divergence of the sum of reciprocals of primes", "prmrec"),
   ("Littlewood’s dissection of cubes", ""),
   ("Friendship theorem", "friendship"),
-  ("Morley’s trisector theorem", ""),
+  ("Morley’s trisector theorem", "morleyConnes morleyTrig"),
   ("Divisibility rule for 3", "3dvds"),
   ("Lebesgue measure and integration", "itgcl"),
   ("Desargues’s theorem", "dath"),
@@ -126,7 +126,17 @@ const hundred: array[1..100, tuple[title, labels: string]] = [
   ("Cramer’s rule", "cramer"),
   ("Bertrand’s postulate", "bpos"),
   ("Buffon’s needle problem", ""),
-  ("Descartes’ rule of signs", "")
+  ("Descartes’ rule of signs", "descartesg")
+]
+
+# These proofs establish narrower claims than the corresponding guide titles.
+const partialProofs = [
+  (6, "prvncefirst", "First theorem with a derivation checker"),
+  (16, "abelruffini5", "Generic monic quintic"),
+  (28, "pascalbr", "Bracket identity"),
+  (33, "flt3", "n = 3"),
+  (33, "flt4", "n = 4"),
+  (36, "broucube", "Unit cube version")
 ]
 
 proc readingGuide*(entries: seq[Assertion], ctx: FormatContext): string =
@@ -164,10 +174,13 @@ of Zermelo–Fraenkel set theory with the axiom of choice (ZFC).</p>
 <h2 id="theorems">100 mathematical theorems</h2>
 <p>The order follows Freek Wiedijk’s
 <a href="https://www.cs.ru.nl/~freek/100/">Formalizing 100 Theorems</a>.
-The <a href="https://us.metamath.org/mm_100.html">Metamath 100</a> lists proofs for 75 entries.
+Proofs come from the <a href="https://us.metamath.org/mm_100.html">Metamath 100</a>
+and the Forematics collection.
 Select a title to open its proof. Extra labels link to other parts or versions.</p>
-<ol class="theorem-list">
 """
+  var
+    rows: string
+    proved, partial: int
   for number, item in hundred:
     let title = explorerformat.escape(item.title)
     var links: seq[string]
@@ -176,17 +189,25 @@ Select a title to open its proof. Extra labels link to other parts or versions.<
       if url.len == 0: continue
       if links.len == 0: links.add link(url, title)
       links.add link(url, "<code>" & label & "</code>")
-    result.add "<li id=\"theorem-" & $number & "\"><div>"
+    rows.add "<li id=\"theorem-" & $number & "\"><div>"
     if links.len > 0:
-      result.add links[0] & "<span>" & links[1 .. ^1].join(" ") & "</span>"
-    elif number == 36 and page("broucube").len > 0:
-      result.add title & "<span>" & link(page("broucube"), "Unit cube version") & "</span>"
-    elif number == 33 and page("flt3").len > 0 and page("flt4").len > 0:
-      result.add title & "<span>Not yet formalized in full · " &
-        link(page("flt3"), "n = 3") & " · " & link(page("flt4"), "n = 4") & "</span>"
-    elif item.labels.len > 0:
-      result.add title & "<span>Not included in this edition</span>"
+      inc proved
+      rows.add links[0] & "<span>" & links[1 .. ^1].join(" ") & "</span>"
     else:
-      result.add title & "<span>Not yet formalized here</span>"
-    result.add "</div></li>\n"
-  result.add "</ol></section>"
+      rows.add title & "<span>"
+      for (n, label, scope) in partialProofs:
+        if n != number: continue
+        let url = page(label)
+        if url.len > 0: links.add link(url, scope)
+      if links.len > 0:
+        inc partial
+        rows.add "Partial · " & links.join(" · ")
+      elif item.labels.len > 0:
+        rows.add "Not included in this edition"
+      else:
+        rows.add "Not yet formalized here"
+      rows.add "</span>"
+    rows.add "</div></li>\n"
+  result.add "<p><strong>" & $proved & " of 100 proved in this edition</strong> · " &
+    $partial & " partial · " & $(hundred.len - proved - partial) & " missing</p>\n"
+  result.add "<ol class=\"theorem-list\">\n" & rows & "</ol></section>"

@@ -203,7 +203,9 @@ class ExplorerTest(unittest.TestCase):
         # Resolve by label and assertion kind, even if the page numbers shift.
         core = "ax-ext ax-rep ax-pow ax-un ax-reg ax-inf ax-ac".split()
         axioms = core + ["ax-sep", "ax-nul", "ax-pr"]
-        proofs = "axsep axnul axpr sqrt2irr ftc1 ftc2 broucube flt3 flt4".split()
+        proofs = ("axsep axnul axpr sqrt2irr ftc1 ftc2 broucube flt3 flt4 "
+                  "prvncefirst abelruffini5 pascalbr minkowski heron heronaread "
+                  "morleyConnes morleyTrig descartesg").split()
         for extra in ([], ["earlier"]):
             labels = extra + axioms + ["fta"] + proofs
             self.database.write_text(
@@ -229,11 +231,35 @@ class ExplorerTest(unittest.TestCase):
                 self.assertNotIn(f'href="{filename}"', guide)
                 self.assertIn(label, Page(self.site / filename).headings["h1"])
             self.assertNotIn(f'href="th{labels.index("fta") + 1}.html"', guide)
+            rows = dict(rows)
+            self.assertIn("6 of 100 proved in this edition", guide)
+            self.assertIn("5 partial · 89 missing", guide)
             for number, label in [(1, "sqrt2irr"), (15, "ftc1"), (15, "ftc2"),
-                                  (33, "flt3"), (33, "flt4"), (36, "broucube")]:
-                self.assertIn(f'href="th{labels.index(label) + 1}.html"', dict(rows)[str(number)])
-            self.assertIn("Not included in this edition", dict(rows)["2"])
-            self.assertIn("Not yet formalized here", dict(rows)["100"])
+                                  (40, "minkowski"), (57, "heron"), (57, "heronaread"),
+                                  (84, "morleyConnes"), (84, "morleyTrig"), (100, "descartesg")]:
+                url = f"th{labels.index(label) + 1}.html"
+                self.assertIn(f'<a href="{url}"><code>{label}</code></a>', rows[str(number)])
+            for number, label, scope in [
+                (6, "prvncefirst", "First theorem with a derivation checker"),
+                (16, "abelruffini5", "Generic monic quintic"),
+                (28, "pascalbr", "Bracket identity"),
+                (33, "flt3", "n = 3"), (33, "flt4", "n = 4"),
+                (36, "broucube", "Unit cube version"),
+            ]:
+                url = f"th{labels.index(label) + 1}.html"
+                self.assertIn("Partial", rows[str(number)])
+                self.assertIn(f'<a href="{url}">{scope}</a>', rows[str(number)])
+            self.assertIn("Not included in this edition", rows["2"])
+            self.assertIn("Not yet formalized here", rows["99"])
+
+        # A shorter edition may include just the cubic case of Fermat's theorem.
+        preview = self.run_cli("explore", self.database, self.site, "--theorems", "8")
+        self.assertEqual(preview.returncode, 0, preview.stderr)
+        html = (self.site / "index.html").read_text()
+        self.assertIn("2 of 100 proved in this edition", html)
+        self.assertIn("2 partial · 96 missing", html)
+        self.assertIn(">n = 3</a>", html)
+        self.assertNotIn(">n = 4</a>", html)
 
     def test_tree_counts_direct_dependencies_once_per_proof(self):
         self.database.write_text(DATABASE + """\

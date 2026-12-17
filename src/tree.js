@@ -21,6 +21,8 @@
     yoneda:"Yoneda lemma", lagsubg:"Lagrange’s theorem", cayleyhamilton:"Cayley–Hamilton",
     ipcau:"Cauchy–Schwarz", ivth:"Intermediate value theorem", eulerid:"Euler’s identity",
     pythag:"Pythagorean theorem", tgsas:"Side–angle–side", fusgr1th:"Handshaking lemma",
+    minkowski:"Minkowski’s convex body theorem", morleyConnes:"Morley’s trisector theorem",
+    descartesg:"Descartes’ rule of signs",
     "2bornot2b":"Hamlet’s excluded middle"
   }));
   const byFirst = new Map(), byId = [null], roots = [], stars = [];

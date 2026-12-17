@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry) and [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering) and [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -412,3 +412,48 @@ The 98 archived results include 71 labels prefixed with `hist-`. The August 2020
 The dependency check confirmed that Gino Giotto’s `ax8bvv` avoids `ax-8`. Its distinct-variable conditions require the two set variables to be distinct from the class parameter. The port expands Giotto’s first lemma inside `ax8bvv-lem2`. BTernaryTau’s `dfwe3` proves an equivalence for well-ordering without using `ax-un`. Both statements are proved theorems. The 14 results from nf.mm use the core’s existing class and relation operations.
 
 Forematics, Metamath and mmverify.py verified all 63,070 proofs. Metamath checked the markup and mathbox independence. Comparing the new statements with the core, optional editions and quarantine found no duplicates up to variable renaming. The additions introduce no axioms, symbols or definitions.
+
+## Public proofs of derivatives, graph walks and equinumerosity
+
+These 149 additions build on [the core at e03255c](https://github.com/treeform/forematics/commit/e03255cfe8c60864ebe27d54c6b59d6dfb808de6). Counts include supporting lemmas and historical formulations. Each table links to the exact source revisions. Individual proofs retain their contributor credits.
+
+### Limits and derivatives from iset.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Limits of mappings, continuity at a point, derivatives of constants and the real identity function (`iset-limcmpted`, `dvcnp2cntop`, `dvconstre`, `dvidre`) | Jim Kingdon and Mario Carneiro | 11 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Sum and product rules at a point, reciprocals, constant multiples, negation and subtraction (`dvaddxx`, `dvmulxx`, `iset-dvrecap`, `dvmptsubcn`) | Mario Carneiro, with revisions by Jim Kingdon | 8 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+
+The [product rule](https://us.metamath.org/ileuni/dvmulxx.html) and 13 other results retain their original formulas. Five ports (`iset-limcmpted`, `iset-eldvap`, `iset-dvidrelem`, `iset-dvidsslem` and `iset-dvrecap`) interpret numerical apartness as classical inequality. Under that interpretation all 19 match the original hypotheses and conclusions and preserve the mandatory distinct-variable conditions.
+
+OpenAI Codex adapted the limit proof by renaming a bound variable with `cbvral` in the core’s limit criterion `ellimc3`. For the differentiability criterion `iset-eldvap`, removing the evaluation point from the domain gives the same difference quotient as in `eldv`.
+
+### Earlier results from set.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Chinese remainder theorem on a closed interval, incidence geometry, complex addition and recursion (`crt`, `efp`, `ccpgrp`, `bnj1545`) | Jonathan Ben-Naim, Mario Carneiro, Frédéric Liné and David A. Wheeler | 10 | [set.mm 4-Jun-2015 · 1d1ed55](https://github.com/metamath/set.mm/blob/1d1ed55ebb337d784ce47a9804e5c56bb9a3db15/set.mm) |
+| Syllogisms with negated existentials, free groups, fundamental groups, volume and filters (`hist-celarent`, `hist-frgpup2`, `hist-pi1xfr`, `fgsb2`) | David A. Wheeler, Mario Carneiro and Frédéric Liné, with a revision by Stefan O'Rear | 19 | [set.mm 18-Aug-2016 · 93df1f4](https://github.com/metamath/set.mm/blob/93df1f43476e78db923e957ba6fc02f6b06e78e1/set.mm) |
+| Explicit nonfreeness conditions for substitution and indexed products (`ceqsalgENF`, `hbixp1ENF`, `subtr2ENF`) | Norman Megill, Jeff Madsen and Jeff Hankins, with a proof shortened by Andrew Salmon | 6 | [set.mm 27-Dec-2016 · 64f6861](https://github.com/metamath/set.mm/blob/64f6861ac2f5e4b0113ea60713a75f3b7a928ea5/set.mm) |
+| Integer rings, complex squares, factorial limits, class abstractions and incidence geometry (`zcyg`, `hist-zncrng2`, `hist-cnre2csqima`, `hist-faclimlem3`, `isibg2aalem3`) | Frédéric Liné, Mario Carneiro, Scott Fenton, Thierry Arnoux and Stefan O'Rear | 23 | [set.mm 9-Dec-2017 · 6740822](https://github.com/metamath/set.mm/blob/674082223b246ff7f6e3084757a4d16510e6119c/set.mm) |
+| Bounds on the overlap of two segments of a word (`2shwrd2lem1a`, `2shwrd2lemlem`) | Alexander van der Vekens | 2 | [set.mm 27-May-2018 · cd53e83](https://github.com/metamath/set.mm/blob/cd53e835c25e5dc6685c4a03d022a22c35c26193/set.mm) |
+| Two-edge sequences and a lemma on vertices of friendship graphs (`2trllemH`, `2trllemE`) | Alexander van der Vekens | 3 | [set.mm · fea4956](https://github.com/metamath/set.mm/blob/fea49566eeed8c49dede8a84c5487a77f28991d0/set.mm) |
+| Tail Cartesian products, quotient sets and equivalence relations on coelements (`txpeq12d`, `txpres2`, `dmqseqqsim`, `mdisjimd`) | Peter Mazsa | 15 | [set.mm · 4c449cb](https://github.com/metamath/set.mm/blob/4c449cb0e6ed2818b817b827631de04bb4b5ed66/set.mm) |
+| Counting closed walks according to whether they revisit their start two steps before the end (`numclwwlk3lem`) | Alexander van der Vekens | 2 | [set.mm · c43a184](https://github.com/metamath/set.mm/blob/c43a184ad18d2b5116bdb491d4cf26cad346b516/set.mm) |
+| Membership in sets of closed walks and the length-one case at a vertex without a loop (`numclwwlkovfel`, `clwwlk1nloop`) | Alexander van der Vekens | 4 | [set.mm · 4694838](https://github.com/metamath/set.mm/blob/469483834d00f6ff6b7ce59a0157faae76c81c89/set.mm) |
+| Walk extensions, a bijection between nonempty closed walks and their word representations and subwalks in friendship graphs (`wwlksnextsur`, `hist-clwlkclwwlkf1o`) | Alexander van der Vekens | 13 | [set.mm · fb848e9](https://github.com/metamath/set.mm/blob/fb848e9594a4b31bfe4ec68a2ccb5490123c4b76/set.mm) |
+| Carry bit of a full adder when its first input is fixed (`wl-3mintru2tru`, `wl-3mintru2fal`) | Wolf Lammen | 2 | [set.mm · c6ca384](https://github.com/metamath/set.mm/blob/c6ca3848c4b0f6d91b0340bd779b42787c90f18a/set.mm) |
+| Composition with the identity as an intersection (`coi1in`) | Benoît Jubin | 1 | [set.mm · ecc276b](https://github.com/metamath/set.mm/blob/ecc276bdc4e59538ac9142efe0a141bcc7152e9c/set.mm) |
+
+Of the 100 proofs from earlier revisions, 47 have labels prefixed with `hist-` to distinguish them from existing formulations. For coprime positive integers M and N, the Chinese remainder theorem `crt` shows that every pair of remainders corresponds to exactly one integer from 0 through MN − 1. Eight of Peter Mazsa’s proofs appear in Scott Fenton’s mathbox alongside the tail Cartesian product results they use.
+
+### Word operations, power sets and bijections
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Iterated derivatives of the zero function, word operations and coefficients after multiplication by a linear factor (`dvnconst0`, `splwrds1`, `signhv1`, `signhvn`) | Thierry Arnoux, with expanded proofs by Stefan O'Rear, Alexander van der Vekens and Steve Rodriguez | 13 | [Dante-Broggi/set.mm · b51b214](https://github.com/Dante-Broggi/set.mm/blob/b51b2148ba9ead8951d8ad55db1cf0e938cd72f7/set.mm) · [CC0](https://github.com/Dante-Broggi/set.mm/blob/b51b2148ba9ead8951d8ad55db1cf0e938cd72f7/LICENSE) |
+| Symmetric differences and adjoining elements (`nf-pwadjoin`, `nf-enadj`), two-valued functions and power sets (`nf-enprmap`), set exponentiation and the subset form of Schröder–Bernstein (`nf-sbthlem3`) | Scott Fenton, adapted with OpenAI Codex | 17 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+The ports from Scott Fenton’s nf.mm use the core’s set operations and functions. In particular, `nf-enprmap` pairs two-valued functions with subsets of their domain, and `nf-sbthlem3` follows from the core’s Schröder–Bernstein theorem `sbth`.
+
+Forematics, Metamath and mmverify.py verified all 63,245 proofs. Metamath checked markup and mathbox independence. Comparison with the core, optional editions and quarantine found no duplicate statements up to variable renaming. The additions introduce no axioms, symbols or definitions.

@@ -609632,6 +609632,42 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Kleene normal form
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c KlNF $.
+
+  $( Extend class notation with the class of functions in Kleene normal
+     form. $)
+  cklnf $a class KlNF $.
+
+  ${
+    $d f h i j k m n o s u v $.
+    $( Define the class of partial functions in Kleene normal form.  Such a
+       function is given by four primitive recursive functions:  the input
+       ` n ` is turned into a start value by ` i ` , the step function ` s `
+       is iterated until the test ` h ` gives zero for the first time, and
+       the value reached is turned into the result by ` o ` .  The function
+       is undefined when the test never gives zero.  See ~ primrecrun for
+       the fact that these functions are partial recursive.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-klnf $a |- KlNF = { f | E. s e. PrimRec E. h e. PrimRec
+        E. i e. PrimRec E. o e. PrimRec f = { <. n , m >. |
+          ( ( n e. NN0 /\ m e. NN0 ) /\ E. k e. NN0 (
+            ( h ` ( seq 0 ( ( u e. _V , v e. _V |-> ( s ` u ) ) ,
+                ( NN0 X. { ( i ` n ) } ) ) ` k ) ) = 0
+            /\ A. j e. ( 0 ..^ k ) ( h ` ( seq 0 ( ( u e. _V , v e. _V |->
+                    ( s ` u ) ) , ( NN0 X. { ( i ` n ) } ) ) ` j ) ) =/= 0
+            /\ m = ( o ` ( seq 0 ( ( u e. _V , v e. _V |-> ( s ` u ) ) ,
+                  ( NN0 X. { ( i ` n ) } ) ) ` k ) ) ) ) } } $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Codes of partial recursive functions
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
@@ -641344,6 +641380,9 @@ htmldef "TMComp" as 'TMComp';
 htmldef "PREval" as 'PREval';
  althtmldef "PREval" as 'PREval';
  latexdef "PREval" as "\mathrm{PREval}";
+htmldef "KlNF" as 'KlNF';
+ althtmldef "KlNF" as 'KlNF';
+ latexdef "KlNF" as "\mathrm{KlNF}";
 htmldef "NCNth" as 'NCNth';
  althtmldef "NCNth" as 'NCNth';
  latexdef "NCNth" as "\mathrm{NCNth}";

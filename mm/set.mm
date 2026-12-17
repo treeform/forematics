@@ -72980,6 +72980,255 @@ $)
   $}
 
   ${
+    $( An element is related to the inverse image of a point exactly when
+       its image is related to that point.  Compare ~ isorel .  Ported from
+       theorem "OrderIso.lt__symm__apply" in Lean's Mathlib
+       (Mathlib.Order.Hom.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isorelcnv1 $p |- ( ( H Isom R , S ( A , B ) /\ ( C e. A /\ D e. B ) )
+        -> ( C R ( `' H ` D ) <-> ( H ` C ) S D ) ) $=
+      ( wiso wcel wa ccnv cfv wbr wb simpl simprl wf1o isof1o syl syl2anc bitrd
+      simprr f1ocnvdm isorel syl12anc wceq f1ocnvfv2 breq2d ) ABEFGHZCAIZDBIZJZ
+      JZCDGKLZEMZCGLZUNGLZFMZUPDFMUMUIUJUNAIZUOURNUIULOZUIUJUKPUMABGQZUKUSUMUIV
+      AUTABEFGRSZUIUJUKUBZABDGUCTABCUNEFGUDUEUMUQDUPFUMVAUKUQDUFVBVCABDGUGTUHUA
+      $.
+  $}
+
+  ${
+    $( The inverse image of a point is related to an element exactly when
+       the point is related to the image of the element.  Compare ~ isorelcnv1
+       .  Ported from theorem "OrderIso.symm__apply__lt" in Lean's Mathlib
+       (Mathlib.Order.Hom.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isorelcnv2 $p |- ( ( H Isom R , S ( A , B ) /\ ( C e. A /\ D e. B ) )
+        -> ( ( `' H ` D ) R C <-> D S ( H ` C ) ) ) $=
+      ( wiso wcel wa ccnv cfv wbr wb simpl wf1o isof1o syl simprr syl2anc bitrd
+      f1ocnvdm simprl isorel syl12anc wceq f1ocnvfv2 breq1d ) ABEFGHZCAIZDBIZJZ
+      JZDGKLZCEMZUNGLZCGLZFMZDUQFMUMUIUNAIZUJUOURNUIULOZUMABGPZUKUSUMUIVAUTABEF
+      GQRZUIUJUKSZABDGUBTUIUJUKUCABUNCEFGUDUEUMUPDUQFUMVAUKUPDUFVBVCABDGUGTUHUA
+      $.
+  $}
+
+  ${
+    $( The preimage of an initial segment under an isomorphism is the
+       initial segment of the inverse image.  Compare ~ isoini .  Ported from
+       theorem "OrderIso.preimage__Iio" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.OrderIso).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isoinicnv $p |- ( ( H Isom R , S ( A , B ) /\ D e. B ) -> ( `' H " ( B
+        i^i ( `' S " { D } ) ) ) = ( A i^i ( `' R " { ( `' H ` D ) } ) ) ) $=
+      ( wiso ccnv wcel csn cima cin cfv wceq isocnv isoini sylan ) ABDEFGBAEDFH
+      ZGCBIRBEHCJKLKADHCRMJKLNABDEFOBACEDRPQ $.
+  $}
+
+  ${
+    $( The image of an open interval under an isomorphism is the open
+       interval between the images of its endpoints.  Compare ~ isoini .
+       Ported from theorem "OrderIso.image__Ioo" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.OrderIso).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isoimaioo $p |- ( ( H Isom R , S ( A , B ) /\ ( C e. A /\ D e. A ) ) ->
+        ( H " ( ( A i^i ( R " { C } ) ) i^i ( `' R " { D } ) ) ) = ( ( B i^i (
+        S " { ( H ` C ) } ) ) i^i ( `' S " { ( H ` D ) } ) ) ) $=
+      ( wiso wcel wa csn cima cin ccnv cfv wceq inass inindi eqtri syl a1i wfun
+      imaeq2i wf1o simpl isof1o f1ocnv f1ofun imain eqtrd simprl isocnv2 biimpi
+      isoini sylan syl2anc imacnvcnv ineq2i 3eqtr3g simprr ineq12d eqtr4d ) ABE
+      FGHZCAIZDAIZJZJZGAECKZLZMZENZDKLZMZLZBFCGOKZLZMZBFNZDGOKLZMZMZVQVSMZVGVNG
+      VJLZGAVLMZLZMZWAVGVNGVJWDMZLZWFVNWHPVGVMWGGVMAVIVLMMWGAVIVLQAVIVLRSUCUAVG
+      GNZUBZWHWFPVGBAWIUDZWJVGABGUDZWKVGVCWLVCVFUEZABEFGUFTABGUGTBAWIUHTVJWDGUI
+      TUJVGWCVQWEVTVGGAVKNVHLZMZLZBVRNVOLZMZWCVQVGVCVDWPWRPZWMVCVDVEUKVCABVKVRG
+      HZVDWSVCWTABEFGULUMABCVKVRGUNUOUPWOVJGWNVIAEVHUQURUCWQVPBFVOUQURUSVGVCVEW
+      EVTPWMVCVDVEUTABDEFGUNUPVAUJWBWAPVGWBBVPVSMMWABVPVSQBVPVSRSUAVB $.
+  $}
+
+  ${
+    $( The preimage of an open interval under an isomorphism is the open
+       interval between the inverse images of its endpoints.  Ported from
+       theorem "OrderIso.preimage__Ioo" in Lean's Mathlib
+       (Mathlib.Order.Interval.Set.OrderIso).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    isocnvioo $p |- ( ( H Isom R , S ( A , B ) /\ ( C e. B /\ D e. B ) ) ->
+        ( `' H " ( ( B i^i ( S " { C } ) ) i^i ( `' S " { D } ) ) ) = ( ( A i^i
+        ( R " { ( `' H ` C ) } ) ) i^i ( `' R " { ( `' H ` D ) } ) ) ) $=
+      ( wiso ccnv wcel wa csn cima cin cfv wceq isocnv isoimaioo sylan ) ABEFGH
+      BAFEGIZHCBJDBJKTBFCLMNFIDLMNMAECTOLMNEIDTOLMNPABEFGQBACDFETRS $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $d x y H $.
+    $d x y R $.
+    $d x y S $.
+    $d x y $.
+    $( An isomorphism maps maximal elements to maximal elements, and only
+       those.  Compare ~ isomin .  Ported from theorem "OrderIso.isMax__apply"
+       in Lean's Mathlib (Mathlib.Order.Hom.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    isomax $p |- ( ( H Isom R , S ( A , B ) /\ C e. A ) -> ( A. y e. B -. (
+        H ` C ) S y <-> A. x e. A -. C R x ) ) $=
+      ( wiso wcel wa cfv cv wbr wn wral wceq syl wb notbid crn wfo simpl isof1o
+      wf1o f1ofo forn raleqdv f1ofn breq2 bitr3d isorel anassrs ralbidva bitr4d
+      wfn ralrn ) CDFGHIZECJZKZEHLZBMZGNZOZBDPZVAAMZHLZGNZOZACPZEVFFNZOZACPUTVD
+      BHUAZPZVEVJUTVDBVMDUTCDHUBZVMDQUTCDHUEZVOUTURVPURUSUCCDFGHUDRZCDHUFRCDHUG
+      RUHUTHCUPZVNVJSUTVPVRVQCDHUIRVDVIBACHVBVGQVCVHVBVGVAGUJTUQRUKUTVLVIACUTVF
+      CJZKVKVHURUSVSVKVHSCDEVFFGHULUMTUNUO $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $d x y D $.
+    $d x y H $.
+    $d x y R $.
+    $d x y S $.
+    $( An isomorphism onto a strict total order maps a minimal element to
+       the minimal element.  Compare ~ isomin .  Ported from theorem
+       "OrderIso.map__bot'" in Lean's Mathlib (Mathlib.Order.Hom.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    isomineq $p |- ( ( ( H Isom R , S ( A , B ) /\ S Or B ) /\ ( C e. A /\
+        D e. B ) /\ ( A. x e. A -. x R C /\ A. y e. B -. y S D ) ) -> ( H ` C )
+        = D ) $=
+      ( wa wcel cv wbr wn wral cfv wceq breq1 notbid syl wiso wor w3a simp3r wf
+      wf1o simp1l isof1o f1of simp2l ffvelcdmd rspcdva simp3l simp2r syl2anc wb
+      ccnv f1ocnvdm isorelcnv2 syl12anc mpbid jca simp1r sotrieq2 mpbird ) CDGH
+      IUAZDHUBZJZECKZFDKZJZALZEGMZNZACOZBLZFHMZNZBDOZJZUCZEIPZFQZWBFHMZNZFWBHMZ
+      NZJZWAWEWGWAVRWEBDWBVPWBQVQWDVPWBFHRSVHVKVOVSUDWACDEIWACDIUFZCDIUEWAVFWIV
+      FVGVKVTUGZCDGHIUHTZCDIUITVHVIVJVTUJZUKZULWAFIUQPZEGMZNZWGWAVNWPACWNVLWNQV
+      MWOVLWNEGRSVHVKVOVSUMWAWIVJWNCKWKVHVIVJVTUNZCDFIURUOULWAWOWFWAVFVIVJWOWFU
+      PWJWLWQCDEFGHIUSUTSVAVBWAVGWBDKVJWCWHUPVFVGVKVTVCWMWQDWBFHVDUTVE $.
+  $}
+
+  ${
+    $d w x y z A $.
+    $d w x y z F $.
+    $d w x y z R $.
+    $d w z C $.
+    $d w z x $.
+    $d w z y $.
+    $d w z $.
+    $d x y $.
+    $( A strictly increasing map from a set-like well-ordered class to
+       itself never moves an element down.  Compare ~ smogt and ~ weniso .
+       Ported from theorem "StrictMono.le__apply" in Lean's Mathlib
+       (Mathlib.Order.WellFounded).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    wesmogt $p |- ( ( ( R We A /\ R Se A ) /\ ( F : A --> A /\ A. x e. A A.
+        y e. A ( x R y -> ( F ` x ) R ( F ` y ) ) ) /\ C e. A ) -> -. ( F ` C )
+        R C ) $=
+      ( vw vz wa cv wbr cfv wi wral wcel wn wceq fveq2 id breq12d wwe wse simpr
+      wf w3a crab wrex wreu wss c0 wne simpl1 ssrab2 a1i simpl3 elrabd ne0i syl
+      wereu2 syl12anc reurex simplr elrab sylib simprd breq1 ad2antrr ffvelcdmd
+      notbid simpl2 simpld breq1d imbi12d breq2 breq2d rspc2va syl21anc rspcdva
+      mpd pm2.21dd ex rexlimdva pm2.65da ) CEUACEUBIZCCFUDZAJZBJZEKZWFFLZWGFLZE
+      KZMZBCNACNZIZDCOZUEZDFLZDEKZWRWPWRUCZWPWRIZWGGJZEKZPZBHJZFLZXDEKZHCUFZNZG
+      XGUGZWRPZWTXHGXGUHZXIWTWDXGCUIZXGUJUKZXKWDWNWOWRULXLWTXFHCUMUNWTDXGOXMWTX
+      FWRHDCXDDQZXEWQXDDEXDDFRXNSTWDWNWOWRUOWSUPXGDUQURGBCXGEUSUTXHGXGVAURWTXHX
+      JGXGWTXAXGOZIZXHXJXPXHIZXAFLZXAEKZXJXQXACOZXSXQXOXTXSIWTXOXHVBXFXSHXACXDX
+      AQZXEXRXDXAEXDXAFRYASTVCVDZVEZXQXCXSPBXGXRWGXRQXBXSWGXRXAEVFVIXPXHUCXQXFX
+      RFLZXREKZHXRCXDXRQZXEYDXDXREXDXRFRYFSTXQCCXAFXQWEWMWTWNXOXHWDWNWOWRVJVGZV
+      KXQXTXSYBVKZVHZXQXSYEYCXQXRCOXTWMXSYEMZYIYHXQWEWMYGVEWLYJXRWGEKZYDWJEKZMA
+      BXRXACCWFXRQZWHYKWKYLWFXRWGEVFYMWIYDWJEWFXRFRVLVMWGXAQZYKXSYLYEWGXAXREVNY
+      NWJXRYDEWGXAFRVOVMVPVQVSUPVRVTWAWBVSWC $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $d x y R $.
+    $d x y S $.
+    $( A strictly increasing map from a strict total order to a partial
+       order is an isomorphism onto its range, as Mathlib's
+       StrictMono.orderIso.  Compare ~ soisoi and ~ soisores .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    soisorn $p |- ( ( ( R Or A /\ S Po B ) /\ ( F : A --> B /\ A. x e. A A.
+        y e. A ( x R y -> ( F ` x ) S ( F ` y ) ) ) ) -> F Isom R , S ( A , ran
+        F ) ) $=
+      ( wor wpo wa wf cv wbr cfv wi wral crn wfo wiso syl simpll simplr wss frn
+      simprl poss mpd wfn ffn dffn4 sylib simprr soisoi syl22anc ) CEHZDFIZJZCD
+      GKZALZBLZEMUSGNUTGNFMOBCPACPZJZJZUOGQZFIZCVDGRZVACVDEFGSUOUPVBUAVCUPVEUOU
+      PVBUBVCVDDUCZUPVEOVCURVGUQURVAUEZCDGUDTVDDFUFTUGVCGCUHZVFVCURVIVHCDGUITCG
+      UJUKUQURVAULABCVDEFGUMUN $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $d x y R $.
+    $d x y S $.
+    $( A strictly increasing map from a strict total order to a partial
+       order is one-to-one.  Ported from theorem "StrictMono.injective" in
+       Lean's Mathlib (Mathlib.Order.Monotone.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    soisof1 $p |- ( ( ( R Or A /\ S Po B ) /\ ( F : A --> B /\ A. x e. A A.
+        y e. A ( x R y -> ( F ` x ) S ( F ` y ) ) ) ) -> F : A -1-1-> B ) $=
+      ( wor wpo wa wf cv wbr cfv wi wral crn wf1 wss syl wf1o wiso isof1o f1of1
+      soisorn simprl frn f1ss syl2anc ) CEHDFIJZCDGKZALZBLZEMULGNUMGNFMOBCPACPZ
+      JJZCGQZGRZUPDSZCDGRUOCUPGUAZUQUOCUPEFGUBUSABCDEFGUECUPEFGUCTCUPGUDTUOUKUR
+      UJUKUNUFCDGUGTCUPDGUHUI $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y F $.
+    $d x y R $.
+    $d x y S $.
+    $( A strictly increasing map from a strict total order to a partial
+       order reflects the order.  Compare ~ isorel .  Ported from theorem
+       "StrictMono.lt__iff__lt" in Lean's Mathlib
+       (Mathlib.Order.Monotone.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    soisorel $p |- ( ( ( ( R Or A /\ S Po B ) /\ ( F : A --> B /\ A. x e. A
+        A. y e. A ( x R y -> ( F ` x ) S ( F ` y ) ) ) ) /\ ( C e. A /\ D e. A
+        ) ) -> ( C R D <-> ( F ` C ) S ( F ` D ) ) ) $=
+      ( wor wpo wa wf cv wbr cfv wi wral crn wcel wiso wb soisorn isorel sylan
+      ) CGJDHKLCDIMANZBNZGOUFIPUGIPHOQBCRACRLLCISZGHIUAECTFCTLEFGOEIPFIPHOUBABC
+      DGHIUCCUHEFGHIUDUE $.
+  $}
+
+  ${
     $d w x y z A $.  $d w x y z B $.  $d w x y z H $.  $d w x y z ph $.
     $d w x y z R $.  $d w x y z S $.
     isofrlem.1 $e |- ( ph -> H Isom R , S ( A , B ) ) $.

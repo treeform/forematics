@@ -533601,6 +533601,30 @@ $)
       ABCDEFUHUIUJUKUNURVDVFGDURVDVFAVCBCDEFULUOUPUQ $.
   $}
 
+  ${
+    $d e v E $.  $d e v G $.  $d e v V $.
+    usgriunincset.v $e |- V = ( Vtx ` G ) $.
+    usgriunincset.e $e |- E = ( Edg ` G ) $.
+    $( Every edge of a simple graph contains a vertex, so the union of the
+       sets of edges containing each vertex is the set of all edges.  Compare ~
+       incsetpr .  Ported from theorem "SimpleGraph.iUnion__incidenceSet" in
+       Lean's Mathlib (Mathlib.Combinatorics.SimpleGraph.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    usgriunincset $p |- ( G e. USGraph -> U_ v e. V { e e. E | v e. e } = E
+        ) $=
+      ( cusgr wcel cv crab ciun wrex iunrab wa wss c0 cfv syl syl2anc wral wceq
+      wne cvtx cpw csn cdif cuhgr simpl usgruhgr simpr eleqtrdi uhgredgn0 sylib
+      cedg eldifsn simpld elpwi sseqtrrdi simprd ralrimiva rabid2 sylibr eqcomd
+      ssn0rex eqtrid ) DHIZAEAJBJZIZBCKLVIAEMZBCKZCVIABECNVGCVKVGVJBCUACVKUBVGV
+      JBCVGVHCIZOZVHEPVHQUCZVJVMVHDUDRZEVMVHVOUEZIZVHVOPVMVQVNVMVHVPQUFUGIZVQVN
+      OVMDUHIZVHDUORZIVRVMVGVSVGVLUIDUJSVMVHCVTVGVLUKGULVHDUMTVHVPQUPUNZUQVHVOU
+      RSFUSVMVQVNWAUTAVHEVETVAVJBCVBVCVDVF $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

@@ -581113,6 +581113,728 @@ $)
       SUYFBEVXYSYGZNYDVXYSAAUYFBVXYSAYCVXYTYDYFYSKXTUYEUYDUOUYAABEUXPSUXQ $.
   $}
 
+  ${
+    $d u v s t $.
+    $d u v A $.
+    $d u v B $.
+    $( Value of the operation ` ( s e. _V , t e. _V |-> ( FSh `` s ) ) `
+       used for iterating the shift ` FSh ` of free variables with ~ df-seq :
+       it shifts its left argument.  This is set.mm infrastructure for codes of
+       formulas, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshov $p |- ( ( A e. V /\ B e. W ) -> ( A ( s e. _V , t e. _V |-> (
+        FSh ` s ) ) B ) = ( FSh ` A ) ) $=
+      ( vu vv cv cvv cfsh cfv co wceq id eqidd oveq12d fveq2d eqeq12d wcel cmpo
+      vex fvex wa simpl eqid ovmpoga mp3an vtocl2g ) GIZHIZFAJJFIZKLZUAZMZUJKLZ
+      NZBUKUNMZBKLZNBCUNMZUSNGHBCDEUJBNZUOURUPUSVAUJBUKUKUNVAOZVAUKPQVAUJBKVBRS
+      UKCNZURUTUSUSVCBBUKCUNVCBPVCOQVCUSPSUJJTUKJTUPJTUQGUBHUBUJKUCFAUJUKJJUMUP
+      UNJULUJNZAIUKNZUDULUJKVDVEUERUNUFUGUHUI $.
+  $}
+
+  ${
+    $d s t $.
+    $( The zeroth iterated shift of free variables of a set ` P ` , written
+       with ~ df-seq , is ` P ` itself.  This is set.mm infrastructure for
+       codes of formulas, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sformsh0 $p |- ( P e. V -> ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh ` s
+        ) ) , ( NN0 X. { P } ) ) ` 0 ) = P ) $=
+      ( wcel cc0 cvv cv cfsh cfv cmpo cn0 csn cxp cseq cz wceq 0z seq1 ax-mp
+      0nn0 fvconst2g mpan2 eqtrid ) BCEZFDAGGDHIJKZLBMNZFOJZFUGJZBFPEUHUIQRUFUG
+      FSTUEFLEUIBQUALBFCUBUCUD $.
+  $}
+
+  ${
+    $d s t $.
+    $( The ` ( J + 1 ) ` -th iterated shift of free variables of ` P ` is
+       the shift of the ` J ` -th one, see ~ sformsh0 .  This is set.mm
+       infrastructure for codes of formulas, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshp1 $p |- ( J e. NN0 -> ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh `
+        s ) ) , ( NN0 X. { P } ) ) ` ( J + 1 ) ) = ( FSh ` ( seq 0 ( ( s e. _V
+        , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { P } ) ) ` J ) ) ) $=
+      ( cn0 wcel c1 caddc co cvv cv cfsh cfv cmpo csn cxp cc0 cseq wceq fvex
+      cuz elnn0uz biimpi seqp1 syl sformshov mp2an a1i eqtrd ) CEFZCGHIZDAJJDKL
+      MNZEBOPZQRZMZCUNMZUKUMMZULIZUPLMZUJCQUAMFZUOURSUJUTCUBUCULUMQCUDUEURUSSZU
+      JUPJFUQJFVACUNTUKUMTAUPUQJJDUFUGUHUI $.
+  $}
+
+  ${
+    $d k m s t $.
+    $d k m J $.
+    $d k m P $.
+    $d k m V $.
+    $( The ` ( J + 1 ) ` -th iterated shift of free variables of ` P ` is
+       the ` J ` -th iterated shift of ` ( FSh `` P ) ` .  Compare ~ sformshp1
+       .  This is set.mm infrastructure for codes of formulas, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshp1b $p |- ( ( P e. V /\ J e. NN0 ) -> ( seq 0 ( ( s e. _V , t e.
+        _V |-> ( FSh ` s ) ) , ( NN0 X. { P } ) ) ` ( J + 1 ) ) = ( seq 0 ( ( s
+        e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { ( FSh ` P ) } ) ) ` J )
+        ) $=
+      ( wcel c1 caddc co cvv cfsh cfv cn0 cc0 wceq eqidd oveq12d fveq2d eqeq12d
+      id vm vk cmpo csn cxp cseq 0nn0 sformshp1 ax-mp a1i sformsh0 eqtrd eqtr4d
+      cv fvex wa simpr adantr peano2nn0 syl nn0indd ) BDFZUAUNZGHIZEAJJEUNKLUCZ
+      MBUDUENUFZLZVCVEMBKLZUDUENUFZLZONGHIZVFLZNVILZOUBUNZGHIZVFLZVNVILZOZVOGHI
+      ZVFLZVOVILZOCGHIZVFLZCVILZOUAUBCVCNOZVGVLVJVMWEVDVKVFWEVCNGGHWETZWEGPQRWE
+      VCNVIWFRSVCVNOZVGVPVJVQWGVDVOVFWGVCVNGGHWGTZWGGPQRWGVCVNVIWHRSVCVOOZVGVTV
+      JWAWIVDVSVFWIVCVOGGHWITZWIGPQRWIVCVOVIWJRSVCCOZVGWCVJWDWKVDWBVFWKVCCGGHWK
+      TZWKGPQRWKVCCVIWLRSVBVLVHVMVBVLNVFLZKLZVHVLWNOZVBNMFWOUGABNEUHUIUJVBWMBKA
+      BDEUKRULVMVHOZVBVHJFWPBKUOAVHJEUKUIUJUMVBVNMFZUPZVRUPZVTVQKLZWAWSVTVPKLZW
+      TWSVOMFZVTXAOWSWQXBWRWQVRVBWQUQURZVNUSUTABVOEUHUTWSVPVQKWRVRUQRULWSWQWAWT
+      OXCAVHVNEUHUTUMVA $.
+  $}
+
+  ${
+    $d k m s t $.
+    $d k m J $.
+    $d k m N $.
+    $d k m P $.
+    $( Every iterated shift of free variables of a semiformula with ` N `
+       bound variables is a semiformula with ` N ` bound variables, by
+       induction with ~ sformopshcl .  This is set.mm infrastructure for codes
+       of formulas, with no Lean counterpart.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshcl $p |- ( ( P e. ( SForm ` N ) /\ J e. NN0 ) -> ( seq 0 ( ( s
+        e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { P } ) ) ` J ) e. ( SForm
+        ` N ) ) $=
+      ( vm vk cfv wcel cv cvv cfsh cn0 cc0 wceq id fveq2d eqidd eleq12d syl csn
+      csform cmpo cseq c1 caddc co sformsh0 eqeltrd wa simpr adantr sformopshcl
+      cxp sformshp1 nn0indd ) BDUBHZIZFJZEAKKEJLHUCMBUAUNNUDZHZUQINUTHZUQIGJZUT
+      HZUQIZVCUEUFUGZUTHZUQICUTHZUQIFGCUSNOZVAVBUQUQVIUSNUTVIPQVIUQRSUSVCOZVAVD
+      UQUQVJUSVCUTVJPQVJUQRSUSVFOZVAVGUQUQVKUSVFUTVKPQVKUQRSUSCOZVAVHUQUQVLUSCU
+      TVLPQVLUQRSURVBBUQURURVBBOURPZABUQEUHTVMUIURVCMIZUJZVEUJZVGVDLHZUQVPVNVGV
+      QOVOVNVEURVNUKULABVCEUOTVPVEVQUQIVOVEUKVDDUMTUIUP $.
+  $}
+
+  ${
+    $d k m s t $.
+    $d k m J $.
+    $( Every iterated shift of free variables of the constant ` T.n ` is `
+       T.n ` .  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshtop $p |- ( J e. NN0 -> ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh
+        ` s ) ) , ( NN0 X. { T.n } ) ) ` J ) = T.n ) $=
+      ( vm vk cn0 wcel cvv cv cfsh cfv ctopn0 cc0 wceq fveq2d eqidd eqeq12d a1i
+      id wa cmpo csn cxp cseq c1 caddc fctopnn0 sformsh0 ax-mp adantr sformshp1
+      co simpr syl eqtrd fshtop nn0indd anidms ) BFGZBCAHHCIJKUAFLUBUCMUDZKZLNZ
+      USDIZUTKZLNMUTKZLNZEIZUTKZLNZVGUEUFULZUTKZLNVBDEBVCMNZVDVELLVLVCMUTVLSOVL
+      LPQVCVGNZVDVHLLVMVCVGUTVMSOVMLPQVCVJNZVDVKLLVNVCVJUTVNSOVNLPQVCBNZVDVALLV
+      OVCBUTVOSOVOLPQVFUSLFGVFUGALFCUHUIRUSVGFGZTZVITZVKLJKZLVRVKVHJKZVSVRVPVKV
+      TNVQVPVIUSVPUMUJALVGCUKUNVRVHLJVQVIUMOUOVSLNVRUPRUOUQUR $.
+  $}
+
+  ${
+    $d k m s t $.
+    $d k m J $.
+    $( Every iterated shift of free variables of the constant ` F.n ` is `
+       F.n ` .  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshbot $p |- ( J e. NN0 -> ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh
+        ` s ) ) , ( NN0 X. { F.n } ) ) ` J ) = F.n ) $=
+      ( vm vk cn0 wcel cvv cv cfsh cfv cbotn0 cc0 wceq fveq2d eqidd eqeq12d a1i
+      id wa cmpo csn cxp cseq c1 caddc fcbotnn0 sformsh0 ax-mp adantr sformshp1
+      co simpr syl eqtrd fshbot nn0indd anidms ) BFGZBCAHHCIJKUAFLUBUCMUDZKZLNZ
+      USDIZUTKZLNMUTKZLNZEIZUTKZLNZVGUEUFULZUTKZLNVBDEBVCMNZVDVELLVLVCMUTVLSOVL
+      LPQVCVGNZVDVHLLVMVCVGUTVMSOVMLPQVCVJNZVDVKLLVNVCVJUTVNSOVNLPQVCBNZVDVALLV
+      OVCBUTVOSOVOLPQVFUSLFGVFUGALFCUHUIRUSVGFGZTZVITZVKLJKZLVRVKVHJKZVSVRVPVKV
+      TNVQVPVIUSVPUMUJALVGCUKUNVRVHLJVQVIUMOUOVSLNVRUPRUOUQUR $.
+  $}
+
+  ${
+    $d k m s t $.
+    $d k m A $.
+    $d k m B $.
+    $d k m J $.
+    $d k m N $.
+    $( Iterated shifts of free variables commute with ` /\n ` on
+       semiformulas, by induction with ~ sformshp1 and ~ fshan .  This is
+       set.mm infrastructure for codes of formulas, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshan $p |- ( ( ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) /\ J
+        e. NN0 ) -> ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X.
+        { ( A /\n B ) } ) ) ` J ) = ( ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh `
+        s ) ) , ( NN0 X. { A } ) ) ` J ) /\n ( seq 0 ( ( s e. _V , t e. _V |->
+        ( FSh ` s ) ) , ( NN0 X. { B } ) ) ` J ) ) ) $=
+      ( cfv wcel wa cfsh cn0 cann co cc0 wceq fveq2d oveq12d sseli syl adantr
+      vm vk csform cv cvv cmpo csn cseq c1 caddc id eqeq12d simpl sformss simpr
+      cxp fcannn0 syl2anc sformsh0 eqtr4d sformshp1 eqtrd sformshcl sformopshcl
+      jca fshan nn0indd ) BEUCGZHZCVHHZIZUAUDZFAUEUEFUDJGUFZKBCLMZUGUPNUHZGZVLV
+      MKBUGUPNUHZGZVLVMKCUGUPNUHZGZLMZONVOGZNVQGZNVSGZLMZOUBUDZVOGZWFVQGZWFVSGZ
+      LMZOZWFUIUJMZVOGZWLVQGZWLVSGZLMZODVOGZDVQGZDVSGZLMZOUAUBDVLNOZVPWBWAWEXAV
+      LNVOXAUKZPXAVRWCVTWDLXAVLNVQXBPXAVLNVSXBPQULVLWFOZVPWGWAWJXCVLWFVOXCUKZPX
+      CVRWHVTWILXCVLWFVQXDPXCVLWFVSXDPQULVLWLOZVPWMWAWPXEVLWLVOXEUKZPXEVRWNVTWO
+      LXEVLWLVQXFPXEVLWLVSXFPQULVLDOZVPWQWAWTXGVLDVOXGUKZPXGVRWRVTWSLXGVLDVQXHP
+      XGVLDVSXHPQULVKWBVNWEVKVNKHZWBVNOVKBKHZCKHZXIVKVIXJVIVJUMZVHKBEUNZRSVKVJX
+      KVIVJUOZVHKCXMRSBCUQURAVNKFUSSVKWCBWDCLVKVIWCBOXLABVHFUSSVKVJWDCOXNACVHFU
+      SSQUTVKWFKHZIZWKIZWMWHJGZWIJGZLMZWPXQWMWJJGZXTXQWMWGJGZYAXQXOWMYBOXPXOWKV
+      KXOUOTZAVNWFFVASXQWGWJJXPWKUOPVBXQWHKHZWIKHZIXRKHZXSKHZIYAXTOXQYDYEXQWHVH
+      HZYDXQVIXOIYHXQVIXOXPVIWKVKVIXOXLTTYCVEABWFEFVCSZVHKWHXMRSXQWIVHHZYEXQVJX
+      OIYJXQVJXOXPVJWKVKVJXOXNTTYCVEACWFEFVCSZVHKWIXMRSVEXQYFYGXQXRVHHZYFXQYHYL
+      YIWHEVDSVHKXRXMRSXQXSVHHZYGXQYJYMYKWIEVDSVHKXSXMRSVEWHWIVFURVBXQWNXRWOXSL
+      XQXOWNXROYCABWFFVASXQXOWOXSOYCACWFFVASQUTVG $.
+  $}
+
+  ${
+    $d k m s t $.
+    $d k m A $.
+    $d k m B $.
+    $d k m J $.
+    $d k m N $.
+    $( Iterated shifts of free variables commute with ` \/n ` on
+       semiformulas, by induction with ~ sformshp1 and ~ fshor .  This is
+       set.mm infrastructure for codes of formulas, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshor $p |- ( ( ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) /\ J
+        e. NN0 ) -> ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X.
+        { ( A \/n B ) } ) ) ` J ) = ( ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh `
+        s ) ) , ( NN0 X. { A } ) ) ` J ) \/n ( seq 0 ( ( s e. _V , t e. _V |->
+        ( FSh ` s ) ) , ( NN0 X. { B } ) ) ` J ) ) ) $=
+      ( cfv wcel wa cfsh cn0 corn co cc0 wceq fveq2d oveq12d sseli syl adantr
+      vm vk csform cv cvv cmpo csn cseq c1 caddc id eqeq12d simpl sformss simpr
+      cxp fcornn0 syl2anc sformsh0 eqtr4d sformshp1 eqtrd sformshcl sformopshcl
+      jca fshor nn0indd ) BEUCGZHZCVHHZIZUAUDZFAUEUEFUDJGUFZKBCLMZUGUPNUHZGZVLV
+      MKBUGUPNUHZGZVLVMKCUGUPNUHZGZLMZONVOGZNVQGZNVSGZLMZOUBUDZVOGZWFVQGZWFVSGZ
+      LMZOZWFUIUJMZVOGZWLVQGZWLVSGZLMZODVOGZDVQGZDVSGZLMZOUAUBDVLNOZVPWBWAWEXAV
+      LNVOXAUKZPXAVRWCVTWDLXAVLNVQXBPXAVLNVSXBPQULVLWFOZVPWGWAWJXCVLWFVOXCUKZPX
+      CVRWHVTWILXCVLWFVQXDPXCVLWFVSXDPQULVLWLOZVPWMWAWPXEVLWLVOXEUKZPXEVRWNVTWO
+      LXEVLWLVQXFPXEVLWLVSXFPQULVLDOZVPWQWAWTXGVLDVOXGUKZPXGVRWRVTWSLXGVLDVQXHP
+      XGVLDVSXHPQULVKWBVNWEVKVNKHZWBVNOVKBKHZCKHZXIVKVIXJVIVJUMZVHKBEUNZRSVKVJX
+      KVIVJUOZVHKCXMRSBCUQURAVNKFUSSVKWCBWDCLVKVIWCBOXLABVHFUSSVKVJWDCOXNACVHFU
+      SSQUTVKWFKHZIZWKIZWMWHJGZWIJGZLMZWPXQWMWJJGZXTXQWMWGJGZYAXQXOWMYBOXPXOWKV
+      KXOUOTZAVNWFFVASXQWGWJJXPWKUOPVBXQWHKHZWIKHZIXRKHZXSKHZIYAXTOXQYDYEXQWHVH
+      HZYDXQVIXOIYHXQVIXOXPVIWKVKVIXOXLTTYCVEABWFEFVCSZVHKWHXMRSXQWIVHHZYEXQVJX
+      OIYJXQVJXOXPVJWKVKVJXOXNTTYCVEACWFEFVCSZVHKWIXMRSVEXQYFYGXQXRVHHZYFXQYHYL
+      YIWHEVDSVHKXRXMRSXQXSVHHZYGXQYJYMYKWIEVDSVHKXSXMRSVEWHWIVFURVBXQWNXRWOXSL
+      XQXOWNXROYCABWFFVASXQXOWOXSOYCACWFFVASQUTVG $.
+  $}
+
+  ${
+    $d k m s t $.
+    $d k m A $.
+    $d k m J $.
+    $d k m N $.
+    $( Iterated shifts of free variables commute with ` A.n ` on
+       semiformulas, by induction with ~ sformshp1 and ~ fshal .  This is
+       set.mm infrastructure for codes of formulas, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshal $p |- ( ( A e. ( SForm ` N ) /\ J e. NN0 ) -> ( seq 0 ( ( s
+        e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { ( A.n ` A ) } ) ) ` J )
+        = ( A.n ` ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. {
+        A } ) ) ` J ) ) ) $=
+      ( vm cfv wcel cv cfsh cn0 caln cc0 wceq fveq2d eqeq12d sseli syl adantr
+      id vk csform cvv cmpo csn cxp c1 caddc co sformss fcalnn0 sformsh0 eqtr4d
+      cseq wa simpr sformshp1 eqtrd sformshcl sformopshcl fshal syl2anc nn0indd
+      jca ) BDUBGZHZFIZEAUCUCEIJGUDZKBLGZUEUFMUNZGZVGVHKBUEUFMUNZGZLGZNMVJGZMVL
+      GZLGZNUAIZVJGZVRVLGZLGZNZVRUGUHUIZVJGZWCVLGZLGZNCVJGZCVLGZLGZNFUACVGMNZVK
+      VOVNVQWJVGMVJWJTZOWJVMVPLWJVGMVLWKOOPVGVRNZVKVSVNWAWLVGVRVJWLTZOWLVMVTLWL
+      VGVRVLWMOOPVGWCNZVKWDVNWFWNVGWCVJWNTZOWNVMWELWNVGWCVLWOOOPVGCNZVKWGVNWIWP
+      VGCVJWPTZOWPVMWHLWPVGCVLWQOOPVFVOVIVQVFVIKHZVOVINVFBKHZWRVFVFWSVFTZVEKBDU
+      JZQRBUKRAVIKEULRVFVPBLVFVFVPBNWTABVEEULROUMVFVRKHZUOZWBUOZWDVTJGZLGZWFXDW
+      DWAJGZXFXDWDVSJGZXGXDXBWDXHNXCXBWBVFXBUPSZAVIVREUQRXDVSWAJXCWBUPOURXDVTKH
+      ZXEKHZXGXFNXDVTVEHZXJXDXCXLXDVFXBXCVFWBVFVFXBWTSSXIVDABVRDEUSRZVEKVTXAQRX
+      DXEVEHZXKXDXLXNXMVTDUTRVEKXEXAQRVTVAVBURXDWEXELXDXBWEXENXIABVREUQROUMVC
+      $.
+  $}
+
+  ${
+    $d k m s t $.
+    $d k m A $.
+    $d k m J $.
+    $d k m N $.
+    $( Iterated shifts of free variables commute with ` E.n ` on
+       semiformulas, by induction with ~ sformshp1 and ~ fshex .  This is
+       set.mm infrastructure for codes of formulas, with no Lean counterpart.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshex $p |- ( ( A e. ( SForm ` N ) /\ J e. NN0 ) -> ( seq 0 ( ( s
+        e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { ( E.n ` A ) } ) ) ` J )
+        = ( E.n ` ( seq 0 ( ( s e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. {
+        A } ) ) ` J ) ) ) $=
+      ( vm cfv wcel cv cfsh cn0 cexn cc0 wceq fveq2d eqeq12d sseli syl adantr
+      id vk csform cvv cmpo csn cxp c1 caddc co sformss fcexnn0 sformsh0 eqtr4d
+      cseq wa simpr sformshp1 eqtrd sformshcl sformopshcl fshex syl2anc nn0indd
+      jca ) BDUBGZHZFIZEAUCUCEIJGUDZKBLGZUEUFMUNZGZVGVHKBUEUFMUNZGZLGZNMVJGZMVL
+      GZLGZNUAIZVJGZVRVLGZLGZNZVRUGUHUIZVJGZWCVLGZLGZNCVJGZCVLGZLGZNFUACVGMNZVK
+      VOVNVQWJVGMVJWJTZOWJVMVPLWJVGMVLWKOOPVGVRNZVKVSVNWAWLVGVRVJWLTZOWLVMVTLWL
+      VGVRVLWMOOPVGWCNZVKWDVNWFWNVGWCVJWNTZOWNVMWELWNVGWCVLWOOOPVGCNZVKWGVNWIWP
+      VGCVJWPTZOWPVMWHLWPVGCVLWQOOPVFVOVIVQVFVIKHZVOVINVFBKHZWRVFVFWSVFTZVEKBDU
+      JZQRBUKRAVIKEULRVFVPBLVFVFVPBNWTABVEEULROUMVFVRKHZUOZWBUOZWDVTJGZLGZWFXDW
+      DWAJGZXFXDWDVSJGZXGXDXBWDXHNXCXBWBVFXBUPSZAVIVREUQRXDVSWAJXCWBUPOURXDVTKH
+      ZXEKHZXGXFNXDVTVEHZXJXDXCXLXDVFXBXCVFWBVFVFXBWTSSXIVDABVRDEUSRZVEKVTXAQRX
+      DXEVEHZXKXDXLXNXMVTDUTRVEKXEXAQRVTVAVBURXDWEXELXDXBWEXENXIABVREUQROUMVC
+      $.
+  $}
+
+  ${
+    $d c d g h k m s t $.
+    $d c d g h k m A $.
+    $d c d g h k m B $.
+    $d c d g h k m J $.
+    $d c d g h k m N $.
+    $( Every iterated shift of free variables of an atom ` ( A =n B ) ` over
+       semiterms with ` N ` bound variables is an atom built with ` =n ` over
+       semiterms with ` N ` bound variables, by induction with ~ sformshp1 and
+       ~ fsheq .  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformsheq $p |- ( ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) /\ J
+        e. NN0 ) -> E. c e. ( STerm ` N ) E. d e. ( STerm ` N ) ( seq 0 ( ( s
+        e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { ( A =n B ) } ) ) ` J ) =
+        ( c =n d ) ) $=
+      ( cfv wcel wa cn0 ceqn wceq wrex id eqidd eqeq12d syl adantr vm vk csterm
+      vg vh cv cvv cfsh cmpo co csn cxp cc0 c1 caddc fveq2d rexbidv simpl simpr
+      cseq stermelnn0 fceqnn0 syl2anc sformsh0 oveq12d rspc2ev cbvrex2vw simpld
+      syl3anc sylib stermoptshcl simprd sformshp1 eqtrd jca fsheq ex rexlimdvva
+      ctsh mpd nn0indd ) BEUCIZJZCWBJZKZUAUFZFAUGUGFUFUHIUILBCMUJZUKULUMUTZIZGU
+      FZHUFZMUJZNZHWBOZGWBOUMWHIZWLNZHWBOZGWBOZUBUFZWHIZWLNZHWBOZGWBOZWSUNUOUJZ
+      WHIZWLNZHWBOZGWBOZDWHIZWLNZHWBOZGWBOUAUBDWFUMNZWNWQGWBXLWMWPHWBXLWIWOWLWL
+      XLWFUMWHXLPUPXLWLQRUQUQWFWSNZWNXBGWBXMWMXAHWBXMWIWTWLWLXMWFWSWHXMPUPXMWLQ
+      RUQUQWFXDNZWNXGGWBXNWMXFHWBXNWIXEWLWLXNWFXDWHXNPUPXNWLQRUQUQWFDNZWNXKGWBX
+      OWMXJHWBXOWIXIWLWLXOWFDWHXOPUPXOWLQRUQUQWEWCWDWOWGNZWRWCWDURZWCWDUSZWEWGL
+      JZXPWEBLJZCLJZXSWEWCXTXQBEVASWEWDYAXRCEVASBCVBVCAWGLFVDSWPXPWOBWKMUJZNGHB
+      CWBWBWJBNZWOWOWLYBYCWOQYCWJBWKWKMYCPYCWKQVERWKCNZWOWOYBWGYDWOQYDBBWKCMYDB
+      QYDPVERVFVIWEWSLJZKZXCKZWTUDUFZUEUFZMUJZNZUEWBOUDWBOZXHYGXCYLYFXCUSXAYKWT
+      YHWKMUJZNGHUDUEWBWBWJYHNZWTWTWLYMYNWTQYNWJYHWKWKMYNPYNWKQVERWKYINZWTWTYMY
+      JYOWTQYOYHYHWKYIMYOYHQYOPVERVGVJYGYKXHUDUEWBWBYGYHWBJZYIWBJZKZKZYKXHYSYKK
+      ZYHVSIZWBJZYIVSIZWBJZXEUUAUUCMUJZNZXHYSUUBYKYSYPUUBYSYPYQYGYRUSZVHZYHEVKS
+      ZTYSUUDYKYSYQUUDYSYPYQUUGVLZYIEVKSZTYTXEYJUHIZUUEYTXEWTUHIZUULYTYEXEUUMNY
+      SYEYKYGYEYRYFYEXCWEYEUSTTTAWGWSFVMSYTWTYJUHYSYKUSUPVNYTYHLJZYILJZKUUALJZU
+      UCLJZKUULUUENYTUUNUUOYSUUNYKYSYPUUNUUHYHEVASTYSUUOYKYSYQUUOUUJYIEVASTVOYT
+      UUPUUQYSUUPYKYSUUBUUPUUIUUAEVASTYSUUQYKYSUUDUUQUUKUUCEVASTVOYHYIVPVCVNXFU
+      UFXEUUAWKMUJZNGHUUAUUCWBWBWJUUANZXEXEWLUURUUSXEQUUSWJUUAWKWKMUUSPUUSWKQVE
+      RWKUUCNZXEXEUURUUEUUTXEQUUTUUAUUAWKUUCMUUTUUAQUUTPVERVFVIVQVRVTWA $.
+  $}
+
+  ${
+    $d c d g h k m s t $.
+    $d c d g h k m A $.
+    $d c d g h k m B $.
+    $d c d g h k m J $.
+    $d c d g h k m N $.
+    $( Every iterated shift of free variables of an atom ` ( A =/=n B ) `
+       over semiterms with ` N ` bound variables is an atom built with ` =/=n `
+       over semiterms with ` N ` bound variables, by induction with ~ sformshp1
+       and ~ fshne .  This is set.mm infrastructure for codes of formulas, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshne $p |- ( ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) /\ J
+        e. NN0 ) -> E. c e. ( STerm ` N ) E. d e. ( STerm ` N ) ( seq 0 ( ( s
+        e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { ( A =/=n B ) } ) ) ` J )
+        = ( c =/=n d ) ) $=
+      ( cfv wcel wa cn0 cnen wceq wrex id eqidd eqeq12d syl adantr vm vk csterm
+      vg vh cv cvv cfsh cmpo co csn cxp cc0 c1 caddc fveq2d rexbidv simpl simpr
+      cseq stermelnn0 fcnenn0 syl2anc sformsh0 oveq12d rspc2ev cbvrex2vw simpld
+      syl3anc sylib stermoptshcl simprd sformshp1 eqtrd jca fshne ex rexlimdvva
+      ctsh mpd nn0indd ) BEUCIZJZCWBJZKZUAUFZFAUGUGFUFUHIUILBCMUJZUKULUMUTZIZGU
+      FZHUFZMUJZNZHWBOZGWBOUMWHIZWLNZHWBOZGWBOZUBUFZWHIZWLNZHWBOZGWBOZWSUNUOUJZ
+      WHIZWLNZHWBOZGWBOZDWHIZWLNZHWBOZGWBOUAUBDWFUMNZWNWQGWBXLWMWPHWBXLWIWOWLWL
+      XLWFUMWHXLPUPXLWLQRUQUQWFWSNZWNXBGWBXMWMXAHWBXMWIWTWLWLXMWFWSWHXMPUPXMWLQ
+      RUQUQWFXDNZWNXGGWBXNWMXFHWBXNWIXEWLWLXNWFXDWHXNPUPXNWLQRUQUQWFDNZWNXKGWBX
+      OWMXJHWBXOWIXIWLWLXOWFDWHXOPUPXOWLQRUQUQWEWCWDWOWGNZWRWCWDURZWCWDUSZWEWGL
+      JZXPWEBLJZCLJZXSWEWCXTXQBEVASWEWDYAXRCEVASBCVBVCAWGLFVDSWPXPWOBWKMUJZNGHB
+      CWBWBWJBNZWOWOWLYBYCWOQYCWJBWKWKMYCPYCWKQVERWKCNZWOWOYBWGYDWOQYDBBWKCMYDB
+      QYDPVERVFVIWEWSLJZKZXCKZWTUDUFZUEUFZMUJZNZUEWBOUDWBOZXHYGXCYLYFXCUSXAYKWT
+      YHWKMUJZNGHUDUEWBWBWJYHNZWTWTWLYMYNWTQYNWJYHWKWKMYNPYNWKQVERWKYINZWTWTYMY
+      JYOWTQYOYHYHWKYIMYOYHQYOPVERVGVJYGYKXHUDUEWBWBYGYHWBJZYIWBJZKZKZYKXHYSYKK
+      ZYHVSIZWBJZYIVSIZWBJZXEUUAUUCMUJZNZXHYSUUBYKYSYPUUBYSYPYQYGYRUSZVHZYHEVKS
+      ZTYSUUDYKYSYQUUDYSYPYQUUGVLZYIEVKSZTYTXEYJUHIZUUEYTXEWTUHIZUULYTYEXEUUMNY
+      SYEYKYGYEYRYFYEXCWEYEUSTTTAWGWSFVMSYTWTYJUHYSYKUSUPVNYTYHLJZYILJZKUUALJZU
+      UCLJZKUULUUENYTUUNUUOYSUUNYKYSYPUUNUUHYHEVASTYSUUOYKYSYQUUOUUJYIEVASTVOYT
+      UUPUUQYSUUPYKYSUUBUUPUUIUUAEVASTYSUUQYKYSUUDUUQUUKUUCEVASTVOYHYIVPVCVNXFU
+      UFXEUUAWKMUJZNGHUUAUUCWBWBWJUUANZXEXEWLUURUUSXEQUUSWJUUAWKWKMUUSPUUSWKQVE
+      RWKUUCNZXEXEUURUUEUUTXEQUUTUUAUUAWKUUCMUUTUUAQUUTPVERVFVIVQVRVTWA $.
+  $}
+
+  ${
+    $d c d g h k m s t $.
+    $d c d g h k m A $.
+    $d c d g h k m B $.
+    $d c d g h k m J $.
+    $d c d g h k m N $.
+    $( Every iterated shift of free variables of an atom ` ( A <n B ) ` over
+       semiterms with ` N ` bound variables is an atom built with ` <n ` over
+       semiterms with ` N ` bound variables, by induction with ~ sformshp1 and
+       ~ fshlt .  This is set.mm infrastructure for codes of formulas, with no
+       Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshlt $p |- ( ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) /\ J
+        e. NN0 ) -> E. c e. ( STerm ` N ) E. d e. ( STerm ` N ) ( seq 0 ( ( s
+        e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { ( A <n B ) } ) ) ` J ) =
+        ( c <n d ) ) $=
+      ( cfv wcel wa cn0 cltn wceq wrex id eqidd eqeq12d syl adantr vm vk csterm
+      vg vh cv cvv cfsh cmpo co csn cxp cc0 c1 caddc fveq2d rexbidv simpl simpr
+      cseq stermelnn0 fcltnn0 syl2anc sformsh0 oveq12d rspc2ev cbvrex2vw simpld
+      syl3anc sylib stermoptshcl simprd sformshp1 eqtrd jca fshlt ex rexlimdvva
+      ctsh mpd nn0indd ) BEUCIZJZCWBJZKZUAUFZFAUGUGFUFUHIUILBCMUJZUKULUMUTZIZGU
+      FZHUFZMUJZNZHWBOZGWBOUMWHIZWLNZHWBOZGWBOZUBUFZWHIZWLNZHWBOZGWBOZWSUNUOUJZ
+      WHIZWLNZHWBOZGWBOZDWHIZWLNZHWBOZGWBOUAUBDWFUMNZWNWQGWBXLWMWPHWBXLWIWOWLWL
+      XLWFUMWHXLPUPXLWLQRUQUQWFWSNZWNXBGWBXMWMXAHWBXMWIWTWLWLXMWFWSWHXMPUPXMWLQ
+      RUQUQWFXDNZWNXGGWBXNWMXFHWBXNWIXEWLWLXNWFXDWHXNPUPXNWLQRUQUQWFDNZWNXKGWBX
+      OWMXJHWBXOWIXIWLWLXOWFDWHXOPUPXOWLQRUQUQWEWCWDWOWGNZWRWCWDURZWCWDUSZWEWGL
+      JZXPWEBLJZCLJZXSWEWCXTXQBEVASWEWDYAXRCEVASBCVBVCAWGLFVDSWPXPWOBWKMUJZNGHB
+      CWBWBWJBNZWOWOWLYBYCWOQYCWJBWKWKMYCPYCWKQVERWKCNZWOWOYBWGYDWOQYDBBWKCMYDB
+      QYDPVERVFVIWEWSLJZKZXCKZWTUDUFZUEUFZMUJZNZUEWBOUDWBOZXHYGXCYLYFXCUSXAYKWT
+      YHWKMUJZNGHUDUEWBWBWJYHNZWTWTWLYMYNWTQYNWJYHWKWKMYNPYNWKQVERWKYINZWTWTYMY
+      JYOWTQYOYHYHWKYIMYOYHQYOPVERVGVJYGYKXHUDUEWBWBYGYHWBJZYIWBJZKZKZYKXHYSYKK
+      ZYHVSIZWBJZYIVSIZWBJZXEUUAUUCMUJZNZXHYSUUBYKYSYPUUBYSYPYQYGYRUSZVHZYHEVKS
+      ZTYSUUDYKYSYQUUDYSYPYQUUGVLZYIEVKSZTYTXEYJUHIZUUEYTXEWTUHIZUULYTYEXEUUMNY
+      SYEYKYGYEYRYFYEXCWEYEUSTTTAWGWSFVMSYTWTYJUHYSYKUSUPVNYTYHLJZYILJZKUUALJZU
+      UCLJZKUULUUENYTUUNUUOYSUUNYKYSYPUUNUUHYHEVASTYSUUOYKYSYQUUOUUJYIEVASTVOYT
+      UUPUUQYSUUPYKYSUUBUUPUUIUUAEVASTYSUUQYKYSUUDUUQUUKUUCEVASTVOYHYIVPVCVNXFU
+      UFXEUUAWKMUJZNGHUUAUUCWBWBWJUUANZXEXEWLUURUUSXEQUUSWJUUAWKWKMUUSPUUSWKQVE
+      RWKUUCNZXEXEUURUUEUUTXEQUUTUUAUUAWKUUCMUUTUUAQUUTPVERVFVIVQVRVTWA $.
+  $}
+
+  ${
+    $d c d g h k m s t $.
+    $d c d g h k m A $.
+    $d c d g h k m B $.
+    $d c d g h k m J $.
+    $d c d g h k m N $.
+    $( Every iterated shift of free variables of an atom ` ( A -.<n B ) `
+       over semiterms with ` N ` bound variables is an atom built with ` -.<n `
+       over semiterms with ` N ` bound variables, by induction with ~ sformshp1
+       and ~ fshnlt .  This is set.mm infrastructure for codes of formulas,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshnlt $p |- ( ( ( A e. ( STerm ` N ) /\ B e. ( STerm ` N ) ) /\ J
+        e. NN0 ) -> E. c e. ( STerm ` N ) E. d e. ( STerm ` N ) ( seq 0 ( ( s
+        e. _V , t e. _V |-> ( FSh ` s ) ) , ( NN0 X. { ( A -.<n B ) } ) ) ` J )
+        = ( c -.<n d ) ) $=
+      ( cfv wcel wa cn0 cnltn wceq wrex id eqidd eqeq12d syl adantr vm vk vg vh
+      csterm cv cvv cfsh cmpo co csn cxp cc0 cseq c1 caddc fveq2d rexbidv simpl
+      simpr stermelnn0 fcnltnn0 syl2anc oveq12d rspc2ev syl3anc cbvrex2vw sylib
+      sformsh0 simpld stermoptshcl simprd sformshp1 eqtrd jca fshnlt rexlimdvva
+      ctsh ex mpd nn0indd ) BEUEIZJZCWBJZKZUAUFZFAUGUGFUFUHIUILBCMUJZUKULUMUNZI
+      ZGUFZHUFZMUJZNZHWBOZGWBOUMWHIZWLNZHWBOZGWBOZUBUFZWHIZWLNZHWBOZGWBOZWSUOUP
+      UJZWHIZWLNZHWBOZGWBOZDWHIZWLNZHWBOZGWBOUAUBDWFUMNZWNWQGWBXLWMWPHWBXLWIWOW
+      LWLXLWFUMWHXLPUQXLWLQRURURWFWSNZWNXBGWBXMWMXAHWBXMWIWTWLWLXMWFWSWHXMPUQXM
+      WLQRURURWFXDNZWNXGGWBXNWMXFHWBXNWIXEWLWLXNWFXDWHXNPUQXNWLQRURURWFDNZWNXKG
+      WBXOWMXJHWBXOWIXIWLWLXOWFDWHXOPUQXOWLQRURURWEWCWDWOWGNZWRWCWDUSZWCWDUTZWE
+      WGLJZXPWEBLJZCLJZXSWEWCXTXQBEVASWEWDYAXRCEVASBCVBVCAWGLFVISWPXPWOBWKMUJZN
+      GHBCWBWBWJBNZWOWOWLYBYCWOQYCWJBWKWKMYCPYCWKQVDRWKCNZWOWOYBWGYDWOQYDBBWKCM
+      YDBQYDPVDRVEVFWEWSLJZKZXCKZWTUCUFZUDUFZMUJZNZUDWBOUCWBOZXHYGXCYLYFXCUTXAY
+      KWTYHWKMUJZNGHUCUDWBWBWJYHNZWTWTWLYMYNWTQYNWJYHWKWKMYNPYNWKQVDRWKYINZWTWT
+      YMYJYOWTQYOYHYHWKYIMYOYHQYOPVDRVGVHYGYKXHUCUDWBWBYGYHWBJZYIWBJZKZKZYKXHYS
+      YKKZYHVRIZWBJZYIVRIZWBJZXEUUAUUCMUJZNZXHYSUUBYKYSYPUUBYSYPYQYGYRUTZVJZYHE
+      VKSZTYSUUDYKYSYQUUDYSYPYQUUGVLZYIEVKSZTYTXEYJUHIZUUEYTXEWTUHIZUULYTYEXEUU
+      MNYSYEYKYGYEYRYFYEXCWEYEUTTTTAWGWSFVMSYTWTYJUHYSYKUTUQVNYTYHLJZYILJZKUUAL
+      JZUUCLJZKUULUUENYTUUNUUOYSUUNYKYSYPUUNUUHYHEVASTYSUUOYKYSYQUUOUUJYIEVASTV
+      OYTUUPUUQYSUUPYKYSUUBUUPUUIUUAEVASTYSUUQYKYSUUDUUQUUKUUCEVASTVOYHYIVPVCVN
+      XFUUFXEUUAWKMUJZNGHUUAUUCWBWBWJUUANZXEXEWLUURUUSXEQUUSWJUUAWKWKMUUSPUUSWK
+      QVDRWKUUCNZXEXEUURUUEUUTXEQUUTUUAUUAWKUUCMUUTUUAQUUTPVDRVEVFVSVQVTWA $.
+  $}
+
+  ${
+    $d a b c d e f g k n p x y z s t $.
+    $d a b c d e f g k n p x y z R $.
+    $( Structural induction on semiformulas, strengthening ~ sformind : in
+       the quantifier step one may assume the property both for the body ` a `
+       and for its shift ` ( FSh `` a ) ` .  Proved by applying ~ sformind to
+       the class of pairs whose iterated shifts all lie in ` R ` , using ~
+       sformshcl and the commutation lemmas ~ sformsheq , ~ sformshtop , ~
+       sformshan and ~ sformshal .  This is set.mm infrastructure for codes of
+       formulas, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sformshind $p |- ( ( ( A. n e. NN0 A. a e. ( STerm ` n ) A. b e. (
+        STerm ` n ) ( ( <. n , ( a =n b ) >. e. R /\ <. n , ( a =/=n b ) >. e.
+        R ) /\ ( <. n , ( a <n b ) >. e. R /\ <. n , ( a -.<n b ) >. e. R ) )
+        /\ A. n e. NN0 ( <. n , T.n >. e. R /\ <. n , F.n >. e. R ) ) /\ ( A. n
+        e. NN0 A. a e. ( SForm ` n ) A. b e. ( SForm ` n ) ( ( <. n , a >. e. R
+        /\ <. n , b >. e. R ) -> ( <. n , ( a /\n b ) >. e. R /\ <. n , ( a \/n
+        b ) >. e. R ) ) /\ A. n e. NN0 A. a e. ( SForm ` ( n + 1 ) ) ( ( <. ( n
+        + 1 ) , a >. e. R /\ <. ( n + 1 ) , ( FSh ` a ) >. e. R ) -> ( <. n , (
+        A.n ` a ) >. e. R /\ <. n , ( E.n ` a ) >. e. R ) ) ) ) -> A. n e. NN0
+        A. p e. ( SForm ` n ) <. n , p >. e. R ) $=
+      ( vk vz cop wcel wa cfv wral cn0 eqidd opeq12d eleq12d anbi12d adantr syl
+      wceq ve vf vg vx vs vt vy vc vd cv ceqn co cnen cltn csterm ctopn0 cbotn0
+      cnltn cann corn wi csform c1 caddc cfsh caln cexn oveq12d cbvralvw ralbii
+      ralbidv bitri fveq2d raleqbidv anbi12i biidd imbi12d cvv cmpo csn cxp cc0
+      id cseq copab wrex simpr simpld simprd jca sformsheq syl2anc simpll rspcv
+      mpd opeq2d eleq1d mpbird ex rexlimdvva ralrimiva stermelnn0 fceqnn0 simpl
+      wb sneqd xpeq2d seqeq3d fveq12d opelopabga sformshne sformshlt sformshnlt
+      bitrdi fcnenn0 fcltnn0 fcnltnn0 ralrimivva simplr sformshtop fctopnn0 a1i
+      sformshbot fcbotnn0 sformss sseli mpbid sylib sformshcl sformshan fcannn0
+      simprl sformshor fcornn0 peano2nn0 sformshp1 sformshal fcalnn0 sformshex
+      simprr fcexnn0 sformind 0nn0 sformsh0 ralimdvva sylbi ) BUJZDUJZEUJZUKULZ
+      HZAIZUUGUUHUUIUMULZHZAIZJZUUGUUHUUIUNULZHZAIZUUGUUHUUIURULZHZAIZJZJZEUUGU
+      OKZLZDUVELZBMLZUUGUPHZAIZUUGUQHZAIZJZBMLZJZUUGUUHHZAIZUUGUUIHZAIZJZUUGUUH
+      UUIUSULZHZAIZUUGUUHUUIUTULZHZAIZJZVAZEUUGVBKZLZDUWILZBMLZUUGVCVDULZUUHHZA
+      IZUWMUUHVEKZHZAIZJZUUGUUHVFKZHZAIZUUGUUHVGKZHZAIZJZVAZDUWMVBKZLZBMLZJZJUA
+      UJZUBUJZUCUJZUKULZHZAIZUXLUXMUXNUMULZHZAIZJZUXLUXMUXNUNULZHZAIZUXLUXMUXNU
+      RULZHZAIZJZJZUCUXLUOKZLZUBUYJLZUAMLZUXLUPHZAIZUXLUQHZAIZJZUAMLZJZUXLUXMHZ
+      AIZUXLUXNHZAIZJZUXLUXMUXNUSULZHZAIZUXLUXMUXNUTULZHZAIZJZVAZUCUXLVBKZLZUBV
+      UNLZUAMLZUXLVCVDULZUXMHZAIZVURUXMVEKZHZAIZJZUXLUXMVFKZHZAIZUXLUXMVGKZHZAI
+      ZJZVAZUBVURVBKZLZUAMLZJZJZUUGCUJZHZAIZCUWILBMLZUVOUYTUXKVVPUVHUYMUVNUYSUV
+      HUUGUXOHZAIZUUGUXRHZAIZJZUUGUYBHZAIZUUGUYEHZAIZJZJZUCUVELZUBUVELZBMLUYMUV
+      GVWNBMUVGUUGUUHUXNUKULZHZAIZUUGUUHUXNUMULZHZAIZJZUUGUUHUXNUNULZHZAIZUUGUU
+      HUXNURULZHZAIZJZJZUCUVELZDUVELVWNUVFVXJDUVEUVDVXIEUCUVEUUIUXNTZUUPVXAUVCV
+      XHVXKUULVWQUUOVWTVXKUUKVWPAAVXKUUGUUGUUJVWOVXKUUGNZVXKUUHUUHUUIUXNUKVXKUU
+      HNZVXKWCZVHOVXKANZPVXKUUNVWSAAVXKUUGUUGUUMVWRVXLVXKUUHUUHUUIUXNUMVXMVXNVH
+      OVXOPQVXKUUSVXDUVBVXGVXKUURVXCAAVXKUUGUUGUUQVXBVXLVXKUUHUUHUUIUXNUNVXMVXN
+      VHOVXOPVXKUVAVXFAAVXKUUGUUGUUTVXEVXLVXKUUHUUHUUIUXNURVXMVXNVHOVXOPQQVIVJV
+      XJVWMDUBUVEUUHUXMTZVXIVWLUCUVEVXPVXAVWFVXHVWKVXPVWQVWCVWTVWEVXPVWPVWBAAVX
+      PUUGUUGVWOUXOVXPUUGNZVXPUUHUXMUXNUXNUKVXPWCZVXPUXNNZVHOVXPANZPVXPVWSVWDAA
+      VXPUUGUUGVWRUXRVXQVXPUUHUXMUXNUXNUMVXRVXSVHOVXTPQVXPVXDVWHVXGVWJVXPVXCVWG
+      AAVXPUUGUUGVXBUYBVXQVXPUUHUXMUXNUXNUNVXRVXSVHOVXTPVXPVXFVWIAAVXPUUGUUGVXE
+      UYEVXQVXPUUHUXMUXNUXNURVXRVXSVHOVXTPQQVKVIVLVJVWNUYLBUAMUUGUXLTZVWMUYKUBU
+      VEUYJVYAUUGUXLUOVYAWCZVMZVYAVWLUYIUCUVEUYJVYCVYAVWFUYAVWKUYHVYAVWCUXQVWEU
+      XTVYAVWBUXPAAVYAUUGUXLUXOUXOVYBVYAUXONOVYAANZPVYAVWDUXSAAVYAUUGUXLUXRUXRV
+      YBVYAUXRNOVYDPQVYAVWHUYDVWJUYGVYAVWGUYCAAVYAUUGUXLUYBUYBVYBVYAUYBNOVYDPVY
+      AVWIUYFAAVYAUUGUXLUYEUYEVYBVYAUYENOVYDPQQVNVNVIVLUVMUYRBUAMVYAUVJUYOUVLUY
+      QVYAUVIUYNAAVYAUUGUXLUPUPVYBVYAUPNOVYDPVYAUVKUYPAAVYAUUGUXLUQUQVYBVYAUQNO
+      VYDPQVIVOUWLVUQUXJVVOUWLUUGUXMHZAIZUUGUXNHZAIZJZUUGVUFHZAIZUUGVUIHZAIZJZV
+      AZUCUWILZUBUWILZBMLVUQUWKVYQBMUWKUVQVYHJZUUGUUHUXNUSULZHZAIZUUGUUHUXNUTUL
+      ZHZAIZJZVAZUCUWILZDUWILVYQUWJWUGDUWIUWHWUFEUCUWIVXKUVTVYRUWGWUEVXKUVQUVQU
+      VSVYHVXKUVQVPVXKUVRVYGAAVXKUUGUUGUUIUXNVXLVXNOVXOPQVXKUWCWUAUWFWUDVXKUWBV
+      YTAAVXKUUGUUGUWAVYSVXLVXKUUHUUHUUIUXNUSVXMVXNVHOVXOPVXKUWEWUCAAVXKUUGUUGU
+      WDWUBVXLVXKUUHUUHUUIUXNUTVXMVXNVHOVXOPQVQVIVJWUGVYPDUBUWIVXPWUFVYOUCUWIVX
+      PVYRVYIWUEVYNVXPUVQVYFVYHVYHVXPUVPVYEAAVXPUUGUUGUUHUXMVXQVXROVXTPVXPVYHVP
+      QVXPWUAVYKWUDVYMVXPVYTVYJAAVXPUUGUUGVYSVUFVXQVXPUUHUXMUXNUXNUSVXRVXSVHOVX
+      TPVXPWUCVYLAAVXPUUGUUGWUBVUIVXQVXPUUHUXMUXNUXNUTVXRVXSVHOVXTPQVQVKVIVLVJV
+      YQVUPBUAMVYAVYPVUOUBUWIVUNVYAUUGUXLVBVYBVMZVYAVYOVUMUCUWIVUNWUHVYAVYIVUEV
+      YNVULVYAVYFVUBVYHVUDVYAVYEVUAAAVYAUUGUXLUXMUXMVYBVYAUXMNZOVYDPVYAVYGVUCAA
+      VYAUUGUXLUXNUXNVYBVYAUXNNOVYDPQVYAVYKVUHVYMVUKVYAVYJVUGAAVYAUUGUXLVUFVUFV
+      YBVYAVUFNOVYDPVYAVYLVUJAAVYAUUGUXLVUIVUIVYBVYAVUINOVYDPQVQVNVNVIVLUXJUWMU
+      XMHZAIZUWMVVAHZAIZJZUUGVVEHZAIZUUGVVHHZAIZJZVAZUBUXHLZBMLVVOUXIWVABMUXGWU
+      TDUBUXHVXPUWSWUNUXFWUSVXPUWOWUKUWRWUMVXPUWNWUJAAVXPUWMUWMUUHUXMVXPUWMNZVX
+      ROVXTPVXPUWQWULAAVXPUWMUWMUWPVVAWVBVXPUUHUXMVEVXRVMOVXTPQVXPUXBWUPUXEWURV
+      XPUXAWUOAAVXPUUGUUGUWTVVEVXQVXPUUHUXMVFVXRVMOVXTPVXPUXDWUQAAVXPUUGUUGUXCV
+      VHVXQVXPUUHUXMVGVXRVMOVXTPQVQVIVJWVAVVNBUAMVYAWUTVVLUBUXHVVMVYAUWMVURVBVY
+      AUUGUXLVCVCVDVYBVYAVCNVHZVMVYAWUNVVDWUSVVKVYAWUKVUTWUMVVCVYAWUJVUSAAVYAUW
+      MVURUXMUXMWVCWUIOVYDPVYAWULVVBAAVYAUWMVURVVAVVAWVCVYAVVANOVYDPQVYAWUPVVGW
+      URVVJVYAWUOVVFAAVYAUUGUXLVVEVVEVYBVYAVVENOVYDPVYAWUQVVIAAVYAUUGUXLVVHVVHV
+      YBVYAVVHNOVYDPQVQVNVIVLVOVOVVQVVSUDUJZFUJZUEUFVRVRUEUJVEKVSZMUGUJZVTZWAZW
+      BWDZKZHZAIZFMLZUDUGWEZIZCUWILBMLZVWAVVQUUKWVOIZUUNWVOIZJZUURWVOIZUVAWVOIZ
+      JZJZEUVELDUVELZBMLZUVIWVOIZUVKWVOIZJZBMLZJZUVPWVOIZUVRWVOIZJZUWBWVOIZUWEW
+      VOIZJZVAZEUWILDUWILZBMLZUWNWVOIZUXAWVOIZUXDWVOIZJZVAZDUXHLZBMLZJZJWVQVVQW
+      WKWXHVVQWWFWWJVVQWWEBMVVQUUGMIZJZWWDDEUVEUVEWXJUUHUVEIZUUIUVEIZJZJZWVTWWC
+      WXNWVRWVSWXNWVRUUGGUJZWVFMUUJVTZWAZWBWDZKZHZAIZGMLZWXNWYAGMWXNWXOMIZJZWXS
+      UHUJZUIUJZUKULZTZUIUVEWFUHUVEWFZWYAWYDWXMWYCWYIWYDWXKWXLWXNWXKWYCWXNWXKWX
+      LWXJWXMWGZWHZRWXNWXLWYCWXNWXKWXLWYJWIZRWJZWXNWYCWGZUFUUHUUIWXOUUGUEUHUIWK
+      WLWYDWYHWYAUHUIUVEUVEWYDWYEUVEIZWYFUVEIZJZJZWYHWYAWYRWYHJZWYAUUGWYGHZAIZW
+      YSXUAUUGWYEWYFUMULZHZAIZWYSXUAXUDJZUUGWYEWYFUNULZHZAIZUUGWYEWYFURULZHZAIZ
+      JZWYSUUGWYEUXNUKULZHZAIZUUGWYEUXNUMULZHZAIZJZUUGWYEUXNUNULZHZAIZUUGWYEUXN
+      URULZHZAIZJZJZUCUVELZXUEXULJZWYSVWNXVHWYSUYMVWNWYRUYMWYHWYDUYMWYQWXNUYMWY
+      CWXJUYMWXMVVQUYMWXIUYMUYSVVPWMRRRRZRWYSWXIUYMVWNVAZWYRWXIWYHWYDWXIWYQWXNW
+      XIWYCWXJWXIWXMVVQWXIWGZRZRRZRUYLVWNUAUUGMUXLUUGTZUYKVWMUBUYJUVEXVOUXLUUGU
+      OXVOWCZVMZXVOUYIVWLUCUYJUVEXVQXVOUYAVWFUYHVWKXVOUXQVWCUXTVWEXVOUXPVWBAAXV
+      OUXLUUGUXOUXOXVPXVOUXONOXVOANZPXVOUXSVWDAAXVOUXLUUGUXRUXRXVPXVOUXRNOXVRPQ
+      XVOUYDVWHUYGVWJXVOUYCVWGAAXVOUXLUUGUYBUYBXVPXVOUYBNOXVRPXVOUYFVWIAAXVOUXL
+      UUGUYEUYEXVPXVOUYENOXVRPQQVNVNWNZSWOWYSWYOVWNXVHVAZWYRWYOWYHWYRWYOWYPWYDW
+      YQWGZWHZRVWMXVHUBWYEUVEUXMWYETZVWLXVGUCUVEXWCVWFXUSVWKXVFXWCVWCXUOVWEXURX
+      WCVWBXUNAAXWCUUGUUGUXOXUMXWCUUGNZXWCUXMWYEUXNUXNUKXWCWCZXWCUXNNZVHOXWCANZ
+      PXWCVWDXUQAAXWCUUGUUGUXRXUPXWDXWCUXMWYEUXNUXNUMXWEXWFVHOXWGPQXWCVWHXVBVWJ
+      XVEXWCVWGXVAAAXWCUUGUUGUYBXUTXWDXWCUXMWYEUXNUXNUNXWEXWFVHOXWGPXWCVWIXVDAA
+      XWCUUGUUGUYEXVCXWDXWCUXMWYEUXNUXNURXWEXWFVHOXWGPQQVKWNZSWOWYSWYPXVHXVIVAZ
+      WYRWYPWYHWYRWYOWYPXWAWIZRXVGXVIUCWYFUVEUXNWYFTZXUSXUEXVFXULXWKXUOXUAXURXU
+      DXWKXUNWYTAAXWKUUGUUGXUMWYGXWKUUGNZXWKWYEWYEUXNWYFUKXWKWYENZXWKWCZVHOXWKA
+      NZPXWKXUQXUCAAXWKUUGUUGXUPXUBXWLXWKWYEWYEUXNWYFUMXWMXWNVHOXWOPQXWKXVBXUHX
+      VEXUKXWKXVAXUGAAXWKUUGUUGXUTXUFXWLXWKWYEWYEUXNWYFUNXWMXWNVHOXWOPXWKXVDXUJ
+      AAXWKUUGUUGXVCXUIXWLXWKWYEWYEUXNWYFURXWMXWNVHOXWOPQQWNZSWOWHWHWYSWXTWYTAW
+      YSWXSWYGUUGWYRWYHWGWPWQWRWSWTWOXAWXNWXIUUJMIZJWVRWYBXEWXNWXIXWQXVMWXNUUHM
+      IZUUIMIZXWQWXNWXKXWRWYKUUHUUGXBSZWXNWXLXWSWYLUUIUUGXBSZUUHUUIXCWLWJWVNWYB
+      UDUGUUGUUJMMWVDUUGTZWVGUUJTZJZWVNUUGWVEWXRKZHZAIZFMLWYBXXDWVMXXGFMXXDWVLX
+      XFAAXXDWVDUUGWVKXXEXXBXXCXDXXDWVEWVEWVJWXRXXDWVIWXQWVFWBXXDWVHWXPMXXDWVGU
+      UJXXBXXCWGXFXGXHXXDWVENXIOXXDANPVKXXGWYAFGMWVEWXOTZXXFWXTAAXXHUUGUUGXXEWX
+      SXXHUUGNZXXHWVEWXOWXRXXHWCZVMOXXHANZPVIXNXJSWRWXNWVSUUGWXOWVFMUUMVTZWAZWB
+      WDZKZHZAIZGMLZWXNXXQGMWYDXXOXUBTZUIUVEWFUHUVEWFZXXQWYDWXMWYCXXTWYMWYNUFUU
+      HUUIWXOUUGUEUHUIXKWLWYDXXSXXQUHUIUVEUVEWYRXXSXXQWYRXXSJZXXQXUDXYAXUAXUDXY
+      AXUEXULXYAXVHXVIXYAVWNXVHXYAUYMVWNWYRUYMXXSXVJRXYAWXIXVKWYRWXIXXSXVNRXVSS
+      WOXYAWYOXVTWYRWYOXXSXWBRXWHSWOXYAWYPXWIWYRWYPXXSXWJRXWPSWOWHWIXYAXXPXUCAX
+      YAXXOXUBUUGWYRXXSWGWPWQWRWSWTWOXAWXNWXIUUMMIZJWVSXXRXEWXNWXIXYBXVMWXNXWRX
+      WSXYBXWTXXAUUHUUIXOWLWJWVNXXRUDUGUUGUUMMMXXBWVGUUMTZJZWVNUUGWVEXXNKZHZAIZ
+      FMLXXRXYDWVMXYGFMXYDWVLXYFAAXYDWVDUUGWVKXYEXXBXYCXDXYDWVEWVEWVJXXNXYDWVIX
+      XMWVFWBXYDWVHXXLMXYDWVGUUMXXBXYCWGXFXGXHXYDWVENXIOXYDANPVKXYGXXQFGMXXHXYF
+      XXPAAXXHUUGUUGXYEXXOXXIXXHWVEWXOXXNXXJVMOXXKPVIXNXJSWRWJWXNWWAWWBWXNWWAUU
+      GWXOWVFMUUQVTZWAZWBWDZKZHZAIZGMLZWXNXYMGMWYDXYKXUFTZUIUVEWFUHUVEWFZXYMWYD
+      WXMWYCXYPWYMWYNUFUUHUUIWXOUUGUEUHUIXLWLWYDXYOXYMUHUIUVEUVEWYRXYOXYMWYRXYO
+      JZXYMXUHXYQXUHXUKXYQXUEXULXYQXVHXVIXYQVWNXVHXYQUYMVWNWYRUYMXYOXVJRXYQWXIX
+      VKWYRWXIXYOXVNRXVSSWOXYQWYOXVTWYRWYOXYOXWBRXWHSWOXYQWYPXWIWYRWYPXYOXWJRXW
+      PSWOWIWHXYQXYLXUGAXYQXYKXUFUUGWYRXYOWGWPWQWRWSWTWOXAWXNWXIUUQMIZJWWAXYNXE
+      WXNWXIXYRXVMWXNXWRXWSXYRXWTXXAUUHUUIXPWLWJWVNXYNUDUGUUGUUQMMXXBWVGUUQTZJZ
+      WVNUUGWVEXYJKZHZAIZFMLXYNXYTWVMYUCFMXYTWVLYUBAAXYTWVDUUGWVKYUAXXBXYSXDXYT
+      WVEWVEWVJXYJXYTWVIXYIWVFWBXYTWVHXYHMXYTWVGUUQXXBXYSWGXFXGXHXYTWVENXIOXYTA
+      NPVKYUCXYMFGMXXHYUBXYLAAXXHUUGUUGYUAXYKXXIXXHWVEWXOXYJXXJVMOXXKPVIXNXJSWR
+      WXNWWBUUGWXOWVFMUUTVTZWAZWBWDZKZHZAIZGMLZWXNYUIGMWYDYUGXUITZUIUVEWFUHUVEW
+      FZYUIWYDWXMWYCYULWYMWYNUFUUHUUIWXOUUGUEUHUIXMWLWYDYUKYUIUHUIUVEUVEWYRYUKY
+      UIWYRYUKJZYUIXUKYUMXUHXUKYUMXUEXULYUMXVHXVIYUMVWNXVHYUMUYMVWNWYRUYMYUKXVJ
+      RYUMWXIXVKWYRWXIYUKXVNRXVSSWOYUMWYOXVTWYRWYOYUKXWBRXWHSWOYUMWYPXWIWYRWYPY
+      UKXWJRXWPSWOWIWIYUMYUHXUJAYUMYUGXUIUUGWYRYUKWGWPWQWRWSWTWOXAWXNWXIUUTMIZJ
+      WWBYUJXEWXNWXIYUNXVMWXNXWRXWSYUNXWTXXAUUHUUIXQWLWJWVNYUJUDUGUUGUUTMMXXBWV
+      GUUTTZJZWVNUUGWVEYUFKZHZAIZFMLYUJYUPWVMYUSFMYUPWVLYURAAYUPWVDUUGWVKYUQXXB
+      YUOXDYUPWVEWVEWVJYUFYUPWVIYUEWVFWBYUPWVHYUDMYUPWVGUUTXXBYUOWGXFXGXHYUPWVE
+      NXIOYUPANPVKYUSYUIFGMXXHYURYUHAAXXHUUGUUGYUQYUGXXIXXHWVEWXOYUFXXJVMOXXKPV
+      IXNXJSWRWJWJXRXAVVQWWIBMWXJWWGWWHWXJWWGUUGWXOWVFMUPVTZWAZWBWDZKZHZAIZGMLZ
+      WXJYVEGMWXJWYCJZYVEUVJYVGUVJUVLYVGUYSUVMWXJUYSWYCVVQUYSWXIUYMUYSVVPXSRRYV
+      GWXIUYSUVMVAWXJWXIWYCXVLRUYRUVMUAUUGMXVOUYOUVJUYQUVLXVOUYNUVIAAXVOUXLUUGU
+      PUPXVPXVOUPNOXVRPXVOUYPUVKAAXVOUXLUUGUQUQXVPXVOUQNOXVRPQWNSWOZWHYVGYVDUVI
+      AYVGYVCUPUUGYVGWYCYVCUPTWXJWYCWGZUFWXOUEXTSWPWQWRXAWXJWXIUPMIZJWWGYVFXEWX
+      JWXIYVJXVLYVJWXJYAYBWJWVNYVFUDUGUUGUPMMXXBWVGUPTZJZWVNUUGWVEYVBKZHZAIZFML
+      YVFYVLWVMYVOFMYVLWVLYVNAAYVLWVDUUGWVKYVMXXBYVKXDYVLWVEWVEWVJYVBYVLWVIYVAW
+      VFWBYVLWVHYUTMYVLWVGUPXXBYVKWGXFXGXHYVLWVENXIOYVLANPVKYVOYVEFGMXXHYVNYVDA
+      AXXHUUGUUGYVMYVCXXIXXHWVEWXOYVBXXJVMOXXKPVIXNXJSWRWXJWWHUUGWXOWVFMUQVTZWA
+      ZWBWDZKZHZAIZGMLZWXJYWAGMYVGYWAUVLYVGUVJUVLYVHWIYVGYVTUVKAYVGYVSUQUUGYVGW
+      YCYVSUQTYVIUFWXOUEYCSWPWQWRXAWXJWXIUQMIZJWWHYWBXEWXJWXIYWCXVLYWCWXJYDYBWJ
+      WVNYWBUDUGUUGUQMMXXBWVGUQTZJZWVNUUGWVEYVRKZHZAIZFMLYWBYWEWVMYWHFMYWEWVLYW
+      GAAYWEWVDUUGWVKYWFXXBYWDXDYWEWVEWVEWVJYVRYWEWVIYVQWVFWBYWEWVHYVPMYWEWVGUQ
+      XXBYWDWGXFXGXHYWEWVENXIOYWEANPVKYWHYWAFGMXXHYWGYVTAAXXHUUGUUGYWFYVSXXIXXH
+      WVEWXOYVRXXJVMOXXKPVIXNXJSWRWJXAWJVVQWWTWXGVVQWWSBMWXJWWRDEUWIUWIWXJUUHUW
+      IIZUUIUWIIZJZJZWWNWWQYWLWWNJZWWOWWPYWMWWOUUGWXOWVFMUWAVTZWAZWBWDZKZHZAIZG
+      MLZYWMYWSGMYWMWYCJZYWSUUGWXOWVFMUUHVTZWAZWBWDZKZWXOWVFMUUIVTZWAZWBWDZKZUS
+      ULZHZAIZYXAYXLUUGYXEYXIUTULZHZAIZYXAUUGYXEHZAIZUUGYXIHZAIZJZYXLYXOJZYXAYX
+      QYXSYXAUUGWVEYXDKZHZAIZFMLZYXQYXAYXQGMLZYYEYWMYYFWYCYWMWWLYYFYWMWWLWWMYWL
+      WWNWGZWHYWMWXIXWRJWWLYYFXEYWMWXIXWRYWLWXIWWNWXJWXIYWKXVLRRZYWLXWRWWNYWLYW
+      IXWRYWLYWIYWJWXJYWKWGZWHZUWIMUUHUUGYEZYFSRZWJWVNYYFUDUGUUGUUHMMXXBWVGUUHT
+      ZJZWVNYYEYYFYYNWVMYYDFMYYNWVLYYCAAYYNWVDUUGWVKYYBXXBYYMXDYYNWVEWVEWVJYXDY
+      YNWVIYXCWVFWBYYNWVHYXBMYYNWVGUUHXXBYYMWGXFXGXHYYNWVENXIOYYNANPVKYYDYXQFGM
+      XXHYYCYXPAAXXHUUGUUGYYBYXEXXIXXHWVEWXOYXDXXJVMZOXXKPZVIXNXJSYGRYXQYYDGFMW
+      XOWVETZYXPYYCAAYYQUUGUUGYXEYYBYYQUUGNZYYQWXOWVEYXDYYQWCZVMZOYYQANZPVIYHYX
+      AWYCYYEYXQVAYWMWYCWGZYYDYXQFWXOMYYPWNSWOYXAUUGWVEYXHKZHZAIZFMLZYXSYXAYXSG
+      MLZUUUFYWMUUUGWYCYWMWWMUUUGYWMWWLWWMYYGWIYWMWXIXWSJWWMUUUGXEYWMWXIXWSYYHY
+      WLXWSWWNYWLYWJXWSYWLYWIYWJYYIWIZUWIMUUIYYKYFSRZWJWVNUUUGUDUGUUGUUIMMXXBWV
+      GUUITZJZWVNUUUFUUUGUUUKWVMUUUEFMUUUKWVLUUUDAAUUUKWVDUUGWVKUUUCXXBUUUJXDUU
+      UKWVEWVEWVJYXHUUUKWVIYXGWVFWBUUUKWVHYXFMUUUKWVGUUIXXBUUUJWGXFXGXHUUUKWVEN
+      XIOUUUKANPVKUUUEYXSFGMXXHUUUDYXRAAXXHUUGUUGUUUCYXIXXIXXHWVEWXOYXHXXJVMOXX
+      KPZVIXNXJSYGRYXSUUUEGFMYYQYXRUUUDAAYYQUUGUUGYXIUUUCYYRYYQWXOWVEYXHYYSVMOU
+      UUAPVIYHYXAWYCUUUFYXSVAUUUBUUUEYXSFWXOMUUULWNSWOWJYXAYXQVYHJZUUGYXEUXNUSU
+      LZHZAIZUUGYXEUXNUTULZHZAIZJZVAZUCUWILZYXTYYAVAZYXAVYQUUVBYXAVUQVYQYWMVUQW
+      YCYWLVUQWWNWXJVUQYWKVVQVUQWXIUYTVUQVVOYLRRRRYXAWXIVUQVYQVAYWMWXIWYCYYHRVU
+      PVYQUAUUGMXVOVUOVYPUBVUNUWIXVOUXLUUGVBXVPVMZXVOVUMVYOUCVUNUWIUUVDXVOVUEVY
+      IVULVYNXVOVUBVYFVUDVYHXVOVUAVYEAAXVOUXLUUGUXMUXMXVPXVOUXMNZOXVRPXVOVUCVYG
+      AAXVOUXLUUGUXNUXNXVPXVOUXNNOXVRPQXVOVUHVYKVUKVYMXVOVUGVYJAAXVOUXLUUGVUFVU
+      FXVPXVOVUFNOXVRPXVOVUJVYLAAXVOUXLUUGVUIVUIXVPXVOVUINOXVRPQVQVNVNWNSWOYXAY
+      XEUWIIZVYQUUVBVAYXAYWIWYCJUUVFYXAYWIWYCYWMYWIWYCYWLYWIWWNYYJRRZUUUBWJUFUU
+      HWXOUUGUEYISVYPUUVBUBYXEUWIUXMYXETZVYOUUVAUCUWIUUVHVYIUUUMVYNUUUTUUVHVYFY
+      XQVYHVYHUUVHVYEYXPAAUUVHUUGUUGUXMYXEUUVHUUGNZUUVHWCZOUUVHANZPUUVHVYHVPQUU
+      VHVYKUUUPVYMUUUSUUVHVYJUUUOAAUUVHUUGUUGVUFUUUNUUVIUUVHUXMYXEUXNUXNUSUUVJU
+      UVHUXNNZVHOUUVKPUUVHVYLUUURAAUUVHUUGUUGVUIUUUQUUVIUUVHUXMYXEUXNUXNUTUUVJU
+      UVLVHOUUVKPQVQVKWNSWOYXAYXIUWIIZUUVBUUVCVAYXAYWJWYCJUUVMYXAYWJWYCYWMYWJWY
+      CYWLYWJWWNUUUHRRZUUUBWJUFUUIWXOUUGUEYISUUVAUUVCUCYXIUWIUXNYXITZUUUMYXTUUU
+      TYYAUUVOYXQYXQVYHYXSUUVOYXQVPUUVOVYGYXRAAUUVOUUGUUGUXNYXIUUVOUUGNZUUVOWCZ
+      OUUVOANZPQUUVOUUUPYXLUUUSYXOUUVOUUUOYXKAAUUVOUUGUUGUUUNYXJUUVPUUVOYXEYXEU
+      XNYXIUSUUVOYXENZUUVQVHOUUVRPUUVOUUURYXNAAUUVOUUGUUGUUUQYXMUUVPUUVOYXEYXEU
+      XNYXIUTUUVSUUVQVHOUUVRPQVQWNSWOWOZWHYXAYWRYXKAYXAYWQYXJUUGYXAYWKWYCYWQYXJ
+      TYXAYWIYWJUUVGUUVNWJZUUUBUFUUHUUIWXOUUGUEYJWLWPWQWRXAYWMWXIUWAMIZJWWOYWTX
+      EYWMWXIUUWBYYHYWMXWRXWSUUWBYYLUUUIUUHUUIYKWLWJWVNYWTUDUGUUGUWAMMXXBWVGUWA
+      TZJZWVNUUGWVEYWPKZHZAIZFMLYWTUUWDWVMUUWGFMUUWDWVLUUWFAAUUWDWVDUUGWVKUUWEX
+      XBUUWCXDUUWDWVEWVEWVJYWPUUWDWVIYWOWVFWBUUWDWVHYWNMUUWDWVGUWAXXBUUWCWGXFXG
+      XHUUWDWVENXIOUUWDANPVKUUWGYWSFGMXXHUUWFYWRAAXXHUUGUUGUUWEYWQXXIXXHWVEWXOY
+      WPXXJVMOXXKPVIXNXJSWRYWMWWPUUGWXOWVFMUWDVTZWAZWBWDZKZHZAIZGMLZYWMUUWMGMYX
+      AUUWMYXOYXAYXLYXOUUVTWIYXAUUWLYXNAYXAUUWKYXMUUGYXAYWKWYCUUWKYXMTUUWAUUUBU
+      FUUHUUIWXOUUGUEYMWLWPWQWRXAYWMWXIUWDMIZJWWPUUWNXEYWMWXIUUWOYYHYWMXWRXWSUU
+      WOYYLUUUIUUHUUIYNWLWJWVNUUWNUDUGUUGUWDMMXXBWVGUWDTZJZWVNUUGWVEUUWJKZHZAIZ
+      FMLUUWNUUWQWVMUUWTFMUUWQWVLUUWSAAUUWQWVDUUGWVKUUWRXXBUUWPXDUUWQWVEWVEWVJU
+      UWJUUWQWVIUUWIWVFWBUUWQWVHUUWHMUUWQWVGUWDXXBUUWPWGXFXGXHUUWQWVENXIOUUWQAN
+      PVKUUWTUUWMFGMXXHUUWSUUWLAAXXHUUGUUGUUWRUUWKXXIXXHWVEWXOUUWJXXJVMOXXKPVIX
+      NXJSWRWJWSXRXAVVQWXFBMWXJWXEDUXHWXJUUHUXHIZJZWXAWXDUUXBWXAJZWXBWXCUUXCWXB
+      UUGWXOWVFMUWTVTZWAZWBWDZKZHZAIZGMLZUUXCUUXIGMUUXCWYCJZUUXIUUGYXEVFKZHZAIZ
+      UUXKUUXNUUGYXEVGKZHZAIZUUXKUWMYXEHZAIZUWMYXEVEKZHZAIZJZUUXNUUXQJZUUXKUUXS
+      UUYBUUXKUWMYYBHZAIZFMLZUUXSUUXKUUXSGMLZUUYGUUXCUUYHWYCUUXCWXAUUYHUUXBWXAW
+      GUUXCUWMMIZXWRJWXAUUYHXEUUXCUUYIXWRUUXBUUYIWXAUUXBWXIUUYIWXJWXIUUXAXVLRZU
+      UGYOSRUUXBXWRWXAUUXBUUXAXWRWXJUUXAWGZUXHMUUHUWMYEYFSRZWJWVNUUYHUDUGUWMUUH
+      MMWVDUWMTZYYMJZWVNUUYGUUYHUUYNWVMUUYFFMUUYNWVLUUYEAAUUYNWVDUWMWVKYYBUUYMY
+      YMXDUUYNWVEWVEWVJYXDUUYNWVIYXCWVFWBUUYNWVHYXBMUUYNWVGUUHUUYMYYMWGXFXGXHUU
+      YNWVENXIOUUYNANPVKUUYFUUXSFGMXXHUUYEUUXRAAXXHUWMUWMYYBYXEXXHUWMNYYOOXXKPZ
+      VIXNXJSYGRUUXSUUYFGFMYYQUUXRUUYEAAYYQUWMUWMYXEYYBYYQUWMNYYTOUUUAPVIYHZUUX
+      KWYCUUYGUUXSVAUUXCWYCWGZUUYFUUXSFWXOMUUYOWNSWOUUXKUWMWXOVCVDULZYXDKZHZAIZ
+      UUYBUUXKUUYGUVUAUUYPUUXKUUYRMIZUUYGUVUAVAUUXKWYCUVUBUUYQWXOYOSUUYFUVUAFUU
+      YRMWVEUUYRTZUUYEUUYTAAUVUCUWMUWMYYBUUYSUVUCUWMNUVUCWVEUUYRYXDUVUCWCVMOUVU
+      CANPWNSWOUUXKUUYTUUYAAUUXKUUYSUUXTUWMUUXKWYCUUYSUUXTTUUYQUFUUHWXOUEYPSWPW
+      QYGWJUUXKWVAUUYCUUYDVAZUUXKVVOWVAUUXCVVOWYCUUXBVVOWXAWXJVVOUUXAVVQVVOWXIU
+      YTVUQVVOYTRRRRUUXKWXIVVOWVAVAUUXCWXIWYCUUXBWXIWXAUUYJRZRVVNWVAUAUUGMXVOVV
+      LWUTUBVVMUXHXVOVURUWMVBXVOUXLUUGVCVCVDXVPXVOVCNVHZVMXVOVVDWUNVVKWUSXVOVUT
+      WUKVVCWUMXVOVUSWUJAAXVOVURUWMUXMUXMUVUFUUVEOXVRPXVOVVBWULAAXVOVURUWMVVAVV
+      AUVUFXVOVVANOXVRPQXVOVVGWUPVVJWURXVOVVFWUOAAXVOUXLUUGVVEVVEXVPXVOVVENOXVR
+      PXVOVVIWUQAAXVOUXLUUGVVHVVHXVPXVOVVHNOXVRPQVQVNWNSWOUUXKYXEUXHIZWVAUVUDVA
+      UUXKUUXAWYCJZUVUGUUXKUUXAWYCUUXCUUXAWYCUUXBUUXAWXAUUYKRRUUYQWJZUFUUHWXOUW
+      MUEYISWUTUVUDUBYXEUXHUUVHWUNUUYCWUSUUYDUUVHWUKUUXSWUMUUYBUUVHWUJUUXRAAUUV
+      HUWMUWMUXMYXEUUVHUWMNZUUVJOUUVKPUUVHWULUUYAAAUUVHUWMUWMVVAUUXTUVUJUUVHUXM
+      YXEVEUUVJVMOUUVKPQUUVHWUPUUXNWURUUXQUUVHWUOUUXMAAUUVHUUGUUGVVEUUXLUUVIUUV
+      HUXMYXEVFUUVJVMOUUVKPUUVHWUQUUXPAAUUVHUUGUUGVVHUUXOUUVIUUVHUXMYXEVGUUVJVM
+      OUUVKPQVQWNSWOWOZWHUUXKUUXHUUXMAUUXKUUXGUUXLUUGUUXKUVUHUUXGUUXLTUVUIUFUUH
+      WXOUWMUEYQSWPWQWRXAUUXCWXIUWTMIZJWXBUUXJXEUUXCWXIUVULUVUEUUXCXWRUVULUUYLU
+      UHYRSWJWVNUUXJUDUGUUGUWTMMXXBWVGUWTTZJZWVNUUGWVEUUXFKZHZAIZFMLUUXJUVUNWVM
+      UVUQFMUVUNWVLUVUPAAUVUNWVDUUGWVKUVUOXXBUVUMXDUVUNWVEWVEWVJUUXFUVUNWVIUUXE
+      WVFWBUVUNWVHUUXDMUVUNWVGUWTXXBUVUMWGXFXGXHUVUNWVENXIOUVUNANPVKUVUQUUXIFGM
+      XXHUVUPUUXHAAXXHUUGUUGUVUOUUXGXXIXXHWVEWXOUUXFXXJVMOXXKPVIXNXJSWRUUXCWXCU
+      UGWXOWVFMUXCVTZWAZWBWDZKZHZAIZGMLZUUXCUVVCGMUUXKUVVCUUXQUUXKUUXNUUXQUVUKW
+      IUUXKUVVBUUXPAUUXKUVVAUUXOUUGUUXKUVUHUVVAUUXOTUVUIUFUUHWXOUWMUEYSSWPWQWRX
+      AUUXCWXIUXCMIZJWXCUVVDXEUUXCWXIUVVEUVUEUUXCXWRUVVEUUYLUUHUUASWJWVNUVVDUDU
+      GUUGUXCMMXXBWVGUXCTZJZWVNUUGWVEUVUTKZHZAIZFMLUVVDUVVGWVMUVVJFMUVVGWVLUVVI
+      AAUVVGWVDUUGWVKUVVHXXBUVVFXDUVVGWVEWVEWVJUVUTUVVGWVIUVUSWVFWBUVVGWVHUVURM
+      UVVGWVGUXCXXBUVVFWGXFXGXHUVVGWVENXIOUVVGANPVKUVVJUVVCFGMXXHUVVIUVVBAAXXHU
+      UGUUGUVVHUVVAXXIXXHWVEWXOUVUTXXJVMOXXKPVIXNXJSWRWJWSXAXAWJWJWVOBCDEUUBSVV
+      QWVPVVTBCMUWIVVQWXIVVRUWIIZJZJZWVPVVTUVVMWVPJZUUGWBWVFMVVRVTZWAZWBWDZKZHZ
+      AIZVVTUVVNUUGWXOUVVQKZHZAIZGMLZUVVTUVVNWVPUVWDUVVMWVPWGUVVNWXIVVRMIZJWVPU
+      VWDXEUVVNWXIUVWEUVVMWXIWVPUVVMWXIUVVKVVQUVVLWGZWHRUVVMUVWEWVPUVVMUVVKUVWE
+      UVVMWXIUVVKUVWFWIZUWIMVVRYYKYFSRWJWVNUVWDUDUGUUGVVRMMXXBWVGVVRTZJZWVNUUGW
+      VEUVVQKZHZAIZFMLUVWDUVWIWVMUVWLFMUVWIWVLUVWKAAUVWIWVDUUGWVKUVWJXXBUVWHXDU
+      VWIWVEWVEWVJUVVQUVWIWVIUVVPWVFWBUVWIWVHUVVOMUVWIWVGVVRXXBUVWHWGXFXGXHUVWI
+      WVENXIOUVWIANPVKUVWLUVWCFGMXXHUVWKUVWBAAXXHUUGUUGUVWJUVWAXXIXXHWVEWXOUVVQ
+      XXJVMOXXKPVIXNXJSYGUVVNWBMIZUVWDUVVTVAUVWMUVVNUUCYBUVWCUVVTGWBMWXOWBTZUVW
+      BUVVSAAUVWNUUGUUGUVWAUVVRUVWNUUGNUVWNWXOWBUVVQUVWNWCVMOUVWNANPWNSWOUVVNUV
+      VSVVSAUVVNUVVRVVRUUGUVVNUVVKUVVRVVRTUVVMUVVKWVPUVWGRUFVVRUWIUEUUDSWPWQYGW
+      SUUEWOUUF $.
+  $}
+
 
 
 $(

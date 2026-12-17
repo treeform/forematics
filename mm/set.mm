@@ -404675,6 +404675,179 @@ $)
   $}
 
   ${
+    $d z D $.  $d z P $.  $d z R $.  $d z X $.  $d z A $.  $d z G $.  $d z N $.
+    $d z .- $.  $d z S $.
+    ngpelcbl.n $e |- N = ( norm ` G ) $.
+    ngpelcbl.x $e |- X = ( Base ` G ) $.
+    ngpelcbl.m $e |- .- = ( -g ` G ) $.
+    ngpelcbl.d $e |- D = ( dist ` G ) $.
+    ngpelcbl.s $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( Membership in a closed ball of a normed group, written as the set of
+       points within distance ` R ` of ` P ` , in terms of the norm of a
+       difference.  Compare ~ ngpelbl .  Ported from theorem
+       "mem__closedBall__iff__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ngpelcbl $p |- ( ( G e. NrmGrp /\ P e. X /\ A e. X ) -> ( A e. S <-> (
+        N ` ( A .- P ) ) <_ R ) ) $=
+      ( cngp wcel co cle wbr w3a cfv cblel simp3 biantrurd bicomd bitrid ngpdsr
+      wa breq1d bitrd ) GPQZDJQZBJQZUAZBFQZDBCRZESTZBDHRIUBZESTUPUNURUIZUOURABC
+      DEFJOUCUOURUTUOUNURULUMUNUDUEUFUGUOUQUSESDBCGHIJKLMNUHUJUK $.
+  $}
+
+  ${
+    $d z D $.  $d z P $.  $d z R $.  $d z X $.  $d z A $.  $d z G $.  $d z N $.
+    $d z .- $.  $d z S $.
+    ngpelcbl2.n $e |- N = ( norm ` G ) $.
+    ngpelcbl2.x $e |- X = ( Base ` G ) $.
+    ngpelcbl2.m $e |- .- = ( -g ` G ) $.
+    ngpelcbl2.d $e |- D = ( dist ` G ) $.
+    ngpelcbl2.s $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( Membership in a closed ball of a normed group, in terms of the norm
+       of the difference taken the other way.  Compare ~ ngpelbl2 .  Ported
+       from theorem "mem__closedBall__iff__norm'" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ngpelcbl2 $p |- ( ( G e. NrmGrp /\ P e. X /\ A e. X ) -> ( A e. S <-> (
+        N ` ( P .- A ) ) <_ R ) ) $=
+      ( cngp wcel co cle wbr w3a cfv cblel simp3 biantrurd bicomd bitrid breq1d
+      wa ngpds bitrd ) GPQZDJQZBJQZUAZBFQZDBCRZESTZDBHRIUBZESTUPUNURUIZUOURABCD
+      EFJOUCUOURUTUOUNURULUMUNUDUEUFUGUOUQUSESDBCGHIJKLMNUJUHUK $.
+  $}
+
+  ${
+    $d z D $.  $d z .0. $.  $d z R $.  $d z X $.  $d z A $.  $d z G $.
+    $d z N $.  $d z S $.
+    ngpelcbl0.n $e |- N = ( norm ` G ) $.
+    ngpelcbl0.x $e |- X = ( Base ` G ) $.
+    ngpelcbl0.z $e |- .0. = ( 0g ` G ) $.
+    ngpelcbl0.d $e |- D = ( dist ` G ) $.
+    ngpelcbl0.s0 $e |- S = { z e. X | ( .0. D z ) <_ R } $.
+    $( Membership in a closed ball around zero of a normed group.  Compare ~
+       ngpelbl0 .  Ported from theorem "mem__closedBall__zero__iff" in Lean's
+       Mathlib (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ngpelcbl0 $p |- ( ( G e. NrmGrp /\ A e. X ) -> ( A e. S <-> ( N ` A )
+        <_ R ) ) $=
+      ( cngp wcel cfv cle wbr syl wa co wb simpl cgrp ngpgrp grpidcl simpr eqid
+      csg ngpelcbl syl3anc wceq grpsubid1 syl2anc fveq2d breq1d bitrd ) FOPZBHP
+      ZUAZBEPZBIFUJQZUBZGQZDRSZBGQZDRSVAUSIHPZUTVBVFUCUSUTUDZVAFUEPZVHVAUSVJVIF
+      UFTZHFIKLUGTUSUTUHZABCIDEFVCGHJKVCUIZMNUKULVAVEVGDRVAVDBGVAVJUTVDBUMVKVLH
+      FVCBIKLVMUNUOUPUQUR $.
+  $}
+
+  ${
+    $d z D $.  $d z P $.  $d z R $.  $d z X $.  $d z A $.  $d z G $.  $d z N $.
+    $d z .- $.  $d z T $.
+    ngpelsph.n $e |- N = ( norm ` G ) $.
+    ngpelsph.x $e |- X = ( Base ` G ) $.
+    ngpelsph.m $e |- .- = ( -g ` G ) $.
+    ngpelsph.d $e |- D = ( dist ` G ) $.
+    ngpelsph.t $e |- T = { z e. X | ( P D z ) = R } $.
+    $( Membership in a sphere of a normed group, written as the set of
+       points at distance ` R ` from ` P ` , in terms of the norm of a
+       difference.  Compare ~ sphel .  Ported from theorem
+       "mem__sphere__iff__norm" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ngpelsph $p |- ( ( G e. NrmGrp /\ P e. X /\ A e. X ) -> ( A e. T <-> (
+        N ` ( A .- P ) ) = R ) ) $=
+      ( cngp wcel w3a co wceq cfv wa sphel simp3 biantrurd bicomd bitrid ngpdsr
+      eqeq1d bitrd ) GPQZDJQZBJQZRZBFQZDBCSZETZBDHSIUAZETUOUMUQUBZUNUQABCDEFJOU
+      CUNUQUSUNUMUQUKULUMUDUEUFUGUNUPUREDBCGHIJKLMNUHUIUJ $.
+  $}
+
+  ${
+    $d z D $.  $d z .0. $.  $d z R $.  $d z X $.  $d z A $.  $d z G $.
+    $d z N $.  $d z T $.
+    ngpelsph0.n $e |- N = ( norm ` G ) $.
+    ngpelsph0.x $e |- X = ( Base ` G ) $.
+    ngpelsph0.z $e |- .0. = ( 0g ` G ) $.
+    ngpelsph0.d $e |- D = ( dist ` G ) $.
+    ngpelsph0.t0 $e |- T = { z e. X | ( .0. D z ) = R } $.
+    $( Membership in a sphere around zero of a normed group.  Compare ~
+       ngpelsph .  Ported from theorem "mem__sphere__zero__iff__norm" in Lean's
+       Mathlib (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ngpelsph0 $p |- ( ( G e. NrmGrp /\ A e. X ) -> ( A e. T <-> ( N ` A ) =
+        R ) ) $=
+      ( cngp wcel wa cfv wceq syl csg co wb simpl ngpgrp grpidcl simpr ngpelsph
+      cgrp eqid syl3anc grpsubid1 syl2anc fveq2d eqeq1d bitrd ) FOPZBHPZQZBEPZB
+      IFUARZUBZGRZDSZBGRZDSUSUQIHPZURUTVDUCUQURUDZUSFUIPZVFUSUQVHVGFUETZHFIKLUF
+      TUQURUGZABCIDEFVAGHJKVAUJZMNUHUKUSVCVEDUSVBBGUSVHURVBBSVIVJHFVABIKLVKULUM
+      UNUOUP $.
+  $}
+
+  ${
+    nmleds.n $e |- N = ( norm ` G ) $.
+    nmleds.x $e |- X = ( Base ` G ) $.
+    nmleds.m $e |- .- = ( -g ` G ) $.
+    nmleds.d $e |- D = ( dist ` G ) $.
+    $( If the distance between two elements of a normed group is at most ` R
+       ` , the norm of the first is at most the norm of the second plus ` R ` .
+       Compare ~ nmlesub .  Ported from theorem
+       "norm__le__norm__add__const__of__dist__le" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmleds $p |- ( ( G e. NrmGrp /\ ( A e. X /\ B e. X ) /\ ( R e. RR /\ (
+        A D B ) <_ R ) ) -> ( N ` A ) <_ ( ( N ` B ) + R ) ) $=
+      ( wcel cr co cle wbr cfv nmcl syl2anc w3a caddc simp1 simp2 simpld simprd
+      cngp cgrp ngpgrp syl grpsubcl syl3anc readdcld simp3 nmlesub ngpds breq1d
+      wa wceq mpbid leadd2d letrd ) EUGMZAHMZBHMZURZDNMZABCOZDPQZURZUAZAGRZBGRZ
+      ABFOZGRZUBOZVMDUBOZVKVCVDVLNMVCVFVJUCZVKVDVEVCVFVJUDZUEZAEGHJISTVKVMVOVKV
+      CVEVMNMVRVKVDVEVSUFZBEGHJISTZVKVCVNHMZVONMVRVKEUHMZVDVEWCVKVCWDVREUIUJVTW
+      AHEFABJKUKULVNEGHJISTZUMVKVMDWBVKVGVIVCVFVJUNZUEZUMVKVCVDVEVLVPPQVRVTWAAB
+      EFGHJIKUOULVKVODPQZVPVQPQVKVIWHVKVGVIWFUFVKVHVODPVKVCVDVEVHVOUSVRVTWAABCE
+      FGHIJKLUPULUQUTVKVODVMWEWGWBVAUTVB $.
+  $}
+
+  ${
+    $d z D $.  $d z P $.  $d z R $.  $d z X $.  $d z A $.  $d z G $.  $d z N $.
+    $d z S $.
+    nmlecbl.n $e |- N = ( norm ` G ) $.
+    nmlecbl.x $e |- X = ( Base ` G ) $.
+    nmlecbl.d $e |- D = ( dist ` G ) $.
+    nmlecbl.s $e |- S = { z e. X | ( P D z ) <_ R } $.
+    $( The norm of an element of a closed ball in a normed group is at most
+       the norm of the center plus the radius.  Compare ~ nmltbl .  Ported from
+       theorem "norm__le__of__mem__closedBall" in Lean's Mathlib
+       (Mathlib.Analysis.Normed.Group.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    nmlecbl $p |- ( ( G e. NrmGrp /\ R e. RR /\ ( P e. X /\ A e. S ) ) -> (
+        N ` A ) <_ ( ( N ` P ) + R ) ) $=
+      ( wcel wa co cle wbr cfv syl3anc cngp w3a caddc simp1 simp3r cblel simpld
+      cr sylib simp3l jca simp2 simprd csg wceq eqid ngpdsr ngpds eqtr4d breq1d
+      mpbid nmleds ) GUANZEUHNZDINZBFNZOZUBZVCBINZVEOVDBDCPZEQRZOBHSDHSEUCPQRVC
+      VDVGUDZVHVIVEVHVIDBCPZEQRZVHVFVIVNOVCVDVEVFUEABCDEFIMUFUIZUGZVCVDVEVFUJZU
+      KVHVDVKVCVDVGULVHVNVKVHVIVNVOUMVHVMVJEQVHVMBDGUNSZPHSZVJVHVCVEVIVMVSUOVLV
+      QVPDBCGVRHIJKVRUPZLUQTVHVCVIVEVJVSUOVLVPVQBDCGVRHIJKVTLURTUSUTVAUKBDCEGVR
+      HIJKVTLVBT $.
+  $}
+
+  ${
     sgrim.x $e |- X = ( T |`s U ) $.
     sgrim.d $e |- D = ( dist ` T ) $.
     sgrim.e $e |- E = ( dist ` X ) $.

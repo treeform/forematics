@@ -285345,6 +285345,321 @@ $)
   $}
 
   ${
+    odnndvds.o $e |- O = ( od ` G ) $.
+    odnndvds.y $e |- Y = ( Base ` H ) $.
+    odnndvds.q $e |- P = ( od ` H ) $.
+    $( An element whose order divides the order of an element of finite
+       order has finite order.  Finite order is written as a positive order.
+       Ported from theorem "IsOfFinOrder.mono" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odnndvds $p |- ( ( C e. Y /\ ( O ` A ) e. NN /\ ( P ` C ) || ( O ` A )
+        ) -> ( P ` C ) e. NN ) $=
+      ( wcel cfv cn cdvds wbr w3a cc0 wne syl wceq cn0 simp1 simp2 nnne0d simp3
+      odcl breq1 syl5ibcom cz wb nnzd 0dvds sylibd necon3d mpd elnnne0 sylanbrc
+      ) BGKZAFLZMKZBCLZUSNOZPZVAUAKZVAQRZVAMKVCURVDURUTVBUBBECGIJUFSVCUSQRVEVCU
+      SURUTVBUCZUDVCVAQUSQVCVAQTZQUSNOZUSQTZVCVBVGVHURUTVBUEVAQUSNUGUHVCUSUIKVH
+      VIUJVCUSVFUKUSULSUMUNUOVAUPUQ $.
+  $}
+
+  ${
+    odnnmulg.b $e |- X = ( Base ` G ) $.
+    odnnmulg.o $e |- O = ( od ` G ) $.
+    odnnmulg.t $e |- .x. = ( .g ` G ) $.
+    $( A multiple of an element of finite order of a monoid has finite
+       order.  Compare ~ mndodmulg2 .  Ported from theorem "IsOfFinOrder.pow"
+       in Lean's Mathlib (Mathlib.GroupTheory.OrderOfElement).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    odnnmulg $p |- ( ( ( G e. Mnd /\ A e. X /\ N e. NN0 ) /\ ( O ` A ) e.
+        NN ) -> ( O ` ( N .x. A ) ) e. NN ) $=
+      ( cmnd wcel cn0 w3a cfv cn wa co cdvds wbr syl3anc simpl1 mulgnn0cl simpr
+      simpl3 simpl2 mndodmulg2 adantr odnndvds ) CJKZAFKZDLKZMZAENZOKZPZDABQZFK
+      ZUNUPENZUMRSZUROKUOUIUKUJUQUIUJUKUNUAUIUJUKUNUDUIUJUKUNUEFBCDAGIUBTULUNUC
+      ULUSUNABCDEFGHIUFUGAUPECCEFHGHUHT $.
+  $}
+
+  ${
+    odnnmulgz.b $e |- X = ( Base ` G ) $.
+    odnnmulgz.o $e |- O = ( od ` G ) $.
+    odnnmulgz.t $e |- .x. = ( .g ` G ) $.
+    $( An integer multiple of an element of finite order of a group has
+       finite order.  Compare ~ odmulg2 .  Ported from theorem
+       "IsOfFinOrder.zpow" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odnnmulgz $p |- ( ( ( G e. Grp /\ A e. X /\ N e. ZZ ) /\ ( O ` A ) e.
+        NN ) -> ( O ` ( N .x. A ) ) e. NN ) $=
+      ( cgrp wcel cz w3a cfv cn wa co cdvds wbr syl3anc simpl1 odmulg2 odnndvds
+      simpl3 simpl2 mulgcl simpr adantr ) CJKZAFKZDLKZMZAENZOKZPZDABQZFKZUNUPEN
+      ZUMRSZUROKUOUIUKUJUQUIUJUKUNUAUIUJUKUNUDUIUJUKUNUEFBCDAGIUFTULUNUGULUSUNA
+      BCDEFGHIUBUHAUPECCEFHGHUCT $.
+  $}
+
+  ${
+    odnnmhm.b $e |- X = ( Base ` G ) $.
+    odnnmhm.o $e |- O = ( od ` G ) $.
+    odnnmhm.q $e |- P = ( od ` H ) $.
+    $( The image of an element of finite order under a monoid homomorphism
+       has finite order.  Compare ~ odmhmdvds .  Ported from theorem
+       "MonoidHom.isOfFinOrder" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odnnmhm $p |- ( ( F e. ( G MndHom H ) /\ A e. X /\ ( O ` A ) e. NN ) ->
+        ( P ` ( F ` A ) ) e. NN ) $=
+      ( cmhm co wcel cfv cn w3a cbs cdvds wbr syl2anc simp1 eqid mhmf syl simp2
+      wf ffvelcdm simp3 odmhmdvds odnndvds syl3anc ) CDEKLMZAGMZAFNZOMZPZACNZEQ
+      NZMZUOUQBNZUNRSZUTOMUPGURCUFZUMUSUPULVBULUMUOUAZGURDECHURUBZUCUDULUMUOUEZ
+      GURACUGTULUMUOUHUPULUMVAVCVEABCDEFGHIJUITAUQBDEFURIVDJUJUK $.
+  $}
+
+  ${
+    odaddlcm.b $e |- X = ( Base ` G ) $.
+    odaddlcm.o $e |- O = ( od ` G ) $.
+    odaddlcm.p $e |- .+ = ( +g ` G ) $.
+    $( The order of a sum of two commuting elements of a monoid divides the
+       least common multiple of their orders.  Compare ~ odadd1 , which is
+       stated for Abelian groups.  Ported from theorem
+       "Commute.orderOf__mul__dvd__lcm" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odaddlcm $p |- ( ( ( G e. Mnd /\ A e. X /\ B e. X ) /\ ( A .+ B ) = ( B
+        .+ A ) ) -> ( O ` ( A .+ B ) ) || ( ( O ` A ) lcm ( O ` B ) ) ) $=
+      ( wcel co wceq cfv cdvds wbr cn0 syl syl2anc wb oddvdsnn0 cmnd w3a wa cmg
+      clcm c0g simpl1 cz simpl2 odcl nn0zd lcmcl simpr eqid mndmulgdi syl131anc
+      simpl3 dvdslcm simpld syl3anc simprd oveq12d mndidcl mndlid 3eqtrd adantr
+      mpbid mndcl mpbird ) DUAJZAFJZBFJZUBZABCKZBACKLZUCZVNEMAEMZBEMZUEKZNOZVSV
+      NDUDMZKZDUFMZLZVPWBVSAWAKZVSBWAKZCKZWCWCCKZWCVPVJVSPJZVKVLVOWBWGLVJVKVLVO
+      UGZVPVQUHJZVRUHJZWIVPVQVPVKVQPJVJVKVLVOUIZADEFGHUJQUKZVPVRVPVLVRPJVJVKVLV
+      OUQZBDEFGHUJQUKZVQVRULRZWMWOVMVOUMFCWADVSABGWAUNZIUOUPVPWEWCWFWCCVPVQVSNO
+      ZWEWCLZVPWSVRVSNOZVPWKWLWSXAUCWNWPVQVRURRZUSVPVJVKWIWSWTSWJWMWQAWADVSEFWC
+      GHWRWCUNZTUTVGVPXAWFWCLZVPWSXAXBVAVPVJVLWIXAXDSWJWOWQBWADVSEFWCGHWRXCTUTV
+      GVBVPVJWCFJZWHWCLWJVPVJXEWJFDWCGXCVCQFCDWCWCGIXCVDRVEVPVJVNFJZWIVTWDSWJVM
+      XFVOFCDABGIVHVFWQVNWADVSEFWCGHWRXCTUTVI $.
+  $}
+
+  ${
+    odaddmul.b $e |- X = ( Base ` G ) $.
+    odaddmul.o $e |- O = ( od ` G ) $.
+    odaddmul.p $e |- .+ = ( +g ` G ) $.
+    $( The order of a sum of two commuting elements of a monoid divides the
+       product of their orders.  Ported from theorem
+       "Commute.orderOf__mul__dvd__mul__orderOf" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odaddmul $p |- ( ( ( G e. Mnd /\ A e. X /\ B e. X ) /\ ( A .+ B ) = ( B
+        .+ A ) ) -> ( O ` ( A .+ B ) ) || ( ( O ` A ) x. ( O ` B ) ) ) $=
+      ( wcel co wa cfv cdvds wbr cz cn0 odcl syl nn0zd cmnd w3a odaddlcm simpl2
+      wceq clcm cmul simpl3 dvdsmul1 syl2anc dvdsmul2 wi zmulcld lcmdvds mp2and
+      syl3anc mndcl adantr lcmcl dvdstr ) DUAJZAFJZBFJZUBZABCKZBACKUEZLZVEEMZAE
+      MZBEMZUFKZNOZVKVIVJUGKZNOZVHVMNOZABCDEFGHIUCVGVIVMNOZVJVMNOZVNVGVIPJZVJPJ
+      ZVPVGVIVGVBVIQJVAVBVCVFUDADEFGHRSTZVGVJVGVCVJQJVAVBVCVFUHBDEFGHRSTZVIVJUI
+      UJVGVRVSVQVTWAVIVJUKUJVGVMPJZVRVSVPVQLVNULVGVIVJVTWAUMZVTWAVMVIVJUNUPUOVG
+      VHPJVKPJWBVLVNLVOULVGVHVGVEFJZVHQJVDWDVFFCDABGIUQURVEDEFGHRSTVGVKVGVRVSVK
+      QJVTWAVIVJUSUJTWCVHVKVMUTUPUO $.
+  $}
+
+  ${
+    odaddnn.b $e |- X = ( Base ` G ) $.
+    odaddnn.o $e |- O = ( od ` G ) $.
+    odaddnn.p $e |- .+ = ( +g ` G ) $.
+    $( The sum of two commuting elements of finite order of a monoid has
+       finite order.  Compare ~ torsubg .  Ported from theorem
+       "Commute.isOfFinOrder__mul" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odaddnn $p |- ( ( ( ( G e. Mnd /\ A e. X /\ B e. X ) /\ ( A .+ B ) = (
+        B .+ A ) ) /\ ( ( O ` A ) e. NN /\ ( O ` B ) e. NN ) ) -> ( O ` ( A .+
+        B ) ) e. NN ) $=
+      ( wcel co wceq wa cfv cn cc0 wne syl cdvds wbr w3a cn0 simpl mndcl adantr
+      cmnd odcl cmul simprl simprr nnmulcld odaddmul breq1 syl5ibcom cz wb nnzd
+      nnne0d 0dvds sylibd necon3d mpd elnnne0 sylanbrc ) DUFJAFJBFJUAZABCKZBACK
+      LZMZAENZOJZBENZOJZMZMZVFENZUBJZVOPQZVOOJVNVFFJZVPVNVHVRVHVMUCZVEVRVGFCDAB
+      GIUDUERVFDEFGHUGRVNVIVKUHKZPQVQVNVTVNVIVKVHVJVLUIVHVJVLUJUKZURVNVOPVTPVNV
+      OPLZPVTSTZVTPLZVNVOVTSTZWBWCVNVHWEVSABCDEFGHIULRVOPVTSUMUNVNVTUOJWCWDUPVN
+      VTWAUQVTUSRUTVAVBVOVCVD $.
+  $}
+
+  ${
+    odcmnaddnn.b $e |- X = ( Base ` G ) $.
+    odcmnaddnn.o $e |- O = ( od ` G ) $.
+    odcmnaddnn.p $e |- .+ = ( +g ` G ) $.
+    $( The sum of two elements of finite order of a commutative monoid has
+       finite order.  Compare ~ odaddnn .  Ported from theorem
+       "IsOfFinOrder.mul" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odcmnaddnn $p |- ( ( ( G e. CMnd /\ A e. X /\ B e. X ) /\ ( ( O ` A )
+        e. NN /\ ( O ` B ) e. NN ) ) -> ( O ` ( A .+ B ) ) e. NN ) $=
+      ( ccmn wcel w3a cfv cn wa cmnd co wceq syl jca simpl1 cmnmnd 3jca syl3anc
+      simpl2 simpl3 cmncom simpr odaddnn ) DJKZAFKZBFKZLZAEMNKBEMNKOZOZDPKZUKUL
+      LZABCQZBACQRZOZUNOUREMNKUOUTUNUOUQUSUOUPUKULUOUJUPUJUKULUNUAZDUBSUJUKULUN
+      UEZUJUKULUNUFZUCUOUJUKULUSVAVBVCFCDABGIUGUDTUMUNUHTABCDEFGHIUIS $.
+  $}
+
+  ${
+    odlcmadd.b $e |- X = ( Base ` G ) $.
+    odlcmadd.o $e |- O = ( od ` G ) $.
+    odlcmadd.p $e |- .+ = ( +g ` G ) $.
+    $( The order of the second of two commuting elements of a group divides
+       the least common multiple of the orders of the first and of the sum.
+       Mathlib states this for monoids.  Ported from theorem
+       "Commute.orderOf__dvd__lcm__mul" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odlcmadd $p |- ( ( ( G e. Grp /\ A e. X /\ B e. X ) /\ ( A .+ B ) = ( B
+        .+ A ) ) -> ( O ` B ) || ( ( O ` A ) lcm ( O ` ( A .+ B ) ) ) ) $=
+      ( wcel w3a co wceq wa cfv clcm cdvds syl3anc syl syl2anc cgrp cminusg jca
+      simpl1 simpl2 simpl3 simpr eqid grpcomcan1 fveq2d cmnd wbr grpcl grpinvcl
+      grpmnd 3jca oveq2d grpcomcan4 eqtrd eqtr4d odaddlcm odinv cn0 odcl lcmcom
+      cz nn0zd breqtrd eqbrtrrd ) DUAJZAFJZBFJZKZABCLZBACLZMZNZVNADUBOZOZCLZEOZ
+      BEOAEOZVNEOZPLZQVQVTBEVQVJVKVLNZVPVTBMVJVKVLVPUDZVQVKVLVJVKVLVPUEZVJVKVLV
+      PUFZUCZVMVPUGZFCDVRABGIVRUHZUIRZUJVQWAWCVSEOZPLZWDQVQDUKJZVNFJZVSFJZKZVTV
+      SVNCLZMZNWAWNQULVQWRWTVQWOWPWQVQVJWOWFDUOSVQVJVKVLWPWFWGWHFCDABGIUMRZVQVJ
+      VKWQWFWGFDVRAGWKUNTUPVQVTBWSWLVQWSVSVOCLZBVQVNVOVSCWJUQVQVJWEVPXBBMWFWIWJ
+      FCDVRABGIWKURRUSUTUCVNVSCDEFGHIVASVQWNWCWBPLZWDVQWMWBWCPVQVJVKWMWBMWFWGAD
+      VREFHWKGVBTUQVQWCVFJWBVFJXCWDMVQWCVQWPWCVCJXAVNDEFGHVDSVGVQWBVQVKWBVCJWGA
+      DEFGHVDSVGWCWBVETUSVHVI $.
+  $}
+
+  ${
+    $d y A $.
+    $d y G $.
+    $d y O $.
+    $d y X $.
+    $d y .x. $.
+    $d y .0. $.
+    odnnrex.b $e |- X = ( Base ` G ) $.
+    odnnrex.o $e |- O = ( od ` G ) $.
+    odnnrex.t $e |- .x. = ( .g ` G ) $.
+    odnnrex.z $e |- .0. = ( 0g ` G ) $.
+    $( An element has finite order exactly when some positive multiple of it
+       is the identity.  Compare ~ odeq0 .  Ported from theorem
+       "isOfFinOrder__iff__pow__eq__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odnnrex $p |- ( A e. X -> ( ( O ` A ) e. NN <-> E. y e. NN ( y .x. A )
+        = .0. ) ) $=
+      ( wcel cfv cn cc0 wne cv co wrex wn wceq cn0 odcl elnnne0 baib wral odeq0
+      wb syl necon3abid rexnal nne rexbii bitr3i bitrdi bitrd ) BFLZBEMZNLZUROP
+      ZAQBCRZGUAZANSZUQURUBLZUSUTUHBDEFHIUCUSVDUTURUDUEUIUQUTVAGPZANUFZTZVCUQVF
+      UROABCDEFGHIJKUGUJVGVETZANSVCVEANUKVHVBANVAGULUMUNUOUP $.
+  $}
+
+  ${
+    $d y A $.
+    $d y G $.
+    $d y O $.
+    $d y X $.
+    $d y .x. $.
+    $d y .0. $.
+    odnnrexz.b $e |- X = ( Base ` G ) $.
+    odnnrexz.o $e |- O = ( od ` G ) $.
+    odnnrexz.t $e |- .x. = ( .g ` G ) $.
+    odnnrexz.z $e |- .0. = ( 0g ` G ) $.
+    $( An element of a group has finite order exactly when some nonzero
+       integer multiple of it is the identity.  Compare ~ odnnrex .  Ported
+       from theorem "isOfFinOrder__iff__zpow__eq__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.OrderOfElement).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    odnnrexz $p |- ( ( G e. Grp /\ A e. X ) -> ( ( O ` A ) e. NN <-> E. y
+        e. ZZ ( y =/= 0 /\ ( y .x. A ) = .0. ) ) ) $=
+      ( cgrp wcel wa cc0 wne co wceq cz ex cfv cn wrex simpr nnzd nnne0d simplr
+      cv odid syl jca neeq1 oveq1 eqeq1d anbi12d rspcev syl2anc wi odnncl 3expa
+      w3a rexlimdva impbid ) DLMZBFMZNZBEUAZUBMZAUHZOPZVIBCQZGRZNZASUCZVFVHVNVF
+      VHNZVGSMVGOPZVGBCQZGRZNZVNVOVGVFVHUDZUEVOVPVRVOVGVTUFVOVEVRVDVEVHUGBCDEFG
+      HIJKUIUJUKVMVSAVGSVIVGRZVJVPVLVRVIVGOULWAVKVQGVIVGBCUMUNUOUPUQTVFVMVHASVD
+      VEVISMZVMVHURVDVEWBVAVMVHBCDVIEFGHIJKUSTUTVBVC $.
+  $}
+
+  ${
+    ghmneg.i $e |- I = ( invg ` T ) $.
+    $( The pointwise negation of a group homomorphism into an Abelian group
+       is a group homomorphism.  This is the Inv instance on homomorphisms into
+       a commutative group, see MonoidHom.inv__apply in Lean's Mathlib.
+       Compare ~ invghm .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmneg $p |- ( ( T e. Abel /\ F e. ( S GrpHom T ) ) -> ( I o. F ) e. (
+        S GrpHom T ) ) $=
+      ( cabl wcel cghm co ccom simpl cbs cfv eqid invghm biimpi syl simpr ghmco
+      wa syl2anc ) BFGZCABHIZGZTZDBBHIGZUDDCJUCGUEUBUFUBUDKUBUFBLMZBDUGNEOPQUBU
+      DRABBDCSUA $.
+  $}
+
+  ${
+    $d x y F $.
+    $d x y G $.
+    $d x y M $.
+    $d x y N $.
+    $d x y .- $.
+    $d x y $.
+    ghmminusg.m $e |- .- = ( -g ` N ) $.
+    $( The pointwise difference of two group homomorphisms into an Abelian
+       group is a group homomorphism.  This is the Div instance on
+       homomorphisms into a commutative group, see MonoidHom.div__apply in
+       Lean's Mathlib.  Compare ~ ghmplusg .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ghmminusg $p |- ( ( N e. Abel /\ F e. ( M GrpHom N ) /\ G e. ( M GrpHom
+        N ) ) -> ( F oF .- G ) e. ( M GrpHom N ) ) $=
+      ( vx vy wcel co cfv cbs eqid syl cvv wa wceq adantr ffvelcdm syl2anc cabl
+      cghm w3a cplusg cof simp2 ghmgrp1 simp1 ablgrp cv grpsubcl 3expb sylan wf
+      cgrp ghmf simp3 fvexd inidm off ffnd simprl simprr grpcl syl3anc syl22anc
+      wfn fnfvof ghmlin oveq12d eqtrd ablsub4 syl122anc eqtr4d isghmd ) EUAIZAC
+      EUBJZIZBVQIZUCZGHCUDKZEUDKZCEABDUEJZCLKZELKZWDMZWEMZWAMZWBMZVTVRCUOIZVPVR
+      VSUFZCEAUGNZVTVPEUOIZVPVRVSUHZEUINZVTGHWDWDWDDWEWEWEABOOVTWMGUJZWEIZHUJZW
+      EIZPWPWRDJWEIZWOWMWQWSWTWEEDWPWRWGFUKULUMVTVRWDWEAUNZWKCEAWDWEWFWGUPNZVTV
+      SWDWEBUNZVPVRVSUQZCEBWDWEWFWGUPNZVTCLURZXFWDUSUTVTWPWDIZWRWDIZPZPZWPWRWAJ
+      ZWCKZWPAKZWPBKZDJZWRAKZWRBKZDJZWBJZWPWCKZWRWCKZWBJXJXLXMXPWBJZXNXQWBJZDJZ
+      XSXJXLXKAKZXKBKZDJZYDXJAWDVGZBWDVGZWDOIZXKWDIZXLYGQXJWDWEAVTXAXIXBRZVAZXJ
+      WDWEBVTXCXIXERZVAZXJCLURZXJWJXGXHYKVTWJXIWLRVTXGXHVBZVTXGXHVCZWDWACWPWRWF
+      WHVDVEWDDABOXKVHVFXJYEYBYFYCDXJVRXGXHYEYBQVTVRXIWKRYQYRWAWBCEWPAWRWDWFWHW
+      IVIVEXJVSXGXHYFYCQVTVSXIXDRYQYRWAWBCEWPBWRWDWFWHWIVIVEVJVKXJVPXMWEIZXPWEI
+      ZXNWEIZXQWEIZYDXSQVTVPXIWNRXJXAXGYSYLYQWDWEWPASTXJXAXHYTYLYRWDWEWRASTXJXC
+      XGUUAYNYQWDWEWPBSTXJXCXHUUBYNYRWDWEWRBSTWEWBEDXQXMXPXNWGWIFVLVMVKXJXTXOYA
+      XRWBXJYHYIYJXGXTXOQYMYOYPYQWDDABOWPVHVFXJYHYIYJXHYAXRQYMYOYPYRWDDABOWRVHV
+      FVJVNVO $.
+  $}
+
+  ${
     $d x y z T $.  $d x y z U $.  $d x y z B $.  $d x y z G $.  $d x .(+) $.
     lsmcomx.v $e |- B = ( Base ` G ) $.
     lsmcomx.s $e |- .(+) = ( LSSum ` G ) $.

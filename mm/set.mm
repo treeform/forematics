@@ -154099,6 +154099,114 @@ $)
       EUAMZUKULUEZIUMUNUIUOUFUPGHABCDEFJKUBUCUGUDUH $.
   $}
 
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $d x y $.
+    $( The image of a closed real interval under a translation.  Image form
+       of ~ iccshftr .  Ported from theorem "Set.image__add__const__Icc" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Interval.Set.Monoid).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iccimaadd $p |- ( ( A e. RR /\ B e. RR /\ C e. RR ) -> ( ( x e. RR |->
+        ( x + C ) ) " ( A [,] B ) ) = ( ( A + C ) [,] ( B + C ) ) ) $=
+      ( vy cr wcel cv caddc co cmpt cicc wceq crn iccssre syl2anc eqid wa simpr
+      wss w3a cima wrex cab cin mptima simp1 simp2 sseqin2 sylib mpteq1d eqtrid
+      rneqd rnmpt eqtrdi simpl1 simpl2 simpl3 readdcld sseldd resubcld iccshftr
+      cmin syl22anc recnd npcand eleq1d bitrd mpbird eqcomd oveq1 eqeq2d rspcev
+      wb ex wi sselda mpbid eleq1a syl rexlimdva impbid eqabdv eqtr4d ) BFGZCFG
+      ZDFGZUAZAFAHZDIJZKBCLJZUBZEHZWJMZAWKUCZEUDZBDIJZCDIJZLJZWHWLAWKWJKZNZWPWH
+      WLAFWKUEZWJKZNXAAFWJWKUFWHXCWTWHAXBWKWJWHWKFTZXBWKMWHWEWFXDWEWFWGUGWEWFWG
+      UHBCOPZWKFUIUJUKUMULAEWKWJWTWTQUNUOWHWOEWSWHWMWSGZWOWHXFWOWHXFRZWMDVCJZWK
+      GZWMXHDIJZMZWOXGXIXFWHXFSZXGXIXJWSGZXFXGWEWFXHFGWGXIXMVNWEWFWGXFUPZWEWFWG
+      XFUQZXGWMDXGWSFWMXGWQFGWRFGWSFTXGBDXNWEWFWGXFURZUSXGCDXOXPUSWQWROPXLUTZXP
+      VAXPBCWQWRDXHWQQZWRQZVBVDXGXJWMWSXGWMDXGWMXQVEXGDXPVEVFZVGVHVIXGXJWMXTVJW
+      NXKAXHWKWIXHMWJXJWMWIXHDIVKVLVMPVOWHWNXFAWKWHWIWKGZRZWJWSGZWNXFVPYBYAYCWH
+      YASYBWEWFWIFGWGYAYCVNWEWFWGYAUPWEWFWGYAUQWHWKFWIXEVQWEWFWGYAURBCWQWRDWIXR
+      XSVBVDVRWJWSWMVSVTWAWBWCWD $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $d x y $.
+    $( The image of an open real interval under a translation.  Image form
+       of ~ iooshf .  Ported from theorem "Set.image__add__const__Ioo" in
+       Lean's Mathlib (Mathlib.Algebra.Order.Interval.Set.Monoid).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iooimaadd $p |- ( ( A e. RR /\ B e. RR /\ C e. RR ) -> ( ( x e. RR |->
+        ( x + C ) ) " ( A (,) B ) ) = ( ( A + C ) (,) ( B + C ) ) ) $=
+      ( vy cr wcel cv caddc co cmpt cioo wceq crn ioossre wa cmin simpr recnd
+      wb w3a cima wrex cab cin mptima wss a1i sseqin2 sylib mpteq1d eqtrid eqid
+      rneqd rnmpt eqtrdi sselid simpl3 simpl1 simpl2 iooshf mpbird npcand oveq1
+      syl22anc eqcomd eqeq2d rspcev syl2anc ex wi sselda pncand eleq1d readdcld
+      mpbid eleq1a syl rexlimdva impbid eqabdv eqtr4d ) BFGZCFGZDFGZUAZAFAHZDIJ
+      ZKBCLJZUBZEHZWHMZAWIUCZEUDZBDIJZCDIJZLJZWFWJAWIWHKZNZWNWFWJAFWIUEZWHKZNWS
+      AFWHWIUFWFXAWRWFAWTWIWHWFWIFUGZWTWIMXBWFBCOUHZWIFUIUJUKUNULAEWIWHWRWRUMUO
+      UPWFWMEWQWFWKWQGZWMWFXDWMWFXDPZWKDQJZWIGZWKXFDIJZMZWMXEXGXDWFXDRZXEWKFGWE
+      WCWDXGXDTXEWQFWKWOWPOXJUQZWCWDWEXDURZWCWDWEXDUSWCWDWEXDUTWKDBCVAVEVBXEXHW
+      KXEWKDXEWKXKSXEDXLSVCVFWLXIAXFWIWGXFMWHXHWKWGXFDIVDVGVHVIVJWFWLXDAWIWFWGW
+      IGZPZWHWQGZWLXDVKXNWHDQJZWIGZXOXNXQXMWFXMRXNXPWGWIXNWGDXNWGWFWIFWGXCVLZSX
+      NDWCWDWEXMURZSVMVNVBXNWHFGWEWCWDXQXOTXNWGDXRXSVOXSWCWDWEXMUSWCWDWEXMUTWHD
+      BCVAVEVPWHWQWKVQVRVSVTWAWB $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $d x y $.
+    $( The image of a left-closed right-open real interval under a
+       translation.  Image form of ~ icoshftf1o .  Ported from theorem
+       "Set.image__add__const__Ico" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Interval.Set.Monoid).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    icoimaadd $p |- ( ( A e. RR /\ B e. RR /\ C e. RR ) -> ( ( x e. RR |->
+        ( x + C ) ) " ( A [,) B ) ) = ( ( A + C ) [,) ( B + C ) ) ) $=
+      ( cr wcel w3a cv caddc co cmpt cico cima crn cin mptima wss wceq cxr syl
+      simp1 simp2 rexrd icossre syl2anc sseqin2 sylib mpteq1d rneqd eqtrid wf1o
+      wfo eqid icoshftf1o f1ofo forn eqtrd ) BEFZCEFZDEFZGZAEAHDIJZKBCLJZMZAVCV
+      BKZNZBDIJCDIJLJZVAVDAEVCOZVBKZNVFAEVBVCPVAVIVEVAAVHVCVBVAVCEQZVHVCRVAURCS
+      FVJURUSUTUAVACURUSUTUBUCBCUDUEVCEUFUGUHUIUJVAVCVGVEULZVFVGRVAVCVGVEUKVKAB
+      CDVEVEUMUNVCVGVEUOTVCVGVEUPTUQ $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $d x y C $.
+    $d x y $.
+    $( The image of a closed real interval under a translation written with
+       the constant on the left.  Compare ~ iccimaadd .  Ported from theorem
+       "Set.image__const__add__Icc" in Lean's Mathlib
+       (Mathlib.Algebra.Order.Interval.Set.Monoid).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    iccimaaddl $p |- ( ( A e. RR /\ B e. RR /\ C e. RR ) -> ( ( x e. RR |->
+        ( C + x ) ) " ( A [,] B ) ) = ( ( C + A ) [,] ( C + B ) ) ) $=
+      ( cr wcel w3a cv caddc co cmpt cicc cima wa recnd simpr addcomd mpteq2dva
+      simpl3 eqtrd imaeq1d iccimaadd simp1 simp3 simp2 oveq12d ) BEFZCEFZDEFZGZ
+      AEDAHZIJZKZBCLJZMZBDIJZCDIJZLJZDBIJZDCIJZLJUJUOAEUKDIJZKZUNMURUJUMVBUNUJA
+      EULVAUJUKEFZNZDUKVDDUGUHUIVCSOVDUKUJVCPOQRUAABCDUBTUJUPUSUQUTLUJBDUJBUGUH
+      UIUCOUJDUGUHUIUDOZQUJCDUJCUGUHUIUEOVEQUFT $.
+  $}
+
   $( A condition for a ratio to be a member of the closed unit interval.
      (Contributed by Scott Fenton, 11-Jun-2013.) $)
   divelunit $p |- ( ( ( A e. RR /\ 0 <_ A ) /\ ( B e. RR /\ 0 < B ) ) ->

@@ -469236,6 +469236,89 @@ $)
   $}
 
   ${
+    $( The product of two coprime positive integers is squarefree iff both
+       are.  Compare ~ mumul .  Ported from theorem "Nat.squarefree__mul" in
+       Lean's Mathlib (Mathlib.Data.Nat.Squarefree).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sqfmul $p |- ( ( A e. NN /\ B e. NN /\ ( A gcd B ) = 1 ) -> ( ( mmu ` (
+        A x. B ) ) =/= 0 <-> ( ( mmu ` A ) =/= 0 /\ ( mmu ` B ) =/= 0 ) ) ) $=
+      ( cn wcel cgcd co c1 wceq w3a cmul cmu cfv cc0 wne wa mumul mucl syl zcnd
+      cz neeq1d simp1 simp2 mulne0bd bitr4d ) ACDZBCDZABEFGHZIZABJFKLZMNAKLZBKL
+      ZJFZMNUKMNULMNOUIUJUMMABPUAUIUKULUIUKUIUFUKTDUFUGUHUBAQRSUIULUIUGULTDUFUG
+      UHUCBQRSUDUE $.
+  $}
+
+  ${
+    $d i A $.
+    $d i B $.
+    $( The factors of a squarefree product of positive integers are coprime.
+       Ported from theorem "Nat.coprime__of__squarefree__mul" in Lean's Mathlib
+       (Mathlib.Data.Nat.Squarefree).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqfmulgcd $p |- ( ( A e. NN /\ B e. NN ) -> ( ( mmu ` ( A x. B ) ) =/=
+        0 -> ( A gcd B ) = 1 ) ) $=
+      ( vi cn wcel wa co c1 cmul cfv cc0 cdvds wbr c2 cz zmulcld wi syl3anc mpd
+      nnzd cgcd cmu wne cv cuz wrex wceq ncoprmgcdne1b simplll simpllr nnmulcld
+      simplr eluzelz syl sqvald simprl dvdsmulc simprr dvdscmul dvdstrd eqbrtrd
+      cexp zcnd muval1 rexlimdva2 sylbird necon1d ) ADEZBDEZFZABUAGZHABIGZUBJZK
+      VJVKHUCCUDZALMZVNBLMZFZCNUEJZUFVMKUGZABCUHVJVQVSCVRVJVNVREZFZVQFZVLDEVTVN
+      NVBGZVLLMVSWBABVHVIVTVQUIZVHVIVTVQUJZUKVJVTVQULZWBWCVNVNIGZVLLWBVNWBVNWBV
+      TVNOEZWFNVNUMUNZVCUOWBWGAVNIGZVLWBVNVNWIWIPWBAVNWBAWDTZWIPWBABWKWBBWETZPW
+      BVOWGWJLMZWAVOVPUPWBWHAOEZWHVOWMQWIWKWIVNVNAUQRSWBVPWJVLLMZWAVOVPURWBWHBO
+      EWNVPWOQWIWLWKAVNBUSRSUTVAVLVNVDRVEVFVG $.
+  $}
+
+  ${
+    $( A product of two positive integers is squarefree iff the factors are
+       coprime and squarefree.  Ported from theorem "Nat.squarefree__mul__iff"
+       in Lean's Mathlib (Mathlib.Data.Nat.Squarefree).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sqfmulb $p |- ( ( A e. NN /\ B e. NN ) -> ( ( mmu ` ( A x. B ) ) =/= 0
+        <-> ( ( A gcd B ) = 1 /\ ( mmu ` A ) =/= 0 /\ ( mmu ` B ) =/= 0 ) ) )
+        $=
+      ( cn wcel wa cmul co cmu cfv cc0 wne cgcd c1 wceq sqfmulgcd simpll simplr
+      w3a imp syl3anc simpr sqfmul mpbid simpld simprd simpr2 simpr3 jca simpr1
+      wb 3jca mpbird impbida ) ACDZBCDZEZABFGHIJKZABLGMNZAHIJKZBHIJKZRZUPUQEZUR
+      USUTUPUQURABOSZVBUSUTVBUQUSUTEZUPUQUAVBUNUOURUQVDUJZUNUOUQPUNUOUQQVCABUBZ
+      TUCZUDVBUSUTVGUEUKUPVAEZUQVDVHUSUTUPURUSUTUFUPURUSUTUGUHVHUNUOURVEUNUOVAP
+      UNUOVAQUPURUSUTUIVFTULUM $.
+  $}
+
+  ${
+    $( A positive power of an integer greater than 1 is squarefree iff the
+       integer is squarefree and the exponent is 1.  Ported from theorem
+       "Nat.squarefree__pow__iff" in Lean's Mathlib
+       (Mathlib.Data.Nat.Squarefree).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    sqfexp $p |- ( ( A e. ( ZZ>= ` 2 ) /\ K e. NN ) -> ( ( mmu ` ( A ^ K )
+        ) =/= 0 <-> ( ( mmu ` A ) =/= 0 /\ K = 1 ) ) ) $=
+      ( c2 cfv wcel cn wa cexp co cmu cc0 wne c1 wceq cdvds wbr simpl syl simpr
+      syl3anc cuz wi eluz2nn nnnn0d nnexpcld nnzd iddvdsexp syl2anc dvdssqf imp
+      cz cn0 a1i simplr eluz2b3 biimpri dvdsexp muval1 ex necon1d simprl simprr
+      2nn0 jca oveq2d nncnd exp1d eqtrd fveq2d neeq1d mpbird impbida ) ACUADZEZ
+      BFEZGZABHIZJDZKLZAJDZKLZBMNZGZVPVSGWAWBVPVSWAVPVQFEZAFEZAVQOPZVSWAUBVPABV
+      PVNWEVNVOQZAUCRZVPBVNVOSZUDUEZWHVPAUKEZVOWFVPAWHUFZWIABUGUHVQAUITUJVPVSWB
+      VPBMVRKVPBMLZVRKNZVPWMGZWDVNACHIVQOPZWNWOVPWDVPWMQZWJRWOVPVNWQWGRWOWKCULE
+      ZBVMEZWPWOVPWKWQWLRWRWOVCUMWOVOWMGZWSWOVOWMVNVOWMUNVPWMSVDWSWTBUOUPRACBUQ
+      TVQAURTUSUTUJVDVPWCGZVSWAVPWAWBVAXAVRVTKXAVQAJXAVQAMHIAXABMAHVPWAWBVBVEXA
+      AXAAXAVPWEVPWCQWHRVFVGVHVIVJVKVL $.
+  $}
+
+  ${
     $d k n p q x y z G $.  $d n p q x z N $.  $d n p z S $.
     sqff1o.1 $e |- S = { x e. NN | ( ( mmu ` x ) =/= 0 /\ x || N ) } $.
     sqff1o.2 $e |- F = ( n e. S |-> { p e. Prime | p || n } ) $.

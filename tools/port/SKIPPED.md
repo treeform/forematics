@@ -1658,6 +1658,24 @@ Siliprandi's and Brendan Leahy's mathboxes have more `itg` lemmas.
 | `integral_comp_neg`, `integral_comp_mul_right`, `integral_exp`, `integral_inv` | open | Need `itgsubst` or `ftc2ditg` with continuity work; long. |
 | `integral_pos`, `integral_eq_zero_iff_of_nonneg_ae`, `integral_log`, `integral_sin_sq` | hard | Almost-everywhere reasoning or long computations. |
 
+## Lebesgue measure on the reals and measurable functions (`Mathlib.MeasureTheory.Measure.Lebesgue.Basic`, `OuterMeasure.Basic`, `MeasurableSpace.Defs`, `Constructions.BorelSpace.*`)
+
+Ported in `agent_volleb.py` (anchor `mbfmulc2`). Outer measure is
+`( vol* ` A )`, measurable sets are `dom vol`, measurable functions are
+`F e. MblFn`. Glauco Siliprandi's mathbox has general measures (`Meas`,
+`SAlg`, linked to `vol` by `volmea`, `dmvolsal`) and Thierry Arnoux's has
+`measures`; general lemmas there were counted as existing for `vol`.
+
+| Mathlib | Status | Note |
+|---|---|---|
+| `Real.volume_Ioo`, `measure_mono`, `measure_mono_null`, `measure_iUnion_le`, `measure_union` (disjoint), `measure_union_add_inter`, continuity from below | exists | `volioo`, `volss`, `ovolssnul`, `ovoliun`, `volun`, `volinun`, `volsup` |
+| `Real.volume_Icc`, `volume_Ioc`, `volume_Ico`, `volume_singleton`, `measure_union_le`, `measure_sdiff`, `MeasurableSet.iInter`, `Measurable.abs` | exists in a mathbox | `volicc`, `volioc`, `volico`, `volsn`, `meaunle`, `meadif`, `saliincl`, `ftc1anclem1` |
+| `MeasurableSet.compl`, `union`, `inter`, `diff`, `iUnion`, `IsOpen.measurableSet`, intervals | exists | `cmmbl`, `unmbl`, `inmbl`, `difmbl`, `iunmbl`, `opnmbl`, `ioombl`, `icombl`, `iccmbl` |
+| `Measurable.add`, `sub`, `mul`, `neg`, `const_mul`, `max`, composition with continuous maps, limits, preimages of intervals and open sets | exists | `mbfadd`, `mbfsub`, `mbfmul`, `mbfneg`, `mbfmulc2`, `mbfmax`, `cncombf`, `mbflim`, `mbfima`, `mbfimaopn` |
+| `IsCompact.measurableSet`, a `vol` form of translation invariance, preimage of a closed set | open | Short from the ported `cldmbl` and `shftmbl`, `ovolshft`. |
+| `Measurable.const_add`, `add_const` | open | Generated names; literal uses not checked. |
+| `Monotone.measurable` | hard | Probably long. |
+
 ## Areas nobody has looked at yet
 
 Basic set theory (`Mathlib.Data.Set.Basic`

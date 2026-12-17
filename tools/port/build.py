@@ -69,7 +69,7 @@ for theorem in ALL:
         block.append(f"    {line}")
     for name, stmt in theorem["hyps"]:
         hyp = textwrap.wrap(
-            f"{label}.{name} $e {stmt} $.", 75, break_long_words=False,
+            f"{label}.{name} $e {stmt} $.", 73, break_long_words=False,
             break_on_hyphens=False
         )
         block.append("    " + hyp[0])

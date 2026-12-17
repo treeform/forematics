@@ -212635,6 +212635,27 @@ $)
       CFUDUFABCNTUTJABCEFUEUFUCGUMUODUGUHACDACFUIADGUJZHUKABDABEUIVAHUKUL $.
   $}
 
+  ${
+    eexpnegzd.a $e |- ( ph -> A e. CC ) $.
+    eexpnegzd.a0 $e |- ( ph -> A =/= 0 ) $.
+    eexpnegzd.n $e |- ( ph -> N e. ZZ ) $.
+    eexpnegzd.e $e |- ( ph -> 2 || N ) $.
+    $( An even integer power of the negative of a nonzero complex number is
+       the power itself.  Compare ~ eexpnegd .  Ported from theorem
+       "Even.neg__zpow" in Lean's Mathlib (Mathlib.Algebra.Ring.Parity).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    eexpnegzd $p |- ( ph -> ( -u A ^ N ) = ( A ^ N ) ) $=
+      ( c1 cneg cmul co cexp oveq1d cc wcel cc0 wne wa wceq eqtrd mulm1d neg1cn
+      cz neg1ne0 pm3.2i a1i jca mulexpz syl3anc c2 cdvds wbr m1expe syl expclzd
+      mullidd eqtr3d ) AHIZBJKZCLKZBIZCLKBCLKZAUSVACLABDUAMAUTURCLKZVBJKZVBAURN
+      OZURPQZRZBNOZBPQZRCUCOUTVDSVGAVEVFUBUDUEUFAVHVIDEUGFURBCUHUIAVDHVBJKVBAVC
+      HVBJAUJCUKULVCHSGCUMUNMAVBABCDEFUOUPTTUQ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

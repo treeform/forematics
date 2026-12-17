@@ -72079,6 +72079,359 @@ $)
   $}
 
   ${
+    $( A function one-to-one on a set is one-to-one on every subset.
+       Compare ~ funres11 .  Ported from theorem "Set.InjOn.mono" in Lean's
+       Mathlib (Mathlib.Data.Set.Function).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funcnvresss $p |- ( ( Fun `' ( F |` A ) /\ B C_ A ) -> Fun `' ( F |` B
+        ) ) $=
+      ( cres ccnv wfun wa funres11 adantr wb resabs1 cnveqd funeqd adantl mpbid
+      wss ) CADZEFZBAPZGQBDZEZFZCBDZEZFZRUBSBQHISUBUEJRSUAUDSTUCCBAKLMNO $.
+  $}
+
+  ${
+    $( Every class is one-to-one on the empty set.  Ported from theorem
+       "Set.injOn__empty" in Lean's Mathlib (Mathlib.Data.Set.Function).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    funcnvres0 $p |- Fun `' ( F |` (/) ) $=
+      ( c0 cres ccnv wfun funcnv0 res0 cnveqi funeqi mpbir ) ABCZDZEBDZEFLMKBAG
+      HIJ $.
+  $}
+
+  ${
+    $( Every class is one-to-one on a singleton.  Compare ~ funcnvsn .
+       Ported from theorem "Set.injOn__singleton" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    funcnvressn $p |- Fun `' ( F |` { A } ) $=
+      ( csn cres ccnv wfun cima cxp cvv wcel wf fconstg ffun wn fun0 wceq snprc
+      syl c0 biimpi xpeq2d xp0 eqtrdi funeqd mpbiri pm2.61i ressn cnveqi funeqi
+      cnvxp eqtri mpbir ) BACZDZEZFBUMGZUMHZFZAIJZURUSUPUMUQKURUPAILUPUMUQMRUSN
+      ZURSFOUTUQSUTUQUPSHSUTUMSUPUTUMSPAQTUAUPUBUCUDUEUFUOUQUOUMUPHZEUQUNVABAUG
+      UHUMUPUJUKUIUL $.
+  $}
+
+  ${
+    $( The images of disjoint subsets of a set on which a function is
+       one-to-one are disjoint.  Compare ~ imainres .  Ported from theorem
+       "Disjoint.image" in Lean's Mathlib (Mathlib.Data.Set.Function).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    imadisjres $p |- ( ( Fun `' ( F |` C ) /\ A C_ C /\ B C_ C ) -> ( ( A
+        i^i B ) = (/) -> ( ( F " A ) i^i ( F " B ) ) = (/) ) ) $=
+      ( cres ccnv wfun wss w3a cin wceq cima imainres adantr imaeq2 ima0 eqtrdi
+      c0 wa adantl eqtr3d ex ) DCEFGACHBCHIZABJZRKZDALDBLJZRKUCUESDUDLZUFRUCUGU
+      FKUEABCDMNUEUGRKUCUEUGDRLRUDRDODPQTUAUB $.
+  $}
+
+  ${
+    $( The image of a difference under a function one-to-one on the larger
+       set.  Compare ~ imadif .  Ported from theorem
+       "Set.InjOn.image__sdiff__subset" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imadifres $p |- ( ( Fun `' ( F |` A ) /\ B C_ A ) -> ( F " ( A \ B ) )
+        = ( ( F " A ) \ ( F " B ) ) ) $=
+      ( cres ccnv wfun wss wa cdif cima wceq difss resima2 imadif adantr adantl
+      ax-mp difeq2d ssid difeq1i eqtrdi eqtrd eqtr3id ) CADZEFZBAGZHZCABIZJZUDU
+      HJZCAJZCBJZIZUHAGUJUIKABLCUHAMQUGUJUDAJZUDBJZIZUMUEUJUPKUFABUDNOUGUPUNULI
+      UMUGUOULUNUFUOULKUECBAMPRUNUKULAAGUNUKKASCAAMQTUAUBUC $.
+  $}
+
+  ${
+    $( If ` C ` is covered by the image of ` A ` , ` D ` by the image of ` B
+       ` , and the function is one-to-one on ` ( A u. B ) ` , then ` ( C i^i D
+       ) ` is covered by the image of ` ( A i^i B ) ` .  Ported from theorem
+       "Set.SurjOn.inter__inter" in Lean's Mathlib (Mathlib.Data.Set.Function).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ssimainres $p |- ( ( Fun `' ( F |` ( A u. B ) ) /\ C C_ ( F " A ) /\ D
+        C_ ( F " B ) ) -> ( C i^i D ) C_ ( F " ( A i^i B ) ) ) $=
+      ( cun cres ccnv wfun cima wss w3a ss2in 3adant1 wceq ssun1 ssun2 imainres
+      cin mp3an23 3ad2ant1 sseqtrrd ) EABFZGHIZCEAJZKZDEBJZKZLCDSZUEUGSZEABSJZU
+      FUHUIUJKUDCUEDUGMNUDUFUKUJOZUHUDAUCKBUCKULABPBAQABUCERTUAUB $.
+  $}
+
+  ${
+    $( A function one-to-one on a subset of its domain maps it bijectively
+       onto its image.  Compare ~ f1ores .  Ported from theorem
+       "Set.InjOn.bijOn__image" in Lean's Mathlib (Mathlib.Data.Set.Function).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fncnvresf1o $p |- ( ( F Fn A /\ C C_ A /\ Fun `' ( F |` C ) ) -> ( F |`
+        C ) : C -1-1-onto-> ( F " C ) ) $=
+      ( wfn wss cres ccnv wfun w3a crn wf1o cima fnssres 3adant3 simp3 sylanbrc
+      f1orn wceq wb df-ima f1oeq3 ax-mp sylibr ) CADZBAEZCBFZGHZIZBUFJZUFKZBCBL
+      ZUFKZUHUFBDZUGUJUDUEUMUGABCMNUDUEUGOBUFQPUKUIRULUJSCBTUKUIBUFUAUBUC $.
+  $}
+
+  ${
+    $( A function that maps ` C ` into ` D ` , is one-to-one on ` C ` and
+       covers ` D ` maps ` C ` bijectively onto ` D ` .  Ported from theorem
+       "Set.BijOn.mk" in Lean's Mathlib (Mathlib.Data.Set.Function).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fnresf1o $p |- ( ( ( F Fn A /\ C C_ A ) /\ ( ( F " C ) C_ D /\ Fun `' (
+        F |` C ) /\ D C_ ( F " C ) ) ) -> ( F |` C ) : C -1-1-onto-> D ) $=
+      ( wfn wss wa cima cres ccnv wfun simpll simplr simpr2 fncnvresf1o syl3anc
+      w3a wf1o simpr1 simpr3 eqssd f1oeq3d mpbid ) DAEZBAFZGZDBHZCFZDBIZJKZCUGF
+      ZQZGZBUGUIRZBCUIRUMUDUEUJUNUDUEULLUDUEULMUFUHUJUKNABDOPUMUGCBUIUMUGCUFUHU
+      JUKSUFUHUJUKTUAUBUC $.
+  $}
+
+  ${
+    $( If ` F ` maps ` A ` bijectively onto ` B ` , then the image of ` A `
+       is ` B ` .  Compare ~ foima .  Ported from theorem "Set.BijOn.image__eq"
+       in Lean's Mathlib (Mathlib.Data.Set.Function).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    f1oresima $p |- ( ( F |` A ) : A -1-1-onto-> B -> ( F " A ) = B ) $=
+      ( cres wf1o cima crn df-ima wfo wceq f1ofo forn syl eqtrid ) ABCADZEZCAFO
+      GZBCAHPABOIQBJABOKABOLMN $.
+  $}
+
+  ${
+    $( If ` F ` maps ` A ` bijectively onto ` B ` , then it is one-to-one on
+       ` A ` .  Ported from theorem "Set.BijOn.injOn" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1orescnvfun $p |- ( ( F |` A ) : A -1-1-onto-> B -> Fun `' ( F |` A )
+        ) $=
+      ( cres wf1o wf1 ccnv wfun f1of1 wf df-f1 simprbi syl ) ABCADZEABNFZNGHZAB
+      NIOABNJPABNKLM $.
+  $}
+
+  ${
+    $( Every class maps the empty set bijectively onto the empty set.
+       Ported from theorem "Set.bijOn__empty" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1ores0 $p |- ( F |` (/) ) : (/) -1-1-onto-> (/) $=
+      ( c0 cres wf1o f1o0 wceq wb res0 f1oeq1 ax-mp mpbir ) BBABCZDZBBBDZELBFMN
+      GAHBBLBIJK $.
+  $}
+
+  ${
+    $( If ` F ` maps ` A ` bijectively onto ` B ` , it maps every subset of
+       ` A ` bijectively onto its image.  Compare ~ f1ores .  Ported from
+       theorem "Set.BijOn.subset__left" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    f1oresres $p |- ( ( ( F |` A ) : A -1-1-onto-> B /\ C C_ A ) -> ( F |`
+        C ) : C -1-1-onto-> ( F " C ) ) $=
+      ( cres wf1o wss wa cima wf1 f1of1 f1ores sylan wb resabs1 f1oeq1d resima2
+      f1oeq3d bitrd adantl mpbid ) ABDAEZFZCAGZHCUBCIZUBCEZFZCDCIZDCEZFZUCABUBJ
+      UDUGABUBKABCUBLMUDUGUJNUCUDUGCUEUIFUJUDCUEUFUIDCAOPUDUEUHCUIDCAQRSTUA $.
+  $}
+
+  ${
+    $( Two classes that agree on a set agree on every subset.  Ported from
+       theorem "Set.EqOn.mono" in Lean's Mathlib (Mathlib.Data.Set.Function).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    reseqss $p |- ( ( ( F |` A ) = ( G |` A ) /\ B C_ A ) -> ( F |` B ) = (
+        G |` B ) ) $=
+      ( cres wceq wss wa reseq1 adantr resabs1 adantl 3eqtr3d ) CAEZDAEZFZBAGZH
+      NBEZOBEZCBEZDBEZPRSFQNOBIJQRTFPCBAKLQSUAFPDBAKLM $.
+  $}
+
+  ${
+    $( Two classes that agree on a set have the same image of it.  Ported
+       from theorem "Set.EqOn.image__eq" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    reseqima $p |- ( ( F |` A ) = ( G |` A ) -> ( F " A ) = ( G " A ) ) $=
+      ( cres wceq crn cima rneq df-ima 3eqtr4g ) BADZCADZEKFLFBAGCAGKLHBAICAIJ
+      $.
+  $}
+
+  ${
+    $( Two classes agree on a union if and only if they agree on both sets.
+       Compare ~ eqfnun .  Ported from theorem "Set.eqOn__union" in Lean's
+       Mathlib (Mathlib.Data.Set.Function).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    resequn $p |- ( ( F |` ( A u. B ) ) = ( G |` ( A u. B ) ) <-> ( ( F |`
+        A ) = ( G |` A ) /\ ( F |` B ) = ( G |` B ) ) ) $=
+      ( cun cres wa wss ssun1 reseqss mpan2 ssun2 uneq12 resundi 3eqtr4g impbii
+      wceq jca ) CABEZFZDSFZQZCAFZDAFZQZCBFZDBFZQZGZUBUEUHUBASHUEABISACDJKUBBSH
+      UHBALSBCDJKRUIUCUFEUDUGETUAUCUDUFUGMCABNDABNOP $.
+  $}
+
+  ${
+    $( If two classes agree on a set, so do their composites with a third
+       class on the left.  Ported from theorem "Set.EqOn.comp__left" in Lean's
+       Mathlib (Mathlib.Data.Set.Function).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    reseqco2 $p |- ( ( F |` A ) = ( G |` A ) -> ( ( H o. F ) |` A ) = ( ( H
+        o. G ) |` A ) ) $=
+      ( cres wceq ccom coeq2 resco 3eqtr4g ) BAEZCAEZFDKGDLGDBGAEDCGAEKLDHDBAID
+      CAIJ $.
+  $}
+
+  ${
+    $( If two classes agree on ` B ` and ` F ` maps ` A ` into ` B ` , their
+       composites with ` F ` agree on ` A ` .  Ported from theorem
+       "Set.EqOn.comp__right" in Lean's Mathlib (Mathlib.Data.Set.Function).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    reseqco1 $p |- ( ( ( G |` B ) = ( H |` B ) /\ ( F " A ) C_ B ) -> ( ( G
+        o. F ) |` A ) = ( ( H o. F ) |` A ) ) $=
+      ( cres wceq cima wss wa coeq1 adantr crn df-ima sseq1i cores sylbi adantl
+      ccom resco 3eqtr3d 3eqtr4g ) DBFZEBFZGZCAHZBIZJZDCAFZSZEUISZDCSAFECSAFUHU
+      CUISZUDUISZUJUKUEULUMGUGUCUDUIKLUGULUJGZUEUGUIMZBIZUNUFUOBCANOZDUIBPQRUGU
+      MUKGZUEUGUPURUQEUIBPQRUADCATECATUB $.
+  $}
+
+  ${
+    $( If ` G ` is a left inverse of ` F ` on ` A ` , then ` G ` maps the
+       image of ` A ` under ` F ` back onto ` A ` .  Ported from theorem
+       "Set.LeftInvOn.image__image" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imacoresid $p |- ( ( ( G o. F ) |` A ) = ( _I |` A ) -> ( G " ( F " A )
+        ) = A ) $=
+      ( ccom cres cid wceq cima imaco df-ima eqtr3i rneq rnresi eqtrdi eqtrid
+      crn ) CBDZAEZFAEZGZCBAHHZRPZAQAHUAUBCBAIQAJKTUBSPARSLAMNO $.
+  $}
+
+  ${
+    $( If ` G ` is a left inverse of ` F ` on ` A ` , then ` G ` maps the
+       image of a subset of ` A ` back onto it.  Ported from theorem
+       "Set.LeftInvOn.image__image'" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    imacoresidss $p |- ( ( ( ( G o. F ) |` A ) = ( _I |` A ) /\ B C_ A ) ->
+        ( G " ( F " B ) ) = B ) $=
+      ( ccom cres cid wceq wss wa cima reseqss imacoresid syl ) DCEZAFGAFHBAIJO
+      BFGBFHDCBKKBHABOGLBCDMN $.
+  $}
+
+  ${
+    $( If ` G ` is a left inverse of ` F ` on ` A ` and ` F ` maps ` A `
+       into ` B ` , then the image of ` B ` under ` G ` covers ` A ` .  Ported
+       from theorem "Set.LeftInvOn.surjOn" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ssimacoresid $p |- ( ( ( ( G o. F ) |` A ) = ( _I |` A ) /\ ( F " A )
+        C_ B ) -> A C_ ( G " B ) ) $=
+      ( ccom cres cid wceq cima wss wa imacoresid adantr imass2 adantl eqsstrrd
+      ) DCEAFGAFHZCAIZBJZKADRIZDBIZQTAHSACDLMSTUAJQRBDNOP $.
+  $}
+
+  ${
+    $( If ` G ` is a left inverse of ` F ` on ` A ` and ` B ` is covered by
+       the image of ` A ` under ` F ` , then ` G ` maps ` B ` into ` A ` .
+       Ported from theorem "Set.LeftInvOn.mapsTo" in Lean's Mathlib
+       (Mathlib.Data.Set.Function).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    coresidimass $p |- ( ( ( ( G o. F ) |` A ) = ( _I |` A ) /\ B C_ ( F "
+        A ) ) -> ( G " B ) C_ A ) $=
+      ( ccom cres cid wceq cima wss wa imass2 adantl imacoresid adantr sseqtrd
+      ) DCEAFGAFHZBCAIZJZKDBIZDRIZASTUAJQBRDLMQUAAHSACDNOP $.
+  $}
+
+  ${
+    $( A function with a left inverse on a subset of its domain is
+       one-to-one on it.  Compare ~ fcof1 .  Ported from theorem
+       "Set.LeftInvOn.injOn" in Lean's Mathlib (Mathlib.Data.Set.Function).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    coresidcnvfun $p |- ( ( F Fn C /\ A C_ C /\ ( ( G o. F ) |` A ) = ( _I
+        |` A ) ) -> Fun `' ( F |` A ) ) $=
+      ( wfn wss ccom cres cid wceq w3a crn wf1 ccnv wfun wf fnssres dffn3 sylib
+      3adant3 resco simp3 eqtr3id fcof1 syl2anc df-f1 simprbi syl ) CBEZABFZDCG
+      AHZIAHZJZKZACAHZLZUOMZUONOZUNAUPUOPZDUOGZULJUQUNUOAEZUSUIUJVAUMBACQTAUORS
+      UNUTUKULDCAUAUIUJUMUBUCAUPDUOUDUEUQUSURAUPUOUFUGUH $.
+  $}
+
+  ${
+    $( If ` G ` is a left inverse of ` F ` on ` A ` and a right inverse on `
+       B ` , ` F ` maps ` A ` into ` B ` and ` G ` maps ` B ` into ` A ` , then
+       ` F ` maps ` A ` bijectively onto ` B ` .  Ported from theorem
+       "Set.InvOn.bijOn" in Lean's Mathlib (Mathlib.Data.Set.Function).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    coresidf1o $p |- ( ( ( F Fn C /\ A C_ C ) /\ ( ( ( G o. F ) |` A ) = (
+        _I |` A ) /\ ( ( F o. G ) |` B ) = ( _I |` B ) ) /\ ( ( F " A ) C_ B /\
+        ( G " B ) C_ A ) ) -> ( F |` A ) : A -1-1-onto-> B ) $=
+      ( wfn wss wa ccom cres cid wceq cima ccnv wfun wf1o simp1l simp1r syl2anc
+      w3a simp3l simp2l coresidcnvfun syl3anc simp2r ssimacoresid 3jca fnresf1o
+      jca simp3r ) DCFZACGZHZEDIAJKAJLZDEIBJKBJLZHZDAMZBGZEBMAGZHZTZUMURDAJZNOZ
+      BUQGZTABVBPVAUKULUKULUPUTQZUKULUPUTRZUIVAURVCVDUMUPURUSUAVAUKULUNVCVEVFUM
+      UNUOUTUBACDEUCUDVAUOUSVDUMUNUOUTUEUMUPURUSUJBAEDUFSUGCABDUHS $.
+  $}
+
+  ${
     $d x y A $.  $d y B $.  $d x y F $.  $d y ph $.  $d x ps $.
     cbvfo.1 $e |- ( ( F ` x ) = y -> ( ph <-> ps ) ) $.
     $( Change bound variable between domain and range of function.

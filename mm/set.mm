@@ -366311,6 +366311,79 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x J $.
+    $d x S $.
+    $d x X $.
+    $( Given a family of open sets covering the base set, a subset is open
+       iff its intersection with each member of the family is open.  Compare ~
+       iunopn .  Ported from theorem "isOpen__iff__of__cover" in Lean's Mathlib
+       (Mathlib.Topology.Basic).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    iunopnb $p |- ( ( ( J e. Top /\ A. x e. A B e. J /\ U_ x e. A B = X )
+        /\ S C_ X ) -> ( S e. J <-> A. x e. A ( B i^i S ) e. J ) ) $=
+      ( ctop wcel wral ciun wceq w3a wa cin wi simpll1 simpr ex adantr syl2anc
+      wss simpll2 cv inopn 3com23 3expa ralimdva mpd iunin1 simpl3 ineq1d sylib
+      sseqin2 eqtrd eqtrid iunopn eqeltrrd impbid ) EGHZCEHZABIZABCJZFKZLZDFUAZ
+      MZDEHZCDNZEHZABIZVFVGVJVFVGMZVAVJUSVAVCVEVGUBVKUSVGVAVJOUSVAVCVEVGPVFVGQU
+      SVGMZUTVIABVLUTVIOAUCBHVLUTVIUSVGUTVIUSUTVGVICDEUDUEUFRSUGTUHRVFVJVGVFVJM
+      ZABVHJZDEVFVNDKVJVFVNVBDNZDABDCUIVFVOFDNZDVFVBFDUSVAVCVEUJUKVFVEVPDKVDVEQ
+      DFUMULUNUOSVMUSVJVNEHUSVAVCVEVJPVFVJQABVHEUPTUQRUR $.
+  $}
+
+  ${
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $( Two topologies on the same base set are equal iff they have the same
+       closed sets.  Ported from theorem "TopologicalSpace.ext__iff__isClosed"
+       in Lean's Mathlib (Mathlib.Topology.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    toponcldeq $p |- ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` X ) ) -> ( J
+        = K <-> ( Clsd ` J ) = ( Clsd ` K ) ) ) $=
+      ( vx cfv wcel wa wceq ccld wss cdif toponss sylan ex pm4.71rd cuni wb syl
+      ctop bitr4d ctopon wi fveq2 a1i cv simpll simplll topontop simpr toponuni
+      sseqtrd eqid isopn2 syl2anc difeq1d eleq1d pm5.32da eleq2d anbi2d simpllr
+      bitrd simplr eqrdv impbid ) ACUAEZFZBVEFZGZABHZAIEZBIEZHZVIVLUBVHABIUCUDV
+      HVLVIVHVLGZDABVMDUEZAFZVNCJZVNBFZGZVQVMVOVPCVNKZVKFZGZVRVMVOVPVSVJFZGZWAV
+      MVOVPVOGWCVMVOVPVMVOVPVMVFVOVPVFVGVLUFVNACLMNOVMVPVOWBVMVPGZVOAPZVNKZVJFZ
+      WBWDASFZVNWEJVOWGQWDVFWHVFVGVLVPUGZCAUHRWDVNCWEVMVPUIZWDVFCWEHWICAUJRZUKV
+      NAWEWEULUMUNWDVSWFVJWDCWEVNWKUOUPTUQVAVMWBVTVPVMVJVKVSVHVLUIURUSVAVMVPVQV
+      TWDVQBPZVNKZVKFZVTWDBSFZVNWLJVQWNQWDVGWOVFVGVLVPUTZCBUHRWDVNCWLWJWDVGCWLH
+      WPCBUJRZUKVNBWLWLULUMUNWDVSWMVKWDCWLVNWQUOUPTUQTVMVQVPVMVQVPVMVGVQVPVFVGV
+      LVBVNBCLMNOTVCNVD $.
+  $}
+
+  ${
+    $d x J $.
+    $d x X $.
+    cldrabim.1 $e |- X = U. J $.
+    $( If the points satisfying ` ph ` form an open set and those satisfying
+       ` ps ` form a closed set, then the points satisfying ` ( ph -> ps ) `
+       form a closed set.  Compare ~ uncld .  Ported from theorem
+       "isClosed__imp" in Lean's Mathlib (Mathlib.Topology.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    cldrabim $p |- ( ( { x e. X | ph } e. J /\ { x e. X | ps } e. ( Clsd `
+        J ) ) -> { x e. X | ( ph -> ps ) } e. ( Clsd ` J ) ) $=
+      ( crab wcel ccld cfv wa wi cdif cun wn wo notrab uneq1i unrab syl2anc syl
+      eqtri imor rabbii eqtr4i ctop simpr cldrcl simpl opncld uncld eqeltrrid )
+      ACEGZDHZBCEGZDIJZHZKZABLZCEGZEUMMZUONZUPVBAOZBPZCEGZUTVBVCCEGZUONVEVAVFUO
+      ACEQRVCBCESUBUSVDCEABUCUDUEURVAUPHZUQVBUPHURDUFHZUNVGURUQVHUNUQUGZUODUHUA
+      UNUQUIUMDEFUJTVIVAUODUKTUL $.
+  $}
+
+  ${
     $d u A $.  $d x B $.  $d x F $.  $d u x J $.  $d u x X $.
     opncldf.1 $e |- X = U. J $.
     opncldf.2 $e |- F = ( u e. J |-> ( X \ u ) ) $.

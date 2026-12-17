@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry) and [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives) for subsequent imports.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases), [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic), [fourth batch](#public-proofs-of-graph-theory-analysis-and-number-theory), [fifth batch](#public-proofs-of-bounds-irrationality-and-geometry), [sixth batch](#public-proofs-of-limits-algebra-and-well-ordering), [seventh batch](#public-proofs-of-derivatives-graph-walks-and-equinumerosity), [eighth batch](#public-proofs-of-sign-changes-finite-support-and-convergence), [ninth batch](#public-proofs-of-collection-countability-and-recursion), [tenth batch](#public-proofs-of-convergence-group-actions-and-geometry), [eleventh batch](#public-proofs-of-completeness-polynomial-matrices-and-derivatives) and [twelfth batch](#public-proofs-of-partitions-relations-and-polynomial-decomposition) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -694,3 +694,50 @@ Ender Ting’s `UpWord` is expanded to its defining condition on adjacent letter
 The nf.mm ports express the operations using the existing ZFC classes and relations. They require no axioms of New Foundations.
 
 Forematics, Metamath and mmverify.py verified all 64,309 proofs. Metamath also checked markup and mathbox independence. The additions introduce no axioms, symbols or definitions. All existing statements and proofs are unchanged.
+
+## Public proofs of partitions, relations and polynomial decomposition
+
+These 128 proofs build on [Forematics fa391d9](https://github.com/treeform/forematics/commit/fa391d925e655f769acbb464c4b9407e78554b4c). Counts include supporting lemmas and historical formulations of known results. The imports add no axioms, definitions or syntax. OpenAI Codex adapted the proofs to the current library. Individual statements retain the contributors’ credits.
+
+### Polynomial decomposition and ordinals
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Decomposition into monomials over a finite set of variables (`mplcoe1filem`, `mplcoe1fi`) | Jim Kingdon and Mario Carneiro | 2 | [PR 5654](https://github.com/metamath/set.mm/pull/5654) · [iset.mm 023c668](https://github.com/metamath/set.mm/blob/023c6680fb2aa3243d465883912119bc434e372e/iset.mm#L186433-L186571) |
+| Restricting a sum to a finite set containing its support (`gsumresfsupp`) | Mario Carneiro, Alexander van der Vekens and Jim Kingdon, with a new proof by OpenAI Codex | 1 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm#L169226-L169242) |
+| Intersection of a nonempty class of ordinals (`onintrab2im`) | Jim Kingdon | 1 | [iset.mm cfc51d0](https://github.com/metamath/set.mm/blob/cfc51d0352f4c61dfd2ce8cbbe2d0820c900b2b6/iset.mm) |
+
+In `mplcoe1fi` the sum ranges over every exponent vector, including those with zero coefficient. The port uses classical logic for decidable equality and `gsumresfsupp` to restrict the sum to finitely many terms. The latter proof uses `suppss` and `gsumres`, so it can omit the source hypotheses about decidability and containment of the finite set in the domain.
+
+### Relations and disjoint unions
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Parallel products of relations via projections, their cosets, and intersections via diagonal pairs (`brpprodfv`, `ecpprodid`, `ecpprod4`, `brinpprod`) | Peter Mazsa, adapted by OpenAI Codex with expanded steps by Norman Megill, Benoit Jubin and Mario Carneiro | 17 | [mazsa/set.mm · ef2cb59](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/set.mm#L554891-L555132) · [CC0](https://github.com/mazsa/set.mm/blob/ef2cb596ab60f42b3e506c54cdb3bae446970046/LICENSE) |
+| Singleton images of relations, including converse, domain, range, preservation of functions and sethood (`nf-brsi`, `nf-cnvsi`, `nf-dmsi`, `nf-rnsi`, `nf-funsi`, `nf-siexg`) | Scott Fenton, adapted with OpenAI Codex using the singleton function and its converse | 11 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Rosser’s operation on families of disjoint unions, including associativity, commutativity, identity and sethood (`nf-eladdc`, `nf-addcass`, `nf-addccom`, `nf-addcid1`, `nf-addcexg`) | Scott Fenton, adapted with OpenAI Codex by expanding `df-addc` as a class abstraction | 8 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+
+Peter Mazsa’s proofs use the same parallel and tail Cartesian products as Scott Fenton’s `pprod` and `(x)`. The port uses Fenton’s notation and places the proofs in his mathbox. For example, `brinpprod` shows that testing whether both relations connect A to B is equivalent to testing their parallel product on the pairs (A, A) and (B, B).
+
+The singleton-image and disjoint-union results use the existing set-theoretic definitions in Forematics. They require no axioms of New Foundations.
+
+### Historical formulations and pull requests
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Compositions of operator abstractions, subspace topologies, product bases and cluster points (`subtop`, `txbas2`, `hist-supnfcls`) | Frédéric Liné, Jeff Madsen, Mario Carneiro and Jeff Hankins, with revisions by David Abernethy and expanded steps by Norman Megill and the set.mm contributors | 10 | [set.mm 4-Jun-2015 · bac2fc8](https://github.com/metamath/set.mm/blob/bac2fc882813a8492909bfd49c5ee8641ade117b/set.mm) |
+| Bijection between finitely supported indicator functions and finite subsets (`hist-pwfi2f1o`, `hist-pwfi2en`) | Stefan O'Rear, with expanded steps by Norman Megill | 3 | [set.mm 31-Oct-2017 · 51a4aca](https://github.com/metamath/set.mm/blob/51a4aca27df659a349609ccb87d02fe721a623fa/set.mm) |
+| A word of prime length fixed by a nontrivial cyclic shift is constant (`hist-cshwshashlem2`) | Alexander van der Vekens | 1 | [set.mm 27-Oct-2018 · 55cf4fb](https://github.com/metamath/set.mm/blob/55cf4fb9d9ccc7d881064c98702cb648eb38b475/set.mm) |
+| Euler’s bijection between partitions into odd and distinct parts, finite relations and homomorphisms into the real field (`hist-eulerpartlemn`, `hist-fpwrelmapffs`, `hist-rrhre`) | Thierry Arnoux and Mario Carneiro, with expanded steps by Stefan O’Rear, Frédéric Liné and Norman Megill | 24 | [set.mm 13-Jun-2019 · e67c4d8](https://github.com/metamath/set.mm/blob/e67c4d828163f9f324075bb1f33ebf293c623cf2/set.mm) |
+| Successor step for the series in Cantor normal form using explicit support (`hist-cantnfsuc`) | Mario Carneiro | 1 | [set.mm 19-Jun-2019 · e722ae0](https://github.com/metamath/set.mm/blob/e722ae0c4e67577b86a13b7f2108759e7b907afe/set.mm) |
+| Suprema in the reverse order applied to the four-square induction, ideals, separation of closed sets and distance estimates (`hist-4sqlem18`, `hist-ig1peu`, `hist-metnrmlem3`, `hist-minveclem2`) | Mario Carneiro, Norman Megill, Stefan O'Rear, Scott Fenton, Thierry Arnoux and Jeff Hankins, with revisions by Alexander van der Vekens | 26 | [set.mm 1-Oct-2019 · 91640f4](https://github.com/metamath/set.mm/blob/91640f4b968475d83bd883d52d962a492710f4da/set.mm) |
+| Explicit coefficient matrices for the characteristic polynomial and the Cayley–Hamilton argument (`pmat2matp`, `hist-chcoeffeq`, `hist-cayhamlem4`) | Alexander van der Vekens | 12 | [set.mm 26-Nov-2019 · e910c1e](https://github.com/metamath/set.mm/blob/e910c1e777e86b6beed2505eb3695ab3e46920aa/set.mm) |
+| Inverse transformation on constant polynomial matrices via their constant coefficients (`hist-m2cpminv`) | Alexander van der Vekens, with expanded steps by Frédéric Liné | 1 | [set.mm 30-Nov-2019 · 92e5c44](https://github.com/metamath/set.mm/blob/92e5c4433ce39935762a3b3bc1dce6987532e159/set.mm) |
+| Instantiating the induction hypothesis for surreal negation, birthdays and order reversal (`hist-negsproplem1`) | Scott Fenton | 1 | [PR 4630](https://github.com/metamath/set.mm/pull/4630) · [75ee978](https://github.com/metamath/set.mm/blob/75ee9788ffadc6d083ca5fe24042e67956a2c496/set.mm) |
+| Inequality of class abstractions and inference under eight restricted universal quantifiers (`nabbi`, `8ralbii`, `ralimd8v`) | Alexander van der Vekens, Wolf Lammen and Scott Fenton | 3 | [PR 4694](https://github.com/metamath/set.mm/pull/4694) · [c5f30cc](https://github.com/metamath/set.mm/blob/c5f30cc36f5453492be3e35f73728c6ad1f24878/set.mm) |
+| Addition from given remainders, multiplicative identities and bounds on differences between nearby multiples (`modaddvald`, `fmulralspecd`, `adjacentstripd`) | Zhi Wang | 6 | [PR 5560](https://github.com/metamath/set.mm/pull/5560) · [f6eff48](https://github.com/metamath/set.mm/blob/f6eff48e87cecba2183a06d26bd7b4974b5f92be/set.mm) |
+
+The historical partition lemmas use explicit finite support in Euler’s bijection. The Cayley–Hamilton lemmas use the coefficient matrices of the characteristic polynomial. The `hist-` prefix distinguishes earlier formulations where a label was already in use.
+
+Nim Forematics verified all 66,261 proofs with `./forematics mm/set.mm`.
+A second Nim Forematics run verified all 128 additions together with their prerequisites in a 10,757-proof extract. The extract contained the seven ZFC axioms, first-order logic, syntax and definitions. It omitted all 12 additional assumptions.

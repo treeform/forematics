@@ -469289,6 +469289,401 @@ $)
       AUGUJ $.
   $}
 
+  ${
+    $( The period ` ( _i x. ( 2 x. _pi ) ) ` of the exponential function is
+       not zero.  Compare ~ ef2pi .  Ported from theorem
+       "Complex.two__pi__I__ne__zero" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Log).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    i2pine0 $p |- ( _i x. ( 2 x. _pi ) ) =/= 0 $=
+      ( ci c2 cpi cmul co ax-icn 2cn picn mulcli ine0 2ne0 pine0 mulne0i ) ABCD
+      EFBCGHIJBCGHKLMM $.
+  $}
+
+  ${
+    $( Subtracting ` _i ` times pi negates the exponential.  Compare ~
+       efaddipi and ~ efimpi .  Ported from theorem
+       "Complex.exp__sub__pi__mul__I" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    efsubipi $p |- ( A e. CC -> ( exp ` ( A - ( _i x. _pi ) ) ) = -u ( exp
+        ` A ) ) $=
+      ( cc wcel ci cpi cmul co cmin ce cfv c1 cdiv cneg wceq ax-icn picn mulcli
+      id a1i efsub syl2anc efipi oveq2i eqtrdi cc0 1cnd ax-1ne0 divneg2 syl3anc
+      wne efcld eqtr4d div1d negeqd eqtrd ) ABCZADEFGZHGIJZAIJZKLGZMZUSMUPURUSK
+      MZLGZVAUPURUSUQIJZLGZVCUPUPUQBCZURVENUPRZVFUPDEOPQSAUQTUAVDVBUSLUBUCUDUPU
+      SBCKBCKUEUJZVAVCNUPAVGUKZUPUFVHUPUGSUSKUHUIULUPUTUSUPUSVIUMUNUO $.
+  $}
+
+  ${
+    $( Two exponentials are equal exactly when the exponential of the
+       difference is 1.  Compare ~ efsub .  Ported from theorem
+       "Complex.exp__eq__exp__iff__exp__sub__eq__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Log).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    efeqsub1 $p |- ( ( A e. CC /\ B e. CC ) -> ( ( exp ` A ) = ( exp ` B )
+        <-> ( exp ` ( A - B ) ) = 1 ) ) $=
+      ( cc wcel wa cmin co ce cfv c1 wceq efsub eqeq1d simpl efcld simpr efne0d
+      cdiv diveq1ad bitr2d ) ACDZBCDZEZABFGHIZJKAHIZBHIZRGZJKUEUFKUCUDUGJABLMUC
+      UEUFUCAUAUBNOUCBUAUBPZOUCBUHQST $.
+  $}
+
+  ${
+    $d A n $.
+    $( The exponential is 1 exactly at the integer multiples of ` ( _i x. (
+       2 x. _pi ) ) ` .  Compare ~ efeq1 and ~ eflogeq .  Ported from theorem
+       "Complex.exp__eq__one__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Log).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    efeq1rex $p |- ( A e. CC -> ( ( exp ` A ) = 1 <-> E. n e. ZZ A = ( ( _i
+        x. ( 2 x. _pi ) ) x. n ) ) ) $=
+      ( cc wcel ce cfv c1 wceq clog ci c2 cpi cmul co cv caddc wrex cc0 mulcli
+      cz wne ax-1cn ax-1ne0 eflogeq mp3an23 log1 oveq1i ax-icn 2cn picn a1i zcn
+      wb mulcl syl2anc addlidd eqtrid eqeq2d rexbiia bitrdi ) ACDZAEFGHZAGIFZJK
+      LMNZMNZBOZMNZPNZHZBTQZAVGHZBTQVAGCDGRUAVBVJUMUBUCAGBUDUEVIVKBTVFTDZVHVGAV
+      LVHRVGPNVGVCRVGPUFUGVLVGVLVECDZVFCDVGCDVMVLJVDUHKLUIUJSSUKVFULVEVFUNUOUPU
+      QURUSUT $.
+  $}
+
+  ${
+    $( The exponential is one-to-one on the range of the logarithm, the
+       strip described by ~ ellogrn .  Stated as an equivalence.  Ported from
+       theorem "Complex.exp__inj__of__neg__pi__lt__of__le__pi" in Lean's
+       Mathlib (Mathlib.Analysis.SpecialFunctions.Complex.Log).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    efrnlog11 $p |- ( ( A e. ran log /\ B e. ran log ) -> ( ( exp ` A ) = (
+        exp ` B ) <-> A = B ) ) $=
+      ( clog crn wcel wa ce cfv fveq2 simpl logef syl simpr eqeq12d imbitrid wi
+      wceq a1i impbid ) ACDZEZBTEZFZAGHZBGHZQZABQZUFUDCHZUECHZQUCUGUDUECIUCUHAU
+      IBUCUAUHAQUAUBJAKLUCUBUIBQUAUBMBKLNOUGUFPUCABGIRS $.
+  $}
+
+  ${
+    $( The argument of 1 is 0.  Compare ~ log1 .  Ported from theorem
+       "Complex.arg__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    arg1 $p |- ( Im ` ( log ` 1 ) ) = 0 $=
+      ( c1 clog cfv cim cc0 log1 fveq2i im0 eqtri ) ABCZDCEDCEJEDFGHI $.
+  $}
+
+  ${
+    $( The argument of ` -u 1 ` is pi.  Compare ~ logm1 .  Ported from
+       theorem "Complex.arg__neg__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argm1 $p |- ( Im ` ( log ` -u 1 ) ) = _pi $=
+      ( c1 cneg clog cfv cim ci cpi cmul co logm1 fveq2i cre cc wcel wceq recni
+      pire reim ax-mp cr rere eqtr3i eqtri ) ABCDZEDFGHIZEDZGUDUEEJKGLDZUFGGMNU
+      GUFOGQPGRSGTNUGGOQGUASUBUC $.
+  $}
+
+  ${
+    $( The argument of ` _i ` is half of pi.  Compare ~ logi .  Ported from
+       theorem "Complex.arg__I" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argi $p |- ( Im ` ( log ` _i ) ) = ( _pi / 2 ) $=
+      ( ci clog cfv cim cpi c2 cdiv co cmul logi fveq2i cre wcel halfpire recni
+      cc wceq reim ax-mp cr rere eqtr3i eqtri ) ABCZDCAEFGHZIHZDCZUEUDUFDJKUELC
+      ZUGUEUEPMUHUGQUENOUERSUETMUHUEQNUEUASUBUC $.
+  $}
+
+  ${
+    $( The natural logarithm of ` -u _i ` .  Compare ~ logi and ~ efmhalfpi
+       .  Ported from theorem "Complex.log__neg__I" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Log).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    logmi $p |- ( log ` -u _i ) = ( _i x. -u ( _pi / 2 ) ) $=
+      ( ci cneg clog cfv cpi co wceq cc wcel cc0 ax-icn clt wbr cle neghalfpire
+      wb crp pirp ax-mp pire c2 cdiv cmul efmhalfpi wne crn negcli ine0 negne0i
+      ce cim recni mulcli rphalflt halfpire ltnegi mpbi cre reim cr rere eqtr3i
+      breqtrri rphalfcl rpgt0 lt0neg2 pipos lttri mp2an ltleii eqbrtri mpbir3an
+      0re ellogrn logeftb mp3an mpbir ) ABZCDAEUAUBFZBZUCFZGZWAUJDVRGZUDVRHIVRJ
+      UEWACUFIZWBWCPAKUGAKUHUIWDWAHIEBZWAUKDZLMWFENMAVTKVTOULZUMWEVTWFLVSELMZWE
+      VTLMEQIZWHREUNSVSEUOTUPUQVTURDZWFVTVTHIWJWFGWGVTUSSVTUTIWJVTGOVTVASVBZVCW
+      FVTENWKVTEOTVTJLMZJELMVTELMJVSLMZWLVSQIZWMWIWNREVDSVSVESVSUTIWMWLPUOVSVFS
+      UQVGVTJEOVMTVHVIVJVKWAVNVLVRWAVOVPVQ $.
+  $}
+
+  ${
+    $( The argument of ` -u _i ` is minus half of pi.  Compare ~ logmi .
+       Ported from theorem "Complex.arg__neg__I" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argmi $p |- ( Im ` ( log ` -u _i ) ) = -u ( _pi / 2 ) $=
+      ( ci cneg clog cfv cim cpi c2 cdiv cmul logmi fveq2i cre wcel neghalfpire
+      co cc wceq recni reim ax-mp cr rere eqtr3i eqtri ) ABCDZEDAFGHOBZIOZEDZUF
+      UEUGEJKUFLDZUHUFUFPMUIUHQUFNRUFSTUFUAMUIUFQNUFUBTUCUD $.
+  $}
+
+  ${
+    $( The argument of a positive real number is 0.  Compare ~ relogcl .
+       Ported from theorem "Complex.arg__ofReal__of__nonneg" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argrp $p |- ( A e. RR+ -> ( Im ` ( log ` A ) ) = 0 ) $=
+      ( crp wcel clog cfv cr cim cc0 wceq relogcl reim0 syl ) ABCADEZFCMGEHIAJM
+      KL $.
+  $}
+
+  ${
+    $( The argument of a negative real number is pi.  Compare ~ lognegb .
+       Ported from theorem "Complex.arg__ofReal__of__neg" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argrelt0 $p |- ( ( A e. RR /\ A < 0 ) -> ( Im ` ( log ` A ) ) = _pi )
+        $=
+      ( cr wcel cc0 clt wbr wa cneg crp clog cfv cim cpi simpl renegcld lt0neg1
+      wceq biimpa elrpd cc wne wb recnd simpr lt0ne0d lognegb syl2anc mpbid ) A
+      BCZADEFZGZAHZICZAJKLKMQZUKULUKAUIUJNZOUIUJDULEFAPRSUKATCADUAUMUNUBUKAUOUC
+      UKAUIUJUDUEAUFUGUH $.
+  $}
+
+  ${
+    $( A nonzero complex number has argument 0 exactly when it is a positive
+       real number.  Compare ~ lognegb .  Ported from theorem
+       "Complex.arg__eq__zero__iff__zero__le" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argeq0b $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( Im ` ( log ` A ) ) = 0
+        <-> A e. RR+ ) ) $=
+      ( cc wcel cc0 wne wa clog cfv cim crp cr wb logcl reim0b syl rpefcl eflog
+      wceq ce eleq1d imbitrid sylbird wi argrp a1i impbid ) ABCADEFZAGHZIHDRZAJ
+      CZUGUIUHKCZUJUGUHBCUKUILAMUHNOUKUHSHZJCUGUJUHPUGULAJAQTUAUBUJUIUCUGAUDUEU
+      F $.
+  $}
+
+  ${
+    $( Polar form of a nonzero complex number: its absolute value times the
+       exponential of ` _i ` times its argument.  Compare ~ efiarg .  Ported
+       from theorem "Complex.norm__mul__exp__arg__mul__I" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    absefiarg $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( abs ` A ) x. ( exp ` (
+        _i x. ( Im ` ( log ` A ) ) ) ) ) = A ) $=
+      ( cc wcel cc0 wne wa cabs cfv ci clog cmul co ce cdiv efiarg oveq2d simpl
+      cim abscld recnd simpr absne0d divcan2d eqtrd ) ABCZADEZFZAGHZIAJHRHKLMHZ
+      KLUHAUHNLZKLAUGUIUJUHKAOPUGAUHUEUFQZUGUHUGAUKSTUGAUKUEUFUAUBUCUD $.
+  $}
+
+  ${
+    abscosargd.x $e |- ( ph -> X e. CC ) $.
+    abscosargd.n $e |- ( ph -> X =/= 0 ) $.
+    $( The absolute value times the cosine of the argument is the real part.
+       Compare ~ cosargd .  Ported from theorem "Complex.norm__mul__cos__arg"
+       in Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    abscosargd $p |- ( ph -> ( ( abs ` X ) x. ( cos ` ( Im ` ( log ` X ) )
+        ) ) = ( Re ` X ) ) $=
+      ( cabs cfv clog cim ccos cmul cre cdiv cosargd oveq2d recld recnd absne0d
+      co abscld divcan2d eqtrd ) ABEFZBGFHFIFZJRUBBKFZUBLRZJRUDAUCUEUBJABCDMNAU
+      DUBAUDABCOPAUBABCSPABCDQTUA $.
+  $}
+
+  ${
+    sinargd.x $e |- ( ph -> X e. CC ) $.
+    sinargd.n $e |- ( ph -> X =/= 0 ) $.
+    $( The sine of the argument is the imaginary part divided by the
+       absolute value.  Compare ~ cosargd .  Ported from theorem
+       "Complex.sin__arg" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    sinargd $p |- ( ph -> ( sin ` ( Im ` ( log ` X ) ) ) = ( ( Im ` X ) / (
+        abs ` X ) ) ) $=
+      ( clog cfv cim csin cabs cdiv co ci cmul ce wcel wceq logcld imcld eqtrd
+      cr resinval syl cc cc0 wne efiarg syl2anc fveq2d abscld absne0d imdivd )
+      ABEFZGFZHFZBBIFZJKZGFZBGFUOJKAUNLUMMKNFZGFZUQAUMTOUNUSPAULABCDQRUMUAUBAUR
+      UPGABUCOBUDUEURUPPCDBUFUGUHSAUOBABCUICABCDUJUKS $.
+  $}
+
+  ${
+    abssinargd.x $e |- ( ph -> X e. CC ) $.
+    abssinargd.n $e |- ( ph -> X =/= 0 ) $.
+    $( The absolute value times the sine of the argument is the imaginary
+       part.  Compare ~ abscosargd .  Ported from theorem
+       "Complex.norm__mul__sin__arg" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    abssinargd $p |- ( ph -> ( ( abs ` X ) x. ( sin ` ( Im ` ( log ` X ) )
+        ) ) = ( Im ` X ) ) $=
+      ( cabs cfv clog cim csin cmul co cdiv sinargd oveq2d imcld abscld absne0d
+      recnd divcan2d eqtrd ) ABEFZBGFHFIFZJKUABHFZUALKZJKUCAUBUDUAJABCDMNAUCUAA
+      UCABCORAUAABCPRABCDQST $.
+  $}
+
+  ${
+    absargeqd.a $e |- ( ph -> A e. CC ) $.
+    absargeqd.an $e |- ( ph -> A =/= 0 ) $.
+    absargeqd.b $e |- ( ph -> B e. CC ) $.
+    absargeqd.bn $e |- ( ph -> B =/= 0 ) $.
+    absargeqd.m $e |- ( ph -> ( abs ` A ) = ( abs ` B ) ) $.
+    absargeqd.q $e |- ( ph -> ( Im ` ( log ` A ) ) = ( Im ` ( log ` B ) ) ) $.
+    $( Two nonzero complex numbers with the same absolute value and the same
+       argument are equal.  Compare ~ absefiarg .  Ported from theorem
+       "Complex.ext__norm__arg" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    absargeqd $p |- ( ph -> A = B ) $=
+      ( cabs cfv ci clog cim cmul co ce cc wcel cc0 oveq2d fveq2d wne absefiarg
+      oveq12d wceq syl2anc 3eqtr3d ) ABJKZLBMKNKZOPZQKZOPZCJKZLCMKNKZOPZQKZOPZB
+      CAUIUNULUQOHAUKUPQAUJUOLOIUAUBUEABRSBTUCUMBUFDEBUDUGACRSCTUCURCUFFGCUDUGU
+      H $.
+  $}
+
+  ${
+    $( Multiplying by a positive real number does not change the argument.
+       Compare ~ logmul2 .  Ported from theorem "Complex.arg__mul__real" in
+       Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    argmulrp $p |- ( ( A e. CC /\ A =/= 0 /\ B e. RR+ ) -> ( Im ` ( log ` (
+        A x. B ) ) ) = ( Im ` ( log ` A ) ) ) $=
+      ( cc wcel cc0 wne crp w3a cmul clog cfv cim caddc logmul2 fveq2d wceq syl
+      co recnd eqtrd simp1 simp2 logcld simp3 relogcl imadd syl2anc argrp imcld
+      cr oveq2d addridd ) ACDZAEFZBGDZHZABIRJKZLKZAJKZLKZEMRZUTUPURUTBJKZLKZMRZ
+      VAUPURUSVBMRZLKZVDUPUQVELABNOUPUSCDVBCDVFVDPUPAUMUNUOUAUMUNUOUBUCZUPVBUPU
+      OVBUJDUMUNUOUDZBUEQSUSVBUFUGTUPVCEUTMUPUOVCEPVHBUHQUKTUPUTUPUTUPUSVGUISUL
+      T $.
+  $}
+
+  ${
+    $( Dividing by a positive real number does not change the argument.
+       Compare ~ logdiv2 .  Ported from theorem "Complex.arg__div__ofReal" in
+       Lean's Mathlib (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    argdivrp $p |- ( ( A e. CC /\ A =/= 0 /\ B e. RR+ ) -> ( Im ` ( log ` (
+        A / B ) ) ) = ( Im ` ( log ` A ) ) ) $=
+      ( cc wcel cc0 wne crp w3a cdiv co clog cfv cmin logdiv2 fveq2d wceq recnd
+      cim syl eqtrd simp1 simp2 logcld simp3 relogcl imsub syl2anc argrp oveq2d
+      cr imcld subid1d ) ACDZAEFZBGDZHZABIJKLZRLZAKLZRLZEMJZUTUPURUTBKLZRLZMJZV
+      AUPURUSVBMJZRLZVDUPUQVERABNOUPUSCDVBCDVFVDPUPAUMUNUOUAUMUNUOUBUCZUPVBUPUO
+      VBUJDUMUNUOUDZBUESQUSVBUFUGTUPVCEUTMUPUOVCEPVHBUHSUITUPUTUPUTUPUSVGUKQULT
+      $.
+  $}
+
+  ${
+    $( A nonzero complex number has negative argument exactly when its
+       imaginary part is negative.  Compare ~ argimlt0 .  Ported from theorem
+       "Complex.arg__neg__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    arglt0b $p |- ( ( A e. CC /\ A =/= 0 ) -> ( ( Im ` ( log ` A ) ) < 0
+        <-> ( Im ` A ) < 0 ) ) $=
+      ( cc wcel cc0 wa cfv cim clt wbr csin cneg cpi cioo co cr adantr lt0neg1d
+      simpr mpbid syl wne clog simpl logcld imcld renegcld pire a1i cle logimcl
+      simpld ltnegcon1d w3a cxr 0xr rexri elioo2 mp2an mpbir3and sinq12gt0 wceq
+      wb recnd sinneg breqtrd resincld mpbird cabs cmul 0red ltmul2d abssinargd
+      absrpcld abscld mul01d breq12d bitrd ex argimlt0 eliooord simprd impbid
+      sylan ) ABCZADUAZEZAUBFZGFZDHIZAGFZDHIZWFWIWKWFWIEZWHJFZDHIZWKWLWNDWMKZHI
+      WLDWHKZJFZWOHWLWPDLMNCZDWQHIWLWRWPOCZDWPHIZWPLHIZWLWHWFWHOCWIWFWGWFAWDWEU
+      CZWDWERZUDUEZPZUFWLWIWTWFWIRWLWHXEQSWLLWHLOCWLUGUHXEWFLKZWHHIZWIWFXGWHLUI
+      IAUJUKPULWRWSWTXAUMVBZWLDUNCLUNCXHUOLUGUPDLWPUQURUHUSWPUTTWLWHBCWQWOVAWLW
+      HXEVCWHVDTVEWLWMWFWMOCWIWFWHXDVFZPQVGWFWNWKVBWIWFWNAVHFZWMVINZXJDVINZHIWK
+      WFWMDXJXIWFVJWFAXBXCVMVKWFXKWJXLDHWFAXBXCVLWFXJWFXJWFAXBVNVCVOVPVQPSVRWFW
+      KWIWFWDWKWIXBWDWKEZXGWIXMWHXFDMNCXGWIEAVSWHXFDVTTWAWCVRWB $.
+  $}
+
+  ${
+    $( A nonzero complex number has nonnegative argument exactly when its
+       imaginary part is nonnegative.  Compare ~ arglt0b .  Ported from theorem
+       "Complex.arg__nonneg__iff" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Complex.Arg).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    argge0b $p |- ( ( A e. CC /\ A =/= 0 ) -> ( 0 <_ ( Im ` ( log ` A ) )
+        <-> 0 <_ ( Im ` A ) ) ) $=
+      ( cc wcel cc0 wne wa clog cfv cim clt wbr wn cle arglt0b 0red simpl simpr
+      notbid imcld lenltd logcld 3bitr4d ) ABCZADEZFZAGHZIHZDJKZLAIHZDJKZLDUGMK
+      DUIMKUEUHUJANRUEDUGUEOZUEUFUEAUCUDPZUCUDQUASTUEDUIUKUEAULSTUB $.
+  $}
+
   $( The derivative of the real logarithm function.  (Contributed by Mario
      Carneiro, 24-Feb-2015.) $)
   dvrelog $p |- ( RR _D ( log |` RR+ ) ) = ( x e. RR+ |-> ( 1 / x ) ) $=

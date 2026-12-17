@@ -622520,6 +622520,56 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Induction and the theory I-Sigma-1
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c IndAxn $.
+
+  $( Extend class notation with the constant ` IndAxn ` . $)
+  cindaxn $a class IndAxn $.
+
+  ${
+    $d k n p x y $.
+    $( Define the induction axiom of arithmetic for a formula: ` ( N IndAxn
+       P ) ` is the sentence saying, for all values of the ` N `
+       parameters, that if ` P ` holds at zero and passes from every number
+       to its successor then it holds for all numbers.  The formula ` P `
+       has ` N + 1 ` unbound indices: index zero is the induction variable
+       and the others are the parameters, which the axiom quantifies
+       universally.  AI generated:  this definition and its description
+       were written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-indaxn $a |- IndAxn = ( n e. NN0 , p e. NN0 |-> ( seq 0 ( ( x e.
+      _V , y e. _V |-> ( A.n ` x ) ) , ( NN0 X. { ( ( ( ( FRewn ` p ) ` (
+      0n Consn BVar ) ) /\n ( A.n ` ( p ->n ( ( FRewn ` p ) ` ( ( ( BVar
+      ` 0 ) +n 1n ) Consn ( k e. NN0 |-> ( BVar ` ( k + 1 ) ) ) ) ) ) ) )
+      ->n ( A.n ` p ) ) } ) ) ` n ) ) $.
+  $}
+
+  $c ISigma1n $.
+
+  $( Extend class notation with the constant ` ISigma1n ` . $)
+  cisigma1n $a class ISigma1n $.
+
+  ${
+    $d a n p $.
+    $( Define the theory I-Sigma-1 of arithmetic: PA minus together with
+       the induction axioms for the Sigma-1 formulas without free
+       variables.  It is the base theory of the second incompleteness
+       theorem in the Foundation library for Lean, which states it with
+       prenex formulas; here the broader class ` Sigma1n ` is used.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 17-Dec-2026.) $)
+    df-isigma1n $a |- ISigma1n = ( PAmn u. { a | E. n e. NN0 E. p ( ( ( n
+      + 1 ) Sigma1n p /\ ( FSh ` p ) = p ) /\ a = ( n IndAxn p ) ) } ) $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -753161,6 +753211,12 @@ htmldef "TFRewn" as 'TFRewn ';
 htmldef "FFRewn" as 'FFRewn ';
  althtmldef "FFRewn" as 'FFRew<sub>n</sub> ';
  latexdef "FFRewn" as "\mathrm{FFRew}_n";
+htmldef "IndAxn" as 'IndAxn ';
+ althtmldef "IndAxn" as 'IndAx<sub>n</sub> ';
+ latexdef "IndAxn" as "\mathrm{IndAx}_n";
+htmldef "ISigma1n" as 'ISigma1n ';
+ althtmldef "ISigma1n" as 'I&Sigma;<sub>1n</sub> ';
+ latexdef "ISigma1n" as "\mathsf{I\Sigma_1}";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

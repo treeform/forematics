@@ -579229,6 +579229,113 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Semantics of arithmetic
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c Consn $.
+
+  $( Extend class notation with the constant ` Consn ` . $)
+  cconsn $a class Consn $.
+
+  ${
+    $d a b k $.
+    $( Define the extension of an assignment of bound variables by a new
+       value: the new value gets index zero and every old index is raised
+       by one.  It is used when a quantifier is evaluated.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-consn $a |- Consn = ( a e. _V , b e. _V |-> ( k e. NN0 |-> if ( k
+      = 0 , a , ( b ` ( k - 1 ) ) ) ) ) $.
+  $}
+
+  $c TValn $.
+
+  $( Extend class notation with the constant ` TValn ` . $)
+  ctvaln $a class TValn $.
+
+  ${
+    $d b f g w x $.
+    $( Define the value of a term of arithmetic in a structure.  The
+       structure ` W ` interprets zero, one, addition and multiplication by
+       its zero, unity, group operation and ring multiplication.  ` ( B ( (
+       TValn `` W ) `` A ) F ) ` is the value of the term ` A ` when ` B `
+       assigns values to the bound variables and ` F ` to the free
+       variables.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 16-Dec-2026.) $)
+    df-tvaln $a |- TValn = ( w e. _V |-> frecs ( < , NN0 , ( x e. _V , g
+      e. _V |-> ( b e. ( ( Base ` w ) ^m NN0 ) , f e. ( ( Base ` w ) ^m
+      NN0 ) |-> if ( ( CTag ` x ) = 0 , ( b ` ( CArg ` x ) ) , if ( (
+      CTag ` x ) = 1 , ( f ` ( CArg ` x ) ) , if ( x = 0n , ( 0g ` w ) ,
+      if ( x = 1n , ( 1r ` w ) , if ( ( CTag ` x ) = 4 , ( ( b ( g ` (
+      CFst ` x ) ) f ) ( +g ` w ) ( b ( g ` ( CSnd ` x ) ) f ) ) , if ( (
+      CTag ` x ) = 5 , ( ( b ( g ` ( CFst ` x ) ) f ) ( .r ` w ) ( b ( g
+      ` ( CSnd ` x ) ) f ) ) , (/) ) ) ) ) ) ) ) ) ) ) $.
+  $}
+
+  $c Satn $.
+
+  $( Extend class notation with the constant ` Satn ` . $)
+  csatn $a class Satn $.
+
+  ${
+    $d a b f g w x $.
+    $( Define satisfaction of a formula of arithmetic in a structure.  ` B
+       ( ( Satn `` W ) `` A ) F ` means that the formula ` A ` holds in ` W
+       ` when ` B ` assigns values to the bound variables and ` F ` to the
+       free variables.  Equality is interpreted as equality and the order
+       symbol by the strict order of the structure.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       16-Dec-2026.) $)
+    df-satn $a |- Satn = ( w e. _V |-> frecs ( < , NN0 , ( x e. _V , g e.
+      _V |-> if ( ( CTag ` x ) = 0 , { <. b , f >. | ( ( b e. ( ( Base `
+      w ) ^m NN0 ) /\ f e. ( ( Base ` w ) ^m NN0 ) ) /\ ( b ( ( TValn ` w
+      ) ` ( CFst ` x ) ) f ) = ( b ( ( TValn ` w ) ` ( CSnd ` x ) ) f ) )
+      } , if ( ( CTag ` x ) = 1 , ( ( ( ( Base ` w ) ^m NN0 ) X. ( ( Base
+      ` w ) ^m NN0 ) ) \ { <. b , f >. | ( ( b e. ( ( Base ` w ) ^m NN0 )
+      /\ f e. ( ( Base ` w ) ^m NN0 ) ) /\ ( b ( ( TValn ` w ) ` ( CFst `
+      x ) ) f ) = ( b ( ( TValn ` w ) ` ( CSnd ` x ) ) f ) ) } ) , if ( (
+      CTag ` x ) = 2 , { <. b , f >. | ( ( b e. ( ( Base ` w ) ^m NN0 )
+      /\ f e. ( ( Base ` w ) ^m NN0 ) ) /\ ( b ( ( TValn ` w ) ` ( CFst `
+      x ) ) f ) ( lt ` w ) ( b ( ( TValn ` w ) ` ( CSnd ` x ) ) f ) ) } ,
+      if ( ( CTag ` x ) = 3 , ( ( ( ( Base ` w ) ^m NN0 ) X. ( ( Base ` w
+      ) ^m NN0 ) ) \ { <. b , f >. | ( ( b e. ( ( Base ` w ) ^m NN0 ) /\
+      f e. ( ( Base ` w ) ^m NN0 ) ) /\ ( b ( ( TValn ` w ) ` ( CFst ` x
+      ) ) f ) ( lt ` w ) ( b ( ( TValn ` w ) ` ( CSnd ` x ) ) f ) ) } ) ,
+      if ( x = T.n , ( ( ( Base ` w ) ^m NN0 ) X. ( ( Base ` w ) ^m NN0 )
+      ) , if ( ( CTag ` x ) = 6 , ( ( g ` ( CFst ` x ) ) i^i ( g ` ( CSnd
+      ` x ) ) ) , if ( ( CTag ` x ) = 7 , ( ( g ` ( CFst ` x ) ) u. ( g `
+      ( CSnd ` x ) ) ) , if ( ( CTag ` x ) = 8 , { <. b , f >. | ( ( b e.
+      ( ( Base ` w ) ^m NN0 ) /\ f e. ( ( Base ` w ) ^m NN0 ) ) /\ A. a
+      e. ( Base ` w ) ( a Consn b ) ( g ` ( CArg ` x ) ) f ) } , if ( (
+      CTag ` x ) = 9 , { <. b , f >. | ( ( b e. ( ( Base ` w ) ^m NN0 )
+      /\ f e. ( ( Base ` w ) ^m NN0 ) ) /\ E. a e. ( Base ` w ) ( a Consn
+      b ) ( g ` ( CArg ` x ) ) f ) } , (/) ) ) ) ) ) ) ) ) ) ) ) ) $.
+  $}
+
+  $c |=n $.
+
+  $( Extend class notation with the constant ` |=n ` . $)
+  cmodn $a class |=n $.
+
+  ${
+    $d p w $.
+    $( Define truth of a formula of arithmetic in a structure: ` W |=n A `
+       means that ` A ` holds in ` W ` under every assignment.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 16-Dec-2026.) $)
+    df-modn $a |- |=n = { <. w , p >. | ( ( Satn ` w ) ` p ) = ( ( ( Base
+      ` w ) ^m NN0 ) X. ( ( Base ` w ) ^m NN0 ) ) } $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -600861,6 +600968,18 @@ htmldef "LKn" as 'LKn ';
 htmldef "|-n" as '|-n ';
  althtmldef "|-n" as '&#8866;<sub>n</sub> ';
  latexdef "|-n" as "\vdash_n";
+htmldef "Consn" as 'Consn ';
+ althtmldef "Consn" as 'Cons<sub>n</sub> ';
+ latexdef "Consn" as "\mathrm{Cons}_n";
+htmldef "TValn" as 'TValn ';
+ althtmldef "TValn" as 'TVal<sub>n</sub> ';
+ latexdef "TValn" as "\mathrm{TVal}_n";
+htmldef "Satn" as 'Satn ';
+ althtmldef "Satn" as 'Sat<sub>n</sub> ';
+ latexdef "Satn" as "\mathrm{Sat}_n";
+htmldef "|=n" as '|=n ';
+ althtmldef "|=n" as '&#8872;<sub>n</sub> ';
+ latexdef "|=n" as "\models_n";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

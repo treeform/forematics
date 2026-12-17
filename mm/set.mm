@@ -445340,6 +445340,136 @@ $)
       UIULUOUMJUIUFUHULUOUBUQURACUCRUDUE $.
   $}
 
+  ${
+    $( A positive real at most 1 raised to a larger exponent is at most its
+       power to a smaller exponent.  Compare ~ cxplea and ~ cxple3 .  Ported
+       from theorem "Real.rpow__le__rpow__of__exponent__ge" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cxple3a $p |- ( ( ( A e. RR+ /\ A <_ 1 ) /\ ( B e. RR /\ C e. RR ) /\ B
+        <_ C ) -> ( A ^c C ) <_ ( A ^c B ) ) $=
+      ( wcel c1 cle wbr wa cr ccxp co wceq wb simpr simpl2 syl2anc mpbid oveq1d
+      cc recnd crp w3a clt simpl3 simpl1l jca cxple3 simprd 1cxp syl eqtrd 1le1
+      a1i eqbrtrd simpld breqtrrd wo simp1r simp1l rpred 1red leloe mpjaodan )
+      AUADZAEFGZHZBIDZCIDZHZBCFGZUBZAEUCGZACJKZABJKZFGZAELZVKVLHZVJVOVFVIVJVLUD
+      VQVDVLHVIVJVOMVQVDVLVDVEVIVJVLUEVKVLNUFVFVIVJVLOABCUGPQVKVPHZVMEVNFVRVMEE
+      FVRVMECJKZEVRAECJVKVPNZRVRCSDVSELVRCVRVGVHVFVIVJVPOZUHTCUIUJUKEEFGVRULUMU
+      NVRVNEBJKZEVRAEBJVTRVRBSDWBELVRBVRVGVHWAUOTBUIUJUKUPVKVEVLVPUQZVDVEVIVJUR
+      VKAIDEIDVEWCMVKAVDVEVIVJUSUTVKVAAEVBPQVC $.
+  $}
+
+  ${
+    $( A positive real at most 1 raised to a nonpositive real power is at
+       least 1.  Compare ~ cxple1neg .  Ported from theorem
+       "Real.one__le__rpow__of__pos__of__le__one__of__nonpos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cxpge1neg $p |- ( ( ( A e. RR+ /\ A <_ 1 ) /\ ( B e. RR /\ B <_ 0 ) )
+        -> 1 <_ ( A ^c B ) ) $=
+      ( crp wcel c1 cle wbr wa cr cc0 ccxp simpll rpcnd cxp0d simpl simprl 0red
+      co jca simprr cxple3a syl3anc eqbrtrrd ) ACDZAEFGZHZBIDZBJFGZHZHZAJKRZEAB
+      KRZFUJAUJAUDUEUILMNUJUFUGJIDZHUHUKULFGUFUIOUJUGUMUFUGUHPUJQSUFUGUHTABJUAU
+      BUC $.
+  $}
+
+  ${
+    $( A real in ` ( 0 [,] 1 ) ` is at most its power to an exponent at most
+       1.  Compare ~ lecxpid .  Ported from theorem
+       "Real.self__le__rpow__of__le__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lecxpid2 $p |- ( ( ( A e. RR /\ 0 <_ A /\ A <_ 1 ) /\ ( B e. RR /\ B <_
+        1 ) ) -> A <_ ( A ^c B ) ) $=
+      ( cr wcel cc0 cle wbr c1 w3a wa clt ccxp co wceq simpll1 simpr jca adantr
+      syl3anc eqbrtrrd elrpd rpcnd cxp1d crp simpll3 simprl 1red simprr cxple3a
+      simpll2 cxpge0 wo simpl2 wb 0red simpl1 leloe syl2anc mpbid mpjaodan ) AC
+      DZEAFGZAHFGZIZBCDZBHFGZJZJZEAKGZAABLMZFGEANZVHVIJZAHLMZAVJFVLAVLAVLAVAVBV
+      CVGVIOVHVIPUAZUBUCVLAUDDZVCJVEHCDZJVFVMVJFGVLVOVCVNVAVBVCVGVIUEQVLVEVPVHV
+      EVIVDVEVFUFZRVLUGQVHVFVIVDVEVFUHRABHUISTVHVKJZEAVJFVHVKPVRVAVBVEEVJFGVAVB
+      VCVGVKOVAVBVCVGVKUJVHVEVKVQRABUKSTVHVBVIVKULZVAVBVCVGUMVHECDVAVBVSUNVHUOV
+      AVBVCVGUPEAUQURUSUT $.
+  $}
+
+  ${
+    $( A real in ` ( 0 [,] 1 ) ` is at least its power to an exponent at
+       least 1.  Compare ~ cxpleid .  Ported from theorem
+       "Real.rpow__le__self__of__le__one" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cxpleid2 $p |- ( ( ( A e. RR /\ 0 <_ A /\ A <_ 1 ) /\ ( B e. RR /\ 1 <_
+        B ) ) -> ( A ^c B ) <_ A ) $=
+      ( cr wcel cc0 cle wbr c1 wa clt ccxp wceq simpll1 simpr jca adantr eqcomd
+      co 1red 0red w3a elrpd simpll3 simprl cxple3a syl3anc rpcnd cxp1d breqtrd
+      crp simprr oveq1d cc wne recnd 0lt1 a1i ltletrd gt0ne0d 0cxp eqtrd eleq1d
+      syl2anc mpbid eqled wo simpl2 wb simpl1 leloe mpjaodan ) ACDZEAFGZAHFGZUA
+      ZBCDZHBFGZIZIZEAJGZABKRZAFGEALZVSVTIZWAAHKRZAFWCAUJDZVNIHCDZVPIVQWAWDFGWC
+      WEVNWCAVLVMVNVRVTMVSVTNUBZVLVMVNVRVTUCOWCWFVPWCSVSVPVTVOVPVQUDZPOVSVQVTVO
+      VPVQUKZPAHBUEUFWCAWCAWGUGUHUIVSWBIZWAAWJVLWACDVLVMVNVRWBMWJAWACWJWAAWJWAE
+      AWJWAEBKRZEWJAEBKWJEAVSWBNZQULWJBUMDBEUNWKELWJBVSVPWBWHPZUOWJBWJEHBWJTWJS
+      WMEHJGWJUPUQVSVQWBWIPURUSBUTVCVAWLVAZQVBVDWNVEVSVMVTWBVFZVLVMVNVRVGVSECDV
+      LVMWOVHVSTVLVMVNVRVIEAVJVCVDVK $.
+  $}
+
+  ${
+    $( A real power of a positive real is less than 1 iff the base is
+       greater than 1 and the exponent negative, or the base is less than 1 and
+       the exponent positive.  Ported from theorem
+       "Real.rpow__lt__one__iff__of__pos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cxplt1b $p |- ( ( A e. RR+ /\ B e. RR ) -> ( ( A ^c B ) < 1 <-> ( ( 1 <
+        A /\ B < 0 ) \/ ( A < 1 /\ 0 < B ) ) ) ) $=
+      ( crp wcel cr wa ccxp co c1 clt wbr cc0 cfv wo wb syl anbi2d ancom bitrdi
+      clog cmul ce simpl rpcnd rpne0d simpr recnd cxpefd breq1d relogcld eflt1b
+      remulcld mul2lt0bi 3bitrd loggt0b loglt0b orbi12d bitrd ) ACDZBEDZFZABGHZ
+      IJKZBLJKZLATMZJKZFZLBJKZVELJKZFZNZIAJKZVDFZAIJKZVHFZNVAVCBVEUAHZUBMZIJKZV
+      PLJKZVKVAVBVQIJVAABVAAUSUTUCZUDVAAVTUEVABUSUTUFZUGUHUIVAVPEDVRVSOVABVEWAV
+      AAVTUJZULVPUKPVABVEWAWBUMUNVAVGVMVJVOVAVGVDVLFVMVAVFVLVDVAUSVFVLOVTAUOPQV
+      DVLRSVAVJVHVNFVOVAVIVNVHVAUSVIVNOVTAUPPQVHVNRSUQUR $.
+  $}
+
+  ${
+    $( A real power of a positive real is greater than 1 iff the base is
+       greater than 1 and the exponent positive, or the base is less than 1 and
+       the exponent negative.  Ported from theorem
+       "Real.one__lt__rpow__iff__of__pos" in Lean's Mathlib
+       (Mathlib.Analysis.SpecialFunctions.Pow.Real).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cxpgt1b $p |- ( ( A e. RR+ /\ B e. RR ) -> ( 1 < ( A ^c B ) <-> ( ( 1 <
+        A /\ 0 < B ) \/ ( A < 1 /\ B < 0 ) ) ) ) $=
+      ( crp wcel cr wa c1 ccxp co clt wbr cc0 cfv wo wb syl anbi2d ancom bitrdi
+      clog cmul ce simpl rpcnd rpne0d simpr recnd cxpefd breq2d relogcld efgt1b
+      remulcld mul2gt0bid 3bitrd loggt0b loglt0b orbi12d bitrd ) ACDZBEDZFZGABH
+      IZJKZLBJKZLATMZJKZFZBLJKZVELJKZFZNZGAJKZVDFZAGJKZVHFZNVAVCGBVEUAIZUBMZJKZ
+      LVPJKZVKVAVBVQGJVAABVAAUSUTUCZUDVAAVTUEVABUSUTUFZUGUHUIVAVPEDVRVSOVABVEWA
+      VAAVTUJZULVPUKPVABVEWAWBUMUNVAVGVMVJVOVAVGVDVLFVMVAVFVLVDVAUSVFVLOVTAUOPQ
+      VDVLRSVAVJVHVNFVOVAVIVNVHVAUSVIVNOVTAUPPQVHVNRSUQUR $.
+  $}
+
   $( Commutative law for real exponentiation.  (Contributed by AV,
      29-Dec-2022.) $)
   cxpcom $p |- ( ( A e. RR+ /\ B e. RR /\ C e. RR ) ->

@@ -391416,6 +391416,54 @@ $)
   $}
 
   ${
+    $d y A $.
+    $d y F $.
+    $d y V $.
+    $d y W $.
+    $d y X $.
+    $d y Y $.
+    $( The image filter of the principal filter of a nonempty set is the
+       principal filter of its image.  Compare ~ fmval and ~ fmfg .  Ported
+       from theorem "Filter.map__principal" in Lean's Mathlib
+       (Mathlib.Order.Filter.Map).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fmfgsn $p |- ( ( ( X e. V /\ Y e. W /\ F : Y --> X ) /\ ( A C_ Y /\ A
+        =/= (/) ) ) -> ( ( X FilMap F ) ` ( Y filGen { A } ) ) = ( X filGen { (
+        F " A ) } ) ) $=
+      ( vy wcel wa csn co cfv cfg cima wceq syl3anc crn cvv syl eqtr3d wf cfbas
+      w3a wss c0 wne cfm simpl1 simprl simprr simpl2 snfbas simpl3 eqid fmfg cv
+      fmval cop simpr imaeq2d ssexd syl2anc imaexg fmptsnd rneqd rnsnopg oveq2d
+      cmpt fex eqtrd ) ECHZFDHZFEBUAZUCZAFUDZAUEUFZIZIZAJZEBUGKZLZFVSMKZVTLZEBA
+      NZJZMKZVRVKVSFUBLHZVMWAWCOVKVLVMVQUHZVRVOVPVLWGVNVOVPUIZVNVOVPUJVKVLVMVQU
+      KZAFDULPZVKVLVMVQUMZVSCBWBEFWBUNUOPVRWAEGVSBGUPZNZVHZQZMKZWFVRVKWGVMWAWQO
+      WHWKWLGCVSBEFUQPVRWPWEEMVRAWDURJZQZWPWEVRWRWOVRGAWNWDRRVRWMAOZIWMABVRWTUS
+      UTVRAFDWJWIVAZVRBRHZWDRHVRVMVLXBWLWJFEDBVIVBBARVCSVDVEVRARHWSWEOXAAWDRVFS
+      TVGVJT $.
+  $}
+
+  ${
+    $( The image filter of the filter of supersets of a point is the filter
+       of supersets of the image of the point.  Compare ~ fmfgsn .  Ported from
+       theorem "Filter.map__pure" in Lean's Mathlib (Mathlib.Order.Filter.Map).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    fmfgsnsn $p |- ( ( ( X e. V /\ Y e. W /\ F : Y --> X ) /\ A e. Y ) -> (
+        ( X FilMap F ) ` ( Y filGen { { A } } ) ) = ( X filGen { { ( F ` A ) }
+        } ) ) $=
+      ( wcel wf w3a wa csn cfg co cfm cfv cima wss c0 wceq syl2anc simpl fmfgsn
+      wne simpr snssd snnzg syl jca wfn simpl3 ffnd fnsnfv sneqd oveq2d eqtr4d
+      ) ECGZFDGZFEBHZIZAFGZJZFAKZKLMEBNMOZEBVBPZKZLMZEABOKZKZLMVAUSVBFQZVBRUCZJ
+      VCVFSUSUTUAVAVIVJVAAFUSUTUDZUEVAUTVJVKAFUFUGUHVBBCDEFUBTVAVHVEELVAVGVDVAB
+      FUIUTVGVDSVAFEBUPUQURUTUJUKVKFABULTUMUNUO $.
+  $}
+
+  ${
     $d x A $.  $d x B $.  $d x F $.  $d x L $.  $d x S $.  $d x X $.  $d x Y $.
     imaelfm.l $e |- L = ( Y filGen B ) $.
     $( An image of a filter element is in the image filter.  (Contributed by
